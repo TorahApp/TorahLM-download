@@ -245,7 +245,7 @@ Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 47)
 **עלה,** כבר **עלה המפיץ על פניך** הוא מלך אשור שהפיץ (או שהיה דעתו להפיץ) את ישראל בגולה, אמנם עתה הוא **נצור מצורה** ששרי הצבא אשר לו צרו עליו והוא נתון במצור (כנ"ל א' א') על כן **צפה דרך** לשמוע בשורה טובה ממפלתו, **וחזק מתנים ואמץ כח מאד** כי תשמע בשורות טובות:
 
 
-**“He has come up.”** **“The one who scatters has already come up before you”**—namely, the king of Assyria, who scattered Israel into exile, or intended to do so. Now, however, **“he is confined within a fortress”**: his own military commanders have besieged him, and he himself is under siege, as explained above (1:1). Therefore, **“watch the road”** for the arrival of good news concerning his downfall; **“strengthen your loins and fortify your power exceedingly,”** for you are about to hear good tidings.
+**“He has come up.” “The one who scatters has already come up before you”**—namely, the king of Assyria, who scattered Israel into exile, or intended to do so. Now, however, **“he is confined within a fortress”**: his own military commanders have besieged him, and he himself is under siege, as explained above (1:1). Therefore, **“watch the road”** for the arrival of good news concerning his downfall; **“strengthen your loins and fortify your power exceedingly,”** for you are about to hear good tidings.
 
 
 
@@ -273,7 +273,7 @@ Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 47)
 **מגן,** עתה חוזר לספר חורבן הראשון של נינוה בפרטות, תחלה בטח המלך סרדנאפל על המון גבוריו שנצחו את המלחמה **עד שמגן גבוריהו** היה **מאדם** צבוע אדום, שהוא אות שישפכו דם רב ולא יחמולו, **אנשי חיל** שלו הם **מתולעים** לבשו מלבושים צבועים בדם תולע לסימן רצח ודם, **באש פלדות הרכב,** הרכב **שהוכנו** עתה מחדש למלחמה נתנו באש פלדות דהיינו בלפידי אש שיהיו חדשים כאילו **הוכנו היום, והברושים הרעלו,** החניתות שהיו מעצי ברושים המשחו ברעל וסם המות:
 
 
-**“The shield.”** The prophet now returns to describe Nineveh’s first destruction in detail. At first, King Sardanapalus trusted in the multitude of his mighty warriors, who had prevailed in battle. **“The shields of his mighty men”** were **“reddened,”** dyed red as a sign that they would shed much blood and show no mercy. His **“men of valor were clothed in scarlet”**—they wore garments dyed with crimson as a symbol of bloodshed and murder. **“The chariots were like fiery steel on the day they were prepared.”** The chariots newly prepared for battle were treated with fiery steel—that is, with flames—so that they would appear new, as though **they had been prepared that very day.** **“And the cypress spears were poisoned”**—the spears made of cypress wood were smeared with poison and deadly venom.
+**“The shield.”** The prophet now returns to describe Nineveh’s first destruction in detail. At first, King Sardanapalus trusted in the multitude of his mighty warriors, who had prevailed in battle. **“The shields of his mighty men”** were **“reddened,”** dyed red as a sign that they would shed much blood and show no mercy. His **“men of valor were clothed in scarlet”**—they wore garments dyed with crimson as a symbol of bloodshed and murder. **“The chariots were like fiery steel on the day they were prepared.”** The chariots newly prepared for battle were treated with fiery steel—that is, with flames—so that they would appear new, as though **they had been prepared that very day. “And the cypress spears were poisoned”**—the spears made of cypress wood were smeared with poison and deadly venom.
 
 
 
@@ -486,7 +486,7 @@ Version (En): Trans. Betzalel Avraham Feinstein, 2026 (Segments: 47)
 **הנני אליך וגליתי שוליך** שולי הבגדים המטונפים אגלה **על פניך, והראיתי גוים** שהם נתפתו ע"י זנות אראם **מערך** שהיא ערותך, **וממלכות** שנתפתו ע"י כישוף אראם **קלונך**:
 
 
-**“Behold, I am against you, and I will uncover your skirts.”** I will lift the filthy hems of your garments **over your face.** **“I will show the nations”** that were seduced by your prostitution **“your nakedness,”** and I will show the **kingdoms** that were seduced by your sorcery **“your disgrace.”**
+**“Behold, I am against you, and I will uncover your skirts.”** I will lift the filthy hems of your garments **over your face. “I will show the nations”** that were seduced by your prostitution **“your nakedness,”** and I will show the **kingdoms** that were seduced by your sorcery **“your disgrace.”**
 
 
 

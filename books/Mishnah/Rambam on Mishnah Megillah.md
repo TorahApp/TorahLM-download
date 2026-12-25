@@ -135,7 +135,7 @@ We have already explained at the end of [Tractate] Betzah (Chapter 5, Mishnah 2)
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Megillah/r/1:7:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Megillah/r/1:7:1)
 
 
-**אין בין זב הרואה שתי ראיות לרואה שלש כו':** **אין בין מצורע מוסגר למצורע מוחלט כו':** כבר בארנו בפרק שמיני של פסחים (הל' ה') מענין זב בעל שתי ראיות או בעל שלש ראיות כל מה שצריך בהבנת זה הדבר ועוד יתבארו כל משפטי הזבות במקומן והדבר שהן שוין בו הוא טומאה וספירת שבעה כמו שבארנו שם.
+**אין בין זב הרואה שתי ראיות לרואה שלש כו': אין בין מצורע מוסגר למצורע מוחלט כו':** כבר בארנו בפרק שמיני של פסחים (הל' ה') מענין זב בעל שתי ראיות או בעל שלש ראיות כל מה שצריך בהבנת זה הדבר ועוד יתבארו כל משפטי הזבות במקומן והדבר שהן שוין בו הוא טומאה וספירת שבעה כמו שבארנו שם.
 
 
 We have already explained in the eighth chapter of [Tractate] Pesahim (Mishnah 5) from the matters of a man suffering from gonorrhea who is given to two sightings [within a three-day period] and one who is given to three sightings [within a three day period] in order for the need to understand what they (i.e., the Rabbis) have said here (in Tractate Pesahim, Chapter 8, Mishnah 5), and all of the laws of women with flux will be explained in their place. And the matter that has been compared regarding it is ritual defilement and the counting of seven [clean days] as we explained there.
@@ -393,7 +393,7 @@ If it was his intention to return to his place on the night of the fourteenth [o
 [https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Megillah/r/2:4:1](https://torahapp.org/share/book/Rambam%20on%20Mishnah%20Megillah/r/2:4:1)
 
 
-**הכל כשרין לקרות את המגילה כו':** **אין קורין את המגילה ולא מלין כו':** הכל אפי' אשה. וכבר בארנו (פ"א ה"א) כי המגילה נקראת ליל פורים ויום פורים ועל קריאת היום אמרו אין קורין עד שתנץ החמה לאמרם והימים האלה נזכרים ונעשים ואמר במילה וביום השמיני וגו' ואמר בהזאה והזה הטהור על הטמא ביום השלישי וביום השביעי וגו' הקיש טבילה להזאה כי בשביעי טובל כמו שביאר הכתוב.
+**הכל כשרין לקרות את המגילה כו': אין קורין את המגילה ולא מלין כו':** הכל אפי' אשה. וכבר בארנו (פ"א ה"א) כי המגילה נקראת ליל פורים ויום פורים ועל קריאת היום אמרו אין קורין עד שתנץ החמה לאמרם והימים האלה נזכרים ונעשים ואמר במילה וביום השמיני וגו' ואמר בהזאה והזה הטהור על הטמא ביום השלישי וביום השביעי וגו' הקיש טבילה להזאה כי בשביעי טובל כמו שביאר הכתוב.
 
 
 הכל – and even a woman (see Tractate Arakhim 2b). And we have already explained (Tractate Megillah, Chapter 1, Mishnah 1) that the Megillah is read on the night of Purim and on Purim day , and regarding the reading of the day, it states that we don’t read it until the sun rises (Tractate Megillah 20a), as it states (Esther 9:28): “Consequently, these days are recalled,” and it states [in the Torah] regarding ritual circumcision (Leviticus 12:3): “On the eighth day [the flesh of his foreskin shall be circumcised]” and it states [in the Torah] regarding sprinkling (Numbers 19:19): “The pure person shall sprinkle it upon the impure person on the third day and on the seventh day, [thus purifying him by the seventh day].” And there is an analogy made between immersion to sprinkling, because on the seventh [day], he immerses, as Scripture explained.

@@ -2009,7 +2009,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 236, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kiddushin/r/4:14:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kiddushin/r/4:14:9)
 
 
-**ספר.**בנוסח ש"ס וכן בירושלמי קדר ופירש"י בעל קרנות. ועיין רפ"ו דב"מ:
+**ספר.** בנוסח ש"ס וכן בירושלמי קדר ופירש"י בעל קרנות. ועיין רפ"ו דב"מ:
 
 
 ###### Tosafot Yom Tov on Mishnah Kiddushin 4:14:10
@@ -2041,7 +2041,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 236, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kiddushin/r/4:14:13](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kiddushin/r/4:14:13)
 
 
-**אחרית.**נ"ל שהוא מענין אחריות שפירושו מיטב. כמ"ש בשם הערוך במשנה ה' פרק קמא. וכן מסיים קרא דשנים ורעננים יהיו:
+**אחרית.** נ"ל שהוא מענין אחריות שפירושו מיטב. כמ"ש בשם הערוך במשנה ה' פרק קמא. וכן מסיים קרא דשנים ורעננים יהיו:
 
 
 ###### Tosafot Yom Tov on Mishnah Kiddushin 4:14:14

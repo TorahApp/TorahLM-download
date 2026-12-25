@@ -2002,7 +2002,7 @@ Like a divine being [lit. like a son of gods/God] (לְבַר־אֱלָהִֽי�
 פוקו - צאו.
 
 
-Come out (פֻּקוּ - *puqu/i.):Tze'u*).
+Come out (פֻּקוּ - *puqu(/i.):)Tze'u*).
 
 
 ###### Ibn Ezra on Daniel 3:26:3

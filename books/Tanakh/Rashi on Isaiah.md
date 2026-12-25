@@ -19622,7 +19622,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:3:1)
 
 
-**חַזְּקוּ יָדַיִם רָפוֹת.** כָּל הַנְּבִיאִים, מְבַשְּׂרֵי יְשׁוּעָה, נִחֲמוּ אֶת יִשְׂרָאֵל וְחִזְּקוּ אֶת יְדֵיהֶם הָרָפוֹת. **חַזְּקוּ** לְשׁוֹן מִשְׁקָל כָּבֵד, וּפִתְרוֹנוֹ: חַזְּקוּ אֶת אֲחֵרִים. וְאִם הָיָה בָּא לוֹמַר חִזְקוּ אַתֶּם שֶׁיֶּדְכֶם רָפוֹת, הָיָה לִנָּקֵד ״חִזְקוּ וְאִמְצוּ״ (דברי הימים ב לב:ז). עַכְשָׁיו שֶׁאוֹמֵר לָהֶם לְחַזֵּק וּלְאַמֵּץ אֲחֵרִים, נָקוּד ׳**חַזְּקוּ** **אַמֵּצוּ**. **חִזְקוּ אַל תִּירָאוּ** זֶה נָקוּד ׳חִזְקוּ׳ לְשׁוֹן ׳קַל׳: חִזְקוּ אַתֶּם מֵאֲלֵיכֶם, כְּמוֹ שֶׁיֹּאמַר לְיָחִיד ״חֲזַק וֶאֱמָץ״ (יהושע א:ו), וְלֹא יֹאמַר ׳חַזֵּק׳:
+**חַזְּקוּ יָדַיִם רָפוֹת.** כָּל הַנְּבִיאִים, מְבַשְּׂרֵי יְשׁוּעָה, נִחֲמוּ אֶת יִשְׂרָאֵל וְחִזְּקוּ אֶת יְדֵיהֶם הָרָפוֹת. **חַזְּקוּ** לְשׁוֹן מִשְׁקָל כָּבֵד, וּפִתְרוֹנוֹ: חַזְּקוּ אֶת אֲחֵרִים. וְאִם הָיָה בָּא לוֹמַר חִזְקוּ אַתֶּם שֶׁיֶּדְכֶם רָפוֹת, הָיָה לִנָּקֵד ״חִזְקוּ וְאִמְצוּ״ (דברי הימים ב לב:ז). עַכְשָׁיו שֶׁאוֹמֵר לָהֶם לְחַזֵּק וּלְאַמֵּץ אֲחֵרִים, נָקוּד ׳**חַזְּקוּ אַמֵּצוּ**. **חִזְקוּ אַל תִּירָאוּ** זֶה נָקוּד ׳חִזְקוּ׳ לְשׁוֹן ׳קַל׳: חִזְקוּ אַתֶּם מֵאֲלֵיכֶם, כְּמוֹ שֶׁיֹּאמַר לְיָחִיד ״חֲזַק וֶאֱמָץ״ (יהושע א:ו), וְלֹא יֹאמַר ׳חַזֵּק׳:
 
 
 **Strengthen weak hands** (חַזְּקוּ) All the prophets who brought tidings of salvation consoled Israel and strengthened their weak hands. (The word) is in the intensive conjugation, and its meaning is (the causative, i.e.,) strengthen others. If he intended to say, “Be strong, you whose hands are weak,” it would be vowelized like (2 Chron. 32:7) “Be strong (חִזְקוּ) and be firm (וְאִמְצוּ).” Now that he says to them to strengthen others and to make others firm, it is vowelized, חַזְּקוּ, אַמְּצוּ. “Be strong (חִזְקוּ), do not fear” is vowelized חִזְקוּ, a form of the ‘kal’ conjugation, meaning ‘you be strong by yourselves,’ as one says to singular (Jos. 1:6), “Be strong and be firm (חֲזַק ֶמָץ),” and he does not say, חַזֵּק.
@@ -26345,7 +26345,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:4:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:4:1)
 
 
-**מִדַּעְתִּי כִּי קָשֶׁה אָתָּה.** מֵאֲשֶׁר יָדַעְתִּי אוֹתְךָ כִּי קָשֶׁה אַתָּה, וְאִם יָבֹא הַנֵּס וְלֹא הִגַּדְתִּיו תְּחִלָּה, **תֹּאמַר: ״עָצְבִּי** עֲשָׂאָם״, וְלֹא מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא הֵם. לְפִיכָךְ **אַגִּיד לְךָ מֵאָז בְּטֶרֶם תָּבֹא וְגוֹ׳.** **מִדַּעְתִּי** – מֵ״ם זוֹ מְשַׁמֶּשֶׁת נְתִינַת טַעַם, כְּמוֹ ׳לְפִי שֶׁיָּדַעְתִּי׳. וְדֻגְמָתוֹ: ״כִּי מֵאַהֲבַת ה׳ אֶתְכֶם וּמִשָּׁמְרוֹ אֶת הַשְּׁבוּעָה״ (דברים ז:ח):
+**מִדַּעְתִּי כִּי קָשֶׁה אָתָּה.** מֵאֲשֶׁר יָדַעְתִּי אוֹתְךָ כִּי קָשֶׁה אַתָּה, וְאִם יָבֹא הַנֵּס וְלֹא הִגַּדְתִּיו תְּחִלָּה, **תֹּאמַר: ״עָצְבִּי** עֲשָׂאָם״, וְלֹא מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא הֵם. לְפִיכָךְ **אַגִּיד לְךָ מֵאָז בְּטֶרֶם תָּבֹא וְגוֹ׳. מִדַּעְתִּי** – מֵ״ם זוֹ מְשַׁמֶּשֶׁת נְתִינַת טַעַם, כְּמוֹ ׳לְפִי שֶׁיָּדַעְתִּי׳. וְדֻגְמָתוֹ: ״כִּי מֵאַהֲבַת ה׳ אֶתְכֶם וּמִשָּׁמְרוֹ אֶת הַשְּׁבוּעָה״ (דברים ז:ח):
 
 
 **Because of My knowledge that you are obstinate.** Heb. מִדַּעְתִּי. Because I knew you, that you are obstinate, and if the miracle would come and I had not told of it before, you would say, “My idol performed them, and they were not from the Holy One, blessed be He.” Therefore, I told you from then; when it had not yet come to pass etc. מִדַּעְתִּי [although usually translated ‘from My knowledge,’ in this case,] ; the ‘mem’ denotes the giving of a reason, like ‘Because I knew.’ A similar form [is found in Deut. 7:8:], “For, because of the Lord’s love (מֵאַהֲבַת) for you, and because of His observing (וּמִשָּׁמְרוֹ) the oath.”
@@ -27234,7 +27234,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:26:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:26:1)
 
 
-**וְהַאֲכַלְתִּי אֶת מוֹנַיִךְ.** הַבַּבְלִיִּים לְחַיַּת הַשָּׂדֶה **אֶת בְּשָׂרָם.** **מוֹנַיִךְ** – לְשׁוֹן ״אַל תּוֹנוּ״ (ויקרא כה:יד), אוֹנָאַת דְּבָרִים, הַמְקַנְתְּרִים אוֹתָךְ בְּגִדּוּפֵיהֶם:
+**וְהַאֲכַלְתִּי אֶת מוֹנַיִךְ.** הַבַּבְלִיִּים לְחַיַּת הַשָּׂדֶה **אֶת בְּשָׂרָם. מוֹנַיִךְ** – לְשׁוֹן ״אַל תּוֹנוּ״ (ויקרא כה:יד), אוֹנָאַת דְּבָרִים, הַמְקַנְתְּרִים אוֹתָךְ בְּגִדּוּפֵיהֶם:
 
 
 **And those who taunt you I will feed** their flesh to the beasts of the field. The word מוֹנַיִךְ is an expression akin to (Lev. 25:14) “You shall not taunt (אַל תּוֹנוּ).” This denotes taunting with words, those who anger you with their revilings.

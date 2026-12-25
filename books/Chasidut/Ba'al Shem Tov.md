@@ -307,7 +307,7 @@ When the Baal Shem Tov would study Torah with his holy students, they would be s
 Rabbi Yaakov Yosef of Polnoye, author of *Toldos Yaakov Yosef*, was also opposed to the path of the Baal Shem Tov at first, though he eventually bound himself to the Baal Shem Tov with great love and awe. Though there are many versions of how this came about, the author of *Sivchei HaBesht*¹³ relates an account that he heard directly from Rabbi Yaakov Yosef.
 The first time that Rabbi Yaakov Yosef prayed in a house where the Baal Shem Tov was staying, he began to weep in the middle of his prayers more than ever before in his life. He realized that his feelings did not originate in himself, but came through the influence of the Baal Shem Tov. And so, he attached himself to the Baal Shem Tov in love.
 Because of this [source], I did not copy here the lengthy stories from the books *Notzer Tenah¹⁴* or *Ma’asiyot u’Ma’amarim Yikarim*.¹⁵
-*Tzror HaChayim,*p.**10d
+*Tzror HaChayim,* p. 10d
 
 footnotes:
 ¹³ The first book of stories about the Baal Shem Tov, published in 1814, 55 years after his death. Rabbi Yaakov Yosef passed away in 1782.
@@ -398,7 +398,7 @@ footnotes:
 
 
 Rabbi Nachman said that descendents of the Baal Shem Tov¹² are particularly accustomed to crying out to G-d at all times. This is because they are descendents of King David, whose whole life was devoted to this – that he should break his heart constantly to G-d. This is the essence of the Book of Psalms.
-*Likutey Moharan*II:100
+*Likutey Moharan* II:100
 
 footnotes:
 ¹² Rabbi Nachman was himself a great-grandson of the Baal Shem Tov.
@@ -454,7 +454,7 @@ footnotes:
 
 
 The great sages from the time of the Baal Shem Tov until the complete revelation of the Messiah are an illumination of the Messiah, as is known.
-*She’eris Yisroel*, *Sha’ar Hiskashrus*4:43
+*She’eris Yisroel*, *Sha’ar Hiskashrus* 4:43
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 25:1
@@ -788,7 +788,7 @@ The great sage Rabbi Menachem Mendel of Lubavitch, author of *Tzemach Tzedek*, s
 
 
 There are Tzaddikim, such are Rabbi Shimon bar Yochai and our Master, Rabbi Israel ben Eliezer (the Baal Shem Tov) whose souls were a burning fire with an awesome light, yet they had no ego at all. They humbled themselves in the light of wisdom before every Jew, with unity and love, in complete equality. Through this, they annulled all the Harsh Judgments, for it impossible for the *kelipot*, to attach themselves to their light. Their service was to bind Malchus together with Chochmah and Binah, though with the worship of burning fire, which is the truest form of divine service.
-*Nesiv Mitzvosecha*, *Nesiv Emunah, Shevil*3:24
+*Nesiv Mitzvosecha*, *Nesiv Emunah, Shevil* 3:24
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 50:1
@@ -1068,7 +1068,7 @@ The main work of Tzaddikim throughout the generations, such as Rabbi Shimon bar 
 
 
 However, as the Baal Shem Tov said, even when they attach their own souls to their supernal root, they must be careful not to nullify their existence, so that they are able to return to physicality. They should remain attached [to G-d] in such a way that even when they are busy with physical activities, their thoughts are not separate from the Creator. And even when they are involved in the material world, their intention is to serve G-d. This is serving G-d in the aspect of “Smallness,” as is known.
-*Ma’or VaShemesh*,*Pinchas*
+*Ma’or VaShemesh*, *Pinchas*
 
 
 ###### Ba'al Shem Tov, Kuntres Meirat Einayim 61:1
@@ -1426,7 +1426,7 @@ footnotes:
 
 **In the beginning – *Bereishis*…** (Genesis 1:1)
 When the Moshiach comes, may it be speedily in our days, he will expound upon the letter combinations of each word in the Torah, from beginning to end.¹ Then he will combine the entire Torah into one word,² so that the letter permutations will be infinite. Then he will expound upon all the combinations.
-*Teshuos Chen, Tazria* ***Bereishis…***
+*Teshuos Chen, Tazria **Bereishis…***
 
 footnotes:
 ¹ The letters of the Torah, though inscribed in a pattern that tells the story of the creation of the world, and the history and laws of the Jewish people, are not fixed. It is possible to rearrange the letters to gain new insights into the meaning of the text, and G-d’s will for man. Furthermore, the letters of Torah represent the creative energies of G-d that enter the world, and arranging them in different patterns can affect the flow of energy from above. By meditating on the letters, in their different combinations, mystical states of consciousness can be obtained. There are various techniques for letter combination, such as tzerufi osiyos, letter recombination; gematria, using the numerical value of each Hebrew letter, roshei tevos and sofei tevos, words derived from the first and last letters of words in a verse; the division of letters into their component parts. Thus, there is an infinite amount of meaning that can be derived from the Torah.
@@ -1438,7 +1438,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/2:1)
 
 
-**בראשית ברא אלהים וגו'.**לתרץ הקושיא שהקשו כל הראשונים ז"ל למה לא ברא הקב"ה את העולם קודם זמן הזה, דהרי פעולה הוא תמיד טובה מהעדר, ולמה נשתנה רצונו ית"ש מלא רוצה לרוצה, בעת שברא, ולא מקודם לזה, הרי הוא ית"ש אינו בעל שינויים, ע"ד דכתיב (מלאכי ג׳:ו׳, פסוק ו') אני ה' לא שניתי:
+**בראשית ברא אלהים וגו'.** לתרץ הקושיא שהקשו כל הראשונים ז"ל למה לא ברא הקב"ה את העולם קודם זמן הזה, דהרי פעולה הוא תמיד טובה מהעדר, ולמה נשתנה רצונו ית"ש מלא רוצה לרוצה, בעת שברא, ולא מקודם לזה, הרי הוא ית"ש אינו בעל שינויים, ע"ד דכתיב (מלאכי ג׳:ו׳, פסוק ו') אני ה' לא שניתי:
 
 
 **In the beginning, G-d created the heaven and the earth.** (Genesis 1:1)
@@ -1530,10 +1530,10 @@ footnotes:
 
 
 ***Bereishis…***
-And the faithfulness of your times shall be a storehouse of salvation – wisdom and knowledge, and the fear of G-d is His storehouse. (Isaiah 33:6). “Faithfulness” is the Mishnaic Order of *Zeraim*.⁶ “Your times” is *Mo’ed.* “Stock” is *Nashim*. “Salvation” is *Nezikim*. “Wisdom” is *Kodshim*.**“Knowledge” is *Taharos.* Nevertheless, “the fear of G-d is his storehouse.” ⁷
+And the faithfulness of your times shall be a storehouse of salvation – wisdom and knowledge, and the fear of G-d is His storehouse. (Isaiah 33:6). “Faithfulness” is the Mishnaic Order of *Zeraim*.⁶ “Your times” is *Mo’ed.* “Stock” is *Nashim*. “Salvation” is *Nezikim*. “Wisdom” is *Kodshim*. “Knowledge” is *Taharos.* Nevertheless, “the fear of G-d is his storehouse.” ⁷
 This is like a man who said to his worker, “Put a bushel of wheat in the loft for me.” He went and did it. “Did you mix in a handful of salt?” ⁸ he asked him. “No,” he replied. “Then it would have been better if you had never put it up there,” he said.
 My grandfather [the Baal Shem Tov] pointed out a discrepancy in this parable. According to the parable, the salt is secondary to the wheat, which is the main thing. However, in the [Talmud’s interpretation of the] verse, the fear of G-d is the main thing, while the Torah is secondary.
-With pure words, he gave a great answer. His mouth spoke mighty things, of the innermost hidden secrets. The essence of what he said is as follows. When the Holy One created the world, it was unable to exist, for everything kept returning to its source in the Infinite. But when He finally created Israel, the world could exist. Now, the name Israel, ישראל, alludes to this. The *reish*is *Chochmah*, the *lamed* is *Binah*, the *aleph* is *Da'as*,⁹ and the remaining letters – *yud-shin* – are the substance (*yesh* – יש) through which the world exists, making it something from nothing.¹⁰ This is Israel, and the existence of all the worlds that were created *ex nihilo.* Therefore, Israel sustains all the worlds and the creation, for if they did not, everything would return to its original state of nothingness. It is the existence of Israel that maintains all the worlds. However, this is only when a Jew has no more existence than is necessary to maintain the world, as opposed to when he has too much, G-d forbid.¹¹ This is the essence of his awesome words. The mouth cannot express all that is implied by them. Words would be exhausted by their great depth and our limited understanding. To my mind, they allude to the entire Torah.
+With pure words, he gave a great answer. His mouth spoke mighty things, of the innermost hidden secrets. The essence of what he said is as follows. When the Holy One created the world, it was unable to exist, for everything kept returning to its source in the Infinite. But when He finally created Israel, the world could exist. Now, the name Israel, ישראל, alludes to this. The *reish* is *Chochmah*, the *lamed* is *Binah*, the *aleph* is *Da'as*,⁹ and the remaining letters – *yud-shin* – are the substance (*yesh* – יש) through which the world exists, making it something from nothing.¹⁰ This is Israel, and the existence of all the worlds that were created *ex nihilo.* Therefore, Israel sustains all the worlds and the creation, for if they did not, everything would return to its original state of nothingness. It is the existence of Israel that maintains all the worlds. However, this is only when a Jew has no more existence than is necessary to maintain the world, as opposed to when he has too much, G-d forbid.¹¹ This is the essence of his awesome words. The mouth cannot express all that is implied by them. Words would be exhausted by their great depth and our limited understanding. To my mind, they allude to the entire Torah.
 *Degel Machane Ephraim, Ve'eschanan*
 
 footnotes:
@@ -1550,7 +1550,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/5:1)
 
 
-**בראשית ברא אלהים וגו'.**דלא היה באפשרי להיות בריאת העולם, שהיה מתפשט עד אין סוף, ונסתכל הקב"ה במעשה הרשעים ונתצמצם האור הרבה, והסתכל במעשה צדיקים ונמשך קו חיים, בסוד מטי ולא מטי, כל זה ידוע ממרן האר"י ואור ישראל מרן הריב"ש טוב:
+**בראשית ברא אלהים וגו'.** דלא היה באפשרי להיות בריאת העולם, שהיה מתפשט עד אין סוף, ונסתכל הקב"ה במעשה הרשעים ונתצמצם האור הרבה, והסתכל במעשה צדיקים ונמשך קו חיים, בסוד מטי ולא מטי, כל זה ידוע ממרן האר"י ואור ישראל מרן הריב"ש טוב:
 (היכל הברכה ריש פ' בראשית)
 
 
@@ -1707,7 +1707,7 @@ The Creator can be found in every movement, for not a single move or word is pos
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/15:1)
 
 
-**מלא כל הארץ כבודו.**פירוש כבודו מלשון לבוש, ור"ל שהש"י כביכול מלובש אפילו בכל הגשמיות, וזהו מלא כל הארץ כבודו אפילו בגשמיות, כבוד ה', פי' לבושו:
+**מלא כל הארץ כבודו.** פירוש כבודו מלשון לבוש, ור"ל שהש"י כביכול מלובש אפילו בכל הגשמיות, וזהו מלא כל הארץ כבודו אפילו בגשמיות, כבוד ה', פי' לבושו:
 (ליקוטים יקרים די"ז ע"ג).
 
 
@@ -1735,7 +1735,7 @@ When you realize that there is no “I” except the “I alone and none beside 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/17:1)
 
 
-**בראשית ברא אלהים את השמים ואת הארץ.**וברש"י אמר ר' יצחק לא היה צריך להתחיל את התורה אלא מהחודש הזה לכם שהוא מצוה ראשונה שנצטוו בה ישראל, ומה טעם פתח בבראשית משום כח מעשיו הגיד לעמו וכו', כתיב (תהלים פ"ה י"ב) אמת מארץ תצמח, יסוד הכללי וגם הפרטי הוא שכל אדם מישראל יאמין וידע שיש בעולם, ה' הגדול הגבור והנורא, והוא אחד יחיד ומיוחד, הוא היה מעולם מאין תחלה וראשית, והוא הוה בשמים ממעל ועל הארץ מתחת בזמן העולם מראשית ועד תכלית, והוא יהיה עד עולם עד אין סוף ותכלית, הוא ברא בששת ימי בראשית את העולם בכללות ובפרטי פרטיות, והכל ברא בשביל ישראל עם קדושו שברא אותנו בעולם, שישראל עלה במחשבה תחלה: (זוהר בראשית דכ"ד ע"א). והוציאנו מארץ מצרים וקרבנו לפני הר סיני ונתן לנו תורת אמת, כדי ללמוד וללמד לשמור ולעשות ולקיים, ולעבוד עבודתו יתברך שמו באהבה וביראה.
+**בראשית ברא אלהים את השמים ואת הארץ.** וברש"י אמר ר' יצחק לא היה צריך להתחיל את התורה אלא מהחודש הזה לכם שהוא מצוה ראשונה שנצטוו בה ישראל, ומה טעם פתח בבראשית משום כח מעשיו הגיד לעמו וכו', כתיב (תהלים פ"ה י"ב) אמת מארץ תצמח, יסוד הכללי וגם הפרטי הוא שכל אדם מישראל יאמין וידע שיש בעולם, ה' הגדול הגבור והנורא, והוא אחד יחיד ומיוחד, הוא היה מעולם מאין תחלה וראשית, והוא הוה בשמים ממעל ועל הארץ מתחת בזמן העולם מראשית ועד תכלית, והוא יהיה עד עולם עד אין סוף ותכלית, הוא ברא בששת ימי בראשית את העולם בכללות ובפרטי פרטיות, והכל ברא בשביל ישראל עם קדושו שברא אותנו בעולם, שישראל עלה במחשבה תחלה: (זוהר בראשית דכ"ד ע"א). והוציאנו מארץ מצרים וקרבנו לפני הר סיני ונתן לנו תורת אמת, כדי ללמוד וללמד לשמור ולעשות ולקיים, ולעבוד עבודתו יתברך שמו באהבה וביראה.
 
 
 ###### Ba'al Shem Tov, Bereshit 17:2
@@ -1825,7 +1825,7 @@ When you realize that there is no “I” except the “I alone and none beside 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/18:1)
 
 
-**בראשית ברא אלהים וגו'.**פירש"י בתחלה עלה במחשבה לבראות במדת הדין וכו', קבלתי מן אדוני אבי זקיני זללה"ה נ"ע, כי שם הוי"ה ברוך הוא, הוא שורש כל החסדים, ושם אלהים הוא שורש כל הדינים ר"ל:
+**בראשית ברא אלהים וגו'.** פירש"י בתחלה עלה במחשבה לבראות במדת הדין וכו', קבלתי מן אדוני אבי זקיני זללה"ה נ"ע, כי שם הוי"ה ברוך הוא, הוא שורש כל החסדים, ושם אלהים הוא שורש כל הדינים ר"ל:
 (דגל מחנה אפרים פ' לך ופ' תולדות).
 
 
@@ -1843,7 +1843,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/19:1)
 
 
-**ויאמר אלהים יהי אור וגו'.**מאמר הבעל שם טוב שיש ה' אלפין בשירת הים אמר אויב ארדוף אשיג אחלק, וה' אלפין שבחמש פעמים אור, אלפי"ן לשון לימוד, לזה חמשה אלפין שגם הם יאירו, ומאירים בתוכם ומתמתקים:
+**ויאמר אלהים יהי אור וגו'.** מאמר הבעל שם טוב שיש ה' אלפין בשירת הים אמר אויב ארדוף אשיג אחלק, וה' אלפין שבחמש פעמים אור, אלפי"ן לשון לימוד, לזה חמשה אלפין שגם הם יאירו, ומאירים בתוכם ומתמתקים:
 (חסד לאברהם בליקוטי הרר"ב ז"ל)
 
 
@@ -1906,7 +1906,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/23:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/23:1)
 
 
-**ויאמר אלהים יהי אור ויהי אור.**בשם האלקיי הרב בעל שם, הוא אמר ויהי (תהלים ל"ג) אמר לשון לבוש, כמו בצע אמרתו (איכה ב׳:י״ז), ואמרו ז"ל (מגילה ד"י ע"ב) כל מקום שנאמר ויהי הוא צער, ור"ל האין סוף רצה להלביש את עצמו כדי שיקבל טובו ובהירותו היה צריך ויהי שהוא צמצום כידוע ליודעי חן:
+**ויאמר אלהים יהי אור ויהי אור.** בשם האלקיי הרב בעל שם, הוא אמר ויהי (תהלים ל"ג) אמר לשון לבוש, כמו בצע אמרתו (איכה ב׳:י״ז), ואמרו ז"ל (מגילה ד"י ע"ב) כל מקום שנאמר ויהי הוא צער, ור"ל האין סוף רצה להלביש את עצמו כדי שיקבל טובו ובהירותו היה צריך ויהי שהוא צמצום כידוע ליודעי חן:
 (כתבי קודש דכ"ד ע"ב).
 
 
@@ -1915,7 +1915,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/24:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/24:1)
 
 
-**ויאמר אלהים יהי אור ויהי אור.**כלומר "ויאמר" הש"י מכח מדת "אלהים" שהוא מדת גבורה המצמצם האור, מחמת זה "יהי אור" המתקיים שיוכל העולם לסבלו:
+**ויאמר אלהים יהי אור ויהי אור.** כלומר "ויאמר" הש"י מכח מדת "אלהים" שהוא מדת גבורה המצמצם האור, מחמת זה "יהי אור" המתקיים שיוכל העולם לסבלו:
 (כש"ט ח"ב בסופו, רמזי תורה פ' בראשית, לק"א).
 
 
@@ -1975,7 +1975,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/27:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/27:1)
 
 
-**וירא אלהים את האור כי טוב ויבדל וגו'.**ואיתא במדרש (רבתי פ"ג ופי"א) כי טוב לגנזו וגנזו לצדיקים כו', ושמעתי מאדוני אבי זקני נ"ע זלה"ה, היכן נגנז האור ההוא, ואמר שהש"י גנזו בתורה, ולכן משתמשים צדיקים בכל דור ודור באור ההוא היינו על ידי התורה, שיש בה אותו האור, שיכולין להסתכל בו מסוף העולם ועד סופו כמו שראו עיני ממש כמה מעשיות, מה שכתב לדודי זקיני המנוח ר' גרשון קוטיבר ז"ל לארץ הקדושה איך שראה אותו בשבת בחוץ לארץ, ומה זה עשה בחוץ לארץ, והשיב לו דודי זקני באגרת שבאותו שבת עשה איזה גביר ברית מילה בחוץ לארץ, ושלח אחריו להיות מוהל אצלו, וכהנה וכהנה אשר קצר היריעה מהכיל, אשר הסתכל ממש מסוף העולם ועד סופו, והכל היה על ידי אותו האור שנגנז בתורה וכו':
+**וירא אלהים את האור כי טוב ויבדל וגו'.** ואיתא במדרש (רבתי פ"ג ופי"א) כי טוב לגנזו וגנזו לצדיקים כו', ושמעתי מאדוני אבי זקני נ"ע זלה"ה, היכן נגנז האור ההוא, ואמר שהש"י גנזו בתורה, ולכן משתמשים צדיקים בכל דור ודור באור ההוא היינו על ידי התורה, שיש בה אותו האור, שיכולין להסתכל בו מסוף העולם ועד סופו כמו שראו עיני ממש כמה מעשיות, מה שכתב לדודי זקיני המנוח ר' גרשון קוטיבר ז"ל לארץ הקדושה איך שראה אותו בשבת בחוץ לארץ, ומה זה עשה בחוץ לארץ, והשיב לו דודי זקני באגרת שבאותו שבת עשה איזה גביר ברית מילה בחוץ לארץ, ושלח אחריו להיות מוהל אצלו, וכהנה וכהנה אשר קצר היריעה מהכיל, אשר הסתכל ממש מסוף העולם ועד סופו, והכל היה על ידי אותו האור שנגנז בתורה וכו':
 (דגל מחנה אפרים פ' בראשית, תצוה, ועוד)
 
 
@@ -2050,7 +2050,7 @@ I heard in the name of our Rabbi, the Rebbe Yisrael Baal Shem Tov (may the memor
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/35:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/35:1)
 
 
-**וירא אלהים את האור כי טוב וגו'.**דרשו רז"ל (חגיגה די"ב ע"א) ראה הקב"ה שאין העולם כדאי להשתמש באור הראשון וגנזו לצדיקים לעתיד לבא, והקשה הרב הקדוש מוהר"ר דוב בער זלה"ה בשם רבו [הבעל שם טוב ז"ל] היכן גנזו, דהרי חמה ולבנה כוכבים ומזלות גם כן אינם ברקיע הראשון (חגיגה די"ב ע"ב), ואפילו הכי הם נראים דרך זוהר הרקיע, ואע"ג דנר גשמיי אפשר לגנוז האור על ידי שגונז הנר, מפני שהוא אור הנתפס בשלהבת ובנר, אך [באור הראשון לא שייך זה] כמו שאמר בתיקונים (בהקדמה פתח אליהו) על האין סוף לית מחשבה תפיסא בך כלל, ופירש בס' הקנה דאמר לו מט"ט למשה רבינו ע"ה מפני שכל דבר שנתפס בהרהור המחשבה הוא נכלל בשש קצוות, אם כן הוא מוגבל, וכל מוגבל הוא מחובר ומחודש, פי' כי כמו שהאדם הוא בעל מדה כן כל דבר הנתפס במחשבתו הוא מוגבל ובעל מדה, ומוגבל בששה קצוות הוא מחובר, כי על כן אמרו רז"ל (חגיגה דט"ו ע"א, רמב"ם הלכות יסודי התורה פ"א הלכה י"א) שאין למעלה לא מעלה ולא מטה ימין ושמאל פנים ואחור ולא עודף ולא עיפוי, כי בדבר מוגבל נקרא זה מעלה מפני שנוטה ליסוד אש, וזה מטה מפני שנוטה ליסוד עפר, ימין מיסוד המים ושמאל מיסוד הרוח, ואם כן כל מוגבל הוא מחובר, שהדברים אשר נתחבר מהם קודמים לו בקדימה טבעיית, ומחברו קודם לו בהקדמה זמניית וטבעיית, אם כן צריכים לומר כי האין סוף לית מחשבה תפיסא ביה כלל, דאי לא תימא הכי אם כן תאמר שהוא מחובר ומחודש ואינו קדמון ח"ו, וכן באור הראשון כתב בספר יצירה (פרק ב' משנה ו') וחצב עמודים גדולים מאויר שאינו נתפס, אם כן קשה איך אפשר לגנוז.
+**וירא אלהים את האור כי טוב וגו'.** דרשו רז"ל (חגיגה די"ב ע"א) ראה הקב"ה שאין העולם כדאי להשתמש באור הראשון וגנזו לצדיקים לעתיד לבא, והקשה הרב הקדוש מוהר"ר דוב בער זלה"ה בשם רבו [הבעל שם טוב ז"ל] היכן גנזו, דהרי חמה ולבנה כוכבים ומזלות גם כן אינם ברקיע הראשון (חגיגה די"ב ע"ב), ואפילו הכי הם נראים דרך זוהר הרקיע, ואע"ג דנר גשמיי אפשר לגנוז האור על ידי שגונז הנר, מפני שהוא אור הנתפס בשלהבת ובנר, אך [באור הראשון לא שייך זה] כמו שאמר בתיקונים (בהקדמה פתח אליהו) על האין סוף לית מחשבה תפיסא בך כלל, ופירש בס' הקנה דאמר לו מט"ט למשה רבינו ע"ה מפני שכל דבר שנתפס בהרהור המחשבה הוא נכלל בשש קצוות, אם כן הוא מוגבל, וכל מוגבל הוא מחובר ומחודש, פי' כי כמו שהאדם הוא בעל מדה כן כל דבר הנתפס במחשבתו הוא מוגבל ובעל מדה, ומוגבל בששה קצוות הוא מחובר, כי על כן אמרו רז"ל (חגיגה דט"ו ע"א, רמב"ם הלכות יסודי התורה פ"א הלכה י"א) שאין למעלה לא מעלה ולא מטה ימין ושמאל פנים ואחור ולא עודף ולא עיפוי, כי בדבר מוגבל נקרא זה מעלה מפני שנוטה ליסוד אש, וזה מטה מפני שנוטה ליסוד עפר, ימין מיסוד המים ושמאל מיסוד הרוח, ואם כן כל מוגבל הוא מחובר, שהדברים אשר נתחבר מהם קודמים לו בקדימה טבעיית, ומחברו קודם לו בהקדמה זמניית וטבעיית, אם כן צריכים לומר כי האין סוף לית מחשבה תפיסא ביה כלל, דאי לא תימא הכי אם כן תאמר שהוא מחובר ומחודש ואינו קדמון ח"ו, וכן באור הראשון כתב בספר יצירה (פרק ב' משנה ו') וחצב עמודים גדולים מאויר שאינו נתפס, אם כן קשה איך אפשר לגנוז.
 
 
 ###### Ba'al Shem Tov, Bereshit 35:2
@@ -2067,7 +2067,7 @@ I heard in the name of our Rabbi, the Rebbe Yisrael Baal Shem Tov (may the memor
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/36:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/36:1)
 
 
-**ויהי ערב ויהי בוקר יום אחד.**דיש זיי"ן מחשבות ולא יותר וזהו זיי"ן ימי הבנין ובכל אחת יש ערב ובוקר, ערב לשון תערובות שחושב מחשבה חיצונה, ובוקר לשון בקורת שמבקר את הש"י, ואלו הם, אהבת הש"י ואהבת עבירות ויראת הש"י ויראה רעה כגון שנאה, והתפארות שמפאר את הש"י ורעה שמפאר את עצמו, וניצוח, והודיה, ויסוד לשון התקשרות וכל אחד כלול מעשרה, ובכל מחשבה רעה מחיה ח"ו זיי"ן עממין, וזהו פירוש מדרש הנעלם (זוהר לך דפ"ו ע"ב) העולם היה מתמוטט אמר הקב"ה הא אברהם זמן למיפק בעולמות, פי' מדת אהבה, הא ישמעאל זמן למיפק פי' אהבה רעה, ממילא כשחושב באהבה רעה מחיה את ישמעאל ועוד ט' שעמו, הא יצחק, פי' מדת יראה, הא עשו פי' רציחה, וכשחושב ביראה רעה ח"ו מחיה את עשו וט' שעמו.
+**ויהי ערב ויהי בוקר יום אחד.** דיש זיי"ן מחשבות ולא יותר וזהו זיי"ן ימי הבנין ובכל אחת יש ערב ובוקר, ערב לשון תערובות שחושב מחשבה חיצונה, ובוקר לשון בקורת שמבקר את הש"י, ואלו הם, אהבת הש"י ואהבת עבירות ויראת הש"י ויראה רעה כגון שנאה, והתפארות שמפאר את הש"י ורעה שמפאר את עצמו, וניצוח, והודיה, ויסוד לשון התקשרות וכל אחד כלול מעשרה, ובכל מחשבה רעה מחיה ח"ו זיי"ן עממין, וזהו פירוש מדרש הנעלם (זוהר לך דפ"ו ע"ב) העולם היה מתמוטט אמר הקב"ה הא אברהם זמן למיפק בעולמות, פי' מדת אהבה, הא ישמעאל זמן למיפק פי' אהבה רעה, ממילא כשחושב באהבה רעה מחיה את ישמעאל ועוד ט' שעמו, הא יצחק, פי' מדת יראה, הא עשו פי' רציחה, וכשחושב ביראה רעה ח"ו מחיה את עשו וט' שעמו.
 
 
 **And it was evening and it was morning, one day** (Genesis …)
@@ -2177,10 +2177,10 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/41:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/41:1)
 
 
-**ויהי ערב ויהי בוקר וגו'.**במדרש (רבתי פרשה ג) ויהי ערב אלו מעשיהם של רשעים, ויהי בוקר אלו מעשיהן של צריקים כו', ושמעתי ממורי זללה"ה שפירש בזה על פי ביאור משנה (דאבות פרק ה') ארבע מדות בנותני צדקה וכו', והקושיא מפורסמת איך הוא ארבע מדות, דמדה זו לא יתן ולא יתנו אחרים אינו מנותני צדקה, וכן ד' מדות בהולכי לבית המדרש וכו' קשה גם כן כנ"ל, וביאר לי שאלת חלום וכו' וביאר פסוק (תהילים קי״ט:נ״ט) חשבתי דרכי ואשיבה רגלי אל עדותיך, על פי מדרש ויהי ערב אלו מעשיהם של רשעים ויהי בוקר אלו מעשיהם של צדיקים וכו' ושם איתא ואיני יודע באיזה מהם חפץ כשהוא אומר וירא אלהים את האור כי טוב הוי במעשיהם של צדיקים חפץ יותר, והוא תמוה, וכי סלקא דעתך שחפץ במעשה רשעים, וביאר מה שקיבל מרבו כי דוד המלך עליו השלום היה במזל שלא עלו לו מחשבותיו כהוגן, והוא מצד מזל שבתאי המקבל מבינה וכו' לכך היה חושב בדרכיו הגשמיים וממילא היה בהיפוך וכו' וזהו שאמר חשבתי דרכי ואז ואשובה רגלי, ר"ל אשובה להרגיל בו אל עדותיך, והבן, והלבנה שהוא בסוד דוד מלך ישראל חי וקיים (ר"ה דכ"ה ע"א) אין לה אור מעצמה רק מה שמקבלת מן השמש כנודע לחכמי התכונה.
+**ויהי ערב ויהי בוקר וגו'.** במדרש (רבתי פרשה ג) ויהי ערב אלו מעשיהם של רשעים, ויהי בוקר אלו מעשיהן של צריקים כו', ושמעתי ממורי זללה"ה שפירש בזה על פי ביאור משנה (דאבות פרק ה') ארבע מדות בנותני צדקה וכו', והקושיא מפורסמת איך הוא ארבע מדות, דמדה זו לא יתן ולא יתנו אחרים אינו מנותני צדקה, וכן ד' מדות בהולכי לבית המדרש וכו' קשה גם כן כנ"ל, וביאר לי שאלת חלום וכו' וביאר פסוק (תהילים קי״ט:נ״ט) חשבתי דרכי ואשיבה רגלי אל עדותיך, על פי מדרש ויהי ערב אלו מעשיהם של רשעים ויהי בוקר אלו מעשיהם של צדיקים וכו' ושם איתא ואיני יודע באיזה מהם חפץ כשהוא אומר וירא אלהים את האור כי טוב הוי במעשיהם של צדיקים חפץ יותר, והוא תמוה, וכי סלקא דעתך שחפץ במעשה רשעים, וביאר מה שקיבל מרבו כי דוד המלך עליו השלום היה במזל שלא עלו לו מחשבותיו כהוגן, והוא מצד מזל שבתאי המקבל מבינה וכו' לכך היה חושב בדרכיו הגשמיים וממילא היה בהיפוך וכו' וזהו שאמר חשבתי דרכי ואז ואשובה רגלי, ר"ל אשובה להרגיל בו אל עדותיך, והבן, והלבנה שהוא בסוד דוד מלך ישראל חי וקיים (ר"ה דכ"ה ע"א) אין לה אור מעצמה רק מה שמקבלת מן השמש כנודע לחכמי התכונה.
 
 
-The Baal Shem Tov told me the answer he received via a dream-request, as well as explain the verse: “I considered my ways, and turned my feet to Your testimonies” (Psalms 119:59), and the Midrash on “And it was evening – these are the deeds of the wicked.” For how could G-d prefer the deeds of the wicked? He also explained what he received from his Rebbe, that King David had the *mazal¹⁵*that nothing ever came out as he planned right. This was due to the influence of *Shabtai*,¹⁶ that receives from Binah, etc. Therefore, he contemplated his actions, and inevitably, [knew that the truth] was opposite.¹⁷ Thus, he said: “I considered my ways, and then, I turned my feet (“*RaGLai*”) to Your testimonies.” That is, “I turned to accustom myself (“*l’haRGeL*”) in Your testimonies.” Understand this, for the moon is the mystery of “David, King of Israel, lives forever!”¹⁸ It has no light of its own, other than what it receives from the sun, as is known to astronomers.
+The Baal Shem Tov told me the answer he received via a dream-request, as well as explain the verse: “I considered my ways, and turned my feet to Your testimonies” (Psalms 119:59), and the Midrash on “And it was evening – these are the deeds of the wicked.” For how could G-d prefer the deeds of the wicked? He also explained what he received from his Rebbe, that King David had the *mazal¹⁵* that nothing ever came out as he planned right. This was due to the influence of *Shabtai*,¹⁶ that receives from Binah, etc. Therefore, he contemplated his actions, and inevitably, [knew that the truth] was opposite.¹⁷ Thus, he said: “I considered my ways, and then, I turned my feet (“*RaGLai*”) to Your testimonies.” That is, “I turned to accustom myself (“*l’haRGeL*”) in Your testimonies.” Understand this, for the moon is the mystery of “David, King of Israel, lives forever!”¹⁸ It has no light of its own, other than what it receives from the sun, as is known to astronomers.
 
 footnotes:
 ¹⁵ The fate. From the word mazalot, referring to the constellations.
@@ -2246,7 +2246,7 @@ footnotes:
 (נוצר חסד פ"ה אות י"ד).
 
 
-He doesn’t go and he doesn’t learn…</b>
+He doesn’t go and he doesn’t learn…
 Why is his counted among those who go to the study hall? The answer is that evil is what makes the good discernable. If there were no evil, the good would be indiscernable. “Like the advantage of light out of darkness.” Therefore, even the wicked person and the fool are called those who go to the study hall. For this fool serves a purpose for the wisdom. And the Baal Shem Tov said about this, that this almost gives evil enough power to ascend, since the world needs it. However, it says: “I will bring you down from there, says G-d” (Ovadiah 1:4). Amen!
 *Notzer Chesed*, chap. 5:14
 
@@ -2327,7 +2327,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/48:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/48:1)
 
 
-**ויאמר אלהים יהי רקיע וגו'.**כתיב (תהילים קי״ט:פ״ט) לעולם ה' דברך נצב בשמים, ופירש הבעל שם טוב זצוקללה"ה כי דברך שאמרת יהי רקיע בתוך המים וגו', תיבות ואותיות אלו, הן נצבות ועומדות לעולם בתוך רקיע השמים ומלובשות בתוך כל הרקיעים לעולם להחיותם, כדכתיב (ישעיהו מ׳:ח׳) ודבר אלהינו יקום לעולם, ודבריו חיים וקיימים לעד וכו' כי אילו היו האותיות מסתלקות כרגע ח"ו וחוזרות למקורן, היה כל השמים כאין ואפם ממש, והיה כלא היה כלל, וכמו קודם מאמר יהי רקיע ממש, וכן בכל הברואים שבכל העולמות עליונים ותחתונים, ואפילו ארץ הלזו הגשמיית בחינת דומם ממש, אילו היו מסתלקים ממנה כרגע ח"ו האותיות מעשרה מאמרות שבהן נבראת הארץ בששת ימי בראשית היתה חוזרת לאין ואפם ממש, כמו לפני ששת ימי בראשית ממש, וזהו שכתב האר"י זצוקללה"ה שגם בדומם ממש כמו אבנים ועפר יש בחינת נפש וחיות רוחניות, דהיינו בחינת התלבשות אותיות הדיבור מעשרה מאמרות, המחיות ומהוות את הדומם להיות יש, מאין ואפם שלפני ששת ימי בראשית, ואף שלא הוזכר שם אבן בעשרה מאמרות שבתורה, אף על פי כן נמשך חיות לאבן, על ידי צירופים וחלופי אותיות המתגלגלות ברל"א שערים פנים ואחור כמו שכתוב בספר יצירה (פרק ב' משנה ד') עד שמשתלשל מעשרה מאמרות ונמשך מהם צירוף שם אבן, והוא חיותו של האבן, וכן בכל הנבראים שבעולם, השמות שהם נקראים בהם בלשון הקודש, הן הן אותיות הדיבור המשתלשלות ממדרגה למררגה מעשרה מאמרות שבתורה על ידי חילופים ותמורות האותיות ברל"א שערים עד שמגיעות ומתלבשות באותו נברא להחיותו, לפי שאין פרטי הנבראים יכולים לקבל חיותם מעשרה מאמרות עצמן שבתורה, שהחיות הנמשך מהן עצמן, גדול מאוד מבחינת הנבראים הפרטיים, ואין בהם כח לקבל החיות אלא ע"י שיורד החיות ומשתלשל ממדרגה למדרגה פחותה ממנה על ידי חילופים ותמורות האותיות וגמטריאות, שהן חשבון האותיות, עד שיוכלו להתצמצם ולהתלבש, ולהתהוות ממנו נברא פרטי זה, וזה שמו אשר יקראו לו בלשון קודש, הוא כלי, להחיות המצומצם באותיות שם זה שנשתלשל מעשרה מאמרות שבתורה, שיש בהם כח וחיות לברוא יש מאין ולהחיות לעולם, דאורייתא וקודשא בריך הוא כולא חד:
+**ויאמר אלהים יהי רקיע וגו'.** כתיב (תהילים קי״ט:פ״ט) לעולם ה' דברך נצב בשמים, ופירש הבעל שם טוב זצוקללה"ה כי דברך שאמרת יהי רקיע בתוך המים וגו', תיבות ואותיות אלו, הן נצבות ועומדות לעולם בתוך רקיע השמים ומלובשות בתוך כל הרקיעים לעולם להחיותם, כדכתיב (ישעיהו מ׳:ח׳) ודבר אלהינו יקום לעולם, ודבריו חיים וקיימים לעד וכו' כי אילו היו האותיות מסתלקות כרגע ח"ו וחוזרות למקורן, היה כל השמים כאין ואפם ממש, והיה כלא היה כלל, וכמו קודם מאמר יהי רקיע ממש, וכן בכל הברואים שבכל העולמות עליונים ותחתונים, ואפילו ארץ הלזו הגשמיית בחינת דומם ממש, אילו היו מסתלקים ממנה כרגע ח"ו האותיות מעשרה מאמרות שבהן נבראת הארץ בששת ימי בראשית היתה חוזרת לאין ואפם ממש, כמו לפני ששת ימי בראשית ממש, וזהו שכתב האר"י זצוקללה"ה שגם בדומם ממש כמו אבנים ועפר יש בחינת נפש וחיות רוחניות, דהיינו בחינת התלבשות אותיות הדיבור מעשרה מאמרות, המחיות ומהוות את הדומם להיות יש, מאין ואפם שלפני ששת ימי בראשית, ואף שלא הוזכר שם אבן בעשרה מאמרות שבתורה, אף על פי כן נמשך חיות לאבן, על ידי צירופים וחלופי אותיות המתגלגלות ברל"א שערים פנים ואחור כמו שכתוב בספר יצירה (פרק ב' משנה ד') עד שמשתלשל מעשרה מאמרות ונמשך מהם צירוף שם אבן, והוא חיותו של האבן, וכן בכל הנבראים שבעולם, השמות שהם נקראים בהם בלשון הקודש, הן הן אותיות הדיבור המשתלשלות ממדרגה למררגה מעשרה מאמרות שבתורה על ידי חילופים ותמורות האותיות ברל"א שערים עד שמגיעות ומתלבשות באותו נברא להחיותו, לפי שאין פרטי הנבראים יכולים לקבל חיותם מעשרה מאמרות עצמן שבתורה, שהחיות הנמשך מהן עצמן, גדול מאוד מבחינת הנבראים הפרטיים, ואין בהם כח לקבל החיות אלא ע"י שיורד החיות ומשתלשל ממדרגה למדרגה פחותה ממנה על ידי חילופים ותמורות האותיות וגמטריאות, שהן חשבון האותיות, עד שיוכלו להתצמצם ולהתלבש, ולהתהוות ממנו נברא פרטי זה, וזה שמו אשר יקראו לו בלשון קודש, הוא כלי, להחיות המצומצם באותיות שם זה שנשתלשל מעשרה מאמרות שבתורה, שיש בהם כח וחיות לברוא יש מאין ולהחיות לעולם, דאורייתא וקודשא בריך הוא כולא חד:
 (ספר התניא בשער הייחוד והאמונה ע"ש).
 
 
@@ -2363,7 +2363,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/52:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/52:1)
 
 
-**ויהי מבדיל בין מים למים.**כי תכלית בריאת האדם בעולם הזה הוא בעסק לימוד התורה ועשיית המצוות כמו שכתוב בתיקונים תיקון מ' [וכן הוא בתיקון תלתין] ויהי מבדיל בין מים למים הכא רזא לאתעסקא באורייתא דבעל פה ולאפרשא בין איסור והיתר טומאה וטהרה וכו', וזה מן השכינה שנקרא הלכה איסור טמא ופסול וכו', אמנם כל אלו בבחינות ו' קצוות ז"א, שיש ימין ושמאל דהיינו חסדים בימין וגבורות בשמאל, מה שאין כן למעלה בג' ראשונות הכל אחדות אחד, ובזה ביאר מורי זלה"ה ש"ס (עירובין די"ג ע"ב, חגיגה ד"ג ע"ב) אף על פי שאלו אוסרין ואלו מתירין היינו בששה קצוות ז"א, אבל למעלה בבינה שנקרא אלהים חיים הכל אחדות אחד, וזהו שאמר אלו ואלו דברי אלהים חיים .
+**ויהי מבדיל בין מים למים.** כי תכלית בריאת האדם בעולם הזה הוא בעסק לימוד התורה ועשיית המצוות כמו שכתוב בתיקונים תיקון מ' [וכן הוא בתיקון תלתין] ויהי מבדיל בין מים למים הכא רזא לאתעסקא באורייתא דבעל פה ולאפרשא בין איסור והיתר טומאה וטהרה וכו', וזה מן השכינה שנקרא הלכה איסור טמא ופסול וכו', אמנם כל אלו בבחינות ו' קצוות ז"א, שיש ימין ושמאל דהיינו חסדים בימין וגבורות בשמאל, מה שאין כן למעלה בג' ראשונות הכל אחדות אחד, ובזה ביאר מורי זלה"ה ש"ס (עירובין די"ג ע"ב, חגיגה ד"ג ע"ב) אף על פי שאלו אוסרין ואלו מתירין היינו בששה קצוות ז"א, אבל למעלה בבינה שנקרא אלהים חיים הכל אחדות אחד, וזהו שאמר אלו ואלו דברי אלהים חיים .
 (בן פורת יוסף דס"ט ע"ג).
 
 
@@ -2390,7 +2390,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/55:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/55:1)
 
 
-**ויעש אלהים את הית הארץ למינה וגו'.**ופרש"י תקנן בצביונן, ובגמרא (חולין ד"ס ע"א) פירש רש"י לצביונם בדמות שבחרו להם ע"ש, והבעל שם טוב זללה"ה הקשה על זה דאם כן למה לא בחרה הארץ להיות בדמות שמים וכו', והוא בס' צפנת פענח פ' יתרו דס"ד ע"א, והעתקתי לקמן פ' האזינו בפסוק אני אמית ואחיה ע"ש באות ד':
+**ויעש אלהים את הית הארץ למינה וגו'.** ופרש"י תקנן בצביונן, ובגמרא (חולין ד"ס ע"א) פירש רש"י לצביונם בדמות שבחרו להם ע"ש, והבעל שם טוב זללה"ה הקשה על זה דאם כן למה לא בחרה הארץ להיות בדמות שמים וכו', והוא בס' צפנת פענח פ' יתרו דס"ד ע"א, והעתקתי לקמן פ' האזינו בפסוק אני אמית ואחיה ע"ש באות ד':
 
 
 ###### Ba'al Shem Tov, Bereshit 56:1
@@ -2398,7 +2398,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/56:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/56:1)
 
 
-**ויאמר אלהים נעשה אדם בצלמנו וגו'.**פירוש הפסוק נעשה אדם בצלמנו, למשל אדם שיש לו בן, אף שהבן עבר מכנגד פניו והלך מאתו, עם כל זה הצורה של הבן נחקקת במחשבת האב, אך מי שלא היה לו בן מעולם, לא שייך בו לומר שיהיה נחקק במחשבתו צורת הבן שיהיה לו אחר כך, כי עדיין לא ראה אותו ולא הכיר צודתו, זהו דרך בני אדם, אבל בהשם יתברך שייך לומר אף קודם שנבראו ישראל היה נחקק צורתם במחשבתו יתברך שמו, כי אצלו ית"ש העבר והעתיד אחד, וזהו שאמר נעשה אדם, ר"ל ישראל הנקרא אדם, בצלמנו, פירוש באותו צלם וצורה שהיה נחקק במחשבה, וזהו כדמותנו, ר"ל באותו דמיון שהיה במחשבה קדומה נעשה אדם עתה:
+**ויאמר אלהים נעשה אדם בצלמנו וגו'.** פירוש הפסוק נעשה אדם בצלמנו, למשל אדם שיש לו בן, אף שהבן עבר מכנגד פניו והלך מאתו, עם כל זה הצורה של הבן נחקקת במחשבת האב, אך מי שלא היה לו בן מעולם, לא שייך בו לומר שיהיה נחקק במחשבתו צורת הבן שיהיה לו אחר כך, כי עדיין לא ראה אותו ולא הכיר צודתו, זהו דרך בני אדם, אבל בהשם יתברך שייך לומר אף קודם שנבראו ישראל היה נחקק צורתם במחשבתו יתברך שמו, כי אצלו ית"ש העבר והעתיד אחד, וזהו שאמר נעשה אדם, ר"ל ישראל הנקרא אדם, בצלמנו, פירוש באותו צלם וצורה שהיה נחקק במחשבה, וזהו כדמותנו, ר"ל באותו דמיון שהיה במחשבה קדומה נעשה אדם עתה:
 (כתר ש"ט ח"ב דכ"ד ע"א, רמזי תורה פ' בראשית).
 
 
@@ -2407,7 +2407,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/57:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/57:1)
 
 
-**ויברא אלהים את האדם בצלמו וגו'.**עיקר האדם הוא הצלם דמות אדם שבו, וכדאיתא בזוהר הקדוש (פ' נח דע"א ע"א, וישב דקצ"א ע"א) כשחיה דורסת את האדם בוראי נדמה לה כבהמה, והלך ממנו דמות אדם מחמת העבירות שעשה, ואדם בגימטריא מ"ה, וזהו פירוש מה שאמרו חז"ל (חגיגה ד"ד ע"א) איזהו שוטה המאבד מה שנותנים לו, ר"ל צלם אדם גימטריא מה שנותנים לו מעולמות עליונים, ונקרא שוטה אם איבד זה מחמת שטות, כי (סוטה ד"ג ע"א) אין אדם עושה עבירה אלא אם כן נכנס בו רוח שטות:
+**ויברא אלהים את האדם בצלמו וגו'.** עיקר האדם הוא הצלם דמות אדם שבו, וכדאיתא בזוהר הקדוש (פ' נח דע"א ע"א, וישב דקצ"א ע"א) כשחיה דורסת את האדם בוראי נדמה לה כבהמה, והלך ממנו דמות אדם מחמת העבירות שעשה, ואדם בגימטריא מ"ה, וזהו פירוש מה שאמרו חז"ל (חגיגה ד"ד ע"א) איזהו שוטה המאבד מה שנותנים לו, ר"ל צלם אדם גימטריא מה שנותנים לו מעולמות עליונים, ונקרא שוטה אם איבד זה מחמת שטות, כי (סוטה ד"ג ע"א) אין אדם עושה עבירה אלא אם כן נכנס בו רוח שטות:
 (לקוטי אמרים ד"ב ע"ג).
 
 
@@ -2416,7 +2416,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/58:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/58:1)
 
 
-**ויברא אלהים את האדם בצלמו בצלם אלהים ברא אותו,**קבלתי ממורי שיש באדם עשר ספירות כי הוא עולם קטן, וכמו שכתב הראב"ד, כי מה שיש בעולמות עליונים הוא גם כן בשנה ובנפש האדם, וסימנך והר סיני עשן וכו' והיינו כי תיבת עשן הוא ר"ת עולם שנה נפש כידוע] יעו"ש, ומדרגה אחרונה שבאדם כגון צער ועוני ויסורין וכדומה זה נקרא מדת מלכות שהיא אמדה אחרונה כי רגליה יורדות מות, ונצח והוד שבאדם הם עמודי קיימין, שהאדם מאמין אמונת הבורא על אמיתותו, ומדת יסוד הוא כשיש לו תענוג בעבודת השם יתברך יותר מכל התענוגים, כי מבשרי אחזה שאבר המשגל הוא מבחר התענוגים, שהוא אחדות שנתחבר דכר ונוקבא, ומן הגשמיי יבין תענוג הרוחניי כשמדבק את עצמו באחדותו יתברך שמו שהוא שורש כל התענוגים וכו':
+**ויברא אלהים את האדם בצלמו בצלם אלהים ברא אותו,** קבלתי ממורי שיש באדם עשר ספירות כי הוא עולם קטן, וכמו שכתב הראב"ד, כי מה שיש בעולמות עליונים הוא גם כן בשנה ובנפש האדם, וסימנך והר סיני עשן וכו' והיינו כי תיבת עשן הוא ר"ת עולם שנה נפש כידוע] יעו"ש, ומדרגה אחרונה שבאדם כגון צער ועוני ויסורין וכדומה זה נקרא מדת מלכות שהיא אמדה אחרונה כי רגליה יורדות מות, ונצח והוד שבאדם הם עמודי קיימין, שהאדם מאמין אמונת הבורא על אמיתותו, ומדת יסוד הוא כשיש לו תענוג בעבודת השם יתברך יותר מכל התענוגים, כי מבשרי אחזה שאבר המשגל הוא מבחר התענוגים, שהוא אחדות שנתחבר דכר ונוקבא, ומן הגשמיי יבין תענוג הרוחניי כשמדבק את עצמו באחדותו יתברך שמו שהוא שורש כל התענוגים וכו':
 (תוי"י לך לך די"ט ע"א)
 
 
@@ -2578,7 +2578,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/76:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/76:1)
 
 
-**ויברא אלהים את האדם בצלמו בצלם אלהים ברא אותו,**שמעתי ממורי זלה"ה בשם רבינו סעדיה גאון, כי עיקר בריאת האדם בעולם הזה לשבר מדות רעות שלו הטבעיות וכו':
+**ויברא אלהים את האדם בצלמו בצלם אלהים ברא אותו,** שמעתי ממורי זלה"ה בשם רבינו סעדיה גאון, כי עיקר בריאת האדם בעולם הזה לשבר מדות רעות שלו הטבעיות וכו':
 (צפנת פענת דכ"ז ע"ב).
 
 
@@ -2587,7 +2587,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/77:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/77:1)
 
 
-**ויאמר להם אלהים פרו ורבו וגו'.**ענין פריה ורביה בלימוד תורה מבואר בפ' ואתחנן אות ס"א ע"ש:
+**ויאמר להם אלהים פרו ורבו וגו'.** ענין פריה ורביה בלימוד תורה מבואר בפ' ואתחנן אות ס"א ע"ש:
 
 
 ###### Ba'al Shem Tov, Bereshit 78:1
@@ -2595,7 +2595,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/78:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/78:1)
 
 
-**וירא אלהים את כל אשר עשה והנה טוב מאוד וגו'.**יש לתמוה מה שכתוב בתורה והנה טוב מאוד וכתיב כמה פעמים כי טוב במעשה בראשית, ובמשנה תורה כתיב (בפ' נצבים) ראה נתתי לפניך את החיים ואת הטוב ואת המות ואת הרע, מהיכן בא הרע, אבל אין לפרש כמו שאנו אומרים רע ממש, אלא הרע הוא גם כן טוב רק שהוא מדרגה תחתונה מטוב הגמור, וזה רמוז בזוהר (עיין זוהר בראשית דמ"ט ע"ב) מלעיל ומלרע, וזהו כשפועלים טוב אז הרע גם כן נעשה טוב, אבל כשח"ו חוטאים אז נעשה רע ממש, למשל המטאטא שמכבדין בו הבית הוא עשוי לפנות את הבית, והוא טוב קצת, אבל הוא במדרגה תחתונה, ועל כל פנים טוב הוא, וכשצריך להכות בו את התינוק כשהוא חוטא, אז המכבד ההוא נעשה רע גמור, ומכין בו את התינוק:
+**וירא אלהים את כל אשר עשה והנה טוב מאוד וגו'.** יש לתמוה מה שכתוב בתורה והנה טוב מאוד וכתיב כמה פעמים כי טוב במעשה בראשית, ובמשנה תורה כתיב (בפ' נצבים) ראה נתתי לפניך את החיים ואת הטוב ואת המות ואת הרע, מהיכן בא הרע, אבל אין לפרש כמו שאנו אומרים רע ממש, אלא הרע הוא גם כן טוב רק שהוא מדרגה תחתונה מטוב הגמור, וזה רמוז בזוהר (עיין זוהר בראשית דמ"ט ע"ב) מלעיל ומלרע, וזהו כשפועלים טוב אז הרע גם כן נעשה טוב, אבל כשח"ו חוטאים אז נעשה רע ממש, למשל המטאטא שמכבדין בו הבית הוא עשוי לפנות את הבית, והוא טוב קצת, אבל הוא במדרגה תחתונה, ועל כל פנים טוב הוא, וכשצריך להכות בו את התינוק כשהוא חוטא, אז המכבד ההוא נעשה רע גמור, ומכין בו את התינוק:
 (צוואות הריב"ש דט"ז ע"ב, וכ"ה בס' אור תורה)
 
 
@@ -2631,7 +2631,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/82:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/82:1)
 
 
-**ויכלו השמים והארץ וכל צבאם וגו'.**סוד השבת, ובזוהר (יתרו דפ"ח ע"ב) מאי שבת שמא דקודשא בריך הוא, ואמרו רבותינו ז"ל (הובא ברש"י) בא שבת בא מנוחה, פי' כי הקב"ה נקרא מנוחה שאין שייך בו תנועה, כי תנועה לא שייך כי אם בדבר שהוא בזמן ובמקום אבל הקב"ה הוא אין סוף ואינו נעתק ממקום למקום וגם אינו בגדר זמן, וענין השבת הוא שמתגלה השורש והענפים חושקים אליו, פי' שיום השבת הוא יום קדוש שמאיר ומתגלה בהירות מקדוש, שהוא הש"י, קדוש הקדושים, ומאיר על הברואים, פי' כי ענין רוחניות של הכל הוא מה שנאצל במחשבה הקדומה, וזה חיות של הכל, ואחר כך, כשנברא הכל בפועל על ידי השתלשלות, אף על פי כן אותו הרוחניות נשאר למעלה נעלם בשרשו, והחיות שבברואים היה קטן מאוד, שנצמצם לשיוכל להתלבש בגופניות, ואחר שנגמר הכל ביום ו', אילו היה העולם נשאר בזה הבריאה לא היה יכול להתקיים, לזאת אחר גמר כל מעשי בראשית, הבהיק השם יתברך בהירות מבריאה הנעלמת, דהיינו ממה שהיו הברואים במחשבתו הויה רוחניות מאוד, והבהיק זיו הדרו מסוף העולם ועד סופו בכל מעשה בראשית, והעיקר בהאדם, שהוא מבחר הברואים, הבהיק השם יתברך אליו בהירות משרשו הנעלם שבמחשבת השם יתברך ב"ה.
+**ויכלו השמים והארץ וכל צבאם וגו'.** סוד השבת, ובזוהר (יתרו דפ"ח ע"ב) מאי שבת שמא דקודשא בריך הוא, ואמרו רבותינו ז"ל (הובא ברש"י) בא שבת בא מנוחה, פי' כי הקב"ה נקרא מנוחה שאין שייך בו תנועה, כי תנועה לא שייך כי אם בדבר שהוא בזמן ובמקום אבל הקב"ה הוא אין סוף ואינו נעתק ממקום למקום וגם אינו בגדר זמן, וענין השבת הוא שמתגלה השורש והענפים חושקים אליו, פי' שיום השבת הוא יום קדוש שמאיר ומתגלה בהירות מקדוש, שהוא הש"י, קדוש הקדושים, ומאיר על הברואים, פי' כי ענין רוחניות של הכל הוא מה שנאצל במחשבה הקדומה, וזה חיות של הכל, ואחר כך, כשנברא הכל בפועל על ידי השתלשלות, אף על פי כן אותו הרוחניות נשאר למעלה נעלם בשרשו, והחיות שבברואים היה קטן מאוד, שנצמצם לשיוכל להתלבש בגופניות, ואחר שנגמר הכל ביום ו', אילו היה העולם נשאר בזה הבריאה לא היה יכול להתקיים, לזאת אחר גמר כל מעשי בראשית, הבהיק השם יתברך בהירות מבריאה הנעלמת, דהיינו ממה שהיו הברואים במחשבתו הויה רוחניות מאוד, והבהיק זיו הדרו מסוף העולם ועד סופו בכל מעשה בראשית, והעיקר בהאדם, שהוא מבחר הברואים, הבהיק השם יתברך אליו בהירות משרשו הנעלם שבמחשבת השם יתברך ב"ה.
 
 
 ###### Ba'al Shem Tov, Bereshit 82:2
@@ -2674,7 +2674,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/85:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/85:1)
 
 
-**ויברך אלהים את יום השביעי ויקדש אותו וגו'.**במדרש (רבתי פרשה י"א סי' ד') ברכו במטעמים כו', שמעתי בשם מורי טעם לענג החומר בשבת הוא מצוה, שעל ידי זה יוכל הצורה לשמוח יותר בדבקות השם יתברך, והוא על פי משל לבן מלך שבא לו כתב מאביו בהיותו בשביה וכו' ודפח"ח:
+**ויברך אלהים את יום השביעי ויקדש אותו וגו'.** במדרש (רבתי פרשה י"א סי' ד') ברכו במטעמים כו', שמעתי בשם מורי טעם לענג החומר בשבת הוא מצוה, שעל ידי זה יוכל הצורה לשמוח יותר בדבקות השם יתברך, והוא על פי משל לבן מלך שבא לו כתב מאביו בהיותו בשביה וכו' ודפח"ח:
 (תו"יי בא דמ"ט ע"ג).
 
 
@@ -2701,7 +2701,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/88:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/88:1)
 
 
-**אלה תולדות השמים והארץ בהבראם וגו'**איתא בגמרא (מנחות דכ"ט ע"ב) העולם הזה נברא בה', ופירש הבעל שם ע"ה, כי העולם הזה מתנהג בחמשה דברים, צער, וקבלת צער, ותפילה, וישועה, והודיה, ופירש הרב לפי סדר הגבורות מתתא לעילא, כי הצער נמשך מהו"ד שהוא קו שמאל נמשך מהגבורה, (איכה א' י"ג) כל היום דוה, וקבלת הצער שהוא מקבל באהבה, שהוא מבין שהכל בחסדו יתברך שמו, כי דרכו להיטיב, ואהבה גימטריא אחד, נמצא מקשר עצמו באחדות והוא נצח"יי, אם כן זאת הקבלה נגד מידה שניה, ותפילה היא התחברות, והוא קו האמצעי המחבר שני הקצוות לאחד והוא קו הרחמי"ם, אם כן זו התפילה נגד מידה השלישית, וישועה הוא מצד הגבורה, כמה דתימא (תהילים כ׳:ז׳) בגבורות ישע ימינו, כי הישועה הוא מצד הסכמת הגבורה, כי התחלת הדין הוא מצד הגבורה ואחר כך כשנמתק הגבורות נמשך הישועה, אם כן ממילא הישועה מצד הגבור"ה, והודיה היא מצד החסד שעשה עמו הקדוש ברוך הוא, אם כן הודיה היא מצד החס"ד.
+**אלה תולדות השמים והארץ בהבראם וגו'** איתא בגמרא (מנחות דכ"ט ע"ב) העולם הזה נברא בה', ופירש הבעל שם ע"ה, כי העולם הזה מתנהג בחמשה דברים, צער, וקבלת צער, ותפילה, וישועה, והודיה, ופירש הרב לפי סדר הגבורות מתתא לעילא, כי הצער נמשך מהו"ד שהוא קו שמאל נמשך מהגבורה, (איכה א' י"ג) כל היום דוה, וקבלת הצער שהוא מקבל באהבה, שהוא מבין שהכל בחסדו יתברך שמו, כי דרכו להיטיב, ואהבה גימטריא אחד, נמצא מקשר עצמו באחדות והוא נצח"יי, אם כן זאת הקבלה נגד מידה שניה, ותפילה היא התחברות, והוא קו האמצעי המחבר שני הקצוות לאחד והוא קו הרחמי"ם, אם כן זו התפילה נגד מידה השלישית, וישועה הוא מצד הגבורה, כמה דתימא (תהילים כ׳:ז׳) בגבורות ישע ימינו, כי הישועה הוא מצד הסכמת הגבורה, כי התחלת הדין הוא מצד הגבורה ואחר כך כשנמתק הגבורות נמשך הישועה, אם כן ממילא הישועה מצד הגבור"ה, והודיה היא מצד החסד שעשה עמו הקדוש ברוך הוא, אם כן הודיה היא מצד החס"ד.
 
 
 ###### Ba'al Shem Tov, Bereshit 88:2
@@ -2735,7 +2735,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/90:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/90:1)
 
 
-**אלה תולדות השמים והארץ בהבראם ביום עשות ה' אלהים ארץ ושמים.**כשם שנבראו העולמות, שנבראו בשם הוי"ה אלהים, כך כאשר מזכיר האדם דברי קדושה צריך להיות בדחילו ורחימו, שהוא הוי"ה אלהים:
+**אלה תולדות השמים והארץ בהבראם ביום עשות ה' אלהים ארץ ושמים.** כשם שנבראו העולמות, שנבראו בשם הוי"ה אלהים, כך כאשר מזכיר האדם דברי קדושה צריך להיות בדחילו ורחימו, שהוא הוי"ה אלהים:
 (כתר שם טוב ח"ב ד"ג ע"ב, לקוטי אמרים ד"ג ע"ג).
 
 
@@ -2744,7 +2744,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/91:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/91:1)
 
 
-**ויפח באפיו נשמת היים וגו'**כבר ידוע שהמחשבה נקרא ראשית שהוא בחכמה, וממנו נשתלשלו ונאצלו ונבראו כל העולמות עד העשיה ועולם התחתון ואדם התחתון, כי הוא היה עיקר כוונת הבריאה כנודע, וכולם נבראו על ידי צירופי הכ"ב אתוון דאוריתא, הנכללים בעשרה מאמרות שנבראו העולמות, ומההבל שהוא קודם לאמירה ודיבור, מזה נמשך לכל העולמות חיותם וחיות האדם התחתון, וזאת נקרא רוח, ויפח באפיו נשמת חיים, כי כל הנופח מעצמותו הוא נופח (עיין לשון הרמב"ן ז"ל בפ' בראשית בפסוק ויפח באפיו נשמת חיים), גם כאן נמשך ובאה אל האדם רוח חיים באמצעות העולמות, ולכך כאשר קלקלו דור המבול נאמר לא ידון רוחי באדם לעולם, שהוא ההבל והרוח הנזכר, הנמשך לעולם בשביל האדם, לעולם, ואחר כך כאשר קבלו ישראל את התורה חזר הדבר כמו קודם החטא, ונמשך לאומה ישראלית לבדם רוח חים הבא מכ"ב אתוון של התורה שקבלו , ואפשר שזהו כוונת הפסוק (ישעיהו מ"ו) מגיד מראשית אחרית, מגיד שהוא לשון המשכה, מראשית, כלומר המשיך מראשית שהוא המחשבה הנקרא ראשית ממנה נמשך ההבל והרוח והחיות לכל העולמות עד אחרית כל הנבראים והיצורים והנעשים, שהוא תכלית כל הנבראים, ויפח באפיו באמצעות העליונים והנה אמרו רז"ל (מנחות דכ"ט ע"ב) כי ביה ה' צור עולמים בב' אותיות צייר העולמות, עולם הזה ועולם הבא כו', הנה הגם שיש עולמות עד אין קץ ומספר, עם כל זה רבותינו ז"ל אמרו דרך כלל העולם הזה והעולם הבא, ובב' אלו נכללו כל העולמות, ואפשר לפרש רמז הנ"ל בזה הפסוק (תהילים קל"ה) כי יעקב בחר לו יה ישראל לסגולתו, פי' אחר שקבלו בני יעקב התורה ותקנו הדבר כמו שהיה מקודם החטא, אז בחר בהם הקב"ה, ויפח באפיו, בכל איש הישראלי, רוח חיים, הבאה באמצעות העולמות הנבראים על ידי שני אותיות י"ה, והם ב' אותיות אלו יראה ואהבה כידוע:
+**ויפח באפיו נשמת היים וגו'** כבר ידוע שהמחשבה נקרא ראשית שהוא בחכמה, וממנו נשתלשלו ונאצלו ונבראו כל העולמות עד העשיה ועולם התחתון ואדם התחתון, כי הוא היה עיקר כוונת הבריאה כנודע, וכולם נבראו על ידי צירופי הכ"ב אתוון דאוריתא, הנכללים בעשרה מאמרות שנבראו העולמות, ומההבל שהוא קודם לאמירה ודיבור, מזה נמשך לכל העולמות חיותם וחיות האדם התחתון, וזאת נקרא רוח, ויפח באפיו נשמת חיים, כי כל הנופח מעצמותו הוא נופח (עיין לשון הרמב"ן ז"ל בפ' בראשית בפסוק ויפח באפיו נשמת חיים), גם כאן נמשך ובאה אל האדם רוח חיים באמצעות העולמות, ולכך כאשר קלקלו דור המבול נאמר לא ידון רוחי באדם לעולם, שהוא ההבל והרוח הנזכר, הנמשך לעולם בשביל האדם, לעולם, ואחר כך כאשר קבלו ישראל את התורה חזר הדבר כמו קודם החטא, ונמשך לאומה ישראלית לבדם רוח חים הבא מכ"ב אתוון של התורה שקבלו , ואפשר שזהו כוונת הפסוק (ישעיהו מ"ו) מגיד מראשית אחרית, מגיד שהוא לשון המשכה, מראשית, כלומר המשיך מראשית שהוא המחשבה הנקרא ראשית ממנה נמשך ההבל והרוח והחיות לכל העולמות עד אחרית כל הנבראים והיצורים והנעשים, שהוא תכלית כל הנבראים, ויפח באפיו באמצעות העליונים והנה אמרו רז"ל (מנחות דכ"ט ע"ב) כי ביה ה' צור עולמים בב' אותיות צייר העולמות, עולם הזה ועולם הבא כו', הנה הגם שיש עולמות עד אין קץ ומספר, עם כל זה רבותינו ז"ל אמרו דרך כלל העולם הזה והעולם הבא, ובב' אלו נכללו כל העולמות, ואפשר לפרש רמז הנ"ל בזה הפסוק (תהילים קל"ה) כי יעקב בחר לו יה ישראל לסגולתו, פי' אחר שקבלו בני יעקב התורה ותקנו הדבר כמו שהיה מקודם החטא, אז בחר בהם הקב"ה, ויפח באפיו, בכל איש הישראלי, רוח חיים, הבאה באמצעות העולמות הנבראים על ידי שני אותיות י"ה, והם ב' אותיות אלו יראה ואהבה כידוע:
 (לקוטים יקרים די"א סוף ע"ג).
 
 
@@ -2762,7 +2762,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/93:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/93:1)
 
 
-**ויהי האדם לנפש היה.**ותרגם אונקלוס לרוח ממללא, כתב הבעל שם טוב זצללה"ה, כי ענין רוח האדם בקרבו, וחיות שלו, הוא כח הדיבור אשר בקרבו, וכמו שאמר הכתוב ויפח באפיו נשמת חיים ויהי האדם לנפש חיה, ומתרגמינן לרוח ממללא, ולפי זה כשאדם מדבר דיבורים, אזי הדיבורים ההם הן הן חיותו, והוא מוציא חיות שלו באותן הדיבורים, רק לפי שחיות האדם דבוק תמיד בשרשו, לכן הדיבורים ההם בעצמם, ממשיכים עליו משורש, חיות חדש, ועל ידי זה הוא חי תמיד, אף שבכל דיבור יוצא חיותו מקרבו, רק שכל דיבור עצמו מביא לו חיות חדש:
+**ויהי האדם לנפש היה.** ותרגם אונקלוס לרוח ממללא, כתב הבעל שם טוב זצללה"ה, כי ענין רוח האדם בקרבו, וחיות שלו, הוא כח הדיבור אשר בקרבו, וכמו שאמר הכתוב ויפח באפיו נשמת חיים ויהי האדם לנפש חיה, ומתרגמינן לרוח ממללא, ולפי זה כשאדם מדבר דיבורים, אזי הדיבורים ההם הן הן חיותו, והוא מוציא חיות שלו באותן הדיבורים, רק לפי שחיות האדם דבוק תמיד בשרשו, לכן הדיבורים ההם בעצמם, ממשיכים עליו משורש, חיות חדש, ועל ידי זה הוא חי תמיד, אף שבכל דיבור יוצא חיותו מקרבו, רק שכל דיבור עצמו מביא לו חיות חדש:
 (ערבי נחל פ' וישלח)
 
 
@@ -2916,7 +2916,7 @@ Zohar Chai, Hakdamah p. 1a
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/104:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/104:1)
 
 
-**דע כלל גדול.**כי כל דיבור, קודם שמנענעים אותו בחמשה מוצאות הפה, צריך להיות תחלה במחשבה שלו, והוא בהעלם גדול מאוד, כי אין יכולים לדבר רק מהאותיות שהיו תחלה במחשבתו, כי גם כל מה שאדם מחשב במחשבתו הוא על ידי צירופי אותיות:
+**דע כלל גדול.** כי כל דיבור, קודם שמנענעים אותו בחמשה מוצאות הפה, צריך להיות תחלה במחשבה שלו, והוא בהעלם גדול מאוד, כי אין יכולים לדבר רק מהאותיות שהיו תחלה במחשבתו, כי גם כל מה שאדם מחשב במחשבתו הוא על ידי צירופי אותיות:
 (ליקוטים יקרים די"ז ע"ג, ועיין לעיל בהגה כ"ט, ובפ' וישב אות ג' ושם בהגה).
 
 
@@ -3090,7 +3090,7 @@ Why do arrogant sinners speak contentiously and falsely about wise men? It is be
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/117:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/117:1)
 
 
-**ויטע ה' אלהים גן בעדן מקדם וישם שם את האדם וגו',**ש"מ [נראה שהוא ר"ת שמעתי ממורי] כי אף על פי דאין מקדא יוצא מידי פשוטו, ששם אותו הקדוש ברוך הוא בגן עדן שבארץ, אף על פי כן פירש בזוהר הקדוש (תיקוני הזוהר סוף תיקון כ"א) כי גן רומז לג"ן סדרים שבתורה, ולפי הזוהר הכי פירושו, ויטע ה' אלהים גן, פי' הג"ן סדרים שבתורה הוא, בעדן מקדם, פי' גם הקדוש ברוך הוא שהוא קדמונו של עולם היה לו עדן ותענוג ושעשועים מזאת התורה שקדמה לעולם כמו שכתוב (משלי ח׳:ל׳) ואהיה אצלו אמון ואהיה שעשועים יום יום, ופירשו חז"ל (ב"ר פ"ח סי' ב') אלפים שנה קודם שנברא העולם נבראת התורה, וישם שם את האדם אשר יצר, פירוש, הקדוש ברוך הוא היה מלמדו תורה, כמו שנאמר לעבדה ולשמרה ופירשו (זוהר בראשית דכ"ז ע"א) לעבדה זו מצות עשה ולשמרה זו מצות לא תעשה, ויצו ה' אלהים על האדם לאמר, פי' אמר לו ולמדו האיך יהיה שמיעתו בתורה ולימודו, כי האומר דברי תורה יש לו לומר דברים שילמוד השומע מהם עצה וחכמה והשגה איך לעבוד את השם יתברך, והשומע דברי תורה [לא יכוין להבחין ולומר] זה הפשט היה טוב וזה הפשט לא היה טוב כל כך, שנמצא הולך מאת הלימוד בלי שום לימוד ליראת השם יתברך, כי אם [להבחין] בין טוב ורע, ועל זה התורה חוגרת שק ואומרת עשאוני ככינור שמנגן בו בבית משתאות, וזהו שאמר הקב"ה לאדם הראשון, ויצו ה' אלהים על האדם לאמור מכל עץ הגן, פי' מכל שאותן פרשיות שבתורה שאלמדך אכל תאכל, היינו שתראה שיהיה לך לאכילת הנפש, לרעבון הנפש השוקקה לעבודתו יתברך שמו, כמו שכתוב (ירמיהו ט״ו:ט״ז) נמצאו דבריך וכו' וכתיב (יחזקאל ג׳:ב׳) ויאכילני את המגילה כו', אבל, ומעץ הדעת טוב ורע, פי' שתשים דעתך לזה לבד לומר זה הוא פשט טוב מה שאין כן פשט זה אינו טוב, זה לא תאכל ממנו כי ביום אכלך ממנו מות תמות, פי' תתקשר באילנא דמותא, כי אין זה אלא מפיתוי היצר הנחש ר"ל הן בלימוד והן בשומע:
+**ויטע ה' אלהים גן בעדן מקדם וישם שם את האדם וגו',** ש"מ [נראה שהוא ר"ת שמעתי ממורי] כי אף על פי דאין מקדא יוצא מידי פשוטו, ששם אותו הקדוש ברוך הוא בגן עדן שבארץ, אף על פי כן פירש בזוהר הקדוש (תיקוני הזוהר סוף תיקון כ"א) כי גן רומז לג"ן סדרים שבתורה, ולפי הזוהר הכי פירושו, ויטע ה' אלהים גן, פי' הג"ן סדרים שבתורה הוא, בעדן מקדם, פי' גם הקדוש ברוך הוא שהוא קדמונו של עולם היה לו עדן ותענוג ושעשועים מזאת התורה שקדמה לעולם כמו שכתוב (משלי ח׳:ל׳) ואהיה אצלו אמון ואהיה שעשועים יום יום, ופירשו חז"ל (ב"ר פ"ח סי' ב') אלפים שנה קודם שנברא העולם נבראת התורה, וישם שם את האדם אשר יצר, פירוש, הקדוש ברוך הוא היה מלמדו תורה, כמו שנאמר לעבדה ולשמרה ופירשו (זוהר בראשית דכ"ז ע"א) לעבדה זו מצות עשה ולשמרה זו מצות לא תעשה, ויצו ה' אלהים על האדם לאמר, פי' אמר לו ולמדו האיך יהיה שמיעתו בתורה ולימודו, כי האומר דברי תורה יש לו לומר דברים שילמוד השומע מהם עצה וחכמה והשגה איך לעבוד את השם יתברך, והשומע דברי תורה [לא יכוין להבחין ולומר] זה הפשט היה טוב וזה הפשט לא היה טוב כל כך, שנמצא הולך מאת הלימוד בלי שום לימוד ליראת השם יתברך, כי אם [להבחין] בין טוב ורע, ועל זה התורה חוגרת שק ואומרת עשאוני ככינור שמנגן בו בבית משתאות, וזהו שאמר הקב"ה לאדם הראשון, ויצו ה' אלהים על האדם לאמור מכל עץ הגן, פי' מכל שאותן פרשיות שבתורה שאלמדך אכל תאכל, היינו שתראה שיהיה לך לאכילת הנפש, לרעבון הנפש השוקקה לעבודתו יתברך שמו, כמו שכתוב (ירמיהו ט״ו:ט״ז) נמצאו דבריך וכו' וכתיב (יחזקאל ג׳:ב׳) ויאכילני את המגילה כו', אבל, ומעץ הדעת טוב ורע, פי' שתשים דעתך לזה לבד לומר זה הוא פשט טוב מה שאין כן פשט זה אינו טוב, זה לא תאכל ממנו כי ביום אכלך ממנו מות תמות, פי' תתקשר באילנא דמותא, כי אין זה אלא מפיתוי היצר הנחש ר"ל הן בלימוד והן בשומע:
 (כתר שם טוב ח"ב ד"ו ע"ג).
 
 
@@ -3099,7 +3099,7 @@ Why do arrogant sinners speak contentiously and falsely about wise men? It is be
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/118:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/118:1)
 
 
-**כל עץ נחמד למראה וטוב למאכל.**עיין לקמן פ' מצורע בהגה י"ח מה שהעתקתי מצוואת הריב"ש ד"ב ע"ב:
+**כל עץ נחמד למראה וטוב למאכל.** עיין לקמן פ' מצורע בהגה י"ח מה שהעתקתי מצוואת הריב"ש ד"ב ע"ב:
 
 
 ###### Ba'al Shem Tov, Bereshit 119:1
@@ -3107,7 +3107,7 @@ Why do arrogant sinners speak contentiously and falsely about wise men? It is be
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/119:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/119:1)
 
 
-**ועץ החיים בתוך הגן ועץ הדעת טוב ורע.**עיין לקמן פ' נח בעמוד התפלה אות ק' שזהו מפריד השכל מן הדיבורים ע"ש מה שהעתקתי מספר לקוטים יקרים ד"ה ע"ד
+**ועץ החיים בתוך הגן ועץ הדעת טוב ורע.** עיין לקמן פ' נח בעמוד התפלה אות ק' שזהו מפריד השכל מן הדיבורים ע"ש מה שהעתקתי מספר לקוטים יקרים ד"ה ע"ד
 
 
 ###### Ba'al Shem Tov, Bereshit 120:1
@@ -3115,7 +3115,7 @@ Why do arrogant sinners speak contentiously and falsely about wise men? It is be
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/120:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/120:1)
 
 
-**ויצו ה' אלהים על האדם לאמר.**ובגמרא (סנהדרין דנ"ו ע"א) דרשו מכאן שבע מצוות בני נח, שמעתי בשם ר"י בעל שם טוב, בשבע מצוות שנצטוו בני נח, יש ערבות לישראל בעד האומות:
+**ויצו ה' אלהים על האדם לאמר.** ובגמרא (סנהדרין דנ"ו ע"א) דרשו מכאן שבע מצוות בני נח, שמעתי בשם ר"י בעל שם טוב, בשבע מצוות שנצטוו בני נח, יש ערבות לישראל בעד האומות:
 (רב ייבי פ' וישב)
 
 
@@ -3124,7 +3124,7 @@ Why do arrogant sinners speak contentiously and falsely about wise men? It is be
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/121:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/121:1)
 
 
-**לא טוב היות האדם לבדו אעשה לו עזר כנגדו.**שמעתי מהרבני הוותיק מוהר"ן פירוש על דברי הרב [הבעל שם טוב] ז"ל שיכוון בכל דיבור הכנעה והבדלה והמתקה דמעל"ד, שיצא ממדת הגבורה שלא ללמד חוב על בני עולם, רק שיכנס ברחמים וילמד זכות על כולם, גם שיראה דבר כעירות מחבירו, ידגיש שהוא לטובתו, שיבחין בעצמו שיש לו שמץ מנהו, וישוב בתשובה ממנה גם במחשבה, וזהו טובתו, שאילו היה יחיד היה סובר שהוא חסיד, מה שאין כן עתה, ונ"ל שזהו פירוש לא טוב היות האדם לבדו מטעם זה, רק אעשה לו עזר מן כנגדו, שיבחין שיש בו שמץ מנהו, והבן, ולכך אם על ידי שכן רע מבלבל תפלתו או תורתו או שאר ביטול, יתן [לב להבין] שהוא לטובתו, שלא היה בכוונה ישרה ושלחו לו ביטול זה להרגיש, ויתחזק יותר, ישמע חכם ויוסיף לקח: והעיקר שיתן לב להבין שהשם יתברך בכל מקום ובכל עסקיו, אם כן גם בסיפורי דברים יוכל להרגיש ענייני הבורא יתברך שמו, כמו בלימודו ותפלתו:
+**לא טוב היות האדם לבדו אעשה לו עזר כנגדו.** שמעתי מהרבני הוותיק מוהר"ן פירוש על דברי הרב [הבעל שם טוב] ז"ל שיכוון בכל דיבור הכנעה והבדלה והמתקה דמעל"ד, שיצא ממדת הגבורה שלא ללמד חוב על בני עולם, רק שיכנס ברחמים וילמד זכות על כולם, גם שיראה דבר כעירות מחבירו, ידגיש שהוא לטובתו, שיבחין בעצמו שיש לו שמץ מנהו, וישוב בתשובה ממנה גם במחשבה, וזהו טובתו, שאילו היה יחיד היה סובר שהוא חסיד, מה שאין כן עתה, ונ"ל שזהו פירוש לא טוב היות האדם לבדו מטעם זה, רק אעשה לו עזר מן כנגדו, שיבחין שיש בו שמץ מנהו, והבן, ולכך אם על ידי שכן רע מבלבל תפלתו או תורתו או שאר ביטול, יתן [לב להבין] שהוא לטובתו, שלא היה בכוונה ישרה ושלחו לו ביטול זה להרגיש, ויתחזק יותר, ישמע חכם ויוסיף לקח: והעיקר שיתן לב להבין שהשם יתברך בכל מקום ובכל עסקיו, אם כן גם בסיפורי דברים יוכל להרגיש ענייני הבורא יתברך שמו, כמו בלימודו ותפלתו:
 (תוי"י בסופו דר"ט ע"ב).
 
 
@@ -3225,7 +3225,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/131:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/131:1)
 
 
-**וכל אשר יקרא לו האדם נפש היה הוא שמו.**שמעתי ממורי כמו שתפיסת הגוף הוא בגשמיי שאוחז בגופו, כך תפיסת הנשמה הוא על ידי קריאת שמו, גם בישן ניעור משינתו בקראו שמו:
+**וכל אשר יקרא לו האדם נפש היה הוא שמו.** שמעתי ממורי כמו שתפיסת הגוף הוא בגשמיי שאוחז בגופו, כך תפיסת הנשמה הוא על ידי קריאת שמו, גם בישן ניעור משינתו בקראו שמו:
 (תוי"י שמות דמ"ב ע"ד).
 
 
@@ -3270,7 +3270,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/136:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/136:1)
 
 
-**ויקרא האדם שמות לכל הבהמה ולעוף השמים ולכל חית השדה,**ידוע לנו ממרן הבעל שם טוב ששם אדם הוא עצם החיות, וכל הבהמות ועופות וחיות לפי ערך ניצוצי אותיות התורה כך שמו, והוא נשרש בשר שלו עד עדי עד והבן, ועיין בתיקונים (תיקון נ"ז) שקרא אדם שמות כל חיות הקודש, ולפי שרשו בספירות כך שמו:
+**ויקרא האדם שמות לכל הבהמה ולעוף השמים ולכל חית השדה,** ידוע לנו ממרן הבעל שם טוב ששם אדם הוא עצם החיות, וכל הבהמות ועופות וחיות לפי ערך ניצוצי אותיות התורה כך שמו, והוא נשרש בשר שלו עד עדי עד והבן, ועיין בתיקונים (תיקון נ"ז) שקרא אדם שמות כל חיות הקודש, ולפי שרשו בספירות כך שמו:
 (היכל הברכה בראשית דנ"ד ע"א).
 
 
@@ -3279,7 +3279,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/137:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/137:1)
 
 
-**ותתן נם לאשה עמה ויאכל.**קבלה ביד הצדיקים שהבעל שם טוב ז"ל היה מאותן הנשמות שנסתלקו וברחו קודם חטא עץ הדעת, ולא טעמו מעץ הדעת כלל, וענין הסתלקות הנשמות קודם חטא עץ הדעת, נמצא בספר שער הגלגולים ע"ש:
+**ותתן נם לאשה עמה ויאכל.** קבלה ביד הצדיקים שהבעל שם טוב ז"ל היה מאותן הנשמות שנסתלקו וברחו קודם חטא עץ הדעת, ולא טעמו מעץ הדעת כלל, וענין הסתלקות הנשמות קודם חטא עץ הדעת, נמצא בספר שער הגלגולים ע"ש:
 (בית אהרן ברמזי אבות ממהר"א ז"ל).
 
 
@@ -3288,7 +3288,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/138:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/138:1)
 
 
-**ויאמר לו איכה.**ובגמרא (סנהדרין דל"ת ע"ב) דרשו שהיה מין וכופר בעיקר ע"ש, ובתיקונים איתא (זוהר בהר בר"מ דקי"א ע"ב) כי שלשה אבות תקנו חטא אדם הראשון מה שחטא בעבודה זרה וגילוי עריות ושפיכות דמים, שהוא סוד פגו בג' קוין, ולפי מה ששמעתי בשם מורי, חטא עבודה זרה תיקן אברהם שהוא קן אמצעי, יעקב תיקן גילוי עריות שהוא קן ימין בסוד (בפ' קדושים) ואיש אשר יקח את אחותו חסד הוא, ואל תתמה איך אברהם תיקן קו אמצעי ולא קו החסד שהוא מידתו, כי זהו סוד שאמרו חכמינו ז"ל (תולדות רבתי פס"ג סי' ב') יעקב אשר פדה את אברהם (ישעיהו כ״ט:כ״ב) יעקב פדה את אברהם מכבשן האש, שהוא על דרך הנזכר, כי בו כלול הכל שנקרא איש תם יושב אוהלים, כתרגומו גבר שלים, רז"ש אנכי ה' אלהיך שבו נכלל כל תרי"ג מצוות וזהו (תהילים ק״ד:כ״ד) כולם בחכמה עשית רק החסד שבו כלול ת"ת, ע"ש:
+**ויאמר לו איכה.** ובגמרא (סנהדרין דל"ת ע"ב) דרשו שהיה מין וכופר בעיקר ע"ש, ובתיקונים איתא (זוהר בהר בר"מ דקי"א ע"ב) כי שלשה אבות תקנו חטא אדם הראשון מה שחטא בעבודה זרה וגילוי עריות ושפיכות דמים, שהוא סוד פגו בג' קוין, ולפי מה ששמעתי בשם מורי, חטא עבודה זרה תיקן אברהם שהוא קן אמצעי, יעקב תיקן גילוי עריות שהוא קן ימין בסוד (בפ' קדושים) ואיש אשר יקח את אחותו חסד הוא, ואל תתמה איך אברהם תיקן קו אמצעי ולא קו החסד שהוא מידתו, כי זהו סוד שאמרו חכמינו ז"ל (תולדות רבתי פס"ג סי' ב') יעקב אשר פדה את אברהם (ישעיהו כ״ט:כ״ב) יעקב פדה את אברהם מכבשן האש, שהוא על דרך הנזכר, כי בו כלול הכל שנקרא איש תם יושב אוהלים, כתרגומו גבר שלים, רז"ש אנכי ה' אלהיך שבו נכלל כל תרי"ג מצוות וזהו (תהילים ק״ד:כ״ד) כולם בחכמה עשית רק החסד שבו כלול ת"ת, ע"ש:
 (תוי"י פ' שלח דקמ"ט ע"א).
 
 
@@ -3297,7 +3297,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/139:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/139:1)
 
 
-**ואת להט החרב המתהפכת לשמור את דרך עץ החיים.**יש להט החרב המתהפכת לשמור את דרך עץ החיים שכשאדם רוצה לדבק מחשבותיו בעולמות העליונים, בבורא יתברך שמו, אין מניחין אותן הקליפות, ואף על פי שאינו יכול, ידחוק עצמו בכל כחו פעמים הרבה בתפלה, אזי ידבק עצמו בהבורא יתברך שמו ויכנוס בעולמות העליונים, ויחזיק עצמו באמונה, שיאמין שמלא כל הארץ כבודו, וזהו בהיותו בעולם העליון באמונה שלימה, דכתיב (חבקוק ב׳:ד׳) וצדיק באמונתו יחיה:
+**ואת להט החרב המתהפכת לשמור את דרך עץ החיים.** יש להט החרב המתהפכת לשמור את דרך עץ החיים שכשאדם רוצה לדבק מחשבותיו בעולמות העליונים, בבורא יתברך שמו, אין מניחין אותן הקליפות, ואף על פי שאינו יכול, ידחוק עצמו בכל כחו פעמים הרבה בתפלה, אזי ידבק עצמו בהבורא יתברך שמו ויכנוס בעולמות העליונים, ויחזיק עצמו באמונה, שיאמין שמלא כל הארץ כבודו, וזהו בהיותו בעולם העליון באמונה שלימה, דכתיב (חבקוק ב׳:ד׳) וצדיק באמונתו יחיה:
 (צוואת הריב"ש ד"ז ע"א).
 
 
@@ -3306,7 +3306,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/140:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/140:1)
 
 
-**הלא אם תיטיב שאת ואם לא תיטיב לפתה הטאת רובץ וגו',**בשם הבעל שם טוב הקדוש זכותו יגן עלינו, האדם צריך להיות תמיד בדרך הממוצע, לא בהתנשאות ולא בשפלות ח"ו, וזהו, אם תיטיב שאת, כשטוב לו יש לו התנשאות, ואם לא תיטיב יש לו שפלות, ולפתח חטאת רובץ, אבל כל זה לא טוב, רק, נע ונד תהיה בארץ, שתמדי יהיה לא בהתנשאות ולא בשפלות ועצבות, רק פעם כך ופעם כך, והיינו אם יבא לו בתנשאות יכריע את עצמו לצד השני, ואם ירגיש שיבא לו עצבות יכריע את עצמו להיפוך.
+**הלא אם תיטיב שאת ואם לא תיטיב לפתה הטאת רובץ וגו',** בשם הבעל שם טוב הקדוש זכותו יגן עלינו, האדם צריך להיות תמיד בדרך הממוצע, לא בהתנשאות ולא בשפלות ח"ו, וזהו, אם תיטיב שאת, כשטוב לו יש לו התנשאות, ואם לא תיטיב יש לו שפלות, ולפתח חטאת רובץ, אבל כל זה לא טוב, רק, נע ונד תהיה בארץ, שתמדי יהיה לא בהתנשאות ולא בשפלות ועצבות, רק פעם כך ופעם כך, והיינו אם יבא לו בתנשאות יכריע את עצמו לצד השני, ואם ירגיש שיבא לו עצבות יכריע את עצמו להיפוך.
 
 
 ###### Ba'al Shem Tov, Bereshit 140:2
@@ -3323,7 +3323,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/141:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/141:1)
 
 
-**ואליך תשוקתו ואתה תמשל בו.**משל ששמעתי, שהיה מלך אחד על כמה וכמה מדינות קרובים ורחוקים, ולמקצת הימים רצה לעמוד על ענין בני המדינה אם הם עובדים אותו באמת, ושלח אחד מעבדיו וכסות ולשון שינה, כאילו הוא מלך הרוצה להלחם עם מלך זה, ויש שעמדו להלחם נגדו, ויש שאמרו מה לנו להלחם, אי מר מלכא אנא עבדא וכו'. עד שבא זה למדינה אחת שהיו חכמים גדולים, וחקרו הענין, איך אפשר שיהי דבר זה כפשוטו, מכמה טעמים, וודאי שהוא שליח המלך לנסות לבני אדם אם ימדדו במלך, לכך יצאו לקראתו ואמרו לו הדברים, והוטב בעיניו על חכמתם, ופנה לדדכו.
+**ואליך תשוקתו ואתה תמשל בו.** משל ששמעתי, שהיה מלך אחד על כמה וכמה מדינות קרובים ורחוקים, ולמקצת הימים רצה לעמוד על ענין בני המדינה אם הם עובדים אותו באמת, ושלח אחד מעבדיו וכסות ולשון שינה, כאילו הוא מלך הרוצה להלחם עם מלך זה, ויש שעמדו להלחם נגדו, ויש שאמרו מה לנו להלחם, אי מר מלכא אנא עבדא וכו'. עד שבא זה למדינה אחת שהיו חכמים גדולים, וחקרו הענין, איך אפשר שיהי דבר זה כפשוטו, מכמה טעמים, וודאי שהוא שליח המלך לנסות לבני אדם אם ימדדו במלך, לכך יצאו לקראתו ואמרו לו הדברים, והוטב בעיניו על חכמתם, ופנה לדדכו.
 
 
 ###### Ba'al Shem Tov, Bereshit 141:2
@@ -3525,7 +3525,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/159:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/159:1)
 
 
-**איזהו חכם הלומד מכל אדם**(אבות פ"ד) גם מיצר הרע, כרבי מאיר שנקרא חכם (הוריות די"ג ע"ב) תוכו אכל וקליפתו זרק (חגיגה דט"ו ע"ב) וכו' ונמשך לו יתרון אור מחושך של עצמו, ומכל שכן שיש יתרון אור מחושך של זולתו וכו':
+**איזהו חכם הלומד מכל אדם** (אבות פ"ד) גם מיצר הרע, כרבי מאיר שנקרא חכם (הוריות די"ג ע"ב) תוכו אכל וקליפתו זרק (חגיגה דט"ו ע"ב) וכו' ונמשך לו יתרון אור מחושך של עצמו, ומכל שכן שיש יתרון אור מחושך של זולתו וכו':
 (צפנת פענח דפ"ג ע"א)
 
 
@@ -3543,7 +3543,7 @@ We learned "a person sees all defects, except (chutz) their own defects" (M. Neg
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/161:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/161:1)
 
 
-**איזה חכם הלומד מכל אדם.**גם מיצר הרע ואז נעשה גם היצר הרע יצר טוב, וזהו שאמרו איזה גבור הכובש את יצרו, ולא הרגו רק כובשו תחת ידו לעבוד בו עבודת ה':
+**איזה חכם הלומד מכל אדם.** גם מיצר הרע ואז נעשה גם היצר הרע יצר טוב, וזהו שאמרו איזה גבור הכובש את יצרו, ולא הרגו רק כובשו תחת ידו לעבוד בו עבודת ה':
 (צפנת פענח די"א ע"ג)
 
 
@@ -3619,7 +3619,7 @@ The great principle is that there are sparks of holiness within all things in th
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/169:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/169:1)
 
 
-**ויהי אדם שלשים ומאת שנה וגו'.**[הנה רבותינו ז"ל רמזו בפסוק זה ענין תענית כדאיתא בגמ' (עירובין די"ח ע"ב) היה ר' מאיר אומר אדם הראשון חסיד גדול היה כיון שראה שנקנסה מיתה על ידו ישב בתענית מאה ושלשים שנה וכו', לכן ראיתי לנכון להעתיק כאן אצל פסוק זה כל ענייני תענית שמצאתי על שם הבעל שם טוב ז"ל].
+**ויהי אדם שלשים ומאת שנה וגו'.** [הנה רבותינו ז"ל רמזו בפסוק זה ענין תענית כדאיתא בגמ' (עירובין די"ח ע"ב) היה ר' מאיר אומר אדם הראשון חסיד גדול היה כיון שראה שנקנסה מיתה על ידו ישב בתענית מאה ושלשים שנה וכו', לכן ראיתי לנכון להעתיק כאן אצל פסוק זה כל ענייני תענית שמצאתי על שם הבעל שם טוב ז"ל].
 
 
 ###### Ba'al Shem Tov, Bereshit 169:2
@@ -3749,7 +3749,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/179:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/179:1)
 
 
-**ויתהלך חנוך את האלהים וגו'.**אמרו רבותינו ז"ל (הובא בילקוט ראובני בשס עשרה מאמרות) חנוך תופר מנעלים היה ועל כל תפירה ותפירה היה מייחד קודשא בריך הוא ושכינתיה ע"ש, שמעתי בשם מורי פירוש הפסוק (קהלת ט׳:י׳) כל אשר תמצא ידך לעשות בכחך עשה כי אין בשאול דעת וחשבון כו', הוא כך, דהמחשבה נקרא אין סוף **הוי"ה**, והמעשה הוא **אדני**, וכאשר מחבר המעשה עם המחשבה, בעת עשיית המעשה, נקרא יחוד קודשא בריך הוא ושכינתיה, וזהו שאמר כל אשר תמצא ידך לעשות בכח"ך עשה, רצונו לומר כי המחשבה נקרא חכמה כח מה ותעשה המעשה בכחך שהוא המחשבה לחבר שניהם שהוא יחוד קודשא בריך הוא ושכינתיה כי אין בשאול וכו', ותיבת אין משמש למעלה ולמטה, ורצה לומר, שאם אינך מאמין בזה ותסתפק בזה, אז אין בשאול דעת וחשבון וכו', ודפח"ח:
+**ויתהלך חנוך את האלהים וגו'.** אמרו רבותינו ז"ל (הובא בילקוט ראובני בשס עשרה מאמרות) חנוך תופר מנעלים היה ועל כל תפירה ותפירה היה מייחד קודשא בריך הוא ושכינתיה ע"ש, שמעתי בשם מורי פירוש הפסוק (קהלת ט׳:י׳) כל אשר תמצא ידך לעשות בכחך עשה כי אין בשאול דעת וחשבון כו', הוא כך, דהמחשבה נקרא אין סוף **הוי"ה**, והמעשה הוא **אדני**, וכאשר מחבר המעשה עם המחשבה, בעת עשיית המעשה, נקרא יחוד קודשא בריך הוא ושכינתיה, וזהו שאמר כל אשר תמצא ידך לעשות בכח"ך עשה, רצונו לומר כי המחשבה נקרא חכמה כח מה ותעשה המעשה בכחך שהוא המחשבה לחבר שניהם שהוא יחוד קודשא בריך הוא ושכינתיה כי אין בשאול וכו', ותיבת אין משמש למעלה ולמטה, ורצה לומר, שאם אינך מאמין בזה ותסתפק בזה, אז אין בשאול דעת וחשבון וכו', ודפח"ח:
 (תוי"י פ' וירא ד"ב ע"א)
 
 
@@ -3803,7 +3803,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/185:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/185:1)
 
 
-**בכל דרכיך דעהו**(משלי ג׳:ו׳) זהו כלל גדול דעהו לשון חיבור ה' עם ו' בכל מעשיו אפילו בדברים גשמיים שעושה, צריך שתהיה עבודה לצורך גבוה לבד, ולא לכוונת דבר אחר, אפילו המעט מן המעט לא תהיה לכוונת עצמו, רק כולו לשם שמים:
+**בכל דרכיך דעהו** (משלי ג׳:ו׳) זהו כלל גדול דעהו לשון חיבור ה' עם ו' בכל מעשיו אפילו בדברים גשמיים שעושה, צריך שתהיה עבודה לצורך גבוה לבד, ולא לכוונת דבר אחר, אפילו המעט מן המעט לא תהיה לכוונת עצמו, רק כולו לשם שמים:
 (צוואת הריב"ש די"ב ע"א)
 
 
@@ -3812,7 +3812,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/186:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/186:1)
 
 
-**בכל דרכיך דעהו.**שיתן הדעת בכל דרכיו, שהוא דבר נפלא, כמו ששמעתי ממורי דברים פרטיים בזה, איך יתן הדעת בכל דבר הגשמיי, גם כן, להעלותו ולקשרו ולחבר את האוהל להיות אחד, אמן נצח סלה ועד, ודי בזה:
+**בכל דרכיך דעהו.** שיתן הדעת בכל דרכיו, שהוא דבר נפלא, כמו ששמעתי ממורי דברים פרטיים בזה, איך יתן הדעת בכל דבר הגשמיי, גם כן, להעלותו ולקשרו ולחבר את האוהל להיות אחד, אמן נצח סלה ועד, ודי בזה:
 (תוי"י פ' וארא דמ"ד ע"ב)
 
 
@@ -3821,7 +3821,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/187:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/187:1)
 
 
-**יודע צדיק נפש בהמתו.**(משלי י״ב:י׳) פירוש אפילו הנפש [הבהמיית] הוא מחבר לעבודת הבורא יתברך שמו, ומלת יודע הוא לשון התחברות:
+**יודע צדיק נפש בהמתו.** (משלי י״ב:י׳) פירוש אפילו הנפש [הבהמיית] הוא מחבר לעבודת הבורא יתברך שמו, ומלת יודע הוא לשון התחברות:
 (צוואת הריב"ש די"ב ע"א)
 
 
@@ -3830,7 +3830,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/188:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/188:1)
 
 
-**כל ערום יעשה בדעת.**(משלי י״ג:ט״ז) פירוש, מי שהוא חכם יעשה אפילו משא ומתן שלו בדעת, וכסיל, אפילו הוא פרנס או ראש, אולת הוא:
+**כל ערום יעשה בדעת.** (משלי י״ג:ט״ז) פירוש, מי שהוא חכם יעשה אפילו משא ומתן שלו בדעת, וכסיל, אפילו הוא פרנס או ראש, אולת הוא:
 (צוואת הריב"ש די"ב ע"א, ועיין לקמן פ' עקב בהגה מ"ג)
 
 
@@ -3839,7 +3839,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/189:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bereshit/r/189:1)
 
 
-**מלא כל הארץ כבודו.**(ישעיהו ו׳:ג׳) ואין דבר גדול או קטן נפרד ממנו, כי הוא המצוי בכל המציאות כולם, ולכך יכול האדם השלם לייחד יחודים עליונים אפילו במעשיו הגשמיים, הן מאכל ומשתה ומשגל, ומשא ומתן ודבריו הגשמייס שבינו לבין חבירו, כאשר קבלתי מחכם אחד שאמר סוד כריעות **ו** לגבי **ה** שהגדול נכנע לקטן כדי להגביהו וכו', וכבוד ה' הסתר דבר, וזה שכתוב (משלי ג׳:ו׳) בכל דרכיך דעה"ו כמו (וידע אדם את חוה) [והאדם ידע את חוה אשתו] שהוא יחוד וזווג.
+**מלא כל הארץ כבודו.** (ישעיהו ו׳:ג׳) ואין דבר גדול או קטן נפרד ממנו, כי הוא המצוי בכל המציאות כולם, ולכך יכול האדם השלם לייחד יחודים עליונים אפילו במעשיו הגשמיים, הן מאכל ומשתה ומשגל, ומשא ומתן ודבריו הגשמייס שבינו לבין חבירו, כאשר קבלתי מחכם אחד שאמר סוד כריעות **ו** לגבי **ה** שהגדול נכנע לקטן כדי להגביהו וכו', וכבוד ה' הסתר דבר, וזה שכתוב (משלי ג׳:ו׳) בכל דרכיך דעה"ו כמו (וידע אדם את חוה) [והאדם ידע את חוה אשתו] שהוא יחוד וזווג.
 
 
 ###### Ba'al Shem Tov, Bereshit 189:2
@@ -3862,7 +3862,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/1:1)
 
 
-**אלה תולדות נח נח איש צדיק וגו'.**מבואר לעיל פ' בראשית אות ס"א שמעתי ממורי שאדם נקרא צדיק בסוד (משלי י׳:כ״ה) צדיק יסוד עולם כשיש לו תענוג גדול בעבודת השם יתברך כי מבשרי אחזה אלוה וכו' עיי"ש.
+**אלה תולדות נח נח איש צדיק וגו'.** מבואר לעיל פ' בראשית אות ס"א שמעתי ממורי שאדם נקרא צדיק בסוד (משלי י׳:כ״ה) צדיק יסוד עולם כשיש לו תענוג גדול בעבודת השם יתברך כי מבשרי אחזה אלוה וכו' עיי"ש.
 
 
 **These are the generations of Noah: Noah was a righteous man, faultless in his generation…** (Genesis 6:9)
@@ -4004,7 +4004,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/7:1)
 
 
-**את האלהים התהלך נח.**וברש"י נח היה צריך סעד לתמכו אבל אברהם היה מתחזק בצדקו מאליו עכ"ל, שמעתי אומרים בשם המקובל איש אלהים הישיש בעל שם **ר' ישראל ממעזיבוז** זצלה"ה ששאל לו איש אחד מאנשיו, מה זה שלפעמים כשהיה אדם דבוק בדבקות הבורא, ויודע איניש בנפשיה שקרוב הוא אליו יתברך שמו, ובאמצע הדבקות נמצא לפעמים שהוא נפסק ורחוק מהבורא יתברך, כי גם זה יכול האדם לידע בנפשו כי הוא רחוק מהמקום ברוך הוא.
+**את האלהים התהלך נח.** וברש"י נח היה צריך סעד לתמכו אבל אברהם היה מתחזק בצדקו מאליו עכ"ל, שמעתי אומרים בשם המקובל איש אלהים הישיש בעל שם **ר' ישראל ממעזיבוז** זצלה"ה ששאל לו איש אחד מאנשיו, מה זה שלפעמים כשהיה אדם דבוק בדבקות הבורא, ויודע איניש בנפשיה שקרוב הוא אליו יתברך שמו, ובאמצע הדבקות נמצא לפעמים שהוא נפסק ורחוק מהבורא יתברך, כי גם זה יכול האדם לידע בנפשו כי הוא רחוק מהמקום ברוך הוא.
 
 
 **These are the chronicles of Noah. Noah was a righteous man, faultless in his generation; Noah walked with God.** (Genesis 6:9)
@@ -4034,7 +4034,7 @@ This is how G-d relates to His creatures. When a person is aflame with spiritual
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/8:1)
 
 
-**הבעל שם טוב**אמר הוא ינהגנו עלמות, משל לאב המלמד לבנו הקטן לילך, כשהולך הקטן ב' או ג' פסיעות לקראת אביו מרחיק אביו את עצמו ממנו כדי שילך יותר, ואחר כך כשהולך יותר מרחיק אביו את עצמו עוד כדי שילך יותר, ועל דרך זה נקרא השם יתברך אל מסתתר, שכשהצדיק עובד את השם יתברך נדמה לו שאינו עדיין בשלימות ושהוא רחוק מהשם יתברך, כדי שיתקרב הצדיק יותר, וזהו הוא ינהגנו עלמות שזה השם יתברך מסתתר שנקרא הוא זהו כדי שינהגנו עלמות כהדין עולמיא כדי שיתקרב בכל פעם יותר, עד כאן דבריו הקדושים:
+**הבעל שם טוב** אמר הוא ינהגנו עלמות, משל לאב המלמד לבנו הקטן לילך, כשהולך הקטן ב' או ג' פסיעות לקראת אביו מרחיק אביו את עצמו ממנו כדי שילך יותר, ואחר כך כשהולך יותר מרחיק אביו את עצמו עוד כדי שילך יותר, ועל דרך זה נקרא השם יתברך אל מסתתר, שכשהצדיק עובד את השם יתברך נדמה לו שאינו עדיין בשלימות ושהוא רחוק מהשם יתברך, כדי שיתקרב הצדיק יותר, וזהו הוא ינהגנו עלמות שזה השם יתברך מסתתר שנקרא הוא זהו כדי שינהגנו עלמות כהדין עולמיא כדי שיתקרב בכל פעם יותר, עד כאן דבריו הקדושים:
 (קדושת לוי פ' שמות)
 
 
@@ -4101,7 +4101,7 @@ Constant pleasure becomes second nature, and is no longer pleasurable. Therefore
 
 
 **The living creatures ran and returned.** (Ezekiel 1:14)
-Everything desires to return and cling to its source. The soul constantly longs to cleave to its source Above, through its desire for Torah and serving G-d. However, if it were to burn constantly, it would be annihilated, as it was prior the World of Rectification. This is the mystery of *Kivrot HaTa’avah*,⁴ as is written in the sefer*Brit Menucha*. It is also the inner meaning of: “And the windows of heaven were opened” (Genesis 7:11).⁵
+Everything desires to return and cling to its source. The soul constantly longs to cleave to its source Above, through its desire for Torah and serving G-d. However, if it were to burn constantly, it would be annihilated, as it was prior the World of Rectification. This is the mystery of *Kivrot HaTa’avah*,⁴ as is written in the sefer *Brit Menucha*. It is also the inner meaning of: “And the windows of heaven were opened” (Genesis 7:11).⁵
 Thus, G-d saw to it that we must devote time to the needs of the body, eating, drinking, and working a little for our livelihood – even a person with few needs. By ceasing from serving G-d during these times, the soul rests and the power of intellect renews itself so that it can serve G-d again.
 *Tzafnah Paneach*, p. 33b, 85d, 89a
 
@@ -4129,7 +4129,7 @@ This refers to the illumination that a person experiences when he first sets out
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/15:1)
 
 
-**עמוד התפלה**
+**עמוד התפלה** 
 טו. צהר תעשה לתבה ואל אמה תכלנה מלמעלה וגו', ריב"ש ע"ה אמר, צהר תעשה לתבה, שתהיה התבה [שאדם מדבר בתורה ובתפלה] מצהיר, כי יש בכל אות עולמות ונשמות ואלהות, ועולים ומתקשרים ומתייחדים זה עם זה, עם אלהות, ואחד כך מתייחדים ומתקשרים יחד האותיות ונעשה תיבה, ואחד כך מתייחדים ייחודים אמיתיים באלהות, וצריך האדם לכלול נשמתו בכל בחינה ובחינה מהנזכר ואז מתייחדים כל העולמות כאחד ועולים ונעשה שמחה ותענוג גדול עד אין שיעור, וזהו תחתיים שניים ושלישיים וכו', דהיינו עולמות ונשמות ואלהות, תלת עלמין אית ליה וכו', (זוהר פ' שלח דקנ"ט ע"א) וצריך לשמוע בכל תבה מה שאומר, שהשכינה עולם הדיבור (זוהר פינחס דר"ל ע"א) מדברת והוא שושבינא לה, צהר, שתצא בבהירות, ולעשות נחת רוח ליוצרו, וצריך אמונה גדולה לזה, דהשכינה נקראת אמונת אמן (זוהר ויקרא דט"ז ע"ב) ובלא אמונה נקרא ח"ו (משלי ט״ז:כ״ח) נרגן מפריד אלוף, ואל אמה תכלנה מלמעלה, היינו אמא, או יש לומר אחר שיצא התבה מפיו אין צריך לזכור אותה להלן, והענין שלא יראה שהולכת למקום גבוה, דוגמא שאין יכול לראות בשמש, וזהו תכלנה מלמעלה, ובמה אתה יכול לעשות כן, בא אתה וכל ביתך אל התבה היינו בכל גופך וכחותיך תבא אל התבה:
 (צוואת הריב"ש ד"ח ע"ב, ובס' אור התורה).
 
@@ -4174,7 +4174,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/17:1)
 
 
-**צהר תעשה לתבה וגו'.**האיר אדוני אבי זקיני **[הבעל שם טוב]** נ"ע, תבה מרומז על מלה, שהוא נקרא תיבה, וזהו מה שאמר צוהר תעשה לתבה, ואמר הוא ז"ל שתראה להאיר התבה היוצא מפיך וכו', תחתים שנים ושלישים תעשה, יש לומר כאן מרומז מה ששמעתי מן אא"ז נ"ע כי בכל דיבור ודיבור יש עולמות נשמות ואלהות, וזהו שמרמז כאן אצל התבה, ותיבה הוא פירוש דיבור וזהו תחתיים היינו עולמות שהוא מדרגה תחתונה, שניים הוא לשון משנה אותיות נשמה, והיינו נשמות, ושלישים היינו אלהות, על שם הכתוב (בפ' בשלח) ושלישים על כלו, שהוא על ידי שהוא מושל ומנהיג את הכל, וכל אלה, תעשיה, היינו התבה והדיבור שתוציא מפיך יהיה בכוונה זו, ובאמונה שלימה, שיש בכל דיבור תחתיים שניים ושלישים, והם עולמות ונשמות ואלהות כנ"ל, והבן:
+**צהר תעשה לתבה וגו'.** האיר אדוני אבי זקיני **[הבעל שם טוב]** נ"ע, תבה מרומז על מלה, שהוא נקרא תיבה, וזהו מה שאמר צוהר תעשה לתבה, ואמר הוא ז"ל שתראה להאיר התבה היוצא מפיך וכו', תחתים שנים ושלישים תעשה, יש לומר כאן מרומז מה ששמעתי מן אא"ז נ"ע כי בכל דיבור ודיבור יש עולמות נשמות ואלהות, וזהו שמרמז כאן אצל התבה, ותיבה הוא פירוש דיבור וזהו תחתיים היינו עולמות שהוא מדרגה תחתונה, שניים הוא לשון משנה אותיות נשמה, והיינו נשמות, ושלישים היינו אלהות, על שם הכתוב (בפ' בשלח) ושלישים על כלו, שהוא על ידי שהוא מושל ומנהיג את הכל, וכל אלה, תעשיה, היינו התבה והדיבור שתוציא מפיך יהיה בכוונה זו, ובאמונה שלימה, שיש בכל דיבור תחתיים שניים ושלישים, והם עולמות ונשמות ואלהות כנ"ל, והבן:
 (דגל מחנה אפרים נח, ובפ' שלח).
 
 
@@ -4244,7 +4244,7 @@ My grandfather of blessed memory explained the secret of the verse (Genesis 6:16
 
 
 You must actually ask the letters [of prayer] themselves to help you – that is, the secret Divinity within them. It should help you speak the words with true and selfless intent. This sweetens all the Severities in their root.
-*Degel Machane Ephraim*,*BeShalach*
+*Degel Machane Ephraim*, *BeShalach*
 
 
 ###### Ba'al Shem Tov, Noach 23:1
@@ -4298,7 +4298,7 @@ footnotes:
 
 
 When a person prays with the mystical intentions, he can only use those intentions that he knows. But when he recites each word with great passion, all the mystical intentions are included in his words automatically. For every letter is a complete world, and when you say the words with great emotion, you arouse those worlds above. Therefore, a person should pray with great attachment and fervor, which will definitely have a great effect in the upper worlds, because every letter makes its mark above.
-*Tzava’as HaRivash*14b
+*Tzava’as HaRivash* 14b
 
 
 ###### Ba'al Shem Tov, Noach 27:1
@@ -4401,7 +4401,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/33:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/33:1)
 
 
-**צדק לפניו יהלך וישם לדרך פעמיו**(תהלים פ"ה) רצה לומד דרך מוסר, כי יש בני אדם שהולכים לדבר מצוה להתפלל או כיוצא, ובאמצע הדרך עומדין לדבר עם בני אדם, אף שעושה אחר כך המצוה מכל מקום עבירה הוא בידו שלא הלך בזריזות והעונש שלו לאחר פטירתו הוא גם כן מדה כנגד מדה, לפי הידוע מכמה ספרים, שמעבירים אותו על הנהר על מעבר קצר מאוד, וזה נחשב לו יסורים קשים מאוד, כי יש לו פחד ורעדה והוא צריך לרוץ מהרה מאוד, כי זהו פעולה כשהמעבר צר, לעבור מהרה, והנה באמצע הדרך והמעבר שולח לו הקדוש ברוך הוא את המלאך לעכבו, והוא אותו המלאך שנברא מאותה מצוה והיה לו לאותו מלאך צער, כי במחשבתו שחישב בביתו לילך לדבר מצוה נברא נשמה למלאך, ובעשיית המצוה נברא הגוף, ובשביל ששהה לברוא אותו הגוף מחמת שעמד לדבר עם בני אדם, על כן בא זה המלאך גם כן באמצע המעבר לעכבו, כדי שלא יוכל לרוץ ויצטער מהפחד, וזהו צדק לפניו יהלך וכו', לפי פשוטו כל המצוות הולכים לפני האדם אחר פטירתו, אך שיראה בשעת הליכתו שהולך לדבר מצוה או לבית הכנסת להתפלל שילך בזריזות ולא בעצלות, כדי שישם לדרך פעמיו ואל יעכבהו במעבר הנהר:
+**צדק לפניו יהלך וישם לדרך פעמיו** (תהלים פ"ה) רצה לומד דרך מוסר, כי יש בני אדם שהולכים לדבר מצוה להתפלל או כיוצא, ובאמצע הדרך עומדין לדבר עם בני אדם, אף שעושה אחר כך המצוה מכל מקום עבירה הוא בידו שלא הלך בזריזות והעונש שלו לאחר פטירתו הוא גם כן מדה כנגד מדה, לפי הידוע מכמה ספרים, שמעבירים אותו על הנהר על מעבר קצר מאוד, וזה נחשב לו יסורים קשים מאוד, כי יש לו פחד ורעדה והוא צריך לרוץ מהרה מאוד, כי זהו פעולה כשהמעבר צר, לעבור מהרה, והנה באמצע הדרך והמעבר שולח לו הקדוש ברוך הוא את המלאך לעכבו, והוא אותו המלאך שנברא מאותה מצוה והיה לו לאותו מלאך צער, כי במחשבתו שחישב בביתו לילך לדבר מצוה נברא נשמה למלאך, ובעשיית המצוה נברא הגוף, ובשביל ששהה לברוא אותו הגוף מחמת שעמד לדבר עם בני אדם, על כן בא זה המלאך גם כן באמצע המעבר לעכבו, כדי שלא יוכל לרוץ ויצטער מהפחד, וזהו צדק לפניו יהלך וכו', לפי פשוטו כל המצוות הולכים לפני האדם אחר פטירתו, אך שיראה בשעת הליכתו שהולך לדבר מצוה או לבית הכנסת להתפלל שילך בזריזות ולא בעצלות, כדי שישם לדרך פעמיו ואל יעכבהו במעבר הנהר:
 (צוואת הריב"ש די"ד ע"א)
 
 
@@ -4419,7 +4419,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/34:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/34:1)
 
 
-**ולך ה' החסד כי אתה תשלם לאיש כמעשהו**(תהילים ס״ב:י״ג), הקושיא ידוע, ונראה על פי מה שסיפר הבעל שם טוב הקדוש שפעם אחת היה קטרוג גדול ביום הכפורים, כי השטן אמר שאינו מדבר כלל מאנשי רשע, כי אם מאנשים היראים ושלימים, ההולכים בכל יום להתפלל במנין בבית הכנסת, אשר בעת הליכתם להתפלל רואין עגלה עצים, ועומדין על המקח לקנות העצים ועל ידי סך קטן שמוזיל להם המוכר הם מתאחרים ובאים לבית הכנסת אחר ברכו וקדושה, וכל המלאכים מליצי יושר לא היה להם מליצה על זה, והשיב הבעל שם טוב מליצה ישרה, אמת שקודם שעושים המצוה בקל להפסיד המצוה על ידי סך קטן, אבל לאחר שכבר עשו המצוה, גם אם יתנו לו הון רב לא ימכרנה אף מי שהוא קל הדעת, ועל ידי מליצה זו נמתקו הדינים, וזהו הכוונה ולך ה' החסד כי אתה תשלם לאיש כמעשהו היינו כמו שחביבה עליו המצוה אחר עשייתה ולא כקודם עשייתה:
+**ולך ה' החסד כי אתה תשלם לאיש כמעשהו** (תהילים ס״ב:י״ג), הקושיא ידוע, ונראה על פי מה שסיפר הבעל שם טוב הקדוש שפעם אחת היה קטרוג גדול ביום הכפורים, כי השטן אמר שאינו מדבר כלל מאנשי רשע, כי אם מאנשים היראים ושלימים, ההולכים בכל יום להתפלל במנין בבית הכנסת, אשר בעת הליכתם להתפלל רואין עגלה עצים, ועומדין על המקח לקנות העצים ועל ידי סך קטן שמוזיל להם המוכר הם מתאחרים ובאים לבית הכנסת אחר ברכו וקדושה, וכל המלאכים מליצי יושר לא היה להם מליצה על זה, והשיב הבעל שם טוב מליצה ישרה, אמת שקודם שעושים המצוה בקל להפסיד המצוה על ידי סך קטן, אבל לאחר שכבר עשו המצוה, גם אם יתנו לו הון רב לא ימכרנה אף מי שהוא קל הדעת, ועל ידי מליצה זו נמתקו הדינים, וזהו הכוונה ולך ה' החסד כי אתה תשלם לאיש כמעשהו היינו כמו שחביבה עליו המצוה אחר עשייתה ולא כקודם עשייתה:
 (דגל מחנה ראובן אות נ"ט)
 
 
@@ -4482,12 +4482,12 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/38:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/38:1)
 
 
-**בשם הבעל שם טוב.**שציוה לאנשיו, שקודם כל תפילה ילמדו מאמר זוהר:
+**בשם הבעל שם טוב.** שציוה לאנשיו, שקודם כל תפילה ילמדו מאמר זוהר:
 (לקוטי תורה הדרכה זיי"ן).
 
 
 The Baal Shem Tov ordered his disciples to learn a passage from the Zohar before each of the daily prayers.
-*Likutey Torah, hadracha*7
+*Likutey Torah, hadracha* 7
 
 
 ###### Ba'al Shem Tov, Noach 39:1
@@ -4552,7 +4552,7 @@ Only G‑d’s great love for a person keeps him alive after he prays. With all 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/43:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/43:1)
 
 
-**בשם הבעל שם טוב**ז"ל, שאמר שנס גדול הוא כשאדם חי אחר התפלה, שלא יצאה נשמתו מגודל הדבקות:
+**בשם הבעל שם טוב** ז"ל, שאמר שנס גדול הוא כשאדם חי אחר התפלה, שלא יצאה נשמתו מגודל הדבקות:
 (שפתי צדיקים פ' בשלח)
 
 
@@ -4570,7 +4570,7 @@ It is a great miracle that a person remains alive after praying, and that his so
 
 
 When a person speaks without thinking, it is as though he is spilling seed, G-d forbid. For a person’s thought is a complete entity (*shi’ur komah*). The proof for this is that when a man thinks of something else during intercourse, he gives birth to an “exchanged son.”²⁵ Likewise, when he does not think about intercourse, he is unable to copulate. For thought is Chochmah and speech is the birth. There are also letters in thought, for a person thinks in letters. But when a man does not think about what he is saying, then he is spilling seed, for speech is his life-force.
-*Likutey Yikarim*4b
+*Likutey Yikarim* 4b
 
 footnotes:
 ²⁵ Nedarim 20b. According to the Talmud, if a husband thinks about another woman at the time when he is with his wife, he can cause a blemish in the child that is conceived. This is called an “exchanged child.” The Baal Shem Tov’s point is that thought is a complete entity, which can influence the nature of another human being in the moment of conception.
@@ -4598,7 +4598,7 @@ When a person is on a low level, it is better for him to look in the prayer book
 (כתונת פסים בלק דמ"ג ע"ג)
 
 
-A wise person knows if the time is right for him to pray with the inner mystical intentions and to delight [in mystical rapture]. But if he finds that he is in the mystery of Smallness,²⁶ unable to concentrate and overwhelmed by extraneous thoughts, he should pray like a small child, reading from the printed text. My Master (the Baal Shem Tov) said that once he was in a foreign land for a period of time in this state of mind,²⁷ for his [expanded consciousness] had left him, he attached himself to the letters. One who prays with the written words and cleaves to the letters uplifts the aspect of Asiyah,²⁸ for the word “Writing” – *ketav*, כתב – is an acronym for ***K**eter* of *Malchus*(**כ**תר),²⁹ which is [the letter] *Tav -* **ת**,³⁰ by means of *Binah* (**ב**ינה). He once ordered someone to do this until the latter regained his high spiritual level.
+A wise person knows if the time is right for him to pray with the inner mystical intentions and to delight [in mystical rapture]. But if he finds that he is in the mystery of Smallness,²⁶ unable to concentrate and overwhelmed by extraneous thoughts, he should pray like a small child, reading from the printed text. My Master (the Baal Shem Tov) said that once he was in a foreign land for a period of time in this state of mind,²⁷ for his [expanded consciousness] had left him, he attached himself to the letters. One who prays with the written words and cleaves to the letters uplifts the aspect of Asiyah,²⁸ for the word “Writing” – *ketav*, כתב – is an acronym for ***K**eter* of *Malchus* (**כ**תר),²⁹ which is [the letter] *Tav -* **ת**,³⁰ by means of *Binah* (**ב**ינה). He once ordered someone to do this until the latter regained his high spiritual level.
 *Katones Passim, Balak*
 
 footnotes:
@@ -4748,7 +4748,7 @@ Likewise, why you can not pray with concentration, realize that right there, the
 
 Don’t think, “I will pray with enthusiasm when I can, but I won’t push myself when I cannot.” The opposite is true! For example, when a king enters the battlefield, he changes his clothing.⁴⁰ While the servants close to him can recognize him through his gestures, those who are far from the king can still tell that the troops are guarding a certain place, and that the king is probably there.
 This is also true of prayer. The [distracting thoughts and emotions] are guarding the King so that you cannot see Him. You should therefore apply yourself even more, for the King *is* there; they are merely hiding Him from you.
-*Ibid.*10a
+*Ibid.* 10a
 
 footnotes:
 ⁴⁰ So that the enemy will not recognize him and try to kill him.
@@ -4806,7 +4806,7 @@ footnotes:
 
 
 There are those who pray out of depression, because they are overwhelmed by melancholy.⁴ Yet they think that they are praying with great fear [of G‑d]. Others think that are praying with great love for G‑d, though it really due to red bile. However, when [a person prays] out of love of G‑d, and then suddenly feels ashamed, longs to glorify G‑d and to overcome his own evil inclination for His sake, that it is good.
-Because a person is not called a servant of G‑d unless it is in fear and love. The fear must fall upon him [suddenly], and not through his own initiation, which is the uplifting of the “Feminine waters.” True fear happens when fear and trembling come upon him until he does not know where he is, his mind becomes purified, and tears flow by themselves. But when it is not like this, though he thinks that he loves the Creator, it doesn’t amount to anything. For *this*is the gate to G‑d. Fear is the gate to love, and if he is not in the gate of fear, how can he be in love? A person like this isn’t even a servant, and certainly not on a level for fear to descend upon him. He isn’t performing the type of worship that is fit for a Jew at all. He is only serving G‑d by rote. He imagines that he is serving G‑d in joy, but it is only the joy of debauchery. Therefore, he should return to G‑d with all of his heart and soul.
+Because a person is not called a servant of G‑d unless it is in fear and love. The fear must fall upon him [suddenly], and not through his own initiation, which is the uplifting of the “Feminine waters.” True fear happens when fear and trembling come upon him until he does not know where he is, his mind becomes purified, and tears flow by themselves. But when it is not like this, though he thinks that he loves the Creator, it doesn’t amount to anything. For *this* is the gate to G‑d. Fear is the gate to love, and if he is not in the gate of fear, how can he be in love? A person like this isn’t even a servant, and certainly not on a level for fear to descend upon him. He isn’t performing the type of worship that is fit for a Jew at all. He is only serving G‑d by rote. He imagines that he is serving G‑d in joy, but it is only the joy of debauchery. Therefore, he should return to G‑d with all of his heart and soul.
 *Likutey Yikarim*, p. 3a
 
 footnotes:
@@ -4831,7 +4831,7 @@ Joyous prayer is certainly more acceptable to G-d than that depressed and tearfu
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/61:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/61:1)
 
 
-**תורי זהב נעשה לך עם נקודות הכסף**(שיר השירים א׳:י״א) תורי זהב דחילו, עם נקודות הכסף רחימו שלא ידבר התורה והתפלה בפנייה חיצונית, שמזה נבראים הקליפות ומתלבש ברשעים לנקום ממנו כמו ששמעתי כעין זה ממורי, וזהו שאמרו (הובא ברש"י בפ' והקימותי את בריתי) שלא יהרגוהו רשעים שבדור, והבן, וצריך דחילו יותר מרחימו שנקרא נקודות הכסף כמו ששמעתי ממורי:
+**תורי זהב נעשה לך עם נקודות הכסף** (שיר השירים א׳:י״א) תורי זהב דחילו, עם נקודות הכסף רחימו שלא ידבר התורה והתפלה בפנייה חיצונית, שמזה נבראים הקליפות ומתלבש ברשעים לנקום ממנו כמו ששמעתי כעין זה ממורי, וזהו שאמרו (הובא ברש"י בפ' והקימותי את בריתי) שלא יהרגוהו רשעים שבדור, והבן, וצריך דחילו יותר מרחימו שנקרא נקודות הכסף כמו ששמעתי ממורי:
 (בן פורת יוסף דכ"א ע"ב)
 
 
@@ -4884,7 +4884,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/64:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/64:1)
 
 
-**כל ימי עני רעים**(משלי ט״ו:ט״ו), על פי מה שאמרו רבותינו ז"ל (נדרים דמ"א ע"א) אין עני אלא מן הדעת, כך הוא הפירוש, כל ימי עני, שהוא עני בדעת, רעים, ר"ל שאין תפלתו ולימודו נחשבת כלל לפניו יתברך שמו, כי בוודאי הם בלא דחילו ורחימו, ולא פרחת לעילא (תיקוני זוהר הקדוש תיקון י'), ופריך (בגמרא בבא בתרא דקמ"ו ע"א) והא איכא שבתות וימים טובים ר"ל, שבוודאי בימים הללו בא לכל אדם התעוררות מלמעלה, ובוודאי מתפלל בהם בכוונה, ותירץ שינוי וסת, רצה לומר אף שמתפלל עתה בכוונה, רואה את עצמו שמתפלל בכוונה ומחמת זה בא לו גאות וגדלות בלבו, ורואה את עצמו שעלה עתה במדרגה עליונה לכן אף עתה הם רעים לפי ששינוי וסת הוא תחלת חולי מעיים, רצה לומר שאין היצר הרע מתגרה אלא מתוך אכילה ושתייה (זוהר וירא דק"י ע"א במדהנ"ע) ומחמת זה בא לו הגיאות וד"ל:
+**כל ימי עני רעים** (משלי ט״ו:ט״ו), על פי מה שאמרו רבותינו ז"ל (נדרים דמ"א ע"א) אין עני אלא מן הדעת, כך הוא הפירוש, כל ימי עני, שהוא עני בדעת, רעים, ר"ל שאין תפלתו ולימודו נחשבת כלל לפניו יתברך שמו, כי בוודאי הם בלא דחילו ורחימו, ולא פרחת לעילא (תיקוני זוהר הקדוש תיקון י'), ופריך (בגמרא בבא בתרא דקמ"ו ע"א) והא איכא שבתות וימים טובים ר"ל, שבוודאי בימים הללו בא לכל אדם התעוררות מלמעלה, ובוודאי מתפלל בהם בכוונה, ותירץ שינוי וסת, רצה לומר אף שמתפלל עתה בכוונה, רואה את עצמו שמתפלל בכוונה ומחמת זה בא לו גאות וגדלות בלבו, ורואה את עצמו שעלה עתה במדרגה עליונה לכן אף עתה הם רעים לפי ששינוי וסת הוא תחלת חולי מעיים, רצה לומר שאין היצר הרע מתגרה אלא מתוך אכילה ושתייה (זוהר וירא דק"י ע"א במדהנ"ע) ומחמת זה בא לו הגיאות וד"ל:
 (צוואת הריב"ש דט"ז ע"ב, רמזי אגדות בס"ס אור אורה דס"ז ע"ד)
 
 
@@ -4925,7 +4925,7 @@ footnotes:
 
 
 At times, a person may desire to pray with enthusiasm, but cannot due to heaviness in his limbs. About this King David prayed: “Do not cast me off in the time of old age…” (Psalms 71:9). That is, when my limbs feel heavy like those of an old person.
-*Ohr Torah*,*Ekev*
+*Ohr Torah*, *Ekev*
 
 
 ###### Ba'al Shem Tov, Noach 67:1
@@ -4933,7 +4933,7 @@ At times, a person may desire to pray with enthusiasm, but cannot due to heavine
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/67:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/67:1)
 
 
-**מהבעל שם טוב**ביאור ענין אל תשליכני לעת זקנה, הכוונה שאל ישליך העת לידי זקנה, כי לפעמים נופל העבודה של האדם לידי זקנה באמצעות המשך הזמן וכו':
+**מהבעל שם טוב** ביאור ענין אל תשליכני לעת זקנה, הכוונה שאל ישליך העת לידי זקנה, כי לפעמים נופל העבודה של האדם לידי זקנה באמצעות המשך הזמן וכו':
 (אור המאיר פ' יתרו)
 
 
@@ -4946,7 +4946,7 @@ At times, a person may desire to pray with enthusiasm, but cannot due to heavine
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/68:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/68:1)
 
 
-**מהרב אלהי וכו' הבעל שם טוב ז"ל.**בפסוק אל תשליכני לעת זקנה וגו', תימא וכי בבחרותו אינו צריך סיוע אתמהה, אלא הכוונה דלפעמים יתלהב האדם לאיזה עובדא הן לתורה הן לתפלה, אבל אינו מתיישן אצלו זה ההתלהבות והחשק, רק תיכף ומיד יפול מהחשק, ודומה לו כאילו הזקין זה המצוה, על דרך שאמרו (בטור אורח חיים סי' ס"א) כפרוטגמא ישנה, לזה אמר אל תשליכני מההתלהבות, להיות בעיני כזקנה וכפרוטגמא ישנה, אלא שיהיה אצלי כפרוטגמא חדשה:
+**מהרב אלהי וכו' הבעל שם טוב ז"ל.** בפסוק אל תשליכני לעת זקנה וגו', תימא וכי בבחרותו אינו צריך סיוע אתמהה, אלא הכוונה דלפעמים יתלהב האדם לאיזה עובדא הן לתורה הן לתפלה, אבל אינו מתיישן אצלו זה ההתלהבות והחשק, רק תיכף ומיד יפול מהחשק, ודומה לו כאילו הזקין זה המצוה, על דרך שאמרו (בטור אורח חיים סי' ס"א) כפרוטגמא ישנה, לזה אמר אל תשליכני מההתלהבות, להיות בעיני כזקנה וכפרוטגמא ישנה, אלא שיהיה אצלי כפרוטגמא חדשה:
 (שפתי צדיקים סו"פ פקודי, תולדות יצחק ואתחנן, ושם ברמזי תהלים).
 
 
@@ -5002,7 +5002,7 @@ footnotes:
 
 
 Sometimes, you can pray extremely quickly because of the love of G‑d that burns powerfully in your heart. Then, the words will leave your mouth by themselves.
-*Ibid.*p.4b
+*Ibid.* p.4b
 
 
 ###### Ba'al Shem Tov, Noach 72:1
@@ -5062,7 +5062,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/75:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/75:1)
 
 
-**בשם ריב"ש**שמעתי שהשם **כוזו** הוא אחוריים של שם הוי"ה, ושם **הוי"ה** הוא מדת רחמים ושם **כוז"ו** שהוא מדת אחוריים הוא מדת גבורה, ואותיות **כ"ו** מן שם **כוז"ו** הוא מספר של שם **הוי"ה** ברוך הוא נמצא שעודף שם **כוזו** שהוא מדת גבורה על שם **הוי"ה** מדת הרחמים הם אותיות **זו** לכך אמר (תענית דכ"א ע"א) [גם זו לטובה היינו] גם **זו** שהוא ממדת גבורה לטובה הוא, כלול בחסד:
+**בשם ריב"ש** שמעתי שהשם **כוזו** הוא אחוריים של שם הוי"ה, ושם **הוי"ה** הוא מדת רחמים ושם **כוז"ו** שהוא מדת אחוריים הוא מדת גבורה, ואותיות **כ"ו** מן שם **כוז"ו** הוא מספר של שם **הוי"ה** ברוך הוא נמצא שעודף שם **כוזו** שהוא מדת גבורה על שם **הוי"ה** מדת הרחמים הם אותיות **זו** לכך אמר (תענית דכ"א ע"א) [גם זו לטובה היינו] גם **זו** שהוא ממדת גבורה לטובה הוא, כלול בחסד:
 (רב ייבי תהלים פי"ח ופ"ל)
 
 
@@ -5085,7 +5085,7 @@ footnotes:
 
 
 Whether in Torah study or in prayer, if a person understands the simple meaning of the words or the practical law to be derived from his studies, he binds Malchus, which is speech, to Binah, which is thought.
-*Toldos Yaakov Yosef, Va’eschanan,*p. 176c
+*Toldos Yaakov Yosef, Va’eschanan,* p. 176c
 
 
 ###### Ba'al Shem Tov, Noach 77:1
@@ -5098,7 +5098,7 @@ Whether in Torah study or in prayer, if a person understands the simple meaning 
 
 
 The root of prayer is to bind the Judgment of Malchus, and to sweeten the Judgments in their root, which is Binah.
-*Ben Poras Yosef,*p. 116b
+*Ben Poras Yosef,* p. 116b
 
 
 ###### Ba'al Shem Tov, Noach 78:1
@@ -5181,7 +5181,7 @@ I heard in the name of my Master that one must bind oneself to prayer, its mysti
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/83:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/83:1)
 
 
-**אמר מורי בעל שם טוב**נבג"מ פירוש הכתוב (ישעיה ח') שאל לך אות מעם ה' אלהיך, רצה לומד שתתחנן ותשאל מהקדוש ברוך הוא שיתן לך אות, דהיינו האותיות [שמדבר בתורה ובתפלה] מן אותן הדבקים עם ה' אלהיך, שתזכה לחבר אותם לשרשם:
+**אמר מורי בעל שם טוב** נבג"מ פירוש הכתוב (ישעיה ח') שאל לך אות מעם ה' אלהיך, רצה לומד שתתחנן ותשאל מהקדוש ברוך הוא שיתן לך אות, דהיינו האותיות [שמדבר בתורה ובתפלה] מן אותן הדבקים עם ה' אלהיך, שתזכה לחבר אותם לשרשם:
 (מאור עינים פ' תשא)
 
 
@@ -5366,14 +5366,14 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/94:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/94:1)
 
 
-**ישמע מהיכלו קולי**(תהילים י״ח:ז׳) היכל נקרא הדיבור, וצריך להתפלל רק בשביל שיביא את הדיבור לו יתברך שמו, וכשמתפלל כך, מניחין אותו כל המשמורות, על דרך משל, חותם המלך שנושא אותו בן כפר שאינו הגון לבא לפני המלך, אף על פי כן מניחין אותו כל המשמורות, שהמלך יש לו געגועין על החותם, וממהרין אותו אל המלך, כדי שיהיה אל המלך תענוג מהר, כך הקדוש ברוך הוא מגעגע אחר הדיבור, וזהו ישמע מהיכלו קולי דהיינו מחמת הדיבור:
+**ישמע מהיכלו קולי** (תהילים י״ח:ז׳) היכל נקרא הדיבור, וצריך להתפלל רק בשביל שיביא את הדיבור לו יתברך שמו, וכשמתפלל כך, מניחין אותו כל המשמורות, על דרך משל, חותם המלך שנושא אותו בן כפר שאינו הגון לבא לפני המלך, אף על פי כן מניחין אותו כל המשמורות, שהמלך יש לו געגועין על החותם, וממהרין אותו אל המלך, כדי שיהיה אל המלך תענוג מהר, כך הקדוש ברוך הוא מגעגע אחר הדיבור, וזהו ישמע מהיכלו קולי דהיינו מחמת הדיבור:
 (ליקוטים בס"ס אור תורה, ד"ה כי רחץ ה', דנ"ד ע"א).
 
 
 **…from His Temple He heard my voice…** (Psalms 19:7)
 Speech is called a “temple.” You must pray only so that your words come to G-d. For when you pray this way, all the gatekeepers leave you alone. As, for example, when a simple villager carries the king’s seal. Even though he is unfit to come before the king, the guards rush him in; for the king longs for his seal, and they want him to enjoy it quickly.
 So too, G-d longs for the words [of prayer]. And this is the meaning of: “from His Temple He heard my voice” – that is, because of the words.
-*Ohr Torah, Likutim,*p. 54a
+*Ohr Torah, Likutim,* p. 54a
 
 
 ###### Ba'al Shem Tov, Noach 95:1
@@ -5387,7 +5387,7 @@ So too, G-d longs for the words [of prayer]. And this is the meaning of: “from
 
 I heard from my Master (the Baal Shem Tov) that the morning prayers should reflect what is written: “I wake up the dawn, and the dawn does not wake me up.”¹⁰ That is, a person should make an effort to gradually ascend until he reaches the words “Blessed is He who speaks.”¹¹ This section corresponds to the world of Asiyah,¹² which exists below, in the place of the “impure shells.”¹³ He should then concentrate more, until “May He be blessed,”¹⁴ which is the world of Yetzirah, where there are not as many “shells.” And from “May He be blessed,” until the Amidah, he should concentrate even more. Finally, in the Amidah, which is the true embrace and union, he should divest himself of physicality, as it is written in the *Tur*, *Orach Chaim* 98.
 This generates “Feminine Waters,” which are followed by the “Masculine Waters,” so that a “male” is born. This is not the case when a person is aroused spontaneously, which indicates trouble, G-d forbid, and is the meaning of the verse: “his prayer will be turned into sin” (Psalms 109:7). The solution is to realize what is going on, fear greatly, and pray from the depths of one’s heart.
-*Toldos Yaakov Yosef*, *Acharei* *Mot,* p. 97d
+*Toldos Yaakov Yosef*, *Acharei Mot,* p. 97d
 
 footnotes:
 ¹⁰ Tur, Orach Chaim 1, based upon the verse: “Awake, my glory; awake, lyre and harp; I will awake the dawn” (Psalms 57:9). The simple meaning is that a person should rise early to pray, and not be woken up by the sun.
@@ -5419,7 +5419,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/97:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/97:1)
 
 
-**הבעל שם טוב**ע"ה אמר על מה שאמרו בזוהר (ויחי דרל"ד ע"א, פקודי דרמ"ה ע"ב) שדנין את האדם בכל היכל והיכל ומגרשין אותו מההיכל, פירוש, כי הדיבורים נקרא היכלות שהשכל שורה בהם והאדם המתפלל הוא הולך מאות לאות ומתבה לתבה וכשהוא אינו כדאי מגרשין אותו דהיינו שזורקין לו מחשבה זרה וממילא הוא בחוץ:
+**הבעל שם טוב** ע"ה אמר על מה שאמרו בזוהר (ויחי דרל"ד ע"א, פקודי דרמ"ה ע"ב) שדנין את האדם בכל היכל והיכל ומגרשין אותו מההיכל, פירוש, כי הדיבורים נקרא היכלות שהשכל שורה בהם והאדם המתפלל הוא הולך מאות לאות ומתבה לתבה וכשהוא אינו כדאי מגרשין אותו דהיינו שזורקין לו מחשבה זרה וממילא הוא בחוץ:
 (לק"א ד"ז ע"ב)
 
 
@@ -5553,13 +5553,13 @@ The parable is understood by itself.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/105:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/105:1)
 
 
-**הבעל שם טוב**הקדוש ז"ל אמר מה שבא לאדם מחשבות זרות ומבלבלים אותו בשעת התפלה הוא אדרבה סימן טוב, על פי משל, דלפני מלך בשר ודם יש כמה מחיצות ושומרים לפתחים, שלא לגשת אליו, ופעמים מזדמן שאחד רוצה לילך עם המבוקש אל המלך והשומרים יודעים שזה יהיה רע להם, ואז אם זה ההולך אינו חשוב והגון, והרי ודאי להם שלא יפעול כרצונו כי המלך לא ישגיח עליו כלל, אז תיכף כשזה האיש אומר להשומרים שיניחוהו לעבור הפתחים והמחיצות תיכף פותחים לו כי מה איכפת להו, מה שאין כן אם זה האיש הוא שר וחשוב לפני המלך אז אשתמוטי קא משתמטי ליה בכל היכולת לדחותו בלך ושוב, שרצונם שלא יבא לפני המלך בידעם כי רע יהיה להם, כי דבריו יתקבלו לפני המלך, כמו כן נמי ענין התפלה ידוע כי הוא התקשרות להעלות ניצוצות הקדושות מהסטרא אחרא ר"ל ומכל דברים השפלים, וזה רע להם, לכן אם איש פשוט בא להתפלל לפני הקב"ה אשר גם בלאו הכי תפלתו איננה כל כך כהוגן ולא תעשה בהם רושם, אז מניחין אותו ואין מבלבלין אותו כל כך, מה שאין כן באיש הירא, אשר תפלתו תעשה פרי למטה ושורש למעלה אז מתגברין הסטרא אחרא בכל היכולת ומבלבלין אותו במחשבות זרות, והמשכיל היודע זאת מתגבר בכל כחו עליהם וצועק בקול מר אבי הושיעני, והקדוש ברוך הוא מתאוה לתפלתן של ישראל, אז נפתחין כל המחיצות והפתחים, וגורם תיקון הראוי, להעלות הניצוצות הקדושים, ופועל ישועות:
+**הבעל שם טוב** הקדוש ז"ל אמר מה שבא לאדם מחשבות זרות ומבלבלים אותו בשעת התפלה הוא אדרבה סימן טוב, על פי משל, דלפני מלך בשר ודם יש כמה מחיצות ושומרים לפתחים, שלא לגשת אליו, ופעמים מזדמן שאחד רוצה לילך עם המבוקש אל המלך והשומרים יודעים שזה יהיה רע להם, ואז אם זה ההולך אינו חשוב והגון, והרי ודאי להם שלא יפעול כרצונו כי המלך לא ישגיח עליו כלל, אז תיכף כשזה האיש אומר להשומרים שיניחוהו לעבור הפתחים והמחיצות תיכף פותחים לו כי מה איכפת להו, מה שאין כן אם זה האיש הוא שר וחשוב לפני המלך אז אשתמוטי קא משתמטי ליה בכל היכולת לדחותו בלך ושוב, שרצונם שלא יבא לפני המלך בידעם כי רע יהיה להם, כי דבריו יתקבלו לפני המלך, כמו כן נמי ענין התפלה ידוע כי הוא התקשרות להעלות ניצוצות הקדושות מהסטרא אחרא ר"ל ומכל דברים השפלים, וזה רע להם, לכן אם איש פשוט בא להתפלל לפני הקב"ה אשר גם בלאו הכי תפלתו איננה כל כך כהוגן ולא תעשה בהם רושם, אז מניחין אותו ואין מבלבלין אותו כל כך, מה שאין כן באיש הירא, אשר תפלתו תעשה פרי למטה ושורש למעלה אז מתגברין הסטרא אחרא בכל היכולת ומבלבלין אותו במחשבות זרות, והמשכיל היודע זאת מתגבר בכל כחו עליהם וצועק בקול מר אבי הושיעני, והקדוש ברוך הוא מתאוה לתפלתן של ישראל, אז נפתחין כל המחיצות והפתחים, וגורם תיקון הראוי, להעלות הניצוצות הקדושים, ופועל ישועות:
 (שפת אמת בערזאן פ' וארא).
 
 
 The fact that a person experiences foreign and confusing thoughts during prayer is actually a good sign. We can explain this by way of example. A human king surrounds himself with numerous walls and guards so that no one can approach him. Sometimes a person wants to present the king with a request, and the guards sense that it will be bad for them. If they are sure that he is an unimportant person, and that the king will certainly not heed him or fulfill his request, they let him through; for what difference does it make? However, if he is one of the king’s important ministers, the guards do all they can to prevent him. They do not want him to see the king, for they know that it will be bad for them, as the king will heed his words.²
 The same applies to prayer, which is attachment [to G-d] in order to uplift all the holy sparks from the side of evil, and from all the low things. This is bad for them. But if a simple person approaches G-d – whose prayers are anyway not so good, and make no impression – they leave him alone, and do not confuse him too much. Not so, a G-d-fearing person, whose prayers bear fruit below and in their supernal root. The side of evil does everything it can to disturb him with foreign thoughts. If a person is wise enough to realize this, he will strive with all his might and cry out in a bitter voice, “Father, save me!” Then, the Holy One, who longs for the prayers of Israel, will open all doors for him, and bring about a proper rectification, uplifting the holy sparks and bringing the redemption.
-*Sefas Emes*(from R. Meshulam Feivush of Barzan), *Va’erah*
+*Sefas Emes* (from R. Meshulam Feivush of Barzan), *Va’erah*
 
 footnotes:
 ² In this case, the gate-keepers represent the forces of illusion that keep people from recognizing and drawing close to G-d. These manifest themselves in the consciousness as the distracting thoughts and desires that arise during prayer. These forces (and thoughts) are only enlivened by a spark of holiness that is exiled among them. The Tzaddik (the minister) wants to redeem this spark, and bring it to the King, thereby robbing them of their power, and negating them. Thus, they opposed his entry into the palace.
@@ -5624,7 +5624,7 @@ G‑d takes great pleasure in this. Like the son of a king who has fallen into c
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/108:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/108:1)
 
 
-**בשם ריב"ש**כאשר בא לאדם מחשבה זרה בתפלה או בלימוד, ישבור המחשבה זרה ההוא, וידבוק עצמו בבורא יתברך, ובזה מתקן ניצוץ קדוש שיש במחשבה ההוא, והוא משל לאדם שהיה מונה מעות והיה בנו בשביה ובא אצל אביו ואמר הרי יש לך מעות פדני מהשביה:
+**בשם ריב"ש** כאשר בא לאדם מחשבה זרה בתפלה או בלימוד, ישבור המחשבה זרה ההוא, וידבוק עצמו בבורא יתברך, ובזה מתקן ניצוץ קדוש שיש במחשבה ההוא, והוא משל לאדם שהיה מונה מעות והיה בנו בשביה ובא אצל אביו ואמר הרי יש לך מעות פדני מהשביה:
 (לקוטים יקרים דט"ו ע"ג)
 
 
@@ -5658,7 +5658,7 @@ footnotes:
 (תוי"י בסופו דר"ח ע"ד)
 
 
-I heard from my Master (the Baal Shem Tov) the inner meaning of the Alphabet, and how one apply to each word the principles of subjugation, separation, and amelioration.³ Meaning to say, all the mystical intentions needed [to annul] the 320 and 280 Judgments,⁴ alluded to in the first word of the *Amidah* – *Ado-nai* – must be applied to each word of prayer, in order to sweeten the judgments. For the letter *aleph* (אלף) is the mystery of *peleh* (פלא). It is clothed in the letter *beis*, which is two *alephs*, then the letter *gimel*, which**is three *alephs*, until the letter *tav*, which is four hundred *alephs.*⁵ For the further a letter is from the beginning of the alphabet, the further it is from vitality, and the more it becomes clothed in the impure shells, until Malchus of Malchus,⁶ which is the place of bad thoughts. But when a person remembers that the Divine Presence is in exile [there], and that a spark of the Shechina is clothed in this odious shell, he will feel appalled. Then, “all the workers of iniquity will be dispersed” (Psalms 92:10), and a Unification will be made between “fear” and “awesome.”⁷ The spark of holiness will be removed and reunited with the life-force above, in the mystery of “the living creatures ran and returned” (Ezekiel 1:14). This is its redemption from captivity. And this is the meaning of “submission.” It is as though you are not speaking, only the Divine Presence. Whereas “separation” means removing the “shell,” and “amelioration” means uplifting it and sweetening it in its root.
+I heard from my Master (the Baal Shem Tov) the inner meaning of the Alphabet, and how one apply to each word the principles of subjugation, separation, and amelioration.³ Meaning to say, all the mystical intentions needed [to annul] the 320 and 280 Judgments,⁴ alluded to in the first word of the *Amidah* – *Ado-nai* – must be applied to each word of prayer, in order to sweeten the judgments. For the letter *aleph* (אלף) is the mystery of *peleh* (פלא). It is clothed in the letter *beis*, which is two *alephs*, then the letter *gimel*, which is three *alephs*, until the letter *tav*, which is four hundred *alephs.*⁵ For the further a letter is from the beginning of the alphabet, the further it is from vitality, and the more it becomes clothed in the impure shells, until Malchus of Malchus,⁶ which is the place of bad thoughts. But when a person remembers that the Divine Presence is in exile [there], and that a spark of the Shechina is clothed in this odious shell, he will feel appalled. Then, “all the workers of iniquity will be dispersed” (Psalms 92:10), and a Unification will be made between “fear” and “awesome.”⁷ The spark of holiness will be removed and reunited with the life-force above, in the mystery of “the living creatures ran and returned” (Ezekiel 1:14). This is its redemption from captivity. And this is the meaning of “submission.” It is as though you are not speaking, only the Divine Presence. Whereas “separation” means removing the “shell,” and “amelioration” means uplifting it and sweetening it in its root.
 *Toldos Yaakov Yosef*, p. 208d
 
 footnotes:
@@ -5674,7 +5674,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/111:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/111:1)
 
 
-**אלופינו מסובלים**(תהילים קמ״ד:י״ד) כשיודע האדם שאלופו של עולם הוא בכל תנועה שבעולם אז יכול לסבול הכל ואז אין פרץ וכו', וכן שמעתי אחר כך ממורי כי בידיעת אדם שהשם יתברך מלא כל הארץ כבודו וכל תנועה ומחשבה הכל ממנו יתברך, אף אם יעלה היפך בכמה דברים ממשמעות הפירוש של התפלה, מכל מקום בידיעה זו יתפרדו כל פועלי און וכו', הגם ששמעתי ממנו גם כן שצריך הכנעה הבדלה והמתקה וכו' מצד השבירה שנפלו הניצוצות קדושות בין הקליפות צריך להפריד מהשכינה מחשבות רעות וזרות וכו', ודפח"ח, והחכם יבין וישכיל דיש בזה ב' סוגים, אחד דרך כלל ואחד דרך פרט, כמו ששמעתי ממורי וכתבתי מזה במקום אחר ביאור (כתובות דט"ז ע"ב) כיצד מרקדין לפני הכלה בית שמאי אומרים כלה כמות שהיא ובית הלל אומרים כלה נאה וחסודה וכו' דבית שמאי סבירא להו דבזמן הגלות סגי דרך כלל כמות שהיא, ובית הלל אומרים דצריך דרך פרט לקשט הכלה שתהיה נאה וחסודה וכו' ודפח"ח, והכי נמי אם יכול לטהר מחשבתו אזי מה טוב ומה נעים שיעשה דרך פרט בענין הבדלה והכנעה והמתקה שהוא עמוק מאוד, ואם לאו ידע דרך כלל שהכל ממנו ית' ואז יוכל לעמוד על עמדו ולא ידחו הקליפות אותו בכל המדרגות, שיהיה נשאר דבוק בו יתברך, וזהו הבטחתו יתברך (בזכריה ג׳:ז׳) ונתתי לך מהלכים בין העומדים האלה שהם המלאכים, שאין החיצונים והקליפות יכולים להדיחו ממעמדו ומצבו:
+**אלופינו מסובלים** (תהילים קמ״ד:י״ד) כשיודע האדם שאלופו של עולם הוא בכל תנועה שבעולם אז יכול לסבול הכל ואז אין פרץ וכו', וכן שמעתי אחר כך ממורי כי בידיעת אדם שהשם יתברך מלא כל הארץ כבודו וכל תנועה ומחשבה הכל ממנו יתברך, אף אם יעלה היפך בכמה דברים ממשמעות הפירוש של התפלה, מכל מקום בידיעה זו יתפרדו כל פועלי און וכו', הגם ששמעתי ממנו גם כן שצריך הכנעה הבדלה והמתקה וכו' מצד השבירה שנפלו הניצוצות קדושות בין הקליפות צריך להפריד מהשכינה מחשבות רעות וזרות וכו', ודפח"ח, והחכם יבין וישכיל דיש בזה ב' סוגים, אחד דרך כלל ואחד דרך פרט, כמו ששמעתי ממורי וכתבתי מזה במקום אחר ביאור (כתובות דט"ז ע"ב) כיצד מרקדין לפני הכלה בית שמאי אומרים כלה כמות שהיא ובית הלל אומרים כלה נאה וחסודה וכו' דבית שמאי סבירא להו דבזמן הגלות סגי דרך כלל כמות שהיא, ובית הלל אומרים דצריך דרך פרט לקשט הכלה שתהיה נאה וחסודה וכו' ודפח"ח, והכי נמי אם יכול לטהר מחשבתו אזי מה טוב ומה נעים שיעשה דרך פרט בענין הבדלה והכנעה והמתקה שהוא עמוק מאוד, ואם לאו ידע דרך כלל שהכל ממנו ית' ואז יוכל לעמוד על עמדו ולא ידחו הקליפות אותו בכל המדרגות, שיהיה נשאר דבוק בו יתברך, וזהו הבטחתו יתברך (בזכריה ג׳:ז׳) ונתתי לך מהלכים בין העומדים האלה שהם המלאכים, שאין החיצונים והקליפות יכולים להדיחו ממעמדו ומצבו:
 (כתונת פסים דכ"ז ע"א).
 
 
@@ -5755,7 +5755,7 @@ When a person knows and believes that G‑d’s glory fills the whole world, and
 
 I heard from my Master how to uplift the inner part of foreign thoughts and fix them, and how to remove the external part. Also, that if you do not know how to do this with a specific thought, you should at least keep in mind that within each thing exists a union between the names Y-H-V-H and Adnus.
 Along these lines, I also heard from him the mystical meaning of the “spear.”⁸⁹
-*Tzafnah Paneach*, p. 86b**
+*Tzafnah Paneach*, p. 86b
 
 footnotes:
 ⁸⁹ This concept will be explained in parashas Balak.
@@ -5859,7 +5859,7 @@ footnotes:
 **May his prayer be turned into sin… May his children be fatherless, and his wife a widow… May the creditor confiscate all that is his…” (Psalms 109: 7,9,11).**
 Why is the wicked man punished by his wife and children being widowed and orphaned? The Baal Shem Tov explained this with a statement from the Talmud: “What is more important? Torah study or deed?... Study is greater because it leads to deed.”⁸⁹ But this implies that action *is* greater. Rather, Torah study has two aspects, as our Rabbis have said: “Whoever studies the teachings of the *Olah* sacrifice, is considered to have offered it.”⁸⁹ Therefore, he achieves them both, which is not the case with action alone.
 Now, the *nefesh*-soul enclothes the *ruach*, and the *ruach* enclothes the *neshama*. Therefore, the *nefesh* is the “wife” in relationship to the *ruach*, and the *ruach* is the “wife” in relationship to the *neshama*,⁸⁹ as our Sages have said: “He swallows up a Tzaddik greater than him.”⁸⁹ Thus, David was also speaking about⁸⁹ Do’eg and Achitofel, who did learn Torah, which is considered the “feminine waters”⁸⁹ in relationship to prayer, as the Maharsha writes, that the whole Torah is a preparation for attaining “fear of G‑d,” which is prayer.⁸⁹
-Then, in prayer, they bestow upon the person “masculine waters,” corresponding to the “feminine waters.” When a person studies Torah selflessly, the masculine waters reflect back the feminine waters,⁸⁹ but when he studies for personal motives, *that*becomes reflected back to him in his prayers. Then, his “prayers are turned to sin,” for they confound his prayers with extraneous thoughts. His “wife,” who is his *nefesh*, becomes a widow, for she does not clothe the *ruach*, providing it with “feminine waters.” And his “children” which are his good deeds, become orphans. For the Torah is called “deed,” as we mentioned above, and because he studied for ulterior motives, his good deeds wander off and do not ascend. Thus, they are orphans.
+Then, in prayer, they bestow upon the person “masculine waters,” corresponding to the “feminine waters.” When a person studies Torah selflessly, the masculine waters reflect back the feminine waters,⁸⁹ but when he studies for personal motives, *that* becomes reflected back to him in his prayers. Then, his “prayers are turned to sin,” for they confound his prayers with extraneous thoughts. His “wife,” who is his *nefesh*, becomes a widow, for she does not clothe the *ruach*, providing it with “feminine waters.” And his “children” which are his good deeds, become orphans. For the Torah is called “deed,” as we mentioned above, and because he studied for ulterior motives, his good deeds wander off and do not ascend. Thus, they are orphans.
 “May the creditor confiscate all that is his…” This is the evil inclination who “loans” him mitzvos to feel haughty, or to study Torah, which is called “deed,” for the sake of honor. And so will they give him “masculine waters” from above – great evils and troubles. Then his creditor, the evil inclination, comes to collect his loan, as it is written: “May the creditor confiscate all that is his.”⁸⁹
 *Toldos Yaakov Yosef*, p. 108d
 
@@ -5886,7 +5886,7 @@ footnotes:
 
 It is explained in the writings of the Arizal that until the coming of the Messiah, no two day’s prayers ever share the same aspect. This is the meaning of the Mishnah: “If a person makes his prayers fixed, his prayers are not a supplication.”⁹ A proof of this is found in the extraneous thoughts that enter a person's mind during prayers, which derive from the mystery of the Breaking [of the Vessels] and the 288 sparks that a person must extract each day.¹⁰ These come to a person in order for him to repair and uplift them. Thus, the foreign thoughts of one day are not like those of the next, as is clear to anyone who pays attention.
 Now, I heard from my Master a way to rectify these thoughts. If a man has fantasies about women, he should uplift them and attach them to their root in *Chesed*, in the mystery of the verse: “If a man takes his sister . . . and sees her nakedness, and she sees his nakedness,¹¹ it is kindness (*Chesed*)” (Leviticus 20:17). Similarly, idolatrous thoughts blemish the Beauty of Israel.¹² Let this be sufficient.
-*Toldos Yaakov Yosef, Vayakhel,*p. 275c
+*Toldos Yaakov Yosef, Vayakhel,* p. 275c
 
 footnotes:
 ⁹ Berachos 18b.
@@ -6025,7 +6025,7 @@ This is called the “Shechina quarrels with her husband.” It is enough of an 
 
 “Do not be like servants who serve their master in order to receive recompense; rather be like servants who serve their master not in order to receive recompense.”¹²
 There is another version of this statement: “be like servants who serve their master in order not to receive recompense.”¹³ I heard from my grandfather that both versions are correct, and reflect two different levels, one higher than the other. “Not in order to receive recompense,” is indeed the proper and great form of worship. Your intention in praying for something should be for the sake of G‑d.¹⁴ And it does not matter whether or not you receive the object of your prayers. Indeed, everything you do should be for the sake of G‑d, and not for your own pleasure at all.
-However, there is another, higher level. By way of example, a certain person has a deep and burning desire to speak with the king. The king issues a decree that anyone who presents him with a request will have it granted. When this person who longs to speak to the king presents his request, he is actually afraid that the king will fulfill it, and then he will have nothing more to talk to him about. He prefers, rather, that the king *not*fulfill his request, so that he has a reason to come before the king and speak to him again.
+However, there is another, higher level. By way of example, a certain person has a deep and burning desire to speak with the king. The king issues a decree that anyone who presents him with a request will have it granted. When this person who longs to speak to the king presents his request, he is actually afraid that the king will fulfill it, and then he will have nothing more to talk to him about. He prefers, rather, that the king *not* fulfill his request, so that he has a reason to come before the king and speak to him again.
 This is the meaning of: “A prayer of the poor, when he faints, and pours out his words before G‑d” (Psalms 102:1). That is, his prayer itself is that he can pour out his words before G‑d. This is also alluded to in the Talmud, in the story of Shmuel HaKatan.¹⁵
 This is the meaning of: “in order *not to* receive a reward.”
 *Degel Machane Ephraim*, *Haftarah Ki Setze*, s.v. “*Rani*”
@@ -6260,7 +6260,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/136:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/136:1)
 
 
-**שמעתי ממורי זצללה"ה**כי דחייה של שמאל הוא הקדוש ברוך הוא בעצמו כדי לקרבו בימין:
+**שמעתי ממורי זצללה"ה** כי דחייה של שמאל הוא הקדוש ברוך הוא בעצמו כדי לקרבו בימין:
 (צפנת פענח בשלח דמ"ז ע"ג).
 
 
@@ -6407,7 +6407,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/145:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/145:1)
 
 
-**ברוך אתה וגו'.**ברוך כורע ו' לגבי ה', אתה י' לגבי ה' (מ"ח באצילות דערבית פ"ד משנה ח' ט') הכוונה בכריעת י' לגבי ה', דהיינו המשכיל שהיא החכמה, שאין העולמות שלמטה ממנו יכולים להשיג אותו, שהשכל שהוא הבינה אינו יכול להשיג את החכמה כי בחכמה אינו מושג עולם המחשבה, רק עולם המחשבה הוא בהעלם שם, דרך משל, שנוטעין אילן מגרעין והאילן עושה פירות, נמצא בוודאי היה מתחלה בגרעין כל האילן כמו שהוא, הענפים והפירות, הכל היה בגרעין בהעלם, כי אנו רואים שמכחו יצא האילן שלם עם פירותיו, בוודאי היה מתחלה הכל גנוז בתוך הגרעין, אך שם היה בהעלם גדול, שלא היה מסוים וניכר שם איזהו מקום דהיינו ענף האילן ואיזהו מקום הפרי, כן הוא כאן, שהחכמה הוא היו לי, שם יש כל המדות השכל שהוא המחשבה וכן אהבה ויראה וכן כולם, אך אין מתגלה שם המחשבה בפרטות, ששם כל הדברים הכל אחדות גמור, רק בבינה נתגלה המחשבה לעשות כך או כך, ומבשרי אחזה אלוה (לשון הכתוב איוב י״ט:כ״ו) כשאדם רוצה שיהיו לו בנים, נושא אשה, ומתחלה היה זה במחשבה לישא אשה כדי שיהיו לו בנים, וזהו שנקרא בינה עולם הבריאה, עולם המחשבה, וזהו שאמרו רבותינו ז"ל (זוהר בראשית דכ"ד ע"א) ישראל עלה במחשבה, ר"ל שהקדוש ברוך הוא צפה במחשבה כל התענוג שיהיה כשיהיו ישראל בעולם, ומכח זה הוא ברא את העולמות, והדיבור הוא המחיה העולמות, והוא הנקרא אשה, ומכח זה נולדים הבנים שהם כל המעשים טובים שעושים ויש להקדוש ברוך הוא תענוג מזה, וכשהוא שוחה ראשו אז באתערותא דלתתא אתער לעילא, וממשיך י' לגבי ה', והיינו המשכיל ממשיך אל השכל שהוא הבינה, ברוך ו' לגבי ה', היינו שממשיך התפארת לגבי מלכות שיתפאר הקדוש ברוך הוא עם המדרגות התחתונים דהיינו המלכות שהוא הדיבור בתוך העולמות ומחיה אותם:
+**ברוך אתה וגו'.** ברוך כורע ו' לגבי ה', אתה י' לגבי ה' (מ"ח באצילות דערבית פ"ד משנה ח' ט') הכוונה בכריעת י' לגבי ה', דהיינו המשכיל שהיא החכמה, שאין העולמות שלמטה ממנו יכולים להשיג אותו, שהשכל שהוא הבינה אינו יכול להשיג את החכמה כי בחכמה אינו מושג עולם המחשבה, רק עולם המחשבה הוא בהעלם שם, דרך משל, שנוטעין אילן מגרעין והאילן עושה פירות, נמצא בוודאי היה מתחלה בגרעין כל האילן כמו שהוא, הענפים והפירות, הכל היה בגרעין בהעלם, כי אנו רואים שמכחו יצא האילן שלם עם פירותיו, בוודאי היה מתחלה הכל גנוז בתוך הגרעין, אך שם היה בהעלם גדול, שלא היה מסוים וניכר שם איזהו מקום דהיינו ענף האילן ואיזהו מקום הפרי, כן הוא כאן, שהחכמה הוא היו לי, שם יש כל המדות השכל שהוא המחשבה וכן אהבה ויראה וכן כולם, אך אין מתגלה שם המחשבה בפרטות, ששם כל הדברים הכל אחדות גמור, רק בבינה נתגלה המחשבה לעשות כך או כך, ומבשרי אחזה אלוה (לשון הכתוב איוב י״ט:כ״ו) כשאדם רוצה שיהיו לו בנים, נושא אשה, ומתחלה היה זה במחשבה לישא אשה כדי שיהיו לו בנים, וזהו שנקרא בינה עולם הבריאה, עולם המחשבה, וזהו שאמרו רבותינו ז"ל (זוהר בראשית דכ"ד ע"א) ישראל עלה במחשבה, ר"ל שהקדוש ברוך הוא צפה במחשבה כל התענוג שיהיה כשיהיו ישראל בעולם, ומכח זה הוא ברא את העולמות, והדיבור הוא המחיה העולמות, והוא הנקרא אשה, ומכח זה נולדים הבנים שהם כל המעשים טובים שעושים ויש להקדוש ברוך הוא תענוג מזה, וכשהוא שוחה ראשו אז באתערותא דלתתא אתער לעילא, וממשיך י' לגבי ה', והיינו המשכיל ממשיך אל השכל שהוא הבינה, ברוך ו' לגבי ה', היינו שממשיך התפארת לגבי מלכות שיתפאר הקדוש ברוך הוא עם המדרגות התחתונים דהיינו המלכות שהוא הדיבור בתוך העולמות ומחיה אותם:
 (לקוטים יקרים ד"ד ע"א).
 
 
@@ -6433,7 +6433,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/146:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/146:1)
 
 
-**אין כאלהינו**הוא בעולם העשייה, שהוא כמו ספר שאי אפשר לטעות, **מי כאלוהינו** הוא ביצירה שאפשר חלילה לטעות שם, כמו [שטעה] אחר [לפי] שראה מט"ט וכו' (חגיגה דט"ו ע"א) אך אני איני טועה כי מי כאלהינו, **נודה לאלהינו** הוא בבריאה ששם אי אפשר לטעות מפני שקרובה לאצילות, ובאצילות אומר לנוכח **אתה הוא אלהינו**:
+**אין כאלהינו** הוא בעולם העשייה, שהוא כמו ספר שאי אפשר לטעות, **מי כאלוהינו** הוא ביצירה שאפשר חלילה לטעות שם, כמו [שטעה] אחר [לפי] שראה מט"ט וכו' (חגיגה דט"ו ע"א) אך אני איני טועה כי מי כאלהינו, **נודה לאלהינו** הוא בבריאה ששם אי אפשר לטעות מפני שקרובה לאצילות, ובאצילות אומר לנוכח **אתה הוא אלהינו**:
 (כתר שם טוב די"ט ע"ג, לקוטים יקרים ד"ה ע"א).
 
 
@@ -6499,7 +6499,7 @@ Even though you pray the morning and *musaf* prayers on Shabbos and Festivals wi
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/150:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/150:1)
 
 
-**בשם הבעל שם טוב.**שהחמיר מאוד שצריך לומר [בתפלת ערבית] ברוך ה' לעולם אמן ואמן:
+**בשם הבעל שם טוב.** שהחמיר מאוד שצריך לומר [בתפלת ערבית] ברוך ה' לעולם אמן ואמן:
 (מדרש פינחס החדש אות ע"ב).
 
 
@@ -6572,7 +6572,7 @@ footnotes:
 
 
 **Hear me, pursuers of righteousness, you who seek G‑d. Look at the rock from where you were hewn, the pit from where you were dug. Look at Abraham your father, and Sarah who bore you. He was one alone when I called him, and I blessed him and made him many.** (Isaiah 51:1)
-Now, the lowest level is called “*Malchus*” by itself, which is not the case when the Shechinah is united with the Holy One during a person’s prayers, by realizing that the Shechinah herself prays to G‑d [through him]. Then he is attached to Life. For *Zeir Anpin*is called “Life,” which is not the case of *Malchus*, which is called “her feet drag down to death (Proverbs 5:5).⁸⁹ But when *Malchus* is united by means of *Yesod*, the Tzaddik, who is called “Life,” then this person is also attached to life. This is what is written: “Hear me, pursuers of righteousness, you who seek G‑d” (Isaiah 51:1). Do not look at *Malchus* alone, as does the rest of the world, who pray from themselves,⁸⁹ save the occassional pious person who is kind to his Creator.⁸⁹ Thus it says: “Pursuers of justice, who search for G‑d.” These are the righteous, the messengers of the Shechinah. It is as though they beseech G‑d for righteousness’s sake, to unite the Shechinah with the Holy One. This is the meaning of: “Look at the rock from where you were hewn, the pit from where you were dug.”
+Now, the lowest level is called “*Malchus*” by itself, which is not the case when the Shechinah is united with the Holy One during a person’s prayers, by realizing that the Shechinah herself prays to G‑d [through him]. Then he is attached to Life. For *Zeir Anpin* is called “Life,” which is not the case of *Malchus*, which is called “her feet drag down to death (Proverbs 5:5).⁸⁹ But when *Malchus* is united by means of *Yesod*, the Tzaddik, who is called “Life,” then this person is also attached to life. This is what is written: “Hear me, pursuers of righteousness, you who seek G‑d” (Isaiah 51:1). Do not look at *Malchus* alone, as does the rest of the world, who pray from themselves,⁸⁹ save the occassional pious person who is kind to his Creator.⁸⁹ Thus it says: “Pursuers of justice, who search for G‑d.” These are the righteous, the messengers of the Shechinah. It is as though they beseech G‑d for righteousness’s sake, to unite the Shechinah with the Holy One. This is the meaning of: “Look at the rock from where you were hewn, the pit from where you were dug.”
 Understand this!
 *Toldos Yaakov Yosef*, p. 100d
 
@@ -6691,8 +6691,8 @@ footnotes:
 I heard from my Master that a person’s *nefesh*, *ruach*, and *neshama* are embodied in the seven [lower] Sefiros, and that his *nefesh* corresponds to his servants and livestock.² If he blemishes his *nefesh –* his actions – then his servants and animals will cause him pain.
 The *ruach* – the “speaking spirit”³ – is his power of speech. If he damages his speech with slander, gossip and the like, it becomes people who will abuse him, and gossip about him. “Speech” also corresponds to marital union, as our Sages have said: “he sees her speaking.”⁴ Therefore, one’s wife is also his *ruach* – “if he is worthy, she is a helper, if not, she opposes him.”⁵
 The *neshama* dwells in the mind, where the sperm originates.⁶ Thus, it corresponds to his children. If he blemishes his thoughts, he will suffer from his children.
-Now, it is possible to elevate the *nefesh*, *ruach*, and *neshama* from all the Sefiros. However, as the *kelipas* *nogah* attaches itself to the seventh Sefirah of Malchus, it is very difficult to elevate the parts of one’s soul from there.
-All this teaches us that a person’s enemies come from his own blemished speech, and that he must elevate and repair his speech with words of prayer. He should pray that his enemies repent and be rectified, as in the story of Rabbi Meir and Beruria: “Let the sins be erased, but not the sinners.”⁷ If you do not do this, but reject them further, they will become even more material and hate you more.⁸ Thus, the Sages said: “Punishment, for the righteous, is also not good” (Proverbs 17:26).⁹ Because a Tzaddik’s enemy is his own *ruach*, which becomes a human being who hates him. He must fix this person and elevate him with his prayers, which "sweeten" him in his root. Then his *ruach*will be removed from him, and what is left will disappear by itself. ¹⁰ Thus, Moses was first a shepherd; later he gave them the Torah, and they became his disciples.¹¹
+Now, it is possible to elevate the *nefesh*, *ruach*, and *neshama* from all the Sefiros. However, as the *kelipas nogah* attaches itself to the seventh Sefirah of Malchus, it is very difficult to elevate the parts of one’s soul from there.
+All this teaches us that a person’s enemies come from his own blemished speech, and that he must elevate and repair his speech with words of prayer. He should pray that his enemies repent and be rectified, as in the story of Rabbi Meir and Beruria: “Let the sins be erased, but not the sinners.”⁷ If you do not do this, but reject them further, they will become even more material and hate you more.⁸ Thus, the Sages said: “Punishment, for the righteous, is also not good” (Proverbs 17:26).⁹ Because a Tzaddik’s enemy is his own *ruach*, which becomes a human being who hates him. He must fix this person and elevate him with his prayers, which "sweeten" him in his root. Then his *ruach* will be removed from him, and what is left will disappear by itself. ¹⁰ Thus, Moses was first a shepherd; later he gave them the Torah, and they became his disciples.¹¹
 *Toldos Yaakov Yosef*, p. 17c
 
 footnotes:
@@ -6902,7 +6902,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/170:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/170:1)
 
 
-**כי יצר לב האדם רע מנעוריו.**אמרו רבותינו ז"ל (קדושין ד"ל ע"ב) בראתי יצר הרע בראתי תורה תבלין, וזהו ענין הכתוב (תהילים מ״ח:ב׳) גדול ה' ומהולל מאוד בעיר אלהינו הר קדשו, רצה לומר, מאוד גדלה אהבתך וחיבתך אלינו, על דרך מה שאמר הכתוב (ישעיהו מ״ט:ג׳) ישראל אשר בך אתפאר, שיש להשם יתברך התפארות גדול ותענוג ושעשוע ממעשי הצדיק עם תורתו ותפלתו, ואף על פי שהכל ממך, אתה בראת יצר הרע ואתה בראת התורה, ואתה נותן בנו כח לכבוש את היצר הרע ולמתקו על ידי התורה, כמו תבלין לקדרה, נמצא הכל הוא ממך ומשלך ומכחך פעלנו כל זאת, ואף על פי כן יש לך תענוג גדול מזה ואתה מתפאר בנו כאילו עשינו הדבר מעוצם ידינו, ובזה ניכר אהבה עזה, וחיבה יתירה נודע לנו, שנקראים בנים למקום.
+**כי יצר לב האדם רע מנעוריו.** אמרו רבותינו ז"ל (קדושין ד"ל ע"ב) בראתי יצר הרע בראתי תורה תבלין, וזהו ענין הכתוב (תהילים מ״ח:ב׳) גדול ה' ומהולל מאוד בעיר אלהינו הר קדשו, רצה לומר, מאוד גדלה אהבתך וחיבתך אלינו, על דרך מה שאמר הכתוב (ישעיהו מ״ט:ג׳) ישראל אשר בך אתפאר, שיש להשם יתברך התפארות גדול ותענוג ושעשוע ממעשי הצדיק עם תורתו ותפלתו, ואף על פי שהכל ממך, אתה בראת יצר הרע ואתה בראת התורה, ואתה נותן בנו כח לכבוש את היצר הרע ולמתקו על ידי התורה, כמו תבלין לקדרה, נמצא הכל הוא ממך ומשלך ומכחך פעלנו כל זאת, ואף על פי כן יש לך תענוג גדול מזה ואתה מתפאר בנו כאילו עשינו הדבר מעוצם ידינו, ובזה ניכר אהבה עזה, וחיבה יתירה נודע לנו, שנקראים בנים למקום.
 
 
 **For the heart of man is evil from his youth.** (ibid. 8:21)
@@ -6954,7 +6954,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/171:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/171:1)
 
 
-**והיה בענני ענן על הארץ ונראתה הקשת בענן.**שמעתי בשם ר"י בעל שם טוב עננים הוא רמז על המחשבה:
+**והיה בענני ענן על הארץ ונראתה הקשת בענן.** שמעתי בשם ר"י בעל שם טוב עננים הוא רמז על המחשבה:
 (לשון חסידים במחשבות אות ל"ב בשם ס' רב ייבי בחידושים ע"ש באורך).
 
 
@@ -6973,7 +6973,7 @@ footnotes:
 
 
 I heard in the name of the Baal Shem Tov that the mind’s [sudden] illumination to the greatness of G‑d is like lightning. Just as lightning can instantly illuminate the whole world, so G‑d can illuminate a person’s mind in a second, so that he realizes the greatness of our Creator.
-*Rav Yebei,* *Tehilim* 18
+*Rav Yebei, Tehilim* 18
 
 
 ###### Ba'al Shem Tov, Noach 173:1
@@ -7007,7 +7007,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/175:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Noach/r/175:1)
 
 
-**וימת חרן על פני תרח אביו וגו'.**[ואיתא במדרש רבה פ' ל"ח סי' י"ט שאמר הרן בלבו אם אברהם נוצח אני משלו ואם נמרוד נוצח אני משלו, והובא בדש"י] שמעתי בשם הבעל שם טוב זללה"ה כשאדם בא לידי ספקות בוודאי אין השם יתברך אצלו, וזהו פירוש הגמרא (ברכות ד"ג ע"ב) מי איכא ספיקא קמי שמיא, כי הוודאי שמו כן תהלתו, ואדם שהוא נופל לספיקות אז בוודאי אין השם יתברך אצלו, עד כאן דבריו:
+**וימת חרן על פני תרח אביו וגו'.** [ואיתא במדרש רבה פ' ל"ח סי' י"ט שאמר הרן בלבו אם אברהם נוצח אני משלו ואם נמרוד נוצח אני משלו, והובא בדש"י] שמעתי בשם הבעל שם טוב זללה"ה כשאדם בא לידי ספקות בוודאי אין השם יתברך אצלו, וזהו פירוש הגמרא (ברכות ד"ג ע"ב) מי איכא ספיקא קמי שמיא, כי הוודאי שמו כן תהלתו, ואדם שהוא נופל לספיקות אז בוודאי אין השם יתברך אצלו, עד כאן דבריו:
 (פרי חיים אבות פ"א משנה ט"ז).
 
 
@@ -7030,7 +7030,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/1:1)
 
 
-**ויאמר ה' אל אברם לך לך מארצך וגו'.**שמעתי בזה מאדוני אבי ז"ל שאמר בשם אדוני אבי זקיני דיב"ש נ"ע כאן מרומז יחוד של קריאת שמע, לך מספד חמשין אתוון דיחודא, במסירת נפש, וזהו מארצך וכו':
+**ויאמר ה' אל אברם לך לך מארצך וגו'.** שמעתי בזה מאדוני אבי ז"ל שאמר בשם אדוני אבי זקיני דיב"ש נ"ע כאן מרומז יחוד של קריאת שמע, לך מספד חמשין אתוון דיחודא, במסירת נפש, וזהו מארצך וכו':
 (דגל מחנה אפרים לך).
 
 
@@ -7047,7 +7047,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/3:1)
 
 
-**לך לך מארצך וגו'.**ובפירש"י ועוד שאודיע טבעך בעולם, שמעתי ממורי זלה"ה בשם רבינו סעדיה גאון כי עיקר בריאת האדם בעולם הזה הוא לשבר מדות רעות שלו הטבעיות, ובזה מעלה וכו':
+**לך לך מארצך וגו'.** ובפירש"י ועוד שאודיע טבעך בעולם, שמעתי ממורי זלה"ה בשם רבינו סעדיה גאון כי עיקר בריאת האדם בעולם הזה הוא לשבר מדות רעות שלו הטבעיות, ובזה מעלה וכו':
 (בן פורת יוסף דכ"ז ע"ב). ובזה מעלה מדרגה הנקרא **טבעך** [מה שהוא דרך הטבע] **בעולם** עליון שנקרא עולם לשון העלם והסתר: (כן סיים בה בכתר שם טוב ד"ג ע"ב).
 
 
@@ -7069,7 +7069,7 @@ I heard from my Master in the name of Rav Sa’adiah Gaon, that a person is crea
 For instance, if the heat of his liver makes him hot-tempered,¹ he should break his inclination and anger as much as possible. Likewise, if an over-excitable nature causes him to spill seed, G‑d forbid, he should break this [characteristic]. And there is no virtue in being depressed by nature, to bemoan and complain even when serving G‑d. And if a person’s is a hedonist and reveler by nature, he should break his trait and do the opposite.
 This is what the Sages said: “One who is born on a Tuesday will be wealthy and adulterous (*atir v’zanai*).”² The problem is that these are opposite traits. If he is adulterous, it is more likely that he will be poor, as it is written: “On account of a harlot, a man is brought to a loaf of bread…” (Proverbs 6:26).³ “He with big pumpkins and she with small ones.”⁴
 Rather, this must refer to a person who by nature is adulterous, but who breaks his nature and becomes a *zanai* – one who sells different types of foodstuff (*mazon*), as Rashi says about Rachav: “A woman of *zonah*” (Joshua 2:1) – that she sold different types of *mazon*. Therefore, it is good that he is rich and a *zanai*.
-*Ben Poras Yosef,*p. 85b
+*Ben Poras Yosef,* p. 85b
 
 footnotes:
 ¹ Anger was thought to be a result of too much heat in the liver.
@@ -7083,11 +7083,11 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/5:1)
 
 
-**ונברכו בך כל משפחות האדמה**שמעתי ממורי כשיש כמה רשעים בעיר או מדינה המתנהגין בשקר, ויש ביניהם צדיק המתנהג באמת, כאשר עוסק בתורה ותפלה ומדבק את עצמו אל האמת אז יתפרדו כל פועלי און ושקר וכו' ודפח"ח:
+**ונברכו בך כל משפחות האדמה** שמעתי ממורי כשיש כמה רשעים בעיר או מדינה המתנהגין בשקר, ויש ביניהם צדיק המתנהג באמת, כאשר עוסק בתורה ותפלה ומדבק את עצמו אל האמת אז יתפרדו כל פועלי און ושקר וכו' ודפח"ח:
 (תוי"י פ' וירא ד"כ ע"ג).
 
 
-…and in you will be blessed all the families of the earth</b> (Genesis 12:3)
+…and in you will be blessed all the families of the earth (Genesis 12:3)
 When there are a number of wicked people in a city or in a country who act deceitfully, and there is one Tzaddik among them who acts truthfully, when he studies Torah, prays and attaches himself to truth, “all the workers of iniquity and liars will be dispersed.”⁵
 *Toldos Yaakov Yosef*, *Vayera*, p. 20c
 
@@ -7104,7 +7104,7 @@ footnotes:
 (דגל מחנה אפרים וארא ד"ה או יאמר וארא ע"ש).
 
 
-And Abram took Sarai his wife, his nephew Lot, and all their belongings, as well as the souls that they made in Haran; and they left to go into the land of Canaan…</b> (Ibid. 12:5)
+And Abram took Sarai his wife, his nephew Lot, and all their belongings, as well as the souls that they made in Haran; and they left to go into the land of Canaan… (Ibid. 12:5)
 When a person is in a state of small-mindedness (*mohin d’katnus*), he gives birth to the souls of converts.⁶ This is the meaning of: “the souls that they made in Haran,” which is the three aspects of Elokim in Smallness,⁷ having the numerical value of the word Haran.⁸
 *Degel Machane Ephraim*, Vayera, p. 5.
 
@@ -7243,7 +7243,7 @@ footnotes:
 **And it came to pass, as they approached Egypt, that [Abraham] said to his wife Sarai: Behold, please (*na*), I realize now that you are a good-looking woman.**
 Is it possible that he never saw her before? Rather, Abraham was a “chariot” for the Divine, and his thoughts were constantly bound to the Root of Thought. He never saw her physical beauty before, for he was very distant from it. Though he saw her all the time, his thoughts never connected to physical vision. Thus, he did not recognize [her beauty] until now. Only when he went to Egypt does it say: “And Abram *descended* to Egypt” – he descended from his prior level. For the wicked people in the time of the Great Flood cast the aspect of Torah and thought down into the impure shell of Egypt.⁷ Thus, Israel had to descend there to collect the sparks and unite them as before. For the Egyptians were filled with lust, whose root is the World of Love,⁸ and it fell to Egypt from the Torah, which is the aspect of love (*chesed*), as it is written: “And the Torah of love is upon her tongue” (Proverbs 31:26).
 Israel, however, did not descend into lust, as the verses testify: “*HaReubeni*, *HaShimoni* – the letter *hey* on one side, the letter *yud* on the other.”⁹ And thus, they were able to raise the fallen love to its root, and to the Torah, that is called “love.” And this reason, they could receive the Torah immediately, in the third month [after the exodus], because they had redeemed the aspect of the Torah that had been in exile.
-However, in the time of Abraham, the redemption of the sparks had not been completed. Therefore, when Abram went to Egypt and descended from his level, he started to have thoughts that reflected the Breakage, as it says: “For a tzaddik falls seven times, and rises again…” (Proverbs 24:16). Meaning, a tzaddik falls in the aspect of seven, which are the seven types of thoughts that fell from their source.¹⁰ But because he is a tzaddik, he rises and unites the thoughts with their root in the Source of Thought, which is called *Chochmah*(Wisdom), the aspect of “My sister.” Thus, his service is considered even higher.
+However, in the time of Abraham, the redemption of the sparks had not been completed. Therefore, when Abram went to Egypt and descended from his level, he started to have thoughts that reflected the Breakage, as it says: “For a tzaddik falls seven times, and rises again…” (Proverbs 24:16). Meaning, a tzaddik falls in the aspect of seven, which are the seven types of thoughts that fell from their source.¹⁰ But because he is a tzaddik, he rises and unites the thoughts with their root in the Source of Thought, which is called *Chochmah* (Wisdom), the aspect of “My sister.” Thus, his service is considered even higher.
 Therefore, Abraham said: “**Behold, please, I realize now**” that I have fallen from my level, so much so that I realize “**that you are a good-looking woman,**” which I did not see before. And he her taught how one escapes from this – from Egypt – by saying that “**you are my sister.**” Meaning, by clinging to the aspect of “My sister,” which is the supernal Wisdom. Then the thought that is in Egypt, that came not to disrupt him, but to be elevated to its source, to serve G‑d [will be redeemed]. And this is “**They will… enliven my soul through your efforts.**”
 *Me’or Einayim*, *Lech Lecha*
 
@@ -7321,7 +7321,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/19:1)
 
 
-**ויעל אברם ממצרים וגו'.**בזוהר הקדוש (דפ"א ע"ב) ויהי כאשר הקריב לבא מצרימה, אמר ר"א כאשר קרב מיבעיא ליה, אלא כדכתיב (בפ' בשלח) ופרעה הקריב לישראל בתיובתא, אוף הכי הקריב דאקריב גרמיה לקודשא בריך הוא כדקא יאות, לבא מצרימה לאשגחא באינון דרגין, ולאתרחקא מנהון מעובדי מצרים וכו', אמרי אחותי את כמה דאת אמר (משלי זיי"ן) אמור לחכמה אחותי, ולהבין זה נ"ל דקשה דאם נתירא למה ירד למצרים בלא רשות כמבואר שם, ואומר שהוא עיקר שורש הדבר לעבודת ה', וסודו ידוע, כי הוא דעייל ונפיק, כי אדם מצד כללותו מטוב ורע אי אפשר שיהיה תמיד במדרגה אחת, אפילו הקדושים בארץ, כי לפעמים עולה ולפעמים יורד, גם מצר שנקרא עולם קטן, וכמו שלמעלה יש קטנות וגדלות כנודע, כך באדם צריך שיהיו בו מדרגות אלו, והחכם אשר עיניו בראשו, קודם שירד מצרימה, שהוא ירידה ממדרגתו שהיה בה תחלה, צריך לקשר את עצמו תחלה בדבקות השם יתברך, שגם אם ירד מטה לטעם הנ"ל, או להעלות גם מדרגות התחתונים אשר ירד להם, כדי להעלות ניצוצין, או להעלות בני אדם ובני איש שהם במדרגה תחתונה, כאשר זכרתי במשל השר היורד להעלות בן המלך שנעשה הדיוט וכו' אם יקשר את עצמו תחילה בדביקה וחשיקה וחפיצה בו יתברך אז לא תפרד בו הדבקות גם אם ירד לשם, שיזכה לחזור ולעלות, וכמו שהיורד לבור קושר את עצמו תחילה בחבל כדי שיאחז בו לעלות מהבור, כך שורש ישראל הם יעקב חבל נחלתו, לאחוז בו בחבל זה הקשור בו יתברך ולעלות בו, וזהו סוד דעייל ונפיק, וזהו כוונת אברהם אבינו עליו השלום, וזהו שאמר כאשר הקריב לבא מצרימה, לאשגחא באינון דרגין ושלא ישאר ח"ו, רק שיזכה לעלות משם, ולאתרחקא מעובדי מצרים, ר"ל לברר הטוב מן הרע, לכך הקריב את עצמו להקדוש ברוך הוא כדקא יאות, ושוב לא יעלה מורא על ראשו, כי גם כשיורד מצרימה, יהיה דבוק ביראתו יתברך שמו, שהוא ראשית חכמה יראת ה', וזהו שאמר אמרי נא אחותי את כמו אמור לחכמה אחותי את, בדביקה כמו אח ואחות כנודע בזוהר (פ' וירא דקי"ב ע"א) דבין איש ואשתו יכול ליפרד על ידי גט, מה שאין כן כאח ואחות וכאשר זכרתי בפסוק (שיר השירים ח') מי יתנך כאח לי:
+**ויעל אברם ממצרים וגו'.** בזוהר הקדוש (דפ"א ע"ב) ויהי כאשר הקריב לבא מצרימה, אמר ר"א כאשר קרב מיבעיא ליה, אלא כדכתיב (בפ' בשלח) ופרעה הקריב לישראל בתיובתא, אוף הכי הקריב דאקריב גרמיה לקודשא בריך הוא כדקא יאות, לבא מצרימה לאשגחא באינון דרגין, ולאתרחקא מנהון מעובדי מצרים וכו', אמרי אחותי את כמה דאת אמר (משלי זיי"ן) אמור לחכמה אחותי, ולהבין זה נ"ל דקשה דאם נתירא למה ירד למצרים בלא רשות כמבואר שם, ואומר שהוא עיקר שורש הדבר לעבודת ה', וסודו ידוע, כי הוא דעייל ונפיק, כי אדם מצד כללותו מטוב ורע אי אפשר שיהיה תמיד במדרגה אחת, אפילו הקדושים בארץ, כי לפעמים עולה ולפעמים יורד, גם מצר שנקרא עולם קטן, וכמו שלמעלה יש קטנות וגדלות כנודע, כך באדם צריך שיהיו בו מדרגות אלו, והחכם אשר עיניו בראשו, קודם שירד מצרימה, שהוא ירידה ממדרגתו שהיה בה תחלה, צריך לקשר את עצמו תחלה בדבקות השם יתברך, שגם אם ירד מטה לטעם הנ"ל, או להעלות גם מדרגות התחתונים אשר ירד להם, כדי להעלות ניצוצין, או להעלות בני אדם ובני איש שהם במדרגה תחתונה, כאשר זכרתי במשל השר היורד להעלות בן המלך שנעשה הדיוט וכו' אם יקשר את עצמו תחילה בדביקה וחשיקה וחפיצה בו יתברך אז לא תפרד בו הדבקות גם אם ירד לשם, שיזכה לחזור ולעלות, וכמו שהיורד לבור קושר את עצמו תחילה בחבל כדי שיאחז בו לעלות מהבור, כך שורש ישראל הם יעקב חבל נחלתו, לאחוז בו בחבל זה הקשור בו יתברך ולעלות בו, וזהו סוד דעייל ונפיק, וזהו כוונת אברהם אבינו עליו השלום, וזהו שאמר כאשר הקריב לבא מצרימה, לאשגחא באינון דרגין ושלא ישאר ח"ו, רק שיזכה לעלות משם, ולאתרחקא מעובדי מצרים, ר"ל לברר הטוב מן הרע, לכך הקריב את עצמו להקדוש ברוך הוא כדקא יאות, ושוב לא יעלה מורא על ראשו, כי גם כשיורד מצרימה, יהיה דבוק ביראתו יתברך שמו, שהוא ראשית חכמה יראת ה', וזהו שאמר אמרי נא אחותי את כמו אמור לחכמה אחותי את, בדביקה כמו אח ואחות כנודע בזוהר (פ' וירא דקי"ב ע"א) דבין איש ואשתו יכול ליפרד על ידי גט, מה שאין כן כאח ואחות וכאשר זכרתי בפסוק (שיר השירים ח') מי יתנך כאח לי:
 (תוי"י ר"פ בהעלותך דקל"ה ע"ד)
 
 
@@ -7330,7 +7330,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/20:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/20:1)
 
 
-**וילך למסעיו וגו'.**כתיב (תהילים ל״ז:כ״ג) מה' מצעדי גבר כוננו ודרכו יחפץ, והוא כפל מצעדי ודרכו, ואמר הבעל שם טוב ז"ל כי מה' מצעדי גבר כוננו, כי מה שמוליך השם יתברך את האדם לאיזה מקום על ידי מבוקש שיש לאדם לזה המקום, אבל ודרכו יחפץ, כי השם יתברך רוצה לתקן האדם שם, להעלות ניצוצות הקדושות שבמקום זה, וזהו ודרכו יחפץ, כי השם יתברך חפץ דרכו, ולא מבוקש שיש לאדם שם, וכשמעלה הניצוצות הקדושות, אז נעשה יחוד בין שני שמות הוי"ה ואדני וכו':
+**וילך למסעיו וגו'.** כתיב (תהילים ל״ז:כ״ג) מה' מצעדי גבר כוננו ודרכו יחפץ, והוא כפל מצעדי ודרכו, ואמר הבעל שם טוב ז"ל כי מה' מצעדי גבר כוננו, כי מה שמוליך השם יתברך את האדם לאיזה מקום על ידי מבוקש שיש לאדם לזה המקום, אבל ודרכו יחפץ, כי השם יתברך רוצה לתקן האדם שם, להעלות ניצוצות הקדושות שבמקום זה, וזהו ודרכו יחפץ, כי השם יתברך חפץ דרכו, ולא מבוקש שיש לאדם שם, וכשמעלה הניצוצות הקדושות, אז נעשה יחוד בין שני שמות הוי"ה ואדני וכו':
 (מאור עינים ויקהל)
 
 
@@ -7382,7 +7382,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/24:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/24:1)
 
 
-**וישב את כל הרכוש וגו'**שמעתי בזה הקדמה מאדוני אבי זקיני נ"ע **[הבעל שם טוב]** זללה"ה כי יש לכל צדיק וצדיק ניצוצין קדישין השייכים לשורש נשמתו, אשר צריך לתקן ולהעלותם, אפילו משרתיו ובהמתיו וכליו הכל יש בהם ניצוצין קדושים וצריך הוא לתקנם ולהעלותם לשרשם, כמו שאמר ר' נחמן הארידענקר ז"ל נפש חיה הוא שמו, פירוש הנפש חיה החיות והנשמות של האדם הוא שמו של האדם, עד כאן, ואם תבין ותעיין היטב בפסוק ויקחו את לוט ואת רכושו בן אחי אברם תמצא שורש הדברים, כי היו ניצוצי הצדיק, וצריך לתקנם להעלותם לשרשם, והבן היטב:
+**וישב את כל הרכוש וגו'** שמעתי בזה הקדמה מאדוני אבי זקיני נ"ע **[הבעל שם טוב]** זללה"ה כי יש לכל צדיק וצדיק ניצוצין קדישין השייכים לשורש נשמתו, אשר צריך לתקן ולהעלותם, אפילו משרתיו ובהמתיו וכליו הכל יש בהם ניצוצין קדושים וצריך הוא לתקנם ולהעלותם לשרשם, כמו שאמר ר' נחמן הארידענקר ז"ל נפש חיה הוא שמו, פירוש הנפש חיה החיות והנשמות של האדם הוא שמו של האדם, עד כאן, ואם תבין ותעיין היטב בפסוק ויקחו את לוט ואת רכושו בן אחי אברם תמצא שורש הדברים, כי היו ניצוצי הצדיק, וצריך לתקנם להעלותם לשרשם, והבן היטב:
 (דגל מחנה אפרים פ' לך).
 
 
@@ -7391,7 +7391,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/25:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/25:1)
 
 
-**ויאמר אברם הן לי לא נתת זרע וגו'.**שמעתי מן אדוני אבי זקיני זלה"ה דמי שמת ואין לו בן אינו יכול למיעול בפרגודא דלעילא, ואפילו מי שיש לו בן רק שאינו נוהג עצמו כשורה, או שיש לו כמה חסרונות הוא גם כן חסרון לאביו, כהאי עובדא בזוהר (פ' שמות דט"ז ע"ב) בבר ליואי ע"ש, אבל להיפוך אם הבן הוא צדיק בשלימות המדות, ואין חסר לו כלום, הוי עלייה גם כן לאביו:
+**ויאמר אברם הן לי לא נתת זרע וגו'.** שמעתי מן אדוני אבי זקיני זלה"ה דמי שמת ואין לו בן אינו יכול למיעול בפרגודא דלעילא, ואפילו מי שיש לו בן רק שאינו נוהג עצמו כשורה, או שיש לו כמה חסרונות הוא גם כן חסרון לאביו, כהאי עובדא בזוהר (פ' שמות דט"ז ע"ב) בבר ליואי ע"ש, אבל להיפוך אם הבן הוא צדיק בשלימות המדות, ואין חסר לו כלום, הוי עלייה גם כן לאביו:
 (דגל מחנה אפרים פ' קרח בפסוק הבדלו ד"ה או יאמר).
 
 
@@ -7400,14 +7400,14 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/26:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/26:1)
 
 
-**ויוצא אותו החוצה וגו'.**אמר לפניו רבונו של עולם נסתכלתי באצטגנינות שלי ואיני ראוי להוליד בן, אמר לו צא מאצטגנינות שלך שאין מזל לישראל (שבת דקנ"ו ע"א), והקשו בתוספות הא אמרינן (במועד קטן דכ"ח ע"א) בני חיי ומזוני לאו בזכותא תליא מלתא אלא במזלא, ואמד הבעל שם טוב ז"ל **אי"ן** ר"ל דבר שהוא אין, שהוא הרצון הנקרא **אין**, לרוב ההעלם שאין משיגים, זהו מזל לישראל, וזהו כוונת חכמינו ז"ל גם כן, בני חיי ומזוני לאו בזכותא תליא אלא במזלא, היינו **במזל א** שהוא הרצון, מה שנוזל מהרצון כדכתיב (בפ' תשא) וחנותי את אשר אחון, שהוא ברצון, ורצון הוא **א** שהוא ראשית הכל, והוא למעלה מזכות, כי מה שמגיע בזכות אינו חסד של אמת, שהרי מגיע לו התשלום, והחסד של אמת הוא ברצון בלי זכות, וזהו במזל א תלוי הדבר, והוא חסד של אמת, ונקרא **חס ד'** שחס על מדרגת הדלים לקרבו, וזהו העיקר:
+**ויוצא אותו החוצה וגו'.** אמר לפניו רבונו של עולם נסתכלתי באצטגנינות שלי ואיני ראוי להוליד בן, אמר לו צא מאצטגנינות שלך שאין מזל לישראל (שבת דקנ"ו ע"א), והקשו בתוספות הא אמרינן (במועד קטן דכ"ח ע"א) בני חיי ומזוני לאו בזכותא תליא מלתא אלא במזלא, ואמד הבעל שם טוב ז"ל **אי"ן** ר"ל דבר שהוא אין, שהוא הרצון הנקרא **אין**, לרוב ההעלם שאין משיגים, זהו מזל לישראל, וזהו כוונת חכמינו ז"ל גם כן, בני חיי ומזוני לאו בזכותא תליא אלא במזלא, היינו **במזל א** שהוא הרצון, מה שנוזל מהרצון כדכתיב (בפ' תשא) וחנותי את אשר אחון, שהוא ברצון, ורצון הוא **א** שהוא ראשית הכל, והוא למעלה מזכות, כי מה שמגיע בזכות אינו חסד של אמת, שהרי מגיע לו התשלום, והחסד של אמת הוא ברצון בלי זכות, וזהו במזל א תלוי הדבר, והוא חסד של אמת, ונקרא **חס ד'** שחס על מדרגת הדלים לקרבו, וזהו העיקר:
 (מאור עינים בליקוטים ד"ה כשרצה אברהם).
 
 
 **And He brought him outside and said: “Look at the sky, and count the stars, if you are able to count them.” Then He said to him: “So shall your descendants be.”** (Ibid. 15:5)
 Abraham said to G‑d: “Master of the World! I looked at my astrological chart, and I am not able to have a son.” G‑d said to him: “Put aside your astrology! No constellation rules Israel (*ein mazal b’Yisroel*).”¹⁶
 Tosephos asks a question on this. Doesn’t it say: “Children, life and livelihood do not depend upon merit, but upon one’s constellation (*mazla*)”?¹⁷
-The Baal Shem Tov answered: “Nothingness” (*Ayin*) is the constellation of Israel. Meaning, that which is nothing – i.e. the [Supernal] Will called “Nothing” due to its great concealment in that it cannot be grasped – is the ruling force of Israel. This, too, is what the Sages meant: “Children, life, and livelihood do not depend upon merit, but upon one’s *mazla*(מזלא).” That is, *mazal aleph* – מזל-א – that which flows down¹⁸ from the Will, as it is written: “I will be gracious to whom I will be gracious” (Exodus 33:19), which refers to the Will. And the Will is *aleph*, which is the beginning of all, transcending all worthiness. For that which comes as a reward is not true kindness, in .that it comes as recompense. True kindness depends upon the Will, [that comes] without any merit. And this is: “…it depends upon one’s *mazal aleph*,” which is true kindness. It is called *chas dalet* – חס-ד¹⁹ – for He takes compassion (*chas*) on the level of the indigent (*dalim*) to draw them near. This is the main thing.
+The Baal Shem Tov answered: “Nothingness” (*Ayin*) is the constellation of Israel. Meaning, that which is nothing – i.e. the [Supernal] Will called “Nothing” due to its great concealment in that it cannot be grasped – is the ruling force of Israel. This, too, is what the Sages meant: “Children, life, and livelihood do not depend upon merit, but upon one’s *mazla* (מזלא).” That is, *mazal aleph* – מזל-א – that which flows down¹⁸ from the Will, as it is written: “I will be gracious to whom I will be gracious” (Exodus 33:19), which refers to the Will. And the Will is *aleph*, which is the beginning of all, transcending all worthiness. For that which comes as a reward is not true kindness, in .that it comes as recompense. True kindness depends upon the Will, [that comes] without any merit. And this is: “…it depends upon one’s *mazal aleph*,” which is true kindness. It is called *chas dalet* – חס-ד¹⁹ – for He takes compassion (*chas*) on the level of the indigent (*dalim*) to draw them near. This is the main thing.
 *Me’or Einayim, Likutim*
 
 footnotes:
@@ -7422,7 +7422,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/27:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/27:1)
 
 
-**הבט נא השמימה וספור הכוכבים וגו' כה יהיה זרעך.**בשם הבעל שם טוב הקדוש ז"ל, שפירש, דכמו שהכוכבים נראים למטה קטנים ולמעלה בשמים הם גדולים מאוד, כן בני ישראל נראים קטנים למטה בעולם הזה, ובעולם העליון הם גדולים למאוד:
+**הבט נא השמימה וספור הכוכבים וגו' כה יהיה זרעך.** בשם הבעל שם טוב הקדוש ז"ל, שפירש, דכמו שהכוכבים נראים למטה קטנים ולמעלה בשמים הם גדולים מאוד, כן בני ישראל נראים קטנים למטה בעולם הזה, ובעולם העליון הם גדולים למאוד:
 (בית ישראל פ' לך אות ל"ו)
 
 
@@ -7431,7 +7431,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/28:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/28:1)
 
 
-**והאמין בה' ויחשבה לו צדקה.**כתב בזוהר (פ' לך ד"צ ע"ב) ויחשבה לו דאף על גב דאיהו דינא כאילו הוא רחמי וכו', וכאשר בארתי זה במקום אחר דעל ידי האמנה הוא מקשר מלכות הנקרא אני אל המחשבה הנקרא אין, ועל ידי זה יוכל לבטל כל גזרות רעות, כאשר שמעתי זה ממודי ודפח"ח, ונעשה גם כן מן צדק צדקה וכו':
+**והאמין בה' ויחשבה לו צדקה.** כתב בזוהר (פ' לך ד"צ ע"ב) ויחשבה לו דאף על גב דאיהו דינא כאילו הוא רחמי וכו', וכאשר בארתי זה במקום אחר דעל ידי האמנה הוא מקשר מלכות הנקרא אני אל המחשבה הנקרא אין, ועל ידי זה יוכל לבטל כל גזרות רעות, כאשר שמעתי זה ממודי ודפח"ח, ונעשה גם כן מן צדק צדקה וכו':
 (תוי"י פ' חיי דכ"ג ע"א).
 
 
@@ -7440,7 +7440,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/29:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/29:1)
 
 
-**והאמין בה'.**האמנה בו יתברך שמו, הוא הדביקה והוא תכלית השלימות וכו' והאמונה הוא סיבה לבטחון שיבטח בהשי"ת בכל מאורעותיו, ויאהב להשם יתברך לעבדו וכו':
+**והאמין בה'.** האמנה בו יתברך שמו, הוא הדביקה והוא תכלית השלימות וכו' והאמונה הוא סיבה לבטחון שיבטח בהשי"ת בכל מאורעותיו, ויאהב להשם יתברך לעבדו וכו':
 (תוי"י פ' עקב דק"פ ע"ב).
 
 
@@ -7449,7 +7449,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/30:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/30:1)
 
 
-**והאמין בה'.**האמנה היינו דבקות כמו שביאר מורי ש"ן וכתבתי מזה במקום אחר:
+**והאמין בה'.** האמנה היינו דבקות כמו שביאר מורי ש"ן וכתבתי מזה במקום אחר:
 (צפנת פענח דקי"ז ע"ד)
 
 
@@ -7467,7 +7467,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/32:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/32:1)
 
 
-**ועבדום וענו אותם ארבע מאות שנה וגו'.**שמעתי בשם המגיד זללה"ה שאמר בשם הבעש"ט נ"ע דיש דברים שנעשים בהמשך זמן ארוך כגון בית דירה גדולה ובו חדרים נאים ואילנות טובות, אם רצון האדם לתפוס זה במחשבה יכול לתפוס כל הדבר בשעה אחת וברגע אחד, אבל אם ברצונו אחר כך לסדר הדבר ולעשות רצונו, צריך להיות נמשך בזמן ארוך, דהמחשבה מקצר הדבר והעשייה הוא בהמשכה, ואם האדם עושה מצוות ומעשים טובים, אז נעשה זאת למעלה מן העולם, ומדבק את עצמו לעולם המחשבה, וזהו שאמר הקדוש ברוך הוא לאברהם אבינו, אם יעשו ישראל רצוני ומצוותי, אז יהיה עולם המחשבה ויהיה הזמן קצר, ואם לאו יהיה ארבע מאות שנה, וזהו (דאיתא במכילתא בסדר הגדה) ברוך הוא שהקדוש ברוך הוא חישב את הקץ לעשות כו' היינו שהיה במחשבה [וזהו חישב], וגם לעשות שיהיה בעשייה כמו השני דרכים הנ"ל:
+**ועבדום וענו אותם ארבע מאות שנה וגו'.** שמעתי בשם המגיד זללה"ה שאמר בשם הבעש"ט נ"ע דיש דברים שנעשים בהמשך זמן ארוך כגון בית דירה גדולה ובו חדרים נאים ואילנות טובות, אם רצון האדם לתפוס זה במחשבה יכול לתפוס כל הדבר בשעה אחת וברגע אחד, אבל אם ברצונו אחר כך לסדר הדבר ולעשות רצונו, צריך להיות נמשך בזמן ארוך, דהמחשבה מקצר הדבר והעשייה הוא בהמשכה, ואם האדם עושה מצוות ומעשים טובים, אז נעשה זאת למעלה מן העולם, ומדבק את עצמו לעולם המחשבה, וזהו שאמר הקדוש ברוך הוא לאברהם אבינו, אם יעשו ישראל רצוני ומצוותי, אז יהיה עולם המחשבה ויהיה הזמן קצר, ואם לאו יהיה ארבע מאות שנה, וזהו (דאיתא במכילתא בסדר הגדה) ברוך הוא שהקדוש ברוך הוא חישב את הקץ לעשות כו' היינו שהיה במחשבה [וזהו חישב], וגם לעשות שיהיה בעשייה כמו השני דרכים הנ"ל:
 (כן הוא בכתבי הרר"ש ז"ל מבעלז בפ' שמיני).
 
 
@@ -7476,7 +7476,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/33:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/33:1)
 
 
-**וגם את הגוי אשר יעבודו דן אנכי וגו'**שמעתי ממורי פירוש הכתוב (תהילים ס״ט:כ״ז) כי אתה אשר הכית רדפו כו' תנה עון על עונם וכו' ימחו מספר חיים כו', והקשה הא לכאודה איפכא משמע שעשו שליחות הקדוש ברוך הוא, ולמה יענשו, וביאר על פי משל, שהיה מלכות אחת אדוק מאוד בעבו"ז, הידוע באדום ופעם אחת עשה משתה לכמה שרי מדינות ומלכים, ובטוב לבו ביין שאל את פי כל שרי מדינה ומדינה על מהות עבו"ז שלו, והשיבו כל אחד את אשר עם לבבו, אף שיש לכל אחד עבו"ז מיוחדת, מכל מקום הודו קצת לעבו"ז שלו שהיה נביא זה אומר בכה וזה אומר בכה, ובהגיע לשאול פי היהודי אמר שהיה אותו האיש אדם רשע מישראל, וחרפה היה לו מאוד למלך למיצר לו, אמר לו נמשיל לך משל, שהיה איש אחד בקי באבנים טובות, והיה לו אבן שהיה בו רימה, באופן שלא יוצלח לשום דבר, ואינו שוה בעיניו אף פרוטה אחת, מה עשה, כסות ולשון שינה איך שהוא עובד אדמה ויש לו למכור אבן אחת באין מבין מהות האבן, ומכרו לאיש אחד בכמה זהובים, וזה מכר לחבריו, וחבירו לחבירו עד שהגיע למלך, ובהגיעו לרשות המלך קרא לכל מביני האבנים טובים שיאמרו ערך האבן, וכל אחד הפריז על ערך האבן כדי להחניף למלך עד שהגיע לשאול פי אותו המבין שמכר את האבן, ואמר שאינו שוה כלום כי יש בו חסרון, וחרה למלך עד למאוד, והשיב זה האיש, הלא אני הוא שהחלפתי שמלותי ומכרתי אבן זה וממני הוא, כך הענין בעבו"ז הוא מזרע ישראל ומי יודע מהותו יותר ממנו.
+**וגם את הגוי אשר יעבודו דן אנכי וגו'** שמעתי ממורי פירוש הכתוב (תהילים ס״ט:כ״ז) כי אתה אשר הכית רדפו כו' תנה עון על עונם וכו' ימחו מספר חיים כו', והקשה הא לכאודה איפכא משמע שעשו שליחות הקדוש ברוך הוא, ולמה יענשו, וביאר על פי משל, שהיה מלכות אחת אדוק מאוד בעבו"ז, הידוע באדום ופעם אחת עשה משתה לכמה שרי מדינות ומלכים, ובטוב לבו ביין שאל את פי כל שרי מדינה ומדינה על מהות עבו"ז שלו, והשיבו כל אחד את אשר עם לבבו, אף שיש לכל אחד עבו"ז מיוחדת, מכל מקום הודו קצת לעבו"ז שלו שהיה נביא זה אומר בכה וזה אומר בכה, ובהגיע לשאול פי היהודי אמר שהיה אותו האיש אדם רשע מישראל, וחרפה היה לו מאוד למלך למיצר לו, אמר לו נמשיל לך משל, שהיה איש אחד בקי באבנים טובות, והיה לו אבן שהיה בו רימה, באופן שלא יוצלח לשום דבר, ואינו שוה בעיניו אף פרוטה אחת, מה עשה, כסות ולשון שינה איך שהוא עובד אדמה ויש לו למכור אבן אחת באין מבין מהות האבן, ומכרו לאיש אחד בכמה זהובים, וזה מכר לחבריו, וחבירו לחבירו עד שהגיע למלך, ובהגיעו לרשות המלך קרא לכל מביני האבנים טובים שיאמרו ערך האבן, וכל אחד הפריז על ערך האבן כדי להחניף למלך עד שהגיע לשאול פי אותו המבין שמכר את האבן, ואמר שאינו שוה כלום כי יש בו חסרון, וחרה למלך עד למאוד, והשיב זה האיש, הלא אני הוא שהחלפתי שמלותי ומכרתי אבן זה וממני הוא, כך הענין בעבו"ז הוא מזרע ישראל ומי יודע מהותו יותר ממנו.
 
 
 ###### Ba'al Shem Tov, Lech Lecha 33:2
@@ -7502,7 +7502,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/35:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/35:1)
 
 
-**ביום ההוא כרת ה' את אברם ברית לאמר לזרעך נתתי את הארץ הזאת וגו', ואת הכנעני וגו'.**ענין שבעה אומות הללו שהם נגד זיי"ן מדות דקדושה חג"ת נהי"ס מבואר לקמן בפ' שמות עיין שם באות י"א:
+**ביום ההוא כרת ה' את אברם ברית לאמר לזרעך נתתי את הארץ הזאת וגו', ואת הכנעני וגו'.** ענין שבעה אומות הללו שהם נגד זיי"ן מדות דקדושה חג"ת נהי"ס מבואר לקמן בפ' שמות עיין שם באות י"א:
 
 
 ###### Ba'al Shem Tov, Lech Lecha 36:1
@@ -7510,7 +7510,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/36:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/36:1)
 
 
-**ונתתי לך ולזרעך אחריך את ארץ מגוריך וגו' והייתי להם לאלהים.**וברש"י אבל הדר בחוץ לארץ כמו שאין לו אלוה, שמעתי ממורי זלה"ה ביאור ש"ס סוף כתובות (דק"י ע"ב) כל הדר בארץ ישראל דומה כמי שיש לו אלוה וכל הדר בחוץ לארץ דומה כמי שאין לו אלוה וכו' יעו"ש, והקשה הדיוקים אהדדי, וגם יציבא בארעא וכו' וביאר זה על פי מה שביאר משנה (אבות פ"ה) מה בין תלמידי אברהם אבינו לתלמידי בלעם הרשע וכו', והכי נמי כך, מי שהוא מתלמידי אברהם אבינו ומתמיד בתודה ובעבודת ה' כל היום נקרא דר בארץ ישראל, ופעם אחרת כשנזדמן לו ביטול תורה או תפלה, שאז דר בחוץ לארץ דומה לו כמי שאין לו אלוה, ובהיפך וגו' ודפח"ח:
+**ונתתי לך ולזרעך אחריך את ארץ מגוריך וגו' והייתי להם לאלהים.** וברש"י אבל הדר בחוץ לארץ כמו שאין לו אלוה, שמעתי ממורי זלה"ה ביאור ש"ס סוף כתובות (דק"י ע"ב) כל הדר בארץ ישראל דומה כמי שיש לו אלוה וכל הדר בחוץ לארץ דומה כמי שאין לו אלוה וכו' יעו"ש, והקשה הדיוקים אהדדי, וגם יציבא בארעא וכו' וביאר זה על פי מה שביאר משנה (אבות פ"ה) מה בין תלמידי אברהם אבינו לתלמידי בלעם הרשע וכו', והכי נמי כך, מי שהוא מתלמידי אברהם אבינו ומתמיד בתודה ובעבודת ה' כל היום נקרא דר בארץ ישראל, ופעם אחרת כשנזדמן לו ביטול תורה או תפלה, שאז דר בחוץ לארץ דומה לו כמי שאין לו אלוה, ובהיפך וגו' ודפח"ח:
 (בן פורת יוסף לפ' וישב פן ד' דס"ח ע"ג).
 
 
@@ -7573,7 +7573,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/43:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lech%20Lecha/r/43:1)
 
 
-**ובן שמונת ימים ימול לכם כל זכר לדורותיכם.**שמעתי ביאור ש"ס דמנחות פ"ד (דמ"ג ע"ב) בשעה שנכנס דוד למרחץ ראה עצמו ערום אמר אוי לי שאני ערום בלא מצוות, כיון שנזכר במילה שבבשרו נתיישבה דעתו וכשיצא, אמר שירה (תהלים י"ב) למנצח על השמינית וכו' יעו"ש, וביאר כי דוד היה רוצה לרחוץ מן פנייה חיצונית שיש בכל מצוה וזהו שנכנס למרחץ לרחוץ מן טומאות הפנייה של המצוה, אז אמר אוי לי שאני ערום בלא מצוות, ר"ל כשירצה לרחוץ הטומאה הנ"ל ישאר ערום מכל המצוות, שאין מצוה בלי פניה חיצוניית, כיון שנזכר במצוות מילה שבבשרו שנימול כשהוא קטן בבלי דעת ופנייה חיצונית אז נתיישבה דעתו ואמר שירה וכו' ודפח"ח:
+**ובן שמונת ימים ימול לכם כל זכר לדורותיכם.** שמעתי ביאור ש"ס דמנחות פ"ד (דמ"ג ע"ב) בשעה שנכנס דוד למרחץ ראה עצמו ערום אמר אוי לי שאני ערום בלא מצוות, כיון שנזכר במילה שבבשרו נתיישבה דעתו וכשיצא, אמר שירה (תהלים י"ב) למנצח על השמינית וכו' יעו"ש, וביאר כי דוד היה רוצה לרחוץ מן פנייה חיצונית שיש בכל מצוה וזהו שנכנס למרחץ לרחוץ מן טומאות הפנייה של המצוה, אז אמר אוי לי שאני ערום בלא מצוות, ר"ל כשירצה לרחוץ הטומאה הנ"ל ישאר ערום מכל המצוות, שאין מצוה בלי פניה חיצוניית, כיון שנזכר במצוות מילה שבבשרו שנימול כשהוא קטן בבלי דעת ופנייה חיצונית אז נתיישבה דעתו ואמר שירה וכו' ודפח"ח:
 (תוי"י פ' פקודי דע"ז ע"ג)
 
 
@@ -7596,7 +7596,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/1:1)
 
 
-**ויאמר אדני אם נא מצאתי חן בעיניך אל נא תעבור מעל עבדך,**ובגמרא (שבת דקכ"ז ע"א) גדולה הכנסת אורחין מהקבלת פני שכינה כו', שמעתי ממורי ביאור גדולה הכנסת אורחין מהקבלת פני השכינה, והקשה, והעולה שלפעמים הכנסת אורחין הוא ביטול תורה, או סיפורי לשון הרע וכו' מכל מקום גדולה הכנסת אורחים:
+**ויאמר אדני אם נא מצאתי חן בעיניך אל נא תעבור מעל עבדך,** ובגמרא (שבת דקכ"ז ע"א) גדולה הכנסת אורחין מהקבלת פני שכינה כו', שמעתי ממורי ביאור גדולה הכנסת אורחין מהקבלת פני השכינה, והקשה, והעולה שלפעמים הכנסת אורחין הוא ביטול תורה, או סיפורי לשון הרע וכו' מכל מקום גדולה הכנסת אורחים:
 (תוי"י בסופו דר"ט ע"ב)
 
 
@@ -7618,9 +7618,9 @@ footnotes:
 (דגל מחנה אפרים בסופו, בקונטרס דברים ששמעתי מפי אא"ז זללה"ה)
 
 
-“Guest” – *Oreach*(*אורח*) is *Or Chet* – the Light of Eight (אור ח'). Thus, Abraham received guests, for *chet* is the World that is Coming,²¹ like a guest that is coming. And this is the World of Binah. Therefore, Abraham was the attribute of Kindness (*Chesed*), “the day of all days.”²² Because the light of *Chesed* goes in all the Sefiros. (See the writings of the Arizal in the laws of Succah).
+“Guest” – *Oreach* (*אורח*) is *Or Chet* – the Light of Eight (אור ח'). Thus, Abraham received guests, for *chet* is the World that is Coming,²¹ like a guest that is coming. And this is the World of Binah. Therefore, Abraham was the attribute of Kindness (*Chesed*), “the day of all days.”²² Because the light of *Chesed* goes in all the Sefiros. (See the writings of the Arizal in the laws of Succah).
 Therefore, Abraham would bring the Light of *Chet*, [which is] the *Binah,* into all the Sefiros. Thus, he merited the entire Torah by means of the letter *hey* added to his name.²³ For this is the World of *Binah*, from where the Torah issues forth.
-*Degel Machane Ephraim,*in the section: “Things I heard from my Grandfather”
+*Degel Machane Ephraim,* in the section: “Things I heard from my Grandfather”
 
 footnotes:
 ²¹ The number seven represent the completion of creation, as in the seven days of the week. The number eight (chet) represents one level above the creation, which is the transcendent World to Come. It also corresponds to the sefirah of Binah, which is the eighth sefirah when counting up from Malchus.
@@ -7649,7 +7649,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/4:1)
 
 
-**בשם מרן הבעל שם טוב**זצוקללה"ה זי"ע, אורח אותיות אור ח' וזהו בינה, שהוא מדה השמינית מתתא לעילא, שמשם מקור כל ההארות, מקור כל ההשפעות וישועות, מקור כל הברכות, וזהו (ברכות דמ"ו ע"א) אורח מברך, ולכן אמרו ז"ל (סוטה דל"ח ע"ב) כל המברך מתברך:
+**בשם מרן הבעל שם טוב** זצוקללה"ה זי"ע, אורח אותיות אור ח' וזהו בינה, שהוא מדה השמינית מתתא לעילא, שמשם מקור כל ההארות, מקור כל ההשפעות וישועות, מקור כל הברכות, וזהו (ברכות דמ"ו ע"א) אורח מברך, ולכן אמרו ז"ל (סוטה דל"ח ע"ב) כל המברך מתברך:
 (תולדות יצחק בליקוטי הש"ס)
 
 
@@ -7667,7 +7667,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/6:1)
 
 
-**ותצחק שרה בקרבה לאמר אחרי בלותי היתה לי עדנה ואדוני זקן וגו'.**שמעתי אומרים בשם המנוח הגאון ר' ישראל בעל שם טוב זללה"ה, מנוחתו כבוד, ז"ל בקיצור נמרץ, שהיצר הרע מצחק ואומר [אחרי בלותי] בעפר [היתה לי עדנה] דייקא בתחיית המתים, בתמיהה, בלתי אפשר הוא, ועוד שואל ואומר, הלא אתה גוף נגוף מוכרח לשמוע ליצר הרע על פי התורה שנאמר בה (בפ' קדושים) והדרת פני זקן, וזהו אומרו [ואדוני זקן] היינו היצר הרע שהוא אדון להגוף הנקרא שרה [זקן], הנה שאלות האלה שואל הגוף הנקרא שרה ומצחק, ובא התשובה [ויאמר ה' אל אברהם] זה הנשמה [למה זה צחקה שרה] בשני שאלות אלו [לאמר] ר"ל אמור לה תירוץ שני שאלות אלו, על הראשונה אמור [האף אמנם אלד] דייקא, ר"ל אם אני מוליד ובורא את האדם מטיפה מים בתחלת הוייתו במעי אמו, ומכל שכן שאוכל להחיות את האדם אחרי בלותו בעפר, שמכל מקום נשאר ממשות כדאיתא בדברי חכמינו ז"ל (סנהדרין דצ"א ע"א) משני יוצרי חרס אחד מעפר ואחד ממים וכו', ועל השאלה השנית שהיצר הרע זקן כמו שכתוב (בפ' בראשית) לפתח חטאת רובץ, באה התשובה [ואני זקנתי] דייקא, והיצר טוב אומר דברי השם יתברך שהוא עתיק יומין וחי וקיים לעד ודוק, עד כאן שמעתי:
+**ותצחק שרה בקרבה לאמר אחרי בלותי היתה לי עדנה ואדוני זקן וגו'.** שמעתי אומרים בשם המנוח הגאון ר' ישראל בעל שם טוב זללה"ה, מנוחתו כבוד, ז"ל בקיצור נמרץ, שהיצר הרע מצחק ואומר [אחרי בלותי] בעפר [היתה לי עדנה] דייקא בתחיית המתים, בתמיהה, בלתי אפשר הוא, ועוד שואל ואומר, הלא אתה גוף נגוף מוכרח לשמוע ליצר הרע על פי התורה שנאמר בה (בפ' קדושים) והדרת פני זקן, וזהו אומרו [ואדוני זקן] היינו היצר הרע שהוא אדון להגוף הנקרא שרה [זקן], הנה שאלות האלה שואל הגוף הנקרא שרה ומצחק, ובא התשובה [ויאמר ה' אל אברהם] זה הנשמה [למה זה צחקה שרה] בשני שאלות אלו [לאמר] ר"ל אמור לה תירוץ שני שאלות אלו, על הראשונה אמור [האף אמנם אלד] דייקא, ר"ל אם אני מוליד ובורא את האדם מטיפה מים בתחלת הוייתו במעי אמו, ומכל שכן שאוכל להחיות את האדם אחרי בלותו בעפר, שמכל מקום נשאר ממשות כדאיתא בדברי חכמינו ז"ל (סנהדרין דצ"א ע"א) משני יוצרי חרס אחד מעפר ואחד ממים וכו', ועל השאלה השנית שהיצר הרע זקן כמו שכתוב (בפ' בראשית) לפתח חטאת רובץ, באה התשובה [ואני זקנתי] דייקא, והיצר טוב אומר דברי השם יתברך שהוא עתיק יומין וחי וקיים לעד ודוק, עד כאן שמעתי:
 (אור פני משה פ' וירא).
 
 
@@ -7676,7 +7676,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/7:1)
 
 
-**לאמר האף אמנם אלד וגו'.**שם **אלד** הוא טוב ליולדות, כשיודע הפנימייות של השם, שאות **א** רומז לחכמה ובינה, ואות **ל** לג' קוים ואות **ד** רומז לשכינה, ויכוין להמשיך מלמעלה למטה ויועיל:
+**לאמר האף אמנם אלד וגו'.** שם **אלד** הוא טוב ליולדות, כשיודע הפנימייות של השם, שאות **א** רומז לחכמה ובינה, ואות **ל** לג' קוים ואות **ד** רומז לשכינה, ויכוין להמשיך מלמעלה למטה ויועיל:
 (דרכי צדק אוח נ"ב די"ג מ"ב)
 
 
@@ -7685,7 +7685,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/8:1)
 
 
-**כי ידעתיו למען אשר יצוה את בניו ואת ביתו אחריו וגו',**בשם הבעל שם טוב ז"ל תשובה על קושיית האפיקורסים, שהקשו האיך אפשר לעבוד את הקדוש ברוך הוא בימי בינה, לפי דבריהם ז"ל שאמרו (במס' אבות פ"ה) בן ארבעים לבינה, דממה נפשך אם עד עתה היה מעובדי השם, אם כן כמוכרח הוא לעבוד עכשיו להקדוש ברוך הוא גם במדה זו, דכיון שיצאו רוב שנותיו ולא חטא אם כן הוא מובטח שלא יחטא שוב (יומא דל"ח ע"ב) ואם כן אין מגיע לו שכר ועונש על ככה, והאדם נברא לשכר ועונש כידוע, ואם עד עתה לא היה מעובדי השם יתברך, אם כן גמירי דמבישא לא הוי טבא (שבת דקכ"ט ט"א) ולא שייך האזהרה על זה. וביאר הוא ז"ל על פי משל, שפעם אחת בא הבן אצל אביו לעת זקנת אביו, להתייעץ עמו, באיזה אומנות יתדבק להחיות נפשו, והיתה תשובת אביו אליו, הן מלכי ישפר עלך, אל תתדבק באומנות שאני מתעסק בה שטרחתי מרובה, יומם ולילה איני נפטר ממנה, ועזבני כחי, ואור עיני גם הם אין אתי, והפוכי בעסקא טב מינה, ואל תשיבני על שאני עצמי מתעסק באומנות זו, כי כאשר אבדתי אבדתי שכבר אני נבוך מעודי באומנות זו ואי אפשר לי לעת זקנתי לפרוש ממנה, הנה לאיש כזה מחשבתו ניכרת מתוך דבריו שהוא שונא אומנתו, והראיה, שהרי לאיש אשר כלבבו ימנעהו מלילך בדרך זו, ולא כן הדבר במי שאומנתו חביבה עליו ביותר שמקדים לצוות בניו ובני ביתו אחריו טרם ישאלוהו, לא תכבד עליכם העבודה, וקומו וזכו בה, כי יקרה היא מפנינים מפז ואדרכמונים, ואל תחלפוה בעשרת מונים, אתם חכמים ונבונים, וזהו פירוש הפסוק כי ידעתיו למען אשר יצוה מקודם את בניו ואת ביתו אחריו ושמרו דרך ה', פירוש, שהקדוש ברוך הוא מצרף מחשבה טובה למעשה (קידושין ד"מ ע"א) שכיון שכל כך חביבה עליו עבודתו שמצוה לבניו ולבני ביתו, אם כן מגיע לו שכד על עבודתו שיעבוד להקדוש ברוך הוא במדרגות שיזכה בהם אחר שיעברו רוב שנותיו, מאחר שהמניעה לא ממנו היתה עד עתה לעבוד בבחינה זו מה שלא זכה למדרגה זו עד עתה, ודפח"ח ושפתים יושק.
+**כי ידעתיו למען אשר יצוה את בניו ואת ביתו אחריו וגו',** בשם הבעל שם טוב ז"ל תשובה על קושיית האפיקורסים, שהקשו האיך אפשר לעבוד את הקדוש ברוך הוא בימי בינה, לפי דבריהם ז"ל שאמרו (במס' אבות פ"ה) בן ארבעים לבינה, דממה נפשך אם עד עתה היה מעובדי השם, אם כן כמוכרח הוא לעבוד עכשיו להקדוש ברוך הוא גם במדה זו, דכיון שיצאו רוב שנותיו ולא חטא אם כן הוא מובטח שלא יחטא שוב (יומא דל"ח ע"ב) ואם כן אין מגיע לו שכר ועונש על ככה, והאדם נברא לשכר ועונש כידוע, ואם עד עתה לא היה מעובדי השם יתברך, אם כן גמירי דמבישא לא הוי טבא (שבת דקכ"ט ט"א) ולא שייך האזהרה על זה. וביאר הוא ז"ל על פי משל, שפעם אחת בא הבן אצל אביו לעת זקנת אביו, להתייעץ עמו, באיזה אומנות יתדבק להחיות נפשו, והיתה תשובת אביו אליו, הן מלכי ישפר עלך, אל תתדבק באומנות שאני מתעסק בה שטרחתי מרובה, יומם ולילה איני נפטר ממנה, ועזבני כחי, ואור עיני גם הם אין אתי, והפוכי בעסקא טב מינה, ואל תשיבני על שאני עצמי מתעסק באומנות זו, כי כאשר אבדתי אבדתי שכבר אני נבוך מעודי באומנות זו ואי אפשר לי לעת זקנתי לפרוש ממנה, הנה לאיש כזה מחשבתו ניכרת מתוך דבריו שהוא שונא אומנתו, והראיה, שהרי לאיש אשר כלבבו ימנעהו מלילך בדרך זו, ולא כן הדבר במי שאומנתו חביבה עליו ביותר שמקדים לצוות בניו ובני ביתו אחריו טרם ישאלוהו, לא תכבד עליכם העבודה, וקומו וזכו בה, כי יקרה היא מפנינים מפז ואדרכמונים, ואל תחלפוה בעשרת מונים, אתם חכמים ונבונים, וזהו פירוש הפסוק כי ידעתיו למען אשר יצוה מקודם את בניו ואת ביתו אחריו ושמרו דרך ה', פירוש, שהקדוש ברוך הוא מצרף מחשבה טובה למעשה (קידושין ד"מ ע"א) שכיון שכל כך חביבה עליו עבודתו שמצוה לבניו ולבני ביתו, אם כן מגיע לו שכד על עבודתו שיעבוד להקדוש ברוך הוא במדרגות שיזכה בהם אחר שיעברו רוב שנותיו, מאחר שהמניעה לא ממנו היתה עד עתה לעבוד בבחינה זו מה שלא זכה למדרגה זו עד עתה, ודפח"ח ושפתים יושק.
 (תשואות חן בליקוטים, שפתי צדיקים פ' לך)
 
 
@@ -7708,7 +7708,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/9:1)
 
 
-**למען אשר יצוה את בניו ואת ביתו אהריו ושמרו דרך ה' וגו' למען הביא ה' על אברהם וגו'.**שמעתי פירוש הפסוק (מלאכי ג׳:ט״ז) אז נדברו יראי ה' איש אל רעהו ויקשב ה' וישמע ויכתב בספר זכרון לפניו ליראי ה' ולחושבי שמו, ותיבת נדברו אין לו פרוש, ואמר הבעש"ט זלה"ה מה שהעולם נוהגין ענין [יאר צייט] הוא יום שמתו בו אביו ואמו, היינו משום שביום שמתו דנין את נשמת אביו ואמו אם יעלו למעלה לעולם העליון ואז קודם שיעלה לעולם העליון דנין אותו על קלות שבקלות, ובכל [יאר צייט] דנין אותו כך כדי להעלות נשמתו יותר למעלה, ואז דנין על חומרות גדלות שלא נהג, ועל כן מתענים ועושים צדקה [ביאר צייט] כדי להעלות נשמות אביו ואמו יותר למעלה, כי ברא מזכה אבא (סנהדרין דק"ד ע"א) ואם כבר נזדכך הנשמה מכל וכל שאין שום דבר לדון אותה עליה, אז אי אפשר להעלות הנשמה עוד יותר, כי אי אפשר להעלותה אם אין דנין אותה מקודם, והנשמה המזוככת מכל וכל אי אפשר לעלות אלא אם כן מזכירין בעולם הזה זכותו, ומעשים טובים שלו שעשה בחייו, אז יוכל לעלות יותר למעלה, וזהו פירוש הכתוב אז נדברו יראי ה' איש אל רעהו כלומר שאיש אל רעהו מדברים זה עם זה מיראי ה', ומזכירים מעשיהם הטובים שעשו בחייהם, ויקשב ה' וישמע ויכתב בספר זכרון לפניו, ליראי ה', כלומר שבזכרו יראי ה' לפני השם יתברך, על ידי סיפורים ממעשיהם טובים נזכרים לפני השם יתברך, ויש להם עלייה למעלה על ידי זה, ולחושבי שמו, רצה לומר הם עצמם אותם איש אל רעהו המדברים מיראי ה' ממעשים הטובים וממנהגיהם ודרכיהם בעבודת השם יתברך נקראים חושבי שמו כי צדיקים הן הן המרכבה (כך איתא במדרש רבתי לך פמ"ז, ובזוהר פינחס רנ"ב ע"א) ואלו חושבי שמו נזכרין גם כן לפני השם יתברך בשביל זה שגרמו עלייה לנשמת הצדיקים, עכ"ד ידפח"ח:
+**למען אשר יצוה את בניו ואת ביתו אהריו ושמרו דרך ה' וגו' למען הביא ה' על אברהם וגו'.** שמעתי פירוש הפסוק (מלאכי ג׳:ט״ז) אז נדברו יראי ה' איש אל רעהו ויקשב ה' וישמע ויכתב בספר זכרון לפניו ליראי ה' ולחושבי שמו, ותיבת נדברו אין לו פרוש, ואמר הבעש"ט זלה"ה מה שהעולם נוהגין ענין [יאר צייט] הוא יום שמתו בו אביו ואמו, היינו משום שביום שמתו דנין את נשמת אביו ואמו אם יעלו למעלה לעולם העליון ואז קודם שיעלה לעולם העליון דנין אותו על קלות שבקלות, ובכל [יאר צייט] דנין אותו כך כדי להעלות נשמתו יותר למעלה, ואז דנין על חומרות גדלות שלא נהג, ועל כן מתענים ועושים צדקה [ביאר צייט] כדי להעלות נשמות אביו ואמו יותר למעלה, כי ברא מזכה אבא (סנהדרין דק"ד ע"א) ואם כבר נזדכך הנשמה מכל וכל שאין שום דבר לדון אותה עליה, אז אי אפשר להעלות הנשמה עוד יותר, כי אי אפשר להעלותה אם אין דנין אותה מקודם, והנשמה המזוככת מכל וכל אי אפשר לעלות אלא אם כן מזכירין בעולם הזה זכותו, ומעשים טובים שלו שעשה בחייו, אז יוכל לעלות יותר למעלה, וזהו פירוש הכתוב אז נדברו יראי ה' איש אל רעהו כלומר שאיש אל רעהו מדברים זה עם זה מיראי ה', ומזכירים מעשיהם הטובים שעשו בחייהם, ויקשב ה' וישמע ויכתב בספר זכרון לפניו, ליראי ה', כלומר שבזכרו יראי ה' לפני השם יתברך, על ידי סיפורים ממעשיהם טובים נזכרים לפני השם יתברך, ויש להם עלייה למעלה על ידי זה, ולחושבי שמו, רצה לומר הם עצמם אותם איש אל רעהו המדברים מיראי ה' ממעשים הטובים וממנהגיהם ודרכיהם בעבודת השם יתברך נקראים חושבי שמו כי צדיקים הן הן המרכבה (כך איתא במדרש רבתי לך פמ"ז, ובזוהר פינחס רנ"ב ע"א) ואלו חושבי שמו נזכרין גם כן לפני השם יתברך בשביל זה שגרמו עלייה לנשמת הצדיקים, עכ"ד ידפח"ח:
 (פרי חיים אבות פ"ד משנה מ)
 
 
@@ -7717,7 +7717,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/10:1)
 
 
-**ויאמרו האחד בא לגור וישפוט שפוט וגו'.**שמעתי ממורי דאמרי אינשי עם אמת הולך בכל העולם, ורצו לומר שנדחה ממקום למקום וכו':
+**ויאמרו האחד בא לגור וישפוט שפוט וגו'.** שמעתי ממורי דאמרי אינשי עם אמת הולך בכל העולם, ורצו לומר שנדחה ממקום למקום וכו':
 (חוי"י פ' בא דמ"ו ע"ב)
 
 
@@ -7726,7 +7726,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/11:1)
 
 
-**ואת האנשים אשר פתה הבית הכו בסנורים וגו'**הסגולה שיש בפסוק זה שמסוגל לבטל דינים ולהמתיקן מבואר לקמן בפ' בא בפסוק ויקרא משה כו' ע"ש באות ד':
+**ואת האנשים אשר פתה הבית הכו בסנורים וגו'** הסגולה שיש בפסוק זה שמסוגל לבטל דינים ולהמתיקן מבואר לקמן בפ' בא בפסוק ויקרא משה כו' ע"ש באות ד':
 
 
 ###### Ba'al Shem Tov, Vayera 12:1
@@ -7734,7 +7734,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/12:1)
 
 
-**וה' פקד את שרה כאשר אמר וגו'.**דרשו רבותינו ז"ל (בב"ק דצ"ב ע"א) שכל מבקש רחמים על חבירו והוא צריך לאותו דבר הוא נענה תחלה, ידוע מאמרם ז"ל (מועד קטן דט"ז ע"ב) על פסוק צדיק מושל יראת אלהים (שמואל ב כ״ג:ג׳) מי מושל בי צדיק שהקדוש ברוך הוא גוזר גזרה והצדיק מבטלה, ואיך הוא מבטל גזרת השם יתברך, הענין הוא כך, כי כל הרעות והיסורים הם דינים, ודינים אינם נמתקין אלא בשורשן, ואיתא בזוהר הקדוש (תרומה דקע"ה ע"ב, אתרי דס"ה ע"א) בינה מסטרהא דינין נפקין, והצדיק מעלה כל הדינים אל הבינה ושם ניתקנין בשרשם. ולפי זה צריך להבין למה אינו יכול הצדיק לעשות לעצמו כך, דהיינו כשיש לו יסורים למה אינו יכול להעלות הדינים אל הבינה כנ"ל, הגם שאמרו רבותינו ז"ל (ברכות ד"ה ע"ב) אין חבוש מתיר את עצמו מבית האסורים, מכל מקום צריך להבין למה הוא כך, אך הטעם הוא כי אינו יכול לעשות זה רק בדעת, ואיך יעשה כשנוטלין ממנו הדעת והמוחין שלו, לכן אינו יכול לעזור לעצמו כלום, ומטעם זה הוא מצוה גדולה שאחרים יתפללו בעדו ויעלו הדינין כנ"ל, ולהבין איך ניתקנין הדינין בשרשם, גם מהו הלשון מסטרהא דינים נפקין, כי הנה יש חמשים שערי בינה והמ"ט שערים הם נקראים סטרהא ושם הוא מקום מוצא הדינים וכו' אבל בשער החמשים שהוא נקרא אי"ן, שם הוא רחמים גמורים, ואין שם דין כלל, ולכן כשמעלים הדינים אל שער האי"ן, נתקנים, כמאמר הבעל שם טוב נשמתו בגנזי מרומים כי בדבר שאין לו שטח אין שייך שבירה.
+**וה' פקד את שרה כאשר אמר וגו'.** דרשו רבותינו ז"ל (בב"ק דצ"ב ע"א) שכל מבקש רחמים על חבירו והוא צריך לאותו דבר הוא נענה תחלה, ידוע מאמרם ז"ל (מועד קטן דט"ז ע"ב) על פסוק צדיק מושל יראת אלהים (שמואל ב כ״ג:ג׳) מי מושל בי צדיק שהקדוש ברוך הוא גוזר גזרה והצדיק מבטלה, ואיך הוא מבטל גזרת השם יתברך, הענין הוא כך, כי כל הרעות והיסורים הם דינים, ודינים אינם נמתקין אלא בשורשן, ואיתא בזוהר הקדוש (תרומה דקע"ה ע"ב, אתרי דס"ה ע"א) בינה מסטרהא דינין נפקין, והצדיק מעלה כל הדינים אל הבינה ושם ניתקנין בשרשם. ולפי זה צריך להבין למה אינו יכול הצדיק לעשות לעצמו כך, דהיינו כשיש לו יסורים למה אינו יכול להעלות הדינים אל הבינה כנ"ל, הגם שאמרו רבותינו ז"ל (ברכות ד"ה ע"ב) אין חבוש מתיר את עצמו מבית האסורים, מכל מקום צריך להבין למה הוא כך, אך הטעם הוא כי אינו יכול לעשות זה רק בדעת, ואיך יעשה כשנוטלין ממנו הדעת והמוחין שלו, לכן אינו יכול לעזור לעצמו כלום, ומטעם זה הוא מצוה גדולה שאחרים יתפללו בעדו ויעלו הדינין כנ"ל, ולהבין איך ניתקנין הדינין בשרשם, גם מהו הלשון מסטרהא דינים נפקין, כי הנה יש חמשים שערי בינה והמ"ט שערים הם נקראים סטרהא ושם הוא מקום מוצא הדינים וכו' אבל בשער החמשים שהוא נקרא אי"ן, שם הוא רחמים גמורים, ואין שם דין כלל, ולכן כשמעלים הדינים אל שער האי"ן, נתקנים, כמאמר הבעל שם טוב נשמתו בגנזי מרומים כי בדבר שאין לו שטח אין שייך שבירה.
 
 
 **And G‑d remembered Sarah as He had said, and G‑d did what he had promised for Sarah. And Sarah conceived, and bore Abraham a son in his old age, at the set time of which G‑d had spoken to him.** (ibid. 21:1-2)
@@ -7772,7 +7772,7 @@ Therefore, the Baal Shem Tov explained the statement of the Rabbis: “One who p
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/13:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/13:1)
 
 
-**והאלהים ניסה את אברהם.**אמר הבעל שם טוב זללה"ה, שבעת הנסיון לאדם הוא בבחינת הסתלקות הדעת, וביאר בזה לשון הכתוב והאלהים ניסה את אברהם, שאלהים הוא מוחין דקטנות כידוע, ואז ניסה את אברהם כשהיה בבחינת הקטנות:
+**והאלהים ניסה את אברהם.** אמר הבעל שם טוב זללה"ה, שבעת הנסיון לאדם הוא בבחינת הסתלקות הדעת, וביאר בזה לשון הכתוב והאלהים ניסה את אברהם, שאלהים הוא מוחין דקטנות כידוע, ואז ניסה את אברהם כשהיה בבחינת הקטנות:
 (תשואות חן בליקוטים לפ' ויחי).
 
 
@@ -7789,7 +7789,7 @@ When a person undergoes a trial, he is in the aspect of lack of consciousness (l
 פירוש הפסוק בתהלים (פרשה ט') אודה ה' בכל לבי אספרה כל נפלאותיך, הנה יש לדקדק על פשט הכתוב, דבשלמא מה שאמר אודה ה' בכל לבי ניחא, אבל סיפא דקרא אספרה כל נפלאותיך קשה הלא כתיב (תהילים ק״ו:ב׳) מי ימלל גבורות ה' ישמיע כל תהלתו, ואיך אמר אספרה כל נפלאותיך.
 
 
-And it happened after these things, that G-d tested Abraham</b>
+And it happened after these things, that G-d tested Abraham
 I will give thanks to G-d with my whole heart; I will tell of all Your marvellous works. (Psalms 9:2)
 There are questions to be raised on this verse. It is fine what it says: “I will give thanks to G-d with my whole heart,” however, the end of the verse, “I will tell of all Your marvellous works” is difficult. For it states: “Who can express the mighty acts of G-d, or make heard all of His praise?” (ibid. 106:2). For how is it possible to make heard all of His praise?
 
@@ -7854,7 +7854,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/15:1)
 
 
-**קח נא את בנך את יחידך אשר אהבת את יצחק וגו', והעלהו שם לעולה וגו'.**שמעתי [ממורי] את יצחק והעלהו לעולה, כי על ידי הצחוק והשמחה לשם שמים מעלה כל ימי הצחוק של בחרות גם כן למעלה, והבן, וכן ויקח את שני נעריו עמו, ר"ל להעלות השנים של נערות גם כן עמו ודפח"ח:
+**קח נא את בנך את יחידך אשר אהבת את יצחק וגו', והעלהו שם לעולה וגו'.** שמעתי [ממורי] את יצחק והעלהו לעולה, כי על ידי הצחוק והשמחה לשם שמים מעלה כל ימי הצחוק של בחרות גם כן למעלה, והבן, וכן ויקח את שני נעריו עמו, ר"ל להעלות השנים של נערות גם כן עמו ודפח"ח:
 (בן פורת יוסף תולדות פן ה' דמ"ט ע"ג).
 
 
@@ -7872,7 +7872,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/16:1)
 
 
-**ויאמר הנה האש והעצים ואיה השה לעולה ויאמר אברהם אלהים יראה לו השה וגו'.**קשה למה שאל הנה האש והעצים, עוד קשה מה טעם השיב אלהים יראה לו השה לעולה בני, הוי לו למימר לעולה בני, ויש לומר דבגמרא פסחים פרק אלו דברים (פסחים דף ס"ו ע"א) תנו רבנן הלכה זו נתעלמה מבני בתירא כו' ולא ידעו אם פסח דוחה שבת, קראו להלל כו' למחר מי שפסחו טלה תוחבו בצמדו מי שפסחו גדי תוחבו בין קרניו, ומקשינן והא עביד עבודה בקדשים, ומשני כדהלל דלא מעל אדם בעולתו מימיו, דלא היה מקדישה עד שבא לבית המקדש, וזהו שטען יצחק, שהרי נאמר תחלה ויקח בידו את האש וגו' ויבקע עצי עולה וישם על יצחק בנו, ועל זה הקשה לו יצחק, ויאמר הנה האש שאתה נושא ואי אפשר לומר שאתה בעצמך תהיה העולה, והעצים אני נושא ועולה הוי קדשי קדשים ויש בה מעילה מחיים, אם כן מוכרח לומר שיהיה איזה שה אחר לעולה, ואם כן ואיה השה לעולה, והשיבו ויאמר אברהם אלהים יראה לו השה כו', פירוש דאפשר שהאמת עמך דאלהים יראה לו השה, ואם לאו לעולה בני, פירוש אינני אומר עכשיו עולה בני, דהוה משמע דכבר הקדשתיך להיות עולה, אלא לעולה בני, פירוש כשנבוא שם אקדישך וכדהלל :
+**ויאמר הנה האש והעצים ואיה השה לעולה ויאמר אברהם אלהים יראה לו השה וגו'.** קשה למה שאל הנה האש והעצים, עוד קשה מה טעם השיב אלהים יראה לו השה לעולה בני, הוי לו למימר לעולה בני, ויש לומר דבגמרא פסחים פרק אלו דברים (פסחים דף ס"ו ע"א) תנו רבנן הלכה זו נתעלמה מבני בתירא כו' ולא ידעו אם פסח דוחה שבת, קראו להלל כו' למחר מי שפסחו טלה תוחבו בצמדו מי שפסחו גדי תוחבו בין קרניו, ומקשינן והא עביד עבודה בקדשים, ומשני כדהלל דלא מעל אדם בעולתו מימיו, דלא היה מקדישה עד שבא לבית המקדש, וזהו שטען יצחק, שהרי נאמר תחלה ויקח בידו את האש וגו' ויבקע עצי עולה וישם על יצחק בנו, ועל זה הקשה לו יצחק, ויאמר הנה האש שאתה נושא ואי אפשר לומר שאתה בעצמך תהיה העולה, והעצים אני נושא ועולה הוי קדשי קדשים ויש בה מעילה מחיים, אם כן מוכרח לומר שיהיה איזה שה אחר לעולה, ואם כן ואיה השה לעולה, והשיבו ויאמר אברהם אלהים יראה לו השה כו', פירוש דאפשר שהאמת עמך דאלהים יראה לו השה, ואם לאו לעולה בני, פירוש אינני אומר עכשיו עולה בני, דהוה משמע דכבר הקדשתיך להיות עולה, אלא לעולה בני, פירוש כשנבוא שם אקדישך וכדהלל :
 (ס' כתר שם טוב ח"ב דכ"ג ע"א).
 
 
@@ -7895,7 +7895,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayera/r/17:1)
 
 
-**ופלגשו ושמה ראומה וגו'.**פירש הבעל שם טוב דקאי על ענוה פסולה, פירוש, שמתגאה בענווה שלו, ורוצה להראות שהוא עניו, וזה, ופלגשו ושמה ראומה, כי ענוה פסולה הנה הוא פילגש, ושמה ראו מה, פירוש ראו שאני עומד במדרגת ובבחינת מה, ותלד את טבח, על ידי זה היצר הרע טובח אותו.
+**ופלגשו ושמה ראומה וגו'.** פירש הבעל שם טוב דקאי על ענוה פסולה, פירוש, שמתגאה בענווה שלו, ורוצה להראות שהוא עניו, וזה, ופלגשו ושמה ראומה, כי ענוה פסולה הנה הוא פילגש, ושמה ראו מה, פירוש ראו שאני עומד במדרגת ובבחינת מה, ותלד את טבח, על ידי זה היצר הרע טובח אותו.
 
 
 ###### Ba'al Shem Tov, Vayera 17:2
@@ -7926,7 +7926,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chayei%20Sara/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chayei%20Sara/r/1:1)
 
 
-**ואברהם זקן בא בימים וה' ברך את אברהם בכל.**על דרך ששמעתי מאדוני אבי זקיני זללה"ה נשיו הטו את לבבו (מלכים א י״א:ד׳) אבל כאן וה' ברך את אברהם בכל גימטריא בן, והמשכיל יבין:
+**ואברהם זקן בא בימים וה' ברך את אברהם בכל.** על דרך ששמעתי מאדוני אבי זקיני זללה"ה נשיו הטו את לבבו (מלכים א י״א:ד׳) אבל כאן וה' ברך את אברהם בכל גימטריא בן, והמשכיל יבין:
 (דגל מחנה אפרים פ' חיי).
 
 
@@ -7977,7 +7977,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chayei%20Sara/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chayei%20Sara/r/4:1)
 
 
-**ויאמר בא ברוך ה' וגו.**ובמדרש רבתי (פרשה ס' סי' זיי"ן) על ידי ששרת אותו צדיק באמונה יצא מכלל ארור לכלל ברוך, אמר הבעל שם טוב נשמתו בגנזי מרומים, כי אפילו גוי שאכל מין מאכל שמלובש בו ניצוץ הקדוש ובכח האכילה ההוא עשה שירות לישראל, נעשה עלייה בצד מה להניצוץ ההוא, אף שאינו כל כך כמו בישראל שאכלו כו':
+**ויאמר בא ברוך ה' וגו.** ובמדרש רבתי (פרשה ס' סי' זיי"ן) על ידי ששרת אותו צדיק באמונה יצא מכלל ארור לכלל ברוך, אמר הבעל שם טוב נשמתו בגנזי מרומים, כי אפילו גוי שאכל מין מאכל שמלובש בו ניצוץ הקדוש ובכח האכילה ההוא עשה שירות לישראל, נעשה עלייה בצד מה להניצוץ ההוא, אף שאינו כל כך כמו בישראל שאכלו כו':
 (מאור עינים פ' מטות).
 
 
@@ -7995,7 +7995,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chayei%20Sara/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chayei%20Sara/r/5:1)
 
 
-**בשם הריב"ש נבג"מ.**בפסוק ואבוא היום אל העין, ופירש"י ז"ל היום יצאתי והיום באתי מכאן שקפצה לו הארץ, אמר ר"א יפה שיחתן של עבדי אבות מתורתן של בנים וכו', הנה מפסוק זה גופא יוצא שם לקפיצת הארץ, וזהו פירוש היום יצאתי והיום באתי מכאן שקפצה כו', פירוש מכאן גופא מדברים אלה שבזה המאמר, והבן, וזהו פירוש יפה שיחתן של עבדי אבות כי בשיחתן רומזים סודות נפלאים עם ייחודים לקפיצת הארץ, מה שאין ביד בנים אפילו על פי תורתן.
+**בשם הריב"ש נבג"מ.** בפסוק ואבוא היום אל העין, ופירש"י ז"ל היום יצאתי והיום באתי מכאן שקפצה לו הארץ, אמר ר"א יפה שיחתן של עבדי אבות מתורתן של בנים וכו', הנה מפסוק זה גופא יוצא שם לקפיצת הארץ, וזהו פירוש היום יצאתי והיום באתי מכאן שקפצה כו', פירוש מכאן גופא מדברים אלה שבזה המאמר, והבן, וזהו פירוש יפה שיחתן של עבדי אבות כי בשיחתן רומזים סודות נפלאים עם ייחודים לקפיצת הארץ, מה שאין ביד בנים אפילו על פי תורתן.
 (עבודת ישראל פ' חיי).
 
 
@@ -8029,7 +8029,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/1:1)
 
 
-**ואלה תולדות יצחק בן אברהם אברהם הוליד את יצחק,**שמעתי מהרב הבעש"ט זלה"ה פירוש הכתוב, שהוא קושיא ותירוץ, הקושיא הוא מהיכן בא שיצחק שהוא גבורות, בחינת צמצום, יהיה נולד מאברהם דהוא בחינת חסד, והתירוץ הוא אברהם הוליד את יצחק, זה הגבורה הוא מחסד שיהיה צמצום בעולם, כדי שעל ידי זה יהיה נחסר לאחד והשני יתן לו, ויהיה עולם חסד יבנה (תהלים פ"ט) ויומשכו חסדים בעולם עד כאן דברי קדשו:
+**ואלה תולדות יצחק בן אברהם אברהם הוליד את יצחק,** שמעתי מהרב הבעש"ט זלה"ה פירוש הכתוב, שהוא קושיא ותירוץ, הקושיא הוא מהיכן בא שיצחק שהוא גבורות, בחינת צמצום, יהיה נולד מאברהם דהוא בחינת חסד, והתירוץ הוא אברהם הוליד את יצחק, זה הגבורה הוא מחסד שיהיה צמצום בעולם, כדי שעל ידי זה יהיה נחסר לאחד והשני יתן לו, ויהיה עולם חסד יבנה (תהלים פ"ט) ויומשכו חסדים בעולם עד כאן דברי קדשו:
 (מבשר צדק פ' בהר).
 
 
@@ -8046,7 +8046,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/2:1)
 
 
-**ויעקב איש תם יושב אהלים.**זה הכתוב מבואר לעיל בפ' לך אות כ"ב ע"ש:
+**ויעקב איש תם יושב אהלים.** זה הכתוב מבואר לעיל בפ' לך אות כ"ב ע"ש:
 
 
 ###### Ba'al Shem Tov, Toldot 3:1
@@ -8054,7 +8054,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/3:1)
 
 
-**ויאהב יצחק, את עשו כי ציד בפיו.**פירש"י שהיה צד אותו ומרמהו בדברים, ואמר הקדוש רבי מיכל מזלאטשוב בשם רבו מרן הקדוש רבינו הבעל שם טוב זצלה"ה, שמיום שרימה עשו את יצחק גרם שאין שום צדיק יוכל לראות על בנו שום דבר רע:
+**ויאהב יצחק, את עשו כי ציד בפיו.** פירש"י שהיה צד אותו ומרמהו בדברים, ואמר הקדוש רבי מיכל מזלאטשוב בשם רבו מרן הקדוש רבינו הבעל שם טוב זצלה"ה, שמיום שרימה עשו את יצחק גרם שאין שום צדיק יוכל לראות על בנו שום דבר רע:
 (זוהר חי וישב דשמ"ו ע"א על הזוהר דקפ"ב ע"א).
 
 
@@ -8071,7 +8071,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/4:1)
 
 
-**עקב אשר שמע אברהם בקולי וישמור משמרתי מצותי חקותי ותורותי.**אחד תורה שבכתב ואחד תורה שבעל פה, כמבואר ברש"י, אמרו רבותינו ז"ל (נדה דס"א ע"ב) מצוות בטלות לעתיד לבא וכו', ומאדוני אבי זקיני [הבעש"ט] זללה"ה שמעתי או בשמו או בשם הרמב"ן ז"ל כי ישיגו העולם בחינות המצוה ושורש חיות המצוה האיך שהוא ממש חיות נפשו וחיות כל העולמות. כמו שכתוב (ירמיה ל"ב) אם לא בריתי יומם ולילה חקות שמים וארץ לא שמתי, ובריתי היינו התורה, וכמו שהשיג אברהם אבינו עליו השלום מצד עצמו כל התורה, ולא ששמר התורה מצד ציווי הקדוש ברוך הוא מחמת שהיה מצוה לו, כי עדיין לא ניתנה תורה, רק שהשיג מצד השכל שורש חיות של כל מצוה ומצוה איך שהוא חיות חפשו וצריך לעשותה לחיות נפשו כדי לדבק לחי החיים, ואז לעתיד לבא כתיב (ישעיהו י״א:ט׳) ומלאה הארץ דעה וגו' כמים לים מכסים.
+**עקב אשר שמע אברהם בקולי וישמור משמרתי מצותי חקותי ותורותי.** אחד תורה שבכתב ואחד תורה שבעל פה, כמבואר ברש"י, אמרו רבותינו ז"ל (נדה דס"א ע"ב) מצוות בטלות לעתיד לבא וכו', ומאדוני אבי זקיני [הבעש"ט] זללה"ה שמעתי או בשמו או בשם הרמב"ן ז"ל כי ישיגו העולם בחינות המצוה ושורש חיות המצוה האיך שהוא ממש חיות נפשו וחיות כל העולמות. כמו שכתוב (ירמיה ל"ב) אם לא בריתי יומם ולילה חקות שמים וארץ לא שמתי, ובריתי היינו התורה, וכמו שהשיג אברהם אבינו עליו השלום מצד עצמו כל התורה, ולא ששמר התורה מצד ציווי הקדוש ברוך הוא מחמת שהיה מצוה לו, כי עדיין לא ניתנה תורה, רק שהשיג מצד השכל שורש חיות של כל מצוה ומצוה איך שהוא חיות חפשו וצריך לעשותה לחיות נפשו כדי לדבק לחי החיים, ואז לעתיד לבא כתיב (ישעיהו י״א:ט׳) ומלאה הארץ דעה וגו' כמים לים מכסים.
 
 
 **Because Abraham obeyed My voice, and kept My charge: My commandments, My statutes, and My laws.** (26:5)
@@ -8105,7 +8105,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/5:1)
 
 
-**כי ירא לאמר אשתי פן יהרגוני וגו'.**עיין לעיל פ' לך בהגה י"א שהעתקתי מה ששייך לפסוק זה:
+**כי ירא לאמר אשתי פן יהרגוני וגו'.** עיין לעיל פ' לך בהגה י"א שהעתקתי מה ששייך לפסוק זה:
 
 
 ###### Ba'al Shem Tov, Toldot 6:1
@@ -8113,7 +8113,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/6:1)
 
 
-**וכל הבארות אשר חפרו עבדי אביו וגו'.**זה סוד כל הבארות שחפרו האבות למצוא מים שהוא התורה בבחינות עפר, היינו במדרגות הפתוחות, וכמו שאמר הבעל שם טוב זללה"ה נשמתו בגנזי מרומים על הפסוק וכל הבארות אשר חפרו עבדי אביו בימי אברהם אביו סתמום פלשתים וימלאום עפר, שהוא כמו שכתבתי, שכל אחד מן האבות עשה התגלות התורה מיסוד העפר ומדרגות התחתונים, על ידי תיקון מדתו של כל אחד ואחד, למצוא שם מים, בחינת באר מים חיים, שלא יכסה מכסה יסוד העפר על המים, ואחר הסתלקות אברהם נסתמו ההתגלות ההם, על ידי יסוד העפר, ששב לכסות על בחינת המים, והסתימה היתה על ידי פלשתים שהם הקליפות שחזרו וגברו, ויצחק שב וחפרן כמו שכתוב וישב יצחק ויחפור את בארות המים אשר חפרו וגו', כי זה הוא גם כן התגלות התורה שבמעשים דאברהם ויצחק, ששם גניזת התורה גם היום, מה שתקנו ועשו התורה ההוא שבפרטות, וכל זה היה לדורות הבאים לתקנם, שאלולא האבות לא היה אפשר להשיג שום השגה ולהתקרב להשם יתברך וכו':
+**וכל הבארות אשר חפרו עבדי אביו וגו'.** זה סוד כל הבארות שחפרו האבות למצוא מים שהוא התורה בבחינות עפר, היינו במדרגות הפתוחות, וכמו שאמר הבעל שם טוב זללה"ה נשמתו בגנזי מרומים על הפסוק וכל הבארות אשר חפרו עבדי אביו בימי אברהם אביו סתמום פלשתים וימלאום עפר, שהוא כמו שכתבתי, שכל אחד מן האבות עשה התגלות התורה מיסוד העפר ומדרגות התחתונים, על ידי תיקון מדתו של כל אחד ואחד, למצוא שם מים, בחינת באר מים חיים, שלא יכסה מכסה יסוד העפר על המים, ואחר הסתלקות אברהם נסתמו ההתגלות ההם, על ידי יסוד העפר, ששב לכסות על בחינת המים, והסתימה היתה על ידי פלשתים שהם הקליפות שחזרו וגברו, ויצחק שב וחפרן כמו שכתוב וישב יצחק ויחפור את בארות המים אשר חפרו וגו', כי זה הוא גם כן התגלות התורה שבמעשים דאברהם ויצחק, ששם גניזת התורה גם היום, מה שתקנו ועשו התורה ההוא שבפרטות, וכל זה היה לדורות הבאים לתקנם, שאלולא האבות לא היה אפשר להשיג שום השגה ולהתקרב להשם יתברך וכו':
 (מאור עינים פ' ויצא).
 
 
@@ -8132,7 +8132,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/7:1)
 
 
-**ויחפור באר אחרת וגו'.**שמעתי ממורי ויחפור באר אחרת יראה פנימיות נקרא רחובות, כי אין שם פחד הקליפות לצמצם עצמו מפניהם בצער וקטנות וייסורין שלא יינקו מן הקדושה, אלא אדרבה כי עתה הרחיב ה' לנו בפנימיות היראה הנקרא רחובות, ואז ופרינו בארץ לעשות פירות, להשיב רבים מעון, ולהיות רב ורבי, להעלות נפשות ולעשות אותם, אבל אם אין לו יראה בפנימיות, והוא רב ורבי הוא מקליפת נגה כך שמעתי:
+**ויחפור באר אחרת וגו'.** שמעתי ממורי ויחפור באר אחרת יראה פנימיות נקרא רחובות, כי אין שם פחד הקליפות לצמצם עצמו מפניהם בצער וקטנות וייסורין שלא יינקו מן הקדושה, אלא אדרבה כי עתה הרחיב ה' לנו בפנימיות היראה הנקרא רחובות, ואז ופרינו בארץ לעשות פירות, להשיב רבים מעון, ולהיות רב ורבי, להעלות נפשות ולעשות אותם, אבל אם אין לו יראה בפנימיות, והוא רב ורבי הוא מקליפת נגה כך שמעתי:
 (לקט אמרי פנינים דר"ט ע"ב).
 
 
@@ -8146,7 +8146,7 @@ Inner fear [of G‑d] is called “Rechovos,” for there is no fear of the *kel
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Toldot/r/8:1)
 
 
-**ויתן לך האלהים מטל השמים ומשמני הארץ וגו'.**ובמדרש (רבתי פס"ו סי' ב') לך בזכותך ובך הדבר תלוי, שמעתי ממורי זלה"ה פירוש הש"ס (ברכות די"ז ע"ב) שיצאה בת קול כל העולם ניזון בשביל חנינא בני וחנינא בני די לו בקב חרובין מערב שבת לערב שבת, דרצה לומר בשבי"ל דהיינו שהוא עשה צינור ושבי"ל להמשיך לכל העולם, וזהו שאמרו בשבי"ל חנינא בני, ודפח"ח:
+**ויתן לך האלהים מטל השמים ומשמני הארץ וגו'.** ובמדרש (רבתי פס"ו סי' ב') לך בזכותך ובך הדבר תלוי, שמעתי ממורי זלה"ה פירוש הש"ס (ברכות די"ז ע"ב) שיצאה בת קול כל העולם ניזון בשביל חנינא בני וחנינא בני די לו בקב חרובין מערב שבת לערב שבת, דרצה לומר בשבי"ל דהיינו שהוא עשה צינור ושבי"ל להמשיך לכל העולם, וזהו שאמרו בשבי"ל חנינא בני, ודפח"ח:
 (צפנת פענח לפ' תרומה דצ"ד ע"א).
 
 
@@ -8192,7 +8192,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/1:1)
 
 
-**ויצא יעקב מבאר שבע וילך חרנה.**ואיתא במדרש (רבתי פס"ח סימן ב') דאמר מה אנא מוביד סברי מן בריי ח"ו לית אנא מוביד סברי מן בריי אלא (תהילים קכ״א:א׳-ב׳) עזרי מעם ה' עושה שמים וארץ ע"ש, שמעתי ממורי כשרוצין ליפרע העונש למי שהוא ראוי לעונש אזי נוטלין ממנו מדרגת הבטחון, על כן ראוי להתפלל לפניו יתברך שיתחזק בבטחון בו וכו' ודפח"ח:
+**ויצא יעקב מבאר שבע וילך חרנה.** ואיתא במדרש (רבתי פס"ח סימן ב') דאמר מה אנא מוביד סברי מן בריי ח"ו לית אנא מוביד סברי מן בריי אלא (תהילים קכ״א:א׳-ב׳) עזרי מעם ה' עושה שמים וארץ ע"ש, שמעתי ממורי כשרוצין ליפרע העונש למי שהוא ראוי לעונש אזי נוטלין ממנו מדרגת הבטחון, על כן ראוי להתפלל לפניו יתברך שיתחזק בבטחון בו וכו' ודפח"ח:
 (ס' תולדות יעקב יוסף פ' משפטים דס"ג ע"א).
 
 
@@ -8211,7 +8211,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/2:1)
 
 
-**ויקח מאבני המקום וישם מראשותיו**שמעתי ממורי כשבא נשמה מאצילות אל עולם העשייה ורואה איך שם נתגבר הקליפה, ואיך נקל כבוד המלך רב ושליט בעיניהם, אז הוא מעורר את עצמו, ליתן יותר שבח לכבוד המלך מלכו של עולם שאין הוא כאחד מהם וכו' ודפח"ח, וזהו שאמר ויקח מאבני המקום וישם מראשותיו, רצה לומר שלקח מוסר מאנשי המקום שיש להם לב אבן, ונקראו אצלו אבני המקום, וישם מראשותיו, [ששם דבר זה] בראש מחשבתו להבין זה, ויתן יותר שבח והודייה לשמו יתברך על שאינו כאחד מהם כו':
+**ויקח מאבני המקום וישם מראשותיו** שמעתי ממורי כשבא נשמה מאצילות אל עולם העשייה ורואה איך שם נתגבר הקליפה, ואיך נקל כבוד המלך רב ושליט בעיניהם, אז הוא מעורר את עצמו, ליתן יותר שבח לכבוד המלך מלכו של עולם שאין הוא כאחד מהם וכו' ודפח"ח, וזהו שאמר ויקח מאבני המקום וישם מראשותיו, רצה לומר שלקח מוסר מאנשי המקום שיש להם לב אבן, ונקראו אצלו אבני המקום, וישם מראשותיו, [ששם דבר זה] בראש מחשבתו להבין זה, ויתן יותר שבח והודייה לשמו יתברך על שאינו כאחד מהם כו':
 (תוי"י פ' ויצא דכ"ו ע"א).
 
 
@@ -8220,7 +8220,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/3:1)
 
 
-**והנה סולם מוצב ארצה וראשו מגיע השמימה והנה מלאכי אלהים עולים ויורדים בו.**שמעתי אומרים בשם הרב הקדוש הריב"ש ז"ל כי **סולם** בגימטריא **ממון**, וזהו אומרו והנה סולם שהוא ממון מוצב ארצה שהוא דבר גשמיי וארציי, רק שראשו השני מגיע השמימה שהוא שכר נצחיי, רק שמלאכי אלהים הם הבני אדם עולים ויורדים בו, ר"ל שיש מהם שעולים, שיש להם עליות גדולות על ידי הממון, ולהיפך ח"ו יש שיש להם ירידה גדולה לעמקי השאול על ידי ממונו, כענין (קהלת ה׳:י״ב) עושר שמור לבעליו לרעתו, עד כאן שמעתי מפה קדוש זללה"ה:
+**והנה סולם מוצב ארצה וראשו מגיע השמימה והנה מלאכי אלהים עולים ויורדים בו.** שמעתי אומרים בשם הרב הקדוש הריב"ש ז"ל כי **סולם** בגימטריא **ממון**, וזהו אומרו והנה סולם שהוא ממון מוצב ארצה שהוא דבר גשמיי וארציי, רק שראשו השני מגיע השמימה שהוא שכר נצחיי, רק שמלאכי אלהים הם הבני אדם עולים ויורדים בו, ר"ל שיש מהם שעולים, שיש להם עליות גדולות על ידי הממון, ולהיפך ח"ו יש שיש להם ירידה גדולה לעמקי השאול על ידי ממונו, כענין (קהלת ה׳:י״ב) עושר שמור לבעליו לרעתו, עד כאן שמעתי מפה קדוש זללה"ה:
 (תורי זהב פ' ויצא, אמתחת בנימין קהלת בפסוק מה שהיה).
 
 
@@ -8270,7 +8270,7 @@ The Baal Shem Tov brought angels down into this world. But he said “I am not g
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/6:1)
 
 
-**אני ה' אלהי אברהם אביך ואלהי יצחק.**פירש הבעל שם טוב דלכך אנו אומרים אלהי אברהם ואלהי יצחק [ואלהי יעקב] ואין אנו אומרים אלהי אברהם יצחק [ויעקב] להורות שאל יסמוך האדם על חקירת ועבודת אביו, וכן יצחק ויעקב לא סמכו עצמם על חקירת ועבודת אברהם אבינו, רק חקרו בעצמם אחדות הבורא ועבודתו, לכן אנו אומרים אלהי בכל אחד ואחד:
+**אני ה' אלהי אברהם אביך ואלהי יצחק.** פירש הבעל שם טוב דלכך אנו אומרים אלהי אברהם ואלהי יצחק [ואלהי יעקב] ואין אנו אומרים אלהי אברהם יצחק [ויעקב] להורות שאל יסמוך האדם על חקירת ועבודת אביו, וכן יצחק ויעקב לא סמכו עצמם על חקירת ועבודת אברהם אבינו, רק חקרו בעצמם אחדות הבורא ועבודתו, לכן אנו אומרים אלהי בכל אחד ואחד:
 (קרבן העני פ' בחקותי).
 
 
@@ -8306,7 +8306,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/8:1)
 
 
-**הארץ אשר אתה שוכב עליה לך אתננה וגו'.**וברש"י קיפל הקדוש ברוך הוא כל ארץ ישראל תחתיו כו', והוא מדברי רבותינו ז"ל בגמרא (חולין דצ"א ע"ב) שמעתי בשם מורי ביאור הש"ס קיפל וכו' דהיינו שלא יצטרך לנסוע ממקום למקום לברר ניצוצין שלו, כי יבררן במקומו, ודפח"ח:
+**הארץ אשר אתה שוכב עליה לך אתננה וגו'.** וברש"י קיפל הקדוש ברוך הוא כל ארץ ישראל תחתיו כו', והוא מדברי רבותינו ז"ל בגמרא (חולין דצ"א ע"ב) שמעתי בשם מורי ביאור הש"ס קיפל וכו' דהיינו שלא יצטרך לנסוע ממקום למקום לברר ניצוצין שלו, כי יבררן במקומו, ודפח"ח:
 (בן פורת יוסף די"ח ע"ד, וד"כ ע"ב).
 
 
@@ -8479,7 +8479,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/11:1)
 
 
-**אכן יש ה' במקום הזה ואנכי לא ידעתי.**ופירש"י שאילו ידעתי לא ישנתי כו', ביאור ואנכי לא ידעתי שאם ידעתי לא ישנתי, ר"ל שאם ידע לייחד מדה זו לא היה נקרא שינה וכו':
+**אכן יש ה' במקום הזה ואנכי לא ידעתי.** ופירש"י שאילו ידעתי לא ישנתי כו', ביאור ואנכי לא ידעתי שאם ידעתי לא ישנתי, ר"ל שאם ידע לייחד מדה זו לא היה נקרא שינה וכו':
 (כתונת פסים דל"ה ע"א).
 
 
@@ -8519,7 +8519,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/13:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/13:1)
 
 
-**והיה ה' לי לאלהים.**ר"ל בכל דרכיך דעהו (משלי ג׳:ו׳) הן טוב הן רע (לתורה ומצוות), כאשר יארע לו ח"ו איזה רע יחשוב בוודאי הוא לכפר עונו, אך, הצדיק אף על הדרך הטוב יש לו לדאוג כי אולי מנכין לו מזכיותיו, וזהו והיה ה' לי לאלהים היינו ה' שהוא הוי"ה מדת הרחמים, אולי הוא מדת הדין, שהוא אלהים, וצריך אני להוסיף זכיות בתמידות:
+**והיה ה' לי לאלהים.** ר"ל בכל דרכיך דעהו (משלי ג׳:ו׳) הן טוב הן רע (לתורה ומצוות), כאשר יארע לו ח"ו איזה רע יחשוב בוודאי הוא לכפר עונו, אך, הצדיק אף על הדרך הטוב יש לו לדאוג כי אולי מנכין לו מזכיותיו, וזהו והיה ה' לי לאלהים היינו ה' שהוא הוי"ה מדת הרחמים, אולי הוא מדת הדין, שהוא אלהים, וצריך אני להוסיף זכיות בתמידות:
 (צוואת הריב"ש די"ב ע"ב, אור תורה ויצא).
 
 
@@ -8534,7 +8534,7 @@ However, when a Tzaddik experiences good, he should worry that he is using up hi
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/14:1)
 
 
-**וישא יעקב רגליו וגו'.**הם בחינות התחתונות, שעל ידי קטנות הצדיקים מעלים את הניצוצות הנתונות בשפלות כידוע במקום אחר בשם אדוני אבי זקיני נ"ע זללה"ה:
+**וישא יעקב רגליו וגו'.** הם בחינות התחתונות, שעל ידי קטנות הצדיקים מעלים את הניצוצות הנתונות בשפלות כידוע במקום אחר בשם אדוני אבי זקיני נ"ע זללה"ה:
 (דגל מחנה אפרים פ' ויצא).
 
 
@@ -8548,7 +8548,7 @@ These are the aspect of the lowest levels. For when Tzaddikim experience a state
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/15:1)
 
 
-**ורחל היתה יפת תואר וגו', ויאהב יעקב את רחל וגו'.**זה היה בעבור שיש ליעקב מדת התפארת כל מה שהיה רואה דבר נאה אמר אם לגשמי זה נאה מכל שכן אם היה בזה הדבר הלול ושבח לה':
+**ורחל היתה יפת תואר וגו', ויאהב יעקב את רחל וגו'.** זה היה בעבור שיש ליעקב מדת התפארת כל מה שהיה רואה דבר נאה אמר אם לגשמי זה נאה מכל שכן אם היה בזה הדבר הלול ושבח לה':
 (אור תורה פ' ויצא).
 
 
@@ -8565,7 +8565,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/16:1)
 
 
-**ותקרא שמו ראובן וגו', שמעון וגו'.**ענין שמות השבטים כמו שיש בקדושה כך להיפך וכו' העתקתי לקמן בפ' שמות כי שם מקומו ע"ש באות ב' ובאות ג':
+**ותקרא שמו ראובן וגו', שמעון וגו'.** ענין שמות השבטים כמו שיש בקדושה כך להיפך וכו' העתקתי לקמן בפ' שמות כי שם מקומו ע"ש באות ב' ובאות ג':
 
 
 ###### Ba'al Shem Tov, Vayetzei 17:1
@@ -8573,7 +8573,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayetzei/r/17:1)
 
 
-**ויקח לו יעקב מקל לבנה לח וגו'**רמז לאור המחיה העולמות כמו שכתבו על פסוק (תהילים י״ט:ה׳) בכל הארץ יצא קום, כי תחלת הצמצום הוא קו, כי כל קו יש לו ימין ושמאל, כי מהרוחב יבואו ימין ושמאל, ומהגובה מעלה ומטה, ומהאורך פנים ואחור, וזהו **יש מאין**, יש הוא ר"ת ימין שמאל, וזה הקו הוא הקו שבאמצע אות **א**, וכל זמן שהיה ישר כזה **יוי** הוא רחמים גימטריא הוי"ה, וכשנתעקם הוא דין כמו שכתוב בכתבי האר"י ז"ל ובתיקונים וכמו שאמר הכתוב (איכה ב׳:י״ח) חשב ה' להשחית חומת בת ציון על כן נטה קו, וקו הנ"ל נקרא דרך משל מקל לבנה, רומז לאור עליון המחיה כל העולמות, לבנ"ה ר"ת **ל"ב** נתיבות **ה**חכמה, לח, היינו שנותן שפע חיות ולחלוחית חיות לכל העולמות:
+**ויקח לו יעקב מקל לבנה לח וגו'** רמז לאור המחיה העולמות כמו שכתבו על פסוק (תהילים י״ט:ה׳) בכל הארץ יצא קום, כי תחלת הצמצום הוא קו, כי כל קו יש לו ימין ושמאל, כי מהרוחב יבואו ימין ושמאל, ומהגובה מעלה ומטה, ומהאורך פנים ואחור, וזהו **יש מאין**, יש הוא ר"ת ימין שמאל, וזה הקו הוא הקו שבאמצע אות **א**, וכל זמן שהיה ישר כזה **יוי** הוא רחמים גימטריא הוי"ה, וכשנתעקם הוא דין כמו שכתוב בכתבי האר"י ז"ל ובתיקונים וכמו שאמר הכתוב (איכה ב׳:י״ח) חשב ה' להשחית חומת בת ציון על כן נטה קו, וקו הנ"ל נקרא דרך משל מקל לבנה, רומז לאור עליון המחיה כל העולמות, לבנ"ה ר"ת **ל"ב** נתיבות **ה**חכמה, לח, היינו שנותן שפע חיות ולחלוחית חיות לכל העולמות:
 
 
 ###### Ba'al Shem Tov, Vayetzei 17:2
@@ -8651,7 +8651,7 @@ Thus, when Laban pursued Jacob, it was because some Torah still remained hidden 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/1:1)
 
 
-**וישלח יעקב מלאכים וגו'.**השכינה נקרא יעקב כמו ששמעתי זה מפורש ממורי ויתבאר במקום אחר:
+**וישלח יעקב מלאכים וגו'.** השכינה נקרא יעקב כמו ששמעתי זה מפורש ממורי ויתבאר במקום אחר:
 (ס' בן פורת יוסף לפ' ויחי פן ד', דפ"ג ע"ד).
 
 
@@ -8687,7 +8687,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/4:1)
 
 
-**ויירא יעקב מאוד וייצר לו וגו'.**כתיב (תהילים צ׳:י״א) וכיראתך עברתך, פירוש, שתהיה היראה לאדם מהשם יתברך תמיד כמו בשעה שבאה לו ח"ו איזה צרה שאז יש לו יראה גדולה כן תהיה לו היראה תמיד: וכן הפירוש להיפוך גם כן, היראה בשעת צרה ח"ו לא תהיה רק יראה שראויה לאדם תמיד ליראה מהשם ית' ברוך הוא וברוך שמו:
+**ויירא יעקב מאוד וייצר לו וגו'.** כתיב (תהילים צ׳:י״א) וכיראתך עברתך, פירוש, שתהיה היראה לאדם מהשם יתברך תמיד כמו בשעה שבאה לו ח"ו איזה צרה שאז יש לו יראה גדולה כן תהיה לו היראה תמיד: וכן הפירוש להיפוך גם כן, היראה בשעת צרה ח"ו לא תהיה רק יראה שראויה לאדם תמיד ליראה מהשם ית' ברוך הוא וברוך שמו:
 (ליקוטים יקרים ד"ד ע"ג)
 
 
@@ -8743,7 +8743,7 @@ footnotes:
 
 
 **And when he saw that he could not defeat him, he touched the hollow of [Jacob’s] thigh; and Jacob's hip joint became dislocated as he wrestled with him.** (ibid. 32:26)
-I heard from my Master [the Baal Shem Tov], an explanation of the Mishnah: “When the spirits of a person’s fellowmen are pleased (*nocha*) with him, G-d is pleased with him, and when the spirits of a person’s fellowmen are not pleased with him, G-d is not pleased with him.”³ A human being is a microcosm, as is the entire Jewish nation.⁴ One individual corresponds to the head, another, to the foot. Thus, we find the “heads of the generation,”⁵ or the “eyes of the congregation.”⁶ When the head of the generation makes himself into a vessel for the presence of the Shechinah, it radiates from him to the rest of his generation. Thus, the Mishnah can be read: “When the spirits of a person’s fellowmen rest upon them (*nocha*) from**him,”⁷ it is because the spirit of G-d rests upon the entire world through him.
+I heard from my Master [the Baal Shem Tov], an explanation of the Mishnah: “When the spirits of a person’s fellowmen are pleased (*nocha*) with him, G-d is pleased with him, and when the spirits of a person’s fellowmen are not pleased with him, G-d is not pleased with him.”³ A human being is a microcosm, as is the entire Jewish nation.⁴ One individual corresponds to the head, another, to the foot. Thus, we find the “heads of the generation,”⁵ or the “eyes of the congregation.”⁶ When the head of the generation makes himself into a vessel for the presence of the Shechinah, it radiates from him to the rest of his generation. Thus, the Mishnah can be read: “When the spirits of a person’s fellowmen rest upon them (*nocha*) from him,”⁷ it is because the spirit of G-d rests upon the entire world through him.
 The opposite is also true. If the spirit of G-d does not rest upon them, he is to blame, and not the generation.
  Although this isn’t the Baal Shem Tov’s exact words, it captures their meaning.
 *Toldos Yaakov Yosef*, p. 98a
@@ -8796,7 +8796,7 @@ All of Israel is one entity: some individuals are “matter” and some “form.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/9:1)
 
 
-**ויקרא לו אל אלהי ישראל.**מה שדרשו חכמינו ז"ל (במגילה די"ח ע"א) שהקדוש ברוך הוא קרא ליעקב אל מבואר לעיל סוף פ' נח אות ק"ע שהצדיק הוא גבור הכובש את יצרו, ואל, הוא לשון חוזק וגבורה ע"ש:
+**ויקרא לו אל אלהי ישראל.** מה שדרשו חכמינו ז"ל (במגילה די"ח ע"א) שהקדוש ברוך הוא קרא ליעקב אל מבואר לעיל סוף פ' נח אות ק"ע שהצדיק הוא גבור הכובש את יצרו, ואל, הוא לשון חוזק וגבורה ע"ש:
 
 
 ###### Ba'al Shem Tov, Vayishlach 10:1
@@ -8804,7 +8804,7 @@ All of Israel is one entity: some individuals are “matter” and some “form.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/10:1)
 
 
-**ויסעו מבית אל וגו'.**מה שיש במקרא זה רמז לחורבן בית המקדש בעו"ה מבואר לקמן במאמרים לר"ה ויו"כ אות ט"ו:
+**ויסעו מבית אל וגו'.** מה שיש במקרא זה רמז לחורבן בית המקדש בעו"ה מבואר לקמן במאמרים לר"ה ויו"כ אות ט"ו:
 
 
 ###### Ba'al Shem Tov, Vayishlach 11:1
@@ -8812,11 +8812,11 @@ All of Israel is one entity: some individuals are “matter” and some “form.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayishlach/r/11:1)
 
 
-**אלוף תימן אלוף מבצר וגו'.**שמעתי ממורי על דרך הלצה, אלוף תימן אלוף מבצר אלוף מגדיאל וכו', דהנה כל לשון הרע הוא על ידי חיתוך ודיבור כ"ב אותיות התורה וכו', לכן כשמדבר דברים בטלים ואחר כך לומד עם כ"ב אותיות אזי מעלה אותיות של דברים בטלים למעלה וכו', וזהו שאמר הכתוב **אלוף תימן** ר"ל אלופו של עולם שהוא בתוך אות **אלף** ראש לכל האותיות והוא **תימן** מלשון תמוה איך ידבר **אלוף מבצר** רצה לומר במבצר איך ידבר לשון הרע עם אות אלוף ראש האותיות, רק **אלוף מגדיאל**, שהוא מגיד דברי חכמה לשון הגדה אז מעלה וכו' ודפח"ח:
+**אלוף תימן אלוף מבצר וגו'.** שמעתי ממורי על דרך הלצה, אלוף תימן אלוף מבצר אלוף מגדיאל וכו', דהנה כל לשון הרע הוא על ידי חיתוך ודיבור כ"ב אותיות התורה וכו', לכן כשמדבר דברים בטלים ואחר כך לומד עם כ"ב אותיות אזי מעלה אותיות של דברים בטלים למעלה וכו', וזהו שאמר הכתוב **אלוף תימן** ר"ל אלופו של עולם שהוא בתוך אות **אלף** ראש לכל האותיות והוא **תימן** מלשון תמוה איך ידבר **אלוף מבצר** רצה לומר במבצר איך ידבר לשון הרע עם אות אלוף ראש האותיות, רק **אלוף מגדיאל**, שהוא מגיד דברי חכמה לשון הגדה אז מעלה וכו' ודפח"ח:
 (תוי"י בסופו דר"ח ע"ג).
 
 
-**These are the names of the chieftains of Esau, according to their families in their respective areas, by their names: …*Aluph*Teman,**¹ ***Aluph* Mivtzar, *Aluph* Magdiel….** (Genesis 36:40-43)
+**These are the names of the chieftains of Esau, according to their families in their respective areas, by their names: …*Aluph* Teman,**¹ ***Aluph* Mivtzar, *Aluph* Magdiel….** (Genesis 36:40-43)
 Every word of slander and gossip² is composed of the twenty-two letters of the Torah.³ When a person speaks improperly, and then studies Torah with the twenty-two letters, he elevates the letters of those improper words. The Baal Shem Tov said, in jest, thus it says: “*Aluph* Teman.” That is, the Master of the World – the *Alupho shel Olam* – is within the letter *aleph*.⁴ It is a wonder (*tamu’a⁵*) how a person can speak slander in secret (*b’ mivtzar⁶*) with the letter *aleph*, the head of the letters. However, *Aleph Magdiel* – when he recounts words of wisdom (*Magid E-l⁷*), he uplifts it.
 *Toldos Yaakov Yosef*, p. 108c
 
@@ -8864,7 +8864,7 @@ When a person speaks, his life-force leaves him. Only holy words of Torah and pr
 שמעתי ממורי פירוש המשנה (באבות פרק ב') והוי מתחמם כנגד אורן של חכמים והוי זהיר בגחלתן שלא תכוה, שנשיכתן נשיכת שועל ועקיצתן עקיצת עקרב וכל דבריהם כגחלי אש, וביאר כי התנאים נהגו לומר מלתא דבדיחותא קודם הלימוד (שבת ד"ל ע"ב). והטעם כי יש קטנות וגדלות בעולם שנה נפש ועל ידי מלתא דבדיחותא עולה מהקטנות ומתדבק להגדלות, והנה בזמן הגדלות שיש בעולם, דהיינו שיוכל ללמוד ולהתפלל בדחילו ורחימו, ויודע כי הוא מדבר עם המלך הגדול ומתדבק בו יתברך שמו, אין תענוג גדול יותר מזה, והוא בחינת גדלות, מה שאין כן בימי הקטנות שיש בעולם, אז צריך האדם מלחמה גדולה כדי שיוכל להתקרב אליו יתברך שמו, וזהו עיקר השכר שיש לאדם שעושה על צד ההכרח, וגם כשלא יוכל לעשות הטוב בפועל מכל מקום (תהילים קי״ט:י״א) בלבי צפנתי אמרתך, ומבחוץ יעשה עניינים גשמיים, וזהו שאמרו חכמינו ז"ל (אבות פרק ב') בענין תורה ומלאכה שיגיעת שניהם משכחת עון, וגם על ידי סיפורים שמספר עם חבירו יכול לעשות על ידי זה ייחודים, ופירש מהרש"א (בחדושי אגדות ר"ה ד"ג ע"ב וכ"ה בס' ע"מ מאמר אם כל חי ס"א סי' ז') שהיה נחמיה ארתחששתא מספר עם המלך ועל ידי זה היה מתפלל להשם יתברך וכו', וכיוצא בזה הרבה.
 
 
-Rabbi Eliezer said: “Warm yourself by the fire of the Sages, but beware of their embers, lest you be burnt – for their bite is the bite of a fox, their sting is the sting of a scorpion, their hiss is the hiss of a serpent, and all their words are like fiery coals.” (</b>*Pirkei Avos* 2:10)
+Rabbi Eliezer said: “Warm yourself by the fire of the Sages, but beware of their embers, lest you be burnt – for their bite is the bite of a fox, their sting is the sting of a scorpion, their hiss is the hiss of a serpent, and all their words are like fiery coals.” (*Pirkei Avos* 2:10)
 The Tannaim⁸ used to open their lectures with a joke. This is because there are aspects of “Smallness” and “Greatness”⁹ in space, time, and soul,¹⁰ and by means of a joke, one can rise from Smallness and cleave to Greatness.
 Now, at a time of “Greatness,” one can study and pray with fear and love. A person realizes that he is speaking to the exalted King, and can cling to him – there is no greater pleasure than this. On the other hand, in a time of Smallness, a person must wage a great battle to come close to G‑d, although this is also the main source of reward, for a person must force himself [to serve G‑d]. Even when he cannot actualize his good intentions, nevertheless: “I have hidden Your word in my heart” (Psalms 119:11),¹¹ whereas outwardly, he should be involved with material concerns. Thus, the Sages said of Torah study and labor that “the effort expended at both of them keeps sin out of mind.”¹² Also, it is possible to perform *Yichudim* in the stories that one person tells another. This is the Maharsha explained, that when Nehemiah would talk to the king, he would have in mind to pray to G‑d.¹³ There are many similar examples.
 
@@ -8886,7 +8886,7 @@ footnotes:
 (צפנת פענח דל"א ע"ד).
 
 
-With this, you can understand the statement: “Warm yourself by the fire of the Sages.” Meaning to say, when the Sages are in a state of Greatness and are on fire with the light of the Torah and prayer, you should obviously warm yourself by their fire. However, “beware of their embers.” Meaning, when they are in a period of Smallness, and lack the fire to burn with an inner light, they are called embers. The student who wants to learn from the proper approach to materialism may not realize that his teacher then fulfills “I have hidden Your word in my heart” – which means to be engaged in physicality, but to have one’s mind on innerwardness and spirituality. The student only learns from what he sees – that his teacher is involved in material pursuits – and will be punished. “For their bite is the bite of a fox, their sting is the sting of a scorpion (*akrav -*עקרב).” Meaning, the teacher draws the seven levels, each one composed of ten, making *ayin* (70) – *akrav* (ע-קרב) – back to their source. But the students do not realize this and think that their teacher is simply involved with material concerns.
+With this, you can understand the statement: “Warm yourself by the fire of the Sages.” Meaning to say, when the Sages are in a state of Greatness and are on fire with the light of the Torah and prayer, you should obviously warm yourself by their fire. However, “beware of their embers.” Meaning, when they are in a period of Smallness, and lack the fire to burn with an inner light, they are called embers. The student who wants to learn from the proper approach to materialism may not realize that his teacher then fulfills “I have hidden Your word in my heart” – which means to be engaged in physicality, but to have one’s mind on innerwardness and spirituality. The student only learns from what he sees – that his teacher is involved in material pursuits – and will be punished. “For their bite is the bite of a fox, their sting is the sting of a scorpion (*akrav -* עקרב).” Meaning, the teacher draws the seven levels, each one composed of ten, making *ayin* (70) – *akrav* (ע-קרב) – back to their source. But the students do not realize this and think that their teacher is simply involved with material concerns.
 *Tzafnah Paneach*, p. 31d
 
 
@@ -8923,7 +8923,7 @@ It seems to me that I heard this in the name of my Master (the Baal Shem Tov).
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/1:1)
 
 
-**אלה תולדות יעקב יוסף בן שבע עשרה שנה היה רועה את אחיו בצאן וגו'.**רועה היינו מייחד ומחבר ומקשר מלשון אחוה ורעות, ולכך נקרא רועה צאן בלשון רועה על שם שהוא מייחד ומחבר הצאן אל מקום אחד שלא יתפזרו אנה ואנה, וזהו שאמר שהיה מייחד את אחיו היינו כל ישראל וניצוצי השכינה כביכול, הכל היה מעלה ומתקן אותם על ידי יחודים קדושים שעשה בצאן, קבלתי מזה מאדוני אבי זקיני זלה"ה כי צאן הוא יחוד:
+**אלה תולדות יעקב יוסף בן שבע עשרה שנה היה רועה את אחיו בצאן וגו'.** רועה היינו מייחד ומחבר ומקשר מלשון אחוה ורעות, ולכך נקרא רועה צאן בלשון רועה על שם שהוא מייחד ומחבר הצאן אל מקום אחד שלא יתפזרו אנה ואנה, וזהו שאמר שהיה מייחד את אחיו היינו כל ישראל וניצוצי השכינה כביכול, הכל היה מעלה ומתקן אותם על ידי יחודים קדושים שעשה בצאן, קבלתי מזה מאדוני אבי זקיני זלה"ה כי צאן הוא יחוד:
 (דגל מחנה אפרים פ' וישב).
 
 
@@ -8942,7 +8942,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/2:1)
 
 
-**ויבא יוסף את דבתם רעה אל אביהם.**ענין זה מבואר לקמן פ' עקב בהגה נ"ג ע"ש.
+**ויבא יוסף את דבתם רעה אל אביהם.** ענין זה מבואר לקמן פ' עקב בהגה נ"ג ע"ש.
 
 
 ###### Ba'al Shem Tov, Vayeshev 3:1
@@ -8950,7 +8950,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/3:1)
 
 
-**ואביו שמר את הדבר.**הנה המחשבה והדיבור המחשבה קודמת להדיבור והוא המולידה לדיבור, לכן המחשבה נקרא אב והדיבור תולדה, וכדברי קדוש ישראל הבעל שם טוב ז"ל ואביו שמר את הדבר דהמחשבה שומרת את הדיבור, לבל ידבר רק דיבור הראוי ודפח"ח:
+**ואביו שמר את הדבר.** הנה המחשבה והדיבור המחשבה קודמת להדיבור והוא המולידה לדיבור, לכן המחשבה נקרא אב והדיבור תולדה, וכדברי קדוש ישראל הבעל שם טוב ז"ל ואביו שמר את הדבר דהמחשבה שומרת את הדיבור, לבל ידבר רק דיבור הראוי ודפח"ח:
 (נועם מגדים פ' משפטים, שלח, תבא).
 
 
@@ -8964,7 +8964,7 @@ Thought precedes speech, and gives birth to it. Thus, thought is called “fathe
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/4:1)
 
 
-**ויאמר את אחי אנכי מבקש וגו'.**ובזוהר הקדוש (דף קפ"ד ע"א) ר' יהודה פתח (שיר השירים ח׳:א׳) מי יתנך כאח לי יונק שדי אמי אמצאך בחוץ אשקך וכו' אמצאך בחוץ גו גלותא דאיהו בארעא אחרא וכו' ע"ש, המשכיל על דבר ישכיל בדברי זוהר הקדוש הללו מה שנאמר בשם הבעל שם טוב שבגלותינו בחוץ לארץ יש סייעתא להשגת רוח הקודש הגם שאין השכינה שורה וכו', עם כל זה יש סיוע להשגת רוח הקודש, ואפילו אינו הגון כל כך אין מדקדקין עמו כמו בארץ הקדושה, משל למלך כשהוא בדרך ומוכרח ללון במלון ופונדק שאינו לפי כבוד המלך ביופי ונקיות, אין זה בזיון למלך, כיון שהכל יודעין שהמלך הוא בדרך, והבן הדבר:
+**ויאמר את אחי אנכי מבקש וגו'.** ובזוהר הקדוש (דף קפ"ד ע"א) ר' יהודה פתח (שיר השירים ח׳:א׳) מי יתנך כאח לי יונק שדי אמי אמצאך בחוץ אשקך וכו' אמצאך בחוץ גו גלותא דאיהו בארעא אחרא וכו' ע"ש, המשכיל על דבר ישכיל בדברי זוהר הקדוש הללו מה שנאמר בשם הבעל שם טוב שבגלותינו בחוץ לארץ יש סייעתא להשגת רוח הקודש הגם שאין השכינה שורה וכו', עם כל זה יש סיוע להשגת רוח הקודש, ואפילו אינו הגון כל כך אין מדקדקין עמו כמו בארץ הקדושה, משל למלך כשהוא בדרך ומוכרח ללון במלון ופונדק שאינו לפי כבוד המלך ביופי ונקיות, אין זה בזיון למלך, כיון שהכל יודעין שהמלך הוא בדרך, והבן הדבר:
 (אגרא דפרקא סי' קמ"ח).
 
 
@@ -8986,7 +8986,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/5:1)
 
 
-**כי כסתה פניה.**ודרשו רבותינו ז"ל (בסוטה ד"י ע"ב) שכסתה פניה בבית חמיה שהיתה צנועה ע"ש ברש"י, וכשהיה הבעל שם טוב בסטמבול ראה יונגע לייט שהיה להם נשמת תנאים ואמר שזה מגודל צניעות הנשים:
+**כי כסתה פניה.** ודרשו רבותינו ז"ל (בסוטה ד"י ע"ב) שכסתה פניה בבית חמיה שהיתה צנועה ע"ש ברש"י, וכשהיה הבעל שם טוב בסטמבול ראה יונגע לייט שהיה להם נשמת תנאים ואמר שזה מגודל צניעות הנשים:
 (מדרש פינחס החדש את כ"ח).
 
 
@@ -9006,7 +9006,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/6:1)
 
 
-**ויבא הביתה לעשות מלאכתו.**ואמרו רבותינו ז"ל (סוטה דל"ו ע"ב) שראה דיוקנו של אביו, פי' לפי שידוע שאשת פוטיפר היתה מתפארת לפניו עד מאוד וכו' כדאיתא במדרש (תנתומא פ' וישב סי' ה') [כלים שלבשה בשחרית לא לבשה אותם בחצי היום ובחצי היום לא לבשה בין הערבים] בגדים שלבשה בצפרא לא לבשה ברמשא, כדי לפתותו, ויוסף הצדיק לא היה חפץ בהתפארות זו, אבל היה חפץ והתלהב מהתפארות זו לתפארת העליון, שהוא דיוקנו של אביו, תפארת ישראל, וזהו וינס ויצא החוצה, שנס מתפארת זו הגשמיית להתלהב לנוס החוצה לעולם הזה, והתדבק בתפארת העליון:
+**ויבא הביתה לעשות מלאכתו.** ואמרו רבותינו ז"ל (סוטה דל"ו ע"ב) שראה דיוקנו של אביו, פי' לפי שידוע שאשת פוטיפר היתה מתפארת לפניו עד מאוד וכו' כדאיתא במדרש (תנתומא פ' וישב סי' ה') [כלים שלבשה בשחרית לא לבשה אותם בחצי היום ובחצי היום לא לבשה בין הערבים] בגדים שלבשה בצפרא לא לבשה ברמשא, כדי לפתותו, ויוסף הצדיק לא היה חפץ בהתפארות זו, אבל היה חפץ והתלהב מהתפארות זו לתפארת העליון, שהוא דיוקנו של אביו, תפארת ישראל, וזהו וינס ויצא החוצה, שנס מתפארת זו הגשמיית להתלהב לנוס החוצה לעולם הזה, והתדבק בתפארת העליון:
 (אור תורה פ' ויצא ד"ה ורחל באה).
 
 
@@ -9025,7 +9025,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeshev/r/7:1)
 
 
-**ויאמרו אליו חלום חלמנו ופותר אין אותו וגו'.**קבלה ממורי נר"ו [הוא רבינו הבעל שם טוב זכותו יגן עלינו] לבטל חלום רע, יכוון לייחד יבק שהם ג' שמות, במקוה, כזה, קרקע המקוה שהוא עומד עליה הוא אדנ"י, והאדם עצמו הוא הוי"ה, והמים כשטובל ובאין על ראשו ומכסין הראש שבו המוחין הרי **אהיה** הרי בגימטריא **יבק**, וגם לכוון **אלד** גימטריא **אגלא**, כלול במקורו **אהיה** כזה **אאהלידה**, וזה טוב בראש השנה ובהושענא רבה:
+**ויאמרו אליו חלום חלמנו ופותר אין אותו וגו'.** קבלה ממורי נר"ו [הוא רבינו הבעל שם טוב זכותו יגן עלינו] לבטל חלום רע, יכוון לייחד יבק שהם ג' שמות, במקוה, כזה, קרקע המקוה שהוא עומד עליה הוא אדנ"י, והאדם עצמו הוא הוי"ה, והמים כשטובל ובאין על ראשו ומכסין הראש שבו המוחין הרי **אהיה** הרי בגימטריא **יבק**, וגם לכוון **אלד** גימטריא **אגלא**, כלול במקורו **אהיה** כזה **אאהלידה**, וזה טוב בראש השנה ובהושענא רבה:
 (בסידור ר' שבתי ז"ל דף מ"ד).
 
 
@@ -9080,7 +9080,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/1:1)
 
 
-**ויהי מקץ שנתים ימים וגו'**ובמדרש (רבתי ריש פרשה פ"ט) קץ שם לחושך וכו' (איוב כ״ח:ג׳) שכל זמן שיצר הרע בעולם אופל וצלמות בעולם וכו', הנה מבואר בכוונת האר"י זללה"ה ענין בירורי ניצוצות הקדושות שנפלו בעת השבירה, וצריך האדם להעלותן ולבררן מדומם לצומח חי מדבר, לברר הניצוץ הקדוש שבתוך הקליפה כו', וזה תכלית עבודת איש ישראל, בתורה ומצוות וכוונת אכילה, כמבואר כל אחד במקומו:
+**ויהי מקץ שנתים ימים וגו'** ובמדרש (רבתי ריש פרשה פ"ט) קץ שם לחושך וכו' (איוב כ״ח:ג׳) שכל זמן שיצר הרע בעולם אופל וצלמות בעולם וכו', הנה מבואר בכוונת האר"י זללה"ה ענין בירורי ניצוצות הקדושות שנפלו בעת השבירה, וצריך האדם להעלותן ולבררן מדומם לצומח חי מדבר, לברר הניצוץ הקדוש שבתוך הקליפה כו', וזה תכלית עבודת איש ישראל, בתורה ומצוות וכוונת אכילה, כמבואר כל אחד במקומו:
 
 
 **“And it came to pass, at the end of two years . . .”** (Genesis 41:1)
@@ -9137,7 +9137,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/3:1)
 
 
-**הבעל שם טוב**זצוק"ל אמר שבגודל בטחונו השלם היה יכול להאכיל ולזון לכל העולם, רק שאין לו קפילא [בל"א קעכערש, היינו מי שיבשל] כזה, ופירש אא"ז ז"ל [מהר"י מקאזמיר] את דבריו הקדושים כי מצינו באלישע הנביא (מלכים ב' פרשה ד') שאמר לגחזי תן לעם ויאכלו, ושאל מה זה לפני מאה איש, וקשה וכי אלישע לא ידע כמה תלמידים יש לו, אלא שוודאי ידע אלישע שיהיה די, אך גחזי בשאלותיו ותמיהתו, בהעדר בטחונו קלקל המכוון עד שהוצרך אלישע לחזור ולומר הנבואה, פעם שנית כה אמר ה' וכו':
+**הבעל שם טוב** זצוק"ל אמר שבגודל בטחונו השלם היה יכול להאכיל ולזון לכל העולם, רק שאין לו קפילא [בל"א קעכערש, היינו מי שיבשל] כזה, ופירש אא"ז ז"ל [מהר"י מקאזמיר] את דבריו הקדושים כי מצינו באלישע הנביא (מלכים ב' פרשה ד') שאמר לגחזי תן לעם ויאכלו, ושאל מה זה לפני מאה איש, וקשה וכי אלישע לא ידע כמה תלמידים יש לו, אלא שוודאי ידע אלישע שיהיה די, אך גחזי בשאלותיו ותמיהתו, בהעדר בטחונו קלקל המכוון עד שהוצרך אלישע לחזור ולומר הנבואה, פעם שנית כה אמר ה' וכו':
 (דברי ישראל בסופו).
 
 
@@ -9200,7 +9200,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/8:1)
 
 
-**בשם הבעל שם טוב**זללה"ה, ברוך הגבר אשר יבטח בה' וגו', דאין לבטוח בה' על אכילה ודברים גשמיים [שיהיה בטוח שיתן לו הרבה] דדלמא לא יתן לו ה', אבל רשאי לבטוח בעבודתו שבוודאי ישלח לו ה' איזה מצוה, ובזה יש לו לבטוח בו שבודאי יתן לו כח לעשות המצוה, ואין לבטוח שכחו יהיה על ידי אכילה, אלא סתם, בוודאי הוא יתברך יתן לו כח, ואין מעצור לה' להושיע דוקא על ידי אכילה, וזהו והיה ה' מבטחו ולא על האכילה:
+**בשם הבעל שם טוב** זללה"ה, ברוך הגבר אשר יבטח בה' וגו', דאין לבטוח בה' על אכילה ודברים גשמיים [שיהיה בטוח שיתן לו הרבה] דדלמא לא יתן לו ה', אבל רשאי לבטוח בעבודתו שבוודאי ישלח לו ה' איזה מצוה, ובזה יש לו לבטוח בו שבודאי יתן לו כח לעשות המצוה, ואין לבטוח שכחו יהיה על ידי אכילה, אלא סתם, בוודאי הוא יתברך יתן לו כח, ואין מעצור לה' להושיע דוקא על ידי אכילה, וזהו והיה ה' מבטחו ולא על האכילה:
 (כתבי קודש די"ח ע"ב).
 
 
@@ -9257,7 +9257,7 @@ Keep in mind always that the entire world is filled with the Creator, may He be 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/12:1)
 
 
-**ויאמר פרעה אל עבדיו הנמצא כזה וגו'**פירש רש"י הנשכח כדין אם נלך ונבקשנו הנמצא כמהו, ומה בעי רש"י בזה, ושמעתי פירושו בשם מורי, כי להבין מעלת ומדרגת צדיק או חכם צריך הוא בעצמו להיות במדרגה זו להיות מבין מעלת ומדרגת חכם ונבון, ומאחר שאף אם נלך ונבקשנו לאותו איש חכם ונבון שיעמוד על מדרגתך שאתה איש חכם ונבון, לא נמצא, כי אין נבון וחכם כמוך אם כן אין מי שיעמוד על מדרגת חכמתך וכו' ודפח"ח:
+**ויאמר פרעה אל עבדיו הנמצא כזה וגו'** פירש רש"י הנשכח כדין אם נלך ונבקשנו הנמצא כמהו, ומה בעי רש"י בזה, ושמעתי פירושו בשם מורי, כי להבין מעלת ומדרגת צדיק או חכם צריך הוא בעצמו להיות במדרגה זו להיות מבין מעלת ומדרגת חכם ונבון, ומאחר שאף אם נלך ונבקשנו לאותו איש חכם ונבון שיעמוד על מדרגתך שאתה איש חכם ונבון, לא נמצא, כי אין נבון וחכם כמוך אם כן אין מי שיעמוד על מדרגת חכמתך וכו' ודפח"ח:
 (תוי"י פרשת בא דמ"ט ע"א).
 
 
@@ -9266,7 +9266,7 @@ Keep in mind always that the entire world is filled with the Creator, may He be 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/13:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/13:1)
 
 
-**ואת הארץ תסחרו.**הנה יש שני סוגי אהבה, א' שהאב אוהב מעשה בנו החכם, ומתפאר במעשה החכמה שעושה או בדברי החכמה שמדבר, והב' שאוהב את בנו בעצם, וכל מה שמדבר לפניו הכל הגון בעיניו בשביל אהבתו אותו, והנה באהבת השם יתברך אלינו אהבה א' הנ"ל כשהצדיק עושה מצוות ומעשים טובים הכל בחכמה נפלאה ומעלה ניצוצות הקדושים שבדומם צומח חי מדבר ואז השם יתברך אוהב אותו מאוד, ובזה מקשר גם חיצונית העולמות להשם יתברך, שהשם יתברך שורה בכל מעשיו, וזה יתתקן לגמרי בביאת משיח במהרה בימינו כמו שנאמר (ישעיהו י״א:ט׳) ומלאה הארץ דעה וכו', וגם בהמות וחיות כולם יהיו יודעים את השם יתברך ולא ירעו ולא ישחיתו וכו', ואהבה הב' הנ"ל הוא כשהצדיק בעצמו מקושר להשם יתברך, והשם יתברך אוהבו מאוד אותו בעצמו, ואינו עושה מעשיו בחכמה כמו הראשון רק הולך בתמימות גדול ומקושר להשם יתברך ולכן השם יתברך אוהבו, וזה נקרא עניות פנימיות העולמות, שהצדיק הוא העולם, וזהו מה שנאמר **ואת** הארץ תסחרו, דהיינו כל האותיות מן **א** ועד **ת** מה שהם בארצייות כעת, דהכל נברא באותיות דהיינו הדיבור של הק' ברוך הוא, והם ניצוצות הקדושים, **תסחרו**, לשון עלייה, דהוא לשון סיבוב וגלגל:
+**ואת הארץ תסחרו.** הנה יש שני סוגי אהבה, א' שהאב אוהב מעשה בנו החכם, ומתפאר במעשה החכמה שעושה או בדברי החכמה שמדבר, והב' שאוהב את בנו בעצם, וכל מה שמדבר לפניו הכל הגון בעיניו בשביל אהבתו אותו, והנה באהבת השם יתברך אלינו אהבה א' הנ"ל כשהצדיק עושה מצוות ומעשים טובים הכל בחכמה נפלאה ומעלה ניצוצות הקדושים שבדומם צומח חי מדבר ואז השם יתברך אוהב אותו מאוד, ובזה מקשר גם חיצונית העולמות להשם יתברך, שהשם יתברך שורה בכל מעשיו, וזה יתתקן לגמרי בביאת משיח במהרה בימינו כמו שנאמר (ישעיהו י״א:ט׳) ומלאה הארץ דעה וכו', וגם בהמות וחיות כולם יהיו יודעים את השם יתברך ולא ירעו ולא ישחיתו וכו', ואהבה הב' הנ"ל הוא כשהצדיק בעצמו מקושר להשם יתברך, והשם יתברך אוהבו מאוד אותו בעצמו, ואינו עושה מעשיו בחכמה כמו הראשון רק הולך בתמימות גדול ומקושר להשם יתברך ולכן השם יתברך אוהבו, וזה נקרא עניות פנימיות העולמות, שהצדיק הוא העולם, וזהו מה שנאמר **ואת** הארץ תסחרו, דהיינו כל האותיות מן **א** ועד **ת** מה שהם בארצייות כעת, דהכל נברא באותיות דהיינו הדיבור של הק' ברוך הוא, והם ניצוצות הקדושים, **תסחרו**, לשון עלייה, דהוא לשון סיבוב וגלגל:
 (כתר שם טוב די"ט ע"ב, לקוטי אמרים ד"י ע"ד).
 
 
@@ -9275,7 +9275,7 @@ Keep in mind always that the entire world is filled with the Creator, may He be 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Miketz/r/14:1)
 
 
-**ואל שדי יתן לכם רחמים וגו'**שמעתי ממורי פירוש דברי המדרש (תנתומא סי' י') אל שדי שאמר לעולמו די, כי העולמות היו יורדין ומתפשטין עד עמקי הקליפות ופן ח"ו שלא יהיה אז הרע גובר מחמת עמקי הקליפות, עד שאמר די, אם כן יש למתק ולהעלות כל עניינם לשרשם על ידי שם זה, והבן:
+**ואל שדי יתן לכם רחמים וגו'** שמעתי ממורי פירוש דברי המדרש (תנתומא סי' י') אל שדי שאמר לעולמו די, כי העולמות היו יורדין ומתפשטין עד עמקי הקליפות ופן ח"ו שלא יהיה אז הרע גובר מחמת עמקי הקליפות, עד שאמר די, אם כן יש למתק ולהעלות כל עניינם לשרשם על ידי שם זה, והבן:
 (תוי"י שמות דמ"א ע"ג).
 
 
@@ -9320,7 +9320,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/1:1)
 
 
-**ויגש אליו יהודה וגו'.**שמעתי ממורי פירוש הפסוק ויגש אליו יהודה ויאמר בי אדוני וגו', דאיתא בברכות (דל"א ע"א) לעולם יסדר אדם שבחו של מקום ואחר כך יתפלל וכו', ובמס' ע"ז (ד"ז ע"ב) איכא דסבירא ליה איפכא, וביאר, דמר אמר חדא ומר אמר חדא ולא פליגי, דכתב הרמב"ן כי כח הפועל בנפעל, ובריאת העולם כולו כהדין קומצא דלבושיה מיניה וביה (מדרש רבתי בראשית פפ"א סי' ה') ובכל מיני צער יש שם ניצוץ הקדוש ממנו יתברך שמו אלא שהוא בתוך כמה לבושים, וזהו ענין (אסתר ב׳:ט׳) שבע הנערות הראויות לתת לה מבית המלך וכאשר יתן לב להבין שגם כאן הוא יתברך שמו אתו עמו, אז הוסר ונתגלה הלבוש ונתבטל הצער: וזהו שאמר יסדר שבחו, שזהו שבחו שמלא כל הארץ כבודו, ובכל צרתם לו צר (ישעיהו ס״ג:ט׳) אז לא צער, ויתפלל, כי ממילא יתבטל הצרה אחר שיודע לסדר שבחו בענין הנ"ל (בסוד תכין לבם תקשיב אזניך (תהילים י׳:י״ז) ששמעתי ממורי גם כן עיין במקום אחר מזה) ומר סבירא ליה יתפלל תחלה, והוא על ידי שמאמין שהשם יתברך שם הוא גם כן, ואז יוכל לסדר שבחו ודפח"ח.
+**ויגש אליו יהודה וגו'.** שמעתי ממורי פירוש הפסוק ויגש אליו יהודה ויאמר בי אדוני וגו', דאיתא בברכות (דל"א ע"א) לעולם יסדר אדם שבחו של מקום ואחר כך יתפלל וכו', ובמס' ע"ז (ד"ז ע"ב) איכא דסבירא ליה איפכא, וביאר, דמר אמר חדא ומר אמר חדא ולא פליגי, דכתב הרמב"ן כי כח הפועל בנפעל, ובריאת העולם כולו כהדין קומצא דלבושיה מיניה וביה (מדרש רבתי בראשית פפ"א סי' ה') ובכל מיני צער יש שם ניצוץ הקדוש ממנו יתברך שמו אלא שהוא בתוך כמה לבושים, וזהו ענין (אסתר ב׳:ט׳) שבע הנערות הראויות לתת לה מבית המלך וכאשר יתן לב להבין שגם כאן הוא יתברך שמו אתו עמו, אז הוסר ונתגלה הלבוש ונתבטל הצער: וזהו שאמר יסדר שבחו, שזהו שבחו שמלא כל הארץ כבודו, ובכל צרתם לו צר (ישעיהו ס״ג:ט׳) אז לא צער, ויתפלל, כי ממילא יתבטל הצרה אחר שיודע לסדר שבחו בענין הנ"ל (בסוד תכין לבם תקשיב אזניך (תהילים י׳:י״ז) ששמעתי ממורי גם כן עיין במקום אחר מזה) ומר סבירא ליה יתפלל תחלה, והוא על ידי שמאמין שהשם יתברך שם הוא גם כן, ואז יוכל לסדר שבחו ודפח"ח.
 
 
 **And Judah drew near to him and said, Oh my lord,** (Genesis 44:18)
@@ -9365,7 +9365,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/2:1)
 
 
-**ויגש אליו יהודה ויאמר בי אדוני וגו'.**ראיתי בשם הריב"ש זלה"ה דיש לדקדק, דהגשה היינו שניגש לדבר קשות ולפי זה מיותרין תיבת **בי** ותיבת **נא** שהם לשון בקשה, גם ואל יחר אפך מיותר תיבת **אל** דאדרבה ראוי לומר ויחר אפך ואיני חושש, גם **כ** של כפרעה מיותר, שהיה ראוי לומר כי כמוך פרעה, דהיינו שפרעה הוא איש כמוך שגוזר ואינו מקיים, אבל כל האותיות היתירים הללו [בי נא אל כ] הם ר"ת של פסוק במה יזכה נער את ארחו לשמור כדבריך, שהוא בגימטריא שם ס"ג ב"ן שהוא התיקון לכעס, כי מלת את הוא טפלה ונטפלת לפניו ולאחריו, והוא ענין נפלא:
+**ויגש אליו יהודה ויאמר בי אדוני וגו'.** ראיתי בשם הריב"ש זלה"ה דיש לדקדק, דהגשה היינו שניגש לדבר קשות ולפי זה מיותרין תיבת **בי** ותיבת **נא** שהם לשון בקשה, גם ואל יחר אפך מיותר תיבת **אל** דאדרבה ראוי לומר ויחר אפך ואיני חושש, גם **כ** של כפרעה מיותר, שהיה ראוי לומר כי כמוך פרעה, דהיינו שפרעה הוא איש כמוך שגוזר ואינו מקיים, אבל כל האותיות היתירים הללו [בי נא אל כ] הם ר"ת של פסוק במה יזכה נער את ארחו לשמור כדבריך, שהוא בגימטריא שם ס"ג ב"ן שהוא התיקון לכעס, כי מלת את הוא טפלה ונטפלת לפניו ולאחריו, והוא ענין נפלא:
 (ישמח משה פ' ויגש)
 
 
@@ -9386,7 +9386,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/3:1)
 
 
-**אנכי ארד עמך מצרימה ואנכי אעלך וגו'.**שמעתי מן אדוני אבי זקני זללה"ה על פסוק אנכי ארד עמך מצרימה ואנכי אעלך גם עלה, כי אנכי שהוא השכינה הוא סולם מוצב ארצה וראשו מגיע השמימה וכדאיתא בזוהר הקדוש משל אחד יורד לבור צריך ליקח לעצמו סולם כדי שיוכל לחזור ולעלות, וזהו אנכי שהוא השכינה, ארד עמך מצרימה, ואנכי אעלך, היינו על ידי השכינה תוכל לעלות, גם עלה, היינו שיהיה עלייתך טפל נגד מה שתעלה כמה וכמה נשמות העשוקים:
+**אנכי ארד עמך מצרימה ואנכי אעלך וגו'.** שמעתי מן אדוני אבי זקני זללה"ה על פסוק אנכי ארד עמך מצרימה ואנכי אעלך גם עלה, כי אנכי שהוא השכינה הוא סולם מוצב ארצה וראשו מגיע השמימה וכדאיתא בזוהר הקדוש משל אחד יורד לבור צריך ליקח לעצמו סולם כדי שיוכל לחזור ולעלות, וזהו אנכי שהוא השכינה, ארד עמך מצרימה, ואנכי אעלך, היינו על ידי השכינה תוכל לעלות, גם עלה, היינו שיהיה עלייתך טפל נגד מה שתעלה כמה וכמה נשמות העשוקים:
 (דמ"א מקץ ד"ה א"י והנה)
 
 
@@ -9404,7 +9404,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayigash/r/4:1)
 
 
-**ויאמרו אליו לא נכחד מאדוני כי אם תם הכסף וגו'**מה שיש בכתוב זה רמז לכסיפה וחשק בעשיית התורה והמצוות מבואר לקמן במאמרים לר"ה ויו"כ אות כ"ה ע"ש:.
+**ויאמרו אליו לא נכחד מאדוני כי אם תם הכסף וגו'** מה שיש בכתוב זה רמז לכסיפה וחשק בעשיית התורה והמצוות מבואר לקמן במאמרים לר"ה ויו"כ אות כ"ה ע"ש:.
 
 
 ###### Ba'al Shem Tov, Vayigash 4:2
@@ -9426,7 +9426,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/1:1)
 
 
-**ויקרא יעקב אל בניו ויאמר האספו ואגידה לכם את אשר יקרא אתכם באחרית הימים.**בשם הבעל שם טוב, אשר יקרא דרך מקרה, שכל אחד ואחד ישב על עבודתו, בהיסח הדעת, ופתאום יבא משיח:
+**ויקרא יעקב אל בניו ויאמר האספו ואגידה לכם את אשר יקרא אתכם באחרית הימים.** בשם הבעל שם טוב, אשר יקרא דרך מקרה, שכל אחד ואחד ישב על עבודתו, בהיסח הדעת, ופתאום יבא משיח:
 (ילקוט משה פ' ויחי).
 
 
@@ -9443,7 +9443,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/2:1)
 
 
-**בשם הבעל שם טוב**זי"ע שאמר שעם ביאת משיח לא יהיו הריגות ח"ו:
+**בשם הבעל שם טוב** זי"ע שאמר שעם ביאת משיח לא יהיו הריגות ח"ו:
 (מדרש פינחס דכ"ח ע"ב אות י').
 
 
@@ -9456,7 +9456,7 @@ The Baal Shem Tov said that in the process of the Messiah’s coming, no one wil
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/3:1)
 
 
-**יששכר חמור גרם רובץ בין המשפתים.**בשם הריב"ש, בפסוק יששכר חמור גרם, רצה לומר יש שכר על ידי זה שהחומר גורם:
+**יששכר חמור גרם רובץ בין המשפתים.** בשם הריב"ש, בפסוק יששכר חמור גרם, רצה לומר יש שכר על ידי זה שהחומר גורם:
 (צוואת הריב"ש די"ב ע"ב).
 
 
@@ -9468,7 +9468,7 @@ Issachar is a strong-boned ass, crouching down between the stables (Gen. 49:14).
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/4:1)
 
 
-**בשם הבעל שם טוב**דהכי פירושו, יש שכר שהחמור גרם, פירוש על ידי מאכל ומשתה שהם דברי החומר, גורם זה השכר, על ידי שמעלה לגרם המעלות את הניצוץ הקדוש, שהיה רובץ בין המשפתים, שהוא בין היסודות ובשפלות:
+**בשם הבעל שם טוב** דהכי פירושו, יש שכר שהחמור גרם, פירוש על ידי מאכל ומשתה שהם דברי החומר, גורם זה השכר, על ידי שמעלה לגרם המעלות את הניצוץ הקדוש, שהיה רובץ בין המשפתים, שהוא בין היסודות ובשפלות:
 (ס' אור הגנוז לצדיקים פ' ויחי).
 
 
@@ -9517,7 +9517,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayechi/r/6:1)
 
 
-**ויגוע ויאסף אל עמיו.**וברש"י ומיתה לא נאמר בו ואמרו רבותינו ז"ל (תענית ד"ה ע"ב) יעקב אבינו לא מת, הנה ידוע מאדוני אבי זקני [הבעל שם טוב] נשמתו עדן זללה"ה שהתורה נקרא יעקב כמו שאמר על יעקב אבינו לא מת, היינו שהתורה הוא נצחיית ואינה בטלה לעולם:
+**ויגוע ויאסף אל עמיו.** וברש"י ומיתה לא נאמר בו ואמרו רבותינו ז"ל (תענית ד"ה ע"ב) יעקב אבינו לא מת, הנה ידוע מאדוני אבי זקני [הבעל שם טוב] נשמתו עדן זללה"ה שהתורה נקרא יעקב כמו שאמר על יעקב אבינו לא מת, היינו שהתורה הוא נצחיית ואינה בטלה לעולם:
 (דגל מחנה אפרים ויגש).
 
 
@@ -9549,7 +9549,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/1:1)
 
 
-**ואלה שמות בני ישראל וגו'.**בשם ר' ישראל ב"ש זלה"ה. על פי מה שפירש (בתהילים ע״ט:א׳) שמו את ירושלים לעיים כלומר כשבא לאדם איזה יראה או איזה שלימות במעשה המצוות. בא לו מזה גבהות. כי מזה בא בעו"ה גלות לעולם. בשביל ששמו את יראה שלם שלהם. לעיים. לשון גל גבוה וגדול. ואם עושה איזה עבודה כמו תורה ותפלה וכיוצא. עושה אותה לנבל וכינור. כלומר בלא דחילו ורחימו רק כמו מנגן עלי נבל. וזה גורם ח"ו שהעבודה שלו הכל הולך אל הקליפות. וזהו נתנו את נבל"ת עבדיך מאכל לעוף השמים שהם הקליפות הנקראים כך. ומי גרם מחמת שעשה עבודה לנבל:
+**ואלה שמות בני ישראל וגו'.** בשם ר' ישראל ב"ש זלה"ה. על פי מה שפירש (בתהילים ע״ט:א׳) שמו את ירושלים לעיים כלומר כשבא לאדם איזה יראה או איזה שלימות במעשה המצוות. בא לו מזה גבהות. כי מזה בא בעו"ה גלות לעולם. בשביל ששמו את יראה שלם שלהם. לעיים. לשון גל גבוה וגדול. ואם עושה איזה עבודה כמו תורה ותפלה וכיוצא. עושה אותה לנבל וכינור. כלומר בלא דחילו ורחימו רק כמו מנגן עלי נבל. וזה גורם ח"ו שהעבודה שלו הכל הולך אל הקליפות. וזהו נתנו את נבל"ת עבדיך מאכל לעוף השמים שהם הקליפות הנקראים כך. ומי גרם מחמת שעשה עבודה לנבל:
 
 
 **Now these are the names of the sons of Israel who came to Egypt with Jacob; every man with his family: Reuben, Simeon, Levi, and Judah…** (Exodus 1:1-2)
@@ -9613,7 +9613,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/4:1)
 
 
-**ויקם מלך חדש על מצרים וגו'**וברש"י שנתחדשו גזרותיו ע"ש. שמעתי ממורי ביאור הפסוק (תהילים ל״ז:ל״ו) ראיתי רשע עריץ וגו' ויעבור והנה איננו ואבקשהו ולא נמצא וגו'. ואמר למה יבקשהו לרשע שכבר איננו, וביאר כי יקום רשע יותר גרוע ממנו לכך יבקשהו לראשון ודפח"ח:
+**ויקם מלך חדש על מצרים וגו'** וברש"י שנתחדשו גזרותיו ע"ש. שמעתי ממורי ביאור הפסוק (תהילים ל״ז:ל״ו) ראיתי רשע עריץ וגו' ויעבור והנה איננו ואבקשהו ולא נמצא וגו'. ואמר למה יבקשהו לרשע שכבר איננו, וביאר כי יקום רשע יותר גרוע ממנו לכך יבקשהו לראשון ודפח"ח:
 (תוי"י פ' וארא דמ"ד ע"ד)
 
 
@@ -9648,7 +9648,7 @@ There are two types of exile: one is the physical exile of the nation, and the o
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/7:1)
 
 
-**ויך את המצרי וגו'**סוד השם שבו הרג משה את המצרי מבואר בפ' נח בעמוד התפלה אות ע"ד:
+**ויך את המצרי וגו'** סוד השם שבו הרג משה את המצרי מבואר בפ' נח בעמוד התפלה אות ע"ד:
 
 
 ###### Ba'al Shem Tov, Shemot 8:1
@@ -9656,7 +9656,7 @@ There are two types of exile: one is the physical exile of the nation, and the o
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/8:1)
 
 
-**ומשה היה רועה את צאן וגו'.**לעיל פ' נח בעמוד התפלה אות קנ"ז ואות קנ"ח מבואר שבאלו הצאן היו גלגולי נשמות שנעשו אחר כך תלמידיו של משה שלמד עמהם תורה ע"ש:
+**ומשה היה רועה את צאן וגו'.** לעיל פ' נח בעמוד התפלה אות קנ"ז ואות קנ"ח מבואר שבאלו הצאן היו גלגולי נשמות שנעשו אחר כך תלמידיו של משה שלמד עמהם תורה ע"ש:
 
 
 ###### Ba'al Shem Tov, Shemot 9:1
@@ -9673,7 +9673,7 @@ There are two types of exile: one is the physical exile of the nation, and the o
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/10:1)
 
 
-**ויאמר אנכי אלהי אביך וגו'.**ובמדרש (שמות ריש פרשה ג') הדא הוא דכתיב (משלי י״ד:ט״ו) פתי יאמין לכל דבר, מה פתי נער. שכן בערביא קורין לנער פתיא. שמעתי מפי הצדיק ר"נ זי"ע [נראה ברור שכוונתו על הרב ר' נח מלעכוויץ] שהבעל שם טוב ז"ל אמר לתלמידיו. אחרי כל השגות שהשגתי למעלה בשרשי התורה והמצוות ואחר כל התענוג מהשגותי, אני מניח את כל ההשגות ומחזיק אני באמונה פשוטה איך בין א נער און גלייב. ומו"ר הצדיק ר"מ זי"ע אמר שעוד פירש הבעש"ט דבריו יותר ואמר ואם דכתיב פתי יאמין לכל דבר. הלא כתיב (תהלים קט"ו) שומר פתאים ה' (יסוד העבודה מכתב כ"ד ע"ש),
+**ויאמר אנכי אלהי אביך וגו'.** ובמדרש (שמות ריש פרשה ג') הדא הוא דכתיב (משלי י״ד:ט״ו) פתי יאמין לכל דבר, מה פתי נער. שכן בערביא קורין לנער פתיא. שמעתי מפי הצדיק ר"נ זי"ע [נראה ברור שכוונתו על הרב ר' נח מלעכוויץ] שהבעל שם טוב ז"ל אמר לתלמידיו. אחרי כל השגות שהשגתי למעלה בשרשי התורה והמצוות ואחר כל התענוג מהשגותי, אני מניח את כל ההשגות ומחזיק אני באמונה פשוטה איך בין א נער און גלייב. ומו"ר הצדיק ר"מ זי"ע אמר שעוד פירש הבעש"ט דבריו יותר ואמר ואם דכתיב פתי יאמין לכל דבר. הלא כתיב (תהלים קט"ו) שומר פתאים ה' (יסוד העבודה מכתב כ"ד ע"ש),
 
 
 **And He said, I am the G-d of your father.** (Exodus 3:6)
@@ -9691,7 +9691,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/11:1)
 
 
-**וארד להצילו מיד מצרים ולהעלותו וגו' אל מקום הכנעני והחתי וגו'.**שמעתי בשם הרב א"א מו"ה ישראל בעש"ט דכל הזיי"ן אומות שבארץ ישראל הם נגד זיי"ן מדות, זה לעומת זה. למשל נגד החסד הוא כנען. תאוה אחרת. וכן חתי כנגד פחד יצחק. וכן כולם. ועל שהחסד הוא האהבה להיות רק להשם יתברך. ולאשר רצונו יתברך שנאהוב על כן נקרא ארץ הכנעני:
+**וארד להצילו מיד מצרים ולהעלותו וגו' אל מקום הכנעני והחתי וגו'.** שמעתי בשם הרב א"א מו"ה ישראל בעש"ט דכל הזיי"ן אומות שבארץ ישראל הם נגד זיי"ן מדות, זה לעומת זה. למשל נגד החסד הוא כנען. תאוה אחרת. וכן חתי כנגד פחד יצחק. וכן כולם. ועל שהחסד הוא האהבה להיות רק להשם יתברך. ולאשר רצונו יתברך שנאהוב על כן נקרא ארץ הכנעני:
 (זאת זכרון לפ' אמור דל"ה ע"ג שלח דכ"ו ע"א, בלק דל"ט ע"א).
 
 
@@ -9744,7 +9744,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/14:1)
 
 
-**זה שמי לעולם וגו'.**מה שאנו אומרים ה' שמך לעולם (תהילים קל״ה:י״ג). הכוונה. אפילו שם הוי"ה הנקרא בספרים שם העצם שמורה שמהווה כל הוויות. עם כל זה גדלותו ובהירותו מרומם ומתנשא למעלה ראש. אפילו משם העצם. כי מי הוא הנותן חיות בד' אותיות אלו. הלא הכל הוא מאתו יתברך שמו. וכמו דאיתא בפתיחת אליהו בריש התיקונים ואנת הוא שלימו ודכלהו וכד אנת תסתלק מינייהו אשתארו כלהו שמהן כגופא בלא נשמתא. וזהו ה' שמך לעולם. ר"ל אפילו מה שאנו קורין ותופסין לקרות בשם העצם הוי"ה ברוך הוא אינו רק לעולם. היינו שיהיו בני אדם יכולין לקרותך בשם. להמשיך השגחתך עליהם. ובאמת הוא יתברך גבוה מכל השמות. ואחר כך שמעתי שאומרים זה בשם הבעל שם טוב זלה"ה:
+**זה שמי לעולם וגו'.** מה שאנו אומרים ה' שמך לעולם (תהילים קל״ה:י״ג). הכוונה. אפילו שם הוי"ה הנקרא בספרים שם העצם שמורה שמהווה כל הוויות. עם כל זה גדלותו ובהירותו מרומם ומתנשא למעלה ראש. אפילו משם העצם. כי מי הוא הנותן חיות בד' אותיות אלו. הלא הכל הוא מאתו יתברך שמו. וכמו דאיתא בפתיחת אליהו בריש התיקונים ואנת הוא שלימו ודכלהו וכד אנת תסתלק מינייהו אשתארו כלהו שמהן כגופא בלא נשמתא. וזהו ה' שמך לעולם. ר"ל אפילו מה שאנו קורין ותופסין לקרות בשם העצם הוי"ה ברוך הוא אינו רק לעולם. היינו שיהיו בני אדם יכולין לקרותך בשם. להמשיך השגחתך עליהם. ובאמת הוא יתברך גבוה מכל השמות. ואחר כך שמעתי שאומרים זה בשם הבעל שם טוב זלה"ה:
 (אור המאיר פ' שופטים).
 
 
@@ -9753,7 +9753,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/15:1)
 
 
-**כי מתו כל האנשים המבקשים את נפשך.**שמעתי מהצדיק ר' נחום זלה"ה בשם הצדיק הבעל שם טוב זלה"ה פירוש הכתוב (משלי י״ז:כ״ו) גם ענוש לצדיק לא טוב. דרשע השונא לצדיק ומריע לו. אי אפשר שהשם יתברך ינקום מהרשע כל עוד שהצדיק אינו מוחל לו. רק כשהצדיק מוחל לו ואינו חפץ בנקמת הרשע אז נוקם השם יתברך מהרשע. וזהו גם ענוש. ר"ל אימת הוא העונש להרשע. לצדיק לא טוב. כשאינו טוב בעיני הצדיק שינקום השם יתברך מהרשע אז הוא הנקמה ע"כ דפח"ח:
+**כי מתו כל האנשים המבקשים את נפשך.** שמעתי מהצדיק ר' נחום זלה"ה בשם הצדיק הבעל שם טוב זלה"ה פירוש הכתוב (משלי י״ז:כ״ו) גם ענוש לצדיק לא טוב. דרשע השונא לצדיק ומריע לו. אי אפשר שהשם יתברך ינקום מהרשע כל עוד שהצדיק אינו מוחל לו. רק כשהצדיק מוחל לו ואינו חפץ בנקמת הרשע אז נוקם השם יתברך מהרשע. וזהו גם ענוש. ר"ל אימת הוא העונש להרשע. לצדיק לא טוב. כשאינו טוב בעיני הצדיק שינקום השם יתברך מהרשע אז הוא הנקמה ע"כ דפח"ח:
 (כתר תורה פ' וישב).
 
 
@@ -9766,7 +9766,7 @@ footnotes:
 (תוי"י סוף וישלח).
 
 
-The essence of the Egyptian exile was that the people lacked *da’at*,¹ which is the ability**to conclude² that there is One Creator, “who in His goodness, constantly renews the act of creation.”³ Not until Moses came, and through the miracles he performed, demonstrated that there is One Creator who constantly renews the world.
+The essence of the Egyptian exile was that the people lacked *da’at*,¹ which is the ability to conclude² that there is One Creator, “who in His goodness, constantly renews the act of creation.”³ Not until Moses came, and through the miracles he performed, demonstrated that there is One Creator who constantly renews the world.
 However, the aspect of *da’at* that was revealed in the Exodus was Feminine⁴; whereas the *da’at* that will be revealed in the future, in the days of the Messiah, will be Masculine.⁵ Thus, the verse says: “Your eyes will behold your Master” (Isaiah 30:20). Then, everyone will see with their eyes the letters of Torah and prayers that they are studying and praying, for these are the purified worlds.⁶ This is what the Sages said: “[Know what is above you,] an eye sees, and an ear hears.”⁷
 This is also what is written in the Passover Hagadah: “Rabbi Elazar ben Azariah said, Though I am like a man of seventy years, I did not merit to mention the Exodus from Egypt in the nights.”⁸ That is, to make known the renewal of the world – called “the Exodus from Egypt” – in the night, when the lights and supernal worlds are hidden. This is because the darkness of the impure shells, called “nights,” makes it impossible to mention the Exodus from Egypt, which is the revelation of the renewal of the worlds.
 “Not until Ben Zoma expounded….” For exposition has the power to break the shells.⁹ Then it was possible to demonstrate the presence of the Exodus from Egypt, which would otherwise be impossible until the future,¹⁰ when we will see “eye to eye.”¹¹ And this is what the Sages said,¹² that this goal will be reached in the days of the Moshiach.
@@ -9881,7 +9881,7 @@ This was due to the coarseness of the physical world, which was much stronger in
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/22:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shemot/r/22:1)
 
 
-**שלח את עמי ויחוגו לי במדבר ויאמר פרעה מי ה' וגו'.**מבואר לעיל בפרשת בראשית בהגה כ"ה ע"ש:
+**שלח את עמי ויחוגו לי במדבר ויאמר פרעה מי ה' וגו'.** מבואר לעיל בפרשת בראשית בהגה כ"ה ע"ש:
 
 
 ###### Ba'al Shem Tov, Shemot 22:2
@@ -9903,7 +9903,7 @@ This was due to the coarseness of the physical world, which was much stronger in
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/1:1)
 
 
-**וארא אל אברהם אל יצחק ואל יעקב באל שדי וגו'.**שמעתי בזה מהרב הקדוש מו"ה יעקב יוסף הכהן [בודאי הוא אמר זה בשם הרב הבעל שם טוב ז"ל] כי אותיות אל **א** היינו אלופו של עולם ו**ל** יש לו שלשה קווין, עד כאן דברי קדשו:
+**וארא אל אברהם אל יצחק ואל יעקב באל שדי וגו'.** שמעתי בזה מהרב הקדוש מו"ה יעקב יוסף הכהן [בודאי הוא אמר זה בשם הרב הבעל שם טוב ז"ל] כי אותיות אל **א** היינו אלופו של עולם ו**ל** יש לו שלשה קווין, עד כאן דברי קדשו:
 (דגל מחנה אפרים פ' וארא).
 
 
@@ -9925,7 +9925,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/2:1)
 
 
-**ושמי ה' לא נודעתי להם.**כי השם ברוך הוא, הוא שמו ושמו הוא, ואינו כשאר הנבראים חלוקים משמם ושמם חלוק מהם, אשר על כן לא יוצדק לומר לא הודעתי, כי השם הוא המדבר, וא"כ צריך לומר לא נודעתי, עד כאן לשון האור החיים, וכן שמעתי מן אדוני אבי זקיני זלה"ה בשם בעל חובת הלבבות:
+**ושמי ה' לא נודעתי להם.** כי השם ברוך הוא, הוא שמו ושמו הוא, ואינו כשאר הנבראים חלוקים משמם ושמם חלוק מהם, אשר על כן לא יוצדק לומר לא הודעתי, כי השם הוא המדבר, וא"כ צריך לומר לא נודעתי, עד כאן לשון האור החיים, וכן שמעתי מן אדוני אבי זקיני זלה"ה בשם בעל חובת הלבבות:
 (דגל מחנה אפרים פ' תרומה).
 
 
@@ -9945,7 +9945,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/3:1)
 
 
-**איתא בזוהר הקדוש (פרשת וארא דכ"ה ע"א ברעיא מהימנא) ולקחתי אתכם וגו'.**קדמאה לכל פיקודין למנדע ליה בכלל ובפרט וכו', ויש לומר ששמעתי ממורי ענין מה שאמר הכתוב (דברי הימים א כ״ח:ט׳) דע את אלהי אביך וכו', כי מי אשר בשמים ובארץ אשר ידע אותו אפס קצהו, הגם ששמעתי ממורי פעם אחד בקיצור כי דע הוא לשון יחוד כמו (בפ' בראשית) והאדם ידע את חוה אשתו, אמנם כעת שמעתי ממנו כי תכלית הידיעה שידע שכל מאורעותיו בפרט וכל העולם בכלל, הכל ממנו ית"ש ודפח"ח:
+**איתא בזוהר הקדוש (פרשת וארא דכ"ה ע"א ברעיא מהימנא) ולקחתי אתכם וגו'.** קדמאה לכל פיקודין למנדע ליה בכלל ובפרט וכו', ויש לומר ששמעתי ממורי ענין מה שאמר הכתוב (דברי הימים א כ״ח:ט׳) דע את אלהי אביך וכו', כי מי אשר בשמים ובארץ אשר ידע אותו אפס קצהו, הגם ששמעתי ממורי פעם אחד בקיצור כי דע הוא לשון יחוד כמו (בפ' בראשית) והאדם ידע את חוה אשתו, אמנם כעת שמעתי ממנו כי תכלית הידיעה שידע שכל מאורעותיו בפרט וכל העולם בכלל, הכל ממנו ית"ש ודפח"ח:
 
 
 **And I will take you to Me for a people, and I will be to you a God; and you shall know that I am the LORD your God, who brought you out from under the burdens of the Egyptians.** (6:70)
@@ -9984,7 +9984,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/4:1)
 
 
-**וידעו מצרים כי אני ה' בנטותי את ידי על מצרים וגו'.**הקשה אדוני א"ז זלה"ה שלפי הנראה הוא תמוה מאד שיעשה ה' כל האותות והמופתים בשידוד המערכות למעלה מדרך הטבע, וכל היד החזקה וכל המורא הגדול שעשה, הכל הוא בשביל שידעו מצרים כי אני ה' (כן הוא בס' דגל מחנה אפרים בפסוק וגם אני שמעתי וחבל על דאבדין שלא נזכר שם מה שאמר הבעל שם טוב זצללה"ה בביאור דבר זה).
+**וידעו מצרים כי אני ה' בנטותי את ידי על מצרים וגו'.** הקשה אדוני א"ז זלה"ה שלפי הנראה הוא תמוה מאד שיעשה ה' כל האותות והמופתים בשידוד המערכות למעלה מדרך הטבע, וכל היד החזקה וכל המורא הגדול שעשה, הכל הוא בשביל שידעו מצרים כי אני ה' (כן הוא בס' דגל מחנה אפרים בפסוק וגם אני שמעתי וחבל על דאבדין שלא נזכר שם מה שאמר הבעל שם טוב זצללה"ה בביאור דבר זה).
 
 
 ###### Ba'al Shem Tov, Vaera 5:1
@@ -9992,7 +9992,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaera/r/5:1)
 
 
-**הנה אנכי מכה במטה אשר בידי על המים אשר ביאור ונהפכו לדם וגו'.**שמעתי בשם מורי ענין מכת דם לפרעה ולישראל היה מים (במדרש רבה וארא פרשה ט' ס' י'), כי בחינת פרעה הוא העורף מדרגת השכחה, ואצלו היה מכת דם מה שאין כן להצדיק היה מים ודפח"ח:
+**הנה אנכי מכה במטה אשר בידי על המים אשר ביאור ונהפכו לדם וגו'.** שמעתי בשם מורי ענין מכת דם לפרעה ולישראל היה מים (במדרש רבה וארא פרשה ט' ס' י'), כי בחינת פרעה הוא העורף מדרגת השכחה, ואצלו היה מכת דם מה שאין כן להצדיק היה מים ודפח"ח:
 (תוי"י ר"פ בא דמ"ד ע"ד).
 
 
@@ -10044,7 +10044,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/1:1)
 
 
-**ויאמר משה כה אמר ה' כחצות הלילה אני יוצא בתוך מצרים,**העיקר אם יכוון מחשבת לבו לשמים, גם כי המעשה זר כמו בנות לוט וכו', אך דתקשי מן מעשה פעור שכוונו לשמים (זוה"ק פינחס דרל"ח ע"א) ונענשו, וצריך לומר שבאמת צריך ישוב רב וגורל אם הוא לה' או לעזאזל וכו' שיתבודד ויעסוק בתורה להיות מתון, ואז כתוב (בפ' בראשית) ויאמר אלהים יהי אור, ר"ל שיאיר ה' עיניו על ידי אור תורה אם לעשותו או לא, וכמו שכתבתי במקום אחר כחצות הלילה שהספק הוא בחצות לכאן ולכאן אז אני יוצא בתוך מצרים במצר שלו, להאיר עיניו, וכעין זה שמעתי ביאור (סוכה דנ"ב ע"ב) אם פגע בך מנוול זה משכהו לבית המדרש וכו':
+**ויאמר משה כה אמר ה' כחצות הלילה אני יוצא בתוך מצרים,** העיקר אם יכוון מחשבת לבו לשמים, גם כי המעשה זר כמו בנות לוט וכו', אך דתקשי מן מעשה פעור שכוונו לשמים (זוה"ק פינחס דרל"ח ע"א) ונענשו, וצריך לומר שבאמת צריך ישוב רב וגורל אם הוא לה' או לעזאזל וכו' שיתבודד ויעסוק בתורה להיות מתון, ואז כתוב (בפ' בראשית) ויאמר אלהים יהי אור, ר"ל שיאיר ה' עיניו על ידי אור תורה אם לעשותו או לא, וכמו שכתבתי במקום אחר כחצות הלילה שהספק הוא בחצות לכאן ולכאן אז אני יוצא בתוך מצרים במצר שלו, להאיר עיניו, וכעין זה שמעתי ביאור (סוכה דנ"ב ע"ב) אם פגע בך מנוול זה משכהו לבית המדרש וכו':
 (בן פורת יוסף די"ח ע"ע)
 
 
@@ -10065,7 +10065,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/2:1)
 
 
-**החודש הזה לכם וגו'.**ודרשו רבותינו ז"ל (ר"ה ד"כ ע"א) כזה ראה וקדש, יש קבלה מהבעל שם טוב זצללה"ה נ"ע להתענות בכל ערב ראש חודש עד המולד:
+**החודש הזה לכם וגו'.** ודרשו רבותינו ז"ל (ר"ה ד"כ ע"א) כזה ראה וקדש, יש קבלה מהבעל שם טוב זצללה"ה נ"ע להתענות בכל ערב ראש חודש עד המולד:
 (צרור החיים ד"י ע"ד).
 
 
@@ -10084,7 +10084,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/3:1)
 
 
-**החודש הזה לכם ראש חדשים ראשון הוא לכם לחדשי השנה.**שמעתי מאדוני אבי זקיני נ"ע זלה"ה שאמר פעם אחד בחודש ניסן להרב המגיד המפורסם מטורטשין [הוא הרב המגיד הגדול מוהרד"ב ז"ל ממעזריטש] עתה העת שצריכים להתפלל, כי באחד בניסן ראש השנה למלכים (ר"ה ד"ב ע"א) ואז מתמנים בו כל השרים והשלטונים שבעולם, ולעת עתה נתמנו שרים לא טובים, ועתה הוא עת להתפלל. עד כאן שמעתי מפיו הקדוש:
+**החודש הזה לכם ראש חדשים ראשון הוא לכם לחדשי השנה.** שמעתי מאדוני אבי זקיני נ"ע זלה"ה שאמר פעם אחד בחודש ניסן להרב המגיד המפורסם מטורטשין [הוא הרב המגיד הגדול מוהרד"ב ז"ל ממעזריטש] עתה העת שצריכים להתפלל, כי באחד בניסן ראש השנה למלכים (ר"ה ד"ב ע"א) ואז מתמנים בו כל השרים והשלטונים שבעולם, ולעת עתה נתמנו שרים לא טובים, ועתה הוא עת להתפלל. עד כאן שמעתי מפיו הקדוש:
 (דגל מחנה אפרים פ' בא).
 
 
@@ -10102,12 +10102,12 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/4:1)
 
 
-**ויקרא משה לכל זקני ישראל ויאמר אליהם משכו וגו'.**קבלתי ממורי ורבי הרב הקדוש ר' ישראל בעל שם טוב נבג"מ, להסיר הדינים עשה כך, בליל שבת להקיף את השלחן זיי"ן פעמים, יהיה ד' אנשים, ויהי ג' בית דין, ויכוין ג' **אהיה** ביוד"ין הימני, ובאלפ"ין האמצעי, ובהה"ין השמאלי, בעמידה, ואחר יקיף ויאמר למנצח בנגינות וכו', ובכל פעם שיקיף יכוון כוונות הושענא רבה אדם דיבור ולא מעשה, רק אדם דיבור ולא יותר, וב"ד יכוון לשם מ"ב, דהיינו בהיקף ראשון שם **א ב ג י ת ץ** ובהיקף ב' יכוון **קרע שטן** וכו', ולמחר בשחרית יכוין המקיף אדם דיבור, ויאמר בכל פעם ויהי נועם, והב"ד יכוין לשם מ"ב כבלילה, ואחר כך יאמר הפסוקים הן בלילה והן בשחרית ויקרא משה לכל זקני ישראל ויאמר אליהם משכו וקחו [וגו'] עד ואמרתם זבח פסח הוא לה' אשר פסח על בתי בני ישראל במצרים בנגפו את מצרים ואת בתינו הציל ויקוד העם וישתחוו, ויכוין בזה השם וַ זֶ פֶ הִ לַ אֲ פָ עַ בָ בְ יִ בְ בְ אֶ מִ וְ בָ הִ וַ הָ וַ, ויאמר הפסוק (בפ' וירא) והאנשים אשר פתח הבית הכו בסנורים מקטן ועד גדול וילאו למצא הפתח וְ הָ אֲ פֶ הַ הִ בְ מִ וְ גָ וַ לִ הַ, ויכוין השמות אלו, ויאמר הפסוקים אלו ג' פעמים ישר והיפוך וַזֶפֶ הִלַאֲ פָעַבָ בְיִבְ בְאֶמִ וְבָהִ וַהָוַ, וגם כן וְהָאֲ פֶהַהִ בְמִוְ גָוַלִהַ כל השמות ג' אותיות על התבה גם כן, וג' פעמים היפוך וג"כ וישתחוו העם ויקוד הציל בתינו ואת מצרים את בנגפו במצרים ישראל בני בתי על פסח אשר לה' הוא פסח זבח ואמרתם, וג"כ הפתח למצוא וילאו גדול ועד מקטן בסנוורים הכו הבית פתח אשר האנשים ואת [וצירופי שמות היוצאים מן ההיפוך הם כך וַהָוַ הִבָוְ מִאֶבְ בְיִבְ בָעַפָ אֲלָהִ פֶזֶוַ וג"כ הַלִוַ גָוְמִ בְהִהַ פֶאֲהָוְ או כך הַלִוַגָ וְמִבְ הִהַפֶ אֲהָוְ], בחול בבוקר דווקא קודם זריחת השמש, וכן בשבת ג"כ קודם זריחת השמש והקף עם ספר תורה, ויאמר המקיף למנצח בנגינות, ויכוין במנורה בהציור הזה בכל פעם שמקיף ציור אחד, והבית דין יהיה ג"כ ג' אהיה כנ"ל, וגם ציור הנ"ל משם מ"ב, ובפעם הז' כל השם מ"ה מראש ועד סופו, ככה יעשה זיי"ן ימים רצופים, ויכוין הבית דין והמקיף בצורות של אותן אנשים, והשמות המנגדים:
+**ויקרא משה לכל זקני ישראל ויאמר אליהם משכו וגו'.** קבלתי ממורי ורבי הרב הקדוש ר' ישראל בעל שם טוב נבג"מ, להסיר הדינים עשה כך, בליל שבת להקיף את השלחן זיי"ן פעמים, יהיה ד' אנשים, ויהי ג' בית דין, ויכוין ג' **אהיה** ביוד"ין הימני, ובאלפ"ין האמצעי, ובהה"ין השמאלי, בעמידה, ואחר יקיף ויאמר למנצח בנגינות וכו', ובכל פעם שיקיף יכוון כוונות הושענא רבה אדם דיבור ולא מעשה, רק אדם דיבור ולא יותר, וב"ד יכוון לשם מ"ב, דהיינו בהיקף ראשון שם **א ב ג י ת ץ** ובהיקף ב' יכוון **קרע שטן** וכו', ולמחר בשחרית יכוין המקיף אדם דיבור, ויאמר בכל פעם ויהי נועם, והב"ד יכוין לשם מ"ב כבלילה, ואחר כך יאמר הפסוקים הן בלילה והן בשחרית ויקרא משה לכל זקני ישראל ויאמר אליהם משכו וקחו [וגו'] עד ואמרתם זבח פסח הוא לה' אשר פסח על בתי בני ישראל במצרים בנגפו את מצרים ואת בתינו הציל ויקוד העם וישתחוו, ויכוין בזה השם וַ זֶ פֶ הִ לַ אֲ פָ עַ בָ בְ יִ בְ בְ אֶ מִ וְ בָ הִ וַ הָ וַ, ויאמר הפסוק (בפ' וירא) והאנשים אשר פתח הבית הכו בסנורים מקטן ועד גדול וילאו למצא הפתח וְ הָ אֲ פֶ הַ הִ בְ מִ וְ גָ וַ לִ הַ, ויכוין השמות אלו, ויאמר הפסוקים אלו ג' פעמים ישר והיפוך וַזֶפֶ הִלַאֲ פָעַבָ בְיִבְ בְאֶמִ וְבָהִ וַהָוַ, וגם כן וְהָאֲ פֶהַהִ בְמִוְ גָוַלִהַ כל השמות ג' אותיות על התבה גם כן, וג' פעמים היפוך וג"כ וישתחוו העם ויקוד הציל בתינו ואת מצרים את בנגפו במצרים ישראל בני בתי על פסח אשר לה' הוא פסח זבח ואמרתם, וג"כ הפתח למצוא וילאו גדול ועד מקטן בסנוורים הכו הבית פתח אשר האנשים ואת [וצירופי שמות היוצאים מן ההיפוך הם כך וַהָוַ הִבָוְ מִאֶבְ בְיִבְ בָעַפָ אֲלָהִ פֶזֶוַ וג"כ הַלִוַ גָוְמִ בְהִהַ פֶאֲהָוְ או כך הַלִוַגָ וְמִבְ הִהַפֶ אֲהָוְ], בחול בבוקר דווקא קודם זריחת השמש, וכן בשבת ג"כ קודם זריחת השמש והקף עם ספר תורה, ויאמר המקיף למנצח בנגינות, ויכוין במנורה בהציור הזה בכל פעם שמקיף ציור אחד, והבית דין יהיה ג"כ ג' אהיה כנ"ל, וגם ציור הנ"ל משם מ"ב, ובפעם הז' כל השם מ"ה מראש ועד סופו, ככה יעשה זיי"ן ימים רצופים, ויכוין הבית דין והמקיף בצורות של אותן אנשים, והשמות המנגדים:
 (עטרת תפארת ישראל ממהרי"ח ד"פ ע"ב).
 
 
 **Then Moses summoned all the elders of Israel, and said to them: ‘Draw out, and take for yourselves lambs according to your families, so that you will be able to slaughter the Passover sacrifice.** (Exodus 12:21)
-I received from my Master and Teacher, the holy Baal Shem Tov, that in order to annul Harsh Judgments, [do the following].¹ On Sabbath eve, circle the table seven times. There should be four people, three among them the *beis din*.² [The judges] should meditate on three forms of *Ekiyeh*.³ [The judge] on the right, should do so with the letter *yud*; in the middle, with the letter *aleph*, and on the left, with the letter *hey*.⁴ They should do so while standing still. Afterward, he⁵ should encircle the table and recite: “For the Leader; with string-music, etc” (Psalms 67). With each time around, he should perform the mystical intentions of Hoshanah Rabbah – Man, Speech, but not Action. Only Man and Speech, but no more. The *beis din* should meditate on the 42 letter Name; that is, on the first encircling, the name א ב ג י ת ץ.⁶ On the second ק ר ע ש ט ן, etc. The next morning, the one going around should meditate on Man, Speech, and say each time: “May the pleasantness of the L‑rd be upon us, etc” (Psalms 90:17). The *beis din* should concentrate on the 42 letter Name, as at night. Afterward, they should say (both in the night and morning) the verses: “Then Moses summoned all the elders of Israel, and said to them: ‘Draw out, and take for yourselves lambs according to your families, and kill the Passover lamb…” until “…and the people bowed down and worshipped” (Exodus 12:21-27). While saying this, he should meditate on the Name: וזפהלאפעבביבבאמובהוהו.⁷ Then say the verse: “And they struck the men that were at the door of the house with blindness – young and old alike – so that [the Sodomites] tried in vain to find the door” (Genesis 19:11) – והאפההבמוגולה.⁸ He should meditate on these Names and say the verses three times forward and backward – וזפ הלא פעב ביב באמ ובה והו. And also – והא פהה במו גולה, all these Names of three letters upon the word as well,⁹ and three times backwards. Also: “And the people bowed down and worshipped, sparing our homes, and the Egyptians, when He smote the Egyptians, the houses of the Children of Israel, on the passing over that is G‑d’s, it is the Passover service to G‑d, and you will say.”¹⁰ Also: “The door to find and they wearied themselves from the great to the small with blindness they struck them the house door that were the people.”¹¹ And the letter combinations that are derived from the reverse [reading], which are והו הבו מאב ביב בעפ אלה פזו and also הלו גומ בהה פאהו, or like this הלוג ומב ההפ אהו. Do this before sunrise during the week, and on the Sabbath, before sunrise. One should circle the table with a Torah scroll, and say “For the Leader; with string-music, etc,” and meditate on an image of the menorah in the image of those words, with a different image each time around.¹² The *beis din* should also be the three [Names] *Ekiyeh,*as above, and also in the image, of the**42 letter name as above. On the seventh time, [meditate on] the entire 45 letter name from beginning to end.
+I received from my Master and Teacher, the holy Baal Shem Tov, that in order to annul Harsh Judgments, [do the following].¹ On Sabbath eve, circle the table seven times. There should be four people, three among them the *beis din*.² [The judges] should meditate on three forms of *Ekiyeh*.³ [The judge] on the right, should do so with the letter *yud*; in the middle, with the letter *aleph*, and on the left, with the letter *hey*.⁴ They should do so while standing still. Afterward, he⁵ should encircle the table and recite: “For the Leader; with string-music, etc” (Psalms 67). With each time around, he should perform the mystical intentions of Hoshanah Rabbah – Man, Speech, but not Action. Only Man and Speech, but no more. The *beis din* should meditate on the 42 letter Name; that is, on the first encircling, the name א ב ג י ת ץ.⁶ On the second ק ר ע ש ט ן, etc. The next morning, the one going around should meditate on Man, Speech, and say each time: “May the pleasantness of the L‑rd be upon us, etc” (Psalms 90:17). The *beis din* should concentrate on the 42 letter Name, as at night. Afterward, they should say (both in the night and morning) the verses: “Then Moses summoned all the elders of Israel, and said to them: ‘Draw out, and take for yourselves lambs according to your families, and kill the Passover lamb…” until “…and the people bowed down and worshipped” (Exodus 12:21-27). While saying this, he should meditate on the Name: וזפהלאפעבביבבאמובהוהו.⁷ Then say the verse: “And they struck the men that were at the door of the house with blindness – young and old alike – so that [the Sodomites] tried in vain to find the door” (Genesis 19:11) – והאפההבמוגולה.⁸ He should meditate on these Names and say the verses three times forward and backward – וזפ הלא פעב ביב באמ ובה והו. And also – והא פהה במו גולה, all these Names of three letters upon the word as well,⁹ and three times backwards. Also: “And the people bowed down and worshipped, sparing our homes, and the Egyptians, when He smote the Egyptians, the houses of the Children of Israel, on the passing over that is G‑d’s, it is the Passover service to G‑d, and you will say.”¹⁰ Also: “The door to find and they wearied themselves from the great to the small with blindness they struck them the house door that were the people.”¹¹ And the letter combinations that are derived from the reverse [reading], which are והו הבו מאב ביב בעפ אלה פזו and also הלו גומ בהה פאהו, or like this הלוג ומב ההפ אהו. Do this before sunrise during the week, and on the Sabbath, before sunrise. One should circle the table with a Torah scroll, and say “For the Leader; with string-music, etc,” and meditate on an image of the menorah in the image of those words, with a different image each time around.¹² The *beis din* should also be the three [Names] *Ekiyeh,* as above, and also in the image, of the 42 letter name as above. On the seventh time, [meditate on] the entire 45 letter name from beginning to end.
 Do this for seven days straight, with the *beis din* and the one circling meditating on the forms and names of the people who are against them.
 *Ateres Tiferes Yisroel*, p. 80b
 
@@ -10156,7 +10156,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/7:1)
 
 
-**ויהי בחצי הלילה וה' הכה כל בכור וגו'.**שמעתי ממורי למה על ידי מכת בכורות יצאו ממצרים, וביאר בארוכה, ומפני עומק המושג כתבתי ראשי פרקים, כי בכור נקרא דבר חידוש הנאמר בראש, והוא דבר שכל ומשכיל, שישכיל בשכלו הקודש איך לנהוג בעבודת השם יתברך, רק בכור השפחה שהם הקליפות מבדילין בין השכל ובין קונו, וזה היה סיבת גלות מצרים ר"ל **מצ"ר י"ם,** וכאשר לקו בכור השפחה שהוא הקליפה, ממילא יצאו מהגלות, ולכן הוקדשו בכורי ישראל שהוא השכל, אלא שאי אפשר שיהיו על מדרגה אחד, כי החיות רצוא ושוב (יחזקאל א') בסוד קטנות וגדלות, וזהו שעשו עגל, ולקח הש"י תמורת בכורים את שבט לוי כי אותיות לוי כו', וזהו ג' בחינות קהת גרשון ומררי וכו', וכאשר האדם בסוד הקטנות ויודע מזה, מוליד נשמות גרים, כי **ג'** הוא ג' קוים דרך **ר'** עלמין דכסיפין וכו' ודפח"ח:
+**ויהי בחצי הלילה וה' הכה כל בכור וגו'.** שמעתי ממורי למה על ידי מכת בכורות יצאו ממצרים, וביאר בארוכה, ומפני עומק המושג כתבתי ראשי פרקים, כי בכור נקרא דבר חידוש הנאמר בראש, והוא דבר שכל ומשכיל, שישכיל בשכלו הקודש איך לנהוג בעבודת השם יתברך, רק בכור השפחה שהם הקליפות מבדילין בין השכל ובין קונו, וזה היה סיבת גלות מצרים ר"ל **מצ"ר י"ם,** וכאשר לקו בכור השפחה שהוא הקליפה, ממילא יצאו מהגלות, ולכן הוקדשו בכורי ישראל שהוא השכל, אלא שאי אפשר שיהיו על מדרגה אחד, כי החיות רצוא ושוב (יחזקאל א') בסוד קטנות וגדלות, וזהו שעשו עגל, ולקח הש"י תמורת בכורים את שבט לוי כי אותיות לוי כו', וזהו ג' בחינות קהת גרשון ומררי וכו', וכאשר האדם בסוד הקטנות ויודע מזה, מוליד נשמות גרים, כי **ג'** הוא ג' קוים דרך **ר'** עלמין דכסיפין וכו' ודפח"ח:
 (תוי"י בסופו דר"ח ע"ג).
 
 
@@ -10165,7 +10165,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/8:1)
 
 
-**וה' הכה כל בכור וגו'.**מה שנתהפך לרשעים מדת הרחמים למדת הדין מבואר לעיל פ' בראשית אות כ"ו:
+**וה' הכה כל בכור וגו'.** מה שנתהפך לרשעים מדת הרחמים למדת הדין מבואר לעיל פ' בראשית אות כ"ו:
 
 
 ###### Ba'al Shem Tov, Bo 9:1
@@ -10181,7 +10181,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bo/r/10:1)
 
 
-**ולא יראה לך חמץ וגו'.**דכתבתי במקום אחר ביאור פסוק (שיר השירים א׳:ח׳) אם לא תדעי לך היפה בנשים צאי לך בעקבי הצאן, וביאור משנה (אבות פרק ד") איזה חכם הלומד מכל אדם כי ברואה חסרון זולתו ירגיש בעצמו לתקן חסרונו, וזהו שכתוב ולא יראה לך חמץ וכו':
+**ולא יראה לך חמץ וגו'.** דכתבתי במקום אחר ביאור פסוק (שיר השירים א׳:ח׳) אם לא תדעי לך היפה בנשים צאי לך בעקבי הצאן, וביאור משנה (אבות פרק ד") איזה חכם הלומד מכל אדם כי ברואה חסרון זולתו ירגיש בעצמו לתקן חסרונו, וזהו שכתוב ולא יראה לך חמץ וכו':
 (בן פורת יוסף לפ' נח פן ד'. ד"כ ע"א).
 
 
@@ -10204,14 +10204,14 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/1:1)
 
 
-**בפסוק ויהי בשלח פרעה את העם ולא נחם אלהים דרך ארץ פלשתים כי קרוב הוא וגו'.**ושמעתי בשם מורי כשהזכרים קודם בשם הוי"ה, אז הוא חסד גובר [ואם לאו] גובר השכחה הנקרא פרעה, [כי האדם עולם קטן ויש בו פרעה ומצרים, והורה הכתוב סדר התשובה, שיהיה בהדרגה להסב דרך ולא בפ"א, שאם כן יתבטל מכל וכל, וזהו שאמר], עכשיו, ויהי בשלח פרעה את העם, שהם אברי האדם שהיו עד עכשיו מוכנעין תחת יד פרעה, ועתה שלח את העם שהם אבריו לחירות, ולא נחם אלהים דרך ארץ פלשתים, כי יש בחינה הנקרא דרך, כי שם ס"ג ושם אהי"ה קס"א גימטריא דרך, אשר משם ניזונין אפילו הרשעים, כי עד שם אינו מגיע פגם וחטא בני אדם התחתונים, ועל זה נאמר (איוב ל"ה ו') אם תרשע מה תפעל לו, תשובה מהני, כי שם לא הגיע פגם החטא, אם חטא בזנות לא מתעורר שם רק בחינת אהבה, רק למטה עשה רשימות רעות על ידי חטאו, ובעושה תשובה עשה רשימות טובים וניתקן הכל, כי העלה המדרגות עד הבינה שהוא אהי"ה וכו', ואמר שיש בעמקות הזה דברים נפלאים והמשכיל יבין, וזהו שאמר הכתוב ולא נחם אלהים דרך ארץ פלשתים, כי מן הדרך הזה ארץ פלשתים שהם הקליפות גם כן ניזונין, ולא נחם דרך ההוא, כי קרוב הוא, ר"ל השכחה הנקרא פרעה קרוב הוא, ופן יראה בחינה זו הנקרא דרך על דרך הנ"ל, ויש מקום בזה וכו' ותיכף בהעלות על דעתו זה, אז קרוב לחזור אל פרעה שהוא השכחה, לכך ויסב וגו' ודפח"ח:
+**בפסוק ויהי בשלח פרעה את העם ולא נחם אלהים דרך ארץ פלשתים כי קרוב הוא וגו'.** ושמעתי בשם מורי כשהזכרים קודם בשם הוי"ה, אז הוא חסד גובר [ואם לאו] גובר השכחה הנקרא פרעה, [כי האדם עולם קטן ויש בו פרעה ומצרים, והורה הכתוב סדר התשובה, שיהיה בהדרגה להסב דרך ולא בפ"א, שאם כן יתבטל מכל וכל, וזהו שאמר], עכשיו, ויהי בשלח פרעה את העם, שהם אברי האדם שהיו עד עכשיו מוכנעין תחת יד פרעה, ועתה שלח את העם שהם אבריו לחירות, ולא נחם אלהים דרך ארץ פלשתים, כי יש בחינה הנקרא דרך, כי שם ס"ג ושם אהי"ה קס"א גימטריא דרך, אשר משם ניזונין אפילו הרשעים, כי עד שם אינו מגיע פגם וחטא בני אדם התחתונים, ועל זה נאמר (איוב ל"ה ו') אם תרשע מה תפעל לו, תשובה מהני, כי שם לא הגיע פגם החטא, אם חטא בזנות לא מתעורר שם רק בחינת אהבה, רק למטה עשה רשימות רעות על ידי חטאו, ובעושה תשובה עשה רשימות טובים וניתקן הכל, כי העלה המדרגות עד הבינה שהוא אהי"ה וכו', ואמר שיש בעמקות הזה דברים נפלאים והמשכיל יבין, וזהו שאמר הכתוב ולא נחם אלהים דרך ארץ פלשתים, כי מן הדרך הזה ארץ פלשתים שהם הקליפות גם כן ניזונין, ולא נחם דרך ההוא, כי קרוב הוא, ר"ל השכחה הנקרא פרעה קרוב הוא, ופן יראה בחינה זו הנקרא דרך על דרך הנ"ל, ויש מקום בזה וכו' ותיכף בהעלות על דעתו זה, אז קרוב לחזור אל פרעה שהוא השכחה, לכך ויסב וגו' ודפח"ח:
 (תוי"י בשלח דנ"ג ע"ב והמוסגר הוא מכתר שם טוב ד"י ע"ג. שהעתיק מס' תוי"י דיבור הקודם לזה ע"ש).
 
 
 **And it was, when Pharaoh let the people go, that G‑d did not lead them by way of the land of the Philistines, for it was near; for G‑d said: perhaps the people will lose heart when they see war, and return to Egypt. But G‑d led the people indirectly, by the way of the wilderness by the Red Sea….”** (Exodus 13:17-18)
 When the masculine [letters] of the Tetragrammaton come first,¹ the forces of Loving-kindness prevail; if not, forgetfulness rules, which is called “Pharaoh.”² For a human being is a microcosm, and has within him Pharaoh and Egypt. The verse, then, is teaching us the path of repentance; that it should be level after level – “indirectly” – and not all at once. For were that so, a person would be completely annihilated.³ Thus it is written: “And it was, when Pharaoh let the people go” – these are the limbs of the body that were enslaved to Pharaoh til now. But now, he lets the people – the limbs – go out to freedom. “But G‑d did not lead them by way of the land of the Philistines” – for there is a [spiritual] concept called “way.” This is the [holy] Names *S’ag* and *Ekiyeh Ka’sa*,⁴ which have the numerical value of *derech* (“way”).⁵ Even the wicked draw sustenance from there, for it is unblemished by human sin, as it says: “If you sinned, what did you do against Him?” (Job 35:6).⁶ For this reason, repentance helps, for the damage of sin does not reach there. [For instance,] a person who commits adultery arouses in the [upper] world the aspect of love.⁷ Only in the world below do his sins have a bad effect. But when he repents, his deeds have a positive effect, and he repairs everything, for he uplifts the [lower] levels to Binah, which is *Ekiyeh*.
 Thus, the verse says: “G‑d did not lead them by way of the land of the Philistines.” For from this “way,”⁸ the Land of the Philistine, the impure shells, also derive nourishment. G‑d did not lead them that way, “for it was near” – that is, it was near to forgetfulness, which is called Pharaoh, lest they see this aspect, which is called “way,” as we explained above… For as soon as they realize this, they come close to returning to Pharaoh, who is forgetfulness. Therefore, “God led the people indirectly…”⁹
-*Kesser Shem Tov*110¹⁰
+*Kesser Shem Tov* 110¹⁰
 
 footnotes:
 ¹ The four letters of the Tetragrammaton can be divided into two sets of two: the yud-hey correspond to the Sefiros of Chochmah and Binah, and the vav-hey correspond to Tiferes and Malchus. Chochmah is considered masculine in regards to Binah, as is Tiferes in relationship to Malchus. Kabbalah considers the masculine Sefiros to be the source of beneficence, whereas the feminine Sefiros, in as much as they create a vessel for containing spiritual downflow, are considered an expression of limitation and Judgment. Furthermore, the four letters of the Name can be arranged in twelve different patters. When the letters yud and vav come first, it symbolizes an abundance of Divine compassion; when the letters hey come first, it symbolizes an excess of din and concealment. The verse from Exodus, cited above, begins “Vayehi beshalach...” – וַיְהִי בְּשַׁלַּח . The letters of the first word contain the four letters of the Tetragrammaton, with the letters vav and yud coming first.
@@ -10250,7 +10250,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/3:1)
 
 
-**ויקח משה את עצמות יוסף עמו וגו'.**ובמדרש (רבתי פרשה כ') עליו הכתוב אומר (משלי י׳:ח׳) חכם לב יקח מצוות כו' הבעש"ט זלה"ה אמר על פסוק חכם לב יקח מצוות, ולמה לא אמר יקח מצוה לשון יחיד, אלא הכי פירושו לקשר מעשה המצוה שעשה שנקרא מצוה תתאה, לייחדה אל מצוה עליונה, שהוא המחשבה והכוונה של המצוה וזהו שאומרים על מצוה אחת אשר קדשנו במצוותיו לשון רבים:
+**ויקח משה את עצמות יוסף עמו וגו'.** ובמדרש (רבתי פרשה כ') עליו הכתוב אומר (משלי י׳:ח׳) חכם לב יקח מצוות כו' הבעש"ט זלה"ה אמר על פסוק חכם לב יקח מצוות, ולמה לא אמר יקח מצוה לשון יחיד, אלא הכי פירושו לקשר מעשה המצוה שעשה שנקרא מצוה תתאה, לייחדה אל מצוה עליונה, שהוא המחשבה והכוונה של המצוה וזהו שאומרים על מצוה אחת אשר קדשנו במצוותיו לשון רבים:
 (אור הגנוז לצדיקים פרשת וירא).
 
 
@@ -10266,7 +10266,7 @@ Why does the verse use the plural, instead of the singular: “The wise of heart
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/4:1)
 
 
-**ופרעה הקריב.**מה שאפשר על ידי זה שיהיה הרע כסא אל הטוב מבואר בפ' שמות אות ט' ועוד עיין בסמוך בפרשתינו אות י"א:
+**ופרעה הקריב.** מה שאפשר על ידי זה שיהיה הרע כסא אל הטוב מבואר בפ' שמות אות ט' ועוד עיין בסמוך בפרשתינו אות י"א:
 
 
 ###### Ba'al Shem Tov, Beshalach 5:1
@@ -10274,7 +10274,7 @@ Why does the verse use the plural, instead of the singular: “The wise of heart
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/5:1)
 
 
-**כי כאשר ראיתם את מצרים היום לא תוסיפו לראותם עוד וגו'.**הבעל שם טוב ז"ל פירש כאשר ראיתם את מצרים היום לא תוסיפו לראותם עוד עד עולם. היינו הראייה שראיתם אותם היום היא גרמה לכם, שלא תוסיפו לראותם עוד עד עולם:
+**כי כאשר ראיתם את מצרים היום לא תוסיפו לראותם עוד וגו'.** הבעל שם טוב ז"ל פירש כאשר ראיתם את מצרים היום לא תוסיפו לראותם עוד עד עולם. היינו הראייה שראיתם אותם היום היא גרמה לכם, שלא תוסיפו לראותם עוד עד עולם:
 (מצאתי כתוב)
 
 
@@ -10291,7 +10291,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/6:1)
 
 
-**ויאמר ה' אל משה מה תצעק אלי וגו'.**ובזוהר הקדוש (דמ"ח ע"א) דא בעתיקא תליא, מבואר לעיל בפ' נח בעמוד התפלה אות קל"א ע"ש:
+**ויאמר ה' אל משה מה תצעק אלי וגו'.** ובזוהר הקדוש (דמ"ח ע"א) דא בעתיקא תליא, מבואר לעיל בפ' נח בעמוד התפלה אות קל"א ע"ש:
 
 
 ###### Ba'al Shem Tov, Beshalach 7:1
@@ -10299,7 +10299,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/7:1)
 
 
-**וישב הים לפנות בוקר לאיתנו.**מעשה מהבעל שם טוב ז"ל, שבא אחד אצלו ורצה לשאול אותו, היות כי למד חכמת הטבע והפילוסופיא ועל פי חכמות הללו יצא לו שבאותה שעה שנבקע הים לפני בני ישראל היה צריך הים אז להבקע על פי הטבע של הים, ואם כן מה זה הרעש מהנס בקריעת הים שאנו מאמינים, ועם זו הקושיא הלך במבוכה גדולה, ונסע להבעל שם טוב, וכאשר בא שמה, קודם שהוא שאל זאת מהבעל שם טוב, הלך הבעל שם טוב לבית הכנסת וציוה לקבץ את בני העיר ודרש לפניהם, בהיות כי יש שוטים בעולם ואפיקורסים שהוקשה להם כנ"ל, אמנם עינים להם ולא יראו כי כתיב (בפ' בראשית) בראשית ברא אלהים כו' אלהי"ם גימטריא הטב"ע, והטבע בעצמו גם כן ברא הקדוש ברוך הוא, וזהו שדרשו חכמינו ז"ל (במדרש רבתי בשלח פכ"א סי' ו') לאיתנו לתנאו מלמד שהתנה הקדוש ברוך הוא במעשה בראשית כו', ומאז הטביע הקדוש ברוך הוא בטבע הים שיתבקע לפני בני ישראל לאותה שעה, וממילא הנס יותר גדול, כי בראשית בריאת העולם עשה הקדוש ברוך הוא טבע זו לצורך ישראל, ובראשית בשביל ישראל שנקראו ראשית נברא טבע זו, ובאם לא היו ישראל צריכים לזה הנס לא היה הקדוש ברוך הוא עושה טבע זו בים:
+**וישב הים לפנות בוקר לאיתנו.** מעשה מהבעל שם טוב ז"ל, שבא אחד אצלו ורצה לשאול אותו, היות כי למד חכמת הטבע והפילוסופיא ועל פי חכמות הללו יצא לו שבאותה שעה שנבקע הים לפני בני ישראל היה צריך הים אז להבקע על פי הטבע של הים, ואם כן מה זה הרעש מהנס בקריעת הים שאנו מאמינים, ועם זו הקושיא הלך במבוכה גדולה, ונסע להבעל שם טוב, וכאשר בא שמה, קודם שהוא שאל זאת מהבעל שם טוב, הלך הבעל שם טוב לבית הכנסת וציוה לקבץ את בני העיר ודרש לפניהם, בהיות כי יש שוטים בעולם ואפיקורסים שהוקשה להם כנ"ל, אמנם עינים להם ולא יראו כי כתיב (בפ' בראשית) בראשית ברא אלהים כו' אלהי"ם גימטריא הטב"ע, והטבע בעצמו גם כן ברא הקדוש ברוך הוא, וזהו שדרשו חכמינו ז"ל (במדרש רבתי בשלח פכ"א סי' ו') לאיתנו לתנאו מלמד שהתנה הקדוש ברוך הוא במעשה בראשית כו', ומאז הטביע הקדוש ברוך הוא בטבע הים שיתבקע לפני בני ישראל לאותה שעה, וממילא הנס יותר גדול, כי בראשית בריאת העולם עשה הקדוש ברוך הוא טבע זו לצורך ישראל, ובראשית בשביל ישראל שנקראו ראשית נברא טבע זו, ובאם לא היו ישראל צריכים לזה הנס לא היה הקדוש ברוך הוא עושה טבע זו בים:
 (בית יעקב פ' בראשית ופ' בשלח).
 
 
@@ -10319,7 +10319,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/8:1)
 
 
-**ויאמינו בה' ובמשה עבדו.**נודע שהאמונה היא דבקות הנשמה בהקדוש ברוך הוא כמו ששמעתי ממורי על פסוק ויאמינו בה' ובמשה עבדו:
+**ויאמינו בה' ובמשה עבדו.** נודע שהאמונה היא דבקות הנשמה בהקדוש ברוך הוא כמו ששמעתי ממורי על פסוק ויאמינו בה' ובמשה עבדו:
 (תוי"י פ' תבא דר"ג ע"ג)
 
 
@@ -10386,7 +10386,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/12:1)
 
 
-**ויבאו מרתה ולא יכלו לשתות מים ממרה כי מרים הם וגו'.**ושמעתי ממורי זלה"ה דרך הלצה, כי דברת בני אדם שלא לשמוע מוסר המוכיחים. מאחר שכוונתם שיתנו להם מעות. וזהו שכתוב ולא יכלו לשתות מים מימי המוסר, כי מרים הם בל"א מר פר געלט ודפח"ח:
+**ויבאו מרתה ולא יכלו לשתות מים ממרה כי מרים הם וגו'.** ושמעתי ממורי זלה"ה דרך הלצה, כי דברת בני אדם שלא לשמוע מוסר המוכיחים. מאחר שכוונתם שיתנו להם מעות. וזהו שכתוב ולא יכלו לשתות מים מימי המוסר, כי מרים הם בל"א מר פר געלט ודפח"ח:
 (בן פורת יוסף לש"ת תק"ן דקי"ג ע"ב).
 
 
@@ -10395,7 +10395,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/13:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/13:1)
 
 
-**ויצא העם ולקטו דבר יום ביומו.**שמעתי בשם ריב"ש, שיש זכייה לעני שבכל יום יש לו רשות לדבר לפני מלך מלכי המלכים הקדוש ברוך הוא, כי העשיר נותן לו השם יתברך מזונות, בפעם אחת עשירות הרבה, שיהיה די כל ימי חייו, ואינו צריך לגשת לבקש בכל יום מזונות מאת השם יתברך, רק אם הוא צדיק הרבה ויש לו שכל שגם כשיש לו מזונות, אם ח"ו לא יתן השם יתברך חיות בתוך מזונותיו לפרנסו לא יועיל כלום, והראיה חולה שיש לו מזונות ואינו יכול לפרנס את עצמו באותן מזונות אבל העני מחמת דוחקו שאין לו מה לאכול. צריך בכל יום לגשת ולבקש מאת השם יתברך מזונות, נמצא שזוכה העני שמדבר לפני השם יתברך בכל יום, ועוד שהעני צריך השם יתברך לזכור אותו בכל יום, להזמין לו פרנסתו בכל יום ויום, אבל לעשיר אין השם יתברך צריך לזכור אותו בכל יום, כי כבר נתן לו בפעם אחת על כל ימי חייו:
+**ויצא העם ולקטו דבר יום ביומו.** שמעתי בשם ריב"ש, שיש זכייה לעני שבכל יום יש לו רשות לדבר לפני מלך מלכי המלכים הקדוש ברוך הוא, כי העשיר נותן לו השם יתברך מזונות, בפעם אחת עשירות הרבה, שיהיה די כל ימי חייו, ואינו צריך לגשת לבקש בכל יום מזונות מאת השם יתברך, רק אם הוא צדיק הרבה ויש לו שכל שגם כשיש לו מזונות, אם ח"ו לא יתן השם יתברך חיות בתוך מזונותיו לפרנסו לא יועיל כלום, והראיה חולה שיש לו מזונות ואינו יכול לפרנס את עצמו באותן מזונות אבל העני מחמת דוחקו שאין לו מה לאכול. צריך בכל יום לגשת ולבקש מאת השם יתברך מזונות, נמצא שזוכה העני שמדבר לפני השם יתברך בכל יום, ועוד שהעני צריך השם יתברך לזכור אותו בכל יום, להזמין לו פרנסתו בכל יום ויום, אבל לעשיר אין השם יתברך צריך לזכור אותו בכל יום, כי כבר נתן לו בפעם אחת על כל ימי חייו:
 (רב ייבי תהלים י"ג).
 
 
@@ -10410,7 +10410,7 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/14:1)
 
 
-**והיה ביום הששי והכינו את אשר יביאו.**הרב הגדול מוהר"ר צבי בן הריב"ש, אמר להר"פ מקאריץ, שצריך האדם לעשות הכנות שיוכל לקבל קדושת שבת, כמו שאמר הכתוב והכינו את אשר יביאו, והוא [הרר"פ מקאריץ] השיב לו כי דבר שניתן מלמעלה, והאדם אינו יודע כלל איך ומה יתנו לו, איך אפשר לאדם להכין את עצמו אליו, רק שצריך לשמור את עצמו מכל דבר רע, וזהו מה שאמרו (ברכות ד"כ ע"א) בשני דרב יהודה כולה תנויי בנזיקין הוה, היינו לשמור את עצמו מכל דבר המזיק לנפש:
+**והיה ביום הששי והכינו את אשר יביאו.** הרב הגדול מוהר"ר צבי בן הריב"ש, אמר להר"פ מקאריץ, שצריך האדם לעשות הכנות שיוכל לקבל קדושת שבת, כמו שאמר הכתוב והכינו את אשר יביאו, והוא [הרר"פ מקאריץ] השיב לו כי דבר שניתן מלמעלה, והאדם אינו יודע כלל איך ומה יתנו לו, איך אפשר לאדם להכין את עצמו אליו, רק שצריך לשמור את עצמו מכל דבר רע, וזהו מה שאמרו (ברכות ד"כ ע"א) בשני דרב יהודה כולה תנויי בנזיקין הוה, היינו לשמור את עצמו מכל דבר המזיק לנפש:
 (מדרש פינחס אות נ"א).
 
 
@@ -10437,8 +10437,8 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/17:1)
 
 
-**שבו איש תחתיו אל יצא איש ממקומו ביום השביעי. ורבותינו ז"ל (עירובין דנ"א ע"א) דרשו מכאן אלפים אמה של תחום שבת, שמעתי בשם מורי סוד עירוב אלפים אמה, כי אמרו רבותינו ז"ל (ברכות ד"ח ע"א) אין להקדוש ברוך הוא בעולמו אלא ד' אמות של הלכה, והענין כי בכל דבר שבעולם יש בו שלשה שמות <b>אדנ"י הוי"ה אהיה** כמו בית נקרא **אדנ"י** ומה שמהווה ממנו כגון שיש לו הנאה מבית מקושט וכיוצא נקרא **הוי"ה** ואור המקיף הבית להציל מכל הקליפה נקרא **אהי"ה**:
-(בן פורת יוסף בסופו דקכ"ז ע"א).</b>
+**שבו איש תחתיו אל יצא איש ממקומו ביום השביעי. ורבותינו ז"ל (עירובין דנ"א ע"א) דרשו מכאן אלפים אמה של תחום שבת, שמעתי בשם מורי סוד עירוב אלפים אמה, כי אמרו רבותינו ז"ל (ברכות ד"ח ע"א) אין להקדוש ברוך הוא בעולמו אלא ד' אמות של הלכה, והענין כי בכל דבר שבעולם יש בו שלשה שמות אדנ"י הוי"ה אהיה** כמו בית נקרא **אדנ"י** ומה שמהווה ממנו כגון שיש לו הנאה מבית מקושט וכיוצא נקרא **הוי"ה** ואור המקיף הבית להציל מכל הקליפה נקרא **אהי"ה**:
+(בן פורת יוסף בסופו דקכ"ז ע"א).
 
 
 ###### Ba'al Shem Tov, Beshalach 18:1
@@ -10479,7 +10479,7 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/19:1)
 
 
-**והיה כאשר ירים משה ידו וגבר ישראל.**ענין תיבת יד"ו שהוא אותיות יו"ד מבואר לעיל בפ' לך אות זיי"ן ושם בהגה ל"ט ע"ש.
+**והיה כאשר ירים משה ידו וגבר ישראל.** ענין תיבת יד"ו שהוא אותיות יו"ד מבואר לעיל בפ' לך אות זיי"ן ושם בהגה ל"ט ע"ש.
 
 
 ###### Ba'al Shem Tov, Beshalach 20:1
@@ -10487,7 +10487,7 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/20:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/20:1)
 
 
-**ויהי ידיו אמונה וגו'.**ותרגם אונקלוס והוה ידוהי פרישן בצלו וגו', שמעתי שהרב הצדיק ר"פ מקאריץ פעם אחת היה נבוך בענין עבודתו לה', והבין שנחוץ לו ליסע להבעל שם טוב, אך לא היה לו על הוצאת הדרך, ופתאום שמע שהבעש"ט בא לעירו, ורץ אליו בשמחה, והנה כל אנשי שלומו מקבלים שלום והוא אומר לפניהם תורה על פסוק ויהי ידיו אמונה וגו', ואמר לפעמים יקרה לאדם שנבוך מעט בענין אמונת השם יתברך, התקנה לזה, שיבקש רחמים מהשם יתברך שיחזק אותו באמונה, כי ידוע שעמלק הרשע הקר את ישראל מאמונתם הגדולה שהיה להם בהשם יתברך, כמו שכתוב מקודם ויאמינו בה', ועתה אמרו היש ה' בקרבנו, וזהו אשר קרך בדרך. מלמד אותם משה רבינו עליו השלום לתקן את עצמם, על כן פירש התרגום על ויהי ידיו אמונה והוה ידוהי פרישן בצלו, וכאשר שמע הר"פ זאת נהפך תיכף לאיש אחר ונתחזק באמונת השם יתברך לגמרי כו':
+**ויהי ידיו אמונה וגו'.** ותרגם אונקלוס והוה ידוהי פרישן בצלו וגו', שמעתי שהרב הצדיק ר"פ מקאריץ פעם אחת היה נבוך בענין עבודתו לה', והבין שנחוץ לו ליסע להבעל שם טוב, אך לא היה לו על הוצאת הדרך, ופתאום שמע שהבעש"ט בא לעירו, ורץ אליו בשמחה, והנה כל אנשי שלומו מקבלים שלום והוא אומר לפניהם תורה על פסוק ויהי ידיו אמונה וגו', ואמר לפעמים יקרה לאדם שנבוך מעט בענין אמונת השם יתברך, התקנה לזה, שיבקש רחמים מהשם יתברך שיחזק אותו באמונה, כי ידוע שעמלק הרשע הקר את ישראל מאמונתם הגדולה שהיה להם בהשם יתברך, כמו שכתוב מקודם ויאמינו בה', ועתה אמרו היש ה' בקרבנו, וזהו אשר קרך בדרך. מלמד אותם משה רבינו עליו השלום לתקן את עצמם, על כן פירש התרגום על ויהי ידיו אמונה והוה ידוהי פרישן בצלו, וכאשר שמע הר"פ זאת נהפך תיכף לאיש אחר ונתחזק באמונת השם יתברך לגמרי כו':
 (בסוף ספר ילקוט חדש).
 
 
@@ -10496,7 +10496,7 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/21:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/21:1)
 
 
-**ויאמר ה' אל משה כתוב זאת זכרון בספר ושים באזני יהושע וגו'.**שמעתי בשם רבינו הבעל שם טוב הקדוש זלה"ה, מה שצריכין לנסוע לצדיק הדור ולא די בספרי מוסר לבד, זה מפורש בתורה, ויאמר ה' אל משה כתוב זאת זכרון בספר ושים באזני יהושע, אף שאמר ה' אל משה לכתוב בספר, ולכאורה די בזה, ועם כל זה אמר לו ושים באזני יהושע, שידבר עמו פה אל פה, כי העיקר הוא מה ששומעין מצדיק הדור, כי משה היה צדיק הדור:
+**ויאמר ה' אל משה כתוב זאת זכרון בספר ושים באזני יהושע וגו'.** שמעתי בשם רבינו הבעל שם טוב הקדוש זלה"ה, מה שצריכין לנסוע לצדיק הדור ולא די בספרי מוסר לבד, זה מפורש בתורה, ויאמר ה' אל משה כתוב זאת זכרון בספר ושים באזני יהושע, אף שאמר ה' אל משה לכתוב בספר, ולכאורה די בזה, ועם כל זה אמר לו ושים באזני יהושע, שידבר עמו פה אל פה, כי העיקר הוא מה ששומעין מצדיק הדור, כי משה היה צדיק הדור:
 
 
 ###### Ba'al Shem Tov, Beshalach 21:2
@@ -10513,7 +10513,7 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/22:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beshalach/r/22:1)
 
 
-**כי יד על כס יה וגו'.**ודרשו רבותינו ז"ל במדרש (תהלים פרשה ט') שאין השם שלם ואין הכסא שלם עד שימחה שמו של עמלק, שמעתי בשם הבעל שם טוב זכותו יגן עלינו פירוש הפסוק (תהילים כ׳:ו׳) ימלא ה' כל משאלותיך היינו שכל משאלותיך כללות כל התפלות וחפצם וכוונתם שימלא ה', כלומר שיתמלאו כל הוויות היינו במילויים בהגיון ע"ב ס"ג וכו', וכשההויות הם מלאים, כל העולמות מלאים כל טוב וברכה, עד כאן דבריו וש"י:
+**כי יד על כס יה וגו'.** ודרשו רבותינו ז"ל במדרש (תהלים פרשה ט') שאין השם שלם ואין הכסא שלם עד שימחה שמו של עמלק, שמעתי בשם הבעל שם טוב זכותו יגן עלינו פירוש הפסוק (תהילים כ׳:ו׳) ימלא ה' כל משאלותיך היינו שכל משאלותיך כללות כל התפלות וחפצם וכוונתם שימלא ה', כלומר שיתמלאו כל הוויות היינו במילויים בהגיון ע"ב ס"ג וכו', וכשההויות הם מלאים, כל העולמות מלאים כל טוב וברכה, עד כאן דבריו וש"י:
 (עטרת צבי על הזוה"ק שמוח ד"ט ע"א).
 
 
@@ -10545,7 +10545,7 @@ A poor person, with nothing to eat, must beseech G‑d each day. Thus, he merits
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/1:1)
 
 
-**ויבא אהרן וכל זקני ישראל לאכל לחם וגו'.**בשם רבינו בעל שם טוב, שלא מצינו בכל התורה אצל משה רבינו עליו השלום שאכל. רק השלילה מצאנו (בפ' תשא) לחם לא אכל, ומצאנו ויבא אהרן וכל זקני ישראל לאכל לחם עם חותן משה וכו', רק שמשה אכל אכילה רוחניית כזו שאי אפשר לכתוב בתורה הקדושה שהוא בעולם הזה, שאכל, כי לא אכילה גשמיית שבעולם הזה, רק רוחניי מאוד מאוד:
+**ויבא אהרן וכל זקני ישראל לאכל לחם וגו'.** בשם רבינו בעל שם טוב, שלא מצינו בכל התורה אצל משה רבינו עליו השלום שאכל. רק השלילה מצאנו (בפ' תשא) לחם לא אכל, ומצאנו ויבא אהרן וכל זקני ישראל לאכל לחם עם חותן משה וכו', רק שמשה אכל אכילה רוחניית כזו שאי אפשר לכתוב בתורה הקדושה שהוא בעולם הזה, שאכל, כי לא אכילה גשמיית שבעולם הזה, רק רוחניי מאוד מאוד:
 (זרע קודש בסוף רמזי פסח).
 
 
@@ -10563,14 +10563,14 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/2:1)
 
 
-**ויעמוד העם על משה מן הבוקר עד הערב.**ודרשו רבותינו ז"ל (שבת ד"י ע"א) כל דיין שדן דין אמת לאמתו וכו', הובא ברש"י, שמעתי ממורי ביאור דברי התוספות בפ"א דשבת הדן דין אמת לאמתו לאפוקי דין מרומה וכו', כי שני מדות חסד וגבורה לוין זה מזה ונכללין זה בזה, וכאשר מתחברין זה לזה נעשה תפארת וכו', ועל ידי הדיינים שהם סוד ג' רישין וכו', לכך צריך שיהיו שונאי בצ"ע שהוא אותיות שניות מן האבות אברהם וכו', וכאשר מברר ומייחד במחשבה ונעשה אמת לאמתו, והנה למטה יש גם כן סיספיתא דדהבא (זוה"ק וארא דכ"ד ע"ב, ויקהל ר"ג ע"א, פקודי רל"ו ע"ב) וכספא, שהם חוטפין וגוזלין זה מזה, ועל ידי הדין נתברר ודפח"ח:
+**ויעמוד העם על משה מן הבוקר עד הערב.** ודרשו רבותינו ז"ל (שבת ד"י ע"א) כל דיין שדן דין אמת לאמתו וכו', הובא ברש"י, שמעתי ממורי ביאור דברי התוספות בפ"א דשבת הדן דין אמת לאמתו לאפוקי דין מרומה וכו', כי שני מדות חסד וגבורה לוין זה מזה ונכללין זה בזה, וכאשר מתחברין זה לזה נעשה תפארת וכו', ועל ידי הדיינים שהם סוד ג' רישין וכו', לכך צריך שיהיו שונאי בצ"ע שהוא אותיות שניות מן האבות אברהם וכו', וכאשר מברר ומייחד במחשבה ונעשה אמת לאמתו, והנה למטה יש גם כן סיספיתא דדהבא (זוה"ק וארא דכ"ד ע"ב, ויקהל ר"ג ע"א, פקודי רל"ו ע"ב) וכספא, שהם חוטפין וגוזלין זה מזה, ועל ידי הדין נתברר ודפח"ח:
 (תוי"י בסופו דר"ט ע"א).
 
 
 **And on the next day, Moses sat to judge the people; and the people stood around Moses from morning to evening.** (ibid. 18:13)
 Any judge who judges with absolute truth, even one hour a day, is considered by the Torah as though he were G‑d’s partner in the work of creation.²
 “…with absolute truth” – as opposed to a deceitful judgment.³
-I heard from my Master (the Baal Shem Tov) an explanation of the gemara’s admonition to judge truthfully. The two attributes of *Chesed* and *Gevurah* borrow from each other and are included in each another. When they join together, they make *Tiferes*. This happens through the judges, who are the “three heads.” Therefore, they must hate illicit gain⁴ – “*Botza*”*–*which is formed from the second letters of the names A**b**raham, Yi**tz**chok, Ya**a**kov.⁵ When they clarify [the dispute] and are united in their thinking, they attain “absolute truth.” Furthermore, below, there exists gold and silver dross that steal from each other.⁶ Through the judges, these traits are refined.
+I heard from my Master (the Baal Shem Tov) an explanation of the gemara’s admonition to judge truthfully. The two attributes of *Chesed* and *Gevurah* borrow from each other and are included in each another. When they join together, they make *Tiferes*. This happens through the judges, who are the “three heads.” Therefore, they must hate illicit gain⁴ – “*Botza*” *–* which is formed from the second letters of the names A**b**raham, Yi**tz**chok, Ya**a**kov.⁵ When they clarify [the dispute] and are united in their thinking, they attain “absolute truth.” Furthermore, below, there exists gold and silver dross that steal from each other.⁶ Through the judges, these traits are refined.
 *Toldos Yaakov Yosef*, p. 209a
 
 footnotes:
@@ -10595,7 +10595,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/4:1)
 
 
-**והודעת להם את הדרך ילכו בה וגו'.**על דרך משל ששמעתי מאא"ז נ"ע זללה"ה לגזלנים שישבו ביער אחד, ושלחו משם איש אחד תמיד לפתות אחד שילך לשם כדי שיהרגוהו ויקחו ממונו, ומי שהוא חכם עיניו בראשו, ולא רוצה לילך לשם, וזהו גם כן את הדרך אשר ילכו בה, היינו הדרך הישר. ולא אחר פיתוי היצר הרע שמפתה להאביד את האדם, כמשל הנזכר:
+**והודעת להם את הדרך ילכו בה וגו'.** על דרך משל ששמעתי מאא"ז נ"ע זללה"ה לגזלנים שישבו ביער אחד, ושלחו משם איש אחד תמיד לפתות אחד שילך לשם כדי שיהרגוהו ויקחו ממונו, ומי שהוא חכם עיניו בראשו, ולא רוצה לילך לשם, וזהו גם כן את הדרך אשר ילכו בה, היינו הדרך הישר. ולא אחר פיתוי היצר הרע שמפתה להאביד את האדם, כמשל הנזכר:
 (דגל מחנה אפרים פ' וישב)
 
 
@@ -10626,7 +10626,7 @@ By way of example, deep in a forest is a den of robbers who constantly send out 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/6:1)
 
 
-**ומשה עלה אל האלהים.**בסוד הענין ומשה עלה אל האלהים שנשמתו היתה למעלה באצילות מבואר לקמן בפ' בהעלותך בהגה ד' ע"ש:
+**ומשה עלה אל האלהים.** בסוד הענין ומשה עלה אל האלהים שנשמתו היתה למעלה באצילות מבואר לקמן בפ' בהעלותך בהגה ד' ע"ש:
 
 
 ###### Ba'al Shem Tov, Yitro 7:1
@@ -10634,7 +10634,7 @@ By way of example, deep in a forest is a den of robbers who constantly send out 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/7:1)
 
 
-**ויתייצבו בתחתית ההר.**ודרשו רבותינו ז"ל בגמרא (שבת דפ"ח ע"א) שכפה עליהם ההר כגיגית וכו', שמעתי מפי מורי זלה"ה ע"ה, לכך כפה הקדוש ברוך הוא על ישראל הר כגיגית ללמד שגם שאינו חושק לתורה ועבודת ה' מכל מקום אינו בן חורין ליבטל, רק יעשה בעל כרחו, וידמה כמי שכופין אותו לעשות בעל כרחו, והוא דרך טוב לאיש ישראלי לימי הקטנות, שלא יבטל התמיד מעסק לימודו ועבודת השם יתברך גם שאינו חושק, דמכל מקום עושה מעשה:
+**ויתייצבו בתחתית ההר.** ודרשו רבותינו ז"ל בגמרא (שבת דפ"ח ע"א) שכפה עליהם ההר כגיגית וכו', שמעתי מפי מורי זלה"ה ע"ה, לכך כפה הקדוש ברוך הוא על ישראל הר כגיגית ללמד שגם שאינו חושק לתורה ועבודת ה' מכל מקום אינו בן חורין ליבטל, רק יעשה בעל כרחו, וידמה כמי שכופין אותו לעשות בעל כרחו, והוא דרך טוב לאיש ישראלי לימי הקטנות, שלא יבטל התמיד מעסק לימודו ועבודת השם יתברך גם שאינו חושק, דמכל מקום עושה מעשה:
 (בן פורת יוסף לפ' וישב פן ב' דס"ו ע"ד).
 
 
@@ -10670,7 +10670,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/9:1)
 
 
-**אנכי ה' אלהיך.**ובגמרא (שבת דק"ה ע"א) אנכי אנא נפשאי כתבית יהבית, דהנה ידוע זאת התורה אדם (פ' חקת) כמו שיש באדם רמ"ח איברים ושס"ה גידים כן יש בתורה רמ"ח מצות עשה ושס"ה מצות לא תעשה), וכל מצוה שייך לאבר פרטי מהאדם, כדי להחיות האבר ההוא ממקור המצוה ההיא, נמצא מכל התורה בכלל נובע חיות לכל האדם, וכמו שיש באדם חמשה בחינות נפש רוח נשמה חיה יחידה, כן יש בתורה הקדושה גופי התורה ורוחנייות התורה פרד"ס, רזין סתימין, וכמו שאמר אדוני אבי זקיני זלה"ה על אנכ"י [שהוא] ר"ת אנא נפשי כתבית יהבית, נפשי היינו התורה וכו':
+**אנכי ה' אלהיך.** ובגמרא (שבת דק"ה ע"א) אנכי אנא נפשאי כתבית יהבית, דהנה ידוע זאת התורה אדם (פ' חקת) כמו שיש באדם רמ"ח איברים ושס"ה גידים כן יש בתורה רמ"ח מצות עשה ושס"ה מצות לא תעשה), וכל מצוה שייך לאבר פרטי מהאדם, כדי להחיות האבר ההוא ממקור המצוה ההיא, נמצא מכל התורה בכלל נובע חיות לכל האדם, וכמו שיש באדם חמשה בחינות נפש רוח נשמה חיה יחידה, כן יש בתורה הקדושה גופי התורה ורוחנייות התורה פרד"ס, רזין סתימין, וכמו שאמר אדוני אבי זקיני זלה"ה על אנכ"י [שהוא] ר"ת אנא נפשי כתבית יהבית, נפשי היינו התורה וכו':
 (דגל מחנה אפרים פ' האזינו).
 
 
@@ -10691,7 +10691,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/10:1)
 
 
-**לא יהיה לך אלהים אחרים על פני.**שמעתי ממורי אמר שאלת הפילוסוף אם לית אתר פנוי מיניה. אם אתה כופר בע"ז אם כן כופר אתה בחלק שהוא ממנו יתברך, וביאר כי יש באדם חצר הכבד בסוד והבדילה הפרכת לכם (בפ' תרומה), ודרך שם דוחה המותרות והצואה וכו':
+**לא יהיה לך אלהים אחרים על פני.** שמעתי ממורי אמר שאלת הפילוסוף אם לית אתר פנוי מיניה. אם אתה כופר בע"ז אם כן כופר אתה בחלק שהוא ממנו יתברך, וביאר כי יש באדם חצר הכבד בסוד והבדילה הפרכת לכם (בפ' תרומה), ודרך שם דוחה המותרות והצואה וכו':
 (בן פורת יוסף בסופו דקכ"ו ע"ד).
 
 
@@ -10700,7 +10700,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/11:1)
 
 
-**זכור את יום השבת לקדשו.**כוונת המקוה מהבעל שם טוב זצלה"ה, לשמור שבת כהלכתו ובכל פרטיו, וסימנך (תהילים צ׳:ג׳) תשב אנוש עד דכא, תשב אותיות שבת, אנוש היינו אפילו עובד ע"ז כדור אנוש מוחלין לו:
+**זכור את יום השבת לקדשו.** כוונת המקוה מהבעל שם טוב זצלה"ה, לשמור שבת כהלכתו ובכל פרטיו, וסימנך (תהילים צ׳:ג׳) תשב אנוש עד דכא, תשב אותיות שבת, אנוש היינו אפילו עובד ע"ז כדור אנוש מוחלין לו:
 (שבת דקי"ח ע"ב).
 
 
@@ -10734,7 +10734,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/12:1)
 
 
-**כוונת המקוה.**מהקדוש איש אלהי ר' ישראל בעל שם טוב זללה"ה, **אלף א הה ג יוד ל הה א אלד.** ופירוש הדבר שמעתי מהחסיד המפורסם מוהר"ר דוב בער מ"מ דק"ק מעזריטש, כי שם **אהי"ה** דההי"ן [שהוא אל"ף ה"ה יו"ד ה"ה] הוא השם של המקוה, ומקוה הוא בינה, ושם **אגלא** הוא השראת הדינין, כל הגבורות ממנו באו, ובינה מינה מתערין דינין, (זוהר אחרי דס"ה ע"א) וכשמביאין את הדין לעולם המחשבה נמתק בשרשו, כי נקרא עלמא דחירות אפילו עבד הבא שם נעשה בן חורין, כידוע, וממילא כשמביאין את השם **אגלא** לשם **אהיה** דההי"ן נמתק הדין בשרשו, ומשם **אגלא** נעשה שם **אלד,** נעשה ממנו הולדה ומהגבורה נעשה חסד, לכך יכוין את השם **אלד,** כי אלופ"ו של עולם נמשך על ידי הלמ"ד שהוא ג' אבות כל אחד כלול מעשר, ונמשך לדל"ת, פירוש למדרגות תחתונות, והבן:
+**כוונת המקוה.** מהקדוש איש אלהי ר' ישראל בעל שם טוב זללה"ה, **אלף א הה ג יוד ל הה א אלד.** ופירוש הדבר שמעתי מהחסיד המפורסם מוהר"ר דוב בער מ"מ דק"ק מעזריטש, כי שם **אהי"ה** דההי"ן [שהוא אל"ף ה"ה יו"ד ה"ה] הוא השם של המקוה, ומקוה הוא בינה, ושם **אגלא** הוא השראת הדינין, כל הגבורות ממנו באו, ובינה מינה מתערין דינין, (זוהר אחרי דס"ה ע"א) וכשמביאין את הדין לעולם המחשבה נמתק בשרשו, כי נקרא עלמא דחירות אפילו עבד הבא שם נעשה בן חורין, כידוע, וממילא כשמביאין את השם **אגלא** לשם **אהיה** דההי"ן נמתק הדין בשרשו, ומשם **אגלא** נעשה שם **אלד,** נעשה ממנו הולדה ומהגבורה נעשה חסד, לכך יכוין את השם **אלד,** כי אלופ"ו של עולם נמשך על ידי הלמ"ד שהוא ג' אבות כל אחד כלול מעשר, ונמשך לדל"ת, פירוש למדרגות תחתונות, והבן:
 (ספר קטן, ובהוספות מוהרצ"א לס' סמו"ט אות מ"ו).
 
 
@@ -10870,8 +10870,8 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/20:5](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/20:5)
 
 
-ואחר כך ירחוץ, ויכוין באותיות שם ע"ב **יוד הי ויו ה"י כל אות ואות על שני ידיו, ותחלה יערה מים על יד ימין ויכוין באות י' פשוטה, ויערה על יד שמאל ויכוין גם כן כך, ואחר כך חוזר ומערה על יד ימין ויכוין באות <b>**ו המילוי, ואחר כך על יד שמאל כך, ואחר כך חוזר על יד ימין ויכוין באות **ד** המילוי, ואחר כך על יד שמאל כך, וכן על דרך זה כל שאר האותיות, **ה** פשוטה **י** המילוי וכן כולם, ונמצא מערה על כל יד עשר פעמים [בסירוגין], ואחר כך יערה על יד ימין עשר פעמים רצופים ויכוין עשר אותיות הנ"ל אות אחת בכל פעם, **י** פשוטה בפעם ראשון **ו** המילוי בפעם שני וכן שאר האותיות, ועל דרך זה יערה על יד שמאל גם כן עשרה פעמים רצופים, ויכוין גם כן כך, ואחר כך יאמר: **והיה הנשאר בציון והנותר בירושלים קדוש יאמר לו כל הכתוב לחיים בירושלים אם רחץ אדני את צאת בנות ציון ואת דמי ירושלים ידיח מקרבה ברוח משפט וברוח בער.** (ישעיהו ד׳:ד׳). ואחר כך יאמר זה (יומא דפ"ה ע"ב) אמר רבי עקיבא אשריכם ישראל לפני מי אתם מטהרין ומי מטהר אתכם אביכם שבשמים שנאמר (יחזקאל ל״ו:כ״ה) וזרקתי עליכם מים טהורים וטהרתם מכל טומאותיכם ומכל גלוליכם אטהר אתכם, ואומר (ירמיה י"ז) מקוה ישראל ה' מה מקוה מטהר את הטמאים אף הקדוש ברוך הוא מטהר את ישראל:
-(עד כאן נדפס מכתב קודש בראש ס' חסד לאברהם). כך צוה הרב מטשרנוביל זצל"ה שיאמר אחר יהי רצון שנכתב לעיל זו המימרא מגמרא ברכות דט"ו ע"א עם פירוש רש"י ז"ל, אמר רבי חייא בר אבא אמר ר' יוחנן כל הנפנה ונוטל ידיו ומניח תפלין וקורא קריאת שמע ומתפלל, מעלה עליו הכתוב כאילו בנה מזבח והקריב עליו קרבן, דכתיב (תהילים כ״ו:ו׳) ארחץ בנקיון כפי, אמר ליה רבא לא סבר לה מר כאילו טבל, דכתיב ארחץ בנקיון ולא כתיב ארחיץ כפי, ופירש רש"י, דכתיב ארחץ בנקיון משמע ארחץ כל הגוף ולא כתיב ארחיץ כפי, לדרשא אתי, לומר שמעלה עליו שכר רחיצת כפים כאילו טבל כל גופו עכ"ל: (כן הוסיף בס' קטן הנהגות ישרות, והעתקנו כך הכל ביחד בס' מנורת זהב פ' מצורע).</b>
+ואחר כך ירחוץ, ויכוין באותיות שם ע"ב **יוד הי ויו ה"י כל אות ואות על שני ידיו, ותחלה יערה מים על יד ימין ויכוין באות י' פשוטה, ויערה על יד שמאל ויכוין גם כן כך, ואחר כך חוזר ומערה על יד ימין ויכוין באות** ו המילוי, ואחר כך על יד שמאל כך, ואחר כך חוזר על יד ימין ויכוין באות **ד** המילוי, ואחר כך על יד שמאל כך, וכן על דרך זה כל שאר האותיות, **ה** פשוטה **י** המילוי וכן כולם, ונמצא מערה על כל יד עשר פעמים [בסירוגין], ואחר כך יערה על יד ימין עשר פעמים רצופים ויכוין עשר אותיות הנ"ל אות אחת בכל פעם, **י** פשוטה בפעם ראשון **ו** המילוי בפעם שני וכן שאר האותיות, ועל דרך זה יערה על יד שמאל גם כן עשרה פעמים רצופים, ויכוין גם כן כך, ואחר כך יאמר: **והיה הנשאר בציון והנותר בירושלים קדוש יאמר לו כל הכתוב לחיים בירושלים אם רחץ אדני את צאת בנות ציון ואת דמי ירושלים ידיח מקרבה ברוח משפט וברוח בער.** (ישעיהו ד׳:ד׳). ואחר כך יאמר זה (יומא דפ"ה ע"ב) אמר רבי עקיבא אשריכם ישראל לפני מי אתם מטהרין ומי מטהר אתכם אביכם שבשמים שנאמר (יחזקאל ל״ו:כ״ה) וזרקתי עליכם מים טהורים וטהרתם מכל טומאותיכם ומכל גלוליכם אטהר אתכם, ואומר (ירמיה י"ז) מקוה ישראל ה' מה מקוה מטהר את הטמאים אף הקדוש ברוך הוא מטהר את ישראל:
+(עד כאן נדפס מכתב קודש בראש ס' חסד לאברהם). כך צוה הרב מטשרנוביל זצל"ה שיאמר אחר יהי רצון שנכתב לעיל זו המימרא מגמרא ברכות דט"ו ע"א עם פירוש רש"י ז"ל, אמר רבי חייא בר אבא אמר ר' יוחנן כל הנפנה ונוטל ידיו ומניח תפלין וקורא קריאת שמע ומתפלל, מעלה עליו הכתוב כאילו בנה מזבח והקריב עליו קרבן, דכתיב (תהילים כ״ו:ו׳) ארחץ בנקיון כפי, אמר ליה רבא לא סבר לה מר כאילו טבל, דכתיב ארחץ בנקיון ולא כתיב ארחיץ כפי, ופירש רש"י, דכתיב ארחץ בנקיון משמע ארחץ כל הגוף ולא כתיב ארחיץ כפי, לדרשא אתי, לומר שמעלה עליו שכר רחיצת כפים כאילו טבל כל גופו עכ"ל: (כן הוסיף בס' קטן הנהגות ישרות, והעתקנו כך הכל ביחד בס' מנורת זהב פ' מצורע).
 
 
 ###### Ba'al Shem Tov, Yitro 21:1
@@ -10937,7 +10937,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:2](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:2)
 
 
-**הודו לה' כי טוב וגו'**. פירוש, שכבר נודע שאין לך שום דבר בעולם שלא יהיו בו ניצוצות קדושות רק שהם מתלבשים שם בסוד הגילגול, והן עצמן סוד של זיי"ן מלכים דמיתו, שהם צריכים תיקון על ידי מעשה התחתונים, ובערב שבת הם עולים מהתלבשות הקליפות, לגדר הקדושה. עד שבת העליון שהוא הבינה, כנודע שיש ג' שבתות **מלכות ת"ת בינה,** וזהו שאנו אומרים לניצוצות אלו, שבחו והודו להקדוש ברוך הוא שעושה לכם טובה כל כך, מכח עת רצון שיש בשבת, שהם חוזרים לאיתנם הראשון ר"ל לקדושה, שבשבת אית נייחא לכלהו. ובינה ותפארת אתיין לחקל תפוחין שהוא סוד ליל שבת, וזהו סוד **הודו** בגימטריא **אהי"ה** וכל אהי"ה הוא בכתר, וזהו סוד שאנו אומרים בשבת כתר יתנו לך וכו', **לה',** רומז בבינה שהוא מגדל הפורח באויר, **כי טוב** קאי על יסוד שנקרא טו"ב, שהוא מושך הטיפה למלכות שנקרא **עולם** מתפארת בעלה, וזהו סוד **כי לעולם חסדו** ר"ל **חסד ו'** חסד בגימטריא ע"ב שהוא הטיפה שיורדת דרך מעבר **ו'** שהוא תפארת והבן: **יאמרו גאולי ה' אשר גאלם מיד צר**. ר"ל אלו הנשמות המגולגלים כנזכר לעיל, שהיו כל ששת ימי המעשה בגלות כנ"ל, בסוד מיתה, ולית מיתה אלא גלותא, בספירות דקליפות, והשתא בא להם גאולה, וזהו סוד אשר גאלם מיד צר, שהוא הקליפה שנקרא יד צר בסוד מפני היד שנשתלחה במקדשך, עיין בכוונות, והשתא בא להם גאולה משם, וזהו אשר **גאלם**, גאלם בגימטריא ע"ד בסוד (ישעיהו כ״ו:ג׳-ד׳) בטחו בה' עדי עד, **ע"ד** בגימטריא **גאלם**, שהוא שם **אם גל,** והוא מעלה מן הקליפות שנקרא יד צר גימטריא **ש"ד** שאין בה יו"ד, והבן: וזהו סוד **ומארצות קבצם ממזרח וממערב וגו'.**ר"ל השתא בערב שבת בא להם גאולה וקיבוץ מארבע כנפות הארץ, מכח ד' שמות, ע"ב ס"ג מ"ה ב"ן, שסודם ממש ד' כנפות הארץ, ע"ב, מזרח שהוא אבא, ב"ן מערב שהוא ברתא בסוד (משלי ג׳:י״ט) ה' בחכמה יסד ארץ, ס"ג צפון שהוא בינה אימא, מ"ה דרום שהוא תפארת, בסוד (משלי שם) כונן שמים בתבונה, והבן, וזהו סוד **קבצ"ם** שהוא גימטריא ע"ב ס"ג מ"ה ב"ן, שהם ד' רוחות מזרח מערב צפון דרום, ובשבת יש להם גאולה והבן: **תעו במדבר בישימון דרך עיר מושב לא מצאו.**קאי על הניצוצות, שכל השבוע הם תעו מדרך הטוב שהוא הקדושה והם הולכים בדרך מדבר ושממה, בקליפות, ורמז **במדב"ר** בגימטריא **אברה"ם** שהוא בחינת חס"ד, נגד יום א' בשבוע, וכשבא יום א' בשבוע תיכף יש כח בקליפה לשלוט, והם בסוד כף הקלע, וכשבא שבת בא מנוחה לנדחי ישראל שהם הניצוצות, שנקראו נדחו ישראל שהם סוד טיפת ז"ל, נדחי גימטריא ע"ב והבן, מה שאין כן כל השבוע, עיר מושב לא מצאו, רק הם בסוד עלמא דחרובה, והבן, ובשבת עולים למקום מיושב וק"ל: **רעבים גם צמאים נפשם בהם תתעטף**. פירש בכאן סוד גדול ונורא, והוא, למה ברא הקדוש ברוך הוא עניני מאכל ומשתה שאדם תאב להם לאכול ולשתות, והטעם שהם ממש ניצוצי אדם הראשון שהם מתלבשים בדומם ובצומח ובחי ובמדבר, ויש להם חשק לדבק בקדושה, והן מעוררין מיין נוקבין, בסוד (זוה"ק פינחס דרמ"ז ע"ב) אין טיפה יורדת מלמעלה שאין טפיים עולים כנגדה מלמטה, וכל אכילה ושתיה שאדם אוכל ושותה הוא ממש חלק ניצוצות שלו, שהוא צריך לתקן, וזהו שאמר הכתוב רעבים גם צמאים, כשאדם רעב וצמא להם, למה זה, וזהו שאמר נפשם בהם תתעטף, בסוד גלות, בלבושים זרים, (בפ' וישב) ויחשבה לזונה כי כסתה פניה, ובאמת היא צדקה, והבן, וכל הדברים שהם משמשים לאדם הם ממש סוד הבנים שלו שהולכים בשביה והבן:
+**הודו לה' כי טוב וגו'**. פירוש, שכבר נודע שאין לך שום דבר בעולם שלא יהיו בו ניצוצות קדושות רק שהם מתלבשים שם בסוד הגילגול, והן עצמן סוד של זיי"ן מלכים דמיתו, שהם צריכים תיקון על ידי מעשה התחתונים, ובערב שבת הם עולים מהתלבשות הקליפות, לגדר הקדושה. עד שבת העליון שהוא הבינה, כנודע שיש ג' שבתות **מלכות ת"ת בינה,** וזהו שאנו אומרים לניצוצות אלו, שבחו והודו להקדוש ברוך הוא שעושה לכם טובה כל כך, מכח עת רצון שיש בשבת, שהם חוזרים לאיתנם הראשון ר"ל לקדושה, שבשבת אית נייחא לכלהו. ובינה ותפארת אתיין לחקל תפוחין שהוא סוד ליל שבת, וזהו סוד **הודו** בגימטריא **אהי"ה** וכל אהי"ה הוא בכתר, וזהו סוד שאנו אומרים בשבת כתר יתנו לך וכו', **לה',** רומז בבינה שהוא מגדל הפורח באויר, **כי טוב** קאי על יסוד שנקרא טו"ב, שהוא מושך הטיפה למלכות שנקרא **עולם** מתפארת בעלה, וזהו סוד **כי לעולם חסדו** ר"ל **חסד ו'** חסד בגימטריא ע"ב שהוא הטיפה שיורדת דרך מעבר **ו'** שהוא תפארת והבן: **יאמרו גאולי ה' אשר גאלם מיד צר**. ר"ל אלו הנשמות המגולגלים כנזכר לעיל, שהיו כל ששת ימי המעשה בגלות כנ"ל, בסוד מיתה, ולית מיתה אלא גלותא, בספירות דקליפות, והשתא בא להם גאולה, וזהו סוד אשר גאלם מיד צר, שהוא הקליפה שנקרא יד צר בסוד מפני היד שנשתלחה במקדשך, עיין בכוונות, והשתא בא להם גאולה משם, וזהו אשר **גאלם**, גאלם בגימטריא ע"ד בסוד (ישעיהו כ״ו:ג׳-ד׳) בטחו בה' עדי עד, **ע"ד** בגימטריא **גאלם**, שהוא שם **אם גל,** והוא מעלה מן הקליפות שנקרא יד צר גימטריא **ש"ד** שאין בה יו"ד, והבן: וזהו סוד **ומארצות קבצם ממזרח וממערב וגו'.** ר"ל השתא בערב שבת בא להם גאולה וקיבוץ מארבע כנפות הארץ, מכח ד' שמות, ע"ב ס"ג מ"ה ב"ן, שסודם ממש ד' כנפות הארץ, ע"ב, מזרח שהוא אבא, ב"ן מערב שהוא ברתא בסוד (משלי ג׳:י״ט) ה' בחכמה יסד ארץ, ס"ג צפון שהוא בינה אימא, מ"ה דרום שהוא תפארת, בסוד (משלי שם) כונן שמים בתבונה, והבן, וזהו סוד **קבצ"ם** שהוא גימטריא ע"ב ס"ג מ"ה ב"ן, שהם ד' רוחות מזרח מערב צפון דרום, ובשבת יש להם גאולה והבן: **תעו במדבר בישימון דרך עיר מושב לא מצאו.** קאי על הניצוצות, שכל השבוע הם תעו מדרך הטוב שהוא הקדושה והם הולכים בדרך מדבר ושממה, בקליפות, ורמז **במדב"ר** בגימטריא **אברה"ם** שהוא בחינת חס"ד, נגד יום א' בשבוע, וכשבא יום א' בשבוע תיכף יש כח בקליפה לשלוט, והם בסוד כף הקלע, וכשבא שבת בא מנוחה לנדחי ישראל שהם הניצוצות, שנקראו נדחו ישראל שהם סוד טיפת ז"ל, נדחי גימטריא ע"ב והבן, מה שאין כן כל השבוע, עיר מושב לא מצאו, רק הם בסוד עלמא דחרובה, והבן, ובשבת עולים למקום מיושב וק"ל: **רעבים גם צמאים נפשם בהם תתעטף**. פירש בכאן סוד גדול ונורא, והוא, למה ברא הקדוש ברוך הוא עניני מאכל ומשתה שאדם תאב להם לאכול ולשתות, והטעם שהם ממש ניצוצי אדם הראשון שהם מתלבשים בדומם ובצומח ובחי ובמדבר, ויש להם חשק לדבק בקדושה, והן מעוררין מיין נוקבין, בסוד (זוה"ק פינחס דרמ"ז ע"ב) אין טיפה יורדת מלמעלה שאין טפיים עולים כנגדה מלמטה, וכל אכילה ושתיה שאדם אוכל ושותה הוא ממש חלק ניצוצות שלו, שהוא צריך לתקן, וזהו שאמר הכתוב רעבים גם צמאים, כשאדם רעב וצמא להם, למה זה, וזהו שאמר נפשם בהם תתעטף, בסוד גלות, בלבושים זרים, (בפ' וישב) ויחשבה לזונה כי כסתה פניה, ובאמת היא צדקה, והבן, וכל הדברים שהם משמשים לאדם הם ממש סוד הבנים שלו שהולכים בשביה והבן:
 
 
 ###### Ba'al Shem Tov, Yitro 26:3
@@ -10945,7 +10945,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:3](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:3)
 
 
-**ויצעקו אל ה' בצר להם ממצוקותיהם יצילם.**ר"ל אלו ניצוצות צעקו לה', מכח שיש להם צער ופחד גדול בקליפה. וכשבא שבת קודש. נתהפך להם האבל ליום טוב. ואפלה לאור גדול. מצרה ממש שהוא דין. נעשה שמחה שהוא רחמים. שזהו ממש היפוך הדין לרחמים. והבן. וזה שאמר ממצוקותיהם ממש נעשה הצלה. וזהו **יצילם**. וזהו סוד (ירמיהו ל׳:ז׳) ועת צרה היא ליעקב וממנה יושע ממנו ממש נעשה ישועה. וזהו סוד (יומא דפ"ו ע"ב) זדונות נעשו לו כזכיות:
+**ויצעקו אל ה' בצר להם ממצוקותיהם יצילם.** ר"ל אלו ניצוצות צעקו לה', מכח שיש להם צער ופחד גדול בקליפה. וכשבא שבת קודש. נתהפך להם האבל ליום טוב. ואפלה לאור גדול. מצרה ממש שהוא דין. נעשה שמחה שהוא רחמים. שזהו ממש היפוך הדין לרחמים. והבן. וזה שאמר ממצוקותיהם ממש נעשה הצלה. וזהו **יצילם**. וזהו סוד (ירמיהו ל׳:ז׳) ועת צרה היא ליעקב וממנה יושע ממנו ממש נעשה ישועה. וזהו סוד (יומא דפ"ו ע"ב) זדונות נעשו לו כזכיות:
 
 
 ###### Ba'al Shem Tov, Yitro 26:4
@@ -10953,7 +10953,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:4](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:4)
 
 
-**וידריכם בדרך ישרה ללכת אל עיר מושב.**פירוש, שהצדיקים מכח תפלתם ידריכום להניצוצות הקדושות האלו, שהיו כל השבוע בחולשה גדולה. ובצרה גדולה. ואין להם כח לילך בעצמם. רק צריך להוליך אותן. וזהו שאמר ללכת אל עיר מושב. שרומז לבינה שנקרא עיר מושב בסוד שאמרו חכמינו ז"ל (בפסחים ד"ג ע"א) ובאשה קראו מושב. והבן. מה שאין כן כל השבוע לא היה להם מושב כנ"ל. עיר מושב לא מצאו:
+**וידריכם בדרך ישרה ללכת אל עיר מושב.** פירוש, שהצדיקים מכח תפלתם ידריכום להניצוצות הקדושות האלו, שהיו כל השבוע בחולשה גדולה. ובצרה גדולה. ואין להם כח לילך בעצמם. רק צריך להוליך אותן. וזהו שאמר ללכת אל עיר מושב. שרומז לבינה שנקרא עיר מושב בסוד שאמרו חכמינו ז"ל (בפסחים ד"ג ע"א) ובאשה קראו מושב. והבן. מה שאין כן כל השבוע לא היה להם מושב כנ"ל. עיר מושב לא מצאו:
 
 
 ###### Ba'al Shem Tov, Yitro 26:5
@@ -10961,7 +10961,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:5](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:5)
 
 
-**יודו לה' חסדו וגו'.**ר"ל אנו אומרים לניצוצות אלו שישבחו לה'. על החסד שעשה עמהם. שהם ממש בני אדם יושבי חושך וצלמות. שאדם הראשון היה מוליד ק"ל שנה רוחין ושדין. ואנו צריכים לתקנן. ולהכין אותם. ולהעלותם למעלה. מעולם לעולם עד אין סוף ברוך הוא. כנודע מעליות שבת. שאנו ממשיכין בתפלת מנחה מהמאציל לאצילות ומאצילות לבריאה ומבריאה ליצירה. ומיצירה לעשייה. ואחר כך אנו מעלים עשייה ליצירה ויצירה לבריאה ובריאה לאצילות ואצילות להמאציל. ורמז יודו לה' חסדו **יודו** בגימטריא **הוי"ה** נגד אצילות שעולה להמאציל. וע"ב שהוא חכמה מעלה לס"ג שהוא בינה:
+**יודו לה' חסדו וגו'.** ר"ל אנו אומרים לניצוצות אלו שישבחו לה'. על החסד שעשה עמהם. שהם ממש בני אדם יושבי חושך וצלמות. שאדם הראשון היה מוליד ק"ל שנה רוחין ושדין. ואנו צריכים לתקנן. ולהכין אותם. ולהעלותם למעלה. מעולם לעולם עד אין סוף ברוך הוא. כנודע מעליות שבת. שאנו ממשיכין בתפלת מנחה מהמאציל לאצילות ומאצילות לבריאה ומבריאה ליצירה. ומיצירה לעשייה. ואחר כך אנו מעלים עשייה ליצירה ויצירה לבריאה ובריאה לאצילות ואצילות להמאציל. ורמז יודו לה' חסדו **יודו** בגימטריא **הוי"ה** נגד אצילות שעולה להמאציל. וע"ב שהוא חכמה מעלה לס"ג שהוא בינה:
 
 
 ###### Ba'al Shem Tov, Yitro 26:6
@@ -10977,7 +10977,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:7](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:7)
 
 
-**כ'י ה'שביע נ'פש שוקקה ונפש רעבה מלא טוב**. פירוש, עכשיו השביע הקדוש ברוך הוא למלכות שנקראת נפש שרגליה יורדת מות כל השבוע ללקוט שם הניצוצות. והיא עם הניצוצות היו רעבים כל השבוע. והשתא יורדת בחינת חסד שהוא סוד כהן הנרמז בר"ת של פסוק זה. ועל ידי זה נסתלקים ונכרתים הקליפות שהם סוד מלשינים על בני אדם הראשון, בסוד ולמלשינים אל תהי תקוה. ת"ק ו"ה. כנודע מכוונות האר"י ז"ל. ומלה זו רומז על ת"ק אברים של זכר ונקבה. רמ"ח ורנ"ב בגימטריא ת"ק. הכוונה לזכר רמ"ח ורנ"ב לנקבה שהם בגימטריא ת"ק. שהם בעצמם **וה.** וזהו רמז **שוקק"ה** בגימטריא **תקו"ה.** ונפש שהוא מלכות רעבה. ר"ל הארה של זר"ע קודש שירדה בה [**זרע** בגימטריא **רעבה**] מן יסוד שנקרא טוב. וזהו שאמר מלא טוב והבן. והשתא בליל שבת שהוא עיקר כנודע בסוד וינוחו בה ובסוד אתה קידשת. ונאסר היא לחיצונים: **יושבי חושך וצלמות אסירי עני וברזל**. קאי הכל על ניצוצות שהיא מלקטת כל ימי השבוע. וכל זה. **כי המרו אמרי אל ועצת עליון נאצו ויכנע בעמל לבם כשלו ואין עוזר.**קאי על אדם וחוה. שהקדוש ברוך הוא צוה להם שלא יאכלו מעץ הדעת טוב ורע. ובסוד נדב ואביהו (בפ' שמיני) אשר **לא** ציוה אותם. ר"ל הציווי היה במלת לא. וזהו סוד כי המרו אמרי א"ל הוא אותיות ל"א. ועצת עליון נאצו. שגרמו חורבן העולמות כנודע. ובשביל זה הכניע ה' את לבם. וזהו ויכנע בעמל לבם שהוא מלכות. ונכשלו בצרה בקליפה. ואין להם עוזר כל ימי השבוע. והבן: **ויזעקו אל ה'**. ר"ל מכח התשובה וחרטה שיש להם. כי הרשעים מלאים חרטות. וה' הצילם ויושיעם מהיסורין שיש להם. שהוא סוד מאיו"ב נעשה אוי"ב. ר"ל מקדושה נתהוו הם שהם סוד הקליפות. ובשבת הם ניתקנים. וברמז ר"ת **איו"ב.** ר"ל **ו**יזעקו הוא **"ו' "אל** הוא **"א**. הו"**י**ה הוא **"י**. **"ב**צר הוא **"ב** הוא אותיות איו"ב והבן: **יוציאם מחושך וצלמות ומוסרותיהם ינתק.**שהם חבלים דקליפה ינתק כנ"ל. והבן: וכאן אמר זיי"ן פסוקים נגד חג"ת נהי"ם. **כי השביע**וגו' נגד חסד.
+**כ'י ה'שביע נ'פש שוקקה ונפש רעבה מלא טוב**. פירוש, עכשיו השביע הקדוש ברוך הוא למלכות שנקראת נפש שרגליה יורדת מות כל השבוע ללקוט שם הניצוצות. והיא עם הניצוצות היו רעבים כל השבוע. והשתא יורדת בחינת חסד שהוא סוד כהן הנרמז בר"ת של פסוק זה. ועל ידי זה נסתלקים ונכרתים הקליפות שהם סוד מלשינים על בני אדם הראשון, בסוד ולמלשינים אל תהי תקוה. ת"ק ו"ה. כנודע מכוונות האר"י ז"ל. ומלה זו רומז על ת"ק אברים של זכר ונקבה. רמ"ח ורנ"ב בגימטריא ת"ק. הכוונה לזכר רמ"ח ורנ"ב לנקבה שהם בגימטריא ת"ק. שהם בעצמם **וה.** וזהו רמז **שוקק"ה** בגימטריא **תקו"ה.** ונפש שהוא מלכות רעבה. ר"ל הארה של זר"ע קודש שירדה בה [**זרע** בגימטריא **רעבה**] מן יסוד שנקרא טוב. וזהו שאמר מלא טוב והבן. והשתא בליל שבת שהוא עיקר כנודע בסוד וינוחו בה ובסוד אתה קידשת. ונאסר היא לחיצונים: **יושבי חושך וצלמות אסירי עני וברזל**. קאי הכל על ניצוצות שהיא מלקטת כל ימי השבוע. וכל זה. **כי המרו אמרי אל ועצת עליון נאצו ויכנע בעמל לבם כשלו ואין עוזר.** קאי על אדם וחוה. שהקדוש ברוך הוא צוה להם שלא יאכלו מעץ הדעת טוב ורע. ובסוד נדב ואביהו (בפ' שמיני) אשר **לא** ציוה אותם. ר"ל הציווי היה במלת לא. וזהו סוד כי המרו אמרי א"ל הוא אותיות ל"א. ועצת עליון נאצו. שגרמו חורבן העולמות כנודע. ובשביל זה הכניע ה' את לבם. וזהו ויכנע בעמל לבם שהוא מלכות. ונכשלו בצרה בקליפה. ואין להם עוזר כל ימי השבוע. והבן: **ויזעקו אל ה'**. ר"ל מכח התשובה וחרטה שיש להם. כי הרשעים מלאים חרטות. וה' הצילם ויושיעם מהיסורין שיש להם. שהוא סוד מאיו"ב נעשה אוי"ב. ר"ל מקדושה נתהוו הם שהם סוד הקליפות. ובשבת הם ניתקנים. וברמז ר"ת **איו"ב.** ר"ל **ו**יזעקו הוא **"ו' "אל** הוא **"א**. הו"**י**ה הוא **"י**. **"ב**צר הוא **"ב** הוא אותיות איו"ב והבן: **יוציאם מחושך וצלמות ומוסרותיהם ינתק.** שהם חבלים דקליפה ינתק כנ"ל. והבן: וכאן אמר זיי"ן פסוקים נגד חג"ת נהי"ם. **כי השביע** וגו' נגד חסד.
 
 
 ###### Ba'al Shem Tov, Yitro 26:8
@@ -10985,7 +10985,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:8](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:8)
 
 
-**יושבי חושך**וגו' נגד גבורה. **כי המרו וגו'**נגד תפארת. שזה חטא אדם הראשון שכפר בתפארת. ויכנע בעמל לבם וגו' כנגד נצח. ששם הקליפות נכנעים שאין להם יניקה שם כנ"ל. **ויזעקו** כנגד הוד. ששם עיקר יניקה שלהם כנ"ל. **יוציאם** כנגד יסוד. **יודו לה' חסדו** נגד מלכות ונזכר פעם שנית מלת **יודו** שהוא בגימטריא הוי"ה דס"ג והבן:
+**יושבי חושך** וגו' נגד גבורה. **כי המרו וגו'** נגד תפארת. שזה חטא אדם הראשון שכפר בתפארת. ויכנע בעמל לבם וגו' כנגד נצח. ששם הקליפות נכנעים שאין להם יניקה שם כנ"ל. **ויזעקו** כנגד הוד. ששם עיקר יניקה שלהם כנ"ל. **יוציאם** כנגד יסוד. **יודו לה' חסדו** נגד מלכות ונזכר פעם שנית מלת **יודו** שהוא בגימטריא הוי"ה דס"ג והבן:
 
 
 ###### Ba'al Shem Tov, Yitro 26:9
@@ -10993,7 +10993,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:9](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:9)
 
 
-**כי שבר דלתות נחשת וגו'.**ר"ל יסוד דנוקבא דקליפה. נקרא בורות נשברים. ושני דלתות לה וצירים. מיסוד דנוקבא שנקרא נחשת וברזל שיבר. ולמה, לזה אמר **ובריחי ברזל גדע**. ר"ל שאל אחר. שהוא דכר הנקרא ברזל אסתרס ואין לו בחינת דעת. שהוא סוד בריח [נ"א ברית] בין חכמה ובינה. והקדוש ברוך הוא מסרסו כדי שלא לטשטשא עלמא. ובשביל זה הם משבחים להקדוש ברוך הוא שעשה טובה זו. והבן: **אוילים וגו'**. הם ניצוצות אלו. שהם סוד הרשעים הנוטים מדרך הטובה. שהוא התורה דרכיה דרכי נועם ואדם הראשון כפר בתורה כמו שאמרו חכמינו ז"ל (סנהדין דל"ח ע"ב) וזהו שאמר ומעונותיהם יתענו שכל מיני חולאים שיש להם כל ימי השבוע הם באים ממש מסוד התורה בסוד מה שאמרו חכמינו ז"ל (יומא דע"ב ע"ב) זכה נעשה לו סם חיים לא זכה נעשה לו סם מות. וזהו ממש **פשעם**שאין מלאך המות ממית אלא החטא ממית. ובאמת טוב ה' לכל. רק המקבל הוא רע. ושם נתהפך לסם המות ר"ל:
+**כי שבר דלתות נחשת וגו'.** ר"ל יסוד דנוקבא דקליפה. נקרא בורות נשברים. ושני דלתות לה וצירים. מיסוד דנוקבא שנקרא נחשת וברזל שיבר. ולמה, לזה אמר **ובריחי ברזל גדע**. ר"ל שאל אחר. שהוא דכר הנקרא ברזל אסתרס ואין לו בחינת דעת. שהוא סוד בריח [נ"א ברית] בין חכמה ובינה. והקדוש ברוך הוא מסרסו כדי שלא לטשטשא עלמא. ובשביל זה הם משבחים להקדוש ברוך הוא שעשה טובה זו. והבן: **אוילים וגו'**. הם ניצוצות אלו. שהם סוד הרשעים הנוטים מדרך הטובה. שהוא התורה דרכיה דרכי נועם ואדם הראשון כפר בתורה כמו שאמרו חכמינו ז"ל (סנהדין דל"ח ע"ב) וזהו שאמר ומעונותיהם יתענו שכל מיני חולאים שיש להם כל ימי השבוע הם באים ממש מסוד התורה בסוד מה שאמרו חכמינו ז"ל (יומא דע"ב ע"ב) זכה נעשה לו סם חיים לא זכה נעשה לו סם מות. וזהו ממש **פשעם** שאין מלאך המות ממית אלא החטא ממית. ובאמת טוב ה' לכל. רק המקבל הוא רע. ושם נתהפך לסם המות ר"ל:
 
 
 ###### Ba'al Shem Tov, Yitro 26:10
@@ -11001,7 +11001,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:10](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:10)
 
 
-**כל אוכל תתעב נפשם.**קאי על התורה שנקרא אוכל. ע"ד שאמר הכתוב (משלי ט׳:ה׳) לכו לחמו בלחמי היינו בלחמי של תורה. והיא בעצמה תתעב נפשם. כמו החולה שכל מה שנותנים לו הוא מתעב. ואומר לרע טוב ולטוב רע. שמים מר למתוק ומתוק למר. מכח שהאדם נוטה לקליפה נעשה לו ממתיקות התורה מר. סם המות. וזהו שאמר ויגיעו עד שערי מות ותחלואים מכח החטאים הנ"ל. רק בשבת שולח הקדוש ברוך הוא דברו שהוא סם חיים. וכל זה על ידי שהם מתחרטים שם בקליפה. ויפקח הקדוש ברוך הוא להם עינים. בסוד מה שאמרו חכמינו ז"ל (יומא ל"ח ע"ב) הבא לטהר מסייעין אותו. ואז הוא רואה שהתורה היא אמת ואין בה נפתל ועיקש. רק לגבי חייביא איהי אשתני. ובאמת אני ה' לא שניתי. וזהו שאמר וימלט משחיתותם פי' משחיתותם ממש נעשה המלטה להם כנ"ל. שזדונות נעשו להם כזכיות. ויגלה להם נהורא מגו חשוכא ממש. וזהו סוד (בפ' לך) ואת הנפש אשד עשו בחרן. ר"ל שנתגיירו ונעשו מרע נפש טוב. כך ניצוצות אלו הם בסוד גרים. והם נתרפאו מהחולאים. ונעשה משחיתותם שהם סוד שחיתת ז"ל. נעשה מהם המלטה. ונעשה מהם בני אל חי:
+**כל אוכל תתעב נפשם.** קאי על התורה שנקרא אוכל. ע"ד שאמר הכתוב (משלי ט׳:ה׳) לכו לחמו בלחמי היינו בלחמי של תורה. והיא בעצמה תתעב נפשם. כמו החולה שכל מה שנותנים לו הוא מתעב. ואומר לרע טוב ולטוב רע. שמים מר למתוק ומתוק למר. מכח שהאדם נוטה לקליפה נעשה לו ממתיקות התורה מר. סם המות. וזהו שאמר ויגיעו עד שערי מות ותחלואים מכח החטאים הנ"ל. רק בשבת שולח הקדוש ברוך הוא דברו שהוא סם חיים. וכל זה על ידי שהם מתחרטים שם בקליפה. ויפקח הקדוש ברוך הוא להם עינים. בסוד מה שאמרו חכמינו ז"ל (יומא ל"ח ע"ב) הבא לטהר מסייעין אותו. ואז הוא רואה שהתורה היא אמת ואין בה נפתל ועיקש. רק לגבי חייביא איהי אשתני. ובאמת אני ה' לא שניתי. וזהו שאמר וימלט משחיתותם פי' משחיתותם ממש נעשה המלטה להם כנ"ל. שזדונות נעשו להם כזכיות. ויגלה להם נהורא מגו חשוכא ממש. וזהו סוד (בפ' לך) ואת הנפש אשד עשו בחרן. ר"ל שנתגיירו ונעשו מרע נפש טוב. כך ניצוצות אלו הם בסוד גרים. והם נתרפאו מהחולאים. ונעשה משחיתותם שהם סוד שחיתת ז"ל. נעשה מהם המלטה. ונעשה מהם בני אל חי:
 
 
 ###### Ba'al Shem Tov, Yitro 26:11
@@ -11017,7 +11017,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:12](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:12)
 
 
-**ויזבחו זבחי תודה**פירוש והם יזבחו זבחי תודה על שחזרו לאיתנם הראשון. **ויספרו מעשיו** של הקדוש ברוך הוא **ברנה**. שהם זכו לתיקון. כנודע שהקליפה נתהווה מהקדושה. וצריך לתקן אותה:
+**ויזבחו זבחי תודה** פירוש והם יזבחו זבחי תודה על שחזרו לאיתנם הראשון. **ויספרו מעשיו** של הקדוש ברוך הוא **ברנה**. שהם זכו לתיקון. כנודע שהקליפה נתהווה מהקדושה. וצריך לתקן אותה:
 
 
 ###### Ba'al Shem Tov, Yitro 26:13
@@ -11025,7 +11025,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:13](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:13)
 
 
-**יורדי הים באניות וגו'.**ר"ל לפעמים יורדת נשמה גדולה ממקום רמה ונשגבה אל מקום הקליפות. והקליפות הם משמחין את עצמן בשמחת הנשמה שירדה ביניהם. וזהו יורדי הים באניות. קאי על הנשמה שירדה בים הקליפות. כמבואר בסבא דפ' משפטים ע"ש (דף צ"ה ע"ב) אבל הקליפות אינם יודעים שמלאכתם **במים רבים**. פירוש שפועלים נשמות קדושות אלו בירידתם במים רבים. ומעלים נשמות מאת הקליפות [נ"א ומכלים הנשמות אלו את הקליפות] ומשם עולים למקומם. וזהו סוד הכתוב (שמואל א ב׳:ו׳) מוריד שאול ויעל. פירוש. נשמה יורדת לשאול. ויעל כשפועלים מלאכתן. ונרמז בר"ת עושי מלאכה ר"ת **עם** כי חלק ה' עמו. אל תקרי עַמּוֹ אלא עִמּוֹ בחיריק. אבל הנשמה שאינה כל כך ממקום הרם. תפול עליה אימתה ופחד בהוריד השם יתברך אותה לקליפות. מה שאין כן נשמה שהיא ממדרגה רמה ונשגבה. מורא לא יעלה על ראשה. וכל זה הוא בירידתה. אבל בעלייתה בסוד ירידה לצורך עלייה. הוא בסוד אור חוזר. היא מעלה ניצוצות הרבה. בסוד (פ' בלק) הנה עם יצא ממצרים ונרמז בר"ת למפרע **"במים "רבים** אותיות **רב** והבן:
+**יורדי הים באניות וגו'.** ר"ל לפעמים יורדת נשמה גדולה ממקום רמה ונשגבה אל מקום הקליפות. והקליפות הם משמחין את עצמן בשמחת הנשמה שירדה ביניהם. וזהו יורדי הים באניות. קאי על הנשמה שירדה בים הקליפות. כמבואר בסבא דפ' משפטים ע"ש (דף צ"ה ע"ב) אבל הקליפות אינם יודעים שמלאכתם **במים רבים**. פירוש שפועלים נשמות קדושות אלו בירידתם במים רבים. ומעלים נשמות מאת הקליפות [נ"א ומכלים הנשמות אלו את הקליפות] ומשם עולים למקומם. וזהו סוד הכתוב (שמואל א ב׳:ו׳) מוריד שאול ויעל. פירוש. נשמה יורדת לשאול. ויעל כשפועלים מלאכתן. ונרמז בר"ת עושי מלאכה ר"ת **עם** כי חלק ה' עמו. אל תקרי עַמּוֹ אלא עִמּוֹ בחיריק. אבל הנשמה שאינה כל כך ממקום הרם. תפול עליה אימתה ופחד בהוריד השם יתברך אותה לקליפות. מה שאין כן נשמה שהיא ממדרגה רמה ונשגבה. מורא לא יעלה על ראשה. וכל זה הוא בירידתה. אבל בעלייתה בסוד ירידה לצורך עלייה. הוא בסוד אור חוזר. היא מעלה ניצוצות הרבה. בסוד (פ' בלק) הנה עם יצא ממצרים ונרמז בר"ת למפרע **"במים "רבים** אותיות **רב** והבן:
 
 
 "'Those who go down to the sea in ships' (Psalm 107:23) etc. — this means: sometimes a great soul descends from a high and exalted place into the realm of the kelipot. And the kelipot rejoice over the soul that has descended among them. This is [the meaning of] 'those who go down to the sea in ships' — it refers to the soul that has descended into the sea of the kelipot, as is explained in the Sava of Parashat Mishpatim, see there (folio 95b). But the kelipot do not know that 'their work is in great waters' — meaning that these holy souls accomplish their work through their descent into the great waters: they raise up souls from the kelipot [variant reading: and these souls destroy/consume the kelipot], and from there they ascend to their place. This is the secret of the verse (I Samuel 2:6): 'He brings down to Sheol and raises up.' That is: the soul descends to Sheol, and 'raises up' — when they accomplish their work. And this is hinted at in the initial letters of 'those who do their work' (osei melakhah) — [whose] initial letters [together with the phrase] 'for the portion of God is His people' (ki chelek Hashem ammo): do not read ammo [with a kamatz — 'His people'] but immo [with a chirik — 'with Him']. But a soul that is not from such an exalted place — dread and fear will fall upon it when the Holy One blessed be He brings it down to the kelipot. This is not the case with a soul that is from a high and exalted level — no fear rises upon its head. And all of this is during its descent. But during its ascent — in the secret of 'descent for the sake of ascent' — it is in the secret of ohr chozer (returning light). It raises up many sparks, in the secret of (Parashat Balak): 'Behold, a people that came out of Egypt' — and this is hinted at in the reversed initial letters of 'in great waters' (be-mayim rabbim) — the letters [in reverse spell] rav [רב — 'great/master']. Understand this."
@@ -11036,8 +11036,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:14](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:14)
 
 
-**המה ראו מעשי ה' וגו'. כלומר אלו הנשמות שיורדין ונופלין בעומקא דתהומא רבה ועל ידי זה המה ראו מעשי ה' בעלייתם. <b>ונפלאותיו במצולה**. שעל ידי נפילתם במצולה מכירים הם נפלאותיו. והבן: **ויאמר ויעמד רוח סערה**. ר"ל נשמות אלו שירדו שם. הם יעמדו נשמות העשוקים האחרים שהם בסערה: **ותרומם גליו**. אלו נשמות שגולים שם בקליפה. וזהו שאמר **יעלו שמים ירדו תהומות**. ר"ל מכח שהם רוצים לעלות למקום גבוה לשמים. שהוא הקדושה. מכח זה ירדו תהומות בקליפה. וירידה זו היא לצורך העלייה לתקן שורש שלהם. וזהו שאמר נפשם **נפשם**ממש **ברעה תתמוגג**לשון תמס והמסה. לגודל רעת הפחד. וזהו סוד גלות השכינה כל ששת ימי השבוע. וזהו סוד עקבות משיחא אשר אמרו ז"ל כי כאשר תכלה ללקוט הנשמות אלו שבעקביים של אותה המרכבה טמאה שהוא סוף גוף המרכבה טמאה. אז יבא משיח ואז יבולע המות לנצח שתתבטל הקליפה ההיא אחר שנתרוקנה מהקדושה. ואז. **יחוגו וינועו כשיכור וכל חכמתם תתבלע**. ר"ל שהקליפה בעצמה תודה שאין בה שום כח וממשות, כי חכמתם תתבלע לשון (ישעיהו כ״ה:ח׳) בלע המות לנצח. והבן. וזהו שאמר:
-</b>
+**המה ראו מעשי ה' וגו'. כלומר אלו הנשמות שיורדין ונופלין בעומקא דתהומא רבה ועל ידי זה המה ראו מעשי ה' בעלייתם. ונפלאותיו במצולה**. שעל ידי נפילתם במצולה מכירים הם נפלאותיו. והבן: **ויאמר ויעמד רוח סערה**. ר"ל נשמות אלו שירדו שם. הם יעמדו נשמות העשוקים האחרים שהם בסערה: **ותרומם גליו**. אלו נשמות שגולים שם בקליפה. וזהו שאמר **יעלו שמים ירדו תהומות**. ר"ל מכח שהם רוצים לעלות למקום גבוה לשמים. שהוא הקדושה. מכח זה ירדו תהומות בקליפה. וירידה זו היא לצורך העלייה לתקן שורש שלהם. וזהו שאמר נפשם **נפשם** ממש **ברעה תתמוגג** לשון תמס והמסה. לגודל רעת הפחד. וזהו סוד גלות השכינה כל ששת ימי השבוע. וזהו סוד עקבות משיחא אשר אמרו ז"ל כי כאשר תכלה ללקוט הנשמות אלו שבעקביים של אותה המרכבה טמאה שהוא סוף גוף המרכבה טמאה. אז יבא משיח ואז יבולע המות לנצח שתתבטל הקליפה ההיא אחר שנתרוקנה מהקדושה. ואז. **יחוגו וינועו כשיכור וכל חכמתם תתבלע**. ר"ל שהקליפה בעצמה תודה שאין בה שום כח וממשות, כי חכמתם תתבלע לשון (ישעיהו כ״ה:ח׳) בלע המות לנצח. והבן. וזהו שאמר:
 
 
 ###### Ba'al Shem Tov, Yitro 26:15
@@ -11053,8 +11052,7 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:16](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:16)
 
 
-ואמר כאן עשרה פסוקים נגד עשר ספירות דב"ן כנזכר לעיל. ואמר כאן פעם ד' מלת **יוד"ו** שהוא בגימטריא **הוי"ה** דב"ן שהוא עשרה הכף: **וירוממוהו בקהל עם.**מחוייבים אלו הניצוצות להודות ולרומם לה' בקהל עם. והוא י' אנשים נקרא קהל. נגד עשרה ספירות הנ"ל שהם קהל עם: **ובמושב זקנים. שהם אבא ואמא שנקראו זקנים <b>יהללוהו**. והבן:
-</b>
+ואמר כאן עשרה פסוקים נגד עשר ספירות דב"ן כנזכר לעיל. ואמר כאן פעם ד' מלת **יוד"ו** שהוא בגימטריא **הוי"ה** דב"ן שהוא עשרה הכף: **וירוממוהו בקהל עם.** מחוייבים אלו הניצוצות להודות ולרומם לה' בקהל עם. והוא י' אנשים נקרא קהל. נגד עשרה ספירות הנ"ל שהם קהל עם: **ובמושב זקנים. שהם אבא ואמא שנקראו זקנים יהללוהו**. והבן:
 
 
 ###### Ba'al Shem Tov, Yitro 26:17
@@ -11062,8 +11060,8 @@ On the eve of Shabbos, during the Mincha and Kabbalas Shabbos prayers, a person 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:17](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/26:17)
 
 
-**יאמרו**אלו הניצוצות להקדוש ברוך הוא. **ישם נהרות למדבר**. ישם הקדוש ברוך הוא השתא בשבת. נהרות דקליפה למדבר. שאין להם שום יניקה מהחסדים. לפי שקליפת נגה עולה השתא לקדושה. שהוא מחיה אותם כל השבוע בחסדים שהם גונבים למעלה. בסוד (משלי ט׳:י״ז) מים גנובים ימתקו. מכל אלו החסדים שקליפת נגה גונב. מזה ימתקו. ויש לכל הקליפות חיות ומיתוק. והשתא שקליפת נגה עולה לקדושה נשארו כל הקליפות בלי הארה וזה שאמר **ומוצאי מים לצמאון.**ר"ל השתא הקליפות צמאים מחמת חסרון מים. והבן: **ארץ פרי למלחה**. ר"ל מלכות דקליפה שנקרא ארץ. המוציא כל ימי השבוע פירות וניצוצות קדושות. והשתא אין בה שום ניצוצות כמו ארץ שחופרין בה מלח. כך הוא השתא. דאפילו חייביא דגיהנם נייחין בה. וזהו סוד (בפ' ויקרא) על כל קרבנך תקריב מלח. כדי להתיש כח הקליפה ולסמא אותה בסוד (חולין דק"ה ע"ב) מלח סדומית המסמא את העינים. והבן. וזהו שאמר **מרעת יושבי בה.**ר"ל שכל השבוע היו שם הניצוצות שהם בסוד רע, ור"ת של "**א**רץ "**פ**רי **"ל**מלחה **אפל** תמורת **אלף** דקדושה. והבן: **ישם מדבר לאגם מים. ר"ל יש כח ביד הקדוש ברוך הוא לעשות מקום חרב ויבש שהם הקליפות שהם עלמא דחרובא. כמדבר. שיהיה בהם <b>אגם מים** ונהרות מכח הנשמות שיורדות לשם. וזהו שאמר **וארץ ציה למוצאי מים, שיצא משם אחר כך כל כח הקדושה שנקרא מים. ור"ת <b>"צ**יה "**ל**מוצאי "**מ**ים הוא ר"ת **צל"ם** שאז עולים לצלם אלהים דקדושה. והבן: **ויושב בם רעבים. ר"ל אלו הניצוצות שהיו שם רעבים מבלי קדושה. ואחר כך <b>ויכוננו עיר מושב**עיר זו ממש. שהיו רעבים שיהיה להם מושב מיושב בכל טוב בעלותם לקדושה כנ"ל: **ויזרעו שדות וגו'**. **ויברכם**אלו הניצוצות **וירבו מאוד.**ר"ל מה שהיה מקודם בסוד המות הנקרא **מאוד.** שהוא אסתרס. ובשבת ניתקנו כנ"ל: **ובהמתם לא ימעיט**. ר"ל שזה קאי על מלכות דעשיה שבעשיה. שרגליה יורדת מות אין בה משכלה שהוא נפל. בסוד (פ' בראשית) הנפילים היו בארץ, רק שניתקן הכל בקדושה: **וימעטו וישוחו מעוצר רעה ויגון.**וימעטו לקליפות וישוחו להם עד עפר, והבן: **שופך בוז על נדיבים. כמבואר סוד הפסוק (תהילים קי״ט:קס״א) <b>שרים רדפוני חנם** ר"ת **חרש** שהקליפות נעשים חרשים בזמן שיורד שפע שהוא סוד **מים** שנרמז בס"ת. וסימן **חרש** נוטריקון חמישי רביעי שלישי ונשאר שני ששי שביעי שסימן **בוז** ובא"ת ב"ש הוא **שפע,** וזהו שופך בוז על נדיבים, ר"ל כשיורד השפע נעשים הנדיבים שהם הקליפות חרשים, ור"ת **שופך 'בוז 'על** הוא ר"ת **שבע** בסוד (משלי כ״ד:ט״ז) כי שבע יפול צדיק וקם וגו' כי שבע שהוא שבת, שם יפול צדיק וקום, צדיק שהוא יסוד, ומלת יפול לשון ינוח, בסוד (תהילים צ״א:ז׳) יפול מצדך אלף, וקם, בסוד (פ' לך) והקימותי את בריתי בהקמת ברית, כשזה קם, כשיסוד הנקרא זה דקדושה, קם, זה שהוא יסוד דקליפה נופל בסוד אבר מת. **ויתעם בתהו לא דרך.**קאי על הקליפות שהוא מתעה אותם, והם מסתלקים מיסוד דקדושה ששם אחיזתן, בסוד (תהילים ג׳:ב׳) רבים קמים עלי, ובסוד (פ' ויצא) והאבן גדולה על פי הבאר, וזהו שאמר **לא דרך** שבשבת הם אינם עומדים על יסוד שנקרא (משלי ל׳:י״ט) דרך גבר בעלמה: **וישגב אביון מעוני.**שהוא יסוד דקדושה, והבן. **וישם כצאן משפחות.**אותיות שאחר **צאן** הם **קב"ס** ובא"ת ב"ש הוא **חרש,** והבן סוד עליות ראש חודש, אחר רא"ש הוא אותיות שבת, והבן: **יראו ישרים**הם הניצוצות קדושות. **וישמחו**בעלייתן לקדושה. **וכל עולה**הוא הקליפה **קפצה פיה**: **מי חכם וישמר אלה.**מובן מהשאר. עד כאן פירוש על הודו ממוהר"ר ישראל בעל השם זצוק"ל דק"ק מעזיבוז:
-(ספר קטן וס' רמזי ישראל, וס' תהלות שבת).</b></b></b></b>
+**יאמרו** אלו הניצוצות להקדוש ברוך הוא. **ישם נהרות למדבר**. ישם הקדוש ברוך הוא השתא בשבת. נהרות דקליפה למדבר. שאין להם שום יניקה מהחסדים. לפי שקליפת נגה עולה השתא לקדושה. שהוא מחיה אותם כל השבוע בחסדים שהם גונבים למעלה. בסוד (משלי ט׳:י״ז) מים גנובים ימתקו. מכל אלו החסדים שקליפת נגה גונב. מזה ימתקו. ויש לכל הקליפות חיות ומיתוק. והשתא שקליפת נגה עולה לקדושה נשארו כל הקליפות בלי הארה וזה שאמר **ומוצאי מים לצמאון.** ר"ל השתא הקליפות צמאים מחמת חסרון מים. והבן: **ארץ פרי למלחה**. ר"ל מלכות דקליפה שנקרא ארץ. המוציא כל ימי השבוע פירות וניצוצות קדושות. והשתא אין בה שום ניצוצות כמו ארץ שחופרין בה מלח. כך הוא השתא. דאפילו חייביא דגיהנם נייחין בה. וזהו סוד (בפ' ויקרא) על כל קרבנך תקריב מלח. כדי להתיש כח הקליפה ולסמא אותה בסוד (חולין דק"ה ע"ב) מלח סדומית המסמא את העינים. והבן. וזהו שאמר **מרעת יושבי בה.** ר"ל שכל השבוע היו שם הניצוצות שהם בסוד רע, ור"ת של "**א**רץ "**פ**רי **"ל**מלחה **אפל** תמורת **אלף** דקדושה. והבן: **ישם מדבר לאגם מים. ר"ל יש כח ביד הקדוש ברוך הוא לעשות מקום חרב ויבש שהם הקליפות שהם עלמא דחרובא. כמדבר. שיהיה בהם אגם מים** ונהרות מכח הנשמות שיורדות לשם. וזהו שאמר **וארץ ציה למוצאי מים, שיצא משם אחר כך כל כח הקדושה שנקרא מים. ור"ת "צ**יה "**ל**מוצאי "**מ**ים הוא ר"ת **צל"ם** שאז עולים לצלם אלהים דקדושה. והבן: **ויושב בם רעבים. ר"ל אלו הניצוצות שהיו שם רעבים מבלי קדושה. ואחר כך ויכוננו עיר מושב** עיר זו ממש. שהיו רעבים שיהיה להם מושב מיושב בכל טוב בעלותם לקדושה כנ"ל: **ויזרעו שדות וגו'**. **ויברכם** אלו הניצוצות **וירבו מאוד.** ר"ל מה שהיה מקודם בסוד המות הנקרא **מאוד.** שהוא אסתרס. ובשבת ניתקנו כנ"ל: **ובהמתם לא ימעיט**. ר"ל שזה קאי על מלכות דעשיה שבעשיה. שרגליה יורדת מות אין בה משכלה שהוא נפל. בסוד (פ' בראשית) הנפילים היו בארץ, רק שניתקן הכל בקדושה: **וימעטו וישוחו מעוצר רעה ויגון.** וימעטו לקליפות וישוחו להם עד עפר, והבן: **שופך בוז על נדיבים. כמבואר סוד הפסוק (תהילים קי״ט:קס״א) שרים רדפוני חנם** ר"ת **חרש** שהקליפות נעשים חרשים בזמן שיורד שפע שהוא סוד **מים** שנרמז בס"ת. וסימן **חרש** נוטריקון חמישי רביעי שלישי ונשאר שני ששי שביעי שסימן **בוז** ובא"ת ב"ש הוא **שפע,** וזהו שופך בוז על נדיבים, ר"ל כשיורד השפע נעשים הנדיבים שהם הקליפות חרשים, ור"ת **שופך 'בוז 'על** הוא ר"ת **שבע** בסוד (משלי כ״ד:ט״ז) כי שבע יפול צדיק וקם וגו' כי שבע שהוא שבת, שם יפול צדיק וקום, צדיק שהוא יסוד, ומלת יפול לשון ינוח, בסוד (תהילים צ״א:ז׳) יפול מצדך אלף, וקם, בסוד (פ' לך) והקימותי את בריתי בהקמת ברית, כשזה קם, כשיסוד הנקרא זה דקדושה, קם, זה שהוא יסוד דקליפה נופל בסוד אבר מת. **ויתעם בתהו לא דרך.** קאי על הקליפות שהוא מתעה אותם, והם מסתלקים מיסוד דקדושה ששם אחיזתן, בסוד (תהילים ג׳:ב׳) רבים קמים עלי, ובסוד (פ' ויצא) והאבן גדולה על פי הבאר, וזהו שאמר **לא דרך** שבשבת הם אינם עומדים על יסוד שנקרא (משלי ל׳:י״ט) דרך גבר בעלמה: **וישגב אביון מעוני.** שהוא יסוד דקדושה, והבן. **וישם כצאן משפחות.** אותיות שאחר **צאן** הם **קב"ס** ובא"ת ב"ש הוא **חרש,** והבן סוד עליות ראש חודש, אחר רא"ש הוא אותיות שבת, והבן: **יראו ישרים** הם הניצוצות קדושות. **וישמחו** בעלייתן לקדושה. **וכל עולה** הוא הקליפה **קפצה פיה**: **מי חכם וישמר אלה.** מובן מהשאר. עד כאן פירוש על הודו ממוהר"ר ישראל בעל השם זצוק"ל דק"ק מעזיבוז:
+(ספר קטן וס' רמזי ישראל, וס' תהלות שבת).
 
 
 ###### Ba'al Shem Tov, Yitro 27:1
@@ -11167,7 +11165,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/37:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/37:1)
 
 
-**ישמחו במלכותך שומרי שבת וקוראי עונג וגו' כולם ישבעו ויתענגו מטובך**וקשה הלא בעסקי עולם הזה התענוג הוא קודם השביעה, והיה ראוי לומר יתענגו וישבעו, והפירוש הוא, דיש בעסקי עולם הזה תענוג בלא שביעה לעולם, ויש שיש שביעה אבל אחר השביעה שוב אין תענוג, כי בענין קיבוץ ממון והון רב יש תענוג, וכל מה שהוא עשיר יותר יש לו תענוג יותר, אבל אין לו שביעה, כמו שאמר הכתוב (קהלת ה׳:ט׳) אוהב כסף לא ישבע כסף, אמנם באכילת מעדנים ותענוגי עולם הזה יש שביעה, אבל אחר השביעה שוב אין לו תענוג מזה, כי (משלי כ״ז:ז׳) נפש שבעה תבוס נופת וכל זה בעסקי עולם הזה, אבל בלימוד התורה אינו כן, ועל דרך משל מי שאינו חכם גדול בתורה אם יבקשו ממנו לפרש הלכה קשה ועמוקה, הנה תחלה מר לו, כמו שדרשו רבותינו ז"ל (שבת ד"ל ע"ב) על פסוק שפתותיו שושנים נוטפות מור (שיר השירים ה׳:י״ג) אל תקרי מור אלא מר, ולבסוף מתענג, אבל אם הוא חכם גדול בתורה, אפילו בתחלת העיון יש לו תענוג, מפני שיכול לפלפל בחכמה ולמצוא ראיות ופירושים מכל הצדדים:
+**ישמחו במלכותך שומרי שבת וקוראי עונג וגו' כולם ישבעו ויתענגו מטובך** וקשה הלא בעסקי עולם הזה התענוג הוא קודם השביעה, והיה ראוי לומר יתענגו וישבעו, והפירוש הוא, דיש בעסקי עולם הזה תענוג בלא שביעה לעולם, ויש שיש שביעה אבל אחר השביעה שוב אין תענוג, כי בענין קיבוץ ממון והון רב יש תענוג, וכל מה שהוא עשיר יותר יש לו תענוג יותר, אבל אין לו שביעה, כמו שאמר הכתוב (קהלת ה׳:ט׳) אוהב כסף לא ישבע כסף, אמנם באכילת מעדנים ותענוגי עולם הזה יש שביעה, אבל אחר השביעה שוב אין לו תענוג מזה, כי (משלי כ״ז:ז׳) נפש שבעה תבוס נופת וכל זה בעסקי עולם הזה, אבל בלימוד התורה אינו כן, ועל דרך משל מי שאינו חכם גדול בתורה אם יבקשו ממנו לפרש הלכה קשה ועמוקה, הנה תחלה מר לו, כמו שדרשו רבותינו ז"ל (שבת ד"ל ע"ב) על פסוק שפתותיו שושנים נוטפות מור (שיר השירים ה׳:י״ג) אל תקרי מור אלא מר, ולבסוף מתענג, אבל אם הוא חכם גדול בתורה, אפילו בתחלת העיון יש לו תענוג, מפני שיכול לפלפל בחכמה ולמצוא ראיות ופירושים מכל הצדדים:
 
 
 ###### Ba'al Shem Tov, Yitro 37:2
@@ -11349,7 +11347,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/53:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/53:1)
 
 
-**ששת ימים תעבוד ועשית כל מלאכתך וגו'.**מה שכל אדם מישראל מחוייב לעסוק בל"ט מלאכות לתקון נפשו וכו' מבואר לעיל ריש פ' לך בהגה ב' באורך ע"ש:
+**ששת ימים תעבוד ועשית כל מלאכתך וגו'.** מה שכל אדם מישראל מחוייב לעסוק בל"ט מלאכות לתקון נפשו וכו' מבואר לעיל ריש פ' לך בהגה ב' באורך ע"ש:
 
 
 ###### Ba'al Shem Tov, Yitro 54:1
@@ -11365,7 +11363,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/55:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/55:1)
 
 
-**וכל העם רואים את הקולות וגו'.**יש לומר בזה על דרך ששמעתי משל מן אדוני אבי זקיני זללה"ה, שהיה אחד מנגן בכלי זמר יפה מאוד, במתיקות ועריבות גדול, ואותם שהם שומעים זה לא יכלו להתאפק מגודל המתיקות והתענוג עד שהיו רוקדים כמעט עד להתקרה מחמת גודל התענוג והנעימות והמתיקות, וכל מי שהיה קרוב יותר והיה מקרב עצמו לשמוע קול הכלי זמר, היה לו ביותר תענוג והיה רוקד עד מאוד. ובתוך כך בא אחד שהיה חרש שאינו שומע כלל קול של הכלי זמר הערב. רק ראה שאנשים רוקדים עד מאוד, והם בעיניו כמשתגעים, ואומר בלבו כי לשמחה מה זה עושה. ובאמת אילו היה הוא חכם וידע והבין שהוא מחמת גודל התענוג והנעימות קול של הכלי זמר. היה הוא גם כן רוקד שם, והנמשל מובן, ויש לומר בזה וכל העם רואים את הקולות היינו שהשם יתברך הופיע על כולם כאחד אור אלהותו שהשיגו יחד כולם כשראו גודל השמחה כי מלאכי צבאות ידודון ידודון וגו' (תהילים ס״ח:י״ג) הבינו שהוא מחמת מתיקות ונעימות אור התורה הקדושה וכו':
+**וכל העם רואים את הקולות וגו'.** יש לומר בזה על דרך ששמעתי משל מן אדוני אבי זקיני זללה"ה, שהיה אחד מנגן בכלי זמר יפה מאוד, במתיקות ועריבות גדול, ואותם שהם שומעים זה לא יכלו להתאפק מגודל המתיקות והתענוג עד שהיו רוקדים כמעט עד להתקרה מחמת גודל התענוג והנעימות והמתיקות, וכל מי שהיה קרוב יותר והיה מקרב עצמו לשמוע קול הכלי זמר, היה לו ביותר תענוג והיה רוקד עד מאוד. ובתוך כך בא אחד שהיה חרש שאינו שומע כלל קול של הכלי זמר הערב. רק ראה שאנשים רוקדים עד מאוד, והם בעיניו כמשתגעים, ואומר בלבו כי לשמחה מה זה עושה. ובאמת אילו היה הוא חכם וידע והבין שהוא מחמת גודל התענוג והנעימות קול של הכלי זמר. היה הוא גם כן רוקד שם, והנמשל מובן, ויש לומר בזה וכל העם רואים את הקולות היינו שהשם יתברך הופיע על כולם כאחד אור אלהותו שהשיגו יחד כולם כשראו גודל השמחה כי מלאכי צבאות ידודון ידודון וגו' (תהילים ס״ח:י״ג) הבינו שהוא מחמת מתיקות ונעימות אור התורה הקדושה וכו':
 (דגל מחנה אפרים)
 
 
@@ -11398,7 +11396,7 @@ This is well known to all.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/58:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/58:1)
 
 
-**וירא העם וינועו ויעמדו מרחוק.**בשם הבעל שם טוב, וירא העם וינועו אם מנענע את עצמו בשביל וירא העם, זהו סימן ויעמדו מרחוק, היינו שהוא רחוק מהשם יתברך:
+**וירא העם וינועו ויעמדו מרחוק.** בשם הבעל שם טוב, וירא העם וינועו אם מנענע את עצמו בשביל וירא העם, זהו סימן ויעמדו מרחוק, היינו שהוא רחוק מהשם יתברך:
 (ילקוט משה, בשערי הפרפראות).
 
 
@@ -11407,7 +11405,7 @@ This is well known to all.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/59:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Yitro/r/59:1)
 
 
-**ויאמרו אל משה דבר אתה עמנו וגו'**מעלת הלומד תורה מצדיק הדור מבואר לקמן פ' ואתחנן אות ס"א:
+**ויאמרו אל משה דבר אתה עמנו וגו'** מעלת הלומד תורה מצדיק הדור מבואר לקמן פ' ואתחנן אות ס"א:
 
 
 ###### Ba'al Shem Tov, Yitro 59:2
@@ -11429,7 +11427,7 @@ This is well known to all.
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/1:1)
 
 
-**ואלה המשפטים אשר תשים לפניהם.**איתא בזוהר הקדוש (ר"פ משפטים דצ"ד ע"א) אלין סדורין דגלגולין ע"ש, והוא תמוה לכאורה הא הפסוק מפרש ואזיל דיני ממונות, אך שמעתי בענין הדין שאחד דן את חבירו בבית דין ויודע בעצמו שבוודאי הוא זכאי בדין, והתורה מחייבתו, אל יקשה לו הלא תורת אמת הוא ודרכיה דרכי נועם, כי זהו אמיתות התורה ונועם דרכיה, כי בודאי מסתמא היה חייב לחבירו בגלגול העבר לאיש הדן עמו, וכעת חייבתו התורה לשלם לו כדי לצאת ידי חובתו, וחבירו שלוקח עתה המעות במרמה הוא עתיד ליתן את הדין, וכאלה רבים בענייני דינים, וזה יש לומר שרימז בזוהר הקדוש ואלה המשפטים שהם דיני ממונות אף על פי שמן הנראה הם לפעמים נגד האמת, אך דהאמת הוא אלין סדורין דגולגלייא, והיינו שהבורא הכל ובורא כל הנשמות, הוא היודע איך היה בגלגולים הקודמים בין איש לחבירו, ככה יסובב המסבב ומנהיג על פי התורה את עולמו, בחסד וברחמים בצדק ובמשפט אמת, לשפוט בין איש ובין רעהו שורו וחמורו וכל אשר לו, כפי אשר יורם אלהים, ויש בזה פתח רחב:
+**ואלה המשפטים אשר תשים לפניהם.** איתא בזוהר הקדוש (ר"פ משפטים דצ"ד ע"א) אלין סדורין דגלגולין ע"ש, והוא תמוה לכאורה הא הפסוק מפרש ואזיל דיני ממונות, אך שמעתי בענין הדין שאחד דן את חבירו בבית דין ויודע בעצמו שבוודאי הוא זכאי בדין, והתורה מחייבתו, אל יקשה לו הלא תורת אמת הוא ודרכיה דרכי נועם, כי זהו אמיתות התורה ונועם דרכיה, כי בודאי מסתמא היה חייב לחבירו בגלגול העבר לאיש הדן עמו, וכעת חייבתו התורה לשלם לו כדי לצאת ידי חובתו, וחבירו שלוקח עתה המעות במרמה הוא עתיד ליתן את הדין, וכאלה רבים בענייני דינים, וזה יש לומר שרימז בזוהר הקדוש ואלה המשפטים שהם דיני ממונות אף על פי שמן הנראה הם לפעמים נגד האמת, אך דהאמת הוא אלין סדורין דגולגלייא, והיינו שהבורא הכל ובורא כל הנשמות, הוא היודע איך היה בגלגולים הקודמים בין איש לחבירו, ככה יסובב המסבב ומנהיג על פי התורה את עולמו, בחסד וברחמים בצדק ובמשפט אמת, לשפוט בין איש ובין רעהו שורו וחמורו וכל אשר לו, כפי אשר יורם אלהים, ויש בזה פתח רחב:
 (דגל מחנה אפרים)
 
 
@@ -11464,7 +11462,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/4:1)
 
 
-**כי יבער איש וגו'.**ואמרו רבותינו (בב"ק ד"ב ע"א) ארבעה אבות נזיקין השור והבור המבעה וההבער, השור מלשון אשורנו (בפ' בלק) לשון הבטה והסתכלות, וזה הראייה מזיק לבני אדם, והבור, לשון שדה בור שאינה חרושה וזרועה והוא מי שאינו לומד אלא הולך בטל, המבעה לשון שן שאוכל כל דבר, וההבער זה הכעס שהוא הרתחת האש:
+**כי יבער איש וגו'.** ואמרו רבותינו (בב"ק ד"ב ע"א) ארבעה אבות נזיקין השור והבור המבעה וההבער, השור מלשון אשורנו (בפ' בלק) לשון הבטה והסתכלות, וזה הראייה מזיק לבני אדם, והבור, לשון שדה בור שאינה חרושה וזרועה והוא מי שאינו לומד אלא הולך בטל, המבעה לשון שן שאוכל כל דבר, וההבער זה הכעס שהוא הרתחת האש:
 (צוואת הריב"ש דט"ו ע"א).
 
 
@@ -11486,7 +11484,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/5:1)
 
 
-**מכשפה לא תחיה.**בגמרא (שבת דפ"א ע"ב) רב חסדא ורבה בר רב הונא הוי קאזלי בארבא, אמרה להו ההוא מטרוניתא אותבן בהדייכו ולא אותבוה, אמרה איהי מלתא אסרתא לארבא, אמרו אינהו מלתא שריוה כו', ופירש רש"י אמרה מלתא דכשפים כו', אמרי אינהו מלתא על ידי שם טהרה עכ"ל, והקשה כבוד קדושת הבעש"ט ז"ל, בשלמא מלתא דידה לא נזכר בש"ס, מצד שהוא שם טומאה, אבל מלתא דידהו שהוא שם טהרה, למה לא נזכר בש"ס מה שאמרו, בכדי שנדע הלחש במה ביטלו הכישוף, והרי מצאנו בכמה דוכתי שנזכרו לחשים לכמה ענינים:
+**מכשפה לא תחיה.** בגמרא (שבת דפ"א ע"ב) רב חסדא ורבה בר רב הונא הוי קאזלי בארבא, אמרה להו ההוא מטרוניתא אותבן בהדייכו ולא אותבוה, אמרה איהי מלתא אסרתא לארבא, אמרו אינהו מלתא שריוה כו', ופירש רש"י אמרה מלתא דכשפים כו', אמרי אינהו מלתא על ידי שם טהרה עכ"ל, והקשה כבוד קדושת הבעש"ט ז"ל, בשלמא מלתא דידה לא נזכר בש"ס, מצד שהוא שם טומאה, אבל מלתא דידהו שהוא שם טהרה, למה לא נזכר בש"ס מה שאמרו, בכדי שנדע הלחש במה ביטלו הכישוף, והרי מצאנו בכמה דוכתי שנזכרו לחשים לכמה ענינים:
 
 
 ###### Ba'al Shem Tov, Mishpatim 5:2
@@ -11503,7 +11501,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/6:1)
 
 
-**אל תשת ידך עם רשע להיות עד חמס.**היינו שלא לדבר רע על שום אחד מישראל ח"ו, כי על ידי זה יצטרך להיות עד חמס, כשמקטרג הרשע זה היצר הרע, ויביא אותו לעדות על דבריו ולכן גם כשיצטרך לגנות איזה מדה רעה, ולדבר מאיזה אדם רשע, יאמר בפירוש שאינו מדבר על עצם האדם רק על המדה הרעה, וכמו שאירע למרן הבעל שם טוב הקדוש:
+**אל תשת ידך עם רשע להיות עד חמס.** היינו שלא לדבר רע על שום אחד מישראל ח"ו, כי על ידי זה יצטרך להיות עד חמס, כשמקטרג הרשע זה היצר הרע, ויביא אותו לעדות על דבריו ולכן גם כשיצטרך לגנות איזה מדה רעה, ולדבר מאיזה אדם רשע, יאמר בפירוש שאינו מדבר על עצם האדם רק על המדה הרעה, וכמו שאירע למרן הבעל שם טוב הקדוש:
 (רשפי אש השלם פ' משפטים אות מ"ד)
 
 
@@ -11553,7 +11551,7 @@ That disciple, who had berated his friend, chose to ask his question about the d
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/8:1)
 
 
-**כי תראה חמור שונאך רובץ תחת משאו וגו'.**פירוש, חמור נקרא הגוף, שונאך, הוא שם מושאל ליצר הרע, וזהו רובץ תחת משאו הן בחליו ר"ל, הן בירידת פרנסה, או כל צרה שלא תבא, עזוב תעזוב, ותעזור לו בתפלתך, וזה מכוון למה שדרשו חכמינו ז"ל (ב"מ דל"ב ע"א) עמו דווקא, היינו שהוא גם כן יתפלל ויחזור בתשובה, לאפוקי כשהוא יושב ואינו פונה עצמו להשם יתברך, אז אתה גם כן פטור כשהוא אינו רוצה, וכאשר ראיתי מאא"ז זללה"ה:
+**כי תראה חמור שונאך רובץ תחת משאו וגו'.** פירוש, חמור נקרא הגוף, שונאך, הוא שם מושאל ליצר הרע, וזהו רובץ תחת משאו הן בחליו ר"ל, הן בירידת פרנסה, או כל צרה שלא תבא, עזוב תעזוב, ותעזור לו בתפלתך, וזה מכוון למה שדרשו חכמינו ז"ל (ב"מ דל"ב ע"א) עמו דווקא, היינו שהוא גם כן יתפלל ויחזור בתשובה, לאפוקי כשהוא יושב ואינו פונה עצמו להשם יתברך, אז אתה גם כן פטור כשהוא אינו רוצה, וכאשר ראיתי מאא"ז זללה"ה:
 (דגל מחנה אפרים בליקוטים לפ' משפטים).
 
 
@@ -11574,7 +11572,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/9:1)
 
 
-**לא תטה משפט אביונך בריבו.**מבואר לקמן פ' קדושים אות ב' בענין בצדק תשפוט עמיתך:
+**לא תטה משפט אביונך בריבו.** מבואר לקמן פ' קדושים אות ב' בענין בצדק תשפוט עמיתך:
 
 
 ###### Ba'al Shem Tov, Mishpatim 10:1
@@ -11582,7 +11580,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/10:1)
 
 
-**מדבר שקר תרחק.**שמעתי ממורי, מי שרגיל לדבר שקר, אז תשובתו שלא לדבר שקר גם לעשות שלום, כמו לוקחי רבית, גם מגוי לא יקבל ודפח"ח:
+**מדבר שקר תרחק.** שמעתי ממורי, מי שרגיל לדבר שקר, אז תשובתו שלא לדבר שקר גם לעשות שלום, כמו לוקחי רבית, גם מגוי לא יקבל ודפח"ח:
 (בן פורת יוסף לפ' ויצא אופן ד', דנ"ה ע"ג).
 
 
@@ -11618,7 +11616,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/14:1)
 
 
-**מדבר שקר תרחק.**שמעתי ממורי בענין עבודת השם יתברך, אף שאינו עולה לו לפי דעתו יכוון כי בפעם א' אשר נשבעתי באפי (תהילים צ״ה:י״א) כי גם כשיש ח"ו אף, יכוון כי אלו שמונה מדרגות מבינה, ו**אף** שהוא **פא** בו גם כן נתעלם אלופו של עולם, ועל ידי זה נמתק האף, ודפח"ח: ובענין מחשבות יש כמה מיני מחשבות טובים ורעים, ובתוך שקר יש אמת כי מספר שקר [עולה בגימטריא] ת"ר, ובו מובלע אמת שהוא תמ"א, והבן:
+**מדבר שקר תרחק.** שמעתי ממורי בענין עבודת השם יתברך, אף שאינו עולה לו לפי דעתו יכוון כי בפעם א' אשר נשבעתי באפי (תהילים צ״ה:י״א) כי גם כשיש ח"ו אף, יכוון כי אלו שמונה מדרגות מבינה, ו**אף** שהוא **פא** בו גם כן נתעלם אלופו של עולם, ועל ידי זה נמתק האף, ודפח"ח: ובענין מחשבות יש כמה מיני מחשבות טובים ורעים, ובתוך שקר יש אמת כי מספר שקר [עולה בגימטריא] ת"ר, ובו מובלע אמת שהוא תמ"א, והבן:
 (צפנת פענח דקכ"ו ע"ג).
 
 
@@ -11627,7 +11625,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/15:1)
 
 
-**ועבדתם את ה' אלהיכם וגו'.**שמעתי ממורי פירוש הש"ס (חגיגה ד"ט ע"ב) ושבתם וראיתם בין צדיק לרשע, בין עובד ה' לאשר לא עבדו (מלאכי ג׳:י״ח) ופריך הש"ס היינו צדיק היינו עובד היינו רשע היינו לא עובד אלא אינו דומה שונה פרקו מאה פעמים לשונה פרקו מאה פעמים ואחד, ויש להבין וכי בשביל שחסר אחד יהיה נקרא רשע לא עובד, וביאר על פי משל (תהילים קכ״ו:ו׳) בא יבא ברנה נושא אלומותיו, אם יסוד תורתו ועבודתו ליוהרא, גם כשהוא עובד ה' אינו כלום, מאחר שחסר ממנו **אחד** היינו שיכוין לשמו יתברך, סוד אחד האמיתי, ובזה יובן, גם שהוא עובד ה' מכל מקום מקרי לא עובד, והטעם שאינו דומה שונה מאה פעמים לשונה מאה פעמים ואחד [שיש בו אחד, אבל בזה שלומד מאה פעמים מה לנו וללימודו אם] חסר אחד, והבן:
+**ועבדתם את ה' אלהיכם וגו'.** שמעתי ממורי פירוש הש"ס (חגיגה ד"ט ע"ב) ושבתם וראיתם בין צדיק לרשע, בין עובד ה' לאשר לא עבדו (מלאכי ג׳:י״ח) ופריך הש"ס היינו צדיק היינו עובד היינו רשע היינו לא עובד אלא אינו דומה שונה פרקו מאה פעמים לשונה פרקו מאה פעמים ואחד, ויש להבין וכי בשביל שחסר אחד יהיה נקרא רשע לא עובד, וביאר על פי משל (תהילים קכ״ו:ו׳) בא יבא ברנה נושא אלומותיו, אם יסוד תורתו ועבודתו ליוהרא, גם כשהוא עובד ה' אינו כלום, מאחר שחסר ממנו **אחד** היינו שיכוין לשמו יתברך, סוד אחד האמיתי, ובזה יובן, גם שהוא עובד ה' מכל מקום מקרי לא עובד, והטעם שאינו דומה שונה מאה פעמים לשונה מאה פעמים ואחד [שיש בו אחד, אבל בזה שלומד מאה פעמים מה לנו וללימודו אם] חסר אחד, והבן:
 (תוי"י בסופו דר"ח ע"ג).
 
 
@@ -11636,7 +11634,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/16:1)
 
 
-**הלוך ילך ובכה נושא משך הזרע בא יבא ברנה וגו'**(תהלים קכ"ז), ר"ל אם הוא הולך ממדרגה למדרגה ועוד חפץ להשיג יותר, הוא ממש כמו שאין סוף כביכול אין לו סוף, כך זה האדם יש בו המדה להשיג הזרע המושפע מאין סוף, אבל זה האיש האומר יש לי די בזה שאני יכול ללמוד, זה אינו משיג רק הקש והתבן שהם הקליפות, וזהו פירוש הפסוק הלוך ילך ובכה, ר"ל שרוצה לילך ממדרגה למדרגה, וכל מה שהשיג כבר אינו שוה לו, זהו נושא משך הזרע מא"ס ב"ה המשפיע אליו, אך מי שאומר בא יבא, היינו שבא כבר לכל המעלות, והוא ברנה תמיד, לאמור שלום עלי נפשי כי למדתי תורה הרבה ואין צריך יותר, זה נושא אלומותיו דהיינו הקש והתבן:
+**הלוך ילך ובכה נושא משך הזרע בא יבא ברנה וגו'** (תהלים קכ"ז), ר"ל אם הוא הולך ממדרגה למדרגה ועוד חפץ להשיג יותר, הוא ממש כמו שאין סוף כביכול אין לו סוף, כך זה האדם יש בו המדה להשיג הזרע המושפע מאין סוף, אבל זה האיש האומר יש לי די בזה שאני יכול ללמוד, זה אינו משיג רק הקש והתבן שהם הקליפות, וזהו פירוש הפסוק הלוך ילך ובכה, ר"ל שרוצה לילך ממדרגה למדרגה, וכל מה שהשיג כבר אינו שוה לו, זהו נושא משך הזרע מא"ס ב"ה המשפיע אליו, אך מי שאומר בא יבא, היינו שבא כבר לכל המעלות, והוא ברנה תמיד, לאמור שלום עלי נפשי כי למדתי תורה הרבה ואין צריך יותר, זה נושא אלומותיו דהיינו הקש והתבן:
 (ליקוטים יקרים ד"ד ע"ב, רמזי תהלים בס"ס אור תורה דמ"ו ע"ג).
 
 
@@ -11654,7 +11652,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/18:1)
 
 
-**ועבדתם את ה' אלהיכם ובירך את לחמך ואת מימך וגו',**כשמדבר דברי תורה על השלחן, הדברי תורה הם נשמה לאותו הגשמיות של השלחן, וידבר הרבה דברי תורה על שלחנו תמיד בסעודתו בחול וכל שכן בשבת:
+**ועבדתם את ה' אלהיכם ובירך את לחמך ואת מימך וגו',** כשמדבר דברי תורה על השלחן, הדברי תורה הם נשמה לאותו הגשמיות של השלחן, וידבר הרבה דברי תורה על שלחנו תמיד בסעודתו בחול וכל שכן בשבת:
 (כתר שם טוב ח"ב ד"ד ע"ב, לקוטי אמרים ד"ד ע"ב).
 
 
@@ -11668,7 +11666,7 @@ When you discuss words of Torah at your meals, the words become the soul for the
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/19:1)
 
 
-**והסירותי מחלה מקרבך.**כשיש כאב לאדם יקשר את עצמו להבורא יתברך שמו, דהיינו שיקשור עצמו למעלות הבורא יתברך שמו ולא ירגיש הכאב:
+**והסירותי מחלה מקרבך.** כשיש כאב לאדם יקשר את עצמו להבורא יתברך שמו, דהיינו שיקשור עצמו למעלות הבורא יתברך שמו ולא ירגיש הכאב:
 (כתר שם טוב ח"ב ד"ד ע"א, לקוטי אמרים ד"ד ע"ב).
 
 
@@ -11677,7 +11675,7 @@ When you discuss words of Torah at your meals, the words become the soul for the
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/20:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/20:1)
 
 
-**כל אשר דיבר ה' נעשה ונשמע.**[שמעתי מן מוהר"ן] ביאור ענין נעשה ונשמע, שהוא בכל אדם ובכל זמן, כי על ידי עשייה כפשוטו יוכל לשמוע ולהבין בו, איך יתנהג לעבודת השם יתברך, והוא, בין בתפלה יעשה עשייה כפשוטו, ואחר כך ישמע, וכן בתורה על ידי דבקות עשייה, יהיה אחר כך שמיעה להבין, וכן בכל עניני גשמיים, והבן:
+**כל אשר דיבר ה' נעשה ונשמע.** [שמעתי מן מוהר"ן] ביאור ענין נעשה ונשמע, שהוא בכל אדם ובכל זמן, כי על ידי עשייה כפשוטו יוכל לשמוע ולהבין בו, איך יתנהג לעבודת השם יתברך, והוא, בין בתפלה יעשה עשייה כפשוטו, ואחר כך ישמע, וכן בתורה על ידי דבקות עשייה, יהיה אחר כך שמיעה להבין, וכן בכל עניני גשמיים, והבן:
 (תוי"י בסופו דר"ט ע"ג)
 
 
@@ -11686,7 +11684,7 @@ When you discuss words of Torah at your meals, the words become the soul for the
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/21:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Mishpatim/r/21:1)
 
 
-**ויראו את אלהי ישראל.**פירוש, שהשיגו דבר זה כי, ותחת רגליו, פירוש על ידי מה יוכל האדם להיות תחת רגליו היינו שיוכל להיות מרכבה אל אלהי ישראל, זהו על ידי, כמעשה לבנת הספיר, אם מזכך חומרו כמעשה לבנת הספיר, שיהיה עירוב ושיתוף גוף ונפש, וגם עושה כמעשה לבנת הספיר שמפוצץ הפטיש, כמו שנאמר (ירמיהו כ״ג:כ״ט) וכפטיש יפוצץ סלע, ובמס' שבת (פ"ח ע"ב) פירשו התוספות דסלע ספיר מפוצץ הפטיש, וכן הוא ברמז לפוצץ היצר הרע (קדושין ד"ל ע"ב) אם ברזל הוא מתפוצץ, ועל ידי זה יזכה שיהיה וכעצם השמים לטוהר, וכמו שכתוב (דניאל י״ב:ג׳) והמשכילים יזהירו כזוהר הרקיע וגו':
+**ויראו את אלהי ישראל.** פירוש, שהשיגו דבר זה כי, ותחת רגליו, פירוש על ידי מה יוכל האדם להיות תחת רגליו היינו שיוכל להיות מרכבה אל אלהי ישראל, זהו על ידי, כמעשה לבנת הספיר, אם מזכך חומרו כמעשה לבנת הספיר, שיהיה עירוב ושיתוף גוף ונפש, וגם עושה כמעשה לבנת הספיר שמפוצץ הפטיש, כמו שנאמר (ירמיהו כ״ג:כ״ט) וכפטיש יפוצץ סלע, ובמס' שבת (פ"ח ע"ב) פירשו התוספות דסלע ספיר מפוצץ הפטיש, וכן הוא ברמז לפוצץ היצר הרע (קדושין ד"ל ע"ב) אם ברזל הוא מתפוצץ, ועל ידי זה יזכה שיהיה וכעצם השמים לטוהר, וכמו שכתוב (דניאל י״ב:ג׳) והמשכילים יזהירו כזוהר הרקיע וגו':
 (כתר שם טוב ת"ב די"ד ע"ב).
 
 
@@ -11736,7 +11734,7 @@ When you discuss words of Torah at your meals, the words become the soul for the
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/1:1)
 
 
-**דבר אל בני ישראל ויקחו לי תרומה וגו'.**ופירש רש"י לי לשמי, שמעתי מפי מוהר"ש קאמינקר ז"ל שאמר לפני הבעל שם טוב ז"ל ביאור על פירוש רש"י הנ"ל, על פי הקדמתו שקיבל ממנו שנתינת הצדקה עולה יפה אפילו כשאין נותנין לשם שמים, כי טרם הכל ניזון העני, ומחיה את נפשו בצדקה, וביאר שזהו מה שפירש רש"י ז"ל, שהקשה לו דהכי הוי למקרא לומר ויתנו לי תרומה, אלא שמלת לי מורה על לשמי, כי כפשוטו לא יתפרש כי לי תבל ומלואה, וכיון שמלת לי הכוונה בזה לי לשמי, שוב לא יכול למכתב ויתנו לי תרומה, דבאמת נתינת הצדקה יכולה להיות אפילו שלא לשם שמים, רק שכיון שכן הדבר, שהותר ליתן צדקה אפילו שלא לשם שמים, על כל פנים ויקחו לי תרומה, שיראה המקבל צדקה לקבל אותה לשם שמים, שלא לקבל הצדקה לשם מותרות ח"ו, רק לאשר מצטרך להחיות נפשו ונפשות ביתו כל אחד לפי אשר יאות ונכון לו:
+**דבר אל בני ישראל ויקחו לי תרומה וגו'.** ופירש רש"י לי לשמי, שמעתי מפי מוהר"ש קאמינקר ז"ל שאמר לפני הבעל שם טוב ז"ל ביאור על פירוש רש"י הנ"ל, על פי הקדמתו שקיבל ממנו שנתינת הצדקה עולה יפה אפילו כשאין נותנין לשם שמים, כי טרם הכל ניזון העני, ומחיה את נפשו בצדקה, וביאר שזהו מה שפירש רש"י ז"ל, שהקשה לו דהכי הוי למקרא לומר ויתנו לי תרומה, אלא שמלת לי מורה על לשמי, כי כפשוטו לא יתפרש כי לי תבל ומלואה, וכיון שמלת לי הכוונה בזה לי לשמי, שוב לא יכול למכתב ויתנו לי תרומה, דבאמת נתינת הצדקה יכולה להיות אפילו שלא לשם שמים, רק שכיון שכן הדבר, שהותר ליתן צדקה אפילו שלא לשם שמים, על כל פנים ויקחו לי תרומה, שיראה המקבל צדקה לקבל אותה לשם שמים, שלא לקבל הצדקה לשם מותרות ח"ו, רק לאשר מצטרך להחיות נפשו ונפשות ביתו כל אחד לפי אשר יאות ונכון לו:
 (ס' תשואות תן).
 
 
@@ -11757,7 +11755,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/2:1)
 
 
-**מאת כל איש אשר ידבנו לבו תקחו את תרומתי.**בשם הבעל שם טוב, היינו שכל אדם צריך לשית עצות בנפשו, להפוך לעשות מדות טובות, מכל אשר ידבנו לבו מהתאוות החיצונייות, ומדות הרעות אשר הרגיל בהם, מהם יקח דרך לעבודת הבורא ברוך הוא, באותו החשק ובאותה התאווה, ביתר שאת:
+**מאת כל איש אשר ידבנו לבו תקחו את תרומתי.** בשם הבעל שם טוב, היינו שכל אדם צריך לשית עצות בנפשו, להפוך לעשות מדות טובות, מכל אשר ידבנו לבו מהתאוות החיצונייות, ומדות הרעות אשר הרגיל בהם, מהם יקח דרך לעבודת הבורא ברוך הוא, באותו החשק ובאותה התאווה, ביתר שאת:
 (תפארת שלמה פ' תולדות).
 
 
@@ -11834,7 +11832,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/6:1)
 
 
-**ועשית את הקרשים למשכן עצי שטים עומדים.**להבין זה איך הוא נוהג גם בזה הזמן, בקיצור נמרץ, כי קבלתי מאדוני אבי זקיני זללה"ה כי קרש הוא אדם, ולהבין זה כי באותיות קרש הוא אותיות קשר, והוא מרומז על האדם שהוא המקשר כל העולמות ומייחדם זה בזה וכו':
+**ועשית את הקרשים למשכן עצי שטים עומדים.** להבין זה איך הוא נוהג גם בזה הזמן, בקיצור נמרץ, כי קבלתי מאדוני אבי זקיני זללה"ה כי קרש הוא אדם, ולהבין זה כי באותיות קרש הוא אותיות קשר, והוא מרומז על האדם שהוא המקשר כל העולמות ומייחדם זה בזה וכו':
 (דגל מחנה אפרים פ' תרומה).
 
 
@@ -11868,7 +11866,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Terumah/r/8:1)
 
 
-**והבדילה הפרוכת לכם וגו'.**מה שיש בזה רמז לסוד חצר הכבד דבקדושה, מבואר לעיל פ' יתרו (אות י'):
+**והבדילה הפרוכת לכם וגו'.** מה שיש בזה רמז לסוד חצר הכבד דבקדושה, מבואר לעיל פ' יתרו (אות י'):
 
 
 ###### Ba'al Shem Tov, Terumah 8:2
@@ -11890,7 +11888,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tetzaveh/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tetzaveh/r/1:1)
 
 
-**ונתת אל חושן המשפט את האורים ואת התומים.**יש בזה סוד עמוק ושער גדול ואגלה ואכסה וכו', כי ידוע שבאורים ותומים היו הכ"ב אתוון בדוחק כידוע מאמר חכמינו ז"ל (בגמרא יומא דע"ג ע"ב), ונמצא כשהיו צריכין לשאול דברים שיש בו ב' או ג' אותיות שוין כגון האלך לבבל, האיך היה התשובה בזה, ויש בזה סוד עמוק, ואענה חלקי בזה כי קבלתי בזה מאדוני אבי זקיני זללה"ה כי בכל אות מהכ"ב אתוון יש כל הכ"ב אותיות [היינו על ידי המילואים ומילואים דמילואים וכו'] חוץ מאות מ' [שגם המילוי אינו אלא מ' כזה והכהן המתלבש ברוח הקודש השואל, אחר שציוה השם שיהיו כל הכ"ב אותיות באורים ותומים והיו מאירין האותיות עם מילואין שלהם גם כן, ומזה היה יודע כל מה שצריך, והבן, וזהו אבני שהם ואבני מילואים גם כן [היינו המילואים של האותיות שהאירו גם כן על האבנים] שצריך לאפוד ולחושן וכו':
+**ונתת אל חושן המשפט את האורים ואת התומים.** יש בזה סוד עמוק ושער גדול ואגלה ואכסה וכו', כי ידוע שבאורים ותומים היו הכ"ב אתוון בדוחק כידוע מאמר חכמינו ז"ל (בגמרא יומא דע"ג ע"ב), ונמצא כשהיו צריכין לשאול דברים שיש בו ב' או ג' אותיות שוין כגון האלך לבבל, האיך היה התשובה בזה, ויש בזה סוד עמוק, ואענה חלקי בזה כי קבלתי בזה מאדוני אבי זקיני זללה"ה כי בכל אות מהכ"ב אתוון יש כל הכ"ב אותיות [היינו על ידי המילואים ומילואים דמילואים וכו'] חוץ מאות מ' [שגם המילוי אינו אלא מ' כזה והכהן המתלבש ברוח הקודש השואל, אחר שציוה השם שיהיו כל הכ"ב אותיות באורים ותומים והיו מאירין האותיות עם מילואין שלהם גם כן, ומזה היה יודע כל מה שצריך, והבן, וזהו אבני שהם ואבני מילואים גם כן [היינו המילואים של האותיות שהאירו גם כן על האבנים] שצריך לאפוד ולחושן וכו':
 (דגל מחנה אפרים בליקוטים).
 
 
@@ -11927,7 +11925,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/1:1)
 
 
-**זה יתנו וגו'.**[דרשו רבותינו ז"ל (מדרש תנחומא סי' ט') כמין מטבע של אש הראה לו למשה ואמר כזה יתנו, הובא ברש"י], שמעתי משל איש אחד למד אצל צורף אומנתו, ואחר שלמדו האומנות רשם לו ברשימה סדר האומנות ולא רשם לו שישים גחלת של אש בתחלת המלאכה, כי הוא העיקר ואין צריך להזכירו, והוא טעה בזה וסבר וכו', והנמשל מובן, כי העיקר כשיש ניצוץ אש להתלהב: (בן פורת יוסף דקי"ט ע"ב).
+**זה יתנו וגו'.** [דרשו רבותינו ז"ל (מדרש תנחומא סי' ט') כמין מטבע של אש הראה לו למשה ואמר כזה יתנו, הובא ברש"י], שמעתי משל איש אחד למד אצל צורף אומנתו, ואחר שלמדו האומנות רשם לו ברשימה סדר האומנות ולא רשם לו שישים גחלת של אש בתחלת המלאכה, כי הוא העיקר ואין צריך להזכירו, והוא טעה בזה וסבר וכו', והנמשל מובן, כי העיקר כשיש ניצוץ אש להתלהב: (בן פורת יוסף דקי"ט ע"ב).
 
 
 **This they shall give, every one that passes among them that are numbered, half a shekel after the shekel of the sanctuary.** (Exodus 30:13)
@@ -11947,7 +11945,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/2:1)
 
 
-**קח לך סמים נטף ושחלת וגו'.**שמעתי ממורי כי אלו י"א סממני הקטורת הם יו"ד ניצוצות הקדושה של אור פנימי המחיה את הקליפות, ויש ניצוץ אחד שהוא אור מקיף, כיון שהוא מקיף מבחוץ אינו נחלק ליו"ד ונקרא אחד, ולבונה זכה הוא אור מקיף, כי הפנימי בהכרח הוא מוגבל ונתון תוך הקליפה ואינו זך, אמנם המקיף הוא הזך: (אוצר החיים פ' ויקרא דל"ג ע"ב ד"ה וענין).
+**קח לך סמים נטף ושחלת וגו'.** שמעתי ממורי כי אלו י"א סממני הקטורת הם יו"ד ניצוצות הקדושה של אור פנימי המחיה את הקליפות, ויש ניצוץ אחד שהוא אור מקיף, כיון שהוא מקיף מבחוץ אינו נחלק ליו"ד ונקרא אחד, ולבונה זכה הוא אור מקיף, כי הפנימי בהכרח הוא מוגבל ונתון תוך הקליפה ואינו זך, אמנם המקיף הוא הזך: (אוצר החיים פ' ויקרא דל"ג ע"ב ד"ה וענין).
 
 
 **And G‑d said to Moses: Take sweet spices, balsam, onycha, galbanum and pure frankincense, all of the same weight, as well as [other] fragrances. And you shall make of it incense, as compounded by a master perfumer, well-blended, pure and holy.** (Exodus 30:33-34)
@@ -11960,7 +11958,7 @@ I heard from my Master (the Baal Shem Tov) that the eleven spices of the incense
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/3:1)
 
 
-**איש אשר יעשה כמוה וגו'**שמעתי ממורי זלה"ה פירוש הפסוק איש אשר יעשה כמוה להריח בה, שיהיה ריחו נודף שיצא לו שם כאנשי חסידים, שנקרא קטורת, שמקשרין ומייחדין קודשא בריך הוא ושכינתיה, ואם עושים להריח בה ונכרת מעמיו ודפח"ח: (צפנת פענח דנ"ו ע"ב).
+**איש אשר יעשה כמוה וגו'** שמעתי ממורי זלה"ה פירוש הפסוק איש אשר יעשה כמוה להריח בה, שיהיה ריחו נודף שיצא לו שם כאנשי חסידים, שנקרא קטורת, שמקשרין ומייחדין קודשא בריך הוא ושכינתיה, ואם עושים להריח בה ונכרת מעמיו ודפח"ח: (צפנת פענח דנ"ו ע"ב).
 
 
 **A person who makes [incense] similar to it, to enjoy its fragrance, shall be cut off [spiritually] from his people.** (ibid. 30:37)
@@ -11978,7 +11976,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/4:1)
 
 
-**ושמרו בני ישראל את השבת לעשות את השבת וגו'.**שמעתי ממורי זלה"ה ענין ושמרו בני ישראל את השבת על פי משל בן מלך שהיה בין פחותי הערך וכו': (צפנת פענח סו"פ משפטים דפ"ד ע"ב, תוי"י משפטים ד"ע ע"א).
+**ושמרו בני ישראל את השבת לעשות את השבת וגו'.** שמעתי ממורי זלה"ה ענין ושמרו בני ישראל את השבת על פי משל בן מלך שהיה בין פחותי הערך וכו': (צפנת פענח סו"פ משפטים דפ"ד ע"ב, תוי"י משפטים ד"ע ע"א).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 5:1
@@ -12002,7 +12000,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/6:1)
 
 
-**וביום השביעי שבת וינפש.**שמעתי שדקדק הרב האיש האלהים קדוש ר' ישראל הבעש"ט למה אנו אומרים זה בתחלת השבת שבת וינפש כדרוש וי אבדה נפש (ביצה דט"ז ע"א, זוהר ויקהל דר"ד ע"ב) די לזה בשעתה במוצאי שבת, וידוע מה שתירץ הוא ז"ל להוסיף לנו אהבה ושמחה משבת קודש, בזכרנו כי אחרי כן תפסוק הנשמה היתירה הגדולה של שבת כאשר האריך במשל ומליצה: (זכרון זאת בהשמטות לפ' תשא, דברי אמת פ' מטות).
+**וביום השביעי שבת וינפש.** שמעתי שדקדק הרב האיש האלהים קדוש ר' ישראל הבעש"ט למה אנו אומרים זה בתחלת השבת שבת וינפש כדרוש וי אבדה נפש (ביצה דט"ז ע"א, זוהר ויקהל דר"ד ע"ב) די לזה בשעתה במוצאי שבת, וידוע מה שתירץ הוא ז"ל להוסיף לנו אהבה ושמחה משבת קודש, בזכרנו כי אחרי כן תפסוק הנשמה היתירה הגדולה של שבת כאשר האריך במשל ומליצה: (זכרון זאת בהשמטות לפ' תשא, דברי אמת פ' מטות).
 
 
 **It is a sign between Me and the Children of Israel for ever; for in six days the G‑d made heaven and earth, and on the seventh day He ceased from work and rested (*vayinofash*).** (ibid. 31:17)
@@ -12032,7 +12030,7 @@ Ibid, *Ki Sisa* 5631
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/8:1)
 
 
-**ויהי כאשר קרב אל המחנה וירא את העגל ומחולות וגו',**מבואר לעיל בפ' בראשית בהגה ק"ח:
+**ויהי כאשר קרב אל המחנה וירא את העגל ומחולות וגו',** מבואר לעיל בפ' בראשית בהגה ק"ח:
 
 
 ###### Ba'al Shem Tov, Ki Tisa 9:1
@@ -12040,7 +12038,7 @@ Ibid, *Ki Sisa* 5631
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/9:1)
 
 
-**ועתה אם תשא חטאתם ואם אין מחני נא מספרך אשר כתבת וגו',**שמעתי בשם מורי הרב המפורסם בוצינא קדישא הבעל שם טוב ז"ל, שהקשה וכי זו הוא מדת ענוותנותו של משה לומר מחני נא, שר"ל שמיתתו יכפר העון הגדול הזה, והשיב ז"ל כי הלא צריך להבין מהות ענוותנותו של משה רבינו עליו השלום, כי בשלמא בשאר בני אדם היטב מובן מהות ענוה, שרצה לומר שמוחלט בדעתו שהוא מקטני ערך מכל אדם, אך משה רבינו עליו השלום אתו המדע שורש נשמת כל אחד מישראל ערך כל אחד ואחד, וגודל ערכת נשמתו שהוא כוללת כל נשמת ישראל, וכמו שאמרו ז"ל (בזוה"ק בראשית דכ"ה ע"א) אשה אחת ילדה במצרים ס' רבוא בכרס אחד זה משה רבינו עליו השלום, ואיך היה יכול להחזיק במדת ענוה:
+**ועתה אם תשא חטאתם ואם אין מחני נא מספרך אשר כתבת וגו',** שמעתי בשם מורי הרב המפורסם בוצינא קדישא הבעל שם טוב ז"ל, שהקשה וכי זו הוא מדת ענוותנותו של משה לומר מחני נא, שר"ל שמיתתו יכפר העון הגדול הזה, והשיב ז"ל כי הלא צריך להבין מהות ענוותנותו של משה רבינו עליו השלום, כי בשלמא בשאר בני אדם היטב מובן מהות ענוה, שרצה לומר שמוחלט בדעתו שהוא מקטני ערך מכל אדם, אך משה רבינו עליו השלום אתו המדע שורש נשמת כל אחד מישראל ערך כל אחד ואחד, וגודל ערכת נשמתו שהוא כוללת כל נשמת ישראל, וכמו שאמרו ז"ל (בזוה"ק בראשית דכ"ה ע"א) אשה אחת ילדה במצרים ס' רבוא בכרס אחד זה משה רבינו עליו השלום, ואיך היה יכול להחזיק במדת ענוה:
 
 
 **And now, if You will forgive their sin; and if not, erase me, please, from Your book which You have written.** (ibid. 32:32)
@@ -12080,8 +12078,8 @@ footnotes:
 
 There are two aspects of sin. The first is when the leader of the generation has a sinful thought, which causes the general populace to sin, G-d forbid. The second is when the people sin, which can, at times, cause the leader of the generation to have sinful thoughts.
 The difference between them is that in the first case, the leader cannot pray on behalf of the people, since the evil started with him. In the second case, the leader was compelled [by the people], and his prayers are still efficacious.
-This is what Moses said: “And now, if You will forgive their sin” – that is, if You forgive them [on account of his prayers], then I will know that it is *their*sin, that they committed themselves. “And if not” – if You do not forgive them and my prayers are not accepted, then it is possible that my own thoughts are the cause. Therefore, “erase me, please.” Thus, the verse continues: “And the L-rd said to Moses: 'Whoever has sinned against Me, him will I erase from My book.”
-*Imrei Tzaddikim*in the name of the *Kedushas Levi*
+This is what Moses said: “And now, if You will forgive their sin” – that is, if You forgive them [on account of his prayers], then I will know that it is *their* sin, that they committed themselves. “And if not” – if You do not forgive them and my prayers are not accepted, then it is possible that my own thoughts are the cause. Therefore, “erase me, please.” Thus, the verse continues: “And the L-rd said to Moses: 'Whoever has sinned against Me, him will I erase from My book.”
+*Imrei Tzaddikim* in the name of the *Kedushas Levi*
 
 
 ###### Ba'al Shem Tov, Ki Tisa 11:1
@@ -12113,7 +12111,7 @@ This is what Moses said: “And now, if You will forgive their sin” – that i
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/14:1)
 
 
-**והביטו אחרי משה.**ענין שלא הסתכלו רק בחינת אחוריים דמשה מבואר לקמן פ' קרח אות א' ע"ש:
+**והביטו אחרי משה.** ענין שלא הסתכלו רק בחינת אחוריים דמשה מבואר לקמן פ' קרח אות א' ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Tisa 15:1
@@ -12121,7 +12119,7 @@ This is what Moses said: “And now, if You will forgive their sin” – that i
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/15:1)
 
 
-**ודיבר ה' אל משה פנים אל פנים.**הנה כתיב כמים הפנים לפנים כן לב האדם אל אדם (משלי כ״ז:י״ט), בשם הבעל שם טוב נשמתו בגנזי מרומים, כשאדם עומד אצל מים נראה הצל שלו גדול על המים, וכשהאדם מרכין את עצמו, כן הצל נעשה קטן, וכל מה שהאדם מרכין עצמו יותר אצל המים נעשה הצל קטן עוד יותר, עד שכשהאדם משים הפנים שלו על המים אזי בא גם הפנים של הצל נגד פניו של האדם, כן לב האדם לאדם, כשאדם חושב בעצמו שהוא גדול, אזי חבירו גם כן גדול, וכשאדם מקטין עצמו לפני חבירו, אזי חבירו גם כן מקטין את עצמו, עד שהקטנות הוא שלא יוכל יותר להקטין, אז גם חבירו עושה כן, ואז נעשה בהם השווי, ונעשה בהם שיהיו שוים, וזהו שנאמר אצל משה ודיבר ה' אל משה פנים אל פנים כאשר ידבר איש אל רעהו, ר"ל לפי הקטנות של איש נגד חבירו כן חבירו הוא גם כן קטן, ונעשים שוים פנים אל פנים, כן משה מאחר שהיה מקטין את עצמו נגד הבורא ברוך הוא, כן כביכול הקטין הבורא את עצמו נגד משה ודיבר עמו פנים אל פנים, נמצא פנים של הבורא הוא כמו הצל שנעשה לפי ערך הפנים של משה, וזו המדרגה אין יכול שום אדם, רק משה שהוא הדעת וכו': (אור החכמה פ' ויקהל)
+**ודיבר ה' אל משה פנים אל פנים.** הנה כתיב כמים הפנים לפנים כן לב האדם אל אדם (משלי כ״ז:י״ט), בשם הבעל שם טוב נשמתו בגנזי מרומים, כשאדם עומד אצל מים נראה הצל שלו גדול על המים, וכשהאדם מרכין את עצמו, כן הצל נעשה קטן, וכל מה שהאדם מרכין עצמו יותר אצל המים נעשה הצל קטן עוד יותר, עד שכשהאדם משים הפנים שלו על המים אזי בא גם הפנים של הצל נגד פניו של האדם, כן לב האדם לאדם, כשאדם חושב בעצמו שהוא גדול, אזי חבירו גם כן גדול, וכשאדם מקטין עצמו לפני חבירו, אזי חבירו גם כן מקטין את עצמו, עד שהקטנות הוא שלא יוכל יותר להקטין, אז גם חבירו עושה כן, ואז נעשה בהם השווי, ונעשה בהם שיהיו שוים, וזהו שנאמר אצל משה ודיבר ה' אל משה פנים אל פנים כאשר ידבר איש אל רעהו, ר"ל לפי הקטנות של איש נגד חבירו כן חבירו הוא גם כן קטן, ונעשים שוים פנים אל פנים, כן משה מאחר שהיה מקטין את עצמו נגד הבורא ברוך הוא, כן כביכול הקטין הבורא את עצמו נגד משה ודיבר עמו פנים אל פנים, נמצא פנים של הבורא הוא כמו הצל שנעשה לפי ערך הפנים של משה, וזו המדרגה אין יכול שום אדם, רק משה שהוא הדעת וכו': (אור החכמה פ' ויקהל)
 
 
 And the Lord spoke to Moses face to face. Here it is written like water face to face, so answers man's heart to another (Proverbs 27:19), in the name of the Baal Shem Tov his soul in Heavenly Gardens, When a man stands in water, his shadow looks great on the water, and when the man lowers himself, the shadow becomes small, and everything that the person bends himself more in the water becomes even smaller shadow, until the person's face is on the water then the face of the shadow also comes against the person's face, yes the heart of a man to man, when a person thinks he is big, then his friend is also great, And when a person reduces himself before his friend, Then his friend also reduces himself, Until the smallest is that he can no longer reduce, Then his friend does likewise, and then the value is made, And we will make them equal, This is what Moses said, and the Lord spoke to Moses face to face when a man spoke to his neighbor, According to the smallness of a man against his neighbor, his friend is also small, Good deeds face to face, Yes Moses, since he would reduce himself against the Creator, blessed be He, Yes, as it were, the Creator reduced himself to Moses and spoke to him face to face, Found in the interior of the Creator is like a shadow made according to the value of Moses' face, And no one can do that, Only Moses, who is the knowledgeable, etc.: (Or HaChochma P. Vayakhel)
@@ -12132,7 +12130,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/16:1)
 
 
-**ועתה אם נא מצאתי חן בעיניך הודיעני נא את דרכיך וגו',**שמעתי ממורי זלה"ה כל מה שאדם משיג בענין אלהות, הוא בחינת מלכות, אבל למעלה מזה אי אפשר להשיג כו' ודפח"ח: (בן פורת יוסף לפ' וישלח פן ג' דס"ה ע"ב).
+**ועתה אם נא מצאתי חן בעיניך הודיעני נא את דרכיך וגו',** שמעתי ממורי זלה"ה כל מה שאדם משיג בענין אלהות, הוא בחינת מלכות, אבל למעלה מזה אי אפשר להשיג כו' ודפח"ח: (בן פורת יוסף לפ' וישלח פן ג' דס"ה ע"ב).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 17:1
@@ -12148,7 +12146,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/18:1)
 
 
-**וחנותי את אשר אחון וגו'.**יובן על פי מה שכתוב בזוהר (בתק"ז תיקון י') האי מלה דלא נפקא בדחילו ורחימו לא פרחת לעילא, פירוש, כי קול ודיבור הם נגד זכר ונקיבה שהם **ו"ה** של שם הוי"ה ברוך הוא, ואם נפקי בלא דחילו ורחימו שהם אבא ואמא **י"ה** של השם, הוא עושה פירוד ח"ו, ובפרט שכל עיקר הכוונה בתפלה ובלימוד, כדי להעלות הדיבורים אל שרשם מתתא לעילא, כי כמו שתחלת בריאת העולמות היה בכ"ב אותיות התורה כמו שכתוב (בהקדמת הזוהר ד"ה ע"א) באורייתא איברי עלמא שהם הכ"ב אתוון דאורייתא, ומהם היה ההשפעה וקיום העולמות מעלא לתתא, כן צריך האדם להעלות הדיבורים מתתא לעילא אל שרשם, דהיינו כשאדם מדבק ומחבר דיבור עם דיבור וקול עם קול והבל עם הבל ומחשבה עם מחשבה שהם ד' אותיות שם הוי"ה כידוע, ואם האדם עושה כן כל דיבוריו פורחין לעילא אל שרשם, ובזה הוא גורם שהדיבורים באים לפניו יתברך שמו ומסתכל בהם, ובזה הוא נענה בתפלתו, כי ההסתכלות הוא כעין השפעה מעילא לתתא, וכאשר השם יתברך מסתכל הוא קיום העולמות כולם, כי למעלה אין שם שעות וזמן, כי ברגע אחד באה ההשפעה מהמעיין העליון הנובע תמיד דדרכו להטיב ולהשפיע לבריותיו רק שיהיה המקבל ראוי לקבל, ואם הוא מתפלל או לומד תורה בענין הזה, הוא נעשה כצינור אל המעיין העליון הממשיך ומשפיע שפע טובה לו ולכל העולם כולו, והנה מלת אשר יש לפרש בלשון שבח והלל, כמו (בפ' ויצא) באשרי כי אשרוני וגו', ויש לפרשו גם כן בלשון הסתכלות כמו (בפ' בלק) אשורנו ולא עתה, ובזה יובן פירוש הפסוק וחנותי, את אשר, הינו למי שמשבח ומהלל אותי ב**א"ת** שהם הכ"ב אתוון דאורייתא מן **א** עד **ת**, ובאופן אם יגרום בדיבורו בתפלתו ובלימודו, את אשר, שיעלו הדיבורים לעילא אל שרשם ויגרום, **אשר**, ע"פ פירוש השני שהוא לשון הסתכלות, ובוודאי אז אחון אותו, כי ההסתכלות הוא עניית התפלה והשאלה: (לקוטים יקרים ד"י ע"א, רמזי תורה פ' תשא, והוא בקיצור בכתר שם טוב ד"כ ע"ב).
+**וחנותי את אשר אחון וגו'.** יובן על פי מה שכתוב בזוהר (בתק"ז תיקון י') האי מלה דלא נפקא בדחילו ורחימו לא פרחת לעילא, פירוש, כי קול ודיבור הם נגד זכר ונקיבה שהם **ו"ה** של שם הוי"ה ברוך הוא, ואם נפקי בלא דחילו ורחימו שהם אבא ואמא **י"ה** של השם, הוא עושה פירוד ח"ו, ובפרט שכל עיקר הכוונה בתפלה ובלימוד, כדי להעלות הדיבורים אל שרשם מתתא לעילא, כי כמו שתחלת בריאת העולמות היה בכ"ב אותיות התורה כמו שכתוב (בהקדמת הזוהר ד"ה ע"א) באורייתא איברי עלמא שהם הכ"ב אתוון דאורייתא, ומהם היה ההשפעה וקיום העולמות מעלא לתתא, כן צריך האדם להעלות הדיבורים מתתא לעילא אל שרשם, דהיינו כשאדם מדבק ומחבר דיבור עם דיבור וקול עם קול והבל עם הבל ומחשבה עם מחשבה שהם ד' אותיות שם הוי"ה כידוע, ואם האדם עושה כן כל דיבוריו פורחין לעילא אל שרשם, ובזה הוא גורם שהדיבורים באים לפניו יתברך שמו ומסתכל בהם, ובזה הוא נענה בתפלתו, כי ההסתכלות הוא כעין השפעה מעילא לתתא, וכאשר השם יתברך מסתכל הוא קיום העולמות כולם, כי למעלה אין שם שעות וזמן, כי ברגע אחד באה ההשפעה מהמעיין העליון הנובע תמיד דדרכו להטיב ולהשפיע לבריותיו רק שיהיה המקבל ראוי לקבל, ואם הוא מתפלל או לומד תורה בענין הזה, הוא נעשה כצינור אל המעיין העליון הממשיך ומשפיע שפע טובה לו ולכל העולם כולו, והנה מלת אשר יש לפרש בלשון שבח והלל, כמו (בפ' ויצא) באשרי כי אשרוני וגו', ויש לפרשו גם כן בלשון הסתכלות כמו (בפ' בלק) אשורנו ולא עתה, ובזה יובן פירוש הפסוק וחנותי, את אשר, הינו למי שמשבח ומהלל אותי ב**א"ת** שהם הכ"ב אתוון דאורייתא מן **א** עד **ת**, ובאופן אם יגרום בדיבורו בתפלתו ובלימודו, את אשר, שיעלו הדיבורים לעילא אל שרשם ויגרום, **אשר**, ע"פ פירוש השני שהוא לשון הסתכלות, ובוודאי אז אחון אותו, כי ההסתכלות הוא עניית התפלה והשאלה: (לקוטים יקרים ד"י ע"א, רמזי תורה פ' תשא, והוא בקיצור בכתר שם טוב ד"כ ע"ב).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 19:1
@@ -12156,7 +12154,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/19:1)
 
 
-**ה' ה' אל רחום וחנון וגו'.****אל** הוא המדה הראשונה מי"ג מדות, ששני הויו"ת הראשונות אינם נכללים בין הי"ג מדות, כנודע שבהירות הוי"ה גדול ואין עולם התחתון יכול לקבלו כי אם על ידי אמצעות, ועל כן המדה ראשונה הוא אל, ופעם אחרת שמעתי ששני הויו"ת הנ"ל הם, א' רומז אל הוי"ה העליונה, והב' הוא הוי"ה שכח הפועל בנפעל דהיינו מה שבעולמות התחתונים ודוק, ועל כן המדה ראשונה הוא **אל**, כי **אל"ף** היינו **פל"א** שעולם העליון מופלא מהתחתון, ואחר כך נמשך ממנו לרצון לעולם התחתון, והמשכות **ו** אל אות כ' נעשה **ל** וכו' ע"ש: (לקוטי אמרים די"ז ע"ד ד"ה לעולם ישנה אדם).
+**ה' ה' אל רחום וחנון וגו'. אל** הוא המדה הראשונה מי"ג מדות, ששני הויו"ת הראשונות אינם נכללים בין הי"ג מדות, כנודע שבהירות הוי"ה גדול ואין עולם התחתון יכול לקבלו כי אם על ידי אמצעות, ועל כן המדה ראשונה הוא אל, ופעם אחרת שמעתי ששני הויו"ת הנ"ל הם, א' רומז אל הוי"ה העליונה, והב' הוא הוי"ה שכח הפועל בנפעל דהיינו מה שבעולמות התחתונים ודוק, ועל כן המדה ראשונה הוא **אל**, כי **אל"ף** היינו **פל"א** שעולם העליון מופלא מהתחתון, ואחר כך נמשך ממנו לרצון לעולם התחתון, והמשכות **ו** אל אות כ' נעשה **ל** וכו' ע"ש: (לקוטי אמרים די"ז ע"ד ד"ה לעולם ישנה אדם).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 20:1
@@ -12180,7 +12178,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/22:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/22:1)
 
 
-**ורב חסד.**סוד כי חפץ חסד הוא (מיכה זי"ן י"ח) האמור במדות דא"א, ובזעיר אנפין נאמר ורב חסד, ובמקום אחר נקרא זעיר אנפין חסד סתם כמו שנאמר (מיכה זי"ן כ') חסד לאברהם, משל על זה, אדם שהוא מכניס אורח, והוא הנקרא בעל חסד, דהיינו כשרואה [את] האורח מכניסו לתוך ביתו ועושה עמו חסד, אבל אין לו התלהבות וחשקות תמיד להכניס אורחים ולעשות עמהם חסד, ולחזור אחר זה, אלא אם נזדמן לו אורח עושה עמו חסד, ויש שאינו נפסק מרצונו הזה, שהוא חושק תמיד לעשות חסד עם בני אדם, ומחזיר תמיד אחריהם כמו אברהם אבינו עליו השלום שהיה מצטער מאוד [שיהיו] לו אורחים לעשות עמהם חסד, המדה הזו באריך שנקרא רצון, שרצונו תמיד לעשות עמהם חסד, לכן כתיב במדותיו כי חפץ חסד הוא, ורצונו תמיד לעשות חסד, ובזעיר אנפין הוא מדה סתם שאין לו רצון זה כמו באריך אנפין, אך בשעה שא"א מאיר בזעיר אנפין, נקרא אז זעיר אנפין ורב חסד, שאז קיבל מא"א חסדים הרבה: (ליקוטים יקרים ד"ד ע"ד).
+**ורב חסד.** סוד כי חפץ חסד הוא (מיכה זי"ן י"ח) האמור במדות דא"א, ובזעיר אנפין נאמר ורב חסד, ובמקום אחר נקרא זעיר אנפין חסד סתם כמו שנאמר (מיכה זי"ן כ') חסד לאברהם, משל על זה, אדם שהוא מכניס אורח, והוא הנקרא בעל חסד, דהיינו כשרואה [את] האורח מכניסו לתוך ביתו ועושה עמו חסד, אבל אין לו התלהבות וחשקות תמיד להכניס אורחים ולעשות עמהם חסד, ולחזור אחר זה, אלא אם נזדמן לו אורח עושה עמו חסד, ויש שאינו נפסק מרצונו הזה, שהוא חושק תמיד לעשות חסד עם בני אדם, ומחזיר תמיד אחריהם כמו אברהם אבינו עליו השלום שהיה מצטער מאוד [שיהיו] לו אורחים לעשות עמהם חסד, המדה הזו באריך שנקרא רצון, שרצונו תמיד לעשות עמהם חסד, לכן כתיב במדותיו כי חפץ חסד הוא, ורצונו תמיד לעשות חסד, ובזעיר אנפין הוא מדה סתם שאין לו רצון זה כמו באריך אנפין, אך בשעה שא"א מאיר בזעיר אנפין, נקרא אז זעיר אנפין ורב חסד, שאז קיבל מא"א חסדים הרבה: (ליקוטים יקרים ד"ד ע"ד).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 23:1
@@ -12188,7 +12186,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/23:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/23:1)
 
 
-**נושא עון.**שמעתי ממורי פירוש הש"ס בד"ה (די"ז ע"א) נושא עון חד אמר נושא וחד אמר כובש וכך הוא המדה וכו' ועון עצמו אינו נמחק, וביאר כי אלו ג' קוין חג"ת **[חסד גבורה תפארת]** מתפשטין מן רום המעלות עד התהום מקום הקליפה, וחסד במקום הקדושה למעלה הוא עונג, וכשנתפשט למטה בקליפה הוא זנות, וזהו שאמרו (בספר יצירה פרק ב') אין למעלה מענג ואין למטה מנגע, וקו התפארת בהתפשטו למטה במקום הקליפה הוא הגאוה, וקו הגבורה למטה הוא כעס וע"ז, והוא כשלהבת קשורה בגחלת זה בזה עד למעלה, רק למטה הוא בלי דעת בסוד מאמר חכמינו ז"ל (שבת דל"ג ע"ב) נשים דעתן קלה, שהרשעים הם בחינת נוקבא דעתן קלה עליהם, ולמעלה הוא עם הדעת שנותן דעתו שיתענג יותר בעבודת השם יתברך ולא במקום הטינופת, ובחינת התשובה הוא הדעת וכו' וכמו ששמעתי האומר אחטא ואשוב כו' (יומא דפ"ה ע"ב), ובזה יובן נושא עון וכו' ועון עצמו אינו נמחק, כי דבר גשמיי ומאוס אינו יכול לעלות למעלה במקום שורש התענוג וכו' וכך הוא המדה, ר"ל מדת רב חסד שהוא התענוג שהוא חסד, התענוג נתלבש זה בתוך זה וכו', וחד אמר כובש וכו' ודפח"ח: (תולדות יעקב יוסף בסופו דר"ח ע"א).
+**נושא עון.** שמעתי ממורי פירוש הש"ס בד"ה (די"ז ע"א) נושא עון חד אמר נושא וחד אמר כובש וכך הוא המדה וכו' ועון עצמו אינו נמחק, וביאר כי אלו ג' קוין חג"ת **[חסד גבורה תפארת]** מתפשטין מן רום המעלות עד התהום מקום הקליפה, וחסד במקום הקדושה למעלה הוא עונג, וכשנתפשט למטה בקליפה הוא זנות, וזהו שאמרו (בספר יצירה פרק ב') אין למעלה מענג ואין למטה מנגע, וקו התפארת בהתפשטו למטה במקום הקליפה הוא הגאוה, וקו הגבורה למטה הוא כעס וע"ז, והוא כשלהבת קשורה בגחלת זה בזה עד למעלה, רק למטה הוא בלי דעת בסוד מאמר חכמינו ז"ל (שבת דל"ג ע"ב) נשים דעתן קלה, שהרשעים הם בחינת נוקבא דעתן קלה עליהם, ולמעלה הוא עם הדעת שנותן דעתו שיתענג יותר בעבודת השם יתברך ולא במקום הטינופת, ובחינת התשובה הוא הדעת וכו' וכמו ששמעתי האומר אחטא ואשוב כו' (יומא דפ"ה ע"ב), ובזה יובן נושא עון וכו' ועון עצמו אינו נמחק, כי דבר גשמיי ומאוס אינו יכול לעלות למעלה במקום שורש התענוג וכו' וכך הוא המדה, ר"ל מדת רב חסד שהוא התענוג שהוא חסד, התענוג נתלבש זה בתוך זה וכו', וחד אמר כובש וכו' ודפח"ח: (תולדות יעקב יוסף בסופו דר"ח ע"א).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 24:1
@@ -12204,7 +12202,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/25:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/25:1)
 
 
-**נושא עון ופשע וחטאה וגו'.**שמעתי ממורי פירוש הענין, בחטא ראשון שחטא אדם, נזדמן לו חטא אחר כדי שישוב ממנו, ועל ידי זה יהיה כפרת חטא הא', וכשרואה יצר הרע כך, מתגבר עליו בחטא ב', ומכל מקום השם יתברך מליץ בעדו, [וזהו] על שלשה פשעי ישראל וגו' (עמוס ב׳:ו׳) וכאשר חטא ג' פעמים, אז נתלבש נפשו ורוחו ונשמתו בקליפות ר"ל, ועבירה גוררת עבירה, ודרכי התשובה נמנעו ממנו, עד שירוחם משמים, וזהו שאמר הנביא (איכה ג׳:מ׳) נחפשה דרכינו ונחקורה ונשובה וכו', כי אחר שנעשה הכל כמישור בעיניו, על ידי כי השמן לב העם (ישעיהו ו׳:י׳), וצריך חיפוש וחיקור שידע שחטא, אז ישוב עדיו יתברך וק"ל: (בן פורת יוסף דקכ"ז ע"ב).
+**נושא עון ופשע וחטאה וגו'.** שמעתי ממורי פירוש הענין, בחטא ראשון שחטא אדם, נזדמן לו חטא אחר כדי שישוב ממנו, ועל ידי זה יהיה כפרת חטא הא', וכשרואה יצר הרע כך, מתגבר עליו בחטא ב', ומכל מקום השם יתברך מליץ בעדו, [וזהו] על שלשה פשעי ישראל וגו' (עמוס ב׳:ו׳) וכאשר חטא ג' פעמים, אז נתלבש נפשו ורוחו ונשמתו בקליפות ר"ל, ועבירה גוררת עבירה, ודרכי התשובה נמנעו ממנו, עד שירוחם משמים, וזהו שאמר הנביא (איכה ג׳:מ׳) נחפשה דרכינו ונחקורה ונשובה וכו', כי אחר שנעשה הכל כמישור בעיניו, על ידי כי השמן לב העם (ישעיהו ו׳:י׳), וצריך חיפוש וחיקור שידע שחטא, אז ישוב עדיו יתברך וק"ל: (בן פורת יוסף דקכ"ז ע"ב).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 26:1
@@ -12228,7 +12226,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/28:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/28:1)
 
 
-**פן תכרות ברית ליושב הארץ וזנו אחרי אלהיהן וגו'.**בכתבי קודש להרב סעדיא הלוי בעל ספר נוה צדק נמצא כתוב דיש ליזהר שלא לעשות זיווג עם אשתו בלילה שנולד אותו איש [בליל ניטל], ואם לא כן תרדפנו רוח רעה, כי הזמן גרמא שיוליד בן פריץ, וגילה הבעל שם טוב זכותו יגן עלינו כי המשומדים שיש בעולם הן הם שיצאו מזיווג אותו הלילה, ולפי זה סרה מהר תמיהת הנשים שיודעות בבירור שלא נבעלו לגוי, ובניהם נשתמדו ר"ל, דאפשר מאותו הלילה: (ס' שמירת הנפש דט"ז בדפוס מונקאטש תרע"א).
+**פן תכרות ברית ליושב הארץ וזנו אחרי אלהיהן וגו'.** בכתבי קודש להרב סעדיא הלוי בעל ספר נוה צדק נמצא כתוב דיש ליזהר שלא לעשות זיווג עם אשתו בלילה שנולד אותו איש [בליל ניטל], ואם לא כן תרדפנו רוח רעה, כי הזמן גרמא שיוליד בן פריץ, וגילה הבעל שם טוב זכותו יגן עלינו כי המשומדים שיש בעולם הן הם שיצאו מזיווג אותו הלילה, ולפי זה סרה מהר תמיהת הנשים שיודעות בבירור שלא נבעלו לגוי, ובניהם נשתמדו ר"ל, דאפשר מאותו הלילה: (ס' שמירת הנפש דט"ז בדפוס מונקאטש תרע"א).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 29:1
@@ -12236,7 +12234,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/29:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/29:1)
 
 
-**כל פטר רחם לי וכל מקנך תזכר וגו'.**פירש הרב [הבעל שם טוב זי"ע] כשאדם עושה מצוה מתקן כל רמ"ח אברים של קומה הקדושה, ולכן מעורר השפעת רחמים לעולם, והוא נעשה מרמ"ח **רחם**, שבא לעולם רחמים, ואם בהיפך ח"ו שעשה עבירה, הגביר קומת הקליפה ונעשה חרם ר"ל, והענין שיש רפ"ח ניצוצין שצריך לתקן כל אחד ואחד בבחינתו, וכמו שמבואר בכתבי האר"י ז"ל, ואם כן כשאדם ח"ו עושה עבירה גורם להוריד רפ"ח ניצוצין מבחינתו אל הקליפות, וצריך האדם בתשובתו להעלות הרפ"ח ניצוצין, ואם כן צריך להוריד החיות שלו להעלות הרפ"ח ניצוצין, ואם כן נעשה עם החיות שלו רפ"ט ואז נעשה רח"ם לעולם, וזהו שאמר הכתוב כל פט"ר רח"ם לי, והבן:
+**כל פטר רחם לי וכל מקנך תזכר וגו'.** פירש הרב [הבעל שם טוב זי"ע] כשאדם עושה מצוה מתקן כל רמ"ח אברים של קומה הקדושה, ולכן מעורר השפעת רחמים לעולם, והוא נעשה מרמ"ח **רחם**, שבא לעולם רחמים, ואם בהיפך ח"ו שעשה עבירה, הגביר קומת הקליפה ונעשה חרם ר"ל, והענין שיש רפ"ח ניצוצין שצריך לתקן כל אחד ואחד בבחינתו, וכמו שמבואר בכתבי האר"י ז"ל, ואם כן כשאדם ח"ו עושה עבירה גורם להוריד רפ"ח ניצוצין מבחינתו אל הקליפות, וצריך האדם בתשובתו להעלות הרפ"ח ניצוצין, ואם כן צריך להוריד החיות שלו להעלות הרפ"ח ניצוצין, ואם כן נעשה עם החיות שלו רפ"ט ואז נעשה רח"ם לעולם, וזהו שאמר הכתוב כל פט"ר רח"ם לי, והבן:
 
 
 ###### Ba'al Shem Tov, Ki Tisa 29:2
@@ -12252,7 +12250,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/30:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tisa/r/30:1)
 
 
-**בחריש ובקציר תשבות.**הכלל הוא שצריך אדם להכין עצמו לעבודת הבורא יתברך שמו, כל חד לפום שיעורא דיליה, והיינו להכין את עצמו בכל בוקר, ולעשות הכנה במעשה המצוות, או בלימוד תורה, כדי שיוכל אחר כך לילך להתפלל לפני קונו יתברך שמו, ועל דרך זה בימות השבוע, היינו ביום ד' ה' ו' צריך להכין עצמו לשבת, כי מי שטרח בערב שבת יאכל בשבת (ע"ז ד"ג ע"א), והוא מה שאמר הריב"ש טוב זצ"ל בפירוש הכתוב בחריש ובקציר תשבות, כי **חרש** הוא ר"ת חמישי רביעי ששי, ר"ל כמו שהחרישה הא הכנה לזריעה וקצירה, כך אלו השלשה ימים שייכים לשבת הבא, להכין עצמו בכל מיני הכנות מה שיוכל לעבוד את בוראו ביום השבת, דהוא הזריעה, ואחר כך בג' ימים שאחר השבת היינו א' ב' ג' יהיה הקצירה, שיקבל כל ההשפעות שירדו לו בתפלת שבת, וכך הם כל ימי השבוע שלשה ימים לפני השבת, ושלשה ימים לאחר השבת ושבת באמצע וכו': (עבודת ישראל אבות פ"א מ"ה).
+**בחריש ובקציר תשבות.** הכלל הוא שצריך אדם להכין עצמו לעבודת הבורא יתברך שמו, כל חד לפום שיעורא דיליה, והיינו להכין את עצמו בכל בוקר, ולעשות הכנה במעשה המצוות, או בלימוד תורה, כדי שיוכל אחר כך לילך להתפלל לפני קונו יתברך שמו, ועל דרך זה בימות השבוע, היינו ביום ד' ה' ו' צריך להכין עצמו לשבת, כי מי שטרח בערב שבת יאכל בשבת (ע"ז ד"ג ע"א), והוא מה שאמר הריב"ש טוב זצ"ל בפירוש הכתוב בחריש ובקציר תשבות, כי **חרש** הוא ר"ת חמישי רביעי ששי, ר"ל כמו שהחרישה הא הכנה לזריעה וקצירה, כך אלו השלשה ימים שייכים לשבת הבא, להכין עצמו בכל מיני הכנות מה שיוכל לעבוד את בוראו ביום השבת, דהוא הזריעה, ואחר כך בג' ימים שאחר השבת היינו א' ב' ג' יהיה הקצירה, שיקבל כל ההשפעות שירדו לו בתפלת שבת, וכך הם כל ימי השבוע שלשה ימים לפני השבת, ושלשה ימים לאחר השבת ושבת באמצע וכו': (עבודת ישראל אבות פ"א מ"ה).
 
 
 ###### Ba'al Shem Tov, Ki Tisa 30:2
@@ -12274,7 +12272,7 @@ And the Lord spoke to Moses face to face. Here it is written like water face to 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayakhel/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayakhel/r/1:1)
 
 
-**לא תבערו אש בכל מושבותיכם ביום השבת.**מהבעש"ט זלה"ה, פירוש המשנה (שבת דמ"ד ע"א) מטלטלין נר חדש וכו' ר' שמעון אומר כל הנרות מטלטלין חוץ מן הנר הדולק בשבת, והוא דנשמת אדם קרוייה נר שנאמר (משלי כ׳:כ״ז) נר ה' נשמת אדם וחכמינו ז"ל דרשו (רבתי אמור פל"א סי' ד') נרך בידי וכו', ובזוהר הקדוש (תרומה דק"נ ע"ב) כי בשבת יוצאין כל הנשמות מגיהנם חוץ ממחללי שבת, ובזה יובן, מטלטלין נר חדש, ר"ל נשמה הקרוייה נר שלא נתלכלכה בצואת עונותיו מטלטלין ומוציאין אותה מגיהנם בשבת, אבל לא ישן שנתיישן בעונותיו, ר' שמעון אומר כל הנרות מטלטלין חוץ מנר הדולק בשבת, שמחלל השבת, שדולק נשמתו בגיהנם גם כן בשבת מדה כנגד מדה, ודפח"ח:
+**לא תבערו אש בכל מושבותיכם ביום השבת.** מהבעש"ט זלה"ה, פירוש המשנה (שבת דמ"ד ע"א) מטלטלין נר חדש וכו' ר' שמעון אומר כל הנרות מטלטלין חוץ מן הנר הדולק בשבת, והוא דנשמת אדם קרוייה נר שנאמר (משלי כ׳:כ״ז) נר ה' נשמת אדם וחכמינו ז"ל דרשו (רבתי אמור פל"א סי' ד') נרך בידי וכו', ובזוהר הקדוש (תרומה דק"נ ע"ב) כי בשבת יוצאין כל הנשמות מגיהנם חוץ ממחללי שבת, ובזה יובן, מטלטלין נר חדש, ר"ל נשמה הקרוייה נר שלא נתלכלכה בצואת עונותיו מטלטלין ומוציאין אותה מגיהנם בשבת, אבל לא ישן שנתיישן בעונותיו, ר' שמעון אומר כל הנרות מטלטלין חוץ מנר הדולק בשבת, שמחלל השבת, שדולק נשמתו בגיהנם גם כן בשבת מדה כנגד מדה, ודפח"ח:
 (כתר שם טוב ח"ב די"ז ע"א, צפנת פענח דצ"ג ע"ג).
 
 
@@ -12299,12 +12297,12 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayakhel/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayakhel/r/2:1)
 
 
-**ויעש בצלאל את הארון וגו'.**ובמדרש (תנחומא סי' זיי"ן) בשביל ששם צילו של הקדוש ברוך הוא בין שני הכרובים וכו', מעשה מבעל שם עליו השלום, שהיה אומר שיעור כדרכו, והיה אומר בזה הלשון, כי זה הכלי הוא מעפר ויש לו התחברות על ידי אדם, ואמר, שהחומר הוא חומר פשוט, אך העיקר הוא הצורה, על דרך סוף מעשה במחשבה תחלה, לכן הכלי תקבל מחכמתו, דהינו חיותו של האדם תקבל בחיות הכלי, ויש בהכלי שכל נאצל מהאומן, לכן יכולין להכיר בהעובדא דהכלי כל ההנהגה וטובו של האומן, כי ידוע שבהענף יש כח מהשורש וד"ל, והיה עומד לפניו כד נאה של שכר, והיה אומר, נמצא בכלי זה אני רואה, שהאומן שלה הוא איש בלא רגלים, ונמצא התחברות כלי זה מכח אצילות ושכל, לאפוקי אם מוציאין השכל שלו מהכלי זה, אזי הכלי הזה אין לו שום התחברות, ואחר השיעור לקח תלמיד אחד הכד בידו לעמוד אותו על ספסל ותיכף בעמידת הכלי נתפרד לפירורים כבראשונה:
+**ויעש בצלאל את הארון וגו'.** ובמדרש (תנחומא סי' זיי"ן) בשביל ששם צילו של הקדוש ברוך הוא בין שני הכרובים וכו', מעשה מבעל שם עליו השלום, שהיה אומר שיעור כדרכו, והיה אומר בזה הלשון, כי זה הכלי הוא מעפר ויש לו התחברות על ידי אדם, ואמר, שהחומר הוא חומר פשוט, אך העיקר הוא הצורה, על דרך סוף מעשה במחשבה תחלה, לכן הכלי תקבל מחכמתו, דהינו חיותו של האדם תקבל בחיות הכלי, ויש בהכלי שכל נאצל מהאומן, לכן יכולין להכיר בהעובדא דהכלי כל ההנהגה וטובו של האומן, כי ידוע שבהענף יש כח מהשורש וד"ל, והיה עומד לפניו כד נאה של שכר, והיה אומר, נמצא בכלי זה אני רואה, שהאומן שלה הוא איש בלא רגלים, ונמצא התחברות כלי זה מכח אצילות ושכל, לאפוקי אם מוציאין השכל שלו מהכלי זה, אזי הכלי הזה אין לו שום התחברות, ואחר השיעור לקח תלמיד אחד הכד בידו לעמוד אותו על ספסל ותיכף בעמידת הכלי נתפרד לפירורים כבראשונה:
 (כתבי קודש דכ"ו ע"א).
 
 
 **And Betzalel made the ark…** (37:1)
-For the shadow of the Holy One was there, between the Cherubim.⁸ *Midrash Tanchuma*,*VaYakhel* 7
+For the shadow of the Holy One was there, between the Cherubim.⁸ *Midrash Tanchuma*, *VaYakhel* 7
 The Baal Shem Tov once taught his students the following lesson. Pointing to a cask of beer that was in the room, he said, “This cask is made from clay and formed by human hands. Its material substance is simple, for the main thing is its form, as it is said, ‘The last in deed is the first in thought.’⁹ Thus, the vessel is actually formed from the craftsman’s thoughts, so that the life-force of the craftsman is embodied in the life-force of the vessel, and his intellect radiates into it. It is therefore possible to discern in the vessel the entire personality and conduct of its maker, just as a branch bears the life-force of the root.
 “It turns out, then, that I can see in this cask that it was made by a craftsman who had no legs. Now, if the existence of the cask depends upon the presence of his wisdom, were we to remove his wisdom from it, it would lack any unifying factor.”
 After the class, one of the students lifted the cask and set it on one of the benches. As soon as he did so, the entire cask crumbled into dust, as though it never existed.¹⁰
@@ -12372,7 +12370,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Pekudei/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Pekudei/r/2:1)
 
 
-**המשכן משכן.**ובמדרש (רבה ותנתומא סי' ב') שנתמשכן שני פעמים וכו' עיין לקמן פ' בלק אות ו':
+**המשכן משכן.** ובמדרש (רבה ותנתומא סי' ב') שנתמשכן שני פעמים וכו' עיין לקמן פ' בלק אות ו':
 
 
 ###### Ba'al Shem Tov, Pekudei 3:1
@@ -12407,7 +12405,7 @@ R. Israel of Kozhnitz related a tradition from the Baal Shem Tov not to make *l�
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/1:1)
 
 
-**ויקרא אל משה וידבר ה' אליו מאהל מועד לאמר.**אמר מרן הריב"ש טוב שכל הרפואות למד מפסוק ויקרא אל משה, עיין לקוטי תורה פ' וירא ותבין:
+**ויקרא אל משה וידבר ה' אליו מאהל מועד לאמר.** אמר מרן הריב"ש טוב שכל הרפואות למד מפסוק ויקרא אל משה, עיין לקוטי תורה פ' וירא ותבין:
 (היכל הברכה ר"פ ויקרא).
 
 
@@ -12439,7 +12437,7 @@ The Baal Shem Tov cured people only through Unifications, by unifying and uplift
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/4:1)
 
 
-**ומן הצאן.**סוד צאן כבשים או עזים הם בחינת עליות עולמות, בחינות מלכות, שיש בה הנהגות של דין וחסד, וצאן כלול שניהם, כי כל צאן הוא בחינת יחוד כידוע ממרן אלוהיי הבעש"ט:
+**ומן הצאן.** סוד צאן כבשים או עזים הם בחינת עליות עולמות, בחינות מלכות, שיש בה הנהגות של דין וחסד, וצאן כלול שניהם, כי כל צאן הוא בחינת יחוד כידוע ממרן אלוהיי הבעש"ט:
 (אוצר החיים ויקרא דכ"ה ע"ד).
 
 
@@ -12473,7 +12471,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/6:1)
 
 
-**אשה ריח ניחוח לה'.**רמז שיש במקרא זה לסוד הריח מבואר לעיל פ' משפטים אות זיי"ן, וע"ע פ' בראשית אות ב':
+**אשה ריח ניחוח לה'.** רמז שיש במקרא זה לסוד הריח מבואר לעיל פ' משפטים אות זיי"ן, וע"ע פ' בראשית אות ב':
 
 
 ###### Ba'al Shem Tov, Vayikra 7:1
@@ -12502,7 +12500,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/8:1)
 
 
-**כי כל שאור וכל דבש לא תקטירו וגו'.**פירוש הרמז בשאור ודבש לגבהות שהם מרתיחים ועולים כמו הגבהות שמגביה לב האדם, והם דיני הקטנות, כי קטן רוצה להיות גדול והדיוט קופץ בראש (מגילה די"ב ע"ב), ואמר הכתוב לא תקטירו ממנו אשה לה', לעבוד על ידי גבהות, רק קרבן ראשית, ר"ל ראשית ההתקרבות להשם יתברך מותר להיות בגבהות, אבל אחר כך, אל מזבח העליון לא יעלו לריח ניחוח, שאין נחת רוח לפניו יתברך שמו בגבהות ח"ו, כי תועבת ה' כל גבה לב [כתיב (משלי ט״ז:ה׳) ודרשו רבותינו ז"ל (סוטה ד"ה ע"א)] אפילו בכל שהוא:
+**כי כל שאור וכל דבש לא תקטירו וגו'.** פירוש הרמז בשאור ודבש לגבהות שהם מרתיחים ועולים כמו הגבהות שמגביה לב האדם, והם דיני הקטנות, כי קטן רוצה להיות גדול והדיוט קופץ בראש (מגילה די"ב ע"ב), ואמר הכתוב לא תקטירו ממנו אשה לה', לעבוד על ידי גבהות, רק קרבן ראשית, ר"ל ראשית ההתקרבות להשם יתברך מותר להיות בגבהות, אבל אחר כך, אל מזבח העליון לא יעלו לריח ניחוח, שאין נחת רוח לפניו יתברך שמו בגבהות ח"ו, כי תועבת ה' כל גבה לב [כתיב (משלי ט״ז:ה׳) ודרשו רבותינו ז"ל (סוטה ד"ה ע"א)] אפילו בכל שהוא:
 (כתר שם טוב ח"ב די"ח ע"ב).
 
 
@@ -12520,7 +12518,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/9:1)
 
 
-**על כל קרבנך תקריב מלח.**עיין לעיל פ' יתרו אות כ"ו בפירוש הודו בביאור פסוק ארץ פרי למלחה:
+**על כל קרבנך תקריב מלח.** עיין לעיל פ' יתרו אות כ"ו בפירוש הודו בביאור פסוק ארץ פרי למלחה:
 
 
 ###### Ba'al Shem Tov, Vayikra 10:1
@@ -12528,7 +12526,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayikra/r/10:1)
 
 
-**אם הכהן המשיח יחטא לאשמת העם.**משל שנשלח בן המלך מאביו ולא היה יכול להחזירו, עד שהוצרך שר אחד לפשוט בגדיו החשובים ולבש בגדי פחותי הערך כדי שיתחבר עם בן המלך שנעשה הדיוט מן פחותי הערך וכו':
+**אם הכהן המשיח יחטא לאשמת העם.** משל שנשלח בן המלך מאביו ולא היה יכול להחזירו, עד שהוצרך שר אחד לפשוט בגדיו החשובים ולבש בגדי פחותי הערך כדי שיתחבר עם בן המלך שנעשה הדיוט מן פחותי הערך וכו':
 
 
 **If the anointed priest commits an [inadvertent] violation, bringing guilt to his people, the sacrifice for his violation shall be an unblemished young bull as a sin offering to G‑d.** (ibid. 4:3)
@@ -12592,7 +12590,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tzav/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tzav/r/2:1)
 
 
-**אם על תודה יקריבנו.**לפעמים יכול להמשיך טובות על ידי הדיבורים שהוא מדבר, למשל אם הוא בשביה, ידבר מאותו ענין ארבעה צריכין להודות וכו' (ברכות דנ"ד ע"ב), וכן כשחולה באיזה אבר ידבר באותו ענין בספירות העליונים השייכים לאותו אבר:
+**אם על תודה יקריבנו.** לפעמים יכול להמשיך טובות על ידי הדיבורים שהוא מדבר, למשל אם הוא בשביה, ידבר מאותו ענין ארבעה צריכין להודות וכו' (ברכות דנ"ד ע"ב), וכן כשחולה באיזה אבר ידבר באותו ענין בספירות העליונים השייכים לאותו אבר:
 (כתר שם טוב ח"ב ד"ד ע"א, לק"א ד"ד ע"ב)
 
 
@@ -12646,7 +12644,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/1:1)
 
 
-**ויאמר משה זה הדבר אשר צוה ה' תעשו וירא אליכם כבוד ה',**איתא בספרא (תורת כהנים שמיני) אותו היצר הרע העבירו מלבבכם, כשם שהוא יחיד בעולם כך תהא עבודתכם מיוחדת לפניו ע"ש, זה כלל גדול, שיהיה לאדם תמיד רק מחשבה אחת בעבודת הבורא יתברך שמו, כמו שכתוב (קהלת ג׳:י״ד) והאלהים עשה שייראו מלפניו וגו', והמה בקשו חשבונות רבים, שמכח רבות מחשבות מתבלבל, ויחשוב שכל דבר שיש בעולם הכל מלא מהבורא יתברך שמו וכו': ויחשוב שהכל בין עולם הגלגלים בין עולם המלאכים ועולם הכסא, הכל כאין נגדו יתברך, שכולם הם בתוך החלל צימצום אורו, שצימצם עצמו, והכל נעשה בדיבור אחד, ואם כן למה לו לימשך אחר שום תאוה שיש באותן העולמות, שהכל אינו רק דיבור אחד ממנו, ומוטב לדבק עצמו למעלה מהעולמות בבורא יתברך שמו, שהוא העיקר, ולא לדבק עצמו בטפל, וזהו כוונת הזוהר (תרומה דקל"ד ע"ב) זכאין אינון צדיקייא דידעין לשוואה רעותהון לעילא לגבי מלכא עילאה ולאו לגבי עלמא דא וכסופא ביטולא דיליה, שסוף כל העולמות לחרוב, ויחשוב תמיד וידבק עצמו בבורא יתברך מאהבה גמורה שהוא יותר מכל דבר שבעולם, שכל דבר טוב שיש בעולם הכל מושרש בו יתברך שמו:
+**ויאמר משה זה הדבר אשר צוה ה' תעשו וירא אליכם כבוד ה',** איתא בספרא (תורת כהנים שמיני) אותו היצר הרע העבירו מלבבכם, כשם שהוא יחיד בעולם כך תהא עבודתכם מיוחדת לפניו ע"ש, זה כלל גדול, שיהיה לאדם תמיד רק מחשבה אחת בעבודת הבורא יתברך שמו, כמו שכתוב (קהלת ג׳:י״ד) והאלהים עשה שייראו מלפניו וגו', והמה בקשו חשבונות רבים, שמכח רבות מחשבות מתבלבל, ויחשוב שכל דבר שיש בעולם הכל מלא מהבורא יתברך שמו וכו': ויחשוב שהכל בין עולם הגלגלים בין עולם המלאכים ועולם הכסא, הכל כאין נגדו יתברך, שכולם הם בתוך החלל צימצום אורו, שצימצם עצמו, והכל נעשה בדיבור אחד, ואם כן למה לו לימשך אחר שום תאוה שיש באותן העולמות, שהכל אינו רק דיבור אחד ממנו, ומוטב לדבק עצמו למעלה מהעולמות בבורא יתברך שמו, שהוא העיקר, ולא לדבק עצמו בטפל, וזהו כוונת הזוהר (תרומה דקל"ד ע"ב) זכאין אינון צדיקייא דידעין לשוואה רעותהון לעילא לגבי מלכא עילאה ולאו לגבי עלמא דא וכסופא ביטולא דיליה, שסוף כל העולמות לחרוב, ויחשוב תמיד וידבק עצמו בבורא יתברך מאהבה גמורה שהוא יותר מכל דבר שבעולם, שכל דבר טוב שיש בעולם הכל מושרש בו יתברך שמו:
 
 
 **And Moses said: This is the thing which the L‑rd commanded that you should do, so that the glory of the L‑rd may appear to you.** (Leviticus 9:6)
@@ -12687,7 +12685,7 @@ You should think, “I want to always give joy to Him, and serve Him constantly.
 
 This can be compared to a winter frost. If the ice on a river is thick at first, and then thins out, one can still cross the river, for the ice remains very strong. However, if we see that the ice is thin and weak, it is a sign that it was never [thick and] strong to begin with.
 Likewise, if we see a person who serves G‑d only occasionally, it is certain that he has never yet served Him properly, for had he served G‑d properly even once, he would serve Him always.
-*Ibid.*p.14a
+*Ibid.* p.14a
 
 
 ###### Ba'al Shem Tov, Shmini 3:1
@@ -12767,13 +12765,13 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/7:1)
 
 
-**ויאמר משה אל אהרן קרב אל המזבח וגו'.**ופירש רש"י לפי שהיה אהרן בוש וירא לגשת, אמר לו משה למה אתה בוש לכך נבחרת ע"כ, והוא תמוה משום שנבחר בזה לא יסתלק הבושה מעליו, והנה שמעתי מן אדוני אבי זקיני זללה"ה פירוש על זה, מפני שיש לך יראה ובושה מן השם יתברך לכך נבחרת, כי (תהילים נ״א:י״ט) זבחי אלהים רוח נשברה, וכבר נזכר זה בכתבי האר"י ז"ל:
+**ויאמר משה אל אהרן קרב אל המזבח וגו'.** ופירש רש"י לפי שהיה אהרן בוש וירא לגשת, אמר לו משה למה אתה בוש לכך נבחרת ע"כ, והוא תמוה משום שנבחר בזה לא יסתלק הבושה מעליו, והנה שמעתי מן אדוני אבי זקיני זללה"ה פירוש על זה, מפני שיש לך יראה ובושה מן השם יתברך לכך נבחרת, כי (תהילים נ״א:י״ט) זבחי אלהים רוח נשברה, וכבר נזכר זה בכתבי האר"י ז"ל:
 (דגל מחנה אפרים שמיני).
 
 
-**And Moses said to Aharon: Draw near to the altar . .** **.** (ibid. 9:7)
+**And Moses said to Aharon: Draw near to the altar . . .** (ibid. 9:7)
 Rashi comments that Aharon was ashamed and afraid to draw near [to the altar].⁶ Moses therefore said to him, “Why are you ashamed? You were chosen for this.”⁷ 
-This is a surprising explanation. Just because he was chosen doesn’t mean that he should not be ashamed. Rather, I heard from my grandfather [the Baal Shem Tov] this explanation: [Moses said,] “You were chosen *because*you feel fear and shame before G‑d,”⁸ for “The sacrifices of G‑d are a broken spirit” (Psalms 51:19).⁹
+This is a surprising explanation. Just because he was chosen doesn’t mean that he should not be ashamed. Rather, I heard from my grandfather [the Baal Shem Tov] this explanation: [Moses said,] “You were chosen *because* you feel fear and shame before G‑d,”⁸ for “The sacrifices of G‑d are a broken spirit” (Psalms 51:19).⁹
 This idea has also been mentioned in the writings of the Arizal.¹⁰
 *Degel Machane Ephraim*, *Shemini*
 
@@ -12790,7 +12788,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/8:1)
 
 
-**ויקחו שני בני אהרן וגו' אשר לא ציוה אותם.**מבואר לעיל פ' יתרו אות כ"ו בפסוק יושבי חושך וגו':
+**ויקחו שני בני אהרן וגו' אשר לא ציוה אותם.** מבואר לעיל פ' יתרו אות כ"ו בפסוק יושבי חושך וגו':
 
 
 ###### Ba'al Shem Tov, Shmini 9:1
@@ -12798,7 +12796,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/9:1)
 
 
-**את זה תאכלו מכל אשר במים וגו'.**יש קבלה מהבעל שם טוב הקדוש זי"ע במין דגים הנקראים שלייען, או ציגיינר פיש, שלא לאוכלם, שיש עליהם חשש משום שרץ השורץ על הארץ:
+**את זה תאכלו מכל אשר במים וגו'.** יש קבלה מהבעל שם טוב הקדוש זי"ע במין דגים הנקראים שלייען, או ציגיינר פיש, שלא לאוכלם, שיש עליהם חשש משום שרץ השורץ על הארץ:
 (עי' דרכי תשובה סי' פ"ג סק"ז בשם אמרי שפר).
 
 
@@ -12816,7 +12814,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/10:1)
 
 
-**כי אני ה' המעלה אתכם מארץ מצרים להיות לכם לאלהים,**שמעתי בשם הבעש"ט זלה"ה, היינו שגם הדברי גשמייות והארציות, שמכונה בשם לכם, על דרך (ביצה דט"ו ע"ב) חציו לה' וחציו לכם, יהיה גם כן לאלהים, בלי שום תאוות עולם הזה:
+**כי אני ה' המעלה אתכם מארץ מצרים להיות לכם לאלהים,** שמעתי בשם הבעש"ט זלה"ה, היינו שגם הדברי גשמייות והארציות, שמכונה בשם לכם, על דרך (ביצה דט"ו ע"ב) חציו לה' וחציו לכם, יהיה גם כן לאלהים, בלי שום תאוות עולם הזה:
 (מבשר צדק פ' קדושים, ופ' בהר).
 
 
@@ -12834,8 +12832,8 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/11:1)
 
 
-**להיות לכם לאלהים. היינו שתראו לעשות הגשמייות כל כך בבהירות, שעל ידי זה תהיה ללכם שלכם גם כן עלייה לה':
-(מבשר צדק פ' קרח).**
+**להיות לכם לאלהים. היינו שתראו לעשות הגשמייות כל כך בבהירות, שעל ידי זה תהיה ללכם שלכם גם כן עלייה לה':**
+**(מבשר צדק פ' קרח).**
 
 
 **…to be for you a G‑d.**
@@ -12848,7 +12846,7 @@ That is, you should make physicality shine so brilliantly that even things that 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shmini/r/12:1)
 
 
-**להיות לכם לאלהים.**בשם הריב"ש ז"ל, הפירוש, שצריך האדם להסתכל שגם הלכם היינו תאוות ההיתר יהיו לאלהים בלתי לה' לבדו, וד"ל:
+**להיות לכם לאלהים.** בשם הריב"ש ז"ל, הפירוש, שצריך האדם להסתכל שגם הלכם היינו תאוות ההיתר יהיו לאלהים בלתי לה' לבדו, וד"ל:
 (שארית ישראל בליקוטים משער הא', חסד לאברהם לשבועות דק"ח)
 
 
@@ -12871,7 +12869,7 @@ That is, you should make physicality shine so brilliantly that even things that 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tazria/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tazria/r/1:1)
 
 
-**אשה כי תזריע וילדה זכר.**אמרו חכמינו ז"ל, (נדה דל"א ע"א) אשה מזרעת תחלה יולדת זכר כו', דיש שני מיני התעוררות, ענין א' הוא שמתעורר הוא תחלה בתשובה וכיוצא ודבר טוב, ואחר כך מסייעין אותו מלמעלה, כדין (יומא דל"ח ע"ב) הבא לטהר מסייעין אותו, התעוררות ב' שאינו נותן לב לשוב מעצמו בתשובה, או לעשות טוב, כי אם על ידי שמעוררין אותו מלמעלה תחלה אז מתעורר למטה לעשות תשובה, והנפקותא בין שני התעוררות אלו שמעתי ממורי זלה"ה בסוד אשה מזרעת תחלה יולדת זכר שהוא רחמים וכו', והכי נמי כך, אם התעוררות מלמטה תחלה שהוא מיין נוקבין, ואחר כך בא מלמעלה מיין דכורין, הוי זכר רחמים, ובהיפוך הוי דינא:
+**אשה כי תזריע וילדה זכר.** אמרו חכמינו ז"ל, (נדה דל"א ע"א) אשה מזרעת תחלה יולדת זכר כו', דיש שני מיני התעוררות, ענין א' הוא שמתעורר הוא תחלה בתשובה וכיוצא ודבר טוב, ואחר כך מסייעין אותו מלמעלה, כדין (יומא דל"ח ע"ב) הבא לטהר מסייעין אותו, התעוררות ב' שאינו נותן לב לשוב מעצמו בתשובה, או לעשות טוב, כי אם על ידי שמעוררין אותו מלמעלה תחלה אז מתעורר למטה לעשות תשובה, והנפקותא בין שני התעוררות אלו שמעתי ממורי זלה"ה בסוד אשה מזרעת תחלה יולדת זכר שהוא רחמים וכו', והכי נמי כך, אם התעוררות מלמטה תחלה שהוא מיין נוקבין, ואחר כך בא מלמעלה מיין דכורין, הוי זכר רחמים, ובהיפוך הוי דינא:
 (בן פורת יוסף בדרוש לש"ת תקכ"א, דקט"ו ע"ג, ובדרוש לשה"ג תקכ"ז, דק"ז ע"א).
 
 
@@ -12914,7 +12912,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tazria/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Tazria/r/3:1)
 
 
-**וטמא טמא יקרא.**ודרשו רבותינו ז"ל (שבת דס"ז ע"א) צריך להודיע צערו לרבים ורבים יבקשו עליו רחמים, בשם הבעש"ט זלהה"ה. מה שאומרים העולם שאחר שריפה ר"ל ווערט מען רייך, כך הוא האמת, מען ווערט באמת רייך, והוא נר"ו אסברה קצת, דאיתא בגמרא יודיע צערו לרבים ורבים מבקשין עליו רחמים. והר"ז זלה"ה אמר שגעגועים של ישראל הם תפלות, ודרך העולם שיש להם געגועים ורחמנות גדולה על מי שנשרף הונו ר"ל, וחפצים שיתרומם קרנו וכו':
+**וטמא טמא יקרא.** ודרשו רבותינו ז"ל (שבת דס"ז ע"א) צריך להודיע צערו לרבים ורבים יבקשו עליו רחמים, בשם הבעש"ט זלהה"ה. מה שאומרים העולם שאחר שריפה ר"ל ווערט מען רייך, כך הוא האמת, מען ווערט באמת רייך, והוא נר"ו אסברה קצת, דאיתא בגמרא יודיע צערו לרבים ורבים מבקשין עליו רחמים. והר"ז זלה"ה אמר שגעגועים של ישראל הם תפלות, ודרך העולם שיש להם געגועים ורחמנות גדולה על מי שנשרף הונו ר"ל, וחפצים שיתרומם קרנו וכו':
 (מדרש פינתס ד"כ ע"ב).
 
 
@@ -12937,16 +12935,16 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Metzora/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Metzora/r/1:1)
 
 
-**זאת תהיה תורת המצורע וגו' ועץ ארז ושני תולעת ואזוב,**ובמדרש (תנחומא סי' ג') מה תקנתו ויתרפא, ישפיל עצמו מגאוותו כתולעת וכאזוב, והובא ברש"י ע"ש: העצה שיקח למטהר שני צפרים ועץ ארז ואזוב, גבוה ונמוך, שישפיל דעתו מגסות הרוח, כדי שיוכל [הכהן שהוא הצדיק] להעלותו, דשמעתי בשם מורי זלה"ה משל, אדם גבוה קומה מאוד עמד נגד זריחת השמש, שזרחה והקדירה חמה עליו ממש, וחכם אחד ראה מרחוק גודל חמימות אדם גדול הנ"ל שלא מצא תרופה לנפשו להקר במים קרים על נפשו העייפה, מה עשה, בא וישב כנגדו ולקח כלי של מים לעצמו ושתה כל פעם, כדי שיראה ממנו וכן יעשה, רק שזה עם הכלי מים היה קצר קומה, וזה היה קומתו גבוה, והיה צריך להרכין ראשו ולהשפיל קומתו כדי שיקח מעט מים לצמאו, ולא רצה להכניע עצמו שיקח ממנו מים מחמת גסות רוחו וגובה קומתו, כאילו נצרך לזולתו, וזה החכם הבין זה ולא מצא תרופה לו כדי שיקח ממנו מעט מים, עד שהוכרח לזרוק מעט מים למעלה נגד פני האיש הנ"ל, אולי יקח בפיו מעט מים לצמאו, והוא דחק שפתיו זה בזה, שלא יכנוס בפיו מעט מים מזולתו, שאין זה כבודו, וחזרו ונפלו המים לתוך פי הזורק, מה שאין כן זה שלא רצה לקבל עד שמת בצמא. והמשיל זה נגד עיר גדולה של חכמים וסופרים שלא רצו לשמוע ולקבל חכמה ומוסר איך ינהגו בדרכי ה', עד שנסתלק מהם ומהדור, ונשאר דור יתום, והכי נמי דכתיב (ישעיהו נ״ה:ג׳) שמעו אלי ותחי נפשכם וגו' שהוא רפואה לכל הגוף והנשמה, לשמוע ולקבל מוסר מן החכמים, שהם רופאי הנפשות כמו שכתב הרמב"ם (בפ"ב מהלכות דעות הלכה א'), ומי שלא ירצה לשמוע מוסר עליהם נאמר (משלי א׳:ז׳) חכמה ומוסר אוילים בזו עכ"ל, והנגע שבא עבור גסות רוחו כארז, שלא קיבל מוסר, עתה ישפיל עצמו כאזוב, ויקבל מוסר, ומזה רפואתו וטהרת המצורע, והבן:
+**זאת תהיה תורת המצורע וגו' ועץ ארז ושני תולעת ואזוב,** ובמדרש (תנחומא סי' ג') מה תקנתו ויתרפא, ישפיל עצמו מגאוותו כתולעת וכאזוב, והובא ברש"י ע"ש: העצה שיקח למטהר שני צפרים ועץ ארז ואזוב, גבוה ונמוך, שישפיל דעתו מגסות הרוח, כדי שיוכל [הכהן שהוא הצדיק] להעלותו, דשמעתי בשם מורי זלה"ה משל, אדם גבוה קומה מאוד עמד נגד זריחת השמש, שזרחה והקדירה חמה עליו ממש, וחכם אחד ראה מרחוק גודל חמימות אדם גדול הנ"ל שלא מצא תרופה לנפשו להקר במים קרים על נפשו העייפה, מה עשה, בא וישב כנגדו ולקח כלי של מים לעצמו ושתה כל פעם, כדי שיראה ממנו וכן יעשה, רק שזה עם הכלי מים היה קצר קומה, וזה היה קומתו גבוה, והיה צריך להרכין ראשו ולהשפיל קומתו כדי שיקח מעט מים לצמאו, ולא רצה להכניע עצמו שיקח ממנו מים מחמת גסות רוחו וגובה קומתו, כאילו נצרך לזולתו, וזה החכם הבין זה ולא מצא תרופה לו כדי שיקח ממנו מעט מים, עד שהוכרח לזרוק מעט מים למעלה נגד פני האיש הנ"ל, אולי יקח בפיו מעט מים לצמאו, והוא דחק שפתיו זה בזה, שלא יכנוס בפיו מעט מים מזולתו, שאין זה כבודו, וחזרו ונפלו המים לתוך פי הזורק, מה שאין כן זה שלא רצה לקבל עד שמת בצמא. והמשיל זה נגד עיר גדולה של חכמים וסופרים שלא רצו לשמוע ולקבל חכמה ומוסר איך ינהגו בדרכי ה', עד שנסתלק מהם ומהדור, ונשאר דור יתום, והכי נמי דכתיב (ישעיהו נ״ה:ג׳) שמעו אלי ותחי נפשכם וגו' שהוא רפואה לכל הגוף והנשמה, לשמוע ולקבל מוסר מן החכמים, שהם רופאי הנפשות כמו שכתב הרמב"ם (בפ"ב מהלכות דעות הלכה א'), ומי שלא ירצה לשמוע מוסר עליהם נאמר (משלי א׳:ז׳) חכמה ומוסר אוילים בזו עכ"ל, והנגע שבא עבור גסות רוחו כארז, שלא קיבל מוסר, עתה ישפיל עצמו כאזוב, ויקבל מוסר, ומזה רפואתו וטהרת המצורע, והבן:
 
 
-**This is the law of the *metzorah¹* on the day of his cleansing: he shall be brought to the priest . . . Then the priest shall command to take for the one who is to be cleansed two living clean birds, and cedar-wood, and scarlet*tola’as*,² and hyssop.** (Leviticus 14:2, 4)
+**This is the law of the *metzorah¹* on the day of his cleansing: he shall be brought to the priest . . . Then the priest shall command to take for the one who is to be cleansed two living clean birds, and cedar-wood, and scarlet *tola’as*,² and hyssop.** (Leviticus 14:2, 4)
 How can he be fixed and healed? He should lower himself from his pride like a *tola’as* and a hyssop.³
 The one being purified is advised to take two birds, cedar-wood, and hyssop – [things which are] tall and lowly.⁴ He should lower himself from his arrogance, so that [the priest, who is the Tzaddik⁵] can lift him up.
 I heard a parable in the name of my Master (the Baal Shem Tov). A very tall man was standing in the sun, being scorched by its rays. A wise man saw from afar that the tall man was very hot, and did not know how to help himself – to cool himself down with “cold water on a weary soul.”⁶ What did he do? He sat in front of him and sipped water from a bottle, hoping that [the tall man] would see him and do likewise. The man with the bottle was very short, however, and that the tall man had to bend down his head and body in order to take a little water for himself. But because of his arrogance and his stature, he refused to lower himself – as if to show that he needed someone else!
 The wise man understood this, and could find no way to get him to take a little water. Finally, he had to throw some water up into the [tall] man’s face. Perhaps then he would drink a little and quench his thirst. However, the tall man pressed his lips together, so that not even a drop of water should go in, for that wasn’t in keeping with his prestige. The water fell back into the mouth of the one who threw it, and as for the one who refused to drink, he died of thirst.
 The allusion is to a great city, full of scholars and scribes, who refuse to hear wisdom and accept guidance on how to follow the way of G-d, until they pass on from [the city] and the generation, and leave the generation orphaned. Thus, it is written: “Hear and your souls shall live” (Isaiah 55:3).⁷ For listening to the wise and accepting their admonishment heals the body and the soul, as Maimonidies writes,⁸ that they (the Sages) are the healers of the soul. As for a person who refuses to hear admonition, it is said: “The foolish despise wisdom and reproof” (Proverbs 1:7).
-*Tzora’as*strikes a person because he lifts himself up like a cedar, and refuses to accept criticism. Therefore, he should lower himself like a hyssop and accept admonishment, for this will lead to his healing and purification.
+*Tzora’as* strikes a person because he lifts himself up like a cedar, and refuses to accept criticism. Therefore, he should lower himself like a hyssop and accept admonishment, for this will lead to his healing and purification.
 
 footnotes:
 ¹ Usually translated as leprosy, but in actuality, a spiritual disease reflected in physical symptoms.
@@ -13085,7 +13083,7 @@ The main part of a building is its foundation. If the foundation is weak, the en
 (התנהגות שבס' בית אהרן).
 
 
-A person can attain a level of spiritual realization as great as that of the *Tannaim*and *Amoraim*,¹⁵ were it not for his pride. Depression also is the result of pride, for a person thinks, “According to my great stature, and since I am such an important person, I should be enthusiastic [in my prayers].”¹⁶
+A person can attain a level of spiritual realization as great as that of the *Tannaim* and *Amoraim*,¹⁵ were it not for his pride. Depression also is the result of pride, for a person thinks, “According to my great stature, and since I am such an important person, I should be enthusiastic [in my prayers].”¹⁶
 *Beit Aharon*, *Hitnahagut*
 
 footnotes:
@@ -13271,7 +13269,7 @@ If a person serves G-d every minute, he will have no time to become egotistical 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Metzora/r/24:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Metzora/r/24:1)
 
 
-**ובא אשר לו הבית והגיד לכהן לאמר כנגע נראה לי בבית וגו',**הנה ראוי להבין כי המצוות הוא נצחיות מעצמותו יתברך, והוא בכל זמן ובכל אדם וכו', ונ"ל דהאדם הוא עולם קטן, ויש בו ד' יסודות כמו שיש בכללות העולם דומם צומח חי מדבר, והאדם על ידי פגם עוונותיו, הן בעצמו או משורש נשמתו שהיה באדם הראשון וברפ"ח ניצוצין שירדו במאנין תבירין, בד' עולמות אצילות בריאה יצירה עשייה, והאדם צריך להעלות ניצוצי נשמתו הן על ידי אכילתו או תורתו ותפלתו, עד שיברר כל ניצוצין שלו, אשר זהו תכלית בריאת האדם וסוד מספר ימיו, כמו שכתוב (תהילים ל״ט:ה׳) ומדת ימי מה הוא, כי כמו שצריך לתקן ולהעלות הניצוצין במספר הימים, כך ניתן לו שני חייו, עיין בכתבים מזה, ובעת אשר שליט האדם באדם לרע לו (קהלת ח׳:ט׳), רצה לומר כי העוונות של האדם הם המייסרים את האדם בעצמו, כמו שכתוב (ישעיהו ס״ד:ו׳) ותמוגנו ביד עוונינו וגו', ופעמים שעל ידי עוונותיו נברא אדם להצר לו, עד שנפרע על עוונותיו, ואז מוציא הניצוצין מאדם המיצר לו, ואז אין לו שום חיות לזה המיצר, ומת ובטל מהעולם אחר שעשה שליחותו:
+**ובא אשר לו הבית והגיד לכהן לאמר כנגע נראה לי בבית וגו',** הנה ראוי להבין כי המצוות הוא נצחיות מעצמותו יתברך, והוא בכל זמן ובכל אדם וכו', ונ"ל דהאדם הוא עולם קטן, ויש בו ד' יסודות כמו שיש בכללות העולם דומם צומח חי מדבר, והאדם על ידי פגם עוונותיו, הן בעצמו או משורש נשמתו שהיה באדם הראשון וברפ"ח ניצוצין שירדו במאנין תבירין, בד' עולמות אצילות בריאה יצירה עשייה, והאדם צריך להעלות ניצוצי נשמתו הן על ידי אכילתו או תורתו ותפלתו, עד שיברר כל ניצוצין שלו, אשר זהו תכלית בריאת האדם וסוד מספר ימיו, כמו שכתוב (תהילים ל״ט:ה׳) ומדת ימי מה הוא, כי כמו שצריך לתקן ולהעלות הניצוצין במספר הימים, כך ניתן לו שני חייו, עיין בכתבים מזה, ובעת אשר שליט האדם באדם לרע לו (קהלת ח׳:ט׳), רצה לומר כי העוונות של האדם הם המייסרים את האדם בעצמו, כמו שכתוב (ישעיהו ס״ד:ו׳) ותמוגנו ביד עוונינו וגו', ופעמים שעל ידי עוונותיו נברא אדם להצר לו, עד שנפרע על עוונותיו, ואז מוציא הניצוצין מאדם המיצר לו, ואז אין לו שום חיות לזה המיצר, ומת ובטל מהעולם אחר שעשה שליחותו:
 
 
 ###### Ba'al Shem Tov, Metzora 24:2
@@ -13296,7 +13294,7 @@ If a person serves G-d every minute, he will have no time to become egotistical 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Metzora/r/25:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Metzora/r/25:1)
 
 
-**ואיש כי תצא ממנו שכבת זרע ורחץ במים וגו'.**עין לעיל בקונטרס מאירת עינים אות ס"ג. ולקמן פ' אחרי אות י':
+**ואיש כי תצא ממנו שכבת זרע ורחץ במים וגו'.** עין לעיל בקונטרס מאירת עינים אות ס"ג. ולקמן פ' אחרי אות י':
 
 
 ###### Ba'al Shem Tov, Metzora 25:2
@@ -13318,13 +13316,13 @@ If a person serves G-d every minute, he will have no time to become egotistical 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/1:1)
 
 
-**וידבר ה' אל משה אחרי מות שני בני אהרן וגו'.**הנה מבואר בזוהר (פ' אחרי דנ"ז ע"ב) כי ב' בני אהרן הם תרי פלגא גופא נצח והוד וכו', וקבלתי ממורי זללה"ה שהם תרי סמכי קשוט בחינת האמנה ודבקות, כמו שכתבתי מזה במקום אחר וכו':
+**וידבר ה' אל משה אחרי מות שני בני אהרן וגו'.** הנה מבואר בזוהר (פ' אחרי דנ"ז ע"ב) כי ב' בני אהרן הם תרי פלגא גופא נצח והוד וכו', וקבלתי ממורי זללה"ה שהם תרי סמכי קשוט בחינת האמנה ודבקות, כמו שכתבתי מזה במקום אחר וכו':
 (צפנת פענח דקי"ח ע"א)
 
 
 **And G-d spoke to Moses after the death of the two sons of Aharon…** (Leviticus 16:1)
-The Zohar explains that the two sons of Aharon were “two halves of a body” – *Netzach*and *Hod*.¹ I received from my Master [the Baal Shem Tov] that they are the “Two Supporters of Truth,” the aspect of Faith and Devekut, as I wrote elsewhere.²
- *Tzafnah Paneach,*p. 118a
+The Zohar explains that the two sons of Aharon were “two halves of a body” – *Netzach* and *Hod*.¹ I received from my Master [the Baal Shem Tov] that they are the “Two Supporters of Truth,” the aspect of Faith and Devekut, as I wrote elsewhere.²
+ *Tzafnah Paneach,* p. 118a
 
 footnotes:
 ¹ Zohar 3:57b. The Sefirot of Netzach and Hod parallel one another on the Tree of the Sefirot (corresponding to the right and left thighs on a human being). Kabbalistic texts often speak of them as one aspect – two sides of the body – the must always operate in conjunction.
@@ -13336,7 +13334,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/2:1)
 
 
-**בזאת יבא אהרן אל הקודש.**צורך גבוה הוא להעלות מדרגה תחתונה אל העליונה, בסוד בזאת יבא אהרן אל הקודש, וכדי שיוכל להעלותה, צריך לירד תחלה לאותה מדרגה, כדי שיוכל להעלותה, וכמו שזכרנו במשל שר אחד ששינה לבושי בגדי החמודות ולבש בגדי הפחותין, כדי להעלות הבן אל אביו המלך וכו', והנמשל כי אדם שהוא מלגאו הם שלומי אמוני ישראל, ולבושי האדם הם אנשי המוניים מלבר, בסוד (ירמיה ל"א) נקבה תסובב גבר, וצריך לפשוט את עצמו מן מדרגת ובחינת אדם מלגאו, לירד לבחינת לבוש מלבר, כדי שיהיה במדרגתו, אז יוכל להעלותו, כמו שזכרנו בפירוש הש"ס (ר"ה דכ"ט ע"א) כל שאינו מחוייב בדבר אינו מוציא הרבים ידי חובתן יעו"ש, וכמו שנזכר בירושלמי (תענית פ"ב הלכה זיי"ן) שמואל הנביא לבש חלוקן של ישראל ואמר חטאנו וכו' שירד למדרגת לבוש, שהם המוני העם, ואמר חטאנו:
+**בזאת יבא אהרן אל הקודש.** צורך גבוה הוא להעלות מדרגה תחתונה אל העליונה, בסוד בזאת יבא אהרן אל הקודש, וכדי שיוכל להעלותה, צריך לירד תחלה לאותה מדרגה, כדי שיוכל להעלותה, וכמו שזכרנו במשל שר אחד ששינה לבושי בגדי החמודות ולבש בגדי הפחותין, כדי להעלות הבן אל אביו המלך וכו', והנמשל כי אדם שהוא מלגאו הם שלומי אמוני ישראל, ולבושי האדם הם אנשי המוניים מלבר, בסוד (ירמיה ל"א) נקבה תסובב גבר, וצריך לפשוט את עצמו מן מדרגת ובחינת אדם מלגאו, לירד לבחינת לבוש מלבר, כדי שיהיה במדרגתו, אז יוכל להעלותו, כמו שזכרנו בפירוש הש"ס (ר"ה דכ"ט ע"א) כל שאינו מחוייב בדבר אינו מוציא הרבים ידי חובתן יעו"ש, וכמו שנזכר בירושלמי (תענית פ"ב הלכה זיי"ן) שמואל הנביא לבש חלוקן של ישראל ואמר חטאנו וכו' שירד למדרגת לבוש, שהם המוני העם, ואמר חטאנו:
 (תוי"י פ' מצורע דצ"ג ע"ד).
 
 
@@ -13376,7 +13374,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/4:1)
 
 
-**גורל אחד לה' וגורל אחד לעזאזל.**מבואר לעיל פ' בראשית בהגה קכ"ח, ובפ' בא אות א', ובפ' ואתחנן סוף אות ט':
+**גורל אחד לה' וגורל אחד לעזאזל.** מבואר לעיל פ' בראשית בהגה קכ"ח, ובפ' בא אות א', ובפ' ואתחנן סוף אות ט':
 
 
 ###### Ba'al Shem Tov, Achrei Mot 5:1
@@ -13384,12 +13382,12 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/5:1)
 
 
-**השוכן אתם בתוך טמאותם.**ביאר מורי זלה"ה מופת מובהק שהגאוה קשה מן החטא, כי בכל הטומאות והחטאים כתיב השוכן אתם בתוך טמאותם, משא"כ בגסי הרוח, דרשו בש"ס פרק קמא דסוטה (ד"ה. ע"א) אין אני והוא יכולין לדור בעולם שנאמר (תהילים ק״א:ה׳) גבה עינים ורחב לבב אותו לא אוכל, ודפח"ח:
+**השוכן אתם בתוך טמאותם.** ביאר מורי זלה"ה מופת מובהק שהגאוה קשה מן החטא, כי בכל הטומאות והחטאים כתיב השוכן אתם בתוך טמאותם, משא"כ בגסי הרוח, דרשו בש"ס פרק קמא דסוטה (ד"ה. ע"א) אין אני והוא יכולין לדור בעולם שנאמר (תהילים ק״א:ה׳) גבה עינים ורחב לבב אותו לא אוכל, ודפח"ח:
 (צפנת פענח סו"פ יתרו דע"ו ע"ד, רשפי אש פ' בשלח אות ל"ד).
 
 
 **And he shall make atonement for the holy place, because of the uncleanness of the children of Israel, and because of their transgressions, even all their sins; and so shall he do for the tent of meeting, that dwells with them amidst their impurity.** (ibid. 16:16) My Master showed a clear proof that pride is worse than sin. Regarding all sins and impurities, the verse states “[He] dwells with them amidst their impurity.” However, about the arrogant, the Talmud expounds: “He and I⁹ cannot dwell in the same world, as it says ‘the haughty of eye and proud of heart, him will I not suffer’” (Psalms 101:5).
-*Tzafnah Paneach, Yisro,*p. 76d
+*Tzafnah Paneach, Yisro,* p. 76d
 
 footnotes:
 ⁹ I.e. G-d.
@@ -13413,7 +13411,7 @@ I heard that the Baal Shem Tov would draw even sinners close to him, as long as 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/7:1)
 
 
-**אשר יעשה אותם האדם וחי בהם.**מבואר לעיל פ' בראשית בהגה ס' שתכלית הבריאה בחומר וצורה, כדי לזכך חומרו ולעשות מן החומר צורה וזהו וחי בהם וכו':
+**אשר יעשה אותם האדם וחי בהם.** מבואר לעיל פ' בראשית בהגה ס' שתכלית הבריאה בחומר וצורה, כדי לזכך חומרו ולעשות מן החומר צורה וזהו וחי בהם וכו':
 (והוא מס' תר"י פ' וירא די"ט ע"ד).
 
 
@@ -13482,7 +13480,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Achrei%20Mot/r/12:1)
 
 
-**אשר יעשה אותם האדם וחי בהם.**טעם למה כשאדם מדבר דברים בטלים אינו מכביד בזה על הגוף, כי מדברים בטלים אינו בא להגוף שום חיות בהם, כי אין בהם עצמם שום חיות, אבל כשעוסק בתורה בדחילו ורחימו, אז בא מזה חיות גדול אל הגוף ונעשה הגוף מזה כבד ממה שהיה בתחלה, כי תחלה היה נחסר מחיות זה, וזה החיות מכביד על הגוף, כמו האדם אחר האכילה גופו כבד עליו, מפני שחיות בא לגוף מאכילה:
+**אשר יעשה אותם האדם וחי בהם.** טעם למה כשאדם מדבר דברים בטלים אינו מכביד בזה על הגוף, כי מדברים בטלים אינו בא להגוף שום חיות בהם, כי אין בהם עצמם שום חיות, אבל כשעוסק בתורה בדחילו ורחימו, אז בא מזה חיות גדול אל הגוף ונעשה הגוף מזה כבד ממה שהיה בתחלה, כי תחלה היה נחסר מחיות זה, וזה החיות מכביד על הגוף, כמו האדם אחר האכילה גופו כבד עליו, מפני שחיות בא לגוף מאכילה:
 (לקוטים יקרים ד"ה ע"ג).
 
 
@@ -13518,7 +13516,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/2:1)
 
 
-**בצדק תשפוט עמיתך.**ודדשו רבותינו ז"ל (סנהדרין דל"ב ע"א) הוי דן את חבירך לכף זכות קבלנו ממרן אלקי הבעש"ט זי"ע שפירש הפסוק (תהילים ל״ט:ט׳) מכל פשעי הצילני חרפת נבל אל תשימני, כשרואה אדם דבר נבלה מאיש רשע, שעבר עבירה חזקה, ידין אותו לכף זכות, כי מצד רדיפת היצר הבוער בו, עושה, ומצד פחיתות חומרו העב, שאינו יודע חומר האיסור, וכל זה וכיוצא בזה, ובזה מציל גם עצמו מדין, כי באמת כיון שרואה דברי נבלה בחבירו, ידע שיש בו בעצמו גם כן מעין דבר זה, שיש עליו דינים ומקטריגים, וכשימצא זכות לחבירו יהיה גם עליו זכות, ובזה שאינו מעורר דינים על איש חוטא, שעושה מחמת התגברות היצר הבוער בו, איזה מעשה רשע, מקיים בזה (בס' משפטים) לא תטה משפט אביונך בריבו, בעת שעוברין עליו נסיונות וריבות ממי מריבה מים הרעים והזדונים, אלא תעורר עליו כל מיני זכות.
+**בצדק תשפוט עמיתך.** ודדשו רבותינו ז"ל (סנהדרין דל"ב ע"א) הוי דן את חבירך לכף זכות קבלנו ממרן אלקי הבעש"ט זי"ע שפירש הפסוק (תהילים ל״ט:ט׳) מכל פשעי הצילני חרפת נבל אל תשימני, כשרואה אדם דבר נבלה מאיש רשע, שעבר עבירה חזקה, ידין אותו לכף זכות, כי מצד רדיפת היצר הבוער בו, עושה, ומצד פחיתות חומרו העב, שאינו יודע חומר האיסור, וכל זה וכיוצא בזה, ובזה מציל גם עצמו מדין, כי באמת כיון שרואה דברי נבלה בחבירו, ידע שיש בו בעצמו גם כן מעין דבר זה, שיש עליו דינים ומקטריגים, וכשימצא זכות לחבירו יהיה גם עליו זכות, ובזה שאינו מעורר דינים על איש חוטא, שעושה מחמת התגברות היצר הבוער בו, איזה מעשה רשע, מקיים בזה (בס' משפטים) לא תטה משפט אביונך בריבו, בעת שעוברין עליו נסיונות וריבות ממי מריבה מים הרעים והזדונים, אלא תעורר עליו כל מיני זכות.
 
 
 **In righteousness you shall judge your people**. (Leviticus 19:15)
@@ -13592,7 +13590,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/7:1)
 
 
-**לא תלך רכיל בעמך.**מה שרגיל בפי העולם לומר על מי שמדבר לשון הרע עהר האט אויס גירעט, מבואר לעיל פ' בראשית אות ק"ב:
+**לא תלך רכיל בעמך.** מה שרגיל בפי העולם לומר על מי שמדבר לשון הרע עהר האט אויס גירעט, מבואר לעיל פ' בראשית אות ק"ב:
 
 
 ###### Ba'al Shem Tov, Kedoshim 8:1
@@ -13674,7 +13672,7 @@ I heard from the holy mouth of the late rabbi, pious man and outstanding preache
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/14:1)
 
 
-**הוכח תוכיח את עמיתך ולא תשא עליו חטא.**תלמידי חכמים ראשים מוכיחים את העם בשער בת רבים, צריך ליזהר בתוכחת מוסר שיאהב אותם, ומצד אהבה מוכיחם, כמו אב האוהב את בנו שחרו מוסר, וכמו שכתוב (משלי ג׳:י״ב) כי את אשר יאהב ה' יוכיח, וכיוצא בזה, אבל אלו שרוצין להתגדל ח"ו על ידי זה, וכיוצא בזה, כגון להנאת ממון וכיוצא בזה, שאינו לשם שמים, ומעורר בקול, וכמו ששמעתי פירוש הכתוב (תהילים מ״ב:ד׳) היתה לי דמעתי לחם, ושמעתי ממורי שח"ו על ידי זה וכו' וח"ו גורם מדנים בין ישראל לאביהם שבשמים, וכמו שזכרתי בביאור (בפ' חקת) וידבר העם באלהים ובמשה כו' וישלח ה' בעם את הנחשים השרפים, שהם שני מיני מוכיחים, והוא על פי משל ששמעתי ממורי ששלח המלך בנו יחידו מעל פניו, ושלח את שני עבדיו, וחזר אחד והלשין הבן אל אביו וכו', והשני אמר גם כן כדברים האלה, רק שדיבר מצד שהיה צר לו בצער המלך ובנו, שנשלח מעל פניו זמן רב, עד שנשכח ממנו נימוסי המלכות, וכל מכבדיו הזילוהו, ואז נתמלא המלך רחמים וכו', כך יש מוכיח בשער שמדבר בגנות ישראל, וח"ו גורם על ידי זה [קטרוג, כן הוא בכתר שם טוב די"ב ע"ב] נחש הקדמוני וכו', וזהו שאמר וישלח ה' בעם את הנחשים השרפים, ששורפים בארס שבפיהם וכו' יעו"ש, ואם כן פיו ולבו אינן שוין, שמכוון להנאתו ואומר בפיו שעושה למען כבודו יתברך שמו, וח"ו גורם רעה כאמור, שנית שמלבין פני חבירו ולא את עצמו, שנאמר ולא תשא עליו חטא שהוציא עצמו מהכלל, ובאמת שצריך לכלול את עצמו עמהן וכמו שכתבתי הוכח לעצמך כשתוכיח את עמיתך ולא תשא עליו חטא וכו':
+**הוכח תוכיח את עמיתך ולא תשא עליו חטא.** תלמידי חכמים ראשים מוכיחים את העם בשער בת רבים, צריך ליזהר בתוכחת מוסר שיאהב אותם, ומצד אהבה מוכיחם, כמו אב האוהב את בנו שחרו מוסר, וכמו שכתוב (משלי ג׳:י״ב) כי את אשר יאהב ה' יוכיח, וכיוצא בזה, אבל אלו שרוצין להתגדל ח"ו על ידי זה, וכיוצא בזה, כגון להנאת ממון וכיוצא בזה, שאינו לשם שמים, ומעורר בקול, וכמו ששמעתי פירוש הכתוב (תהילים מ״ב:ד׳) היתה לי דמעתי לחם, ושמעתי ממורי שח"ו על ידי זה וכו' וח"ו גורם מדנים בין ישראל לאביהם שבשמים, וכמו שזכרתי בביאור (בפ' חקת) וידבר העם באלהים ובמשה כו' וישלח ה' בעם את הנחשים השרפים, שהם שני מיני מוכיחים, והוא על פי משל ששמעתי ממורי ששלח המלך בנו יחידו מעל פניו, ושלח את שני עבדיו, וחזר אחד והלשין הבן אל אביו וכו', והשני אמר גם כן כדברים האלה, רק שדיבר מצד שהיה צר לו בצער המלך ובנו, שנשלח מעל פניו זמן רב, עד שנשכח ממנו נימוסי המלכות, וכל מכבדיו הזילוהו, ואז נתמלא המלך רחמים וכו', כך יש מוכיח בשער שמדבר בגנות ישראל, וח"ו גורם על ידי זה [קטרוג, כן הוא בכתר שם טוב די"ב ע"ב] נחש הקדמוני וכו', וזהו שאמר וישלח ה' בעם את הנחשים השרפים, ששורפים בארס שבפיהם וכו' יעו"ש, ואם כן פיו ולבו אינן שוין, שמכוון להנאתו ואומר בפיו שעושה למען כבודו יתברך שמו, וח"ו גורם רעה כאמור, שנית שמלבין פני חבירו ולא את עצמו, שנאמר ולא תשא עליו חטא שהוציא עצמו מהכלל, ובאמת שצריך לכלול את עצמו עמהן וכמו שכתבתי הוכח לעצמך כשתוכיח את עמיתך ולא תשא עליו חטא וכו':
 (תוי"י פ' קדושים דק"ג ע"ד ודק"ד ע"א).
 
 
@@ -13726,7 +13724,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/18:1)
 
 
-**הוכח תוכיח את עמיתך וגו'.**פירוש, כשתוכיח את האדם אל תוכיח אותו לנוכח פן יתבייש, אלא תוכיח אדם אחר שהוא נקי מעבירה ההוא, ואז ירגיש אותו האדם שאתה רוצה להוכיח שהוא בעל העבירה בעצם, נמצא שאינו מתבייש בתוכחתך, ופירוש הפסוק הוא כן, הוכח, ר"ל כשאתה רוצה להוכיח אדם מן העבירה תעשה כך, תוכיח את עמיתך, בתורה ובמעשים טובים כמותך, והאדם ההוא הצריך לתוכחה ירגיש במעשיו, ובזה לא תשא עליו חטא ר"ל שלא יתבייש בעל העבירה בתוכחה זו:
+**הוכח תוכיח את עמיתך וגו'.** פירוש, כשתוכיח את האדם אל תוכיח אותו לנוכח פן יתבייש, אלא תוכיח אדם אחר שהוא נקי מעבירה ההוא, ואז ירגיש אותו האדם שאתה רוצה להוכיח שהוא בעל העבירה בעצם, נמצא שאינו מתבייש בתוכחתך, ופירוש הפסוק הוא כן, הוכח, ר"ל כשאתה רוצה להוכיח אדם מן העבירה תעשה כך, תוכיח את עמיתך, בתורה ובמעשים טובים כמותך, והאדם ההוא הצריך לתוכחה ירגיש במעשיו, ובזה לא תשא עליו חטא ר"ל שלא יתבייש בעל העבירה בתוכחה זו:
 (לקוטים יקרים די"ח ע"ב).
 
 
@@ -13735,7 +13733,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/19:1)
 
 
-**לא תקום ולא תטור וגו'.**שמעתי אומרים בשם הישיש א"א הריב"ש על הא דאמרינן (יומא דכ"ג ע"א) כל תלמיד חכם שאינו נוקם ונוטר כנחש אינו תלמיד חכם, ולכאורה קשה הא כתיב לא תקום ולא תטור, ופירש הוא ז"ל דאיתא (בתענית ד"ח ע"א) אומרים לנחש ארי טורף ואוכל זאב דורס ואוכל אתה מה הנאה יש לך הא כל מה שאתה אוכל אתה טועם טעם עפר, ותירוצו אם ישוך הנחש בלא לחש אלא אם כן לוחשין לה מלעילא שימית לאדם זה ואינו עושה כלל להנאתו אלא שליחותא דרחמנא, והנה לפעמים שאחד עושה רע לתלמיד חכם, או מדבר לתלמיד חכם נגד כבודו והיטב חרה לו על שפגם כבודו, רק שאינו יכול לעשות לו בעד זה שום דבר, רק כשאדם זה עובר איזה עבירה או עושה דבר שאינו הגון, אז מצא בעל חוב מקום לגבות חובו, ונוקם ונוטר השנאה שיש לו מכבר עליו, ומעניש לו על עבירה זו, ובאמת שאין כוונתו לענוש אותו לשם שמים על מה שעשה נגדו יתברך שמו, רק כוונתו לנקום ולנטור בשביל כבוד עצמו, בוודאי זהו לא תלמיד חכם, רק העיקר כשהוא נוקם ונוטר כנחש דווקא, שאין לו שום הנאה במיתת האדם, ואינו עושה בדבר הזה רק לשמים שמלחשין לו מלעילא, כן יהיה כוונת התלמיד חכם, לעשות נקמה בשביל שעשה נגד השם יתברך, ולא בשביל עצמו כלל, וזה תלמיד חכם באמת:
+**לא תקום ולא תטור וגו'.** שמעתי אומרים בשם הישיש א"א הריב"ש על הא דאמרינן (יומא דכ"ג ע"א) כל תלמיד חכם שאינו נוקם ונוטר כנחש אינו תלמיד חכם, ולכאורה קשה הא כתיב לא תקום ולא תטור, ופירש הוא ז"ל דאיתא (בתענית ד"ח ע"א) אומרים לנחש ארי טורף ואוכל זאב דורס ואוכל אתה מה הנאה יש לך הא כל מה שאתה אוכל אתה טועם טעם עפר, ותירוצו אם ישוך הנחש בלא לחש אלא אם כן לוחשין לה מלעילא שימית לאדם זה ואינו עושה כלל להנאתו אלא שליחותא דרחמנא, והנה לפעמים שאחד עושה רע לתלמיד חכם, או מדבר לתלמיד חכם נגד כבודו והיטב חרה לו על שפגם כבודו, רק שאינו יכול לעשות לו בעד זה שום דבר, רק כשאדם זה עובר איזה עבירה או עושה דבר שאינו הגון, אז מצא בעל חוב מקום לגבות חובו, ונוקם ונוטר השנאה שיש לו מכבר עליו, ומעניש לו על עבירה זו, ובאמת שאין כוונתו לענוש אותו לשם שמים על מה שעשה נגדו יתברך שמו, רק כוונתו לנקום ולנטור בשביל כבוד עצמו, בוודאי זהו לא תלמיד חכם, רק העיקר כשהוא נוקם ונוטר כנחש דווקא, שאין לו שום הנאה במיתת האדם, ואינו עושה בדבר הזה רק לשמים שמלחשין לו מלעילא, כן יהיה כוונת התלמיד חכם, לעשות נקמה בשביל שעשה נגד השם יתברך, ולא בשביל עצמו כלל, וזה תלמיד חכם באמת:
 (שפתי צדיקים פ' קדושים, אמתחת בנימין קהלת בפסוק ועוד ראיתי תחת השמש).
 
 
@@ -13744,7 +13742,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/20:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/20:1)
 
 
-**ואהבת לרעך כמוך.**בסוד שכתב האר"י לקיים קודם התפלה מצוות ואהבת לרעך כמוך עיין לעיל ר"פ פקודי:
+**ואהבת לרעך כמוך.** בסוד שכתב האר"י לקיים קודם התפלה מצוות ואהבת לרעך כמוך עיין לעיל ר"פ פקודי:
 
 
 ###### Ba'al Shem Tov, Kedoshim 21:1
@@ -13752,7 +13750,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/21:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/21:1)
 
 
-**ואהבת לרעך כמוך וגו'.**פירוש הפסוק ואהבת לרעך, ש(כ)מו שאתה תתנהג עם רעך באהבה ואחדות, כמוך אני ה', שאני ה' אהיה כמוך, והוא בסוד (תהלים קכא) ה' צלך שנתבאר בדברי מרן אלקי הבעש"ט, שכמו שאדם מתנהג למטה עם חבירו ורעו, באהבה ובמדות טובות, וכך יתנהג עמו מלך עליון, וכמו הצל, שכל תנועה שאדם עושה כך עושה הצל כנגדו, כן הוא יתברך עם האדם, וזהו ואהבת לרעך, כי כמוך אני ה', להתנהג גם עמך באהבה וכל טוב:
+**ואהבת לרעך כמוך וגו'.** פירוש הפסוק ואהבת לרעך, ש(כ)מו שאתה תתנהג עם רעך באהבה ואחדות, כמוך אני ה', שאני ה' אהיה כמוך, והוא בסוד (תהלים קכא) ה' צלך שנתבאר בדברי מרן אלקי הבעש"ט, שכמו שאדם מתנהג למטה עם חבירו ורעו, באהבה ובמדות טובות, וכך יתנהג עמו מלך עליון, וכמו הצל, שכל תנועה שאדם עושה כך עושה הצל כנגדו, כן הוא יתברך עם האדם, וזהו ואהבת לרעך, כי כמוך אני ה', להתנהג גם עמך באהבה וכל טוב:
 (אוצר החיים פ' קדושים דקע"ב ע"ד).
 
 
@@ -13782,7 +13780,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/24:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/24:1)
 
 
-**לא תעשו עול במשפט במדה במשקל ובמשורה מאזני צדק אבני צדק וגו'.**מבואר לקמן פ' בהר כי העוסק במשא ומתן לשם שמים הוא חביב לפני השם יתברך ביותר, והוא יותר חשוב מן הלומד דינים הללו בתורה ע"ש באות ה':
+**לא תעשו עול במשפט במדה במשקל ובמשורה מאזני צדק אבני צדק וגו'.** מבואר לקמן פ' בהר כי העוסק במשא ומתן לשם שמים הוא חביב לפני השם יתברך ביותר, והוא יותר חשוב מן הלומד דינים הללו בתורה ע"ש באות ה':
 (מס' מאור עינים שבת ד"ה נשאת ונתת).
 
 
@@ -13791,7 +13789,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/25:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/25:1)
 
 
-**ואיש אשר יקח את אחותו וגו' חסד הוא וגו'.**אמר הבעש"ט, ואיש אשר יקח את אחותו חסד הוא, הנה מי שהולך אל הערוה ר"ל, הלא הוא מחמת אהבה שבו, הלא האהבה ההוא חסד הוא, המדה שבבורא יתברך שמו, ועתה עושה בזה רעה, ומוריד את האהבה כביכול במקום מטונף:
+**ואיש אשר יקח את אחותו וגו' חסד הוא וגו'.** אמר הבעש"ט, ואיש אשר יקח את אחותו חסד הוא, הנה מי שהולך אל הערוה ר"ל, הלא הוא מחמת אהבה שבו, הלא האהבה ההוא חסד הוא, המדה שבבורא יתברך שמו, ועתה עושה בזה רעה, ומוריד את האהבה כביכול במקום מטונף:
 (מאור עינים פ' מקץ, שמיני, ופ' שלח).
 
 
@@ -13818,7 +13816,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/28:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/28:1)
 
 
-**ולא תשקצו את נפשותיכם וגו'.**ובגמרא (מכות דט"ז ע"ב) המשהה את נקביו עובר משום לא תשקצו, ואמר הרב הקדוש רבינו יחיאל מיכל מזלאטשוב ז"ל, שיש כח להטומאה הבאה מהעצירות, כי פוגם מאוד, וביותר נשמה דקה הוא פוגם ביותר, גם הבעש"ט עשה לו פעולות, ואמר שהכל בא מן עצירות, על כן יראה שיהיה משולשל תמיד, ולא יאכל אלא אם כן היה לו נקיות מן האכילה הראשונה:
+**ולא תשקצו את נפשותיכם וגו'.** ובגמרא (מכות דט"ז ע"ב) המשהה את נקביו עובר משום לא תשקצו, ואמר הרב הקדוש רבינו יחיאל מיכל מזלאטשוב ז"ל, שיש כח להטומאה הבאה מהעצירות, כי פוגם מאוד, וביותר נשמה דקה הוא פוגם ביותר, גם הבעש"ט עשה לו פעולות, ואמר שהכל בא מן עצירות, על כן יראה שיהיה משולשל תמיד, ולא יאכל אלא אם כן היה לו נקיות מן האכילה הראשונה:
 (צרור החיים ד"ד ע"א בשם ס' דרכי צדק דפוס ישן).
 
 
@@ -13827,7 +13825,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/29:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Kedoshim/r/29:1)
 
 
-**ואבדיל אתכם וגו'.**וברש"י ראב"ע אומר מנין שלא יאמר אדם נפשי קצה בבשר חזיר וכו', עיין לקמן במאמרים לר"ה ויו"כ אות ל"ו:
+**ואבדיל אתכם וגו'.** וברש"י ראב"ע אומר מנין שלא יאמר אדם נפשי קצה בבשר חזיר וכו', עיין לקמן במאמרים לר"ה ויו"כ אות ל"ו:
 
 
 ###### Ba'al Shem Tov, Kedoshim 29:2
@@ -13849,7 +13847,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/1:1)
 
 
-**ויאמר ה' אל משה אמור אל הכהנים.**ובמדרש רבתי (סכ"ו סי' ד') זהו שאמר הכתוב (תהילים י״ט:ג׳) יום ליום יביע אומר, שמעתי ממורי יום ליום יביע אומר ולילה ללילה יחוה דעת, כי אמרו חכמינו ז"ל (סנהדרין ד"ז ע"א) תחילת דינו של אדם עבור ביטול תורה שנאמר (משלי י"ז י"ד) פוטר מים ראשית מדון וכו', אפס שסובר שיוכל לפטור מהדין עבור טרדת פרנסה ביום, ובלילה שובת מטרדתו, אך דיום החורף מכריעו וכו' וליל הקיץ סותר וכו' וז"ש וכו' ודפח"ח:
+**ויאמר ה' אל משה אמור אל הכהנים.** ובמדרש רבתי (סכ"ו סי' ד') זהו שאמר הכתוב (תהילים י״ט:ג׳) יום ליום יביע אומר, שמעתי ממורי יום ליום יביע אומר ולילה ללילה יחוה דעת, כי אמרו חכמינו ז"ל (סנהדרין ד"ז ע"א) תחילת דינו של אדם עבור ביטול תורה שנאמר (משלי י"ז י"ד) פוטר מים ראשית מדון וכו', אפס שסובר שיוכל לפטור מהדין עבור טרדת פרנסה ביום, ובלילה שובת מטרדתו, אך דיום החורף מכריעו וכו' וליל הקיץ סותר וכו' וז"ש וכו' ודפח"ח:
 (בן פורת יוסף בסופו דקכ"ז ע"ג).
 
 
@@ -13888,7 +13886,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/3:1)
 
 
-**אמור אל הכהנים וגו' לנפש לא יטמא בעמיו.**ופירש"י אמור ואמרת להזהיר גדולים על הקטנים ע"ש, כתבתי בהגה במקום אחר, לנפש לא יטמא וגו' להזהיר גדולים על הקטנים, שהוא סוד מאור הקטן ומאור הגדול יעו"ש, והנה אם הקטנים בסוד השמיעה ששומעין לגדולים, נעשה יחוד **אדנ"י** סוד השמיעה והמקבל עם **הוי"ה** סוד המשפיע, ואז הוי שני מאורות הגדולים כשהם בחיבור אחד, וזהו סוד ונתתי שלום בארץ (בס' בחקותי), שעל ידי יחוד הנ"ל הוי שלום בארץ, מה שאין כן בהיפוך כמו ששמעתי ממורי וכתבתי במקום אחר:
+**אמור אל הכהנים וגו' לנפש לא יטמא בעמיו.** ופירש"י אמור ואמרת להזהיר גדולים על הקטנים ע"ש, כתבתי בהגה במקום אחר, לנפש לא יטמא וגו' להזהיר גדולים על הקטנים, שהוא סוד מאור הקטן ומאור הגדול יעו"ש, והנה אם הקטנים בסוד השמיעה ששומעין לגדולים, נעשה יחוד **אדנ"י** סוד השמיעה והמקבל עם **הוי"ה** סוד המשפיע, ואז הוי שני מאורות הגדולים כשהם בחיבור אחד, וזהו סוד ונתתי שלום בארץ (בס' בחקותי), שעל ידי יחוד הנ"ל הוי שלום בארץ, מה שאין כן בהיפוך כמו ששמעתי ממורי וכתבתי במקום אחר:
 (תוי"י פ' ויקרא ד"פ ע"ד).
 
 
@@ -13909,7 +13907,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/4:1)
 
 
-**ומן המקדש לא יצא.**רמז הכתוב לענין עבדות השם יתברך בדבקות מבואר לעיל פ' שמיני אות א ד"ה ויחשוב:
+**ומן המקדש לא יצא.** רמז הכתוב לענין עבדות השם יתברך בדבקות מבואר לעיל פ' שמיני אות א ד"ה ויחשוב:
 
 
 **He shall not go out of the sanctuary…** (ibid. 21:12)
@@ -13921,7 +13919,7 @@ For the Baal Shem Tov’s commentary on this verse, see *Sefer Baal Shem Tov, pa
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/5:1)
 
 
-**והבאתם את עומר וגו'.**שאלתיו [את רבינו המגיד הגדול ממעזריטש] מה שנאמר בזוהר הקדוש (אמור דצ"ו ע"א וע"ב) שהעומר הוא כמנחת סוטה, ואמר, שהבעל שם טוב זלה"ה אמר כי פעם מרדו בני המדינה במלך ולא ידע מי הוא, ועשה משתה, ומשמחה יצא הכל ונתגלה הכל, והבן:
+**והבאתם את עומר וגו'.** שאלתיו [את רבינו המגיד הגדול ממעזריטש] מה שנאמר בזוהר הקדוש (אמור דצ"ו ע"א וע"ב) שהעומר הוא כמנחת סוטה, ואמר, שהבעל שם טוב זלה"ה אמר כי פעם מרדו בני המדינה במלך ולא ידע מי הוא, ועשה משתה, ומשמחה יצא הכל ונתגלה הכל, והבן:
 (כתבי קודש די"ב ע"ב).
 
 
@@ -13940,7 +13938,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/6:1)
 
 
-**ולחם וקלי וכרמל לא תאכלו עד עצם היום הזה וגו'.**הבעל שם טוב שאל בחלומו על חדש בזמן הזה, איך הדין, וענו אותו, שלאחר פטירת הב"ח ציננו את הגיהנם ארבעים יום, מחמת שהיה צריך זה לכבוד הב"ח, ובבוקר עמד הבעש"ט זלה"ה ושלח להביא שכר מן החדש ושתהו, ואמר כדאי הב"ח שמתיר כדי לסמוך עליו:
+**ולחם וקלי וכרמל לא תאכלו עד עצם היום הזה וגו'.** הבעל שם טוב שאל בחלומו על חדש בזמן הזה, איך הדין, וענו אותו, שלאחר פטירת הב"ח ציננו את הגיהנם ארבעים יום, מחמת שהיה צריך זה לכבוד הב"ח, ובבוקר עמד הבעש"ט זלה"ה ושלח להביא שכר מן החדש ושתהו, ואמר כדאי הב"ח שמתיר כדי לסמוך עליו:
 (זכרון טוב די"ב ע"ד).
 
 
@@ -13970,7 +13968,7 @@ At first, the Baal Shem Tov was lenient about *chadash.* Once, though, he was tr
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/8:1)
 
 
-**בסכת תשבו שבעת ימים וגו'.**פירוש הפסוק בסוכות תשבו שבעת ימים, לפי הפשוט היה צריך לכתוב להיפוך שבעת ימים תשבו בסוכות, אך כך פירושו, אתם בני אדם תראו שבסוכות תשבו אתם במעשיכם את השבעת ימים עליונים, דהיינו הזיי"ן אושפיזין עילאין כנודע:
+**בסכת תשבו שבעת ימים וגו'.** פירוש הפסוק בסוכות תשבו שבעת ימים, לפי הפשוט היה צריך לכתוב להיפוך שבעת ימים תשבו בסוכות, אך כך פירושו, אתם בני אדם תראו שבסוכות תשבו אתם במעשיכם את השבעת ימים עליונים, דהיינו הזיי"ן אושפיזין עילאין כנודע:
 (ליקוטים יקרים דל"א ע"ד).
 
 
@@ -13988,7 +13986,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Emor/r/9:1)
 
 
-**ביום השבת ביום השבת יערכנו וגו'.**מה שבמוסף דשבת בקדושת כתר עולין כל התפלות מבואר לעיל פ' נח בעמוד התפלה אות קמ"ח ע"ש:
+**ביום השבת ביום השבת יערכנו וגו'.** מה שבמוסף דשבת בקדושת כתר עולין כל התפלות מבואר לעיל פ' נח בעמוד התפלה אות קמ"ח ע"ש:
 
 
 ###### Ba'al Shem Tov, Emor 9:2
@@ -14010,7 +14008,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/1:1)
 
 
-**וידבר ה' אל משה בהר סיני לאמר.**מבואר לעיל פ' בראשית אות ק"מ שזהו שני מדרגות בהר וסיני ע"ש:
+**וידבר ה' אל משה בהר סיני לאמר.** מבואר לעיל פ' בראשית אות ק"מ שזהו שני מדרגות בהר וסיני ע"ש:
 
 
 ###### Ba'al Shem Tov, Behar 2:1
@@ -14018,7 +14016,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/2:1)
 
 
-**ושבתה הארץ שבת לה'.**מבואר לעיל פ' תשא אות ה' שהארץ הוא רמז להארציות והחומר שבאדם ע"ש:
+**ושבתה הארץ שבת לה'.** מבואר לעיל פ' תשא אות ה' שהארץ הוא רמז להארציות והחומר שבאדם ע"ש:
 
 
 ###### Ba'al Shem Tov, Behar 3:1
@@ -14026,7 +14024,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/3:1)
 
 
-**שש שנים תזרע שדך וגו' ובשנה השביעית וגו'.**יש זיי"ן דרכים שביארתי בשבעת קני המנורה, על פי מה ששמעתי ממורי שש שנים תזרע שדך וגו', [א] שאינו הולך בדרך טוב ואינו מרגיש בו, זהו בנוקבא דתהומא רבה, [ב] שיודע בעצמו שאינו נוהג בדרך טובה מכל מקום הולך בדרך ההוא ואינו מתפלל על עצמו, [ג] שיודע שאין הולך בדרך טובה מתפלל להשם יתברך שיעזור לו, זה עושה יחוד וכו' יעו"ש:
+**שש שנים תזרע שדך וגו' ובשנה השביעית וגו'.** יש זיי"ן דרכים שביארתי בשבעת קני המנורה, על פי מה ששמעתי ממורי שש שנים תזרע שדך וגו', [א] שאינו הולך בדרך טוב ואינו מרגיש בו, זהו בנוקבא דתהומא רבה, [ב] שיודע בעצמו שאינו נוהג בדרך טובה מכל מקום הולך בדרך ההוא ואינו מתפלל על עצמו, [ג] שיודע שאין הולך בדרך טובה מתפלל להשם יתברך שיעזור לו, זה עושה יחוד וכו' יעו"ש:
 (תוי"י פ' צו דפ"ג ע"ד).
 
 
@@ -14045,7 +14043,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/4:1)
 
 
-**וקדשתם את שנת החמשים שנה וגו'.**סוד שנת החמשים שעולה לכאן ולכאן, שהוא בסוד שער הנ' מחמשים שערי בינה, מבואר לעיל בפ' משפטים אות כ"ג ע"ש:
+**וקדשתם את שנת החמשים שנה וגו'.** סוד שנת החמשים שעולה לכאן ולכאן, שהוא בסוד שער הנ' מחמשים שערי בינה, מבואר לעיל בפ' משפטים אות כ"ג ע"ש:
 
 
 ###### Ba'al Shem Tov, Behar 5:1
@@ -14053,7 +14051,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/5:1)
 
 
-**וכי תמכרו ממכר לעמיתך או קנה מיד עמיתך וגו'.**עסק משא ומתן הוא גם כן עבודה ותורה, כי כמה דינים יש על זה, ואמר הרב הבעל שם טוב עה"ש נשמתו בגנזי מרומים, כי אם האדם הלומד את התורה לשם הבורא ברוך הוא, למשל אם לומד המשנה (בב"מ ד"ק ע"א) המחליף פרה בחמור, הוא חשוב מאוד לפני הבורא ברוך הוא, כל שכן אם עושה הדבר ומחליף פרה בחמור, ומנהיג עצמו בזה על פי התורה, וודאי יותר חשוב עבודה מעולה, כי בכל דבר שיש בעולם הכל לא בראו אלא לכבודו, וכל דבר קטן וגדול אינו מתנהג כי אם על פי התורה, אם לא באומות שמתנהגים על ידי מזלות, ומכל דבר יכול לעבוד את ה', ולהכיר נפלאות הבורא ברוך הוא, ושכל העליון ישיג מתוכו, וגם כן בפשוט, אם מתנהג על פי התורה, דהיינו איפה צדק ומדה צדק ומאזני צדק, הוא גם כן מקיים מצוה, ואמרו ז"ל (קדושין דל"ג, ע"ב) ישב ולא עבר עבירה וכו', ואם כן כשמתנהג כן, אזי הוא עוסק בתורה תמיד, אפילו בשעה שעוסק בסחורה:
+**וכי תמכרו ממכר לעמיתך או קנה מיד עמיתך וגו'.** עסק משא ומתן הוא גם כן עבודה ותורה, כי כמה דינים יש על זה, ואמר הרב הבעל שם טוב עה"ש נשמתו בגנזי מרומים, כי אם האדם הלומד את התורה לשם הבורא ברוך הוא, למשל אם לומד המשנה (בב"מ ד"ק ע"א) המחליף פרה בחמור, הוא חשוב מאוד לפני הבורא ברוך הוא, כל שכן אם עושה הדבר ומחליף פרה בחמור, ומנהיג עצמו בזה על פי התורה, וודאי יותר חשוב עבודה מעולה, כי בכל דבר שיש בעולם הכל לא בראו אלא לכבודו, וכל דבר קטן וגדול אינו מתנהג כי אם על פי התורה, אם לא באומות שמתנהגים על ידי מזלות, ומכל דבר יכול לעבוד את ה', ולהכיר נפלאות הבורא ברוך הוא, ושכל העליון ישיג מתוכו, וגם כן בפשוט, אם מתנהג על פי התורה, דהיינו איפה צדק ומדה צדק ומאזני צדק, הוא גם כן מקיים מצוה, ואמרו ז"ל (קדושין דל"ג, ע"ב) ישב ולא עבר עבירה וכו', ואם כן כשמתנהג כן, אזי הוא עוסק בתורה תמיד, אפילו בשעה שעוסק בסחורה:
 (מאור עינים למס' שבת ד"ה נשאת ונתת באמונה, וכ"ה בס' ליקוטי מוהר"ן סוף ח"א ע"ש).
 
 
@@ -14074,7 +14072,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/6:1)
 
 
-**גאולת עולם תהיה ללויים.**פירוש הלויים נקראים בחינת ממוצע, שהוא בחינת הדעת והרוח, כמו שנאמר בשם אדוני אבי זקיני זלה"ה, וכמו שראיתי בכתבי הגאון החסיד מו"ה יעקב יוסף ע"ש, והם גואלים את העולם:
+**גאולת עולם תהיה ללויים.** פירוש הלויים נקראים בחינת ממוצע, שהוא בחינת הדעת והרוח, כמו שנאמר בשם אדוני אבי זקיני זלה"ה, וכמו שראיתי בכתבי הגאון החסיד מו"ה יעקב יוסף ע"ש, והם גואלים את העולם:
 (דגל מחנה אפרים פ' אמור).
 
 
@@ -14091,7 +14089,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/7:1)
 
 
-**וכי ימוך אחיך ומטה ידו עמך וגו' גר ותושב וחי עמך.**מה שיש בלשון זה מליצה להמליץ על ישראל לפני אבינו שבשמים מבואר לקמן במאמרים לר"ה ויו"כ אות זיי"ן ע"ש:
+**וכי ימוך אחיך ומטה ידו עמך וגו' גר ותושב וחי עמך.** מה שיש בלשון זה מליצה להמליץ על ישראל לפני אבינו שבשמים מבואר לקמן במאמרים לר"ה ויו"כ אות זיי"ן ע"ש:
 
 
 ###### Ba'al Shem Tov, Behar 8:1
@@ -14099,7 +14097,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/8:1)
 
 
-**אל תקח מאתו נשך ותרבית וגו'.**מה שתשובת לוקחי רבית, שגם מגוי לא יקח רבית, מבואר לעיל פ' משפטים אות יו"ד בענין מדבר שקר תרחק ע"ש:
+**אל תקח מאתו נשך ותרבית וגו'.** מה שתשובת לוקחי רבית, שגם מגוי לא יקח רבית, מבואר לעיל פ' משפטים אות יו"ד בענין מדבר שקר תרחק ע"ש:
 
 
 ###### Ba'al Shem Tov, Behar 9:1
@@ -14107,7 +14105,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/9:1)
 
 
-**אשר הוצאתי אתכם מארץ מצרים וגו' להיות לכם לאלהים,**ופירש רש"י שכל הדר בארץ ישראל אני לו לאלהים וכו', עיין לעיל פ' לך אות ל"ו:
+**אשר הוצאתי אתכם מארץ מצרים וגו' להיות לכם לאלהים,** ופירש רש"י שכל הדר בארץ ישראל אני לו לאלהים וכו', עיין לעיל פ' לך אות ל"ו:
 
 
 ###### Ba'al Shem Tov, Behar 10:1
@@ -14115,7 +14113,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Behar/r/10:1)
 
 
-**להיות לכם לאלהים.**מבואר לעיל סו"פ שמיני אות י' ואות י"א וי"ב ע"ש:
+**להיות לכם לאלהים.** מבואר לעיל סו"פ שמיני אות י' ואות י"א וי"ב ע"ש:
 
 
 ###### Ba'al Shem Tov, Behar 11:1
@@ -14145,7 +14143,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/1:1)
 
 
-**אם בחקותי תלכו וגו' ונתתי גשמיכם בעתם וגו'.**נראה לפרש ע"פ פשוטו, דאיתא בגמרא (תענית דכ"ד ע"ב) ר' חנינא בן דוסא הוה אזיל באורחא, אתא מיטרא, אמר כל העולם כולו בנחת וחנינא בצער פסק מיטרא, נמצא בשביל הצדיק פסק המטר, אבל אם בחקותי תלכו תהיו כולכם צדיקים, אז לא יועיל תפלת הצדיק היחיד נגד המרובים, ויהיה הגשם בעתו:
+**אם בחקותי תלכו וגו' ונתתי גשמיכם בעתם וגו'.** נראה לפרש ע"פ פשוטו, דאיתא בגמרא (תענית דכ"ד ע"ב) ר' חנינא בן דוסא הוה אזיל באורחא, אתא מיטרא, אמר כל העולם כולו בנחת וחנינא בצער פסק מיטרא, נמצא בשביל הצדיק פסק המטר, אבל אם בחקותי תלכו תהיו כולכם צדיקים, אז לא יועיל תפלת הצדיק היחיד נגד המרובים, ויהיה הגשם בעתו:
 
 
 **If you follow My statutes . . . I will give your rain in its season” (Leviticus 26:3-4)**
@@ -14189,13 +14187,13 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/2:1)
 
 
-**אם בחקותי תלכו וגו' ונתתי גשמיכם בעתם וגו'.**יש לפרש על פי רמז המשנה (חגיגה ד"כ ע"ב) חומר בקודש מבתרומה שמטבילין כלים בתוך כלים כו', כי הלא נודע שעיקר עבודת הבורא יתברך שמו הוא הדבקות וההתלהבות בעבודתו יתברך שמו, ובלימוד תורתו שיהיה בדחילו ורחימו, ומחמת זה יכול הוא לדבק בהשם יתברך כביכול, מפני שהבל הדיבורים מתדבק בהבל העליון, והקול בקול העליון, והדיבור בדיבור העליון, וכן המחשבה, וכמו שאמרו רבותינו ז"ל שהשכינה מדברת מתוך גרונו של משה (עי' זוה"ק פינחס דרי"ט ע"א ברע"מ דאמרו לו דקוב"ה ושכינתי' מליל בפומוי) שמחמת גודל קדושתו ודבקותו בהשם יתברך היה ממש מתחבר עם שרשו, והרי הוא כמו הקדוש ברוך הוא היה מדבר דיבורו של משה, ועל ידי זה נזדכך חומריותו ונעשה איש האלהים, וכמו שכתוב (בפ' שמות) של נעליך שהוא החומריי, וזהו אפשר רמז המשנה, חומר בקודש, כלומר אם תרצה לזכך חומרך שיהיה בקודש העליון, שהוא המחשבה העליונה, אי אפשר (אם לא) [אלא], מבתרומה, פי' שצריך שתרום תמיד עיניך ולבך, ותטהר מחשבותיך ורעיונותיך במחשבת השם יתברך, בדבקות גמור והתלהבות, וזה ידוע שבמקום שאדם מחשב שם הוא גם כן במקום ההוא, ואם כן כשתתמיד ותרגיל עבודתך בכך בוודאי תרום ותעלה במקום המחשבה העליונה אל שרשה, ואז גם חומר שלך יזדכך בקודש העליון כנזכר:
+**אם בחקותי תלכו וגו' ונתתי גשמיכם בעתם וגו'.** יש לפרש על פי רמז המשנה (חגיגה ד"כ ע"ב) חומר בקודש מבתרומה שמטבילין כלים בתוך כלים כו', כי הלא נודע שעיקר עבודת הבורא יתברך שמו הוא הדבקות וההתלהבות בעבודתו יתברך שמו, ובלימוד תורתו שיהיה בדחילו ורחימו, ומחמת זה יכול הוא לדבק בהשם יתברך כביכול, מפני שהבל הדיבורים מתדבק בהבל העליון, והקול בקול העליון, והדיבור בדיבור העליון, וכן המחשבה, וכמו שאמרו רבותינו ז"ל שהשכינה מדברת מתוך גרונו של משה (עי' זוה"ק פינחס דרי"ט ע"א ברע"מ דאמרו לו דקוב"ה ושכינתי' מליל בפומוי) שמחמת גודל קדושתו ודבקותו בהשם יתברך היה ממש מתחבר עם שרשו, והרי הוא כמו הקדוש ברוך הוא היה מדבר דיבורו של משה, ועל ידי זה נזדכך חומריותו ונעשה איש האלהים, וכמו שכתוב (בפ' שמות) של נעליך שהוא החומריי, וזהו אפשר רמז המשנה, חומר בקודש, כלומר אם תרצה לזכך חומרך שיהיה בקודש העליון, שהוא המחשבה העליונה, אי אפשר (אם לא) [אלא], מבתרומה, פי' שצריך שתרום תמיד עיניך ולבך, ותטהר מחשבותיך ורעיונותיך במחשבת השם יתברך, בדבקות גמור והתלהבות, וזה ידוע שבמקום שאדם מחשב שם הוא גם כן במקום ההוא, ואם כן כשתתמיד ותרגיל עבודתך בכך בוודאי תרום ותעלה במקום המחשבה העליונה אל שרשה, ואז גם חומר שלך יזדכך בקודש העליון כנזכר:
 
 
 **If you walk in My statutes and keep My commandments, I will give you rain in its time, so that the land will yield her produce, and the trees of the field will yield their fruit.** (Leviticus 26:3-4)
 The stringency (“*chomer*”) of *kodesh* over *terumah* is that we immerse vessels within vessels for *terumah*, but not for *kodesh.*¹
 The main service of G‑d is through *devekus*, fervent worship, and Torah study done with love and reverence. Through this, a person becomes attached to G‑d, as it were. For the breath of his speech clings to the Supernal Breath, his voice to the Supernal Voice, his words to the Supernal Words, and so too his thoughts. This is as our Rabbis stated, that the Shechinah spoke out of Moses’ throat.² For in his great holiness and attachment to G‑d, he clove to his root and it was as though G‑d Himself spoke his words. His body was purified and he became a “G‑dly man” (Deuteronomy 33:1), as it says: “Remove your shoes” (Exodus 3:5), refering to his physicality.
-This may be alluded to in the Mishnah: “*chomer b’kodesh m’b’terumah*.” That is, if you want to purify your physicality (*chomereicha*)**to attain supernal holiness (*kodesh*), which is the Supernal Thought, you must constantly raise (*tarum*) your eyes and heart, and purify your thoughts in the thoughts of G‑d with complete devekus and fiery worship. For wherever a person focuses his thoughts, that is where he is. If you practice this constantly, you will ascend to the place of Supernal Thought – to your root, and even your body will be purified in the Supernal Holiness.
+This may be alluded to in the Mishnah: “*chomer b’kodesh m’b’terumah*.” That is, if you want to purify your physicality (*chomereicha*) to attain supernal holiness (*kodesh*), which is the Supernal Thought, you must constantly raise (*tarum*) your eyes and heart, and purify your thoughts in the thoughts of G‑d with complete devekus and fiery worship. For wherever a person focuses his thoughts, that is where he is. If you practice this constantly, you will ascend to the place of Supernal Thought – to your root, and even your body will be purified in the Supernal Holiness.
 
 footnotes:
 ¹ Chagigah 20b.
@@ -14249,7 +14247,8 @@ This is the meaning of: “We immerse vessels in vessels.” That is, the vessel
 (כתר שם טוב די"ט ע"ד, לקוטים יקרים ד"ז ע"א, אור תורה פ' בחקותי).
 
 
-And this is the meaning of: “If you walk in My statutes,” which refers to Torah study.⁵ The verse uses the language of “walk,” as if to say that you should keep walking, not to stand in one place, on one level; rather, ascend from level to level in devekus and fiery passion until you reach the ultimate level and join your thoughts to all the worlds above, like someone who rises from world to world. This is the meaning of the four who entered the Garden,⁶ by means of their great devekus and the pure thoughts. Then, “I will give you rain in its time.” That is, even your physical nature will become pure, and the spark will rise “in its time” – in the time when it can ascend. You will have a extraneous thought so that you merit to elevate its spark. Not like others who have foreign thoughts because their minds are not purified from physicality. But you who walk in my statutes, if a foreign thought comes, you will be able to uplift it.<br<*Kesser Shem Tov*, p.19d
+And this is the meaning of: “If you walk in My statutes,” which refers to Torah study.⁵ The verse uses the language of “walk,” as if to say that you should keep walking, not to stand in one place, on one level; rather, ascend from level to level in devekus and fiery passion until you reach the ultimate level and join your thoughts to all the worlds above, like someone who rises from world to world. This is the meaning of the four who entered the Garden,⁶ by means of their great devekus and the pure thoughts. Then, “I will give you rain in its time.” That is, even your physical nature will become pure, and the spark will rise “in its time” – in the time when it can ascend. You will have a extraneous thought so that you merit to elevate its spark. Not like others who have foreign thoughts because their minds are not purified from physicality. But you who walk in my statutes, if a foreign thought comes, you will be able to uplift it.
+<*Kesser Shem Tov*, p.19d
 
 footnotes:
 ⁵ Toras Kohanim, Bechukosai
@@ -14261,7 +14260,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/3:1)
 
 
-**אם בחקותי תלכו וגו'.**ובמדרש רבה (ר"ס ל"ה) הדא הוא דכתיב (תהילים קי״ט:נ״ט) חשבתי דרכי ואשיבה רגלי אל עדותיך כו', מבואר לעיל פ' בראשית אות מ"א ועוד שם אות קס"ה ושם בהגה קמ"ב:
+**אם בחקותי תלכו וגו'.** ובמדרש רבה (ר"ס ל"ה) הדא הוא דכתיב (תהילים קי״ט:נ״ט) חשבתי דרכי ואשיבה רגלי אל עדותיך כו', מבואר לעיל פ' בראשית אות מ"א ועוד שם אות קס"ה ושם בהגה קמ"ב:
 
 
 ###### Ba'al Shem Tov, Bechukotai 4:1
@@ -14269,7 +14268,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/4:1)
 
 
-**ונתתי שלום בארץ.**עין לעיל פ' אמור אות ג', ולקמן פ' פינחם אות ב':
+**ונתתי שלום בארץ.** עין לעיל פ' אמור אות ג', ולקמן פ' פינחם אות ב':
 
 
 ###### Ba'al Shem Tov, Bechukotai 5:1
@@ -14277,7 +14276,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/5:1)
 
 
-**לא תגעל נפשי אתכם.**שמעתי ממורי פירוש על מה שהקשה הרמב"ן בפ' בחקותי ולא תגעל נפשי אתכם, הא גם כשעוברין רצונו כתיב ואף גם זאת בהיותם בארץ אויביהם לא מאסתים ולא געלתים וגו', ומכל שכן בעושין רצונו כמו שנאמר אם בחקותי תלכו וכו', ואם כן למה נכתב ולא תגעל נפשי אתכם, וביאר הרמב"ן כי הוא מסודות התורה, אמר ונתתי משכני בתוככם ונפש מן המשכן לא תגעל אתכם לשון הגעלה וכו' יעו"ש:
+**לא תגעל נפשי אתכם.** שמעתי ממורי פירוש על מה שהקשה הרמב"ן בפ' בחקותי ולא תגעל נפשי אתכם, הא גם כשעוברין רצונו כתיב ואף גם זאת בהיותם בארץ אויביהם לא מאסתים ולא געלתים וגו', ומכל שכן בעושין רצונו כמו שנאמר אם בחקותי תלכו וכו', ואם כן למה נכתב ולא תגעל נפשי אתכם, וביאר הרמב"ן כי הוא מסודות התורה, אמר ונתתי משכני בתוככם ונפש מן המשכן לא תגעל אתכם לשון הגעלה וכו' יעו"ש:
 
 
 ###### Ba'al Shem Tov, Bechukotai 5:2
@@ -14294,7 +14293,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/6:1)
 
 
-**ואם לא תשמעו לי וגו'.**וברש"י ומה אני מקיים ואם לא תשמעו לי להיות עמלים בתורה ע"ש, אמרו רבותינו ז"ל (אבות פרק ד') כל המקיים את התורה מעוני סופו לקיימה מעושר, וכל המבטל את התורה מעושד סופו לבטלה מעוני, ובשם הבעל שם טוב ז"ל שדקדק בזה, דהלא הביטול תורה אינו נחשב לעונש אצל אדם זה שהיה מבטלה מעושר, דהרי היה בידו לקיימה כשהיה עשיר, ואף על פי כן לא קיימה, נמצא דעיקר העונש אצלו מה שסופו להיות עני, ואם כן הי הוי להו לרבותינו ז"ל לומר, כל המבטל את התורה מעושר סופו להיות עני:
+**ואם לא תשמעו לי וגו'.** וברש"י ומה אני מקיים ואם לא תשמעו לי להיות עמלים בתורה ע"ש, אמרו רבותינו ז"ל (אבות פרק ד') כל המקיים את התורה מעוני סופו לקיימה מעושר, וכל המבטל את התורה מעושד סופו לבטלה מעוני, ובשם הבעל שם טוב ז"ל שדקדק בזה, דהלא הביטול תורה אינו נחשב לעונש אצל אדם זה שהיה מבטלה מעושר, דהרי היה בידו לקיימה כשהיה עשיר, ואף על פי כן לא קיימה, נמצא דעיקר העונש אצלו מה שסופו להיות עני, ואם כן הי הוי להו לרבותינו ז"ל לומר, כל המבטל את התורה מעושר סופו להיות עני:
 
 
 ###### Ba'al Shem Tov, Bechukotai 6:2
@@ -14315,7 +14314,7 @@ footnotes:
 (תוי"י פ' ראה דקפ"ג ע"ב).
 
 
-**If you do not listen…****(ibid. 26:14)
+**If you do not listen…** (ibid. 26:14)
 Every day, a Heavenly Voice issues from Mount Horeb saying, “Woe to the creatures for the disgrace of the Torah.”
 *Pirkei Avos* 4:2
 If no one hears this voice, why does it issue forth? Whereas to say that someone hears it goes against our senses, for who can claim to hear the Voice from Above? And even if you find one person who claims to hear it, who would be foolish enough to believe him? What, then, is the purpose of the proclamation if it does not have any effect?
@@ -14369,7 +14368,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/10:1)
 
 
-**ורדף אותם קול עלה נדף.**שמעתי מפה קדוש ישראל הצדיק המפורסם מו"ה אורי זלה"ה מסטרעליסק כמדומה שאמר בשם הבעש"ט זלה"ה שזה הפסוק קאי על העוסקין בתורה שלא לשמה, ובפרט לקנתר דנוח לו שלא נברא, וכמבואר בתוספות במס' פסחים פ' מקום שנהגו (ד"נ ע"ב ד"ה וכאן) ע"ש, ולאותן אנשים רודף קול עלה נדף, נדף הוא לשון דף היינו שהדף גמרא רודף אותם ועלה הוא כפשוטו:
+**ורדף אותם קול עלה נדף.** שמעתי מפה קדוש ישראל הצדיק המפורסם מו"ה אורי זלה"ה מסטרעליסק כמדומה שאמר בשם הבעש"ט זלה"ה שזה הפסוק קאי על העוסקין בתורה שלא לשמה, ובפרט לקנתר דנוח לו שלא נברא, וכמבואר בתוספות במס' פסחים פ' מקום שנהגו (ד"נ ע"ב ד"ה וכאן) ע"ש, ולאותן אנשים רודף קול עלה נדף, נדף הוא לשון דף היינו שהדף גמרא רודף אותם ועלה הוא כפשוטו:
 (אור צדיקים, ליקוט).
 
 
@@ -14378,7 +14377,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Bechukotai/r/11:1)
 
 
-**וזכרתי את בריתי יעקוב ואף את בריתי יצחק ואף את בריתי אברהם וגו'.**מהבעל שם טוב, מפני מה אין נקרא אבות כי אם אברהם יצחק ויעקב, וגם זכות אבות לא נקרא רק מהם, ופירש, משום דבחייהם היה עבודתם ותפלתם עבור כל הדור ועד סוף כל הדורות כו':
+**וזכרתי את בריתי יעקוב ואף את בריתי יצחק ואף את בריתי אברהם וגו'.** מהבעל שם טוב, מפני מה אין נקרא אבות כי אם אברהם יצחק ויעקב, וגם זכות אבות לא נקרא רק מהם, ופירש, משום דבחייהם היה עבודתם ותפלתם עבור כל הדור ועד סוף כל הדורות כו':
 (אור הגנוז לצדיקים, פ' תצא).
 
 
@@ -14400,7 +14399,7 @@ footnotes:
 (אור הגנוז לצדיקים כת"י פ' תצא ע"ש באורך).
 
 
-In the name of the Baal Shem Tov, may his memory be a blessing for the world to come: He was troubled; what is the reason that we only mention the merit of the three forefathers, who are Abraham, Isaac, and Jacob and why we do not mention the merit of Reuben, the merit of Simon, etc.; the merit of Chanoch and Palu, even though they were also greatly righteous people? Another difficulty is that we find in the holy Zohar, a few teachers whose souls would come to study the secrets of the Torah after they died with Rabbi Shimon Ben Yochai and his colleagues — for example, the elder Rav Hamnuna and his son, etc. Yet we do not see that [other] teachers came back once they died, neither them nor their souls! The Baal Shem Tov, may his memory be a blessing for the world to come, explained like this. That a righteous person whose service and prayer was always for the generation continues with his traits even after his death. So he comes to rectify the generation by way of teaching them Torah, etc. And it is like they, may their memory be blessed, said in the holy Zohar (Tikkunei HaZohar 69), "Our teacher Moses, peace be upon him, extended over several generations, etc.," for every sage and righteous person. It is because, just like while he was alive, he gave over his life for the sake of all of the Jewish people — like the statement:*if You will forgive their sin [well and good]; but if not, etc.* (Exodus 32:32 in Parashat Ki Tissa) — so too, after his death, did he come to rectify each sage and righteous person. So the whole generation is rectified through him. Likewise with the forefathers whose actions and service was to rectify all the generations, as per our rabbis' statement, may their memory be blessed, "Were it not that the forefathers consumed and received their reward in this world, etc." (Bemidbar Rabbah, Bechukotai 30:3). That is why their merit is mentioned for all of the generations, which is not the case with righteous people whose actions and service were only to rectify themselves. That is why their merit is not mentioned, and their souls also do not come to study Torah with the other righteous people in order to rectify the generation.
+In the name of the Baal Shem Tov, may his memory be a blessing for the world to come: He was troubled; what is the reason that we only mention the merit of the three forefathers, who are Abraham, Isaac, and Jacob and why we do not mention the merit of Reuben, the merit of Simon, etc.; the merit of Chanoch and Palu, even though they were also greatly righteous people? Another difficulty is that we find in the holy Zohar, a few teachers whose souls would come to study the secrets of the Torah after they died with Rabbi Shimon Ben Yochai and his colleagues — for example, the elder Rav Hamnuna and his son, etc. Yet we do not see that [other] teachers came back once they died, neither them nor their souls! The Baal Shem Tov, may his memory be a blessing for the world to come, explained like this. That a righteous person whose service and prayer was always for the generation continues with his traits even after his death. So he comes to rectify the generation by way of teaching them Torah, etc. And it is like they, may their memory be blessed, said in the holy Zohar (Tikkunei HaZohar 69), "Our teacher Moses, peace be upon him, extended over several generations, etc.," for every sage and righteous person. It is because, just like while he was alive, he gave over his life for the sake of all of the Jewish people — like the statement: *if You will forgive their sin [well and good]; but if not, etc.* (Exodus 32:32 in Parashat Ki Tissa) — so too, after his death, did he come to rectify each sage and righteous person. So the whole generation is rectified through him. Likewise with the forefathers whose actions and service was to rectify all the generations, as per our rabbis' statement, may their memory be blessed, "Were it not that the forefathers consumed and received their reward in this world, etc." (Bemidbar Rabbah, Bechukotai 30:3). That is why their merit is mentioned for all of the generations, which is not the case with righteous people whose actions and service were only to rectify themselves. That is why their merit is not mentioned, and their souls also do not come to study Torah with the other righteous people in order to rectify the generation.
 
 
 ###### Ba'al Shem Tov, Bechukotai 12:2
@@ -14477,7 +14476,8 @@ footnotes:
 **And God spoke to Moses, saying: Bring near the tribe of Levi, and present them to Aaron the priest, so that they may minister to him.** (Numbers 3:5-6)
 Thus it is written: “A Tzaddik shall flourish like the date tree; he shall grow like a cedar in Lebanon.” (Psalms 92:13).¹ 
 There are two types of Tzaddikim. Both are complete Tzaddikim, yet there is a difference between them. One is constantly attached to G‑d, and fulfills the service that is required of him. However, he is a Tzaddik for himself alone and for no one else. He does not share his righteousness with others, and is like the cedar tree that does not bear fruit.² That is, he does not help others become better, to increase the number of Tzaddikim in the world.
-The second type of Tzaddik is like the date tree that bears fruit. That is, he removes the valuable from the dross, and increases goodness in the world. Thus, our Rabbis have said: “In the place where the repentant stands, even complete Tzaddikim cannot stand there.”³ Meaning to say, this second type of Tzaddik is himself called a “penitent,”⁴ for he “rules” over repentance. He causes people back to become good, “and turned many away from iniquity” (Malachi 2:6). He brings repentance to the world and his reward is far greater than the first type of Tzaddik, even though the first is a complete Tzaddik as well.<br<*Tzava’as HaRivash*, p. 15b
+The second type of Tzaddik is like the date tree that bears fruit. That is, he removes the valuable from the dross, and increases goodness in the world. Thus, our Rabbis have said: “In the place where the repentant stands, even complete Tzaddikim cannot stand there.”³ Meaning to say, this second type of Tzaddik is himself called a “penitent,”⁴ for he “rules” over repentance. He causes people back to become good, “and turned many away from iniquity” (Malachi 2:6). He brings repentance to the world and his reward is far greater than the first type of Tzaddik, even though the first is a complete Tzaddik as well.
+<*Tzava’as HaRivash*, p. 15b
 
 footnotes:
 ¹ Bamidbar Rabbah 3:1.
@@ -14546,7 +14546,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/1:1)
 
 
-**איש או אשה כי יעשו מכל חטאת האדם וגו' והתודו וגו',**איתא בהאר"י ז"ל שבעוד שלא שב, נותן חלילה כח במעשים טובים לסטרא אחרא ר"ל, ובאמת בעזיבת חטא די לזה, ואחר כך כשתהיה אפשר לו יתקן יותר בווידוי וחרטה בפירוש, ובסיגוף אם תהיה אפשר לו, וכן פירשנו (משלי כ״ח:י״ג) ומודה ועוזב ירוחם לשון דרחים רבנן (שבת דכ"ג ע"ב) פירוש, אפשר שיבא לאהבתו יתברך שמו אם מודה ועוזב, כי מקובל עבדות שלו והוא רצוי, אך אחר כך יעשה מה שלבו חפץ בתשובה, וכן שמעתי מספרים בשם הרב ר' ישראל בעל שם ז"ל:
+**איש או אשה כי יעשו מכל חטאת האדם וגו' והתודו וגו',** איתא בהאר"י ז"ל שבעוד שלא שב, נותן חלילה כח במעשים טובים לסטרא אחרא ר"ל, ובאמת בעזיבת חטא די לזה, ואחר כך כשתהיה אפשר לו יתקן יותר בווידוי וחרטה בפירוש, ובסיגוף אם תהיה אפשר לו, וכן פירשנו (משלי כ״ח:י״ג) ומודה ועוזב ירוחם לשון דרחים רבנן (שבת דכ"ג ע"ב) פירוש, אפשר שיבא לאהבתו יתברך שמו אם מודה ועוזב, כי מקובל עבדות שלו והוא רצוי, אך אחר כך יעשה מה שלבו חפץ בתשובה, וכן שמעתי מספרים בשם הרב ר' ישראל בעל שם ז"ל:
 (זכרון זאת פ' בא).
 
 
@@ -14584,7 +14584,7 @@ footnotes:
 
 
 It is this very spark that causes a person to repent. For when he regrets his sins, he uplifts this spark to the Supernal World, as it is written: “who bears iniquity…” (Exodus 34:7).²
-*Tzafnah Paneach*, *Terumah*3, p. 90b³
+*Tzafnah Paneach*, *Terumah* 3, p. 90b³
 
 footnotes:
 ² That is, a person who repents literally bears, or lifts up, the sin that he committed and returns the spark of holiness to its source.
@@ -14600,7 +14600,7 @@ footnotes:
 (תוי"י יתרו דנ"ה ע"ב)
 
 
-**Whoever fulfills one commandment properly, it is as if he fulfilled the 248 positive mitzvos. For there is no mitzvah that does not contain all 248.** (*Zohar, Raya Mehemna*145a)
+**Whoever fulfills one commandment properly, it is as if he fulfilled the 248 positive mitzvos. For there is no mitzvah that does not contain all 248.** (*Zohar, Raya Mehemna* 145a)
 According to the conclusions of the Rishonim,³ it is proper for a person to know the mystery of G‑d’s unity, because whenever a person grasps a portion of unity, he grasps all of it. I also heard this from my Master. Understand it!
 Now, since the Torah and the mitzvos emenated from G‑d’s essence, which is true unity, when you fulfill one mitzvah properly and with love, you become attached to G‑d, and grasp through this commandment a part of His unity. Therefore, you grasp all of it, as though you fulfilled all the mitzvos, for they reflect the totality of His unity, a complete persona, as it were.
 *Toldos Yaakov Yosef*, p. 55b
@@ -14614,7 +14614,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/5:1)
 
 
-**והתוודו את חטאתם אשר עשו וגו'.**ענין ווידוי אשמנו ששמעתי ממורי שהמלך בעצמו כסות ולשון שינה ובא לכבוש את המלכה מבואר לעיל פ' בראשית אות קמ"א ושם בהג"ה קי"ט ע"ש:
+**והתוודו את חטאתם אשר עשו וגו'.** ענין ווידוי אשמנו ששמעתי ממורי שהמלך בעצמו כסות ולשון שינה ובא לכבוש את המלכה מבואר לעיל פ' בראשית אות קמ"א ושם בהג"ה קי"ט ע"ש:
 
 
 ###### Ba'al Shem Tov, Nasso 6:1
@@ -14657,7 +14657,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/8:1)
 
 
-**איש איש כי תשטה אשתו וגו' ולקח הכהן מים קדושים בכלי חרש וגו'.**ושמעתי ממורי זלה"ה פירוש בזה, על פי ביאור משנה דאבות (פרק ה') ד' מדות בנותני צדקה וכו', והקושיא מפורסמת וכו', [העתקנו לעיל בפ' בראשית אות מ"א ואחר כך סיים וז"ל]:
+**איש איש כי תשטה אשתו וגו' ולקח הכהן מים קדושים בכלי חרש וגו'.** ושמעתי ממורי זלה"ה פירוש בזה, על פי ביאור משנה דאבות (פרק ה') ד' מדות בנותני צדקה וכו', והקושיא מפורסמת וכו', [העתקנו לעיל בפ' בראשית אות מ"א ואחר כך סיים וז"ל]:
 
 
 **And G‑d spoke to Moses, telling him to speak to the Israelites and say to them: [This is the law] if any man’s wife strays and acts unfaithfully against him. A man may have lain with her carnally, keeping it hidden from her husband, and they may have acted secretly so that there could be no witness against her, nor was she raped… Then the man shall bring his wife to the priest, and shall bring her offering for her, consisting of a tenth of an ephah of barley meal. He shall not pour oil on it, nor place frankincense on it, since it is a jealousy offering. It is a reminder offering to recall sin. The priest shall bring her near and stand her before G‑d. And the priest shall take holy water in a clay bowl (earthen vessel), and from the dirt of the Tabernacle floor and place it in the water.** (Numbers 5:11-17)
@@ -14685,7 +14685,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nasso/r/9:1)
 
 
-**יברכך ה' וישמרך וגו' וישם לך שלום.**אמר הרב הקדוש איש אלוהיי וכו' הבעל שם טוב ז"ל נשמתו בגנזי מרומים (במשנה סוף מס' עוקצין) לא מצא הקדוש ברוך הוא כלי מחזיק ברכה אלא השלום, דהיינו דהשלום הוא הכלי, והברכה הוא הפנימיות, כי אם אין חלונות סגורים בבית, והבית פרוץ למה לי עשרו, הלא גנבים יגנבו דים, ושודדי לילה יבואו עליו, אמנם כשהוא שלם ונשמר מגנבים ולסטים, עושר שמור לבעליו, הרי שעיקר הוא השלום, והוא הוא הכלי שעל ידו יתחזק ויתקיים הברכה והעושר:
+**יברכך ה' וישמרך וגו' וישם לך שלום.** אמר הרב הקדוש איש אלוהיי וכו' הבעל שם טוב ז"ל נשמתו בגנזי מרומים (במשנה סוף מס' עוקצין) לא מצא הקדוש ברוך הוא כלי מחזיק ברכה אלא השלום, דהיינו דהשלום הוא הכלי, והברכה הוא הפנימיות, כי אם אין חלונות סגורים בבית, והבית פרוץ למה לי עשרו, הלא גנבים יגנבו דים, ושודדי לילה יבואו עליו, אמנם כשהוא שלם ונשמר מגנבים ולסטים, עושר שמור לבעליו, הרי שעיקר הוא השלום, והוא הוא הכלי שעל ידו יתחזק ויתקיים הברכה והעושר:
 (שפתי צדיקים פ' אמור).
 
 
@@ -14717,7 +14717,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/1:1)
 
 
-**אל מול פני המנורה יאירו שבעת הנרות.**רמז שיש בשבעה קני המנורה לשבעה סוגים שיש בישראל מבואר לעיל בפרשת בהר אות ג' ושם בהגה א' ע"ש:
+**אל מול פני המנורה יאירו שבעת הנרות.** רמז שיש בשבעה קני המנורה לשבעה סוגים שיש בישראל מבואר לעיל בפרשת בהר אות ג' ושם בהגה א' ע"ש:
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 2:1
@@ -14725,7 +14725,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/2:1)
 
 
-**וזה מעשה המנורה מקשה זהב וגו'.**פירש רש"י שהראהו הקדוש ברוך הוא באצבע לפי שנתקשה בה וכו', כתבו תלמידי הבעל שם טוב על הא דאמרו רבותינו ז"ל (מנחות דכ"ט ע"א) דנתקשה משה במעשה המנורה עד שהראה לו הקדוש ברוך הוא מנורה של אש, ומהראוי להתבונן למה נתקשה משה במעשה המנורה יותר מן כל מלאכת המשכן, ועוד יוקשה דהנה השם יתברך יודע תעלומות לב, וכיון שידע הקדוש ברוך הוא אשר משה לא יהיה יכול להבין מתוך האמירה והדיבור רק על ידי ראייה למה אמר לו מתחלה השם יתברך באמירה, למה לא הראהו תיכף מנורה עשוייה, אבל הענין הוא, להיות דמלאכת המשכן נגד מעשה בראשית, וכמו שאמרו רבותינו ז"ל (ברכות דנ"ה ע"א) יודע היה בצלאל לצרף אותיות שנבראו בהם שמים וארץ, ממילא מובן אשר למלאכת המשכן היו צריכין לידע צירופי מעשי בראשית, והנה עשרה מאמרות הן במעשה בראשית, כי בראשית נמי מאמר הוא כמו שאמרו רבותינו ז"ל (מגילה דכ"א ע"ב) ומהראוי להתבונן למה לא נאמר ויאמר כמו באינך, והוא להיות שהוא מאמר עליון שאינו מתגלה, כי בחינת המאמר אצלו יתברך שמו, הוא בחינת שפעו המתגלה אל הנבראין, כדמיון המשל באדם שיאמרו מגלה לאחרים פנימיות שבו, והנה מעשה המנורה נגד המאמר הראשון בראשית, דלא נאמר בו מבואר ויאמר, שאינו בבחינת גילוי לנבראין, על כן נתקשה משה במעשה המנורה באמירה, והיוצר כל הוא אלהינו, ברצותו שיבין משה שהמעשה המנורה נגד המאמר הראשון דאינו מבואר בו ויאמר כנ"ל, כי אינו מושג, הנה אמר לו השם יתברך באמירה, ולא השיג, אז הבין משה שהוא נגד המאמר הראשון בראשית, והבן:
+**וזה מעשה המנורה מקשה זהב וגו'.** פירש רש"י שהראהו הקדוש ברוך הוא באצבע לפי שנתקשה בה וכו', כתבו תלמידי הבעל שם טוב על הא דאמרו רבותינו ז"ל (מנחות דכ"ט ע"א) דנתקשה משה במעשה המנורה עד שהראה לו הקדוש ברוך הוא מנורה של אש, ומהראוי להתבונן למה נתקשה משה במעשה המנורה יותר מן כל מלאכת המשכן, ועוד יוקשה דהנה השם יתברך יודע תעלומות לב, וכיון שידע הקדוש ברוך הוא אשר משה לא יהיה יכול להבין מתוך האמירה והדיבור רק על ידי ראייה למה אמר לו מתחלה השם יתברך באמירה, למה לא הראהו תיכף מנורה עשוייה, אבל הענין הוא, להיות דמלאכת המשכן נגד מעשה בראשית, וכמו שאמרו רבותינו ז"ל (ברכות דנ"ה ע"א) יודע היה בצלאל לצרף אותיות שנבראו בהם שמים וארץ, ממילא מובן אשר למלאכת המשכן היו צריכין לידע צירופי מעשי בראשית, והנה עשרה מאמרות הן במעשה בראשית, כי בראשית נמי מאמר הוא כמו שאמרו רבותינו ז"ל (מגילה דכ"א ע"ב) ומהראוי להתבונן למה לא נאמר ויאמר כמו באינך, והוא להיות שהוא מאמר עליון שאינו מתגלה, כי בחינת המאמר אצלו יתברך שמו, הוא בחינת שפעו המתגלה אל הנבראין, כדמיון המשל באדם שיאמרו מגלה לאחרים פנימיות שבו, והנה מעשה המנורה נגד המאמר הראשון בראשית, דלא נאמר בו מבואר ויאמר, שאינו בבחינת גילוי לנבראין, על כן נתקשה משה במעשה המנורה באמירה, והיוצר כל הוא אלהינו, ברצותו שיבין משה שהמעשה המנורה נגד המאמר הראשון דאינו מבואר בו ויאמר כנ"ל, כי אינו מושג, הנה אמר לו השם יתברך באמירה, ולא השיג, אז הבין משה שהוא נגד המאמר הראשון בראשית, והבן:
 (בני יששכר בחודש כסלו טבת מאמר ד' אות מ"ט).
 
 
@@ -14734,7 +14734,7 @@ The Holy One showed him [the Menorah] with His finger, because Moses had difficu
 Why did Moses have a harder time understanding the construction of the Menorah than of the other vessels of the Tabernacle? Furthermore, G‑d knows what is in a person’s heart. Since he knew that Moses would not be able to understand with words, but only by seeing, why did He tell him in the first place? Why didn’t He just show him the completed Menorah at the outset? Rather, the matter is as follows.
 The construction of the Tabernacle paralleled the creation of the world, as the Sages said: “Betzalel knew how to combine the letters through which heaven and earth were made.”² This implies by this is that they needed to know the letter combinations of the creation in order to construct the Tabernacle.
 Now, there are Ten Utterances in the work of creation,³ for the word *Bereishis* – “In the beginning” – is also an Utterance, as our Sages have said.⁴ But why does it not say: “And He said…” as in the other instances?⁵ The answer is that it was a Supernal Utterance that was not revealed. For to G‑d, each Utterance is an outflow from Him that is revealed to the creation – similar to a person whose words reveal his innermost thoughts to others. However, the work of the Menorah corresponded to the first Utterance of creation, in which [the words] “And He said” were unstated, for it is not revealed to creation. Therefore, Moses had difficulty understanding a verbal description of the Menorah’s construction. Because, the Creator wanted Moses to realize the correspondence between the Menorah and the first Utterance, in which the words “And He said” were not explicitly stated, being unrevealed to creation. Therefore, G-d explained it to him in words, which he did not understand. Then Moses realized that it corresponded to the first the Utterance of creation.
-*Bnei Yissaschar,*in the name of the disciples of the Baal Shem Tov*, Chodesh Kislev-Teves*4:49
+*Bnei Yissaschar,* in the name of the disciples of the Baal Shem Tov*, Chodesh Kislev-Teves* 4:49
 
 footnotes:
 ¹ Throughout his commentary on the Torah, Rashi consistently explains the word “this” – zeh – as referring to something visible, that one could point to. See Rashi on Exodus 12:2, ibid. 15:2, I Samuel 14:1.
@@ -14749,7 +14749,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/3:1)
 
 
-**קח את הלוים מתוך בני ישראל וגו'.**ענין מעלת הלויים מבואר לעיל פ' בהר אות ו' ע"ש.
+**קח את הלוים מתוך בני ישראל וגו'.** ענין מעלת הלויים מבואר לעיל פ' בהר אות ו' ע"ש.
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 4:1
@@ -14757,7 +14757,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/4:1)
 
 
-**על פי ה' יסעו בני ישראל ועל פי ה' יחנו.**מבואר לעיל פ' בראשית אות פ"ח ע"ש:
+**על פי ה' יסעו בני ישראל ועל פי ה' יחנו.** מבואר לעיל פ' בראשית אות פ"ח ע"ש:
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 5:1
@@ -14765,7 +14765,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/5:1)
 
 
-**ואם ככה את עושה לי.**סוד השם המרומז בתיבת ככה מבואר לעיל פ' לך אות י"א ושם בהגה י':
+**ואם ככה את עושה לי.** סוד השם המרומז בתיבת ככה מבואר לעיל פ' לך אות י"א ושם בהגה י':
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 6:1
@@ -14773,7 +14773,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/6:1)
 
 
-**ואצלתי מן הרוח אשר עליך ושמתי עליהם.**מה שראש הדור הוא צינור להשפיע על ידו לאנשי דורו מבואר לעיל בפ' וישלח בהגה ג' מס' צפנת פענח, ועוד ע"ש בפ' תולדות אות ח' ואות ט' ושם בהגה:
+**ואצלתי מן הרוח אשר עליך ושמתי עליהם.** מה שראש הדור הוא צינור להשפיע על ידו לאנשי דורו מבואר לעיל בפ' וישלח בהגה ג' מס' צפנת פענח, ועוד ע"ש בפ' תולדות אות ח' ואות ט' ושם בהגה:
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 7:1
@@ -14781,7 +14781,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/7:1)
 
 
-**ומי יתן כל עם ה' נביאים כי יתן ה' את רוחו עליהם.**ענין השגת רוח הקודש ונביאות מבואר היטב בס' שערי הקדושה למוהרח"ו ז"ל, אמנם בס' זוהר חי על הזוה"ק פ' פקודי דרכ"ט [והוא שם בפ' פקודי דרי"ט ע"ד] כתב שזה הספר נדפס בהרבה טעיות, אבל הוא ז"ל האריך שם בזה הענין על פי מה שמקובל ממרן הבעל שם טוב זי"ע בענין זה, ולפי שהאריך בדבר הרבה מאוד, ואחר כל האריכות עדיין הדברים סתומין וחתומין מאוד מאוד לא ראיתי צורך להעתיק כאן מזה, והמעיין הרוצה לעמוד על עיקרן של דברים ידרשנו במקורו:
+**ומי יתן כל עם ה' נביאים כי יתן ה' את רוחו עליהם.** ענין השגת רוח הקודש ונביאות מבואר היטב בס' שערי הקדושה למוהרח"ו ז"ל, אמנם בס' זוהר חי על הזוה"ק פ' פקודי דרכ"ט [והוא שם בפ' פקודי דרי"ט ע"ד] כתב שזה הספר נדפס בהרבה טעיות, אבל הוא ז"ל האריך שם בזה הענין על פי מה שמקובל ממרן הבעל שם טוב זי"ע בענין זה, ולפי שהאריך בדבר הרבה מאוד, ואחר כל האריכות עדיין הדברים סתומין וחתומין מאוד מאוד לא ראיתי צורך להעתיק כאן מזה, והמעיין הרוצה לעמוד על עיקרן של דברים ידרשנו במקורו:
 
 
 ###### Ba'al Shem Tov, Beha'alotcha 8:1
@@ -14789,7 +14789,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/8:1)
 
 
-**ויקרא את שם המקום ההוא קברות התאוה וגו'.**שמעתי מן אדוני אבי זקיני זללה"ה בשם ס' ברית מנוחה קברות התאוה הוא בחינת החכמה, כי שם קברו את העם המתאוים, פירוש, מי שבא למדת חכמה, אזי בטל ממנו כל התאוות מרוב דבקותו בו יתברך שמו:
+**ויקרא את שם המקום ההוא קברות התאוה וגו'.** שמעתי מן אדוני אבי זקיני זללה"ה בשם ס' ברית מנוחה קברות התאוה הוא בחינת החכמה, כי שם קברו את העם המתאוים, פירוש, מי שבא למדת חכמה, אזי בטל ממנו כל התאוות מרוב דבקותו בו יתברך שמו:
 (דגל מחנה אפרים פ' מסעי).
 
 
@@ -14806,7 +14806,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/9:1)
 
 
-**והאיש משה עניו מאוד מכל האדם אשר על פני האדמה.**פי' כי יש שני מדרגות, [א'] שמחשבתו תמיד כולה למעלה אפילו בדברים תחתונים, ומובדל מן החומר של התחתונים, מדרגה ה[ב'] אינו מובדל מן החומר כל כך, וזהו סוד (זוה"ק נשא דקל"ת ע"א) משה משה לא פסיק טעמא בגווה, יעקב יעקב פסיק טעמא, כי יש משה לעילא משה לתתא יעקב לעילא יעקב לתתא, לפיכך במשה לא פסיק טעמא כי כולו אחד הן למעלה הן למטה היה אחד, שכולו היה למעלה והיה מובדל מן החומר, ואף על פי כן היה מחזיק עצמו במדת ענוה אפילו בדברים עליונים, מכל האדם אשר על פני האדמה, האדם הוא המחשבה אשר כולה על פני האדמה, ר"ל אפילו מן אותו אדם שהוא כולו למטה היה משה חושב את עצמו יותר שפל ממנו:
+**והאיש משה עניו מאוד מכל האדם אשר על פני האדמה.** פי' כי יש שני מדרגות, [א'] שמחשבתו תמיד כולה למעלה אפילו בדברים תחתונים, ומובדל מן החומר של התחתונים, מדרגה ה[ב'] אינו מובדל מן החומר כל כך, וזהו סוד (זוה"ק נשא דקל"ת ע"א) משה משה לא פסיק טעמא בגווה, יעקב יעקב פסיק טעמא, כי יש משה לעילא משה לתתא יעקב לעילא יעקב לתתא, לפיכך במשה לא פסיק טעמא כי כולו אחד הן למעלה הן למטה היה אחד, שכולו היה למעלה והיה מובדל מן החומר, ואף על פי כן היה מחזיק עצמו במדת ענוה אפילו בדברים עליונים, מכל האדם אשר על פני האדמה, האדם הוא המחשבה אשר כולה על פני האדמה, ר"ל אפילו מן אותו אדם שהוא כולו למטה היה משה חושב את עצמו יותר שפל ממנו:
 (בראש ס' לקוטים יקרים).
 
 
@@ -14824,7 +14824,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Beha%27alotcha/r/10:1)
 
 
-**ויאמר ה' אל משה ואביה ירק ירק בפניה הלא תכלם שבעת ימים וגו'.**ופירש"י ק"ו לשכינה י"ד יום וכו', בשם האלקי רבש"ן מה השיב הקב"ה למשה ק"ו לשכינה, מה השיב לו בדרך דרוש, ותירץ כי בי"ג מדות התורה נדרשת, והראשון בקל וחומר, והוא נגד המדה אל, ומשה אמר אל נא רפא נא לה והשיב הקדוש ברוך הוא המדה קל וחומר כנגדה:
+**ויאמר ה' אל משה ואביה ירק ירק בפניה הלא תכלם שבעת ימים וגו'.** ופירש"י ק"ו לשכינה י"ד יום וכו', בשם האלקי רבש"ן מה השיב הקב"ה למשה ק"ו לשכינה, מה השיב לו בדרך דרוש, ותירץ כי בי"ג מדות התורה נדרשת, והראשון בקל וחומר, והוא נגד המדה אל, ומשה אמר אל נא רפא נא לה והשיב הקדוש ברוך הוא המדה קל וחומר כנגדה:
 (כתבי קודש דכ"ו ע"א).
 
 
@@ -14859,7 +14859,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/1:1)
 
 
-**ויעלו בנגב ויבא עד חברון.**פירש רש"י שכלב הלך ונשתטח על קברי אבות ע"ש, ובדורות האחרונים, כשלומדים דברי שום תנא וחכם מדברי הקדמונים, שהדבר ההוא הוא חיות ומוחין שלו, והאדם הלומד ומדבר דבריו, מדבק ומכניס חיות ומוחין שלו לתוך הדיבורים, ונקרא אתדבקות רוחא ברוחא, ולכך מחיה אותו, שמכניס החיות בהדברים, שלכך אמרו (יבמות דצ"ז ע"א) שפתותיו דובבות בקבר, ואפשר לומר כי זהו בחינת השתטחות על קברי צדיקים, כי דיבורי הצדיק שם הוא קבור וטמון החיות שלו כאמור, וזה הלומד, בהכנסו עם החיות ומוחין שלו לתוך החיות ומוחין של הצדיק שטמן בדבריו, נקרא אתדבקות רוחא ברוחא, ושפתותיו דובבות בקבר, כנודע זה מדברי הבעל שם טוב נשמתו בגנזי מרומים, ונקרא בחינה זו השתטחות על קברי הצדיקים שהן דבריהם שלומד ומזכיר היום הלומד ולכך מחיה מוחין של אותו הצדיק והבן:
+**ויעלו בנגב ויבא עד חברון.** פירש רש"י שכלב הלך ונשתטח על קברי אבות ע"ש, ובדורות האחרונים, כשלומדים דברי שום תנא וחכם מדברי הקדמונים, שהדבר ההוא הוא חיות ומוחין שלו, והאדם הלומד ומדבר דבריו, מדבק ומכניס חיות ומוחין שלו לתוך הדיבורים, ונקרא אתדבקות רוחא ברוחא, ולכך מחיה אותו, שמכניס החיות בהדברים, שלכך אמרו (יבמות דצ"ז ע"א) שפתותיו דובבות בקבר, ואפשר לומר כי זהו בחינת השתטחות על קברי צדיקים, כי דיבורי הצדיק שם הוא קבור וטמון החיות שלו כאמור, וזה הלומד, בהכנסו עם החיות ומוחין שלו לתוך החיות ומוחין של הצדיק שטמן בדבריו, נקרא אתדבקות רוחא ברוחא, ושפתותיו דובבות בקבר, כנודע זה מדברי הבעל שם טוב נשמתו בגנזי מרומים, ונקרא בחינה זו השתטחות על קברי הצדיקים שהן דבריהם שלומד ומזכיר היום הלומד ולכך מחיה מוחין של אותו הצדיק והבן:
 (ס' מאור עינים בריש לקוטי מס' שבת).
 
 
@@ -14883,7 +14883,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/2:1)
 
 
-**ויהושע בן נון וכלב בן יפונה חיו מן האנשים ההם וגו',**דשמעתי שיקשר החיות שלו עם חיות הרשעים, וכאשר הרשעים אינם רוצים להתחבר עמו אז נשאר החיות שלו אצל הצדיק, וזהו שאמר חיו מן האנשים וכו':
+**ויהושע בן נון וכלב בן יפונה חיו מן האנשים ההם וגו',** דשמעתי שיקשר החיות שלו עם חיות הרשעים, וכאשר הרשעים אינם רוצים להתחבר עמו אז נשאר החיות שלו אצל הצדיק, וזהו שאמר חיו מן האנשים וכו':
 (בן פורת יוסף לפ' ויצא דנ"ג ע"ג).
 
 
@@ -14901,7 +14901,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/3:1)
 
 
-**ושעיר עזים אחד לחטת.**מה שחסר כאן אות א' בתבת לחטת בחטאת דע"ז מבואר לקמן פ' וילך בהגה ד' ע"ש:
+**ושעיר עזים אחד לחטת.** מה שחסר כאן אות א' בתבת לחטת בחטאת דע"ז מבואר לקמן פ' וילך בהגה ד' ע"ש:
 
 
 ###### Ba'al Shem Tov, Sh'lach 4:1
@@ -14909,7 +14909,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Sh%27lach/r/4:1)
 
 
-**ועשו להם ציצית וגו'.**אותן הקשרים שעושין בציצית בסוף כל חוט וחוט, אמר [הרר"פ מקאריץ ז"ל] בשם הבעש"ט זצ"ל, שלא לעשות הקשרים הנ"ל ביום עשיית הציצית, אך ביום שלאחריו, כדי לחוש לדברי המגן אברהם (סי' י"א ס"ק כ"ג) שלא יהיה כמוסיף על הקשרים וכו':
+**ועשו להם ציצית וגו'.** אותן הקשרים שעושין בציצית בסוף כל חוט וחוט, אמר [הרר"פ מקאריץ ז"ל] בשם הבעש"ט זצ"ל, שלא לעשות הקשרים הנ"ל ביום עשיית הציצית, אך ביום שלאחריו, כדי לחוש לדברי המגן אברהם (סי' י"א ס"ק כ"ג) שלא יהיה כמוסיף על הקשרים וכו':
 (מדרש פינחס ד"ל ע"א אות י"ג).
 
 
@@ -14970,7 +14970,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Korach/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Korach/r/1:1)
 
 
-**וישמע משה ויפול על פניו.**ואמרו חכמינו ז"ל (סנהדרין דק"י ע"א) מה שמועה שמע, אמר רשב"נ אמר ר"י שחשדוהו מאשת איש, שמעתי מן אדוני אבי זקיני זללה"ה, על הא דאמר (בבכורות ד"ה ע"א) משה רבכם קביוסטוס היה או גונב נפשות, להבין זה גם להבין ענין (פ' תשא) והביטו אחרי משה [ע"ש במדרש תנחומא תשא סי' כ"ז למאן דדרש לגנאי] ובפרט שיחשדו אותו באשת איש, ופירש הוא ז"ל, כי מרע"ה נולד שיהיה רשע גמור ויהיה לו כל המדות הרעות, אך שהוא היפך ושיבר כל המדות רעות, והשתדל רק להכניס עצמו במדות טובות, ע"כ, ויש לפרש דבריו הקדושים, כי ידוע בכוונת הקטורת כי **מה"ש** במילואו הוא מספר **מו"ת,** ונמתק ונעשה **האמ"ת** ע"ש, ולכך משה היה כלול בו שני בחינות, טוב, שהוא האמת, ורע גמור שהוא מות, ולכך הם לא הבינו ולא הסתכלו אל האמת, וראו רק הבחינה הרע שהיה בו, והיינו הצירוף של מות המרומז בשמו, ולכך והביטו אחרי משה, היינו שלא הסתכלו רק בחינת אחוריים של משה וחשדוהו גם באשת איש כנ"ל, שהיה נולד בבחינת כל המדות רעות:
+**וישמע משה ויפול על פניו.** ואמרו חכמינו ז"ל (סנהדרין דק"י ע"א) מה שמועה שמע, אמר רשב"נ אמר ר"י שחשדוהו מאשת איש, שמעתי מן אדוני אבי זקיני זללה"ה, על הא דאמר (בבכורות ד"ה ע"א) משה רבכם קביוסטוס היה או גונב נפשות, להבין זה גם להבין ענין (פ' תשא) והביטו אחרי משה [ע"ש במדרש תנחומא תשא סי' כ"ז למאן דדרש לגנאי] ובפרט שיחשדו אותו באשת איש, ופירש הוא ז"ל, כי מרע"ה נולד שיהיה רשע גמור ויהיה לו כל המדות הרעות, אך שהוא היפך ושיבר כל המדות רעות, והשתדל רק להכניס עצמו במדות טובות, ע"כ, ויש לפרש דבריו הקדושים, כי ידוע בכוונת הקטורת כי **מה"ש** במילואו הוא מספר **מו"ת,** ונמתק ונעשה **האמ"ת** ע"ש, ולכך משה היה כלול בו שני בחינות, טוב, שהוא האמת, ורע גמור שהוא מות, ולכך הם לא הבינו ולא הסתכלו אל האמת, וראו רק הבחינה הרע שהיה בו, והיינו הצירוף של מות המרומז בשמו, ולכך והביטו אחרי משה, היינו שלא הסתכלו רק בחינת אחוריים של משה וחשדוהו גם באשת איש כנ"ל, שהיה נולד בבחינת כל המדות רעות:
 (דגל מחנה אפרים פ' תשא ד"ה וראו).
 
 
@@ -15049,7 +15049,7 @@ Whatever the wicked Balaam actually did, Moses was suspected and accused of doin
 
 
 Rabbi Reuven ben Atzrobili said: A person is never suspected of doing something unless he actually did it. And if he did not do all of it, he did some of it. And if he did not do some of it, he thought about doing it. And if he did not think about doing it, he saw others do it and was pleased.
-*Mo’ed Katan*18b
+*Mo’ed Katan* 18b
 This applies only when the accusations are not from one’s enemies; whereas the slander of one’s enemies slander has no substance. Wicked people can accuse a Tzaddik of doing things that he never imagined in all of his lifetimes, just as they accused the Holy Baal Shem Tov and his disciple Rav Dov Baer (of Mezritch).
 
 
@@ -15064,7 +15064,7 @@ This applies only when the accusations are not from one’s enemies; whereas the
 
 Whatever Balaam and the mixed multitude did, they accused Moses of doing, such as adultery, although it was due to their own wickedness. Still, theirs was not a complete lie, for Balaam and the mixed multitude were sparks of Moses’ soul, and so whatever they did, he was accused of doing.
 Yet there is nothing else in creation other than G‑d: “the humiliation of those whom You scorn has fallen upon me” (Psalms 79:12).³ Moses and other Tzaddikim strive to the repair the world and rectify everything, for “everything is prepared for the banquet.”⁴
-*Ibid.* *Nesiv HaYichud*, 6:5
+*Ibid. Nesiv HaYichud*, 6:5
 
 footnotes:
 ³ Meaning to say, the Tzaddik understands that if he is being accused of a sin, it is G-d who is accusing him through the sinner. He takes the words to heart, and through his repentance, seeks to repair both himself and those who accuse him.
@@ -15093,7 +15093,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Korach/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Korach/r/7:1)
 
 
-**ויתן את הקטרת ויכפר על העם.**סוד הקטורת לבטל המגפה מבואר לעיל פ' תשא בהגה ב' ע"ש:
+**ויתן את הקטרת ויכפר על העם.** סוד הקטורת לבטל המגפה מבואר לעיל פ' תשא בהגה ב' ע"ש:
 
 
 ###### Ba'al Shem Tov, Korach 8:1
@@ -15101,7 +15101,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Korach/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Korach/r/8:1)
 
 
-**ותעצר המגפה.**בשם הבעל שם טוב זי"ע, ענין עשב רוט"א שהוא שמירה למגפה ר"ל [כמבואר בס' משנת חסידים במס' תיקון המגפה פרק א' ע"ש] הענין כי רוט"א בגימטריא רי"ו והוא מספר האותיות של שם ע"ב, והוא ר"ת 'רפאינו 'ה' 'ונרפא:
+**ותעצר המגפה.** בשם הבעל שם טוב זי"ע, ענין עשב רוט"א שהוא שמירה למגפה ר"ל [כמבואר בס' משנת חסידים במס' תיקון המגפה פרק א' ע"ש] הענין כי רוט"א בגימטריא רי"ו והוא מספר האותיות של שם ע"ב, והוא ר"ת 'רפאינו 'ה' 'ונרפא:
 (בארות המים בליקוטים).
 
 
@@ -15219,7 +15219,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chukat/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Chukat/r/3:1)
 
 
-**וישלח ה' בעם את הנחשים השרפים וגו'.**מבואר לעיל בפ' קדושים אות י"ד ועיין לקמן במאמרי ר"ה ויו"כ אות ו':
+**וישלח ה' בעם את הנחשים השרפים וגו'.** מבואר לעיל בפ' קדושים אות י"ד ועיין לקמן במאמרי ר"ה ויו"כ אות ו':
 
 
 ###### Ba'al Shem Tov, Chukat 3:2
@@ -15241,7 +15241,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/1:1)
 
 
-**הן עם לבדד ישכון ובגוים לא יתחשב.**מבואר לקמן בליקוטי שיר השירים בהגה ב' ע"ש:
+**הן עם לבדד ישכון ובגוים לא יתחשב.** מבואר לקמן בליקוטי שיר השירים בהגה ב' ע"ש:
 
 
 ###### Ba'al Shem Tov, Balak 2:1
@@ -15249,7 +15249,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/2:1)
 
 
-**וירא את ישראל שוכן לשבטיו וגו'.**ופירש רש"י ראה שאין פתחיהן מכוונין זה כנגד זה וכו', שמעתי בשם הבעש"ט ראה שאין פתחיהן מכוונין זה נגד זה אמר ראוי שתשרה עליהן שכינה (ב"ב ד"ס ע"א), ר"ל כי שני לומדים שמפלפלים זה עם זה, ולפעמים אינם מודים על האמת, רק הם מכוונים לסתור דברי חבירו, אף שיודע בעצמו שצדקו דברי חבירו, אף על פי כן כוונתו בפלפולו לקנטור ר"ל, אבל עיקר הכוונה בפלפול הוא להודות אל האמת, ויקויים בהם מה שאמרו חכמינו ז"ל (באבות פרק ג') שנים שיושבים ויש ביניהם דברי תורה שכינה שרויה ביניהם, והנה הפה נקרא פתח, שמשם הדיבור יוצא, וזהו שאמרו שאין פתחיהן מכוונין זה נגד זה, ר"ל שאין כוונתם בפלפולם להתנגד ולקנטר זה כנגד זה, רק כוונתם להודות על האמת, אמר ראוי שתשרה שכינה עליהם ודפח"ח:
+**וירא את ישראל שוכן לשבטיו וגו'.** ופירש רש"י ראה שאין פתחיהן מכוונין זה כנגד זה וכו', שמעתי בשם הבעש"ט ראה שאין פתחיהן מכוונין זה נגד זה אמר ראוי שתשרה עליהן שכינה (ב"ב ד"ס ע"א), ר"ל כי שני לומדים שמפלפלים זה עם זה, ולפעמים אינם מודים על האמת, רק הם מכוונים לסתור דברי חבירו, אף שיודע בעצמו שצדקו דברי חבירו, אף על פי כן כוונתו בפלפולו לקנטור ר"ל, אבל עיקר הכוונה בפלפול הוא להודות אל האמת, ויקויים בהם מה שאמרו חכמינו ז"ל (באבות פרק ג') שנים שיושבים ויש ביניהם דברי תורה שכינה שרויה ביניהם, והנה הפה נקרא פתח, שמשם הדיבור יוצא, וזהו שאמרו שאין פתחיהן מכוונין זה נגד זה, ר"ל שאין כוונתם בפלפולם להתנגד ולקנטר זה כנגד זה, רק כוונתם להודות על האמת, אמר ראוי שתשרה שכינה עליהם ודפח"ח:
 (דודאים בשדה בסופו, לקוטי אמרים דכ"ט ע"ד).
 
 
@@ -15299,7 +15299,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/4:1)
 
 
-**וישא משלו ויאמר נאום בלעם בנו בעור ונאום הגבר שתום העין,**ובתרגום פירש ואימר גברא דשפיר חזי, שמעתי בשם הבעל שם טוב זצלה"ה, דכוונת התרגום הוא כן, דאיתא במדרש (רבתי ריש פ' בלק) הובא ברש"י ז"ל מפני מה השרה הקב"ה שכינתו על גוי רשע, כדי שלא יהיה פתחון פה לאומות, לומר שאילו היו לנו נביאים חזרנו למוטב וכו', וזאת ידוע דלמעלת הנבואה היו צריכין קדושה יתירה, והנה האדם יש לו ה' חושים, חוש הראייה וחוש השמיעה וחוש הטעם וחוש הריח וחוש המישוש, וכנגדן יש לו חמשה חושים רוחניים כמו שכתב (קהלת א׳:ט״ז) ולבי ראה הרבה חכמה, (מלכים א ג׳:ט׳) ונתת לעבדך לב שומע, (ישעיהו י״א:ג׳) והריחו ביראת ה', וכן יתר החושים (כמבואר במדרש רבה קהלת א׳:ט״ז בפסוק דברתי אני עם לבי) וצריך האדם לטהר ולקדש את החושים החיצונים הגשמיים, ועל ידי זה חלה הקדושה על חושים הפנימיים הרוחניים, ותחול עליו רוח הנבואה, אכן בלעם הרשע היה היפך מזה, כי טימא את החושים ההחיצוניים, כמו שאמרו רבותינו ז"ל (סנהדרין דק"ה) שבא על אתונו, ועוד היה מעונן ומנחש ומכשף וקוסם קסמים, והאיך היה יכול לשרות עליו רוח הנבואה, ולא היה זה אפשר מצדו כלל, אבל ההכרח היה עצום מאוד לעשותו נביא, שלא יאמרו האומות אתה רחקתנו כנ"ל, לזאת היה הענין הזה קשה מאוד, כי לא היה עצה איך לעשות עמו, מה עשה הקדוש ברוך הוא, סימהו, וסתם לו אחת מעיניו, ולא היה יכול לחטוא בזה העין, ועל ידי כן חלה הקדושה והנבואה עליו על ידי זה העין שלא חטאה, וזהו שגילה לנו התרגום ופירש על שתום העין דשפיר חזי, רצה לומר מדהיה סומא באחת מעיניו, לזאת היה שפיר חזי הנבואה, אבל אם לא היה שתום העין לא היה בו מקום ודרך לחול עליו הנבואה:
+**וישא משלו ויאמר נאום בלעם בנו בעור ונאום הגבר שתום העין,** ובתרגום פירש ואימר גברא דשפיר חזי, שמעתי בשם הבעל שם טוב זצלה"ה, דכוונת התרגום הוא כן, דאיתא במדרש (רבתי ריש פ' בלק) הובא ברש"י ז"ל מפני מה השרה הקב"ה שכינתו על גוי רשע, כדי שלא יהיה פתחון פה לאומות, לומר שאילו היו לנו נביאים חזרנו למוטב וכו', וזאת ידוע דלמעלת הנבואה היו צריכין קדושה יתירה, והנה האדם יש לו ה' חושים, חוש הראייה וחוש השמיעה וחוש הטעם וחוש הריח וחוש המישוש, וכנגדן יש לו חמשה חושים רוחניים כמו שכתב (קהלת א׳:ט״ז) ולבי ראה הרבה חכמה, (מלכים א ג׳:ט׳) ונתת לעבדך לב שומע, (ישעיהו י״א:ג׳) והריחו ביראת ה', וכן יתר החושים (כמבואר במדרש רבה קהלת א׳:ט״ז בפסוק דברתי אני עם לבי) וצריך האדם לטהר ולקדש את החושים החיצונים הגשמיים, ועל ידי זה חלה הקדושה על חושים הפנימיים הרוחניים, ותחול עליו רוח הנבואה, אכן בלעם הרשע היה היפך מזה, כי טימא את החושים ההחיצוניים, כמו שאמרו רבותינו ז"ל (סנהדרין דק"ה) שבא על אתונו, ועוד היה מעונן ומנחש ומכשף וקוסם קסמים, והאיך היה יכול לשרות עליו רוח הנבואה, ולא היה זה אפשר מצדו כלל, אבל ההכרח היה עצום מאוד לעשותו נביא, שלא יאמרו האומות אתה רחקתנו כנ"ל, לזאת היה הענין הזה קשה מאוד, כי לא היה עצה איך לעשות עמו, מה עשה הקדוש ברוך הוא, סימהו, וסתם לו אחת מעיניו, ולא היה יכול לחטוא בזה העין, ועל ידי כן חלה הקדושה והנבואה עליו על ידי זה העין שלא חטאה, וזהו שגילה לנו התרגום ופירש על שתום העין דשפיר חזי, רצה לומר מדהיה סומא באחת מעיניו, לזאת היה שפיר חזי הנבואה, אבל אם לא היה שתום העין לא היה בו מקום ודרך לחול עליו הנבואה:
 (קהלת יצחק פ' בלק).
 
 
@@ -15322,7 +15322,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/5:1)
 
 
-**מה טובו אהליך יעקב משכנותיך ישראל.**כי תכלית היראה הוא להיות בפנימיות ולא בגילוי רק דווקא בסתר, ולא כנוסח דלעולם יהא אדם ירא שמים בסתר כבגלוי, וזהו פירוש מה טובו אוהליך, פירוש כי היריעות היו לאוהל על המשכן מלמעלה, וטוב הוא להיות אוהל שלך כלומר מלמעלה בגלוי יהיה יעקב, דהוא מדרגה פשוטה, אבל משכנותיך פירוש הפנימיות יהיה ישראל דווקא, דהוא מדרגה גדולה וק"ל, אחר כתבתי זאת שמעתי ממש דברים אלו אומרים בשם החסיד ר"י בעש"ט ושמחתי על זה:
+**מה טובו אהליך יעקב משכנותיך ישראל.** כי תכלית היראה הוא להיות בפנימיות ולא בגילוי רק דווקא בסתר, ולא כנוסח דלעולם יהא אדם ירא שמים בסתר כבגלוי, וזהו פירוש מה טובו אוהליך, פירוש כי היריעות היו לאוהל על המשכן מלמעלה, וטוב הוא להיות אוהל שלך כלומר מלמעלה בגלוי יהיה יעקב, דהוא מדרגה פשוטה, אבל משכנותיך פירוש הפנימיות יהיה ישראל דווקא, דהוא מדרגה גדולה וק"ל, אחר כתבתי זאת שמעתי ממש דברים אלו אומרים בשם החסיד ר"י בעש"ט ושמחתי על זה:
 (זריזותא דאברהם).
 
 
@@ -15344,7 +15344,7 @@ footnotes:
 (בסוף ס' אור האמת, ואמרי צדיקים).
 
 
-**How goodly are your tents, Jacob, your dwellings, Israel!** (Numbers 24:5) From the blessings of that wicked man, you can learn what he wanted to curse. *Sanhedrin*98b That is, from the blessing: “How goodly are your tents, Jacob, your dwellings, Israel.” For the Gemara says: “Not like Abraham, who called [the place of the Temple] a mountain, nor like Isaac, who called it a field, but like Jacob, who called it a house.”¹ That is, not like Abraham who called it a mountain, as it says: “the mountain of Zion, which is desolate” (Lamentations 5:18), nor like Isaac, who called it a field: “Zion is a plowed field” (Micah 3:12), for in the future, the Temple will be rebuild in the merit of Jacob, who called it a house. But then, why wasn’t the Temple originally built in the merit of Jacob, so that it would not be destroyed? The answer is found in the Midrash: “He poured out his wrath on wood and stone.”² Had the Temple been built in the merit of Jacob, nothing would have remained of the Jewish people,³ as the Midrash says: “Why was [the Tabernacle] called *Mishkan*? Because it was twice used as collateral (‘*mashkan*’).”⁴ That is, the *Mishkan* was taken as collateral for the sake of Israel. Now we can understand the curse in Balaam’s blessing: “How goodly are your tents, Jacob.” He wanted the Tabernacle, called “your tents,”⁵ to [already] be built in the merit of Jacob. Then, “your *mishkenosecha*” – Your collateral – would be “Israel” itself.⁶
+**How goodly are your tents, Jacob, your dwellings, Israel!** (Numbers 24:5) From the blessings of that wicked man, you can learn what he wanted to curse. *Sanhedrin* 98b That is, from the blessing: “How goodly are your tents, Jacob, your dwellings, Israel.” For the Gemara says: “Not like Abraham, who called [the place of the Temple] a mountain, nor like Isaac, who called it a field, but like Jacob, who called it a house.”¹ That is, not like Abraham who called it a mountain, as it says: “the mountain of Zion, which is desolate” (Lamentations 5:18), nor like Isaac, who called it a field: “Zion is a plowed field” (Micah 3:12), for in the future, the Temple will be rebuild in the merit of Jacob, who called it a house. But then, why wasn’t the Temple originally built in the merit of Jacob, so that it would not be destroyed? The answer is found in the Midrash: “He poured out his wrath on wood and stone.”² Had the Temple been built in the merit of Jacob, nothing would have remained of the Jewish people,³ as the Midrash says: “Why was [the Tabernacle] called *Mishkan*? Because it was twice used as collateral (‘*mashkan*’).”⁴ That is, the *Mishkan* was taken as collateral for the sake of Israel. Now we can understand the curse in Balaam’s blessing: “How goodly are your tents, Jacob.” He wanted the Tabernacle, called “your tents,”⁵ to [already] be built in the merit of Jacob. Then, “your *mishkenosecha*” – Your collateral – would be “Israel” itself.⁶
  *Ohr Ha’Emes*, and *Imrei Tzaddikim*
 
 footnotes:
@@ -15361,8 +15361,8 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Balak/r/7:1)
 
 
-**וירא פינחס בן אלעזר בן אהרן הכהן וגו' ויקח רומח בידו,**אמר אדוני אבי זקיני זללה"ה ויקח פינחס רומח בידו, ראה **מם** פרח באויר, ולקח ה**ר'<b> וה<b>ח'** וחיבר ונעשה **רמח** כדאיתא בזוהר הקדוש (פ' פינחס דרל"ז ע"א), וזהו ענין נבואה על ידי פריחת המ"ם כידוע, לידע כל דבר אם הוא ברור וצלול במחשבתו וכו':
-(דמ"א פ' ויקרא ד"ה במדרש רבה).</b></b>
+**וירא פינחס בן אלעזר בן אהרן הכהן וגו' ויקח רומח בידו,** אמר אדוני אבי זקיני זללה"ה ויקח פינחס רומח בידו, ראה **מם** פרח באויר, ולקח ה**ר' והח'** וחיבר ונעשה **רמח** כדאיתא בזוהר הקדוש (פ' פינחס דרל"ז ע"א), וזהו ענין נבואה על ידי פריחת המ"ם כידוע, לידע כל דבר אם הוא ברור וצלול במחשבתו וכו':
+(דמ"א פ' ויקרא ד"ה במדרש רבה).
 
 
 ###### Ba'al Shem Tov, Balak 8:1
@@ -15374,7 +15374,7 @@ footnotes:
 (דגל מחנה אפרים סו"פ בלק).
 
 
-**And when Pinchas, the son of Elazar, the son of Aaron the priest, saw it, he rose up from the midst of the congregation, and took a spear (*romach*)**in his hand.** (ibid. 25:7) Pinchas saw the letter *mem* floating in the air… and he attached to it *reish-ches* and also *vav*, so that it made *romach*.(*Zohar* 3:237a). I heard from my grandfather that Pinchas saw and understood from within himself that *Malchus* lacked unification – for a human being is a microcosm.⁷ Thus, he made the unification [in himself].⁸ To explain this a little further. Pinchas realized this from his own thoughts of fallen love (*Chesed*).⁹ However, he strengthened himself, as it says: “Who is strong? He who conquers his nature.”¹⁰ This reflects the aspect of *Gevurah*, the trait of Isaac, whose name has the numerical value of the letters *reish-ches* (208). Then the sparks of *chesed* rose from their fall and brokenness and were revealed through the letter *vav*, making the aspect of *romach*, whose numerical value is that of Abraham (248).¹¹ This is true of every harsh Judgment, which occurs because *Malchus* lacks unification. But when you find the aspect of love in the Judgment, the Judgment is rectified in its root and transformed into the aspect of Abraham. The good ascends and the evil falls away. This also happened in the story of Nachum Ish Gamzu, who said “This is also for the good” (*gam zu l’tovah*).¹² He found the aspect of *Chesed* that was there, and so the Judgment was sweetened to become love. And this is what Elijah said in the story, that it was the dirt was that of Abraham; meaning, from the aspect of Abraham, which is love. Then it rose up, and they fell and were broken. There is much more that could be said here, but this should be sufficient to the wise. A wise person will understand from my grandfather’s words that the *reish* is *Chochmah*, and that *Chochmah*is the source of *Gevurah*.
+**And when Pinchas, the son of Elazar, the son of Aaron the priest, saw it, he rose up from the midst of the congregation, and took a spear (*romach*) in his hand.** (ibid. 25:7) Pinchas saw the letter *mem* floating in the air… and he attached to it *reish-ches* and also *vav*, so that it made *romach*.(*Zohar* 3:237a). I heard from my grandfather that Pinchas saw and understood from within himself that *Malchus* lacked unification – for a human being is a microcosm.⁷ Thus, he made the unification [in himself].⁸ To explain this a little further. Pinchas realized this from his own thoughts of fallen love (*Chesed*).⁹ However, he strengthened himself, as it says: “Who is strong? He who conquers his nature.”¹⁰ This reflects the aspect of *Gevurah*, the trait of Isaac, whose name has the numerical value of the letters *reish-ches* (208). Then the sparks of *chesed* rose from their fall and brokenness and were revealed through the letter *vav*, making the aspect of *romach*, whose numerical value is that of Abraham (248).¹¹ This is true of every harsh Judgment, which occurs because *Malchus* lacks unification. But when you find the aspect of love in the Judgment, the Judgment is rectified in its root and transformed into the aspect of Abraham. The good ascends and the evil falls away. This also happened in the story of Nachum Ish Gamzu, who said “This is also for the good” (*gam zu l’tovah*).¹² He found the aspect of *Chesed* that was there, and so the Judgment was sweetened to become love. And this is what Elijah said in the story, that it was the dirt was that of Abraham; meaning, from the aspect of Abraham, which is love. Then it rose up, and they fell and were broken. There is much more that could be said here, but this should be sufficient to the wise. A wise person will understand from my grandfather’s words that the *reish* is *Chochmah*, and that *Chochmah* is the source of *Gevurah*.
 *Degel Machane Ephraim*, *Balak*
 
 footnotes:
@@ -15404,7 +15404,7 @@ footnotes:
 (צפנת פענח די"ח ע"ב ושם ע"ג ע"ש באריכות).
 
 
-The Zohar says: “He saw the letter *mem*, etc.” For *Malchus* without unification becomes Judgment – a consuming fire. But by means of the unification, it becomes compassion. Pinchas felt this, and immediately made the unification of “*romach*” in his mind, joining the two attributes: “I am G‑d,”¹³ which is the union of the Holy One and the Shechina. This creates compassion. For the letters *reish ches* have the numerical value of the name “Isaac.” People should realize that extraneous thoughts come from *Malchus*, which is the letter *mem*, not being in union. And they should at once join the *mem* to *reish ches*in their thoughts, to create *RMCh,*and through faith, it becomes*romach*, as Pinchas did.
+The Zohar says: “He saw the letter *mem*, etc.” For *Malchus* without unification becomes Judgment – a consuming fire. But by means of the unification, it becomes compassion. Pinchas felt this, and immediately made the unification of “*romach*” in his mind, joining the two attributes: “I am G‑d,”¹³ which is the union of the Holy One and the Shechina. This creates compassion. For the letters *reish ches* have the numerical value of the name “Isaac.” People should realize that extraneous thoughts come from *Malchus*, which is the letter *mem*, not being in union. And they should at once join the *mem* to *reish ches* in their thoughts, to create *RMCh,* and through faith, it becomes *romach*, as Pinchas did.
 *Tzafnah Paneach*, p. 18b,c
 
 footnotes:
@@ -15463,7 +15463,7 @@ footnotes:
 (אוצר החיים פ' ויקרא ד"ח ע"ג).
 
 
-I received from our Master, the Baal Shem Tov, that as long as *Malchus,*the open letter *mem* – מ – it is not united with its Beloved, extraneous thoughts will be drawn to her and attack her, G‑d forbid. One must uplift it and bind her to its source. Then the unification of the Holy One and the Shechinah is made, in the mystery of the *mem* that is open to her husband, with holy thoughts. See the *Zohar Chadash*: “The open *mem* is the mystery of the perfect feminine.”¹⁵
+I received from our Master, the Baal Shem Tov, that as long as *Malchus,* the open letter *mem* – מ – it is not united with its Beloved, extraneous thoughts will be drawn to her and attack her, G‑d forbid. One must uplift it and bind her to its source. Then the unification of the Holy One and the Shechinah is made, in the mystery of the *mem* that is open to her husband, with holy thoughts. See the *Zohar Chadash*: “The open *mem* is the mystery of the perfect feminine.”¹⁵
 *Otzar HaChayim*, *Vayikra*, p. 8c
 
 footnotes:
@@ -15563,7 +15563,7 @@ footnotes:
 והעיקר להעלות המלכות שבהפגם מהעבירות, וח"ו תגבורת הדינים שם הם, ואם כן צריך להמתיק הדינים ולהעלותה, וזהו שאמרו לחבר **ה"א** תתאה ב**ה"א** עילאה, והענין כי כשהמדה ההוא אינה בשלמותה נקראת **דל"ת** דלית לה מגרמה כלום, ומדת תפארת נקרא גימ"ל, וזה ג"ד שאמרו (שבת דק"ד ע"א) גמול דלים, כי כשנקראת דל"ת בלא נקודה שבתוכה אז הוא נקרא גימ"ל, מפני שהטפה עדיין בתוך הוא"ו קשור עמו, ולכך הוא **ג** וכשמשפיע הטפה בתוכה אם כן נקרא הוא **ו** והיא נקראת **הא** עם השפעה שבתוכה, וזהו שאחר ג"ד הוא **ה ו,** והבן:
 
 
-The main thing is to uplift *Malchus* once it has been damaged by sin. To do this, you must sweeten and elevate the *Dinim* by joining the lower *hey* to the upper *hey*.⁶ For when *Malchus* is incomplete, it is called *dalet* – “that it has nothing (*d’leit* *lei*) of its own” – and *Tiferes* is called *gimel*. This is the meaning of “*gimel dalet*” – “giving to the poor”.⁷ For when *Malchus*is called *dalet*, lacking the middle point, *Tiferes*is known as *gimel*, because the drop [of seed] that is still bound to the *vav*. But when it bestows that drop, it is called *vav*, and *Malchus*is called *hey*, due to the outflow that has entered her. And thus, following *gimel-dalet* is *hey-vav*.⁸
+The main thing is to uplift *Malchus* once it has been damaged by sin. To do this, you must sweeten and elevate the *Dinim* by joining the lower *hey* to the upper *hey*.⁶ For when *Malchus* is incomplete, it is called *dalet* – “that it has nothing (*d’leit lei*) of its own” – and *Tiferes* is called *gimel*. This is the meaning of “*gimel dalet*” – “giving to the poor”.⁷ For when *Malchus* is called *dalet*, lacking the middle point, *Tiferes* is known as *gimel*, because the drop [of seed] that is still bound to the *vav*. But when it bestows that drop, it is called *vav*, and *Malchus* is called *hey*, due to the outflow that has entered her. And thus, following *gimel-dalet* is *hey-vav*.⁸
 
 footnotes:
 ⁶ The first letter hey of the Tetragrammaton, representing the world of Binah, and the last letter hey, corresponding to Malchus. This rectifies the Dinim (“stringencies”) that exist when Malchus is not united with Tiferes.
@@ -15579,8 +15579,8 @@ footnotes:
 ואמר הרב כי כשהיו"ד באה בתוכה אם כן נקרא גם כן **אלף,** וזהו חכמה תתאה כמו שהחכמה עילאה נקראת **אלף** כמו שאמרו בגמרא (שבת שם דק"ד) אלוף בינה, והוא, שאל"ף קודם שבאה לבינה נקראת פל"א לשון מופלא ומכוסה, כי לא ידענו מה היה לו, אבל כשנתחברה בבינה נקראת **אלף** לשון לימוד, כי אז ידענו להבין דבר מתוך דבר, אם כן כשבאה היו"ד במדה אחרונה גם כן נקראת אלף, והוא שאמרו (בזוה"ק פינחס דרנ"ח ע"א) על פסוק (משלי ג׳:י״ט) ה' בחכמה יסד ארץ אבא יסד ברתא, כי השפעה הוא החיות והחיות הוא החכמה כאמור (קהלת זיי"ן) והחכמה תחיה את בעליה, ואחר שנקראת **אלף** מתחברת באבות, כי האבות הן הן המרכבה (בראשית רבה פ' מ"ז סי' י') ואז נקראת **אל** כי מתחברת בג' קוין של **ל** שהן האבות, וזהו השפעת הרחמים למלכות, וגם כשמתחברת בג' אחרונות הוא בסוד יחידות והוא גימ"ל גם כן השפעת הרחמים, ואם כן שני השפעות האלו נקראים ג"ל, וזהו הסוד שכתב האר"י ז"ל בכוונת פסח, שהשם **אמגל** הוא רחמים שהאותיות אמצעיות של אלהי"ם שם **לה"י** מתחלפים באותיות הקודמות להם **כ ד ט** והם רחמים מפני שנעלם הדין עכ"ל, והוא מכוון לזה, שמתחברת המדה הזאת שנקראת אלהים בגימל, והם ג' אחרונות, ואחר כך בלמ"ד והם ג' אמצעיות, אם כן נשפעת ברחמים, וזהו סוד **גלעד** שהדל"ת נשפעת מהזיי"ן ספירות שכל אחת כלולה מעשר וזהו **עד,** ואימתי יהיה זה, כשיהיה **גל** חילוף אותיות **להי**, ועוד שתחבר **גל** עם אותיות **אם** של אלהים שאין להם חילוף הוא בגימטריא **עד**:
 
 
-Now, when the *yud* enters *Malchus*, the latter is also called *aleph*. This is the “Lower Wisdom” (“*Chochmah tata’ah*”), just as the Supernal Wisdom is called *aleph*, as the gemara states: “*elaph binah*.”⁹ That is, before the *aleph*(*Chochmah*) reaches *Binah*, it is called *peleh*,¹⁰ which means “mysterious” and “hidden,” for we know nothing about it. But when it unites with *Binah*, it is called *aleph*, from the word “to teach” (*ileph*). Then we can understand one thing from another.¹¹ Therefore, when the *yud*reaches the final attribute (*Malchus*), it is also called *aleph*. Thus it is said about the verse: “G‑d founded the earth with wisdom” (Proverbs 3:19), that “the father founded the daughter.”¹² For the supernal outflow is vitality, *Chochmah*, as it says: “Wisdom enlivens one who has it” (Ecclesiastes 7:12). Then, once it is called *aleph*, it becomes attached to the Forefathers, who are themselves the *merkavah*.¹³ Then it is called E-l, because the *aleph* unites with the three lines of the *lamed* – ל – which represent the Forefathers. Then there is an outpouring of compassion to *Malchus*.
-Furthermore, when it unites with the last three, (?) which is the mystery of Oneness, which is gimel, there is also an outpouring of compassion. Thus, these two outflows together are called *gal*(ג"ל).⁶ This is the meaning of what the Arizal wrote in the mystical intentions of Pesach, that the name אמגל is compassion, because the middle letters of the name Elo-him are “LHI” (א-להי-ם), which can be transposed with the preceding letters, כדט, which signify compassion, wince the Din is concealed.⁷ And this is what he meant, that this attribute called Elo-him becomes united with the *gimel*, which are the three last ones (?). Then, with the *lamed*, which are the three middle ones. Therefore, one is blessed with compassion (there is an outpouring of compassion). And this is the meaning of “*Gileid*” (גלעד). The letter *dalet* is influence (receives from) the the seven sefirot, with each one consisting of ten, to make altogether “*eid*” (עד). And when will this be? When the גל is transposed (?) for the להי, and the גל unites with the letters אם, from the Name Elo-him, that cannot be transposed. This makes the gematria “*eid*” – עד.
+Now, when the *yud* enters *Malchus*, the latter is also called *aleph*. This is the “Lower Wisdom” (“*Chochmah tata’ah*”), just as the Supernal Wisdom is called *aleph*, as the gemara states: “*elaph binah*.”⁹ That is, before the *aleph* (*Chochmah*) reaches *Binah*, it is called *peleh*,¹⁰ which means “mysterious” and “hidden,” for we know nothing about it. But when it unites with *Binah*, it is called *aleph*, from the word “to teach” (*ileph*). Then we can understand one thing from another.¹¹ Therefore, when the *yud* reaches the final attribute (*Malchus*), it is also called *aleph*. Thus it is said about the verse: “G‑d founded the earth with wisdom” (Proverbs 3:19), that “the father founded the daughter.”¹² For the supernal outflow is vitality, *Chochmah*, as it says: “Wisdom enlivens one who has it” (Ecclesiastes 7:12). Then, once it is called *aleph*, it becomes attached to the Forefathers, who are themselves the *merkavah*.¹³ Then it is called E-l, because the *aleph* unites with the three lines of the *lamed* – ל – which represent the Forefathers. Then there is an outpouring of compassion to *Malchus*.
+Furthermore, when it unites with the last three, (?) which is the mystery of Oneness, which is gimel, there is also an outpouring of compassion. Thus, these two outflows together are called *gal* (ג"ל).⁶ This is the meaning of what the Arizal wrote in the mystical intentions of Pesach, that the name אמגל is compassion, because the middle letters of the name Elo-him are “LHI” (א-להי-ם), which can be transposed with the preceding letters, כדט, which signify compassion, wince the Din is concealed.⁷ And this is what he meant, that this attribute called Elo-him becomes united with the *gimel*, which are the three last ones (?). Then, with the *lamed*, which are the three middle ones. Therefore, one is blessed with compassion (there is an outpouring of compassion). And this is the meaning of “*Gileid*” (גלעד). The letter *dalet* is influence (receives from) the the seven sefirot, with each one consisting of ten, to make altogether “*eid*” (עד). And when will this be? When the גל is transposed (?) for the להי, and the גל unites with the letters אם, from the Name Elo-him, that cannot be transposed. This makes the gematria “*eid*” – עד.
 
 footnotes:
 ⁹ Literally, “learn understanding.” Shabbat, ibid.
@@ -15618,12 +15618,12 @@ This is the mystery of Elijah. Meaning, when this attribute becomes influenced a
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Pinchas/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Pinchas/r/2:1)
 
 
-**לכן אמור הנני נותן לו את בריתי שלום.**נודע מה שכתב בזוהר (אחרי דנ"ז ע"ב) ובכתבים בליקוטי תורה פ' ויקרא כי נדב ואביהו אינון תרי פלגי גופא דלכך נטל פינחס נשמת שניהם שהם נחשבין לאחד כמו שכתב בזוהר יעו"ש, וזהו שנאמר הנני נותן לו את בריתי שלום וכו', כי נודע על פי ששמעתי מרבותי כי המחבר שני דברים יחד נקרא שלום, ולכך נקרא היסוד שלם כו', ומבשרי אחזה אלהי (איוב י״ט:כ״ו) וגם כן כשיש פירוד בין אנשים, זה האדם המחברן נקרא רודף שלום, וסיבת חטא נדב ואביהו שלא נטלו עצה זה מזה שנאמר ויקחו איש מחתתו שלא היה שלום ביניהם, ופינחס שתיקן זה וניתתקן על ידי שניתן לו ברית שלום לחברן בחינת נשמת נדב ואביהו לחד גופא וכו':
+**לכן אמור הנני נותן לו את בריתי שלום.** נודע מה שכתב בזוהר (אחרי דנ"ז ע"ב) ובכתבים בליקוטי תורה פ' ויקרא כי נדב ואביהו אינון תרי פלגי גופא דלכך נטל פינחס נשמת שניהם שהם נחשבין לאחד כמו שכתב בזוהר יעו"ש, וזהו שנאמר הנני נותן לו את בריתי שלום וכו', כי נודע על פי ששמעתי מרבותי כי המחבר שני דברים יחד נקרא שלום, ולכך נקרא היסוד שלם כו', ומבשרי אחזה אלהי (איוב י״ט:כ״ו) וגם כן כשיש פירוד בין אנשים, זה האדם המחברן נקרא רודף שלום, וסיבת חטא נדב ואביהו שלא נטלו עצה זה מזה שנאמר ויקחו איש מחתתו שלא היה שלום ביניהם, ופינחס שתיקן זה וניתתקן על ידי שניתן לו ברית שלום לחברן בחינת נשמת נדב ואביהו לחד גופא וכו':
 (תוי"י פ' אחרי דצ"ו ע"ד).
 
 
-**Therefore say: Behold, I give him My covenant of peace. (Number 25:12)
-**
+**Therefore say: Behold, I give him My covenant of peace. (Number 25:12)**
+
 According to the Zohar and *Likutey Torah*, Nadav and Avihu were “two halves of a body.”¹ Therefore, Pinchas took both their souls, so that they are considered as one. Thus, it is written: “Behold, I give him My covenant of peace,” for when two things are united, it is called peace. Thus, *Yesod* is called Peace, etc.,² and “From my flesh, I will behold G‑d.”³
 Likewise, when there is division among people, the one who can unite them is called “a pursuer of peace.” The reason Nadav and Avihu sinned was because they did not ask each other’s advice [before entering the Holy of Holies], as it says: “And Nadav and Avihu, the sons of Aaron, each took his censer. . .” (Leviticus 10:1).⁴ There was no peace between them. But Pinchas rectified this when he was given the covenant of peace, in order to unite the souls of Nadav and Avihu in one body.
 *Toldos Yaakov Yosef, Acharei*, p. 96d
@@ -15640,13 +15640,13 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Pinchas/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Pinchas/r/3:1)
 
 
-**יפקוד ה' וגו' איש על העדה וגו' ואשר יוציאם ואשר יביאם,**כתבתי בשם מורי זלה"ה ביאור פסוק יפקוד ה' איש אשר יוציאם ואשר יביאם, כי ראש הדור יוכל להעלות כל הדיבורים והסיפורים של אנשי דורו, לקשר הגשמיי ברוחניי כמו (בתענית דכ"ב ע"א) תרי בדחי וכו' ודפח"ח:
+**יפקוד ה' וגו' איש על העדה וגו' ואשר יוציאם ואשר יביאם,** כתבתי בשם מורי זלה"ה ביאור פסוק יפקוד ה' איש אשר יוציאם ואשר יביאם, כי ראש הדור יוכל להעלות כל הדיבורים והסיפורים של אנשי דורו, לקשר הגשמיי ברוחניי כמו (בתענית דכ"ב ע"א) תרי בדחי וכו' ודפח"ח:
 (בן פורת יוסף דט"ז ע"א).
 
 
 **May the L‑rd, the G‑d of the spirits of all flesh, set a man over the congregation, who can go out before them and come in before them, who will bring them out, and bring them in, so that the congregation of G‑d be not as sheep without a shepherd.** (Ibid. 27:16-17)
 The leader of the generation is able to uplift all of the speech and conversation of the people of his generation – to join the physical to the spiritual. This is similar to the two jokesters…⁵
-*Ben Poras Yosef,*p. 16a
+*Ben Poras Yosef,* p. 16a
 
 footnotes:
 ⁵ Ta’anis 22a. Rabbi Broka was once conversing with the prophet Elijah in the marketplace of Bei Lefet. “Is there anyone in this marketplace who will receive the World to Come,” he asked him. Elijah pointed to two men. Rabbi Broka asked them what they did. They told him that they were jokesters, and that when they saw people depressed, they would cheer them up.
@@ -15661,8 +15661,8 @@ footnotes:
 (תוי"י פ' לך די"ט ריש ע"ב).
 
 
-*Yesod*is called “All” (*kol*) because all of the supernal attributes are included in it. It unites them all and shines [them] into Malchus, which is called “the Bride” (*kallah*) for the same reason, that all the attributes are also included in her.⁶ Likewise, the Tzaddik unites all the attributes, as I wrote on the verse: “....who can go out before them, and come in before them,” in the name of my Master.
-*Toldos Yaakov Yosef, Lech Lecha,*p. 19b
+*Yesod* is called “All” (*kol*) because all of the supernal attributes are included in it. It unites them all and shines [them] into Malchus, which is called “the Bride” (*kallah*) for the same reason, that all the attributes are also included in her.⁶ Likewise, the Tzaddik unites all the attributes, as I wrote on the verse: “....who can go out before them, and come in before them,” in the name of my Master.
+*Toldos Yaakov Yosef, Lech Lecha,* p. 19b
 
 footnotes:
 ⁶ The words “All” – Kol, כל, and the word “Bride” – Kallah, כלה, share the same root - kaf lamed. However, the word Kallah has an additional letter hey, which corresponds both to the Sefirah of Malchus and to the last letter hey of the Tetragrammaton. Malchus, like Yesod, is also a microcosm of the entire Sefirotic realm. However, Malchus is feminine and receptive, whereas Yesod is masculine and imbuing.
@@ -15678,7 +15678,7 @@ footnotes:
 
 
 For the individual, “[Torah study] not for the sake of the G-d⁷ leads to study for the sake of the G-d.”⁸ That is, he uplifts his own self-centeredness by means of his selfless study. But if this aspect is not found in any individuals, it is found in the leaders of the generation. Thus the verse says: “…who will bring them in.” That is, who will bring them into his perspective [of selfless worship].
-*Toldos Yaakov Yosef, Emor,*p. 10c
+*Toldos Yaakov Yosef, Emor,* p. 10c
 
 footnotes:
 ⁷ Literally, “for the sake of the Name,” a term for selfless study.
@@ -15870,7 +15870,7 @@ This is what David said: “My vows to G-d I will fulfill.” Meaning, the vow w
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/1:1)
 
 
-**אלה מסעי בני ישראל וגו'.**שמעתי בשם אא"ז זללה"ה כי כל המסעות היו מ"ב, והם אצל כל אדם מיום הוולדו עד שובו אל עולמו, ולהבין זה כי מיום הלידה והוצאתו מרחם אמו הוא בחינת יציאת מצרים כנודע, ואחר כך נוסע ממסע למסע עד בואו לארץ החיים העליונה, וכמו שזכרנו (בפ' בהעלותך) בפסוק על פי ה' יחנו ועל פי ה' יסעו, כי הוא בחינת קטנות וגדלות, ע"ש בפירוש הפסוק הנ"ל:
+**אלה מסעי בני ישראל וגו'.** שמעתי בשם אא"ז זללה"ה כי כל המסעות היו מ"ב, והם אצל כל אדם מיום הוולדו עד שובו אל עולמו, ולהבין זה כי מיום הלידה והוצאתו מרחם אמו הוא בחינת יציאת מצרים כנודע, ואחר כך נוסע ממסע למסע עד בואו לארץ החיים העליונה, וכמו שזכרנו (בפ' בהעלותך) בפסוק על פי ה' יחנו ועל פי ה' יסעו, כי הוא בחינת קטנות וגדלות, ע"ש בפירוש הפסוק הנ"ל:
 
 
 **These are the journeys of the children of Israel, who had left Egypt by their hosts, under the leadership of Moses and Aaron.** (Numbers 33:1)
@@ -15941,7 +15941,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/3:1)
 
 
-**ואלה מסעיהם למוצאיהם.**מסעיהם נסיעה בדרך, כמו שאמר מהר"י בעל שם טוב ז"ל וכו':
+**ואלה מסעיהם למוצאיהם.** מסעיהם נסיעה בדרך, כמו שאמר מהר"י בעל שם טוב ז"ל וכו':
 (נועם מגדים).
 
 
@@ -15950,7 +15950,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/4:1)
 
 
-**ויסעו ממרה ויבאו אלימה וגו'.**יש לפרש בזה על דרך רמז, דהנה שמעתי מן אא"ז זללה"ה בשם ס' ברית מנוחה, כי כשרואים איזה תלמיד חכם שיצא חוץ לשיטה ר"ל, ועושה שלא כהוגן, בוודאי שתה מן המים המרים ע"כ, והנה להבין זה הוא ענין רב, אך על פי פשוטו יש להבין זה, כי בתורתינו הקדושה יש מים מתוקים ומים המרים, וראה שכל התנאים והאמוראים והצדיקים מימות משה רבינו עליו השלום, ושיהיו עד שיבא משיח, כולם לומדים מן התורה דרך ישכון אור לעבודת הבורא יתברך שמו, ולהיפך כל האפיקורסים ימח שמם מביאים ראיה מן התורה עצמה להיפוך, ושיש ח"ו שתי רשויות, וכמו כן הרבה ענינים דנזכרים בגמרא מן הצדוקין ע"ש, והיינו שיש בתורה מים המרים גם כן, ואותו שאינו לומד באמת, אזי טועם טעם המרירות שיש בתורה ר"ל, וכשנכנסין בזה הדרך השם יצילנו, אז כבד הדבר מאוד לפטור עצמו מזה הדרך של שקר:
+**ויסעו ממרה ויבאו אלימה וגו'.** יש לפרש בזה על דרך רמז, דהנה שמעתי מן אא"ז זללה"ה בשם ס' ברית מנוחה, כי כשרואים איזה תלמיד חכם שיצא חוץ לשיטה ר"ל, ועושה שלא כהוגן, בוודאי שתה מן המים המרים ע"כ, והנה להבין זה הוא ענין רב, אך על פי פשוטו יש להבין זה, כי בתורתינו הקדושה יש מים מתוקים ומים המרים, וראה שכל התנאים והאמוראים והצדיקים מימות משה רבינו עליו השלום, ושיהיו עד שיבא משיח, כולם לומדים מן התורה דרך ישכון אור לעבודת הבורא יתברך שמו, ולהיפך כל האפיקורסים ימח שמם מביאים ראיה מן התורה עצמה להיפוך, ושיש ח"ו שתי רשויות, וכמו כן הרבה ענינים דנזכרים בגמרא מן הצדוקין ע"ש, והיינו שיש בתורה מים המרים גם כן, ואותו שאינו לומד באמת, אזי טועם טעם המרירות שיש בתורה ר"ל, וכשנכנסין בזה הדרך השם יצילנו, אז כבד הדבר מאוד לפטור עצמו מזה הדרך של שקר:
 
 
 ###### Ba'al Shem Tov, Masei 4:2
@@ -15975,7 +15975,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Masei/r/5:1)
 
 
-**והקריתם לכם ערים ערי מקלט תהיינה לכם.**בשם הבעל שם טוב, שלשה ערי מקלט הוא הרמז מחשבה, דיבור, מעשה, שצריך האדם לברוח מפני גואל הדם, הוא הס"ם שרוצה לבטל אותם מעבדות הבורא, וצריך להתחזק בעצמו במחשבות קדושות, ודיבורים קדושים, ומעשים טובים, כי אף על פי שעדיין אינם כל כך בהירים וזכים, מכל מקום טוב יותר משב ואל תעשה, כי מכל מקום רעותיה דמריה עביד:
+**והקריתם לכם ערים ערי מקלט תהיינה לכם.** בשם הבעל שם טוב, שלשה ערי מקלט הוא הרמז מחשבה, דיבור, מעשה, שצריך האדם לברוח מפני גואל הדם, הוא הס"ם שרוצה לבטל אותם מעבדות הבורא, וצריך להתחזק בעצמו במחשבות קדושות, ודיבורים קדושים, ומעשים טובים, כי אף על פי שעדיין אינם כל כך בהירים וזכים, מכל מקום טוב יותר משב ואל תעשה, כי מכל מקום רעותיה דמריה עביד:
 (קדושת לוי בליקוטים דק"ט ע"ב).
 
 
@@ -15998,7 +15998,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Devarim/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Devarim/r/1:1)
 
 
-**אלה הדברים אשר דבר משה וגו'.**שהמחשבה אינה מושגת רק לאדם שהוא יודע בדעת מה שהוא מחשב, וממחשבה יצא לקול, וממנו לחמשה מוצאות הפה, וזהו **אלה,** ר"ל **א** אלוף בינה, ממשיך לג' קוים וזהו **ל** מאלה ומשם לחמשה מוצאות וזהו **ה** מאלה (חסר כאן):
+**אלה הדברים אשר דבר משה וגו'.** שהמחשבה אינה מושגת רק לאדם שהוא יודע בדעת מה שהוא מחשב, וממחשבה יצא לקול, וממנו לחמשה מוצאות הפה, וזהו **אלה,** ר"ל **א** אלוף בינה, ממשיך לג' קוים וזהו **ל** מאלה ומשם לחמשה מוצאות וזהו **ה** מאלה (חסר כאן):
 (לקוטי אמרים די"ב ע"ב).
 
 
@@ -16017,7 +16017,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Devarim/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Devarim/r/2:1)
 
 
-**והנכם היום ככוכבי השמים וגו'.**פירש"י מהו והנכם היום הנכם משולים כיום קיימים לעולם כחמה וכלבנה וכוכבים, כתיב (משלי ד׳:י״ח) ואורח צדיקים כאור נוגה הולך ואור עד נכון היום, היינו כי השמש בעצמה מאירה במקומה בשוה בתחלת היום ובאמצע היום, רק המניעה הוא מחמת הארץ המפסקת בין בני אדם ובין השמש, על כן אין האור מתפשט כל כך בתחלת היום, רק מקצת מקצת עד שמתפשט על הארץ, כן הצדיק, הוא בעצמו מאיר תמיד, רק המניעה מחמת המקבלים, והמניעה הוא גם כן מחמת הארץ המפסקת, היינו העולם הזה, כי בני אדם משוקעים בעולם הזה, ועל כן אינם יכולים לקבל אור הצדיק, הוא ענין שאמרו בגמרא (עירובין דכ"א ע"א) על פסוק (זכריה ה׳:א׳) מגילה עפה, כד עייפת לה וכו', כד קלפית לה וכו', נמצא כל העולם כולו כזרת אחד מג' אלפים ומאתים בתורה, נמצא שהתורה גדולה ורחבה, רק שהזרת קטן שהוא העולם עומד בפני מאור העינים, ומונע מלראות אור הגדול של התורה, אף שכל העולם הזה הוא רק זרת קטן נגד התורה, שהוא גדולה מאוד ורחבה מני ים, ולכאורה קשה איך יוכל דבר קטן כזה, להפסיק ולחצוץ בפני דבר גדול כזה, שגדול כמה אלפים פעמים כמותו, כי כל העולם הזה כולו קטן מאוד כנגד התורה שגדולה כנגדו אלפים פעמים:
+**והנכם היום ככוכבי השמים וגו'.** פירש"י מהו והנכם היום הנכם משולים כיום קיימים לעולם כחמה וכלבנה וכוכבים, כתיב (משלי ד׳:י״ח) ואורח צדיקים כאור נוגה הולך ואור עד נכון היום, היינו כי השמש בעצמה מאירה במקומה בשוה בתחלת היום ובאמצע היום, רק המניעה הוא מחמת הארץ המפסקת בין בני אדם ובין השמש, על כן אין האור מתפשט כל כך בתחלת היום, רק מקצת מקצת עד שמתפשט על הארץ, כן הצדיק, הוא בעצמו מאיר תמיד, רק המניעה מחמת המקבלים, והמניעה הוא גם כן מחמת הארץ המפסקת, היינו העולם הזה, כי בני אדם משוקעים בעולם הזה, ועל כן אינם יכולים לקבל אור הצדיק, הוא ענין שאמרו בגמרא (עירובין דכ"א ע"א) על פסוק (זכריה ה׳:א׳) מגילה עפה, כד עייפת לה וכו', כד קלפית לה וכו', נמצא כל העולם כולו כזרת אחד מג' אלפים ומאתים בתורה, נמצא שהתורה גדולה ורחבה, רק שהזרת קטן שהוא העולם עומד בפני מאור העינים, ומונע מלראות אור הגדול של התורה, אף שכל העולם הזה הוא רק זרת קטן נגד התורה, שהוא גדולה מאוד ורחבה מני ים, ולכאורה קשה איך יוכל דבר קטן כזה, להפסיק ולחצוץ בפני דבר גדול כזה, שגדול כמה אלפים פעמים כמותו, כי כל העולם הזה כולו קטן מאוד כנגד התורה שגדולה כנגדו אלפים פעמים:
 
 
 **Behold, you are this day as the stars of heaven for multitude.** (Deuteronomy 1:10)
@@ -16082,7 +16082,7 @@ I also heard that the Baal Shem Tov said, “Woe, woe! The whole world is filled
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Devarim/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Devarim/r/3:1)
 
 
-**והדבר אשר יקשה מכם תקריבון אלי ושמעתיו.**דקשה דהוי ליה לומר הדבר הקשה תקריבון וכו' ומאי מכם, ועוד הוי לי' למימר והודעתיו, מה ושמעתיו, ונ"ל דבא להודיענו ענין הקושיא, שהוא קשה להאמין וכי אפשר לשמוע ענין הכרוזין של מעלה שמכריזין בכל יום לעורר לבבות ישראל בתשובה, כמו שאמרו חכמינו ז"ל כמה פעמים מענין הכרוזין בש"ס ובזוהר, לכך אמר והדבר אשר יקשה, המניעה הוא מכם, ור"ל הכרוז נקרא דבר וכו', ואשר יוקשה לכם להאמין שלא נשמע הכרוז לבני אדם, המניעה הוא מכם, שעל ידי גסות ועכירות החומר שלכם הם מסך מבדיל מלשמוע, כמו שכתוב בזוהר (פ' ויחי דרכ"ד ע"א) החרשים שמעו וכו' (ישעיהו מ״ב:י״ח) וזהו שאמר תקריבון אלי, כמו ופרעה הקריב (בפ' בשלח) והיינו שיתקרב לבחינת משה שנאמר (בפ' שמות) של נעליך שהוא בחינת החומר, ולזככו, ואז ושמעתיו, היינו על ידי בחינת אמצעיות דמשה יכול לשמוע וזהו שאמר ושמעתיו:
+**והדבר אשר יקשה מכם תקריבון אלי ושמעתיו.** דקשה דהוי ליה לומר הדבר הקשה תקריבון וכו' ומאי מכם, ועוד הוי לי' למימר והודעתיו, מה ושמעתיו, ונ"ל דבא להודיענו ענין הקושיא, שהוא קשה להאמין וכי אפשר לשמוע ענין הכרוזין של מעלה שמכריזין בכל יום לעורר לבבות ישראל בתשובה, כמו שאמרו חכמינו ז"ל כמה פעמים מענין הכרוזין בש"ס ובזוהר, לכך אמר והדבר אשר יקשה, המניעה הוא מכם, ור"ל הכרוז נקרא דבר וכו', ואשר יוקשה לכם להאמין שלא נשמע הכרוז לבני אדם, המניעה הוא מכם, שעל ידי גסות ועכירות החומר שלכם הם מסך מבדיל מלשמוע, כמו שכתוב בזוהר (פ' ויחי דרכ"ד ע"א) החרשים שמעו וכו' (ישעיהו מ״ב:י״ח) וזהו שאמר תקריבון אלי, כמו ופרעה הקריב (בפ' בשלח) והיינו שיתקרב לבחינת משה שנאמר (בפ' שמות) של נעליך שהוא בחינת החומר, ולזככו, ואז ושמעתיו, היינו על ידי בחינת אמצעיות דמשה יכול לשמוע וזהו שאמר ושמעתיו:
 (בפ"י בהקדמה ד"ט ע"ג).
 
 
@@ -16114,7 +16114,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/1:1)
 
 
-**ואתחנן אל ה' וגו' אדני וגו'.**אמר הבעל שם טוב זלה"ה כי לכן נקרא אדנ"י מלשון אדנים:
+**ואתחנן אל ה' וגו' אדני וגו'.** אמר הבעל שם טוב זלה"ה כי לכן נקרא אדנ"י מלשון אדנים:
 (מנחם ציון בהוספות לפ' יתרו)
 
 
@@ -16123,7 +16123,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/2:1)
 
 
-**אדני אלהים וגו'.**פירש רש"י רחום בדין, עיקר ענין למצוא בדין שורש חסד מבואר לעיל פ' נח בעמוד התפלה אות קנ"ט ושם בהגה קנ"ד באורך, ושם מבואר גם כן איך לעשות צירוף אחר מאותיות הגזר דין:
+**אדני אלהים וגו'.** פירש רש"י רחום בדין, עיקר ענין למצוא בדין שורש חסד מבואר לעיל פ' נח בעמוד התפלה אות קנ"ט ושם בהגה קנ"ד באורך, ושם מבואר גם כן איך לעשות צירוף אחר מאותיות הגזר דין:
 (והוא מתוי"י פ' נח דט"ו)
 
 
@@ -16132,7 +16132,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/3:1)
 
 
-**אתה החלות להראות את עבדך וגו'.**מבואר לקמן בפ' נצבים אות יו"ד, שכל העבודה שלו בעבודת השם יתברך, היה נראה אצלו שאינו רק התחלה ע"ש:
+**אתה החלות להראות את עבדך וגו'.** מבואר לקמן בפ' נצבים אות יו"ד, שכל העבודה שלו בעבודת השם יתברך, היה נראה אצלו שאינו רק התחלה ע"ש:
 (והוא מס' אהבת דודים שה"ש פסוק הנך יפה)
 
 
@@ -16141,7 +16141,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/4:1)
 
 
-**אשר מי אל בשמים ובארץ וגו'.**נשמע בשם הבעש"ט זללה"ה, כשהצדיק נקרא **מי** על שם שנאמר ונתתי לך מהלכים בין העומדים האלה, שכשהצדיק עולה תמיד ממדרגה למדרגה, ולא נודע איה איפוא מקומו הראשון, תמיד השאלה עליו **מי** הוא זה שהיה בכאן ולא נודע מקומו, ואחר כך נמצאו דברי פי קדשו בס' מגלה עמוקות:
+**אשר מי אל בשמים ובארץ וגו'.** נשמע בשם הבעש"ט זללה"ה, כשהצדיק נקרא **מי** על שם שנאמר ונתתי לך מהלכים בין העומדים האלה, שכשהצדיק עולה תמיד ממדרגה למדרגה, ולא נודע איה איפוא מקומו הראשון, תמיד השאלה עליו **מי** הוא זה שהיה בכאן ולא נודע מקומו, ואחר כך נמצאו דברי פי קדשו בס' מגלה עמוקות:
 (תשואות חן).
 
 
@@ -16150,7 +16150,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/5:1)
 
 
-**ושמרתם ועשיתם וגו'.**ובפירוש רש"י ושמרתם זו משנה ועשיתם כמשמעו, צוואת הריב"ש עליו השלום, להיות תמים בעבודתו יתברך שמו עבודה תמה, ועיקר שלא לשכוח הדברים, ועיקר ללמוד בכל יום שיעור מוסר הן רב הן מעט, ולראות תמיד לדבק את עצמו במדות טובות והנהגות ישרות, ושלא יניח שום יום מעשיית מצוה הן קלה הן חמורה, וסימן לדבר (בפרק ב' דאבות) הוי זהיר במצוה קלה כבחמורה, פירוש זהיר מלשון (דניאל י״ב:ג׳) והמשכילים יזהירו כזוהר הרקיע, ר"ל הנשמה תזהיר ותאיר ממצוה קלה כמו ממצוה חמורה, כי (סנהדרין דק"ו ע"ב) רחמנא לבא בעי:
+**ושמרתם ועשיתם וגו'.** ובפירוש רש"י ושמרתם זו משנה ועשיתם כמשמעו, צוואת הריב"ש עליו השלום, להיות תמים בעבודתו יתברך שמו עבודה תמה, ועיקר שלא לשכוח הדברים, ועיקר ללמוד בכל יום שיעור מוסר הן רב הן מעט, ולראות תמיד לדבק את עצמו במדות טובות והנהגות ישרות, ושלא יניח שום יום מעשיית מצוה הן קלה הן חמורה, וסימן לדבר (בפרק ב' דאבות) הוי זהיר במצוה קלה כבחמורה, פירוש זהיר מלשון (דניאל י״ב:ג׳) והמשכילים יזהירו כזוהר הרקיע, ר"ל הנשמה תזהיר ותאיר ממצוה קלה כמו ממצוה חמורה, כי (סנהדרין דק"ו ע"ב) רחמנא לבא בעי:
 (צוואת הריב"ש ד"ב ע"א).
 
 
@@ -16190,7 +16190,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/7:1)
 
 
-**רק השמר לך ושמור נפשך מאוד.**מריב"ש, כאשר גופו חולה גם הנשמה נחלשת ואינו יכול להתפלל כראוי, אף על פי שהוא נקי מעבירות, לכך צריך האדם לשמור בריאות גופו מאוד:
+**רק השמר לך ושמור נפשך מאוד.** מריב"ש, כאשר גופו חולה גם הנשמה נחלשת ואינו יכול להתפלל כראוי, אף על פי שהוא נקי מעבירות, לכך צריך האדם לשמור בריאות גופו מאוד:
 (צוואת הריב"ש די"ג ע"א, ליקוטים יקרים דט"ז ע"ד).
 
 
@@ -16204,7 +16204,7 @@ When the body is sick, the soul is also weak, and is unable to pray properly, ev
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/8:1)
 
 
-**כי ה' אלהיך אש אוכלה הוא אל קנא.**כתבתי בשם מורי כי השכינה נקראת אש אוכלה וצריך לחברה לאש חיורא וכו' יעו"ש.
+**כי ה' אלהיך אש אוכלה הוא אל קנא.** כתבתי בשם מורי כי השכינה נקראת אש אוכלה וצריך לחברה לאש חיורא וכו' יעו"ש.
 (תוי"י ר"פ דברים דקע"ה ע"ד).
 
 
@@ -16213,7 +16213,7 @@ When the body is sick, the soul is also weak, and is unable to pray properly, ev
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/9:1)
 
 
-**והפיץ ה' אתכם בעמים וגו' ועבדתם שם וגו' ובקשתם משם את ה' אלהיך ומצאת וגו'.**שמעתי ממורי משל לסוחר אחד שהיה בים והיה סוער הים והולך למאוד עד סכנת מיתה, אז הסוחר עמד בתפלה שינצל בזכות אשתו הצנועה, והיה שם גוי עובד עבו"ז, ותמה על הסוחר שהתפלל בזכות אשתו, והשיבו שבאמת ראוי להפליג בשבחה, ואמר זה הגוי אני אלך ואפתנה, ואיזה אות אתה מבקש ממנה, והשיב שיש לה טבעת אחת חשוב על ידה ואם יביאנו אז ידע וכו', והסכימו על איזה קנס, שיתן כל אחד סחורתו לזה שכנגדו המנצח, והלך אצלה לפתותה, ולא יכול להתקרב אצלה כלל, וחזר ובא אליה כמה פעמים באמרו שיש לו סוד מבעלה, ולא השגיחה עליו, עד ששכר את שפחתה לגנוב ממנה טבעת זה, בכמה תחבולות שעשה, ועלתה בידו, ובא עם טבעת זה הסימן לבעלה, ולקח הסחורה ממנו, ובא בספינה ריקנית אל ביתו, ובשמוע האשה מביאת בעלה, אז קשטה את עצמה ויצאה לקראתו, בדברי ריצוי ואהבה שהיה ביניהם מאז ומקדם, וכל זה לא נכנס באזניו, והיתה תמה עליו, ולא ידעה על מה ולמה זז מחבתה ואהבתה, ובא עמה לביתה ולבו בל עמו, וסיבב הדבר עד ששלחה מעל פניו בספינה על הים בלי מנהיג, רק הבעל כסות ולשון שינה, כאילו הוא מלח אחד ממנהיגי הספינה לבדו, והלכה בספינה כמה ימים בלי מאכל ומשתה, והתחננה מזה המלח שיתן לה מעט אוכל להשיב נפשה, ואמר אם תנשק אותי אזי אתן לך, וכך עשתה בהכרח, ואחר כך תבעה לתשמיש וכו', ויהי היום באה הספינה לחוף הים, וזרקה הספינה וקפצה ליבשה, וביקשה אוכל, ומצאה שני אילנות אחד שהאוכל ממנו נעשה מצורע, וב' האוכל ממנו נתרפא מצרעתו, ולקחה זה בתרמילה עד שבאה לבית המלך בדמות איש, והוצרך שם לרפואה זו, והיא עשתה הרפואה, ונתנו לה הון רב, וחזרה לביתה, ומצאה לבעלה והתרעמה עליו מה שעשה לה ששילחה מביתו בספינה עם מלח אחד מכוער והוצרכה לנשקו ושאר דבר מכוער עבור גודל צער אכילה וכו', והבעל שמח בלבו על גודל תרעומותה וצניעותה, וחקר הבעל וימצא הדבר ששקר ענה בה הגוי שגנב טבעתה, ונתברר הדבר, ואז עשו בו שפטים וכו':
+**והפיץ ה' אתכם בעמים וגו' ועבדתם שם וגו' ובקשתם משם את ה' אלהיך ומצאת וגו'.** שמעתי ממורי משל לסוחר אחד שהיה בים והיה סוער הים והולך למאוד עד סכנת מיתה, אז הסוחר עמד בתפלה שינצל בזכות אשתו הצנועה, והיה שם גוי עובד עבו"ז, ותמה על הסוחר שהתפלל בזכות אשתו, והשיבו שבאמת ראוי להפליג בשבחה, ואמר זה הגוי אני אלך ואפתנה, ואיזה אות אתה מבקש ממנה, והשיב שיש לה טבעת אחת חשוב על ידה ואם יביאנו אז ידע וכו', והסכימו על איזה קנס, שיתן כל אחד סחורתו לזה שכנגדו המנצח, והלך אצלה לפתותה, ולא יכול להתקרב אצלה כלל, וחזר ובא אליה כמה פעמים באמרו שיש לו סוד מבעלה, ולא השגיחה עליו, עד ששכר את שפחתה לגנוב ממנה טבעת זה, בכמה תחבולות שעשה, ועלתה בידו, ובא עם טבעת זה הסימן לבעלה, ולקח הסחורה ממנו, ובא בספינה ריקנית אל ביתו, ובשמוע האשה מביאת בעלה, אז קשטה את עצמה ויצאה לקראתו, בדברי ריצוי ואהבה שהיה ביניהם מאז ומקדם, וכל זה לא נכנס באזניו, והיתה תמה עליו, ולא ידעה על מה ולמה זז מחבתה ואהבתה, ובא עמה לביתה ולבו בל עמו, וסיבב הדבר עד ששלחה מעל פניו בספינה על הים בלי מנהיג, רק הבעל כסות ולשון שינה, כאילו הוא מלח אחד ממנהיגי הספינה לבדו, והלכה בספינה כמה ימים בלי מאכל ומשתה, והתחננה מזה המלח שיתן לה מעט אוכל להשיב נפשה, ואמר אם תנשק אותי אזי אתן לך, וכך עשתה בהכרח, ואחר כך תבעה לתשמיש וכו', ויהי היום באה הספינה לחוף הים, וזרקה הספינה וקפצה ליבשה, וביקשה אוכל, ומצאה שני אילנות אחד שהאוכל ממנו נעשה מצורע, וב' האוכל ממנו נתרפא מצרעתו, ולקחה זה בתרמילה עד שבאה לבית המלך בדמות איש, והוצרך שם לרפואה זו, והיא עשתה הרפואה, ונתנו לה הון רב, וחזרה לביתה, ומצאה לבעלה והתרעמה עליו מה שעשה לה ששילחה מביתו בספינה עם מלח אחד מכוער והוצרכה לנשקו ושאר דבר מכוער עבור גודל צער אכילה וכו', והבעל שמח בלבו על גודל תרעומותה וצניעותה, וחקר הבעל וימצא הדבר ששקר ענה בה הגוי שגנב טבעתה, ונתברר הדבר, ואז עשו בו שפטים וכו':
 
 
 **Then G‑d will scatter you among the nations, and only a small number will remain among the nations to which God will lead you.** (Deuteronomy 4:27)
@@ -16246,7 +16246,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/10:1)
 
 
-**ובקשתם משם את ה' אלהיך ומצאת וגו'.**מאמר הבעש"ט נבג"מ, ובקשתם משם את ה' אלהיך משם דייקא מבחינה שאתה שם:
+**ובקשתם משם את ה' אלהיך ומצאת וגו'.** מאמר הבעש"ט נבג"מ, ובקשתם משם את ה' אלהיך משם דייקא מבחינה שאתה שם:
 (מאור עינים בליקוטים דצ"ד ע"ג).
 
 
@@ -16260,7 +16260,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/11:1)
 
 
-**אז יבדיל משה שלש ערים וגו'.**ענין שלשה ערי מקלט מבואר לעיל פ' מסעי אות ה':
+**אז יבדיל משה שלש ערים וגו'.** ענין שלשה ערי מקלט מבואר לעיל פ' מסעי אות ה':
 (מס' קדושת לוי).
 
 
@@ -16269,7 +16269,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/12:1)
 
 
-**קול גדול ולא יסף.**מבואר לעיל פ' יתרו אות נ"ו ואות נ"ז ושם בהגה ס"א:
+**קול גדול ולא יסף.** מבואר לעיל פ' יתרו אות נ"ו ואות נ"ז ושם בהגה ס"א:
 (מס' היכל הברכה).
 
 
@@ -16278,8 +16278,8 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/13:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/13:1)
 
 
-**שמע ישראל ה' אלהינו ה' אחד, הכוונה של אחד של היחוד של קריאת שמע, לכוון שאין בכל העולם רק הקדוש ברוך הוא שמלא כל הארץ כבודו, ועיקר הכוונה, שהאדם ישים את עצמו לאין ואפס, ואין עיקרו רק הנשמה שבו, שהוא חלק אלהי ממעל, נמצא שאין בכל העולם רק הקדוש ברוך הוא אחד, ועיקר הכוונה באחד שיכוון שמלא כל הארץ כבודו, ואין שום דבר פנוי ממנו יתברך שמו:
-(לקוטים יקרים די"ד ע"ד).**
+**שמע ישראל ה' אלהינו ה' אחד, הכוונה של אחד של היחוד של קריאת שמע, לכוון שאין בכל העולם רק הקדוש ברוך הוא שמלא כל הארץ כבודו, ועיקר הכוונה, שהאדם ישים את עצמו לאין ואפס, ואין עיקרו רק הנשמה שבו, שהוא חלק אלהי ממעל, נמצא שאין בכל העולם רק הקדוש ברוך הוא אחד, ועיקר הכוונה באחד שיכוון שמלא כל הארץ כבודו, ואין שום דבר פנוי ממנו יתברך שמו:**
+**(לקוטים יקרים די"ד ע"ד).**
 
 
 **Hear O Israel, the L-rd is our G‑d, the L-rd is One.** (ibid. 6:4)
@@ -16398,7 +16398,7 @@ A person’s main intention when saying the word “One,” in the unification o
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/16:1)
 
 
-**ואהבת את ה' אלהיך וגו'**הקשה מורי מה זה לו יתברך שמו לתועלת שנאהבנו יתוש כמונו אם יאהב למלך גדול ונורא מה זה נחשב לכלום, ושמעתי ממנו פירוש נפלא על קושיא זו, כי בריאת העולם היה על ידי דין שהוא סוד הצמצום כנודע, לכך דיני ויסורי האדם הם גוף אל הנשמה וחיות הרוחניות, וכשאדם מקבל היסורין באהבה ובשמחה שהוא בחינת החיות והרוחניות, הוא מקרב ומקשר ומדבק הגוף אל הנשמה, שהוא החיות הרוחניי, ונתבטל הדין, וח"ו בהיפך דוחה הגוף שלו מן החיות, לכך אמר עצה היעוצה לאדם ואהבת את ה' אלהיך, שהוא בחינת דין, לקבלו בשמחה, ולקשרו אל הוי"ה שהוא הנשמה, על ידי ואהבת והבן ודפח"ח:
+**ואהבת את ה' אלהיך וגו'** הקשה מורי מה זה לו יתברך שמו לתועלת שנאהבנו יתוש כמונו אם יאהב למלך גדול ונורא מה זה נחשב לכלום, ושמעתי ממנו פירוש נפלא על קושיא זו, כי בריאת העולם היה על ידי דין שהוא סוד הצמצום כנודע, לכך דיני ויסורי האדם הם גוף אל הנשמה וחיות הרוחניות, וכשאדם מקבל היסורין באהבה ובשמחה שהוא בחינת החיות והרוחניות, הוא מקרב ומקשר ומדבק הגוף אל הנשמה, שהוא החיות הרוחניי, ונתבטל הדין, וח"ו בהיפך דוחה הגוף שלו מן החיות, לכך אמר עצה היעוצה לאדם ואהבת את ה' אלהיך, שהוא בחינת דין, לקבלו בשמחה, ולקשרו אל הוי"ה שהוא הנשמה, על ידי ואהבת והבן ודפח"ח:
 (תוי"י פ' עקב דק"פ ע"ג).
 
 
@@ -16418,7 +16418,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/17:1)
 
 
-**ואהבת את ה' אלהיך בכל לבבך וגו'.**מספרים בשם הבעל שם טוב זצ"ל שפעם אחד נפל בדעתו מאוד מאוד עד שנדמה לו שבוודאי לא יהיה לו עולם הבא ח"ו, ולא היה לו במה להחיות את עצמו כלל, ואמר אני אוהב את השם יתברך בלא עולם הבא:
+**ואהבת את ה' אלהיך בכל לבבך וגו'.** מספרים בשם הבעל שם טוב זצ"ל שפעם אחד נפל בדעתו מאוד מאוד עד שנדמה לו שבוודאי לא יהיה לו עולם הבא ח"ו, ולא היה לו במה להחיות את עצמו כלל, ואמר אני אוהב את השם יתברך בלא עולם הבא:
 (שיחות הר"ן אות מ"ח).
 
 
@@ -16431,7 +16431,7 @@ Once, the Baal Shem Tov became so despondent that he thought that he surely had 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/18:1)
 
 
-**ושננתם לבניך ודברת בם בשבתך בביתך ובלכתך בדרך וגו'**הבעל שם טוב זללה"ה הזהיר מאוד ללמוד ד' שלחן ערוך בלי שום פירוש, וללמדם עם הקטנים, וכל שכן הגדולים, כי מחמת מניעות לימוד זה התורה משתכחת מישראל, כי אם כשרוצה לפסוק דין אזי יעיין היטב במפרשים:
+**ושננתם לבניך ודברת בם בשבתך בביתך ובלכתך בדרך וגו'** הבעל שם טוב זללה"ה הזהיר מאוד ללמוד ד' שלחן ערוך בלי שום פירוש, וללמדם עם הקטנים, וכל שכן הגדולים, כי מחמת מניעות לימוד זה התורה משתכחת מישראל, כי אם כשרוצה לפסוק דין אזי יעיין היטב במפרשים:
 (כש"ט ח"ב דכ"ב ע"ג).
 
 
@@ -16966,7 +16966,7 @@ Once, the Baal Shem Tov became so despondent that he thought that he surely had 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/76:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/76:1)
 
 
-**בשכבך ובקומך.**וכגון דא צריך להודיע ולהרגיל עצמו לקום בחצות לילה:
+**בשכבך ובקומך.** וכגון דא צריך להודיע ולהרגיל עצמו לקום בחצות לילה:
 (צוואת הריב"ש ד"ג ע"א).
 
 
@@ -17020,7 +17020,7 @@ Once, the Baal Shem Tov became so despondent that he thought that he surely had 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/82:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/82:1)
 
 
-**וקשרתם לאות על ידך וגו'.**נמצא כתוב בשם רבינו הבעל שם טוב נשמתו בגנזי מרומים, ענין קשירת תפלין של יד, כמו אחד שנחלש מאוד קושרין לו את היד, כדי שיוחזר חיותו על ידי הקשירה (עיין שלחן ערוך או"ח סימן שכ"ח סעיף מ"ז) כן צריך להיות מקודם התפשטות הגוף וכלות הנפש אל המצוה, ועל ידי הקשירה יומשך חיות חדש, והבן בחכמה:
+**וקשרתם לאות על ידך וגו'.** נמצא כתוב בשם רבינו הבעל שם טוב נשמתו בגנזי מרומים, ענין קשירת תפלין של יד, כמו אחד שנחלש מאוד קושרין לו את היד, כדי שיוחזר חיותו על ידי הקשירה (עיין שלחן ערוך או"ח סימן שכ"ח סעיף מ"ז) כן צריך להיות מקודם התפשטות הגוף וכלות הנפש אל המצוה, ועל ידי הקשירה יומשך חיות חדש, והבן בחכמה:
 (נוה הצדיקים שבס"ס שושנים לדוד).
 
 
@@ -17038,7 +17038,7 @@ Once, the Baal Shem Tov became so despondent that he thought that he surely had 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/84:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/84:1)
 
 
-**וכתבתם על מזוזות ביתך ובשעריך.**שמעתי בשם הר"י בעש"ט שנכון לקבוע המזוזה בתיק שאינו ברזל, מעין מה שאמרו חכמינו ז"ל (מדות פרק ג' משנה ד') אינו בדין שיונף המקצר על המאריך, ובמזוזה כתיב למען ירבו ימיכם, וגם על כל מתכות, ואיני יודע אם הוסיף השומע מעצמו לגבי מתכות וכו':
+**וכתבתם על מזוזות ביתך ובשעריך.** שמעתי בשם הר"י בעש"ט שנכון לקבוע המזוזה בתיק שאינו ברזל, מעין מה שאמרו חכמינו ז"ל (מדות פרק ג' משנה ד') אינו בדין שיונף המקצר על המאריך, ובמזוזה כתיב למען ירבו ימיכם, וגם על כל מתכות, ואיני יודע אם הוסיף השומע מעצמו לגבי מתכות וכו':
 (דעת קדושים הלכות מזוזה סימן רפ"ט ס"א).
 
 
@@ -17047,7 +17047,7 @@ Once, the Baal Shem Tov became so despondent that he thought that he surely had 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/85:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vaetchanan/r/85:1)
 
 
-**היום לעשותם.**פירש רש"י ומחר לקבל שכרם והוא מגמרא (עירובין דכ"ב ע"א), בעל שם טוב ע"ה נגב"מ אמר שכר מצוה בהאי עלמא ליכא (קדושין דל"ט ע"ב) כי אין העולם יכול לקבל אור השכר של שום מצוה ושום דבר הגון, כי הוא מאין סוף ברוך הוא, וניצוץ כלול מכולו, והעולם יש לו סוף:
+**היום לעשותם.** פירש רש"י ומחר לקבל שכרם והוא מגמרא (עירובין דכ"ב ע"א), בעל שם טוב ע"ה נגב"מ אמר שכר מצוה בהאי עלמא ליכא (קדושין דל"ט ע"ב) כי אין העולם יכול לקבל אור השכר של שום מצוה ושום דבר הגון, כי הוא מאין סוף ברוך הוא, וניצוץ כלול מכולו, והעולם יש לו סוף:
 (מאור עינים סו"פ בשלח).
 
 
@@ -17079,7 +17079,7 @@ Once, the Baal Shem Tov became so despondent that he thought that he surely had 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/1:1)
 
 
-**כל המצוה אשר אנכי מצוך היום תשמרון לעשות וגו'.**יש כלל אחד גדול, שצריך לדבק עצמו לפנימיות התורה והמצוה, דהינו לקשר מחשבתו ונשמתו אל שורש התורה והמצוה אשר הוא עושה דאם לא כן עושה ח"ו קיצוץ ופירוד בנטיעות, וכאשר קבלתי ממורי וכן מצאתי בחסד לאברהם נהר י"ד וכו':
+**כל המצוה אשר אנכי מצוך היום תשמרון לעשות וגו'.** יש כלל אחד גדול, שצריך לדבק עצמו לפנימיות התורה והמצוה, דהינו לקשר מחשבתו ונשמתו אל שורש התורה והמצוה אשר הוא עושה דאם לא כן עושה ח"ו קיצוץ ופירוד בנטיעות, וכאשר קבלתי ממורי וכן מצאתי בחסד לאברהם נהר י"ד וכו':
 (בן פורת יוסף דכ"א ע"א).
 
 
@@ -17097,7 +17097,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/2:1)
 
 
-**ויענך וירעיבך ויאכילך את המן וגו' למען הודיעך כי לא על הלחם לבדו יחיה האדם וגו'.**וקשה דההי"ן של שני פעמים האדם מיותרים, והוי לו לומר יחיה אדם, יש לומר דאיתא בס' ליקוטי תורה מהאר"י ז"ל, דהחוקרים הקשו מאין הוא חיות הנשמה, דאין הדעת נותן שיהיה חיות הנשמה מלחם ומאכל גשמיי, ואין לומר דהנשמה יכולה לחיות בלי מזון כמו מלאך, דאם כן מה טעם אם עובר אדם ושוהה כמה ימים בלא מזון ימות ברעב, והמיתה הוא פירוד הנשמה מן הגוף, וקשה מה טעמא תצא הנשמה מחמת מניעת אכילה, כיון שאינה ניהנית ממנה, ונבוכו הרבה בזאת החקירה: **ותירץ האר"י ז"ל שהיו סכלים ולא ידעו בשורש הבריאה, דאמרו רבותינו ז"ל** (אבות פרק ה') בעשרה מאמרות נברא העולם, פירוש, על ידי המאמרות עצמן נתהווה הכל, דמאמרו של הקדוש ברוך הוא מרום וקדוש, ותיכף כשאמר הקדוש ברוך הוא יהי רקיע נתהווה הרקיע, וכמו שנאמר (תהילים ל״ג:ו׳) בדבר ה' שמים נעשו, ונכנס המאמר ההוא בחיות פנימי להחיות הרקיע כל ימי עולם שיעמוד כמו שנאמר (תהילים קי״ט:פ״ט) לעולם ה' דברך נצב בשמים וכן כשאמר תוצא הארץ דשא ועץ פרי או תוצא הארץ נפש חיה, אותו המאמר היה מהווה הכל, והמאמר הזה הוא חיות פנימי להם:
+**ויענך וירעיבך ויאכילך את המן וגו' למען הודיעך כי לא על הלחם לבדו יחיה האדם וגו'.** וקשה דההי"ן של שני פעמים האדם מיותרים, והוי לו לומר יחיה אדם, יש לומר דאיתא בס' ליקוטי תורה מהאר"י ז"ל, דהחוקרים הקשו מאין הוא חיות הנשמה, דאין הדעת נותן שיהיה חיות הנשמה מלחם ומאכל גשמיי, ואין לומר דהנשמה יכולה לחיות בלי מזון כמו מלאך, דאם כן מה טעם אם עובר אדם ושוהה כמה ימים בלא מזון ימות ברעב, והמיתה הוא פירוד הנשמה מן הגוף, וקשה מה טעמא תצא הנשמה מחמת מניעת אכילה, כיון שאינה ניהנית ממנה, ונבוכו הרבה בזאת החקירה: **ותירץ האר"י ז"ל שהיו סכלים ולא ידעו בשורש הבריאה, דאמרו רבותינו ז"ל** (אבות פרק ה') בעשרה מאמרות נברא העולם, פירוש, על ידי המאמרות עצמן נתהווה הכל, דמאמרו של הקדוש ברוך הוא מרום וקדוש, ותיכף כשאמר הקדוש ברוך הוא יהי רקיע נתהווה הרקיע, וכמו שנאמר (תהילים ל״ג:ו׳) בדבר ה' שמים נעשו, ונכנס המאמר ההוא בחיות פנימי להחיות הרקיע כל ימי עולם שיעמוד כמו שנאמר (תהילים קי״ט:פ״ט) לעולם ה' דברך נצב בשמים וכן כשאמר תוצא הארץ דשא ועץ פרי או תוצא הארץ נפש חיה, אותו המאמר היה מהווה הכל, והמאמר הזה הוא חיות פנימי להם:
 
 
 **And He humbled you, and caused you to hunger, and fed you with manna, which you knew not . . . that He make known to you that not by bread alone does the man live, but by every word that leaves the mouth of G-d the man lives.”** (Ibid. 8:3)
@@ -17130,7 +17130,7 @@ Now, when a person takes a fruit or other piece of food and makes a blessing ove
 וזהו שאמר הכתוב ויענך וירעיבך, כי המן היה רוחניי מאוד, וההדיוטות לא היה להם קורת רוח ממנו, שעל כן אמרו (בפ' בהעלותך) ונפשינו קצה וגו', וזהו שאמר ויאכילך את המן שהוא רוחניי מאוד, לחם אבירים שמלאכי השרת אוכלים, אלא שנתגשם קצת, כדי שיהיה בו תפיסת יד, לבא לידי כך למען הודיעך, אפילו בזמן שתבא לארץ ישראל ותאכל לחם גשמיי, שתקדים כבוד נשמתך לכבוד גופך, ולהעלות הכל מגשמיות לרוחניות, כי לא על הלחם לבדו, פירוש בזמן שהוא לבדו גשמיות, בלי התעוררות הרוחני בו, יחיה האדם, פירוש, הנשמה שנקרא האדם בה"א הידיעה, כי הגוף נקרא בשר אדם והנשמה נקרא האדם (זוהר בראשית ד"כ ע"ב), כי על כל מוצא פי ה', כשאתה מוציא השם בכוונה על ידי הברכה שברכת עליו, שעל ידי זה מתעורר בו הרוחניות, ומזה יחיה האדם, שהוא הנשמה, שניזונה מרוחניות המאכלים, כי הקדוש ברוך הוא עשה כן בכוונה מכוונת, שעל ידי שהיה בונה עולמות ומחריבן (רבתי בראשית פרשה ג') נפלו ניצוצין קדושין לד' חלקי הבריאה דומם צומח חי מדבר שראוי לאדם להעלותם:
 
 
-This is what is written: “**And He humbled you, and caused you to hunger**.” For the manna was extremely spiritual, and the base people were not satisfied with it and said: “Our souls loathe this miserable bread” (Numbers 21:5). Thus it says, “**and fed you with manna**,” that was extremely spiritual, the bread of mighty, that the ministering angels eat.⁵ However, it became concretized somewhat, so that they could grasp it, in order “**that** **He make known to you.**” Even when you enter the Land of Israel and eat physical bread, you should place the honor of your souls before the honor of your bodies, and uplift everything from physical to spiritual. For “**not by bread alone**” – that is, when it is merely physical, without awakening its spiritual component. “**Does the man live**” – that is, the soul which is called “*the* man” (whereas the body is called “the flesh of man” – *basar adam*).⁶ “**But by every word that leaves the mouth of G-d**” – for when you pronounce the name with concentration, in the blessing that you make over [the food], you arouse its spirit. From *this* **lives the man**, i.e. the soul, which is sustained by the spiritual component in the food. G-d arranged this precise intention, for by creating worlds and destroying them, sparks of holiness fell into the four parts of creation: mineral, vegetable, animal and human,⁷ and it is fitting for a person to uplift them.
+This is what is written: “**And He humbled you, and caused you to hunger**.” For the manna was extremely spiritual, and the base people were not satisfied with it and said: “Our souls loathe this miserable bread” (Numbers 21:5). Thus it says, “**and fed you with manna**,” that was extremely spiritual, the bread of mighty, that the ministering angels eat.⁵ However, it became concretized somewhat, so that they could grasp it, in order “**that He make known to you.**” Even when you enter the Land of Israel and eat physical bread, you should place the honor of your souls before the honor of your bodies, and uplift everything from physical to spiritual. For “**not by bread alone**” – that is, when it is merely physical, without awakening its spiritual component. “**Does the man live**” – that is, the soul which is called “*the* man” (whereas the body is called “the flesh of man” – *basar adam*).⁶ “**But by every word that leaves the mouth of G-d**” – for when you pronounce the name with concentration, in the blessing that you make over [the food], you arouse its spirit. From *this* **lives the man**, i.e. the soul, which is sustained by the spiritual component in the food. G-d arranged this precise intention, for by creating worlds and destroying them, sparks of holiness fell into the four parts of creation: mineral, vegetable, animal and human,⁷ and it is fitting for a person to uplift them.
 
 footnotes:
 ⁵ Based upon Psalms 78:25: “Man ate the bread of angels: He sent them provision to the full.”
@@ -17190,7 +17190,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/3:1)
 
 
-**ואכלת ושבעת וברכת את ה' אלהיך וגו'.**שמעתי בשם אא"ז זללה"ה על פסוק (תהילים כ״ב:כ״ז) יאכלו ענוים וישבעו, דאיתא בגמרא (גיטין ע ע"א) לעולם יאכל אדם פחות משליש וישתה פחות משליש, שאם יכעוס יעמוד על מילואו, נמצא מי שיש לו בחינת ענוה שבוודאי לא יבא לידי כעס, אז מותר לו לאכול לשובע, והוא שאמר הכתוב יאכלו ענוים וישבעו, שמותר להם לאכול עד שיהיו שבעים, כי בוודאי לא יבואו לכעס כלל:
+**ואכלת ושבעת וברכת את ה' אלהיך וגו'.** שמעתי בשם אא"ז זללה"ה על פסוק (תהילים כ״ב:כ״ז) יאכלו ענוים וישבעו, דאיתא בגמרא (גיטין ע ע"א) לעולם יאכל אדם פחות משליש וישתה פחות משליש, שאם יכעוס יעמוד על מילואו, נמצא מי שיש לו בחינת ענוה שבוודאי לא יבא לידי כעס, אז מותר לו לאכול לשובע, והוא שאמר הכתוב יאכלו ענוים וישבעו, שמותר להם לאכול עד שיהיו שבעים, כי בוודאי לא יבואו לכעס כלל:
 (דגל מחנה אפרים פ' בחוקתי).
 
 
@@ -17199,7 +17199,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/4:1)
 
 
-**ואכלת ושבעת וברכת את ה' אלהיך וגו' אשר נתן לך.**הרב הצדיק ר' שלמה אמר בשם הבעש"ט, אפילו הקערה עם המאכל מונחת על השלחן, אם אין השם יתברך מצוה לאכול אי אפשר לאכול:
+**ואכלת ושבעת וברכת את ה' אלהיך וגו' אשר נתן לך.** הרב הצדיק ר' שלמה אמר בשם הבעש"ט, אפילו הקערה עם המאכל מונחת על השלחן, אם אין השם יתברך מצוה לאכול אי אפשר לאכול:
 (מדרש פנחס החדש אות י"א).
 
 
@@ -17244,7 +17244,7 @@ You must be constantly attached to spiritual delight. Even when you enjoy transi
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/7:1)
 
 
-**פן תאכל ושבעת וגו' המוציאך מארץ מצרים מבית עבדים,**ר"ל שהיה תכלית בריאת האדם בחומר וצורה, שיהיה החומר והגוף משועבד לצורה ונשמה, לעבודת ה', ובגלות מצרים הוא להיפך שהיה הנשמה משועבד לעבד לצורך הגוף שנקרא מצרים, שיש לו מיצר וגבול, היפך הרוחניי שהוא נצחיי, עד שבאה הגאולה והוציא הנשמה מגלות ושעבוד הגוף, וזהו שאמר המוציאך מארץ מצרים מבית עבדים:
+**פן תאכל ושבעת וגו' המוציאך מארץ מצרים מבית עבדים,** ר"ל שהיה תכלית בריאת האדם בחומר וצורה, שיהיה החומר והגוף משועבד לצורה ונשמה, לעבודת ה', ובגלות מצרים הוא להיפך שהיה הנשמה משועבד לעבד לצורך הגוף שנקרא מצרים, שיש לו מיצר וגבול, היפך הרוחניי שהוא נצחיי, עד שבאה הגאולה והוציא הנשמה מגלות ושעבוד הגוף, וזהו שאמר המוציאך מארץ מצרים מבית עבדים:
 (בפ"י לפ' מקץ פן ג' דע"א ריש ע"ג).
 
 
@@ -17262,7 +17262,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/8:1)
 
 
-**ורם לבבך ושכחת את ה' אלהיך וגו'.**אמרו בגמרא (סוטה ד"ה ע"א) אזהרה לגסי הרוח דכתיב ורם לבבך ושכחת, והרב מוהר"ם מקוצי מנה זה מבמצוות לא תעשה, וכתב אשר נגלו אליו האלהים בחלום הלילה, שעיקר אזהרת כל התורה הוא מצוות הזכירה, וההיפוך הריסות התורה ח"ו הוא השכחה, וביאר הוא [רבינו הבעש"ט זי"ע] כי כאשר יש עכירות בדם אז האדם הוא בבחינת אחוריים גימטריא תשכ"ח, כי הזכירה נמשך משמות זכר, והשכחה מאחוריים דאבא ואמא גימטריא תשכ"ח כמו שכתוב בייחודים, וכמו שהוא הבפרטות אדם אחד כך הוא בכללות, שנמשך הגלות מהשכחה, ומהזכירה בא הגאולה, ודפח"ח:
+**ורם לבבך ושכחת את ה' אלהיך וגו'.** אמרו בגמרא (סוטה ד"ה ע"א) אזהרה לגסי הרוח דכתיב ורם לבבך ושכחת, והרב מוהר"ם מקוצי מנה זה מבמצוות לא תעשה, וכתב אשר נגלו אליו האלהים בחלום הלילה, שעיקר אזהרת כל התורה הוא מצוות הזכירה, וההיפוך הריסות התורה ח"ו הוא השכחה, וביאר הוא [רבינו הבעש"ט זי"ע] כי כאשר יש עכירות בדם אז האדם הוא בבחינת אחוריים גימטריא תשכ"ח, כי הזכירה נמשך משמות זכר, והשכחה מאחוריים דאבא ואמא גימטריא תשכ"ח כמו שכתוב בייחודים, וכמו שהוא הבפרטות אדם אחד כך הוא בכללות, שנמשך הגלות מהשכחה, ומהזכירה בא הגאולה, ודפח"ח:
 (בפ"י דע"ג ע"א, צפנת פענח דצ"ו ע"ד).
 
 
@@ -17290,7 +17290,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/10:1)
 
 
-**וזכרת את ה' אלהיך כי הוא הנותן לך כח לעשות חיל וגו',**ותרגם אונקלוס ארי הוא יהיב לך עיטא למקני נכסין, מצאתי כתוב בשם הריב"ש זצלה"ה זי"ע שאמר על מה דאיתא שהרשעים מלאים חרטות, והקשה אם יש להם תמיד הרהורי חרטה על עבירות שבידם, מפני מה קורא להם רשעים, הרי אמר (בקדושין דמ"ט ע"ב) המקדש את האשה על מנת שאני צדיק ונמצא רשע הרי זו מקודשת שמא הרהר תשובה בלבו, ופירש הוא ז"ל שלא קאי על מילי דשמיא אלא על מילי דעלמא, והפירוש הוא כך, שצריך כל אדם לידע שכל מאורעותיו וכל מעשיו הכל הוא בהשגחת השם יתברך, והוא נותן לו במחשבתו לעשות כל מה שהוא עושה, וכמו שנאמר וזכרת כי הוא הנותן לך כח לעשות חיל, ותרגם אונקלוס ארי הוא יהיב לך עיטא למקני נכסין, נמצא שאין לאדם להתחרט על שום דבר שעשה, כי הוא היה כך על ידי רצון הבורא יתברך שמו, ואם הוא מתחרט נמצא שאינו מאמין שהכל הוא בהשגחת השם יתברך, על כן הם נקראים רשעים, כי לא כן הוא, אלא הכל הוא על פי רצון העליון (ברכות דל"ג ע"ב) חוץ מיראת שמים:
+**וזכרת את ה' אלהיך כי הוא הנותן לך כח לעשות חיל וגו',** ותרגם אונקלוס ארי הוא יהיב לך עיטא למקני נכסין, מצאתי כתוב בשם הריב"ש זצלה"ה זי"ע שאמר על מה דאיתא שהרשעים מלאים חרטות, והקשה אם יש להם תמיד הרהורי חרטה על עבירות שבידם, מפני מה קורא להם רשעים, הרי אמר (בקדושין דמ"ט ע"ב) המקדש את האשה על מנת שאני צדיק ונמצא רשע הרי זו מקודשת שמא הרהר תשובה בלבו, ופירש הוא ז"ל שלא קאי על מילי דשמיא אלא על מילי דעלמא, והפירוש הוא כך, שצריך כל אדם לידע שכל מאורעותיו וכל מעשיו הכל הוא בהשגחת השם יתברך, והוא נותן לו במחשבתו לעשות כל מה שהוא עושה, וכמו שנאמר וזכרת כי הוא הנותן לך כח לעשות חיל, ותרגם אונקלוס ארי הוא יהיב לך עיטא למקני נכסין, נמצא שאין לאדם להתחרט על שום דבר שעשה, כי הוא היה כך על ידי רצון הבורא יתברך שמו, ואם הוא מתחרט נמצא שאינו מאמין שהכל הוא בהשגחת השם יתברך, על כן הם נקראים רשעים, כי לא כן הוא, אלא הכל הוא על פי רצון העליון (ברכות דל"ג ע"ב) חוץ מיראת שמים:
 (דגלי הודיה והמצוה, מצוה ע"ה).
 
 
@@ -17312,7 +17312,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/11:1)
 
 
-**והיה אם שכוח תשכח וגו'.**פירוש שכל מה שבעולם הוא בהשגחתו יתברך, ומכולם בא היראה לאדם, ר"ל שיזכור בהשם יתברך מחמת כל דבר ודבר, נמצא שגם השכחה בא מהשם יתברך לאדם, כי אין שום דבר מלבדו יתברך שמו, וצריך שמהשכחה גם כן יבא יראה לאדם, אך הגורם שישכח גם השכחה, זהו מדרגה פחותה מאוד, וזהו והיה אם שכח תשכח:
+**והיה אם שכוח תשכח וגו'.** פירוש שכל מה שבעולם הוא בהשגחתו יתברך, ומכולם בא היראה לאדם, ר"ל שיזכור בהשם יתברך מחמת כל דבר ודבר, נמצא שגם השכחה בא מהשם יתברך לאדם, כי אין שום דבר מלבדו יתברך שמו, וצריך שמהשכחה גם כן יבא יראה לאדם, אך הגורם שישכח גם השכחה, זהו מדרגה פחותה מאוד, וזהו והיה אם שכח תשכח:
 (ליקוטים יקרים ד"ד ע"ד).
 
 
@@ -17329,7 +17329,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/12:1)
 
 
-**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך וגו'.**ואיתא בגמרא (ברכות דל"ג ע"ב) אטו יראת שמים מלתא זוטרתא הוא וכו', אין לגבי משה מלתא זוטרתא הוא ע"ש, שמעתי ממורי ביאור ש"ס אין לגבי משה וכו' והקושיא מפורסמת הא לישראל אמר דבר זה, וביאר דכתב מהרש"א את ה' אלהיך תירא לרבות תלמידי חכמים (ב"ק דמ"א ע"ב), כי אין בור ירא חטא, ועל ידי שהוא תלמיד חכם בא ליראת ה', ושפיר דרשו לרבות תלמידי חכמים וכו', והנה במשה מצינו (בפ' תשא) ויראו מגשת אליו, אם כן כבר נכנסו ליראת תלמיד חכם, אז בנקל יוכלו לבא ליראת ה', וזהו, שאמרו אין לגבי משה מלתא זוטרא, ר"ל מאחר שכבר נכנסו ביראת תלמיד חכם, שהוא לגבי משה שנאמר וייראו מגשת אליו, אם כן מלתא זוטרתא הוא לבא גם כן ליראת ה', שזה נמשך מזה, ודפח"ח:
+**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך וגו'.** ואיתא בגמרא (ברכות דל"ג ע"ב) אטו יראת שמים מלתא זוטרתא הוא וכו', אין לגבי משה מלתא זוטרתא הוא ע"ש, שמעתי ממורי ביאור ש"ס אין לגבי משה וכו' והקושיא מפורסמת הא לישראל אמר דבר זה, וביאר דכתב מהרש"א את ה' אלהיך תירא לרבות תלמידי חכמים (ב"ק דמ"א ע"ב), כי אין בור ירא חטא, ועל ידי שהוא תלמיד חכם בא ליראת ה', ושפיר דרשו לרבות תלמידי חכמים וכו', והנה במשה מצינו (בפ' תשא) ויראו מגשת אליו, אם כן כבר נכנסו ליראת תלמיד חכם, אז בנקל יוכלו לבא ליראת ה', וזהו, שאמרו אין לגבי משה מלתא זוטרא, ר"ל מאחר שכבר נכנסו ביראת תלמיד חכם, שהוא לגבי משה שנאמר וייראו מגשת אליו, אם כן מלתא זוטרתא הוא לבא גם כן ליראת ה', שזה נמשך מזה, ודפח"ח:
 (תוי"י דר"ח ע"ג).
 
 
@@ -17365,7 +17365,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/16:1)
 
 
-**ועתה ישראל וגו' ליראה וגו'.**דאיתא בזוהר (תיקוני הזוהר תיקון ל"ד) כל האותיות הם פנים כנגד אחור מפני שבושים להסתכל בזה, הואיל וכולם מקבלים זה מזה, ב' מאל"ף וכן כולם, וזהו שאמר ליראה **את** ה', שיהיה לך יראה ובושה כמו שיש יראה ובושה להאותיות, וזהו **את**, הם כל האותיות מן א' ועד ת', כשם שהם מתייראים ובושים כך אתה צריך ליבוש ולהכלם ולא להרים ראש נגד המדרגה שעליך:
+**ועתה ישראל וגו' ליראה וגו'.** דאיתא בזוהר (תיקוני הזוהר תיקון ל"ד) כל האותיות הם פנים כנגד אחור מפני שבושים להסתכל בזה, הואיל וכולם מקבלים זה מזה, ב' מאל"ף וכן כולם, וזהו שאמר ליראה **את** ה', שיהיה לך יראה ובושה כמו שיש יראה ובושה להאותיות, וזהו **את**, הם כל האותיות מן א' ועד ת', כשם שהם מתייראים ובושים כך אתה צריך ליבוש ולהכלם ולא להרים ראש נגד המדרגה שעליך:
 (ליקוטים יקרים די"ז ע"ב, לקוטי אמרים ד"ב ע"ב, אור תורה).
 
 
@@ -17374,7 +17374,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/17:1)
 
 
-**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך וגו'.**שמעתי ממורי זללה"ה לבאר ענין קושיית הפילוסוף, מאחר שהקדוש ברוך הוא נקרא נורא למה צריך לצוות בתורה על היראה, הא יבא ממילא, כנודע ממורא מלך בשר ודם שהוא ממילא לא ציווי:
+**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך וגו'.** שמעתי ממורי זללה"ה לבאר ענין קושיית הפילוסוף, מאחר שהקדוש ברוך הוא נקרא נורא למה צריך לצוות בתורה על היראה, הא יבא ממילא, כנודע ממורא מלך בשר ודם שהוא ממילא לא ציווי:
 
 
 ###### Ba'al Shem Tov, Eikev 17:2
@@ -17426,7 +17426,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/21:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/21:1)
 
 
-**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה וגו' ולדבקה בו.**פירוש, כמו השר אפילו הוא גדול שבכל שרי המלוכה, בעמדו לפני המלך הוא בעיניו כמו קטן, ואינו רוצה שיעשו לו שום כבוד מחמת גדלו ושררותו, כמו שעושים לו כשהוא בביתו בפני עצמו, כי אז עושים לו כבוד ובושים ויראים ממנו, אמנם כשהוא לפני המלך, הוא וכל מדותיו נתבטלו, מפני יראתו ובשתו מפני המלך, וזהו שאמר מה ה' אלהיך שואל מעמך, פירוש שתהיה במדרגת מה, על ידי ולדבקה בו:
+**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה וגו' ולדבקה בו.** פירוש, כמו השר אפילו הוא גדול שבכל שרי המלוכה, בעמדו לפני המלך הוא בעיניו כמו קטן, ואינו רוצה שיעשו לו שום כבוד מחמת גדלו ושררותו, כמו שעושים לו כשהוא בביתו בפני עצמו, כי אז עושים לו כבוד ובושים ויראים ממנו, אמנם כשהוא לפני המלך, הוא וכל מדותיו נתבטלו, מפני יראתו ובשתו מפני המלך, וזהו שאמר מה ה' אלהיך שואל מעמך, פירוש שתהיה במדרגת מה, על ידי ולדבקה בו:
 (כתר שם טוב ח"ב ד"ה ע"ג, לקוטי אמרים ד"ו ע"ד).
 
 
@@ -17453,7 +17453,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/23:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/23:1)
 
 
-**כי אם ליראה את ה' אלהיך וגו'.**מרן הבעל שם טוב הקדוש זצוק"ל זכותו יגן עלינו, אמר, תמה אני עליך, הגוף הנגוף, איך לא התפוררת מאימת בוראך:
+**כי אם ליראה את ה' אלהיך וגו'.** מרן הבעל שם טוב הקדוש זצוק"ל זכותו יגן עלינו, אמר, תמה אני עליך, הגוף הנגוף, איך לא התפוררת מאימת בוראך:
 (רשפי אש השלם פ' עקב אות פ"ה).
 
 
@@ -17489,7 +17489,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/27:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/27:1)
 
 
-**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה וגו',**שמעתי מפי איש קדוש וטהור ר' ישראל בעש"ט ז"ל על פסוק ועתה ישראל מה ה' אלהיך וגו', על דרך משל שהאב מצוה את התינוק שלא ילך בדרך יחף, פן יזיק עצמו ברגליו, הנה זה הוא היראה שאצל האב שלא יכאב להתינוק, רק שהתינוק אינו יודע מזה ורוצה לילך יחף, אך שמתיירא מאביו שאביו יעניש אותו מחמת שעובר על דבריו, ואם כן יראה של הבן אינו שוה ליראה של האב, מה שאין כן כשהבן הוא חכם, ואז יראת האב שוה ליראת בנו, כך הקדוש ברוך הוא ציוה לנו תרי"ג מצות כמאמרם ז"ל (בשלהי מס' מכות) כדי לזכות את ישראל, כי בלתי המצוות אי אפשר לקרב עצמינו לו יתברך שמו, כי אנחנו מגושמים מאוד, ומכח קיום המצוות אנחנו קונים לעצמינו שלימות, וזהו ענין לזכות את ישראל, זכות הוא מלשון הזדככות וכו', וזהו הכוונה בפסוק מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך, את הוא מלשון עם, והפירוש שיהיה לך יראה שתיהיה שוה עם יראת הבורא יתברך שמו, שרוצה שלא תחטא ח"ו:
+**ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה וגו',** שמעתי מפי איש קדוש וטהור ר' ישראל בעש"ט ז"ל על פסוק ועתה ישראל מה ה' אלהיך וגו', על דרך משל שהאב מצוה את התינוק שלא ילך בדרך יחף, פן יזיק עצמו ברגליו, הנה זה הוא היראה שאצל האב שלא יכאב להתינוק, רק שהתינוק אינו יודע מזה ורוצה לילך יחף, אך שמתיירא מאביו שאביו יעניש אותו מחמת שעובר על דבריו, ואם כן יראה של הבן אינו שוה ליראה של האב, מה שאין כן כשהבן הוא חכם, ואז יראת האב שוה ליראת בנו, כך הקדוש ברוך הוא ציוה לנו תרי"ג מצות כמאמרם ז"ל (בשלהי מס' מכות) כדי לזכות את ישראל, כי בלתי המצוות אי אפשר לקרב עצמינו לו יתברך שמו, כי אנחנו מגושמים מאוד, ומכח קיום המצוות אנחנו קונים לעצמינו שלימות, וזהו ענין לזכות את ישראל, זכות הוא מלשון הזדככות וכו', וזהו הכוונה בפסוק מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך, את הוא מלשון עם, והפירוש שיהיה לך יראה שתיהיה שוה עם יראת הבורא יתברך שמו, שרוצה שלא תחטא ח"ו:
 (עץ הדעת טוב בליקוטי שיר השירים).
 
 
@@ -17507,8 +17507,8 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/29:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/29:1)
 
 
-**ומלתם את ערלת לבבכם. פירש רש"י אוטם הלב וכיסויו, והקשה הבעל שם טוב למה כפל רש"י דבריו אוטם וכיסוי, ואמר כי מי שלבבו אטום ומטומטם מעבירות, מזה נעשה כיסוי על הלב שלא יקבל דברי תוכחה ומוסר, וזהו ערלת הלב כיסוי הלב:
-(מכתב הרב דמעזבוש).**
+**ומלתם את ערלת לבבכם. פירש רש"י אוטם הלב וכיסויו, והקשה הבעל שם טוב למה כפל רש"י דבריו אוטם וכיסוי, ואמר כי מי שלבבו אטום ומטומטם מעבירות, מזה נעשה כיסוי על הלב שלא יקבל דברי תוכחה ומוסר, וזהו ערלת הלב כיסוי הלב:**
+**(מכתב הרב דמעזבוש).**
 
 
 ###### Ba'al Shem Tov, Eikev 30:1
@@ -17516,7 +17516,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/30:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/30:1)
 
 
-**את ה' אלהיך תירא וגו'.**ודרשו חכמינו ז"ל (ב"ק דמ"א ע"ב) לרבות תלמידי חכמים, כי כשירא את ה' ומאמין בו, אז הוא דבוק ביראת התלמיד חכם, והתלמיד חכם בהתדבקו ביראת ה', מדבק עמו כל היראות אמיתיות והנמשכים אחריו, ושורש זה אמר אא"ז זללה"ה באמרם ז"ל (ברכות דל"ג ע"ב) אין לגבי משה מלתא זוטרתא הוא, ופשוט כשהם יראים ממשה, אזי היראה מלתא זוטרתא הוא, כי משה היה מדבקן ביראה הפנימית על ידי התדבקם בו, כך נראין לי דבריו:
+**את ה' אלהיך תירא וגו'.** ודרשו חכמינו ז"ל (ב"ק דמ"א ע"ב) לרבות תלמידי חכמים, כי כשירא את ה' ומאמין בו, אז הוא דבוק ביראת התלמיד חכם, והתלמיד חכם בהתדבקו ביראת ה', מדבק עמו כל היראות אמיתיות והנמשכים אחריו, ושורש זה אמר אא"ז זללה"ה באמרם ז"ל (ברכות דל"ג ע"ב) אין לגבי משה מלתא זוטרתא הוא, ופשוט כשהם יראים ממשה, אזי היראה מלתא זוטרתא הוא, כי משה היה מדבקן ביראה הפנימית על ידי התדבקם בו, כך נראין לי דבריו:
 (דגל מחנה אפרים בליקוטים לפ' תצוה).
 
 
@@ -17525,7 +17525,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/31:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/31:1)
 
 
-**ובו תדבק.**בשם הבעל שם טוב ז"ל שלא יצטרך להתיישב את עצמו באלהות, אלא יחשוב כאילו כולו גנוז באור אלהות:
+**ובו תדבק.** בשם הבעל שם טוב ז"ל שלא יצטרך להתיישב את עצמו באלהות, אלא יחשוב כאילו כולו גנוז באור אלהות:
 (אור הגנוז לצדיקים פ' וירא ועיין בסמוך אות מ"ב).
 
 
@@ -17788,7 +17788,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/56:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/56:1)
 
 
-**ואספת דגנך ותירשך וגו'.**ובגמרא (ברכות דל"ה ע"ב) רשב"י אומר אפשר אדם חורש בשעת חרישה וכו' הרבה עשו כר"ש בן יוחאי ולא עלתה בידן כו', מה שביאר בזה הבעש"ט העתקנו לעיל בפ' בראשית אות קע"ה ע"ש:
+**ואספת דגנך ותירשך וגו'.** ובגמרא (ברכות דל"ה ע"ב) רשב"י אומר אפשר אדם חורש בשעת חרישה וכו' הרבה עשו כר"ש בן יוחאי ולא עלתה בידן כו', מה שביאר בזה הבעש"ט העתקנו לעיל בפ' בראשית אות קע"ה ע"ש:
 
 
 ###### Ba'al Shem Tov, Eikev 57:1
@@ -17796,7 +17796,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/57:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/57:1)
 
 
-**וסרתם ועבדתם וגו'.**מריב"ש, כתיב (ישעיהו נ״ה:ח׳) כי לא מחשבותי מחשבותיכם ולא דרכיכם דרכי, פירוש, כי כאשר האדם מפריד את עצמו מהשם יתברך מיד הוא עובד ע"ז ר"ל, ולא יש דבר ממוצע, וזהו וסרתם ועבדתם, מכל מקום אמרו בגמרא (מכות דכ"ג ע"ב) ישב ולא עבר עבירה חשוב כאילו עשה מצוה, וזהו ולא דרכיכם דרכי:
+**וסרתם ועבדתם וגו'.** מריב"ש, כתיב (ישעיהו נ״ה:ח׳) כי לא מחשבותי מחשבותיכם ולא דרכיכם דרכי, פירוש, כי כאשר האדם מפריד את עצמו מהשם יתברך מיד הוא עובד ע"ז ר"ל, ולא יש דבר ממוצע, וזהו וסרתם ועבדתם, מכל מקום אמרו בגמרא (מכות דכ"ג ע"ב) ישב ולא עבר עבירה חשוב כאילו עשה מצוה, וזהו ולא דרכיכם דרכי:
 (צוואת הריב"ש ד"ט ע"א).
 
 
@@ -17832,7 +17832,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/61:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/61:1)
 
 
-**ועצר את השמים ולא יהיה מטר וגו'.**מעשה רב שהיה בימי הרב הקדוש הבעש"ט זצ"ל, שפעם אחת נעצרו הגשמים, וגזרו תענית וזעקו בתפלה ובתחנונים הרבה ולא נענו, וראה הבעש"ט את איש אחד מעמי הארץ ופשוטי עם שהיה אומר פרשת קריאת שמע, וכשהגיע לפסוק ועצר את השמים ולא יהיה מטר היה אומרו בכוונה גדולה, ובכי וזעקה הרבה, ושאל אותו אחר כך הבעל שם טוב מה היה כוונתך באמרך הפסוק הזה, והשיב לו שהיה מכוון פירוש הפסוק ועצר את השמים שהשם יתברך יעצור ויסחוט את השמים העליונים, על דרך עצירת הזתים והענבים, ואז לא יהיה מטר כלל למעלה בשמים כי אם שירד למטה הכל לארץ, וכן (בפ' וישב) ואסחט תרגומו ועצרית, ועל ידי תפלה וכוונה זאת נענו כל העם וירד להם הגשם לברכה, שהבורא יתברך שמו הוא הבוחן לבבות ויודע נסתרות, ורחמנא לבא בעי (סנהדרין דק"ו ע"ב) על כן ערבו עליו דברי האיש הזה, יען היו בגודל כוונת הלב, באמיתית ופנימיית כוונתו, וענהו בתפלתו:
+**ועצר את השמים ולא יהיה מטר וגו'.** מעשה רב שהיה בימי הרב הקדוש הבעש"ט זצ"ל, שפעם אחת נעצרו הגשמים, וגזרו תענית וזעקו בתפלה ובתחנונים הרבה ולא נענו, וראה הבעש"ט את איש אחד מעמי הארץ ופשוטי עם שהיה אומר פרשת קריאת שמע, וכשהגיע לפסוק ועצר את השמים ולא יהיה מטר היה אומרו בכוונה גדולה, ובכי וזעקה הרבה, ושאל אותו אחר כך הבעל שם טוב מה היה כוונתך באמרך הפסוק הזה, והשיב לו שהיה מכוון פירוש הפסוק ועצר את השמים שהשם יתברך יעצור ויסחוט את השמים העליונים, על דרך עצירת הזתים והענבים, ואז לא יהיה מטר כלל למעלה בשמים כי אם שירד למטה הכל לארץ, וכן (בפ' וישב) ואסחט תרגומו ועצרית, ועל ידי תפלה וכוונה זאת נענו כל העם וירד להם הגשם לברכה, שהבורא יתברך שמו הוא הבוחן לבבות ויודע נסתרות, ורחמנא לבא בעי (סנהדרין דק"ו ע"ב) על כן ערבו עליו דברי האיש הזה, יען היו בגודל כוונת הלב, באמיתית ופנימיית כוונתו, וענהו בתפלתו:
 (כש"ט ח"ב די"ז ע"ב, באר משה ברמזי שמ"ע).
 
 
@@ -17841,7 +17841,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/62:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/62:1)
 
 
-**ואבדתם מהרה.**הבעש"ט אמר שהאדם צריך להיות תמיד בדעה מיושבת, ולא במהירות, וזהו ואבדתם מהרה צריך לאבד את המהירות:
+**ואבדתם מהרה.** הבעש"ט אמר שהאדם צריך להיות תמיד בדעה מיושבת, ולא במהירות, וזהו ואבדתם מהרה צריך לאבד את המהירות:
 (צרור החיים ד"י ע"א).
 
 
@@ -17850,7 +17850,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/63:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/63:1)
 
 
-**לאהבה את ה' אלהיכם ללכת בכל דרכיו ולדבקה בו.**וכי אפשר לדבק עצמו בו והלא אש אוכלה הוא, אלא הדבק במידותיו מה הוא רחום אף אתה רחום ע"כ (עיין הלשון ברש"י כאן ובגמרא סוטה די"ד ע"א), פירוש, כי הנה ראוי לעבוד להשם יתברך בהתלהבות הלב, וזהו הדבקות גמור לו יתברך שמו, וזה אי אפשר להיות תמיד רק מטי ולא מטי, כדרך אש, פירוש, כמו באש אם מנפחין אותו, תחלה הוא מכבה, ואחר כך נתגדל האש, והאש גופא עולה ויורד תמיד מעלה ומטה ומתנענע, כן ההתלהבות הוא במטי ולא מטי, כי תענוג תמידי אינו תענוג, וזהו שמקשה הגמרא הלא אש אוכלה הוא, ר"ל הלא ההתלהבות הוא נפסק ממך, וזהו במטי ולא מטי, וכי אפשר לדבק בו יתברך שמו, ותירץ הדבק במידותיו, פירוש, באותיות, כי זה אפשר להיות תמיד במחשבתו לחשוב באותיות התורה, והתורה הוא לבושו יתברך שמו, ואפילו כשמדבר עם בני אדם יחשוב רק באותיות הדברים ההם כי הם גם כן מהכ"ב אותיות התורה :
+**לאהבה את ה' אלהיכם ללכת בכל דרכיו ולדבקה בו.** וכי אפשר לדבק עצמו בו והלא אש אוכלה הוא, אלא הדבק במידותיו מה הוא רחום אף אתה רחום ע"כ (עיין הלשון ברש"י כאן ובגמרא סוטה די"ד ע"א), פירוש, כי הנה ראוי לעבוד להשם יתברך בהתלהבות הלב, וזהו הדבקות גמור לו יתברך שמו, וזה אי אפשר להיות תמיד רק מטי ולא מטי, כדרך אש, פירוש, כמו באש אם מנפחין אותו, תחלה הוא מכבה, ואחר כך נתגדל האש, והאש גופא עולה ויורד תמיד מעלה ומטה ומתנענע, כן ההתלהבות הוא במטי ולא מטי, כי תענוג תמידי אינו תענוג, וזהו שמקשה הגמרא הלא אש אוכלה הוא, ר"ל הלא ההתלהבות הוא נפסק ממך, וזהו במטי ולא מטי, וכי אפשר לדבק בו יתברך שמו, ותירץ הדבק במידותיו, פירוש, באותיות, כי זה אפשר להיות תמיד במחשבתו לחשוב באותיות התורה, והתורה הוא לבושו יתברך שמו, ואפילו כשמדבר עם בני אדם יחשוב רק באותיות הדברים ההם כי הם גם כן מהכ"ב אותיות התורה :
 
 
 ###### Ba'al Shem Tov, Eikev 64:1
@@ -17858,7 +17858,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/64:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/64:1)
 
 
-**מה הוא רחום וגו'.**פירוש כי רחו"ם אותיות חומ"ר, ר"ל כי הקדוש ברוך הוא מרחם עלינו על חומר העכור, ואיך יכול להיות במחשבות דק מן הדק חומר עכור, רק אם מצמצם את עצמו יתברך שמו להיות במחשבתו חומר אז הוא מרחם עלינו, ומהיכן בא הצמצום הלזה, זה בא אם האדם הוא רחום, אז הוא פועל שהקדוש ברוך הוא מלביש עצמו בלבושו, ומצמצם עצמו כביכול ומרחם עלינו, וזהו מה הוא רחום, כי הוא צמצום, וזהו מביא רחמנות, והמדה הזאת נקראת בטעמים שלשלת, שהוא שלשלת הממוצע בין שני דברים, ובנקודות נקרא חולם, כי החולם הוא ממוצע בין הטעמים והתגין, והאותיות נקרא וי"ו כי הוי"ו נקרא (חסר):
+**מה הוא רחום וגו'.** פירוש כי רחו"ם אותיות חומ"ר, ר"ל כי הקדוש ברוך הוא מרחם עלינו על חומר העכור, ואיך יכול להיות במחשבות דק מן הדק חומר עכור, רק אם מצמצם את עצמו יתברך שמו להיות במחשבתו חומר אז הוא מרחם עלינו, ומהיכן בא הצמצום הלזה, זה בא אם האדם הוא רחום, אז הוא פועל שהקדוש ברוך הוא מלביש עצמו בלבושו, ומצמצם עצמו כביכול ומרחם עלינו, וזהו מה הוא רחום, כי הוא צמצום, וזהו מביא רחמנות, והמדה הזאת נקראת בטעמים שלשלת, שהוא שלשלת הממוצע בין שני דברים, ובנקודות נקרא חולם, כי החולם הוא ממוצע בין הטעמים והתגין, והאותיות נקרא וי"ו כי הוי"ו נקרא (חסר):
 (כתבי קודש די"ד ע"ד, אור תורה פ' עקב, צוואת הריב"ש די"ג ע"ב).
 
 
@@ -17867,7 +17867,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/65:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/65:1)
 
 
-**ולדבקה בו.**הדבק במדותיו, ר"ל מה הקדוש ברוך הוא משפיע אף אתה תהיה משפיע, איש זכר, דהיינו שלא על מנת לקבל פרס דהיינו כבוד או כיוצא, כי אם עובד על מנת לקבל פרס הוא כמו נקבה שמקבלת, וזהו (ברכות די"ז ע"ב) כל העולם ניזון בשביל חנינא בני שהוא משפיע ואינו מקבל כנזכר:
+**ולדבקה בו.** הדבק במדותיו, ר"ל מה הקדוש ברוך הוא משפיע אף אתה תהיה משפיע, איש זכר, דהיינו שלא על מנת לקבל פרס דהיינו כבוד או כיוצא, כי אם עובד על מנת לקבל פרס הוא כמו נקבה שמקבלת, וזהו (ברכות די"ז ע"ב) כל העולם ניזון בשביל חנינא בני שהוא משפיע ואינו מקבל כנזכר:
 (אור תורה פ' עקב).
 
 
@@ -17876,7 +17876,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/66:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Eikev/r/66:1)
 
 
-**ולדבקה בו.**וברש"י אפשר לומר כן והלא אש אוכלה הוא אלא הדבק בתלמידים ובחכמים כו', שמעתי ממורי זלה"ה, כי תיקון בעלי תשובה העיקר הוא על ידי גדולי הדור שיכול להעלותו ולקשרו בשרשו:
+**ולדבקה בו.** וברש"י אפשר לומר כן והלא אש אוכלה הוא אלא הדבק בתלמידים ובחכמים כו', שמעתי ממורי זלה"ה, כי תיקון בעלי תשובה העיקר הוא על ידי גדולי הדור שיכול להעלותו ולקשרו בשרשו:
 (תוי"י קרח דקנ"ד ע"ב).
 
 
@@ -18013,7 +18013,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/2:1)
 
 
-**ואמרת אכלה בשר וגו'.**איתא בגמרא (ב"מ דפ"ד ע"א) אהבה דוחקת הבשר, ר"ל אהבת השם דוחקת ומזככת את הבשר שהוא הגוף, עוד יש לומר שאהבה דוחקת וממתקת את הבשר שהוא דין, כי הבשר בא מסטרא דדינא כידוע:
+**ואמרת אכלה בשר וגו'.** איתא בגמרא (ב"מ דפ"ד ע"א) אהבה דוחקת הבשר, ר"ל אהבת השם דוחקת ומזככת את הבשר שהוא הגוף, עוד יש לומר שאהבה דוחקת וממתקת את הבשר שהוא דין, כי הבשר בא מסטרא דדינא כידוע:
 (ליקוטים יקרים ד"ה ע"ג.).
 
 
@@ -18030,7 +18030,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/3:1)
 
 
-**וזבחת מבקרך ומצאנך וגו' כאשר צויתיך וגו'.**עיין לעיל פ' יתרו אות י"ח ואות י"ט ענין בזעם תצעד ארץ:
+**וזבחת מבקרך ומצאנך וגו' כאשר צויתיך וגו'.** עיין לעיל פ' יתרו אות י"ח ואות י"ט ענין בזעם תצעד ארץ:
 
 
 ###### Ba'al Shem Tov, Re'eh 4:1
@@ -18043,8 +18043,8 @@ footnotes:
 
 
 **If the place which the L-rd your G-d shall choose to dedicate to His name shall be too far from you, you shall slaughter of your herd and your flock that G-d will give you in the manner I have prescribed…** (ibid. 12:21)
-There is a tradition from Tzaddikim, the disciples of the Baal Shem Tov, that the words of the *sefer* *Simla Chadasha¹⁷* are especially propitious to safeguard ritual slaughters (*shochtim*) from making errors, much in the same way as are the words of the Zohar. If a slaughter is well versed in this holy *sefer*, the merit of its author will save him from mistakes when he slaughters.
-The “Minchas Elazar” of Munkatch, in his approbation to the *sefer* *Simlah Chadasha*, pub. Munkatch 1901
+There is a tradition from Tzaddikim, the disciples of the Baal Shem Tov, that the words of the *sefer Simla Chadasha¹⁷* are especially propitious to safeguard ritual slaughters (*shochtim*) from making errors, much in the same way as are the words of the Zohar. If a slaughter is well versed in this holy *sefer*, the merit of its author will save him from mistakes when he slaughters.
+The “Minchas Elazar” of Munkatch, in his approbation to the *sefer Simlah Chadasha*, pub. Munkatch 1901
 
 footnotes:
 ¹⁷ A classic work on the laws of shechita.
@@ -18055,7 +18055,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/5:1)
 
 
-**כי מנסה ה' אלהיכם אתכם לדעת הישכם אוהבים את ה' אלהיכם וגו'.**עוד שמעתי ממורי פירוש המשנה (סוף מסכת עוקצין) עתיד הקדוש ברוך הוא להנחיל לכל צדיק ש"י עולמות שנאמר (משלי ח׳:כ״א) להנחיל אוהבי יש, וגם פסוק הישכם אוהבים את ה', (תוי"י בסופו דר"ח ע"ג). ועוד עיין לעיל פ' בראשית אות ב' ענין פסוק זה:
+**כי מנסה ה' אלהיכם אתכם לדעת הישכם אוהבים את ה' אלהיכם וגו'.** עוד שמעתי ממורי פירוש המשנה (סוף מסכת עוקצין) עתיד הקדוש ברוך הוא להנחיל לכל צדיק ש"י עולמות שנאמר (משלי ח׳:כ״א) להנחיל אוהבי יש, וגם פסוק הישכם אוהבים את ה', (תוי"י בסופו דר"ח ע"ג). ועוד עיין לעיל פ' בראשית אות ב' ענין פסוק זה:
 
 
 ###### Ba'al Shem Tov, Re'eh 6:1
@@ -18067,7 +18067,7 @@ footnotes:
 (אור האמת דק"ז ע"ב).
 
 
-**Of these you shall not eat…** **the buzzard (*ra’ah*)**. (Ibid. 14:13)
+**Of these you shall not eat… the buzzard (*ra’ah*)**. (Ibid. 14:13)
 Why is it called the *ra’ah*? Because it sees (*ro’eh*) very far. It is taught, she stands in Babylon and sees a carcass in the Land of Israel.³
 An unrefined person is called Babylon, for he stands amidst the foolishness and vanities of the world.⁴ A Tzaddik is called the “Land of Israel.” The one who stands in Babylon – in foolishness – looks at the Land of Israel – upon the upright man – as though he were a carcass.⁵ Understand this!
 *Ohr Ha’Emes*, p. 107b
@@ -18083,8 +18083,8 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/7:1)
 
 
-**עשר תעשר, בגמרא (תענית ד"ט ע"א) אשכחיה ר' יוחנן לינוקא דריש לקיש כו' עשר בשביל שתתעשר כו' זיל נסי כו' שנאמר כו' והריקותי לכם ברכה עד בלי די (מלאכי ג׳:י׳) מאי עד בלי די אמר רמי בר חמא אמר רב עד שיבלו שפתותיכם מלומר די, הקשה מרן הבעל שם טוב הקדוש זצוק"ל זי"ע, דהרי תבת די אינו כלל ממוצא השפתים, ותירץ דבאמת לכך יבלו השפתים מחמת אמירת די תמיד, ולא ישתמשו במוצא השפתים כלל:
-(רשפי אש בליקוטי אגדות אות ר"ג).**
+**עשר תעשר, בגמרא (תענית ד"ט ע"א) אשכחיה ר' יוחנן לינוקא דריש לקיש כו' עשר בשביל שתתעשר כו' זיל נסי כו' שנאמר כו' והריקותי לכם ברכה עד בלי די (מלאכי ג׳:י׳) מאי עד בלי די אמר רמי בר חמא אמר רב עד שיבלו שפתותיכם מלומר די, הקשה מרן הבעל שם טוב הקדוש זצוק"ל זי"ע, דהרי תבת די אינו כלל ממוצא השפתים, ותירץ דבאמת לכך יבלו השפתים מחמת אמירת די תמיד, ולא ישתמשו במוצא השפתים כלל:**
+**(רשפי אש בליקוטי אגדות אות ר"ג).**
 
 
 **You shall surely tithe the produce of your seed, which the field brings forth every year.** (Ibid. 14:22)
@@ -18103,7 +18103,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/8:1)
 
 
-**כי פתוח תפתח את ידך לו וגו'.**דשמעתי בשם הבעל שם טוב זלה"ה פירוש הפסוק (תהילים י״ז:ט״ו) אני בצדק אחזה פניך, היינו כי כשאדם נותן פרוטה לעני אזי עושה יחוד, דהפרוטה הוא י' וחמשה אצבעות הנותן הרי ה' ופשיטות ידו של הנותן הרי ו' ובנתינתו לחמשה אצבעות של עני הרי ה' אחרונה יד העני, ועל ידי זה גורם המשכת רחמים כי כסדרן הוא רחמים גמורים, וכל זה הוא כשהנותן מתחיל בנתינת הצדקה טרם הפשטת יד העני, אז השם הוא כסדרן וממשיך רחמים לעולם, ולא כן כשהעני מתחיל בפשיטת ידו לבקש, אז אין השם כסדרן, וזהו אני בצדק אחזה פניך, כשאני הוא המתחיל בענין הצדקה, אז אחזה פניך, שאני גורם יחוד בד' אתוון כסדרן והוא פניך, רחמים, אבל כשאשבעה בהקיץ, ר"ל כשהעני מקיץ אותי בפשיטות ידו לתבוע הצדקה, אז תמונתך, שאין זה רק התמונה של ד' אתוון, לא בפנים, וזהו כי פתוח תפתח את ידך לו היינו שאתה תהיה הפותח ויהיה השם כסדרן:
+**כי פתוח תפתח את ידך לו וגו'.** דשמעתי בשם הבעל שם טוב זלה"ה פירוש הפסוק (תהילים י״ז:ט״ו) אני בצדק אחזה פניך, היינו כי כשאדם נותן פרוטה לעני אזי עושה יחוד, דהפרוטה הוא י' וחמשה אצבעות הנותן הרי ה' ופשיטות ידו של הנותן הרי ו' ובנתינתו לחמשה אצבעות של עני הרי ה' אחרונה יד העני, ועל ידי זה גורם המשכת רחמים כי כסדרן הוא רחמים גמורים, וכל זה הוא כשהנותן מתחיל בנתינת הצדקה טרם הפשטת יד העני, אז השם הוא כסדרן וממשיך רחמים לעולם, ולא כן כשהעני מתחיל בפשיטת ידו לבקש, אז אין השם כסדרן, וזהו אני בצדק אחזה פניך, כשאני הוא המתחיל בענין הצדקה, אז אחזה פניך, שאני גורם יחוד בד' אתוון כסדרן והוא פניך, רחמים, אבל כשאשבעה בהקיץ, ר"ל כשהעני מקיץ אותי בפשיטות ידו לתבוע הצדקה, אז תמונתך, שאין זה רק התמונה של ד' אתוון, לא בפנים, וזהו כי פתוח תפתח את ידך לו היינו שאתה תהיה הפותח ויהיה השם כסדרן:
 (מבשר צדק פ' ראה).
 
 
@@ -18223,7 +18223,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/15:1)
 
 
-**כי פתוח תפתח את ידך וגו'**די מחסורו אשר יחסר לו, בשם הבעל שם טוב זי"ע, ר"ת ד'י מ'חסורו א'שר י'חסר ל'ו, הוא עולה בגימטריא פ"ה, וס"ת עולה בגימטריא כת"ב רמז אם אין יכול להושיע לו בפה יתן לו כתב מליצה:
+**כי פתוח תפתח את ידך וגו'** די מחסורו אשר יחסר לו, בשם הבעל שם טוב זי"ע, ר"ת ד'י מ'חסורו א'שר י'חסר ל'ו, הוא עולה בגימטריא פ"ה, וס"ת עולה בגימטריא כת"ב רמז אם אין יכול להושיע לו בפה יתן לו כתב מליצה:
 (כן הוא בס"ס ילקוט משה מצפת).
 
 
@@ -18240,7 +18240,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/16:1)
 
 
-**פסח לה' אלהיך.**מבואר לעיל פ' ואתחנן בהגה ט"ו ע"פ יסוד דברי הבעש"ט הקדוש זי"ע ע"ש.
+**פסח לה' אלהיך.** מבואר לעיל פ' ואתחנן בהגה ט"ו ע"פ יסוד דברי הבעש"ט הקדוש זי"ע ע"ש.
 
 
 ###### Ba'al Shem Tov, Re'eh 17:1
@@ -18248,7 +18248,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Re%27eh/r/17:1)
 
 
-**ושמחת בחגך.**ואמרו רבותינו ז"ל (בפסחים דק"ט ע"א) אין שמחה אלא בבשר, עיין לעיל פ' בראשית בהגה ע"ה מה שהעתקתי בשם הבעל שם טוב:
+**ושמחת בחגך.** ואמרו רבותינו ז"ל (בפסחים דק"ט ע"א) אין שמחה אלא בבשר, עיין לעיל פ' בראשית בהגה ע"ה מה שהעתקתי בשם הבעל שם טוב:
 (מספר תפלה למשה בהקדמה).
 
 
@@ -18281,7 +18281,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/1:1)
 
 
-**שופטים ושוטרים תתן לך בכל שעריך.**פירוש, אהבה ויראה תתן לך בכל שעריך, בכל המחשבה שלך, מלשון (משלי ל״א:כ״ג) נודע בשערים בעלה:
+**שופטים ושוטרים תתן לך בכל שעריך.** פירוש, אהבה ויראה תתן לך בכל שעריך, בכל המחשבה שלך, מלשון (משלי ל״א:כ״ג) נודע בשערים בעלה:
 (לקוטים יקרים די"ח ע"א, אור תורה).
 
 
@@ -18298,7 +18298,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/2:1)
 
 
-**ובאת אל הכהנים הלוים וגו'.**אמר הבעל שם טוב ז"ל, והכהנים הלוים, שכל שפע הבאה הוא בשני בחינות, דהיינו אהבה וצמצום, אהבה, שמחמתה משפיע לעולם התחתון, ובחינת צמצום הוא אותו השפע היורד מעולם עליון לשרות בעולם התחתון:
+**ובאת אל הכהנים הלוים וגו'.** אמר הבעל שם טוב ז"ל, והכהנים הלוים, שכל שפע הבאה הוא בשני בחינות, דהיינו אהבה וצמצום, אהבה, שמחמתה משפיע לעולם התחתון, ובחינת צמצום הוא אותו השפע היורד מעולם עליון לשרות בעולם התחתון:
 (אור תורה פ' שמות ד"ה ויפגשהו, לקוטי אמרים ד"ט ע"ב).
 
 
@@ -18315,7 +18315,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/3:1)
 
 
-**על פי התורה אשר יורוך ועל המשפט אשר יאמרו לך תעשה לא תסור וגו'.**בשם הבעש"ט ז"ל, שהט"ז והש"ך הם הפוסקים האחרונים, ועל כן צריך לראות שלא לעבור על דעתם כי אם להחמיר, אבל לא להקל נגדם, כי אם בצירוף איזה טעם, באופן שגם הם היו מסכימים להקל, כגון בהפסד מרובה וכדומה, אבל מכל מקום גם החיבורים שאחר הט"ז והש"ך ח"ו להרהר עליהם מאחר שנתקבלו, ויש הסכם עליהם, נמשך בהם כוח רוח הקודש:
+**על פי התורה אשר יורוך ועל המשפט אשר יאמרו לך תעשה לא תסור וגו'.** בשם הבעש"ט ז"ל, שהט"ז והש"ך הם הפוסקים האחרונים, ועל כן צריך לראות שלא לעבור על דעתם כי אם להחמיר, אבל לא להקל נגדם, כי אם בצירוף איזה טעם, באופן שגם הם היו מסכימים להקל, כגון בהפסד מרובה וכדומה, אבל מכל מקום גם החיבורים שאחר הט"ז והש"ך ח"ו להרהר עליהם מאחר שנתקבלו, ויש הסכם עליהם, נמשך בהם כוח רוח הקודש:
 (שארית ישראל שם ברמזי סוכות).
 
 
@@ -18391,7 +18391,7 @@ The Baal Shem Tov said that the sage and Tzaddik, the author of the *Noda B’Ye
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/8:1)
 
 
-**שום תשים עליך מלך וגו' מקרב אחיך תשים עליך מלך וגו',**שמעתי ממארי אבא זקיני זלה"ה, כי המלך אשר בישראל הוא הלב של ישראל, וביאר על פי זה את הפסוק (שמואל א ט״ז:ב׳) איך אלך ושמע שאול והרגני, ודקדק אמאי היה ירא דווקא על ההליכה, הלא ההליכה יכול להיות בשתיקה, ויותר היה לו לומר איך אשוב ואחזור, אחרי אשר אמשח אחר למלך ויהרגני שאול, וביאר כי המלך הוא הלב של כלל ישראל, והלב שומע פירוש מבין, וזהו שאמר איך אלך ושמע שאול, פירוש, כי הוא עדיין המלך של ישראל קודם משיחת דוד, ושמע פירושו ויבין, למה אנכי הולך, על מה ולמה, והרגני, אבל על החזרה לא ירא, כי כבר יהיה דוד משוח למלך, ולא יבין שאול ולא ישמע, כי בוודאי יעשה הדבר בהסתר:
+**שום תשים עליך מלך וגו' מקרב אחיך תשים עליך מלך וגו',** שמעתי ממארי אבא זקיני זלה"ה, כי המלך אשר בישראל הוא הלב של ישראל, וביאר על פי זה את הפסוק (שמואל א ט״ז:ב׳) איך אלך ושמע שאול והרגני, ודקדק אמאי היה ירא דווקא על ההליכה, הלא ההליכה יכול להיות בשתיקה, ויותר היה לו לומר איך אשוב ואחזור, אחרי אשר אמשח אחר למלך ויהרגני שאול, וביאר כי המלך הוא הלב של כלל ישראל, והלב שומע פירוש מבין, וזהו שאמר איך אלך ושמע שאול, פירוש, כי הוא עדיין המלך של ישראל קודם משיחת דוד, ושמע פירושו ויבין, למה אנכי הולך, על מה ולמה, והרגני, אבל על החזרה לא ירא, כי כבר יהיה דוד משוח למלך, ולא יבין שאול ולא ישמע, כי בוודאי יעשה הדבר בהסתר:
 (דגל מחנה אפרים פ' ואתחנן).
 
 
@@ -18421,7 +18421,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/10:1)
 
 
-**תמים תהיה עם ה' אלהיך.**איתא בשם הבעל שם טוב הקדוש, תמים, בניקוד הדגש בתי"ו, מורה על נקודת הלב, ר"ל שתהיה תמים עם נקודת הלב:
+**תמים תהיה עם ה' אלהיך.** איתא בשם הבעל שם טוב הקדוש, תמים, בניקוד הדגש בתי"ו, מורה על נקודת הלב, ר"ל שתהיה תמים עם נקודת הלב:
 (דעת משה פ' נח, שופטים, ויחל משה תהלים י"ט וקי"ט)
 
 
@@ -18445,7 +18445,7 @@ footnotes:
 
 **You shall be whole-hearted with the L-rd your G-d.** (Deuteronomy 18:13)
 External fears⁷ that strike a person are meant to awaken him to fear of G-d. What is this like? Like a soldier full of wrath, who is sent by the king to summon a man, and strikes fear and dread in him. Yet, there is no reason to fear this messenger, only to immediately go to the king to placate him. Similarly, external loves are meant to awaken a person to love of G-d. What is this like? Like a messenger of the king who shows gestures of love. A foolish person will delight in and spend time with the messenger, but a wise person will say, “Why should I spend time with the messenger, let me go the root of the king’s love.”
-Thus it is written “You shall be whole-hearted with the L-rd your G-d,” with an oversized letter *tav*.⁸ For the *tav*is distant from the *aleph*. This implies [that one must] uplift all the distant things,⁹ be they love, fear, joy, or physical pleasure, to the *Aluph*; that is, the Master of the World (*Alupho shel Olam*).
+Thus it is written “You shall be whole-hearted with the L-rd your G-d,” with an oversized letter *tav*.⁸ For the *tav* is distant from the *aleph*. This implies [that one must] uplift all the distant things,⁹ be they love, fear, joy, or physical pleasure, to the *Aluph*; that is, the Master of the World (*Alupho shel Olam*).
 *Kesser Shem Tov*, p. 19d
 
 footnotes:
@@ -18459,12 +18459,12 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Shoftim/r/12:1)
 
 
-**תמים תהיה עם ה' אלהיך.**פירוש, אפילו כשתעסוק בתורה שנאמר בה (תהילים י״ט:ח׳) תורת ה' תמימה. וזהו שכתוב תמים תהיה אפילו בעסק התורה, תהיה עם ה' אלהיך, ולא תאמר שהתורה נקראת ממילא תורת ה', רק תשגיח על זה היטב, וזהו ענין שאמרו חכמינו ז"ל במשנה (אבות פרק ג') המהלך בדרך ושונה ומפסיק ממשנתו כו'. דהוי לו לומר ומפסיק ממשנתו, והוה ידעינן דהיה שונה, עוד קשה דאמר מעלה עליו הכתוב ולא מפרש איזה כתוב, ויש לומר דהפירוש הוא שהולך בדרך הישר ואפילו הכי הוא יחידי, שאינו דבוק בהשם יתברך [ממילא אינו מקיים הכתוב תמים תהיה עם ה' אלהיך], ושונה ומפסיק ממשנתו, ר"ל מפסיק עצמו מהשם יתברך מחמת משנתו, דהיינו שבא לו גדלות והתפארות מחמת, משנתו, שסובר שהוא משנתו שלו ואומר מה נאה אילן זה, ועל עצמו אומר כן בלבו כמו שכתוב כי האדם עץ השדה, ואומר על עצמו דהוא אלינא די רבא ותקיף, ומה נאה ניר זה כמו שכתוב (בירמיהו ד׳:ג׳) נירו לכם ניר, פירוש, שאומר שמכין לעצמו חלק לעולם הבא על ידי משנתו, ולכן מעלה עליו הכתוב, פי' כתוב הנ"ל [זה שהוא עובר עליו] שנאמר בו תמים תהיה עם ה' אלהיך, וזהו שאמרו מעלה עליו הכתוב הזה שכולל כל התורה כאילו מתחייב בנפשו:
+**תמים תהיה עם ה' אלהיך.** פירוש, אפילו כשתעסוק בתורה שנאמר בה (תהילים י״ט:ח׳) תורת ה' תמימה. וזהו שכתוב תמים תהיה אפילו בעסק התורה, תהיה עם ה' אלהיך, ולא תאמר שהתורה נקראת ממילא תורת ה', רק תשגיח על זה היטב, וזהו ענין שאמרו חכמינו ז"ל במשנה (אבות פרק ג') המהלך בדרך ושונה ומפסיק ממשנתו כו'. דהוי לו לומר ומפסיק ממשנתו, והוה ידעינן דהיה שונה, עוד קשה דאמר מעלה עליו הכתוב ולא מפרש איזה כתוב, ויש לומר דהפירוש הוא שהולך בדרך הישר ואפילו הכי הוא יחידי, שאינו דבוק בהשם יתברך [ממילא אינו מקיים הכתוב תמים תהיה עם ה' אלהיך], ושונה ומפסיק ממשנתו, ר"ל מפסיק עצמו מהשם יתברך מחמת משנתו, דהיינו שבא לו גדלות והתפארות מחמת, משנתו, שסובר שהוא משנתו שלו ואומר מה נאה אילן זה, ועל עצמו אומר כן בלבו כמו שכתוב כי האדם עץ השדה, ואומר על עצמו דהוא אלינא די רבא ותקיף, ומה נאה ניר זה כמו שכתוב (בירמיהו ד׳:ג׳) נירו לכם ניר, פירוש, שאומר שמכין לעצמו חלק לעולם הבא על ידי משנתו, ולכן מעלה עליו הכתוב, פי' כתוב הנ"ל [זה שהוא עובר עליו] שנאמר בו תמים תהיה עם ה' אלהיך, וזהו שאמרו מעלה עליו הכתוב הזה שכולל כל התורה כאילו מתחייב בנפשו:
 (כתר שם טוב ח"ב דכ"ב ע"ב, לקוטים יקרים די"ז ע"ב).
 
 
 **You shall be pure-hearted with the L-rd your G‑d.**
-That is, even when you study Torah, of which it is said: “The Torah of G‑d is perfect”³ (Psalms 19:8), you must still be “pure-hearted with G‑d.” Do not assume that this happens of itself, since the Torah is called “the Torah of G‑d,”⁴ for you must be quite careful with this. This is as the Sages said in the Mishnah: “One who walks on the road and studies, and is interrupted from his studies,⁵ and says, ‘How lovely is this tree, and how lovely is this field,’ is considered by the verse as if he were guilty of a mortal sin.”⁶ It *should*have stated: “One who walks on the road and is interrupted from his studies,” and we would have known that he was studying. Furthermore, it says “the verse considers it…,” without stating which verse.
+That is, even when you study Torah, of which it is said: “The Torah of G‑d is perfect”³ (Psalms 19:8), you must still be “pure-hearted with G‑d.” Do not assume that this happens of itself, since the Torah is called “the Torah of G‑d,”⁴ for you must be quite careful with this. This is as the Sages said in the Mishnah: “One who walks on the road and studies, and is interrupted from his studies,⁵ and says, ‘How lovely is this tree, and how lovely is this field,’ is considered by the verse as if he were guilty of a mortal sin.”⁶ It *should* have stated: “One who walks on the road and is interrupted from his studies,” and we would have known that he was studying. Furthermore, it says “the verse considers it…,” without stating which verse.
 But perhaps this is speaking of a person who follows the straight way, and is nevertheless alone, in that he is not attached to G‑d. He studies, and is interrupted from his studies – that is, his attachment to G‑d is interrupted from his studies themselves. He becomes proud and haughty due to his studies, and thinks that his knowledge is his own. “How lovely is this tree,” he says, referring to himself, as it is written: “For a man is a tree of the field” (Deuteronomy 20:19). He thinks that he is “a tree that grows and becomes mighty.”⁷ “How lovely is this field,” as it is written: “…break up for yourself a fallow ground…” (Jeremiah 4:3). Meaning, he claims to be preparing himself a portion in the world-to-come through his studies. Thus “the verse considers it” – that is, the verse: “You shall be whole-hearted with the L-rd your G‑d” – considers it as if he were guilty of a mortal sin. For this verse includes the entire Torah.
 *Kesser Shem Tov*, part 2, p. 22b
 
@@ -18504,7 +18504,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/1:1)
 
 
-**כי תצא למלחמה על אויבך ונתנו ה' אלהיך בידך ושבית שביו,**שמעתי ממורי זלה"ה ביאור פסוק כי תצא למלחמה על אויביך וגו' ושבית שביו, כי על ידי טענת היצר הרע עצמו, בזה כובש את היצר הרע, שאם הוא זריז במלאכתו לפתות את האדם בעברה, כדי לעשות שליחות השם יתברך, כמו שכתוב בזוהר (פ' תרומה דקס"ג ע"א) משל הזונה, מזה יקח האדם מוסר לעצמו, שיהיה הוא זריז במלאכתו, שלא לשמוע ליצר הרע, שהוא רצון קונו יתברך שמו וכו', ודפח"ח:
+**כי תצא למלחמה על אויבך ונתנו ה' אלהיך בידך ושבית שביו,** שמעתי ממורי זלה"ה ביאור פסוק כי תצא למלחמה על אויביך וגו' ושבית שביו, כי על ידי טענת היצר הרע עצמו, בזה כובש את היצר הרע, שאם הוא זריז במלאכתו לפתות את האדם בעברה, כדי לעשות שליחות השם יתברך, כמו שכתוב בזוהר (פ' תרומה דקס"ג ע"א) משל הזונה, מזה יקח האדם מוסר לעצמו, שיהיה הוא זריז במלאכתו, שלא לשמוע ליצר הרע, שהוא רצון קונו יתברך שמו וכו', ודפח"ח:
 (תוי"י פ' בחקותי דקכ"ו ע"ד).
 
 
@@ -18521,7 +18521,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/2:1)
 
 
-**וראית בשביה אשת יפת תואר וגו'.**אש"ת ר"ת א'דני ש'פתי ת'פתח (תהילים נ״א:י״ז) כמו ששמעתי מן אא"ז זללה"ה על פסוק וראית בשביה אשת יפת תואר:
+**וראית בשביה אשת יפת תואר וגו'.** אש"ת ר"ת א'דני ש'פתי ת'פתח (תהילים נ״א:י״ז) כמו ששמעתי מן אא"ז זללה"ה על פסוק וראית בשביה אשת יפת תואר:
 (דגל מחנה אפרים פ' בחקותי).
 
 
@@ -18530,7 +18530,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/3:1)
 
 
-**אשת יפת תואר.**אשת ר"ת א'דני ש'פתי ת'פתח, יפת ר"ת פי יגיד תהלתך:
+**אשת יפת תואר.** אשת ר"ת א'דני ש'פתי ת'פתח, יפת ר"ת פי יגיד תהלתך:
 (אוצר החיים ר"פ תצא).
 
 
@@ -18547,7 +18547,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/4:1)
 
 
-**וראית בשביה אשת יפת תואר וגו' ולקחת לך לאשה.**וראית בשביה אשת יפת תואר, זהו גם כן הבטחה, כשיתן ה' בידך את היצר הרע, אז וראית איך שהשכינה שהיא אשת יפת תואר היא בשביה כביכול וחשקת בה לפדותה מן השביה ולקחת לך לאשה:
+**וראית בשביה אשת יפת תואר וגו' ולקחת לך לאשה.** וראית בשביה אשת יפת תואר, זהו גם כן הבטחה, כשיתן ה' בידך את היצר הרע, אז וראית איך שהשכינה שהיא אשת יפת תואר היא בשביה כביכול וחשקת בה לפדותה מן השביה ולקחת לך לאשה:
 (דגל מחנה אפרים פ' תצא)
 
 
@@ -18561,7 +18561,7 @@ This is also a promise. When G‑d gives the evil inclination into your hands, t
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/5:1)
 
 
-**והסירה את שמלת שביה מעליה וגו'.**כבר בארתי בשם אדוני אבי זקיני זללה"ה, כי המחשבות זרות הבאות לאדם [הוא], כי מתאוה הניצוץ הקדוש שבתוך אותיות המחשבה זרה לתיקון, להעלותו לשרשו ולתקנו, וכל המחשבות זרות, בעולמות עליונים, האותיות הם אורות צחות, אלא שירדו למעמקים, ונתלבשו בלבושים צואים, כמו שבירר אא"ז זללה"ה והסירה את שמלת שביה מעליה וכו', שלא ליקח אותם בלבושין המגואלין, רק יראה להסיר ולהפריד מהם הלבושים הצואים, ואז יאירו כשחר אורם:
+**והסירה את שמלת שביה מעליה וגו'.** כבר בארתי בשם אדוני אבי זקיני זללה"ה, כי המחשבות זרות הבאות לאדם [הוא], כי מתאוה הניצוץ הקדוש שבתוך אותיות המחשבה זרה לתיקון, להעלותו לשרשו ולתקנו, וכל המחשבות זרות, בעולמות עליונים, האותיות הם אורות צחות, אלא שירדו למעמקים, ונתלבשו בלבושים צואים, כמו שבירר אא"ז זללה"ה והסירה את שמלת שביה מעליה וכו', שלא ליקח אותם בלבושין המגואלין, רק יראה להסיר ולהפריד מהם הלבושים הצואים, ואז יאירו כשחר אורם:
 (דגל מחנה אפרים פ' ויחי בפסוק שמעון ולוי).
 
 
@@ -18575,7 +18575,7 @@ I already explained in the name of my grandfather [the Baal Shem Tov] that extra
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/6:1)
 
 
-**והיה הבן הבכור לשנואה.**מה שיש בכתוב זה רמז לישראל מבואר לקמן במאמרים לר"ה ויום כיפור אות ט':
+**והיה הבן הבכור לשנואה.** מה שיש בכתוב זה רמז לישראל מבואר לקמן במאמרים לר"ה ויום כיפור אות ט':
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 7:1
@@ -18583,12 +18583,12 @@ I already explained in the name of my grandfather [the Baal Shem Tov] that extra
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/7:1)
 
 
-**וכי יהיה באיש חטא משפט מות וגו'.**שמעתי ממורי פירוש הש"ס (יומא דפ"ו ע"ב) זדונות וכו', וטעם שנקרא חטא, כי כבודו יתברך שמו מלא כל העולם כביכול, גם מקום החטא והתענוג של החוטא נמשך מתענוג העליון וכו', והנה יש מדה הנקרא חמדה, אשר ממנו יתברך מתפשט לכל הברואים אדם ובהמה וחיות ושרצים וכו', כאשר החוש מעיד על זה, ובכל אחד מהחמדה יש הוי"ה אדנ"י, כי החמדה קודם שנפעל הוא הוי"ה, ואחר הפעולה נברא אדנ"י, הרי ח' מן החטא שהם ח' אותיות של שני שמות הנ"ל, ובתוכו יש טוב גנוז בתוכו הרי אות ט' מן חטא, ואות א' מובלע בו הרי חטא:
+**וכי יהיה באיש חטא משפט מות וגו'.** שמעתי ממורי פירוש הש"ס (יומא דפ"ו ע"ב) זדונות וכו', וטעם שנקרא חטא, כי כבודו יתברך שמו מלא כל העולם כביכול, גם מקום החטא והתענוג של החוטא נמשך מתענוג העליון וכו', והנה יש מדה הנקרא חמדה, אשר ממנו יתברך מתפשט לכל הברואים אדם ובהמה וחיות ושרצים וכו', כאשר החוש מעיד על זה, ובכל אחד מהחמדה יש הוי"ה אדנ"י, כי החמדה קודם שנפעל הוא הוי"ה, ואחר הפעולה נברא אדנ"י, הרי ח' מן החטא שהם ח' אותיות של שני שמות הנ"ל, ובתוכו יש טוב גנוז בתוכו הרי אות ט' מן חטא, ואות א' מובלע בו הרי חטא:
 
 
 **If a man commits a sin** (*chet*, חֵטְא) **worthy of death…** (Deuteronomy 21:22)
 Reish Lakish said, “Great is the power of *teshuva*, for a person’s intentional sins become like unintentional sins...” Really? But Reish Lakish also said: “Great is the power of *teshuva*, for a person’s intentional sins become like merits...” There is no contradiction. The first case speaks about *teshuva* out of fear [of punishment], the second speaks about *teshuva* out of love [of G‑d].¹
-G‑d’s glory fills the entire world. Even the existence of sin and the pleasure of the sinner come from the Supernal Pleasure. For there is an attribute called “delight” (*chemdah*), from which G‑d draws upon the entire creation: man, beasts, animals, insects, etc., as we clearly see.² And within every delight are [the Names] Y-H-V-H and Adnut. Before the delight is experienced, it is Y-H-V-H, and after it is experienced, Adnut is created. Now, the letter *ches* from the word *chet*refers to the eight letters of these two Names together, and the letter *tes* in the word refers to the goodness hidden within it. Whereas the letter *aleph* is silent.³ This is *chet*.
+G‑d’s glory fills the entire world. Even the existence of sin and the pleasure of the sinner come from the Supernal Pleasure. For there is an attribute called “delight” (*chemdah*), from which G‑d draws upon the entire creation: man, beasts, animals, insects, etc., as we clearly see.² And within every delight are [the Names] Y-H-V-H and Adnut. Before the delight is experienced, it is Y-H-V-H, and after it is experienced, Adnut is created. Now, the letter *ches* from the word *chet* refers to the eight letters of these two Names together, and the letter *tes* in the word refers to the goodness hidden within it. Whereas the letter *aleph* is silent.³ This is *chet*.
 *Ketones Passim*, p. 35b
 
 footnotes:
@@ -18666,7 +18666,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/11:1)
 
 
-**וכי יהיה באיש חטא משפט מות וגו'.**ראיתי בכתבי הרב החסיד מו"ה יעקב יוסף הכהן בשם אדוני אבי זקיני על פסוק וכי יהיה באיש חטא משפט מות והומת ותלית אותו על עץ לא תלין נבלתו על העץ כי קבור תקברנו ביום ההוא, והקשה הא חטא הוא שוגג, ואיך הוא משפט מות שזה שייך למזיד, וביאר ז"ל כי בחטא של הוצאת ז"ל, אף על פי שהוא שוגג, הוא משפט מות, כי בפעם ראשון מסלק הסטרא אחרא ר"ל ממנו הנפש שלו, ופעם ב' הרוח, ובפעם ג' הנשמה, שמסבב אותו לקליפות שלא יקבל מוסר, הגורם למיתה ר"ל, וזהו שאמר הכתוב וכי יהיה באיש חטא, היינו שוגג כזה שיהיה משפט מות אף שהוא שוגג, והיינו טומאת קרי ר"ל, ותלית אותו על עץ, היינו אף אם תתלה אותו על עץ חיים, לומר לו תוכחת מוסר לא יקבל שום מוסר, לכן לא תלין נבלו על העץ כי אם קבור תקברנו ביום ההוא, כשיזדמן שיהיה בבחינת יום, היינו טהור יומא (ברכות ד"ב ע"א) לזכך את נפשו אז תקברנו, להפריד הפסולת מעליו ודפח"ח וכו', וביאור הפסוק כי יהיה וכו', שמעתי בעצמי מפי אדוני אבי זקיני זללה"ה:
+**וכי יהיה באיש חטא משפט מות וגו'.** ראיתי בכתבי הרב החסיד מו"ה יעקב יוסף הכהן בשם אדוני אבי זקיני על פסוק וכי יהיה באיש חטא משפט מות והומת ותלית אותו על עץ לא תלין נבלתו על העץ כי קבור תקברנו ביום ההוא, והקשה הא חטא הוא שוגג, ואיך הוא משפט מות שזה שייך למזיד, וביאר ז"ל כי בחטא של הוצאת ז"ל, אף על פי שהוא שוגג, הוא משפט מות, כי בפעם ראשון מסלק הסטרא אחרא ר"ל ממנו הנפש שלו, ופעם ב' הרוח, ובפעם ג' הנשמה, שמסבב אותו לקליפות שלא יקבל מוסר, הגורם למיתה ר"ל, וזהו שאמר הכתוב וכי יהיה באיש חטא, היינו שוגג כזה שיהיה משפט מות אף שהוא שוגג, והיינו טומאת קרי ר"ל, ותלית אותו על עץ, היינו אף אם תתלה אותו על עץ חיים, לומר לו תוכחת מוסר לא יקבל שום מוסר, לכן לא תלין נבלו על העץ כי אם קבור תקברנו ביום ההוא, כשיזדמן שיהיה בבחינת יום, היינו טהור יומא (ברכות ד"ב ע"א) לזכך את נפשו אז תקברנו, להפריד הפסולת מעליו ודפח"ח וכו', וביאור הפסוק כי יהיה וכו', שמעתי בעצמי מפי אדוני אבי זקיני זללה"ה:
 (דמ"א פ' עקב ד"ה עוד ירמוז והיה עקב)
 
 
@@ -18715,7 +18715,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/15:1)
 
 
-**לא תלין נבל(ת)ו על העץ כי קבור תקברנו ביום ההוא וגו',**ראה זאת העתקתי מכתבי קודש אדומו"ר הרב המגיד מקאזניץ זצ"ל זי"ע, והוא מועתק מהבעל שם טוב זצללה"ה זכותו יגן עלינו, וזה לשונו הזהב:
+**לא תלין נבל(ת)ו על העץ כי קבור תקברנו ביום ההוא וגו',** ראה זאת העתקתי מכתבי קודש אדומו"ר הרב המגיד מקאזניץ זצ"ל זי"ע, והוא מועתק מהבעל שם טוב זצללה"ה זכותו יגן עלינו, וזה לשונו הזהב:
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 15:2
@@ -18742,7 +18742,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/16:1)
 
 
-**כי יקרא קן צפור לפניך וגו', שלח תשלח את האם וגו',**מבואר לקמן במאמרי ר"ה ויו"כ אות זיי"ן ע"ש:
+**כי יקרא קן צפור לפניך וגו', שלח תשלח את האם וגו',** מבואר לקמן במאמרי ר"ה ויו"כ אות זיי"ן ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 17:1
@@ -18750,7 +18750,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/17:1)
 
 
-**והיה מחניך קדוש.**מה שזה קאי על כל אברי הגוף מבואר לעיל פ' בראשית בהגה ט', בפ' לך אות מ"א, ובפ' וישלח בסוף הגה ג' ע"ש:
+**והיה מחניך קדוש.** מה שזה קאי על כל אברי הגוף מבואר לעיל פ' בראשית בהגה ט', בפ' לך אות מ"א, ובפ' וישלח בסוף הגה ג' ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 18:1
@@ -18758,7 +18758,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/18:1)
 
 
-**כי תדור נדר לה' אלהיך לא תאחר לשלמו.**מבואר לעיל בפ' מטות אות ב' שזהו הבטחה שמבטיח הכתוב שלא תאחר לשלמו, כשיהיה הנדר לשם ה' אלהיך, ע"ש:
+**כי תדור נדר לה' אלהיך לא תאחר לשלמו.** מבואר לעיל בפ' מטות אות ב' שזהו הבטחה שמבטיח הכתוב שלא תאחר לשלמו, כשיהיה הנדר לשם ה' אלהיך, ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 19:1
@@ -18766,7 +18766,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/19:1)
 
 
-**כי יקח איש אשה ובעלה וגו'.**אומרים בשם הרב הקדוש והטהור הבעש"ט נבג"מ זי"ע, הטעם למה בשעת שידוכין שוברין כלי חרס, ובשעת נישואין כלי זכוכית, כי אי אפשר לקרוע התנאים כשם שכלי חרס אחר שנשבר אין לו תקנה, אך אחר הנישואין יכול לפוטרה על ידי גט, דוגמת כלי זכוכית שאף על פי שנשבר יש לו תקנה:
+**כי יקח איש אשה ובעלה וגו'.** אומרים בשם הרב הקדוש והטהור הבעש"ט נבג"מ זי"ע, הטעם למה בשעת שידוכין שוברין כלי חרס, ובשעת נישואין כלי זכוכית, כי אי אפשר לקרוע התנאים כשם שכלי חרס אחר שנשבר אין לו תקנה, אך אחר הנישואין יכול לפוטרה על ידי גט, דוגמת כלי זכוכית שאף על פי שנשבר יש לו תקנה:
 (תולדות אהרן בליקוטים).
 
 
@@ -18802,7 +18802,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/23:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/23:1)
 
 
-**ושלחה ידה והחזיקה במבושיו וגו'.**מה שיש בכתוב זה רמז נפלא לתיקון פגם ברית קודש על ידי נתינת צדקה ובכייה בדמעות מבואר לקמן במאמרי ר"ה ויו"כ אות כ"ג ע"ש:
+**ושלחה ידה והחזיקה במבושיו וגו'.** מה שיש בכתוב זה רמז נפלא לתיקון פגם ברית קודש על ידי נתינת צדקה ובכייה בדמעות מבואר לקמן במאמרי ר"ה ויו"כ אות כ"ג ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Teitzei 24:1
@@ -18810,7 +18810,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/24:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Teitzei/r/24:1)
 
 
-**תמחה את זכר עמלק וגו'.**איתא בכתבי קודש של מרן ר"י בעש"ט הקדוש זצוקללה"ה זי"ע וז"ל, עיקר מחיית עמלק הוא כי מתחלה צריכין למחות שר של מעלה שנקרא גס רוח, כמו שהובא בזוהר הקדוש בכמה דוכתי, וביוצר דקדושה דפ' זכור ע"ש, ואחר כך נמחה עמלק דלמטה:
+**תמחה את זכר עמלק וגו'.** איתא בכתבי קודש של מרן ר"י בעש"ט הקדוש זצוקללה"ה זי"ע וז"ל, עיקר מחיית עמלק הוא כי מתחלה צריכין למחות שר של מעלה שנקרא גס רוח, כמו שהובא בזוהר הקדוש בכמה דוכתי, וביוצר דקדושה דפ' זכור ע"ש, ואחר כך נמחה עמלק דלמטה:
 (כבוד התורה פ' בשלח).
 
 
@@ -18833,7 +18833,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/1:1)
 
 
-**והיה כי תבא אל הארץ וגו' ולקחת מראשית כל פרי האדמה וגו',**לשון מרן אלוקי, סוד ביכורים חזרת אורות נוקבא לכהן שהוא חסד, כדי שלא יינקו החיצונים ממנה, וביאור דברי מרן, על מה דתנינן (כתובות דק"ה ע"ב) כל המביא דורון לתלמיד חכם כאילו הקריב ביכורים, מה נשתנו ביכורים דווקא מכל מתנות כהונה, וביאור ענין זה, כי כל פעל ה' למענהו, שהכל ברא לכבודו לברר ניצוצי טהרה שנתפזרו בכל הדברים, וכנסת ישראל עולות עם כל הבירורין, ונעשית מנחה חדשה לה', כטעם קב חדש וקב ישן, ידוע ליודעין, ואיש הדבוק באלהיו, עושה ייחוד שמו בכל דבר שרואה ושומע ומריח וממשש ועל ידי זה אתקשטת השכינה בקישוטין דלא הוו (לשון זוה"ק משפטים דצ"ה ע"א) ויתפרדו כל פועלי און, ונמתק הרע ונתברר הטוב, ורומז בתחתון ועושה בעליון יחוד נורא:
+**והיה כי תבא אל הארץ וגו' ולקחת מראשית כל פרי האדמה וגו',** לשון מרן אלוקי, סוד ביכורים חזרת אורות נוקבא לכהן שהוא חסד, כדי שלא יינקו החיצונים ממנה, וביאור דברי מרן, על מה דתנינן (כתובות דק"ה ע"ב) כל המביא דורון לתלמיד חכם כאילו הקריב ביכורים, מה נשתנו ביכורים דווקא מכל מתנות כהונה, וביאור ענין זה, כי כל פעל ה' למענהו, שהכל ברא לכבודו לברר ניצוצי טהרה שנתפזרו בכל הדברים, וכנסת ישראל עולות עם כל הבירורין, ונעשית מנחה חדשה לה', כטעם קב חדש וקב ישן, ידוע ליודעין, ואיש הדבוק באלהיו, עושה ייחוד שמו בכל דבר שרואה ושומע ומריח וממשש ועל ידי זה אתקשטת השכינה בקישוטין דלא הוו (לשון זוה"ק משפטים דצ"ה ע"א) ויתפרדו כל פועלי און, ונמתק הרע ונתברר הטוב, ורומז בתחתון ועושה בעליון יחוד נורא:
 
 
 **And it shall be, when you come into the land that the L‑rd you G‑d is giving you for an inheritance, and you possess it and settle it, you shall take the first of all the fruit of the ground, produced by the land that L‑rd your G‑d is giving you. And you shall place it in a basket, and go to the site that G‑d will choose as the place associated with His Name.** (Deuteronomy 26:2)
@@ -18877,7 +18877,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/2:1)
 
 
-**ושמת בטנא.**אמר אדוני אבי זקיני זללה"ה על פסוק ושמת בטנא, טנא הוא ר"ת ט'עמים נ'קודות א'תוון, (והוא על דרך אמרם ז"ל (ברכות דל"ד ע"ב) אם שגורה תפלתי בפי וכו'):
+**ושמת בטנא.** אמר אדוני אבי זקיני זללה"ה על פסוק ושמת בטנא, טנא הוא ר"ת ט'עמים נ'קודות א'תוון, (והוא על דרך אמרם ז"ל (ברכות דל"ד ע"ב) אם שגורה תפלתי בפי וכו'):
 (דמ"א פ' תבא ד"ה ברוך).
 
 
@@ -18886,7 +18886,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/3:1)
 
 
-**היום הזה ה' אלהיך מצוך וגו'.**פירש"י בכל יום ויום יהיו בעיניך כחדשים וכו', מבואר לעיל בפ' לך בהגה מ"א ע"ש:
+**היום הזה ה' אלהיך מצוך וגו'.** פירש"י בכל יום ויום יהיו בעיניך כחדשים וכו', מבואר לעיל בפ' לך בהגה מ"א ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Tavo 4:1
@@ -18894,7 +18894,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/4:1)
 
 
-**את ה' האמרת וגו' וה' האמירך וגו'.**פירש"י שהוא לשון תפארת ע"ש, כתיב (ישעיהו מ״ט:ג׳) ישראל אשר בך אתפאר, וכתיב (איכה ב') תפארת ישראל, ואמר אלוקיי רב ב"ש, שהקדוש ברוך הוא אינו יכול להתפאר, כי מי יוכל להבין עצמותו, לכן מתפאר עצמו בבניו, כמו שמתפאר עצמו האב בבניו, כן היה האהבה להאציל בני ישראל, כדי לקבל מהם התפארת, נמצא התענוג נתגלה בזה ההתפארות:
+**את ה' האמרת וגו' וה' האמירך וגו'.** פירש"י שהוא לשון תפארת ע"ש, כתיב (ישעיהו מ״ט:ג׳) ישראל אשר בך אתפאר, וכתיב (איכה ב') תפארת ישראל, ואמר אלוקיי רב ב"ש, שהקדוש ברוך הוא אינו יכול להתפאר, כי מי יוכל להבין עצמותו, לכן מתפאר עצמו בבניו, כמו שמתפאר עצמו האב בבניו, כן היה האהבה להאציל בני ישראל, כדי לקבל מהם התפארת, נמצא התענוג נתגלה בזה ההתפארות:
 (כתבי קודש דכ"ד ע"ג).
 
 
@@ -18908,7 +18908,7 @@ It is written: “Israel, in whom I will be glorified.” (Isaiah 49:3), and “
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/5:1)
 
 
-**יככה ה' בשגעון וגו' והיית משוגע וגו'.**מה שכתב בזה בסוף ס' בן פורת יוסף ודפח"ח, מבואר לעיל בפ' תשא בהגה י"ט ע"ש:
+**יככה ה' בשגעון וגו' והיית משוגע וגו'.** מה שכתב בזה בסוף ס' בן פורת יוסף ודפח"ח, מבואר לעיל בפ' תשא בהגה י"ט ע"ש:
 
 
 ###### Ba'al Shem Tov, Ki Tavo 6:1
@@ -18916,7 +18916,7 @@ It is written: “Israel, in whom I will be glorified.” (Isaiah 49:3), and “
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/6:1)
 
 
-**תחת אשר לא עבדת וגו' בשמחה ובטוב לבב וגו'.**שמעתי ממורי זלה"ה בשם הבעל שם טוב זלה"ה, כשראשי הדור הם בשמחה, הוא מעורר שמחה לכל העולם:
+**תחת אשר לא עבדת וגו' בשמחה ובטוב לבב וגו'.** שמעתי ממורי זלה"ה בשם הבעל שם טוב זלה"ה, כשראשי הדור הם בשמחה, הוא מעורר שמחה לכל העולם:
 (דברת שלמה פ' שמיני).
 
 
@@ -18943,7 +18943,7 @@ It is very bad to cry, for you must serve G‑d with joy. However, if you cry ou
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/8:1)
 
 
-**גם כל חלי וכל מכה אשר לא כתוב בספר וגו'.**שמעתי ממורי פירוש הכתוב כל מכה אשר לא כתובה בתורה זו מיתת ת"ח [כך הלשון במדרש], וביאר על פי משל, שהיו למלך שרים ועבדים, ופעם אחד חטאו למלך אחד מהשרים ואחד מעבדיו, וציוה להכות להשר דרך כבוד, ולעבד שלא בכבוד, לימים שמע המלך שזה השר מתגאה בזה שנלקה דרך כבוד, ואמר להעבד שאני חשוב ממך, אז ציוה המלך להלקותו כמו לעבד, ובזה יובן, דנודע כי על ידי הכאתו בשפתיו במוסר ותוכחה, נקרא מוסר אל המדה רעה של התלמיד חכם, שמצאו בהם הגאוה, וזהו שכתוב מכה אשר לא כתובה בתורה, שיהיה ההכאה בלא פסוקי תורה רק יאמר לו מפורש, דאם לא כן, אלא יאמר לו דרך כבוד, להלביש המוסר בפסוקי התורה והלכותיו, אם כן יהיה זה סיבה להתגאות יותר, לכך מכה אשר לא כתובה זו מיתת ת"ח, שיורד ממדרגתו שזה נקרא לו מיתה, וזהו על ידי מכה אשר לא כתובה בתורה ודפח"ח: (תוי"י פ' קדושים דק"ה ע"ב, ודק"ו ע"ג, וסו"פ פינחס דקע"ב ע"א),
+**גם כל חלי וכל מכה אשר לא כתוב בספר וגו'.** שמעתי ממורי פירוש הכתוב כל מכה אשר לא כתובה בתורה זו מיתת ת"ח [כך הלשון במדרש], וביאר על פי משל, שהיו למלך שרים ועבדים, ופעם אחד חטאו למלך אחד מהשרים ואחד מעבדיו, וציוה להכות להשר דרך כבוד, ולעבד שלא בכבוד, לימים שמע המלך שזה השר מתגאה בזה שנלקה דרך כבוד, ואמר להעבד שאני חשוב ממך, אז ציוה המלך להלקותו כמו לעבד, ובזה יובן, דנודע כי על ידי הכאתו בשפתיו במוסר ותוכחה, נקרא מוסר אל המדה רעה של התלמיד חכם, שמצאו בהם הגאוה, וזהו שכתוב מכה אשר לא כתובה בתורה, שיהיה ההכאה בלא פסוקי תורה רק יאמר לו מפורש, דאם לא כן, אלא יאמר לו דרך כבוד, להלביש המוסר בפסוקי התורה והלכותיו, אם כן יהיה זה סיבה להתגאות יותר, לכך מכה אשר לא כתובה זו מיתת ת"ח, שיורד ממדרגתו שזה נקרא לו מיתה, וזהו על ידי מכה אשר לא כתובה בתורה ודפח"ח: (תוי"י פ' קדושים דק"ה ע"ב, ודק"ו ע"ג, וסו"פ פינחס דקע"ב ע"א),
 
 
 ###### Ba'al Shem Tov, Ki Tavo 9:1
@@ -18951,7 +18951,7 @@ It is very bad to cry, for you must serve G‑d with joy. However, if you cry ou
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/9:1)
 
 
-**והיו חייך תלויים לך מנגד וגו'.**שמעתי אומרים בשם הישיש וחסיד הריב"ש ז"ל, על פסוק והיו חייך תלויים לך מנגד ופחדת לילה ויומם ולא תאמין בחייך, כי לעולם צריך האדם שימצא בעבודתו להשם יתברך איזה חסרון, או שימצא איזה פנייה, אפילו דקה מן הדקה מאוד, או שלא עשה כתיקונו באהבה ויראה כדקא יאות, ואז כשעובד אחר כך את השם יתברך, במצוה הזאת, יהיה נזהר שיעשה אותה ביראה ואהבה, יותר ממה שעשה בתחלה, ושלא ימצא אפילו פנייה דקה בעבודתו להשם יתברך שמו, ואחר כך יחפש יותר וימצא עוד איזה חסרון אפילו בעבודה זו, כי יכיר גדולתו יתברך שמו יותר, ויבין, שהאהבה והיראה הזו, עדיין לא יצא בה ידי חובתו, כי צריך עוד ליראה יתירה, ואז יכיר גדולת הבורא יותר, ויבין שגם היראה והאהבה הזו לא היתה כדבעי, וימצא גם בעבודה זו איזה פנייה דקה יותר, שלא היה מבין בתחלה על פנייה זו וכעת יבין יותר, וידקדק בעצמו שיעשה בזהירות יתירה, שתהיה זכה וברורה מכל סיג, ונמצא שעל ידי זה ילך ממעלה למעלה כל ימי חייו, כי על ידי זה שימצא בכל פעם חסרון בעבודתו, יהיה נזהר אחר כך שיעשה המצוה בכל פעם יותר בזהירות מבתחלה, מה שאין כן אם האדם סובר בדעתו שיוצא ידי חובתו בעבודתו, ושלא נמצא שום חסרון בה, אפשר הדבר שאינו עובד כלל עבודת השם יתברך רק שהוא מלא פניות ושטות, וסובר בדעתו שעובד עבודה זכה, כי כן דרך היצר הרע, שמסמא את עיני האדם, ומראה לו שעובד כראוי ונכון, ובאמת עדיין לא התחיל מימיו לעשות שום דבר מצוה לשמו יתברך באמת, רק כולו מזוייף מתוכו, והגם שעובד בלי פנייה רק לשמו יתברך, מכל מקום כשאינו מוצא חסרון בעבודתו להשם יתברך, אינו יודע להלוך לעבודה יותר גדולה ויתירה:
+**והיו חייך תלויים לך מנגד וגו'.** שמעתי אומרים בשם הישיש וחסיד הריב"ש ז"ל, על פסוק והיו חייך תלויים לך מנגד ופחדת לילה ויומם ולא תאמין בחייך, כי לעולם צריך האדם שימצא בעבודתו להשם יתברך איזה חסרון, או שימצא איזה פנייה, אפילו דקה מן הדקה מאוד, או שלא עשה כתיקונו באהבה ויראה כדקא יאות, ואז כשעובד אחר כך את השם יתברך, במצוה הזאת, יהיה נזהר שיעשה אותה ביראה ואהבה, יותר ממה שעשה בתחלה, ושלא ימצא אפילו פנייה דקה בעבודתו להשם יתברך שמו, ואחר כך יחפש יותר וימצא עוד איזה חסרון אפילו בעבודה זו, כי יכיר גדולתו יתברך שמו יותר, ויבין, שהאהבה והיראה הזו, עדיין לא יצא בה ידי חובתו, כי צריך עוד ליראה יתירה, ואז יכיר גדולת הבורא יותר, ויבין שגם היראה והאהבה הזו לא היתה כדבעי, וימצא גם בעבודה זו איזה פנייה דקה יותר, שלא היה מבין בתחלה על פנייה זו וכעת יבין יותר, וידקדק בעצמו שיעשה בזהירות יתירה, שתהיה זכה וברורה מכל סיג, ונמצא שעל ידי זה ילך ממעלה למעלה כל ימי חייו, כי על ידי זה שימצא בכל פעם חסרון בעבודתו, יהיה נזהר אחר כך שיעשה המצוה בכל פעם יותר בזהירות מבתחלה, מה שאין כן אם האדם סובר בדעתו שיוצא ידי חובתו בעבודתו, ושלא נמצא שום חסרון בה, אפשר הדבר שאינו עובד כלל עבודת השם יתברך רק שהוא מלא פניות ושטות, וסובר בדעתו שעובד עבודה זכה, כי כן דרך היצר הרע, שמסמא את עיני האדם, ומראה לו שעובד כראוי ונכון, ובאמת עדיין לא התחיל מימיו לעשות שום דבר מצוה לשמו יתברך באמת, רק כולו מזוייף מתוכו, והגם שעובד בלי פנייה רק לשמו יתברך, מכל מקום כשאינו מוצא חסרון בעבודתו להשם יתברך, אינו יודע להלוך לעבודה יותר גדולה ויתירה:
 
 
 **And your life will hang in doubt before you; and you will fear night and day, and not believe in your life.** (Deuteronomy 28:66)
@@ -18970,7 +18970,7 @@ It comes out that you will continually ascend your entire life. For by finding m
 
 The fundamental principle is that it is impossible to remain on one level, for “the living creatures ran and returned” (Ezekiel 1:14). If a person can not attain a higher level, then perforce, he must fall from the one he is on. It is impossible to remain on one level; either he goes up, or he goes down.
 This is the meaning of: “Your life will hang in doubt before you.” Your life – that is, your vitality, which is your fear and love of G‑d – will hang before you as if you have not yet deserved it, as if you do not have it. “And you will fear night and day, and not believe in your life” – that is, you will not believe that you have this life; for you should always think that you have not yet attained it. For instance, who is greater than Rav Abahu, who beheld thirteen rivers of pure balsam oil before his death,¹ yet declared: “And I said I labored in vain”² (Isaiah 49:4). For he thought that he had never fulfilled his obligation to G‑d, as it says: “Behold, the heavens are not pure in His eyes” and “He charges His angels with folly…” (Job 15:15 and 4:18).
-*Amtachto Benyamin on Ecclesiastes*4:13
+*Amtachto Benyamin on Ecclesiastes* 4:13
 
 footnotes:
 ¹ A metaphor for thirteen channels of Divine Illumination that he would receive after his death. See Midrash Rabbah, Bereishis 62:2; Shemos 52:3; Midrash Tanchuma, Bereishis 49.
@@ -18988,7 +18988,7 @@ footnotes:
 
 When the skins are first returned to the wine to make it ferment,³ the mixture is very thick, for all the dregs rise to the top. After a while, the wine is strained and poured into another barrel, where it is left for several days. Then, a much finer residue sinks to the bottom. It is strained again and poured into another barrel, and after several days, even finer sediment settles on the bottom. This is done several times, until only a trace remains stuck to the bottom of the barrel.
 So too, in serving G‑d. Before a person contemplates serving G‑d purely, it is as though he pours out unstrained wine. He does sins and mitzvos unintentionally, by accident. When he sets his mind to serve G‑d pure-heartedly, he separates himself from the “dregs”; that is, his inner dross.⁴ He goes in the straight way for a while, until when he examines himself again, he discovers even finer and more subtle ulterior motives. He separates himself from these and purifies himself again. Then, he follows a higher path than before. Yet, when he contemplates his deeds again, he will still find ulterior motives and dross – things that he does for himself, though much subtler, such as serving G‑d to receive the reward of the world-to-come. For the evil inclination does not let a person go so easily, to service G‑d in purity and clarity. And as much as a person runs away from it, it follows him ever more subtly.
-*Ibid. on Ecclesiastes*2:11
+*Ibid. on Ecclesiastes* 2:11
 
 footnotes:
 ³ In the wine making process, after the grapes have been crushed and the liquid drained off, the skins are returned to the mixture to aid in the fermenting process.
@@ -19000,7 +19000,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ki%20Tavo/r/11:1)
 
 
-**והתמכרתם שם לאיביך לעבדים ולשפחות ואין קנה.**מרן הקדוש הריב"ש טוב, קודם פטירת נשמתו אמר (תהילים ל״ו:י״ב) אל תבואני רגל גאוה ואמר והתמכרתם שם בלבך, לאיביך, שאתה תחשוב בכל עת בלב נשבר, ותחשוד אותך שאתה נמסר ומכור לאויביך ליצר הרע, לעבדים ולשפחות, כי כל מעשיך לקבל פרס בבחינת עבד ושפחה, כל זה תחשוב בלבך, כי והתמכרתם כתיב ולא כתיב ונמכרתם, בלבבכון תחשבון דאתון זבינין, ואז ואין קונה כתיב, לית מאן דיכול לשלטאה עלייכו, עיין זוהר חדש:
+**והתמכרתם שם לאיביך לעבדים ולשפחות ואין קנה.** מרן הקדוש הריב"ש טוב, קודם פטירת נשמתו אמר (תהילים ל״ו:י״ב) אל תבואני רגל גאוה ואמר והתמכרתם שם בלבך, לאיביך, שאתה תחשוב בכל עת בלב נשבר, ותחשוד אותך שאתה נמסר ומכור לאויביך ליצר הרע, לעבדים ולשפחות, כי כל מעשיך לקבל פרס בבחינת עבד ושפחה, כל זה תחשוב בלבך, כי והתמכרתם כתיב ולא כתיב ונמכרתם, בלבבכון תחשבון דאתון זבינין, ואז ואין קונה כתיב, לית מאן דיכול לשלטאה עלייכו, עיין זוהר חדש:
 
 
 **You shall sell yourselves there to your enemies as slaves and maids, but no one shall buy you.** (ibid. 28:68)
@@ -19046,7 +19046,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/1:1)
 
 
-**אתם נצבים וגו' פן יש בכם וגו' פורה ראש ולענה.**דע שזה ברור, בכל עת שיעבור על מחשבת אדם ענין מר ורע בסתירות אמונה באותו רגע דנין אותו דיני נפשות, או לאו או לאחד מבניו, ולכן יתחזק עצמו מאוד לבטל מחשבות רעות אלו, ויקשור נפשו באמונת אלהי עולם באמונה פשוטה, להאמין ולידע דלית אתר פנוי מיניה, וכמו שהורנו מרן אלוקיי הבעל שם טוב וכל הצדיקים, והוא המחיה את הכל ומהווה את הכל ומשגיח על הכל ודן את הכל, על כל תנועה ותנועה ועל כל דיבור ודיבור, ויעשה כל שעה תשובה בשמחה ובלב טוב לעבוד את בוראו, ובכל בוקר ימסור מודעה שאם ח"ו יסיתנו השטן ויעלה על לבו איזה מחשבה נגד רצון הבורא, יהיה בטל ומבוטל, כי הוא הבל וריק אין בו ממש, במחשבות ושטות העוברין מצד היצר, על חסרי הדעת, ויבטל אותם בכל לבו באמת:
+**אתם נצבים וגו' פן יש בכם וגו' פורה ראש ולענה.** דע שזה ברור, בכל עת שיעבור על מחשבת אדם ענין מר ורע בסתירות אמונה באותו רגע דנין אותו דיני נפשות, או לאו או לאחד מבניו, ולכן יתחזק עצמו מאוד לבטל מחשבות רעות אלו, ויקשור נפשו באמונת אלהי עולם באמונה פשוטה, להאמין ולידע דלית אתר פנוי מיניה, וכמו שהורנו מרן אלוקיי הבעל שם טוב וכל הצדיקים, והוא המחיה את הכל ומהווה את הכל ומשגיח על הכל ודן את הכל, על כל תנועה ותנועה ועל כל דיבור ודיבור, ויעשה כל שעה תשובה בשמחה ובלב טוב לעבוד את בוראו, ובכל בוקר ימסור מודעה שאם ח"ו יסיתנו השטן ויעלה על לבו איזה מחשבה נגד רצון הבורא, יהיה בטל ומבוטל, כי הוא הבל וריק אין בו ממש, במחשבות ושטות העוברין מצד היצר, על חסרי הדעת, ויבטל אותם בכל לבו באמת:
 (אוצר החיים סו"פ שלח דק"ו ע"א).
 
 
@@ -19063,7 +19063,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/2:1)
 
 
-**והתברך בלבבו לאמר שלום יהיה לי כי בשרירות לבי אלך וגו',**שמעתי ממורי בענין משל שהיה למלך שלשה אוהבים, ודברו עליהם שאינם אוהבים, וציוה להם שיזונו ויפרנסו כל אחד כלב מחצר המלך, אחד היה חכם ועשה עטרה למלך מהוצאה שהיה ראוי להוציא על פרנסת הכלב, ב' פירנס וזן בדוחק את הכלב שלא ימות, ג' השגיח לזונו בריווח, ועבור זה גירה המלך את הכלב בו, מה שאין כן לזה שעשה עטרה וכו' ודפח"ח:
+**והתברך בלבבו לאמר שלום יהיה לי כי בשרירות לבי אלך וגו',** שמעתי ממורי בענין משל שהיה למלך שלשה אוהבים, ודברו עליהם שאינם אוהבים, וציוה להם שיזונו ויפרנסו כל אחד כלב מחצר המלך, אחד היה חכם ועשה עטרה למלך מהוצאה שהיה ראוי להוציא על פרנסת הכלב, ב' פירנס וזן בדוחק את הכלב שלא ימות, ג' השגיח לזונו בריווח, ועבור זה גירה המלך את הכלב בו, מה שאין כן לזה שעשה עטרה וכו' ודפח"ח:
 (בן פורת יוסף בסופו דקכ"ו ע"ד).
 
 
@@ -19082,7 +19082,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/3:1)
 
 
-**והיה כי יבואו עליך כל הדברים האלה הברכה והקללה וגו',**פירש הבעל שם טוב על פסוק כי יבואו עליך הברכה והקללה, על דרך משל התנשאות לאיש משכיל לצער יחשב מחמת בושה כו':
+**והיה כי יבואו עליך כל הדברים האלה הברכה והקללה וגו',** פירש הבעל שם טוב על פסוק כי יבואו עליך הברכה והקללה, על דרך משל התנשאות לאיש משכיל לצער יחשב מחמת בושה כו':
 (דרש טוב דמ"ג ע"ג בשם אהבת שלום)
 
 
@@ -19091,7 +19091,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/4:1)
 
 
-**ושבת עד ה' אלהיך וגו'.**שמעתי מאא"ז זללה"ה, כמו אדם שמביא הנר למקום החושך, שהחושך הולך לגמרי ואינו ניכר כלל, כך כשחוזר בתשובה אף שהיה בתחלה מקום חושך, כשמאיר אור התורה אז החושך הולך לגמרי:
+**ושבת עד ה' אלהיך וגו'.** שמעתי מאא"ז זללה"ה, כמו אדם שמביא הנר למקום החושך, שהחושך הולך לגמרי ואינו ניכר כלל, כך כשחוזר בתשובה אף שהיה בתחלה מקום חושך, כשמאיר אור התורה אז החושך הולך לגמרי:
 (דגל מחנה אפרים בליקוטים לפ' נצבים)
 
 
@@ -19123,7 +19123,7 @@ A person may carry with him sins from a first or second lifetime. But when he pr
 
 **And you will then return to the L‑rd your G‑d, and you will heed His voice, according to all that I command you today. You and your children [will repent] will all of your heart and with all of your soul.**
 In the place where the *ba’al teshuva* stands, complete Tzaddikim cannot stand.³
-The greatness of the *ba’al teshuva*lies in his familiarity with the heat and passion of sin, for when he does *teshuva* and applies himself to Torah study and mitzvos, he does so with great enthusiasm and passion. He remembers well the fervor, which is not the case of the Tzaddik, who has never experienced this in his life.
+The greatness of the *ba’al teshuva* lies in his familiarity with the heat and passion of sin, for when he does *teshuva* and applies himself to Torah study and mitzvos, he does so with great enthusiasm and passion. He remembers well the fervor, which is not the case of the Tzaddik, who has never experienced this in his life.
 
 footnotes:
 ³ Berachos 34b.
@@ -19165,7 +19165,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/8:1)
 
 
-**ושב וקבצך מכל העמים וגו'.**מאמר הבעל שם טוב נשמתו בגנזי מרומים, שצריך כל אחד מישראל לתקן ולהכין חלק קומת משיח השייך לנשמתו, כנודע שאדם הוא ר"ת א'דם ד'וד מ'שיח, שקומתו של אדם הראשון היה מסוף העולם ועד סופו (חגיגה די"ב ע"א), שהיו כלולין בקומת אדם הראשון כל הנשמות של ישראל, ואחר כך על ידי החטא נתמעטה קומתו, וכמו כן יהיה משיח קומה שלימה מכל נשמות ישראל, כלולא מס' ריבוא, כמו שהיה קודם החטא של אדם הראשון, על כן צריך כל אחד מישראל, להכין חלק בחינת משיח השייך לחלק נשמתו, עד שיתוקן ותתכונן כל הקומה, ויהיה יחוד כללי בתמידייות במהרה בימינו:
+**ושב וקבצך מכל העמים וגו'.** מאמר הבעל שם טוב נשמתו בגנזי מרומים, שצריך כל אחד מישראל לתקן ולהכין חלק קומת משיח השייך לנשמתו, כנודע שאדם הוא ר"ת א'דם ד'וד מ'שיח, שקומתו של אדם הראשון היה מסוף העולם ועד סופו (חגיגה די"ב ע"א), שהיו כלולין בקומת אדם הראשון כל הנשמות של ישראל, ואחר כך על ידי החטא נתמעטה קומתו, וכמו כן יהיה משיח קומה שלימה מכל נשמות ישראל, כלולא מס' ריבוא, כמו שהיה קודם החטא של אדם הראשון, על כן צריך כל אחד מישראל, להכין חלק בחינת משיח השייך לחלק נשמתו, עד שיתוקן ותתכונן כל הקומה, ויהיה יחוד כללי בתמידייות במהרה בימינו:
 (מאור עינים פ' פינחס ד"ה במדרש).
 
 
@@ -19184,7 +19184,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/9:1)
 
 
-**אם יהיה נדחך בקצה השמים משם יקבצך ה' אלהיך וגו',**שמעתי בשם הבעל שם טוב דהכי פירושו, לא מבעיא אם תהיה התשובה כולו לשם שמים אז וודאי הוא טוב, אלא אפילו אם הוא רק מחצה על מחצה, ויש בו בחינה וכוונה שלא לשם שמים גם כן, כגון שאומר במחשבתו הלא אני מיוחס ועשיר ובן טובים ובעל מדות טובות, אם אקבע גם עתים לתורה, וודאי אז יהיה לי שם טוב וכו', ויש בו קצת כוונה לשם שמים, כגון לפרנס מי שלומד עמו, וזהו שאמר אם יהיה נדחך, פירוש, שגם בתשובתך תהיה נדח, ושלא בשלימות גמור, אלא בקצה השמים, פירוש, בקצה אחד יהיה לשם שמים, אפילו הכי משם יקבצך ה' אלהיך, כי מתוך שלא לשמה יבא לשמה:
+**אם יהיה נדחך בקצה השמים משם יקבצך ה' אלהיך וגו',** שמעתי בשם הבעל שם טוב דהכי פירושו, לא מבעיא אם תהיה התשובה כולו לשם שמים אז וודאי הוא טוב, אלא אפילו אם הוא רק מחצה על מחצה, ויש בו בחינה וכוונה שלא לשם שמים גם כן, כגון שאומר במחשבתו הלא אני מיוחס ועשיר ובן טובים ובעל מדות טובות, אם אקבע גם עתים לתורה, וודאי אז יהיה לי שם טוב וכו', ויש בו קצת כוונה לשם שמים, כגון לפרנס מי שלומד עמו, וזהו שאמר אם יהיה נדחך, פירוש, שגם בתשובתך תהיה נדח, ושלא בשלימות גמור, אלא בקצה השמים, פירוש, בקצה אחד יהיה לשם שמים, אפילו הכי משם יקבצך ה' אלהיך, כי מתוך שלא לשמה יבא לשמה:
 (אור הגנוז לצדיקים כתב יד פ' נצבים).
 
 
@@ -19202,7 +19202,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/11:1)
 
 
-**כי המצוה הזאת אשר אנכי מצוך היום לא נפלאת הוא ממך וגו',**כי המצוה הזאת, כולל כל התורה ומצוות ר"ל התשובה והתפלה והיחודים, והמתקת דינים, ולכרות הקליפות ולייחד האורות להמשיך המוחין, לא נפלאת, אינו דבר מופרש ומובדל ממך, לא בשמים, שתכוון הכוונות בשמים ממעל, להמשיך שפע ולייחד האורות, ולא מעבר לים, לילך לעמקי הקליפות להעלות הנשמות והניצוצין, כל זה הוא כך, כשתכרית המדות רעות והתאוות רעות של נפשך, ותכניע הכל תחת הנשמה, בזה אתה כורת ומשבית הקליפות, וכשתזכך אותך שתהיה ראוי להשראת השכינה, להמשיך עליך אור נועם זיו השכינה, כשתעשה הייחוד בך בעצמך, בפיך ובלבבך, אזי ממילא נעשה היחוד מלמעלה, והוא שורש שהכל תלוי בו, כלל גדול בתורה ועבודה, לכלול את עצמו ונפשו ורוחו ונשמתו באותיות ובמעשים טובים, ממילא נעשה הייחוד שלמעלה והכל שם אל עולם, כל זה מיסודי מרן הריב"ש טוב:
+**כי המצוה הזאת אשר אנכי מצוך היום לא נפלאת הוא ממך וגו',** כי המצוה הזאת, כולל כל התורה ומצוות ר"ל התשובה והתפלה והיחודים, והמתקת דינים, ולכרות הקליפות ולייחד האורות להמשיך המוחין, לא נפלאת, אינו דבר מופרש ומובדל ממך, לא בשמים, שתכוון הכוונות בשמים ממעל, להמשיך שפע ולייחד האורות, ולא מעבר לים, לילך לעמקי הקליפות להעלות הנשמות והניצוצין, כל זה הוא כך, כשתכרית המדות רעות והתאוות רעות של נפשך, ותכניע הכל תחת הנשמה, בזה אתה כורת ומשבית הקליפות, וכשתזכך אותך שתהיה ראוי להשראת השכינה, להמשיך עליך אור נועם זיו השכינה, כשתעשה הייחוד בך בעצמך, בפיך ובלבבך, אזי ממילא נעשה היחוד מלמעלה, והוא שורש שהכל תלוי בו, כלל גדול בתורה ועבודה, לכלול את עצמו ונפשו ורוחו ונשמתו באותיות ובמעשים טובים, ממילא נעשה הייחוד שלמעלה והכל שם אל עולם, כל זה מיסודי מרן הריב"ש טוב:
 (נתיב מצותיך נתיב התורה שביל א' אות כ"ט).
 
 
@@ -19211,7 +19211,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/12:1)
 
 
-**לא בשמים הוא לאמר מי יעלה לנו השמימה וגו', ולא מעבר לים הוא וגו'.**פעם אחת שמעתי ממנו [מאא"ז הבעל שם טוב הקדוש זכותו יגן עלינו] בליל שבת שאמר אלי, בתוך אשר ביאר פסוק מי יעלה לנו השמימה, וחיבק ונישק אותי ואמר שהם ר"ת מיל"ה וס"ת **הוי"ה** ואמר בזה הלשון [דא שווער איך אייך] שיש איש בעולם ששומע תורה מפי קודשא בריך הוא ושכינתיה, לא מפי מלאך ולא מפי וכו', ואינו מאמין בעצמו שלא ידחה מאת הקדוש ברוך הוא ח"ו, כי בקל יכול לדחות לנוקבא דתהומא רבה ר"ל, וסמך על פסוק לא בשמים הוא ולא מעבר לים, ה' יקרב אותנו בימין צדקו:
+**לא בשמים הוא לאמר מי יעלה לנו השמימה וגו', ולא מעבר לים הוא וגו'.** פעם אחת שמעתי ממנו [מאא"ז הבעל שם טוב הקדוש זכותו יגן עלינו] בליל שבת שאמר אלי, בתוך אשר ביאר פסוק מי יעלה לנו השמימה, וחיבק ונישק אותי ואמר שהם ר"ת מיל"ה וס"ת **הוי"ה** ואמר בזה הלשון [דא שווער איך אייך] שיש איש בעולם ששומע תורה מפי קודשא בריך הוא ושכינתיה, לא מפי מלאך ולא מפי וכו', ואינו מאמין בעצמו שלא ידחה מאת הקדוש ברוך הוא ח"ו, כי בקל יכול לדחות לנוקבא דתהומא רבה ר"ל, וסמך על פסוק לא בשמים הוא ולא מעבר לים, ה' יקרב אותנו בימין צדקו:
 (דמ"א בסופו).
 
 
@@ -19238,7 +19238,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/15:1)
 
 
-**ראה נתתי לפניך את החיים ואת הטוב וגו'.**מבואר לעיל פ' בראשית אות ע"ח עיין שם:
+**ראה נתתי לפניך את החיים ואת הטוב וגו'.** מבואר לעיל פ' בראשית אות ע"ח עיין שם:
 
 
 ###### Ba'al Shem Tov, Nitzavim 16:1
@@ -19246,7 +19246,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Nitzavim/r/16:1)
 
 
-**לאהבה את ה' אלהיך לשמוע בקולו ולדבקה בו.**עיקר ענין הדבקות על פי דרך הקודש של הבעל שם טוב זכותו יגן עלינו, מבואר לעיל בפ' עקב בפסוק ובו תדבק, ע"ש מן אות ל"א והלאה, וענין הכתוב ולדבקה בו מבואר שם בלשון הכתוב ולדבקה בו מן אות ס"ו ולהלן ע"ש:
+**לאהבה את ה' אלהיך לשמוע בקולו ולדבקה בו.** עיקר ענין הדבקות על פי דרך הקודש של הבעל שם טוב זכותו יגן עלינו, מבואר לעיל בפ' עקב בפסוק ובו תדבק, ע"ש מן אות ל"א והלאה, וענין הכתוב ולדבקה בו מבואר שם בלשון הכתוב ולדבקה בו מן אות ס"ו ולהלן ע"ש:
 
 
 ###### Ba'al Shem Tov, Nitzavim 16:2
@@ -19277,14 +19277,14 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/2:1)
 
 
-**והסתרתי פני מהם והיה לאכול וגו'.**שמעתי בשם ריבש"ט זצ"ל, משל למלך שציוה להכות ולייסר את בנו על שסרח וכל זמן שהמלך השגיח והביט בבנו, היה העבד מתיירא להכות ולייסר את בנו של מלך לפני המלך, גם שציוה המלך, מה עשה המלך, הסתיר פניו מלהשגיח ולהביט בבנו, ואז היה העבד מייסר ומכה את בנו, עד שעשה תשובה וצעק אל אביו. כן הנמשל, כל זמן שהשם יתברך משגיח בבני ישראל, אין בעלי הדין יכולין לשלוט בישראל, כיון שאנחנו נקראים בניו של השם יתברך, לכך נאמר והסתרתי פני מהם והיה לאכול וגו':
+**והסתרתי פני מהם והיה לאכול וגו'.** שמעתי בשם ריבש"ט זצ"ל, משל למלך שציוה להכות ולייסר את בנו על שסרח וכל זמן שהמלך השגיח והביט בבנו, היה העבד מתיירא להכות ולייסר את בנו של מלך לפני המלך, גם שציוה המלך, מה עשה המלך, הסתיר פניו מלהשגיח ולהביט בבנו, ואז היה העבד מייסר ומכה את בנו, עד שעשה תשובה וצעק אל אביו. כן הנמשל, כל זמן שהשם יתברך משגיח בבני ישראל, אין בעלי הדין יכולין לשלוט בישראל, כיון שאנחנו נקראים בניו של השם יתברך, לכך נאמר והסתרתי פני מהם והיה לאכול וגו':
 (רב ייבי תהלים י"ז).
 
 
 **Then My anger shall bun against them on that day, and I will forsake them, and I will hide My face from them, and they shall be devoured…** (Deuteronomy 31:17)
 The Baal Shem Tov told a parable: A king once ordered [his servant] to strike and punish his son, the prince, for sinning. However, as long as the king was watching, the servant was too scared to do anything – despite the fact that the king had commanded him. What did the king do? He hid his face so as not to look. Then the servant was able to strike the son, until he repented and cried out to his father.
 So too, as long as G-d looks over His children Israel, the Forces of Judgment cannot affect them. For we are called children of Hashem. Thus it says: “I will hide My face from them, and they shall be devoured.”
-*Rav Yibei, Tehilim*17
+*Rav Yibei, Tehilim* 17
 
 
 ###### Ba'al Shem Tov, Vayeilech 3:1
@@ -19292,7 +19292,7 @@ So too, as long as G-d looks over His children Israel, the Forces of Judgment ca
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/3:1)
 
 
-**ואמר על כי אין אלוה בקרבי וגו'.**מבואר לעיל פ' ויגש בהגה ב' עיין שם:
+**ואמר על כי אין אלוה בקרבי וגו'.** מבואר לעיל פ' ויגש בהגה ב' עיין שם:
 
 
 ###### Ba'al Shem Tov, Vayeilech 4:1
@@ -19300,7 +19300,7 @@ So too, as long as G-d looks over His children Israel, the Forces of Judgment ca
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/4:1)
 
 
-**ואנכי הסתר אסתיר פני וגו'.**שמעתי מאא"ז זללה"ה ואנכי הסתר אסתיר, כי כשהאדם אינו יודע שיש הסתרה, בוודאי אינו טוב, שסובר שהוא צדיק גמור ואינו שב בתשובה, אבל כשיודע שיש הסתרה ומרגיש בנפשו, אז הוא נכנע מלפני השם יתברך ומבקש מלפניו, וזהו ואנכי הסתר, פירוש, ההסתרה עצמה אני אסתר, ולא יוודע שהוא הסתרה:
+**ואנכי הסתר אסתיר פני וגו'.** שמעתי מאא"ז זללה"ה ואנכי הסתר אסתיר, כי כשהאדם אינו יודע שיש הסתרה, בוודאי אינו טוב, שסובר שהוא צדיק גמור ואינו שב בתשובה, אבל כשיודע שיש הסתרה ומרגיש בנפשו, אז הוא נכנע מלפני השם יתברך ומבקש מלפניו, וזהו ואנכי הסתר, פירוש, ההסתרה עצמה אני אסתר, ולא יוודע שהוא הסתרה:
 (דמ"א בליקוטים לפ' צו, בפ"י דכ"ח ע"ג, צ"פ ד"ב ע"א ודנ"א ע"ג, כ"פ דל"ה ע"א).
 
 
@@ -19319,7 +19319,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Vayeilech/r/5:1)
 
 
-**ואנכי הסתר אסתיר פני וגו'.**והוא לכאורה תמיה גדולה, האיך אפשר שהקדוש ברוך הוא יסתיר פניו מישראל חלילה, ואיך יהיה להם חיות ותקומה ח"ו, כי זה כל חיותם, אך דהנה המשל הוא למלך שעשה כמה מחיצות באחיזת עינים לפני היכלו שלא יוכלו לכנוס אליו, ונסתתר שם, ועשה חומות ואש ונהרות, הכל באחיזת עינים, לפני בניו, והנה מי שהיה חכם נתן לב לדבר, איך אפשר שאביו הרחמן לא יתרצה להראות פניו לבניו ידידיו, אין זה כי אם אחיזת עינים, שהאב רוצה לנסות אם ישתדל הבן לבא אליו, ובאמת אין שום הסתרה, והנה מיד כשמסר נפשו לילך בנהר, נסתר אחיזת עינים ועבר בו, וכן בכל המחיצות, עד שבא להיכל המלך ויש טפש שירא להתחיל לעבור המחיצות, ויש שעובר המים וחוזר מפני החומות ומפני האש, והנמשל ידוע:
+**ואנכי הסתר אסתיר פני וגו'.** והוא לכאורה תמיה גדולה, האיך אפשר שהקדוש ברוך הוא יסתיר פניו מישראל חלילה, ואיך יהיה להם חיות ותקומה ח"ו, כי זה כל חיותם, אך דהנה המשל הוא למלך שעשה כמה מחיצות באחיזת עינים לפני היכלו שלא יוכלו לכנוס אליו, ונסתתר שם, ועשה חומות ואש ונהרות, הכל באחיזת עינים, לפני בניו, והנה מי שהיה חכם נתן לב לדבר, איך אפשר שאביו הרחמן לא יתרצה להראות פניו לבניו ידידיו, אין זה כי אם אחיזת עינים, שהאב רוצה לנסות אם ישתדל הבן לבא אליו, ובאמת אין שום הסתרה, והנה מיד כשמסר נפשו לילך בנהר, נסתר אחיזת עינים ועבר בו, וכן בכל המחיצות, עד שבא להיכל המלך ויש טפש שירא להתחיל לעבור המחיצות, ויש שעובר המים וחוזר מפני החומות ומפני האש, והנמשל ידוע:
 
 
 **I will utterly hide My face…**
@@ -20014,7 +20014,7 @@ footnotes:
 
 Each person knows the foreign thoughts that cook in his heart the whole year during Torah study and prayer. If only the heart were a vessel of copper, [that requires] scrubbing and rinsing [to become pure].¹ For, unfortunately, an earthenware vessel does not release [its impurities] and must be broken.²
 “A broken and a contrite heart, O G‑d, You will not despise” (Psalms 51:19).
-*Kesser Shem Tov,*part 2, p. 22a
+*Kesser Shem Tov,* part 2, p. 22a
 
 footnotes:
 ¹ Leviticus 6:21.
@@ -20346,7 +20346,7 @@ To rectify all the disqualified prayers that are imprisoned in the hands of the 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ha%27Azinu/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ha%27Azinu/r/1:1)
 
 
-**האזינו השמים ואדברה וגו' שחת לו וגו'.**ובפירוש רש"י, כתרגומו חבילו להון וכו', שמעתי ממורי בשם הרמב"ן, כי החטא והעונש באין כאחד:
+**האזינו השמים ואדברה וגו' שחת לו וגו'.** ובפירוש רש"י, כתרגומו חבילו להון וכו', שמעתי ממורי בשם הרמב"ן, כי החטא והעונש באין כאחד:
 (צפנת פענח לפ' יתרו דס"ד ע"א)
 
 
@@ -20364,7 +20364,7 @@ To rectify all the disqualified prayers that are imprisoned in the hands of the 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ha%27Azinu/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ha%27Azinu/r/3:1)
 
 
-**ראו עתה כי אני אני הוא וגו'.**זה מבואר היטב לעיל בפ' וילך בסוף הגה ג', ובפ' בראשית הגה י"ד:
+**ראו עתה כי אני אני הוא וגו'.** זה מבואר היטב לעיל בפ' וילך בסוף הגה ג', ובפ' בראשית הגה י"ד:
 
 
 ###### Ba'al Shem Tov, Ha'Azinu 4:1
@@ -20372,7 +20372,7 @@ To rectify all the disqualified prayers that are imprisoned in the hands of the 
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ha%27Azinu/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ha%27Azinu/r/4:1)
 
 
-**אני אמית ואחיה וגו'.**ורבותינו ז"ל אמרו (פסחים דס"ח ע"א) מכאן תשובה לאומרים אין תחיית המתים מן התורה, שמעתי ממורי דיש בכתבי שאלות ותשובות של הרמב"ם, ששאלו ממדינה אחת אל הרמב"ם, וחתמו על שאלה זו כמספר ע' אלף, ילמדנו רבינו, מאחר שאין תחיית המתים מפורש בתורה רק [שדרשו כן] בש"ס, אם כן גם לנו יש לדרוש ולהוכיח איפכא וכו', והרמב"ם לא רצה להשיב בעצמו, וציוה לתלמידו מהר"י אבן תבון לכתוב תשובתם, ותוכן ענין תשובתם הוא זה:
+**אני אמית ואחיה וגו'.** ורבותינו ז"ל אמרו (פסחים דס"ח ע"א) מכאן תשובה לאומרים אין תחיית המתים מן התורה, שמעתי ממורי דיש בכתבי שאלות ותשובות של הרמב"ם, ששאלו ממדינה אחת אל הרמב"ם, וחתמו על שאלה זו כמספר ע' אלף, ילמדנו רבינו, מאחר שאין תחיית המתים מפורש בתורה רק [שדרשו כן] בש"ס, אם כן גם לנו יש לדרוש ולהוכיח איפכא וכו', והרמב"ם לא רצה להשיב בעצמו, וציוה לתלמידו מהר"י אבן תבון לכתוב תשובתם, ותוכן ענין תשובתם הוא זה:
 
 
 ###### Ba'al Shem Tov, Ha'Azinu 4:2
@@ -20513,7 +20513,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/1:1)
 
 
-**וזאת הברכה וגו'.**מה שהשכינה נקראת זא"ת ונקראת א"ת מבואר לעיל בפ' נח בעמוד התפלה בהגה צ' ע"ש היטב:
+**וזאת הברכה וגו'.** מה שהשכינה נקראת זא"ת ונקראת א"ת מבואר לעיל בפ' נח בעמוד התפלה בהגה צ' ע"ש היטב:
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 2:1
@@ -20521,7 +20521,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/2:1)
 
 
-**וללוי אמר וגו'.**רמז הפסוק וללוי אמר, פירוש, וללוי אדם שהוא דבוק בהשם יתברך, אמר, פירוש הקדוש ברוך הוא בעצמו אומר לו התורה ואינו צריך ליגע הרבה:
+**וללוי אמר וגו'.** רמז הפסוק וללוי אמר, פירוש, וללוי אדם שהוא דבוק בהשם יתברך, אמר, פירוש הקדוש ברוך הוא בעצמו אומר לו התורה ואינו צריך ליגע הרבה:
 (לקוטים יקרים דל"ב ע"א)
 
 
@@ -20538,7 +20538,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/3:1)
 
 
-**ישימו קטורה באפך וגו'.**מה שעתה בזמן הגלות התפלות הקדושות הם במקום קטורת, וראוי שלא ליתן יחודים הקדושים שבתפלה מבחוץ כו', מבואר לעיל במאמרים לר"ה ויו"כ אות י"ח ע"ש:
+**ישימו קטורה באפך וגו'.** מה שעתה בזמן הגלות התפלות הקדושות הם במקום קטורת, וראוי שלא ליתן יחודים הקדושים שבתפלה מבחוץ כו', מבואר לעיל במאמרים לר"ה ויו"כ אות י"ח ע"ש:
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 4:1
@@ -20546,7 +20546,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/4:1)
 
 
-**וימת שם משה עבד ה' וגו'.**ופירש רש"י אפשר משה מת וכו' עד ומשה כותב בדמע (ב"ב די"ד ע"א), הנה לכאורה מאמרי קודש אלו אין להם שחר, כי הנה רש"י ז"ל מקשה בפשיטות אפשר משה מת וכו', כי אי אפשר לומר שמשה היה חי בשעה שכתב וימת שם משה, כי זה וודאי אי אפשר לומר שהיה חי וכתב וימת, נמצא על כרחין מוכרח לומר שהיה מת ונמצא מקשה רש"י ז"ל שפיר אפשר משה מת וכתב וכו', ואם כן קשה מאי מתרץ רש"י משה היה כותב בדמע, וכי משום שכתב בדמע ניחא, הלא הקושיא במקומה עומדת האיך כתב וימת משה ועדיין היה חי:
+**וימת שם משה עבד ה' וגו'.** ופירש רש"י אפשר משה מת וכו' עד ומשה כותב בדמע (ב"ב די"ד ע"א), הנה לכאורה מאמרי קודש אלו אין להם שחר, כי הנה רש"י ז"ל מקשה בפשיטות אפשר משה מת וכו', כי אי אפשר לומר שמשה היה חי בשעה שכתב וימת שם משה, כי זה וודאי אי אפשר לומר שהיה חי וכתב וימת, נמצא על כרחין מוכרח לומר שהיה מת ונמצא מקשה רש"י ז"ל שפיר אפשר משה מת וכתב וכו', ואם כן קשה מאי מתרץ רש"י משה היה כותב בדמע, וכי משום שכתב בדמע ניחא, הלא הקושיא במקומה עומדת האיך כתב וימת משה ועדיין היה חי:
 
 
 **So Moses the servant of the L‑rd died there in the land of Moab, according to the word of the L‑rd.** (Ibid. 34:5)
@@ -20634,7 +20634,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/6:1)
 
 
-**ולא קם נביא עוד בישראל כמשה וגו'.**מובא לעיל פ' בהעלותך בהגה ד' ע"ש:
+**ולא קם נביא עוד בישראל כמשה וגו'.** מובא לעיל פ' בהעלותך בהגה ד' ע"ש:
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 7:1
@@ -20642,7 +20642,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/V%27Zot%20HaBerachah/r/7:1)
 
 
-**לעיני כל ישראל.**סוד אות **ל** שהוא נגד תלת מוחין, ג' אבות, ג' ראשונות, מבואר לעיל פ' וארא בהגה א', ובפ' יתרו אות י"ב, ובפ' פינחס אות א' ד"ה ואמר הרב, ושם בהגה ד' ע"ש:
+**לעיני כל ישראל.** סוד אות **ל** שהוא נגד תלת מוחין, ג' אבות, ג' ראשונות, מבואר לעיל פ' וארא בהגה א', ובפ' יתרו אות י"ב, ובפ' פינחס אות א' ד"ה ואמר הרב, ושם בהגה ד' ע"ש:
 
 
 ###### Ba'al Shem Tov, V'Zot HaBerachah 7:2
@@ -20672,7 +20672,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/1:1)
 
 
-**להביא את ושתי המלכה לפני המלך בכתר מלכות וגו',**ובגמרא (מגילה די"ב ע"ב) ובלבד שתהא ערומה, שמעתי בשם הבעל שם טוב זללה"ה, ותוכן הדברים דברי קודש, כי בחינות הקליפות אין להם בחינות המציאות בעולם, כי אם דרך הלבשה באיזה בחינה, וכיון שאמר המלך להביא את ושתי, המורה על קליפה, שכנגד אסתר שבקדושה, וציוה להביא את הקליפות ערום בלא לבוש, ולכן לא באה, כי מאין לה לבוא, שאין לה שום מציאות, בלתי אמצעיות ההלבשה, והענין עמוק, ולאו כל מוחא סביל להבין את דבריו הקדושים:
+**להביא את ושתי המלכה לפני המלך בכתר מלכות וגו',** ובגמרא (מגילה די"ב ע"ב) ובלבד שתהא ערומה, שמעתי בשם הבעל שם טוב זללה"ה, ותוכן הדברים דברי קודש, כי בחינות הקליפות אין להם בחינות המציאות בעולם, כי אם דרך הלבשה באיזה בחינה, וכיון שאמר המלך להביא את ושתי, המורה על קליפה, שכנגד אסתר שבקדושה, וציוה להביא את הקליפות ערום בלא לבוש, ולכן לא באה, כי מאין לה לבוא, שאין לה שום מציאות, בלתי אמצעיות ההלבשה, והענין עמוק, ולאו כל מוחא סביל להבין את דבריו הקדושים:
 (אור המאיר)
 
 
@@ -20709,7 +20709,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/3:1)
 
 
-**ואת שבע הנערות הראויות לתת לה מבית המלך.**סוד ענין שבע הנערות הובא לעיל בפרשת ויגש אות א' ועיין שם בהגה ב' שהוא סוד האמור בסמוך אחר אות זה:
+**ואת שבע הנערות הראויות לתת לה מבית המלך.** סוד ענין שבע הנערות הובא לעיל בפרשת ויגש אות א' ועיין שם בהגה ב' שהוא סוד האמור בסמוך אחר אות זה:
 
 
 ###### Ba'al Shem Tov, Esther 4:1
@@ -20717,7 +20717,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/4:1)
 
 
-**ובהגיע תור נערה ונערה לבוא אל המלך וגו'.**לעיל פ' בחקותי אות ב' מבואר סוד הענין, שקאי על הניצוצין קדישין הנתונים בעמקי הקליפות, ולפי ששם הם מנוערין מכל טוב נקראים נערה, אבל צריכים להתאמץ להוציא אותן ממאסר, ולהדביקם בשורשן, וזהו לבא אל המלך עיי"ש:
+**ובהגיע תור נערה ונערה לבוא אל המלך וגו'.** לעיל פ' בחקותי אות ב' מבואר סוד הענין, שקאי על הניצוצין קדישין הנתונים בעמקי הקליפות, ולפי ששם הם מנוערין מכל טוב נקראים נערה, אבל צריכים להתאמץ להוציא אותן ממאסר, ולהדביקם בשורשן, וזהו לבא אל המלך עיי"ש:
 
 
 **Now when the turn of every maiden came to go in to king Achashverus. . .** (ibid. 2:12)
@@ -20751,7 +20751,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/6:1)
 
 
-**ובזה הנערה באה אל המלך.**ידוע מאמר הבעל שם טוב הקדוש על פסוק ובזה הנערה וגו', שקאי על העמוד מגן עדן התחתון לגן עדן העליון, וזהו על ידי המצוות שהם תר"כ עמודי אור:
+**ובזה הנערה באה אל המלך.** ידוע מאמר הבעל שם טוב הקדוש על פסוק ובזה הנערה וגו', שקאי על העמוד מגן עדן התחתון לגן עדן העליון, וזהו על ידי המצוות שהם תר"כ עמודי אור:
 (בכתבי הגאון הקדוש מוהר"ם מליובאיויץ שנדפס בס' צרור החיים דל"ח ע"ב)
 
 
@@ -20768,7 +20768,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Esther/r/7:1)
 
 
-**וימי הפורים האלה לא יעברו מתוך היהודים וגו'.**לא יעברו לעולם, ונזכרים ונעשים ממש בכל דור ודור, כמבואר בשם אדוני אבי זקיני זללה"ה:
+**וימי הפורים האלה לא יעברו מתוך היהודים וגו'.** לא יעברו לעולם, ונזכרים ונעשים ממש בכל דור ודור, כמבואר בשם אדוני אבי זקיני זללה"ה:
 (דגל מחנה אפרים בדרוש לפורים)
 
 
@@ -20843,7 +20843,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/2:1)
 
 
-**ישקני מנשיקות פיהו כי טובים דודיך מיין.**מה שרמוז לסוד דבקות רוחא ברוחא באותיות התורה והתפלה מבואר לעיל פ' ואתחנן אות מ', ועיין לעיל פ' בראשית אות קל"ד שזהו התענוג היותר גדול כשמדבר עם המלך מלכו של עולם פנים בפנים בסוד ישקני מנשיקות פיהו ע"ש:
+**ישקני מנשיקות פיהו כי טובים דודיך מיין.** מה שרמוז לסוד דבקות רוחא ברוחא באותיות התורה והתפלה מבואר לעיל פ' ואתחנן אות מ', ועיין לעיל פ' בראשית אות קל"ד שזהו התענוג היותר גדול כשמדבר עם המלך מלכו של עולם פנים בפנים בסוד ישקני מנשיקות פיהו ע"ש:
 
 
 ###### Ba'al Shem Tov, Song of Songs 3:1
@@ -20851,7 +20851,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/3:1)
 
 
-**שמן תורק שמך על כן עלמות אהבוך.**שצריך לפעמים להלביש התורה בלבושין כדי להכניס בלבבות בני אדם כו', מבואר לעיל פ' נשא בהגה ד' ע"ש:
+**שמן תורק שמך על כן עלמות אהבוך.** שצריך לפעמים להלביש התורה בלבושין כדי להכניס בלבבות בני אדם כו', מבואר לעיל פ' נשא בהגה ד' ע"ש:
 
 
 ###### Ba'al Shem Tov, Song of Songs 4:1
@@ -20859,7 +20859,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/4:1)
 
 
-**אם לא תדעי לך היפה בנשים צאי לך בעקבי הצאן.**מה שיש בזה רמז ברואה חסרון זולתו, שירגיש בעצמו שיש בו שמץ מנהו, ושצריך לתקן חסרונו, מבואר לעיל פ' בא אות י':
+**אם לא תדעי לך היפה בנשים צאי לך בעקבי הצאן.** מה שיש בזה רמז ברואה חסרון זולתו, שירגיש בעצמו שיש בו שמץ מנהו, ושצריך לתקן חסרונו, מבואר לעיל פ' בא אות י':
 
 
 ###### Ba'al Shem Tov, Song of Songs 5:1
@@ -20867,7 +20867,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/5:1)
 
 
-**לסוסתי ברכבי פרעה דמיתיך רעיתי.**מה שיש בזה רמז למחשבה זרה הרוכבת על הדיבורים של תורה ותפלה, שהוא פרעה הרוכב על הסוסים, מבואר לעיל פ' נח בעמוד התפלה אות צ"ט ושם בהגה ע"ב:
+**לסוסתי ברכבי פרעה דמיתיך רעיתי.** מה שיש בזה רמז למחשבה זרה הרוכבת על הדיבורים של תורה ותפלה, שהוא פרעה הרוכב על הסוסים, מבואר לעיל פ' נח בעמוד התפלה אות צ"ט ושם בהגה ע"ב:
 
 
 ###### Ba'al Shem Tov, Song of Songs 6:1
@@ -20875,7 +20875,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/6:1)
 
 
-**תורי זהב נעשה לך עם נקודות הכסף.**רמז שצריך לדבר דבורי תורה ותפלה בדחילו ורחימו, תורי זהב היינו דחילו עם נקודות הכסף רחימו, מבואר בפ' נח בעמוד התפלה אות ס"א:
+**תורי זהב נעשה לך עם נקודות הכסף.** רמז שצריך לדבר דבורי תורה ותפלה בדחילו ורחימו, תורי זהב היינו דחילו עם נקודות הכסף רחימו, מבואר בפ' נח בעמוד התפלה אות ס"א:
 
 
 ###### Ba'al Shem Tov, Song of Songs 7:1
@@ -20883,7 +20883,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/7:1)
 
 
-**ודגלו עלי אהבה.**ובמדרש (פרשה ב' סי' ד') אמר הקדוש ברוך הוא וליגלוגו עלי אהבה, ואמר הבעל שם טוב ז"ל על זה משל לתינוק שאביו אוהבו מאוד, ומבקש דבר מאביו, אף על פי שהוא מגמגם מאוד בלשונו ואינו אומר כראוי נהנה אביו מאוד וכו', מבואר בפ' נח אות ל' בעמוד התפלה:
+**ודגלו עלי אהבה.** ובמדרש (פרשה ב' סי' ד') אמר הקדוש ברוך הוא וליגלוגו עלי אהבה, ואמר הבעל שם טוב ז"ל על זה משל לתינוק שאביו אוהבו מאוד, ומבקש דבר מאביו, אף על פי שהוא מגמגם מאוד בלשונו ואינו אומר כראוי נהנה אביו מאוד וכו', מבואר בפ' נח אות ל' בעמוד התפלה:
 
 
 ###### Ba'al Shem Tov, Song of Songs 8:1
@@ -20891,7 +20891,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/8:1)
 
 
-**שמאלו תחת לראשי וימינו תחבקני.**מה שיש בכתוב זה רמז, שכשמזדמן לאדם ביטול תורה או תפלה, שידע שהוא ידו יתברך שמו, שדוחה בשמאל כדי לקרבו בימינו, מבואר בפ' נח בעמוד התפלה אות קל"ה:
+**שמאלו תחת לראשי וימינו תחבקני.** מה שיש בכתוב זה רמז, שכשמזדמן לאדם ביטול תורה או תפלה, שידע שהוא ידו יתברך שמו, שדוחה בשמאל כדי לקרבו בימינו, מבואר בפ' נח בעמוד התפלה אות קל"ה:
 
 
 ###### Ba'al Shem Tov, Song of Songs 9:1
@@ -20899,7 +20899,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/9:1)
 
 
-**דומה דודי לצבי וגו'.**מה צבי זה רץ וחוזר לאחוריו (זוהר שמות די"ד ע"א). ואמר אלקי בעל שם דוד הוא התענוג, מלשון דד המשפיע ומקבל, ב' דלתי"ן רומזין על ב' בחינות נוקבא, ועל ידי אמצעית ו הוא נק' [נראה שצ"ל ו"ק] והוא דוד:
+**דומה דודי לצבי וגו'.** מה צבי זה רץ וחוזר לאחוריו (זוהר שמות די"ד ע"א). ואמר אלקי בעל שם דוד הוא התענוג, מלשון דד המשפיע ומקבל, ב' דלתי"ן רומזין על ב' בחינות נוקבא, ועל ידי אמצעית ו הוא נק' [נראה שצ"ל ו"ק] והוא דוד:
 (כתבי קודש דכ"ד ע"ג)
 
 
@@ -20908,7 +20908,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/10:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/10:1)
 
 
-**דומה דודי לצבי וגו'.**מה צבי רץ ומחזיר לאחוריו וכו' (זוהר שמות די"ד ע"א), דוד"י הוא התענוג מלשון דד, כמו דד שהוא משפיע ומקבל, והב' דלתי"ן רומז על ב' בחינת נוקבין, ועל ידי אמצעי שהוא ו, היינו ו' קצוות והוא דו"ד:
+**דומה דודי לצבי וגו'.** מה צבי רץ ומחזיר לאחוריו וכו' (זוהר שמות די"ד ע"א), דוד"י הוא התענוג מלשון דד, כמו דד שהוא משפיע ומקבל, והב' דלתי"ן רומז על ב' בחינת נוקבין, ועל ידי אמצעי שהוא ו, היינו ו' קצוות והוא דו"ד:
 (אור תורה ברמזי תורה לשיר השירים)
 
 
@@ -20917,7 +20917,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/11:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/11:1)
 
 
-**משגיח מן החלונות מציץ מן החרכים.**מה שיש בזה רמז לדיבורי תורה ותפלה, שהאותיות נקראים היכלות, והקדוש ברוך הוא כביכול מצמצם את עצמו לשרות עם האדם על ידי אותיות התורה והתפלה, מבואר בפ' נח בעמוד התפלה אות צ"ו:
+**משגיח מן החלונות מציץ מן החרכים.** מה שיש בזה רמז לדיבורי תורה ותפלה, שהאותיות נקראים היכלות, והקדוש ברוך הוא כביכול מצמצם את עצמו לשרות עם האדם על ידי אותיות התורה והתפלה, מבואר בפ' נח בעמוד התפלה אות צ"ו:
 
 
 ###### Ba'al Shem Tov, Song of Songs 11:2
@@ -20933,7 +20933,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/12:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/12:1)
 
 
-**אם תעירו ואם תעוררו את האהבה עד שתחפץ.**מה שיש בזה רמז לאדם הבא להתפלל על איזה דבר, שלא יכנוס עצמו בעובי הקורה בהכרח, מבואר בפ' נח בעמוד התפלה בהגה מ"ח:
+**אם תעירו ואם תעוררו את האהבה עד שתחפץ.** מה שיש בזה רמז לאדם הבא להתפלל על איזה דבר, שלא יכנוס עצמו בעובי הקורה בהכרח, מבואר בפ' נח בעמוד התפלה בהגה מ"ח:
 
 
 ###### Ba'al Shem Tov, Song of Songs 12:2
@@ -20949,7 +20949,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/13:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/13:1)
 
 
-**צאינה וראינה בנות ציון.**מה שבעת שישראל מתפללים שהוא הייחוד של ישראל עם הקדוש ברוך הוא כביכול, קלא נפיק צאינה מי שאינו ראוי לייחוד זה, וראינה מי שהוא ראוי לזה, מבואר בעמוד התפלה אות ק"ב:
+**צאינה וראינה בנות ציון.** מה שבעת שישראל מתפללים שהוא הייחוד של ישראל עם הקדוש ברוך הוא כביכול, קלא נפיק צאינה מי שאינו ראוי לייחוד זה, וראינה מי שהוא ראוי לזה, מבואר בעמוד התפלה אות ק"ב:
 
 
 ###### Ba'al Shem Tov, Song of Songs 14:1
@@ -20957,7 +20957,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/14:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/14:1)
 
 
-**נופת תטופנה שפתותיך כלה דבש וחלב וגו'.**מה שיש כאן רמז, שהשם יתברך כביכול שומר ושוקד על שפתי האדם לנשקן בשעה שהוא מדבר בתורה ובתפלה, מבואר בעמוד התפלה בהגה קכ"ט ע"ש:
+**נופת תטופנה שפתותיך כלה דבש וחלב וגו'.** מה שיש כאן רמז, שהשם יתברך כביכול שומר ושוקד על שפתי האדם לנשקן בשעה שהוא מדבר בתורה ובתפלה, מבואר בעמוד התפלה בהגה קכ"ט ע"ש:
 
 
 ###### Ba'al Shem Tov, Song of Songs 15:1
@@ -20965,7 +20965,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/15:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/15:1)
 
 
-**אני ישנה ולבי ער.**מה שיש בכתוב זה רמז על השם **אנ"י** הנזכר במשנה (סוכה דמ"ה ע"א) אני והו, מבואר לעיל בפ' בשלח בהגה י"ח ע"ש:
+**אני ישנה ולבי ער.** מה שיש בכתוב זה רמז על השם **אנ"י** הנזכר במשנה (סוכה דמ"ה ע"א) אני והו, מבואר לעיל בפ' בשלח בהגה י"ח ע"ש:
 
 
 ###### Ba'al Shem Tov, Song of Songs 16:1
@@ -20973,7 +20973,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/16:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/16:1)
 
 
-**פשטתי את כתנתי איככה אלבשנה וגו'.**רמז שיש בכתוב זה לצדיק שאחרי עלותו למעלה, חוזר ויורד להעלות עמו מדרגות התחתונים, מבואר בפ' בראשית בהגה ס', ובפ' לך אות ח':
+**פשטתי את כתנתי איככה אלבשנה וגו'.** רמז שיש בכתוב זה לצדיק שאחרי עלותו למעלה, חוזר ויורד להעלות עמו מדרגות התחתונים, מבואר בפ' בראשית בהגה ס', ובפ' לך אות ח':
 
 
 ###### Ba'al Shem Tov, Song of Songs 17:1
@@ -20981,7 +20981,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/17:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/17:1)
 
 
-**מה יפית ומה נעמת אהבה בתענוגים.**רמז שיש במקרא זה שראוי לאדם שמכל התענוגים שבעולם, יבא לאהבת השם יתברך שהוא עיקר התענוג, מבואר בפ' תרומה אות ה' ושם בהגה, ובפ' עקב אות ה':
+**מה יפית ומה נעמת אהבה בתענוגים.** רמז שיש במקרא זה שראוי לאדם שמכל התענוגים שבעולם, יבא לאהבת השם יתברך שהוא עיקר התענוג, מבואר בפ' תרומה אות ה' ושם בהגה, ובפ' עקב אות ה':
 
 
 ###### Ba'al Shem Tov, Song of Songs 18:1
@@ -20989,7 +20989,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/18:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/18:1)
 
 
-**חדשים גם ישנים דודי צפנתי לך.**מרן הבעל שם טוב הקדוש זצוקלל"ה זכותו יגן עלינו, אמר, חכמות חדשים וגם ישנים, דודי זה הקדוש ברוך הוא, צפנתי לך בשבילך, ושאלו אותו הלא רבינו אומר תורה, והשיב כמו השופך לחבית, והיתרון נשפך ממילא מחמת שהוא ממולא על כל גדותיו וכו', וכן במדות רעות ח"ו, כשנראה, בוודאי יש בפנימייות יותר:
+**חדשים גם ישנים דודי צפנתי לך.** מרן הבעל שם טוב הקדוש זצוקלל"ה זכותו יגן עלינו, אמר, חכמות חדשים וגם ישנים, דודי זה הקדוש ברוך הוא, צפנתי לך בשבילך, ושאלו אותו הלא רבינו אומר תורה, והשיב כמו השופך לחבית, והיתרון נשפך ממילא מחמת שהוא ממולא על כל גדותיו וכו', וכן במדות רעות ח"ו, כשנראה, בוודאי יש בפנימייות יותר:
 (רשפי אש השלם אות ק"י)
 
 
@@ -20998,7 +20998,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/19:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Song%20of%20Songs/r/19:1)
 
 
-**מי יתנך כאח לי יונק שדי אמי אמצאך בחוץ אשקך וגו'.**כי אהבה שבין איש לאשתו הוא בסתר, אבל אהבה שבין אח לאחות הוא בגלוי ובשוק, מבואר לעיל בפ' לך בהגה אות ל"א ע"ש:
+**מי יתנך כאח לי יונק שדי אמי אמצאך בחוץ אשקך וגו'.** כי אהבה שבין איש לאשתו הוא בסתר, אבל אהבה שבין אח לאחות הוא בגלוי ובשוק, מבואר לעיל בפ' לך בהגה אות ל"א ע"ש:
 
 
 ###### Ba'al Shem Tov, Song of Songs 19:2
@@ -21020,7 +21020,7 @@ That is, one who thinks that the miracles happened then (i.e. back in time), and
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ruth/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ruth/r/1:1)
 
 
-**עיניך בשדה אשר יקצרון.**פירוש, דכתיב (משלי כ״ב:ט׳) טוב עין הוא יבורך, עין נקרא חכמה, ובאמת ההסתכלות הוא מדרגה התחתונה של החכמה, ומי שהוא טוב עין דהיינו חכמה טובה, כשהוא מסתכל בדבר מביא ברכה באותו דבר, כי כשמסתכל בדבר, יודע שהדבר ההוא כאין נגדו יתברך, דהיינו שהוא באמת אפס ואין בלתי אלהותו יתברך השרוי בתוכה, דהיינו כח הפועל בנפעל וזולתו הוא אפס, על דרך דכתיב (בפ' בשלח) ונחנו מ"ה, על ידי ההסתכלות כזה ממשיך חיות יותר לאותו דבר מאלהותו יתברך, וזה טוב עין הוא יבורך לאותו דבר, וכן להיפך מי שהוא רע עין, כשהוא מסתכל על הדבר ההוא ומתמיה עליו, דהיינו מה נאה דבר זה, ועושה אותו דבר לדבר בפני עצמו, והוא נרגן מפריד אלוף (משלי ט"ז, כ"ח) שעל ידי הסתכלותו, נפסק אותו דבר מהשורש, ומהחיות דהיינו האלהות, כידוע שההסתכלות עושה כלי, ועל ידי זה בא עין הרע רחמנא ליצלן:
+**עיניך בשדה אשר יקצרון.** פירוש, דכתיב (משלי כ״ב:ט׳) טוב עין הוא יבורך, עין נקרא חכמה, ובאמת ההסתכלות הוא מדרגה התחתונה של החכמה, ומי שהוא טוב עין דהיינו חכמה טובה, כשהוא מסתכל בדבר מביא ברכה באותו דבר, כי כשמסתכל בדבר, יודע שהדבר ההוא כאין נגדו יתברך, דהיינו שהוא באמת אפס ואין בלתי אלהותו יתברך השרוי בתוכה, דהיינו כח הפועל בנפעל וזולתו הוא אפס, על דרך דכתיב (בפ' בשלח) ונחנו מ"ה, על ידי ההסתכלות כזה ממשיך חיות יותר לאותו דבר מאלהותו יתברך, וזה טוב עין הוא יבורך לאותו דבר, וכן להיפך מי שהוא רע עין, כשהוא מסתכל על הדבר ההוא ומתמיה עליו, דהיינו מה נאה דבר זה, ועושה אותו דבר לדבר בפני עצמו, והוא נרגן מפריד אלוף (משלי ט"ז, כ"ח) שעל ידי הסתכלותו, נפסק אותו דבר מהשורש, ומהחיות דהיינו האלהות, כידוע שההסתכלות עושה כלי, ועל ידי זה בא עין הרע רחמנא ליצלן:
 (לקוטי אמרים די"א ע"ג)
 
 
@@ -21040,7 +21040,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ruth/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ruth/r/2:1)
 
 
-**שם האיש אשר עשיתי עמו היום וגו'.**עיין לעיל פ' ראה אות י"ד ענין כוונת המקבל צדקה:
+**שם האיש אשר עשיתי עמו היום וגו'.** עיין לעיל פ' ראה אות י"ד ענין כוונת המקבל צדקה:
 
 
 ###### Ba'al Shem Tov, Ruth 2:2
@@ -21070,7 +21070,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/2:1)
 
 
-**כל רודפיה השיגוה בין המצרים.**הבעל שם טוב הקדוש אמר על הפסוק כל רודפיה השיגוה בין המצרים, מפני שימים אלו הם ימי השבירה, וסטרא אחרא ר"ל גובר, ומי שמתחזק בה' בימים אלו ומתגבר על היצר הרע, ומפשפש במעשיו, ובפרט בקדושת יסוד הקדוש, משיג השכינה ביותר בימים אלו, וזה ברור למי שמשגיח בזה בימים אלו, וזה גם כן פירוש (ירמיה ט"ו) אם תוציא יקר מזולל וגו':
+**כל רודפיה השיגוה בין המצרים.** הבעל שם טוב הקדוש אמר על הפסוק כל רודפיה השיגוה בין המצרים, מפני שימים אלו הם ימי השבירה, וסטרא אחרא ר"ל גובר, ומי שמתחזק בה' בימים אלו ומתגבר על היצר הרע, ומפשפש במעשיו, ובפרט בקדושת יסוד הקדוש, משיג השכינה ביותר בימים אלו, וזה ברור למי שמשגיח בזה בימים אלו, וזה גם כן פירוש (ירמיה ט"ו) אם תוציא יקר מזולל וגו':
 (זכרון שמואל פ' פינחס)
 
 
@@ -21079,7 +21079,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/3:1)
 
 
-**נתנני ה' בידי לא אוכל קום.**מה שמקרא זה הוא רמז מוסר לאדם המתפלל שלא יכוון בתפלתו לצורך תועלת עצמו רק לתועלת השכינה, מבואר בפ' נח בעמוד התפלה אות קכ"ד ואות קכ"ו:
+**נתנני ה' בידי לא אוכל קום.** מה שמקרא זה הוא רמז מוסר לאדם המתפלל שלא יכוון בתפלתו לצורך תועלת עצמו רק לתועלת השכינה, מבואר בפ' נח בעמוד התפלה אות קכ"ד ואות קכ"ו:
 
 
 ###### Ba'al Shem Tov, Lamentations 4:1
@@ -21087,7 +21087,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/4:1)
 
 
-**השליך משמים ארץ תפארת ישראל.**מה שמדת התפארת מתגלה בעולם על ידיהם של ישראל, מבואר לעיל בפ' תבא אות ד' ע"ש:
+**השליך משמים ארץ תפארת ישראל.** מה שמדת התפארת מתגלה בעולם על ידיהם של ישראל, מבואר לעיל בפ' תבא אות ד' ע"ש:
 
 
 ###### Ba'al Shem Tov, Lamentations 5:1
@@ -21095,7 +21095,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/5:1)
 
 
-**חשב ה' להשחית חומת בת ציון נטה קו.**רמז על קו הוי"ו העובר בין שני יודי"ן שנתעקם ונעשה א, שכל זמן שהקו הוא ישר הוא רחמים גמורים ועולה בגימטריא הוי"ה כזה יוי, וכשנתעקם הוא דין, מבואר בפ' ויצא אות י"ז:
+**חשב ה' להשחית חומת בת ציון נטה קו.** רמז על קו הוי"ו העובר בין שני יודי"ן שנתעקם ונעשה א, שכל זמן שהקו הוא ישר הוא רחמים גמורים ועולה בגימטריא הוי"ה כזה יוי, וכשנתעקם הוא דין, מבואר בפ' ויצא אות י"ז:
 
 
 ###### Ba'al Shem Tov, Lamentations 6:1
@@ -21103,7 +21103,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/6:1)
 
 
-**זאת אשיב אל לבי על כן אוחיל וגו'.**רמז במלה זאת שקאי על השכינה שנקראת זא"ת, מבואר לעיל פ' נח בעמוד התפלה בהגה צ' ע"ש:
+**זאת אשיב אל לבי על כן אוחיל וגו'.** רמז במלה זאת שקאי על השכינה שנקראת זא"ת, מבואר לעיל פ' נח בעמוד התפלה בהגה צ' ע"ש:
 
 
 ###### Ba'al Shem Tov, Lamentations 7:1
@@ -21111,7 +21111,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/7:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/7:1)
 
 
-**חדשים לבקרים רבה אמונתך.**והפירוש לפי שחדשים לבקרים שאתה מחדש בכל יום תמיד מעשה בראשית לכן רבה אמונתך, מבואר לעיל בפרשת לך בהגה מ"א:
+**חדשים לבקרים רבה אמונתך.** והפירוש לפי שחדשים לבקרים שאתה מחדש בכל יום תמיד מעשה בראשית לכן רבה אמונתך, מבואר לעיל בפרשת לך בהגה מ"א:
 
 
 ###### Ba'al Shem Tov, Lamentations 8:1
@@ -21119,7 +21119,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/8:1)
 
 
-**מפי עליון לא תצא הרעות והטוב.**מבואר באריכות לעיל בפ' מקץ בהגה ד' שהרע אינו רק לבוש שהטוב מתלבש בו לפעמים, וכשהאדם זוכה חוזר הטוב ומתגלה אליו ע"ש:
+**מפי עליון לא תצא הרעות והטוב.** מבואר באריכות לעיל בפ' מקץ בהגה ד' שהרע אינו רק לבוש שהטוב מתלבש בו לפעמים, וכשהאדם זוכה חוזר הטוב ומתגלה אליו ע"ש:
 
 
 ###### Ba'al Shem Tov, Lamentations 9:1
@@ -21127,7 +21127,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Lamentations/r/9:1)
 
 
-**נחפשה דרכינו ונחקורה וגו'.**כי אחר שנעשה הכל כמישור בעיניו על ידי כי השמן לב העם, צריך חיפוש וחיקור שידע שחטא, ואז ישוב אליו יתברך, מבואר לעיל פ' תשא אות כ"ה:
+**נחפשה דרכינו ונחקורה וגו'.** כי אחר שנעשה הכל כמישור בעיניו על ידי כי השמן לב העם, צריך חיפוש וחיקור שידע שחטא, ואז ישוב אליו יתברך, מבואר לעיל פ' תשא אות כ"ה:
 
 
 ###### Ba'al Shem Tov, Lamentations 10:1
@@ -21165,7 +21165,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/1:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/1:1)
 
 
-**יתרון האור מן החושך.**שמה שהאור ניכר הוא מצד החושך, כמו החכם שניכר מצד הטיפש, והצדיק ניכר מצד הרשע, והתענוג ניכר מכח הנגע והיסורין כו', וכן היתרון שבא מן החושך עצמו כשזה נעשה כסא לזה, בין מן חושך של עצמו ובין מן חושך של זולתו, והיתרון שבא מזמן החושך לזמן האור, הכל מבואר לעיל בפ' בראשית בהגה כ"א, ובפנים מן אות מ"א והלאה, ושם באות ע"ג, ובאות קנ"ט:
+**יתרון האור מן החושך.** שמה שהאור ניכר הוא מצד החושך, כמו החכם שניכר מצד הטיפש, והצדיק ניכר מצד הרשע, והתענוג ניכר מכח הנגע והיסורין כו', וכן היתרון שבא מן החושך עצמו כשזה נעשה כסא לזה, בין מן חושך של עצמו ובין מן חושך של זולתו, והיתרון שבא מזמן החושך לזמן האור, הכל מבואר לעיל בפ' בראשית בהגה כ"א, ובפנים מן אות מ"א והלאה, ושם באות ע"ג, ובאות קנ"ט:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 2:1
@@ -21173,7 +21173,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/2:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/2:1)
 
 
-**החכם עיניו בראשו.**שהראש של כל דבר הוא חיותו וכח הרוחניי שלו, וזהו מעלת החכם כשיודע להתדבק בכח הרוחניי שבכל דבר, שהוא השם יתברך המחיה הדבר ההוא, מבואר לעיל בפ' לך סוף אות י"ד:
+**החכם עיניו בראשו.** שהראש של כל דבר הוא חיותו וכח הרוחניי שלו, וזהו מעלת החכם כשיודע להתדבק בכח הרוחניי שבכל דבר, שהוא השם יתברך המחיה הדבר ההוא, מבואר לעיל בפ' לך סוף אות י"ד:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 3:1
@@ -21181,7 +21181,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/3:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/3:1)
 
 
-**והאלהים עשה שיראו מלפניו.**שמסבב סיבות להביא את האדם לידי יראה חיצונית משררה או מרעמים כדי שיבא מזה ליראה פנימיית, מבואר בפ' עקב אות כ"ו:
+**והאלהים עשה שיראו מלפניו.** שמסבב סיבות להביא את האדם לידי יראה חיצונית משררה או מרעמים כדי שיבא מזה ליראה פנימיית, מבואר בפ' עקב אות כ"ו:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 4:1
@@ -21189,7 +21189,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/4:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/4:1)
 
 
-**ושבח אני את המ(ת)ים שכבר מתו מן החיים אשר המה חיים עודנה.**מה שיש בזה רמז וניצוצות הקדושים, שעל ידי תורה ותפלה של האדם הם שבים למקורם ומתדבקים בשורש החיות, מבואר בפ' עקב בהגה כ"ח:
+**ושבח אני את המ(ת)ים שכבר מתו מן החיים אשר המה חיים עודנה.** מה שיש בזה רמז וניצוצות הקדושים, שעל ידי תורה ותפלה של האדם הם שבים למקורם ומתדבקים בשורש החיות, מבואר בפ' עקב בהגה כ"ח:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 5:1
@@ -21197,7 +21197,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/5:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/5:1)
 
 
-**כי אדם אין צדיק בארץ אשר יעשה טוב ולא יחטא.**ר"ל באותו טוב יש שמץ חטא מצד איזה פנייה וכיוצא וכו', מבואר לעיל פ' לך בהגה ס"ג:
+**כי אדם אין צדיק בארץ אשר יעשה טוב ולא יחטא.** ר"ל באותו טוב יש שמץ חטא מצד איזה פנייה וכיוצא וכו', מבואר לעיל פ' לך בהגה ס"ג:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 6:1
@@ -21205,7 +21205,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/6:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/6:1)
 
 
-**והמה בקשו חשבונות רבים.**הכלל שיהיה לאדם תמיד רק מחשבה אחת בעבודת הבורא יתברך שמו, אבל על ידי שהמה בקשו חשבונות רבים, מכח רבות מחשבות מתבלבל, מבואר לעיל ר"פ שמיני, ועיין בפ' ואתחנן אות כ"ז:
+**והמה בקשו חשבונות רבים.** הכלל שיהיה לאדם תמיד רק מחשבה אחת בעבודת הבורא יתברך שמו, אבל על ידי שהמה בקשו חשבונות רבים, מכח רבות מחשבות מתבלבל, מבואר לעיל ר"פ שמיני, ועיין בפ' ואתחנן אות כ"ז:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 7:1
@@ -21221,7 +21221,7 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/8:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/8:1)
 
 
-**ומלט את העיר בחכמתו.**על ידי שיקשור עצמו למדת החכמה, מבואר לעיל בפ' עקב בהגה נ"ה:
+**ומלט את העיר בחכמתו.** על ידי שיקשור עצמו למדת החכמה, מבואר לעיל בפ' עקב בהגה נ"ה:
 
 
 ###### Ba'al Shem Tov, Ecclesiastes 9:1
@@ -21229,5 +21229,5 @@ footnotes:
 [https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/9:1](https://torahapp.org/share/book/Ba%27al%20Shem%20Tov/s/Ecclesiastes/r/9:1)
 
 
-**כי עוף השמים יוליך את הקול ובעל הכנפים יגיד דבר.**ר"ל כי עוף השמים, פירוש על ידי מה תעוף תפלתו של אדם לשמים, יוליך את הקול, היינו שהאדם צריך להוליך את הקול, ועל ידי מה יוליך את הקול על ידי, ובעל הכנפים, הכנפים הידועים שהם יראה ואהבה דחילו ורחימו שנקראו כנפיים וגדפין, וזהו אם יגיד דבר, שדיבורים שלו בתורה ובתפלה יהיו בדחילו ורחימו, מבואר לעיל במאמרים לר"ה ויו"כ אות כ' ע"ש:
+**כי עוף השמים יוליך את הקול ובעל הכנפים יגיד דבר.** ר"ל כי עוף השמים, פירוש על ידי מה תעוף תפלתו של אדם לשמים, יוליך את הקול, היינו שהאדם צריך להוליך את הקול, ועל ידי מה יוליך את הקול על ידי, ובעל הכנפים, הכנפים הידועים שהם יראה ואהבה דחילו ורחימו שנקראו כנפיים וגדפין, וזהו אם יגיד דבר, שדיבורים שלו בתורה ובתפלה יהיו בדחילו ורחימו, מבואר לעיל במאמרים לר"ה ויו"כ אות כ' ע"ש:
 

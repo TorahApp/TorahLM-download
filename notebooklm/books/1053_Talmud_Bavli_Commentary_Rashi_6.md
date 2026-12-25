@@ -105555,7 +105555,7 @@ They are mentally crafty – like the first human; but they consider themselves 
 מבתש - מפציר וחברו בשבועות (דף ל:). מבתש גרסינן בבי"ת ולא בכ"ף:
 
 
-***Mevatash*:** Plead. And its colleague (another example) is in Shevuot (30b). We teach the version, *mevatash*, with a [letter], **, and not with a *kaf*.
+***Mevatash*:** Plead. And its colleague (another example) is in Shevuot (30b). We teach the version, *mevatash*, with a [letter], , and not with a *kaf*.
 
 
 ###### Rashi on Chullin 7b:10:2
@@ -162379,7 +162379,7 @@ In a thick broth - [with] finely [cut] meat [throughout], and fat [in it], such 
 [https://torahapp.org/share/book/Rashi%20on%20Chullin/r/122a:7:1](https://torahapp.org/share/book/Rashi%20on%20Chullin/r/122a:7:1)
 
 
-הכי גרסינן **אלא לעולם פלטתו סכין לרבי ישמעאל נמי לא בטיל ורב הונא דאמר אליבא דר"ע**- כלומר הא דאמר רב הונא לעיל העור מבטלו אליבא דר"ע אמרה וההיא דר' יהודה אליבא דר' ישמעאל:
+הכי גרסינן **אלא לעולם פלטתו סכין לרבי ישמעאל נמי לא בטיל ורב הונא דאמר אליבא דר"ע** - כלומר הא דאמר רב הונא לעיל העור מבטלו אליבא דר"ע אמרה וההיא דר' יהודה אליבא דר' ישמעאל:
 
 
 
@@ -171527,7 +171527,7 @@ In a thick broth - [with] finely [cut] meat [throughout], and fat [in it], such 
 [https://torahapp.org/share/book/Rashi%20on%20Chullin/r/137a:16:1](https://torahapp.org/share/book/Rashi%20on%20Chullin/r/137a:16:1)
 
 
-**רבי יוסי**לא גרסינן בהא מתניתא. ומיהו על כרחך הני קראי דריש להו ר' יוסי מדאמר אין לי אלא קציר דאיהו דדייק לישנא דקרא ומוקי להו במידי דאורחיה:
+**רבי יוסי** לא גרסינן בהא מתניתא. ומיהו על כרחך הני קראי דריש להו ר' יוסי מדאמר אין לי אלא קציר דאיהו דדייק לישנא דקרא ומוקי להו במידי דאורחיה:
 
 
 ###### Rashi on Chullin 137a:16:2

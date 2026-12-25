@@ -1415,7 +1415,7 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 **ויאכילך את המן למען הודיעך** מלמד שבאכילת המן ניתן להם דעה וכן בעזרא הוא אומר (ע"ש וצ"ע) ומנך נתת להם להשכילם וזהו לא ניתנה תורה אלא לאוכלי המן:
 
 
-**He fed you the *mon* … in order to inform you.**This teaches that eating *mon* gives them intelligence. Similarly Ezra states, “You also gave Your good spirit to instruct them, and did not withhold Your *mon*from their mouth” (Nechemia 9:20). This is the meaning of the statement (Yalkus Shimoni Shemos 13): The Torah was only given to those who eat *mon*.
+**He fed you the *mon* … in order to inform you.** This teaches that eating *mon* gives them intelligence. Similarly Ezra states, “You also gave Your good spirit to instruct them, and did not withhold Your *mon* from their mouth” (Nechemia 9:20). This is the meaning of the statement (Yalkus Shimoni Shemos 13): The Torah was only given to those who eat *mon*.
 
 
 ###### Kitzur Ba'al HaTurim on Deuteronomy 8:3:2
@@ -2849,7 +2849,7 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 **אשרה** בגימ' דיין שאינו הגון שכל המעמיד דיין שאינו הגון כאילו נוטע אשרה אצל המזבח:
 
 
-***Asherah* tree.** The numerical value of this term (506) is the same as the value of the phrase, “a judge who is not fitting” [*dayan she’aimo hagon*]. For anyone who appoints a judge who is not fitting is considered as if he planted an *Asherah*tree near the altar.
+***Asherah* tree.** The numerical value of this term (506) is the same as the value of the phrase, “a judge who is not fitting” [*dayan she’aimo hagon*]. For anyone who appoints a judge who is not fitting is considered as if he planted an *Asherah* tree near the altar.
 
 
 ###### Kitzur Ba'al HaTurim on Deuteronomy 16:21:2
@@ -2860,7 +2860,7 @@ These are the words (1:1) - This is a hint for three times [eleh = 1; devarim, p
 **אשרה כל עץ אצל מזבח** בגי' רשע אצל צדיק:
 
 
-***Asherah*or any tree near the altar.** The numerical value of this phrase (894) is the same as the value of the phrase, “wicked near righteous” [*rasha etzel tzadik*]
+***Asherah* or any tree near the altar.** The numerical value of this phrase (894) is the same as the value of the phrase, “wicked near righteous” [*rasha etzel tzadik*]
 
 
 

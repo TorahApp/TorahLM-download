@@ -6280,7 +6280,7 @@ Heb. נעוה, as in (Isa. 21:3): “I have become confused (נעויתי) from 
 [https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/14:15:1](https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/14:15:1)
 
 
-**פֶּתִי יַאֲמִין.** לְדִבְרֵיהֶם וְנִסָּת אַחֲרֵיהֶם. דָּבָר אַחֵר: **בִּשְׂחוֹק יִכְאַב לֵב,** ״שְׂחוֹק לִכְסִיל עֲשׂוֹת זִמָּה״ (משלי י:כג), וְסוֹפוֹ **יִכְאַב לֵב.** **סוּג לֵב** – רָשָׁע, כְּמוֹ ״כֶּסֶף סִיגִים״ (משלי כו:כג). סוּג הוּא שֵׁם הַפְּסֹלֶת, סוּג הוּא הַכֶּסֶף הַמְעֻרְבָּב בַּפְּסֹלֶת:
+**פֶּתִי יַאֲמִין.** לְדִבְרֵיהֶם וְנִסָּת אַחֲרֵיהֶם. דָּבָר אַחֵר: **בִּשְׂחוֹק יִכְאַב לֵב,** ״שְׂחוֹק לִכְסִיל עֲשׂוֹת זִמָּה״ (משלי י:כג), וְסוֹפוֹ **יִכְאַב לֵב. סוּג לֵב** – רָשָׁע, כְּמוֹ ״כֶּסֶף סִיגִים״ (משלי כו:כג). סוּג הוּא שֵׁם הַפְּסֹלֶת, סוּג הוּא הַכֶּסֶף הַמְעֻרְבָּב בַּפְּסֹלֶת:
 
 
 **A fool believes** their words and is enticed after them. Another explanation: **with laughter the heart aches** It is sport for a fool to carry out a sinful plot (above 10:23), and ultimately, his heart will ache. The one with an impure heart is a wicked man, as in (below 26:23) “Impure (סיגים) silver.” סיג is the name of the dross. סוג is the silver mixed with the dross.
@@ -10276,7 +10276,7 @@ Heb. נעוה, as in (Isa. 21:3): “I have become confused (נעויתי) from 
 [https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/22:28:1](https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/22:28:1)
 
 
-**אַל תַּסֵּג גְּבוּל עוֹלָם.** אַל תָּשֵׁג אָחוֹר מִנְהַג אֲבוֹתֶיךָ. וְאָמְרוּ זִכְרוֹנָם לִבְרָכָה (תורת כהנים קדושים פרשתא א פרק ג): הַמַּנִּיחַ כַּלְכָּלָה תַּחַת הַגֶּפֶן בִּשְׁעַת בְּצִירָה כְּדֵי שֶׁיִּפּוֹל בְּתוֹכוֹ הַפֶּרֶט, עַל זֶה נֶאֱמַר **אַל תַּסֵּג גְּבוּל וְגוֹ׳.** **תַּסֵּג** כְּמוֹ ״יִסּוֹגוּ אָחוֹר״ (תהלים קכט:ה):
+**אַל תַּסֵּג גְּבוּל עוֹלָם.** אַל תָּשֵׁג אָחוֹר מִנְהַג אֲבוֹתֶיךָ. וְאָמְרוּ זִכְרוֹנָם לִבְרָכָה (תורת כהנים קדושים פרשתא א פרק ג): הַמַּנִּיחַ כַּלְכָּלָה תַּחַת הַגֶּפֶן בִּשְׁעַת בְּצִירָה כְּדֵי שֶׁיִּפּוֹל בְּתוֹכוֹ הַפֶּרֶט, עַל זֶה נֶאֱמַר **אַל תַּסֵּג גְּבוּל וְגוֹ׳. תַּסֵּג** כְּמוֹ ״יִסּוֹגוּ אָחוֹר״ (תהלים קכט:ה):
 
 
 **Do not remove an ancient boundary** Do not turn away from the custom of your forefathers. Our Sages of blessed memory said: If one places a basket under a vine at the time of vintage so that the fallen grapes should fall into it, concerning this was stated: “Do not remove an ancient boundary, etc.” **remove** Heb. תסג, as in (Ps. 129:5) “and shall draw backwards (ויסגו).”
@@ -11285,7 +11285,7 @@ Heb. נעוה, as in (Isa. 21:3): “I have become confused (נעויתי) from 
 [https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/25:11:1](https://torahapp.org/share/book/Rashi%20on%20Proverbs/r/25:11:1)
 
 
-**תַּפּוּחֵי זָהָב.** כְּעֵין כַּפְתּוֹרִין מְצֻיָּרִין עַל **מַשְׂכִּיּוֹת כָּסֶף.** **מַשְׂכִּיּוֹת** כֵּלִים הַמְצֻפִּין בְּכֶסֶף, כְּמוֹ ״וְשַׂכֹּתִי כַפִּי״ (שמות לג:כב):
+**תַּפּוּחֵי זָהָב.** כְּעֵין כַּפְתּוֹרִין מְצֻיָּרִין עַל **מַשְׂכִּיּוֹת כָּסֶף. מַשְׂכִּיּוֹת** כֵּלִים הַמְצֻפִּין בְּכֶסֶף, כְּמוֹ ״וְשַׂכֹּתִי כַפִּי״ (שמות לג:כב):
 
 
 **golden apples** Like knobs depicted on silverplated vessels. **silverplated vessels** Heb. משכיות כסף, vessels plated with silver, as in (Ex. 33:22): “and I will cover (ושכתי) you with My hand.”
@@ -31517,8 +31517,8 @@ but the wind comes and clears them away, makes them pass away, and no rain falls
 [https://torahapp.org/share/book/Rashi%20on%20Job/r/38:1:1](https://torahapp.org/share/book/Rashi%20on%20Job/r/38:1:1)
 
 
-**(מענה מן הסערה): 
-מִן הַסְּעָרָה:** מְנֵה שְׂעָרוֹת שֶׁלְּךָ, וַאֲשִׁיבְךָ דְּבָרִים כְּנֶגְדָּן. מִן הַסְּעָרָה שֶׁחֵרַפְתַּנִי ״אֲשֶׁר בַּסְּעָרָה יְשׁוּפֵנִי״ (איוב ט:יז) – מִמֶּנָּה אָשִׁיב לְךָ, כַּאֲשֶׁר תִּשְׁמַע בְּסוֹף הָעִנְיָן: ״מִי פִלַּג לַשֶּׁטֶף תְּעָלָה״ (איוב לח:כה) – גּוּמָא לְכָל שֵׂעָר. דָּבָר אַחֵר: בַּסְּעָרָה הִכָּהוּ, בַּסְּעָרָה רִפְּאָהוּ. כִּדְמְפָרֵשׁ בְּסִפְרֵי (ילקוט שמעוני תורה רלה):
+**(מענה מן הסערה):** 
+**מִן הַסְּעָרָה:** מְנֵה שְׂעָרוֹת שֶׁלְּךָ, וַאֲשִׁיבְךָ דְּבָרִים כְּנֶגְדָּן. מִן הַסְּעָרָה שֶׁחֵרַפְתַּנִי ״אֲשֶׁר בַּסְּעָרָה יְשׁוּפֵנִי״ (איוב ט:יז) – מִמֶּנָּה אָשִׁיב לְךָ, כַּאֲשֶׁר תִּשְׁמַע בְּסוֹף הָעִנְיָן: ״מִי פִלַּג לַשֶּׁטֶף תְּעָלָה״ (איוב לח:כה) – גּוּמָא לְכָל שֵׂעָר. דָּבָר אַחֵר: בַּסְּעָרָה הִכָּהוּ, בַּסְּעָרָה רִפְּאָהוּ. כִּדְמְפָרֵשׁ בְּסִפְרֵי (ילקוט שמעוני תורה רלה):
 
 
 **from the tempest** Heb. מן הסערה. Count your hairs and I will give you as many answers. From the tempest with which you reproached Me (above 9:17), “He Who would crush me with a tempest,” I will answer you, as you will hear at the end of the chapter (verse 25), “Who has separated a place for the hair?” a shaft for every hair. Another explanation: With a tempest He afflicted him, and with a tempest He healed him, as is explained in Sifrei(?).
@@ -68160,7 +68160,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nehemiah/r/12:37:2](https://torahapp.org/share/book/Rashi%20on%20Nehemiah/r/12:37:2)
 
 
-**וְנֶגְדָּם עָלוּ.** וּלְפָנֵיהֶם עָלוּ מִ**שַּׁעַר הָעַיִן** **לְמַעֲלוֹת** שֶׁל **עִיר דָּוִד** וְאוֹתָן **מַעֲלוֹת** הָיוּ **לַחוֹמָה**:
+**וְנֶגְדָּם עָלוּ.** וּלְפָנֵיהֶם עָלוּ מִ**שַּׁעַר הָעַיִן לְמַעֲלוֹת** שֶׁל **עִיר דָּוִד** וְאוֹתָן **מַעֲלוֹת** הָיוּ **לַחוֹמָה**:
 
 
 **and opposite them** And before them they ascended from the Fountain Gate to the steps of the City of David, and those steps led to the wall.
@@ -77468,7 +77468,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וַיְצַפֵּהוּ מִפְּנִימָה זָהָב.** בִּפְנִים הַהֵיכָל, שֶׁהוּא הַבַּיִת הַגָּדוֹל, חִפָּה זָהָב, וְלֹא הָאוּלָם; וְזֶהוּ שֶׁמְפָרֵשׁ וְהוֹלֵךְ הֵיאַךְ עָשָׂה: **וְאֶת הַבַּיִת הַגָּדוֹל חִפָּה** מִבִּפְנִים כָּל הַבַּיִת, זָהָב טָהוֹר **חִפָּה עֵץ בְּרוֹשִׁים**, שֶׁכָּל הַבַּיִת הַדְּבִיר וְהַהֵיכָל, צִפָּה מִתְּחִלָּה עֲצֵי בְרוֹשִׁים, וְאַחַר כָּךְ **וַיְחַפֵּהוּ זָהָב טוֹב** עַל קִירוֹת הַבְּרוֹשִׁים. וּמִשּׁוּם צִפּוּי זָהָב שֶׁרָצָה לְצַפּוֹת הַבַּיִת, חִפָּהוּ מִתְּחִלָּה בָּעֵצִים כְּדֵי שֶׁיִּתְקַיֵּם הַזָּהָב בְּחֹזֶק שֶׁהָיָה מְחַזֵּק לַזָּהָב בְּמַסְמְרִים, בְּצִיּוּרֵי הָעֵץ שֶׁהָיָה מְצַיֵּר צִיּוּרִין בָּעֵץ תִּמֹּרִים, הֵם אִילָנוֹת, כְּמִין תְּמָרִים וּכְרוּבִים, וּבִמְלָכִים (שם) כְּתִיב ״וְקָלַע עֲלֵיהֶם מִקְלַעוֹת כְּרוּבִים וְתִמֹּרוֹת וּפְטוּרֵי צִצִּים״ (מלכים א ו:לב), כְּמוֹ ״וַיָּצֵץ צִיץ״ (במדבר יז:כג); ״וּפְטוּרֵי״ (מלכים א ו:לב) – כְּמוֹ פּוֹטֵר אָדָם אִשְׁתּוֹ (גיטין ח:ד), אַנְטְווַארְפִּין בִּלְשׁוֹן אַשְׁכְּנַז (מִפִּי רַבֵּינוּ אֶלְעָזָר בֵּן רַבִּי מְשֻׁלָּם זַ״ל):
 
 
-**and he overlaid it from within with pure gold** The inside of the Heichal, which was the greater house, he overlaid with gold, but not the vestibule, and he proceeds and delineates further how he did it. **And the greater House** He overlaid the entire House with pure gold. **he overlaid with juniper wood** - Heb. עֲצֵי בְרוֹשִּׁים. [This translation follows Yehuda Feliks, *Nature Man in the Bible*, pp.110f.] For the entire House, the Debir and the Heichal, he first overlaid with juniper wood, and afterwards, “he overlaid it with fine gold” over the walls of juniper, and because of the overlaying of gold, with which he wished to overlay the House, he overlaid it first with wood in order that the gold would adhere firmly, for he would reinforce the gold with nails, with the decorations of the wood, for he made decorations in the wood. **palm trees** - Heb. תִּמּרִים. They are trees like a sort of palm trees and cherubim, and in I Kings (6:32) it is written: “and he carved upon them carvings of cherubim and palm trees and open flowers (וּפְטוּרֵי צִצִּים),” like (Num. 17:23) “and it sprouted fruit (וַיָּצֵץ צִיץ)”. And פְטוּרֵי is like “A man frees (פּוֹטֵר) his wife (*entwerfen* in Middle High German). (From Rabbi Eliezer the son of Rabbi Meshullam of blessed memory.)
+**and he overlaid it from within with pure gold** The inside of the Heichal, which was the greater house, he overlaid with gold, but not the vestibule, and he proceeds and delineates further how he did it. **And the greater House** He overlaid the entire House with pure gold. **he overlaid with juniper wood** - Heb. עֲצֵי בְרוֹשִּׁים. [This translation follows Yehuda Feliks, *Nature & Man in the Bible*, pp.110f.] For the entire House, the Debir and the Heichal, he first overlaid with juniper wood, and afterwards, “he overlaid it with fine gold” over the walls of juniper, and because of the overlaying of gold, with which he wished to overlay the House, he overlaid it first with wood in order that the gold would adhere firmly, for he would reinforce the gold with nails, with the decorations of the wood, for he made decorations in the wood. **palm trees** - Heb. תִּמּרִים. They are trees like a sort of palm trees and cherubim, and in I Kings (6:32) it is written: “and he carved upon them carvings of cherubim and palm trees and open flowers (וּפְטוּרֵי צִצִּים),” like (Num. 17:23) “and it sprouted fruit (וַיָּצֵץ צִיץ)”. And פְטוּרֵי is like “A man frees (פּוֹטֵר) his wife (*entwerfen* in Middle High German). (From Rabbi Eliezer the son of Rabbi Meshullam of blessed memory.)
 
 
 
@@ -84042,7 +84042,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20II%20Chronicles/r/31:2:1](https://torahapp.org/share/book/Rashi%20on%20II%20Chronicles/r/31:2:1)
 
 
-**אִישׁ כְּפִי עֲבוֹדָתוֹ.** **הַכֹּהֲנִים לְשָׁרֵת, וְהַלְוִיִּם** לִהְיוֹת מְשׁוֹרְרִים וְשׁוֹעֲרִים, וְכָל אִישׁ וָאִישׁ **עַל עֲבוֹדָתוֹ** הַנְּכוֹנָה:
+**אִישׁ כְּפִי עֲבוֹדָתוֹ. הַכֹּהֲנִים לְשָׁרֵת, וְהַלְוִיִּם** לִהְיוֹת מְשׁוֹרְרִים וְשׁוֹעֲרִים, וְכָל אִישׁ וָאִישׁ **עַל עֲבוֹדָתוֹ** הַנְּכוֹנָה:
 
 
 **each man according to his service** the priests to minister, and the Levites to be singers and gate sentries, and every man at his proper service.

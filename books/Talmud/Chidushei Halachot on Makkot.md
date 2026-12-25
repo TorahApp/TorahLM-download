@@ -462,8 +462,7 @@ Version (He): Vilna Edition (Segments: 203, License: Public Domain)
 [https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Makkot/r/7a:4](https://torahapp.org/share/book/Chidushei%20Halachot%20on%20Makkot/r/7a:4)
 
 
-**
-במשנה** היה משלשל בחבית ונפלה עליו כו' כצ"ל:
+**במשנה** היה משלשל בחבית ונפלה עליו כו' כצ"ל:
 
 
 ###### Chidushei Halachot on Makkot 7a:5

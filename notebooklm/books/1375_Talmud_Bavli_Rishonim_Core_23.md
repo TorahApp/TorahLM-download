@@ -1,8 +1,2320 @@
-# Rosh on Nedarim
+# Rashash on Taanit
 
-פסקי הרא"ש על נדרים
+רש"ש על תענית
 
-Link: [https://torahapp.org/share/book/Rosh%20on%20Nedarim](https://torahapp.org/share/book/Rosh%20on%20Nedarim)
+Link: [https://torahapp.org/share/book/Rashash%20on%20Taanit](https://torahapp.org/share/book/Rashash%20on%20Taanit)
+
+דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
+
+19th-century annotations based on classes that the author, Rabbi Shmuel Strashun, delivered in a synagogue in Lithuania.
+
+Sections: Daf-Comment
+
+Location: Talmud/Bavli/Acharonim on Talmud/Rashash/Seder Moed
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna Edition (Segments: 265, License: Public Domain)
+
+
+## Daf 2a
+
+###### Rashash on Taanit 2a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:1)
+
+
+**במשנה רא"א מיו"ט הראשון ש"ח.** וכ' התוי"ט דהיינו בתפלת יוצר כו' ונ"ל דלא איכפת לן להפסיק כו' כיון דצורך תפלה היא. כבר הקדימו בזה הרשב"א בתשובה הביאו הד"מ בסי' קי"א אות ב' וע"ש וכן הביאו הב"י בסי' רל"ו בקיצור. ואע"ג דהרא"ש בסי' ב' הביא מהירושלמי דאינו יכול להפסיק בהכרזה זהו אליבא דר' יהודה אבל ר"א פליג עליה בהא. תדע דבגמרא מספקא לר"א אי מניסוך גמר לה ומזכירין מאורתא אע"ג דלר"י ל"ל להא מטעם הירושלמי שהביא הרא"ש שם:
+
+
+###### Rashash on Taanit 2a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:2)
+
+
+**שם רי"א העובר כו' האחרון מזכיר.** התוי"ט דקדק מדוע בר"ה קרי ליה השני והכא ק"ל האחרון. ול"נ דלהכי קאמר הכא האחרון כדי לזוגו למלת האחרון שקדם לו וכי"ב כ' התוי"ט בעצמו בר"ה שם במשנה הקודמת ע"ש. [וגדולה מזו כתב בשבועות פ"ז מ"ח ד"ה נתגלגלה] . וכה"ג משני ר"א בסנהדרין (י ב) ואיידי דבעי למיתני עיבור שנה תנא נמי עיבור חדש:
+
+
+###### Rashash on Taanit 2a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:3)
+
+
+**תד"ה אלא. אבל בסדר זרעים אומר כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 2a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:4)
+
+
+**תד"ה וישמע. וכמו ההיא וישמע אליה אלהים.** לכאורה יותר ה"ל למינקט כמו יפתח ה' כו' דדמי' ליה טפי ועליו ג"כ ה"ל לציין:
+
+
+###### Rashash on Taanit 2a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:5)
+
+
+**בא"ד וא"ת כו' יורקמי שר של ברד הוי.** ק"ק מדוע לא מקשי נמי מגבריאל שר של אש דשם. ואין לומר משום דלפעמים הוי לטובה כמו אש דאליהו בהר הכרמל א"כ גם בברד נוכל לומר כן עיין רש"א בח"א:
+
+
+###### Rashash on Taanit 2a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2a:6)
+
+
+**בסה"ד.** צ"ל נמסר:
+
+
+
+## Daf 2b
+
+###### Rashash on Taanit 2b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:1)
+
+
+**גמרא וריו"ח כו' א"ל גשמים היינו פרנסה.** וכן אמר רב יוסף בברכות (לג) מתוך שהיא פרנסה כו':
+
+
+###### Rashash on Taanit 2b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:2)
+
+
+**מה** שהקשה בגבורת ארי (להגאון בעל ש"א וט"א) דריו"ח אדריו"ח כבר קדמו בזה הפרד"ר דרוש כ"א:
+
+
+###### Rashash on Taanit 2b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:3)
+
+
+**שם מה ניסוך המים מאורתא דאמר מר כו'.** הגבו"א כתב מסברא דאין ניסוך המים למחר ע"ש. והוא מפורש בירושלמי פ"ד דסוכה ה"ו הביאו המל"מ פ"י מהל' תומ"ס:
+
+
+###### Rashash on Taanit 2b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:4)
+
+
+**שם וכשם שד"מ הללו א"א להם בלא מים.** כצ"ל:
+
+
+###### Rashash on Taanit 2b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:5)
+
+
+**רש"י ד"ה מלולב. שכשם כו' כדאמרי' בסוכה.** אולי צ"ל כדאמרי' לקמן:
+
+
+###### Rashash on Taanit 2b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/2b:6)
+
+
+**תד"ה העובר לפה"ת ביו"ט האחרון של חג כו'.** כצ"ל:
+
+
+
+## Daf 3a
+
+###### Rashash on Taanit 3a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:1)
+
+
+**רש"י ד"ה לפי שאין נעצרין. אלא חוק גשם הוא מזכיר דרוחות מועילות כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 3a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:2)
+
+
+**תד"ה ואילו. כשאמר על הארץ יהיה טל כו' כתיב ויעש כן.** נ"ל להוסיף עוד ומפרש להדיא ויהי חרב וגו' כתנאו. אבל בתנאי ההיפך לא כתיב רק ויהי כן ולא מפרש להדיא ויהי כו':
+
+
+###### Rashash on Taanit 3a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:3)
+
+
+**בא"ד ועוד מצאתי כשאמר כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 3a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3a:4)
+
+
+**בא"ד וכדומה לזה ויקרא אלהים כו'.** כ"ה שם במדרש:
+
+
+
+## Daf 3b
+
+###### Rashash on Taanit 3b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:1)
+
+
+**גמרא רוח שא"מ חזיא לבי דרי.** ופרש"י ונחייב להזכיר. וקשה דהא טל דברכה וודאי נצרך ואפ"ה לא חייבו חכמים להזכירו ואף דמיעצר וע"כ צ"ל כמש"כ הר"ן דאין החיוב אלא במה שנעצר לגמרי וכמש"כ רש"י בעבים וא"כ רוחות נמי. ויש לחלק קצת. אבל העיקר נ"ל דאה"נ דהוי מצי לשנויי הכי אלא דעדיפא משני ונ"מ למש"כ הר"ן דנהיגין ברוח בהזכרה ובטל בשאלה מפני שהטל מתבקש יותר כו' ע"ש:
+
+
+###### Rashash on Taanit 3b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:2)
+
+
+**שם ל"ק הא דאתא ניחא הא דאתא רזיא.** לכאורה משמע דקאי אזיקא. אבל מפרש"י ותוס' מוכח דקאי אמיטרא. ואולי מפני דלישני ניחא ורזיא מצינו לקמן במיטרא:
+
+
+###### Rashash on Taanit 3b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:3)
+
+
+**שם שימשא דבתר מיטרא כו' למעוטי כו' ושמשא דביני קרחי.** נ"ל דשימשא הראשון דביו"ד פירושו שמש. והב' דח"י הוא מלשון שמשותיך (ישעיה נד) דפי' חלונות ועמש"כ ביומא (כח ב):
+
+
+###### Rashash on Taanit 3b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:4)
+
+
+**רש"י ד"ה אלא דמכניפנא. ואריכת לשון בעלמא הוא כו'.** לעד"נ ליישבו ע"פ מש"כ בס"ד בק"א להט"א במגילה על הא דאיתא שם (ו) למה נקרא שמה רקת כו' מלאים מצות כרמון ע"ש. (ונ"ל דזהו ג"כ כוונת הש"ס בברכות (ד ב) מפני מה ל"נ נו"ן באשרי מפני כו' דכתיב נפלה כו' ארנב"י אפ"ה חזר דוד וסמכן ברוה"ק שנאמר סומך ה' לכל הנופלים ר"ל שרמז בזה על הנו"ן דהכוונה בו על הנפילה (אלא שלא רצה לאמרה בפירוש) מדאמר סומך כו'. מכלל דאיכא נופלים ונכון בע"ה). אולם גי' הע"י דגרס לתרוייהו ע"ש אינו מיושב בזה:
+
+
+###### Rashash on Taanit 3b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:5)
+
+
+**תד"ה בימה"ח. וכן זכרנו כו' מספק מחזירין.** עי' ברכות (יב ב) בתד"ה והלכתא ובס"פ תה"ש ד"ה ומסתברא:
+
+
+###### Rashash on Taanit 3b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:6)
+
+
+**בא"ד דה"ק בירושלמי ומה שאלה כו' אומר בש"ת הזכרה כו' לא כ"ש כו'.** ושם (כט ב) כתבו דש"ס דילן פליג ע"ז:
+
+
+###### Rashash on Taanit 3b:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:7)
+
+
+**בא"ד ואפי' נזכר קודם ש"ת אינו אומר כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 3b:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/3b:8)
+
+
+**תד"ה הא בחרפי. פי' הא דאמר נעצרים כו'.** מה שהקשה בגבו"א דלפ"ז אין דברי התרצן הולכין על סדר אחד. כיוצא בזה מצינו בשבת (ס"ד יב) לגי' ר"ת שהביאו התוס' שם בד"ה שמש. ועמ"ש בברכות (נא) בזה בס"ד. אך בל"ז פירושם אינו מתיישב על לבי:
+
+
+
+## Daf 4a
+
+###### Rashash on Taanit 4a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:1)
+
+
+**גמרא ואר"א כל ת"ח שאינו קשה כברזל כו' א"ל ר"א כו' אנן מהכא מתנינן לה כו'.** בע"י נשמטה מימרא דרב אשי ע"י שגגת המעתיק וסמיך הא דא"ל ר' אבא כו' אמימרא דרבא האי צמ"ר דרתח כו' ונדחק שם הרי"ף לזווגם. ולא עיין בגמרא:
+
+
+###### Rashash on Taanit 4a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:2)
+
+
+**רש"י ד"ה והיינו דא"ל נביא. מדגני בי' כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 4a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:3)
+
+
+**רש"י ד"ה וכתיב אשר לא צויתי. ולא דברתי ליפתח ותהי חק בישראל.** כ"נ דצ"ל. ותיבות מימים ימימה נראה למחוק. ור"ל כדפרש"י שם גזרו שלא יעשה עוד אדם כן וא"כ מוכח דמעשה מגונה היה מדעתו ולא שהשי"ת דבר לו:
+
+
+###### Rashash on Taanit 4a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:4)
+
+
+**בא"ד ואית דל"ג האי ולא דברתי דטעי כו' דל"כ אלא אשר לא צויתי ולא עלתה על לבי.** כצ"ל:
+
+
+###### Rashash on Taanit 4a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:5)
+
+
+**בא"ד ובאגדה קא חשיב כלב כו'.** הוא במ"ר פ' חיי שרה ובס"פ בחוקותי:
+
+
+###### Rashash on Taanit 4a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:6)
+
+
+**תד"ה והיינו.** בהגהת הגרי"פ צ"ל כ"ז איתא במ"ר כו' ע"ש ותמצא ככל הדברים האלה רק בשינוי לשון קצת וכן במדרש חיי שרה:
+
+
+###### Rashash on Taanit 4a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4a:7)
+
+
+**גמרא ר"י היא דאמר משעת הנחתו.** עי' גה"ש. ולעד"נ דר"י דמתניתין סובר דמיוצר של יו"ט האחרון מזכיר דומיא דמיו"ט הראשון דר"א דמסקינן לעיל דמלולב גמר וכ"כ רש"י לעיל (ג) ד"ה הי ר' יהושע (והג"א שציין ע"ד ר' יהושע דהיינו במוסף תמוה מהא דפריך שם אילימא ר' יהושע דמתניתין הא אמר ביו"ט האחרון) אבל ר' יהושע דברייתא ס"ל מליל יו"ט האחרון כמש"כ התוס' (ב ב) ד"ה משעת. וכן מהא דלעיל אילימא ר' יהושע דמתניתין כו' אלא ר' יהושע דברייתא כו' משמע להדיא דפליגי אהדדי (ובירושלמי מקשה מיחלפא שיטתי' דר' יהושע כו' (דקס"ד משעת הנחתו היינו מז') אר"מ שכל היום כשר ללולב ופריך ויזכיר מבערב כו' עיי"ש. ובזה י"ל קצת סתירת פרש"י על הא דמשעת הנחתו אשר עמד עליה הגבו"א וע"ש ותראה שנעלם מעיניו הירושלמי) וסמוך לגשמים משמע ליה לרבא דהוא ליל יו"ט האחרון לכן מוקי לה דוקא כר"י דברייתא:
+
+
+
+## Daf 4b
+
+###### Rashash on Taanit 4b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:1)
+
+
+**גמרא אמר עולא תרי תנאי אליבא דר"י.** הגבו"א הקשה מדוע לא משני הא דידיה הא דרבי' כו' ע"ש. ובירושלמי הלכה ב' משני באמת כן. והנה הואיל דבגמרא דילן איתא להדיא בברייתא דהא דהעובר לפה"ת כו' אמר משום ריב"ב ע"כ בירושלמי שם ט"ס וצ"ל קדמייתא בשם ריב"ב ותנייתא בשם גרמי' ושפיר פשיט כן מהא דאריו"ח כו' ע"ש כי כן דרך האמוראים אחר שאמרו הלכה כפלוני מפרשי אח"כ טעמו כמו בברכות (יד סע"א) וסוכה (מו סע"א) וש"מ. ועוד כיון דבגמרתינו לקמן פסק ריו"ח כר"י בהא דהעובר לפה"ת כו' יש לנו לומר דגם בירושלמי הוא כן. והק"ע במחכ"ת שגה בזה:
+
+
+###### Rashash on Taanit 4b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:2)
+
+
+**שם וכי מתורגמן שואל דבר שא"צ לצבור.** לפמש"כ רש"י לעיל בסמוך בד"ה תרי תנאי והזכרה שיכול להזכיר ביו"ט מזכיר. דמשמע דיש עוד בו צורך עד תשלום תפלת יוצר א"כ מאי מקשה. ע"כ נראה דשיטת גמרתינו היא כפי שפי' הר"ן (וכ"מ מהרא"ש) דברי הירושלמי דהא דמקשה ויזכיר מבערב קאי אפסח ע"ש. אלמא דכבר א"צ בו מבערב:
+
+
+###### Rashash on Taanit 4b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:3)
+
+
+**מה** שהקשה הגבו"א דמ"ל בטעה והתחיל של חול ע"ש. כבר קדמו בזה המ"א בסי' קי"ז ס"ק ב' וישובו הוא ג"כ כעין ישוב המ"א ע"ש:
+
+
+###### Rashash on Taanit 4b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:4)
+
+
+**שם רבה אמר כו' עד שיעבור זמן שחיטת הפסח.** עפרש"י. ומזה ראיה ברורה למש"כ הר"ף והרא"ש בר"פ תה"ש גם לר"י דאמר תה"ש עד ד' שעות מ"מ היכא דטעי וצלי לאחר ד' שעות שכר תפלה יהבו לי' ועי' ר"ס פ"ט בטור וב"י והאחרונים:
+
+
+###### Rashash on Taanit 4b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:5)
+
+
+**מש"כ** הגבו"א דאם נפרש כוונת רבה עד הערב ע"כ ל"ל הא דירושלמי דלית כ"ע תמן דא"כ יש לחוש בליל מוצאי יו"ט דישאל. תמוה דהרי שמע דבמוסף הפסיקו מלהזכיר ואין שאלה בלא הזכרה כדלעיל:
+
+
+###### Rashash on Taanit 4b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:6)
+
+
+**רש"י ד"ה והאריו"ח. דאין אומר בה"ש ביו"ט.** מפרש כן לרווחא דמילתא בכדי שתסוב הקושיא גם על תירוץ הראשון דגברא כו':
+
+
+###### Rashash on Taanit 4b:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:7)
+
+
+**רש"י ד"ה להפסקה איתמר. דכשהוא מפסיק לשאלה בעה"פ פוסק נמי להזכרה.** ור"ל והא דקאמר הלכה כר"י לא קאי אלא על ריש דבריו (וזה דלא כגבו"א ומתורץ קושייתו לקמי' בד"ה ואנן דאמאי לא בעי אהפסקה ג"כ וזהו שדחקו לרש"י) ומש"כ לקמי' בד"ה פסק מלשאול אלמא לא ס"ל כר"י כוונתו לדייק מריש דברי ריו"ח וסרה בזה תמיהת הגרע"א בחדושיו. גם מה שתמה על פרש"י בד"ה הא לן מהא דקאמר הש"ס ואנן דאית לן תרי יומי כו'. הלא רש"י ישב שם במש"כ לר' יהודה דאמר כו'. וכ"מ להגר"א בר"ס קי"ד:
+
+
+###### Rashash on Taanit 4b:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:8)
+
+
+**והנה** שיטת רש"י דשואלין בכ"מ בז' מרחשוון והחילוק הוא רק בהזכרה דבזהמ"ק או לדידן דאית לן פירי בדברא לא מזכירין עד ז' במ"ח ובזמן שאין מקדש בא"י כר"י. ולכן מש"כ הגר"א שם אבל צ"ע דהא לקמן בר"ס קי"ז כו' ולא כרש"י כו' נ"ל דט"ס הוא וצ"ל אלא כרש"י. וס"ל דמאי דקאמר השתא דאתית להכי הא והא כו' הדר ביה מסברא דפירי בדברא וכן בירושלמי ליתא אלא תירוץ השני (וע"ש דמוכח כפי' התוס'). ולפ"ז א"ש בפשיטות שאלת ואנן דא"ל תרי יומי כו' אפי' לפסקא דריו"ח ונכון בעז"ה: מה דמשמע בגבו"א בסד"ה הא לן דר' אלעזר היה תלמיד דריו"ח ורב ולא דשמואל. אישתמיטתיה במחכ"ת גמרא דעירובין (סו) ודב"ב (פב ב) דמבואר שם דשמואל הוה ג"כ רביה וכ"כ הוא עצמו בש"א בראשו:
+
+
+###### Rashash on Taanit 4b:9
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:9](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/4b:9)
+
+
+**רש"י ד"ה לאבא. חבירי.** ועי' ברכות (מז) בפירושו ומש"כ שם:
+
+
+
+## Daf 5a
+
+###### Rashash on Taanit 5a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:1)
+
+
+**במשנה רמ"א עד שיצא ניסן שנאמר כו'.** הגבו"א הקשה דהא לקמן בגמרא אמר דירד להם רביעה שניה בה' בניסן וא"כ מנ"ל עד שיצא ניסן. ול"נ הואיל דהנביא אמר סתם בראשון ולא ביאר באיזה ימים בחדש כדרך הכתובים בכ"מ ש"מ דכל החדש ראוי לכך ואז מעשה שהיה כך היה:
+
+
+###### Rashash on Taanit 5a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:2)
+
+
+**בגמרא שם נמצא עומר הקרב מתבואה של ששה חדשים כו'.** שאלני חכם אחד דהא תנינן במנחות (פה) זורעה קודם לפסח שבעים יום ואעומר קאי ע"ש בתד"ה אין וד"ה וזורעה. והשבתיו דברי התוס' בב"מ (קו ב) שכתבו דהתם דוקא בקרקע חשובה ע"ש:
+
+
+###### Rashash on Taanit 5a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:3)
+
+
+**שם א"ר יהודה שור כשהוא חורש הולך ובוכה.** וכתיב נושא משך הזרע. משמע דבחרישתו נושא גם הזרע וסייעתא למה שפירשתי בס"ד בב"ב (יט) הא דמפולת שורים דבב"מ (קה ב) ע"ש:
+
+
+###### Rashash on Taanit 5a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5a:4)
+
+
+**שם וא"ל ר"נ לרי"צ מ"ד כי קרא כו'.** כצ"ל בו':
+
+
+
+## Daf 5b
+
+###### Rashash on Taanit 5b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/5b:1)
+
+
+**גמרא תנא כתיים עובדים כו'.** כצ"ל וכן בפרש"י ד"ה ששקולה:
+
+
+
+## Daf 6a
+
+###### Rashash on Taanit 6a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6a:1)
+
+
+**גמרא דתניא איזו היא רביעה ראשונה.** בנדרים ליתא מלת ראשונה ועמש"כ לקמן (יט) ברש"י בס"ד:
+
+
+###### Rashash on Taanit 6a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6a:2)
+
+
+**שם אר"ז לנדרים דתנן כו'.** הגה"ש הקשה מדוע לא הביא לשכירות בתים דתני ברישא דמתניתין כו'. ול"נ דר"ז כוון למתניתין דנדרים. (וכמ"ק בנדרים דשם ל"א אלא לנודר ולא הביא דתנן כו' משום דהתם קאי במתניתין דשם) ושם ליתא להא דהמשכיר כו'. והא לא תיקשי מדוע לא הביא ממתניתין דשביעית. די"ל ע"פ הא דאיתא בב"מ (קיד ב) בארבעה לא מצינא בשיתא מצינא ע"ש בפרש"י. אבל בהא דרנב"י לקמן דמייתי הא דתנן בשביעית עד מתי כו'. וטובא איכא התם דמתניין קודם לזה קשיא. לזה י"ל ע"ד שכתבתי בשבת רפ"ב ע"ש. עוד נ"ל ליישב לפי שהגי' שלפנינו שם במשנה היא מאימתי כו' וע"ש בר"ש ושנ"א דמוכח גי' זו בירושלמי וגירסת הגמרא כאן כתב הר"ש דא"א לקיימה. לכן הביאה רנב"י להורות לנו גירסתה ופירש ג"כ טעמה. והוא ע"ד שכתבו התוס' בב"ב (קנט ב) בד"ה א"ל ע"ש ונכון בעז"ה: הגבו"א דייק מהא דר"ז דלת"ק בעינן ג"כ שיגיע או דסגי בחדא אי בירידה אי בשיגיע דא"ת דלא תלי רק בירידה א"כ אין נ"מ בזמנה כלל לת"ק. ול"נ דנ"מ כגון אם ירדו מרביעה ראשונה בלי הפסק עד זמן רביעה שניה והיא בכלל וכרשב"ג ולהכי הקדים הש"ס דבריו בכדי לפרש בהם דברי ר"ז. והשתא מתורץ ג"כ קושייתו לעיל על פי התוס' בנדרים דרשב"ג לא איירי כלל לענין נדר א"כ למאי מייתא הש"ס לדבריו התם. דשפיר מייתא ליה לפרושי ביה דברי ר"ז ונכון בעז"ה:
+
+
+###### Rashash on Taanit 6a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6a:3)
+
+
+**רש"י ד"ה אין היחידים. והואיל כו' בר"ח הוא אין ליחידים להתענות.** נ"ל דחסר בדבריו מלת וכו' ועי' הגהת הב"ח. ובגבו"א לקמן (יו"ד) בסד"ה הגיע ר"ח פי' בכוונתו דר"ל דאין להם להתענות בו ביום הואיל דר"ח הוא ותנן אין גוזרין תענית עה"צ בר"ח. והוא רחוק:
+
+
+
+## Daf 6b
+
+###### Rashash on Taanit 6b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6b:1)
+
+
+**גמרא דאר"י ברי"צ הני ענני דצפרא כו'.** בברכות הגי' רב שמואל ברי"צ וכ"ה גי' התוס' כאן:
+
+
+###### Rashash on Taanit 6b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6b:2)
+
+
+**רש"י ד"ה פרט. לא תפאר כו'.** צ"ע דפרט כתוב הדר הוא ופרט כרמך לא תלקט (ויקרא י״ט:י׳). ואולי דמפרש בזיתים דקתני קאי אדלעיל ור"ל בפרט ועוללות דזיתים ולכן הביא קרא דלא תפאר הכתוב בזיתים. אבל ז"א דפרט ועוללות אינן נוהגות בשאר אילנות זולת בכרם כדמוכח בחולין (קל) וכמש"כ בס"ד בפ"ז דפאה (מ"ב). ושם בחולין דרשינן האי לא תפאר לענין פאה. ועי' ב"ק (צד) בפרש"י ד"ה חייב בפרט ובמש"כ שם:
+
+
+###### Rashash on Taanit 6b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/6b:3)
+
+
+**רש"י ד"ה לגוף. עד שנעשה תוחח.** כצ"ל בב' חתי"ן:
+
+
+
+## Daf 7a
+
+###### Rashash on Taanit 7a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7a:1)
+
+
+**תד"ה אם. והא דאמרי' כו' היינו דוקא ת"ח כו'.** הגבו"א הקשה דהא משני שם הש"ס הא בגדול והא בקטן. מדברי הש"ך ביו"ד סי' רמ"ו ס"ק ח' משמע דמפרש גדול וקטן היינו בחכמה לא בשנים וא"כ זהו תירוץ התוס':
+
+
+
+## Daf 7b
+
+###### Rashash on Taanit 7b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:1)
+
+
+**גמרא אר"ח ב"ח גדול יום הגשמים כיום שנבראו שו"א כו'.** לקמן (ט ב) תניא כו' ללמדך שגדול יוהג"ש כיום שנבראו בו שו"א שנאמר כו'. וה"ל להש"ס למימר הכא ותנא מייתי לה מהכא ולאתויי הברייתא כדרך הש"ס בש"מ כיוצא בזה:
+
+
+###### Rashash on Taanit 7b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:2)
+
+
+**רש"י ד"ה ואתה תשמע. ואומר ונתת מטר על ארצך.** כצ"ל:
+
+
+###### Rashash on Taanit 7b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:3)
+
+
+**רש"י ד"ה ועז פניו ישנא. בש'** (ר"ל שמאלית) וא'. משמע שהיה הנוסחא לפניו בקרא ישנה בה':
+
+
+###### Rashash on Taanit 7b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/7b:4)
+
+
+**תד"ה בראתים. וא"כ משמע דגדול כו' מדמשתבח ביה כו'.** כצ"ל:
+
+
+
+## Daf 8a
+
+###### Rashash on Taanit 8a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8a:1)
+
+
+**גמרא וא"ר אמי מ"ד אם ישך הנחש כו' אם ראית דור כו'.** וכתב הגבו"א ובערכין דריש ר"ל להאי קרא לע"ל כו'. לפלא שהביא מערכין ונעלם מעיניו שגם כאן בסמוך מביא הש"ס להא דר"ל:
+
+
+###### Rashash on Taanit 8a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8a:2)
+
+
+**שם שנאמר ויצו עליה במפגיע.** כצ"ל:
+
+
+###### Rashash on Taanit 8a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8a:3)
+
+
+**רש"י ד"ה שלמודו קשה** (בסופו). שהיא קודם לגמרא. מפרש פנים מלשון לפניו שפירושו קודם:
+
+
+
+## Daf 8b
+
+###### Rashash on Taanit 8b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/8b:1)
+
+
+**תד"ה אלא. ומה שמתרבה בשביל הברכה אית להו רשות למישקל דהיינו כו'.** כצ"ל:
+
+
+
+## Daf 9a
+
+###### Rashash on Taanit 9a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9a:1)
+
+
+**תד"ה עשר. דהמ"ל את תבואת זרעך.** כצ"ל. דזרעך איצטריך למעוטי לוקח (ב"מ פח ב):
+
+
+###### Rashash on Taanit 9a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9a:2)
+
+
+**בא"ד כלומר אם לא תעשר כו'.** וכן בסה"ד לפי' הר"ן. מזה סייעתא לפי' התוי"ט בפ"ג דדמאי מ"ב בד"ה שאינו:
+
+
+
+## Daf 9b
+
+###### Rashash on Taanit 9b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9b:1)
+
+
+**גמרא ללמדך שגדול יום הגשמים כו'.** לעיל (ז ב) ועמש"כ שם:
+
+
+###### Rashash on Taanit 9b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9b:2)
+
+
+**שם וכתיב מכין הרים בכוחו וגו'.** רש"י והגרי"פ והגר"א מחקוהו. ולעד"נ דצ"ל עושה ארץ בכחו מכין תבל בחכמתו וגו'. והוא בירמי' (י) וסמיך ליה לקול תתו המון מים כו' והוא למוד אחר. וכ"מ מפורש במ"ר בראשית פי"ג דר' אושיעה דורש מהך קרא דעושה גדולות כו' ר' אחא מייתי ליה מהכא עושה ארץ כו'. גם הגי' שלפנינו יש ליישב דבסמוך להאי קרא דמכין הרים כו'. כתיב פקדת הארץ ותשוקקה וגו' ונכון בעז"ה:
+
+
+###### Rashash on Taanit 9b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/9b:3)
+
+
+**שם דאלת"ה אבק ועפר מן השמים המ"ל.** לפי הנחת הטעמים דמלת ועפר מוטעמת באתנח. תיבות מן השמים קאי אדלקמי' אירד עליך כו'. אך עומק פשוטו של מקרא נראה כפי' הגמרא וטעמו יתן ה' את מטר ארצך מן השמים (ע"ד הכתוב למטר השמים) אבק ועפר. ירד עליך (פי' המטר הנזכר) עד כו'. וע"ש בביאור:
+
+
+
+## Daf 10a
+
+###### Rashash on Taanit 10a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:1)
+
+
+**רש"י ד"ה בברייתו ש"ע. והקב"ה כינסן כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 10a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:2)
+
+
+**רש"י ד"ה נהור ענני. וחשרת לשון השרת כמו אין שורין דיו.** עי' מהרש"א ולפירושם צ"ל דהח' במקום ה' וכמש"כ בח"א בדרשה דחכשרת. ול"נ לפרש מלשון משחירין דרפ"ה דביצה בגמרא ע"ש וע"ד כבש כשב ועמש"כ בעירובין (קא):
+
+
+###### Rashash on Taanit 10a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:3)
+
+
+**תד"ה קרי. שהמים בעננים מתכשרים.** לפני הרש"א בח"א הי' הגי' מתקשרים בק':
+
+
+###### Rashash on Taanit 10a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:4)
+
+
+**במשנה בג' במ"ח שואלין אה"ג רג"א בז' בו.** ירושלמי בסוף הלכה תני אם היתה שנה חסרה נותנין לה חסרונה כו' דברי רשב"ג ר' אומר לעולם הולכין אחר סידרה אם היתה השנה מעוברת (פירש הק"ע כגון שעיברו השנה אחר ר"ה מיד כו'. ול"נ דמעוברת היא הפך חסרה ר"ל דהיה בין ניסן לחשוון ה' מלאים כמו שפי' בחסרה. או דר"ל דהשנה שעברה היתה מעוברת ולכן יהיה מועד הגשם בשנה זו קודם ג' חשוון) הולכין אחר עיבורה. וכ"ה בתוספתא רק בחילוף הדעות. מחלפה שיטתי' דרבי תמן הוא אמר אחר סידרה וכה הוא אמר אחר עיבורה. פי' הק"ע תמן בערכין כו' ע"ש. ול"נ דמקשה מיניה וביה מ"ש כשהיתה השנה חסרה אינו משנה מסדר שאר שנים ושואלין בג' מ"ח וכשהשנה מעוברת משנה הסדר. ועי' בבבלי ר"ה (טו) לענין ט"ו בשבט ר"ה לאילנות דמסקינן דאף במעוברת הולכין אחר רוב שנים. ולהגבו"א נעלמו הירושלמי והתוספתא ע"ש:
+
+
+###### Rashash on Taanit 10a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:5)
+
+
+**שם כדי שיגיע אחרון שבישראל כו'.** משמע שיש שהולכין לבתיהם בתוך החג ועתוי"ט. וק"ל דהא חייבין בשמחה כל שמונה ועיקרה בזמן המקדש בבשר שלמים וא"כ מוכרח כ"א להיות בירושלים כל שמונה וגם שמיני טעון לינה (סוכה מז). ועי' תוס' ר"ה (ה) ועמש"כ במו"ק (ט) בס"ד. ובחשבון ט"ו ימים שיגיע בהם לקצה א"י עי' בתוי"ט דבר נחמד בזה. אבל תמיהני כיון דביום ט"ו גופי' מתחילין לשאול א"כ לא ישאר רק י"ד ימים. וגם לאותן הדרים בהקרנות יעלו יותר מט"ו יום בעבור האלכסון:
+
+
+###### Rashash on Taanit 10a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:6)
+
+
+**גמרא ובגולה עד ס' בתקופה.** הגבו"א לעיל (ד ב) בד"ה הא לן ר"ל דהכוונה רק על פומבדיתא וכתב ואע"ג דעיר אחת כגון נינוה הצריכה למטר איכא למ"ד בש"ת כו' ע"ש. ותימה דע"כ ל"פ אלא כגון דצריכה בתקופת תמוז דכ"ע לא שאלי אז אבל הכא בס' אחר התקופה דכ"ע שאלי פשיטא דשואלת ג"כ בברכת השנים:
+
+
+###### Rashash on Taanit 10a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:7)
+
+
+**שם אמר שמואל הלכה כחנניא.** מה שהקשה הגבו"א מ"ש מהזכרה דאינה מבערב מטעם דלית כ"ע תמן. כבר ישבו המ"א ר"ס קי"ד והק"נ אות ח':
+
+
+###### Rashash on Taanit 10a:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10a:8)
+
+
+**במשנה הגיע ר"ח כסליו כו' ב"ד גוזרין כו'.** עתוי"ט שכתב ומתניתין דהכא כר' יוסי דהלכה כמותו. ותימה דלדידי' בר"ח כסליו לא התחילו להתענות אלא היחידים כדאמר בעצמו לעיל (ו) וכן פרש"י שם דמתניתין כר"מ וכ"ה בירושלמי:
+
+
+
+## Daf 10b
+
+###### Rashash on Taanit 10b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10b:1)
+
+
+**גמרא ת"ר אל יאמר אדם תלמיד כו' אלא כל ת"ח יחידים.** א"כ משמע דמחוייבים להתענות כיון שהם בכלל יחידים. וכ"נ מהתוס' מדלא הוכיחו דיחיד עדיף מתלמיד מזה דיחיד מחויב ותלמיד רק אם רצה וכ"כ הב"י והאחרונים בר"ס תקע"ה. ולכן בחנם גמגם התוי"ט על הרא"ש והרע"ב שפי' יחידים ת"ח:
+
+
+###### Rashash on Taanit 10b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/10b:2)
+
+
+**שם על החולה ונתרפא ה"ז מתענה ומשלים.** עי' גבו"א. ואישתמיטתי' דברי רש"י לקמן (כה ב) בד"ה ויהיו הצבור:
+
+
+
+## Daf 11a
+
+###### Rashash on Taanit 11a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:1)
+
+
+**גמרא תנא חסוכי בנים משמשין מטותיהם בשני רעבון.** להגבו"א פסיקא ליה דאפי' יש לו בנים הרבה. אם אין לו בת דלא קיים עדיין מצות פ"ו לב"ה מותר ג"כ. ולעד"נ דזה תלוי בדין דשהה עמה עשר שנים ולא ילדה כו' ביבמות (סד) דהביא הנ"י שם דיש שפי' דכל שיש לה ולד א' אין כופין ושלזה הסכים הרשב"א. וכתב עוד דלכ"ע אם לא ילדה אלא זכרים או נקבות אע"פ שזו"נ היא המצוה אין כופין להוציא:
+
+
+###### Rashash on Taanit 11a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:2)
+
+
+**שם אלא שציער עצמו מן היין.** ר"ל בהימים הראשונים שלא עלו לו למנין הנזירות. כי הימים העולין המצוה רבה על החטא ומבטלו כמש"כ התוס' בריש נזיר:
+
+
+###### Rashash on Taanit 11a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:3)
+
+
+**שם ומה זה שלא ציער עצמו אלא מדבר אחד נקרא קדוש.** מדלא קאמר אלא מן היין כדלעיל. נראה דמפרש קדוש יהיה (במה) גדל פרע כו':
+
+
+###### Rashash on Taanit 11a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11a:4)
+
+
+**רש"י ד"ה כל פרסה. ואיהו לא מסתפי ממעיינא כו' וכדאיתא בב"מ כו'.** יותר ה"ל להביא הא דפסחים (פט ב) דהוה אכיל סגי:
+
+
+
+## Daf 11b
+
+###### Rashash on Taanit 11b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11b:1)
+
+
+**רש"י ד"ה כאילו קדוש.** מש"כ המהרש"א עליו (בתד"ה כאילו) א"א להולמו ע"ש:
+
+
+###### Rashash on Taanit 11b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11b:2)
+
+
+**גמרא במה שימש משה כל ז' ימי המלואים.** בגבו"א הקשה אמאי לא שאלו נמי על יום השמיני ע"ש. ולפלא שלא הביא מדברי התוס' בע"ז שם ד"ה במה שכפי שכתבו שם מיושב היטב ע"ש:
+
+
+###### Rashash on Taanit 11b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/11b:3)
+
+
+**רש"י ד"ה וה"ג מאי קסבר ר"ה. כגון זה שלא קבל תענית של לילה זה מאתמול כו'.** נ"ל דר"ל דאילו בשעה שקבל עליו התענית של יום היה מתנה גם על הלילה שאחריו אין זה נקרא תענית שעות כיון שצרפה ליום הקודם בקבלה אחת ה"ל כיומא אריכתא:
+
+
+
+## Daf 12a
+
+###### Rashash on Taanit 12a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12a:1)
+
+
+**גמרא כל תענית שלא קבל עליו מבעו"י לש"ת.** ברי"ף מסיים שנאמר קדשו צום:
+
+
+###### Rashash on Taanit 12a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12a:2)
+
+
+**רש"י ד"ה הא דאמרת. ואם אכל קודם חצות אין בכך כלום כו'.** ר"ל דרשאי לאכול אף שקבל עליו להתענות עד חצי היום וכמש"כ לקמן בד"ה לצעורי נפשי' ובד"ה לשמוטי ולעיל בד"ה וה"ג מאי קסבר:
+
+
+###### Rashash on Taanit 12a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12a:3)
+
+
+**רש"י ד"ה ואי יתיב מאי. מי סליק לתענית אי לא.** נראה משום די"ל דל"א שמואל אלא לענין תפלת עננו אבל מ"מ שם תענית עליו לענין קבלת שכר ואמר רבה ב"ש דדמי למפוחא כו' לומר שאין מקבל עליו שכר כמש"כ התוס' בע"ז (לד) ד"ה מתענין. או דשאל לענין אם נדר קודם לכן להתענות יום אחד אם יצא ידי חובתו בתענית זה (עי' ברא"ש) ולחנם גמגם עליו הגבו"א:
+
+
+
+## Daf 12b
+
+###### Rashash on Taanit 12b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:1)
+
+
+**גמרא אי לא מצי לא מצער נפשי'.** עי' בגבו"א. וכבר קדמו בזה הרא"ש בפ"ק דשבת סי' כ"ה בסופו ע"ש:
+
+
+###### Rashash on Taanit 12b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:2)
+
+
+**שם רב יהושע בריה דרב אידי איקלע לבי רב אשי.** כצ"ל. וכ"ה בשבת (סה"ד בהקדמה) וכ"ה ברי"ף ורא"ש כאן ושם:
+
+
+###### Rashash on Taanit 12b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:3)
+
+
+**תד"ה דאי. ומש"ה קאמר שמואל** (ר"ל בהאי לישנא משום) דלוה כו' (דקאמר רב) דוקא כו':
+
+
+###### Rashash on Taanit 12b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:4)
+
+
+**במשנה אוכלין ושותין מבעו"י.** כתב הגבו"א דלהכי לריו"ח בפסחים (נד ב) בהש"מ שלהם אסור ול"א ספיקא דרבנן לקולא דא"כ ניקל נמי בבהש"מ דאפוקי יומא והוי תרי קולי דסתרי אהדדי וע"ש דהאריך בראיות. ומה יענה להא דרבי דס"ל בעירובין (לב ב) דכ"ד שהוא משום שבות ל"ג עליו בבהש"מ וכן לשמואל בפסחים שם דס"ל דבהש"מ שלהם ושל ט"ב מותר (ועמש"כ עליו בס"ד בר"ה כט) וגם אישתמיטתי' מש"כ המרדכי במכלתין (סי' תרל"א). וכן הב"י ר"ס תקס"ב בשם הג"מ דלכ"ע אסור בהש"מ דאפוקי יומא דמספיקא לא נפיק מאיסורא ועמ"א סי' שמ"ב:
+
+
+###### Rashash on Taanit 12b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:5)
+
+
+**רש"י ד"ה בפלגא. קרו ויחל.** הוא כפי מה שהביא הרא"ש בשלהי פ' בני העיר ממס' סופרים ע"ש:
+
+
+###### Rashash on Taanit 12b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/12b:6)
+
+
+**תד"ה מה. דהא ל"כ בקרא אלא כו' וקדשו צום אבל אכילה לא כו'.** דעתם בפתרון מלת צום כדעת הרד"ק בשם אביו במלכים א' (כא ט) ע"ש:
+
+
+
+## Daf 13a
+
+###### Rashash on Taanit 13a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:1)
+
+
+**גמרא במים ולא בנתר ולא בחול.** לקמן (ע"ב) איתא ג"כ ולא באהל:
+
+
+###### Rashash on Taanit 13a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:2)
+
+
+**רש"י ד"ה בנחמיה בן חכלי'. כתיב בעזרא.** ר"ל דהמסופר בנחמיה הוא ג"כ מה שנעשה ע"י עזרא ולכן צריך לכוונם אהדדי:
+
+
+###### Rashash on Taanit 13a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:3)
+
+
+**רש"י ד"ה כ"ש משום אבל. וכש"כ אבל ממש שמתו מוטל לפניו.** ר"ל שהיה מוטל לפניו וראה מיתתו לאפוקי חורבן הבית דלא ראהו כלל. אבל כ"ז שמוטל לפניו ממש דעת הרמב"ם בפ"א מהל' אבל ה"ב דמותר ברחיצה ושא"ד והרמב"ן חולק עליו בזה:
+
+
+###### Rashash on Taanit 13a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:4)
+
+
+**תד"ה אר"ח. ויהיב תותי כרעי'.** נראה דצ"ל כריה כמו שפי' תחת הכר. אך מש"כ כדי ללחלחו משמע דר"ל שהיה מעביר אח"כ הכר על עיניו תמוה. ונ"ל דגם זה ט"ס וצ"ל כדי לנגבו ומעביר אח"כ הסמרטוט על עיניו והוא כמו דאיתא בבבלי יומא (עח) ע"ש. ובירושלמי שלפנינו הגי' תחות כדה. ופי' הק"ע תחת הכד ע"ש ולא זכר מהגמרא דיומא ולא מדברי התוס':
+
+
+###### Rashash on Taanit 13a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:5)
+
+
+**תד"ה טבילה. מדלא קאמר מ"ל טבילה בחמין דכשרה כגון כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 13a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13a:6)
+
+
+**תד"ה וכן. וקשיא לר"ח דאמר אבל אסור כו'.** ר"ל אפילו פניו ידיו ורגליו כמש"כ לקמן בס"ד ומיושב קושיית הגה"ש:
+
+
+
+## Daf 13b
+
+###### Rashash on Taanit 13b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:1)
+
+
+**גמרא אילימא בחמין כו'.** כתב הרש"א דה"מ לסיוע לרפרם בר פפא מהא כו' ע"ש. ולפמש"כ לעיל דלר"ח אסור אפי' פניו ידיו ורגליו בצונן וכ"כ הגבו"א וכ"מ מדכייל לאבל בהדי ט"ב (ורש"י פי' לעיל דאבל הוא כש"כ מט"ב). וט"ב אסור בזה כמו שהביא הרא"ש והר"ן מפסחים א"כ לא מיבעיא דלא מסייע ליה אלא אדרבה שיקשה עליו למה אין הבוגרת רשאה כדפריך אילימא בחמין כו' וכדפי' הרש"א בעצמו. ובזה מיושב מה שתמה בגה"ש לקמן דלר"ח לא צריך כלל לאוקימתא דכיחול ופירכוס:
+
+
+###### Rashash on Taanit 13b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:2)
+
+
+**שם והאר"ח אבל אסור להושיט כו'.** לעיל מייתי לה בשם רב ששת ול"מ למי שיעיר בזה. וגם לפמש"כ בסמוך יהיה קשה דר"ח אדר"ח:
+
+
+###### Rashash on Taanit 13b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:3)
+
+
+**שם ואם לעבר את הזוהמא מותר.** להגבו"א אישתמיט בכאן הטוש"ע ר"ס תרי"ד דביוה"כ אסור לסוך להעביר הזוהמא והוא מהירושלמי:
+
+
+###### Rashash on Taanit 13b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:4)
+
+
+**שם אדברי' כו' בין גואל לרופא כו' מיתיבי כו'.** ק"ל מדוע לא הביא הש"ס הכא הא דתני ר' אושעיא כו' (שבת כד) ותענית כו' ואומר מעין המאורע בש"ת דמוכח דאף בתע"צ ממש יחיד אומרה בש"ת. ועמש"כ בברכות (כו):
+
+
+###### Rashash on Taanit 13b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:5)
+
+
+**שם ומאי שייר דהאי שייר.** לכאורה תימה דהא שייר טובא דבאמצעיות אוכלין מבעו"י ואסורין ברחיצה סיכה כו' משא"כ בראשונות. ואולי קצר הש"ס הברייתא ולא הביאה בשלימות. אח"ז מצאתי שכוונתי בזה להגבו"א. ועי"ל ע"פ דאיתא בתוספתא פ"א כל שאמרו אוכלין ושותין מבעו"י אסורין במלאכה ברחיצה כו'. כל אלו שאמרו אוכלין ושותין משחשיכה מותרין במלאכה ברחיצה כו'. אלמא דתליין כולהון אהדדי. אולם יש עוד חילוק בינם לענין אנשי משמר ואנשי ב"א בפרק דלקמן. ואולי בפלוגתא לא קמיירי. עוד יש חילוק ביניהם לענין עוברות ומיניקות לקמן (יד). ואפשר הואיל דגם בשבע לא היו מתענין לא חשיב להו:
+
+
+###### Rashash on Taanit 13b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:6)
+
+
+**שם** (בסה"ע) הא לכל דבריהן כו'. נ"ל שהיה כתוב בר"ת לכ"ד והכוונה לעשרים וארבעה ובטעות פתרן המעתיק לכל דבריהן. וכן לקמן בדף הסמוך:
+
+
+###### Rashash on Taanit 13b:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:7)
+
+
+**רש"י ד"ה אין הבוגרת. שהביאה ב' שערות.** נ"ל למחוק מכאן ולהציגם למטה גבי הא נערה:
+
+
+###### Rashash on Taanit 13b:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:8)
+
+
+**רש"י ד"ה זאת אומרת. מדמוקמינן כו'.** עי' בגה"ש מה שהניח בצע"ג. ואנכי תמה דהלא במו"ק (יז ב) אמר ר"ח גופי' האי ז"א באמת על הברייתא. אשר לזאת נלע"ד שחיסר המעתיק בגמרות שלפנינו וצ"ל קודם הך ז"א דאר"ח. ת"ש דאר"א הכהן כו' התם בשתכפוהו כו' דתניא תכפוהו כו' כמובא למעלה (כדרך הש"ס בכ"מ דמאי דמביא ללישנא קמא לתיובתא או לסייע מביאם לל"ב להפך) וע"ז אומר ר"ח ז"א כו' וקאי על הברייתא כדאמר במו"ק ונכון בס"ד:
+
+
+###### Rashash on Taanit 13b:9
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:9](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:9)
+
+
+**תד"ה מאי. ונדבות באות מן המעשר כדאמר וזבחת שלמים כו' גבי מעשר.** עי' הגהות הב"ח. ועמש"כ במגילה (ח) בס"ד:
+
+
+###### Rashash on Taanit 13b:10
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:10](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/13b:10)
+
+
+**תד"ה ותסברא.** עי' רש"א. ומש"כ דא"כ מאי כתבו כו' ע"ש. אי משום הא לא איריא דנ"ל דתיבת ותסברא שבתוך דבריהם הוא דבור חדש וכ"מ בהגהות הב"ח. ועכ"ז הוא מגיה על דרך הרש"א:
+
+
+
+## Daf 14a
+
+###### Rashash on Taanit 14a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:1)
+
+
+**גמרא שבהן י"ח התרעות כו'.** הקשה הגבו"א דהא כ"א הוו דגם בברכת גואל היו תוקעין כמבואר בפרק דלקמן ותירוצו דחוק. וכבר קדמו בהקושיא הלח"מ בפ"ד מה"ת הל' י"ז ותירץ דלא חשיב אלא הבאות מחמת ברכות הנוספות:
+
+
+###### Rashash on Taanit 14a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:2)
+
+
+**שם והתניא כו' חגב כו' מדצעקה בפה התרעה בשופרות.** עי' בב"ק (פ ב) תד"ה על החגב שכתבו וי"ל דהתם בפה. וק"ל א"כ תסייע מתני' זו למ"ד התרעה בפה:
+
+
+###### Rashash on Taanit 14a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:3)
+
+
+**רש"י ד"ה מילי דצינעא. מתריעין בבהכ"נ וכ"ד נמי בבהכ"נ.** ר"ל אלו היו מתריעין או מתפללין כ"ד בשלש שניות היו בבהכ"נ. אבל בשבע אחרונות היה הכל ברחוב כמבואר בפרק דלקמן ובר"פ בני העיר:
+
+
+###### Rashash on Taanit 14a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:4)
+
+
+**רש"י ד"ה בשופרות. וסתם תרועה פשוטה לפניה ולאחריה כו' על כל ברכה יבבא אחת.** לקמן (טז ב) מבואר דבאחת היו תוקעין ומריעין ותוקעין ובאחת מריעין ותוקעין ומריעין וכן כולם. וכן תפס הלח"מ שם את הב"י בסי' תקע"ט בכזה ע"ש:
+
+
+###### Rashash on Taanit 14a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14a:5)
+
+
+**רש"י ד"ה כי פליגי בעננו. במתריעין דאמרינן בעלמא כו' והאי דקתני בעלמא מתריעין בעננו.** ר"ל בעננו לבד ולא בשופרות וכן הבינו הגבו"א. והא דלא פי' כפשוטא דפליגי במתריעין דמתניתין שלפנינו וסובר דנכלל בה תרוייהו שופרות ועננו. משום דא"כ הוה א"ש גם לדידי' הא דלא היו מתריעין (ור"ל בשופרות ועננו) אלא צועקין (לבד). וכן לא הוה א"ש גם לדידיה הא דעל אלו מתריעין בשבת. ולחנם גמגם עליו בגבו"א:
+
+
+
+## Daf 14b
+
+###### Rashash on Taanit 14b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:1)
+
+
+**גמרא מיתיבי אר"י אימתי כו' הכל לפי המקומות.** לפמש"כ הגבו"א לעיל (דף ב) בד"ה הא לן דדוקא בעיר גרידא אמר רבי דבש"ת אבל לא במחוז כגון פומבדיתא וכל דסגי קבא דידה ע"ש. לא א"ש הקושיא מר"י דדילמא כוונתו דוקא על מחוז שלם:
+
+
+###### Rashash on Taanit 14b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:2)
+
+
+**שם ת"ש דתניא בשני מטין עם הערב.** כצ"ל ועי' גירסת הרי"ף והרא"ש:
+
+
+###### Rashash on Taanit 14b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:3)
+
+
+**שם היו לו שני פתחים כו'.** כה"ג במו"ק (יג ב) וע"ש:
+
+
+###### Rashash on Taanit 14b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:4)
+
+
+**שם אלא א"כ נענה כיהושע ב"נ שנאמר כו' קום לך כו'.** בירושלמי פ"ב הל' ו' מבואר דיהושע נענה שא"ל הקב"ה קם לך (ח"ו כתיב) דרשינן ליה קם לך ההוא דאדכרת ר"ל מה שהזכרת ומה תעשה לשמך הגדול. ורש"י במגילה משמע דלא פירש כן:
+
+
+###### Rashash on Taanit 14b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:5)
+
+
+**רש"י ד"ה לגרמי.** פירושו כאן תמוה. ובברכות (מח) וש"מ פירשו לנכון. [וע' בערוך ערך גרם הב'] :
+
+
+###### Rashash on Taanit 14b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/14b:6)
+
+
+**רש"י ד"ה אבל ומנודה. דכתיב ולא תעטה על שפם.** כ"נ דצ"ל:
+
+
+
+## Daf 15a
+
+###### Rashash on Taanit 15a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15a:1)
+
+
+**גמרא אי הוה כתיב ישתחוו כדקאמרת השתא דכתיב וישתחוו כו'.** כ"ה הגי' בע"י ומלות ושרים שרים ליתנייהו ונכון:
+
+
+###### Rashash on Taanit 15a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15a:2)
+
+
+**במשנה זכרונות ושופרות.** מש"כ התוי"ט דריב"י דקאמר כל מקום כו' לא בא ללמד אלא על ר"ה ויו"כ של יובל כו'. נסתר ממש"כ בכ"מ מהתוס' דכתובות (ח) דלשון כל אינו נופל על פחות משלשה. ומש"כ עוד והאי קרא כו' כתיב גבי וביום שמחתכם ור"ה נקרא יום שמחה כו' ה"ל לאתויי ממש"כ הרא"ש בשלהי ר"ה בשם מר שר שלום בהא דהיו אומרים מועדים לשמחה בר"ה ע"ש:
+
+
+###### Rashash on Taanit 15a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15a:3)
+
+
+**רש"י ד"ה אפר מקלה. גנאי יותר מעפר סתם.** מלת סתם נ"ל למחוק. עי' לקמן (טז) בפירושו ד"ה עפר סתם ועמש"כ שם:
+
+
+
+## Daf 15b
+
+###### Rashash on Taanit 15b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:1)
+
+
+**במשנה לא היינו נוהגין כן אלא בשע"מ ובהה"ב.** עי' בר"ן באורך. והתוי"ט כ"ע ואני שמעתי ולא אבין כו' ע"ש. ובמחכ"ת לא שת לבו להגירסא שמביא הר"ן בריש דבריו וענו אחריו אמן ואותה תפס לעיקר וע"ז סובב פירושו. גם מש"כ (לפי הבנתו) ועוד דא"כ בתרתי טעו. גם בזה ל"ד דלא טעו רק במה שענו בשכמל"ו ולפי טעותם זו שפיר עבדו במה שאמרו מי שענה אחר הברכות:
+
+
+###### Rashash on Taanit 15b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:2)
+
+
+**שם שלא להפקיע השערים.** התוי"ט הביא לשון הרמב"ם בפי' מפני שאומר דלת העם כו' וכ"ע כלומר כו' ודוחק. ול"נ דכוונתו דלי השכל ונעדרי המדע:
+
+
+###### Rashash on Taanit 15b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:3)
+
+
+**גמרא והדר תני כאו"א נוטל ונותן בראשו.** הגרי"פ הגיה דצ"ל נותן וכן לקמן. ואילו שת לבו לגי' הרי"ף והרא"ש במשנה נוטל ונותן וכ"ה במשנה שבירושלמי ה"ל להגיה יותר בהמשנה נוטל ונותן:
+
+
+###### Rashash on Taanit 15b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:4)
+
+
+**רש"י ד"ה אלא בשער מזרח. כשמתפללין בהר הבית כו'. שלא היו עונין אמן במקדש.** מוכח דהר הבית ג"כ בכלל מקדש לענין זה. ולפי' הר"ן צ"ל דהיו מתכנסין בהר הבית להתפלל בז' תעניות וכ"כ הרמב"ם בפ"ד מה"ת הט"ו. ואף דתנינן מוציאין אה"ת לרחובה של עיר וכו'. בהר הבית היה ג"כ רחוב כדכתיב אל הרחוב אשר לפני שער המים (נחמיה ח׳:א׳) והוא אחד משערי העזרה (מדות פ"א מ"ד) וביומא (סט ב) אר"ח שהיה בע"נ. אבל ק"ל דהא שם (פסוק ו) כתיב ויברך עזרא את ה' אלהים הגדול (ועי' ביומא שם) וכתיב ויענו כל העם אמן אמן. ועל הרע"ב שנתן טעם לעניית בשכמל"ו במקדש לפי שהיו מזכירין שם המפורש. קשה דשהמ"פ לא היו מזכירין אלא בעזרה כדמוכח ביומא שם ובפרש"י. ובשכמל"ו היו עונין אף בהר הבית כמו שהוכחתי. ועוד קשה עליו לרב יוסף (ביומא שם) דמפרש הגדול שגדלו בשם המפורש ועכ"ז כתיב דענו אמן אמן:
+
+
+###### Rashash on Taanit 15b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:5)
+
+
+**רש"י ד"ה בלילות. שהרי ראו כו' ולא כבדה העבודה.** תמוה דא"כ מאי פסקא. אבל באמת דאפילו כבדה וסייעום כיון דבלילה תו א"צ לסייע כדפי' לקמן בסמוך לכן מותרים:
+
+
+###### Rashash on Taanit 15b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:6)
+
+
+**בהגה"ה** שבגליון צ"ל שמא יביאו רוב כו':
+
+
+###### Rashash on Taanit 15b:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:7)
+
+
+**רש"י ד"ה ואם התחילו. דאע"ג כו' לא כתיב ביה יום משתה ושמחה.** וכ"ע התוי"ט אבל פורים דכתיב ביה יום משתה ושמחה כיון דלא איקרי מועד כו' אע"ג דאיקרי יו"ט כו'. במגילה (ה ב) מסקינן דיו"ט לא קבילו עלייהו. אולם צריכין דבריו לשינויא קמא דשם. אמנם דבריו דחוקים. ול"נ דרש"י לא הוצרך לטעמי' אלא על ר"ח דאורייתא אבל חנוכה ופורים פשוט הואיל דמדרבנן נינהו:
+
+
+###### Rashash on Taanit 15b:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/15b:8)
+
+
+**רש"י ד"ה בגדולה. וידבר כו'.** בגמרא כאן מביא פסוק אחר המוקדם. אבל בברכות הגי' בגמרא כפרש"י וע"ש ברש"א בח"א. ול"נ דמפסוק ראשון אין ראיה דא"א להוציא ב' דברים כאחד. אבל מפסוק זה דייק שפיר מדלא כתיב ואלעזר אלא ואל אלעזר אתא אל ופסקיה כדאמרי' בריש מגילה אי הוה כתיב כו' וט"ו כדקאמרת השתא דכתיב כו' ואת כו' ע"ש:
+
+
+
+## Daf 16a
+
+###### Rashash on Taanit 16a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:1)
+
+
+**גמרא בכל צרתם לו צר.** עי' רש"א בח"א שכ' דאיכא למ"ד ארוסה שגירשה מותר להחזירה. ובמחכ"ת שגה במאי דאיתא ביבמות (יא ב) לריב"כ המחזיר גרושתו מן האירוסין מותרת. אבל התם המכוון שנתארסה לשני כפרש"י שם וכדמוכח נמי שם (דף פח). ועי' בגיטין (דף פט) ובשו"ע אה"ע סי' מ"ו ס"ה. והא דכתיב ברה"פ כי יקח איש אשה ובעלה. הא דרשינן ליה להאי ובעלה בקדושין (ט ב) ע"ש. וכן אנכי תמה על מהרשד"ם שהביאו המל"מ בפ"י מהל' גירושין הכ"א שכ' דקרא דכי מצא בה ערות דבר בנשואה מיירי מדכתיב ובעלה ע"ש. ובזה נ"ל הא דפסיקא ליה להש"ס ביבמות (נט) דגרושה דכתיב גבי כ"ג איירי אף מן האירוסין הוא משום דעיקר דין גירושין כתיב בהאי פרשתא דכי יקח כו' דמיירי בארוסה לכן סתם גרושה וודאי קאי אהך. שוב מצאתי בספרי שם דדריש לאסור ארוסה שגירשה לחזור מלא יוכל כו' הראשון ע"ש בפי' ז"א. ובזה יהי' דברי מהרשד"ם מיושבין (גם מהל"י מנ"ל דהמל"מ) ובעיקר דברי הרש"א שבעוה"ז לא היה דבוק בהשי"ת עם ישראל רק כארוסה אבל לעתיד יהיה לו דבוק עמם כנשואה. כן מבואר להדיא במ"ר שמות ספט"ו ע"ש:
+
+
+###### Rashash on Taanit 16a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:2)
+
+
+**שם א"ב עפר סתם.** נ"ל דר"ל היכא דליכא אפר מקלה דומיא דא"ב קברי נכרים דבסמוך. אבל אי איכא אפר כ"ע מודו דעדיף טפי דאלת"ה למאי נקיט במתניתין אפר מקלה וכ"נ מפרש"י במשנה ומהר"ן בגמרא:
+
+
+###### Rashash on Taanit 16a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:3)
+
+
+**רש"י ד"ה למתבייש מאחרים.** עי' רש"א שהביא מהר"ן דאדרבה מתבייש מאחרים קיל. וקשה דבסנהדרין שם מוכח להדיא כפרש"י ע"ש:
+
+
+###### Rashash on Taanit 16a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:4)
+
+
+**רש"י ד"ה נשא לבבינו. עם הכפים צריך לישא הלב לשמים.** מפרש כפים מלשון כף יד. ומש"כ לשמים הוא מסיפא דקרא אל אל בשמים והרש"א בח"א לא הבין כן ע"ש:
+
+
+###### Rashash on Taanit 16a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16a:5)
+
+
+**תד"ה אפר. דאילמלי כו'.** כצ"ל ביו"ד בסוף:
+
+
+
+## Daf 16b
+
+###### Rashash on Taanit 16b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:1)
+
+
+**גמרא ואלא במקדש מהו אומר ברוך ה' אלהים אלהי ישראל מה"ע ועה"ע.** הוא לשון הכתוב בד"ה (א טז לו) ע"ש:
+
+
+###### Rashash on Taanit 16b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:2)
+
+
+**שם ברוך גואל ישראל.** עמש"כ בזה בברכות רפ"ט:
+
+
+###### Rashash on Taanit 16b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:3)
+
+
+**שם וחזן הכנסת אומר להם תקעו כהנים בני אהרן כו' הריעו הכהנים בנ"א כו'.** לפלא בעיני על הגבו"א שמשבש הספרים במשנה וגורס בין בתקעו ובין בהריעו תרוייהו בני אהרן הכהנים ע"ש שלא נסתייע מכאן:
+
+
+###### Rashash on Taanit 16b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:4)
+
+
+**שם ת"ר על הראשונה הוא אומר כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 16b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:5)
+
+
+**רש"י ד"ה חזן הכנסת. וחוזר חזן כו' אע"פ שאמרו אותו זקן.** נראה דלשון חוזר דחקו דמשמעו דחוזר וכופלו. ולע"ד יל"פ דהש"צ אומרו ורק פעם אחת אחר הברכה (עי' בר"ן) ולישנא דוחוזר הוא לפי שהפסיקוהו העם בעניית בשכמל"ו והחזן באמירת תקעו כו'. לכן אמר שאחר כך חוזר הש"ץ לתפלתו ואומר מי שענה כו':
+
+
+###### Rashash on Taanit 16b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/16b:6)
+
+
+רש"י ד"ה ואית דאמרי. כלומר איכא דמתני הכי. הס"ד ואח"כ מה"ד **וכן הנהיג. מנהג זה** (ר"ל האמור למעלה) אמקדש קאי (ר"ל דקאי אמקדש ואולי שכצ"ל בדבריו):
+
+
+
+## Daf 17a
+
+###### Rashash on Taanit 17a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:1)
+
+
+**גמרא ת"ר מפני מה אמרו אנשי משמר כו' שמא תכבד כו'.** בגבו"א לקמי' בד"ה אסור כו' כל אותו היום הב' משמע דפשוט אצלו דיותר מרביעית אסורין אף בלילות. וכוונתו נראה משום דאמרי' לקמן דביותר מרביעית כש"כ ששינה משכרתו וא"כ לא יהיו יכולים לסייע למחרת ביום. והוא תימה דלפ"ז לא יהיה החילוק בין ימים ללילות אלא ברביעית מצומצמת. ובאמת הא דאמרי' דביותר מרביעית לא מהני שינה היינו כל שהוא אבל הרבה מפיגה כמש"כ הכ"מ בפ"א מהל' באהמ"ק ה"ה וכאשר יעיד ג"כ הנסיון. ולשון הרמב"ם שם אלא ישהה כו' ע"ש. וחשש דשמא תכבד אינו אלא משום קרבנות יחידים שמא ירבו להביא וז"א אלא לאחר תמיד של שחר ויש די שהות:
+
+
+###### Rashash on Taanit 17a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:2)
+
+
+**שם כל כהן שמכיר כו' אסור כו' כל אותו היום.** מה שהקשה הגבו"א דליתסר נמי כל השבת בימים שמא תכבד כו' ע"ש. נ"ל דלק"מ דז"א אלא משום קרבנות יחידים כמש"כ בסמוך. והתוס' כתבו לקמן דחשש שמא יבנה אינו אלא משום קרבנות צבור שדוחין אה"ט:
+
+
+###### Rashash on Taanit 17a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:3)
+
+
+**שם רבי אומר כו' שתקנתו קלקלתו.** עי' רש"א בח"א שכתב ולולי פרש"י נראה דל"פ רבי אלא בדלא מכיר כו' ע"ש. בעיקר פירושו נעלם ממנו שכבר קדמו הרמב"ם בפ"א מהל' באהמ"ק ה"ז ע"ש. אבל מש"כ דטעמא שמא אינו כהן לא מחוור דהא מיירי ביודע שב"א קבועין שם לפי הגירסא שלפנינו וגי' רש"י. והרמב"ם שם כתב טעם אחר. ובכ"מ שם נראה דיש השמטה וכצ"ל ובמכיר משמרתו ואינו מכיר משמרת ב"א שלו וכן באינו מכיר כו' אינו גורס כו': ונל"פ ע"ד הרש"א דרבי לא קאי רק על מי שאינו יודע שבתי אבותיו קבועין שם וכולה רבי היא (כה"ג מפרש הש"ס בכ"מ) ולכן א"ש מה שמדייק לקמן מאביי מכלל דרבנן אסרי ולא מייתי מרישא דברייתא להדיא ורש"י נדחק בזה:
+
+
+###### Rashash on Taanit 17a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:4)
+
+
+**רש"י ד"ה ובשעת מלחמה. ול"י מנא איתפריש כו'.** עי' בר"ן. ומה שהוסיף רש"י מלכיות צ"ע מנ"ל הא דלא הוזכרו לא במשנה ולא כאן בדברי הגמרא וע"כ לא אמרינן להו אלא בר"ה וביובל:
+
+
+###### Rashash on Taanit 17a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:5)
+
+
+**רש"י ד"ה המכיר משמרתו. מיהויריב.** כצ"ל ברי"ש וכן לקמן בסמוך:
+
+
+###### Rashash on Taanit 17a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:6)
+
+
+**רש"י ד"ה קבועין. שלא נתחלל ב"א שלו כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 17a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:7)
+
+
+**רש"י ד"ה רבי אומר** (בסופו). ולשמא יבנה ל"ח. (עי' עירובין מג ב) בתד"ה ואסור. ולהגבו"א אישתמיט התוס' הזה. אך מש"כ התוס' שם דאפשר דישן מעט. תימה דהא אמרינן לקמן דביותר מרביעית לא מהני:
+
+
+###### Rashash on Taanit 17a:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:8)
+
+
+**רש"י ד"ה ומשמרות מתחדשות. ומשמרה שלא ראתו עד עכשיו ובאה כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 17a:9
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:9](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17a:9)
+
+
+**תד"ה ויודע. דיין שבתוך הסעודה אינו משכר.** הוא ירושלמי הביאו הרשב"ם בפסחים (קיז ב) במשנה וע"ש ובהגר"א באו"ח סי' תע"ג סק"ח:
+
+
+
+## Daf 17b
+
+###### Rashash on Taanit 17b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:1)
+
+
+**גמרא אלא פרועי ראש מנלן.** עמש"כ בזה במו"ק (כד) בס"ד:
+
+
+###### Rashash on Taanit 17b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:2)
+
+
+**שם ומינה מה שתויי יין דמחלי כו'.** כצ"ל ועי' רש"י ד"ה ה"ג:
+
+
+###### Rashash on Taanit 17b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:3)
+
+
+**שם אף פרועי ראש דמחלי עבודה.** הגבו"א הקשה א"כ אמאי שיירי' למחשבי' ברפ"ב דזבחים גבי הני דמחלי עבודה. ותימה דאמאי לא מקשה משתויי יין לכ"ע. ועוד דטרח למצוא מאי שייר דהאי שייר והאיכא שת"י. גם נראה דאישתמיטתיה דברי התוס' שם ד"ה זר ובמנחות (ו) ד"ה שקמצן:
+
+
+###### Rashash on Taanit 17b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:4)
+
+
+**רש"י ד"ה ה"ג ומינה כו'. קשיא ל"ג כי גמירי כו'.** כצ"ל. ור"ל דל"ג כי גמירי כו' אלא קשיא ותו לא ועי' בפירושו בסנהדרין ודלא כהגרי"פ שם בהגהותיו:
+
+
+###### Rashash on Taanit 17b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:5)
+
+
+**רש"י ד"ה דר"ח. וקא בעי כו' ערל כו' מנלן ואר"ח כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 17b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:6)
+
+
+**תד"ה דבר. ערל שאסור באכילת קדשים דדרשינן כו' בג"ש תושב כו'.** שם לא נאמר הג"ש אלא לתרומה ועי' תוס' שם ד"ה דפסח גופי':
+
+
+###### Rashash on Taanit 17b:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/17b:7)
+
+
+**בא"ד וי"ל דחלל יוכיח כו'.** והא דברפ"ב דזבחים יליף תנא דבר"י לזר דמחלל עבודה בק"ו זה מבע"מ ול"א חלל יוכיח היינו כמש"כ התוס' שם בד"ה זר שאינו אוכל ע"ש וה"נ חלל אינו מוזהר. אבל הכא גבי ערל דלא מצינו בו ג"כ אזהרה שפיר איכא למימר חלל יוכיח. וכן לא"נ שכ' התוס' לקמן ל"ל טמא יוכיח כדאמר התם משום דהכא ל"ל הצד השוה שבהן שמוזהרין כהתם דהא ערל אינו מוזהר ע"ש תד"ה אף. ולא עמדתי על ס"ד הגבו"א שכ' שנעלם מהם הגמרא דזבחים הנ"ל: גם מש"כ דחלל אם עבד משנודע עבודתו מחוללת וע"כ לא מכשירינן אלא מה שעבד קודם שנודע ע"ש. אישתמיטתיה שגם דעת הרמב"ם בפ"ו מהל' באהמ"ק הל' י' כהתוס' וע"ש בכ"מ:
+
+
+
+## Daf 18a
+
+###### Rashash on Taanit 18a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:1)
+
+
+**גמרא לימא מתשעה ביה ותמניא גופי' אסור דה"ל יומא כו'.** הגבו"א הקשה מזה על גי' התוס' במנחות (סה) באיתוקם תמיד' דלא להתענאה ובחגא דשבועיא דלא למספד א"כ מאי פריך הכא הא איצטריך משום איסור הספד וכן הקשה השעה"מ בפ"א מהל' מגילה. ולכאורה היה נראה לישב דפריך אליבא דר"א דמשני לעיל וזה הואיל ומוטל בין ב' י"ט כו' ואפי' בהספד נמי אסור. הרי חזינן דאפי' הא' מב' י"ט אינו אסור אלא בתענית (לפי גי' התוס' הנזכר) כיון דהב' אסור אף בהספד גם יום הביניים אסור אף בהספד. ומכש"כ אם יש בו ג"כ איסור תענית מחמת עצמו וזהו דפריך ותמניא גופי' אסור כו' ור"ל והרי הוא ג"כ יום שלפני תשעה וא"כ יאסר אף בהספד. אבל זה בורכא דא"כ נ"מ במאי דאמר מתמניא כדי לאסור גם השביעי בהספד. ורש"י דמקשה כזה אינו אלא על לשון הש"ס דאמר הנ"מ בתמניא גופיה:
+
+
+###### Rashash on Taanit 18a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:2)
+
+
+**רש"י ד"ה ל"נ אלא לחודש מעובר. כגון של"נ החודש יום ל' כו'.** לכאורה מ"מ קשה תיפוק ליה דיהא אסור מספיקא שמא יבואו עוד היום עדים דהא ר"ח דאורייתא וספיקו לחומרא. (ולפמש"כ בס"ד בברכות (מט ב) א"ש ע"ש). ואולי כוונתו דלפי החשבון לא תוכל להתראות ביום ל':
+
+
+###### Rashash on Taanit 18a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:3)
+
+
+**רש"י ד"ה אכתי יומא תמניא. ואי קשיא כו' אכתי הוא אסור כו' משום קמי יומא כו'.** לר"א דלעיל לא מקשה מידי אלא דהוא ז"ל אזיל לשיטתו דפי' במשנה לפניו אסור בהספד ודלא כר"א וכמש"כ הר"ן ע"ש:
+
+
+###### Rashash on Taanit 18a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:4)
+
+
+**בא"ד לאו פירכא הוא דהא יו"ט גופי' בטיל כו'.** מה שהקשה הגבו"א מהא דקאמר השתא דאתית להכי כו' ע"ש. תמוה דהא התם לא הוי כ"ט גופי' יו"ט אלא דנאסר משום יום דלאחר כ"ח והרי לאחר הוא קיל מלפניו כדמוכח במתניתין. ורש"י לא קאמר אלא כגון ח' דהוה גופי' יו"ט ובטיל:
+
+
+###### Rashash on Taanit 18a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18a:5)
+
+
+**תד"ה ל"נ. וא"כ האי כ"ט ל"מ לאסרו כו'.** עי' בגה"ש. ועי' נו"ב מ"ת חלק או"ח סי' צ"ג קצת ישוב לדבריהם:
+
+
+
+## Daf 18b
+
+###### Rashash on Taanit 18b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18b:1)
+
+
+**רש"י ד"ה בני חמיסר. כגון שהלך לעיר כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 18b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18b:2)
+
+
+**רש"י ד"ה אבל צמחים ששנו. תחת חטה יצא חוח כו'.** הוא לשון הכתוב באיוב (לא מ):
+
+
+###### Rashash on Taanit 18b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/18b:3)
+
+
+**בא"ד שכל חומר האחרונות נוהג בהן.** ומתניתין דתני מתריעין הוה כמו וכו' ר"ל וכל מאי דחשיב לעיל (יב ב) במשנה אחר מתריעין דהיינו ונועלין כו' ועמש"כ בס"ד בפ"ב דפאה מ"ז:
+
+
+
+## Daf 19a
+
+###### Rashash on Taanit 19a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:1)
+
+
+**במשנה על אלו מתריעין בכ"מ כו' ועל הארבה ועל החסיל.** בתוס' ב"ק (פ ב) בד"ה על החגב נראה דהיה הגי' לפניהם כאן גם ועל הגובאי וגי' נכונה היא כדאיתא לקמן (ע"ב) בברייתא ומתריעין על הגובאי בכ"ש וכ"מ קצת בירושלמי דמפרש על מתניתין למה נקרא שמו חסיל כו' ולמה נקרא שמו גובאי כו':
+
+
+###### Rashash on Taanit 19a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:2)
+
+
+**שם אלמלא חוני אתה.** כצ"ל בא' בסוף:
+
+
+###### Rashash on Taanit 19a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:3)
+
+
+**גמרא אבל ירדו גשמים ברביעה ראשונה וצמחו וחזרו כו'.** כ"ה גי' הרי"ף והרא"ש ול"ג וזרעו ולא צמחו. ונדחו דברי הגבו"א שהוכיח מזה דר"י משני בחסורי מחסרא:
+
+
+###### Rashash on Taanit 19a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:4)
+
+
+**שם ל"צ דאקון מ"ד כו' קמ"ל.** עי' גבו"א באורך ומסיק דנ"ל מכאן דאין להתריע ולהתפלל ע"ד שאינו כו' אלא ע"פ הנס כו' מפורש הוא בירושלמי ה"ב יותר מכאן מעשה נסים ואין מתריעין על מע"נ:
+
+
+###### Rashash on Taanit 19a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:5)
+
+
+**רש"י ד"ה מתריעין בכ"מ. אם יראו באספמיא מתריעין בבבל כו'.** וק"ל א"כ מאי רבותא דברייתא לקמן (כב) דאפילו חרב של שלום ופרש"י העוברת כו' להלחם במקום אחר. דתיפוק ליה דמשום ההוא מקום דהולכת להלחם בו יתריעו בכ"מ. וי"ל כיון דעדיין לא הגיעה לשם אין לנו להתריע מחמתו. או דמשפחה לגבירתה לא מתרעינן וי"ל עוד ואכמ"ל:
+
+
+###### Rashash on Taanit 19a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:6)
+
+
+**רש"י ד"ה המטורפת. מלשון טרף אבבא (ברכות כח).** גם לקמן (כה) איתא וטרפא אבבא:
+
+
+###### Rashash on Taanit 19a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:7)
+
+
+**רש"י ד"ה ה"ק. דכולי יורה קרי ליה רביעה ראשונה.** כ"נ דצ"ל. ור"ל דק"ל ראשונה נגד מלקוש. וכן לעיל (ו) איתא איזו היא רביעה ראשונה הבכירה כו' בינונית כו' אפילה כו' (עמש"כ שם) ועי' גי' הרא"ש כאן ומיושב ממה שגמגם עליו הגבו"א:
+
+
+###### Rashash on Taanit 19a:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19a:8)
+
+
+**תד"ה נהרא. ויכולין להביא מזו לזו ע"י נהר מיקרי בצורת כו' מאחר שיכולין כו'.** כצ"ל:
+
+
+
+## Daf 19b
+
+###### Rashash on Taanit 19b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19b:1)
+
+
+**גמרא נהירנא כו' ד' סאין בסלע כו'.** הוא שער הנהוג כדמוכח בפאה פ"ח מ"ז ובעירובין פ"ח מ"ב. ובמרדכי ר"פ הזהב משמע דהי' הגי' לפניו ארבעים סאה ובזה דחה דברי ר"ת שם. וצ"ע דנראה שהגי' שלפנינו יותר מחוורת וכמש"כ:
+
+
+###### Rashash on Taanit 19b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/19b:2)
+
+
+**שם בצהרים שלח לו כו' במנחה שלח לו כו'.** מוכח דזמן מנחה אינו בכלל צהרים ועי' בגבו"א. וסייעתא למש"כ בברכות (לא) בס"ד:
+
+
+
+## Daf 20a
+
+###### Rashash on Taanit 20a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/20a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/20a:1)
+
+
+**רש"י ד"ה שתיהן לקללה. אשר לא תמטיר עליה מוסב כו'.** כצ"ל:
+
+
+
+## Daf 20b
+
+###### Rashash on Taanit 20b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/20b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/20b:1)
+
+
+**גמרא ולא הרהרתי במבואות המטונפות.** עי' בגבו"א שכתב דריו"ח דאית ליה בהיה מהלך במבואות המטונפות מניח ידו על פיו וקורא ק"ש הוא משום דכתיב והיה מחניך קדוש וכשהוא מהלך ס"ל דאינו קרוי מחנה. וק"ל מהא דתניא (זבחים (ס ב). מנחות (צה)) בשעת סילוק מסעות כו' וזבים ומצורעים משתלחים חוץ למחיצה. אלמא דגם בשעת הילוכם קרוים מחנה ואת והב דר"פ הרואה יוכיחו. ועי' זבחים (ר"ד קיז) בתד"ה אימא:
+
+
+###### Rashash on Taanit 20b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/20b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/20b:2)
+
+
+**שם כי ה"ל מילתא דאסותא הוי מלי כוזא מיני' ותלי כו'.** כצ"ל וכ"ה בע"י:
+
+
+
+## Daf 21a
+
+###### Rashash on Taanit 21a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21a:1)
+
+
+**גמרא שמניחין חיי עולם ועוסקין בח"ש.** כצ"ל וכ"ה בע"י:
+
+
+###### Rashash on Taanit 21a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21a:2)
+
+
+**רש"י ד"ה תנא ליה. שנה לפניו כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 21a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21a:3)
+
+
+**רש"י ד"ה וראויין. שיש לו בנים הרבה.** ר"ל לאותו המצוה. ואולי צ"ל שיש להם כו':
+
+
+
+## Daf 21b
+
+###### Rashash on Taanit 21b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21b:1)
+
+
+**גמרא הוגללו הפרוכות הותרו זבין כו'.** מה דמשמע מהגבו"א דר"א דדריש בפסחים (צה ב) יכול דחקו זבים כו' הוא ר"א בן שמוע תלמיד דר"ע לא ר"א בן הורקנוס. ל"י מנ"ל הא. וגם בכ"מ דהובאה הברייתא וכן במשנה שם איתא ר' אליעזר בי' וראב"ש הוא אלעזר בלא י'. גם מה שהבין דוכן מצינו בא"מ שבמדבר כו' הוגללו כו'. הכל מדר' יוסי שבברייתא לדעתי ז"א אלא דהיא הוספת רנב"י שמביא עוד ראיה מברייתא זו. וראיה לדבר דבמנחות מביאה סתם בלי הזכרת שם ר"י עליה. ובמכילתא פ' יתרו בפסוק במשוך היובל איתא להא דר' יוסי ולא נאמר שם הא דוכן מצינו:
+
+
+###### Rashash on Taanit 21b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21b:2)
+
+
+**שם ואית ליה דוכתא כו' דשדו ביה פשיטי דאית ליה כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 21b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/21b:3)
+
+
+רש"י ד"ה אל מול. שהשכינה עליו. הס"ד ומה"ד **נסתלקה. וגם כל ימות החורף כו' שהתה שכינה כו' כיום קבלת כו'.** כצ"ל. וכ"ה בע"י:
+
+
+
+## Daf 22a
+
+###### Rashash on Taanit 22a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:1)
+
+
+**גמרא כי חזינא בת ישראל דיהבו נכרים עלה עינייהו כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 22a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:2)
+
+
+**שם אמרת לי זיל כו'.** כצ"ל בלא ו':
+
+
+###### Rashash on Taanit 22a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:3)
+
+
+**שם אר"פ בכובי דציידי.** כצ"ל בבי"ת וכ"ה בר"ן:
+
+
+###### Rashash on Taanit 22a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22a:4)
+
+
+**רש"י ד"ה שדפון וירקון. ומלא תנור דמתניתין להתענות.** לכאורה נראה מזה דאזיל בשיטת הראב"ד שהביא הר"ן דהיכא דתני מתריעין היינו בלא תענית וכר"ע. וא"כ צ"ע על הר"ן שכ' דרש"י סובר דכל היכא דתני מתריעין מתענין ומתריעין קאמר. ועי' בהה"מ פ"ב מהל' תענית הלכה י"א:
+
+
+
+## Daf 22b
+
+###### Rashash on Taanit 22b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22b:1)
+
+
+**גמרא מאי כי החליתי כו' מלמד שעשו כל גופו ככברה.** עפרש"י. ולעד"נ דדריש החליתי כמו החלותי מגזרת הכפולים ושרשו חלל ור"ל שנעשה חלול ככברה כלשון המדרש בב"ר פ' פ"ב שהארץ חלולה ככברה:
+
+
+###### Rashash on Taanit 22b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22b:2)
+
+
+**שם שאלו את ר' אלעזר עד היכן כו'.** כ"נ דצ"ל בלא י' והוא ר"א בן פדת:
+
+
+###### Rashash on Taanit 22b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/22b:3)
+
+
+**רש"י ד"ה ת"ש. דקתני כי האי לישנא כו'.** כצ"ל ותיבת חדא למחוק:
+
+
+
+## Daf 24a
+
+###### Rashash on Taanit 24a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:1)
+
+
+**גמרא השולה דג מן הים כו'.** הגבו"א מביא דברי התוס' בפ' הערל (פ) דהיכא דאיגלי מלתא למפרע לא חשיב התראת ספק והקשה עליהם ע"ש. והתוס' עצמם בנדה (מו ב) בד"ה ריו"ח לא ס"ל סברא זו וכאשר העיר בזה המל"מ בפי"ו מהל' סנהדרין ה"ד:
+
+
+###### Rashash on Taanit 24a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:2)
+
+
+**שם אלעזר איש בירתא.** בע"י הגי' איש ברתותא. וכתב הגבו"א דמשמע וודאי דהיה בימי האמוראים. והנה מצאנוהו במשנה (אבות פ"ג מ"ז) ושם אמר דברים מכוונים לעובדי' דהכא ע"ש וכן בסה"ד הבין דזהו בעצמו הנזכר כאן. [ונזכר גם כן בערלה פ"א מ"ד ובטבו"י פ"ג מ"ד] . ואולי משום דלא הוזכר כאן בשם רבי. ושם ובברייתות הוזכר בשם רבי ולכן פסיקא ליה להגבו"א דזהו אחר:
+
+
+###### Rashash on Taanit 24a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:3)
+
+
+**שם כל מה דאייתי באכלבא שדיתי.** נראה דצ"ל שדי ובע"י הגי' אסקיה:
+
+
+###### Rashash on Taanit 24a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:4)
+
+
+**רש"י ד"ה א"ל. ר"א. כל האומר דבר בשם כו'.** הוא במגילה (טו) וש"נ:
+
+
+###### Rashash on Taanit 24a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:5)
+
+
+**רש"י ד"ה לשמואל הרמתי. שירדו גשמים כו' והטילו כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 24a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24a:6)
+
+
+**רש"י ד"ה אתו עבדי דבי נשיאה וקא כו'.** כצ"ל:
+
+
+
+## Daf 24b
+
+###### Rashash on Taanit 24b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:1)
+
+
+**גמרא א"ל מהא לא תיזבנון דמע"נ הוא כו'.** מפרש"י לקמן (כה) ד"ה עד שנטלו משמע דמפרש דרב יהודה א"ל כן ודלא כגבו"א שכ' לקמן בד"ה אמר איכו דרב מרי אמר להו:
+
+
+###### Rashash on Taanit 24b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:2)
+
+
+**שם דכל מאן דבעיין כו'.** נראה דצ"ל דכל מאי כו'. ובע"י ליתניה כלל:
+
+
+###### Rashash on Taanit 24b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:3)
+
+
+**שם בת קול יוצאת כו'.** כתב הגבו"א דגיר' דהכא דליתא מהר חורב עיקר. כבר קדמו רש"י בזה:
+
+
+###### Rashash on Taanit 24b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:4)
+
+
+**רש"י ד"ה דחזא מידי. בעובדי.** כצ"ל בבי"ת:
+
+
+###### Rashash on Taanit 24b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/24b:5)
+
+
+**רש"י ד"ה א"ל מעשה נסים. וכמה כו'.** כצ"ל בכ"ף:
+
+
+
+## Daf 25a
+
+###### Rashash on Taanit 25a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25a:1)
+
+
+**גמרא תליסר נהרוותא כו' דכוון.** כצ"ל. ועי' רש"א בח"א די"ג תריסר וכ' טעם לב' המספרים. ול"נ דתרווייהון רגילים בש"ס לגוזמא. עמש"כ בשבת (קיט):
+
+
+###### Rashash on Taanit 25a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25a:2)
+
+
+**רש"י ד"ה הא אנא. הוא איש אחר ואני איש אחר.** כצ"ל ברי"ש:
+
+
+
+## Daf 25b
+
+###### Rashash on Taanit 25b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25b:1)
+
+
+**גמרא עשרה מיני ארזים הם שנאמר כו'.** מש"כ הגבו"א כבר קדמו רש"י:
+
+
+###### Rashash on Taanit 25b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25b:2)
+
+
+**שם וחכ"א בחרבה כו' בבינונית כו' בעבודה כו'.** לכאורה הל"ל שיעור הג' בלחה:
+
+
+###### Rashash on Taanit 25b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/25b:3)
+
+
+**שם ל"ק כאן בעבודה כאן בשאינה עבודה.** כוונת בשאינה עבודה דקאמר היינו בבינונית דלעיל והחשבון מכוון. כי כשיכנס בבינונית טפח כבר נכנס בעבודה טפח ומחצה לפי ערך החשבון דלמעלה. וכיון דבטפח מלמעלה טפחים מלמטה א"כ בטפח ומחצה (שהוא בהבינונית טפח) ג' טפחים מלמטה. והגבו"א במחכ"ת הוטעה כאן בחשבון ע"ש:
+
+
+
+## Daf 26a
+
+###### Rashash on Taanit 26a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:1)
+
+
+**גמרא בששי תוצא הארץ כו'.** כצ"ל וכן ברש"י:
+
+
+###### Rashash on Taanit 26a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:2)
+
+
+**רש"י ד"ה והשאר. ומוציאין ס"ת ביום תעניתם.** ל"ד דגם ביום א' ובו' דאין מתענין קוראין בספר כדלקמן ועמש"כ לקמן (כז ב) בדבריו:
+
+
+###### Rashash on Taanit 26a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:3)
+
+
+**רש"י ד"ה וקורין אותה ע"פ. ובעי בגמרא מאי קאמר כו'.** לפנינו ליתא כן:
+
+
+###### Rashash on Taanit 26a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:4)
+
+
+**בא"ד פרשה בנעילה ליכא.** והתוי"ט הביא בשם הרמב"ם דגם בנעילה היתה קריאה. ונעלם ממנו שגם הרע"ב הולך בשיטתו שכ' במ"ד בד"ה קרבן מוסף "לא היו קורין שום פרשה בנעילה":
+
+
+###### Rashash on Taanit 26a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:5)
+
+
+**רש"י ד"ה כל יום שיש בו הלל. אותן שהיו בירושלים.** לכאורה בהלל אין טעם לחלק בין ירושלים לשאר עיירות:
+
+
+###### Rashash on Taanit 26a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:6)
+
+
+**רש"י ד"ה קרבן מוסף. אין לך מוסף בלא ב' בהמות.** אין זה אלא בשבת ובו בלא"ה לא היה מעמד כלל:
+
+
+###### Rashash on Taanit 26a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26a:7)
+
+
+**רש"י ד"ה זמן עצי כהנים. והיו מקריבין קרבן.** והרמב"ם מסיים וזהו קרבן העצים וכ"כ בחבורו ספ"ו מהל' כהמ"ק. וק"ל דהא במנחות (כ ב) אמרינן קרבן מלמד שמתנדבין עצים כו' וכה"א כו' קרבן העצים ופרש"י וכה"א דעצים קרבן מיקרו. הרי דמפרשינן קרבן העצים דהמה גופייהו הוא הקרבן ומנלן דמביאין עמהם קרבן אחר. ועי' בגבו"א מש"כ בשם הריטב"א:
+
+
+
+## Daf 26b
+
+###### Rashash on Taanit 26b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:1)
+
+
+**משנה ובחמישי מותרין מפני כבוד השבת.** ועי' בגבו"א באורך. ומה שהעלה בסוף בקושיא מהא דאסור ללבוש ב"פ מגוהצין בשבוע שחל ט"ב להיות בתוכה ובשלשים של איבול מותר והא לבישה אינה דבר של פרהסיא ע"ש. ל"י אמאי אינה דבר של פרהסיא כשהולך לבוש בשוק כל היום בהם ול"ד לאירוסין דאינו אלא בצינעא ואינו אלא שעה אחת:
+
+
+###### Rashash on Taanit 26b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:2)
+
+
+**גמרא ויש מהן ד' פעמים ביום.** פרש"י יוה"כ. ולעד"נ דאף בתעניות מ"ל דהתנן לעיל (ספ"ב) אין גוזרין תענית כו' ואם התחילו אין מפסיקין. וראיה לפירושי מהא דתנא בתוספתא פ"ב תע"צ כהנים נו"כ ד"פ ביום. וגם המעמד אפשר דמתענה בר"ח וכ"נ ממתניתין וכש"כ לפי' הרמב"ם דבמעמדות היה בכ"י מוסף תפלה. ועי' בחבורו פ"ו מהל' כהמ"ק ובכ"מ שם:
+
+
+###### Rashash on Taanit 26b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:3)
+
+
+**רש"י ד"ה האידנא. במעמדות נמי מתענין כדלקמן.** לכאורה הא משמע דלר"מ אפי' ביום א' ויום ו' דאינם מתענים מ"מ נו"כ בכל התפלות. ואולי כיון דדרבנן בעלמא היא כדמסקינן וגם אינה אלא חששה דשכרות לא חשו לפלוגי בין ימים דמתענים לשאין מתענים. ועוד דאפילו ביום שאין מתענים הואיל דעוסקין בתפלה ותחנונים אין לחוש כ"כ דימשכו בסעודתם וישתכרו:
+
+
+###### Rashash on Taanit 26b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:4)
+
+
+**רש"י ד"ה נעילה דליתא בכ"י. אלא ביום התענית.** כצ"ל:
+
+
+###### Rashash on Taanit 26b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/26b:5)
+
+
+**רש"י ד"ה כתפלת נעילה דמיא. דמנחתא כי הא ליתא בכ"י.** ק"ל מהא דפירש בר"פ הקורא עומד במשנה ושבת במנחה סמוך לחשיכה הוא כו':
+
+
+
+## Daf 27a
+
+###### Rashash on Taanit 27a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:1)
+
+
+**גמרא מר סבר עיקר שירה בפה כו'.** עפרש"י ומשמע מיהא דלכ"ע השיר מעכב הקרבן והוא כר"מ בערכין (יא) ובזה מיושב פרש"י בע"ז (מז) ממה שהעירותי עליו שם:
+
+
+###### Rashash on Taanit 27a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:2)
+
+
+**שם ואומר ב"א אחד אחוז לאלעזר ואחוז אחוז לאיתמר.** המקרא הזה נלאו המפרשים לפרשו. ועי' בבא"ח שאמר בזה דבר חכמה. אך עדיין לא פלטינן מקושיא. דמ"מ הוה עול לאיתמר והוא כשיצא גורל אחד לאלעזר וא' לאיתמר הגם שנשארו בקלפי ט"ו פתקין לזה כמו לזה הרי השני מאותו ב"א לאיתמר שיצא כבר הוא כמו שאינו כיון דאף אם יצא לא יהא נחשב למאומה. וכן כשיצאו עוד א' לאלעזר וא' לאיתמר יהיה השני לו כמו שאינו ולא נשאר לו רק י"ב שיוכלו לזכות. ולאלעזר י"ד וכן ביתר היוצאים. ולשיטתו ה"ל לתקן כן שיכתבו ט"ז פתקין לאיתמר בלא שם ב"א שלו אלא איתמר סתם והשמונה הראשונים שיצאו מאתם יזכו כסדר צאתם ואח"כ יפילו הח' ב"א שלו ביניהם לבדם גורל. ולזה יש לכוין המקרא ב"א אחד אחוז לאלעזר ר"ל דלאלעזר היה אחוז שם הב"א שלו. ואחוז אחוז לאיתמר רצה לומר דלאיתמר לא היה אחוז שם הב"א שלו אלא איתמר סתם וזהו הוראת הכפל דפי' בכל פעם לא היה נאחז רק איתמר סתם. אבל באמת נראה דאין עול כלל לאיתמר אף את"ל כפשוטו שלא היה לאיתמר רק ח' פתקין לפי ההלכה שבידינו כל קבוע כמחצה על מחצה דמי:
+
+
+###### Rashash on Taanit 27a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:3)
+
+
+**שם ת"ר ד' משמרות עלו מן הגולה כו'.** עי' רש"א בח"א שהקשה הא מצינו בסוף סוכה בלגה וישבב. ול"נ ליישב דלאחר שחלקו אותן ד' לכ"ד קראו להן שמות כשמות הראשונים. וכה"ג מצינו רפ"ה דשקלים גבי ממונים שהיו במקדש לפי' הרע"ב בשם רבותיו. ועי' בערכין (יג) בתד"ה משמרתו שהקשו כעין קושיית הרש"א ותירוצם השני שם הוא כעין תירוצי. אך לפ"ז יקשה לכאורה מאי מדייק הש"ס שם מזה דמשמרתו של יהויריב לא היה בבית שני. וי"ל לפי שתחלת הברייתא דשם הוא מגלגלין חובה ליום חייב כו'. משמע דר"ל דגם חוב המשמרה גרם לזה שיחרב הבית בשבתה בראשונה ובשניה לכן דייק שפיר דהא אף שנקראה בשם יהויריב מ"מ אנשיה היו אחרים ובזה נעזרתי קצת מהגבו"א:
+
+
+###### Rashash on Taanit 27a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:4)
+
+
+**רש"י ד"ה עיקר שירה בכלי. אבוב וכן בפ' החליל.** אבוב היינו חליל כדאיתא בערכין (י ב) ועמש"כ בסוכה (נ ב):
+
+
+###### Rashash on Taanit 27a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:5)
+
+
+**רש"י ד"ה וימצאו בני אלעזר כו'.** צריך להגיה לשון הפסוקים בדבריו כדאיתא בגמרא:
+
+
+###### Rashash on Taanit 27a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:6)
+
+
+**תד"ה אי מה. כיון דילפינן גז"ש.** ל"ד דאינו אלא היקש:
+
+
+###### Rashash on Taanit 27a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:7)
+
+
+**בא"ד מדקא חזינן כו' ממשרת לבע"מ.** כצ"ל:
+
+
+###### Rashash on Taanit 27a:8
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:8](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27a:8)
+
+
+**תד"ה מ"ס. ולכך הכל כשרים כו' לומר שירה.** ע"כ כוונתם על שיר דכלים. דשיר הפה דהוא עיקר וודאי אינו אלא בלוים כדמוכח מקראי דמייתי הגמרא בערכין (יא):
+
+
+
+## Daf 27b
+
+###### Rashash on Taanit 27b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:1)
+
+
+**גמרא בא ידעי' ונטל חלקו כו'.** פרש"י בערכין שכוון ידעי' ברוה"ק ועלתה איגרתו בידו כו' ע"ש. וזהו דוחק. ולעד"נ דבין הד' משמרות לא הוצרך עתה להגריל איזו תקדום דכבר זכו מימי דוד כפי הסדר שנשנו כאן ידעי' חרים כו' כמבואר בד"ה (א כד) רק לפי שעתה חלקו כל משמרה לשש היו צריכין כל שש ושש מכל משמרה להגריל ביניהן לבדן על סדרן. ולכן עשו ד' קלפ[י] ות ובכ"א הניחו השש מכל משמרה לבדן. בא אחד מידעי' להקלפי שהיו בה הששה חלקים ממשמרה שלו ונטל אותן בזאח"ז וכן כולם. אבל ק"ל דחרים יכול לטעון דבבית ראשון זכה להיות השלישי כדאיתא בד"ה שם ועתה יהיה השביעי וכן יטעון אימר דהי' אז הט"ז ועתה הי"ט. דכה"ג איתא בירושלמי בפרקין דשמואל ואלין דבית שילה הוו שאלין בשלמא דנשיא כו' פלגין איקר לשמואל ואייתוביני' קדמיי עאל רב לתמן ופלג ליה שמואל איקר ואותביני' קדמיי אמרין אלין דבית שילה אנן תינינין אנן וקבל עלויי שמואל מיתיב תליתאי ע"כ. ומזה הירושלמי ראיה לפסק הרמ"א בחו"מ ר"ס קע"א מתשובת הרא"ש כלל ה' סי' ז' בענין מקומות בה"כ ע"ש:
+
+
+###### Rashash on Taanit 27b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:2)
+
+
+**שם שאפי' יהויריב כו'.** כצ"ל. וכן לקמי' ובפרש"י:
+
+
+###### Rashash on Taanit 27b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:3)
+
+
+**שם ותנן הקורא בתורה אל יפחות מג"פ.** היא משנה ערוכה במגילה (כג ב) ונשתמטה מהגרי"פ:
+
+
+###### Rashash on Taanit 27b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:4)
+
+
+**רש"י ד"ה לא ידחה. ויהויריב בא כו' במקום משמר אחד.** כ"נ דצ"ל בדלי"ת:
+
+
+###### Rashash on Taanit 27b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/27b:5)
+
+
+**רש"י ד"ה בראשית בשנים. כהן ולוי קורין ביום תענית בראשית.** תמוה דהא בראשית ביום הא' קרו לה ובו אין מתענין ועמש"כ ע"ד במתניתין:
+
+
+
+## Daf 28a
+
+###### Rashash on Taanit 28a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:1)
+
+
+**גמרא בני סלמאי הנתופתי.** גי' הרע"ב הנתוצתים וע"ש:
+
+
+###### Rashash on Taanit 28a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:2)
+
+
+**רש"י ד"ה מה הפרש. מ"ש כו'.** לכאורה סותר א"ע למה שפי' במשנה ד"ה קרבן מוסף שכ' וכ"ש במנחה כו' ומשמע דגם בדר' יהושע הפי' כן. וכן פי' הרע"ב וע"ש. ופי' הגבו"א במשנה בדר' יהושע לא מחוור:
+
+
+###### Rashash on Taanit 28a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:3)
+
+
+**רש"י ד"ה בני עדן כו'. והכי קרי ליה בס' שמואל כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 28a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:4)
+
+
+**רש"י ד"ה הן הן בני יואב ב"צ. פלוגתא היא כו' וח"א זה יואב.** עמש"כ במ"ר ס"פ מסעי אות כ"ז ובהשמטות אשר נדפסו שמה בס"פ שלח:
+
+
+###### Rashash on Taanit 28a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:5)
+
+
+**רש"י ד"ה ולר"י בני עדן. והדר קתני בני פחת מואב ובני עדן דלר"מ ולר"י היינו דוד כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 28a:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:6)
+
+
+**תד"ה אי ר"מ. כי קאמר בעשרים בו בני פחת כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 28a:7
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:7](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28a:7)
+
+
+**בסה"ד משום דר"י נימוקו עמו כו' ואפילו מחביריו.** עי' עירובין (פג ב) בדבריהם ד"ה שבעה שכתבו להפך. ועי' מו"ק (יב ב) א"ל יחידאה היא ולא ס"ל כוותי' דתניא כלל ארשב"ג משום ר' יוסי כו' ושם עוד לימא שמואל כיחידאה ס"ל כו'. וזה יש לדחות דיל"פ שם דלרשב"ג קרי יחידאה ודלא כפרש"י שם דקאי אדר' יוסי ועמש"כ שם. ובבכורות (לז) אר"ח אמר רב אין הלכה כר' יוסי ופריך הש"ס פשיטא יחיד ורבים הלכה כרבים. אולם שם משני באמת מ"ד נימוקו עמו קמ"ל. וגם בעירובין (מז) אמרינן דרב ל"ל להני כללי. ול"נ משום דמתניתין לא מצי אתיא לא כר"מ ולא כרי"ה המוזכרים בהנך ברייתות. אבל כר' יוסי דחדא ברייתא דזו או זו מצי אתיא. והברייתות פליגי אהדדי אליבי':
+
+
+
+## Daf 28b
+
+###### Rashash on Taanit 28b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:1)
+
+
+**גמרא אלא דמנחה קרבן עצים דחו כו'.** עי' הגהות הגר"א ז"ל:
+
+
+###### Rashash on Taanit 28b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:2)
+
+
+**שם י"ח יום בשנה כו' וי"ט של עצרת.** כצ"ל ותיבת ראשון למחוק:
+
+
+###### Rashash on Taanit 28b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:3)
+
+
+**שם דכתיב ויקרא א"מ ביום השביעי.** מפרש"י מוכח דל"ג לה ועמש"כ ביומא:
+
+
+###### Rashash on Taanit 28b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:4)
+
+
+**שם אתא ותברינהו ללוחות דכתיב ויהי כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 28b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/28b:5)
+
+
+**תד"ה אמר. י"מ דאמנהג לא מברכינן וכ"מ כו'.** כנ"ל דצ"ל ותיבת מהכא למחוק:
+
+
+
+## Daf 29a
+
+###### Rashash on Taanit 29a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29a:1)
+
+
+**גמרא תניא כשחרב טורנסרופוס כו'.** עי' בגליון גי' הטור שחרש טורנוסרו'. וכ"ה במדרש איכה בפסוק ממרום שלח אש:
+
+
+###### Rashash on Taanit 29a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29a:2)
+
+
+**רש"י ד"ה אר"ח. וחדש של כ"ט ימים שאכלו בשר.** עי' גבו"א. ונ"ל עוד ראיה מגמרא בכורות (מט) דמוכח להדיא דחדש היינו שלשים יום ע"ש ובפרש"י:
+
+
+
+## Daf 29b
+
+###### Rashash on Taanit 29b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:1)
+
+
+**גמרא אר"נ ל"ש אלא לכבס וללבוש.** הגבו"א פי' דלדידי' המכובסין קודם לשבוע זה שרי ללבוש ע"ש. ותימה שנעלם מכת"ר דברי הרא"ש שכ' להפך:
+
+
+###### Rashash on Taanit 29b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:2)
+
+
+**שם וגיהוץ שלנו ככיבוס שלהם.** כתובות (י ב):
+
+
+###### Rashash on Taanit 29b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:3)
+
+
+**רש"י ד"ה וכן עט"ב שח"ל בשבת. שהיה אוכל הוא ושריו ס' כר סלת.** בקרא (מלכים א' ה' ב) כתיב שלשים כר סלת וששים כר קמח. גם מש"כ הוא ושריו צ"ע מב"מ (פו ב):
+
+
+###### Rashash on Taanit 29b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:4)
+
+
+**תד"ה בשני. מכאן מוכיח ר"ת כו'.** עמש"כ במגילה (כג):
+
+
+###### Rashash on Taanit 29b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/29b:5)
+
+
+**הגבו"א** בד"ה ח"ל בא' בשבת כתב דבהא דבחמישי מותרין מפני כה"ש כל המפרשים לא חילקו בזה בין כיבוס לתספורת. ותמיהני דאישתמיטתי' הג"א בסי' ל"ב שכ' דלספר אסור אפילו בחמישי כו' ע"ש. ובירושלמי משני על הא דמקשה למ"ד דלכבס ולהניח מותר מהא דקתני ובחמישי מותרין כו' (כדמקשה בגמרתינו) לתספורת הושבה. הרי מפורש דמותר. וי"ל דס"ל להג"א הואיל דבש"ס דילן לא תירץ כן מוכח דס"ל דאסור. ועוד נ"ל דטעמא דהג"א דאוסר תספורת הוא משום דנהנה בה מיד וע"כ לא שרי אלא לכבס ולהניח עד השבת אבל ללבוש מיד כגון שאין לו אלא חלוק א' אסור. אך ז"א אלא למ"ד דאף להניח אסור אבל למ"ד דשרי להניח א"כ ע"כ הא דבה' מותרים היינו אף ללבוש מיד כדמשני בגמרא דילן ואף שנהנה מיד שרי א"כ ה"ה לספר שרי ולפ"ז ב' התלמודים מתאימים. וראיתי להמ"א סי' תקנ"א סקי"ד שכ' טעם אחר לאיסור תספורת להג"א ע"ש ומש"כ נראה נכון בס"ד: ומש"כ הגבו"א בד"ה אמר לך שמואל. בדברי רשב"ג ובהירושלמי דאמר ט"ב שח"ל בשבת ונדחה ב' שבתות מותרים. עמש"כ בזה בחדושי להשו"ע סי' תקנ"א במ"א סקט"ז בס"ד:
+
+
+
+## Daf 30a
+
+###### Rashash on Taanit 30a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:1)
+
+
+**גמרא [אר"י כיצד משנה אם היה רגיל לאכול ב' תבשילין יאכל מין אחד.** לכאורה רשב"ג לאקולי בא על ת"ק ואומר דא"צ אלא לשנות וכדמסיים היה רגיל לשתות י' כוסות שותה ה'. ונ"פ דר"ל של יין וכחכמים בברייתא הסמוכה וא"כ הכי הל"ל היה רגיל לאכול ג"ת יאכל ב' דבזה דקאמר גם הת"ק מודה. לכן נ"ל דט"ס הוא וצ"ל מין אחר ברי"ש. ור"ל דישנה מאותן ב' מיני תבשילין שרגיל בהן מין א' מהן למין אחר (ועי' גי' הרי"ף והרא"ש) וכ"מ מפרש"י לקמן בד"ה וחכ"א ישנה. ומצאתי און לי בירושלמי דקאמר מהו ישנה יחלף ודלא כפי' הק"ע ימעט שאין זה משמעו:
+
+
+###### Rashash on Taanit 30a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:2)
+
+
+**ברא"ש סי' ל"ד ונהגו עמא למימר בבונה ירושלים כו'.** נ"ל דאם סיים הברכה אף דקי"ל בשו"ע סי' רצ"ד ס"ד דאין לו לחזור בדברים שאין מחזירין. ודעת המ"א בסי' קי"ד סק"ח דגם אין לומר שם ההזכרה לבדה וכ"מ שם דעת הרב"י וכ"ה דעת הרשב"א הביאו הרש"ל בס"פ תה"ש. מ"מ בכאן יאמר נחם בלא חתימה. דהגר"א ז"ל בשנ"א פ"ד דברכות מ"ג כ' דנוסח הירושלמי היה צמח דוד נכלל בבונה ירושלים ולכן שייך לומר גם עמה נחם. (ועי' בשו"ע בריש סי' קי"ט ובב"י שם ותראה דטוב יותר לאומרו בסוף את צמח קודם החתימה) ועוד דדעת המע"מ שם אות ז' דגם בכה"ד שאין מחזירין יאמר אותן אחר שסיים הברכה (וזהו כדעת הר"ר אלחנן לפי' הרשב"א שם בדעתו) וכש"כ בנחם שיש מחלוקת בין האחרונים אם לאמרו בעבודה או בהודאה עמש"כ בחדושי השו"ע סי' תקנ"ז] :
+
+
+###### Rashash on Taanit 30a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:3)
+
+
+**גמ' כל שאינו משום ט"ב מותר לאכול בשר כו' ומותר לרחוץ.** כ"ה בתוספתא וברא"ש סי' ל"ח:
+
+
+###### Rashash on Taanit 30a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30a:4)
+
+
+**שם רי"ש בר"י כו' כ"ש שמותר לאכול מותר לרחוץ.** כצ"ל ותיבת בשר ל"ג כמש"כ רש"י וכן ליתא בתוספתא וברא"ש ובר"ן:
+
+
+
+## Daf 30b
+
+###### Rashash on Taanit 30b:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:1)
+
+
+**גמרא תנ"ה** (ברי"ף ורא"ש ליתא תיבות נמי הכי) רשבג"א לעולם כו' כדי שיתענה. נראה דהש"ס כוון להברייתא דלעיל (י ב) אלא שהביאה בקוצר כמו שמצינו כן רבות. ויל"פ גי' שלפנינו (תנ"ה) ור"ל דתניא נמי דלענין תענית קאמר כן ולפרש מלת לעולם דאמר במתניתין דמשמעו דבא לרבות עוד כיוצא בו:
+
+
+###### Rashash on Taanit 30b:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:2)
+
+
+**שם תנ"ה כל האוכל בשר כו'.** ברי"ף ורא"ש ליתא לתיבות תנ"ה. וי"ל קצת ע"ד שכתבתי בסמוך:
+
+
+###### Rashash on Taanit 30b:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:3)
+
+
+**שם תנ"ה מודה ר"י כו'.** עמש"כ בביצה (טז):
+
+
+###### Rashash on Taanit 30b:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:4)
+
+
+**תד"ה כל. דתוספת יוה"כ מה"ת כו' וכתיב בעצם היום הזה.** נראה דיכוונו לתנא דעצם עצם ביומא (פ"א) ע"ש כל הסוגיא:
+
+
+###### Rashash on Taanit 30b:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:5)
+
+
+**רש"י ד"ה ממנו. לא גזרו אלא מהם אבל מבניהם כו'.** כצ"ל ותיבת ממנו למחוק:
+
+
+###### Rashash on Taanit 30b:6
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:6](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/30b:6)
+
+
+**רש"י ד"ה שכלו. תמהו ואמרו כו'.** וכ' התוי"ט ותמיהתם כו' וסברו כו' יתחילו משנה שהיה בה שלוח מרגלים כו'. אבל השי"ת התחיל החשבון מזמן יציאתם ממצרים כו'. תמוה דגם לפי חשבון זה עדיין ה"ל למות בשנה זו שהיא שנת המ' ליצ"מ. ועיין בזה באורך בתוספות בבא בתרא (קכא) ובמפרשים שמה:
+
+
+
+## Daf 31a
+
+###### Rashash on Taanit 31a:1
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:1](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:1)
+
+
+**גמרא בת כ"ג מבת סגן כו'.** משמע דסגן חשוב טפי ממשוח מלחמה ובהוריות (יג) מבואר להיפך ע"ש ויל"ק. ועוד ק"ל דהתם חשיב עוד מדרגות אמרכל גזבר ראש משמר ראש ב"א ומדוע דלגם הכא. ודע דבירושלמי איתא בתו של מלך שואלת מבתו של כ"ג ובתו של כ"ג שואלת מבתו של מלך:
+
+
+###### Rashash on Taanit 31a:2
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:2](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:2)
+
+
+**רש"י ד"ה מלכרות. לפי שהן לחין ומאותו הזמן אין כח בחמה לייבשם וחיישי' כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 31a:3
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:3](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:3)
+
+
+**רש"י ד"ה משוח מלחמה. הוא הכהן המכריז כו' מי האיש הירא כו'.** צ"ע דהא איתא (בסוטה מג.) דזה שוטר מדבר ושוטר משמיע:
+
+
+###### Rashash on Taanit 31a:4
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:4](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:4)
+
+
+**תד"ה מאי. אלא נראה כו' ומ"ה קבעי גמ' כו'.** כצ"ל:
+
+
+###### Rashash on Taanit 31a:5
+
+[https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:5](https://torahapp.org/share/book/Rashash%20on%20Taanit/r/31a:5)
+
+
+סליק מסכת תענית
+
+
+
+---
+
+# Rosh on Beitzah
+
+פסקי הרא"ש על ביצה
+
+Link: [https://torahapp.org/share/book/Rosh%20on%20Beitzah](https://torahapp.org/share/book/Rosh%20on%20Beitzah)
 
 דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
 
@@ -10,11 +2322,11 @@ Influential 14th-century code presenting practical legal conclusions of talmudic
 
 Sections: Chapter-Halakhah-Siman
 
-Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Seder Nashim
+Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Seder Moed
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 104, License: Public Domain)
+Version (He): Vilna Edition (Segments: 152, License: Public Domain)
 
 
 ## Chapter 1
@@ -22,122 +2334,396 @@ Version (He): Vilna Edition (Segments: 104, License: Public Domain)
 
 ### Halakhah 1
 
-###### Rosh on Nedarim 1:1:1
+###### Rosh on Beitzah 1:1:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:1:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:1:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:1:1)
 
 
-כל כינויי נדרים כנדרים. חרמים כחרמים. שבועות כשבועות נזירות כנזירות הא דתקינו כינויין לשבועות כי היכי דלא לימא שבועה לה'. א"כ משמע דשבועה וכינוי בלא הזכרת השם הויא שבועה וקשה דבפ' שבועת העדות משמע דלא הויא שבועה בלא הזכרת השם דתניא התם דף לה: יתן ה' אותך לאלה ולשבועה מה ת"ל לפי שנאמר ושמעה קול אלה נאמר כאן אלה ונאמר להלן אלה מה כאן בשם אף להלן בשם וכן בריש שבועות הדיינין (נדרים דף לח:) קאמר לימא כרבי חנינא דאמר בעינן שם המיוחד אפי' תימא רבנן דאמרי בכינוי אלמא לכולי עלמא אינה שבועה אלא בשם או בכנוי ותירץ ר"ת ז"ל דדוקא במושבע מפי אחרים דומיא דסוטה כמו שבועת העדות ושבועת הדיינין הוא דבעינן שם או כינוי לרבנן דרבי חנינא אבל שבועה שאוסר נפשו בלשון שבועה אפילו בלא שם ובלא כינוי מצי אסר נפשיה:
+ביצה שנולדה ביום טוב ב"ש אומרים תאכל ובית הלל אומרים לא תאכל:
+
+
+###### Rosh on Beitzah 1:1:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:1:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:1:2)
+
+
+גמ' במאי עסקינן. אילימא בתרנגולת העומדת לאכילה מאי טעמא דב"ה אוכלא דאפרת הוא. אלא בתרנגולת העומדת לגדל ביצים מאי טעמא דב"ש מוקצה הוא. ואוקמא רבה בתרנגולת העומדת לאכילה וביו"ט שחל להיות אחר השבת עסקינן ומשום הכנה וקסבר רבה כל ביצה דמתילדא האידנא מאתמול גמרה לה. ורבה לטעמיה דאמר רבה והיה ביום הששי והכינו את אשר יביאו חול מכין לשבת וחול מכין ליום טוב ואין יו"ט מכין לשבת ואין שבת מכינה ליו"ט. אלא מעתה יום טוב דעלמא תשתרי. גזירה משום יו"ט שאחר השבת. שבת דעלמא תשתרי גזירה משום שבת שאחר יו"ט. ומי גזרי' והתניא השוחט את התרנגולת ומצא בה ביצים גמורות מותר לאוכלן ביום טוב. ואם איתא לגזור משום הנך דאתילדו ביומיה. וא"ת מאי פריך היא גופה גזירה אטו יו"ט שאחר השבת והיאך נגזור גזירה לגזירה אבל שבת דעלמא ויום טוב דעלמא חדא גזירה היא דאטו יו"ט אחר השבת ושבת אחר יום טוב דהוי איסורא דאורייתא. וי"ל דמשמע ליה הא דקתני מותר לאוכלן ביו"ט בכל יום טוב איירי. אף ביו"ט שאחר השבת דליכא אלא חדא גזירה אטו ביצה דמתילדא היום. וא"ת כיון דאשכח גמורות דלמא אם לא נשחטה היתה יולדת היום ותיאסר מספק דהוה ליה ספיקא דאורייתא. וי"ל דלא מיקריא הכנה אם לא שנגמרה הביצה היום ע"י הכנה שמאתמול ובמעי אמה לא נגמרה עד שתצא לאויר העולם. ודלא כרבינו אפרים דמוקי הך ברייתא ביו"ט דעלמא אבל ביו"ט שלאחר השבת אסור מספק דלמא הוי מתילדא היום. אמר ליה ביצים גמורות במעי אמן מילתא דלא שכיחא ולא גזרו ביה רבנן. ויראה מה שתפס הרב אלפס ז"ל שינויא דרבה עיקר אע"ג דרבי יוחנן אית ליה נמי טעמא דמשקין שזבו. משום דנראה לו גזירה רחוקה לדמות ביצה למשקין שזבו או לפירות הנושרים כדמפרש הש"ס משום דביצה אוכלא ובלועה ופירות מיגלו ומשקין לאו אוכלא. הלכך נראה לו לפרש משום הכנה כיון דקיימא לן הלכתא כרבה (דאמר) דאית ליה הכנה. וגם קיימא לן דכל ביצה דמתילדא האידנא מאתמול גמרה לה. ועוד נראה לו לפסוק לחומרא לאסור ביצה מדאורייתא בשבת ויום טוב. דאיתמר שבת ויו"ט רב אמר נולדה בזה אסורה בזה. ורבי יוחנן אמר נולדה בזה מותרת בזה. וקמיפלגי בהכנה דרבה דרב אית ליה הכנה דרבה. ורבי יוחנן ל"ל הכנה דרבה. וקי"ל כרב. דאמר רבא הלכתא כוותיה דרב בהני תלת בין לקולא בין לחומרא. חדא הא דאמרן. ואידך דאיתמר שני ימים טובים של גליות רב אמר נולדה בזה מותרת בזה. ורב אסי אמר נולדה בזה אסורה בזה. ואידך דאיתמר שני ימים טובים של ר"ה רב ושמואל דאמרי תרוייהו נולדה בזה אסורה בזה. וביצה דמתילדא בשבת או ביום טוב לא מיבעיא למיכלה הוא דאסור אלא אפילו לטלטלה נמי אסור. דתניא אחת ביצה שנולדה ביום טוב ואחת ביצה שנולדה בשבת אין מטלטלין אותה לא לכסות בה את הכלי ולא לסמוך בה כרעי המטה אבל כופה עליה את הכלי בשביל שלא תשבר וספיקה אסורה. נתערבה באלף כולן אסורות ירושלמי (פ"ה הל' א) ובלבד שלא יהא כלי נוגע בביצה. והא דאמר שבת ויום טוב נולדה בזה אסורה בזה לא שנא שבת אחר יום טוב ולא שנא יום טוב אחר שבת דקיימא לן כרבה דאמר חול מכין לשבת וחול מכין ליום טוב ואין יום טוב מכין לשבת ואין שבת מכינה ליום טוב. ותניא נמי הכי נולדה בשבת תאכל ביום טוב נולדה ביום טוב תאכל בשבת. רבי יהודה אומר משום רבי אליעזר עדיין היא מחלוקת שבית שמאי אומרים תאכל ובית הלל אומרים לא תאכל. וקיימא לן כרבי יהודה. ואמרינן נמי אושפיזכניה דרב אדא בר אהבה הוו ליה הנך ביצים מיום טוב לשבת אתא לקמי' אמר ליה מהו למיטווינהו ולמיכלינהו למחר. אמר ליה מאי דעתיך רב ורבי יוחנן הלכה כרבי יוחנן אף רבי יוחנן לא שרי אלא לגומעה למחר אבל לטלטלינהו ביומיה לא. דתניא אחת ביצה שנולדה בשבת ואחת ביצה שנולדה ביום טוב אין מטלטלין אותה לא לכסות בה את הכלי ולא לסמוך בה כרעי המטה: אושפיזכניה דרב פפא הוו ליה הנך ביצים משבת ליום טוב אתא לקמיה דרב פפא אמר ליה מהו למיכלינהו למחר. אמר ליה זיל האידנא ותא למחר. דרב לא מוקים אמורא עליה מיומא טבא לחבריה משום שכרות. כי אתא למחר אמר ליה איכו השתא אישתלאי ואמרי לך רב ורבי יוחנן הלכה כרבי יוחנן. האמר רבא הלכתא כוותיה דרב בהני תלת בין לקולא בין לחומרא. וא"ת הא דאמרינן בירושלמי (פ"א הל' א) שיורי פתילה שכבו בשבת מהו להדליק ביו"ט רב ורבי חנינא אוסרין ורבי יוחנן מתיר. ומאי טעמא אין אנו נוהגין איסור מאחר דפסקינן הלכתא כרב. וי"ל משום דבירושלמי לא אסיר ליה מטעם הכנה דלא שייך הכנה בכי האי גוונא. אלא מטעם קדושה אחת אסר ליה דמסיק עלה בירושלמי רב הונא אמר בשם רב הלכה כארבעה זקנים. רב חסדא מיחלפא שיטתיה דרב. תמן הוא דעביד ליה שתי קדושות והכא עביד ליה קדושה אחת אלמא בהדיא מטעם קדושה אחת אסר ליה ולא מטעם הכנה והא דפסקינן כרב היינו באיסורי הכנה. ומהאי טעמא נמי כי מיקלע שמחת תורה באחד בשבת שרי אתרוג באכילה. אע"ג דבשבת אסור דשתי קדושות הן והכנה אין כאן. וה"ר ברוך בעל התרומות ז"ל כתב דרב חסדא לטעמי' דלית ליה הכנה בפרק בכל מערבין (עירובין דף לח:) הלכך מפרש טעמיה דרב משום קדושה אחת אבל לדידן דאית לן הכנה אין מחלפין שיטתיה דרב וטעמא משום הכנה שיותר טובות הן להדליק כשהודלקו כבר וכבו. הלכך בשבת ויום טוב ושני ימים טובים של ראש השנה אסור להדליק בלילי יום טוב שיורי הפתילה שכבו בראשונה. אם לא שנדלקו ונכבו בחול דהשתא הוכנו מערב יום טוב וכן הלפידים שכבו בראשון. אם לא שירבו עליהם עצים אחרים ויבטלם ברוב כדרב מתנה. ובלבד שלא יגע בהן אבל יכול להפוך בהם אחר שנתבטלו ברוב:
 
 
 
 ### Halakhah 2
 
-###### Rosh on Nedarim 1:2:1
+###### Rosh on Beitzah 1:2:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:2:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:2:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:2:1)
 
 
-האומר לחבירו מודר אני ממך מופרש אני ממך מרוחק אני ממך שאני אוכל לך שאני טועם לך אסור מנודה אני לך ר"ע היה חוכך בזה להחמיר: גמ' ואסיקנא תירוצא דמתני' הכי כל כינויי נדרים כנדרים וידות נדרים כנדרים ואלו הן ידות האומר לחבירו מודרני ממך וכו' וידות היכן כתיבן דכתיב איש כי יפליא לנדור נדר נזיר להזיר ותניא נזיר להזיר לעשות ידות נזירות כנזירות אין לי אלא בנזירות בנדרים מנין ת"ל לנדור נדר נזיר להזיר מקיש נדרים לנזירות מה נזירות עשה ידות נזירות כנזירות אף נדרים עשה ידות נדרים כנדרים: האומר לחבירו מודרני אני ממך וכו' אמר שמואל בכולן עד שיאמר שאני אוכל לך שאני טועם לך אבל אמר מודרני ממך לא משמע דאמר איסור הנאה מאי טעמא דילמא מודרני ממך דלא משתעינן בהדך משמע מופרשני ממך דלא עבידנא משא ומתן בהדך משמע מרוחקני ממך דלא קאימנא בארבע אמות דילך משמע וכיון דמספקא לן אי לאיסור הנאה קאמר או להנך מילי דפרישנא הלכך אינו אסור לא בזה ולא בזה דאין הלשון מוכח לזה יותר מלזה והוי לתרוייהו ידים שאין מוכיחות וקסבר שמואל ידים שאין מוכיחות לא הויין ידים ואין לומר דמודרני ממך מוכח טפי לחד מהנך מילי מדמוכח לאיסור הנאה דאדרבה איפכא משמע מדקאמר ליה רב פפא לאביי לימא קסבר שמואל ידים שאין מוכיחות לא הויין ידים משמע דאי סבירא ליה דהויין ידים הוה אסור בהנאה אע"ג דלא אמר שאני טועם לך אלמא דיותר נוטה לשון מודרני לאיסור הנאה מלשאר מילי הלכך אם לא אמר שאני טועם לך מותר לגמרי ודייק רבא להא דשמואל דאמר ידים שאין מוכיחות לא הויין ידים ממתניתין דקתני שאני אוכל לך שאני טועם לך ולא קתני שאני אוכל שאני טועם שמע מינה בעינן ידים מוכיחות אבל לא אמר לך בין אמר מודרני ממך בין אמר מודר אני ממך שאני אוכל לא משמע דאמר אסור אלא מודר אני ממך דלא משתעינא בהדך אי אכילנא היום או עד יום פלוני משמע ולא חייל נדר כלל דהוה ליה ידים שאין מוכיחות וכן הלכתא כדדייק רבא ממתניתין ואיתמר נמי ידים שאין מוכיחות אביי אמר הויין ידים רבא אמר לא הויין ידים והלכתא כרבא בכל דוכתא לבר מיע"ל קג"ם ואע"ג דבשילהי נזיר דף סב. ע"ש גרסינן איפכא אביי אמר לא הויין ידים רבא אמר הויין ידים גירסא דהכא עיקר כדפרישית בפרק קמא דקידושין סימן ב ושם הארכתי הלכך לא הויא יד עד דאמר מודרני ממך שאני אוכל לך ואם אמר שאני אוכל לך בלא מודרני ממך נראה דלא הוי יד דמודרני ממך הוא במקום קונם שאני אוכל לך אבל כשאומר שאני אוכל לך לחוד לאו כלום הוא אבל אם אמר אני נודר שלא אוכל עמך או שאוכל עמך לכאורה אפילו יד לא הוי דדוקא כשאמר מודרני ממך אסר על עצמו הנאת חבירו אע"פ שלא התפיס בדבר הנדור יד מיהא הוי אבל אם אמר אני נודר זה הלשון לשון שבועה הוא שאוסר את עצמו בשבועה ולא לשון נדר אם לא שנדר לעשות מצוה דבפיך זו צדקה ומיהו כיון דהאידנא מרגלא בפומא דאינשי למנדר בהאי לישנא אין להקל להם וצריך התרה כדי שלא ינהגו קלות ראש בנדרים:
+ועצים שנשרו מן הדקל בשבת אסור להסיקן ביום טוב משום הכנה דרבה. ואם נשרו מן הדקל ביו"ט אסור להסיקן ביו"ט בפני עצמן משום דהוו להו נולד. ואסרי להו רבנן גזירה משום שמא יעלה ויתלוש אבל אם נשרו מן הדקל לתוך התנור עביד להו כרב מתנה. דאמר רב מתנה עצים שנשרו מן הדקל ביום טוב מרבה עליהן עצים מוכנים ומסיקן ואף על גב דמהפך בהו כיון דרובא היתרא נינהו הנך בטלי בהן ובהיתרא קא מהפך. ואע"ג דאין מבטלין איסור לכתחילה הני מילי איסור דאורייתא. () אבל איסור דרבנן מבטלין ליה לכתחילה ואע"ג דקי"ל כרב אשי דאמר כל דבר שיש לו מתירין אפילו באלף לא בטיל ואפילו בדרבנן. והני עצים שנשרו מן הדקל ביו"ט דבר שיש לו מתירין הן. דהיום הן אסורין ולמחר מותרין. ה"מ היכא דאיתא לאיסורא בעיניה אבל הכא מיקלי קלי איסורא. והא דקאמרינן נמי דמבטלין איסורא דרבנן לכתחלה היינו דוקא היכא דמיקלי קלי איסורא. אבל בעלמא אין מבטלין לכתחילה אפילו באיסורא דרבנן ואפילו אין לו מתירין. אמר רבה מתקנת רבן יוחנן בן זכאי ואילך ביצה מותרת ביו"ט שני של ראש השנה. דתנן משחרב בית המקדש התקין רבן יוחנן בן זכאי שיהו מקבלין עדות החדש כל היום כולו. אמר ליה אביי והא רב ושמואל דאמרי תרוייהו ביצה אסורה. ופריק לא קשיא הא לן והא להו. רב יוסף אמר אף מתקנת רבן יוחנן בן זכאי ואילך ביצה אסורה משום דהוי דבר שבמנין:
 
 
 
 ### Halakhah 3
 
-###### Rosh on Nedarim 1:3:1
+###### Rosh on Beitzah 1:3:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:3:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:3:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:3:1)
 
 
-בעי רבא יש יד לצדקה או אין יד לצדקה היכי דמי אי דאמר הדין זוזא ליהוי לצדקה והדין נמי ההיא צדקה עצמה היא אלא כגון דאמר והדין ולא אמר נמי מאי והדין נמי לצדקה הוא דקאמר או דלמא והדין להוי לנפקותא בעלמא הוא דקאמר ודיבורא הוא דלא אסקיה ולא איפשיטא ותיקו דאוריי' לחומרא:
+וכל דבר שבמנין צריך מנין אחר להתירו. דכתיב לך אמור להם שובו לכם לאהליכם. פירוש דבר שנגזר במנין חכמים ואירע דבר שהוא ידוע שהגזירה בטילה כגון שידוע מאיזה טעם נגזרה הגזירה ואותו הטעם בטל לו וא"כ ראוי היה שתבטל גם הגזירה ממילא אפילו הכי אינה בטילה עד שנמנו עליה חכמים והתירוה. ודוקא כשנגזרה הגזירה בלא זמן אלא שהיה ראוי שתתבטל כיון שבטל הטעם שבשבילו נגזרה הגזירה. אבל אם הטילו זמן לגזירה ועבר הזמן בטילה הגזירה ואינה צריכה היתר במנין. והא דכתיב היו נכונים לשלשת ימים לא קאי אמאי דכתיב בתריה אל תגשו אל אשה אלא הכי פירושו דקרא היו נכונים לשלשת ימים לקבל התורה ואל תגשו אל אשה. ולפרישה זו לא הוקבע לה זמן ולכך הוצרך לכתוב לך אמור להם שובו לכם לאהליכם וסתר אביי להאי דרב יוסף. והדר אמר רבה אף מתקנת רבן יוחנן בן זכאי ואילך ביצה אסורה. מי לא מודה רבן יוחנן בן זכאי שאם באו עדים מן המנחה ולמעלה שנוהגין אותו היום קדש ולמחר קדש אלמא קדושה אחת היא וביצה אסורה:
 
 
 
 ### Halakhah 4
 
-###### Rosh on Nedarim 1:4:1
+###### Rosh on Beitzah 1:4:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:4:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:4:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:4:1)
 
 
-אמר ר' יוסי בר חנינא מודר אני לך שניהם אסורין מודר אני ממך הוא אסור וחברו מותר והוא שאמר מודר אני לך מאכילה או מהנאה אבל בסתם הוויין ידים שאין מוכיחות ולא הויין ידים:
+ושמע מינה דבני ארץ ישראל צריכין למיעבד שני ימים טובים של ראש השנה ורבינו אפרים תלמידו נחלק עליו וכתב דהני מילי בזמן שהיו מקדשין על פי הראיה. אבל עכשיו שאנו סומכין על סוד העיבור חזר כל ארץ ישראל להיות בית הוועד שאין להן ספק בקדושת היום ואין להם לשמור אלא יום אחד. וכתב בעל המאור ז"ל כדברי רבינו אפרים ז"ל. ועוד כתב שכן נהגו בארץ ישראל כל הדורות שהיו לפנינו עד עתה חדשים מקרוב באו לשם מחכמי פרובינצ"א והנהיגום לעשות שני ימים טובים בר"ה על פי הלכות רב אלפס ז"ל. והביא ראיה שלא היו עושין מתחלה אלא יום אחד משאלה ששאל רבינו נסים גאון את רב האי גאון ז"ל. למה אמר אדונינו שבני ארץ ישראל תופסין ר"ה שני ימים הלא אנו רואים עד עתה שאין תופסין אלא יום אחד. והשיב בזמן שהיו מקדשין על פי הראיה אין מקום הוועד עושין אלא יום א'. אבל חוץ לתחום אותו מקום נוהגין ב' ימים ושולחין שלוחים בכל מקום באיזה יום קדשו בית דין את החדש ובכל מקום ששלוחי ב"ד מגיעין אין נוהגין שאר המועדות אלא יום אחד. ואשר אמרתם בעבור ארץ ישראל ביום טוב של ר"ה. כך אמרנו כדי שיעשו כמנהג הראשונים לא ישנו ממנהג אבותיהם נוחי נפש. ונראה לי כדברי הרב אלפס דמדביצה אסורה גם צריכין לעשות שני ימים דראש השנה דחד טעמא לתרוייהו דכלום אסר רבא ביצה אלא משום דאם באו עדים מן המנחה ולמעלה סמוך לחשיכה שלא היה שהות ביום לקבל עדותן משלימין אותו היום קדש ולמחר מקבלין עדותן ועושין אותו היום קדש והוי קדושה אריכתא. ומטעם זה נמי אנו צריכין לעשות שני ימים. וא"ת כיון דבקיאינן בסוד העיבור לעולם לא יארע לנו דבר זה שנצטרך לעשות שני ימים טובים ר"ה. כי אנו בקיאין בסוד העיבור וקובעין ר"ה על פי החשבון ביום שהעדים ראויין לבא. א"כ מהאי טעמא תהא ביצה מותרת. אלא ודאי מדאסר רבא ביצה לבני דורו שהיו בקיאין בסוד עיבור אלמא טעמא דידיה מדביצה אסורה בזמן שמקדשין על פי הראיה מטעמא דקאמר גם בזמן שאין מקדשין נמי אסורה. כדאמרינן (לעיל ביצה ד:)בשני ימים טובים של גליות הזהרו במנהג אבותינו דלמא גזרי גזירה ואתי לקלקולי. וזה הטעם עצמו שייך למימר בשני ימים טובים של ר"ה בארץ ישראל:
 
 
 
 ### Halakhah 5
 
-###### Rosh on Nedarim 1:5:1
+###### Rosh on Beitzah 1:5:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:5:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:5:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:5:1)
 
 
-מנודה אני לך רבי עקיבא היה חוכך בזה להחמיר אמר אביי מודה רבי עקיבא לענין מלקות דאינו לוקה דאם כן ליתני רבי עקיבא מחמיר מהא שמעינן דידות נדרים כנדרים מדאורייתא ואפילו למלקות ולא אמרינן אסמכתא בעלמא הוא אמר רב פפא נדינא ממך דכולי עלמא אסור משמתינא ממך דכולי עלמא שרי במאי קמיפלגי במנודה אני לך ר' עקיבא סבר לישנא דנדינא הוא ורבנן סברי לישנא דמשמתינן הוא והלכתא כרבנן דקי"ל הלכה כר"ע מחבירו ולא מחביריו ועוד קאמר ההוא גברא דאמר משמתינן מנכסי דבריה דרב ירמיה בר אבא אתא לקמיה דרב חסדא אמר לית דחש לה להא דר"ע דקסבר במשמתינא פליגי והא דאמר במנודה אני לך ארישא דשאני אוכל לך קאי אבל נדינא לך לחודיה שרי דלא מוכח ולא עדיף ממודר אני לך הרמב"ן ז"ל וכן מסתבר:
+אמר רבא מת ביום טוב ראשון יתעסקו בו עממין. ביום טוב שני יתעסקו בו ישראל. ואפילו בשני ימים טובים של ר"ה. משא"כ בביצה. אמר מר זוטרא לא אמרן אלא דאישתהי אבל לא אישתהי משהינן ליה. רב אשי אמר אף על גב דלא אישתהי נמי לא משהינן ליה. מאי טעמא יום טוב שני לגבי מת כחול שויוה רבנן. ואפילו למיגז ליה גלימא ואפילו למיגז ליה אסא. וכל שכן לחפור לו קבר ולעשות לו ארון. והא דתנן בפרק קמא דמועד קטן (דף ח:) אין חופרין כוכין וקברים במועד. ההוא מיירי ליקבר בהן לאחר המועד וכן פירש שם הרב אלפס ז"ל. ודוקא בצנעא אבל בפרהסיא לא. דאף בחוה"מ קאמר. וארון עם המת בחצר משמע דוקא בחצר שהמת מונח בו. מיהו בירושלמי (מ"ק פ"ק הל' ו) גרסינן לא שנו אלא באדם שאין מפורסם אבל באדם מפורסם עושין לו ארון אפילו בשוק ומטעם זה אמרו שהאידנא שאנו מפוזרין בין עובדי כוכבים ויש מעט יהודים בכל המקומות הכל הוי כאדם מפורסם. כי הכל יודעין שיש מת בשכונה. הא דאמר ביום טוב ראשון יתעסקו בו עממין. פירש רש"י במסכת שבת (דף קלט.) גבי עובדא הוה בבי כנישתא דמעון דמת ביום טוב הסמוך לשבת ולא ידענא אי מלפניה אי מלאחריה אתו לקמיה דרבי יוחנן ואמר להו יתעסקו בו עממין. ואמר רבא מת ביו"ט ראשון כו'. ופרש"י התם דוקא באישתהי כגון שמת בשבת שלפניו. וכ"כ בה"ג מאן דשכיב ביום טוב ראשון וחזו ליה דלא מינטר עד למחר טרחינן ומייתינן נכרים וקברי ליה. ואי ליכא עממין אסור לישראל למיקבריה ביו"ט ראשון אע"ג דסריח. וביו"ט שני היכא דליכא נכרים לעסוקי ביה יתעסקו בו ישראל. ומשמע דלא קברינן ביו"ט ראשון ע"י עממין אי מינטר עד למחר. ולפי דבריהם צריך לומר דמר זוטרא דאמר לא אמרן אלא דאישתהי. קאי אכל מה דאמר רבא איום טוב ראשון ואיום טוב שני וכן כתוב באור זרוע ופוסק כמר זוטרא ורב אשי דפליג אמר זוטרא לא קאי אכל מה דאמר מר זוטרא אלא דוקא איום שני ולישנא דהש"ס לא משמע הכי. וגם לא מיסתבר כלל שלא יהא כבוד הבריות דוחה אמירה לנכרי שבות דרבנן ואף על גב דלא סריח כבוד המת הוא שלא להלינו והמדחה מטתו הרי זה משובח. ועוד איכא תוספת צער לאוננים ביום טוב. אמר רבינא והאידנא דאיכא חברי חיישינן. ובזמן הזה אין לאסור מטעם זה כיון דליכא חברי האידנא כמו שאין נזהרין מגילוי לפי שאין נחשים מצויין. וכי האי גוונא לא הוה דבר שבמנין ורב אלפס נמי לא כתבו בהלכותיו אבל רבינו תם ז"ל היה מחמיר בדבר וגם ר"ח פסק כרבינא. () ומעשה אירע בצרפת ועשו כל צרכי המת ורכבו עמו עד שהביאוהו לעיר אחרת וקברוהו שמה וכעס עליהן רבינו תם משום דאמרינן במסכת שבת בפ' תולין (שבת קלט.) דשלח להו לבני בשכר מת לא יתעסקו בו לא יהודים ולא ארמאין לא ביום טוב ראשון ולא ביום טוב שני לפי שאינן בני תורה. ואין ראיה מהא דאמרינן במסכת ע"ז בשילהי פ' רבי ישמעאל (עבודה זרה דף נט. יבמות מו.) רבי חייא בר אבא איקלע לגבלא ואסר להו תורמוסי דשלקי נכרים ואכלי ישראל לפי שאינן בני תורה. ואנן נוהגין להקל בכל הנאכל כמו שהוא חי או שאינו עולה על שולחן מלכים ולא מחמרינן לפי שאין אנו בני תורה. ועוד היה אומר ר"ת לפי שיש יהודים שמשתדלים במלאכת עובדי כוכבים לכתוב להם ולעשות כל צרכם ואם יראו שיתעסקו לעשות מלאכה לצורך המת יכופו אותם לעשות מלאכה גם לצרכם. ונהגו באשכנז שהנכרי חופר הקבר ועושה ארון ותכריכין ובכל דבר שהוא איסור דאורייתא. אבל טלטול והוצאת המת עושה ישראל דמתוך שהותרה הוצאה לצורך הותרה נמי שלא לצורך והוא דאיכא מת מצוה. רבינא הוה יתיב קמיה דרב אשי בשני ימים טובים דר"ה. חזייה דהוה עציב א"ל אמאי עציבת אמר ליה דלא אותיבי עירובי תבשילין. אמר ליה ולותיב מר האידנא מי לא אמר רבא מניח אדם עירובו מיו"ט לחבירו ומתנה. א"ל אימור דאמר רבא בשני ימים טובים של גליות בשני ימים טובים של ר"ה מי אמר. והאמרי נהרדעי אף ביצה נמי מותרת א"ל רב מרדכי בפירוש אמר מר לא ס"ל להא דנהרדעי:
 
 
 
 ### Halakhah 6
 
-###### Rosh on Nedarim 1:6:1
+###### Rosh on Beitzah 1:6:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:6:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:6:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:6:1)
 
 
-אמר רב גידל אמר רב האומר אשנה פרק זה אשנה מסכת זו נדר גדול נדר לאלהי ישראל ואמר רב גידל אמר רב מניין שנשבעין לקיים המצוה שנאמר נשבעתי ואקיימה לשמור משפטי צדקך והלא מושבע ועומד מהר סיני הוא הא קמ"ל דשרי ליה לאיניש לזרוזי נפשיה ואמר רב גידל אמר רב האומר לחבירו נשכים ונשנה פרק אחד עליו להשכים תחלה שנאמר ויאמר אלי בן אדם קום צא אל הבקעה ושם אדבר אותך וכתיב ואקום ואצא אל הבקעה והנה שם כבוד ה' עומד:
+אתמר אפרוח שנולד ביום טוב רב אמר אסור מוקצה הוא ושמואל ואיתימא רבי יוחנן אמר מותר הוא. הואיל ומתיר עצמו בשחיטה וא"ת אמאי צריכין שמואל ורבי יוחנן להאי טעמא הואיל ואינון קיימי כרבי שמעון דלית ליה מוקצה בשילהי מסכת שבת (קנו.) וי"ל דלטעמי' דרב קאמר דאף לדידך דאית לך מוקצה מותר מהאי טעמא א"נ משום דדמי לגרוגרות וצימוקין. והרב אלפס ז"ל לא כתב הלכתא כמאן. להך לישנא דאמר שמואל פליג אדרב הלכתא כרב באיסורי. ולאידך לישנא דאמר ר' יוחנן הוא דפליג ארב הלכתא כר' יוחנן. יש פוסקין הלכה כרב משום דתרתי ברייתות כוותיה ומשנת ר' אליעזר קב ונקי וגם רבה ורב יוסף דאמרי תרוייהו מ"ט שתיק רב אלמא קיימי כוותיה. ויש שפוסקין כשמואל משום דרב כהנא ורב אסי הקשו על דברי רב ושתיק להו רב. והגאונים פסקו כרב וכן דעת הרב אלפסי דאזלינן לחומרא ולהכי לא הזכיר פסק. ואע"ג דשתיק להו רב הרי רבה ואיתימא רב יוסף תירצו יפה קושית רב כהנא ורב אסי וגם משנת ר' אליעזר בן יעקב קב ונקי והלכה כמותו בכל מקום:
 
 
 
 ### Halakhah 7
 
-###### Rosh on Nedarim 1:7:1
+###### Rosh on Beitzah 1:7:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:7:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:7:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:7:1)
 
 
-רבינא הוה ליה נדרא לדביתהו. אתא לקמיה דרב אשי א"ל בעל מהו שיעשה שליח לחרטת אשתו אמר ליה אי מיכנפין אין ואי לא מיכנפין לא שמע מינה תלת שמע מינה בעל נעשה שליח לחרטת אשתו ושמע מינה כי מכנפין אין כי לא מכנפין לא ושמע מינה לא איבעי ליה לאיניש למישרי נדרא באתריה דרביה ושמתא אפילו באתריה דרביה והקשה הר"ר אליעזר ממי"ץ אפילו שליח למה היא צריכה שליח רק שידע החכם שהנודר מתחרט יכול להתיר לו אפילו בלא דעת הנודר דהתרת החכם הויא כהפרת הבעל ותניא במסכת קידושין דף פא. אישה הפרם וה' יסלח לה במה הכתוב מדבר באשה שנדרה בנזיר ושמע בעלה והפר לה והיא לא ידעה ולא מצינו חילוק בין הפרת בעל להתרת חכם אלא בלשון ופירש הוא שאשתו של רבינא אמרה לו שיתיר לה נדריה דהלכה כרבנן דאמרי' בפרק שני דנגעים כל הנדרים אדם מתיר חוץ מנדרי עצמו והוא חלק כבוד לרבו והלך לפניו שלא מדעתה ושאל בעל מהו שיעשה שליח לחרטת אשתו להביא הדברים לפניו שלא מדעתה שמא אם היתה יודעת היתה מתביישת שאביא הדברים לפניך ואדעתא דהכי לא נתחרטה אמר ליה אי מכנפין אין כיון שאינך צריך לפרסם הדבר ולחזור אחריהם אינה מקפדת ואי לא מיכנפי ואתה צריך לחזור אחריהם ולפרסם הדבר היא מתביישת ואדעתא דהכי לא נתחרטה ורשב"ם הקשה אם מועיל היתר שלא בפני הנודר אמאי אמרינן בגיטין בפ' השולח (גיטין דף מו.) נדר שצריך חקירת חכם לא יחזיר משום דאין אדם רוצה שתתבזה אשתו בבית דין תשלח שליח ולא תתבזה ותירץ ר"ת דאף על ידי שליח יש ביזוי כדאמרי' בכתובות פ' אלמנה ניזונת (כתובות דף צו.) אלמנה מוכרת שלא בבית דין לפי שאין אדם רוצה שתתבזה אלמנותו בבית דין ואמאי תשלח שליח ויתנו לה רשות למכור אלא דודאי אף על ידי שליח יש ביזוי כל שכן הכא שאינה רוצה שתתבזה שיאמרו עליה שהיא נדרנית וכן הורה רבי שמשון ז"ל דאם שלח אדם חרטת נדרו בכתב לחכם דמתיר שלא בפניו והביא ראיה מההיא דהפרת בעל דפ' בתרא דקידושין דף פא.:
+ועגל שנולד ביו"ט מותר הוא הואיל ומוכן הוא אגב בהמה. ובבהמה העומדת לאכילה דאי בבהמה העומדת () לגדל וולדות אסור למאן דאית ליה מוקצה. ולא שייך הכא טעמא דהכנה דדוקא לידת ביצה חשיב הכנה משום דע"י לידה הוכנה לגדל אפרוח. דאילו נמצאת במעי אמה אינה מגדלת אפרוח וגם טובה יותר לאכול. אבל ולד הוא טוב לאכילה וראוי לכל דבר אם נשחטה אמו ונמצא במעי אמו כמו אחר הלידה. והא דמותר לאכלו ביום הלידה היינו היכא דקים ליה דכלו לו חדשיו אבל אי לא קים ליה דכלו לו חדשיו אסור עד ליל שמיני כדאיתא בפרק ר' אליעזר דמילה (שבת דף קלו.) וגם צריך שיפריס על גב קרקע שיצא מספק ריסוק איברים כדאיתא בפרק אלו טריפות (חולין דף נא:) : ת"ר אפרוח שנולד ביו"ט אסור. ר' אליעזר בן יעקב אומר אף בחול אסור לפי שלא נפתחו עיניו ואסור משום כל השרץ השורץ על הארץ לפי שהוא נמאס לאכול. משמע דתנא קמא מתירו בחול. והרב אלפס ז"ל פסק כתנא קמא בפרק אלו טריפות דיחיד ורבים הלכה כרבים. ויש פוסקין כר' אליעזר בן יעקב וכן נראה דמשנת ר' אליעזר בן יעקב קב ונקי ואפי' בברייתא כדמוכח בפרק הבא על יבמתו (יבמות דף ס.):
 
 
 
 ### Halakhah 8
 
-###### Rosh on Nedarim 1:8:1
+###### Rosh on Beitzah 1:8:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:8:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:8:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:8:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:8:1)
 
 
-מתני' כנדרי רשעים נדר בנזיר ובקרבן ובשבועה כנדרי כשרים לא אמר כלום כנדבותם נדר בנזיר ובקרבן: גמ' מאן תנא דשני ליה בין נדר לנדבה לימא לא ר' מאיר ולא ר' יהודה דתניא טוב אשר לא תדור משתדור ולא תשלם וטוב מזה ומזה שאינו נודר כל עיקר דברי ר' מאיר ר' יהודה אומר טוב מזה ומזה נודר ומקיים דף י ע"א ואסיקנא דאתיא כר' יהודה וכי א"ר יהודה בנדבה אבל בנדר לא אמר והא קתני טוב מזה ומזה נודר ומקיים תני נודב ומקיים מ"ש נדר דלא דאתי לידי תקלה נודב נמי אתי לידי תקלה רבי יהודה לטעמיה דתניא רבי יהודה אומר אדם מביא כבשתו חולין לעזרה ומקדישה וסומך ידו עליה ושוחט ושמעינן מהא דלא מיבעי ליה לכשר למינדר או לאישתבועי במידי אלא כדבעי למעבד מידי או אפילו למיתב זוזי לעניים ואפי' לפדיון שבוים וכיוצא בזה אי איתא לההוא מידי בידיה ליתיב לי' מיד ואי לא לישתוק עד דהוי בידיה ויהיב ליה ואם פוסקין צדקה והוא צריך לפסוק עמהם יאמר בלא נדר ומיהו אם מצוה דגופיה היא מיחייב בה ורמי עליה כגון הא דאמר אשנה פרק זה ואשנה מסכת זו וירא פן יתרשל בדבר וגם בידו לקיים הדבר שרי ליה למנדר ולזרוזי נפשיה כדרב גידל וכ"ש היכא דרגיל למישתלי ועבר על אחת ממצות לא תעשה או מתרשל בקיום עשה דשרי ליה ומצוה למינדר ולאשתבועי להחמיר עליו ולשמור ולעשות המצות ועל זה שנו חכמים נדרים סייג לפרישות. גרסינן בפרק שלישי דנדרים דף כב. אמר שמואל כל הנודר אע"פ שמקיים נקרא רשע אמר רבי אבהו מאי קרא וכי תחדל לנדור לא יהיה בך חטא ואתיא חדלה חדלה כתיב הכא כי תחדל לנדור וכתיב התם שם רשעים חדלו רוגז אמר רב יוסף אף אנן נמי תנינא כנדרי רשעים נדר בנזיר ובקרבן ובשבועה וגרסינן נמי בפרק נערה דף עז: אמר ליה רבא לרב נחמן חזי מר הדין מרבנן דאתי ממערבא ואמר איזדקיקו רבנן לבריה דרב הונא בר אבין ושרו ליה נדריה ואמרו ליה זיל ובעי רחמי על נפשך דחטית א"ל יאות א"ל דתני רב דימי אחוה דרב ספרא כל הנודר אע"פ שמקיים נקרא חוטא אמר רב זביד מאי קרא וכי תחדל לנדור לא יהיה בך חטא הא לא תחדל איכא חטא: תניא לקמן (נדרים דף כ.) לעולם אל תהי רגיל בנדרים שסופך למעול בשבועות אל תהי רגיל אצל עם הארץ שסופו להאכילך טבלים אל תרבה שיחה עם האשה שסופו בא לידי ניאוף. ירושלמי פ"ק ה"א אמר מוקש אדם ילע קודש ואחר נדרים לבקר איחר אדם את נדרו פנקסו היא נפתחת מעשה באדם שאמר הרי עלי עולה ושהה להביאה ושקעה ספינתו בים:
+תניא השוחט את התרנגולת ומצא בה ביצים גמורות מותר לאכלן ביו"ט. והשוחט את התרנגולת ומצא בה ביצים גמורות מותר לאכלן בחלב. ופרש"י גמורות שנגמר () החלמון בעורן בלא קליפה ועדיין מעורות בגידין יפה. דמדאסר ר' אליעזר בן יעקב מעורות מכלל דת"ק שרי ואפי' הן מעורות אלא שנגמר החלמון והיינו שלל של ביצים כשמחוברות באשכול ובלבד שיגמור החלמון אבל אותם שלא נגמר החלמון שלהם אסורים:
 
 
 
 ### Halakhah 9
 
-###### Rosh on Nedarim 1:9:1
+###### Rosh on Beitzah 1:9:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:9:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:9:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:9:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:9:1)
 
 
-מתני' האומר קונם קונח קונס הרי אלו כנויין לקרבן פירוש למתפיס בקרבן חרק חרף חרך הרי אלו כנויין לחרם. נזיק נזיח פזיח הרי אלו כנויין לנזירות. שבותה שקוקה נדר במומי נדר במוהי הרי אלו כנויין לשבועה: גמ' תניא רבן שמעון בן גמליאל אומר אמר במומי לא אמר כלום במומתא לא אמר כלום מומי מומתא הרי אלו כנויין לשבועה:
+אמר רב הונא אמר רב ביצה עם יציאת רובה נגמרה פירוש לגדל אפרוחים. ונפקא מינה למקח ולממכר דהאי דאמר ליה לחבריה ביעי דפחיא למאן פי' שנולדו מתרנגולת על שם שתרנגולת פועה בשעת לידה. ויהיב ליה ביצה דשחוטה ואותבינהו תחת תרנגולת ולא נולד מהן אפרוח הוי מקח טעות. א"נ נפקא מינה לכדרב מרי בריה דרב כהנא דאמר בדק בקינה של תרנגולת מערב יו"ט ולא מצא בה ביצה ולמחר השכים ומצא בה ביצה קודם עלות השחר מותרת בידוע דמאתמול אתילדא. דקי"ל כל שתשמישו ביום מוליד ביום ולא בלילה. מאי נינהו תרנגולת. ואע"ג דבדק מערב יו"ט אימא יצתה רובה מערב יום טוב וחזרה וכדרבי יוחנן דאמר ר' יוחנן ביצה שיצאה רובה מערב יום טוב וחזרה מותרת ביום טוב. () ודוקא דאיכא זכר בהדה אבל ליכא זכר בהדה כיון דספנא מארעא אפשר דילדה בלילה. מותר ליקח ביצים מן הנכרי בליל יו"ט ראשון דרובן של זכרים. וכן בליל שני בימים טובים של גליות. השוחט חיה ועוף ביום טוב ב"ש אומרים יחפור בדקר ויכסה. ובית הלל אומרים לא ישחוט אלא אם כן היה לו עפר מוכן מבעוד יום. ומודים שאם שחט שיחפור בדקר ויכסה. אמר ר' זריקא אמר רב יהודה והוא שיש לו דקר נעוץ מבעוד יום. והא קעביד כתישה. אמר רב חייא בר אשי אמר רב בעפר תיחוח. והא קא עביד גומא. כדר' אבא דאמר ר' אבא החופר גומא ואינו צריך אלא לעפרה פטור עליה. ואע"ג דפטור אבל אסור היכא דשחט כבר התירו לכסות לבית הלל. ולכתחלה לבית שמאי משום שמחת יום טוב. לפירוש רבינו תם ז"ל שפירש מוחלפת השיטה דמחליף הך דהשוחט א"כ ב"ה שרו לכתחלה וכתב ר"ת בספר הישר והאידנא דהוו נהיגין דהבא לשחוט חיה ועוף בלא הכנת עפר אלא שהיה עפר תיחוח ומקרוב החמירו על עצמם להביא עפר דלא כהלכתא. ותמה ר"י על דבריו דהא אוקימנא מתני' בדקר נעוץ אע"ג דמוקי לה בעפר תיחוח ואין לומר דקאי דוקא אסיפא ומודים. דמוכח לשון המשנה דדקר נעוץ דשרו בית שמאי לכתחלה שרו ב"ה בדיעבד. והכי נמי אמרי' בגמרא (לקמן ביצה ט.) עד כאן לא שרו בית שמאי אלא בדקר נעוץ. ופרש"י ז"ל דבלא דקר נעוץ לא שרו בית שמאי אפי' בעפר תיחוח שהוא כחפור ועומד. ותימה הא דרב אלפס ז"ל כתב כל המשניות בצורתן ולא הביא הך גמרא דמוחלפת השיטה. וה"ר יוסף פירש דלא מהפכינן מילתייהו כלל. דבית שמאי ניחא כדקאמר הש"ס שאני הכא דאיכא דקר נעוץ. והא דקאמר רבי יוחנן מוחלפת השיטה ה"פ החליפו ב"ה שיטתן להקל בסילוק תריסין טפי מאחריני משום דהוי צרכי רבים ואין רוב צבור יכולין לעמוד בה. ירושלמי (הלכה ה) שאם אתה אומר לא יחזיר אף הוא אינו פותח ולא יפתח אף הוא ממעט בשמחת יו"ט:
 
 
 
 ### Halakhah 10
 
-###### Rosh on Nedarim 1:10:1
+###### Rosh on Beitzah 1:10:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:10:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:10:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:10:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:10:1)
 
 
-מתני' לחולין שאוכל לך לכשר לדכי טהור טמא נותר פיגול אסור כאימרא כדירים כעצים כאישים כמזבח כהיכל כירושלים נדר באחד מכל משמשי מזבח אע"פ שלא הזכיר קרבן הרי זה נדר בקרבן רבי יהודה אומר האומר ירושלים לא אמר כלום: גמ' סברוה מאי לחולין לא חולין ליהוי אלא קרבן מני מתניתין אי ר"מ הא לית ליה מכלל לאו אתה שומע הן דתנן קידושין דף סא. ר' מאיר אומר כל תנאי שאינו כתנאי בני גד ובני ראובן אינו תנאי אלא רבי יהודה היא: תניא חולין החולין כחולין בין שאומר שאוכל לך בין שלא אוכל לך מותר לא חולין שאוכל לך אסור לחולין לא אוכל לך מותר רישא מני ר' מאיר היא דלית ליה מכלל לאו אתה שומע הן דאילו לרבנן כיון דאית להו מכלל לאו אתה שומע הן החולין כחולין שלא אוכל לך אסור דמשמע מה שלא אוכל לך יהא חולין הא מה שאוכל לך לא יהא חולין אלא קרבן אימא סיפא לחולין לא אוכל לך מותר והא תנן לקרבן לא אוכל לך ר' מאיר אוסר וקשיא לן הא לית ליה לרבי מאיר מכלל לאו אתה שומע הן ואמר ר' אבא נעשה כאומר לקרבן יהא לפיכך לא אוכל לך הכא נמי הכי קאמר לא חולין ליהוי לך לפיכך לא אוכל לך ושני רב אשי הא דאמר לחולין בשב"א הא דאמר לחולין בפת"ח דמשמע לא ליהוי חולין אלא קרבן הרב אלפס זכרונו לברכה כתב בתשובה דהלכה כרבנן דלא בעינן תנאי כפול לחולין בפת"ח שאוכל לך אסור דמשמע לא חולין יהא אלא קרבן. מה שאוכל לך וכן החולין חולין כחולין שלא אוכל לך אסור דמשמע מה שלא אוכל לך יהא חולין הא מה שאוכל לך יהא קרבן ובעל הלכות ור"י פסקו דהלכה כר"מ דבעינן תנאי כפול וכן עמא דבר ואע"ג דאמרינן בשילהי שבועת העדות דף לו: דר' מאיר אית ליה מכלל לאו אתה שומע הן באיסורא ונדרים איסורא הוא היה אומר ר"ת דנדרים איסורא דאית ביה ממונא הוא כיון דאמר שאוכל לך או אהנה ממך ועי"ל כיון דאמר. בנדרים הלך אחר לשון בני אדם דין ממונא אית להו הלכך לחולין שאוכל לך מותר וכן לחולין החולין כחולין בין שאוכל לך בין שלא אוכל לך מותר אבל לא חולין שאוכל לך אסור אף לר' מאיר דהוי כאילו אמר קרבן מה שאוכל לך וכן לקרבן אם אוכל לך דאסור דנעשה כאומר לקרבן יהא לפיכך לא אוכל לך וכן לחולין בפת"ח לא אוכל לך אסור: מתני' האומר קרבן עולה ומנחה חטאת תודה ושלמים שאני אוכל לך אסור ור' יהודה מתיר קרבן כקרבן הקרבן שאוכל לך אסור לקרבן לא אוכל לך רבי מאיר אוסר: גמ' והא תניא מודים חכמים לר' יהודה באומר הא קרבן הא עולה הא חטאת הא מנחה הא תודה הא שלמים שאוכל לך מותר שלא נדר זה אלא בחיי קרבן לא קשיא הא דאמר הקרבן והא דאמר הא קרבן בשתי מלות מ"ט בחיי קרבן קאמר וכן הלכתא:
+שאפר כירה מן המוכן. אמר רב יהודה אמר רב לא שנו אלא שהוסק מערב יום טוב אבל ביו"ט אסור ואם ראוי לצלות בו ביצה מותר ורבי שמעון מודה בהך נולד שהוא מעשה חדש דמעיקרא עצים והשתא אפר. וכן מוכח בפרק מי שהוציאוהו (עירובין דף מה.) דקאמר מיא בעיבא מיבלע בליעי ופריך כ"ש דהוה ליה נולד ואסור. ומשמע דאליבא דכולי עלמא פריך. ואי רבי שמעון שרי מאי פריך כ"כ בפשיטות והאיכא ר"ש דשרי. ירושלמי (הלכה ד) באפר שהוסק ביום טוב אסור לכסות בד"א בלא שחט אבל אם שחט מוטב שיטול מן האפר שהוסק ביו"ט ממה שיניח הדם בלא כיסוי. ואע"ג דבשחט בעו ב"ה דקר נעוץ אבל בלא דקר נעוץ לא משום דאיכא תרתי איסורי חדא דאינו מוכן ועוד דקא עביד גומא. אע"ג דאינו צריך אלא לעפרה איסורא מיהא איכא. תנ"ה כשאמרו אפר כירה מוכן הוא לא אמרו אלא שהוסק מעיו"ט אבל ביו"ט אסור. ואם ראוי לצלות בו ביצה מותר. הכניס עפר לגנתו ולחורבתו מותר לכסות בו. ואר"י מכניס אדם מלא קופתו עפר ועושה בו כל צרכו. דרש מר זוטרא משמיה דמר זוטרא רבה והוא שייחד לו קרן זוית:
 
 
 
 ### Halakhah 11
 
-###### Rosh on Nedarim 1:11:1
+###### Rosh on Beitzah 1:11:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:11:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/1:11:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:11:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:11:1)
 
 
-מתני' האומר לחבירו קונם פי מדבר עמך וידי עושה עמך ורגלי מהלכות לך אסור: גמ' ורמינהו חומר בנדרים מבשבועות וחומר בשבועות מבנדרים חומר בנדרים שהנדרים חלין על דבר מצוה כדבר הרשות מה שאין כן בשבועות חומר בשבועות שהשבועות חלות בין על דבר שיש בו ממש בין על דבר שאין בו ממש מה שאין כן בנדרים אמר רב יהודה באומר יאסר פי לדבורי ידי למעשיהן רגלי להילוכן כלומר נעשה כאומר דכיון שדעתו לאסור נעשה כמפרש כך. דיקא נמי דקתני פי מדבר עמך ולא קתני שאני מדבר עמך ונדרים שאין בהם ממש נמי עובר בבל יחל מדרבנן: ירושלמי ה"ד אתמר ידי עושה עמך אסור חרש עמו בקרקע עד כמה הוא אסור עד כדי שכרו או עד כדי הניית קרקע נדר עמו בתנור עד כמה הוא אסור עד כדי שכרו או עד כדי הניית תנור ולא איפשיטא.
+וכוי אסור למשחטיה ביו"ט. דתנן כוי אין שוחטין אותו ביו"ט ואם שחטו אין מכסין את דמו. ואפילו איכא אפר מוכן ואפי' אפר כירה. מאי טעמא אמר רמי בריה דרב ייבא גזירה משום התרת חלבו. דמאן דחזי ליה דמכסי לדמיה ביו"ט אתי למימר דמין חיה הוא. דאי ספק הוא לא הוי מטרחי רבנן לכסות לדמיה מספק ביו"ט ואתי למישרי תרבא דיליה הלכך אין מכסין את דמו ביום טוב כלל. אבל לערב מוצאי יו"ט מכסין את דמו דכיון דלא מכסי ליה ביו"ט אע"ג דמכסי ליה בחול לא אתי למימר הכי. והא דאין שוחטין אותו לכתחלה וישמור את הדם עד הלילה ויכסנו לפי שאין שוחטין לתוך הכלי. אם ישחטנו על העפר יבלע בארץ ולא יהא רישומו ניכר דלא מיסתבר שימנע משמחת יום טוב לפי שאינו יכול לכסות את הדם לאלתר:
+
+
+
+### Halakhah 12
+
+###### Rosh on Beitzah 1:12:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:12:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:12:1)
+
+
+תני ר' חייא לא כוי בלבד אמרו אלא אפילו שחט בהמה חיה ועוף ונתערבו דמם זה בזה אסור לכסותו ביום טוב. אמר רבי אסי ב"ר יאסין לא שנו אלא שאינו יכול לכסותו בדקירה אחת אבל יכול לכסותו בדקירה אחת מותר. אמר רבה שחט צפור מערב יום טוב אין מכסין אותו ביום טוב:
+
+
+
+### Halakhah 13
+
+###### Rosh on Beitzah 1:13:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:13:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:13:1)
+
+
+גלגל עיסה מערב יו"ט מפריש ממנה חלה ביו"ט אבוה דשמואל אמר אפי' גלגל עיסה מערב יו"ט אין מפריש ממנה ביו"ט. טעמא דרבה כיון דקיימא לן תרומת חוצה לארץ אוכל והולך ואח"כ מפריש לא מחזי כמתקנו כיון דיכול לאכול בלא הפרשה ואפי' הכי אסר אבוה דשמואל כדמפרש רבא מי לא מודה שמואל וכו'. () ופסק ה"ר אלפסי כאבוה דשמואל. דגרסינן בפ' משילין פירות (דף לז.) ולא מגביהין תרומות ומעשרות ביו"ט ואפי' ליתנם לכהן בו ביום והני מילי דטביל מאתמול אבל פירי דטבילי האידנא כגון עיסה שנלושה ביו"ט לאפרושי ממנה חלה מפרישין ויהיבנא לכהן. ולמה דפרישית טעמיה דרבה אין משם ראיה דרבה דוקא בחוצה לארץ קאמר אבל בא"י שצריך להפריש קודם אכילה אסור. וההיא דפרק משילין (ביצה דף לז.) אמתני' קאי ואיירי בא"י. ורבינו חננאל פסק כרבה דהוא בתראה. ויש ספרים דגרסי רב וכן מסתבר מדאקדמיה לאבוה דשמואל. וגם ה"ר ברוך בעל התרומות פסק לקולא. ורבינו חייא פסק בשם רש"י דמה שאוכל ומשייר החלה הוי בכלל אין מגביהין תרומות ומעשרות ומעשה בא לפני רש"י והורה לאיסור. אמר שמואל חלת חו"ל אוכל והולך ואח"כ מפריש פרש"י אוכל כל הפת ומשייר בהכדי חלה ומפרישה באחרונה. ולא נהירא דא"כ הוה ליה למימר ומשייר כדי חלה. אלא משמע צריך לשייר יותר מכדי חלה כדי להפריש עליו חלה משום דבעינן ראשית ששיריה ניכרים. כדתנן פ"ק דחלה (משנה ט) האומר כל גורני תרומה כל עיסתי חלה לא אמר כלום עד שישייר מקצת ומיהו מוקף ודאי לא בעינן מדשריא אוכל והולך ואח"כ מפריש. ומה שנהגו בפסח להניח כל המצות בכלי אחד בשעת הפרשת חלה. לאו משום דבעינן מוקף אלא משום דנהגו למיפא קפיזא קפיזא בפסח משום חימוץ ואם היה מפריש חלה קודם שצרפם בכלי לא מיפטרי בהכי ואם יבאו אח"כ לידי צירוף נתחייב בחלה ואוכל טבל:
+
+
+
+### Halakhah 14
+
+###### Rosh on Beitzah 1:14:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:14:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:14:1)
+
+
+מתני' ב"ש אומרים אין מוליכין את הסולם משובך לשובך אבל מטהו מחלון לחלון וב"ה מתירין. ב"ש אומרים לא יטול אלא א"כ מנענעו מבעוד יום. וב"ה אומרים עומד ואומר זה וזה אני נוטל:
+
+
+###### Rosh on Beitzah 1:14:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:14:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:14:2)
+
+
+גמ' תרי לישני איכא בגמרא אליבא דרב חנן בר אמי. לחד לישנא מודים ב"ה דברה"ר אסור ולחד לישנא שרו ב"ה אפי' ברה"ר. ופסקו הגאונים ז"ל דבדרבנן עבדינן לקולא ולכך לא הביא רב אלפס אלא המשנה כצורתה משום דסבירא ליה דב"ה מתירין בכל מקום. תניא א"ר יהודה בד"א בסולם של שובך אבל בסולם של עלייה דברי הכל אסור משום דהרואה אומר להטיח גגו הוא צריך ולפרושי דברי ת"ק אתא והכי הלכתא. ומסקינן הכא דסולם עלייה אסור לטלטל. וקשה מהא דאמרינן בפרק חלון (עירובין דף עז:) סולם המצרי אינו ממעט והצורי ממעט. ומפרש התם טעמא דסולם המצרי הוי דבר הניטל בשבת ואינו ממעט. ופריך אי הכי אפילו צורי נמי. ומשני כבידו קובעתו כלומר אע"פ שניטל בשבת לפי שאין דרך ליטלו משם מחמת כבידו. ואין לומר דסוגיא דעירובין כההיא לישנא דאמר ברה"י דברי הכל מותר. דאף לההוא לישנא היינו דוקא בסולם שובך או שמא כיון דב"שאסרי בסולם שובך ברה"ר ושרו ברה"י הוא הדין נמי בסולם עלייה שרי לכ"ע ברה"י. ומיהו קשה דרבי חייא גופיה דקאסר הכא משמע התם (דף עח.) דסבר סולמות של בבל אין להם קבע וניטלין בשבת. ותירץ רבינו תם דהתם איירי בסולמות של בית שדרך לטלטלם מזוית לזוית ולא דמו לסולמות של עלייה שהיו גדולים וחזו להטיח בהן גגו. וה"ר אברהם מבורגיי"ל תירץ דהכא ביו"ט שמותר להוציא הסולם לרה"ר והרואה אומר להטיח גגו הוא צריך וכיון דאסור ברה"ר אפילו בחדרי חדרים אסור. אבל בשבת () דאין דרך להוציא דרך רה"ר הלכך בבית מותר. ולהאי שינויא אסור לטלטל סולם שלנו ביו"ט:
+
+
+
+### Halakhah 15
+
+###### Rosh on Beitzah 1:15:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:1)
+
+
+מתני' זימן שחורים ומצא לבנים לבנים ומצא שחורים שנים ומצא שלשה אסורין. שלשה ומצא שנים מותרין. בתוך הקן ומצא לפני הקן אסורין. ואם אין שם אלא הן הרי אלו מותרין:
+
+
+###### Rosh on Beitzah 1:15:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:2)
+
+
+גמ' משמע הכא דיוני שובך אינם אסורין אלא בלא זימון. והקשה ה"ר יוסף דלקמן בריש אין צדין (ביצה דף כד.) תניא הצד יוני שובך ויוני עלייה וצפרים שקננו בטפיחים בבירות חייב. וי"ל דהתם מיירי בגדולים והכא מיירי בקטנים כדאמרינן התם (דף כה.) גבי חיה שקננה בפרדס הא בה והא באמה. זימן שחורים ומצא לבנים פשיטא. אמר רבא הכא במאי עסקינן כגון שזימן שחורים ולבנים והשכים ומצא שחורים במקום לבנים ולבנים במקום שחורים מהו דתימא הני אינהו נינהו ואיתהפוכי איתהפיכו קמ"ל דהנך אזלו לעלמא והני אחריני נינהו. תניא בד"א ביוני שובך וביוני עלייה ובצפרים שקננו בטפיחים ובבירה. אבל אווזין ותרנגולין ויוני הרדיסאות אינן צריכין זימון מפני שהן ברשות אדם:
+
+
+###### Rosh on Beitzah 1:15:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:3)
+
+
+מתני' ב"ש אומרים אין נוטלין את העלי לקצב עליו בשר וב"ה מתירין:
+
+
+###### Rosh on Beitzah 1:15:4
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:4](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:15:4)
+
+
+גמ' תנא ושוין שאם קצב עליו בשר שאסור לטלטלו והני מילי מחמה לצל אבל לצורך גופו ולצורך מקומו מותר כדאוקימנא לה בפרק כל הכלים (שבת דף קכד.) ור"י פי' דאפילו לצורך גופו ולצורך מקומו אסור. דבפרק כל הכלים (שם) מדמי ליה לסיכי זיירי ומזורי ורבא מוקי ליה מחמה לצל. והרב אלפס פסק כאוקימתא בתרייתא דרבא ובירושלמי (הלכה ה) גרסינן הדא אמרה שלא לקצב עליו בשר. הדא הוא דאמר רבא בר חייא בר שלמיה בשם רב מודים חכמים לרבי נחמיה בזיירי ומזורי ובוכנא. זיירי דעצר ביה. מזורי דחביט ביה. בוכנא דכתיש ביה זה מוכיח כפרש"י:
+
+
+
+### Halakhah 16
+
+###### Rosh on Beitzah 1:16:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:16:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:16:1)
+
+
+מתני' ב"ש אומרים אין נותנין את העור לפני הדורסן ולא יגביהנו אלא א"כ יש עליו כזית בשר וב"ה מתירים:
+
+
+###### Rosh on Beitzah 1:16:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:16:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:16:2)
+
+
+גמ' תנא ושוין שמולחין עליו בשר לצלי. ירושלמי (הלכה ה) מערים ומלח הכא ומלח הכא עד דמלח כולה. כלומר היה מולח על העור מעט כאן ומעט כאן עד דמלח כל העור: ת"ר אין מולחין את החלבים ואין מהפכין בהם. משום רבי יהושע אמרו שוטחן בחמה על גבי יתידות. אמר רב מתנה הלכה כר' יהושע. איכא דאמרי אין הלכה כרבי יהושע ונוהגין העולם כלישנא בתרא. אמר רב יהודה אמר שמואל מולח אדם כמה חתיכות בבת אחת אע"פ שאינו צריך אלא לחתיכה אחת. רב אדא בר אהבה מערים ומלח להו גרמא גרמא. משום דאין עיבוד באוכלין מיקל במליחת בשר ואע"ג דלית ליה טעמא כלל בשריותא דשמואל שאין החתיכה שהוא צריך לה מיתקנא ומשבחת כלל במליחת שאר החתיכות וגם צריך להפוך כל חתיכה וחתיכה ולמולחה:
+
+
+
+### Halakhah 17
+
+###### Rosh on Beitzah 1:17:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:17:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:17:1)
+
+
+תניא (בתוספתא פ"א) ב"ש אומרים מוליכין טבח וסכין אצל בהמה אבל אין מוליכין בהמה אצל טבח וסכין ובה"א מוליכין זה אצל זה וזה אצל זה:
+
+
+###### Rosh on Beitzah 1:17:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:17:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:17:2)
+
+
+מתני' אין מסלקין את התריסין ביו"ט וב"ה מתירין אף להחזיר:
+
+
+###### Rosh on Beitzah 1:17:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:17:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:17:3)
+
+
+גמ' מאי תריסין אמר עולא תריסי חנויות. ודוקא תריסי חנויות דבעי לאפוקי תבלין לזבוני לרבים דאי לא שרית ליה להחזיר לא פתח ואתי לאימנועי משמחת יו"ט אבל דבתי לא דכיון דברשותיה נינהו פתח ולא מימנע. וכשיש להן ציר מן הצד דכ"ע לא פליגי דאסור ואפילו דחנויות. ושאין להן ציר כל עיקר דכ"ע לא פליגי דשרי. ואפילו דבתי. כי פליגי שיש להן ציר באמצע ב"ש סברי גזרינן אטו שיש להן ציר מן הצד וב"ה סברי לא גזרינן. אמר עולא שלשה דברים התירו סופן משום תחלתן ואלו הן עור לפני הדורסן ותריסי חנויות וחזרת רטייה במקדש הלכך לא שרינן נתינת עור לפני הדורסן אלא כשנשחט ביו"ט אבל כשנשחט מערב יו"ט לא דלא מימנעי משום שיכול לשחטו בערב יו"ט:
+
+
+
+### Halakhah 18
+
+###### Rosh on Beitzah 1:18:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:18:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:18:1)
+
+
+מתני' ב"ש אומרים אין מוציאין את הקטן ולא את הלולב ולא ספר תורה לרה"ר וב"ה מתירין:
+
+
+###### Rosh on Beitzah 1:18:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:18:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:18:2)
+
+
+גמ' פי' רבינו חננאל קטן למולו. לולב לצאת בו. ס"ת לקרות בו. דטעמא דב"ה דשרו מפרש בגמרא דמתוך שהותרה הוצאה לצורך הותרה נמי שלא לצורך ולא שרי במתוך אלא דבר שהוא קצת לצורך כגון הנך שהן לצורך מצוה דאי לא תימא הכי האופה מיו"ט לחול (פסחים דף מו:) לא ילקה וכן שריפת קדשים ביו"ט אמאי אסרינן בפרק כיצד צולין (פסחים פג:) ובפרק במה מדליקין (שבת דף כד:) ומוגמר נמי אסרינן בפ"ק דכתובות (דף ז.) ולא שרינן ליה במתוך לפי שאינו שוה לכל נפש כ"ש דבר שאין לצורך היום במקצת. ועולת נדבה נמי חשיב ליה צורך היום כדקאמר לקמן בפ"ב (ביצה דף כ:) שלא יהא שולחנך מלא ושולחן רבך ריקן. ומבשל גדי בחלב אמו ואכלו אע"ג דאסור מ"מ כיון דבאכילתו איכא שמחת יו"ט חשיב צורך היום. וכן בעילת מצוה שרינן במתוך בפ"ק דכתובות (דף ז.) משום דאיכא שמחת יו"ט. והא דאסר לקמן בפ' שני (ביצה דף כב.) לכבות את הנר מפני דבר אחר משום דהוי כעין מכשירין. ור"ת פירש דלאו דוקא למולו אלא הוא הדין נמי אם צריך לילך לבית הכנסת או לטייל בשמחת יו"ט ואי אפשר לו להניח את הקטן יחיד בבית יכול הוא להוציאו עמו. וכן להוליך ספרים עמהם לבית הכנסת ואף להחזירן דהתירו סופן משום תחלתן: גרסינן בירושלמי (הלכה ו) ב"ש אומרים ולא את המפתח וב"ה מתירין וא"ר אושעיא בר רב יצחק הדא דתימא במפתח של אוכלין אבל במפתח של כלים לא והא ר' אבהו יתיב ומתני ומפתח דפלטרין בידיה פילפלין הוה ליה בהדיה. ובתוספתא דמכילתין (פ"א) תני אמר רשב"ג מודים ב"ש לב"ה שמוליכין כלים מלאים לצורך וריקנים למלאותן. על מה נחלקו על ריקנים שלא לצורך שב"ש אוסרים וב"ה מתירין. יוצא אדם במפתח שבאצבעו לרה"ר ואינו חושש. פי' ריקנים למלאותם לצורך היום ולשתותם וריקנים שלא לצורך היינו שלא לצורך שתיה אבל לצורך מצוה לא. וכן במפתח שבאצבעו דהיינו במפתח של אוכלין. לכך צריך ליזהר ביו"ט שלא להוציא דבר שלא לצורך: בתשובת הגאונים כתוב כל הוצאה גבי צורך יו"ט שמותרת משום אכילה דכוותיה מותרת גבי תכשיט משום כבוד יו"ט. אבל הוצאה שלא לצורך אכילה ושלא לצורך תכשיט כגון אותן שיוצאין עם המפתחות קשורות באזוריהן שלא כדין הן עושין ואסיר לעשות כן. וכן פסקו הלכה בשתי ישיבות: ב"ש אומרים אין מוציאין וכו'. ב"ש סברי לא אמרינן מתוך שהותרה הוצאה לצורך הותרה נמי שלא לצורך. וב"ה סברי מתוך שהותרה הוצאה לצורך הותרה נמי שלא לצורך. פי' לצורך לצורך אכילה ושלא לצורך כגון קטן ולולב וספר תורה והוא הדין כלים אבל אבנים וכיוצא בהם אפילו ב"ה אסרי וכן הלכה:
+
+
+
+### Halakhah 19
+
+###### Rosh on Beitzah 1:19:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:19:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:19:1)
+
+
+וקי"ל דיו"ט צריך עירובי תחומין ואין צריך עירובי חצירות אבל יוה"כ צריך אף עירובי חצירות ושיתופי מבואות כשבת. דתניא (עירובין דף ל.) אמרו להם ב"ה לב"ש אי אתם מודים שמערבין לגדול ביוה"כ ואע"פ שחייב בתענית ואסור לאכול כך מערבין לנזיר ביין ולישראל בתרומה שמעינן מינה בין ב"ש בין ב"ה סבירא להו דמערבין לגדול ביוה"כ עירובי תחומין ועירובי חצירות כשבת וכן הלכתא:
+
+
+###### Rosh on Beitzah 1:19:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:19:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:19:2)
+
+
+מתני' ב"ש אומרים אין מוליכין חלה ומתנות לכהן ביו"ט בין שהורמו מאמש ובין שהורמו מהיום וב"ה מתירין אמרו ב"ש גזירה שוה חלה ומתנות מתנה לכהן ותרומה מתנה לכהן כשם שאין מוליכין את התרומה כך אין מוליכין את המתנות. אמרו להם ב"ה לא אם אמרת בתרומה שאין זכאי בהרמתה תאמר במתנות שזכאי בהרמתן:
+
+
+###### Rosh on Beitzah 1:19:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:19:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:19:3)
+
+
+גמ' תניא אמר רבי יוסי לא נחלקו ב"ש וב"ה על המתנות שמוליכין. על מה נחלקו על התרומות שב"ש אומרים אין מוליכין וב"ה אומרים מוליכין. אמר רב יהודה אמר שמואל הלכה כרבי יוסי. אושפזיכניה דרב ביבי בר מתנה הוה ליה גרבא דתרומה אתא לקמיה דרב יוסף א"ל מהו לאמטויי לכהן האידנא א"ל הכי אמר רב יהודה אמר שמואל הלכה כרבי יוסי:
+
+
+
+### Halakhah 20
+
+###### Rosh on Beitzah 1:20:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:20:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:20:1)
+
+
+אושפזיכניה דרבה בר רב חנן הוה ליה איסורייתא דחרדלא אתא לקמיה דרבה בר רב חנן אמר ליה מהו למיפרכינהו למיכל מינייהו ביומא טבא לא הוה בידיה. אתא לקמיה דרבא א"ל מוללין מלילות ומפרכין קטניות ביום טוב. איתיביה אביי המולל מלילות מע"ש למחר מנפח מיד ליד אבל לא בקנון ובתמחוי. והמולל מלילות מערב יום טוב למחר מנפח על יד על יד ואוכל ואפילו בקנון ואפילו בתמחוי אבל לא בטבלא ולא בנפה ולא בכברה. מערב יו"ט אין אבל ביו"ט לא. ומשני הוא הדין דאפילו ביו"ט שרי ואיידי דתנא רישא מערב שבת תנא נמי סיפא מערב יו"ט:
+
+
+
+### Halakhah 21
+
+###### Rosh on Beitzah 1:21:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:21:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:21:1)
+
+
+מתני' ב"ש אומרים תבלין נידוכין במדוך של עץ ומלח בפך ובעץ הפרור. ובית הלל אומרים תבלין נידוכין כדרכן במדוך של אבן והמלח במדוך של עץ:
+
+
+###### Rosh on Beitzah 1:21:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:21:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:21:2)
+
+
+גמ' דכולי עלמא מיהת מלח בעי שינוי מ"ט. רב הונא ורב חסדא חד אמר כל הקדרות צריכות מלח ואין כל הקדירות צריכות תבלין. וחד אמר תבלין מפיגין טעמן ואין מלח מפיג טעמו. מאי בינייהו איכא בינייהו דידע מאי קדרה בעי בשולי א"נ מוריקא. מדלא קאמר איכא בינייהו פילפלין דאין כל הקדירות צריכות פילפלין ואין מפיגין טעמן מכלל דפילפלין מפיגין טעמן. ובין לרב הונא ובין לרב חסדא נידוכין כדרכן במדוכה ובמדוכה של אבן. וכן תניא בהדיא בתוספתא (פ"א) הפילפלין הרי הן כתבלין והא דפ' תולין (שבת דף קמא.) אמר רב יהודה הני פילפלין מידק חדא חדא בקתא דסכינא שרי תרי תרי אסיר. רבא אמר כיון דמשני אפילו טובא. התם בשבת איירי הכא ביו"ט ודלא כמו שפירש רש"י התם וכן רבינו חננאל וכן בשאילתות (פ' אמור) דביו"ט איירי דא"כ הוה ליה לפרושי כיון דכולה מסכתא איירי בשבת. ועוד דביו"ט נידוכין כדרכן כדפרי'. והא דאסרינן לקמן בפרק שני (ביצה דף כג.) לטחון פילפלין בריחים שלהם ריחים שאני דמיחזי כעובדא דחול וצריך ליזהר שלא לידוך תבלין כדרכן היכא דידע מאי קדירה בעי לבשולי דלא ידענא כמאן הלכתא. ואין לומר בשל סופרים הלך אחר המיקל דמר מיקל בחד צד ומר מיקל בחד צד. ומיהו שומין ודאי מותרין לדוך כדרכן דמתקלקלין ביותר אי עביד ליה מאתמול. ועוד אמר בפרק כל היד (נדה דף יז.) השום קלוף שעבר עליו הלילה האוכלו מתחייב בנפשו דרוח רעה שורה עליהן. וזו היא שיטת ר"י שפוסק כדרב הונא וכדרב חסדא. וכן דעת בעל המאור. והכי איתא בירושלמי (הל' ט) רבי אמי בשם רבי יוחנן השום והשחליים והחרדל נידוכין כדרכן. משמע דוקא הני אבל אחריני לא. אבל ה"ר אלפס ז"ל לא הביא דברי רב הונא ורב חסדא וזהו לשונו. אמר רב יהודה אמר שמואל כל הנידוכין נידוכין כדרכן ואפילו מלח. א"ל רב לרב אחא ברדלא כי דייכת אצלי ודוך. והא דרב אוקמוה רבוותא במילחא אבל תבלי לא בעו הצלאה. ומסייע הדין סברא מהא דאמרינן רב ששת שמע קול בוכנא אמר האי לאו מיגו דביתאי הואי. ואקשינן ודילמא אצלויי אצלי ודייקי. ופריק שמעיה דהוה ציל קליה. ודלמא תבלין הוו. תבלין נבוחי מנבחי קלייהו. ומדקא מקשינן ודלמא אצלויי אצלי ודייקי ופריק שמעיה דהוה ציל קליה. והדר מקשינן דלמא תבלין הוו. שמעינן דתבלין לא בעו הצלאה. וממילא שמעינן דהא דאמר רב לרב אחא ברדלא אצלי ודוך לענין מלח קאמר ליה אבל תבלין לא בעו הצלאה והכי איפסיקא בהלכות פסוקות ובהלכות גדולות:
+
+
+
+### Halakhah 22
+
+###### Rosh on Beitzah 1:22:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:22:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:22:1)
+
+
+ת"ר אין עושין טיסני ואין כותשין במכתשת. ותריצנא דה"ק מה טעם אין עושין טיסני לפי שאין כותשין במכתשת: והא מתניתא אוקימנא לבני ארץ ישראל אבל לדידן כותשין במכתשת קטנה. דתניא אין כותשין במכתשת גדולה אבל כותשין במכתשת קטנה. ואוקימנא לבני בבל. דאמרינן רב פפי איקלע לבי מר שמואל אייתי ליה דייסא ולא אכיל. ודלמא עבדוה במכתשת קטנה. חזייה דהוה דייק טפי. דלמא מאתמול עבדוה. חזייה דהוה קליף זיהריה טפי. ואיבעית אימא שאני בי מר שמואל דאיכא פריצותא דעבדי ועושין בגדולה ואמרי בקטנה עבדינן:
+
+
+
+### Halakhah 23
+
+###### Rosh on Beitzah 1:23:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:23:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:23:1)
+
+
+מתני' הבורר קטניות ביום טוב ב"ש אומרים בורר אוכל ואוכל ובה"א בורר כדרכו ובחיקו ובקנון ובתמחוי. אבל לא בטבלא ולא בנפה ולא בכברה. רבן גמליאל אומר אף מדיח ושולה:
+
+
+###### Rosh on Beitzah 1:23:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:23:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:23:2)
+
+
+גמ' תניא רבן שמעון בן גמליאל אומר בד"א בזמן שהאוכל מרובה על הפסולת אבל פסולת מרובה מן האוכל דברי הכל נוטל אוכל ומניח פסולת. פסולת מרובה על האוכל מי איכא מאן דשרי. פירש רש"י אפילו בטלטול אסור לא צריכא דנפיש בטירחא וזוטר בשיעורא. נראה דאגוזים ובטנים שנשתברו ומונחין עדיין בקליפתן אע"פ שהקליפה מרובה על האוכל לא מיקרי שם פסולת עלייהו כיון דאורחייהו בהכי והוי שומר לפירי. ולא דמו לעצמות וקליפין שכבר נפרדו לגמרי מן האוכל:
+
+
+
+### Halakhah 24
+
+###### Rosh on Beitzah 1:24:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:24:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:24:1)
+
+
+מתני' ב"ש אומרים אין משלחין ביום טוב אלא מנות וב"ה אומרים משלחין בהמה חיה ועוף חיין ושחוטין. משלחין יינות שמנים וסלתות וקטניות אבל לא תבואה. ורבי שמעון מתיר בתבואה:
+
+
+###### Rosh on Beitzah 1:24:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:24:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:24:2)
+
+
+גמ' תני רב יחיאל ובלבד שלא יעשה שורה. ותנא אין שורה פחותה משלשה בני אדם: תנא ר"ש מתיר בתבואה. חיטין לעשות מהן לודיות. שעורין ליתן לפני בהמתו. ועדשים לעשות מהן רסיסין. מדהביא רב אלפס ברייתא זו משמע דפסק הלכה כר"ש ולא ידענא טעמא מאי. בעל העיטור ז"ל כתב דטעמא דת"ק כדגרסי' בירושלמי (הל' י"א) אתיא דר"ש בשיטת ר"ע. כמה דדריש ר"ע (לקמן ביצה כא:) לכל נפש אף אוכל נפש בהמה בכלל. וכן סבר רבי שמעון אף נפש בהמה בכלל. ות"ק דאסר סבירא ליה כר' יוסי הגלילי ונראה לי דגמרא דידן פליגא אירושלמי דטעמא דרבי שמעון מפרש בגמרא משום דחזיא למיעבד מינייהו מאכל אדם. וגם לישנא דמתניתין משמע דלא כירושלמי דמשמע דרבנן אסרי תבואה לפי שאינן ראוין למאכל אדם כקטניות. והרמב"ם ז"ל פסק כתנא קמא וכן עיקר:
+
+
+
+### Halakhah 25
+
+###### Rosh on Beitzah 1:25:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:25:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:25:1)
+
+
+מתני' משלחין כלים בין תפורין ובין שאינן תפורין אף על פי שיש בהן כלאים והן לצורך המועד: אבל לא סנדל המסומר ולא מנעל שאינו תפור. רבי יהודה אומר אף לא מנעל לבן מפני שהוא צריך אומן. זה הכלל כל שניאותין ממנו ביום טוב משלחין אותו:
+
+
+###### Rosh on Beitzah 1:25:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:25:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/1:25:2)
+
+
+גמ' בשלמא תפורים חזו למילבש. שאינן תפורים חזו לכיסוי. אלא כלאים למאי חזו וכ"ת חזו למימך תותיה. והתניא לא יעלה עליך אבל אתה מציעו תחתיך אבל אמרו חכמים אסור לעשות כן שמא תכרך נימא אחת על בשרו. וכי תימא דמפסיק מידי ביני וביני והא אמר ר"ש בר פזי אמר רבי יוסי בר שאול משום קהלא קדישא שבירושלים אפילו עשר מצעות זו על גב זו וכלאים תחתיהם אסור לישן עליהן. אלא בוילון והא אמר עולא מפני מה אמרו וילון טמא מפני שהשמש מתחמם כנגדו אלא בקשין. דאמר רב הונא בריה דרב יהושע האי נמטא גמדא דנרש שרי ערדילין וצררי דזוזי ודפשיטי ודביזרני אין בהן משום כלאים. לפי שאין דרך חמום בכך: זה הכלל כל שנאותין וכו'. רב ששת שרא להו לרבנן לשדורי תפילין ביום טוב. אמר ליה אביי והא אנן תנן כל שניאותין בו ביום טוב משלחין אותו. אמר ליה הכי תנן כל שניאותין בחול משלחין אותו ביום טוב:
 
 
 
@@ -146,122 +2732,356 @@ Version (He): Vilna Edition (Segments: 104, License: Public Domain)
 
 ### Halakhah 1
 
-###### Rosh on Nedarim 2:1:1
+###### Rosh on Beitzah 2:1:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:1:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:1:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:1:1)
 
 
-ואלו מותרין. חולין שאוכל לך כבשר חזיר כעבודת כוכבים כעורות לבובין כנבלות וטריפות כשקצים ורמשים כחלת אהרן וכתרומתו מותר האומר לאשתו הרי את עלי כאימא פותחין לו פתח ממקום אחר שלא יקל את ראשו לכך: גמ' מנהני מילי אמר קרא איש כי ידור נדר לה' עד שידור בדבר הנדור אי הכי אפילו בדבר האסור נמי דהא כתיב לאסור אסר ההוא מיבעי ליה כדתניא איזהו איסר האמור בתורה אבל קרא דכי ידור נדר אתא לאשמועינן דאינו נדר עד שידור בדבר הנדור כהני דתנן לעיל (נדרים דף יג.) כקרבן נזירים דבר הנאסר ע"י קדושת הפה וכן אם נדר עליו ככר אחד בדבר הנדור וחזר ואמר על ככר אחר זה כזה וכן עד מאה כולן אסורין דמתפיס בנדר כמוציא נדר מפיו דמי כדתנן בנזיר דף כ: מי שאמר הריני נזיר ושמע חבירו ואמר ואני ושמע חבירו ואמר ואני כולן אסורין ואמרינן נמי לעיל בפרק קמא (נדרים דף יא:) בעי רמי בר חמא הרי עלי כבשר זבחי שלמים לאחר זריקת דמים מהו כגון דמחית בשר זבחי שלמים לאחר זריקת דמים ומחית דהיתירא גביה ואמר זה כזה בעיקרא קא מתפיס או בדהשתא קא מתפיס אלמא מתפיס בנדר כנדר דמי ועוד תניא איזהו איסר האמור בתורה אמר הריני שלא אוכל בשר ושלא אשתה יין כיום שמת בו אביו כיום שמת בו רבו כיום שנהרג בו גדליה בן אחיקם כיום שראיתי ירושלים בחורבנה ואמר שמואל והוא שנדור ובא מאותו היום והוא הדין נמי אם אומר הרי עלי יום זה כיום שמת בו אביו ולא הזכיר אכילת בשר ושתיית יין ותנן נמי הריני כזה הריני נזיר ואמר שמואל כגון שהיה נזיר עובר לפניו אבל אם נשבע על הדבר שלא יאכלנו ואמר על ככר אחר הרי זה כזה אינו נאסר דאמרינן בפרק שלישי דשבועות דף כ. מתפיס בשבועה אביי אמר כמוציא שבועה מפיו דמי ורבא אמר לאו כמוציא שבועה מפיו דמי והיינו טעמא דהנדר חל על החפץ שאסר החפץ עליו בנדר וכי מתפיס חפץ בחפץ חל הנדר כאילו התפיסו בקרבן אבל בשבועה הוא אוסר עצמו מן החפץ אבל גוף החפץ אין עליו נדר וקדושה הלכך אי אמר זה כזה לא אמר כלום. וכן נמי אם אמר שלא אוכל בשר כיום שמת בו אביו והוא היה מושבע על אותו היום לא אמר כלום דהא באותו יום מתפיס ואותו יום ליכא בגופיה נדר ולא מידי: הרי את עלי כאימא פותחין לו פתח ממקום אחר ורמינהו הרי את עלי כאימא כבשר אחותי כערלה ככלאי הכרם לא אמר כלום אמר אביי לא אמר כלום מדאורייתא וצריך שאלה מדרבנן רב אמר הא בתלמיד חכם הא בעם הארץ דתניא הנודר בתורה לא אמר כלום ואמר ר' יוחנן וצריך שאלה לחכם ואמר רב נחמן ותלמיד חכם אינו צריך שאלה ודוקא המדיר אשתו ומתפיס הנאתה בדבר האסור צריך שאלה שלא יקל את ראשו לכך ושמא יאסור את אשתו עליו אבל מתפיס אכילתו והנאתו בדבר האסור לא בעי שאלה מדקתני סיפא דמתניתין הכי מכלל דרישא לא בעי שאלה והנודר בתורה אפי' בדנפשה בעי שאלה מאי טעמא בין בה למה שכתוב בה לא משמע ליה ואתי לאיחלופי: דף יד ע"ב
+יום טוב שחל להיות ערב שבת לא יבשל בתחלה מיום טוב לשבת אבל מבשל ליו"ט ואם הותיר הותיר לשבת. ועושה תבשיל מערב יום טוב וסומך עליו לשבת. בית שמאי אומרים שני תבשילין ובית הלל אומרים תבשיל אחד. ושוין בדג וביצה שעליו שהן שני תבשילין. אכלו או שאבד לא יבשל עליו בתחלה. שייר ממנו כל שהוא סומך עליו לשבת:
+
+
+###### Rosh on Beitzah 2:1:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:1:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:1:2)
+
+
+גמ' מנהני מילי אמר שמואל אמר קרא זכור את יום השבת לקדשו זכרהו מאחר שבא להשכיחו מאי טעמא אמר רבא כדי שיברור מנה יפה לשבת ומנה יפה ליו"ט. רב אשי אמר כדי שיאמרו אין אופים מיום טוב לשבת ק"ו מיו"ט לחול. ויראה דנפקא מינה בין אלו שני הטעמים דלרבא צריך לערב דוקא בערב יו"ט כדי שיברור מנה יפה לשבת ולרב אשי יכול לערב אפי' קודם ערב יום טוב ויום טוב של סוכות שחל להיות בחמישי בשבת יכול לערב ערב יו"ט עירוב אחד לשבת זו ולשבת הבאה:
 
 
 
 ### Halakhah 2
 
-###### Rosh on Nedarim 2:2:1
+###### Rosh on Beitzah 2:2:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:2:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:2:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:2:1)
 
 
-גופא הנודר בתורה לא אמר כלום במה שכתוב בה דבריו קיימין בה ובמה שכתוב בה דבריו קיימין השתא במה שכתוב בה לחודה דבריו קיימין בה ובמה שכתוב בה צריכא למימר אמר רב נחמן לא קשיא הא דמחתא אורייתא על ארעא והא דנקיט לה בידיה מחתא על ארעא דעתיה אגוילים נקיט לה בידיה דעתיה על הזכרות שבה רישא קמ"ל אע"פ דמחתה על ארעא במה שכתוב בה מהני סיפא הא קמ"ל כיון דנקיט לה בידיה אע"ג דלא אמר אלא בה כמאן דאמר במה שכתוב בה דמי ירושלמי פ"א ה"ג בתורה ה"ז מותר בכתוב בה הרי זה אסור בתורה הרי זה מותר בקדושת תורה במה שכתוב בה הרי זה אסור בקרבנות הכתובים בה:
+תניא אמר ר' אליעזר אין לו לאדם ביו"ט אלא או אוכל ושותה או יושב ושונה. ר' יהושע אומר חלקהו חציו לאכילה ושתיה וחציו לבית המדרש. אמר ר' יוחנן ושניהם מקרא אחד דרשו כתוב אחד אומר עצרת לה' אלהיך וכתוב אחד אומר עצרת תהיה לכם הא כיצד ר' אליעזר סבר או כולו לשם או כולו לכם. ורבי יהושע סבר חלקהו חציו לשם וחציו לכם. גרסינן בפסחים בפ' אלו דברים (פסחים דף סח:) אמר ר' אלעזר הכל מודים דבעצרת בעינן נמי לכם יום שנתן בו תורה לישראל. אמר רבא הכל מודים בשבת דבעינן נמי לכם דכתיב וקראת לשבת עונג. רב יוסף אמר הכל מודים בפורים דבעינן נמי לכם דמעיקרא להכי איתקון ימי משתה ושמחה כתיב. מר בריה דרבינא הוה יתיב כולי שתא בתעניתא לבר מיומא דעצרתא ופוריא ומעלי יומא דכיפורי. דתני רב חייא מדפתי () ועניתם את נפשותיכם בתשעה לחדש בערב וכי בתשיעי מתענין והלא בעשירי מתענין אלא לומר לך כל האוכל ושותה בתשיעי מעלה עליו הכתוב כאילו התענה תשיעי ועשירי: ושלחו מנות לאין נכון לו מאי לאין נכון לו אמר רב חסדא למי שלא היה לו להניח עירובי תבשילין כגון שהיה טרוד בערב יום טוב ולא היה לו פנאי להניח אבל היה לו פנאי להניח ולא הניח פושע הוא. דכל אדם חייב להניח עירובי תבשילין. ואין לו לסמוך על גדול העיר שמניח על כל בני העיר. כדאמרינן לקמן שמואל מערב אכולה נהרדעא. רבי אמי ורבי אסי מערבי אכולי טבריא:
 
 
 
 ### Halakhah 3
 
-###### Rosh on Nedarim 2:3:1
+###### Rosh on Beitzah 2:3:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:3:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:3:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:3:1)
 
 
-מתני' קונם שאני ישן שאני מדבר שאני מהלך האומר לאשה קונם שאני משמשך הרי זה בבל יחל דברו שבועה שאיני ישן שאיני מדבר שאיני מהלך אסור: גמ' היכי דמי אילימא כדקתני שאני ישן מי הוי נדר והתניא חומר בשבועות שהשבועות חלין בין על דבר שיש בו ממש בין על דבר שאין בו ממש משא"כ בנדרים ושינה דבר שאין בו ממש הוא אלא דאמר עיני בשינה מי שבקינן ליה דעבר עליה בבל יחל והאמר ר' יוחנן האומר שבועה שלא אישן שלשה ימים מלקין אותו וישן לאלתר ומשני לה רבינא לעולם כדקתני שאני ישן והא דקשיא לך דשינה דבר שאין בו ממש הוא מאי בל יחל מדרבנן ומי איכא בל יחל מדרבנן אין והתניא דברים המותרין ואחרים נהגו בהן איסור אי אתה יכול להתיר בפניהם משום שנאמר בל יחל דברו:
+דודאי כל גדול העיר יש לו לערב על כל בני עירו ונפקא מינה למי שהיה טרוד ולא היה יכול לערב או ששכח ולא עירב אבל לכתחלה אין לו לאדם לסמוך על עירוב של גדול העיר אלא צריך כל אדם להניח בביתו עירוב. ואם נזכר ולא הניח עירוב ולכתחלה סומך על עירובו של גדול העיר פושע הוא ואינו יוצא בעירובו כדאמרינן לקמן (ביצה דף טז:) ההוא סמיא דהוה מסדר מתניתא בקמיה דשמואל. יומא חד חזייה דהוה עציב אמר ליה אמאי עציבת א"ל דלא אנחי עירובי תבשילין א"ל סמוך אדידי. לשתא אחריתא חזייה דהוה עציב א"ל אמאי עציבת א"ל דלא אנחי עירובי תבשילין א"ל פושע את לכולי עלמא שרי ולדידך אסור:
 
 
 
 ### Halakhah 4
 
-###### Rosh on Nedarim 2:4:1
+###### Rosh on Beitzah 2:4:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:4:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:4:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:4:1)
 
 
-מכאן היה אומר ה"ר יהודה הכהן ז"ל אם אדם נהג שלא לאכול בשר או שלא לשתות יין בזמן מיוחד ושוב רצה לשתות יין או לאכול בשר באותו הזמן צריך התרה ויפתח בחרטה שמתחרט שנהג כך לשם נדר הכי נמי מסתברא מדקתני לענין שבועה אסור ובהא קתני בל יחל ולא קתני אסור שמע מינה מדרבנן: איתמר קונם עיני בשינה היום אם אישן למחר אמר רב יהודה אל ישן היום שמא ישן למחר ורב נחמן אמר ישן היום ואין חוששין שמא ישן למחר ומודה רב יהודה באומר קונם עיני בשינה למחר אם אישן היום שיישן היום כי לא זהיר בתנאיה אבל באיסוריה מיזהר ומסתבר דהלכה כרב יהודה שהיה מופלג בחכמה טפי מרב נחמן וגם שהוא מחמיר וכולהו פירכי דפריך לרב יהודה יאות שני להון וגם רב נחמן שני אליבא דרב יהודה:
+תני רב תחליפא בר אבוה דרבנא חוזאה ואמרי לה אחוה דרבנא חוזאה כל מזונותיו של אדם קצובין לו מראש השנה ועד ר"ה חוץ מהוצאת שבת והוצאת ימים טובים והוצאת בניו לתלמוד תורה. שאם פיחת פוחתין לו ואם הוסיף מוסיפין לו. תניא אמרו על שמאי הזקן כל ימיו היה אוכל לכבוד שבת מצא בהמה נאה אמר זו לכבוד שבת למחר מצא אחרת נאה הימנה מנוח את השניה ואוכל את הראשונה אבל הלל הזקן מדה אחרת היתה בו שכל מעשיו לשם שמים שנאמר ברוך ה' יום יום. תניא נמי הכי בית שמאי אומרים מחד בשביך לשבתיך ובית הלל אומרים ברוך ה' יום יום:
 
 
 
 ### Halakhah 5
 
-###### Rosh on Nedarim 2:5:1
+###### Rosh on Beitzah 2:5:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:5:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:5:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:5:1)
 
 
-האומר לאשתו קונם שאני משמשך וכו'. והא מן התורה משועבד לה שנאמר כסותה ועונתה לא יגרע באומר הנאת תשמישך עלי וכדרב כהנא דאמר רב כהנא הנאת תשמישי עליך כופין אותה ומשמשתו דשעבודי משעבדה ליה הנאת תשמישך עלי אסורה שאין מאכילין את האדם דבר האסור לו:
+ועושה תבשיל מערב יום טוב וכו'. אמר אביי לא שנו אלא תבשיל אבל פת לא מאי טעמא מידי דמילפת בעינן ופת לא מילפת. וכן דייסא נמי לא מילפת דאמר רבי זירא בבלאי טפשאי אכלי נהמא בנהמא. תני רבי חייא עדשים שבשולי קדירה סומך עליהן משום עירובי תבשילין וה"מ דאית בהן כזית. אמר רב יצחק בריה דרב יהודה שמנונית שעל גבי סכין גוררו וסומך עליו משום עירובי תבשילין והוא דאית ביה כזית : אמר רב אידי אמר רב דגים מלוחים אין בהן משום בשולי נכרים. ואמר רב אשי אם צלאן נכרי סומך עליהן משום עירובי תבשילין ואפילו מלחן נכרי וצלאן דמליחת הנכרי אין אוסרת. אע"פ שנאכלין מחמת מלחן חיין דלא אסור אלא בישולי נכרים וצליית הנכרי לא אסרה כיון דנאכלין חיין ואי עבדינהו נכרי כסא דהרסנא אסור. מאי טעמא קימחא עיקר : אמר רבי אבהו אמר רב עירובי תבשילין צריכין כזית בין לאחד בין למאה. ותבשיל זה אפילו צלי אפילו שלוק ואפילו כבוש ואפילו מבושל ואפילו קולייס האיספנין שהודחו בחמין מערב יו"ט:
 
 
 
 ### Halakhah 6
 
-###### Rosh on Nedarim 2:6:1
+###### Rosh on Beitzah 2:6:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:6:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:6:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:6:1)
 
 
-מתני' קרבן לא אוכל לך הקרבן שאוכל לך לקרבן לא אוכל לך מותר שבועה לא אוכל לך השבועה שאוכל לך לשבועה לא אוכל לך אסור: גמ' מכלל דהשבועה שאוכל לך דלא אכילנא משמע. ורמינהו שבועות שתים שהן ארבע שאוכל ושלא אוכל שאכלתי ושלא אכלתי. ושני רב אשי שאוכל דמתניתין שאי אוכל אבל שאוכל דשבועות דאכילנא משמע ושלא אוכל דלא אכילנא משמע כאן במסרבין בו לאכול ואמר אכילנא או לא אכילנא כאן שאין מסרבין בו. והיינו טעמא דנדרים דאיסור חפצא הוא שאוכל הוא שלא אוכל מה שלא אוכל הוא. שבועות דאיסור נפשיה הוא שאוכל ושלא אוכל דעבידנא ודלא עבידנא קאמר:
+אמר רב הונא אמר רב עירובי תבשילין צריכים דעת. פשיטא דעת מניח בעינן שיהא בדעתו על מי שרוצה להניח. דעת מי שהניחו עליו בעינן או לא בעינן. תא שמע דשמואל מערב אכולא נהרדעא. רבי אמי ורבי אסי מערבי אכולא טבריא. מכריז רבי יעקב בר אידי מי שלא הניח עירובי תבשילין יסמוך על שלי. ועד כמה אמר רב נחומי בר זכריה משמיה דאביי עד תחום שבת. ושמעינן מהני כולהו דלא בעינן דעת מי שהניח לו אלא כשמודיעו ביום טוב עצמו שהוא ערב שבת שעירב עליו מאתמול הולך וסומך עליו ומבשל לכתחלה לשבת. ומאן דמערב אבני מתיה או אחבריה צריך לזכות להם. דגרסינן בעירובין בפרק חלון (עירובין דף פ.) בעי רב נחמן עירובי תבשילין צריך לזכות או לא. אמר רב יוסף ומאי תיבעי ליה הא אמר שמואל צריך לזכות. וכשהוא מזכה להם אינו מזכה על ידי בנו ובתו הקטנים אלא על ידי בנו ובתו הגדולים ועל ידי שפחתו ועבדו העברים ועל ידי אשתו () ולי נראה דאין מזכה על ידי אשתו. דהא דאמרינן גבי ערובי חצירות דמזכה על ידי אשתו מוקי לה בשילהי נדרים (דף פח:) בשיש לה בית באותה חצר. דמיגו דזכיא לנפשה זכיא נמי לאחריני אבל אין לה בית באותה חצר לא. דיד אשה כיד בעלה. ובעירובי תבשילין אין אדם צריך לזכות לאשתו ולבני ביתו אלא כשהוא עירב כולן מותרין. וכיון דאינה צריכה לזכות אין מזכין על ידה מידי דהוה אעירובי חצירות כשאין לה בית בחצר. ומה שמזכה על ידי בנו ובתו הגדולים היה אומר רבינו תם דלרבי יוחנן דאמר. גבי מציאה בפ"ק דבבא מציעא (דף יב:) לא גדול גדול ממש ולא קטן קטן ממש אלא קטן ואינו סמוך על שולחן אביו הוי גדול וגדול הסמוך על שולחן אביו זהו קטן. הוא הדין הכא נמי. ואין לזכות העירוב על ידי גדול הסמוך על שולחן אביו דידו כיד אביו ועבדו ושפחתו העברים אף על פי דסמוכין על שולחנו לא הוי ידם כידו דדוקא בנו גדול הוא דאמר רבי יוחנן דידו כיד אביו לפי שרגיל להיות תמיד סמוך על שולחנו. אבל נכרי הסמוך על שולחן בעל הבית אין מציאתו של בעל הבית ואפילו אוכל אצלו בחנם וכ"ש עבדו ושפחתו העברים דבשכרן קאכלי:
 
 
 
 ### Halakhah 7
 
-###### Rosh on Nedarim 2:7:1
+###### Rosh on Beitzah 2:7:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:7:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:7:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:7:1)
 
 
-מתני' זה חומר בשבועות מבנדרים וחומר בנדרים מבשבועות. כיצד קונם סוכה שאיני עושה לולב שאיני נוטל תפילין שאיני מניח בנדרים אסור בשבועות מותר. שאין נשבעין לעבור על המצות: גמ' רב כהנא מתני אמר רב גידל אמר שמואל מניין שאין נשבעין לעבור על המצות שנאמר לא יחל דברו דברו הוא דלא יחל אבל מיחל חפצי שמים מאי שנא נדר דכתיב כי ידור נדר לה' לא יחל דברו שבועה נמי כתיב או השבע שבועה לא יחל דברו. אמר רבא הא דאמר ישיבת סוכה עלי הא דאמר שבועה שלא אשב בסוכה כלומר נדר הוא אוסר את החפץ עליו ובענין אחר אינו נדר דאי אמר קונם שלא אשב בסוכה אפי' בדבר הרשות לא חייל. אבל שבועה חלה על הגוף ואפי' אם אמר ישיבת סוכה עלי אין השבועה חלה על החפץ אלא על האדם שנשבע שלא לעשות דבר זה. הלכך גבי נדר אינו נראה כנודר לבטל את המצוה שהרי לא קבל על עצמו כלום אלא אוסר את החפץ עליו ואין מאכילין לאדם דבר האסור לו אבל שבועה הוא אוסר את עצמו מלעשות הדבר וכיון שהוא מחוייב לעשות את המצות לאו כל כמיניה להפקיע את עצמו מחיוב המצוה. הלכך דרשינן לה' לפניו על נדר ולא לאחריו אשבועה:
+תנו רבנן יום טוב שחל להיות ערב שבת אין מערבין לא עירובי תחומין ולא עירובי חצירות. רבי אומר מערבין עירובי חצירות אבל לא עירובי תחומין מפני שאתה אוסרו בדבר האסור לו ואי אתה אוסרו בדבר המותר לו. שלח רבי אלעזר לגולה לא כשאתם שונים רבי מתיר וחכמים אוסרין אלא רבי אוסר וחכמים מתירין. אמר רבא אמר רב סחורה אמר רב הונא הלכה כרבי לאיסורא: תנו רבנן יום טוב שחל להיות בשבת בית שמאי אומרים מתפלל שמנה של שבת בפני עצמה ושל יום טוב בפני עצמה. ובית הלל אומרים מתפלל שבע. מתחיל בשל שבת ומסיים בשל שבת ואומר קדושת היום באמצע. ור' אומר אף חותם מקדש השבת וישראל והזמנים. תני תנא קמיה דרבינא מקדש ישראל והשבת והזמנים. אמר רבינא אלא שבת ישראל מקדשי לה שבת מיקדשא וקיימא. אלא אימא מקדש השבת וישראל והזמנים. אמר רב יוסף הלכתא כרבי וכדמתרץ רבינא:
 
 
 
 ### Halakhah 8
 
-###### Rosh on Nedarim 2:8:1
+###### Rosh on Beitzah 2:8:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:8:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:8:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:8:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:8:1)
 
 
-מתני' יש נדר בתוך נדר ואין שבועה בתוך שבועה. כיצד אמר הריני נזיר אם אוכל הריני נזיר אם אוכל ואכל חייב על כל אחת ואחת שבועה שלא אוכל שבועה שלא אוכל ואכל אינו חייב אלא אחת: גמ' אמר רב הונא לא שנו אלא דאמר הריני נזיר היום הריני נזיר למחר דמגו דמתוספא יומא יתירא חיילא נזירות על נזירות ושמואל אמר אפילו אמר הריני נזיר היום הריני נזיר היום נזירות חלה על נזירות והלכתא כשמואל דסוגיין דשמעתין אליביה: אינו חייב אלא אחת אמר רבא אם נשאל על הראשונה שניה חלה עליו:
+ת"ר שבת שחל להיות בראש חדש או בחולו של מועד. ערבית ושחרית ומנחה מתפלל של שבת ואומר מעין המאורע בעבודה. ואם לא אמר מחזירין אותו. רבי אליעזר אומר בהודאה ובמוספין מתחיל בשל שבת ומסיים בשל שבת ואומר קדושת היום באמצע. רבן שמעון ב"ג ורבי ישמעאל בנו של רבי יוחנן בן ברוקה אומרים כל מקום שזקוק לשבע מתחיל בשל שבת ומסיים בשל שבת ואומר קדושת היום באמצע:
 
 
 
 ### Halakhah 9
 
-###### Rosh on Nedarim 2:9:1
+###### Rosh on Beitzah 2:9:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:9:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:9:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:9:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:9:1)
 
 
-מתני' סתם נדרים להחמיר ופירושן להקל. כיצד אמר הרי עלי כבשר מליח וכיין נסך אם בשל שמים נדר אסור אם בשל עבודת כוכבים נדר מותר ואם סתם אסור. הרי עלי כחרם אם כחרם של שמים נדר אסור ואם בשל כהנים מותר ואם סתם אסור. הרי עלי כמעשר אם כמעשר בהמה נדר אסור ואם בשל דגן מותר ואם סתם אסור. הרי עלי כתרומה אם כתרומת הלישכה נדר אסור ואם בשל דגן מותר ואם סתם אסור דברי רבי מאיר. וחכמים אומרים סתם תרומה ביהודה אסורה ובגליל מותרת שאין אנשי גליל מכירין תרומת הלישכה סתם חרמים ביהודה מותרין ובגליל אסורין שאין אנשי גליל מכירין חרמי כהנים:
+אמר () רב הונא אין הלכה כאותו הזוג. אמר רב חייא בר אשי אמר רב מניח אדם עירובי תחומין מיום טוב לחברו ומתנה וכ"ש עירובי תבשילין. רבא אמר מניח אדם עירובי תבשילין מיום טוב לחבירו ומתנה אבל עירובי תחומין דלמיקני שביתה ביום טוב לא וכן הלכתא כרבא דהוא בתראה. ומסתברא לן דהני מילי בעירובי תחומין דמיקני שביתה אבל עירובי חצירות דביטול רשות מניח אדם עירוב מיום טוב לחבירו ומתנה. ביום חמישי יאמר אם היום חול בעירוב זה נהיה מותרין לטלטל מבית לחצר ומחצר לבית ומבית לבית ואם היום קדש אין בדברי כלום. ולמחר יאמר אם היום קדש כבר עירבנו אתמול ואם היום חול בעירוב זה נהיה מותרין וכו'. ובעירובי תבשילין יאמר ביום חמישי אם היום קודש איני צריך לערב. ואם היום חול בעירוב זה משתרי לן למיפא ולבשולי ולאטמוני ולאדלוקי ולמיעבד כל צרכנא מיומא טבא לשבתא. ולמחר אין צריך כלום. ודוקא בשני ימים טובים של גליות אבל בשני ימים טובים של ראש השנה לא כדאיתא לעיל בפרק קמא (סימן ה): ת"ר אין אופין מיום טוב לשבת קל וחומר מיום טוב לחול באמת אמרו ממלאה אשה קדירה בשר אף על פי שאינה צריכה אלא לחתיכה אחת. ממלא נחתום חבית של מים אף על פי שאין צריך אלא לקיתון אחד. אבל לאפות לא יאפה אלא מה שצריך לו. ר"ש בן אלעזר אומר ממלאה אשה את התנור פת מפני שהפת נאפה יפה בזמן שהתנור מלא. פרש"י שהתנורים שלהן קטנים והיו מדביקין הפת בדפנותיו ומתוך שהוא מלא אין מקום לחמימותו להתפשט והפת נאפה יפה משמע אבל בתנור גדול אין לאפות יותר מכדי צורכו. וכן משמע מדשבק ר"ש בן אלעזר נחתום דאיירי ביה תנא קמא ונקט אשה משמע דוקא אשה שאופה לביתה בתנור קטן אבל לחתום שאופה בתנור גדול לא:
 
 
 
 ### Halakhah 10
 
-###### Rosh on Nedarim 2:10:1
+###### Rosh on Beitzah 2:10:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:10:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:10:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:10:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:10:1)
 
 
-נדר בחרם ואמר לא נדרתי אלא בחרמו של ים. נדר בקרבן ואמר לא נדרתי אלא בקרבנות מלכים. הרי עצמי קרבן ואמר לא נדרתי אלא בעצם שהנחתי לי להיות נודר בו. קונם אשתי נהנית לי ואמר לא נדרתי אלא מאשתי ראשונה שגירשתי. על כולן אין נשאלין להן ואם נשאלו עונשין אותן ומחמירין עליהם דברי ר"מ. וחכ"א פותחין להם פתח ממקום אחר ומלמדים אותם שלא ינהגו קלות ראש בנדרים: סתם נדרים להחמיר ופירושן להקל יש מפרשים אע"פ שפירושם להקל אם לא פירש אזלינן לחומרא ולא נהירא דמה הוצרך לשנות ופירושן להקל ועוד מה קולא שייך כשפירש כיון שביאר היאך נדר לא שייך להזכיר קולא וחומרא ככל היוצא מפיו יעשה. ויש מפרשים אע"פ שסתם נדרים להחמיר היינו כשלא פי' מה היה בלבו אלא אמר כך נדרתי כמו שפירשוהו חכמים אנו מפרשים לחומרא אבל אם אמר הרי עלי כבשר מליח וחזר ואמר בלבו היה כבשר מליח של עבודת כוכבים אזלינן בתר פירושו להקל. ואם תיקשי לך דא"כ הוה ליה למימר כדקתני בסיפא נדר בחרם ואמר לא נדרתי אלא בחרמו של ים הכי נמי הוה ליה למתני נדר בבשר מליח ואמר לא נדרתי אלא בבשר מליח של עבודת כוכבים. וי"ל דלא דמי דהכא אין הלשון משונה זה מזה דהכל נקרא בשר מליח הלכך די בזה במה שאמר ופירושו להקל אבל לקמן שהוא משנה הלשון לגמרי שאין דרך לקרא לחרמו של ים חרם סתם ולקרבנות מלכים קרבן סתם הוצרך להאריך ולפרש דאפי' בכי האי גונא מהמנינן ליה. ולקמן נמי צריך שאלה אבל הכא מהמנינן ליה ולא בעי שאלה: גמ' על כולן אין נשאלין וכו' אמר מר ואין נשאלין להן והדר קתני ואם נשאלין נשאלו. אמר רב יהודה הכי קתני אין נשאלין אין צריכין שאלה. במה דברים אמורים בתלמיד חכם. ועם הארץ שבא לשאל עונשין אותו ומחמירין עליו בשלמא מחמירין עליו דלא פתחינן ליה בחרטה אלא עונשין אותו היכי דמי.
+איבעיא להו מי שלא הניח עירובי תבשילין הוא נאסר ואין קמחו נאסר או דלמא הוא נאסר וקמחו נאסר. למאי נ"מ לאקנויי קמחו לאחרים. אי אמרת הוא נאסר ואין קמחו נאסר לא צריך לאקנויי קמחו לאחרים. ואי אמרת הוא נאסר וקמחו נאסר (לא) צריך לאקנויי קמחו לאחרים מאי. תא שמע מי שלא הניח עירובי תבשילין הרי זה לא יאפה ולא יבשל ולא יטמין לא לו ולא לאחרים ולא אחרים אופין ומבשלין לו. כיצד הוא עושה מקנה קמחו לאחרים והן אופין ומבשלין לו. שמע מינה הוא נאסר וקמחו נאסר ש"מ. איבעיא להו עבר ואפה מאי. מי קנסוהו רבנן או לא. ואתינא למפשט מהא דתניא מי שהניח עירובי תבשילין הרי זה אופה ומבשל ומטמין. ואם רצה לאכול את עירובו הרשות בידו. אכלו עד שלא אפה עד שלא בישל עד שלא הטמין הרי זה לא יאפה ולא יבשל ולא יטמין לא לו ולא לאחרים ולא אחרים אופין ומבשלים לו. אבל מבשל הוא ליום טוב ואם הותיר הותיר לשבת. ובלבד שלא יערים ואם הערים אסור. וה"ה נמי אם עבר ואפה. ודחי לה רב אשי שאני הערמה דאחמירו בה רבנן טפי ממזיד. ולא איפשיטא בעיין. ויראה מרב אשי ורב נחמן בר יצחק דקאמרי הא מני חנינא היא ואליבא דב"ש דאינון אמוראי בתראי דחו להך פשיטותא דמיסתבר להו משום כבוד שבת אין לקונסו:
 
 
 
 ### Halakhah 11
 
-###### Rosh on Nedarim 2:11:1
+###### Rosh on Beitzah 2:11:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:11:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/2:11:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:11:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:11:1)
 
 
-כדתניא מי שעבר על נזירותו אין נזקקין לו עד שינהוג איסור כימים שנהג בהן היתר דברי רבי יהודה ר' יוסי אומר במה ד"א בנזירות מועטת אבל בנזירות מרובה דיו שלשים יום ודווקא בנזירות קאמר ר' יוסי שלשים יום לפי שיש קצבה לסתם נזירות שלשים יום. אבל בנדרים שאין להם קצבה מודה רבי יוסי שצריך לנהוג איסור כימים שנהג בהן היתר. ומעשה באחד שנדר מכל פירות חוץ מדגן ועבר על נדרו ימים רבים והתירו ולא החמירו עליו לנהיג איסור כימים שעבר משום שהיה בא לידי מכשול ולא היה יכול ליזהר כיון שאין לו אלא קנס בעלמא היכא דאינו יכול ליזהר אין להחמיר עליו ורבנן סברי אין עונשין אותו ואין מחמירין עליו אלא פותחין לו פתח ממקום אחר בין בפתח בין בחרטה ומלמדין אותו שלא ינהוג קלות ראש בנדרים דכי עונשין בשל תורה בנדרים אלו אין עונשין והיכא דאמור רבנן אין עונשין ואין נזקקין לו בי דינא דמזדקיק ליה לא עביד שפיר. רב אחא בר יעקב אמר היו משמתין ליה וה"ה למאן דלא פתח להני נדרים פתח ממקום אחר אלא מלמד אותו שהן מותרין והיו משמתין ליה דלא שפיר עבד:
+ב"ש אומרים שני תבשילין וכו'. מתניתין דלא כי האי תנא. דתניא אמר ר' אלעזר לא נחלקו בית שמאי וב"ה על שני תבשילין שצריך. על מה נחלקו על דג וביצה שעליו. שבית שמאי אומרים שני תבשילין ובית הלל אומרים תבשיל אחד. אמר רבא הלכתא כתנא דידן ואליבא דבית הלל. רבינו תם היה אומר דפלוגתא דבית שמאי ובית הלל הוי בבישול דב"ש סברי דאפילו לבשל לחודיה צריך שני תבשילין ובית הלל סברי דלבשל סגי בתבשיל אחד. וכן משמע לישנא דמתניתין דלא הזכיר אלא בישול אבל לאפות אף בית הלל מודו דבעינן פת דכולהו אית להו דרבי אלעזר דאמר אין אופין אלא על האפוי. והא דאמר אביי לעיל (ביצה דף טז.) לא שנו אלא תבשיל אבל פת לא. לצורך בישול קאמר וכל מילי בכלל בישול (קאמר) דכתיב ובשלו את הפסח. וכן להחם חמין כדאיתא בפרק כירה (שבת דף מ:) גבי מים הפשרן זהו בישולן אבל אפייה לאו בכלל בישול הוא. כדאשכחן דפת ושלקות הוו שתי גזירות. דפת משמנה עשר דבר כדאיתא פ"ק דשבת (דף יז:) ושלקות הוא גזירה קדמונית כדמוכח בפרק אין מעמידין (עבודה זרה דף לז:) דהוה ס"ד דהוי דאורייתא עד דמסיק קרא אסמכתא בעלמא הוא. ושמנה עשר דבר היו ידועות לכל ואי הך הויא מהן היאך היה טועה לומר דהוי דאורייתא אם כן חסר להו משמנה עשר דבר. ומכל מקום הוצאה והדלקה שריין אע"ג דלא הוו בכלל פת ותבשיל דלא אצרכוהו רבנן אלא בעיקר תיקון סעודה. והא דתניא לעיל בברייתא דחנניה בית הלל אומרים מניח אדם עירוב אחד ועושה בו כל צרכו אבישול והטמנה קאי ולא אאפיה. ור"י היה אומר מה שמדקדק רבינו תם מפת ושלקות דאין אפיה בכלל בישול אינה ראיה. אלא אפילו הוי בכלל. הוציאוהו מכללו לפי שאין רוב הצבור יכולין לעמוד בה כמו בשלקות. ואחר כך הוסיפו לאסור אף הפת. והא דדרשינן ואת אשר תאפו אפו לאו דברי הכל היא. דתניא בתוספתא (פ"ב) העושה תבשיל מערב יום טוב אופה ומבשל עליו בשבת ומטמין עליו את החמין. עוד הביא התם רשאין בני מבוי לעשות תבשיל ולאפות ולבשל עליו. ובהדיא פליגי ר"א ורבי יהושע בירושלמי (הל' א) וז"ל. כתוב את אשר תאפו אפו ואת אשר תבשלו בשלו רבי אליעזר אומר אופין על האפוי ומבשלים על המבושל ורבי יהושע אומר אופין ומבשלים על המבושל. ורבי יהושע דריש קרא את אשר תאפו במכילתין דתניא רבי יהושע אומר הרוצה לאפות היה נאפה לו והרוצה לבשל נתבשל לו. וקיימא לן דרבי אליעזר שמותי הוא. ומה שלא חשש הש"ס לעיל להביא דברי רבי יהושע לאו משום דלא נהוי הלכה כמותו אלא משום דאמוראי פירשו טעם לעירוב קאמר ותנא מייתי לה מהכא ולא חשש להביא אלא מדרש הפסוק ונהגו להחמיר כדברי רבינו תם וכן כתב בהלכות גדולות וכן כתב רבינו שמשון הזקן:
+
+
+
+### Halakhah 12
+
+###### Rosh on Beitzah 2:12:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:12:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:12:1)
+
+
+אכלו או שאבד לא יבשל עליו וכו'. אמר אביי נקטינן התחיל בעיסתו ונאכל עירובו גומר. איכא לאיסתפוקי בפירוש מילתא דאביי דאי בעי למימר גומר. עיסה זו כיון שהתחיל בה ושוב לא יבשל ולא יטמין וכן אם התחיל לבשל תבשיל אחד יגמרנו בלבד או שמא מכיון שהתחיל באחד להתעסק מצרכי השבת בעוד העירוב קיים יגמור כל צורכי שבת והוא הדין אם התחיל בתבשיל. והא דנקט עיסה שהיא הכנה ראשונה שעושין מע"ש לשבת. שכן תיקן עזרא (ב"ק פב.) שתהא אשה משכמת ואופה. והלשון משמע כן דקאמר גומר משמע כל צורכי שבת. דאי אעיסה לחודה קאי הוה ליה למימר גומרה. והדבר שקול עד שיבא מורה צדק:
+
+
+###### Rosh on Beitzah 2:12:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:12:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:12:2)
+
+
+מתני' חל להיות אחר השבת בית שמאי אומרים מטבילין את הכל מלפני השבת. ובית הלל אומרים כלים לפני השבת ואדם בשבת:
+
+
+###### Rosh on Beitzah 2:12:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:12:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:12:3)
+
+
+גמ' דכולי עלמא כלים בשבת לא מאי טעמא. והביא הרב אלפס טעמא דרב יוסף דאמר (דף יח.) משום סחיטה. וטעמא דרב ביבי דאמר גזירה שמא ישהא. ושביק טעמא דרבה דאמר גזירה שמא יעבירנו ארבע אמות ברשות הרבים וטעמא דרבא משום דנראה כמתקן. ותמהני למה האריך לפרש משנה זו מה שייך טבילת כלים האידנא. ועוד לפי הטעמים שכתב מותר להטביל כלים חדשים ביום טוב. הלכך נראה. דטעמא דרבה עיקר דהלכתא כוותיה לגבי דרב יוסף. וכן מצינו זה הטעם גבי שופר ולולב ומגילה (ר"ה כט:) וכן רבא בתראה הוא. ומאלו שני הטעמים אסור להטביל כלים חדשים ביום טוב:
+
+
+
+### Halakhah 13
+
+###### Rosh on Beitzah 2:13:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:13:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:13:1)
+
+
+אמר רב חסדא בהמה חציה של נכרי וחציה של ישראל מותר לשוחטה ביום טוב משום דאי אפשר לכזית בשר בלא שחיטה. אבל עיסה חציה של נכרי וחציה של ישראל אסור לאפותה ביום טוב דהא אפשר למיפלגה בלישה. ובהמה אפי' הן שתים אי אפשר למיפלגן לפי שאינן שוות:
+
+
+
+### Halakhah 14
+
+###### Rosh on Beitzah 2:14:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:14:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:14:1)
+
+
+בעו מיניה מר"ה הנהו בני באגי דשדו עלייהו קמחא דבני חילא מהו למיפינהו ביום טוב. אמר להו חזינא אי כי יהבי ריפתא לינוקא לא קפדי כל חדא וחדא חזיא לינוקא ושרי. ואי קפדי אסיר. וליתא להא דר"ה אלא בין כך ובין כך אסור. דאמר רבי יהושע בן לוי מזמנין את הנכרי בשבת ואין מזמנין את הנכרי ביום טוב גזירה שמא ירבה בשבילו. מרימר ומר זוטרא כי מקלע להו נכרי ביומא טבא אמרו ליה אי ניחא לך במאי דטריחא לן מוטב ואי לאו טירחא יתירא אדעתא דידך לא טרחינן. ואם נשלח שליח נכרי לישראל ביום טוב מותר להאכילו ביום טוב וכן נוהגין באשכנז שיש להן עבדים ושפחות נכרים. דלא אסר ריב"ל אלא לזמן את הנכרי שהוא חפץ ביקרו ומרבה לו מנות וחייש שמא יבשל קדירה לבדה שלא היה מבשל בה אם לא בשביל הנכרי דאי לא הרבה בשביל הנכרי אלא בקדירה שהוא מבשל בה ליכא חשש איסור זה והא ליכא למיחש בעבדים ושפחות שבבית ישראל:
+
+
+
+### Halakhah 15
+
+###### Rosh on Beitzah 2:15:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:15:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:15:1)
+
+
+איתמר האופה מיום טוב לחול רב חסדא אמר לוקה. רבה אמר אינו לוקה הואיל ואי מיקלעי אורחים חזי להו השתא נמי חזי. רב חסדא אמר לוקה לא אמרינן הואיל והלכתא כוותיה דרבה. כדפרישית לה בפרק אלו עוברין בפסחים (סימן ו). תניא אך אשר יאכל לכל נפש שומע אני נפש בהמה במשמע כענין שנאמר מכה נפש בהמה ישלמנה ת"ל לכם לכם ולא לעובדי כוכבים לכם ולא לכלבים דברי רבי יוסי הגלילי ר"ע אומר נפש בהמה במשמע א"כ מה ת"ל לכם לכם ולא לעובדי כוכבים. ומה ראית לרבות את הכלבים ולהוציא לעובדי כוכבים. מרבה אני את הכלבים שמזונותן עליך ומוציא אני את העובדי כוכבים שאין מזונותן עליך. והלכתא כרבי יוסי הגלילי דסתם לן תנא כוותיה. דתנן עיסת הכלבים בזמן שהרועים אוכלין ממנה נאפית ביום טוב וכו'. וקיימא לן סתם במתניתין ומחלוקת בברייתא הלכה כסתם מתני'. והר"ז הלוי ז"ל הקשה על דבריו מהא דאמר ליה אביי לרב יוסף לרבי יוסי הני סופלי לחיותא היכי שדינן להו ביומא טבא ואיצטריך לשנויי ליה בשינויי דחיקי ודלא כהלכתא. דהא דמשני ליה רטיבתא חזי להיסק גדול דלאו כהלכתא כדאמרינן (לקמן ביצה לג.) בחיזרא והלכתא יבישתא שרי רטיבא אסיר. ובהדיא תנן (שבת דף קנו:) מחתכים את הנבילה לפני הכלבים ואפילו בשבת וצדין חיה ועוף מן הביברים ביום טוב ונותנין לפניהם מזונות (לקמן ביצה כג:). וקודר אדם קב או קביים ונותנו לפני בהמתו ואינו חושש (לקמן ביצה כט.). ומתירין פקיעי עמיר לפני בהמה. ומפספסין את הכיפין (שבת קנה.) ומהלקטין לתרנגולים. ונותנים מים למורסן ונותנין מים לפני אווזים ותרנגולין ולפני יוני הרדיסאות (שם:). וכל אלו מותרין בלא אגב ריפתא דלא כרבי יוסי הגלילי. והיאך אפשר לדחות כל אלו מפני משנה יחידאה דעיסת כלבים שנשנית כרבי יוסי הגלילי אגב גררא דעירוב ושיתוף וברכה וזימון וחלה ומצה. ועוד יש לומר דמודה ר"ע בעיסת הכלבים כיון דאפשר לכלבים בעיסה בלא אפיה לא טרחינן ליה במלאכה יתירתא. אלא בזמן שהרועים אוכלין ממנה. מכל זה נראה לנו שהלכה כמאן דאמר אפילו נפש בהמה במשמע. ולא ידענא מה הביא מכל אלו המשניות ראיה לרבי עקיבא אטו מי איכא מאן דפליג בטלטול מזונות ליתנם לפני בהמה אפילו בשבת. והרב אלפסי ז"ל פסק כרבי יוסי הגלילי שאסר לבשל ולאפות ביום טוב לצורך בהמה. ומתוך קושיא דסופלי עלה בלבו דר' יוסי הגלילי אסר אף לטלטל מאכל בהמה וזה אי אפשר לומר כדפרישי'. וגם בית הלל דרשו לעיל (ביצה דף כ:) לכם ולא לעובדי כוכבים לכם ולא לכלבים ואינהו אמרי בפרק נוטל (שבת דף קמג.) מעבירין מעל השולחן פירורים פחות מכזית וכו' מפני שהן מאכל בהמה. אלא צריך לומר כמו שפירש רשב"ם דסופלי לא חזי לחיותא אלא על ידי תיקון שמרככין אותו או שוחקין אותו אלא שלפעמים אוכלין אותן על ידי הדחק הלכך לרבי יוסי הגלילי שאי אפשר לתקנן ביום טוב היכי מטלטלין להו למישדי לחיותא והלא מוקצין הן כיון דאינן ראויין לאכילה כי אם על ידי הדחק ומשני דחזו להסקה ופריך בשבת מאי ואפילו לר"ע אמר ליה דמטלטלינן להו אגב ריפתא. פירש ריב"א כשאוכל הפירי זורק הגרעינין מפיו לתוך הסל כשהלחם בו אבל להניח לחם עלייהו כדי לטלטל אסור דלא התירו ככר או תינוק אלא למת בלבד:
+
+
+###### Rosh on Beitzah 2:15:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:15:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:15:2)
+
+
+מתני' ב"ש אומרים לא יחם אדם חמין לרגליו אלא אם כן ראוין לשתיה ובית הלל מתירין. ועושה מדורה ומתחמם כנגדה:
+
+
+###### Rosh on Beitzah 2:15:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:15:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:15:3)
+
+
+גמ' ודוקא חמין לרגליו הוא דשרו ב"ה אבל לא כל גופו כדתנן בשבת (דף לח:) אם ביום טוב כחמין שהוחמו ביום טוב ואסורין ברחיצה ומותרין בשתיה. ולענין רחיצה ביום טוב בחמין שהוחמו בערב יום טוב חזינן לגאון דקא כתב הכי דההיא דאמרינן לא ירחץ אדם כל גופו בחמין בשבת בחמין שהוחמו בע"ש. דוקא בשבת אבל ביו"ט שרי לרחוץ כל גופו בחמין שהוחמו מערב יום טוב. דלא הוי דבר שחייבין עליו משום שבות ולא הוי משום מצוה אלא גזירה היא. וכי גזור רבנן בשבת אבל לא ביום טוב. ובשבת פרק כירה (שבת דף מ.) על ההיא ברייתא מרחץ שפקקו נקביו מערב יו"ט למחר נכנס ומזיע כתבתי (שם סי' ז) דאסור לרחוץ כל גופו ביו"ט בחמין שהוחמו מערב יו"ט:
+
+
+
+### Halakhah 16
+
+###### Rosh on Beitzah 2:16:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:16:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:16:1)
+
+
+מתני' שלשה דברים רבן גמליאל מחמיר כדברי בית שמאי. אין טומנין את החמין מיום טוב לשבת. ואין זוקפין את המנורה ביום טוב. ואין אופין פתין גריצין אלא רקיקין. אמר רבן גמליאל מימיהם של בית אבא לא היו אופין פתין גריצין אלא רקיקין. אמרו לו מה נעשה לבית אביך שהן מחמירין על עצמן ומקילין לכל (בני) ישראל להיות אופין פתין גריצין ורקיקין:
+
+
+###### Rosh on Beitzah 2:16:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:16:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:16:2)
+
+
+גמ' אין טומנין את החמין וכו'. היכי דמי אי דאנח עירובי תבשילין מאי טעמא דב"ש ואי דלא אנח עירובי תבשילין מ"ט דב"ה. אמר רב הונא לעולם שלא הניח עירובי תבשילין וכדי חייו שרו ליה רבנן. רב הונא לטעמיה דאמר רב הונא מי שלא הניח עירובי תבשילין אופין לו פת אחד ומבשלין לו קדירה אחת ומחמין לו קיתון אחד ומדליקין לו את הנר ויש אומרים אף צולין לו דג קטן. יש מדקדק מדקתני אופין לו ומבשלין לו משמע דאחרים עושין לו אבל לא הוא עצמו וליתא. דאם וש אחרים שעירבו יקנה להן קמחו ויעשו לו כל צרכיו. ועוד מאי קאמר משום כדי חייו שרו ליה רבנן מה הוצרכו להיתר זה כיון שיכול להקנות להם קמחו. הלכך מיירי בדליכא מאן דעירב ומשום כדי חייו התירו לעשות לו דבר מועט ואופין ומבשלין אבני ביתו קאי. וכן משמע בירושלמי (הל' א) דקאמר לא עירב ולא עירבו לו אחרים רבי יצחק אומר צולה לו דג. רב הונא אמר מחמם לו חמין. שמואל אמר מדליק לו את הנר. מדקאמר ומדליקין לו את הנר ש"מ מי שלא עירב אף להדליק אסור. ומדליקין לו את הנר דקאמר היינו נר אחד כמו פת אחד וקיתון אחד אע"פ שלא פירש כן. לכן נהגו כשמניחין עירוב לומר לאפויי ולבשולי ולאדלוקי ולאטמוני. ואף על פי שפירשתי לעיל שלא תיקנו אלא לעיקר סעודה היינו דאין צריך לעשות העירוב אלא מפת ותבשיל שהוא עיקר סעודה. אבל צריך להזכיר כל דבר שאסור לעשות בלא עירוב. והרב אלפס לא הביא מימרא דרב הונא ולא ידענא טעמא אי משום דרבא דהוא בתראה אוקמא למתניתין בשינויא אחרינא מיהו ברייתא מיתניא כרב הונא:
+
+
+
+### Halakhah 17
+
+###### Rosh on Beitzah 2:17:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:17:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:17:1)
+
+
+עולא איקלע לבי רב הונא קם שמעיה זקפיה לשרגא. פירוש הגביה הנר להרחיק השמן מן הפתילה כדי שימהר לכבות. איתיביה רב יהודה לעולא הנותן שמן בנר חייב משום מבעיר המסתפק ממנו חייב משום מכבה. כתבו התוס' הא דחשיב ליה מכבה היינו משום דכשממעט השמן ומרחיקו מפי הנר שהוא דולק מיד כהה אור הנר ואין דולק יפה כבתחילה והוה ליה מכבה. אין לפרש משום שממהר כביית הנר כשיכלה השמן דהיינו גרם כיבוי שנחלקו רבי יוסי וחכמים דתנן (שבת דף קכ.)עושין מחיצה בכל הכלים בין מלאים בין ריקנים בשביל שלא תעבור הדליקה. רבי יוסי אוסר בכלי חרס חדשים מלאים מים שאין יכולין לקבל את האור והן מתבקעין ומכבין את הדליקה. וקיימא לן כרבנן דגרם כיבוי מותר ומיהו ההיא דשפופרת על פי הנר דאסור (שבת דף כט:) דלמא אתי לאיסתפוקי מניה היינו על כרחך מפני שממהר כיבוי שאינו מכחיש מאור הנר כלל שהרי הנר לעולם מלא שמן () כי מן השפופרת מטפטף תמיד לאור הנר אף אם יסתפק מעט משמן שבתוך השפופרת אינו מכחיש מאור הנר. הלכך נראה לי טעמא דמסתפק מן הנר משום שממהר כיבויו. ואף רבנן דרבי יוסי מודו בהאי גרם כיבוי דחייב. דעד כאן לא פליגי התם אלא משום דאינו נוגע בדבר הדולק אלא עושה דבר חוצה לו הגורם את הכיבוי כשתגיע שמה הדליקה. אבל הכא השמן והפתילה שתיהן גורמים את הדליקה והממעט מאחד מהן וממהר את הכיבוי חייב והיינו טעמא דנותן שמן בנר משום דמאריך בהבערתו. דאילו לא נתן שמן בנר היה כבה כשיכלה השמן שבנר. ומה שהוא דולק מכאן ואילך הוי כאילו הוא הדליקו. וכן לענין כיבוי נמי ממהר הכיבוי על ידי שנסתפק מן הנר הוי כאילו כבה הוא. ואין ליטול פתילה דולקת מנר זה וליתן בנר אחר דמיד שסלקה מן הנר הוי ליה מכבה ומה הועיל אם חזר והדליק:
+
+
+
+### Halakhah 18
+
+###### Rosh on Beitzah 2:18:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:18:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:18:1)
+
+
+אמר רב יהודה קנבא שרי. פירש רש"י למחוט ראש הפתילה כשנעשה פחם וקשה לקמן פרק המביא (ביצה דף לב:) מפיק לה בלישנא אחרינא מוחטים את הפתילה ומפרש ליה לעדויי חושכא. ונראה כמו שפירש הערוך אחר שכבה הנר חותכין ראש הפתילה שנשרף וקמשמע לן שאין בו משום תיקון כלי שמתקן הפתילה כדי שתהא נוחה לידלק. ודוקא כשרוצה להדליק באותו לילה. ולשון קנבא כמו קניבת ירק. ועוד פירש מדורה העשויה מעצים דקים שמותר להסיר מהם קודם שאחז בהן האור:
+
+
+
+### Halakhah 19
+
+###### Rosh on Beitzah 2:19:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:19:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:19:1)
+
+
+בעא מיניה אבא ב"ר מתנה מאביי מהו לכבות את הנר ביום טוב מפני דבר אחר שאסור לשמש מטתו לאור הנר. א"ל אפשר בבית אחר. אין לו בית אחר מאי. אפשר לעשות מחיצה. אין לו לעשות מחיצה מאי. אפשר לכפות עליו את הכלי. אין לו לכפות עליו את הכלי מאי א"ל אסור אע"פ שהתירו בעילת מצוה על ידי מתוך. והכא נמי יתירו כיבוי לצורך בעילה ע"י מתוך שהותר כיבוי לצורך אוכל נפש כגון גריפת תנור או שלא תשרף הקדירה י"ל בעילת מצוה שאני. אי נמי כיבוי זה חשיב כמכשירי אוכל נפש. איתיביה אין מכבין את הבקעת בשביל לחוס עליה. ואם בשביל שלא תתעשן הבית או שלא תתעשן הקדירה מותר. א"ל ההיא רבי יהודה היא דאמר לכם לכל צרכיכם כי קאמינא אנא לרבנן. וכן רבא וכן אמימר כולהו דחו להא מתניתא ואוקמוה כר"י למימר דלאו הלכתא היא. ושמע מינה דלית הלכתא כי הא מתניתא אלא אסור לכבות את הדליקה בין לחוס עליה בין שלא תתעשן הקדירה והבית. והאי דאסור לכבות כדי שלא תתעשן הקדירה היינו באפשר להצילה מעישון בלא כיבוי כגון שיסירנה מאש זה לבשלה על אש אחר. ואם אין לו אש וצריך לבשל קדירתו באש זה ואם לא יכבה תתעשן הקדירה מותר לכבות לצורך אוכל נפש כמו שמותר לבשל ולאפות. ומיהו קשה דכל הנך אמוראי סברי כרבנן ולקמן פרק אין צדין (ביצה דף כח:) פסקינן כר"י דמכשירין דאי אפשר שרו. ואפשר משום דאמרינן לקמן הלכה ואין מורין כן. אי נמי במידי דלאו אוכל נפש ממש החמירו טפי:
+
+
+
+### Halakhah 20
+
+###### Rosh on Beitzah 2:20:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:20:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:20:1)
+
+
+בעא מיניה רב אשי מאמימר מהו לכחול את העין ביום טוב. היכא דאיכא סכנה כגון רירא דיצא דמעתא וקדחתא ותחלת אוכלא לא קא מיבעיא לי דאפילו בשבת שרי. כי קמיבעיא לי סוף אוכלא ופצוחי עינא מאי. אמר ליה אסור וכן הלכתא. והני מילי מישראל אבל מנכרי שרי דהא אמימר שרי למיכחל עינא מנכרי. ואיכא דאמרי אמימר גופיה כחל מנכרי בשבתא. אמר ליה רב אשי לאמימר מאי דעתיך דאמר עולא בריה דרב עילאי כל צרכי חולה עושין על ידי נכרי בשבת. ואמר רב המנונא כל דבר שאין בו סכנה אומר לנכרי ועושה. הני מילי היכא דלא מסייע בהדיה ומר קא מסייע בהדיה דקא עמיץ ופתח. אמר ליה איכא רב זביד דקאי כוותיך ואמרי ליה מסייע אין בו ממש. אמימר שרא למיכחל ביום טוב שני של ר"ה. דסבר כנהרדעי דסבירא להו דשתי קדושות הן ולית הלכתא כוותייהו דקי"ל קדושה אחת היא (פ"ק סי' ה'). מיהו שמעת מינה דאמימר דשרי למיכחל עינא ביום טוב שני של גליות:
+
+
+
+### Halakhah 21
+
+###### Rosh on Beitzah 2:21:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:21:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:21:1)
+
+
+תניא בית שמאי אומרים אין אופין פת עבה ביום טוב ובית הלל מתירין. מאי פת עבה פת מרובה ואמאי קרי ליה פת עבה משום דנפישא בלישה:
+
+
+###### Rosh on Beitzah 2:21:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:21:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:21:2)
+
+
+מתני' אף הוא אמר ג' דברים להקל מכבדין בית המטות. ומניחין את המוגמר ביום טוב. ועושין גדי מקולס בלילי פסחים. וחכמים אוסרין. משמע דאף רבן גמליאל דמיקל לא שרי לכבד אלא בית המטות וביום טוב. אבל כל הבית אסור לכבד. כדאיתא בפרק המצניע (שבת דף צה.) והתם מסיק על ריבוץ הבית והאידנא דקי"ל כר"ש שרי אף לכתחלה לרבץ הבית דאין מתכוין לאשוויי גומות ופסיק רישיה נמי לא הוי. ופסקו ר"ח וה"ג דה"ה לכבד שרי ולא נהירא דבפרק כל הכלים (שבת דף קכד:) פליגי במכבדות של תמרה רב שרי מכבדות של מילתא לטלטל מחמה לצל ואסר בשל תמרה ורבי אלעזר שרי אף בשל תמרה. ופריך במאי עסקינן אילימא מחמה לצל בהא לימא ר"א אף בשל תמרה ומאי קושיא לימא אה"נ דסבירא ליה כר"ש דקי"ל כוותיה והוה דבר שמלאכתו להיתר. אלא ודאי ר"ש מודה דאסור כיבוד דהוה ליה מזיז עפר ממקומו אי נמי דחשיב פסיק רישיה טפי ממרבץ. ובית המטות דוקא התירו ומשום פירורין וביום טוב ולא בשבת. ורבינו חננאל והלכות גדולות ס"ל דהני תנאי כר"י דאמר דבר שאין מתכוין אסור:
+
+
+
+### Halakhah 22
+
+###### Rosh on Beitzah 2:22:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:22:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:22:1)
+
+
+גמ' ומניחין את המוגמר ביום טוב אמר רב אסי מחלוקת להריח אבל לגמר את הכלים דברי הכל אסור. איבעיא להו מהו לעשן פירות. פירוש מפזרין סמים על גבי גחלים ליתן ריח בפירות. אמר רב יהודה על גבי גחלים אסור מפני שהוא מכבה. על גבי חרס מותר. ואסיקנא הלכה על גבי גחלת נמי מותר. מידי דהוה אבישרא אגומרי וכן הלכתא. ירושלמי (במשילין הלכה ב) מהו להדליק נר של אבטלה. פי' נר של בטלה שאין צריך לו. חזקיה אמר אסור מתניתא פליגא אדחזקיה לא תבערו אש בכל מושבותיכם ביום השבת בשבת אי אתה מבעיר אבל אתה מבעיר ביום טוב. אין תימא בדברים שיש בהן אוכל נפש אנן קיימינן. הא כתיב אך אשר יאכל לכל נפש. אלא כי כן קיימינן בנר של אבטלה. א"ר אבינא הכי תנינן תמן (פ"ק יב.) ב"ש אוסרין וב"ה מתירין. ר' נחום אחוה דר' עילאי בעא קמי' רבי יוחנן אמר לא תיסר ולא תישרי. ונרות שמדליקין בבהכ"נ לא מיקרי נר אבטלה דלשם מצוה ולשמחת יו"ט מדליקין אותו () ושרי על ידי מתוך כמו הוצאת קטן ולולב וס"ת:
+
+
+
+### Halakhah 23
+
+###### Rosh on Beitzah 2:23:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:23:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:23:1)
+
+
+גרסינן בפרק רבי אליעזר דמילה (שבת דף קלד.) ת"ר אין מסננין את החרדל במסננת שלו ואין ממתיקין אותו בגחלת. והא תניא ממתיקין אותו בגחלת. לא קשיא כאן בגחלת של מתכת כאן בגחלת של עץ. א"ל אביי לרב יוסף מ"ש מבישרא אגומרי. א"ל התם ליכא כיבוי הכא איכא כיבוי. בעא מיניה אביי מרבה מהו לגבן. א"ל אסור. ומ"ש מלישה. התם לא אפשר הכא אפשר. והא אמרי נהרדעא גבינתא בת יומא מעלייתא. ה"ק אפילו בת יומא מעלייתא. וקטורי בידים מעשה אומן הוא ואסור והוא שעושין בתי זרועות של הנשים סמוך ליד וכן בתי שוקים קמטין קמטין:
+
+
+
+### Halakhah 24
+
+###### Rosh on Beitzah 2:24:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:24:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:24:1)
+
+
+מתני' שלשה דברים ר"א בן עזריה מתיר וחכמים אוסרין. פרתו יוצאה ברצועה שבין קרניה. ומקרדין את הבהמה ביום טוב ושוחקין את הפילפלין בריחים שלהם ר' יהודה אומר אין מקרדין את הבהמה ביום טוב מפני שהוא עושה חבורה אבל מקרצפין. וחכמים אומרים אין מקרדין אף לא מקרצפין:
+
+
+###### Rosh on Beitzah 2:24:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:24:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:24:2)
+
+
+גמ' ת"ר איזהו קירוד ואיזהו קירצוף. קירוד קטנים ועושין חבורה וקרצוף גדולים ואין עושין חבורה. ת"ק סבר כר"ש דאמר דבר שאין מתכוין מותר וקירוד אע"פ דקא עביד חבורה שרי כל שכן קירצוף דלא עביד חבורה. רבי יהודה אומר דבר שאין מתכוין אסור וקירצוף דלא עביד חבורה שרי. ורבנן סברי לה כרבי יהודה דאמר דבר שאין מתכוין אסור וגזרי קירצוף אטו קירוד. ותימה דלא מידכר הכא אלא איסור חבורה ואנו רואים כשמגררין הסוסים במגררת של ברזל שתולשין מן השער והוי פסיק רישיה כההיא דתנן (נזיר מב.) נזיר חופף ומפספס אבל לא סורק. וצריך לומר שלא היה עשוי כעין שלנו ולא היה תולש את השער אבל שלנו ודאי אסור. אמר רבא אמר רב נחמן הלכה כר' שמעון שהרי רבי אלעזר בן עזריה מודה לו. אמר רבא לרב נחמן ולימא מר הלכה כרבי יהודה שהרי חכמים מודים לו. אמר ליה אנא כר"ש סבירא לי ועוד שהרי ר"א בן עזריה מודה לו:
+
+
+###### Rosh on Beitzah 2:24:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:24:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:24:3)
+
+
+מתני' הריחים של פילפלין טמאה משום שלשה כלים. משום כלי קבול. ומשום כלי מתכת. ומשום כלי כברה:
+
+
+
+### Halakhah 25
+
+###### Rosh on Beitzah 2:25:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:25:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:25:1)
+
+
+עגלה של קטן טמאה מדרס וניטלת בשבת ואינה נגררת אלא על גבי כלים. רבי יהודה אומר כל הכלים אינן נגררין חוץ מן העגלה מפני שהיא כובשת:
+
+
+###### Rosh on Beitzah 2:25:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:25:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/2:25:2)
+
+
+גמ' זו דברי רבי יהודה ר"ש אומר גורר אדם מטה וכסא וספסל ובלבד שלא יתכוין לעשות חריץ וקיימא לן כרבי שמעון: הדרן עלך יום טוב
 
 
 
@@ -270,188 +3090,276 @@ Version (He): Vilna Edition (Segments: 104, License: Public Domain)
 
 ### Halakhah 1
 
-###### Rosh on Nedarim 3:1:1
+###### Rosh on Beitzah 3:1:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:1:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:1:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:1:1)
 
 
-ארבעה נדרים התירו חכמים נדרי זירוזים נדרי הבאי נדרי שגגות נדרי אונסין נדרי זירוזין היה מוכר חפץ אמר קונם שאיני פוחת לך מן הסלע והלה אומר קונם שאיני מוסיף לך על השקל שניהם רוצין בשלשה דינרין. אמר ליה רבינא לרב אשי אמר ליה טפי מסלע ואמר ליה איהו בציר משקל נדרא הוי או זירוזין הוי ולא איפשיטא ולחומרא: אמר רב יהודה אמר רב אסי ארבעה נדרים הללו צריכין שאלה כי אמריתה קמיה דשמואל אמר לי תנא תני התירו ואת אמרת צריכין שאלה לחכם רב יוסף מתני לה להא שמעתתא בהאי לישנא אמר רב יהודה אמר רב אסי אין חכם מתיר אלא כעין נדרים הללו קסבר אין פותחין בחרטה כל דהו אלא צריך החכם למצוא לו פתח לעקור הנדר מעיקרו כי לא נדר אדעתא דהכי ונמצא שלא היה נדר כעין ארבעה נדרים הללו שמעולם לא היה נדר והלכה כשמואל דארבעה נדרים הללו אין צריכין התרה כדמשמע לישנא דמתניתין דקתני התירו חכמים ועוד דרב יוסף מתני לישנא אחריתא ובירושלמי הל"א נמי גרסינן כל הנדרים חכמים הם שמתירין ותנינן ארבע נדרים התירו חכמים ר' אליעזר בשם ר' חייא רבה אלו אינן צריכין היתר חכם ר"ש בר רבא בשם ר' יוחנן אלו אין צריכין היתר חכם רב ושמואל תרוייהו אמרי אין צריכין היתר חכם: תוספתא פ"ד דמכילתין אף נדרים שאמרו מותרין מניין שלא יהא אדם נודר בהן על מנת לבטלן תלמוד לומר לא יחל דברו לא יעשה דבריו חולין וגבי נדרי זירוזין גרסינן בירושלמי שם הדא דתימא כשאין מעמידין אבל אם היו מעמידין צריכין היתר חכם היה זה מעמיד וזה אינו מעמיד מאחר שבטל אצל זה בטל גם אצל זה וה"ר אליעזר ממי"ץ כתב ואם יאמר שלא נתכוון לזרז אלא לנדר גמור נתכוון הרי פיו ולבו שוין והוי נדר ורב הונא אמר פותחין בחרטה דההוא דאתא לקמיה דרב הונא אמר ליה לבך עלך אמר ליה לא ושרי יתיה ההוא דאתא לקמיה דרבה בר רב הונא אמר ליה אילו היה עשרה בני אדם שיפייסו אותך באותה שעה כלום נדרת אמר ליה לא והתירו קסבר אין פותחין בחרטה: תניא ר' יהודה אומר אומרים לו לאדם לבך עליך ואם אמר לאו מתירין אותו ר' ישמעאל בר' יוסי אומר משום אביו אומרים לו לאדם אילו היה עשרה בני אדם שיפייסוך באותה שעה כלום נדרת אם אמר לאו מתירין אותו מייתי תנאי דפליגי בפלוגתייהו דאמוראי: תוספתא פ"ה אומרים לו אילו היה לך לב זה היית נודר: ההוא דאתא לקמיה דרב אשי א"ל כדו תהית כלומר בברור אתה תוהא על נדריך והיית רוצה שלא נדרת מעולם א"ל אין ושרייה ויש ספרים דגרסינן א"ל אין ושרייה ויש ספרים דגרסינן אמר ליה לאו בתמיה ההוא דאתא לקמיה דר' אלעזר אמר ליה בעית נדר כלומר רצונך כמו שנדרת ועכשיו אתה מתחרט ואתה רוצה שיתירו לך אם כן אין מתירין לך בחרטה כזו אלא א"כ אתה תוהא בעצמך על שנדרת כלל ותתחרט בעיקר הנדר:
+אין צדין דגים מן הביברין ביום טוב. ואין נותנין לפניהם. מזונות אבל צדין חיה ועוף ונותנין לפניהם מזונות. רבן שמעון בן גמליאל אומר לא כל הביברין שוין זה הכלל כל שמחוסר צידה אסיר ושאין מחוסר צידה מותר. מתוך פירוש רש"י משמע דצידה אסורה מדאורייתא כי נתן טעם לדבר הא דצידה אסורה מדאורייתא טפי משחיטה ואפייה ובישול משום דכל הני עדיפי טפי היום משאם נעשה מאתמול. אבל צידה אפשר מאתמול ויניחם במצודה במים עד למחר. ולקמן (ביצה דף כח:) לא משמע הכי דמפליג רבי יהודה במכשירין בין אפשר לעשותם מאתמול ובין אי אפשר לעשותם מאתמול. מכלל דבאוכל נפש לא מפליג. ומדרבי (יהושע) יהודה נשמע להו לרבנן דבאוכל נפש לא פליגי אלא רבנן הוא דגזור על קצירה ובצירה וטחינה לפי שאדם רגיל לבצור כרמו כאחד ולקצור שדהו כאחד ולטחון הרבה ביחד ולדרוך ענביו כאחד. לכן אסרו כל אלו דדמי לעובדא דחול ומטעם זה נמי אסרו צידה. כי פעמים תעלה במצודתו דגים הרבה ודמי לעובדא דחול. ובירושלמי (פ"ק הל' י) מסמיך ליה אקרא דגרסינן התם מנין שאין טוחנין ואין בוררין ואין מרקדין ת"ל אך אשר יאכל לכל נפש וגו' ושמרתם את המצות כלומר מלישה ואילך מותר ולא מלאכות שקודם הלישה. תני חזקיה אך הוא לבדו הרי אלו מיעוטין מכאן שלא יקצור ולא ירקד ביום טוב. אמר רב יהודה אמר שמואל הלכה כרבן שמעון ב"ג:
+
+
+###### Rosh on Beitzah 3:1:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:1:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:1:2)
+
+
+גמ' היכי דמי מחוסר צידה אמר רב יוסף אמר רב יהודה אמר שמואל כל שאומרים הבא מצודה ונצודנו. א"ל אביי לרב יוסף והרי אווזין ותרנגולין שאומר הבא מצודה ונצודנו ותניא הצד אווזין ותרנגולין ויוני הרדיסאות פטור. תימה אמאי פריך הא כל פטורי שבת פטור אבל אסור כדאמרינן ריש שבת (דף ג.). והכא נמי תנן כל שמחוסר צידה אסור. וצ"ל דהא דקאמר כל המחוסר צידה אסור ר"ל חייב. וכן מוכח בפרק האורג (שבת דף קו:) דרשב"ג דהכא תני התם כל המחוסר צידה דפטור דלא חשיב כניצוד ועומד ואם כן הצד מתוכו חייב. ולפי זה אסור לצוד ביו"ט אווזין ותרנגולין ההולכין בחצר ואין העולם נזהרין מזה. ובעלהעיטור כתב דפטור דאווזין ותרנגולין פטור ומותר קאמר. ואף לדברי התוס' איכא למימר מה שהוצרכו לתרץ דכל המחוסר צידה אסור היינו חייב משום דאביי הקשה כל כך בפשיטות לרב יוסף מאווזין ותרנגולין אמתני' ומאי הוה ליה הקושיא כולי האי כיון דמצינו לפרש דפטור דתרנגולין הוי פטור אבל אסור. לכך הוצרכו לתרץ דמחוסר צידה חייב הלכך אפילו אי מפרשת דפטור דאווזין ותרנגולין דפטור אבל אסור אכתי תיקשי לך. ומיהו אפשר אף לדברי התוס' הוי פטור ומותר כיון דבאין לכלובן ומזונותיהן עליך () לא מיתסר למצדינהו:
 
 
 
 ### Halakhah 2
 
-###### Rosh on Nedarim 3:2:1
+###### Rosh on Beitzah 3:2:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:2:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:2:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:2:1)
 
 
-אמר רב אסי אין נזקקין לאלהי ישראל חוץ מקונם אשתי נהנית לי אמר רבא אמר רב נחמן הלכתא פותחין בחרטה ונזקקין לאלהי ישראל ובלבד שיתחרט מעיקרו שהיה רוצה שלא נדר מעולם. אבל אם הוא אומר שעתה הוא מתחרט אבל עד השתא ניחא ליה מה שנדר ההיא לאו חרטה היא דבעינן שהחכם יעקור את הנדר מעיקרו כדתניא בפרק המדיר (כתובות דף עד:) מה בין חכם לרופא החכם עוקר את הנדר מעיקרו וכו' ותו רב נחמן גופיה אמר בסמוך שלא היה יכול למצוא פתח לרב סחורה ואי חרטה מכאן ולהבא הויא חרטה מה הוצרך לטרוח למצוא לו פתח והלא רב סחורה מתחרט היה ובא לפני רב נחמן למשרי ליה אלא ודאי לא היה מתחרט מעיקרו וזה ידע רב נחמן ולכך הוצרך למצוא לו פתח לעשות הנדר טעות מעיקרו ותו אי חרטה דמעכשיו הויא חרטה למה שואלין לנודר לבך עליך או כדו תהית פשיטא שהיא מתחרט דאם לא כן למה היה בא לפני החכם להתיר לו אלא ודאי צריך לשאל לו אם הוא מתחרט מעיקרו. ויזהר הנודר שלא יאמר כן אלא א"כ הוא ברור לו שהיה רוצה שלא היה נודר מעולם דאל"כ נמצאת ההתרה אינה התרה והוא באיסור הנדר כל ימיו וההוא דרבי גמליאל בעירובין פ' הדר עם העובד כוכבים דף סד: שירד מן החמור ונתעטף גרסינן התם קסבר אין פותחין בחרטה והיה צריך למצוא פתח לעשות הנדר טעות מעיקרו והיה צריך התבוננות וישוב הדעת ולכך ירד מן החמור ונתעטף: כתב רב אלפס ז"ל אנן השתא אי עבידנא קרוב לדרב אסי עבידנא דאמר דאין חכם מתיר אלא כעין ארבע נדרים הללו ועוד כתב דלא מיזדקקי רבנן לשבועות אלא כדמתרמיא מלתא דאית בה תקנה או מצוה כגון עשיית שלום בין אדם לאשתו וכגון שלמא דצבורא ודכנשתא וכדומין לאלו מזדקיקינן ליה במילי דמוכחן וברירין קרוב לכדרב אסי אבל פתחי כי ההוא דאתא לקמיה דרב הונא וכר' שמעון ברבי וכר' ישמעאל בר' יוסי וכדביתהו דאביי וכההוא דאתא לקמיה דר' אלעזר וכיוצא בה לא עבידנא. וחומרא בעלמא הוא מה שכתב משום דבימיו קילי נדרי וכן מוכח לשונו אנן השתא אי עבידנא אבל פסק הלכה הוא כאשר כתבתי. וכן היה מחמיר רב האי גאון וזה לשונו שכתב וששאלתם מי שנטל ספר תחנונים או ספר תהלות וסליחות ושאר כתבי הקדש ונשבע שבועה באותה ספר אותה שבועה אם היא כשבועה בספר תורה וכיון שמתחרט ורוצה לחזור בה אם יש לה היתר אם לאו כך הראונו תן השמים ששבועה זו כשבועה בספר תורה מה ספר תורה יש בה שמות של הקדוש ב"ה אף ספר תהלות ותחנונים ושאר כתבי הקדש יש בהן שמותיו ויש בהן פסוקים של מקרא ולא עוד אלא כיון שכתוב בהן כל אותיות שבאל"ף בי"ת הרי אל"ף בי"ת מצטרפין האותיות שלהן לכמה שמות ולכמה גופי תורה ואין היתר לשבועה. ומי שיצרו נתגבר עליו וקפץ ונשבע בתורה כשהספר בידו שאשה פלונית לא תהיה אשתו לעולם ואח"כ מתחרט על שבועתו ומקבץ בעלי תורה ומוסר להם טענותיו ושבועתו אם יש להם להתיר את שבועתו כדי לעשות שלום בין איש לאשתו או לא כך ראינו שבדורות האחרונים אין כח באדם להתיר שבועה כלל לא בארץ ישראל ולא בחוצה לארץ ושאמרת שכתוב בה"ג קבוצות הנשבע על אשתו היה לוקה על שבועתו ומקיים את אשתו לא סבירא לן הכי ודברים בטילין הן ואין לחוש עליו אלא חייב לקיים ולגרש את אשתו ואל יחלל שם שמים בפרהסיא אלא יגרשנה לאלתר ויתן לה כתובה ואין בדבר זה משום לעשות שלום בין איש לאשתו ואי קשיא הא דאמרינן מכות דף יא. גבי סוטה ומה לעשות שלום בין איש לאשתו אמרה תורה שמי שנכתב בקדושה ימחה על המים הא לא קשיא דהתם להוציא מידי ספק ומידי אסורא אבל הכא מלתא אמר רחמנא לא תשא ואמר כי לא ינקה וכתיב נשבע להרע ולא ימיר הלכך יוציא ויתן כתובה ואין בו משום לעשות שלום בין איש לאשתו: וששאלתם מי שכעס ונשבע בעל פה בהזכרת השם ובתורה המונחת בארון אם יש רשות לחכם להתיר שבועה זו אם לא כיון שנשבע בעל פה כך ראינו מי שהזכיר את השם או את התורה המונחת בארון דאין רשות להתיר בין חכם גדול בין סופר אין להם רשות להתיר לא שבועה בספר תורה המונחת בארון ולא בשם הבורא ע"כ לשון רב האיי גאון ז"ל וכל אלו חומרות הן דהא אמרינן לעיל בפ"ב (נדרים דף יד:) דהנשבע בתורה ולא נקיט לה בידיה לא אמר כלום וקיימא לן נמי דנזקקין לאלהי ישראל וכן יש שאלה לשבועות כמו לנדרים דאתרוייהו כתב לא יחל ודרשינן הוא אינו מיחל אבל אחרים מוחלין לו וכן מצינו בצדקיהו שהשביעו נבוכדנצר בשם דכתיב וגם במלך נבוכדנצר מרד אשר השביעו באלהים ושרו ליה סנהדרין כדאיתא לקמן בפרק ר' אליעזר (נדרים דף סה.) ותניא לקמן (נדרים כח.) בית שמאי אומרים אין שאלה בשבועה וב"ה אומרים יש שאלה בשבועה ואמרינן נמי בשבועות דף כח. אמימר אמר אפי' אכלה כולה נשאל עליה אי בשוגג מחוסר קרבן ואי במזיד מחוסר מלקות וכן בכתובות דף עז: גבי ר' יהושע בן לוי אי מתשיל אשבועתא אלא ודאי כל שבועות יש להן התרה מן התורה אלא שהחמירו בימי הגאונים ואמרו שלא להתיר שבועות ומתוך כך היו העולם נמנעין מלישבע ובעברי באלו הארצות וראיתי שהיו פרוצים בנדרים ובשבועות ורגילין הרבה לידור ולישבע ופריצי טפי שאם לא יתירו להם לא יבואו עוד לבקש התרה אלא יעברו במזיד כי נשבעין על דבר שאי אפשר להם לקיים אמרתי להתיר להם נדרים ושבועות:
+מתני' מצודת חיה ועוף ודגים שעשאן מערב יום טוב לא יטול מהן ביום טוב אלא אם כן ידוע שניצודו בערב יום טוב. ומעשה בנכרי אחד שהביא דגים לר"ג ואמר מותרים הן אלא שאין רצוני לקבל הימנו:
+
+
+###### Rosh on Beitzah 3:2:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:2:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:2:2)
+
+
+גמ' אמר רב יוסף אמר רב יהודה אמר שמואל אין הלכה כר"ג ואיכא דמתני לה אהא דתניא ספק מוכן ר"ג מתיר ורבי יהושע אוסר. אמר רב יהודה אמר שמואל הלכה כרבי יהושע. אמר רב פפא נכרי שהביא דורון לישראל אם יש מאותו המין במחובר אסירין לערב בכדי שיעשו. ואפילו ר"ש מודה במוקצה כי האי דכיון דלא לקטינהו מאתמול () כגרוגרות וצימוקין דמו. ומה שצריך להמתין לערב בכדי שיעשו פרש"י שלא יהנה ממלאכת יום טוב. ולערב ראשון אע"פ שהוא יום טוב מותר ממה נפשך אם חול הוא הרי המתין בכדי שיעשו. ואם קדש הוא הרי נלקט בחול. והביא ראיה מביצה שנולדה בזה מותרת בזה (לעיל ביצה דף ד:) ומההוא טביא דאיתציד בי ריש גלותא ביום טוב ראשון ופסק בפ' בכל מערבין (עירובין דף לט:) דאכלוהו ביום טוב שני ומדאמר רבא לעיל (ביצה דף יז.) מניח אדם עירובי תבשילין מיום טוב לחבירו ומתנה. ועוד הביא ראיה דעיקר מילתיה דרב פפא דאמר בכדי שיעשו ביו"ט ראשון קאמר. מהא דאמר בפרק בכל מערבין (עירובין דף מ.) הנהו בני גינאה דגזו להו נכרים אסא ביום טוב שני שרי להו רבינא לאורוחי לאלתר. אלמא קסבר כי בעינן בכדי שיעשו היינו ביו"ט ראשון משום דבקיאינן בקיבועא דירחא וראשון עיקר. והא דעבדינן תרי יומי משום דשלחו משם הזהרו במנהג אבותינו. וכיון דקיל יו"ט שני לא בעינן בכדי שיעשו וכן פסקו רבינו גרשום מאור הגולה ורבי יעקב בר יקר ורבינו קלונימוס והרמב"ם והראב"ד. והקשה ר"ת לפירוש רש"י דפירש משום שלא יהנה ממלאכת יום טוב מהא דתנן (חולין דף טו.) המבשל בשבת בשוגג יאכל ואמאי והא נהנה ממלאכת שבת הוא ואפילו הכי שרי וכ"ש כשהעובד כוכבים עושה המלאכה מעצמו. וכ"ת מבשל שאני דחזי לכוס והיה ראוי ליהנות ממנו בלא מלאכת שבת. הא אמר בפ"ק דחולין (דף טו:) השוחט בשבת בשוגג יאכל היכא דהוה חולה והבריא דלא איתקצאי בין השמשות. וגם איסור שבת ליכא בשוגג לר' מאיר ואף ר"י דאסר מבשל בשבת מפרש טעמא בפרק הניזקין (גיטין דף נג:) משום דקניס שוגג אטו מזיד ולא משום שמא יהנה ממלאכת שבת כשהוא שוגג וכ"ש אם עשה העובד כוכבים מעצמו ויש ליישב פירש רש"י דיותר החמירו בעובד כוכבים שעשה לצורך ישראל ממה שעשה ישראל בשוגג. דמילתא דלא שכיחא לא גזרו. ורבינו תם פירש דטעם שצריך להמתין לערב בכדי שיעשו משום גזירה שמא יאמר לנכרי להביאו לו ביום טוב כדי שיאכל לערב מיד ולהאי טעמא צריך להמתין עד ערב שני בכדי שיעשו דחיישינן שמא יאמר לנכרי להביא ביום ראשון כדי שיאכל ביום טוב שני. והאי טעמא לא שייך אלא בנכרי שעושה בשביל ישראל אבל אם עשה בשביל עצמו מותר לערב מיד. כדמוכח בפרק שואל (שבת דף קנא.) גבי מרחץ דאם רוב נכרים בעיר למוצאי שבת רוחץ בה מיד דאפילו ביום השבת מותר ליהנות ממה שעושה הנכרי לעצמו כדתנן (שבת דף קכב.) מילא מים לבהמתו משקה אחריו ישראל הדליק את הנר משתמש ישראל לאורו וכן אם עשה כבש לעצמו או בדבר הניצוד מאליו לא שייכא הך גזירה. הלכך מההוא טביא אין ראיה שניצוד מאליו. ומה שהביא ראיה מבני גינאה דלא אמר בכדי שיעשו אלא ביום טוב ראשון אינה ראיה דדלמא רבינא לית ליה בכדי שיעשו לא ביו"ט ראשון ולא ביו"ט שני. וה"ה לדידיה אי גזו להו ביו"ט ראשון הוי שרי להו לאלתר. ומה שהוצרך הגמרא להזכיר שהמעשה ביו"ט שני הוה ולא נקט יו"ט סתם. הא קמ"ל דאפילו ביו"ט שני היה רוצה רב תחליפא לאסור לפי שאינם בני תורה. ולפירוש רבינו תם היה צריך להמתין בכדי שילך הנכרי למקום שצד הנכרי הצבי והדגים ותלש הפירות ויחזור לכאן. דאי לא תימא הכי אלא בכדי תלושה וצידה בלבד אכתי איכא למיחש שמא יאמר לנכרי ביום טוב כדי שיאכל בלילה אחר שעה מועטת ושמא יש לומר שלא החמירו כולי האי ויראה שימתין עד שעה שיוכל להביא מאותו המין הנמצא בסמוך לעיר ולא נחמיר כולי האי בכדי שיבא מן המקום שהביאן הנכרי. וגם בעל ההלכות כתב כר"ת. ושני ימים טובים שחלו ביום חמישי וששי והובא ביום ראשון כתב בעל העיטור שאסור עד מוצאי שבת בכדי שיעשו שלא יאמר לנכרי להביא לצורך שבת. וה"ר יחיאל מפרי"ש התירו בשבת שאין להחמיר כולי האי וכן מסתבר. ולפי' רש"י אסור לכל ישראל בכדי שיעשו שלא יהנה ממלאכת יו"ט אבל לפי' ר"ת שפירש משום שמא יאמר לנכרי להביא ביו"ט שיאכל לערב מיד מסתבר שמותר לישראל אחר מיד ולא חיישינן שיאמר לנכרי להביא בשביל אחר דאין אדם חוטא ולא לו. והא דלא קאמר ומותר לישראל אחר מיד כדקאמר גבי בא מחוץ לתחום. כיון דבו ביום אסור לכל בשביל שעה מועטת דבכדי שיעשו לא חש להאריך. ולפי' ר"ת מבשל בשבת א"צ להמתין לערב בכדי שיעשו דהכא ליכא למיגזר מידי. ואם אין באותו המין במחובר. בתוך התחום מותר חוץ לתחום אסור וא"צ להמתין לערב בכדי שיעשו. דלא החמירו חכמים אלא בדבר שנעשה בו איסורא דאורייתא ואין לחוש שמא הביאו הנכרי דרך רשות הרבים סרטיא ופלטיא דלא שכיחי האידנא רה"ר דששים ריבוא בוקעין בו. והא דתנן בפ' (מי שהחשיך) שואל (דף קנא.) נכרי שהביא חלילין לא יספוד בהן ישראל במוצאי שבת עד כדי שיבאו ממקום קרוב. שאני מלתא דמת דאוושא טפי והכל יודעין שבשביל המת הביאו ואחמור טפי כדתנן התם אם עשה נכרי קבר בשבת בשביל ישראל לא יקבר בו עולמית ולא שרי בכדי שיעשו. והרב אלפס ז"ל כתב בתשובה דאף בבא מחוץ לתחום צריך להמתין בכדי שיעשו. וכן כתב בספר התרומות ובס' המצות דאין לסמוך על מה שחילק ר"י במת. ומסתבר כדברי ר"י כיון שמצינו בקבר שנעשה בשביל ישראל דאסור עולמית ובשאר דברים שעושה בשביל ישראל כגון מינו במחובר מותר לערב בכדי שיעשו גם במובא מחוץ לתחום יש לחלק. וכן מוכח מדלא קאמר חוץ לתחום אסורין לערב בכדי שיעשו. ולא מיסתבר למימר דאאיסור דלעיל קאי דא"כ לימא רב פפא בכדי שיעשו בסוף דבריו והיה קאי אתרוייהו אלא ודאי מדהזכיר בכדי שיעשו אמינו במחובר מכלל דאינו מינו במחובר שרי לערב לאלתר. ודבר שאינו מינו במחובר שהובא לישראל ביו"ט ראשון של ר"ה כתב הר"ז הלוי ז"ל שנשאל לפני חכמי לוני"ל ז"ל והשיבו שמותר ביום טוב שני מפני שאין עליו שום איסור הכנה ולא איסור התלוי בקדושה שנאמר קדושתא אריכתא היא אלא כעין קנסא הוא שמא יאמר לו להביא ודיו שקנסו אותו בראשון וכן יו"ט ראשון ושבת. ומזה יש ללמוד דכ"ש דלא בעינן בכדי שיעשו והבא בשביל ישראל זה() מחוץ לתחום מותר לישראל אחר. והא דאמר אם יש מאותו המין במחובר אסור לא מיבעי באכילה דאסור אלא אפילו לטלטל נמי אסור דלא חזי לאכילה וכמוקצה דמי. אבל הבא מחוץ לתחום () אף על גב דאסור באכילה מותר בטלטול כיון דמותר לישראל אחר. גרסי' בפרק בכל מערבין (עירובין דף לט:) ההוא בר טביא דאיתצוד ביו"ט ראשון ואישתחיט ביו"ט שני רב נחמן ורב חסדא אכול ורב ששת לא אכיל דסבר קדושה אחת הן וקי"ל כרב נחמן וכרב חסדא. ורב ששת נמי הדר ביה. ואמר נמי התם (דף מ.) ההוא ליפתא דאתא למחוזא חזינהו רבא דכמישי אמר האי ודאי מאתמול עקרוה מאי אמרת מחוץ לתחום אתא הבא בשביל זה מותר לישראל אחר וכ"ש דאדעתא דנכרים אתא שרא להו למיזבן מינייהו כיון דחזי דקמפשו ומייתו אסר להו. (שם) הנהו בני גינאה דגזו להו נכרים אסא ביום טוב שני שרא להו רבינא לאורוחי לאלתר אתו שיילוה לרבא () אמר להו בעינן בכדי שיעשו:
 
 
 
 ### Halakhah 3
 
-###### Rosh on Nedarim 3:3:1
+###### Rosh on Beitzah 3:3:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:3:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:3:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:3:1)
 
 
-היתר נדרים בג' הדיוטות ואם היה מומחה אפילו ביחיד לקמן (נדרים עח.) ב"ב קכ. גרסי' בפ' כל פסולי המוקדשין (בכורות דף לו:) א"ר חייא בר אבא אמר רב עמרם שלשה מתירין את הנדר במקום שאין מומחה לאפוקי מדרבי יהודה דתניא רבי אומר הפרת נדרים בשלשה רבי יהודה אומר אחד מהם חכם במקום שאין מומחה כגון מאן רב נחמן אמר כגון אנא ר' יהודה אומר אחד מהם חכם מכלל דאינך כל דהו א"ר חנינא דמסברי להו וסברי ושמעינן מינה דבמקום שאין מומחה כגון רב נחמן דגמיר וסביר אפי' תלתא דלא גמירי ולא סברי שרו נדרא והוא דמסברו להו וסברו ומיהו במקום מומחה נמי כי שרו הדיוטות אישתרי ליה נדרא דלא אמרו אלא משום כבודו של מומחה והאידנא אין מומחה שיתיר נדר ביחיד. ירושלמי חגיגה פ"א ה"ח שלשה שהן יודעין לפתוח מתירין כזקן: דביתהו דאביי הוה לה ברתא הוא אמר לקריבי והיא אמרה לקריבה אמר לה תיתסר הנאתי עלך אי עברת על דעתאי ומינסבת לה לקריבך אזלת ואינסיבתא לקריבה אתא לקמיה דרב יוסף אמר ליה אילו היית ידע דעברה על דעתך ומינסבא לה מי אדרת א"ל לא ושרייה מי שרי הכין כלומר לפתוח פתח מגוף הנדר אין דתניא מעשה באדם אחד שהדיר את אשתו מלעלות לרגל ועברה על דעתו ועלתה לרגל ובא לפני ר' יוסי ואמר לו אילו היית יודע שעוברת על דעתך ועולה לרגל מי אדרתה א"ל לאו והתירו ר' יוסי:
+אמר רבה בר רב הונא אמר רב הסוכר אמת המים מערב יום טוב ולמחר השכים ומצא בה דגים מותרין דהא כבר ניצודו מערב יו"ט והוו להו מוכנין וחיה שקיננה בפרדס כגון איל וצבי וכיוצא בו וילדו עפרים ועדיין הן קטנים ואין צריכין צידה אין צריכין זימון ומותרין ביום טוב. ודוקא בפרדס הסמוך לעיר דדעתיה עילויה אבל בפרדס שאינו סמוך לעיר צריכין זימון וה"מ בדידהו אבל באימייהו כיון דבעי צידה לא מהני להו זימון:
 
 
 
 ### Halakhah 4
 
-###### Rosh on Nedarim 3:4:1
+###### Rosh on Beitzah 3:4:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:4:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:4:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:4:1)
 
 
-מתני' רבי אליעזר בן יעקב אומר אף הרוצה להדיר חבירו שיאכל אצלו אומר כל נדר שאני עתיד לידור הרי הוא בטל ובלבד שיהא זכור בשעת הנדר: גמ' מאי קאמר כיון דאמר כל נדר שאני עתיד לידור הרי הוא בטל לא שמע ליה ולא אתי בהדיה וא"ת מאי קשיא ליה לימא שביטל בלחש כדי שלא ישמע חבירו ופי' הר"ר אליעזר ממי"ץ דאם ביטל בחשאי אין ביטולו ביטול כיון דנדר בסתם אע"פ שחשב בלבו שנדר על דעת תנאו הוו דברים בלב ולא מוכיחים ולא הוו דברים אבל אם ביטל בפרהסיא הוו דברים שבלב דמוכיחין ומועלת מחשבתו לבעל הנדר הלכך פריך הש"ס לא שמע ליה ולא אכיל בהדיה הכי קתני הרוצה שיאכל חבירו אצלו ומסרב ומדירו נדרי זירוזין הוו:
+מתני' בהמה מסוכנת לא ישחוט אלא א"כ יודע שיכול לאכול ממנה כזית צלי מבעוד יום. ר"ע אומר אפילו כזית חי מבית שחיטתה. שחטה בשדה לא יביאנה במוט ובמוטה אבל מביאה בידו איברים איברים:
+
+
+###### Rosh on Beitzah 3:4:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:4:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:4:2)
+
+
+גמ' ש"מ דהפשט וניתוח לקצבים דרך ארץ הוא ולא איסורא הוא והתירו לאכול כזית מבית טביחתה בלא בדיקה משום הפסד ממונו וכ"ש שאם הוציאו הריאה בלא בדיקה שאין להפסיד הבהמה וסמכינן ארובה וכשירה:
 
 
 
 ### Halakhah 5
 
-###### Rosh on Nedarim 3:5:1
+###### Rosh on Beitzah 3:5:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:5:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:5:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:5:1)
 
 
-והרוצה שלא יתקיימו נדריו כל השנה יעמוד בראש השנה ויאמר כל נדר שאני עתיד לדור כל השנה כולה הרי הוא בטל ובלבד שיהא זכור בשעת הנדר דבר מסוים נקט תחילת השנה וה"ה בכל עת שירצה ולכל זמן שיקבע זכור בשעת הנדר עקריה לתנאיה וקיים לנדריה אמר אביי תני ובלבד שלא יהא זכור בשעת הנדר רבא אמר לעולם כדאמרי' מעיקרא וכו' רבא לא פליג עליה דאביי במה שאמר שאם התנה ולא היה זכור התנאי בשעת הנדר שהנדר בטל אלא כדי שלא להגיה המשנה אוקמא בששכח מקצת התנאי והיה אור"ת ז"ל שעל פי הלכה זו נהגו לומר כל נדרי בליל יום הכפורים להתנות על נדרים של שנה הבאה שאם ידור האדם בכעסו ויהיה שכוח התנאי שלא יתקיימו נדריו ובשביל שביום הכיפורים מתקבצין כל העם לבית הכנסת נהגו לאומרו ביום הכפורים וגם מצינו בספר יחזקאל מ' דקרי ליום הכפורים ראש השנה. והגיה ר"ת ז"ל במחזורים מיום כיפורים זה עד יום הכפורים הבא עלינו ולא כמו שהיה כתוב בהם מיום כפורים שעבר עד יום הכיפורים הזה והיו מתכוונים להתיר הנדרים אולי עברו עליהם ולהנצל מן העונש וזה אינו מועיל כי בהיתר נדרים בעינן שלשה או יחיד מומחה ועוד דאין החכם מתיר את הנדר בלא חרטה ועוד דקי"ל כרב פפא דאמר בפ' השולח (גיטין דף לה:) דצריך לפרט את הנדר ועוד החזן שאומר כל נדרי מי יתיר נדריו. וגם י"ל דנדרנא ודאישתבענא כלומר מה שאני עתיד לידור ולשבע וגם כולהון איחרטנא בהון כלומר אי אשכח ואדור מעתה אני מתחרט עליהם ומתנה שיהו בטלין ומה שאומרים אותה שלשה פעמים שכן מצינו שכל דברי חכמים משולשין מגל זו מגל זו מגל זו קופה זו קופה קופה זו שבת זו שבת זו שבת זו מנחות דף סה. ומה שאומרים ונסלח לכל עדת בני ישראל לא שיהא צריך עתה כפרה אלא שאם ידור נדרים בזו השנה וישכח הביטול ולפעמים שאינו נזהר בנדרו ועובר עליו ואע"פ שכבר בטלו צריך הוא כפרה כדאמרינן בפ' בתרא דקדושין דף פא. זה שהיה סבור לאכול בשר חזיר ועלה בידו בשר טלה שצריך סליחה וביטול זה אינו מועיל כי אם לנדר עצמו ושבועה שישבע מעצמו אבל נדר שחבירו מדירו ושבועה שחבירו משביעו או ב"ד או הקהל איי מועיל להם ביטול מיהו נראה כמנהג הקדמונים דלשון כל נדרי מוכיח שנתקן על הנדרים שעברו עליהם בשנה שעברה ומתירין אותן כדי להנצל מן העונש לכך אומר אותה ג"פ וגם אומר ונסלח לכל עדת בני ישראל כי צריכין כפרה אותן שעברו ומה שהקשה דבעינן חרטה אנן סהדי שכל מי שעבר על נדרו הוא מתחרט מעיקרו כדי להנצל מעונש ומה שהקשה דבעינן שלשה הדיוטות הרי כל הקהל אומרים אותו איש איש לבדו בלחש וגם החזן נמי הקהל מתירין לו והא דאמר רב פפא צריך לפרט הנדר הני מילי היכא שהנודר בא לפני החכם להתיר לו נדרו אולי נדר על דבר מצוה ולא יתיר לו החכם:
+ת"ר אין הסומא יוצא במקלו ולא הרועה בתרמילו ואין יוצאין בכסא אחד האיש ואחד האשה. ואם היו רבים צריכים לו מותר ואע"פ דלפירוש ר"י בפרק במה אשה במסכת שבת (דף סה:) דקיטע יוצא וכו' דמי שנכווצו גידי שוקיו מותר לצאת במקל בשבת. שאני התם דאינו יכול לילך כלל בלא מקל וכמנעלים דידיה דמו. אבל סומא במקל דידיה לתרוצי סוגיא עביד () ואיכא זילותא דיו"ט. א"ר אמי ובלבד שלא יכתף מאי כיתוף רב יוסף בריה דרבא אמר אלונקי שמשים כל א' ידו על כתף חבירו והכסא על זרועותיהן. איני והא רב נחמן שרא לה לילתא למיפק () באלונקי. שאני איתתא דבעיתא. מרימר ומר זוטרא הוו מכתפי להו בשבתא דרגלא באלונקי משום בעיתותא דציבורא ואמרי לה משום דוחקא דציבורא:
 
 
 
 ### Halakhah 6
 
-###### Rosh on Nedarim 3:6:1
+###### Rosh on Beitzah 3:6:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:6:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:6:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:6:1)
 
 
-נדרי זירוזין וכו'. תניא יתר על כן א"ר אליעזר בן יעקב האומר לחבירו קונם שאני נהנה לך אם אין אתה מתארח עמי ואוכל עמי פת חמה ושותה עמי כוס של חמין והלה הקפיד כנגדו אף אלו נדרי זירוזין ולא הודו לו חכמים אמר רב הונא הלכה כר' אליעזר בן יעקב: מתני' נדרי הבאי אם לא ראיתי בדרך הזה כעולי מצרים אם לא ראיתי נחש כקורת בית הבד: גמ' תנא כשם שנדרי הבאי מותרין כך שבועות הבאי מותרות כך שנויה בתוספתא ויש ספרים דגרסי שבועות הבאי אסורות בירושלמי ה"ב איכא פלוגתא דגרס התם כשם שנדרי הבאי מותרין כך שבועות הבאי מותרות והא תני שבועות הבאי אסורות ר' ירמיה בשם רבי פדת כאן במעמידן כאן בשאין מעמידן פי' כשהוא מעמיד דבריו ואומר שלא כוון להבאי אלא שראה ממש היינו דתני שבועות הבאי אסורות היכי דמי שבועות הבאי באומר יאסרו עלי פירות העולם בשבועה אם לא ראיתי וכו' כתב הרמב"ם הרמב"ן ז"ל פירי לא מיתסרו עליה דלא כוון דעתיה מעיקרא למיסרינהו עליה אלא אמר דהכי חזיא הלכך פירי לא מיתסרן עליה ומשום שבועת שוא לקי דתניא איזו היא שבועת שוא נשבע על דבר שאי אפשר לו להיות אם לא ראיתי נחש כקורת בית הבד אם לא ראיתי גמל פורח באויר ואוקמא נמי באומר יאסרו כל פירות שבעולם עלי בשבועה אם לא ראיתי וכו' תימה מאי שנא דהא דפירי שרו משום דאמרינן בלשון הבאי דבר וידוע שלא היו כעולי מצרים אלא שכן דרך העולם להפליג כשרואין דבר משונה וגדול בהפלגה מפליגין אותו ביותר גדול הלכך פירי שרו דבלשון העולם היו כעולי מצרים אם כן מילקא נמי לא לילקי כיון דבלשון העולם אין כאן שבועות שוא נהי דאסור לישבע בכי ה"ג מלקות מיהא ליכא ור"י חילק דהכא לא אמר כל פירות והתם אמר כל פירות הלכך הוי שבועת שוא דאי אפשר לו להיות בלא אכילת כל פירות כדאמר האומר שבועה שלא אישן ג' ימים הוי מכין אותו וישן לאלתר והא דמפרש התם בשבועות שוא באומר יאסרו כל פירות שבעולם עלי אם לא ראיתי הוה מצי למימר באומר שבועה שלא אוכל כל פירות אלא אשמועינן דאע"ג שלא אסרם עליו אם ראה כעולי מצרים וס"ד אמינא דקרי לעם רב עולי מצרים כדאמרי אינשי קמ"ל דלא. אמר ליה רבינא לרב אשי דלמא הדין גברא שומשמני חזא ואסיק להו שמא עולי מצרים ושפיר קא משתבע א"ל כי קא משתבע אדעתא דידן משתבע ואנן לא מסקינן דעתיה אשומשמני ולא עביד איניש דמשתבע אדעתיה דנפשיה והתניא וכן מצינו במשה כשהשביע את ישראל בערבות מואב אמר להן הוו ידעין שלא על דעתכם אני משביע אתכם אלא על דעת המקום ועל דעתי שנאמר ולא אתכם לבדכם אנכי כורת את הברית הזאת ואת האלה הזאת מאי אמר להון לאו הכי אמר להו משה דלמא דקא עבריתון מילי וקא אמריתו להון על דעתיה לאפוקי מאי לאו לאפוקי דאי אסיקו לשמא דעבודת כוכבים אלהים לא עבודת כוכבים איקרי אלהים דכתיב ובכל אלהי מצרים ואסיקנא ולימא עבודת כוכבים ותורה כולה א"נ שש מאות ושלש עשרה מצות אלא מלתא דלא טריחא נקט ובשבועות דף כט. מסיק וליטעמיך לימא להו על דעתי על דעת המקום ל"ל אלא כי היכי דלא תיהוי התרה לשבועתייהו:
+מתני' בכור שנפל לבור רבי יהודה אומר ירד מומחה ויראה אם יש בו מום יעלה וישחוט ואם לאו לא ישחוט ור"ש אומר כל שאין מומו ניכר מערב יו"ט אין זה מן המוכן:
+
+
+###### Rosh on Beitzah 3:6:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:6:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:6:2)
+
+
+גמ' במאי קמיפלגי ברואין מומין ביום טוב קמיפלגי. ר"י סבר רואין מומין ביום טוב ור"ש סבר אין רואין מומין ביו"ט ואע"ג דקי"ל (עירובין דף מו:) ר' יהודה ור' שמעון הלכה כרבי יהודה בהא קי"ל כר"ש דאמרינן אמי וורדנאה חזי בוכרא דבי נשיאה הוה סבר דלא למיחזי ביומא טבא אתו אמרו ליה לרבי אמי אמר להו שפיר עבד דלא חזי. איני והא רבי אמי גופיה הוה חזי. רבי אמי מאתמול הוא דחזי וביומא טבא שיולי הוה משייל היכי הוה עובדא. כי ההוא גברא דאייתי בוכרא לקמיה דרבא אפניא דמעלי יומא טבא הוה יתיב רבא וקא חייף רישיה. דלי עיניה וחזייה למומיה. א"ל זיל האידנא ותא למחר. אתא למחר א"ל אימא לי גופא דעובדא היכי הוה א"ל הוה מנחן שערי בהך גיסא דהוצא. בהדיה דעייל רישיה פרטיה הוצא לשפתיה. א"ל ודלמא אנת גרמת ליה. א"ל לא. ומנא תימרא דגרמא אסור דתניא כל מום לא יהיה בו אין לי אלא שלא יהיה בו מום בידים. מניין שלא יגרום לו על ידי אחרים שלא יביא בצק או דבילה ויניח לו לגדי על גבי אזנו כדי שיבא הכלב ויטלנו. תלמוד לומר כל מום לא יהיה בו. אמר מום ואמר כל מום. ואם עבר החכם וראה מום ביום טוב אסיר לשוחטו ביום טוב. אבל אם נולד הוא ומומו עמו ביום טוב וראהו החכם מותר:
 
 
 
 ### Halakhah 7
 
-###### Rosh on Nedarim 3:7:1
+###### Rosh on Beitzah 3:7:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:7:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:7:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:7:1)
 
 
-מתני' נדרי שגגות אמר קונם אם אכלתי אם שתיתי ונזכר שאכל ושתה שאיני אוכל ושאיני שותה ושכח ואכל ושתה קונם אשתי נהנית לי שגנבה את כיסי ושהכת' את בני ונודע שלא גנבה ושלא הכתה:
+בעי מיניה הלל מרבא יש מוקצה לחצי שבת או אין מוקצה לחצי שבת. ומסיק דגמרו בידי אדם כגון קדירות בין השמשות לא מיבעיא ליה דודאי אין מוקצה. כי קמיבעיא ליה גמרו בידי שמים כגון גרוגרות שנתייבשו מע"ש וירדו עליהם גשמים ונתלחלחו ואח"כ זרחה עליהם החמה ונתייבשו ודוקא במידי דאכילה קא מיבעי ליה חבל במילי דטלטול פשיטא דאין מוקצה לחצי שבת. מההוא דתנן (שבת דף קכח:) כופין את הסל לפני האפרוחים כדי שיעלו וירדו. ותניא בפרק כירה (שבת דף מג.) מותר לטלטלו כשאינן עליו. והוא שלא היו עליו כל בין השמשות. ועוד דקאמר התם (דף מד^) אמר רב מטה שיש עליה מעות אסור לטלטלה אין עליה מעות מותר לטלטלה. והוא שלא היו עליה כל בין השמשות. ואיכא תרי לישני. בלישנא קמא א"ל יש מוקצה לחצי שבת ובלישנא בתרא א"ל אין מוקצה לחצי שבת: ומיסתבר כלישנא בתרא דבשל סופרים הלך אחר המיקל ולכך לא הביאה ה"ר אלפס:
 
 
 
 ### Halakhah 8
 
-###### Rosh on Nedarim 3:8:1
+###### Rosh on Beitzah 3:8:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:8:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:8:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:8:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:8:1)
 
 
-ראה אותן אוכלין תאנים ואמר הרי הן עליכם קרבן ונמצאו אביו ואמו ואחיו והיו עמהם אחרים ב"ש אומרים הן מותרין ומה שעמהם אסורין וב"ה אומרים אלו ואלו מותרין: גמ' תנא כשם שנדרי שגגות מותרות כך שבועות שגגות מותרות היכי דמי שבועות שגגות כגון רב כהנא ורב אסי הדין אמר שבועה הכי אמר רב והדין אמר שבועה דהכי אמר רב וכל חד וחד אדעתיה שפיר קא משתבע ואי תלינהו לפירי בהדין שבועה לא מיתסרי. אמר רבה הכל מודים באומר אילו הייתי יודע שאבא ביניכם הייתי אומר כולכם אסורין חוץ מאבא דכולי עלמא לא פליגי דכולהון אסורין ואבא מותר לא נחלקו אלא באומר אילו הייתי יודע שאבא ביניכם הייתי אומר פלוני ופלוני אסורין ואבא מותר ורבא אומר הכל מודים באומר אילו הייתי יודע שאבא ביניכם הייתי אומר פלוני ופלוני אסורין ואבא מותר דכולן מותרין לא נחלקו אלא באומר אילו הייתי יודע שאבא ביניכם הייתי אומר כולכם אסורין חוץ מאבא והלכתא כר"ע וכב"ה דמתני' לרבא בכל עניין אמרינן נדר שהותר מקצתו הותר כולו אליבא דר"ע ולרבה דוקא בהחליף דבריו ואיכא לספוקי אם הלכה כרבא שהוא בתראה או שמא לגבי רבה רבו לית הלכתא כוותיה ועבדינן לחומרא וצריך עיון לרבה אדם שנדר משני דברים בשר ויין שלא היו לפניו והזכיר שניהן בין בשעת הנדר בין כשבא לפני החכם ומצא חרטה על אחד מהם מי אמרי' הכא מודה דהותר כולו כיון דלא שייך כאן החלפה דדוקא במידי דשייך כולכם וגם זה וזה בהא קאמר רבה דבעי החלפה או דלמא לא אמרי' הותר כולו אלא היכא שמחליף ואין חילוק והרמב"ם ז"ל כתב דלא אמרינן נדר שהותר מקצתו הותר כולו אלא גבי נדרי שגגות דמתני' כב"ה וגבי הא דתנן לקמן (נדרים דף סו.) פותחין בשבתות ובימים טובים עד שבא ר' עקיבא ולימד נדר שהותר מקצתו הותר כולו וכל דדמי להו דפתיח להו פתחא דכל נדרי דמשתרו בהכי דמו לנדרי טעות בהכי כיון דאמר אילו הייתי יודע וכו' אבל נדר שהותר מכללו בחרטה הא דמצא ליה חרטה מותר ואידך עומד באיסורא:
+מתני' בהמה שמתה לא יזיזנה ממקומה מעשה ובאו ושאלו את רבי טרפון עליה ועל החלה שנטמאה ונכנס לבית המדרש ושאל ואמרו לו לא יזיזום ממקומם:
+
+
+###### Rosh on Beitzah 3:8:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:8:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:8:2)
+
+
+גמ' תרגמה זעירי בבהמת קדשים והיתה מסוכנת מערב יום טוב. וטעמא דבהמת קדשים דאין מאכילין אותה לכלבים הא דחולין שרי לטלטלה. כיון דמסוכנת היא מערב יום טוב דעתיה עילויה מאתמול להאכילה לכלבים הלכך שרי לטלטלה לד"ה:
 
 
 
 ### Halakhah 9
 
-###### Rosh on Nedarim 3:9:1
+###### Rosh on Beitzah 3:9:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:9:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:9:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:9:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:9:1)
 
 
-מתני' נדרי אונסין הדירו חבירו שיאכל אצלו וחלה הוא או שחלה בנו או שעכבו נהר הרי אלו נדרי אונסין מתני' לעיל (נדרים דף כד.) בדאדריה זמונא למזמינו ואמר ליה מזמנת לי ואמר אין נדר זה עליך ונדר וחלה הוא או שחלה בנו או שעכבו נהר הרי אלו נדרי אונסין הא לא חלה נדר הוי אבל אדריה מזמינא לזמונא נדרי זירוזין הוי ואע"ג דלא חלה וקי"ל כר"א בן יעקב שם. גמ' ההוא דאתפיס זכוותיה לבי דינא ואמר אי לא אתינא מכאן ועד תלתין יומין ליבטלו הנך זכוותיה איתניס ולא אתא אמר רב הונא בטלין זכוותיה א"ל רבא והא אונסא כתיב בדאורייתא ולנערה לא תעשה דבר וכי תימא קטלא שאני והתנן נדרי אונסין הדירו חבירו שיאכל אצלו וחלה הוא או שחלה בנו הרי אלו נדרי אונסין ולרבא מאי שנא מההוא דיהיב גיטא לדביתהו ואמר אי לא אתינא מכאן ועד תלתין יומין ליהוי גיטא אתא ופסקיה מעברא ואמר חזו דאתאי חזו דאתאי ואמר שמואל לא שמיה מתיא והא מינס אניס שאני מעברא דאונסא דשכיח הוא והוה ליה לאיתנויי מעיקרא ומדלא אתני איהו הוא דאפסיד אנפשיה אבל עכבו נהר דמתני' היינו שגדל הנהר ממי גשמים והפשרת שלגים דאונסא דלא שכיח הוא ולא איבעיא ליה לאסוקי אדעתא ולרב הונא מכדי אסמכתא היא ואסמכתא לא קניא שאני הכא דמיתפס זכוותיה והא תנן מי שפרע מקצת חובו והשליש את שטרו ואמר אם לא אתן לו מכאן ועד שלשים יום תן לו שטרו והגיע זמן ולא נתן ר' יוסי אומר יתן ר' יהודה אומר לא יתן ואמר רב נחמן אמר רבה בר אבוה אמר רב אין הלכה כר' יוסי דאמר אסמכתא קניא שאני הכא דאמר ליבטלו זכוותיה:
+אין נמנין על הבהמה בתחילה ביום טוב אבל נמנין עליה מערב יו"ט ושוחטין ומחלקים ביניהם. רבי יהודה אומר שוקל אדם בשר כנגד הכלי כנגד הקופיץ וחכמים אומרים אין משגיחין בכף מאזנים כל עיקר:
+
+
+###### Rosh on Beitzah 3:9:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:9:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:9:2)
+
+
+גמ' מאי אין נמנין אמר רב יהודה אמר שמואל אין פוסקין דמים על הבהמה בתחלה ביום טוב היכי עביד אמר רבא מביא שתי בהמות ומעמידן זו אצל זו ויאמר זו כזו. תניא נמי הכי לא יאמר אדם לחבירו הריני עמך בסלע הריני עמך בשתים אלא אומר לו הריני עמך למחצה לשליש ולרביע וחכמים אומרים אין משגיחין בכף מאזנים כל עיקר מאי כל עיקר. אמר רב יהודה אמר שמואל ואפילו לשומרו מן העכברים. אמר רב אידי בר אבין והוא דתליא בתריטא מפני שנראה כשוקל ביום טוב. והא רבי חייא ור"ש דהוו שקלי מנה כנגד מנה. לא קי"ל כוותיהו אלא כרבנן דאמרי אין משגיחין בכף מאזנים כל עיקר. אמר רב יהודה אמר שמואל טבח אומן אסור לשקול בשר ביד. פירש רש"י שלוקח הבשר בידו אחת והמשקל בידו אחרת ומכוין המשקל. משמע דוקא בכה"ג אסור שדומה לכף מאזנים. אבל אם יודע לכוין המשקל בידו אחת מותר. ולא נראה דא"כ הוה ליה למימר אבל שוקל בידו אחת ומניח. ואם היה טבח אומן לא ישקול בידו מפני שידו כמשקל () אבל חותך בסכין ונותן לזה ולזה. אמר רב יהודה אמר שמואל אסור לשקול בשר במים. אמר רב חייא בר אשי אסור לעשות בית יד בבשר. אמר רבינא וביד שפיר דמי אמר רב הונא מותר לעשות סימן בבשר כי הא דרבא מחתך לה אתלת קרנתא:
 
 
 
 ### Halakhah 10
 
-###### Rosh on Nedarim 3:10:1
+###### Rosh on Beitzah 3:10:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:10:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:10:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:10:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:10:1)
 
 
-והלכתא אסמכתא קניא והוא דלא אניס והוא דקני מיניה בב"ד חשוב יש מפרשים דקאי אההיא דרב הונא דאתפיס זכוותיה אבל אסמכתא דעלמא לא קניא ודייקי מדקבע ליה הש"ס הכא דאי קאי אשאר אסמכתא הוי ליה לרב אשי למיכתביה בפ' גט פשוט (בבא בתרא דף קסח.) אפלוגתא דר' יהודה ורבי יוסי אלא ודאי לא מהני ב"ד חשוב אלא בהך דהכא דהויא מחילה ולאו ראייה הוא דמשום דאיירי לעיל באניס כתביה רב אשי הכא משום דבעי למימר והוא דלא אניס ובכל אסמכתות איירי והלכתא אסמכתא קניא פירוש כל אסמכתות כמו והלכתא בכפות ב"ק דף יב. דלא מיירי תחלה בכפות ה"נ לא קאי דוקא אאסמכתא דאיירי בה ולא קניא אסמכתא אפי' בקנין ומעכשיו אלא בב"ד חשוב דהא כל קנין הוי מעכשיו דאי לא קני מעכשיו לא הוי קנין כדאמרי' לקמן בפרק השותפין (נדרים דף מח.) לכי הוי בר בריה צורבא מרבנן הדר סודרא למריה אלמא קנין סודר לא מהני אי לא קני מעכשיו ואפי' הכי בעינן ב"ד חשוב הא לאו הכי לא קני וב"ד חשוב היה אומר רבינו מאיר היינו הני דגמירי דיני דאסמכתא וידעי דלא קניא אלא מכח הפקר ב"ד: וכללא דאסמכתא כל היכא דגזים אע"ג דבידו לעשות כמו ב"מ דף קד. אם אוביר ולא איעביד אשלם אלפא זוזי הוי אסמכתא דכיון דאמר מילתא יתירתא לא כוון להקנות אלא להסמיכו על דבר אבל היכא דלא גזים ובידו לעשות כמו אם אוביר ולא איעבד אשלם במיטבא לא הוי אסמכתא והיכא דלא הוי בידו כלל כמו משחק בקוביא שאין דבר לתלות בו לומר אדעתא דהכי התנה שהיה סבור שלא יבא לידי כך ודאי גמר ומקני ולא דמי לפרוותא דזיל שפט ב"מ דף ע"ג: דהתם מצוי הרבה יין לקנות אלא שאינו בידו לגמרי שמא לא ירצו אחרים למכור לו והלכך מעיקרא לא גמר ומקני דסבור שמא אמצא הרבה יין לקנות הוי אסמכתא וערבונות של שידוכין לקנוס החוזר בו אע"ג דגזים לא הוי אסמכתא דלית כאן מלתא יתירתא כי כדאי הוא שיתחייב החוזר בו הקנס שהתנו ביניהם לדמי בשת שבייש את חבירו והוי כמו אם אוביר ולא איעביד אשלם במיטבא:
+מתני' אין משחיזין את הסכין ביום טוב אבל משיאה על גבי חברתה:
+
+
+###### Rosh on Beitzah 3:10:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:10:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:10:2)
+
+
+גמ' מאן תנא דהשחזה עצמה אסורה. אמר רב חסדא דלא כרבי יהודה. דתניא אין בין יום טוב לשבת אלא אוכל נפש בלבד. ר"י מתיר במכשירי אוכל נפש. א"ל רבא לרב חסדא דרשי' משמך הלכה כר"י א"ל יהא רעוא דכל כי הני מילי מעלייתא תדרשון משמי. אמר רב יהודה בריה דרב יוסף הוה קאימנא קמיה דרבא והוה קא מעבר סכינא אפומא דדיקולא. ואמרי ליה לחדודי קבעי מר או לעבורי שמנוניתא. א"ל לעבורי שמנוניתא. וחזיתי לדעתיה דלחדודי קא עביד. והא דלא קאמר לי ולא מידי קסבר הלכה ואין מורין כן. אמר אביי הוה קאימנא קמיה דמר והוה קמעבר סכינא אפומא דרחיא. ואמרי ליה לחדודי קבעי מר או לעבורי שמנוניתא קבעי מר אמר לי לעבורי שמנוניתא וחזיתי לדעתיה דלחדודיה קבעי וקסבר הלכה ואין מורין כן. ואמר רב יוסף סכין שעמדה מותר לחדד ביו"ט וה"מ דפסקא אגב דוחקא ודוקא אגב ריחיא או אגב דיקולא. אבל במשחזת לא. ומה שפסק ה"ר אלפס ז"ל אבל במשחזת לא היינו שאין להורות כן. אבל הלכה כר"י דאף במשחזת של אבן מותר דאמתני' דאין משחיזין את הסכין דאוקמא רב הונא במשחזת של אבן קאמר רב חסדא דלא כר' יהודה. וה"ר אלפסי ז"ל לא הביא כל הני לישני דקאמר רב יהודה אמר שמואל משום דקיימי אמתני' דאין משחיזין את הסכין דלאו הלכתא היא דקי"ל כר' יהודה ומה שהביא ה"ר אלפסי ז"ל מההוא דרבא דקא מעבר סכינא אפומא דדיקולא לא הביאה אלא להשמיענו דהלכה כר' יהודה אבל לא הביאה להשמיענו דאין מורין כן דלא מיסתבר למימר דבמשחזת של עץ אין מורין כן. דהא אפילו רבנן מתירין במשחזת של עץ אפילו לחדדה לחד לישנא דרב יהודה אמר שמואל. וכיון דבשל סופרים הוא דאזלינן בהך לישנא לקולא הלכך נראה בשל עץ אפילו לחדדה מורין. ומשיאין על גבי חבירתה אפילו לחדדה ובמשחזת של אבן להעביר השמנונית מותר רק לחדדה במשחזת של אבן אין מורין כן:
 
 
 
 ### Halakhah 11
 
-###### Rosh on Nedarim 3:11:1
+###### Rosh on Beitzah 3:11:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:11:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:11:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:11:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:11:1)
 
 
-מתני' נודרין לחרמים ולהרגין ולמוכסין שהיא של תרומה אע"פ שאינה של תרומה שהיא של בית המלך אע"פ שאינה שלהן ב"ש אומרים בכל נודרין חוץ מבשבועה וב"ה אומרים אף בשבועה ב"ש אומרים לא יפתח לו בנדר ובית הלל אומרים אף יפתח לו ב"ש אומרים במה שהוא מדירו וב"ה אומרים אף במה שאינו מדירו כיצד אמרו לו אמור קונם אשתי נהנית לי ואמר קונם אשתי ובני נהנין לי בית שמאי אומרים אשתו מותרת לו ובניו אסורין ובית הלל אומרים אלו ואלו מותרין: גמ' ולמוכסין והאמר שמואל דינא דמלכותא דינא ומי ששכר המכס מן המלך אסור לגנוב לו המכס וכההיא דפרק חזקת הבתים (בבא בתרא דף נה.) אריסא דפרסאי עד ארבעים שנין שם נד: ומלכא אמר מאן דיהב טסקא ליכול ארעא וגם כרגא דקרקפתא דאמר מלכא לא יהא בארצי אם לא יתן כך וכך והיינו טעמא דדינו דינא שארץ שלו היא ואף הדיוט שיש לו קרקע כך דינו שלא יהנה אדם מארצו אלא מדעתו ובקצבתו. אמר רב חיננא בר כהנא אמר שמואל במוכס שאין לו קצבה דבי רבי ינאי אומר במוכס העומד מאליו: שהוא של בית המלך היכי נדר אמר רב עמרם באומר יאסרו כל פירות עלי אם אינן של בית המלך כיון דאמר יאסרו אתסורי פירי דעלמא עליה באומר היום אי דאמר היום לא מקבל מיניה באומר בלבו היום ומוציא בשפתיו סתם ואע"ג דסבירא לן דברים שבלב אינן דברים לגבי אונסין אי אפשר דלא עקר ליה לנדריה ירושלמי ה"ה תני תולין בעובד כוכבים ובשר אבל לא בישראל שבעלי זרוע מצויין ליפול דלא יפול ויגלגל עליה קדמיתא:
+דרש רב חסדא ואיתימא רב יוסף אחד סכין שנפגמה ואחד שפוד שנרצם ואחד גריפת תנור באנו למחלוקת רבי יהודה ורבנן. דתניא אין בין יום טוב לשבת אלא אוכל נפש בלבד. רבי יהודה אומר אף מכשירי אוכל נפש. מ"ט דת"ק אמר קרא הוא לבדו יעשה לכם הוא ולא מכשיריו ור' יהודה אמר קרא לכם לכל צרכיכם ורבנן ההוא מבעי ליה לכם ולא לכותים לכם ולא לכלבים. ור' יהודה כתיב הוא וכתיב לכם ולא קשיא כאן במכשירין שאפשר לעשותם מערב יום טוב וכאן במכשירין שאי אפשר לעשותם מערב יום טוב:
 
 
 
 ### Halakhah 12
 
-###### Rosh on Nedarim 3:12:1
+###### Rosh on Beitzah 3:12:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:12:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:12:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:12:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:12:1)
 
 
-מתני' הנודר מיורדי הים מותר ביושבי יבשה מיושבי היבשה אסור ביורדי הים שיורדי הים בכלל יושבי יבשה לא כאלו ההולכים מעכו ליפו אלא ממי שדרכו לפרש: גמ' רב פפא ורב אחא בריה דרב איקא חד תני ארישא הנודר מיורדי הים מותר ביושבי היבשה הא ביורדי הים אסור לא כאלו ההולכים מעכו ליפו דאלו יושבי יבשה נינהו אלא במי שדרכו לפרש וחד תני לה אסיפא שיורדי הים בכלל יושבי היבשה הן לא כאלו ההולכים מעכו ליפו בלבד אלא אף מי שדרכו לפרש דסופו ליבשה סליק אבל הנודר מיורדי הים אסור בהולכין מעכו ליפו להך לישנא וכן הלכתא. ירושלמי ה"ז נדר מיורדי הים לאחר שלשים ונעשו בני יבשה בפלוגתא דר' ישמעאל ור"ע דר' ישמעאל אומר אחר הנודר ור"ע אמר אחרי האוסר וכאילו טלייתא צריכא פירוש אמר הנאת יורדי הים לאחר ל' יום עלי קונם מהו בבני אדם שהיו בשעת הנדר יורדי הים וקודם שחל הנדר נעשו יושבי היבשה וקאמר דפליגי בהו ר' ישמעאל ור"ע דלר' ישמעאל הולכין אחר שעה שהנדר חל ומותר בהן ולר"ע אחר שעת האמירה ואסור בהן ובאלין שיורדין לים לטייל שהולכין על שפתו ואינן מפליגין צריכא רבה אם ישנן בכלל יורדי הים והלכה כר"ע:
+איבעיא להו מהו להראות סכין לחכם ביו"ט רב מרי בריה דרב איקא שרי ורבנן אסרי ופירש בעל הלכות טעמא דמלתא דרבנן דלמא אזיל חוץ לתחום לאחוויי. אמר רב יהודה ת"ח רואה לעצמו ומשאילה לאחרים:
 
 
 
 ### Halakhah 13
 
-###### Rosh on Nedarim 3:13:1
+###### Rosh on Beitzah 3:13:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:13:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:13:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:13:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:13:1)
 
 
-מתני' הנודר מרואי החמה אסור אף בסומין שלא נתכוין זה אלא למי שהחמה רואה אותן מדלא קתני הנודר מן הרואין לאפוקי דגים ועוברים שאין החמה רואתן:
+אמר רב יהודה אמר שמואל שפוד שנרצף אסור לתקנו ביו"ט ואע"ג דפשיט ליה בידיה כי יכול לצלות בלא תיקון. ואמר רב יהודה אמר שמואל שפוד שצלו בו בשר אסור לטלטלו ביו"ט רב מלכיו ואיתימא רב אדא בר אהבה אמר שומטו ומניחו בקרן זוית. אמר רב חייא בר אשי אמר רב והוא שיש עליו כזית בשר רבינא אמר אע"פ שאין עליו בשר שרי מידי דהוה אקוץ ברה"ר והכי הלכתא:
 
 
 
 ### Halakhah 14
 
-###### Rosh on Nedarim 3:14:1
+###### Rosh on Beitzah 3:14:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:14:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:14:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:1)
 
 
-הנודר משחורי הראש אסור בקרחין ובבעלי השיבות ומותר בנשים ובקטנים שאין נקראים שחורי ראש אלא אנשים דזימנין דמיכסו רישיהון וזימנין מיגלי אבל נשים לעולם מיכסו וקטנים לעולם מיגלו: הנודר מן הילודים מותר בנולדין ר"מ מתיר אף בילודים: גמ' ולא מיבעיא בנולדין אלא ממאן אסר חסורי מיחסרא והכי קתני מן הילודים מותר בנולדין מן הנולדים אסור בילודים ור"מ אומר אף הנודר מן הנולדים מותר בילודים כי היכי דהנודר מן הילודים מותר בנולדים דבנדרים הלך אחר לשון בני אדם למר הוי לישנא הכי ולמר הוי לישנא הכי. וחכ"א לא נתכוון זה אלא למי שדרכו להוליד לאפוקי דגים ועופות: מתני' הנודר משובתי שבת אסור בישראל ואסור בכותיים מאוכלי השום אסור בישראל ואסור בכותיים מעולי ירושלים אסור בישראל ומותר בכותיים שאני נהנה לזרע אברהם אסור בישראל ומותר בעובד כוכבים אף בבני עשו שאני נהנה לבני נח מותר בישראל ואסור בעובדי כוכבים:
+מתני' לא יאמר אדם לחבירו שקול לי בדינר בשר אבל שוחטו הוא ומחלק ביניהם:
+
+
+###### Rosh on Beitzah 3:14:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:2)
+
+
+גמ' והיכי עביד אם אינו צריך חצי הבהמה ולא שליש ולא רביע. כי הא דבסורא אמרי תלתא ופלגא תלתא. בנרש חלקא ופלגא חלקא. במתא מחסיא אמרי רבעא ופלגא רבעא. כך היו שם החלקים שהיו הם רגילין לחלוק בו הבהמה:
+
+
+###### Rosh on Beitzah 3:14:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:3)
+
+
+מתני' אומר אדם לחנוני מלא לי כלי זה אבל לא במדה ר"י אומר אם היה כלי של מדה לא ימלאנו מעשה באבא שאול בן בטנית שהיה ממלא מדותיו בעיו"ט ונותן ללקוחות ביו"ט. אבא שאול אומר אף במועד עושה כן מפני בירורי המדות. וחכ"א אף בחול עושה כן מפני מצוי המדות:
+
+
+###### Rosh on Beitzah 3:14:4
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:4](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:14:4)
+
+
+גמ' מאי אבל לא במדה אמר רב יהודה אבל לא בכלי המיוחד למדה אבל בכלי העומד למדה ימלאנו. רבא אמר מאי אבל לא במדה שלא יזכיר לו שם מדה אבל כלי המיוחד למדה ימלאנו. ומסתבר דהלכה כרבא דהוא בתראה. וכן פסק בעל העיטור והרמב"ן ז"ל פסק כרב יהודה והרב אלפסי ז"ל לא הביא דברי רבא () כמו שכתוב בגמ':
 
 
 
 ### Halakhah 15
 
-###### Rosh on Nedarim 3:15:1
+###### Rosh on Beitzah 3:15:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:15:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:15:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:15:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:15:1)
 
 
-שאני נהנה לישראל לוקח ביותר ומוכר בפחות שישראל נהנין לי לוקח בפחות ומוכר ביותר ואין שומעין לו שאיני נהנה להן והם לי יהנה לעובדי כוכבים: גמ' שאני נהנה לישראל וכו' אוקימנא למתני' בזבינא מציעאה דאיכא הנאה לתרוייהו אבל זבינא חריפא הנאת לוקח היא ושאני נהנה לישראל מוכר שוה בשוה ולוקח ביותר שאין ישראל נהנין לי מוכר ביותר ולוקח שוה בשוה וזבינא דרמי לאפיה הנאת מוכר היא ושאני נהנה לישראל מוכר בפחות ולוקח שוה בשוה שאין ישראל נהנין לי מוכר שוה בשוה ולוקח בפחות:
+אדברי' רב חסדא לרב עוקבא ודרש לא ימדוד אדם שעורים ויתן לפני בהמתו אבל קודר הוא קב או קבים ונותן לפני בהמתו ואינו חושש. פירש רש"י קודר לשון נוקב בקב בכרי עצמו וממלאו שלא כדרך מדה וה"ר אלפסי ז"ל פירש קודר משער באומד דעתו. והנחתום מודד תבלין ונותנן לתוך הקדירה שלא יקדיח תבשילו. אמר רב ירמיה בר אבא אמר רב מודדת אשה קמח לעיסתה כדי שתטול חלה בעין יפה. ושמואל אמר אסור. והא תנא דבי שמואל מותר אמר אביי כיון דאמר שמואל אסור ותנא דבי שמואל מותר הלכה למעשה אתא לאשמועינן. פירש רש"י הבא לישאל הלכה למעשה מורים לו איסור ואי חזינא איניש דעביד לא מחינן בידיה דהלכה דמותר אבל אין מורין כן. ולפי זה מצינו לפרושי דרב דשרי לאו הלכה למעשה קאמר ולא פליגי. ויותר נרא' דרב ושמואל בהלכה למעשה פליגי והלכתא כרב באיסורי. וכן פסק בה"ג בשם ישיבת סוריא וז"ל דשדור ממתיבתא דסורא דכל רב ושמואל הלכה כרב באיסורי. וכ"ש דתנא דבי שמואל כוותיה דרב והוה ליה יחיד במקום רבים. אבל מתיבתא דפומבדיתא שדרוה לאיסור כשמואל. וטעמייהו משום דיכול למדוד מאתמול דלאו צורך קדירה דנימא שלא יפגום טעמא או שלא יקדיח התבשיל וכן פסק הרב אלפסי ז"ל והרמב"ם ובעל העיטור ז"ל. וכן זהירות הנשים שלא למדוד במדה שמודדין בה בחול אלא או פוחתות או מוסיפות. ואף למתירין היינו דוקא בימיהם שהיו נותנין אחד מכ"ד חלה וטעמא זה לא שייך האידנא ומיהו בפסח שאין לשין יותר מעשרון וגם אין לפחות משיעור חלה אפשר שדומה לנטילת חלה בעין יפה למתירים:
 
 
 
 ### Halakhah 16
 
-###### Rosh on Nedarim 3:16:1
+###### Rosh on Beitzah 3:16:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:16:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:16:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:16:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:16:1)
 
 
-תוספתא פ"ב הנודר מישראל אסור בגרים הנודר מן הגרים מותר בישראל הנודר מישראל אסור בכהנים ולוים בכהנים ולוים מותר בישראל הנודר מן הכהנים מותר בלוים מן הלוים מותר בכהנים:
+ת"ר אין שונין קמח ביום טוב ר' פפייס ורבי יהודה בן בתירא אמרו שונין ושוין שאם נפל לתוכו צרור או קיסם ששונין. דביתהו דרב יוסף הוה נהלא קימחא אגבא דמהולתא אמר לה חזי דאנא ריפתא מעליא בעינא. דביתהו דרב אשי הוה נהלא קימחא אפתורא. אמר רב אשי הא דידן ברתיה דרמי בר חמא היא ורמי בר חמא הוה שכיח קמיה דרב פפא מרי דעובדא ואי לא דחזאי בבי נשא לא הות עבדה וכל הני עובדא אשונין קאי. אבל בתחילת הרקידה אפילו ע"י שינוי אסור. ומה שהביא הרב אלפסי הני תרי עובדי אף על גב דלכאורה משמע דפליגי אהדדי רב יוסף לא בעי שינוי ורב אשי בעי שינוי. ומסתמא הלכה כרב אשי ולא היה לו להביא עובדא דרב יוסף. אומר אני דסבירא דל"פ אהדדי דשינוי אגבא דמהולתא לא בעיא לפי שאינו נרקד יפה והיינו דקאמר לה רב יוסף ריפתא מעליא בעינא ובגבא דמהולתא אין הפת יפה אבל שינוי דאפתורא בעי () ודלא כהרמב"ם ז"ל שדימה שניהם יחד שכתב (בפ"ג מהל' יו"ט הל' יד) ואם שינה מותר כגון שרקד מאחורי הנפה או שנרקד על גבי השולחן:
 
 
 
 ### Halakhah 17
 
-###### Rosh on Nedarim 3:17:1
+###### Rosh on Beitzah 3:17:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:17:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/3:17:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:17:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:17:1)
 
 
-תניא ב"ב דף ח המודר הנאה מבני העיר כל ששהה שם שנים עשר חדש אסור ליהנות ממנו מיושבי העיר עד ל' יום מותר ליהנות ממנו מכאן ואילך אסור הנודר הנאה מבנים מותר בבני בנים: מתני' קונם שאני נהנה לערלים מותר בערלי ישראל ואסור במולי עובדי כוכבים שאני נהנה למולים אסור בערלי ישראל ומותר במולי עובדי כוכבים שאין הערלה קרויים אלא על שם שאר העובדי כוכבים שנאמר כי כל הגוים וגו':
+מתני' אומר אדם לחנוני תן לי ביצים ואגוזים במנין שכן דרך בעל הבית להיות מונה בתוך ביתו:
+
+
+###### Rosh on Beitzah 3:17:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:17:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/3:17:2)
+
+
+גמ' ת"ר הולך אדם אצל רועה הרגיל אצלו ואומר לו תן לי גדי אחד או טלה אחד. אצל טבח הרגיל אצלו ואומר לו תן לי כתף אחד או ירך אחד. אצל פטם הרגיל אצלו ואומר תן לי תור אחד או גוזל אחד. אצל נחתום הרגיל אצלו ואומר לו תן לי ככר אחד גלוסקא אחת. אצל חנוני הרגיל אצלו ואומר תן לי עשרים ביצים חמשה אגוזים עשרה אפרסקין חמשה רמונין ואתרוג אחד. ובלבד שלא יזכיר לו סכום מדה. ר"ש בן אלעזר אומר שלא יזכיר לו סכום מקח. זו היא גירסת רש"י ופירוש סכום מדה קב או קבים סכום מקח דמים. ור"ח גורס סכום מנין במילתיה דת"ק והכי איתא בתוספתא ופי' בה"ג שלא יאמר נטלת כך וכך אגוזים טול עדיין כך וכך כדי שיהיה לך ק' או מאתים ור"ש בן אלעזר מתיר אף ע"פ שמזכיר סכום מנין מאחר שאינו מזכיר סכום מקח שלא אמר לו טול כך וכך להשלים דינר. וה"ר אלפסי ז"ל גריס במילתיה דת"ק מקח ובמלתיה דרבי שמעון מנין () ולכך יש ליזהר בשניהם וכן כתב הרמב"ם ז"ל (בפ"ד מהל' יו"ט הל' כ"ד) שלא יזכיר שם דמים ולא סכום מנין. כתב בה"ג ה"מ חנוני ישראל אבל חנוני נכרי במאי דאיתי' במחובר אי נמי קימחא דאיכא למימר נטחן ביו"ט או בא מחוץ לתחום. א"נ ביצים דאיכא למימר דאיתילדן ביו"ט אסור למישקל מיניה. כדגרסי' (בפירקין דף כד:) נכרי שהביא דורון לישראל אם יש מאותו המין במחובר לקרקע אסור וה"ה כל דבר שנעשה בו איסור מלאכה האסורה לישראל. ולא היה לו להזכיר מחוץ לתחום דהא ודאי שרי. כדאיתא בפרק בכל מערבין (עירובין דף מ.) גבי ליפתא דאתא למחוזא ובפרק מי שהוציאוהו (עירובין דף מז:) הנהו דיכרי דאתו למברכתא. וכן קמח שנטחן ביו"ט מאי איסורא איכא כיון דרובא נכרים אדעתא דרובא טחני לה כדאמר (שבת קכב.) בנר הדולק במסיבה ומשום מוקצה ליכא למיסר דחטין חזי לכוס בין השמשות או לעשות מהן קליות ודייסא אבל בשבת אין להתיר פת הניקח בשבת שמא היה בין השמשות קמח או עיסה דלא חזו לכוס. וכן אסר ר"ת להריב"ם לחם של נכרים שנאפה בשבת. ובספר התרומות כתב פנים לאיסור ולהיתר ולי נראה דאפילו אם הוה קמח או עיסה בין השמשות לא הוי מוקצה () דכיון דהוי ביד נכרי הוי גמרו בידי אדם והאפיה אינה נאסרת דבשביל רוב נכרים היא:
 
 
 
@@ -460,122 +3368,270 @@ Version (He): Vilna Edition (Segments: 104, License: Public Domain)
 
 ### Halakhah 1
 
-###### Rosh on Nedarim 4:1:1
+###### Rosh on Beitzah 4:1:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:1:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:1:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:1:1)
 
 
-אין בין המודר הנייה מחבירו למודר הימנו מאכל אלא דריסת הרגל וכלי' שאין עושין בהן אוכל נפש המודר מאכל מחבירו לא ישאילנו נפה וכברה ורחים ותנור אבל משאילו חלוק וטלית ונזמים וטבעות וכל דבר שאין עושין בו אוכל נפש מקום שמשכירין כיוצא בו אסור: גמ' אלא דריסת הרגל מאן תנא אמר רב אדא בר אהבה ר"א היא דתניא ר"א אומר אפילו ויתור אסור במודר הנאה ואסור בכלים אע"פ שאין משכירין כיוצא בהן וכיון דסתם לן תנא כר"א הלכתא כוותיה דקיימא לן הלכה כסתם משנה ועוד דסוגיא דלקמן בשותפין שנדרו כוותיה והאי דריסת הרגל דמתניתין אומר ר"ת דמיירי אף בבקעה בימות החמה דלא קפדי אינשי משום דקשיא ליה דהכא משמע דלרבנן לא קפדי אינשי אדריסת הרגל ולקמן (נדרים דף מה:) תנן השותפין שנדרו הנאה זה מזה אסורין ליכנס לחצר ואף ר"א לא שרי אלא מטעם ברירה דכל אחד נכנס בשלו אבל לחצר של אחר אסור לכולי עלמא ותירץ דהכא איירי בבקעה בימות החמה וא"ת ולוקמא בחצר או בבקעה בימות הגשמים ואפי' כרבנן וי"ל דא"כ אף במודר ממנו מאכל אסור משום דכיוצא בו משכירין והאי דמיבעיא לן לקמן בסוס לרכוב עליו מיירי בשאין משכירין כיוצא בו כגון אוהבים שמשאילין בהמתן זה לזה בחנם וכן טבעת לראות בו על כרחין מיירי דאין משכירין כיוצא בו דאי משכירין כיוצא בו אפילו בלא לראות תנן במתניתין דאסורים: לא ישאילנו נפה וכו' והא מן מאכל נדר ומסיק רבה באומר הנאה המביאה לידי מאכל עלי אמר רב פפא שק להביא לו בו פירות וחמור להביא עליו פירות ואפילו צנא בעלמא הנאה המביאה לידי מאכל הוא בעי רב פפא סוס לרכוב עליו וטבעת לראות בה מהו מיפסק ומיזל בארעיה מהו כולהו לילך לבית המשתה מיבעיא ולא איפשיטא: ירושלמי ה"א הניית מאכל מהו תני אבל משאילו קרדום סברת מימר בקרדום של ביקוע תיפתר בקרדום של ניכוש ולית שמיע מינה כלום:
+המביא כדי יין וכדי שמן ממקום למקום לא יביאם בסל ובקופה אבל מביא הוא לפניו על כתיפו. וכן המוליך את התבן לא יפשיל את הקופה לאחריו אבל מביאה בידו:
+
+
+###### Rosh on Beitzah 4:1:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:1:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:1:2)
+
+
+גמ' תנא אם אי אפשר לשנות מותר. אתקין רבא במחוזא דדרו בדוחקא לידרו בדגלא דדרו בדגלא () לידרו באיגרא. דדרו באיגרא לידרו אכתיפא. דדרו אכתיפא ניפרוס סודרא עליה. ואם אי אפשר לשנויי שרי. דאמר מר אם אי אפשר לו לשנות מותר:
 
 
 
 ### Halakhah 2
 
-###### Rosh on Nedarim 4:2:1
+###### Rosh on Beitzah 4:2:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:2:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:2:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:2:1)
 
 
-מתני' המודר הנאה מחבירו שוקל לו את שקלו ופורע את חובו ומחזיר לו אבידתו מקום שנוטלין עליה שכר תפול הנאה להקדש ותורם את תרומתו ומעשר את מעשרותיו לדעתו ומקריב עליו קיני זבין וקיני זבות וקיני יולדות חטאות ואשמות ומלמדו מדרש והלכות ואגדות ולא ילמדנו מקרא אבל מלמד הוא את בניו מקרא וזן את אשתו ואת בניו אע"פ שהוא חייב במזונותיהם ולא יזמן את בהמתו בין טמאה בין טהורה: גמ' ופורע לו את חובו דף לג עב מוקי לה רבא כשהלוהו על מנת שלא לפרוע כלומר שלא יגשנו לפרוע אלא כשירצה יפרענו:
+אמר ליה רבה בר רב חנן לאביי תנן אין מספקין ואין מטפחין ואין מרקדין והאידנא חזו להו דקעבדי להו ולא אמרינן להו ולא מידי. א"ל הנח להם לישראל מוטב שיהו שוגגין ואל יהו מזידין. והני מילי במידי דידעינן בודאי דלא מקבלי מינן. אבל במידי דלא ידעינן מחייבינן למחות בידם והני מילי בדרבנן אבל בדאורייתא לא. ולא היא ל"ש מדאורייתא ול"ש מדרבנן לא אמרינן להו ולא מידי. דהא תוספת עינוי דיום הכפורים מדאורייתא וחזינן להו דקאכלי ושתי עד חשיכה ולא אמרינן להו ולא מידי. כתב בעל העיטור דוקא במידי דאתי מדרשא כגון תוספת עינוי דיום הכפורים אבל במידי דכתיבא באורייתא בהדיא מחינן להו וענשינן להו עד דפרשי:
+
+
+###### Rosh on Beitzah 4:2:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:2:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:2:2)
+
+
+מתני' מתחילין בערימת התבן אבל לא בעצים שבמוקצין:
+
+
+###### Rosh on Beitzah 4:2:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:2:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:2:3)
+
+
+גמ' בחד לישנא מוקי לה רב כהנא כר"ש. וסיפא בארזי ואשוחי דהוו מוקצין משום חסרון כיס. ור"ש מודה ביה. ובאידך לישנא מוקי לה כרבי יהודה ומוקי רישא בתיבנא סריא דאית ביה קוצי דלא עבדי ליה אוצר:
 
 
 
 ### Halakhah 3
 
-###### Rosh on Nedarim 4:3:1
+###### Rosh on Beitzah 4:3:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:3:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:1)
 
 
-ומחזיר לו אבידתו. פליגי ר' אמי ור' אסי חד אמר לא שנו אלא כשנכסי בעל אבידה אסורין על מחזיר ואע"ג דקא מיתהני פרוטה דרב יוסף פרוטה דרב יוסף לא שכיח אבל נכסי מחזיר אסורים על בעל אבידה לא מהדר דקא מהני ליה וחד אמר אף כשנכסי מחזיר אסורין על בעל אבידה מהדר דכי מיהדר ליה מדעם דנפשיה קא מהדר והלכתא אף בשנכסי מחזיר אסורין על בעל אבידה מהדר וה"ה שניהם אסורין זה על זה דמאן דאמר לא מיהדר סליק ליה בקושיא:
+מתני' אין נוטלין עצים מן הסוכה אלא מן הסמוך לה:
+
+
+###### Rosh on Beitzah 4:3:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:2)
+
+
+גמ' מ"ש מן הסוכה דלא דקסתר אוהלא מן הסמוך לה נמי קסתר אוהלא אמר רב יהודה אמר שמואל מאי מן הסמוך לה מן הסמוך לדפנות. רב (אשי) מנשיא אמר אפי' מן הסכך ובאיסורייתא כגון שהניח חבילות על הסכך ולא התיר אגודן. תני רב חייא בר יוסף קמיה דרבי יוחנן אין נוטלין עצים מן הסוכה אלא מן הסמוך לה ורבי שמעון מתיר. ושוין בסוכת החג בחג שהיא אסורה ואם התנה עליה הכל לפי תנאו. ומי מהני בה תנאה והאמר רב ששת משום רבי עקיבא מנין לעצי הסוכה שהן אסירין בהנאה כל ז' ת"ל חג הסוכות שבעת ימים לה'. ותניא רבי יהודה בן בתירא אומר מנין שכשם שחל שם שמים על החגיגה כך חל שם שמים על הסוכה תלמוד לומר חג הסוכות לה' מה חג לה' אף סוכה לה'. אמר רב מנשיא בריה דרבא סיפא אתא לסוכה דעלמא. אבל סוכה דמצוה לא מהני בה תנאה. והתניא סיככה כהלכתה ועטרה בקרמין וסדינים המצויירין ותלה בה אגוזים שקדים אפרסקין ורמונים ופרכילי ענבים ועטרות שבלים יינות שמנים סלתות אסורין להסתפק מהן עד יום טוב האחרון של חג ואם התנה עליהן הכל לפי תנאו. אביי ורבא דאמרי תרוייהו באומר איני בודל מהן כל בין השמשות דלא חייל קדושה עלייהו כלל. אבל עצי סוכה דחיילא קדושה עלייהו איתקצאי לשבעה: ומאי שנא מהא דאיתמר הפריש שבעה אתרוגים לשבעת הימים אמר רב כל אחת ואחת יוצא בה ואוכלה לאלתר. ורב אסי אמר כל אחת ואחת יוצא בה ואוכלה למחר. התם דמפסקי לילות מימים כל יומא ויומא מצוה באפי נפשיה הוא. הכא דלא מפסקי לילות מימים כולהו כחד יומא אריכתא דמו:
+
+
+###### Rosh on Beitzah 4:3:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:3)
+
+
+מתני' מביאין עצים מן השדה מן המכונס ומן הקרפף ואפי' מן המפוזר ואיזהו קרפף כל שסמוך לעיר דברי רבי יהודה. ורבי יוסי אומר כל שנכנסין לו בפותחת ואפילו בתוך התחום:
+
+
+###### Rosh on Beitzah 4:3:4
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:4](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:3:4)
+
+
+גמ' אמר רב יהודה אמר שמואל אין מביאין עצים אלא מן המכונסין שבקרפף והאנן תנן מן הקרפף ואפילו ממפוזר מתני' יחידאה היא דתניא אמר ר"ש בן אלעזר וכו'. ות"ק דידיה סבר דנחלקו במכונסין שבקרפף. אבל מכונסין שבשדה ומפוזרין שבקרפף מודו ב"ה דאסירי הלכתא. אמר רבא עלי קנים ועלי גפנים אע"ג דמיכנפי ומותבי כיון דמדלי להו זיקא ומבדר להו כמפוזרין דמו ואסירי ואי אתנח מנא מאתמול עלייהו שפיר דמי: איזהו קרפף כל שסמוך לעיר. איבעיא להו היכי קא"ר יהודה איזהו קרפף כל שסמוך לעיר והוא דאית ליה פותחת. ואתא רבי יוסי למימר דכיון דאית ליה פותחת ואפילו בתוך התחום נמי. וממילא ידענא סמוך לעיר כגון בתוך ע' אמות ושירים ואפילו לית ליה פותחת או דלמא הכי קאמר ר' יהודה איזהו קרפף כל שסמוך לעיר בין דאית ליה פותחת בין דלית ליה פותחת ואתא רבי יוסי למימר כיון דאית ליה פותחת ואפילו בתוך תחום שבת ודוקא דאית ליה פותחת הא לית ליה פותחת אפילו סמוך לעיר נמי לא. תא שמע רבי יוסי אומר כל שנכנסין לו בפותחת ואם איתא אם נכנסין לו בפותחת מיבעי ליה שמע מינה דרבי יוסי תרתי לקולא קאמר שמע מינה. אמר רב סלא אמר ר' ירמיה הלכה כרבי יוסי:
 
 
 
 ### Halakhah 4
 
-###### Rosh on Nedarim 4:4:1
+###### Rosh on Beitzah 4:4:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:4:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:1)
 
 
-בעא מיניה רב חייא בר אבין מרבא ככרי עליך ונתנה לו במתנה מהו ככרי אמר לו כי איתיה ברשותיה הוא דאסור או דלמא עליך אמר ועילויה שוייה הקדש אמר ליה פשיטא דאע"ג דיהיב ליה במתנה אסור דאי לא עליך לאפוקי מאי לאו לאפוקי דאי גנבה מיגנב אמר ליה לאפוקי דאזמניה עליה איתיביה השאילני פרתך הפנויה אמר ליה קונם פרה שאני קנוי לך נכסי עליך אם יש לי פרה אלא זו השאילני קרדומך קונם קרדום שיש לי שאני קנוי נכסי עליך אם יש לי קרדום אלא זה בחייו אסור במותו או שנתנה לו במתנה מותר אמר רב אחא בריה דרב איקא כשנתנה לו ע"י אחר אמר רב אשי דיקא נמי דקתני שניתנה לו ולא קתני שנתנה לו ש"מ וכיון דדייק רב אשי ממתני' כרבא הלכתא כוותיה: ולא ילמדנו מקרא. מקרא מ"ט לא משום דקא מהני ליה מדרש נמי קא מהני ליה אמר שמואל במקום שנוטלין שכר על המקרא ואין נוטלין שכר על המדרש מאי פסקא הא קמ"ל אפי' במקום שנוטלין שכר על המקרא שרי למישקל על המדרש לא שרי למישקל מאי שנא מדרש דלא דכתיב ואותי צוה ה' בעת ההיא ללמד אתכם חוקים ומשפטים כאשר צוני ה' אלהי מה אני בחנם אף אתם בחנם מקרא נמי בחנם רב אמר שכר שימור ר' יוחנן אומר שכר פיסוק טעמים וגרסינן בירושלמי ה"ג כתיב ראה למדתי אתכם חוקים ומשפטים מה אני למדתי בחנם אף אתם תהיו מלמדין בחנם יכול מקרא ותרגום כן תלמוד לומר חוקים ומשפטים חוקים ומשפטים אתם מלמדין בחנם ואי אתם מלמדין בחנם מקרא ותרגום וכן חמי מתנייה נסבון אגריהון אמר רבי יודן בר' ישמעאל שכר בטילה הן נוטלין והא דקתני מלמדו מקרא היינו אפילו אם ביקש ממנו שילמדו מותר ואע"ג דאוקימנא להא דתורם תרומתו באומר כל הרוצה לתרום יבא ויתרום הא אם אמר לו תרום אסור אלמא דאסור למיעבד שליחותיה אפילו במידי דלא עבידי למישקל עליה אגרא כגון קריאת שם תרומה וכן לעיל גבי ומקריב קרבנותיו אי אמרת שלוחי דשמיא נינהו שרי ואע"ג שמהנהו שמקריב קרבנותיו מצוה קא עבוד ולא מיקרי הנאה מיהו אי שלוחי דידן נינהו קא מהני ליה דקא עביד שליחותיה אלמא אפילו היכא דמצוה קא עביד אי משוי ליה לשליח אסור היינו דוקא בדבר שצריך דעת ושליחות כגון תרומה וקרבן אבל מחזיר אבידתו ומלמדו מקרא ומרפאו רפואת נפשות כיון דאין צריך דעת ושליחות אפילו אם מצוה לעשות לו מותר דאין איסור שליחות אלא בדבר שצריך שליחות והכי אמרינן גבי תרומה ואי אמרת צריך דעת הא קא מהניא ליה וכן גבי קרבן אי שלוחי דידן נינהו ואין הכהן רשאי להקריב קרבן אלא מדעת בעלים קא מהני ליה ואי שלוחי שמיא נינהו יכול הכהן להקריב מדעת בעלים ולא מיקרי הנאה והרמב"ן ז"ל פירש בענין אחר ואינן נראה והאידנא שנוטלין שכר אף על המדרש כמו שכתבתי בשם ר"י דמותר בבכורות בפ' עד כמה בסימן ו אף מדרש אסור. וזן את אשתו משמע דאתיא אפילו כרבנן מדלא קאמר ליה הא מני חנן היא כדאמר לעיל ואומר רבינו תם דמיירי כשזן את אשתו בפניו דכיון שהוא במדינה ואינו אומר לו כלום דרך מתנה היא ואינו חייב לפרוע והנאה לא הוי דאילו לא היה זן אותה היתה היא מצמצמת ומתפרנסת ממעשה ידיה ויש מפרשים דמיירי כשהבעל זן אותה כראוי וזה מענגה במזונות יתירים וכן בהמתו על כרחך איירי במזונות יתירים דאי במזונות הצריכין לה לא הוה שרי ר"א דנהי דאינו חושש על פיטומה מ"מ בכדי חיותה צריכה לאכול:
+מתני' אין מבקעין עצים מן הקורות ולא מן הקורה שנשברה ביום טוב ואין מבקעין עצים לא בקרדום ולא במגל ולא במגירה אלא בקופיץ:
+
+
+###### Rosh on Beitzah 4:4:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:2)
+
+
+גמ' והא אמרת רישא אין מבקעין כלל אמר רב יהודה אמר שמואל חסורי מיחסרא והכי קתני. אין מבקעין עצים מן הקורות הסדורות לבנין ולא מן הקורה שנשברה ביום טוב אבל נשברה מערב יום טוב מבקעין וכשהן מבקעין אין מבקעין לא בקרדום ולא במגל אלא בקופיץ. תניא נמי הכי אין מבקעין עצים מן הסואר של קורות ולא מן הקורה שנשברה ביום טוב לפי שאינן מן המוכן אבל קורה שנשברה מערב יום טוב מבקעין וכו'. ולא בקרדום אמר רב הונא בריה דרב שלמיא משמיה דרב לא שנו אלא בנקבות שלו אבל בזכרות שלו מותר. איכא דמתני לה אסיפא אלא בקופיץ א"ר הונא בר שלמיא לא שנו אלא בזכרות אבל בנקבות שלו אסור. פירוש בנקבות שלו הצד הרחב והצד הקצר הוא הזכרות. הרמב"ם ז"ל (בפ"ד מהל' יו"ט ה"י) פסק כלישנא בתרא. וכן בעל העיטור. כתב הראב"ד ז"ל דבוקע עצים מותר על ידי שינוי לכ"ע לפי שאי אפשר לבשל ולאפות בלא עצים ולפיכך עשו אותה כדיכת המלח שהתירו על ידי שינוי ע"כ. ולא ידענא מאי שינוי קאמר כבר מפורש במשנה היתר הביקוע בקופיץ דוקא ולא בדבר שהוא כלי אומנות. () ויראה דהיתר הביקוע דאיירי ביה היינו לבקע מן הקורה שא"א לאפות ולבשל בה בלא ביקוע. אבל עצים של הסקה והם גדולים קצת לא יבקעם כיון שיכול לבשל ולאפות בהם בלא ביקוע טרחא שלא לצורך הוא ואב מלאכה כדאמר בפ' כלל גדול (שבת דף עד:) האי מאן דסלית סילתא חייב משום טוחן. וקצת משמע כן מדברי הרמב"ם ז"ל שכתב (בפ"ד מהל' יו"ט ה"י)ולמה אסרו בקרדום וכיוצא בהן מפני שאפשר היה לו לבקע מערב יום טוב ולמה לא נאסר הביקוע כלל מפני (שאי אפשר) שאפשר שיפגע עץ עבה () ולא יוכל להבעירו וימנע מלבשל לפיכך התירו לו לבקע בשינוי:
+
+
+###### Rosh on Beitzah 4:4:3
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:3](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:3)
+
+
+מתני' בית שהוא מלא פירות ונפחת נוטל ממקום הפחת רבי מאיר אומר אף פוחת לכתחלה ונוטל:
+
+
+###### Rosh on Beitzah 4:4:4
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:4](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:4:4)
+
+
+גמ' והא דאמרינן נוטל ממקום הפחת דוקא מאוירא דליבני כדמוקי לה בגמרא דליכא בסתירתה אלא איסורא דרבנן. הלכך לאומוקצה הוא כדאמר בשילהי פירקין גבי טבל שאם עבר ותקנו מתוקן אבל בנין גמור דאיכא בסתירה איסורא דאורייתא אסור דאיתקצאי בין השמשות מחמת איסור ואפילו לרבי שמעון דלא שרי אלא בסוכה רעועה שנפלה:
 
 
 
 ### Halakhah 5
 
-###### Rosh on Nedarim 4:5:1
+###### Rosh on Beitzah 4:5:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:5:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:5:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:5:1)
 
 
-אמר רב יצחק בר חנניא אמר רב הונא המודר הנאה מחבירו מותר להשיא לו בתו. הוי בה ר' זירא במאי עסקינן אילימא כשנכסי אבי כלה אסורין על החתן הרי מסר לו שפחה לשמשו. אלא כשנכסי החתן אסורין על אבי כלה גדולה מזו אמרו זן אשתו ואת בניו ואף ע"פ שחייב במזונותיהן ואת אמרת מותר להשיא לו בתו. לעולם כשנכסי אבי כלה אסורין על החתן ובבתו בוגרת ומדעתה. תנ"ה המודר הנאה מחבירו אסור להשיא לו בתו אבל משיאו בתו בוגרת ומדעתה:
+אמר שמואל חותמות שבקרקע מתיר אבל. לא מפקיע ולא חותך. ושבכלים מתיר ומפקיע וחותך אחד שבת ואחד יו"ט: ז מתני' אין פוחתין את הנר מפני שהוא כמתקן כלי ואין עושין פחמין ואין חותכין את הפתילה לשנים רבי יהודה אומר חותכה באור לשתי נרות:
+
+
+###### Rosh on Beitzah 4:5:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:5:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:5:2)
+
+
+גמ' מאי שנא בסכין דלא דמתקן מנא באור נמי קמתקן מנא. תני רבי חייא חותכה באור בפי שתי נרות. פירש רש"י נותן ראשיה בתוך שתי נרות אם צריך להדליקן כאחת ומדליק באמצע. משמע דאם אין צריך להדליק שניהם לא והכי איתא בירושלמי (הל' ג) כשצריך לשתיהן. מדהביא רב אלפס הגמרא שמפרש דברי רבי יהודה מכלל דסבירא ליה דהלכה כרבי יהודה. ולא ידענא טעמא מאי יפסוק הלכה כיחידאה במקום רבים. דמשמע דרבנן אסרי לגמרי. אמר רב נתן בר אבא אמר רב מוחטין את הפתילה ביום טוב. מאי מוחטין אמר רב חיננא בר שלמיא לעדויי חושכא. מסיר ראש הפתילה שנשרף ונעשה פחם ומחשיך את הנר. ואע"פ שמפילו לארץ והוא כבה מותר כמו שמותר להדליק את הנר להשתמש לאורו כך מותר לכבות מה שמונע הדלקת הנר. והרמב"ם ז"ל (בפ"ד מהל' יו"ט ה"ג) אוסר להסירו בכלי. ואפשר דחשיב ליה תיקון כלישהוא מתקן הפתילה ולא מסתברא דאין כאן תיקון כלי וגם מדקאמר מוחטין סתם משמע דבכל ענין מותר. תני בר קפרא ששה דברים נאמרו בפתילה שלשה להחמיר ושלשה להקל. אין גודלין אותה לכתחלה ביום טוב. ואין מהבהבין אותה באור. ואין חותכין אותה לשנים. שלשה להקל ממעכין אותה ביד. ושורה. אותה בשמן. וחותכה באור בפי שתי נרות:
 
 
 
 ### Halakhah 6
 
-###### Rosh on Nedarim 4:6:1
+###### Rosh on Beitzah 4:6:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:6:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:6:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:6:1)
 
 
-אמר ר' יעקב בר אידי המדיר את בנו לתלמוד תורה מותר למלאות לו חבית של מים ולהדליק לו את הנר. ר' יצחק אומר אף לצלות לו דג קטן יש מפרשים שהאב המדיר את בנו שלא יהנה ממנו מותר האב לעשות דברים הללו שאין כוונתו אלא להנאה גדולה ודברים אלו לגבי הבן אינן חשובין ויש מפרשים שנדר האב הנייה מבנו כדי שלא יבטל מדברי תורה ומותר הבן לעשות דברים הללו שאין בהן ביטול תורה. כתב הרמב"ן ז"ל דמיסתבר כי האי פירושא בתרא משום דהנך מילי שימוש נינהו ודברים שהבן עושה לאב ואין במשמע שיתן כלום אלא שימלא וידליק ויצלה לו דג שלו. ועוד דלישנא דמדיר בנו לתלמוד תורה הכי משמע דמדירו כדי ללמוד. ועוד אי כשהאב מדיר את בנו מאי שנא הני. ואי אמרינן מחיותיה לא אדריה. הוה ליה למימר שיתן לו מזונות שהוא צריך להם בצמצום. אלא פירושא בתרא עדיף טפי ומסתבר. דאשכחן בתוספתא דבכורות פ"ו דתניא הכי מעשה באחד שהרצה את בנו ללמוד תורה והדירו מלעשות מלאכה התיר לו רבי יוסי ברבי למלאות לו חבית של מים ולהדליק לו את הנר. ירושלמי בשלהי מסכת בכורים פ"ג ה"ז תני המדיר את בנו ללמוד תורה מותר למלאות לו חבית של מים ולהדליק לו את הנר. ר' יעקב בר אידי בשם ר' יונתן אף ליקח לו חפצים מן השוק. מה פליגי כאן באיש כאן באשה. אם היה אדם מסויים עשו אותו כאשה. פירוש שאין דרכה של אשה לחזור בשוק לפיכך אם הדירה את בנה לתלמוד תורה מותר ליקח לה חפצים בשוק. וכן אדם חשוב שאינו רגיל ליקח חפצים מן השוק עשו אותו כאשה:
+מתני' אין שוברין את החרס ואין חותכין את הנייר לצלות בו מליח ואין גורפין תנור וכירים אבל מכבשין ואין מקיפין שתי חביות לשפות עליהן הקדירה ואין סומכין הקדירה בבקעת וכן בדלת ואין מנהיגין את הבהמה במקל ביום טוב:
+
+
+###### Rosh on Beitzah 4:6:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:6:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:6:2)
+
+
+גמ' אין שוברין את החרס מאי טעמא משום דקמתקן מנא. ואין גורפין וכו'. תני רבי חייא בר יוסף קמיה דרבי יוחנן אם אי אפשר לו לאפות אלא אם כן גורפו מותר. דביתהו דרבי חייא נפל לה אריחא בתנורא ביומא טבא. אמר לה רבי חייא חזי דאנא ריפתא מעליא בעינן ממך. אמר ליה רבא לשמעיה טוי לי בר אווזא ואזדהר מחרוכא. הך גריפה דשמעתין מיירי כשנפל לתוך התנור מן הטפילה והטיח של תנור. ואין צריך כל כך בגריפה זו אלא שיהא הפת נאה שלא יגע בפת ושלא יגע בצלי ויחרך ואפילו הכי התירוה דאין בה אלא איסור טלטול בעלמא. אבל גריפה שלנו שמכבין את הגחלים אפשר שלא היו מתירין הני אמוראין בשביל פת. אבל בתנורין שלנו אי אפשר לאפות כלל בלא גריפה הלכך מותר ואפילו לרבנן דכיבוי לצורך אוכל נפש מותר אף לרבנן:
 
 
 
 ### Halakhah 7
 
-###### Rosh on Nedarim 4:7:1
+###### Rosh on Beitzah 4:7:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:7:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:7:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:7:1)
 
 
-אמר רבי ירמיה אמר ר' יוחנן המודר הנאה מחבירו מותר להשקות לו כוס של שלום. מאי היא הכא תרגמו כוס של בית האבל. במערבא אמרי כוס של מרחץ. ולא יזון את בהמתו. תנא יהושע איש עוזא אומר זן את עבדיו ואת שפחותיו הכנענים. ולא יזון את בהמתו בין טהורה בין טמאה. מאי טעמא עבדיו ושפחותיו למנחרותא עבידן בהמה לפיטומא עבידא: מתני' המודר הנאה מחבירו נכנס לבקרו עומד אבל לא יושב. ומרפאהו רפואת נפש אבל לא רפואת ממון. ורוחץ עמו באמבטי גדולה אבל לא בקטנה. וישן עמו במטה. ר' יהודה אומר בימות החמה. אבל לא בימות הגשמים מפני שהוא מהנהו. ומיסב עמו על המטה ואוכל עמו על השולחן. אבל לא מן התמחוי. אבל אוכל עמו מן התמחוי החוזר: גמ' דף לט ע"א נכנס לבקרו עומד במאי עסקינן. אי בשנכסי מבקר אסורין על החולה אפילו יושב נמי. ואי בשנכסי חולה אסורין על המבקר אפילו עומד לא. אמר שמואל לעולם בשנכסי מבקר אסורין על החולה ובמקום שנוטלין שכר על הישיבה ואין נוטלין על העמידה. מאי פסקא. הא קמ"ל דאפילו במקום שנוטלין שכר על הישיבה הוא דבעי למישקל על העמידה לא בעי למישקל. אי בעית אימא כדאמר ר' שמעון בן אליקום גזירה שמא ישהה בעמידה הכא נמי גזרינן שמא ישהה בישיבה. עולא אמר לעולם כשנכסי חולה אסורין על המבקר ומחיותיה לא אדריה. אי הכי יושב נמי. הא אפשר בעמידה. תניא חלה הוא נכנס לבקרו חלה בנו שואלו בשוק והיינו כעולא ומיירי בשנכסי חולה אסורין על המבקר חלה הוא נכנס לבקרו דמחיותיה לא אדריה אבל חלה בנו אינו נכנס כלל. תוספתא פ"ב המודר הנאה מחבירו מביא לו ארון ותכריכין חלילין ומקוננות שאין הנאה למתים מעידו עדות ממון ועדות נפשות חלה הוא נכנס לבקרו חלה בנו אינו נכנס לבקרו ושואל בשלומו:
+אמר ליה רבינא לרב אשי אמר לן רב אחא מהוצל דמר שרקין ליה תנורא ביום טוב. אמר ליה אנן ארקתא דפרת קסמכינן. כלומר אין אנו גובלין טיט ביום טוב אלא על שפת נהר פרת סמכינן והוא טיט ורפש שסביבות הנהר. אמר רבא והוא דצייריה מאתמול. אמר רבינא וקיטמא שרי. פירש רש"י שהאפר אינו בר גיבול ולפיכך מותר לגבלו ביום טוב לטוח בו פי התנור על הלחם או על הצלי. והקשה ר"ת מהא דאמרי' בפ"ק דשבת (דף יח.) אחד נותן את האפר ואחד נותן את המים האחרון חייב דברי רבי. רבי יוסי ברבי יהודה אומר אינו חייב עד שיגבל. אלמא כי מגבל ליה לכ"ע חייב. ועוד מוכח התם בפרק מי שהחשיך (שבת דף קנה:) דמיחייב טפי במידי דלאו בר גיבול דנתינת מים זהו גיבולו. ואליבא דר' אפשר לפרש דמיירי שנתן בו מים מערב יום טוב ונתינתו זהו גיבולו וכבר נתגבל מערב יו"ט. ור"ת פירש דקאי אמתניתין דקתני אבל מכבשין כלומר שמשכיבין את האפר וקמ"ל רבא דמותר ואפילו אפשר מבעוד יום. וקאי אהאי והוא דצייריה מאתמול אבל השכבת האפר אף על פי שהיה יכול לעשות מאתמול שרי. עוד פר"ת דאיירי להניח קיטמא על כיסוי התנור להחזיק החום ואשמועינן דוקא קיטמא אבל עפר אסור שמא ימרח. מיהו בכולה שמעתא לא משמע איסורא משום מירוח אלא משום גיבול דהא שרי רב אשי לשרוק התנור בטיט שעל שפת הנהר ולא חייש למירוח:
 
 
 
 ### Halakhah 8
 
-###### Rosh on Nedarim 4:8:1
+###### Rosh on Beitzah 4:8:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:8:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:8:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:8:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:8:1)
 
 
-תנא ביקור חולים אין לו שיעור. מאי אין לו שיעור אמר אביי אפי' גדול אצל קטן רבא אמר אפילו מאה פעמים ביום רב חלבו באיש נפק אכריז רב כהנא רבי חלבו באיש ולא איכא דאתי אמר להון ולא כך היה מעשה בתלמיד אחד מתלמידי ר' עקיבא שחלה לא נכנסו חכמים לבקרו ונכנס ר' עקיבא לבקרו ובשביל שכבדו ורבצו לפניו חיה אמר ליה ר' החייתני יצא ר' עקיבא ודרש כל מי שאינו מבקר את החולה כאילו שופך דמים אמר רב שישא בריה דרב אידי לא לסעוד איניש קצירא לא בתלת שעי קמייתא ולא בתלת שעי בתרייתא דיומא כי היכי דלא ליסח דעתיה מרחמי בתלת שעי קמייתא רויחא דעתיה בתלת שעי בתרייתא תקף חולשיה אמר רבין אמר רב מנין לשכינה שהיא שרויה למעלה ממטתו של חולה שנאמר ה' יסעדנו על ערש דוי תנ"ה הנכנס לבקר את החולה לא ישב ע"ג מטה ולא על גבי כסא ולא על גבי ספסל אלא מתעטף ויושב על גבי קרקע מפני שהשכינה שרויה למעלה ממטתו של חולה שנאמר ה' יסעדנו על ערש דוי: ומרפאהו רפואת נפשות אבל לא רפואת ממון. רפואת נפשות כגון גופו ובמקום שאין נוטלין עליה שכר רפואת ממון בהמתו אע"ג דאין נוטלין עליה שכר מ"מ הוא מהנהו אבל גופו מצוה קא עביד אמר רב זוטרא בר טוביה אבל אומר סם פלוני יפה לו ירושלמי ה"ב רבי יודן ור' יוסי חד אמר כאן במדירו מגופו כאן במדירו מנכסיו וחד אמר כאן בשיש לו מי שירפאנו כאן שאין לו מי ירפאנו אם יש לו מי שירפאנו אפי' רפואת נפש לא ירפאנו שלא מכל אדם זוכה להתרפאות והא דמרפא בהמתו בשאין מי שירפאנה משום דהוי כמחזיר לו אבידתו דמצוה קעביד והלה במידי דנפשיה קא מיתהני וגמרא דילן נמי סברא הכין דקאמר רב אבל אומר לו סם פלוני יפה לה ואפשר דבעלים עבדי לה אבל אם ראה שבהמתו אחזה דם ואם לא יקיז לה דם תמות מותר להקיז לה דם אבל גמרא דילן לא מפליג בין מדירו מגופו למדירו מנכסיו. ורוחץ עמו באמבטי תנא לא ירחץ עמו באמבטי ולא יישן עמו במטה בין גדולה בין קטנה דברי ר' מאיר ר' יהודה אומר גדולה בימות הגשמים וקטנה בימות החמה מותר. ורוחץ עמו באמבטי גדולה ומזיע עמו בקטנה והלכתא כרבי יהודה: מתני' לא יאכל עמו מן האבוס שלפני הפועלים ולא יעשה עמו באומן דברי ר' מאיר וחכמים אומרים עושה הוא ברחוק ממנו ה' אמות ר' מאיר סבר גזרינן רחוק משום קרוב דקא מרפי לארעא קמיה. ורבנן סברי לא גזרינן. המודר הנאה מחבירו לא ישאילנו ולא ישאל ממנו. לא ילוונו ולא ילוה ממנו לא ימכור לו ולא יקנה ממנו. פריש לה אביי גזירה לשאול אטו להשאיל וללות אטו להלוותו:
+אין מקיפין שתי חביות וכו' אמר רב נחמן אבנים של בית הכסא מותר לצדדן ביום טוב דבנין קבע אסרה תורה בנין עראי לא אסרה תורה וגזרו רבנן על בנין עראי משום בנין קבע והכא משום כבודו של יום טוב לא גזרו ביה רבנן.
 
 
 
 ### Halakhah 9
 
-###### Rosh on Nedarim 4:9:1
+###### Rosh on Beitzah 4:9:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:9:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:9:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:9:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:9:1)
 
 
-אמר לו השאילני פרתך אמר לו אינה פנוייה אמר לו קונם שדה שאני חורש בה לעולם אם היה דרכו לחרוש הוא אסור וכל אדם מותרין ואם אין דרכו לחרוש הוא וכל אדם אסורין:
+אמר רב יהודה מדורתא מלמעלה למטה שרי מלמטה למעלה אסור וכן קדירה וכן ביעתא וכן פוריא וכן חביתא. פירוש כשהוא עושה מדירה של אש לח יהא מניח עצים למטה ומניח אחרים מלמעלה ועולה שנמצא דרך בנין. פי' לפירושו כשעושין מדורה גדולה עושין ארבע שורות של עצים כעין ד' דפני התיבה ונותנין עליהן עצים מלמעלה וקאמר שלא יעשה הדפנות תחלה אלא אחד יאחוז העצים העליונות בידו ואחד יעשה הדפנות תחתיהן שאין זה דרך בנין וכן קדירה כששופת אותה לא יניח אבנים בתחלה ויתן עליהם את הקדירה אלא אוחז את הקדירה בודו ומכניס אבנים תחתיה וכן ביצים כשרוצה לצלות אותם ומניח אחת על שתים או על שלש והאש ביניהם אוחז את העליונה ונותן את האחרות תחתיה. וכן פוריא שאוחז את הקרשים תחלה ומכניס את הרגלים תחתיה. וכן חביתא כשרוצה להטותה על גבי אבנים מטה אותה בתחלה ואח"כ מכניס אבנים תחתיה. ומה שכתב בפוריא שאסור לתת הרגלים תחלה וליתן הקרשים עליהן לא יתכן לאסור זה אם לא שיהא הרגלים ד' דפין מחוברין בארבע דופני התיבה דאין אהל בלא מחיצות ואין העולם נזהרין מלהניח השולחן על גבי הרגלים בשבת. והא דאמר בפרק בתרא דעירובין (דף קב.) כרוך בודיא ושייר בה טפח אלמא דמקרי אהל בלא מחיצות התם שאני להוי בנין חשוב. וגם עיקר כוונתו לעשיית אהל אבל בנין עראי כזה לא מיקרי אהל בלא. מחיצות. רש"י פירש לקמן בשמעתין דהך מלתא דרב יהודה אליבא דרבי יהודה דאוסר דבר שאין מתכוין ואנן קי"ל כרבי שמעון דאמר דבר שאין מתכוין מותר. ולא נהירא דמה ענין זה לדבר שאין מתכוין הרי הוא עושה מה שמתכוין לעשות ואף על פי שאין מתכוין לבנין מ"מ מתכוין הוא לעשות דבר הדומה לבנין. ואסרוה חכמים גזירה אטו בנין ואליבא דהלכתא היא מלתא דרב יהודה:
 
 
 
 ### Halakhah 10
 
-###### Rosh on Nedarim 4:10:1
+###### Rosh on Beitzah 4:10:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:10:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:10:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:10:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:10:1)
 
 
-המודר הנאה מחבירו ואין לו מה יאכל הולך אצל חנוני ואומר לו איש פלוני מודר הנאה ממני ואיני יודע מה אעשה לו הוא נותן לו ובא ונוטל מזה כלומר נוטל ממנו אם רוצה ליתן לו ואין איסור בדבר אבל אין לפרש ונוטל מזה מן הדין דכיון שאמר לו זה הלשון מוכח מלתא דלשם הלואה אומר לו והוא יפרע לו דאם כן היה אסור החנוני ליתן לו בשליחותו והא דקאמר ואין לו מה שיאכל אורחא דמלתא קאמר: היה ביתו לבנות וגדרו לגדור ושדהו לקצור הולך אצל פועלים ואומר איש פלוני מודר הנאה ממני ואיני יודע מה אעשה לו והם עושין עמו ובאין ונוטלין שכרו מזה ואסיקנא בפרק המדיר (כתובות דף ע:) דכ"ש דשרי ליה למימר כל הזן וכל המפרנס אינו מפסיד דלאו שליחותיה קא עביד ומתני' לא מיבעיא קתני לא מיבעיא כל הזן אינו מפסיד דלעלמא קאמר אבל חנווני הרגיל אצלו כמאן דאמר ליה זיל והב ליה דמי קמ"ל ודוקא כל הזן אבל אמר כל השומע קולי יזון אסור דאי אמר הכי שליחותיה קא עביד היו מהלכין בדרך ואין לו מה יאכל נותן לאחר לשם מתנה והלה מותר בה ואם אין עמהם אחר מניח על הסלע או על הגדר ואומר הרי הן מופקרים לכל מי שיחפוץ והלה נוטל ואוכל ור' יוסי אוסר: גמ' ואסיק רבא טעמא דר' יוסי משום מתנת בית חורין ורבנן סברי לא גזרינן:
+אין סומכין את הקדירה בבקעת וכן בדלת. בדלת ס"ד. אימא וכן הדלת. תניא נמי הכי אין סומכין את הקדירה בבקעת וכן הדלת לפי שלא ניתנו עצים אלא להסקה ורבי שמעון מתיר. ואין מנהיגין את הבהמה במקל ביום טוב משום דמיחזי כמאן דאזיל לחינגא: חיזרא רב נחמן אסר ורב ששת שרי. פירוש עצים ממיני הקוצים נקראים חיזרא. רב נחמן אסר ליטול מהן עץ להכניסו בתוך הבשר כמו שפוד לצלות בו ורב ששת שרי. ברטיבא כ"ע לא פליגי דאסיר דכמוקצה דמי. כי פליגי ביבישתא. מאן דאסר אמר לא ניתנו עצים אלא להסקה. ומאן דשרי אמר לך מה לי לצלות בו מה לי לצלות בגחלתו. והלכתא יבישא שרי רטיבא אסור. פירש רש"י הך הלכתא אליבא דאית ליה מוקצה איקבע ואנן כרבי שמעון דמתיר קי"ל. וה"ר אלפסי שפי' רטיבא אסור משום מוקצה לדידיה ניחא דאיהו פסיק לקמן בשילהי מכילתין (סימן י"ד) דקי"ל כרבי יהודה במוקצה ביום טוב. אבל לרש"י קשה דרב אשי יקבע הלכתא בש"ס דלא קי"ל הכי. ופירש ר"ת דטעמא דאין סומכין לאו משום מוקצה אלא משום גזירה יום טוב אטו שבת כדמסיק בפרק כל הכלים (שבת דף קכד.) ומסיק התם דמתניתין דהכא בית שמאי היא. דפריך מהך דמשילין אהך דאין סומכים ואההיא דאין בין יום טוב לשבת. ומשני רב פפא הא ב"ש הא ב"ה דפליגי גבי אין מוציאין את הקטן לרה"ר ורבי שמעון מתיר כבית הלל. והא דקתני שלא ניתנו עצים אלא להסקה הכי פירושו ובשבת לא חזו להסקה וגזרינן יו"ט אטו שבת. ורב נחמן ורב ששת דפליגי בחיזרא. ואפילו מאן דשרי לא שרי אלא משום מה לי לצלות בו מה לי לצלות בגחלתו. ואליבא דת"ק פליגי ולא אליבא דרבי שמעון ולא מוקי פלוגתייהו בפלוגתא דב"ש וב"ה אלא כרב יוסף דמשני התם הא רבי אליעזר והא רבי יהושע ולית להו דיחויא דהתם. וניחא לאוקמינהו כב"ש. ומסקנא דשמעתין והלכתא יבישא שרי רטיבא אסור קיימא שפיר כרב פפא דמוקי הך כב"ש. והא דאסר רטיבא לאו משום דסבר כבית שמאי דלא ניתנו עצים אלא להסקה אלא היכא דחזו להסקה שרו ב"ה לכל דבר. ורטיבא דלא חזי להסקה אסרי לכל דבר ולא משום מוקצה אלא משום דגזרינן ביום טוב אטו שבת. דרש רבא אשה לא תכנס לבית העצים ליטול מהם אוד פירש רש"י משום מוקצה דלא ניתנו עצים אלא להסקה ור"ת ז"ל פירש משום דמיחזי כמתקן כלי לכבד בו את התנור. וכן פירש בה"ג. כלי שנשבר אסור להסיקו ביום טוב לפי שמסיקים בכלים ואין מסיקים בשברי כלים:
 
 
 
 ### Halakhah 11
 
-###### Rosh on Nedarim 4:11:1
+###### Rosh on Beitzah 4:11:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:11:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/4:11:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:11:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:11:1)
 
 
-א"ר יוחנן משום ר"ש בן יהוצדק המפקיר בפני ב' לא הוי הפקר בפני ג' הוי הפקר ור' יהושע בן לוי אמר דבר תורה אפי' באחד הוי הפקר ומה טעם אמרו בשלשה כדי שיהא אחד זוכה ושנים מעידין וקי"ל בכל דוכתא הלכה כר' יהושע בן לוי לגבי ר' יוחנן הלכך הוי הפקר מה"ת אפי' באחד וה"ה אפי' בינו לבין עצמו הלכך הא דאמרי' בפ"ק דשבת דף יח: גיגית שפוד נר וקדרה אפקורי מפקר להו שלא יעבור על שביתת כלים וכן בהמתו אם השאילה לעובד כוכבים ולא החזירה לו קודם השבת יכול להפקירה בינו ולבין עצמו כך פי' רבי' שמשון ז"ל בפ"ק דשבת ותמיה לי מנא ליה לרבי' שמשון דבינו לבין עצמו הוי הפקר הא לא קאמר ר' יהושע בן לוי אלא דבר תורה אפי' באחד הוו הפקר וסברא גדולה הוא לחלק בין הפקר לפני א' ובין הפקר בינו לבין עצמו דנהי דלא בעי רבי יהושע כדי שיהא אחד זוכה ושנים מעידין מכל מקום בעי הפקר שיוכל לצאת מרשותו דומי' דשביעית שיצא מרשותו ומופקר לכל דבינו לבין עצמו לעולם לא יצא מרשותו כיון שאינו הפקר ידוע לשום אדם אבל הפקר במטלטלי בפני אחד יכול אותו שהפקירו בפניו לזכות בו ויהא נאמן לומר הפקרת וזכיתי בו במיגו דנתת לי במתנה וטוב הוא שיפקירה בפני אשתו או בפני א' מבני ביתו ואפשר דטעמא דרבי' שמשון דאינו מחלק בין בפני אחד ובין בינו לבין עצמו משום דעיקר הפקר משביעית ילפי' כדדריש בירושלמי דשביעית פ"ה ה"א תשמטנה מה ת"ל ונטשתה יש לך נטישה שהיא כזו מה זו לעניים כו' אף זו וכו' ואיירי בהפקר קרקע דומיא דשביעית דלענין פטור מעשר איירי בהפקר וזה לא שייך אלא בקרקע הלכך אמר ר' יוחנן דצריך שלשה כדי שיהא א' זוכה ושנים מעידין דבענין אחר לא יוכל הקרקע לצאת מתחת ידו אם יכפור בהפקר וריב"ל דלא בעי שלשה א"כ לדידיה הוי הפקר אע"פ שאין הקרקע יכול לצאת מתחת ידו וא"כ אפי' בינו לבין עצמו ובאחד דקאמר לאו דוקא ואגב דקאמר ר' יוחנן בשנים לא הוה הפקר אמר איהו אפי' באחד ולעולם הוא הדין בינו לבין עצמו:
+מתני' רבי אליעזר אומר נוטל אדם קיסם משלפניו לחצוץ בו שיניו. ומגבב מן החצר ומדליק שכל מה שבחצר מוכן. וחכמים אומרים מגבב משלפניו ומדליק:
+
+
+###### Rosh on Beitzah 4:11:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:11:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:11:2)
+
+
+גמ' תניא רבי אליעזר אומר נוטל אדם קיסם משלפניו לחצוץ בו שיניו. וחכמים אומרים לא יטול אלא מאבוס של בהמה. ושוין שלא יקטמנו. קטמו לחצוץ בו שיניו ולפתוח בו את הדלת. בשוגג בשבת חייב חטאת. הזיד ביום טוב סופג את הארבעים. דברי רבי אליעזר וחכמים אומרים אחד שבת ואחד יום טוב אינו אסור אלא משום שבות. פרש"י האי ושוין שלא יקטמנו אקיסם קאי. וכן משמע דאבוס של בהמה לא חזי לפתוח בו הדלת. והא דאמרי רבנן שאין בו אלא משום שבות כשקטמו בידו דהוי כלאחר יד. דאי בסכין אמאי לא מיחייב כיון דעבד לחצוץ בו שיניו ולפתוח בו את הדלת. ובתוספתא משמע דקאי אאבוס של בהמה דקתני אבל נוטל הוא מן האבוס של בהמה ובלבד שלא יקטמנו לחצוץ בו שיניו ואם קטמו בשבת חייב חטאת במזיד ביום טוב לוקה את הארבעים ומילתא דרבנן לא מתניא התם. ולרב יהודה דאמר אין בו משום תיקון כלי איכא לאוקמי בקוטם בידו והכא בסכין. השתא לפום גמרא דידן ושוין ע"כ קאי אקיסם דאבוס של בהמה לא חזי לפתוח בו את הדלת. ואמרי רבנן דבקיסם לחצוץ בו שיניו איכא חיוב חטאת בכלי ושבות ביד. באבוס של בהמה אף בכלי שרי לקטום לחצוץ בו שיניו דדוקא בקיסם דאיכא חיוב חטאת בכלי גזירה ביד אטו כלי אבל באבוס של בהמה לא גזרינן כלי דידה אטו כלי דקיסם. וכן משמע דמדמי ליה לשבירת חבית דאיירי בכלי. אבל לפי' התוספות דרבי אליעזר איירי באבוס של בהמה משמע דרבנן אסרי באבוס של בהמה לקטום בסכין. וגמרא דידן עיקר ואפילו בסכין מותר לחתוך מן האבוס של בהמה לחצוץ בו שיניו. אמר רב יהודה אוכלי בהמה אין בהן משום תיקון כלי כלומר מותר לקטום מהם קיסם לחצוץ בו שיניו והכי הלכתא:
+
+
+
+### Halakhah 12
+
+###### Rosh on Beitzah 4:12:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:12:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:12:1)
+
+
+ומותר לטלטל עצי בשמים להריח בהן ולהניף בהן לחולה ומוללו להריח בו וקוטמו להריח בו אחד קשין ואחד רכין. ולא שנא מהא דתנן שובר אדם את החבית לאכול ממנה גרוגרות ובלבד שלא יתכוין לעשותה כלי. ועוד דהא רבה בר רב אדא ורבין בר רב אדא אמרי כי הוינא בי רב יהודה הוה מפשח () ויהיב לן אלוותא אלוותא ואע"ג דחזיין לקתתא דנרגי וחציני:
+
+
+
+### Halakhah 13
+
+###### Rosh on Beitzah 4:13:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:13:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:13:1)
+
+
+מתני' אין מוציאין את האור לא מן העצים ולא מן האבנים ולא מן העפר ולא מן המים. ואין מלבנין את הרעפים לצלות עליהן. ועוד אמר רבי אליעזר עומד אדם על המוקצה ערב שבת בשביעית ואומר מכאן אני אוכל למחר. וחכמים אומרים עד שירשום ויאמר מכאן עד כאן:
+
+
+###### Rosh on Beitzah 4:13:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:13:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:13:2)
+
+
+גמ' אין מוציאין את האור וכו' מ"ט משום דקמוליד. ואין מלבנים את הרעפים מאי קעביד אמר רבה בר בר חנה א"ר יוחנן הכא ברעפים חדשים עסקינן מפני שצריך לבודקן ואמרי לה מפני שצריך לחסמן. תנן התם דרסה וטרפה בכותל או שרצצתה בהמה ומפרכסת אם שהתה מעת לעת ושחטה כשירה. אמר רבי אלעזר בר ינאי משום רבי אלעזר בן אנטיגנוס דאפילו שהתה מעת לעת צריכה בדיקה. בעא מיניה רבי ירמיה מר"ז מהו לשוחטה ביום טוב מחזיקין ריעותא ביום טוב או לא. אמר ליה תניתוה אין מלבנין את הרעפים לצלות בהן והוינן בה מאי קעביד אמר רבה בר בר חנה אמר רבי יוחנן הכא ברעפים חדשים עסקינן מפני שצריך לבודקן א"ל אנן מפני שצריך לחסמן מתנינן לה. ונראה דהכי הלכתא דהא ר"ל סבר כי האי לישנא דקאמר הכא בקדירה חדשה עסקינן ומשום ליבון רעפים נגעו בה. והיינו משום חיסום דאיכא חיוב חטאת משום מכה בפטיש. אבל משום שצריך לבודקו ליכא חיוב חטאת: ת"ר תנור וכירים חדשים הרי הן ככל הכלים הניטלין בחצר. אבל אין סכין אותן שמן ואין טשין אותן במטלית. ואין מפיגין אותן בצונן כדי לחסמן ואם בשביל לאפות מותר. וא"ת כיון דבחדשים הן מדצריכי עדיין חיסום א"כ בלא הפגת צונן אפילו היסק ראשון אסור כדאמר לעיל ברעפים חדשים מפני שצריך לחסמן. וי"ל דתנור אינו נגמר בהסקה עד שיפיגנו בצונן. ומכאן יש ללמוד שאין לבשל בקדירה חדשה ביום טוב דחסומי קמחסם להו וקא חזינן דמדייתי ואין מחזיקין מים עד שיבשלו בהן פעם אחת. וגרסי' בירושל' דמו"ק (פ"א ה"ט) ר' יודן ב"ר ישמעאל אורי מדוחק להביא כירה חדשה מבית האומן לשפות עליה קדירה ביום טוב:
+
+
+
+### Halakhah 14
+
+###### Rosh on Beitzah 4:14:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:14:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:14:1)
+
+
+ת"ר מולגין את הראש ואת הרגלים ומהבהבין אותן באור אבל אין טופלין אותן לא בסיד ולא בחרסית ולא באדמה ואין גוזזין אותן במספרים ואין גוזזין את הירק במספורת שלו אבל מתקנין את הקנים ואת העכביות. ומסיקין ואופין בפורני ומחמין חמין באנטיכי ואין אופין בפורני חדשה שמא תפחת בעל ה"ג אוסר למלוג את כל הגדי כדי לאכול העור משום דקל יותר להפשיט ואיכא טירחא יתירא:
+
+
+
+### Halakhah 15
+
+###### Rosh on Beitzah 4:15:1
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:15:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/4:15:1)
+
+
+ת"ר אין נופחין במפוח ביום טוב אבל נופחין בשפופרת ואין מתקנין את השפוד ואין מחדדין אותו. וי"א דמפוחים קטנים של בעלי בתים דלא חזו לאומנים לא למלאכת נפחים ולא לצורפי כסף וזהב שרו. ואין להקל מדלא אשכחן היתרא אלא בשפופרת מכלל דכל מפוחי אסירי. ת"ר אין פוצעין את הקנה לצלות בו מליח אבל פוצעין את האגוז במטלית ואין חוששין שמא תקרע:
 
 
 
@@ -584,592 +3640,211 @@ Version (He): Vilna Edition (Segments: 104, License: Public Domain)
 
 ### Halakhah 1
 
-###### Rosh on Nedarim 5:1:1
+###### Rosh on Beitzah 5:1:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:1:1)
-
-
-השותפין שנדרו הנאה זה מזה אסורין ליכנס לחצר. ר' אליעזר בן יעקב אומר זה נכנס לתוך שלו וזה נכנס לתוך שלו ושניהם אסורין להעמיד תנור וכירים ולגדל תרנגולים. היה אחד מהן מודר הנאה מחבירו לא יכנס לחצר. ר' אליעזר בן יעקב אומר יכול הוא לומר לו לתוך שלי אני נכנס ואינו נכנס לתוך שלך. וכופין את הנודר למכור חלקו. היה אחד מן השוק מודר הנאה מאחד מהם לא יכנס לחצר ר' אליעזר בן יעקב אומר יכול הוא לומר לתוך של חבירך אני נכנס ואיני נכנס לתוך שלך. הא דקתני וכופין את הנודר למכור חלקו משמע דקאי אף אדר"א בן יעקב דאע"ג דשרי למודר ליכנס מ"מ חיישי' שמא ישתמש בו תשמיש של איסור כגון ב מעמיד רחיים ותנור וגידול תרנגולין הלכך כופין את הנודר למכור חלקו ונאסר משום דפשע בין שהדיר א"ע מחלק חבירו בין שהדיר את חבירו מחלקו. והא דאוקמא הש"ס לעיל בנודר בנדור מחבירו הנאה אבל במודר הנאה לא היינו כדי לדחות הא דבעי למפשט דבהדירו נמי פליגי ולא קי"ל כהאי דיחוייא אלא כרבינא דאמר בפרק שור שנגח את הפרה (בבא קמא דף נא:) דפליגי בברירה הלכך בהדירו נמי פליגי ואין אנו צריכין להגיה המשנה אלא כמו שהיא שנויה היה אחד מהם מודר הנאה מחבירו כגון שהדירו חבירו שלא יכנס לרשותו כופין את הנודר למכור חלקו למודר משום דפשע וכדי שלא יכשל חבירו על ידו כייפינן ליה כי היכי דאם אסר חלק חבירו עליו דכייפינן ליה כדי שלא יכשל הוא כך חשו חכמים למכשול חבירו בפשיעתו כמו שחששו שלא יכשל הוא והא דקאמר ת"ש היה אחד מהם מודר מחבירו הנאה ובעי למיפשט דבהדירו נמי פליגי משום דמשמע ליה לישנא דהיה אחד מהן מודר הנאה מחבירו כגון שהדירו חבירו ופליגי בברירה ולית להו טעמא דקנסא והא דקתני וכופין את הנודר לאו דוקא נודר אלא המודר שלא יבא לידי מכשול דלית ליה טעמא דקנסא אי פליגי בברירה ותדע דהכי הוא מדקאמר אלא אי אמרת דאדריה אמאי כופין אותו והא מינס אניס אלמא דכופין אותו אנודר קאי דאי אמדיר מי אנסו להדיר את חבירו ומשני תני נדור מחבירו הנאה לא שמגיה המשנה אלא שמשנה פי' המשנה היה אחד מהם מודר הנאה כגון שאסר נכסי חבירו עליו כופין רת הנודר כדי שלא יבא לידי מכשול כך נ"ל לפרש סוגיא זו וכן משמע בירושלמי שיותר ראוי לקנוס הנותן לפני חבירו מכשול מהמביא את עצמו לידי מכשול דגרסי' בירושל' ה"א בתוך שלי אני נכנס ואיני נכנס בתוך שלך ואת אמרת כופין לא על הדא אתמרת אלא על הדא וכופין את הנודר למכור חלקו באומר הנייתי עליך אבל באומר הנייתך עלי לא אלמא דחיישינן טפי למכשול חבירו ממה שיכשל הוא עצמו בפשיעתו אלא דבהא פליג אגמ' דידן דגמרא דידן חייש' לתרוייהו. והרמב"ם ז"ל כתב בחיבורו פ"ז ה"העל דרך הירושל' והרמב"ן ז"ל כתב דלא כייפינן אלא לנדור והוא נודר דאסר הניית חבירו עליו אבל לא המדיר את חבירו דחיישינן למכשול עצמו ולא למכשול חבירו וכאשר כתבתי כך נראה לי דיש לחוש למכשול חבירו בפשיעתו כמו למכשול עצמו ובתוספתא פ"ב שנינו היה אחד מהן רגיל להדיר אחרים הנאה על חלקו כופין את הרגיל למכור את חלקו פי' שניהם הדירו זה את זה וא' מהן רגיל כופין את הרגיל והאי כפיי' כשאמר חצירי אבל אומר חצר זה לעולם אסור: גמ' אמר רבא אמר זעירי מחלוקת כשיש בה כדי חלוקה אבל אין בה כדי חלוקה ד"ה מותר אמר ליה רב יוסף הרי בית הכנסת דכמי שאין בה כדי חלוקה דמי ותנן שניהם אסורין בדבר של אותה העיר אלא אמר רב יוסף אמר זעירי מחלוקת בשאין בה כדי חלוקה אבל בשיש בה כדי חלוקה דברי הכל אסור אמר רב הונא הלכה כרבי אליעזר בן יעקב דשרי כשאין בה כדי חלוקה משום ברירה ואפילו הכי כשיש בה כדי חלוקה לא סמכינן אברירה כיון דיש לתקן בחלוקה וקשה דהכא פסיק כר"א בן יעקב ובשילהי מסכת י"ט דף לח. פסיק הש"ס כר' אושעיא דאמר בדרבנן יש ברירה בדאורייתא אין ברירה ורב נחמן נמי קאמר בריש האיש מקדש (קידושין דף מב:) האחין שחלקו הרי הן כלקוחות פחות משתות נקנה מקח וכו' משום דאין ברירה וקי"ל הלכתא כרב נחמן בדיני ופסקינן נמי בפרק המוכר את הבית (בבא בתרא דף סה.) דאחין שחלקו אין להם דרך זה על זה דמוכר בעין רעה מוכר אלמא לקוחות הן והא דפסקינן בפרק בית כור (בבא בתרא דף קז.) כרב דאמר בטלה מחלוקת לאו משום דיורשין הוו אלא משום דהוו כלקוחות באחריות וברוב ספרים בפ"ק דבבא קמא ווו דף ט. כתוב כיורשין והיה אומר רבינו תם הא דפסקינן הכא כרבי אליעזר בן יעקב לאו מטעמיה דאיהו סבר יש ברירה כדאיתא בפ' שור שנגח את הפרה (בבא קמא דף נא:) אלא משום דחשבינן לה ויתור כדאיתא בפרק חזקת הבתים (בבא בתרא דף נז:) ומותר במודר ויתור הנאה ואע"ג דמשנת רבי אליעזר בן יעקב קב ונקי היכא דמוכחא לא סמכינן אהאי כללא ובתמורה בפ' כל האסורין (תמורה דף ל.) גבי השותפין שחלקו אחד נטל תשעה וכלב וא' נטל עשרה טלאים כולן אסורין משום מחיר כלב ופריך וניקו חד מנייהו להדי כלב ואינך נשתרו היינו מכח ברירה כדמוכח בפ"ק דבכורות דף כ: למאן דאמר יש ברירה פריך אע"ג דלית הלכתא הכי כדאשכחן בריש פרק ב' דכתובות דף טז. דפריך סתמא דהש"ס ונימא הלך אחר רוב נשים אע"ג דקי"ל כשמואל בריש המוכר פירות (בבא בתרא דף צב.) דאין הולכין בממון אחר הרוב ולפי הך פיסקא אם הדירו זה את זה מדריסת הרגל אסורין ליכנס לחצר כיון דגלי אדעתייהו דקפדי אדריסת הרגל ואם הדיר בעל החצר א אחד מן השוק מותר ליכנס לחצר דויתור מותר במודר הנאה ורבי' שמשון בשם ר"י בסוף השולח (גיטין דף מח:) דהלכתא דבדאוריי' יש ברירה כדמוכח הכא ובההיא דבית כור דפסיק כרב דאמר בטלה מחלוקת וההיא דתמורה וההיא דפסיק במסכתא יום טוב כרבי אושעיא לאו בכוליה מלתא פסיק כוותיה דקאמר בדאוריי' אין ברירה אלא במאי דקאמר בדרבנן יש ברירה פסיק כוותיה וה"ה בדאורייתא אלא במאי דאיירי התם במילי דרבנן קא פסיק וההיא דרב נחמן י"ל דהא דקאמר לקוחות הן לאו לקוחות ממש אלא כלקוחות דאדעתא דהכי פליג דליהוי כלקוחות לענין מחילה ואונאה וביטול מקח דאינן רוצין שיהנו זה את זה וכן ההיא דהמוכר את הבית לענין זה הן כלקוחות שדעתם להסתלק זה מזה שלא יהא להם עוד שום עסק זה עם זה ולפום הך פיסקא שותפין שהדירו זה את זה מדריסת הרגל מותרין ליכנס לחצר ואם הדיר אחד מן השוק אסור ליכנס לחצר דויתור אסור דטובא סתמות איכא לעיל דויתור אסור ומשום ברירה אין להתיר בשותפין בשיש דין חלוקה דלא שרי ר"א משום ברירה כיון שיש תקנה בחלוקה וכ"ש איניש דעלמא דלמה יכנס בחצר והא דשרי ר' אליעזר במתני' לאיניש דעלמא צריך לומר דמיירי לצורך עסק א' מבני חצר ומצאתי כתוב בשם ה"ר שלמה בר אברהם הצרפתי ז"ל דהך ברירה לאו כברירה דעלמא הוא דנימא לבתר דפלגי איגלאי מלתא שזהו חלק הראוי ליפול בגורלו כדאמר גבי כתב גט לשתי נשיו לאיזו שארצה אגרש בו גיטין דף כד. דאע"ג דלא נתברר מעיקרא לשם מי נכתב ואח"כ כשיגרש בו האחת אמרי' הוברר הדבר למפרע דלשם זו נכתב וכן גבי ב' לוגין שאני עתיד להפריש הרי הן תרומה דמאי פ"ז מ"ד וכן האחין שחלקו יורשין הוו הכא לא שייך למימר לבסוף כשיחלוקו זה חלקו הראוי לו וכן דרך שהרי מותר לילך בכל החצר וכן חבירו אלא הכא היינו טעמא דשרי ר' אליעזר כשאין בה כדי חלוקה דמשום דכיון דע"כ שלחבירו קנוי לו החצר ללכת בכולו אין כח בידו לאוסרו עליו דהוי כאוסר על חבירו את שלו והיינו יש ברירה דקאמר דכל עידן דעייל בחצר רואין כאילו מקום דריסתו קנוי לו לבדו דעל תנאי זה נקנית להם החצר מתחלה כיון שאין חבירו יכול לכופו לחלוק וברירה זו מעיקרא קנין היא דהוי כמאן דזכי להיותה קנויה לכל אחד בפני עצמו בשעה שתדרוך בה כף רגלו בשעת דריסתו וההיא דפרק שור שנגח דמיא להאי שהבור קנוי לו כולו להשתמש בו בשעת תשמישו אבל כשיש בו כדי חלוקה אסור דכיון דיכול לכופו מהני ליה הלה במה שאינו כופהו לחלוק ומניחו להשתמש בכל החצר:
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:1:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:1:1)
 
 
-
-### Halakhah 2
-
-###### Rosh on Nedarim 5:2:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:2:1)
+משילין פירות דרך ארובה ביום טוב אבל לא בשבת. ומכסין את הפירות בכלים מפני הדלף. וכן כדי יין וכדי שמן. () נותנין כלי תחת הדלף בשבת. מתוך פירוש רש"י משמע דמכסין את הפירות איירי ביום טוב ויותר נראה כדברי ר"י דבשבת דקתני בסיפא קאי אהני תרי בבי. דמדקתני רישא ביום טוב אבל לא בשבת ובסיפא קתני בשבת משמע דקאי אתרי בבי:
 
 
-מתני' המודר הנאה מחבירו ויש לו מרחץ ובית הבד מושכרין בעיר אם יש לו בהם תפיסת יד אסור ואם לאו מותר מכאן הורה ר"ת ז"ל שהמשכיר בית לחבירו אינו יכול לאוסרו עליו דכיון שלא נשאר למשכיר תפיסת יד בבית אינו יכול לאוסרו עליו וכן משמע בכתובות פרק אע"פ דף נט. ולקמן בפרק בתרא (נדרים דף פו.) דקאמר שדה זו שמשכנתי לכשאפדנה ממך תקדוש דקדשה דמשמע עד שיפדנה אין לו כח להקדישה וקשה מהא דאמרינן בערכין פ' האומר משקלי דף כא. המשכיר בית לחבירו והקדישו הדר בו מעלה שכר להקדש ופריך היכי דייר ביה והא במעילה קאי אלמא יכול המשכיר להקדישו אחר שהשכירו הלכך נראה שיכול להקדיש מה שהבית שוה יותר מדמי השכירות אבל בשיעור דמי שכירתו אין חל הקדש דאין יכול להקדיש מה שאינו שלו וחלק השוכר וחלק הקדש מעורבין יחד הלכך פריך התם הא במעילה קאי והאי דנקט לכשאפדנה לפי שאין להקדיש הכל דאילו הקדיש מהשתא לא היה חל הקדש אלא על יתרון החוב והא דאמרינן הכא אין לו בהן תפיסת יד מותר לפי שאין דעתו על מה שהשכיר ונסתלק ממנו אבל אם אסרו בפירוש אסור אי נמי יש לחלק דבהקדש ממש מצי להקדיש כי ההיא דערכין והא דקאמר הכא דמותר משום דאסרו בקונם בעלמא ואלומיה אלמוה לשיעבודא דשוכר כדאמרינן כתובות דף ע. וכיון דמשועבד לה היכי מצי מדיר לה והך דפ' אע"פ מיירי בב"ח וקדושת דמים לא מפקע מידי שיעבוד כדתנן ערכין כג: מוסיף עוד דינר ופודה הנכסים והא דערכין דמצי משכיר להקדיש משום דסופו לחזור אליו אבל גבי חוב שלא תחזור לו עד שיפרע חובו לא מצי מקדיש ובירושלמי פ' מקום שנהגו ה"ט מחלק בין הקדים שכרו ללא הקדים שכרו דכשהקדים שכרו אינו ברשות המשכיר כלל ותמיה לי מה תלוי בהקדמות השכירות דשכירות קרקע נקנית בשטר ובחזקה וזוזי הוא דמסיק ביה: גמ' היכי דמי אין לו תפיסת יד דמקבל בטסקא שהשוכר נותן המס של המרחץ ובית הבד: מתני' האומר לחבירו קונם לביתך שאני נכנס שדך שאני לוקח מת או שמכרו לאחר מותר קונם לבית זה שאני נכנס שדה זו שאני לוקח מת או שמכרו לאחר אסור: גמ' בעי אביי קונם לבית זה שאתה נכנס ומת או שמכרו לאחר מהו אדם אוסר דבר שברשותו לכשיצא מרשותו או לא אמר רבא ת"ש האומר לבנו קונם שאתה נהנה לי ומת יירשנו בחייו ובמותו אם מת לא יירשנו ש"מ אדם אוסר דבר שברשותו לכשיצא מרשותו ומיירי כגון דאמר לבית זה שאתה נכנס בחיי ובמותי ולהכי לא דחי ליה כדלעיל (נדרים דף מב.) שאני הכא דקאמר בחיי ובמותי: ירושל' דפירקין ה"ב ביתך זה משום מה אתה תופסו משום ביתך או משום זה נפל ובני לית הוא נשמעינן מן הדא האומר ליורשיו תנו בית חתנות לבנו או בית ארמלות לבתו ונפל היורשין תייבין לבנותו בעיא ראשונה לא איפשטא ונראה דתלוי בפלוגתא דתפוס לשון ראשון:
+###### Rosh on Beitzah 5:1:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:1:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:1:2)
 
 
-
-### Halakhah 3
-
-###### Rosh on Nedarim 5:3:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:3:1)
-
-
-מתני' הריני עליך חרם המודר אסור הרי את עלי חרם הנודר אסור הריני עליך ואת עלי שניהם אסורין ושניהם מותרין בדבר של עולי בבל ואסורים בדבר של אותה העיר איזהו דבר של עולי בבל כגון הר הבית והעזרות והבאר שבאמצע הדרך ואיזה דבר של אותה העיר הרחבה והמרחץ ובית הכנסת והתיבה והספרים והכותב חלקו לנשיא רבי יהודה אומר אחד כותב לנשיא ואחד כותב להדיוט מה בין כותב לנשיא לבין כותב להדיוט שהכותב לנשיא אין צריך לזכות והכותב להדיוט צריך לזכות וחכמים אומרים אחד זה ואחד זה צריך לזכות לא דברו בנשיא אלא בהווה:
-
-
-
-### Halakhah 4
-
-###### Rosh on Nedarim 5:4:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:4:1)
-
-
-המודר הנאה מחבירו ואין לו מה יאכל נותן לאחר לשום מתנה והלה מותר בה מעשה בבית חורון באחד שהיה אביו מודר הנאה ממנו והיה משיא את בנו ואמר לחבירו הרי החצר והסעודה נתונין לך במתנה והן לפניך כשיבא אבא ויאכל עמנו בסעודה אמר לו אם שלי הן הרי הן מקודשין לשמים אמר לו לא נתתי לך את שלי שתקדישם לשמים אמר לו לא נתת לי את שלך אלא שתהא אתה ואביך אוכלין ושותים ומרצים זה לזה ויהא העון תלוי בראשו אמרו חכמים כל מתנה שאינה שאם הקדישה אינה מקודשת אינה מתנה: גמ' אמר רבא לא תימא טעמא דאמר ליה והן לפניך הוא דאסור אבל אם אמר לו יבא אבא ויאכל מותר אלא אפילו אמר ליה יבא אבא ויאכל אסור מאי טעמא סעודתו מוכחת עליו ירושלמי פ"ז ה"ז רבי ירמיה בעי מעתה אין אדם נותן מתנה לחבירו על מנת שלא יקדישנה לשמים כיני מתני' כל מתנה שהיא כמתנת בית חורון שהיתה בערמה שאינה שאם הקדישה אינה מקודשת אותה מתנה אינה מתנה וביאור דבר זה כתבתי בפ' יש נוחלין סי' לח:
-
-
-
-### Halakhah 5
-
-###### Rosh on Nedarim 5:5:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/5:5:1)
-
-
-ההוא גברא דהוה בריה שמיט כיפי דכיתנא אסרינהו לנכסי עליה אמרו ליה דאי הוי בר בריך צורבא מדרבנן מאי אמר להון ליקני הדין ואי הוי צורבא מרבנן ליקנייה ניהליה אמרי פומבדיתא קני ע"מ להקנות הוא וכל קני ע"מ להקנות לא קני רב נחמן אמר קני ע"מ להקנות קני דהא סודרא קני ע"מ להקנות הוא אמר רב אשי ומאן לימא לן דאי תפיס ליה לא מיתפיס ליה ועוד סודרא קני ע"מ להקנות הוא מהשתא הלין נכסי לאימת קני כי הוי בר בריה צורבא מרבנן לכי הוי הדר סודרא למריה א"ל רבא לרב נחמן והא מתנת בית חורין דקני ע"מ להקנות הוא ולא קני זימנין א"ל משום דסעודתו מוכחת עליו וזימנין א"ל הא מני רבי אלעזר היא דאמר ויתור אסור במודר הנאה כתב הרמב"ם ז"ל דהלכתא כרב נחמן דסודרא קני ע"מ להקנות הוא כלומר מתנה ע"מ להקנות הוא כלומר מתנה ע"מ להחזירו ואע"ג דאמר רב אשי ומאן לימא לן דסודרא דאי תפיס ליה לא מיתפיס הא רב נחמן אמר דלא ועוד דהא רב אשי גופיה מידחא הוא דדחי ליה למימר דאיכא למימר הכי ולא תיקשי לפומבדיתא אבל איהו כרב נחמן קאמר דגרסינן בפ"ק דקדושין דף ו: גבי הילך מנה ע"מ שתחזירהו לי אלא אמר רב אשי בכולהו קני לבר מאשה גזירה שמא יאמרו אשה נקנית בחליפין שמעינן מהא דחליפין קני ע"מ להקנות הוא ואי תפיס לא מיתפיס וה"נ פסק הגאון בספ' מקח וממכר ונראה לי כפסק הגאון דקני ע"מ להקנות קני אבל בהאי עובדא דשמיט כיפי נראה דלא קני כדקאמר רב אשי לכי הוה בר בריה צורבא מרבנן הדר סודרא למריה דמלתא דפשיטא היא דהמקנה לחבירו שיקנה לאחר ל' יום צריך שיאמר מעכשיו ולאחר שלשים יום אבל אם אמר לאחר שלשים יום ולא אמר מעכשיו לא קני דלבתר תלתין יומין הדר סודרא למריה:
-
-
-
-## Chapter 6
-
-
-### Halakhah 1
-
-###### Rosh on Nedarim 6:1:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:1:1)
-
-
-הנודר מן המבושל מותר בצלי ובשלוק אמר קונם תבשיל שאני טועם אסור במעשה קדירה רך ומותר בעבה ומותר בביצה טרמיטא ובדלעת הרמוצה: גמ' תנא ר' יאשיה אוסר אע"פ שאין ראיה לדבר זכר לדבר שנאמר ויבשלו את הפסח באש כמשפט לימא בהא קמיפלגי דר' יאשיה סבר הלך אחר לשון תורה ותנא דידן סבר בנדרים הלך אחר לשון בני אדם לא דכולי עלמא בנדרים הלך אחר לשון בני אדם ומר כי אתריה ומר כי אתריה באתרא דתנא דידן לצלי קרו ליה צלי ולמבושל קרי ליה מבושל ובאתריה דרבי יאשיה אפילו לצלי קרי מבושל והא קרא קא נסיב אסמכתא בעלמא הוא וכן כל נדרים לפי לשון אנשי המקום. ירושלמי פ"ו ה"א הנודר מן המבושל מהו שיהא מותר במעושן פי' שנתייבש בעשן ונאכל בלא בישול מהו שיהא מותר במטוגן מהו שיהא מותר בתבשיל שנתבשל בחמי טבריה הנודר מן המעושן מהו שיהא מותר במבושל: קונם תבשיל וכו' והא מן תבשיל נדר אמר אביי האי תנא סבר כל מידי דמיתאכלא ביה ריפתא תבשיל קרו ליה תנ"ה הנודר מן התבשיל אסור בכל מיני תבשיל ואסור בצלי בשלוק ומבושל ואסור בחוטריות רכות שהחולים אוכלים בהן פתן. ירושלמי שם אמר רב חסדא אסור בביצה מגולגלת שכן דרך החולה לאכול בה פתו:
+גמ' עד כמה. אמר ר' זירא אמר רב אסי ואמרי לה אמר רב אסי אמר רבי יוחנן כאותה ששנינו מפנין ד' וה' קופות של תבן ושל תבואה מפני האורחים ומפני ביטול בית המדרש וכן נראה הלכה. ואע"ג דהש"ס שקיל וטרי ודלמא לא שרינא הכא כולי האי או דלמא שרינא הכא טפי מ"מ הני אמוראי לא מספקא להו אלא מדמו לה לההיא דהתם ושבקי' ספיקא דסוגיא דגמ' ואזלינן בתר פשיטותא דהני אמוראי: משילין פירות דרך וכו'. אמר ר"נ לא שנו אלא באותו הגג אבל מגג לגג לא. תניא נמי הכי לא יושיטם מגג לגג ואפילו גגותיהן שוין. תניא לא ישלשלם בחבל בחלונות ולא יורידם (בחבל) בסולמות: ומכסין את הפירות. אמר עולא אפילו אוירא דלבני רבי יצחק אומר פירות הראוים לאכילה. ואזדא רבי יצחק לטעמי' דאמר רבי יצחק אין כלי ניטל אלא לדבר הניטל בשבת. כבר ביארנו במסכת שבת (פ' כירה סימן י"ח) דאין הלכה כרבי יצחק: נותנין כלי תחת הדלף בשבת תנא אם נתמלא הכלי שופך ושונה ואינו נמנע. בי רחייא דאביי דלוף אתא לקמיה דרבה א"ל זיל ועייליה לפורייך התם כי היכי דליהוי גרף של ריעי ואפקיה. יתיב אביי וקא קשיא ליה וכי עושין גרף של ריעי לכתחלה. אדהכי והכי נפל ליה רחייא () דאביי אמר תיתי לי דעברי אדמר. אמר שמואל גרף של ריעי ועביט של מימי רגלים מותר להוציאן לאשפה. וכשהוא מחזירן נותן לתוכן מים ומחזירן. וכי היכי דשרי לאפוקי לריעי אגב מאני שרי נמי לאפוקי בעיניה דהא ההוא עכברא דאשתכח באספרמקי דרב אשי נקטוה בצוציתה ואפקוה:
 
 
 
 ### Halakhah 2
 
-###### Rosh on Nedarim 6:2:1
+###### Rosh on Beitzah 5:2:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:2:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:2:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:2:1)
 
 
-מתני' הנודר ממעשה קדירה אינו אסור אלא במעשה רתחתא אמר קונם היורד לקדירה שאני טועם אסור בכל המתבשלים בקדירה. ירושלמי ה"ב איזה מעשה רתחתא כגון חלקא וטרגיז וטיסני סולת ואורז זריד וערסן: גמ' תניא הנודר מן היורד לקדרה אסור ביורד לאילפס שכבר ירד לקדירה קודם שירד לאילפס מן היורד לאילפס מותר ביורד לקדירה מן הנעשה בקדירה מותר בנעשה באילפס מן הנעשה באילפס מותר בנעשה בקדירה מן היורד לתנור אין אסור אלא בפת אם אמר כל מעשה תנור עלי אסור בכל הנעשין בתנור: מתני' מן הכבוש אינו אסור אלא מן הכבוש של ירק כבוש שאני טועם אסור בכל הכבושים מן השלוק אינו אסור אלא בשלוק של ירק דברי רבי יהודה שלוק שאני טועם אסור בכל השלוקין מן הצלי אינו אסור אלא מן הצלי של בשר דברי רבי יהודה צלי שאני טועם אסור בכל הצלויין מן המליח אינו אסור אלא מן המליח של דג מליח שאני טועם אסור בכל המלוחין ירושלמי ה"ו סברין למימר מלוח עולם הא לשעה לא אמר ר' יודן ממה דתנינן לעיל (נדרים דף יח.) הרי עלי כבשר מלוח וכיין נסך הדא אמרה מליח לשעה מלוח הוא. דג דגים שאני טועם אסור בהן בין גדולים בין קטנים בין מלוחין בין טפלין בין חיין בין מבושלים ומותר בטרית טרופה. מותר בציר ובמורייס הנודר מן הצחנה אסור בטרית טרופה ומותר בציר ומורייס הנודר מטרית טרופה אסור בציר ובמורייס: גמ' תניא ר' שמעון בן אלעזר אומר דג דגים שאני טועם אסור בגדולים ומותר בקטנים דגה שאני טועם אסור בקטנים ומותר בגדולים דג דגה שאני טועם אסור בין בגדולים בין בקטנים דלשון בני אדם דג גדול משמע דגה משמע הקטנים. ירושלמי ה"ז איזהו גדול ואיזהו קטן רבא בר מר רב זעירא כל נון דאנא אכיל ליה פחות מליטרא לבי דדנא מטעים ליה ומסתברא הכל לפי שרגיל לקרות לו דג קטן:
+מתני' כל שחייבין עליו משום שבות ומשום רשות ומשום מצוה בשבת חייבין עליו ביום טוב. ואלו הן משום שבות לא עולין באילן ולא רוכבין על גבי בהמה ולא שטין על פני המים. ולא מספקין ולא מטפחין ולא מרקדין : ואלו הן משום רשות לא דנין ולא מקדשין לא חולצין ולא מייבמין. ואלו הן משום מצוה לא מקדישין ולא מעריכין ולא מחרימין ולא מגביהין תרומות ומעשרות. כל אלו ביו"ט קל וחומר בשבת. ואין בין יום טוב לשבת אלא אוכל נפש בלבד:
+
+
+###### Rosh on Beitzah 5:2:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:2:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:2:2)
+
+
+גמ' לא עולין באילן גזירה שמא יתלוש. ולא רוכבין על גבי בהמה שמא יחתוך זמורה להנהיגה. ירושל' (הל' ב) משום שהוא מצווה על שביתת בהמתו. ולא שטין על פני המים גזירה שמא יעשה חבית של שייטים ולא מספקין גזירה שמא יתקן כלי שיר. ירושלמי (שם) ולא מספקין סיפוק הבא מחמתו דכתיב ויחר אך בלק אל בלעם ויספוק את כפיו. ולא מטפחין טיפוח שהוא לרצונו. רבי יונה וחבריא דחבריא אמרי בין הכין בין הכין אסור. רבי יונה אומר אחורי ידיהן שרי (כדתניא) דהוו סבין ביומיה דרבי יונה והוו מטפחין אחורי ידיהון בשבתא. בהלולא דרבי שמעון ב"ר הוו מטפחין אחורי ידיהון בשבתא. עבר ר' מאיר ושמע קליהון אמר רבותינו הותרה שבת שמע ר' קליה אמר מי הוא זה שבא לרדותינו בתוך ביתינו. שמע ר"מ קליה דרבי וערק. נפקין בתריה פרי מפריא אפרח רוחא פקיליה מעל קדליה דר"מ אודיק ר' מן כוותא וחמא קדליה דרבי מאיר מאחורי'. א"ר לא זכיתי לתורה אלא על דחמית לקדליה דרבי מאיר מאחוריה: לא דנין ולא מקדשין ולא חולצין ולא מייבמין. כולהו גזירה שמא יכתוב. לא מקדישין ולא מעריכין ולא מחרימין גזרה משום מקח וממכר: לא מגביהין תרומות ומעשרות ואפילו ליתנם לכהן בו ביום. וה"מ דטבילי מאתמול אבל פירי דטבילי האידנא כגון העיסה לאפרושי מינה חלה מפרשינן ויהבינן לכהן. () ירושלמי וכולן שעשו בין שוגגין בין אנוסין בין מוטעין מה שעשו עשוי בשבת ואין צריך לומר ביום טוב ושמע מינה מאן דעבר ואקני בשבת ממקרקעי או ממטלטלי הקנאתו הקנאה:
 
 
 
 ### Halakhah 3
 
-###### Rosh on Nedarim 6:3:1
+###### Rosh on Beitzah 5:3:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:3:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:3:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:3:1)
 
 
-מתני' הנודר מן החלב מותר בקום רבי יוסי אוסר מן הקום מותר בחלב אבא שאול אומר הנודר מן הגבינה אסור בה בין מלוחה בין טפילה: גמ' תניא הנודר מן החלב מותר בקום מן הקום מותר בחלב מן החלב מותר בגבינה מן הגבינה מותר בחלב מהן הרוטב מותר בקיפה מן הקיפה מותר ברוטב ואם אמר בשר זה עלי אסור בו וברוטבו ובקיפו: ירושלמי ה"ח מ"ט דרבי יוסי בקום שם אבוי קרוי עליו על דעתיה דר' יוסי הנודר מן היין אסור ביין מבושל חמרא מבשלא קרו ליה ובגמרא איתמר דרבי יוסי ורבנן מר כי אתריה ומר כי אתריה באתריה דרבנן קרו ליה לחלבא חלבא לקומא קומא באתריה דרבי יוסי לקומא נמי קרו קומא דחלבא ושמעינן מינה דאפילו לרבנן הנודר מן היין אסור ביין מבושל דחמרא מבשלא קרו ליה ואע"ג דתנן רבי יהודה בן בתירא אומר כל ששם תולדתו קרוייה עילויה אסור אף ביוצא ממנו ופליגי רבנן עליה. התם שם בנו הכא שם אביו הכי פריש לה בירושלמי: מתני' הנודר מן הבשר מותר ברוטב ובקיפה ור' יהודה אוסר אמר רבי יהודה מעשה ואסר עלינו ר' טרפון בבצים שנתבשלו עמו אמרו לו כן הדבר אימתי בזמן שאמר בשר זה עלי שהנודר מן הדבר ונתערב באחר אם יש בו בנותן טעם אסור וא"ת אפי' אין בו בנותן טעם ליתסר דקונמות הוי דבר שיש לו מתירין כדאמרי' בשילהי פירקין לקמן (נדרים דף נט.) וי"ל דהא דאמרינן דבר שיש לו מתירין אפילו באלף לא בטיל ה"מ מין במינו אבל בשאינו מינו בנותן טעם כשאר איסורין והכי איתא בירושלמי ה"ח זה הכלל היה ר' שמעון אומר משום ר' יהושע כל דבר שיש לו מתירין כגון טבל ומעשר שני הקדש וחמץ לא נתנו להם חכמים שיעור אלא מין במינו בכל שהו ושלא במינו בנותן טעם וכל שאין לו מתירין כגון חלה ותרומה וערלה וכלאי הכרם נתנו להם חכמים שיעור בין במינו ובין שלא במינו בנותן טעם ואלו נדרים מה את עביד להון כדבר שיש לו מתירין או כדבר שאין לו מתירין מסתברא מי עבדינן כדבר שיש לו מתירין התני תמן כתובות עד: שהחכם עוקר את הנדר מעיקרו כלומר וכיון שעוקר אותו מעיקרו נמצא שלא נאסר מעולם ולא הוי דבר שיש לו מתירין אמרי אין עוקרו אלא מכאן ולהבא כלומר עיקר העיקר מכאן ולהבא שהרי היה אסור עד עתה ואע"פ שעוקרו מעיקרו מכל מקום היה אסור עד היום הלכך חשיב דבר שיש לו מתירין והא מתניתין עבדא לי' כדבר שאין לו מתירין דתנו תמן הנודר מן הדבר ונתערב באחר אם יש בו בנותן טעם אוסר תיפתר מין בשאינו מינו בדבר שיש לו מתירין:
+ואין בין יום טוב לשבת אלא אוכל נפש בלבד. ורמינהי משילין פירות ביום טוב ולא בשבת. אמר רב פפא לא קשיא הא בית שמאי הא בית הלל. דתנן בית שמאי אומרים אין מוציאין לא את הקטן ולא את הלולב ולא את ספר תורה לרה"ר ובית הלל מתירין:
 
 
 
 ### Halakhah 4
 
-###### Rosh on Nedarim 6:4:1
+###### Rosh on Beitzah 5:4:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:4:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:4:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:4:1)
 
 
-הנודר מן היין מותר בתבשיל שיש בו טעם יין אמר קונם יין שאני טועם ונפל לתבשיל אם יש בו בנ"ט ה"ז אסור הנודר מן הענבים מותר ביין מן הזתים מותר בשמן אמר קונם זתים וענבים אלו שאני טועם אסור בהם וביוצא מהן: גמ' בעי רמי בר חמא אלו דווקא או שאני טועם דווקא באלו לא קמבעיא ליה דדוקא הוא דתנן אמרו לו כן הדבר אימתי שאמר בשר זה עלי וכו' כי קא מיבעי ליה בשאני אוכל שאני טועם ת"ש דג דגים שאני טועם אסור בהן בין גדולים בין קטנים ומותר בטרית ובציר אמר רבא וכבר יצא מהם ולא איפשיטא הך בעיא הלכך אזלינן לחומרא ואם אמר שאני אוכל שאני טועם או אלו אסור ביוצא מהן וכן נמי בנתינת טעמו דהא מייתי ראייה מנתינת טעם ליוצא מהן והא דאמרי' במתני' הנודר מן הבשר מותר ברוטב היינו באומר קונם בשר עלי שלא כיון אלא במה שנקרא בשר:
+מתני' הבהמה והכלים כרגלי הבעלים. המוסר בהמתו לבנו או לרועה הרי היא כרגליו. פירוש אם מסרה לאחד מהן ביום טוב הרי אלו כרגלי המוסר:
+
+
+###### Rosh on Beitzah 5:4:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:4:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:4:2)
+
+
+גמ' מתני' דלא כרבי דוסא. דתניא רבי דוסא אומר ואמרי לה אבא שאול אומר הלוקח בהמה מערב יום טוב אע"פ שלא מסרה לו אלא ביום טוב הרי הן כרגלי הרועה. אלמא כל בהמות שבעיר הרי הן כרגלי הרועה. אפילו תימא רבי דוסא ולא קשיא כאן ברועה אחד כאן בשני רועים. מתניתין בשני רועים דקתני לבנו או לרועה משמע שגם בנו גדול לרעות צאן אביו. הלכך כל זמן שהבהמה ביד בעלים או שמסרה לאחד מהם ביום טוב הרי היא כרגלי הבעלים. דלא ידיע מאתמול למי ימסרנה שתקנה אצלו שביתה. ברייתא דר' דוסא בשאין בעיר אלא רועה אחד וכל בהמות נמסרות לו לרעותן הלכך כולהו כרגליו:
 
 
 
 ### Halakhah 5
 
-###### Rosh on Nedarim 6:5:1
+###### Rosh on Beitzah 5:5:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:5:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:5:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:5:1)
 
 
-מתני' הנודר מן התמרים מותר בדבש תמרים מן הסתוניות מותר בחומץ סתוניות ר' יהודה בן בתירא אומר כל ששם תולדתו קרוייה עליו ונדר ממנו אסור אף ביוצא ממנו וחכמים מתירין: גמ' חכמים היינו ת"ק איכא בינייהו הא דתניא כלל אמר ר"ש בן אלעזר כל שדרכו ליאכל ודרך היוצא ממנו ליאכל כגון תמרים ודבש תמרים שנדר בו אסור ביוצא ממנו נדר ביוצא ממנו אסור בו וכל שאין דרכו ליאכל ודרך היוצא ממנו ליאכל נדר בו אין אסור אלא ביוצא ממנו ת"ק לית ליה דרשב"א לא באותה שדרכו ליאכל והיוצא ממנו לאכול ולא באותה שאין דרכו ליאכל ודרך היוצא ממנו ליאכל דהיינו סתוניות וחומץ סתוניות ורבנן בתראי אית להו דרשב"א באותה שאין דרכו ליאכל ודרך היוצא מהן ליאכל ומתירין בסתוניות ואוסרין בחומץ הנודר שאני אוכל שאני טועם מותר בחילופיהן ובגידוליהן בדבר שזרעו כלה: מתני' הנודר מן היין מותר ביין תפוחים. הנודר מן השמן מותר בשמן שומשמין מן הדבש מותר בדבש תמרים מן החומץ מותר בחומץ סתוניות מן הכרישין מותר בקפלוטות מן הירק מותר בירקות שדה שהוא שם לווי: גמ' תניא הנודר מן השמן בא"י מותר בשמן שומשמין ואסור בשמן זית בבבל אסור בשמן שומשמין ומותר בשמן זית מקום שמסתפקין מזה ומזה אסור בזה ובזה פשיטא לא צריכא דרובא מחד מסתפקי מהו דתימא ניזיל בתר רובא קמ"ל ספק איסורא לחומרא: מתני' הנודר מן הכרוב אסור באספרגוס מן האספרגוס מותר בכרוב מן הגריסין אסור במקפה ורבי יוסי מתיר מן המקפה מותר בגריסין מן המקפה אסור בשום ורבי יוסי מתיר מן השום מותר במקפה מן העדשים אסור באשישים ור' יוסי מתיר מן האשישים מותר בעדשים ירושלמי הל' יג מ"ט דר' יוסי שם אביו עליו על דעתיה דר' יוסי הנודר מן היין מותר בקונדיטין אלמא דלרבנן אסור בקונדיטין:
+כלים המיוחדים לאחד מן האחין שבבית הרי הן כרגליו ושאינן מיוחדין הרי אלו כמקום שכולן הולכין:
 
 
 
 ### Halakhah 6
 
-###### Rosh on Nedarim 6:6:1
+###### Rosh on Beitzah 5:6:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/6:6:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:6:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:6:1)
 
 
-חטה חטים שאני טועם אסור בהן בין קמח בין פת גריס גריסין שאני טועם אסור בהן בין חיין בין מבושלין רבי יהודה אומר קונם גריס או חטה שאני טועם מותר לכוס חיין: גמ' תניא רבן שמעון בן גמליאל אומר חטה שאני טועם אסור לאפות ומותר לכוס חטים שאני טועם אסור לכוס ומותר לאפות חטה חטים שאני טועם אסור בין לכוס בין לאפות גריס שאני טועם אסור לבשל ומותר לכוס גריסין שאני טועם אסור לכוס ומותר לבשל גריס גריסין שאני טועם אסור בין לכוס בין לבשל:
-
-
-
-## Chapter 7
-
-
-### Halakhah 1
-
-###### Rosh on Nedarim 7:1:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:1:1)
-
-
-הנודר מן הירק מותר בדילועין ור' עקיבא אוסר אמרו לו לרבי עקיבא והלא אומר אדם לשלוחו קח לי ירק והוא אומר לא מצאתי אלא דלועין אמר להם כן הדבר שמא אומר הוא לא מצאתי אלא קטנית אלא שהדילועין בכלל ירק ואין הקיטנית בכלל ירק ואסור בפול המצרי לח ומותר ביבש: גמ' והא מן ירק נדר אמר עולא באומר ירק המתבשל בקדירה עלי במאי קמיפלגי רבנן סברי כל מילי דצריך שליחא לאימלוכי עליה לאו מיניה הוא ור' עקיבא סבר כל מלתא דמימלך עליה שליחא מיניה הוא אמר אביי מודה ר' עקיבא לענין מלקות שאינו לוקה ומאן תנא דפליג עליה דר' עקיבא רשב"ג היא דתניא הנודר מן הבשר אסור בכל מיני בשר בראש וברגלים ובקנה ובלב ובעופות ומותר בבשר דגים וחגבים ורשב"ג אומר הנודר מן הבשר אסור בכל מיני בשר ומותר בראש וברגלים ובקנה ובלב ובעופות ואין צ"ל בבשר דגים ובחגבים וכן היה רבי שמעון בן גמליאל אומר קרבים לאו בשר הוא ואוכליהון לאו בר נש. הך פיסקא כתבתי בריש כל הבשר סימן א:
-
-
-
-### Halakhah 2
-
-###### Rosh on Nedarim 7:2:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:2:1)
-
-
-מתני' הנודר מן הדגן אסור בפול המצרי יבש דברי ר"מ וחכמים אומרים אינו אסור אלא בחמשת המינין רבי מאיר אומר הנודר מן התבואה אינו אסור אלא בחמשת המינין אבל הנודר מן הדגן אסור בכל ומותר בפירות האילן ובירק: גמ' א"ר יוחנן הכל מודים בנודר מן התבואה שאינו אסור אלא בחמשת המינין תנ"ה ושוין בנודר מן התבואה שאינו אסור אלא בחמשת המינין בר מר שמואל פקיד דליתבון תריסר אלפא זוזי לרבא מן עללתא דנהר פניא שלחה רבא קמיה דרב יוסף עללתא היכי מיקריא אמר רב יוסף מתניתין היא ושוין בנודר מן התבואה שאינו אסור אלא בחמשת המינין בלבד אמר ליה אביי מי דמי תבואה לא משמע אלא חמשת המינין עללתא כל מילי משמע אהדרוה קמיה דרבא אמר הא לא מיבעיא לי דעללתא כל מילי משמע הדא הוא דמיבעי לי שכר בתים ושכר בהמות מאי מי אמרינן כיון דפחתי לאו עללתא היא או דלמא כיון דלא ידיע פחתייהו כי עללתא היא ומסתבר לי טעמיה דרב יוסף כיון דמתרגמינן תבואה עללתא והוא בלשון תרגום צוה הוי כאילו בלשון עברי צוה והזכיר תבואה ולמה א נשתנה הלשון לעשות משם העצם פעולה כדי להוציא ממון אבל הנודר מן הדגן אסור בכל תניא מותר באורז בחלקא בטרגיז ובטיסני הנודר מפירות השנה אסור בכל פירות השנה ומותר בגדיים ובטלאים בחלב ובביצים ובגוזלות ואם אמר גדולי שנה עלי אסור בכולן הנודר מן פירות הארץ אסור בכל פירות הארץ ומותר בכמהין ופטריות ואם אמר גידולי קרקע עלי אסור בכולן: תוספתא נדרים פ"ד הנודר מן התירוש אסור בכל מיני מתיקה ומותר ביין הנודר מן התבלין אסור בחיין ומותר במבושלים ואם אמר הרי הן ע"פ הרי הן עלי אסור בהן בין בחיין בין במבושלין:
-
-
-
-### Halakhah 3
-
-###### Rosh on Nedarim 7:3:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:3:1)
-
-
-הנודר מן הפת אינו אסור אלא מן הפת הבא מחמשת המינין בלבד ותנן נמי בפ"א דחלה מ"ב הנודר מן הפת ומן התבואה אסור בהן הנודר מן הדגן אסור בפול המצרי יבש דברי ר' מאיר וחכמים אומרים הנודר מן הדגן אינו אסור אלא בה' מינין עד כאן לא פליגי אלא בנודר מן הדגן אבל מן הפת ומן התבואה ד"ה אינו אסור אלא בהני חמשת המינין ואיתמר עלה בירושל' דמכלתין הל"ב וחלה פ"א מה אנן קיימין אם באומר פת סתם אינו קרוי פת סתם אלא חטים ושעורים בלבד א"ר יוסי קיימינן במקום שאוכלין פת כל דבר אין לך קרוי פת סתם אלא מה' המינין בלבד: תנן בפרק בכל מערבין (עירובין דף ל.) הנודר מן המזון מותר במים ומלח והוינן בה מים ומלח הוא דלא איקרי מזון הא כל מילי מיקרי מזון לימא תיהוי תיובתיה דרב ושמואל דאמרי אין מברכין בורא מיני מזונות אלא על חמשת המינין בלבד אמר רב נחמן באומר כל הזן עלי: מתני' הנודר מן הכסות מותר בשק וביריעה ובחמילה אמר קונם צמר עולה עלי מותר לכסות בגיזי צמר פשתן עולה עלי מותר לכסות באניצי פשתן ר' יהודה אומר הכל לפי הנודר. טען והזיע והיה ריחו קשה ואמר קונם צמר ופשתים עולה עלי מותר להתכסות ואסור להפשילן לאחוריו: גמ' תניא כיצד אמר רבי יהודה הכל לפי הנודר היה לבוש צמר והיצר ואמר קונם צמר עולה עלי אסור ללבוש ומותר לטעון היה טעון פשתן והזיע ואמר קונם פשתן עולה עלי מותר ללבוש ואסור לטעון הא דקתני ברישא דברייתא היה לבוש צמר והיצר לאו דוקא ה"ה בנודר סתם שאין במשמע אלא ללבוש ומתני' נמי דייק דלא פליג רבי יהודה ארישא. כתב הרמב"ן ז"ל קא פסיק חד מרבוותא כרבי יהודה וכן מסתבר אע"ג דתני ליה כיחידאה לית לן ראייה דפליגי רבנן עליה ותנן נמי בכה"ג בפירקין דלעיל (נדרים דף נג:) ר' יהודה אומר קונם גריס וחטה שלא בא רבי יהודה אלא לפרש דברי חכמים ותנן נמי לעיל (נדרים נג:) אבא שאול אומר הנודר מן הגבינה אסור בה בין מלוחה בין טפלה ולאו פלוגתא היא ועוד הא סתם לן תנא הכל לפי הנודר דתנן באידך פירקין דף סג: שלא נתכוין זה אלא לשם אכילה ושתיה וה"נ אשכחן דאיתמר עלה בירושל' פ' קונם יין הלי"ב א"ר יסא דרבי יהודה היא דר' יהודה דאמר הכל לפי הנודר: מתני' הנודר מן הבית מותר בעלייה דברי ר' מאיר וחכמים אומרים עלייה בכלל בית הנודר בעלייה מותר בבית: גמ' כמאן אזלא הא דאמר רב האומר בית בביתי אני מוכר לך מראהו עלייה לימא ר' מאיר היא אפילו תימא רבנן מאי עלייה מעולה שבבתים ודאי אי אמר ליה בית סתם מראהו עלייה אבל השתא דאמר ליה בית בביתי האי לישנא משמע לאפוקי עלייה דגריעא משום עלייה וירידה וצריך ליתן לו המעולה שבין שני בתים דהיינו בית ועלייה מיהו בית הגרוע שיש לו יכול ליתן לו והכי מסיק בשלהי מנחות דף קח: דיד בעל השטר על התחתונה:
-
-
-
-### Halakhah 4
-
-###### Rosh on Nedarim 7:4:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:4:1)
-
-
-מתני' הנודר מן העיר מותר ליכנס לתחומה ואסור ליכנס לעבורה אבל הנודר מן הבית אינו אסור אלא מן האגף ולפנים: ירושלמי פרק השותפין הל"ד הנודר מן בני העיר ובא א' וישב שם ל' יום מותר בו מיושבי העיר ובא א' וישב שם שלשים יום אסור בו קונם הנייתי על בני עירי אינו נשאל לזקן שיש שם הניית בני עירי עלי נשאל לזקן שיש שם אית תנויי תני אפילו על קדמית נשאל שאין זה כמפר נדרי עצמו: הנודר הנייה מן חבירו בפניו לא ישאל לו אלא בפניו שלא בפניו נשאל לו בין בפניו בין שלא בפניו:
-
-
-
-### Halakhah 5
-
-###### Rosh on Nedarim 7:5:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/7:5:1)
-
-
-קונם פירות האלו עלי קונם הן לפי קונם הן על פי אסור בחילופיהן ובגדוליהן ובחלופי חילופיהן שאני אוכל שאני טועם מותר בחילופיהן ובגדוליהן בדבר שזרעו כלה אבל בדבר שאין זרעו כלה אפילו כל הגידולי גידולין אסורין. האומר לאשתו קונם מעשה ידיך עלי קונם הן לפי קונם הן על פי אסור בחילופיהן ובגידוליהן שאני אוכל שאני טועם מותר בחילופיהן ובגידוליהן בדבר שזרעו כלה אבל בדבר שאין זרעו כלה אפילו גידולי גדולין אסורין: גמ' לעיל (נדרים דף מז.) בעי רמי בר חמא קונם פירות האלו על פלוני מהו בחילופיהן מי אמרינן גבי דידיה הואיל ואדם אוסר פירות חבירו עליו אוסר דבר שלא בא לעולם גבי חבירו הואיל ואין אדם אוסר פירות חבירו על חבירו אין אדם אוסר נמי דבר שלא בא לעולם על חבירו או דלמא משום דחלופין כגידולין דמי לא שנא הוא לא שנא חבירו ובכל איסורי הנאה נמי מספקא ליה מדמייתי מתני' דערלה למיפשט בעיין. ולא מיבעיא ליה באיסורי הנאה אם מוכרים לכתחלה דפשיטא דאסור כדמוכח בפרק כל שעה (פסחים דף כא:) דלמאן דאמר לא תאכלו איסור הנאה משמע איצטריך קרא להתיר מכירת נבילה לעובד כוכבים אלמא דאסור למכור איסורי הנאה דמכירתן היינו הנאה כיון שמקבל דמיהם והוה ליה כנהנה מגופן ואם נמכרו בדיעבד פשיטא דמותרין מן התורה כדאמרינן ספ"ב דקידושין דף נח. ובפ"ב דמסכת ע"ז דשביעית ועבודת כוכבים תופסין דמיהם והוו להו שני כתובים הבאים כאחד ואין שאר איסורין למדין מהן ומיבעיא ליה אי חליפין אסירי מדרבנן מידי דהוה אגידולין והוא הדין בכל איסורי הנאה דלא פלוג ודוקא לאותו שהחליפן קא מיבעיא ליה אי קנסינן ליה אבל לאדם אחר פשיטא דשרי כדתניא חולין דף ד. חמצן של עוברי עבירה אחר הפסח מותר מיד מפני שמחליפין אמר רב אחא בר מניומי תא שמע האומר לאשה קונם שאת נהנית לי לוה ובעלי חובין באין ונפרעין ממנו מאי טעמא לאו משום דחליפין לאו כגידולין דמו דלמא לכתחלה הוא דלא ואי עבד עבד ההיא שעתא דמיתהנית לאו בחליפין נינהו והשתא דבאין ונפרעין לא שקלא מינייהו מידי ובעיא לא איפשיטא: מתני' שאת עושה איני אוכל עד הפסח שאת עושה איני מתכסה עד הפסח עשתה לפני הפסח מותר לאכול ולהתכסות לאחר הפסח שאת עושה לפני עד הפסח איני אוכל שאתעושה עד הפסח איני מתכסה עשתה לפני הפסח אסור לאכול ולהתכסות לאחר הפסח שאת נהנית לי עד הפסח אם הולכת את לבית אביך עד החג הלכה לפני הפסח אסורה בהנייתו עד הפסח לאחר הפסח בבל יחל דברו שאת נהנית לי עד החג אם הולכת את לבית אביך עד הפסח הלכה לפני הפסח אסורה בהנייתו עד החג ומותרת לילך לאחר הפסח. תריצנן לרישא דמתניתין לעיל בפרק שני (נדרים דף טו:) הלכה אסורה בהנייתה ולוקה לא הלכה אסורה חוששין שמא תלך והא דקתני לאחר הפסח בבל יחל אי מיתהניא קודם הפסח קאמר:
-
-
-
-## Chapter 8
-
-
-### Halakhah 1
-
-###### Rosh on Nedarim 8:1:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:1:1)
-
-
-קונם יין שאני טועם היום אינו אסור אלא עד שתחשך שבת זו אסור בכל השבת ושבת שעברה חדש זה אסור בכל החדש וראש חדש להבא שנה זו אסור בכל השנה וראש השנה לעתיד לבוא שבוע זו אסור בכל השבוע ושביעית שעברה. שבת זו פירש עומד באמצע השבוע ואמר קונם יין שאני טועם שבת זו אסור בכל השבוע ויום השבת בכלל שבוע שעברה וכן כולם אלא שראש חדש וראש השנה הן להבא ומותרין ושנת שביעית כיום השבת ואסורה אם אמר יום אחד שבת אחת חדש אחד שנה אחת שבוע אחת אסור מיום ליום: גמ' אמר רב ירמיה בר אבא לכשתחשך צריך שאלה מאי טעמא אמר רב יוסף גזירה היום משום יום אחד. אמר רבינא אמר לי מרימר הכי אמר אבוך משמיה דרב יוסף כמאן אזלא שמעתתא דרבי ירמיה בר אבא כרבי נתן דתניא רבי נתן אומר כל הנודר כאילו בנה במה והמקיימו כאילו מקטיר עליה לאו מהאי טעמא לחודיה קאמר דא"כ בכל הנדרים נמי אחר שקיימם ניקנסיה להצריכו שאלה אלא להוסיף על טעמא של רב יוסף בא דמשום גזירה לחודא לא הוה מצריכינן שאלה אלא כיון דאיכא נמי הא דר"נ קנסינן ליה ונפקא מינה שאם היה נדר של מצוה כגון ללמוד ולקיים מצוה לא צריך שאלה. וראש חדש להבא פשיטא כי איצטריך בחדש חסר פירוש חדש הבא הוא חסר וחדש שעבר הוא מלא ועושין ראש חדש שני ימים יום הראשון למלאות חדש שעבר מהו דתימא ראש חדש שעבר הוי קמ"ל דלא דהא קרו ליה אינשי ריש ירחא הלכך בכתובות ובשטרות ביום ראש חדש הראשון כותבין ביום ראש חדש ואין צריך לכתוב ביום שלשים לחדש שעבר שהוא ראש חדש פלוני דכיון דקרו ליה אינשי ריש ירחא לענין שטרות אזלינן בתר לישני דאינשי וכן משמע לקמן (נדרים דף סב.) דתנן עד ראש חדש אדר הראשון ומייתי עלה בגמרא ברייתא דשטרות אלמא דין שטרות כדין נדרים בלשון בני אדם וכן כתב ר"ת בכתובות בתוס' ויש מחמירין לכתוב בגיטין יום שלשים לחדש פלוני שהוא ראש חדש פלוני. איבעיא להו קונם יין שאני טועם יום מאי דינו כהיום או דיניה כיום אחד ולא איפשיטא ואזלינן לחומרא: מתני' עד הפסח אסור עד שיגיע עד שיהא אסור עד שיצא עד פני הפסח ר"מ אומר עד שיגיע רבי יסי אומר עד שיצא: גמ' למימרא דרבי מאיר סבר לא מעייל איניש נפשיה לספיקא ורבי יוסי סבר מעייל איניש נפשיה לספיקא ורמינהו מי שיש לו שתי כיתי בנות משתי נשים ואמר קדשתי את בתי הגדולה ואיני יודע אם גדולה שבגדולות ואם גדולה שבקטנות ואם קטנה שבגדולות שאף היא גדולה מן הגדולה שבקטנות כולן אסורות דברי רבי מאיר חוץ מן הקטנה שבקטנות רבי יוסי אומר כולן מותרות חוץ מן הגדולה שבגדולות אמר רב הונא בר אבדימי אמר רב מוחלפת השיטה והתניא זה הכלל כל שזמנו קבוע ואמר עד פני רבי מאיר אומר עד שיצא ור' יוסי אומר עד שיגיע ואע"ג דמסיקנא הכא איפוך ומייתי ברייתא לסייעתא לא קיימא לן הכי דאביי ורבא מפרשי בקידושין פרק האומר דף סה. דהכא בלישנא קא מיפלגי מר סבר עד פני הפסח עד קמי פסחא ומר סבר עד דמפני פסחא והלכה כר' יוסי וכדתנן במתני': מתני' עד הקציר עד הבציר עד המסיק אינו אסור אלא עד שיגיע זה הכלל כל שזמנו קבוע ואמר עד שיגיע אסור עד שיגיע עד שיהא אסור עד שיצא וכל שאין זמנו קבוע בין שאמר עד שיהא ובין אמר עד שיגיע אינו אסור אלא עד שיגיע ירושלמי ה"ד קבע זמן למשתה בנו ואמר קונם יין שאני טועם עד שיהא משתה בני כמי שזמנו קבוע או מאחר שיכול לדחותו ולעשותו לאחר זמן כמי שאין זמנו קבוע ולא איפשיטא ואזלינן לחומרא. עד הקיץ עד שיהא הקיץ עד שיתחילו העם להכניס בכלכלאות עד שיעבור הקיץ עד שיקפלו המקצועות עד הקציר עד שיתחילו העם לקצור חטים אבל לא קציר שעורים הכל לפי מקום הנדר אם בהר בהר ואם בבקעה בבקעה: גמ' תניא נודר מפירות הקיץ אינו אסור אלא בתאנים: עד שיקפלו המקצועות תניא עד שהוקפלו רוב המקצועות. תניא הוקפלו רוב המקצועות מותר משום גזל ופטורות מן המעשר: הכל לפי מקום הנדר תניא הנודר עד הקיץ בגליל וירד לעמקים אע"פ שהגיע הקיץ בעמקים אסור עד שיגיע הקיץ בגליל דבתר מקום הנדר אזלינן ומסתבר הוא הדין לקולא אם נדר בעמקים:
-
-
-
-### Halakhah 2
-
-###### Rosh on Nedarim 8:2:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:2:1)
-
-
-מתני' עד הגשמים עד שיהו הגשמים עד שתרד רביעה שניה ר' שמעון בן גמליאל אומר עד שיגיע זמן רביעה עד שיפסקו הגשמים עד שיצא ניסן כולו דברי רבי מאיר רבי יהודה אומר עד שיעבור הפסח: גמ' אמר רבי זירא מחלוקת דאמר עד הגשמים אבל אמר עד הגשם עד זמן הגשמים קאמר והיינו עד שיגיע זמנה של רביעה ראשונה בארץ ישראל דהיינו שבעה במרחשון ובגולה ששים בתקופה ושניה בארץ ישראל עד שבעה עשר ובגולה עד שבעים בתקופה הכל לפי מקום נדרו: מתני' קונם יין שאני טועם השנה ונתעברה השנה אסור בה ובעבורה עד ראש אדר עד ראש אדר הראשון עד סוף אדר עד סוף אדר הראשון ויש ספרים דגרסי עד סוף אדר עד סוף אדר השני ואותה גירסא נראה לי עיקר דלשני האדרים חשיב חד ירחא דלאידך גירסא ראש וסוף למה ליה בחדא סגי: גרסי' בפרק קמא דראש השנה דף יב: תניא באחד בתשרי ראש השנה לירקות ולמעשרות ולנדרים. ולנדרים למאי הלכתא לכדתניא המודר הנאה מחבירו לשנה מונה שנים עשר חדש מיום ליום ואם אמר שנה זו אפילו לא עמד אלא עשרים ותשעה באלול עלתה לו שנה ואפילו למאן דאמר יום אחד בשנה אינו חשוב שנה הכא לצעורי נפשיה קביל עליה והא אצטער. ואימא ניסן בנדרים הלך אחר לשון בני אדם והא דתנן הכא אסור בה ובעיבורה אם אמר שנה אחת אסור שלשה עשר חדש ולא אמרינן לא היתה דעתו על שנה מעוברת אלא כסתם השנים שהם שנים עשר חדש אלא בנדרים הלך אחר לשון בני אדם ובין פשוטה ובין מעוברת קרויה שנה ואם עמד בחורף ואמר בשנה זו אין אומרים הלך אחר הרוב שנים ורוב שנים לאו מעוברות נינהו ויעלה לו אדר שני במקום אלול וכי מטי זמן ראש חדש אלול לישתרי קא משמע לן דהכי גרסינן בירושלמי ה"ו תשרי ראש השנה לנדרים שלא תאמר יעלה ראש החודש אדר תחת אלול ויהא מותר באלול לפום כן צריך למימר אסור בה ובעבורה: גמ' תניא אדר ראשון כותב אדר ראשון אדר שני כותב סתם דברי רבי מאיר רבי יהודה אומר אדר ראשון כותב סתם שני כותב תניין והלכה כר' יהודה:
-
-
-
-### Halakhah 3
-
-###### Rosh on Nedarim 8:3:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:3:1)
-
-
-מתני' ר' יהודה אומר קונם יין שאני טועם עד א הפסח אינו אסור אלא עד לילי הפסח שלא נתכוין זה אלא עד שעה שדרך בני אדם לשתות יין אמר קונם בשר שאני טועם עד שיהא הצום אינו אסור אלא עד לילי הצום שלא נתכוין זה אלא עד שעה שדרך בני אדם לאכול בשר ר' יוסי בנו אומר קונם שום שאני טועם עד שתהא שבת אינו אסור אלא עד לילי שבת שלא נתכוין זה אלא עד שעה שדרך בני אדם לאכול שום. הרמב"ם ז"ל כתב דאין הלכה כר"י ובנו וחילק בין לא נתכוין דהכא ללא נתכוין זה אלא לשם אכילה ושתייה דסוף פירקין ובין לא נתכוין דלעיל (נדרים דף נה:) דטעון והזיע ובעיני נראה שאין לחלק דגבי לביתך שאני נכנס וטיפת צונן שאני שותה אנן סותרין דבריו מפני כוונתו והנדר בטל לגמרי כל שכן שנלך אחר כוונתו לזמן נדרו והכוונה זו בריאה וטובה שאינו רוצה להיות נמנע מן המצוה:
-
-
-
-### Halakhah 4
-
-###### Rosh on Nedarim 8:4:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:4:1)
-
-
-האומר לחבירו קונם שאני נהנה לך אם אין אתה בא ונוטל לבניך כור של חטים ושתי חביות של יין הרי זה יכול להפר נדרו שלא על פי חכם ויאמר לו כלום אמרת לי אלא משום כבודי זה הוא כבודי וכן האומר לחבירו קונם שאתה נהנה לי אם אין אתה נותן לבני כור אחד של חטים ושתי חביות של יין רבי מאיר אומר אסור עד שיתן וחכמים אומרים אף זה יכול להפר נדרו שלא על פי חכם ויאמר לו הריני כאילו התקבלתי: טעמא דאמר ליה זה כבודי הריני כאילו התקבלתי הא אי לא אמר הכי נדר הוי ולאו זירוזין הוי מאי טעמא ברישא אמר ליה לאו כלבא אנא דמתהנינא מינך ואת לא מתהנית מינאי בסיפא אמר ליה לאו מלכא אנא דמהנינא לך ואת לא מהנית לי. ירושלמי הי"א מה אנן קיימין אם זה אומר מפני כבודי וזה אומר מפני כבודך אמרתי דברי הכל מותר אלא כינן קיימין בסתם:
-
-
-
-### Halakhah 5
-
-###### Rosh on Nedarim 8:5:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/8:5:1)
-
-
-היו מסרבין בו לישא את בת אחותו ואמר קונם שהיא נהנית לי לעולם וכן המגרש את אשתו ואמר קונם שהיא נהנית לי לעולם הרי אלו מותרות ליהנות לו שלא נתכוין זה אלא לשם אישות היה מסרב בחברו שיאכל אצלו ואמר קונם לביתך שאני נכנס טיפת צונן שאני טועם לך מותר ליכנס לביתו ולשתות ממנו צונן שלא נתכוין זה אלא לשם אכילה ושתייה וגם באכילה ושתייה הוא מותר שהרי לא הוציא בפיו ולא דמי לרישא דאישות בכלל הנאה היא:
-
-
-
-## Chapter 9
-
-
-### Halakhah 1
-
-###### Rosh on Nedarim 9:1:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:1:1)
-
-
-רבי אליעזר אומר פותחין לאדם בכבוד אביו ואמו וחכמים אוסרין אמר רבי צדוק עד שפותחין לו בכבוד אביו ואמו יפתחו לו בכבוד המקום אמר ליה אם כן אין נדרים ומודים חכמים לרבי אליעזר בדבר שבינו לבין אביו ואמו שפותחין לו בכבוד אביו ואמו: גמ' מאי אין נדרים אמר אביי א"כ אין נדרים ניתרין יפה ורבא אמר א"כ אין נדרים נשאלין לחכם: ירושלמי ה"א הכל מודים בכבוד רבו שאינו מעמיד דתנינן ומורא רבך כמורא שמים הלכך אין פותחין: גרסינן לעיל בפרק ד' נדרים (נדרים דף כב.) בר ברתיה דרבי ינאי סבא נדר אתא לקמיה דר' ינאי אמר ליה אילו ידעית דהוו פתחין פנקסך וממשמשין בעובדך מי נדרת א"ל לא ושריא א"ר אבא מאי קראה ואחר נדרים לבקר ואע"ג דפתח רבי ינאי ליה אנן לא פתחינן ליה בהא ולא פתחינן בהדא אוחרניתא דאמר רבה בר בר חנה אמר רבי יוחנן מאי פתח ליה רשב"ג לההוא גברא יש בוטה כמדקרות חרב ולשון חכמים מרפא ולא פתחינן בהדא אוחרינתא דתניא ר' נתן אומר כל הנודר כאילו בנה במה והמקיימו כאילו מקריב עליו קרבן בסיפא לא פתחינן ברישא אביי אמר פתחינן רבא אמר לא פתחינן והלכתא לא פתחינן לא ברישא ולא בסיפא ולא פתחינן בהא דאמר שמואל כל הנודר אפי' מקיימו נקרא רשע: ירושלמי שם רבי ירמיה בעי את אומר פותחין לו בכבוד אביו ואמו דברים שבין אביו ואמו ודכותיה יפתחו לו בכבוד דברים שבינו לבין המקום איזהו כבוד המקום כגון סוכה שאני עושה לולב שאני נוטל תפילין שאני נותן והיינו כבוד המקום משמע ליה דלנפשיה הוא דמהני כהדא אם צדקת מה תתן לו או מה מידך יקח כי ירבו פשעיך מה תעשה לו: מתני' ועוד אמר רבי אליעזר פותחין בנולד וחכמים אוסרין כיצד אמר קונם שאני נהנה לאיש פלוני ונעשה סופר או שהיה משיא את בנו בקרוב ואמר אילו הייתי יודע שנעשה סופר או שיהיה משיא את בנו בקרוב לא הייתי נודר קונם לבית זה שאני נכנס ונעשה בית הכנסת ואמר אילו הייתי יודע שנעשה בית הכנסת לא הייתי נודר רבי אליעזר מאיר וחכמים אוסרין: גמ' מאי טעמא דר' אליעזר אמר רב חסדא אמר קרא כי מתו כל האנשים המבקשים את נפשך והא מיתה נולד היא מכאן שפותחין בנולד ורבנן מאי טעמייהו הנהו מי מתו והאמר רבי יוחנן משמיה דר' שמעון בן יהוצדק כל מקום שנאמר נצים ונצבים אינו אלא דתן ואבירם אלא שירדו מנכסיהם ועני חשוב כמת. ירושלמי ה"ד ולאו נולד הוא א"ר זעירא העניות מצויה ועוד שואל שם ה"א ותהות לאו נולד הוא א"ר זעירא התהות מצויה: לעיל (נדרים דף כג.) רבי שמעון בר' הוה ליה נדרא למישרי אתא לקמיה דרבנן אמרו ליה כמה זימנין אדעתא דהכי מי נדרת אמר להו אין הוו קא מצטערי רבנן מן שמשא לטולא ומן טולא לשמשא אמר ליה בטנית בריה דאבא שאול בן בטנית מי נדרת אדעתא דמיצטערין רבנן אמר ליה לא ושריוה רבנן ר' ישמעאל בר' יוסי הוה ליה נדרא למישרי אתא לקמיה דרבנן אמרו ליה כמה זימנין מי נדרת אדעתא דהכי אמר להו אין כיון דחזא ההוא קצרא דהוי קא מצטערין רבנן מחייה אמר להו אדעתא דמחיין קצרא לא נדרי ושרו ליה רבנן אמר ליה רב אחא מדיפתי לרבינא והא הוה ליה נולד ותנן אין פותחין בנולד אמר ליה לאו נולד הוא שכיחי אפקורא דמצערי רבנן: גרסינן בפרק השולח (גיטין דף לה:) איבעיא להו צריך לפרט את הנדר או לא רב פפא אמר צריך ר"נ בר רב יצחק אמר אין צריך דאי אמרת צריך זימנין דגייז ליה לדיבוריה וחכם מאי דשמע מיפר ורב פפא אמר צריך משום איסורא והלכתא כרב פפא: ירושלמי פ' השותפין ה"ד חד בר נש נדר דלא מרווח אתא לגבי דרבי יודן בר שלום אמר ליה מאי אישתבעית אמר ליה דלא מרווחנא אמר ליה וכן בר נש עבד אמר ליה קוביוסטוס אנא אמר ברוך שבחר בהם שאמרו צריך לפרט את הנדר:
-
-
-
-### Halakhah 2
-
-###### Rosh on Nedarim 9:2:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:2:1)
-
-
-תניא המודר מחבירו אין מתירין לו אלא בפניו מנהני מילי אמר רב נחמן ואיתימא רבי יוחנן דכתיב ויאמר ה' אל משה במדין לך שוב מצרימה אמר לו במדין נדרת לך והתר נדרך במדין דכתיב ויואל משה לשבת את האיש ואין אלה אלא שבועה דכתיב ויבא אותו באלה וכתיב וגם במלך נבוכדנצר מרד אשר השביעו באלהים ומאי מרדותיה דאתשיל אשבועתיה שלא בפניו המודר הנאה מחבירו פי' הרב ר' אליעזר ממי"ץ שנדר לדעת חבירו אין מתירין לו אלא בפניו פירוש מדעתו כמו אין חבין לו לאדם אלא בפניו דהיינו מדעתו דכיון דלדעתו נדר איך להתיר לו אלא מדעתו מיהו אם התירו שלא מדעתם הויא התרה כדחזינא בצדקיהו שהיה צדיק גמור והתיר נדרו שלא בפני נבוכדנצר ואסור לחכם להתירו והם הוצרכו לעשות מפני אימת מלכות ומקשינן מהא דאמרינן בפ' השולח (גיטין דף לה:) גבי אלמנה שנמנעו מלהשביעה והתקינו שתהא נודרת ליתומים ופריך עלה בגמ' וליחוש דלמא אזלא לגבי חכם ושרי לה והא אין מתירין אלא בפניו והיא נדרה ליתומים ושלא מדעתם לא הויא התרה ומתרצינן דבדיעבד הויא התרה כדפרישית ועוד היה אומר רבינו תם ז"ל דאין צריך בפניו היכא שהנודר עשה מדעתו ולא מחמת טובה שעשה לו אלא דוקא דומיא דמשה דמחמת הנדר נתן לו יתרו בתו וכן צדקיהו היה מסור ביד נבוכדנצר להורגו כדי שלא יתגלה קלונו ועל ידי השבועה הניחו ודוקא כי האי גוונא בעי בפניו. וכן מוכיח בסוטה פרק ואלו נאמרים (סוטה דף לו:) דאמר ליה יוסף לפרעה אבי השביעני ואמר ליה זיל איתשיל אשבועתך אלמא היה יכול להתיר שלא בפני יעקב ואי לאו הלכתא לא הוה קבע ליה בהש"ס ולישנא דהמודר הנאה מחבירו לא משמע כפירוש זה מיהו צריך לפרש כן מדמייתי עלה ההיא דצדקיהו ובירושלמי פ' השותפין ה"ד נמי איכא המודר הנאה מחבירו בפניו אין מתירין לו אלא בפניו מפני החשד מפני הבושה ולמעלה בפ"ז סימן ד כתבתי וההיא משמע כפשטיה שנדר הנאה ממנו בפניו:
-
-
-
-### Halakhah 3
-
-###### Rosh on Nedarim 9:3:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:3:1)
-
-
-מתני' ר"מ אומר יש דברים שהן כנולד ואינן כנולד ואין חכמים מודים לו ויש נוסחאות וחכמים מודים לו כיצד אמר קונם שאני נושא את פלונית שאביה רע אמרו לו מת או שעשה תשובה קונם שאני נכנס לבית זה שכלב רע בתוכו או שנחש רע בתוכו אמרו לו מת הכלב או נהרג הנחש הרי הן כנולד ואינו כנולד וחכמים מודים לו: גמ' מיתה נולד הוא אמר רב הונא נעשה כתולה נדרו בדבר ר' יוחנן אמר כבר מת וכבר עשה תשובה קאמרי ליה ואיתותב ר' יוחנן. ירושלמי ה"ג מפני שהוא כתולה נדרו בדבר כאומר קונם שאני נהנה לאיש פלוני כל זמן שהוא לבוש שחורים לבש לבנים מותר ר' זעירא בשם רבי יוחנן אף הוא אינו צריך היתר חכם וסוגיא דהש"ס משמע כאותה הגירסא וחכמים מודים לו וכן כתב הרמב"ם ז"ל פ"ח הל"ב כר"מ: מתני' ועוד אמר רבי מאיר פותחין לו לאדם מן הכתוב בתורה ואומרים לו אילו היית יודע שאתה עובר על לא תקום ולא תטור ולא תשנא את אחיך בלבבך ואהבת לרעך כמוך וחי אחיך עמך שמא יעני הוא ואין אתה יכול לפרנסו ואמר אילו הייתי יודע כן לא הייתי נודר הרי זה מותר: גמ' א"ל רב חנא בר רב קטינא לרבה ולימא כל דמיעני לאו עלי נפיל מאי דמטי ליה לפרנסו בהדי כולי עלמא מפרניסנא ליה אמר ליה כי תני מתני' בקרובים שאני אומר כל הנופל אינו נופל ליד גבאי תחלה:
-
-
-
-### Halakhah 4
-
-###### Rosh on Nedarim 9:4:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:4:1)
-
-
-מתני' פותחין לו לאדם בכתובת אשתו מעשה באחד שנדר מאשתו הנייה והיתה כתובתה ארבע מאות זוז ובאת לפני ר' עקיבא וחייבו ליתן לה כתובתה אמר ליה רבי שמנה מאות דינרים הניח אבא נטל אחי ארבע מאות ואני ארבע מאות לא דיה שתטול היא מאתים ואני מאתים אמר לו רבי עקיבא אפילו אתה מוכר שער ראשך אתה נותן לה כתובתה אמר אילו הייתי יודע לא הייתי נודר והתירו רבי עקיבא: גמ' אפילו אתה מוכר שער ראשך וכו'. שמעת מינה אין מסדרין לב"ח אר"נ בר יצחק לומר שאין מקרעין שטר כתובה מדפריך הכא סתמא דהש"ס שמע מינה אין מסדרין ומשני רב נחמן בר יצחק דהוא בתראה לומר שאין מקרעין וכו' משמע דהלכתא דמסדרין ודלא כרבינו תם שפוסק דאין מסדרין בפרק המקבל סי' טז:
-
-
-
-### Halakhah 5
-
-###### Rosh on Nedarim 9:5:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:5:1)
-
-
-פותחין בשבתות ובימים טובים בראשונה היו אומרים אותם הימים מותרין ושאר כל הימים אסורים עד שבא ר' עקיבא ולימד שהנדר שהותר מקצתו הותר כולו כיצד אמר קונם שאני נהנה לכולכם הותר אחד מהן הותרו כולן שאני נהנה לזה ולזה הותר הראשון הותרו כולן הותר אחרון האחרון מותר וכולן אסורין שאני נהנה לזה קרבן ולזה קרבן צריכין פתח לכל אחד ואחד. הא דקתני במתני' הותר הראשון הותרו כולם אוקימנא בפרק ארבעה נדרים (נדרים דף כו:) כגון שתלאן זה בזה דאמר פלוני ופלוני ופלוני ופלוני דיקא נמי דקתני עלה בברייתא הותר האמצעי הימנו ולמטה מותר הימנו ולמעלה אסור: גמ' צריכין פתח לכל אחד ואחד אמר רבא הא מני ר' שמעון היא דאמר עד שיאמר שבועה לכל אחד ואחד כתב הרמב"ן ז"ל אע"ג דקי"ל רבי יהודה ורבי שמעון הלכה כר' יהודה בהא כיון דסתם לן כרבי שמעון הלכה כוותיה ואע"ג דאין סדר למשנה ודלמא סתם ואח"כ מחלוקת הוא הא אשכחן סתמא אחרינא כוותיה בפרק שני דקידושין דף מו. התקדשי לי בזו התקדשי לי בזו ואוקימנא כר"ש דהתם אזלא סוגיא כוותיה ושקלי וטרי אמוראי אליביה: גרסינן בפ"ק דתענית דף יב. יחיד שקיבל עליו תענית כל השנה כולה ופגעו בו ימים טובים הכתובים במגילת תענית אם נדרו קודם לגזירתינו תדחה את גזירתינו מפני נדרו ואם גזירתינו קדמה לנדרו ידחה נדרו מפני גזירתינו י"מ אע"ג דנדרים חלים על דבר מצוה כדבר הרשות וימים טובים ושבתות נמי צריכין פתח אפ"ה בימים אלו של דבריהם עשו בהם חזוק יותר משל תורה ויש מפרשים ידחה נדרו שילך אצל חכם ופותח לו בכך כשם שפותחין בשבתות ובימים טובים וכתב הרמב"ן ז"ל האי פירושא בתרא פירושא דמסתבר הוא אלא מיהו חזינן למקצת רבוותא דאמרי דהאי ידחה נדרו דקתני לאו נדר ממש הוא דאפקיה בלשון הרי עלי נדר אלא קבלת תענית בעלמא הוא וקבלת תענית לא חמירא כנדרים ממש למיעקר ימים טובים ואפילו דמגילת תענית כדאמרי' התם בפ"ק דתענית שם: גבי לוה אדם תעניתו ופורע וכי נדר הוא דלא סגי דלא משלם וכו' ולאידך לישנא דקאמר לא יהא אלא נדר משמע דמכל מקום נדר גמור לא הוי הלכך תדחה קבלתו מפני גזרתינו: בירושלמי פ' קונם יין ה"ב נדר להתענות ונמצאו ימים טובים של מגילת תענית רבי חזקיה ור' יודן תרוייהו אמרין ור' ירמיה בשם רב חייא בר אבא ח"א מתענה ואינו משלים וח"א לוקה וא"צ היתר חכם פירוש לוקה מכת מרדות מדרבנן:
-
-
-
-### Halakhah 6
-
-###### Rosh on Nedarim 9:6:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:6:1)
-
-
-פותחין לו לאדם בכבוד עצמו ובכבוד בניו ואומרים לו אילו היית יודע שלמחר יהו מדתו של פלוני כך הוא אומרים עליך כך הוא ווסתו של פלוני מגרש את נשיו ועל בנותיך יהו אומרים בנות גרושה הן ומה ראתה אמן של אלו להתגרש ואמר אילו הייתי יודע שהוא כן לא הייתי נודר ה"ז מותר:
+ת"ר שנים ששאלו חלוק אחד זה לילך בו שחרית לבית המדרש וזה לילך בו ערבית לבית המדרש. וזה עירב עליו לצפון וזה עירב עליו לדרום זה שעירב עליו לצפון מהלך לצפון כרגלי מי שעירב עליו לדרום וזה שעירב עליו לדרום מהלך לדרום כרגלי מי שעירב עליו לצפון. ואם מיצעו עליו את התחום הרי אלו לא יזוזו ממקומם. פי' לכל אדם יש לו ממקום שביתתו אלפים אמה לכל רוח ואם הניח עירובו בסוף אלפים אמה למזרח שמה קנה שביתתו. ומשם יש לו אלפים אמה לכל רוח נמצא שאין לו למערב ביתו אפילו אמה אחת. ואם הניח עירובו לסוף אלף למזרח הפסיד אלף למערב. הלכך אם הניח זה עירובו למזרח לסוף אלף וזה למערב לסוף אלף כל אחד מהן מוליכו מביתו אלף אמה עד מקום שגם חבירו יכול לילך:
 
 
 
 ### Halakhah 7
 
-###### Rosh on Nedarim 9:7:1
+###### Rosh on Beitzah 5:7:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/9:7:1)
-
-
-קונם שאני נושא לפלונית כעורה והרי היא נאה שחורה והרי היא לבנה קצרה והרי היא ארוכה מותר בה ולא מפני שהיא כעורה ונעשית נאה שחורה ונעשית לבנה קצרה ונעשית ארוכה אלא שהנדר טעות ומעשה באחד שנדר מבת אחותו הנייה והכניסוה לבית ר' ישמעאל וייפוה ואמר לו רבי ישמעאל ברי מזו נדרת אמר לו לאו והתירו ר' ישמעאל: גמ' מעשה לסתור חסורי מיחסרא והכי קתני רבי ישמעאל אומר אפילו כעורה ונעשית נאה ומעשה בא לפני רבי ישמעאל כו':
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:7:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:7:1)
 
 
-
-## Chapter 10
-
-
-### Halakhah 1
-
-###### Rosh on Nedarim 10:1:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:1:1)
-
-
-נערה המאורסה אביה ובעלה מפירין נדריה גמ' למה ליה למימר ואין צ"ל שקיים אחד מהם השתא יש לומר הפר זה בלא זה ולא כלום קיים אחד מהם צריכא למימר כי איצטריך כגון שהפר אחד וקיים אחד וחזר המקיים ונשאל על הקמתו מהו דתימא מאי דאוקי הא עקריה קא משמע לן עד דמפירין שניהם בבת אחת כלומר שלא יהא הפסק ושעה בין שתי ההפרות שלא יהיה האחרון ראוי להפר כגון הכא שקודם שנשאל לא היה ראוי להפר הלכך נתבטלה הפרתו ואפילו אם יפר הראשון עמו פעם שנית אינו מועיל ויש מפרשים דיש תקנה שיפר הראשון עמו פעם שנית וראשון עיקר. וכן משמע לישנא דמתניתין דמדמי קיים אחד מהם להפר ולא הפר השני ביום שמועתו דשוב אין תקנה. ונערה המאורסה דאביה ובעלה מפירים נדריה מנלן אמר רבה דאמר קרא ואם היו תהיה לאיש ונדריה עליה מכאן לנערה המאורסה שאביה ובעלה מפירין נדריה ואף נדרים שנדרה קודם שנתארסה האב והארוס מפירים אותן דהכי משמע לישנא דקרא ואם היו תהיה לאיש ונדריה עליה דארוס מיפר בקודמין משום שותפותיה דאב אבל נשאת אין הבעל מיפר נדרים שהיו עליה דאין הבעל מיפר בקודמין דכתיב אם בית אישה נדרה:
-
-
-
-### Halakhah 2
-
-###### Rosh on Nedarim 10:2:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:2:1)
-
-
-איבעיא להו בעל מיגז גייז או מיקלש קליש היכי קא מיבעיא ליה כגון דנדרה מתרין זיתים ושמע ארוס והפר לה ואכלתינון אי אמרינן מיגז גייז לקיא אי אמרי' מיקלש קליש איסורא בעלמא הוא דאיכא תא שמע אימתי אמרו מת הבעל נתרוקנה רשות לאב בזמן שלא שמע הבעל קודם שמת או ששמע והפר או שמע ושתק ומת בו ביום זו היא ששנינו מת הבעל נתרוקנה רשות לאב ומיפר האב ביום שמועה ואינו צריך שיפר ביום ששמע הבעל דכיון שמת הבעל ביום שמועתו ירש האב זכותו ומיפר ביום שמועתו ולא נתקיים הנדר בשמיעת הבעל כיון שמת ביום שמועתו שמע אביה והפר לה ולא הספיק הבעל לשמוע עד שמת חוזר האב ומיפר חלקו של בעל אמר רבי נתן הן הן דברי בית שמאי אבל בית הלל אומרים אין יכול להפר שמע מינה לבית שמאי מיגז גייז לבית הלל מיקלש קליש שמע מינה:
-
-
-
-### Halakhah 3
-
-###### Rosh on Nedarim 10:3:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:3:1)
-
-
-אמר רבי יוחנן נשאלין על ההקם ואין נשאלין על ההפר בעי רבא קיים ליכי קיים ליכי ונשאל על ההקם ראשון מהו ת"ש דאמר רבה אם נשאל על הראשונה שניה חלה עליו:
-
-
-
-### Halakhah 4
-
-###### Rosh on Nedarim 10:4:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:4:1)
-
-
-בעי רבא קיים ליכי ומופר ליכי ולא תחול הקמה אא"כ חלה הפרה מהו ת"ש פלוגתא דר' מאיר ור' יוסי דתנן הרי זה תמורת עולה תמורת שלמים הרי זה תמורת עולה דברי ר' מאיר ר' יוסי אומר אם לכך נתכוין תחלה הואיל ואי אפשר לקרות שני שמות כאחת דבריו קיימין ואפילו ר"מ לא קאמר אלא דלא אמר לא תחול זה אלא א"כ תחול זה אבל הכא דאמר לא תחול הקמה אלא אם כן תחול הפרה ר"מ נמי מודה דהפרה חלה פירש ה"ר אליעזר ז"ל ממי"ץ וההקמה לאו כלום הוא ויש מפרשים כיון דחלו שניהם לא ידעינן אם הוקם או מופר. בעי רבא קיים ומופר ליכי בבת אחת מהו תא שמע דאמר רבה דכל שאינו בזה אחר זה אפילו בבת אחת אינו הלכך הכא נמי ליתא לא הקמה ולא הפרה: בעי רבא קיים ליכי היום מהו מי אמרינן כמאן דאמר מופר ליכי למחר או דלמא הא לא אמר לה ואם תמצא לומר הא לא אמר לה מופר ליכי למחר מהו מי אמרינן למחר לא מצי מיפר דהא קיימיה לנדריה היום או דלמא כיון דלא אמר קיים ליכי היום כי אמר מופר ליכי למחר מהיום קאמר לה את"ל כיון דמקיימיה היום למחר כמאן דאיתיה דמי קיים ליכי שעה מהו מי אמרינן כמ"ד מיפר ליכי לאחר שעה או דלמא הא לא אמר ואת"ל הא לא אמר קיים ליכי שעה מופר ליכי לאחר שעה מאי מי אמרי' כיון דקיימו קיימו או דלמא כיון דכולי יומא בר הקמה ובר הפרה הוא כי אמר מופר ליכי לאחר שעה מהני ולא איפשיטא ואזלינן לחומרא: מתני' מת האב לא נתרוקנה רשות לבעל מת הבעל נתרוקנה רשות לאב בזה יפה כח האב מכח הבעל בדבר אחר יפה כח הבעל מכח האב שהבעל מיפר בבגר והאב אינו מיפר בבגר: גמ' מת הבעל נתרוקנה רשות לאב מנלן אמר רבה דאמר קרא ואם היו תהיה לאיש ונדריה עליה מקיש קודמי הוויה שניה לקודמי הוייה ראשונה מה קודמי הוייה ראשונה אב מיפר לחודיה אף קודמי הוייה שניה אב מיפר לחודיה ואימא ה"מ נדרים שלא נראו לארוס אבל: בנדרים שנראו לארוס לא מצי אב מיפר לחודיה אי בנדרים שלא נראו לארוס מבנעוריה בית אביה נפקא: מתני' נדרה והיא ארוסה ונתגרשה בו ביום ונתארסה בו ביום אפי' למאה אביה ובעלה האחרון מפירין נדריה זה הכלל כל שלא יצאת לרשות עצמה שעה אחת אביה ובעלה האחרון מפירין נדריה: גמ' מנהני מילי דארוס אחרון מיפר נדרים שנראו לארוס ראשון אמר שמואל דאמר קרא ואם היו תהיה לאיש ונדריה עליה נדרים שהיו עליה כבר ודלמא ה"מ בנדרים שלא נראו לארוס הראשון אבל נדרים שנראו לארוס הראשון לא מצי מיפר ארוס אחרון עליה קרא יתירא הוא: איבעיא להו גירושין כשתיקה דמו או כהקמה דמו. למאי נפקא מיניה כגון דנדרה ושמע בעלה וגירשה ואהדרה ביומיה אי כשתיקה דמי מצי מיפר לה אי כהקמה דמי לא מצי מיפר לה ולא איפשיטא ואזלינן לחומרא: מתני' דרך תלמידי חכמים עד שלא היתה בתו יוצאה מאצלו אומר לה כל נדרים שנדרת בתוך ביתי הרי הן מופרין וכן הבעל עד שלא תכנס לרשותו אומר לה כל נדרים שנדרת עד שלא תכנס לרשותי הרי הם מופרין שמשתכנס לרשותו אינו יכול להפר:
-
-
-
-### Halakhah 5
-
-###### Rosh on Nedarim 10:5:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:5:1)
-
-
-גמ' בעי רמא בר חמא בעל מהו שיפר בלא שמיעה ושמע אישה דוקא או לאו דוקא ולא איפשיטא: בעי רמי בר חמא חרש מהו שיפר לאשתו את"ל בעל מיפר בלא שמיעה דבר מישמע הוא אבל חרש דלאו בר מישמע הוא היינו דר' זירא דאמר ר' זירא כל הראוי לבילה אין בילה מעכבת בו או דלמא ושמע אישה לא מעכבא אמר רבא תא שמע ושמע אישה פרט לאשת חרש והאי דלא מייתי הך ברייתא למיפשט בעיא קמייתא דוקא חרש דלאו בר מישמע הוא אבל איניש דעלמא דבר מישמע הוא לא מעכבא שמיעה. משום דאיכא למימר לתנא גופיה מספקא ליה באיניש דעלמא ותנא חרש דפשיטא ליה. איבעיא להו בעל מהו שיפר לשתי נשיו כאחת אותה דוקא או לאו דוקא אמר רבינא תא שמע אין משקין שתי סוטות כאחת מפני שלבה גס בחבירתה רבי יהודה אומר לא מן השם הוא זה אלא משום שנאמר והשקה אותה לבדה ופשט רבינא מר' יהודה דאותה דוקא משמע ותנא קמא נמי לא פליג אדיוקא דאותה אלא טעמא דקרא קא מפרש ואמרינן בפ"ק דסוטה דף ח. דתנא קמא רבי שמעון הוא דדריש טעמא דקרא ומה טעם אמר קרא אותה לבדה שלא יהא לבה גס בחבירתה הלכך לכולי עלמא דוקא ואין אדם מיפר לשתי נשיו כאחת הרמב"ם ז"ל:
-
-
-
-### Halakhah 6
-
-###### Rosh on Nedarim 10:6:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:6:1)
-
-
-מתני' בוגרת ששהתה שנים עשר חדש ואלמנה שלשים יום ר"א אומר הואיל ובעלה חייב במזונותיה יפר וחכמים אומרים אין הבעל מיפר עד שתכנס לרשותו. שומרת יבם בין ליבם אחד בין לשני יבמין ר' אליעזר אומר יפר ר' יהושע אומר לאחד ולא לשנים ור' עקיבא אומר לא לאחד ולא לשנים והלכתא כר' עקיבא דבן עזאי סבר כוותיה ורבנן דמתניתין נמי אמרי אין הבעל מיפר עד שתכנס לרשותו אע"ג דהגיע זמן ואוכלת משלו:
-
-
-
-### Halakhah 7
-
-###### Rosh on Nedarim 10:7:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:7:1)
-
-
-האומר לאשתו כל נדרים שתדור מכאן ועד שאבא ממקום פלוני הרי הן קיימין לא אמר כלום הרי הן מופרין רבי אליעזר אומר מופר וחכמים אומרים אינו מופר וכו' לעיל (נדרים דף עב:) תניא האומר לאפוטרופוס כל נדרים שתדור אשתי עד שאבא ממקום פלוני הפר לה והיפר לה יכול יהו מופרין תלמוד לומר אישה יקימנו ואישה יפירנו דברי ר' יאשיה אמר לו ר' יונתן מצינו בכל התורה כולה ששלוחו של אדם כמותו והלכתא כר' יאשיה ובנזיר יב: פריך ומי איכא מידי דאיהו לא מצי עביד ומשוי שליח ומוקי לה כרבי אליעזר אבל לרבנן כיון דאיהו לא מצי להפר כל זמן שלא נדרה גם שליח לא מצי משוי הלכך בנדרים העתידה לידור פשיטא דלא מצי לשוויי שליח ואפילו בנדרים שנדרה כבר קאמר רבי יאשיה דלא מצי משוי שליח דקרא קדריש אישה יקימנו ואישה יפירנו והא דנקט שתדור ואליבא דרבי אליעזר ולא נקט שנדרה ואליבא דרבנן דאורחא דמילתא נקט אי נמי להודיעך כח דהיתירא אליבא דרבי יונתן וקיימא לן כרבי יאשיה דבשל תורה הלך אחר המחמיר הרמב"ם ז"ל וכן כתב ה"ר אלפסי ז"ל בפ' השואל סי' תקיב דאינן מופרין: הפרת נדרים כל היום ויש בדבר להקל ולהחמיר כיצד נדרה בליל שבת מיפר בליל שבת וביום השבת עד שתחשך נדרה עם חשיכה מיפר עד שלא תחשך שאם לא היפר וחשכה אינו יכול להפר: גמ' תניא הפרת נדרים כל היום ר' יוסי ברבי יהודה ור' אלעזר בר' שמעון אומרים מעת לעת אמר רבי שמעון בן פזי אומר ר' יהושע בן לוי אין הלכה כאותו הזוג לוי סבר למיעבד עובדא כהני תנאי אמר ליה רב הכי אמר חביבי אין הלכה כאותו הזוג ואית ספרים דגרסי דהלכה כאותו הזוג משום דבשילהי מסכת שבת דף קנז. גרסינן והלכתא הפרת נדרים מעת לעת. ומפרשי סבר למיעבד כי הני תנאי כלומר תנא דמתניתין ותנא קמא דברייתא דאמרי כל היום אמר ליה רב הכי אמר חביבי הלכה כאותו הזוג ואפילו אי גרסינן אין הלכה כאותו הזוג מצינו למימר דסתמא דהש"ס פליג אדר' יהושע בן לוי ובכל ספרים גרסינן הכא חייא בר רב שדי גירא ובדיק רבה בר רב הונא הוה יתיב וקאים ולפי הספרים דגרסינן הלכה יש לפרש חייא בר רב כשהיתה אשתו נודרת לא היה מתיר לה מיד אלא היה שותק כדי לקנטרה כאילו היה רוצה לקיים נדרה והיה זורק חץ בכותל לכוין בצל שיתיר לה למחרת קודם שתגיע חמה לאותו מקום ורבה בר רב הונא הוה יתיב וקאים כדי לידע מדת צילו שיכוין בו אבל לספרים דגרסינן אין הלכה כאותו הזוג אין מקומו כאן אלא לקמן בשמעתין ורבינו חננאל ז"ל לא גריס במסכת שבת הלכתא הפרת נדרים מעת לעת וכן הרב אלפסי ז"ל לא גריס ליה ופסיק התם דהפרת נדרים כל היום וראוי להחמיר כמותם: תנן התם מפירין נדרים בשבת ונשאלין נדרים שהן לצורך השבת בשבת איבעיא להו מפירין נדרים בשבת לצורך השבת או דלמא אפילו שלא לצורך השבת ופשטינן תנאי היא למאן דאמר הפרת נדרים כל היום טפי לא אפילו שלא לצורך השבת למאן דאמר מעת לעת לצורך השבת אין שלא לצורך השבת לא ואם נדרה בערב השבת מפר לה בשבת אפי' שלא לצורך השבת דהא מסיקנא דנשאלין נדרים בשבת אפילו כשהיה להם אפשר לשאול מבע"י והא דתניא אין מפירין נדרים אלא לצורך השבת כשנדרה בשבת ולמאי דפסקי' הפרת נדרים כל היום מפירין אפילו שלא לצורך השבת והיכא דנדרה שלא בפני בעלה ושמע בעלה והיפר לה והיא לא ידעה שהפר הפרתו הפרה דתניא אישה הפרם וה' יסלח לה במה הכתוב מדבר וכו' ותנן נמי נזיר כג: האשה שנדרה בנזיר והיתה שותה יין ומטמאה למתים הרי זו סופגת את הארבעים הפר לה בעלה והיא לא ידעה שהפר לה והיתה שותה יין ומטמאה למתים אינה סופגת את הארבעים אלא תספוג מכות מרדות: ונשאלין נדרים שהן לצורך השבת איבעיא להו בשלא היה להם איפשר מבעו"י או אפילו כשהיה להן איפשר ת"ש דאיזדקיקו ליה רבנן לבריה דרב זוטרא בריה דר' זירא אפי' בנדרים שהיה להם איפשר מבעוד יום סבר רב יוסף למימר נשאלין נדרים בשבת ביחיד מומחה אין ובשלשה הדיוטות לא מ"ט דמיתחזי כדינא א"ל אביי כיון דסבירא לן אפי' מעומד ואפילו בקרובים ואפי' בלילה לא מיתחזי כדינא:
+איתמר ישראל ונכרי שלקחו חבית ובהמה בשותפות. רב אמר חבית מותרת ובהמה אסורה ושמואל אמר אפילו חבית נמי אסורה. רב אמר חבית מותרת דקסבר יש ברירה ובהמה אסורה דינקי תחומין מהדדי. כלומר כיון שהבהמה יונקין איבריה זה מזה נמצאו תחומין שלה כאילו הן מעורבין זה בזה ולא יתכן בהם ברירה ושמואל אמר אפילו חבית נמי אסורה דקסבר אין ברירה ואמרינן מאי הוי עלה רבי יוחנן אמר אין ברירה ורבי אושעיא אמר יש ברירה ואסיקנא דרבי אושעיא אית ליה ברירה בדרבנן אבל בדאורייתא לית ליה ברירה ואיפסיקא הלכתא כר' אושעיא בההיא דקסבר דבדרבנן יש ברירה וקם ליה רב ור' אושעיא בחדא שיטתא וכיון דקאי כרבי אושעיא שמעינן דהלכתא כוותיה דרב. ולא בירר רב אלפס ז"ל דבריו דהא הש"ס בעי מאי הוי עלה בעיקר מחלוקתם דפליגי בברירה. ומסקינן דאמוראי אחריני נמי פליגי בברירה. והלכתא דיש ברירה בדרבנן. ואכתי לא ידענא בבהמה דאסר רב משום יניקת תחומין אי הלכתא כוותיה. דהא שתיק להו לרב כהנא ולרב אסי. ואיכא למימר דהודה להם כי לא מצא תשובה לדבריהם וחזר בו או דלמא לא חשש לדבריהם אבל לא חזר בו. והרב אלפס שפסק הלכה כרב סבירא ליה דלא חשש להשיב להם. ובעל העטור כתב דמסתברא כיון דלא אמר הלכתא כוותיה דרב שמע מינה דליתא לדרב דר' אושעיא פליג עליה ולרבי אושעיא אפילו בהמה מותרת. וטעמא דרב משום דקא ינקי מהדדי ליתא דהא שתיק רב וכן הלכתא. וכך כתב הר"ז הלוי ז"ל ולי נראה כדבריהם משום דקשיא לי אי אעיקר מחלוקותם דפליגי רב ושמואל בברירה קאמר הש"ס מאי הוי עלה מאי קא מספקא ליה להש"ס הא קיימא לן בכולי הש"ס הלכתא כוותיה דרב באיסורי. ועוד בכמה דוכתי פליגי תנאי בברירה ואמאי מייתי פלוגתא דאמוראי הלכך נראה דמאי הוי עלה קאי אמאי דאסר רב בבהמה משום יניקת תחומין. ושתיק להו רב לדרב כהנא ורב אסי ופשיט ליה ממאי דפליגי רבי יוחנן ור' אושעיא בפלוגתא דרב ושמואל ולא פליגי אלא ביש ברירה או אין ברירה אבל אי יש ברירה תרוייהו שרו ולא אסרינן בהמה משום יניקת תחומין הלכך אמרינן דהדר ביה רב:
 
 
 
 ### Halakhah 8
 
-###### Rosh on Nedarim 10:8:1
+###### Rosh on Beitzah 5:8:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:8:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:8:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:8:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:8:1)
 
 
-אמר רבא אמר רב נחמן הלכה נשאלין נדרים עומד יחידי ובלילה ובקרובים ובשבת ואפילו היה להם איפשר מבעוד יום ורב נחמן לטעמיה דאמר לעיל (נדרים דף כב:) פותחין בחרטה ולא בעי ישוב הדעת הלכך אפילו מעומד ורבן גמליאל דירד מן החמור סבר אין פותחין בחרטה ובעי ישוב הדעת למצוא לו פתח לנדרו ואליבא דהלכתא נמי מי שאינו מתחרט מעיקרא וצריך למצוא לו פתח צריך לישב כי צריך עיונא יתירא דמה שאינו מתחרט מעיקרא היינו לפי שהיה לו תועלת בנדר כגון שרצו אוהביו להעבירו על דעתו לאכול עמהם או להשיא בנו או בתו לפי דעתם וכיוצא בזה ובשביל הנדר נמלט מידם ולא היה רוצה עדיין שלא נדר הלכך צריך למצוא לו פתח שאילו היה יודע שיבא לידי כך היה נמנע מלידור אע"פ שהיה צריך לשמוע לקול אוהביו ולעבור על דעתו ואם הוא משקר לחכם אין התרת חכם כלום:
+אמר שמואל שור של פטם הרי הוא כרגלי כל אדם דאוקמיה ברשותא דכל מאן דזבין ליה והוה ליה כבור של עולי בבל דהוי כרגלי הממלא. של רועה הרי הוא כרגלי אותה העיר שאין דעתו אלא על אנשי אותה העיר ואין בני עיר אחרת באין לקנות הימנו. השואל כלי מחבירו בערב יום טוב הרי הוא כרגלי השואל ביום טוב כרגלי המשאיל:
 
 
 
 ### Halakhah 9
 
-###### Rosh on Nedarim 10:9:1
+###### Rosh on Beitzah 5:9:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:9:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:9:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:9:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:9:1)
 
 
-האומר לאשתו כל נדרים שתדורי אי איפשי שתדורי אין כאן נדר לא אמר כלום יפה עשית אין כמותך ואם לא נדרת מדירך אני דבריו קיימין לא דקדק התנא יפה בלשונו בהא דקאמר שתדורי אלא שנדרת הוא דבעי למיתני דקי"ל כרבנן דאי אפשר להפר קודם שנדרה ואף אחר שנדרה שיזכיר הפרה אבל בקיום מועיל בלשון כל דהו שהרי אף אם שתק ביום שמעו הוי מקויים ולהכי בעינן דוקא מופר ליכי כדי ליתן חילוק בין הפרת הבעל להתרת חכם דהפרת בעל מכאן ולהבא ובלא טעם כמו את בריתי הפר והכי איתא בירושלמי דפירקין ה"י ר' אבהו בשם רבי יוחנן הבעל שאמר אין כאן שבועה אין כאן נדר לא אמר כלום הזקן שאמר מופר לך בטל לך לא אמר כלום אלא זה כהילכתו וזה כהילכתו הבעל אומר מופר לך בטל לך הזקן אומר אין כאן נדר אין כאן שבועה לא יאמר אדם לאשתו בשבת מופר ליכי בטל ליכי כדרך שאומר לה בחול אלא אומר לה טלי אכלי טלי שתי והנדר בטל מאליו א"ר יוחנן צריך שיבטל בלבו תניא ב"ש אומרים מבטל בלבו בשבת ובחול מוציא בשפתיו ובה"א אחד זה ואחד זה מבטל בלבו ואין צריך להוציא בשפתיו י"מ דפלוגתא דב"ש ובית הלל קאי אהיכא דאמר לה טלי ואכלי אבל היכא דלא אמר לה טלי ואכלי לא מהניא הפרה בלב אלא עם טלי ואכלי מועלת הפרה בלב לב"ש בשבת ולב"ה אפי' בחול ומלתא דר' יוחנן אתיא ככולי עלמא וה"ר אליעזר ממי"ץ ז"ל פי' דטלי ואכלי לאו הפרה היא אלא להודיעך שהפר בלבו דאי הויא הפרה אמאי קאמר ר' יוחנן וצריך שיבטל בלבו כיון דאמר לה טלי ואכלי בודאי חשב בלבו שיהא מופר שאינו רוצה להאכיל דבר האסור לה אלא ודאי בכי האי גוונא לא הוי הפרה ולכך אמר ר' יוחנן וצריך שיבטל בלבו כלומר שיאמר בלבו מופר ליכי אבל בשפתיו לא יוציא בקול רם כי ההיא דפ' היה קורא (ברכות דף טו:) לא יברך אדם ברכת המזון בלבו ואם בירך יצא דהיינו שבירך ולא השמיע לאזנו:
+האשה ששאלה מחברתה תבלין ומים ומלח לעיסתה הרי אלו כרגלי שתיהן. ורבי יהודה פוטר במים מפני שאין בהן ממש. מערב יום טוב כרגלי השואל פשיטא לא צריכא אלא שלא מסר לו אלא ביום טוב מסייע ליה לרבי יוחנן דאמר רבי יוחנן השואל כלי מחבירו מערב יום טוב אע"פ שלא נתנו לו אלא ביום טוב הרי הוא כרגליו. ביום טוב כרגלי המשאיל. ואף ע"ג דרגיל דשאיל מיניה מימר אמר דלמא אשכח איניש מעלמא ושאיל מיניה:
 
 
 
 ### Halakhah 10
 
-###### Rosh on Nedarim 10:10:1
+###### Rosh on Beitzah 5:10:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:10:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:10:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:10:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:10:1)
 
 
-מתני' בנזיר דף סא. נשים ועבדים יש להם נזירות חומר בנשים מבעבדים שהוא כופה את עבדו ואינו כופה את אשתו חומר בעבדים מבנשים שהוא מפר את נדרי אשתו ואינו מפר נדרי עבדו הפר לאשתו הפר עולמית הפר לעבדו ויצא לחירות משלים את נזירותו עבר מכנגד פניו ר"מ אומר לא ישתה ר' יוסי אומר ישתה ות"ר למה רבו כופהו לנזירות אבל לא לנדרים ולא לשבועות והוינן בה מ"ש גבי נזירות ומאי שנא גבי נדרים ותירץ אביי דהכי קתני גבי נזירות למה צריך לכפותו לנזירות דכתיב ואמרת אליהם לרבות העבדים ואינו צריך לכפותו לנדרים וא"צ לכפותו לשבועות מאי טעמא אמר קרא להרע או להיטב מה הטבה רשות אף הרעה רשות יצא להרע לאחרים שאין הרשות בידו פי' אם נדר העבד או נשבע על דבר שיש בו עינוי נפש ואצ"ל בנדרים שיש בהן ביטול מלאכה לרבו דאין הנדר והשבועה חלין כלל אלא אוכל ושותה ועושה מלאכה דהרעת אחרים היא כי היכי דלא ליכחוש חיליה והיינו דקאמר א"צ לכפותו לנדרים ולשבועות דלא חל הנדר כלל אבל נזירות חלה עליו דכתיב ואמרת אליהם לרבות העבדים ואע"ג דחל עליו נזירות רבו כופהו לשתות יין דדרשינן לאסור איסר על נפשו מי שנפשו קנויה לו הוא בלא יחל דברו יצא עבד שאין נפשו קנוייה לו שאינו בבל יחל דברו ואם אינו ענין לנדרים שאין הנדר חל כלל תנהו ענין לנזירות דאע"פ שהנזירות חל רבו כופהו לשתות יין ואינו עובר בבל יחל אבל אם נשתחרר משלים נזירותו אבל האשה אינו כופה אותה ואם נדרה שלא לאכול בשר ושלא לשתות יין ואמר לה צאי אכלי ושתי אינו הפרה ואפי' אם כפה אותה עד שיפר לה בלבו כמו שפי' ה"ר אליעזר ממיץ:
+מתני' הגחלת כרגלי הבעלים והשלהבת בכל מקום. גחלת של הקדש מועלין בה השלהבת לא נהנין ולא מועלין:
+
+
+###### Rosh on Beitzah 5:10:2
+
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:10:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:10:2)
+
+
+גמ' ת"ר חמשה דברים נאמרו בגחלת. הגחלת כרגלי הבעלים והשלהבת בכל מקום. גחלת של הקדש מועלין בה והשלהבת לא נהנין ולא מועלין. גחלת של ע"ז אסורה השלהבת מותרת. המוציא גחלת לרה"ר חייב שלהבת פטור. המודר הנאה מחבירו אסור בגחלתו ומותר בשלהבתו. ירושלמי (ה"ד וכ"ה בתוספתא פ"ד) מברכין על השלהבת ואין מברכין על הגחלת. והא דאסרינן לברך בשלהבת ע"ז ואע"ג דשריא משום דיש עמה גחלת ואע"פ שאין הברכה אלא על השלהבת:
 
 
 
 ### Halakhah 11
 
-###### Rosh on Nedarim 10:11:1
+###### Rosh on Beitzah 5:11:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:11:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/10:11:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:11:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:11:1)
 
 
-אמר רבי יוחנן חכם שאמר בלשון בעל ובעל שאמר בלשון חכם לא אמר כלום דתניא זה הדבר חכם מתיר ואין בעל מתיר בעל מיפר ואין חכם מיפר נזיר כב. ואשה שנדרה והתפיס אחר בנדרה כגון שאמר ואני הפר לה אב או הבעל היא מותרת והמתפיס אסור משא"כ בחכם לפי שהחכם עוקר את הנדר מעיקרא ונתבטלה גם ההתפסה אבל בעל מכאן ולהבא הוא עוקר הנדר וכן אם עברה על נדר ואח"כ הפר לה הבעל לוקה מה שאין כן בחכם שם כ: ואם התפיס בעלה בנדרה תו לא מצי מיפר דכמאן דקיים לה דמי. אמר רבי חנינא השותק ע"מ למיקט מיפר אפילו מכאן ועד עשרה ימים ולית הלכתא כר' חנינא דמותבינן ממתני' ואסיקנא בכולהו תיובתא:
+מתני' בור של יחיד כרגלי היחיד. ושל אותה העיר כרגלי אותה העיר. ושל עולי בבל כרגלי הממלא:
 
 
+###### Rosh on Beitzah 5:11:2
 
-## Chapter 11
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:11:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:11:2)
 
 
-### Halakhah 1
+גמ' תניא נהרות המושכין ומעיינות הנובעין הרי הן כרגלי כל אדם. ואפילו הן של יחיד דכיון דניידי לא קנו שביתה והן כרגלי הזוכה בהן תחלה. ואין לפרש כרגלי כל אדם כרגלי כל מי שהוא בידו עתה ואפילו מלאו אחר דהא בתוספתא בהך דנהרות המושכין ומעיינות הנובעין קתני כרגלי הממלא אלמא כרגלי הממלא וכרגלי כל אדם הכל אחד הוא:
 
-###### Rosh on Nedarim 11:1:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:1)
 
+### Halakhah 12
 
-פרק אחד עשר [דף עט ע"א] אלו נדרים שהוא מיפר נדרים שיש בהן עינוי נפש אם ארחץ אם לא ארחץ אם אתקשט ואם לא אתקשט [דף עט ע"ב] אמר רבי יוסי אין אלו נדרי עינוי נפש ואלו הן נדרי עינוי נפש אמרה קונם פירות עולם עלי הרי זה יפר פירות מדינה זו עלי יביא לה ממדינה אחרת פירות חנווני זה עלי אינו יכול להפר ואם לא היתה פרנסתו אלא ממנו ה"ז יפר דברי רבי יוסי: גמ' נדרי עינוי נפש הוא דמיפר שאין בהן עינוי נפש אינו מיפר והתניא בין איש לאשתו בין אב לבתו מלמד שהבעל מיפר בדברים שבינו לבינה אמרי הלין והלין מיפר מיהו נדרי עינוי נפש מיפר לעולם אבל אין בהן עינוי נפש כי איתה תחותיה הוא דמיפר כי מגרש לה חייל עליה נדרא. ודברים שאין בהן עינוי נפש כי מגרש לה חייל עליה נדרא והא תנן (לקמן נדרים דף פה.) קונם שאני עושה לפיך ר' יוחנן בן נורי אמר יפר שמא יגרשנה ותהא אסורה לחזור לו אלמא כי מגרש לה והפר לה מעיקרא הויא הפרה. אמרי הלין והלין הוי הפרה אלא נדרי עינוי נפש מיפר בין לעצמו בין לאחרים אבל אין בהן עינוי נפש לעצמו מיפר לאחרים אינו מיפר פי' לעצמו מיפר כל מה דשייך לעצמו הויא הפרתו הפרה בין כל זמן שהיא תחתיו בין אם גירשה והחזירה הלכך אם גירשה כל זמן שהיא ראויה לשוב אליו לא חל הנדר אבל אם נשאת לאחר חל הנדר דלא מסתבר למימר שיחול הנדר מיד אחר שגירשה ואם יחזירנה פקע הנדר דלא מצינו נדר שחל פעם שיפקע ממילא. לאחרים אינו מיפר כשאין תועלת לעצמו באותו הפרה אלא לאחרים והיינו אחר שנשאת לאחר והכי קתני אלו נדרים שמיפר בין לעצמו בין לאחרים נדרים שיש בהן עינוי נפש. תשלום הברייתא זו בספרי אין לי אלא בעל שאינו מיפר אלא דברים שבינו לבינה ודברים שיש בהם עינוי נפש האב מנין הרי אתה דן וכו' לא זכיתי לדין תלמוד לומר אלה החוקים וגו' בין איש לאשתו בין אב לבתו על כרחיך הרי אתה מקיש את האב לבעל מה הבעל אינו מיפר אלא דברים שבינו לבינה ודברים שיש בהן עינוי נפש. אף האב אינו מיפר אלא דברים שבינו לבינה ודברים שיש בהן עינוי נפש: [דף פ ע"ב] אם ארחץ היכי קאמרה אמר רבא דאמרה הנאת רחיצה עלי לעולם אם ארחץ [היום] ושבועה שלא ארחץ הנאת קישוט עלי לעולם אם אתקשט [היום] ושבועה שלא אתקשט דרבנן סברי רחיצה וקישוט עינוי נפש הוי ורבי יוסי סבר לאו עינוי נפש הוי. כתב הרמב"ם ז"ל והלכתא כרבנן דיחיד ורבים הלכה כרבים ועוד דאמוראי אמרי כוותייהו ואע"ג דאמר רב הונא (לקמן נדרים דף פב.) כולה פירקין רבי יוסי היא ממאי דכיון דקתני ר' יוסי אומר אין אלו נדרי עינוי נפש למה לי למיתנא דברי רבי יוסי שמע מינה מכאן והילך רבי יוסי היא כולהו לאו סתמי נינהו אלא כאילו כתיב בכולן דברי רבי יוסי הלכך לא מיבעיא שלא ארחץ לעולם ושלא אתקשט לעולם דהוי עינוי נפש אלא אפילו שלא ארחץ שלא אתקשט היום הוי עינוי נפש דניוול דיומיה שמיה ניוול ויפר: [דף פא ע"ב] תניא דברים שיש בהן עינוי נפש מיפר בין בינו לבינה בין בינה לבין אחרים דברים שאין בהן עינוי נפש בינו לבינה מיפר בינה לבין אחרים אינו מיפר כיצד אמרה פירות העולם עלי הרי זה יפר קונם שאני עושה לפי אבא לפי אביך לפי אחי לפי אחיך ושלא אתן תבן לפני בהמתך ומים לפני בקרך אינו יכול להפר ושלא אכחול ושלא אפקס ושלא אשמש מטתי יפר משום דברים שבינו לבינה שלא אציע מטתך ושלא אמזוג לך את הכוס ושלא ארחץ את פניך ידיך ורגליך אינו צריך להפר רבן גמליאל אומר יפר משום לא יחל דברו ד"א לא יחל דברו מכאן לחכם שאינו מתיר נדרי עצמו הא דקתני הכא שלא אכחול ושלא אפקס דברים שבינו לבינה הויין ולא עינוי נפש ר' יוסי היא אבל לרבנן עינוי נפש הוי ויפר לעולם וכן מסתבר דהלכה כרבנן אבל הרמב"ן ז"ל כתב דקישוט ותשמיש הוי דברים שבינו לבינה ומיפר לעצמו ואיפשר דסבירא ליה כיון דהש"ס מיבעיא ליה אליבא דרבי יוסי אי רחיצה וקישוט הויין דברים שבינו לבינה ופליגי אליביה רב אדא בר אהבה ורב הונא ותניא כוותיה דרב אדא בר אהבה אלמא דהלכה כוותיה וזו אינה ראיה כל כך דהכי נמי בעא מיניה רבא מרב נחמן תשמיש המטה לרבנן עינוי נפש הוי או דברים שבינו לבינה הוי ובעי למיפשט ליה ממתני' נטולה אני מן היהודים יפר חלקו ודחי ליה דמתניתין דכולה פירקין ר' יוסי אינון ולא איפשיטא הבעיא הלכך נראה דהלכה כחכמים: תנן בפרק שני דנגעים (מ"ה) כל הנגעים אדם רואה חוץ מנגעי עצמו ר' מאיר אומר אף לא נגעי קרוביו כל הנדרים אדם מתיר חוץ מנדרי עצמו רבי יהודה אומר אף לא נדרי אשתו שבינה לבין אחרים. ובירושלמי (פ' נערה המאורסה ה"י) גרסינן נדרה אשה ושמע בעלה ולא הפר לה פשיטא שאינו מיפר לה לענין הבעל מהו שיפר לה לענין הזקן מה אנן קיימין אם בנדרים שבינו לבינה נדרי עצמו הן אלא אנו קיימין בדברים שבינה לבין אחרים ולא רבי יהודה היא תנינן בשם רבי יהודה רבי חייא תני לה בשם חכמים שמעינן מהא דהלכה כרבי יהודה שאין הבעל מתיר נדרי אשתו מאי טעמא אשתו כגופו דמיא ואין חכם מתיר נדרי עצמו. [דף פב ע"א] אמר שמואל משמיה דלוי כל נדרים בעל מיפר לאשתו חוץ מהנאתי על פלוני שאינו מיפר אבל הנאת פלוני עלי מיפר ואותבי' עליה ממתניתין דתנן קונם פירות מדינה זו עלי יביא לה ממדינה אחרת ושני מתניתין ר' יוסי היא ושמואל דאמר כרבנן וכתב הרמב"ן ז"ל ושמעינן מהא דהלכתא כרבנן דליכא אמוראי דפליגי אדשמואל ולוי דאמרי כוותייהו ואע"ג דאיכא דמפרשי ומאי אין יכול להפר משום נדרי עינוי נפש אבל מיפר משום שבינו לבינה דשינויא אחרינא הוא ואתיא דשמואל אף כרבי יוסי מסתבר (אף) כאידך פירושא דסיומא דמלתא היא ואתיא דשמואל כרבנן: תוספתא (פ"ז) נדרה שלא תטעום אחד מכל המינים בין מאכל רע בין מאכל יפה אפילו לא טעמה אותו המין מימיה יפר אמרה קונם פלפלין שאני טועמת גלוסקין שאני טועמת אפילו לא הוי לה אותו המין מימיה יפר. [דף פב ע"ב] א"ר יהודה אמר שמואל נדרה משני ככרות באחת מתענה ובאחת אין מתענה מתוך שהוא מיפר למתענה מיפר לשאינו מתענה דכיון דנדר אחד ואית קצת עינוי אף בשני מיפר אף לשני אבל בלא הפרה אינו מותר משום דהותר מקצתו דדוקא גבי התרת חכם הוא דאמרינן הכי משום דעושה הנדר טעות מעיקרו הלכך כיון שהותר מקצתו הותר כולו שלא היתה דעתו אלא שיהא כל הנדר קיים והא דאמרינן (לקמן נדרים דף צ:) בנטולה אני מן היהודים דמיפר דוקא חלקו ולא אמרינן מתוך שמיפר חלקו מיפר גם לאחרים דבין איש לאשתו כתיב גזירת הכתוב היא דוקא בינו לבינה הוא מיפר ולא בינה לבין אחרים והא דתנן (לקמן נדרים דף פז.) במתני' הפר לתאנים אינו מופר עד שיפר אף לענבים התם כשפירש שהפר דוקא לתאנים אבל הכא מיירי שהפר סתם ור' אסי אמר רבי יוחנן מיפר למתענה ואינו מיפר לשאין מתענה והלכה כר' יוחנן ואע"ג דפריך ליה ממתניתין הא שני לכולהו:
+###### Rosh on Beitzah 5:12:1
 
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:12:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:12:1)
 
-###### Rosh on Nedarim 11:1:2
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:2](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:2)
+איתמר מילא ונתן לחבירו. פירש שמילא לצורך חבירו רב נחמן אמר כרגלי מי שנתמלאו לו. ורב ששת אמר כרגלי הממלא. בסדר תנאים ואמוראים פסק כרב נחמן בדיני וכרב ששת באיסורי. ועוד המגביה מציאה לחבירו קנה חבירו. והיינו טעמא דרב ששת לפי גירסת הספר וכדפירש ר"ת דהא דאמרינן המגביה מציאה לחבירו קנה חבירו ואע"פ שחב לאחרים היינו טעמא משום מיגו דאי בעי זכי לנפשיה זכי נמי לחבריה וכיון דזכיית חבירו אינה באה אלא על ידי מיגו דאי בעי זכי לנפשיה הלכך הוי כרגלי הממלא. ורב נחמן לטעמיה דאמר בפ"ק דבבא מציעא (דף י'.) המגביה מציאה לחבירו לא קנה חבירו. והממלא נמי לא קנה הואיל ולא כוון לקנות והוי הפקר עד שבאו ליד מי שנתמלאו לו:
 
 
-[דף פג ע"ב] מתני' קונם שאיני נהנה לבריות אינו יכול להפר ויכולה ליהנות בלקט ושכחה ופאה קונם כהנים ולוים נהנין לי יטלו בעל כרחו כהנים ולוים אלו יטלו אחרים:
 
+### Halakhah 13
 
-###### Rosh on Nedarim 11:1:3
+###### Rosh on Beitzah 5:13:1
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:3](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:3)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:13:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:13:1)
 
 
-גמ' קונם שאני נהנה לבריות אין יכול להפר אלמא איפשר דמיתזנא מן דיליה מכלל דבעל לאו בכלל בריות הוא אימא סיפא ויכולה ליהנות בלקט ושכחה ופיאה אבל מן הבעל לא אכלה אלמא בעל בכלל בריות הוא. אמר עולא לעולם בעל לאו בכלל בריות הוא וחדא ועוד קתני חדא דבעל לאו בכלל בריות הוא ועוד מפני שיכולה ליהנות בלקט שכחה ופאה רבא אמר לעולם בעל בכלל בריות הוא ומה טעם קאמר מה טעם אינו יכול להפר מפני שיכולה ליהנות בלקט שכחה ופאה ר"נ אמר לעולם בעל לאו בכלל בריות הוא וה"ק נתגרשה יכולה ליהנות בלקט שכחה ופאה והלכה כעולא וכרב נחמן דבעל לאו בכלל בריות הוא ואע"ג דרבא בתראה הוא מ"מ הלכה כרב נחמן רבו וכן כתב הרמב"ם ז"ל (פי"ב הל"ח) ודוקא משום עינוי נפש אין הבעל מיפר אבל משום דברים שבינו לבינה מיפר:
+מתני' מי שהיו פירותיו בעיר אחרת ועירבו בני אותה העיר לבוא אצלו לא יביאו לו מפירותיו. ואם עירב הוא הרי פירותיו כמוהו מי שזימן אצלו אורחים לא יוליכו בידם מנות אלא אם כן זיכה להם ע"י אחר במנותיו מערב יום טוב:
 
 
-###### Rosh on Nedarim 11:1:4
+###### Rosh on Beitzah 5:13:2
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:4](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:4)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:13:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:13:2)
 
 
-[דף פח ע"א] מתני' 7קונם שאני עושה ע"פ אבא ע"פ אביך או ע"פ אחי או ע"פ אחיך אינו יכול להפר שאני עושה על פיך אינו צריך להפר ר' עקיבא אומר יפר שמא תעדיף עליו יותר מן הראוי לו ר' יוחנן בן נורי אומר יפר שמא יגרשנה ותהא אסורה לחזור לו:
+גמ' איתמר המפקיד פירות אצל חבירו רב אמר כרגלי מי שהופקדו אצלו. ושמואל אמר כרגלי המפקיד. והלכתא כרב באיסורי. ודוקא כשקיבל עליו שמירה אבל ייחד לו קרן זוית הוי כרגלי המפקיד:
 
 
-###### Rosh on Nedarim 11:1:5
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:5](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:1:5)
+### Halakhah 14
 
+###### Rosh on Beitzah 5:14:1
 
-גמ' אמר שמואל הלכה כר' יוחנן בן נורי והא אין אדם מקדיש דבר שלא בא לעולם [דף פה ע"ב] אמר רב הונא בריה דרב יהושע באומרת יקדשו ידי לעושיהן וידים איתנהו בעולם והא משתעבדי לבעל [דף פו ע"ב] שאני קונמות דכקדושת הגוף דמי וכדרבא דאמר רבא הקדש חמץ ושיחרור מפקיעין מידי שיעבוד ותקדש מהשתא אלמוה רבנן לשעבודא דבעל:
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:14:1](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:14:1)
 
 
+מתני' אין משקין ושוחטין את המדבריות אבל משקין ושוחטין את הבייתות ואלו הן הבייתות הלנות בעיר ומדבריות הלנות באפר:
 
-### Halakhah 2
 
-###### Rosh on Nedarim 11:2:1
+###### Rosh on Beitzah 5:14:2
 
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:2:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:2:1)
+[https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:14:2](https://torahapp.org/share/book/Rosh%20on%20Beitzah/r/5:14:2)
 
 
-מתני' נדרה אשתו וסבור שנדרה בתו נדרה בתו וסבור שנדרה אשתו נדרה בנזיר וסבור שנדרה בקרבן נדרה בקרבן וסבור שנדרה בנזיר נדרה מן התאנים וסבור שנדרה מן הענבים מן הענבים וסבור שנדרה מן התאינים ה"ז יחזור ויפר ומיירי כגון דאמרו לו נדרה בתך והפר לה ונמצא שהיא אשתו לאחר כדי דיבור אבל נמצא בתוך כדי דיבור והוא רוצה גם בהפרת אשתו אע"פ שלא חזר והפר לה הויא הפרה ואם אמרו לו סתם נדרה אשה בביתך וסבור שנדרה בתו והפר ונמצא שנדרה אשתו אע"פ שלא נמצא אלא אחר כדי דיבור הרי זה מופר והוא שרוצה גם בהפרת אשתו:
-
-
-
-### Halakhah 3
-
-###### Rosh on Nedarim 11:3:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:3:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:3:1)
-
-
-אמרה קונם תאנים וענבים אלו שאני טועמת קיים לתאנים קיים כולו הפר לתאנים אינו מיפר עד שיפר אף לענבים אמרה קונם תאנים שאני טועמת וענבים שאני טועמת הרי אלו שני נדרים: גמ' מני מתניתין ר' ישמעאל היא דתניא אישה יקימנו ואשה יפרנו הרי שאמרה קונם תאנים וענבים אלו שאני טועמת קיים לתאנים קיים כולו היפר לתאנים אינו מופר עד שיפר אף לענבים רבי עקיבא אומר מה יקימנו ממנו אף יפרנו ממנו אמר רבי חייא בר אבא אמר רבי יוחנן זו דברי רבי ישמעאל ור' עקיבא אבל חכמים אומרים מקיש הקמה להפרה מה הפרה מה שלא הפר לא הפר אף הקמה מה שלא קיים לא קיים. רבינו משה בר מיימון פי"ב הל"י פסק כחכמים ויראה לי דהלכה כסתמא דמתני' דקי"ל סתם במתני' ומחלוקת בברייתא הלכה כסתמא דמתניתין:
-
-
-
-### Halakhah 4
-
-###### Rosh on Nedarim 11:4:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:4:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:4:1)
-
-
-מתני' יודע אני שיש נדרים אבל איני יודע שיש מפירים יפר יודע אני שיש מפירים אבל איני יודע שזה נדר רבי מאיר אומר לא יפר וחכמים אומרים יפר:
-
-
-
-### Halakhah 5
-
-###### Rosh on Nedarim 11:5:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:1)
-
-
-המודר הנאה מחתנו והוא רוצה לתת מעות לבתו אומר לה הרי המעות הללו נתונין לך במתנה ובלבד שלא יהא לבעליך רשות בהן אלא מה שאת נושאת ונותנת לפיך:
-
-
-###### Rosh on Nedarim 11:5:2
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:2](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:2)
-
-
-גמ' אמר רב לא שנו אלא דאמר לה מה שאת נושאת ונותנת לפיך אבל אמר לה מה שתרצי עשי קנה יתהון בעל ושמואל אמר אפילו אומר מה שתרצי עשי לא קנה יתהון בעל בפ"ק דקידושין סימן כט. כתבתי מה שפסק ר"ת הלכה כרבי מאיר דאין קנין לעבד בלא רבו ואין קנין לאשה בלא בעלה וגם פסק כרב דאם אמר מה שתרצי עשי קנה יתהון בעל:
-
-
-###### Rosh on Nedarim 11:5:3
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:3](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:3)
-
-
-מתני' ונדר אלמנה וגרושה יקום עליה כיצד אמרה הריני נזירה לאחר ל' יום אע"פ שנשאת בתוך שלשים יום אינו יכול להפר לה דף פט ע"א נדרה והיא ברשות הבעל מפר לה כיצד אמרה הריני נזירה לאחר שלשים יום אע"פ שנתארמלה או נתגרשה בתוך שלשים יום הרי זה מופר נדרה בו ביום נתגרשה בו ביום והחזירה בו ביום אינו יכול להפר לה זה הכלל כל שיצתה לרשות עצמה שעה אחת שוב אינו יכול להפר לה:
-
-
-###### Rosh on Nedarim 11:5:4
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:4](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:5:4)
-
-
-גמ' זה הכלל דקתני גבי נערה המאורסה לאיתויי הלך האב עם שלוחי הבעל או הלכו שלוחי האב עם שלוחי הבעל דאביה ובעלה האחרון מפירין נדריה זה הכלל דקתני גבי ואלו נדרים לאיתויי מסר האב לשלוחי הבעל או שמסרו שלוחי האב לשלוחי הבעל שאין הבעל מיפר בקודמין:
-
-
-
-### Halakhah 6
-
-###### Rosh on Nedarim 11:6:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:6:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:6:1)
-
-
-מתני' קונם שאני נהנה לאבא ולאביך אם עושה אני לפיך שאני נהנה לך אם עושה אני ע״פ אבא ע״פ אביך ה״ז יפר דכיון שנאסרה בהנאת אביה ואבא אם היא עושה לו גנאי הוא לו והוי דברים שבינו לבינה: גמ' תניא קונם שאני נהנית לאבא ולאביך אם עושה אני לפיך ר' נתן אומר לא יפר וחכ״א יפר נטולה אני מן היהודים אם משמשך אני ר' נתן אומר לא יפר וחכמים אומרים יפר והלכתא כרבנן דיחיד ורבים הלכה כרבים ועוד דסתם במתני' ומחלוקת בברייתא היא והלכה כסתם ועוד סוגיין בריש פירקין (נדרים דף פ.) גבי ארחץ ולא ארחץ אליבא דרבנן ואע״ג דאמרי' ההוא גברא דאמר תיתסר הניית דעלמא עלי אי נסיבנא איתתא כי לא תנינא הלכתא רהיט בגפא ותובילא ולא אימצי למיתנא אתא רב אחא בר רב הונא ושבשיה ואנסביה איתתא ואתייה לקמיה דרב חסדא אמר רבא מאן חכים למיעבד כי הא מילתא אלא רב אחא בר רב הונא דגברא רבה הוא וקסבר דכי היכי דפליגי רבי נתן ורבנן בהפרה פליגי נמי בשאלה דשמעת מינה דעבד עובדא כר״נ ההיא לא מכרעת דרבא שבחוהי שבחיה משום דעבד הכי לאפוקי נפשיה מפלוגתא ולאו למימרא דהלכה כר' נתן ועוד דרב פפא אמר מחלוקת בהפרה אבל בשחלה דברי הכל אין חכם מתיר אלא א״כ חל הנדר ופסקי רבוואתא כוותיה: ת״ר קונם שאני נהנה לפלוני ולמי שאשאל עליו נשאל על הראשון אותו פלוני ואח״כ נשאל על השני אותו חכם:
-
-
-
-### Halakhah 7
-
-###### Rosh on Nedarim 11:7:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:7:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:7:1)
-
-
-מתני' בראשונה היו אומרים שלש נשים יוצאות ונוטלות כתובתן האומרת טמאה אני לך השמים ביני לבינך ונטולה אני מן היהודים חזרו לומר שלא תהא אשה נותנת עיניה באחר ומקלקלת על בעלה אלא האומרת טמאה אני לך תביא ראיה לדבריה השמים ביני לבינך יעשו דרך בקשה נטולה אני מן היהודים יפר חלקו ותהא משמשתו ותהא נטולה מן היהודים:
-
-
-
-### Halakhah 8
-
-###### Rosh on Nedarim 11:8:1
-
-[https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:8:1](https://torahapp.org/share/book/Rosh%20on%20Nedarim/r/11:8:1)
-
-
-גמ' אמר רב פפא בדיק לן רבא אשת כהן שנאנסה יש לה כתובה או אין לה כתובה כיון דאונס לגבי כהן כרצון לגבי ישראל דמי אין לה כתובה או דלמא מצי אמרה ליה אנא חזינא וגבראי הוא דנסתחפה שדהו ואמרינן עלה מתניתין היא האומרת טמאה אני לך יש לה כתובה במאי עסקינן אילימא באשת ישראל ובמאי אי ברצון כלום יש לה כתובה ואי באונס מי מיתסרא על בעלה אלא באשת כהן אי ברצון כלום יש לה כתובה מי גרעה מאשת ישראל אלא לאו באונס וקתני יש לה כתובה. איבעיא להו אמרה לבעלה גירשתני מהו אמר רב המנונא תא שמע האומרת טמאה אני לך ואפילו למשנה אחרונה דקתני לא מהימנא התם הוא דמשקרא דידעה דבעלה לא ידע אבל גבי גרשתני דידע בה מהימנא דחזקה אין אשה מעיזה פניה בפני בעלה א"ל רבא אדרבה אפילו למשנה אחרונה ראשונה דקתני דמהימנא התם משום דלא עבידא לבזויי נפשה אבל הכא זימנין דתקיף לה בעלה מעיזה ומעיזה והלכה כרב המנונא מדפריך סתמא דהש"ס בפ' האשה שלום (יבמות דף קיז.) אהא דקאמר היכי דמי קטטה באומרת לבעלה גירשתני וניהמנה מדרב המנונא כו' וכן בפ' שני דכתובות דף כב: גבי אמרה נשביתי דחיק לאוקומי לכולהו אמוראי דהתם כרב המנונא וכן בפרק התקבל (גיטין דף סד:) פריך על מילתיה דר' יוחנן מדרב המנונא וכן בסוף גיטין דף פט: מייתי לה הש"ס ואע"ג דרבא דחיי' למלתיה איפשר דלא פליג אלא דחויא בעלמא היא ואפילו אי פליג הלכתא כרב המנונא מכל הלין ראיות שהבאתי ועוד נ"ל טעם טוב דהלכתא כרב המנונא דאפילו למשנה אחרונה היא תובעת שיגרשנה בעלה וחיישינן שמא נתנה עיניה באחר ותנשא לו אחר שיגרשנה בעלה אבל ודאי חזקה שלא תאמר אשה לבעלה גירשתני להפקיע עצמה בטענת שקר מתחת בעלה להיותה באיסור אשת איש כל ימיה ואם תאמר והא אמרי' בשילהי הכותב דף פט. גבי היוצאה בגט אמר רב יוסף הב"ע כשאין שם עידי גרושין דמיגו דיכול לומר לא גירשתיה יכול לומר גירשתיה ונתתי לה כתובה והיאך יכול לומר לא גירשתיה כיון דמעיזה פניה לומר גירשתני מהימנא ויש לומר כגון דהוי קטטה ביניהם דאז לא מהימנא כדאיתא בפ' האשה שלום אי נמי מאחר שתובעת כתובתה אינה נאמנת דמחמת חימוד ממון היא אומרת כן כדאמרינן בפ' האשה שלום (יבמות דף קיז.) באתה לבית דין ואמרה התירוני לינשא מתירין אותה לינשא ונותנין לה כתובתה תנו לי כתובתי אף לינשא אין מתירין אותה והרמב"ם ז"ל פ"ד מהל' אישות ופי"ב מהל' גירושין כתב שנוטלת כתובתה מדמדמינן לה למתני' אלמא נאמנת אפי' לכתובה כדין משנה ראשונה ואיפשר דלא פליג על דברי ר"י שכתבתי דרוצה לומר כשלא תבעה כתובתה:
+גמ' למה לי למימר משקין ושוחטין מילתא אגב אורחיה קמ"ל דלישקי איניש והדר שחיט משום סירכא דמשכא: ת"ר אלו הן מדבריות ואלו הן בייתות מדבריות שיוצאות בפסח ורועות ונכנסות ליישוב ברביעה בייתות שיוצאות ורועות חוץ לתחום ובאות ולנות בתוך התחום. רבי אומר אלו ואלו בייתות הן. אלו הן המדבריות שיוצאות ורועות באפר ואינן נכנסות ליישוב לא בימות החמה ולא בימות הגשמים. אשכחן רבוותא דפסקי בהא מלתא לקולא ואמרי דס"ל כרבי שמעון דלית ליה מוקצה וכדאמר רב נחמן (שבת דף י"ט:) עז לחלבה ורחל לגיזתה ותרנגולת לביצתה ותורי דרידיא ותמרי דעיסקא פלוגתא דרבי יהודה ורבי שמעון דרבי יהודה הוא דאסיר ורבי שמעון שרי וקאמרינן (שם דף קנ"ז.) דהלכתא כר"ש ואנן לא סבירא לן הכי דכי איתמר הלכתא כרבי שמעון בשבת איתמר. והא דאמר רב נחמן עז לחלבה ורחל לגיזתה וכו' לא קא פסיק רב נחמן הלכה כמאן מינייהו אלא ה"ק פלוגתא דרבי יהודה ור"ש. וכיון דקיימא לן דבשבת סבירא לן כר"ש דלית ליה מוקצה וביום טוב כרבי יהודה ממילא שמעינן דה"מ כגון עז לחלבה ורחל לגיזתה וכו' דכולהו ביו"ט אסירי ומה דחזו ליה מינייהו למיכל מינה בשבת כגון תמרי דעיסקא שרי למיכל מינה בשבת. ועוד דרב נחמן גופיה אשכחן ליה דסבירא ליה דהלכתא ביום טוב כרבי יהודה דאית ליה מוקצה. דאמרינן בריש מכילתין במאי עסקינן אילימא בתרנגולת העומדת לאכילה מאי טעמא דב"ה אוכלא דאפרת הוא. אלא בתרנגולת העומדת לגדל ביצים מאי טעמא דב"ש מוקצה הוא. ופריק רב נחמן לעולם בתרנגולת העומדת לגדל ביצים ודאית ליה מוקצה אית ליה נולד ודלית ליה מוקצה לית ליה נולד וב"ש כר"ש וב"ה כרבי יהודה. ומקשינן ומי אמר רב נחמן הכי והאנן תנן ב"ש אומרים (מעלין) מגביהין מעל השולחן עצמות וקליפין ובית הלל אומרים מסלק את הטבלא כולה ומנערה ואמר רב נחמן אנו אין לנו אלא בית שמאי כרבי יהודה וב"ה כרבי שמעון. ומפרקינן אמר לך רב נחמן גבי שבת דסתם לן תנא כרבי שמעון דתנן מחתכין את הדלועין לפני הבהמה והנבילה לפני הכלבים מוקי להו ב"ה כרבי שמעון. גבי יום טוב דסתם לן תנא כרבי יהודה דתנן אין מבקעין עצים מן הקורות ולא מן הקורה שנשברה ביום טוב מוקי לה לב"ה כרבי יהודה. וכיון דאשכחן לרב נחמן דסבירא ליה ביום טוב כרבי יהודה ממילא שמעינן דעז לחלבה ורחל לגיזתה ותורי דרידיא ותמרי דעיסקא כולהו לרב נחמן ביום טוב אסירי. ומשקלא וטריא דגמרא נמי שמעינן דהלכה כרבי יהודה ביום טוב דקאמר אי בתרנגולת העומדת לגדל ביצים מאי טעמא דב"ש מוקצה הוא כלומר כי זה דבר ידוע כי מוקצה אסור. ועוד אמרינן לעיל (ביצה דף ד.) תניא אחרים אומרים רבי אליעזר אומר ביצה תאכל היאואמה במאי עסקינן אילימא בתרנגולת העומדת לאכילה פשיטא היא ואמה שריא אלא בתרנגולת העומדת לגדל ביצים היא ואמה אסורה דאלמא הכין הוא הלכתא. ולענין בייתות ומדבריות נמי הכי סבירא לן כסתם מתני' וכדפריש ת"ק דברייתא דאמר אלו הן מדבריות כל שיוצאות בפסח ורועות ונכנסות ברביעה. בייתות שיוצאות ורועות חוץ לתחום ובאות ולנות בתוך התחום. ורבי דקאמר אלו ואלו בייתות הן לית הלכתא כוותיה דלא קי"ל הלכה כרבי אלא גבי חבירו אבל גבי רבים לא. והוו להו מדבריות דאינן באות ולנות בתוך התחום מוקצות דלאו דעתיה עלייהו דהא אין באות בתוך התחום. ובעל ה"ג כתב מוקצה דרבנן וכיון דאיכא תרי לישני חד דאית ליה מוקצה לרבי שמעון במדבריות וחד דלית ליה עבדינן לקולא ושוחטין את המדבריות. וכן פסק רב האי והרמב"ם ז"ל (בפ"א מהל' יו"ט הל' יז) דקי"ל במוקצה בשבת כרבי שמעון וביום טוב כרבי יהודה. אבל רש"י כתב לעיל (ביצה דף לג. ד"ה והלכתא) אמתניתין דאין סומכין את הקדירה דקי"ל כרבי שמעון אף ביום טוב. וכן ר"ת ור"י ז"ל והביאו ראיה משילהי מסכת שבת דקאמר התם (דף קנו:) ואף לוי סבר הלכה כרבי יהודה. כי הא דלוי כי הוו מייתו טריפתא לקמיה ביומא טבא לא הוה חזי ליה אלא אקלקלתא דאמר דלמא לא מיתכשרין ואפילו לכלבים לא חזי. אלמא שאין חילוק בין יום טוב לשבת. ותו קאמר התם ואף רבי יוחנן סבר הלכה כר"ש ומי אמר רבי יוחנן הכי והא אמר רבי יוחנן הלכה כסתם מתני'. ותנן אין מבקעין עצים מן הקורות ולא מן הקורה שנשברה ביום טוב אלמא סתמא דהש"ס לא מפליג בין שבת ליום טוב ולא אשכחן דמפליג אלא רב נחמן נדחק לחלק להעמיד אוקימתא דידיה. אבל לשאר אמוראין אין צריך לחלק ולא חיישינן להך לישנא דקאמר מכדי מאן סתמיה למתניתין רבי מ"ש בשבת דסתם לן כר"ש ומ"ש ביום טוב דסתם לן כרבי יהודה. דבכמה דוכתי חזינן דפליגי סתמי אהדדי. ובעל ה"ג פוסק כר"ש במוקצה ביום טוב אבל בנולד פוסק כרבי יהודה והביא ראיה מדלעיל פרק המביא (ביצה דף לג.) דדרש רבא אשה לא תכנס לבין העצים ליטול אוד וכו'. ואינה ראיה דרבא לטעמיה דאפילו בשאר מוקצה דלאו נולד סבירא ליה כרבי יהודה כדמוכח בסוף נוטל (שבת דף קמב:) אבל אנן דקיימא לן (בשבת דף קמג.) כרבי שמעון במוקצה הוא הדין בנולד. ומיהו רבינו תם ז"ל דייק משמואל דבשילהי שבת (דף קנ"ו:) סבר כרבי שמעון ואפ"ה קאמר בסוף נוטל (שבת דף קמ"ג.) דלא הוה מטלטל גרעיני תמרי אלא אגב ריפתא. ואינה ראיה משמואל דמחמיר על עצמו היה כאביי ורבא דהתם בההיא שמעתא תדע דהא פסיק שמואל בהדיא בנולד כר"ש בספ"ק דשבת (דף יט:) גבי שמן של בדדין. כדפירש התם דמיירי כשזב בשבת דקאי אהא דאיירי לעיל בטעינת קורת בית הבד. אלא ודאי מחמיר על עצמו היה. ועוד דרבי יוחנן פסק אף בנולד כר"ש כדדייק בשילהי שבת (דף קנז.) מההיא דעצמות וקליפין. ועוד דקדק ר"ת דנולד אסור מסתמא דהש"ס דפרק נוטל (שבת דף קמג.) דאסר לטלטולי גרעיני דתמרי פרסייתא ואין לומר משום דאף לבהמה לא חזיין דבפרק במה מדליקין (שבת דף כט.) מוכח דחזו לבהמה () אלא ודאי משום נולד הוא דאסור. והא דפריך בסוף כירה (שבת דף מה:) אמילתא דרבי יוחנן מדרב נחמן דמאן דלית ליה מוקצה לית ליה נולד. לא קי"ל הכי והוי מצינן לשנויי התם דלא קי"ל הכי ולא חשש. תדע דבלאו הכי הוה מצי לשנויי דרבי יוחנן אסר ביצה () משום (פירות הנושרין) משקין שזבו (לעיל ביצה דף ג.) ואפילו לטלטל כדמוכח לעיל (ביצה דף ד.) גבי אושפזיכניה דרב אדא בר אהבה ואליבא דרבי יוחנן קיימא התם. ור"ח כתב הכא מהא שמעינן דכל מידי דחזי ליה לאיניש דעתיה עילויה. והא דאמר רב נחמן עז לחלבה כו' באנו למחלוקת דרבי יהודה ורבי שמעון. הא בהדיא קי"ל כרבי שמעון. ואע"ג דביום טוב קי"ל כרבי יהודה ה"מ כגון נולד () ומוקצה מחמת איסור וכיוצא בו אבל הני כולהו שרי ביום טוב וכן כתב בעל העיטור ז"ל: 0הדרן עלך משילין וסליקא לה מסכת ביצה
 
 
 
@@ -12827,7 +15502,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/2a:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/2a:1)
 
 
-**פרק ראשון שמאי אומר**
+**פרק ראשון שמאי אומר** 
 **כל הנשים דיין שעתן. טעם דשמאי** פי׳ בגמ׳ ודכ״ע משיצא דם טיפה כחרדל לפרוזדור טמאה מן התורה כדכתי׳ בבשרה וכדאיתא לקמן במכילתין אלא שנחלקו אם חוששין שמא יצא דם חוץ לפרוזדור קודם בדיקתה אם לאו ומסקנא דמדינא אפי׳ מדרבנן לא חיישינן אלא דהעמד האשה על חזקה אלא דרבנן והלל עבדי סייג לגבי טהרות מיהת ושמאי לא עביד סייג והא דקתני שמאי אומר דיין שעתן איכא למידק בה דבעלמא לא מיתמר האי לישנא אלא אחר דברי׳ אחרים שמפריזין על המדה ולא מיתמר נמי אלא במי שמוותר מדינו קצת כאותה שאמר דיו שיקנה כנגד ערבונו והכא שעתן דינא הוא ומדאוריתא וא״כ מאי דיין וי״ל דמדינא דאוריתא לא הוה לן למיחש אל תוך שיעור ויתיאוס והכא מודי שמאי דחיישינן טפי ואפי׳ לאחר ויתיאוס וכדאיתא באידך פרק ובכל מקום היה מדבר הלל תחילה אלא שמתוך ענותנותו היה מקדים דברי ב״ש לדבריו כדאמר׳ בפ״ק דערובין לגבי תלמידיהם הלכך אמר דיין שעתן ותנא אקדמיה כדמקדים ליה הלל ומתני׳ בנשים שאין להם ווסת וכדמוכח מסיפא.
 
 
@@ -13928,7 +16603,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/13a:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/13a:1)
 
 
-**פרק שני כל היד בס״ד**
+**פרק שני כל היד בס״ד** 
 **מאי שנא נשים דלאו בני הרגשה נינהו.** פירוש דליכא למיחש בהו דמשום משמוש יבאו לידי אבוד זרע והקשה ר״ת ז״ל ותיפוק לי׳ דאלו הוו בנות הרגשה אינם מצוות על פריה ורביה ולא על אבוד זרע וכשם שאינן מצוות על העיקור ועל הסירוס לכך פי׳ הוא ז״ל דה״ק נשים שאינן בדין הרגשה כלל שאפי׳ הרגישו ושחתו זרע אין בכך כלום כיון שאינן מצוות על פריה ורביה והקשה עליו רבי׳ הגדול הרמב״ן ז״ל שאפילו לפי סברת ר״ת ז״ל שהוא סובר שאין הנשים מוזהרות על השחתת זרע מ״מ אינו כדין שתהא משובחת אלו היו בני הרגשה ויותר הוא משובח להן ולעולם שלא ירבו לבדוק שלא לצורך משישחיתו זרע כי לא תהו בראה ועוד דאלו היו בנות הרגשה קא מיגרן יצר הרע בנפשייהו וכ״ש דודאי אע״ג שאין הנשים מצוות על פריה ורביה ולא על הסירוס מ״מ אסורות הן להשחית זרע בראוי לפרות ולרבות וכלן לקו בדור המבול בזה שאם הותרו להשחית כלי הזרע לא הותרו להשחית הזרע וכמו שפרש״י ז״ל על ברייתא דג׳ נשים משמשת במוך הילכך שפיר נקט תלמוד משום דלאו בני הרגשה ממש נינהו וכמו שפרשנו.
 
 
@@ -14689,7 +17364,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/21a:2](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/21a:2)
 
 
-**פרק שלישי המפלת חתיכה**
+**פרק שלישי המפלת חתיכה** 
 **המפלת חתיכה אם יש עמה דם טמאה וכו'.** אסיק׳ בגמ׳ דקמפלגי דאפשר לפתיחת הקבר בלא דם דרבנן סברי אפשר ור׳ יהוד׳ סבר אי אפשר ונראין דברי׳ כדברי רש״י ז״ל דבתולין וטומאה ודאי קמפלגי דר׳ יהודה משוי ליה ודאי ורבנן תולין והכי מוכח פ׳ כל היד גבי ההיא דא״ר יוחנן בג׳ מקומות שורפין את התרומ׳ ואמרינן למעוטי הא דר׳ יהודה דלרבנן לא שרפי׳ עלי׳ תרומה מכלל דתולין ואע״ג דההיא לפום לישנא קמא דלק׳ אמרי׳ לה לא מסתברא דפליגי לישנא קמא ולישנא בתרא בהא וכ״ש למה שפרש״י ז״ל התם דההיא אפי׳ ללישנא בתרא דלק׳ אמרינן לה ותדע דע״כ לא אמר דרבנן סברי אפשר לפתיחת הקבר בלא דם ומיהו דכיון דאפשר לא סגיא דלא להוי ספק דאורייתא ואי משום חזקה האשה דקיימא בחזקת טהרה הורעה חזקתה כיון דהפילה ופעמים דאיכא דם וכההיא דפרישנא גבי שליה בבית והא דקתני טהורה איידי דנקט לר׳ יהודה טמאה נקט הכי והא אשכחן גבי ההיא דתינוקת בצד העיסה דקתני מטהרין ופי׳ תולין כדברירנא התם ודכותה טובא ולזה הסכים מורי הרשב״א נר״ו.
 
 
@@ -15774,7 +18449,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/31b:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/31b:1)
 
 
-**פרק רביעי בנות כותים**
+**פרק רביעי בנות כותים** 
 בנות כותיים נדות מעריסתן. בגמרא מפרש טעמא והתם מפרשינן לה בס״ד.
 
 
@@ -16482,7 +19157,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/40a:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/40a:1)
 
 
-**פרק חמישי יוצא דופן**
+**פרק חמישי יוצא דופן** 
 **מ״ט דרבנן.** קשה לי דהשתא בעי׳ מ״ט דרבנן דלמא משמע לן דסתם לידה משמעא פי׳ יוצא דרך דופן כל היכא דליכא קרא דממעיט ליה ואלו לקמן בסמוך בתר דתריצא לר׳ שמעון קרא דנקטי רבנן שיילינן מ״ט דר׳ שמעון דלמא סתם לידה דרך רחם משמע כל היכא דליכא קרא דמרבי לה וי״ל דלעולם סתם לידה דרך רחם ור׳ מני בר פטיש אדלקמן סמוך דאיכא קרא יתירא לרבות יוצא דופן וקאמר מ״ט דרבנן דלא דרשי ליה וכי פריש טעמייהו דרבנן ותריצנא ליה אליבא דר׳ שמעון אתינא לברורי מילתא מ״ט דר״ש דאפי׳ נימא דליכא קרא כרבנן מ״מ סתם לידה דרך רחם משמע ופרישנא דטעמא דפלוגתייהו היינו משום תלד יתירה דר׳ שמעון דריש ליה לרבות דרך דופן ורבנן דרשי ליה למילתא אחריתי שלא לסתור דרשא דכי תזריע ודרך התלמוד כן במקומות הרבה.
 
 
@@ -17251,7 +19926,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/48a:2](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/48a:2)
 
 
-**פרק ששי בא סימן**
+**פרק ששי בא סימן** 
 הא דבעי׳ בכולה מתני׳ גדולות בין ליבום בין לחליצה בשיטת ר״מ נקטינן לה דאלו לרבנן אפי׳ קטנה מתיבמת דלא כתיב איש אלא לענין חליצה וכדאיתא ביבמות להדיא.
 
 
@@ -17963,7 +20638,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/54b:6](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/54b:6)
 
 
-**פרק שביעי דם הנדה**
+**פרק שביעי דם הנדה** 
 **יבש מעיקרו מנא לן.** כבר פירשנו הפ׳ המפלת דלאו מגופא דמתני׳ פרכינן לה אלא משום מאי דמכרתי׳ לה מההיא דהתם.
 
 
@@ -18123,7 +20798,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/57b:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/57b:1)
 
 
-**פרק שמיני הרואה כתם**
+**פרק שמיני הרואה כתם** 
 **על בשרה כנגד בית התורפה טמאה.** כלומר אעפ״י שעבר׳ בשוק של טבחים כדאיתא בגמ׳ כיון דמגופא ובגופא אשתכח רגלים לדבר דמגופה אתא אא״כ אשתכח על חלוקה נמי כדאיתא בגמ׳ והא דתנן בסמוך תולה בכל דבר לאו ארישא דהא מתני׳ קאי אלא אראתה על חלוקה דסליק מינה.
 
 
@@ -18368,7 +21043,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/59b:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/59b:1)
 
 
-**פרק תשיעי האשה שהיא עושה**
+**פרק תשיעי האשה שהיא עושה** 
 **מינקת נמי דילמא בתר דתמו מיא אתיא דם.** מסתברא דלר״ש דוקא קאמר דכיון דאיהו האיש אפי׳ בא בשעת צרכים ניחוש נמי כל היכא דאיכא למיחש אבל לר׳ יוסי כיון דבשעת צרכים אתא דם חזקה עם המים בא ואפי׳ נמצא על שפת הספל כיון דאמר רב שמעון חזקת דמים מן האשה לא שנא עומדת ל״ש יושבת וא״ת א״כ בעיא קמיתא דבעי יושבת מה לי א״ר שמעון לפשטה ממתני׳ ואמאי שבקה ופשט מבריתא י״ל דבריתא ניחא ליה דמפרשה בהדיא ביושבת וא״נ לאו בריתא הוה אמינא דכל כי האי לא אמרינן חזקה אבל השתא דמתניא בריתא שמעינן דבכל ענין אמרי׳ חזקת דמים מן האשה.
 
 
@@ -18553,7 +21228,7 @@ Version (He): Hidushe ha-Ritba al Nidah; Wien 1868. (Segments: 708, License: Pub
 [https://torahapp.org/share/book/Ritva%20on%20Niddah/r/64b:1](https://torahapp.org/share/book/Ritva%20on%20Niddah/r/64b:1)
 
 
-**פרק עשירי תנוקת**
+**פרק עשירי תנוקת** 
 **רב אמר בוגרת נותנין לה לילה הראשון.** פי׳ מדקאמר רב סתם נותנין לה לילה הראשון משמע דס״ל בין ראתה בין לא ראתה וקסבר רב דהיינו הגיע זמנה לראות וראת׳ היינו בוגרת וראתה דמאי שנא והיינו דלא איירי במתני׳ בבוגרת דאם איתא דאשתני דינא ליתנייה והיינו דמנימין סקסנאה דבסמוך דאמר לא מפליג רב בין ראתה ללא ראתה ואיהו תלמידיה דרב הוה ובקי בדרביה הוה והיינו נמי דשמואל לא קרי אדמנימין אלא לרב הוה דקאמר וקרי עליה לא יאונה לצדיק כל און ובכל מקום דקרי שמואל עליה דרב במילתא דקאמ׳ רב וניצל ולא נכשל בה הוא כעובדא דשורא דהוי בריש גלותא וכעובדא דר׳ שילא במאי דמסקי ומאי דקמרי.
 
 
@@ -19872,7 +22547,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/68a:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/68a:1)
 
 
-**פרק בהמה המקשה**
+**פרק בהמה המקשה** 
 **שליא שיצתה מקצתה אסורה באכילה כסימן ולד באשה** כו' מקשי היכי מוכח דראש הוי כילוד דילמא משום דגזרינן מקצתה אטו רובא דמהא נמי דחי' בפ' ד' אבות נזיקין ותירצו בתוס' דאם איתא ביציאת הראש לא הוי לידה לא הי' ראוי לגזור דבמקצתם א"א בשום פעם לבוא לידי חשיבות לידה.
 
 
@@ -19947,7 +22622,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/78a:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/78a:1)
 
 
-**פרק אותו ואת בנו**
+**פרק אותו ואת בנו** 
 אלמא תניא אותו ואת בנו נוהג בכלאים ובכוי וכו' פירשו רבותינו הצרפתים ז"ל דמשה דפסח עביד בנין אב תדע מדמסיק במרובה דלפטר חמור איצטריך בנין אב דרבא. ובסוף פ"ג דבכורות יליף לה משה שה של פסח וא"ת דמאי שנא דהכא קרי לי' בנין אב ובבכורות עביד לי' ג"ש ועוד דמאי שנא דנקיט רבא כלאים טפי מעגל וחי טרפה ושחוטה דלכולהו מפיק התם משה כדקאמר התם מה להלן פרט לכל השמות הללו ותירצו דטריפה ושחוטה נפקא מג"ש דשה שה מפסח ועגל וחי' ממשמעות דשה וכלאים מבנין אב דרבא דמג"ש לא מסתבר למעוטי כלאים כמו טריפה ושחוטה דאית לן למימר תפדה תפדה ריבה כיון דשה גמור הוא בין דאזלת בתר אב ובין דאזלת בתר אם אבל מבנין אב ממעט שפיר דהכא כתיב שה תמים וגו' ומן העזים חקחו דמשמע עד שיהי' אביו כבש ואמו כבשה ומיותר הוא דלגופי' לא אצטריך דמשאר קדשים נפקא דממעטינן כלאים מאי כבש אלא ללימוד בעלמא אתי דכ"מ שנאמר שה אינו אלא להוציא כלאים:
 
 
@@ -20013,7 +22688,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/83b:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/83b:1)
 
 
-**פרק כסוי הדם**
+**פרק כסוי הדם** 
 מתניתין כיסוי' הדם נוהג בארץ ובח"ל בפני הבית ושלא בפני הבית הא פשיטה ולא קתני לה אלא משו' דבעי למתני בחולין אבל לא במוקדשין וכדמפרש בריש שילוח הקן.
 
 
@@ -20554,7 +23229,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/89b:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/89b:1)
 
 
-**פרק גיד הנשה**
+**פרק גיד הנשה** 
 **מתני ואין הטבחים נאמנים עליו** פי' דקסבר דבעי חטיטה והם אינן מחטטין אותו וחכמים אומרים נאמנים עליו דסברי דלא בעי חטיטה כרבי יהודה.
 
 
@@ -21643,7 +24318,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/103b:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/103b:1)
 
 
-**פרק כל הבשר מהדורא קמא**
+**פרק כל הבשר מהדורא קמא** 
 מתני' כל הבשר אסור לבשל בחלב חוץ מבשר דגים וחגבים קשי' לרבנן ז"ל למה לא תני הכא ונוהג בחולין ובמוקדשין כמו דתני' גבי גיד הנשה וגבי אותו ואת בנו דהא ודאי בשר וחלב חובת הגוף הוא ונוהג בכל מקום ובכל זמן וה"ה דנוהג במוקדשים כדתני' בתוספת': בשר בחלב נוהג בארץ ובח"ל בפני הבית ושלא בפני הבית ובין בחולין בין במוקדשין וי"ל דהא לא תני' הכא משום דלא תני תנא נוהג ואינו נוהג אלא בדבר שהוא ברור ומפרש אותו הדין היכי נוהג ובמה נוהג אבל הכא דינא גופ' איצטרך לאשמועינן דבשר בחלב בישולו בעלמא אסור אפי' אינו אוכל ממנו: דלא תימא דהא דכתיב לא תבשל היינו לבשל ולאכול קמ"ל דאפי' בישול בלחוד אסו' וחייב עליו להכי תני כל הבשר אסור וכייל ותני הכא כל הבשר בין חולין בין מוקדשין בין בארץ בין בח"ל ובתר הכי מפרש איסו' אכילה בלא בישול דקתני ואסור להעלותו על השולחן עם הגבינה דטעמא שמא יטעה ויבוא לאכלו כאחת והא דתני חוץ מבשר דגים וחגבים דמשמע דאינן מותרים אלא בבישול ה"ה דאפי' באכילה שרי עם החלב אלא איידי דאיירי באידך ואסו' להעלותו על השלחן תני בהני חוץ מבשר דגים וחגבים ובעי למימר חוץ מבשר דגים וחגבים שמותר להעלותן מפני שמותר לאכלן למימרא דלא מישתר' בהעלאה אלא מאי דשרי באכילה. דאפי' בשר עוף דשריות' דילי' מן התורה ואין איסורו אלא מד"ס אסור בהעלאה כדמפ' באינך מתני לב"ה ודלא כב"ש דס"ל דמותר בהעלאה.
 
 
@@ -23023,7 +25698,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/135a:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/135a:1)
 
 
-**פרק ראשית הגז**
+**פרק ראשית הגז** 
 מוקדשין מ"ט לא אמר קרא צאנך ולא של הקדש ואסיקנא דלא איצטרך קרא לקדשי מזבח דהא אסירי בגיזה ועבודה ולא לקדשי בדק הבית דהא קדיש ליה וכי איצטריך קרא למעוטי למקדיש בהמה חוץ מגיזתה סד"א לגזוז וליתב ליה קמ"ל צאנך ולא של הקדש: והא דאמרי' הא בעי' העמדה והערכה פי' וגיזה א"א בהעמדה ולאו למימרא דהקדיש גיזה וכלים מב"ה צריכין העמדה דהא לא אפשר. אלא דהכא מפני שהקדיש בהמה כולה עם גיזתה הרי כל הטפל לה כמוהו להיות צריך העמדה והערכה: וכ"ת אכתי ליעביד העמדה והערכה לבהמה הא ליתא דאנן בשעת פריקה בעינן העמדה והערכה כדכתיב והעמיד והעריך לאלתר והערכה היינו פדיון כפי' תו':
 
 
@@ -23194,7 +25869,7 @@ Version (He): Chiddushei haRitva, Lemberg 1861 (Segments: 508, License: Public D
 [https://torahapp.org/share/book/Ritva%20on%20Chullin/r/138b:1](https://torahapp.org/share/book/Ritva%20on%20Chullin/r/138b:1)
 
 
-**פרק שילוח הקן**
+**פרק שילוח הקן** 
 מתני' שילוח הקן נוהג בארץ ובח"ל וכו' ואומר בכיסוי הדם משילוח הקן שכיסוי הדם נוהג בחיה ובעוף וכו'. וכ"ת אמאי לא קתני נמי שכיסוי הדם בזכרים משא"כ בשילוח הקן: ואיכא למימר היינו דלא מתני ליה שהרי שילוח הקן נוהג לר"א בקורא זכר:
 
 
@@ -24472,7 +27147,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/23a:1](https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/23a:1)
 
 
-**פרק שני אין מעמידין.**
+**פרק שני אין מעמידין.** 
 גמרא רבינא אמר הא לכתחילה הא דיעבד פי׳ דאע״ג דתנן לוקחין מהן בהמ׳ לקרבן דהוי לכתחילה אנן הכי קאמרינן דלכתחלה כעין משנתי׳ חיישינן שמא ירבע אבל בדיעבד למה שכבר עמד ברשותם לא חיישינן שמא רבע ומוקמינן לה לבהמה החזקתה והיינו דקתני לוקחין מהן בהמה לקרבן כלומר ואין חוששין שמא כבר רבעה ואעפ״י שהוא לדידן לכתחילה וכן פר״שי ז״ל ודמיא הא לההיא דאמרינן בגטין שמא ימות חיישינן שמת לא חישינן והיינו דמדמינן לה לההיא דתנן לא תתיחד אשה עמהן דחיישינן לביאה להכא ואלו בדיעבד תנן האשה שנכבשה על ידי גוים על ידי ממון מותרת לבעלה ולא חיישינן שמא נבעלה מכבר ומתירין אותה לבעלה מטעם זה אפי׳ לכתחילה ולהאי סברא אף על גב דקתני אין מעמידין אם העמיד בשדה לקרבן ואפי׳ בבהמה דידן.
 
 
@@ -26032,7 +28707,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/40b:3](https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/40b:3)
 
 
-**פרק שלישי כל הצלמים.**
+**פרק שלישי כל הצלמים.** 
 מתני׳ כל הצלמים אסורין כו׳ בגמרא מפרש לה.
 
 
@@ -26879,7 +29554,7 @@ Do not make with Me’ — do not make Me. The meaning is like what the verse sa
 [https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/49b:12](https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/49b:12)
 
 
-**פרק רביעי רבי ישמעאל.**
+**פרק רביעי רבי ישמעאל.** 
 **שלש אבנים כו׳.** טעמא דפלוגתייהו מפרש בגמרא ולשון מרקוליס כבר פירשתיו בפרק ארבע מיתות בית דין כדעת רבינו תם ז״ל.
 
 
@@ -28291,7 +30966,7 @@ Do not make with Me’ — do not make Me. The meaning is like what the verse sa
 [https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/62a:1](https://torahapp.org/share/book/Ritva%20on%20Avodah%20Zarah/r/62a:1)
 
 
-**פרק חמישי**
+**פרק חמישי** 
 פרק השוכר את הפועל לעשות עמו ביין נסך שכרו אסור אסיקנא בגמרא דקנסא דרבנן הוא דקנסו לכל שעושה מלאכה בעניני עבודה זרה ואף על גב דאמרינן בפרקא קמא ואם בנה שכרו מותר התם כשהיה עושה לא היתה עדין עבודה זרה וכדאיתא התם וכי קתני שכרו אסור כשיש בו שוה פרוטה דבפחות משוה פרוטה לא קנסו רבנן כדאיתא התם ובגמרא מוכח בההוא עובדא דאוגר ארביה לסתם יינם דשכרו אסור לכל אדם קאמ׳ ולא לפועל בלבד ומסקנא דגמרא דכי קתני ביין נסך אפי׳ סתם יינן בכלל.
 
 

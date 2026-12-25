@@ -685,7 +685,7 @@ Now this wicked man Ach'av did not actually kill his victim with his own hands; 
 
 
 It is a mitzvah to kill *minim* and *apikorsim*.
-The term *minim* refers to Jewish idolaters or those who perform transgressions for the sake of angering God, even if one eats non-kosher meat for the sake of angering God or wears*sha'atnez* for the sake of angering God.
+The term *minim* refers to Jewish idolaters or those who perform transgressions for the sake of angering God, even if one eats non-kosher meat for the sake of angering God or wears *sha'atnez* for the sake of angering God.
 The term *apikorsim* refers to Jews who deny the Torah and the concept of prophecy.
 If there is the possibility, one should kill them with a sword in public view. If that is not possible, one should develop a plan so that one can cause their deaths.
 What is implied? If one sees such a person descend to a cistern, and there is a ladder in the cistern, one should take the ladder, and excuse oneself, saying: "I must hurry to take my son down from the roof. I shall return the ladder to you soon." Similarly, one should devise other analogous plans to cause the death of such people.
@@ -2134,7 +2134,7 @@ If he is pious and goes beyond the measure of the law, even if he is a great *na
 
 
 If one unloaded and reloaded the animal, and it fell again, one is obligated to unload and reload it another time, indeed even 100 times, This is indicated by the verbs עזוב תעזוב and הקם תקים in the proof-texts cited above.
-For this reason, one must accompany the animal for a*parsah*, unless the owner of the burden says that it is not necessary.
+For this reason, one must accompany the animal for a *parsah*, unless the owner of the burden says that it is not necessary.
 
 
 ###### Mishneh Torah, Murderer and the Preservation of Life 13:6
@@ -2157,7 +2157,7 @@ How far a distance is implied? Our Sages determined it as being a distance of 26
 מִצְוָה מִן הַתּוֹרָה לִפְרֹק עִמּוֹ בְּחִנָּם. אֲבָל לִטְעֹן עָלָיו הֲרֵי זוֹ מִצְוָה וְנוֹטֵל שְׂכָרוֹ. וְכֵן בְּשָׁעָה שֶׁמְּדַדֶּה עִמּוֹ עַד פַּרְסָה יֵשׁ לוֹ שָׂכָר:
 
 
-It is a mitzvah from the Torah to unload an animal without charge. Loading it, however, is a mitzvah for which one may charge. Similarly, for the time when one accompanies the animal for a*parsah*, one may receive payment.
+It is a mitzvah from the Torah to unload an animal without charge. Loading it, however, is a mitzvah for which one may charge. Similarly, for the time when one accompanies the animal for a *parsah*, one may receive payment.
 
 
 ###### Mishneh Torah, Murderer and the Preservation of Life 13:8

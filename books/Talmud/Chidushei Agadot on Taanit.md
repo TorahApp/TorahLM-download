@@ -2594,7 +2594,7 @@ Version (En): Sefaria Community Translation (Segments: 23)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Taanit/r/25b:5](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Taanit/r/25b:5)
 
 
-**להביא**בשלשה פרק רביעי
+**להביא** בשלשה פרק רביעי
 
 
 

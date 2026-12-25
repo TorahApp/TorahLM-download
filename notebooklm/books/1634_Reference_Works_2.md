@@ -734,7 +734,7 @@ Version (He): Otzar Laazei Rashi, Jerusalem, 1988 (Segments: 3838, License: unkn
 
 
 68 / (ברכות נו.) / **ככי**
-מישיליר"ש / meseleres [maisseleres] / **(שיניים) טוחנות**
+מישיליר"ש / meseleres [maisseleres] / **(שיניים) טוחנות** 
 מסיבות שאינן מובנות לי, רשם כאן בלונדהיים צורה בלי r”": maisseles בסימן שאלה. מאחר שברוב כתבי-היד (גם במ' 2319 ומס' 2322) יש רי"ש, איני רואה למה לא צירף את 673 אל 672 maisseleres. לגבי הכתיב בגרסת בלונדהיים, ראה במבוא.
 ✭ molar teeth
 
@@ -6367,7 +6367,7 @@ Version (He): Otzar Laazei Rashi, Jerusalem, 1988 (Segments: 3838, License: unkn
 
 
 595 / (פסחים יא.) / **פסיקיא**
-פיישול"א סרט, רצועה / **feisole**
+פיישול"א סרט, רצועה / **feisole** 
  [faissole]
 ✭ band, stripe
 
@@ -8986,7 +8986,7 @@ panil שווה ל – paniz (לעיל מס' 33). בכתבי-יד אחדים וכ
 
 
 803 / (סוכה לב.) / **אופתא**
-אישטיל"א / estele / **גזיר-עץ (מעצם הגזע)**
+אישטיל"א / estele / **גזיר-עץ (מעצם הגזע)** 
 כפי הנראה אפשר גם לקרוא astele. ר' מילונו של לוי (מס' 123).
 ✭ a piece of wood (from the wood's trunk)
 
@@ -11541,7 +11541,7 @@ panil שווה ל – paniz (לעיל מס' 33). בכתבי-יד אחדים וכ
 
 
 1072 / (מועד קטן כז.) / **דה"מ קרביטיו**
-טרגפיט"א - / [ ] / **-**
+טרגפיט"א - / [ ] / **-** 
 בלונדהיים ויתר על זיהוי לעז זה ופירושו; רק בניירות שבעזבונו הוא מביא השערות מהגרמנית: 1) tragputte, חבית או סל בעל שני חבלים הנישאים על השכם (היום Tragbutte); 2) tragpette, מיטה מיטלטלת, אלונקה (היום Tragbett). בהסבירו את השימוש במיטה מתקפלת, הנקשרת בשרוכים, רש"י (כלומר אותו פרשן, שיוחס חיבורו לרש"י) משווה מיטה זו לחפץ הנקרא בלע"ז טרגפיט"א (גרסת כתב-היד היחיד המביא אותו). תרגיפני"א (גרסת דפוס בומברג) או תרגיפי"א (גרסת דפוס סונצינו). אורשה להציע השערה: לפנינו צורה מקוצרת של טרג"א אפייטייא"ה "targe afeitiee, כלומר: מגן שהותאם (למי שנושא אותו), וזה רומז לקשירת המגן לשריון הלוחם בשרוכים לפי מידות גופו וצורכי תנועותיו.
 ✭ —
 
@@ -14733,7 +14733,7 @@ panil שווה ל – paniz (לעיל מס' 33). בכתבי-יד אחדים וכ
 [https://torahapp.org/share/book/Otzar%20La%27azei%20Rashi/s/Talmud/r/19:23](https://torahapp.org/share/book/Otzar%20La%27azei%20Rashi/s/Talmud/r/19:23)
 
 
-1366 / (קידושין מ:) / **מדרגה**
+1366 / (קידושין מ:) / **מדרגה** 
 אישילייר"א / esjaliere / **מדרגה**
 ✭ step, stair
 
@@ -15538,7 +15538,7 @@ panil שווה ל – paniz (לעיל מס' 33). בכתבי-יד אחדים וכ
 [https://torahapp.org/share/book/Otzar%20La%27azei%20Rashi/s/Talmud/r/20:52](https://torahapp.org/share/book/Otzar%20La%27azei%20Rashi/s/Talmud/r/20:52)
 
 
-1442 / (בבא קמא צח.) / **צורם**
+1442 / (בבא קמא צח.) / **צורם** 
 אינקריני"ר / encrener / **לחרוץ (חריץ)**
 ר' מילונו של לוףי (מס' 256).
 ✭ to notch, groove
@@ -15701,7 +15701,7 @@ panil שווה ל – paniz (לעיל מס' 33). בכתבי-יד אחדים וכ
 
 1456 / (בבא קמא קיט.) / **מוכין**
 גרטויש"א / geatuise / **פסול הצמר (הנופלת בשעת דריכת הכובסים על הבגדים)**
-חסר ברוב הדפוסים (מקומו בתחילת פירוש רש"י על המשנה שבסוף העמוד). אצל בלונדהיים נרשמו הגרסאות תחת c563, אבל באמת יש לתקן ולקרוא ab bis 562 במקוםab563 , והמספר 563 צריך לבוא בלי אות. ר' מילונו של לוי (מס' 498).
+חסר ברוב הדפוסים (מקומו בתחילת פירוש רש"י על המשנה שבסוף העמוד). אצל בלונדהיים נרשמו הגרסאות תחת c563, אבל באמת יש לתקן ולקרוא a&b bis 562 במקוםa&b563 , והמספר 563 צריך לבוא בלי אות. ר' מילונו של לוי (מס' 498).
 ✭ wool's waste (falls while the laundry men step on the clothes)
 
 
@@ -30974,7 +30974,7 @@ etweirs קשור כפי הנראה לפועל estovoir, estaveir, שמקורו �
 
 
 3468 / (ישעיה יא,ג) / **והריחו**
-אי"ד אינושמיר"א לו"י / וימלא אותו רוח (או: ריח) / ****
+אי"ד אינושמיר"א לו"י / וימלא אותו רוח (או: ריח) / 
 ed enosmera lui הפועל enosmer מורכב מהפועל osmer ("להריח") ומהקידומת "en ("בתוך").
 
 
@@ -38298,7 +38298,7 @@ forseit ב – s כמעט בכל כתבי-היד (במקום forfeit, ר' למש
 
 
 4240 / (איוב ל,ד) / **מלוח**
-קקול"י / / ****
+קקול"י / / 
 "בל' ארמי". נחשב בטעות ללעז (ר' אה"ל מס' 522א).
 
 
@@ -38484,7 +38484,7 @@ forseit ב – s כמעט בכל כתבי-היד (במקום forfeit, ר' למש
 
 
 4259 / (איוב לח,ל) / **יתלכדו**
-אישטרל"ש / ? / ****
+אישטרל"ש / ? / 
 חסר בדפוסים. פענוחו של ברנדין אישטר"א לי"ש estre lis ("להיות חָלָק"), אינו מתקבל על הדעת וסביר הרבה יותר אישטר"א ליאי"ץ estre liez (להיות מאוגדים). אולם יש שי"ן סופית בכל הגרסאות. אולי אישטר"א לי"ש estre les ("להיות בצד") במובן "להיות כל חלק לצד חברו" כלומר "צפוף".
 
 
@@ -43586,7 +43586,7 @@ Version (He): Wien, 1859 (Segments: 2067, License: Public Domain)
 
 
 **דגל** א' (שבת דף ס"ג) שני תלמידי חכמים המדגילין זה לזה בהלכה הקב"ה אוהבן שנאמר ודגלו עלי אהבה (ובע"ז דף כ"ב) מכתבא גללא בזע ודגלו בחבריה ידע: פירוש שני תלמידי חכמים המקשין ומכחישין זה לזה בהלכה הקב"ה אוהבן עכ"ל. הביאו תוס' (בע"ז כ"ב). ד"ה דגלא:
-**עוד שם** באותו האות ורבינו גרשום פי' מכתבא שקורין גדפא דמכתב חוקק אבן של שיש ורכיל מכיר בחברו רגלו כמו וירגל בעבדך וכו' עכ"ל. כפירוש הזה של ר"ג כתב רש"י בע"ז שם:
+ **עוד שם** באותו האות ורבינו גרשום פי' מכתבא שקורין גדפא דמכתב חוקק אבן של שיש ורכיל מכיר בחברו רגלו כמו וירגל בעבדך וכו' עכ"ל. כפירוש הזה של ר"ג כתב רש"י בע"ז שם:
 
 
 ###### Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Daled 5
@@ -46637,7 +46637,7 @@ Version (He): Wien, 1859 (Segments: 2067, License: Public Domain)
 [https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/4](https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/4)
 
 
-**כב** (שבת ד' ס"ו) לכיבא לימא הכי. עכ"ל. לפנינו איתא **לכיפה.**וז"ל רש"י לכיפה אונפלו"ש אבעבועות כך לשון ר"י בר מנחם נ"ע ולשון רבותי לכיפה למי שכופהו שד עכ"ל. לכאורה אין לי מובן דלא מנינו שם אבעבועות בלשון כיפה. ותו דהכי הו"ל לרש"י למיכתב כך פי' ר"י ב"ר מנחם. ורבותי פירשו למי שכופיהו וכו' ועוד יש לדקדק הך לכיפה דכתב רש"י שנית אחר ולשון רבותי (לכיפה) הוא מיותר דהא עלה קאי וכבר הוא מציין לכיפה בתחלת הדבור לכן האמת יורה דרכו דהגרסא היא בגמרא **לכיבא**כמו שגורם רבינו הערוך ועל זה מציין רש"י לכיבה אבעבועות (כמו לעיל בשבת דף ס"ב). ז"ל רש"י כיבא ליחה כמו שיחנא וכיבא (בקידושין דף ס"א) וכן פי' רש"י כיבי ולנ"ץ המוציאין ליחה ומאוסין כך לשון ר"י ב"ר מנחם נ"ע ולשון רבותי לכיפה למי שכופהו שד. והשתא שפיר כתב רש"י החילוק בין הלשונות דלשון ר"י ב"ר מנחם הוא כיבה בבי"ת ולשון גירסת רבותי הוא כיפה בפ"א על שם כפייה ועיין לקמן ערך כס הוי"ו:
+**כב** (שבת ד' ס"ו) לכיבא לימא הכי. עכ"ל. לפנינו איתא **לכיפה.** וז"ל רש"י לכיפה אונפלו"ש אבעבועות כך לשון ר"י בר מנחם נ"ע ולשון רבותי לכיפה למי שכופהו שד עכ"ל. לכאורה אין לי מובן דלא מנינו שם אבעבועות בלשון כיפה. ותו דהכי הו"ל לרש"י למיכתב כך פי' ר"י ב"ר מנחם. ורבותי פירשו למי שכופיהו וכו' ועוד יש לדקדק הך לכיפה דכתב רש"י שנית אחר ולשון רבותי (לכיפה) הוא מיותר דהא עלה קאי וכבר הוא מציין לכיפה בתחלת הדבור לכן האמת יורה דרכו דהגרסא היא בגמרא **לכיבא** כמו שגורם רבינו הערוך ועל זה מציין רש"י לכיבה אבעבועות (כמו לעיל בשבת דף ס"ב). ז"ל רש"י כיבא ליחה כמו שיחנא וכיבא (בקידושין דף ס"א) וכן פי' רש"י כיבי ולנ"ץ המוציאין ליחה ומאוסין כך לשון ר"י ב"ר מנחם נ"ע ולשון רבותי לכיפה למי שכופהו שד. והשתא שפיר כתב רש"י החילוק בין הלשונות דלשון ר"י ב"ר מנחם הוא כיבה בבי"ת ולשון גירסת רבותי הוא כיפה בפ"א על שם כפייה ועיין לקמן ערך כס הוי"ו:
 **שם** באות הנ"ל (ע"ז דף כח' דלא כייבי ליה טובא שפיר דמי אמרי דלמא תנא היכי דכייבי ליה טובא נמי חושש. פי' ענין מכאוב עכ"ל. ובמוסף (א"ב תרגום כאב כיב ויש כיבא כמו מכוה תרגום כי תתת יופי חלופי מכוה כיבא) עכ"ל (שבת דף סב) אמר רבה היינו דאמרי אינשי חלופי וכו':
 
 
@@ -46937,7 +46937,7 @@ Version (He): Wien, 1859 (Segments: 2067, License: Public Domain)
 [https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/40](https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/40)
 
 
-**כלבוס** ג' (בב"ק דף ק'). צבעו כעור מאי כעור אמר רבה בר אבוה כלבוס מאי כלבוס א"ר פפא בר שמואל כפרא דודי ופירושו דרכים דרכים דרך צבע אדום מראהו עמוק ודרך אדום אינו עמוק כל כך והוא כמו מטלניות שמקנחים בהם יורות של צבעים שהן עשויין כולן דרכים כמו שאמרנו עכ"ל. עיין מה שכתבתי לעיל ערך **כאור**ובכן צריך להיות כאן כאור מאי כאור וכו':
+**כלבוס** ג' (בב"ק דף ק'). צבעו כעור מאי כעור אמר רבה בר אבוה כלבוס מאי כלבוס א"ר פפא בר שמואל כפרא דודי ופירושו דרכים דרכים דרך צבע אדום מראהו עמוק ודרך אדום אינו עמוק כל כך והוא כמו מטלניות שמקנחים בהם יורות של צבעים שהן עשויין כולן דרכים כמו שאמרנו עכ"ל. עיין מה שכתבתי לעיל ערך **כאור** ובכן צריך להיות כאן כאור מאי כאור וכו':
 
 
 ###### Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Kaf 41
@@ -46985,7 +46985,7 @@ Version (He): Wien, 1859 (Segments: 2067, License: Public Domain)
 [https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/46](https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/46)
 
 
-**כילכית** (שבת דף ע"ז) אימת כילכית על לויתן פי' דג קטן טמא נכנס בפיו של לויתן עכ"ל. לפנינו כתיב **כילבית.**ודע דבחולין (דף צ"ז). איתא כילכית ופי' רש"י בשתי המקומות שוין ע"ש. אבל במשנה דע"ז (דף ל"ה) איתא בבי"ת:
+**כילכית** (שבת דף ע"ז) אימת כילכית על לויתן פי' דג קטן טמא נכנס בפיו של לויתן עכ"ל. לפנינו כתיב **כילבית.** ודע דבחולין (דף צ"ז). איתא כילכית ופי' רש"י בשתי המקומות שוין ע"ש. אבל במשנה דע"ז (דף ל"ה) איתא בבי"ת:
 
 
 ###### Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Kaf 47
@@ -47001,7 +47001,7 @@ Version (He): Wien, 1859 (Segments: 2067, License: Public Domain)
 [https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/48](https://torahapp.org/share/book/Hafla%27ah%20ShebaArakhin%20on%20Sefer%20HeArukh/s/Letter%20Kaf/r/48)
 
 
-**כלם** (ב"מ דף ק"ג) כללא דמלתא כל עיקר כלמי דבעל הבית. פי' סייג לסתום הפירצות עכ"ל. לפנינו איתא **כלמי**וכן איתא ברש"י. אבל בת ס' איתא בלומה פי' שמירה כמו פיו בלום (בכורות דף מ'). פי' סגור:
+**כלם** (ב"מ דף ק"ג) כללא דמלתא כל עיקר כלמי דבעל הבית. פי' סייג לסתום הפירצות עכ"ל. לפנינו איתא **כלמי** וכן איתא ברש"י. אבל בת ס' איתא בלומה פי' שמירה כמו פיו בלום (בכורות דף מ'). פי' סגור:
 
 
 ###### Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Kaf 49
@@ -47329,7 +47329,7 @@ Version (He): Wien, 1859 (Segments: 2067, License: Public Domain)
 
 
 **כרה** (שבת דף כ"א). ובענפוהי נייחין כל כריחי דמערבא תרגום ירושלמי והסיר ה' ממך כל חולי כל כרהא. רוח איש יכלכל מחלהו תרגומו רוחא דגברא תסובר כורהניה עכ"ל. ובמוסף (א"ב עיין ערך כר שלישי בגירסאות כתוב בתרגום כרח באות חי"ת וכו' עכ"ל) לפנינו איתא ובענפוהי נייחן כל בריחי דמערבא. ולפי גרסת הערוך שצריכין אנו להגיה כל כריהי ולדעת מוסף הערוך צריכין אנו להגיה כל כריחי. לכן מה דאיתא בשבת (דף קמ"ה). שאילו מיניה כל בריחי דמערבא צריכין אנו ג"כ להגיה כנ"ל:
-**שם** באות הנ"ל במוסף וכן הביא המתורגמן עכ"ל. וז"ל בתרגום ירושלמי לא מצאתי אבל במשלי י"ח רוח איש יכלכל מחלהו רוחא דגברא **תִּסָבַר כּירְחַה**אולי נקרא כל חולי כריחה לפי שבא לאדם בעל כרחו. ולקחתי בחזקה. יסובין **מִינִךְ בְּעַל כָּרְחָךְ**
+**שם** באות הנ"ל במוסף וכן הביא המתורגמן עכ"ל. וז"ל בתרגום ירושלמי לא מצאתי אבל במשלי י"ח רוח איש יכלכל מחלהו רוחא דגברא **תִּסָבַר כּירְחַה** אולי נקרא כל חולי כריחה לפי שבא לאדם בעל כרחו. ולקחתי בחזקה. יסובין **מִינִךְ בְּעַל כָּרְחָךְ**
 
 
 ###### Hafla'ah ShebaArakhin on Sefer HeArukh, Letter Kaf 89
@@ -58824,7 +58824,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/1:1)
 
 
-**‎אב **
+**‎אב**
 
 
 ###### Machberet Menachem, Letter Alef 1:2
@@ -58880,7 +58880,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/2:1)
 
 
-**‎אבד **
+**‎אבד**
 
 
 ###### Machberet Menachem, Letter Alef 2:2
@@ -58896,7 +58896,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/3:1)
 
 
-**‎אבח **
+**‎אבח**
 
 
 ###### Machberet Menachem, Letter Alef 3:2
@@ -58936,7 +58936,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/4:1)
 
 
-**‎אבל **
+**‎אבל**
 
 
 ###### Machberet Menachem, Letter Alef 4:2
@@ -58952,7 +58952,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/5:1)
 
 
-**‎אבן **
+**‎אבן**
 
 
 ###### Machberet Menachem, Letter Alef 5:2
@@ -58968,7 +58968,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/6:1)
 
 
-**‎אבוי **
+**‎אבוי**
 
 
 ###### Machberet Menachem, Letter Alef 6:2
@@ -58984,7 +58984,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/7:1)
 
 
-**‎אבנט **
+**‎אבנט**
 
 
 ###### Machberet Menachem, Letter Alef 7:2
@@ -59000,7 +59000,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/8:1)
 
 
-**‎אבס **
+**‎אבס**
 
 
 ###### Machberet Menachem, Letter Alef 8:2
@@ -59016,7 +59016,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/9:1)
 
 
-**‎אבק **
+**‎אבק**
 
 
 ###### Machberet Menachem, Letter Alef 9:2
@@ -59032,7 +59032,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/10:1)
 
 
-**‎אבר **
+**‎אבר**
 
 
 ###### Machberet Menachem, Letter Alef 10:2
@@ -59048,7 +59048,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/11:1)
 
 
-**‎אברך **
+**‎אברך**
 
 
 ###### Machberet Menachem, Letter Alef 11:2
@@ -59064,7 +59064,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/12:1)
 
 
-**‎אגד **
+**‎אגד**
 
 
 ###### Machberet Menachem, Letter Alef 12:2
@@ -59080,7 +59080,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/13:1)
 
 
-**‎אגל **
+**‎אגל**
 
 
 ###### Machberet Menachem, Letter Alef 13:2
@@ -59096,7 +59096,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/14:1)
 
 
-**‎אגם **
+**‎אגם**
 
 
 ###### Machberet Menachem, Letter Alef 14:2
@@ -59112,7 +59112,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/15:1)
 
 
-**‎אגמון **
+**‎אגמון**
 
 
 ###### Machberet Menachem, Letter Alef 15:2
@@ -59128,7 +59128,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/16:1)
 
 
-**‎אגן **
+**‎אגן**
 
 
 ###### Machberet Menachem, Letter Alef 16:2
@@ -59144,7 +59144,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/17:1)
 
 
-**‎אגף **
+**‎אגף**
 
 
 ###### Machberet Menachem, Letter Alef 17:2
@@ -59160,7 +59160,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/18:1)
 
 
-**‎אגר **
+**‎אגר**
 
 
 ###### Machberet Menachem, Letter Alef 18:2
@@ -59176,7 +59176,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/19:1)
 
 
-**‎אגרטל **
+**‎אגרטל**
 
 
 ###### Machberet Menachem, Letter Alef 19:2
@@ -59192,7 +59192,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/20:1)
 
 
-**‎אגרוף **
+**‎אגרוף**
 
 
 ###### Machberet Menachem, Letter Alef 20:2
@@ -59208,7 +59208,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/21:1)
 
 
-**‎אד **
+**‎אד**
 
 
 ###### Machberet Menachem, Letter Alef 21:2
@@ -59224,7 +59224,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/22:1)
 
 
-**‎אדב **
+**‎אדב**
 
 
 ###### Machberet Menachem, Letter Alef 22:2
@@ -59240,7 +59240,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/23:1)
 
 
-**‎אדין **
+**‎אדין**
 
 
 ###### Machberet Menachem, Letter Alef 23:2
@@ -59256,7 +59256,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/24:1)
 
 
-**‎אדם **
+**‎אדם**
 
 
 ###### Machberet Menachem, Letter Alef 24:2
@@ -59336,7 +59336,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/25:1)
 
 
-**‎אדן **
+**‎אדן**
 
 
 ###### Machberet Menachem, Letter Alef 25:2
@@ -59352,7 +59352,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/26:1)
 
 
-**‎אדר **
+**‎אדר**
 
 
 ###### Machberet Menachem, Letter Alef 26:2
@@ -59368,7 +59368,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/27:1)
 
 
-**‎אדרגזריא **
+**‎אדרגזריא**
 
 
 ###### Machberet Menachem, Letter Alef 27:2
@@ -59384,7 +59384,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/28:1)
 
 
-**‎אדרזדא **
+**‎אדרזדא**
 
 
 ###### Machberet Menachem, Letter Alef 28:2
@@ -59400,7 +59400,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/29:1)
 
 
-**‎אדרכנים **
+**‎אדרכנים**
 
 
 ###### Machberet Menachem, Letter Alef 29:2
@@ -59416,7 +59416,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/30:1)
 
 
-**‎אדרע **
+**‎אדרע**
 
 
 ###### Machberet Menachem, Letter Alef 30:2
@@ -59432,7 +59432,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/31:1)
 
 
-**‎אהב **
+**‎אהב**
 
 
 ###### Machberet Menachem, Letter Alef 31:2
@@ -59448,7 +59448,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/32:1)
 
 
-**‎אהה **
+**‎אהה**
 
 
 ###### Machberet Menachem, Letter Alef 32:2
@@ -59464,7 +59464,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/33:1)
 
 
-**‎אהיה **
+**‎אהיה**
 
 
 ###### Machberet Menachem, Letter Alef 33:2
@@ -59480,7 +59480,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/34:1)
 
 
-**‎אהל **
+**‎אהל**
 
 
 ###### Machberet Menachem, Letter Alef 34:2
@@ -59496,7 +59496,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/35:1)
 
 
-**‎או **
+**‎או**
 
 
 ###### Machberet Menachem, Letter Alef 35:2
@@ -59512,7 +59512,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/36:1)
 
 
-**‎אובל **
+**‎אובל**
 
 
 ###### Machberet Menachem, Letter Alef 36:2
@@ -59528,7 +59528,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/37:1)
 
 
-**‎אולי **
+**‎אולי**
 
 
 ###### Machberet Menachem, Letter Alef 37:2
@@ -59568,7 +59568,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/38:1)
 
 
-**‎און **
+**‎און**
 
 
 ###### Machberet Menachem, Letter Alef 38:2
@@ -59584,7 +59584,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/39:1)
 
 
-**‎אז **
+**‎אז**
 
 
 ###### Machberet Menachem, Letter Alef 39:2
@@ -59600,7 +59600,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/40:1)
 
 
-**‎אזא **
+**‎אזא**
 
 
 ###### Machberet Menachem, Letter Alef 40:2
@@ -59616,7 +59616,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/41:1)
 
 
-**‎אזדא **
+**‎אזדא**
 
 
 ###### Machberet Menachem, Letter Alef 41:2
@@ -59632,7 +59632,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/42:1)
 
 
-**‎אזוב **
+**‎אזוב**
 
 
 ###### Machberet Menachem, Letter Alef 42:2
@@ -59648,7 +59648,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/43:1)
 
 
-**‎אזל **
+**‎אזל**
 
 
 ###### Machberet Menachem, Letter Alef 43:2
@@ -59664,7 +59664,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/44:1)
 
 
-**‎אזן **
+**‎אזן**
 
 
 ###### Machberet Menachem, Letter Alef 44:2
@@ -59680,7 +59680,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/45:1)
 
 
-**‎אזקים **
+**‎אזקים**
 
 
 ###### Machberet Menachem, Letter Alef 45:2
@@ -59696,7 +59696,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/46:1)
 
 
-**‎אזר **
+**‎אזר**
 
 
 ###### Machberet Menachem, Letter Alef 46:2
@@ -59712,7 +59712,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/47:1)
 
 
-**‎אזרח **
+**‎אזרח**
 
 
 ###### Machberet Menachem, Letter Alef 47:2
@@ -59728,7 +59728,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/48:1)
 
 
-**‎אח **
+**‎אח**
 
 
 ###### Machberet Menachem, Letter Alef 48:2
@@ -59744,7 +59744,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/49:1)
 
 
-**‎אחד **
+**‎אחד**
 
 
 ###### Machberet Menachem, Letter Alef 49:2
@@ -59760,7 +59760,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/50:1)
 
 
-**‎אחו **
+**‎אחו**
 
 
 ###### Machberet Menachem, Letter Alef 50:2
@@ -59776,7 +59776,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/51:1)
 
 
-**‎אחידן **
+**‎אחידן**
 
 
 ###### Machberet Menachem, Letter Alef 51:2
@@ -59792,7 +59792,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/52:1)
 
 
-**‎אחז **
+**‎אחז**
 
 
 ###### Machberet Menachem, Letter Alef 52:2
@@ -59808,7 +59808,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/53:1)
 
 
-**‎אחלי **
+**‎אחלי**
 
 
 ###### Machberet Menachem, Letter Alef 53:2
@@ -59824,7 +59824,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/54:1)
 
 
-**‎אחמתא **
+**‎אחמתא**
 
 
 ###### Machberet Menachem, Letter Alef 54:2
@@ -59840,7 +59840,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/55:1)
 
 
-**‎אחר **
+**‎אחר**
 
 
 ###### Machberet Menachem, Letter Alef 55:2
@@ -59856,7 +59856,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/56:1)
 
 
-**‎אחשדרפנים **
+**‎אחשדרפנים**
 
 
 ###### Machberet Menachem, Letter Alef 56:2
@@ -59872,7 +59872,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/57:1)
 
 
-**‎אחשתרן **
+**‎אחשתרן**
 
 
 ###### Machberet Menachem, Letter Alef 57:2
@@ -59888,7 +59888,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/58:1)
 
 
-**‎אט **
+**‎אט**
 
 
 ###### Machberet Menachem, Letter Alef 58:2
@@ -59904,7 +59904,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/59:1)
 
 
-**‎אטד **
+**‎אטד**
 
 
 ###### Machberet Menachem, Letter Alef 59:2
@@ -59920,7 +59920,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/60:1)
 
 
-**‎אטם **
+**‎אטם**
 
 
 ###### Machberet Menachem, Letter Alef 60:2
@@ -59936,7 +59936,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/61:1)
 
 
-**‎אטון **
+**‎אטון**
 
 
 ###### Machberet Menachem, Letter Alef 61:2
@@ -59952,7 +59952,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/62:1)
 
 
-**‎אטר **
+**‎אטר**
 
 
 ###### Machberet Menachem, Letter Alef 62:2
@@ -59968,7 +59968,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/63:1)
 
 
-**‎אי **
+**‎אי**
 
 
 ###### Machberet Menachem, Letter Alef 63:2
@@ -60016,7 +60016,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/64:1)
 
 
-**‎איב **
+**‎איב**
 
 
 ###### Machberet Menachem, Letter Alef 64:2
@@ -60032,7 +60032,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/65:1)
 
 
-**‎איך **
+**‎איך**
 
 
 ###### Machberet Menachem, Letter Alef 65:2
@@ -60048,7 +60048,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/66:1)
 
 
-**‎איל **
+**‎איל**
 
 
 ###### Machberet Menachem, Letter Alef 66:2
@@ -60064,7 +60064,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/67:1)
 
 
-**‎אים **
+**‎אים**
 
 
 ###### Machberet Menachem, Letter Alef 67:2
@@ -60080,7 +60080,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/68:1)
 
 
-**‎אין **
+**‎אין**
 
 
 ###### Machberet Menachem, Letter Alef 68:2
@@ -60096,7 +60096,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/69:1)
 
 
-**‎איש **
+**‎איש**
 
 
 ###### Machberet Menachem, Letter Alef 69:2
@@ -60112,7 +60112,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/70:1)
 
 
-**‎אישון **
+**‎אישון**
 
 
 ###### Machberet Menachem, Letter Alef 70:2
@@ -60128,7 +60128,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/71:1)
 
 
-**‎אית **
+**‎אית**
 
 
 ###### Machberet Menachem, Letter Alef 71:2
@@ -60144,7 +60144,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/72:1)
 
 
-**‎איתן **
+**‎איתן**
 
 
 ###### Machberet Menachem, Letter Alef 72:2
@@ -60168,7 +60168,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/73:1)
 
 
-**‎אך **
+**‎אך**
 
 
 ###### Machberet Menachem, Letter Alef 73:2
@@ -60184,7 +60184,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/74:1)
 
 
-**‎אכזב **
+**‎אכזב**
 
 
 ###### Machberet Menachem, Letter Alef 74:2
@@ -60200,7 +60200,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/75:1)
 
 
-**‎אכזר **
+**‎אכזר**
 
 
 ###### Machberet Menachem, Letter Alef 75:2
@@ -60216,7 +60216,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/76:1)
 
 
-**‎אכל **
+**‎אכל**
 
 
 ###### Machberet Menachem, Letter Alef 76:2
@@ -60232,7 +60232,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/77:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/77:1)
 
 
-**‎אכן **
+**‎אכן**
 
 
 ###### Machberet Menachem, Letter Alef 77:2
@@ -60256,7 +60256,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/78:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/78:1)
 
 
-**‎אכף **
+**‎אכף**
 
 
 ###### Machberet Menachem, Letter Alef 78:2
@@ -60272,7 +60272,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/79:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/79:1)
 
 
-**‎אכר **
+**‎אכר**
 
 
 ###### Machberet Menachem, Letter Alef 79:2
@@ -60288,7 +60288,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/80:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/80:1)
 
 
-**‎אל **
+**‎אל**
 
 
 ###### Machberet Menachem, Letter Alef 80:2
@@ -60400,7 +60400,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/81:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/81:1)
 
 
-**‎אלגביש **
+**‎אלגביש**
 
 
 ###### Machberet Menachem, Letter Alef 81:2
@@ -60416,7 +60416,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/82:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/82:1)
 
 
-**‎אלוה **
+**‎אלוה**
 
 
 ###### Machberet Menachem, Letter Alef 82:2
@@ -60432,7 +60432,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/83:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/83:1)
 
 
-**‎אלח **
+**‎אלח**
 
 
 ###### Machberet Menachem, Letter Alef 83:2
@@ -60448,7 +60448,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/84:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/84:1)
 
 
-**‎אלם **
+**‎אלם**
 
 
 ###### Machberet Menachem, Letter Alef 84:2
@@ -60488,7 +60488,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/85:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/85:1)
 
 
-**‎אלמג **
+**‎אלמג**
 
 
 ###### Machberet Menachem, Letter Alef 85:2
@@ -60504,7 +60504,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/86:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/86:1)
 
 
-**‎אלף **
+**‎אלף**
 
 
 ###### Machberet Menachem, Letter Alef 86:2
@@ -60544,7 +60544,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/87:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/87:1)
 
 
-**‎אלץ **
+**‎אלץ**
 
 
 ###### Machberet Menachem, Letter Alef 87:2
@@ -60560,7 +60560,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/88:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/88:1)
 
 
-**‎אם **
+**‎אם**
 
 
 ###### Machberet Menachem, Letter Alef 88:2
@@ -60608,7 +60608,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/89:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/89:1)
 
 
-**‎אמל **
+**‎אמל**
 
 
 ###### Machberet Menachem, Letter Alef 89:2
@@ -60624,7 +60624,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/90:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/90:1)
 
 
-**‎אמן **
+**‎אמן**
 
 
 ###### Machberet Menachem, Letter Alef 90:2
@@ -60664,7 +60664,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/91:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/91:1)
 
 
-**‎אמץ **
+**‎אמץ**
 
 
 ###### Machberet Menachem, Letter Alef 91:2
@@ -60688,7 +60688,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/92:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/92:1)
 
 
-**‎אמר **
+**‎אמר**
 
 
 ###### Machberet Menachem, Letter Alef 92:2
@@ -60720,7 +60720,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/93:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/93:1)
 
 
-**‎אמש **
+**‎אמש**
 
 
 ###### Machberet Menachem, Letter Alef 93:2
@@ -60736,7 +60736,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/94:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/94:1)
 
 
-**‎אמת **
+**‎אמת**
 
 
 ###### Machberet Menachem, Letter Alef 94:2
@@ -60752,7 +60752,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/95:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/95:1)
 
 
-**‎אמתחת **
+**‎אמתחת**
 
 
 ###### Machberet Menachem, Letter Alef 95:2
@@ -60768,7 +60768,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/96:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/96:1)
 
 
-**‎אן **
+**‎אן**
 
 
 ###### Machberet Menachem, Letter Alef 96:2
@@ -60784,7 +60784,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/97:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/97:1)
 
 
-**‎אנח **
+**‎אנח**
 
 
 ###### Machberet Menachem, Letter Alef 97:2
@@ -60800,7 +60800,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/98:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/98:1)
 
 
-**‎אנך **
+**‎אנך**
 
 
 ###### Machberet Menachem, Letter Alef 98:2
@@ -60816,7 +60816,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/99:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/99:1)
 
 
-**‎אנס **
+**‎אנס**
 
 
 ###### Machberet Menachem, Letter Alef 99:2
@@ -60832,7 +60832,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/100:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/100:1)
 
 
-**‎אנף **
+**‎אנף**
 
 
 ###### Machberet Menachem, Letter Alef 100:2
@@ -60848,7 +60848,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/101:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/101:1)
 
 
-**‎אנק **
+**‎אנק**
 
 
 ###### Machberet Menachem, Letter Alef 101:2
@@ -60864,7 +60864,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/102:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/102:1)
 
 
-**‎אנש **
+**‎אנש**
 
 
 ###### Machberet Menachem, Letter Alef 102:2
@@ -60880,7 +60880,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/103:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/103:1)
 
 
-**‎אסוך **
+**‎אסוך**
 
 
 ###### Machberet Menachem, Letter Alef 103:2
@@ -60896,7 +60896,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/104:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/104:1)
 
 
-**‎אסון **
+**‎אסון**
 
 
 ###### Machberet Menachem, Letter Alef 104:2
@@ -60912,7 +60912,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/105:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/105:1)
 
 
-**‎אסם **
+**‎אסם**
 
 
 ###### Machberet Menachem, Letter Alef 105:2
@@ -60928,7 +60928,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/106:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/106:1)
 
 
-**‎אסף **
+**‎אסף**
 
 
 ###### Machberet Menachem, Letter Alef 106:2
@@ -60944,7 +60944,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/107:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/107:1)
 
 
-**‎אספות **
+**‎אספות**
 
 
 ###### Machberet Menachem, Letter Alef 107:2
@@ -60960,7 +60960,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/108:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/108:1)
 
 
-**‎אסר **
+**‎אסר**
 
 
 ###### Machberet Menachem, Letter Alef 108:2
@@ -60976,7 +60976,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/109:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/109:1)
 
 
-**‎אף **
+**‎אף**
 
 
 ###### Machberet Menachem, Letter Alef 109:2
@@ -61040,7 +61040,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/110:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/110:1)
 
 
-**‎אפד **
+**‎אפד**
 
 
 ###### Machberet Menachem, Letter Alef 110:2
@@ -61056,7 +61056,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/111:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/111:1)
 
 
-**‎אפוא **
+**‎אפוא**
 
 
 ###### Machberet Menachem, Letter Alef 111:2
@@ -61072,7 +61072,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/112:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/112:1)
 
 
-**‎אפל **
+**‎אפל**
 
 
 ###### Machberet Menachem, Letter Alef 112:2
@@ -61088,7 +61088,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/113:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/113:1)
 
 
-**‎אפן **
+**‎אפן**
 
 
 ###### Machberet Menachem, Letter Alef 113:2
@@ -61104,7 +61104,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/114:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/114:1)
 
 
-**‎אפס **
+**‎אפס**
 
 
 ###### Machberet Menachem, Letter Alef 114:2
@@ -61136,7 +61136,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/115:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/115:1)
 
 
-**‎אפע **
+**‎אפע**
 
 
 ###### Machberet Menachem, Letter Alef 115:2
@@ -61152,7 +61152,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/116:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/116:1)
 
 
-**‎אפק **
+**‎אפק**
 
 
 ###### Machberet Menachem, Letter Alef 116:2
@@ -61168,7 +61168,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/117:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/117:1)
 
 
-**‎אפר **
+**‎אפר**
 
 
 ###### Machberet Menachem, Letter Alef 117:2
@@ -61184,7 +61184,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/118:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/118:1)
 
 
-**‎אפרין **
+**‎אפרין**
 
 
 ###### Machberet Menachem, Letter Alef 118:2
@@ -61200,7 +61200,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/119:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/119:1)
 
 
-**‎אפרח **
+**‎אפרח**
 
 
 ###### Machberet Menachem, Letter Alef 119:2
@@ -61216,7 +61216,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/120:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/120:1)
 
 
-**‎אץ **
+**‎אץ**
 
 
 ###### Machberet Menachem, Letter Alef 120:2
@@ -61232,7 +61232,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/121:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/121:1)
 
 
-**‎אצבע **
+**‎אצבע**
 
 
 ###### Machberet Menachem, Letter Alef 121:2
@@ -61248,7 +61248,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/122:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/122:1)
 
 
-**‎אצל **
+**‎אצל**
 
 
 ###### Machberet Menachem, Letter Alef 122:2
@@ -61264,7 +61264,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/123:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/123:1)
 
 
-**‎אצעדה **
+**‎אצעדה**
 
 
 ###### Machberet Menachem, Letter Alef 123:2
@@ -61280,7 +61280,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/124:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/124:1)
 
 
-**‎אצר **
+**‎אצר**
 
 
 ###### Machberet Menachem, Letter Alef 124:2
@@ -61296,7 +61296,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/125:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/125:1)
 
 
-**‎אר **
+**‎אר**
 
 
 ###### Machberet Menachem, Letter Alef 125:2
@@ -61368,7 +61368,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/126:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/126:1)
 
 
-**‎אראל **
+**‎אראל**
 
 
 ###### Machberet Menachem, Letter Alef 126:2
@@ -61400,7 +61400,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/127:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/127:1)
 
 
-**‎ארב **
+**‎ארב**
 
 
 ###### Machberet Menachem, Letter Alef 127:2
@@ -61416,7 +61416,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/128:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/128:1)
 
 
-**‎ארבע **
+**‎ארבע**
 
 
 ###### Machberet Menachem, Letter Alef 128:2
@@ -61432,7 +61432,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/129:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/129:1)
 
 
-**‎ארג **
+**‎ארג**
 
 
 ###### Machberet Menachem, Letter Alef 129:2
@@ -61448,7 +61448,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/130:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/130:1)
 
 
-**‎ארגז **
+**‎ארגז**
 
 
 ###### Machberet Menachem, Letter Alef 130:2
@@ -61464,7 +61464,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/131:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/131:1)
 
 
-**‎ארז **
+**‎ארז**
 
 
 ###### Machberet Menachem, Letter Alef 131:2
@@ -61480,7 +61480,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/132:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/132:1)
 
 
-**‎ארח **
+**‎ארח**
 
 
 ###### Machberet Menachem, Letter Alef 132:2
@@ -61496,7 +61496,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/133:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/133:1)
 
 
-**‎ארך **
+**‎ארך**
 
 
 ###### Machberet Menachem, Letter Alef 133:2
@@ -61512,7 +61512,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/134:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/134:1)
 
 
-**‎ארמון **
+**‎ארמון**
 
 
 ###### Machberet Menachem, Letter Alef 134:2
@@ -61528,7 +61528,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/135:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/135:1)
 
 
-**‎ארן **
+**‎ארן**
 
 
 ###### Machberet Menachem, Letter Alef 135:2
@@ -61544,7 +61544,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/136:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/136:1)
 
 
-**‎ארע **
+**‎ארע**
 
 
 ###### Machberet Menachem, Letter Alef 136:2
@@ -61560,7 +61560,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/137:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/137:1)
 
 
-**‎ארץ **
+**‎ארץ**
 
 
 ###### Machberet Menachem, Letter Alef 137:2
@@ -61576,7 +61576,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/138:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/138:1)
 
 
-**‎ארק **
+**‎ארק**
 
 
 ###### Machberet Menachem, Letter Alef 138:2
@@ -61592,7 +61592,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/139:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/139:1)
 
 
-**‎ארש **
+**‎ארש**
 
 
 ###### Machberet Menachem, Letter Alef 139:2
@@ -61608,7 +61608,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/140:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/140:1)
 
 
-**‎ארשת **
+**‎ארשת**
 
 
 ###### Machberet Menachem, Letter Alef 140:2
@@ -61624,7 +61624,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/141:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/141:1)
 
 
-**‎אש **
+**‎אש**
 
 
 ###### Machberet Menachem, Letter Alef 141:2
@@ -61680,7 +61680,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/142:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/142:1)
 
 
-**‎אשד **
+**‎אשד**
 
 
 ###### Machberet Menachem, Letter Alef 142:2
@@ -61696,7 +61696,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/143:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/143:1)
 
 
-**‎אעך **
+**‎אעך**
 
 
 ###### Machberet Menachem, Letter Alef 143:2
@@ -61712,7 +61712,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/144:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/144:1)
 
 
-**‎אשכל **
+**‎אשכל**
 
 
 ###### Machberet Menachem, Letter Alef 144:2
@@ -61728,7 +61728,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/145:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/145:1)
 
 
-**‎אשכר **
+**‎אשכר**
 
 
 ###### Machberet Menachem, Letter Alef 145:2
@@ -61744,7 +61744,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/146:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/146:1)
 
 
-**‎אשל **
+**‎אשל**
 
 
 ###### Machberet Menachem, Letter Alef 146:2
@@ -61760,7 +61760,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/147:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/147:1)
 
 
-**‎אשם **
+**‎אשם**
 
 
 ###### Machberet Menachem, Letter Alef 147:2
@@ -61776,7 +61776,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/148:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/148:1)
 
 
-**‎אשמן **
+**‎אשמן**
 
 
 ###### Machberet Menachem, Letter Alef 148:2
@@ -61792,7 +61792,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/149:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/149:1)
 
 
-**‎אשמר **
+**‎אשמר**
 
 
 ###### Machberet Menachem, Letter Alef 149:2
@@ -61808,7 +61808,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/150:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/150:1)
 
 
-**‎אישון **
+**‎אישון**
 
 
 ###### Machberet Menachem, Letter Alef 150:2
@@ -61824,7 +61824,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/151:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/151:1)
 
 
-**‎אשנב **
+**‎אשנב**
 
 
 ###### Machberet Menachem, Letter Alef 151:2
@@ -61840,7 +61840,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/152:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/152:1)
 
 
-**‎אשף **
+**‎אשף**
 
 
 ###### Machberet Menachem, Letter Alef 152:2
@@ -61872,7 +61872,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/153:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/153:1)
 
 
-**‎אשפּר **
+**‎אשפּר**
 
 
 ###### Machberet Menachem, Letter Alef 153:2
@@ -61888,7 +61888,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/154:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/154:1)
 
 
-**‎אשר **
+**‎אשר**
 
 
 ###### Machberet Menachem, Letter Alef 154:2
@@ -61928,7 +61928,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/155:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/155:1)
 
 
-**‎אשרנא **
+**‎אשרנא**
 
 
 ###### Machberet Menachem, Letter Alef 155:2
@@ -61944,7 +61944,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/156:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/156:1)
 
 
-**‎אשתדור **
+**‎אשתדור**
 
 
 ###### Machberet Menachem, Letter Alef 156:2
@@ -61960,7 +61960,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/157:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/157:1)
 
 
-**‎אשתּוללו **
+**‎אשתּוללו**
 
 
 ###### Machberet Menachem, Letter Alef 157:2
@@ -61992,7 +61992,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/158:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/158:1)
 
 
-**‎אשתּונן **
+**‎אשתּונן**
 
 
 ###### Machberet Menachem, Letter Alef 158:2
@@ -62008,7 +62008,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/159:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/159:1)
 
 
-**‎את **
+**‎את**
 
 
 ###### Machberet Menachem, Letter Alef 159:2
@@ -62048,7 +62048,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/159:6](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/159:6)
 
 
-‎החמישי, **אַתְּ** כרוב ממשה הסוכך (יחזקאל כה, יד), **וְאַתְּ** תדבר אלינו (דברים ה, כד), ואם ככה **אַתְּ** עשה לי **small**(במדבר יד, טו)small, את ורברבנך. **אתה** בקעת מעין ונחל (תהלים עד, טו), **אתה** הובשת (שם), **אתה** הכינות (שם עד, טז), ענין אחד להם. ואם ככה את אשר עושה לי נראית המלה דבורה בלשון ארמית ואנת ורברבנך (דניאל ה, כג).
+‎החמישי, **אַתְּ** כרוב ממשה הסוכך (יחזקאל כה, יד), **וְאַתְּ** תדבר אלינו (דברים ה, כד), ואם ככה **אַתְּ** עשה לי (**small**)(במדבר יד, טו), את ורברבנך. **אתה** בקעת מעין ונחל (תהלים עד, טו), **אתה** הובשת (שם), **אתה** הכינות (שם עד, טז), ענין אחד להם. ואם ככה את אשר עושה לי נראית המלה דבורה בלשון ארמית ואנת ורברבנך (דניאל ה, כג).
 
 
 ###### Machberet Menachem, Letter Alef 159:7
@@ -62064,7 +62064,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/160:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/160:1)
 
 
-**‎אתון **
+**‎אתון**
 
 
 ###### Machberet Menachem, Letter Alef 160:2
@@ -62080,7 +62080,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/161:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/161:1)
 
 
-**‎אתיק **
+**‎אתיק**
 
 
 ###### Machberet Menachem, Letter Alef 161:2
@@ -62096,7 +62096,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/162:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/162:1)
 
 
-**‎אתמל **
+**‎אתמל**
 
 
 ###### Machberet Menachem, Letter Alef 162:2
@@ -62112,7 +62112,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/163:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/163:1)
 
 
-**‎אתנן **
+**‎אתנן**
 
 
 ###### Machberet Menachem, Letter Alef 163:2
@@ -62128,7 +62128,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/164:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Alef/r/164:1)
 
 
-**‎אתר **
+**‎אתר**
 
 
 ###### Machberet Menachem, Letter Alef 164:2
@@ -62185,7 +62185,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/1:1)
 
 
-**‎בי"ת **
+**‎בי"ת**
 
 
 ###### Machberet Menachem, Letter Bet 1:2
@@ -62497,7 +62497,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/2:1)
 
 
-**‎בא **
+**‎בא**
 
 
 ###### Machberet Menachem, Letter Bet 2:2
@@ -62513,7 +62513,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/3:1)
 
 
-**‎באר **
+**‎באר**
 
 
 ###### Machberet Menachem, Letter Bet 3:2
@@ -62529,7 +62529,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/4:1)
 
 
-**‎באש **
+**‎באש**
 
 
 ###### Machberet Menachem, Letter Bet 4:2
@@ -62545,7 +62545,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/5:1)
 
 
-**‎בב **
+**‎בב**
 
 
 ###### Machberet Menachem, Letter Bet 5:2
@@ -62561,7 +62561,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/6:1)
 
 
-**‎בבת **
+**‎בבת**
 
 
 ###### Machberet Menachem, Letter Bet 6:2
@@ -62577,7 +62577,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/7:1)
 
 
-**‎בג **
+**‎בג**
 
 
 ###### Machberet Menachem, Letter Bet 7:2
@@ -62593,7 +62593,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/8:1)
 
 
-**‎בגד **
+**‎בגד**
 
 
 ###### Machberet Menachem, Letter Bet 8:2
@@ -62609,7 +62609,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/9:1)
 
 
-**‎בד **
+**‎בד**
 
 
 ###### Machberet Menachem, Letter Bet 9:2
@@ -62625,7 +62625,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/10:1)
 
 
-**‎בדל **
+**‎בדל**
 
 
 ###### Machberet Menachem, Letter Bet 10:2
@@ -62641,7 +62641,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/11:1)
 
 
-**‎בּדולח **
+**‎בּדולח**
 
 
 ###### Machberet Menachem, Letter Bet 11:2
@@ -62657,7 +62657,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/12:1)
 
 
-**‎בדק **
+**‎בדק**
 
 
 ###### Machberet Menachem, Letter Bet 12:2
@@ -62673,7 +62673,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/13:1)
 
 
-**‎בדר **
+**‎בדר**
 
 
 ###### Machberet Menachem, Letter Bet 13:2
@@ -62689,7 +62689,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/14:1)
 
 
-**‎בהט **
+**‎בהט**
 
 
 ###### Machberet Menachem, Letter Bet 14:2
@@ -62705,7 +62705,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/15:1)
 
 
-**‎בהל **
+**‎בהל**
 
 
 ###### Machberet Menachem, Letter Bet 15:2
@@ -62721,7 +62721,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/16:1)
 
 
-**‎בהן **
+**‎בהן**
 
 
 ###### Machberet Menachem, Letter Bet 16:2
@@ -62737,7 +62737,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/17:1)
 
 
-**‎בהק **
+**‎בהק**
 
 
 ###### Machberet Menachem, Letter Bet 17:2
@@ -62753,7 +62753,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/18:1)
 
 
-**‎בהר **
+**‎בהר**
 
 
 ###### Machberet Menachem, Letter Bet 18:2
@@ -62769,7 +62769,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/19:1)
 
 
-**‎בז **
+**‎בז**
 
 
 ###### Machberet Menachem, Letter Bet 19:2
@@ -62785,7 +62785,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/20:1)
 
 
-**‎בזר **
+**‎בזר**
 
 
 ###### Machberet Menachem, Letter Bet 20:2
@@ -62801,7 +62801,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/21:1)
 
 
-**‎בחל **
+**‎בחל**
 
 
 ###### Machberet Menachem, Letter Bet 21:2
@@ -62817,7 +62817,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/22:1)
 
 
-**‎בּחן **
+**‎בּחן**
 
 
 ###### Machberet Menachem, Letter Bet 22:2
@@ -62833,7 +62833,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/23:1)
 
 
-**‎בחר **
+**‎בחר**
 
 
 ###### Machberet Menachem, Letter Bet 23:2
@@ -62849,7 +62849,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/24:1)
 
 
-**‎בט **
+**‎בט**
 
 
 ###### Machberet Menachem, Letter Bet 24:2
@@ -62865,7 +62865,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/25:1)
 
 
-**‎בּטח **
+**‎בּטח**
 
 
 ###### Machberet Menachem, Letter Bet 25:2
@@ -62881,7 +62881,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/26:1)
 
 
-**‎בטל **
+**‎בטל**
 
 
 ###### Machberet Menachem, Letter Bet 26:2
@@ -62897,7 +62897,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/27:1)
 
 
-**‎בטן **
+**‎בטן**
 
 
 ###### Machberet Menachem, Letter Bet 27:2
@@ -62913,7 +62913,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/28:1)
 
 
-**‎בין **
+**‎בין**
 
 
 ###### Machberet Menachem, Letter Bet 28:2
@@ -62929,7 +62929,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/29:1)
 
 
-**‎בך **
+**‎בך**
 
 
 ###### Machberet Menachem, Letter Bet 29:2
@@ -62945,7 +62945,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/30:1)
 
 
-**‎בכר **
+**‎בכר**
 
 
 ###### Machberet Menachem, Letter Bet 30:2
@@ -62961,7 +62961,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/31:1)
 
 
-**‎בל **
+**‎בל**
 
 
 ###### Machberet Menachem, Letter Bet 31:2
@@ -63057,7 +63057,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/32:1)
 
 
-**‎בלג **
+**‎בלג**
 
 
 ###### Machberet Menachem, Letter Bet 32:2
@@ -63073,7 +63073,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/33:1)
 
 
-**‎בלם **
+**‎בלם**
 
 
 ###### Machberet Menachem, Letter Bet 33:2
@@ -63089,7 +63089,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/34:1)
 
 
-**‎בלס **
+**‎בלס**
 
 
 ###### Machberet Menachem, Letter Bet 34:2
@@ -63105,7 +63105,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/35:1)
 
 
-**‎בלע **
+**‎בלע**
 
 
 ###### Machberet Menachem, Letter Bet 35:2
@@ -63121,7 +63121,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/36:1)
 
 
-**‎בלק **
+**‎בלק**
 
 
 ###### Machberet Menachem, Letter Bet 36:2
@@ -63137,7 +63137,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/37:1)
 
 
-**‎בם **
+**‎בם**
 
 
 ###### Machberet Menachem, Letter Bet 37:2
@@ -63153,7 +63153,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/38:1)
 
 
-**‎בן **
+**‎בן**
 
 
 ###### Machberet Menachem, Letter Bet 38:2
@@ -63169,7 +63169,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/39:1)
 
 
-**‎בנס **
+**‎בנס**
 
 
 ###### Machberet Menachem, Letter Bet 39:2
@@ -63185,7 +63185,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/40:1)
 
 
-**‎בס **
+**‎בס**
 
 
 ###### Machberet Menachem, Letter Bet 40:2
@@ -63201,7 +63201,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/41:1)
 
 
-**‎בסר **
+**‎בסר**
 
 
 ###### Machberet Menachem, Letter Bet 41:2
@@ -63217,7 +63217,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/42:1)
 
 
-**‎בע **
+**‎בע**
 
 
 ###### Machberet Menachem, Letter Bet 42:2
@@ -63249,7 +63249,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/43:1)
 
 
-**‎בעד **
+**‎בעד**
 
 
 ###### Machberet Menachem, Letter Bet 43:2
@@ -63265,7 +63265,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/44:1)
 
 
-**‎בעט **
+**‎בעט**
 
 
 ###### Machberet Menachem, Letter Bet 44:2
@@ -63281,7 +63281,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/45:1)
 
 
-**‎בעל **
+**‎בעל**
 
 
 ###### Machberet Menachem, Letter Bet 45:2
@@ -63297,7 +63297,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/46:1)
 
 
-**‎בער **
+**‎בער**
 
 
 ###### Machberet Menachem, Letter Bet 46:2
@@ -63337,7 +63337,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/47:1)
 
 
-**‎בעת **
+**‎בעת**
 
 
 ###### Machberet Menachem, Letter Bet 47:2
@@ -63353,7 +63353,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/48:1)
 
 
-**‎בץ **
+**‎בץ**
 
 
 ###### Machberet Menachem, Letter Bet 48:2
@@ -63369,7 +63369,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/49:1)
 
 
-**‎בצל **
+**‎בצל**
 
 
 ###### Machberet Menachem, Letter Bet 49:2
@@ -63385,7 +63385,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/50:1)
 
 
-**‎בצע **
+**‎בצע**
 
 
 ###### Machberet Menachem, Letter Bet 50:2
@@ -63401,7 +63401,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/51:1)
 
 
-**‎בצק **
+**‎בצק**
 
 
 ###### Machberet Menachem, Letter Bet 51:2
@@ -63417,7 +63417,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/52:1)
 
 
-**‎בצר **
+**‎בצר**
 
 
 ###### Machberet Menachem, Letter Bet 52:2
@@ -63433,7 +63433,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/53:1)
 
 
-**‎בק **
+**‎בק**
 
 
 ###### Machberet Menachem, Letter Bet 53:2
@@ -63449,7 +63449,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/54:1)
 
 
-**‎בקע **
+**‎בקע**
 
 
 ###### Machberet Menachem, Letter Bet 54:2
@@ -63465,7 +63465,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/55:1)
 
 
-**‎בקר **
+**‎בקר**
 
 
 ###### Machberet Menachem, Letter Bet 55:2
@@ -63497,7 +63497,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/56:1)
 
 
-**‎בקש **
+**‎בקש**
 
 
 ###### Machberet Menachem, Letter Bet 56:2
@@ -63513,7 +63513,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/57:1)
 
 
-**‎בר **
+**‎בר**
 
 
 ###### Machberet Menachem, Letter Bet 57:2
@@ -63585,7 +63585,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/58:1)
 
 
-**‎ברא **
+**‎ברא**
 
 
 ###### Machberet Menachem, Letter Bet 58:2
@@ -63601,7 +63601,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/59:1)
 
 
-**‎ברד **
+**‎ברד**
 
 
 ###### Machberet Menachem, Letter Bet 59:2
@@ -63617,7 +63617,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/60:1)
 
 
-**‎ברח **
+**‎ברח**
 
 
 ###### Machberet Menachem, Letter Bet 60:2
@@ -63633,7 +63633,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/61:1)
 
 
-**‎ברך **
+**‎ברך**
 
 
 ###### Machberet Menachem, Letter Bet 61:2
@@ -63665,7 +63665,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/62:1)
 
 
-**‎ברם **
+**‎ברם**
 
 
 ###### Machberet Menachem, Letter Bet 62:2
@@ -63681,7 +63681,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/63:1)
 
 
-**‎ברק **
+**‎ברק**
 
 
 ###### Machberet Menachem, Letter Bet 63:2
@@ -63697,7 +63697,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/64:1)
 
 
-**‎ברש **
+**‎ברש**
 
 
 ###### Machberet Menachem, Letter Bet 64:2
@@ -63713,7 +63713,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/65:1)
 
 
-**‎ברת **
+**‎ברת**
 
 
 ###### Machberet Menachem, Letter Bet 65:2
@@ -63729,7 +63729,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/66:1)
 
 
-**‎בש **
+**‎בש**
 
 
 ###### Machberet Menachem, Letter Bet 66:2
@@ -63745,7 +63745,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/67:1)
 
 
-**‎בשל **
+**‎בשל**
 
 
 ###### Machberet Menachem, Letter Bet 67:2
@@ -63761,7 +63761,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/68:1)
 
 
-**‎בשם **
+**‎בשם**
 
 
 ###### Machberet Menachem, Letter Bet 68:2
@@ -63777,7 +63777,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/69:1)
 
 
-**‎בשן **
+**‎בשן**
 
 
 ###### Machberet Menachem, Letter Bet 69:2
@@ -63793,7 +63793,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/70:1)
 
 
-**‎בשס **
+**‎בשס**
 
 
 ###### Machberet Menachem, Letter Bet 70:2
@@ -63809,7 +63809,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/71:1)
 
 
-**‎בשר **
+**‎בשר**
 
 
 ###### Machberet Menachem, Letter Bet 71:2
@@ -63825,7 +63825,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/72:1)
 
 
-**‎בת **
+**‎בת**
 
 
 ###### Machberet Menachem, Letter Bet 72:2
@@ -63841,7 +63841,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/73:1)
 
 
-**‎בתל **
+**‎בתל**
 
 
 ###### Machberet Menachem, Letter Bet 73:2
@@ -63857,7 +63857,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/74:1)
 
 
-**‎בתק **
+**‎בתק**
 
 
 ###### Machberet Menachem, Letter Bet 74:2
@@ -63873,7 +63873,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Bet/r/75:1)
 
 
-**‎בתר **
+**‎בתר**
 
 
 ###### Machberet Menachem, Letter Bet 75:2
@@ -63922,7 +63922,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/1:1)
 
 
-**‎גא **
+**‎גא**
 
 
 ###### Machberet Menachem, Letter Gimel 1:2
@@ -63938,7 +63938,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/2:1)
 
 
-**‎גאל **
+**‎גאל**
 
 
 ###### Machberet Menachem, Letter Gimel 2:2
@@ -63954,7 +63954,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/3:1)
 
 
-**‎גב **
+**‎גב**
 
 
 ###### Machberet Menachem, Letter Gimel 3:2
@@ -64034,7 +64034,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/4:1)
 
 
-**‎גבה **
+**‎גבה**
 
 
 ###### Machberet Menachem, Letter Gimel 4:2
@@ -64050,7 +64050,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/5:1)
 
 
-**‎גבח **
+**‎גבח**
 
 
 ###### Machberet Menachem, Letter Gimel 5:2
@@ -64066,7 +64066,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/6:1)
 
 
-**‎גבל **
+**‎גבל**
 
 
 ###### Machberet Menachem, Letter Gimel 6:2
@@ -64082,7 +64082,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/7:1)
 
 
-**‎גבּן **
+**‎גבּן**
 
 
 ###### Machberet Menachem, Letter Gimel 7:2
@@ -64098,7 +64098,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/8:1)
 
 
-**‎גבע **
+**‎גבע**
 
 
 ###### Machberet Menachem, Letter Gimel 8:2
@@ -64114,7 +64114,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/9:1)
 
 
-**‎גבעל **
+**‎גבעל**
 
 
 ###### Machberet Menachem, Letter Gimel 9:2
@@ -64130,7 +64130,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/10:1)
 
 
-**‎גבר **
+**‎גבר**
 
 
 ###### Machberet Menachem, Letter Gimel 10:2
@@ -64146,7 +64146,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/11:1)
 
 
-**‎גביש **
+**‎גביש**
 
 
 ###### Machberet Menachem, Letter Gimel 11:2
@@ -64162,7 +64162,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/12:1)
 
 
-**‎גג **
+**‎גג**
 
 
 ###### Machberet Menachem, Letter Gimel 12:2
@@ -64186,7 +64186,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/13:1)
 
 
-**‎גד **
+**‎גד**
 
 
 ###### Machberet Menachem, Letter Gimel 13:2
@@ -64202,7 +64202,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/14:1)
 
 
-**‎גדבריא **
+**‎גדבריא**
 
 
 ###### Machberet Menachem, Letter Gimel 14:2
@@ -64218,7 +64218,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/15:1)
 
 
-**‎גדל **
+**‎גדל**
 
 
 ###### Machberet Menachem, Letter Gimel 15:2
@@ -64234,7 +64234,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/16:1)
 
 
-**‎גדע **
+**‎גדע**
 
 
 ###### Machberet Menachem, Letter Gimel 16:2
@@ -64250,7 +64250,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/17:1)
 
 
-**‎גדף **
+**‎גדף**
 
 
 ###### Machberet Menachem, Letter Gimel 17:2
@@ -64266,7 +64266,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/18:1)
 
 
-**‎גדר **
+**‎גדר**
 
 
 ###### Machberet Menachem, Letter Gimel 18:2
@@ -64282,7 +64282,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/19:1)
 
 
-**‎גדש **
+**‎גדש**
 
 
 ###### Machberet Menachem, Letter Gimel 19:2
@@ -64298,7 +64298,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/20:1)
 
 
-**‎גה **
+**‎גה**
 
 
 ###### Machberet Menachem, Letter Gimel 20:2
@@ -64314,7 +64314,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/21:1)
 
 
-**‎גהר **
+**‎גהר**
 
 
 ###### Machberet Menachem, Letter Gimel 21:2
@@ -64330,7 +64330,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/22:1)
 
 
-**‎גו **
+**‎גו**
 
 
 ###### Machberet Menachem, Letter Gimel 22:2
@@ -64346,7 +64346,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/23:1)
 
 
-**‎גוי **
+**‎גוי**
 
 
 ###### Machberet Menachem, Letter Gimel 23:2
@@ -64362,7 +64362,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/24:1)
 
 
-**‎גוע **
+**‎גוע**
 
 
 ###### Machberet Menachem, Letter Gimel 24:2
@@ -64378,7 +64378,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/25:1)
 
 
-**‎גז **
+**‎גז**
 
 
 ###### Machberet Menachem, Letter Gimel 25:2
@@ -64394,7 +64394,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/26:1)
 
 
-**‎גזל **
+**‎גזל**
 
 
 ###### Machberet Menachem, Letter Gimel 26:2
@@ -64410,7 +64410,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/27:1)
 
 
-**‎גזם **
+**‎גזם**
 
 
 ###### Machberet Menachem, Letter Gimel 27:2
@@ -64426,7 +64426,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/28:1)
 
 
-**‎גזע **
+**‎גזע**
 
 
 ###### Machberet Menachem, Letter Gimel 28:2
@@ -64442,7 +64442,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/29:1)
 
 
-**‎גזר **
+**‎גזר**
 
 
 ###### Machberet Menachem, Letter Gimel 29:2
@@ -64458,7 +64458,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/30:1)
 
 
-**‎גח **
+**‎גח**
 
 
 ###### Machberet Menachem, Letter Gimel 30:2
@@ -64474,7 +64474,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/31:1)
 
 
-**‎גחל **
+**‎גחל**
 
 
 ###### Machberet Menachem, Letter Gimel 31:2
@@ -64490,7 +64490,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/32:1)
 
 
-**‎גי **
+**‎גי**
 
 
 ###### Machberet Menachem, Letter Gimel 32:2
@@ -64506,7 +64506,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/33:1)
 
 
-**‎גל **
+**‎גל**
 
 
 ###### Machberet Menachem, Letter Gimel 33:2
@@ -64626,7 +64626,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/34:1)
 
 
-**‎גלב **
+**‎גלב**
 
 
 ###### Machberet Menachem, Letter Gimel 34:2
@@ -64642,7 +64642,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/35:1)
 
 
-**‎גלדי **
+**‎גלדי**
 
 
 ###### Machberet Menachem, Letter Gimel 35:2
@@ -64658,7 +64658,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/36:1)
 
 
-**‎גלח **
+**‎גלח**
 
 
 ###### Machberet Menachem, Letter Gimel 36:2
@@ -64674,7 +64674,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/37:1)
 
 
-**‎גלם **
+**‎גלם**
 
 
 ###### Machberet Menachem, Letter Gimel 37:2
@@ -64690,7 +64690,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/38:1)
 
 
-**‎גלמוד **
+**‎גלמוד**
 
 
 ###### Machberet Menachem, Letter Gimel 38:2
@@ -64706,7 +64706,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/39:1)
 
 
-**‎גלע **
+**‎גלע**
 
 
 ###### Machberet Menachem, Letter Gimel 39:2
@@ -64722,7 +64722,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/40:1)
 
 
-**‎גלש **
+**‎גלש**
 
 
 ###### Machberet Menachem, Letter Gimel 40:2
@@ -64738,7 +64738,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/41:1)
 
 
-**‎גם **
+**‎גם**
 
 
 ###### Machberet Menachem, Letter Gimel 41:2
@@ -64754,7 +64754,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/42:1)
 
 
-**‎גמא **
+**‎גמא**
 
 
 ###### Machberet Menachem, Letter Gimel 42:2
@@ -64770,7 +64770,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/43:1)
 
 
-**‎גמד **
+**‎גמד**
 
 
 ###### Machberet Menachem, Letter Gimel 43:2
@@ -64786,7 +64786,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/44:1)
 
 
-**‎גמל **
+**‎גמל**
 
 
 ###### Machberet Menachem, Letter Gimel 44:2
@@ -64802,7 +64802,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/45:1)
 
 
-**‎גמץ **
+**‎גמץ**
 
 
 ###### Machberet Menachem, Letter Gimel 45:2
@@ -64818,7 +64818,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/46:1)
 
 
-**‎גמר **
+**‎גמר**
 
 
 ###### Machberet Menachem, Letter Gimel 46:2
@@ -64834,7 +64834,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/47:1)
 
 
-**‎גן **
+**‎גן**
 
 
 ###### Machberet Menachem, Letter Gimel 47:2
@@ -64850,7 +64850,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/48:1)
 
 
-**‎גנב **
+**‎גנב**
 
 
 ###### Machberet Menachem, Letter Gimel 48:2
@@ -64866,7 +64866,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/49:1)
 
 
-**‎גנז **
+**‎גנז**
 
 
 ###### Machberet Menachem, Letter Gimel 49:2
@@ -64882,7 +64882,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/50:1)
 
 
-**‎גנזך **
+**‎גנזך**
 
 
 ###### Machberet Menachem, Letter Gimel 50:2
@@ -64898,7 +64898,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/51:1)
 
 
-**‎גע **
+**‎גע**
 
 
 ###### Machberet Menachem, Letter Gimel 51:2
@@ -64914,7 +64914,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/52:1)
 
 
-**‎געל **
+**‎געל**
 
 
 ###### Machberet Menachem, Letter Gimel 52:2
@@ -64930,7 +64930,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/53:1)
 
 
-**‎גער **
+**‎גער**
 
 
 ###### Machberet Menachem, Letter Gimel 53:2
@@ -64946,7 +64946,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/54:1)
 
 
-**‎געש **
+**‎געש**
 
 
 ###### Machberet Menachem, Letter Gimel 54:2
@@ -64962,7 +64962,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/55:1)
 
 
-**‎גף **
+**‎גף**
 
 
 ###### Machberet Menachem, Letter Gimel 55:2
@@ -64978,7 +64978,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/56:1)
 
 
-**‎גפן **
+**‎גפן**
 
 
 ###### Machberet Menachem, Letter Gimel 56:2
@@ -64994,7 +64994,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/57:1)
 
 
-**‎גפר **
+**‎גפר**
 
 
 ###### Machberet Menachem, Letter Gimel 57:2
@@ -65010,7 +65010,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/58:1)
 
 
-**‎גר **
+**‎גר**
 
 
 ###### Machberet Menachem, Letter Gimel 58:2
@@ -65106,7 +65106,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/59:1)
 
 
-**‎גרב **
+**‎גרב**
 
 
 ###### Machberet Menachem, Letter Gimel 59:2
@@ -65122,7 +65122,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/60:1)
 
 
-**‎גרד **
+**‎גרד**
 
 
 ###### Machberet Menachem, Letter Gimel 60:2
@@ -65138,7 +65138,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/61:1)
 
 
-**‎גרז **
+**‎גרז**
 
 
 ###### Machberet Menachem, Letter Gimel 61:2
@@ -65154,7 +65154,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/62:1)
 
 
-**‎גרזן **
+**‎גרזן**
 
 
 ###### Machberet Menachem, Letter Gimel 62:2
@@ -65170,7 +65170,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/63:1)
 
 
-**‎גרל **
+**‎גרל**
 
 
 ###### Machberet Menachem, Letter Gimel 63:2
@@ -65186,7 +65186,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/64:1)
 
 
-**‎גרם **
+**‎גרם**
 
 
 ###### Machberet Menachem, Letter Gimel 64:2
@@ -65210,7 +65210,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/65:1)
 
 
-**‎גרן **
+**‎גרן**
 
 
 ###### Machberet Menachem, Letter Gimel 65:2
@@ -65226,7 +65226,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/66:1)
 
 
-**‎גרע **
+**‎גרע**
 
 
 ###### Machberet Menachem, Letter Gimel 66:2
@@ -65242,7 +65242,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/67:1)
 
 
-**‎גרף **
+**‎גרף**
 
 
 ###### Machberet Menachem, Letter Gimel 67:2
@@ -65258,7 +65258,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/68:1)
 
 
-**‎גרש **
+**‎גרש**
 
 
 ###### Machberet Menachem, Letter Gimel 68:2
@@ -65282,7 +65282,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/69:1)
 
 
-**‎גרשׂ **
+**‎גרשׂ**
 
 
 ###### Machberet Menachem, Letter Gimel 69:2
@@ -65298,7 +65298,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/70:1)
 
 
-**‎גש **
+**‎גש**
 
 
 ###### Machberet Menachem, Letter Gimel 70:2
@@ -65322,7 +65322,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/71:1)
 
 
-**‎גשׂ **
+**‎גשׂ**
 
 
 ###### Machberet Menachem, Letter Gimel 71:2
@@ -65338,7 +65338,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/72:1)
 
 
-**‎גשם **
+**‎גשם**
 
 
 ###### Machberet Menachem, Letter Gimel 72:2
@@ -65362,7 +65362,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Gimel/r/73:1)
 
 
-**‎גת **
+**‎גת**
 
 
 ###### Machberet Menachem, Letter Gimel 73:2
@@ -65411,7 +65411,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/1:1)
 
 
-**‎דאי **
+**‎דאי**
 
 
 ###### Machberet Menachem, Letter Daled 1:2
@@ -65427,7 +65427,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/2:1)
 
 
-**‎דאב **
+**‎דאב**
 
 
 ###### Machberet Menachem, Letter Daled 2:2
@@ -65443,7 +65443,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/3:1)
 
 
-**‎דאג **
+**‎דאג**
 
 
 ###### Machberet Menachem, Letter Daled 3:2
@@ -65459,7 +65459,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/4:1)
 
 
-**‎דב **
+**‎דב**
 
 
 ###### Machberet Menachem, Letter Daled 4:2
@@ -65491,7 +65491,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/5:1)
 
 
-**‎דּבא **
+**‎דּבא**
 
 
 ###### Machberet Menachem, Letter Daled 5:2
@@ -65507,7 +65507,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/6:1)
 
 
-**‎דבל **
+**‎דבל**
 
 
 ###### Machberet Menachem, Letter Daled 6:2
@@ -65523,7 +65523,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/7:1)
 
 
-**‎דבק **
+**‎דבק**
 
 
 ###### Machberet Menachem, Letter Daled 7:2
@@ -65539,7 +65539,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/8:1)
 
 
-**‎דבר **
+**‎דבר**
 
 
 ###### Machberet Menachem, Letter Daled 8:2
@@ -65595,7 +65595,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/9:1)
 
 
-**‎דבש **
+**‎דבש**
 
 
 ###### Machberet Menachem, Letter Daled 9:2
@@ -65611,7 +65611,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/10:1)
 
 
-**‎דג **
+**‎דג**
 
 
 ###### Machberet Menachem, Letter Daled 10:2
@@ -65627,7 +65627,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/11:1)
 
 
-**‎דגל **
+**‎דגל**
 
 
 ###### Machberet Menachem, Letter Daled 11:2
@@ -65643,7 +65643,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/12:1)
 
 
-**‎דגן **
+**‎דגן**
 
 
 ###### Machberet Menachem, Letter Daled 12:2
@@ -65659,7 +65659,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/13:1)
 
 
-**‎דגר **
+**‎דגר**
 
 
 ###### Machberet Menachem, Letter Daled 13:2
@@ -65675,7 +65675,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/14:1)
 
 
-**‎דד **
+**‎דד**
 
 
 ###### Machberet Menachem, Letter Daled 14:2
@@ -65691,7 +65691,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/15:1)
 
 
-**‎ד **
+**‎ד**
 
 
 ###### Machberet Menachem, Letter Daled 15:2
@@ -65747,7 +65747,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/16:1)
 
 
-**‎דהב **
+**‎דהב**
 
 
 ###### Machberet Menachem, Letter Daled 16:2
@@ -65763,7 +65763,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/17:1)
 
 
-**‎דהם **
+**‎דהם**
 
 
 ###### Machberet Menachem, Letter Daled 17:2
@@ -65779,7 +65779,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/18:1)
 
 
-**‎דהר **
+**‎דהר**
 
 
 ###### Machberet Menachem, Letter Daled 18:2
@@ -65795,7 +65795,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/19:1)
 
 
-**‎דו **
+**‎דו**
 
 
 ###### Machberet Menachem, Letter Daled 19:2
@@ -65811,7 +65811,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/20:1)
 
 
-**‎דוב **
+**‎דוב**
 
 
 ###### Machberet Menachem, Letter Daled 20:2
@@ -65827,7 +65827,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/21:1)
 
 
-**‎דוד **
+**‎דוד**
 
 
 ###### Machberet Menachem, Letter Daled 21:2
@@ -65867,7 +65867,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/22:1)
 
 
-**‎דח **
+**‎דח**
 
 
 ###### Machberet Menachem, Letter Daled 22:2
@@ -65891,7 +65891,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/23:1)
 
 
-**‎לחל **
+**‎לחל**
 
 
 ###### Machberet Menachem, Letter Daled 23:2
@@ -65907,7 +65907,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/24:1)
 
 
-**‎דחן **
+**‎דחן**
 
 
 ###### Machberet Menachem, Letter Daled 24:2
@@ -65923,7 +65923,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/25:1)
 
 
-**‎דחף **
+**‎דחף**
 
 
 ###### Machberet Menachem, Letter Daled 25:2
@@ -65939,7 +65939,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/26:1)
 
 
-**‎דחק **
+**‎דחק**
 
 
 ###### Machberet Menachem, Letter Daled 26:2
@@ -65955,7 +65955,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/27:1)
 
 
-**‎די **
+**‎די**
 
 
 ###### Machberet Menachem, Letter Daled 27:2
@@ -66003,7 +66003,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/28:1)
 
 
-**‎דיק **
+**‎דיק**
 
 
 ###### Machberet Menachem, Letter Daled 28:2
@@ -66019,7 +66019,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/29:1)
 
 
-**‎דך **
+**‎דך**
 
 
 ###### Machberet Menachem, Letter Daled 29:2
@@ -66035,7 +66035,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/30:1)
 
 
-**‎דכר **
+**‎דכר**
 
 
 ###### Machberet Menachem, Letter Daled 30:2
@@ -66051,7 +66051,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/31:1)
 
 
-**‎דל **
+**‎דל**
 
 
 ###### Machberet Menachem, Letter Daled 31:2
@@ -66083,7 +66083,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/32:1)
 
 
-**‎דלג **
+**‎דלג**
 
 
 ###### Machberet Menachem, Letter Daled 32:2
@@ -66099,7 +66099,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/33:1)
 
 
-**‎דלח **
+**‎דלח**
 
 
 ###### Machberet Menachem, Letter Daled 33:2
@@ -66115,7 +66115,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/34:1)
 
 
-**‎דלף **
+**‎דלף**
 
 
 ###### Machberet Menachem, Letter Daled 34:2
@@ -66131,7 +66131,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/35:1)
 
 
-**‎דלק **
+**‎דלק**
 
 
 ###### Machberet Menachem, Letter Daled 35:2
@@ -66155,7 +66155,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/36:1)
 
 
-**‎דלת **
+**‎דלת**
 
 
 ###### Machberet Menachem, Letter Daled 36:2
@@ -66171,7 +66171,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/37:1)
 
 
-**‎דם **
+**‎דם**
 
 
 ###### Machberet Menachem, Letter Daled 37:2
@@ -66219,7 +66219,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/38:1)
 
 
-**‎דמן **
+**‎דמן**
 
 
 ###### Machberet Menachem, Letter Daled 38:2
@@ -66235,7 +66235,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/39:1)
 
 
-**‎דמע **
+**‎דמע**
 
 
 ###### Machberet Menachem, Letter Daled 39:2
@@ -66251,7 +66251,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/40:1)
 
 
-**‎דן **
+**‎דן**
 
 
 ###### Machberet Menachem, Letter Daled 40:2
@@ -66299,7 +66299,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/41:1)
 
 
-**‎דנג **
+**‎דנג**
 
 
 ###### Machberet Menachem, Letter Daled 41:2
@@ -66315,7 +66315,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/42:1)
 
 
-**‎דע **
+**‎דע**
 
 
 ###### Machberet Menachem, Letter Daled 42:2
@@ -66347,7 +66347,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/43:1)
 
 
-**‎דעך **
+**‎דעך**
 
 
 ###### Machberet Menachem, Letter Daled 43:2
@@ -66363,7 +66363,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/44:1)
 
 
-**‎דף **
+**‎דף**
 
 
 ###### Machberet Menachem, Letter Daled 44:2
@@ -66379,7 +66379,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/45:1)
 
 
-**‎דפק **
+**‎דפק**
 
 
 ###### Machberet Menachem, Letter Daled 45:2
@@ -66395,7 +66395,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/46:1)
 
 
-**‎דץ **
+**‎דץ**
 
 
 ###### Machberet Menachem, Letter Daled 46:2
@@ -66411,7 +66411,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/47:1)
 
 
-**‎דק **
+**‎דק**
 
 
 ###### Machberet Menachem, Letter Daled 47:2
@@ -66427,7 +66427,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/48:1)
 
 
-**‎דקר **
+**‎דקר**
 
 
 ###### Machberet Menachem, Letter Daled 48:2
@@ -66443,7 +66443,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/49:1)
 
 
-**‎דר **
+**‎דר**
 
 
 ###### Machberet Menachem, Letter Daled 49:2
@@ -66491,7 +66491,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/50:1)
 
 
-**‎דראון **
+**‎דראון**
 
 
 ###### Machberet Menachem, Letter Daled 50:2
@@ -66507,7 +66507,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/51:1)
 
 
-**‎דרג **
+**‎דרג**
 
 
 ###### Machberet Menachem, Letter Daled 51:2
@@ -66523,7 +66523,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/52:1)
 
 
-**‎דרדר **
+**‎דרדר**
 
 
 ###### Machberet Menachem, Letter Daled 52:2
@@ -66539,7 +66539,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/53:1)
 
 
-**‎דרור **
+**‎דרור**
 
 
 ###### Machberet Menachem, Letter Daled 53:2
@@ -66571,7 +66571,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/54:1)
 
 
-**‎דרום **
+**‎דרום**
 
 
 ###### Machberet Menachem, Letter Daled 54:2
@@ -66587,7 +66587,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/55:1)
 
 
-**‎דרך **
+**‎דרך**
 
 
 ###### Machberet Menachem, Letter Daled 55:2
@@ -66619,7 +66619,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/56:1)
 
 
-**‎דרכמן **
+**‎דרכמן**
 
 
 ###### Machberet Menachem, Letter Daled 56:2
@@ -66635,7 +66635,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/57:1)
 
 
-**‎דרש **
+**‎דרש**
 
 
 ###### Machberet Menachem, Letter Daled 57:2
@@ -66651,7 +66651,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/58:1)
 
 
-**‎דש **
+**‎דש**
 
 
 ###### Machberet Menachem, Letter Daled 58:2
@@ -66667,7 +66667,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/59:1)
 
 
-**‎דשא **
+**‎דשא**
 
 
 ###### Machberet Menachem, Letter Daled 59:2
@@ -66683,7 +66683,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/60:1)
 
 
-**‎דשן **
+**‎דשן**
 
 
 ###### Machberet Menachem, Letter Daled 60:2
@@ -66707,7 +66707,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Daled/r/61:1)
 
 
-**‎דת **
+**‎דת**
 
 
 ###### Machberet Menachem, Letter Daled 61:2
@@ -66756,7 +66756,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/1:1)
 
 
-**‎הא **
+**‎הא**
 
 
 ###### Machberet Menachem, Letter Heh 1:2
@@ -66772,7 +66772,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/2:1)
 
 
-**‎הב **
+**‎הב**
 
 
 ###### Machberet Menachem, Letter Heh 2:2
@@ -66788,7 +66788,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/3:1)
 
 
-**‎הבל **
+**‎הבל**
 
 
 ###### Machberet Menachem, Letter Heh 3:2
@@ -66804,7 +66804,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/4:1)
 
 
-**‎הג **
+**‎הג**
 
 
 ###### Machberet Menachem, Letter Heh 4:2
@@ -66844,7 +66844,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/5:1)
 
 
-**‎הד **
+**‎הד**
 
 
 ###### Machberet Menachem, Letter Heh 5:2
@@ -66868,7 +66868,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/6:1)
 
 
-**‎הדם **
+**‎הדם**
 
 
 ###### Machberet Menachem, Letter Heh 6:2
@@ -66884,7 +66884,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/7:1)
 
 
-**‎הדס **
+**‎הדס**
 
 
 ###### Machberet Menachem, Letter Heh 7:2
@@ -66900,7 +66900,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/8:1)
 
 
-**‎הדר **
+**‎הדר**
 
 
 ###### Machberet Menachem, Letter Heh 8:2
@@ -66916,7 +66916,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/9:1)
 
 
-**‎ה **
+**‎ה**
 
 
 ###### Machberet Menachem, Letter Heh 9:2
@@ -66932,7 +66932,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/10:1)
 
 
-**‎הי **
+**‎הי**
 
 
 ###### Machberet Menachem, Letter Heh 10:2
@@ -66988,7 +66988,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/11:1)
 
 
-**‎היך **
+**‎היך**
 
 
 ###### Machberet Menachem, Letter Heh 11:2
@@ -67004,7 +67004,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/12:1)
 
 
-**‎היכל **
+**‎היכל**
 
 
 ###### Machberet Menachem, Letter Heh 12:2
@@ -67020,7 +67020,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/13:1)
 
 
-**‎הין **
+**‎הין**
 
 
 ###### Machberet Menachem, Letter Heh 13:2
@@ -67036,7 +67036,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/14:1)
 
 
-**‎הל **
+**‎הל**
 
 
 ###### Machberet Menachem, Letter Heh 14:2
@@ -67068,7 +67068,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/15:1)
 
 
-**‎הלא **
+**‎הלא**
 
 
 ###### Machberet Menachem, Letter Heh 15:2
@@ -67084,7 +67084,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/16:1)
 
 
-**‎הלם **
+**‎הלם**
 
 
 ###### Machberet Menachem, Letter Heh 16:2
@@ -67100,7 +67100,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/17:1)
 
 
-**‎הם **
+**‎הם**
 
 
 ###### Machberet Menachem, Letter Heh 17:2
@@ -67124,7 +67124,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/18:1)
 
 
-**‎המל **
+**‎המל**
 
 
 ###### Machberet Menachem, Letter Heh 18:2
@@ -67140,7 +67140,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/19:1)
 
 
-**‎הן **
+**‎הן**
 
 
 ###### Machberet Menachem, Letter Heh 19:2
@@ -67164,7 +67164,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/20:1)
 
 
-**‎הס **
+**‎הס**
 
 
 ###### Machberet Menachem, Letter Heh 20:2
@@ -67180,7 +67180,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/21:1)
 
 
-**‎הפך **
+**‎הפך**
 
 
 ###### Machberet Menachem, Letter Heh 21:2
@@ -67196,7 +67196,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/22:1)
 
 
-**‎הר **
+**‎הר**
 
 
 ###### Machberet Menachem, Letter Heh 22:2
@@ -67228,7 +67228,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/23:1)
 
 
-**‎הרג **
+**‎הרג**
 
 
 ###### Machberet Menachem, Letter Heh 23:2
@@ -67244,7 +67244,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/24:1)
 
 
-**‎הרס **
+**‎הרס**
 
 
 ###### Machberet Menachem, Letter Heh 24:2
@@ -67260,7 +67260,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Heh/r/25:1)
 
 
-**‎התל **
+**‎התל**
 
 
 ###### Machberet Menachem, Letter Heh 25:2
@@ -67301,7 +67301,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:1)
 
 
-**‎ווי **
+**‎ווי**
 
 
 ###### Machberet Menachem, Letter Vav 1:2
@@ -67341,7 +67341,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:6](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:6)
 
 
-**מִפְעָל וּפָעוּל.**הווי"ן אשר הוא נכון למפעל ופעול כה מחלקותם. דע, כי המפעל מתחלק לשני מחלקות המפעל ופעול, יקומון שניהם במלה אחת להיות שתי מראות במלה, ולא יקרה כה ליתר האותיות, ואלה קצות המלים: הנני מעלה לה ארכה (ירמיהו לג, ו), אמונה אמן (ישעיהו נה, א), אל אמונה (דברים לב, ד), וגם קבורה לא היתה לו (קהלת ו, ג), אחזת עולם (בראשית מה, ד), כערוגת הבשם (שיר ה, יג), כח וגבורה (דה״‎א כט, יב), את כל הגדולה הזאת (שם יז, יט), אסורים ידיה (קהלת ז, כו), וכאלה הרבה, ורובם כה מתחלקים לשתי מראות. פתרון קבורה שם הקבר. והמראה השני, אשה קבורה [המראה הא'] לבה אסורים ידיה, והמראה השני, בית הסהר מקום אשר אסורי המלך אסורים (בראשית לט, כ), שתי מראות להם, והיה משפט הוא"ו המובא במלה להיות פעול ולא מפעל, אבל כן ענין הלשון, והו"ו המובא במלה הנכון לפעול כאלה. ערוכה בכל ושמרה (ש"ב כג, ה), אשה עצרה לנו (ש"א כא, ו), כי כאשה עזונה ועצובת רוח (ישעיהו נד, ו), יקרא דרושה (שם סב, יב), אילה שלחה (בראשית מט, כא), עשויה לברק מעטה לטבח (יחזקאל כא, כ), שרפה באש כסוחה (תהלים פ, יז), וכהנה רבות. הן נמצא מבוא הוא"ו בפעולים כמבואו במפעלים, מלל הפעול יסוב להיות מפעל וגם המפעל יסוב להיות פעול, כי שתי מראות למלה.
+**מִפְעָל וּפָעוּל.** הווי"ן אשר הוא נכון למפעל ופעול כה מחלקותם. דע, כי המפעל מתחלק לשני מחלקות המפעל ופעול, יקומון שניהם במלה אחת להיות שתי מראות במלה, ולא יקרה כה ליתר האותיות, ואלה קצות המלים: הנני מעלה לה ארכה (ירמיהו לג, ו), אמונה אמן (ישעיהו נה, א), אל אמונה (דברים לב, ד), וגם קבורה לא היתה לו (קהלת ו, ג), אחזת עולם (בראשית מה, ד), כערוגת הבשם (שיר ה, יג), כח וגבורה (דה״‎א כט, יב), את כל הגדולה הזאת (שם יז, יט), אסורים ידיה (קהלת ז, כו), וכאלה הרבה, ורובם כה מתחלקים לשתי מראות. פתרון קבורה שם הקבר. והמראה השני, אשה קבורה [המראה הא'] לבה אסורים ידיה, והמראה השני, בית הסהר מקום אשר אסורי המלך אסורים (בראשית לט, כ), שתי מראות להם, והיה משפט הוא"ו המובא במלה להיות פעול ולא מפעל, אבל כן ענין הלשון, והו"ו המובא במלה הנכון לפעול כאלה. ערוכה בכל ושמרה (ש"ב כג, ה), אשה עצרה לנו (ש"א כא, ו), כי כאשה עזונה ועצובת רוח (ישעיהו נד, ו), יקרא דרושה (שם סב, יב), אילה שלחה (בראשית מט, כא), עשויה לברק מעטה לטבח (יחזקאל כא, כ), שרפה באש כסוחה (תהלים פ, יז), וכהנה רבות. הן נמצא מבוא הוא"ו בפעולים כמבואו במפעלים, מלל הפעול יסוב להיות מפעל וגם המפעל יסוב להיות פעול, כי שתי מראות למלה.
 
 
 ###### Machberet Menachem, Letter Vav 1:7
@@ -67349,7 +67349,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:7](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:7)
 
 
-**כבר ואשר להיות.**אלה מראות כבר ואשר להיות: כבר הוא הדבר אשר נעשה, ואשר להיות הוא הדבר הבא אשר יעשה עוד, וכה מחלקותיו למראה המלה: וא"ו אשר משפטו להיות פתרונו דבר אשר נעשה כבר כאלה: ויאמר, ויברא, ויגרש, וידם, ויהם, ויזכר, ויהמם, ויטרף, [בנ"וו וירם, ויהס, ויזכר, ויחמוס, ויטרף], כה חקת הלשון בכל המלים: והוא"ו אשר משפטו להיות פתרונו דבר אשר יהיה עוד, כאלה: ואמר יושב האי הזה (ישעיהו כ, ו), וברא יי' על כל מכון הר ציון (שם ד, ה), וגער בו, ונס ממרחק (שם יז, יג), וירד הדרה והמונה (ישעיהו ה, יד), ודרך על במותי ארץ (מיכה א, ג), והפכתי מרכבה ורכביה (חגי ב, כב), וזכרתי את בריתי (בראשית ט, טו), וחלף ביהודה (ישעיהו ח, ח), ועשיתי את אשר בחקי תלכו (יחזקאל לו, כו), ויצאו וראו (ישעיהו סו, כד), ונועדתי לך שם (שמות כה, כא), וענו ואמרו (דברים כא, ז), כה חקת הלשון, וזה לך האות להיות לך לסימן, ראה ושית לבך לכל מלה אשר פתרונה דבר העשוי, דבר שעבר ונגמר, בספותך [נ"וו בהוסיפך] על אותיות אותה המלה וא"ו, חלפה המלה ההיא מענינה לענין אחר, כמו: אמרו אחיכם שנאיכם מנדיכם (ישעיהו םו, ה), כבר אמרו. ובאמרך: ואמרו על אשר עזבו (דברים כט, כד) פתרונו, עוד יאמרו. וכמהו, הנה נתתי לכם (בראשית א, כט), כבר נתתי. ובאמרך, ונתתי את נקמתי (יחזקאל כה, יד), עוד אתן, כה ענינו לכל המלין.
+**כבר ואשר להיות.** אלה מראות כבר ואשר להיות: כבר הוא הדבר אשר נעשה, ואשר להיות הוא הדבר הבא אשר יעשה עוד, וכה מחלקותיו למראה המלה: וא"ו אשר משפטו להיות פתרונו דבר אשר נעשה כבר כאלה: ויאמר, ויברא, ויגרש, וידם, ויהם, ויזכר, ויהמם, ויטרף, [בנ"וו וירם, ויהס, ויזכר, ויחמוס, ויטרף], כה חקת הלשון בכל המלים: והוא"ו אשר משפטו להיות פתרונו דבר אשר יהיה עוד, כאלה: ואמר יושב האי הזה (ישעיהו כ, ו), וברא יי' על כל מכון הר ציון (שם ד, ה), וגער בו, ונס ממרחק (שם יז, יג), וירד הדרה והמונה (ישעיהו ה, יד), ודרך על במותי ארץ (מיכה א, ג), והפכתי מרכבה ורכביה (חגי ב, כב), וזכרתי את בריתי (בראשית ט, טו), וחלף ביהודה (ישעיהו ח, ח), ועשיתי את אשר בחקי תלכו (יחזקאל לו, כו), ויצאו וראו (ישעיהו סו, כד), ונועדתי לך שם (שמות כה, כא), וענו ואמרו (דברים כא, ז), כה חקת הלשון, וזה לך האות להיות לך לסימן, ראה ושית לבך לכל מלה אשר פתרונה דבר העשוי, דבר שעבר ונגמר, בספותך [נ"וו בהוסיפך] על אותיות אותה המלה וא"ו, חלפה המלה ההיא מענינה לענין אחר, כמו: אמרו אחיכם שנאיכם מנדיכם (ישעיהו םו, ה), כבר אמרו. ובאמרך: ואמרו על אשר עזבו (דברים כט, כד) פתרונו, עוד יאמרו. וכמהו, הנה נתתי לכם (בראשית א, כט), כבר נתתי. ובאמרך, ונתתי את נקמתי (יחזקאל כה, יד), עוד אתן, כה ענינו לכל המלין.
 
 
 ###### Machberet Menachem, Letter Vav 1:8
@@ -67357,7 +67357,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:8](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:8)
 
 
-**מוסיף.**וכה מוסיף על ענין ראשון, ואהבך וברכך והרבך וברך פרי בטנך ופרי אדמתך (דברים ז, יג), אך את הזהב ואת הכסף את הנחשת ואת הברזל את הבדיל ואת העפרת (במדבר לא, כב), כה ענינו בכל התורה. המראה השני הקרוב אליו כה הוא, פעל ועשה (ישעיהו מא, ד), והיה מאמתת הלשון להיות פתרון ועשה כפתרון מלים העליונים, לולי פעל הנקדם לפניו. וכמהו, וקרא זה אל זה ואמר (שם ו, ג), יכסה ויעופף (שם ו, ב), נקדם לפניו [נ"וו קדמו לפניהם]. וכמהו, ועשה לו כתנת פסים (בראשית לז, ג), אהב את יוסף (שם), נקדם לפניו. וכמהו, אשר טפחתי ורביתי (איכה ב, כב), גדלתי ורוממתי (ישעיהו א, ב), אני קרתי ושתיתי מים (שם לז, כה), אם לא שויתי ודוממתי (תהלים קלא, ב), כה ענין וא"ו הבא להוסיף.
+**מוסיף.** וכה מוסיף על ענין ראשון, ואהבך וברכך והרבך וברך פרי בטנך ופרי אדמתך (דברים ז, יג), אך את הזהב ואת הכסף את הנחשת ואת הברזל את הבדיל ואת העפרת (במדבר לא, כב), כה ענינו בכל התורה. המראה השני הקרוב אליו כה הוא, פעל ועשה (ישעיהו מא, ד), והיה מאמתת הלשון להיות פתרון ועשה כפתרון מלים העליונים, לולי פעל הנקדם לפניו. וכמהו, וקרא זה אל זה ואמר (שם ו, ג), יכסה ויעופף (שם ו, ב), נקדם לפניו [נ"וו קדמו לפניהם]. וכמהו, ועשה לו כתנת פסים (בראשית לז, ג), אהב את יוסף (שם), נקדם לפניו. וכמהו, אשר טפחתי ורביתי (איכה ב, כב), גדלתי ורוממתי (ישעיהו א, ב), אני קרתי ושתיתי מים (שם לז, כה), אם לא שויתי ודוממתי (תהלים קלא, ב), כה ענין וא"ו הבא להוסיף.
 
 
 ###### Machberet Menachem, Letter Vav 1:9
@@ -67365,7 +67365,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:9](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:9)
 
 
-**מסיב.**וכה הוא משפט מסיב. אמרהו, ביתו, דברו, גדרו, הררו, זכרו, חצרו, כה משפטו:
+**מסיב.** וכה הוא משפט מסיב. אמרהו, ביתו, דברו, גדרו, הררו, זכרו, חצרו, כה משפטו:
 
 
 ###### Machberet Menachem, Letter Vav 1:10
@@ -67373,7 +67373,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:10](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:10)
 
 
-**מרבה.**אמרו, בחנו, דרשו, המו, זכרו, חנרו, טענו, ירו, כרחו, למדו, משכו, מהרו, כה משפט הלשון.
+**מרבה.** אמרו, בחנו, דרשו, המו, זכרו, חנרו, טענו, ירו, כרחו, למדו, משכו, מהרו, כה משפט הלשון.
 
 
 ###### Machberet Menachem, Letter Vav 1:11
@@ -67381,7 +67381,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:11](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Vav/r/1:11)
 
 
-**מוצב.**והוא"ו המוצב אשר לא מפעלו מפעל ואם נעדר מן המכתב לא נחסר הענין, ואלה קצותם: ויכו האחד את האחר (ש"ב יד, ו), ואם נכתב 'ויך האחד את אחד' לא נגרע הענין. וכמהו וישנו את טעמו בעיניהם (ש"א כא, יד), ואם נכתב 'וישנה' נתקן הענין היטב. וכמהו חלמיש למעינו מים (תהלים קיד, ח), היה ראוי להכתב 'למעין מים'. וכמהו, ואם יתקפו האחר (קהלת ד, יב), היה ראוי להכתב 'ואם יתקוף'. וכמהו, לאכל כל חיתו ביער (ישעיהו נו, מ), כל חיתו שדי (שם), וחיתו ארץ (בראשית א, כד). וכמהו, כי הזהרתו צדיק (יחזקאל ג, כא). וכמהו, וישתחו אפים (בראשית יט, א), וכמהו הרבה בתורה, וזה משפט הו"ו:
+**מוצב.** והוא"ו המוצב אשר לא מפעלו מפעל ואם נעדר מן המכתב לא נחסר הענין, ואלה קצותם: ויכו האחד את האחר (ש"ב יד, ו), ואם נכתב 'ויך האחד את אחד' לא נגרע הענין. וכמהו וישנו את טעמו בעיניהם (ש"א כא, יד), ואם נכתב 'וישנה' נתקן הענין היטב. וכמהו חלמיש למעינו מים (תהלים קיד, ח), היה ראוי להכתב 'למעין מים'. וכמהו, ואם יתקפו האחר (קהלת ד, יב), היה ראוי להכתב 'ואם יתקוף'. וכמהו, לאכל כל חיתו ביער (ישעיהו נו, מ), כל חיתו שדי (שם), וחיתו ארץ (בראשית א, כד). וכמהו, כי הזהרתו צדיק (יחזקאל ג, כא). וכמהו, וישתחו אפים (בראשית יט, א), וכמהו הרבה בתורה, וזה משפט הו"ו:
 
 
 ###### Machberet Menachem, Letter Vav 1:12
@@ -67446,7 +67446,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/1:1)
 
 
-**‎זאב **
+**‎זאב**
 
 
 ###### Machberet Menachem, Letter Zayin 1:2
@@ -67462,7 +67462,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/2:1)
 
 
-**‎זאת **
+**‎זאת**
 
 
 ###### Machberet Menachem, Letter Zayin 2:2
@@ -67478,7 +67478,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/3:1)
 
 
-**‎זב **
+**‎זב**
 
 
 ###### Machberet Menachem, Letter Zayin 3:2
@@ -67502,7 +67502,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/4:1)
 
 
-**‎זבד **
+**‎זבד**
 
 
 ###### Machberet Menachem, Letter Zayin 4:2
@@ -67518,7 +67518,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/5:1)
 
 
-**‎זבח **
+**‎זבח**
 
 
 ###### Machberet Menachem, Letter Zayin 5:2
@@ -67534,7 +67534,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/6:1)
 
 
-**‎זבל **
+**‎זבל**
 
 
 ###### Machberet Menachem, Letter Zayin 6:2
@@ -67550,7 +67550,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/7:1)
 
 
-**‎זג **
+**‎זג**
 
 
 ###### Machberet Menachem, Letter Zayin 7:2
@@ -67566,7 +67566,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/8:1)
 
 
-**‎זד **
+**‎זד**
 
 
 ###### Machberet Menachem, Letter Zayin 8:2
@@ -67590,7 +67590,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/9:1)
 
 
-**‎זה **
+**‎זה**
 
 
 ###### Machberet Menachem, Letter Zayin 9:2
@@ -67606,7 +67606,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/10:1)
 
 
-**‎זהב **
+**‎זהב**
 
 
 ###### Machberet Menachem, Letter Zayin 10:2
@@ -67622,7 +67622,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/11:1)
 
 
-**‎זהם **
+**‎זהם**
 
 
 ###### Machberet Menachem, Letter Zayin 11:2
@@ -67638,7 +67638,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/12:1)
 
 
-**‎זהר **
+**‎זהר**
 
 
 ###### Machberet Menachem, Letter Zayin 12:2
@@ -67654,7 +67654,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/13:1)
 
 
-**‎זו **
+**‎זו**
 
 
 ###### Machberet Menachem, Letter Zayin 13:2
@@ -67670,7 +67670,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/14:1)
 
 
-**‎ז **
+**‎ז**
 
 
 ###### Machberet Menachem, Letter Zayin 14:2
@@ -67686,7 +67686,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/15:1)
 
 
-**‎זח **
+**‎זח**
 
 
 ###### Machberet Menachem, Letter Zayin 15:2
@@ -67702,7 +67702,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/16:1)
 
 
-**‎זחל **
+**‎זחל**
 
 
 ###### Machberet Menachem, Letter Zayin 16:2
@@ -67718,7 +67718,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/17:1)
 
 
-**‎זיו **
+**‎זיו**
 
 
 ###### Machberet Menachem, Letter Zayin 17:2
@@ -67734,7 +67734,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/18:1)
 
 
-**‎זיז **
+**‎זיז**
 
 
 ###### Machberet Menachem, Letter Zayin 18:2
@@ -67750,7 +67750,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/19:1)
 
 
-**‎זך **
+**‎זך**
 
 
 ###### Machberet Menachem, Letter Zayin 19:2
@@ -67774,7 +67774,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/20:1)
 
 
-**‎זכר **
+**‎זכר**
 
 
 ###### Machberet Menachem, Letter Zayin 20:2
@@ -67790,7 +67790,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/21:1)
 
 
-**‎זל **
+**‎זל**
 
 
 ###### Machberet Menachem, Letter Zayin 21:2
@@ -67838,7 +67838,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/22:1)
 
 
-**‎זלג **
+**‎זלג**
 
 
 ###### Machberet Menachem, Letter Zayin 22:2
@@ -67854,7 +67854,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/23:1)
 
 
-**‎זלעף **
+**‎זלעף**
 
 
 ###### Machberet Menachem, Letter Zayin 23:2
@@ -67870,7 +67870,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/24:1)
 
 
-**‎זם **
+**‎זם**
 
 
 ###### Machberet Menachem, Letter Zayin 24:2
@@ -67894,7 +67894,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/25:1)
 
 
-**‎זמן **
+**‎זמן**
 
 
 ###### Machberet Menachem, Letter Zayin 25:2
@@ -67910,7 +67910,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/26:1)
 
 
-**‎זמר **
+**‎זמר**
 
 
 ###### Machberet Menachem, Letter Zayin 26:2
@@ -67958,7 +67958,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/27:1)
 
 
-**‎זן **
+**‎זן**
 
 
 ###### Machberet Menachem, Letter Zayin 27:2
@@ -68014,7 +68014,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/28:1)
 
 
-**‎זנב **
+**‎זנב**
 
 
 ###### Machberet Menachem, Letter Zayin 28:2
@@ -68030,7 +68030,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/29:1)
 
 
-**‎זנח **
+**‎זנח**
 
 
 ###### Machberet Menachem, Letter Zayin 29:2
@@ -68046,7 +68046,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/30:1)
 
 
-**‎זנק **
+**‎זנק**
 
 
 ###### Machberet Menachem, Letter Zayin 30:2
@@ -68062,7 +68062,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/31:1)
 
 
-**‎זע **
+**‎זע**
 
 
 ###### Machberet Menachem, Letter Zayin 31:2
@@ -68086,7 +68086,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/32:1)
 
 
-**‎זעך **
+**‎זעך**
 
 
 ###### Machberet Menachem, Letter Zayin 32:2
@@ -68102,7 +68102,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/33:1)
 
 
-**‎זעם **
+**‎זעם**
 
 
 ###### Machberet Menachem, Letter Zayin 33:2
@@ -68118,7 +68118,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/34:1)
 
 
-**‎זעף **
+**‎זעף**
 
 
 ###### Machberet Menachem, Letter Zayin 34:2
@@ -68134,7 +68134,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/35:1)
 
 
-**‎זעק **
+**‎זעק**
 
 
 ###### Machberet Menachem, Letter Zayin 35:2
@@ -68150,7 +68150,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/36:1)
 
 
-**‎זער **
+**‎זער**
 
 
 ###### Machberet Menachem, Letter Zayin 36:2
@@ -68166,7 +68166,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/37:1)
 
 
-**‎זפת **
+**‎זפת**
 
 
 ###### Machberet Menachem, Letter Zayin 37:2
@@ -68182,7 +68182,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/38:1)
 
 
-**‎זק **
+**‎זק**
 
 
 ###### Machberet Menachem, Letter Zayin 38:2
@@ -68222,7 +68222,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/39:1)
 
 
-**‎זקן **
+**‎זקן**
 
 
 ###### Machberet Menachem, Letter Zayin 39:2
@@ -68246,7 +68246,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/40:1)
 
 
-**‎זקף **
+**‎זקף**
 
 
 ###### Machberet Menachem, Letter Zayin 40:2
@@ -68262,7 +68262,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/41:1)
 
 
-**‎זר **
+**‎זר**
 
 
 ###### Machberet Menachem, Letter Zayin 41:2
@@ -68366,7 +68366,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/42:1)
 
 
-**‎זרב **
+**‎זרב**
 
 
 ###### Machberet Menachem, Letter Zayin 42:2
@@ -68382,7 +68382,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/43:1)
 
 
-**‎זרזיף **
+**‎זרזיף**
 
 
 ###### Machberet Menachem, Letter Zayin 43:2
@@ -68398,7 +68398,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/44:1)
 
 
-**‎זרח **
+**‎זרח**
 
 
 ###### Machberet Menachem, Letter Zayin 44:2
@@ -68414,7 +68414,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/45:1)
 
 
-**‎זרם **
+**‎זרם**
 
 
 ###### Machberet Menachem, Letter Zayin 45:2
@@ -68430,7 +68430,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/46:1)
 
 
-**‎זרע **
+**‎זרע**
 
 
 ###### Machberet Menachem, Letter Zayin 46:2
@@ -68446,7 +68446,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/47:1)
 
 
-**‎זרק **
+**‎זרק**
 
 
 ###### Machberet Menachem, Letter Zayin 47:2
@@ -68462,7 +68462,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Zayin/r/48:1)
 
 
-**‎זרת **
+**‎זרת**
 
 
 ###### Machberet Menachem, Letter Zayin 48:2
@@ -68511,7 +68511,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/1:1)
 
 
-**‎חב **
+**‎חב**
 
 
 ###### Machberet Menachem, Letter Chet 1:2
@@ -68543,7 +68543,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/2:1)
 
 
-**‎חבט **
+**‎חבט**
 
 
 ###### Machberet Menachem, Letter Chet 2:2
@@ -68559,7 +68559,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/3:1)
 
 
-**‎חבל **
+**‎חבל**
 
 
 ###### Machberet Menachem, Letter Chet 3:2
@@ -68631,7 +68631,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/4:1)
 
 
-**‎חבצלת **
+**‎חבצלת**
 
 
 ###### Machberet Menachem, Letter Chet 4:2
@@ -68647,7 +68647,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/5:1)
 
 
-**‎חבּק **
+**‎חבּק**
 
 
 ###### Machberet Menachem, Letter Chet 5:2
@@ -68663,7 +68663,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/6:1)
 
 
-**‎חבר **
+**‎חבר**
 
 
 ###### Machberet Menachem, Letter Chet 6:2
@@ -68695,7 +68695,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/7:1)
 
 
-**‎חבש **
+**‎חבש**
 
 
 ###### Machberet Menachem, Letter Chet 7:2
@@ -68719,7 +68719,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/8:1)
 
 
-**‎חבת **
+**‎חבת**
 
 
 ###### Machberet Menachem, Letter Chet 8:2
@@ -68735,7 +68735,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/9:1)
 
 
-**‎חג **
+**‎חג**
 
 
 ###### Machberet Menachem, Letter Chet 9:2
@@ -68767,7 +68767,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/10:1)
 
 
-**‎חגב **
+**‎חגב**
 
 
 ###### Machberet Menachem, Letter Chet 10:2
@@ -68783,7 +68783,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/11:1)
 
 
-**‎חגו **
+**‎חגו**
 
 
 ###### Machberet Menachem, Letter Chet 11:2
@@ -68799,7 +68799,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/12:1)
 
 
-**‎חגר **
+**‎חגר**
 
 
 ###### Machberet Menachem, Letter Chet 12:2
@@ -68815,7 +68815,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/13:1)
 
 
-**‎חד **
+**‎חד**
 
 
 ###### Machberet Menachem, Letter Chet 13:2
@@ -68855,7 +68855,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/14:1)
 
 
-**‎חדל **
+**‎חדל**
 
 
 ###### Machberet Menachem, Letter Chet 14:2
@@ -68871,7 +68871,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/15:1)
 
 
-**‎חדק **
+**‎חדק**
 
 
 ###### Machberet Menachem, Letter Chet 15:2
@@ -68887,7 +68887,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/16:1)
 
 
-**‎חדר **
+**‎חדר**
 
 
 ###### Machberet Menachem, Letter Chet 16:2
@@ -68903,7 +68903,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/17:1)
 
 
-**‎חדש **
+**‎חדש**
 
 
 ###### Machberet Menachem, Letter Chet 17:2
@@ -68927,7 +68927,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/18:1)
 
 
-**‎חו **
+**‎חו**
 
 
 ###### Machberet Menachem, Letter Chet 18:2
@@ -68951,7 +68951,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/19:1)
 
 
-**‎חוח **
+**‎חוח**
 
 
 ###### Machberet Menachem, Letter Chet 19:2
@@ -68967,7 +68967,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/20:1)
 
 
-**‎חור **
+**‎חור**
 
 
 ###### Machberet Menachem, Letter Chet 20:2
@@ -68983,7 +68983,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/21:1)
 
 
-**‎חז **
+**‎חז**
 
 
 ###### Machberet Menachem, Letter Chet 21:2
@@ -69023,7 +69023,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/22:1)
 
 
-**‎חזק **
+**‎חזק**
 
 
 ###### Machberet Menachem, Letter Chet 22:2
@@ -69039,7 +69039,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/23:1)
 
 
-**‎חח **
+**‎חח**
 
 
 ###### Machberet Menachem, Letter Chet 23:2
@@ -69063,7 +69063,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/24:1)
 
 
-**‎חט **
+**‎חט**
 
 
 ###### Machberet Menachem, Letter Chet 24:2
@@ -69087,7 +69087,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/25:1)
 
 
-**‎חטא **
+**‎חטא**
 
 
 ###### Machberet Menachem, Letter Chet 25:2
@@ -69111,7 +69111,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/26:1)
 
 
-**‎חטב **
+**‎חטב**
 
 
 ###### Machberet Menachem, Letter Chet 26:2
@@ -69135,7 +69135,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/27:1)
 
 
-**‎חטם **
+**‎חטם**
 
 
 ###### Machberet Menachem, Letter Chet 27:2
@@ -69151,7 +69151,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/28:1)
 
 
-**‎חטף **
+**‎חטף**
 
 
 ###### Machberet Menachem, Letter Chet 28:2
@@ -69167,7 +69167,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/29:1)
 
 
-**‎חטר **
+**‎חטר**
 
 
 ###### Machberet Menachem, Letter Chet 29:2
@@ -69183,7 +69183,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/30:1)
 
 
-**‎חי **
+**‎חי**
 
 
 ###### Machberet Menachem, Letter Chet 30:2
@@ -69239,7 +69239,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/31:1)
 
 
-**‎חיל **
+**‎חיל**
 
 
 ###### Machberet Menachem, Letter Chet 31:2
@@ -69263,7 +69263,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/32:1)
 
 
-**‎חיק **
+**‎חיק**
 
 
 ###### Machberet Menachem, Letter Chet 32:2
@@ -69279,7 +69279,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/33:1)
 
 
-**‎חך **
+**‎חך**
 
 
 ###### Machberet Menachem, Letter Chet 33:2
@@ -69311,7 +69311,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/34:1)
 
 
-**‎חכליל **
+**‎חכליל**
 
 
 ###### Machberet Menachem, Letter Chet 34:2
@@ -69327,7 +69327,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/35:1)
 
 
-**‎חל **
+**‎חל**
 
 
 ###### Machberet Menachem, Letter Chet 35:2
@@ -69455,7 +69455,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/36:1)
 
 
-**‎חלב **
+**‎חלב**
 
 
 ###### Machberet Menachem, Letter Chet 36:2
@@ -69487,7 +69487,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/37:1)
 
 
-**‎חלד **
+**‎חלד**
 
 
 ###### Machberet Menachem, Letter Chet 37:2
@@ -69503,7 +69503,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/38:1)
 
 
-**‎חלט **
+**‎חלט**
 
 
 ###### Machberet Menachem, Letter Chet 38:2
@@ -69519,7 +69519,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/39:1)
 
 
-**‎חלך **
+**‎חלך**
 
 
 ###### Machberet Menachem, Letter Chet 39:2
@@ -69535,7 +69535,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/40:1)
 
 
-**‎חלם **
+**‎חלם**
 
 
 ###### Machberet Menachem, Letter Chet 40:2
@@ -69559,7 +69559,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/41:1)
 
 
-**‎חלמיש **
+**‎חלמיש**
 
 
 ###### Machberet Menachem, Letter Chet 41:2
@@ -69575,7 +69575,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/42:1)
 
 
-**‎חלון **
+**‎חלון**
 
 
 ###### Machberet Menachem, Letter Chet 42:2
@@ -69591,7 +69591,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/43:1)
 
 
-**‎חלף **
+**‎חלף**
 
 
 ###### Machberet Menachem, Letter Chet 43:2
@@ -69615,7 +69615,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/44:1)
 
 
-**‎חלץ **
+**‎חלץ**
 
 
 ###### Machberet Menachem, Letter Chet 44:2
@@ -69663,7 +69663,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/45:1)
 
 
-**‎חלק **
+**‎חלק**
 
 
 ###### Machberet Menachem, Letter Chet 45:2
@@ -69695,7 +69695,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/46:1)
 
 
-**‎חלש **
+**‎חלש**
 
 
 ###### Machberet Menachem, Letter Chet 46:2
@@ -69711,7 +69711,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/47:1)
 
 
-**‎חם **
+**‎חם**
 
 
 ###### Machberet Menachem, Letter Chet 47:2
@@ -69791,7 +69791,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/48:1)
 
 
-**‎חמד **
+**‎חמד**
 
 
 ###### Machberet Menachem, Letter Chet 48:2
@@ -69807,7 +69807,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/49:1)
 
 
-**‎חמל **
+**‎חמל**
 
 
 ###### Machberet Menachem, Letter Chet 49:2
@@ -69823,7 +69823,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/50:1)
 
 
-**‎חמן **
+**‎חמן**
 
 
 ###### Machberet Menachem, Letter Chet 50:2
@@ -69839,7 +69839,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/51:1)
 
 
-**‎חמס **
+**‎חמס**
 
 
 ###### Machberet Menachem, Letter Chet 51:2
@@ -69863,7 +69863,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/52:1)
 
 
-**‎חמץ **
+**‎חמץ**
 
 
 ###### Machberet Menachem, Letter Chet 52:2
@@ -69903,7 +69903,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/53:1)
 
 
-**‎חמק **
+**‎חמק**
 
 
 ###### Machberet Menachem, Letter Chet 53:2
@@ -69919,7 +69919,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/54:1)
 
 
-**‎חמר **
+**‎חמר**
 
 
 ###### Machberet Menachem, Letter Chet 54:2
@@ -69975,7 +69975,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/55:1)
 
 
-**‎חמש **
+**‎חמש**
 
 
 ###### Machberet Menachem, Letter Chet 55:2
@@ -69999,7 +69999,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/56:1)
 
 
-**‎חן **
+**‎חן**
 
 
 ###### Machberet Menachem, Letter Chet 56:2
@@ -70031,7 +70031,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/57:1)
 
 
-**‎חנט **
+**‎חנט**
 
 
 ###### Machberet Menachem, Letter Chet 57:2
@@ -70055,7 +70055,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/58:1)
 
 
-**‎חנך **
+**‎חנך**
 
 
 ###### Machberet Menachem, Letter Chet 58:2
@@ -70071,7 +70071,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/59:1)
 
 
-**‎חנם **
+**‎חנם**
 
 
 ###### Machberet Menachem, Letter Chet 59:2
@@ -70087,7 +70087,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/60:1)
 
 
-**‎חנמל **
+**‎חנמל**
 
 
 ###### Machberet Menachem, Letter Chet 60:2
@@ -70103,7 +70103,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/61:1)
 
 
-**‎חנף **
+**‎חנף**
 
 
 ###### Machberet Menachem, Letter Chet 61:2
@@ -70119,7 +70119,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/62:1)
 
 
-**‎חנק **
+**‎חנק**
 
 
 ###### Machberet Menachem, Letter Chet 62:2
@@ -70135,7 +70135,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/63:1)
 
 
-**‎חס **
+**‎חס**
 
 
 ###### Machberet Menachem, Letter Chet 63:2
@@ -70159,7 +70159,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/64:1)
 
 
-**‎חסד **
+**‎חסד**
 
 
 ###### Machberet Menachem, Letter Chet 64:2
@@ -70183,7 +70183,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/65:1)
 
 
-**‎חסל **
+**‎חסל**
 
 
 ###### Machberet Menachem, Letter Chet 65:2
@@ -70199,7 +70199,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/66:1)
 
 
-**‎חסם **
+**‎חסם**
 
 
 ###### Machberet Menachem, Letter Chet 66:2
@@ -70215,7 +70215,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/67:1)
 
 
-**‎חסן **
+**‎חסן**
 
 
 ###### Machberet Menachem, Letter Chet 67:2
@@ -70231,7 +70231,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/68:1)
 
 
-**‎חסף **
+**‎חסף**
 
 
 ###### Machberet Menachem, Letter Chet 68:2
@@ -70255,7 +70255,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/69:1)
 
 
-**‎חסר **
+**‎חסר**
 
 
 ###### Machberet Menachem, Letter Chet 69:2
@@ -70271,7 +70271,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/70:1)
 
 
-**‎חף **
+**‎חף**
 
 
 ###### Machberet Menachem, Letter Chet 70:2
@@ -70303,7 +70303,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/71:1)
 
 
-**‎חפז **
+**‎חפז**
 
 
 ###### Machberet Menachem, Letter Chet 71:2
@@ -70319,7 +70319,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/72:1)
 
 
-**‎חפן **
+**‎חפן**
 
 
 ###### Machberet Menachem, Letter Chet 72:2
@@ -70335,7 +70335,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/73:1)
 
 
-**‎חפץ **
+**‎חפץ**
 
 
 ###### Machberet Menachem, Letter Chet 73:2
@@ -70351,7 +70351,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/74:1)
 
 
-**‎חפר **
+**‎חפר**
 
 
 ###### Machberet Menachem, Letter Chet 74:2
@@ -70383,7 +70383,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/75:1)
 
 
-**‎חפשׁ **
+**‎חפשׁ**
 
 
 ###### Machberet Menachem, Letter Chet 75:2
@@ -70407,7 +70407,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/76:1)
 
 
-**‎חפשׂ **
+**‎חפשׂ**
 
 
 ###### Machberet Menachem, Letter Chet 76:2
@@ -70431,7 +70431,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/77:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/77:1)
 
 
-**‎חץ **
+**‎חץ**
 
 
 ###### Machberet Menachem, Letter Chet 77:2
@@ -70479,7 +70479,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/78:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/78:1)
 
 
-**‎חצב **
+**‎חצב**
 
 
 ###### Machberet Menachem, Letter Chet 78:2
@@ -70495,7 +70495,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/79:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/79:1)
 
 
-**‎חצן **
+**‎חצן**
 
 
 ###### Machberet Menachem, Letter Chet 79:2
@@ -70511,7 +70511,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/80:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/80:1)
 
 
-**‎חצף **
+**‎חצף**
 
 
 ###### Machberet Menachem, Letter Chet 80:2
@@ -70527,7 +70527,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/81:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/81:1)
 
 
-**‎חצר **
+**‎חצר**
 
 
 ###### Machberet Menachem, Letter Chet 81:2
@@ -70567,7 +70567,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/82:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/82:1)
 
 
-**‎חק **
+**‎חק**
 
 
 ###### Machberet Menachem, Letter Chet 82:2
@@ -70607,7 +70607,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/83:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/83:1)
 
 
-**‎חקר **
+**‎חקר**
 
 
 ###### Machberet Menachem, Letter Chet 83:2
@@ -70623,7 +70623,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/84:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/84:1)
 
 
-**‎חר **
+**‎חר**
 
 
 ###### Machberet Menachem, Letter Chet 84:2
@@ -70671,7 +70671,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/85:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/85:1)
 
 
-**‎חרב **
+**‎חרב**
 
 
 ###### Machberet Menachem, Letter Chet 85:2
@@ -70703,7 +70703,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/86:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/86:1)
 
 
-**‎חרג **
+**‎חרג**
 
 
 ###### Machberet Menachem, Letter Chet 86:2
@@ -70719,7 +70719,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/87:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/87:1)
 
 
-**‎חרד **
+**‎חרד**
 
 
 ###### Machberet Menachem, Letter Chet 87:2
@@ -70735,7 +70735,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/88:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/88:1)
 
 
-**‎חרז **
+**‎חרז**
 
 
 ###### Machberet Menachem, Letter Chet 88:2
@@ -70751,7 +70751,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/89:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/89:1)
 
 
-**‎חרט **
+**‎חרט**
 
 
 ###### Machberet Menachem, Letter Chet 89:2
@@ -70783,7 +70783,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/90:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/90:1)
 
 
-**‎חרך **
+**‎חרך**
 
 
 ###### Machberet Menachem, Letter Chet 90:2
@@ -70807,7 +70807,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/91:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/91:1)
 
 
-**‎חרם **
+**‎חרם**
 
 
 ###### Machberet Menachem, Letter Chet 91:2
@@ -70839,7 +70839,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/92:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/92:1)
 
 
-**‎חרמש **
+**‎חרמש**
 
 
 ###### Machberet Menachem, Letter Chet 92:2
@@ -70855,7 +70855,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/93:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/93:1)
 
 
-**‎חרס **
+**‎חרס**
 
 
 ###### Machberet Menachem, Letter Chet 93:2
@@ -70879,7 +70879,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/94:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/94:1)
 
 
-**‎חרף **
+**‎חרף**
 
 
 ###### Machberet Menachem, Letter Chet 94:2
@@ -70911,7 +70911,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/95:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/95:1)
 
 
-**‎חרץ **
+**‎חרץ**
 
 
 ###### Machberet Menachem, Letter Chet 95:2
@@ -70967,7 +70967,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/96:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/96:1)
 
 
-**‎חרצב **
+**‎חרצב**
 
 
 ###### Machberet Menachem, Letter Chet 96:2
@@ -70983,7 +70983,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/97:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/97:1)
 
 
-**‎חרצן **
+**‎חרצן**
 
 
 ###### Machberet Menachem, Letter Chet 97:2
@@ -70999,7 +70999,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/98:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/98:1)
 
 
-**‎חרק **
+**‎חרק**
 
 
 ###### Machberet Menachem, Letter Chet 98:2
@@ -71015,7 +71015,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/99:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/99:1)
 
 
-**‎חרשׁ **
+**‎חרשׁ**
 
 
 ###### Machberet Menachem, Letter Chet 99:2
@@ -71063,7 +71063,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/100:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/100:1)
 
 
-**‎חרשׂ **
+**‎חרשׂ**
 
 
 ###### Machberet Menachem, Letter Chet 100:2
@@ -71079,7 +71079,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/101:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/101:1)
 
 
-**‎חרת **
+**‎חרת**
 
 
 ###### Machberet Menachem, Letter Chet 101:2
@@ -71095,7 +71095,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/102:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/102:1)
 
 
-**‎חש **
+**‎חש**
 
 
 ###### Machberet Menachem, Letter Chet 102:2
@@ -71127,7 +71127,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/103:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/103:1)
 
 
-**‎חשב **
+**‎חשב**
 
 
 ###### Machberet Menachem, Letter Chet 103:2
@@ -71143,7 +71143,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/104:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/104:1)
 
 
-**‎חשח **
+**‎חשח**
 
 
 ###### Machberet Menachem, Letter Chet 104:2
@@ -71159,7 +71159,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/105:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/105:1)
 
 
-**‎חשׁך **
+**‎חשׁך**
 
 
 ###### Machberet Menachem, Letter Chet 105:2
@@ -71175,7 +71175,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/106:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/106:1)
 
 
-**‎חשׂך **
+**‎חשׂך**
 
 
 ###### Machberet Menachem, Letter Chet 106:2
@@ -71191,7 +71191,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/107:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/107:1)
 
 
-**‎חשל **
+**‎חשל**
 
 
 ###### Machberet Menachem, Letter Chet 107:2
@@ -71207,7 +71207,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/108:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/108:1)
 
 
-**‎חשמל **
+**‎חשמל**
 
 
 ###### Machberet Menachem, Letter Chet 108:2
@@ -71223,7 +71223,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/109:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/109:1)
 
 
-**‎חשמן **
+**‎חשמן**
 
 
 ###### Machberet Menachem, Letter Chet 109:2
@@ -71239,7 +71239,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/110:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/110:1)
 
 
-**‎חשן **
+**‎חשן**
 
 
 ###### Machberet Menachem, Letter Chet 110:2
@@ -71255,7 +71255,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/111:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/111:1)
 
 
-**‎חשׂף **
+**‎חשׂף**
 
 
 ###### Machberet Menachem, Letter Chet 111:2
@@ -71271,7 +71271,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/112:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/112:1)
 
 
-**‎חשק **
+**‎חשק**
 
 
 ###### Machberet Menachem, Letter Chet 112:2
@@ -71295,7 +71295,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/113:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/113:1)
 
 
-**‎חשר **
+**‎חשר**
 
 
 ###### Machberet Menachem, Letter Chet 113:2
@@ -71311,7 +71311,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/114:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/114:1)
 
 
-**‎חת **
+**‎חת**
 
 
 ###### Machberet Menachem, Letter Chet 114:2
@@ -71335,7 +71335,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/115:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/115:1)
 
 
-**‎חתך **
+**‎חתך**
 
 
 ###### Machberet Menachem, Letter Chet 115:2
@@ -71351,7 +71351,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/116:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/116:1)
 
 
-**‎חתל **
+**‎חתל**
 
 
 ###### Machberet Menachem, Letter Chet 116:2
@@ -71367,7 +71367,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/117:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/117:1)
 
 
-**‎חתם **
+**‎חתם**
 
 
 ###### Machberet Menachem, Letter Chet 117:2
@@ -71383,7 +71383,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/118:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/118:1)
 
 
-**‎חתן **
+**‎חתן**
 
 
 ###### Machberet Menachem, Letter Chet 118:2
@@ -71399,7 +71399,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/119:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/119:1)
 
 
-**‎חתף **
+**‎חתף**
 
 
 ###### Machberet Menachem, Letter Chet 119:2
@@ -71415,7 +71415,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/120:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Chet/r/120:1)
 
 
-**‎חתר **
+**‎חתר**
 
 
 ###### Machberet Menachem, Letter Chet 120:2
@@ -71464,7 +71464,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/1:1)
 
 
-**‎ט **
+**‎ט**
 
 
 ###### Machberet Menachem, Letter Tet 1:2
@@ -71488,7 +71488,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/2:1)
 
 
-**‎טא **
+**‎טא**
 
 
 ###### Machberet Menachem, Letter Tet 2:2
@@ -71504,7 +71504,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/3:1)
 
 
-**‎טאב **
+**‎טאב**
 
 
 ###### Machberet Menachem, Letter Tet 3:2
@@ -71520,7 +71520,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/4:1)
 
 
-**‎טב **
+**‎טב**
 
 
 ###### Machberet Menachem, Letter Tet 4:2
@@ -71536,7 +71536,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/5:1)
 
 
-**‎טבח **
+**‎טבח**
 
 
 ###### Machberet Menachem, Letter Tet 5:2
@@ -71552,7 +71552,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/6:1)
 
 
-**‎טבל **
+**‎טבל**
 
 
 ###### Machberet Menachem, Letter Tet 6:2
@@ -71568,7 +71568,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/7:1)
 
 
-**‎טבע **
+**‎טבע**
 
 
 ###### Machberet Menachem, Letter Tet 7:2
@@ -71592,7 +71592,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/8:1)
 
 
-**‎טבור **
+**‎טבור**
 
 
 ###### Machberet Menachem, Letter Tet 8:2
@@ -71608,7 +71608,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/9:1)
 
 
-**‎טהר **
+**‎טהר**
 
 
 ###### Machberet Menachem, Letter Tet 9:2
@@ -71624,7 +71624,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/10:1)
 
 
-**‎טו **
+**‎טו**
 
 
 ###### Machberet Menachem, Letter Tet 10:2
@@ -71640,7 +71640,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/11:1)
 
 
-**‎טות **
+**‎טות**
 
 
 ###### Machberet Menachem, Letter Tet 11:2
@@ -71656,7 +71656,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/12:1)
 
 
-**‎טח **
+**‎טח**
 
 
 ###### Machberet Menachem, Letter Tet 12:2
@@ -71680,7 +71680,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/13:1)
 
 
-**‎טחן **
+**‎טחן**
 
 
 ###### Machberet Menachem, Letter Tet 13:2
@@ -71704,7 +71704,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/14:1)
 
 
-**‎טחר **
+**‎טחר**
 
 
 ###### Machberet Menachem, Letter Tet 14:2
@@ -71720,7 +71720,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/15:1)
 
 
-**‎טל **
+**‎טל**
 
 
 ###### Machberet Menachem, Letter Tet 15:2
@@ -71760,7 +71760,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/16:1)
 
 
-**‎טלא **
+**‎טלא**
 
 
 ###### Machberet Menachem, Letter Tet 16:2
@@ -71776,7 +71776,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/17:1)
 
 
-**‎טמא **
+**‎טמא**
 
 
 ###### Machberet Menachem, Letter Tet 17:2
@@ -71792,7 +71792,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/18:1)
 
 
-**‎טמן **
+**‎טמן**
 
 
 ###### Machberet Menachem, Letter Tet 18:2
@@ -71808,7 +71808,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/19:1)
 
 
-**‎טנא **
+**‎טנא**
 
 
 ###### Machberet Menachem, Letter Tet 19:2
@@ -71824,7 +71824,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/20:1)
 
 
-**‎טנף **
+**‎טנף**
 
 
 ###### Machberet Menachem, Letter Tet 20:2
@@ -71840,7 +71840,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/21:1)
 
 
-**‎טע **
+**‎טע**
 
 
 ###### Machberet Menachem, Letter Tet 21:2
@@ -71864,7 +71864,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/22:1)
 
 
-**‎טעם **
+**‎טעם**
 
 
 ###### Machberet Menachem, Letter Tet 22:2
@@ -71888,7 +71888,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/23:1)
 
 
-**‎טען **
+**‎טען**
 
 
 ###### Machberet Menachem, Letter Tet 23:2
@@ -71904,7 +71904,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/24:1)
 
 
-**‎טף **
+**‎טף**
 
 
 ###### Machberet Menachem, Letter Tet 24:2
@@ -71944,7 +71944,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/25:1)
 
 
-**‎טפח **
+**‎טפח**
 
 
 ###### Machberet Menachem, Letter Tet 25:2
@@ -71968,7 +71968,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/26:1)
 
 
-**‎טפל **
+**‎טפל**
 
 
 ###### Machberet Menachem, Letter Tet 26:2
@@ -71984,7 +71984,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/27:1)
 
 
-**‎טפר **
+**‎טפר**
 
 
 ###### Machberet Menachem, Letter Tet 27:2
@@ -72000,7 +72000,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/28:1)
 
 
-**‎טפשׁ **
+**‎טפשׁ**
 
 
 ###### Machberet Menachem, Letter Tet 28:2
@@ -72016,7 +72016,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/29:1)
 
 
-**‎טר **
+**‎טר**
 
 
 ###### Machberet Menachem, Letter Tet 29:2
@@ -72056,7 +72056,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/30:1)
 
 
-**‎טרד **
+**‎טרד**
 
 
 ###### Machberet Menachem, Letter Tet 30:2
@@ -72072,7 +72072,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/31:1)
 
 
-**‎טרח **
+**‎טרח**
 
 
 ###### Machberet Menachem, Letter Tet 31:2
@@ -72104,7 +72104,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/33:1)
 
 
-**‎טרף **
+**‎טרף**
 
 
 ###### Machberet Menachem, Letter Tet 33:2
@@ -72136,7 +72136,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tet/r/34:1)
 
 
-**‎טשׁ **
+**‎טשׁ**
 
 
 ###### Machberet Menachem, Letter Tet 34:2
@@ -72201,7 +72201,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/1:1)
 
 
-**‎יאר **
+**‎יאר**
 
 
 ###### Machberet Menachem, Letter Yod 1:2
@@ -72217,7 +72217,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/2:1)
 
 
-**‎יבל **
+**‎יבל**
 
 
 ###### Machberet Menachem, Letter Yod 2:2
@@ -72241,7 +72241,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/3:1)
 
 
-**‎יבם **
+**‎יבם**
 
 
 ###### Machberet Menachem, Letter Yod 3:2
@@ -72257,7 +72257,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/4:1)
 
 
-**‎יד **
+**‎יד**
 
 
 ###### Machberet Menachem, Letter Yod 4:2
@@ -72297,7 +72297,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/5:1)
 
 
-**‎יה **
+**‎יה**
 
 
 ###### Machberet Menachem, Letter Yod 5:2
@@ -72313,7 +72313,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/6:1)
 
 
-**‎יון **
+**‎יון**
 
 
 ###### Machberet Menachem, Letter Yod 6:2
@@ -72329,7 +72329,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/7:1)
 
 
-**‎יחשׂ **
+**‎יחשׂ**
 
 
 ###### Machberet Menachem, Letter Yod 7:2
@@ -72345,7 +72345,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/8:1)
 
 
-**‎יין **
+**‎יין**
 
 
 ###### Machberet Menachem, Letter Yod 8:2
@@ -72361,7 +72361,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/9:1)
 
 
-**‎ים **
+**‎ים**
 
 
 ###### Machberet Menachem, Letter Yod 9:2
@@ -72385,7 +72385,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/10:1)
 
 
-**‎ימין **
+**‎ימין**
 
 
 ###### Machberet Menachem, Letter Yod 10:2
@@ -72401,7 +72401,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/11:1)
 
 
-**‎יעל **
+**‎יעל**
 
 
 ###### Machberet Menachem, Letter Yod 11:2
@@ -72417,7 +72417,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/12:1)
 
 
-**‎יער **
+**‎יער**
 
 
 ###### Machberet Menachem, Letter Yod 12:2
@@ -72433,7 +72433,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/13:1)
 
 
-**‎יף **
+**‎יף**
 
 
 ###### Machberet Menachem, Letter Yod 13:2
@@ -72449,7 +72449,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/14:1)
 
 
-**‎יצהר **
+**‎יצהר**
 
 
 ###### Machberet Menachem, Letter Yod 14:2
@@ -72465,7 +72465,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/15:1)
 
 
-**‎ירח **
+**‎ירח**
 
 
 ###### Machberet Menachem, Letter Yod 15:2
@@ -72481,7 +72481,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/16:1)
 
 
-**‎ירך **
+**‎ירך**
 
 
 ###### Machberet Menachem, Letter Yod 16:2
@@ -72505,7 +72505,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/17:1)
 
 
-**‎ירק **
+**‎ירק**
 
 
 ###### Machberet Menachem, Letter Yod 17:2
@@ -72537,7 +72537,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/18:1)
 
 
-**‎יש **
+**‎יש**
 
 
 ###### Machberet Menachem, Letter Yod 18:2
@@ -72553,7 +72553,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/19:1)
 
 
-**‎ישיש **
+**‎ישיש**
 
 
 ###### Machberet Menachem, Letter Yod 19:2
@@ -72569,7 +72569,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/20:1)
 
 
-**‎ישפה **
+**‎ישפה**
 
 
 ###### Machberet Menachem, Letter Yod 20:2
@@ -72585,7 +72585,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/21:1)
 
 
-**‎יתד **
+**‎יתד**
 
 
 ###### Machberet Menachem, Letter Yod 21:2
@@ -72601,7 +72601,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/22:1)
 
 
-**‎יתום **
+**‎יתום**
 
 
 ###### Machberet Menachem, Letter Yod 22:2
@@ -72617,7 +72617,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Yod/r/23:1)
 
 
-**‎יתר **
+**‎יתר**
 
 
 ###### Machberet Menachem, Letter Yod 23:2
@@ -72666,7 +72666,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/1:1)
 
 
-**‎כאב **
+**‎כאב**
 
 
 ###### Machberet Menachem, Letter Kaf 1:2
@@ -72690,7 +72690,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/2:1)
 
 
-**‎כב **
+**‎כב**
 
 
 ###### Machberet Menachem, Letter Kaf 2:2
@@ -72706,7 +72706,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/3:1)
 
 
-**‎כבד **
+**‎כבד**
 
 
 ###### Machberet Menachem, Letter Kaf 3:2
@@ -72738,7 +72738,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/4:1)
 
 
-**‎כבל **
+**‎כבל**
 
 
 ###### Machberet Menachem, Letter Kaf 4:2
@@ -72754,7 +72754,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/5:1)
 
 
-**‎כבס **
+**‎כבס**
 
 
 ###### Machberet Menachem, Letter Kaf 5:2
@@ -72770,7 +72770,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/6:1)
 
 
-**‎וכבע **
+**‎וכבע**
 
 
 ###### Machberet Menachem, Letter Kaf 6:2
@@ -72786,7 +72786,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/7:1)
 
 
-**‎כבר **
+**‎כבר**
 
 
 ###### Machberet Menachem, Letter Kaf 7:2
@@ -72826,7 +72826,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/8:1)
 
 
-**‎כבשׂ **
+**‎כבשׂ**
 
 
 ###### Machberet Menachem, Letter Kaf 8:2
@@ -72842,7 +72842,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/9:1)
 
 
-**‎כבשׂ **
+**‎כבשׂ**
 
 
 ###### Machberet Menachem, Letter Kaf 9:2
@@ -72858,7 +72858,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/10:1)
 
 
-**‎כבשן **
+**‎כבשן**
 
 
 ###### Machberet Menachem, Letter Kaf 10:2
@@ -72874,7 +72874,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/11:1)
 
 
-**‎כד **
+**‎כד**
 
 
 ###### Machberet Menachem, Letter Kaf 11:2
@@ -72898,7 +72898,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/12:1)
 
 
-**‎כּדב **
+**‎כּדב**
 
 
 ###### Machberet Menachem, Letter Kaf 12:2
@@ -72914,7 +72914,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/13:1)
 
 
-**‎כה **
+**‎כה**
 
 
 ###### Machberet Menachem, Letter Kaf 13:2
@@ -72930,7 +72930,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/14:1)
 
 
-**‎כהל **
+**‎כהל**
 
 
 ###### Machberet Menachem, Letter Kaf 14:2
@@ -72946,7 +72946,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/15:1)
 
 
-**‎כהן **
+**‎כהן**
 
 
 ###### Machberet Menachem, Letter Kaf 15:2
@@ -72962,7 +72962,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/16:1)
 
 
-**‎כו **
+**‎כו**
 
 
 ###### Machberet Menachem, Letter Kaf 16:2
@@ -72978,7 +72978,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/17:1)
 
 
-**‎כזב **
+**‎כזב**
 
 
 ###### Machberet Menachem, Letter Kaf 17:2
@@ -72994,7 +72994,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/18:1)
 
 
-**‎כח **
+**‎כח**
 
 
 ###### Machberet Menachem, Letter Kaf 18:2
@@ -73018,7 +73018,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/19:1)
 
 
-**‎כחל **
+**‎כחל**
 
 
 ###### Machberet Menachem, Letter Kaf 19:2
@@ -73034,7 +73034,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/20:1)
 
 
-**‎כחש **
+**‎כחש**
 
 
 ###### Machberet Menachem, Letter Kaf 20:2
@@ -73058,7 +73058,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/21:1)
 
 
-**‎כי **
+**‎כי**
 
 
 ###### Machberet Menachem, Letter Kaf 21:2
@@ -73090,7 +73090,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/22:1)
 
 
-**‎כ **
+**‎כ**
 
 
 ###### Machberet Menachem, Letter Kaf 22:2
@@ -73114,7 +73114,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/23:1)
 
 
-**‎ככר **
+**‎ככר**
 
 
 ###### Machberet Menachem, Letter Kaf 23:2
@@ -73146,7 +73146,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/24:1)
 
 
-**‎כל **
+**‎כל**
 
 
 ###### Machberet Menachem, Letter Kaf 24:2
@@ -73274,7 +73274,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/25:1)
 
 
-**‎כלב **
+**‎כלב**
 
 
 ###### Machberet Menachem, Letter Kaf 25:2
@@ -73306,7 +73306,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/26:1)
 
 
-**‎כלח **
+**‎כלח**
 
 
 ###### Machberet Menachem, Letter Kaf 26:2
@@ -73322,7 +73322,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/27:1)
 
 
-**‎כלם **
+**‎כלם**
 
 
 ###### Machberet Menachem, Letter Kaf 27:2
@@ -73338,7 +73338,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/28:1)
 
 
-**‎כלף **
+**‎כלף**
 
 
 ###### Machberet Menachem, Letter Kaf 28:2
@@ -73354,7 +73354,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/29:1)
 
 
-**‎כמה **
+**‎כמה**
 
 
 ###### Machberet Menachem, Letter Kaf 29:2
@@ -73370,7 +73370,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/30:1)
 
 
-**‎כמז **
+**‎כמז**
 
 
 ###### Machberet Menachem, Letter Kaf 30:2
@@ -73386,7 +73386,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/31:1)
 
 
-**‎כּמן **
+**‎כּמן**
 
 
 ###### Machberet Menachem, Letter Kaf 31:2
@@ -73410,7 +73410,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/32:1)
 
 
-**‎כמס **
+**‎כמס**
 
 
 ###### Machberet Menachem, Letter Kaf 32:2
@@ -73426,7 +73426,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/33:1)
 
 
-**‎כמר **
+**‎כמר**
 
 
 ###### Machberet Menachem, Letter Kaf 33:2
@@ -73466,7 +73466,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/34:1)
 
 
-**‎כן **
+**‎כן**
 
 
 ###### Machberet Menachem, Letter Kaf 34:2
@@ -73530,7 +73530,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/35:1)
 
 
-**‎כנס **
+**‎כנס**
 
 
 ###### Machberet Menachem, Letter Kaf 35:2
@@ -73554,7 +73554,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/36:1)
 
 
-**‎כנע **
+**‎כנע**
 
 
 ###### Machberet Menachem, Letter Kaf 36:2
@@ -73578,7 +73578,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/37:1)
 
 
-**‎כנף **
+**‎כנף**
 
 
 ###### Machberet Menachem, Letter Kaf 37:2
@@ -73602,7 +73602,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/38:1)
 
 
-**‎כנש **
+**‎כנש**
 
 
 ###### Machberet Menachem, Letter Kaf 38:2
@@ -73618,7 +73618,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/39:1)
 
 
-**‎כס **
+**‎כס**
 
 
 ###### Machberet Menachem, Letter Kaf 39:2
@@ -73666,7 +73666,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/40:1)
 
 
-**‎כּסח **
+**‎כּסח**
 
 
 ###### Machberet Menachem, Letter Kaf 40:2
@@ -73682,7 +73682,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/41:1)
 
 
-**‎כסל **
+**‎כסל**
 
 
 ###### Machberet Menachem, Letter Kaf 41:2
@@ -73730,7 +73730,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/42:1)
 
 
-**‎כסם **
+**‎כסם**
 
 
 ###### Machberet Menachem, Letter Kaf 42:2
@@ -73746,7 +73746,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/43:1)
 
 
-**‎כסף **
+**‎כסף**
 
 
 ###### Machberet Menachem, Letter Kaf 43:2
@@ -73770,7 +73770,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/44:1)
 
 
-**‎כסת **
+**‎כסת**
 
 
 ###### Machberet Menachem, Letter Kaf 44:2
@@ -73786,7 +73786,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/45:1)
 
 
-**‎כען **
+**‎כען**
 
 
 ###### Machberet Menachem, Letter Kaf 45:2
@@ -73802,7 +73802,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/46:1)
 
 
-**‎כעס **
+**‎כעס**
 
 
 ###### Machberet Menachem, Letter Kaf 46:2
@@ -73818,7 +73818,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/47:1)
 
 
-**‎כף **
+**‎כף**
 
 
 ###### Machberet Menachem, Letter Kaf 47:2
@@ -73874,7 +73874,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/48:1)
 
 
-**‎כפל **
+**‎כפל**
 
 
 ###### Machberet Menachem, Letter Kaf 48:2
@@ -73890,7 +73890,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/49:1)
 
 
-**‎כפן **
+**‎כפן**
 
 
 ###### Machberet Menachem, Letter Kaf 49:2
@@ -73906,7 +73906,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/50:1)
 
 
-**‎כפיס **
+**‎כפיס**
 
 
 ###### Machberet Menachem, Letter Kaf 50:2
@@ -73922,7 +73922,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/51:1)
 
 
-**‎כפר **
+**‎כפר**
 
 
 ###### Machberet Menachem, Letter Kaf 51:2
@@ -74010,7 +74010,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/52:1)
 
 
-**‎כּפשׁ **
+**‎כּפשׁ**
 
 
 ###### Machberet Menachem, Letter Kaf 52:2
@@ -74026,7 +74026,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/53:1)
 
 
-**‎כפת **
+**‎כפת**
 
 
 ###### Machberet Menachem, Letter Kaf 53:2
@@ -74042,7 +74042,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/54:1)
 
 
-**‎כר **
+**‎כר**
 
 
 ###### Machberet Menachem, Letter Kaf 54:2
@@ -74146,7 +74146,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/55:1)
 
 
-**‎כרוב **
+**‎כרוב**
 
 
 ###### Machberet Menachem, Letter Kaf 55:2
@@ -74162,7 +74162,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/56:1)
 
 
-**‎כרבל **
+**‎כרבל**
 
 
 ###### Machberet Menachem, Letter Kaf 56:2
@@ -74178,7 +74178,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/57:1)
 
 
-**‎כרך **
+**‎כרך**
 
 
 ###### Machberet Menachem, Letter Kaf 57:2
@@ -74194,7 +74194,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/58:1)
 
 
-**‎כרכב **
+**‎כרכב**
 
 
 ###### Machberet Menachem, Letter Kaf 58:2
@@ -74210,7 +74210,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/59:1)
 
 
-**‎כרכם **
+**‎כרכם**
 
 
 ###### Machberet Menachem, Letter Kaf 59:2
@@ -74226,7 +74226,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/60:1)
 
 
-**‎כרם **
+**‎כרם**
 
 
 ###### Machberet Menachem, Letter Kaf 60:2
@@ -74242,7 +74242,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/61:1)
 
 
-**‎כרמל **
+**‎כרמל**
 
 
 ###### Machberet Menachem, Letter Kaf 61:2
@@ -74274,7 +74274,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/62:1)
 
 
-**‎כרע **
+**‎כרע**
 
 
 ###### Machberet Menachem, Letter Kaf 62:2
@@ -74290,7 +74290,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/63:1)
 
 
-**‎כּרשׂ **
+**‎כּרשׂ**
 
 
 ###### Machberet Menachem, Letter Kaf 63:2
@@ -74306,7 +74306,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/64:1)
 
 
-**‎כרת **
+**‎כרת**
 
 
 ###### Machberet Menachem, Letter Kaf 64:2
@@ -74322,7 +74322,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/65:1)
 
 
-**‎כשׂב **
+**‎כשׂב**
 
 
 ###### Machberet Menachem, Letter Kaf 65:2
@@ -74338,7 +74338,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/66:1)
 
 
-**‎כשל **
+**‎כשל**
 
 
 ###### Machberet Menachem, Letter Kaf 66:2
@@ -74346,7 +74346,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/66:2](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/66:2)
 
 
-‎מתחלק לשני מחלקות: האחד, **כשל** בעוני כחי (תהלים לא, יא), כי **כשלה**ירושלם (ישעיהו ג, ח), ולפני **כשלון** (משלי טז, יח), ואין בשבטיו **כושל** (תהלים קה, לז), לשון נגף המה.
+‎מתחלק לשני מחלקות: האחד, **כשל** בעוני כחי (תהלים לא, יא), כי **כשלה** ירושלם (ישעיהו ג, ח), ולפני **כשלון** (משלי טז, יח), ואין בשבטיו **כושל** (תהלים קה, לז), לשון נגף המה.
 
 
 ###### Machberet Menachem, Letter Kaf 66:3
@@ -74362,7 +74362,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/67:1)
 
 
-**‎כשׁף **
+**‎כשׁף**
 
 
 ###### Machberet Menachem, Letter Kaf 67:2
@@ -74378,7 +74378,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/68:1)
 
 
-**‎כשר **
+**‎כשר**
 
 
 ###### Machberet Menachem, Letter Kaf 68:2
@@ -74394,7 +74394,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/69:1)
 
 
-**‎כת **
+**‎כת**
 
 
 ###### Machberet Menachem, Letter Kaf 69:2
@@ -74410,7 +74410,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/70:1)
 
 
-**‎כתב **
+**‎כתב**
 
 
 ###### Machberet Menachem, Letter Kaf 70:2
@@ -74426,7 +74426,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/71:1)
 
 
-**‎כתל **
+**‎כתל**
 
 
 ###### Machberet Menachem, Letter Kaf 71:2
@@ -74442,7 +74442,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/72:1)
 
 
-**‎כתם **
+**‎כתם**
 
 
 ###### Machberet Menachem, Letter Kaf 72:2
@@ -74466,7 +74466,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/73:1)
 
 
-**‎כתן **
+**‎כתן**
 
 
 ###### Machberet Menachem, Letter Kaf 73:2
@@ -74482,7 +74482,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/74:1)
 
 
-**‎כתף **
+**‎כתף**
 
 
 ###### Machberet Menachem, Letter Kaf 74:2
@@ -74498,7 +74498,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/75:1)
 
 
-**‎כתר **
+**‎כתר**
 
 
 ###### Machberet Menachem, Letter Kaf 75:2
@@ -74514,7 +74514,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kaf/r/76:1)
 
 
-**‎כתש **
+**‎כתש**
 
 
 ###### Machberet Menachem, Letter Kaf 76:2
@@ -74563,7 +74563,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/1:1)
 
 
-**‎לא **
+**‎לא**
 
 
 ###### Machberet Menachem, Letter Lamed 1:2
@@ -74587,7 +74587,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/2:1)
 
 
-**‎לאט **
+**‎לאט**
 
 
 ###### Machberet Menachem, Letter Lamed 2:2
@@ -74611,7 +74611,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/3:1)
 
 
-**‎לב **
+**‎לב**
 
 
 ###### Machberet Menachem, Letter Lamed 3:2
@@ -74635,7 +74635,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/4:1)
 
 
-**‎לבד **
+**‎לבד**
 
 
 ###### Machberet Menachem, Letter Lamed 4:2
@@ -74659,7 +74659,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/5:1)
 
 
-**‎לבט **
+**‎לבט**
 
 
 ###### Machberet Menachem, Letter Lamed 5:2
@@ -74675,7 +74675,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/6:1)
 
 
-**‎לביא **
+**‎לביא**
 
 
 ###### Machberet Menachem, Letter Lamed 6:2
@@ -74691,7 +74691,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/7:1)
 
 
-**‎לבן **
+**‎לבן**
 
 
 ###### Machberet Menachem, Letter Lamed 7:2
@@ -74723,7 +74723,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/8:1)
 
 
-**‎לבש **
+**‎לבש**
 
 
 ###### Machberet Menachem, Letter Lamed 8:2
@@ -74739,7 +74739,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/9:1)
 
 
-**‎לג **
+**‎לג**
 
 
 ###### Machberet Menachem, Letter Lamed 9:2
@@ -74755,7 +74755,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/10:1)
 
 
-**‎לד **
+**‎לד**
 
 
 ###### Machberet Menachem, Letter Lamed 10:2
@@ -74771,7 +74771,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/11:1)
 
 
-**‎לה **
+**‎לה**
 
 
 ###### Machberet Menachem, Letter Lamed 11:2
@@ -74787,7 +74787,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/12:1)
 
 
-**‎להב **
+**‎להב**
 
 
 ###### Machberet Menachem, Letter Lamed 12:2
@@ -74811,7 +74811,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/13:1)
 
 
-**‎להג **
+**‎להג**
 
 
 ###### Machberet Menachem, Letter Lamed 13:2
@@ -74827,7 +74827,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/14:1)
 
 
-**‎להט **
+**‎להט**
 
 
 ###### Machberet Menachem, Letter Lamed 14:2
@@ -74851,7 +74851,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/15:1)
 
 
-**‎להם **
+**‎להם**
 
 
 ###### Machberet Menachem, Letter Lamed 15:2
@@ -74867,7 +74867,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/16:1)
 
 
-**‎להק **
+**‎להק**
 
 
 ###### Machberet Menachem, Letter Lamed 16:2
@@ -74883,7 +74883,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/17:1)
 
 
-**‎לו **
+**‎לו**
 
 
 ###### Machberet Menachem, Letter Lamed 17:2
@@ -74907,7 +74907,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/18:1)
 
 
-**‎לויתן **
+**‎לויתן**
 
 
 ###### Machberet Menachem, Letter Lamed 18:2
@@ -74923,7 +74923,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/19:1)
 
 
-**‎לול **
+**‎לול**
 
 
 ###### Machberet Menachem, Letter Lamed 19:2
@@ -74939,7 +74939,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/20:1)
 
 
-**‎לז **
+**‎לז**
 
 
 ###### Machberet Menachem, Letter Lamed 20:2
@@ -74971,7 +74971,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/21:1)
 
 
-**‎לח **
+**‎לח**
 
 
 ###### Machberet Menachem, Letter Lamed 21:2
@@ -74995,7 +74995,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/22:1)
 
 
-**‎לחך **
+**‎לחך**
 
 
 ###### Machberet Menachem, Letter Lamed 22:2
@@ -75011,7 +75011,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/23:1)
 
 
-**‎לחם **
+**‎לחם**
 
 
 ###### Machberet Menachem, Letter Lamed 23:2
@@ -75043,7 +75043,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/24:1)
 
 
-**‎לחץ **
+**‎לחץ**
 
 
 ###### Machberet Menachem, Letter Lamed 24:2
@@ -75059,7 +75059,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/25:1)
 
 
-**‎לחש **
+**‎לחש**
 
 
 ###### Machberet Menachem, Letter Lamed 25:2
@@ -75083,7 +75083,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/26:1)
 
 
-**‎לט **
+**‎לט**
 
 
 ###### Machberet Menachem, Letter Lamed 26:2
@@ -75099,7 +75099,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/27:1)
 
 
-**‎לטש **
+**‎לטש**
 
 
 ###### Machberet Menachem, Letter Lamed 27:2
@@ -75115,7 +75115,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/28:1)
 
 
-**‎ליל **
+**‎ליל**
 
 
 ###### Machberet Menachem, Letter Lamed 28:2
@@ -75131,7 +75131,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/29:1)
 
 
-**‎לך **
+**‎לך**
 
 
 ###### Machberet Menachem, Letter Lamed 29:2
@@ -75147,7 +75147,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/30:1)
 
 
-**‎לכד **
+**‎לכד**
 
 
 ###### Machberet Menachem, Letter Lamed 30:2
@@ -75163,7 +75163,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/31:1)
 
 
-**‎ל **
+**‎ל**
 
 
 ###### Machberet Menachem, Letter Lamed 31:2
@@ -75179,7 +75179,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/32:1)
 
 
-**‎למד **
+**‎למד**
 
 
 ###### Machberet Menachem, Letter Lamed 32:2
@@ -75195,7 +75195,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/33:1)
 
 
-**‎לן **
+**‎לן**
 
 
 ###### Machberet Menachem, Letter Lamed 33:2
@@ -75219,7 +75219,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/34:1)
 
 
-**‎לע **
+**‎לע**
 
 
 ###### Machberet Menachem, Letter Lamed 34:2
@@ -75235,7 +75235,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/35:1)
 
 
-**‎לעב **
+**‎לעב**
 
 
 ###### Machberet Menachem, Letter Lamed 35:2
@@ -75251,7 +75251,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/36:1)
 
 
-**‎לעג **
+**‎לעג**
 
 
 ###### Machberet Menachem, Letter Lamed 36:2
@@ -75267,7 +75267,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/37:1)
 
 
-**‎לעז **
+**‎לעז**
 
 
 ###### Machberet Menachem, Letter Lamed 37:2
@@ -75283,7 +75283,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/38:1)
 
 
-**‎לעט **
+**‎לעט**
 
 
 ###### Machberet Menachem, Letter Lamed 38:2
@@ -75299,7 +75299,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/39:1)
 
 
-**‎לען **
+**‎לען**
 
 
 ###### Machberet Menachem, Letter Lamed 39:2
@@ -75315,7 +75315,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/40:1)
 
 
-**‎לף **
+**‎לף**
 
 
 ###### Machberet Menachem, Letter Lamed 40:2
@@ -75331,7 +75331,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/41:1)
 
 
-**‎לפיד **
+**‎לפיד**
 
 
 ###### Machberet Menachem, Letter Lamed 41:2
@@ -75347,7 +75347,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/42:1)
 
 
-**‎לפת **
+**‎לפת**
 
 
 ###### Machberet Menachem, Letter Lamed 42:2
@@ -75363,7 +75363,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/43:1)
 
 
-**‎לץ **
+**‎לץ**
 
 
 ###### Machberet Menachem, Letter Lamed 43:2
@@ -75387,7 +75387,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/44:1)
 
 
-**‎לק **
+**‎לק**
 
 
 ###### Machberet Menachem, Letter Lamed 44:2
@@ -75403,7 +75403,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/45:1)
 
 
-**‎לקח **
+**‎לקח**
 
 
 ###### Machberet Menachem, Letter Lamed 45:2
@@ -75443,7 +75443,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/46:1)
 
 
-**‎לקט **
+**‎לקט**
 
 
 ###### Machberet Menachem, Letter Lamed 46:2
@@ -75459,7 +75459,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/47:1)
 
 
-**‎לקש **
+**‎לקש**
 
 
 ###### Machberet Menachem, Letter Lamed 47:2
@@ -75475,7 +75475,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/48:1)
 
 
-**‎לשׁ **
+**‎לשׁ**
 
 
 ###### Machberet Menachem, Letter Lamed 48:2
@@ -75491,7 +75491,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/49:1)
 
 
-**‎לשם **
+**‎לשם**
 
 
 ###### Machberet Menachem, Letter Lamed 49:2
@@ -75507,7 +75507,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/50:1)
 
 
-**‎לשן **
+**‎לשן**
 
 
 ###### Machberet Menachem, Letter Lamed 50:2
@@ -75523,7 +75523,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/51:1)
 
 
-**‎לתח **
+**‎לתח**
 
 
 ###### Machberet Menachem, Letter Lamed 51:2
@@ -75539,7 +75539,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/52:1)
 
 
-**‎לתך **
+**‎לתך**
 
 
 ###### Machberet Menachem, Letter Lamed 52:2
@@ -75555,7 +75555,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Lamed/r/53:1)
 
 
-**‎לתע **
+**‎לתע**
 
 
 ###### Machberet Menachem, Letter Lamed 53:2
@@ -75604,7 +75604,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/1:1)
 
 
-**‎מא **
+**‎מא**
 
 
 ###### Machberet Menachem, Letter Mem 1:2
@@ -75620,7 +75620,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/2:1)
 
 
-**‎מאד **
+**‎מאד**
 
 
 ###### Machberet Menachem, Letter Mem 2:2
@@ -75636,7 +75636,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/3:1)
 
 
-**‎מאומה **
+**‎מאומה**
 
 
 ###### Machberet Menachem, Letter Mem 3:2
@@ -75652,7 +75652,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/4:1)
 
 
-**‎מאן **
+**‎מאן**
 
 
 ###### Machberet Menachem, Letter Mem 4:2
@@ -75668,7 +75668,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/5:1)
 
 
-**‎מאס **
+**‎מאס**
 
 
 ###### Machberet Menachem, Letter Mem 5:2
@@ -75684,7 +75684,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/6:1)
 
 
-**‎מג **
+**‎מג**
 
 
 ###### Machberet Menachem, Letter Mem 6:2
@@ -75700,7 +75700,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/7:1)
 
 
-**‎מגל **
+**‎מגל**
 
 
 ###### Machberet Menachem, Letter Mem 7:2
@@ -75716,7 +75716,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/8:1)
 
 
-**‎מגן **
+**‎מגן**
 
 
 ###### Machberet Menachem, Letter Mem 8:2
@@ -75732,7 +75732,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/9:1)
 
 
-**‎מגר **
+**‎מגר**
 
 
 ###### Machberet Menachem, Letter Mem 9:2
@@ -75748,7 +75748,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/10:1)
 
 
-**‎מד **
+**‎מד**
 
 
 ###### Machberet Menachem, Letter Mem 10:2
@@ -75780,7 +75780,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/11:1)
 
 
-**‎מדוע **
+**‎מדוע**
 
 
 ###### Machberet Menachem, Letter Mem 11:2
@@ -75796,7 +75796,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/12:1)
 
 
-**‎מה **
+**‎מה**
 
 
 ###### Machberet Menachem, Letter Mem 12:2
@@ -75812,7 +75812,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/13:1)
 
 
-**‎מהל **
+**‎מהל**
 
 
 ###### Machberet Menachem, Letter Mem 13:2
@@ -75828,7 +75828,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/14:1)
 
 
-**‎מהר **
+**‎מהר**
 
 
 ###### Machberet Menachem, Letter Mem 14:2
@@ -75860,7 +75860,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/15:1)
 
 
-**‎מום **
+**‎מום**
 
 
 ###### Machberet Menachem, Letter Mem 15:2
@@ -75876,7 +75876,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/16:1)
 
 
-**‎מזוזה **
+**‎מזוזה**
 
 
 ###### Machberet Menachem, Letter Mem 16:2
@@ -75892,7 +75892,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/17:1)
 
 
-**‎מח **
+**‎מח**
 
 
 ###### Machberet Menachem, Letter Mem 17:2
@@ -75932,7 +75932,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/18:1)
 
 
-**‎מחץ **
+**‎מחץ**
 
 
 ###### Machberet Menachem, Letter Mem 18:2
@@ -75948,7 +75948,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/19:1)
 
 
-**‎מחק **
+**‎מחק**
 
 
 ###### Machberet Menachem, Letter Mem 19:2
@@ -75964,7 +75964,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/20:1)
 
 
-**‎מחר **
+**‎מחר**
 
 
 ###### Machberet Menachem, Letter Mem 20:2
@@ -75988,7 +75988,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/21:1)
 
 
-**‎מט **
+**‎מט**
 
 
 ###### Machberet Menachem, Letter Mem 21:2
@@ -76044,7 +76044,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/22:1)
 
 
-**‎מטר **
+**‎מטר**
 
 
 ###### Machberet Menachem, Letter Mem 22:2
@@ -76060,7 +76060,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/23:1)
 
 
-**‎מך **
+**‎מך**
 
 
 ###### Machberet Menachem, Letter Mem 23:2
@@ -76076,7 +76076,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/24:1)
 
 
-**‎מכר **
+**‎מכר**
 
 
 ###### Machberet Menachem, Letter Mem 24:2
@@ -76084,7 +76084,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/24:2](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/24:2)
 
 
-‎מתחלק לשני מחלקות: האחד, **ממכר**בית (ויקרא כה, לג), כי המוכר אל **הממכר** לא ישיב (יחזקאל ז, יג), כי **נמכרנו** אני ועמי (אסתר ז, ד), וכי **תמכרו ממכר** לעמיתך (ויקרא כה, יד), **והתמכרתם** שם לאיביך (דברים כח, סח), **תמכר** עמך בלא הון (תהלים מד, יג), כמשמעו.
+‎מתחלק לשני מחלקות: האחד, **ממכר** בית (ויקרא כה, לג), כי המוכר אל **הממכר** לא ישיב (יחזקאל ז, יג), כי **נמכרנו** אני ועמי (אסתר ז, ד), וכי **תמכרו ממכר** לעמיתך (ויקרא כה, יד), **והתמכרתם** שם לאיביך (דברים כח, סח), **תמכר** עמך בלא הון (תהלים מד, יג), כמשמעו.
 
 
 ###### Machberet Menachem, Letter Mem 24:3
@@ -76100,7 +76100,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/25:1)
 
 
-**‎מל **
+**‎מל**
 
 
 ###### Machberet Menachem, Letter Mem 25:2
@@ -76172,7 +76172,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/26:1)
 
 
-**‎מלאך **
+**‎מלאך**
 
 
 ###### Machberet Menachem, Letter Mem 26:2
@@ -76196,7 +76196,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/27:1)
 
 
-**‎מלח **
+**‎מלח**
 
 
 ###### Machberet Menachem, Letter Mem 27:2
@@ -76228,7 +76228,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/28:1)
 
 
-**‎מלט **
+**‎מלט**
 
 
 ###### Machberet Menachem, Letter Mem 28:2
@@ -76244,7 +76244,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/29:1)
 
 
-**‎מלך **
+**‎מלך**
 
 
 ###### Machberet Menachem, Letter Mem 29:2
@@ -76276,7 +76276,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/30:1)
 
 
-**‎מלק **
+**‎מלק**
 
 
 ###### Machberet Menachem, Letter Mem 30:2
@@ -76292,7 +76292,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/31:1)
 
 
-**‎מ **
+**‎מ**
 
 
 ###### Machberet Menachem, Letter Mem 31:2
@@ -76332,7 +76332,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/32:1)
 
 
-**‎למה **
+**‎למה**
 
 
 ###### Machberet Menachem, Letter Mem 32:2
@@ -76348,7 +76348,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/33:1)
 
 
-**‎מן **
+**‎מן**
 
 
 ###### Machberet Menachem, Letter Mem 33:2
@@ -76412,7 +76412,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/34:1)
 
 
-**‎מנך **
+**‎מנך**
 
 
 ###### Machberet Menachem, Letter Mem 34:2
@@ -76428,7 +76428,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/35:1)
 
 
-**‎מנע **
+**‎מנע**
 
 
 ###### Machberet Menachem, Letter Mem 35:2
@@ -76444,7 +76444,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/36:1)
 
 
-**‎מס **
+**‎מס**
 
 
 ###### Machberet Menachem, Letter Mem 36:2
@@ -76468,7 +76468,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/37:1)
 
 
-**‎מסך **
+**‎מסך**
 
 
 ###### Machberet Menachem, Letter Mem 37:2
@@ -76484,7 +76484,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/38:1)
 
 
-**‎מסר **
+**‎מסר**
 
 
 ###### Machberet Menachem, Letter Mem 38:2
@@ -76500,7 +76500,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/39:1)
 
 
-**‎מע **
+**‎מע**
 
 
 ###### Machberet Menachem, Letter Mem 39:2
@@ -76516,7 +76516,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/40:1)
 
 
-**‎מעד **
+**‎מעד**
 
 
 ###### Machberet Menachem, Letter Mem 40:2
@@ -76532,7 +76532,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/41:1)
 
 
-**‎מעט **
+**‎מעט**
 
 
 ###### Machberet Menachem, Letter Mem 41:2
@@ -76548,7 +76548,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/42:1)
 
 
-**‎מעך **
+**‎מעך**
 
 
 ###### Machberet Menachem, Letter Mem 42:2
@@ -76564,7 +76564,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/43:1)
 
 
-**‎מעל **
+**‎מעל**
 
 
 ###### Machberet Menachem, Letter Mem 43:2
@@ -76580,7 +76580,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/44:1)
 
 
-**‎מופת **
+**‎מופת**
 
 
 ###### Machberet Menachem, Letter Mem 44:2
@@ -76596,7 +76596,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/45:1)
 
 
-**‎מץ **
+**‎מץ**
 
 
 ###### Machberet Menachem, Letter Mem 45:2
@@ -76636,7 +76636,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/46:1)
 
 
-**‎מצח **
+**‎מצח**
 
 
 ###### Machberet Menachem, Letter Mem 46:2
@@ -76652,7 +76652,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/47:1)
 
 
-**‎מק **
+**‎מק**
 
 
 ###### Machberet Menachem, Letter Mem 47:2
@@ -76668,7 +76668,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/48:1)
 
 
-**‎מקל **
+**‎מקל**
 
 
 ###### Machberet Menachem, Letter Mem 48:2
@@ -76684,7 +76684,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/49:1)
 
 
-**‎מר **
+**‎מר**
 
 
 ###### Machberet Menachem, Letter Mem 49:2
@@ -76756,7 +76756,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/50:1)
 
 
-**‎מרג **
+**‎מרג**
 
 
 ###### Machberet Menachem, Letter Mem 50:2
@@ -76772,7 +76772,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/51:1)
 
 
-**‎מרד **
+**‎מרד**
 
 
 ###### Machberet Menachem, Letter Mem 51:2
@@ -76788,7 +76788,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/52:1)
 
 
-**‎מרח **
+**‎מרח**
 
 
 ###### Machberet Menachem, Letter Mem 52:2
@@ -76804,7 +76804,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/53:1)
 
 
-**‎מרט **
+**‎מרט**
 
 
 ###### Machberet Menachem, Letter Mem 53:2
@@ -76820,7 +76820,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/54:1)
 
 
-**‎מרץ **
+**‎מרץ**
 
 
 ###### Machberet Menachem, Letter Mem 54:2
@@ -76836,7 +76836,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/55:1)
 
 
-**‎מרק **
+**‎מרק**
 
 
 ###### Machberet Menachem, Letter Mem 55:2
@@ -76860,7 +76860,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/56:1)
 
 
-**‎מש **
+**‎מש**
 
 
 ###### Machberet Menachem, Letter Mem 56:2
@@ -76884,7 +76884,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/57:1)
 
 
-**‎משח **
+**‎משח**
 
 
 ###### Machberet Menachem, Letter Mem 57:2
@@ -76900,7 +76900,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/58:1)
 
 
-**‎משי **
+**‎משי**
 
 
 ###### Machberet Menachem, Letter Mem 58:2
@@ -76916,7 +76916,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/59:1)
 
 
-**‎משך **
+**‎משך**
 
 
 ###### Machberet Menachem, Letter Mem 59:2
@@ -76932,7 +76932,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/60:1)
 
 
-**‎משל **
+**‎משל**
 
 
 ###### Machberet Menachem, Letter Mem 60:2
@@ -76956,7 +76956,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/61:1)
 
 
-**‎מת **
+**‎מת**
 
 
 ###### Machberet Menachem, Letter Mem 61:2
@@ -76980,7 +76980,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/62:1)
 
 
-**‎מתג **
+**‎מתג**
 
 
 ###### Machberet Menachem, Letter Mem 62:2
@@ -76996,7 +76996,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/63:1)
 
 
-**‎מתח **
+**‎מתח**
 
 
 ###### Machberet Menachem, Letter Mem 63:2
@@ -77012,7 +77012,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/64:1)
 
 
-**‎מתי **
+**‎מתי**
 
 
 ###### Machberet Menachem, Letter Mem 64:2
@@ -77028,7 +77028,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/65:1)
 
 
-**‎מתן **
+**‎מתן**
 
 
 ###### Machberet Menachem, Letter Mem 65:2
@@ -77044,7 +77044,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Mem/r/66:1)
 
 
-**‎מתק **
+**‎מתק**
 
 
 ###### Machberet Menachem, Letter Mem 66:2
@@ -77093,7 +77093,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/1:1)
 
 
-**‎נא **
+**‎נא**
 
 
 ###### Machberet Menachem, Letter Nun 1:2
@@ -77125,7 +77125,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/2:1)
 
 
-**‎נאד **
+**‎נאד**
 
 
 ###### Machberet Menachem, Letter Nun 2:2
@@ -77141,7 +77141,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/3:1)
 
 
-**‎נאם **
+**‎נאם**
 
 
 ###### Machberet Menachem, Letter Nun 3:2
@@ -77157,7 +77157,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/4:1)
 
 
-**‎נאף **
+**‎נאף**
 
 
 ###### Machberet Menachem, Letter Nun 4:2
@@ -77173,7 +77173,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/5:1)
 
 
-**‎נאץ **
+**‎נאץ**
 
 
 ###### Machberet Menachem, Letter Nun 5:2
@@ -77189,7 +77189,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/6:1)
 
 
-**‎נאק **
+**‎נאק**
 
 
 ###### Machberet Menachem, Letter Nun 6:2
@@ -77205,7 +77205,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/7:1)
 
 
-**‎נב **
+**‎נב**
 
 
 ###### Machberet Menachem, Letter Nun 7:2
@@ -77221,7 +77221,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/8:1)
 
 
-**‎נבח **
+**‎נבח**
 
 
 ###### Machberet Menachem, Letter Nun 8:2
@@ -77237,7 +77237,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/9:1)
 
 
-**‎נבל **
+**‎נבל**
 
 
 ###### Machberet Menachem, Letter Nun 9:2
@@ -77269,7 +77269,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/10:1)
 
 
-**‎נגב **
+**‎נגב**
 
 
 ###### Machberet Menachem, Letter Nun 10:2
@@ -77293,7 +77293,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/11:1)
 
 
-**‎נגד **
+**‎נגד**
 
 
 ###### Machberet Menachem, Letter Nun 11:2
@@ -77317,7 +77317,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/12:1)
 
 
-**‎נגן **
+**‎נגן**
 
 
 ###### Machberet Menachem, Letter Nun 12:2
@@ -77333,7 +77333,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/13:1)
 
 
-**‎נד **
+**‎נד**
 
 
 ###### Machberet Menachem, Letter Nun 13:2
@@ -77349,7 +77349,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/14:1)
 
 
-**‎נדבך **
+**‎נדבך**
 
 
 ###### Machberet Menachem, Letter Nun 14:2
@@ -77365,7 +77365,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/15:1)
 
 
-**‎נדן **
+**‎נדן**
 
 
 ###### Machberet Menachem, Letter Nun 15:2
@@ -77381,7 +77381,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/16:1)
 
 
-**‎נהג **
+**‎נהג**
 
 
 ###### Machberet Menachem, Letter Nun 16:2
@@ -77397,7 +77397,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/17:1)
 
 
-**‎נהל **
+**‎נהל**
 
 
 ###### Machberet Menachem, Letter Nun 17:2
@@ -77421,7 +77421,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/18:1)
 
 
-**‎נהק **
+**‎נהק**
 
 
 ###### Machberet Menachem, Letter Nun 18:2
@@ -77437,7 +77437,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/19:1)
 
 
-**‎נהר **
+**‎נהר**
 
 
 ###### Machberet Menachem, Letter Nun 19:2
@@ -77461,7 +77461,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/20:1)
 
 
-**‎נו **
+**‎נו**
 
 
 ###### Machberet Menachem, Letter Nun 20:2
@@ -77477,7 +77477,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/21:1)
 
 
-**‎נולי **
+**‎נולי**
 
 
 ###### Machberet Menachem, Letter Nun 21:2
@@ -77493,7 +77493,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/22:1)
 
 
-**‎נזם **
+**‎נזם**
 
 
 ###### Machberet Menachem, Letter Nun 22:2
@@ -77509,7 +77509,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/23:1)
 
 
-**‎נח **
+**‎נח**
 
 
 ###### Machberet Menachem, Letter Nun 23:2
@@ -77549,7 +77549,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/24:1)
 
 
-**‎נחל **
+**‎נחל**
 
 
 ###### Machberet Menachem, Letter Nun 24:2
@@ -77573,7 +77573,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/25:1)
 
 
-**‎נחם **
+**‎נחם**
 
 
 ###### Machberet Menachem, Letter Nun 25:2
@@ -77597,7 +77597,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/26:1)
 
 
-**‎נחר **
+**‎נחר**
 
 
 ###### Machberet Menachem, Letter Nun 26:2
@@ -77613,7 +77613,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/27:1)
 
 
-**‎נחש **
+**‎נחש**
 
 
 ###### Machberet Menachem, Letter Nun 27:2
@@ -77645,7 +77645,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/28:1)
 
 
-**‎נטף **
+**‎נטף**
 
 
 ###### Machberet Menachem, Letter Nun 28:2
@@ -77669,7 +77669,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/29:1)
 
 
-**‎ניב **
+**‎ניב**
 
 
 ###### Machberet Menachem, Letter Nun 29:2
@@ -77685,7 +77685,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/30:1)
 
 
-**‎נך **
+**‎נך**
 
 
 ###### Machberet Menachem, Letter Nun 30:2
@@ -77701,7 +77701,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/31:1)
 
 
-**‎נכאת **
+**‎נכאת**
 
 
 ###### Machberet Menachem, Letter Nun 31:2
@@ -77717,7 +77717,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/32:1)
 
 
-**‎נכד **
+**‎נכד**
 
 
 ###### Machberet Menachem, Letter Nun 32:2
@@ -77733,7 +77733,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/33:1)
 
 
-**‎נכח **
+**‎נכח**
 
 
 ###### Machberet Menachem, Letter Nun 33:2
@@ -77749,7 +77749,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/34:1)
 
 
-**‎נכס **
+**‎נכס**
 
 
 ###### Machberet Menachem, Letter Nun 34:2
@@ -77765,7 +77765,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/35:1)
 
 
-**‎נכר **
+**‎נכר**
 
 
 ###### Machberet Menachem, Letter Nun 35:2
@@ -77789,7 +77789,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/36:1)
 
 
-**‎נל **
+**‎נל**
 
 
 ###### Machberet Menachem, Letter Nun 36:2
@@ -77805,7 +77805,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/37:1)
 
 
-**‎נם **
+**‎נם**
 
 
 ###### Machberet Menachem, Letter Nun 37:2
@@ -77821,7 +77821,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/38:1)
 
 
-**‎נמל **
+**‎נמל**
 
 
 ###### Machberet Menachem, Letter Nun 38:2
@@ -77837,7 +77837,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/39:1)
 
 
-**‎נמר **
+**‎נמר**
 
 
 ###### Machberet Menachem, Letter Nun 39:2
@@ -77853,7 +77853,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/40:1)
 
 
-**‎נין **
+**‎נין**
 
 
 ###### Machberet Menachem, Letter Nun 40:2
@@ -77869,7 +77869,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/41:1)
 
 
-**‎נ **
+**‎נ**
 
 
 ###### Machberet Menachem, Letter Nun 41:2
@@ -77885,7 +77885,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/42:1)
 
 
-**‎נס **
+**‎נס**
 
 
 ###### Machberet Menachem, Letter Nun 42:2
@@ -77917,7 +77917,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/43:1)
 
 
-**‎נע **
+**‎נע**
 
 
 ###### Machberet Menachem, Letter Nun 43:2
@@ -77941,7 +77941,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/44:1)
 
 
-**‎נעל **
+**‎נעל**
 
 
 ###### Machberet Menachem, Letter Nun 44:2
@@ -77965,7 +77965,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/45:1)
 
 
-**‎נעם **
+**‎נעם**
 
 
 ###### Machberet Menachem, Letter Nun 45:2
@@ -77981,7 +77981,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/46:1)
 
 
-**‎נער **
+**‎נער**
 
 
 ###### Machberet Menachem, Letter Nun 46:2
@@ -78005,7 +78005,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/47:1)
 
 
-**‎נף **
+**‎נף**
 
 
 ###### Machberet Menachem, Letter Nun 47:2
@@ -78037,7 +78037,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/48:1)
 
 
-**‎נפך **
+**‎נפך**
 
 
 ###### Machberet Menachem, Letter Nun 48:2
@@ -78053,7 +78053,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/49:1)
 
 
-**‎נפש **
+**‎נפש**
 
 
 ###### Machberet Menachem, Letter Nun 49:2
@@ -78077,7 +78077,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/50:1)
 
 
-**‎נץ **
+**‎נץ**
 
 
 ###### Machberet Menachem, Letter Nun 50:2
@@ -78093,7 +78093,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/51:1)
 
 
-**‎נצח **
+**‎נצח**
 
 
 ###### Machberet Menachem, Letter Nun 51:2
@@ -78133,7 +78133,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/52:1)
 
 
-**‎נצר **
+**‎נצר**
 
 
 ###### Machberet Menachem, Letter Nun 52:2
@@ -78149,7 +78149,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/53:1)
 
 
-**‎נק **
+**‎נק**
 
 
 ###### Machberet Menachem, Letter Nun 53:2
@@ -78173,7 +78173,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/54:1)
 
 
-**‎נקד **
+**‎נקד**
 
 
 ###### Machberet Menachem, Letter Nun 54:2
@@ -78189,7 +78189,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/55:1)
 
 
-**‎נר **
+**‎נר**
 
 
 ###### Machberet Menachem, Letter Nun 55:2
@@ -78221,7 +78221,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/56:1)
 
 
-**‎נרד **
+**‎נרד**
 
 
 ###### Machberet Menachem, Letter Nun 56:2
@@ -78237,7 +78237,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/57:1)
 
 
-**‎נשכה **
+**‎נשכה**
 
 
 ###### Machberet Menachem, Letter Nun 57:2
@@ -78253,7 +78253,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/58:1)
 
 
-**‎נשם **
+**‎נשם**
 
 
 ###### Machberet Menachem, Letter Nun 58:2
@@ -78269,7 +78269,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/59:1)
 
 
-**‎נשר **
+**‎נשר**
 
 
 ###### Machberet Menachem, Letter Nun 59:2
@@ -78285,7 +78285,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/60:1)
 
 
-**‎נתב **
+**‎נתב**
 
 
 ###### Machberet Menachem, Letter Nun 60:2
@@ -78301,7 +78301,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/61:1)
 
 
-**‎נתח **
+**‎נתח**
 
 
 ###### Machberet Menachem, Letter Nun 61:2
@@ -78317,7 +78317,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Nun/r/62:1)
 
 
-**‎נתר **
+**‎נתר**
 
 
 ###### Machberet Menachem, Letter Nun 62:2
@@ -78366,7 +78366,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/1:1)
 
 
-**‎סא **
+**‎סא**
 
 
 ###### Machberet Menachem, Letter Samekh 1:2
@@ -78382,7 +78382,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/2:1)
 
 
-**‎סב **
+**‎סב**
 
 
 ###### Machberet Menachem, Letter Samekh 2:2
@@ -78398,7 +78398,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/3:1)
 
 
-**‎סבא **
+**‎סבא**
 
 
 ###### Machberet Menachem, Letter Samekh 3:2
@@ -78414,7 +78414,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/4:1)
 
 
-**‎סבך **
+**‎סבך**
 
 
 ###### Machberet Menachem, Letter Samekh 4:2
@@ -78430,7 +78430,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/5:1)
 
 
-**‎סבל **
+**‎סבל**
 
 
 ###### Machberet Menachem, Letter Samekh 5:2
@@ -78446,7 +78446,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/6:1)
 
 
-**‎סג **
+**‎סג**
 
 
 ###### Machberet Menachem, Letter Samekh 6:2
@@ -78470,7 +78470,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/7:1)
 
 
-**‎סגד **
+**‎סגד**
 
 
 ###### Machberet Menachem, Letter Samekh 7:2
@@ -78486,7 +78486,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/8:1)
 
 
-**‎סגל **
+**‎סגל**
 
 
 ###### Machberet Menachem, Letter Samekh 8:2
@@ -78502,7 +78502,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/9:1)
 
 
-**‎סגן **
+**‎סגן**
 
 
 ###### Machberet Menachem, Letter Samekh 9:2
@@ -78518,7 +78518,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/10:1)
 
 
-**‎סגר **
+**‎סגר**
 
 
 ###### Machberet Menachem, Letter Samekh 10:2
@@ -78534,7 +78534,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/11:1)
 
 
-**‎סד **
+**‎סד**
 
 
 ###### Machberet Menachem, Letter Samekh 11:2
@@ -78558,7 +78558,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/12:1)
 
 
-**‎סדן **
+**‎סדן**
 
 
 ###### Machberet Menachem, Letter Samekh 12:2
@@ -78574,7 +78574,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/13:1)
 
 
-**‎סדר **
+**‎סדר**
 
 
 ###### Machberet Menachem, Letter Samekh 13:2
@@ -78590,7 +78590,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/14:1)
 
 
-**‎סהר **
+**‎סהר**
 
 
 ###### Machberet Menachem, Letter Samekh 14:2
@@ -78614,7 +78614,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/15:1)
 
 
-**‎סח **
+**‎סח**
 
 
 ###### Machberet Menachem, Letter Samekh 15:2
@@ -78630,7 +78630,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/16:1)
 
 
-**‎סחב **
+**‎סחב**
 
 
 ###### Machberet Menachem, Letter Samekh 16:2
@@ -78646,7 +78646,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/17:1)
 
 
-**‎סחף **
+**‎סחף**
 
 
 ###### Machberet Menachem, Letter Samekh 17:2
@@ -78662,7 +78662,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/18:1)
 
 
-**‎סחר **
+**‎סחר**
 
 
 ###### Machberet Menachem, Letter Samekh 18:2
@@ -78686,7 +78686,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/19:1)
 
 
-**‎סחישׁ **
+**‎סחישׁ**
 
 
 ###### Machberet Menachem, Letter Samekh 19:2
@@ -78702,7 +78702,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/20:1)
 
 
-**‎סך **
+**‎סך**
 
 
 ###### Machberet Menachem, Letter Samekh 20:2
@@ -78742,7 +78742,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/21:1)
 
 
-**‎סכל **
+**‎סכל**
 
 
 ###### Machberet Menachem, Letter Samekh 21:2
@@ -78758,7 +78758,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/22:1)
 
 
-**‎סכן **
+**‎סכן**
 
 
 ###### Machberet Menachem, Letter Samekh 22:2
@@ -78790,7 +78790,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/23:1)
 
 
-**‎סכר **
+**‎סכר**
 
 
 ###### Machberet Menachem, Letter Samekh 23:2
@@ -78806,7 +78806,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/24:1)
 
 
-**‎סכת **
+**‎סכת**
 
 
 ###### Machberet Menachem, Letter Samekh 24:2
@@ -78822,7 +78822,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/25:1)
 
 
-**‎סל **
+**‎סל**
 
 
 ###### Machberet Menachem, Letter Samekh 25:2
@@ -78886,7 +78886,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/26:1)
 
 
-**‎סלד **
+**‎סלד**
 
 
 ###### Machberet Menachem, Letter Samekh 26:2
@@ -78902,7 +78902,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/27:1)
 
 
-**‎סלח **
+**‎סלח**
 
 
 ###### Machberet Menachem, Letter Samekh 27:2
@@ -78918,7 +78918,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/28:1)
 
 
-**‎סלם **
+**‎סלם**
 
 
 ###### Machberet Menachem, Letter Samekh 28:2
@@ -78934,7 +78934,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/29:1)
 
 
-**‎סלע **
+**‎סלע**
 
 
 ###### Machberet Menachem, Letter Samekh 29:2
@@ -78958,7 +78958,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/30:1)
 
 
-**‎סלף **
+**‎סלף**
 
 
 ###### Machberet Menachem, Letter Samekh 30:2
@@ -78974,7 +78974,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/31:1)
 
 
-**‎סלק **
+**‎סלק**
 
 
 ###### Machberet Menachem, Letter Samekh 31:2
@@ -78990,7 +78990,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/32:1)
 
 
-**‎סלת **
+**‎סלת**
 
 
 ###### Machberet Menachem, Letter Samekh 32:2
@@ -79006,7 +79006,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/33:1)
 
 
-**‎סם **
+**‎סם**
 
 
 ###### Machberet Menachem, Letter Samekh 33:2
@@ -79022,7 +79022,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/34:1)
 
 
-**‎סמדר **
+**‎סמדר**
 
 
 ###### Machberet Menachem, Letter Samekh 34:2
@@ -79038,7 +79038,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/35:1)
 
 
-**‎סמך **
+**‎סמך**
 
 
 ###### Machberet Menachem, Letter Samekh 35:2
@@ -79054,7 +79054,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/36:1)
 
 
-**‎סמל **
+**‎סמל**
 
 
 ###### Machberet Menachem, Letter Samekh 36:2
@@ -79070,7 +79070,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/37:1)
 
 
-**‎סמפוניא **
+**‎סמפוניא**
 
 
 ###### Machberet Menachem, Letter Samekh 37:2
@@ -79086,7 +79086,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/38:1)
 
 
-**‎סמר **
+**‎סמר**
 
 
 ###### Machberet Menachem, Letter Samekh 38:2
@@ -79110,7 +79110,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/39:1)
 
 
-**‎סנסן **
+**‎סנסן**
 
 
 ###### Machberet Menachem, Letter Samekh 39:2
@@ -79126,7 +79126,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/40:1)
 
 
-**‎סנורים **
+**‎סנורים**
 
 
 ###### Machberet Menachem, Letter Samekh 40:2
@@ -79142,7 +79142,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/41:1)
 
 
-**‎סנפיר **
+**‎סנפיר**
 
 
 ###### Machberet Menachem, Letter Samekh 41:2
@@ -79158,7 +79158,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/42:1)
 
 
-**‎סס **
+**‎סס**
 
 
 ###### Machberet Menachem, Letter Samekh 42:2
@@ -79190,7 +79190,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/43:1)
 
 
-**‎ס **
+**‎ס**
 
 
 ###### Machberet Menachem, Letter Samekh 43:2
@@ -79214,7 +79214,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/44:1)
 
 
-**‎סע **
+**‎סע**
 
 
 ###### Machberet Menachem, Letter Samekh 44:2
@@ -79230,7 +79230,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/45:1)
 
 
-**‎סעד **
+**‎סעד**
 
 
 ###### Machberet Menachem, Letter Samekh 45:2
@@ -79246,7 +79246,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/46:1)
 
 
-**‎סעף **
+**‎סעף**
 
 
 ###### Machberet Menachem, Letter Samekh 46:2
@@ -79270,7 +79270,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/47:1)
 
 
-**‎סער **
+**‎סער**
 
 
 ###### Machberet Menachem, Letter Samekh 47:2
@@ -79286,7 +79286,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/48:1)
 
 
-**‎סף **
+**‎סף**
 
 
 ###### Machberet Menachem, Letter Samekh 48:2
@@ -79358,7 +79358,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/49:1)
 
 
-**‎ספד **
+**‎ספד**
 
 
 ###### Machberet Menachem, Letter Samekh 49:2
@@ -79374,7 +79374,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/50:1)
 
 
-**‎ספח **
+**‎ספח**
 
 
 ###### Machberet Menachem, Letter Samekh 50:2
@@ -79406,7 +79406,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/51:1)
 
 
-**‎ספל **
+**‎ספל**
 
 
 ###### Machberet Menachem, Letter Samekh 51:2
@@ -79422,7 +79422,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/52:1)
 
 
-**‎ספן **
+**‎ספן**
 
 
 ###### Machberet Menachem, Letter Samekh 52:2
@@ -79446,7 +79446,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/53:1)
 
 
-**‎ספק **
+**‎ספק**
 
 
 ###### Machberet Menachem, Letter Samekh 53:2
@@ -79470,7 +79470,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/54:1)
 
 
-**‎ספר **
+**‎ספר**
 
 
 ###### Machberet Menachem, Letter Samekh 54:2
@@ -79510,7 +79510,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/55:1)
 
 
-**‎סק **
+**‎סק**
 
 
 ###### Machberet Menachem, Letter Samekh 55:2
@@ -79526,7 +79526,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/56:1)
 
 
-**‎סקל **
+**‎סקל**
 
 
 ###### Machberet Menachem, Letter Samekh 56:2
@@ -79550,7 +79550,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/57:1)
 
 
-**‎סר **
+**‎סר**
 
 
 ###### Machberet Menachem, Letter Samekh 57:2
@@ -79614,7 +79614,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/58:1)
 
 
-**‎סרב **
+**‎סרב**
 
 
 ###### Machberet Menachem, Letter Samekh 58:2
@@ -79630,7 +79630,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/59:1)
 
 
-**‎סרבל **
+**‎סרבל**
 
 
 ###### Machberet Menachem, Letter Samekh 59:2
@@ -79646,7 +79646,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/60:1)
 
 
-**‎סרח **
+**‎סרח**
 
 
 ###### Machberet Menachem, Letter Samekh 60:2
@@ -79662,7 +79662,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/61:1)
 
 
-**‎סריס **
+**‎סריס**
 
 
 ###### Machberet Menachem, Letter Samekh 61:2
@@ -79678,7 +79678,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/62:1)
 
 
-**‎סרן **
+**‎סרן**
 
 
 ###### Machberet Menachem, Letter Samekh 62:2
@@ -79694,7 +79694,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/63:1)
 
 
-**‎סרעף **
+**‎סרעף**
 
 
 ###### Machberet Menachem, Letter Samekh 63:2
@@ -79710,7 +79710,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/64:1)
 
 
-**‎סרפד **
+**‎סרפד**
 
 
 ###### Machberet Menachem, Letter Samekh 64:2
@@ -79726,7 +79726,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/65:1)
 
 
-**‎סת **
+**‎סת**
 
 
 ###### Machberet Menachem, Letter Samekh 65:2
@@ -79742,7 +79742,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/66:1)
 
 
-**‎סתו **
+**‎סתו**
 
 
 ###### Machberet Menachem, Letter Samekh 66:2
@@ -79758,7 +79758,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/67:1)
 
 
-**‎סתם **
+**‎סתם**
 
 
 ###### Machberet Menachem, Letter Samekh 67:2
@@ -79774,7 +79774,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Samekh/r/68:1)
 
 
-**‎סתר **
+**‎סתר**
 
 
 ###### Machberet Menachem, Letter Samekh 68:2
@@ -79831,7 +79831,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/1:1)
 
 
-**‎עב **
+**‎עב**
 
 
 ###### Machberet Menachem, Letter Ayin 1:2
@@ -79863,7 +79863,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/2:1)
 
 
-**‎עבד **
+**‎עבד**
 
 
 ###### Machberet Menachem, Letter Ayin 2:2
@@ -79879,7 +79879,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/3:1)
 
 
-**‎עבט **
+**‎עבט**
 
 
 ###### Machberet Menachem, Letter Ayin 3:2
@@ -79903,7 +79903,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/4:1)
 
 
-**‎עבר **
+**‎עבר**
 
 
 ###### Machberet Menachem, Letter Ayin 4:2
@@ -79951,7 +79951,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/5:1)
 
 
-**‎עבשׁ **
+**‎עבשׁ**
 
 
 ###### Machberet Menachem, Letter Ayin 5:2
@@ -79967,7 +79967,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/6:1)
 
 
-**‎עבת **
+**‎עבת**
 
 
 ###### Machberet Menachem, Letter Ayin 6:2
@@ -79991,7 +79991,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/7:1)
 
 
-**‎עג **
+**‎עג**
 
 
 ###### Machberet Menachem, Letter Ayin 7:2
@@ -80023,7 +80023,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/8:1)
 
 
-**‎עגב **
+**‎עגב**
 
 
 ###### Machberet Menachem, Letter Ayin 8:2
@@ -80047,7 +80047,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/9:1)
 
 
-**‎עגל **
+**‎עגל**
 
 
 ###### Machberet Menachem, Letter Ayin 9:2
@@ -80095,7 +80095,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/10:1)
 
 
-**‎עגם **
+**‎עגם**
 
 
 ###### Machberet Menachem, Letter Ayin 10:2
@@ -80111,7 +80111,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/11:1)
 
 
-**‎עד **
+**‎עד**
 
 
 ###### Machberet Menachem, Letter Ayin 11:2
@@ -80207,7 +80207,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/12:1)
 
 
-**‎עדן **
+**‎עדן**
 
 
 ###### Machberet Menachem, Letter Ayin 12:2
@@ -80231,7 +80231,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/13:1)
 
 
-**‎עדף **
+**‎עדף**
 
 
 ###### Machberet Menachem, Letter Ayin 13:2
@@ -80247,7 +80247,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/14:1)
 
 
-**‎עדר **
+**‎עדר**
 
 
 ###### Machberet Menachem, Letter Ayin 14:2
@@ -80279,7 +80279,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/15:1)
 
 
-**‎עדש **
+**‎עדש**
 
 
 ###### Machberet Menachem, Letter Ayin 15:2
@@ -80295,7 +80295,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/16:1)
 
 
-**‎עו **
+**‎עו**
 
 
 ###### Machberet Menachem, Letter Ayin 16:2
@@ -80311,7 +80311,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/17:1)
 
 
-**‎עור **
+**‎עור**
 
 
 ###### Machberet Menachem, Letter Ayin 17:2
@@ -80327,7 +80327,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/18:1)
 
 
-**‎עות **
+**‎עות**
 
 
 ###### Machberet Menachem, Letter Ayin 18:2
@@ -80343,7 +80343,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/19:1)
 
 
-**‎עז **
+**‎עז**
 
 
 ###### Machberet Menachem, Letter Ayin 19:2
@@ -80375,7 +80375,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/20:1)
 
 
-**‎עזב **
+**‎עזב**
 
 
 ###### Machberet Menachem, Letter Ayin 20:2
@@ -80399,7 +80399,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/21:1)
 
 
-**‎עזק **
+**‎עזק**
 
 
 ###### Machberet Menachem, Letter Ayin 21:2
@@ -80415,7 +80415,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/22:1)
 
 
-**‎עזר **
+**‎עזר**
 
 
 ###### Machberet Menachem, Letter Ayin 22:2
@@ -80439,7 +80439,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/23:1)
 
 
-**‎עט **
+**‎עט**
 
 
 ###### Machberet Menachem, Letter Ayin 23:2
@@ -80487,7 +80487,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/24:1)
 
 
-**‎עטן **
+**‎עטן**
 
 
 ###### Machberet Menachem, Letter Ayin 24:2
@@ -80503,7 +80503,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/25:1)
 
 
-**‎עטף **
+**‎עטף**
 
 
 ###### Machberet Menachem, Letter Ayin 25:2
@@ -80527,7 +80527,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/26:1)
 
 
-**‎עטר **
+**‎עטר**
 
 
 ###### Machberet Menachem, Letter Ayin 26:2
@@ -80543,7 +80543,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/27:1)
 
 
-**‎עטש **
+**‎עטש**
 
 
 ###### Machberet Menachem, Letter Ayin 27:2
@@ -80559,7 +80559,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/28:1)
 
 
-**‎עכס **
+**‎עכס**
 
 
 ###### Machberet Menachem, Letter Ayin 28:2
@@ -80575,7 +80575,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/29:1)
 
 
-**‎עכר **
+**‎עכר**
 
 
 ###### Machberet Menachem, Letter Ayin 29:2
@@ -80591,7 +80591,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/30:1)
 
 
-**‎על **
+**‎על**
 
 
 ###### Machberet Menachem, Letter Ayin 30:2
@@ -80679,7 +80679,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/31:1)
 
 
-**‎עלג **
+**‎עלג**
 
 
 ###### Machberet Menachem, Letter Ayin 31:2
@@ -80695,7 +80695,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/32:1)
 
 
-**‎עלז **
+**‎עלז**
 
 
 ###### Machberet Menachem, Letter Ayin 32:2
@@ -80711,7 +80711,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/33:1)
 
 
-**‎עלט **
+**‎עלט**
 
 
 ###### Machberet Menachem, Letter Ayin 33:2
@@ -80727,7 +80727,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/34:1)
 
 
-**‎עלם **
+**‎עלם**
 
 
 ###### Machberet Menachem, Letter Ayin 34:2
@@ -80767,7 +80767,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/35:1)
 
 
-**‎עלס **
+**‎עלס**
 
 
 ###### Machberet Menachem, Letter Ayin 35:2
@@ -80783,7 +80783,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/36:1)
 
 
-**‎עלף **
+**‎עלף**
 
 
 ###### Machberet Menachem, Letter Ayin 36:2
@@ -80799,7 +80799,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/37:1)
 
 
-**‎עלץ **
+**‎עלץ**
 
 
 ###### Machberet Menachem, Letter Ayin 37:2
@@ -80815,7 +80815,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/38:1)
 
 
-**‎עלק **
+**‎עלק**
 
 
 ###### Machberet Menachem, Letter Ayin 38:2
@@ -80831,7 +80831,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/39:1)
 
 
-**‎עם **
+**‎עם**
 
 
 ###### Machberet Menachem, Letter Ayin 39:2
@@ -80879,7 +80879,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/40:1)
 
 
-**‎עמד **
+**‎עמד**
 
 
 ###### Machberet Menachem, Letter Ayin 40:2
@@ -80927,7 +80927,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/41:1)
 
 
-**‎עמל **
+**‎עמל**
 
 
 ###### Machberet Menachem, Letter Ayin 41:2
@@ -80951,7 +80951,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/42:1)
 
 
-**‎עמס **
+**‎עמס**
 
 
 ###### Machberet Menachem, Letter Ayin 42:2
@@ -80967,7 +80967,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/43:1)
 
 
-**‎עמק **
+**‎עמק**
 
 
 ###### Machberet Menachem, Letter Ayin 43:2
@@ -80983,7 +80983,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/44:1)
 
 
-**‎עמר **
+**‎עמר**
 
 
 ###### Machberet Menachem, Letter Ayin 44:2
@@ -81015,7 +81015,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/45:1)
 
 
-**‎עמת **
+**‎עמת**
 
 
 ###### Machberet Menachem, Letter Ayin 45:2
@@ -81031,7 +81031,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/46:1)
 
 
-**‎ען **
+**‎ען**
 
 
 ###### Machberet Menachem, Letter Ayin 46:2
@@ -81135,7 +81135,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/47:1)
 
 
-**‎ענב **
+**‎ענב**
 
 
 ###### Machberet Menachem, Letter Ayin 47:2
@@ -81151,7 +81151,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/48:1)
 
 
-**‎ענג **
+**‎ענג**
 
 
 ###### Machberet Menachem, Letter Ayin 48:2
@@ -81167,7 +81167,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/49:1)
 
 
-**‎ענד **
+**‎ענד**
 
 
 ###### Machberet Menachem, Letter Ayin 49:2
@@ -81183,7 +81183,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/50:1)
 
 
-**‎ענף **
+**‎ענף**
 
 
 ###### Machberet Menachem, Letter Ayin 50:2
@@ -81199,7 +81199,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/51:1)
 
 
-**‎ענק **
+**‎ענק**
 
 
 ###### Machberet Menachem, Letter Ayin 51:2
@@ -81231,7 +81231,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/52:1)
 
 
-**‎ענש **
+**‎ענש**
 
 
 ###### Machberet Menachem, Letter Ayin 52:2
@@ -81247,7 +81247,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/53:1)
 
 
-**‎עס **
+**‎עס**
 
 
 ###### Machberet Menachem, Letter Ayin 53:2
@@ -81263,7 +81263,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/54:1)
 
 
-**‎ע **
+**‎ע**
 
 
 ###### Machberet Menachem, Letter Ayin 54:2
@@ -81279,7 +81279,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/55:1)
 
 
-**‎עף **
+**‎עף**
 
 
 ###### Machberet Menachem, Letter Ayin 55:2
@@ -81335,7 +81335,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/56:1)
 
 
-**‎עפל **
+**‎עפל**
 
 
 ###### Machberet Menachem, Letter Ayin 56:2
@@ -81359,7 +81359,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/57:1)
 
 
-**‎עפר **
+**‎עפר**
 
 
 ###### Machberet Menachem, Letter Ayin 57:2
@@ -81391,7 +81391,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/58:1)
 
 
-**‎עץ **
+**‎עץ**
 
 
 ###### Machberet Menachem, Letter Ayin 58:2
@@ -81431,7 +81431,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/59:1)
 
 
-**‎עצב **
+**‎עצב**
 
 
 ###### Machberet Menachem, Letter Ayin 59:2
@@ -81463,7 +81463,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/60:1)
 
 
-**‎עצל **
+**‎עצל**
 
 
 ###### Machberet Menachem, Letter Ayin 60:2
@@ -81479,7 +81479,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/61:1)
 
 
-**‎עצם **
+**‎עצם**
 
 
 ###### Machberet Menachem, Letter Ayin 61:2
@@ -81519,7 +81519,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/62:1)
 
 
-**‎עצר **
+**‎עצר**
 
 
 ###### Machberet Menachem, Letter Ayin 62:2
@@ -81535,7 +81535,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/63:1)
 
 
-**‎עק **
+**‎עק**
 
 
 ###### Machberet Menachem, Letter Ayin 63:2
@@ -81559,7 +81559,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/64:1)
 
 
-**‎עקב **
+**‎עקב**
 
 
 ###### Machberet Menachem, Letter Ayin 64:2
@@ -81591,7 +81591,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/65:1)
 
 
-**‎עקד **
+**‎עקד**
 
 
 ###### Machberet Menachem, Letter Ayin 65:2
@@ -81607,7 +81607,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/66:1)
 
 
-**‎עקל **
+**‎עקל**
 
 
 ###### Machberet Menachem, Letter Ayin 66:2
@@ -81623,7 +81623,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/67:1)
 
 
-**‎עקר **
+**‎עקר**
 
 
 ###### Machberet Menachem, Letter Ayin 67:2
@@ -81655,7 +81655,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/68:1)
 
 
-**‎עקש **
+**‎עקש**
 
 
 ###### Machberet Menachem, Letter Ayin 68:2
@@ -81671,7 +81671,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/69:1)
 
 
-**‎ער **
+**‎ער**
 
 
 ###### Machberet Menachem, Letter Ayin 69:2
@@ -81743,7 +81743,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/70:1)
 
 
-**‎ערב **
+**‎ערב**
 
 
 ###### Machberet Menachem, Letter Ayin 70:2
@@ -81839,7 +81839,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/71:1)
 
 
-**‎ערג **
+**‎ערג**
 
 
 ###### Machberet Menachem, Letter Ayin 71:2
@@ -81855,7 +81855,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/72:1)
 
 
-**‎ערד **
+**‎ערד**
 
 
 ###### Machberet Menachem, Letter Ayin 72:2
@@ -81871,7 +81871,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/73:1)
 
 
-**‎ערך **
+**‎ערך**
 
 
 ###### Machberet Menachem, Letter Ayin 73:2
@@ -81895,7 +81895,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/74:1)
 
 
-**‎ערל **
+**‎ערל**
 
 
 ###### Machberet Menachem, Letter Ayin 74:2
@@ -81911,7 +81911,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/75:1)
 
 
-**‎,ערם **
+**‎,ערם**
 
 
 ###### Machberet Menachem, Letter Ayin 75:2
@@ -81943,7 +81943,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/76:1)
 
 
-**‎ערמון **
+**‎ערמון**
 
 
 ###### Machberet Menachem, Letter Ayin 76:2
@@ -81959,7 +81959,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/77:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/77:1)
 
 
-**‎ערס **
+**‎ערס**
 
 
 ###### Machberet Menachem, Letter Ayin 77:2
@@ -81983,7 +81983,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/78:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/78:1)
 
 
-**‎ערף **
+**‎ערף**
 
 
 ###### Machberet Menachem, Letter Ayin 78:2
@@ -82007,7 +82007,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/79:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/79:1)
 
 
-**‎ערפל **
+**‎ערפל**
 
 
 ###### Machberet Menachem, Letter Ayin 79:2
@@ -82023,7 +82023,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/80:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/80:1)
 
 
-**‎ערץ **
+**‎ערץ**
 
 
 ###### Machberet Menachem, Letter Ayin 80:2
@@ -82047,7 +82047,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/81:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/81:1)
 
 
-**‎ערק **
+**‎ערק**
 
 
 ###### Machberet Menachem, Letter Ayin 81:2
@@ -82063,7 +82063,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/82:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/82:1)
 
 
-**‎עשׁ **
+**‎עשׁ**
 
 
 ###### Machberet Menachem, Letter Ayin 82:2
@@ -82095,7 +82095,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/83:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/83:1)
 
 
-**‎עשן **
+**‎עשן**
 
 
 ###### Machberet Menachem, Letter Ayin 83:2
@@ -82119,7 +82119,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/84:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/84:1)
 
 
-**‎עשׁק **
+**‎עשׁק**
 
 
 ###### Machberet Menachem, Letter Ayin 84:2
@@ -82135,7 +82135,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/85:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/85:1)
 
 
-**‎עשׁר **
+**‎עשׁר**
 
 
 ###### Machberet Menachem, Letter Ayin 85:2
@@ -82151,7 +82151,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/86:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/86:1)
 
 
-**‎עשת **
+**‎עשת**
 
 
 ###### Machberet Menachem, Letter Ayin 86:2
@@ -82183,7 +82183,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/87:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/87:1)
 
 
-**‎עשתר **
+**‎עשתר**
 
 
 ###### Machberet Menachem, Letter Ayin 87:2
@@ -82199,7 +82199,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/88:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/88:1)
 
 
-**‎עשׂ **
+**‎עשׂ**
 
 
 ###### Machberet Menachem, Letter Ayin 88:2
@@ -82239,7 +82239,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/89:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/89:1)
 
 
-**‎עשב **
+**‎עשב**
 
 
 ###### Machberet Menachem, Letter Ayin 89:2
@@ -82255,7 +82255,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/90:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/90:1)
 
 
-**‎עשׂק **
+**‎עשׂק**
 
 
 ###### Machberet Menachem, Letter Ayin 90:2
@@ -82271,7 +82271,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/91:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/91:1)
 
 
-**‎עשׂר **
+**‎עשׂר**
 
 
 ###### Machberet Menachem, Letter Ayin 91:2
@@ -82287,7 +82287,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/92:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/92:1)
 
 
-**‎עת **
+**‎עת**
 
 
 ###### Machberet Menachem, Letter Ayin 92:2
@@ -82303,7 +82303,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/93:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/93:1)
 
 
-**‎עתד **
+**‎עתד**
 
 
 ###### Machberet Menachem, Letter Ayin 93:2
@@ -82327,7 +82327,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/94:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/94:1)
 
 
-**‎עתק **
+**‎עתק**
 
 
 ###### Machberet Menachem, Letter Ayin 94:2
@@ -82351,7 +82351,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/95:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Ayin/r/95:1)
 
 
-**‎עתר **
+**‎עתר**
 
 
 ###### Machberet Menachem, Letter Ayin 95:2
@@ -82408,7 +82408,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/1:1)
 
 
-**‎פא **
+**‎פא**
 
 
 ###### Machberet Menachem, Letter Peh 1:2
@@ -82424,7 +82424,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/2:1)
 
 
-**‎פאר **
+**‎פאר**
 
 
 ###### Machberet Menachem, Letter Peh 2:2
@@ -82448,7 +82448,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/3:1)
 
 
-**‎פג **
+**‎פג**
 
 
 ###### Machberet Menachem, Letter Peh 3:2
@@ -82472,7 +82472,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/4:1)
 
 
-**‎פגל **
+**‎פגל**
 
 
 ###### Machberet Menachem, Letter Peh 4:2
@@ -82488,7 +82488,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/5:1)
 
 
-**‎פגע **
+**‎פגע**
 
 
 ###### Machberet Menachem, Letter Peh 5:2
@@ -82512,7 +82512,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/6:1)
 
 
-**‎פגר **
+**‎פגר**
 
 
 ###### Machberet Menachem, Letter Peh 6:2
@@ -82536,7 +82536,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/7:1)
 
 
-**‎פגש **
+**‎פגש**
 
 
 ###### Machberet Menachem, Letter Peh 7:2
@@ -82552,7 +82552,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/8:1)
 
 
-**‎פד **
+**‎פד**
 
 
 ###### Machberet Menachem, Letter Peh 8:2
@@ -82568,7 +82568,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/9:1)
 
 
-**‎פדע **
+**‎פדע**
 
 
 ###### Machberet Menachem, Letter Peh 9:2
@@ -82584,7 +82584,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/10:1)
 
 
-**‎פדר **
+**‎פדר**
 
 
 ###### Machberet Menachem, Letter Peh 10:2
@@ -82600,7 +82600,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/11:1)
 
 
-**‎פז **
+**‎פז**
 
 
 ###### Machberet Menachem, Letter Peh 11:2
@@ -82624,7 +82624,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/12:1)
 
 
-**‎פזר **
+**‎פזר**
 
 
 ###### Machberet Menachem, Letter Peh 12:2
@@ -82640,7 +82640,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/13:1)
 
 
-**‎פח **
+**‎פח**
 
 
 ###### Machberet Menachem, Letter Peh 13:2
@@ -82680,7 +82680,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/14:1)
 
 
-**‎פחד **
+**‎פחד**
 
 
 ###### Machberet Menachem, Letter Peh 14:2
@@ -82704,7 +82704,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/15:1)
 
 
-**‎פחז **
+**‎פחז**
 
 
 ###### Machberet Menachem, Letter Peh 15:2
@@ -82720,7 +82720,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/16:1)
 
 
-**‎פחם **
+**‎פחם**
 
 
 ###### Machberet Menachem, Letter Peh 16:2
@@ -82736,7 +82736,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/17:1)
 
 
-**‎פחר **
+**‎פחר**
 
 
 ###### Machberet Menachem, Letter Peh 17:2
@@ -82752,7 +82752,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/18:1)
 
 
-**‎פחת **
+**‎פחת**
 
 
 ###### Machberet Menachem, Letter Peh 18:2
@@ -82768,7 +82768,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/19:1)
 
 
-**‎פטד **
+**‎פטד**
 
 
 ###### Machberet Menachem, Letter Peh 19:2
@@ -82784,7 +82784,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/20:1)
 
 
-**‎פטר **
+**‎פטר**
 
 
 ###### Machberet Menachem, Letter Peh 20:2
@@ -82800,7 +82800,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/21:1)
 
 
-**‎פטש **
+**‎פטש**
 
 
 ###### Machberet Menachem, Letter Peh 21:2
@@ -82816,7 +82816,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/22:1)
 
 
-**‎פך **
+**‎פך**
 
 
 ###### Machberet Menachem, Letter Peh 22:2
@@ -82848,7 +82848,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/23:1)
 
 
-**‎פל **
+**‎פל**
 
 
 ###### Machberet Menachem, Letter Peh 23:2
@@ -82904,7 +82904,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/24:1)
 
 
-**‎פלג **
+**‎פלג**
 
 
 ###### Machberet Menachem, Letter Peh 24:2
@@ -82928,7 +82928,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/25:1)
 
 
-**‎פלגש **
+**‎פלגש**
 
 
 ###### Machberet Menachem, Letter Peh 25:2
@@ -82944,7 +82944,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/26:1)
 
 
-**‎פלד **
+**‎פלד**
 
 
 ###### Machberet Menachem, Letter Peh 26:2
@@ -82960,7 +82960,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/27:1)
 
 
-**‎פלח **
+**‎פלח**
 
 
 ###### Machberet Menachem, Letter Peh 27:2
@@ -82984,7 +82984,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/28:1)
 
 
-**‎פלט **
+**‎פלט**
 
 
 ###### Machberet Menachem, Letter Peh 28:2
@@ -83000,7 +83000,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/29:1)
 
 
-**‎פלך **
+**‎פלך**
 
 
 ###### Machberet Menachem, Letter Peh 29:2
@@ -83024,7 +83024,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/30:1)
 
 
-**‎פלן **
+**‎פלן**
 
 
 ###### Machberet Menachem, Letter Peh 30:2
@@ -83040,7 +83040,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/31:1)
 
 
-**‎פלס **
+**‎פלס**
 
 
 ###### Machberet Menachem, Letter Peh 31:2
@@ -83056,7 +83056,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/32:1)
 
 
-**‎פלץ **
+**‎פלץ**
 
 
 ###### Machberet Menachem, Letter Peh 32:2
@@ -83072,7 +83072,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/33:1)
 
 
-**‎פלש **
+**‎פלש**
 
 
 ###### Machberet Menachem, Letter Peh 33:2
@@ -83088,7 +83088,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/34:1)
 
 
-**‎פם **
+**‎פם**
 
 
 ###### Machberet Menachem, Letter Peh 34:2
@@ -83104,7 +83104,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/35:1)
 
 
-**‎פן **
+**‎פן**
 
 
 ###### Machberet Menachem, Letter Peh 35:2
@@ -83200,7 +83200,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/36:1)
 
 
-**‎פנג **
+**‎פנג**
 
 
 ###### Machberet Menachem, Letter Peh 36:2
@@ -83216,7 +83216,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/37:1)
 
 
-**‎פנין **
+**‎פנין**
 
 
 ###### Machberet Menachem, Letter Peh 37:2
@@ -83232,7 +83232,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/38:1)
 
 
-**‎פנם **
+**‎פנם**
 
 
 ###### Machberet Menachem, Letter Peh 38:2
@@ -83248,7 +83248,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/39:1)
 
 
-**‎פנק **
+**‎פנק**
 
 
 ###### Machberet Menachem, Letter Peh 39:2
@@ -83264,7 +83264,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/40:1)
 
 
-**‎פס **
+**‎פס**
 
 
 ###### Machberet Menachem, Letter Peh 40:2
@@ -83288,7 +83288,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/41:1)
 
 
-**‎פסג **
+**‎פסג**
 
 
 ###### Machberet Menachem, Letter Peh 41:2
@@ -83304,7 +83304,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/42:1)
 
 
-**‎פסח **
+**‎פסח**
 
 
 ###### Machberet Menachem, Letter Peh 42:2
@@ -83328,7 +83328,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/43:1)
 
 
-**‎פסל **
+**‎פסל**
 
 
 ###### Machberet Menachem, Letter Peh 43:2
@@ -83344,7 +83344,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/44:1)
 
 
-**‎פע **
+**‎פע**
 
 
 ###### Machberet Menachem, Letter Peh 44:2
@@ -83360,7 +83360,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/45:1)
 
 
-**‎פעל **
+**‎פעל**
 
 
 ###### Machberet Menachem, Letter Peh 45:2
@@ -83376,7 +83376,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/46:1)
 
 
-**‎פעם **
+**‎פעם**
 
 
 ###### Machberet Menachem, Letter Peh 46:2
@@ -83416,7 +83416,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/47:1)
 
 
-**‎פעמון **
+**‎פעמון**
 
 
 ###### Machberet Menachem, Letter Peh 47:2
@@ -83432,7 +83432,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/48:1)
 
 
-**‎פער **
+**‎פער**
 
 
 ###### Machberet Menachem, Letter Peh 48:2
@@ -83448,7 +83448,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/49:1)
 
 
-**‎פ **
+**‎פ**
 
 
 ###### Machberet Menachem, Letter Peh 49:2
@@ -83480,7 +83480,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/50:1)
 
 
-**‎פץ **
+**‎פץ**
 
 
 ###### Machberet Menachem, Letter Peh 50:2
@@ -83520,7 +83520,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/51:1)
 
 
-**‎פצח **
+**‎פצח**
 
 
 ###### Machberet Menachem, Letter Peh 51:2
@@ -83536,7 +83536,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/52:1)
 
 
-**‎פצל **
+**‎פצל**
 
 
 ###### Machberet Menachem, Letter Peh 52:2
@@ -83552,7 +83552,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/53:1)
 
 
-**‎פצם **
+**‎פצם**
 
 
 ###### Machberet Menachem, Letter Peh 53:2
@@ -83568,7 +83568,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/54:1)
 
 
-**‎פצע **
+**‎פצע**
 
 
 ###### Machberet Menachem, Letter Peh 54:2
@@ -83584,7 +83584,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/55:1)
 
 
-**‎פצר **
+**‎פצר**
 
 
 ###### Machberet Menachem, Letter Peh 55:2
@@ -83608,7 +83608,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/56:1)
 
 
-**‎פק **
+**‎פק**
 
 
 ###### Machberet Menachem, Letter Peh 56:2
@@ -83632,7 +83632,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/57:1)
 
 
-**‎פקד **
+**‎פקד**
 
 
 ###### Machberet Menachem, Letter Peh 57:2
@@ -83672,7 +83672,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/58:1)
 
 
-**‎פקח **
+**‎פקח**
 
 
 ###### Machberet Menachem, Letter Peh 58:2
@@ -83696,7 +83696,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/59:1)
 
 
-**‎פקע **
+**‎פקע**
 
 
 ###### Machberet Menachem, Letter Peh 59:2
@@ -83712,7 +83712,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/60:1)
 
 
-**‎פר **
+**‎פר**
 
 
 ###### Machberet Menachem, Letter Peh 60:2
@@ -83784,7 +83784,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/61:1)
 
 
-**‎פרד **
+**‎פרד**
 
 
 ###### Machberet Menachem, Letter Peh 61:2
@@ -83816,7 +83816,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/62:1)
 
 
-**‎פרדס **
+**‎פרדס**
 
 
 ###### Machberet Menachem, Letter Peh 62:2
@@ -83832,7 +83832,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/63:1)
 
 
-**‎פרז **
+**‎פרז**
 
 
 ###### Machberet Menachem, Letter Peh 63:2
@@ -83848,7 +83848,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/64:1)
 
 
-**‎פרזל **
+**‎פרזל**
 
 
 ###### Machberet Menachem, Letter Peh 64:2
@@ -83864,7 +83864,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/65:1)
 
 
-**‎פרח **
+**‎פרח**
 
 
 ###### Machberet Menachem, Letter Peh 65:2
@@ -83880,7 +83880,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/66:1)
 
 
-**‎פרט **
+**‎פרט**
 
 
 ###### Machberet Menachem, Letter Peh 66:2
@@ -83896,7 +83896,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/67:1)
 
 
-**‎פרך **
+**‎פרך**
 
 
 ###### Machberet Menachem, Letter Peh 67:2
@@ -83912,7 +83912,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/68:1)
 
 
-**‎פרם **
+**‎פרם**
 
 
 ###### Machberet Menachem, Letter Peh 68:2
@@ -83928,7 +83928,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/69:1)
 
 
-**‎פרס **
+**‎פרס**
 
 
 ###### Machberet Menachem, Letter Peh 69:2
@@ -83952,7 +83952,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/70:1)
 
 
-**‎פרע **
+**‎פרע**
 
 
 ###### Machberet Menachem, Letter Peh 70:2
@@ -83976,7 +83976,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/71:1)
 
 
-**‎פרעש **
+**‎פרעש**
 
 
 ###### Machberet Menachem, Letter Peh 71:2
@@ -83992,7 +83992,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/72:1)
 
 
-**‎פרץ **
+**‎פרץ**
 
 
 ###### Machberet Menachem, Letter Peh 72:2
@@ -84016,7 +84016,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/73:1)
 
 
-**‎פרק **
+**‎פרק**
 
 
 ###### Machberet Menachem, Letter Peh 73:2
@@ -84048,7 +84048,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/74:1)
 
 
-**‎פרש **
+**‎פרש**
 
 
 ###### Machberet Menachem, Letter Peh 74:2
@@ -84080,7 +84080,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/75:1)
 
 
-**‎פרשׂ **
+**‎פרשׂ**
 
 
 ###### Machberet Menachem, Letter Peh 75:2
@@ -84104,7 +84104,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/76:1)
 
 
-**‎פרשגן **
+**‎פרשגן**
 
 
 ###### Machberet Menachem, Letter Peh 76:2
@@ -84120,7 +84120,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/77:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/77:1)
 
 
-**‎פרשז **
+**‎פרשז**
 
 
 ###### Machberet Menachem, Letter Peh 77:2
@@ -84136,7 +84136,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/78:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/78:1)
 
 
-**‎פרתם **
+**‎פרתם**
 
 
 ###### Machberet Menachem, Letter Peh 78:2
@@ -84152,7 +84152,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/79:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/79:1)
 
 
-**‎פש **
+**‎פש**
 
 
 ###### Machberet Menachem, Letter Peh 79:2
@@ -84168,7 +84168,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/80:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/80:1)
 
 
-**‎פשׂ **
+**‎פשׂ**
 
 
 ###### Machberet Menachem, Letter Peh 80:2
@@ -84184,7 +84184,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/81:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/81:1)
 
 
-**‎פשח **
+**‎פשח**
 
 
 ###### Machberet Menachem, Letter Peh 81:2
@@ -84200,7 +84200,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/82:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/82:1)
 
 
-**‎פשט **
+**‎פשט**
 
 
 ###### Machberet Menachem, Letter Peh 82:2
@@ -84224,7 +84224,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/83:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/83:1)
 
 
-**‎פשע **
+**‎פשע**
 
 
 ###### Machberet Menachem, Letter Peh 83:2
@@ -84248,7 +84248,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/84:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/84:1)
 
 
-**‎פשׂע **
+**‎פשׂע**
 
 
 ###### Machberet Menachem, Letter Peh 84:2
@@ -84264,7 +84264,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/85:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/85:1)
 
 
-**‎פשׂק **
+**‎פשׂק**
 
 
 ###### Machberet Menachem, Letter Peh 85:2
@@ -84280,7 +84280,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/86:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/86:1)
 
 
-**‎פשר **
+**‎פשר**
 
 
 ###### Machberet Menachem, Letter Peh 86:2
@@ -84296,7 +84296,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/87:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/87:1)
 
 
-**‎פת **
+**‎פת**
 
 
 ###### Machberet Menachem, Letter Peh 87:2
@@ -84328,7 +84328,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/88:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/88:1)
 
 
-**‎פתאם **
+**‎פתאם**
 
 
 ###### Machberet Menachem, Letter Peh 88:2
@@ -84344,7 +84344,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/89:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/89:1)
 
 
-**‎פתגל **
+**‎פתגל**
 
 
 ###### Machberet Menachem, Letter Peh 89:2
@@ -84360,7 +84360,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/90:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/90:1)
 
 
-**‎פתגם **
+**‎פתגם**
 
 
 ###### Machberet Menachem, Letter Peh 90:2
@@ -84376,7 +84376,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/91:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/91:1)
 
 
-**‎פתח **
+**‎פתח**
 
 
 ###### Machberet Menachem, Letter Peh 91:2
@@ -84408,7 +84408,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/92:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/92:1)
 
 
-**‎פתל **
+**‎פתל**
 
 
 ###### Machberet Menachem, Letter Peh 92:2
@@ -84424,7 +84424,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/93:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/93:1)
 
 
-**‎פתן **
+**‎פתן**
 
 
 ###### Machberet Menachem, Letter Peh 93:2
@@ -84440,7 +84440,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/94:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/94:1)
 
 
-**‎פתע **
+**‎פתע**
 
 
 ###### Machberet Menachem, Letter Peh 94:2
@@ -84456,7 +84456,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/95:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/95:1)
 
 
-**‎פתר **
+**‎פתר**
 
 
 ###### Machberet Menachem, Letter Peh 95:2
@@ -84472,7 +84472,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/96:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Peh/r/96:1)
 
 
-**‎פתשגן **
+**‎פתשגן**
 
 
 ###### Machberet Menachem, Letter Peh 96:2
@@ -84521,7 +84521,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/1:1)
 
 
-**‎צא **
+**‎צא**
 
 
 ###### Machberet Menachem, Letter Tzadi 1:2
@@ -84545,7 +84545,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/2:1)
 
 
-**‎צאל **
+**‎צאל**
 
 
 ###### Machberet Menachem, Letter Tzadi 2:2
@@ -84561,7 +84561,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/3:1)
 
 
-**‎צאן **
+**‎צאן**
 
 
 ###### Machberet Menachem, Letter Tzadi 3:2
@@ -84577,7 +84577,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/4:1)
 
 
-**‎צב **
+**‎צב**
 
 
 ###### Machberet Menachem, Letter Tzadi 4:2
@@ -84633,7 +84633,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/5:1)
 
 
-**‎צבא **
+**‎צבא**
 
 
 ###### Machberet Menachem, Letter Tzadi 5:2
@@ -84657,7 +84657,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/6:1)
 
 
-**‎צבט **
+**‎צבט**
 
 
 ###### Machberet Menachem, Letter Tzadi 6:2
@@ -84673,7 +84673,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/7:1)
 
 
-**‎צבע **
+**‎צבע**
 
 
 ###### Machberet Menachem, Letter Tzadi 7:2
@@ -84689,7 +84689,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/8:1)
 
 
-**‎צבר **
+**‎צבר**
 
 
 ###### Machberet Menachem, Letter Tzadi 8:2
@@ -84705,7 +84705,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/9:1)
 
 
-**‎צג **
+**‎צג**
 
 
 ###### Machberet Menachem, Letter Tzadi 9:2
@@ -84721,7 +84721,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/10:1)
 
 
-**‎צד **
+**‎צד**
 
 
 ###### Machberet Menachem, Letter Tzadi 10:2
@@ -84777,7 +84777,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/11:1)
 
 
-**‎צדק **
+**‎צדק**
 
 
 ###### Machberet Menachem, Letter Tzadi 11:2
@@ -84793,7 +84793,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/12:1)
 
 
-**‎צהב **
+**‎צהב**
 
 
 ###### Machberet Menachem, Letter Tzadi 12:2
@@ -84809,7 +84809,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/13:1)
 
 
-**‎צהל **
+**‎צהל**
 
 
 ###### Machberet Menachem, Letter Tzadi 13:2
@@ -84833,7 +84833,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/14:1)
 
 
-**‎צהר **
+**‎צהר**
 
 
 ###### Machberet Menachem, Letter Tzadi 14:2
@@ -84857,7 +84857,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/15:1)
 
 
-**‎צו **
+**‎צו**
 
 
 ###### Machberet Menachem, Letter Tzadi 15:2
@@ -84873,7 +84873,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/16:1)
 
 
-**‎צואר **
+**‎צואר**
 
 
 ###### Machberet Menachem, Letter Tzadi 16:2
@@ -84889,7 +84889,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/17:1)
 
 
-**‎צח **
+**‎צח**
 
 
 ###### Machberet Menachem, Letter Tzadi 17:2
@@ -84905,7 +84905,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/18:1)
 
 
-**‎צח **
+**‎צח**
 
 
 ###### Machberet Menachem, Letter Tzadi 18:2
@@ -84929,7 +84929,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/19:1)
 
 
-**‎צחן **
+**‎צחן**
 
 
 ###### Machberet Menachem, Letter Tzadi 19:2
@@ -84945,7 +84945,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/20:1)
 
 
-**‎צחק **
+**‎צחק**
 
 
 ###### Machberet Menachem, Letter Tzadi 20:2
@@ -84961,7 +84961,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/21:1)
 
 
-**‎צחר **
+**‎צחר**
 
 
 ###### Machberet Menachem, Letter Tzadi 21:2
@@ -84977,7 +84977,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/22:1)
 
 
-**‎צל **
+**‎צל**
 
 
 ###### Machberet Menachem, Letter Tzadi 22:2
@@ -85049,7 +85049,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/23:1)
 
 
-**‎צלח **
+**‎צלח**
 
 
 ###### Machberet Menachem, Letter Tzadi 23:2
@@ -85081,7 +85081,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/24:1)
 
 
-**‎צליל **
+**‎צליל**
 
 
 ###### Machberet Menachem, Letter Tzadi 24:2
@@ -85097,7 +85097,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/25:1)
 
 
-**‎צלם **
+**‎צלם**
 
 
 ###### Machberet Menachem, Letter Tzadi 25:2
@@ -85121,7 +85121,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/26:1)
 
 
-**‎צלמות **
+**‎צלמות**
 
 
 ###### Machberet Menachem, Letter Tzadi 26:2
@@ -85137,7 +85137,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/27:1)
 
 
-**‎צלע **
+**‎צלע**
 
 
 ###### Machberet Menachem, Letter Tzadi 27:2
@@ -85161,7 +85161,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/28:1)
 
 
-**‎צם **
+**‎צם**
 
 
 ###### Machberet Menachem, Letter Tzadi 28:2
@@ -85177,7 +85177,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/29:1)
 
 
-**‎צמא **
+**‎צמא**
 
 
 ###### Machberet Menachem, Letter Tzadi 29:2
@@ -85193,7 +85193,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/30:1)
 
 
-**‎צמד **
+**‎צמד**
 
 
 ###### Machberet Menachem, Letter Tzadi 30:2
@@ -85217,7 +85217,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/31:1)
 
 
-**‎צמח **
+**‎צמח**
 
 
 ###### Machberet Menachem, Letter Tzadi 31:2
@@ -85233,7 +85233,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/32:1)
 
 
-**‎צמק **
+**‎צמק**
 
 
 ###### Machberet Menachem, Letter Tzadi 32:2
@@ -85249,7 +85249,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/33:1)
 
 
-**‎צמר **
+**‎צמר**
 
 
 ###### Machberet Menachem, Letter Tzadi 33:2
@@ -85273,7 +85273,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/34:1)
 
 
-**‎צמת **
+**‎צמת**
 
 
 ###### Machberet Menachem, Letter Tzadi 34:2
@@ -85297,7 +85297,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/35:1)
 
 
-**‎צן **
+**‎צן**
 
 
 ###### Machberet Menachem, Letter Tzadi 35:2
@@ -85345,7 +85345,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/36:1)
 
 
-**‎צנח **
+**‎צנח**
 
 
 ###### Machberet Menachem, Letter Tzadi 36:2
@@ -85361,7 +85361,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/37:1)
 
 
-**‎צנם **
+**‎צנם**
 
 
 ###### Machberet Menachem, Letter Tzadi 37:2
@@ -85377,7 +85377,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/38:1)
 
 
-**‎צנע **
+**‎צנע**
 
 
 ###### Machberet Menachem, Letter Tzadi 38:2
@@ -85393,7 +85393,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/39:1)
 
 
-**‎צנף **
+**‎צנף**
 
 
 ###### Machberet Menachem, Letter Tzadi 39:2
@@ -85409,7 +85409,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/40:1)
 
 
-**‎צנק **
+**‎צנק**
 
 
 ###### Machberet Menachem, Letter Tzadi 40:2
@@ -85425,7 +85425,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/41:1)
 
 
-**‎צנר **
+**‎צנר**
 
 
 ###### Machberet Menachem, Letter Tzadi 41:2
@@ -85441,7 +85441,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/42:1)
 
 
-**‎צנתר **
+**‎צנתר**
 
 
 ###### Machberet Menachem, Letter Tzadi 42:2
@@ -85457,7 +85457,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/43:1)
 
 
-**‎צע **
+**‎צע**
 
 
 ###### Machberet Menachem, Letter Tzadi 43:2
@@ -85481,7 +85481,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/44:1)
 
 
-**‎צעד **
+**‎צעד**
 
 
 ###### Machberet Menachem, Letter Tzadi 44:2
@@ -85497,7 +85497,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/45:1)
 
 
-**‎צעף **
+**‎צעף**
 
 
 ###### Machberet Menachem, Letter Tzadi 45:2
@@ -85513,7 +85513,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/46:1)
 
 
-**‎צעק **
+**‎צעק**
 
 
 ###### Machberet Menachem, Letter Tzadi 46:2
@@ -85537,7 +85537,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/47:1)
 
 
-**‎צער **
+**‎צער**
 
 
 ###### Machberet Menachem, Letter Tzadi 47:2
@@ -85553,7 +85553,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/48:1)
 
 
-**‎צף **
+**‎צף**
 
 
 ###### Machberet Menachem, Letter Tzadi 48:2
@@ -85609,7 +85609,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/49:1)
 
 
-**‎צפד **
+**‎צפד**
 
 
 ###### Machberet Menachem, Letter Tzadi 49:2
@@ -85625,7 +85625,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/50:1)
 
 
-**‎צפח **
+**‎צפח**
 
 
 ###### Machberet Menachem, Letter Tzadi 50:2
@@ -85649,7 +85649,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/51:1)
 
 
-**‎צפן **
+**‎צפן**
 
 
 ###### Machberet Menachem, Letter Tzadi 51:2
@@ -85673,7 +85673,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/52:1)
 
 
-**‎צפע **
+**‎צפע**
 
 
 ###### Machberet Menachem, Letter Tzadi 52:2
@@ -85697,7 +85697,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/53:1)
 
 
-**‎צפר **
+**‎צפר**
 
 
 ###### Machberet Menachem, Letter Tzadi 53:2
@@ -85729,7 +85729,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/54:1)
 
 
-**‎צפרן **
+**‎צפרן**
 
 
 ###### Machberet Menachem, Letter Tzadi 54:2
@@ -85745,7 +85745,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/55:1)
 
 
-**‎צ **
+**‎צ**
 
 
 ###### Machberet Menachem, Letter Tzadi 55:2
@@ -85809,7 +85809,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/56:1)
 
 
-**‎צק **
+**‎צק**
 
 
 ###### Machberet Menachem, Letter Tzadi 56:2
@@ -85841,7 +85841,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/57:1)
 
 
-**‎צקל **
+**‎צקל**
 
 
 ###### Machberet Menachem, Letter Tzadi 57:2
@@ -85857,7 +85857,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/58:1)
 
 
-**‎צר **
+**‎צר**
 
 
 ###### Machberet Menachem, Letter Tzadi 58:2
@@ -85945,7 +85945,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/59:1)
 
 
-**‎צרב **
+**‎צרב**
 
 
 ###### Machberet Menachem, Letter Tzadi 59:2
@@ -85961,7 +85961,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/60:1)
 
 
-**‎צרח **
+**‎צרח**
 
 
 ###### Machberet Menachem, Letter Tzadi 60:2
@@ -85985,7 +85985,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/61:1)
 
 
-**‎צרך **
+**‎צרך**
 
 
 ###### Machberet Menachem, Letter Tzadi 61:2
@@ -86001,7 +86001,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/62:1)
 
 
-**‎צרע **
+**‎צרע**
 
 
 ###### Machberet Menachem, Letter Tzadi 62:2
@@ -86025,7 +86025,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/63:1)
 
 
-**‎צרף **
+**‎צרף**
 
 
 ###### Machberet Menachem, Letter Tzadi 63:2
@@ -86041,7 +86041,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tzadi/r/64:1)
 
 
-**‎צת **
+**‎צת**
 
 
 ###### Machberet Menachem, Letter Tzadi 64:2
@@ -86090,7 +86090,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/1:1)
 
 
-**‎קב **
+**‎קב**
 
 
 ###### Machberet Menachem, Letter Kof 1:2
@@ -86146,7 +86146,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/2:1)
 
 
-**‎קבל **
+**‎קבל**
 
 
 ###### Machberet Menachem, Letter Kof 2:2
@@ -86178,7 +86178,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/3:1)
 
 
-**‎קבע **
+**‎קבע**
 
 
 ###### Machberet Menachem, Letter Kof 3:2
@@ -86194,7 +86194,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/4:1)
 
 
-**‎קבץ **
+**‎קבץ**
 
 
 ###### Machberet Menachem, Letter Kof 4:2
@@ -86210,7 +86210,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/5:1)
 
 
-**‎קבר **
+**‎קבר**
 
 
 ###### Machberet Menachem, Letter Kof 5:2
@@ -86226,7 +86226,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/6:1)
 
 
-**‎קד **
+**‎קד**
 
 
 ###### Machberet Menachem, Letter Kof 6:2
@@ -86258,7 +86258,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/7:1)
 
 
-**‎קדח **
+**‎קדח**
 
 
 ###### Machberet Menachem, Letter Kof 7:2
@@ -86274,7 +86274,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/8:1)
 
 
-**‎קדם **
+**‎קדם**
 
 
 ###### Machberet Menachem, Letter Kof 8:2
@@ -86298,7 +86298,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/9:1)
 
 
-**‎קדר **
+**‎קדר**
 
 
 ###### Machberet Menachem, Letter Kof 9:2
@@ -86314,7 +86314,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/10:1)
 
 
-**‎קדש **
+**‎קדש**
 
 
 ###### Machberet Menachem, Letter Kof 10:2
@@ -86346,7 +86346,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/11:1)
 
 
-**‎קה **
+**‎קה**
 
 
 ###### Machberet Menachem, Letter Kof 11:2
@@ -86362,7 +86362,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/12:1)
 
 
-**‎קהל **
+**‎קהל**
 
 
 ###### Machberet Menachem, Letter Kof 12:2
@@ -86378,7 +86378,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/13:1)
 
 
-**‎קו **
+**‎קו**
 
 
 ###### Machberet Menachem, Letter Kof 13:2
@@ -86410,7 +86410,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/14:1)
 
 
-**‎קח **
+**‎קח**
 
 
 ###### Machberet Menachem, Letter Kof 14:2
@@ -86442,7 +86442,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/15:1)
 
 
-**‎קט **
+**‎קט**
 
 
 ###### Machberet Menachem, Letter Kof 15:2
@@ -86474,7 +86474,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/16:1)
 
 
-**‎קטב **
+**‎קטב**
 
 
 ###### Machberet Menachem, Letter Kof 16:2
@@ -86490,7 +86490,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/17:1)
 
 
-**‎קטל **
+**‎קטל**
 
 
 ###### Machberet Menachem, Letter Kof 17:2
@@ -86506,7 +86506,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/18:1)
 
 
-**‎קטן **
+**‎קטן**
 
 
 ###### Machberet Menachem, Letter Kof 18:2
@@ -86522,7 +86522,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/19:1)
 
 
-**‎קטף **
+**‎קטף**
 
 
 ###### Machberet Menachem, Letter Kof 19:2
@@ -86538,7 +86538,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/20:1)
 
 
-**‎קטר **
+**‎קטר**
 
 
 ###### Machberet Menachem, Letter Kof 20:2
@@ -86562,7 +86562,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/21:1)
 
 
-**‎קל **
+**‎קל**
 
 
 ###### Machberet Menachem, Letter Kof 21:2
@@ -86618,7 +86618,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/22:1)
 
 
-**‎קלח **
+**‎קלח**
 
 
 ###### Machberet Menachem, Letter Kof 22:2
@@ -86634,7 +86634,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/23:1)
 
 
-**‎קלט **
+**‎קלט**
 
 
 ###### Machberet Menachem, Letter Kof 23:2
@@ -86650,7 +86650,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/24:1)
 
 
-**‎קלס **
+**‎קלס**
 
 
 ###### Machberet Menachem, Letter Kof 24:2
@@ -86666,7 +86666,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/25:1)
 
 
-**‎קלע **
+**‎קלע**
 
 
 ###### Machberet Menachem, Letter Kof 25:2
@@ -86698,7 +86698,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/26:1)
 
 
-**‎קלש **
+**‎קלש**
 
 
 ###### Machberet Menachem, Letter Kof 26:2
@@ -86714,7 +86714,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/27:1)
 
 
-**‎קם **
+**‎קם**
 
 
 ###### Machberet Menachem, Letter Kof 27:2
@@ -86738,7 +86738,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/28:1)
 
 
-**‎קמח **
+**‎קמח**
 
 
 ###### Machberet Menachem, Letter Kof 28:2
@@ -86754,7 +86754,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/29:1)
 
 
-**‎קמט **
+**‎קמט**
 
 
 ###### Machberet Menachem, Letter Kof 29:2
@@ -86770,7 +86770,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/30:1)
 
 
-**‎קמל **
+**‎קמל**
 
 
 ###### Machberet Menachem, Letter Kof 30:2
@@ -86786,7 +86786,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/31:1)
 
 
-**‎קמץ **
+**‎קמץ**
 
 
 ###### Machberet Menachem, Letter Kof 31:2
@@ -86802,7 +86802,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/32:1)
 
 
-**‎קמש **
+**‎קמש**
 
 
 ###### Machberet Menachem, Letter Kof 32:2
@@ -86818,7 +86818,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/33:1)
 
 
-**‎קן **
+**‎קן**
 
 
 ###### Machberet Menachem, Letter Kof 33:2
@@ -86890,7 +86890,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/34:1)
 
 
-**‎קנא **
+**‎קנא**
 
 
 ###### Machberet Menachem, Letter Kof 34:2
@@ -86898,7 +86898,7 @@ These are the endings of their words:
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/34:2](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/34:2)
 
 
-hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה, יד), כי מנחה **קנאת** הוא (שם ה, טו), **יקנאהו** בזרים (דברים לב, טז), אל **קנוא** ונקם יי' (נחום א, ב), אל **קנא** (שמות כ, ה).
+(hal2)ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה, יד), כי מנחה **קנאת** הוא (שם ה, טו), **יקנאהו** בזרים (דברים לב, טז), אל **קנוא** ונקם יי' (נחום א, ב), אל **קנא** (שמות כ, ה).
 
 
 ###### Machberet Menachem, Letter Kof 35:1
@@ -86906,7 +86906,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/35:1)
 
 
-**‎קנמן **
+**‎קנמן**
 
 
 ###### Machberet Menachem, Letter Kof 35:2
@@ -86922,7 +86922,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/36:1)
 
 
-**‎קנץ **
+**‎קנץ**
 
 
 ###### Machberet Menachem, Letter Kof 36:2
@@ -86938,7 +86938,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/37:1)
 
 
-**‎קס **
+**‎קס**
 
 
 ###### Machberet Menachem, Letter Kof 37:2
@@ -86954,7 +86954,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/38:1)
 
 
-**‎קסם **
+**‎קסם**
 
 
 ###### Machberet Menachem, Letter Kof 38:2
@@ -86970,7 +86970,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/39:1)
 
 
-**‎קסת **
+**‎קסת**
 
 
 ###### Machberet Menachem, Letter Kof 39:2
@@ -86986,7 +86986,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/40:1)
 
 
-**‎קע **
+**‎קע**
 
 
 ###### Machberet Menachem, Letter Kof 40:2
@@ -87010,7 +87010,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/41:1)
 
 
-**‎קער **
+**‎קער**
 
 
 ###### Machberet Menachem, Letter Kof 41:2
@@ -87026,7 +87026,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/42:1)
 
 
-**‎קף **
+**‎קף**
 
 
 ###### Machberet Menachem, Letter Kof 42:2
@@ -87058,7 +87058,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/43:1)
 
 
-**‎קפא **
+**‎קפא**
 
 
 ###### Machberet Menachem, Letter Kof 43:2
@@ -87074,7 +87074,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/44:1)
 
 
-**‎קפד **
+**‎קפד**
 
 
 ###### Machberet Menachem, Letter Kof 44:2
@@ -87098,7 +87098,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/45:1)
 
 
-**‎קפץ **
+**‎קפץ**
 
 
 ###### Machberet Menachem, Letter Kof 45:2
@@ -87122,7 +87122,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/46:1)
 
 
-**‎קץ **
+**‎קץ**
 
 
 ###### Machberet Menachem, Letter Kof 46:2
@@ -87186,7 +87186,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/47:1)
 
 
-**‎קצב **
+**‎קצב**
 
 
 ###### Machberet Menachem, Letter Kof 47:2
@@ -87202,7 +87202,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/48:1)
 
 
-**‎קצח **
+**‎קצח**
 
 
 ###### Machberet Menachem, Letter Kof 48:2
@@ -87218,7 +87218,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/49:1)
 
 
-**‎קצן **
+**‎קצן**
 
 
 ###### Machberet Menachem, Letter Kof 49:2
@@ -87234,7 +87234,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/50:1)
 
 
-**‎קצע **
+**‎קצע**
 
 
 ###### Machberet Menachem, Letter Kof 50:2
@@ -87266,7 +87266,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/51:1)
 
 
-**‎קצף **
+**‎קצף**
 
 
 ###### Machberet Menachem, Letter Kof 51:2
@@ -87290,7 +87290,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/52:1)
 
 
-**‎קצר **
+**‎קצר**
 
 
 ###### Machberet Menachem, Letter Kof 52:2
@@ -87322,7 +87322,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/53:1)
 
 
-**‎ק **
+**‎ק**
 
 
 ###### Machberet Menachem, Letter Kof 53:2
@@ -87338,7 +87338,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/54:1)
 
 
-**‎קר **
+**‎קר**
 
 
 ###### Machberet Menachem, Letter Kof 54:2
@@ -87418,7 +87418,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/55:1)
 
 
-**‎קרא **
+**‎קרא**
 
 
 ###### Machberet Menachem, Letter Kof 55:2
@@ -87450,7 +87450,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/56:1)
 
 
-**‎קרב **
+**‎קרב**
 
 
 ###### Machberet Menachem, Letter Kof 56:2
@@ -87482,7 +87482,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/57:1)
 
 
-**‎קרח **
+**‎קרח**
 
 
 ###### Machberet Menachem, Letter Kof 57:2
@@ -87506,7 +87506,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/58:1)
 
 
-**‎קרם **
+**‎קרם**
 
 
 ###### Machberet Menachem, Letter Kof 58:2
@@ -87522,7 +87522,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/59:1)
 
 
-**‎קרן **
+**‎קרן**
 
 
 ###### Machberet Menachem, Letter Kof 59:2
@@ -87546,7 +87546,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/60:1)
 
 
-**‎קרס **
+**‎קרס**
 
 
 ###### Machberet Menachem, Letter Kof 60:2
@@ -87562,7 +87562,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/61:1)
 
 
-**‎קרסל **
+**‎קרסל**
 
 
 ###### Machberet Menachem, Letter Kof 61:2
@@ -87578,7 +87578,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/62:1)
 
 
-**‎קרע **
+**‎קרע**
 
 
 ###### Machberet Menachem, Letter Kof 62:2
@@ -87594,7 +87594,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/63:1)
 
 
-**‎קרץ **
+**‎קרץ**
 
 
 ###### Machberet Menachem, Letter Kof 63:2
@@ -87626,7 +87626,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/64:1)
 
 
-**‎קרש **
+**‎קרש**
 
 
 ###### Machberet Menachem, Letter Kof 64:2
@@ -87642,7 +87642,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/65:1)
 
 
-**‎קש **
+**‎קש**
 
 
 ###### Machberet Menachem, Letter Kof 65:2
@@ -87698,7 +87698,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/66:1)
 
 
-**‎קשׂ **
+**‎קשׂ**
 
 
 ###### Machberet Menachem, Letter Kof 66:2
@@ -87722,7 +87722,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/67:1)
 
 
-**‎קשב **
+**‎קשב**
 
 
 ###### Machberet Menachem, Letter Kof 67:2
@@ -87738,7 +87738,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/68:1)
 
 
-**‎קשח **
+**‎קשח**
 
 
 ###### Machberet Menachem, Letter Kof 68:2
@@ -87754,7 +87754,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/69:1)
 
 
-**‎קשט **
+**‎קשט**
 
 
 ###### Machberet Menachem, Letter Kof 69:2
@@ -87770,7 +87770,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/70:1)
 
 
-**‎קשׂט **
+**‎קשׂט**
 
 
 ###### Machberet Menachem, Letter Kof 70:2
@@ -87786,7 +87786,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/71:1)
 
 
-**‎קשר **
+**‎קשר**
 
 
 ###### Machberet Menachem, Letter Kof 71:2
@@ -87802,7 +87802,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/72:1)
 
 
-**‎קשת **
+**‎קשת**
 
 
 ###### Machberet Menachem, Letter Kof 72:2
@@ -87818,7 +87818,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Kof/r/73:1)
 
 
-**‎קתרוס **
+**‎קתרוס**
 
 
 ###### Machberet Menachem, Letter Kof 73:2
@@ -87867,7 +87867,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/1:1)
 
 
-**‎רא **
+**‎רא**
 
 
 ###### Machberet Menachem, Letter Resh 1:2
@@ -87899,7 +87899,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/2:1)
 
 
-**‎ראם **
+**‎ראם**
 
 
 ###### Machberet Menachem, Letter Resh 2:2
@@ -87923,7 +87923,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/3:1)
 
 
-**‎ראש **
+**‎ראש**
 
 
 ###### Machberet Menachem, Letter Resh 3:2
@@ -87955,7 +87955,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/4:1)
 
 
-**‎רב **
+**‎רב**
 
 
 ###### Machberet Menachem, Letter Resh 4:2
@@ -87995,7 +87995,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/5:1)
 
 
-**‎רבד **
+**‎רבד**
 
 
 ###### Machberet Menachem, Letter Resh 5:2
@@ -88011,7 +88011,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/6:1)
 
 
-**‎רבך **
+**‎רבך**
 
 
 ###### Machberet Menachem, Letter Resh 6:2
@@ -88027,7 +88027,7 @@ hal2ועבר עליו רוח **קנאה וקנא** את אשתו (במדבר ה,
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/7:1)
 
 
-**‎רבע **
+**‎רבע**
 
 
 רבע - Quarter
@@ -88057,7 +88057,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/8:1)
 
 
-**‎רבץ **
+**‎רבץ**
 
 
 ###### Machberet Menachem, Letter Resh 8:2
@@ -88073,7 +88073,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/9:1)
 
 
-**‎רבק **
+**‎רבק**
 
 
 ###### Machberet Menachem, Letter Resh 9:2
@@ -88089,7 +88089,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/10:1)
 
 
-**‎רגב **
+**‎רגב**
 
 
 ###### Machberet Menachem, Letter Resh 10:2
@@ -88105,7 +88105,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/11:1)
 
 
-**‎רגז **
+**‎רגז**
 
 
 ###### Machberet Menachem, Letter Resh 11:2
@@ -88121,7 +88121,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/12:1)
 
 
-**‎רגל **
+**‎רגל**
 
 
 ###### Machberet Menachem, Letter Resh 12:2
@@ -88177,7 +88177,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/13:1)
 
 
-**‎רגם **
+**‎רגם**
 
 
 ###### Machberet Menachem, Letter Resh 13:2
@@ -88201,7 +88201,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/14:1)
 
 
-**‎רגן **
+**‎רגן**
 
 
 ###### Machberet Menachem, Letter Resh 14:2
@@ -88217,7 +88217,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/15:1)
 
 
-**‎רגע **
+**‎רגע**
 
 
 ###### Machberet Menachem, Letter Resh 15:2
@@ -88249,7 +88249,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/16:1)
 
 
-**‎רגש **
+**‎רגש**
 
 
 ###### Machberet Menachem, Letter Resh 16:2
@@ -88265,7 +88265,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/17:1)
 
 
-**‎רד **
+**‎רד**
 
 
 ###### Machberet Menachem, Letter Resh 17:2
@@ -88297,7 +88297,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/18:1)
 
 
-**‎רדיד **
+**‎רדיד**
 
 
 ###### Machberet Menachem, Letter Resh 18:2
@@ -88313,7 +88313,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/19:1)
 
 
-**‎רדם **
+**‎רדם**
 
 
 ###### Machberet Menachem, Letter Resh 19:2
@@ -88329,7 +88329,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/20:1)
 
 
-**‎רדף **
+**‎רדף**
 
 
 ###### Machberet Menachem, Letter Resh 20:2
@@ -88345,7 +88345,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/21:1)
 
 
-**‎רה **
+**‎רה**
 
 
 ###### Machberet Menachem, Letter Resh 21:2
@@ -88361,7 +88361,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/22:1)
 
 
-**‎רהב **
+**‎רהב**
 
 
 ###### Machberet Menachem, Letter Resh 22:2
@@ -88377,7 +88377,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/23:1)
 
 
-**‎רהט **
+**‎רהט**
 
 
 ###### Machberet Menachem, Letter Resh 23:2
@@ -88393,7 +88393,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/24:1)
 
 
-**‎רוח **
+**‎רוח**
 
 
 ###### Machberet Menachem, Letter Resh 24:2
@@ -88409,7 +88409,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/25:1)
 
 
-**‎רז **
+**‎רז**
 
 
 ###### Machberet Menachem, Letter Resh 25:2
@@ -88433,7 +88433,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/26:1)
 
 
-**‎רזח **
+**‎רזח**
 
 
 ###### Machberet Menachem, Letter Resh 26:2
@@ -88449,7 +88449,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/27:1)
 
 
-**‎רזם **
+**‎רזם**
 
 
 ###### Machberet Menachem, Letter Resh 27:2
@@ -88465,7 +88465,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/28:1)
 
 
-**‎רזן **
+**‎רזן**
 
 
 ###### Machberet Menachem, Letter Resh 28:2
@@ -88481,7 +88481,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/29:1)
 
 
-**‎רח **
+**‎רח**
 
 
 ###### Machberet Menachem, Letter Resh 29:2
@@ -88513,7 +88513,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/30:1)
 
 
-**‎רחב **
+**‎רחב**
 
 
 ###### Machberet Menachem, Letter Resh 30:2
@@ -88529,7 +88529,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/31:1)
 
 
-**‎רחל **
+**‎רחל**
 
 
 ###### Machberet Menachem, Letter Resh 31:2
@@ -88545,7 +88545,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/32:1)
 
 
-**‎רחם **
+**‎רחם**
 
 
 ###### Machberet Menachem, Letter Resh 32:2
@@ -88569,7 +88569,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/33:1)
 
 
-**‎רחף **
+**‎רחף**
 
 
 ###### Machberet Menachem, Letter Resh 33:2
@@ -88585,7 +88585,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/34:1)
 
 
-**‎רחץ **
+**‎רחץ**
 
 
 ###### Machberet Menachem, Letter Resh 34:2
@@ -88609,7 +88609,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/35:1)
 
 
-**‎רחק **
+**‎רחק**
 
 
 ###### Machberet Menachem, Letter Resh 35:2
@@ -88625,7 +88625,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/36:1)
 
 
-**‎רחש **
+**‎רחש**
 
 
 ###### Machberet Menachem, Letter Resh 36:2
@@ -88649,7 +88649,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/37:1)
 
 
-**‎רט **
+**‎רט**
 
 
 ###### Machberet Menachem, Letter Resh 37:2
@@ -88673,7 +88673,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/38:1)
 
 
-**‎רטב **
+**‎רטב**
 
 
 ###### Machberet Menachem, Letter Resh 38:2
@@ -88689,7 +88689,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/39:1)
 
 
-**‎רטפש **
+**‎רטפש**
 
 
 ###### Machberet Menachem, Letter Resh 39:2
@@ -88705,7 +88705,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/40:1)
 
 
-**‎רטשׁ **
+**‎רטשׁ**
 
 
 ###### Machberet Menachem, Letter Resh 40:2
@@ -88721,7 +88721,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/41:1)
 
 
-**‎רך **
+**‎רך**
 
 
 ###### Machberet Menachem, Letter Resh 41:2
@@ -88737,7 +88737,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/42:1)
 
 
-**‎רכב **
+**‎רכב**
 
 
 ###### Machberet Menachem, Letter Resh 42:2
@@ -88761,7 +88761,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/43:1)
 
 
-**‎רכל **
+**‎רכל**
 
 
 ###### Machberet Menachem, Letter Resh 43:2
@@ -88785,7 +88785,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/44:1)
 
 
-**‎רכס **
+**‎רכס**
 
 
 ###### Machberet Menachem, Letter Resh 44:2
@@ -88801,7 +88801,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/45:1)
 
 
-**‎רכש **
+**‎רכש**
 
 
 ###### Machberet Menachem, Letter Resh 45:2
@@ -88825,7 +88825,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/46:1)
 
 
-**‎רם **
+**‎רם**
 
 
 ###### Machberet Menachem, Letter Resh 46:2
@@ -88873,7 +88873,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/47:1)
 
 
-**‎רמח **
+**‎רמח**
 
 
 ###### Machberet Menachem, Letter Resh 47:2
@@ -88889,7 +88889,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/48:1)
 
 
-**‎רמך **
+**‎רמך**
 
 
 ###### Machberet Menachem, Letter Resh 48:2
@@ -88905,7 +88905,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/49:1)
 
 
-**‎רמן **
+**‎רמן**
 
 
 ###### Machberet Menachem, Letter Resh 49:2
@@ -88921,7 +88921,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/50:1)
 
 
-**‎רמס **
+**‎רמס**
 
 
 ###### Machberet Menachem, Letter Resh 50:2
@@ -88937,7 +88937,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/51:1)
 
 
-**‎רמש **
+**‎רמש**
 
 
 ###### Machberet Menachem, Letter Resh 51:2
@@ -88953,7 +88953,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/52:1)
 
 
-**‎רן **
+**‎רן**
 
 
 ###### Machberet Menachem, Letter Resh 52:2
@@ -88977,7 +88977,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/53:1)
 
 
-**‎רס **
+**‎רס**
 
 
 ###### Machberet Menachem, Letter Resh 53:2
@@ -88993,7 +88993,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/54:1)
 
 
-**‎רסן **
+**‎רסן**
 
 
 ###### Machberet Menachem, Letter Resh 54:2
@@ -89009,7 +89009,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/55:1)
 
 
-**‎רע **
+**‎רע**
 
 
 ###### Machberet Menachem, Letter Resh 55:2
@@ -89065,7 +89065,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/56:1)
 
 
-**‎רעב **
+**‎רעב**
 
 
 ###### Machberet Menachem, Letter Resh 56:2
@@ -89081,7 +89081,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/57:1)
 
 
-**‎רעד **
+**‎רעד**
 
 
 ###### Machberet Menachem, Letter Resh 57:2
@@ -89097,7 +89097,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/58:1)
 
 
-**‎רעל **
+**‎רעל**
 
 
 ###### Machberet Menachem, Letter Resh 58:2
@@ -89113,7 +89113,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/59:1)
 
 
-**‎רעם **
+**‎רעם**
 
 
 ###### Machberet Menachem, Letter Resh 59:2
@@ -89137,7 +89137,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/60:1)
 
 
-**‎רענן **
+**‎רענן**
 
 
 ###### Machberet Menachem, Letter Resh 60:2
@@ -89153,7 +89153,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/61:1)
 
 
-**‎רעף **
+**‎רעף**
 
 
 ###### Machberet Menachem, Letter Resh 61:2
@@ -89169,7 +89169,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/62:1)
 
 
-**‎רעץ **
+**‎רעץ**
 
 
 ###### Machberet Menachem, Letter Resh 62:2
@@ -89185,7 +89185,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/63:1)
 
 
-**‎רעש **
+**‎רעש**
 
 
 ###### Machberet Menachem, Letter Resh 63:2
@@ -89201,7 +89201,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/64:1)
 
 
-**‎רף **
+**‎רף**
 
 
 ###### Machberet Menachem, Letter Resh 64:2
@@ -89241,7 +89241,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/65:1)
 
 
-**‎רפא **
+**‎רפא**
 
 
 ###### Machberet Menachem, Letter Resh 65:2
@@ -89257,7 +89257,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/66:1)
 
 
-**‎רפד **
+**‎רפד**
 
 
 ###### Machberet Menachem, Letter Resh 66:2
@@ -89273,7 +89273,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/67:1)
 
 
-**‎רפס **
+**‎רפס**
 
 
 ###### Machberet Menachem, Letter Resh 67:2
@@ -89289,7 +89289,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/68:1)
 
 
-**‎רפסד **
+**‎רפסד**
 
 
 ###### Machberet Menachem, Letter Resh 68:2
@@ -89305,7 +89305,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/69:1)
 
 
-**‎רפק **
+**‎רפק**
 
 
 ###### Machberet Menachem, Letter Resh 69:2
@@ -89321,7 +89321,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/70:1)
 
 
-**‎רפשׁ **
+**‎רפשׁ**
 
 
 ###### Machberet Menachem, Letter Resh 70:2
@@ -89337,7 +89337,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/71:1)
 
 
-**‎רפשׂ **
+**‎רפשׂ**
 
 
 ###### Machberet Menachem, Letter Resh 71:2
@@ -89353,7 +89353,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/72:1)
 
 
-**‎רפת **
+**‎רפת**
 
 
 ###### Machberet Menachem, Letter Resh 72:2
@@ -89369,7 +89369,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/73:1)
 
 
-**‎רץ **
+**‎רץ**
 
 
 ###### Machberet Menachem, Letter Resh 73:2
@@ -89409,7 +89409,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/74:1)
 
 
-**‎רצד **
+**‎רצד**
 
 
 ###### Machberet Menachem, Letter Resh 74:2
@@ -89425,7 +89425,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/75:1)
 
 
-**‎רצח **
+**‎רצח**
 
 
 ###### Machberet Menachem, Letter Resh 75:2
@@ -89441,7 +89441,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/76:1)
 
 
-**‎רצע **
+**‎רצע**
 
 
 ###### Machberet Menachem, Letter Resh 76:2
@@ -89457,7 +89457,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/77:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/77:1)
 
 
-**‎רצף **
+**‎רצף**
 
 
 ###### Machberet Menachem, Letter Resh 77:2
@@ -89481,7 +89481,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/78:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/78:1)
 
 
-**‎רק **
+**‎רק**
 
 
 ###### Machberet Menachem, Letter Resh 78:2
@@ -89529,7 +89529,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/79:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/79:1)
 
 
-**‎רקב **
+**‎רקב**
 
 
 ###### Machberet Menachem, Letter Resh 79:2
@@ -89545,7 +89545,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/80:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/80:1)
 
 
-**‎רקד **
+**‎רקד**
 
 
 ###### Machberet Menachem, Letter Resh 80:2
@@ -89561,7 +89561,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/81:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/81:1)
 
 
-**‎רקח **
+**‎רקח**
 
 
 ###### Machberet Menachem, Letter Resh 81:2
@@ -89577,7 +89577,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/82:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/82:1)
 
 
-**‎רקם **
+**‎רקם**
 
 
 ###### Machberet Menachem, Letter Resh 82:2
@@ -89601,7 +89601,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/83:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/83:1)
 
 
-**‎רקע **
+**‎רקע**
 
 
 ###### Machberet Menachem, Letter Resh 83:2
@@ -89617,7 +89617,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/84:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/84:1)
 
 
-**‎ר **
+**‎ר**
 
 
 ###### Machberet Menachem, Letter Resh 84:2
@@ -89657,7 +89657,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/85:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/85:1)
 
 
-**‎רש **
+**‎רש**
 
 
 ###### Machberet Menachem, Letter Resh 85:2
@@ -89697,7 +89697,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/86:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/86:1)
 
 
-**‎רשם **
+**‎רשם**
 
 
 ###### Machberet Menachem, Letter Resh 86:2
@@ -89713,7 +89713,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/87:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/87:1)
 
 
-**‎רשע **
+**‎רשע**
 
 
 ###### Machberet Menachem, Letter Resh 87:2
@@ -89737,7 +89737,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/88:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/88:1)
 
 
-**‎רשף **
+**‎רשף**
 
 
 ###### Machberet Menachem, Letter Resh 88:2
@@ -89761,7 +89761,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/89:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/89:1)
 
 
-**‎רשת **
+**‎רשת**
 
 
 ###### Machberet Menachem, Letter Resh 89:2
@@ -89777,7 +89777,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/90:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/90:1)
 
 
-**‎רתח **
+**‎רתח**
 
 
 ###### Machberet Menachem, Letter Resh 90:2
@@ -89793,7 +89793,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/91:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/91:1)
 
 
-**‎רתם **
+**‎רתם**
 
 
 ###### Machberet Menachem, Letter Resh 91:2
@@ -89817,7 +89817,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/92:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/92:1)
 
 
-**‎רתק **
+**‎רתק**
 
 
 ###### Machberet Menachem, Letter Resh 92:2
@@ -89833,7 +89833,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/93:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Resh/r/93:1)
 
 
-**‎רתת **
+**‎רתת**
 
 
 ###### Machberet Menachem, Letter Resh 93:2
@@ -89882,7 +89882,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/1:1)
 
 
-**‎שא **
+**‎שא**
 
 
 ###### Machberet Menachem, Letter Shin 1:2
@@ -89922,7 +89922,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/2:1)
 
 
-**‎שׂא **
+**‎שׂא**
 
 
 ###### Machberet Menachem, Letter Shin 2:2
@@ -89938,7 +89938,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/3:1)
 
 
-**‎שאב **
+**‎שאב**
 
 
 ###### Machberet Menachem, Letter Shin 3:2
@@ -89954,7 +89954,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/4:1)
 
 
-**‎שאג **
+**‎שאג**
 
 
 ###### Machberet Menachem, Letter Shin 4:2
@@ -89970,7 +89970,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/5:1)
 
 
-**‎שאט **
+**‎שאט**
 
 
 ###### Machberet Menachem, Letter Shin 5:2
@@ -89986,7 +89986,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/6:1)
 
 
-**‎שאל **
+**‎שאל**
 
 
 ###### Machberet Menachem, Letter Shin 6:2
@@ -90010,7 +90010,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/7:1)
 
 
-**‎שאנן **
+**‎שאנן**
 
 
 ###### Machberet Menachem, Letter Shin 7:2
@@ -90026,7 +90026,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/8:1)
 
 
-**‎שאף **
+**‎שאף**
 
 
 ###### Machberet Menachem, Letter Shin 8:2
@@ -90042,7 +90042,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/9:1)
 
 
-**‎שׁאר **
+**‎שׁאר**
 
 
 ###### Machberet Menachem, Letter Shin 9:2
@@ -90074,7 +90074,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/10:1)
 
 
-**‎שׂאר **
+**‎שׂאר**
 
 
 ###### Machberet Menachem, Letter Shin 10:2
@@ -90090,7 +90090,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/11:1)
 
 
-**‎שב **
+**‎שב**
 
 
 ###### Machberet Menachem, Letter Shin 11:2
@@ -90122,7 +90122,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/11:5](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/11:5)
 
 
-‎הרביעי, וישב ממנו **שבי** (במדבר כא, א), קום ברק **ושבה שביך** (שופטים ה, יב), עלית למרום **שבית שבי**(תהלים סח, יט), וראית **בשביה** (דברים כא, יא), **שבו** ויבזו (בראשית לד, כט), והיו **שבים לשביהם** (ישעיהו יד, ב), את **השבי** ואת המלקוח (במדבר לא, יב), גם **שבי** גבור יקח (שם מט, כה), כי **שבבים** יהיה עגל שמרון (הושע ח, ו).
+‎הרביעי, וישב ממנו **שבי** (במדבר כא, א), קום ברק **ושבה שביך** (שופטים ה, יב), עלית למרום **שבית שבי** (תהלים סח, יט), וראית **בשביה** (דברים כא, יא), **שבו** ויבזו (בראשית לד, כט), והיו **שבים לשביהם** (ישעיהו יד, ב), את **השבי** ואת המלקוח (במדבר לא, יב), גם **שבי** גבור יקח (שם מט, כה), כי **שבבים** יהיה עגל שמרון (הושע ח, ו).
 
 
 ###### Machberet Menachem, Letter Shin 11:6
@@ -90154,7 +90154,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/12:1)
 
 
-**‎שׂב **
+**‎שׂב**
 
 
 ###### Machberet Menachem, Letter Shin 12:2
@@ -90170,7 +90170,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/13:1)
 
 
-**‎שבו **
+**‎שבו**
 
 
 ###### Machberet Menachem, Letter Shin 13:2
@@ -90186,7 +90186,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/14:1)
 
 
-**‎שבח **
+**‎שבח**
 
 
 ###### Machberet Menachem, Letter Shin 14:2
@@ -90210,7 +90210,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/15:1)
 
 
-**‎שבט **
+**‎שבט**
 
 
 ###### Machberet Menachem, Letter Shin 15:2
@@ -90242,7 +90242,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/16:1)
 
 
-**‎שׂבך **
+**‎שׂבך**
 
 
 ###### Machberet Menachem, Letter Shin 16:2
@@ -90258,7 +90258,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/17:1)
 
 
-**‎שבל **
+**‎שבל**
 
 
 ###### Machberet Menachem, Letter Shin 17:2
@@ -90290,7 +90290,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/18:1)
 
 
-**‎שבם **
+**‎שבם**
 
 
 ###### Machberet Menachem, Letter Shin 18:2
@@ -90306,7 +90306,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/19:1)
 
 
-**‎שבס **
+**‎שבס**
 
 
 ###### Machberet Menachem, Letter Shin 19:2
@@ -90322,7 +90322,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/20:1)
 
 
-**‎שׁבע **
+**‎שׁבע**
 
 
 ###### Machberet Menachem, Letter Shin 20:2
@@ -90354,7 +90354,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/21:1)
 
 
-**‎שׂבע **
+**‎שׂבע**
 
 
 ###### Machberet Menachem, Letter Shin 21:2
@@ -90370,7 +90370,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/22:1)
 
 
-**‎שבץ **
+**‎שבץ**
 
 
 ###### Machberet Menachem, Letter Shin 22:2
@@ -90394,7 +90394,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/23:1)
 
 
-**‎שבק **
+**‎שבק**
 
 
 ###### Machberet Menachem, Letter Shin 23:2
@@ -90410,7 +90410,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/24:1)
 
 
-**‎שׁבר **
+**‎שׁבר**
 
 
 ###### Machberet Menachem, Letter Shin 24:2
@@ -90450,7 +90450,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/25:1)
 
 
-**‎שׂבר **
+**‎שׂבר**
 
 
 ###### Machberet Menachem, Letter Shin 25:2
@@ -90466,7 +90466,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/26:1)
 
 
-**‎שבש **
+**‎שבש**
 
 
 ###### Machberet Menachem, Letter Shin 26:2
@@ -90482,7 +90482,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/27:1)
 
 
-**‎שבת **
+**‎שבת**
 
 
 ###### Machberet Menachem, Letter Shin 27:2
@@ -90506,7 +90506,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/28:1)
 
 
-**‎שׁג **
+**‎שׁג**
 
 
 ###### Machberet Menachem, Letter Shin 28:2
@@ -90530,7 +90530,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/29:1)
 
 
-**‎שׂג **
+**‎שׂג**
 
 
 ###### Machberet Menachem, Letter Shin 29:2
@@ -90554,7 +90554,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/30:1)
 
 
-**‎שגב **
+**‎שגב**
 
 
 ###### Machberet Menachem, Letter Shin 30:2
@@ -90570,7 +90570,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/31:1)
 
 
-**‎שגח **
+**‎שגח**
 
 
 ###### Machberet Menachem, Letter Shin 31:2
@@ -90586,7 +90586,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/32:1)
 
 
-**‎והשגל **
+**‎והשגל**
 
 
 ###### Machberet Menachem, Letter Shin 32:2
@@ -90602,7 +90602,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/33:1)
 
 
-**‎שגע **
+**‎שגע**
 
 
 ###### Machberet Menachem, Letter Shin 33:2
@@ -90618,7 +90618,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/34:1)
 
 
-**‎שגר **
+**‎שגר**
 
 
 ###### Machberet Menachem, Letter Shin 34:2
@@ -90634,7 +90634,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/35:1)
 
 
-**‎שׁד **
+**‎שׁד**
 
 
 ###### Machberet Menachem, Letter Shin 35:2
@@ -90682,7 +90682,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/36:1)
 
 
-**‎שׂד **
+**‎שׂד**
 
 
 ###### Machberet Menachem, Letter Shin 36:2
@@ -90706,7 +90706,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/37:1)
 
 
-**‎שדם **
+**‎שדם**
 
 
 ###### Machberet Menachem, Letter Shin 37:2
@@ -90722,7 +90722,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/38:1)
 
 
-**‎שדף **
+**‎שדף**
 
 
 ###### Machberet Menachem, Letter Shin 38:2
@@ -90738,7 +90738,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/39:1)
 
 
-**‎שדר **
+**‎שדר**
 
 
 ###### Machberet Menachem, Letter Shin 39:2
@@ -90754,7 +90754,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/40:1)
 
 
-**‎שו **
+**‎שו**
 
 
 ###### Machberet Menachem, Letter Shin 40:2
@@ -90786,7 +90786,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/41:1)
 
 
-**‎שוא **
+**‎שוא**
 
 
 ###### Machberet Menachem, Letter Shin 41:2
@@ -90802,7 +90802,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/42:1)
 
 
-**‎שזב **
+**‎שזב**
 
 
 ###### Machberet Menachem, Letter Shin 42:2
@@ -90818,7 +90818,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/43:1)
 
 
-**‎שזף **
+**‎שזף**
 
 
 ###### Machberet Menachem, Letter Shin 43:2
@@ -90834,7 +90834,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/44:1)
 
 
-**‎שזר **
+**‎שזר**
 
 
 ###### Machberet Menachem, Letter Shin 44:2
@@ -90850,7 +90850,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/45:1)
 
 
-**‎שׁח **
+**‎שׁח**
 
 
 ###### Machberet Menachem, Letter Shin 45:2
@@ -90866,7 +90866,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/46:1)
 
 
-**‎שׂח **
+**‎שׂח**
 
 
 ###### Machberet Menachem, Letter Shin 46:2
@@ -90898,7 +90898,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/47:1)
 
 
-**‎שחד **
+**‎שחד**
 
 
 ###### Machberet Menachem, Letter Shin 47:2
@@ -90914,7 +90914,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/48:1)
 
 
-**‎שׁחט **
+**‎שׁחט**
 
 
 ###### Machberet Menachem, Letter Shin 48:2
@@ -90938,7 +90938,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/49:1)
 
 
-**‎שׂחט **
+**‎שׂחט**
 
 
 ###### Machberet Menachem, Letter Shin 49:2
@@ -90954,7 +90954,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/50:1)
 
 
-**‎שחל **
+**‎שחל**
 
 
 ###### Machberet Menachem, Letter Shin 50:2
@@ -90970,7 +90970,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/51:1)
 
 
-**‎שחן **
+**‎שחן**
 
 
 ###### Machberet Menachem, Letter Shin 51:2
@@ -90986,7 +90986,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/52:1)
 
 
-**‎שחס **
+**‎שחס**
 
 
 ###### Machberet Menachem, Letter Shin 52:2
@@ -91002,7 +91002,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/53:1)
 
 
-**‎שׁחף **
+**‎שׁחף**
 
 
 ###### Machberet Menachem, Letter Shin 53:2
@@ -91026,7 +91026,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/54:1)
 
 
-**‎שחף **
+**‎שחף**
 
 
 ###### Machberet Menachem, Letter Shin 54:2
@@ -91042,7 +91042,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/55:1)
 
 
-**‎שחץ **
+**‎שחץ**
 
 
 ###### Machberet Menachem, Letter Shin 55:2
@@ -91058,7 +91058,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/56:1)
 
 
-**‎שחק **
+**‎שחק**
 
 
 ###### Machberet Menachem, Letter Shin 56:2
@@ -91082,7 +91082,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/57:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/57:1)
 
 
-**‎שחק **
+**‎שחק**
 
 
 ###### Machberet Menachem, Letter Shin 57:2
@@ -91098,7 +91098,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/58:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/58:1)
 
 
-**‎שחר **
+**‎שחר**
 
 
 ###### Machberet Menachem, Letter Shin 58:2
@@ -91130,7 +91130,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/59:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/59:1)
 
 
-**‎שחת **
+**‎שחת**
 
 
 ###### Machberet Menachem, Letter Shin 59:2
@@ -91154,7 +91154,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/60:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/60:1)
 
 
-**‎שט **
+**‎שט**
 
 
 ###### Machberet Menachem, Letter Shin 60:2
@@ -91194,7 +91194,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/61:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/61:1)
 
 
-**‎שׂט **
+**‎שׂט**
 
 
 ###### Machberet Menachem, Letter Shin 61:2
@@ -91210,7 +91210,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/62:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/62:1)
 
 
-**‎שטח **
+**‎שטח**
 
 
 ###### Machberet Menachem, Letter Shin 62:2
@@ -91226,7 +91226,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/63:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/63:1)
 
 
-**‎שטם **
+**‎שטם**
 
 
 ###### Machberet Menachem, Letter Shin 63:2
@@ -91242,7 +91242,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/64:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/64:1)
 
 
-**‎שטן **
+**‎שטן**
 
 
 ###### Machberet Menachem, Letter Shin 64:2
@@ -91258,7 +91258,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/65:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/65:1)
 
 
-**‎שטף **
+**‎שטף**
 
 
 ###### Machberet Menachem, Letter Shin 65:2
@@ -91274,7 +91274,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/66:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/66:1)
 
 
-**‎שׁטר **
+**‎שׁטר**
 
 
 ###### Machberet Menachem, Letter Shin 66:2
@@ -91290,7 +91290,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/67:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/67:1)
 
 
-**‎שׂטר **
+**‎שׂטר**
 
 
 ###### Machberet Menachem, Letter Shin 67:2
@@ -91306,7 +91306,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/68:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/68:1)
 
 
-**‎שי **
+**‎שי**
 
 
 ###### Machberet Menachem, Letter Shin 68:2
@@ -91322,7 +91322,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/69:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/69:1)
 
 
-**‎שׁך **
+**‎שׁך**
 
 
 ###### Machberet Menachem, Letter Shin 69:2
@@ -91346,7 +91346,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/70:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/70:1)
 
 
-**‎שׂך **
+**‎שׂך**
 
 
 ###### Machberet Menachem, Letter Shin 70:2
@@ -91370,7 +91370,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/71:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/71:1)
 
 
-**‎שכב **
+**‎שכב**
 
 
 ###### Machberet Menachem, Letter Shin 71:2
@@ -91394,7 +91394,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/72:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/72:1)
 
 
-**‎שכח **
+**‎שכח**
 
 
 ###### Machberet Menachem, Letter Shin 72:2
@@ -91418,7 +91418,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/73:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/73:1)
 
 
-**‎שׁכל **
+**‎שׁכל**
 
 
 ###### Machberet Menachem, Letter Shin 73:2
@@ -91442,7 +91442,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/74:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/74:1)
 
 
-**‎שׂכל **
+**‎שׂכל**
 
 
 ###### Machberet Menachem, Letter Shin 74:2
@@ -91458,7 +91458,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/75:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/75:1)
 
 
-**‎שכם **
+**‎שכם**
 
 
 ###### Machberet Menachem, Letter Shin 75:2
@@ -91490,7 +91490,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/76:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/76:1)
 
 
-**‎שׁכן **
+**‎שׁכן**
 
 
 ###### Machberet Menachem, Letter Shin 76:2
@@ -91506,7 +91506,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/77:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/77:1)
 
 
-**‎שׂכן **
+**‎שׂכן**
 
 
 ###### Machberet Menachem, Letter Shin 77:2
@@ -91522,7 +91522,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/78:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/78:1)
 
 
-**‎שׁכר **
+**‎שׁכר**
 
 
 ###### Machberet Menachem, Letter Shin 78:2
@@ -91538,7 +91538,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/79:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/79:1)
 
 
-**‎שׂכר **
+**‎שׂכר**
 
 
 ###### Machberet Menachem, Letter Shin 79:2
@@ -91554,7 +91554,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/80:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/80:1)
 
 
-**‎של **
+**‎של**
 
 
 ###### Machberet Menachem, Letter Shin 80:2
@@ -91602,7 +91602,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/81:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/81:1)
 
 
-**‎שלאנן **
+**‎שלאנן**
 
 
 ###### Machberet Menachem, Letter Shin 81:2
@@ -91618,7 +91618,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/82:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/82:1)
 
 
-**‎שלב **
+**‎שלב**
 
 
 ###### Machberet Menachem, Letter Shin 82:2
@@ -91634,7 +91634,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/83:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/83:1)
 
 
-**‎שלג **
+**‎שלג**
 
 
 ###### Machberet Menachem, Letter Shin 83:2
@@ -91650,7 +91650,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/84:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/84:1)
 
 
-**‎שלהב **
+**‎שלהב**
 
 
 ###### Machberet Menachem, Letter Shin 84:2
@@ -91666,7 +91666,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/85:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/85:1)
 
 
-**‎שלח **
+**‎שלח**
 
 
 ###### Machberet Menachem, Letter Shin 85:2
@@ -91706,7 +91706,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/86:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/86:1)
 
 
-**‎שלחן **
+**‎שלחן**
 
 
 ###### Machberet Menachem, Letter Shin 86:2
@@ -91722,7 +91722,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/87:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/87:1)
 
 
-**‎שׁלט **
+**‎שׁלט**
 
 
 ###### Machberet Menachem, Letter Shin 87:2
@@ -91746,7 +91746,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/88:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/88:1)
 
 
-**‎שלך **
+**‎שלך**
 
 
 ###### Machberet Menachem, Letter Shin 88:2
@@ -91762,7 +91762,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/89:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/89:1)
 
 
-**‎שׁם **
+**‎שׁם**
 
 
 ###### Machberet Menachem, Letter Shin 89:2
@@ -91818,7 +91818,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/90:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/90:1)
 
 
-**‎שׂם **
+**‎שׂם**
 
 
 ###### Machberet Menachem, Letter Shin 90:2
@@ -91834,7 +91834,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/91:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/91:1)
 
 
-**‎שלם **
+**‎שלם**
 
 
 ###### Machberet Menachem, Letter Shin 91:2
@@ -91866,7 +91866,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/92:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/92:1)
 
 
-**‎שׂלם **
+**‎שׂלם**
 
 
 ###### Machberet Menachem, Letter Shin 92:2
@@ -91882,7 +91882,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/93:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/93:1)
 
 
-**‎שלף **
+**‎שלף**
 
 
 ###### Machberet Menachem, Letter Shin 93:2
@@ -91898,7 +91898,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/94:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/94:1)
 
 
-**‎שלש **
+**‎שלש**
 
 
 ###### Machberet Menachem, Letter Shin 94:2
@@ -91930,7 +91930,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/95:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/95:1)
 
 
-**‎שלשם **
+**‎שלשם**
 
 
 ###### Machberet Menachem, Letter Shin 95:2
@@ -91946,7 +91946,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/96:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/96:1)
 
 
-**‎שמאל **
+**‎שמאל**
 
 
 ###### Machberet Menachem, Letter Shin 96:2
@@ -91962,7 +91962,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/97:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/97:1)
 
 
-**‎שמד **
+**‎שמד**
 
 
 ###### Machberet Menachem, Letter Shin 97:2
@@ -91978,7 +91978,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/98:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/98:1)
 
 
-**‎שמח **
+**‎שמח**
 
 
 ###### Machberet Menachem, Letter Shin 98:2
@@ -91994,7 +91994,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/99:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/99:1)
 
 
-**‎שמט **
+**‎שמט**
 
 
 ###### Machberet Menachem, Letter Shin 99:2
@@ -92010,7 +92010,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/100:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/100:1)
 
 
-**‎שמך **
+**‎שמך**
 
 
 ###### Machberet Menachem, Letter Shin 100:2
@@ -92026,7 +92026,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/101:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/101:1)
 
 
-**‎שמל **
+**‎שמל**
 
 
 ###### Machberet Menachem, Letter Shin 101:2
@@ -92042,7 +92042,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/102:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/102:1)
 
 
-**‎שׂממית **
+**‎שׂממית**
 
 
 ###### Machberet Menachem, Letter Shin 102:2
@@ -92058,7 +92058,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/103:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/103:1)
 
 
-**‎שמן **
+**‎שמן**
 
 
 ###### Machberet Menachem, Letter Shin 103:2
@@ -92090,7 +92090,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/104:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/104:1)
 
 
-**‎שמע **
+**‎שמע**
 
 
 ###### Machberet Menachem, Letter Shin 104:2
@@ -92114,7 +92114,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/105:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/105:1)
 
 
-**‎שמץ **
+**‎שמץ**
 
 
 ###### Machberet Menachem, Letter Shin 105:2
@@ -92130,7 +92130,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/106:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/106:1)
 
 
-**‎שמר **
+**‎שמר**
 
 
 ###### Machberet Menachem, Letter Shin 106:2
@@ -92162,7 +92162,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/107:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/107:1)
 
 
-**‎שמש **
+**‎שמש**
 
 
 ###### Machberet Menachem, Letter Shin 107:2
@@ -92186,7 +92186,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/108:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/108:1)
 
 
-**‎שן **
+**‎שן**
 
 
 ###### Machberet Menachem, Letter Shin 108:2
@@ -92274,7 +92274,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/109:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/109:1)
 
 
-**‎שׂנא **
+**‎שׂנא**
 
 
 ###### Machberet Menachem, Letter Shin 109:2
@@ -92290,7 +92290,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/110:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/110:1)
 
 
-**‎שנאן **
+**‎שנאן**
 
 
 ###### Machberet Menachem, Letter Shin 110:2
@@ -92306,7 +92306,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/111:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/111:1)
 
 
-**‎שנהב **
+**‎שנהב**
 
 
 ###### Machberet Menachem, Letter Shin 111:2
@@ -92322,7 +92322,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/112:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/112:1)
 
 
-**‎שנס **
+**‎שנס**
 
 
 ###### Machberet Menachem, Letter Shin 112:2
@@ -92338,7 +92338,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/113:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/113:1)
 
 
-**‎שס **
+**‎שס**
 
 
 ###### Machberet Menachem, Letter Shin 113:2
@@ -92354,7 +92354,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/114:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/114:1)
 
 
-**‎שסע **
+**‎שסע**
 
 
 ###### Machberet Menachem, Letter Shin 114:2
@@ -92370,7 +92370,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/115:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/115:1)
 
 
-**‎שסף **
+**‎שסף**
 
 
 ###### Machberet Menachem, Letter Shin 115:2
@@ -92386,7 +92386,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/116:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/116:1)
 
 
-**‎שע **
+**‎שע**
 
 
 ###### Machberet Menachem, Letter Shin 116:2
@@ -92482,7 +92482,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/117:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/117:1)
 
 
-**‎שעט **
+**‎שעט**
 
 
 ###### Machberet Menachem, Letter Shin 117:2
@@ -92498,7 +92498,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/118:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/118:1)
 
 
-**‎שעטנז **
+**‎שעטנז**
 
 
 ###### Machberet Menachem, Letter Shin 118:2
@@ -92514,7 +92514,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/119:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/119:1)
 
 
-**‎שעל **
+**‎שעל**
 
 
 ###### Machberet Menachem, Letter Shin 119:2
@@ -92546,7 +92546,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/120:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/120:1)
 
 
-**‎שען **
+**‎שען**
 
 
 ###### Machberet Menachem, Letter Shin 120:2
@@ -92562,7 +92562,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/121:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/121:1)
 
 
-**‎שׂעף **
+**‎שׂעף**
 
 
 ###### Machberet Menachem, Letter Shin 121:2
@@ -92578,7 +92578,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/122:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/122:1)
 
 
-**‎שׁער **
+**‎שׁער**
 
 
 ###### Machberet Menachem, Letter Shin 122:2
@@ -92610,7 +92610,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/123:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/123:1)
 
 
-**‎שׂער **
+**‎שׂער**
 
 
 ###### Machberet Menachem, Letter Shin 123:2
@@ -92650,7 +92650,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/124:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/124:1)
 
 
-**‎שף **
+**‎שף**
 
 
 ###### Machberet Menachem, Letter Shin 124:2
@@ -92698,7 +92698,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/125:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/125:1)
 
 
-**‎שׂף **
+**‎שׂף**
 
 
 ###### Machberet Menachem, Letter Shin 125:2
@@ -92714,7 +92714,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/126:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/126:1)
 
 
-**‎שׁפח **
+**‎שׁפח**
 
 
 ###### Machberet Menachem, Letter Shin 126:2
@@ -92738,7 +92738,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/127:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/127:1)
 
 
-**‎שׂפח **
+**‎שׂפח**
 
 
 ###### Machberet Menachem, Letter Shin 127:2
@@ -92754,7 +92754,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/128:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/128:1)
 
 
-**‎שפט **
+**‎שפט**
 
 
 ###### Machberet Menachem, Letter Shin 128:2
@@ -92778,7 +92778,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/129:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/129:1)
 
 
-**‎שפך **
+**‎שפך**
 
 
 ###### Machberet Menachem, Letter Shin 129:2
@@ -92794,7 +92794,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/130:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/130:1)
 
 
-**‎שפל **
+**‎שפל**
 
 
 ###### Machberet Menachem, Letter Shin 130:2
@@ -92810,7 +92810,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/131:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/131:1)
 
 
-**‎שפם **
+**‎שפם**
 
 
 ###### Machberet Menachem, Letter Shin 131:2
@@ -92826,7 +92826,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/132:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/132:1)
 
 
-**‎שפן **
+**‎שפן**
 
 
 ###### Machberet Menachem, Letter Shin 132:2
@@ -92842,7 +92842,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/133:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/133:1)
 
 
-**‎שפע **
+**‎שפע**
 
 
 ###### Machberet Menachem, Letter Shin 133:2
@@ -92858,7 +92858,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/134:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/134:1)
 
 
-**‎שפיפן **
+**‎שפיפן**
 
 
 ###### Machberet Menachem, Letter Shin 134:2
@@ -92874,7 +92874,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/135:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/135:1)
 
 
-**‎שׂפק **
+**‎שׂפק**
 
 
 ###### Machberet Menachem, Letter Shin 135:2
@@ -92890,7 +92890,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/136:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/136:1)
 
 
-**‎שׁפר **
+**‎שׁפר**
 
 
 ###### Machberet Menachem, Letter Shin 136:2
@@ -92922,7 +92922,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/137:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/137:1)
 
 
-**‎שפרפר **
+**‎שפרפר**
 
 
 ###### Machberet Menachem, Letter Shin 137:2
@@ -92938,7 +92938,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/138:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/138:1)
 
 
-**‎שפת **
+**‎שפת**
 
 
 ###### Machberet Menachem, Letter Shin 138:2
@@ -92954,7 +92954,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/139:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/139:1)
 
 
-**‎שץ **
+**‎שץ**
 
 
 ###### Machberet Menachem, Letter Shin 139:2
@@ -92970,7 +92970,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/140:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/140:1)
 
 
-**‎שצף **
+**‎שצף**
 
 
 ###### Machberet Menachem, Letter Shin 140:2
@@ -92986,7 +92986,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/141:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/141:1)
 
 
-**‎שק **
+**‎שק**
 
 
 ###### Machberet Menachem, Letter Shin 141:2
@@ -93050,7 +93050,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/142:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/142:1)
 
 
-**‎שׂק **
+**‎שׂק**
 
 
 ###### Machberet Menachem, Letter Shin 142:2
@@ -93082,7 +93082,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/143:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/143:1)
 
 
-**‎שׁקד **
+**‎שׁקד**
 
 
 ###### Machberet Menachem, Letter Shin 143:2
@@ -93106,7 +93106,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/144:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/144:1)
 
 
-**‎שׂקד **
+**‎שׂקד**
 
 
 ###### Machberet Menachem, Letter Shin 144:2
@@ -93122,7 +93122,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/145:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/145:1)
 
 
-**‎שקט **
+**‎שקט**
 
 
 ###### Machberet Menachem, Letter Shin 145:2
@@ -93138,7 +93138,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/146:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/146:1)
 
 
-**‎שקל **
+**‎שקל**
 
 
 ###### Machberet Menachem, Letter Shin 146:2
@@ -93154,7 +93154,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/147:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/147:1)
 
 
-**‎שקם **
+**‎שקם**
 
 
 ###### Machberet Menachem, Letter Shin 147:2
@@ -93170,7 +93170,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/148:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/148:1)
 
 
-**‎שׁקע **
+**‎שׁקע**
 
 
 ###### Machberet Menachem, Letter Shin 148:2
@@ -93186,7 +93186,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/149:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/149:1)
 
 
-**‎שקערר **
+**‎שקערר**
 
 
 ###### Machberet Menachem, Letter Shin 149:2
@@ -93202,7 +93202,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/150:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/150:1)
 
 
-**‎שקף **
+**‎שקף**
 
 
 ###### Machberet Menachem, Letter Shin 150:2
@@ -93218,7 +93218,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/151:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/151:1)
 
 
-**‎שקץ **
+**‎שקץ**
 
 
 ###### Machberet Menachem, Letter Shin 151:2
@@ -93234,7 +93234,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/152:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/152:1)
 
 
-**‎שׁקר **
+**‎שׁקר**
 
 
 ###### Machberet Menachem, Letter Shin 152:2
@@ -93250,7 +93250,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/153:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/153:1)
 
 
-**‎שׂקר **
+**‎שׂקר**
 
 
 ###### Machberet Menachem, Letter Shin 153:2
@@ -93266,7 +93266,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/154:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/154:1)
 
 
-**‎שׁר **
+**‎שׁר**
 
 
 ###### Machberet Menachem, Letter Shin 154:2
@@ -93370,7 +93370,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/155:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/155:1)
 
 
-**‎שׂר **
+**‎שׂר**
 
 
 ###### Machberet Menachem, Letter Shin 155:2
@@ -93410,7 +93410,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/156:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/156:1)
 
 
-**‎שרב **
+**‎שרב**
 
 
 ###### Machberet Menachem, Letter Shin 156:2
@@ -93426,7 +93426,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/157:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/157:1)
 
 
-**‎שׂרג **
+**‎שׂרג**
 
 
 ###### Machberet Menachem, Letter Shin 157:2
@@ -93442,7 +93442,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/158:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/158:1)
 
 
-**‎שרד **
+**‎שרד**
 
 
 ###### Machberet Menachem, Letter Shin 158:2
@@ -93474,7 +93474,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/159:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/159:1)
 
 
-**‎שׂרט **
+**‎שׂרט**
 
 
 ###### Machberet Menachem, Letter Shin 159:2
@@ -93490,7 +93490,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/160:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/160:1)
 
 
-**‎שרך **
+**‎שרך**
 
 
 ###### Machberet Menachem, Letter Shin 160:2
@@ -93514,7 +93514,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/161:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/161:1)
 
 
-**‎שרע **
+**‎שרע**
 
 
 ###### Machberet Menachem, Letter Shin 161:2
@@ -93530,7 +93530,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/162:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/162:1)
 
 
-**‎שרעף **
+**‎שרעף**
 
 
 ###### Machberet Menachem, Letter Shin 162:2
@@ -93546,7 +93546,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/163:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/163:1)
 
 
-**‎שרף **
+**‎שרף**
 
 
 ###### Machberet Menachem, Letter Shin 163:2
@@ -93570,7 +93570,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/164:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/164:1)
 
 
-**‎שרץ **
+**‎שרץ**
 
 
 ###### Machberet Menachem, Letter Shin 164:2
@@ -93594,7 +93594,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/165:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/165:1)
 
 
-**‎שרק **
+**‎שרק**
 
 
 ###### Machberet Menachem, Letter Shin 165:2
@@ -93610,7 +93610,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/166:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/166:1)
 
 
-**‎שׂרק **
+**‎שׂרק**
 
 
 ###### Machberet Menachem, Letter Shin 166:2
@@ -93634,7 +93634,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/167:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/167:1)
 
 
-**‎שרש **
+**‎שרש**
 
 
 ###### Machberet Menachem, Letter Shin 167:2
@@ -93658,7 +93658,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/168:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/168:1)
 
 
-**‎שרת **
+**‎שרת**
 
 
 ###### Machberet Menachem, Letter Shin 168:2
@@ -93674,7 +93674,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/169:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/169:1)
 
 
-**‎שׁ **
+**‎שׁ**
 
 
 ###### Machberet Menachem, Letter Shin 169:2
@@ -93722,7 +93722,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/170:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/170:1)
 
 
-**‎שׂ **
+**‎שׂ**
 
 
 ###### Machberet Menachem, Letter Shin 170:2
@@ -93746,7 +93746,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/171:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/171:1)
 
 
-**‎שׁש **
+**‎שׁש**
 
 
 ###### Machberet Menachem, Letter Shin 171:2
@@ -93778,7 +93778,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/172:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/172:1)
 
 
-**‎שׂשׂ **
+**‎שׂשׂ**
 
 
 ###### Machberet Menachem, Letter Shin 172:2
@@ -93794,7 +93794,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/173:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/173:1)
 
 
-**‎ששא **
+**‎ששא**
 
 
 ###### Machberet Menachem, Letter Shin 173:2
@@ -93810,7 +93810,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/174:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/174:1)
 
 
-**‎שת **
+**‎שת**
 
 
 ###### Machberet Menachem, Letter Shin 174:2
@@ -93874,7 +93874,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/175:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/175:1)
 
 
-**‎שתל **
+**‎שתל**
 
 
 ###### Machberet Menachem, Letter Shin 175:2
@@ -93890,7 +93890,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/176:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/176:1)
 
 
-**‎שׁתם **
+**‎שׁתם**
 
 
 ###### Machberet Menachem, Letter Shin 176:2
@@ -93906,7 +93906,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/177:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/177:1)
 
 
-**‎שתן **
+**‎שתן**
 
 
 ###### Machberet Menachem, Letter Shin 177:2
@@ -93922,7 +93922,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/178:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/178:1)
 
 
-**‎שתע **
+**‎שתע**
 
 
 ###### Machberet Menachem, Letter Shin 178:2
@@ -93938,7 +93938,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/179:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Shin/r/179:1)
 
 
-**‎שתק **
+**‎שתק**
 
 
 ###### Machberet Menachem, Letter Shin 179:2
@@ -93987,7 +93987,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/1:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/1:1)
 
 
-**‎תא **
+**‎תא**
 
 
 ###### Machberet Menachem, Letter Tav 1:2
@@ -94003,7 +94003,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/2:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/2:1)
 
 
-**‎תא **
+**‎תא**
 
 
 ###### Machberet Menachem, Letter Tav 2:2
@@ -94019,7 +94019,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/3:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/3:1)
 
 
-**‎תאב **
+**‎תאב**
 
 
 ###### Machberet Menachem, Letter Tav 3:2
@@ -94035,7 +94035,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/4:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/4:1)
 
 
-**‎תאו **
+**‎תאו**
 
 
 ###### Machberet Menachem, Letter Tav 4:2
@@ -94051,7 +94051,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/5:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/5:1)
 
 
-**‎תאם **
+**‎תאם**
 
 
 ###### Machberet Menachem, Letter Tav 5:2
@@ -94067,7 +94067,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/6:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/6:1)
 
 
-**‎תאן **
+**‎תאן**
 
 
 ###### Machberet Menachem, Letter Tav 6:2
@@ -94083,7 +94083,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/7:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/7:1)
 
 
-**‎תאר **
+**‎תאר**
 
 
 ###### Machberet Menachem, Letter Tav 7:2
@@ -94107,7 +94107,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/8:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/8:1)
 
 
-**‎תב **
+**‎תב**
 
 
 ###### Machberet Menachem, Letter Tav 8:2
@@ -94131,7 +94131,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/9:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/9:1)
 
 
-**‎תבל **
+**‎תבל**
 
 
 ###### Machberet Menachem, Letter Tav 9:2
@@ -94147,7 +94147,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/10:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/10:1)
 
 
-**‎תבן **
+**‎תבן**
 
 
 ###### Machberet Menachem, Letter Tav 10:2
@@ -94163,7 +94163,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/11:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/11:1)
 
 
-**‎תדר **
+**‎תדר**
 
 
 ###### Machberet Menachem, Letter Tav 11:2
@@ -94179,7 +94179,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/12:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/12:1)
 
 
-**‎תה **
+**‎תה**
 
 
 ###### Machberet Menachem, Letter Tav 12:2
@@ -94195,7 +94195,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/13:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/13:1)
 
 
-**‎תו **
+**‎תו**
 
 
 ###### Machberet Menachem, Letter Tav 13:2
@@ -94211,7 +94211,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/14:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/14:1)
 
 
-**‎תוה **
+**‎תוה**
 
 
 ###### Machberet Menachem, Letter Tav 14:2
@@ -94227,7 +94227,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/15:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/15:1)
 
 
-**‎תז **
+**‎תז**
 
 
 ###### Machberet Menachem, Letter Tav 15:2
@@ -94243,7 +94243,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/16:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/16:1)
 
 
-**‎תהרא **
+**‎תהרא**
 
 
 ###### Machberet Menachem, Letter Tav 16:2
@@ -94259,7 +94259,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/17:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/17:1)
 
 
-**‎תחש **
+**‎תחש**
 
 
 ###### Machberet Menachem, Letter Tav 17:2
@@ -94275,7 +94275,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/18:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/18:1)
 
 
-**‎תחת **
+**‎תחת**
 
 
 ###### Machberet Menachem, Letter Tav 18:2
@@ -94299,7 +94299,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/19:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/19:1)
 
 
-**‎תיש **
+**‎תיש**
 
 
 ###### Machberet Menachem, Letter Tav 19:2
@@ -94315,7 +94315,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/20:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/20:1)
 
 
-**‎תך **
+**‎תך**
 
 
 ###### Machberet Menachem, Letter Tav 20:2
@@ -94355,7 +94355,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/21:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/21:1)
 
 
-**‎תכלת **
+**‎תכלת**
 
 
 ###### Machberet Menachem, Letter Tav 21:2
@@ -94371,7 +94371,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/22:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/22:1)
 
 
-**‎תכן **
+**‎תכן**
 
 
 ###### Machberet Menachem, Letter Tav 22:2
@@ -94387,7 +94387,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/23:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/23:1)
 
 
-**‎תל **
+**‎תל**
 
 
 ###### Machberet Menachem, Letter Tav 23:2
@@ -94427,7 +94427,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/24:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/24:1)
 
 
-**‎תלג **
+**‎תלג**
 
 
 ###### Machberet Menachem, Letter Tav 24:2
@@ -94443,7 +94443,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/25:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/25:1)
 
 
-**‎תלם **
+**‎תלם**
 
 
 ###### Machberet Menachem, Letter Tav 25:2
@@ -94459,7 +94459,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/26:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/26:1)
 
 
-**‎תלע **
+**‎תלע**
 
 
 ###### Machberet Menachem, Letter Tav 26:2
@@ -94491,7 +94491,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/27:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/27:1)
 
 
-**‎תם **
+**‎תם**
 
 
 ###### Machberet Menachem, Letter Tav 27:2
@@ -94507,7 +94507,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/28:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/28:1)
 
 
-**‎תמד **
+**‎תמד**
 
 
 ###### Machberet Menachem, Letter Tav 28:2
@@ -94523,7 +94523,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/29:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/29:1)
 
 
-**‎תמה **
+**‎תמה**
 
 
 ###### Machberet Menachem, Letter Tav 29:2
@@ -94539,7 +94539,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/30:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/30:1)
 
 
-**‎תמך **
+**‎תמך**
 
 
 ###### Machberet Menachem, Letter Tav 30:2
@@ -94555,7 +94555,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/31:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/31:1)
 
 
-**‎תמל **
+**‎תמל**
 
 
 ###### Machberet Menachem, Letter Tav 31:2
@@ -94571,7 +94571,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/32:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/32:1)
 
 
-**‎תמר **
+**‎תמר**
 
 
 ###### Machberet Menachem, Letter Tav 32:2
@@ -94587,7 +94587,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/33:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/33:1)
 
 
-**‎תן **
+**‎תן**
 
 
 ###### Machberet Menachem, Letter Tav 33:2
@@ -94627,7 +94627,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/34:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/34:1)
 
 
-**‎תנוך **
+**‎תנוך**
 
 
 ###### Machberet Menachem, Letter Tav 34:2
@@ -94643,7 +94643,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/35:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/35:1)
 
 
-**‎תנור **
+**‎תנור**
 
 
 ###### Machberet Menachem, Letter Tav 35:2
@@ -94659,7 +94659,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/36:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/36:1)
 
 
-**‎תּס **
+**‎תּס**
 
 
 ###### Machberet Menachem, Letter Tav 36:2
@@ -94675,7 +94675,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/37:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/37:1)
 
 
-**‎תע **
+**‎תע**
 
 
 ###### Machberet Menachem, Letter Tav 37:2
@@ -94691,7 +94691,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/38:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/38:1)
 
 
-**‎תּעב **
+**‎תּעב**
 
 
 ###### Machberet Menachem, Letter Tav 38:2
@@ -94707,7 +94707,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/39:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/39:1)
 
 
-**‎תער **
+**‎תער**
 
 
 ###### Machberet Menachem, Letter Tav 39:2
@@ -94723,7 +94723,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/40:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/40:1)
 
 
-**‎תף **
+**‎תף**
 
 
 ###### Machberet Menachem, Letter Tav 40:2
@@ -94739,7 +94739,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/41:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/41:1)
 
 
-**‎תפר **
+**‎תפר**
 
 
 ###### Machberet Menachem, Letter Tav 41:2
@@ -94755,7 +94755,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/42:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/42:1)
 
 
-**‎תפש **
+**‎תפש**
 
 
 ###### Machberet Menachem, Letter Tav 42:2
@@ -94771,7 +94771,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/43:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/43:1)
 
 
-**‎תץ **
+**‎תץ**
 
 
 ###### Machberet Menachem, Letter Tav 43:2
@@ -94787,7 +94787,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/44:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/44:1)
 
 
-**‎תק **
+**‎תק**
 
 
 ###### Machberet Menachem, Letter Tav 44:2
@@ -94803,7 +94803,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/45:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/45:1)
 
 
-**‎תקל **
+**‎תקל**
 
 
 ###### Machberet Menachem, Letter Tav 45:2
@@ -94819,7 +94819,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/46:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/46:1)
 
 
-**‎תקן **
+**‎תקן**
 
 
 ###### Machberet Menachem, Letter Tav 46:2
@@ -94835,7 +94835,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/47:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/47:1)
 
 
-**‎תקע **
+**‎תקע**
 
 
 ###### Machberet Menachem, Letter Tav 47:2
@@ -94867,7 +94867,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/48:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/48:1)
 
 
-**‎תקף **
+**‎תקף**
 
 
 ###### Machberet Menachem, Letter Tav 48:2
@@ -94883,7 +94883,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/49:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/49:1)
 
 
-**‎תר **
+**‎תר**
 
 
 ###### Machberet Menachem, Letter Tav 49:2
@@ -94963,7 +94963,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/50:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/50:1)
 
 
-**‎תרגל **
+**‎תרגל**
 
 
 ###### Machberet Menachem, Letter Tav 50:2
@@ -94979,7 +94979,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/51:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/51:1)
 
 
-**‎תרז **
+**‎תרז**
 
 
 ###### Machberet Menachem, Letter Tav 51:2
@@ -94995,7 +94995,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/52:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/52:1)
 
 
-**‎תרן **
+**‎תרן**
 
 
 ###### Machberet Menachem, Letter Tav 52:2
@@ -95011,7 +95011,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/53:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/53:1)
 
 
-**‎תרשיש **
+**‎תרשיש**
 
 
 ###### Machberet Menachem, Letter Tav 53:2
@@ -95027,7 +95027,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/54:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/54:1)
 
 
-**‎תש **
+**‎תש**
 
 
 ###### Machberet Menachem, Letter Tav 54:2
@@ -95043,7 +95043,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/55:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/55:1)
 
 
-**‎תתח **
+**‎תתח**
 
 
 ###### Machberet Menachem, Letter Tav 55:2
@@ -95059,7 +95059,7 @@ It is divided into two categories: one is the "quarter hin" (Exodus 29:40), Wedn
 [https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/56:1](https://torahapp.org/share/book/Machberet%20Menachem/s/Letter%20Tav/r/56:1)
 
 
-**‎ת **
+**‎ת**
 
 
 ###### Machberet Menachem, Letter Tav 56:2

@@ -1,10445 +1,3 @@
-# Tosafot Yom Tov on Mishnah Menachot
-
-תוספות יום טוב על משנה מנחות
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Kodashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 376, License: Public Domain)
-
-
-## Mishnah Menachot, Introduction
-
-###### Tosafot Yom Tov on Mishnah Menachot, Mishnah Menachot, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/s/Mishnah%20Menachot,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/s/Mishnah%20Menachot,%20Introduction/r/1)
-
-
-עיין בפתיחה למסכת זבחים
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:1)
-
-
-**שנקמצו**. עבודה קמייתא נקט וה"ה נתינה בכלי והולכה והקטרה כדקתני סיפא. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:2)
-
-
-**שלא לשמן**. פירש הר"ב כגון שהתנדב מנחת מרחשת והביאה וקמצה הכהן לשם מחבת. דהיינו שינוי קודש כדמפרש בסופו לשם מנחת חוטא כו' וה"ה שינוי בעלים. תוספות. ועיין בפירש הר"ב דריש זבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:3)
-
-
-**אלא שלא עלו לבעלים משום חובה**. כתב הר"ב ה"מ למתני ולא עלו כו'. לאשמועינן דאסור לשנויי בה. גמרא אב"א סברא משום דמשני בה כל הני לישני וליזל. אב"א קרא ועשית כאשר נדרת לה' נדבה. נדבה נדר הוא כו' אלא כו' ואם לאו. יהא נדבה [כדפירש הר"ב בריש זבחים] ונדבה מי שרי לשנויי בה פירש"י והכתיב (ויקרא ג׳:א׳) ואם זבח שלמים קרבנו שתהא זביחה לשם שלמים ועמ"ש בריש זבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:4)
-
-
-**חוץ ממנחת חוטא ומנחת קנאות**. כתב הר"ב ומנחת עומר כו' פסולה כו' הואיל ובאה להתיר חדש כו'. הרמב"ם בפירושו ומימרא דרב הוא ולדידיה אף אשם נזיר ואשם מצורע הואיל ובאו להכשיר ולא הכשירו כדאיתא בגמרא דף ד' ויש לתמוה דלא כתבו בזבחים ג"כ הא דאשם נזיר ואשם מצורע. מאי אמרת דהא איתותב בהו א"כ בעומר נמי איתותב דבחדא מחתא נינהו וכן ראיתי בפט"ו מה' פה"מ דלא כתב להא דהעומר. וכן בפ"ז מה' תמידין לא פסל לעומר שקמץ שלא לשמו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:5)
-
-
-**שקמצן שלא לשמן כו'**. לשון הר"ב חשב באחת וכו' ע' ל' התוספות שהעתקתי. בספ"ג דב"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:6)
-
-
-**והלך**. ע' בפרק קמא דזבחים מ"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:7)
-
-
-**והקטיר**. במקום זריקה. ע' בפירש הר"ב במ"א פ"ק דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:1:8)
-
-
-**או שלא לשמן ולשמן**. כתב הר"ב דלא תימא לשמן ושלא לשמן. כו'. ע' במ"ב פ"ה דפסחים:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:1)
-
-
-**אחת מנחת חוטא ואחת כל המנחות**. ומשום דר"ש אמר טעמא דלא בעי מנחת חוטא לבונה ושמן שלא יהא קרבנו מהודר סד"א כי קמצי לה פסולין נמי תתכשר. קמ"ל. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:2)
-
-
-**קמץ בשמאל פסול**. דאמר קרא (שם ט') ויקרב את המנחה וימלא כפו ממנה כף זה איני יודע מהו כשהוא אומר (שם י"ד) ויצק על כף הכהן השמאלית כאן שמאלית הא כ"מ שנאמר כף אינו אלא ימין. ולגופיה לא איצטריך. שמאלית אחרינא כתיב כו'. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:3)
-
-
-**בן בתירא אומר יחזיר ויחזור ויקמוץ בימין**. כתב הר"ב וה"ה לכל הנך פסולין כו'. גמרא. וכתבו התוספות דיש לתמוה דלא עריב [פסול] שמאל בהדי פסולי דלעיל וי"ל משום דס"ד דשמאל כיון דאית ליה הכשרא ביה"כ [כדתנן ביומא רפ"ה ועיין מ"ש שם] [קבעה] עבודה. ולא תועיל בה חזרה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:4)
-
-
-**קמץ ועלה בידו צרור**. וא"ת מאי איריא עלה אפילו נשאר בשיריים נמי. דה"ל מנחה שחסרה קודם קמיצה ופסולה [כדתנן במשנה ה' פ"ג העשרון מיעוטו מעכב את רובו] וי"ל שאין רגילים לצמצם העשרון. שלא יהא בו מעט יותר. וא"ת ולר"י בן בתירא נימא דיחזור ויקמוץ ושמא סתם לן תנא דלא כוותיה א"נ יש לחלק בין קמיצה פסולה לקמיצה הנעשית מפסולין. תוספות. [*אבל הר"ב כתב דאה"נ דלבן בתירא כולן שוים]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:5)
-
-
-**צרור או גרגיר של מלח או קורט של לבונה**. כל הני למה לי צריכא דאי תנא צרור משום דלאו בת הקרבה היא אבל מלח דבת הקרבה היא [דלאחר שהיה הקומץ על המזבח היה מולחו דהכי אמר בפ"ג [דף כ'] יכול תהא מנחה כולה טעונה מלח ת"ל (ויקרא ב) על כל קרבנך. קרבן טעון מלח ואין כל המנחה טעונה מלח. [רש"י]] אימא תתכשר ואי תנא מלח דלא אקבע בהדי מנחה מעיקרא שאינו *) [ממלח] אלא הקומץ בלבד אבל לבונה דאיקבע בהדי מנחה מעיקרא אימא תתכשר קמ"ל. גמרא [דף י"א]. וכתב רש"י ואי קשיא ולאשמועינן לבונה וכ"ש צרור ומלח. תריץ אי תנא לבונה ברישא ה"נ דלא מיבעי ליה למתני צרור ומלח אלא הואיל ונקיט צרור ברישא תנא מלח ולבונה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:6)
-
-
-**או גרגיר מלח**. אין להביא מזה ראיה שמשליך המלח על כל המנחה שהרי כבר נתבאר בברייתא [דף כ'] שאין משליכים המלח אלא על הקומץ אלא דומיא דצרור ר"ל שאם נזדמן ונתערב עם הסולת שום דבר מזה ויעלה בידו. הרמב"ם בנא"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:7)
-
-
-**מפני שאמרו הקומץ היתר כו'**. ותיפוק ליה משום חציצה פירש"י דחוצץ בין ידו לקמח וחציצה פוסל א"נ חוצץ בין קמח לקמח כגון באמצע הקומץ וחולק את הקומץ ונראה כשני חצאי קומצין אמר רבי ירמיה מן הצד. פירש"י למעלה אצל גודל או למטה אצל קמיצה דליכא חציצה דהיינו מן הצד דלאחר שקמץ הופך גב ידו למטה כדי שלא יפול מן הקומץ כלום והוי גודל וקמיצה מן הצד. והשתא ליכא חציצה שאצל הקמח מוטל הצרור. אבל חסרון איכא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:8)
-
-
-**והחסר**. עיין משנה ה' פ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:9)
-
-
-**מבורץ**. פירש הר"ב מלא וגדוש. וז"ל הרמב"ם ובירוץ גדישת המדה ושם אותו התוספת שמוסיפין בגדישה בירוצין ע"כ ובערוך פירשו מלשון ריצה שהוא יוצא ורץ לחוץ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:10)
-
-
-**וחסר**. שקמצו בראשי אצבעותיו. אגב דמפרש יתר חוזר ומפרש חסר כיוצא בו אע"ג דצרור וגרגיר וקורט משום חסר הוא. תוספת:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:2:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:2:11)
-
-
-**פושט את אצבעותיו על פס ידו**. לשון הר"ב מכניס צדי אצבעותיו בקמח וכו'. וז"ל רש"י מכניס צדי אצבעותיו ודוחק בקמח והקמח נכנס בתוך ידו ע"כ ולא שיכניס ראשי אצבעותיו בקמח ופס ידו כלפי קמח וקומץ וא"נ שנותן גב ידו על הקמח והולך ידו עד שנכנס הקמח דרך צדו לתוך ידו דכל הני אבעיא לן בגמרא ועלו בתיקו. ומ"ש הר"ב וזה היה צריך לעשות במנחת מחבת ומרחשת הכי איתא בברייתא [דף י"א] וסתמא דמלתא ה"ה מאפה תנור ועיין רפ"ו ומ"ש שם ואע"ג דשלשתן נקמצות לאחר אפייה נקט הר"ב וכן בפירש"י ותוספות לתוך קמח. דהואיל ופותת שייך לקוראן קמח ועוד דמשכחת נקמצות קמח אותן שאין בהן שמן. מנחת חוטא וקנאות:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:1)
-
-
-**ריבה שמנה**. פירש הר"ב שנתן שני לוגין או יותר דחזו לב' מנחות פסול. דמאי איריא דתני ריבה שמנה ליתני ריבה לה שמן אלא הא קמ"ל דאע"ג דהפריש לה שני לוגין ולא אמרינן הואיל והאי חזי ליה והאי חזי ליה לא לפסול גמרא ולשיטת רש"י כ"ש כשריבה פחות מב' לוגין. אבל שיטת הרמב"ם בפי"א מהלכות פסולי המוקדשין דלא פסל אלא דוקא בשריבה שני לוגין. דומיא דשני קומצים בלבונה דבפחות לא מיפסל וקמ"ל דלא תימא דוקא דחולין ודחברתה אבל כי אפריש לה לא. ולכאורה נראה שהיא שיטת הר"ב אבל לפירושו למשנה ב' פ"ג יש לדקדק בהיפך דכשיטת רש"י ס"ל כמו שאכתוב שם בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:2)
-
-
-**וחסר שמנה**. כדאמרן לעיל דף ט' משמנה שאם חיסר כל שהוא פסול. רש"י ועיין במשנה ה' פ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:3)
-
-
-**חסר לבונתה**. כתב הר"ב אבל אם יש בה שני קרטין כו' [עיין מ"ש בפי"ג משנה ג'] ומ"ש הר"ב ואילו רבה לבונתה לא קתני דלא פסל אלא כשריבה יותר על שני קומצין דאז ריבה יותר מדאי דשני קומצין לגבי ב' קורטין הוה יותר מדאי הרבה משא"כ ב' לוגין לגבי לוג א':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:4)
-
-
-**הקומץ את המנחה לאכול שיריה בחוץ כו' הקומץ ונותן בכלי וכו'**. בד' עבודות הללו מפגלים במנחה דגמרינן מזבחים בהיקש כדאמרינן בריש פירקין דאתקש מנחה לחטאת ואשם ומההיא הקישא גמרינן מחשבה דפוסלת במנחה ומינה מה זבח נפגל בד' עבודות כו' אף מנחה כו' רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:5)
-
-
-**להקטיר קומצה בחוץ**. פירש הר"ב דכתיב ואם האכל יאכל וכו' ואינו נפגל ביום השלישי פירשתי בס"ד במשנה ג' פ"ב דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:6)
-
-
-**לאכול שיריה למחר**. דהיינו חוץ לזמנו דמנחה אינה נאכלת אלא ליום ולילה. דאתקש לחטאת ואשם [דזמנן כך כדתנן בפ"ה דזבחים] רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:7)
-
-
-**זה הכלל וכו'**. מכאן ולהלן עד סוף הפרק כבר שנינו כיוצא בזה לענין זבחים בפ"ב דזבחים ושם מפורש בס"ד [*ומ"ש הר"ב לא פסל לרבותא כ"כ דאפילו פסול ליכא ולשון רש"י כשר:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:8)
-
-
-**ובלבד שיקריב המתיר כמצותו**. פירש הר"ב הקומץ וה"ה לכולהו כמ"ש בזבחים פרק ב' משנה ג']:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:9)
-
-
-**כיצד קרב המתיר כמצותו כו'**. עמ"ש בזבחים ספ"ו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 1:3:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/1:3:10)
-
-
-**[*ונתן בכלי וכו'**. כתב הר"ב שבשלשת עבודות כו' כלומר באחת משלשת כו' וכן לשונו בהדיא במשנה דלקמן]:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:1:1)
-
-
-**מודה רבי יוסי בזה שהוא פגול**. כתב הר"ב מהו דתימא טעמא דרבי יוסי משום דסבר אין מפגלין בחצי מתיר כו'. וא"ת היכי מצית אמרת הכי הא בהדיא אמרינן בסיפא דטעמא משום דאין מתיר מפגל מתיר דהא אמר שהזבח דמו וכו' וי"ל דה"א דלדבריהם דרבנן קא"ל הכי. ומ"ש הר"ב. ואפילו רישא כי חשב בהקטרת קומץ עבודת חצי מתיר הוא. קמל"ן. דבהא מודה. וא"ת הא רבנן הן דס"ל בס"פ דאין מפגלין בחצי מתיר. וכן סתמא דמשנה ב' פ"ד דזבחים וא"כ מאי רבותא דאיצטריך לאשמועינן דר"י מודה לר"מ וחולק על רבנן. ועוד דא"כ חכמים דפליגי הכא אדר"י קאמרי מתיר מפגל את המתיר וא"כ כ"ש דסבירא להו דמפגלין בחצי מתיר וקשיא חכמים אחכמים ולא עוד אלא שהר"ב והרמב"ם פסקו בין הכא ובין לקמן כחכמים וקשיא הלכתא אהלכתא. וראיתי בפירש"י דף י"ד שכתב דהכא לכ"ע מפגלין בחצי מתיר ואפילו לרבנן דר"מ. ומשום דהכא חשיב בשעת עבודה שלימה שהיא קמיצה דליכא בלבונה. אבל לקמן מיירי דמפגל בהקטרה. דכיון דאיכא נמי הקטרת לבונה. בהא קאמרי דאין מפגלין בחצי מתיר. וכן בשחט אחד מן הכבשים דסיפא ע"כ. וכן בפירוש המשנה דס"פ מפרש רש"י פיגל בקומץ בהקטרת קומץ וממנו העתיק שם הר"ב. אבל אילו נחת הר"ב לדקדק בכך. דמש"ה מפרש בהקטרה. דלא תקשה אדהכא. א"כ בכאן לא ה"ל לפרש. ואפילו רישא כי חשב בהקטרת קומץ כו' קמ"ל דמודה דמפגלין דהא בהקטרה אמרינן דלרבנן אין מפגלין והדרא קושיין לדוכתה. אלא נ"ל דודאי דהר"ב לא דייק בהכי לחלק בין עבודה לעבודה. ואף הרמב"ם לא מחלק בכך. שכן במתניתין דס"פ מפרש פיגל בקומץ בשעת הקמיצה ואע"ג דלדידיה ליקוט הלבונה נמי עבודה. כמו קמיצה. שכך מפורש בדבריו שם. ובחבורו פי"ו מהלכות פה"מ. וא"כ קמיצה שייכא נמי בלבונה. דהיינו ליקוט. ומש"ה אין מפגלין בה שהוא חצי מתיר. דמ"מ קשיא דלדידיה ה"נ הכא הקומץ חצי עבודה היא. ואמאי ס"ל לכ"ע דמפגלין. הלכך נראה בעיני דלהרמב"ם ואף להר"ב הא דאמרן הכא דמודה. היינו לר"מ הוא דמודה. ואע"ג דלאו רבותא הוא קושטא דמלתא מה דס"ל ר"י הוא דקמל"ן. אבל חכמים דר"י ודאי דס"ל דאין מפגלין דלא תקשה אחכמים דלקמן. והא דסבירא ליה הכא דמתיר מפגל המתיר לא דכ"ש דמפגלין בחצי מתיר. אלא ס"ל דאין מפגלין ואפ"ה מפגל המתיר. כדאיתא בהדיא בגמרא ס"פ דף י"ז אמרי חריפי דפומבדיתא הקטרה מפגלת הקטרה ואפילו לרבנן דאמרי אין מפגלין בחצי מתיר. ה"מ היכא דחישב ביה בשיריים ולבונה במלתה קיימא. אבל הכא דחישב ליה בלבונה. כמה דחישב ליה בכוליה מתיר דמי. ואף על גב דבעיקר הדין דהקטרה מפגלת ההקטרה. פליג רב חסדא ומשמיה דרב וס"ל דאין הקטרה מפגלת הקטרה. והרמב"ם פסק כך בפרק הנזכר. לא פליג אלא בהקטרה והקטרה אבל בקמץ וחישב להקטיר לא פליג. והיינו דהרמב"ם וכן הר"ב אסברא להו במלתייהו דחכמים בקמץ. כך נראה לי:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:2:1)
-
-
-**בזיכין**. תרגום כפותיו בזיכוהי. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:2:2)
-
-
-**לאכול אחד מן הסדרים למחר**. כתב הר"ב זמן אכילתו כל אותו השבת כו' ומסיים הרמב"ם. כמו שביאר ביום השבת ביום השבת יערכנו (ויקרא כ״ד:ח׳) ע"כ. ולא הבינותי ראיה זו שזה על הסידור הוא שנאמר ולכן נ"ל דילפינן לה מדכתיב (שם) ואכלהו במקום קדוש כי קודש קדשים הוא לו. ומדקרייה קדש קדשים איכא למילף דזמן אכילתו נמי כאכילת קדש קדשים שהוא ליום ולילה [*ומעתה אין אנו צריכין למ"ש הר"ב. למחר. כלומר שלא בזמנו ועוד דבהדיא תנן פי"א משנה ז' שנאכלין לערב]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:2:3)
-
-
-**אותה חלה ואותו סדר פיגול כו'**. דאע"ג שהכתוב עשאן גוף אחד. פירשו התוספות דכתיב (שם כ"ג) לחם תנופה. היינו לעכובי דמעכבי אהדדי. מצינו נמי שעשאו שני גופים דכתיב (שם) שתים שני עשרונים. וכתבו התוספות וסדרי דלחם הפנים ילפינן משתי לחם אפילו למאן דלא יליף מילתא ממילתא. דהכא דמי אהדדי טפי:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:3:1)
-
-
-**התודה מפגלת את הלחם כו' הכבשים מפגלים את הלחם וכו'**. כתב הר"ב שהלחם בא בשביל התודה והוא טפל לה וכו'. וכן שני כבשים וכו' גמרא. פירש"י תודה עיקר ולחם טפל דשחיטת תודה מקדשת ללחם כדאמרי' בפ' התודה יקריב קרבנו מלמד שאין הלחם קדוש. אלא בשחיטת הזבח. וכן שחיטת כבשים מקדשים ללחם. עיין פ"ד משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:3:2)
-
-
-**לאכול ממנה למחר**. או יזרוק דמה. או שיקטיר אימוריה למחר. הרמב"ם פי"ז מהלכות פסולי המוקדשין:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:4:1)
-
-
-**הזבח מפגל את הנסכים**. לשון הר"ב והשותה מהן ענוש כרת. וכך פירש רש"י ולא ידעתי למה דקדקו לפרש על היין ולא כללו ג"כ הסולת דהא פלוגתייהו דר"מ ורבנן בפ' ב"ש דמייתי לה הר"ב וה"נ בגמרא. מיירי אף בסולת כדמוכח התם כמ"ש שם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:4:2)
-
-
-**משקדשו בכלי**. עיין במשנה ד' פ"ז:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:5:1)
-
-
-**פיגל בקומץ**. לשון הר"ב בהקטרת קומץ. וכן לשון רש"י. ועיין בריש פרקין. מה שהארכתי בזה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:5:2)
-
-
-**מודים חכמים לר"מ במנחת חוטא ובמנחת קנאות וכו'**. הא ל"ל למתני כלל פשיטא. מי איכא מתיר אחרינא אלא דברישא לא מכשרי אלא פסול. וקמל"ן דטעמא משום דגזרינן בקומץ אטו קומץ דמנחת חוטא דדמי ליה. וטעמא דלבונה משום דגזרי אטו לבונה הבאה בבזיכין וכבש אטו כבש חבירו ובזך אטו בזך חבירו. גמרא דף י"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 2:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/2:5:3)
-
-
-**שחט אחד מן הכבשים כו'**. עיין בפירוש הר"ב בסוף מתניתין דריש פרקין:
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:1:1)
-
-
-**רבי אליעזר פוסל**. פירש הר"ב. דכתיב ואם האכל יאכל כו'. וא"כ מדאורייתא קאמר. ואפילו כרת חייב וכתבו התוספות תימא דלא הל"ל ר"א פוסל אלא מפגל מיבעי ליה י"ל דאיירי נמי בחוץ למקומו. ע"כ. ומ"ש הר"ב. כך פוסלת מחשבת אכילת אדם כו'. למזבח וכו'. מסיימינן בגמרא. ומאכילת מזבח לאדם. ומ"ש הר"ב מדאפקינהו רחמנא לתרוייהו בלשון אכילה. כתבו התוספות תימה תינח דאכילת מזבח לאדם. אבל [אכילת] אדם לאכילת מזבח מנלן. וי"ל דבפשטיה דקרא קיימו שתי האכילות אבשר זבח תודת שלמיו וקצת קשה דמזה לא משנו רבנן מידי. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:1:2)
-
-
-**לאכול כחצי זית כו' ל' רש"י**. הא משנה יתירה דהא תנן בספ"ק אלא לר"א איצטריך. דאע"ג דפסל ר"א במחשבה שלא כדרכו אטו כדרכו ופסיל מדרבנן הכא (לגזור) [לא גזר] פחות מכזית. אטו כזית. עכ"ל. וזה לא יתכן. אלא אליביה דמ"ד דר"א מדרבנן פסל. כדאיתא בגמרא דתרי תנאי אליביה דר"א. אבל למאי דפירש הר"ב דמקרא דריש ליה מדאורייתא קא פסיל וכדמסקו התוספות וכמ"ש לעיל. ומ"מ נ"ל ליישב ג"כ דהיא גופא קמ"ל דלא תימא דר"א מדרבנן פסל מטעם גזרה קמ"ל דבכחצי זית מכשיר ואם איתא דמדרבנן א"כ ה"נ לגזור אלא טעמיה ברישא דמדאורייתא הוא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:1)
-
-
-**לא יצק לא בלל**. וכסדר הזה שנוי במשנה ג' פ"ו. ולאו דוקא כמו שאפרש שם בס"ד. ועיין לקמן בדבור לא מלח לא הניף וכו' ועיין מ"ש במשנה ד' פ"י. ומ"ש הר"ב דיציקה מעכבת. פירש"י דהא נאמר יציקה במנחת הסולת ונשנית במנחת מחבת. ואמרינן כ"מ שהחזיר ושנה הכתוב בתורת מנחה אינו אלא לעכב. ע"כ. ומ"ש הר"ב דמקמיצה ואילך מצות כהונה דאמר קרא (ויקרא ב׳:ב׳) והביאה אל בני אהרן הכהנים וקמץ. גמרא. ומ"ש הר"ב דבלילה ודאי אינה מעכבת. דא"ר זירא כל הראוי לבילה אין בילה מעכבת כו' וכתבו הר"ב במ"ד פי"ב. וכתבו התוספות ואע"ג שהחזיר הכתוב במחבת ומרחשת ומאפה תנור ובנשיאים תריסר זמני לא משתמט קרא דלכתוב בשום דוכתא ובללת בשמן ל' צווי ומיהו כיון דכתב רחמנא בילה סברא הוא דנבעי לכל הפחות ראוי לבילה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:2)
-
-
-**לא פתת**. [*הגהתי בפירש הר"ב תיבת כדכתיב ואע"פ שדברי הר"ב מפרש"י מועתקים גם שם נ"ל להגיה כן]. ומה שפירש הר"ב אם לא פתת אלא כדי קמיצה כשר. וכ"פ רש"י ומשמע בכדי קמיצה מיהו מעכבי ולא ידענא אמאי דהא לא שינה עליו הכתוב ורש"י מסיים כדאמרינן באלו מנחות. ע"כ. ודקדקתי באותו הפרק ולא מצאתי דבר. ועוד דלקמן גבי או שפתתן פתים מרובין עבדינן צריכותא בגמרא וכדכתב הר"ב. ואי איתא דלא פתת. היינו השיריים. מאי קושיא דודאי צריכה וצריכה דלא פתת בשירים ופתיתין מרובות מכדי הקומץ. וגם הרמב"ם לא פירש מידי בלא פתת. ש"מ כמשמעו דלא פתת כלל. וכן לא כתב בחבורו פי"ג מה' מה"ק דפתיתה בכדי קמיצה מעכבא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:3)
-
-
-**לא מלח**. פירש הר"ב כל המנחה כלה. אלא הקומץ דאלו מליחת הקומץ מעכבת היא כדתניא דף כ' יכול תהא מנחה כולה טעונה מלח. ת"ל קרבן דכתיב (ויקרא ב׳:י״ג) וכל קרבן מנחתך במלח תמלח. קרבן טעון מלח. ואין מנחה כולה טעונה מלח. ומדכתיב ביה ברית. שנאמר (במדבר י״ח:י״ט) ברית מלח עולם היא אמרינן בגמרא דכמאן דשנה ביה קרא דמיא. דעל כל קרבנך תקריב מלח. מצריך ליה בברייתא. ואין להאריך בזה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:4)
-
-
-**לא מלח לא הניף כו'**. לא דקדק בסדר דתנופה קודמת למליחה. כדתניא והניף והגיש וקמץ ומלח והקטיר. תוספות. ועמ"ש בריש מתניתין. ומ"ש במ"ד פ"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:5)
-
-
-**[*לא הגיש**. כתב הר"ב בקרן כו'. עיין במ"ה פ"ה]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:6)
-
-
-**נתערב קומצה בקומץ חברתה כו'**. כשירה. לרבנן דעולין אין מבטלין זה את זה. ולר"י דמין במינו לא בטל כמ"ש במ"ו פ"ח דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:7)
-
-
-**וזו בלילתן רכה**. פירש הר"ב מנחת נסכים ושל כהן משיח כו'. כדכתיב במנחת נסכים. עשרון בלול ברביעית ההין שמן. והוא לכבש. וזה נזכר ראשונה בכתוב. ועוד כתוב נסכי איל שני עשרונים בשלישית ההין שהן ד' לוגין. ונסכי פר ועגל ג' עשרונים בחצי ההין. שהוא ו' לוגין. והיינו דהרמב"ם פי'. דאם נתערב מנחת כ"ג. עם מנחת נסכים נמי דינא הכי. ור"ל מנחת נסכי איל פר ועגל. ומפירושו משמע עוד דנסכי כבש נמי. שפירש דמנחת כ"ג בעי ג' לוגין. יותר על השמן שנתבשלה בו. אבל לא מצאתי כך בחבורו פי"ג מהל' [מעשה] הקרבנות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:2:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:2:8)
-
-
-**והן בולעות זו מזו**. פירש הר"ב הקומץ בולע ממנחת נסכים וכו' ורבה שמנן [של מנחות] הללו על הקומץ ומבטלות ליה. דמשום ריבה שמנה דמ"ג פ"ק לא מיפסלא כדכתיבנא התם דשיטת הר"ב דלא הוה ריבה אלא בלוג. והכא אע"ג דבלע. מ"מ ודאי דנשאר ג"כ בשל נסכים. ועוד דקומץ לא בלע לוג. ולא אמרינן דהא דבעינן ריבה לוג. היינו לכל עשרון. אבל לקומץ סגי בלפי ערך. אלא לעולם לא מיפסלא משום ריבה שמנה אלא בלוג דוקא. והלכך ליכא למיפסל הכא. אלא מטעם ביטול. והיינו דבגמרא פרכינן. וכי בלעו זו מזו מאי הוי מין במינו הוא. אמר רבא קסבר ר"י כל שהוא מין במינו. ודבר אחר. סלק את מינו כמי שאינו ושאינו מינו רבה עליו ומבטלו. ואי טעמא דפסולה משום פסול דריבה שמנה הוא. מאי קושיא דמין במינו הוא. ולפיכך לא הבינותי דברי רש"י ותוספות שפירשו במשנתנו דטעמא [דפסולה] משום פסלות דריבה שמנה הוא. והרי בין להמקשן ובין להתרצן. לא הוי טעמא משום הכי. ומ"ש הר"ב אבל מנחת נסכים כשרה ולא הוי כרבה שמנה כיון דשלא מדעת ערבו השמן שבולעתו בטל לגבה. הא מלתא ודאי צריכה רבה דהא כיון דמשום בטול נגעו בה ומפרש הר"ב שהשמן מבטל הסולת היכי שייך הכא למימר דשמן של הקומץ אף אם יבלע כולו במנחת נסכים שיבטלנו. ואמאי תלי לה בכיון דשלא מדעת עירבו. (ועוד) אפילו ערבו מדעת נמי הא אמרינן דלא פסלינן אלא בריבה לוג. וכי תימא דשיטת הר"ב כרש"י דריבה שמנה אפי' בכל שהוא. ודמפרש פסלות דקומץ משום דמתבטל. היינו טעמא דלא שייך פסול ריבה שמנה. אלא כשהוא מדעת. ובהא פליג ארש"י ומש"ה בקומץ שיכול השמן דנסכים לבטל הסולת מש"ה מפסל אבל דנסכים איפכא הוה דשמן מתבטל במיעוטו וריבה שמנה לא הוה אלא כשהוא מדעת. דאפ"ה לא ניחא להר"ב דמאי ריבה שמנה שייך הכא במנחת נסכים. דודאי דאע"ג דבולעות זו מזו ושמן שבזו נבלע בזו. מ"מ ודאי דעבה בלע טפי מן הרכה. ממה שיבלע הרכה מן העבה. וכן פירשו רש"י ותוספות דמנחת נסכים חסר שמנה וכתבו דאה"נ דפסולה והא דקתני פסולה ולא קתני פסולות משום דכולה מתניתין בלישנא דחדא מנחה איירי ורישא נמי הכי תנן נתערב קומצה בקומץ חברתה [וכו'] כשרה. וה"ל למתני כשרות. וסיימו התוספות בששתיהן בלילתן עבה או רכה אע"פ שבולעות זו מזו לא חשיב לא ריבה שמנה ולא חיסר שמנה ולא מפסלה ע"כ. וכתבו עוד התוספות דבגמרא מין בשאינו מינו חשיב ליה משום דאמרינן סלק את מינו כמו שאינו ושאינו מינו רבה עליו ומבטלו שהסולת של הקומץ רבה [עליו] השמן של מנחת נסכים ומבטלו ותימא דמהאי טעמא נמי לפסול לר"י נתערב קומצה בקומץ חברתה וזה הוא תימה לומר דמשום דבלילתן שוה אין זו בולעת מזו. ועוד תמהו תמיהות אחרות מהסוגיא דאמתניתין דלקמן דמשנינן בדר' זירא שאכתוב שם ואין להאריך בזה. ומיהו נראה ליישב דברי הר"ב כדאמרן דס"ל כשיטת רש"י בריבה שמנה דאפילו בכ"ש אלא דפליג עליה וס"ל דוקא כשערבו מדעת והא דקשיא לן בגוה מאי ריבה שמנה איכא בנסכים אדרבא הא חסר שמנה דהעבה בלעה טפי ל"ק כיון דהסולת דהקומץ מתבטל נמצא שכל השמן בין דנסכים בין דקומץ הוא קיים עם סולת הנסכים. דסלת דקומץ ליתא שמתבטל. ולפיכך הוה ריבה שמנה בנסכים [*וזו הסברא דהנתבטל כמאן דליתא תמצא ג"כ בפירש"י ד' כ"ג ע"ב] וע' במ"ד פ"ט ובמשנה ד' פי"ב:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:3:1)
-
-
-**אם יכול לקמוץ כו' כשרות**. גמרא והא לרבנן עולין אין מבטלין זה את זה הא מין במינו בטל [עמ"ש בריש מתניתין דלעיל] כדר' זירא דאמר ר"ז נאמרה הקטרה בקומץ ונאמרה הקטרה בשירים פרש"י כי כל שאור וכל דבש לא תקטירו ממנו אשה לה' ואמרינן כל שממנו לאשים דהיינו שירים הרי הוא בבל תקטירו. אלמא איכא הקטרה [בשירים] ע"כ. מה הקטרה האמורה בקומץ אין הקומץ מבטל את חברו [כדתנן נתערב קומצה בקומץ חברתה ואפילו ר"י לא פליג] אף הקטרה האמורה בשירים אין שירים מבטלין את הקומץ ובהכי מתרצין לכולה מתניתין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:3:2)
-
-
-**הציץ מרצה**. כתב הר"ב דכתיב ונשא אהרן את עון הקדשים אינו נושא אלא עון טומאה שיש בה צד קל שהותרה מכללה בצבור דכתיב לרצון להם משמע דבר שהוא לרצון במקום אחר תוספות. ובגמרא ואימא עון שמאל דהותר מכללו בי"ה ומשני עון שהיה בו ודחיתיו [מפני כבוד הצבור] אבל דשמאל הכשירו כך הוא ואימא עון בעל מום שהותר בעופות אמר קרא [בפרשת מומין] לא ירצה כי לא לרצון יהיה לכם. גם בתוספות הביאו הותרו מכללן ותירצום ואין להאריך בזה ועיין בפירש הר"ב ספ"ח דזבחים ומש"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:3:3)
-
-
-**ואינו מרצה על היוצא**. כתב הר"ב ואע"ג שיש בו נמי צד קל שהותר מכללו כו' שבנוב וגבעון שלא היו שם קלעים וכן פירש רש"י. ותמיהני דבפ' בתרא דזבחים מ"ד תנן בנוב וגבעון ק"ק נאכלים לפנים מן הקלעים ובגמרא ליתא אלא שהותר מכללו בבמה ולכאורה אפשר דר"ל במת יחיד אלא דאי הכי משכחת לה הרבה שהותרו כדתנן להו בסוף זבחים וא"ת אה"נ תקשה הכי ואימא אותן שהותרו בבמת יחיד. וי"ל דלא חשיב הותרו מכללו אלא כשהותר בבמת צבור עצמה. לכך נראה בעיני דהא דאמרינן ואימא יוצא שהותר מכללו בבמה. ר"ל קדשים קלים שאין בנוב וגבעון לא מחנה ולא חומה וקדשים קלים נאכלים בכ"מ כדתנן התם. ורש"י דלא ניחא ליה לפרש כך. לשיטתו אזיל. דבמ"ד פ"ה דזבחים פירש דקדשים קלים אין נפסלים ביוצא. אבל גם שם הקשיתי לשאול בזה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:4:1)
-
-
-**וכמדת ר"י פסולה**. כתב הר"ב והוא שלא נשתייר דבר מן השירים שלא נטמא. הכי אמר רב בגמרא. דשיורא מילתא היא ואסיקנא דה"ה לשרוף ואבוד. והאי דקאמר נטמא רישייהו נקט. ומ"ש הר"ב והלכה כר"י ובצבור מודה כדתנן בפ"ז דפסחים מ"ד דהכי פסיק התם בגמרא דף ע"ח. עיין עוד מ"ש שם במ"ז בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:4:2)
-
-
-**רבי שמעון מכשיר**. כתב הר"ב דא"ק קדש קדשים היא כחטאת כו' וכ"מ שנאמר אצבע וכהונה אינו אלא ימין וכ"כ רש"י והדין עמהם דהכי מסקינן בפ"ק דמכילתין דף י"ח ובפרק ב' דזבחים דר"ש לא סגי ליה בכהונה לחוד אלא בעי אצבע בהדי כהונה דלא כדכתבינן במ"ה פרק ז' דזבחים דאו אצבע או כהונה דהתם אליבא דרבנן. [*וע' במ"ט פ"ג דמסכת פרה]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:1)
-
-
-**הקומץ מעוטו מעכב את רובו**. כתב הר"ב דאמר רחמנא מלא קומצו. וכ"כ הרמב"ם וקשה דילמא למצוה ולא לעכב אבל בגמ' א"ק. מלא קמצו תרי זימני ופירש"י בויקרא חד במנחת נדבה וחד במנחת חוטא. חד למצוה. וחד לעכב. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:2)
-
-
-**עשרון מעוטו מעכב את רובו**. גמרא מ"ט א"ק מסלתה שאם חסרה כל שהוא פסולה. פירש"י מרבויא [דה"א]. כ"כ ד' י"ט:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:3)
-
-
-**היין מיעוטו מעכב את רובו**. גמרא ככה פירש"י בנסכים [כתיב] ככה יעשה לשור האחד בפ' שלח לך:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:4)
-
-
-**השמן מעוטו מעכב את רובו**. גמרא דמנחת נסכים ככה. דמנחת נדבה אמר קרא ומשמנה פירש"י דף י"ט ה"א יתירה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:5)
-
-
-**הסלת והשמן מעכבין זא"ז**. כתב הר"ב דכתיב מגרשה ומשמנה וכ"כ הרמב"ם. ולא ידעתי היאך שמעינן עיכובא ובגמרא מסלתה ומשמנה [בשאר מנחות] מגרשה ומשמנה [במנחת העומר] ופירש"י שנה עליו הכתוב לעכב ע"כ וכ"כ התוספות וכן בדף י"ט בד"ה ושאני התם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:5:6)
-
-
-**הקומץ והלבונה מעכבים זה את זה**. כתב הר"ב דכתיב והרים וגו' על כל לבונתה וכ"כ הרמב"ם. וקשה מנלן לעכב. ובגמרא על כל לבונתה ואת כל הלבונה אשר על המנחה פירש"י שנה הכתוב לעכב:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:6:1)
-
-
-**שני שעירי יוה"כ כו'**. גמרא [חוקה] דכתיב באחרי מות והיתה זאת לחקה וחקה עכובא. שני כבשי עצרת הויה. נ"ל דכתיב על שני כבשים קדש יהיו בפ' אמור. ב' חלות הויה. סלת תהיינה. שני סדרים כו' חקה בלחם הפנים כתיב (ויקרא כ״ד:ט׳) מאשי ה' חק עולם וקאי אסדרים ואבזיכין. שני מינין [שבנזיר] דכתיב (במדבר ו) כן יעשה. שלשה שבפרה חקה (שם י"ט) זאת חקת התורה. ארבעה שבתודה דאתקש לנזיר דכתיב (ויקרא ו) על זבח תודת שלמיו ואמר מר שלמיו לרבות שלמי נזיר. ארבעה שבמצורע דכתיב (ויקרא י״ד:ב׳) זאת תהיה תורת המצורע. ארבעה שבלולב ולקחתם. לקיחה תמה. שבע הזיות שבפרה חקה כדלעיל. שבע הזיות של בין הבדים כו' דיה"כ כתיב חקה ואינך כדתניא ועשה לפר כו' לכפול בהזאות כמ"ש בפירש הר"ב במשנה ב' פ"ד דזבחים ועיין מ"ש בס"פ בשם הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:6:2)
-
-
-**ארבעה שבמצורע**. פירש הר"ב עץ ארז כו'. וכתבו התוספות אבל מים חיים לא חשיב לפי שהיה מערב בהם הדם כדכתיב וטבל אותם וגו'. תימה דלא חשיב הזאות דמצורע דמעכבי זו את זו. וי"ל דתני ושייר דהא לא חשיב נמי דפרים ואלים דחג דכתיב בהו כמשפט לעכב. ואיכא טובא. ע"כ. וכן הא דכתב הר"ב ארבע מתנות של ארבע קרנות דמזבח הזהב:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:1)
-
-
-**שבעה קני מנורה וכו'**. גמרא הויה כתיבא בהו. פירש"י כפתוריהם וקנותם ממנה יהיו (שמות כ״ה:ל״ו) ע"כ. וא"ת א"כ כפתורים נמי ליעכבו ותו איתא בגמרא סוף דף כ"ח גביעים כפתורים ופרחים מעכבי' זה את זה ותירצו התוספות דשמא לא חשיב להו משום דליתנהו בשאר מיני מתכות. ע"כ. כלומר דמרבינן למנורה שתיעשה אף משאר מיני מתכות וילפינן דלא הצריך הכתוב לכל הני אלא כשהיא באה זהב כדאיתא בגמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:2)
-
-
-**שבעה נרותיה**. בראש כל קנה וקנה הוה נר אחד כעין בזך ושם נותנין השמן והפתילות. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:3)
-
-
-**ואפילו כתב א' מעכבן**. פירש הר"ב אפילו אות אחת שהיא דבוקה כו' דכתיב וכתבתם כתיבה תמה ושלימה ובתפילין כתיב הויה והיו לטוטפות רש"י. ומ"ש הר"ב ובס"ת. גמרא דף ל'. וכתב ב"י טור י"ד סי' רע"ד דמוכתבתם למדו גם לס"ת:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:4)
-
-
-**ארבע ציציות מעכבות זו את זו**. לא אתמר בגמרא מנלן והרמב"ם פירש במשנה דלעיל וז"ל וכולן סמכו אותם לרמזים שיש בפסוקים שהן ראיה על שיהיו מעכבות אבל הענין קבלה בידינו. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 3:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/3:7:5)
-
-
-**[*רבי ישמעאל אומר ארבעתן ארבע מצות**. ונ"מ לענין סדין בציצית וטלית בעלת חמש. ולצאת בשבת בטלית שאינה מצוייצת כהלכתה כדאיתא בסוגיא. ואוקימתא בתרא. כתבה טור א"ח סי' י"ג]:
-
-
-
-## Chapter 4
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:1)
-
-
-**התכלת וכו' תפלה של יד וכו'**. ולא דברה המשנה בדיני הציצית והתפילין והמזוזה וענין מלאכתן והברכות שחייבים לברך עליהם וכל הענינים התלויין בהן וסבת זה בעיני לפי שהיו הדברים האלה מפורסמים בזמן חבור המשנה והיו ענינם ידועים ונהוגים ביד כל העם פרט וכלל ואין ענין מהן נפלא משום אדם ועל כן לא ראה לדבר בהם כמו שלא הסדיר התפלה ר"ל נוסחה ואיך יתנהג ש"צ לפי שהיה מפורסם ולא חברו בזה סדור אבל חברו ספר תלמוד וביארו. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:2)
-
-
-**התכלת אינה מעכבת את הלבן**. כתב הר"ב אע"ג דמצוה לתת שני חוטים של תכלת ושני חוטין של לבן. כ"כ רש"י ותוס' מדדרשי' גדיל שנים דאין גדיל פחות מב'. גדילים משמע ד'. וכתבו התוס' וא"ת מנלן דבעינן ב' חוטין לבן וב' חוטין תכלת דילמא לא קפיד קרא אלא דליהוי ארבע חוטין ואפילו חד מהאי מינא ותלתא מהאי מינא. וי"ל כיון דתרי מיני בעי רחמנא סברא הוא שיהיו שווין ע"כ. ומ"ש הר"ב או חוט אחד של תכלת וכו' זו היא דעת הרמב"ם דלא בעינן אלא חוט אחד דתכלת [*אבל סובר שיהיה] קצתו לבן דהא כופל לכל חוט עד שיהיו שמנה ונמצא מעכשיו שבעה דלבן ואחד דתכלת והתוספות כתבו דבספרי משמע הכי דפתיל תכלת חד חוט אבל סוברים דגמרא דידן פליג אדספרי. ודברי הר"ב הן מועתקים מלשון הסמ"ג. וכתב ב"י א"ח סימן י"א דכיון דלא נפקא לן מידי בהאי זימנא לא בעי למיחת לפלוגתא וה"ק למר ב' של לבן וב' של תכלת ולמר ג' של לבן ואחת קצתו תכלת ע"כ. ומ"ש הר"בואם נתן ארבעתן של לבן יצא ול' רש"י ואי עביד ארבעתן תכלת או ארבעתן לבן יצא. וכתבו התוס' דצריך טעם מנלן דכי לית ליה אלא לבן או תכלת דלא מיפטר בתרי חוטי לחודייהו עד דרמי ד' דלכאורה משמע דאין זה מעכב את זה דאם הטיל ב' חוטין מן האחד יצא כי הנך דקתני תפלה של יד אינה מעכבת את של ראש כו' ושמא משום דדרשינן גדיל שנים גדילים ארבעה בין יש בו מין אחד בין יש בו ב' מינין ע"כ. [*ועיין בדבור דלקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:3)
-
-
-**תפלה של יד וכו'**. לשון הר"ב רמב"ם כתב דוקא ששתיהן מצויין אצלו כו'. כ"כ בפירושו וכתב וז"ל ויש לך להקשות בכאן קושיא ולומר הואיל ודבר המשנה הוא בתפלה של ראש ושל יד שאין מעכבין זה את זה. ע"מ שיהיו מצויין שתיהן. אבל אם לא היה מצוי אלא א' יהיו מעכבות זו את זו. ומה שאמר בד' מינין שבלולב מעכבות זה את זה. ע"מ שלא יהיו מצויים כולם. אבל אם הם מצויים כולם הם ג"כ אין מעכבות כמו שבארנו בפ' שלפני זה. והרי השוו דין [זה] בד' מינים שבלולב ובתפלה של ראש ושל יד. ולמה אמר בד' מינים מעכבין ואמר בתפלה אין מעכבין. ותירוץ הקושיא הזאת מבוארת היטב. וזה שבד' מינים שבלולב כשהן מצויין אעפ"י שאין מעכבין זו את זו נוטל אותן אחד אחד לפי שאינו יוצא י"ח ולא שלמה המצוה עד שיגמור נטילת ארבעתן בידו ואפי' נטל אותן זה אחר זה. ואינן כן בתפלה של ראש ושל יד אלא כל זמן שיניח אחד משניהן ר"ל שלובשן כבר קיים מ"ע [אחת] ויצא ידי חובתה ע"כ. ומ"ש הר"ב וזה דלא כהלכתא כו' גם הרמב"ם בחבורו פ"ד מה"ת סתם וכתב לשון המשנה ולא חילק בין יש לו לאין לו וכתבו עליו הכ"מ וב"י א"ח סימן כ"ו דהלשון שבפירושו הוא טעות סופר כלו' שתלמיד טועה כתב כן מבחוץ וטעו הסופרים וכתבוהו בפנים ובנוסחות הערבי ליתיה. ע"כ. וכך בנא"י שבידי הוגה ונרשם על לשון הפי' ומ"ש תפלה של יד אינה מעכבת כו' עד ואינו כן בתפלה של ראש ושל יד אלא. ונכתב במקומו בזה הלשון ואמרו הלבן אינו מעכב את כו' הוא שאם עשה ציצית של לבן ותכלת ואבד הלבן ונשאר התכלת לבדו. יצא. ודע שאעפ"י שאין מעכבין זה את זה שתיהן מצוה אחת אבל תפלה ב' מצות כמו שביארנו בחבורנו במנין המצות ולזה כל כו' ע"כ והא דכתב הלבן אינו מעכב וכו' הוא שאם עשה ציצית כו' האריך בפירוש הזה הכ"מ בספ"א מה' ציצית:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:4)
-
-
-**תפלה**. תרגום לטוטפות לתפילין. והטור סימן כ"ה מפרש ל' פליליה שהן אות ועדות לכל רואינו שהשכינה שורה עלינו. דכתיב (דברים כה) וראו כל עמי הארץ כי שם ה' נקרא עליך ודרשינן אלו תפילין שבראש [*וז"ל התוס' ותפילין נראה לשון ויכוח כמו ויפלל שעשה פלילות עם קונו על שם שהם עדות והוכחה שהשם נקרא עליו ויראים ממנו כדאמר' וראו וגו' ע"כ וכתבתי על זה בספרי ספר מעדני מלך בפ"ג דברכות. שלפי זה צריכה שתהיה קריאת הלמ"ד במלת תפילין בדג"ש להוראת הלמ"ד הכפולה]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:5)
-
-
-**הסלת והשמן אין מעכבין את היין**. פי' הר"ב הסולת והשמן של מנחת נסכים. וכתבו התו' משמע הא סולת ושמן מעכבי אהדדי ותימא דהא לא כתיב שום קרא במנחת [נסכים] ושמא ילפינן ממנחת נדבה דכתיב בה עיכוב לעיל [פ"ג משנה ה'] וגילוי מילתא בעלמא הוי דגבי מיעוטו מעכב את רובו כתיב גם במנחת נסכים והתם גלי לן קרא ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:1:6)
-
-
-**המתנות שעל מזבח החיצון**. פירש הר"ב דכתיב ודם זבחיך ישפך וכו' עיין עוד ברפ"ד דזבחים:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:2:1)
-
-
-**הפרים והאילים והכבשים כו'**. פירש הר"ב הנך דכתיבי בפ' אמור וכו' אינם מעכבין כו' של מוספין של עצרת כו'. דאילו דפ' אמור גופייהו מעכבי זא"ז דהויה כתיב בהו פירש"י יהיו עולה וכל הויה עיכובא. ומיהו פרים וכבשים דפ' פנחס לא מעכבי אהדדי ומצינו לפרושי למתני' דפרים וכבשים דאין מעכבין בכה"ג נמי והכי איתא בגמרא דתנא מילי מילי קתני. ומדברי הכ"מ בפ"ח מה' תמידין נראה דס"ל דדוקא באילים דפ' אמור איכא עיכובא אהדדי. ואין נ"ל דהא יהיו דבקרא אפר וז' כבשים נמי קאי ובפירש"י כמו שכתבתי דפרים וכבשים דחומש הפקודים לא מעכבי אהדדי. משמע הא דפ' אמור מעכבי אהדדי. ובפי' הרמב"ם דפר אינו מעכב לב' האילים וז' הכבשים הקריבים עם הלחם ויתכן לפרש דגם דעת רש"י כך הוא והא דיהיו דלעכב לא דרשינן אלא לכל מין ומין במספרו ולא למין על שאינו מינו. אבל בחבורו כתב כלשון הר"ב. ומדברי הכ"מ נראה דגירסא אחרת היתה לו בדברי הרמב"ם שבחבורו והא דלא מפרשים למתניתין בפרים אילים וכבשים דחג אמרינן בגמרא דכמשפט כמשפטם כתיב בהו דמשמע עיכובא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:2:2)
-
-
-**רבי שמעון אומר אם יש להם פרים מרובים כו'**. כתב הר"ב ומפיק לה מקרא דכתיב ואיפה לפר ואיפה לאיל וכי מדת פרים ואילים אחת היא כו' כתבו התוספות תימה דלפרוך וכי יש שם איפה ורש"י פירש ביחזקאל דאיפת קמח היה מביא להוציא סולת עשרון מן הסאה ואיפה ג' סאין והיינו ג' עשרונים לפר ואיפה לאיל [כמו ששנינו משנה ו' פ"ו] שתי הלחם שני עשרונים דג' סאין וכן של פר יש ג' מג' סאין שאם לא מצא כל כך מנופה יביא משל עשרון לסאה ושמן הין שנתות היו בהין וכה"ג שפירש"י בשמן יש לפרש באיפה שהיה שם איפה גדולה וקטנה ומה שמדקדק משום דנקט בכולה חד לישנא משמע שניהם שווין וכן דורש בספרי בפרשת כי תצא דא"ר חנינא בן חזקיה בן גרון וכי מדת פרים אילים וכבשים אחת היא והלא כבר נאמר ג' עשרונים לפר וגו' אלא מלמד שאיפה גדולה ואיפה קטנה קרויה איפה עכ"ל והיינו דכתב הר"ב והרמב"ם אין הלכה כר"ש משום דרבנן פליגי ומפרשי לקראי איפה גדולה ואיפה קטנה:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:1)
-
-
-**הלחם מעכב את הכבשים והכבשים אינן מעכבין את הלחם דברי ר"ע אר"ש בן ננס לא כי כו'**. מפרשים בגמרא דכתיב בלחם וב' כבשים והניף הכהן וגו' קודש יהיו לה' לכהן ולא ידעינן אהייא קאי הויה דמשמע עיכובא או אלחם או אכבשים ר"ע סבר לכהן איזהו דבר שכולו לכהן הוי אומר זה לחם ובן ננס מי כתיב קדש יהיו לכהן קדש יהיו לה' לכהן כתיב איזהו דבר שמקצתו לה' ומקצתו לכהן הוי אומר אלו כבשים ור"ע מי כתיב קודש יהיו לה' ולכהן לה' לכהן כתיב כדרב הונא דא"ר הונא קנאו השם ונתנו לכהן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:2)
-
-
-**הלחם מעכב את הכבשים והכבשים אינן מעכבין כו'**. ואפ"ה כי אתיין כהדדי הכבשים עיקר והלחם טפל משום דכבשים מתירין את הלחם כשבאים ביחד ולא פליג ר"ע אסתמא דמתניתין ג' פ"ב והכריחני לזה שראיתי להרמב"ם דפסק בפ"ח מהלכות תמידין כר"ע דהכא ובפי"ז מהלכות פסולי המוקדשין פסק הא דלעיל נמי. ואע"ג דהר"ב לא פסק כר"ע אפ"ה הואיל ולרמב"ם מוכרחים לומר דל"פ אף אנו נאמר דלהר"ב נמי ל"פ דלמעט במחלוקת עדיפא ועיין לקמן בסמוך:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:3)
-
-
-**והכבשים אין מעכבין את הלחם**. כתב הר"ב שאם הביאו שתי הלחם כו' קדושים עיין במשנה ב' פ"ו מאי עבדינן בהו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:4)
-
-
-**אמר ר' שמעון הלכה כדברי בן ננס וכו'**. וכ' הר"ב שהלכה כר"ש וכ"כ הכ"מ בפ"ח מה"ת בשם הראב"ד דלא כהרמב"ם שפוסק כר"ע כמ"ש לעיל בסמוך וכ"כ הכ"מ משום דר"ש ור"ש בן ננס רבים נינהו ועוד דיהבי טעמא למלתייהו ע"כ ונדחק למצוא טעם לפסק הרמב"ם. ולי ראיה גדולה להרמב"ם מסתמא דמתניתין ב' פ"ו. בזה יפה כח הכהנים כו' דלאתויי לחם הבאים בפני עצמן כמ"ש שם הר"ב והיינו כר"ע. והוי מחלוקת ואח"כ סתם ותיובתא להראב"ד והר"ב שפסקו כר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:3:5)
-
-
-**וכל האמור בת"כ לא קרב במדבר**. וזה קבלה בידו. הרמב"ם:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:1)
-
-
-**התמידין אינן מעכבין את המוספין וכו'**. כתב הר"ב בגמרא מפרש דלענין קדימה כו' ואע"ג דכתיב (ויקרא ז) וערך עליה העולה כו' תמהו התוס' דבמתניתין דרפ"י דזבחים נפקא לן מדכתיב (במדבר כ"ה) מלבד עולת הבקר וכו' ומסקי דמהכא לא נפקא לן אלא הקטרה דכולי קרא בהקטרה איירי ומהתם נפקא לן עבודת דם דכתיב תעשו משמע עשיות. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:2)
-
-
-**ולא המוספין מעכבין זא"ז**. אי מיירי בעיכובא בעלמא ולא בקדימה לאו כללא. דשל חג מעכבין דכמשפט כמשפטם כתיב בהו כמ"ש בר"פ משמא דגמרא ולא ידעתי למה השמיט זה הרמב"ם בפ"ח מה"ת וא"נ מיירי בקדימה של חג נמי אינן בכלל מהאי טעמא גופה דכמשפט כתיב לכך קרבין על הסדר כדאיתא בגמרא פ"י דזבחים דף צ' ופסק' הרמב"ם בפ"ט מה"ת:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:3)
-
-
-**לא הקריבו כבש בבקר כו'**. כתב הר"ב בגמרא מפרש דמתניתין חסורי מחסרא בד"א שלא נתחנך אבל נתחנך כו'. דאל"כ שאין מחנכין דתנא בסיפא אהי קאי:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:4)
-
-
-**[*אמר ר"ש אימתי כו'**. כתב הר"ב דח"מ וה"ק בד"א כו' דכתיב בפרשת פנחס ואת הכבש השני כו' ותניא בספרי האי קרא למה נאמר כו'. וכ"כ רש"י ואע"ג דדרשא זו בעצמה איכא למדרשא בפ' תצוה שכן נאמרו שם גם אלו ב' הכתובים כמו שהם אמורים בפרשת פנחס אלא שדרשת ספרי לא נתחברה על ספר שמות ואף המכילתא שנתחברה על ספר שמות אין בידינו ממנה על פרשת תצוה כך נ"ל פשוט ועוד נ"ל דמכיון שאנו דורשים על המצוה שאחר שנתחנך ניחא למנקט הדרש מפסוקי פרשת פנחס דמיירי על אחר שנתחנך משא"כ פסוקי דואתה תצוה דמיירי בשעת חנוך ול"ק א"כ קרא דואתה תצוה למה נאמר שאין אחריות כל פסוקים היתירים על הדורש מקרא אחד שהרי יכול הוא לומר היכי דאיכא למדרש דרשינן היכי דליכא למדרש לא דרשינן]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:5)
-
-
-**אבל היו מזידין כו' לא יקריבו**. פירש הר"ב אותן המזידין אבל כהנים אחרים יכולין להקריב דכי כהנים חטאו מזבח בטל. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:6)
-
-
-**לא הקטירו קטרת בבקר כו'**. כתב הר"ב דקטרת לא שכיח בחד גברא כו' מפני שהיא מעשרת דכתיב ישימו קטרה באפך וסמיך ליה ברך ה' חילו ואע"ג דבינייהו כתיב וכליל על מזבחך כבר כתבתי בפ"ב דיומא מ"ד משמא דגמרא דמסתבר דכי כתיב עושר אדלא שכיח כתיב ולא דקדקו תוספות דהכא שכתבו דביומא מוכח דעולה נמי מעתרא [*ומש"ה כתבו דעיקר הטעם משום דלא שכיח וליתא כדכתבתי. ואין להקשות למאי נ"מ צריך לדלא שכיח דאי הוה שכיח כי נמי מעתר' י"ל דפשעי בה שהרי כשיקטיר פעם אחרת יתעשר. ומ"ש הר"ב לא שכיח בחד גברא שיקטיר קטורת פעמים רבות ומסיים כדאמרינן ביומא שלא שנה בה אדם מעולם לא קשיין דבריו אהדדי דז"ש בתחלה פעמים רבות מפרש ללישנא דלא שכיחא שהוא כן בהסוגיא וההיא ודאי ל"ק אמאי קאמר לא שכיחא והא לא הוה כלל. דאזמן התקנה קאי לומר דאע"ג שתקנו בעולה למקנס הכהן שהזיד ולא הקריב כו' אפ"ה לא תקנו כן בקטר' משום דלא שכיחא ובההיא שעתא דתקנה אכתי לא הוו ידעי רבנן שלא ישנה בה אדם מעולם]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:7)
-
-
-**אמר ר' שמעון וכולה היתה קריבה**. דקטרת חדא מלתא היא. משא"כ כבש לא אמר. דשנים היו קריבין. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:8)
-
-
-**שאין מחנכין**. ענין חנוך הרגל והוא שם מושאל בדברים האלה לתחלת המעשה לפי שהכלים מרגילים אותן בעבודה דרך דומיא לאדם בתחלה שמלמדים אותו שום חכמה או שום מדה להרגיל עצמו בה עד שתהא קבועה בו. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:9)
-
-
-**אלא בתמיד של שחר**. כדאמרי' לעיל דהכי מדרש קרא אם את הכבש האחד כו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:4:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:4:10)
-
-
-**ולא את השלחן אלא בלחם הפנים בשבת**. אלא בחול איחנוכי הוא דלא מחנך הא קדושי מקדיש [והתנן בפי"א משנה ח' שאפי' היא על השלחן ימים רבים אין בכך כלום] היא גופה קמ"ל דחינוך וקדוש דשלחן בשבת היא. כדקתני סיפא ולא את המנורה אלא בשבעה נרותיה בין הערבים. [ומנורה אינה מקדשת כלום וכל מלתא דידה אינה אלא בין הערבים. הדלקה. ה"נ כל מילי דידיה דשולחן בשבת] גמרא:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:1)
-
-
-**חביתי כ"ג לא היו באים חציי' כו'**. דת"ר אילו נאמר מנחה מחצית. הייתי אומר מביא חצי עשרון מביתו שחרית ומקריב וחצי עשרון מביתו ערבית ומקריב ת"ל מחציתה בבקר ומחציתה בערב מחצה משלם הוא מקריב. פירש"י מחציתה משמע מחציתה של שלימה (מחצה משלימה) מחצה מתוך שלם הוא מביא. ע"כ. הא כיצד מביא עשרון שלם וחוצהו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:2)
-
-
-**וחוצהו**. עיין בפי' הר"ב רפ"ט:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:3)
-
-
-**לא יביא חצי עשרון מביתו**. יליף לה בברייתא מדכתיב ומחציתה בערב פירש"י ריבויא דוי"ו משמע אפילו כהן העומד בין הערבים אע"ג דאיכא חצי עשרון דראשון:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 4:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/4:5:4)
-
-
-**רש"א משל צבור**. פי' הר"ב דכתיב חק עולם ובגמ' מפ' נמי מאי עביד באותה וכן ר"י מאי עביד בדר"ש. וא"צ להאריך בזה. ומ"ש הר"ב הלכה כר"י וכ"כ הרמב"ם ועמ"ש במ"ו פ"ז דשקלים:
-
-
-
-## Chapter 5
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:1:1)
-
-
-**כל המנחות באות מצה**. עיין במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:1:2)
-
-
-**חוץ מחמץ שבתודה ושתי הלחם**. שתי הלחם ניחא דכייל בהדי שאר מנחות דאקרו מנחה. כדקאמר בפ' התכלת [שנאמר (במדבר כ״ח:כ״ו) בהקריבכם מנחה חדשה לה'] אבל לחמי תודה לא אשכחן [ובהדיא אמרינן התם [מ"ו ע"ב] לחמי תודה לא אקרו מנחה] ומ"מ ניחא לאשמעי' דינא. תוס'. [*ועמ"ש במ"ג]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:1:3)
-
-
-**בודה**. בדל"ת גרסי' בערוך ופי' ל' הוצאה כמו החדש אשר בדא מלבו (מלכים א י״ב:ל״ג) כי מלבך אתה בודאם (נחמיה ו׳:ח׳) תו':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:2:1)
-
-
-**נלושות בפושרין ומשמרן שלא יחמיצו**. אע"ג דפושרין מחמיצין כדפי' הר"ב במ"ז פ"ב דפסחים מסיים הרמב"ם בפי"ב מהלכות הקרבנות והואיל ולישתן ואפייתן בפנים בעזרה אנשי פנים זריזין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:2:2)
-
-
-**ואם החמיצו שיריה**. כתב הר"ב אבל מותר ללוש אותם בדבש. דאילו בקומץ הא כתיב (ויקרא ב׳:י״א) כל שאור וכל דבש לא תקטירו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:2:3)
-
-
-**עריכתה כו'**. כתב הר"ב לפי שנאמר לא תעשה חמץ וכו' ת"ל לא תאפה וכו' ולמה יצאת וכו'. ואימא לחלקם איצטריך א"כ לכתוב חלקם לא תאפה חמץ מאי לא תאפה חמץ חלקם שמעת מינה תרתי גמ'. ומ"ש הר"ב לאתויי קטוף וצ"ע אמאי שייריה תנא דמתניתין:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:3:1)
-
-
-**ומנחת גוים**. עמ"ש במשנה ה' פ"ק דשקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:3:2)
-
-
-**ומנחת העומר**. בה נמי כתיב שמן ולבונה כדכתיב (ויקרא ב׳:י״ד) ואם תקריב מנחת בכורים והיא מנחת העומר. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:3:3)
-
-
-**[*לחם הפנים**. אי אכללא דכל המנחות קאי קשיא לי דלא אשכחן דאקרי מנחה בהדיא בשום כתוב. וכבר דקדקו כן התוס' על לחמי תודה דבריש פירקין כמ"ש לשונם שם אלא שרש"י פי' בפ' אמור (בפסוק) [בפ'] ולקחת סולת והית' המנחה הזאת ומשנתינו תסייעיה דלא כהרמב"ן שהשיגו שיתכן לומר והיתה כל אחת מהמערכת]:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:1)
-
-
-**וחייב על השמן וכו'**. פירש הר"ב אם נתנו על מנחת חוטא. או על מנחת קנאות דבהו כתיב לאו משא"כ באינך:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:2)
-
-
-**נתן עליה שמן פסלה לבונה ילקטנה**. יליף בברייתא דרחמנא קרייה חטאת כלומר דאפי' נתן חטאת קרויה. וכתיב היא למעוטי דתפסול אם נתן ופוסל אני בשמן שא"א ללקטו ומכשיר אני בלבונה שאפשר ללקטה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:3)
-
-
-**נתן כלי**. לשון הר"ב שיש בו שמן על גבי מנחת חוטא וכן ל' רש"י וחדא חדא מתרי תרי נקטי דה"ה לבונה וה"ה על מנחת קנאות. וכן הרמב"ם בפירושו כתב שמן ובחבורו פי"ב מה' מה"ק כתב שמן או לבונה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:4:4)
-
-
-**על גבי כלי לא פסלה**. פי' הר"ב שלא הזהירה תורה אלא שלא יתן השמן לתוך הסולת יליף לה בברייתא מדכתיב עליה משמע בגופה ופירש"י עד שיערב כו'. וכ"כ הרמב"ם בפירושו שהכונה שלא יבלול וכו'. והיינו דבחבורו העתיק נתן כלי כו' על גביהן:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:5:1)
-
-
-**הגשה**. פי' הר"ב בחודה של קרן דרומית מערבית. מטעם הירושלמי והבבלי שהעתקתי במשנה ו' פרק ג' דבכורים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:5:2)
-
-
-**מנחת הסולת והמחבת וכו'**. ילפינן להו בברייתא מריבייא דקרא כדמסיים בתוספות המנחה והבאת והקריבה ריבויי ואיכא נמי מעוטי מאלה והקריב והקריבה והגיש והגישה כלומר ה"א יתירה ומאלה למעוטי שתי הלחם ולחם הפנים שאין מהן לאשים וה"א דהקריבה למעוטי מנחת נסכים שאינה באה בגלל עצמה. אבל ה"א דהגישה ר"ש דריש למעוטי כדלקמן ות"ק מפיק ליה לדרשא אחריתא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:5:3)
-
-
-**מפני שאין בהן קמיצה**. דר"ש אית ליה נמי מיעוטא דוהגיש והגישה כדכתבתי לעיל והכי איתא בברייתא אלא דבברייתא מסיים שאין מהן לכהנים ואיכא בינייהו דאי מפני שאין בהן קמיצה אין כל מנחת כהנים בכלל המיעוט דהא מנחת כהן חוטא נקמצת לר"ש כדתנן בר"פ דלקמן. וקצת קשה נמי דבמתני' לא ה"ל למיתני סתמא מנחת כהנים אלא הל"ל דשל נדבה. וי"ל דסמיך כדמפרש טעמא דמשום קמיצה דהשתא ליכא למטעי. ומ"מ קשיא מתניתין וברייתא. הלכך כתבו התוספות דנרא' לפרש [דקמיצה] דנקט הכא אע"ג דלישנא משמע דלטעמיה נקטיה. על כרחין לא נקטיה לטעמיה אלא לכללא בעלמא דכל שאינו בקמיצה אין בו הגשה דשמעינן מכלל זה שתי הלחם ולחם הפנים ומנחת נסכים ומנחת כהנים ומנחת כהן משיח. ולאו למימר קאתי דכל שיש בו קמיצה יש בו הגשה. דיש [שיש] בו קמיצה ואין בו הגשה כגון מנחת חוטא של כהנים ע"כ. ונ"ל דמסריך סריך בלישנא דמתניתין ד' בפ' דלקמן:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:1)
-
-
-**והבכורים כדברי ראב"י**. כתב הר"ב דשמעינן ליה בעלמא דאמר בכורים טעונים תנופה. וטעמיה בפירוש הר"ב במשנה ד' פ"ב דבכורים. ואע"ג דשמעינן נמי לר"י דבעי תנופה לבכורים כדתנן התם פ"ג משנה ו' משני בגמרא דלהכי נקט ראב"י דרב גובריה פירש"י שהוא חכם ביותר דקי"ל משנת ראב"י קב ונקי:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:2)
-
-
-**ואחד נשים בישראל**. כתב הר"ב דה"ק כו'. בני ישראל מניפין ואין בנות ישראל מניפין. ומניף כהן לחודיה. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:3)
-
-
-**על גבי שני כבשים**. ויליף בגמרא בברייתא ממלואים. ומ"ש הר"ב דלרבי לאו על ממש אלא בסמוך להם. בגמרא רבי לטעמיה דדריש ונתת על המערכת לבונה זכה על בסמוך כו' כדאמר (ונתת) [וסכת] על הארון את הפרוכת על בסמוך פירש"י דליכא למימר על ממש דהא פרכת מחיצה היא להבדיל בין הקדש ובין קדש הקדשים. ועיין במשנה ה' פי"א ומ"ש שם ומ"ש במשנה ג' פ"ז:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:4)
-
-
-**מוליך ומביא מעלה ומוריד**. עיין מ"ש בפ"ג דסוכה משנה ט' בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:6:5)
-
-
-**תנופה היתה במזרח**. פירש הר"ב כלומר אף במזרח. ובגמרא יליף בברייתא מדכתיב באשם ולוג של מצורע והניף וכו' לפני ה' ולא אתי אלא למעוטי חוץ דהא דאמרן בהגשה דלפני ה' במערב כמ"ש בפ"ג דבכורים בשם ירושלמי והכי איתא נמי בבבלי במכילתין פ"ג ד' י"ט התם מנחה דאקרי חטאת וחטאת טעונה יסוד וקרן מזרחית [דרומית] אין לה יסוד אבל הכא לפני ה' קרינא ביה כיון שאינו בחוץ:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:7:1)
-
-
-**רבי שמעון אומר ג' מינים כו'**. אלו העקרים כולן אמתיים ואינן דעת ר"ש לבדו אלא שאומרים אותן בשם אמרם ואין חולקין עליו בשום דבר מכל זה. הרמב"ם. ודתנן ר"ש אומר בלשון פלוגתא נמצאים כיוצא בזה רבים ואין חולק כמ"ש הרבה מהם בסוף [מסכת] בכורים:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:8:1)
-
-
-**אלא**. בגמרא לא גרסינן אלא וגרס מרחשת יש לה כו' ומיהו נמצא עוד במשנה דספ"ק דב"ק דגרס מה בין כו' אלא כו' וע"ש וכן במשנה ב' פ"ג דערכין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:8:2)
-
-
-**שהמרחשת יש לה כיסוי והמחבת אין לה כיסוי**. גמרא גמירי לה. גמרא:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Menachot 5:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/5:9:1)
-
-
-**לא יביא מחצה כו'**. דת"ר קרבן מנחה קרבן אחד אמרתי לך ולא ב' וג' א"ל ר"ש וכי נאמר קרבן קרבן ב' פעמים כו'. ור"י כיון דכתיב בשמן בשמן [הפסיק הענין שאין באין כאחת] כמאן דכתיב קרבן קרבן דמי. ור"ש אי לא כתב בשמן בשמן הו"א דוקא מחצה חלות ומחצה רקיקין אבל חלות לחודייהו ורקיקין לחודייהו אימא לא קמ"ל. ונ"ל דלר"ש איצטריך קרבן לומר דרשאי להביא מחצה כו' ועיין בפרק י"ג משנה ג' ]:
-
-
-
-## Chapter 6
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:1:1)
-
-
-**אלו מנחות נקמצות**. לשון הר"ב מנחת סולת נקמצת עיסה וכן לשון רש"י וכ"כ הרמב"ם בפרק ז' מהלכות תמידין במנחת העומר ועי' מ"ש במ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:1:2)
-
-
-**מנחת נכרים**. עיין מ"ש במ"ה פרק קמא דשקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:1:3)
-
-
-**רבי שמעון אומר מנחת חוטא של כהנים נקמצת כו'**. יליף לה בברייתא מדכתיב (ויקרא ה׳:י״ג) והיתה לכהן כמנחה להקיש מנחת חוטא של כהנים למנחת חוטא של ישראל לקמיצה אבל שיריה אין נאכלים דדרשינן לכהן כמנחה ולא לאישים כמנחה [*ופירש"י כל שיש לכהן לעשות בה יהא כמנחת חוטא של ישראל דנקמצת. ולא לאישים כמנחה. לענין המזבח]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:1)
-
-
-**מנחת כהנים כו'**. גמרא ותו ליכא והאיכא עולה איכא עורה לכהנים. והאיכא עולת העוף איכא מוראה ונוצה. והאיכא נסכי' לשיתין אזלי [*ועי' בדבור דלקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:2)
-
-
-**בזה יפה כח המזבח**. כתב הר"ב לאתויי המתנדב יין כו' דלא תימא מזלפו על האישים כו' ואין כח מזבח יפה כו' גם הרמב"ם פירש כן. ואינן אלא דברי תימה דכלום כח מזבח יפה אלא באש דכל הנך דתנינן כולם כליל לאישים ואין לומר דבניסוך איכא כח מזבח יפה בלא לאישים וכדאמרן בספ"ד דסוכה דף מ"ט בזמן שמנסכין יין על המזבח פוקקים השיתין לקיים מה שנאמר (במדבר כ"ה) בקדש הסך נסך שכר לשון שביעה לשון שכרות. דהא כי פריך בגמרא והאיכא נסכים משני ליה דלשיתין אזלי כמ"ש לעיל דש"מ דמאי דאזיל לשיתין ולא לאישים אין זה יפוי כח למזבח. ובגמרא. ומאי בזו לאפוקי מדשמואל דאמר שמואל המתנדב יין מביאו ומזלפו על גבי אישים קמ"ל דלשיתין אזלי. פירש"י לאפוקי מדשמואל דאמר מזלפן לאישים דהוה למזבח וקאמר דזה באה כולה למזבח ולא יין. ע"כ. ואין ספק אצלי דרהיטא דסיפא דמתניתין דמפרשים דבזה כו' לאתויי כו' הכניסום לפרש גם ברישא דלאתויי היא. ולא דייקו. ומ"מ בין כך ובין כך קשיא להרמב"ם והר"ב שבסוף פ"י דזבחים כתבו להלכה דמזלפים על האישים והוה ליה להזכיר כאן דלית הלכתא כהאי סתמא אבל בספי"ב דמכילתין כ' ג"כ הר"ב דלשיתין אזלי משמע דלהלכתא כתב כן. ואף הרמב"ם בחבורו פט"ז מהלכות מעשה קרבנות פסק דמנסכו לשיתין. ומיהו כבר כתבתי בספ"י דזבחים דבנא"י כתב ג"כ דלשיתין מתנסך. אבל הר"ב ודאי דהתם נמשך אחר נוסח פירוש הרמב"ם שבידינו וטעמא רבה איכא לאותו פסק דבגמרא דהתם מ"ד לאישים יליף ליה מדכתיב אשה ריח וגו' גבי יין לנסך בפרשה שלח. וברייתא פליגי משום לא תכבה. ומוקמינן כרבי יהודה דס"ל דבר שאין מתכוין אסור ומש"ה איכא למפסק דלאישים כיון דאנן כר"ש קי"ל דדבר שאין מתכוין שרי. וכמ"ש הר"ב שם וכבר תמה הכ"מ מזה על הרמב"ם שפוסק דלשיתין. והא ההיא סברא אליבא דר' יהודה היא. ומ"מ מתרץ דכיון דסתמא דמתניתין דהכא ס"ל דלשיתין. איכא למימר דאף לר"ש לשיתין. ומיהו לאו מטעמא דלא תכבה אלא קבלה היתה כך ביד האומר לשיתין שכך מצותה ולא מטעמא דלא תכבה ע"כ [*וכתב רש"י וא"ת פסיק רישיה ולא ימות הוא דאפשר דאזליף ליה בטיפין דקות מאוד. הלכך א"נ מכבה בטיפין גסות דבר שאין מתכוין הוא ע"כ]. ומ"ש הר"ב ויורדים למטה עד היסוד. כלומר עד התהום כדפירש הר"ב ברפ"ג דמדות. ובגמרא פ"ד דסוכה דף מ"ט שיתין מחוללין ויורדין עד התהום:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:3)
-
-
-**שתי הלחם וכו'**. ותו ליכא והאיכא חטאת העוף איכא דמה והאיכא לוג שמן של מצורע איכא מתנותיו וכתבו התוספות [אע"ג] דאיכא כבשים בהדי שתי לחם ובזיכי לבונה בהדי לחם הפנים. מגופו מיהו ליכא למזבח. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:2:4)
-
-
-**בזה יפה כח הכהנים**. פירש הר"ב לאתויי שתי הלחם של עצרת אם הביאום בפני עצמן וכו' וסתמא כר"ע דס"ל הכי במ"ג פ"ד ועמ"ש שם בס"ד:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:1)
-
-
-**כל המנחות הנעשות בכלי כו'**. כתב הר"ב למעוטי מנחת מאפה תנור. פירש"י שאין כל מעשיה בכלי שהרי נאפת בתנור ע"כ. וכתבו התוספות דקסבר אין התנור מקדש. ע"כ. ומ"ש הר"ב שאינה טעונה יציקה. יליף לה בברייתא דגבי יציקה כתיבי תרי מיעוטי עליה והיא. ואין דבר שצריך שני מיעוטים אלא מנחת מאפה שיש בה שני מינים ולהכי לא ממעטינן מנחת כהנים אע"ג דמאפה תנור כתיבא גבייהו בפרשה ומנחת כהנים אינה כתובה בפרשה. וכתבו התוספות דלא דמי למיעוטי דהגשה במ"ה פ"ה דהתם איכא תלתא מיעוטי ולא שייך לאוקמי כולהו במנחת מאפה. ע"כ. ומשמע דמנחת העומר נמי נתרבה ליציקה והכי תנן במ"ד פ"י ולא הבינותי דברי רבינו בגור אריה פרשת ויקרא שהקשה אמאי לא ממעטינן שתי הלחם ולחם הפנים מיציקה כמו שממעטינן מפתיתה במשנה דלקמן ומאי קושיא כיון דהם אינן טעונים שמן כלל כדתנן במ"ג פ' דלעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:2)
-
-
-**יציקה ובלילה כו'**. פירש הר"ב נותן שמן תחלה וכו' ונותן עליו את הסולת ונותן עליה שמן ובוללם. וז"ל רש"י וחוזר ונותן שמן דבלולה בשמן [כתיב] ע"כ. ומ"ש הר"ב ולשה כו' ופותתה ויוצק כו' ל' רש"י ואע"ג דבמתניתין תני יציקה [ברישא] אפ"ה אינה אלא באחרונה והכי משמע מתניתין בשעה שעושה יציקה צריך שתהא הבלילה נעשה כבר. וקודם בלילה תהא מתן שמן שבכלי קודם לעשייתה ע"כ. ובג"א כתב דלפי שמתן שמן בכלי ולא בגוף המנחה לכך שנאה באחרונה ע"כ אבל לקמן פ"י מ"ד תנן מתן שמן בתחלה ואפ"ה תני בלילה בסוף ע"ש מ"ש בשם התו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:3)
-
-
-**החלות בוללן דברי רבי**. כתב הר"ב השתא איירי במנחת מאפה תנור וכו' וכ"כ הרמב"ם ומשום רקיקים הוא שפירשו כן דליתנהו בשאר המנחות אבל ה"ה בכל חלות דמנחות דשייכא פלוגתא דר' ורבנן. וז"ל רש"י חלות של מנחת מאפה ושל מחבת ומרחשת בוללן בשמן לאחר שנעשו חלות לאחר אפייה. וכתב עוד מנחת הסולת לא היה בה חלות דבעודה סולת נקמצת ע"כ [*וע' במ"ה בס"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:4)
-
-
-**החלות טעונות בלילה**. החלות שבמנחת מאפה טעונות בלילה לרבנן סלת ולרבי חלות. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:3:5)
-
-
-**כמין כי**. לשון הר"ב יונית. לשון רש"י שבלשונינו קורין לכף שלהן כי ע"כ. ומ"ש הר"ב כמין ט' שלנו [*והתוספות כתבו כמין כי צייר בקונטרס כמין ט' ובפירש חומש פירש גימ"ל וי"מ כמין נו"ן או כמין כ' ובערוך פירש דתניא בכריתות [דף ה'] המלכים מושחין כמין נזר והכהנים כמין כ"י יוונית פירש יצק שמן [על ראש אהרן] ויורד אילך ואילך כמין ב' מרגליות וזה צורתו ע"כ. ואני ראיתי שתי האלפא ביתא של יונית המרובע ושם אין גם אחד כמין ט' אך בקטנה האות העשרים כזה ט']. ועיין עוד מזה במשנה ז' פ"ך דכלים *):
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:1)
-
-
-**כל המנחות**. הארבעה האפויות הרמב"ם פי"ג מה' קרבנות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:2)
-
-
-**הנעשות בכלי**. פירש הר"ב למעוטי שתי הלחם ולחם הפנים. ופירש"י שאין נאפות בכלי אלא נאפות בתנור. ע"כ. וממעטינן מדכתיב אותה וכתבו התוספות דהקשה בקונטרס דאימא להוציא מנחת כהנים (ותימה) [ותירץ] דמסתברא דמנחת כהנים ה"ל לרבויי בדין מנחת מחבת שכן פתיתה כתיבא ביה בהדיא ושתיהן מנחת יחיד ונפש כתיב בפרשה ולמעט שתי הלחם [ולחם הפנים] דצבור הן. ע"כ. ובת"כ ראיתי יצאו אלו שאין מהן לאשים והקשה רבינו בגור אריה דהשתא דמנחה אתי לרבות לפתיתה א"כ היא דבתרא קאי נמי אפתיתה ומיעוטא דאותה הרי תרי מיעוטי ולמעט מאפה תנור כיון דאיכא תרי מיעוטי [*כמ"ש בריש מתניתין דלעיל] ותירץ דאע"ג דמרבינן מנחה לפתיתה אפ"ה מיעוטא דהיא ליכא לאוקמא אלא איציקה דבה קאי קרא ע"כ. ולי מעיקרא לאו קושיא דעד כאן לא ממעטינן מאפה תנור בתרי מיעוטי אלא ביציקה משום דמאי עבדת בשני מיעוטי. אבל הכא הא ממעטי שתי הלחם ולחם הפנים וצריכין ב' מיעוטין דחלוקים הם לענין לבונה. ומסתבר למעוטי הני ולא מאפה תנור הואיל ואין מהן לאישים כדברי ת"כ. א"נ שהן דצבור כדברי התוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:3)
-
-
-**ואינו מבדיל**. דכיון דא"צ קמיצה אינו צריך הבדלה רש"י בגמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:4)
-
-
-**מכפלה**. פירש הר"ב לא היה מכפלה כו'. ובגמרא גרסינן לא היה מכפלה וכן העתיקו רש"י והרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:5)
-
-
-**רבי שמעון אומר מנחת כהנים**. לשון רש"י מנחת נדבה של כהנים ע"כ וע' בר"פ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:4:6)
-
-
-**אין בהם פתיתה**. כלומר שלא היה מכפלן. רש"י:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:5:1)
-
-
-**רבי יוסי אומר אף בבצק**. כתב הר"ב ה"ג רי"א בבצק וכן גירסת התוספות. וכתבו דבתוספתא גרסינן אף בבצק ופליגא אהך. ובתוספתא דווקנית ל"ג אף ע"כ. ול' הרמב"ם ורי"א שהעיסה לבדה היא צריכה בעיטה. ר"ל שמקטפים אותו ביד דרך בעיטה. והשיפה תהיה בחטה. ובעסה ג"כ [במספר] הזה ע"כ. נראה שגירסתו היה רי"א הבעיטה בבצק והשיפה אף בבצק:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:5:2)
-
-
-**כל המנחות באות עשר עשר**. בגמרא ילפינן לה מלחמי תודה דנפישין מילי דדמיין להדדי. [*ומ"ש הר"ב ומנחת סולת נמי כו'. אע"ג דלעיל משנה ג' [סד"ה החלות] כתבתי בשם רש"י דבמנחת סלת לא היה בה חלות כו' י"ל קודם קמיצה אבל לאחר מכאן אע"פ שאין עוד לגבוה בה כלום מ"מ לא חילק הכתוב באפייתן שכן מצינו בפירוש בכתוב בפ' צו לענין חימוץ שאסרה התורה בשירים כמו קודם הקמיצה וא"ת ומנליה להר"ב דלמא לא למדנו מלחמי תודה אלא הנך הנאפות קודם קמיצתן וכן פרש"י בחומש פ' ויקרא בפסוק וכי תקריב וגו' דשנינו במנחות כל המנחות [הנאפות] קודם קמיצתן ונ"ל דבפ' (אלו מנחות) [כל המנחות באות ד' נ"ט] איתא רב פפא אמר כל היכא דתנן עשר תנן. וכתב שם רש"י ב' פירושים ולפירש הראשון היינו שכולם יהיו י' חלות ויש שם עוד לשון אחר בפרש"י ולאותו לשון כתוב בפי' החומש הנאפות קודם קמיצתן ובזה מתישב תמיהת הרא"ם שעל רש"י ז"ל]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:5:3)
-
-
-**והנזירות**. כדבעינן למימר באידך פירקין במ"ב:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:6:1)
-
-
-**עשרון משלש סאין**. למצוה ולא לעכב כדפירש הר"ב במשנה דלקמן והא דפירש הר"ב בכאן דמניפין בי"ג נפה כדתנן לקמן ועמ"ש שם בס"ד]:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:7:1)
-
-
-**בשלש עשרה נפה**. לשון הר"ב זו למעלה מזו. מסיים בברייתא וזו למעלה מזו. עליונה קולטת סובין תחתונה קולטת סלת ופרש"י זו למעלה מזו כל אחת עבה מחברתה עליונה ראשונה קולטת סובין שהיא היתה גסה שבכולן. ולא היתה קולטת כי אם סובין. והיו הקמח והסלת לעבר הנפה. ושוב היה נותן הקמח והסלת בתחתונה בדקה הימנה והיא היתה קולטת הקרטין סלת. והקמח הולך לעבר הנפה. ושוב היה חוזר ונותן הסלת בדקה הימנה כדי שלא ישתייר מן הקמח ומן הסובין בסלת כלל שתהא הסלת ברורה ע"כ. ומ"ש הר"ב וכל זה למצוה אבל לא לעכב שאם הביא כו' לישנא קטיע הוא שה"ל לכתוב ג"כ שאם לא ניפה בי"ג נפה כו' וכמ"ש הרמב"ם בפירושו ובחבורו פ"ה מהלכות תמידין גבי לחם הפנים ואפשר לפי שבברייתא לא אמרו אלא ריבה ומיעט במדת סאין אבל לא הזכירו הנפות ואף הרמב"ם בפ"ח מה"ת לא העתיק אלא לשון הברייתא ולא זכר שאם מיעט בנפות כמו שהזכיר בלחם הפנים ואע"פ דבפ"ח קאי אכולהו. לכך גם הר"ב ה"ק וכל זה למצוה כו' שאם הביא כו' כלומר כשם שאם הביא כו' לא פסל דהכי מיתנייא. בהדיא בברייתא. ה"נ בנפות דמאי שנא. אבל ראיתי בפירש"י שכ' בי"ג נפה הלכה למשה מסיני ע"כ. נראה טעמו דכיון דליכא בינייהו אלא נפה אחת א"א למימר דטעמא משום חדשות וישנות כדלעיל אלא דהל"מ היא. וא"ה דהל"מ היא יתכן לומר דאף לעכב הוא כמו שאר שיעורין דהל"מ כדאיתא בפ"ק דסוכה והם לעכב והשתא בדוקא נקטה הברייתא ריבה ומיעט בסאין בלבד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 6:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/6:7:2)
-
-
-**שנאמר ולקחת סלת ואפית וגו' שתהא מנופה כל צרכה שתהא סלת ברורה בשעת אפייה**. רש"י *):
-
-
-
-## Chapter 7
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:1:1)
-
-
-**חמש סאין ירושלמיות שהן שש מדבריות**. כתב הר"ב שהוסיפו כו'. ואין מוסיפין יותר משתות. ילפינן לה בגמ' מקרא דיחזקאל (מ"ה) עשרים שקלים חמשה ועשרים שקלים עשרה וחמשה שקל המנה יהיה לכם. דכל הני שקלים שהם ששים הוא המנה והשקל ד' זוזים הרי ר"מ זוזי וקי"ל דמנה דאורייתא כ"ה סלעים שהם מאה זוזי ומנה של קודש כפול היה הרי מאתים נמצא שהוסיפו שתות מלבר שהוא מ' על ר':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:1:2)
-
-
-**עשרה לחמץ ועשרה למצה וכו'**. כתב הר"ב ולמדנו שמין אחד של חמץ היה י' עשרונים כנגד ג' מינים של מצה מדכתיב על חלות לחם חמץ אמרה תורה כו' וז"ל הרמב"ם [מפני] שנאמר על חלות לחם חמץ אחר שנא' חלות מצות ורקיקי מצות וסלת מרבכת [ובאה הקבלה שר"ל] ששיעור אלו הג' מינים כמו שיעור החמץ ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:1:3)
-
-
-**רבוכה**. כתב הר"ב חלוטה במים רותחין קרויה רבוכה כך פירש"י בפירוש החומש פרשת צו ומ"ש הר"ב בשם הרמב"ם שפי' רבוכה מרובה בשמן וקלויה בו. בפי' משנה ג' פ"ט אדתנן התם דבחביתי כ"ג היה רביעית שמן לכל חלה כתב וז"ל וזה הענין מחזיק ענין שעלה בלבי ולא מצאתי כתוב לסמכו עליו והוא כי מ"ש בחביתי כ"ג מרבכת תביאנה וכן נאמר בתודה סלת מרבכת והיא נקראת אצלם רבוכה והמלה הזאת אין לה גזרה כל עיקר ממה שיש בידינו מן הלשון אמנם נתחזקה דעתי בענין רבוכה שהוא רבוי שמן מאשר מצאתי מרבית השמן בחביתי כ"ג ובמין רבוכה משאר מיני התודה כמו שזכרנו פירושו ודעתי נוטה שענין רבוכה היא עניין קלויה בשמן כמו שקולין דבר שנקרא בלשון ערב וזלאבי"א ר"ל שצפה על פני השמן שקולין אותה בה ולכך הוצרך ריבוי שמן והוא שנאמר [סלת] בשמן תעשה. ואשר הביאני לזה מ"ש בספרא בפירוש ענין מלה מורבכת מלמד שכל מעשיה ברותחין. והענין הזה הוא שיהא כל שמן שעושין עמה רותח. והואיל והענין כן מ"ש רביעית לכל אחד ר"ל שקולין אותה בה. עכ"ל. וזה מתחזק אצלי מה שמצאתי בנא"י בפי' הרמב"ם דספ"ג דאהלות שכתב שפרשו מורבכת תביאנה שהוא מענין צבירה. [*ועיין מ"ש שם בס"ד]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:2:1)
-
-
-**[*ורבוכה**. כתב הר"ב דכתיב במלואים וכו']. וחלת לחם שמן זו רבוכה דמוסיף בה שמן כנגד חלות ורקיקים. בפ' שתי מדות (מנחות דף פ"ט) דהלכה למשה מסיני חצי לוג שמן לתודה והמחצית לרבוכה וכמ"ש בפי' הר"ב לקמן סוף משנה ד'. ומ"מ לאו לימוד הוא דמשום הא דכתיב לחם שמן שתהא רבוכה כדאיתא בגמרא דדלמא לחם שמן ממש פירש"י שמן קרוש עגול כמו לחם אלא כדדריש רב נחמן בר רב חסדא משמיה דר' טבלא זה קרבן אהרן ובניו אשר יקריבו לה' ביום המשח אותו (ויקרא ו׳:י״ג) . וכי מה למדנו לבניו ביום המשחו פרש"י [כלום] חייבין בניו בשביל משיחת אביהם ע"כ. אלא מקיש חנוכו הוא המילואים להמשחו הן החביתין מה המשחו רבוכה דכתיב בפ' צו מרבכת תביאנה אף חנוכו רבוכה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:2:2)
-
-
-**הנזירות היתה באה שתי ידות במצה שבתודה**. דת"ר שלמיו לרבות שלמי נזיר לעשרה קבין ירושלמיות ולרביעית שמן [לפי שבתודה חצי לוג ומחציתו לרבוכה שאינה בנזירות] יכול לכל מה שאמור בענין. ת"ל מצות. לאפוקי רבוכה דלא נאמר בו מצות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:2:3)
-
-
-**ושלא יטול כו'**. בגמרא גרס שלא יטול. וכן העתיקו רש"י והר"ב:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:1)
-
-
-**השוחט את התודה כו'**. דאין הלחם קדוש אלא בשחיטת הזבח כדילפינן בברייתא מדכתיב (שם ז) יקריב קרבנו על זבח. וכבר הזכרתיו במשנה ג' פרק ב' ועיין במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:2)
-
-
-**ולחמה חוץ לחומה לא קדש הלחם**. כתב הר"ב רבותי פירשו חוץ לחומה החיצונה של ירושלים וכו' ואע"ג דכתיב וכו' לא דרשינן על בסמוך. וקשה דבמשנה ו' פ"ה כתב דהלכה כרבי דדריש על בסמוך. והתוס' כתבו וז"ל תימה עד כאן לא פליגי רבי ורבנן בסוף כל המנחות [משנה ו'] אלא אי בעינן על בסמוך או על ממש. וי"ל דהכא לא דמי לההיא דתנופה דשתי הלחם כעין הקרבתם. אבל הכא בשחיטה דלמקדש לחם בעלמא ליכא למיחש אלא שיהא קיים. ע"כ. ועיין עוד במשנה ה' פי"א. ומ"ש הר"ב דהרמב"ם גורס כו' אלא שהוא חוץ לחומת הר הבית [*וכן פירש"י] ועיין מ"ש במשנה ב' פרק י"א אבל פירש רבותיו שהזכיר הר"ב הוא פירש"י פרק ה' דפסחים ד' ס"ג והר"ש במשנה ח' פרק קמא דכלים [*והראה לי בני האלוף מוהר"ר אברהם יצ"ו בירושלמי ספ"ו דיומא. רבי יוחנן אמר חוץ לחומת ירושלים אבל בפי"א דף צ"ה שם כ' רש"י [בית פגי] בכל ירושלים]. ומ"ש הר"ב ושם אופין המנחות וכ"כ בפי"א ודבר תימה הוא דמקרא מלא ביחזקאל (מ"ו) זה המקום אשר יבשלו שם הכהנים את האשם ואת החטאת אשר יאפו את המנחה לבלתי הוציא אל החצר החיצונה. וכ"כ הרמב"ם בפי"ב מהלכות מה"ק. ובמקום שמבשלין קדש קדשים שם אופין את המנחות שנאמר זה המקום וגו'. ועמ"ש במ"ג וד' דפי"א. ובנא"י שאופין בו חלות תודה ורקיקי נזיר:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:3)
-
-
-**שחטה ונמצאת טריפה**. עמ"ש במ"ד פי"ב דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:4)
-
-
-**שחטה ונמצאת בעלת מום**. כתב הר"ב בגמ' מוקי לה בדוקין שבעין כו' הואיל ואין מומן ניכר. וכ"כ רש"י בגמ'. אבל במ"ג פרק ט' דזבחים פי' הר"ב דטעמא הואיל והן כשרים לכתחלה בעופות והכי איתא התם בגמ'. והא דכתב הר"ב דבהאי מומא סבר ר"א כו'. משמע מדבריו דחכמים דפליגי עליה היינו טעמייהו דס"ל דאף בדוקין שבעין אם עלה ירד. ולא אמרו כן בגמ' אלא דכי אמר [ר"ע] אם עלו לא ירדו. בפסולא דגופיה אבל לקדושי לחם. לא. ומיהו בפירש"י נראה דגירסא אחרת היתה לו בגמ' ולא קאי האי כי אמר אחכמים דפליגי אדר"א. אלא אר' יהודה דאמר בברייתא. דאף ר"א סבר בבעל מום שלא קדש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:3:5)
-
-
-**וכן איל המלואים וכו'**. דכל לחם הבא על ידי זבח איכא למילף מהדדי:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:1)
-
-
-**נסכים שקדשו בכלי**. כתב הר"ב לאו דוקא בכלי שאין נסכים מתקדשים כו' ואע"פ שנתקדשו בכלי אלא בשחיטת הזבח וכו'. ה"פ דלאו דוקא דקדושת הכלי בלבד מקדשם אלא אף בשחיטת הזבח ומיהו קדושת כלי נמי בעינן כדמפורש בסיפא דכל זמן שלא נתקדשו בכלי אע"פ שנשחט הזבח יכולין להקריב נסכים אפילו אחר כמה ימים. ומ"ש הר"ב שאין נסכים מתקדשין ליפסל ביוצא ולינה וכ"פ רש"י וכתבו התוס' דלא יתכן דהא תנן בספ"ב דמעילה דמשקדשו בכלי הוכשרו ליפסל כו' בלינה. ואין לדחוק דהתם תנן מנחת נסכים ואילו הכא נסכים תנן ואינן אלא יין דהא פרישית במ"ג פ"ד דזבחים דנסכים אף הסלת בכלל ועוד התוס' העתיקו הא דמעילה נמי נסכים כו'. ואע"פ שכתבו ג"כ דיש לדחות דהתם דוקא בנסכים הבאים בפני עצמן מ"מ הכריחו דמפסלי בלינה בכלי שרת ופירשו דהכא מיירי לענין שלא לשנותן לזבח אחר וכן הרמב"ם סתם וכתב בפירושו דהכא וכן בחבורו פ"ב מהמה"ק שאם נתן הנסכים לכלי שרת אם לנו יפסלו בלינה ובפי"ב מה' פה"מ כתב משנתינו זו וז"ל נסכים שקדשו בכלי שרת ונפסל הזבח אם נפסל בשחיטה לא קדשי הנסכים ליקרב. נפסל מקבלה ואילך קדשו הנסכים ליקרב שאין הנסכים מתקדשים ליקרב אלא בשחיטת הזבח מה יעשה בהן אם היה שם זבח אחר כו' ואם לאו כו' נעשו כמו שנפסלו בלינה ע"כ. הרי שגם הוא מפרש לענין שלא לשנותן לזבח אחר. ואני תמה על הכ"מ דמפרש להרמב"ם כפירש"י דמפרש הסוגיא לענין ליפסל בלינה. ועוד בפ"ב מהמה"ק אדכתב הרמב"ם שמשקדשו בכלי יפסלו בלינה כמו שהעתקתיו בסמוך. כתב הוא דממשנתינו למד דתנן נסכים שקדשו בכלי כו' ואם לאו יפסלו בלינה הרי בהדיא שאם קדשו בכלי נפסלו בלינה. ע"כ. וזה דבר תימה דהא מתני' מפרשינן דהכי קתני נעשה כמו שנפסלו בלינה. ועוד מה לו לדחוק ומשנה שלימה שנינו בספ"ב דמעילה. אלא דאה"נ דמאותה משנה הוא שהעתיק הרמב"ם. ומשנתינו דהכא מפרשה לענין שלא לשנותו לזבח אחר וכדעת התוס' ומ"מ לענין הלכה איכא בינייהו דהרמב"ם והתוס' כמו שאכתוב לקמן בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:2)
-
-
-**ונמצא הזבח פסול**. לשון הר"ב שנפסל בזריקה דאילו בשחיטה נפסל לא קדשו נסכים. דלא אמרן דקדשי בשחיטת הזבח אלא בשחיטה כשרה דלא דמי לתודה דאפילו בשחיטה פסולה מתקדשים הלחם כדלעיל. דפירש"י בפ"ב דף ט"ו. דשאני תודה דילפינן מדכתיב יקריב קרבנו מלמד שאין הלחם קדוש אלא בשחיטת הזבח ע"כ והא דכתב הר"ב בזריקה הכי איתא בגמ' ולאו דוקא דהא איכא נמי קבלה והלוך. אלא נקט זריקה שהיא תכלית עבודת הדם. וה"ה בקבלה והלוך. וזהו שדקדק הרמב"ם לכתוב מקבלה ואילך כמו שהעתקתי לשונו לעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:3)
-
-
-**אם יש שם זבח אחר**. שאין לו נסכים. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:4)
-
-
-**יקרבו עמו**. כתב הר"ב בנסכים של צבור מוקמינן לה למתניתין כו' אבל בנסכים של יחיד אין כשרים לזבח אחר. והקשו התוספות בפ"ב דף ט"ז דא"כ משכחת לרבנן דנסכי בהמה חייבין עליה משום פיגול שנעשית השחיטה בהכשר ופיגול בשאר עבודות. כלומר והתם תנן דדוקא לר"מ מתפגלין ולא לרבנן כדפי' הר"ב שם. ופירשו דסוגיא דהכא אתיא לר"מ אבל לרבנן מתניתין כמשמעה דכשנפסל הזבח ואפילו בשחיטה מותר לשנותו לזבח אחר ואפילו בשל יחיד ע"כ. ולפי שהרמב"ם פסק למשנתינו כאוקימתא דבזריקה ובשל צבור ופסק נמי בפי"ח מה' פסולי המוקדשים דלא כר' מאיר אלא שאין הנסכים מתפגלין כלל. וגם הר"ב פסק כך לעיל במשנה ד' פ"ב הלכך נ"ל לתרץ דסברת חכמים דהואיל ודין הנסכים שיהו נקרבים אפי' לאחר כמה ימים וכן ראוים לשנותן לזבח אחר בצבור. הלכך אע"פ שאם נפסל הזבח מקבלה ואילך נדחו הנסכים בשל יחיד. אפ"ה אין בהם פגול כיון שאינן תלוים בזבח להקריב עמהם מיד וכן יכולים להשתנות בשל צבור:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:5)
-
-
-**ואם לאו יפסלו בלינה**. כתב הר"ב דחסורי מחסרא וה"ק בד"א וכו' אבל אם לא היה זבח זבוח כו' נעשה כו' גזירה שמא יאמרו נסכים שהפרישן לשום זבח זה כשרים לשום זבח אחר ואפילו בלא תנאי ובלא נפסל הזבח. אבל כשהיה הזבח זבוח באותה שעה שנפסל זה. ומיד היו הנסכים לזבח אחר. דמי כאילו לשם האי זבח הובאו לנסכים. ולא אתו למימר נסכים שהפרישו כו'. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:6)
-
-
-**ולד תודה כו'**. עיין במשנה ב' פרק ג' דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:4:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:4:7)
-
-
-**שנאמר והקריב על זבח התודה**. [התודה] בה"א הידיעה. הרמב"ם שם:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:5:1)
-
-
-**תודה מן החולין ולחמה מן המעשר יביא לחמה מן החולין**. פי' הר"ב דלחם נגרר אחר תודה וכיון דאמר כו'. הלכך האי דמהדר ואמר לחמה מן המעשר. לאו כלום הוא. ואפילו תוך כדי דבור דלא מיבעיא לב"ש דרפ"ב דנזיר. דס"ל באומר הריני נזיר מן הגרוגרות. דלא מצי מיהדר תוך כדי דבור. אלא אפילו לב"ה דאמרי אינו נזיר לא דמי להכא דבעי למיהדר ולא מצי מיהדר דאמירה לגבוה כמסירתו להדיוט ואמרי' נמי דתוך כדי דבור כו' חוץ ממגדף וע"א והקדש כו' [כמ"ש הר"ב במשנה ג' פ"ה דתמורה וע"ש] תוס' ועיין משנה ג' פי"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:5:2)
-
-
-**ולא יביא מחטי מעשר שני**. פי' הר"ב דלחם דומיא דשלמים בעינן. מה שלמים ממעות מעשר שני כשאינן עליו חובה כדלקמן. ועיין בפי' הר"ב משנה ג' פ"ק דמעשר שני:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:1)
-
-
-**אלא להקיש כל הבא מן הבקר ומן הצאן לפסח**. תימה תינח זבחים עופות ומנחות ולחמי תודה מנלן. ולמאן דיליף בגמ' מחטאת ניחא. תוס'. דבגמ' דף פ"ג יליף לה ר"ע מדכתיב (ויקרא ז׳:ל״ז) זאת התורה לעולה למנחה ולחטאת ולאשם ולמלואים ולזבח השלמים ומצריך לכולהו ודריש לחטאת מה חטאת אינה באה אלא מן החולין דאמר קרא (שם ט"ז) והקריב אהרן את פר החטאת אשר לו. לו משלו ולא משל מעשר. אף כל אינה באה אלא מן החולין. ויראה לי דלחמי תודה הוו בכלל ולזבח השלמים. דתודה נמי שלמים הם כדכתיב (שם ז) וזאת תורת זבח השלמים וגו' אם על תודה יקריבנו וגו' אבל בכלל למנחה ליתנהו לחמי תודה כמ"ש לעיל רפ"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:2)
-
-
-**מה הפסח שהוא בא בחובה כו'**. פי' הר"ב דפסח מצרים. אינו בא אלא מן החולין כו' אף פסח דורות כו' ופסח מצרים ופסח דורות בכללא נינהו דשם פסח אחד הוא. ולא הוה דבר הלמד בהיקש דקי"ל דאינו חוזר ומלמד בהיקש. כמ"ש במשנה ה' פרק ה' דזבחים דהכא דיליף תודה מפסח דורות כמאן דיליף מפסח מצרים. דשם פסח אחד הוא. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:3)
-
-
-**לפיכך האומר הרי עלי תודה כו'**. משנה שאינה צריכה היא. דהא תנינן לה לעיל אי לא משום סיפא דצריכה דקתני נסכים בכ"מ. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 7:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/7:6:4)
-
-
-**והנסכים בכל מקום כו'**. פי' הר"ב דכליל הם. ודרשו בספרי ומייתי להו בתוס' דממעטינן לה. מדכתיב (דברים י״ד:כ״ג) ואכלת מעשר דגנך ושמחת אכילה שיש בה שמחה:
-
-
-
-## Chapter 8
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:1)
-
-
-**כל קרבנות כו' באים מן הארץ ומח"ל מן החדש ומן הישן**. לשון הר"ב במנחות קאמר. ואע"פ דלא פסיק לפרושי אלא אמן החדש כו'. קאי נמי אמן הארץ כו'. דאי מן הארץ אף בזבחים. ה"ל למיתני חוץ מבכור ומעשר דאין באין מח"ל כדתנן בספ"ג דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:2)
-
-
-**שאינן באין אלא מן החדש**. לשון הר"ב בעומר כתיב מנחה חדשה. ולא דק דבשתי הלחם הוא דכתיב. ולשון הרמב"ם הטעתו לפום ריהטא. שכתב ונאמר בה (ויקרא כ"ג) והקרבתם מנחה חדשה לה'. ונאמר עוד (שמות כ"ג) וחג הקציר בכורי מעשיך. וסבר הר"ב דקרא קמא אעומר הביאו. וליתא דתרוייהו אשתי הלחם מייתי להו עיין בלשון הר"ב רפ"ב דפרה. והיה נראה דעומר ילפינן מדקרי ליה קרא מנחת בכורים כמ"ש במ"ד פ"י. אבל בגמ' מוכח דיליף לה. מדכתיב (ויקרא כג) ראשית קצירכם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:3)
-
-
-**אלא מן המובחר**. שנא' (דברים יב) וכל מבחר נדריכם. תוספתא הביאוה התו' וכ"כ הר"ב (בפ"י) [בפרקין] מ"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:4)
-
-
-**אלפא**. פי' הר"ב זו אלף בלשון יוני כדתנן במ"ב פ"ג דשקלים ועמ"ש שם במ"ג פ"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:1:5)
-
-
-**חפריים**. ס"א עפריים. וכן גי' התו'. וכתבו עיר היא בד"ה [ב' י"ג י"ט] וילכד אביה את עפריים:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:1)
-
-
-**אין מביאין פי' הר"ב עומר ושתי הלחם**. דהא זורעה קודם לפסח שבעים יום היינו בעומר. ומיהו התוס' כתבו דבכל המנחות קאמרינן. דהא כיצד בודק. הגזבר מכניס כו'. אי בעומר דוקא הל"ל שלוחי ב"ד כדתנן במ"ג פ"י. וכן הרמב"ם בפ"ו ופ"ז מה' איסורי מזבח העתיקה לכל המנחות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:2)
-
-
-**ולא מבית השלחין**. עמ"ש במ"ח פ"י והשלחין פי' הר"ב ארץ צמאה. ועי' בריש מסכת מ"ק:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:3)
-
-
-**זורעה קודם לפסח ע' יום**. שכבר יש כח לחמה שזורחת עליה. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:2:4)
-
-
-**ואם התליעה**. כתב הר"ב הסלת או החטה והוא שהתליעה ברובה. ברייתא. ובעי ר' ירמיה ברוב חטה או ברוב סאה תיקו. ופי' הרמב"ם בפ"ו מה' איסורי מזבח בהתליעה רוב חטה אחת. אע"פ שהיא מעורבת בסאה חטים שלא התליעו. [ומ"ש הר"ב] [*וילפינן לה לקמן. במתני' דס"פ]:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:1)
-
-
-**ולא ממה שנזרע ביניהם**. מן הזיתים שנזרעו זרעים ביניהם. לפי שהזרעים מכחישים לאילנות. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:2)
-
-
-**אין מביאין מן הגרגרים**. של זיתים שנפלו. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:3)
-
-
-**שנשרו במים**. נראה דמלתא באפי נפשא היא ולא קאי אגרגרים וכן בברייתא שמן זית כבוש שלוק שרוי. והרמב"ם בפ"ו מה' אסורי מזבח. העתיק שמן של גרגרים (שנכמרו) [שנשרו] במים או של זיתים כבושים כו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:3:4)
-
-
-**ולא מן הכבושים ולא מן השלוקים**. ולא תנן מבושל כדתנן בשאר דוכתי במשנה ז' פ"י דזבחים. ובמשנה ו' פ"ב דפסחים וגם בברייתא שהעתקתי לא תני מבושל. אבל בפירש"י או שנתבשלו. או שנשלקו:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:1)
-
-
-**שלשה זיתים**. פי' הר"ב ג"פ בשנה מלקטים את הזיתים. וכן פירש"י וכתבו התוס' וקשה דבמס' פאה משמע דחייבין בפאה [בהדיא תנן במשנה ה' פ"ק. ובאילן כו' והזיתים כו' חייבים בפאה] וכל דבר שאין לקיטתו כאחד לא מחייבא בפאה כדאיתא בריש כלל גדול [נמי מתני' היא לעיל מהך התם בפאה] ובערוך פי' כפי' הקונטרס עכ"ל. וז"ל הרמב"ם בסוף הל' איסורי מזבח זית שגרגרו בראש הזית ובררו אחת אחת וכתשו כו' זיתים שמסקן כולן בערבוביא והעלן לגג וחזר ובירר גרגר גרגר וכתשן כו'. זיתים שמסקן וטענן בתוך הבית עד שילקו והעלן ונגבן ואח"כ כתש כו'. וכ"כ בפירושו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:2)
-
-
-**לתוך הסל**. ל' הר"ב ומסתנן לשון סינון. והתי"ו להתפעל שכן היא מפרדת אותיות העיקר בתיבה שתחלתה סמ"ך כמו שפירש"י בסוף פ' מקץ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:3)
-
-
-**מגרגרו בראש הגג**. לשון הר"ב מלקט הגרגרים הסמוכים לגג שזיתיהם היו סמוכים לגגותיהן. וז"ל רש"י כלומר מלקט זיתים שבאמצע האילן שאינן בראש הזית. כלומר אותן שיכול לעמוד בראש גגו ונוטלן שאותן אין מתבשלין במהרה כמו אותן שבראש הזית. והאי דאמר בראש הגג לסימנא קאמר. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:4)
-
-
-**עוטנו בתוך הבית**. וכן העתיק הרמב"ם כמ"ש לשונו לעיל. וז"ל רש"י עוטנן בבית מניחן בבית הבד במעטן. ע"כ. ובמשנה שבגמרא גרס בהדיא בבית הבד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:4:5)
-
-
-**עוטנו**. פירש הר"ב הגומא כו'. ולשון מקרא הוא עטיניו מלאו חלב. והם עצמות שיש בהם מוח דימה אותן למעטן. לפי שהם רחבים וגדולות בחללם ומהשם הזה נגזר הפועל ואמר [עוטנו]. הרמב"ם:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:6:1)
-
-
-**לא מתוק**. פי' הר"ב כשהוא מתוק מחמת עצמו וכו'. פ"א תירוש כו' וראשון עיקר. כ"כ התוספות מדתני רבי חייא [שהעתקתיו ברפ"ו דמס' עדיות] יין מגתו לא יביא ואם הביא כשר:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:6:2)
-
-
-**ולא מעושן**. כשהיו הענבים מרים היו מעשנין אותן כדי למתקן. או מבשלין אותם. רש"י. ורמב"ם פי' מעושן ר"ל שאם היה לכלי *)ריח [רע] אותו היין [יש] בו [ריח רע ג"כ] והוא הנקרא מעושן [ויקרה] הרבה מום הזה אצלנו ביינות המערב ומבושל המבושל ע"י אש. ע"כ. ובכף נחת כתב מעושן שמעשנים החביות של עץ כשהם חדשים בגפרית והיין מתבשם ביותר בטעם ובריח טוב ע"כ. אבל הוא מזיק לאדם וזה מפורסם. ולפיכך נפסל:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:1)
-
-
-**כדי שיהא ריחו נודף**. יעמוד ריחו מפני שיעלה הבלו במקום שהניח בראש הכלי ויעמוד ריחו ולא יתערב בו שום דבר. הרמב"ם. ונודף לשון ארמית. וריח שמניך מכל בשמים (שיר השירים ד׳:י׳) מתורגם ושום טב דצדיקיך נדיף מכל בשמין וריח אפך וריחהון יהא נדיף:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:2)
-
-
-**משלישה ומאמצעה**. לשון הר"ב ומאמצעה משים ברזא באמצע החבית ע"כ ונ"ל דמאמצעה קאי אמשלישה כלומר מאמצע השליש האמצעי. ולשון הרמב"ם בסוף הלכות איסורי מזבח משלישה ומאמצעה של אמצעית. וכתב הכ"מ דנראה שכך היה גורס ע"כ. ולי נראה דפירוש גירסתינו כך היא מאמצעה של שלישה והשלישה היא האמצעית:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:3)
-
-
-**[*והקיש בקנה**. פי' הר"ב שדחו שלא יכנס כו' ורבותי פי' כו' והכי מפרש לה בגמ'. ופי' רבותיו. הוא פירוש רש"י והפירוש הראשון כן הוא בפירוש הרמב"ם. וז"ל גזבר מקיש בקנה ר"ל שדוחה ומרחיק אותו ואינו מניחו להתמצות ע"כ. ואין זה דלא כהגמרא דהא ה"נ אינו מדבר. אלא שקצת קשה למה לא זכר זה הטעם אבל בנא"י כך הוא לשונו גזבר מקיש ומדחיק בקנה פי' מקיש על הכד בלי דבור כי הדבור רע ליין ולפיכך מקיש והיושב על היין מיד סותם הנקב ר"ל שדוחה ומדחיק אותו ואינו מניחו לירד עכ"ל]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 8:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/8:7:4)
-
-
-**שנאמר תמימים יהיו לכם**. ואם היו בו קמחין הוי כבעל מום רש"י. וכ' הר"ב וכל הנך דאמרינן כו'. כדין המקדיש בעל מום למזבח שהוא לוקה מן התורה. עיין מ"ש ברפ"ק דתמורה על מימר. דאמר רבי יוחנן לא תתני מימר וכו' ומ"ש הר"ב אין לא תקריבו אלא לא תקדישו. לשון הרמב"ם וכתב בסיפרא בעל מום לא תקריבו אם משום בל תשחט. הרי בל תשחט אמור למטן. הא אינו אומר כאן לא תקריבו אלא משום בל תקדיש. ע"כ. ועיין ריש פ"ה דתמורה ובסוף הפרק:
-
-
-
-## Chapter 9
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:1:1)
-
-
-**רבי מאיר אומר עשרון עשרון**. פי' הר"ב. אחת מחוקה ואחת גדושה גדושה שבה היה מודד לכל המנחות מחוקה שבה היה מודד לחביתי כ"ג. ואיפכא לא רצו לעשות למדוד בגדוש לחביתי כ"ג שלא ישפוך הסלת לארץ כשחוציהו. תוס'. ומ"ש הר"ב וחכמים אומרים לא היה שם אלא עשרון אחד דכתיב ועשרון אחד כו'. ומת"ל עשרון עשרון לרבות חצי עשרון ור"מ חצי עשרון מנא ליה נפקא ליה מועשרון ורבנן וא"ו לא דרשי. ור"מ האי ועשרון אחד מאי עביד ליה ההוא שלא ימדוד לא בשל ג' לפר ולא בשל שנים לאיל. ורבנן נפקא ליה מנקודי דוי"ו שבאמצע עשרון [הראשון] של יום טוב הראשון של חג ור"מ נקודי לא דריש. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:1:2)
-
-
-**שבו היה מודד חביתי כ"ג**. כתב הר"ב מביא מביתו עשרון שלם כו' עיין ספ"ד. ומ"ש וחוצהו בחצי עשרון שבמקדש עמ"ש בזה בפי"א מ"ג:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:1)
-
-
-**הין**. י"ב לוג כמ"ש הר"ב במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:2)
-
-
-**וכי מה היה ההין משמש**. פי' הר"ב שלעולם לא נצטרכו להין וכו' וכיון דלדורות לא הוה צריך לפי שעה הוא דעבדיה ואיגנז. ואידך כיון דהוה הוה. גמ'. [וז"ש הר"ב שאותו שמן עדיין הוא קיים ועומד. כ"כ רש"י בפי' החומש בריש כי תשא. למדו רבותינו ז"ל מדכתיב (שמות ל') זה יהיה לי לדורותיכם]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:3)
-
-
-**אלא מדה יתירה כו'**. פי' הר"ב להשלים השבע מדות. דהכי גמירי דשבע מדות של לח היו במקדש. ור"א בר צדוק לית ליה ואיבעית אימא מאי שבע מדות שבע מדידות גמ'. [ופי' רש"י וכולן בתוך כלי אחד] והקשו התוס' דהא לא קתני שנתות אלא לפר ואיל וכבש וא"כ ד' מדות היו והכי תניא בתוספתא א"ר אליעזר ד' מדות של לח היו במקדש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:2:4)
-
-
-**שבה היה מודד למנחת כ"ג לוג ומחצה בבקר**. ובברייתא א"ל חצי לוג היה שם ואפשר לשער בחצי לוג [ג' חצי לוגים בבקר וג' בערב] א"ל אף לדבריכם חצי לוג לא יעשה רביעית היתה שם ואפשר לשער ברביעית [דד' רביעית הוו לוג] אלא זה הכלל היה במקדש כלי שמשמש מדה זו. אינה משמש מדה אחרת. וכתבו התוס' ורבנן סברי דלא דמי. דמדה של לוג ומחצה לא צריכים אלא לחביתין. אבל חצי לוג צריך למילי טובא לסוטה לתודה ולמנורה [כדלקמן]:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:1)
-
-
-**רביעית מים למצורע**. פי' הר"ב דכתיב וכו'. עמ"ש ריש פי"ד דנגעים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:2)
-
-
-**ורביעית שמן לנזיר**. כתב הר"ב ללחם נזירות. פי' לכל החלות והרקיקין. וכמ"ש במ"ב דפ"ז. ומ"ש הר"ב דלא קדיש משום רביעית מים של מצורע דהא חוץ הוא. פרש"י כל מעשיו בשער נקנור ולא בעזרה. ע"כ. והא דכתב הר"ב ונסכיהן ג' לוגין שמן. וכן לשון הרמב"ם. ועיין מה שאכתוב בזה בס"ד. במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:3)
-
-
-**חצי לוג וכו'**. כתב הר"ב וחצי לוג נמי לא משום חצי לוג מים של סוטה כו' הוא דקדוש. גם בזה גרס רש"י חוץ הוא. ופי' שהיה משקה אותה בחוץ בשער נקנור ולא היה צריך להכניס המים בעזרה ולקדשם בכלי. ע"כ וכן יראה גירסת הרמב"ם שכתב לא מן העבודה היא. אבל גי' ספרים דידן חולין הוא. וכן גי' התוס' ופירשו בתמיהה. וכי חולין הוו המים שיהא צריך לקדשן והא מים קדושים כתיב. ואמרי' בספרי אין קדושים אלא שנתקדשו בכיור. אלמא כבר קדשו להו. וא"ת הא פרישית בפ"ק [והעתקתי דבריהם במ"ב פי"א] דאחר שנתקדשו בכלי שרת. לא משמינן לה בכלי חול משום דמגניא מלתא. וי"ל דה"מ בדבר שקרב למזבח. ע"כ. ומ"ש הר"ב. ולא משום חצי לוג שמן של תודה הוא דקדשי דבשחיטת תודה הוא דקדשי. גמ'. ומ"ש הר"ב אלא מפני שבו מחלק חצי לוג שמן לכל נר ונר של מנורה. כך אמר ר' שמעון ברבי לרבי וקילסו וא"ל נר ישראל כך היה. והתו' דף פ"ט תמהו למה היה צריך לקדש השמן בכלי שרת:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:4)
-
-
-**אפי' מנחה של ששים עשרון נותן לה ששים לוג**. דת"ר במצורע עני כתיב עשרון בלול ולוג. לימד על עשרון שטעון לוג. דברי חכמים. ר' נחמיה ורבי אליעזר אומרים. אפי' מנחה של ששים עשרון אין לה אלא לוגה שנאמר למנחה ולוג שמן. ור"א ור"נ האי עשרון בלול ולוג מאי עבדי ליה. ההוא לגופיה *)מי קאמר רחמנא ליתי חד עשרון. ואידך לגופיה לא צריך מדגלי רחמנא גבי מצורע [עשיר] ג' קרבנות וג' עשרונות. הכא דחד קרבן חד עשרון. ואידך איצטריך. סד"א הואיל וחס רחמנא עליה לאתויי בדלות אימא לא ליבעי מינה כלל. ואידך לגמרי לא אשכחן. ורבנן האי למנחה ולוג שמן מאי עבדי ליה. ההוא למתנדב מנחה שלא יפחות מדבר הטעון לוג. ומאי ניהו עשרון. ואידך תרתי שמעת מינה. גמ'. וכתב הר"ב. ואין הלכה כראב"י. וכ"כ הרמב"ם ועמ"ש בפי"ב מ"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:5)
-
-
-**ששה לפר**. כתב הר"ב דהיינו חצי ההין וכו'. וז"ל הרמב"ם וכשזכר לוג שמן למנחה. אמר ג"כ שששה לפר וכו'. ואינו ר"ל שנמוד הנסכים בלוג. אלא בחצי ההין ושלישית ההין ורביעית ההין כמו שזכרנו. ע"כ. ומ"ש הר"ב שההין י"ב לוגין יליף בגמ' דכתיב (שמות ל׳:ל״א) ושמן זית הין. וכתיב (שם) שמן משחת קודש יהיה זה לי לדורותיכם. זה בגימטריא תריסר הויין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:3:6)
-
-
-**מחצי לוג לכל נר**. כתב הר"ב. שכך שיערו ללילי טבת הארוכים. וכן היה נותן בכל נר בכל לילה. ואם משתייר מן השמן בתקופת תמוז לא חיישינן. ובירושלמי אמרינן דבימות הקיץ היו עושין פתילה גסה ובימות החורף פתילה דקה. ומיהו כששיעורו מתחלה שיערו בפתילה בינונית. תוספות. וכ"כ הרמב"ם דהשיעור בפתילה בינונית:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:1)
-
-
-**מערבין נסכי אילים בנסכי פרים**. פי' הר"ב מנחת נסכי פר במנחת נסכי איל. לפי שבלילת שתיהן שוה ב' לוגין לעשרון וכו'. ואיכא למידק טעמא מאי מערבין לכתחלה דהא ודאי דמהודר טפי שיקריב כל מנחה ומנחה בפני עצמה. ובגמרא ורמינהו והקטירו שלא יערב חלבים בחלבים. ומסקינן דאה"נ שאין מערבין סלת ושמן דמנחה בשל חברתה. אפי' בשוין משום והקטירו. ומתני' ביינות ובהוקטר שמנן וסלתן. א"נ שכבר נתערבו דהשתא ביינות עצמן ליכא משום והקטירו וכי הוקטר שמנן וסלתן או נתערבו. ליכא למגזר דלמא אתי לערובי שמנן וסלתן דבני הקטרה נינהו ואיכא משום והקטירו שלא יערב [*חלבים בחלבים. שהרי כבר מעורבין עומדין] וכן פירשה הרמב"ם בפירושו ובחבורו סוף הלכות תמידין. והר"ב נמשך אחר פירש"י במשנה דמפרש לה למאי דקס"ד. וכשר הדבר לפרש כן במשנה שהגמרא סדורה עליה. ולא כן בפירוש המשנה בלא גמרא. וכבר הזכרתי זה פעמים רבות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:2)
-
-
-**ושל היום בשל חמש**. כתב הר"ב דקיימא לן וכו'. ועד עשרה ימים. עיין מ"ש במשנה ג' פ"ד דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:3)
-
-
-**אבל אין מערבין נסכי כבשים בנסכי פרים ואילים**. למאי דפרישית דביינות מיירי על כרחן בהקטיר שמנן וסלתן או. נתערבו. דאלת"ה מאי איריא נסכי כבשים בנסכי פרים ואילים. אפילו נסכי כבשים בנסכי כבשים נמי אין מערבין משום גזירה. ומשום כך כתב הכ"מ דבפירש"י שבגמרא דמפרש לבבא זו וז"ל היינו בשלא נתערבו סלתן ושמנן ע"כ. צריך למחוק תיבת בשלא. ולהגיה אפילו. וכתב עוד וא"ת מאי שנא הני מהני וי"ל דכיון דנסכי כבשים אינן שווין לנסכי פרים ואילים מחמירין בהו טפי שאפילו נתערבו סלתן ושמנן אין מערבין יינן כל זמן שלא הוקטרו סלתן ושמנן ע"כ. ומ"ש הר"ב לפי דרכו דאין מערבין המנחה לפי שבולעת נמצאת של כבש חסרה וזו יתירה. מסכים למה שכתבתי במשנה ב' פ"ג דהר"ב כשיטת רש"י ס"ל בריבה שמנה. ומיהו הכא במערב מדעת איירינן וע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:4)
-
-
-**ואם בללן כו'**. פי' הר"ב כרבנן דפליגי עליה דר"י כו' ואמרי חרב שנתערב בבלול יקרב. וכ"כ התוס'. ונ"ל דאף למסקנא פירשו כן. וכ"כ הכ"מ וז"ל הא דקתני אם בללן וכו'. מלתא באפי נפשה היא. דהא לא קאי איין דאיירי ביה ברישא. אלא אסלת ושמן. ע"כ. אבל מ"ש עוד הכ"מ וז"ל ומשמע דאכולהו קאי. אפי' לנסכי פרים בנסכי אילים נסכי כבשים בנסכי כבשים. דכיון דטעמא משום דכתיב והקטירו. בהני נמי איכא משום והקטירו. ע"כ. ולפי זה דברי התוס' דמפרשים באינן שוין. דלא כמסקנא. דלמסקנא אפי' בשוין. [*אם עד שלא בלל פסול]. זה נ"ל דליתא דוהקטירו דוקא בנבללות דומיא דחלבים בחלבים. ולא הקפידה תורה. אלא שלא לערבן. ומיהו כי נתערבו כשרות להקטיר. וכ"כ הרמב"ם. וכל החלבים כו' אין מערבין כו' ואם נתערבו מקטיר הכל כאחד. ע"כ אבל בלא נבללות איכא טעמא אחרינא. והיינו דבולעות זו מזו והאי טעמא לא שייך אלא באינן שווין. ובהו כי לא בלל פסל משום דבולעות. והלכך ליכא לאוקמי בבא זו אלא באינן שווין. ואמציעתא דסמיך לה קאי. ועיין במשנה ד' פי"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:4:5)
-
-
-**לא היו נסכיו כפולין**. דכתיב (ויקרא כ״ג:י״ג) ונסכה יין רביעית ההין. יכול לא יהא יינו כפול שאינו נבלל עם מנחתו. אבל יהא שמנו כפול שנבלל עם מנחתו ת"ל ונסכה כל נסכיו לא יהו אלא רביעית מאי [תלמודא] אמר רבי אלעזר כתיב ונסכה וקרינן ונסכו כיצד נסכה דמנחה כנסכו דיין. מה יין רביעית. אף שמן נמי רביעית. גמרא. ושמעינן נמי מהכא דשמן נמי אקרי בלשון נסך בתורה. וטעמא דהא מתנסך וניצק בסלת. ואתי שפיר דהר"ב והרמב"ם במשנה דלעיל. וכן עוד בפרק בתרא משנה ה' נקטו שמני הסלת בלשון ונסכיהם וכן בנוסח התפלה ומנחתם ונסכיהם והדר אמרינן ויין כנסכו. ש"מ דונסכיהם על השמן הוא אומר. ואני תמה על פה קדוש מהר"ר שלמה לוריא ז"ל שכתב בתשובותיו סימן ס"ד וז"ל. מדלג אני ונסכיהם כי נראה בעיני שט"ס הוא. שאם בא לפרש כמדובר גם על הנסכים הל"ל אח"כ ויין חצי ההין לפר וכו' אלא בודאי דוקא המנחות בא לפרש כמדובר ממש והנסכים מקצרו ואמר ויין כנסכו והאמת שבפ' פנחס נמי מפרש המנחות בכל פעם והנסכים אומר כמשפטם או ונסכיהם לבד כדרך הכתוב פה. וכן עיקר. עכ"ל. ומבואר הדבר שמפני שלא עלה בדעתו ששם ונסכיהם יהא מוסב על השמן לבדו לכך נלחץ ונדחק להטעות הנוסח. וכבר ראינו שהכתוב אומר ונסכה על השמן. ועוד בפ' פנחס בששי לחג. נאמרו נסכיה. וכבר פירש"י שם בפרשה דכל ונסכה ונסכיהם ונסכיה דבשל קרבנות החג הן מוסבים על התמיד. ע"כ. ובשלמא אי אמרת דשמן נקרא ג"כ בשם נסך. היינו דכתיב ונסכיה בל' רבים דר"ל שמן ויין. אלא אי אמרת שאין שמן ראוי להקרא בלשון נסך מאי ונסכיה דאעולה אחת קאי. דאי אשני התמידים הל"ל ונסכיהם כמו בשני. ואל תשיבני מהדרש דניסוך המים דלהכי כתיב ביו"ד דמ"מ אין מקרא יוצא מידי פשוטו וצריך ביאור כפי הפשט. ואע"פ שהוא מפורש כפי הפשט. אפ"ה הדרשה תדרש. משום דאכתי איכא למידק בשנותו את טעמו משאר הכתובים בפ'. הרי עד שני להקים דבר דונסכיהם ראוי לאומרו והמכוון בו השמן. והרי הנוסח הזה בתפלה ממש מיוסד על נכון. כסדר הכתוב בפ' המוספין שבכולן נאמר ומנחתם סולת בלול בשמן ומונה והולך העשרונות כמה הם ושבקיה לשמן והדר כתיב ונסכה או ונסכיה ונסכיהם ופירש"י שבכל המועדות מוסב על המוספים חוץ משל קרבנות החג ע"כ. וא"כ ר"ל היין דלא כתביה עד השתא. והוא נוסח התפלה גם כן דקאמר ומנחתם ונסכיהם ור"ל השמן ועל שם המקרא ומנחתם סלת בלול בשמן וכשם שהמקרא פורט והולך עשרוני הסלת כך בתפלה מפרטין העשרונות וכשם דקרא שביק מלממני מדות השמן כך בתפלה שבקינן להו בכללא דונסכיהם. וכשם שבכתוב מסיים ונסכיהם ור"ל היין. כך בתפלה מסיימים ויין כנסכו:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:1)
-
-
-**כל המדות שהיו במקדש היו נגדשות**. כ' הר"ב ומתניתין ר"מ היא דאמר בריש פרקין עשרון ועשרון כו'. ואע"ג דאפי' לדידיה נמי ליכא אלא חד גדוש ומאי כל המדות ה"ק כל המדידות. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:2)
-
-
-**מדות הלח בירוציהן קדש ומדות היבש בירוציהן חול**. פי' הר"ב דהאי תנא סבר מדות הלח נמשחו בין מבפנים בין מבחוץ ומדות היבש בפנים ולא בחוץ. בגמ' פ"ה ד' נ"ז. ס"ל הכי ר' יאשיה. ומפרש בגמ' דטעמיה דכתיב (במדבר ו') וימשחם ויקדש אותם. אותם למעוטי מדת יבש בחוץ. *) [פירש"י אותם בפנים של כלי משמע ע"כ]. וכתבו התוספות דלהכי ממעט מאותם מדת יבש טפי ממדת לח. דוימשחם גבי כלי המזבח כתיב שהן מדת לח. כך פירש בקונטרס [*ומשמע שהיה בהן רבוי משיחה יותר ממדת יבש]. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:3)
-
-
-**בירוציהן**. עיין [מ"ש] בשם הערוך בפ"ק משנה ב':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:4)
-
-
-**בירוציהן קדש**. ואע"פ שאין כונת הנודר אלא למה שבכלי בלבד. גזירה שלא יאמרו מוציאין מכלי שרת לחול. גמרא פסקה הרמב"ם בפ' ב' מה' הקרבנות ועיין פי"א משנה ח' [*ופירש"י גזירה שמא יאמרו. דמאן דחזי דהנך בירוצין לא קדשו אע"ג דאתו מגויה דמנא [אמרי ה"ה מוציאין מכלי שרת לחול. אבל יבש דלא אתי מגופיה דמנא] לא אתו למימר ביה מוציאים וכו']:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:5)
-
-
-**רבי עקיבא אומר מדת הלח קדש כו'**. פי' הר"ב דסבר במדת הלח כת"ק ומדת היבש לא נמשחו כל עיקר. ולא דריש אותם למיעוטא כלל. אלא דיבש היו חול וליכא למעוטינהו. ורבי יונתן סבר נמי התם דמדת יבש לא נתקדשו ויליף ליה מקרא. דכתיב (ויקרא כ״ג:י״ז) ממושבותיכם תביאו לחם תנופה וגו'. חמץ תאפינה בכורים לה'. אימתי הן לה' לאחר שנאפו. וכתב רש"י ור' יאשיה בכורים לה' אקודם אפייה קאי. ע"כ. ועיין מ"ש במשנה ב' פי"א [*ואלא מיהת מיעוטא דאותם. לרבי יונתן מוקי לה במדת לח שלא נתקדשו בחוץ דהכי ס"ל לרבי יונתן. ופירש"י אותם בפנים של כלי משמע. ע"כ. אבל לר"ע מיעוטא דאותם למאי קאי. כבר מפורש בתוס' שהביאו לסוגיא דפ"ב דשבועות דדרשינן אותם במשיחה. אבל לא לדורות במשיחה. אלא בעבודה. ומסקי דההיא לר"ע אתיא]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:5:6)
-
-
-**רבי יוסי אומר לא משום זה כו'**. פי' הר"ב סבר אידי ואידי נמשחו מבפנים ולא נמשחו מבחוץ. נראה דדריש מיעוטא דאותם אכל המדות. בין דלח בין דיבש:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:6:1)
-
-
-**כל קרבנות כו'**. שהן זבח לאפוקי עוף שאינו זבח. והרי הוא אומר בפרשת נסכים. או זבח. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:6:2)
-
-
-**חוץ מן הבכור כו'**. פי' הר"ב שהן באין חובה וכו' יכול אף חובות הבאות מחמת הרגל ברגל. כגון עולות ראייה ושלמי חגיגה. ומוספין וחובת היום לא מצי להוציא. אע"ג [דלא] הוי בנדר ובנדבה. דהא בהדיא כתיב בהו נסכים. רש"י. וכתבו התוס' דה"מ למנקט כבשי עצרת. אלא נקט דבר הנוהג בכל הרגלים ע"כ. ומ"ש הר"ב בן בקר בכלל היה בכלל ועשיתם אשה כו'. כ"כ התוס' שפי' בקונטרס. וכתבו דבחנם פירש כן דבהדיא כתיב בפרשה מן הבקר או מן הצאן. ועוד כתיב [בתריה] והקריב על בן הבקר. ולשון בכלל משמע כפי' הקונטרס ע"כ ובפירש"י שלפנינו כתיב בן בקר בכלל היה. דהא כתב ברישיה דקרא לעשוח ריח ניחוח לה' מן הבקר או מן הצאן. וכי תעשה בן בקר למה לי לכתוב והקריב על בן הבקר וגו'. ע"כ. ומ"ש הר"ב יצאו שעירי רגלים כו'. ומפיק שעירי חטאת טפי. משום דאין כיוצא בהן נדבה. אבל שלמי דחגיגה ועולת ראייה כיוצא בהן נדבה. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:6:3)
-
-
-**אלא שחטאתו ואשמו של מצורע טעונים נסכים**. מנחה מפורש בכתוב (ויקרא י״ד:י״ט-כ׳) ושלשה עשרונים סולת מנחה. וכתיב (שם) והעלה הכהן את העולה ואת המנחה ש"מ דעם הזבח היא באה ועדיין איני יודע אם טעונה נסכי יין אם לא ת"ל (במדבר ט״ו:ה׳) ויין לנסך רביעית ההין תעשה על העולה או לזבח לכבש האחד וקרא יתירא הוא דכבר כתיב בראש הפרשה. עולה או זבח. אלא ללמד על קרבנות מצורע הוא בא. ומ"ש הר"ב. לפי שאינן באין על חטא כלומר דקרבנותיו אינן באין על חטאו. כמו דנזיר. דמאשר חטא על הנפש אקרבן קאי. אבל ודאי דמצורע גופיה חוטא אקרי. דהא חותמו חוטא היה. כדתנן במשנה ג' פ"ה דשקלים:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:1)
-
-
-**חוץ מן הפר הבא על כל המצות**. פי' הר"ב כגון הורו ב"ד כו'. ובמ"ז פ"ה כתב הר"ב פר העלם דבר של צבור. וז"ל הרמב"ם. ומה שנאמר בכאן פר הבא על כל המצות ר"ל פר העלם דבר. לפי שהוא ג"כ יבא על המצות. כמו שבארנו במסכת הוריות. אע"פ שרוב מה שקורין השם הזה הוא לפר העלם של כהן משיח. אבל ע"ד הרחבת לשון בשמות יקרא ג"כ פר העלם דבר של צבור פר הבא על כל המצות. ע"כ. ומ"ש הר"ב ג' מזקני ב"ד סומכין עליו. הארכתי בזה בס"ד במ"ג פ"ק דסנהדרין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:2)
-
-
-***)רש"א אף שעירי ע"ז**. דשתי סמיכות גמירי להו בצבור כמ"ש הר"ב במשנה ז' פרק ה' אין סמיכה אלא בבעלים. וזה אהרן ובניו [*כלומר בניו אחריו] סומכים בו. דס"ל לר"ש בספ"ק דשבועות. דאין השעיר מכפר על הכהנים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:3)
-
-
-**כל קרבנות היחיד טעונים סמיכה**. ה"נ בבהמה. דאילו עוף אין טעון סמיכה. כדכתבתי במ"ג פ"ג דגיטין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:4)
-
-
-**חוץ מן הבכור והמעשר כו'**. שנאמר קרבנו ר"ל הדבר שחייב לעשותו (כמותו) קרבן לא הבכור והמעשר והפסח. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:5)
-
-
-**והיורש סומך**. לקמן בדבור ומימר אכתוב מנלן. וכתב הר"ב אם התנדב אביו בקרבן עולה ושלמים. דאילו חטאת שמתו בעליה תמות. כדתנן בריש פ"ד דתמורה ואשם ירעה עד שיסתאב וימכר ויפלו דמיו לנדבה. כדתנן התם בפ"ג מ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:6)
-
-
-**ומביא נסכים**. כשירש מאביו. דהא יורש קרי ליה וכמו שכתבתי במ"ו פ"ז דשקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:7:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:7:7)
-
-
-**ומימר**. המר ימיר לרבות את היורש. ויליף סוף הקדש מתחלת הקדש מה תחלת הקדש יורש מימר. אף סוף הקדש יורש סומך. גמ':
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:1)
-
-
-**הכל סומכין**. בריש ערכין אמרינן הכל לאתויי יורש ותימה הא תנא ליה רישא. וי"ל דאורחיה דתנא הכי. כיון דלא מייתר ליה בבא בכך. רגיל לשנות תיבה אחת אגב אורחיה. כדאשכחן בפ' נערה כו' [בכתובות דמ"ח]. תוס' וכמ"ש כבר בשמם בריש ברכות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:2)
-
-
-**סומא**. כתב הר"ב דיליף לה מסנהדרין דלא היה בהן סומא. כדמוכח במסכת סנהדרין פ"ד דף ל"ו. דאמרינן שיהו מנוקים מכל מום כדכתיב (שיר השירים ד׳:ז׳) כולך יפה רעיתי ומום אין בך. ותמהו התוס' דא"כ ה"נ בסמיכה נבעי מנוקים מכל מום ועוד למה לי בני ישראל למעוטי נשים תיפוק ליה מהכא ע"כ. ותמיהני דשבקו לנכרי דתנינן מיד בתר סומא. ועוד דבגמרא לא פרשינן אאשה אלא מידו וכמ"ש לקמן. ומיעוטא דידו ודאי דאיצטריך וכמ"ש שם בס"ד. ואמאי שבקי לדרשא דנכרי דתפיס לה נמי משנתינו ותמה אדרשא דת"כ בנשים דלא תפסה משנתינו. והא ל"ק דלא תמהו מטעמא דחש"ו לפי שאינן בני דעת תיפוק ליה מסנהדרין. דלא קשיא להו אלא אקרא דלא איצטריך אבל בטעמא דיהבינן לרווחא דמלתא ליכא למתמה. ועוד דבגמ' כשאמרו ההוא טעמא בחש"ו היינו קודם שאמרו בסומא דילפינן מסנהדרין. ואפשר דלבתר הכי אה"נ דלא יהבינן אחש"ו נמי. אלא טעמא דילפינן מסנהדרין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:3)
-
-
-**והעבד והשליח והאשה**. כתב הר"ב. דכתיב וסמך ידו ולא יד עבדו ולא יד שלוחו. והאשה בני ישראל סומכים. ולא בנות ישראל סומכות. ותמיהני דאם כן דאשה מקרא דממעטו נכרים נפקא לן הל"ל להו בהדדי. ועוד בכולהו דוכתי רגיל לשנות אשה קודם לעבד. בפ"ג דברכות [מ"ג]. וריש חגיגה. ופ"ח דב"ק. ובגמ' ת"ר ידו ולא יד עבדו ידו ולא יד שלוחו ידו ולא יד אשתו. וצריכא דלא תימא עבד דלאו בר מצות. אבל שליח דבר מצוה הוא ושלוחו של אדם כמותו אימא לסמוך. ואי אשמועינן הני תרתי דלאו כגופיה דמי אבל אשתו דכגופו דמיא אימא תיסמוך צריכא. ולפי זה ניחא דלא תני אשה בתר נכרי. וקודם עבד. ומיהו דרשא דנקט הר"ב. בת"כ מתניא גבי ההוא דכתב הר"ב בתנופה בפ"ה מ"ו. ושם כתבה רש"י דף ס"א והר"ב כתבה ג"כ במ"ב פ"ח דזבחים וכתבו התוס' בכאן וז"ל ידו ולא יד אשתו ומדכתיב בני ישראל למעוטי נשים מסמיכה לא נפקא אשתו. דה"א תסמוך בקרבן בעלה דכיד בעלה דמיא. ע"כ. וכתבו עוד וא"ת למה לי קרא למעוטי נשים מסמיכה תיפוק לי דמ"ע שהזמן גרמא [דנשים פטורות. כדתנן במ"ז פ"ק דקידושין] ותנן [סוף] פ"ב דמגילה כל היום כשר לסמיכה ולשחיטה. ודריש בגמרא מקרא דכתיב (ויקרא י״ט:ו׳) ביום זבחכם. ואתקש סמיכה לשחיטה. דכתיב וסמך ושחט. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:4)
-
-
-**והעבד כו' והאשה**. הכא ליכא למידק אמאי תני להו בלשון יחיד. כדדייקי התוס' בריש חגיגה שהעתקתי לשונם שם. דהכא בעבד ואשה דאיש. קיימינן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:5)
-
-
-**וסמיכה שירי מצוה**. כתב הר"ב דאינה מעכבת כפרה. ומיהו מעלה עליו כו'. דת"ר וסמך ונרצה וכי סמיכה מכפרת והלא אין כפרה אלא בדם. שנאמר (שם ט"ז) כי הדם הוא בנפש יכפר. אלא לומר לך שאם עשאה לסמיכה שירי מצוה [שלא נחשבה בעיניו ולא עשאה רש"י פ"ק דזבחים דף ו'] מעלה עליו הכתוב כאילו לא כפר וכפר. ועיין בפירוש הר"ב במשנה י' פרק בתרא דנגעים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:6)
-
-
-**על הראש**. דת"ר ידו על הראש ולא ידו על הצואר. ולא על הגביים. ולא על החזה. וצריכא. דל"ת צואר [*היינו בגרון בית השחיטה] דלא קאי בהדי ראשו לא. אבל גבו דקאי להדי ראשו [בשוה] אימא דלא אימעט. צריכא. ואי אשמועינן הני תרי משום דלא אתרבו לתנופה. אבל חזה דאתרבי לתנופה אימא לא אמעוט. צריכא. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:7)
-
-
-**בשתי ידים**. כתב הר"ב דכתיב בשעיר המשתלח כו' [*כתיב ידו חסר וכתיב שתי] זה בנה אב לכל הסמיכות כלומר דבהמה. דאל"כ ידיו דכתיב מלא דויסמוך את ידיו עליו ויצוהו (במדבר כ״ז:כ״ג) למה לי. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:8:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:8:8)
-
-
-**במקום שסומכין שוחטין**. פי' הר"ב שאם סמך חוץ לעזרה כו'. וא"ת הא תנן ותכף לסמיכה שחיטה. הא מפרשינן בגמרא. דהכי קאמר במקום שסומכין שוחטין שתכף לסמיכה שחיטה. ולשון הרמב"ם בפירושו ותיכף לסמיכה שחיטה שתהא סמיכה כו'. והוא טעם מה שאמר ובמקום שסומכין שוחטין. ע"כ. ש"מ שסובר. דהא דאמרינן ה"ק שתיכף כו' לאו לתקוני הגירסא אלא לפרושי. ודיקא נמי דלא אמרינן הכי קתני אלא הכי קאמר. והיינו נמי דהרמב"ם בפ"ג מה' מעשה הקרבנות העתיק ותיכף כו'. ואין מקום למ"ש עליו הכ"מ דלא ידע למה לא העתיק שתיכף כו':
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:9:1)
-
-
-**שאחד מניף לכל החברים**. פי' הר"ב אבל כולן יחד אין יכולין להניף דהויא חציצה כו'. גמרא. לינוף והדר לינוף. תנופה אמר רחמנא ולא תנופות. ופירש"י אבל בסמיכה לא כתיב סמיכה בהדיא. אלא וסמך סתם לסמוך והדר לסמוך. ע"כ. כלומר דתנופה הוא שם וחד תנופה אמר רחמנא ולא תנופות אבל וסמך הוא פעל לומר שיסמוך ולא קרא שם לסמיכה שתהא אחת ולא רבות. ומ"ש הר"ב וכהן שמניח ידו כו'. דהא עיקר תנופה בבעלים. כ"כ התוס' בפ"ה דף ס"א שכן פי' בקונטרס. והקשו דמנא ליה הא. הא תרווייהו כתובין ולפיכך פירשו דלאו דוקא תחת יד הבעלים. אלא הבעלים אוחזים באוגני הכלי והכהן בשוליו מלמטה. ע"כ. וכבר כתבתי דבריהם במ"ו פ' בתרא דבכורים אבל נ"ל ליישב מה שהקשו על פי' הקונטרס דהא דפי' דעיקר תנופה בבעלים. אה"נ דלית ליה קרא. אלא סברא בעלמא הוא דכיון דכתיבין תרווייהו ובעי קרא דלינפו תרווייהו ומסברא אית לן למימר דיד בעלים עיקר. ולהכי לא הוי חציצה. שוב מצאתי בתוס' פ"ק דקדושין דף ל"ו. שכתבו וז"ל. מכניס כהן ידו תחת יד הבעלים ומניף וא"ת והא הוי חציצה דה"נ אמרינן במנחות בתנופה כו'. וי"ל דלא דמי דהכא היינו טעמא דלא הוי חציצה בכה"ג לפי שהוא גזירת הכתוב דבעינן כהן ובעלים. אבל התם גבי שני שותפים חשיב כה"ג חציצה אם אחד מהן מניח ידו תחת יד חבירו. לפי שאינה גזירת הכתוב שיהיו שניהן [מניפין]. עוד י"ל דה"נ לא מיירי שהכהן מניח ידו תחת יד הבעלים ממש כו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 9:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/9:9:2)
-
-
-**מה שאין כן בסמיכה**. גמ'. וסמיכה בשחוטין ליתא והתנן [במשנה ג' פ' בתרא דתמיד] בזמן שכ"ג רוצה להקטיר כו'. והושיט לו הראשון הראש והרגל סומך עליהם וכו' אמר אביי התם משום כבודו דכהן גדול. [כמ"ש שם הר"ב] ופירש"י שיהא נראה כמו שהקריב הוא את כולן. היה סומך עליהן ולא שתהא סמיכתה [צ"ל סמיכה] נוהגת בשחוטין מן התורה:
-
-
-
-## Chapter 10
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:1:1)
-
-
-**העומר**. הוא של שעורין [כדתנן ברפ"ב דסוטה] ויש לו רמזים בתורה מכללם שקרא אותה מנחת [בכורים. שנאמר (ויקרא ב׳:י״ד) ואם תקריב מנחת בכורים והפירוש המקובל שירמוז למנחת העומר. ומלת אם אינה רשות. אלא רמיזת זמן. רמב"ם ריש משנה ד'] ונקרא שתי הלחם בכורים. וביאר זה ואמר בכורי קציר חטים. וזו היא ראיה על שהבכורים שקדמו להן בניסן. אינם אלא בכורי שעורים. והעיקר שעליו אנו סומכים היא קבלה בידינו. הרמב"ם סוף משנה ד'. ועיין בגמרא ריש פ"ט דף פ"ד:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:2:1)
-
-
-**מצות העומר לבא מן הקרוב**. מאי טעמא אבע"א משום כרמל תקריב פירש"י רך ומלא [ועיין בסוף פרקין] שתהא התבואה רכה ונמללת ביד. ואי מייתי מרחוק נשיב לה זיקא ומתקשה בדרך האי כרמל במנחת העומר כתיב ע"כ. ואי בעית אימא משום דאין מעבירין על המצות. גמ':
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:1)
-
-
-**אומר להם**. כל אחד מהג' קוצרים. אבל המשיבים הם רבים מכל עיירות הלכך כללינהו ותני אומרים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:2)
-
-
-**והם אומרים לו קצור**. בקצירה עצמה השיבו ואמרו קצור ולא היה די להם לומר הין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:3)
-
-
-**כל כך למה מפני הביתוסים**. והר"ב העתיק צדוקים וביתוסים. גם בתחלת המשנה פי' שיכירו הצדוקים. וכן בריש פירקין. כתב מפני הצדוקים וכו' טעמו דשתי הכתות יצאו למינות. כדפי' במשנה י"א פ"ק דאבות וליכא בינייהו. ומיהו מתני' דקתני ביתוסים וכן העתיק רש"י. וה"נ תניא בברייתא דבייתוסים הם שאמרו עצרת אחר השבת. ולעיל מינה תניא דצדוקים היו אומרים יחיד מתנדב ומביא תמיד. ויראה שאף על פי ששתי הכתות יצאו למינות. מכל מקום כת זו פקרו בדבר זה וזו בדבר אחר. ואח"כ קבלו שתיהן לרעה זו מזו [*וכן ראיתי לחכם בספר המתואר מאור עינים בפ"ג מהחלק שממנו המתואר אמרי בינה]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:3:4)
-
-
-**שהיו אומרים אין קצירת העומר במוצאי יו"ט**. וכתב הר"ב ומסורת בידינו מאבותינו דהאי ממחרת השבת. ממחרת י"ט כו'. וכן מצינו בספר יהושע וכו' ומאחר שתלה היתר כו'. וז"ל הרמב"ם בפ"ז מהלכות תמידין. וא"ת שאותו פסח בשבת אירע. כמו שדמו הטפשים. היאך תלה הכתוב היתר אכילתה לחדש. בדבר שאינו העיקר ולא הסיבה. אלא נקרה נקרה. אלא מאחר שתלה הדבר במחרת הפסח הדבר ברור שמחרת הפסח היא העילה המתרת את החדש ואין משגיחים על איזה יום הוא מימי השבוע. ע"כ. ומ"ש הר"ב וקוצרים העומר בלילה כו'. שהרי הלילה תחלת היום הוא שכן הוא בכ"מ חוץ מבקרבנות. עיין בפי' הר"ב בספ"ו דחולין:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:1)
-
-
-**ואבוב היה מנוקב**. עיין בפירוש הר"ב פ"ב דכלים משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:2)
-
-
-**רבי עקיבא מחייב בחלה ובמעשרות**. פירש הר"ב. לפי שלא נתנו מעות הקדש. אלא בצריך להם. והא דקתני והשאר נפדה [לר"ע] לית ליה דלדידיה לא בעי פדייה א"נ שלא יאמרו הקדש יוצא בלא פדיון. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:3)
-
-
-**בא לו לעשרון ונתן שמנו כו'**. וזה לא יהא אלא ביום. ר"ל יום ט"ז בניסן. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:4)
-
-
-**ונתן שמנו ולבונתו**. יצק ובלל. [*פי' הר"ב ויוצק עליה שמן ובולל. וכן פירש"י ועוד יש נתינת שמן שלישית שלא הזכיר בקונטרס] [דתנן] [במ"ג פ"ו] (תנן) דכל המנחות טעונות שלש מתנות שמן ונראה דכולהו תני להו הכא דנתן שמנו הוא נתינת שמן תחלה בכלי ויצק ובלל היא יציקה ובלילה [דלקמן] ובין הכא ובין התם. ה"ל למתני בלילה ברישא. דיצק הוא יציקה אחרונה. תוס'. ועמ"ש שם בפ"ו [*והרמב"ם בפ"ז מה"ת כלל הכל בלשון ובוללן]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:5)
-
-
-**יצק ובלל**. תימה דלא תני מלח. כדקתני בהקומץ רבה [משנה ב'] לא יצק לא בלל לא מלח. תוס'. ואפשר לי לומר דלא קחשיב ותני אלא מילי דמנחות. אבל מליחה על כל קרבנך תקריב מלח וכן ליתא אלא סמוך להקטרה כמ"ש שם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:4:6)
-
-
-**וקמץ**. לאחר שבורר כל הלבונה לצד אחד. כדפי' הר"ב במשנה ב' דפ"ק:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:1)
-
-
-**שלא ברצון חכמים**. פירש הר"ב דגזרי שמא יאכל מן החדש כשקוצר. דאילו קצירה עצמה אפשר בבית השלחין. א"נ ע"י קטוף [*ועי' לקמן במשנה ז' וח']:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:2)
-
-
-**דברי ר"מ**. מקשינן בגמרא דבבדיקת חמץ פליגי חכמים אדר"י ומסתמא רבי מאיר הוא בר פלוגתיה דר"י. וסברי יבדוק בתוך המועד. כדתנן במשנה ג' פ"ק דפסחים. ולא חיישינן שמא יאכל. ומשנינן דשאני התם דהוא עצמו מחזר עליו לשורפו מיכל אכיל מיניה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:3)
-
-
-**רבי יהודה אומר ברצון חכמים**. פי' הר"ב דלא גזרו שמא יאכל. והא דחייש התם בחמץ. דלא בדיל מיניה. חדש בדיל מיניה. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:4)
-
-
-**והרחוקים מותרים מחצות היום ולהלן**. כדמסיק טעמא במתני' מפני שהן יודעים שאין בית דין מתעצלים בו. וכתב הרמב"ם. ולכן צריכין אנשים שישמרו חצות יום ירושלים לא חצות אותן המקומות. לפי שאפשר שיהיה מוקדם. או מאוחר וזה ידוע מחכמת ארך הארצות. וכמו שהוא מפורסם אצל בעלי התכונה. ע"כ. ירצה שהמקומות שעל כדור הארץ בארך מנקודת מזרח עד נקודת מערב כל המוקדם לנקודת מזרח יקדים בו חצות היום קודם למאוחר אליו. ולכן צריכין שידעו המקומות אם הם מוקדמים לירושלים או מאוחרים וכמה היא הקדימה והאיחור שביניהם. ובזה ידעו אם חצות ירושלים מוקדם או מאוחר. לחצות יום שלהם. וכמה היא הקדימה. או האיחור:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:5)
-
-
-**אמר רבי יהודה והלא מן התורה כו'**. עמ"ש בזה בפרק לולב הגזול משנה י"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:5:6)
-
-
-**מפני מה הרחוקים מותרים כו'**. בין לר"מ ובין לר"י. דאפי' ר"י מודה בזמן שיש עומר עומר מתיר. דכתיב עד (יום) הביאכם. רש"י:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:1)
-
-
-**ושתי הלחם במקדש**. פי' הר"ב דכתיב בשתי הלחם מנחה חדשה שתהא חדשה לכל המנחות. אין לי אלא חדשה של חטים חדשה של שעורים [מנחת קנאות] מנין ת"ל חדשה חדשה [ב' פעמים דכתיב בהקריבכם מנחה חדשה והקרבתם מנחה חדשה] אם אינו ענין לחדשה של חטים תנהו ענין לחדשה של שעורים. ומנין שתהא קודמת לבכורים ת"ל (שמות ל״ד:כ״ב) חג שבועות בכורי קציר חטים. [חג שבועות שאתה מביא בו לחם. יהא קודם לכל קציר. ואפילו בכורים כו'] ומנין שתהא קודמת לנסכים ופירות האילן. נאמר כאן (שם כ"ג) בכורי מעשיך ונאמר להלן (שם) באספך את מעשיך מן השדה. מה להלן נסכים ופירות אילן. אף כאן נסכים ופירות אילן. בגמרא פ"ט דף פ"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:2)
-
-
-**ואם הביא פסול**. לשון הרמב"ם בפ"ה מהלכות איסורי מזבח. ואם הביא לא נתקדשו להיות ראויין לקרבן. אבל נתקדשו להפסל ויהיו כקדשים שנפסלו. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:3)
-
-
-**ואם הביא פסול**. פי' הר"ב שלא הותר החדש מכללו אצל ההדיוט. וקשיא תינח חדש שנאסר ועדיין לא הותר. אבל בכורי פירות ונסכי יין דמעולם לא נאסר. אמאי אם הביא פסול. ובגמ' יתיב רבי טרפון וקא קשיא ליה. מה בין קודם לעומר לקודם לשתי הלחם. אמר לפניו יהודה בר נחמיה. לא אם אמרת קודם לעומר שכן לא הותר מכללו אצל הדיוט תאמר לשתי הלחם שהותר מכללו אצל הדיוט שתק רבי טרפון. אמר רב נחמן בר יצחק לדברי יהודה בן נחמיה נסכים בכורים [רש"י פי' יין שביכר כו'. ולי נראה דתרתי קאמר נסכים ובכורים. וכן משמע מלשון רש"י עצמו שאני מעתיק בסמוך] שהקריבם קודם לעומר כשרים. דהא כ"ש הוא דהני לא אתסרו כלל. וכתב רש"י. והא דקתני מתני' ואם הביא פסול. לאו אבכורים דפירות האילן קאי. ע"כ. אבל הרמב"ם בפ"ו מהלכות תמידין העתיק המשנה כלשונה וכן עוד לו בפ"ה מהא"מ פסק בנסכים. שאם הביא פסול. [וקצת תימה עליו שלא העתיק דין בכורים. ג"כ בפ"א מהלכות בכורים]. ושמעינן דלא ס"ל להא דרב נחמן בר יצחק. וקשיא אמאי. דהא מלתא בטעמא קאמר. לכך נראה בעיני דלענין הלכה לא קיי"ל כיהודה בן נחמיה מדקשיא ליה לרבי טרפון. ואף על פי ששתק רבי טרפון לאו כהודאה היא והיינו דדייק רב נחמן בר יצחק ואמר לדברי יהודה בן נחמיה. לומר ליה ולא סבירא לן אלא כדקשיא ליה לרבי טרפון. ולא מסקינן טעמא. ואע"ג דהתוספות כתבו דאף ר"ט לא אשתמיטתיה הך טעמא. דהא כתוב ממשקה ישראל [*מן המותר לישראל כדלקמן ומשום הכי לא השיבו יהודה בן נחמיה קודם לעומר אסור. משום דבעינן ממשקה ישראל] אלא דקשיא ליה ונילף קודם לשתי הלחם מקודם לעומר. ומהדר ליה לא אם אמרת וכו' ע"כ ולפי זה אף לר"ט טעמא משום דמותר לישראל. וא"כ לדידיה נמי ואם הביא פסול לא קאי אלא אחדש. יש לומר דר"ט ודאי לא אשתמיטתיה מלומר טעמא דמשקה ישראל מן המותר לישראל. אבל מכיון דקשיא ליה ונילף לשתי הלחם וכו'. ולא ס"ל לא אם אמרת כו'. אף טעמא דממשקה ישראל אזלא ליה. וכולה מתניתין קא קשיא ליה. ולית ליה בה טעמא. ומש"ה לרבי טרפון אין לחלק באם הביא. בין חדש לבכורים ונסכים. אלא מתני' כדקתני. דהא לית ליה טעמא דנוכל לחלק בכך. ואע"ג דמתניתין קאי בקשיא. אפ"ה אין לדחותה מהלכה מכח קושיא דהא רבי סתמה. אע"ג דלרבי טרפון קשיא ליה. ועיין כיוצא בזה במ"ש בפרק דלקמן מ"ב זהו מה שנראה בעיני שהיא שיטת הרמב"ם בחבורו. ומ"מ בפירושו דפי' נמי להא דיהודה בן נחמיה קשיא ודאי כמו שהקשתי להר"ב דא"כ ואם הביא לא קאי אלא אחדש. והיה להם לפרש זה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:6:4)
-
-
-**ואם הביא כשר**. עיין מ"ש במ"י פ' בתרא דחלה:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:1)
-
-
-**חייבין בחלה**. טעמא פי' הר"ב בריש מסכת חלה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:2)
-
-
-**ומצטרפין זה עם זה**. כתב הר"ב ולא שיצטרפו כולן יחד כו' אלא החטין וכו' והשעורים כו'. ושאר המינין עיין במ"ב פ"ד דחלה ושם בפי' הר"ב. וכתבו התוס' וא"ת והנך מינין שהן כלאים זה בזה. כדתנן בריש כלאים. היאך הן מצטרפין. הא תנן [בסוף] פרק שני דתרומות כל שהוא כלאים בחבירו לא יתרום מזה על זה. וי"ל דגבי חלה תלוי הטעם בעיסה. לפי שעיסותיהן דומות זו לזו. כדאיתא בירושלמי בפרק בתרא דחלה. ועוד יש לפרש דכשיש בכל אחד בפ"ע כדי חיוב חלה. אין תורמין מזה על זה ממין על שאינו מינו והכי מוכח בתוספתא דחלה וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:3)
-
-
-**ואסורין בחדש**. כתב הר"ב דגמר מפסח מה להלן כו' כדתנן במשנה ה' פ"ב דפסחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:4)
-
-
-**מלפני הפסח וכו'**. כבר הארכתי בזה בס"ד בחילוף הגרסאות בריש מסכת חלה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:7:5)
-
-
-**ואם השרישו כו'**. כתב הר"ב דכתיב אשר תזרע בשדה משעה שנזרע ונשרש בשדה. מדכתיב בשדה דייקינן לה בגמרא דצריך השרשה:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:8:1)
-
-
-**קוצרים בית השלחים שבעמקים**. וכן העתיק הר"ב אלא דמסיים ממקום שאי אתה מביא כגון בית השלחין ובית העמקים והתוס' העתיקו כן דף ס"ח וכתבו דצריך לומר כיון דלכתחלה לא יביא. אע"ג דאם הביא כשר. ממקום שאי אתה מביא קרינא ביה. דהא בית השלחין אם הביא כשר. כדתנן בפ"ח משנה ב' אין מביאין לא מבית הזבלים ולא מבית השלחים ולא מבית האילן ואם הביא כשר. ותימה דהכא לא חשיב בית הזבלים ובית האילן [ולפי' קמא דכתב הר"ב במשנה דלקמן קחשיב בית האילן] ובזה יש לתרץ. דהני פסידי אי לא מקצרי להו ושרו רבנן. אבל הני לא פסדי אי משהו להו עד לאחר העומר ואחמור בהו רבנן כי היכי דאחמור הכא בגדישה. אבל אכתי קשה אמאי לא (כתוב) [חשיב] בית העמקים [ר"ל לעיל בפ"ח] ואית דגרסי הכא בית השלחים שבעמקים. דההוא אם הביא פסול. דאיכא תרתי ולא קרינא ביה ממקום [שאתה] מביא אבל היכא דאם הביא כשר אע"ג דלכתחלה לא יביא ממקום שאתה מביא הוא ואסור לקצור וכן מוכח בתוספתא דקתני אע"פ שאמרו אין קוצרים מבית השלחין שבהרים. ומבית הבעל שבעמקים אבל קוצרים מפני הנטיעות שבו. [והא] דלא תני בית העמקים בפ"ח. דבית העמקים דלאו בית השלחין פירות טובים [הן] ולכתחלה יביא. וקצת תימה לפירוש זה דלא משתמיט תנא בשום מקום וליתני בית השלחים שבעמקים לא יביא ואם הביא פסול. ועוד קשה דהיכא מצינן למימר דלא חשיב בית העמקים בהדי לא יביא משום דפירות טובים [הם] הא תנן בפ"ק דבכורים אין מביאים בכורים כו' ולא מפירות שבעמקים. ומדלא חזי לבכורים כל שכן למנחות דלגבוה. דהא דדרשינן בבכורים אשר תביא מארצך משבחה של א"י לאו משום מובחר הוא אלא אז' המינין קאי דמשתבח בהן א"י. ואי לאו ההיא דתוספתא. אין לחוש אי גרסינן של בית השלחים ושל בית העמקים. ואי הוה אמרינן בבית העמקים אם הביא פסול. הוה ניחא הא דלא תני להו בהדי הנהו דלא יביא דהתם אם הביא כשר. עכ"ד. אבל קצת תימה דלא משתמיט בשום מקום וליתני בית העמקים לא יביא ואם הביא פסול. כמו שכתבו בעצמם לגירסת בית השלחים שבעמקים. והרמב"ם בפ"ז מה' תמידין העתיק בית השלחים שבעמקים. וכן העתיק רש"י בפי' המשנה ובגמרא דף ס"ח:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:8:2)
-
-
-**אבל לא גודשין**. פי' הר"ב כמה דאפשר לשנויי משנינן. וז"ל התוס' משום דבגדישה ליכא פסידא אי שבקינן עד אחר עומר והא דשרי רבי יהודה קמח וקלי במתני' [ה'] משום עולי רגלים התירו וא"ת דבמתני' [ה'] גזר ר"מ בקמח וקלי דאמר שלא ברצון חכמים. ובאנשי יריחו תנן קוצרין ברצון חכמים וי"ל דקצירה שאני משום פסידא כדפרישית. וא"ת א"כ מאי קשיא ליה מקצירה אחמץ לר' יהודה [כמ"ש לעיל] שאני קצירה דאיכא פסידא. וי"ל דכ"ש אין לגזור במקום מצות ביעור. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:8:3)
-
-
-**קוצר לשחת ומאכיל לבהמה**. ואף על גב דבמ"ט פ"ב דקדושין. פירש הר"ב דכל מקום שנאמר לא תאכלו אחד איסור אכילה. ואחד איסור הנאה במשמע. הא פריך לה בגמ' בפ"ב דפסחים דף כ"ג ומשני קצירכם שלכם יהא ועיין במשנה דלקמן:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:1)
-
-
-**קוצרים מפני הנטיעות**. בפי' אחר שכתב הר"ב מפני הנטיעות משום כלאים. כתב רש"י ולהכי נקט נטיעות משום אורחא דמלתא פעמים שאדם זורע כו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:2)
-
-
-**מפני בית האבל**. לשון הר"ב שאין להם מקום פנוי לישב לברך ברכת רחבה. ויראה לפרש בית. כמו שפירש"י וישמע בית פרעה (בראשית מ"ח) כמו בית ישראל בית יהודה. עבדיו ואנשי ביתו. ע"כ. [*וזה שהעתיק הר"ב מפני בית המדרש. כך העתיק רש"י. אבל בכל הנוסחאות ראיתי כגירסת הספר] ומ"ש הר"ב דטעמא דדרשינן קצירכם של רשות כו'. והקשו בתוס' דבמאכיל לבהמה דרשינן קצירכם שיהא שלכם. כמ"ש לעיל. ובפ"ב דפסחים דף כ"ג תירצו די"ל מדלא כתב קציר וה"מ למכתב קצירך. וכתב קצירכם ש"מ תרתי. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:3)
-
-
-**כריכות**. בפ"א שכתב הר"ב. אלומות גדולות כתבו התוס' וא"א לומר כן כדמוכח בפרק אלו מציאות כמ"ש שם בריש הפ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:4)
-
-
-**אבל מניחן צבתים**. מ"ט. דכמה דאפשר לא טרחינן. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:5)
-
-
-**לא מצא יביא מן העמרים**. כולהו יביא דתנינן נפקא לן מתקריב יתירא דכתיב (ויקרא ב׳:י״ד) תקריב מנחת בכוריך א"כ מה ת"ל (שם) אם תקריב מנחת בכורים אלא ללמד שאם לא מצא כמצותו יביא כו' בברייתא בגמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:6)
-
-
-**מצות העומר לבא מן הקמה**. פירש הר"ב שיהא קציר לשמו כדכתיב מהחל חרמש בקמה. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:7)
-
-
-**מן הלח**. לשון הר"ב דכתיב כרמל רך ומל. וכן פירש"י במשנה ב' רך ומלא וכתבו התוס' [ס"ד ע"ב] דהוי כמו שמלה שלמה. ע"כ. אבל לשון רש"י במתני' כר ומל וכ"כ בפי' החומש פ' ויקרא וז"ל בעוד הכר מלא שהתבואה לחה ומלאה בקשין שלה ועל כן נקראו המלילות כרמל. וכן כרמל בצקלונו. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:8)
-
-
-**נקצר ביום כשר**. והתנן [ספ"ב דמגילה] כל הלילה כשר לקצירת העומר כו'. זה הכלל דבר שמצותו ביום כשר כל היום דבר שמצותו בלילה כשר כל הלילה קתני לילה דומיא דיום מה דיום בלילה לא [כגון זריקת דמים וקדשים ששחטן בלילה פסולין]. אף דלילה ביום נמי לא. אמר רבה ל"ק הא ר' דס"ל נקצר ביום כשר. והא ר"א בר"ש דס"ל בלילה דוקא ומתני' דריש פרקין דתנן קצירת העומר בשבת דלא כר'. גמרא כדלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 10:9:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/10:9:9)
-
-
-**ודוחה את השבת**. להקרבה אבל לקצירה לא. דהא נקצר ביום כשר ויוכל לקצרה מע"ש ואמאי תדחה שבת. גמרא:
-
-
-
-## Chapter 11
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:1)
-
-
-**שתי הלחם**. לשון התוס' במשנה ובמקרא קרוי לשון זכר ולשון נקבה. דהכא תנן שתי הלחם. ובשמואל [א' י' ד'] כתיב גבי שאול ונתנו לך שתי לחם ולקחת מידם. ולעיל פרק ואלו מנחות קרי ליה לשון זכר דקאמר בבא מלחם גדול וכתיב (ישעיה נ"א י"ד) ולא יחסר לחמו עכ"ל. ושמעינן דבמשנתינו ל"ג כגי' הספרים דגרסי גבי לחם הפנים שנים ואחד בלשון זכר. מדלא מייתו לה מהכא דנשנה בלשון זכר. וכן בגמ' גרסי' אחת ושתים. ומ"מ יש לי תמיהות על דבריהם דמה להם להביא ראיה משמואל. ובלחם הבכורים עצמם כתיב (ויקרא כ"ב) לחם תנופה שתים ותרגום אונקלוס תרין גריצין. ומה שהביאו ראיה מהמקרא דבלשון זכר נאמר מדכתיב ולא יחסר לחמו. זו אינה ראיה כלל שכינוי יחסר מוסב על האדם. וכענין שנאמר ביחזקאל [ד' י"ז] למען יחסרו לחם ומים. אבל נמצאו בלשון זכר בפרשת במדבר ולחם התמיד עליו יהיה. ובשמואל [א' י"ז י"ז] ועשרה לחם הזה. ועוד נאמר שם [כ"א] חמשה לחם. ובישעיה [כ"ח כ"ח] לחם יודק. ובתהלים [ק"ד ט"ו] ולחם לבב אנוש יסעד. ובמשלי [ט' י"ז] ולחם סתרים ינעם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:2)
-
-
-**ונאפות אחת אחת**. פי' הר"ב דכתיב ושמת אותם כו'. ואי אתה נותן שתי הלחם שתים שתים. אדעלמא קאי דהא בפעם אחת אין נאפות. אלא שתים בלבד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:3)
-
-
-**ובטפוס היה עושה אותן**. דת"ר ושמת אותם בדפוס. וכתבו התוס' וא"ת והא אפיקתיה לומר שאפייתן שתים שתים. וי"ל דא"כ לכתוב ונתת אותם. אבל ושמת משמע שימה בדפוס. ע"כ. וכיצד נעשית בדפוס אכתוב בסוף מתני' ופי' בטפוס כתב הר"ב כמו דפוס פורמא בלעז. כמו טופסי גיטין. תוס'. ועיין בגיטין פ"ב משנה ד'. ומ"ש הר"ב כמין תיבה כו' כך הלחם היה לו ב' דפנות. כדתנן במשנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:4)
-
-
-**וכשהוא רדן**. כתב הר"ב דפוס אחד היה לה בתנור כשהיא נאפית והיה מסיקין אותו עם התנור ואופה את הלחם. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:1:5)
-
-
-**נותנן בטפוס**. הן הקערות של שלחן כדאמר קערותיו אלו טפוסין וכפרש"י בפי' חומש שהיה נותנו בקערות לאחר אפייה. תוס'. ועיין מ"ש במשנה ו'. ובגמרא ולהדרא לדפוס קמא. כיון דאפי לה נפחה. ומכאן דקדקו התוס' שהלחם חוץ לדפוס דאי בתוך הדפוס כמו שנראה מתוך הסברא. כיון דכמין דפוס היה לה בתנור היכי מינפחה. הא אין הדפוס מניחה: ועוד דבכל דוכתא משמע שהיה מדביקין את הפת בתנור. ואם בתוך הדפוס נתונה. אי אפשר להדביקה. ומהא דקתני וכשהוא רודן נותנן בטפוס אין לדקדק דשייך רדייה מפני הדפוס. ולא מפני שהודבק בתנור. ע"כ. ולפי זה דברי הר"ב סתרי אהדדי דכתב ומתקן הבצק בתוך הדפוס והדר כתב וכשהוא רודה אותן מן התנור נמצא שמחוץ לדפוס הן. אבל נ"ל ליישב דבריו דס"ל שהדפוס שבתנור היה צר מהדפוס שבו נעשה ונמצא שבתוך הדפוס נעשה כפי הסברא אלא שהדפוס שבתנור הוא צר ונכנס בתוך הלחם והלחם מבחוץ ונדבק בתנור. והיינו דפי' שהוא רודה מן התנור. גם יכולה להנפח וצריכה דפוס גדול מן הראשון:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:1)
-
-
-**לישתן ועריכתן בחוץ ואפייתן בפנים**. כתב הר"ב לא אתברירא טעמא דהא מלתא בגמרא אמאי לישתן ועריכתן בחוץ ואפייתן בפנים. וכ"כ הרמב"ם. ועל כרחינו צריכין לומר שגירסא אחרת היתה להם בגמ'. דאנן גרסי' הכי הא גופא קשיא אמרת לישתן ועריכתן בחוץ. אלמא מדת יבש לא נתקדשה. ואפייתן בפנים. אלמא מדת יבש נתקדשה. אמר רבא הוקשה [בתירוץ זה] אדם קשה שהוא קשה [חכם ומחודד] כברזל [לחתוך הלכה] ומנו רב ששת. מאי קשיא [נ"ל סתמא דגמרא פריך] דלמא עשרון לא מקדש. תנור מקדש. אלא אי קשיא הא קשיא. ואפייתן בפנים. אלמא תנור מקדש. ואין דוחות את השבת אפסלו בלינה. אמר רבא הוקשה אדם קשה שהוא קשה כברזל ומנו רב ששת. הא קמן דהך מלתא דלישתן ועריכתן בחוץ. ואפייתן בפנים. אתברר טעמא משום דמדת יבש לא נתקדש. אלא ודאי דגירסתם לא היתה כך. מאי קשיא וכו'. וא"ת תקשה אמאי לא מתרצינן דלמא עשרון לא מקדש כו'. והרי מצאנו לר"ע דס"ל הכי בפ"ט משנה ה'. וכתבתי שם דאף רבי יונתן ס"ל הכי. וי"ל דגמרא לא בעי למדחי מתני' דלא תיתי כת"ק דהתם. והיינו נמי דהרמב"ם בחבורו סוף פ"ק מהלכות כלי המקדש [הי"ט] פסק דמדות יבש נתקדשו בפנים. וכן משמע מלשונו בפ"ב דמעשה הקרבנות [ה"ט] שכתב בירוצי המדות של סלת חול. שאין גב העשרון קדש. ש"מ דאלו פנים העשרון קדש*). ואפ"ה פסק בפ"ה ופ"ח מה' תמידין [ה"ז] למתניתין דהכא דשתי הלחם ולחם הפנים לישתן ועריכתן בחוץ ואי איתא דגירסתו בגמרא כדגרסי' אנן. היה לו לדחות דברי ת"ק דפ"ט מהלכה מקמי הך דהכא משום דהוה מחלוקת ואח"כ סתם. אלא ודאי דגירסא אחרת היתה לו ולא גרס מאי קושיא דלמא וכו' וכיון דגמרא לא דחי לה ש"מ משום דלא ניחא לגמרא למוקי מתני' דלא כת"ק דפרק ט' ושמעינן דהלכתא כותיה. ואי משום דמתניתין קאי בקושיא לא מש"ה נדחית מהלכה. ותסייעין למ"ש בפרק דלעיל משנה ו' גבי ואם הביא פסול. דאע"ג דמתני' קשיתין. לא זזה. והלכה היא. ועי' עוד לקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:2)
-
-
-**לישתן ועריכתן בחוץ**. אלמא מדת יבש לא מקדשה. ופי' התוס' דאי מקדשה מגנייא מלתא אי אפיק להו אבראי ולא כפי' הקונטרס דמפרש מטעם פסול יוצא דמשום קידוש כלי לא מיפסל ביוצא כדפרישית בפ"ק [דף ט'] . ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:3)
-
-
-**ואפייתן בפנים**. ואינן דוחות את השבת. בגמרא מקשינן אפייתן בפנים אלמא תנור מקדש. ואין דוחות את השבת אפסלו בלינה. כדכתבינן לעיל ואסיק בקושיא. וכתבו התוס' ותברא מי ששנה זו לא שנה זו ע"כ. ולדבריהם לענין הלכה לית הלכתא כמתני'. כיון דתרי תנאי נינהו אלא אי אפייתן בפנים דוחות את השבת. ואי אינן דוחות את השבת אין אפייתן בפנים. ולכאורה כיון דבס"פ סתם לן נמי דאינן דוחות את השבת. דקי"ל הכי. ולפיכך אין אפייתן בפנים. ותמה אני על הרמב"ם שפסק בחבורו שאינן דוחות את השבת. וגם פסק דאפייתן בפנים. ומיהו למאי דפרישית לעיל דמשום קושיא שמקשה בגמרא לא דחינן משנה מהלכה ואע"ג דלא מיתרצה הקושיא. אתי שפיר דה"נ דכוותיה. ולא ס"ל דתברא כו' כמ"ש התוס'. דא"כ לא הוה משתמיט גמרא גופיה לאסוקי דתברא כו' כדאמר בעלמא. ועמ"ש במשנה ו' פ"ב דמעילה. ועמ"ש במשנה ו' פ"ק דמדות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:4)
-
-
-**רבי יהודה אומר כל מעשיהם בפנים ר"ש אומר לעולם הוי רגיל כו'**. מסקינן בגמ' דבגמרא פליגי. דיקא נמי דקתני רבי שמעון אומר לעולם הוי רגיל כו'. ש"מ דלא בקראי פליגי. מדנקיט האי לישנא לעולם הוי רגיל. וכתב רש"י בגמרא פליגי מר גמיר ליה מרביה דתנור מקדש ומר גמיר דלא מקדש. ע"כ. ומשום ר"ש נקט נמי בדר"י דתנור מקדש דהא ודאי דלדידיה כיון דכל מעשיהם בפנים דאף מדות יבש מקדש ס"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:2:5)
-
-
-**בבית פאגי**. לשון הר"ב. רמב"ם אומר שהוא מקום סמוך להר הבית מחוץ. ולשונו בפירושו מחוץ לעזרה אבל במשנה ג' פ"ז. כתב כלשון הר"ב. ומ"ש הר"ב ששם היו אופים המנחות. כבר כתבתי לעיל בפ"ז [במשנה ג'] דבנא"י אשכחית שכתוב בה ששם היו אופים חלות תודה ורקיקי נזיר. ועיין עוד שם בפי' הר"ב דמפרש פי' אחר אבבית פאגי:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:3:1)
-
-
-**חביתי כ"ג לישתן ואפייתן בפנים**. והר"ב העתיק לישתן ועריכתן בפנים ולי נראה דה"ג לישתן ועריכתן ואפייתן בפנים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:3:2)
-
-
-**לישתן ועריכתן בפנים**. כתב הר"ב ולדברי הכל שאותו חצי עשרון שחולק בו עשרונו של כ"ג נמשח ונתקדש ומקדש את המנחה. וכן לשון רש"י. ומסיים בה והאי דלא משחו עשרון שלם מפני שכל אדם מודד בו [מנחתו. ופעמים] שמוציאו לחוץ. אבל זה אינו מסור אלא לכהנים לחצות בו עשרונים. ע"כ. וכתבו התוס' דלא יתכן טעם זה כלל. דהא בפ' כל המנחות באות מצה (מנחות דף נ"ז) [ואני העתקתיו בפ"ט משנה ה'] דרשינן מקרא מדות יבש לא נתקדשה מדכתיב (ויקרא כ״ג:י״ז) חמץ תאפינה ביכורים לה'. אימתי לה' לאחר אפייה. ואע"ג דההוא קרא גבי עשרון כתיב לא שנא. ונראה לפרש דלישה ועריכה דלחם הפנים ושתי הלחם במדת יבש הוא דאין בהן שמן. ולישתן ועריכתן לא היתה בכלי הלח. אבל לישה ועריכה דחביתין היה בכלי הלח דיש בה שמן שנמדד בלוג ומדות הלח נמשחה לכ"ע ובכלי שהיה לש ועורך היה בולל. לפיכך צריך בכלי שרת [ועיין בפי' הר"ב פ"ו מ"ג] והא דנקט במתני' חביתי כ"ג לאו דוקא. דה"ה שאר מנחות הטעונות שמן כדאיתא בתוספתא דקתני מנחה יש בה מעשה כלי בפנים טחינתו והרקדתו בחוץ ולישתו ועריכתו [ואפייתו] בפנים וכו' והא דלא תני במתני' אלא חביתין יש לומר משום דחביתין חלוקין משתי הלחם ולחם הפנים בשני דברים. דאלו לישתן ועריכתן בחוץ ואינן דוחות את השבת. ואלו לישתן ועריכתן בפנים ודוחות את השבת. ועוד נראה דמתני' נמי קתני שאר מנחות. דקתני בסיפא כל המנחות יש בהן מעשה כלי בפנים ופי' בקונטרס לישה ועריכה הכל בכלי שרת בפנים ולא בחוץ ע"כ. וראיתי לרש"י עצמו במסכת זבחים פי"א דף צ"ו. אדאמרינן התם שתי הלחם ולחם הפנים דאפייתן בתנור [וקדושתן] בתנור כתב וז"ל וקדושתן בתנור שאין נעשין בכלי שרת לפי שאין טעונין שמן כדאמר בפרק שתי הלחם. לישתן ועריכתן בחוץ ואפייתן בפנים דתנור מקדש להו. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:3:3)
-
-
-**כלל א"ר עקיבא כו'**. ונשנה פ"ו דפסחים ומשולש בפ' י"ט דשבת. ולא בעי צריכותא דאשמועינן בכל דוכתא מאי קדחי שבת. תוס'. וע' במשנה ח' פ' בתרא דר"ה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:1)
-
-
-**כל המנחות יש בהן מעשה כלי בפנים**. פי' הר"ב במלאכתן שנעשה בהם בפנים כו' ובמלאכתן שנעשה בחוץ כגון לישתו ועריכתו של לחם הפנים. וכ"כ הרמב"ם. ומסיים וזה המאמר מחובר. במה שאמר שלחם הפנים מותר ללוש אותן בחוץ. ונאפה בפנים. ע"כ. כלומר דאילו שאר מנחות לישתן ועריכתן נמי בפנים כדקתני תוספתא שכתבתי לעיל בשם התוס' והעתיקה הרמב"ם ג"כ בחבורו ספי"ב מה' [מעשה] הקרבנות. ומש"ה פירש סיפא דקאי אלחם הפנים ושתי הלחם. וזה דוחק. ורש"י פירש מעשה כלי לישה ועריכה הכל בכלי שרת בפנים. ולא בחוץ. ולפירושו כולה חדא מלתא הוא. והתוס' דחו גם זה. ופירשו דאין בהן מעשה כלי בחוץ אטחינה והרקדה קאי דלא בעו כלי שרת כי ההיא דתוספתא. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:2)
-
-
-**יש בהן מעשה כלי בפנים**. גמ' שאלו את רבי. זו מנין. א"ל הרי הוא אומר (יחזקאל מ״ו:כ׳) ויאמר אלי זה המקום אשר יבשלו שם הכהנים את האשם ואת החטאת אשר יאפו את המנחה לבלתי הוציא אל החצר החיצונה. מנחה דומיא דאשם [וחטאת] מה אשם וחטאת טעונין כלי. אף מנחה נמי טעונה כלי ופירש"י זו מנין שהמנחות טעונים כלי דכתיב אשר יבשלו. ואין בישול בלא כלי ובפנים משתעי קרא. דכתיב לבלתי הוציא אל [החצר] החיצונה. ע"כ. וכתבו התוס' דלענין קמיצה וקידוש קומץ לא מיירי. דנפקא לן לעיל בס"פ התודה מהקישא דזאת התורה מה עולה טעונה כלי. דכתיב (בראשית כ״ב:י׳) ויקח את המאכלת. [ועמ"ש בשם התוס' במשנה ב' פ"ק דחולין] אף כל טעון כלי. וקמיצה כנגד שחיטה. וקידוש קומץ כנגד קבלה. כדאמרי' לעיל בפ"ב [די"ג] . אלא הכא בלישה ועריכה ואפייה של מנחה מיירי דאתקש אפייה דמנחה לבישול דחטאת ואשם מה חטאת כו'. כדפי' בקונטרס ובפנים משתעי כו' אף אפייה דמנחה טעונה כלי שרת וה"ה לישה ועריכה. וצריך לדקדק לאיזו מנחה איצטריך קרא. אי למנחת מחבת ומרחשת ומאפה תנור. הא כתיב בהו כלי. ואילו למנחת סלת. אין בה אפייה קודם קמיצה. ע"כ. ושותיה דמרן הכ"מ בפי"ב מה' [מעשה] הקרבנות [הכ"ב] לא ידענא מאי היא. שכתב דהתוס' מפרשים דלמאי דקתני בפנים קאי ומשמע דלא גרסי מאי דגריס בספרים מה חטאת ואשם טעונים כלי אף מנחה נמי טעונה כלי. ע"כ. והרי כל דבריהם אמורים בטעונים כלי. ואי משום דכתבו ובפנים משתעי כו'. אף רש"י כתב כן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:3)
-
-
-**כיצד**. הוא שאל על סבת היות לחם הפנים נאפה בדפוסים ואמר שסבת זה שיהא בעל שטחים מששה רוחות וכן שתי הלחם. הרמב"ם. ור"ל בששה שטחים שכיון שכופלים אותן מכאן ומכאן הנה יש לו ששה שטחים. ר"ל שטח התחת ושני שטחי הכפילה שמזה ומזה. והשטחים השלשה הם שני פעמים שהם שלשה מבחוץ וכן ג' מבפנים. ואע"ג שאין במשנה מדיני הכפילה אלא בלחם הפנים. ילפינן מינה דה"ה לשתי הלחם. אלא דבלחם הפנים שנינו משום פלוגתא דר' יהודה ור"מ. אבל תמיהני דבחבורו פ"ח מה' תמידין. לא כתב הכפילות בשתי הלחם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:4)
-
-
-**וקרנותיהן**. פי' הר"ב שהוא מדביק בצק כו'. וכ"כ רש"י. וע' במשנה דלקמן בדבור וכופל כו'. ומ"ש שם בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:4:5)
-
-
-**שיהא לו פנים**. ל' הר"ב דפנות והן הן הקרנים. ול' רש"י שיהא לו פנים דפנות שיהא לו פינים זויות והן הן הקרנות. וכך הגהתי בל' הר"ב ונראה בעיני דגרסת המשנה לרש"י כך היא. שיהא לו פנים. שיהא לו פינים. ותרתי ילפינן ממשמעות פנים חדא כדכתי' פנים ודרשינן דפנות והיינו כפילות דלקמן [*שכן קורא רש"י דפנות לאלו הכפילות]. וחדא דקרינן פינים שפירושו זויות והן הן הקרנות ולא אתא בן זומא לפלוגי. אלא לפרושי דדפנות וזויות מקרא קא ילפינן. ודקתני בן זומא אומר בל' מחלוקת. לא קשיא כדאשכחן כה"ג טובא ול"פ וכתבתים בפ"ג דבכורים. ועמ"ש עוד בזה במשנה דלקמן. [*וצ"ע דבפרק כל שעה (פסחים דף ל"ז.) אמרי' וכמה פת עבה אמר רב הונא טפח. שכן מצינו בלחם הפנים טפח. ומפרש רש"י שהיו עובי דפנותיו טפח. דהיינו לחם שהיו לו פנים. ואין פנים פחותים מטפח. ע"כ] והרמב"ם פי' וז"ל. ומ"ש שיהא לו פנים הרבה. ר"ל [צדדים] שמקיפים אותו ששה [פנים] כמו שבארנו. ע"כ. וכבר ביארתי מה דעתו בצדדים שאמר. ונראה דגירסתו במשנה שיהא לו פנים הרבה. וז"ל בחבורו פ"ה מתמידין כל חלה מהן מרובעת. שנא' לחם הפנים. שיהא לו פנים רבים אורך כל חלה כו' והשלחן ארכו כו' וכופל כו'. ע"כ. וענין מרובעת לאפוקי עגולה. או בעלת זויות חמשה ויותר. אבל לא שהיא מרובעת שוה הצלעות. שהרי היא על תמונת מרובע ארוך. ומ"מ גם לדבריו. בן זומא אינו חולק:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:1)
-
-
-**השלחן ארכו עשרה כו'**. כתב הר"ב ר"י לטעמיה דאמר [כו'] במס' כלים פי"ז מ"י:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:2)
-
-
-**וכופל טפחיים ומחצה מכאן וכו'**. פי' הר"ב וכופל הלחם טפחיים ומחצה למעלה בגובה מכאן ומכאן והן הקרנות. וכ"כ רש"י ולא הבינותי זה. דהא פי' הר"ב. וכן פי' רש"י על וקרנותיהן במשנה דלעיל שהוא מדביק בצק לכל דופן כמין קרנים וכו'. ואע"פ שזה פי' על קרנות דשתי הלחם מסתמא גם קרנות דלחם הפנים נמי בכה"ג. ועוד דהא תנן דקרנות דלחם הפנים שבע אצבעות והכא הכפילה היא טפחיים ומחצה. ותו בגמ' א"ר יוחנן לדברי האומר טפחיים ומחצה קופל נמצא שלחן מקדש ט"ו טפחים למעלה. לדברי האומר טפחיים קופל מקדש י"ב טפחים למעלה. ופרכינן והאיכא קרנות. קרנות לגויה דלחם כייף להו ולחם עלייהו נייח. ופי' רש"י והאיכא קרנות שבולטין ועשוין בראש הדופן. ע"כ. ולפיכך נ"ל שצריך להגיה ובהן הן הקרנות. ויש לי ג"כ תמיהה על פי' הרמב"ם בקרנות דמפרש שהוא הגובה. ור"ל העובי של הלחם וא"כ מאי משני לגויה דלחם כייף להו דאע"ג דנפרש דפריך מעובי הלחם. שגם הוא מרבה באויר דלמעלה ונמצא דמקדש טפי. מ"מ שינויא בלישנא דחיקא הוא. דמאי כייף להו דקאמר. הכי הל"ל לחם לגויה מכייף. וכלומר שיעור עוביו. והרלב"ג בפי' החומש תמה על הרמב"ם בזה דמפרש דקרנותיו העובי. שכיון ששתי הלחם דחמץ הן ואין עובין אלא ד' אצבעות והוא מבואר שהבצק שיהיה חמץ הוא רב הכמות ממה שהיה בהיותו מצה. ואם היה הרצון בקרנותיו עביו הנה יהיה שיעור החלה שהיא מצה הבאה משני עשרונים יותר מג' שעורים מהחלה שהיא חמץ הבאה מעשרון אחד וזה בלתי אפשר בשום פנים עם שהוא רחוק שיהיה מוגבל הארך והרחב והעובי כי הכמות יתחלף לפי קושי הבצק ורכותו. וגם משעור העשרון שהיא עשירת ג' סאין יתבאר שיהיה עובי החלות שהן מצה. שנראה בחוש שכמות הבצק הזה הוא פחות מכמות הקמח. ולזה לא יתכן שיהיה עובי אלו החלות כי אם פחות מאצבע. ולזה הוא מבואר כי הרצון בקרנותיו אינו כך. אבל לפי הנראה הוא לומר שלא היתה החלה בעלת ד' צלעות. אבל היתה בעלת ח' צלעות ד' צלעות לצד הזויות באלכסון. והם אשר קראם קרנות וארך כל קרן מהם היה ז' אצבעות ובזה האופן ישלם שיהיה לזה הלחם פנים רבים בכל א' משטחיו המקיפים בו וכו'. והביאו הכ"מ בפ"ה מתמידין [ה"ט]. אבל גם פירושו בקרנות לא יתכן כלל. מהא דאמרינן בגמ'. והאיכא קרנות כו'. דבין הקושיא ובין התירוץ. אין להם מקום לפי פירושו. ולא ידעתי למה לא העיר הכ"מ מהגמ'. הן על הרמב"ם. הן על הרלב"ג. ולפיכך הנכון דברי רש"י והר"ב ועוד לדבריהם הקרנות דהכא. כמו קרנות דמזבח שהם כקרנות בולטות בזויות. אבל צריך להגיה בכאן ובהן כמ"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:3)
-
-
-**רמ"א**. כ' הר"ב והל' כר"מ עמ"ש בזה במשנה דלקמן בדבור ונותנן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:4)
-
-
-**ועליו מטה מנשה**. כתב הר"ב והיינו סמוך ה"נ על סמוך. ואע"ג דבמ"ד פ"ה דפסחים אמרי' דעל חמץ לאו דוקא בסמוך. הא כתבו התוס' דהתם דף ס"ג. דהכא שאני דסברא הוא דהוי בסמוך דהא בשעת הנחת הלחם היו מניחים אותם ובשעת סלוקם נקטרים. ע"כ. וכה"ג כתבתי בשמם במ"ג פ"ז דהתם נמי לא דרשינן על בסמוך:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:5:5)
-
-
-**ועליו מטה מנשה**. איכא קראי דקדמי להאי. וכתיב בהו עליו והיינו בסמוך אלא דבהו כתיב והחונים עליו מטה פלוני ונמצא בהא דמייתי להך קרא מקצר תיבת והחונים דבלא והחונים א"א למנקט קרא דלית ליה משמעותיה. אי נקטי' (על) [עליו] מטה כו'. ובמ"ו פ"ה. כתבתי דר' מייתי ליה מוסכות על הארון. י"ל דניחא ליה למנקט קרא דבמשכן לראיה על התנופה דבמשכן ואבא שאול לא נקטי' משום הארכת ל' דוסכות:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:1)
-
-
-**ארבעה סניפין של זהב היו שם כו'**. דאמר קרא (שמות כ״ה:כ״ט) ועשית קערותיו וכפותיו וקשותיו ומנקיותיו. קערותיו. אלו דפוסין. כפותיו אלו בזיכין. קשותיו אלו סניפין [מרבוי דקרא. ל"א שמקשה את הלחם ומחזקו שלא ישבר] ומנקיותיו. אלו קנים [שמנקין הלחם מעיפוש] אשר יסך בהן שמסככין בהם את הלחם [שעל הלחם מסככין הקנים בין חלה לחברתה] גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:2)
-
-
-**סניפין**. שם לדבר העשוי לחבר ולהחזיק דבר אחר. וחבירו במשנה ג' פכ"א דכלים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:3)
-
-
-**מפוצלים מראשיהן**. כלומר באותו חלק שבהן שעולה למעלה על השלחן לפי שהסניפין הן כמו יתדות זהב עומדות בארץ וגבוהים עד למעלה מן השלחן הרבה. כמ"ש רש"י בפי' החומש בפרשת תרומה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:4)
-
-
-**כחצי קנה חלול**. כדי שתהא רוח מנשבת ביניהם. רמב"ם פ"ה מתמידין. וכן פירש"י בפירוש החומש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:5)
-
-
-**לא סדור קנים ולא נטילתן דוחה שבת**. ואף על גב דמדאורייתא נינהו כדנפקא להו מקרא הא אמר ר"ע [במשנה ג'] כל מלאכה שאפשר לעשותה מע"ש אינה דוחה את השבת. וה"נ אפשר דלא דחי שבת עלייהו טעמא מאי [משוי להו לקנים] דלא לעפש לחם. בכי האי שיעורא לא מיעפש. גמרא. ומסקי התוס' דאין איסורם אלא משום טלטול בעלמא. ואפ"ה גזרו עליהם במקדש. וכמ"ש ג"כ בשמם במשנה י"ב פרק בתרא דעירובין וא"ת ומ"ט יאסרו להטלטל. כיון דחזו למצוה דלחם כבר כתבתי [בפ"ד דסוכה משנה ב'] שכתבו שם התוס' לענין טלטול לולב דמאחר דאין עשוי כלי. מוקצה הוא להטלטל [*ובפרק כל הכלים דמסכת שבת דף קכ"ג כתבו אמתניתין דהכא. דגזרו לפי שהיו מחללין את השבת]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:6)
-
-
-**ונותנן לארכו של שלחן**. וכן העתיק הרמב"ם בפ"ה מתמידין ונותנן לאורך השלחן. והא ודאי דלאורך לאו למימרא שהיו מונחין ממזרח למערב על אורך השלחן דכה"ג אין מקום פנוי כלל אלא מצפון לדרום היו מונחין ובמקום הפנוי שבין שתי המערכות שאותו מקום פנוי הוא מצד ארכו של שלחן שהוא י"ב טפחים ומתני' ר"מ היא. ונ"ל דה"ט דפסקו הרמב"ם ור"ב כר"מ. כיון דהכא סתם לן תנא כותיה. והכ"מ כתב משום דאבא שאול כוותיה. ע"כ. אבל התוספות פי' לארכו של שלחן על הרצפה היה מניחן לאורך השלחן דעל השלחן לא היה מקום פנוי למדת הקנים [לארכו]. ע"כ. וא"ת ואם על הרצפה היה מניחן מ"ט קפיד דלנחו לאורך השלחן. ונ"ל משום דכל הכלים. כך היו סדורין במקדש. והיינו דסמיך ותני כל הכלים וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:6:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:6:7)
-
-
-**כל הכלים שהיו במקדש ארכן לארכו של בית**. כתב הר"ב חוץ מן הארון וכו'. שהבדים שבארון היו בולטים וכו'. והבדים לרחבו של ארון וכו'. כמו שציירתי ברפ"ה דיומא. וא"ת ומאי שייר דהא שייר ומש"ה דייק הכ"מ בפ"ג מבית הבחירה דשייר נמי מנורה דפליגי תנאי בגמרא. ר' ס"ל מזרח ומערב היו מונחים [מדכתיב בנר מערבי. (ויקרא כ"ד) יערוך אותו לפני ה' מכלל דכולהו לאו לפני ה' ואי ס"ד צפון ודרום כולהו נמי לפני ה' נינהו]. ור"א בר"ש ס"ל צפון ודרום [והא דכתיב יערוך אותו אנר אמצעי קאי דפיה כלפי מערב. דאילו שאר פיות הנרות מצדד להו אצדודי כלפי נר האמצעי כדכתיב (במדבר ח׳:ב׳) אל מול פני המנורה יאירו שבעת הנרות] ומתני' ר"א בר"ש היא. וזהו שהרמב"ם פסק שם דארון וכן נרות המנורה היו כנגד רוחב הבית בין הצפון והדרום. ודלא כמתני' דספ"ג דתמיד דתנן בה נרות מזרחיות דההיא אתיא כר'. ע"כ. אבל התוס' [דף צ"ח ע"ב] כתבו מתני' כרבי דאמר מזרח ומערב היו מונחין וי"ל דאה"נ דלא שייר מידי ול"ק אמאי שייר ארון דבלפני ולפנים לא מיירי:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:1)
-
-
-**על של שיש נותנים לחם הפנים בכניסתו**. פי' הר"ב להראות שמעלין בקדש דעכשיו מניחין על של שיש ומיד נושאן להיכל כו' וכן לשון רש"י. ואכתי תקשה למה של שיש ולא של כסף. דודאי דמכסף לזהב הוה נמי מעלין בקדש. שכן פירש הר"ב במשנה ד' פ"ו דשקלים. דאין מורידין מזהב לכסף. הלכך הנכון כמ"ש הר"ב שם ואחר שנאפה הניחהו על של שיש עד שיסדרהו והשתא עשאו של שיש שלא יתעפש. כיון ששהה זמן רב וכמ"ש שם בס"ד. ושוב מצאתי כך בגמ דתמיד פ"ד. דאמרינן אמתני' דהני שלחנות מכדי אין עניות במקום עשירות אמאי עבדי דשיש [ניעבדו דכסף] עבדו דזהב. אמר רב חיננא בשם ר' *)אסי ור' אסי בשם ר' שמואל בר רב יצחק. מפני שהוא מרתיח. וא"ת השתא מ"ט קאמרינן במתניתין שמעלין בקדש ל"ק דאסיפא קאי דלהכי הוה של זהב לפי שמעלין ואין מורידין. וכ"פ הר"ב שם בשקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:2)
-
-
-**המכניסים עומדים בצפון**. כתב הר"ב דהכי עדיף טפי וכו'. מסיים רש"י דקדושת צפון חמירא. כלומר דקדשי קדשים שחיטתן בצפון:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:3)
-
-
-**רבי יוסי אומר אפילו אלו נוטלים וכו'**. וכוותיה סתם לן תנא בסוף פ"ב דמגילה. כמ"ש שם. ואפ"ה פסק הרמב"ם בפ"ה מתמידין כת"ק ונ"ל משום דהכא עיקר דמלתא והתם אגב גררא. וכיון דהכא עיקר דמלתא אית לן למפסק כת"ק דהכא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:4)
-
-
-**והחלות מתחלקות לכהנים**. פי' הר"ב משמר היוצא חולק עם משמר הנכנס. כלומר שוה בשוה כת"ק דסוף מס' סוכה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:5)
-
-
-**חל להיות ע"ש**. וא"ת דהא פרישית במשנה ה' פ"ה דסוכה דכי מקלע יה"כ סמוך לשבת דחינן ליה. ואיכא למימר דמתני' אחרים היא. דס"ל דאין כאן דחייה כלל וכדמשנינן התם בגמרא [דף נ"ד] אמתניתין דספט"ו דשבת דחלבי שבת קריבין ביה"כ. וכמ"ש שם. אלא דקשיא אמאי לא מייתי נמי גמ' [שם] הך דהכא. וראיתי להרמב"ם שכתב בפירושו דמתני' דהכא וז"ל וזה דוחה טענת מי שכופר ומאמין שי"כ לא היה מעולם לא ביום הששי ולא ביום ראשון. אע"פ [שיוכל לתרץ] [שכל] מה שאמר מזה במשנה על דרך התנאי שאם חל [הוא] כבר אמרה המשנה הלכה [למעשה] שבבליים היו אוכלים חי. ולפיכך אין ראוי להיות בכאן מחלוקת. וא"א ג"כ לומר שזה הענין שלא נהיה כמוהו והרבה דברים יש בגמרא שמחזיקים זה. וסוף הענין מסור בראיה בזמן שיש שם ב"ד כמו שביארנו בראש השנה ודע זה עכ"ל. ודבריו אלו מחזיקים הקושיא יותר דכיון דהכא ממעשה רב ליכא למימר דע"פ מחלוקת שנויה וגם א"א לדחותה. א"כ כ"ש דכי פריך גמרא. ומי דחינן לה והא תנן חלבי שבת קריבין ביה"כ כו' דה"ל לפרוך ממתני' דהכא דליכא לדחויה מהלכה ולשנויי אחרים היא כדשני אמתני' דחלבים. ומה שנראה מדברי הרמב"ם בחבורו הל' קידוש החדש ספ"ז שאלו הדחיות נאמרו כשקובעים ע"פ. החשבון לא ע"פ הראייה. אלא שלפעמים יקרה ג"כ בזמן שקובעים ע"פ הראיה שיצטרך לקבוע ע"פ החשבון כשיקרה שלא תראה הירח מפני כמה סבות. כמ"ש שם פי"ח. והזכרתי זה בר"ה פ"ב משנה ו' שאז עושין ג"כ דחיות הללו שטעמי הדחיות מצד החשבון הם לפי דעת הרמב"ם. ונמצא עכשיו דכשמקדשין על פי הראייה והיא נראית דאין דחייה כלל והיא היא משנתינו וקשיא איפכא מאי פריך גמרא ממתני' דחלבים דהא בקידוש ע"פ הראייה ונראית אין דחיה כלל וכדמתני' דהכא. וצ"ע. ועיין עוד בסוף פירקין:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:6)
-
-
-**שעיר של יה"כ**. שכשתעיין כל קרבנות יה"כ לא תמצא בהן מה שיאכל. זולתי שעיר חטאת הנעשה בחוץ. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:7)
-
-
-**נאכל לערב הבבליים אוכלים אותו**. ה"ק נאכל לערב ומי הם האוכלים וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:8)
-
-
-**הבבליים אוכלים אותו כו'**. כתב הר"ב כהנים כו'. ובגמרא מפרש דלא בבליים היו אלא אלכסנדריים היו וע"ש ששונאים ת"ח שבארץ ישראל את הבבליים כו'. כדאשכחן בפ"ק דיומא [דף ט']. דאמר א"ל ר"ש בן לקיש לר"א באלקא דישראל סנינא לכו. לפי שלא עלו בימי עזרא. ומה שמזכירין אותם לגנאי על שאוכלים את השעירים חיים. אע"ג דמצוה קעבדי שלא יבואו לידי נותר. לפי שהרגילו עצמם כמו כן לאוכלם חיים אף בכל השנים דמחזי כרעבתנותא. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:7:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:7:9)
-
-
-**אוכלין אותו כשהוא חי**. ואין בו משום דם האברים שהוא בל"ת ולוקין עליו. כמ"ש הר"ב רפ"ה דכריתות. דהתם בגמ' [דף כ"ב] מוקמינן לה דוקא בדפריש. ולפיכך שרי אף בלא מליחה כמ"ש התו' פ"ק דחולין דף י"ד. ואפי' להרמב"ם דבפ"ו מהמ"א אוסרו בלא מליחה יפה יפה. הכא אין איסור במליחה ביה"כ. ולא מיבעיא לדידיה שהוא פוסק כמ"ד אין עבוד באוכלים. כמ"ש בשמו במשנה ב' פי"ד דשבת אלא אף לרש"י והר"ב. דוקא לאורחא. אבל לביתיה לא. כמ"ש שם. ואע"ג דהתוס' פ"ז דשבת דף ע"ה. כתבו דמדרבנן אסור למלוח. אפילו למ"ד אין עבוד באוכלין. הכא בקדשים לא גזרו משום שבות כדאיתא בסוף עירובין דאין שבות במקדש. וכ"ש כשא"א לאכלו אלא ע"י כך ולא יתקיים מצות אכילתן ויבואו לבית הפסול:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:8:1)
-
-
-**סדר את הלחם ואת הבזיכין בשבת כו'**. אין חייבין וכו'. וכן הגירסא בכל הספרים והיא גי' נכונה דהוי טעמא דאין חייבין משום פיגול כו' כמו ברישא כדפי' הר"ב שם. אבל הרמב"ם בפ"ה מה"ת [הי"ד] כתב סדר את הלחם ואת הבזיכין בשבת כמצותן והקטיר את הבזיכין לאחר שבת כו' נפסל הלחם. והרי הוא כקדשים שנפסלו וחייבין עליהן משום פגול נותר וטמא ע"כ. וכתב הכסף משנה שנראה שגירסתו בבבא זו וחייבין כו'. ומסיק בטעמא. דברישא. כיון דלא סידר הבזיכין בשבת לא היה כח לחייב בהקטרתם משום פגול נותר וטמא. אע"פ שהוקטרו בשבת. אבל כשסידר הבזיכין עם הלחם בשבת חל על הבזיכין כח לחייב בהקטרתן משום פגול נותר וטמא כשיוקטרו. אע"פ שלא יוקטרו כמצותן. ואע"ג דתנן בפ"ק דמנחות [מ"ג] ובפ"ב דזבחים [משנה ג']. שאין חייבין עליו משום פגול עד שיקרב המתיר כמצותו. י"ל דלא אתי לאפוקי. אלא שלא יהא עירוב מחשבת פסול אחר. עם מחשבת הפגול. אבל בגוונא דנדון דידן לא. עכ"ד. ואני מצאתי גירסא זו בתוספתא פי"א. ולפי שהרמב"ם העתיק בבא זו לאחרונה אחר כל הבבות השנויות במשנתינו. וכבר העיר הכ"מ בזה ואמר שהקדים השלישית לזאת. לפי שדומה לבבא ראשונה. ע"כ. אני אומר שהרמב"ם לא העתיקה לבבא זו מן המשנה כלל אלא מהתוספתא. ולפיכך הניחה לאחרונה. אבל במשנתינו לא גרס כלל לבבא זו דסדר לחם ובזיכין בשבת. וכן לא נמצאת מפורשת בפירושו לא בנוסחא שלפנינו ולא בנא"י שבידי. אלא נראה דגורס בבבא זו סדר הלחם והבזיכין לאחר השבת וכו'. והוא שכתב כך בחבורו [פ"ה מה"ת] סדר הלחם והבזיכין באחד בשבת והקטיר הבזיכין לאחר השבת הבאה. הלחם אינו קדוש ונפסל. אבל אם הקטיר הבזיכין בשבת כו' והכ"מ הוסיף בבא זו בגי' המשנה ולפי דרכי ניחא טפי שאין להוסיף אלא חילוף גרסאות בלבד כמ"ש. כנ"ל והוא נכון מאוד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:8:2)
-
-
-**סדר הלחם ואת הבזיכין לאחר שבת**. והקטיר את הבזיכין בשבת פסול כיצד יעשה כו' וכן העתיק רש"י בפ' שתי מדות (מנחות ד' צ'.) ובפ"ג דיומא ד' כ"ט. והכי מייתי לה התם בגמ'. ונ"א ל"ג פסול. והכ"מ כתב שגי' הרמב"ם דל"ג פסול. שעל מ"ש בספר הרמב"ם בסוף דבריו שהתחלתי בהעתקתן לעיל אבל אם הקטיר הבזיכין בשבת נפסל הלחם. כיצד יעשה בלחם ובזיכין שסדרן לאחר השבת יניחם כו'. כתב עליו הכ"מ וז"ל ואיני יכול להלום ל' אבל. ומצאתי בספר ישן לא נפסל הלחם ונראה דה"ג במשנה סידר הלחם והבזיכין לאחר השבת. והקטיר הבזיכין לאחר השבת נפסל הלחם. הקטיר הבזיכין בשבת לא נפסל הלחם. כיצד יעשה יניחנה כו'. והטעם דכיון שסידר הלחם והבזיכין לאחר השבת לא נתקדשו ואע"פ שיבא יום השבת והם על השלחן. הלכך אם הקטיר הבזיכין לאחר השבת כלומר קודם שיגיע השבת. הלחם אינו קדוש מאחר שלא הונחו שם בשבת וגם לא הוקטרו בשבת. שהרי אין שם בזיכין ונפסל שאין לו תקנה עוד. ואינו קדוש [*שכ"כ שם הרמב"ם] כלומר שאין חייבין עליו משום פגול כו' אבל אם הקטיר הבזיכין בשבת לא נפסל הלחם. דכיון דביום השבת היו הבזיכים עם הלחם על השלחן נתקדש הלחם. וז"ש רבינו לא נפסלה הלחם שזו היא הנוסחא הנכונה בדברי רבינו לא נפסל ולא כספרים דגרסי נפסל. ע"כ. אלא אמינא דכי ניים ושכב הכ"מ כתב להא מלתא דהיאך אפשר לחלק בין היו הבזיכים עם הלחם על השלחן בשבת או לא. ודבבא ראשונה דפסלה היינו בהוקטרו קודם שהגיע השבת. שהרי הרמב"ם כתב בהדיא באותה בבא הראשונה והקטיר הבזיכין לאחר שבת הבאה. וכן לשונו ג"כ בפירושו. גם נתלבט מאד הכ"מ מאי נ"מ בשלא נפסל כיון דאין לו בזיכים שיוקטרו בשבת הבאה [*וא"ל שיש לו תיקון על ידי שיסדר עמו בזיכים אחרים בשבת זו. ויקטירם בשבת הבאה. ואח"כ יותר הלחם. דא"כ [לא] ה"ל למשנה ולרבינו להשמיט תיקון זה] ונדחק לומר דאפשר דכי אמרי' נפסל הלחם ישרף. וכי אמרי' לא נפסל היינו שלא ישרף עכ"ד. וזה דוחק גדול לכך נ"ל שנוסחת ספרים דידן דגרסי נפסל היא הנכונה וכן ראיתי בנא"י שבפי' המשנה. שכתוב בה ג"כ שתי הבבות הללו. הראשונה בסדורן של לחם ובזיכין כמצותן והוקטרו לאחר השבת. והשניה בהוקטרו בשבת בשתיהן כתוב פסול. ומשום לשון אבל שהוקשה להולמו אין לשנות הגירסא ולהחליפה מהן ללאו. וגם בנא"י שבפירושו כתב הל' אבל כו' ומסיים פסול וי"ל דלשון רווחא הוא כלומר אבל גם זה פסול. ובמשנה ב' פ"ק דמעילה [תנא נמי] אבל. ומפרש הר"ב כמו ברם. וכן פירשתי במשנה ח' פרק בתרא דר"ה. ויתכן שגם הרמב"ם ע"ד הרחבת הלשון כתב כן בכאן. לומר שאף בהוקטרו בשבת נפסל. ונמצא שגי' הרמב"ם במשנתינו כגירסת ספרים דגרסי פסול. וכגירסת רש"י. והיינו דמסיים וכתב כיצד יעשה בלחם ובזיכין שסידרן לאחר השבת יניחם וכו' ואי לאו דגרס פסול היתה תקנה זו בלחם בלבד ולהביא בזיכין אחרים וכאי נמי דכתבו התוספות שאעתיקם בסמוך. אבל משום דגרס פסול לפיכך אין לו תקנה בשהוקטרו הבזיכין. ואין להתלבט עוד במה שנתלבט הכ"מ בזה. וגם גירסת ספרי הרמב"ם שבידינו נכונה. וגרס במשנתינו פסול כגירסת רש"י. מ"מ גי' נ"א גם היא נוסחת בעלי תריסין. והם התוספות כפי מה שראיתי לשונם בפרק שתי מדות [דף צ"ז]. וזהו כיצד יעשה שלא יבא דבר לפסול יניחנה עם הבזיכים לשבת הבאה א"נ מה יעשה מן הלחם אחר שהוקטרו הבזיכין. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:8:3)
-
-
-**שאפילו היא על השלחן ימים רבים אין בכך כלום**. וליכא למגזר שמא יאמרו מוציאין מכלי שרת לחול כדאמרינן במשנה ה' פ"ט כמ"ש שם. דהכא פנים הוא ולאו כ"ע ידעי שכן אירע בזה הלחם אלא הכהנים כהנים ידעי טעמא דמלתא דכהנים זריזים ליכא למגזר. והתם חוץ כ"ע ידעי ואיכא למגזר שמא יאמרו כו' גמרא שם דף צ':
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:1)
-
-
-**אין פחות משנים ולא יתר על שלשה**. כלומר אין פחות משני ימים שעברו וכן ג' ולא קשיא דליתני לב' ולג'. עיין בריש מסכת פרה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:2)
-
-
-**שני י"ט של ר"ה כו'**. כתב הר"ב וא"ת הרי שנים עשר נינהו וכו' הא לא קשיא דלענין אכילת קדשים הלילה הולך אחר היום. כך פי' בקונטרס. וכתבו התוס' דנראה דל"ק מידי דאם באו עדים מן המנחה ולמעלה אותו היום קדש ולמחר קדש יום שני עיקר [כדתנן בפ"ד דראש השנה משנה ד'] ומנינן [מיניה] יוה"כ ויחול אחר השבת ונוהגים אותו היום קדש חומרא בעלמא דלא ליזלזלו ביה לשנה הבאה. ואם קודם מנחה באו עדים לא עבדינן אלא חד יומא ומחרתו דהוא ע"ש חול. אע"פ שכבר אפו לחם הפנים מערב י"ט חוזרין ועושין אחרים לקיים לחם חם. כמו שנוכל יותר. וראשון נאכל בפדיון וכו'. ומיהו קשה היכי חייל יוה"כ באחד בשבת. הא משמע בפרק החליל דלא מקלע באחד בשבת. אלא לאחרים שעושין לעולם אחד מלא ואחד חסר. ע"כ. ולא ידעתי מאי קשיא להו טפי על פירושם מעל המשנה עצמה. דתנן ואינו דוחה את יום צום. ומהאי טעמא דדחינן יוה"כ מיום א'. הכי נמי דחינן ליה מיום ו'. וכן במתניתין ז' כמ"ש שם וע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:3)
-
-
-**ולא את יום טוב**. כתב הר"ב לפי שאין אופין ומבשלים ביו"ט. אלא מה שאוכל באותו היום בלבד. בפרק אלו עוברין (פסחים דף מ"ז) פריך מהכא למאן דאמר מדאורייתא צרכי שבת נעשין ביום טוב [והכי מפרשינן ברפ"ב דביצה] דהשתא דשבת ביו"ט שרי דיו"ט ביו"ט מיבעיא ומשני שאני הכא דאמר קרא לכם ולא לגבוה. תוס'. ומה שהקשו שם בתוספות מהואיל אי בעי פריק להו ואמרינן הואיל כמ"ש שם בס"ד. לפירוש הר"ב והרמב"ם דר"פ דלקמן דאין פודין טהורין וכך פסק הרמב"ם בחבורו בפ"ו מאיסורי מזבח לא קשה ולא מידי ופלוגתא דאמוראי היא בר"פ דלקמן וה"ל להתוספות לפרש דלאותו מ"ד הוא שהקשו:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 11:9:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/11:9:4)
-
-
-**ואינו דוחה את יום צום**. חל יום הכפורים בערב שבת. אין לחם הפנים נאפה בו. רש"י. ועיין מ"ש לעיל במתני' [ד"ה שני י"ט כו'] גם מ"ש במשנה ז':
-
-
-
-## Chapter 12
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:1)
-
-
-**שנטמאו**. פירש הר"ב אבל לא נטמאו לא שכל הראוי למזבח אינו יוצא מידי מזבח לעולם. ברייתא בגמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:2)
-
-
-**משקדשו בכלי אין להן פדיון**. גמרא [*פשיטא [קדושת הגוף נינהו] סד"א הואיל ובעל מום אקרי טמא [כדפירש הר"ב בד"ה העופות כו'] טמא נמי כבעל מום דמי דאפריק [ואע"ג דקדוש קדושת הגוף כי נפיל ביה מום מפריק] הכי נמי טמא לפרוק קמל"ן דלאו כי האי טמא קרייה רחמנא לבעל מום] דמכלי שרת לא אשכחן דבר דמפריק. פירש רש"י לאחר שקדש בכלי שרת. ואפילו בהמה בעלת מום שנאמר בה פדיון לאחר שקדשה בכלי שרת כגון ששחטה לא אשכחן בה פדיון:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:3)
-
-
-**העופות**. לשון התוס' כשקדם הקדישן למומן מיירי. אבל קדם מומן להקדישן נפדין. כדתניא בתוספתא וכו'. ע"כ. ובמקום משנתינו היא שנויה בתוספתא. והיינו דדייק הרמב"ם וכתב בפ"ו מאיסורי מזבח. הסלת וכו'. והעופות וכו'. שנפסלו או שנטמאו ואפשר דלענין טומאה נמי נשנו ולאחר מליקה. כגון עולה שאינה באה לכלי. שרת כלל. ולא הוה כבהמה שחוטה. שכתב רש"י לעיל. ולהכי איצטריך לאשמועינן:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:4)
-
-
-**והעצים והלבונה וכלי שרת**. ואף על גב דלא קדושת הגוף נינהו. אלא מכשירי קרבן הם. אפ"ה הואיל ומנחות ונסכים טהורים אין להם פדיון הני אף על גב דנטמאו כטהורים דמיין עצים ולבונה לאו בני אשוויי [אוכלא] נינהו אלא הקדש משוי להו אוכלא. [ועיין מ"ש במשנה ה' פ"ד דזבחים] דעצים כמה דלא משפי להו לגזרין לא מתכשרי. לבונה נמי כמה דלא קדשה בכלי שרת לא מתכשרה. כלי שרת. נמי הואיל ואית להו טהרה במקוה. גמרא. והשתא לא משכחת להו טומאה. אלא לאחר דמתכשרו בכלי שרת. דמקודם לכן אינן ראויין לקבלת טומאה וכ"ש דאין להם פדיון דטהורים לגמרי הן. והיינו דלא עריב להו ותני בהדי מנחות ונסכים. אלא משום דהני לעולם אין להם פדיון. דמשום דקודם שקדשו בכלי שרת אין להם שייכות טומאה. והרמב"ם שבפ"ו מאיסורי מזבח. עריב ותני להו (ושלכולם אם) [וכתב שאם] נטמאו או נפסלו אין בהן פדיון אם הוא לאחר שנתקדשו בכלי שרת ואם קודם שנתקדשו נטמאו. או נפסלו. פודין. (ואף) [היינו משום דאף] על גב דנטמא לא שייך בהו קודם שיקדשו בכלי שרת. פסולה מיהא שייך בהו. והא כדאיתא והא כדאיתא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:1:5)
-
-
-**שלא נאמר אלא בהמה**. כתב הר"ב ואשמועינן במתניתין. דאף על גב דאשכחן בקדוש קדושת הגוף כו'. העופות והעצים כו' דקדשו קדושת הגוף כו'. [*וכן משמע מפירש"י] [ד"ה והעופות] ותמיהני דהא אמרינן דמכשירי קרבן לאו קדושת הגוף הן והרמב"ם [*לא פי' כלום בזה. וניחא דהוי כמשמעה שכל שאין בהמה אין בו פדיון. ובחבורו פ"ו מהלכות איסורי מזבח [ה"ד] כתב. שנאמר והעמיד והעריך כל שישנו בהעמדה נערך. ואלו אינן בכלל העמדה. ע"כ וכ"כ עוד בפ"ה מהלכות ערכין [ה"ט] ובשום מקום לא הראה לנו מקום הכ"מ וגם לא העיר עליו למה נקט טעמא אחרינא ממשנתינו דנקטה על העופות וממאי דאתמר עלה בטעמא דאינך ואפשר לי לומר דניחא ליה למנקט דרשה ממקרא הכולל לכולם לעופות ואינך. וגם זה דוחק בעיני]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:2:1)
-
-
-**הרי עלי שני עשרונים כו'**. וצריכא דאי אשמועינן הך קמייתא משום דאמר במחבת וקא מייתי במרחשת [מש"ה לא יצא] אבל הכא דאידי ואידי [כלי שנדר ושהביא] במחבת ואידי [ואידי] במרחשת אימא ידי נדרו נמי יצא. ואי אשמועינן הך משום דקא פליג להו אבל התם דלא פליג להו אימא לא. צריכא. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:2:2)
-
-
-**[*הרי אלו פסולין**. עיין בפירוש הר"ב בסוף המשנה]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:2:3)
-
-
-**אמרו לו בכלי אחד נדרת כו'**. יראה לי דהה"נ ברישא א"ל במחבת נדרת אלא דבמאי דסליק אשמועינן וה"ה לרישא. והרמב"ם בפי"ז מהלכות מעשה הקרבנות העתיק המשנה כצורתה:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:3:1)
-
-
-**הרי עלי מנחה מן השעורים יביא מן החטים**. כתב הר"ב. וכגון שאמר אילו הייתי יודע וכו'. ומיהו ברפ"ב דנזיר באומר הריני נזיר מן הגרוגרות. סברי ב"ה דלא הוי נזיר שלא נדר כדרך הנודרים. דדוקא גבי מנחה יביא מן החטים. משום דשעורין שייכי גבי מנחה. כדאשכחן מנחת העומר ומנחת קנאות דבאות שעורין ולמנחה מעליא אכווין. אבל גרוגרות לא שייכי לנזירות. ומעיקרא כי אמר הריני נזיר לא היה בדעתו [לנזירות] כלל. תוס'. והכא לא דמי למתני' ה' פ"ז. באומר תודה מן החולין ולחמה מן המעשר דיביא לחמה מן החולין ולא בדקינן ליה. משום דהתם מאי בדיקה בעי. נדר גמור נדר. אלא שרוצה להביא מהמעשר. ואינו יוצא י"ח בזה. ומשום דהדר ביה כי אמר מן המעשר לא מצי למיהדר משום אמירתו לגבוה כו' כדכתיבנא שם בשם התוספות:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:1)
-
-
-**אמר ר"ש והלא אלו לפרים ואלו לכבשים ואינם נבללים זה עם זה**. פירש הר"ב שנמצאת זו חסרה וזו יתירה. עיין מ"ש בפ"ט משנה ד':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:2)
-
-
-**אלא עד ששים יכולים להבלל**. כתב הר"ב והאי תנא סבר לה כראב"י דאמר בפרק שתי מדות [משנה ג'] אפילו מנחה של ס' עשרונים. אין לה אלא לוג. וכ"כ רש"י דאליבא דראב"י נקט לה. וקשיא דא"כ משנה זו כולה נדחית מהלכה. דדברי ת"ק נדחין מפני הקושיא האמתית שיקשה עליו ר"ש. ודברי ר"ש נדחין ג"כ כיון דלעיל שם פסקו הרמב"ם והר"ב דלא כראב"י. וא"כ למה שתקו בכאן ולא פירשו דמשנה זו דחויה היא. ולא עוד אלא שהרמב"ם כתב וטעם רבי שמעון ודאי אמת. וגם ראיתי בחבורו שכתב בפ' י"ז מהקרבנות [ה"י] אין היחיד מביא מנחה בכלי אחד יותר מס' עשרון וכו'. שאין יכולין להבלל כאחד אלא ששים. אבל יתר על ששים אין נבללים וכו'. ושם פרק ב' כתב. דמדידת שמן של מנחת יחיד בלוג שבמקדש. כמנין העשרונות מנין הלוגים. והיינו דלא כראב"י. אבל לשונו בפירושו בטעם ר"ש כך הוא. אע"פ שזכרנו בפרק [שלישי] של מסכת זו שבלילה אינה מעכבת ע"מ שתהא המנחה מועטת עד כדי שאם רצה לבלול אותה שיוכל לבלול. אבל היתה מרובה עד שא"א לבלול אותה בבת אחת [א"א בלא] בלילה. עכ"ד. ונראין דבריו דלאו מטעם ראב"י קאמר לה ר"ש. אלא דאפילו לת"ק דראב"י דלכל עשרון מביא לוג. אפ"ה כל שהעשרונות יותר על ששים מתוך שהסלת רב הוא. א"א להבלל יפה. אפילו יהיה לו לוגים כמספר העשרונות. והשתא משנתינו הלכה היא ומטעמא דר"ש. ומ"מ על מ"ש הרמב"ם אין היחיד מביא [מנחה] בכלי אחד כו' קשיא מאי דייק למכתב יחיד והכ"מ בשם הר"י קורקוס כתב וז"ל דקדק רבינו לכתוב אין היחיד מביא. לרמוז מה שאמרו שם שהצבור מביא ביו"ט ראשון של חג שחל להיות בשבת ששים ואחד עשרון ע"כ. ולא הבינותי דבריו. שהרי אף הצבור אין מביאין בכלי אחד כדאמר ר"ש. לכך נ"ל בהפך דאילו צבור אין מביאין בכלי אחד אפילו פחות מזה דלא אשכחת קרבנות צבור בפעם אחת שיהו בלילתן שוה. בכל כך עשרונות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:3)
-
-
-**עד ששים יכולים להבלל**. כתב הר"ב דהכי קי"ל דכל הראוי לבילה כו' וטעמא. כתבתי בפ"ג מ"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:4)
-
-
-**חסר קרטוב**. פי' הר"ב רביעית של רביעית הלוג. וא"כ הוא אחד מט"ז בלוג. וכן לשון הכף נחת. וקשה דברפ"ג דמקואות. וכן בסופו. גם בפ"ז משנה ב'. פי' שהוא חלק מס"ד בלוג. אבל פירושו דהתם נכון דהכי איתא בגמרא פ"ה דב"ב דף צ'. שהוא אחד משמנה בשמינית הלוג. ולהר"ב הטעהו לשון הרמב"ם שבפירושו בכאן. שכתוב שם הקרטוב שתי שמינית הרביעית ע"כ. ופשוט ששתי שמינית הן רביעית. ונתחכם הר"ב לקצר הלשון. אבל נפלאתי מאד איך לא שת הר"ב אל לבו. שא"א לומר שכן יצא מידי הרמב"ם עצמו להאריך ולקלקל הלשון. ומצאתי בנוסחת א"י שכתוב חצי שמינית הרביעית ע"כ. והיינו שמינית שבשמינית:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:5)
-
-
-**אינו יכול לטבול בהן**. עיין מ"ש בזה בריש פ"ג דמקואות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:6)
-
-
-**אין מתנדבים לוג שנים וחמשה וכו'**. עיין מ"ש בפרק דלקמן משנה ה'. וכתבו התוס' תימה דכי היכי דאמרינן גבי מנחות [במשנה ג'] דאם אומר חצי עשרון יביא עשרון שלם עשרון ומחצה יביא שנים. הכא נמי נימא כי אמר לוג או שנים יביא שלשה שהם נסכי כבש וכי אמר חמשה יביא ששה שהם נסכי פר. ושמא הכי נמי היכא דאמר הרי עלי אבל הכא בנדבה דיש לוג אחד. או שנים לפניו. ואמר הרי אלו לנסכים. ובגמרא איבעיא להו יש קבע לנסכים כו' כגון דאייתי חמשה אי אמרת אין קבע מקריב ד' ואידך הוי נדבה [וימכר ויפלו דמיו לנדבה או יקרב הוא עצמו עם ב' לוגין אחרים לתמיד דצבור] ואי אמרת יש קבע עד דממלי להו לא קרבי. פירש בקונטרס כגון דאמר הרי עלי כך וכך [לוגין] *)למדה. עכ"ד התוס'. ובגמ' בעי רב אשי למיפשט ממתניתין. דקתני חמשה דומיא דשנים מה שנים לא חזו כלל. אף חמשה נמי לא חזו. ודחי מידי איריא הא כדאיתא והא כדאיתא. ושמעינן מיהא דמתני' נמי בגוונא דאיבעיא היא והדרא תמיהת התוספות לדוכתא. אמאי בלוג ושנים לא יביא וימלא כמו במנחות. גם דברי הרמב"ם בפרק י"ז מהקרבנות. כתב בין בנדר בין בנדבה. לכך נראה לי לתרץ דשאני מנחה דנדבתה כתיבא בהדיא. משא"כ נדבת יין דלאו בהדיא כתיבא. אלא מאזרח. כמ"ש בפרק דלקמן משנה ה'. וכיון דלאו בהדיא כתיב לא נוכל לחייבו עד דפריש. אא"כ מטעם דיש קבע וההוא איבעי לן. ותו אי לא מסתפינא. דדינא רבה נפקא בהכי ולית מאן דמשתמיט לאורויי הכי. אמינא אנא דמתני' דתנן אין מתנדבים לוג כו' לגופה איצטריך. לאשמועינן דנדבת יין אינה באלו המניינים אלא היא במנינים המפורשים האחרים. אבל אין ה"נ שאם התנדב לוג כו'. ובדקוהו ואמר אילו הייתי יודע כו' הייתי נודר כך וכך. שמחייבין להביא ולהשלים השיעור. והא דאיבעיא לן בחמשה אי מלי לה. היינו כי היכי דלא צריכי לבדקו. וא"נ דאיבדק ואמר שלא היה נודר יותר דאפ"ה חייב:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:4:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:4:7)
-
-
-**ומששה ולמעלה**. כתב הר"ב דשבעה חזו כו'. ותשעה חזו לכבש ופר. [וכ"כ] רש"י. והרמב"ם מסיים או כדי נסכי ג' כבשים. ומ"ש עשרה חזו לאיל ופר. מסיים הרמב"ם או שני כבשים ואיל. ומ"ש י"א חזו לשני אלים ולכבש. ומשמע דכך הוא מביא. ובגמרא אמר אביי אם תמצא לומר אין קבע לנסכים [הא אין קבע לנסכים] אבל אי יש קבע מיבעי לי מאי. גברא לשני פרים קא מכוון. ועד דממלי להו לא קרבי. או דלמא לשני אילים וכבש אחד קא מכוון [ובתוספות פירשו אמאי לא בעי ליה בשבעה] תיקו. ומיהו אין לתפוס להר"ב בזה. דכי היכי דחמשה דתנינן אמרינן הא כדאיתא והא כדאיתא. הכא נמי הא דתנן ומששה ולמעלה. הכי נמי הא כדאיתא והא כדאיתא אבל על הרמב"ם בחבורו [בפרק י"ז מהמ"ק] אני תמה דלא פירש זה:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:5:1)
-
-
-**מתנדבים יין**. [*טעמא כדלקמן בשמן שכן ראיתי בת"כ. ומ"ש הר"ב שמנסכו לשיתין] טעמא כתבתי במשנה ב' פ"ו. וגם על מ"ש הר"ב בכאן דמנסכו לשיתין הארכתי שם בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:5:2)
-
-
-**מתנדבים שמן**. כתב הר"ב וקומצו כו'. הכי אמר שמואל ספ"י דזבחים. ומפרש מאי טעמא דאמר קרא קרבן מנחה [דמצי למכתב כי תקריב. וכתב קרבן יתירה לדרש] מלמד שמתנדבים שמן. וכי מנחה. מאי מנחה קומצה ושיריה נאכלין [אף שמן קומצו ושיריה נאכלין]. ומיהו ודאי דלקמצה בפס ידו כדרך קמיצת המנחה א"א אלא שמפריש בכלי שיעור קומץ שהוא כשני זיתים. כמ"ש הר"ב במשנה ד' פ"ג. ועיין מ"ש בספ"י דזבחים. [*והא דמפקינן הכא שמן מקרבן. ולעיל כתבתי יין. תרווייהו מפקינן בת"כ. ועיין בר"פ דלקמן משנה ג' מ"ש שם עוד בס"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 12:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/12:5:3)
-
-
-**שכן הוא קרב חובתו בפני עצמו**. לשון הר"ב הוא קרב בפני עצמו אע"פ שהוא בא חובה עם המנחה אינו מעכב המנחה. דהא במשנה ה' פ"ג לא תנן דיין מעכב המנחה. אבל קשה מאי בעי להכי תיפוק ליה כמשמעותן של הדברים שהיין בפני עצמו ממש קרב. וכדפירש בשמן דלא אשכחן דליתו בכלי בפני עצמו. ולשון רש"י. אינו מעורב במנחה:
-
-
-
-## Chapter 13
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:1:1)
-
-
-**הרי עלי עשרון יביא אחד**. פשיטא. וכן עשרונים נמי פשיטא דמיעוט [עשרונים] שתים. פירשתי ואינו יודע כו'. איצטריך ליה. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:1:2)
-
-
-**יביא איזה שירצה**. פי' הר"ב מחמשת המנחות דחמשה הן. כדפי' הר"ב לקמן. וכתבו התוס' אבל במנחת נסכים לא אכוון אע"ג דמתנדב אדם מנחת נסכים בכל יום [כמ"ש הר"ב בסוף פרק דלעיל] דסתמא דעתיה אמנחות המפורשות ורגילות לבא בפני עצמן ולא בגלל זבח. ע"כ:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:2:1)
-
-
-**רבי אומר יביא מנחות של עשרונים מאחד ועד ששים**. פירש הר"ב. כיון דאמר מנחה. דמשמע חדא אלמא בכלי אחד קבעה כו'. אבל במשנה דלעיל לא פליג דההיא באומר פירשתי עשרונות. אבל לא קבעתים בכלי אחד דמייתי ששים עשרונות בס' מאני. גמ' לעיל. וקשיא לי דא"כ אמאי סגי לעיל בס' כיון דלא קבעה בכלי אחד. דלא אמרן בפרק דלעיל משנה ד' דאין מביא אלא ששים אלא בכלי אחד משום דאין ראוי להבלל. וז"ל הרמב"ם בפי"ב מהקרבנות המנחות הבאות בנדר ונדבה יש לו להתנדב ולנדור מהן כל מה שירצה אפילו אלף עשרון. ע"כ. וא"כ היה לנו לחייבו עד שיאמר לא לכך נתכוונתי. כדתנן לקמן במשנה ד'. ונ"ל דהכא דמי טפי למתניתין ה' דיביא כיום המרובה. דהא ס' עשרון יום מרובה הוא כדלעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:2:2)
-
-
-**מאחד ועד ששים**. כתב הר"ב שנמצא מביא בין הכל אלף תת"ל עשרון. בברייתא. ופירשו התוס' כיצד קח בידך מאחד ועד ששים וצרוף תחלתן לסופן עד האמצע. כגון אחד וששים הם ס"א ב' ונ"ט הם ס"א ג' ונ"ח הם ששים ואחד. כן תמנה עד שלשים דשלשים ושלשים ואחד הם ששים ואחד. ויעלה לך שלשים פעמים ששים ואחד. ע"כ:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:1)
-
-
-**הרי עלי עצים**. דת"ר קרבן [נפש כי תקריב קרבן מנחה] מלמד שמתנדבין עצים וכה"א דעצים אקרי קרבן והגורלות הפלנו על קרבן העצים (נחמיה י׳:ל״ה) [*ובס"פ דלעיל מפקינן יין ושמן מקרבן. וה"נ מפקינן עצים מקרבן שכן שנוי בת"כ. ואע"ג שיש עוד קרבן מיותר. דהך דהכא ודלעיל איתא במנחות סלת ואידך גבי מאפה תנור הא דריש לה התם בת"כ ות"ק דבספ"ה. שלא יביא מחצה חלות ומחצה רקיקין ומייתי לה התם בסוגיא. כמ"ש שם בס"ד ושם כתבתי דאף לר"ש דהתם איצטריך. ועיין עוד לקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:2)
-
-
-**לא יפחות משני גזירים ותנן נמי הכי בספ"ו דשקלים ופי' הר"ב ודוקא המתנדב עצים סתם**. אבל הרוצה להביא אפילו עץ אחד יביא. וכ"כ התוספות בכאן מגמרא ירושלמי דשקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:3)
-
-
-**[*לבונה**. ה"נ מרבינן לה בת"כ מקרבן דלעיל דמרבינן מיניה יין ושמן עצים]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:4)
-
-
-**לא יפחות מקומץ**. ה"נ תנן לה התם. ופי' הר"ב שזהו שיעור הלבונה הבאה עם המנחה דכתיב והרים ממנו כו'. והכי איתא הכא בגמ' ואע"ג דבפרק קמא משנה ג' פירש הר"ב דבשני קרטין כשירה ויליף לה מקרא. היינו בדיעבד ומיהו הכא דנודר בלבונה בפני עצמה לא יצא אלא בקומץ דלהכי איצטריך על המנחה דבהדי מנחה אין. בפני עצמה לא. ואיכא מאן דאמר דבבאה בפני עצמה [נמי פליג. והיא] פלוגתא דאמוראי בפ"ק דף י"א והרמב"ם פרק ט"ז מהקרבנות העתיק לשון משנתינו ועיין עוד בפי' הר"ב דשקלים שכתב דוקא בסתם כו'. כדלעיל בעצים. [*וכתבו התוספות דבירושלמי דשקלים פליגי אי לשיעור יד הבעלים. או לשיעור יד כהן. ע"כ. והרמב"ם בחבורו שם העתיק לשון המשנה]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:5)
-
-
-**המעלה את הקומץ בחוץ חייב**. כתב הר"ב ובהאי כללא הוי נמי המעלה קומץ בפנים כו'. וכ"כ רש"י. וכתבו התוס' וא"ת ומי סתם לן תנא כר"א דפי"ג דזבחים מ"ד דרבנן מחייבי בכזית בחוץ. וי"ל דקומץ דנקט לאו לאפוקי כזית. אלא לאפוקי מאידך דר"א מ"ו דאמר בשני בזיכי לבונה עד שיקריב שני קומצים. ולפי' זה לא מיירי בקומץ דסלת. ע"כ. וקצת קשה דא"כ ה"ל לשנות תחלה שני בזיכין כו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:3:6)
-
-
-**ושני בזיכין טעונים שני קומצים**. יליף לה בת"כ בג"ש דנאמר כאן אזכרתה וגבי קומץ אזכרתה. מה להלן מלא הקומץ. אף כאן מלא הקומץ. והיינו שני קמצים מלא הקומץ לסדר זה ומלא הקומץ לסדר זה. תוספות פ"ק דף י"א:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:4:1)
-
-
-**הרי עלי זהב**. *)זה לבדק הבית. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:4:2)
-
-
-**לא יפחות מדינר זהב**. כתב הר"ב. והוא שיאמר מטבע של זהב. דאי לא. דלמא נסכא דדהבא קאמר דהיינו חתיכה של זהב. גמ'. ובספ"ו דשקלים פי' הר"ב מביא אפילו צנורא שהיא כמין מזלג קטן. והוא מירושלמי דהתם והביאוהו התוס' דהכא ופירשו דנסכא היינו כדי לעשות צנורא. ע"כ. אבל הרמב"ם בפ"ב מהלכות ערכין [הלכה יו"ד] כתב יביא לשון של זהב. יהיה משקלה. כדי שיאמר לא לכך נתכוונתי. ע"כ. סובר דירושלמי וגמ' דידן פליגי. ובגמרא אדמוקמינן דאמר מטבע פריך ודלמא פריטי. אמר רב פפא פריטי דדהבא לא עבדי אינשי:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:4:3)
-
-
-**כסף לא יפחות מדינר כסף**. גמרא ודלמא נסכא. אמר רבי אלעזר דאמר מטבע. ודלמא פריטי אמר רב ששת באתרא דלא סגי פריטי דכספא:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:1)
-
-
-**הרי עלי יין לא יפחות מג' לוגין**. דת"ר אזרח [בפרשת נסכים כתיב (במדבר ט״ו:י״ג) כל האזרח יעשה ככה וכולה קרא יתירה הוא] מלמד שמתנדבים יין. וכמה שלשה לוגין. [דבציר מהכי לא חזי] . ומנין שאם רצה להוסיף יוסיף. ת"ל יהיה. יכול יפחות. ת"ל ככה. ועיין פ' דלעיל משנה ד':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:2)
-
-
-**שמן לא יפחות מלוג**. פי' הר"ב שהפחות שבמנחה עשרון סלת. והיא טעונה לוג שמן. דשמן דבא בנדבה גמרינן ממנחת נדבה דתניא קרבן כלומר וכי תקריב קרבן מנחה מלמד שמתנדבין שמן [*כמ"ש בס"פ דלעיל] ודון מינה ומינה מה מנחה בלוג אף שמן בלוג. ורבי סבר דון מינה ואוקי באתרא. דשמן הבא בפני עצמו הוי כנסכים דומיא דיין. הכי אמרינן בגמרא הכא וספ"י דזבחים. ואני תמיה דברפ"ד דשבועות פליגי ר"מ ורבנן ולרבנן דון מינה ואוקי באתרא והסוגיא כי הכא דאמרוה קמיה דרב פפא [*וקשיא דרבנן אדרבנן] וכ"ש דהתם הלכה כרבנן והכא כתבו הרמב"ם והר"ב דאין הלכה כרבי. וצריך לי עיון. ועיין מ"ש במ"ב פ"ז דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:3)
-
-
-**פירשתי ואיני יודע מה פירשתי**. מן היין או מן השמן. רמב"ם ספי"ז מהקרבנות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:5:4)
-
-
-**כיום המרובה**. כתב הר"ב כיו"ט ראשון כו'. דה"ל י"ג פרים וכו'. וד' מוספים ב' מוספי דשבת. וב' מוספי דחג. לא דק אלא ב' תמידי היום ה"ל לחשוב במקום ב' מוספי דחג. ולכן ראוי ה"ל שיכתוב וד' כבשים ב' מוספי שבת וב' תמידי היום. וכן הוא בפירושו פרק דלעיל מ"ד. ומ"ש עוד ושעיר אחד ג"כ לפום ריהטא כתב כן. דהא חטאת הוא ואין לחטאת נסכים. כדתנן בפ"ט מ"ו. ומ"ש והנסכים הצריכים לכולם ק"מ לוג. שכן שנינו שם מ"ג ששה לפר. הרי לי"ג פרים ע"ח לוגין. שלשה לוגין לכבש. הרי לי"ח כבשים נ"ד לוגין. ארבע לאיל. הרי לשני אילים ח' לוגין וזה המספר שוה לשמן וליין:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:6:1)
-
-
-**הרי עלי עולה יביא כבש**. רבי אליעזר בן עזריה אומר. או תור או בן יונה. כתב הר"ב. דל"פ מר כי אתריה ומר כי אתריה. גמ'. וכתבו התוס' אע"פ שהיו רגילין לקנות קרבנות בירושלים כדאמרינן [בפ"ז דשקלים מ"ב מעות שנמצאו לפני סוחרי בהמה [והיינו בירושלים] ואמרו [בספ"ק דכריתות] מעשה ועמדו קינים ברבעתים מכל מקום דעת הנודר לפי מה שרואה בעיר ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:6:2)
-
-
-**איל וגדי**. ולשון הר"ב איל ושעיר וגדי. וכ"כ רש"י. וז"ל התוס' ה"ג יביא פר עגל ואיל שעיר גדי וטלה. וי"ס דלא כתיב שעיר ועל כרחין גרסינן ליה כדקתני גבי שלמים שעירה. ע"כ. אבל הרמב"ם כתב וז"ל ושם [טלה] נופל על כבש ועל עז ע"כ. אלא דאי הכי לא לגרוס גדי שהוא בן שנה. כמו הכבש. כמ"ש הר"ב במשנה דלקמן:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:7:1)
-
-
-**יביא פר ופרה**. עגל ועגלה. ג"כ דעת ר'. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:7:2)
-
-
-**איל ורחל**. פי' הר"ב. רחל נקבה בת שתי שנים. וה"ל לפרש איל בן שתי שנים כדתנן במ"ג פ"ק דפרה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:7:3)
-
-
-**גדי וגדיה שעיר ושעירה טלה וטליה**. וכן גי' הר"ב אבל במשנה שבגמ' גרסינן שעיר ושעירה קודם גדי וגדיה. וכדתנן לעיל וכך נראה דשונה אותם כסדר גדלם:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:8:1)
-
-
-**ונסכיו היין והסלת שמביאין עם הקרבן הם נקראים נסכים**. כמ"ש הרמב"ם ברפ"ב מהלכות הקרבנות וכבר כתבתי זה במ"ג פ"ד דזבחים:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:9:1)
-
-
-**רבי אוסר**. כתב הר"ב לכתחלה. וארישא יביא בדמיו שנים דהוי קטן והביא גדול [*שבכל מקום שנים חשובים מאחד. אפילו שניהם שוים רש"י] נמי פליג אלא דנטר להו לרבנן עד דמסקי למלתייהו והדר מפליג עלייהו תדע דקתני כבש זה עולה ונסתאב יביא בדמיו איל ור' אוסר ש"מ גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:9:2)
-
-
-**איל זה עולה כו' יביא בדמיו כבש**. וברישא נמי שור זה כו'. אפי' הביא בדמיו איל אחד יצא. הרמב"ם. פט"ז מה"ק:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:9:3)
-
-
-**הבינוני שבהן הקדש**. כתב הר"ב. אף הבינוני שבהן הקדש וכו'. והיכי עביד כו'. ממתין לבינוני עד שיומם כו'. גמ'. ופשיטא. דהה"נ אם הומם הגדול דמיחל בבינוני. אלא שצריך שיביא ג"כ בדמים היתרים:
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:1)
-
-
-**בבית חוניו**. פי' הר"ב בית המקדש שבנה חוניו בנו של שמעון הצדיק כו'. לימים נתקנא כו' נראה שאע"פ שנתמנה להיות כ"ג עדיין לא עבד אלא שנמנו וגמרו שיהא הוא הכ"ג ופסקו לו הגדולה. ולימים כשהיה לו להתחנך ולעבוד נתקנא כו' ובברייתא ואע"פ כן נתקנא בו כו'. ומ"ש הר"ב והעמידו אצל המזבח. בברייתא. ומסיים הרמב"ם ללמדו איך יעבוד. לא שיגע בשום עבודה מן העבודות. מפני שאסור בעבודה מחוסר בגדים ע"כ. ומ"ש הר"ב והעלה עליו לשם ה' כרבי יהודה בברייתא וה"נ דיקא מתני' דקתני ואצ"ל לדבר אחר. מכלל דבית חוניו לאו ע"ז הוא. וכתבו התוס' תימה הרי יש כאן איסור שחוטי חוץ. ונראה דלבני נח היה מעלה. לנכרים הנודרים נדרים ונדבות. ע"כ. והרמב"ם כתב והקריב עליו קרבנות לשם יתברך וכן אמרו בית חוניו לאו בית ע"ז הוא אלא שעבר על מה שנאמר (דברים י״ב:י״ג) פן תעלה עולותיך בכל מקום אשר תראה ונאספו עליו כת שקורין קבטצר עם כל הנלוים עליהם וקרא אותן לעבודת השם ובאו אליו וגדל ענינו ביניהן ומנוהו כהן וכבדו אותו בית. והיו המצריים עובדים בו לשם ומקריבין קרבנות כפי מה שלמד אותן. ונתקיים דבר ה' על ידי ישעיה [י"ט י"ט] ביום ההוא יהיה מזבח לה' בתוך ארץ מצרים וגו' ע"כ הנה לדבריו היו מקריבים קרבנות נכרים וגם ישראלים אלא שישראלים עברו על פן תעלה וגו':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:2)
-
-
-**שאקריבנה בבית חוניו**. אין שייך כאן תפוס לשון ראשון ואחרון [דמתני' ג' פ' דלעיל] דהוי כאומר עד בית חוניו מצינא דאטרח כדלקמן. תוס'. ואע"ג דבעולה לא אמרי' האי טעמא היינו משום דס"ל דשם עולה יש עליו וחייב כרת ומ"מ סברא הוא שמשום כך הוא אומר בבית חוניו דלא מצי מטרח:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:3)
-
-
-**[*יגלח**. וכבר ביארנו בנזירות [שענין] תגלחת נזירות הבאת קרבנותיו. הרמב"ם. ועיין בפ"ב דנזיר מ"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:4)
-
-
-**ואם גלח בבית חוניו לא יצא**. לשון הר"ב. אלא יחזור ויגלח במקדש בירושלים. לא ידעתי למה הוסיף בירושלים ועיין לקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:5)
-
-
-**אם גלח בבית חונו יצא**. כתב הר"ב דהאי גברא שנדר בנזיר כדי שיגלח בבית חוניו. לצעורי נפשיה נתכוין כו'. דהכא ליכא למימר דנעשה כאומר ע"מ שלא אתחייב באחריות קרבנותי. דנזיר כמה דלא מייתי קרבנותיו לא מתכשר. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:6)
-
-
-**יצא**. ומשום שחוטי חוץ נמי לא מחייב. רש"י בגמ' [*וכדכתב הר"ב דלא חל שם נזירות עליו. וכתבו התוס' פ' אע"פ דמס' כתובות דף נ"ו ע"א. דאמאי הא מתנה על מה שכתוב בתורה ותנן במ"ד פרק ב' דנזיר האומר הריני נזיר ע"מ שאהיה שותה יין ומטמא למתים הרי זה נזיר ואסור בכולן. וטעמא משום דמתנה וכו' [כמ"ש הר"ב שם] ואור"י דלא אמרי' מתנה כו' תנאו בטל. אלא היכא שמתכוון לעקור מ"ש בתורה. אבל הכא סבור הוא שיש מצוה בבית חוניו כמו בבית המקדש ואין מתכוין לעקור. לית לן למילף מתנאי דבני גד ובני ראובן. עכ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:7)
-
-
-**בירושלים**. להכי איצטריך בירושלים לאשמועינן דבנוב וגבעון היו מותרים לשמש כ"ש בזמן הזה שאין שירות ואין מקדש דודאי כשר לדוכן ולקרות בתורה תחלה כן כתבו התוס' בשם תשובת רש"י]:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:10:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:10:8)
-
-
-**כבעלי מומין חולקין ואוכלין**. מפורש ברפי"ב דזבחים:
-
-
-
-### Mishnah 11
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:11:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:11:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:11:1)
-
-
-**ללמד שאחד המרבה ואחד הממעיט.** עיין מ"ש בזה בס"ד בסוף פ"ב דאבות:
-
-
-###### Tosafot Yom Tov on Mishnah Menachot 13:11:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:11:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Menachot/r/13:11:2)
-
-
-סליקא לה מסכת מנחות
-
-
-
----
-
-# Tosafot Yom Tov on Mishnah Chullin
-
-תוספות יום טוב על משנה חולין
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Kodashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 303, License: Public Domain)
-
-
-## Mishnah Chullin, Introduction
-
-###### Tosafot Yom Tov on Mishnah Chullin, Mishnah Chullin, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/s/Mishnah%20Chullin,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/s/Mishnah%20Chullin,%20Introduction/r/1)
-
-
-כשהשלים ענין זבחי קדשים ומה שנלוה אליהם. דבר על ענין שחיטת שאר הזבחים על סדר הכתוב שהרי אחר שאמר (דברים י״ב:ט״ו) והיה המקום אשר יבחר ה' שמה תביאו וגו' אמר רק בכל אות נפשך תזבח ואכלת בשר. והביא אחר מנחות חולין. הרמב"ם:
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:1)
-
-
-**הכל שוחטין**. הא דלא קתני הכל שוחטים אחד אנשים ואחד נשים כדקתני בתמורה. [רפ"ק]. התם איצטריך למתני כדפי' בריש תמורה משום דכל הפרשה כולה נאמרה בלשון זכר. אבל הכא אין חדוש באשה יותר מבאיש. וברפ"ג דזבחים [דף ל"א] גבי קדשים איצטריך למתני נשים. משום דבשאר עבודות נשים פסולות אפילו כהנות. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:2)
-
-
-**הכל שוחטין ושחיטתן כשרה**. כתב הר"ב בגמרא פריך כו' דמרישא משמע דהאי דמרבינן מהכל שוחטים לכתחלה וכ"כ רש"י. דודאי דלא אתא לאשמועינן אלא אמאי דמרבינן דבמי דפשיטא לן ששוחט מאי אתא למימרא קרא כתיב וזבחת. והלכות שחיטה שכתב הר"ב. הנהו דכתב ברפ"ב דהלכתא גמירא להו. ומ"ש הר"ב שלא יתעלפו פירש"י לשון עייפות וחלישות הלב שאין יכול לראות מכת חרב וסכין אפילו בבהמה כמו ותתעלפנה הבתולות (עמוס ח׳:י״ג) ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:3)
-
-
-**חוץ מחש"ו**. פי' הר"ב דאפילו דיעבד וכו' דתמיד הן מוחזקים לקלקל עיין במשנה ג' [פ"ו] ובגמרא [דף י"ב] דייק שמא קלקלו לא קתני אלא שמא יקלקלו אמר רבא זאת אומרת אין מוסרין להן חולין לכתחלה [*פירשו התוס' בשם ר"ת [בדף ב' ד"ה שמא יקלקלו] דאין מוסרין להן חולין לכתחילה] לשחוט אפי' כדי להשליך לכלבים דילמא אתי למיכל שיטעו להכשיר שחיטתן מתוך שיראו שמוסרין להן. כדפטר לקמן שחיטתן מכסוי דילמא אתי למימר שחיטה מעלייתא היא ובאין אחרים רואין עסקינן ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:4)
-
-
-**וכלן ששחטו**. כתב הר"ב דלאו אחש"ו גרידא קאי. ומיהו אדידהו נמי קאי דדוקא בדיעבד מכשירין שחיטתן. אבל לכתחלה אין מוסרים להם לשחוט אפילו באחרים עומדים על גבן. דכיון שהן מועדין לקלקל חוששין שמא ישהו. או שמא ידרסו מעט. ולאו אדעתייהו דהני אחרים. שרואין אותן. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:5)
-
-
-**שחיטת נכרי נבלה**. כתב הר"ב אפי' כהלכתה וישראל עומד על גביו. וכפירש"י. ומסיים הר"ן שאין שחיטה אלא בישראל אבל נכרי כיון דלאו בתורת שחיטה הוא כששחטה הויא לה כמתה מאליה. ע"כ. וכיוצא בזה כתב בית יוסף סימן ב' בשם ר"י. משום דכתיב וזבחת ואכלת אותו שהוא בר זביחה אכול מזבחו. ע"כ. ובכ"מ ספ"ב מהלכות אבה"ט. כתב הא דר"י בשם התוספתא דתניא בה וזבחת ואכלת ולא שזבח הנכרי לא שזבח הקוף. ע"כ. ועיין במשנה ג' פרק ב'. והרמב"ם כתב בפ"ד מה"ש. שנאמר (שמות ל״ד:ט״ו) וקרא לך ואכלת מזבחו. מאחר שהזהיר שמא יאכל מזבחו אתה למד שזבחו אסור. ואינו דומה לישראל שאינו יודע הלכות שחיטה. וגדר גדול גדרו בדבר. שאפילו נכרי שאינו עובד ע"ז שחיטתו נבילה ע"כ [ואעפ"י שהרא"ש כתב עליו שאינם דברים של טעם הנה בספרי ספר מעדני מלך כתבתי בפירקין סימן ה' דהכי דייק מקרא דכתיב וזבחו לאלהים אחרים וקרא לך ואכלת מזבחו. ואי איתא דלא אתי אלא להזהיר שלא יאכל ממה שזבח בתוך ביתו לא היה צריך לכתוב מזבחו. אלא ואכלת עמו. דהא רישא דקרא ה"ק וזבחו לאלהים אחרים אלא להכי מהדר וקאמר ואכלת מזבחו לומר שכל זבחו שהוא זובח אפי' שלא בתוך ביתו אסור] ומ"ש הר"ב אבל אינה אסורה בהנאה. כלומר כתקרובת ע"ז דאסורה בהנאה. כדתנן במ"ג פ"ב דע"ז. ומ"ש הר"ב דדיקא שחיטת מין האדוק לע"ז. וזה לשון הרמב"ם לפי שעובדי ע"ז נחלקים לב' חלקים. האחד מהן היודעין לעשות אותה. ר"ל להביט אל המזלות הצומחים לצורך מלאכתם ולהוריד הרוחניות בהן ושאר אותן שטויות שמטנפים השכל כמו שמאמינים בעלי האמונה ההיא כו'. והחלק השני הן העובדין לאותן הצורות הידועות כפי מה שלמדו מחכמיהם בלבד. וכן הם רוב עובדי ע"ז. והחלק הזה האחרון עליו אמרו חכמים ז"ל בלשון הזה. נכרים שבח"ל לאו עובדי ע"ז הם אלא מעשה אבותיהם בידיהם. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:6)
-
-
-**ומטמאה במשא**. כתב הר"ב ולא היה צריך למתני כו'. אלא לומר לך וכו'. ויש לך אחרת שמטמאה אפילו באוהל ואיזו זו תקרובת ע"ז וכר' יהודה בן בתירא דתניא ר' יהודה בן בתירא אומר מנין לתקרובת ע"ז שהיא מטמאה באהל. שנאמר (תהילים ק״ו:כ״ח) ויצמדו לבעל פעור ויאכלו זבחי מתים מה מת מטמא באהל. אף תקרובת ע"ז מטמאה באהל. ומשום דאשכחן תרי סתמי דסתמי כר"י בן בתירא בפ"ב דע"ז מ"ג ובפ"ג משנה ח' מש"ה פירשו הר"ב והרמב"ם כהאי לישנא. ולא כאיכא דאמרי בגמרא. ויש לך אחרת שהיא כזו שמטמאה במשא. [ואינה מטמאה באהל] ואיזו זו תקרובת ע"ז. ודלא כר"י בן בתירא. ועיין מ"ש שם בפ"ג דע"ז:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:7)
-
-
-**השוחט בשבת וביוה"כ**. אעפ"י שמתחייב בנפשו. פי' הר"ב. אע"פ שאם היה מזיד כו'. גמרא. דאילו במזיד לא יאכל עולמית כדאשכחן במבשל בשבת במזיד. כדתנן במשנה ג' פ"ב דתרומות. וע"ש. ובפירוש הר"ב שם דלאחרים מותר למוצאי שבת. וכך פסק הרמב"ם פ"ו מהלכות שבת והטור א"ח סימן שי"ח ולכאורה אף בשחיטה דינא הכי. ומ"מ מתני' לא מתוקמא במזיד דשחיטתו כשרה קתני לא שנא לו ול"ש לאחרים כדאמרינן בגמרא דמש"ה לא מוקמינן. כר"י הסנדלר. וכי תימא אמאי כשר לאחרים הא הוי מחלל שבת. ופי' הר"ב במתני' דלקמן דשחיטתו פסולה. כבר כתבו התוס' בריש הסוגיא אדבעינן לאוקמא מתניתין אפילו במזיד. די"ל דלקמן בפרהסיא. והכא בצנעה. ועי"ל דמשום פעם אחד לא חשיב מומר. וכן משמע בפ"ב [דף ל"ט] וכו'. ע"כ. אלא דא"ה ה"ל להרמב"ם והטור לכתוב כך בחבוריהם דשחיטה בשבת במזיד שרי למוצאי שבת לאחרים. ומדלא כתבו כך משמע דפסולה לגמרי. וכך כתב בית יוסף טור י"ד סימן י"א דלהרמב"ם והטור משמע דפסולה. והיינו לגמרי. וז"ל הרמב"ם בפירושו. ושמא תאמר ולמה לא תהא שחיטת מזיד בשבת כשרה. הואיל ואינו מחלל שבת ואין שחיטתו פסולה. אלא אחר גמר שחיטה. ואם שחט אח"כ שחיטה שנייה הוא שיהיה אסור. דע שמשיתחיל לעשות חבורה בצואר הבהמה הוא מחלל שבת קודם שישחוט שום דבר מן הוושט והגרגרת. ואם תרצה לבאר יותר מזה תאמר בשעה שישחוט קצת הסימנים קודם שיגמור שחיטה הוא מחלל שבת ובשעה שיגמור השחיטה הוא פסול. ע"כ. ומ"ש הר"ב והשוחט לחולה כו'. ואפילו חלה היום דאנן קי"ל כרבי שמעון דלית ליה מוקצה מחמת איסור. אלא דדחייה בידים. או מוקצה מחמת חסרון כיס. הרא"ש. ועיין מ"ש במ"ד פכ"ד דשבת. ומ"ש הר"ב מותר לבריא לאכול כו' גמרא מ"ט כיון דא"א לכזית בשר בלא שחיטה אדעתא דחולה קא שחיט פירש"י וליכא למגזר שמא ירבה בשחיטה בשביל בריא. דהא משום ההוא זית דחולה בעי למשחט כולה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:1:8)
-
-
-**מתחייב בנפשו**. בשבת סקילה. וביום הכפורים כרת. הר"ן:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:1)
-
-
-**בצור ובקנה**. כתב הר"ב מתני' מיירי בצור ובקנה שהיו תלושים ולבסוף חברן כו'. ולא כן לענין ע"ז [עיין במ"ז פ"ג דע"ג]. [ומ"ש הר"ב] אבל במחובר מעיקרו אפי' דיעבד פסול. גמרא. דיתיב רבי וקאמר מנין לשחיטה שהיא בתלוש שנאמר (בראשית כ״ב:י׳) ויקח את המאכלת. וכתבו התוס'. וא"ת והא האי קרא בקדשים כתיב. דנפקא לן מהכא דקדשים טעונין כלי [כמו שהעתקתי במשנה ד' פרק י"א דמנחות] ואר"ת דלענין תלוש גמרינן נמי אחולין מדכתיב (שם) לשחוט את בנו ולא כתיב לשחוט את העולה. אבל כלי לא שייך למילף בחולין. אלא בקדשים כשאר עבודות דבעו כלי שרת. ומדכתיב ויקח ולא כתיב ויכין דרשינן תלוש בחולין. ומדכתיב מאכלת. ולא כתיב המחתך. דרשינן כלי בקדשים. ע"כ. וכתבו עוד [ד"ה ורמינהו] דמשום צור איצטריך לאוקמי הכי. דאילו קנה המ"ל דמיירי בשאר קנה שאינו גדל באגם כדלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:2)
-
-
-**הכל שוחטין**. כתב הר"ב לאתויי ישראל מומר כו' והוא שלא יהיה מומר לע"ז. שאמרו מומר לע"ז מומר לכל התורה כולה הרמב"ם. ועיין בגמרא דף ה'. ומ"ש או מחלל שבתות בפרהסיא. לפי שעיקר בידינו ג"כ המחלל שבת בפרהסיא. הרי הוא כנכרי לכל דבריו. הרמב"ם. ועיין מ"ש בסוף מתני' דלעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:3)
-
-
-**ולעולם שוחטין**. כתב הר"ב. בין בראש הגג ולא חיישינן שמא יאמרו לצבא השמים עלה לשחוט דשחיטתו פסולה. כדתנן פ"ב מ"ח. ומ"ש וכן בראש הספינה דמוכחת מלתא כו'. לשון רש"י בין בראש הספינה. ואע"ג דתנן לקמן [בפ"ב במשנה ט'] אין שוחטין לתוך ימים בראש הספינה שרי דמוכחא מלתא כו':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:4)
-
-
-**ובכל שוחטין כו'**. כתב הר"ב בין בזכוכית כו'. ואתי למעבד חלדה. פירוש חלדה במ"ד פרק דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:5)
-
-
-**מגירה**. פי' הר"ב ויש לכל פגימה מורשא. פי' בליטה רש"י פרק מי שמתו (ברכות דף כ"ד) [*ומתני' זו ואצ"ל זו קתני והטור בסימן ו' השמיט להמגירה]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:6)
-
-
-**שינים**. פי' הר"ב התחובים בלחי של בהמה. ודוקא כשהן שנים כו'. וכ"כ רש"י ונראה דאילו אחד לא מקרי מחובר במה שהוא בלחי דלחי הוי כבית יד. וכמ"ש הרמב"ם. דלא כטור שכתב עליו בסימן ו' דלא נהירא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:2:7)
-
-
-**והצפורן**. פירש הר"ב המחוברת. וכתב ב"י סימן ו' דמחוברת לגוף הוא. דאילו ליד והיד תלושה מן הגוף לא מקרי מחובר. כמו שן בלחי:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:3:1)
-
-
-**השוחט מתוך הטבעת**. פירש הר"ב. בטבעת הגדולה שהיא עליונה לכולן קאמר. והא דקרי לה טבעת סתמא. משום דאין בכל הקנה טבעת גמורה אלא היא. שאינן שלמות. אלא רצועת בשר מהלכת לארכו של קנה ומחברת ראשי הטבעות. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:3:2)
-
-
-**מלא החוט**. כתב הר"ב. כלומר כל דהו. והיינו דבסמוך פירש מלא חוט השערה. ומה שחסר בזה גילה בזה. ולשונו לשון רש"י הוא:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:4:1)
-
-
-**השוחט מן הצדדים שחיטתו כשרה**. פירש הר"ב ואפילו לכתחילה ואיידי וכו'. וכן פירש"י. וכתב הר"ן ולא ידעתי מי הזקיקו לכך. דודאי משמע דמצות שחיטה לכתחלה באמצע צואר היא. דמן הצדדין איכא למיחש שמא תשבר מפרקת קודם שחיטת הסימנין. ותו כיון דשחיטה בסימנין היא כי שחיט מן הצדדין וחותך מן המפרקת איכא צער ב"ח. לפיכך נראין הדברים דדיעבד הוא דשחיטתו כשרה. אבל לכתחלה מצוה לשחוט מן אמצע הצואר. וכתב [צ"ל וכ"כ] הרמב"ם ז"ל בפ"א מהלכות שחיטה. וצריך השוחט שישחט באמצע הצואר. ואם שחט מן הצדדין שחיטתו כשרה. עכ"ל הר"ן. ומסיים הכ"מ ואף ע"ג דתנן השוחט מן הצואר שחיטתו כשרה. התם על כרחך אית לן למימר דאגב דקתני המולק דיעבד קתני נמי השוחט. ע"כ. והא דעיקר שחיטה מן הצואר. ע' בפי' הר"ב רפ"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:4:2)
-
-
-**המולק מן העורף**. כתב הר"ב לאו עורף ממש. דהיינו כו'. כל דלהדי פרצוף כדכתיב (ירמיה ב') כי פנו אלי עורף ולא פנים. גמרא. ומ"ש הר"ב דזו היא מצות מליקתו. עי' עוד במשנה ד' פ"ו דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:4:3)
-
-
-**[*נמצא כשר בשחיטה פסול במליקה**. מפרשינן בסוגיא דאתא למעוטי מחזיר סימנים לאחורי העורף דפסול במליקה. וכתב רש"י ואיידי דתנא כשר בשחיטה כו'. תני נמי כשר במליקה כו'. ואוקמתא אחריתי דלא כמסקנא. וכמ"ש ג"כ הרמב"ם בסוף פ"ו מהמ"ק]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:5:1)
-
-
-**בתורין**. לשון משנה רש"י:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:1)
-
-
-**כשר בפרה פסול בעגלה כו'**. פירש הר"ב פרה בשחיטה ועגלה בעריפה. דכתיב הערופה משמע זו ערופה ואין אחרת ערופה. וכתיב וערפו הערופה שנה עליה הכתוב לעכב. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:2)
-
-
-**כשר בכהנים פסול בלוים כו'**. פי' הר"ב כהנים במומין ולוים בשנים. דת"ר זאת אשר ללוים (במדבר ה') זאת ללוים. ואין אחרת ללוים. יכול יהו הכהנים פסולים בשנים כו' ת"ל אשר ללוים. ולא אשר לכהנים. ומ"ש הר"ב דבשילה ובית עולמים אינם פסולים הלוים אלא בקול. שיתקלקל קולו מרוב הזקנה. ויראה לי שאינו נפסל. אלא לומר שירה. אבל יהיה מן השוערים. הרמב"ם פ"ג מהלכות כלי המקדש. ובגמ' אמר רב יוסי מאי קרא. ויהי כאחד למחצצרים ולמשוררים להשמיע קול אחד (ד"ה ב' ה') פירש"י ויהי כאחד אפילו זקנים במשמע. קול אחד שצריכים לבסם את קולם שיהא נראה קול אחד. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:3)
-
-
-**טהור בכלי חרס טמא בכל הכלים כו'**. לפי שנאמר בכלי חרס תוכו תוכו של זה ולא תוכו של אחר. ונאמר (במדבר י״ט:ט״ו) וכל כלי פתוח אשר אין צמיד פתיל עליו איזהו כלי שטומאה קודמת לפתחו [שהטומאה משכים וממהר לבא דרך פתחו] זה כלי חרס וכי אין צמיד פתיל עליו. הוא דטמא. הא יש צמיד פתיל עליו טהור. אלמא לא נטמא מגבו. ומדכתיב ביה טמא הוא האי הוא דכי אין צמיד כו' טמא. הא יש כו' טהור. הא כל הכלים בין שיש כו' בין שאין כו' טמאין. גמ'. ועי' רפ"ב דכלים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:6:4)
-
-
-**טהור בכלי עץ**. פירש הר"ב פשוטי כלי עץ טהורים. מדאורייתא. הרמב"ם. ועי' בפי' הר"ב רפ"ב דכלים. [*ומ"ש הר"ב דאתקש לשק כו'. וכ"כ שם בריש פ"ב דכלים. והכי איתא בכמה דוכתי וכתבו התוספות בפ' ר"ע דף פ"ד. דלא נקט מה בגד מיטלטל מלא וריקן (וכן נמי מוכל מעשה עזים) אע"ג דבגד (ומעשה עזים) כתיב גבי שק (ויקרא י״א:ל״ב) [או ביד או עור או שק] דלא שייך למילף הכי. אלא משק. כדכתיב (בראשית מ״ב:ל״ה) ויהי הם מריקים שקיהם. ועי' בפירוש הר"ב משנה ד' פכ"ד דכלים. ומ"ש שם בס"ד ועוד שם בסוף הפרק]. ומ"ש הר"ב גולמי כלי מתכות כו'. עי' בפי' הר"ב במשנה ג' פ"י דכלים ומ"ש שם:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:1)
-
-
-**התמד**. כתב הר"ב מים שנותנים על החרצנים כו'. ובזמן שנתן ג' חלקים מים והוציא ד' לכ"ע יין מעליא הוא. כלומר דבפרק בתרא דמעשרות משנה ו' תנן המתמד ונתן מים [במדה ומצא] כדי מדתו פטור ורבי יהודה מחייב [מצא] יותר על כדי מדתו מוציא עליו כו'. ומפרש לה הר"ב התם. והוא דרמא תלתא ואשכח ד'. ושם פסק דאין הלכה כרבי יהודה ולפי זה אי מתניתין דהכא כרבנן צריך לומר דפלוגתייהו התם בלא החמיץ וכאוקימתא דרבי אלעזר הכא בגמרא. אבל בפ"ק [משנה ג'] דמעשר שני דתנן נמי כי הכא. ופי' הר"ב משהחמיץ לקח כו'. והוא דרמא תלתא ואשכח ארבע היינו כאוקימתא דרבה בר אבוה דמוקי פלוגתייהו בשהחמיץ ופטרי רבנן אלא א"כ דרמא תלתא ואשכח ד'. וא"ת הא אמר רבה בר אבוה ומתניתין רבי יהודה וכלומר דמיירי דלא אשכח ד'. והא מצי מוקים לה כרבנן וברמא תלתא ואשכח ד'. כדכתב שם הר"ב. ומש"ה כתבו התוס' דס"ל לרבה בר אבוה דבהכי לכ"ע חייב. אפילו בלא החמיץ. נ"ל שהר"ב [שם] סובר דכיון דמוקמינן לפלוגתייהו בהחמיץ מסתמא סיפא דיתר בכדי מדתו נמי דוקא בהחמיץ אלא שרבה בר אבוה רוצה לאוקמא מתניתין בתמד סתמא דלא משכח רביעית יתר על כדי מדתו דהא סתמא קתני. ואה"נ שאם נרצה לדחוק ולמוקים מתניתין ברמא תלתא ואשכח ד' דאתיא כרבנן. והרמב"ם פ"ז מהלכות מעשר שני. כתב כשיטת הר"ב דהכא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:2)
-
-
-**אינו נקח בכסף מעשר**. כתב הר"ב דיין הוזכר כו' מה הפרט מפורש פרי מפרי כו' ועמ"ש בפ"ק דמעשר שני משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:3)
-
-
-**ופוסל את המקוה**. כתב הר"ב ויין אינו פוסל אלא בשינוי מראה. עי' פרק ז' דמקואות [במשנה ד']:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:4)
-
-
-**האחין השותפין כו'**. ובספ"ק דשקלים גירסת הספר והשותפים ושם פירשתי בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:5)
-
-
-**בקלבון**. פי' הר"ב ב' קלבונות וכפרש"י. ועוד פירשו כן בפרק בתרא דבכורות. ותימה דלא נקטי כת"ק דר"מ פ"ק דשקלים משנה ו'. דלא מחייבי אלא בקלבון אחד. וכמה הוא הקלבון פליגי נמי התם בסוף הפרק. ומ"ש הר"ב קלבון הוא לשון הכרע. עי' מ"ש שם משנה ו':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:6)
-
-
-**כל מקום שיש מכר אין קנס כו'**. שנויה כבר במתני' ח' פ"ג דכתובות. ושם מפורש בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:7)
-
-
-**כל מקום שיש מיאון כו'**. עי' רפי"ג דיבמות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 1:7:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/1:7:8)
-
-
-**כל מקום שיש תקיעה כו'**. כתב הר"ב בע"ש ויו"ט תוקעים ג' תקיעות להבטיל את העם ממלאכה כו'. כדתנן בפרק בתרא דסוכה משנה ה'. ושם מפורש:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:1)
-
-
-**השוחט אחד בעוף**. כתב הר"ב משום דלכתחלה מיבעי ליה לשחוט שני סימנין. אפילו בעוף וכו' דלכתחלה אצרכוהו רבנן תרווייהו משום הרחקה לעבירה דלמא לא אתי למיעבד רובא דחד. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:2)
-
-
-**אחד בעוף**. כתב הר"ב דכתיב זאת תורת הבהמה כו'. שכבר הוקש לדגים דלאו בני שחיטה כלל נינהו כדמסקינן בגמ' משום דכתיב' אסיפה דידהו במקום שחיטה דאחריני. כדכתיב (במדבר י״א:כ״ב) הצאן ובקר ישחט להם ומצא להם אם את כל דגי הים יאסף להם. ומדשני קרא בדיבוריה וכתב בהו אסיפה ש"מ דוקא הוא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:3)
-
-
-**ורובו של אחד כמוהו**. רובו של כל אחד ואחד. רש"י. וכתב הר"ב ושחיטה מן הצואר כו'. שהייה דרסה כו'. מפורשים לקמן. והגרמה פרק דלעיל משנה ג'. ומ"ש הר"ב דתניא וזבחת כאשר צויתיך (דברים י״ב:כ״א) מלמד שנצטוה משה בעל פה כו' פירש"י לאו מקרא יליף. אלא כלומר על הלכות שחיטה נצטוה. והתוספות כתבו די"מ בגימטריא דכאשר. אל"ף אחד בעוף. שי"ן שנים בבהמה. רי"ש רובו של אחד כמוהו. ר"ת דכאשר למפרע. ע"כ. ולאו דאיצטריך הך ברייתא לרובו ככולו. דלדרשה דזאת תורת הבהמה והעוף נמי רובו ככולו. כמ"ש הר"ן בריש מתניתין. דמדאורייתא בכל מקום רובו ככולו אלא זו רבי שנאה וההיא דלעיל בר קפרא שנאה. והר"ב מייתי להך דרבי נמי. משום הלכות שחיטה. וגם הרי"ף כתב לשתיהן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:1:4)
-
-
-**חצי אחד בעוף**. ה"ה חצי כל אחד ואגב רוב אחד נקט חצי אחד. ומרישא נמי שמיע ליה דדוקא רוב בעינן. ולא נקטיה אלא [אגב] דבעי למתני אחד וחצי בבהמה. אע"ג דהוו טפי מרוב השנים בין הכל. שחיטה פסולה. תוס':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:2:1)
-
-
-**השוחט שני ראשין כו'**. דיעבד אין לכתחלה לא. בקדשים מיירי דתני רב יוסף תזבח שלא יהו שנים שוחטין זבח אחד. תזבחהו. שלא יהא אחד שוחט שני זבחים. גמ' דף כ"ט. והשתא סיפא שנים אוחזין כו' דלכתחלה. דוקא בחולין וכמ"ש ברפ"ב דקדושין:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:1)
-
-
-**שנאמר וזבחת ואכלת כו'**. ותרתי שמעינן מינה לתוספתא שכתבתי בר"פ קמא בדבור שחיטת נכרי:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:2)
-
-
-**נפלה סכין והגביהה נפלו כליו והגביהן כו'**. נקט כמה גווני. אע"ג דלא איצטריך. כ"כ הר"ש בפרק ה' דכלים משנה ד':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:3)
-
-
-**ובא חבירו ושחט**. ה"ה כשחזר הוא עצמו ושחט. אלא אורחא דמלתא נקט דכשהוא מתיגע בא חבירו ושוחט. כ"מ פ"ג מה"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:3:4)
-
-
-**אם שהה כדי שחיטה**. מ"ש הר"ב להרמב"ם ובעי נמי כדי שיגביהנה וירביצנה. כלומר בגסה לגסה. ובדקה לדקה. וכן לעוף:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:4:1)
-
-
-**ופסק את הגרגרת**. כתב הר"ב היינו עיקור וכן פירש"י. ואעיקור מפרשי' בפ"ק דף ט'. נמי כן. דהיינו הך דהכא. ושם פי' התוס' דצ"ל דמיירי ששחט בסכין פגומה. או במגל. ופסולה הוא משום דאין שוחטין. אלא חונקין. כדתנן בפרק קמא חוץ מן המגל כו'. וכתבו עוד דבה"ג מפרש עקור היינו כדתנן פ"ה מ"ג דאילו הך דהכא לאו שחיטה כלל. וע"ז הפירוש דבהלכות גדולות בענין עיקור. תמצא שני פירושים בריש פ"ה דכריתות. ע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:4:2)
-
-
-**או ששחט אחד מהן**. לר"ע איצטריך:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:4:3)
-
-
-**כל שנפסלה בשחיטתה**. כלומר במקום הראוי לשחיטה גמ' ועמ"ש רפ"ג ומ"ש ברפ"ה דמסכת כריתות]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:5:1)
-
-
-**ולא יצא מהן דם כשרים**. ואין אומרים שמא מתים היו. רמב"ם פ"ד מהמ"א:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:5:2)
-
-
-**ונאכלים בידים מסואבות**. כתב הר"ב ובחולין שנעשו על טהרת הקדש מיירי. גמ'. דבקדשים לא דהא תנן חיה ובספ"ב דחגיגה. וכן במתני' ו' פרק בתרא דנדה. כתב הר"ב. דמשנה אחרונה אמרה שאין חולין נתפסין בטהרת הקדש ועיין עוד ספ"ב דטהרות. ובגמרא ולוקמה בחולין שנעשו על טהרת תרומה וכדתנן משנה ב' פ"ב דטהרות. ומשני בשר בפירי לא מיחלף פי' רש"י תרומה אינה אלא בפירות ואינו נחלף בבשר לפיכך אין דרך הכהנים להתפיס לבשר חולין שלהן טהרת תרומה. ע"כ. בשר בבשר מיחלף הלכך חיה אע"ג דליתא בקדשים רגילים אוכלי קודש לאכול בשר חולין אפי' של חיה בטהרה. [*ומ"ש הר"ב דאילו בחולין גרידא כו'. היינו בדבר שאינו מין לחם וכדכתבתי בפ"ב דחגיגה משנה ה'. בד"ה לחולין וכו'. ועיין בריש מס' ידים]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:5:3)
-
-
-**לפי שלא הוכשרו בדם**. ולצלי איירי דלא בעי הדחה א"נ לקדירה והודחו במי פירות. תוס':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:6:1)
-
-
-**השוחט את המסוכנת**. שלא אסרה התורה אלא כעין טריפת חית היער שהרי עשה בה מכה הממיתה אותה. רמב"ם פ"ד מהמ"א. ובגמ' איכא דמייתי לה מדאשכחן ביחזקאל [ד'] דאמר ונבלה וטרפה לא אכלתי. אי אמרת בשלמא מסוכנת שריא היינו רבותיה דיחזקאל. וה"ק שלא אכלתי בשר כוס כוס פירוש שחוט שחוט שלא תמות. אלא אי אמרת אסירא מאי רבותיה דיחזקאל. ואפי' לכתחלה שרי. ונקט לשון דיעבד משום דבעי למיתני עד שתפרכס:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:6:2)
-
-
-**זינקה**. זינוק קילוח רש"י וז"ל הרמב"ם וזינוק גזור מן יזנק מן הבשן (דברים ל״ג:כ״ב):
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:6:3)
-
-
-**השוחט בלילה**. כתב הר"ב בהמה מסוכנת שצריכה פרכוס. וכן לשון רש"י ונקט לישנא דת"ק אף על גב דכמדת ר"א קיימינן דדיה אם זינקה. ובגמרא כתב רש"י וכמדת ר"א דאמר זינוק הוי פרכוס:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:1)
-
-
-**השוחט לנכרי שחיטתו כשרה**. מפרשים בגמרא משום דס"ל דאין סתם מחשבת נכרי לע"ז ובהא הוא דפליג אדר"א. אבל תרווייהו ס"ל דבעלים מפגלין וכר"א בר"י שכתבתי בספ"ד דזבחים. וכתב הר"ן דהא דקתני השוחט ה"ה אפילו לכתחלה אלא דלא מצי למיתני שוחטין לנכרי. דאי הכי הוי משמע דלמשרי למשחט הוא דאתא דלית בה משום לפני עור לא תתן מכשול אבל לא שתהא שחיטתו כשרה. הלכך הוצרך לשנות שחיטתו כשרה. אבל אין ה"נ דאפילו לכתחלה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:2)
-
-
-**ורבי אליעזר פוסל וכו' שסתם מחשבת נכרי לע"ז**. ואסורה בהנאה כתקרובת ע"ז. ואע"ג דבמתניתין דלקמן דתנן נמי פסולה. ומפרשינן. דאינה אסורה בהנאה. י"ל דלקמן ה"ל למיתני הרי אלו זבחי מתים. אבל הכא איידי דאמרי רבנן כשרה. אר"א פסולה. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:3)
-
-
-**מחצר כבד שלה**. לאו דוקא נקט יותרת הכבד משום דעולה לגבוה. והויא כחלב ודם. אלא אפילו כזית של בשר נמי. כדאמרינן בגמ' וכו'. ואורחא דמלתא הוא דנקט. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:4)
-
-
-**ומה במקום שהמחשבה פוסלת**. כתב הר"ב. דהיינו במוקדשים. כדכתיב המקריב אותו לא יחשב קרי ביה לא יחשוב כו'. וכן לשון רש"י והכי דרשינן לה בפ"ב דזבחים דף כ"ט ולחייבו מלקות וכר"י דמחייב על לאו שאין בו מעשה והתם בזבחים פ"ב מ"ג נקט הר"ב דרשא אחרת דהתם דדריש ולא יחשב דמיותר הוא כמ"ש שם בס"ד ולא להזהיר ללקות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:7:5)
-
-
-**שהמחשבה פוסלת**. לשון הר"ב בד' עבודות שחיטה וקבלת הדם זריקה והולכה. וכן לשון רש"י בגמ' [דף ל"ט] ובדין הוא דלקדמו להולכה דהא קדמה לה לזריקה אלא משום דיש מחלוקת בה [ר"ש ורבנן] במ"ד פ"ק דזבחים. להכי אחרוהו וכתבוהו. כך נ"ל כדי שלא להגיה:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:8:1)
-
-
-**השוחט לשם הרים כו' פסולה**. כתב הר"ב ותקרובת ע"ז לא הוי וכו'. דכתיב אלהיהם על ההרים כו' וכן לשון רש"י. ודרשא פשוטה נקטי אע"ג דר"י הגלילי אמרה. ות"ק נסיב דרשא אחריתי במשנה ה' פ"ג דע"ז:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:8:2)
-
-
-**שנים אוחזים בסכין כו' שחיטתו פסולה**. והא דמסיק הר"ב במשנה ו' פ"ז דכלאים. דאין אדם אוסר דבר שאינו שלו. הא איכא הכא בגמ' תרי אוקימתות. חדא דהכא ביש לו בה שותפות. וכ"פ הרמב"ם. וחדא בישראל מומר א"נ שהתרו בו וקבל התראה. וכ"פ הרא"ש. ועיין לקמן מ"י וכה"ג בעינן למימר נמי בהמנסך דמתני' ד' פ"ה דגטין:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:9:1)
-
-
-**אין שוחטין לתוך ימים**. פי' הר"ב שלא יאמרו לשר של ים הוא שוחט מש"ה ל"ש צלולין ל"ש עכורין. כ"מ פ"ב מה"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:9:2)
-
-
-**[*אבל שוחט הוא לתוך עוגא של מים**. כתב הר"ב. ודוקא עכורין. אבל צלולין לא שמא יאמרו לפרצוף פניו וכו'. וכן פרש"י על הא דאמרינן בסוגיא שמא יאמרו לבבואה קא שחיט. והרמב"ם פי' כדי שלא יאמרו לאותה צורה הוא עובד. כלומר לכח השולט בצורות. כמ"ש קצת [כת] המשנים והם שמאמירם שיש שם שתי רשויות. והנותן החומר אינו נותן הצורה. ע"כ]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:9:3)
-
-
-**אבל עושה גומא בתוך ביתו**. כתב הר"ב. דה"ק הרוצה לנקר חצרו כו'. ואע"ג [דפסק הר"ב במשנה ד' פכ"ב דשבת] דכל מקום שאסרו חכמים מפני מראית העין אפילו בחדרי חדרים אסור. היינו כמו שוטחו בחמה אבל לא כנגד העם שאם היו רואין אותו עושה כן בצינעא היה שם חשד כמו בשוק אבל כאן הרואה שעושה בביתו אומר לנקר חצרו הוא עושה. תוס':
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:1)
-
-
-**לשם זבחים**. פי' שלמים עמ"ש בריש זבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:2)
-
-
-**לשם אשם תלוי**. כתב הר"ב ומתני' ר"א היא. דמשנה ג' פ"ו דכריתות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:3)
-
-
-**לשם פסח**. כתב הר"ב אמרי קא שחיט שלמים. דקא שחיט פסח בשאר ימות השנה וקי"ל דשלמים הוא [ואמרי קשחיט שלמים בחוץ]. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:4)
-
-
-**לשם תודה**. דבא בנדר ונדבה כמ"ש הרמב"ם בפרק ט' מהל' הקרבנות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:5)
-
-
-**[*ורבי שמעון מכשיר**. פירש הר"ב דלא חייש למראית העין. וכפרש"י. והתוס' פי' בשם ריב"א דר"ש לטעמיה דבפרק י"ב דמנחות משנה ג' ובפ' י"ג משנה י']:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:6)
-
-
-**שנים אוחזין כו' שחיטתו פסולה**. הקשה ב"י בסי' ה' להרא"ש שכתבתי במשנה ח'. דאפי' יש לו בה שותפות אינו אוסר. ואמאי פסיל לה הכא. ותירץ דס"ל דלא אמרו דאין אדם אוסר כו' אלא בדבר שאיסורו מן הדין משום דמסתמא לצעוריה קא מכוין אבל בשוחט לשם אחד מכל אלו. שאין איסורו מן הדין אלא מפני מראית עין כי לא הוה דידיה מאי הוי. הא מאן דחזי סבר דידיה הוא ואתא למישרי קדשים בחוץ הלכך אפילו אין לה בה שותפות אסורה. והרמב"ם מצריך בכאן ג"כ. שיהא לו בה שותפות. דסבר שכל ששוחט בהמה שאינו שלו לשם דבר פסול קלא אית ליה. עכ"ד. ומ"מ יש לתמוה עליו דתירוץ זה כתבו לדעת בעל הטורים. והוא פי' שם בריש הסימן. דלא ס"ל טעמא משום מראית העין. אלא דחיישינן שמא הקדישו. וה"ל שוחט קדשים בחוץ. [*ונ"ל דהטור טעמא רווחא נקט שמא הקדישו כו' אבל מ"מ מידי מראית עין לא נפיק]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:7)
-
-
-**לשם חטאת**. כשלא חטא אבל כשחטא וחייב חטאת כי אמר זו לחטאת פסולה. גמרא. ומסיים הטור וכן באשם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:8)
-
-
-**[*לשם אשם ודאי**. פירש הר"ב כגון כו' והוא לשון רש"י ותמיהה לי שהשמיטו אשם מצורע אבל אשם נזיר אייתי בזה הכלל כדלקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:9)
-
-
-**לשם תמורה**. כשאין לו זבח בביתו אבל יש לו ואמר לשם תמורת זבחי פסולה גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:10)
-
-
-**[*אסור**. וכפי שיטת לישנא דמשנתינו הל"ל פסול. אלא דחדא מלתא הוא פוסלין ומכשירין ואוסרין ומתירין כדאמר בגמרא בפ"ק דף י"ח]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 2:10:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/2:10:11)
-
-
-**ושאינו נידר ונידב**. כתב הר"ב לאתויי עולת יולדת כו' קמ"ל דאימר שמא הפילה כו'. ונמצא קרבן זה חובה כו'. וכן הוא בפי' הרמב"ם. ודבריו תמוהין הן. דהא אמרן היכא דשייך חובה. אה"נ דמפסל. וא"כ הכא ממ"נ מפסל ולרש"י שתי גרסאות בגמרא גירסא אחת מוקי למתניתין באין לו אשה. הא יש לו אשה פסול. דאימר אפולי אפיל. וגירסא אחרת מתני' ביש לו אשה וכשרה משום דאי איתא דילדה קלא אית לה. גם להרמב"ם בחבורו פי' אחר שכך כתב בפ' ב' האשה ששחטה לשם עולת יולדת ואמרה זו לעולתי שחיטתה כשרה שאין עולת יולדת באה בנדר ונדבה והרי אינה יולדת שנתחייבה בעולה. ואין חוששין לה שמא הפילה. שכל המפלת קול יש לה. ע"כ:
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:1)
-
-
-**אלו טרפות**. טרפה האמורה בתורה זו שטרפה אותה חית היער כגון ארי ונמר וכיוצא בהן וכן עוף שטרף אותו עוף הדורס. כגון נץ וכיוצא בו. ואין אתה יכול לומר שטרפה אותה והמיתה אותה שאם מתה הרי היא נבלה דמה לי מתה מחמת עצמה או הכה בסייף והמיתה. או שברה ארי והמיתה. הא אינו מדבר. אלא בשנטרפה. ולא מתה. אם הטרפה שלא מתה אסורה יכול אם בא זאב וגרר הגדי ברגלו או בזנבו או באזנו. ורדף אדם והצילו מפיו יהיה אסור שהרי נטרף ת"ל (שמות כ״ב:ל׳) ובשר בשדה טרפה [וגו'] עד שיעשה אותו בשר הראוי לכלב. הא למדת שהטרפה האמורה בתורה היא שטרפה אותה חית היער ושברה אותה ונטה למות. ועדיין לא מתה. אע"פ שקדם ושחטה קודם שתמות. הרי זו אסורה משום טרפה הואיל וא"א שתחיה ממכה זו הבא עליה. נמצאת למד שהתורה אסרה המתה והיא הנבלה. ואסרה הנוטה למות מחמת מכותיה ואע"פ שעדיין לא מתה והיא הטרפה. וכשם שלא תחלוק במתה בין מתה מחמת עצמה. בין שנפלה ומתה בין שחנקה עד שמתה. בין שדרסה חיה והרגתה. כך לא תחלוק בנוטה למות. בין שטרפתה חיה ושברתה. בין שנפלה מן הגג ונשתברו רוב צלעותיה. בין שנפל' ונתרסקו אבריה. בין שזרק בה חץ ונקב לבה או ריאתה. בין שבא לה חולי מחמת עצמה ונקב לבה או ריאתה. או שבר רוב צלעותיה. וכיוצא בהן. הואיל והיא נוטה למות מ"מ הרי זו טרפה. בין שהיה הגורם בידי בשר ודם בין שהיה בידי שמים. א"כ למה נאמר בתורה טרפה דבר הכתוב בהוה. שאם לא תאמר כן לא תאסר אלא אותה שנטרפה בשדה אבל אם נטרפה בחצר לא תאסר הא למדת שאין הכתוב מדבר אלא בהוה. וענין הכתוב שהנוטה למות מחמת מכותיה וא"א לה לחיות מחמת עכה זו אסורה. הרמב"ם פ"ד מהמ"א:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:2)
-
-
-**נקובת הושט ופסוקת הגרגרת**. מסקינן בגמ' פ"ב דף ל"ב דר"ע שנאה קודם חזרה שחזר והודה לרבי ישבב שם במשנה ד'. ולא זזה ממקומה אע"פ שחזר והודה. וכתב רש"י ואע"פ שזו קודמת אין סדר למשנה. ולא דמי לסתם ואחר כך מחלוקת דיש סדר בחדא מסכת דבמילי אחרינא לא קפדינן אסידרא. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:3)
-
-
-**ופסוקת הגרגרת**. כתב הר"ב ועובי התנוך כו' היא הרצועה העבה המחברת את הטבעות. כמ"ש בפ"ק משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:4)
-
-
-**ניקב הלב לבית חללו**. בשאר נקובי לא איצטריך למתני לבית חללו שהן דקין ופשיטא שאין נקב חשוב בהם כלל אם לא ניקב לבית חלל. אבל לב שהוא עב ס"ד שאם ניקב בעומק שהוא חשוב נקב. וניטל הלב והריאה והדקין לא איצטריך למתני דבכלל נקובים הוא דאע"ג דבטחול אמר בגמ' דניטל כשר וניקב טריפה [וכדפי' הר"ב] בכל הני נקובי דתנן פשיטא דכ"ש ניטל וניקב המרה נמי נראה דכ"ש ניטל דטריפה ומ"מ ניטלה הכבד ולא נשתייר והימנה כלום איצטריך דאפשר להיות דניטל כל הכבד ולא המרה שניטל כל בשר הכבד ונשארה מרה דבוקה בגידי הכבד והסמפונות. והא דתנן גבי ואלו כשרות. ניקב הלב ולא לבית חללו. צ"ל דמהכא לא הוה שמעינן דה"א ה"ה סמוך לבית חללו דסופו לינקב עד בית החלל. והא דקתני ניקב הגרגרת כשרה היינו משום דבעי למתני נסדקה [נפחתה הגלגולת כו' איצטריך סד"א כי קתני רישא ניקב קרום של מוח בלא פחת גולגלת קאמר והה"נ דכי נפחתה גלגולת בלא קרום טרפה קמ"ל. הר"ן במתני' דלקמן] ונשברה השדרה ולא נפסק החוט שלה איצטריך. דאי מהכא ה"א או הא אי הא. אי נמי ה"א דבעי תרתי קא משמע לן דבחוט תלי מלתא. תוס'. והמסס ובית הכוסות. כתב הר"ן לקמן דאיצטריך סד"א מאי לחוץ דקתני רישא נקב מפולש כל שהוא כן. אפי' במקום חבורן טריפה. קמ"ל דכשרה ומאי בחוץ שלא במקום חבורם. ע"כ. אך הר"ב במשנה ז' פרק ב' דכלים כתב דמתניתין דאלו כשרות דאע"ג דלא איצטריך. רגילות המשניות לשנות כך:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:5)
-
-
-**או שחסרה**. בגמרא דף מ"ז פריך. כיון דתנא ניקבה למה לי למתני חסרה. ומפרש דלר"ש איצטריך לאשמועינן דאפי' ר"ש מודה בחסרה דלא בעי שתנקב לבית הסמפונות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:6)
-
-
-**ניקבה המרה**. לשון הר"ב. הכיס שלה. וכ"פ הרמב"ם. וטעמייהו שהמרה שם לליחה שבכיס. כמו שהוא בקיבה פ"ח משנה ה' וה"ל לפרש כן גם כן כאן בקיבה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:7)
-
-
-**ניקבו הדקין**. כתב הר"ב אבל הדרא דכנתא דאנקיב לחבריה. בגמ' דף מ"ח להדי חבריה [*וז"ל רש"י כנתא *)אנטרי"ל בלע"ז חלב טהור. הדרא דכנתא דקים הסובבים אותו סביב כעגולה] דאנקיב לחבריה שניקב באותו צד שבינו לחבירו שלא ניקב חיצון שבכולם. ע"כ. ועיין במשנה ד' ומ"ש שם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:8)
-
-
-**[*רבי יהודה אומר הגדולה כו'**. כתב הר"ב הל' כר"י וכ"כ הפוסקים. משום דבגמרא שקלינן וטרינן אמלתיה. ועוד שאפשר שלא בא אלא לפרש. כמ"ש הר"ב בספ"ו דלקמן. ועיין מ"ש שם בס"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:9)
-
-
-**המסס**. לשון הערוך לפי שמעכלת המאכל נקרא המסס. כמו והיה כמסוס נוסס (ישעיה י' י"ח). ע"כ. ותהיה הה"א שימושית כמו בהכוסות וקריאתה בפתח. וכן הרמב"ם בפ"ו מהלכות שחיטה כתב העוף אין לו כרס ולא מסס:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:10)
-
-
-**המסס ובית הכוסות**. צ"ע דלפי סדרן ה"ל למתני בית הכוסות והמסס:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:11)
-
-
-**שנקבו לחוץ**. כתב הר"ב לאפוקי אם נקבו במקום חבורן דכשר לפי שדופן המסס מגין כו'. ומשמע דאילו ניקבו מחללו של זה לחללו של זה. אפי' במקום חבורן טרפה. ודברי תימה הן דהא במתני' דלקמן תנן בהדיא דכה"ג כשרה. ואם נאמר דמפרש הכא כדסד"א שכתבתי לעיל בשם הר"ן. גם הוא דוחק וללא צורך היה מפרש כך. ולשון רש"י לאפוקי שנקבו במקום חיבורן בשתי דופנותיהן. והנקב הולך מחללו של זה לחללו של זה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:12
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:12](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:12)
-
-
-**נפלה מן הגג**. כתב הר"ב דחיישינן שמא נתרסקו אבריה. לשון הרמב"ם שריסוק אברים מכלל הטרפות ע"מ שאירע מחמת הנפילה. ע"כ. וכתב רש"י ואין טעם בטרפות שהלכה למשה מסיני הן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:13
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:13](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:13)
-
-
-**ודרוסת הזאב**. כתב הר"ב שמכה כו' ושורפה. וסופה למות. לא דסופה לינקב. דא"כ בכלל נקובה היא. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:14
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:14](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:14)
-
-
-**רבי יהודה אומר דרוסת הזאב**. כתב הר"ב דר"י לפרושי אתא כו'. גמ'. ואע"פ שנשנה בלשון מחלוקת נמצאו הרבה כיוצא בזה וכתבתים בפ"ג דבכורים. ואיכא מ"ד בגמ' דאה"נ דפליג ות"ק סבר אלים זיהריה דזאב למקלייה נמי לגסה: דרוסת הנץ. גבי טרפות עוף הוה שייך למתני אלא משום רבי יהודה תנא ליה הכא. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:15
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:15](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:15)
-
-
-**זה הכלל**. כתב הר"ב לאתויי כו' לקתה. ואיזהו לקוי כל שנתמסמס הבשר עד שאם אחז אדם במקצתו מתמסמס ונופל. טור סי' מ"ד. ומ"ש הר"ב והוא דמטיא לקותא למקום חריץ. לשון הב"י פירש"י [דף נ"ה] למקום חריץ שהגידים מעורים שם והוא אמצעית הכוליא ובדברי הרשב"א בתורת הבית מפורש יותר. שכתב ומקום חריץ היכן. לובן שתחת המתנים שנכנס בתוך הכוליא ע"כ. וע' במשנה דלקמן. ומ"ש הר"ב. נעקרה צלע וכו' עד חצי חוליתה והצלע שכנגדה מחוברת יפה בחצי חוליא [הקיימת]. רש"י דף נ"ב. ומ"ש הר"ב ובשר החופה את רוב הכרס כו'. לפי שאינם מפרשים הכרס החיצונה כו'. אלא מקום שאין בו מילתא. גמ' דף נ' ופירש"י מקום יש בכרס חלק שאין שם אותו צמר [שגוררין] ברותחין מן הכרס. ע"כ. [*ומ"ש הר"ב וכן מייתי תנא בזה הכלל בהמה שנחתכו כו' וכ"כ הרמב"ם. ואע"ג דבהמה כו' מתניתין היא בפ"ד. וגלודה נמי ודאי דהלכה כחכמים. ומיהו בחרותה הוה מצינן למטעי דקתני בידי שמים לרבותא דכל שכן בידי אדם י"ל דהכי מייתי בזה הכלל לומר שכולן כלולין בשאין כמוה חיה אע"ג דלא קתני להו הכא. ומ"מ נראה לי שאין פירושם מוכרח ולא היו צריכין לפרש כן. דבסוגיא דמקשה והא איכא בסגר. [סימן הוא להני ד' בהמה שדרה וכו'] ארבי ישמעאל דתנא י"ח ונחית למנינא [הוא דמקשה ליה] ואלו הי"ח הן הני דבמתני' דהכא ולהכי פריך מבסגר ומשב שמעתתא אבל לתנא דידן מאי דתנא בהדיא תנא מאי דלא תנא הוא דמייתי בזה הכלל. ובהדיא אמרינן בסוגיא דף נ"ד על זה הכלל. לאתויי שב שמעתתא. וכן נראה דאף שדרה נשנה פרק ב' דאהלות לטומאה ומייתי לה בריש פירקין בגמ' ואתמר עלה אמר רב יהודא אמר שמואל וכן לטרפה]. ומ"ש הר"ב וחסרון בשדרה. שאם חסר חוליא כו' חוליא בלא צלע. ומשכחת לה בשלהי כפלי יש חוליות הרבה בלא צלע דאי בדיש בה צלע תיפוק ליה משום נעקרה צלע. גמ' דף נ"ב [*ומ"ש הר"ב והגלודה שנפל העור כו'. עיין בפי' למשנה דלקמן. ומ"ש שם בס"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:16
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:16](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:16)
-
-
-**כל שאין כמוה חיה טריפה**. דכתיב (ויקרא י״א:ב׳) זאת החיה אשר תאכלו חיה אכול [זאת מיעוטא הוא. והכי משמע זאת סתם בהמות שהן חיות אכול] שאינה חיה לא תיכול. גמ' דריש פירקין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:1:17
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:17](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:1:17)
-
-
-**שאין כמוה חיה**. בבהמה ששחטה אנן קיימין להכי לא תנן שאינה חיה. ושוב מצאתי שדקדקו כן התוס' פ"ב דף ל"ב:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:1)
-
-
-**ואלו כשרות בבהמה**. כולהו צריכי כדפרשינן בריש פירקין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:2)
-
-
-**נפחתה הגלגולת ולא ניקב קרום של מוח**. עיין מ"ש במשנה ג' פ"ב דאהלות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:3)
-
-
-**[*שניקבו זה לתוך זה**. עיין מ"ש במשנה דלעיל בד"ה שנקבו לחוץ וכו' בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:4)
-
-
-**ניטל הטחול וכו'**. כתב הר"ב אבל ניקב כו' טרפה שעל ידי הנקב הוא הולך ומוסיף מכאוב והחולי רב בגופה. רש"י. ועיין במשנה ה' פ"ו דבכורות]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:5)
-
-
-**ניטלו הכליות**. כתב הר"ב אבל הכוליא שהקטינה מחמת חולי. כי חזינן שהקרום שלה כווץ. הר"ן. [*ומ"ש הר"ב. כענבה פי' רש"ל כמשמעו ענבה ממש דלא כפי' שבב"י סי' מ"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:6)
-
-
-**וחרותה בידי שמים**. כתב הר"ב והיכי ידעינן כו' מביא כלי חרס לבנים וממלאן כו' ובגמרא [נ"ה ע"ב] הנהו דכרי דצמיק ריאה דידהו כו' בקייטא אייתי משיכלי חורי ומלינהו וכו'. ומשום דהרבה היו. קאמר נמי דמייתי הרבה כלים והר"ב נמשך ג"כ בזה לפרש בלשון רבים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:7)
-
-
-**הגלודה**. פי' הר"ב שהופשט עורה כו' ואם נפשט ממנה רוחב סלע על פני כל השדרה. דאילו על מקצת השדרה וכל העור קיים מתירין. דודאי היכא דניטל כל העור בעינן שנשתייר רוחב סלע על פני השדרה ממש מפני שאין שם עור שיציל זולת זה. אבל ביש עור אחר מצטרף להציל כגון זו שכל שאר עור הגוף קיים. אין הדעת נותנת כשניטל העור מקום חוליא א' או ב' שתטרף. כי אם בכולן ורובן ככולן ב"י סי' נ"ט בשם הרשב"א:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:2:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:2:8)
-
-
-**וחכמים פוסלין**. איכא טובא בפרקין ובפ' דלקמן משנה ו' דתני בל' פסול. והכוונה דטרפה:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:3:1)
-
-
-**ואלו טרפות בעוף**. אע"ג דכל טריפות דבהמות כנגדן בעוף. [כדפי' הר"ב בסוף מתני'] הני איצטריכו ליה למתני. נקובת הושט משום פסוקת הגרגרת וההיא איצטריך דלא תימא הואיל וחיותו של עוף לא נפיש. דהא כשר בסימן אחד אימא גרגרת נמי תטרף במשהו. והכתה חולדה משום דקתני מקום שעושה אותה טרפה דהיינו נקיבת הקרום. דלא תימא תטרף בנשבר העצם בלא נקיבת קרום. ונקבו הדקין. משום דקבעי ליה למתני סיפא גבי אלו כשרות יצאו בני מעיה ולא נקבו. ולא תימא עוף שחיותו מועט תטרף ביציאה לחודה. רש"י. [*והא דכתב בהכתה חולדה דלא תימא דנטרף כו' בלא נקיבת קרום. ה"מ למימר דהיא גופא קמ"ל דבנקיבת קרום העליון נטרפת בכך. דהא בבהמה פי' הר"ב בר"פ דבעליון לחודא כשרה. אלא דאיכא מ"ד דבבהמה מיטרפא בעליון לחוד. ואפשר נמי דרש"י כוותיה ס"ל. וכן יש מהפוסקים שפוסקים כך]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:3:2)
-
-
-**הכתה חולדה**. וכ"ש מי שהוא גדול ממנה. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:3:3)
-
-
-**ניקב הקורקבן**. כתב הר"ב והוא שיהיה הנקב בבשר הקורקבן ובכיס שבתוכו וכו' אבל קורקבן שניקב וכיס שלו קיים כו' כשרה ומיהו דוקא שניקב מעצמו מחמת חולי. דאי מחמת קוץ וכיוצא בו ודאי טרפה היא דהאי קוץ מהיכא אתא אי דרך חוץ הרי ניקבה לחלל וטרפה. דחיישינן שמא ניקבה א' מן האברים הפנימים שנקיבתו במשהו ואי דרך ושט אתא. על כרחין כיון דקרקבן מבחוץ אינקב. כיס שלו נמי שהוא פנימי אינקב אלא דלא מינכר. א"נ קרום עלה בו ואינו קרום שכל הנקובים קרום שעלה בהן מחמת מכה אינו קרום אלא ודאי ע"י חולי קאמר. הר"ן. ומ"ש הר"ב זה שלא כנגד זה. גמ' דף מ"ג ופי' רש"י כגון זה למעלה וזה למטה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:1)
-
-
-**רבי אומר אפילו ניטל**. פירשו בו דלאו ניטל לגמרי קאמר שא"כ המאכל יורד לחלל הגוף ואין לו תקנה אלא דמשום דת"ק נקט ניקב קאמר איהו אפי' ניטל. מיהו בעינן שישתייר בו כדי שיוכל המאכל לעבור מן הוושט אל הקורקבן דרך הזפק. הר"ן. והא דלא תנן ניטל הזפק באלו טרפות. נ"ל משום דבפלוגתא לא קא מיירי ואף ע"ג דבאלו טרפות דבהמות איכא פלוגתא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:2)
-
-
-**יצאו בני מעיה ולא נקבו**. כתב הר"ב לא שנו וכו' אבל הפך בהן טרפה. בכלל נקובי דמתני' היא דטעמא משום דסופו לינקב ולירקב. תוספות. והפוסקים כתבו דין זה דהיפוך בני מעים בבהמה ג"כ. וז"ל ב"י סי' מ"ז. ובהמה ועוף שוין בדין זה. אלא ששלאו התנא בעוף. לפי שמצוי יותר לצאת בני מעיו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:3)
-
-
-**רבי יהודה אומר אם נטלה הנוצה פסולה**. כתב הר"ב ואין הלכה כר' יהודה דאע"ג דרבנן לא פליגי בהדיא בנוצה. כיון דנקטה גבי אלו כשרות. משמע דרבנן מכשרי דאי כולהו מודו בה דפסולה. גבי אלו טרפות הו"ל למתנייה הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:4:4)
-
-
-**פסולה**. [*וכן בסוף משנה א'] וכן בפרק דלקמן משנה ו':
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:5:1)
-
-
-**אחוזת הדם כו'**. השתא תנן לחליים שיארעו בכל הגוף:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:1)
-
-
-**סימני בהמה וחיה נאמרו מן התורה כדכתיב זאת החיה וגו' והיינו מעלת גרה ומפרסת פרסה ושוסעת שסע פרסות**. הר"ן. ואע"ג דחיה כתיב. בהמה בכלל חיה כדדרשינן בפרק דלקמן דף ע"א. אבל בסימנים שנבדלת בהם הבהמה מהחיה ולהכירה אם חלבה מותר וטעון כיסוי לא נתפרשו בתורה ולא בהם דברה המשנה. והם מפורשים בברייתא בגמ':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:2)
-
-
-**הדורס**. כתב הר"ב יש שפירשו שאין ממתין לבעל חי עד שימות. ואף על פי שהתרנגולת אוכלת שקצים ורמשים בעודם חיים. אין זו קרויה דריסה. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:3)
-
-
-**אצבע יתירה**. פי' הר"ב אצבע הגבוהה שאחורי האצבעות וכפירש"י. ומסיים הר"ן. ואע"פ שברוב העופות היא קרי לה יתירה. לפי שאינה בסדר חברותיה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:4)
-
-
-**וקרקבנו נקלף**. לשון הר"ב הכיס שבתוך הקרקבן נקלף מבשר וכו' ור"ל שנקלף ביד כדכתב לקמן. ומיהו מוכח בגמרא שאע"פ שאינו נקלף עד שעמד בשמש ונתרפה בהכי סגי אבל אי לא מקליף בידא אלא בסכינא. ספיקא הוי:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:6:5)
-
-
-**רבי אליעזר בר צדוק אומר כו'**. ולא דחהו הר"ב מהלכה. והרמב"ם כתב שדבריו אמת. וכתב המגיד בפרק א' מהמ"א שהוא לפי שסובר דלא פליג ת"ק עליה. ע"כ. ועיין בפ"ג דבכורים כתבתי הרבה שנשנו בל' מחלוקת ואין חולק:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:1)
-
-
-**ובחגבים כל שיש לו כו'**. וסימנין הללו. מהם שנתפרשו בתורה. ומהם שנאמר פירושם מד"ס. ארבע רגלים וקרסולים הרי הן מפורשים (ויקרא י״א:כ״א) ההולך על ארבע אשר לו כרעים ממעל לרגליו לנתר בהן על הארץ. וארבע כנפיו חופות את רובו ילפינן לה בגמ' בכלל ופרט וכלל שהפרטות האמורות בתורה דהיינו ארבה וסלעם ואינך כולן יש בהן ארבע סימנים הללו. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:2)
-
-
-**כל שיש לו כו'**. ותנא אע"פ שאין לו עכשיו ועתיד לגדל לאחר זמן. שנאמר אשר לוא כרעים באל"ף כתיב:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:3)
-
-
-**וכנפיו חופין את רובו**. מסיק בגמ' דבעינן רוב [צ"ל ארכו] עביו ורוב הקיפו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:4)
-
-
-**ושמו חגב**. מפיק ליה מקרא בגמרא בברייתא דבי רבי ישמעאל ועיין במ"ד פ"ח דעדות. [*ומ"ש הר"ב והלכה כר"י דלא אתא אלא לפרושי כמו שהוכיח הרא"ש ז"ל]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:5)
-
-
-**כל שיש לו סנפיר וקשקשת**. כתב הר"ב אפילו אין לו עכשיו כו' אור"י דדריש אין לו עיין עליו. אם יש לו עכשיו או עתיד לגדל אחר זמן. והכי דרשי' בגמ'. ובן אין לו עיין עליו תוס' פ"ב דע"ז דל"ט. ועיין מ"ש בזה ביבמות פ"ב משנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 3:7:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/3:7:6)
-
-
-**[*רבי יהודה אומר שני קשקשין**. ותניא בת"כ רי"א אע"פ שאין ראיה לדבר זכר לדבר ושריון קשקשים (שמואל א י״ז:ה׳) ע"כ. והר"ן שכתב שלמד מתיבת קשקשת שהיא כפולה. אשתמיטתיה הך ברייתא. ואין נ"ל מה שראיתי בספר קרבן אהרן שעקר למודו כמ"ש הר"ן. שהרי המלה בהכרח מהלשון שתהיה כפולה שהנפרד יהיה קש או קשת. דאין עניינה לענין כיסוי דג רק לתבן או לכלי מלחמה ולפיכך בהכרח שדינו להיות כפול. ועוד מה לו לרבי יהודה לילך לספרי הנבואה אם היה לו לימוד מהתיבה עצמה שבתורה. אלא שמהתיבה עצמה אין לימוד ולכן הביא ראיתו מספר הנבואה]:
-
-
-
-## Chapter 4
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:1)
-
-
-**בהמה המקשה לילד והוציא כו'**. אורחא דמלתא נקט שע"י לידת קישוי רגיל להוציא כו' וכתב הרמב"ם במתני' דלקמן ונקרא קישוי לפי שהוא [חולי] קשה ומכאוביו חזקים. [*ותיבת המקשה הוא בינוני מההפעיל והמ"ם פתוחה והשי"ן קמוצה. שהתיבה לנקיבה. ופירושו שהקשית הלידה על עצמה]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:2)
-
-
-**מותר באכילה**. כתב הר"ב דאם הוציא ידו ולא החזירה צריך להניח כו'. מפני שהוא עומד על שפת הרחם. ולא קרינן ביה בהמה בבהמה דלאו בתוכה הוא. רש"י. ומ"ש הר"ב אבל החזירה. א"צ לחתוך לצד פנים דקרינן ביה בהמה בבהמה תאכלו דכתיב (דברים י״ד:ו׳) וכל בהמה מפרסת וגו' בבהמה תאכלו ופירש"י שדי בהמה דרישא אבהמה דסיפא ודריש הכי בהמה הנמצאת בבהמה תאכלו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:3)
-
-
-**[*מן הטחול ומן הכליות אסור באכילה**. וטעמא מסקינן בסוגיא דכתיב אותה תאכלו. אותה כשהיא שלימה ולא חסירה. ופירש"י כשהיא שלימה אכול כל הנמצא בתוכה אבל כשהיא חסירה שהנמצא בתוכה מגופה הוא שנחסר ממנה. לא תאכל הנמצא. ע"כ. ומ"ש הר"ב ולהכי נקט טחול וכליות. משום דמידי דלא מיטרפא בהו הוא. וכ"כ רש"י ותמיהני דבמשנה ב' פרק דלעיל כתב הר"ב דניקב הטחול טריפה ומי גרע נחתך מניקב. והכי איתא התם [דף נ"ה ע"א] דניקב טריפה ומותיב עלה ממתני' דהכא דקתני אסור באכילה הא בהמה גופא שריא. ומשני ה"ה דאפי' בהמה נמי אסורה איידי דתנא רישא מותר באכילה [בחתיכה עצמה לאשמועינן דלאו אבר מן החי הוא] תנא אסורה דסיפא נמי בחתיכה. הא קמן דליתא להא דכתבו הר"ב ורש"י אלא נ"ל שכן הדרך לחתוך מטחול וכליות. ואורחא דמלתא נקטה מתני']:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:1:4)
-
-
-**זה הכלל כו'**. לאתויי קלוט במעי פרה לר"ש דאע"ג דאמר ר"ש קלוט במעי פרה אסור. ה"מ היכא דיצא לאויר העולם. אבל במעי אמו שרי. גמ':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:2:1)
-
-
-**הרי זה יקבר**. שאסור בהנאה כיון שגם לישראל אסור ולהכי לא דמי להא דתנן במשנה ב' פ"ה דבכורות דב"ה מתירין למנות עכו"ם על הבכור. וכבר כתבתי זה במשנה ד' פי"ב דזבחים ע"ש:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:1)
-
-
-**והושיט הרועה את ידו כו' טהור**. [*ופי' הר"ב בבהמה טהורה טהור מק"ו] ובסוף מקואות תנן דטומאה בלועה אינה מטמאה. ולכך כתב רש"י וז"ל ואפילו לר"ע דאמר טומאה בלועה כגון עובר במעי אשה טמא ע"כ ועיין מ"ש במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:2)
-
-
-**ר"י הגלילי אומר כו' ובטהורה טהור**. פי' הר"ב מק"ו. וכן פירש"י וי"ל [*דלר"י נמי מצינן למימר דסבר דר"ע. ועי"ל] דאיצטריך לק"ו דלא תדרוש הקישא ולטמא בטהור אבל הרמב"ם לא כתב ק"ו בדר"י הגלילי. והכי מסתבר. דהא הקישא לית ליה כלל:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:3)
-
-
-**[*החיה טמאה**. פי' הר"ב מדרבנן גזירה כו'. ראשו חוץ לפרוזדור. הארכתי בזה בס"ד במשנה ד' וה' דפרק ז' דמסכת אהלות]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:3:4)
-
-
-**והאשה טהורה עד שיצא הולד**. עיין מ"ש בזה במשנה ד' [*וה'] פ"ז דאהלות.
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:1)
-
-
-**הבשר טהור**. פירש הר"ב בשר העובר טהור שאין בהמה מקבלת טומאה מחיים. וכן פירש"י. ולשון התוס' הבשר טהור דעובר שבפנים אפי' מת חשיב כחי דהא קא מהני ליה שחיטת אמו להתירו אף באכילה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:2)
-
-
-**[*הבשר מגע נבלה**. עיין בפ' כ"ז דכלים [מ"י] במ"ש הר"ב שם בדרבי יוסי. וה"נ דכוותה ולאו משום דרבי מאיר לטעמיה דס"ל טומאת בית הסתרים מטמא. הכי מסקינן בסוגיא דהכא]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:3)
-
-
-**מגע טריפה שחוטה**. [*כתב הר"ב] דמטמאה בקדשים. ואע"ג דמגע טומאת בית הסתרים הוא*):
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:4)
-
-
-**מגע טרפה שחוטה**. בשחיטה עושה ניפול [עיין במשנה ז' פ"ט] פליגי כדאמר בגמרא. וקודם שחיטה לכ"ע אדם שנוגע באבר שבחוץ טהור דאי בחיים מטמא היכי הוה מהני שחיטה לרבנן להפקיע הטומאה לטהרו. ולעיל דקתני הושיט הרועה את ידו ונגע בו טהור. לאו דוקא לפי שהוא בפנים. דאפילו הוציא עובר ידו לחוץ ונגע בו הרועה טהור. אלא להודיעך כחו דר"י הגלילי דאפילו הכי בטמאה טמא. א"נ מודו רבנן בהוציא ידו לחוץ ונגע בו דבטמאה טמא דלענין מה שבפנים הוא דמקשי' טמאה לטהורה ולא לענין מה שבחוץ. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:4:5)
-
-
-**תאמר בטרפה שהיתה לה שעת הכושר**. ומסברא נפקא לן דכיון דאית לן סברא לחלק אמרינן דקרא דמרבה לטמאה שלא תטהרנה שחיטה. לא אתי מינה טריפה וא"צ קרא לטריפה להתירה. אבל בריש מס' טהרות פי' הר"ב דמקרא ילפינן מוכי ימות מן הבהמה. ההוא לתנא דברייתא כדאיתא בגמ' דהכא. דתנא ברא פריך מבן שמונה חי דבשחיטת אמו ניתר. ואין שחיטתו מטהרתו:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:5:1)
-
-
-**מצא בן ט' חי**. עמ"ש במ"ג פרק ה' דנדה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:5:2)
-
-
-**רבי שמעון שזורי אומר כו'**. כתב הר"ב אפי' לאחר שהפריס. עמד על פרסותיו. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:5:3)
-
-
-**[*קרעה ומצא בה בן ט' חי טעון שחיטה**. וראיתי למהרו"ך ז"ל בדרישה לטוי"ד ס' י"ד [צ"ל י"ג] סעיף י"א דהקשה פשיטא. ודוחק לומר דמשום טומאה נקטה שם עכ"ל. ולי נראה דמשנה צריכא היא מדבבהמה תאכלו לא כתיב אצל זביחה. רק בפרשה המפרסת באיזו בהמה טמאה. ואיזו אסורה. הלכך הא דהתורה [נ"ל צ"ל המפרשת איזו בהמה טומאה ואיזו טהורה הלכך ה"א דהתורה] מתרת מה שבבהמה בלא שחיטה. והרי דגים וחגבים אינם טעונים שחיטה הלכך איצטריך למתני קרעה כו'. ואין להקשות הא כבר נשנה ברישא וחכ"א שחיטת אמו מטהרתו. די"ל דמההיא ליכא למשמע דאיכא למימר דלדברי ר"מ קא מהדרי. ותדע דהא הכא בסיפא מסיים לפי שלא נשחטה אמו. ולמאי אצטריך. אלא לומר דאף חכמים דלעיל מצריכים שחיטה. ולאו לדברי ר"מ בלחוד הוא דקא אמרי]:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:1)
-
-
-**בהמה שנחתכו כו'**. נזכר זה הדין בפ' הזה מחמת מ"ש שחיטתו מטהרתו לאותו האבר כמו שנאמר בעובר שחיטת אמו מטהרתו. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:2)
-
-
-**הארכובה**. מן הברכים מתורגם רכובין בפ' כי תבא [*ובמ"ב פ"ז דסנהדרין כתבתי שהוא הפרק האמצעי שבין הרגל והירך. וכן לשני הפירושים שכתב הר"ב נקרא העצם האמצעי ארכובה. ועיין במס' תמיד פ"ד מ"ב. אבל יש לדקדק בפירוש הראשון שכתב מן הארכובה ולמטה היינו מתחלת הארכובה הנמכרת עם הראש ומן הארכובה ולמעלה דהיינו מסוף העצם האמצעי. והרי יש ביניהם עצם קטן המחבר השתי הארכובות ונקרא במדינות האלו טשיא"ך. ובמדינות אשכנז נקראת דעל"י. ולמאן תרמייה לעצם הזה. דמרישא תידוק דתרמייה למעלה. ומסיפא תידוק דתרמייה למטה. וכן הקשה הרא"ש ז"ל וכתב דאזלינן לחומרא. ומסיק עוד דבין רישא ובין סיפא תרווייהו בארכובה הנמכרת עם הראש מיירי והשתא לא קשייין דיוקי אהדדי. דבין מרישא בין מסיפא שמעינן דעצם ההוא דינו כשל מעלה ממנה. ומ"מ אף לפי זה העצם האמצעי נמי שם ארכובה עליה. אלא דלפירוש שיטה זו מתני' לא נקטה לאותו העצם האמצעי. כך נראה מפסקיו של הרא"ש ז"ל. אבל בתשובותיו כלל ך' סי' ט"ז השיב לבנו הר"ר יחיאל ז"ל שאין נקרא רכובה במשנתינו. לא זה שמחובר לפרסות הרגל. ולא האמצעי אלא עצמות קטנות יש (בהן) [בין] עצם התחתון לאמצעי. והוא רכובה התחתונה. ועצמות קטנות שבין האמצעי לשלישי נקראים רכובה העליונה. שכל דבר הנכפף ונברך קרוי ברך וארכובה. כמו ויברך הגמלים (בראשית כ״ד:י״א) וארכובתה דא לדא נקשן (דניאל ה׳:ו׳). וכן נקרא במשנה המבריך הגפן וארכובה שבגפן. ובהדיא שנינו בספ"ק דאהלות כשמונה רמ"ח אברים עשרה שבקורסל [ב'] בשוק ה' בארכובה א' בירך ג' בקטלית. עכ"ד בתשובה הנזכרת. גם בשאלה של בנו הר"ר יחיאל ז"ל מוזכר שהראבי"ה כתב בספרו וז"ל. בין פרק הקטן לאמצעי יש עצם קטן המחברת ונקרא קפץ התחתון ובלשון המשנה בבכורות [פ"ו מי"א] [ערקוב] והיינו ארכובה ובין אמצעי לשלישי בחבורו גם שם יש עצם קטן והיינו ארכובה עליונה. ועליו אמרו חז"ל כנגדו בגמל ניכר ובולט. ע"כ. ועיין בספ"ק דאהלות. ומ"ש בשם הראבי"ה דמשמע מינה דערקוב שבבכורות הוא התחתון. והר"ב מפרש שם [ספ"ו מי"א] העליון. וכדבריו יש שם בסוגיא [דף מ"א]. ולכן צ"ל שאין הראבי"ה מביא ראייה. אלא על השם של ערקוב. ולא על מקומו איו]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:3)
-
-
-**פסולה**. וכן בפ' דלעיל מ"א וד':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:4)
-
-
-**וכן שניטל צומת הגידין**. כתב הר"ב בשיטת הרי"ף והרמב"ם כלומר ובעצם האמצעי יש מקום וכו' ואל תתמה וכו' שהרי חותכה וכו'. ולא נאסרה כו' אלא מפני שנחתכו הגידין. וכתב הכ"מ בפ"ה מה"ש נראה שזו טענה אחרת. לומר דאין טרפות אלו ממין א' עד שיקשה לך היאך אפשר שאם תחתך למעלה מותרת. ואם תחתך למטה אסורה שזו לא נאסרה מפני שהיא חתוכת רגל ממקום זה. אלא מפני שנחתכו הגידים עכ"ל. אבל מלשון הרמב"ם בפי' המשנה נראה שהכל טענה אחת. שכ' ואל תתמה כו' לפי שחתיכת היתרים אינה חתיכת העצל שזו ממיתה וזו אינה ממיתה. והוא מה שאמר אין אומרים בטריפות זו דומה לזו שהרי חותכה מכאן וכו'. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:6:5)
-
-
-**נשבר העצם אם רוב הבשר קיים**. פי' הר"ב. רוב עביו ורוב הקפו של שבר דזמנין דמשכחת לה כו' שאין העצם עגול. אלא רחב מצד אחד והולך ומיצר בצד אחר [*וכשהוא הולך ומיצר הרבה] רוב הקיפו הוי טפי מרוב עביו ואז בעינן רוב הקיפו. וכשהוא מיצר מעט אז רוב עביו טפי מרוב הקיפו. הרא"ש. [*וכאשר הגהתי כן הוא הלשון בב"י ובספר רבינו ירוחם נט"ו אות י'. ושם מסיים ולפי זה עוביו נקרא גובה העצם. והקיפו חוט המקיפו. ע"כ. ובספרי ספר מעדני מלך הארכתי יותר בס"ד ע"ש:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:7:1)
-
-
-**סימן ולד כו'**. לשון הר"ב ה"ג סימן ולד באשה וסימן ולד בבהמה. וכ"כ רש"י וכלומר לאפוקי דגרסי כך סימן ולד בבהמה דקשיא להו דמאי פשיטותא באשה יותר מבבהמה. דברפ"ג דבכורות תנן ובגסה שליא ובאשה שפיר ושליא. ומיהו התוס' שם מישבים אותה גירסא דמשום דשפיר אינו סימן ולד בבהמה כמו באשה. נקט כי האי לישנא. דמ"מ שליא הוא סימן ולד בבהמה כמו באשה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:7:2)
-
-
-**ישליכנה לכלבים**. כ' הר"ב רובא לאו בת מקדשא היא כו' או נדמה הוה. פי' רחל שילדה מין העז. או עז שילדה דומה לרחל. דלא קדיש כדתנן במ"ה פ"ב דבכורות ועי' עוד ריש פ"ג דבכורות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 4:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/4:7:3)
-
-
-**[*דרכי האמורי**. פי' הר"ב ניחוש וכתי' לא תעשה כמעשיהם. וכן לשון רש"י ואינו מקרא. אבל כתיב בפ' אחרי וכמעשה ארץ כנען וגו' לא תעשו. ואחזוהו בקצרה. וצריך להגיה במקום תעשה תעשו. [צ"ל כמעשיהם לא תעשו] ובמסכת שבת ספ"ו. פירשו הר"ב ורש"י. מדכתיב (ויקרא י״ח:ג׳) ובחקותיהם לא תלכו]:
-
-
-
-## Chapter 5
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:1)
-
-
-**אותו ואת בנו**. כתב הר"ב האם והבן כו' דאותו ואת בנו משמע מי שבנו כרוך אחריו יצא זכר שאין בנו כרוך אחריו. גמרא. וכן העתיק הרמב"ם בפי' בס"פ. ומיהו סתם מתני' דספ"ז דבכורות. ס"ל כמ"ד בגמ' דנוהג אף בזכרים דאותו משמע זכר. ובנו [היינו] מי שכרוך אחריו. והיינו נקבה. הלכך נוהג בתרווייהו. ומסיק הרא"ש וכ"כ הרמב"ם בחבורו בפי"ב מה"ש. דלר"י דמתני' ד' פ"ח דכלאים דפסק הר"ב שם כמותו ולדידיה מספקא לן אי חוששין לזרע האב הלכך אי ודאי לן שהוא אביו אסור לשוחטו ביום אחד:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:2)
-
-
-**בין בארץ בין בחו"ל**. כתב הר"ב איידי דבעי למתני בין בחולין בין במוקדשין כ"כ רש"י. והתוס' כתבו נמי בפני הבית שהוא ג"כ לצורך כדפי' הר"ב. ומ"ש תנא נמי בארץ כו'. מסיימי התוס'. כיון דאיכא דוכתא דהוי לצורך. כגון בראשית הגז:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:3)
-
-
-**בחולין ובמוקדשים**. כתב הר"ב. ומנלן דנוהג במוקדשים. דכתיב שור או כשב וגו' ירצה לקרבן אשה וכתיב בתריה ושור או שה אותו ואת בנו. ואימא במוקדשין אין בחולין לא. שור הפסיק הענין [דאי אקמאי קאי נשתוק מיניה ונכתוב ואותו ואת בנו דהא בשור ובשה איירי לעיל] ואימא בחולין אין במוקדשים לא. כתב ושור. וי"ו מוסיף על ענין ראשון [גמ']:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:4)
-
-
-**שניהם כשרים**. כתב הר"ב משום דבעי למתני סיפא שניהם פסולים כו'. כ"כ רש"י. אבל בתוס' [דף פ'] [ע"א] כתבו דא"צ לכך. דודאי איצטריך דמדכתיב (דברים י״ד:ג׳) לא תאכל כל תועבה ודרשינן מינה בפרק כל הבשר (חולין דף קט"ו) כל שתעבתי לך הרי הוא בבל תאכל סד"א אותו ואת בנו נמי תעבתי לך וליתסר קמ"ל דלא. כדמפרש טעמא התם מדאיצטריך רחמנא למיסר מחוסר זמן לגבוה מכלל דלהדיוט שרי. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:5)
-
-
-**והשני סופג את הארבעים**. כתב הר"ב ול"ש שחט האם תחלה כו' דכתיב לא תשחטו. וה"מ למכתב לא תשחוט [אלא לחייב ב' ולא משכחת ב' עוברים אלא בג' בהמות. והא כיצד בת ואם ובת ולאשמועינן דאבנו ואותו נמי חייב. דאי אם וב' בניה א"נ פרה ובתה ובת בתה פשיטא] ואי לחייב תרי גברי ה"מ למכתב לא ישחטו ש"מ תרתי. גמ' ד' פ"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:6)
-
-
-**סופג**. מפורש במ"ה פ"ו דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:7)
-
-
-**הראשון חייב כרת**. כתב הר"ב אבל השני פטור מן הכרת כו'. דכתיב ואל פתח אהל מועד לא הביאו. וכ"כ רש"י. ואגב ריהטא נקט לקרא קמא דבמשנה ר"פ בתרא דזבחים. אבל לקושטא דמלתא ראוי ונדחה כי הא דהכא. לא נפקא מהך קרא. אלא מואל פתח המשכן [צ"ל מלפני משכן ה'] (ויקרא י"ז) כמו שנשנה שם במ"ב. ועיין כיוצא בזה במ"ב פ"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:8)
-
-
-**הראשון חייב כרת ושניהם סופגים**. דלא [כר"ח בן גמליאל] דסוף מכות. דאמר חייבי כריתות שלקו נפטרו מידי כריתתן כ"כ התוספות ומסייע לדפסקו התם דלא כוותיה כמ"ש שם. אבל לפי שהרמב"ם בחבורו העתיק דבריו נ"ל לפרש דראשון חייב כרת כשלא התרו בו. ושניהם סופגים כשהתרו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:9)
-
-
-**ושניהם סופגים את הארבעים**. כתב הר"ב. הא' משום שוחט בחוץ דכל חייבי כריתות לוקים. וכ"כ הרמב"ם ומיהו הך כללא חוץ מחייבי עשה והן פסח ומילה. ורש"י כתב משום לאו דשחוטי חוץ. דכתיב בהעלאה (דברים י״ב:י״ג) השמר לך פן תעלה. ובזבחים ילפינן בהיקש שוחט ממעלה שם תעלה ושם תעשה מה מעלה לא ענש אא"כ הזהיר. אף שוחט לא ענש אא"כ הזהיר:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:10)
-
-
-**חולין בפנים שניהם פסולין**. כדתנן במ"ט פ"ב דקדושין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:1:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:1:11)
-
-
-**והשני סופג**. כתב הר"ב משום אותו ואת בנו אבל משום חולין בעזרה אזהרת עשה כו'. בריחוק מקום כו' ולאו הבא מכלל עשה עשה:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:2:1)
-
-
-**חולין וקדשים בחוץ כו'**. ועוד הוי מצי למתני חולין וקדשים בחוץ ובפנים וכן קדשים וחולין. וחולין וקדשים בפנים ובחוץ וכן קדשים וחולין. ואי בכל הני דתני יש חדוש איכא למימר דלא תני להני משום דליכא בה שום חדוש. ואי ליכא חדוש בכל הני דתני. צריך לומר תני ושייר. תוס':
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:1)
-
-
-**רבי שמעון פוטר**. דשחיטה שאינה ראויה לא שמה שחיטה דגמר מטבוח טבח. מה להלן שחיטה ראויה דכתיב (בראשית מ״ג:ט״ז) כי אתי יאכלו. אף כאן שחיטה ראויה. גמרא פרק דלקמן דף פ"ה. ומתני' דלעיל דלא כוותיה דמכדי כי שחיט קדשים בחוץ לאו שחיטה היא. קמא מקטיל קטליה. שני מתקבל בפנים הוא. כרת נמי לחייב. דלענין שחוטי חוץ גזירת הכתוב [הוא] דהויא שחיטה [ולרבנן אדרבה ילפינן משחוטי חוץ כדאיתא בגמ' פרק דלקמן] חולין בפנים [קמא] מקטל קטליה. שני אמאי סופג הארבעים. קדשים בפנים כמה דלא זריק דם לא משתרי [בשר] שני אמאי סופג את הארבעים. גמ' דף פ':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:2)
-
-
-**וחכמים מחייבים**. כתב הר"ב פעמים שאפילו שחט ראשון לשלחנו ושני לע"ז חייב כגון דאתרו ביה משום אותו ואת בנו. ולא אתרו בי' משום ע"ז. דכיון דלא אתרו ביה משום ע"ז לא מקטל. ולוקה וכ"כ הרמב"ם בפירושו ובחבורו פי"ב מה"ש. ואע"ג דבתשלומין פסק הר"ב במשנה ב' פ"ג דכתובות. וכ"כ הרמב"ם שם ובחיבורו פ"ק מהלכות נערה. דאע"ג דלא אתרו ביה פטור ההוא קרא דילפינן מיניה בתשלומין מיירי. והא דבגמרא פליגי ר"י וריש לקיש דר"י סבר כדפירש הר"ב. ור"ל סבר דפטור משום ההיא דכתובות ואמרינן דלטעמייהו דהתם נמי פליגי ועבדינן צריכותא דאיצטריך לאשמועינן ממון ומלקות. ושמעינן דמאן דפטר בממון פטר נמי במלקות. ומאן דמחייב במלקות מחייב נמי בממון. והיכא מזכינן שטרי אבי תרי. ל"ק דסוגיא דהכא אליבא דרב דימי דאמר דפליגי ר"י וריש לקיש בחייבי מיתות. אבל התם בכתובות [דף ל"ה] מסקינן דכי אתי רבין אמר חייבי מיתות שוגגים כ"ע ל"פ דפטור מתשלומין. והשתא ליכא צריכותא דהכא שוחט לע"ז מחייבי מיתות הוא ובהא לא פליגי זימנא אחריתא לרבין. אלא לכ"ע פטור מתשלומין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:3)
-
-
-**ונתנבלה בידו**. פי' הר"ב שלא מדעת. דנוחר ומעקר נמי מתנבלת בכך ככלל דר' ישבב משנה ד' פ"ב. אלא איכא בינייהו דהא שלא מדעת. ונוחר ומעקר מדעת. וכן פירש"י נוחר ומעקר מדעת. ומיהו איכא למידק מאי שנא מעקר דנקט טפי משאר הפסולים בשחיטה שהייה דרסה חלדה הגרמה שכתבם הר"ב ברפ"ב. וכן יש לדקדק במשנה ה' פ"ז דב"ק. וה"נ ברפ"ה דכריתות. ואולי דאורחא דמלתא נקט ושכך היה דרכן של הרוצים לנבל ולא לשחוט. למעקר הסימנים. ויגיד עליו רעו דתנן הנוחר ולמאי איצטריך. דכך לי נוחר כמו מעקר וכ"ש. דהא לא מתעבדא מלתא כלל בסימנים. אלא דאורחא דמלתא קתני ואזיל. ועי"ל דמעקר דהכא שעוקר בידים ולא כדרך שחיטה. והכי דייק לישניה דהר"ב ואינו שוחטן. [*ולשיטתיה אזיל הר"ב שמפרש עקור של ה' הלכות שחיטה כפירש"י שהוא פסוקת הגרגרת שבמשנה ד' פ"ב וכמ"ש שם בס"ד]. והשתא מ"ש הר"ב נתנבלה שלא מדעת. כלומר אפילו שלא מדעת. ועמ"ש שם בכריתות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:4)
-
-
-**איזה שלקח ראשון ישחוט ראשון**. כתב הר"ב שכך שנינו בתוספתא הלוקח מבעה"ב הוא קודם לבעה"ב שעל מנת כן לקח. ומסיים הרא"ש הלכך כשמכר בעה"ב לשני מכר לו כל זכות שהיה לו בו. אבל לקחו משנים. האחרון יכול לשחוט תחלה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:5)
-
-
-**[*שחטה ואת בת בתה כו' סופג את הארבעים**. כתב הר"ב ויש בשחיטה זו וכו'. משום אמה ובנו ואותו כו' *)לישנא קטיעה הוא דמ"ש ובנו נמשך למעלה ולמטה. ולולי שכן גם לשון רש"י הייתי מגיה שצ"ל משום אמו [ובנו] ובנו [ואותו] ואעפ"כ אני אומר שהמגיה כן בלשון רש"י ובלשון הר"ב שלא הפסיד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:6)
-
-
-**בערב יו"ט האחרון של חג**. כתב הר"ב והאי דלא חשיב עיו"ט הראשון של חג. משום דכ"ע טרידי בסוכה ולולב וכו'. כ"כ התוספות בשם ר"ת. ואני תמה דברפ"ד דפסחים. כתב הר"ב. דברי רש"י. דבערב פסח טרידי עלמא. ולדבריו צריכין לומר דבערב סוכות לא טרידי כמ"ש שם בס"ד. ומצאתי בתוס' פ"ק דע"ז דף ה'. שכתבו טעם אחר בשם יש מפרשים וז"ל דבהנך ד' פרקים טעמא רבא אית בהו. יו"ט האחרון של חג לפי שהוא זמן בפני עצמו וחלוק משלפניו תקנו להרבות בסעודה. משא"כ בשביעי של פסח. וגם הקרבנות שבשמיני הוו בשביל ישראל. וכל החג היו מקריבין נגד האומות. וערב פסח לפי שהוא יום גאולה ויציאה לחירות. ועצרת כדאמרינן בפ' אלו דברים (פסחים דף ס"ח) הכל מודים בעצרת (שכולו לכם) [צ"ל דבעינן נמי לכם]. ור"ה מפני שהוא תחלת השנה מרבים בסעודה לעשות סימן יפה וכמה ענינים עושים בו לסימן יפה כדאמר במס' הוריות [דף י"ב] וכריתות [דף ו']. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:7)
-
-
-**[*אמר רבי יהודה אימתי בזמן שאין לו ריוח וכו'**. כתב הר"ב בפי' אחר שהוא נחפז ומהיר לקנות כו' והוא פי' הרמב"ם ובחבורו ספי"ב מהלכות שחיטה דבריו מבוארים יותר. דהיינו שאותו שלקח באחרונה נחפז לקנות והיה בסוף היום שחזקתו שהא שוחט עתה. והקשה עליו הרא"ש דאדרבא איפכא מסתברא דהקונה בערב אין לו זמן לשחוט ולהפשיטו ולצורך מחר הוא קונה. ומה שהוא נחפז לקנות לפי שביו"ט לא יוכל לקנות. ומסיק דכפירוש קמא שהוא פירש"י כן הוא בתוספתא. וכן ראיתי בהשגת הראב"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:3:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:3:8)
-
-
-**ומודה ר"י כו'**. כתבו התוספות תימה למאן מודה דאימתי דר"י לפרש ע"כ. ועיין בתוס' פרק דלקמן דף פ"ח דלרמי בר חמא ורב חסדא משמע בפרק זה בורר (סנהדרין דף כ"ה) דהיכא דמוכח הוי לחלוק ע"כ וא"כ ה"נ מדתנא ומודה מוכח דלחלוק. אבל כל הפוסקים פסקו כרבי יהודה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:4:1)
-
-
-**משחיטין את הטבח בעל כרחו**. כתב הר"ב שאם קיבל דינר מלוקח וכו'. לפי שד"ת מעות קונות כו'. אלא גזירה שמא יאמרו כו' עיין במ"ב פ"ד דב"מ ומ"ש שם. ומ"ש הר"ב אבל לאחר שמשך מסתמא ממטי להו לביתיה. והיינו טעמא דנקט משיכה אף על גב דאיכא נמי דרכים אחרים שקונין בהן. וכבר כתבתי זה במשנה ה' פ"ק דקדושין:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 5:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/5:5:1)
-
-
-**מעשה בראשית**. ויהי ערב ויהי בקר ברישא ערב והדר בקר. רש"י:
-
-
-
-## Chapter 6
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:1)
-
-
-**אבל לא במוקדשין**. דאמר קרא חיה או עוף. מה חיה אינה קדש. אף עוף אינו קדש אי מה חיה שאין במינן קדש. אף עוף שאין במינן קדש אוציא תורין ובני יונה שיש במינן קדש. לא כחיה. מה חיה לא חלקת בה אף עוף לא תחלוק בו. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:2)
-
-
-**ונוהג בחיה ובעוף**. כתב הר"ב למעוטי בהמה. דלא תימא בכלל חיה. תוספות. ובספ"ג כתבתי מנלן דבהמה בכלל חיה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:3)
-
-
-**במזומן ובשאינו מזומן**. דת"ר אשר יצוד אין לי אלא אשר יצוד. נצודין ועומדין מאליהן מנין כגון אווזין ותרנגולין ת"ל ציד מ"מ. א"כ מה ת"ל אשר יצוד למדה תורה דרך ארץ שלא יאכל אדם בשר אלא בהזמנה הזאת. פירש"י כאילו הוא צד שאינה מזומנת לו כלומר לא יאכל בשר תדיר שלא יעני:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:1:4)
-
-
-**[*ואם שחטו אין מכסין כו'**. ואף על גב דעוקר ד"ת. עיין ברפ"י דיבמות בד"ה תצא כו']:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:2:1)
-
-
-**רבי מאיר מחייב**. דסבר שחיטה שאינה ראויה שמה שחיטה דגמר שפיכה שפיכה משחוטי חוץ וחכמים היינו ר"ש דמתני' ג' פרק דלעיל אשר יאכל כתיב. ור"מ ההוא למעוטי עוף טמא הוא דאתא ור"ש עוף טמא מ"ט דלאו בר אכילה הוא טריפה נמי לאו בר אכילה הוא. והיינו דראה רבי דבריו של ר"ש בכיסוי הדם ושנאו בלשון חכמים ובפרק דלעיל ראה דבריו של ר"מ ושנאו בלשון חכמים דאיהו גמר שחיטה משחיטה. ור"ש דנין חולין מחולין ולא חולין מקדשים ור"מ אטו אותו ואת בנו בקדשים מי לא נהיג והיינו דראה רבי כו' גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:2:2)
-
-
-**[*השוחט ונתנבלה בידו הנוחר והמעקר**. עיין בפרק דלעיל מ"ג בפירוש הר"ב ומ"ש שם בס"ד:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:3:1)
-
-
-**פטור מלכסות**. כתב הר"ב ר"מ קא"ל דסבר שחיטת חש"ו כו' נבלה גמורה היא הואיל ורוב מעשיהן מקולקלין ורבנן מספקא להו. אי רוב מעשיהן מקולקלין אי רוב מעשיהן מתוקנים. תוספות. ומ"ש הר"ב והלכה כר"מ. גמ'. וכתב הר"ן דלא חיישינן לאחמורי כלל משום דרוב מעשיהם כו' ובהמה בחזקת איסור עומדת. עד שיודע לנו במה נשחטה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:1)
-
-
-**שחט מאה חיות כו'**. טעמא מפרש בברייתא דחיה הכל משמע בין מרובה בין מועטת וכן עוף ויראה לי כדכתיב (בראשית ל״ב:ו׳) ויהי לי שור וחמור והא הוה ליה טובא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:2)
-
-
-**כיסוי אחד לכולן**. כתב הר"ב דאו מיבעי ליה לחלק ור"י מדמו נפקא. ורבנן דמו טובא משמע. דכתיב (ויקרא י״ז:י״ד) כי נפש כל בשר דמו בנפשו הוא. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:3)
-
-
-**שחט ולא כסה כו'**. דאל"ה הוא קודם. כדת"ר ושפך וכסה מי ששפך יכסה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:4)
-
-
-**כסהו ונתגלה פטור מלכסות**. מאי שנא מהשב אבידה דאמר מר [כמ"ש במתני' ט' פ"ב דמציעא] השב אפי' מאה פעמים. התם לא כתיב מיעוטא הכא כתיב מיעוטא וכסהו. גמ'. ולפי' הרמב"ם שכתבתי שם דהשב לפי שהוא מקור משמעתו הרבה. צריך לומר דהכא ה"ק הא כתיב מיעוטא וכסהו כלומר ולא נכתב בלשון מקור כסה בחולם הסמ"ך:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:4:5)
-
-
-**כסהו הרוח חייב לכסות**. כ' הר"ב ל"ש אלא שחזר ונתגלה. וכי חזר ונתגלה מאי הוי הא אדחי ליה [מכיסוי. דהא כסהו ונתגלה פטור מלכסות] אמר רב פפא זאת אומרת אין דיחוי אצל מצות. ועיין לקמן:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:5:1)
-
-
-**דם שנתערב במים וכו' חייב לכסות**. ובפ"ח דזבחים משנה ו' תנן כה"ג לענין דם קדשים שנתערב כו'. וכתב הר"ב שם. דה"מ כשנפלו המים לתוך דם. אבל נפל דם לתוך מים קמא קמא בטיל. הכא לא כתב כן מטעמא דאמרן. דאין דיחוי אצל מצות. פירש"י שכשהולך ורבה עד שנהפכה מראית המים לדם. חזר דם הבטל וניעור וחשיב דם ולא אמרינן הואיל ונדחה ידחה שאין תורת דיחוי אצל מצות. ע"כ. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:5:2)
-
-
-**אם יש בו מראית דם**. מפורש בזבחים שם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:5:3)
-
-
-**נתערב בדם בהמה וכו'**. רבי יהודה אומר וכו'. ושניהם מקרא אחד דרשו. כמו שכתבתי בס"ד בזבחים [שם ד"ה נתערב]:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:6:1)
-
-
-**אבל יש דם שלא הוא פטור מלכסות**. דמו ואפילו מקצת דמו משמע. גמרא:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:7:1)
-
-
-**מכסין בזבל הדק וכו'**. דה"מ למכתב ושפך דמו ובעפר יכסנו דהוי משמע עפר ולא דבר אחר דלא כתיב כיסוי אלא בתר עפר אבל השתא דכתיב וכסהו מדרש באנפי נפשיה. ומדכתיב בעפר מרבה אני אלו שהן מין עפר ומוציא אני את אלו שאין מין עפר. הכי מדרש בברייתא דכ' הר"ב. דמייתי נמי נסורת וכו' שאינן מגדלין צמחים. וכ"כ הרמב"ם שאינן מגדלין צמחין. אבל הטור נראה מדבריו דס"ל דמגדלי צמחים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 6:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/6:7:2)
-
-
-**ובחרסית**. פי' הר"ב [*שחיקת חרסית. וכן פירש"י בכאן אבל] בריש פ"ה דמעשר שני [*פירש הר"ב] אדמה שעושין ממנה כלי חרס. וכתב דכשזורעים בה אינו מוציא כדי נפילה. והוא פירוש התוס' דהכא. והא דכתב הכא הואיל ומעיקרא וכו'. הם דברי הרמב"ם כאשר כבר כתבתי שם. והא דבפרק ח' דשבת משנה ד' מפרש הר"ב חרסית לבנה כתושה וכן פירש"י שם. ועוד שלישיה בפרק י' דכלים משנה ב' מפרש הר"ב כתישת חרסים שלשים במים וכן פירש הרמב"ם שם. וכל אחד מפרש הר"ב לפי הנאות יותר בענינו. ובפרק ג' דכלים משנה ז' מפרש עוד פירוש אחר שהוא טיט דק כחרס וכן פי' הרמב"ם שם. ונסורת של חרשים פירש"י נסורת [שמגרדין] נגרים במגירה פגומה וקוצצים בה עצים והיא משרת נסורת דקה כעפר. ונעורת של פשתן אריסט"א שמנערין מן הפשתן ע"כ. וכתב עוד הר"ב דמכסים בשחיקת הזהב דכתיב ועפרות זהב לו. משום דלא מגדל צמחים איצטריך קרא. דהא דתנן במתניתין ג' פ"ג דע"ז ר"י אומר שוחק וכו'. א"ל אף היא נעשית זבל. ובצורה שעל הכלים שנויה. ופירשם הר"ב בכלים דמתכות. תירצו התוספות [ד"ה שחיקת] דשום מתכות אינו מגדל צמחים בפני עצמו אלא שמועיל לזבל. ור"ת תירץ דעל ידי שריפה מגדל צמחים דהתם על ידי שרפה איירי דכל ע"ז תחלתה בשריפה דומיא דעגל. וא"ת דהשתא דמרבינן זהב אף על גב דלא מגדל צמחים משום דאקרי עפר. א"כ היאך ממעטין מרבויא דוכסהו הנך דלא מגדל ממיעוט דעפר. וי"ל דמ"מ עפר דבקרא דכיסוי הדם לא איירי אלא בסתם עפר דמגדל צמחים ומרבויא דוכסהו מרבינן כל מידי דמגדל צמחים. או מידי דאקרי עפר ולא מגדל. ואי לאו רבוייא לא הוה ידעינן אפילו עפרות זהב. תוספות [ד"ה שוחק]:
-
-
-
-## Chapter 7
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:1)
-
-
-**גיד הנשה**. הוא הפנימי כו'. כמ"ש בשם רש"י במשנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:2)
-
-
-**נוהג בארץ וכו'**. כולהו תננהו. משום דאיצטריך למיתני בחולין ובמוקדשים. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:3)
-
-
-**ובמוקדשין**. כתב הר"ב אפילו עולה שכולה כליל מוציא את הגיד משום ממשקה ישראל. מקרא הוא בספר יחזקאל [מ"ה ט"ז] ולענין הקרבנות ונסכיהם כתיב ודרשינן מן המותר לישראל. גמ'. ומ"ש הר"ב ומשליכו על האפר כו' דמשום הקריבהו נא לפחתך א"א להעלות הירך כשהיא מפורעת. הלכך מעלהו כמות שהיא שלמה ואח"כ חולצו בראש המזבח. גמ'. ועיין במ"ה פ"ט דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:4)
-
-
-**[*ובירך של שמואל**. עיין במשנה ג']:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:5)
-
-
-**מפני שאין לו כף**. כתב הר"ב ואם נמצא עוף שיש לו כף עגול ג"ה שלו אסור. דבעי רבי ירמיה אי בתר דידיה אזלינן אי בתר מיניה וקאי בתיקו. ומיבעי ליה נמי. בבהמה ולא עגיל. וקאי נמי בתיקו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:6)
-
-
-**כף**. פולפ"א הנכרכת סביבות עצם הקולית העליונה סביב סביב בעיגול. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:7)
-
-
-**ונוהג בשליל**. פי' הר"ב בן ט' חי הנמצא בבהמה. ומסיים הר"ן ר"מ לטעמיה דס"ל דאינו ניתר בשחיטת אמו כדאיתא בפרק בהמה המקשה [משנה ה'] הלכך חשיב בהמה בפני עצמו וחלבו וגידו אסורים. ור"י לטעמיה דאמר ניתר בשחיטת אמו. הלכך קרינן ביה בהמה בבהמה תאכלו. וקיימא לן כר' יהודה בשחיטה. דשליל אפי' בן ט' ניתר בשחיטת אמו [דהא בל' חכמים שנאו רבי] חלבו וגידו נמי שרי. ולא נתחוורו דברי הרמב"ם דפסק הכא דלא כר' יהודה. ע"כ. וגם אחרים השיבו על הרמב"ם בזה. אך הרשב"א הביאו ב"י סי' ס"ד פסק ג"כ בגידו דאסור משום דסתמא דמתני' מתניא הכי וע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:8)
-
-
-**וחלבו**. פי' הר"ב של שליל. ור"י היא דלר"מ כי היכי דאוסר בגיד אוסר נמי בחלב. דבחדא שייטא שייטי. והיינו דבפי' אחר [שפי'] שומנו של גיד כתב הר"ב לדברי הכל. ולא ידעתי מאי דוחקיה לאוקמי דלא ככ"ע. ובגמ' ליתא אלא אוקימתא דלד"ה. ועוד דא"כ תקשה חלבו מאן דכר שמיה כדלקמן. וכמו שהוא בתוס' שם. גם הרמב"ם לא פירש אלא שומנו וכד"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:9)
-
-
-**ועל החלב**. חלב מאן דכר שמיה ה"ק [ר"מ] אין נאמנין עליו ועל החלב וחכ"א כו'. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:1:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:1:10)
-
-
-**החלב**. בסתם חלב איירי דבחלבו של גיד שרי ר"י לגמרי. ולא שייך למימר ביה נאמנות כו'. תוס':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:2:1)
-
-
-**שולח אדם ירך לנכרי שגיד הנשה בתוכה**. ש"מ שמותר בהנאה. ואע"ג דכתיב לא יאכלו. וכל מקום שנאמר כך איסור הנאה במשמע. כדכתב הר"ב במשנה ט' פ"ב דקדושין. תירצו בגמרא פ"ב דפסחים דף כ"ב שכשהותרה נבלה היא וחלבה וגידה הותרה [*לפיכך כל חלב וכל גיד מותרים בהנאה שהן בכלל לגר אשר בשעריך תתננה ואכלה שגם הם קרוין עמה נבלה. והרי לך היתר הנאה בלאו דגיד. ל"ש נבילה ל"ש כשירה] ואע"ג דמסקינן ואמרינן הניחא למ"ד יש בגידין בנותן טעם [*בשר. הרי הוא בכלל נבלה] אלא למ"ד אין בגידין בנותן טעם מא"ל. ומסיק דאה"נ דלדידיה אסור. והר"ב פסק במ"ד כמ"ד אין בגידין בנ"ט. כבר כתב המגיד פ"ח מהמ"א בשם הרמב"ן דלרווחא דמלתא איתמר. אבל למסקנא לאו הא בהא תליא. ואפילו את"ל אין בגידין בנ"ט. מותר בהנאה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:2:2)
-
-
-**רבי יהודה אומר כדי לקיים כו'**. פי' הר"ב גוממו לשון חתיכה כמ"ש הר"ב במשנה ד'. פ"ב דכלאים:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:3:1)
-
-
-**אכלו ואין בו כזית חייב**. כתב הר"ב משום דבריה הוא. עמ"ש במשנה ב' פ"ג דמכות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:3:2)
-
-
-**רבי יהודה אומר אינו סופג אלא ארבעים**. כתב הר"ב דסבר רבי יהודה אינו נוהג אלא בשל ימין. דהכי נמי אמרינן בגמ' [דף צ' ע"ב] אמתני' דר"פ. ובירך של שמאל מתני' דלא כר' יהודה כו'. ומ"ש דדריש הירך המיומנת שבירך. ורבנן ההוא דפשיט איסוריה בכוליה ירך [הוא וקנוקנותיו ושרשיו נפשטין בכל הירך והיינו גיד הפנימי הגדול הנמצא בתחלת פריעת הירך] [רש"י] לאפוקי חיצון דלא. גמ' דף צ"א. ועיין סוף פרק י':
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:5:1)
-
-
-**[*בנותן טעם**. וכבר כתב הר"ב במתניתין דלעיל. שאין כן הלכה]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:5:2)
-
-
-***)כולן אסורות**. כתב הר"ב הואיל וראויה להתכבד כו' ופליגא אמתני' ט' פ"ה דעבודה זרה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 7:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/7:5:3)
-
-
-**והרוטב בנותן טעם**. כתב הר"ב והלכה למעשה כו' בסוף ע"ז כתב ג"כ הר"ב למקצת מאלו פסקי הלכות. ומ"ש הר"ב כחל שנתבשל עם בשר כו' וכחל מן המנין. מפני שאיסורו מד"ס. כ"כ הרמב"ם בפרק ט"ו מהמ"א. והרשב"א דחה טעם זה שהרי איסורי סופרים צריכים ששים. ואינה דחייה דאיכא. למימר דסבר הרמב"ם דבאיסורי סופרים האיסורים מן המנין דילפינן מכחל. כ"מ. ובב"י סי' צ' כתב. ואף על פי ששומן הגיד בששים [וכמ"ש הר"ב במשנה דלעיל] ואף על פי שהוא מדבריהם [כמ"ש בריש פרקין] הואיל וג"ה בריה בפני עצמו החמירו בו כאיסורי תורה. ע"כ. ומ"ש הר"ב. וביצה שיש בה אפרוח כו' צריכה ס"א כנגדה. ובפרק הנזכר מפרש הרמב"ם טעם הדבר. מפני שהיא בריה בפני עצמה עשו היכר בה והוסיפו בשיעורה. ופירש הכסף משנה דהיינו לומר שיש בה אפרוח שהיא בריה בפני עצמה. ולפיכך כתב דביצת עוף טמא או של טרפה. אינם צריכים ס"א. והרשב"א כתב על טעמו של הרמב"ם שאינו מחוור בעיניו כי לא באנו כאן לבטל הביצה בעצמה. אלא פליטתה. ולי נראה שטעם הרמב"ם שעשו בה היכר. כדי שלא יבואו לבטל אותה עצמה. שכשנראה שינוי זה בביטול פליטתה. נדע שהיא עצמה אינה מתבטלת כלל מפני שהיא בריה. עכ"ל. ומ"ש הר"ב ובקיפה והוא דק דק וכו'. ובריש פ"ט מפרש תבלין. וכן עיקר:
-
-
-
-## Chapter 8
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:1)
-
-
-**כל הבשר אסור לבשל בחלב**. והקשו בתוספות אמאי לא תנא נוהג בחולין ובמוקדשין כדתנן באידך פרקין. דהא בתוספתא תניא בהדיא בשר בחלב נוהג בארץ ובחוצה לארץ בפני הבית ושלא בפני הבית. בחולין ובמוקדשין. ומשום מוקדשין דאיצטריך ליה תני לכולהו דקמ"ל דאיסור בשר בחלב חייל אאיסור מוקדשין. איכא למימר דהא תנא ליה דכיון דתנן כל הבשר תו לא איצטריך למיתני נוהג בחולין ובמוקדשין. דבכלל כל הבשר איתנהו נמי למוקדשין. וכי תימא אכתי אמאי לא נקט לישנא דאינך פירקא דלימא בשר בחלב נוהג וכו'. בחולין ובמוקדשין. כי היכי דקתני. גיד הנשה נוהג. כסוי הדם נוהג. אותו ואת בנו נוהג. איכא למימר דהנהו איסורייהו ידיע. ומש"ה תני במאי נהיגי אבל הכא לפרושי גופא דאיסורא איצטריך לומר שבישולו בלבד ואפילו לא אכלו. שלא תאמר בישול שאסר הכתוב. היינו דוקא כשאכלו. קמ"ל דאפילו לא אכלו מוזהר על בישולו. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:2)
-
-
-**כל הבשר אסור כו'**. כתב הר"ב. יש מהן מד"ת כגון בשר בהמה. ויש מהן מד"ס כגון בשר עוף. אבל בשר חיה פלוגתא דתנאי במ"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:3)
-
-
-**ואסור להעלותו עם הגבינה על השלחן**. כתב הר"ב ואפילו בשר עוף דאיסור אכילתו מד"ס. דייק למנקט אכילה. ואע"ג דמתני' בישול שנאה. כשיטת הרמב"ם פ"ט מהמ"א. דלא אסרו חכמים אלא אכילה. אבל לא בישול והנייה. ופירש המגיד שלא יפו כחם מבשר בהמה טהורה עם חלב טמאה. שמותרין בבישול ובהנייה [כדלקמן משנה ד'] אלמא לא גזרו בישול והנאה אטו בישול והנאה. ואין הגזירה אלא על אכילה בלבד מפני אכילת בשר בהמה המצוי. ואעפ שיש לדחות דשאני התם שיש אחד מהן כבר אסור באכילה. ואין לחוש שמא יאכלום. ע"כ. ואע"ג דאסור לבשל תנן וכליל בהו בשר עוף כמ"ש הר"ב. לא קשיא. דבלשון תורה נמי אפקיה אכילה בלשון בישול. וכמ"ש לקמן בשם הר"ן. ומ"ש הר"ב גזירה שמא יעלה גבינה עם בשר בהמה באלפס רותח. גמ'. דאי משום אכילה ליכא למימר דאכילת עוף גופה גזירה ואנן ניקום ונגזור גזירה לגזירה. אלא גזירה כו' באלפס רותח. ומיהו אהא נמי פרכינן סוף סוף כלי שני הוא וכלי שני אינו מבשל. אלא גזירה שמא יעלה באלפס ראשון. [*ותמיהני דבפ"ג דשבת משנה ה' תנן האלפס והקדירה שהעבירן מרותחין לענין כלי ראשון והכא קרי לה כלי שני. וכ"ת דרותח והעבירן מרותחין. לאו חדא מלתא הוא. א"כ ה"ל לשנויי. אלא גזירה שמא יעלה באלפס שהעבירו מרותח דהא השתא איכא למטעי ולומר שאין שום אלפס רותח כלי ראשון. ולפיכך הקרוב אלי שבגירסת הר"ב ל"ג להך קושיא דסוף סוף כו'. והוא הנכון בעיני]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:4)
-
-
-**חוץ מבשר דגים וחגבים**. ואה"נ דבשר דגים אפילו לאכלו בחלב שרי אלא *)נקט תנא [העלאה] לאשמועינן דשאר בשר אפילו בהעלאה נמי אסור. איצטריך למתני חוץ מבשר דגים [וחגבים] דאי לא תני הכי לא הוה תני קושטא. דשריותא דאכילת בשר ודגים וחגבים בחלב מרישא שמעינן לה. דכיון דלבשלן בחלב שרי ממילא משמע דלאכלן בחלב נמי שרי. דאיסור בשר בחלב בלשון בישול אפקיה רחמנא. זה נ"ל. הר"ן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:5)
-
-
-**ובית הלל אומרים לא עולה ולא נאכל**. אמילתייהו דב"ש מהדרי דקאמרי עולה ואינו נאכל:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:6)
-
-
-**ובית הלל אומרים לא עולה ולא נאכל**. כתב הר"ב. ואין זה סתם ואח"כ מחלוקת. דב"ש במקום ב"ה אינה משנה. כ"כ התוספות. וז"ל הר"ב ברפ"ג דיבמות. אינה משנה כלומר כל היכא דאשכחן במשנה ב"ש מקילין. וב"ה הוא שדרכן להקל. ונמצאו עתה ב"ש במקום ב"ה אינה משנה ומשבשתא היא וצריך להפכה. אא"כ היא מהמשניות הידועות שהם מקולי ב"ש ומחומרי ב"ה. ע"כ. כלומר הידועות במסכת עדיות ושנשנו שם בסתמא לא בשם רבי פלוני אומר זו מקולי וכו'. דהא הך דהכא נמי נשנית בעדיות פ"ה [משנה ב'] אבל נשנה משמא דר"י. וכן פירש"י הכא בפרקין דמייתי לה למתני' דעדיות ר' יוסי אומר ו' דברים מקולי ב"ש כו' פירש"י ואין חכמים מודים לו. ע"כ. ולפי הדברים הללו ב"ה סברי העוף עולה עם הגבינה כו'. ויש לתמוה שהפוסקים פסקו שאסור להעלות. הלכך נראה לי דהא דפירש הר"ב אינה משנה מפכינן לה. לאו דוקא. אלא הה"נ דאיכא לפרושי אינה משנה שלא נשנית כלל. כלומר דלא אפליגו בה כלל. אלא דהתם ביבמות דאשכחן בברייתא [דף כ"ח] דאבא שאול אמר הכי דקל הוא לבה. ניחא לן למימר דמפכינן להו. ולא מעקרינן למשנה לגמרי לומר שלא נחלקו בה מעולם. ואע"ג דאשכחן נמי התם דר"ש אומר שלא נחלקו. אלא כ"ע סברי יקיימו. מ"מ אנן ניחא לן טפי לומר כאבא שאול. דלא עקר המשנה שנשנה במחלוקת לגמרי. אבל הכא דלא אשכחן מאן דמפיך. ות"ק דמתני' אמר דאסור להעלות. כי אמר ר"י דבר זה מחלוקת כו' ואית לן למימר דאינה משנה. קא עקרינן לה לגמרי. ולא מפכינן כי היכי דקיימא מלתיה דת"ק. כיון דלא אשכחן מאן דמפיך. כך נראה לי. ומצאתי און לי במ"ד פרק בתרא דאהלות. אבל אכתי קשיא לי במ"ג פ"ד דנדה. ע"ש. [*ושוב ראיתי לרשב"א בתשובה סי' קי"ד. שמפרש בהא דסתם ואח"כ מחלוקת. שאין הלכה כסתם שלא אמרו הלכה כמחלוקת. אלא אזלינן באותו מחלוקת כמאן דמסתבר טעמיה. וא"כ קושית הר"ב והתוס' מעיקרא אינה קושיא ובספרי ספר לחם חמודות סעיף ב' דפרקין כתבתי יותר בזה בס"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:1:7)
-
-
-**נותן זה בצד זה ואינו חושש**. ובלבד שלא יהיו נוגעים זה בזה. הר"ן:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:1)
-
-
-**טיפת חלב שנפלה על החתיכה**. פי' הר"ב שכולה חוץ לרוטב. מסיים הטור סי' צ"ב. כגון שחתיכה שתחתיה קצתה חוץ לרוטב וזו מונחת עליה ע"כ. ומ"ש הר"ב ולא כסה. בברייתא ופירש"י מפני שמי השוליים עולין עד פה ויורדין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:2)
-
-
-**אם יש בה בנותן טעם באותה חתיכה**. כתב הר"ב כלומר אם אין באותה חתיכה כו'. ואוסרת חברותיה דחתיכה עצמה נעשית נבלה ובניער או כסה לבסוף. כדאמרינן בגמרא אברייתא אילימא לא ניער כלל ולא כסה כלל מבלע בלע מפלט לא פלט וז"ל הרמב"ם פ"ט מהמ"א. בד"א בשלא נער הקדירה בתחלה כשנפל החלב. אלא לבסוף. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:3)
-
-
-**הכחל קורעו ומוציא את חלבו**. פי' הר"ב קורעו שו"ע וטחו בכותל. ומותר אח"כ לבשלו עם בשר בקדירה דחלב שחוטה מדאורייתא שרי [כדאמרינן דף קי"ג בחלב אמו. ולא בחלב שחוטה. פירש"י. דאמו משמע הראויה להיות אם. ולא משנשחטה] אלא דרבנן גזרו דלמא אתי למיכל בשר בחלב וכיון שהוציא את החלב כל מה שיוכל להוציא. תו ליכא למגזר. כ"כ הרא"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:3:4)
-
-
-**לא קרעו אינו עובר עליו**. פי' הר"ב אם בשלו לבדו בקדרה ומותר לעשות כן לכתחלה. כן נמצא בב"י להרשב"ם שתמה על ר"ת שהצריך קריעה במקצת. דליבעי קריעה מעליא. או לא ליבעי כלל. והרא"ש כתב טעם לדעת ר"ת. ואין לי להאריך בזה. ומ"ש הר"ב וכחל עצמו מן המנין ע' פרק דלעיל מ"ה. ומ"ש והכחל נשאר לעולם אסור. לשון הב"י וטעמא משום טעם הבשר הנבלע בחלב שבכחל. והר"ן כתב כחל עצמו אסור. פירוש מפני מראית העין שאע"פ שראוי להתיר כחל זה מפני שהחלב יצא ממנו ונתבטל [וכו']. אתי למשרי חתיכת נבלה. ע"כ. [*ודברי הר"ן הם בס"פ גיד הנשה. ונ"ל דאינו ר"ל חתיכת נבלה ממש דההיא הויא חששא רחוקה. אלא ר"ל הנעשית נבלה ע"י בליעת חלב. או שאר איסור שלא היה בה ששים לבטל דהשתא הויא דומיא דכחל שאיסורו ג"כ מחמת בליעה]:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:4:1)
-
-
-**ואסור בהנאה**. דתלתא קראי [כתיבי]. אחד לבישול. ואחד לאכילה. ואחד להנאה. כמ"ש הר"ב במ"ט פרק ב' דקדושין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:4:2)
-
-
-**פרט לחיה**. כתב הר"ב. דאע"ג דחיה בכלל בהמה. דכתיב (דברים י"ד) זאת הבהמה אשר תאכלו שור שה כשבים וגו'. איל וצבי ויחמור וגו' הא כיצד חיה בכלל בהמה. גמ' פ"ד ד' ע"א. ומ"ש הר"ב ונפקא לן מדכתיב וכו'. ארישא מהדר. בשר בהמה טהורה וכו' דכל בהמה במשמע. והכי איתא בגמרא. מנה"מ [פירש"י דכל בהמה במשמע] א"ר אלעזר אמר קרא וישלח יהודה וגומר. ולשון רש"י בפירוש המשנה. ולא בהמה טמאה. אבל בהמה טהורה דלאו גדי כגון פרה ורחל אתרבאי מקרא כדקתני בברייתא בגמרא ע"כ. ומ"ש הר"ב מדכתיב ואת עורות גדיי העזים וישלח יהודה גדי העזים צריכי תרי קראי. כדי שיהיו ב' כתובים הבאים כאחד דאין מלמדין. דאי ליכא אלא חד קרא לילף מיניה. כדאיתא בגמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:4:3)
-
-
-**[*ולבהמה טמאה**. ור"ע אינו חולק אלא מפרש לדברי ת"ק. כך הוכיח הרא"ש מהרי"ף שהביא לדר"ע ולא לדר"י הגלילי. והא דתנן ר"ע אומר בל' פלוגתא. כבר הראיתי כיוצא בהם במשנה ו' פ"ג דבכורים]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:5:1)
-
-
-**קיבת נכרי ושל נבלה אסורה**. בגמרא מקשינן אהא דאמרינן בפ"ב דע"ז במתני' ה' דטעמא דאסרו גבינה של נכרים. מפני שמעמידין אותה בעור קיבה של נבילה וכדכתב הר"ב התם והכא. ומשמע הא קיבה גופה שריא. ומשנינן ל"ק כאן קודם חזרה כאן לאחר חזרה דרבי יהושע דהתם במשנה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:5:2)
-
-
-**המעמיד בעור של קיבה כשרה וכו'**. מ"ש הר"ב בשם הרמב"ם בקיבה עצמה דנבלה דהיינו החלב הקרוש כו'. לא דק. דלהרמב"ם אין חילוק בין קרוש לצלול. וכמו שכתב בטור סי' פ"ז. וכתב הכ"מ [פ"ט מהמ"א] שצ"ל דכשרה שינקה מן הטרפה קבתה אסורה קודם חזרה נשנית. ע"כ. ועוד אכתוב מזה לקמן. ומ"ש הר"ב בשם רש"י דחלב הקרוש כו' חלב גמור הוא מדתנן במתניתין כו' כתב הרא"ש דלא גרס בגמרא המסקנא שכתב הרמב"ם. ע"כ. ובדברי רש"י ניחא דנקט קרוש דהוי רבותא דאפילו קרוש אסור. ולרש"י כשרה שינקה מן הטרפה קבתה אסורה. אף לאחר חזרה נשנית. ועיין עוד מזה לקמן. וכתב הר"ן דהיינו טעמא דחלב הכנוס בבהמה לאו כבהמה בנמצא בה דיינינן ליה אלא הרי הוא כמונח בקערה ודינו כמקום שבא משם ודין חלב גמור יש בו לכל דבר. ומאי דאמרינן בפ"ב דמס' ע"ז [דף כ"ט] דפירשא בעלמא הוא [כמ"ש הר"ב שם בקיבת עגלי ע"ז] לאו למימרא שיהא כפרש. דהא אסרינן ליה בהדיא בתר חזרה דקתני כשירה שינקה מן הטרפה אסורה אלא הכי קאמרינן שפורש מגופה ואינו כגופה. ומש"ה כשרה שינקה כו' וטרפה שינקה כו' ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:5:3)
-
-
-**טרפה שינקה מן הכשרה קבתה מותרת**. גמ'. והא קתני רישא קיבת נכרי ושל נבלה הרי זו אסורה. ומסקינן ל"ק כאן קודם חזרה כאן לאחר חזרה. ומזה תמה הרא"ש על שיטת הרמב"ם דלדידיה צ"ל דכשירה שינקה מן הטרפה אסורה. קודם חזרה נשנית. וכמו שכתבתי לעיל בשם הכ"מ. וזה דוחק דמשמע דהני שתי בבות כחדא מתנייא ועל שניהם מפרש הטעם מפני שכנוס במעיה. ע"כ. ולי עוד קושיא דאדתני בתר חזרה טרפה שינקה מן הכשרה קבתה מותרת. ליתני רבותא דאפילו כשרה שינקה מן הטרפה קבתה מותרת:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:1)
-
-
-**חומר בחלב מבדם וכו'**. משום סיפא שהדם נוהג כו' תנא לה הכא.
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:2)
-
-
-**וחייבין עליו משום פגול וכו'**. בענין איסור חל על איסור עיין בפ"ג דכריתות. מ"ד].
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:3)
-
-
-**מה שאין כן בדם כו'**. [*ע'[מ"ש] בפ"ה דמסכת יומא מ"ו] כתב הר"ב. ומשום פיגול אין בו כו'. וכגון עולה כו'. דכתיב וזרק הכהן [את] הדם וגו'. והדר והקטיר החלב. וכ"כ רש"י. ופליאה בעיני דהך קרא בסדר אחרי בפרשת שחוטי חוץ לענין שלמים כתיב וה"ל לכתוב קרא דבפ' עולה בסדר ויקרא וזרקו את הדם וגו' וערכו וגו' את הנתחים וגו' וכ"כ רש"י והר"ב במ"ד פ"ד דזבחים. ומ"ש הר"ב אבל דם דהוא גופיה מתיר הוא. גמ'. ול' רש"י דבר שאין אחר מתירו אלא הוא מתיר עצמו. ע"כ. והיינו דחלב אע"פ שהוא מתיר הבשר לכהנים. כדכתיב בשמואל [א' ב' י"ו] פר' עלי הכהן. קטר יקטירון כיום החלב וקח לך. מ"מ יש להם מתיר דהיינו הדם. ובתוס' פ"ד דזבחים דף מ"ג כתבו דלא חשיבי מתיר כיון דאם נטמאו או אבדו שרי בשר באכילה ע"כ. ומ"ש הר"ב ומשום נותר וטמא נמי אין בו. דכתיב בדם תרי מיעוטי כו' מפורש בס"ד במ"ה פ"ד דזבחים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 8:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/8:6:4)
-
-
-**שהדם נוהג בבהמה וחיה ועוף בין טמאים בין טהורים**. עמ"ש ברפ"ה דכריתות:
-
-
-
-## Chapter 9
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:1)
-
-
-**[*העור והרוטב כו'**. כתב הר"ב ומשום דתנן וכו' תנא בתרה כסוי הדם. כ"כ התוס' וכלומר דתני נמי ביה שחיטה שאינה ראויה]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:2)
-
-
-**והרוטב**. לשון הר"ב כשהיא קרושה כו'. ובגמרא חלב דקריש פירש רש"י לחה היוצאה מן הבשר שקורין גליי"רא [*ועי' ברפ"ג דטהרות]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:3)
-
-
-**והקיפה**. פי' הר"ב תבלין. גמרא. ופירש"י תבלין באנפי נפשייהו לא אכלי להו אינשי ועמ"ש במ"ה פ"ט דשבת ולעיל פ"ז מ"ה פירש דק דק וכן בזבחים פ"ג ושם הארכתי [במ"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:4)
-
-
-**והעצמות**. שיש בהן מוח והוא אוכל והעצם שומר לו לפיכך מצטרף עמו. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:5)
-
-
-**והגידין**. שם נופל על הגידים הדופקים. ועל שאין דופקים ועל הקשרים ועל הקרומים והמיתרים והעצבים. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:6)
-
-
-**מצטרפין**. כתב הר"ב. דכתיב על כל זרע וגו' כדרך שאדם זורע כו'. דאשר יזרע לא איצטריך כמ"ש בריש עוקצים. ואע"ג דלא שייכא אלא בזרעים. מסקינן בגמרא דתלתא קראי כתיבי [פרש"י זרע זרוע יזרע] חד לשומר דזרעים וחד לשומר דאילנות. כלומר פירות האילנות. וחד לשומר בשר ביצים ודגים כו' [*ועיין מ"ש במשנה ט' פרק ב' דעוקצים] ומ"ש הר"ב להשלים כו' שאין אוכלים טמאים מטמאים בפחות מכביצה. ומשמע דאילו לקבל טומאה מתטמאים אף בפחות מכביצה. ולא פירש כן ברפ"ה דתרומות. ועמ"ש שם ועוד ברפ"ב דטהרות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:7)
-
-
-**השוחט בהמה טמאה לנכרי**. פירש הר"ב ישראל ששחט כו' עד דלא אשכחן שחיטה לגביה. כל זה לשון רש"י ומסיים ובטהורה לישראל לא איצטריך למתני דכ"ש דהויא אוכלא מיד דשחטה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:8)
-
-
-**[*או עד שיתיז את ראשה**. פירש הר"ב דהויא לה גיסטרא וכן לשון רש"י. ולישנא דסוגיא דרפ"ב נקטי. דאמרינן התם [דף כ"ז]. קרא דוזבחת למאי אתא דלא לשוייה גיסטרא. ושם פירש"י שלא יחתוך כל המפרקת לשנים. ובמס' כלים פ"ד משנה ב'. דתנן גיסטרא שנתרועעה. פירש הר"ב כלי חרס שנחלק לשנים. ונעשה גיסי תרי]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:9)
-
-
-**האלל המכונס**. כתב הר"ב האי אלל דסיפא לכ"ע הוי בשר כו'. (אלא) [כלומר] באלל דרישא קאמרי' דבכולהו אלל קאמר דמצטרפי ובאפי נפשייהו לא מטמאו. ואתא רבי יהודה למימר באלל גיד מודינא. דלא הוי בשר באפי נפשיה. אבל בשר שפלטתו כו'. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:10)
-
-
-**המכונס**. כתב הר"ב הנאסף למקום אחד דהואיל ואחשביה כו'. ובגמרא והוא שכנסו ופרש"י דגלי דעתיה דלא בטילה מעיקרא. אבל נתכנס מאליו. כמו שכנסוהו תינוקות אחר הפשט. לא. הואיל ובטל מתחלה ונעשה עור. תו לא הדר הוי בשר. ע"כ. וכ"כ הרמב"ם. ומ"ש ר"י המכונס ר"ל אם כנסו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:1:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:1:11)
-
-
-**חייב עליו**. פירש הר"ב אם נגע ונכנס למקדש כו' וכן פירש"י דאי אאכילה מאי בעי מכונס דהיינו שכנסו. הא כיון דאכלו אין כינוס גדולה מזו. והא דלא נקט טמא דלא תימא מדרבנן. להכי קאמר חייבין עליו. תוספות [שם]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:1)
-
-
-**עור האדם**. כדמפרש טעמא ברפ"ז דנדה [נ"ה ע"א]. דומיא דעצם מה עצם שנברא עמו ואין גזעו מחליף. [אם ניטל אינו חוזר] אף כל שנברא עמו ואין גזעו מחליף. ועור אין גזעו מחליף דמקומו נעשה צלקת [כלומר רושם נראה בה חריץ או גומא. ואין כולו חוזר]. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:2)
-
-
-**ועור הפרסות**. ל' הר"ב כשחותכין הרגלים. וכ"כ רש"י. [*אלא שלשונו כעין שחותכין כו']. ובגמרא רכובה הנמכרת עם הראש. ופירש"י כל עור שעל עצם השוק מרכובה התחתונה שחותכים בשעת הפשטת בהמה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:3)
-
-
-**הלטאה כחולדה**. קמא דבשרצים נקט:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:4)
-
-
-**או שהלך בהן**. ל' הר"ב. ששטחן כדי להלוך בהן שהוא קצת עבודן. וכ"כ רש"י ולישנא דמתניתין שהלך. משמע דלא סגי בשטיחה בעלמא והכי מוכח בהדיא בגמרא. דאמרינן כמה כדי עבודה. אמר רב הונא אמר רבי ינאי ארבעה מילין. וז"ל הרמב"ם וכדי עבודה שילך עליה ברגלים בשיעור זמן מהלך [ארבעה] מילין מהלך בינונית:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:5)
-
-
-**חוץ מעור האדם כו'**. ואע"ג דמת אסור בהנאה [דגמרינן שם דמרים משם דעגלה ערופה. כמ"ש בסוף פ"ק דערכין] ובכל אדם אסור לעשות מעורו שטיחין מ"מ לא הוי גזרי רבנן משום הך חששא שיהא טמא. אלא משום אביו ואמו דחמיר טובא. ואצ"ל דנקט אביו ואמו משום דשכיחי גביה. כ"כ התוספות דהכא. אבל בפ"ז דנדה [דף נ"ה] כתבו דעור אינו בכלל בשר ליאסר בהנאה. דהא עגלה ערופה. נמי לא נפקא אלא מדכתיב בה כפרה כקדשים. ועורות קדשים מותרים בהנאה לאחר זריקה שהוא זמן כפרה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:2:6)
-
-
-**יש להן עורות**. כתב הר"ב. ודלא כת"ק כו'. אבל לענין שבת אף ת"ק מודה. כמ"ש שם ברפי"ד:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:3:1)
-
-
-**כדי אחיזה**. כתב הר"ב. שהן שני טפחים כו'. ואם הבשר טהור ונגעה טומאה ביותר מב' טפחים אלו כלומר שאם נפשט יותר משני טפחים ונגעה טומאה כו'. וז"ל הרמב"ם בפ"ק מה' אבות הטומאות. כיון שהפשיט מן העור כדי אחיזה. והוא שני טפחים הנוגע בעור זה שהופשט טהור. ועד שלא הפשיט שני טפחים הנוגע בעור כנוגע בבשר. ע"כ. ושיטתו כשיטת הר"י מאורלינ"ש בתוספות [סוף ד"ה טהור] דעד כדי אחיזה. ולא כדי אחיזה בכלל. ולדברי הר"ב אין נראה כן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:3:2)
-
-
-**ולחמת**. כתב הר"ב אם לא חתך כו'. אלא מפשיטו כפול. כלומר שהעור נשארת כפולה כמות שהיא ולא שטוח ולשון הרמב"ם עד שיצא כל העור שלם בהקיפו. והיינו דכתב הר"ב מתחיל מצואר והופכו כו':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:3:3)
-
-
-**כולו חבור**. כתב הר"ב מפני שהחזה כו'. וכ"כ רש"י. וא"כ לריב"ן הוא דמפרשי הכי. והיינו דבפירש דברי ריב"ן מסיים רש"י דהא כולו חבור דקתני לאו דוקא כולו. אלא עד החזה. ע"כ. ויתכן בעיני שמפרשים כן כדי שלא יהא סתם ואח"כ מחלוקת. דהשתא פליגי ריב"ן וחכמים. בפירושא דכולו חבור:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:4:1)
-
-
-**שתחבן בקיסם והסיטן**. וה"ה בלא תחובים ונגע בהן דטמא. דאלת"ה אפילו במשא לא ליטמו דאת שבא לכלל מגע בא לכלל משא [*כדתנן לקמן] לר"ע [כלומר דלר' ישמעאל אבעיא לן בגמרא] וקסבר יש נוגע וחוזר ונוגע [כרבנן דרפ"ג דאהלות ורפ"ג דעדיות] אלא משום דפליג ר"ע ארבי ישמעאל בעור שיש עליו שתי חצאי זיתים. קאמר דבקיסם כה"ג מודי ליה תוספות. ושיטת הרמב"ם בהיפך דדוקא תחובים ודוקא בהיסט אבל בנגיעה לא מצטרף. ויהיב טעמא שאין חבורי אדם חבור. דהכי תנן לענין שני חצאי זיתים דמת. במ"ד פרק ג' דאהלות. וכתב הכ"מ בפ"א מהלכות אבות הטומאה דהא [דתנן] לא בא לכלל מגע לא בא לכלל משא. לא אמרו אלא בדבוקין בעור דוקא ע"כ. כלומר וכל דכוותה שהוא חבור טבעי. כל' הרמב"ם בפירושו בפ"ג דאהלות. דאלת"ה תקשה מתניתין דלקמן:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:5:1)
-
-
-**וקולית המוקדשין**. כתב הר"ב שהפגול והנותר מטמאין את הידים. לא מי"ח דבר. דההיא בסתם ידים. כמ"ש שם הר"ב בפ"ק דשבת. וזו בידים שהן טהורים בודאי סמוך לנטילתן ולא אסח דעתיה וכמ"ש ברפ"ג דידים. ומ"ש הר"ב משום חשדי כהונה. קאי אפגול שלא יפגלהו ברצון. כמ"ש בסוף פסחים. ומ"ש הר"ב אף בעצמות ששמשו את הנותר. שנותר בהם מוח חוץ לזמנו ושמשוהו עצמות הללו. רש"י פ"ז דפסחים דף פ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:5:2)
-
-
-**קולית נבלה**. כתב הר"ב נבלה אין עצמותיה מטמאים כו' וכן שרץ. דבשרץ נמי דריש בת"כ פרשת שמיני פ"י בנבלתם לא מן העצמות ולא מן השינים כו'. ומ"ש הר"ב ואע"ג דשומר כו' ה"מ בדבר שאפשר ליגע. דתנו רבנן בנבלתה ולא בקולית סתומה. יכול אפילו ניקבה ת"ל הנוגע יטמא [יו"ד יתירא דריש] את שאפשר ליגע טמא. [שם טומאה עליו] א"ל ר' זירא לאביי אלא מעתה בהמה בעורה לא תטמא פוק חזי כמה נקבים יש בה [הפה והחוטם והעינים] גמ':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:6:1)
-
-
-**המרוקמת**. לשון הר"ב שנוצר בה אפרוח וז"ל הרמב"ם ענין מרוקמת שיש בו כבר שרטוט תואר בעלי חיים ואיבריו בתוך הביצה. כדכתיב (תהלים קלב) אשר עשיתי בסתר רוקמתי בתחתיות ארץ. ע"כ. ובגמרא מרבינן לה מהטמאים:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:6:2)
-
-
-**עכבר שחציו בשר וחציו אדמה**. כתב הר"ב יש מין עכבר שאינה פרה ורבה כו'. ל' הרמב"ם והוא ענין מפורסם מאד [אין] מספר לרוב המגידים לי שראו זה. אע"פ שמציאת ב"ח כזה דבר מתמיה ולא נודע בו טענה בשום פנים. ע"כ. [וזה לדעתי טענה גדולה על מאמיני הקדמות] [*ועי' עוד מזה במשנה ב' פ"ג דנדה] ובגמרא מרבי לה מדכתיב בשר:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:1)
-
-
-**האבר והבשר המדולדלין**. וזה על מנת שיהיו בענין שא"א שידבקו ולא שירפאו בשום פנים. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:2)
-
-
-**מטמאין טומאת אוכלין במקומן**. פירש הר"ב אם חישב עליהן להאכילן לנכרי. וכן לשון רש"י. דצריכים מחשבה כדתנן במשנה ב' פ"ג דעוקצים. והא דפירשו לנכרי ה"ה לישראל. דלנכרי אסור אבר מן החי כמו לישראל. אלא דלת"ק א"צ אוכל שאתה יכול כו'. ולא פירשו לנכרי. אלא דנכרי רשיעי איכא דאכלי. אבל בישראל רשיעי לא עסקינן דלא שכיחי. ומ"ש הר"ב דטומאת עצמן אין בהן עד שיתלשו כולן. גמרא דרחמנא אמר כי יפול עד שיפול. ופי' התוספות דהכי שמעינן ליה מיניה לענין אבר מדולדל. דמדדרשינן מינה מיתה עושה ניפול כדלקמן [א"כ]. ממילא שמעינן דקודם מיתה אינה עושה ניפול. ע"כ. ובמשנה ח' פ"ג דכריתות יליף לה מק"ו. ועמ"ש שם. ואע"ג דהאי קרא בשרצים כתיב הא מוקמינן לה בבהמה כדלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:3)
-
-
-**וצריכים הכשר**. וליכא למימר בהאי אבר שסופו לטמא טומאה חמורה [ותנן במשנה ג' פ"ג דעוקצים שזה א"צ הכשר] דאינו מטמא טומאת אבר מן החי עד שימות ושמא לא יבא לידי טומאה חמורה. דשמא ישחטנה. ואין שחיטה עושה ניפול. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:4)
-
-
-**נשחטה הבהמה**. כתב הר"ב. דאסורים באכילה משום ובשר בשדה טרפה. ועי' בפירש הר"ב רפ"ד. ומ"ש ידי נבלה טהרו. וכן לשון רש"י כלומר ידי אבר מן החי דמטמא טומאת נבלה. טהרו.
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:5)
-
-
-**הוכשרו בדמיה**. ע' במ"ב פ"ג דעוקצין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:6)
-
-
-**מתה הבהמה הבשר צריך הכשר**. כתב הר"ב דטומאת נבלה אין בו דמיתה עושה ניפול דכתיב (ויקרא י״א:ל״ב) וכל אשר יפול עליו מהם במותם יטמא למעוטי מאי אילימא למעוטי בחייהם מנבלתם נפקא. אלא ש"מ מיתה עושה ניפול [דה"ק כל אשר יפול מהם במותם על ידי מיתה הויא נפילה מהם אברים המדולדלים בהם] ואין שחיטה עושה ניפול [דלכתוב וכי יפול [*למימרא דשחיטה עושה ניפול] ולא בעי במותם אלא על כרחך למעוטי שחיטה] והאי קרא בשרצים כתיב אם אינו ענין לשרצים דלאו בני שחיטה נינהו [*דאפילו שחיטתם מיתה היא] תנהו ענין לבהמה. גמרא פ"ד דף ע"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:7:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:7:7)
-
-
-**[*ור"ש מטהר**. מסיק הר"ב דארישא קאי ומטהר האבר כל זמן וכו'. וה"ה לבשר כל זמן וכו' וכדמסיים לאפוקי האבר והבשר וכו'. ומ"ש הר"ב ובשתיהן הל' כר"מ. דהיכא דפליגי ר"מ ור"ש עלה בתיקו הלכה כמאן. כמ"ש בס"פ. הלכך פסקינן כר"מ דמחמיר. ועוד דבגמרא בעי' אליביה כו' הכ"מ בפ"ב מהט"מ ובפ"ב מה' אבות הטומאות כתב כן בשם הר"י קורקוס. ושם כתב עוד דבפ' בהמה המקשה מוכח בגמרא דהלכה כמותו]:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:1)
-
-
-**האבר והבשר המדולדלים באדם**. ואע"פ שאין יכולים לחזור ולחיות. הרמב"ם בפ"ב מה' טומאת מת:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:2)
-
-
-**טהורים**. כתב הר"ב דאדם כי ימות כתיב. וכ"כ רש"י ותמיהא לי דכיון דבסמוך מפרשים דמת האדם הבשר טהור דמיתה עושה ניפול. א"כ ממילא שמעינן דאבר ובשר המדולדלים טהורים כדכתבתי לעיל בשם התוספו' וי"ל דאי לאו כי ימות לית לן דמיתה עושה ניפול באדם:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:3)
-
-
-**טהור**. כתב הר"ב דמיתה עושה ניפול ובשר הפורש מן האדם החי טהור. וכן לשון רש"י ומחקתי מן הספר מה שהיה כתוב עוד בפירש הר"ב. והא דבשר הפורש מהאדם החי טהור תנן בהדיא בספ"ו דעדיות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:4)
-
-
-**מטמא משום אבר מן החי**. כתב הר"ב אבל כזית בשר שפירש ממנו כו' תנן לה בספ"ו דעדיות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 9:8:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/9:8:5)
-
-
-**ורבי שמעון מטהר**. כתב הר"ב באבר מן המת נמי כו'. וכ"כ הרמב"ם. ואל תתמה דגדולה מזו מצינו לר"א שאמר שלא אמרו על אבר דמטמא. אלא אבר מן החי כדתנן בפ"ו דעדיות מ"ב. ומ"מ רש"י ותוספות לא פירשו כן אלא דלת"ק באבר מן החי ס"ל דחדא הפורש ממנו טהור. או עצם טהור אבל בשר הפורש טמא וכר"א. או בשר הפורש טהור. ועצם טמא. כר' נחוניא במתניתין ג' פ"ו דעדיות. ור"ש מטהר בין בעצם בין בבשר הפורש ממנו. דסבר כרבי יהושע דהתם דמטהר בשניהם. ואולי דעת הרמב"ם והר"ב ניחא להו לפרושי ר' מאיר אליבא דהלכתא. משום דר"מ מרא דמתניתין טפי מר"ש דהא כולהו סתמי אליביה. מיהו בפ"ד דעירובין [דף מ"ו] איבעי' להו ר"מ ור"ש מאי [כלומר הלכה כמאן] תיקו. והלכך מסתבר כפירש"י והתוספות דלא להפליג במחלוקת. ואתיא ר"ש אליבא דהלכתא דהא לא מכרעה ההלכה בין ר"מ לר"ש:
-
-
-
-## Chapter 10
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:1:1)
-
-
-**ובחוצה לארץ**. [*פירש הר"ב. משום דבעי למיתני בחולין אבל לא במוקדשין כו' וכן פירש"י] ועיין בפירוש הר"ב דר"פ דלקמן [*ומ"ש שם בס"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:1:2)
-
-
-**שהיה בדין ומה אם החולין שאינן חייבין כו'**. בגמ' פריך מה לחולין שכן חייבין בבכורה כו'. ואי מזכרים שכן חייבים בראשית הגז. ואי מתישים שכן נכנסין לדיר להתעשר. ומסיק מלקוח ויתום דפטורים ממעשר:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:1:3)
-
-
-**תלמוד לומר ואתן אותם**. ואי לאו ק"ו לא הוה צריך קרא אף על גב דסתמא כתיב [דמשמע] בין בחולין בין במוקדשין דה"א דבר הלמד מענינו במה הכתוב מדבר בחולין דכתיב לעיל מהאי קרא גז צאנך. וראשית הגז אינו נוהג במוקדשין. תוספות:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:1)
-
-
-**כל הקדשים שקדם מום קבוע להקדשן**. לאו בקדשי בדק הבית איירי. אלא בהקדישן למזבח לדמיהן [וכדמוכח בהדיא בגמרא שאכתוב בסמוך] דאין חילוק בין רישא לסיפא. אלא שזה קדם הקדשו למומו וזה מומו להקדשו ואע"פ שעובר כשמקדיש בעלמום למזבח [כדפירש הר"ב ספ"ח דמנחות] מ"מ אשמועינן דינו. תוספות פ"ב דבכורות [דף י"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:2)
-
-
-**ונפדו חייבין בבכורה**. כתב הר"ב אבל קודם פדיון לא דקדושת דמים מדחה מן הבכורה. וכן לשון רש"י ובגמרא דבכורות גרסינן נמי ומן המתנות. [*וכתב עוד רש"י שם בבכורות קדושת דמים פטורה מן הבכורה כקדושת הגוף דמפרש לקמן מקראי דפוטרת מבכורה וממתנות. ע"כ. והתוספות הקשו עליו דהתם פטרינן בפסולי המוקדשין אע"פ דנפדו. מדאתקיש לצבי ואיל. והכא דוקא בלא נפדו. אלא היינו טעמא דקדושת דמים. משום דכתיב גבי בכור בישראל ובמתנות כתיב מאת העם]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:3)
-
-
-**יוצאין לחולין להגזז ולהעבד וכו' לאחר פדיונן**. דאי קודם פדיונן כיון דקדושת דמים למזבח נינהו. דמחלפא בקדושת הגוף למזבח גזרו בהו רבנן. א"נ דקדשי בדק הבית נמי אסירי בגיזה ועבודה. גמ' דבכורות [*דף י"ד ובפ"ג דף כ"ה קאמר דמדרבנן הוא בקדשי בדק הבית]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:4)
-
-
-**להגזז**. דאילו תמימים ונפדו כתיב תזבח ולא גיזה. כמ"ש הר"ב לקמן. וא"ת אמאי איצטריך למיכתב ולא תגוז בכור (שורך) [צאנך] למיסר קדשים גופייהו בגיזה תיפוק ליה מדאמר גבי פסולי המוקדשים תזבח ולא גיזה ל"ק דאי לא דכתב לא תגוז לא הוה ידענא למאי אתי תזבח למעוטי. אבל השתא דאסורה גיזה בקדשים אתי תזבח לומר אבל גיזה כדקיימא קיימא תוספות פ"ג דמעילה דף י"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:5)
-
-
-**וולדן וחלבן מותר**. פירש הר"ב לאחר פדיונן דאי קודם פדיונן פירש לקמן דולדן אסור. ופירש"י בבכורות אסור בהנאה בלא פדיה ומיקרב לא קרבי דמכח קדושה דחויה אתו דאמם לא הוקדשה למזבח:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:6)
-
-
-**והשוחטן בחוץ פטור**. אפילו קודם פדיון ואפילו הוי מומן קל כגון דוקין שבעין דלגבי קדשים מיחייב השוחטן בחוץ [כדלקמן] הכא פטור משום דלא חלה עליהן מתחלה קדושה כל כך. רש"י בבכורות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:7)
-
-
-**ואין עושין תמורה**. כתב הר"ב. אפילו קודם פדיונן טוב מעיקרו עושה תמורה כו' עיין בפירוש הר"ב משנה ב' פ"ק דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:8)
-
-
-**ואם מתו יפדו**. כתב הר"ב. ואע"פ שאין ראוין אלא לכלבים כו' ואשמועינן נמי דלא בעו העמדה והערכה רש"י ועיין בפירש משנה ג' פרק בתרא דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:9)
-
-
-**חוץ מן הבכור**. כתב הר"ב דבכור ברחם תלי רחמנא כו'. תם קריב בעל מום נאכל לכהן כדפירש הר"ב בסוף משנה א' בפ"ד דבכורות דילפינן מובשרם כו':
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:10)
-
-
-**ומן המתנות**. בגמ' דבכורות [דף ט"ו] אוציא את הבכור שאין שוה בכל [שאינה נוהגת בנקבות כבזכרים] ולא אוציא את המתנות ששוות בכל ת"ל איל:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:11)
-
-
-**וולדן וחלבן אסור**. כתב הר"ב בדאיעבר לפני פדיונו כו'. ואי אתיליד לפני פדיונו אפילו קדם מומן להקדישן נמי ולדן אסור. רש"י. ותמהני דמיניה וביה ה"ל לפרש דאי אתיליד לפני פדיונו מקדש נמי קדיש. דהכי איתא בגמרא דבכורות [שם פ"ב]. ומפיק ליה מאם זכר דגבי שלמים לרבות ולד בעלי מומין:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:2:12
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:12](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:2:12)
-
-
-**והשוחטן בחוץ חייב**. כתב הר"ב ואע"ג דאינן ראוין לפתח אהל מועד כו' ותנן הראוי כו' וכך כתב רש"י. ובבכורות כתב ואמרינן ביומא הראוי כו'. בברייתא מתניא התם פ"ו דף ס"ג. והיינו רישא דמתניתין פרק בתרא דזבחים. והתם מפורש דמהאי קרא לא ילפינן לדחזו ואדחו. אלא כדמפיק במתניתין דהתם בסיפא מלפני משכן ה'. וכ"ש דקשיא על רש"י בבכורות בגמרא שכתב. כדתנן בזבחים פרק [פרת] חטאת [מ"ב] בעלי מומין כו' שהקריבן בחוץ פטור ומפיק טעמא מהאי קרא ואל פתח אהל מועד כו'. וליתא דבהדיא נשנה בעלי מומין כו' בתר דמפקינן מלפני משכן ה' לדחזו ואדחו. ונמצא עוד כיוצא בזה לרש"י והר"ב לעיל רפ"ה:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:1)
-
-
-**בזמן שמאה שוחטים כולן פטורים**. על כרחך כשכולן בעלי מומין איירי דאין שוחטין בכור אא"כ נפל בו מום [ועוד דבמכרו במומו מוקמינן לה כדפירש הר"ב] ומדנתערב ואין מכירין בו. א"כ ג"כ האחרים בעלי מומין הם. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:2)
-
-
-**השוחט לכהן ולנכרי פטור מן המתנות**. גמרא. וליתני הכהן והנכרי פטורין אמר רבא זאת אומרת הדין עם הטבח. כלומר דיכול הכהן לתבוע מתנותיו מהטבח. וילפינן בגמ'. מדכתיב מאת זובחי הזבח. דאפילו טבח כהן במשמע פירש כששחט בהמת ישראל. ודייק מדכתיב מאת יתירא דהמ"ל מאת העם זובחי הזבח. וכתב ב"י סי' ס"א בשם הרשב"א דהא דהדין עם הטבח שאינו יכול לדחות לכהן לומר לאו בעל דברים דידי את אבל לא שאם נתנן לבעלים או לאחר שיהא חייב דקי"ל מזיק מתנות כהונה פטור. כמ"ש הר"ב בס"פ דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:3)
-
-
-**פטור מן המתנות**. דכתיב מאת העם ולא מאת הכהנים. גמרא. וכ"ש דאין נכרי בכלל העם. ומה שכתב הר"ב ואפילו כהן כו' אם הוא טבח כו' דמדרבנן גזרו כשהוא טבח ליתן מתנות כהונה אפילו הבהמה שלו שלא ירגילו טבחי ישראל לשתף כהנים עמהם ליפטר מן המתנות. ועד ג' שבתות דאיכא למימר לדידיה שחיט לא גזרו רבנן ואוקמוהו על דין תורה. ומכאן ואילך גזרו. וכי קבע אמסחתא. מיד מוכח דלאו דידיה שחיט ולכך גזרו לאלתר. תוספות. ומ"ש הר"ב שתים וג' שבתות. גמ'. ויראה דר"ל הכל לפי תואר הענין. לפעמים שתים ולפעמים שלש. לפי ראות הדיין. דאיכא פרסומא דלאו דידיה שחיט [*אבל מצאתי בתוספות פרק במה אשה סוף (שבת דף ס') בשם ר"י דנקט שתים לרבי דאית ליה בהבא על יבמתו [דף ס"ד]. דבתרי זמני הוי חזקה. ותלת לרשב"ג]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:3:4)
-
-
-**ואם אמר חוץ**. פירש הר"ב אם אמר כהן לישראל אני מוכר לך פרה זו חוץ כו' פטור הלוקח שהרי של כהן הן ודכוותה בישראל הוה מחייב הלוקח דכיון שהוא שחטה עליה רמיא למיתבינהו. רש"י דף קל"ד:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:1)
-
-
-**ספק פטור**. גמרא. ורמינהו דתנן [ספ"ד דפאה] שספק לקט לקט. הכא פרה בחזקת פטורא קיימא. קמה בחזקת חיובא קיימא. והרי עיסה [במשנה ו' פרק ג' דחלה] נעשית עד שלא נתגייר כו' ספק חייב. ספק איסורא לחומרא. וספק ממונא לקולא. פירש"י חלה ספק איסורא. שיש בה עון מיתה. הלכך לא סמכינן אחזקה. אבל מתנות אין בהן קדושה אלא דין ממון והמע"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:2)
-
-
-**מן הפרק של ארכובה עד כף של יד**. פירש הר"ב והן ב' עצמות העצם האמצעי. דהיינו מן [הפרק] של ארכובה הנמכרת עם הראש עד מקום שכנגדו בגמל ניכר והעצם העליון המחובר לגוף. *)כוונתו לומר שהעצם העליון המחובר לגוף הוא בכלל הזרוע והוא אחד מב' העצמות [*ועד דתנן היינו ועד בכלל] שהרי כתב במשנה ו' פ"ד ברגלים האחרונים שבין הארכובה והעצם התחוב בגוף יש עצם אמצעי. וזה העצם העליון הוא כף של יד שקורין אספלדון. והוא במקום קולית שברגל. ומ"ש הר"ב והזרוע הימיני כו'. דכתיב ונתן לכהן הזרוע המיומן כו'. אפילו לרבנן דדרשי בפרק גיד הנשה הירך דפשיט בכוליה ירך [כמ"ש שם מ"ג] הכא מודו דלא שייך למדרש הכי. תוספות. ובגמרא והלחיים למאי אתא להביא צמר שבראש כבשים ושער שבזקן תישים והקיבה למאי אתא להביא חלב שע"ג [הקיבה]. וחלב שבתוך הקיבה. דא"ר יהושע כהנים נהגו בו עין יפה ונתנוהו לבעלים טעמא דנהגו הא לא נהגו דידיה הוא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:3)
-
-
-**[*עד סובך של רג**. כתב הרב היינו פרק שבין הקולית ועצם אמצעי וכן פירש"י. וא"כ לר"י אין במתנת הזרוע רק עצם האמצעי לבדו ובהאי פליג את"ק ולכך אני תמה על רש"י שמפרש בפרשת צו גבי שלמים כרבי יהודה. ואמאי שבקיה לתנא קמא והרא"ם לא העיר בזה ושוב הראו לי שכך השיגו סמ"ג בעשין סימן קפ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 10:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/10:4:4)
-
-
-**פיקה**. כתב הר"ב בפירוש האחר שהיא עגולה כו'. ועיין במשנה ו' פי"א דכלים]:
-
-
-
-## Chapter 11
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:1)
-
-
-**[*נוהג בארץ ובח"ל**. כתב הר"ב. ורבותי הורו דבמתנות נמי וכו'. שכן רבי אלעאי פוטר נמי בהו מה"ט דיליף נתינה כו'. וכן פסק רש"י דף קל"ו ע"ב ולפי זה הא דפירש הר"ב בר"פ דלעיל דמשום אבל לא במוקדשים נקט לכולהו וכן פירש"י שם. ה"ה דהמ"ל דבח"ל נקט לאפוקי דרבי אלעאי. ועל כל פנים בח"ל לא היה צריך לומר דנקט אגב. אלא הואיל משום בפני הבית צריך עכ"פ לומר דאגב נקט. קאמרי נמי הכי בח"ל. ומ"ש הר"ב ולא הודו כו'. משום דאשכחן אמוראי טובא דנהגו]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:2)
-
-
-**אבל לא במוקדשין**. כתב הר"ב. אפילו קדשי בדק הבית משום דכתיב. גז צאנך. בגמרא פרכינן עלה מהא דאמרינן דקדשים אפילו של בדק הבית אסורים בגיזה. כמ"ש בפ' דלעיל משנה ב'. ומסיק במקדיש חוץ מגיזה וכחשה דגיזה [*ופי' כחשה דגיזה שהגזיזה הניטלת מכחשת הבשר. ואי לאו דאמר חוץ היה אסור לגוזזה שלא להכחישה. והני חוץ משום קדשי ב"ה נקטי' דאי דקדשי מזבח אפילו כי אמר חוץ לא מהני דאפילו לא קדש אלא אבר ממנה פשטה בכולה. כדאמר ר' יוסי בפ"ק דתמורה משנה ג'. ומסקינן התם דף י"א. דאף לת"ק דינא הכי באבר שהנשמה תלויה בו]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:3)
-
-
-**חומר בזרוע כו'**. וא"ת וליתני נמי הא [דתנן לקמן] לקח גז צאנו של נכרי פטור זה חומר בזרוע ולחיים מראשית הגז. וי"ל דלא תני אלא דברים שזה נוהג [וזה אינו נוהג]. אבל זה פטור וזה חייב לא קתני. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:4)
-
-
-**אלא ברחלות**. ולא בעזים. אף על גב דעזים אקרי נמי צאן דכתיב (בראשית כ״ז:ט׳) לך נא אל הצאן וקח לי משם שני גדיי עזים. תוספות [קל"ז ע"א ד"ה מנה"מ]. ומ"ש הר"ב כתיב הכא גז צאנך. וכתיב התם ומגז כבשי כו'. פרכינן עלה בגמרא ונילף גיזה גיזה מבכור דתניא לא תעבוד בבכור שורך ולא תגוז בכור צאנך (דברים ט"ז) וגו' מניין ליתן האמור של זה בזה כו'. [*כמ"ש במסכת בכורות פ"ג משנה ג'] ומסקינן אלא כדאריב"ל לעמוד לשרת [דסמוך לגז כתיב כדכתב הר"ב במשנה דלקמן] דבר הראוי לשרת. ה"נ דבר הראוי לשרת. פירש"י. לתכלת דבגדי שרד. והתם צמר בעינן ואין צמר אלא של רחלים ע"כ. כמ"ש הר"ב רפ"ט דכלאים. [*והא דכתב רש"י דבגדי שרד. נ"ל דאגב ריהטא לא דק לפרש כראוי שהרי הוא עצמו מפרש בפרשת כי תשא ובפ' פקודי דבגדי שרד אינן בגדי כהונה. אלא הן לכסות הכלים במסעות ואילו קרא דהכא דלעמוד לשרת משמע שעל שירות של הכהן עצמו קאי וכלום היה חסר רש"י אלו פירש דבגדי כהונה. שהרי גם בהם היה תכלת ואדרבא היה ניחא טפי דהא במשנה דלקמן מסיק מהך דלשרת. דאתא לשיעור האבנט של כהן שיש בו תכלת. אלא דלפום ריהטא קסבר דבגדי שרד הם בגדי כהונה ואינן כן. כדכתב הוא ז"ל עצמו וכלעיל]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:1:5)
-
-
-**ברחלות**. אע"ג דכתיב (בראשית ל״ב:ט״ו) רחלים מאתים לשון תורה לעצמה ולשון חכמים לעצמן. כדאיתא בגמרא ד' קל"ז:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:1)
-
-
-**עשויות**. פירש הר"ב שמעשות את בעליהן וכו' דכתיב ביה צאן דמשמע מרובה. דצאן שם המין הוא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:2)
-
-
-**בכל שהן**. כתב הר"ב לאו דוקא כו'. אלא משום דר' דוסא יהיב שיעורא רבה שהמנה מאה זוז כ"ה סלעים. הרי מנה ופרס ל"ז וחצי וחמשה פעמים ל"ז וחצי. קפ"ז וחצי:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:3)
-
-
-**וכמה נותנים כו'**. מפרשינן בגמרא דלאו ארישא קאי אדקתני בכל שהן. אלא מלתא באנפי נפשה היא בישראל שיש לו גיזין הרבה דחלק ששים שבהן יש בו כדי לחלק לכהנים הרבה:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:4)
-
-
-**לא הספיק ליתנו עד שצבעו פטור**. פירש הר"ב דקנייה בשינוי. וה"ל כמזיק מתנות כהונה כו' ופירש"י קודם שנותנן לכהן דפטור. ואע"ג דקנייה בשינוי לא קנה אלא לענין שאין מחזיר גוף הגזילה אבל מ"מ צריך להחזיר לו דמים [*כדתנן בהגוזל קמא]. הכא פטור מאי טעמא אב"א דכתיב זה [דמשמע בעודן קיימות חייב ליתנן אבל אינן קיימות לא חייב הכתוב בהן תשלומין]. ואב"א משום דה"ל ממון שאין לו תובעין. גמ' פרק דלעיל דף ק"ל [ע"ב]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:5)
-
-
-**המוכר חייב**. כתב הר"ב. דא"ל לוקח. מתנה דכהן גבך היא דמסתמא לא זבין המתנות. כדתנן משנה ג' פרק דלעיל. לקח ממנו במשקל נותנן לכהן ומנכה לו מן הדמים. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 11:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/11:2:6)
-
-
-**זה נותן לעצמו וזה נותן לעצמו**. כתב הר"ב דגיזת הלבנות טובה כו'. ועצה טובה קמ"ל דיקנה מן הלוקח כשיעור השחופין או הזכרים ויתן לכהן. גמרא דף קל"ו. ואיתא התם דלרבי אלעאי דגמר נתינה נתינה מתרומה כדפירש הר"ב ריש פירקין. דינא הוא דלא יתן משחופות על לבנות. כמו דאין תורמין ממין על שאינו מינו. והר"ן האריך בזה:
-
-
-
-## Chapter 12
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:1:1)
-
-
-**אבל לא במוקדשין**. דאמר קרא שלח תשלח את האם במי שאתה מצווה לשלחו. יצא זה שאי אתה מצווה לשלחו. אלא להביאו לידי גיזבר. דאף על גב דמרדו לא פקעו קדושתייהו דכל היכא דאיתיה בי גזא דרחמנא איתא. דכתיב (תהילים כ״ד:א׳) לה' הארץ ומלואה. גמרא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:2:1)
-
-
-**עוד טמא פטור מלשלח**. כתב הר"ב צפור טהור. ולא טמא. מסיים הרמב"ם שנאמר (דברים י״ד:י״א) כל צפור טהורה. והכי איתא בספרי פרשת תצא. אע"ג דבגמרא פריך מהכא דמדאיצטריך למימר טהורה מכלל דאיכא טמאה ומשני לא מכלל דאיכא איסורא וכו' ופרכינן מקראי טובא ומשנינן להו:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:2:2)
-
-
-**[*קורא**. פירש הר"ב בערבי קורין לו שונא"ר וכו' וז"ל רש"י עוף טהור הוא ולא זה שקורין *)קוק"א ע"כ]:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:2:3)
-
-
-**רבי אליעזר מחייב**. גמרא אתיא דגירה דגירה. כתיב הכא (ירמיה ט"ז) קורא דגר ולא ילד. וכתיב התם (ישעיהו ל״ד:ט״ו) ובקעה ודגרה ופירש"י מה התם דגירה מעליא דבמינו אשתעי קרא. אף הכא דגירה מעליא:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:1)
-
-
-**מפריחין**. יתכן שדרך העופות שפורחות הרבה ביחד ונמצא כל אחד מפריח לחברו עמו. לכן בא הלשון בהפסול שהוא יוצא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:2)
-
-
-**שנאמר והאם רובצת על האפרוחים או על הביצים מה אפרוחים וכו'**. ואפרוחים וביצים אורחיה דקרא הוא למנקט רבים ברוב קנים. דאי איפכא דבעינן רבים וקן מ"מ לרבות מפריחים ומוזרות. א"כ נכתוב קרא והאם רובצת עליהם. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:3)
-
-
-**אפילו ארבעה וחמשה פעמים**. וכיוצא בזה במ"ט פ"ב דב"מ וע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:3:4)
-
-
-**שנאמר שלח**. לשון הר"ב שנאמר שלח ולעולם משמע. ותשלח דרשינן לה לקמן. וז"ל הרמב"ם שלח מקור והמקור נופל על המעט וההרבה. ועי' בכ"מ שם [פי"ג מה"ש]:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:4:1)
-
-
-**רבי יהודה אומר לוקה כו'**. פירש הר"ב דסבר ר"י שלח מעיקרא משמע משכחת לה שאין לפרש מעיקרא משמע. בגזל. שא"א לומר והשיב קודם שגזל דאם לא גזל מה ישיב. גמרא]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:5:1)
-
-
-**אפילו לטהר את המצורע.** נפקא לן לעיל בגמרא. מדכתיב תשלח מ"מ. ואי לאו קרא סד"א. הואיל ואמר מר גדול שלום שבין איש לאשתו שהרי אמרה תורה שמו של הקב"ה שנכתב בקדושה ימחה על המים. והאי מצורע כיון דכמה דלא מיטהר אסור בתשמיש המטה דכתיב (ויקרא י״ד:ח׳) וישב מחוץ לאהלו שבעת ימים. אהלו זו אשתו. מכאן שאסור בתשמיש המטה. מהו דתימא ליתי עשה דידיה וידחה עשה דשלוח הקן. קמ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:5:2)
-
-
-**קל וחומר על מצות חמורות.** עמ"ש בזה ברפ"ב דאבות:
-
-
-###### Tosafot Yom Tov on Mishnah Chullin 12:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Chullin/r/12:5:3)
-
-
-סליקא לה מסכת חולין
-
-
-
----
-
-# Tosafot Yom Tov on Mishnah Bekhorot
-
-תוספות יום טוב על משנה בכורות
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Kodashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 304, License: Public Domain)
-
-
-## Mishnah Bekhorot, Introduction
-
-###### Tosafot Yom Tov on Mishnah Bekhorot, Mishnah Bekhorot, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/s/Mishnah%20Bekhorot,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/s/Mishnah%20Bekhorot,%20Introduction/r/1)
-
-
-אחר חולין סידר בכורות על הסדר הכתוב כמו כן. כי אחר שאמר רק בכל אות נפשך. אמר לא תוכל לאכול בשעריך מעשר דגנך תירשך ויצהרך ובכורות בקרך וצאנך. הרמב"ם:
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:1)
-
-
-**הלוקח עובר חמורו של נכרי והמוכר לו וכו'**. כל הני למה לי. צריכי דאי תנא לוקח ה"א משום דקא מייתי לה לקדושה [פירשו התוספות קדושת בכורה] אבל מוכר דקא מפקע לה מקדושה אימא לקנסיה קמ"ל [כלומר דלא נימא נחייביה בבכורה משום קנס. כ"מ פי"ב מה' בכורים] וכתבו התוספות דהמ"ל אי תנא לוקח. משום דלא עבד איסורא. אבל מוכר דעבד איסורא כדקתני אע"פ שאינו רשאי אימא לקנסיה [ומיהו] חד מתרי טעמי נקט. ע"כ. והמשתתף לו למה לי לאפוקי מדר' יהודה דאמר שותפות נכרי חייב בבכורה קמ"ל דפטורה מן הבכורה. והמקבל למה לי. משום דקא בעי למיתני והנותן לו בקבלה דאיצטריך הואיל ועיקר בהמה דישראל היא לקנסיה דלמא אתי לאחלופי בבהמה אחריתי [שאין לנכרי חלק בהן. ולא בולדותיה] קמ"ל. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:2)
-
-
-**עובר חמורו**. כתב הר"ב איידי דזוטרן מיליה כו'. גמרא רפ"ב. ומיהו איכא נמי דיני דמתניא בבהמה טהורה ואיתנהו נמי בטמאה כגון המקבל צאן ברזל כו'. וז"ל הטור סי' שכ"א וכל דיני שותפות הנכרי בטהורה כן דינו בטמאה וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:3)
-
-
-**אף ע"פ שאינו רשאי**. ל' הר"ב מפני שנעשית בה מלאכה בשבת. וכן לשון רש"י. ולפום ריהטא נקט רש"י. כמו שמפרש בפ"ק דע"ז מ"ו והתם ניחא. משום דבגמרא ס"ד דטעמא דמתניתין הכי הוא. ופריך ליה ונעבד כיון דזבנה קנייה. ומסקינן גזירה אטו שכירות ושאלה. וכדפירש הר"ב שם ובמ"ב פ"ד דפסחים. והכא דלא איתמר עלה בגמרא כלום. ה"ל לרש"י לפרש כפי האמת שמא ישאיל או ישכיר. וכ"ש שהר"ב ה"ל לפרש כן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:4)
-
-
-**והמשתתף לו**. כתב הר"ב. אפילו חלק הנכרי מסוים וידוע כו' כל זמן שאם יחתך ממנו אותו אבר תשאר הבהמה בעלת מום. וא"ת והיכי משכחת לה שיחתך שום אבר ולא תהיה בעלת מום שכתב בהיה לו אבר אחד אם אפשר שיחתך. ולא יהיה בעל מום. וי"ל דמשכחת לה כגון שהיה יתר כמין אצבע בידיו או ברגליו ואין בו עצם שאם חתכו כשר. ב"י טור י"ד סי' ש"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:5)
-
-
-**כהנים ולוים פטורים מק"ו**. אם פטרו של ישראל במדבר וכו'. ולדורות מנלן אמר קרא (במדבר ג) והיו לי הלוים והיו בהווייתן יהו. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:1:6)
-
-
-**אם פטרו של ישראל**. פירש הר"ב כדכתיב קח את הלוים וגו'. [כהנים] מנלן כדריב"ל דאריב"ל בכ"ד מקומות נקראו כהנים לוים וזה אחד מהן והכהנים הלוים בני צדוק (יחזקאל מ"ד) גמ':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:1)
-
-
-**וחמור שילדה**. עי' מ"ש במ"ד פ"ה דב"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:2)
-
-
-**[*שילדה כמין סוס**. והרא"ש ז"ל דייק מדקתני לקמן ומה הם באכילה ול"ג ומה הוא. וכן מדקתני לקמן וטמאה שילדה כמין בהמה טהורה אסורה באכילה אלמא דברישא איירי נמי בכה"ג. והלכך הגי' שילדה כמין פרה. ומה שנכתב בספרים שילדה כמין סוס. אגב שיטפיה דברייתא הוגה ג"כ במשנה בספרים. ובברייתא תנא כמין סוס לאשמועינן כו'. ע"כ. והצריכותא שכתב הר"ב אינה בסוגיא אמתניתין אלא אברייתא. ומיהו גירסת הר"ב מהו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:3)
-
-
-**כמין סוס**. כתב הר"ב אימא חמור אדום הוא ומסיים רש"י סתם סוסים אדומים הם]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:4)
-
-
-**עד שיהא היולד חמור והנולד חמור**. עיין בפ"ב משנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:5)
-
-
-**היולד**. האם. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:6)
-
-
-**[*ומה הם באכילה**. והר"ב העתיק מהו ולעיל כתבתי בחילוף הנוסחאות האלו. ובתוספות יש ט"ס בזה]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:7)
-
-
-**בהמה טהורה שילדה כמין בהמה טמאה מותר באכילה כו'**. דת"ר אך את זה לא תאכלו ממעלי הגרה וממפריסי הפרסה. (ויקרא י"א) יש לך שהוא מעלה גרה ומפריס פרסה ואי אתה אוכלו ואיזה זה טהור שנולד מן הטמא. או אינו אלא טמא הנולד מן הטהור. ומאי ממעלי הגרה וממפריסי הפרסה. [ה"ק] דבר הבא ממעלי הגרה וממפריסי הפרסה לא תיכול ת"ל גמל טמא הוא הוא טמא ואין טמא הנולד מן הטהור טמא אלא טהור. והא דקתני שהיוצא כו' סימנא בעלמא דלא תחליף לך [גרסתך(בשכחה)] [במשנה] דלא תימא זיל בתרי' דידי' והאי טהור מעליא הוא. והאי (טהור) [טמא] מעליא הוא אלא זיל בתר אימיה. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:8)
-
-
-**שהיוצא מהטמא טמא**. כתב הר"ב ודבש דבורים וצרעין מותר וכו'. כדתנן במשנה ד' פרק בתרא דמכשירין. ועיין שם. ומ"ש הר"ב וחלב האדם מותר כשפירש נפקא לן בברייתא בגמרא פ"ה דכתובות דף ס'. הוא טמא ואין חלב מהלכי שתים טמא. ואמרינן עלה כשפירש אבל לא פירש אסור מדרבנן. וכ' הרא"ש דטעמא משום דאתי לאחלופי [בחלב] בהמה טמאה. [וכן בשר אדם] כיון דאין דרך לאכול בשר אדם מיחלף בבהמה טמאה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:9)
-
-
-**דג טמא שבלע דג טהור**. כתב הר"ב אע"ג כו' כיון דרוב דגים משריצים במינן. פירוש דדג טמא משריץ בגופו עוברו כשאר בהמה וחיה. אלא דרוב משריץ במינו וזה השריץ מין אחר כמו שבלע כו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:2:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:2:10)
-
-
-**וטהור שבלע דג טמא אסור באכילה**. תימא במסכת אהלות [ספי"א] (מנו) [צ"ל תנן] בעופות ובדגים כדי שתפול לאור ותשרף אלמא חשוב עיכול וה"נ לשתרו. ויש לחלק בין איסור לטומאה. עי"ל דיש להחמיר כר"י בן בתירא דבעי מעל"ע והכא בלא שהה שם כדי עיכול תוס':
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:1)
-
-
-**חמור שלא ביכרה וילדה שני זכרים**. מתניתין דלא כר' יוסי הגלילי דאמר [מתניתין ו' פ"ב] דאפשר לצמצם. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:2)
-
-
-**מפריש טלה אחד לעצמו**. פי' הר"ב ומפקיע עליו קדושת הפטר חמור. דלפוטרו ממצות עריפה לא היה צריך להפריש מספק (כיון) [כמו] שאין נותן לכהן מספק כמו כן אינו עורפו מספק. תוספות. ובגמרא מתניתין רבי יהודה דס"ל פטר חמור אסור בהנייה ואפילו מחיים. והכי אפסיק הלכתא בגמרא דף י"א ובפירוש הרמב"ם יש טעות. ובנא"י הוא כהוגן ואעתיקה בס"פ. וטעמיה דכיון שהקפידה עליו התורה לאפקועי לאיסוריה בשה ולא באחר. ודאי אסור בהנייה. ופרכינן והרי מעשר שהקפידה עליו התורה בכסף צורה ותנן [בפ"ב דקדושין מ"ח] במזיד קידש. ומשנינן בפטר חמור נמי מקדשה כדר' אלעזר דא"ר אלעזר אשה יודעת שאין מעשר שני מתחלל על ידו ועולה ואוכלתו בירושלים ה"נ אשה יודעת דפטר חמור איסורא אית ביה ופרקה ליה בשה. ומקדשא בהנך דביני ביני ששוה החמור יותר מן השה. ובקדושין פ"ב משנה ט' מפ' הר"ב בפטר חמור דאסור בהנאה דיליף מעגלה ערופה. היינו כי היכי דלוקמי לההיא מתניתין אפילו לר"ש דפליג אדר"י. ומודה לאחר עריפה וע' בס"פ והכי איתא התם בהדיא בגמרא. ומה"ט נמי לא פירש הר"ב שם מ"ח בקידש במעשר. שני. טעמא דהכא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:3)
-
-
-**וילדו שני זכרים נותן שני טליים לכהן**. הכא ניחא דאיצטריך לאשמועינן אין פודה וחוזר ופודה כל זמן שלא נתן ליד כהן [ע' בפי' הר"ב דמתני' דלקמן]. אבל לקמן פ"ב [מ"ז] דקתני כה"ג גבי בכורות בהמה טהורה ליכא למימר הכי. י"ל קמ"ל דלא תלינן להעמיד הממון בחזקת בעלים שהאחת טנפה ונמוח הולד ואחת ילדה שני זכרים. ומיהו לקמן פ' יש בכור [מ"ד] קתני כה"ג גבי נשים ליכא למימר הכי שכל אחת יודעת בעצמה מה שילדה. וי"ל אגב דתנייה הכא תנייה התם. א"נ ניחא ליה לפרש כל גווני ואף ע"ג דלא צריכי. כדקתני זכר ונקבה ניתן א' לכהן דלא צריכי כלל. תוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:4)
-
-
-**נותן טלה אחד לכהן**. כתב הר"ב ואאידך דהוי ספק דשמא הנקבה יצאה תחלה מפריש טלה והוא לעצמו. ולא חש לאדכורי תנא דמתניתין. משום דכבר אשמועינן בבבא קמייתא דבמקום הספק מפריש טלה והוא לעצמו. ובבבא דסיפא דאחת ביכרה ואחת לא ביכרה דתנא זכר ונקבה מפריש טלה והוא לעצמו ולא תנא אין לכהן כלום. משום דבעי לאסוקי עלה שנא' ופטר חמור תפדה בשה. ועוד שני זכרים ונקבה. הואיל ותנא דינא דנתינת טלה אחד לכהן לא אדכר הפרשת טלה אחד לעצמו. דלא אדכר ליה תנא דמתני' אלא במקום שאין שם נתינה לכהן. ועוד כיון דפריש ותני זכר ונקבה או שני זכרים ונקבה לא תנא אלא דפסיקא ליה לתרווייהו דהיינו נתינת טלה אחד לכהן. ולעולם בשני זכרים ונקבה מפריש טלה והוא לעצמו ואע"ג דלגבי הפרשת טלה אחד ה"ל תרי ספיקי שמא אחת ילדה שני זכרים ואחת ילדה נקבה. ואין כאן אלא נתינת אחד לכהן. ואף את"ל אחת ילדה זכר ואחת ילדה נקבה וזכר. שמא יצתה נקבה תחלה. אפ"ה כיון דאפשר ליה בתקנתא דהפרשת טלה אחד ולא קמפסיד ולא מידי שהרי הוא חולין והוא לעצמו. לית ליה למסמך אהיתרא דתרי ספיקי. דאשכחן נמי דעל רובא לא סמכינן ליפטר מדין טלה והוא לעצמו. ואע"פ שיש כאן רובא לפטורה דמחצה יולדת נקבה תחלה ונהי נמי דילדה זכר תחלה מיעוטא נפיק מקצת נקבה בהדי זכר מקמי דנפיק ליה רוב ראשו דזכר וה"ל חציצה ואע"ג דאמר רב אשי מין במינו אינו חוצץ [כמ"ש במ"ו פ' דלקמן] ה"מ זכר וזכר דתרווייהו מין חיוב בכורה אבל בנקיבה לא פשיטא לן דנימא הכי. דאיבעיא לן בפ' בהמה המקשה כרכתו אחזתו והוציאתו מהו ולא אפשיטא. ועוד מדדייק גמ' [כמ"ש לעיל] מתניתין דלא כר' יוסי הגלילי שמעינן וכו'. הרא"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:3:5)
-
-
-**אין כאן לכהן כלום**. כתב הר"ב שהרמב"ם סובר דאפילו טלה לעצמו אינו צריך להפריש אע"ג דבזכר ונקבה או שני זכרים ונקבה לא ממעיט מהפרשת טלה אע"ג דאיכא נמי תרי ספיקי כמ"ש בשם הרא"ש. תירץ והכ"מ די"ל דשאני ב' זכרים ונקבה. דמתוך שהוא צריך לעשות בהם מעשה ליתן טלה אחד לכהן אמרינן ליה דיפריש טלה אע"ג דתרי ספיקי הוא. אבל בב' נקבות וזכר. או ב' זכרים וב' נקבות. כיון דא"צ לעשות מעשה ליתן שום טלה לכהן. לא אמרינן שיפריש טלה לעצמו מאחר דתרי ספיקי הוא. ע"כ. ומ"ש משום דאיכא בכל חד מהנך ספיקי טובא כו'. השיג הראב"ד [ספי"ב מה' בכורים] שהכל נכנס בספק א' שהוא שמא הזכר יצא אחר הנקבה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:1)
-
-
-**וילדו שני זכרים**. ונתערבו. הרמב"ם סוף הלכות בכורים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:2)
-
-
-**שנאמר ופטר חמור וגו'**. ארישא קאי. כלומר מנלן דפדיון פטר חמור בשה. שנאמר ופטר חמור וגו' רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:3)
-
-
-**זכר ונקבה**. בין שה [זכר] בין נקיבה. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:4)
-
-
-**גדול וקטן תמים ובעל מום**. תפדה תפדה ריבה אי תפדה תפדה ריבה אפילו כל הני [עגל חיה כו' דממעטינן במתניתין דלקמן] נמי. א"כ שה שה [*כלומר ג"ש דלקמן] מאי אהני ליה. גמרא דף י"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:5)
-
-
-**[*ופודה בו פעמים הרבה**. וטעמו מסקינן לעיל בסוגיא דף ד' ע"ב. דמדכתיב (במדבר ג׳:מ״ה) ואת בהמת הלוים תחת בהמתם. ואע"ג דאשכחן בהמה רבה גבי ננוה. מ"מ הכא ליכתב קרא. או בהמה תחת בהמה. או בהמתם תחת בהמתם. מאי בהמה תחת בהמתם. ש"מ חד פוטר טובא. ומ"ש הר"ב. אם חזר כהן ונתנו לו. כך פירש"י. דבעודו ביד ישראל א"א לפרש. דא"כ למה נותן שני טלאים כשילדו שני זכרים כדתנן במתניתין דלעיל. אבל התוספות לעיל שם בשם ר"ת כתבו דהכא בספקות מיירי. כמו הסיפא נכנס לדיר כו'. והשתא אפי' כשהוא עדיין ביד ישראל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:4:6)
-
-
-**נכנס לדיר כו'**. פירש הר"ב כגון ישראל שהיה לו עשרה ספק כו'. וה"ה שאם היה לו כו' והא דפירש מתחלה בעשרה היינו טעמא דהכי תנו רבנן [דף י"א] כיצד אמרו נכנס לדיר כו' בישראל שהיה לו עשרה כו'. וא"ת תקשה הברייתא. כבר תרצו התו' דנקטה עשרה לרבותא. אע"ג שכולן פטר חמור כולם נכנסים לדיר להתעשר]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:1)
-
-
-**אין פודין לא בעגל כו'**. נאמר כאן שה. ונאמר להלן [בפסח] שה. מה להלן פרט לכל השמות הללו. אף כאן פרט לכל השמות הללו. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:2)
-
-
-**ולא בחיה**. לשון הר"ב צבי ואיל. בקמץ יו"ד איל שכן הוא בכתוב כצבי וכאיל. וכן איל וצבי ויחמור קמוץ. אבל איל שהוא מין בהמה כולם היו"ד חרוקה [*אם לא באתנח. או בסוף פסוק:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:3)
-
-
-**ולא בטרפה**. פירש הר"ב כגון שנחתכו כו'. וכפירש"י. ופשיטא לי מלתא דנקטו הכי לפי שהוא טריפות הנראה וניכר. אבל ודאי אי הוה טריפות אחרת נמי הפדייה שפדה בו אינו כלום. והטור השמיט. ולא ידעתי למה. שהרי גם הוא כן בגי' הרא"ש אביו ז"ל]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:4)
-
-
-**כוי**. לשון הר"ב בריה בפני עצמה היא ספק חיה ספק בהמה כלומר ולא הכריעו בו חכמים אם הוא חיה או בהמה. כמ"ש הר"ב [*במ"ח פ"ב דבכורים] ועי' ספ"ה דנזיר ומ"ש שם בס"ד מסוגיא דרפ"ה דכריתות]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:5:5)
-
-
-**עד שיפריש שה תחתיו**. כתב הר"ב ולפי שהכהנים חשודים כו' דמורה בה התירא. דקסבר כיון דשה שאפריש תחתיו יהא שלי. למה לי לפדותו:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:6:1)
-
-
-**כחמש סלעים של בן**. פירש הר"ב דחייב באחריותו. כדתנן פ"ח משנה ח':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:6:2)
-
-
-**וחכ"א אין חייבים באחריותו**. כתב הר"ב אך פדה תפדה כו'. לפדייה הקשתיו ולא לדבר אחר. וכ"כ הרמב"ם. וכן כתבו עוד גם שניהם ברפ"ז דעדיות. ותימה דא"כ למאי הוקש כלל דלפדייה גופה בהדיא כתיב ובגמרא לא אמרו לפדייה הקשתיו. אלא לר"א אסיפא דיקבר. כמ"ש שם בס"ד. ובהדיא אמרינן בגמרא. אדרמי ברייתות אהדדי בזמן פדיון פטר חמור. וקאמר רבא. הא ר"א דמקיש הא רבנן דלא מקשי. הלכך טעמייהו דרבנן דלא ס"ל להקישא כלל. והא דפירשו הרמב"ם והר"ב בר"פ. אך פדה תפדה וגומר. כל שישנו בבכור אדם ישנו בבכור בהמה טמאה. ורבא אמר הכי התם בגמרא. לאו הקישא דפדייה הוא. אלא שלא חייבה התורה בבכור בהמה טמאה אלא למחויב בבכור אדם אבל פדייה עצמה לא הוקשה כלל לרבנן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:6:3)
-
-
-**ר"א אומר יקבר**. בגמרא פריך אביי. כיון דר"א ס"ל היקשא אי מה בכור אדם מותר בהנאה קודם פדייה. אף בכור בהמה טמאה מותר ואמאי יקבר. וליכא למימר דיקבר כבכור אדם ולא משום דאסור בהנאה. דהא אדם פשוט נמי בעי קבורה ולא משום בכור נגעו בו דיקבר. אלא אמר רבא אמר קרא אך פדה תפדה לפדייה הקשתיו [שחייב באחריות פדיונו] ולא לדבר אחר [להנאה]:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:1)
-
-
-**[*לא רצה לפדותו**. ולא ליתנו לכהן. טור סימן שכ"א]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:2)
-
-
-**וקוברו**. לשון הר"ב לפי שאסור בהנאה לאחר עריפה וכ"כ הרמב"ם. וכלומר לדברי הכל דלהלכה אף מחיים אסור בהנאה וכמ"ש במשנה ג'. וכך ראיתי בנא"י בפירוש הרמב"ם דמסיים לדברי הכל וגם בפירוש הרמב"ם למשנה ג' שבנוסח שלנו כתוב אבל הנאת גופו אינו אסור אלא אחר עריפה. מצאתי בנא"י וכן הנאת גופו קודם עריפה ואחר עריפה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:3)
-
-
-**בראשונה שהיו מתכונים כו'**. עיין מ"ש במשנה ג' פי"א דיבמות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 1:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/1:7:4)
-
-
-**מצות גאולה באדון הוא קודם כו'**. שנאמר ואם לא יגאל וגומר. והר"ב כתב שהוא מוסיף את החומש. והכי תנן במ"ב פרק ח' דערכין והתם [דף כ"ז] פריך לה דתיפוק ליה דמצות גאולה באדון. ומשני חדא ועוד קאמר:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:1:1)
-
-
-**הלוקח עובר פרתו כו'**. כולה מתניתין מפורש רפ"ק:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:1:2)
-
-
-**כהנים כו' חייבים**. ואע"פ שהכהן הוא שיאכל הבכור חייב הוא להקריב ולאכול אותו בקדושה כפי התנאים שזכרנו ביאורם בה' מזבחים. הרמב"ם:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:2:1)
-
-
-**כל הקדשים כו'**. כתב הר"ב. הנך תרתי בבי פירשנו לעיל במס' חולין פ"י משנה ב'. ושם כתב רש"י דהכא תני לה משום מתנות והכא משום בכורה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:4:1)
-
-
-**המקבל צאן ברזל כו'**. פירש הר"ב ששם לו הנכרי כו' וברפ"ז דיבמות מפרש הר"ב למה נקראו צאן ברזל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:4:2)
-
-
-**ולדות פטורין**. אפילו לאחר שחלק עם הנכרי בולדות. טור סי' ש"ך. וכלומר בתוך ימי משך זמן השומא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:4:3)
-
-
-**העמיד ולדות תחת אמותיהן כו'**. פירש הר"ב שפתח לו פתח כו' השתא אלימא יד נכרי כו'. וכן פירש"י. וטעמם דהא בלא פתחו יש לנכרי שייכות בולדות ומכיון דפתח לו אתי לטפויי ליה. וכה"ג אשכחן ברפ"ג דב"מ:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:5:1)
-
-
-**רחל שילדה כמין עז כו'**. פירש הר"ב. דכתיב אך בכור שור עד שיהא הוא שור ובכורו שור. גמרא ואיתא נמי בפ"ק דף ה'. ומסיימים בה בכור כשב שיהא הוא כשב ובכורו כשב בכור עז שיהיה הוא עז ובכורו עז יכול אפילו יש בו מקצת סימנים ת"ל אך חלק. ומסיק דמדה"מ למכתב אך בכור שור כשב ועז. בכור בכור למה לי. אלא למדרש בכולהו כדאמרן. ומסקינן נמי דתנא דהתם דנסיב בפרה שילדה כמין חמור כו'. מפטר פטר ב' פעמים דס"ל גלי רחמנא בקדושת דמים. וה"ה לקדושת הגוף ומצריך הא דבכור לדרשא אחריתא ודמפיק בכור לדרשא דהכא ס"ל דגלי רחמנא בקדושת הגוף וה"ה לקדושת דמים ומצריך פטר פטר לדרשא אחריתא. ואין להאריך בזה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:5:2)
-
-
-**ואם יש בו מקצת סימנים חייב**. הה"נ בפרה שילדה כמין חמור. אבל ילדה כמין סוס א"נ חמורה שילדה כמין סוס לא אפשיטו. בגמ':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:1)
-
-
-**וחכ"א א"א**. פירש הר"ב א"א לצמצם שיצאו שני ראשיהן כאחד כו'. ובגמ' פ"ק דף ט'. הא איכא חציצת אחיו בינו לבין הרחם. וכתיב פטר כל רחם. עד שיפטור כל הרחם [וא"כ אפילו ראשון לא יהא קדש] ולר"י ליכא למפרך. דכיון דתרווייהו קדשי כחד דמו. אמר רב מין במינו אינו חוצץ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:2)
-
-
-**משמנין ביניהן**. פירש הר"ב השומן כו' ועיין מ"ש בספ"ז דב"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:3)
-
-
-**והשני ירעה עד שיסתאב**. פירש הר"ב. והשני שנשאר לישראל וכו'. ובאותו של כהן לא צריך למימר כו' דבזמן הזה קמיירי. א"נ בזמן הבית מיירי ודכהן לא חזי להקרבה וספק בכור הוא ואיכא (למימר) [למיחש] משום חולין בעזרה לפיכך [יאכל] נמי במומו. והאי דנקט של ישראל ירעה עד שיסתאב משום דבעי למימר וחייב במתנות גבי ישראל. דאילו כהן פטור מן המתנות לגמרי. כדמפרש בשחיטת חולין בפרק הזרוע והלחיים (חולין דף קל"ב). הלכך תנא כולה מתניתין בישראל. מיהו דכהן נמי ירעה עד שיסתאב ויאכלנו במומו. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:4)
-
-
-**וחייב במתנות**. סתם משנה היא זו. רש"י. ואע"ג דוהשני ירעה וכו'. דברי ר"ע הן. מפרש רש"י לעיל דמשום וחייב במתנות נסיב לה בדישראל. ר"ל דרבי שסדר המשניות נסיב בדר"ע והשני כו'. משום דבעי למתני בתר הכי וחייב במתנות. ועיין משנה ח':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:5)
-
-
-**רבי יוסי פוטר**. כתב הר"ב דהוי כאילו זכה כהן כו' שאע"פ שלא זכה עשו שאינו זוכה כזוכה. כחכמים בפ"ה דפאה משנה ב'. והיינו טעמא דפסק הר"ב כר"י. וכן פסק הרמב"ם בפירושו גם בחבורו פ"ט מה' בכורים פסק כך בהדיא. ואשתמיטתיה להב"י שבסימן שי"ח כתב שמדברי הרמב"ם בפ"ה מה' בכורות נראה שפסק כרבי יוסי. ע"כ. ולא עוד אלא שלא ראיתי בפ"ה מה' בכורות. מדברי הרמב"ם. שום דבר מענין זה. וא"ל שיש ט"ס בדבריו ושצ"ל פ"ט מה' בכורים דהא התם בהדיא כתב הרמב"ם כן. ולא ה"ל לכתוב שנראה כו'. ובטעם פסק הלכה כר' יוסי. כתב הב"י משום דבמשנה ח' אפליגו ר"מ ור' יוסי במלתא. וקי"ל ר"מ ור' יוסי הלכה כר"י. ואע"ג דברישא סתם לן תנא כר"מ ה"ל סתם. ואח"כ מחלוקת ע"כ. אבל בכ"מ פ"ט מהלכות בכורים. כתב דטעמא משום דבפ"ק דמציעא [דף י"ב] פסק שמואל כרבי יוסי דאמר עשו שאינו זוכה כזוכה וכו' ע"כ. וזה כמ"ש.
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:6)
-
-
-**[*רבי טרפון אומר יחלוקו**. פי' הר"ב דהדר ביה ר"ט כו' דלשניהם יש חלק בשניהם. דמסקינן בסוגיא. דנחלקו בכגון שהבכור חי עומד בחצר בה"ב וכהן רועה כל בהמותיו של בה"ב. ר"ט סבר אקנוי אקניי ליה בה"ב לכהן מקום בחצרו כדי שיזכה הכהן בבכורות כשיוולדו מיד דתקני ליה חצרו דניחא ליה לאינש דתעביד מצוה בממוניה שיגדלו בכורותיו של כהן בחצרו וה"ל חצר של שניהם הלכך חולקים דברשות שניהם עומד. ור"ע סבר כיון דאית ליה פסידא היכא דאיכא ספיקא. דמפסיד בעל הבית אי קיימא חצר ברשות כהן. לא מקני ליה מדעם]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:6:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:6:7)
-
-
-**זכר ונקבה אין כאן לכהן כלום**. כתב הר"ב והכא אפילו ר"ט מודה כו'. כ"כ רש"י. והתוס' כתבו דאף ר"י הגלילי מודה. ואפילו יצאו שני ראשים כאחד קאי דכיון דנקבה יצאה עמו בטלה בכורתו לגמרי וכו':
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:7:1)
-
-
-**וילדו שני זכרים שניהן לכהן**. עיין מ"ש בשם התוס' בפ"ק משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:7:2)
-
-
-**רבי טרפון אומר הכהן בורר לו את היפה**. דמסתמא דילידא חדא שביח טפי. ובהכי עביד צריכותא בגמרא, דקמ"ל דאף בזו פליג ר"ע:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:8:1)
-
-
-**רבי טרפון אומר הכהן בורר לו את היפה**. דמסתמא הך דלא בכרה שביח טפי. ובה"נ עביד צריכותא, דקמ"ל אף בזו פליג ר"ע:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 2:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/2:9:1)
-
-
-**[והשני משום שקדמו אחר**. דבכור משמע ליה לכל מילי כדמסיק אביי בסוגיא.]
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:1)
-
-
-**מכאן ואילך ספק**. ובגמרא [אמאי ספק] הלך אחר רוב בהמות ורוב בהמות מתעברות ויולדות בתוך שנתן והא ודאי מילד אוליד. ומסיק רבינא כי אזלינן בתר רובא. ברובא דלא תלי במעשה. אבל רובא דתלי במעשה. כגון עובר הבהמה דתלי בהרבעה. ואיכא למיחש שמא לא [עלה] עליה זכר. לא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:2)
-
-
-**זה הכלל כו'**. לא לאתויי אלא נקוט האי כללא קאמר. וכדאמרינן בגמרא פ"ג דמגילה אמתני' ב' כמו שכתבתי שם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:3)
-
-
-**ששפעה חררת דם הרי זו תקבר**. ונפטרה מן הבכורה שחזקתה שהולד בתוכה ורבה עליו הדם. והפסידו ובטל. רמב"ם פ"ד מהלכות בכורות ואפרשיהו במ"ד פ"ג דנדה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:1:4)
-
-
-**הרי זו תקבר**. פי' הר"ב. להודיע שנפטרה כו'. דמשום עצמה אין בה קדושה. דסמוך מיעוטא דנדמה. למחצה דנקיבות כמ"ש הר"ב סוף פרק ד' דחולין במבכרת שהפילה שליא דישליכוה לכלבים. אלא הכא היינו טעמא דקוברה כדי לפרסם לפי שאין הדבר ידוע שתהא חררה פוטרת. אבל שליא א"צ פרסום. דכיון שאין שליא בלא ולד הכל יודעים שנפטרה מן הבכורה. הר"ן שם וכ"כ התוס':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:2:1)
-
-
-**אין חוששין שמא בנה של אחרת היה**. פי' הר"ב דנימא הך בהמה לא ילדה מעולם כו'. ואי משום דאית לה חלב האיכא מיעוטא דחולבות. וכן לשון רש"י. ומשמע דאיכא למיחש למיעוטא אלא הכא לא אמרינן שאהבה כו'. וקשיא דלא קי"ל כר"מ דחייש למעוטא כדאיתא במ"ד פ"ב דע"ז ושם רפ"ג והכא פסקינן כרשב"ג. אלא כדמסקי התוס' שם בע"ז דף מ' ע"ב. וכאן ד' כ' וכן כתב הרא"ש. דהכא שראינוה חולבת קודם לידה דודאי הוחזקה מן המיעוט. אבל ודאי בשאר בהמות חלב פוטר:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:1)
-
-
-**עושה מקום בקופיץ**. כתב הר"ב ובגמרא מפרש תני לקופיץ וכו'. וא"ת דבמשנה ג' פ"ח דשקלים מוכח דאין רגילין לשחוט בקופיץ. כתבו התוס' דנקט הכא קופיץ משום דבעי עשיית מקום טפי מסכין וצריכה עשיית מקום גדול כדי שיהא נוח לחתוך ולשחוט לפי שאין קופיץ נוח לחתוך בלא עשיית מקום ומטעם זה נמי נקט בכור ולא סתם קדשים [דה"ה לשאר קדשים רמב"ם פ"ק מהלכות מעילה. ועוד נ"ל דאם אסרה תורה בפסולי המוקדשים כדלעיל פ"ב במשנה ב' ובפי' הר"ב דמתני' דלקמן. כ"ש במוקדשים גופייהו] לפי שהקדשים נשחטים בעזרה יש שם סכינים מזומנים וא"צ עשיית מקום. ועי"ל דנקט בכור. לפי שנוהג בזמן הזה. וגם דרך להיות צמרו גדול מתוך שמשהה אותו עד שיפול בו מום כי ההיא דתנן בפ"ה [מ"ג] מעשה בזכר של רחלים זקן ושערו מדולדל וצרי' עשיית מקום טפי מטלאים ועזים. ועוד משום דלאו דלא תגוז בבכור כתיב ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:2)
-
-
-**[*ותולש השער**. כתב הר"ב ואין כאן משום לא תגוז בכור צאנך. ואיכא למידק אמאי תנן שער דהא בצאן צמר מקרי והכי תנן בסוף מתניתין דלקמן צמר המדולדל. ונ"ל דמלתא אגב אורחיה קמ"ל דלא תגוז שייך נמי בבכור שור וכדתניא [דף כ"ה.] מנין ליתן את האמור של זה בזה ת"ל לא תעבוד ולא תגוז ופירש"י וי"ו מוסיף על ענין ראשון [וילמדו] שניהם זה מזה]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:3)
-
-
-**שלא יזיזנו ממקומו**. שלא יאמרו [גזיזה] עביד בקדשים אלא יניחנו מסובך עם הצמר מכאן ומכאן. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:3:4)
-
-
-**וכן התולש את השער**. וכך העתיק הרמב"ם בפירושו והיינו דצריכי הרמב"ם והר"ב לפרש ואפילו לכתחלה ובגמרא איבעיא להו ודייק מדתנן וכן דאי קאי אשלא יזוז. השתא ומה שוחט דשחיטתו מוכחת עליו לא יזיזנו לראות מום מבעיא אלא לאו אתולש שמע מינה דלכתחלה. ואי איתא דגרסינן וכן תולש הוא גופא לישנא דלכתחלה הוא:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:4:1)
-
-
-**עקביא בן מהללאל מתיר**. מפורש בפ' ה' דעדיות משנה ו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 3:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/3:4:2)
-
-
-**ואת שאינו נראה מן הגזה אסור**. פי' הר"ב כמי שנשר לגמרי קודם שחיטה וסתמא כרבנן כו' וכרבי יהודה דבשחיטה פליגי דאי כרבי יוסי ובשחטו הא לכ"ע שרי ואלא במת לרבנן אידי ואידי אסור. ואי עקביא. איפכא מיבעי ליה נראה עם הגיזה אסור דמיתה קאסרה ליה ובעי קבורה. ואינו נראה עם הגיזה מותר דמעיקרא תליש. אלא ר"י היא. ואי במת לכ"ע אידי ואידי מיסר אסרי. אלא לאו בשחטו ואי עקביא אידי ואידי משרי שרי אלא לאו רבנן היא. גמרא.
-
-
-
-## Chapter 4
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:1)
-
-
-**בבהמה דקה עד ל' יום ובגסה חמשים יום**. כתב הר"ב. בגמרא ילפינן לה דכתיב מלאתך ודמעך וגו' ורמינן שורך המוקדם במקרא למלאתך ודמעך שהוא מוקדם כו'. ופרכינן אדרבא דסמיך ליה לדסמיך ליה אמר רבה אמר קרא תעשה הוסיף לך הכתוב עשייה אחרת בשורך ואימא שיתין לא מסרך הכתוב אלא לחכמים. פירש"י הואיל ולא גילה לך שיעור עשייה שהוסיף ודאי לחכמים מסרך. שיפרשו לך הטעם. ואחריהם תלך. ע"כ. תנ"ה בכור בניך תתן לי כן תעשה לצאנך יכול אף לשורך. ת"ל תעשה. הוסיף לך הכתוב עשייה אחרת בשורך לא מסרך אלא לחכמים מכאן אמרו עד כמה ישראל חייבין להטפל בבכור כו'. והשתא אתי שפיר דלא תקשה מה שכתבו התוס' ד"ה מלאתך אדילפינן חמשים יום מזמן הפסח עד העצרת. דהאי ביום חמשים הוא ולא הוי כעין בכור בניך וצאנך תתן לי דלאחר שלשים. ע"כ. [*ומ"ש הר"ב ומלאתך ודמעך שהם הבכורים אמלאתך בלחוד הוא דמהדר. וכדכתב הר"ב עצמו במשנה ו' פרק ג' דתרומות. ומ"ש הר"ב שהתבואה מבושלת בפסח וכו'. וכן לשון רש"י. ולי קשה. שהרי אין קציר שעורים קודם לעומר שבפסח. כדתנן בפ"י דמנחות. והיאך אפשר לומר שהחטים ג"כ מבושלים בפסח ומקרא מלא בסוף פרשת וארא השעורה אביב וגו' והחטה וגו' אפילות הנה. ועוד קציר חטים דבועז יוכיח. ולכן נ"ל שר"ל כהתוס' [שם] שכתבו שגמר זמן בישול התבואה עד העצרת שמביאין כו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:2)
-
-
-**רבי יוסי אומר בדקה כו'**. צריך לומר דר"י לית ליה דרשא דקרא. אלא ס"ל דמסברא בעלמא אמרו חכמים שיטפלו בו ישראל כדי שתהא הנתינה דרך גדולה. וכדכתיב (שמות כ״ט:כ״ט) למשחה בהם. וכבר נתן הרמב"ם זה הטעם בעצמו בדברי ת"ק. ודרשא דמלאתך כתב ג"כ. ושהוא רמז כלומר אסמכתא בעלמא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:3)
-
-
-**לא יתנו לו**. כתב הר"ב דדומה כמי ששכרו כו'. עיין בפירושו ספ"ח דערכין:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:4)
-
-
-**הבכור נאכל שנה בשנה**. עיין מ"ש במשנה דלקמן בשם התוספות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:1:5)
-
-
-**שנאמר לפני ה' אלהיך תאכלנו שנה בשנה וכי יהיה בו מום בשעריך תאכלנו**. הרמב"ם פ"א מהלכות בכורות:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:2:1)
-
-
-**בתוך שנתו**. דלשנה דידיה מנינן דאם נולד הבכור בניסן רשאי לקיימו עד ניסן אחר. ולא אמרינן מתשרי ששלמה שנת מנין עולם שלמה נמי שנת הבכור. מנה"מ דאמר קרא לפני ה' אלהיך תאכלנו שנה בשנה איזוהי שנה שנכנסה בחברותיה הוי אומר שנה של בכור. כלומר דכי אזלת אחר שנת הבכור הוי נכנס בחברתה. דכי הוי לבכור שנה אחת נכנסה שנייה למנין עולם מתשרי. וכתבו התוספות גבי שכיר שנה בשנה דרשינן שכירות שנה זו אין משתלם אלא בשנה אחרת [כמ"ש הר"ב במשנה י"א פ"ט דב"מ] דרשינן בכל חד מענינא דקרא דגבי מעשר דכתיב שנה בשנה דרשינן שאין מתעשר מן החדש על הישן כו' [כמ"ש הר"ב במ"ה פ"ק דתרומות] וצריך לאוקמא הך שמעתא בשנה בלא רגלים. שברגלים לחודייהו (בכל) [צ"ל בלא] שנה איכא בל תאחר כדאמר פ"ק דר"ה ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:2:2)
-
-
-**עד שלשים יום**. מפרשינן בברייתא מפני השבת אבידה לבעלים. ופרש"י דהיינו כהן דזמנין דלא משכח [כהן] למיתביה ליה ואם ישחטנו מיד יסרח לפיכך רשאי לקיימו ל' יום אחר שנתו. והתוס' פירשו דמיירי ביד כהן וא"צ עכשיו לבשר ונתנו לו חכמים זמן ל' יום. אבל ישראל לעולם ממתין עד שימצא כהן. ע"כ. ועיין ר"פ דלקמן בדבור ומן המעשר כו'. וברישא נמי דתנן מותר לקיימו כל י"ב חדש אי נפל ביה מום סמוך לי"ב חדש כגון ט"ו יום משלימין לו עוד ט"ו יום אחר שנתו שיהא לו ל' יום מיום שנפל בו מים כדאיתא בגמ':
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:3:1)
-
-
-**ומראה את מומו**. לאחר שחיטה ונמצא קבוע. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:3:2)
-
-
-**רבי מאיר אומר הואיל והוא נשחט כו'**. פירש הר"ב סבר גזרינן כו'. ולא משום קנס ששחטו שלא על פי מומחה. דהא ל"ק הואיל ושחטו. אלא קתני הואיל ונשחט משמע אפי' שחטו אחר ובהא לא שייך קנסא. הרא"ש בשם הרמב"ן ז"ל. והיינו טעמא דפסק הר"ב והרמב"ם כר"מ אע"ג דקי"ל ר"מ ור"י הלכה כר"י. דהל' כר"מ בגזרותיו כמ"ש הר"ב רפ"ה דכתובות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:3:3)
-
-
-**מומחה**. פי' הר"ב במתני' דלקמן. והשם נגזר מן ומחה על [כתף] ים (במדבר ל"ד) שהוא לשון מיושר. כמ"ש הר"ב במשנה ה' פ"ה דעירובין:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:1)
-
-
-**מי שאינו מומחה כו'**. פי' הר"ב מומחה הוא שנטל רשות מן הנשיא הוא הראש שבא"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:2)
-
-
-**הרי זה יקבר**. גמ' לימא תנן סתמא כר"מ דאסר לעיל אפילו מתחזי קבוע ומשני דלמא בדוקין שבעין ודברי הכל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:3)
-
-
-**וישלם מביתו**. כתב הר"ב וכשהוא משלם כו' דממון המוטל בספק חולקין וכו' כ"כ רש"י. וכתבו התוס' לאו משום דתיתי כסומכוס [דרפ"ה דב"ק ואינה הלכה] אלא תקנת חכמים בעלמא הוא. ואע"ג דאיירי בכל מום אפי' ידוע שיתירנו מומחה על ידו מ"מ חשיב ליה ספק קצת דשמא לא מזקיק ליה מומחה. וגם לא פליגי בין מום [למום] ואי הוה מיירי בדוקין שבעין דוקא הוה ניחא טפי ע"כ. ומ"ש הר"ב דרמב"ם פירשה בענין אחר קאי ארביע דבהמה דקה דמפרש טעמא כדי להחמיר על בעל הבהמה. לפי שגדל בהמה דקה בא"י שהוא אסור כדתנן במשנה ז' פ"י דב"ק עכ"ד. וכן פרש"י בלשון אחר וכן מסיק הרא"ש ודלא כהר"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:4)
-
-
-**מה שעשה עשוי וישלם מביתו**. כתב הר"ב למאן דדאין דינא דגרמי. היינו ר"מ ואשכחן דקניס שוגג אטו מזיד בגיטין פ"ה דף נ"ג ע"ב. כ"כ התוס' שם ע"א. ולפיכך חייב אע"פ שלא נשא ונתן ביד. ואע"ג דהכא סתם כר"מ דקניס שוגג אטו מזיד. אשכחן סתמא במשנה ד' פ"ה דגיטין דסתם כרבי יהודה דלא קניס. וברפ"ג דסנהדרין מוכח דעת הר"ב שפוסק כמאן דדאין דינא דגרמי. והא דכתבתי במשנה ה' פרק ב' דב"ב דגרמא בנזקין פטור מלשלם. כבר חלקו התוס' שם דף כ"ב מאי איכא בין גרמא לגרמי. ושאר הפוסקים האריכו למעניתם וכללן מהר"ו כהן ז"ל בפירושו לש"ע ח"מ סי' שפ"ו. ומ"ש הר"ב ומאן דלא דאין דינא דגרמי מפרש מתני' דוקא שנשא ונתן ביד כו' והא דתנן מי שאינו מומחה וראה את הבכור ונשחט על פיו הרי זה יקבר וישלם מביתו. [דלא מתוקמא בנשא ונתן ביד דהא נשחט על פיו קתני. תוס'] התם קנסא הוא דקנסי רבנן דלא ליתי למשרי בוכרא אלא מי שהוא מומחה. לפי שחכמה יתירה היא ראיית מומין דהא רב גידל היה י"ח חדש אצל הרועים להתבונן במומים. הרא"ש. ומ"ש הר"ב וטמא את הטהור כו'. כגון שהביאו לפניו וכו' כדי שלא יהא בהן עוד ספק כו' ולמה היה לו לעשות כן הלכך הוי כמו מזיד דמתני' ד' פ"ה דגיטין. תוספות שם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:4:5)
-
-
-**פטור שאתה מומחה לב"ד**. פירש הר"ב. דחדא ועוד קאמר. חדא דטועה בדבר משנה הוא כו'. וקי"ל דחוזר. וכיון דאי קיימא פרה הוה מצי למהדר ביה ולמשרייה. משתכח שמה שאמר. לאו כלום הוא זה. וזה שהאכילה לכלבים איהו הוא דאפסיד אנפשיה. רש"י. אבל ברפ"ג דסנהדרין משמע מדברי הר"ב דאפילו נשא ונתן ביד פטור. ושם כתבתי הטעם. ומ"ש הר"ב א"נ בשקול הדעת כו' היינו כגון תרי תנאי כו'. מפורש יפה רפ"ג דסנהדרין:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:5:1)
-
-
-**בין תמים בין בעל מום**. כתב הר"ב ואע"ג דכי א"ל תם הוא. לא אהני ליה כו'. אתו למחשדיה. ופרכינן בגמ' א"ה כי אמר תם ושקיל אגרא נמי אתו למחשדיה דבעל מום הוא והאי דלא קשרי ליה סבר כי היכי דלשקול אגריה זימנא אחריתא. ואמרינן דלא תקנו לו עוד שכר אלא כי מייתי ליה בתר הכי כמה זימני לא שקיל מידי. וכתבו התוס' וא"ת אכתי אמרי האי תם הוא והאי דשרי ליה. לפי שא נו רוצה [לטרוח] פעם אחרת [*וי"ל שלא חייבוהו חכמים לראות פעם אחרת]. אלא דאם ראוהו דאין יכול ליטול עליו שכר. ועוד דבזה לא יחשדוהו לעולם שיתיר את האסור כדי להנצל מטורח של פעם שנייה ע"כ:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:1)
-
-
-**הנוטל שכר לדון דיניו בטלים**. פי' הר"ב דכתיב ראה למדתי וגו'. כאשר צוני ה' מה אני בחנם כו'. עיין במשנה ה' פ"ד דאבות שפירשתי זה בשם הר"ן. וכתבו התוס' וא"ת ושוחד לא תקח דכתב רחמנא למה לי. ולאו פירכא היא דתרי מילי נינהו. כדמוכח בר"פ בתרא דכתובו' דבתורת אגרא היינו שכר טרחו. ובתורת שוחד היינו להשתדל לדונו יפה ולהפך בזכותו. כדאמר התם. אפילו לזכות את הזכאי ולחייב את החייב. ומ"ש הר"ב. וברבני אשכנז ראיתי שערוריה בדבר זה שלא יבוש הרב הנסמך ר"י ליטול י' זהובים כדי להיות חצי שעה על כתיבת ונתינת גט אחד כו' ומהר"ר משה איסרלש ז"ל בהגהותיו לש"ע א"ה סי' קנ"ד כתב עליו שאינו כלום. כי הוא מדמה דבר זה למה שאמרו הנוטל שכר לדון דיניו בטלים. ואינו ראיה כי סדור הגט אינו דין אלא לימוד בעלמא. וכן העדים הואיל ומתנין עמהם שאם יקלקלו הגט שישלמו אותו. מכח זה מותר להם לקבל שכר הרבה או מטעם דהעדים אסורים לישא הגרושה. ע"כ. ואני אומר עוד דעל העדים מעיקרא לאו קושיא. כי הא דכתב ב"י ח"מ ס"ס כ"ח בשם תשובה להרשב"א שלא אמרו הנוטל שכר להעיד עדותו בטלה אלא בעדים שנעשו עדים כבר שהם מצווים להעיד. ולא רצו להעיד עד שנטלו שכר. ודומיא דנוטל שכרו לדון שמצוה על ב"ד לדון בין איש לרעהו. אבל מי שאינו מחויב להעיד ונוטל שכר לילך ולהיות עד אינו בדין זה לפי דעתו. ע"כ. והשתא דאתית להכי אף בדיין יש לומר כן שלא אמרו אלא בבאו לפניו לדין. אבל כשקובעין אותו להיות קבוע לדון. זה אינו בכלל המצוה. שכשאינו קבוע. היום יבואו לפניו ולמחר לפני אחר. ולפיכך כשנקבע רשאי להתנות בתחלת קביעתו ליטול שכר על כך ועל כך. ובזה יוכל להתנות גם כן על החליצה שאף מהרמא"י הנ"ל החמיר לאסור בחליצה. כמ"ש בר"ס קס"ט. והתוס' כתבו דאפילו מי שיש לו אם מניח כל עסקיו ומשא ומתן שלו מסתברא דחשיב בטלה דמוכח. וכך העלה הכ"מ בפ"ג מהל' תלמוד תורה. ומסיק עוד דקיי"ל כל מקום שההלכה רופפת בידך הלך אחר המנהג. וראינו כל חכמי ישראל קודם זמן רבינו [ר"ל הרמב"ם שכתב בפירוש המשנה פ"ד ממסכת אבות שלא ליטול שום דבר כלל] ואחריו נוהגים ליטול שכרן מן הצבור. וגם כי נודה שהלכה כדברי רבינו בפירוש המשנה אפשר שהסכימו כן כל חכמי הדורות משום עת לעשות לה' הפרו תורתך. שאילו לא היתה פרנסת הלומדים ומלמדים מצוייה לא היו יכולים לטרוח בתורה כראוי והיתה התורה משתכחת ח"ו ובהיותה מצויה יוכלו לעסוק ויגדיל תורה ויאדיר ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:2)
-
-
-**דיניו בטלים כו'**. ולא תנן דינו בטל ועדותו בטל משמע דלא אותו עדות בלבד שידוע שנטל בו שכר הוא שבטל אלא כל עדיות שהעיד וכל דינין שדן אלא א"כ ידוע שלא נטל בהן שכר והכי איתא בתוספתא דבכורות החשוד להיות נוטל שכרו ודן [נוטל] שכרו ומעיד כל הדינין שדן וכל העדיות שהעיד הרי הן בטלין. וגרסינן בירושלמי בפ"ק דסנהדרין כך היא מתני' החשוד להיות נוטל שכר לדון דיניו בטלין. הר"ן ספ"ב דקדושין:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:3)
-
-
-**להזות ולקדש**. אף ע"ג דקידוש קודם להזיה. לא זו אף זו קתני. וכן בעדות קודם לדין ה"נ אקדים לדין משום לא זו אף זו. ומיהו בדין ועדות אינם תלויים זה בזה שאפשר שיהיה דין ואין כאן עדות כלל. משא"כ בהזייה וקידוש:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:4)
-
-
-**להזות ולקדש**. פירש הר"ב להזות על טמא מת ולקדש לערב כו' דאילו להביא ולמלאות שרי. כדפי' ספ"ב דקדושין:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:5)
-
-
-**מי מערה**. אינם מותרים לקדוש אלא מן המים חיים. לפיכך אמר מים האלו כאילו הם מי מערה. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:6)
-
-
-**וטמאהו**. גמרא. איהו גופיה היכי אזיל הא קעבר לנפש לא יטמא ומשנינן בשאר טומאה. דלא מוזהר עלייהו כגון נבילות ושרצים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:6:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:6:7)
-
-
-**ונותן לו שכרו כפועל**. פירש הר"ב אם היה רגיל במלאכה כבדה כו'. כמה אדם כזה רוצה ליטול כו' ולהתעסק במלאכה זו שהיא קלה וכן פירש"י. ורע"פ שנמצא מגיע לו שכר לדון. כיון שמתבטל ממלאכתו יכול ליטול שכר. כ"פ בתוספות בפ"ה דב"מ דף ס"ח אע"פ שבכאן דחו פירש"י מפני קושיא זו. ומפרשי' שנותן לו שכר בטלה מאותה מלאכה ובטל לגמרי. ואינו עושה בשום מלאכה ועמ"ש בספ"ב דב"מ בשם הטור. ושם העתיק הר"ב כפועל בטל. דהכי תניא התם בגמ' וכן בכאן אמר אביי כפועל בטל של אותה מלאכה. ומה שדקדק הר"ב לכתוב כמה אדם כזה לא כתב כן ספ"ב דב"מ לענין שכר השבת אבדה:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:7:1)
-
-
-**ולא עורות שאינן עבודים**. כתב הר"ב אבל עבודים זבנינן כו' סבר שמעי בי רבנן ומפסדי ליה מינאי. גמ'. וז"ל הרמב"ם פ"ג מה"ב ויקנסהו כפי רשעו. ועיין לקמן ספ"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:7:2)
-
-
-**עורות של נקבה**. כתב הר"ב ות"ק סבר כו'. וכי שייליה ליה מה חתוך כו'. לפי שהחתוך ניכר. ואינו דומה ממש לנקבות. ובגמרא ואידך בי עכברי' מידע ידיע:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:7:3)
-
-
-**ובגדים**. וכן העתיק הר"ב. והכי איתא בגמרא ונ"א ואריג וכן העתיק הרמב"ם ופירש ר"ל בארוג דבר מחובר דומה לאריג ר"ל הלבדים:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:8:1)
-
-
-**אין לוקחין ממנו פשתן**. ירושלמי סוף מעשרות ופשתן לאו קסמין הוא. א"ר חנינא מפני זרעה. כ"מ פ"ח מהלכות שמטה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:8:2)
-
-
-**ואריג**. וכן העתיק הר"ב והכי איתא בגמרא ונ"א ובגדים. וכן העתיק הרמב"ם. ופירש ובגדים אלו שבכאן. ר"ל כעין בגדים כגון הגדילים שהן מעשה עבות מן הפשתים עצמו:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:9:1)
-
-
-**רבי שמעון אומר כל שיש בו זיקת כו'**. טעמיה דרבי שמעון נמי משום קנס הוא דהא רבא דעבד עבדא כותיה [ומשום הכי פסקו הר"ב והרמב"ם הלכה כר"ש] וקאמר טעמא בעובדא דעבד. באיסורא דגופיה קנסינן ליה. והוה ליה לכ"מ להביא ראיה מזה כשנדחק בפי"ב מה"מ בפי' הירושלמי דאמר דר"י קנס:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:9:2)
-
-
-**זיקת**. שייכות וכבר ביארנו אותו ביבמות. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:9:3)
-
-
-**תרומות ומעשרות**. והרמב"ם בפי"ב מהלכות מעשר העתיק תרומה ומעשר. וכתב וכן החשוד למעשר שני וכו'. ופי' הכ"מ דהכי משמע מדקתני ר"ש [אומר] כל שיש בו זיקת תרומה ומעשרות אין לוקחין ממנו דאשני מעשרות קאי ע"כ. וכן במשנה שבגמרא הגירסא תרומה ומעשרות. אבל קשיא לי דהא קי"ל דלא כר"מ דאוסר מעשר לזרים. כמ"ש הר"ב במשנה ד' פרק ט' דיבמות. ואע"פ שאפשר דר"ש כוותיה דר"מ ס"ל ומש"ה נקט מעשרות מ"מ הרמב"ם לא ה"ל לכתוב חשוד על מעשר דהא אין כאן חשד שהרי הוא מותר לזרים כשאר חולין. ולומר שלאשה שניסת *)בע"א דאסורה במעשר כדתנן ברפ"י דיבמות. וכתבתי שם דלתוס' מספקא להו. דאפשר דאף לרבנן קנסוה. ולהרמב"ם מפשט פשיטא ליה בריש ה' מעשר. ואיכא חשדא שימכור לה. אי משום הא אינו נראה דלקנסיה. דלאשה גופה דמתסרא ליתא אלא קנסא ומדינא שריא. ועוד מלתא דלא שכיחא הוא. לכך נראה לי דלהרמב"ם שכתב אסור ליקח דבר שיש בו זיקת תרומה ומעשר. אפילו קרבי דגים כו'. לא נתכווין למעשר ראשון כלל אלא למעשר שני. שיפרש אחר כך באמרו. וכן החשוד למעשר שני וכו'. אלא שהעתיק דברי ר"ש ואח"כ מפרשו דמעשר היינו מעשר שני. ותדע שכן הוא. שהרי התחיל וכתב. מי שהוא חשוד למכור תרומה לשם חולין. אסור ליקח כו'. ואי איתא דהא דכתב זיקת תרומה ומעשר שר"ל מעשר ראשון. ה"ל להזכיר ג"כ בתחלה. חשוד למכור תרומה ומעשר. אלא שהעתיק משנתינו שהתחילה החשוד להיות מוכר תרומה לשם חולין. וקאמר עלה ר"ש כל שיש בו זיקת תרומה ומעשרות. והעתיק דבריו. וחזר ופירש. וכן החשוד למעשר שני. כלומר דהיינו זיקת מעשר שהזכיר בתחלת דבריו. ובמתני' דלקמן תנן נמי מעשרות. וא"א לפרש אלא מעשר שני. דחומרא דחומה ליתא מעשר ראשון. וא"ל דחדא נקטינן. ומיהו מעשר ראשון נמי איכא חומרא דאסור לזרים וכרבי מאיר. דא"כ לנקט מתני' נמי תרומה. אלא לא איירי אלא בדבר השוה לשביעית שמותר לזרים והיינו מעשר שני. ואף הרמב"ם העתיקה בפ"ח מהל' שמטה. מעשרות. ומסיק בה מעשר טעון הבאת מקום. ויראה דמעשרות כלומר דגן תירוש ויצהר דמעשר קאמר. והשתא גירסת הספר תרומות נמי ניחא. דאיכא לפרושי הכי. ואחר שכתבתי זה נזכרתי שבמשנה ג' פ"ט דתרומות. מדקדק הר"ש מדתנן מעשרות דמשמע ראשון ושני והוקשה לו מה שהוקשה לו. כמ"ש שם. והשתא דאמרן הכא דמעשרות לאו דוקא תרי מעשרות. ניחא נמי התם. ול"ק ולא מידי:
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:1)
-
-
-**החשוד על השביעית אינו חשוד על המעשרות**. גמ' זו דברי ר"ע. אבל ר"י אומר. החשוד על השביעית. חשוד על המעשרות דבאתריה דר"י שביעית חמירא להו. כדתנן ספ"ג דדמאי:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:2)
-
-
-**חשוד על הטהרות**. פי הר"ב דמדרבנן הוא שיהא אדם אוכל חולין בטהרה וכן פרש"י ול' הרמב"ם כגון טומאת אוכלים וטומאת ידים. וכיוצא בהן. וז"ל בפ"ח מהל' שמטה. שהאוכל הטמא הזה שמכרו בחזקת טהור. אינו מטמא אחרים. אלא מד"ס ע"כ. וע' במ"ו פ"ק דפסחים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:3)
-
-
-**ויש שהוא חשוד על הטהרות כו'**. לפי שהחשוד במילי דרבנן אין ראוי לחשוד אותו במילי דאורייתא. אבל אם נחשד על טומאה דאורייתא הרי הוא ג"כ חשוד על השביעית ומעשרות [ולפיכך] אמר יש שהוא חשוד על הטהרות [ולא אמר החשוד על הטהרות] הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:10:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:4)
-
-
-**זה הכלל כל החשוד כו'**. קצת קשה לשון זה הכלל כיון שאינו כולל הדינין השנויין כבר אלא מלתא אחריתא קא פסיק ותני. ובפירוש הרמב"ם ומה שאמר זה הכלל ענינו מה שזכרתי לך שהחשוד על שום דבר בין מדרבנן בין מדאורייתא הרי הוא חשוד ג"כ על איסור אחר שהוא כמותו באיסורו או פחות ממנו אבל לא על איסור שהוא חמור ממנו בשום צד מן הצדדים כמו שנתבאר במעשר ובשביעית ע"כ. אבל אינו במשמע הלשון. וכן בנוסח שבא לידי מא"י נמחק:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 4:10:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/4:10:5)
-
-
-**לא דנו ולא מעידו**. ע' מה שאכתוב בזה בס"ד בפרק דלקמן מ"ד:
-
-
-
-## Chapter 5
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:1)
-
-
-**נמכרין באטליז כו'**. פסולי המוקדשין הנייתן להקדש [*פי' הר"ב דמתוך שיכולים למכרו ביוקר וכו'] בגמ' אימת אילימא לאחר פדיונו הנאתן להקדש הנאתן לבעלים הוא. אלא לפני פדיונו נשחטים הא בעי העמדה והערכה [כדתנן במ"ג פ' בתרא דתמורה] לעולם לאחר פדיון ומאי הנאתן להקדש אדמעיקרא דכיון דשרי להו מר נמכרין באטליז ונשחטין באטליז ונשקלים בליטרא טפי ופריק מעיקרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:2)
-
-
-**חוץ מן הבכור ומן המעשר שהנייתן לבעלים**. פי' הר"ב לכהנים קרי בעלים של בכור. מסיים רש"י. ומעשר הניית מכירתו ביוקר לבעלים ישראל היא. ומשום הנאת הדיוטות כו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:3)
-
-
-**ומן המעשר**. ופרכינן בגמ' דמעשר בביתיה מי מזדבן והתניא אינו נמכר לא חי ולא שחוט כו'. כמ"ש הר"ב לקמן. ומשנינן במעשר בהמה של יתומים עסקינן ומשום השב אבדה [שאין יכולים לאכלו כולו ויסריח] נגעו בה ואוקמוה אדאורייתא דהא דכתיב לא יגאל דילפינן מיניה דלא ימכר. הכי כתיב (ויקרא כ״ז:ל״ג) והיה הוא ותמורתו יהיה קדש לא יגאל אימתי עושה תמורה מחיים אימתי אינו נגאל מחיים. הא לאחר שחיטה נגאל ורבנן הוא דגזרו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:4)
-
-
-**ושוקלין מנה כנגד מנה**. לשון הרמב"ם ספ"א מהל' בכורות. וכהנים שנמנו על הבכור מותרין לשקול מנה כנגד מנה. ע"כ. וכתב הכ"מ. ומפשטא משמע דארישא קאי דקתני דבכור בעל מום אינו נשקל בליטרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:1:5)
-
-
-**בבכור**. כתב הר"ב אבל מעשר כו'. אסור למכרה כלל משום דלא כתיב כו'. אלא לא יגאל. וגמרינן גאולה גאולה מחרמים כמ"ש הר"ב במ"ב פ"א ממעשר שני. ומ"ש הר"ב ושנינו בספרי בכור שנאמ' בו כו'. אינו נמכר לא חי ולא שחוט. אסמכתא בעלמא דמדאורייתא לא מיתסרא מכירתו אלא תמים חי דומיא דתמורה. הכ"מ פ"ו מה"ב:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:2:1)
-
-
-**ואפילו נכרי**. עמ"ש במ"ד פי"ב דזבחים ומ"ב פ"ד דחולין. [*ומ"ש הר"ב וקרא דכתיב ובשרם וכו'. בבכור תמים דוקא משתעי. ואע"ג דבסוף משנה א' דפרק דלעיל כתב דמדכתב ובשרם לשון רבים אף בעל מום במשמע. הא אמרינן בסיגיא דהכא. דבבעל מום כתיב (דברים י״ב:כ״ב) הטמא והטהור יחדיו יאכלנו. ומה טמא שאינו אוכל בקדשים קלים אוכל בבכור. זר שאוכל בקדשים קלים אינו דין שיאכל בבכור. וליכא למפרך מעבודה דבאכילה קאמרינן. וכתבו התוס' דאתי ק"ו ומפיק מהקישא ונאכל לזרים. מאחר דמתוקמא היקשא דכחזה התנופה בתם. ועיין בריש פ"ט]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:2:2)
-
-
-**אין מקיזין לו דם**. פי' הר"ב דמתוך שאדם בהול על ממונו כו'. ומי אמרי' לר"י אדם בהול על ממונו והתנן [משנה ח' פרק ב' דביצה] ר"י אומר אין מקרדין את הבהמה בי"ט אבל מקרצפים. אלמא לא גזר מתוך שאדם בהול אי שרית ליה קרצוף עביד קירוד. בבכור דאי שביק ליה מיית אמרינן אדם בהול על ממונו. הכא אי שביק ליה צערא בעלמא הוא לא אמרינן אדם בהול על ממונו. גמרא פ"ק דפסחים דף י"א [*ומ"ש הר"ב אתי למעבד במקום שעושה בו מום דעבר אדאורייתא כמ"ש במשנה דלקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:2:3)
-
-
-**רבי שמעון אומר יקיז אע"פ שהוא עושה בו מום**. אין כוונתו במה שנאמר כאן אע"פ שהוא עושה בו מום שאירע מום בשעת הקזה בהכרח לפי שמודה ר"ש בפסיק רישיה ולא ימות. אבל הוא אומר שאין חוששים אם יארע בו מום אחר ההקזה. לפי שהוא דבר שאין מתכוין ולא נפל המום מחמת ההקזה בהכרח כדי שנדמה אותו לפסיק רישיה. ולפיכך ביארו בגמרא שהלכה כמותו. דהא קי"ל כוותיה בדבר שאין מתכוין דמותר. מפירוש הרמב"ם:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:1)
-
-
-**הרי זה לא ישחט עולמית**. כתב הר"ב משום קנס כו' [ועי' מ"ש במשנה ה' פ"ז דנגעים] ואפילו עשה מום בבעל מום כו'. משמע דלהלכה כתב כן. דהא לטעמא דר"א לא איצטריך. דדלמא ר"א לא אמר אלא במטיל מום בתם. ועוד שלא פי' דרבנן פליגי עליה בהא. ודברי תימה הן דהא בסיפא דתנן כל שהוא לדעתו מפרש דלאתויי גרמא. ומפורש בגמרא דנפקא לן מכל מום כמ"ש שם. והיינו לרבנן דפליגי בברייתא עם ר"מ. דר"מ סבר אף בעל מום אסרה תורה להטיל בו מום ודריש כל. כמ"ש הר"ב. ורבנן דרשי לכולא קרא תמים יהיה לרצון כל מום לא יהיה בו. דמשמע תמים הראוי לרצון אמרתי לך דכל מום לא תטיל בו. אבל בעל מום לא. ומפקי כל לגרמא. וכן פסק הרמב"ם כחכמים בפ"א מהלכות אסורי מזבח והתוס' והרא"ש דקדקו. דאפילו בעל מום עובר לא אסרה התורה. אבל מדרבנן מיהא אסור. ומ"ש הר"ב קרי ביה לא יהיה כלומר היו"ד בשבא. והה"א בפתח. והוא לשון צווי ואזהרה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:2)
-
-
-**טיבו**. מפורש במשנה ח' פ"ק דכתובות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:3)
-
-
-**והתירוהו**. פי' הר"ב שלא נתכוין לעשות נ"ר לישראל. שהרי אינו יודע שע"י מום שיעשה בו ישחט אא"כ נפל מאליו. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:4)
-
-
-**[*היו התינוקות כו'**. וכ' הר"ב דצריכא כו'. דסרכיה דנכרי לא אכפת לן שהרי נהוג הוא באיסורין וכן לשון רש"י. ואני תמה דמכדי הטלת מום בבכור איסור הוא לגביה ובסוגיא לא קאמר אלא דלא אתי למסרך ויכולני לפרש דסרכי' לא מידי הוא שאינו איסור לגביה. כן נראה שמפרש הרמב"ם]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:5)
-
-
-**כל שהוא לדעתו אסור**. כתב הר"ב לאתויי גרמא כו'. דתניא מום לא יהיה בו אין לי אלא שלא יתן בו מום. מנין שלא יביא דבלה ובצק ויניחנה על האוזן כדי שיבא כלב ויאכלנה. ת"ל כל מום אחד מום ואחד כל מום. גמרא סוף דף ל"ג. והא דאסברה לה הר"ב כגון שיוליך הבהמה במקום שיש שם ברזל כו'. מפי' הרמב"ם העתיק כן ואף בחבורו פ"ב מהלכות בכורות כתב כן. אלא שהעתיק ג"כ הברייתא דנתן דבילה כו'. וכתב הכ"מ מעובדא דר' צדוק איכא למילף הכי. ע"כ. וגם על זה יש לפקפק דלא נקט כההוא עובדא ממש. דהכי הוה דרמא ליה שערי בסלא בהדי דקא אכיל איבזע שיפתיה. גמ' דף ל"ו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:3:6)
-
-
-**ושלא לדעתו מותר**. כתב הר"ב לאתויי אם היה ישראל מסיח לפי תומו וכו'. לשון רש"י שלא שאל קסדור מה טיבו אלא הם עצמם מסיחים לפי תומם כו':
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:1)
-
-
-**היה בכור**. איל מנגח. רודפו לאדם לנגחו. ובעטו אדם לבכור ועשה בו מום ישחט עליו ואפי' כהן לפי שלהצלתו נתכוין. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:2)
-
-
-**הרי זה ישחט עליו**. כתב הר"ב ל"ש כו' אבל שלא בשעת רדיפה לא. גמ'. פשיטא מהו דתימא צעריה [מה שרדפו] הוא דקא מדכר. קמ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:3)
-
-
-**הראויין לבא בידי אדם**. פי' הר"ב שי"ל אדם הטיל בו. כגון נסמית עינו כו' שיש מומין שאין ראויין לבא בידי אדם כגון בעל חמש רגלים. או עינו אחת גדול כשל עגל. או קטנה כשל אווז דהוי מום שאין אדם נחשד עליו. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:4)
-
-
-**רועים כהנים אינן נאמנים**. פי' הר"ב רועים שהם כהנים. אינם נאמנים כשרועים בהמתן של ישראל וכו'. והוא הדין דכהן רועה אין נאמן להעיד על הבכור של כהן אחר דחיישינן לגומלין וכו'. וכן לשון רש"י. וצ"ע דמידי הוא טעמא אלא משום דחיישינן לגומלין וא"כ מאי איריא כהן רועה אפילו שאינו רועה נמי לא. וה"נ קאמרי להעיד על הבכור של כהן אחר. וא"כ אפי' שאינו רבו וכיון דאף על שאינו רבו לא יעיד אפילו שאינו רועה נמי. דהא לא שייך מימר אמר לא שביק רבי לדידי כו'. וה"נ כתב הר"ב לקמן בדבור ר' מאיר אומר כו' דלת"ק דוקא כהן אינו נאמן כו'. ולא אתני כהן רועה. ש"מ דס"ל דאפילו שאינו רועה נמי לא. ולישנא דגמ' וה"ה כהן לכהן דחיישינן לגומלין. ומיהו רש"י מפרש לקמן בהא דאיכא בין ר"מ לת"ק דלת"ק ב' כהנים שאינם רועים נאמנים. ושנים שהם רועים אינם נאמנים על של רבם. דלא חיישינן לגומלים אלא ברועים דקאי גביה וסבר אעיד את רבי והוא יעידני כשיתן לי ישראל בעלמא בכור. גם דברי הר"ב דלקמן בדעת הת"ק יש לפרש כך. ולפיכך יש לומר דדייק לכתוב כהן רועה לומר דאיכא בין רועה לאחר. דרועה אפילו שנים אינם נאמנים. ושאינם רועים כשהם שנים נאמנים. ודייק נמי לכתוב להעיד על הבכור של אחר לומר שכשאינו אלא אחד המעיד אפילו על אחר שאינו רבו נמי לא וממילא דאפילו אינו רועה נמי. דחשש דרועה ליתא אלא ברבו. כך נראה לי ליישב דבריו שבחכמת לשונו משמיענו. דהא דכהן לכהן איכא בתרי גווני. אי בדוקא רועה. וא"נ כשאינו רועה דאפילו לאחר לא. וסמך על המסקנא דרועה אפילו שנים לא וכשאינו רועה כשהוא אחד לא מהימן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:5)
-
-
-**רבן שמעון בן גמליאל אומר נאמן הוא כו'**. כתב הר"ב בין רבו בין אחר לא נחשדו עליו. ופסק נמי הלכה כרשב"ג. ולא קשי' אהלכתא דספ"ד דדמאי החמרים שנכנסים לעיר אמר אחד שלי חדש ושל חברי ישן כו' דחיישינן לגומלין. התם ששניהם לפנינו ובידיהם למכור איכא חששא דגומלין משא"כ הכא דלמיחש דמעיד עכשיו כדי שיגמול לו לאחר זמן כשיבא לידו בכור ויטיל בו מום ולחשש גומלין כי הא לא חיישינן. וכ"ש לפירש"י שכתבתי במ"ח פ"ב דכתובות דההיא דדמאי בשכלי אומנותו בידו דמוכח דבא למכור. ולא להצניע. ולכך חייש לגומלים. והיינו כדפרישית דמשום שעכשיו גם הוא בא למכור הוא דאיכא חששא. הא לאו הכי לא. ולפי מה שאכתוב לקמן דלא פסק הר"ב הלכה כרשב"ג אלא הכא בבכור דוקא. מעיקרא לא קשיא הלכתא אהלכתא כלל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:6)
-
-
-**רבי מאיר אומר החשוד על הדבר**. דהיינו כהנים שנחשדו על הבכורות רש"י בגמ' [דף ל"ה]. ומסיים הטור ר"ס שי"ד מפני שיש להם בו טורח גדול לטפל בו עד שימות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:4:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:4:7)
-
-
-**לא דנו ולא מעידו**. כתב הר"ב ואיכא בין ר"מ לת"ק דלר"מ בכור כהן שנפל בו מום צריך שנים מן השוק להעיד עליו ועד אחד אפי' שאין כהן אין מועיל בו. ותמיהני דהא לא אמר ר"מ אלא החשוד. ובגמ' איכא בינייהו דר' יהושע בן קפוסאי דתניא ריב"ק אומר בכור ביד כהן צריך שנים מן השוק להעיד עליו. ופירש"י צריך שנים מן השוק שנים כל שהן ואפי' כהנים. אבל כהנים שבביתו לא. ת"ק אית לי' דריב"ק דאמר ת"ק (רועי)[כהנים] דעלמא נאמנים. ואפי' אבכורות דכהנים ולא חיישינן לגומלים אלא ברועה דקאי גביה וסבר אעיד את רבי. והוא יעידני כשיתן לי ישראל בעלמא בכור. ור"מ לית לי' לר"י [ב"ק] לגמרי דכיון שנחשדו כהנים על הבכור לא דן ולא מעיד אפי' כהן דשוק ואפי' בכור ביד ישראל. ע"כ. וכ"כ התוס' דת"ק סבר כר"י [ב"ק] ושנים מן השוק דקאמר ר"י [ב"ק] בכהנים איירי דישראל אפי' חד מהימן ולר"מ כל היכא (דאסור) [דחשיד] אפילו שנים אין נאמנים. ע"כ. ומ"ש הר"ב ולת"ק דוקא כהן אין נאמן וכו' ולעיל כתב כהן רועה. ושם הארכתי. ומ"ש הר"ב והלכה כרשב"ג. גמרא. וא"כ בס"פ דלעיל דסתם לן כל החשוד על הדבר לא דנו ולא מעידו אינה הלכה. וכן מצאתי שם בנא"י בפי' הרמב"ם שכתב עליו דהוא דעת ר"מ. והוא דחוי כי העיקר הוא אין אדם חוטא ולא לו. ולפיכך החשוד על דבר דנו ומעידו. ע"כ. וכן בחבורו פסק דבכל דבר החשוד מעיד. כמ"ש בפי"ב מהלכות מעשר ובפ"ח משמטה וספ"י מה' משכב ומושב ובפי"א מהלכות עדות. אבל יראה לי שהר"ב שלא דחאה מהלכה לא מפני שנמשך אחר הנוסח שבידינו מפירוש הרמב"ם שלא נזכר בה כלום ונמשך הוא אחריו והניח הדבר סתום וסמך אדהכא. אלא נ"ל שסובר שהיא הלכה פסוקה. ולא פסק בכאן כרשב"ג. שיהא כן ההלכה בכל מקום. אלא דוקא הכא בבכור. וכדעת הראב"ד בהשגותיו ספי"ב מהלכות מעשר שכתב ואם קבעו הלכה כרשב"ג לענין מטיל מום בבכור שהוא קנס [כלומר מה שאינו נאכל עליו כדלעיל מ"ג] אבל לשאר איסורין חשוד אין מעיד וסתם לן תנא בבכורות [ספ"ד] כר"מ. וה"נ במשנה ו' פ"ד דדמאי לא האמינו לאומר איש פלוני נאמן אלא משום קל שהקילו באכסניא. ע"כ. וכ"כ הר"ב שם קל הוא כו' שמעינן מינה דאל"ה אין החשוד מעיד על אחר. וה"נ מוכח שם בראש הפרק דבשבת אוכל על פיו וחשכה מוצאי שבת לא יאכל עד שיעשר. והב"י בטי"ד סימן קי"ט מקשה אמתני' זו דחשכה מ"ש לא יאכל. והא החשוד נאמן על של אחרים [כלומר להרמב"ם שפוסק כרשב"ג בכל דבר] ואין לומר דההיא מתני' אתיא כר"מ ולא קי"ל כותיה. שהרי הרמב"ם עצמו פסקה בריש פי"ב מהלכות מעשר. עכ"ד. אבל מההיא מ"ו דאמרו טעמא דלא האמינו לאומר איש פלוני נאמן. אלא משום קל הוא כו' לא קשיא שכבר תי' זה בכ"מ משום דבעינן לאוקמי למתני' אפי' כר"מ. דהא סתמא מתניא ע"כ. וז"ל הרמב"ם [שם] בפירושה העיקר אצלינו אין אדם חוטא ולא לו. ולפיכך [ודאי] לא ישלחו לאיש שאינו נאמן. מפני שאין לו הנאה בזה הנאה קרובה מיד. וכל זה כדי להקל עליו. מפני שהוא גר ואינו מכיר אנשי המדינה. עכ"ל. הנה סמכה על העיקר הזה שאין אדם חוטא ולא לו. שהוא דלא כר"מ כמ"ש בשמו ומש"ה דחוק הל' דמסיים בו וכל זה כדי להקל כו'. ואינו סובל לומר בה מה שמיישב הכ"מ בגמ' שאמרו הטעם כדי לאוקמה אף לר"מ:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:5:1)
-
-
-**נאמן הכהן לומר הראיתי בכור זה כו'**. כתב הר"ב ובלבד שיהיו לו עדים כו' שהכהנים חשודים להטיל מום כו'. אבל אין חשודים לאכול קדשים תמימים בחוץ. מסיים הרמב"ם ספ"ב מה"ב מפני שהוא עון כרת. ע"כ. כלומר והחשוד לדבר קל אינו חשוד לדבר חמור ממנו. כדתנן ספ"ד. ומ"ש הר"ב וכן נאמן הכהן לומר בכור זה נתן לי ישראל במומו וכו' ואע"פ שלא פרטו בשם לומר ישראל פלוני ואע"ג דבמ"ה פ"ד דדמאי תנן קח לי ממי שהוא נאמן כו' אינו נאמן מאיש פלוני הרי זה נאמן. התם אי אמר סתמא מצי לאשתמוטי ולומר בעיני היה נאמן וכמ"ש הר"ב שם. והכי איתא הכא בגמ' והלכך אין להאמינו אלא כשפורט ואומר קח לי מאיש פלוני מה שאין כן הכא דלא שייך אשתמוטי. וא"צ למ"ש הב"י סי' שי"ד דהתם איסורא דאורייתא והכא אכילת בכור אחר הטלת מום בכוונה אינו אלא קנס דרבנן. גם בגמ' פרכינן מרישא קח לי ממי שהוא נאמן אינו נאמן. ודחינן התם אית ליה לאשתמוטי ולא דחינן לה התם איסורא דאורייתא הכא איסורא דרבנן. הלכך נ"ל מה שכתבתי:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:5:2)
-
-
-**בני הכנסת**. כתב הר"ב וה"מ במקום שאין יחיד מומחה כו'. דומיא דהפרת נדרים. והכי לישנא דגמ'. וכתבו התוס' לישנא דקרא נקט. אבל גבי חכם שייך לשון התרה [כמ"ש הר"ב ספ"י דנדרים] וכן בהמוכר את הספינה [דף ע"ד] גבי בת קול. דקאמר ועכשיו שנשבעתי מי מיפר לי. ע"כ. ולי משנה שלימה בפ"ח דנדרים דתנן בה. יכול להפר נדרו שלא ע"פ חכם. אבל כבר כתבתי שם דבדוכתא אחריתי בגמרא פ"ג מייתי לה וגרס להתיר. ושכן העתיקה הרמב"ם והטור [*ועוד ראה מצאתי דבספ"ב דיבמות תני הפרת נדרים בג'. ולענין התרה שנויה. ותו בפרק שום היתומים במסכת ערכין דף כ"ג בנדר שהודר ברבים קא מיפלגי מ"ס יש לו הפרה ומ"ס אין לו הפרה וכו' ועוד שנית שם]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:5:3)
-
-
-**אלא ע"פ מומחה**. למומי בהמה. הרמב"ם. ועיין בפירוש הר"ב פרק דלעיל משנה ד':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:6:1)
-
-
-**ונודע שהיא טרפה**. פי' שנטרפה בודאי דאילו מספק כל בהמה בחזקת שאינה טרפה וא"צ בדיקה. דבדיקת [סירכות דבריאה] אינן אלא מדרבנן. אבל בבכור תנן ונודע שלא הראהו שאע"פ שאפשר שיש בו מום. סתמא בחזקת שאין בו מום. ועוד אפילו נמצא בו מום כיון שנשחט שלא ע"פ מומחה אסור כדאפסק הלכתא כר"מ משנה ג' פ"ד מהר"ר פאלק כהן בפי' הש"ע ח"מ סי' רל"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:6:2)
-
-
-**מכרוהו לנכרים כו'**. כתב הר"ב וגבי בכור לא תני מכרוהו לנכרים דבכור תמים אסור בהנאה. ואני תמה שאע"פ שאסור בהנאה. אינו תופס את דמיו. שאין לך דבר שתופס את דמיו להיות כמוהו. אלא ע"ז ושביעית כמ"ש הר"ב סמ"ט פ"ב דקדושין. אבל נ"ל דהיינו טעמא דלא תני גבי בכור משום דאע"ג דבמומו שרי אפילו לנכרים. כדתנן במ"ב דפרקין. מ"מ לא שכיחא למיעבד הכי לפי שישראל קדושים הן ומחבבין דבר שהיה עליו קדושה שלא להאכילו לעכומ"ז ולכלב. והואיל ולא שכח. אע"ג דשרי לא בעי למתני. ותני לה גבי טרפה וה"ה בבכור אי אתרמי הכי [ול' מכרוהו דייק דקאי אבכור]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 5:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/5:6:3)
-
-
-**ישלם לו דמי הטרפה**. פי' הר"ב כמו שהיא נמכרת בזול. כלומר שכן דרך טרפה שנמכרת בזול. והא ודאי שאם מכרה ביוקר שמחשב כפי הדמים שקבל וזהו שכתב הרמב"ם בפי"ו מהלכות מכירה יחשוב עם הטבח על דמי הטרפה וכו':
-
-
-
-## Chapter 6
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:1)
-
-
-**על אלו מומין שוחטין הבכור**. כתב הר"ב דילפינן מקראי בכלל ופרט וכלל. גמ'. ואימא מה הפרט מפורש מומין שבגלוי ובוטל ממלאכתו. ואינו חוזר. אף כל מומים שבגלוי ובוטל ממלאכתו. ואינו חוזר. אלמה תנן נפגמה אזנו ומשני כל מום רע רבויא הוא. פירש"י ולא דרשינן ליה בכלל ופרט. ע"כ. ועיין כיוצא בזה ריש פ"ז דבבא קמא ופרכינן א"ה מומין שבסתר נמי. אלמה תנן [מ"ד] חוטין החיצונית וכו' הפנימיות שנעקרו. נעקרו אין נפגמו ונגממו לא. בעינן מום רע וליכא. פירש"י מום רע לא מקרי. אלא בגלוי שמנוולו. ע"כ. א"ה מום עובר נמי אלמה תנן ולא מן העור. אם כן פסח ועור ל"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:2)
-
-
-**נפגמה**. כתב הר"ב שיעור פגימה כדי שתחגור בה צפורן שתעכב בה צפורן. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:3)
-
-
-**הסחוס**. פי' הר"ב תנוך האזן שקורין טנרום וכן פירש"י ועיין פ"ז דפסחים. משנה י"א. וז"ל התוספות או בדל אזן עמוס ג' (י"ב) מתורגם הסחוס דאודנא ע"כ. וא"כ הה"א שרשית. אבל הרמב"ם [ריש] פ"ז מהלכות ביאת מקדש העתיק סחוס. ובפי"ד דנגעים משנה ט' כתב הר"ב תנוך זה גדר האמצעי של אזן. והוא לשון תורת כהנים העתיקה שם הר"ש [*ושם אפרשה] וז"ל הרמב"ם שם תנוך אזן הוא גשם יצא [נ"א מוקף בולט] על שטח האזן ממה שימשך לפנים כאשר יגע בו האדם ימצאהו חזק דומה לעצם. ומחוץ הוא בשר רך מקיף בסביב האזן כולה והפנימי הוא תוך האזן ולזה הגשם אשר מחוץ יהי'. תכלית האזן הקערורה. וכו'. והוא אמרם תנוך אזן. וזה גדר האמצעי. ע"כ ועיין לקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:4)
-
-
-**אבל לא מן העור**. פי' הר"ב היינו אליה. משמע שהוא העור שבתחתית האזן ול' הטור סימן ש"ט העור שמשפת האזן. עד כאן. אבל מלשון הרמב"ם שהעתקתי לעיל הוא כל המקיף. וכן לשונו רפ"ז מהלכות ביאת מקדש העור המוקף לסחוס האזן. ולפיכך אני תמה על הכ"מ שנראה מדבריו שמשוה המדות בפירש"י [בחומש שמות פכ"ט] והרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:1:5)
-
-
-**נסדקה**. ת"ר הסדק כל שהוא גמרא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:1)
-
-
-**ריס של עין שנקב שנפגם שנסדק**. בכולהו כתב הרמב"ם פ"ז מביאת מקדש שהן בכל שהן. וכתב עוד ג' מומין אלו בכלל חרוץ האמור בתורה. ועיין משנה ד':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:2)
-
-
-**דק תבלול**. כתיבי במומי אדם. ובת"כ מנין לתת את האמור בבהמה באדם ואת האמור באדם בבהמה. ת"ל גרב גרב לג"ש ילפת ילפת לג"ש ומייתי לה בגמ' ר"פ דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:3)
-
-
-**בשחור ונכנס בלבן**. ל' הרמב"ם ואם צמח בשחור שום דבר במה שנראה לעין ונמשך בלבן. והר"ב העתיק שחור ונכנס כו'. ובמשנה שבגמ' שחור נכנס בלבן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:2:4)
-
-
-**שאין מומין בלבן**. כתב הר"ב דלאו עין הוא אלא שומן העין. גמ'. דכתיב (תהילים ע״ג:ז׳) יצא מחלב עינימו. פירש"י יצא רשע לתרבות רעה מרוב שומן שבעיניו. ושומן העין בלבן הוא. ע"כ. ועיין במשנה י':
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:3:1)
-
-
-**חוורד והמים הקבועים**. ת"ר עור בין סומא בב' עיניו בין סומא בעינו אחת. חיורד והמים הקבועים מנין ת"ל איש עור. פ"ז ד' (מ"ג) [מ"ד]: ר' חנינא בן אנטיגנוס אומר. כתב הר"ב דהלכה כמותו. וכ"כ הרמב"ם. וטעמא נ"ל מדמפרש בגמ' ובלבד שיהיו משולשים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:3:2)
-
-
-**של גשמים**. פי' הר"ב היינו שגדל בשדה בית הבעל. ומסיים רש"י דסגי לי' בגשמים ע"כ. ודקרי בית הבעל פירשתי במשנה ט' פרק ב' דשביעית:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:3:3)
-
-
-**של שלחים**. פי' הר"ב ארץ הצריכה להשקות כו'. ועיין בפירושו לריש מועד קטן:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:1)
-
-
-**חוטמו שנקב כו'**. פי' הר"ב. והוא שנקבו מחיצות החיצונות כו'. ואנן ילפינן מכלל ופרט וכלל כו'. כמ"ש בר"פ. ועמ"ש שם [*ועי' לקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:2)
-
-
-**שפתו כו'**. בת"כ כללינהו בכלל חרוץ. ולא ידעתי למה לא כלל נמי חוטמו שנקב כו'. וז"ל הרמב"ם בפ"ז הי"א] מה' ביאת מקדש. כל עצם שבגלוי שנחרץ בו חריץ. הרי זה מום. והוא בכלל חרוץ האמור בתורה. וע' מ"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:3)
-
-
-**שנגממו**. ל' הר"ב נימוקו. דנגמם ממילא משמע ולא בידי אדם. אבל היכא דתנן גומם מפ' הר"ב כורת כמ"ש במ"ד פ"ב דכלאים. ול' הרמב"ם בכאן. נגממו. הוא [שנחתכו] ונימוקו וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:4:4)
-
-
-**והפנימיות שנעקרו**. שהרי בעת שפותחת פיה וצווחת. הן נראין חסרין. הרמב"ם פ"ב מה' אסורי מזבח:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:5:1)
-
-
-**נפגם הזובן**. כתב הר"ב אבל ניטל לא הוי מום דחוזר לאיתנו. גמ'. ומעשה שהיה. ואל תתמה שהרי בטרפות אתה מוצא כן בניטל הטחול כמו שפי' הר"ב במ"ב פ"ג דחולין:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:5:2)
-
-
-**מפציל עצם**. פי' הר"ב נקלף העור והבשר כו'. וכן פירש"י. והקשו התוס'. דאין זה לשון המשנה והגמרא. והל"ל נקלף. ופירשו כפירוש האחר שכתב הר"ב. וכן פי' הרמב"ם:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:6:1)
-
-
-**אין לו ביצים**. כתב הר"ב. חסורי מחסרא והכי קתני. אין לו [שתי] ביצים בשני כיסים. פירש"י. דכל בהמה יש לה לכל ביצה כיס א' לפי שהכיס חלוק באמצעיתו ומבחוץ ניכר. שהרי באמצע הוא משקע. ונראית בו שורה העמוקה. ע"כ. הא דכתב דכל בהמה. לא למעוטי אדם. דהא תנן באידך פרקין גבי מומי אדם כי הא דהכא. והעתיקה הרמב"ם בפ"ז מה' ב"מ כדמחסרי' למתני' דהכא ועמ"ש לקמן. אלא נקט רש"י בהמה. משום דבבהמה איירינן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:6:2)
-
-
-**רבי עקיבא אומר מושיבו על עכוזו**. וכו'. כתב הר"ב. וכן הלכה וכ"כ הרמב"ם. ונ"ל טעמו דס"ל דר"י ור"ע במלתיה דת"ק פליגי. והלכה כר"ע מחברו. אבל הרא"ש כתב בשם הרמב"ן מסתברא לן דהלכתא כת"ק דאמר ב' כיסים וביצה אחת הוי מום. ולא בעי מיעוך. והיינו דאיכא בין ת"ק לר"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:6:3)
-
-
-**עכוזו**. לשון הר"ב עכוזו גרסינן ודוגמתו בפרק כיצד מעברין עכוזו תנן וכו' דף נ"ג בסוגיא דבני יהודה דייקי לישנא ואמתניתין דהכא אתמר הא מלתא. ולפיכך לא דייק הר"ב בלישניה שכתב ודוגמתו. דהא היא גופה היא. ולשון רש"י והכי אמרי' בערובין וכו'. והא דכתב הר"ב עכוזו גר' וכ"כ ג"כ רש"י לא אתו לאפוקי אכוזו באל"ף. דהא מסיק התם איכא דתני אכוזו ואיכא דתני עכוזו. אלא נ"ל דאתו לאפוקי הגירסא שהעתיק הרמב"ם בפירושו ובחבורו פ"ג מהלכות בכורות דגר' הרגיזו:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:1)
-
-
-**בעל חמש רגלים או שלש**. כתב הר"ב הא דחשבינן ליה בעל מום ולא טרפה ה"מ כשיתר או חסר בידיו כו'. אבל חסר רגל או יתר כו' הוי טרפה. גמרא. ויהיב טעמא דכל יתר כנטול דמי. ומסיים הטור י"ד סי' נ"ה. והוא שיהיה זה היתר מראש עצם התחתון ולמעלה. ועיין בפי' הר"ב במשנה ו' פ"ד דחולין:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:2)
-
-
-**ושרגליו קלוטות**. וזהו קלוט האמור בתורה כדתניא בגמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:3)
-
-
-**שנשמטה יריכו**. וכגון דלא איעכול ניביה דאי איעכול ניביה טרפה נמי הוי [כדפי' הר"ב בפ"ג דחולין סוף מתני' א'] רש"י וכתב הרמב"ם בפ"ז מהל' ביאת מקדש שזהו שרוע האמור בתורה והכי תניא בת"כ זה שנשמטה יריכו ובגמ' שנשתרבבה יריכו. ופירש"י. שאחד מירכותיו גדולה מחברתה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:7:4)
-
-
-**שאחת מירכותיו גבוה**. כתב הר"ב דרך הבהמה שהירך מחוברת לאליה סמוך לכסלים כו' וזו הירך על גבי הכסל. וכן בפירש"י דרך הבהמה כו' סמוך לכסלים. והנה נראה לפ"ז כשהשני בתוך הכסל עצמו. הרי הוא גבוהה והוי מום. ואף בפי' הרמב"ם כתוב כן. אמרו כסול זה שרגלו א' בתוך הכסל ע"כ. אבל בגמ' אשכחן דהכי תניא כסול שרגלו א' בתוך הכסל ורגלו א' על גבי הכסל. ונ"ל להגיה כן בפי' הרמב"ם. וכתב עוד הרמב"ם וכסול נגזר מן כסלים:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:1)
-
-
-**נשבר עצם ידו כו'**. שנאמר (ויקרא כ"א) או [כו'] שבר רגל או שבר יד:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:2)
-
-
-**אילא**. כתב הר"ב שם חכם והוא הנזכר לשבח שהוא מומחה לבכורות במשנה ה' פ"ד. ומש"ה הלכה כב"ד של אחריהם הואיל שהסכימו לדברי זה הבקי. והכ"מ בפ"ז מהל' ביאת מקדש. כתב עוד משום דבתראי נינהו. ועוד דחכמים לא א"ל אלא לא שמענו ואין לא שמענו ראיה. ע"כ. [*ועוד נ"ל מדתנן לקמן במשנה י"א. על אלו מומין כו'. וכללינהו להנך. [ש"מ דהלכה נינהו]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:3)
-
-
-**לא שמענו את אלו**. וכן הנוסח בכל הספרים. ורש"י העתיק לא שמענו אלא אלו. וכן מצאתי מוגה במשנה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:4)
-
-
-**את שגלגל עינו עגול כשל אדם**. ואלו הן השלשה שהוסיף את שגלגל עינו כו' רש"י. ובגמ' פרכינן למימרא דלאו היינו אורחיה ורמינהו המפלת מין בהמה כו'. דלר"מ אפי' עינו אחת כשל אדם הוי בהמה. ומשנינן הא באוכמא בשחור של עין שאינו עגול כאדם. הא בצירא [ה"ג רש"י וכך הגירסא בגמ' פ"ג דנדה דף כ"ג] כל בית מושב הלובן והסירא קרוי צירא והוא ודאי עגול כשל אדם ע"כ. ובנדה פ"ג מפרש בהיפך דמקום מושב העין לא הוי עגולי בבהמה כאדם ואי הוי עגול הוי מום. ומיהו כתב הכ"מ בפ"ב מהא"מ דנראה דהרמב"ם לא גרס כל זה ואחריו נמשך הר"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:8:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:5)
-
-
-**ופיו דומה לשל חזיר**. היינו בשפתים כדמסקי' במתני' דלקמן ואע"פ שאינו חד כשל חזיר. שהוא חד כשפוד כדאיתא בגמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:8:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:8:6)
-
-
-**ב"ד של אחריהן אמרו כו'**. כתב הר"ב וכן הל' וכ"כ הרמב"ם. ובדיבור אילא כתבתי הטעם:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:1)
-
-
-**מעשה שהלחי התחתון עודף על העליון**. כתב הר"ב. והני מילי כשעצם הלחי כו' אבל אין בה עצם כו' הוי מום באדם כדתנן באידך פירקא משנה ח':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:2)
-
-
-**אזן הגדי שהיתה כפולה**. לרבותא נקטיה דאפי' הגדי שדרך אזניו להיות מטות וכפולות. הרמב"ם ריש פ"ז מהב"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:3)
-
-
-**בזמן שהיא עצם אחד מום**. פירש הר"ב שאין לה אלא תנוך אחד וכו' ואם אינה עצם אחד. שהתנוכים מובדלים למעלה אינו מום וטעמא לא איתפרש. כ"כ רש"י. ובגמ' תניא אזניו כפולות *) בהסחסות אחת. ה"ז מום. בשתי הסחסות אינו מום. אבל הרמב"ם רפ"ז מהב"מ כתב מי שהיתה אזנו כפולה לשתים וכו'. ובלבד שיהיו לו שני סחוסים. אבל אם אין לה אלא סחוס אחד. והרי הוא כגוף אחד שנכפל כשר. וכתב בב"י סימן ש"ט דנראה שהוא מפרש בזמן שהיא עצם אחד. היינו לומר שהאוזן הנוסף הוא עצם אחד בפני עצמו. ובזמן שאינו עצם א' היינו לומר שהאוזן הנוסף אינו עצם בפני עצמו. ודחקו לפרש כן משום דלפירש"י קשה דאיפכא מסתברא וכשהוא תנוך אחד לא יהא מום וכשהתנוכים נבדלים יהא מום משום דהוי אוזן יתירה ואע"פ שבפי' המשנה לא פי' כן [כלומר דאילו דעתו הי' לפרש כך במשנה לא ה"ל למשתק ושלא לפרש ומדשתק ולא פי' ש"מ דס"ל דמשנה כמשמעה היא וכדפירש"י נ"ל]. י"ל שחזר בו בחבורו כמו שמצינו לו ז"ל שעשה כן בכמה מקומות וצ"ל שהוא ז"ל גורס בברייתא בגמ' אזניו כפולות בחסחסת אחד אינו מום. בב' חסחסות הרי זה מום ע"כ. ובכ"מ לא כתב זה אלא אחר שכתב פירש"י. כתב וז"ל ורבינו נראה שגרס בהפך וכתב סמ"ג דה"ג בתוספתא והיא הגי' הנכונה שנימוקה עמה עכ"ל. מדבריו אלו נראה שסובר דאף במשנה גורס בהפך. ובמשנה שהובאת לידי מא"י מצאתי שהוגה בה בזמן שהיא עצם אחד אינו מום. והשאר כולו נמחק:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:9:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:4)
-
-
-**עצם**. לכאורה נראה לפרש דתנוך קרי עצם. לפי שהוא גשם חזק דומה לעצם. כמו שהעתקתי מלשון הרמב"ם בריש פרקין. אבל הרמב"ם כתב וז"ל ענין עצם הוא גוף אחד וגולם אחד כמו שנטל גולם א' רך וכפלו. גזור ממה שנא' (שמות כ"ה) וכעצם השמים לטוהר. ע"כ. טעמו שאע"פ שהוא דומה לעצם זה מחמת חזקו. אבל אינו עצם [באמת]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:9:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:9:5)
-
-
-**רבי חנניא בן גמליאל אומר כו'**. כתב הר"ב וכן הלכה. וכ"כ הרמב"ם. וטעמא משום דבגמרא מפרשינן למלתיה. ועוד עיין במשנה י"א:
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:1)
-
-
-**את שיבלת בעינו**. פי' הר"ב בלובן שבעין. ויש בו שער. דאלת"ה הא תני במשנה ב' שאין מומין בלבן. גמ'. ועיין משנה י"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:2)
-
-
-**ושנפגם עצם ידו כו'**. כל עצם שבגלוי שנחרץ בו חרץ הרי זה מום. והוא בכלל חרוץ האמורה בתורה. הרמב"ם ספ"ז מהב"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:3)
-
-
-**ושנפסק**. עיין בדבור דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:10:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:4)
-
-
-**עינו אחת גדולה**. ואחת קטנה. אבל שתיהן גדולות או שתיהן קטנות לא הוי מום דמחמת בריאותא יתירתא. או כחישותא יתירתא הוא דהוי. אבל אחת גדולה ואחת קטנה. אי מחמת בריאות הוא. תרוייהו בעו מיברא. ואי מחמת כחישותא. תרוייהו בעו מיכחש. הכי אסיקנא בגמ' פ"ק דף ג' ועיין פירקא דלקמן משנה ד'. ופשטא דמתני' דכולהו דברי ר"ח בן אנטיגנוס הן ואפ"ה הלכה כמותו. שהרי הר"ב פי' ולא הודו לו חכמים לרבי יהודה והלכה כחכמים. וה"נ ודאי משמע דלא קיימי אלא אדר"י. ש"מ דאילו לר"ח לא מצינו שלא הודו. ועוד דבגמרא מפרש למלתיה. ועוד בה שלישיה מהטעם שאכתוב במשנה דלקמן. ואין נראה בעיני מ"ש הכ"מ בפ"ב מהלכות איסורי מזבח. דעינו גדולה כו'. רבנן קאמרי לה. והכי משמע בריש בכורות ולפיכך פסק הרמב"ם כן. ע"כ. דהרי הרמב"ם ס"ל דאזנו א' כו'. קמיפלגי רבנן ומכשירין אפי' קטנה כפול. כמ"ש בפירושו ובחבורו. וא"כ השתא רישא וסיפא רבי חנינא. ומציעתא רבנן. ועוד שהרי הרמב"ם פוסק לשארא דר"ח הא דיבלת בפרק הנזכר. והא דפגימת ופסיקת עצם כללינהו בפ"ז מהלכות ביאת מקדש. במ"ש כל עצם שבגלוי שנחרץ בו חרץ. הרי זה מום כו'. ואע"פ שהכ"מ לא הזכיר אלא פגימה ולא פסיקה. וראיתי ג"כ מוגה במשנת א"י ושנפגם עצמו שבפיו. אבל באזנו לא פסק כמותו משום דס"ל דחכמים פליגי עליה בברייתא שאעתיק בסוף המשנה. הלכך הנכון מ"ש דדברי ר"ח הן והלכה כמותו היכי דלא פליגי רבנן בהדיא. והואיל וכן. הא דכתב הכ"מ דבריש בכורות משמע דרבנן קאמרי לה לאו מילתא היא דמשום דפרכינן לה מינה משמע ליה דרבנן היא אבל כיון דהלכה כר' חנינא לא משמע כלל דרבנן קאמרי לה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:10:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:10:5)
-
-
-**ולא הודו לו חכמים**. גמרא ועד כמה [תהא חברתה קטנה דמכשרי. רש"י] תניא אחרים אומרים אפילו אינה בשנייה אלא כפול כשרה. וזו היא הברייתא דהרמב"ם מפרשה דקאי אאזנו כו' כמו שכתבתי לעיל [ור"ל משא"כ רש"י מפרש דקאי אביצים]:
-
-
-
-### Mishnah 11
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:11:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:11:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:11:1)
-
-
-**כל מרבית העגלים כן**. לשון הר"ב כל תרבות כו' מגיע לערקוב הלכך בציר מהכי הוי מומא וכשהן גדלות כו'. כך הגהתי מפירש"י שאין לפרש שדעתו כהרמב"ם שכתב כל מרבית עגלים כן ואינו מום לפי שגדלים לאחר מכאן דא"כ לא ה"ל להר"ב לכתוב נמתחות עד למטה דהיינו למטה מן הערקוב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:11:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:11:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:11:2)
-
-
-**על אלו מומין שוחטין הבכור**. כתב הר"ב אע"ג דתנן בר"פ על אלו מומין שוחטים את הבכור. ואי משום סיפא פסולי המוקדשין נפדין עליהם. הא נמי פשיטא משחט שחטינן מיפרק פרקינן מבעיא. גמרא. ומ"ש הר"ב הדר תנייה הכא משום דתנן שלשה הוסיף כו'. וכ"כ הרמב"ם. וצ"ל דלית לן למימר דכליל טפי מהני משום דבהני דב"ד של אחריהן אמרו שהן מומין. אבל גירסתינו בגמרא. איידי דתנן שלשה הוסיף וא"ל לא שמענו את אלו וקתני ואתי דיחידאי [כגון ר"ח בן אנטיגנוס ור"ח בן גמליאל וס"ד פליגי רבנן עלייהו] קא סתים בכולהו על אלו מומין שוחטין וכו' וכן גי' הרא"ש:
-
-
-
-### Mishnah 12
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:1)
-
-
-**ובעל גרב**. כתב הר"ב וגרב האמור בתורה וכו' שחין יבש בין בפנים בין מבחוץ. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:2)
-
-
-**ובעל חזזית**. כתב הר"ב חזזית המצרית היא ילפת הכתובה בתורה. שהוא לח מבחוץ ויבש מבפנים. וכן לכון רש"י. וכתב וכיון דיבש מבפנים לא מתסי ע"כ. ונימוקו עמו שהרי יבש בין מבפנים בין מבחוץ נמי מום קבוע הוא כדלעיל ש"מ דיבשות לא יוכל להרפא. ומ"מ גירסתינו בגמ'. דמצרית לח מבפנים ויבש מבחוץ. וכן העתיק רש"י עצמו בפי' החומש פ' תבא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:3)
-
-
-**וזקן וחולה ומזוהם**. דת"ר מן הצאן מן הכבשים מן העזים פרט לזקן וחולה ומזוהם. וצריכא דאי כתב למעוטי זקן דלא הדר בריא. אבל חולה דהדר בריא אימא לא. ואי כתב למעוטי חולה דלאו אורחיה אבל זקן אורחיה כו'. ואי כתב רחמנא תרי למעוטי הני דכחישי אבל מזוהם דלא כחיש. וא"נ למעוטי מזוהם משום דמאיס. אבל הני דלא מאיס אימא לא. צריכא. ואיזה זקן מפורש בפ"ק דפרה [משנה ב']:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:4)
-
-
-**ושנעבדה בה עבירה וכו'**. דת"ר מן הבהמה להוציא רובע ונרבע ומן הצאן להוציא את הנוגח [*והר"ב לא דקדק לשונו. שמתחלה כתב שרבע את האשה ואח"כ כתב שנרבע:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:5)
-
-
-**על פי עד אחד וכו'**. כן הוא בס"א. וכך גי' רש"י אלא דבמקום הבעלים גורס עצמו. וכל זה נראה. שגם הוא גירסת הר"ב אבל בפי' הרמב"ם הוא כגי' הספר דל"ג לכל זה]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:6)
-
-
-**אין מום גדול מזה**. כתב הר"ב אאנדרוגינוס קאי וכן רבנן נמי לא קיימו אלא אאנדרוגינוס אבל טומטום [דבהמה שאין זכרותו ונקבותו במקום אחד כריש לקיש בגמ' אע"ג דמקצת דבריו נדחין. נ"ל] מטיל מים במקום זכרות זכר ובעי למתביה לכהן [ואפ"ה לא נשחט במקדש דלא חזי להקרבה דנראה כבעל מום לפי שאין לו זכרות. רש"י בפי' דברי ריש לקיש] ומטיל מים במקום נקבות ספק חיישינן שמא נהפכה זכרותו לנקבותו [פירש"י נכפל גידו מבפנים ומוציא מים במקום [*שרגיל] נקבות [*להיות בנקבה] ואע"ג דמיעוט הוא הכא כיון דאשתני לענין טומטום אשתני דנהפכה זכרותו לנקבותו. [*וחיישינן]. הכי מסיק הרא"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 6:12:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/6:12:7)
-
-
-**וחכמים אומרים אינו בכור**. כתב הר"ב דבריה בפני עצמו הוא והלכה כחכמים. ועיין מה שכתבתי בפרק בתרא משנה ד':
-
-
-
-## Chapter 7
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:1)
-
-
-**מומין אלו בין קבועים בין עוברים פוסלין באדם**. יליף לה בת"כ. כמ"ש ברפי"ב דזבחים. ומ"ש הר"ב. כל זמן שהם עליו יליף בת"כ מדכתיב. מום בו. פרט לשעבר מומו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:2)
-
-
-**יותר עליהן באדם הכילון וכו'**. גמרא דאמר קרא. כל איש אשר בו מום מזרע אהרן איש ששוה בזרעו של אהרן. פירש"י. איש השוה בזרעו של אהרן הוא דבעי מומא. הא אין שוה בזרעו של אהרן. בלא מומו נמי מפסל. ובפ"ק דף ג' כתב שוה בזרעו. שדומה לבני אדם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:3)
-
-
-**ושראשו שקוע**. וכן גורס הרמב"ם ומפרש שיהיה דמות ראשו כמי שנתן ידו על גובה ראשו ונתפשט עד שבלטו צדדיו. ומי שראשו כדמות זה קורין אותו בני אדם [בערבי] קובי. ע"כ. ובחבורו רפ"ח מה' ב"מ. כתב מי שאמצע קדקדו שוקע למטה כמי שדחקו בידו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:1:4)
-
-
-**ובעל חטוטרות ר"י מכשיר כו'**. כתב הר"ב כי פליגי כשאין בו עצם. ר"י סבר כו' ורבנן סברי אמר קרא. איש אשר בו מום וגו'. ושאינו שוה כו'. לא דר"י לא ס"ל הך דרשא דא"כ לפלוג בכולהו. אלא דס"ל דחתיכת בשר בעלמא [היא]. ואינו בכלל שאינו שוה. ובגמ' מר סבר הא אינו שוה בזרעו של אהרן. ומר סבר קרקורא [חתיכה] דבשרא בעלמא הוא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:2:1)
-
-
-**כל שאין [לו] שטה של שער כו'**. פי' הר"ב מאחריו כו' מכשיש לו סביב כל הראש ובאמצע קרח. שהוא פסול. כדאיתא בגמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:2:2)
-
-
-**גבינים**. פי' הר"ב גבות עיניו. מלשון גב המזבח על גבי [חרשו] חורשים. הרמב"ן בפי' החומש:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:2:3)
-
-
-**שגביניו שוכבים**. כתב הר"ב ומוטלים על עיניו. וכן ל' רש"י ול' הרמב"ם על עפעפי עיניו:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:3:1)
-
-
-**איזהו חרום הכוחל שתי עיניו כו'**. ול' חרום מל' כל חרם אשר יחרם. והחרמתי [את] עריהם ענין חרבן. ויקרא חרום כי החוטם הדרת פנים. כמו שאמר אין מעידין אלא על פרצוף פנים עם החוטם [משנה ג' פ' בתרא דיבמות] ואשר אין חוטמו כתואר בני אדם צורתו חרבה. הרמב"ן שם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:3:2)
-
-
-**שתי עיניו למעלה וכו'**. דת"ר בעינו [תבלול בעינו דה"ל למכתב דק תבלול. ואנא ידענא דלא שייכי אלא בעין] כל מה שבעינו. מכאן אמרו שתי עיניו למטה וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:3:3)
-
-
-**מפני מראית העין**. אנשרו ריסי עיניו קאי. רש"י. וכן דעת הרמב"ם ספ"ח מהב"מ. וכן במתני' דלקמן דתנן נמי הכי. ולא קאי אלא אדסמיך ליה כמו שאפרש שם בס"ד. ומ"ש הר"ב. וה"מ כשנשאר בעפעפים רושם וכו' וכן אי נפישי שערי. ודוחק זה לזה. הרמב"ם. ומ"ש הר"ב. וג' דינים חלוקים יש וכו'. והמומין היתרים באדם ואינן בבהמה לוקה אם עבד. כן כתב הרמב"ם בפירושו ובחבורו פ"ו מהלכות ביאת מקדש. ואע"ג דלא כתיב ביה לאו בהדיא. דלא ילפינן לה אלא מדיוקא דאיש השוה מזרע אהרן בעי מומא. הא שאינו שוה כו'. כמ"ש לעיל. אפ"ה מחייבו מלקות. דלא אמרינן. אלא לאו הבא מכלל עשה עשה. והאי לאו מכלל עשה קאתי. כך נ"ל לדעת הרמב"ם. אבל רש"י כתב וז"ל. עשה מי שאינו שוה בזרעו של אהרן עובר בעשה אם [עבד] דהכי משמע השוה בזרעו אהרן [ואין בו מום] הוי כהן ויעבוד. שאינו שוה לא יעבוד. ולאו הבא מכלל עשה עשה. ע"כ. ומשמע דגרס בהדיא בגמרא. דעובר בעשה:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:1)
-
-
-**עיניו גדולות כשל עגל כו'**. אע"ג דבבהמה לא הוה מומא כששתיהן שוות. כמ"ש בפ' דלעיל משנה י'. הכא משום שאינו שוה בזרעו של אהרן. מפסל אף בשתיהן שווין. גמרא פ"ק דף ג':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:2)
-
-
-**איזהו צמע**. איתנהו דוכתי דבמאי דסיים פתח. וכמ"ש ברפ"ק דשבת:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:3)
-
-
-**שאזניו קטנות**. אעפ"י ששתיהן קטנות דומיא דעיניו. וז"ל הרמב"ם פרק ח' מהלכות ב"מ מי ששתי אזניו קטנות הרבה ומי ששתי אזניו נפוחות דומות לספוג:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:4:4)
-
-
-**דומות לספוג**. לשון הר"ב שכווצות וסתומות. וכן לשון רש"י. שהספוג והוא צמר הים כמ"ש הרמב"ם כאן ופ"ה דאבות [משנה ט"ו] כששואבת מים היא מתנפחת ונקביה מתרחבים וכשכובשין אותה ומוציאין ממנה מה ששאבה. היא מתיבשת ונכוצת וכל נקביה נעשים צרים. וישר בעיני רש"י לפרש שדומות לספוג כשנתרוקנה שאז היא בעינה. אבל הרמב"ם כתב נפוחות דומות לספוג. כמ"ש לעיל בשמו. דהיינו כשהיא מליאה ממה ששאבה דהשתא הוי כמו היפך מאזניו קטנות. וכן ראיתי בערוך ערך צמח שכתב דומות לספוג שאזניו גדולות מקובצות ביחד:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:1)
-
-
-**שפתו העליונה עודפת כו'**. ואפילו אין בו עצם משא"כ בבהמה. כמ"ש הר"ב פרק דלעיל משנה ט'. ושם בגמרא משום דהוי בכלל שאינו שוה בזרעו של אהרן. ויצא מזה. דהא דתנן לקמן מפני מראית העין לא קאי אלא אשנטלו שניו בלבד:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:2)
-
-
-**כרסו צבה**. לשון לצבות בטן. והרמב"ם בחבורו העתיק כריסו עבה. אבל בפירושו כתב כריסו צבה שבטנו גדולה עד שהיא בולטת ואפשר שהוא ט"ס בחבורו וצ"ל צבה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:3)
-
-
-**טבורו יוצא**. לשון הרמב"ם רוב בני אדם מקום טבורם דומה לגומא בשטח הגוף. ויש מהן שטבורן בולט על שטח הגוף. דומה ליבלת:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:4)
-
-
-**רוח קצרית באה עליו**. לשון הר"ב לפרקים. ולשון הרמב"ם בחבורו. תמיד. או בעתים ידועים. וכתב הכ"מ שסובר דכי היכי דנכפה אפילו אחת לימים ה"ה לרוח קצרית דמאי שנא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:5)
-
-
-**ובעל גבר**. על משקל ארץ [כלומר בשש נקודות] ולפעמים קורא [גבר] על משקל גבל. הרמב"ם. ור"ל בשוא ופת"ח כדכתיב זקני גבל יחזקאל כ"ז [ט']:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:6)
-
-
-**אין לו ביצים כו'**. עמ"ש בזה בשם הרמב"ם בפרק דלעיל משנה ו'. ולשון הרמב"ם בנא"י לא זכרם הנה מפני שהם מיוחדים באדם לפי שכבר זכר שהם ג"כ מומי בהמה אמנם זכרם להודיעך שאלו המומין הם הנקראים בתורה מרוח אשך:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:7)
-
-
-**שנמרחו אשכיו**. דאי כת"ק ה"ל לכתוב חסר אשך. ופי' הר"ב שנמרחו אשכיו שנמוחו ביציו משמע שתי ביציו וכדאמר אשכיו לשון רבים. והא דכתב קרא אשך לשון יחיד פירושו שאין לו שום אשך. ולא דמי לאין לו אלא ביצה אחת דמודה בה רבי ישמעאל כדכתב הר"ב דליכא בינייהו אלא משמעות דורשין. [דשאני] התם שנברא מתחלת ברייתו חסר ביצה אחת. כ"כ הכ"מ פ"ח מהב"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:8)
-
-
-**שרוח באשכיו**. גמ'. דאי כר"י ממרוח (אשכיו) [צ"ל אשך] מבעי ליה. פירש"י דהא מ"ם דמרוח משמשת היא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:5:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:5:9)
-
-
-**שמראיו חשוכים**. גמ'. דאי כר"ע רוח אשך מבעי ליה אלא שמראיו חשוכין וקסבר גורעין ומוסיפין ודורשין פירש"י גורעים חי"ת ממרוח ואלף מאשך ומוסיפין חי"ת במקום אל"ף ואל"ף על מרוח והוי מראו חשך. ע"כ. ועמ"ש בזה במשנה דלקמן:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:1)
-
-
-**המקיש בקרסוליו כו'**. דת"ר שבר רגל אין לי אלא שבר רגל מנין לרבות הקישן *)והעיקל והקילבן [פרש"י [הקישן היינו] המקיש והעיקל (ופיקה יוצא) [והקליבן היינו פיקה יוצאת מגודלו] ת"ל או שבר רגל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:2)
-
-
-**איזהו עיקל**. כתב הר"ב קא פריש עיקל ברישא כו'. וכבר כתבתי במ"ד. דזמנין דפריש הכי. אבל להרמב"ם לא פריש במתני'. אלא עיקל בלבד. דפיקה יוצאה מגודלו. לא הוה פירוש דבעל פיקה. ומפרש בעל פיקה הוא שתהא עקבו מאחר רגליו בולטת ויוצאת יותר מן הראוי:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:3)
-
-
-**שמקיף**. פירש הר"ב כשיושב ומקרב כו'. עמ"ש במ"ג פ"ד דמסכת תרומות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:4)
-
-
-**פיקה**. פי' הר"ב חתיכת בשר עגולה כפיקה. ועיין בפירושו לסוף פ"י דחולין [*ומ"ש שם]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:5)
-
-
-**רחב כשל אווז**. פי' הר"ב שקלושות הן כשל אווז. ואין ארכן יתר על רחבן וכן ל' רש"י. ובגמ' לא תימא דטרפא ולא סדיקה. אלא כיון דטרפא אע"ג דסדיקה. ופירש"י טרפא קלושה. והערוך פי' טרפא רחבה ומשווה. ונמצינו למדין שרש"י בפירוש המשנה הרכיב שני הפירושים ביחד [*ונ"ל ליישב שז"ש ואין כו' ר"ל או אין כו']:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:6)
-
-
-**אצבעותיו כו'**. העתיק הרמב"ם בידיו וברגליו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:7)
-
-
-**עד הפרק**. באיזה פרק אמרו בפרק ראשון הסמוך לכף היד. הרמב"ם בחבורו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:8)
-
-
-**[*וחתכה אם יש בה עצם פסול**. פי' הר"ב דהואיל וחתכה כו' וכ"כ רש"י. ותימה דלקמן מפרש הר"ב כ"ש אם היה בידו אחת חמש ובידו אחת שש דהוי מום כו'. והיאך תלי טעמא הכא בהואיל וחתכה כו'. והרמב"ם בפ"ח מה' ב"מ אם חתך את היתירה כשר. ואם היה בה עצם אפילו חתכה פסול ע"כ ולדבריו פי' וחתכה כלומר אפי' אם חתכה]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:9)
-
-
-**שש ושש עשרים וארבע**. לישנא דקרא נקט רש"י. ובגמ' עביד צריכותא אקרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:10)
-
-
-**רבי יהודה מכשיר וחכמים פוסלים**. ושניהם מקרא אחד דרשו ותהי עוד מלחמה (שמואל ב' כ"א) וכתיב (שם) ויהי איש מדון ואצבעות ידיו ואצבעות רגליו שש ושש מר סבר בגנותיה משתעי ומר סבר בשבחיה משתעי גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:11)
-
-
-**הכושי**. [*והא] דבמתני' דלעיל קאמר ר"ח בן אנטיגנוס כל שמראיו חשוכים ופי' הר"ב שהוא שחור. ואע"פ שאינו שחור ככושי. גם ל' הרמב"ם נראה כן. שכתב ואע"פ שאינו שחור בתכלית ע"כ וכתבו גם שניהם דלאו נחלקו עליו לענין הדין וא"כ למאי איצטריך למתני תו כושי ול' רש"י לעיל שהוא שחור ככושי. ע"כ. [*הא מסקינן בסוגיא. דר"ח בן אנטיגנוס לא תני כושי]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:12
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:12](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:12)
-
-
-**הכושי והגיחור והלבקן וכו'**. פי' הר"ב שחור אדום ולבן וכו' והשמר שמא תעלה בדעתך שאלו השמות נאמרו על הגוונים. לפי שאינן אלא שמות לבני אדם שיש בהן אלו הגוונים. הרמב"ם. ובת"כ מרבה להו לכל הני מאיש איש ואצטריך קרא לרבינהו דלא תילף מבהמה דפסל אותו ואת בנו. וכולה דמתני' דלקמן והכשיר בה הכושי וגיחור כו' אדם שהכשיר בו אותו ואת בנו כו' אינו דין שנכשיר בו את הכושי כו' ת"ל איש איש ריבה. ונ"ל דהיינו טעמא דתנא דידן דתני פסולים באדם וכשרים בבהמה ולמאי נ"מ אצטריך למתני דהא תנן בר"פ יתר עליהן באדם כו' וכה"ג פרכינן בפ' דלעיל מי"א כמ"ש שם הר"ב אלא לומר שאע"פ שכשרים בבהמה לא תילף באדם. ועיין במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:13
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:13](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:13)
-
-
-**והשכור**. כתב הר"ב שאם עבד לוקה. עמ"ש בזה במ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:6:14
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:14](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:6:14)
-
-
-**רבי אליעזר אומר אף בעלי דלדולין**. פי' הר"ב כמין חתיכות בשר כו'. באיזה מקום שיהיה בכל הגוף. הרמב"ם בחבורו. וכתב הר"ב והל' כר"א בן יעקב וכ"כ הרמב"ם בפירושו. וגם בחבורו העתיק דבריו. ונ"ל דכך גירסתם ולפיכך פסקו כמותו דמשנתו קב ונקי ובנא"י מצאתי נמחק בן יעקב מפירוש הרמב"ם. ולי נראה מ"ש:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:1)
-
-
-**אלו כשרים באדם ופסולים בבהמה**. אותו ואת בנו כו'. בת"כ ממעט מאשר בו מום פרט לאותו ואת בנו כו'. והלא דין הוא. ומה אם בהמה שהכשיר בה הכושי וכו' פסל בה אותו ואת בנו וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:2)
-
-
-**אותו ואת בנו**. [פסול לקרבן] דמחוסר זמן הוא. רש"י. ובגמ' מאי אותו ואת בנו אילימא אהרן ובניו דכוותה תייש ובנו מי נהיג והתניא אותו ואת בנו נוהג בנקבות. ולא בזכרים [כמ"ש הר"ב רפ"ה דחולין] אלא תיישה ובנה דכוותה הכא כהנת ובנה כהנת בת עבודה היא. לעולם אהרן ובניו דכוותה תיש ובנו ומתני' חנניא היא דאמר [חולין דף ע"ה] נוהג בזכרים ונקבות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:3)
-
-
-**וטרפה**. עי' בפי' הר"ב רפ"ו דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:4)
-
-
-**ושנעבדה בהן עבירה ושהמית את האדם**. גם זה שם. ובנ"א ל"ג ואפשר משום הא דפ"ה דברכות ד' ל"ב. אמר רבי יוחנן כל כהן שהרג את הנפש לא ישא כפיו שנא' (ישעיה א') ידיכם דמים מלאו. וכ"ש לעבודה וה"ה למגלה עריות אלא דק"ל דא"כ לתני דפסולי' באדם. גם לא ראיתי להרמב"ם שפסלן באדם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 7:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/7:7:5)
-
-
-**עד שידיר הנייה**. כתב הר"ב והוא שידור ע"ד רבים שאין לו התרה אלא לדבר מצוה. אבל לדבר מצוה יש לו התרה. גמ'. ופי' התוס' בשם ר"ת משום דמסתמא ניחא להו לרבים:
-
-
-
-## Chapter 8
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:1)
-
-
-**יש בכור לנחלה ואינו בכור לכהן כו'**. אין מאמרו באלו הד' חלקים על מי שלא קדמו שום דבר בשום פנים שהוא בכור לפי שזה דבר מבואר. אבל על מי שהוא בכור ואע"פ שקדמה לו לידה שאין חוששין לאותה קדימה. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:2)
-
-
-**איזהו בכור לנחלה כו'**. הכא נקיט אמאי דפתח ביה וזימנין דנקט אדסליק מיניה כדמפרש בריש נדרים. תוס'. ועמ"ש בשם הר"ן בריש שבת:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:3)
-
-
-**שיצא ראשו חי**. כתב הר"ב האחרון בכור לנחלה דראשון לא הפסידו. שאפי' נולד הנפל כולו אינו מפקיע את הבא אחריו שאין לבו דוה עליו וכ"ש אם יצא ראשו מת והאי דנקט ראשו משום בכור לכהן נקט ליה. וביציאת ראשו הוי ילוד ופוטר את אחיו מבכור לכהן רש"י פ"ד דחולין דף ס"ח ואשתמיטתי' למהר"ר וואלק כהן שכתב בפי' ש"ע ח"מ סי' רע"ז להוכיח מדנפשיה דאפי' נולד כולו וכו'. כדי לסתור דברי חכם מהאחרונים שפסק דנולד כולו אין הבא אחריו בכור לנחלה ואילו זכר דברי רש"י דבחולין לא הוה בעי למשכוני נפשיה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:4)
-
-
-**וחכ"א עד שיהא בו מצורת אדם**. עיין בפ' הר"ב מ"ב פ"ג דנדה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:5)
-
-
-**סנדל**. פי' הר"ב חתיכת בשר כו' ול' סנדל י"מ כו'. משמע דלי"מ נמי סנדל חתיכת בשר כו'. ולא משמע כן מדבריו פ"ק דכריתות מ"ג ופ"ג דנדה מ"ד. ושם בגמ' דף כ"ה מסקי דא"צ צורת פנים. ול' הרמב"ם פרק י' מהלכות איסורי ביאה חומרא החמירו בו לטמא בו משום ולד אע"פ שאין בו צורת פנים הואיל והיא טמאה לידה מפני הולד שעמו ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:6)
-
-
-**הבא אחריהן בכור לנחלה ואינו בכור לכהן**. תנייה משום בבא דבתרה דפליג בה ר"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:7)
-
-
-**משבאת לישראל כו'**. ואינו בכור לכהן דאינו פטר רחם. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:8)
-
-
-**עד שיפטרו רחם מישראל**. לישנא דעד לא ידענא לפרושי. דהא ר"י מוסיף על דברי ת"ק. והכי הל"ל כשיפטרו כו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:9)
-
-
-**נתגיירה מעוברת כו' ואינו בכור לנחלה**. פי' הר"ב דכיון דהורתו שלא בקדושה לאו בר נחלה הוא דזרע עובד כוכבים רחמנא אפקריה. דכתיב וזרמת סוסים זרמתם. עמ"ש במ"ב פ' י"א דיבמות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:10
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:10](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:10)
-
-
-**איזהו בכור לנחלה ולכהן**. החלוקות הארבעה יכללם שתי מאמרות. המאמר האחד שהוא חלוק בעצמו. ובזה המאמר שתים מן החלוקות והן הראשונות שהוא בכור לנחלה ואינו בכור לכהן או בהפך. והמאמר השני שאינו חלוק. ובזה המאמר שתי החלוקות האחרונות. שהוא בכור לנחלה ולכהן. או שאינו בכור כלל ועכשיו שמתחיל לבאר השתים חלוקות האחרונות. הכלולות במאמר אחד. חזר ואמר איזהו וכו'. נ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:1:11
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:11](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:1:11)
-
-
-**שקצים ורמשים**. מפורש במשנה ב' פ"ג דמכות:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:1)
-
-
-**יוצא דופן והבא אחריו**. פי' הר"ב כגון שקרעו אשה שתאומים בבטנה כו'. אבל להוציא ולד וכו' ושתתרפא האשה ותתעבר ותלד כתב רמב"ם דאי אפשר ונראה עוד מדבריו. שבהכרח תמות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:2)
-
-
-**שניהם אינן בכור**. כתב הר"ב הראשון לא הוי בכור לנחלה וילדו לו בעינן. גמרא. ופי' רש"י וילדו לו בעינן דרך לידה. וכן יראה שהיא דעת הר"ב מדסתם ולא פירש. אלא דסבר דבמשמע' שמעינן לה. וכתבו התוס' דמשמע דמלשון לידה גמר וקשה דבנדה פ' יוצא דופן (נדה דף מ') ברישא מפרש דאין יושבין עליו ימי טומאה וטהרה משום דכתיב (ויקרא י״ב:ב׳) אשה כי תזריע וילדה זכר. עד שתלד ממקום שמזרעת [וכן פי' הר"ב שם] אבל מלשון לידה לא אלא יש לפרש דגמר הכא לידה [לידה] מהתם. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:3)
-
-
-**ולא לכהן**. בפרק י"א מהלכות בכורים העתיקה הרמב"ם וכתב עליו הכ"מ שהיא בבכורות סוף פ"ב וכר"ע. ע"כ. ולא היא דהתם לענין בכור בהמה אלא הך דהכא הוא וכת"ק:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:4)
-
-
-**רבי שמעון אומר הראשון לנחלה**. לשון הר"ב סבר וילדו אף יוצא דופן במשמע וסברא תמוהה היא זו. דמסתברא לשון לידה משמעותו כדרך הלידה של כל העולם. ובגמרא ר"ש לטעמיה דאמר תלד לרבות יוצא דופן. ועיין ברפ"ה דנדה. שכתבתי מהיכא משמע ליה דרבויא הוא. ופירש רש"י לרבות יוצא דופן דהוי לידה מעליא ויושבת עליו ימי טומאה וטהרה. הלכך גבי וילדו לו נמי לידה מעליא חשיב ליה דגמרינן מהתם:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:2:5)
-
-
-**והשני לחמש סלעים**. כתב הר"ב סבר בכור לרחם אע"פ שאינו בכור לולדות הוי בכור. וא"ת מהאי טעמא גופיה [יהא] יוצא דופן בכור לחמש סלעים ואף על גב דכתב ביה פטר רחם כדאשכחן בסוף פ"ב דתנן יוצא דופן והבא אחריו ר"ט אומר שניהם ירעו עד שיסתאבו ומפרש דמספקא ליה בכור לדבר אחד אי הוי בכור אי לאו ואף על גב דהתם נמי כתיב פטר רחם. י"ל דסברת ר"ש חלוקה מר"ט ואע"ג דהבא אחריו פשיטא ליה טפי דהוי בכור מר"ט מ"מ יוצא דופן גרע ליה וממעט ליה מפטר רחם. תוספות:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:1)
-
-
-**האב פטור**. כתב הר"ב וה"ה שהבן הנשאר פטור כו'. והאי לישנא דנקט האב פטור. משום סיפא דבעי למתני מת האב כו'. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:2)
-
-
-**[*אם נתנו עד שלא חלקו נתנו**. כלומר כדין נתנו. שהרי כל שלא חלקו הרי החוב על הנכסים אף לר"מ. ומחוייבים לתת. וכן מוכח בסוגיא]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:3)
-
-
-**ואם לאו פטורין**. כתב הר"ב דסבר ר"מ האחין שחלקו בנכסי אביהן דין לקוחות יש להן. לפי שאין ברירה כו'. וכ"כ הרמב"ם [ויתכן דגירסא אחרת היתה להם בגמ'. דלגירסתינו מספקא ליה לר"מ. אי יורשין אי לקוחות וחמש ולא חצי חמש] ותימא דר"מ אית ליה ברירה בההיא דהלוקח מבין הכותי' [במתני' ד' פ' בתר' דדמאי] ויש לחלק בבריר'. היכא דמתני בפירו' כגון ב' לוגין שאני עתיד להפריש. תוס'. ועי' בפי' הר"ש דדמאי ועיין מ ש בשם הר"ן ברפ"ה דנדרים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:3:4)
-
-
-**רבי יהודה אומר נתחייבו נכסים**. פי' הר"ב קסבר האחים שחלקו יורשים הם דיש ברירה וכו'. ומלוה על פה גובה מן היורשים. והלכה כרבי יהודה. וכ"כ הרמב"ם. ואיכא למידק טובא. דהא במתני' ו' מפרש דר"י סבר מלוה הכתובה בתורה ככתובה בשטר דמיא וטרף ממשעבדי. וא"כ אפילו ס"ל כר"מ דלקוחות הן. גבי. וכן פירשו התוס' דטעמא דר"י דהכא. נמי משום דס"ל דככתובה בשטר דמיא וגובה מן הלקוחות. אלא שפירשו דלא אמר מלוה הכתובה בתורה לענין זה. אלא כגון פדיון הבן וערכין ונזקין דלא הוה ידעינן עניני הנתינות הללו אם לא שחייבתו התורה בפירוש. אבל הלואה ע"פ לא אע"ג דכתיב (דברים כ״ד:י״א) והאיש אשר אתה נושה בו. לא חשיב כתובה בתורה. כיון שא"צ לפרש בתורה שיעור הנתינה דפשיטא מה שהוא לוה צריך לפרוע. עכ"ד. וע"ק היאך פסקינן כר' יהודה דיש ברירה ואנן קי"ל דבדאורייתא אין ברירה. כמ"ש הר"ב בההיא דדמאי דלעיל. וכן קשה למאי דפירשו לקמן דס"ל ככתובה בשטר דמיא ופסקו דלא כוותיה והכא פסקו כוותיה. ולא מתרצה מלתא אפי' כי נימא דמש"ה פירשו הכא בטעמא אחרינא דהא אף לטעמא דהכא קשיא הלכתא דהכא אהלכתא דדמאי. וקא חזינן להרמב"ם בחבורו פי"א מה' בכורים וכן הטור סי' ש"ה דפסקו לדר"י לכך נ"ל דודאי טעמי' דר"י כדמסקינן לקמן דס"ל מלוה הכתובה בתורה ככתובה בשטר דמיא ועל הדרך שפירשו התוס'. ומיהו אנן דלא קיי"ל הכי כמ"ש הרמב"ם והר"ב לקמן. ועוד בספ"ק דערכין. הא דפסקינן הכא כר"י לאו מטעמיה דלקמן ולאו מטעמא שכתבו הרמב"ם והר"ב בכאן. אלא היינו טעמא כדמסיק הרא"ש בפ"ק דב"ק ובספ"ז דב"ב גבי האחין שחלקו ובא ב"ח כו'. דהלכתא בטלה מחלוקת. וכתב דאע"ג דקי"ל בדאורייתא אין ברירה לענין אחים שחלקו לית לן דכלקוחות הן ולא משום דיורשים הם ויש ברירה אלא דסברא מוחלטת היא דיתמי כרעא דאבוהון אינון לפרוע חובת אביהן בשוה [*ומ"ש הר"ב דמלוה ע"פ גובה מן היורשים. עיין במשנה ב' פ"ה דערכין]:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:1)
-
-
-**שתי נשים שלא בכרו**. עיין מ"ש בשם התוס' בפ"ק משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:2)
-
-
-**וילדו ב' זכרים**. לשון הר"ב במחבוא ונתערבו וכן לשון רש"י. וכך העתיק הטור וכתב ב"י דלא הוצרך לכתוב כן אלא משום סיפא. דבהו אצטריך דלא בריר לן וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:3)
-
-
-**בתוך ל' יום**. כלומר בתוך ל' ויום אחד כדתנן בספ"ד דערכין דל' יום דבכור ל' ויום אחד. ועיין במשנה ה' ו' פ"ה דנדה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:4)
-
-
-**יחזיר לו חמש סלעים**. פי' הר"ב הואיל ומת בתוך ל' ואגלאי מלתא דנפל הוא וכן פירש"י. והתוס' כתבו דבחנם פי' כן דאפי' קים לן ביה דכלו לו חדשיו. בבן חדש תלה רחמנא. עיין בפירוש משנה ו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:4:5)
-
-
-**אם נתנו עד שלא חלקו כו'**. צריך שום צריכותא אמאי תני תו פלוגתא דר"מ ור"י. תוס':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:1)
-
-
-**יחזיר**. פי' הר"ב דנפל הוי וכפירש"י. ועיין מ"ש לעיל בשם התוס' [בד"ה יחזיר]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:2)
-
-
-**רבי עקיבא אומר אם נתן לא יטול**. פי' הר"ב מספקא ליה לר"ע מדאיצטריך למיכתב כו' ה"ל ב' כתובים הבאים כאחד ואין מלמדים או דלמא כי אין מלמדין לעלמא [דלא משתעי מבכור ודערכין כמו אי הוה כתב חדש במידי אחריני] אבל לגופייהו [כגון בכורי דורות מבכורי מדבר דאידי ואידי בבכור הוא משתעי] מלמדין. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:3)
-
-
-**בחזקת שנפדה עד שיביא ראיה**. ונ"א עד שיאמרו לו וכן הוא בגמ' והכי מייתי לה בפ"ח דב"מ דק"ב. וכן גי' הרמב"ם והטור. וז"ל רש"י עד שיאמרו לו לבן שצוה אביו בשעת מיתתו שלא נפדה ובאמירה סגי בלא עדות גמורה דהך חזקה דמחזקינן ליה בחזקת שנפדה. לא זו היא חזקה מעלייתא דרובא דאינשי לא עבדי למפרע חובו מיד. והכא לא שייך למימר עד שיביא [הכהן] ראיה דהכא יכול לומר לו הבן לכהן דעלמא יהביה אבא ובב"מ כתב דכהן לאו בעל דינו הוא. דאי בעי א"ל לדידך לא יהיבנא אלא לכהן אחר. ולהכי תני עד שיאמרו לו ע"כ. ושם לא כתב ובאמירה סגי בלא עדות גמורה וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:6:4)
-
-
-**שמצותו על אביו**. כתב הר"ב כלומר שמאביו נשתעבדו הנכסים. וכן לשון רש"י בגמרא. ובפירוש המשנה כתב מצות פדייתו של אב זה. היתה על אביו שמת ע"כ. ומ"ש הר"ב דס"ל לר"י מלוה הכתובה בתורה ככתובה בשטר עמ"ש בזה במשנה ג' בשם התוס'. ומ"ש הר"ב וחמש סלעים דידיה כו' אזיל כהן וטריף ממשעבדי וכו' ובהנך חמש בני חורי פריק לבריה. וכתבו התוס' וא"ת היכי טריף ממשעבדי. הא אין נפרעים מנכסים משועבדים במקום שיש ב"ח [כדתנן במשנה ב' פ"ה דגיטין] ואפילו כי פריק לבריה מתחלה [כדכתב הר"ב] אכתי להדרי לקוחות מהני חמש שפדה בהן בנו וי"ל דהכא מלקוחות שקנו מאביו לפיכך אין חוזרין על נכסים שקנה הוא. וכ"כ בפ"ק דקדושין דף כ"ט. ומסיימי וכן משמע מלשון דקתני שזה מצותו על אביו. ע"כ. ומ"ש הר"ב דשמא שעבוד הלקוחות קודם. וכן לשון רש"י. אבל בקדושין העתיקו התוס' ל' הקונטרס דמיירי שנשתעבדו קודם וכו':
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:1)
-
-
-**חמש סלעים של בן כו'**. [אשם] בכסף שקלים. וערכין. לא אצטריך ליה לתנא למתני [דבאשם] כתיב בהדיא בשקל הקדש וערכין נמי פשיטא דבשקל הקדש הוי. כיון דכתיב (ויקרא כ״ז:כ״ה) וכל ערכך יהיה בשקל הקדש. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:2)
-
-
-**סלעים**. כתב הר"ב הסלע האמור במשנה הוא השקל האמור בתורה. עיין מ"ש בשם הרמב"ן במשנה ו' פ"ק דשקלים [*וחשבונו של הר"ב לה' סלעים משקל אלף תתק"ך שעורות כו'. נקל לעמוד עליו. שהרי ברפ"ק דקדושין. כתב שהפרוטה משקל חצי שעורה. ושם בסוגיא דף י"ב שקצ"ב פרוטות בדינר וכל סלע הוא ד' דינרין מעתה צא וחשוב]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:3)
-
-
-**במנה צורי**. כתב הר"ב וכל כסף של תורה. כגון חמשת סלעים כו'. שהן קצובין. גמ'. ומ"ש וכל כסף שהוא מדבריהם. עיין בזה מ"ש במשנה ה' פ"ו דכתובות ובפ"ה משנה ז'. ומ"ש הר"ב וכתובת אשה לדברי רמב"ם כו'. עמ"ש במשנה ב' פ"ק דכתובות:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:4)
-
-
-**כולם בשקל הקדש**. אע"ג דכבר תני במנה צורי. אצטריכא למתני תו משום אונס ומוציא שם רע. דלא כתיב בהו שקל וסד"א דהא דתנא רישא במנה צורי וכו' חד וחד כי דיניה קאמר דהיכא דכתיב שקלים. יהיב שקלים צורי והיכא דלא כתיב שקלים יהיב זוזי בעלמא קמ"ל דמילף ילפי' מהדדי בכסף קצוב מכסף קצוב. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:7:5)
-
-
-**חוץ מן השקלים**. כתב הר"ב ומעשר שני נמי כו' ושייר נמי ראיון דתנן בריש חגיגה לב"ש ב' כסף ולב"ה מעה כסף ותני רב יוסף שלא יביא סוגה לעזרה. ופירשו התוס'. דאם היה מביא שוה כסף זמנין דמייתי נסכא [וכסף] סיגים שלא ישוה שתי מעות כסף ולא ימכרו לו (לעולת) [עולת] ראיה טובה באותה סוגה כאילו היה מביא כסף טבועה. ע"כ:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:1)
-
-
-**אין פודין לא בעבדים ולא בשטרות כו'**. גמ'. דכתיב (במדבר י״ח:ט״ו-ט״ז) ופדויו מבן חדש כלל בערכך כסף חמשת שקלים פרט (פדה) תפדה חזר וכלל כלל ופרט וכלל אי אתה דן אלא כעין הפרט מה הפרט מפורש דבר המיטלטל וגופו ממון אף כל דבר המיטלטל וגופו ממון. יצאו קרקעות שאינן מטלטלין יצאו עבדים שהוקשו לקרקעות. יצאו שטרות שאף על פי שהן מטלטלין אין גופן ממון. ואמרינן נמי דלמאן דדריש ריבוי ומיעוטי לא ממעטינן אלא שטרות. ולפיכך אני תמה דבהדיא כתב הר"ב במשנה ה' פ"ג דשבועות. דהלכה כר"ע דדריש כל התורה כולה בריבוי ומיעוט. וכ"כ שם הרמב"ם. וא"כ בכאן ה"ל לדחות המשנה מהלכה. אבל הרמב"ם פסקה בחבורו פי"א מהלכות בכורים. וכן הטור סי' ש"ה. ואפשר דאית ליה לתנא דידן מיעוטא אחרינא למעט קרקעות ועבדים וכמ"ש במשנה ט' פ"ד דב"מ לענין כפל. דאע"ג דדרשינן בריבוי ומיעוט וריבוי. ולא ממעטינן אלא שטרות מיהא איכא מיעוטי אחרינא. וה"נ אפשר דאיתנהו מיעוטי. וכיוצא בזה כתבו התוס' בפ"ק דב"מ דף ד'. לר' עקיבא ולר"מ. ע"ש בדבור אין נשבעין על כפירת וכו'. ומיהו לר' דאמרינן הכא בגמ' דדריש הכא בריבה ומיעוט וריבה ולא ממעיט אלא שטרות. ודאי דלית ליה מיעוטי אחריני:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:2)
-
-
-**לא בעבדים ולא בשטרות ולא בקרקעות**. עמ"ש בסידורן במ"ט פ"ד דב"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:3)
-
-
-**ולא בהקדשות**. והתם נפקא לן מקראי בת"כ בפרשת ערכין. רש"י. והכי איתא התם בשקל הקדש וכל ערכך יהיה בשקל הקדש מה ת"ל לפי שנאמר ופדה יכול בעבדים ובשטרות ובקרקעות ת"ל בשקל הקדש אין לי אלא סלעים של קדש. מנין לרבות דבר המטלטל ת"ל ופדה לרבות דבר המטלטל וא"כ למה נאמר בשקל הקדש. פרט לעבדים ולשטרות ולקרקעות. ויראה לי דיליף מפדיון הבן. ושוב מצאתי בספר קרבן אהרן שכתב לפי שנאמר ופדה וגומר בילקוט גריס. לפי שנא' ופדויו מבן חדש תפדה. והכי דריש ליה בגמ'. דמדהכא משמע תפדה בכל דבר שיהיה. ולזה יכול אני לומר אף בעבדים וכו' ת"ל בשקל הקדש. דמשמע שלא יהיה אלא בכסף. ת"ל תפדה אך פדה תפדה דה"ל כלל אחר. ודרשינן ליה במדת כלל ופרט וכלל כו'. מה הפרט דבר המטלטל וכו' ע"כ. [*ועמ"ש לעיל בדבור דאין פודין כו']:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:8:4)
-
-
-**המפריש פדיון בנו כו'**. צריך לי עיון שלא העתיקה הרמב"ם בפי"א מהל' בכורים:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:1)
-
-
-**ואינו נוטל פי שנים בשבח**. כתב הר"ב אלא שמין את הנכסים וכו' והבכור נוטל פי שנים בהן בלבד. ולא כדמשמע דשיעור השבח מניח בקרקע לפשוט. אלא כדכתב רש"י וז"ל אלא שמין מה שהיו שוין בשעת מיתת אביהן והבכור שנטל ב' חלקים בקרקעות יתן מעות לפי מה ששוה שבח חלק השני שנטל בשביל הבכורה ואותן מעות יחלקו בין כולם ע"כ. והיא מימרא דרב נחמן אמר שמואל בפ' הגוזל עצים (בבא קמא דף צ"ה:)
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:2)
-
-
-**ולא בראוי כבמוחזק**. דכתיב בכל אשר ימצא לו. גמ'. ולא ידעתי טעמא למאי נפקא מינה תנן כבמוחזק:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:3)
-
-
-**ולא האשה בכתובתה וכו'**. לשון הרמב"ם וכבר בארנו בכתובות. [וכ"כ הר"ב שם פרק ט' משנה ג'] שהמעשה בידינו היום לגבות הכתובה ולהוציא על הבנות מן המטלטלים. ולפיכך נוטלות מן השבח. ומן הראוי. ע"כ. והעתיק דברים אלו הכ"מ בפי"ו מהלכות אישות. אבל בספרו ב"י א"ה סי' ק' ובש"ע לא העתיקם כלל. ואני ראיתי בנוסחת פירוש המשנה להרמב"ם שמארץ ישראל שהוגה זה הל' נמחק בו ונכתב בלשון אחרת אבל נפסל בקרע עד שלא יכולתי לעמוד עליו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:9:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:9:4)
-
-
-**ולא היבם**. פי' הר"ב הנוטל חלק המת שיבם את אשתו כמ"ש במשנה ח' פ"ב דיבמות. ושם פירשתי המקרא. והיה הבכור וגו'. ומ"ש הר"ב. אינו נוטל חלק אחיו לא מן השבח פי' בשבח ששבחו נכסי האב אחר מיתת האח וכגון שמת יעקב בחיי ראובן שמעון ולוי בניו ולא הספיקו לחלוק הנכסים עד שמת ראובן. ויבם שמעון את אשתו. כשבא שמעון לחלוק עם לוי בנכסי האב נוטל ב' חלקים בקרן לא בשבח. וזה מוכרח לפרש שאין לומר בנכסי האח שאינו נוטל שבח. שהרי בנכסי אחיו אינו חולק עם אחיו והכל שלו בין קרן בין שבח והרי הוא כבעל שאעפ"י שאינו יורש בראוי מכיון שמתה אשתו הוא זוכה בנכסים בין קרן בין שבח. ועוד שמפרש שם בגמרא [דף נ"ב] אמר אביי וכו' המגיד פ"ג מהלכות נחלות. ומ"ש ולא מן הראוי לבא כגון אם מת אחיו ואח"כ. אביהם. לא יטול חלק אחיו. טור א"ה סי' קס"ג וכן דקדק המגיד שם מדברי הרמב"ם:
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:10:1)
-
-
-**והיורש את אשתו**. כתב הר"ב דהאי תנא סבר דאורייתא היא לשארו הקרוב אליו כו'. מפורש ברפ"ח דב"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:10:2)
-
-
-**רבי יוחנן בן ברוקה אומר היורש את אשתו יחזיר לבני משפחה**. כתב הר"ב ס"ל ירושת הבעל דאורייתא הוא וכו' והלכה כחכמים דמתנה כמכר. וכר"י בן ברוקה דבעל שהורישתו אשתו בית הקברות כו'. וכ"כ הרמב"ם בפירושו ולא דהלכה כר"י בן ברוקה מטעמיה. דירושת בעל דאורייתא. דא"כ תקשה הלכתא אהלכתא. דברפ"ט דכתובות פסקו הר"ב והרמב"ם דירושת הבעל אינה אלא מדרבנן. אלא הלכה כר"י ב"ב כדמסקינן נמי התם שחכמים עשו לה חזוק כשל תורה. וכך מצאתי בנא"י בפי' הרמב"ם וז"ל והלכה כר"א אלא בירושת אשה שאע"פ שהיא מדרבנן עשו לה חזוק כשל תורה. ולא יחזיר אלא אם היתה בית הקברות לבד שהלכה בזה כר"י ב"ב ע"כ. וכ"כ בחבורו ספי"א מהל' שמטה ויובל. אלא דבמ"ש בנוסחא זו והלכה כר"א לא פסק כן בחבורו אלא כחכמים אבל יש לו פירוש באינן חוזרין כדמסקינן בגמ' אליבא דר' יוחנן שאינן חוזרין לבטלה לגמרי. אבל מחזירין זה לזה. אבל לדברי התוס' [ד"ה א"ר] כולהו אמוראי חלוקים על ר' יוחנן בזה ואתיא מתני' כפשטה דאינן חוזרין ואין להאריך בזה. ומ"מ יש לי טעם בפסק הלכה כר"א מהא דבפ' ב' דיבמות דף כ"ד דאמרי' בכור דקרייה רחמנא למאי הלכתא לגריעותא. מה בכור אינו נוטל בראוי כו' והביאו זה התוס' דהכא [ד"ה בכור] ומקשים אמאי לא קאמרי לחשיבותא דאינה חוזרת ביובל [כבכור]. ותירצו משום דאיכא ר"א דפליג. ע"כ. ואיכא למימר דהרמב"ם כפי נא"י סובר דסתמא דגמ' קאמר לגריעותא ולא לחשיבותא משום דס"ל דהלכה כמותו:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 8:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/8:10:3)
-
-
-**יחזיר לבני משפחה**. פי' הר"ב. [*ס"ל ירושת הבעל את אשתו דאורייתא והב"ע] כגון שהורישתו אשתו בית הקברות. ומשום פגם משפחה אמור רבנן לשקול דמי כו'. תימה לרשב"א דא"כ מאי איריא ביובל. אפי' בלא יובל נמי. דעל כרחך ביובל איירי. דאי בלא יובל קאמר דמחזיר א"כ אמאי איצטריך למימר דס"ל דירושת הבעל דאורייתא. ה"ל למימר דרבנן. ועוד דאיובל מתניא. וצ"ל דליכא פגם משפחה עד היובל. שאז כל הירושות חוזרות וזו אינה חוזרת. וניכר שהם קבורים בשל אחרים. תוס' פ"ט דכתובות דף פ"ד. ודברי תימה מה שכתבו כל הירושות חוזרות שאין לך ירושה החוזרת אלא בשל אשתו לר"א אבל לר"י בן ברוקה אינה חוזרת אלא דבית הקברות ונ"ל שצ"ל שכל השדות:
-
-
-
-## Chapter 9
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:1)
-
-
-**מעשר בהמה כו'**. בכל מקום רגיל להזכיר בכור ומעשר ופסח ששוין במתנותיהן [כדתנן ספ"ה דזבחים] להכי תני מעשר אגב בכור. ופסח דנפישי מיליה תנא בפסחים. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:2)
-
-
-**נוהג בארץ ובח"ל**. כתבו התוס' דהכא לצורך הוא. ולא פירשו למה ונראה משום דבגמ' לימא מתני' דלא כר"ע דתניא ר"ע אומר יכול יעלה אדם מעשר בהמה מח"ל ויקריבנו ת"ל (דברים י״ב:ה׳-ו׳) והבאתם שמה וגו' ואת מעשרותיכם בשתי מעשרות הכתוב מדבר כו' אפי' תימא ר"ע. כאן ליקרב דלא. כאן לקדש ולאכול במומו לבעלים דיקא נמי דקא נסיב לה תלמודא. והבאתם שמה [דהיינו הקרבה] ש"מ והשתא אי דלא כר"ע אצטריך. ואי כר' עקיבא נמי אצטריך דקדיש מיהא [לאכול במומו]. והרמב"ם בפ"ו מהלכות בכורות. העתיק המשנה כלשונה ויראה דס"ל דלא כר"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:3)
-
-
-**ושלא בפני הבית**. כתב הר"ב והאידנא אמור רבנן דלא לפרשו מעשר בהמה משום תקלה כו' דבשב ואל תעשה מצי למיעקר ד"ת כמ"ש ברפ"י דיבמות ועוד דאין איסור אכילה קודם עישור. אלא חכמים קבעו זמן. כדלקמן משנה ו'. ועיין לשון רש"י שהעתקתי ברפ"ג דשקלים. ובגמרא בכור נמי לקנינהו לאודנייהו לנכרי דלא ליקדש מעיקרא. ומסקי התוס' בפ"ק דף ג' דאה"נ דלדידן מצוה להשתתף עם הנכרי כו' קודם שיצא לאויר העולם. כדי לפטרו מן הבכורה וכדמסיק בטור סי' ש"ך:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:4)
-
-
-**ומתעשרין מזה על זה**. כתב הר"ב מדרבי רחמנא וצאן דמשמע כל צאן מין אחד. ששניהם נקראים שה. הרמב"ם פ"ז מה"ב. וכדכתב הר"ב בפ"ק משנה ד':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:5)
-
-
-**[*בחדש**. פי' הר"ב שנולדו אחר ר"ח אלול. שהוא ר"ה למעשר בהמה עיין במשנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:1:6)
-
-
-**ואין מתעשרין כו'**. כתב הר"ב מה מעשר דגן כו' דהא כתיב שנה שנה שכן נאמר (שם י"ד) תבואת זרעך היוצא השדה שנה שנה. וכן הוא בסוגיא [דף נ"ג ע"ב] ולעיל ברפ"ק דר"ה לא דקדק הר"ב בזה. וכתבו התוס' [דף ל"ג]. דהכא אתי הקישא ומפיק מק"ו ולעיל בפ"ה מ"ב אמרינן אפכא. הכא לא מתוקם הקישא דאע"ג דלר"י בר"י בפרקין משנה ז'. מתוקם בניטל באומד כו'. עיקר הקישא דשנה שנה לא מתוקמא]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:2:1)
-
-
-**שלשים ושנים מיל**. פי' הר"ב שאם הצדדים רחוקות כו'. אין האמצעי מצרפן. כלומר. אע"פ שיש אמצעי. כגון הרועה עצמו. או כליו של רועה. אין מצרפן. שאין מצרף אלא עדר. וכרב דס"ל הכי. וכך פסק הרמב"ם שם. ומיהו מאי דכתב הר"ב אותן האמצעיות לאו דוקא שיהו דוקא הרבה באמצע. דאפי' אחד באמצע וט' מכאן ותשעה מכאן מצטרפות. כיון שהאמצע עם כל אחד מהצדדין ראוין למנין י' כדאיתא בגמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:2:2)
-
-
-**הירדן מפסיק**. גמרא [דף נ"ה] דאמר קרא (יהושע י"ח) והירדן יגבול אותו לפאת קדמה הכתוב עשאו גבול בפני עצמו אלא מעתה ותאר הגבול ועלה הגבול (שם) ה"נ הכתוב עשאו גבול בפני עצמו שאני התם דאמר קרא (במדבר ל"ד) זאת תהיה לכם הארץ לגבולותיה סביב כולה א"י גבול א' היא. א"ה ירדן נמי. ארץ ולא ירדן. פירש"י ארץ כתיב בקרא זאת תהיה לכם הארץ גבולות דארץ חשיב חד. ולא גבולות דירדן:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:1)
-
-
-**הלקוח כו' פטור ממעשר בהמה**. כתב הר"ב בגמ' ילפינן לה מדכתיב בכור בניך תתן לי כן תעשה לשורך כו'. ועשייה ודאי לא מצית מוקמת בבכור כו'. וכתבו התוס' תימה דבר"פ עד כמה. לעיל דרשינן לענין בכור [כמ"ש שם בר"פ] אמר קרא וכן תעשה הוסיף לך הכתוב עשייה אחרת בשורך. וי"ל דהא דדרשינן ליה בבכור משום דכתיב בבכור. אבל מאחר דאפקיה רחמנא בלשון עשייה דרשינן ליה למעשר [משום דבבכור לא שייך עשיית קדושה] ע"כ. ובגמרא ואימא תנהו ענין לחטאת ולאשם דומיא דבנך מה בנך שאינו בא על חטא אף צאנך ובקרך שאינו בא על חטא. ואימא תנהו ענין לעולה ולשלמים דומיא דבנך שאינו בא בנדר ונדבה. אלא חובה. ואימא תנהו ענין לעולת ראיה. דומיא דבנך שאין קבוע לו זמן אלא כשנולד קדוש:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:2)
-
-
-**האחים השותפים**. פי' הר"ב האחים שחלקו כו'. וז"ל רש"י האחין שהן שותפין כשהן חייבין בקלבון. כדמפרש לקמן שחלקו בנכסי אביהם. ואח"כ נשתתפו. ע"כ. ועיין בספ"ק דשקלים גירסא אחרת דגרס והשותפים והיא להרמב"ם כמ"ש שם בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:3)
-
-
-**שחייבין בקלבון**. פי' הר"ב כשמביאים שקליהם וכו' ונותנים שני קלבונות. וכ"פ בספ"ק דחולין. ולא נקט אליבא דהלכתא כמ"ש שם. ומ"ש הר"ב והקלבון הוא הכרע עיין מ"ש בזה בספ"ק דשקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:3:4)
-
-
-**פטורים ממעשר בהמה**. פי' הר"ב שהשותפות פוטר ממעשר בהמה. דכתיב אשר יהיה לך וכו' אם אינו ענין לבכור דאיתיה בשותפות. דכתיב ובכורות בקרכם וצאנכם דאיפכא ליכא למימר לפטור בכור משותפות. מדכתיב יהיה לך. ולחייב מעשר בשותפות מדכתיב בקרכם וצאנכם ואם אינו ענין לבכור כו'. דכיון דהני קראי תרווייהו בבכור כתיבי אין לנו לקיים בו הכתוב דמיקל. וליתן הכתוב המחמיר באם אינו ענין וכו'. ועוד דהא בכור חמור ממעשר. דקדיש מרחם. וכולו לכהן:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:1)
-
-
-**הכל נכנס לדיר להתעשר**. כתב הר"ב הכל לאתויי רובע ונרבע כו'. ואע"ג דלא חזו להקרבה יאכלו במומן לבעלים רש"י. ובגמ' דכתיב (ויקרא כ"ב) כי משחתם בהם מום בם לא ירצו לכם. ותנא דבי ר' ישמעאל. כל מקום שנא' בו השחתה אינו אלא דבר ערוה ועבודה זרה דבר ערוה דכתיב (בראשית ו') כי השחית כל בשר את דרכו על הארץ עבודה זרה דכתיב (דברים ד') פן תשחיתון ועשיתם לכם פסל תמונת כל סמל. וכל שהמום פוסל בו. דבר ערוה ועבודה זרה פוסלין בו. וכל שאין המום פוסל בו. אין דבר ערוה ועבודה זרה פוסלין בו [דהא אקשינהו רחמנא למום דכתיב כי משחתם בהם מום בם] רובע ונרבע דבר ערוה. מוקצה ונעבד עבודה זרה. ואתנן דבר ערוה. ומחיר אתקש לאתנן. טומטום ואנדרוגינוס קסבר ספיקא הוא [אי זכר אי נקבה הלכך ממ"נ מיעשרי]. וק"ל דבספ"ו פסק הר"ב כחכמים. דאמרי בריה בפני עצמו הוא. וכ"כ במשנה ו' פ"ח דיבמות. והשתא אין כאן ממ"נ. ואין לפרש דבריה היינו שלא הכריעו. ומ"מ ספק הוי. כמ"ש בשם התוס' ברפ"ב דזבים. דא"כ אמאי [תנן בספ"ו שהוא] נגזז ונעבד. אלא ודאי בריה ממש ס"ל לחכמים. ואפשר דאין הכי נמי דלהלכתא אין אנדרוגינוס בכלל הכל דתנן ואינו נכנס לדיר להתעשר ואין למדין מן הכללות. אפילו במקום שנאמר בהן חוץ. אלא דקשיא דהרמב"ם בחבורו ה"ל לכתוב ולפרוט האנדרוגינוס בהדי הנך דמפיק מכללא דנכנסין. וצ"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:2)
-
-
-**חוץ מן הכלאים וכו'**. כתב הר"ב דת"ר שור או כשב פרט לכלאים כו'. או עז פרט לנדמה. ובכ"מ דחשבינן במשנה [כלאים] רגיל לדלג נדמה כאילו הוא בכלל כלאים. תוס' ועיין לקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:3)
-
-
-**ויתום**. תימה דכיון דמקדשים ילפינן אמאי לא תנן ליה בשום דוכתא לא ברפ"ח ובמשנה ב' פי"ד דזבחים ולא בספ"ב ורפ"ו דתמורה. ולמאי דלא קחשיב בהו נדמה. איכא למימר דתני ושייר נדמה. ושייר נמי יתום. וקשיא אדהכא דמאי שייר דשייר נדמה. והרמב"ם בפ"ג מהא"מ העתיק הברייתא דכתב הר"ב הכא. וכתב נמי תחת אמו פרט ליתום. ובההוא פירקא כתב המקדיש רובע ונרבע וכו' והשיגו הראב"ד מאי טעמא לא תני יתום. וכתב הכ"מ שהר"י קורקוס תירץ דיתום הוי בכלל יוצא דופן. דכיון שנולד אחר שנשחטה אמו [דהרמב"ם והראב"ד נקטי לזה והשמיטו למתה. וכבר השיגו הכ"מ בזה] אין זו לידה. וכך אמרו בפ"ב דחולין. [דף ל"ח ע"ב] אי דמתה אמיה והדר ילדתיה מכי יולד נפקא. וכתב רש"י דהיינו יוצא דופן ושם העמידו הפסוק בזה פירש למיתה וזה פירש לחיים. ומשום דקי"ל דא"א לצמצם [כמ"ש לעיל פ"ב משנה ו'] השמיטו רבינו עכ"ל הכ"מ. ואולי דמש"ה נמי לא קפיד תנא למתניה בכולי דוכתי דכיון דא"א לצמצם. אין לנו יתום אלא כולהו מפסלי לגבן משום יוצא דופן. ואלא מיהת בחד דוכתא דהיינו הכא תנייה משום דהא איתא עכ"פ. ומש"ה לא תני ליה בחדא מדיני קדשים דא"כ ה"ל למתני בכלהו דשוין הן דכולהו בקדשים איירי. אלא תני לה הכא במעשר ובכולהו דקדשים לא תנייה משום דליתיה לגבי דידן דא"א לצמצם. וקשיא לי על הראב"ד דלא על הרמב"ם תלונתו. אלא על משניות דזבחים ותמורה ואההיא ברייתא שממנה העתיק הרמב"ם. ויראה לי דאה"נ שכך היא השגתו והיינו דכתב מ"ט לא תני. ואילו על הרמב"ם תלונתו לא הל"ל בלשון תני:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:4)
-
-
-**[*והשלח**. עיין בפי' משנה ו' פרק ה' דמכשירין]:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:4:5)
-
-
-**אין זה יתום**. כתב הר"ב שיש מקומות כו'. ומלבישים בעורה את החיה את הולד כך הגהתי דבברייתא תני את החיה. ופירש"י זה הולד ומסיים רש"י דכיון דהעור מהני לולד דומה כמי שאמו קיימת:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:1)
-
-
-**שלש גרנות למעשר בהמה כו'**. שנויה ג"כ ברפ"ג דשקלים ועמ"ש שם בס"ד. והא דקרי לסוכות חג טפי מאינך כתבתי במשנה ב' פ"ק דר"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:2)
-
-
-**ולא אמרו בא' בתשרי**. כתב הר"ב דהוא ר"ה למעשר בהמה. וטעמא כתב הר"ב ברפ"ק דר"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:3)
-
-
-**ואי אפשר לעשר בי"ט**. פי' הר"ב משום סקרתא וכו'. כתבו התו' ותיפוק ליה דאין מקדישין בי"ט [כדתנן במשנה ב' פ"ה דביצה] ומסקינן כיון דעשירי קדוש. אפי' לא קרא עשירי [כדלקמן בסוף פרקין] לא מתסר [משום] הקדש בי"ט:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:5:4)
-
-
-**רמ"א בא' באלול**. וטעמיה כתב הר"ב ברפ"ק דר"ה ויראה דלדידיה נמי בכ"ט באב מעשרין דהא בעינן היכרא כדכתב הר"ב בדברי ר' אלעזר ור"ש. וזו סברא קיימת היא דמש"ה אמרינן בגמ' דחדא ועוד קאמר והא דמפרש בבן עזאי דטעמיה דבכ"ט מעשרין משום דמספקא ליה. האמת מפרש מדאמר האלוליין מתעשרין בפני עצמן:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:6:1)
-
-
-**ואם שחט פטור**. כתב הר"ב ובהמה שריא באכילה כו'. ולא תחשב שחלה עליו קדושה ואינו מותר לשחטו. ואם שחטו תהא שחיטתו פסולה. לפיכך דבר בשחיטה. ולא דבר במכירה. הואיל והוא דבר מבואר שהוא פטור. הרמב"ם:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:1)
-
-
-**סקרא**. צבע אדום. כדפירש הר"ב בסוף משנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:2)
-
-
-**לא מנאם בשבט כו'**. דת"ר תחת השבט מצוה למנותן בשבט לא מנאן בשבט או שמנאן רבוצין או עומדים מנין ת"ל עשירי קודש מ"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:3)
-
-
-**ר"י בר יהודה אומר ה"ז מעשר**. לשון הר"ב דסבר ר"י כשם שתרומה גדולה ותרומת מעשר ניטלים באומד ומחשבה דכתיב ונחשב לכם תרומתכם. דתניא אבא אלעזר בן גומל אומר ונחשב לכם תרומתכם בשתי תרומות הכתוב מדבר. אחת תרומה גדולה. ואחת תרומת מעשר. כשם שהתרומה גדולה ניטלת באומד ובמחשבה. אף תרומת מעשר ניטלת באומד ובמחשבה. ופירוש רש"י בשתי תרומות. ואע"ג דלא כתיב האי קרא תרומתכם אלא בתרומת מעשר. נפקא לן דמיירי בתרומה גדולה. מדכתיב (במדבר י״ח:כ״ז) כדגן מן הגורן. כלומר כתרומה גדולה שנוטל ישראל מגורנו. והשתא אתקש תרומת מעשר לתרומה גדולה להאי מלתא דמה תרומה גדולה כו' ע"כ. וכתבו התוס' דלית לי' לאלעזר בן גומל המרבה במעשרות מעשרותיו מקולקלין [עיין במשנה ט"ז פ"ק דאבות]. ובאומד ובמחשבה דאמרן פירש"י באומד שמאמד בדעתו. כך וכך יש בכרי הזה. ולפי אומדנותו נוטל תרומה במחשבה. כמו נותן עיניו בצד זה ואוכל בצד אחר [ואע"פ שכתב עוד ל' אחר. לזה הסכימו התוס'. וגם רש"י עצמו בפ"ג דגיטין דף ל"א. ובפ"ה דמנחות דף נ"ה. לא כתב אלא זה הפי'] ותרוייהו באומד ובמחשבה נפקא לן מונחשב. ובגיטין מסיים והאי דיליף תרומת מעשר מתרומה גדולה. לענין אומד הוא דיליף. ומ"ש הר"ב דמעשר תרומה קרייה רחמנא. דכתיב כי את מעשר וגו' וסיפיה דקרא נתתי ללוים לנחלה. ומ"ש הר"ב ואתקש מעשר בהמה למעשר דגן. כדפי' הר"ב בריש פירקין. והקשו התוס' אמאי איצטריך למימר דס"ל כשם כו' דניטל באומד ובמחשבה כו' לא ה"ל למימר אלא אתקש מעשר בהמה למעשר דגן. מה מעשר דגן ניטל אחד מעשרה. אף מעשר בהמה כן אפי' בלא העברת שבט. וי"ל דמשמע ליה דלרבי יוסי בר' יהודה בנטל א' מי' הוה מעשר אפי' אינם שוים כמו במכניס לדיר להתעשר דמסתמא אין דרכן להיות שוים. הלכך צריך לאוקמא כאבא אלעזר דשרי מאומד. דאי לאו דאבא אלעזר ה"א דבנטל א' מי' בעינן שוין כמו במעשר אע"ג דבמכניס לא בעינן שוין. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:4)
-
-
-**הרי אלו פטורין**. וכן העתיק הרמב"ם. ומדברי הר"ב נראה דגרס כולן פטורין והוי דומיא דסיפא כולן ירעו ובפ"ק דב"מ דף ו' מייתי לה וגרס כולן פטורין:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:7:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:5)
-
-
-**פטורים**. כתב הר"ב דשמא זה יצא עשירי כו'. ובתוס' דב"מ דף ו' תמהו דלהקל לא ה"ל למימר דלא בטלי ברובא ע"ש. ומ"ש הר"ב א"נ כל אחד מהן ספק כו' וכל ספיקא לאו בר עשורי הוא. עשירי ודאי אמר רחמנא ולא עשירי ספק. גמרא דלעיל ממתני'. ומשום דיש לנו ספק אצטריך קרא למעוטי. וליכא לאקשויי דספיקא קמי שמיה גליא תוס' פי"ט דשבת דף קל"ו וכיוצא בזה בספ"ד דנגעים:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:7:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:7:6)
-
-
-**כולן ירעו כו'**. טעמא כדמפרש הר"ב ברפ"ח דזבחים:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:1)
-
-
-**יצאו תשיעי ועשירי כאחת תשיעי ועשירי מקולקלין.** אע"ג דא"א לצמצם [כמ"ו פ"ב] כיון דאין יכול להכיר איזה קדם משהו לחברו ונתכוין לקרות שניהן עשירי ובבת אחת קראם לא דמי לקרא עשירי עשירי ואח"כ י"א עשירי. תוס' פ"ב דף י"ח:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:2)
-
-
-**ואחד עשר קרב שלמים.** דתניא אם מן הבקר [ואם זבח שלמים קרבנו מן הבקר] (ויקרא ג') לרבות אחד עשר לשלמים יכול שאני מרבה אף התשיעי אמרת וכי הקדש. לפניו [קודם שהוא עצמו קדוש] מקדש. או לאחריו מקדש הוי אומר לאחריו מקדש. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:3)
-
-
-**אילו היה תמורה לא היה קרב.** פי' הר"ב דתמורת מעשר אינה קריבה. דכתיב לא תפדה כו' ובבכור כתיב בפ' קרח. וילפינן מעשר מיניה. לשון רש"י בתמורה ילפינן מעשר העברה העברה מבכור בפ"ק דתמורה דף ה'. ופירש"י בבכור כתיב (שמות י"ג) והעברת כל פטר רחם ובמעשר כתיב (ויקרא כ"ז) מכל אשר יעבור. ומ"ש הר"ב והלכה שאין האחד עשר עושה תמורה דתמורת בכור קריבה כדתנן ספ"ג דתמורה ולפיכך הי"א עצמו היא תמורה ואינה עושה תמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:4)
-
-
-**אין אחד עשר מקודש.** אבל תשיעי נאכל במומו דאחד עשר שהוא עושה קדושה ליקרב [שלמים] אי נעקר שם עשירי הימנו אין אי לא לא. תשיעי שאינו עושה קדושה ליקרב [הואיל וקדושתו קלה] אע"ג דלא נעקר שם עשירי ממנו. א"נ י"א דאיברר ליה עשירי [שכבר יצא העשירי קודם שיצא הי"א ונברר מעצמו שהוא מעשר] אי נעקר שם עשירי הימנו אין אי לא לא. תשיעי דאכתי לא אברר ליה עשירי. אע"ג דלא נעקר שם עשירי הימנו. גמ' דף נ"ט.
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:8:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:5)
-
-
-**זה הכלל כו'.** לאתויי יצא עשירי ולא דבר. דעשירי מאליו קדש. גמרא:
-
-
-###### Tosafot Yom Tov on Mishnah Bekhorot 9:8:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Bekhorot/r/9:8:6)
-
-
-סליקא לה מסכת בכורות
-
-
-
----
-
-# Tosafot Yom Tov on Mishnah Arakhin
-
-תוספות יום טוב על משנה ערכין
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Kodashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 188, License: Public Domain)
-
-
-## Mishnah Arakhin, Introduction
-
-###### Tosafot Yom Tov on Mishnah Arakhin, Mishnah Arakhin, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/s/Mishnah%20Arakhin,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/s/Mishnah%20Arakhin,%20Introduction/r/1)
-
-
-כשהשלים לדבר בעניני הקדשות סדר דמי הערכין. שהם כמו כן קדש. והביא אחר בכורות ערכין. הרמב"ם:
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:1)
-
-
-**הכל מעריכין**. בנזיר ובנדרים הזכיר כנויים ושמא בערכין לא היו כינויים. והתוס' מתרצים בענין אחר אליבא טעמא דכינויי נדרים ונזיר שלא [להזכיר שם שמים שלא] הזכירו הר"ב שם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:2)
-
-
-**הכל**. כתב הר"ב לאתויי בן י"ג שנים ויום אחד וכן הוא בפרש"י ונראה שצ"ל בן י"ב ויום אחד. וכן הוא בתוס'. וכדתנן במ"ו פ"ה דנדה. והתם בגמ' דרשינן לה במופלא הסמוך לאיש. וה"נ כתב הר"ב ברפ"י דנדרים ובפ"ק דתרומות מ"ב דבן י"ב שנה ויום אחד נדריו נבדקין. ומ"ש עוד הר"ב והכל דקאי נמי על נערכין לאתויי מנוול ומוכה שחין כו'. דסד"א כו' כל שישנו בדמים ישנו בערכין [כלומר כל אדם שישנו בדמים. תוס'] קמ"ל נפשות כל דהו גמ'. ומ"ש הר"ב והכל דקאי על נודרים כו'. לאתויי פחות מבן חודש ותני והדר מפרש גמ'. וכתב רש"י דהה"נ דמצי למנקט טומטום ואנדרוגינוס חש"ו ונכרי אלא חד מתרתי תלת נקט. ל"א להכי נקט האי משום דפליגי רבנן ור"מ בהאי פירקא [בגמ'] המעריך פחות מבן חדש רמ"א נותן דמיו אדם יודע שאין ערך לפחות מבן חדש וגמר ואמר לשם דמים וחכ"א לא אמר כלום ולהכי סתמה ברישא לאשמעינן ממשנה יתירה דאפי' לרבנן היכא דאמר דמיו עלי יש לו דמים ונותן דמיו. מפי מורינו. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:3)
-
-
-**מעריכין ונערכין נודרין ונידרין**. והערכין כולן והדמים הכל סתמן לבדק הבית ויפלו הכל ללשכה שהיתה במקדש מוכנת לקדשי בדק הבית. הרמב"ם פ"א מה"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:4)
-
-
-**כהנים ולוים**. כתב הר"ב כהנים אצטריכא ליה לאשמעינן דנערכין דסד"א הואיל דכתיב והעמידו כו' קרא במעריך כתיב ולפיכך היה נ"ל להגיה לאשמעינן דמעריכין אלא דבתתני' דתנן הגוסס לא נערך ילפינן לה מוהעמידו כדפי' הר"ב שם לכך י"ל דנקט לישנא דמתני' דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:5)
-
-
-**נשים ועבדים**. כתב הר"ב והאשה משלמת כשתתאלמן כו' והעבד כשישתחרר. וכ"כ רש"י ומסיימי התוס' א"נ כגון שנתנו להם ע"מ שאין לרב או לבעל רשות בהן. ועמ"ש במ"ח פ' בתרא דנדרים:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:6)
-
-
-**ועבדים**. אע"ג דגבי מצות יש לו דין אשה. לפי ערך זכר הוא נערך דלא אשתמיט תנא דלימא אם היה נערך כאשה. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:1:7)
-
-
-**אבל לא נערכין**. כתב הר"ב זכר ונקבה אמורים בפרשת ערכין עד שיהא זכר ודאי כו' עמ"ש בכיוצא בזה בריש פ"ב דזבים:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:2:1)
-
-
-**הנכרי רמ"א נערך אבל לא מעריך**. כתב הר"ב תרי קראי כתיבי כו' איש כי יפליא ריבה כל איש כו'. שכן מצינו שריבה הכתוב בנערכין. ואע"ג דאיש במעריך כתיב אם אינו ענין למעריך תנהו ענין לנערך. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:2:2)
-
-
-**רבי יהודה אומר מעריך**. כתב הר"ב והלכה כר"י וכן כתב בפי' הרמב"ם. ותמיהני דבמ"ה פ"ק דשקלים. תנן סתמא ואין מקבלין מנכרי לבדק הבית. שכן מפורש ע"י עזרא [ד'] לא לכם ולנו לבנות את בית ה' אלהינו. ובגמרא דהכא. אמרינן דהלכתא דר"מ מסתברא. דכתיב לא לכם ולנו. ור"י מאי עביד ליה בהאי קרא דלא לכם ולנו ומסקינן משום רפיון ידים הוא [שלא היו מתכוונים לטובה. אלא שיסמכו גם עליהם ויאחרו הבנין] דכתיב (שם) ויהי עם הארץ מרפין [צ"ל מרפים] ידי עם יהודה ומבהלים אותם לבנות. ובנא"י שבפירוש הרמב"ם מצאתי שכתב והלכה כר"מ. וכ"כ בחבורו פ"ה [צ"ל פ"א] מהל' ערכין [ה"ו]. והראב"ד השיגו דהא קי"ל ר"מ ור"י. הלכה כר"י. כלומר ומשום דאמרי' דהלכתא [דר"מ] מסתברא. לא דחינן לכללא. והכ"מ הליץ בעד הרמב"ם. מדאמר רבא הלכתא דר"מ מסתברא כו'. אהא סמכינן ולא אכללא דאין למדין מן הכללות בכה"ג. ולי נראה דמשום ההוא סתמא דשקלים פסקינן כר"מ. ועיין עוד לקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:2:3)
-
-
-**זה וזה מודים שנודרים ונידרים**. כתבו התוס' וצ"ע. כיון דלר"מ אין נכרים מתנדבים לבדק הבית. היכי תנן זה וזה מודים שנודרים. הא נכרים לא נדרי לבדק הבית לר"מ. ודוחק לפרש דנודרים קאמר למזבח [וכדאשכחן במ"ה פ"ד דזבחים] דלכאורה מתניתין דומיא דערכין דמיירי לבדק הבית. ושמא הדר ביה רבא מהא דאמר דהלכתא כר"מ מקרא דלא לכם ולנו. ע"כ. אבל הרמב"ם בנא"י שבפירושו וכן בחבורו כתב וז"ל נכרי שיאמר דמי עלי או דמי פלוני עלי נותן כפי נדרו ואינו נופל ללשכה שאין מקבלין מן הנכרי נדבה או נדר לחזק את בדק הבית או בדק ירושלים. שנאמר לא לכם ולנו לבנות בית וגו'. ונאמר (נחמיה ב׳:כ׳) ולכם אין חלק וצדקה וזכרון בירושלים. ומה יעשה בהן יבדוק הנכרי על דעת מי נדר אם נדר על דעת ישראל יוציאוהו ב"ד במה שיראה להן. חוץ מבדק הבית ובדק ירושלים. ואם אמר לשמים נדרתי יגנזו. ע"כ:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:1)
-
-
-**הגוסס**. ידוע והוא שקול גרונו נשמע בשעת המיתה. הרמב"ם. ונ"ל שהוא מלשון מגיסה בקדירה דסוף פ"ה דמכשירין שהליחה מתהפך בגרונו. כמו המגיס בקדירה שמהפך מה שבקדירה. וראיתי נדפס בגליון הש"ע ח"מ סי' רי"א גוסס פי' המעלה ליחה בגרונו מפני צרות החזה שזה יקרה סמוך למיתה ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:2)
-
-
-**ולא נערך**. לשון הר"ב דכתיב והעמידו והעריכו והאי לאו בר העמדה והערכה הוא. ומשום דליתא בדמים ליכא למעוטי דהא אתרבו לעיל מנוול ומוכה שחין. תוס'. וא"ת אי מוהעמידו למעוט אפי' חגר. כדאשכחן בספ"ד דסוטה [בפי' הר"ב] חגרת אינה שותה שנאמר (במדבר ה׳:י״ח) והעמיד אותה הכהן ואמאי לא ממעט אלא גוסס. וי"ל מדרבי רחמנא בן חדש לערכין ש"מ דאהעמדה ממש לא קפיד רחמנא. תוס' שם דף כ"ז. ולעיל בפרקין דף ד' כתבו וצ"ע דפשטיה דקרא גבו נודר. דכתיב בההוא קרא (ויקרא כ״ז:ח׳) ע"פ אשר תשיג יד הנודר יעריכנו. וגוסס הוא נודר ומעריך. כדתנן במסכת שמחות. [*ומתניתין נמי הכי משמע מדלא תנן אלא לא נידר ולא נערך] ומנלן לומר מוהעמיד (בההוא קרא על פי) דכתיב גבי מעריך. לומר שלא יהא נערך. ע"כ. והרמב"ם לא כתב בחבורו דגוסס נודר ומעריך. וגם במסכת שמחות. לא ראיתי כן. אלא שמתחלת הגוסס הרי הוא כחי לכל דבר. לעולם זוקק ליבם ופוטר וכו'. ואולי דדיוקא דלעולם לאתויי נודר ומעריך:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:3)
-
-
-**והיוצא ליהרג**. כתב הר"ב שנגמר דינו בב"ד של ישראל. וכה"ג בפ"ג דגיטין דף כ"ט שמע מב"ד של ישראל שהיו אומרים איש פלוני מת איש פלוני נהרג ישיאו את אשתו. וכתבו התוס'. אע"ג דאמר בסנהדרין [במשנה דרפ"ו] שהיה אחד רוכב על סוס וסודרין בידו מצאו לו זכות היה הלה מניף בסודרין. מ"מ לא שכיח ע"כ. ומ"ש הר"ב. אבל יצא ליהרג ע"פ מלכות כו'. דהיוצא ליהרג ע"פ ב"ד הוא ענין שאינו תלוי ברצונינו. אלא התורה ממיתה אותו. אבל אם יוצא ליהרג במצות המלך מעריך ונערך לד"ה שלפעמים חוזר המלך מדבורו. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:4)
-
-
-**ולא נערך**. פירש הר"ב דכתיב כל חרם אשר יחרם מן האדם לא יפדה מי שהוא ראוי ליחרם וליהרג אינו בכלל פדיון. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:5)
-
-
-**[*רבי חנינא בן עקביא אומר נערך**. וכתב הר"ב דמוקי האי קרא דכל יחרם כו' לדרשא אחריתי. לכדתניא ר"י בנו של ר"י בן ברוקה אומר. לפי שמצינו למומתים בידי שמים שנותנים ממון ומתכפר להם. שנאמר (שמות כ״א:ל׳) אם כופר יושת עליו. יכול אף בידי אדם כן. ת"ל (ויקרא כ"ז) כל חרם לא יפדה. אין לי אלא מיתות חמורות וכו'. ת"ל כל חרם. ולא פירש הר"ב בדר"ת לענין גוסס לפי שהוא מודה בגוסם וכ"כ רש"י ז"ל]:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:3:6)
-
-
-**ר' יוסי אומר וכו'**. כתב הר"ב ר"י ות"ק ל"פ בנודר ומעריך ומקדיש כי פליגי באם הזיק כו'. גמרא. וכתבו התוס' ובאם הקדיש ל"פ שמיד שהקדיש חל ההקדש. ולא דמיא למלוה. אבל יש להקשות אמאי ל"פ באם נדר והעריך ושמא בנודר ומעריך יחול מיד. [*ומ"ש הר"ב מלוה הכתובה בתורה כו' עיין בזה מ"ש במשנה ג' פ"ח דבכורות. ומ"ש אבל לאחר שתקנו כו' תמיהני מאי תקנה איכא הא קי"ל לר"מ ור"י במ"ג פ"ח דבכורות דמלוה ע"פ גובה מן היורשים. וא"כ הל"ל אבל האידנא קיומא לן הלכה כו'. וכ"כ הרמב"ם בפירושו. וכבר ידעת שפסק הלכה כו'. ואולי שהר"ב יסבור. דהא דאמר רב פפא בס"פ גט פשוט גובה מהיורשים שלא תנעול דלת כו' דוקא. ודאמר בפרק קמא דקדושין דף י"ג דטעמא דשיעבודא דאורייתא ההיא לענין קרבן וכתירון שתפסו התוספות (שם ד"ה גובה) לעיקר. והיינו כמתניתין דספ"ב דקנים. ע"ש. ועי"ל דאף לתירוץ קמא דהתוס' *)דההוא דפ"ג פליגי אליבא דמ"ד דאורייתא. והרא"ש מסיק דה"ק טעמא דאוקמא אדאורייתא ביורשים. משא"כ בלקוחות שלא תנעול כו' אפ"ה [דוקא] בקרקעות שירשו ולא במטלטלין. ועל המטלטלין היא תקנה מהגאונים. כמ"ש הרמב"ם ספי"א מהלכות מלוה והטור ח"מ סי' ק"ז והואיל וכן שיש בקצת תקנה נקט הר"ב הכל בלשון תקנה. אלא שזהו דוחק ועיין במ"ב פ"ה]:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:1)
-
-
-**ישבה על המשבר כו'**. פירש"י קודם שנגמר דינה וליתא דאיוצא ליהרג קאי וכל היוצא ליהרג לאחר גמר דין. והיינו טעמא דרישא דאין ממתינין משום עינוי הדין כלל. כדמשמע בפרק אחד דיני ממונות (סנהדרין דף ל"ה) דליכא עינוי הדין אלא לאחר גמר דין. מדקאמר היכי ליעבד לדייניה במעלי דשבתא וליגמר דיניה בשבתא ולקטליה [בחד בשבת] נמצא אתה מענה את דינו [וכי] קאמר לגמור דיניה בחד בשבתא קאמר מינשו לטעמייהו. ולעינוי לא חיישינן. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:2)
-
-
-**האשה שנהרגה נהנין בשערה**. כתב הר"ב לאו שערה ממש קאמר כו' שנויי המת אסורים בהנאה. גמ'. ופירש"י מת אסור בהנאה. דכתיב (במדבר כ׳:א׳) ותמת שם מרים וגמר שם שם מעגלה ערופה ע"כ. וכיון שהמת אסור בהנאה כל נוייו מיתסרין נמי בהנאה. והא דתנן שנהרגה רבותא קמ"ל. דגמר דינה אוסרתה קודם שתמות. אבל הרמב"ם בסוף הלכות אבל. כתב המת אסור בהנאה כולו חוץ משערו משמע מדבריו דשנהרגה דוקא אכן כבר השיגו הכ"מ. ובב"י טור י"ד סי' שמ"ט העתיק זה הלשון ע"ש הסמ"ג והשיגו. ועמ"ש לקמן עוד בהא דנהרגה.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:3)
-
-
-**בהמה שנהרגה אסורה בהנאה**. כדקי"ל ובעל השור נקי כאדם שאומר לחבירו יצא פלוני נקי מנכסיו. ואין לו בהן הנייה של כלום. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 1:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/1:4:4)
-
-
-**אסורה בהנאה**. לשון הר"ב אפי' שערה. ותימה מאי אפי' דהא באשה נמי שערה מיתסר. אבל הר"ב הטעתו עינו. שראה כך בפירש"י בגמ' בסוף הפרק. ולא השגיח שרש"י פי' זה על הא דתניא האשה *)שמתה נהנין בשערה. בהמה שנהרגה אסורה בהנאה ומה הפרש בין זה לזה. זו מיתתה אוסרתה. וזו גמר דינה אוסרתה. ולברייתא זו נהנין בשערה היינו שערה ממש. לפי שאין גמר דינה אוסרתה. ואהא פירש רש"י בהמה שנהרגה אסורה בהנאה אפילו שערה. איברא דרב נחמן בר יצחק מפרש למתני' נמי כהך ברייתא ודנהנין בשערה שערה ממש. אבל הר"ב לא פי' כן אלא כדרבא דמוקים לה בפאה נכרית אבל שערה גופא אסורה. לדידיה ודאי דלא שייך לפרש אפי' שערה. ואף הרמב"ם מפרש כדרבא. ולא סיים בבהמה אפילו שערה. ומ"מ אני תמיה שפירש כדרבא ולא כדרב נחמן בר יצחק דהא קשיא ליה לרב נחמן בר יצחק אדרבא והא דומיא דבהמה קתני מה התם גופיה אף ה"נ גופיה. [*והטור י"ד סי' שמ"ט כתב כדרב נחמן בר יצחק. דמחלק בין מחיים דהיינו בין גמר דין עד שתהרג דנהנין ולאחר מיתה לא ומתוקמא מתניתין כברייתא דלעיל. אבל כשלמדתי ב"ק כשחברתי מהדורא בתרא על ספרי ספר מעדני מלך דאדכתב הרא"ש שם סימן י"א דפחת נבלה איכא בכופר ושלשים דעבד. העליתי מפירש"י והסוגיא דהכא דלא כהטור. אלא לר"נ בר יצחק בכל אשה שמתה בין מעצמה בין מהריגה שערה מותר בהנאה. וכן ראיתי עוד להרמב"ם בסוף פי"ב מהלכות סנהדרון שסתם וכתב כל אשה שתיהרג מותר ליהנות משערה. ולא חילק בין מחיים לאחר שתמות והוא עקר. ואזדא לה מ"ש הכ"מ על הרמב"ם דאינו יודע מנין לו. ומן התימה לפי דרכו שלא כתב כלום על מ"ש בהלכות סנהדרין סתם מותר ולא פי' אי בפאה מאחרת כרבא אי מחיים כר"נ. והארכתי עוד שם בספרי הנזכר. אך עתה מצאתי בתשובת הרשב"א סימן ש"ל שהשיג על הרמב"ם ואמר שמה שסמך על זו הברייתא אינו סמך. דמיירי נמי בגוזזה קודם מיתה. דבגמ' סתמא פריך דהא שער מת אסור בהנאה. ורב נחמן בר יצחק אילו אהא פליג הל"ל לא דשער המת מותר. ועיין עוד שם]:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:1)
-
-
-**נתן סלע והעשיר**. לשון הר"ב בן כ' שערכו נ' והיה עני ונתן סלע כו'. וכן לקמן היו בידיו ה' סלעים כתב עני בן כ' שהעריך עצמו. וכל זה לשון רש"י וכ"כ בריש פרק ד' והכי אשכחן במתני' גופה ריש פ"ה דאסברה לה אהעריך עצמו. ולאו דוקא דהוא הדין העריך לאחר אלא חדא מתרתי נקט:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:2)
-
-
-**פחות**. מסלע והעשיר. לאו דוקא פחות מסלע אלא אפילו נתן כל הערך חוץ מסלע אחד מגלגלין עליו את הכל כ"כ התוס'. ונראה בעיני דמתני' נקטה פחות מסלע משום [*דרבי מאיר דלא משכחת לה לדידיה. אלא בפחות מסלע] והשתא אתי שפיר טפי דתני תו אין בערכין כו' למסתם כרבנן דהואיל ונסיב לרישא אליבא דרבי מאיר אטו אי לא הדר וסתים כרבנן. מי לא פסקינן כחכמים:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:3)
-
-
-**אין בערכין פחות מסלע כו'**. הא תו למה לי [הא] קמ"ל פתוח מסלע הוא דליכא. הא יתר על סלע איכא [אע"ג דליכא חמשים סלעים דאם היו בידו ה' סלעים נותן כולם דהיינו יותר על סלע ופתות מחמשים] יתר על חמשים הוא דליכא. הא פחות מחמשים הוא דאיכא [כדאמרן] וסתמא כרבנן. גמ'.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:4)
-
-
-**אין פתח בטועה פחות משבעה**. ולא יותר על י"ז. פי' הר"ב טועה היום. ואינה יודעת אם בימי נדותה עומדת או באותן י"א יום של ימי זוב וכו'. כיצד טועה שאמרה יום א' טמא ראיתי היום כו'. פתחה י"ז כו'. וצריכא ז' נקיים וקרבן. פירוש עולה באה על תנאי והחטאת אינה נאכל. כדתנן בקמא מכריתות. ואם אמרה שני ימים ראיתי. נאמר פתחה ג"כ י"ז לפו שאנו אומרים אפשר שאלו הב' ימים יום א' מהן קודם עת נדתה ויום א' מתחלת עת נדתה ונשארו מן התקופה [שיש בין תחלת נדה לתחלת נדה] עד כאן י"ז ימים. וכן אם אמרה ג' ימים ראיתי נאמר אפשר ששני ימים מהן קודם עת נדה ויום א' מהתחלת ז' ימי נדה נשארו מן התקופה י"ז יום הרי היא ג"כ פתחה י"ז אלא שהיא ספק זבה לפי שראתה ג' ימים על הסדר. ואינה יודעת עת נדתה. ואפשר שאלו הג' ימים בלא עת נדתה הם. ואם אמרה ארבעה ימים ראיתי נאמר בה ג"כ שהיא ספק זבה וקרבנה אינו נאכל. לפי שאפשר שיהיו אלו הארבעה ימים שנים קודם לעת נדתה ושנים מימי נדתה ולא תהא זבה. וכשאע משערין הספק הזה יהיה פתחה ט"ז יום. לפי שאם נאמר ששני ימים מאלו הד'. מתחלת עת נדתה ישארו [עם] הי"א ימים שהיא תקופה קטנה [ה' ימים שהם עם הי"א] ט"ז יום. ואם אמרה ה' ימים ראיתי על הדרך הזה בעצמו נאמר ג' מאלו הה' מתחלת עת נדתה וישארו מן התקופה ט"ו. וכן אמר בברייתא ה' ימים ראיתי פתחה ט"ו. והיא ג"כ ספק זבה ולא יסור דבר מהיות כן כל זמן שמוסיף זמן ראיית הדס יום יתסר מזמן הפתח יום והיא בכל זה ספק זבה. עד שתאמר י"א יום ראיתי פתחה ט' והיא ג"כ ספק זבה לפי שנאמר [ב' ימים] מאלו [הן מסוף] הי"א יום קודם עת נדתה. וז' של נדה. וב' ימים שארית הי"א שראתה פתחה ט'. ואם אמרה י"ב ימים ראיתי דם פתחה ח'. והיא זבה ודאית. לפי שאם תאמר ששני ימים מזמן ראיית הדם קודם עת נדתה. ושבעה של נדה. ושלשה אחר זמן הנדה. הרי היא זבה. לפי שכבר ראתה שלשה ימים רצופין אחר זמן הנדות [ואם נאמר] שאלו הי"ב יום שראתה בכולן הדם. אפשר שיהא מכללם ג' ימים קודם עת נדתה. וז' של נדה ושנים אחר הנדה. הרי היא ג"כ: זבה. לפי שכבר קדמה זיבות לנדות. וכן אם ראתה הדם י"ג יום. פתחה ז'. לפי ההיקש הזה בעצמו ע"מ שיהיו מן הי"ג יום ב' ימים קודם הנדה והי"א [שבעה של נדה וד' אחר זמן הנדה ויהיו] הנשארים מכל התקופה ז' ימים. וזהו ג"כ זבה ודאית. כמו שבארנו במה שלפניה. ולפי ענין זה נכתב בברייתא כפי מה שתיקן הגמ'. כל הזבות הטועות מביאות קרבן. ואינו נאכל. חוץ מפתח ז' ומפתח ת' שמביאין קרבן ונאכל. לפי ששתיהן זבות ודאית. כמו שפירשנו. ולפיכך תאכל החטאת. וזה שאמרנו פתחה י"ז או פחות מי"ז. אין הכוונה שתהא כל הזמן הזה אסורה על בעלה אלא הענין שזכרנו שאחר אותו הזמן תקבע לה ווסת לנדתה: והוא הפחות שאפשר כמו שבארנו. ואין הפרש בין מי שראתה דם י"ג ימים והיא טועה כמו שבארע תחלה. ובין מי שראתה דם זמן אחר שאין לה פחות מפתח ז'. לפי שהיא זבה ודאית. כמו שבארנו וצריכה לספור ז' נקיים. ולפיכך נמצא שא"א לה למעט לשום התחלת זמן הנדות אלא אחר ז' ימי הספירה. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:1:5)
-
-
-**[*אין בנגעים פחות משבוע אחד**. כתב הר"ב דיש בנגעי אדם כו'. עיין בספ"ג דמסכת נגעים]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:2:1)
-
-
-**ולא נראה יתר על שמנה**. פירש הר"ב שחדשה של לבנה כ"ט יום וחצי ושתי ידות שעה. וע"ג חלקים. שכל חלק א' מתתר"ף לשעה. והשתי ידות הם ב' שלישים. והכי איתא בברייתא פ"ב דר"ה דף כ"ה. והטעם שעשו חלקי השעה לתתר"ף. כתב הרמב"ם בפ"ו מה' קדוש החדש. לפי שענין זה יש בו חצי. והוא תק"מ. ורביע והוא ר"ע. ושמינית והוא קל"ה. ושליש והוא ש"ס. ושתות והיא ק"פ. ותשיעית והוא ק"ך. וחומש והוא רי"ו. ועשור והוא ק"ח. וחצי עשור והוא נ"ד. ורביע עשור והוא כ"ז. [ע"כ]. ונוכל לשמש בהם בכל אלו המנינים כשנצטרך לכל מנין ומנין מהם. ומ"ש הר"ב לב' חדשים נ"ט ימים חדש א' מכ"ט וחדש א' מל' יום לפי שא"א לומר שר"ח יהיה במקצת היום עד שיהיה מקצת היום מחדש שעבר ומקצתו מהבא. שנאמר (במדבר י״א:כ׳) עד חדש ימים מפי השמועה למדו שימים אתה מחשב לחדש. ואין אתה מחשב שעות. הרמב"ם ריש פ"ח מה' קידוש החדש. ומ"ש הר"ב מפני יתירות הב' ידות כו' צריכים פעמים לעשות ח' מלאים וד' חסרים. פעמים ח' חסרים וארבע מלאים. לפי שלא יתקבצו היתירות שיהיו בשיווי משלימים ב' מלאים. ולפיכך לשנה הבאה יחסרו:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:2:2)
-
-
-**ולא יתר על י"א**. פי' הר"ב אם חלו ב' י"ט של ר"ה להיות בה' כו' עיין בפירושו ספי"א דמנחות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:2:3)
-
-
-**ולא יתר על י"ב**. פירש הר"ב אם חלו ב' י"ט של ר"ה אחר אותה שבת. ועמ"ש סוף פט"ו דשבת ובמשנה ז' פי"א דמנחות:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:1)
-
-
-**ולא מוסיפין על ששה**. עמ"ש בשם התוספות והרמב"ם במשנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:2)
-
-
-**ובשנים עשר יום בשנה החליל מכה כו'**. שבאלו הימים גומרין את ההלל לפי שחלוקין בקרבנותיהן משא"כ ימי הפסח. ובשבת לא משום דלא אקרי מועד. ור"ח דאקרי מועד כמ"ש במשנה ד' פ"ק דשבועות. לא אקדיש בעשיית מלאכה דכתיב (ישעיהו ל׳:כ״ט) השיר יהיה לכם כליל התקדש חג. לילה המקודש לחג טעון שירה ושאין מקודש לחג אין טעון שירה. ר"ה וי"כ דאקרו מועד ואקדוש בעשיית מלאכה. אפשר מלך יושב על כסא הדין וספרי חיים וספרי מתים פתוחים לפניו וישראל אומרים שירה. וחנוכה שאני דאע"ג דלא הכי ולא הכי. אומרין משום ניסא [אבל אין בו חליל לפי שאין בו קרבן מיוחד ליומו. נ"ל] ופורים איכא דאמרי מכיון שנכנסו לארץ אין אומרין שירה על נס שבח"ל וא"ד כיון שגלו חזרו להתירן וקרייתה [קריית המגילה] זו היא הלילא. וקביעות ההלל כתבתי במשנה ז' פ"ה דפסחים. ומ"ש הר"ב דחליל שמכה לפני מזבח על הקרבן דוחה שבת דהא א"א לח' ימי החג בלא שבת. ובגמ' מפקינן מכמה מקראות דקרבן טעון שירה. וחדא מינייהו ושרת. שכתב הר"ב במשנה דלקמן. ואפי' למ"ד אין שירה אלא בפה. והכי משמע הלכתא במתני' דלקמן וכן כתבתי להרמב"ם במשנה י"ג פרק בתרא דערובין. אפ"ה דוחה משום דלית בהו אלא משום שבות דאין מטפחין ואין מרקדין דתנן במשנה ב' פ"ה דביצה ואין שבות במקדש כמ"ש שם בערובין. והתוס' דף י"א כתבו דמתנו' דהכא ודלקמן כתנאי. דדהכא כר"י בר יהודה דס"ל עיקר שירה בכלי. ושוב מצאתי בתוס' פ' החליל (סוכה דף נ"א) שכתבו תימה דמסקי. דעיקר שירה בפה ותנן החליל מכה בח' ימי החג וא"א בלא שבת. וי"ל דטעמא משום דאין שבות במקדש. ובירושלמי פריך ומשני ההיא ר' יוסי בר יהודה היא דס"ל עיקר שירה בכלי. ע"כ. ולירושלמי יש לומר דשבות זה אסרו אף במקדש כדאשכחן בשאר שבות. כמ"ש בפרק בתרא דערובין משנה י"ב. ומ"ש [הר"ב] דחליל של בית השואבה לא היה דוחה כו'. טעמא פרישית בריש פרק החליל. ומ"ש דבשאר ימים היו מהללים בצלצל וכנורות. לשון רש"י היו נבלים וצלצל וכנורות. ומ"ש והשיר היה. השיר שהלוים היו אומרים כו'. דתנן בסוף מסכת תמיד:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:3)
-
-
-**אבוב**. כתב הר"ב בגמ' מוכח דתליל גופיה קרו אבוב. ואמאי קרו ליה חליל דחלי קליה פירש"י מתוק קולו לשמוע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:3:4)
-
-
-**מחליק**. לשון הר"ב חלוק היינו סיום השמעת קול הנעימה. ולשון רש"י חלוק היינו סיום. שמחלק בין נעימה לנעימה.
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:4:1)
-
-
-**לוים היו**. פירש הר"ב סבר מעלין מן הדוכן למעשרות. וכ"כ הרמב"ם. ומשמע דלא בעי מיוחסים. משום דלא ס"ל דמעלין [מדוכן] אף ליוחסין. אבל בגמרא [דף י"א] מ"ד לוים היו קסבר מעלין מדוכן בין ליוחסין בין למעשרות. ועמ"ש במשנה ו'. ומ"ש הר"ב בשיר שבפה. כ"ע מודו דאין אומרים שיר בפה על הקרבן אלא לוים דכתיב גבי לוי ושרת בשם ה' כו' פשטיה דקרא בכהן מדבר כדמוכחי קראי וכמ"ש רש"י בפי' החומש והיינו נמי דפרכינן בגמ' ואימא נשיאות כפים ומשני מדכתיב (דברים י׳:ח׳) לשרתו ולברך בשמו מכלל דברכת כהנים לאו שירות הוא [*ופי' דוכן כתבו הר"ב במשנה ו':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:4:2)
-
-
-**ומאמאוס**. פירש הר"ב שם מקום. וכן פירש"י. ואע"פ שגורס בעי"ן בשאר ספרים הגי' כמו שלפנינו וכן נמצא שם מקום במס' כריתות פ"ג משנה ז' ושם ג"כ חילופי גרסאות ומ"ה לא פי' שהוא ג"כ שם משפחה ושתיבת בית משמש גם לאחריה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:4:3)
-
-
-**משיאין לכהונה**. והר"ב העתיק ומשיאין. וכן העתיק רש"י. אבל דקדקתי בכמה נוסחאות. ולא מצאתי כן].
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:1)
-
-
-**אין פוחתין מששה טלאים המבוקרים**. פירש הר"ב האי תנא סבר דכבשים של תמידים טעונים בקור ממום ד' ימים קודם שחיטתן דומיא דפסח מצרים כו'. את הפסח במועדו וכ"כ הרמב"ם. ותימה דהאי קרא בפרשת בהעלותך בפסח מדבר כתיב. ובמשנה ה' פ"ט דפסחים תנן מה בין פסח מצרים לפסח דורות פסח מצרים מקחו מבעשור. ואין נראה שיהא פסח מדבר בכלל פסח מצרים. ובגמ'. תניא בן בג בג אומר מנין לתמיד שטעון ביקור ד' ימים קודם שחיטה ת"ל תשמרו להקריב לי במועדו. ולהלן הוא אומר (שמות י״ב:ו׳) והיה לכם למשמרת עד י"ד יום כו' יליף שמירה שמירה. [*ואע"ג דהא דבן בג בג. איתא נמי בפסחים שם דף צ"ו. ומסיים שם רש"י. על הא דבן בג בג דקיימא אתמידין [דלדורות]. דה"ה ודאי לפסח דורות. אכתי קשיא כנפי לאיי היאך למד תמידין מפסח מדבר. שאין נראה שיהיו אלו בכלל פסח דורות ופסח דורות עצמו לא נלמוד אלא מתמידין אמנם התם בפסחים מה שפירש"י כן דפסח דורות ילפינן מתמידין. לא פירש כן אלא לפי המקשן שלא הקשה אלא מתמידין דלא נוכל לומר הזה דממעט ואי לאו דה"ה לפסח דורות. א"כ לא הוה מקשה מידי דהא המיעוט נוקמה לפסח דורות. אבל לפי התרצן למדע לפסח דורות מדכתיב (שם י"ג) ועבדת את העבודה [הזאת] בחדש הזה שיהיו כל העבודות תדש זה כזה. וכמו שהעתקתיו במסכת פסחים שם [ד"ה מקחו] בס"ד. ולפי זה שפסח דורות נלמד מפסוק דועבדת את העבודה הזאת וגו'. שפיר מלתא ללמוד תמידין מפסח מדבר שהוא בכלל פסח דורות אך קשה דברייתא דבן בג בג לא למדה כן אלא למדה תמידין מפסח מצרים. וכן הוא בסוגיא דהכא ודפסחים שם. אבל מדכתב הרמב"ם בפירושו דמשנתינו אתיא כבן בג בג ומפרש דיליף מבמועדו במועדו. מוכח שכך גרס בברייתא דבן בג בג. ואחריו נמשך הר"ב ז"ל]:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:2)
-
-
-**כדי לשבת ולשני י"ט של ר"ה**. פירש הר"ב דכי היכי דמקלעי שבת ושני י"ט של ר"ה בהדי הדדי. היה צריך להקדים ולבקר ההוא דשלישי בשבת. עמ"ש ספט"ו דשבת ובמשנה ז' פי"א דמנחות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:3)
-
-
-**אין פוחתין משתי חצוצרות**. לא אתפרש טעמא ואפשר דותקעתם בחצוצרות תרתי במשמע. א"נ דומיא דשל משה דכתיב (במדבר י׳:ב׳) עשה לך שתי חצוצרות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:4)
-
-
-**ומוסיפין עד לעולם**. כתב הר"ב בגמרא מפרש עד ק"ך שנאמר ועמהם הכהנים למאה ועשרים מחצרים בחצוצרות. דכיון דאשכחן בקרא שחפשו אחרי ק"ך כהנים לתקוע בחצוצרות ולא יותר. ש"מ דעד ק"ך. הוי הדור מצוה. וא"צ לחפש יותר אחר כהנים. א"נ [דהא פשיטא] דאין מוסיפין (יותר) [עד עולם]. שאם יוסיפו יותר עירבוב קלא. תוס'. והרמב"ם כתב במשנה דלקמן. שהחצוצרות אין מוסיפין יותר על ק"ך וזולתן מן החצוצרות שאמרו עד לעולם אין להם קצב:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:5)
-
-
-**אין פוחתין מט' כנורות**. לא אתפרש טעמא. רש"י.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:5:6)
-
-
-**והצלצל**. עי' בפי' הר"ב [*בפ"ז דתמיד משנה ג' וכן] ברפ"ה דשקלים [*ומ"ש הר"ב שהן שתי חתיכות שמכין כו'. כ"כ רש"י. וגם בשרשים להרד"ק ערך צלל ראיתי שכתב כן. וספר נדפס במנטובה נקרא שלטי הגבורים. כתב שם בפ"ו שאין ר"ל ההקשה ההמונית. כשיקישו עמי הארץ חתיכה נחשת על חתיכה כמוה בלי למוד מלאכותי. אבל היא כמו החצוצרות של נחשת הנחלקת לשתים שיתקעו בה בפה. וגם במשמוש ידים בהולכה והובאה מלמעלה למטה ומלמטה למעלה. של חלק האחד ממנה. על האחר. ע"כ. וחצוצרות כזה מפורסמת ונקראת בלשון אשכנז באזרא"ן]:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:1)
-
-
-**איין פוחתין מי"ב לוים**. ל' הר"ב תשע לט' כנורות. ושנים לשני נבלים וא' לצלצל. אבל חצוצרות כהנים היו מחצצרים כדמוכח קרא דלעיל. והכי תנן במ"ג פרק בתרא דתמיד. ומיהו קשיא לי למ"ד עיקר שירה בפה והכי קי"ל. כמ"ש לעיל. הני י"ב לוים כנגד מי. ולשון הרמב"ם [בפי']. אלו הי"ב לוים כנגד ט' כנורים וכו'. ועוד פירש בדראב"י דאין עולין מן המנין. אותן שאומרים שיר על הכלים ולא בפה. אינן עולין ממנין י"ב לוים. ועמ"ש לקמן בדבור אין עולין כו'. ובגמ' הני כנגד מי אמר רב פפא כנגד ע' כנורות כו' שנאמר (ד"ה יז' כ"ה) הוא ואחיו ובניו י"ב ושם כתוב כל אלה על ידי אביהם בשיר בית ה' במצלתים נבלים וכנורות. ויתכן לומר שהיו אומרים בפה ומנגנים ג"כ בכלי שיר. והכי משמע דכתיב בתחלת הפרשה הנבאים בכנורות בנבלים ובמצלתים. ולישנא דנבאים בפה משמע וזו סיוע לר' חנינא בן אנטיגנוס דמתני' ד'. ואינך תנאי סברי דאע"פ שכך היה לא לעכב נבחרו הם דוקא.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:2)
-
-
-**הדוכן**. פירש הר"ב אצטבא כו'. עיין ספ"ב דמדות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:3)
-
-
-**אלא בשעה שהלוים עומדים בשיר**. גמ' דאמר קרא (עזרא ג׳:ט׳) ויעמד ישוע ובניו ואחיו קדמיאל ובניו וגו'. פי' התוס' דסיפיה דקרא בניהם ואחיהם הלוים בניהם ל"ל והלא הזכיר [בכל] א' בניו אלא ש"מ דלהכי כתביה דהוה מיותר ומשמע קטנים:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 2:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/2:6:4)
-
-
-**אין עולים למנין**. פירש הר"ב למנין הלוים הצריכים לדוכן. וכן לשון רש"י ומהכא נמי מוכרח דהא דפי' הר"ב לעיל י"ב לוים לכנורות כו' דלא פירש כן. אלא כלומר כנגד ולא שהיו מנגנים בכלים ולא בפה דאל"כ מאי קאמר ראב"י שאין עולין למנין. הא ת"ק כבר אמר כן שהקטנים לא היו אומרים בכלי. וא"כ אינם ממנין אלו האומרים בכלי ועיין לעיל כתבתי ל' הרמב"ם שמפרש הא דאין עולין בענין אחר:
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:1:1)
-
-
-**את הנאה שבישראל**. אפי' תימא ר"מ דמתני' ב' פ"ק דאמר הנכרי נערך. והא דאתני שבישראל מלתא אגב אורחיה קמ"ל כדרב יהודה אמר רב דאמר אסור לאדם שיאמר כמה נאה עובד כוכבים זה. ולא קתני הכעור שבעובדי כוכבים דבתרי אומות לא קמיירי וגדולה שבכהנים וקטנה שבישראל דבמשנה ד' חד אומה הוא. אלא מקדיש הוא דקדישי כהנים טפי ואב"א איידי דקא בעי למתני סיפא שדה אחוזה דבישראל הוא דמשכחת לה בעובד כוכבים לא משכחת לה דלאו בני אחוזה נינהו. מש"ה קתני לה בישראל גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:1:2)
-
-
-**נותן את שוויו**. עיין במ"ב פ"ה.
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:2:1)
-
-
-**בזרע חומר שעורים כו'**. ומ"ש הר"ב מגרע סלע ופונדיון לשנה. כמפורש רפ"ז. וכן מפורש שם באיזה זריעה שמשערין:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:2:2)
-
-
-**מה בין שדה אחוזה לשדה מקנה אלא כו'**. עמ"ש בספ"ק דב"ק:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:2:3)
-
-
-**אלא שבשדה אחוזה נותן חומש כו'**. וה"ה דהמ"ל חלוק אחר בין שדה אחוזה לשדה מקנה. שבשדה אחוזה אם הקדישו וגואלו אחר מתחלק לכהנים ביובל. ובשדה מקנה אם הקדישו וגואלו אחר חוזר לבעלים ביובל. ולא נחת לפרושי אלא חלוק דשייך כשהוא עצמו פודהו. תוס'.
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:3:1)
-
-
-**[*ינותן דמי שווייו**. מ"ש הר"ב נותן דמי ניזק. ע' במ"ש במ"ב פ"ה בד"ה שאין כו']:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:3:2)
-
-
-**חבל בזה ובזה משלם נזק שלם**. אפי' תימא ר"ע דמתני' ח' פ"ג דב"ק. דאמר אף תם שחבל באדם משלם במותר נזק שלם. והא דתנן בשור המועד משום המית עבד כו' דלא משכחת בתם. גמ':
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:4:1)
-
-
-**והבשת ופגם**. דא"ק (דברים כ״ב:כ״ט) ונתן האיש השוכב עמה וגו' הנאת שכיבה נ' מכלל דאיכא מלתא אחריתא ומאי ניהו בשת ופגם. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:4:2)
-
-
-**והפגם**. פי' הר"ב שמין כו' עיין בזה במ"ז פ"ג דכתובות וז"ל רש"י [סד"ה תחת]. פגם היינו נזק ששוה פחות מבתחלה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:4:3)
-
-
-**הכל לפי המבייש והמתבייש**. אבושת קאי ולא קתני בשת ופגם אלא לומר דנ' כסף לאו לכולי מלתא נינהו. ומ"ש הר"ב אדם נקלה וכו'. עיין ג"כ בכתובות שם. וצ"ע דאמאי מפרש דין הבשת ולא דין הפגם:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:5:1)
-
-
-**נמצא האומר בפיו יתר מן העושה מעשה**. גמ'. ממאי [דמשום לשון הרע בלבד קא יהיב לה] דלמא משום דקא גרים לה קטלא דכתיב (שם) ואם אמת היה הדבר וגו' והוציאו את הנערה וגו'. אמר קרא כי הוציא שם רע. על שם רע שהוציא:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:5:2)
-
-
-**אלא על לשון הרע**. והוא מה שנאמר (במדבר י״ג:ל״ב) ויוציאו דבת הארץ. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 3:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/3:5:3)
-
-
-**זה עשר פעמים**. לשון הר"ב דמשמע על זה נתחתם גז"ד. ולאו משום צרוף דאחריני. רש"י.
-
-
-
-## Chapter 4
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:1:1)
-
-
-**והשנים בנידר והערכין בנערך**. תימה אמאי לא ערבינהו בהדי הדדי. וליתני השנים והערכים בנערך. ועוד תימה אמאי לא תנא זכר נותן ערך נקבה ולא אצטריך לקמן לומר הנערכין [צ"ל והערכין] בנערך וכו'. תוס'. והערך בזמן הערך. פי' הר"ב שאם העריך עצמו. עמ"ש ברפ"ב:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:1)
-
-
-**אם היה מצורע עני מביא קרבן עני**. גמ'. ואע"ג דמדירו עשיר. ואם דל הוא אמר רחמנא ולא דל הוא. א"ר יצחק כשהיה מדירו עני. ודלמא עליה דידיה חס רחמנא אמדירו לא דהכתיב הוא אמר רב אדא בר אהבה ואין ידו משגת לרבות את הנודר. אבל מדירו עשיר הכי נמי דמייתי בעשירות א"כ מאי אבל בקרבנות אינו כן [הא בקרבנות נמי אזלת בתר נודר] אאידך מלתא אם היה מצורע עשיר מביא קרבן עשיר. ואע"ג דמדירו עני. דהכתיב הוא [הוא חס רחמנא עליה ולא על מדירו] וכך העתיק הרמב"ם בסוף הלכות מחוסרי כפרה. ופרכינן ולרבי דאמר אף בערכין כן. לא צריך קרא למעוטי דמערכין נפקא לן דמייתי בעשירות. הוא למעוטי מאי. למעוטי מצורע עני ומדירו עשיר. ונ"ל דה"פ. ולר' דאמר אף בערכין כן. כלומר השתא דר' שאמר אף בערכין כן. ולא דרבנן פליגי אדרבי כדפירש"י ותוס' אלא כדכתב הרמב"ם בפירושו שאין מחלוקת בין רבי לחכמים. וכן בחבורו פ"ג מהלכות ערכין העתיק דברי רבי והראב"ד השיגו דחכמים חולקים. והכ"מ הניחו בצ"ע. ולי נראה שע"פ מה שכתבתי אין כאן השגה. ואומר אני. דאף הראב"ד לא אשתמטתיה הך פירושא. אלא דבסוגיא דלקמן אדרבי יהודה אומר עני והעשיר כו' גרסינן. ואלא הוא ל"ל לרבי כדאית ליה ולרבנן כדאית להו. ומהא ודאי משמע דרבנן פליגי אדרבי. ובזה י"ל דהרמב"ם לא גרס לה כלל:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:2)
-
-
-**והעשיר**. פירש הר"ב קודם נתינה. ונ"ל דר"ל קודם שיערכנו הכהן. דהא קרא דאשר תשיג דילפינן מיניה. יעריכנו כתיב ביה וכן בברייתא לקמן [דף י"ח] גבי דמים דתני שעת נתינה פירש"י היינו שעה שהוא בא לב"ד. ע"כ. ובערכין ביאתו לכהן במקום ביאתו לב"ד בדמים הוא. ועיין בל' הר"ב פרק דלקמן מ"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:3)
-
-
-**נותן ערך עשיר**. שלוקחין ממנו מה שידו משגת וישאר שאר הערך עליו עד שיעשיר וישלים הערך שעליו. הרמב"ם פ"ב מה"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:2:4)
-
-
-**רבי יהודה אומר אפילו עני והעשיר כו'**. כתב הר"ב דכתיב ואם מך הוא מערכך עד שיהא במכותו מתחלתו ועד סופו. כתבו התוס' קשיא לרבי מאי דרשי רבנן בהוא דהכא [כלומר דהא לעיל דרשינן הוא דואם דל הוא.] ושמא יש דרשה בשום מקום מהוא דהכא ודרשי ליה ע"כ. ולא ידעתי מאי קשיא להו דהא דרשינן ליה בפ"ו מ"ג. כמ"ש שם הר"ב. ובגמרא. אלא מעתה והוא עד. עד שיהא כשר מתחלתו ועד סופו. והא *)[תנן] [במ"ד פ"ג דסנהדרין]. היה קרוב ונתרחק. הרי זה כשר. ר"י אומר אפילו מתה בתו ויש לו בנים ממנה הרי זה קרוב. ומיהו בשאין בנים לבתו מודה ר"י משום דבראייה והגדה תלה רחמנא. כמ"ש שם. [אלא והוא] מבעי ליה לכדתניא ראה סיעה של בני אדם עומדים ועדיו ביניהן ואמר משביעני עליכם אם יודעים אתם לי עדות שתעידוני יכול יהו חייבין. ת"ל והוא עד והרי לא ייחד עידיו יכול אפי' אמר כל מי ת"ל והוא עד. והרי ייחד עידיו:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:3:1)
-
-
-**ספינתו בים**. פירש הר"ב מושכרת לאחרים כו'. ומשום שכרה לאו עשיר הוא. דאין שכירות משתלמת אלא בסיפה. וילפינן ליה מקרא כדפי' הר"ב משנה י"א פ"ט דב"מ. ומ"ש הר"ב. דהאי תנא סבר כמ"ד לקמן. במשנה ג' פ"ו. ועיין שם:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:4:1)
-
-
-**נותן כזמן הערך**. פי' הר"ב דכתיב כערכך יקום. תמיהה לי דהאי קרא לא בערך נפשות כתיב אלא בערך מקדיש שדה אחוזתו. ובשדה אחוזה אין דין השגת יד. אלא גרעון כסף. כפי השנים שעברו משנת היובל. ונ"ל דלהכי דרשינן לקרא לענין ערך נפשות. משום דכערכך יקום כוליה מיותר הוא. דלא הל"ל אלא אם משנת היובל יקדיש שדהו. והוא מושב לשלמעלה הימנו זרע חומר שעורים בחמשים שקל כסף שזהו אם משנת היובל יקדיש. ואם אחר היובל יקדיש וגו'. ולמאי אצטריך למכתב כערכך יקום. אלא אם אינו ענין למקדיש שדה אחיזתו דלא אצטריך כלל. תנהו ענין למעריך נפשות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:4:2)
-
-
-**בין להקל בין להחמיר**. כלומר השנים האמורים בענין כולם כלמטה הימנו בין להקל בין להחמיר ששנת חמש ועשרים להקל ושנת ששים להחמיר. אבל לא קאי על הנלמדים בלבד. דבהו אין חלוקת להחמיר:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 4:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/4:4:3)
-
-
-**רבי אליעזר אומר עד שיהיו יתרות על השנים חדש ויום אחד**. פירש הר"ב דיליף ג"ש למעלה למעלה מבכור כו'. ונאמר בבכור אדם ופדויו מבן חדש ומעלה. הכי איתא בגמרא. וכתבו התוס' וחפשנו אחר מקרא זה. ולא מצאנוהו כי אם ופדויו מבן חדש תפדה [בפ' קרח] ושמא דריש הכי מדכתיב פדויו מבן חדש. דמשמע מבן חדש ומעלה. מדלא כתיב בן חדש. ע"כ. והכ"מ בריש ה' ערכין. כתב על זה. אבל רש"י נראה דלא הוה גריס ופדויו שכתב וז"ל. ונאמר להלן גבי לוים חדש ומעלה מה להלן חדש ויום אחד כדכתיב מבן חדש ומעלה דכבר נכנס בחדש האחר. אף כאן חדש ויום אחד. עכ"ל. וטעמו מדכתיב בפ' במדבר גבי לוים (במדבר ג׳:ט״ו) מבן חדש ומעלה תפקדם. עכ"ל הכ"מ. ומ"ש הר"ב אף כאן עד שיוסיף על ששים חדש ויום אחד. ובגמרא ואימא כי התס מה התם חד יומא אף הכא חד יומא א"כ ג"ש מאי אהני. פירש"י. בלא ג"ש ידענא דחד יומא בעינן דהא ומעלה כתיב. ע"כ. ומשמע ודאי דסברא זו דומעלה חד יומא משמע. היא סברא פשוטה ולכ"ע. דאי אמרת דרבנן לא מודו ליכא למימר ג"ש מאי אהני ליה. אלא ודאי דלכ"ע יום אחד למידין ממשמעותה דומעלה דגבי ששים. ותו למדין כולהו שנים מהדדי בג"ש דשנה שנה. והיינו טעמא דהרמב"ם שפוסק [פ"א מה"ע] כרבנן ומצריך יום א'. וא"צ לדחוקים שנדחק בהם הכ"מ. להא דמצריך אף לרבנן יום א' על שלשים במעריך בן חדש [*ועיין בפ"ה דנדה משנה ד']:
-
-
-
-## Chapter 5
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:1:1)
-
-
-**מרפיקו**. פירש הר"ב קוד"ו בלע"ז כך הוא ברמב"ם ובתוס'. וכ"ה לשון הר"ב בספ"ק דאהלות. [*ונקרא בלשון אשכנז עלינבוגי"ן. ועיין פרק עשירי דשבת מ"ג]:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:1:2)
-
-
-**ושוקל בשר חמור כו'**. פירש הר"ב שמשקל בשר חמור כמשקל בשר אדם. ואע"פ שאין ראיה לדבר זכר לדבר. שנאמר (יחזקאל כ"ג) אשר בשר חמורים בשרם. בברייתא בגמ'. ומ"ש הר"ב ויהא באותו בשר כו' כפי מה שיש ביד כו' ונותן לתוכה עד שתחזור ותתמלא וכו'. ושוקל הבשר כו' פירוש לפירושו שמתחלה אומדין לקח כשעור היד וכדמהדר ליה ר' יהודה לרבי יוסי כמ"ש לקמן וממלאין בו החבית דשמא לא כיוונו האומד ויצטרך להוסיף או לגרוע. ולפיכך שוקלין אחר כך כשכבר נתמלא החבית ממה שהיה חסר ע"י היד. שעכשיו אנו יודעים שלקחנו השיעור בשוה. וכן פירש הרמב"ם שיטול בשר ועצמות כו' ויתן לתוך החבית כו'. ואח"כ שוקל הבשר ההוא כו'. ויתכן בעיני שהרמב"ם מפרש ושוקל דמתני' מלישנא דשקל קלא פתק ביה [פסחים ס"ב]. שהוא*) ענין נטילה. אבל המשקל ששוקלין לא תנינן לה במתניתין. אלא דממילא הכי עבדינן. אבל התוס' [כד"ה ושוקל]. מסקי בשם ר"י דדוקא שוקל מעיקרא ואח"כ מכניס. אבל מכניס מעיקרא לא. לפי שהמים נבלעים בבשר ומכבידים אותה יותר מדאי מיד האדם. שחי נושא עצמו וחייא קליל ממיתא. ודוחק הוא לומר. ששוקלין בשר חמור כנגד היד [ומשערינן] אם הוא נחתך. ששוקל יותר משהיה מחובר לגוף לגמרי. ע"כ. והייני נמי שלוקחין באומד ושוקלין משקלו. ואעפ"כ מכניסין בחבית שמא לא אמדו יפה. ומשום המעט. שצריך להוסיף. או לגרוע. לא יוסיפו או יגרעו בליעת המים. שא"צ אח"כ אלא לשער אותו המעט. או לשקול אותו:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:1:3)
-
-
-**אמר רבי יוסי**. וכי היאך אפשר לכוון כו'. אמר ליה רבי יהודה אומדין א"ל רבי יוסי עד שאומדין ימודו [כלומר יאמדו] את היד. ורבי יהודה כמה דאפשר עבדינן. גמרא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:1)
-
-
-**וכסה הוא שוה בלא יד**. פירש הר"ב כגון אם מכרו רבו כולו תוץ מידו כו'. ועיין ברפ"ח דב"ק ובמשנה ג' פ"ד דמגילה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:2)
-
-
-**כיצד האומר ערכי עלי כו'**. במאי דמסיים פתח. ועמ"ש בזה בריש מסכת שבת:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:3)
-
-
-**יתנו היורשים**. כתב הר"ב ודוקא כשעמד בדין קודם שמת. לפי שאינו חייב כו' כדכתיב
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:4)
-
-
-**(ויקרא כ״ז:ח׳) והעמידו לפני הכהן**. וכ"כ הרמב"ם [פ"א מה"ע]. וקשה לי דהך קרא לא כתיב. אלא באם מך הוא מערכך. וא"כ כשאינו מך לא בעי העמדה לפני הכהן כלל. ובגמרא. יתנו היורשים ש"מ מלוה ע"פ גובה מן היורשים. שאני הכא דמלוה כתובה בתורה היא. ש"מ מלוה הכתובה בתורה ככתובה בשטר דמיא הב"ע כשעמד בדין. פירש"י וחייבוהו קודם מותו דה"ל כמלוה בשטר. ע"כ. [עיין בפירש הר"ב בפ"ק משנה ג'] וכתב הראב"ד ספ"א מהלכות ערכין. עמידה בדין שהוזכרה בגמ'. לא באו לה מדרך העמדה והערכה האמורה בכאן. שהרי ראוי היה בשעת הנדר להעמדה והערכה. ולמעוטי גוסס ויוצא ליהרג שאינן ראויין בשעת הנדר. והכי איתא בספרא [וכמ"ש הר"ב במ"ג בפ"ק] אבל הוזכרה לחיוב היורשים מפני שהיא מלוה ע"פ. ע"כ. ולא הבנותי דברי הכ"מ. שהליץ בעד הרמב"ם דמדאמתני' ד' מת הנודר והנידר יתנו היורשים אמרי' נמי בגמרא. כשעמד בדין. כמ"ש הר"ב שם. משמע דבלאו הכי קים ליה לגמרא. דאם לא עמד בדין פטורים. ועל כרחך היינו משום דכתיב והעמידו לפני הכהן. ע"כ. ולא אוכל לעמוד על זה דלקמן נמי מוקי לה כשעמד בדין מהאי טעמא גופיה דהכא דלא נשמע מלוה על פה גובה מן היורשים. וכתב עוד הראב"ד והשתא דקי"ל מלוה ע"פ גובה מן היורשין דשעבודא דאורייתא לא אצטרכינן לעמידה בדין לא לעורך ולא לנערך. מי חכם ויבן אלה ע"כ. וזו נ"ל שאינה השגה לדחות האוקימתא לגמרי מהלכה לפי דמאי דקי"ל מלוה על פה גובה מן היורשים. מטעם דשעבודא דאורייתא. כמ"ש הוא [*וכמ"ש לקמן סוף פ"ב ממסכת קנים היינו במקרקעי שירשו. אבל במטלטלי שירשו] אינו אלא מתקנת הגאונים היא. [*וכמ"ש ג"כ לעיל על] לשון הר"ב משנה ג' בפ"ק. וכ"כ הרמב"ם בפי"א מהלכות מלוה. ולפיכך לא נדחית לגמרי שעל כזה לא היתה תקנתם. וכבר במלוה עצמה שיבח הרמב"ם מנהג מערב שכותבין מטלטלי בשטר. משום שמא לא ידע הלוה בתקנה כו' ועוד כתב שם הכ"מ בשם הריב"ש לחלק לדעת הרמב"ם דבכתובה לא פשטה התקנה אלא במלוה. [*ומ"מ מה] שהעתיק הרמב"ם האוקמתא להלכה וכן הר"ב שלא פירש בה שאינה הלכה [משמע] ואפי' האידנא [*צריכים ודאי לומר שלא היתה בידם גירסתנו שבסוגיא. ומש"ה סמכי על והעמידו] אבל קושיא ראשונה במקומה עומדת על הא דפירשו מוהעמידו לפני הכהן:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:5)
-
-
-**שאין דמים למתים**. [*נ"ל דטעמא לפי שהמת אסור בהנאה כמ"ש בסוף פ"ק. ומש"ה אין אומרים כך בבהמה לקמן במ"ה] והא דתניא בב"ק [דף ד'] [וכתבו הר"ב במכילתין פ"ג משנה ג'] ונתן פדיון נפשו דמי ניזק [פירש ששמין אותו לאחר מיתה כמה היה שוה מחיים. תוס'] התם הוא טעמא משום דמשעתא דאזיק רמי עליה לשלומי כשעת ההיזק וההיא שעתא דאזקיה חי הוא. אבל דמי עלי שאיני נידר אלא מה שישומוהו ב"ד והרי לא בא לידי כך שהרי מת לא יתנו היורשים. רש"י:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:6)
-
-
-**[*ערך ידי כו' לא אמר כלום**. דתניא [בפ"ק דף ד'] בערכך ערך כולו הוא נותן ולא ערך אברים. ומפרשים לה בסוגיא דה"מ למכתב בערך. וכתב בערכך למדרש הכי. ומכאן הקשה הרא"ם ז"ל בפ' בחקותי על מ"ש רש"י ז"ל שם על תיבת בערכך שכפל הכפי"ן לא ידעתי מאיזה לשון הוא. ותמה עליו הרא"ם מהברייתא דהכא שדרשה לכפל הכפי"ן. ואני תמיה על הרא"ם. שמן הברייתא אין אנו לומדים אלא על פעם אחת. שנכתב כפל כפי"ן שהוא ללמד ערך כולו כו'. אבל עש"ה לא ה"ל לכתוב כמה זימני בכפל הכפי"ן. ולכך שפיר אמר רש"י ז"ל שאינו יודע מאיזה לשון הוא שכופל הכפי"ן. ושוב ראיתי שהג"א הקשה קושיא זו על הרא"ם ומסיק דקושית רש"י אינו קושיא שצריך שיאמר בערכך לפי שאין דעות המעריכים שוה לכך נאמר בכל בערכך והוצרך לדחוק בתיבת בערכך האמור בכפי שניו וגם לא פי' הברייתא ואין להאריך.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:2:7)
-
-
-**ערך ראשי כו'**. שם. יכול שאני מוציא אף דבר שהנשמה תלויה בו ת"ל נפשות]:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:3:1)
-
-
-**רמי חציי עלי נותן דמי כולו**. פי' הר"ב דכתיב נדר בערכך נפשות הקיש נדר לערך מה ערך אמר ערך חציי עלי כו' ואיפכא ליכא לאקושי לחייב למעריך אפי' אומר ערך ידי עלי דהא [*ממעטינן מדכתיב ערכך. ולא כתיב ערך. כמ"ש לעיל] וכן אין סברא דבכלל ההיקש נדר לערך דלא ליתחייב באומר דמי ידי. דכיון שנדר וחייב עצמו בדמים. והרי היד יש לה דמים. מסתמא לא מיעטיה קרא [*וכן משמע בסוגיא דפ"ק דף ד' ע"ב].
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:3:2)
-
-
-**זה הכלל**. כתב הר"ב לאתויי כו' כגון שאמר דמי חצי לבי עלי. וכ"כ הרמב"ם ולא אדע למה שינו מלשון המשנה דלעיל ערך ראשי כו' גם הרמב"ם בחבורו לא דקדק בכך:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:3:3)
-
-
-**נותן ערך כולו**. וכך העתיק הרמב"ם בפירושו דכמו שזה הכלל לאתויי אומר דמי חצי אבר שהנשמה תלויה בו. ה"נ מייתינן לאומר ערך חצי אבר כו'. וכ"כ בפירושו כשאומר על האבר ההוא ערך חציו עלי. או דמי חציו עלי וכו' אבל הר"ב לא כתב בפירושו אלא אמר דמי חצי כו' גירסתו כגי' ס"א וכמשנה שבגמרא דגרס נותן דמי כולו ואני תמה שהרמב"ם בחבורו פ"ב השמיט זה הדין באומר חצי אבר כו'. בין בערך בין בדמים. ואפשר דהדר ביה וסבר דזה הכלל דהכא. לא נשנה לטפויי דינא אלא אשגרת לישן ממתני' דלעיל היא. ובגמ' אמרו בזה הכלל דלעיל לאתויי מן הארכובה ולמעלה כלומר שאינו יכול לחיות. וכן אמרו ג"כ בזה הכלל דהכא לאתויי מן הארכובה ולמעלה [*וכתבו התוס' דנקט להך טרפות טפי משאר טרפיות דאיכא רבותא לאפוקי לר"ש [חולין דף מ"ב] דאמר יכולה היא ליכוות ולחיות]:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:4:1)
-
-
-**מת הנודר והנידר יתנו היורשים**. כתב הר"ב והוא שעמד בדין קודם שמת. פי' הנערך עמד בדין קודם שמת. אבל מת הנערך קודם שיעמוד בדין אף על פי שהמעריך קיים הרי זה פטור. שאין ערך למת והנערך צריך עמידה בדין. הרמב"ם ספ"א מהלכות ערכין [*ועיין לעיל. וממ"ש הר"ב וסיפא אצטריך ליה וכן הוא בסוגיא יש לתמוה על שהרמב"ם בסוף פ"א מה"ע לא העתיק לאותה בבא הצריכה. ונ"ל מתוך מה שהרמב"ם בפירושו לא זכר להך צריכותא. ואדרבה כתב כל זה מבואר אחר שעמד בדין. ומת קודם שיפסקו דמי הנידר. כמו שזכרנו פירושו ע"כ. נראה מזה שסובר שאין כאן בבא הצריכה כלל. והקושיא למה נישנית אינה קושיא דבכמה דוכתי רגילין לשנות כל חילוקי הדינין אע"ג דלא צריכי. והלכך בבא דמת הנודר יתנו היורשים. לא הוצרך להעתיקה. דמדיוקא דמת הנידר פטורים היורשים. משמע דאילו לא מת הנידר. אף ע"פ שמת הנודר חייבים היורשים ולא חש לכתבה]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:5:1)
-
-
-**שור זה עולה ובית זה קרבן**. פי' הר"ב לבדק הבית. ותני קדשי מזבח ותני קדשי ב"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:5:2)
-
-
-**דמי שור זה עלי עולה**. בגמ' לא שנו. אלא דאמר דמי כו' אבל אמר שור זה כו' אע"ג דאמר עלי [ותנן בריש מסכת קינים איזהו נדר האומר הרי עלי] כיון דאמר זה ומת אינו חייב באחריותו עלי להביאו קאמר. פירש"י עלי להביאו לטרוח עד שיתקרב. אבל כי אמר דמי אם אבד השור הדמים לא אבדו. דהא לא אמר דמים הללו. ולא היו בעין. ע"כ. וכתבו התוס'. וא"ת א"כ רישא דקתני שור זה עולה מת השור פטור מלשלם. אפילו אמר עלי [וכו']. ואור"י דכולהו מתני' בין רישא בין סיפא מיירי דאמר דמי וה"פ דמתניתין דמי שור זה עולה דמי בית כו' פטור מלשלם. כיון דלא אמר עלי. אבל אמר דמי שור זה עלי עולה דמי בית זה עלי כו'. ע"כ. נראה מזה דל"ג במשנה בהדיא דמי. דאי גרסי' בסיפא. וברישא ל"ג. דוחק לפרש כן. ובמשנה שבגמ' ל"ג דמי כלל [*וכן בסוגיא עצמה אמרינן דמוקמינן למתני' בדמי. ועוד בתוס' בד"ה והא מדסיפא וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:5:3)
-
-
-**ונפל הבית כו'**. פירש הר"ב קודם שהחזיק בו גזבר. אסיפא קאי. ובדין ה"ל להקדים הדבור שאחריו מת השור כו'. שהרי מת השור מוקדם במשנה לנפל הבית אלא שהעתיק תחלה מה שמצא בפירש"י. ועי"ל משום דבמת השור תפס ג"כ הא דתנן חייב לשלם דעלה קאי לפרש. ולא אמרו אין דמים כו'. וחייב לשלם נשנה אחר נפל הבית לכך איחר וכתב שם מת השור. ועיין עוד בפרק דלקמן במשנה א' מה שכתבתי שם בד"ה קנוניא]:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:1)
-
-
-**חייבי ערכין ממשכנין**. לשון הרמב"ם פ"ג מהלכות ערכין. חייבי ערכין ודמים כו'.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:2)
-
-
-**ממשכנין אותן**. עיין פרק דלקמן משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:3)
-
-
-**חייבי חטאות ואשמות אין ממשכנין**. עיין מ"ש ברפ"ג דכריתות. [*ומ"ש הר"ב וחטאת נזיר הואיל וכו'. ואינה מעכבתו מלשתות יין וכו'. נ"ל שהר"ב בכונה מכוונת לא קאמר גם כן ומלהטמא למתים. אע"ג שגם בזה אינו מתעכב וכדמסיק. והרמב"ם בפירושו כתב בזה הלשון לפי שאינה מעכבת אותו מלשתות יין ומליטמא למתים. ע"כ. וכן הוא במימרא דרב פפא בסוגיין. אמנם הר"ב יישב בזה לפי דעתי קושיא גדולה. שהרי יש להקשות אמאי לא קאמר נמי ואשם נזיר טמא כשמגלח. שאין אשמו מעכבו מלמנות נזירות טהרה כחכמים דפ"ג דנזיר דף י"ח ופסק כן הרמב"ם בפ"ו מהלכות נזירות. אלא דדוקא מה שאין מעכבו מלשתות יין אתי לשהויי משא"כ אילו לא הותר בשתיית יין. אע"ג שהותר להטמא למתים. לא אתי לשהויי. וה"נ אשם נזיר טמא. מה שאין מעכבו מלמנות. מש"ה לא אמרינן דאתי לשהויי. ואין נראה להר"ב לומר דחטאת דנקט רב פפא לאו דוקא דה"ה האשם דדכוותיה שאינו מעכב. וכן הרמב"ם עצמו בספי"ד מהלכות מעשה הקרבנות. כתב בזה הלשון חוץ מחטאת נזיר. הואיל ואינו מעכבתו מלשתות יין שמא יאחר אותו. ולפיכך ממשכנין אותו. ע"כ]:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:4)
-
-
-**אף על פי שאין מתכפר לו עד שיתרצה**. שנאמר לרצונו [*ונאמר ג"כ יקריב דמשמע בע"כ. הא כיצד] כופין אותו עד שיאמר רוצה אני. גמ'. עיין מ"ש בשם הרמב"ם במשנה ח' פ' בתרא דגיטין:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 5:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/5:6:5)
-
-
-**[*עד שיאמר**. ולא קתני עד שיתן. דייק מיניה רב ששת דלא סגי בנתינה דדלמא מסר מודעה. ובנתינה בעלמא אין זה בטול. הלכך צריך שיאמר]:
-
-
-
-## Chapter 6
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:1)
-
-
-**שום**. עיין מ"ש במשנה ה' פרק י"א דכתובות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:2)
-
-
-**שום היתומים**. פירש הר"ב ב"ד היורדין לנכסי יתומים להגבות לב"ח וכו' ועל ג' דברים בלבד נזקקין כו' ומשכחת לה נמי בשור המועד כדמפורש במשנה ד' פ"ד דב"ק וע"ש. ומ"ש על ב"ח נכרי שהיה אביהם חייב לו והיתה ריבית אוכלת בהן. וא"ת כיון שריבית אוכלת בהן לא יכריזו דשמא יפסידו בהארכת הזמן יותר ממה שירויחו. וכ"ת כגון שקיבל עליו לדון בדיני ישראל. א"ה ריבית נמי לא לשקול. כבר תירצו בגמ'. שקבל עליו לזו ולא קיבל לזו. ופירש הר"ן בכתובות פי"א. שקבל עליו לזו להמתין ימי ההכרזה ובלא ריבית. ולא קבל עליו שאם לא ירצו להגבותו שלא יעלה חובו ריבית. ומ"ש הר"ב ועל כתובת אשה משום דאיכא רווחא ליתומים. דכל זמן שלא גבתה כתובתה. יש לה מזונות. וא"ת בסוף פרק ד' דכתובות פסק הר"ב דלא הפסידה מזונות אא"כ נישאת או תבעה כתובתה בב"ד. ואין היורשים יכולים לפרע ושתפסיד המזונות. וא"כ ה"נ דוקא כשתבעה. ומכיון שתבעה הרי הפסידה ותו לא נזקק לה. תירצו בגמרא כיון דאיזקקינו לה מעיקרא בתחלת תביעת כתובתה להפסידה מזונותיה מזדקקינן לה לבסוף להגבותה כתובתה. וז"ל הר"ן שם כלומר שאם אין אנו נזקקים הרי היא נמנעת מתחלה לבא ונמצאת מפסדתם מזונות. ע"כ. ומ"ש הר"ב אבל במטלטלים השתא דקיי"ל מטלטלי דיתמי משתעבדי לבעל חוב. הרי ב"ח נשבע וכו'. וכ"כ בפירוש הרמב"ם. ותמיהה טובא דמה מקים לשבועה זו. כיון שע"י הודאת האב או מחמת חזקה מגבין מה צריך לשבועה. ובחבורו פי"א מהלכות מלוה. כתב שכל אלו גובין בלא שבועה ולא חילק בין מקרקעי למטלטלין והטור ח"מ ר"ס ק"ח. כתב בהדיא דבין מקרקעות בין ממטלטלים גובה בלא שבועה. ומ"ש הר"ב שאין מכריזין לא על העבדים. ולא על השטרות. ולא על המטלטלין. עבדים שמא ישמעו ויברחו. מטלטלין ושטרות שמא יגנבו פירש"י כשנאספין לראותם כדי ללוקחם. פרק י"א דכתובות דף ק':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:3)
-
-
-**שלשים יום**. כתב הר"ב ואי בעו מכריזין ששים יום כו'. ואע"ג דכי חשבת כו'. לא משכחת לה אלא תמני סרי. צא וחשוב משני בשבת ח' שבועות הרי לך נ"ו ימים. ויהא בהם ט"ז שני וחמישי הוסיף עוד ארבע ימים שני ושלישי ורביעי וחמישי בשבת. הרי ששים יום משהתחיל ההכרזה ויש בהן י"ח ימי ההכרזה. רש"י.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:4)
-
-
-**ושום ההקדש ששים יום**. רצופים בבקר ובערב. הרמב"ם סוף פ"ג מה"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:5)
-
-
-**ומכריזין בבקר ובערב**. ל' הר"ב בשעת הוצאת הפועלים ובשעת הכנסת הפועלים הכי איתא בגמרא. והרמב"ם בספ"ד מה"ע העתיק. בבקר בשעת הכנסת הפועלים. ובערב בשעת הוצאת הפועלים. ע"כ. וכן דעת התוס' שפירשו בשעת הוצאת פועלים ממלאכתן ונפטרין מבעה"ב. דאז אינן מתבטלין ממלאכתן אומר להו הבעל הבית שילכו ויבקרו השדה הנמכר. ובשעת הכנסת פועלים למלאכתן נזכר עיי ההכרזה ושואלן. ואע"פ שאין זה כסדר המשנה דנקט בבקר ובערב. ואין לפרש בשעת הוצאת הפועלים מביתם ליכנס למלאכתן ובשעת הכנסתם לביתם שיוצאים ממלאכתן. לפי שאין דרך לעשות כן שיתבטלו ממלאכתן. וכן פירש הר"ן בפרק י"א דכתובות.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:6)
-
-
-**רבי אליעזר אומר כשיגרשנה ידיר הנאה רבי יהושע אומר אינו צריך**. כתב הר"ב דפליגי בשאלה. ר"א סבר אין נשאלין כו'. דסבר ר"א הקדש בטעות הוי הקדש והן הן דברי ב"ש דרפ"ה דנזיר. ר"י סבר נשאלין על ההקדש כו'. דהקדש שבטעות לא הוי הקדש. והן הן דברי ב"ה דהתם [וע"ש] הכי תניא בגמ'. ועיין לקמן בסמוך:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:7)
-
-
-**כשיגרשנה ידיר הנאה**. תימה לרבי למה ידיר הנאה וכי מה הוא עושה והלא אינו רוצה שתגבה מן ההקדש. ואדרבה לאשה ה"ל לקונסה שגובה מן ההקדש. וי"ל כיון דחיישינן שמא עשה קנוניא על ההקדש. או על הערב שהכניס בערבות. לדידה לא קנסוה רבנן. ולו ראוי לדור כדי לידע [אם] כוונתו להערים. ולא תועיל לו כוונתו שהדירוהו. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:8
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:8](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:8)
-
-
-**הערב לאשה בכתובתה**. בגמרא הגירסא אף הערב. וה"ג הכ"מ בפ"ז מה"ע. ובזה מיישב שהרמב"ם פסק שם כר"א. אע"ג דשמותי הוא. וקי"ל נמי ר"א ור"י הלכה כר"י. כ"ש הכא דבפלוגתא דב"ש וב"ה פליגי ור"א כב"ש ור"י כב"ה. ותירץ מדאמר רשב"ג אף הערב כו' משמע בהדיא דפשיטא ליה דבהקדש חיישינן לקנוניא. וקי"ל כ"מ ששנה רשב"ג במשנתינו הלכה כמותו. וטעמיה משום דבבריא עושה קנוניא [כלומר ואפילו סבר הקדש טעות אינו הקדש. בסברא זו שנאמר דלא עביד קנוניא כיון דמצי מתשיל לא ס"ל] ובהא נמי פליגי ר"א ור"י דתלת אוקמתות בגמ'. חדא בש"מ מודה ובבריא פליגי. וחדא בבריא כ"ע ל"פ דעושה קנוניא [*דאע"ג דבסוגיא איתא דאין עושין כו'. על כרחינו הוא ט"ס דאי אמרת דאין עושה קנוניא תו ליכא למיחש וההדרה ל"ל] ובנדר שהודר ברבים א"נ ע"ד רבים פליגי אי יש התרה. ודחינן לה דאיבעי ליה למימר אינו מועיל מאי אינו צריך. אלא הכא בשאלה דהקדש קמיפלגי כו' והאי אלא. לא דחי אלא אוקמתא שניה. משום קושיא דאינו מועיל מיבעי ליה. אבל אוקימתא קמייתא דבבריא פליגי קושטא הוא. ואתא ר"א כרשב"ג דהלכה כמותו. והיינו דרב הונא דאמר ש"מ שהקדיש כל נכסיו ואמר מנה לפלוני בידי נאמן חזקה אין אדם עושה קנוניא. על ההקדש. משמע הא בבריא עושה קנוניא. וליכא אמורא דפליג עליה. ש"מ דהלכתא היא דבבריא עושה קנוניא וטעמיה דרב הונא נמי משום דסמך ארשב"ג דאמר אף כו'. אלו דברי הכ"מ. אבל הר"ב מפרש בהדיא דבבריא כ"ע לא פליגי. וכי פליגי בשאלה כו'. הלכך ודאי דל"ג אף בדברי רשב"ג. וכגי' הספרים. ומש"ה נמי פסק כר' יהושע דאתא כב"ה. וגם הרמב"ם בפירושו כתב כדברי הר"ב דבבריא כ"ע לא פליגי וכי פליגי בשאלה כו'. והלכה כר"י [*אמנם הרא"ש בפ' אלמנה ניזונית ל"ג אף וכן הרי"ף. ואפ"ה פסק הרא"ש כר"א ותלה טעמא כמו בערב. א"כ סברתו דכרשב"ג ודאי הלכה כשנשנה במשנה ומשום הכי הלכה אף כר"א] אבל בנא"י שבידי מפי' הרמב"ם כתוב בה בזה הלשון. ואע"פ שדעת ר' יהושע אמת הלכה כר"א. ע"כ. נמצינו למדין דלא מטעמא דכ"מ פסק כר"א. דא"כ אין דעת ר"י אמת. ועוד שהרי מפרש דבבריא כ"ע ס"ל דעושה קנוניא ובשאלה הוא דפליגי. ומש"ה נמי נראה דל"ג אף. והשתא אתא רשב"ג כר"י ודברי שניהם אמת. ומ"מ פסק כר"א. אלא נ"ל דטעמיה משום חומרא דהקדש. ולא מדנפשיה סברא זו. אלא מדרב הונא דאמר ש"מ שהקדיש כו' אין עושה קנוניא משמע הא בבריא עושה קנוניא. ש"מ דרב הונא הוא דמחמיר בשל הקדש. ואין אמורא שיחלוק עליו. ויש פנים לזה. דהא לתרתי אוקימתות דיוקא דאיכא למידק מדברי רב הונא. דהא בבריא עושה קנוניא קשיא אי כתנאי היא. וכר"א אתא דלאוקימתא קמייתא בבריא פליגי. ור"א הוא דסבר עושה קנוניא. ולאוקימתא בתרייתא דבשאלה פליגי אתא נמי כר"א דלר"י כיון דמצי מתשיל לא חיישינן לקנוניא. ואע"פ שהתוס' מתרצים דמלתיה דרב הונא במנה לפלוני שאינו אלא שבועה שהוא דבורא בעלמא קיל ליה טפי משאלה ומש"ה חיישינן. אבל מעשה קשה דגירושין לא עביד כיון דאפשר בשאלה ומש"ה לא חייש ר"י. והכ"מ כתב. זה בשם הר"ן דפ' אלמנה ניזונית. הרמב"ם לא ס"ל לחלק בכך מדגמ' פריך אמלתיה דרב הונא שאמר ש"מ שהקדיש כו' לימא כתנאי אמרה למלתיה. לא חש לחלק בכך. וכמ"ש ג"כ הכ"מ. [*אמנם התוס' לעיל [דף כ"ג בד"ה אלא הא] כתבו בסופו דמדאמר רב הונא ש"מ כו' דאין אדם עושה קנוניא. מקשה שפיר במתני' ובמכ"ש דאפי' קעניא בשבועה אמר רב הונא דאין עושה להקדש כ"ש קנוניא דמתני' לגרש אשתו. ומ"מ] הנני יוסיף עוד בטעם הדבר לפי שאע"פ שהשבועה אינה אלא דבור. מ"מ ניחא ליה לאיניש שלא יבא הוא או אחר על ידו לכלל שבועה ולפיכך ה"ל לשאול. אלא ודאי דרב הונא אע"ג דמצי מתשיל. קאמר [גבי בריא] דחיישינן. הלכך אע"ג דגמ' מתרץ בתלתא אוקמתות מלתיה דרב הונא דלא אמר כתנאי היינו מאי דאמר בפירוש שהוא בש"מ שהקדיש. אבל מאי דאיכא למידק ממלתיה. דהיינו הא בריא שאמר כו' עושה קנוניא והכי אמרי' בהדיא בשבועות פ"ו דף מ"ב דבבריא לא ס"ל רב הונא וכמ"ש במתני' דלקמן. הך מלתא לא מיתרצה. וליכא למימר דרב הונא יחלוק על ר"י וב"ה. אלא משום חומרא הוא שהחמיר כדפרישית. והיינו לשניה דהרמב"ם בפירושו כפי נא"י דדברי ר"י אמת. ואפ"ה הלכה כר"א. [*ועוד שמעתי שיש לפסוק כר"א דאמרינן בסוף פרקין עובדא הוה במוכר נכסיו ונסתפק רב יוסף בריה דרבא ואמר הקדש תנן ערב תנן לוקח מאי והשיב רב משרשיא הקדש משום ריוח הקדש כו' משמע דהלכה ידירנה]:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:1:9
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:9](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:1:9)
-
-
-**קנוניא**. פירשתי המלה בשם התשבי במ"ו פ"ק דב"מ. והא דהקדים הר"ב לפרשו בין פירוש דברי ר"א לדברי ר"י. לפי שדבור ידירנה וקנוניא מפירש"י העתיקם. אבל רש"י לא פירש עוד דבר בכל המשנה. לפי שבגמ' מתפרשת והואיל והדברים מראין כן שיד הר"ב עשתה זאת ומאתו היתה ההעתקה בדבור קנוניא לכתבו שלא במקומו לפיכך לא שלחתי בו יד להעמידו במקומו הראוי לו [ואפשר דגרסת הר"ב בדברי ר"א ידיר הנאה שמא יעשה קנוניא] [*ועיין בפ' דלעיל מ"ד]:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:1)
-
-
-**אלא הפודה פודה**. לשון הר"ב בעלה פודה אותן מן ההקדש בזול בדבר מועט. וז"ל רש"י בזול בדינר או בדבר מועט ע"כ. [נראה דס"ל דדינר דתנן לאו דוקא. ואין נראה כן ממה שמפרש הר"ב בפ"ח מ"ו] וטעמא דבדבר מועט סגי משום דאין אונאה להקדשות כדפי' הר"ב במ"ה פ"ה דתמורה. וכתבו התוס' דלפירושו משמע. דהיינו האי [דמפרש] אח"כ הקדיש תשעים והיה חובו מנה מוסיף עוד דינר ואין הל' משמע כן לפיכך נראה לפרש דהכא מיירי שאין בחוב כנגד הנכסים. אלא מיירי כגון הקדיש מאה והיה בחובו [פחות] מנה. וה"פ הפודה כל הרוצה לפדות יפדה מן ההקדש. ויתן כנגד המותר שהנכסים יתירים על החוב ויצאו כל הנכסים לחוטן ע"י כך. שהרי כנגד החוב לא חל ההקדש. ויהיה נראה שפדה הכל. ולא יאמרו שיצא הקדש בלא פדיון והפודה יתן לאשה כתובתה או לבעל חוב [חובו] ע"כ. ומ"ש הר"ב דודאי לא חייל עלייהו הקדש. כיון דאינו אלא קדושת דמים. כמ"ש במ"ד פי"א דנדרים.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:2)
-
-
-**ליתן לאשה כתובתה ולב"ח את חובו**. אחר שישבעו כדין הבא ליפרע מנכסים משועבדים הרמב"ם בפ"ו מה"ע. וכ"כ הר"ב במ"ד פ"ו דשבועות. והוא גמ' ערוך שם בשבועות [דף מ"ב] דחיישינן לקנוניא אף בהקדש. ודרב הונא לא אמר אלא בש"מ ולא בבריא. ועמ"ש בזה במשנה דלעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:3)
-
-
-**מוסיף עוד דינר וכו'**. פירש"י ב"ח יוסיף להלוותו דינר ופודה הנכסים האלו. וכתבו התוס' משמע לפירושו שהב"ח עצמו פודה. ואין ל' המשנה משמע כן דקתני ע"מ ליתן כו'. לכן נראה לפרש שהלוה יוסיף ללות עוד דינר ופודה הנכסים האלו כדי ליתן כו'. ולי נראה דגס רש"י ה"ק שהלוה פודה כו'. וכ"כ ג"כ ברישא פודה הבעל כו' והא דכתב ב"ח יוסיף משום דלא שכיח שילוהו איש אחר שהרי כל נכסיו הקדיש. ואין לו עוד. ולפיכך מפ' דמוסיף בב"ח אע"ג דפודה היינו הלוה. ובלא"ה הדין עם רש"י דמפ' מוסיף המלוה דהכי איתא בפ"ב דפסחים דף ל"א ואתי מלוה ופריק וטעמא דגמ' נ"ל כדפרישית:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:4)
-
-
-**דינר**. עיין בפי' הר"ב מ"ו פ"ח. וכבר כתבתי לעיל בזה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:2:5)
-
-
-**ופודה כו'**. כתב הר"ב אם הנכסים שהקדיש אין שוין חצי החוב. לא גבי כו'. דאין אדם עשוי לקנות קרקע ביותר מפי שנים כו' אבל פי שנים קונה ויש להסתייע מכאן לסברא שכתבתי במשנה ה' פרק י"א דכתובות דדוקא ביתר מפלגא יש אונאה. וגם הראב"ד בפרק ז' מה"ע מדין אין אונאה לקרקעות פירש בטעם דבר זה אע"פ שיש לו שיטה אחרת. ומיהו בגמרא ליתא אלא עד פלגא:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:3:1)
-
-
-**אבל לא לאשתו ובניו**. אע"פ שהוא חייב במזונותיהן ובכסותן. הרמב"ם פ"ג מה"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:3:2)
-
-
-**חרש נותנין לו כו'**. לשון הרמב"ם [שם] כיצד אם היה חרש כו'. [*ונ"ל דהא דתנן נותנין לו שני מעצדין כו'. לאו דוקא אלו בלחוד. אלא לסימנא בעלמא. וכן לכל הכלים שצריך לאומנתו זאת. אך ראיתי בארץ רוסיא. שא"צ לכלים אחרים כמו שרגילין בשאר ארצות].
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:3:3)
-
-
-**ר"א אומר אם היה אכר כו'**. כתב הר"ב. ואין הלכה כר"א. וכ"כ הרמב"ם. ואע"ג דסתם לן תנא כוותיה בפ"ד משנה ג' הוה סתם ואח"כ מחלוקת דאין הלכה כסתם הלכך פסק כרבים דהכא. הכ"מ פ"ג מה"ע:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:4:1)
-
-
-**וכל שיש לו מן המועט**. כתב הר"ב ולא זבנינן ליה אחריתא דכי היכי דעד השתא סגי ליה כו' ולא דמי למזון וכסות דמשיירינן לו מעות לקנותן משום דלא סגי ליה בלאו הכי:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:4:2)
-
-
-**המקדיש נכסיו**. תפילין בכלל נכסיו מעלין לו את תפיליו ופודה אותן. רש"י. ובפרק ט' דבב"ק דף ק"ב. כתב מעלין שמין. ולוה המעות ויתן בשבילם להקדש. ע"כ. והרמב"ם בנא"י שבפירושו כתב וז"ל. מה שאנו מעלין לו תפיליו ר"ל שאפילו תפיליו אין מניחין לו אלא הכל הקדש מה שאין כן בערכין שנותנין לו תפיליו. ע"כ. ויראה לי דלשון מעלין לדבריו לשון סילוק כמו בגמ' ההוא גברא דזבנינהו לנכסיה אתא לקמיה דרב יימר. א"ל סליקו ליה תפיליו פירש"י חלצו תפיליו מראשו עד שיפדם בדמים ע"כ. ובפ"ט דבבא קמא [שם] מתקיף לה ר' זירא. וכי דעתו של אדם על תפיליו. ומשני אביי המקדיש נכסיו סבר מצוה קא עבידנא. והיינו נמי טעמא דבערכין נותנין לו תפיליו לפי שלא קיבל עליו אלא שיתן הערך ולא היה דעתו על תפיליו אם לא יהיה לו. משא"כ במקדיש הנכסים עצמן איכא למימר סבר מצוה קא עבידנא:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:1)
-
-
-**ולא בצבע שצבען כו'**. וה"נ מייתי לה בפ"ט דב"ק [שם] ובפרק ד' דכתובות דף נ"ד. ולשון הרמב"ם בפ"ג מהלכות ערכין ולא בגדים שצבען כו'. ויראה דבגדים צבועים קרויים צבע בלשון המשנה. ואולי ישתנה משקלו. ולא יהיה בשש נקודות. אך לא ידעתיו:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:2)
-
-
-**לשמן**. לשון הר"ב לשם אשתו ובניו. ואע"פ שלא לבשום עדיין. רש"י בכתובות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:3)
-
-
-**אין להקדש אלא מקומו ושעתו**. שהמעריך עצמו ומך הוא ונידון בהשיג יד. ולפי מה שיש לו נותן להקדש והיה לו עבד וכו' א"א רואין כאילו לוקחין לו כסות כו' וכך יתן זה להקדש אלא לפי שעתו שמין אותו וכן פרה וכן מרגלית. [בכפר] אין שמין אותה אלא לפי מקומה וכו' לפי מה ששוין כאן שמין. וזה משהה אותה וימכרנה כמה שירצה. ולפי דמים ששמאוה יתן שהרי בזמן שהעריכו הכהן לא ה"ל יותר כן פירש"י. והרמב"ם בספ"ג מה"ע כתב אלא כיצד עושין מוכרין הכל [למקומו] ובשעתו כמו שהוא. ע"כ. ומ"ש הר"ב וטעמא כתב הרמב"ם. דזימנין דאתי לשהויי וכו'. ומהאי טעמא אין משתכרין כו'. משנה היא בפ"ד דשקלים ואתמר עלה בירושלמי. אין משתכרין בשל הקדש אא"כ רצה יהא הפסד שלו. ושכר להקדש מותר. ומיהו התם מפרש הר"ב טעם אחר. והוא מהבבלי דפרק שני דייני כמ"ש שם בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 6:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/6:5:4)
-
-
-**ושעתו**. הכא מיירי במטלטלין דאין מכריזין עליהן שמא יגנבו [כמ"ש בר"פ ושם כתבתי ג"כ טעמא דעבדים אין מכריזין עליהן] אבל ר"פ דמצריך ההכרזה ששים יום. מיירי בקרקעות. תוס':
-
-
-
-## Chapter 7
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:1)
-
-
-**אין מקדישין**. לשון הר"ב שדה אחוזה. והיא שדה שירש האדם ממורישיו הרמב"ם רפ"ד מהל' ערכין: פחות משתי שנים. על מ"ש הר"ב אם הקדישה בשנה ראשונה שלאחר היובל היה פודה בחמישים שקל מסיים רש"י כדכתיב (ויקרא כ״ז:י״ז) אם משנת היובל יקדיש שדהו וגו'. משנת ולא שנת היובל בכלל אלמא בשנה שלאחר היובל קאי קרא וקאמר יתן חמשים. ע"כ. ועיין לקמן. ומ"ש הר"ב שיש בכל סלע מ"ח פונדיון מפורש במשנה ה' פ"ד דב"מ. ומ"ש הר"ב הפונדיון היא קלבון וכו'. שצריך ליתן לכל שקל ושקל בפני עצמו. ותימה דפונדיון הוא חצי מעה ותנן בספ"ק דשקלים דלמחצית שקל קלבון מעה כסף דר"מ יחכ"א חצי. ומפני כך כתבו התוס' בפ"ח דבכורות [דף נ'] דלאו דוקא נקט הכא לשון קלבון. ואינו אלא להשוות השנים שיהא סלע ופונדיון למ"ט שנים של יובל שחסר מהם פונדיון א'. ושמא כשנותן נ' שקל ביחד. אז אינו נותן פונדיון ולא שייך שם הכרע. דהוי כעין מקח וממכר ולא שייך הכרע אלא כשמחליפים מעות לשולחני ע"כ. ומ"ש הר"ב ועצה טובה קמ"ל לפי שאם הקדיש מקודשת בלא ספק ואפילו יום אחד לפני היובל הרמב"ם [בפירושו] ועיין לקמן.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:2)
-
-
-**ולא גואלין לאחר היובל**. כתב הר"ב לאו אחר היובל סמוך ליובל כו'. וא"ת ומאי דוחקיה. הא כיון דקי"ל דאין מקדישין בשנת היובל עצמו כדלקמן. שפיר תנן דאין גואלין אחר היובל. לפי שא"צ גאולה וה"נ אמרינן בהדיא בגמרא [דף כ"ד]. בשלמא לשמואל דאמר אין מקדישין בשנת היובל עצמו. לא גואלין לאחר היובל כו'. ופירוש דהר"ב אליבא דרב דפליג אדשמואל מסקינן ליה. ויראה לי משום דפחות משנה דייק שפיר טפי כדמסקינן אליבא דרב. והואיל ולשמואל מצינו לפרושי נמי הכי הלכך מפרש לה כך:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:3)
-
-
-**אבל ההקדש מחשב חדשים**. כתב הר"ב כגון דמקדשה בפלגא דמ"ח ליובל גמרא. וכתבו התוס' [דכ"ה] לאו דוקא נקט דמקדשה דלא בהקדש תליא מלתא כי אם בגאולה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:4)
-
-
-**בשעת היובל**. פי' הר"ב בזמן שהיובל נוהג שהמקדיש שדהו בשנת היובל. אינה מקודשת כמ"ש הר"ב בסוף פירקין. וכ"כ הרמב"ם בנא"י שבידי. ונמחק בה גם כן מ"ש בפי' הרמב"ם לעיל ואפי' בשנת היובל עצמה. וכן מתוקן הלשון ג"כ שבסוף הפרק ואינו מתוקן יפה וכ"כ הרשב"ם ברפ"ז דב"ב. דמש"ה גרסינן בשעת היובל דבשנת היובל פליגי אמוראי בגמ'. אבל התוס' שם [דף ק"ב] כתבו דברוב ספרים גרסינן בשנת היובל. וי"ל דבשנת היובל משמע שפיר שנה שאחר היובל ולא שנת חמשים ממש מדלא קתני בשנת היובל עצמה. כדקאמר בפלוגתא דרב ושמואל. ואע"ג דכתיב (ויקרא כ״ז:כ״ד) בשנת היובל ישוב השדה וגו' והתם ע"כ בשנת היובל עצמה. יש לחלק דלשון תורה לחוד. דקרא לאו אורחיה לכתוב עצמה. ע"כ. אבל בפ"ג דקדושין דף ס"א. כתבו התוס' ה"ג בשעת היובל. ול"ג בשנת היובל דא"כ משמע דאיירי בשנה עצמה. וכו' ע"כ. ועיין ר"פ בתרא וטעמא דבשנת היובל עצמה אינה מקודשת כשמואל. דאמר מי כתיב ואם בשנת היובל. משנת היובל כתיב משנה שאחר היובל. ופרכינן מאי ואם אחר היובל. ומשני אחר אחר. פירש"י. כגון שתים ושלש שנים אחר היובל. איכא גירוע. אבל אקדשה בשתא דבתר יובל. ליכא גירוע. ע"כ. דהא אף [אם] יצאה חצי שנה מהשנה שאחר היובל. אין כאן גירוע שאין מחשבין חדשים להקדש. והיינו דהרמב"ם בפ"ד מה"ע כתב המקדיש את שדהו אחר היובל אינה נפדית בגרעון כסף עד שיגמר שנה אחר היובל לפי שאין מחשבין חדשים להקדש. ע"כ. וכתבו התוס' [דף כ"ד ע"ב]. וא"ת נתני נמי אין מקדישין שנה ראשונה של יובל כדי שיהא חס על נכסיו. וי"ל דלפיכך לא תנא נמי אין מקדישין שנה ראשונה של יובל לפי שיכול להמתין עד ג' שנים לפני היובל. ואז לא יהא צריך ליתן כ"א ג' סלעים וג' פונדיונין. לפיכך לא הזהיר התנא אלא בפחות משתי [שנים] דאז הוא צריך ליתן חמשים סלעים שלמים ואם המתין עד היובל לא יחזור עוד לידו. ע"כ. ומ"ש הר"ב אבל בזמן שאין היובל נוהג כו'. כדתנן בר"פ דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:5)
-
-
-**בזרע חומר שעורים**. הכי כתיב קרא. ועיין במשנה ב' פ"ג ושם בפי' הר"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:6)
-
-
-**היו שם נקעים עמוקים עשרה כו'**. כתב הר"ב והוא שיהיו מלאים מים שאין ראוין לזריעה. גמ'. דומיא דסלעים. וטעמא פירש"י בקדושין פ"ג [דף ס"א] משום דזרע כתיב. ומ"ש הר"ב אבל אם אינם מלאים מים כו' אע"ג דאין נמדדין עמה מתחשבין באפי נפשייהו ונפדין לפי חשבון נ' סלעים לבית כור. תימה דלמאי נ"מ מתחשבין באפיה נפשייהו. וכן פירש"י בגמ' מקמי דמוקים לה לנקעים מלאים מים דפרכינן ולקדשו באפי נפשייהו. ופירש"י ולפרקו נמי לפי חשבון חמשים לבית כור. ומה הנאה יש במה שאין נמדדין עמה הא אינהו נמי הכי מפרקי. ע"כ. והשתא כיון דמש"ה מוקמינן לה בנקעים מלאים מים. שמעינן דאילו אינן מלאים מים אה"נ דנמדדין עמה הואיל ומפרקו כמותה. וכ"כ הראב"ד בהדיא בפ"ד מה"ע. וא"כ מאי האי דכתב הר"ב אע"ג דאין נמדדין עמה. איברא שהרמב"ם כתב בפירושו אבל אם היתה ארץ בלא מים. הרי היא מתקדשת בפני עצמה. ואע"פ שאינה נמדדת על כלל הקרקע. הרי היא נמדדת בפני עצמה ופוסק לה דמים בפני עצמה. ע"כ. וכ"כ בחבורו [שם]. אבל ביאר שם ומחשבין לה מה שראוי להם והיינו שישומם כפי שוויין כדאשכחן במקדיש טרשין. מ"ט בית זרע אמר רחמנא. והני לאו בני זריעה נינהו. כדאיתא בגמ' פ"ג דף י"ד. ופי' הכ"מ דלהרמב"ם הכי הוא דפריך דאין נמדדין עמה. משמע ולא קדשי כלל. ופריך דלקדשו באפי נפשייהו וישומו בשוויין. ומשני במלאים מים ומשמע דכשאינם מלאם מים מיקדשו באפי נפשייהו ונישומין בשוויין. ולפיכך נראה בעיני להגיה בדברי הר"ב וכצ"ל ונפדין בשוויין. והשאר לפי חשבון כו'. וכן הלשון בפירש"י שבמשנה. ואע"ג דלרש"י כי מוקמינן לה במלאים מים. משמע דבאינן מלאים נמדדין עמה ומיפרקו כמותה. וכמ"ש בשם הראב"ד. כבר כתבתי בכמה מקומות דזו היא שיטת רש"י. שאינו מפרש במשנה כפי האמת שבגמ'. אבל יצא לי מזה שלשון הר"ב יש להגיה כן. אחרי שנמצא לשון זה בפירש"י. ואע"פ שלשון. הר"ב כלשון רש"י אין דעתו כדמסיק רש"י. דלרש"י נמדדין ומיפרקו כמותה. ולהר"ב אין נמדדין. ונפדין בשוויין וכסברת הרמב"ם. אלא דאף להרמב"ם גופיה קשיא דלסברתו שאומר דאינם מלאים מים נפדין בשוויין א"כ המלאים מים אפילו בשוויין אינן נפדין דלא קדשי כלל וזה דחו הרשב"ם ברפ"ז דב"ב. וכן התוס' שם ובפ"ג דקדושין דף ס"א שכתבו דאין לומר דלא קדשי כלל. דהא לא גרע מבור וגת ושובך דתנן בס"פ המוכר את הבית המקדיש שדה הקדיש כולה. ואפילו בור וגת ושובך וכ"ש סלעים ונקעים. ע"כ. ושם בקדושין פירש"י והסכימו עמו התוס' דהכי פריך נקדשו באפי נפשייהו להיות נמדדים לפי מה שיש בהן. ולא יעלה מדרון שבהן לחשבון כי אם קרקעית הנקעים ע"כ. ולפי זה כי משני במלאים מים. א"כ שאינן מלאים מים אה"נ דנמדדין עמה. ובכה"ג שלא יעלה המדרון לחשבון. והשתא יש לומר דאף הר"ב סובר כן. דז"ש מתחשבין באפי נפשייהו לישנא דגמרא נקדשו באפי נפשייהו. הוא דנקט. וכמו שרש"י בקדושין מפרש דהיינו בלא מדרון. כן גם אנחנו נפרש כך בדברי הר"ב. ואתי שפיר מה שכתב דנפדין לפי חשבון חמשים סלעים. ואין צורך להגיה בדבריו. ולפי שיש לצדד כן. לכך לא שלחתי בו יד להגיה כן בפירושו. אע"פ שדעתי מכרעת לההגהה. לפי שאם זו דעתו כפירש"י דקדושין. לא ה"ל לסתום להעתיק לישנא דגמ' מתחשבין באפי נפשייהו בלחוד. אלא ה"ל לפרש ג"כ דהיינו שיחשבו בלא מדרון כי מי חכם ויבן אלה מדנפשיה. והרי רש"י עצמו. לא פירש כן הכא בפרקין. ואעפ"כ כיון שיש מקום לצדד ולתקן בלא הגהה הנחתי הדבר שקול למעיין. והוא יבחר ולא אני:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:1:7)
-
-
-**אלא נותן את כולו כאחד**. לשון הר"ב דכתיב וחשב וגו' עד שיהא כולו כסף כאחד. פירוש הכסף שהוא רוצה ליתן בפדיון. חייבו הכתוב ליתנו כאחד. אבל אם לא ירצה לפדות כל השדה רשאי. דגואל לחצאין. כדתנן בפ"ט משנה ב':
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:2:1)
-
-
-**מה בין כו' אלא וכו'**. עמ"ש בסוף פ"ק דב"ק.
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:3:1)
-
-
-**גאלה בנו יוצאה לאביו ביובל**. כתב הר"ב ואם מכר את השדה לאיש אחר כו'. ולא לבן. או אינו אלא לאחר ולא לאח כשהוא אומר איש. הרי אח אמור [שיהא כאחר ותצא לכהנים] הא מה אני מקיים אחר. ולא לבן. ומה ראית לרבות את הבן ולהוציא את האח. מרבה אני הבן שכן קם תחת אביו ליעידה [שאם קנה אביו אמה העבריה ורוצה בה ליעדה לו מיעדה וא"צ לקדשה בכסף אחר. אלא באותו כסף שנתן בה אביו כשקנאה. היא מקודשת לו] אדרבה מרבה אני את האח שכן קם תחת (אביו) [צ"ל אחיו] ליבום. כלום יש יבום אלא במקום שאין בן. הא יש בן אין יבום. ברייתא בגמרא.
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:3:2)
-
-
-**גאלה אחר וכו' אינה יוצאה מידו**. וכן העתיק הר"ב והרמב"ם. אבל במשנה בגמ' גרסינן יוצאה. ופירש"י יוצאה ביובל ומתחלקת לכהנים כי היכי דהוה נפיק מידי דההוא קרוב דאתי האי מחמתיה. ע"כ. וכן גי' הראב"ד. וניחא לגירסא זו. הא דקתני גאלה אחר או אחד מן הקרובים. דהוה לא זו אלא אף זו. דאילו לגירסת הרמב"ם והר"ב הוה זו ואצ"ל זו. ויש לומר כיון דאחר כתיב בהדיא בקרא אקדמיה והדר תני אחד מן הקרובים דאתי מדרשא דאיש שיהא כאחר. ומ"מ פשטיה דקרא ניחא טפי לגי' רש"י וראב"ד. דהכי כתיב ואם לא יגאל את השדה. ואם מכר את השדה לאיש אחר. לא יגאל עוד. דמשמע שאם לא גאלה והגזבר מכרה לאיש אחר שלא יגאל עוד. והא ודאי דלא אתא קרא למיסר עליו שאינו רשאי לקנותה מיד זה שגאלה. דלמה יגרע הוא. אלא ה"ק שלא יהא לו דין גאולה כאילו גאלה מיד הגזבר שאז לא היתה יוצאה מידו. אבל עכשיו שכבר היתה מכורה ביד אחר כשחזר הוא וקנאה מאותו אחר אין לו דין הגאולה אלא ייצאה מידו ביובל. ובת"כ מצאתי כיוצא בזה ומייתי לה בגמ' דף כ"ו. לא יגאל עוד יכול לא יקחנה מיד הגזבר ותהיה לפניו כשדה מקנה. ת"ל לא יגאל עוד לכמות שהיא אינה נגאלת [אבל] לוקחה הוא מיד הגזבר ותהי לפניו כשדה מקנה ע"כ. אבל מדלא נסיב לתלמודיה. אלא לקיחה שמיד הגזבר. י"ל דהיינו טעמא. משום דמאחר יש לו דין גאולה כמות שהיא. וכגי' הרמב"ם והר"ב. מ"מ דעתי מכרעת דנסיב רישיה דקרא דכתיב ואם לא יגאל. וה"ה לסיפא ואם מכר דמנלן לחלק במקרא אחד. כ"ש לומר דארישא קאי ולא אדסמיך ליה ותצטרך לפרש כאילו כתוב אם לא יגאל את השדה לא יגאל עוד. ואם מכר את השדה והיה השדה בצאתו ביובל. וכבר ס"ד בגמרא דהכי מפרש ליה ר"א דמתני' [דלקמן] ואמר אביי סכינא חריפא מפסקא קרא כלומר בתמיה. ושוב ראיתי בתוס' דגרסי גם כן יוצאה וכתבו דלהכי נקט מיד גזבר. דאין סברא דמיירי קרא. אלא בגאולה מיד הגזבר. שהרי אם גאלה אחר לא ימכרנה לבעלים אם ירצה. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:3:3)
-
-
-**לא יאמר הואיל והיא יוצאה כו' ודין הוא בשל אחרים אני זוכה [אלמלא גאלה ישראל היתה יוצאה מידו ואני זוכה בה עם שאר אחי] בשל עצמי לכ"ש**. ת"ל אחוזתו [לכהן תהיה אחוזתו] אחוזה שלו [שירש מאביו תהא שלו] ואין זו שלו. הא כיצד יוצאה מתחת ידו ומתחלקת לאחיו הכהנים ברייתא בגמ'. ועיין במשנה ו' פרק דלקמן:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:1)
-
-
-**הגיע היובל ולא נגאלה**. הכהנים נכנסים לתוכה. דהכי כתיב ואם לא יגאל את השדה ואם מכר את השדה וגו'. והיה בצאתו ביובל וגו'. לכהן תהיה אחוזתו וה"ק שאם לא יגאל פי הבעלים. או אם מכר וגו'. בשני דרכים אלו. לא יגאל עוד אלא והיה בצאתו ביובל וגו' לכהן. תוס':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:2)
-
-
-**ונותנים את דמיה**. פירש הר"ב דיליף ממקדיש ביתו. דבית לא נפקא לכהנים אלא נפדה בדמים. ואם לא פדה יקום הבית להקדש. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:3)
-
-
-**דמיה לשון הר"ב חמשים שקלים**. וכן פירש"י. חמשים שקלים. ולכן מ"ש בכ"מ [פ"ד עה"ע] שמצא כתוב דמיה הכתוב בתורה שלשה שקלים. ע"כ. אומר אני שהוא טעות מן המעתיק שטעה בנ' וסובר היה שהוא ג'. וכתב שלשה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:4)
-
-
-**רבי שמעון אומר נכנסים אבל לא נותנין**. פי' הר"ב דגמר מכבשי עצרת. מה התם בחנם ר"ל שאין נותנין הכהנים להקדש דמים. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:4:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:4:5)
-
-
-**[*שדה רטושין**. פירש הר"ב שדה עזובה. כמו אם על בנים רוטשה [הושע י' י"ד] הכי מפרשינן בסוגיא דב"מ פרק המפקיד (בבא מציעא דף ל"ט) אדתנן התם לענין יורש אם מורידין אותו לנכסי נטושין או לנכסי רטושין ומפרשינן נטושין בע"כ. שנשבה. או שברח מפני סכנה. וכדכתיב (שמות כ״ג:י״א) והשביעית תשמטנה ונטשתה. אפקעתא דמלכא. רטושים מדעתן דכתיב אם על בנים רוטשה. ופירש"י היינו מדעתיה ולא שבויה. דכתיב רישיה דקרא [הושע י ] (י"ד) וקאם שאון בעמיך היו יראים שלא יבואו אויבים עליהם וכל מבצריך. ושד כשוד שלמן בית ארבאל ביום מלחמה כשודדים הבאים למלחמה ע"י מארב על עם היושב בשלום. שלא נזהרו בהם לברוח מפניהם ושודדים את הכל וכו'. ומדקאמר יושד כשוד וגו' מכלל דההוא יומא לאו בית ארבאל ביום מלחמה הוא. אלא מורך בא בלבם והמה עוזבים אם על בנים. והולכים להם מדאגת האויבים שמא יבאו עליהם ע"כ. וטעמא ברטושין דהיינו העוזבים מדעתן שאין מורידין. פירש"י דכיון דה"ל לצוות הורידו יורשי לנכסי ולא צוה ש"מ לא ניחא ליה ע"כ. והאי טעמא לא שייך הכא. דאין לו למקדיש ולא ליורשיו שום זכות. אלא נ"ל דנעזבת הכא ביד הקדש ואע"ג דבע"כ נשארת ביד הקדש לא מצי קרי להו נטושין כיון דמתחלה אקדישה מדעתה וטעמא שנקראת בשם זה. כדי שתהא ידועה לכל ולכשיבא אחד ויגאלנה ויגיע אח"כ יובל. תהא לכהנים]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:1)
-
-
-**הלוקח שדה מאביו כו' הרי היא כשדה אחוזה**. כתב הר"ב ואם לא גאלה הוא וגאלה אחר יוצאה לכהנים ביובל וכן לשון רש"י ולאו דוקא גאלה אחר ושאם לא גאלה אחר לא. דא"כ [אתיא] כר"א. ואין הלכה כמותו. אלא ה"ק. ואם לא גאלה הוא וא"נ גאלה אחר:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:2)
-
-
-**יצתה זו שהיא ראויה כו'**. דאי לא רבי לן קרא אלא מת אביו ואח"כ הקדישה. לכתוב קרא אשר לא שדה אחוזתו א"נ אשר לא שדה אחוזה. ומתרביא הא דר"מ דדרשינן יצאה זו שהיא כבר אחוזה. מאי משדה אחוזתו שדה שאינה ראויה כו' גמ'. [*ולכאורה מ"ם יתירא דריש. אבל לפי לשון רש"י אין הגי' כן. אלא לכתוב קרא אשר לא אחוזתו. והשתא כל התיבה דמשדה מיותרת].
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:3)
-
-
-**שדה מקנה**. שדה שלקחה או זכה בה היא הנקראת שדה מקנה הרמב"ם רפ"ד מה"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:4)
-
-
-**אינה יוצאה לכהנים ביובל**. פירש הר"ב שהקדישה וגאלה אחר. וכן לשון רש"י. וז"ל התוס' לפום ריהטא משמע. אם גאלה אחר [מיד הגזבר לפני היובל. ורש"י פירש בפי' חומש שלו דאפילו לא גאלה אחר. אלא שעדיין היא ביד הגזבר תנא בחנם ביובל לבעלים הראשונים אשר לו אחוזת הארץ ע"כ. וראיתי אני נוסחא דוקנית מפרש"י שבחומש שכתוב בה וימכרנה גזבר לאחר. או אם יגאל הוא בשנת היובל ישוב השדה וכו':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:5)
-
-
-**שאין אדם מקדיש דבר שאינו שלו**. אע"ג דקרא כתיב (וייקרא כ"ז) בשנת היובל ישוב השדה לאשר קנהו מאתו לאשר לו אחוזת הארץ. אצטריך לטעמא משום דבקרא לא מיירי אלא במקדיש ופודהו דהכי כתיב (שם) וחשב הכהן וגו'. ונתן את הערכך ביום ההוא קדש לה' בשנת היובל ישוב השדה וגו'. ואנן איירינן בגאלה אחר. וא"נ לא נגאלה כלל [*ועיין לעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 7:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/7:5:6)
-
-
-**כהנים ולוים מקדישים לעולם**. כתב הר"ב אבל ישראל כו' כדלעיל במשנה א']:
-
-
-
-## Chapter 8
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:1)
-
-
-**בזמן שאינה יובל**. ובמשנה שבגמ'. שאין היובל. ובל' הר"ב נמצאו גם שניהם. והרמב"ם כתב עוד נוסחא דגרס בהדיא בשעה שאין היובל נוהג וכתב הר"ב כגון לאחר שגלו שבט ראובן וגד כו' וכתבו התוס' דניחא השתא דמיירי בזמן הבית דאיכא רווחא להקדש דאי שלא בזמן הבית מחללו אם [ירצה] אפילו לכתחילה על שוה פרוטה לפי שאין בו ריות להקדש דלאיבוד אזיל כדאיתא לקמן בס"פ ההוא דאחרים לנכסיה אתא לקמיה דרב יהודה א"ל שקול ד' זוזי אחולי עלייהו ושדינהו בנהרא ולשתרי לך. ע"כ. ולקמן במשנה ו' פי' הר"ב דד' זוזי דוקא. ולא ש"פ והכי איתא בגמ'. ולפיכך מ"ש התוס' שוה פרוטה לאו דוקא. ועיין בתוס' דיומא פ"ה דף נ"ה ע"ב. וז"ל הרמב"ם בסוף ה' ערכין מותר לפדות ההקדשות בזמן הזה לכתחלה ואפילו בפרוטה וכו'. וחכמים דנו שיפדה בד' זוזים או קרוב לזה כדי לפרסם הדבר. [*וכך הם דברי הר"ב במשנה ו']:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:2)
-
-
-**שהבעלים נותנים חומש**. כתב הר"ב ומפני ג' דברים אומרים לבעלים פתח אתה ראשון וכו'. ובמתני' חדא ועוד קאמר. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:3)
-
-
-**חומש**. פי' הר"ב רביע יותר וכן כל חומש כו'. ויסף חמישיתו עליו שיהא הוא וחומשו חמשה דברי ר' יאשיה גמרא פ"ד דב"מ דף נ"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:4)
-
-
-**לא אמר זה אלא בכביצה**. פירש הר"ב ופלוגתא דת"ק ור"י דרבנן סברי אין פודין הקדש בפחות מד' פרוטות כו'. דליכא למימר דסברי אין פודין בשוה כסף. דהא קי"ל דשוה כסף ככסף [דאמרינן בב"ק ישיב לרבות שוה כסף. ואפילו סובין] גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:1:5)
-
-
-**נמצא מפסיד איסר כו'**. סתמא כרבנן. גמרא.
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:2:1)
-
-
-**ממשכנין מנכסיו כו'**. אע"פ שלא היה כאן אלא דבור. וכבר כתבתי הטעם במשנה ו' פ"ק דקדושין:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:2:2)
-
-
-**עד עשר**. כתב הר"ב וה"מ כו'. ואמר השני בכ' ואמר הג' בכ"ד כו'. והכי אסברה לה הרמב"ם בפ"ח מה"ע. וטעמא נראה דאשמועינן אע"ג דהשני נותן פחות ממה שמפסיד ההקדש בחזרתו והשלישי נותן יותר:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:2:3)
-
-
-**הבעלים קודמים מפני שהם מוסיפין חומש**. ועיין בספ"ק דבכורות:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:3:1)
-
-
-**הבעלים נותנים כו'**. ובמעשר שני לא עבדינן הכי כדתנן שם בפ"ד משנה ג'. ושם מפורש טעמא דבגמ' דידן ודבירושלמי:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:3:2)
-
-
-**בחמשה ועשרים**. וכך העתיק הר"ב תרי זימני וקשיא מה נשתנה מספר זה מכל המספרים שהמספר הרב מוקדם. וכן נמצא בכתוב ארבעים ושתים עיר ארבעים ושמנה עיר בפ' מסעי אע"פ שמספרים אחרים שבכתוב האחדים מוקדמים ובס"א בעשרים וחמשה וכן העתיק רש"י וגם הרמב"ם בפ' א' מה"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:3:3)
-
-
-**הבעלים קודמין**. פירש הר"ב על כרחייהו ואם רצו אמעיקרא קאי. גמ'.
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:1)
-
-
-**מחרים אדם כו'**. כתב הר"ב ונותנן לכהן כחכמים דמתני' ו'. וע"ש. א"נ דהכא הך קרא מכל אשר לו דילפינן מיניה כדלקמן בחרמי הכהנים הוא דכתיב כמ"ש שם בשם התוס':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:2)
-
-
-**אינם מוחרמין**. לשון הר"ב דאמר קרא מכל אשר לו מאדם ומשדה אחוזתו כו'. ואע"ג דבקרא כתיב נמי בהמה השמיטו הר"ב. משום דלא צריכי. אלא למעוטי הני דבמתני' דלקמן. אבל הני תלתא צריכי. דאי כתב רחמנא מכל אשר לו ה"א כל דאית ליה לא לחרים אבל מין אחד לחרמיה כוליה. כתב רחמנא מאדם ולא כל אדם. ואי כתב רחמנא מאדם דלא סגי ליה בלא עבודה. אבל שדה סגיא ליה בדיסתורין [שיהא אריס לאחרים ויקבל שדות למחצה ושליש ולרביע] ואי אשמועינן הני תרתי משום דהכא חיותא והכא חיותא. אבל מטלטלין לחרמינהו כולהו. צריכי. גמ'. ובברייתא יכול אם החרים יהו מוחרמים. ת"ל אך. פירש"י אכים ורקים מיעוטי. ומ"ש הר"ב ואין הלכה כראב"ע אלא לכתחילה לא יחרים. נראה להגיה ולמחוק בן עזריה. דהא ר"א מרא דשמעתא הוא. ואע"ג דלקמן אפרש דאיכא בינייהו דר"א וראב"ע לאו בענין חרמים הוא. ועוד דהר"ב לא הזכיר זה. א"נ יש להגיה ואין הלכה כן בדיעבד. אלא לכתחלה כו'. וא"ת ומי חולק עליו. דאין הלכה כן. כבר כ' הכ"מ בפ"ו מהל' ערכין מדקאמר דברי ר"א אע"ג דראב"ע משמע דסבר כוותיה. [מ"מ] משמע דרבנן פליגי עליה. וכן מפורש בתוספתא. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:3)
-
-
-**אמר ראב"ע מה אם לגבוה כו'**. בגמ' מפרש דאיכא בינייהו דר' אילא דאמר רבי אילא באושא התקיע המבזבז [לעניים] אל יבזבז יותר מחומש. פירש"י דגמרינן מיעקב. דכתיב ביה תרין עשורין ראב"ע אית ליה דר' אילא. דהא אתא לאשמועינן שיהא אדם חס על נכסיו. ר"א לית ליה דר' אילא דאי בזבז טובא לא אכפת לן. אלא שישייר לעצמו קצת דומיא דחרם. ע"כ. והרמב"ם בסוף ה"ע פסק כדברי ראב"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:4:4)
-
-
-**מה אם לגבוה**. וא"ת והא האי קרא בחרם הניתן לכהנים כתיב. דהא בסיפיה דקרא כתיב לא ימכר ולא יגאל. ואילו בחרמי בדק הבית יש להם פדיון כהקדש והיכי קאמר במתני' ומה אם לגבוה כו' והא לאו לגבוה הוא כי אם לכהנים. וי"ל דאפילו בחרמים הנתנין לכהנים יש בהם קדושת הגוף כדתניא לקמן בפרקין [ד' כ"ע] חרמים כל זמן שהוא בבית הבעלים הרי הן כהקדש לכל דבריהם. נתנם לכהן הרי הן כחולין. אלמא אית בהו קדושת הגוף. תוספת:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:5:1)
-
-
-**אינן מוחרמים**. שאין אדם מחרים דבר שאינו שלו. דבהמה כתיב. ולא איצטריך אלא לומר מה בהמה יש לו רשות למוכרה [לעולם] אף כל שיש לו רשות למוכרה. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:5:2)
-
-
-**רבי אומר נראין דברי ר"י כו'**. [כתב הר"ב] ה"ק נראין דר"י לר"ש. דהא אחוזת עולם כתיב. גמ'. ומ"ש הר"ב מדנחית ר' לפרושי מלתיה דר"ש כו'. ש"מ דהלכה כר"ש. ואיכא למדחי דר' להכי נחית לפרושי מלתיה דר"ש. דלא תקשה עליה. הא אחוזת עולם כתיב. וכן הרמב"ם בחבורו פ"ו מהלכות ערכין העתיק דברי ר' יהודה והכי קי"ל בעלמא. ר"י ור"ש הלכה כר"י כדאיתא בערובין פ"ד דף מ"ו. ולשון הרמב"ם בפירושו ור' לא ביאר דעתו במאמר הזה ולפיכך אין הלכה כר"י. ע"כ. ובנא"י שבידי נמחק. אין. וכך נראה דמה טעם אין הלכה כר"י. משום דר' לא ביאר דעתו. אלא ודאי הלכה כר"י קאמר וה"ק ורבי שאמר נראין כו'. לא ביאר שדעתו כר"ש. ולפיכך הלכה כר"י כדקי"ל ר"י ור"ש הלכה כר"י:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:6:1)
-
-
-**רבי יהודה בן בתירא אומר סתם חרמים לבדק הבית**. ואל יעלה על דעתך שיש הפרש בין אמרם קדשי בדק הבית. ובין אמרם חרמי בדק הבית. לפי שהשמות משונים והענין א'. ואמרו ל"ש דאפיק להו [בלשון קדש ול"ש דאפיק להו בלשון חרם] הרמב"ם בפי' משנה ג' פ' בתרא דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:6:2)
-
-
-**וחכ"א סתם חרמים לכהנים**. כתב הר"ב והלכה כחכמים. וכ"כ הרמב"ם. ובכ"מ רפ"ז מה"ע הניח בצ"ע דבגמ' משמע דהלכה כר"י בן בתירא:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:6:3)
-
-
-**שנאמר כשדה החרם וגו'**. וריב"ב מאי עביד ליה מבעי ליה לכהן שהקדיש [שדה] חרמו [שלא יאמר הואיל ויוצא לכהנים וכו' כדתנן] (דתנן) במ"ג פ' דלעיל וכמ"ש שם. ואידך מחרם החרם. ואידך חרם החרם לא משמע ליה. ור"י בן בתירא דחל על ק"ק ועל קדשים קלים מנא ליה. ס"ל כר' ישמעאל דמתניתין דלקמן. גמ'. ומ"ש הר"ב והמקדיש לב"ה בזמן הזה פודה אותן כו'. ומשליך המעות בנהר. כדאיתא בגמ' [דף כ"ע] וכתבתי בריש פרקין. ומ"ש ארבעה זוזי. עיין ג"כ שם ועוד בפ"ו משנה ב':
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:7:1)
-
-
-**אם נדר נותן את הדמים**. דהוא עצמו אינו משתנה להקדש אחר ועיין רפ"ו דתמורה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:7:2)
-
-
-**הבכור בין תמים בין בעל מום כו'**. עמ"ש בסוף שקלים:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 8:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/8:7:3)
-
-
-**מקדישו הקדש עילוי**. לשון הר"ב להעלות בדמים שיתן טובת הנאתו כמה אדם רוצה ליתן בו להעלותו עולה. ולא דק. דה"ל לפרש כמה אדם רוצה ליתן בו. כדי לתתו לבן בתו כהן כדפירש לעיל:
-
-
-
-## Chapter 9
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:1:1)
-
-
-**בשעת היובל**. פירש הר"ב. בשעה שהיובל נוהג. אבל בשנת היובל עצמה. אינו רשאי למכור. ק"ו. ומה מכורה כבר. יוצאה. שאינה מכורה אינו דין שלא תימכר. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:1:2)
-
-
-**היתה שנת שדפון וירקון**. בפרק המקבל (בבא מציעא דף ק"ו) מפרש שהשדפון וירקון. הוה נמי כמו כן בכל העולם דאי השדפון בבאגא בהכי לא תנן )א) דעולה לו מן המנין דיקא נמי דקתני דומיא דשביעית שאסור לזרוע בו )ב) (בכל העולם). תוס'. ועמ"ש שם במ"ו:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:1:3)
-
-
-**רבי אלעזר אומר כו'**. הרי זה אוכל ממנה שלש תבואות. מפיק ליה בברייתא בגמ' מדכתיב במספר שני תבואות ימכר לך פעמים שאדם אוכל שלש תבואות בשתי שנים. ופירש"י מספר שני תבואות. משמע כל תבואות שבשתי שנים מדה"ל למכתב מספר שנים. או מספר תבואות. דהוי משמע שתי תבואות. ע"כ. ומ"ש הר"ב ר"א לא פליג אתנא קמא וכ"כ הרמב"ם. ואע"ג דתנן רא"א בלישנא דפלוגתא. כבר נמצאו הרבה כיוצא בזה וכתבתים בפרק בתרא דבכורים:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:2:1)
-
-
-**שנאמר לאיש**. לאיש אשר בתוכה. דה"מ למכתב לאשר מכר לו. [לאיש ל"ל] אלא לאיש כלומר האדון בעל השדה [*שהוא עכשיו בתוכה]. כדאיתא ביומא פ"א משנה ג'. אישי כ"ג ופי' הר"ב אישי אדוני. וכתב הר"ב ומנלן דדרשינן לקולא כו'. גמרינן גאולה גאולה מע"ע כו' והתם מנלן דלהקל דתניא כו'. ואכתי תקשה בע"ע גופא מנלן דדרשינן לקולא. ומסיק רב נחמן דכתיב אם עוד רבות בשנים וגו' מכסף מקנתו. ואם מעט נשאר בשנים וגו'. וחשב לו כפי שניו. לכתוב רבות שנים מאי בשנים. אלא נתרבה כספו בשנים. מכסף מקנתו. נתמעט כספו בשנים כפי שניו. וא"ר יוסף דרשינהו רב נחמן להני קראי כסיני:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:2:2)
-
-
-**לא ימכור ברחוק ויגאול בקרוב**. כתב הר"ב דכתיב ומצא משמע שימצא דבר שלא היה מצוי לו כו'. עמ"ש במשנה ב' פ"ב דמכות. וכתבו התוס' דה"ה איפכא דלא. אלא אורחא דמלתא נקט ע"כ. והיינו דכתב הרמב"ם בפי"א מהל' שמטה. המוכר שדה אחוזה והיו לו שדות אחרות ומכר מאותם השדות כדי לגאול שדהו שמכר. אין שומעין לו. שנאמר ומצא כו':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:2:3)
-
-
-**ובהקדש מותר בכולן**. פירש הר"ב המקדיש שדה כו' יגאל חציה. עיין ברפ"ז:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:3:1)
-
-
-**יגאל בנו**. פשיטא מ"ד [*איש כי ימכור בית מושב והאי לא מכר קמ"ל. והיתה גאולתו מ"מ. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:3:2)
-
-
-**יגאל מיד בנו**. פשיטא מ"ד] לקונה אותו אמר רחמנא והא לא קנה. קמ"ל והיתה גאולתו מ"מ. גמ':
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:3:3)
-
-
-**אינו מונה לו שנה אלא משעה שמכר לו**. פי' הר"ב שאם מכרה ראובן לשמעון בניסן ושמעון ללוי באייר. כיון שהגיע ניסן הוא נחלט לשני דמה מכר ראשון לשני כל זכות שתבא לידו. כר' יוחנן בגמ':
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:1)
-
-
-**היה חלוט לו**. תרגום לצמיתות לחלוטין. והוא דומה לעברי לפי שהוא לשון עברי. ג"כ. ויחלטו הממנו (מלכים א' כ' ל"ג) ענינו [קבלו] הענין ושמו אותו דין פסוק [וחתוך]. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:2)
-
-
-**שנאמר לצמיתות**. גמרא מאי טעמא צמית צמיתות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:3)
-
-
-**התקין הלל הזקן כו'**. דהפקר ב"ד הפקר עיין בגיטין פ"ד דף ל"ו:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:4:4)
-
-
-**חולש**. ל' הר"ב כמו חולש על גוים וכדגרסינן [במ"ב פכ"ג דשבת וע"ש] מטילין חלשים על הקדשים. רש"י:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:5:1)
-
-
-**כל שהוא לפנים מן החומה**. פי' הר"ב כגון בתי בדים כו' עמ"ש ספ"ג דמעשרות:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:5:2)
-
-
-**רבי יהודה אומר אינו כבתי ערי חומה רש"א כותל כו' גמ'**. אמר רבי יוחנן ושניהם מקרא אחד דרשו ותורידם בחבל בעד החלון כי ביתה בקיר החומה ובחומה היא יושבת (יהושע ב׳:ט״ו) [ר"מ סבר כפשטיה דקרא]. פירש"י כפשטיה דקרא דחזינן דביתה בתוך החומה וקאמר בחומה היא יושבת כלומר בעיר חומה היא יושבת ע"כ. ור"י סבר בחומה היא יושבת. ולא בעיר חומה.
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:1)
-
-
-**שגגותיה חומתה**. וכן העתיק הרמב"ם בפי"ב מה' שמטה וגם בתוספתא בתי חצרים אע"פ שיש להם חומה גג וכו'. וצ"ע שכותלי בתים חומתה ה"ל למתני:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:2)
-
-
-**ושאינה מוקפת חומה כו'**. כתב הר"ב דלוא חומה כתיב מלא בוי"ו ואל"ף. וכן פירש"י. וכתבו התוס'. שאינו כן בחומשין מדויקות. כתיב בוי"ו. ולא קרי באל"ף. ע"כ ובחומשין מדויקים שלנו איפכא כתיב באל"ף וקרי לו בוי"ו. וכן נמסר במסורה:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:3)
-
-
-**מימות יהושע בן נון**. בת"כ איש כי ימכור בית מושב עיר חומה יכול הקיפוה חומה מכאן ולהבא ת"ל בית מושב עיר חומה שמוקפת חומה מימות יהושע בן נון:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:4)
-
-
-**שלש חצרות**. או יתר. של ב' ב' בתים. או יתר. הרמב"ם פי"ב מה"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:5)
-
-
-**כגון קצרה וכו'**. תניא *) ר' ישמעאל בר' יוסי למה מנו חכמים את אלו שכשעלו בני הגולה מצאו אלו וקדשום אבל ראשונות בטלו משבטלה קדושת הארץ קסבר קדושה ראשונה קדשה לשעתה ולא קדשה לע"ל. גמ'. וז"ל הרמב"ם בנא"י וזה היה בבית ראשון אבל אח"כ בטלה קדושה ראשונה. ולזה אין סומכין בבית שני אלא כשהיה מוקף כשעלה עזרא וכיוצא בזה כתב בחבורו פי"ב מה"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:6:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:6:6)
-
-
-**וירושלים**. כתב הר"ב קי"ל דאין בית חלוט בירושלים. משום דכתיב (ויקרא כ"ה) לקונה אותו לדורותיו וקסבר לא נתחלקה ירושלים לשבטים. ומאן קא מקני ליה. רש"י. ועמ"ש במ"ד פי"ב דנגעים:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:7:1)
-
-
-**[*בתי החצרים**. פי' הר"ב שאין להם לעיירות חומה. וכ"ה בפירש"י אבל נ"ל שהוא ט"ס. וצ"ל שאין להם חומה כעיירות]:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:7:2)
-
-
-**ויוצאים ביובל**. בהדיא כתיב וביובל יצא. ובגמרא מצריך ליה. דהא לגופיה לא אצטריך דמהיכי תיתי דלא יצאו ביובל. הלא הוקשו לשדה אחוזה. לא נצרכה אלא למקדיש וגאלו אחד מיד הקדש. הגיע יובל ולא נגאל חוזר. לבעלים ביובל:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:7:3)
-
-
-**שתי חצרות של שני שני בתים**. פי' הר"ב אע"פ שהיא מוקפת חומה. דת"ר ממשמע שנאמר בתי החצרים איני יודע שאין להם חומה מת"ל אשר אין להם חומה. אע"פ שיש להם חומה כמו שאין להם חומה וכמה בתים שנים חצרות שנים שתי תצרות של ב' [ב'] בתים. ואימא בית וחצר. א"כ לכתוב רחמנא חצרים. וכ"ת אי כתב רחמנא חצרים. חצר בלא בית משמע. ההוא קרפף אקרי. גמ':
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:1)
-
-
-**אין עושין שדה מגרש כו'.** [*כתב הר"ב. דכתיב ושדה מגרש כו'. נראה מהא דמפרש לדברי ת"ק דאיירי בלוים שסובר דר"א לפרושי אתא ולא לאפלוגי וכן מוכח עוד מדלא כתב הלכתא כמאן. ויש מקום לסברתו מדקתני אר"א ולא רא"א. אבל הרמב"ם בפירושו כתב. שאין הלכה כר"א. וגם בחבורו סוף הלכות שמטה פסק דדין ערי ישראל כדין ערי הלוים לענין הזה. וכן רש"י מפרש. לדברי הת"ק לענין ערי ישראל. וז"ל אין עושין שדה מגרש משום ישוב א"י והיינו חורבן שממעט את הזריעה. ולא מגרש שדה שמחריב את נוי העיר. מגרש אין עושין עיר. שיעשו בו בתים. שאין עיר נאה בלא מגרש. וכ"ש שאין עושין עיר מגרש שאין מחריבין את ישוב העיר. עכ"ל. ולענין דלא תנן רא"א מצינו כן במסכת סוטה סוף פ"ח] ועמ"ש במשנה ז' ח' בפ"ב דב"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:2)
-
-
-**מגרש.** פי' הר"ב מקום פנוי כו'. כדתנן במשנה ג' פ"ה דסוטה. וע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:3)
-
-
-**עושין שדה מגרש.** דכשיש נוי לעיר הרבה קופצים לדור בתוכה ומתישבת:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:4)
-
-
-**הכהנים והלוים מוכרים לעולם.** לשון הר"ב אפילו סמוך ליובל. וכן ל' הרמב"ם בפירושו גם בחבורו סוף הלכות שמטה. וכתב הכ"מ דכלומר אבל לא בשנת היובל עצמה וכדכתב רש"י. דהא איכא ק"ו ומה מכורה כבר יוצאה עכשיו שאינה מכורה אינו דין שלא תמכר. עכ"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:8:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:5)
-
-
-**[*תהיה ללוים.** וכהנים נמי בני לוי הם. וכמ"ש (יחזקאל מ״ד:ט״ו) והכהנים הלוים בני צדוק וגו']:
-
-
-###### Tosafot Yom Tov on Mishnah Arakhin 9:8:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Arakhin/r/9:8:6)
-
-
-סליקא לה מסכת ערכין
-
-
-
----
-
 # Tosafot Yom Tov on Mishnah Temurah
 
 תוספות יום טוב על משנה תמורה
@@ -45547,6 +35105,2328 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 153, License: Public Doma
 
 ---
 
+# Tosafot Yom Tov on Mishnah Oktzin
+
+תוספות יום טוב על משנה עוקצים
+
+Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
+
+Sections: Paragraph
+
+Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 99, License: Public Domain)
+
+
+## Mishnah Oktzin, Introduction
+
+###### Tosafot Yom Tov on Mishnah Oktzin, Mishnah Oktzin, Introduction 1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/s/Mishnah%20Oktzin,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/s/Mishnah%20Oktzin,%20Introduction/r/1)
+
+
+מסכת עוקצים הניחה לאחרונה. מפני שהוציאוהו בדרכי הסברא ואין להם עיקר בכתוב. הרמב"ם. ור"ל שהחלוקות שמחלקין. איזו הוא שומר או יד. ואיזו צריכין הכשר כו' הכל סברא. ואין מקרא מורה אשר יאמר כי הוא זה אשר יכשר בלא מחשבה. ואשר הוא שומר או יד. אבל בעיקר הדינין. הרי יש להן על מה שיסמכו כמו שבא בפירושן של הרמב"ם והר"ב שמן הכתוב נלמדין. ועוד דהגע עצמך. והרי לידים אין עיקר כלל מן התורה. כל' הר"ב במשנה ג' פ"ח דברכות. ועיין מ"ש שם בס"ד. וכן במס' ידים פ"ג משנה ב'. ושוב אין בהם סברא כמו באלו. ומיהו בגמרא פ' כל הבשר (חולין דף ק"ז) רבא אמר כר"א בן ערך. דדריש ליה מקרא וידיו לא שטף וגו' ובתוספתא מסכת טבול יום ועוקצין בחדא מכילתא. וידים מסודרת קודם להן. אבל גם דברי הר"ב בסוף מכילתין שהיא חתימת המשנה:
+
+
+
+## Chapter 1
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:1)
+
+
+**יד**. כתב הר"ב והן עצם שאין בו מוח. רש"י פרק ט' דחולין דף קי"ח. ובהכי לא תקשה אדתנן בפ"ב משנה ו':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:2)
+
+
+**ולא מצטרף**. כתב הר"ב שאין טומאת אוכלין בפחות מכביצה. ומשמע בין לטמא. בין ליטמא. והארכתי בזה ברפ"ב דטהרות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:3)
+
+
+**שומר אף ע"פ שאינו יד**. פי' הר"ב כגון קליפת הפרי. וכ"ש העוקץ הנוגע ודבק בו כדלעיל:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:1:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:4)
+
+
+**ומצטרף**. כתב הר"ב דכתיב על כל זרע זרוע אשר יזרע ומאי אשר יזרע. שאין צורך לאמרו אשר יזרע בתחלת העיון. לפי שכל זרע אין ספק כי הוא יזרע. הרמב"ם. ועיין בפי' הר"ב רפ"ט דחולין. ומ"ש שם. ועיין בספ"ק דטבול יום והקשו התוספות דחולין שם [ד"ה שומר] דלמאן דבעי כביצה לקבל טומאה מנלן צירוף בשומר להכניס דאימא קרא אתא להוציא וי"ל כיון דיד מכניס ומוציא ושומר מכניס ומוציא לענין צירוף שומר נמי ל"ש. ע"כ:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:1)
+
+
+**והנפוס**. ובכלאים פ"ק משנה ג' וה' גרסינן והנפוץ. ואין תימא דסמ"ך וצד"י ממוצא אחד זס"שרץ. ובערוך גרס גם בכלאים (פ"ק משנה ג') בסמ"ך. וכן הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:2)
+
+
+**שרש צנון גדול**. השרש הטמון בקרקע מן הצנון. יש בקצהו גיד דק. והוא אשר נקרא (שרש) צנון גדול. הרמב"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:2:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:3)
+
+
+**המיתנא**. והר"ב העתיק והמינתא. וראיתי בפירוש הרמב"ם שכתב הלוף והמיתנ'. וגם הר"ש לא העתיק אלא המיתנא:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:1)
+
+
+**הפרכיל**. כתב הר"ב לשון פרכילי ענבים. בגמ' רפ"ד דביצה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:2)
+
+
+**וזנב של אשכול שרקנו**. פי' הר"ב ואף הוא שעורו בכ"ש. וכך כתב הר"ש. וכן נראה מפירוש הרמב"ם. ובחבורו פרק ה' מהט"א (הלכה ב') העתיק המשנה כלשונה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:3)
+
+
+**ויד המכבד של תמרה**. לשון הרמב"ם ידועה כי עוקצי התמרים. יש להם קצה עבה. יחבר אותן כדמות קנה הלולבין. והוא נקרא יד מכבד של תמרה. לפי שהיא דמות יד המטאטאים. ועיין עוד במשנה ה':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:3:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:4)
+
+
+**ויד כל הנקצרים שלשה טפחים**. הרמב"ם פ"ה מהט"א (שם):
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:3:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:5)
+
+
+**ומלעין של שבולת**. כתב הר"ב זקן העליון כו' מסיים הערוך כמו והלחיים דמתרגמינן דלועה. ובפ"ח דחולין דף קי"ט. למאי חזי. פרש"י הא נפסק מאליו כשאוחזין בו א"ר אלעי במלאי שבין המלאין. (דגרס באל"ף. וגם בערוך כתב גי' זו) ופרש"י שאוחז בכל המלאים של שבולת. ולא באחד מהן. והערוך פי' מלאי בין המלאים כלומר נימא שבין הנימין שמגינין ושומרין:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:1)
+
+
+**שרשי קולסי כרוב**. הר"ב העתיק קולסי כרוב. וכתב רמב"ם פי' ראשי הכרוב כו' אבל סיומא דהרמב"ם. והם שרשי קולסי כרוב:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:2)
+
+
+**וחלפות תרדים**. פי' הר"ב שרשי התרדים כו' ובמשנה ז' פ"ג דערלה מפרש בע"א:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:4:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:3)
+
+
+**והלפת**. כלומר חלפות הלפת. וכ"כ הרמב"ם בפ"ה מהט"א (הלכה כ"א):
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:4:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:4)
+
+
+**ר"י מטמא בכולן**. כתב הר"ב דכולן חשובים יד לאוכל. ובתוספתא הביאה הר"ש. כל הנעקרים כו' רי"א אם לקטן לתלותן בחופתו או על פתח חנותו. הרי אלו מטמאין. וכן היה רי"א שרשי חלפות התרדין טמאים. מפני שנאכל עמהן. ע"כ. ולפי זה חלפות תרדין מצטרפין. וכסברת ר"י דסוף פרקין גבי עוקץ דלעת. אבל מן המשנה נראה דלא קאמר לענין צרוף. וראיתי בתוספתא פ"ב דטבול יום. דגרס מפני שנמכרין עמהן:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:1)
+
+
+**ר"י מטמא**. לשון הר"ב הואיל וראויות להפכן בעתר עם התבואה כלומר כשהם עם התבואה. ראויות להפכן ונהפכה התבואה על ידיהן. אבל כפי משמעות לשונו. שנקראו ידות הואיל שעם התבואה ראויות הן להפכן. לא יתכן לפרש. דהא דהוי ידות היינו כשמשתמשות לתבואה. לא שהתבואה משמשת להן. ואף לפי מה שפירשתי לשונו. אכתי קשיא דכיון דכבר נידושו. א"כ מאי עם התבואה. דודאי ע"י הדישה נתרוקנה התבואה מהן. ולשון רש"י בפ"ק דסוכה דף י"ד הואיל וראויות להפוך ראשי השבולים בעתר ע"י הידות. ע"כ. ופי' עתר כתב רש"י פורק"א בלע"ז. ואלמלא הידות אין נוחין להפכן בה. דמתוך שהם קצרים יוצאין מבין ב' עוקצים של עתר ונשמטין ממנה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:2)
+
+
+**פסיגה של אשכול**. פי' הר"ב דרך האשכול כו' ואותן אשכולות נקראו פסיגי ענבים. לא ידעתי למאי קאמר שנקראו פסיגי ענבים. או באיזה מקום שנקראו כן. ולפי לשון המשנה פסיגי אשכול נקראים. ובפי' הר"ש פ"ז דפאה משנה ד' ולאותן אשכילות קטנים קרי פסיגים. בירושלמי ובתוספתא. וכתב עוד פסיגים. מל' נתחים. כדכתיב (ויקרא א׳:י״ב) ונתח אותו לנתחיו. ומתרגמינן בירושלמי ופסיג יתיה לפסיגייהו:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:5:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:3)
+
+
+**שריקנה**. ל' הר"ב שנתרוקנה מן הפסיגים שבה. כלומר שהסירו ממנה הפסיגים הקטנים ונשארת רקנית. יש לפרש כדכ' שם עוד הר"ש. דיש באשכול סמוך לעוקצה פסיגים גדולים. ומכל פסיגה ופסיגה יוצאין כמה פסיגים. ע"כ. אבל לא ידעתי מאי דוחקיה דהר"ב למוקי למתני' דוקא באיתן פסיגים גדולים. ועוד דקתני שייר בה גרגיר א'. ולדבריו ה"ל למתני שייר בה פסיג א'. אלא נראה לפרש דמיירי בסתם פסיגים. שיש בהן גרגירי ענבים וכן הוא ל' הר"ש הכא. ובפיאה. ונתרוקנה היינו מן הענבים שבה. והוי דומיא דשרביט שפי' הר"ב שהסיר התמרים:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:5:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:4)
+
+
+**שרביט של תמרה**. יצא מן הקצה הזה העבה. אשר הוא דמות קצה הלולבין (כדפי' במשנה ג') שבטים דקים ארוכים יהיה באורך כל א' מהם שני זרתות. או ג'. והאחד מן השבטים הדקים נקרא שרביט של תמרה. ובו יהיו התמרים צומחים. הרמב"ם לעיל משנה ג':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:5:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:5)
+
+
+**וכן בקטניות**. ופול נמי בכללן. וכן מוכח נמי לשון רש"י דפרק העור והרוטב (חולין דף קי"ט:)
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:5:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:6)
+
+
+**ומטמא בשל קטנית**. לשון הר"ב דשומר הוא וכן לשון הר"ש גם בפי' הרמב"ם כך הוא. ולכאורה מתני' בידות קמיירי כדתני רישא כל ידות כו' וכן מדקתני בכולהו טמא. ולא קתני מצטרף. ובפסיגה פי' הר"ב לענין יד. וכ"כ הר"ש בפ"ז דפאה. ומיהו בגמרא דפרק העור והרוטב (חולין דף קי"ט) מייתי לה להך דראב"ע לענין שומר. ושם כתבו התוס' לפי דרכם דבכל הספרים כתוב שייר גרגיר א' בכל שומר ושומר טמא. אבל גי' רש"י כגי' דידן שייר בה גרגיר א' טמא. מ"מ משמע מסוגיא דהתם דשרביטין שומרים הן. והרמב"ם בפ"ה מהט"א [הלכה ט'] כתב פסיגה כו' ואם נשתייר כו' הרי זה יד כו' וכן שרביט תמרה וכו' וכן שרביט קטנית כו':
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:1)
+
+
+**והכלוסין**. פי' הר"ב מין קטניות. ובפרק בתרא דתרומות משנה ד' מפרש בשם הרמב"ם מין תאנים. וכ"פ הרמב"ם גם בכאן וכן נראה דדבר הלמד מענינו הוא. ועל הר"ש ג"כ תימא דהכא מפרש מין קטנית. והביא לראיה מסוף פרק אלו טרפות (חולין דף ס"ז) יתושין שבכלוסים שפירש"י מין קטנית ובתרומות מפרש מין פירות. והביא ג"כ להא דאלו טרפות. עיין עוד בפ"ג משנה ב' ולשון מהר"ם מין קטניות שקורין צורנ"ש בלע"ז:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:6:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:2)
+
+
+**עוקץ דלעת טפח**. הסמוך לאוכל הרמב"ם פ"ה מהט"א [הלכה כ']:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:6:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:3)
+
+
+**דלעת**. ל' הר"ב דדוקא דלעת יונית. ונמצא בספ"ב דכלאים שעליהן ארוכין. אפשר שגם עוקציהם ארוכים מדלעת אחרת אבל הר"ש כתב וכל אלו עוקצן טפח וכ"כ מהר"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 1:6:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:4)
+
+
+**קונרס**. הר"ב העתיק קונדס בדלי"ת וכן הרמב"ם בחבורו פ"ה מהט"א [שם]. אבל בפירושו העתיק ברי"ש וכן במתני' סוף פ"ה דכלאים. ובחבורו שם גם הר"ב במשנה דכלאים העתיק ברי"ש. והר"ש העתיק בשניהם ברי"ש. והערוך כתבו בערך קונרם ברי"ש. אבל בערך עכביות העתיק בדל"ת. ועיין לשון בראשית רבה שאני מעתיק בפ"ג משנה ב':
+
+
+
+## Chapter 2
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:1)
+
+
+**זיתים שכבשן**. פי' הר"ב ביין. או בחומץ. או בשאר משקין. ונראה בעיני שר"ל בשאר משקין הדומים ליין וחומץ. שהן מעמידין ומקיימין האוכל וכן בכל מקום רגיל הר"ב לפרש כבשים ביין. וחומץ. או ציר. או שמן. או מלח עם מים וכמ"ש בפרק דלקמן משנה ה'. עיין לשון הר"ן שכתבתי במשנה ו' פ"ב דע"ז. ואין כאן מקום להאריך בזה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:2)
+
+
+**אלא למראה**. פי' הר"ב כדי שיהיו נראים יפים וכו' ואפילו לר"י [דבתוספתא שהבאתי] במתני' ד' פרק דלעיל דאם נטלן לתלות בחופתו כו' הרי אלו מטמאין. אע"ג דהתם לאו לטלטלן בההוא יד קא בעי אלא למראה בעלמא מ"מ צריך הוא שם ליד כדי לתלותן בו. הר"ש: *
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:3)
+
+
+**[והנץ**. פי' הר"ב בפי הקשואים כו' וכן לשון הר"ש ועיין בפירוש הר"ב משנה ג']: *
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:1:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:4)
+
+
+**[טהורה**. והר"ב העתיק טהורים. ובדר"י העתיק טמאה. והר"ש העתיק טהור וטמא. והרמב"ם בפירושו בדר"י כתב מטמאין. ולא ראיתי משנתינו כלה מועתק בחבורו פ"ה מהט"א ואיני יודע למה]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:1:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:5)
+
+
+**לפני התגר**. כתב הר"ב דניחא ליה כו' שמתוך כך נראה הקשואים יפים וכאילו מחדש נתלשו כו' וכ"פ הרמב"ם. והר"ש כתב על זה הפי' דתימא וכי אין זה למראה. וברישא לא פליג ר"י ע"כ. ואפשר לי לחלק בין הדבר המחובר בפרי עצמו כמו כשות והנץ לטרפי הזית דמעיקרא אינן מחוברים בפרי עצמו:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:1:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:6)
+
+
+**טמאה**. פי' הר"ב דהוי שומר. ולפי' מצטרף ג"כ. וכן פי' הרמב"ם בהדיא:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:1)
+
+
+**חותל**. ונ"א חותם. ופי' הר"ב גרגיר כו' וקשה מאי לפיכך וכ"כ הר"ש. וכתב מהר"ם דל"נ דה"פ כיון דאמרינן דגרעין של רוטב מצטרפת. משום דחשיבא שהוא מוצצה מחמת רטיבותא. ומיירי בתמרי ארמייתי שאין מבושלים כל צרכן ונשאר קצת מן האוכל על הגרעין. ולהכי כיון דחזיין למוצצן מצטרפין. אבל ביבשה אין נשאר מן האוכל על הגרעין לא מצטרף. א"כ לפי חותם של יבשה דחשיב ונגמר וחזי לאכילה עם התמרה מצטרף. ושל ריטב דלא חשיב. לא מצטרף. ע"כ לשונו. והרמב"ם גרס כגי' הספר חותל ופי' הר"ב בשמו קרום כו' ושל רוטב כו' אין הקרום מצטרף וכו' ועוד בפי' הרמב"ם הקרום הזה ג"כ נפרד מעצם (רוטב התמרה). אמנם הקרום אשר על גרעים התמרים היבשים. הוא דבק בעצם התמרים. *[ומ"ש הר"ב בשם הרמב"ם דגלעינה כו' הוא שומר לפרי. שאם לא הגרעין היה נפסד. זה לשון הרמב"ם שאם יסור הגרעינים (תתרכך התמרה הלחה) ותפסד]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:2)
+
+
+**גלעינה שמקצתה יוצאה כו'**. פי' הר"ב כגון גרעינה של תמרה לחה שנאכלה חציה כו' אבל כשהתמרה קיימת אף מה שיוצא מצטרף כדקתני רישא אף ע"פ שיוצא המצטרפת. כ"כ הראב"ד פ"ה מהט"א (הל' ט"ו). והרמב"ם [בפירושו] כתב דסיפא פירושא דרישא. דכי קתני לעיל אף ע"פ יוצאה מפרש השתא דדוקא שכנגד האוכל הוא שמצטרף:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:2:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:3)
+
+
+**עצם שיש עליו בשר**. ל' הר"ב כזית בשר. כן ל' הר"ש וקשיא לי דלסוגיא דגמרא שכתבתי בפ"ק משנה ה' אפילו בפחות מכפול יש שומר. וכן פסק הרמב"ם בפ"ה מהט"א (הלכה ט"ז) ובתוספתא הביאה הר"ש רי"א קולית שיש עליו כזית בשר. גורר את כלה לטומאה. וחכ"א אע"פ שאין עליה* אלא כפול גורר את כלה לטומאה (ע"כ). והכא לא לגרור את כלה היה. והא דתנן בפ' העור והרוטב משנה ד' עור שיש עליו כזית בשר התם משום טומאת נבלה שאינה מטמאה בפחות מכזית ולא משום צרוף היא כדתנן התם בריש הפרק:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:2:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:4)
+
+
+**רי"א**. והר"ב העתיק ר"ש וכן הוא בפי' הר"ש אבל הרמב"ם העתיק כגי' הס'. וכן בכל הנוסחאות. גם בתוספתא שהעתיק הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:2:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:5)
+
+
+**רואין אותו**. פי' הר"ב אם יש בבשר כו' כחוט של ערב. כ"כ הר"ש מהתוספתא. ושל ערב עב משל שתי כמ"ש במשנה ה' פ"ק דכלים וע"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:2:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:6)
+
+
+**כגון הסיאה וכו'**. כתב הר"ב שגם אלו כך דינם וכו' וכ"כ הר"ש. ולישנא דכגון לא משמע הכי. והרמב"ם מפרש דחכמים תרתי קאמרי. שכנגד האוכל מצטרף. כלומר מה שתחת הבשר. ולא מה שאינו תחת הבשר. והוא הצד שאין בו בשר. ובתוספתא איזהו כנגד האוכל. כלומר עד היכן. וקאמר אם יש שם חלל. עד חלל. ואם אין שם חלל. אין טמא אלא חיסום העליון בלבד. ואהנך קיימי הא דקאמרינן כגון הסיאה כו' שאנו רואים אותו כאילו כבר סר עד שלא ישאר מגוף העצם אלא שיעור דק מדובק בבשר. כדקות שבט האזוב אשר עם דקותו כבר מצאנוהו שומר למה שעליו מן (העליון) [העלין]. אלו דבריו. ומ"מ תני בתוספתא חבילי אזוב והסיאה. והקורנית. כנגד האוכל מצטרף וכו'. ומינה פירשו. הר"ש והר"ב למשנתינו:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:1)
+
+
+**הרמון**. והאבטיח שנימוק מקצתו כו' שלם מכאן ומכאן כו'. לכאורה זו ואצ"ל זו קתני ולשון הרמב"ם בספ"ה מהט"א (הלכה כ"ב) הרמון והאבטיח שנימוק מקצתו. אין הנשאר חבור לאותו שנימוק. ואין הנשאר מן הקליפה מצטרף. שהרי אין שמירתו מועלת כלום. וכן אם היה שלם מכאן ומכאן. ונימוק באמצע. אין הצדדין חבור זה לזה. ואין קליפתו מצטרפת:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:2)
+
+
+**והנץ שלו אינו מצטרף**. דאין שומר ע"ג שומר. כדלקמן. רש"י פרק העור והרוטב (חולין דף קי"ח:)
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:3)
+
+
+**רא"א אף המסרק טהור**. כתב הר"ב ואין הלכה כר"א וכ"כ הרמב"ם ומכלל דפליגי רבנן. וצ"ל דמסרק בכלל הפטמא הוא:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:1)
+
+
+**הפנימית בין שלמה בין קדורה מצטרף**. שהרי היא עצמה אוכל. והחיצונה בין כך ובין כך אינה מצטרפת שאין שומר ע"ג שומר חשוב שומר. רש"י בעור והרוטב דף קי"ט. וכתב הר"ב דאין הלכה כר"י. וכ"כ הרמב"ם בפירושו אבל בחבורו פ"ה מהט"א פסק לדר"י. והכי מסתברא. והא דתני בל' פלוגתא. נמצאים הרבה כן ולא פליגי כמ"ש בפ"ג דבכורים:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:2)
+
+
+**קדורה**. כתב הר"ב כדתנן בעירובין פ"ה משנה ד':
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:1)
+
+
+**שלא מירק**. כתב הר"ב כמו ומירק כו' במס' יומא פ"ג משנה ד':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:2)
+
+
+**ולשלוק**. כתב הר"ב שליקה טפי מבשול. וכן לשון הר"ש. וכלומר שהוא קרוב לצלי ומתקשה הבשר יותר מהבשול. ועיין במשנה דלקמן ועיין ברפ"ו דנדרים:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:5:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:3)
+
+
+**אוכל שהתחיל בו אינו חבור**. פי' הר"ב אוכל שפירק בלבד. וכן פי' הרמב"ם. ולגופיה ודאי דלא איצטריך אלא לדיוקא. הא אוכל שלא התחיל בו חבור. וכ"כ הכ"מ פ"ו מהט"א (הלכה ז'). ומ"מ לישנא דהתחיל בו לא ניחא. דהל"ל אוכל שפירק. והר"ש מפרש אותה חתיכה שהתחיל למרק בה אינה חבור. דסופו למרקה לגמרי אבל השאר חבור. ע"כ [ועיין בפי' הר"ב סוף משנה דלקמן]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:5:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:4)
+
+
+**האגוזים והשקדים**. כתב הר"ב השתא מיירי במפצע באגוזים כו'. כל זה לשון הר"ש. ולשון הרמב"ם מבואר יותר וזהו האגוזים והשקדים ר"ל האגוז האחד והשקד האחד אוכל שלה וקליפתה חבור זה לזה כמו שקדם כי הקליפות שומרין להם כל זמן שהקליפה מחוברת באוכל חבור טבעי. אכן כשסרה הקליפה. אין ספק כי אינו מיטמא ואע"פ שהחזירו למקומו. וכשנשברה הקליפה ונשארה (עם) האוכל. והיתה שבירתה מעוטה. כגון בקיעת כלי החרס הרי זה חבור כו':
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:1)
+
+
+**שיגוס**. והר"ב העתיק שיגוז. ופי' שיחתך. ויהיה שם מושאל. מגזי נזרך והשליכי (ירמיהו ז׳:כ״ט). והרמב"ם העתיק כגי' הספר. ופי' יכרית. ויתכן להיות שהסמ"ך והזי"ן מתחלפין. ששניהם ממוצא זסשר"ץ, והר"ש העתיק ג"כ בסמ"ך. ופי' מלשון מגיסה בקדרה דמכשירין פ"ה. ע"כ. ולי היה נראה לגרוס שיגום במ"ם מלשון עד שיגום פ"ד דשביעית וספ"ט דתרומות ועוד רבים במשנה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:6:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:2)
+
+
+**שלל הכובסין כו' חבור**. פי' הר"ב לטומאה כלומר אבל לא להזייה. כדתנן במשנה ט' פרק בתרא דפרה:
+
+
+
+### Mishnah 8
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:8:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:1)
+
+
+**אם יש בהן חלל**. ורקנית. הרמב"ם פ"ד מהט"א:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:8:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:2)
+
+
+**ובשר זקנה**. ה"ג בכל הספרים. וכן העתיקה הרמב"ם שם. והכי מייתי לה בגמרא פ"ה דמנחות דף נ"ד. ויראה לי שהמכוון בלשון נקבה. דאבהמה קאי וכל המין בכלל:
+
+
+
+### Mishnah 9
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:9:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:1)
+
+
+**טהורה**. עיין במשנה דלקמן ונ"ל טעמיה דת"ק מדתנן בספ"ט דתרומות שתילי תרומה שנטמאו. שתלן טהרו מלטמא וס"ל דאית לן למימר שהכל נמשך אחר מה שהוא חוץ לעציץ. כיון דחשבי' ליה כמחובר ראוי שנחשב התלוש שיהא נמשך למחובר. ומפי' הרמב"ם משמע דס"ל דמתני' מיירי כשעדיין לא נטמאו. אלא בראוין לקבל טומאה מיירי. ומוקי לה נמי בעציץ נקוב ושיצא חוץ לעציץ רבותא. דאפ"ה טהורה הואיל שמה שבתוך העציץ נקוב כמחובר הוא. נמשך הכל אחריו. וכ"כ בחבורו פ"ב מהט"א (הלכה ט'):
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:9:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:2)
+
+
+**אמר ר"ש מה טיבה**. [פירשתי המלה במשנה ח' פ"ק דכתובות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:9:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:3)
+
+
+**אר"ש] ליטהר כו' והטהור יאכל**. תמיה לי דמאי דנפיק חוץ לעציץ. לא עדיפא ממה שבתוך עציץ נקוב ושמעינן ליה לר"ש דמשוי להו נקוב ושאינו נקוב דכתלושים הן בכלאים ספ"ו ובשבת ספ"י. ואף לפי' הרמב"ם דמתני' בעציץ נקוב. לא ה"ל לר"ש לטהר כלום, אבל בגמרא דשבת דף צ"ה בברייתא רש"א אין בין נקוב לשאינו נקוב אלא להכשיר זרעים בלבד ואמרינן עלה דלכל מילי ר"ש כתלוש משוי ליה ושני לענין טומאה. דהתורה ריבתה טהרה אצל זרעים. שנאמר (ויקרא י״א:ל״ז) על כל זרע זרוע אשר יזרע ופירש"י אשר יזרע כדרך שאדם מוציא לזריעה למעוטי מחובר כל דהוא להכי אהני זריעות יתירא דקרא ומיהו שאינו נקוב תלוש גמור הוא ע"כ. ואע"ג דמצריכין להו לזריעות יתירא לשומר דאילנות ודבשר בצים ודגים כמ"ש ברפ"ט דחולין איכא למימר דהכל במשמע:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:9:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:4)
+
+
+**והטהור יאכל**. לא ידעתי מאי רבותיה דשני בלישניה ולא קתני והטהור בטהרתו:
+
+
+
+### Mishnah 10
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:10:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:1)
+
+
+**כלי גללים כו'**. כתב הר"ב ולהכי לא קתני כלי אבנים כו' כלומר דרגיל לשנותם יחד ברפ"י דכלים ופ"ה דפרה מ"ה ושאר דוכתי]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:10:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:2)
+
+
+**אינם מכשירין את הזרעים**. פי' הר"ב דלא מקבלי הכשר כו' כמפורש בריש מסכת מכשירין ומ"ש שאין המים מכשירין כשהן במחובר מפורש במ"ז פ"ד דמכשירין:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 2:10:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:3)
+
+
+**כטבלא שאין לה לזביז**. אשר עם היותה כלי היא טהורה כמו שנתבאר בפרק שני של כלים [וכן גם כן בכאן כו']. הרמב"ם:
+
+
+
+## Chapter 3
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:1)
+
+
+***[מחשבה**. עיין ספכ"ה דכלים]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:2)
+
+
+**כל האוכלים המיוחדים לאדם**. אדפתח ביה נקט. הר"ש ועיין מ"ש בריש שבת:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:3)
+
+
+**המיוחדים לאדם בכל מקום**. הרמב"ם פ"ג מה' ט"א הלכה ג' ועיין לקמן:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:1)
+
+
+**החותך מן האדם כו'**. ולא חתכו לאכילת אדם גמרא פ"ה דכריתות דף כ"א וכתב הר"ב כולהו בחותך מחיים כו' דאין מטמא אלא אבר מן החי וכל המטמא טומאה חמורה א"צ הכשר כדלקמן ומ"ש ולא בשר שפירש מן החי כדתנן בספ"ו דעדיות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:2)
+
+
+**מן האדם כו'**. כי ענין מחשבה הוא שיתכוין אל אותו דבר שיהיה מאכל אדם אף אם הוא ראוי לכנענים בלבד. הרי הוא אוכל. הרמב"ם ועי' בפרק העור והרוטב משנה ז':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:3)
+
+
+**מנבלת העוף הטמא**. שאין לה טומאה חמורה כמפורש משנה פ"ק דטהרות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:4)
+
+
+**והחלב**. מפרש הרמב"ם פ"ג מהט"א חלב בהמה טהורה שחוטה וכתב אע"פ שהוכשרה בשחיטה (כדתנן בפרק העור והרוטב משנה ז') צריך הכשר שני אחר המחשבה ע"כ וטעמא כתב הר"ש במתני' דלקמן חזר ר"ע להיות שונה כדברי ר"י דהכשר שחיטה לא מהני לחלב. משום דאכתי לאו אוכל הוא דבכפרים לאו בר אכילה הוא עד דחשיב עליה. ע"כ. עיין [מ"ש] במשנה דלקמן [ד"ה ונבלת]. ומשנה ט':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:5)
+
+
+**והרגילה**. כתב הר"ב כך שמה בערבי ובלע"ז פורקקל"ה. וכ"כ הערוך. ואע"פ שברפ"ז דשבועות לעזו הר"ב ברידולגי"ש. הרי כתב שם שהוא חלגלוגית. וכן כתבתי עוד בשם הרמב"ם בפ"ט משנה ה' ותנן ליה ברפ"ט דשביעית. וכתב עלה הר"ב בערבי רגילה. נראה מזה שהכל אחד שהרי גם כאן פי' בערבי כך שמה רגילה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:6)
+
+
+**עכביות**. פי' הר"ב עשב מלא קוצים והוא דרדר כו' וכ"פ הרמב"ם. והביא מבראשית רבה וקוץ זה קונדס ודרדר אלו עכביות ובסוף פ"ה דכלאים מפ' הר"ב דקונדס זה דרדר. ושם הביא כך הר"ש מבראשית רבה. וכ"כ הערוך ערך עכביות. ובבראשית רבה שלפנינו בפ"ך קוץ זה קונדס. דרדר אלו עכביות. ויש מחליפין קוץ אלו עכביות. דרדר זה קונדס. שהיא עשויה דרין דרין:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:2:7
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:7)
+
+
+**כלוסין**. כתב הר"ב רמב"ם אומר שקורין לו בערבי ענב אלדיב. ע"כ. ותמיהני דבספ"ק לא פירשו כך. ולכך נראה בעיני דהכא בבי"ת גרסינן. וכן הוא בפי' הרמב"ם. אע"פ שבנא"י מוגה בכ"ף. ומצאתי למהר"ם. שבנוסחתו הקלבסין:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:1)
+
+
+**נבלת בהמה טמאה**. כתב הר"ב משמא דגמרא פ' דם שחיטה [בכריתות דף כ"א] כגון דאיכא פחות מכזית נבלה וצרפה כו' אבל כזית וצרפה ליכא למימר. ומהניא מחשבה שיטמא האי כביצה אוכלים אחרים. אפילו לא יגעו האוכלים רק בצירוף ולא צריך שיגעו בנבלה. דמדנקט במתני' עם נבלת עוף טהור. משמע דומיא דנבלת עוף טהור כלומר דצריך מחשבה כמו על עוף. ולכך נקט פחות מכזית. תו' שם [ד"ה כגון] ועוד תירצו מכח לשון הברייתא דהתם:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:2)
+
+
+**בהמה טמאה**. אף החיה בכלל כדמוכח מפלוגתא דר"ש. וכן אתה מוצא בלשון הכתוב. כדאיתא פרק בהמה המקשה (חולין דף ע"א):
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:3)
+
+
+**ונבלת העוף הטהור**. ול"ג הכא והחלב. דליכא למימר ביה א"צ הכשר. דאי בחלב נבלה. הכא אין מטמא טומאה חמורה. דכתיב (ויקרא ז׳:כ״ד) יעשה לכל מלאכה. [עיין בפי' הר"ב משנה ט'] ואמאי לא לבעי הכשר [ובשחוטה הא תנן לעיל דצריכה] הר"ש. וכ"כ [רש"י] בפ"ה דכריתות דף כ"א. דהתם מייתי לה למתני' בגמרא. וכן הוא שם בספרים:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:3:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:4)
+
+
+**ואינן צריכין הכשר**. כתב הר"ב שסופן לטמא כו' וילפינן לה כדפי' הר"ב בריש טהרות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:3:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:5)
+
+
+**והחלב בשווקים**. כתב הר"ב מיירי בחלב טמאה. וכן פי' הרמב"ם. ולפי מ"ש במתני' דלעיל דבטהורה הכשר שחיטה לא מהני. דבכפרים לאו בר אכילה הוא. איכא לפרושי הכא אף בחלב טהורה שחוטה. וכ"פ הר"ש ז"ל וחלב נמי נהי דהכשר שרץ בעי. דאפילו חלב נבלה אין בו טומאת נבלה כדלעיל. מ"מ הכשר מים לא בעי. כגון בחלב שחוטה דהוכשר בשחוטה. אבל בכפרים דבעי מחשבה. בעי הכשר. דלא הוכשר בשחיטה. כדפי' לעיל. משום דהוי הכשר קודם מחשבה. ע"כ. וכ"כ ג"כ הרמב"ם עצמו בחבורו פ"ג מהט"א [הלכה ג']. ועיין בפי' הר"ב משנה ט':
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:4:1)
+
+
+**לולבי זרדים**. פי' הר"ב ענפים רכים כו' וז"ל הרמב"ם הם הקצוות הרכים היוצאים בקצוות השבטים בעת שמלבלבים האילנות. ועיין בפי' הר"ב במשנה ב' פי"ח דשבת:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:1)
+
+
+**וראשי בשמים**. פי' הר"ב כגון אגוז מוסקאט"ו כו'. וז"ל הרמב"ם צמחי הבשם כולם נקראים ראשי בשמים. ר"ל קצות הבשם. וזה כגון הקנה. והקנמון. ואגוזי הבשם. ונרד כו':
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:2)
+
+
+***[והחלתית**. פי' הר"ב ואף ע"פ כו' ועמ"ש במ"ה פ"א דטבול יום]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:5:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:3)
+
+
+**וחלות חריע**. פי' הר"ב כרכום יערי וכו' וקשה לי בבפ"א דכלאים מ"ח דתנן חריע. ומפרש לה הר"ב הכי ואילו הכא דקתני חלות חריע משמע ודאי דענין אחר הוא ובערוך ערך חריע. ירוש' מהו חריע. מוריקא. ובסוף עוקצין חלות חריע י"מ שזה חלת חריע פחות ממוריקא שהוא דק וזה רחב כאצבע. והוא זול והנשים שפין ממנו פניהם. ע"כ. ולשון הרמב"ם חלות חריע. זה שמוציאין לבו. ושוחקים אותו. ועושין ממנו עוגות ומשתמשין בו בטעמים. והירושלמי באר לנו כי חריע הוא הנקרא בערבי אל קרטם. עד כאן. ובכלאים כתב. חריע בלשון ישמעאל. מצפור. ע"כ. ולשון ישמעאל הוא לשון ערב:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:5:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:4)
+
+
+**ואינן מטמאין טומאת אוכלין**. לפי שאינן נאכלים להנאת גופן. אלא מפני שנותנים טעם במאכלות. או מפני הריח. או המראה. הרמב"ם פ"א מהט"א [הלכה ו']:
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:1)
+
+
+**והבוסר**. כתב הר"ב משהגיעו להיות כפול הלבן נקראים בוסר. וכ"כ הר"ש. מהגמרא דפרק מקום שנהגו (פסחים דף נ"ג.) ואיתמר אמתני' דספ"ד דשביעית ומייתי לה התם. וע"ש בפי' הר"ב ומכאן מוכח כפירוש האחרון שכתבתי משנה ה' פ"ה דמעשר שני. דבוסר שהגיע לכפול הלבן. עדיין לא הגיע לעונת המעשרות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:6:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:2)
+
+
+**פריצי זיתים וענבים**. פי' הר"ב שנתקשו קודם בשולן ואין נפרכין בבית הבד. וכ"פ הר"ש בשם הערוך. וקצת קשה בעיני. דהיאך אפשר שלא יהו נפרכין בבית הבד. אבל לדברי רש"י ניחא דבפ"ט דב"מ דף ק"ה מייתי לה למתני' התם ואמרינן עלה וכמה פריצי זיתים. ר' אליעזר אומר ד' קבין לקורה. ופירש"י שמכניסין בבית הבד מהן. כדי שיעור טעינת הקורה בפעם א'. ואין מוציאין אלא ד' קבין שמן. ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:6:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:3)
+
+
+**הקצח**. כתב הר"ב נייל"ו בלע"ז כו' ורגילי' לתת אותו בלחם כו' עיין מ"ש בשם הראב"ד במשנה ג' פ"ה דעדיות:
+
+
+
+### Mishnah 7
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:7:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:1)
+
+
+***[לכל דבר**. עיין בדבור דלקמן]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:7:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:2)
+
+
+**אלא שהוא נלקח בכסף מעשר**. והכא לא פליג ריב"ן דאמר במשנה ה' שכל שאינו מטמא טומאת אוכלים אינו נלקח בכסף מעשר. והלכה נמי כמותו. דקור שאני. דחזי ע"י שליקה וטיגון. והוי כבהמה וחיה שנקחת בכסף מעשר. משום דחזיא ע"י שחיטה ובישול. וקור נמי לאחר שליקה וטיגון. מטמא טומאת אוכלים. אבל קודם שליקה דלא חזי. לא מטמא. ומ"מ ניקח. כיון דחזי על ידי תיקון. כ"כ הר"ש במשנה ה' וכ"כ התוס' בפ"ו דנדה דף נ"א [ד"ה אם ניקח]. ומסיימו וריב"ן לעיל פריך שפיר. אי נקחת בכסף מעשר. לפי שראוי' אחר תיקון לאכילה א"כ יטמא טומאת אוכלין מיד. שהרי בקל יכול לתקנה. ומעתה יש עליה שם אוכל. ולא דמי לקור שמחוסר שליקה וטיגון. ואי אין מטמא טומאת אוכלין. לפי שאחר התיקון אינה ראויה בפני עצמה לאכילה. א"כ גם לא תהיה נקחית בכסף מעשר ע"כ. וקשיא לי דהא דתנן לכל דבר. היינו דבפ"ג דערובין דף כ"ח מייתי ברייתא [הביאה ג"כ הר"ש במתני' דהכא] וקתני קור נקח בכסף מעשר ואין מטמא טומאת אוכלין כו' רבי יהודה אומר קור הרי הוא כעץ לכל דבריו אלא שנקח בכסף מעשר. ואמרינן רבי יהודה היינו ת"ק. אמר אביי שלקו וטגנו איכא בינייהו. משמע ודאי דה"ק לר' יהודה אפי' שלקו וטגנו אינו טמא. ולת"ק אם שלקו וטגנו מטמא. דלא אמרי' הרי הוא כעץ. וכן פירש"י ומש"ה נמי פסק הרמב"ם בפ"א מהט"א [הלכה י'] דשלקו וטגנו מתטמא משום דאתאן לת"ק. והשתא הכא במתני' דקתני הרי הוא כעץ לכל דבר היינו כר"י. דאפילו שלקו וטגנו אינו טמא. אבל התוס' שם בעירובין [ד"ה קור] תירצו בענין אחר דגבי קושט ואינך דלעיל ודאי אי חזי לאכילה הוי אוכל ושפיר קרינא ביה מכל האוכל אשר יאכל. אבל הכא קור לא מיקרי אוכל. כיון דסופו להתקשות. ולא נטעו דיקלא אדעתא דקורא. ומ"מ נקח בכסף מעשר. דהשתא הוא רך והוי פרי מפרי. אע"ג דלא הוי אוכל. ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:7:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:3)
+
+
+**כפניות אוכלין ופטורין מן המעשרות**. עיין [מ"ש] בפ"ו דנדה משנה ה':
+
+
+
+### Mishnah 8
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:8:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:1)
+
+
+**רע"א אם יכולין לחיות**. בנוסחת מהר"ם ז"ל משעה שאין יכולים לחיות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:8:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:2)
+
+
+**שנפשח**. תרגום וישסף ופשח (שמואל א' ט"ו) הרמב"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:8:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:3)
+
+
+**ר"י מטהר**. כתב הר"ב דחשיב להו כמחובר. ואין מחובר מקבל טומאה. כדמוכח במתניתין דספ"ב. וטעמא כתבתי בריש מכשירין [ד"ה הרי זה]:
+
+
+
+### Mishnah 9
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:9:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:9:1)
+
+
+**חלב בהמה טהורה**. אבל לא חיה טהורה. כיון שאמר ואכול לא תאכלוהו [אמרו] חלב שאסור באכילה. טהרתי לך. יצא חלב חיה טהורה. שמותר באכילה. הרמב"ם, והיא ברייתא בפ"ח דזבחים דף ע'. ומ"ש הר"ב שנתנבלה. וכ"פ הר"ש. והיינו שכתבתי בשמו לעיל משנה ג'. דשחוטה בשווקים א"צ הכשר. והרמב"ם מחלק בין נתנבלה לנשחטה. לענין הכשר שרץ. שכן לשונו בנא"י. ואין נראה שכן דעת הר"ב. דראייתו של הרמב"ם מנבלת עוף טמא. והר"ב פירש בהדיא במשנה ג' פ"ק דטהרות. דצריך ג"כ הכשר מים ומגע שרץ:
+
+
+
+### Mishnah 10
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:10:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:1)
+
+
+**כורת דבורים**. כבר שנויה בסוף שביעית. ע"ש. וראיתי עכשיו עוד דברים ראוים להוסיף בה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:10:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:2)
+
+
+**ואינה מקבלת טומאה במקומה**. וא"ת מה טעם נקט גבי טומאה במקומה דאין חילוק בין במקומה. בין שלא במקומה. דהא לאו מחוברת היא. ואומר רבינו תם דשלא במקומה מקבלת טומאה. כיון דמטלטלים אותה ממקום למקום. ודמי לשאר כלים שבבית. וגזרו בה רבנן טומאה. דילמא אתי לאיחלופי. תוס' פ"ד דב"ב דף ס"ו:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:10:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:3)
+
+
+**והרודה ממנה בשבת**. כתב הר"ב דכתיב ויטבול וגו' ביהונתן כתיב. ובדבש במקום גידולו מיירי. הרשב"ם שם:
+
+
+
+### Mishnah 11
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:11:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:11:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:11:1)
+
+
+**משיחרחר**. כתב הר"ב ל' לחרחר ריב. והרמב"ם בפירושו הקשה על זה. לפי שהכל מודים כי דבש בכוורת. אינו לא אוכל ולא משקה. אבל הר"ב כבר כתב דסתמייהו לאכילה קיימי. נראה מזה דס"ל דדבש בכוורת אוכלא הוא. אבל דברי הרמב"ם מהתוספתא הביאה הר"ש. ודברי הר"ב כמסקנא דגמרא פ"ה דב"ב דף פ' דבש בכורתו מטמא טומאת אוכלים שלא במחשבה. ואף הרמב"ם חזר בו בחבורו פ"א מהט"א. ופסק כמסקנא דגמ'. [ומ"ש הר"ב ואית דגרסי משיהרהר. כלומר משיהרהר מחשבה בלבו כו' משמע דמחשבה ממש קאמר. ולא דיבור. ועיין ספכ"ה דכלים]:
+
+
+
+### Mishnah 12
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:12:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:1)
+
+
+**אמר ריב"ל.** חשבו הרמב"ם עם התנאים בפ"ב מי' פרקיו שהקדים לפי' המשניות. ולקמן אכתוב על זה:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:12:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:2)
+
+
+**לכל צדיק וצדיק.** נ"ל לומר בין האוסר. ובין המתיר. וזה ג"כ טעם יפה לסמוך מאמר זה בסיום המשנה. לומר שגם שניהם החולקים. הואיל וכוונתם לשמים. אוהבים הם. כך נ"ל. *[ובני האלוף מהר"ר משה שי' אמר. שלכך אמר לכל צדיק וצדיק לפי שמצינו שני מיני צדיקים אחד צדיק גמור. ואחד שאינו גמור. כמ"ש רז"ל בצדיק וטוב לו. וצדיק ורע לו. כדאיתא במסכת ברכות פ"ק דף ז'. א"נ כדרז"ל (סנהדרין קח) בצדיק בדורותיו. דלגנאי ואפ"ה הכתוב קוראו צדיק]:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:12:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:3)
+
+
+**שלש מאות ועשרה עולמות.** כתב הר"ב כלומר שההנאה וקורת רוח וכו'. כן כתב הרמב"ם. ומסיים אמנם [אריכת זמן הזה. אין סוף. ואין לו אחרית ותכלה] אבל כל נפש שתזכה לחיי העולם הבא. לא תאבד לעולם. והוא ענין יש. ר"ל המציאות התמידי אשר לא יחקר. לפי שיש הוא המציאות [הנמצא. ואין בו אפיסה]. וכאילו אומר כי אוהבי [נוחלים] את המציאות [במוחלט]. ואין שם מציאות אמתי. אלא ההתמדה. והוציא מפסוק הזה [גם כן] גודל התענוג. על דרך משל. ומספרם יש שלש מאות ועשרה. וזה על דרך התעוררות בלבד. כי אותו התענוג גדול. אמנם האמת כי כמו שאין שווי. בין הנחקר. לאשר אינו נחקר. כן אין שווי. בין אלו המעדנים אשר אצלנו ואותם התענוגים. ע"כ. ויש לי לומר טעם למספר הזה. ע"ד מדרשם ז"ל בנקבה תסובב גבר. שישראל בזמן הזה. כנקבה היורשת עישור נכסים בלבד. שהאומות ע' הם. וירשו רק ז'. אבל לעתיד ירשו כולם. ולעומת זה יאמר בכאן ג"כ מספר יש. שהרי כשנחלו הארץ כבשו ל"א מלכים. ואם לעתיד יכבשו במספר י' פעמים ל"א. יהיו במספר יש. ועתה מדוקדק אומרו להנחיל. דהא קשיא נחלה מאי עבידתה. דבשכר מיירי. וזו אינה נחלה. אבל אי מיירי בכבוש ארצות. הוי נחלה. שכן היא ירושה מאבותינו ועל זו נאמר נחלה בלי מצרים. (שבת קיח) על שם ופרצת ימה וקדמה וגו'. ולדעתי יש עוד מרמזי התורה במספר יש. וידוקדק בזה לשון עולמות. לפי שיש בו ד' פעמים עשרה. אבל השלשה מהם עלו כללותם למספר גדול עד למאה. שכן כללותם הראשונות. והם עולמות. אם מלשון העלם. אם מלשון עולם ממש. אך הרביעי עשרה בלבד. כי מפני שהם עולם הפירוד ממש. לא נזכר כללות בהם כלל. הרחמן הוא ינחילנו. ויזכנו ללחך בעפר רגלי אוהביו. נוחלי יש:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:12:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:4)
+
+
+**ואוצרותיהם אמלא.** בעולם הזה. כ"פ הר"ב במשנה י"ט פ"ה דאבות:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:12:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:5)
+
+
+**אמר ר"ש בן חלפתא לא מצא הקב"ה כלי מחזיק ברכה לישראל אלא השלום.** שנא' ה' עוז וגו'. וענין עוז. מורה על חזוק. ומסיים יברך את עמו בשלום. וסיפא פירושא דרישא. ה' עוז וחוזק. ירצה ליתן לעמו. ומה עשה ברכם בשלום. שזהו חזוק. ומבואר הוא בעצמו שכל הברכות שבעולם אין מתקיימין אם אין שלום. ובמדרש רבה סוף פרשת שופטים איתא בזה הלשון. כלי שהוא מחזיק את כל הברכות לברכן בו כו'. ומאמר הזה ראוי להיות בחתימת המשנה. כי ה' עוז לעמו יתן. על שעת מתן תורה הוא נאמר. כמו שדרשו ז"ל מקרא דלעיל מיניה. ה' למבול ישב. (זבחים קטז) שנתקבצו כל הגוים אצל בלעם וכו' ומכיון שכשנתן להם העוז היא התורה. ברכם ג"כ בשלום. נדע מזה שזאת התורה היא גורמת ברכת השלום. ועל כן נבוב לבב ילבב ויחזור עליה לא יניחה אחר שגמרה. גם בא להמתיק ולעורר הלבבות. שאע"פ שהמשניות מלאים ממחלוקת שהיה בין החכמים. ופן יעלה על הלב הנמהר. כי מחלוקותיהם היתה מריבה ומצה. אמר כי לא כן הוא. שעוז התורה כלי מלא ברכת ה'. הוא השלום אין בה שמץ ריב. וחלוק לבבות. וכמאמרם בפסוק כי ידברו את אויבים (תהילים קכ״ז:ה׳) נראים כאויבים. ונעשים אוהבים. (קדושין ל:) ובוודאי שכן הוא למיימיני' בה ולומדים לשמה. (שבת סג) לא להתיהר. או להתגדל בפני אחרים ומלבד כל אלה. ראויה כל חתימה שתהא בשלום. כמו שסדרו אנשי כנסת הגדולה בתפלה. ועל כן כמו שהעבודה היא התפלה נחתמת בשלום. כך התורה ראויה שתהא חתימתה בשלום. וכן בתורה כשצוה הקב"ה לברך את עמו ישראל ע"י כהנים. חתם ברכתם בשלום. והנה תמצא שהחתימה היא מעין הפתיחה. דפתח ודרש מאימתי קורין את שמע בערבית. משעה שהכהנים נכנסין לאכול בתרומתן. והם המברכים את עמו ישראל בשלום. והרי כבר כתב הר"ב שם דלא תני לה אלא אגב אורחא ולא לגופה. אלא נתכוון התנא שיהיו הפתיחה והחתימה שוין לטובה. ולברכה. עוד ראה כי היתה גם כן התחלה באות מ"ם. וכן החתימה באות מ"ם. כנגד מ' יום דלוחות ראשונות. ומ' יום דלוחות שניות. כי כל המשניות והיא תורה שבע"פ. כולם מרועה א' נתנו. ולמשה מסיני נאמרו. ואתה תחזה כי מספר ראשי תיבות שאר הסדרים מלבד הראשון. עולים ג"כ במספר מ'. וכן מרע"ה היה עוד מ' יום אמצעים בהר. זה נ"ל. והנה אע"פ שר"ש בן חלפתא היה זקן בימי רבי כנראה מתוך דבריו שהשיב לרבי. סלעים נעשו גבוהים. בפכ"ג דשבת דף קנ"ב. ואילו ריב"ל לא חשבוהו בגמרא אלא כאמורא. דבפ"ג דמסכת נדה דף י"ח מתניתא קאמרי שמעתתא לא קאמרי. וקאמר שמעתתא על מימרא דאמר ריב"ל. וכן פירש"י שמעתתא ריב"ל אמורא היה ע"כ. וכן הוא עוד בפרק מרובה ריש (בבא קמא דף פ"ב.) (ומ"מ בימי רבי היה. שהיה גדול מרבן יוחנן) ואע"פ כן ראה רבינו הקדוש להקדים מאמרו של ריב"ל. למאמרו של רשב"ח כדי שתהא החתימה בשלום. ובמדרש רבנן אומרין גדול השלום. שכשמלך המשיח יבא. אינו פותח אלא בשלום. שנאמר (ישעיהו נ״ב:ז׳) מה נאוו על ההרים רגלי מבשר משמיע שלום:
+
+
+###### Tosafot Yom Tov on Mishnah Oktzin 3:12:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:6)
+
+
+סליקא לה מסכת עוקצים וכולהו מסכייתי דטהרות
+ מה מתוק לחכי מדבש יערות. שזכיתי להשלים גם סדר טהרות
+ וכן הטיבו ימיכם זקנים עם נערים. בתוספות יום טוב על הששה סדרים.
+ הדרן עלך שתא סדרי משנה
+
+
+
+---
+
+# Tosafot Yom Tov on Mishnah Yadayim
+
+תוספות יום טוב על משנה ידים
+
+Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
+
+Sections: Paragraph
+
+Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 79, License: Public Domain)
+
+
+## Mishnah Yadayim, Introduction
+
+###### Tosafot Yom Tov on Mishnah Yadayim, Mishnah Yadayim, Introduction 1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/s/Mishnah%20Yadayim,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/s/Mishnah%20Yadayim,%20Introduction/r/1)
+
+
+סידר מסכת ידים אחר טבול יום. ותשאר עוקצים לאחרונה. מהטעם שאכתוב בפתיחתו בס"ד
+
+
+
+## Chapter 1
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:1)
+
+
+**מי רביעית**. וכן העתיק הר"ב. והכי מייתי לה בגמ' דחולין פ"ז דף ק"ז. ונ"א מרביעית. והכי מייתי לה בנזיר פ"ו דף ל"ח. ובגיטין פ"ב דף י"ג. ושם פירש"י מרביעית כלי המחזיק רביעית מלא מים:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:2)
+
+
+**נותנין לידים**. דתנן פ"ב דחגיגה מ"ה נוטלין לידים לחולין. ולמעשר. ולתרומה. וסתם ידים אינן אלא שניות ופוסלין התרומה. ולא חולין שאין בהן שלישי. וכדתנן בסוף זבים. אבל משום סרך תרומה תקנו אף לחולין. כדי שיהא רגיל בנ"י ויטלן לתרומה. כדאיתא בפ' כל הבשר. ועיין עוד שם בחגיגה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:3)
+
+
+**אף לשנים**. כתב הר"ב אע"ג דלא הוי רביעית לשני כו' עיין בר"פ דלקמן. דר"מ מפליג בהא בין ידו אחת לב' ידיו. ועיין עוד שם בפי' הר"ב למשנה ב':
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:4)
+
+
+**לשלשה או לארבעה**. כתב הר"ב ומיהו אי איכא רביעית ומחצה כו' וכי לא מהני הכא כו' וכן הא דקאמר לארבעה דמשמע ולא לחמשה שהרי לא נתנו חכמים שיעור רק למים שבכלי. וכי איכא שיעור בו לא חשו חכמים כמה יגיע לכל אחד. רק שיטול עד הפרק. ואי מפרשינן כולה מתניתין בנוטלין בבת אחת (כי הא דתנן פרק דלקמן מ"ג) ניחא טפי. אבל מדמפרשינן בפרק כל הבשר (חולין דף ק"ז) טעמא. משום דאתי משירי טהרה. (משמע דאיירי) בנוטלין זה אחר זה. הר"ש. ופירוש עד הפרק. בפרק דלקמן מ"ג:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:5)
+
+
+**לחמשה לעשרה ולמאה**. גוזמא קאמר. כלומר כל זמן שמספיקים המים לשפוך כל אחד על ידיו* ג' פעמים. טור א"ח סי' ק"ס:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:6)
+
+
+**רי"א ובלבד שלא יפחות לאחרון שבהם**. אכולהו פליג. אף ברישא דלשנים. הכי מוכח בגמ' דנזיר פ"ו דף ל"ח:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:1:7
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:7)
+
+
+**ואין מוסיפין על הראשונים**. כתב הר"ב דין נ"י כו' ולאחר שנטל ידיו בשטיפה אחת כו' וכשנטלן בפחות מרביעית דאתו משירי טהרה. וכדפירש הר"ב בפרק דלקמן מ"ב. דאילו נטלן מרביעית. המים עצמן טהורים כת"ק דר"י דר"פ דלקמן. וכן מפורש בהדיא בלשון הר"ש שכתב הב"י בסי' קס"ב. ומ"ש הר"ב אבל על הראשונים אם לא הגיעו לפרק אינו יכול להוסיף. דכיון דלא טהרו את הידים. כל מה שמוסיף עליהם הרי הוא מוסיף טומאה. הר"ש:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:1)
+
+
+**בכל הכלים נותנים לידים אפילו בכלי גללים וכו'**. וכל הני תנן נמי במסכת פרה פ"ה. ותני להו התם אגב קדוש. והכא תנא להו אגב ידים. וקצת קשה דלא תני התם ידים. הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:2)
+
+
+**[אלא כלים**. והר"ב הוסיף ואדם. ואע"פ שלא נשנה כן וגם בת"כ שהבאתי בשם הרמב"ם במ"ד פ"ח דכלים ליתיה. וכן אינו בת"כ שלפנינו. אבל פשיטא שאם אין כלים מיטמאין כ"ש אדם]:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:1)
+
+
+**ובקרקעות כשרים פי' הר"ב להטביל בהן את הידים**. כדתנן בפ"ב דחגיגה ולקדש מטבילין. וההפרש בין הטבילה והנטילה. כי נ"י תהיה במים שאובין. אכן מתנאיה היא שישתפכו מכלי (בכח נותן) על הידים. אבל אם היו מים שאובין שנתקבצו במקוה. לא יותר נ"י בהם. וצריך שלא יהיה מראה המים משונה. ותהיה רביעית או יותר לכל אחד. ואמנם טבילת ידים אינה ראויה במים שאובין. אלא במי מקוה משאר המקואות. והוא שיהיה בהם מ' סאה. כמו שנתבאר במקואות פ"ה. הרמב"ם בהקדמתו לזאת המסכתא. והראב"ד בפ"ז מהלכות ברכות [הלכה ה'] השיג עליו במה שפסל מים שאובין לטבילת ידים. כיון דכשרים לבעלי קריין. כדתנן בריש פ"ח דמקואות:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:2)
+
+
+**דיו קומוס וכו'**. עיין עליהם בפ"ב דמגילה [מ"ב]. ובפי"ב דשבת [מ"ד]:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:3)
+
+
+**ונשתנו מראיהן פסולים**. דבנטילת ידים בעינן שלא נשתנה צורתן. דומיא דקידוש ידים ורגלים מן הכיור. והתם מסתברא. דילפינן לה משום מים יתירא. דכתיב (שמות ל׳:י״ט) ונתת שמה מים לרחצה ורחצו אהרן ובניו ממנו וגו' בבואם אל אהל מועד ירחצו מים. ומהכא דייקינן דמים בהויותן בעינן שלא נשתנו. ב"י ר"ס ק"ס בשם הרא"ה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:3:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:4)
+
+
+**שמעון התמני**. מתמנת היה. ואית דגרסי התיבני. הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:3:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:5)
+
+
+**אפילו נתכוין כו' פסולים**. פי' הר"ב בתמיה וכו' אפילו נתכוין כו' דת"ק סתם דבריו ואמר שרה בהן פתו וכו' ואתא איהו וקא מתמה. וכי אפילו נתכוין כו'. ולשון הרמב"ם ואפילו נתכוין ר"ל (כמו) אם (או) יהיה על דרך התבוננות כאילו אומר מפליא בתמיהה כו' ע"כ. ומהר"ם כתב משום דשמעין לת"ק דאמר דוקא שרה בהן פתו. דמשמע דנתכוין לשרות. הא נפל מידו לתוכן כשרים כיון דלא נתכוין לשום שרייה בעולם אלא שלא בכוונה נפל מידו. הא נתכוין לשרות בזה ונפל לזה פסולים. כיון דהפילו מידו כדי לשרות. ואתא שמעון התימני למימר אפילו נתכוין וכו':
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Yadayim 1:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:5:1)
+
+
+**המים שהנחתום מטביל בהם את הגלוסקין**. לאחר עריכת הלחם טחין פניו במים. או ביין. פעמים שמטבילין הגלוסקים במים פעמים שטובל ידיו במים וטח בהן פני הגלוסקים. והיינו דתנן הכא דאם הטביל את הגלוסקין במים פסולין לנטילה. דהוי כמו שרה בהן פתו. ואם מדיח בהן ידיו. כלומר שטבל ידיו במים. וטח פני הגלוסקין בידיו. כשרין לנטילה. הר"ש. ומסיים הטור סי' ק"ס ובלבד שלא ישתנו מראיתן:
+
+
+
+## Chapter 2
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:1)
+
+
+**נטל לידו אחת**. כבר נתבאר בחגיגה (פ"ג מ"ב) כשנטמאת ידו האחת. לא תטמא האחרת (לענין תרומה). וכן כשנטמאו הידים יחדיו. מטהרם אחת אחת. וזה מותר לתרומה. הרמב"ם. כלומר אבל לא לקדש:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:2)
+
+
+**משטיפה אחת**. כתב הר"ב ובידו אחת דסגי כו' אלא שתהא אותה שטיפה מרובה כשתים. תוס' פ"ח דחולין דף ק"ז. ומ"ש הר"ב אבל לשתי ידיו כו' לא מהני עד שיטול ב' פעמים. עיין מ"ש בזה בסוף מתניתין דלקמן. ומ"ש הר"ב בשם הרמב"ם דנ"מ לענין מים שניים אי בעי רביעית אי לא. לשטתיה אזיל דהא דתנן בפ"ק מי רביעית נותנין לידים. מפ' נמי על מים שניים כמ"ש שם הר"ב בשמו. ומ"ש הר"ב ואין הל' כר"מ עיין מ"ש בזה במתניתין דלקמן:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:3)
+
+
+**נפל ככר של תרומה**. עיין מ"ש בזה במשנה דלקמן [ד"ה ונפל]:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:1:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:4)
+
+
+**ככר של תרומה**. כתב הר"ב היכא דנטל את הראשונים ברביעית וזה לפי פירושו דברישא אבל לפי' הרמב"ם דברישא מצאתי בפירוש בנא"י שמפרש דקאי אמים שניים. שאם נפל ככר של תרומה באלו מים שניים. סובר ת"ק דטהור כמו במים שניים בעלמא. כמו שנתבאר במשנה דלקמן. ור"י אומר שאלו מים שניים מטמאים ככר של תרומה. כמו מים ראשונים אשר הם תחלה. הואיל ומים ראשונים היו שטיפה אחת לשני הידים ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:1:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:5)
+
+
+**ר"י מטמא**. מתוך פי' הר"ב במתני' דלקמן מבואר דאין הלכה כמותו וכ"ש להרמב"ם דפלוגתא דסיפא תליא בדרישא. וכתב דהל' כת"ק:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:1)
+
+
+**נטל את הראשונים למקום א'**. ל' הר"ב שנטל את הראשונים בפחות מרביעית. דאלו מרביעית הא ס"ל ת"ק דר"י דלעיל דהמים עצמן נטהרו ג"כ. ואין הלכה כר"י לגבי. ת"ק אבל מה שהוסיף הר"ב וכתב כגון דאתו משירי טהרה. קשיא לי. דהיינו דוקא לר"מ דמצריך מים שניים. אף לדאתו משירי טהרה כשנטל שתי ידיו וכבר כתב הר"ב לעיל דאין הלכה כר"מ וא"כ למאי הדר הכא וכ' פי' המשנה אליביה ללא צורך. אבל אפשר לי לומר דהא דכתב לעיל ואין הלכה כר"מ מפירושו של הרמב"ם יצא לו כדרכו בפסקי ההלכות ולפי פירושו של הרמב"ם לעיל הוא שכתב כן. אבל לפי פי' הראשון שהוא פירושו של הר"ש לא ס"ל דאין הלכה כמותו. והר"ש כתב בל' האחד שבגליון. פירושו דליכא מאן דפליג לר"מ. גם בתוס' העתיקו דברי ר"מ לפסק הלכה בפ"ח דחולין דף קי"ז. ופירשוהו כפי' הר"ש והלכך אתי שפיר שמפרש הר"ב מתני' דהכא אליבא דר"מ. והיינו לפי פי' הראשון דלא כפי' הרמב"ם ותדעד לפי' הרמב"ם אף מה שכתב הר"ב בכאן דמיירי שנטל את הראשונים בפחות מרביעית. נמי ליתא. דלדידי' לא אמר דפחות מרביעית סגי אלא במים שניים. כדלעיל:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:2)
+
+
+**ונפל ככר של תרומה על הראשונים טמא**. מדקתני של תרומה ס"ל להרמב"ם דלא הצריכו שניים אלא לתרומה. אבל לחולין אף בראשונה נטהרו הידים. וכי נפל עליהן ככר של חולין טהור. כ"כ הכ"מ פי"א מה' מקואות. והב"י ס"ס ק"ם. כלומר דאילו היו צריכין אף לחולין מים שניים. א"כ הראשונים טמאין מחמת הידים והרי הם תחלה ומטמאין אף החולין וכדתנן במשנה ז' פ"ח דפרה כל הפוסל את התרומה מטמא את המשקין להיות תחלה. ופי' הר"ב לטמא חולין. ע"כ. אבל כל שאר הפוסקים מצריכים אף לחולין מים שניים. וקשה לדידהו הא דקתני של תרומה. ונראה בעיני דאע"ג דלא חלקו בין נ"י דלחולין לנ"י דתרומה. הואיל ונ"י דחולין משום סרך תרומה היא. מ"מ לענין טומאה חילקו בה. דבנ"י דתרומה המים נטמאין לתרומה אבל בשל חולין לא כן הוא. ואע"ג דתנן כל הפוסל את התרומה מטמא את המשקין להיות תחלה ולחולין הוא כדפי' הר"ב. לא שנו אלא במשקים דעלמא. אבל לא במים שנוטלין בהן. דבאותן כיון שבאים לטהר לא נעשו תחלה לחולין כלל. בא והגע עצמך דאף לתרומה כשנטל מרביעית לפירוש הר"ב. טהרו אף הראשונים. ולהרמב"ם השניים מיהת טהורים הם ואמאי נטהרו אלו ואלו הרי הראשונים נטמאו ודאי מהידים. והשניים ג"כ הרי נטמאו מן הראשונים אלא הם אמרו סתם ידים שניות לתרומה ומטמאים המשקים להיות תחלה. והם אמרו שאם נטל מרביעית להר"ב או כשנטל שניים להרמב"ם דאף אותן המים עצמן טהורין הן. ואם כך לתרומה. יכולני לומר דלחולין לעולם המים טהורים. ועיין לקמן:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:2:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:3)
+
+
+**ועל השניים טהור**. כתב הר"ב דשניים טהורין הן. ושאלו הראשונים דאחרי שהמים הראשונים מקבלים טומאה מן הידים היאך השניים מטהרים המים שעל הידים ויחזרו הראשונים שהם טמאים ויטמאו את (המים) [הידים] והשניים מקבלים עוד טומאה מן הידים ואין להם טהרה לעולם שהרי אמרו (במתני' דלקמן) שמא יצאו המים חוץ לפרק. ויחזרו ויטמאו את הידים *אבל הראשונים מקבלים טומאה מן המים שחוץ לפרק וחוזרים ומטמאים אותם. ואומר אני כי עיקר טומאת הידים שאמרו לא טומאה ממש היא. אלא טומאת לכלוך מפני מגע זיעה. או צואה. או שהרג מאכולת. וגזרו עליהם טומאה מאותו הלכלוך כאילו נגע בטומאה. *[ועשו אותן שניות לפסול את התרומה במגען. ושלא לאכול בהן חולין] (אלא ע"י הדחה. כ"כ בכל בו) ומה שאמרו הראשונים מטהרים. כלומר מורידין מהם הזיעה והלכלוך שעליהן. שממנו הן טמאין ובאין שניים ומדיחין *[אותם המים שהם מטושטשות עם הזיעה והלכלוך]. *[ונשארו הידים נקיות וזהו השניים מטהרים את המים שעל הידים. כלומר מדיחים את המטושטשות עם הזיעה ולכלוך (כן כתב בכל בו) שעל הידים]. כ"כ ב"י סוף סי' קס"ב בשם הראב"ד. אלא דלדידיה אף ברביעית צריך שיפסיק. ולא סגי בשטיפה אחת. ואין כן דעת הפוסקים. לפיכך נראה בעיני מ"ש לעיל דכיון שהם אמרו דין סתם ידים. שוב אין לשאול על מה שגם הם אמרו בטהרתן. והיאך יהא דין המים שמהם נטהרו הידים:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:2:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:4)
+
+
+**שאין מים האחרונים מטהרים אלא המים שע"ג היד**. פי' הר"ב ולא מים שע"ג צרור וקיסם. שנטמאו מחמת ידיו וחוזרין ומטמאין את היד. ב"י ס"ס קס"ב בשם הרא"ש. ומ"ש הר"ב בפי' אחר ונמצא על ידיו קיסם או צרור וכל דבר החוצץ. בתוספתא הביאום הרמב"ם והר"ש. כל החוצצין בגוף חוצצין בידים. ע"כ. ובגמ' מייתי לה פ' כל הבשר (חולין דף ק"ז) וגרס בידים לחולין. וכך העתיקם הרי"ף בפ"ח דברכות. ומ"ש הר"ב אע"פ שנתן על ידיו מים שניים לשון הרמב"ם פי"א מה"מ [הל' ג'] נטל את הראשונים ונמצא על ידו דבר חוצץ והסירו ונטל את השניים כו'. ומ"ש הר"ב שאין המים השניים מטהרים אלא המים שע"ג היד לא הידים עצמן. כן כתב הרמב"ם ולשיטתיה בפי' רישא דמתני' דלעיל. אבל לפי פירוש הר"ב דהתם אף השניים באים לטהר. שהרי מפ' שבראשונים לא סגי (ומפרש) [הוי ליה לפרש] נמי למתני' דאיירי בכה"ג דצריך לשניים. אבל אפשר לומר דהיינו דלא סגי שאין המים הראשונים מיטהרים. וכי נפל עליהן ככר של תרומה. טמא. אבל לענין ידים עצמן. כבר נטהרו הואיל ואתי משירי טהרה אלא הכא שהיה עליהן דבר החוצץ. לא נטהרו מהראשונים. ואף השניים לא באו לטהר כלל:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:2:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:5)
+
+
+**רשב"ג אומר כל שהוא מבריית המים טהור**. פי' הר"ב כגון יבחושים אדומים כו' אם נפלו על הידים כו' אינן חוצצין ואין הלכה כרשב"ג. וכ"כ הרמב"ם. ובטור ס"ס קס"ב כתב צרור או קיסם או שום דבר שהיה בתוך המים. וכתב הב"י שהיה נראה לומר שהוא כדי לכלוך דבר שהוא מבריית המים. כגון יבחושים. וכיוצא בהם. ולאפוקי מרשב"ג כו'. אלא דבפ"ב דזבחים [דף כ"ב] משמע דהלכתא כוותיה. וכמו שכתבתי בסי' ק"ס. ולכך נ"ל שלא כתב כן אלא לאתויי שאר דברים שאינם מבריית מים. עכ"ל. ואני כבר כתבתי במשנה ז' פ"ו דמקואות [ד"ה רשב"ג]. דלהרא"ש דפסק שם במקואות דלא כרשב"ג לענין שאינו ממעט. דודאי דלדידיה אין הלכה כמותו במטבילין ג"כ. וכן הכא לענין חציצה ולכך דברי הטור מפורשים כס"ד דהב"י. ולכן לא הזכיר טהור לענין טבילה ביד משום דכיון דחוצץ בידים. כ"ש שאינו ראוי ליטול בהן ידיו. ועאכ"ו דלכל גופו אין טובלין ובודאי דאיכא למתמה על הרמב"ם בנדון זה כמו שכתבתי שם. וכן על הש"ע שנמשך אחריו:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:1)
+
+
+**עד הפרק**. יש מחלוקת בין הפוסקים. להרי"ף עד הפרק כל היד עד הקנה של זרוע. ולהרא"ש עד מקום חיבור האצבעות לכף היד. ומיהו לגירסת הרי"ף אף להרא"ש בתרומה עד הקנה. והב"י מסיק דאף לחולין ראוי לנהוג כהרי"ף:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:2)
+
+
+**כיצד נטל את הראשונים עד הפרק כו'**. פי' הר"ב דכיון דראשונים לא יצאו חוץ לפרק כו'. ביאור הענין. שאין הידים מטמאים משקים. אלא עד הפרק. אבל משקים שנגעו חוץ לפרק טהורין. וכן אין מים שניים מטהרין את הראשונים אלא בעודן בתוך הפרק. אבל נפלו עליהן חוץ לפרק אין מטהרין אותן. וחוץ לפרק דרישא וסיפא. הוא שהיו בתחלתן תוך הפרק. ויצאו אח"כ חוץ לפרק. ב"י (ריש) סימן קס"ב:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:3)
+
+
+**נטל את הראשונים לידו אחת כו' ידיו טמאות**. כתב הר"ב כל יד ויד כו' דמים שע"ג זו מטמאין מים שע"ג חברתה. כן לשון הר"ש. והב"י העתיק ל' הר"ש דמסיים וגם את היד:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:3:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:4)
+
+
+**נטל לידו אחת ושפשפה בחברתה טמאה**. הך סיפא אתיא במכ"ש דרישא. נטל את הראשונים לידו אחת. ונמלך ונטל את השניים לשתיהן. דהכא לא נטל לשניה כלל. כ"ש דטמאה. ונ"ל דלא קתני לה אלא למתני בהדה. בראשו או בכותל טהורה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:3:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:5)
+
+
+**נוטלין ד' וה' זה בצד זה כתב הר"ב ואין חוששין כו' משום שמא נטמאו כשנפלו מיד זה ליד זה**. לפי שהם כלם במדרגה יד אחת אנו חושבים אותה. הרמב"ם. ומ"ש הר"ב ומשום שמא לא נטלו מן הרביעית. דאם היה חצי לוג לה'. ותנן לעיל בפ"ק מחצי לוג לד' ולא לחמשה. נמצא כשהשמש הולך ושופך מים על ידיהם. (אם) כשנטלו הג' נשאר עדיין בכלי רביעית. מהני נטילה לשנים האחרונים. וספק ידים טהורות. הר"ש:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:1)
+
+
+**מפני שאמרו**. במסכת טהרות פ"ד מ"ז וי"א:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 2:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:2)
+
+
+**היו ידיו טהורות ולפניו שני ככרים כו'**. וכן העתיק הרמב"ם פי"ד מהא"ה ומשום בבא דידיו א' טמאה וא' טהורה. דהתם צריכה למתני שני ככרים. מש"ה תני בכולהו שני ככרים. אע"ג דבחד נמי ה"מ לאשמועינן:
+
+
+
+## Chapter 3
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:1)
+
+
+**המכניס ידיו לבית המנוגע**. וכל הני דבפרקין דמטמאים את הידים. לא מי"ח דבר הן. חוץ מכתבי הקדש. כמ"ש במתני' דלקמן. אבל גזירתן דאפילו ידים הטהורות בודאי. כשנגעו באלו נטמאו. ואלו ידים די"ח דבר בסתם ידים הוא כמ"ש הר"ב בפ"ק דשבת. והכי מוכחא לה מדברי הרמב"ם פ"ח מהלכות אבות הטומאות. וכן חשיב נמי התם פגול ונותר דסוף פסחים ועוד שלא נשנו במשנה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:2)
+
+
+**כל המטמא בגדים כו'**. עיין בפירוש הר"ב דר"פ בתרא דזבים. דאדם אינו מטמא. להכי פליגי בידים:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:3)
+
+
+**בשעת מגעו**. עיין מ"ש בר"פ בתרא דזבים:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:1:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:4)
+
+
+**וכי היאך אפשר כו'**. כתב הר"ב שאין ראוי כו'. וז"ל הר"ש כלומר מה שלא מצינו היינו משום דלא אפשר *[ומ"ש הר"ב שאם הכניס ידיו לבית המנוגע כו'. כדתנן במשנה י' פי"ג דנגעים:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:1:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:5)
+
+
+***[את שנטמא באב הטומאה כו'**. כתב הר"ב ולא אוכלין וכלים שנטמאו במשקין. וכן ל' הר"ש. ולפי שאין כלים מקבלין טומאה מולד אלא ממשקין. כדתנן בפ"ח דפרה מ"ה. להכי הוצרך לפרש כן. ואגב נקט אוכלים. אע"פ שאוכלים מתטמאים בולד. שהרי בהן מונין ראשון ושני כו' כדתנן במסכת טהרות]:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:1:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:6)
+
+
+**אמרו חכמים מבואר הדבר כו' כלומר אינך צריך להסתפק**. כי כבר מפורש הדבר היטב. מהר"ם:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:1)
+
+
+**כל הפוסל את התרומה מטמא את הידים להיות שניות**. האי כללא לאו כרבנן דלעיל דאמרי בולד הטומאה אין מטמא*. אלא כרבי יהושע כדקתני דברי רבי יהושע. הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:2)
+
+
+**היד מטמא את חברתה דברי רבי יהושע**. מדסתמו הר"ב והרמב"ם ולא פירשו במאי קמיירי. נראה דבתרומה פליגי ומש"ה כתבו דאין הלכה כר"י. ואילו פלוגתייהו לקדש דוקא הא סתם לן תנא במשנה ב' פרק ג' דחגיגה. דלקדש מטמא היד את תברתה. ופסקה הרמב"ם בפ"ח מהלכות אבות הטומאות [הלכה ח']. אלא פלוגתייהו דהכא לתרומה. והר"ש פירש דלקדש. ומייתי ראייה מסוגית הגמרא דחגיגה [דף כ']. דאמתני' דהתם מייתי לה לפלוגתא דהכא. ומ"מ אינה קושיא על הר"ב והרמב"ם. דההיא לא מכרע כולי האי. דאף ע"ג דגמ' מייתי לה לענין קדש. כיון דבלאו הכי אדחי ממאי דבעי לאתויי לה לא חש למדחי ולמימר דלא מיירי לקדש כלל. ואין להאריך בזה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:2:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:3)
+
+
+**אמר להם והלא כתבי הקדש כו'**. והא דלא מייתי מהאוכל אוכל שני שני (כדתנן במ"ב פ"ב דטהרות) משום דפסול גויה שאני. הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:2:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:4)
+
+
+כתבי הקדש עיין בספט"ו דכלים:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:2:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:5)
+
+
+**מטמאים את הידים**. ובסמוך פי' הר"ב שהן מי"ח דבר וכ"כ הרמב"ם ואע"ג דלא מנאום בי"ח דבר בפ"ק דשבת ואף בסוף זבים. ותו דא"כ פשו להו טפי מי"ח והך קושיא דפשו להו מי"ח הניחו התוס' דפ"ק דשבת דף י"ד בקושיא. אבל הרמב"ם כתב במתני' דלקמן דכדי להעמיד הגזירה של הספר שיפסל התרומה שהיא מי"ח דבר גזרו נמי גזירה זו שכתבי הקדש יטמאו הידים. והיא שבפרקין. ע"כ. כלומר וכולה חדא גזירה היא. וכן נראה ג"כ מלשון הר"ב בספט"ו דכלים דגזירה דספרים פוסלין הידים. נמשכת לגזרה של הספרים פוסלים את התרומה. וא"ת אכתי אמאי לא פי' הר"ב כן בי"ח דבר. י"ל כמ"ש עוד הרמב"ם. וז"ל ואחר הגזרה הזאת גזרו גזירה יותר כוללת ממנה (מספיק על) הענין הזה כלו. והיא שכל הידים שניות פוסלות את התרומה. בין נגעו בספר בין לא נגעו וזאת היא הנמנית בי"ח דבר. כמו שבארנו בסוף זבים. וכן באר הגמ' (דשבת דף י"ד). ע"כ. אבל קשה דאכתי למנו לידים הבאים מחמת ספר. דהא נ"מ להיכא דידיו טהורות בודאי. דהיינו מיד לאחר נטילה ולא הסיח דעתו. וכי הנהו דלעיל כמ"ש בר"פ. וכ"כ התוס' (שם) דאפילו נוגע סמוך לנטילה גזרו עליהם שלא חלקו ע"כ. ולשון הרמב"ם בפ"ט מהלכות אבות הטומאה (הלכה ה') בראשונה היו מניחים ככרות של תרומה בצד הספרים וכו' לפיכך גזרו שכל תרומה שתגע באחד מכתבי הקדש וכו'. ולא עוד אלא מי שהיו ידיו טהורות ונגע באחד מכתבי הקדש. נעשו ידיו שניות וכו'. משמע נמי דגזרה זו דידים הבאים מחמת ספר. דאפילו טהורות ודאי היא. ואע"פ שלפי זה ה"ל להרמב"ם לכתוב גזרתן זו בפ"ח גבי הנהו דקא חשיב התם והן אלו שבפרקין לעיל. כמ"ש בראש הפרק ועוד דומיהן. אבל י"ל שרצה להסמיכה לגזירת ספר לתרומה. דמינה גזרו גם לידים. כמ"ש בפירוש המשנה. ונמצא עכשיו דהדרא קושין לדוכתא. דה"ל למנותה בי"ח דבר. כיון דנ"מ בין גזרה דסתם ידים לגזרה זו דידים הבאים מחמת ספר. אע"ג דל"ק דא"כ הוו להו טפי מי"ח. דבהא מיהת י"ל דזו עם ספר לתרומה חדא גזירה היא. אבל מ"מ היה להר"ב והרמב"ם לפרש כך במסכת שבת פ"ק. גם בסוף זבים. וצ"ע:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:2:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:6)
+
+
+**ולא ד"ס מד"ס**. ל' הר"ב וטומאת ידים בכל הטומאות מד"ס היא דשלמה תיקן עירובין וידים. וכ"כ הרמב"ם. ואע"ג דידים נמי מי"ח דבר כמ"ש הר"ב והרמב"ם בסוף זבים. ובפ"ק דשבת. היינו לתרומה. אבל לקדש שלמה גזר. כדאיתא בגמרא פ"ק דשבת דף ט"ו. אע"ג דלהר"ב והרמב"ם מתני' נמי לענין תרומה. מ"מ ניחא להו למימר דאין להם עיקר כלל מן התורה. שתחלתן שלמה גזר:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:3:1)
+
+
+**תפילין**. פי' ברפ"ד דמנחות:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:1)
+
+
+**גליון**. מלשון קח לך גליון גדול וכתוב עליו (ישעיהו ח׳:א׳) וכן כל החלק שלא נכתב עליו. אע"פ שהקלף בעצמו כלו כתוב. נקרא אותו החלק מבלי כתיבה. בשם גליון:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:2)
+
+
+**שמלמעלן ושמלמטן וכו'**. ליכא למימר דלהכי מפרש ואזיל לכל הני. לאפוקי שבין הדפין. שהרי הרמב"ם כתב בפירושו ובין הדפין. והכי תניא בפי"ו דשבת דף קט"ז שבין פרשה לפרשה שבין דף לדף. אלא נ"ל דה"ק שעדיין מלמעלן ומלמטן כו' ולאפוקי כשאינן מחוברין וכדמשמע התם בשבת וכ"כ הרמב"ם בפ"ט מאה"ט [הלכה ו']. והשתא נקט קצתן. וה"ה לאינך:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:4:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:3)
+
+
+**ובסוף**. מה שכתב הר"ב דאמרינן בפ"ק דב"ב. בדף י"ג:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:4:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:4)
+
+
+**עד שיעשה לו עמוד**. כי אשר ישאר בסוף. כל זמן שלא יעשה לו עמוד שיגלל עליו הספר. ותכלול אותו קדושת הספר. עדיין הוא חול. לפי שאפשר שיחתוך. הרמב"ם:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:1)
+
+
+**כפרשת ויהי בנסוע**. פירש הר"ב לפי כו'. ואמרו במדרש כו' גמרא ערוכה היא בפ' כל כתבי (שבת דף קי"ו.) וכר'. דלא כרשב"ג דהתם דס"ל דאין זו מקומה. כמו שהזכרתי מחלוקתן במשנה ד' פרק ה' דאבות:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:2)
+
+
+**רבי יהודה אומר כו' רבי יוסי אומר כו'**. מייתי לה בגמ' פ"ק דמגילה דף ז'. והתם קתני למלתיה דר' יהודה דהכא בשם ר' יוסי. ומלתיה דר' יוסי דהכא קתני התם בשם ר' מאיר. כ"כ הר"ש. ומהר"ם כתב דנראה לו. דהתם לקדש. והכא לתרומה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:5:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:3)
+
+
+**מפי ע"ב זקן**. ה"ג והכי איתא נמי (בפ' דלקמן מ"ב. והיא שנויה) במשנה ג' פ"ק דזבחים. ושם פי' הר"ב:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 3:5:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:4)
+
+
+**כדברי בן עזאי כך נחלקו וכן גמרו**. דמדבן עזאי בחדא מחתא מחתינהו לשיר השירים וקהלת. ש"מ שקבלתו היתה שבשניהן היתה מחלוקת אלא שנמנו וגמרו בשניהם שיטמאו את הידים. היינו שעל דברי בן עזאי שנה רבינו הקדוש לדברי ר"ע. שאמר ח"ו לא נחלק אדם מישראל על שיר השירים כו' ואילו גם לבן עזאי לא נחלקו על שיר השירים היה לו לרבינו הקדוש לסדר דברי ר"ע קודם לדברי בן עזאי. אלא לדברי בן עזאי נמי היתה מחלוקת בשיר השירים. כמו בקהלת. וחלק עליו ר"ע בשיר השירים. והעיד רבי יוחנן בן יהושע שכדברי בן עזאי כן הוא. בין לענין המחלוקת. בין לענין הגמר:
+
+
+
+## Chapter 4
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:1)
+
+
+**טמאה מדרס**. לשון הר"ב דעריבה קודם שנסדקה נמי היו רגילים לישב בה. והיתה משמשת ישיבה עם מלאכתה. וזה דבר תימה שא"כ גם קודם שנסדקה תהא טמאה מדרס. שכן תיבה שפתחה מצדה טמאה מדרס. שמשמשת ישיבה עם מלאכתה. כדתנן במשנה ט' פי"ט דכלים ובפ"ך דכלים מ"ב מפרש הר"ב בעריבה זו. שכשנסדקה אינה ראוי' אלא לשכיבה וכשלא נסדקה א"ל עמוד ונעשה מלאכתנו. והר"ש כתב וז"ל טמאה מדרם בת"כ מרבה לה מדכתיב כל כלי. וממעט כפה סאה. מדכתיב אשר ישב. (והעתיקה הר"ב במשנה ג' פ"ך דכלים) והדר קאמר מה ראית לרבות את אלו ולהוציא את אלו. מרבה אני את אלו שמשמשין ישיבה עם מלאכתן. ומוציא אני את אלו שאין משמשין ישיבה עם מלאכתן. כלומר דעריבה קודם שנסדקה. נמי רגילים לישב עליה. ובפ' עשרים דכלים (משנה ב') פירשתי שרגילים ללוש בה וכשנסדקה נמי חזיא ללישה. שהעיסה סותמת הסדק. ואין המים יוצאין ע"כ. מבואר מדבריו דבראשונה הוא סבור. דעריבה זו מכי נסדקה. לא חזיא לשום מלאכה והוקשה לו לשון הברייתא שמשמשים ישיבה עם מלאכתן. וזו אינה ראויה למלאכה כלל. ומש"ה הוצרך לפרש דהא דקאמר שמשמשים ישיבה עם מלאכתן. היינו קודם שנסדקה. ועל כרחינו צריכין אנו לומר דלא שהיו משמשים ישיבה עם מלאכתם. כלומר בשעת מלאכה. דא"כ אף קודם שנסדקה תהא טמאה מדרס. אלא ה"ק שאף ע"פ שהיא נעשית למלאכה. מ"מ עם זה היו רגילים ג"כ לישב עליה. אלא שאין יכולים לעשות בה מלאכה כשיושבים עליה וצריכין שיאמרו לו עמוד ונעשה מלאכתנו. ועיקרה ודאי למלאכה נעשית. ולפיכך קודם שנסדקה אינה טמאה מדרס. אבל אחר שנסדקה ואינה ראויה למלאכה. נמצא שנשארת לישיבה. כמו שהיתה ג"כ מאז מקודם שנסדקה. דחזיא לישיבה נמי. לפיכך כשאינה ראויה עוד למלאכה. נשארת לישיבה וטמאה מדרס. ומיהו משמשת ישיבה עם מלאכתן דגבי תיבה שפתחה מצדה. היינו בשעת מלאכתם. ראויה לישב עליה ג"כ. ואין אומרים לו עמוד ונעשה מלאכתינו. ולפיכך לעולם טמאה מדרס. כך צריכין לפרש לדברי הר"ש הראשונים. והן הנה דברי הר"ב דהכא. אבל הוא פירוש רחוק. שבברייתא ההיא דת"כ שנאו בהדדי. תיבה שפתחה מצדה. ועריבה זו שנסדקה. וכמ"ש הר"ב בפ"כ דכלים משנה ג' ואתרווייהו מסיק מרבה אני את אלו שמשמשים ישיבה עם מלאכתן. וצריך אתה לומר דלצדדין קאמר. והא כדאיתא. והא כדאיתא. ולכך הדר ביה הר"ש מהא. וכתב דבפ"ך דכלים פירש בענין אחר. דאף אחר שנסדקה חזיא ללישה אבל אין מקפידין עוד על מלאכתן ומשמשת ישיבה עם המלאכה. דהיינו שאין אומרים לו עמוד. וכן מפורש בדבריו שם. שכתב* שנסדקה אמר ליה עמוד כו'. אבל כשנסדקה משמשת ישיבה עם מלאכתן. ומ"מ קצת דוחק ג"כ. דעם מלאכתן דתיבה היינו שעושים בה מלאכה. ובאותה שעה הוא יכול לישב עליה. ואילו דעריבה אין נראה שלשין בה והוא יושב עליה. אלא ששוין הן ישיבה ומלאכה. ואין הישיבה נדחית מפני המלאכה. שאין אומרים לו עמוד כו'. והר"ב כתב שם בכלים פ"ב שכשנסדקה אינה ראויה אלא לשכיבה. ולשון הרמב"ם שם אינה ראויה ללוש בה. וראויה לכפתה ולישב עליה כו'. ולפיכך נ"ל שכל מה שנדחק הר"ש. הוא ללא צורך. דמאי דהוקשה לו לישנא דמשמשת ישיבה עם מלאכתן. מעיקרא לאו קושיא הוא. דמשום תיבה שפתחה מצדה. איצטריך למתני הכי. דודאי דהיא ראויה למלאכה. וא"כ מן הדין היה לנו להוציא מדין מדרס. לכד אמר שמשמשת ישיבה עם מלאכתן. והא ודאי דמכ"ש העריבה שאין לה מלאכה כלל אלא ישיבה בלבד. שבדין אנו מרבים אותה לטומאת מדרס. וזו היא דעת הרמב"ם. וכפי' הר"ב דכלים והוא עיקר. ולא כפירושו דהכא. נ"ל:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:2)
+
+
+**שר"ע אומר כו'**. וסתם מתני' דכלים דלא כר"ע. הר"ש:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:2:1)
+
+
+**כל הזבחים כו'**. ברפ"ק דמסכת זבחים שנויה זו הבבא. והבבא שאחריה אמר ר"ש בן עזאי כו' שנויה שם במ"ג:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:1)
+
+
+**עמון ומואב מה הן בשביעית**. לשון הרמב"ם וראוי להוציא התרומה והמעשר בח"ל. (מארצות הסמוכים לא"י. והם מצרים. ועמון ומואב ובבל. וכל זה) מדרבנן. כמו שנתבאר במקומות. תוספתא ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:2)
+
+
+**גזר ר"ט מעשר עני**. כדמסיק טעמא שיהיו עניי ישראל נסמכים עליה. ובדין הוא דאפילו תרומה גדולה לא נתקן. אלא יהא הכל מ"ע. אלא שלא רצו לחלק כל כך משאר שנים. תוספות פ"ק דחגיגה דף ג' (ד"ה עמון):
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:3)
+
+
+**שאתה מחמיר**. לפי שמעשר שני קדש. ומעשר עני חול. הרמב"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:4)
+
+
+**שנאמר היקבע אדם אלהים וגו'**. וסוף הפסוק הביאו את כל המעשר אל בית האוצר וגו' אם לא אפתח לכם ארובות השמים. והריקותי לכם ברכה עד בלי די:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:5)
+
+
+**וכשבא ר"י בן דורמסקית אצל ר"א בלוד**. שר"א לא היה אצל המנין מפני המחלוקת. שע"י כן ברכוהו. כמ"ש הר"ב במשנה י' פ"ה דכלים. כ"כ הרמב"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:6)
+
+
+**אל תחושו למנינכם**. אל יהו לכם שום חשש וגמגום. במה שמניתם ותקנתם. שהרי הסכמתם להלכה. רש"י פ"ק דחגיגה דף ג':
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:3:7
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:7)
+
+
+**הלכה למשה מסיני**. כתב הר"ב לאו דוקא וכו' מיהו בתוספתא משמע דהל"מ ממש קאמר. וכ"כ הר"ש. והא דקתני והנדון שלפנינו מעשה זקנים. היינו מקמי דידעי עדותו של ר"א. והכ"מ בפ"ו מהלכות מתנות עניים [הלכה ה'] תמה על הרמב"ם שכתב הל"מ מהא דקתני מעשה זקנים. ולי נראה דלא מכרעא כלל:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:4:1)
+
+
+**א"ל ר"ג הכתוב אומר לא יבא עמוני ומואבי בקהל ה' וגו'**. ותמיה בעיני. מאי ס"ד דר"ג. וכי לא ידע ר' יהושע מה שכתוב בתורה (עיין מ"ש בשם התוס' במשנה י' פ"ח דזבחים). אף יהודה הגר עצמו מסתמא הואיל ודחק עצמו לבית הועד של חכמים הגדול הזה כבר ידע מה שכתוב בתורה. וא"כ מה עלה על דעת (ר"ג) (כצ"ל הגר) שנסתפק ושאל. ונ"ל דר"ג כבר ידע הספק של בלבול סנחריב ושזאת היתה שאלת הגר ותשובת ר"ג מן הכתוב הוא. מה שיש בפסוק תרי לא יבא. ולכך סבור היה ר"ג. שזהו מה שרצה הכתוב לאסור בזמן מן הזמנים שיהיה ספק עלינו אם אסורים הם. ור"י חשב שאפשר שר"ג סובר ספק אחר. ואתא לאתויי מלא יבא. והשיב שיש להתיר מסנחריב שבלבל כו' וא"ל ר"ג הכתוב אומר וכו' כלומר אף אני יודע בלבולן של סנחריב ועל זה הייתי דורשה מקרא דאתא לאתויי משום דקרא מסייענו ואח"כ חשיב וגו' ואתי שפיר מאי דקאמר וכבר שבו. ומנליה. אבל למאי דפרישית למד כן מיתורא דקרא והשיב לו ר"י דהא לא מכרעא. דהא כתיב ושבתי את שבות בני ישראל וגו' ועדיין לא שבו. ה"נ דשל בני עמון. ויתורא דקרא. לדרשא אחריתא. *[כמו בממזר שכתב (ביה) נמי תרי לא יבא וא"א לומר לאסור ספק. דהא מותר הוא מדאורייתא. כדאיתא פ' י' יוחסין (קידושין דף ע"ג)]:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:1)
+
+
+**וכתב עברי**. פי' הר"ב הכתב הבא מעבר הנהר. ועברית שהוא לשון הקדש ג"כ. ע"ש שכך היה לשונם של בני עבר הנהר וכן פירש"י בפרשת לך לך. אברהם העברי שבא מעבר הנהר. ומ"ש הר"ב אבל הכתב שאנו כותבים וכו' ונקרא אשורי שהוא המאושר שבכתיבות. לפי שאינו משתנה. ולא יפול בו דמיון לעולם לפי שאותיותיו בלתי מתדמות. ולפי שאינו נדבק אות באות בשיטת כתיבתו. ואין כזה שאר הכתיבות. הרמב"ם.
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:2)
+
+
+***[ועל העור**. ואילו לענין כתיבת מגילה דתנן במשנה ב' פ"ב דמגילה על הספר. ופירש הר"ב קלף. ובפ"ח דשבת משנה ג' דתנן העור וקלף כל חד מלתא באפי נפשיה הוא. ולכך צריך לי עיון. אמאי סגי הכא בעור]:
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:1)
+
+
+**צדוקים**. כ' הר"ב המכחישים כו'. ועיין מה שכתבתי במשנה י"א פרק קמא דאבות:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:6:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:2)
+
+
+כתב הר"ב כדתנן בסוף פ"ב דחגיגה:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:6:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:3)
+
+
+**קובלין**. פי' הר"ב מתרעמים. וכתב הערוך והיה כי יצעק אלי (שמות כא) מתרגמינן ארי יקבל קדמי. אקבל קבילתי':
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:6:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:4)
+
+
+***[והרי אומרים עצמות חמור טהורים**. כדתניא בס"פ בהמה המקשה. בנבלתם ולא בעור. ולא בעצמות כו']:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:6:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:5)
+
+
+**שלא יעשה אדם עצמות אביו ואמו תרוודות**. לפי דבריהם היה משיב להם. כדפי' הר"ב בכתבי הקדש. דלפי האמת או בעצם אדם כתוב בתורה. אבל מצאנו כן לפי האמת בעור האדם במשנה ב' פ"ט דחולין:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:6:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:6)
+
+
+**אף כתבי הקדש לפי חבתן כו'**. פי' הר"ב שלא יעשה אדם שטיחין כו' בתוספתא הביאה הר"ש. דומיא דלפי חבתן שלא יעשה אדם עצמות כו' ומשום הכי ליכא לפרושי דר"ל שלא יפסידום העכברים:
+
+
+
+### Mishnah 7
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:7:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:1)
+
+
+**מטהרים את הנצוק**. כתב הר"ב דתנן במסכת מכשירין. פ"ה משנה ט':
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:7:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:2)
+
+
+**שאתם אומרים שורי וחמורי כו'**. כך מצאתי מוגה בנא"י. ולשון הרמב"ם כבר ידעת כי מדינינו כי העבדים שהזיקו אין חייבין אדוניהן בתשלומין *כלל. כמו שכתוב בב"ק (פ"ח משנה ד') נשים ועבדים וקטנים פגיעתן רעה. החובל בהן חייב. הן שחבלו באחרים פטורים. ואמנם היות האדם חייב כשהזיקה בהמתו. הוא לשון התורה כי יגח שור וגו' וכי יבער איש וגו' הרמב"ם:
+
+
+
+### Mishnah 8
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:8:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:1)
+
+
+**בגט.** כתב הר"ב שהיו מונים כו' בסוף הגט כותב. כדת משה וישראל. וכדתנן במשנה ה' פ"ח דגיטין. אבל בריש ר"ה מפרש הר"ב דבכל שטרות כותבין. וכ"פ הרמב"ם בכאן. בהיותכם כותבין אותן. בשטרותיכן כו' ולשון גט כבר בארתיו בריש מסכת גיטין. שכל השטרות נקראו כך:
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:8:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:2)
+
+
+**שאתם כותבין את המושל עם השם בדף וכו'.** אמרו לו חכמים כי אין זה גרעון לשמו של מרע"ה. ואין בזה גדולה לאותו המושל שאנו כותבים (ג"כ) בתורה. ה' עם פרעה. ולא די בזה אלא שעוד נקדים שם פרעה כו' (הרמב"ם):
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:8:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:3)
+
+
+**וכשלקה מה הוא אומר כו'.** כתב הר"ב כדי שלא להשלים כו' וה"נ בסוף מ"ק והא דבסוף פיאה מסיים כי השוחד יעור. הא תני וגו' ולא על אותו הפסוק בלבד נתכוין. אלא הוי גומר עד שלא תעמוד בדבר רע דבתר הך קרא סמך צדק צדק תרדוף למען תחיה וגו':
+
+
+###### Tosafot Yom Tov on Mishnah Yadayim 4:8:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:4)
+
+
+סליק מסכת ידים
+
+
+
+---
+
+# Tosafot Yom Tov on Mishnah Tevul Yom
+
+תוספות יום טוב על משנה טבול יום
+
+Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
+
+Sections: Paragraph
+
+Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 71, License: Public Domain)
+
+
+## Mishnah Tevul Yom, Introduction
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom, Mishnah Tevul Yom, Introduction 1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/s/Mishnah%20Tevul%20Yom,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/s/Mishnah%20Tevul%20Yom,%20Introduction/r/1)
+
+
+סידור אחר זבים. טבול יום. כמו שאמר הכתוב. זאת תורת הזב. ואשר תצא ממנו ש"ז. הרמב"ם. וסתם טבול יום של בעלי קרויין דשכיח ותקנת עזרא תוכיח.
+
+
+
+## Chapter 1
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:1)
+
+
+**המכנס חלות וכו' בש"א וכו'**. כ' הר"ב דלא חשיב להו בהדי הני דלקמן. משום דחלות לב"ה וכו' וכ"כ הר"ש. ומסיים מהר"ם והא דנקט טבול יום משום רבותא דב"ש. דאפילו בטבול יום הוי חבור. ע"כ *(וכיוצא בזה רבותא לב"ש כתבתי בשם הראב"ד במשנה ג' פרק קמא דמכשירין. ושם פ"ד משנה ה' להרמב"ם) ולא פירשו טעמא מאי מחלקין בין חלות לאינך והרמב"ם לא פירש כן אלא דהא דלקמן ומודים וכו' אחלות נמי קאי. וכן כתב בחבורו (ריש) פ"ח מהט"א. ואולי שבבית המדרש נשאלה שאלה זו בפניהם ואפליגו בה. והדר נשאלו האחרות ביחד. וסדרן רבינו הקדוש כן כל שאלה בפני עצמה. נ"ל:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:2)
+
+
+**וקולית של מים**. כתב הר"ב הקצף והרתיחה שעולה במים קולית שמה. וכ"כ הר"ש. גם הרמב"ם מפרש כן. וכתב שקולית הוא שנקרא כן (על שם שהוא) כמו גלגלת הראש ועי' בפי' הר"ב משנה ה' פ"ט דחולין והראב"ד פי' (שם) קולית כד ששואבין בו מים. (עיין בפי' הר"ב משנה ג' פ"ג דפרה. ומ"ש שם) ויש נקב בשוליה שהרוח נכנס בו ומבעבע את המים. וטבול יום שנגע באותו בעבוע. אינו חיבור למים. ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:3)
+
+
+**הראשונה**. פי' הר"ב שרתיחה ראשונה וכו' וז"ל מהר"ם פי' שברתיחה ראשונה עדיין לא נמוחו הגריסין לתוך המרק והוי צלול. והנוגע ברתיחה לא הוי כנוגע בגריסין. אבל ברתיחה שניה אז נמוחו הגריסין ונעשה המרק עב וחשיב חבור. והנוגע ברתיחה למעלה כנוגע בגריסין עצמן. ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:4)
+
+
+**רבי יהודה אומר אף של אורז**. ולא כתב הר"ב הלכתא מאי כדכתב במתניתין דלקמן בפי' דפליג נמי ר"י. וכתב דאין הלכה. גם בפי' הרמב"ם לא נמצא פסק הלכה במשנה זו. ונראה מזה דס"ל דליתא פלוגתא בדר"י. אלא ר"י היתה קבלה בידו דבהא נמי פליגי ות"ק לא שמיע ליה. אבל לא פליג. ואע"ג דבל' פלוגתא נשנה. לא קשיא. שהרבה נמצאים כן. וכתבתי קצתם בפרק בתרא דבכורים. ובחבורו פ"ט מהט"א פסק לדר"י. ואזדא תמיהת הכ"מ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:5)
+
+
+**קלות**. פי' הר"ב ראשון. וכ"כ הר"ש. ועיין בר"פ דלקמן ומל' הרמב"ם פ"ו מהמ"א משמע דקלות אותן שהן מד"ס השנויין בסוף מס' זבים:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:1)
+
+
+**רבי יהודה אומר אף של טופח**. כאן דנחית ת"ק למתני בקטנית כדקתני ושל עדשים. משמע ליה להר"ב והרמב"ם דדוקא של עדשים ולא של טופח קאמר. ואתא ר"י ופליג. ולפיכך כתבו דאין הלכה כמותו. וכן בחבורו [רפ"ח מהט"א] לא העתיק לדר"י נ"ל:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:2)
+
+
+**טופח**. פי' הר"ב מין קטנית ועיין בפירושו למשנה ג' פ"ה דפיאה:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:1)
+
+
+**וגרגר מלח קטן**. ל' מהר"ם. וק"ל שהרי לא פירש שיעור הגרגר בכמה נקרא קטן. ונראה דכולה ר"י היא ומפרש דכל שהוא קטן כל כך שהוא נאכל עמו. בין מסמר. בין גרגר. הוו חבור. והיינו נמי טעמא דחרחור פחות מכאצבע דנאכל עמו. אבל יתר על כן גורדין מן הככר. ובסיפא מפרש ר"י דכל גרגיר של מלח. או מסמר שהוא גדול כל כך שאינו נאכל עמו לא הוי חבור. והיינו נמי טעמא דחרחור יתר מכאצבע. עכ"ל. אבל הר"ב והרמב"ם כתבו כאן וכן לקמן דאין הלכה כר"י. ש"מ דס"ל דלאו כולה ר"י היא. ונ"ל דלדבריהם קטן. לפי ראות עיני החכם המורה:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:2)
+
+
+**פחות מכאצבע**. להרמב"ם קאי נמי אמסמר. ועיין במתניתין דלקמן:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:1)
+
+
+**והתורמוס**. ל' מהר"ם. נ"ל שמדביקים אותו על הלחם לסימן ואינו נאכל עמו. כי אינו נאפה עם הלחם עד שיבשלוהו ז' פעמים. כי קשה הוא ביותר וגדול כ"כ שאינו נאכל עם הלחם. ע"כ. ופי' תורמוס ברפי"ח דשבת:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:2)
+
+
+**יתר מכאצבע**. איכא למידק דקשיא רישא אסיפא. דברישא קתני פחות מכאצבע חבור. הא כאצבע אינו חבור. והכא קתני יותר מכאצבע אינו חבור הא כאצבע חבור. והרמב"ם בפ"ח מהט"א [הלכה ב'] העתיק כלשונם. וצ"ע. ומצאתי למהר"ם שכתב די"ל דה"ק פחות מכאצבע הוי חבור הא כאצבע נעשה כיתר מכאצבע. ע"כ. ומהר"ר וואלף וורמייזא תירץ דכאצבע הוי חבור בשאר טומאות. ולא הוי חבור בטבול יום. ועיין במשנה דלקמן:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:1)
+
+
+**השעורה כו' בזמן שאינן קלופים**. מסיק הר"ש דהא דדרשינן על כל זרע וכו' וכדרך שבני אדם מוציאין חטה בקליפתה ושעורה בקליפתה (וכמ"ש הר"ב בריש מסכת עוקצים) דשעורה בקליפתה נקט משום שאר טומאה לרבנן. דמיטמו מדרבנן. ע"כ. ומהר"ם כתב וז"ל ושמא הכא [איירי] בקליפתה החיצונה. דיש לשעורה ולכוסמת שתי קליפות. ורגילים היו לשרותן במים להסיר הקליפה החצונה. והיינו חושלא שבגמרא. ולאחר שהסירו קליפה החצונה. היו רגילים אז לזורעה. ולהכי קליפה החצונה לא חשיבא שומר מדאורייתא. אלא מדרבנן גזרו אטו קליפה הפנימית לרבנן בשאר טומאות. אבל בט"י דקלשה טומאתיה לא גזרו. ולר"מ לא גזרו על קליפה החצונה כלל. ע"כ. ולדבריו מתני' מיפרשא לענין חבור. וכ"כ בהדיא:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:2)
+
+
+**בזמן שאינן קלופים**. כתב הר"ב שאין ב"א אוכלים כו' ודבר שאינו מאכל אדם כו' כדתנן רפ"ג דעוקצים:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:3)
+
+
+**התיאה וכו'**. מיני זרעים הם ואשאינן קלופים קיימי. מהר"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:4)
+
+
+**והחלתית**. פי' הר"ב דלא חשיב מאכל אדם ופעמים מערבין מהן מעט עם המזון. וכ"כ הרמב"ם. אבל בפ"ך דשבת משנה ג' פירש"י דנוהגים לאוכלו במקומות הקרים. *[ועיין בפי' הר"ב במשנה ד' פ"ג דעוקצים]:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:5)
+
+
+**רי"א**. וכתב הרמב"ם שאין הלכה כמותו. ועיין בר"פ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:6)
+
+
+**טהורים בטבול יום**. כתב הר"ב אם הם של תרומה. לא ידעתי אמאי דייק לפרושי הכא דאם הם של תרומה. דהא כולה פירקין ודאי בשל תרומה מיירי:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:7
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:7)
+
+
+**הקצח**. כתב הר"ב מין זרע שחור ובלע"ז נייל"ו וכו'. ועיין בפירושו מ"ו פ"ג דעוקצין. וכן בעדיות פ"ה מ"ג ומה שכתבתי שם [ד"ה הקצח]:
+
+
+
+## Chapter 2
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:1)
+
+
+**כמשקין שהוא נוגע בהן**. לשון הר"ב כמשקין של תרומה שהוא נוגע בהן דלחולין טהור לגמרי ולקדש מטמא כדתנן במ"ו פרק בתרא דנדה. כ"כ הר"ש. וכבר כתבתי שם דהיינו אליבא דאבא שאול דלא כחכמים דמשנה ה' פי"א דפרה דפליגי וסברי דאף לקדש אינו מטמא אלא פוסל בלבד. והכי סתים לן תנא ברפ"ב דמעילה. ומ"ש הר"ב דטבול יום פוסל כו' עיין במשנה דלקמן:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:2)
+
+
+**בין קלין בין חמורין**. פי' הר"ב קלין שרץ. חמורין זב. דהכא ליכא לפרושי קלין ראשון. *(כדפי' הר"ב ברפ"ק) דאין לך בעל חי טמא שמשקין יוצאין ממנו שיהא ראשון. וא"ת ולימא קלין שרץ וזב. וחמורין מת שהוא אבי אבות הטומאה. הא מלתא אתמר בגמרא פ"ו דחולין דף פ"ח ואמרו דבמת לא גזרו רבנן במשקין (חוץ מדמו דבהדיא כתיב נפשות מת כי הנפש הוא הדם כדאיתא ברפ"ב דאהלות) דבדילי אינשי מיניה. אבל זב דלא בדילי אנשי מיניה גזרו על משקין היוצאין ממנו להיות תחלה. חוץ ממעינותיו שהן מד"ת והן אב הטומאה כדתנן הכא:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:2:1)
+
+
+**שספק טבול יום פוסל את התרומה**. פי' הר"ב כגון ב' ככרות לפניו כו' כדתנן במשנה ד' פ"ב דידים:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:1)
+
+
+**המקפה**. פי' הר"ב תבשיל קפוי כו' מלשון קפאו תהומות הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:2)
+
+
+**והשום והשמן**. דרך העם לדוך השום בשמן וייטב בו התבשיל. הרמב"ם. ומתישב בהכי דלא תידק מה שדקדק הר"ש דמדקתני הכא לא פסל אלא מגעו. ובמתני' דלקמן קתני לא פסל אלא שמן. וגם התם קתני שהשמן צף על גביהן. והכא לא קתני. ורוצה לדקדק מזה דהכא ליתא לשמן בעין. ובמה שפי' הרמב"ם ניחא. דהא השמן מתערב עם השום הנידוך עמו ואינו צף. אבל לעולם השום עם השמן שעמו הם בעין. וכך הסכימו ג"כ התוס' דפסחים פ"ג דף מ"ד דמתני' כשהם בעין מיירי. וכדמות ראיה לפי' הרמב"ם מדקתני ואם היה השום מרובה ולא קתני נמי השמן. אלא השמן מתערב עם השום. ולא קתני ברישא השום והשמן אלא שדברו חכמים בהווה:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:3)
+
+
+**הולכין אחר הרוב**. לשון הר"ב ודין הכל כדין תרומה. וכ"כ הרמב"ם. ונראה דדוקא לחומרא ס"ל דהולכין אחר הרוב. ואסיפא המקפה של חולין קאי. ולא להקל כשהמקפה של תרומה דרישא. אבל בחבורו פ"ח מה' ט"א (הלכה י"ג) סתם וכתב כלשון המשנה. ואפשר לומר דמשום דדברי ר"י אמורין *כשהשום (והמקפה) (והשמן צ"ל) של תרומה. להכי אסברה לה נמי בשל תרומה. אבל ה"ה אי הוה איפכא. דהולכים ג"כ אחר הרוב:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:4)
+
+
+**אר"י אימתי כו'**. ביאור ר"י קיים וכמוהו ראוי לעשות. הרמב"ם. שבכל מקום ששנה ר"י אימתי לא בא לחלוק אלא לפרש. כמ"ש הר"ב במשנה ב' פי"ח דשבת:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:4:1)
+
+
+**המקפה והחמיטה**. פי' הר"ב דרכן היה להניח החמיטה שהיא עוגה דקה בתוך המקפה. וכן פירש הר"ש. אבל הרמב"ם בפ"ח מהט"א (הלכה י') כתב מקפה של חולין. או רקיק של חולין:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:1)
+
+
+הקיפה פי' הר"ב התבלין והמרק כו' עיין מ"ש בפ' ג' דזבחים משנה ד' [ד"ה הקיפה]:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:2)
+
+
+**שניהם חבור זה לזה**. לשון הר"ב ובין שנגע כו' פסל* הכלי וכן לשון הר"ש. גם הרמב"ם כתב כן. ומסיים וכבר ביארנו בפתיחה. כי טבול יום יפסול הקדש (ג"כ) כמו התרומה ע"כ. וכבר כתבתי בזה בריש פרקין:
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:6:1)
+
+
+**חבית ששקעה לתוך בור של יין**. פי' הר"ב והיין שבבור חולין. וכ"פ הר"ש. אבל הרמב"ם מפרש דהכל תרומה. ואם נגע משפה ולחוץ לא פסל אלא יין שבבור. וכל מה שבתוך החבית טהור. וכאלו היה נפרד מן היין שבבור. ע"כ. אך בתוספתא שהביא הר"ש נראה כפירושו. שאין כאן תרומה אלא מה שבחבית וכך הם דברי הרמב"ם בחבורו פ"ח מהלכות ט"א:
+
+
+
+### Mishnah 7
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:1)
+
+
+**טמאה תמהני דפסולה הוה ליה למתני**. וצ"ע:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:2)
+
+
+**מן הצדדים כו' טהורה**. כתב הר"ב ואין פסול אלא מה שנגע. וכ"כ הרמב"ם. וכתב שכן נתבאר בתוספתא. ע"כ. וצריך לחלק דלא אמרינן בסיס ונמשך אלא במפיה ומשוליה. הואיל והכל הוא בסיס או נמשך. משא"כ מהצדדין אע"פ שמה שלמטה הוא בסיס. ומה שלמעלה הוא נמשך. הואיל ואין הכל שוה. אינו חבור כלל. כך נ"ל. אבל הר"ש הביא סוגיא רפ"ד דע"ז דף נ"ט תרי לישני דרב פפא. ולישנא קמא כדאמרן. ולישנא בתרא דמה שלמעלה הואיל ונמשך הוי חבור. ונ"ל דטעמא דיותר מסתבר להיות חבור מה שנמשך. ממה שיהיה חבור לפי שהוא בסיס. שהנמשך דבוק כולו מקרי טפי.
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:3)
+
+
+**ונגע טבול יום בקלוח כו'**. כתב הר"ב דקלוח לא חשיב חבור לכלים. כמו הנקב שבצדה. ולשון הר"ש *(לא חשיב) חבור למה שבכלים כמו מה שבצדה. והמגיה כן בלשון הר"ב לא הפסיד:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:4)
+
+
+**יעלה באחת ומאה**. כתב הר"ב מטעם בטול. וכדתנן במשנה ד' פרק ה' דתרומות. ומ"ש הר"ב ודוקא במגע טבול יום כו' אבל בשאר טומאות קא הדר מה שבקלוח ומטמא כו' כ"כ הר"ש וקשיא לי דנצוק אינו חבור סתמא תנן בספ"ח ממסכת טהרות. ותו דבמתני' דלקמן מטהרים אפילו באב הטומאה. ומטעם דנצוק אינו חבור. ודוחק להעמידה בכגון דהנהו דמתניתין ט' וי' פרק ה' דמכשירין וצ"ע:
+
+
+
+### Mishnah 8
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:8:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:1)
+
+
+**בעבוע שבחבית**. פי' הר"ב וכשהחבית מלאה משקין וכו' וכן בפי' הר"ש בלשון האחר שבגליון גם הרמב"ם פי' כן והקשה הראב"ד בספ"ט מהט"א דאם לנגיעת המשקים מה צורך להיותו אב הטומאה. והלא אף טבול יום פוסל אותם ופוסל לכל מה שבחבית. ותירץ הכ"מ די"ל דלרבותא דסיפא נקטיה. שאע"פ שהוא אב הטומאה אם נגע באבעבוע לא נטמאו משקים שבחבית ע"כ. אבל הראב"ד דקדק עוד מל' המשנה טמא וטהור ולא אמרו טמאה וטהורה. אלא על האבעבוע עצמו אמר וללמד אם יכנס שרץ באוירו. וקאמר שאם הנקב החיצון הוא מלמעלה והפנימי מלמטה. שהבעבוע טמא מאוירו כי הוא חשוב לו כפתח לפי שהמשקים באין לאבעבוע דרך העליון לתחתון. ואפשר שגם החבית טמאה. אבל כשנקב החצון למטה שאין המשקים שנכנסים שם נשארים בו. ואין נכנסים לחבית עד שעולין למעלה. אין זה הנקב חשוב להיותו פתח לא לחבית ואף לא לעצמו. ואינו מטמא באוירו דרך אותו הנקב. והתורה אמרה כל כלי פתוח. שהטומאה קודמת לפתחו וזה אינו פתחו ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 2:8:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:2)
+
+
+**בין מלמעלה בין מלמטן**. ובנ"א ל"ג ויש ליישב גי' הספר דכלומר בין שהבעבוע למעלה בחבית בין שהוא למטה:
+
+
+
+## Chapter 3
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:1)
+
+
+**כל ידות האוכלים כו'**. תנינן להו במס' עוקצין:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:2)
+
+
+**רמ"א אם אוחז בגדול והקטן עולה עמו**. ואע"פ שאם אוחז בקטן אין הגדול עולה עמו. אפ"ה הרי הוא כמוהו. ובגמרא דפרק העור והרוטב (חולין דף קכ"ח) מייתי ליה בלישנא אחרינא. רמ"א אם אוחז בקטן וגדול עולה עמו. הרי הוא כמוהו. ורמי ליה אדר"מ דהתם גבי אבר ובשר המדולדלים דמשמע דס"ל אוחז בקטן ואין גדול עולה עמו הרי הוא כמוהו ואמר רבי יוחנן מוחלפת השיטה. פירש"י כאן בטבול יום החליף ר"מ שטתו. אבל בעלמא ס"ל אוחז בקטן ואין גדול עולה עמו הרי הוא כמוהו. ותמהו התוספות דלגירסת המשנה דטבול יום מאי פריך וכו'. ובעיני נראה דגירסתנו שבמשנה לבתר שהחליפה ר' יוחנן היא. ולא הוי הפירוש מוחלפת השטה. כמו שמפרש רש"י שהחליף שטתו כו'. אלא צריך להחליף השטה קאמר. ודר"מ בטבול יום נמי ס"ל אוחז בקטן ואין גדול עולה עמו. הרי הוא כמוהו. ומשם ולהלן הוחזקו לגרוס בדברי ר"מ. כמו שהיא הגירסא לפנינו:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:2:1)
+
+
+**וביצה טרופה**. לשון הר"ב שנתערב החלבון והחלמון יחד. דאם היא שלימה שלא נטרפה. והרי היא דומה *(לטבעת) [לכובע כצ"ל] שהביצה שאינה טרופה עגולה כמין (טבעת) [כובע] אינה חבור. מפני שהיא נשמטת והולכת לכאן ולכאן. הראב"ד בפירוש מ"ד פ"ב דעדיות:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:1)
+
+
+**חוט של ביצה**. ל' הר"ב וביצה זו מתבשלת עם התרומה שנפסלה בטבול יום וכן ל' הר"ש *כלומר שהתרומה נפסלת בטבול יום. ואם נגע כו':
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:2)
+
+
+**רי"א חוט וכל שנקלף עמו**. פירש הר"ב ולא יותר ור"י לקולא. והכי מוכח בתוספתא הביאה הר"ש. וכך לשונה. רי"א אף מן השפה ולפנים כל שנקלף עמו חבור. וכל שאינו נקלף עמו אינו חבור:
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:1)
+
+
+***[שנדמעה**. וכי הא דתנן במשנה ד' פ"ק דחלה. הר"ש. ועיין לקמן]:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:2)
+
+
+**אינה נפסלת בטבול יום**. כתב הר"ב דבתר עיסה כו' אע"ג דאסורה לזרים כדתנן בפ"ב דערלה (מ"ו) הר"ש:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:4:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:3)
+
+
+**לא פסל אלא מקום מגעו**. ולא מבעיא בדמוע דרבנן. (כמ"ש בסוף פ"ק דחלה) אלא אפילו בנתחמצה בשאור של תרומה. אע"ג דמדאורייתא טעם כעיקר (כמ"ש ברפ"ו דנזיר) מ"מ בתרומה הא לא נגע. והכא לא שייך למתני ואם היה השאור מרובה כדקתני גבי שום של תרומה במשנה ג' פרק דלעיל. עיין מ"ש במשנה ח' פ"ח דטהרות:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:5:1)
+
+
+**רע"א כו'**. ובמתני' דלעיל פסק הר"ב כר"ע וה"ה הכא דמידי הוא טעמא אלא משום דהלכה כר"ע מחבירו. וה"ה נמי הכא. ובפירוש הרמב"ם כתוב גם בכאן דהלכ' כמותו:
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:1)
+
+
+**טהור פי' הר"ב לא הוכשר**. וכן פי' הרמב"ם. ומסיים כבר ידעת (ממס') מכשירין כי שם הרבה משתמשים בלשון טמא וטהור. בענין מוכשר ואינו מוכשר. ע"כ. אבל הר"ש מפרש למתני' לענין טומאה ובטהור שאכל בידים מסואבות לא אמרינן שנטמא לחלוח הרוק שעל האוכל בידיו מסואבות וטימא הבגדים והתרומה. שהמשקה ההוא לא חשבו ולא מטמא כרבי יהודה דספ"ח דכלים. ע"כ. ואין להקשות דא"כ ה"ל למתני טהורים וטמאים דיש לפרש טהור הכל וטמא הכל:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:2)
+
+
+**כל שהוא רוצה למוץ כו'**. משמע דתרתי בעינן. ואילו בסיפא כל שאינו רוצה למוץ משמע דברוצה למוץ לחודא סגי. אבל הרמב"ם בספי"ד מהל' ט"א העתיק וכל בוי"ו. וכן בסיפא ועיין במשנה ג' פ"ב דעוקצין:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:3)
+
+
+**טמא**. פי' הר"ב הוכשר כו' דהא אחשביה. וא"ת והא מרישא שמעינן לה דטהור שנגס. וי"ל דאי מרישא ה"א *שהיה אוכל פת ודבר יבש שאין בו לחלוח אבל זיתים ותמרים לא קמ"ל. נ"ל מהר"ם:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:4)
+
+
+שמשקין של טמא כו' כדתנן בריש מסכת מכשירין:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:5)
+
+
+**וחכ"א אין טבול יום טמא**. חכמים היינו ת"ק אלא טעמא קאמרי ומצאתי למהר"ם שכתב וז"ל תימה לי חכמים היינו ת"ק י"ל משום דר"מ מייתי ראיה שבזה הלשון קבל שמשקין של טמא מכשירים כו' וט"י נמי טמא הוא ומהדרי ליה רבנן אדרבה משם ראיה דידן דלא אמרו אלא משקים של טמא. וט"י לא איקרי טמא סתם. ע"כ:
+
+
+
+## Chapter 4
+
+
+### Mishnah 1
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:1:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:1)
+
+
+**מפרישין ממנו תרומת מעשר בטהרה**. כתב הר"ב ואע"ג דהאי מעשר טבול לתרומת מעשר שבו. לענין שני ושלישי הטבל כחולין. וכן לשון הרמב"ם. וה"פ לענין שני שעושה שלישי דהא לא משכחת בתרומה רביעי. וא"כ למאי נ"מ נקט שלישי. ולשון הר"ש לגבי טבול יום ושני. ולידים מסואבות דמתניתין נקט להו שני. ואע"ג דט"י עצמו נמי שני הוא:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:1:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:2)
+
+
+**מפני שהוא שלישי**. פי' אוכל מעשר:
+
+
+
+### Mishnah 2
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:1)
+
+
+**בכפישה או בנחותא**. פי' הר"ב כלים שאינם מקבלין טומאה. ולא הויא כאותו כפישה דתנן במשנה ז' פ"ה דאהלות שפירש הר"ב סל גדול מחזיק מ' סאה. דלאו אורחא דמלתא למתני שתקח כלי גדול כל כך לחלה אחת קטנה. וכן בערוך משמע דהך דהכא לא הוי כמו ההיא דהתם. ואולי דהיינו גי' הספר בכפישה מצרית. אבל בס"א ל"ג לה וכן בגמרא דנדה דף ז'. והר"ש כתב כלים שאין להם בית קבול כגון נסרים. כ"כ רש"י בנדה. וכתב עוד בתשובת רב האי ראיתי אנחותא נסרים לווחים שמנסרים הנגרים ומשפין הלווחים. ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:2)
+
+
+**ומקפת**. לשון הר"ב מקרבת לכלי אצלה. וכן ל' הר"ש. וכלו' אצלה אצל העיסה. ל' הרמב"ם ותשים הכלי עם העסה בכלי אחד והוא ענין אמרו. ומקפת. ועיין לקמן:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:3)
+
+
+**וקורא**. והרמב"ם העתיק וקוראה. והכי איתא במתני' ז' פרק בתרא דנדה:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:4
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:4)
+
+
+**וקורא לה שם**. כתב הר"ב ולא חשיב מוקף אא"כ הוי סמוך בשעת קריאת השם. והא דבספ"ב דחלה משמע דא"צ שיהא מוקף אלא בשעת נטילה מההיא דכתבתי התם בשתי עיסות אחת טהורה ואחת טמאה דמניח אפילו כביצה באמצע ולא חיישינן שמא אחר שקראה שם תגע והא ודאי דצריך שלא תהא על הכביצה בשעת קריאת שם דאל"כ הא נגעה. תירץ הר"ש דהתם כגון דאמר בשעת חבורו לאחר שיהא מופרש ומובדל יהא חלה. כה"ג מוקף הוא כיון דאמר בשעת חבורו אע"פ שלא חל עליו שם חלה עד שהופרש. א"נ הכא דוקא דמפסיק מנא לא חשיב מוקף. אע"פ שהפרישתם מתחלה לשם כך ובירו' דחלה משמע כפי' הראשון:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:5
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:5)
+
+
+**מפני שהוא שלישי**. פי' העסה:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:6
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:6)
+
+
+**והשלישי טהור לחולין**. כתב הר"ב דטבול יום דין שני יש לו. לעיל ה"ל לפרש הכי אלא דהך מתני' בגמ' דנדה פ"ק (דף ז') מייתי לה ומפרש עלה דשאני טבול יום ועמ"ש בפרק בתרא דנדה מ"ז ועוד במשנה ב' פ"ג דחלה:
+
+
+
+### Mishnah 3
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:3:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:1)
+
+
+**עריבה כו'**. כתב הר"ב לעיל אשמועינן ט"י באדם כו' וכ"כ הר"ש ומהר"ם כתב דלא תימא דבעריבה אסור שמא תשכח ותקרא לה שם בעריבה. דיותר היא נזכרת בטומאת עצמה מבטומאת העריבה ע"כ:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:3:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:2)
+
+
+**מקפת**. לפי ל' המשנה ה"ל למתני ה"נ ומקיפין.
+
+
+
+### Mishnah 4
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:4:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:1)
+
+
+**אבן אמר הרי זו תרומת מעשר**. כן הגי' בס"א. והרמב"ם העתיק הרי זה ופי' הרי זה הלגין ולפ"ז בתר הכי נמי גרס ה"ז תרומת מעשר:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:4:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:2)
+
+
+**לא אמר כלום**. דאין מערבין בטבל כדתנן במשנה ב' פ"ג דעירובין:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:4:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:3)
+
+
+**נשברה החבית**. כלומר ונפסד המעשר ונאבד מן העולם:
+
+
+
+### Mishnah 5
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:5:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:1)
+
+
+**בראשונה היו אומרים מחללים כו'**. אחר שזכר קצת מעניני התרומות והמעשרות וההלכות שנתחדשו בה אמר בראשונה וכו'. הרמב"ם. והר"ב והר"ש מפרשים טעם אחר בסוף מתני' דלקמן ולא ישרו דבריהם בעיני כמו שאוכיח שם בס"ד:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:5:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:2)
+
+
+**מחללין על פירות ע"ה**. פי' הר"ב מחללין מעשר שני על פירות ע"ה ואין חוששין שמא הפירות של ע"ה מעשר הן וכו'. וכן פי' הרמב"ם ונראה דמיירי בפירות של ע"ה או במעותיו והן בידו דאילו ביד ע"ה הרי אין מוסרין לו מעשר שני אלא דדמאי כדמוכח מתני' ג' פ"ג דדמאי ואיכא למידק אמאי בראשונה לא אמרו אלא על הפירות בלבד ולא על המעות ולפי הסברא טפי איכא למיחש בפירות שהן של מעשר שני ממאי דאיכא למיחש במעות שבמעות עצמם לא שייך מעשר אלא ע"י חלול והר"ש מפ' דמתני' בחבר שיש לו מעות של מ"ש של דמאי איירי כי ההיא דתנן במס' מ"ש פ"ג מי שהיה לו מעות מ"ש בירושלים וצריך להם פי' להוציאם לדברים אחרים ולחבירו פירות אומר לחבירו הרי המעות האלו מחוללין על פירותיך. נמצא זה אוכל פירותיו בטהרה. כלומר בקדושת מעשר. כדכתיב (דברים כ״ו:י״ד) לא אכלתי ממנו וגו' בטמא. והלה עושה צרכיו במעות. ולא יאמר כן לע"ה אלא בדמאי לפי שאין מוסרים מ"ש של ודאי לעם הארץ. שלא יזלזל בו. אבל בדמאי הקלו. והשתא מתני' דהכא בכה"ג איירי שמחללין מעות של דמאי על פירות עם הארץ. אבל פירות של דמאי דבגבולין (דפירות מעשר בירושלים אין נפדין). אין מחללין על מעות ע"ה. דבמעות חיישינן טפי דלמא אתא לזלזולי ומפיק להו. ע"כ. ומתוך דברי הרמב"ם שבחבורו פרק ח' מהלכות מעשר שני (הלכה י"ג) אפשר שגם הוא מפרש כן. שסמוך למשנה זו דמעשר שני שהביאה הר"ש העתיק מיד להך דהכא. משמע דאדלעיל מיניה קאי לומר שמה שהתירו בדמאי לומר כן לע"ה שהתירו כן בין בפירותיו בין במעותיו ולא חשו שמא הן של מעשר. וי"ל לדבריהם דלהכי חשו בראשונה ולא התירו במעותיו. לפי דבפירות כיון שאין רגילים לזלזל בהם. אלו היו של מעשר היו אומרים כבר הם מעשר. ואין לחלל בהם. שאע"פ שמפני הדין דאין מעשר מתחלל אמעשר אפשר דלא ידעי דלאו כ"ע דיני גמירי. אבל נחשב בעיניהם זה שהיא זלזול במעשר:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:5:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:3)
+
+
+בראשונה היו אומרים היוצא בקולר כו' שנויה כבר במשנה ה' פ"ו דגטין:
+
+
+
+### Mishnah 6
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:6:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:1)
+
+
+**הכדומין האשקלונים כו'**. שנויה כבר במסכת כלים פי"ג:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:6:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:2)
+
+
+**ועל כלן כתב הר"ב בתוספתא מוכח דאכל הנך מילי דמתני' קאי רבי יהושע מהאשה שהיא טבולת יום ע"כ וכו'**. כ"כ הר"ש. ומסיים ובהדיא קתני בתוספתא מילתיה דר"י אאשה ועריבה. ע"כ. וקשיא לי דלתני נמי אאוכל מעשר דר"פ. דהויא דומיא דאשה ועריבה. ודקדקתי בתוספתא פ"ב ולא ראיתי שם כי אם אשה בלבד ותו לא מכל מה שנשנה בזה הפ' כלל מראשו ועד הכא. אבל נשנה שם הרבה ממה שנשנו במשניות דפ"ב ופ"ג. ולפיכך נראה יותר דהאי ועל כלן דהכא לא נשנה אלא אהני דהכא במשנה זו. וכמו שהיא שנויה ג"כ בכלים. והתם עיקר. והכא אגב גררא. וכדכתב הרמב"ם שהחזירה בכאן משום דבר חדש שבה (כמו) מאמר הקודם חזרו לומר. ע"כ:
+
+
+
+### Mishnah 7
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:7:1
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:1)
+
+
+**על מנת שתעלה שלום.** שלום מן כו'. וכן העתיקו הר"ב והר"ש. וכך דרכן של בני אדם לומר לשון שלום על כל צרה שלא תבא. והרמב"ם פ"ד מהלכות תרומות העתיק שלם שלם מן כו':
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:7:2
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:2)
+
+
+**רבי יוסי אומר אף מי שהיה בו דעת להתנות.** פי' הר"ב כלומר שהיה בדעתו וחשב בלבו להתנות ושכח ולא התנה. וכן פי' הר"ש. אם בלבו היה להתנות אע"פ שלא התנה. ע"כ. וקשה לי מאי טעמייהו דרבנן דהא פיו ולבו שוין בעינן. כדתנן במ"ח פ"ג דתרומות. ונ"ל דהיינו דדייק הר"ב וכתב ושכח ולא התנה. דודאי אם היה בלבו בשעה שתורם. דאף רבנן לא פליגי. אלא כי קא מיפלגי כששכח בשעה שתורם. וס"ל ר"י דאפ"ה הואיל ובדעתו היה כך קודם לכן. אף ע"פ שעכשיו שכח. אזלינן בתר דעתו שהיה לו מעיקרא כשרצה לתרום. וכתב עוד הר"ש א"נ חכם ובר דעת שיודע שראוי להתנות על כך. ע"כ. וזה נראה יותר. דאילו היה בדעתו אע"פ ששכח מודו רבנן דאזלינן בתר דעתו דמעיקרא כשרצה לתרום. ורי"א שאפילו לא עלה על דעתו מעולם. אלא דאנן ידעינן ביה שהוא חכם ובר דעת שיודע שראוי להתנות כן. אע"פ שעל תרומה זו לא עלה בדעתו מעולם. הואיל וכבר ידע שראוי להתנות. לב ב"ד מתנה על כל היודע. שיהא כאילו היה כן בלבו עכשיו על תרומה זו. אבל עם מי שאינו בר דעת. מודה ר"י דאין תנאי ב"ד מועיל לו:
+
+
+###### Tosafot Yom Tov on Mishnah Tevul Yom 4:7:3
+
+[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:3)
+
+
+סליק לה מסכת טבול יום
+
+
+
+---
+
 # Tosafot Yom Tov on Mishnah Zavim
 
 תוספות יום טוב על משנה זבים
@@ -46855,2326 +38735,4 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 148, License: Public Doma
 
 
 סליק לה מסכת זבים
-
-
-
----
-
-# Tosafot Yom Tov on Mishnah Tevul Yom
-
-תוספות יום טוב על משנה טבול יום
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 71, License: Public Domain)
-
-
-## Mishnah Tevul Yom, Introduction
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom, Mishnah Tevul Yom, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/s/Mishnah%20Tevul%20Yom,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/s/Mishnah%20Tevul%20Yom,%20Introduction/r/1)
-
-
-סידור אחר זבים. טבול יום. כמו שאמר הכתוב. זאת תורת הזב. ואשר תצא ממנו ש"ז. הרמב"ם. וסתם טבול יום של בעלי קרויין דשכיח ותקנת עזרא תוכיח.
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:1)
-
-
-**המכנס חלות וכו' בש"א וכו'**. כ' הר"ב דלא חשיב להו בהדי הני דלקמן. משום דחלות לב"ה וכו' וכ"כ הר"ש. ומסיים מהר"ם והא דנקט טבול יום משום רבותא דב"ש. דאפילו בטבול יום הוי חבור. ע"כ *(וכיוצא בזה רבותא לב"ש כתבתי בשם הראב"ד במשנה ג' פרק קמא דמכשירין. ושם פ"ד משנה ה' להרמב"ם) ולא פירשו טעמא מאי מחלקין בין חלות לאינך והרמב"ם לא פירש כן אלא דהא דלקמן ומודים וכו' אחלות נמי קאי. וכן כתב בחבורו (ריש) פ"ח מהט"א. ואולי שבבית המדרש נשאלה שאלה זו בפניהם ואפליגו בה. והדר נשאלו האחרות ביחד. וסדרן רבינו הקדוש כן כל שאלה בפני עצמה. נ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:2)
-
-
-**וקולית של מים**. כתב הר"ב הקצף והרתיחה שעולה במים קולית שמה. וכ"כ הר"ש. גם הרמב"ם מפרש כן. וכתב שקולית הוא שנקרא כן (על שם שהוא) כמו גלגלת הראש ועי' בפי' הר"ב משנה ה' פ"ט דחולין והראב"ד פי' (שם) קולית כד ששואבין בו מים. (עיין בפי' הר"ב משנה ג' פ"ג דפרה. ומ"ש שם) ויש נקב בשוליה שהרוח נכנס בו ומבעבע את המים. וטבול יום שנגע באותו בעבוע. אינו חיבור למים. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:3)
-
-
-**הראשונה**. פי' הר"ב שרתיחה ראשונה וכו' וז"ל מהר"ם פי' שברתיחה ראשונה עדיין לא נמוחו הגריסין לתוך המרק והוי צלול. והנוגע ברתיחה לא הוי כנוגע בגריסין. אבל ברתיחה שניה אז נמוחו הגריסין ונעשה המרק עב וחשיב חבור. והנוגע ברתיחה למעלה כנוגע בגריסין עצמן. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:4)
-
-
-**רבי יהודה אומר אף של אורז**. ולא כתב הר"ב הלכתא מאי כדכתב במתניתין דלקמן בפי' דפליג נמי ר"י. וכתב דאין הלכה. גם בפי' הרמב"ם לא נמצא פסק הלכה במשנה זו. ונראה מזה דס"ל דליתא פלוגתא בדר"י. אלא ר"י היתה קבלה בידו דבהא נמי פליגי ות"ק לא שמיע ליה. אבל לא פליג. ואע"ג דבל' פלוגתא נשנה. לא קשיא. שהרבה נמצאים כן. וכתבתי קצתם בפרק בתרא דבכורים. ובחבורו פ"ט מהט"א פסק לדר"י. ואזדא תמיהת הכ"מ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:1:5)
-
-
-**קלות**. פי' הר"ב ראשון. וכ"כ הר"ש. ועיין בר"פ דלקמן ומל' הרמב"ם פ"ו מהמ"א משמע דקלות אותן שהן מד"ס השנויין בסוף מס' זבים:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:1)
-
-
-**רבי יהודה אומר אף של טופח**. כאן דנחית ת"ק למתני בקטנית כדקתני ושל עדשים. משמע ליה להר"ב והרמב"ם דדוקא של עדשים ולא של טופח קאמר. ואתא ר"י ופליג. ולפיכך כתבו דאין הלכה כמותו. וכן בחבורו [רפ"ח מהט"א] לא העתיק לדר"י נ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:2:2)
-
-
-**טופח**. פי' הר"ב מין קטנית ועיין בפירושו למשנה ג' פ"ה דפיאה:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:1)
-
-
-**וגרגר מלח קטן**. ל' מהר"ם. וק"ל שהרי לא פירש שיעור הגרגר בכמה נקרא קטן. ונראה דכולה ר"י היא ומפרש דכל שהוא קטן כל כך שהוא נאכל עמו. בין מסמר. בין גרגר. הוו חבור. והיינו נמי טעמא דחרחור פחות מכאצבע דנאכל עמו. אבל יתר על כן גורדין מן הככר. ובסיפא מפרש ר"י דכל גרגיר של מלח. או מסמר שהוא גדול כל כך שאינו נאכל עמו לא הוי חבור. והיינו נמי טעמא דחרחור יתר מכאצבע. עכ"ל. אבל הר"ב והרמב"ם כתבו כאן וכן לקמן דאין הלכה כר"י. ש"מ דס"ל דלאו כולה ר"י היא. ונ"ל דלדבריהם קטן. לפי ראות עיני החכם המורה:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:3:2)
-
-
-**פחות מכאצבע**. להרמב"ם קאי נמי אמסמר. ועיין במתניתין דלקמן:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:1)
-
-
-**והתורמוס**. ל' מהר"ם. נ"ל שמדביקים אותו על הלחם לסימן ואינו נאכל עמו. כי אינו נאפה עם הלחם עד שיבשלוהו ז' פעמים. כי קשה הוא ביותר וגדול כ"כ שאינו נאכל עם הלחם. ע"כ. ופי' תורמוס ברפי"ח דשבת:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:4:2)
-
-
-**יתר מכאצבע**. איכא למידק דקשיא רישא אסיפא. דברישא קתני פחות מכאצבע חבור. הא כאצבע אינו חבור. והכא קתני יותר מכאצבע אינו חבור הא כאצבע חבור. והרמב"ם בפ"ח מהט"א [הלכה ב'] העתיק כלשונם. וצ"ע. ומצאתי למהר"ם שכתב די"ל דה"ק פחות מכאצבע הוי חבור הא כאצבע נעשה כיתר מכאצבע. ע"כ. ומהר"ר וואלף וורמייזא תירץ דכאצבע הוי חבור בשאר טומאות. ולא הוי חבור בטבול יום. ועיין במשנה דלקמן:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:1)
-
-
-**השעורה כו' בזמן שאינן קלופים**. מסיק הר"ש דהא דדרשינן על כל זרע וכו' וכדרך שבני אדם מוציאין חטה בקליפתה ושעורה בקליפתה (וכמ"ש הר"ב בריש מסכת עוקצים) דשעורה בקליפתה נקט משום שאר טומאה לרבנן. דמיטמו מדרבנן. ע"כ. ומהר"ם כתב וז"ל ושמא הכא [איירי] בקליפתה החיצונה. דיש לשעורה ולכוסמת שתי קליפות. ורגילים היו לשרותן במים להסיר הקליפה החצונה. והיינו חושלא שבגמרא. ולאחר שהסירו קליפה החצונה. היו רגילים אז לזורעה. ולהכי קליפה החצונה לא חשיבא שומר מדאורייתא. אלא מדרבנן גזרו אטו קליפה הפנימית לרבנן בשאר טומאות. אבל בט"י דקלשה טומאתיה לא גזרו. ולר"מ לא גזרו על קליפה החצונה כלל. ע"כ. ולדבריו מתני' מיפרשא לענין חבור. וכ"כ בהדיא:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:2)
-
-
-**בזמן שאינן קלופים**. כתב הר"ב שאין ב"א אוכלים כו' ודבר שאינו מאכל אדם כו' כדתנן רפ"ג דעוקצים:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:3)
-
-
-**התיאה וכו'**. מיני זרעים הם ואשאינן קלופים קיימי. מהר"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:4)
-
-
-**והחלתית**. פי' הר"ב דלא חשיב מאכל אדם ופעמים מערבין מהן מעט עם המזון. וכ"כ הרמב"ם. אבל בפ"ך דשבת משנה ג' פירש"י דנוהגים לאוכלו במקומות הקרים. *[ועיין בפי' הר"ב במשנה ד' פ"ג דעוקצים]:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:5)
-
-
-**רי"א**. וכתב הרמב"ם שאין הלכה כמותו. ועיין בר"פ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:6)
-
-
-**טהורים בטבול יום**. כתב הר"ב אם הם של תרומה. לא ידעתי אמאי דייק לפרושי הכא דאם הם של תרומה. דהא כולה פירקין ודאי בשל תרומה מיירי:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 1:5:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/1:5:7)
-
-
-**הקצח**. כתב הר"ב מין זרע שחור ובלע"ז נייל"ו וכו'. ועיין בפירושו מ"ו פ"ג דעוקצין. וכן בעדיות פ"ה מ"ג ומה שכתבתי שם [ד"ה הקצח]:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:1)
-
-
-**כמשקין שהוא נוגע בהן**. לשון הר"ב כמשקין של תרומה שהוא נוגע בהן דלחולין טהור לגמרי ולקדש מטמא כדתנן במ"ו פרק בתרא דנדה. כ"כ הר"ש. וכבר כתבתי שם דהיינו אליבא דאבא שאול דלא כחכמים דמשנה ה' פי"א דפרה דפליגי וסברי דאף לקדש אינו מטמא אלא פוסל בלבד. והכי סתים לן תנא ברפ"ב דמעילה. ומ"ש הר"ב דטבול יום פוסל כו' עיין במשנה דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:1:2)
-
-
-**בין קלין בין חמורין**. פי' הר"ב קלין שרץ. חמורין זב. דהכא ליכא לפרושי קלין ראשון. *(כדפי' הר"ב ברפ"ק) דאין לך בעל חי טמא שמשקין יוצאין ממנו שיהא ראשון. וא"ת ולימא קלין שרץ וזב. וחמורין מת שהוא אבי אבות הטומאה. הא מלתא אתמר בגמרא פ"ו דחולין דף פ"ח ואמרו דבמת לא גזרו רבנן במשקין (חוץ מדמו דבהדיא כתיב נפשות מת כי הנפש הוא הדם כדאיתא ברפ"ב דאהלות) דבדילי אינשי מיניה. אבל זב דלא בדילי אנשי מיניה גזרו על משקין היוצאין ממנו להיות תחלה. חוץ ממעינותיו שהן מד"ת והן אב הטומאה כדתנן הכא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:2:1)
-
-
-**שספק טבול יום פוסל את התרומה**. פי' הר"ב כגון ב' ככרות לפניו כו' כדתנן במשנה ד' פ"ב דידים:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:1)
-
-
-**המקפה**. פי' הר"ב תבשיל קפוי כו' מלשון קפאו תהומות הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:2)
-
-
-**והשום והשמן**. דרך העם לדוך השום בשמן וייטב בו התבשיל. הרמב"ם. ומתישב בהכי דלא תידק מה שדקדק הר"ש דמדקתני הכא לא פסל אלא מגעו. ובמתני' דלקמן קתני לא פסל אלא שמן. וגם התם קתני שהשמן צף על גביהן. והכא לא קתני. ורוצה לדקדק מזה דהכא ליתא לשמן בעין. ובמה שפי' הרמב"ם ניחא. דהא השמן מתערב עם השום הנידוך עמו ואינו צף. אבל לעולם השום עם השמן שעמו הם בעין. וכך הסכימו ג"כ התוס' דפסחים פ"ג דף מ"ד דמתני' כשהם בעין מיירי. וכדמות ראיה לפי' הרמב"ם מדקתני ואם היה השום מרובה ולא קתני נמי השמן. אלא השמן מתערב עם השום. ולא קתני ברישא השום והשמן אלא שדברו חכמים בהווה:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:3)
-
-
-**הולכין אחר הרוב**. לשון הר"ב ודין הכל כדין תרומה. וכ"כ הרמב"ם. ונראה דדוקא לחומרא ס"ל דהולכין אחר הרוב. ואסיפא המקפה של חולין קאי. ולא להקל כשהמקפה של תרומה דרישא. אבל בחבורו פ"ח מה' ט"א (הלכה י"ג) סתם וכתב כלשון המשנה. ואפשר לומר דמשום דדברי ר"י אמורין *כשהשום (והמקפה) (והשמן צ"ל) של תרומה. להכי אסברה לה נמי בשל תרומה. אבל ה"ה אי הוה איפכא. דהולכים ג"כ אחר הרוב:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:3:4)
-
-
-**אר"י אימתי כו'**. ביאור ר"י קיים וכמוהו ראוי לעשות. הרמב"ם. שבכל מקום ששנה ר"י אימתי לא בא לחלוק אלא לפרש. כמ"ש הר"ב במשנה ב' פי"ח דשבת:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:4:1)
-
-
-**המקפה והחמיטה**. פי' הר"ב דרכן היה להניח החמיטה שהיא עוגה דקה בתוך המקפה. וכן פירש הר"ש. אבל הרמב"ם בפ"ח מהט"א (הלכה י') כתב מקפה של חולין. או רקיק של חולין:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:1)
-
-
-הקיפה פי' הר"ב התבלין והמרק כו' עיין מ"ש בפ' ג' דזבחים משנה ד' [ד"ה הקיפה]:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:5:2)
-
-
-**שניהם חבור זה לזה**. לשון הר"ב ובין שנגע כו' פסל* הכלי וכן לשון הר"ש. גם הרמב"ם כתב כן. ומסיים וכבר ביארנו בפתיחה. כי טבול יום יפסול הקדש (ג"כ) כמו התרומה ע"כ. וכבר כתבתי בזה בריש פרקין:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:6:1)
-
-
-**חבית ששקעה לתוך בור של יין**. פי' הר"ב והיין שבבור חולין. וכ"פ הר"ש. אבל הרמב"ם מפרש דהכל תרומה. ואם נגע משפה ולחוץ לא פסל אלא יין שבבור. וכל מה שבתוך החבית טהור. וכאלו היה נפרד מן היין שבבור. ע"כ. אך בתוספתא שהביא הר"ש נראה כפירושו. שאין כאן תרומה אלא מה שבחבית וכך הם דברי הרמב"ם בחבורו פ"ח מהלכות ט"א:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:1)
-
-
-**טמאה תמהני דפסולה הוה ליה למתני**. וצ"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:2)
-
-
-**מן הצדדים כו' טהורה**. כתב הר"ב ואין פסול אלא מה שנגע. וכ"כ הרמב"ם. וכתב שכן נתבאר בתוספתא. ע"כ. וצריך לחלק דלא אמרינן בסיס ונמשך אלא במפיה ומשוליה. הואיל והכל הוא בסיס או נמשך. משא"כ מהצדדין אע"פ שמה שלמטה הוא בסיס. ומה שלמעלה הוא נמשך. הואיל ואין הכל שוה. אינו חבור כלל. כך נ"ל. אבל הר"ש הביא סוגיא רפ"ד דע"ז דף נ"ט תרי לישני דרב פפא. ולישנא קמא כדאמרן. ולישנא בתרא דמה שלמעלה הואיל ונמשך הוי חבור. ונ"ל דטעמא דיותר מסתבר להיות חבור מה שנמשך. ממה שיהיה חבור לפי שהוא בסיס. שהנמשך דבוק כולו מקרי טפי.
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:3)
-
-
-**ונגע טבול יום בקלוח כו'**. כתב הר"ב דקלוח לא חשיב חבור לכלים. כמו הנקב שבצדה. ולשון הר"ש *(לא חשיב) חבור למה שבכלים כמו מה שבצדה. והמגיה כן בלשון הר"ב לא הפסיד:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:7:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:7:4)
-
-
-**יעלה באחת ומאה**. כתב הר"ב מטעם בטול. וכדתנן במשנה ד' פרק ה' דתרומות. ומ"ש הר"ב ודוקא במגע טבול יום כו' אבל בשאר טומאות קא הדר מה שבקלוח ומטמא כו' כ"כ הר"ש וקשיא לי דנצוק אינו חבור סתמא תנן בספ"ח ממסכת טהרות. ותו דבמתני' דלקמן מטהרים אפילו באב הטומאה. ומטעם דנצוק אינו חבור. ודוחק להעמידה בכגון דהנהו דמתניתין ט' וי' פרק ה' דמכשירין וצ"ע:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:1)
-
-
-**בעבוע שבחבית**. פי' הר"ב וכשהחבית מלאה משקין וכו' וכן בפי' הר"ש בלשון האחר שבגליון גם הרמב"ם פי' כן והקשה הראב"ד בספ"ט מהט"א דאם לנגיעת המשקים מה צורך להיותו אב הטומאה. והלא אף טבול יום פוסל אותם ופוסל לכל מה שבחבית. ותירץ הכ"מ די"ל דלרבותא דסיפא נקטיה. שאע"פ שהוא אב הטומאה אם נגע באבעבוע לא נטמאו משקים שבחבית ע"כ. אבל הראב"ד דקדק עוד מל' המשנה טמא וטהור ולא אמרו טמאה וטהורה. אלא על האבעבוע עצמו אמר וללמד אם יכנס שרץ באוירו. וקאמר שאם הנקב החיצון הוא מלמעלה והפנימי מלמטה. שהבעבוע טמא מאוירו כי הוא חשוב לו כפתח לפי שהמשקים באין לאבעבוע דרך העליון לתחתון. ואפשר שגם החבית טמאה. אבל כשנקב החצון למטה שאין המשקים שנכנסים שם נשארים בו. ואין נכנסים לחבית עד שעולין למעלה. אין זה הנקב חשוב להיותו פתח לא לחבית ואף לא לעצמו. ואינו מטמא באוירו דרך אותו הנקב. והתורה אמרה כל כלי פתוח. שהטומאה קודמת לפתחו וזה אינו פתחו ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 2:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/2:8:2)
-
-
-**בין מלמעלה בין מלמטן**. ובנ"א ל"ג ויש ליישב גי' הספר דכלומר בין שהבעבוע למעלה בחבית בין שהוא למטה:
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:1)
-
-
-**כל ידות האוכלים כו'**. תנינן להו במס' עוקצין:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:1:2)
-
-
-**רמ"א אם אוחז בגדול והקטן עולה עמו**. ואע"פ שאם אוחז בקטן אין הגדול עולה עמו. אפ"ה הרי הוא כמוהו. ובגמרא דפרק העור והרוטב (חולין דף קכ"ח) מייתי ליה בלישנא אחרינא. רמ"א אם אוחז בקטן וגדול עולה עמו. הרי הוא כמוהו. ורמי ליה אדר"מ דהתם גבי אבר ובשר המדולדלים דמשמע דס"ל אוחז בקטן ואין גדול עולה עמו הרי הוא כמוהו ואמר רבי יוחנן מוחלפת השיטה. פירש"י כאן בטבול יום החליף ר"מ שטתו. אבל בעלמא ס"ל אוחז בקטן ואין גדול עולה עמו הרי הוא כמוהו. ותמהו התוספות דלגירסת המשנה דטבול יום מאי פריך וכו'. ובעיני נראה דגירסתנו שבמשנה לבתר שהחליפה ר' יוחנן היא. ולא הוי הפירוש מוחלפת השטה. כמו שמפרש רש"י שהחליף שטתו כו'. אלא צריך להחליף השטה קאמר. ודר"מ בטבול יום נמי ס"ל אוחז בקטן ואין גדול עולה עמו. הרי הוא כמוהו. ומשם ולהלן הוחזקו לגרוס בדברי ר"מ. כמו שהיא הגירסא לפנינו:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:2:1)
-
-
-**וביצה טרופה**. לשון הר"ב שנתערב החלבון והחלמון יחד. דאם היא שלימה שלא נטרפה. והרי היא דומה *(לטבעת) [לכובע כצ"ל] שהביצה שאינה טרופה עגולה כמין (טבעת) [כובע] אינה חבור. מפני שהיא נשמטת והולכת לכאן ולכאן. הראב"ד בפירוש מ"ד פ"ב דעדיות:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:1)
-
-
-**חוט של ביצה**. ל' הר"ב וביצה זו מתבשלת עם התרומה שנפסלה בטבול יום וכן ל' הר"ש *כלומר שהתרומה נפסלת בטבול יום. ואם נגע כו':
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:3:2)
-
-
-**רי"א חוט וכל שנקלף עמו**. פירש הר"ב ולא יותר ור"י לקולא. והכי מוכח בתוספתא הביאה הר"ש. וכך לשונה. רי"א אף מן השפה ולפנים כל שנקלף עמו חבור. וכל שאינו נקלף עמו אינו חבור:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:1)
-
-
-***[שנדמעה**. וכי הא דתנן במשנה ד' פ"ק דחלה. הר"ש. ועיין לקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:2)
-
-
-**אינה נפסלת בטבול יום**. כתב הר"ב דבתר עיסה כו' אע"ג דאסורה לזרים כדתנן בפ"ב דערלה (מ"ו) הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:4:3)
-
-
-**לא פסל אלא מקום מגעו**. ולא מבעיא בדמוע דרבנן. (כמ"ש בסוף פ"ק דחלה) אלא אפילו בנתחמצה בשאור של תרומה. אע"ג דמדאורייתא טעם כעיקר (כמ"ש ברפ"ו דנזיר) מ"מ בתרומה הא לא נגע. והכא לא שייך למתני ואם היה השאור מרובה כדקתני גבי שום של תרומה במשנה ג' פרק דלעיל. עיין מ"ש במשנה ח' פ"ח דטהרות:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:5:1)
-
-
-**רע"א כו'**. ובמתני' דלעיל פסק הר"ב כר"ע וה"ה הכא דמידי הוא טעמא אלא משום דהלכה כר"ע מחבירו. וה"ה נמי הכא. ובפירוש הרמב"ם כתוב גם בכאן דהלכ' כמותו:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:1)
-
-
-**טהור פי' הר"ב לא הוכשר**. וכן פי' הרמב"ם. ומסיים כבר ידעת (ממס') מכשירין כי שם הרבה משתמשים בלשון טמא וטהור. בענין מוכשר ואינו מוכשר. ע"כ. אבל הר"ש מפרש למתני' לענין טומאה ובטהור שאכל בידים מסואבות לא אמרינן שנטמא לחלוח הרוק שעל האוכל בידיו מסואבות וטימא הבגדים והתרומה. שהמשקה ההוא לא חשבו ולא מטמא כרבי יהודה דספ"ח דכלים. ע"כ. ואין להקשות דא"כ ה"ל למתני טהורים וטמאים דיש לפרש טהור הכל וטמא הכל:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:2)
-
-
-**כל שהוא רוצה למוץ כו'**. משמע דתרתי בעינן. ואילו בסיפא כל שאינו רוצה למוץ משמע דברוצה למוץ לחודא סגי. אבל הרמב"ם בספי"ד מהל' ט"א העתיק וכל בוי"ו. וכן בסיפא ועיין במשנה ג' פ"ב דעוקצין:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:3)
-
-
-**טמא**. פי' הר"ב הוכשר כו' דהא אחשביה. וא"ת והא מרישא שמעינן לה דטהור שנגס. וי"ל דאי מרישא ה"א *שהיה אוכל פת ודבר יבש שאין בו לחלוח אבל זיתים ותמרים לא קמ"ל. נ"ל מהר"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:4)
-
-
-שמשקין של טמא כו' כדתנן בריש מסכת מכשירין:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 3:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/3:6:5)
-
-
-**וחכ"א אין טבול יום טמא**. חכמים היינו ת"ק אלא טעמא קאמרי ומצאתי למהר"ם שכתב וז"ל תימה לי חכמים היינו ת"ק י"ל משום דר"מ מייתי ראיה שבזה הלשון קבל שמשקין של טמא מכשירים כו' וט"י נמי טמא הוא ומהדרי ליה רבנן אדרבה משם ראיה דידן דלא אמרו אלא משקים של טמא. וט"י לא איקרי טמא סתם. ע"כ:
-
-
-
-## Chapter 4
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:1)
-
-
-**מפרישין ממנו תרומת מעשר בטהרה**. כתב הר"ב ואע"ג דהאי מעשר טבול לתרומת מעשר שבו. לענין שני ושלישי הטבל כחולין. וכן לשון הרמב"ם. וה"פ לענין שני שעושה שלישי דהא לא משכחת בתרומה רביעי. וא"כ למאי נ"מ נקט שלישי. ולשון הר"ש לגבי טבול יום ושני. ולידים מסואבות דמתניתין נקט להו שני. ואע"ג דט"י עצמו נמי שני הוא:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:1:2)
-
-
-**מפני שהוא שלישי**. פי' אוכל מעשר:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:1)
-
-
-**בכפישה או בנחותא**. פי' הר"ב כלים שאינם מקבלין טומאה. ולא הויא כאותו כפישה דתנן במשנה ז' פ"ה דאהלות שפירש הר"ב סל גדול מחזיק מ' סאה. דלאו אורחא דמלתא למתני שתקח כלי גדול כל כך לחלה אחת קטנה. וכן בערוך משמע דהך דהכא לא הוי כמו ההיא דהתם. ואולי דהיינו גי' הספר בכפישה מצרית. אבל בס"א ל"ג לה וכן בגמרא דנדה דף ז'. והר"ש כתב כלים שאין להם בית קבול כגון נסרים. כ"כ רש"י בנדה. וכתב עוד בתשובת רב האי ראיתי אנחותא נסרים לווחים שמנסרים הנגרים ומשפין הלווחים. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:2)
-
-
-**ומקפת**. לשון הר"ב מקרבת לכלי אצלה. וכן ל' הר"ש. וכלו' אצלה אצל העיסה. ל' הרמב"ם ותשים הכלי עם העסה בכלי אחד והוא ענין אמרו. ומקפת. ועיין לקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:3)
-
-
-**וקורא**. והרמב"ם העתיק וקוראה. והכי איתא במתני' ז' פרק בתרא דנדה:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:4)
-
-
-**וקורא לה שם**. כתב הר"ב ולא חשיב מוקף אא"כ הוי סמוך בשעת קריאת השם. והא דבספ"ב דחלה משמע דא"צ שיהא מוקף אלא בשעת נטילה מההיא דכתבתי התם בשתי עיסות אחת טהורה ואחת טמאה דמניח אפילו כביצה באמצע ולא חיישינן שמא אחר שקראה שם תגע והא ודאי דצריך שלא תהא על הכביצה בשעת קריאת שם דאל"כ הא נגעה. תירץ הר"ש דהתם כגון דאמר בשעת חבורו לאחר שיהא מופרש ומובדל יהא חלה. כה"ג מוקף הוא כיון דאמר בשעת חבורו אע"פ שלא חל עליו שם חלה עד שהופרש. א"נ הכא דוקא דמפסיק מנא לא חשיב מוקף. אע"פ שהפרישתם מתחלה לשם כך ובירו' דחלה משמע כפי' הראשון:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:5)
-
-
-**מפני שהוא שלישי**. פי' העסה:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:2:6)
-
-
-**והשלישי טהור לחולין**. כתב הר"ב דטבול יום דין שני יש לו. לעיל ה"ל לפרש הכי אלא דהך מתני' בגמ' דנדה פ"ק (דף ז') מייתי לה ומפרש עלה דשאני טבול יום ועמ"ש בפרק בתרא דנדה מ"ז ועוד במשנה ב' פ"ג דחלה:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:1)
-
-
-**עריבה כו'**. כתב הר"ב לעיל אשמועינן ט"י באדם כו' וכ"כ הר"ש ומהר"ם כתב דלא תימא דבעריבה אסור שמא תשכח ותקרא לה שם בעריבה. דיותר היא נזכרת בטומאת עצמה מבטומאת העריבה ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:3:2)
-
-
-**מקפת**. לפי ל' המשנה ה"ל למתני ה"נ ומקיפין.
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:1)
-
-
-**אבן אמר הרי זו תרומת מעשר**. כן הגי' בס"א. והרמב"ם העתיק הרי זה ופי' הרי זה הלגין ולפ"ז בתר הכי נמי גרס ה"ז תרומת מעשר:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:2)
-
-
-**לא אמר כלום**. דאין מערבין בטבל כדתנן במשנה ב' פ"ג דעירובין:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:4:3)
-
-
-**נשברה החבית**. כלומר ונפסד המעשר ונאבד מן העולם:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:1)
-
-
-**בראשונה היו אומרים מחללים כו'**. אחר שזכר קצת מעניני התרומות והמעשרות וההלכות שנתחדשו בה אמר בראשונה וכו'. הרמב"ם. והר"ב והר"ש מפרשים טעם אחר בסוף מתני' דלקמן ולא ישרו דבריהם בעיני כמו שאוכיח שם בס"ד:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:2)
-
-
-**מחללין על פירות ע"ה**. פי' הר"ב מחללין מעשר שני על פירות ע"ה ואין חוששין שמא הפירות של ע"ה מעשר הן וכו'. וכן פי' הרמב"ם ונראה דמיירי בפירות של ע"ה או במעותיו והן בידו דאילו ביד ע"ה הרי אין מוסרין לו מעשר שני אלא דדמאי כדמוכח מתני' ג' פ"ג דדמאי ואיכא למידק אמאי בראשונה לא אמרו אלא על הפירות בלבד ולא על המעות ולפי הסברא טפי איכא למיחש בפירות שהן של מעשר שני ממאי דאיכא למיחש במעות שבמעות עצמם לא שייך מעשר אלא ע"י חלול והר"ש מפ' דמתני' בחבר שיש לו מעות של מ"ש של דמאי איירי כי ההיא דתנן במס' מ"ש פ"ג מי שהיה לו מעות מ"ש בירושלים וצריך להם פי' להוציאם לדברים אחרים ולחבירו פירות אומר לחבירו הרי המעות האלו מחוללין על פירותיך. נמצא זה אוכל פירותיו בטהרה. כלומר בקדושת מעשר. כדכתיב (דברים כ״ו:י״ד) לא אכלתי ממנו וגו' בטמא. והלה עושה צרכיו במעות. ולא יאמר כן לע"ה אלא בדמאי לפי שאין מוסרים מ"ש של ודאי לעם הארץ. שלא יזלזל בו. אבל בדמאי הקלו. והשתא מתני' דהכא בכה"ג איירי שמחללין מעות של דמאי על פירות עם הארץ. אבל פירות של דמאי דבגבולין (דפירות מעשר בירושלים אין נפדין). אין מחללין על מעות ע"ה. דבמעות חיישינן טפי דלמא אתא לזלזולי ומפיק להו. ע"כ. ומתוך דברי הרמב"ם שבחבורו פרק ח' מהלכות מעשר שני (הלכה י"ג) אפשר שגם הוא מפרש כן. שסמוך למשנה זו דמעשר שני שהביאה הר"ש העתיק מיד להך דהכא. משמע דאדלעיל מיניה קאי לומר שמה שהתירו בדמאי לומר כן לע"ה שהתירו כן בין בפירותיו בין במעותיו ולא חשו שמא הן של מעשר. וי"ל לדבריהם דלהכי חשו בראשונה ולא התירו במעותיו. לפי דבפירות כיון שאין רגילים לזלזל בהם. אלו היו של מעשר היו אומרים כבר הם מעשר. ואין לחלל בהם. שאע"פ שמפני הדין דאין מעשר מתחלל אמעשר אפשר דלא ידעי דלאו כ"ע דיני גמירי. אבל נחשב בעיניהם זה שהיא זלזול במעשר:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:5:3)
-
-
-בראשונה היו אומרים היוצא בקולר כו' שנויה כבר במשנה ה' פ"ו דגטין:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:1)
-
-
-**הכדומין האשקלונים כו'**. שנויה כבר במסכת כלים פי"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:6:2)
-
-
-**ועל כלן כתב הר"ב בתוספתא מוכח דאכל הנך מילי דמתני' קאי רבי יהושע מהאשה שהיא טבולת יום ע"כ וכו'**. כ"כ הר"ש. ומסיים ובהדיא קתני בתוספתא מילתיה דר"י אאשה ועריבה. ע"כ. וקשיא לי דלתני נמי אאוכל מעשר דר"פ. דהויא דומיא דאשה ועריבה. ודקדקתי בתוספתא פ"ב ולא ראיתי שם כי אם אשה בלבד ותו לא מכל מה שנשנה בזה הפ' כלל מראשו ועד הכא. אבל נשנה שם הרבה ממה שנשנו במשניות דפ"ב ופ"ג. ולפיכך נראה יותר דהאי ועל כלן דהכא לא נשנה אלא אהני דהכא במשנה זו. וכמו שהיא שנויה ג"כ בכלים. והתם עיקר. והכא אגב גררא. וכדכתב הרמב"ם שהחזירה בכאן משום דבר חדש שבה (כמו) מאמר הקודם חזרו לומר. ע"כ:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:1)
-
-
-**על מנת שתעלה שלום.** שלום מן כו'. וכן העתיקו הר"ב והר"ש. וכך דרכן של בני אדם לומר לשון שלום על כל צרה שלא תבא. והרמב"ם פ"ד מהלכות תרומות העתיק שלם שלם מן כו':
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:2)
-
-
-**רבי יוסי אומר אף מי שהיה בו דעת להתנות.** פי' הר"ב כלומר שהיה בדעתו וחשב בלבו להתנות ושכח ולא התנה. וכן פי' הר"ש. אם בלבו היה להתנות אע"פ שלא התנה. ע"כ. וקשה לי מאי טעמייהו דרבנן דהא פיו ולבו שוין בעינן. כדתנן במ"ח פ"ג דתרומות. ונ"ל דהיינו דדייק הר"ב וכתב ושכח ולא התנה. דודאי אם היה בלבו בשעה שתורם. דאף רבנן לא פליגי. אלא כי קא מיפלגי כששכח בשעה שתורם. וס"ל ר"י דאפ"ה הואיל ובדעתו היה כך קודם לכן. אף ע"פ שעכשיו שכח. אזלינן בתר דעתו שהיה לו מעיקרא כשרצה לתרום. וכתב עוד הר"ש א"נ חכם ובר דעת שיודע שראוי להתנות על כך. ע"כ. וזה נראה יותר. דאילו היה בדעתו אע"פ ששכח מודו רבנן דאזלינן בתר דעתו דמעיקרא כשרצה לתרום. ורי"א שאפילו לא עלה על דעתו מעולם. אלא דאנן ידעינן ביה שהוא חכם ובר דעת שיודע שראוי להתנות כן. אע"פ שעל תרומה זו לא עלה בדעתו מעולם. הואיל וכבר ידע שראוי להתנות. לב ב"ד מתנה על כל היודע. שיהא כאילו היה כן בלבו עכשיו על תרומה זו. אבל עם מי שאינו בר דעת. מודה ר"י דאין תנאי ב"ד מועיל לו:
-
-
-###### Tosafot Yom Tov on Mishnah Tevul Yom 4:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Tevul%20Yom/r/4:7:3)
-
-
-סליק לה מסכת טבול יום
-
-
-
----
-
-# Tosafot Yom Tov on Mishnah Yadayim
-
-תוספות יום טוב על משנה ידים
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 79, License: Public Domain)
-
-
-## Mishnah Yadayim, Introduction
-
-###### Tosafot Yom Tov on Mishnah Yadayim, Mishnah Yadayim, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/s/Mishnah%20Yadayim,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/s/Mishnah%20Yadayim,%20Introduction/r/1)
-
-
-סידר מסכת ידים אחר טבול יום. ותשאר עוקצים לאחרונה. מהטעם שאכתוב בפתיחתו בס"ד
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:1)
-
-
-**מי רביעית**. וכן העתיק הר"ב. והכי מייתי לה בגמ' דחולין פ"ז דף ק"ז. ונ"א מרביעית. והכי מייתי לה בנזיר פ"ו דף ל"ח. ובגיטין פ"ב דף י"ג. ושם פירש"י מרביעית כלי המחזיק רביעית מלא מים:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:2)
-
-
-**נותנין לידים**. דתנן פ"ב דחגיגה מ"ה נוטלין לידים לחולין. ולמעשר. ולתרומה. וסתם ידים אינן אלא שניות ופוסלין התרומה. ולא חולין שאין בהן שלישי. וכדתנן בסוף זבים. אבל משום סרך תרומה תקנו אף לחולין. כדי שיהא רגיל בנ"י ויטלן לתרומה. כדאיתא בפ' כל הבשר. ועיין עוד שם בחגיגה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:3)
-
-
-**אף לשנים**. כתב הר"ב אע"ג דלא הוי רביעית לשני כו' עיין בר"פ דלקמן. דר"מ מפליג בהא בין ידו אחת לב' ידיו. ועיין עוד שם בפי' הר"ב למשנה ב':
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:4)
-
-
-**לשלשה או לארבעה**. כתב הר"ב ומיהו אי איכא רביעית ומחצה כו' וכי לא מהני הכא כו' וכן הא דקאמר לארבעה דמשמע ולא לחמשה שהרי לא נתנו חכמים שיעור רק למים שבכלי. וכי איכא שיעור בו לא חשו חכמים כמה יגיע לכל אחד. רק שיטול עד הפרק. ואי מפרשינן כולה מתניתין בנוטלין בבת אחת (כי הא דתנן פרק דלקמן מ"ג) ניחא טפי. אבל מדמפרשינן בפרק כל הבשר (חולין דף ק"ז) טעמא. משום דאתי משירי טהרה. (משמע דאיירי) בנוטלין זה אחר זה. הר"ש. ופירוש עד הפרק. בפרק דלקמן מ"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:5)
-
-
-**לחמשה לעשרה ולמאה**. גוזמא קאמר. כלומר כל זמן שמספיקים המים לשפוך כל אחד על ידיו* ג' פעמים. טור א"ח סי' ק"ס:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:6)
-
-
-**רי"א ובלבד שלא יפחות לאחרון שבהם**. אכולהו פליג. אף ברישא דלשנים. הכי מוכח בגמ' דנזיר פ"ו דף ל"ח:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:1:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:1:7)
-
-
-**ואין מוסיפין על הראשונים**. כתב הר"ב דין נ"י כו' ולאחר שנטל ידיו בשטיפה אחת כו' וכשנטלן בפחות מרביעית דאתו משירי טהרה. וכדפירש הר"ב בפרק דלקמן מ"ב. דאילו נטלן מרביעית. המים עצמן טהורים כת"ק דר"י דר"פ דלקמן. וכן מפורש בהדיא בלשון הר"ש שכתב הב"י בסי' קס"ב. ומ"ש הר"ב אבל על הראשונים אם לא הגיעו לפרק אינו יכול להוסיף. דכיון דלא טהרו את הידים. כל מה שמוסיף עליהם הרי הוא מוסיף טומאה. הר"ש:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:1)
-
-
-**בכל הכלים נותנים לידים אפילו בכלי גללים וכו'**. וכל הני תנן נמי במסכת פרה פ"ה. ותני להו התם אגב קדוש. והכא תנא להו אגב ידים. וקצת קשה דלא תני התם ידים. הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:2:2)
-
-
-**[אלא כלים**. והר"ב הוסיף ואדם. ואע"פ שלא נשנה כן וגם בת"כ שהבאתי בשם הרמב"ם במ"ד פ"ח דכלים ליתיה. וכן אינו בת"כ שלפנינו. אבל פשיטא שאם אין כלים מיטמאין כ"ש אדם]:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:1)
-
-
-**ובקרקעות כשרים פי' הר"ב להטביל בהן את הידים**. כדתנן בפ"ב דחגיגה ולקדש מטבילין. וההפרש בין הטבילה והנטילה. כי נ"י תהיה במים שאובין. אכן מתנאיה היא שישתפכו מכלי (בכח נותן) על הידים. אבל אם היו מים שאובין שנתקבצו במקוה. לא יותר נ"י בהם. וצריך שלא יהיה מראה המים משונה. ותהיה רביעית או יותר לכל אחד. ואמנם טבילת ידים אינה ראויה במים שאובין. אלא במי מקוה משאר המקואות. והוא שיהיה בהם מ' סאה. כמו שנתבאר במקואות פ"ה. הרמב"ם בהקדמתו לזאת המסכתא. והראב"ד בפ"ז מהלכות ברכות [הלכה ה'] השיג עליו במה שפסל מים שאובין לטבילת ידים. כיון דכשרים לבעלי קריין. כדתנן בריש פ"ח דמקואות:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:2)
-
-
-**דיו קומוס וכו'**. עיין עליהם בפ"ב דמגילה [מ"ב]. ובפי"ב דשבת [מ"ד]:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:3)
-
-
-**ונשתנו מראיהן פסולים**. דבנטילת ידים בעינן שלא נשתנה צורתן. דומיא דקידוש ידים ורגלים מן הכיור. והתם מסתברא. דילפינן לה משום מים יתירא. דכתיב (שמות ל׳:י״ט) ונתת שמה מים לרחצה ורחצו אהרן ובניו ממנו וגו' בבואם אל אהל מועד ירחצו מים. ומהכא דייקינן דמים בהויותן בעינן שלא נשתנו. ב"י ר"ס ק"ס בשם הרא"ה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:4)
-
-
-**שמעון התמני**. מתמנת היה. ואית דגרסי התיבני. הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:3:5)
-
-
-**אפילו נתכוין כו' פסולים**. פי' הר"ב בתמיה וכו' אפילו נתכוין כו' דת"ק סתם דבריו ואמר שרה בהן פתו וכו' ואתא איהו וקא מתמה. וכי אפילו נתכוין כו'. ולשון הרמב"ם ואפילו נתכוין ר"ל (כמו) אם (או) יהיה על דרך התבוננות כאילו אומר מפליא בתמיהה כו' ע"כ. ומהר"ם כתב משום דשמעין לת"ק דאמר דוקא שרה בהן פתו. דמשמע דנתכוין לשרות. הא נפל מידו לתוכן כשרים כיון דלא נתכוין לשום שרייה בעולם אלא שלא בכוונה נפל מידו. הא נתכוין לשרות בזה ונפל לזה פסולים. כיון דהפילו מידו כדי לשרות. ואתא שמעון התימני למימר אפילו נתכוין וכו':
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Yadayim 1:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/1:5:1)
-
-
-**המים שהנחתום מטביל בהם את הגלוסקין**. לאחר עריכת הלחם טחין פניו במים. או ביין. פעמים שמטבילין הגלוסקים במים פעמים שטובל ידיו במים וטח בהן פני הגלוסקים. והיינו דתנן הכא דאם הטביל את הגלוסקין במים פסולין לנטילה. דהוי כמו שרה בהן פתו. ואם מדיח בהן ידיו. כלומר שטבל ידיו במים. וטח פני הגלוסקין בידיו. כשרין לנטילה. הר"ש. ומסיים הטור סי' ק"ס ובלבד שלא ישתנו מראיתן:
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:1)
-
-
-**נטל לידו אחת**. כבר נתבאר בחגיגה (פ"ג מ"ב) כשנטמאת ידו האחת. לא תטמא האחרת (לענין תרומה). וכן כשנטמאו הידים יחדיו. מטהרם אחת אחת. וזה מותר לתרומה. הרמב"ם. כלומר אבל לא לקדש:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:2)
-
-
-**משטיפה אחת**. כתב הר"ב ובידו אחת דסגי כו' אלא שתהא אותה שטיפה מרובה כשתים. תוס' פ"ח דחולין דף ק"ז. ומ"ש הר"ב אבל לשתי ידיו כו' לא מהני עד שיטול ב' פעמים. עיין מ"ש בזה בסוף מתניתין דלקמן. ומ"ש הר"ב בשם הרמב"ם דנ"מ לענין מים שניים אי בעי רביעית אי לא. לשטתיה אזיל דהא דתנן בפ"ק מי רביעית נותנין לידים. מפ' נמי על מים שניים כמ"ש שם הר"ב בשמו. ומ"ש הר"ב ואין הל' כר"מ עיין מ"ש בזה במתניתין דלקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:3)
-
-
-**נפל ככר של תרומה**. עיין מ"ש בזה במשנה דלקמן [ד"ה ונפל]:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:4)
-
-
-**ככר של תרומה**. כתב הר"ב היכא דנטל את הראשונים ברביעית וזה לפי פירושו דברישא אבל לפי' הרמב"ם דברישא מצאתי בפירוש בנא"י שמפרש דקאי אמים שניים. שאם נפל ככר של תרומה באלו מים שניים. סובר ת"ק דטהור כמו במים שניים בעלמא. כמו שנתבאר במשנה דלקמן. ור"י אומר שאלו מים שניים מטמאים ככר של תרומה. כמו מים ראשונים אשר הם תחלה. הואיל ומים ראשונים היו שטיפה אחת לשני הידים ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:1:5)
-
-
-**ר"י מטמא**. מתוך פי' הר"ב במתני' דלקמן מבואר דאין הלכה כמותו וכ"ש להרמב"ם דפלוגתא דסיפא תליא בדרישא. וכתב דהל' כת"ק:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:1)
-
-
-**נטל את הראשונים למקום א'**. ל' הר"ב שנטל את הראשונים בפחות מרביעית. דאלו מרביעית הא ס"ל ת"ק דר"י דלעיל דהמים עצמן נטהרו ג"כ. ואין הלכה כר"י לגבי. ת"ק אבל מה שהוסיף הר"ב וכתב כגון דאתו משירי טהרה. קשיא לי. דהיינו דוקא לר"מ דמצריך מים שניים. אף לדאתו משירי טהרה כשנטל שתי ידיו וכבר כתב הר"ב לעיל דאין הלכה כר"מ וא"כ למאי הדר הכא וכ' פי' המשנה אליביה ללא צורך. אבל אפשר לי לומר דהא דכתב לעיל ואין הלכה כר"מ מפירושו של הרמב"ם יצא לו כדרכו בפסקי ההלכות ולפי פירושו של הרמב"ם לעיל הוא שכתב כן. אבל לפי פי' הראשון שהוא פירושו של הר"ש לא ס"ל דאין הלכה כמותו. והר"ש כתב בל' האחד שבגליון. פירושו דליכא מאן דפליג לר"מ. גם בתוס' העתיקו דברי ר"מ לפסק הלכה בפ"ח דחולין דף קי"ז. ופירשוהו כפי' הר"ש והלכך אתי שפיר שמפרש הר"ב מתני' דהכא אליבא דר"מ. והיינו לפי פי' הראשון דלא כפי' הרמב"ם ותדעד לפי' הרמב"ם אף מה שכתב הר"ב בכאן דמיירי שנטל את הראשונים בפחות מרביעית. נמי ליתא. דלדידי' לא אמר דפחות מרביעית סגי אלא במים שניים. כדלעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:2)
-
-
-**ונפל ככר של תרומה על הראשונים טמא**. מדקתני של תרומה ס"ל להרמב"ם דלא הצריכו שניים אלא לתרומה. אבל לחולין אף בראשונה נטהרו הידים. וכי נפל עליהן ככר של חולין טהור. כ"כ הכ"מ פי"א מה' מקואות. והב"י ס"ס ק"ם. כלומר דאילו היו צריכין אף לחולין מים שניים. א"כ הראשונים טמאין מחמת הידים והרי הם תחלה ומטמאין אף החולין וכדתנן במשנה ז' פ"ח דפרה כל הפוסל את התרומה מטמא את המשקין להיות תחלה. ופי' הר"ב לטמא חולין. ע"כ. אבל כל שאר הפוסקים מצריכים אף לחולין מים שניים. וקשה לדידהו הא דקתני של תרומה. ונראה בעיני דאע"ג דלא חלקו בין נ"י דלחולין לנ"י דתרומה. הואיל ונ"י דחולין משום סרך תרומה היא. מ"מ לענין טומאה חילקו בה. דבנ"י דתרומה המים נטמאין לתרומה אבל בשל חולין לא כן הוא. ואע"ג דתנן כל הפוסל את התרומה מטמא את המשקין להיות תחלה ולחולין הוא כדפי' הר"ב. לא שנו אלא במשקים דעלמא. אבל לא במים שנוטלין בהן. דבאותן כיון שבאים לטהר לא נעשו תחלה לחולין כלל. בא והגע עצמך דאף לתרומה כשנטל מרביעית לפירוש הר"ב. טהרו אף הראשונים. ולהרמב"ם השניים מיהת טהורים הם ואמאי נטהרו אלו ואלו הרי הראשונים נטמאו ודאי מהידים. והשניים ג"כ הרי נטמאו מן הראשונים אלא הם אמרו סתם ידים שניות לתרומה ומטמאים המשקים להיות תחלה. והם אמרו שאם נטל מרביעית להר"ב או כשנטל שניים להרמב"ם דאף אותן המים עצמן טהורין הן. ואם כך לתרומה. יכולני לומר דלחולין לעולם המים טהורים. ועיין לקמן:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:3)
-
-
-**ועל השניים טהור**. כתב הר"ב דשניים טהורין הן. ושאלו הראשונים דאחרי שהמים הראשונים מקבלים טומאה מן הידים היאך השניים מטהרים המים שעל הידים ויחזרו הראשונים שהם טמאים ויטמאו את (המים) [הידים] והשניים מקבלים עוד טומאה מן הידים ואין להם טהרה לעולם שהרי אמרו (במתני' דלקמן) שמא יצאו המים חוץ לפרק. ויחזרו ויטמאו את הידים *אבל הראשונים מקבלים טומאה מן המים שחוץ לפרק וחוזרים ומטמאים אותם. ואומר אני כי עיקר טומאת הידים שאמרו לא טומאה ממש היא. אלא טומאת לכלוך מפני מגע זיעה. או צואה. או שהרג מאכולת. וגזרו עליהם טומאה מאותו הלכלוך כאילו נגע בטומאה. *[ועשו אותן שניות לפסול את התרומה במגען. ושלא לאכול בהן חולין] (אלא ע"י הדחה. כ"כ בכל בו) ומה שאמרו הראשונים מטהרים. כלומר מורידין מהם הזיעה והלכלוך שעליהן. שממנו הן טמאין ובאין שניים ומדיחין *[אותם המים שהם מטושטשות עם הזיעה והלכלוך]. *[ונשארו הידים נקיות וזהו השניים מטהרים את המים שעל הידים. כלומר מדיחים את המטושטשות עם הזיעה ולכלוך (כן כתב בכל בו) שעל הידים]. כ"כ ב"י סוף סי' קס"ב בשם הראב"ד. אלא דלדידיה אף ברביעית צריך שיפסיק. ולא סגי בשטיפה אחת. ואין כן דעת הפוסקים. לפיכך נראה בעיני מ"ש לעיל דכיון שהם אמרו דין סתם ידים. שוב אין לשאול על מה שגם הם אמרו בטהרתן. והיאך יהא דין המים שמהם נטהרו הידים:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:4)
-
-
-**שאין מים האחרונים מטהרים אלא המים שע"ג היד**. פי' הר"ב ולא מים שע"ג צרור וקיסם. שנטמאו מחמת ידיו וחוזרין ומטמאין את היד. ב"י ס"ס קס"ב בשם הרא"ש. ומ"ש הר"ב בפי' אחר ונמצא על ידיו קיסם או צרור וכל דבר החוצץ. בתוספתא הביאום הרמב"ם והר"ש. כל החוצצין בגוף חוצצין בידים. ע"כ. ובגמ' מייתי לה פ' כל הבשר (חולין דף ק"ז) וגרס בידים לחולין. וכך העתיקם הרי"ף בפ"ח דברכות. ומ"ש הר"ב אע"פ שנתן על ידיו מים שניים לשון הרמב"ם פי"א מה"מ [הל' ג'] נטל את הראשונים ונמצא על ידו דבר חוצץ והסירו ונטל את השניים כו'. ומ"ש הר"ב שאין המים השניים מטהרים אלא המים שע"ג היד לא הידים עצמן. כן כתב הרמב"ם ולשיטתיה בפי' רישא דמתני' דלעיל. אבל לפי פירוש הר"ב דהתם אף השניים באים לטהר. שהרי מפ' שבראשונים לא סגי (ומפרש) [הוי ליה לפרש] נמי למתני' דאיירי בכה"ג דצריך לשניים. אבל אפשר לומר דהיינו דלא סגי שאין המים הראשונים מיטהרים. וכי נפל עליהן ככר של תרומה. טמא. אבל לענין ידים עצמן. כבר נטהרו הואיל ואתי משירי טהרה אלא הכא שהיה עליהן דבר החוצץ. לא נטהרו מהראשונים. ואף השניים לא באו לטהר כלל:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:2:5)
-
-
-**רשב"ג אומר כל שהוא מבריית המים טהור**. פי' הר"ב כגון יבחושים אדומים כו' אם נפלו על הידים כו' אינן חוצצין ואין הלכה כרשב"ג. וכ"כ הרמב"ם. ובטור ס"ס קס"ב כתב צרור או קיסם או שום דבר שהיה בתוך המים. וכתב הב"י שהיה נראה לומר שהוא כדי לכלוך דבר שהוא מבריית המים. כגון יבחושים. וכיוצא בהם. ולאפוקי מרשב"ג כו'. אלא דבפ"ב דזבחים [דף כ"ב] משמע דהלכתא כוותיה. וכמו שכתבתי בסי' ק"ס. ולכך נ"ל שלא כתב כן אלא לאתויי שאר דברים שאינם מבריית מים. עכ"ל. ואני כבר כתבתי במשנה ז' פ"ו דמקואות [ד"ה רשב"ג]. דלהרא"ש דפסק שם במקואות דלא כרשב"ג לענין שאינו ממעט. דודאי דלדידיה אין הלכה כמותו במטבילין ג"כ. וכן הכא לענין חציצה ולכך דברי הטור מפורשים כס"ד דהב"י. ולכן לא הזכיר טהור לענין טבילה ביד משום דכיון דחוצץ בידים. כ"ש שאינו ראוי ליטול בהן ידיו. ועאכ"ו דלכל גופו אין טובלין ובודאי דאיכא למתמה על הרמב"ם בנדון זה כמו שכתבתי שם. וכן על הש"ע שנמשך אחריו:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:1)
-
-
-**עד הפרק**. יש מחלוקת בין הפוסקים. להרי"ף עד הפרק כל היד עד הקנה של זרוע. ולהרא"ש עד מקום חיבור האצבעות לכף היד. ומיהו לגירסת הרי"ף אף להרא"ש בתרומה עד הקנה. והב"י מסיק דאף לחולין ראוי לנהוג כהרי"ף:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:2)
-
-
-**כיצד נטל את הראשונים עד הפרק כו'**. פי' הר"ב דכיון דראשונים לא יצאו חוץ לפרק כו'. ביאור הענין. שאין הידים מטמאים משקים. אלא עד הפרק. אבל משקים שנגעו חוץ לפרק טהורין. וכן אין מים שניים מטהרין את הראשונים אלא בעודן בתוך הפרק. אבל נפלו עליהן חוץ לפרק אין מטהרין אותן. וחוץ לפרק דרישא וסיפא. הוא שהיו בתחלתן תוך הפרק. ויצאו אח"כ חוץ לפרק. ב"י (ריש) סימן קס"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:3)
-
-
-**נטל את הראשונים לידו אחת כו' ידיו טמאות**. כתב הר"ב כל יד ויד כו' דמים שע"ג זו מטמאין מים שע"ג חברתה. כן לשון הר"ש. והב"י העתיק ל' הר"ש דמסיים וגם את היד:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:4)
-
-
-**נטל לידו אחת ושפשפה בחברתה טמאה**. הך סיפא אתיא במכ"ש דרישא. נטל את הראשונים לידו אחת. ונמלך ונטל את השניים לשתיהן. דהכא לא נטל לשניה כלל. כ"ש דטמאה. ונ"ל דלא קתני לה אלא למתני בהדה. בראשו או בכותל טהורה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:3:5)
-
-
-**נוטלין ד' וה' זה בצד זה כתב הר"ב ואין חוששין כו' משום שמא נטמאו כשנפלו מיד זה ליד זה**. לפי שהם כלם במדרגה יד אחת אנו חושבים אותה. הרמב"ם. ומ"ש הר"ב ומשום שמא לא נטלו מן הרביעית. דאם היה חצי לוג לה'. ותנן לעיל בפ"ק מחצי לוג לד' ולא לחמשה. נמצא כשהשמש הולך ושופך מים על ידיהם. (אם) כשנטלו הג' נשאר עדיין בכלי רביעית. מהני נטילה לשנים האחרונים. וספק ידים טהורות. הר"ש:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:1)
-
-
-**מפני שאמרו**. במסכת טהרות פ"ד מ"ז וי"א:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 2:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/2:4:2)
-
-
-**היו ידיו טהורות ולפניו שני ככרים כו'**. וכן העתיק הרמב"ם פי"ד מהא"ה ומשום בבא דידיו א' טמאה וא' טהורה. דהתם צריכה למתני שני ככרים. מש"ה תני בכולהו שני ככרים. אע"ג דבחד נמי ה"מ לאשמועינן:
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:1)
-
-
-**המכניס ידיו לבית המנוגע**. וכל הני דבפרקין דמטמאים את הידים. לא מי"ח דבר הן. חוץ מכתבי הקדש. כמ"ש במתני' דלקמן. אבל גזירתן דאפילו ידים הטהורות בודאי. כשנגעו באלו נטמאו. ואלו ידים די"ח דבר בסתם ידים הוא כמ"ש הר"ב בפ"ק דשבת. והכי מוכחא לה מדברי הרמב"ם פ"ח מהלכות אבות הטומאות. וכן חשיב נמי התם פגול ונותר דסוף פסחים ועוד שלא נשנו במשנה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:2)
-
-
-**כל המטמא בגדים כו'**. עיין בפירוש הר"ב דר"פ בתרא דזבים. דאדם אינו מטמא. להכי פליגי בידים:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:3)
-
-
-**בשעת מגעו**. עיין מ"ש בר"פ בתרא דזבים:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:4)
-
-
-**וכי היאך אפשר כו'**. כתב הר"ב שאין ראוי כו'. וז"ל הר"ש כלומר מה שלא מצינו היינו משום דלא אפשר *[ומ"ש הר"ב שאם הכניס ידיו לבית המנוגע כו'. כדתנן במשנה י' פי"ג דנגעים:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:5)
-
-
-***[את שנטמא באב הטומאה כו'**. כתב הר"ב ולא אוכלין וכלים שנטמאו במשקין. וכן ל' הר"ש. ולפי שאין כלים מקבלין טומאה מולד אלא ממשקין. כדתנן בפ"ח דפרה מ"ה. להכי הוצרך לפרש כן. ואגב נקט אוכלים. אע"פ שאוכלים מתטמאים בולד. שהרי בהן מונין ראשון ושני כו' כדתנן במסכת טהרות]:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:1:6)
-
-
-**אמרו חכמים מבואר הדבר כו' כלומר אינך צריך להסתפק**. כי כבר מפורש הדבר היטב. מהר"ם:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:1)
-
-
-**כל הפוסל את התרומה מטמא את הידים להיות שניות**. האי כללא לאו כרבנן דלעיל דאמרי בולד הטומאה אין מטמא*. אלא כרבי יהושע כדקתני דברי רבי יהושע. הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:2)
-
-
-**היד מטמא את חברתה דברי רבי יהושע**. מדסתמו הר"ב והרמב"ם ולא פירשו במאי קמיירי. נראה דבתרומה פליגי ומש"ה כתבו דאין הלכה כר"י. ואילו פלוגתייהו לקדש דוקא הא סתם לן תנא במשנה ב' פרק ג' דחגיגה. דלקדש מטמא היד את תברתה. ופסקה הרמב"ם בפ"ח מהלכות אבות הטומאות [הלכה ח']. אלא פלוגתייהו דהכא לתרומה. והר"ש פירש דלקדש. ומייתי ראייה מסוגית הגמרא דחגיגה [דף כ']. דאמתני' דהתם מייתי לה לפלוגתא דהכא. ומ"מ אינה קושיא על הר"ב והרמב"ם. דההיא לא מכרע כולי האי. דאף ע"ג דגמ' מייתי לה לענין קדש. כיון דבלאו הכי אדחי ממאי דבעי לאתויי לה לא חש למדחי ולמימר דלא מיירי לקדש כלל. ואין להאריך בזה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:3)
-
-
-**אמר להם והלא כתבי הקדש כו'**. והא דלא מייתי מהאוכל אוכל שני שני (כדתנן במ"ב פ"ב דטהרות) משום דפסול גויה שאני. הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:4)
-
-
-כתבי הקדש עיין בספט"ו דכלים:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:5)
-
-
-**מטמאים את הידים**. ובסמוך פי' הר"ב שהן מי"ח דבר וכ"כ הרמב"ם ואע"ג דלא מנאום בי"ח דבר בפ"ק דשבת ואף בסוף זבים. ותו דא"כ פשו להו טפי מי"ח והך קושיא דפשו להו מי"ח הניחו התוס' דפ"ק דשבת דף י"ד בקושיא. אבל הרמב"ם כתב במתני' דלקמן דכדי להעמיד הגזירה של הספר שיפסל התרומה שהיא מי"ח דבר גזרו נמי גזירה זו שכתבי הקדש יטמאו הידים. והיא שבפרקין. ע"כ. כלומר וכולה חדא גזירה היא. וכן נראה ג"כ מלשון הר"ב בספט"ו דכלים דגזירה דספרים פוסלין הידים. נמשכת לגזרה של הספרים פוסלים את התרומה. וא"ת אכתי אמאי לא פי' הר"ב כן בי"ח דבר. י"ל כמ"ש עוד הרמב"ם. וז"ל ואחר הגזרה הזאת גזרו גזירה יותר כוללת ממנה (מספיק על) הענין הזה כלו. והיא שכל הידים שניות פוסלות את התרומה. בין נגעו בספר בין לא נגעו וזאת היא הנמנית בי"ח דבר. כמו שבארנו בסוף זבים. וכן באר הגמ' (דשבת דף י"ד). ע"כ. אבל קשה דאכתי למנו לידים הבאים מחמת ספר. דהא נ"מ להיכא דידיו טהורות בודאי. דהיינו מיד לאחר נטילה ולא הסיח דעתו. וכי הנהו דלעיל כמ"ש בר"פ. וכ"כ התוס' (שם) דאפילו נוגע סמוך לנטילה גזרו עליהם שלא חלקו ע"כ. ולשון הרמב"ם בפ"ט מהלכות אבות הטומאה (הלכה ה') בראשונה היו מניחים ככרות של תרומה בצד הספרים וכו' לפיכך גזרו שכל תרומה שתגע באחד מכתבי הקדש וכו'. ולא עוד אלא מי שהיו ידיו טהורות ונגע באחד מכתבי הקדש. נעשו ידיו שניות וכו'. משמע נמי דגזרה זו דידים הבאים מחמת ספר. דאפילו טהורות ודאי היא. ואע"פ שלפי זה ה"ל להרמב"ם לכתוב גזרתן זו בפ"ח גבי הנהו דקא חשיב התם והן אלו שבפרקין לעיל. כמ"ש בראש הפרק ועוד דומיהן. אבל י"ל שרצה להסמיכה לגזירת ספר לתרומה. דמינה גזרו גם לידים. כמ"ש בפירוש המשנה. ונמצא עכשיו דהדרא קושין לדוכתא. דה"ל למנותה בי"ח דבר. כיון דנ"מ בין גזרה דסתם ידים לגזרה זו דידים הבאים מחמת ספר. אע"ג דל"ק דא"כ הוו להו טפי מי"ח. דבהא מיהת י"ל דזו עם ספר לתרומה חדא גזירה היא. אבל מ"מ היה להר"ב והרמב"ם לפרש כך במסכת שבת פ"ק. גם בסוף זבים. וצ"ע:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:2:6)
-
-
-**ולא ד"ס מד"ס**. ל' הר"ב וטומאת ידים בכל הטומאות מד"ס היא דשלמה תיקן עירובין וידים. וכ"כ הרמב"ם. ואע"ג דידים נמי מי"ח דבר כמ"ש הר"ב והרמב"ם בסוף זבים. ובפ"ק דשבת. היינו לתרומה. אבל לקדש שלמה גזר. כדאיתא בגמרא פ"ק דשבת דף ט"ו. אע"ג דלהר"ב והרמב"ם מתני' נמי לענין תרומה. מ"מ ניחא להו למימר דאין להם עיקר כלל מן התורה. שתחלתן שלמה גזר:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:3:1)
-
-
-**תפילין**. פי' ברפ"ד דמנחות:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:1)
-
-
-**גליון**. מלשון קח לך גליון גדול וכתוב עליו (ישעיהו ח׳:א׳) וכן כל החלק שלא נכתב עליו. אע"פ שהקלף בעצמו כלו כתוב. נקרא אותו החלק מבלי כתיבה. בשם גליון:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:2)
-
-
-**שמלמעלן ושמלמטן וכו'**. ליכא למימר דלהכי מפרש ואזיל לכל הני. לאפוקי שבין הדפין. שהרי הרמב"ם כתב בפירושו ובין הדפין. והכי תניא בפי"ו דשבת דף קט"ז שבין פרשה לפרשה שבין דף לדף. אלא נ"ל דה"ק שעדיין מלמעלן ומלמטן כו' ולאפוקי כשאינן מחוברין וכדמשמע התם בשבת וכ"כ הרמב"ם בפ"ט מאה"ט [הלכה ו']. והשתא נקט קצתן. וה"ה לאינך:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:3)
-
-
-**ובסוף**. מה שכתב הר"ב דאמרינן בפ"ק דב"ב. בדף י"ג:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:4:4)
-
-
-**עד שיעשה לו עמוד**. כי אשר ישאר בסוף. כל זמן שלא יעשה לו עמוד שיגלל עליו הספר. ותכלול אותו קדושת הספר. עדיין הוא חול. לפי שאפשר שיחתוך. הרמב"ם:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:1)
-
-
-**כפרשת ויהי בנסוע**. פירש הר"ב לפי כו'. ואמרו במדרש כו' גמרא ערוכה היא בפ' כל כתבי (שבת דף קי"ו.) וכר'. דלא כרשב"ג דהתם דס"ל דאין זו מקומה. כמו שהזכרתי מחלוקתן במשנה ד' פרק ה' דאבות:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:2)
-
-
-**רבי יהודה אומר כו' רבי יוסי אומר כו'**. מייתי לה בגמ' פ"ק דמגילה דף ז'. והתם קתני למלתיה דר' יהודה דהכא בשם ר' יוסי. ומלתיה דר' יוסי דהכא קתני התם בשם ר' מאיר. כ"כ הר"ש. ומהר"ם כתב דנראה לו. דהתם לקדש. והכא לתרומה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:3)
-
-
-**מפי ע"ב זקן**. ה"ג והכי איתא נמי (בפ' דלקמן מ"ב. והיא שנויה) במשנה ג' פ"ק דזבחים. ושם פי' הר"ב:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 3:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/3:5:4)
-
-
-**כדברי בן עזאי כך נחלקו וכן גמרו**. דמדבן עזאי בחדא מחתא מחתינהו לשיר השירים וקהלת. ש"מ שקבלתו היתה שבשניהן היתה מחלוקת אלא שנמנו וגמרו בשניהם שיטמאו את הידים. היינו שעל דברי בן עזאי שנה רבינו הקדוש לדברי ר"ע. שאמר ח"ו לא נחלק אדם מישראל על שיר השירים כו' ואילו גם לבן עזאי לא נחלקו על שיר השירים היה לו לרבינו הקדוש לסדר דברי ר"ע קודם לדברי בן עזאי. אלא לדברי בן עזאי נמי היתה מחלוקת בשיר השירים. כמו בקהלת. וחלק עליו ר"ע בשיר השירים. והעיד רבי יוחנן בן יהושע שכדברי בן עזאי כן הוא. בין לענין המחלוקת. בין לענין הגמר:
-
-
-
-## Chapter 4
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:1)
-
-
-**טמאה מדרס**. לשון הר"ב דעריבה קודם שנסדקה נמי היו רגילים לישב בה. והיתה משמשת ישיבה עם מלאכתה. וזה דבר תימה שא"כ גם קודם שנסדקה תהא טמאה מדרס. שכן תיבה שפתחה מצדה טמאה מדרס. שמשמשת ישיבה עם מלאכתה. כדתנן במשנה ט' פי"ט דכלים ובפ"ך דכלים מ"ב מפרש הר"ב בעריבה זו. שכשנסדקה אינה ראוי' אלא לשכיבה וכשלא נסדקה א"ל עמוד ונעשה מלאכתנו. והר"ש כתב וז"ל טמאה מדרם בת"כ מרבה לה מדכתיב כל כלי. וממעט כפה סאה. מדכתיב אשר ישב. (והעתיקה הר"ב במשנה ג' פ"ך דכלים) והדר קאמר מה ראית לרבות את אלו ולהוציא את אלו. מרבה אני את אלו שמשמשין ישיבה עם מלאכתן. ומוציא אני את אלו שאין משמשין ישיבה עם מלאכתן. כלומר דעריבה קודם שנסדקה. נמי רגילים לישב עליה. ובפ' עשרים דכלים (משנה ב') פירשתי שרגילים ללוש בה וכשנסדקה נמי חזיא ללישה. שהעיסה סותמת הסדק. ואין המים יוצאין ע"כ. מבואר מדבריו דבראשונה הוא סבור. דעריבה זו מכי נסדקה. לא חזיא לשום מלאכה והוקשה לו לשון הברייתא שמשמשים ישיבה עם מלאכתן. וזו אינה ראויה למלאכה כלל. ומש"ה הוצרך לפרש דהא דקאמר שמשמשים ישיבה עם מלאכתן. היינו קודם שנסדקה. ועל כרחינו צריכין אנו לומר דלא שהיו משמשים ישיבה עם מלאכתם. כלומר בשעת מלאכה. דא"כ אף קודם שנסדקה תהא טמאה מדרס. אלא ה"ק שאף ע"פ שהיא נעשית למלאכה. מ"מ עם זה היו רגילים ג"כ לישב עליה. אלא שאין יכולים לעשות בה מלאכה כשיושבים עליה וצריכין שיאמרו לו עמוד ונעשה מלאכתנו. ועיקרה ודאי למלאכה נעשית. ולפיכך קודם שנסדקה אינה טמאה מדרס. אבל אחר שנסדקה ואינה ראויה למלאכה. נמצא שנשארת לישיבה. כמו שהיתה ג"כ מאז מקודם שנסדקה. דחזיא לישיבה נמי. לפיכך כשאינה ראויה עוד למלאכה. נשארת לישיבה וטמאה מדרס. ומיהו משמשת ישיבה עם מלאכתן דגבי תיבה שפתחה מצדה. היינו בשעת מלאכתם. ראויה לישב עליה ג"כ. ואין אומרים לו עמוד ונעשה מלאכתינו. ולפיכך לעולם טמאה מדרס. כך צריכין לפרש לדברי הר"ש הראשונים. והן הנה דברי הר"ב דהכא. אבל הוא פירוש רחוק. שבברייתא ההיא דת"כ שנאו בהדדי. תיבה שפתחה מצדה. ועריבה זו שנסדקה. וכמ"ש הר"ב בפ"כ דכלים משנה ג' ואתרווייהו מסיק מרבה אני את אלו שמשמשים ישיבה עם מלאכתן. וצריך אתה לומר דלצדדין קאמר. והא כדאיתא. והא כדאיתא. ולכך הדר ביה הר"ש מהא. וכתב דבפ"ך דכלים פירש בענין אחר. דאף אחר שנסדקה חזיא ללישה אבל אין מקפידין עוד על מלאכתן ומשמשת ישיבה עם המלאכה. דהיינו שאין אומרים לו עמוד. וכן מפורש בדבריו שם. שכתב* שנסדקה אמר ליה עמוד כו'. אבל כשנסדקה משמשת ישיבה עם מלאכתן. ומ"מ קצת דוחק ג"כ. דעם מלאכתן דתיבה היינו שעושים בה מלאכה. ובאותה שעה הוא יכול לישב עליה. ואילו דעריבה אין נראה שלשין בה והוא יושב עליה. אלא ששוין הן ישיבה ומלאכה. ואין הישיבה נדחית מפני המלאכה. שאין אומרים לו עמוד כו'. והר"ב כתב שם בכלים פ"ב שכשנסדקה אינה ראויה אלא לשכיבה. ולשון הרמב"ם שם אינה ראויה ללוש בה. וראויה לכפתה ולישב עליה כו'. ולפיכך נ"ל שכל מה שנדחק הר"ש. הוא ללא צורך. דמאי דהוקשה לו לישנא דמשמשת ישיבה עם מלאכתן. מעיקרא לאו קושיא הוא. דמשום תיבה שפתחה מצדה. איצטריך למתני הכי. דודאי דהיא ראויה למלאכה. וא"כ מן הדין היה לנו להוציא מדין מדרס. לכד אמר שמשמשת ישיבה עם מלאכתן. והא ודאי דמכ"ש העריבה שאין לה מלאכה כלל אלא ישיבה בלבד. שבדין אנו מרבים אותה לטומאת מדרס. וזו היא דעת הרמב"ם. וכפי' הר"ב דכלים והוא עיקר. ולא כפירושו דהכא. נ"ל:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:1:2)
-
-
-**שר"ע אומר כו'**. וסתם מתני' דכלים דלא כר"ע. הר"ש:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:2:1)
-
-
-**כל הזבחים כו'**. ברפ"ק דמסכת זבחים שנויה זו הבבא. והבבא שאחריה אמר ר"ש בן עזאי כו' שנויה שם במ"ג:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:1)
-
-
-**עמון ומואב מה הן בשביעית**. לשון הרמב"ם וראוי להוציא התרומה והמעשר בח"ל. (מארצות הסמוכים לא"י. והם מצרים. ועמון ומואב ובבל. וכל זה) מדרבנן. כמו שנתבאר במקומות. תוספתא ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:2)
-
-
-**גזר ר"ט מעשר עני**. כדמסיק טעמא שיהיו עניי ישראל נסמכים עליה. ובדין הוא דאפילו תרומה גדולה לא נתקן. אלא יהא הכל מ"ע. אלא שלא רצו לחלק כל כך משאר שנים. תוספות פ"ק דחגיגה דף ג' (ד"ה עמון):
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:3)
-
-
-**שאתה מחמיר**. לפי שמעשר שני קדש. ומעשר עני חול. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:4)
-
-
-**שנאמר היקבע אדם אלהים וגו'**. וסוף הפסוק הביאו את כל המעשר אל בית האוצר וגו' אם לא אפתח לכם ארובות השמים. והריקותי לכם ברכה עד בלי די:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:5)
-
-
-**וכשבא ר"י בן דורמסקית אצל ר"א בלוד**. שר"א לא היה אצל המנין מפני המחלוקת. שע"י כן ברכוהו. כמ"ש הר"ב במשנה י' פ"ה דכלים. כ"כ הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:6)
-
-
-**אל תחושו למנינכם**. אל יהו לכם שום חשש וגמגום. במה שמניתם ותקנתם. שהרי הסכמתם להלכה. רש"י פ"ק דחגיגה דף ג':
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:3:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:3:7)
-
-
-**הלכה למשה מסיני**. כתב הר"ב לאו דוקא וכו' מיהו בתוספתא משמע דהל"מ ממש קאמר. וכ"כ הר"ש. והא דקתני והנדון שלפנינו מעשה זקנים. היינו מקמי דידעי עדותו של ר"א. והכ"מ בפ"ו מהלכות מתנות עניים [הלכה ה'] תמה על הרמב"ם שכתב הל"מ מהא דקתני מעשה זקנים. ולי נראה דלא מכרעא כלל:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:4:1)
-
-
-**א"ל ר"ג הכתוב אומר לא יבא עמוני ומואבי בקהל ה' וגו'**. ותמיה בעיני. מאי ס"ד דר"ג. וכי לא ידע ר' יהושע מה שכתוב בתורה (עיין מ"ש בשם התוס' במשנה י' פ"ח דזבחים). אף יהודה הגר עצמו מסתמא הואיל ודחק עצמו לבית הועד של חכמים הגדול הזה כבר ידע מה שכתוב בתורה. וא"כ מה עלה על דעת (ר"ג) (כצ"ל הגר) שנסתפק ושאל. ונ"ל דר"ג כבר ידע הספק של בלבול סנחריב ושזאת היתה שאלת הגר ותשובת ר"ג מן הכתוב הוא. מה שיש בפסוק תרי לא יבא. ולכך סבור היה ר"ג. שזהו מה שרצה הכתוב לאסור בזמן מן הזמנים שיהיה ספק עלינו אם אסורים הם. ור"י חשב שאפשר שר"ג סובר ספק אחר. ואתא לאתויי מלא יבא. והשיב שיש להתיר מסנחריב שבלבל כו' וא"ל ר"ג הכתוב אומר וכו' כלומר אף אני יודע בלבולן של סנחריב ועל זה הייתי דורשה מקרא דאתא לאתויי משום דקרא מסייענו ואח"כ חשיב וגו' ואתי שפיר מאי דקאמר וכבר שבו. ומנליה. אבל למאי דפרישית למד כן מיתורא דקרא והשיב לו ר"י דהא לא מכרעא. דהא כתיב ושבתי את שבות בני ישראל וגו' ועדיין לא שבו. ה"נ דשל בני עמון. ויתורא דקרא. לדרשא אחריתא. *[כמו בממזר שכתב (ביה) נמי תרי לא יבא וא"א לומר לאסור ספק. דהא מותר הוא מדאורייתא. כדאיתא פ' י' יוחסין (קידושין דף ע"ג)]:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:1)
-
-
-**וכתב עברי**. פי' הר"ב הכתב הבא מעבר הנהר. ועברית שהוא לשון הקדש ג"כ. ע"ש שכך היה לשונם של בני עבר הנהר וכן פירש"י בפרשת לך לך. אברהם העברי שבא מעבר הנהר. ומ"ש הר"ב אבל הכתב שאנו כותבים וכו' ונקרא אשורי שהוא המאושר שבכתיבות. לפי שאינו משתנה. ולא יפול בו דמיון לעולם לפי שאותיותיו בלתי מתדמות. ולפי שאינו נדבק אות באות בשיטת כתיבתו. ואין כזה שאר הכתיבות. הרמב"ם.
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:5:2)
-
-
-***[ועל העור**. ואילו לענין כתיבת מגילה דתנן במשנה ב' פ"ב דמגילה על הספר. ופירש הר"ב קלף. ובפ"ח דשבת משנה ג' דתנן העור וקלף כל חד מלתא באפי נפשיה הוא. ולכך צריך לי עיון. אמאי סגי הכא בעור]:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:1)
-
-
-**צדוקים**. כ' הר"ב המכחישים כו'. ועיין מה שכתבתי במשנה י"א פרק קמא דאבות:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:2)
-
-
-כתב הר"ב כדתנן בסוף פ"ב דחגיגה:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:3)
-
-
-**קובלין**. פי' הר"ב מתרעמים. וכתב הערוך והיה כי יצעק אלי (שמות כא) מתרגמינן ארי יקבל קדמי. אקבל קבילתי':
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:4)
-
-
-***[והרי אומרים עצמות חמור טהורים**. כדתניא בס"פ בהמה המקשה. בנבלתם ולא בעור. ולא בעצמות כו']:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:6:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:5)
-
-
-**שלא יעשה אדם עצמות אביו ואמו תרוודות**. לפי דבריהם היה משיב להם. כדפי' הר"ב בכתבי הקדש. דלפי האמת או בעצם אדם כתוב בתורה. אבל מצאנו כן לפי האמת בעור האדם במשנה ב' פ"ט דחולין:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:6:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:6:6)
-
-
-**אף כתבי הקדש לפי חבתן כו'**. פי' הר"ב שלא יעשה אדם שטיחין כו' בתוספתא הביאה הר"ש. דומיא דלפי חבתן שלא יעשה אדם עצמות כו' ומשום הכי ליכא לפרושי דר"ל שלא יפסידום העכברים:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:1)
-
-
-**מטהרים את הנצוק**. כתב הר"ב דתנן במסכת מכשירין. פ"ה משנה ט':
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:7:2)
-
-
-**שאתם אומרים שורי וחמורי כו'**. כך מצאתי מוגה בנא"י. ולשון הרמב"ם כבר ידעת כי מדינינו כי העבדים שהזיקו אין חייבין אדוניהן בתשלומין *כלל. כמו שכתוב בב"ק (פ"ח משנה ד') נשים ועבדים וקטנים פגיעתן רעה. החובל בהן חייב. הן שחבלו באחרים פטורים. ואמנם היות האדם חייב כשהזיקה בהמתו. הוא לשון התורה כי יגח שור וגו' וכי יבער איש וגו' הרמב"ם:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:1)
-
-
-**בגט.** כתב הר"ב שהיו מונים כו' בסוף הגט כותב. כדת משה וישראל. וכדתנן במשנה ה' פ"ח דגיטין. אבל בריש ר"ה מפרש הר"ב דבכל שטרות כותבין. וכ"פ הרמב"ם בכאן. בהיותכם כותבין אותן. בשטרותיכן כו' ולשון גט כבר בארתיו בריש מסכת גיטין. שכל השטרות נקראו כך:
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:2)
-
-
-**שאתם כותבין את המושל עם השם בדף וכו'.** אמרו לו חכמים כי אין זה גרעון לשמו של מרע"ה. ואין בזה גדולה לאותו המושל שאנו כותבים (ג"כ) בתורה. ה' עם פרעה. ולא די בזה אלא שעוד נקדים שם פרעה כו' (הרמב"ם):
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:3)
-
-
-**וכשלקה מה הוא אומר כו'.** כתב הר"ב כדי שלא להשלים כו' וה"נ בסוף מ"ק והא דבסוף פיאה מסיים כי השוחד יעור. הא תני וגו' ולא על אותו הפסוק בלבד נתכוין. אלא הוי גומר עד שלא תעמוד בדבר רע דבתר הך קרא סמך צדק צדק תרדוף למען תחיה וגו':
-
-
-###### Tosafot Yom Tov on Mishnah Yadayim 4:8:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Yadayim/r/4:8:4)
-
-
-סליק מסכת ידים
-
-
-
----
-
-# Tosafot Yom Tov on Mishnah Oktzin
-
-תוספות יום טוב על משנה עוקצים
-
-Link: [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-Classic 17th-century commentary of R. Yom-Tov Lipmann Heller meant to serve as a supplement to the commentary of Bartenura
-
-Sections: Paragraph
-
-Location: Mishnah/Acharonim on Mishnah/Tosafot Yom Tov/Seder Tahorot
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 99, License: Public Domain)
-
-
-## Mishnah Oktzin, Introduction
-
-###### Tosafot Yom Tov on Mishnah Oktzin, Mishnah Oktzin, Introduction 1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/s/Mishnah%20Oktzin,%20Introduction/r/1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/s/Mishnah%20Oktzin,%20Introduction/r/1)
-
-
-מסכת עוקצים הניחה לאחרונה. מפני שהוציאוהו בדרכי הסברא ואין להם עיקר בכתוב. הרמב"ם. ור"ל שהחלוקות שמחלקין. איזו הוא שומר או יד. ואיזו צריכין הכשר כו' הכל סברא. ואין מקרא מורה אשר יאמר כי הוא זה אשר יכשר בלא מחשבה. ואשר הוא שומר או יד. אבל בעיקר הדינין. הרי יש להן על מה שיסמכו כמו שבא בפירושן של הרמב"ם והר"ב שמן הכתוב נלמדין. ועוד דהגע עצמך. והרי לידים אין עיקר כלל מן התורה. כל' הר"ב במשנה ג' פ"ח דברכות. ועיין מ"ש שם בס"ד. וכן במס' ידים פ"ג משנה ב'. ושוב אין בהם סברא כמו באלו. ומיהו בגמרא פ' כל הבשר (חולין דף ק"ז) רבא אמר כר"א בן ערך. דדריש ליה מקרא וידיו לא שטף וגו' ובתוספתא מסכת טבול יום ועוקצין בחדא מכילתא. וידים מסודרת קודם להן. אבל גם דברי הר"ב בסוף מכילתין שהיא חתימת המשנה:
-
-
-
-## Chapter 1
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:1)
-
-
-**יד**. כתב הר"ב והן עצם שאין בו מוח. רש"י פרק ט' דחולין דף קי"ח. ובהכי לא תקשה אדתנן בפ"ב משנה ו':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:2)
-
-
-**ולא מצטרף**. כתב הר"ב שאין טומאת אוכלין בפחות מכביצה. ומשמע בין לטמא. בין ליטמא. והארכתי בזה ברפ"ב דטהרות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:3)
-
-
-**שומר אף ע"פ שאינו יד**. פי' הר"ב כגון קליפת הפרי. וכ"ש העוקץ הנוגע ודבק בו כדלעיל:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:1:4)
-
-
-**ומצטרף**. כתב הר"ב דכתיב על כל זרע זרוע אשר יזרע ומאי אשר יזרע. שאין צורך לאמרו אשר יזרע בתחלת העיון. לפי שכל זרע אין ספק כי הוא יזרע. הרמב"ם. ועיין בפי' הר"ב רפ"ט דחולין. ומ"ש שם. ועיין בספ"ק דטבול יום והקשו התוספות דחולין שם [ד"ה שומר] דלמאן דבעי כביצה לקבל טומאה מנלן צירוף בשומר להכניס דאימא קרא אתא להוציא וי"ל כיון דיד מכניס ומוציא ושומר מכניס ומוציא לענין צירוף שומר נמי ל"ש. ע"כ:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:1)
-
-
-**והנפוס**. ובכלאים פ"ק משנה ג' וה' גרסינן והנפוץ. ואין תימא דסמ"ך וצד"י ממוצא אחד זס"שרץ. ובערוך גרס גם בכלאים (פ"ק משנה ג') בסמ"ך. וכן הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:2)
-
-
-**שרש צנון גדול**. השרש הטמון בקרקע מן הצנון. יש בקצהו גיד דק. והוא אשר נקרא (שרש) צנון גדול. הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:2:3)
-
-
-**המיתנא**. והר"ב העתיק והמינתא. וראיתי בפירוש הרמב"ם שכתב הלוף והמיתנ'. וגם הר"ש לא העתיק אלא המיתנא:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:1)
-
-
-**הפרכיל**. כתב הר"ב לשון פרכילי ענבים. בגמ' רפ"ד דביצה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:2)
-
-
-**וזנב של אשכול שרקנו**. פי' הר"ב ואף הוא שעורו בכ"ש. וכך כתב הר"ש. וכן נראה מפירוש הרמב"ם. ובחבורו פרק ה' מהט"א (הלכה ב') העתיק המשנה כלשונה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:3)
-
-
-**ויד המכבד של תמרה**. לשון הרמב"ם ידועה כי עוקצי התמרים. יש להם קצה עבה. יחבר אותן כדמות קנה הלולבין. והוא נקרא יד מכבד של תמרה. לפי שהיא דמות יד המטאטאים. ועיין עוד במשנה ה':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:4)
-
-
-**ויד כל הנקצרים שלשה טפחים**. הרמב"ם פ"ה מהט"א (שם):
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:3:5)
-
-
-**ומלעין של שבולת**. כתב הר"ב זקן העליון כו' מסיים הערוך כמו והלחיים דמתרגמינן דלועה. ובפ"ח דחולין דף קי"ט. למאי חזי. פרש"י הא נפסק מאליו כשאוחזין בו א"ר אלעי במלאי שבין המלאין. (דגרס באל"ף. וגם בערוך כתב גי' זו) ופרש"י שאוחז בכל המלאים של שבולת. ולא באחד מהן. והערוך פי' מלאי בין המלאים כלומר נימא שבין הנימין שמגינין ושומרין:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:1)
-
-
-**שרשי קולסי כרוב**. הר"ב העתיק קולסי כרוב. וכתב רמב"ם פי' ראשי הכרוב כו' אבל סיומא דהרמב"ם. והם שרשי קולסי כרוב:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:2)
-
-
-**וחלפות תרדים**. פי' הר"ב שרשי התרדים כו' ובמשנה ז' פ"ג דערלה מפרש בע"א:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:4:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:3)
-
-
-**והלפת**. כלומר חלפות הלפת. וכ"כ הרמב"ם בפ"ה מהט"א (הלכה כ"א):
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:4:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:4:4)
-
-
-**ר"י מטמא בכולן**. כתב הר"ב דכולן חשובים יד לאוכל. ובתוספתא הביאה הר"ש. כל הנעקרים כו' רי"א אם לקטן לתלותן בחופתו או על פתח חנותו. הרי אלו מטמאין. וכן היה רי"א שרשי חלפות התרדין טמאים. מפני שנאכל עמהן. ע"כ. ולפי זה חלפות תרדין מצטרפין. וכסברת ר"י דסוף פרקין גבי עוקץ דלעת. אבל מן המשנה נראה דלא קאמר לענין צרוף. וראיתי בתוספתא פ"ב דטבול יום. דגרס מפני שנמכרין עמהן:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:1)
-
-
-**ר"י מטמא**. לשון הר"ב הואיל וראויות להפכן בעתר עם התבואה כלומר כשהם עם התבואה. ראויות להפכן ונהפכה התבואה על ידיהן. אבל כפי משמעות לשונו. שנקראו ידות הואיל שעם התבואה ראויות הן להפכן. לא יתכן לפרש. דהא דהוי ידות היינו כשמשתמשות לתבואה. לא שהתבואה משמשת להן. ואף לפי מה שפירשתי לשונו. אכתי קשיא דכיון דכבר נידושו. א"כ מאי עם התבואה. דודאי ע"י הדישה נתרוקנה התבואה מהן. ולשון רש"י בפ"ק דסוכה דף י"ד הואיל וראויות להפוך ראשי השבולים בעתר ע"י הידות. ע"כ. ופי' עתר כתב רש"י פורק"א בלע"ז. ואלמלא הידות אין נוחין להפכן בה. דמתוך שהם קצרים יוצאין מבין ב' עוקצים של עתר ונשמטין ממנה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:2)
-
-
-**פסיגה של אשכול**. פי' הר"ב דרך האשכול כו' ואותן אשכולות נקראו פסיגי ענבים. לא ידעתי למאי קאמר שנקראו פסיגי ענבים. או באיזה מקום שנקראו כן. ולפי לשון המשנה פסיגי אשכול נקראים. ובפי' הר"ש פ"ז דפאה משנה ד' ולאותן אשכילות קטנים קרי פסיגים. בירושלמי ובתוספתא. וכתב עוד פסיגים. מל' נתחים. כדכתיב (ויקרא א׳:י״ב) ונתח אותו לנתחיו. ומתרגמינן בירושלמי ופסיג יתיה לפסיגייהו:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:3)
-
-
-**שריקנה**. ל' הר"ב שנתרוקנה מן הפסיגים שבה. כלומר שהסירו ממנה הפסיגים הקטנים ונשארת רקנית. יש לפרש כדכ' שם עוד הר"ש. דיש באשכול סמוך לעוקצה פסיגים גדולים. ומכל פסיגה ופסיגה יוצאין כמה פסיגים. ע"כ. אבל לא ידעתי מאי דוחקיה דהר"ב למוקי למתני' דוקא באיתן פסיגים גדולים. ועוד דקתני שייר בה גרגיר א'. ולדבריו ה"ל למתני שייר בה פסיג א'. אלא נראה לפרש דמיירי בסתם פסיגים. שיש בהן גרגירי ענבים וכן הוא ל' הר"ש הכא. ובפיאה. ונתרוקנה היינו מן הענבים שבה. והוי דומיא דשרביט שפי' הר"ב שהסיר התמרים:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:4)
-
-
-**שרביט של תמרה**. יצא מן הקצה הזה העבה. אשר הוא דמות קצה הלולבין (כדפי' במשנה ג') שבטים דקים ארוכים יהיה באורך כל א' מהם שני זרתות. או ג'. והאחד מן השבטים הדקים נקרא שרביט של תמרה. ובו יהיו התמרים צומחים. הרמב"ם לעיל משנה ג':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:5:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:5)
-
-
-**וכן בקטניות**. ופול נמי בכללן. וכן מוכח נמי לשון רש"י דפרק העור והרוטב (חולין דף קי"ט:)
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:5:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:5:6)
-
-
-**ומטמא בשל קטנית**. לשון הר"ב דשומר הוא וכן לשון הר"ש גם בפי' הרמב"ם כך הוא. ולכאורה מתני' בידות קמיירי כדתני רישא כל ידות כו' וכן מדקתני בכולהו טמא. ולא קתני מצטרף. ובפסיגה פי' הר"ב לענין יד. וכ"כ הר"ש בפ"ז דפאה. ומיהו בגמרא דפרק העור והרוטב (חולין דף קי"ט) מייתי לה להך דראב"ע לענין שומר. ושם כתבו התוס' לפי דרכם דבכל הספרים כתוב שייר גרגיר א' בכל שומר ושומר טמא. אבל גי' רש"י כגי' דידן שייר בה גרגיר א' טמא. מ"מ משמע מסוגיא דהתם דשרביטין שומרים הן. והרמב"ם בפ"ה מהט"א [הלכה ט'] כתב פסיגה כו' ואם נשתייר כו' הרי זה יד כו' וכן שרביט תמרה וכו' וכן שרביט קטנית כו':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:1)
-
-
-**והכלוסין**. פי' הר"ב מין קטניות. ובפרק בתרא דתרומות משנה ד' מפרש בשם הרמב"ם מין תאנים. וכ"פ הרמב"ם גם בכאן וכן נראה דדבר הלמד מענינו הוא. ועל הר"ש ג"כ תימא דהכא מפרש מין קטנית. והביא לראיה מסוף פרק אלו טרפות (חולין דף ס"ז) יתושין שבכלוסים שפירש"י מין קטנית ובתרומות מפרש מין פירות. והביא ג"כ להא דאלו טרפות. עיין עוד בפ"ג משנה ב' ולשון מהר"ם מין קטניות שקורין צורנ"ש בלע"ז:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:2)
-
-
-**עוקץ דלעת טפח**. הסמוך לאוכל הרמב"ם פ"ה מהט"א [הלכה כ']:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:3)
-
-
-**דלעת**. ל' הר"ב דדוקא דלעת יונית. ונמצא בספ"ב דכלאים שעליהן ארוכין. אפשר שגם עוקציהם ארוכים מדלעת אחרת אבל הר"ש כתב וכל אלו עוקצן טפח וכ"כ מהר"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 1:6:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/1:6:4)
-
-
-**קונרס**. הר"ב העתיק קונדס בדלי"ת וכן הרמב"ם בחבורו פ"ה מהט"א [שם]. אבל בפירושו העתיק ברי"ש וכן במתני' סוף פ"ה דכלאים. ובחבורו שם גם הר"ב במשנה דכלאים העתיק ברי"ש. והר"ש העתיק בשניהם ברי"ש. והערוך כתבו בערך קונרם ברי"ש. אבל בערך עכביות העתיק בדל"ת. ועיין לשון בראשית רבה שאני מעתיק בפ"ג משנה ב':
-
-
-
-## Chapter 2
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:1)
-
-
-**זיתים שכבשן**. פי' הר"ב ביין. או בחומץ. או בשאר משקין. ונראה בעיני שר"ל בשאר משקין הדומים ליין וחומץ. שהן מעמידין ומקיימין האוכל וכן בכל מקום רגיל הר"ב לפרש כבשים ביין. וחומץ. או ציר. או שמן. או מלח עם מים וכמ"ש בפרק דלקמן משנה ה'. עיין לשון הר"ן שכתבתי במשנה ו' פ"ב דע"ז. ואין כאן מקום להאריך בזה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:2)
-
-
-**אלא למראה**. פי' הר"ב כדי שיהיו נראים יפים וכו' ואפילו לר"י [דבתוספתא שהבאתי] במתני' ד' פרק דלעיל דאם נטלן לתלות בחופתו כו' הרי אלו מטמאין. אע"ג דהתם לאו לטלטלן בההוא יד קא בעי אלא למראה בעלמא מ"מ צריך הוא שם ליד כדי לתלותן בו. הר"ש: *
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:3)
-
-
-**[והנץ**. פי' הר"ב בפי הקשואים כו' וכן לשון הר"ש ועיין בפירוש הר"ב משנה ג']: *
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:1:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:4)
-
-
-**[טהורה**. והר"ב העתיק טהורים. ובדר"י העתיק טמאה. והר"ש העתיק טהור וטמא. והרמב"ם בפירושו בדר"י כתב מטמאין. ולא ראיתי משנתינו כלה מועתק בחבורו פ"ה מהט"א ואיני יודע למה]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:1:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:5)
-
-
-**לפני התגר**. כתב הר"ב דניחא ליה כו' שמתוך כך נראה הקשואים יפים וכאילו מחדש נתלשו כו' וכ"פ הרמב"ם. והר"ש כתב על זה הפי' דתימא וכי אין זה למראה. וברישא לא פליג ר"י ע"כ. ואפשר לי לחלק בין הדבר המחובר בפרי עצמו כמו כשות והנץ לטרפי הזית דמעיקרא אינן מחוברים בפרי עצמו:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:1:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:1:6)
-
-
-**טמאה**. פי' הר"ב דהוי שומר. ולפי' מצטרף ג"כ. וכן פי' הרמב"ם בהדיא:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:1)
-
-
-**חותל**. ונ"א חותם. ופי' הר"ב גרגיר כו' וקשה מאי לפיכך וכ"כ הר"ש. וכתב מהר"ם דל"נ דה"פ כיון דאמרינן דגרעין של רוטב מצטרפת. משום דחשיבא שהוא מוצצה מחמת רטיבותא. ומיירי בתמרי ארמייתי שאין מבושלים כל צרכן ונשאר קצת מן האוכל על הגרעין. ולהכי כיון דחזיין למוצצן מצטרפין. אבל ביבשה אין נשאר מן האוכל על הגרעין לא מצטרף. א"כ לפי חותם של יבשה דחשיב ונגמר וחזי לאכילה עם התמרה מצטרף. ושל ריטב דלא חשיב. לא מצטרף. ע"כ לשונו. והרמב"ם גרס כגי' הספר חותל ופי' הר"ב בשמו קרום כו' ושל רוטב כו' אין הקרום מצטרף וכו' ועוד בפי' הרמב"ם הקרום הזה ג"כ נפרד מעצם (רוטב התמרה). אמנם הקרום אשר על גרעים התמרים היבשים. הוא דבק בעצם התמרים. *[ומ"ש הר"ב בשם הרמב"ם דגלעינה כו' הוא שומר לפרי. שאם לא הגרעין היה נפסד. זה לשון הרמב"ם שאם יסור הגרעינים (תתרכך התמרה הלחה) ותפסד]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:2)
-
-
-**גלעינה שמקצתה יוצאה כו'**. פי' הר"ב כגון גרעינה של תמרה לחה שנאכלה חציה כו' אבל כשהתמרה קיימת אף מה שיוצא מצטרף כדקתני רישא אף ע"פ שיוצא המצטרפת. כ"כ הראב"ד פ"ה מהט"א (הל' ט"ו). והרמב"ם [בפירושו] כתב דסיפא פירושא דרישא. דכי קתני לעיל אף ע"פ יוצאה מפרש השתא דדוקא שכנגד האוכל הוא שמצטרף:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:3)
-
-
-**עצם שיש עליו בשר**. ל' הר"ב כזית בשר. כן ל' הר"ש וקשיא לי דלסוגיא דגמרא שכתבתי בפ"ק משנה ה' אפילו בפחות מכפול יש שומר. וכן פסק הרמב"ם בפ"ה מהט"א (הלכה ט"ז) ובתוספתא הביאה הר"ש רי"א קולית שיש עליו כזית בשר. גורר את כלה לטומאה. וחכ"א אע"פ שאין עליה* אלא כפול גורר את כלה לטומאה (ע"כ). והכא לא לגרור את כלה היה. והא דתנן בפ' העור והרוטב משנה ד' עור שיש עליו כזית בשר התם משום טומאת נבלה שאינה מטמאה בפחות מכזית ולא משום צרוף היא כדתנן התם בריש הפרק:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:4)
-
-
-**רי"א**. והר"ב העתיק ר"ש וכן הוא בפי' הר"ש אבל הרמב"ם העתיק כגי' הס'. וכן בכל הנוסחאות. גם בתוספתא שהעתיק הר"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:5)
-
-
-**רואין אותו**. פי' הר"ב אם יש בבשר כו' כחוט של ערב. כ"כ הר"ש מהתוספתא. ושל ערב עב משל שתי כמ"ש במשנה ה' פ"ק דכלים וע"ש:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:2:6)
-
-
-**כגון הסיאה וכו'**. כתב הר"ב שגם אלו כך דינם וכו' וכ"כ הר"ש. ולישנא דכגון לא משמע הכי. והרמב"ם מפרש דחכמים תרתי קאמרי. שכנגד האוכל מצטרף. כלומר מה שתחת הבשר. ולא מה שאינו תחת הבשר. והוא הצד שאין בו בשר. ובתוספתא איזהו כנגד האוכל. כלומר עד היכן. וקאמר אם יש שם חלל. עד חלל. ואם אין שם חלל. אין טמא אלא חיסום העליון בלבד. ואהנך קיימי הא דקאמרינן כגון הסיאה כו' שאנו רואים אותו כאילו כבר סר עד שלא ישאר מגוף העצם אלא שיעור דק מדובק בבשר. כדקות שבט האזוב אשר עם דקותו כבר מצאנוהו שומר למה שעליו מן (העליון) [העלין]. אלו דבריו. ומ"מ תני בתוספתא חבילי אזוב והסיאה. והקורנית. כנגד האוכל מצטרף וכו'. ומינה פירשו. הר"ש והר"ב למשנתינו:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:1)
-
-
-**הרמון**. והאבטיח שנימוק מקצתו כו' שלם מכאן ומכאן כו'. לכאורה זו ואצ"ל זו קתני ולשון הרמב"ם בספ"ה מהט"א (הלכה כ"ב) הרמון והאבטיח שנימוק מקצתו. אין הנשאר חבור לאותו שנימוק. ואין הנשאר מן הקליפה מצטרף. שהרי אין שמירתו מועלת כלום. וכן אם היה שלם מכאן ומכאן. ונימוק באמצע. אין הצדדין חבור זה לזה. ואין קליפתו מצטרפת:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:2)
-
-
-**והנץ שלו אינו מצטרף**. דאין שומר ע"ג שומר. כדלקמן. רש"י פרק העור והרוטב (חולין דף קי"ח:)
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:3:3)
-
-
-**רא"א אף המסרק טהור**. כתב הר"ב ואין הלכה כר"א וכ"כ הרמב"ם ומכלל דפליגי רבנן. וצ"ל דמסרק בכלל הפטמא הוא:
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:1)
-
-
-**הפנימית בין שלמה בין קדורה מצטרף**. שהרי היא עצמה אוכל. והחיצונה בין כך ובין כך אינה מצטרפת שאין שומר ע"ג שומר חשוב שומר. רש"י בעור והרוטב דף קי"ט. וכתב הר"ב דאין הלכה כר"י. וכ"כ הרמב"ם בפירושו אבל בחבורו פ"ה מהט"א פסק לדר"י. והכי מסתברא. והא דתני בל' פלוגתא. נמצאים הרבה כן ולא פליגי כמ"ש בפ"ג דבכורים:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:4:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:4:2)
-
-
-**קדורה**. כתב הר"ב כדתנן בעירובין פ"ה משנה ד':
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:1)
-
-
-**שלא מירק**. כתב הר"ב כמו ומירק כו' במס' יומא פ"ג משנה ד':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:2)
-
-
-**ולשלוק**. כתב הר"ב שליקה טפי מבשול. וכן לשון הר"ש. וכלומר שהוא קרוב לצלי ומתקשה הבשר יותר מהבשול. ועיין במשנה דלקמן ועיין ברפ"ו דנדרים:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:3)
-
-
-**אוכל שהתחיל בו אינו חבור**. פי' הר"ב אוכל שפירק בלבד. וכן פי' הרמב"ם. ולגופיה ודאי דלא איצטריך אלא לדיוקא. הא אוכל שלא התחיל בו חבור. וכ"כ הכ"מ פ"ו מהט"א (הלכה ז'). ומ"מ לישנא דהתחיל בו לא ניחא. דהל"ל אוכל שפירק. והר"ש מפרש אותה חתיכה שהתחיל למרק בה אינה חבור. דסופו למרקה לגמרי אבל השאר חבור. ע"כ [ועיין בפי' הר"ב סוף משנה דלקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:5:4)
-
-
-**האגוזים והשקדים**. כתב הר"ב השתא מיירי במפצע באגוזים כו'. כל זה לשון הר"ש. ולשון הרמב"ם מבואר יותר וזהו האגוזים והשקדים ר"ל האגוז האחד והשקד האחד אוכל שלה וקליפתה חבור זה לזה כמו שקדם כי הקליפות שומרין להם כל זמן שהקליפה מחוברת באוכל חבור טבעי. אכן כשסרה הקליפה. אין ספק כי אינו מיטמא ואע"פ שהחזירו למקומו. וכשנשברה הקליפה ונשארה (עם) האוכל. והיתה שבירתה מעוטה. כגון בקיעת כלי החרס הרי זה חבור כו':
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:1)
-
-
-**שיגוס**. והר"ב העתיק שיגוז. ופי' שיחתך. ויהיה שם מושאל. מגזי נזרך והשליכי (ירמיהו ז׳:כ״ט). והרמב"ם העתיק כגי' הספר. ופי' יכרית. ויתכן להיות שהסמ"ך והזי"ן מתחלפין. ששניהם ממוצא זסשר"ץ, והר"ש העתיק ג"כ בסמ"ך. ופי' מלשון מגיסה בקדרה דמכשירין פ"ה. ע"כ. ולי היה נראה לגרוס שיגום במ"ם מלשון עד שיגום פ"ד דשביעית וספ"ט דתרומות ועוד רבים במשנה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:6:2)
-
-
-**שלל הכובסין כו' חבור**. פי' הר"ב לטומאה כלומר אבל לא להזייה. כדתנן במשנה ט' פרק בתרא דפרה:
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:1)
-
-
-**אם יש בהן חלל**. ורקנית. הרמב"ם פ"ד מהט"א:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:8:2)
-
-
-**ובשר זקנה**. ה"ג בכל הספרים. וכן העתיקה הרמב"ם שם. והכי מייתי לה בגמרא פ"ה דמנחות דף נ"ד. ויראה לי שהמכוון בלשון נקבה. דאבהמה קאי וכל המין בכלל:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:1)
-
-
-**טהורה**. עיין במשנה דלקמן ונ"ל טעמיה דת"ק מדתנן בספ"ט דתרומות שתילי תרומה שנטמאו. שתלן טהרו מלטמא וס"ל דאית לן למימר שהכל נמשך אחר מה שהוא חוץ לעציץ. כיון דחשבי' ליה כמחובר ראוי שנחשב התלוש שיהא נמשך למחובר. ומפי' הרמב"ם משמע דס"ל דמתני' מיירי כשעדיין לא נטמאו. אלא בראוין לקבל טומאה מיירי. ומוקי לה נמי בעציץ נקוב ושיצא חוץ לעציץ רבותא. דאפ"ה טהורה הואיל שמה שבתוך העציץ נקוב כמחובר הוא. נמשך הכל אחריו. וכ"כ בחבורו פ"ב מהט"א (הלכה ט'):
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:9:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:2)
-
-
-**אמר ר"ש מה טיבה**. [פירשתי המלה במשנה ח' פ"ק דכתובות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:9:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:3)
-
-
-**אר"ש] ליטהר כו' והטהור יאכל**. תמיה לי דמאי דנפיק חוץ לעציץ. לא עדיפא ממה שבתוך עציץ נקוב ושמעינן ליה לר"ש דמשוי להו נקוב ושאינו נקוב דכתלושים הן בכלאים ספ"ו ובשבת ספ"י. ואף לפי' הרמב"ם דמתני' בעציץ נקוב. לא ה"ל לר"ש לטהר כלום, אבל בגמרא דשבת דף צ"ה בברייתא רש"א אין בין נקוב לשאינו נקוב אלא להכשיר זרעים בלבד ואמרינן עלה דלכל מילי ר"ש כתלוש משוי ליה ושני לענין טומאה. דהתורה ריבתה טהרה אצל זרעים. שנאמר (ויקרא י״א:ל״ז) על כל זרע זרוע אשר יזרע ופירש"י אשר יזרע כדרך שאדם מוציא לזריעה למעוטי מחובר כל דהוא להכי אהני זריעות יתירא דקרא ומיהו שאינו נקוב תלוש גמור הוא ע"כ. ואע"ג דמצריכין להו לזריעות יתירא לשומר דאילנות ודבשר בצים ודגים כמ"ש ברפ"ט דחולין איכא למימר דהכל במשמע:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:9:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:9:4)
-
-
-**והטהור יאכל**. לא ידעתי מאי רבותיה דשני בלישניה ולא קתני והטהור בטהרתו:
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:1)
-
-
-**כלי גללים כו'**. כתב הר"ב ולהכי לא קתני כלי אבנים כו' כלומר דרגיל לשנותם יחד ברפ"י דכלים ופ"ה דפרה מ"ה ושאר דוכתי]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:2)
-
-
-**אינם מכשירין את הזרעים**. פי' הר"ב דלא מקבלי הכשר כו' כמפורש בריש מסכת מכשירין ומ"ש שאין המים מכשירין כשהן במחובר מפורש במ"ז פ"ד דמכשירין:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 2:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/2:10:3)
-
-
-**כטבלא שאין לה לזביז**. אשר עם היותה כלי היא טהורה כמו שנתבאר בפרק שני של כלים [וכן גם כן בכאן כו']. הרמב"ם:
-
-
-
-## Chapter 3
-
-
-### Mishnah 1
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:1:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:1)
-
-
-***[מחשבה**. עיין ספכ"ה דכלים]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:1:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:2)
-
-
-**כל האוכלים המיוחדים לאדם**. אדפתח ביה נקט. הר"ש ועיין מ"ש בריש שבת:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:1:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:1:3)
-
-
-**המיוחדים לאדם בכל מקום**. הרמב"ם פ"ג מה' ט"א הלכה ג' ועיין לקמן:
-
-
-
-### Mishnah 2
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:1)
-
-
-**החותך מן האדם כו'**. ולא חתכו לאכילת אדם גמרא פ"ה דכריתות דף כ"א וכתב הר"ב כולהו בחותך מחיים כו' דאין מטמא אלא אבר מן החי וכל המטמא טומאה חמורה א"צ הכשר כדלקמן ומ"ש ולא בשר שפירש מן החי כדתנן בספ"ו דעדיות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:2)
-
-
-**מן האדם כו'**. כי ענין מחשבה הוא שיתכוין אל אותו דבר שיהיה מאכל אדם אף אם הוא ראוי לכנענים בלבד. הרי הוא אוכל. הרמב"ם ועי' בפרק העור והרוטב משנה ז':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:3)
-
-
-**מנבלת העוף הטמא**. שאין לה טומאה חמורה כמפורש משנה פ"ק דטהרות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:4)
-
-
-**והחלב**. מפרש הרמב"ם פ"ג מהט"א חלב בהמה טהורה שחוטה וכתב אע"פ שהוכשרה בשחיטה (כדתנן בפרק העור והרוטב משנה ז') צריך הכשר שני אחר המחשבה ע"כ וטעמא כתב הר"ש במתני' דלקמן חזר ר"ע להיות שונה כדברי ר"י דהכשר שחיטה לא מהני לחלב. משום דאכתי לאו אוכל הוא דבכפרים לאו בר אכילה הוא עד דחשיב עליה. ע"כ. עיין [מ"ש] במשנה דלקמן [ד"ה ונבלת]. ומשנה ט':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:5)
-
-
-**והרגילה**. כתב הר"ב כך שמה בערבי ובלע"ז פורקקל"ה. וכ"כ הערוך. ואע"פ שברפ"ז דשבועות לעזו הר"ב ברידולגי"ש. הרי כתב שם שהוא חלגלוגית. וכן כתבתי עוד בשם הרמב"ם בפ"ט משנה ה' ותנן ליה ברפ"ט דשביעית. וכתב עלה הר"ב בערבי רגילה. נראה מזה שהכל אחד שהרי גם כאן פי' בערבי כך שמה רגילה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:6)
-
-
-**עכביות**. פי' הר"ב עשב מלא קוצים והוא דרדר כו' וכ"פ הרמב"ם. והביא מבראשית רבה וקוץ זה קונדס ודרדר אלו עכביות ובסוף פ"ה דכלאים מפ' הר"ב דקונדס זה דרדר. ושם הביא כך הר"ש מבראשית רבה. וכ"כ הערוך ערך עכביות. ובבראשית רבה שלפנינו בפ"ך קוץ זה קונדס. דרדר אלו עכביות. ויש מחליפין קוץ אלו עכביות. דרדר זה קונדס. שהיא עשויה דרין דרין:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:2:7
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:7](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:2:7)
-
-
-**כלוסין**. כתב הר"ב רמב"ם אומר שקורין לו בערבי ענב אלדיב. ע"כ. ותמיהני דבספ"ק לא פירשו כך. ולכך נראה בעיני דהכא בבי"ת גרסינן. וכן הוא בפי' הרמב"ם. אע"פ שבנא"י מוגה בכ"ף. ומצאתי למהר"ם. שבנוסחתו הקלבסין:
-
-
-
-### Mishnah 3
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:3:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:1)
-
-
-**נבלת בהמה טמאה**. כתב הר"ב משמא דגמרא פ' דם שחיטה [בכריתות דף כ"א] כגון דאיכא פחות מכזית נבלה וצרפה כו' אבל כזית וצרפה ליכא למימר. ומהניא מחשבה שיטמא האי כביצה אוכלים אחרים. אפילו לא יגעו האוכלים רק בצירוף ולא צריך שיגעו בנבלה. דמדנקט במתני' עם נבלת עוף טהור. משמע דומיא דנבלת עוף טהור כלומר דצריך מחשבה כמו על עוף. ולכך נקט פחות מכזית. תו' שם [ד"ה כגון] ועוד תירצו מכח לשון הברייתא דהתם:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:3:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:2)
-
-
-**בהמה טמאה**. אף החיה בכלל כדמוכח מפלוגתא דר"ש. וכן אתה מוצא בלשון הכתוב. כדאיתא פרק בהמה המקשה (חולין דף ע"א):
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:3:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:3)
-
-
-**ונבלת העוף הטהור**. ול"ג הכא והחלב. דליכא למימר ביה א"צ הכשר. דאי בחלב נבלה. הכא אין מטמא טומאה חמורה. דכתיב (ויקרא ז׳:כ״ד) יעשה לכל מלאכה. [עיין בפי' הר"ב משנה ט'] ואמאי לא לבעי הכשר [ובשחוטה הא תנן לעיל דצריכה] הר"ש. וכ"כ [רש"י] בפ"ה דכריתות דף כ"א. דהתם מייתי לה למתני' בגמרא. וכן הוא שם בספרים:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:3:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:4)
-
-
-**ואינן צריכין הכשר**. כתב הר"ב שסופן לטמא כו' וילפינן לה כדפי' הר"ב בריש טהרות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:3:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:3:5)
-
-
-**והחלב בשווקים**. כתב הר"ב מיירי בחלב טמאה. וכן פי' הרמב"ם. ולפי מ"ש במתני' דלעיל דבטהורה הכשר שחיטה לא מהני. דבכפרים לאו בר אכילה הוא. איכא לפרושי הכא אף בחלב טהורה שחוטה. וכ"פ הר"ש ז"ל וחלב נמי נהי דהכשר שרץ בעי. דאפילו חלב נבלה אין בו טומאת נבלה כדלעיל. מ"מ הכשר מים לא בעי. כגון בחלב שחוטה דהוכשר בשחוטה. אבל בכפרים דבעי מחשבה. בעי הכשר. דלא הוכשר בשחיטה. כדפי' לעיל. משום דהוי הכשר קודם מחשבה. ע"כ. וכ"כ ג"כ הרמב"ם עצמו בחבורו פ"ג מהט"א [הלכה ג']. ועיין בפי' הר"ב משנה ט':
-
-
-
-### Mishnah 4
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:4:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:4:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:4:1)
-
-
-**לולבי זרדים**. פי' הר"ב ענפים רכים כו' וז"ל הרמב"ם הם הקצוות הרכים היוצאים בקצוות השבטים בעת שמלבלבים האילנות. ועיין בפי' הר"ב במשנה ב' פי"ח דשבת:
-
-
-
-### Mishnah 5
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:5:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:1)
-
-
-**וראשי בשמים**. פי' הר"ב כגון אגוז מוסקאט"ו כו'. וז"ל הרמב"ם צמחי הבשם כולם נקראים ראשי בשמים. ר"ל קצות הבשם. וזה כגון הקנה. והקנמון. ואגוזי הבשם. ונרד כו':
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:5:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:2)
-
-
-***[והחלתית**. פי' הר"ב ואף ע"פ כו' ועמ"ש במ"ה פ"א דטבול יום]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:5:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:3)
-
-
-**וחלות חריע**. פי' הר"ב כרכום יערי וכו' וקשה לי בבפ"א דכלאים מ"ח דתנן חריע. ומפרש לה הר"ב הכי ואילו הכא דקתני חלות חריע משמע ודאי דענין אחר הוא ובערוך ערך חריע. ירוש' מהו חריע. מוריקא. ובסוף עוקצין חלות חריע י"מ שזה חלת חריע פחות ממוריקא שהוא דק וזה רחב כאצבע. והוא זול והנשים שפין ממנו פניהם. ע"כ. ולשון הרמב"ם חלות חריע. זה שמוציאין לבו. ושוחקים אותו. ועושין ממנו עוגות ומשתמשין בו בטעמים. והירושלמי באר לנו כי חריע הוא הנקרא בערבי אל קרטם. עד כאן. ובכלאים כתב. חריע בלשון ישמעאל. מצפור. ע"כ. ולשון ישמעאל הוא לשון ערב:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:5:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:5:4)
-
-
-**ואינן מטמאין טומאת אוכלין**. לפי שאינן נאכלים להנאת גופן. אלא מפני שנותנים טעם במאכלות. או מפני הריח. או המראה. הרמב"ם פ"א מהט"א [הלכה ו']:
-
-
-
-### Mishnah 6
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:6:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:1)
-
-
-**והבוסר**. כתב הר"ב משהגיעו להיות כפול הלבן נקראים בוסר. וכ"כ הר"ש. מהגמרא דפרק מקום שנהגו (פסחים דף נ"ג.) ואיתמר אמתני' דספ"ד דשביעית ומייתי לה התם. וע"ש בפי' הר"ב ומכאן מוכח כפירוש האחרון שכתבתי משנה ה' פ"ה דמעשר שני. דבוסר שהגיע לכפול הלבן. עדיין לא הגיע לעונת המעשרות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:6:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:2)
-
-
-**פריצי זיתים וענבים**. פי' הר"ב שנתקשו קודם בשולן ואין נפרכין בבית הבד. וכ"פ הר"ש בשם הערוך. וקצת קשה בעיני. דהיאך אפשר שלא יהו נפרכין בבית הבד. אבל לדברי רש"י ניחא דבפ"ט דב"מ דף ק"ה מייתי לה למתני' התם ואמרינן עלה וכמה פריצי זיתים. ר' אליעזר אומר ד' קבין לקורה. ופירש"י שמכניסין בבית הבד מהן. כדי שיעור טעינת הקורה בפעם א'. ואין מוציאין אלא ד' קבין שמן. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:6:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:6:3)
-
-
-**הקצח**. כתב הר"ב נייל"ו בלע"ז כו' ורגילי' לתת אותו בלחם כו' עיין מ"ש בשם הראב"ד במשנה ג' פ"ה דעדיות:
-
-
-
-### Mishnah 7
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:7:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:1)
-
-
-***[לכל דבר**. עיין בדבור דלקמן]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:7:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:2)
-
-
-**אלא שהוא נלקח בכסף מעשר**. והכא לא פליג ריב"ן דאמר במשנה ה' שכל שאינו מטמא טומאת אוכלים אינו נלקח בכסף מעשר. והלכה נמי כמותו. דקור שאני. דחזי ע"י שליקה וטיגון. והוי כבהמה וחיה שנקחת בכסף מעשר. משום דחזיא ע"י שחיטה ובישול. וקור נמי לאחר שליקה וטיגון. מטמא טומאת אוכלים. אבל קודם שליקה דלא חזי. לא מטמא. ומ"מ ניקח. כיון דחזי על ידי תיקון. כ"כ הר"ש במשנה ה' וכ"כ התוס' בפ"ו דנדה דף נ"א [ד"ה אם ניקח]. ומסיימו וריב"ן לעיל פריך שפיר. אי נקחת בכסף מעשר. לפי שראוי' אחר תיקון לאכילה א"כ יטמא טומאת אוכלין מיד. שהרי בקל יכול לתקנה. ומעתה יש עליה שם אוכל. ולא דמי לקור שמחוסר שליקה וטיגון. ואי אין מטמא טומאת אוכלין. לפי שאחר התיקון אינה ראויה בפני עצמה לאכילה. א"כ גם לא תהיה נקחית בכסף מעשר ע"כ. וקשיא לי דהא דתנן לכל דבר. היינו דבפ"ג דערובין דף כ"ח מייתי ברייתא [הביאה ג"כ הר"ש במתני' דהכא] וקתני קור נקח בכסף מעשר ואין מטמא טומאת אוכלין כו' רבי יהודה אומר קור הרי הוא כעץ לכל דבריו אלא שנקח בכסף מעשר. ואמרינן רבי יהודה היינו ת"ק. אמר אביי שלקו וטגנו איכא בינייהו. משמע ודאי דה"ק לר' יהודה אפי' שלקו וטגנו אינו טמא. ולת"ק אם שלקו וטגנו מטמא. דלא אמרי' הרי הוא כעץ. וכן פירש"י ומש"ה נמי פסק הרמב"ם בפ"א מהט"א [הלכה י'] דשלקו וטגנו מתטמא משום דאתאן לת"ק. והשתא הכא במתני' דקתני הרי הוא כעץ לכל דבר היינו כר"י. דאפילו שלקו וטגנו אינו טמא. אבל התוס' שם בעירובין [ד"ה קור] תירצו בענין אחר דגבי קושט ואינך דלעיל ודאי אי חזי לאכילה הוי אוכל ושפיר קרינא ביה מכל האוכל אשר יאכל. אבל הכא קור לא מיקרי אוכל. כיון דסופו להתקשות. ולא נטעו דיקלא אדעתא דקורא. ומ"מ נקח בכסף מעשר. דהשתא הוא רך והוי פרי מפרי. אע"ג דלא הוי אוכל. ע"כ:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:7:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:7:3)
-
-
-**כפניות אוכלין ופטורין מן המעשרות**. עיין [מ"ש] בפ"ו דנדה משנה ה':
-
-
-
-### Mishnah 8
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:8:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:1)
-
-
-**רע"א אם יכולין לחיות**. בנוסחת מהר"ם ז"ל משעה שאין יכולים לחיות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:8:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:2)
-
-
-**שנפשח**. תרגום וישסף ופשח (שמואל א' ט"ו) הרמב"ם:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:8:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:8:3)
-
-
-**ר"י מטהר**. כתב הר"ב דחשיב להו כמחובר. ואין מחובר מקבל טומאה. כדמוכח במתניתין דספ"ב. וטעמא כתבתי בריש מכשירין [ד"ה הרי זה]:
-
-
-
-### Mishnah 9
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:9:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:9:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:9:1)
-
-
-**חלב בהמה טהורה**. אבל לא חיה טהורה. כיון שאמר ואכול לא תאכלוהו [אמרו] חלב שאסור באכילה. טהרתי לך. יצא חלב חיה טהורה. שמותר באכילה. הרמב"ם, והיא ברייתא בפ"ח דזבחים דף ע'. ומ"ש הר"ב שנתנבלה. וכ"פ הר"ש. והיינו שכתבתי בשמו לעיל משנה ג'. דשחוטה בשווקים א"צ הכשר. והרמב"ם מחלק בין נתנבלה לנשחטה. לענין הכשר שרץ. שכן לשונו בנא"י. ואין נראה שכן דעת הר"ב. דראייתו של הרמב"ם מנבלת עוף טמא. והר"ב פירש בהדיא במשנה ג' פ"ק דטהרות. דצריך ג"כ הכשר מים ומגע שרץ:
-
-
-
-### Mishnah 10
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:10:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:1)
-
-
-**כורת דבורים**. כבר שנויה בסוף שביעית. ע"ש. וראיתי עכשיו עוד דברים ראוים להוסיף בה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:10:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:2)
-
-
-**ואינה מקבלת טומאה במקומה**. וא"ת מה טעם נקט גבי טומאה במקומה דאין חילוק בין במקומה. בין שלא במקומה. דהא לאו מחוברת היא. ואומר רבינו תם דשלא במקומה מקבלת טומאה. כיון דמטלטלים אותה ממקום למקום. ודמי לשאר כלים שבבית. וגזרו בה רבנן טומאה. דילמא אתי לאיחלופי. תוס' פ"ד דב"ב דף ס"ו:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:10:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:10:3)
-
-
-**והרודה ממנה בשבת**. כתב הר"ב דכתיב ויטבול וגו' ביהונתן כתיב. ובדבש במקום גידולו מיירי. הרשב"ם שם:
-
-
-
-### Mishnah 11
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:11:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:11:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:11:1)
-
-
-**משיחרחר**. כתב הר"ב ל' לחרחר ריב. והרמב"ם בפירושו הקשה על זה. לפי שהכל מודים כי דבש בכוורת. אינו לא אוכל ולא משקה. אבל הר"ב כבר כתב דסתמייהו לאכילה קיימי. נראה מזה דס"ל דדבש בכוורת אוכלא הוא. אבל דברי הרמב"ם מהתוספתא הביאה הר"ש. ודברי הר"ב כמסקנא דגמרא פ"ה דב"ב דף פ' דבש בכורתו מטמא טומאת אוכלים שלא במחשבה. ואף הרמב"ם חזר בו בחבורו פ"א מהט"א. ופסק כמסקנא דגמ'. [ומ"ש הר"ב ואית דגרסי משיהרהר. כלומר משיהרהר מחשבה בלבו כו' משמע דמחשבה ממש קאמר. ולא דיבור. ועיין ספכ"ה דכלים]:
-
-
-
-### Mishnah 12
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:12:1
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:1)
-
-
-**אמר ריב"ל.** חשבו הרמב"ם עם התנאים בפ"ב מי' פרקיו שהקדים לפי' המשניות. ולקמן אכתוב על זה:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:12:2
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:2)
-
-
-**לכל צדיק וצדיק.** נ"ל לומר בין האוסר. ובין המתיר. וזה ג"כ טעם יפה לסמוך מאמר זה בסיום המשנה. לומר שגם שניהם החולקים. הואיל וכוונתם לשמים. אוהבים הם. כך נ"ל. *[ובני האלוף מהר"ר משה שי' אמר. שלכך אמר לכל צדיק וצדיק לפי שמצינו שני מיני צדיקים אחד צדיק גמור. ואחד שאינו גמור. כמ"ש רז"ל בצדיק וטוב לו. וצדיק ורע לו. כדאיתא במסכת ברכות פ"ק דף ז'. א"נ כדרז"ל (סנהדרין קח) בצדיק בדורותיו. דלגנאי ואפ"ה הכתוב קוראו צדיק]:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:12:3
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:3](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:3)
-
-
-**שלש מאות ועשרה עולמות.** כתב הר"ב כלומר שההנאה וקורת רוח וכו'. כן כתב הרמב"ם. ומסיים אמנם [אריכת זמן הזה. אין סוף. ואין לו אחרית ותכלה] אבל כל נפש שתזכה לחיי העולם הבא. לא תאבד לעולם. והוא ענין יש. ר"ל המציאות התמידי אשר לא יחקר. לפי שיש הוא המציאות [הנמצא. ואין בו אפיסה]. וכאילו אומר כי אוהבי [נוחלים] את המציאות [במוחלט]. ואין שם מציאות אמתי. אלא ההתמדה. והוציא מפסוק הזה [גם כן] גודל התענוג. על דרך משל. ומספרם יש שלש מאות ועשרה. וזה על דרך התעוררות בלבד. כי אותו התענוג גדול. אמנם האמת כי כמו שאין שווי. בין הנחקר. לאשר אינו נחקר. כן אין שווי. בין אלו המעדנים אשר אצלנו ואותם התענוגים. ע"כ. ויש לי לומר טעם למספר הזה. ע"ד מדרשם ז"ל בנקבה תסובב גבר. שישראל בזמן הזה. כנקבה היורשת עישור נכסים בלבד. שהאומות ע' הם. וירשו רק ז'. אבל לעתיד ירשו כולם. ולעומת זה יאמר בכאן ג"כ מספר יש. שהרי כשנחלו הארץ כבשו ל"א מלכים. ואם לעתיד יכבשו במספר י' פעמים ל"א. יהיו במספר יש. ועתה מדוקדק אומרו להנחיל. דהא קשיא נחלה מאי עבידתה. דבשכר מיירי. וזו אינה נחלה. אבל אי מיירי בכבוש ארצות. הוי נחלה. שכן היא ירושה מאבותינו ועל זו נאמר נחלה בלי מצרים. (שבת קיח) על שם ופרצת ימה וקדמה וגו'. ולדעתי יש עוד מרמזי התורה במספר יש. וידוקדק בזה לשון עולמות. לפי שיש בו ד' פעמים עשרה. אבל השלשה מהם עלו כללותם למספר גדול עד למאה. שכן כללותם הראשונות. והם עולמות. אם מלשון העלם. אם מלשון עולם ממש. אך הרביעי עשרה בלבד. כי מפני שהם עולם הפירוד ממש. לא נזכר כללות בהם כלל. הרחמן הוא ינחילנו. ויזכנו ללחך בעפר רגלי אוהביו. נוחלי יש:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:12:4
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:4](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:4)
-
-
-**ואוצרותיהם אמלא.** בעולם הזה. כ"פ הר"ב במשנה י"ט פ"ה דאבות:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:12:5
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:5](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:5)
-
-
-**אמר ר"ש בן חלפתא לא מצא הקב"ה כלי מחזיק ברכה לישראל אלא השלום.** שנא' ה' עוז וגו'. וענין עוז. מורה על חזוק. ומסיים יברך את עמו בשלום. וסיפא פירושא דרישא. ה' עוז וחוזק. ירצה ליתן לעמו. ומה עשה ברכם בשלום. שזהו חזוק. ומבואר הוא בעצמו שכל הברכות שבעולם אין מתקיימין אם אין שלום. ובמדרש רבה סוף פרשת שופטים איתא בזה הלשון. כלי שהוא מחזיק את כל הברכות לברכן בו כו'. ומאמר הזה ראוי להיות בחתימת המשנה. כי ה' עוז לעמו יתן. על שעת מתן תורה הוא נאמר. כמו שדרשו ז"ל מקרא דלעיל מיניה. ה' למבול ישב. (זבחים קטז) שנתקבצו כל הגוים אצל בלעם וכו' ומכיון שכשנתן להם העוז היא התורה. ברכם ג"כ בשלום. נדע מזה שזאת התורה היא גורמת ברכת השלום. ועל כן נבוב לבב ילבב ויחזור עליה לא יניחה אחר שגמרה. גם בא להמתיק ולעורר הלבבות. שאע"פ שהמשניות מלאים ממחלוקת שהיה בין החכמים. ופן יעלה על הלב הנמהר. כי מחלוקותיהם היתה מריבה ומצה. אמר כי לא כן הוא. שעוז התורה כלי מלא ברכת ה'. הוא השלום אין בה שמץ ריב. וחלוק לבבות. וכמאמרם בפסוק כי ידברו את אויבים (תהילים קכ״ז:ה׳) נראים כאויבים. ונעשים אוהבים. (קדושין ל:) ובוודאי שכן הוא למיימיני' בה ולומדים לשמה. (שבת סג) לא להתיהר. או להתגדל בפני אחרים ומלבד כל אלה. ראויה כל חתימה שתהא בשלום. כמו שסדרו אנשי כנסת הגדולה בתפלה. ועל כן כמו שהעבודה היא התפלה נחתמת בשלום. כך התורה ראויה שתהא חתימתה בשלום. וכן בתורה כשצוה הקב"ה לברך את עמו ישראל ע"י כהנים. חתם ברכתם בשלום. והנה תמצא שהחתימה היא מעין הפתיחה. דפתח ודרש מאימתי קורין את שמע בערבית. משעה שהכהנים נכנסין לאכול בתרומתן. והם המברכים את עמו ישראל בשלום. והרי כבר כתב הר"ב שם דלא תני לה אלא אגב אורחא ולא לגופה. אלא נתכוון התנא שיהיו הפתיחה והחתימה שוין לטובה. ולברכה. עוד ראה כי היתה גם כן התחלה באות מ"ם. וכן החתימה באות מ"ם. כנגד מ' יום דלוחות ראשונות. ומ' יום דלוחות שניות. כי כל המשניות והיא תורה שבע"פ. כולם מרועה א' נתנו. ולמשה מסיני נאמרו. ואתה תחזה כי מספר ראשי תיבות שאר הסדרים מלבד הראשון. עולים ג"כ במספר מ'. וכן מרע"ה היה עוד מ' יום אמצעים בהר. זה נ"ל. והנה אע"פ שר"ש בן חלפתא היה זקן בימי רבי כנראה מתוך דבריו שהשיב לרבי. סלעים נעשו גבוהים. בפכ"ג דשבת דף קנ"ב. ואילו ריב"ל לא חשבוהו בגמרא אלא כאמורא. דבפ"ג דמסכת נדה דף י"ח מתניתא קאמרי שמעתתא לא קאמרי. וקאמר שמעתתא על מימרא דאמר ריב"ל. וכן פירש"י שמעתתא ריב"ל אמורא היה ע"כ. וכן הוא עוד בפרק מרובה ריש (בבא קמא דף פ"ב.) (ומ"מ בימי רבי היה. שהיה גדול מרבן יוחנן) ואע"פ כן ראה רבינו הקדוש להקדים מאמרו של ריב"ל. למאמרו של רשב"ח כדי שתהא החתימה בשלום. ובמדרש רבנן אומרין גדול השלום. שכשמלך המשיח יבא. אינו פותח אלא בשלום. שנאמר (ישעיהו נ״ב:ז׳) מה נאוו על ההרים רגלי מבשר משמיע שלום:
-
-
-###### Tosafot Yom Tov on Mishnah Oktzin 3:12:6
-
-[https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oktzin/r/3:12:6)
-
-
-סליקא לה מסכת עוקצים וכולהו מסכייתי דטהרות
- מה מתוק לחכי מדבש יערות. שזכיתי להשלים גם סדר טהרות
- וכן הטיבו ימיכם זקנים עם נערים. בתוספות יום טוב על הששה סדרים.
- הדרן עלך שתא סדרי משנה
 

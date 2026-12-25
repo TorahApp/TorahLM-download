@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/6:14:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/6:14:1)
 
 
-**המקנה**
-**לחבירו קרקע כל שהוא והקנה לו על גבה שט"ח הרי זה וכו', ונראה לי שגם זה יכול למחול.** עי' במ"מ.
+**המקנה** 
+ **לחבירו קרקע כל שהוא והקנה לו על גבה שט"ח הרי זה וכו', ונראה לי שגם זה יכול למחול.** עי' במ"מ.
 
 
 
@@ -53,8 +53,8 @@ Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/13:11:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/13:11:1)
 
 
-**נראה**
-**לי שבי"ד שמכרו קרקע וכו'.**
+**נראה** 
+ **לי שבי"ד שמכרו קרקע וכו'.**
 
 
 
@@ -65,8 +65,8 @@ Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/13:18:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/13:18:1)
 
 
-**נראה**
-**לי שהקבלן י"ל הונאה וכו'.** ועיי"ש במ"מ ומל"מ.
+**נראה** 
+ **לי שהקבלן י"ל הונאה וכו'.** ועיי"ש במ"מ ומל"מ.
 
 
 
@@ -80,8 +80,8 @@ Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/21:10:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/21:10:1)
 
 
-**דרך**
-**המלך ודרך הקבר וכו' נראה לי שזה כמוכר דבר שאין מינו ידוע.** עי' השגות ונו"כ.
+**דרך** 
+ **המלך ודרך הקבר וכו' נראה לי שזה כמוכר דבר שאין מינו ידוע.** עי' השגות ונו"כ.
 
 
 
@@ -95,6 +95,6 @@ Version (He): Friedberg Edition (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/29:11:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Sales/r/29:11:1)
 
 
-**יראה**
-**לי שקטן שקנה קרקע ונתן דמים והחזיק בקרקע וכו'.** השגות.
+**יראה** 
+ **לי שקטן שקנה קרקע ונתן דמים והחזיק בקרקע וכו'.** השגות.
 

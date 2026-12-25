@@ -10931,7 +10931,7 @@ It is part of G’d’s goodness, 'אשר ברכו ה, to provide phenomena on e
 **כִּי כָל הָעֹשֶׁר.** כְּמוֹ ״כִּי צָחַקְתְּ״ (בראשית יח:טו), לֹא נְקַוֶּה לִנְחוֹל מִשֶּׁל אָבִינוּ, אֶלָּא כָּל הָעֹשֶׁר אֲשֶׁר הִצִּיל אֱלֹהִים מִמֶּנּוּ הוּא לְבַדּוֹ לָנוּ וּלְבָנֵינוּ.
 
 
-bAll the wealth that Elokim rescued. We do not expect to receive from him anything other than what Hashem has already rescued.
+All the wealth that Elokim rescued. We do not expect to receive from him anything other than what Hashem has already rescued.
 
 
 ###### Sforno on Genesis 31:16:2

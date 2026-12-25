@@ -4448,8 +4448,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:4:1)
 
 
-****
- ר"ל אף דלפעמים הקטנים אמרו לי דבר חדש דרך שיחה נאה בעלמא, אני בהבטה היתירה שחנני ה', הרחבתי החריץ הקטן שפתחו לי הקטנים האלו, עד כפתח האולם, וראיתי כי אמת אתם:
+ר"ל אף דלפעמים הקטנים אמרו לי דבר חדש דרך שיחה נאה בעלמא, אני בהבטה היתירה שחנני ה', הרחבתי החריץ הקטן שפתחו לי הקטנים האלו, עד כפתח האולם, וראיתי כי אמת אתם:
 
 
 
@@ -4676,7 +4675,6 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:23:1)
 
 
-****
 וי"ג בפני כל אדם אפילו לפני אותן שתדמה שהן יותר שפלים ממך. ואפילו בפני אותן שירצו להשפילך ביותר. ואמר מאד מאד, דהיינו הענוה המאדיי שלך לא תסתפק בה לחשוב לימר הנני שפל רוח די, אלא תהיה שפל רוח מלחשוב שאתה שפל רוח. א"נ להכי קאמר מאד מאד, היינו לא לבד בדיבור, שזהו גאותך כאומר הנה יש בי כל המעלות ולא חסר לי רק הענוה, אקבע גם האבן טוב הזה בכתרי אלא מאד מאד הוי שפל רוח גם בפנים במחשבותיך:
 
 
@@ -8186,7 +8184,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:1:1)
 
 
-**שנו חכמים בלשון המשנה**
+**שנו חכמים בלשון המשנה** 
  ר"ל מנו רבנן ברייתא בלשון המשנה:
 
 
@@ -8198,7 +8196,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:2:1)
 
 
-**ברוך**
+**ברוך** 
 הקב"ה:
 
 
@@ -8222,7 +8220,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:4:1)
 
 
-**ובמשנתם**
+**ובמשנתם** 
  שגם בלמודם בחר ה', מדאין מתכוונין בלמודם כדי להתפאר. לכן השמר לך מלהרהר אחריהם, שתחשוב דמשום שהתורה היא עסקם לכן יהללו לימודה בפרק זה:
 
 
@@ -9485,8 +9483,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:109:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:109:1)
 
 
-****
- כי רק ע"י שאלות ותשובות יתחקקו הדברים בלב השומע. ושואל כענין ולא יפליג בדברים אחרים ובהצעות רחבות כדי להראות עוצם חכמתו. וכ"כ משיב כהלכה. כי זהו מה שרוצה. אבל לא יתכוון להטעות חבירו, כדי להראותו אח"כ חריפותו שיש בידו כת להטעותו. וי"ג שואל כענין ומשיב כהלכה וא"א לומר כן דא"כ יהיו מ"ט:
+כי רק ע"י שאלות ותשובות יתחקקו הדברים בלב השומע. ושואל כענין ולא יפליג בדברים אחרים ובהצעות רחבות כדי להראות עוצם חכמתו. וכ"כ משיב כהלכה. כי זהו מה שרוצה. אבל לא יתכוון להטעות חבירו, כדי להראותו אח"כ חריפותו שיש בידו כת להטעותו. וי"ג שואל כענין ומשיב כהלכה וא"א לומר כן דא"כ יהיו מ"ט:
 
 
 

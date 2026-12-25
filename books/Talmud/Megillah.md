@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1209, License: CC-BY
 **מְגִילָּה נִקְרֵאת** בְּאַחַד עָשָׂר, בִּשְׁנֵים עָשָׂר, בִּשְׁלֹשָׁה עָשָׂר, בְּאַרְבָּעָה עָשָׂר, בַּחֲמִשָּׁה עָשָׂר. לֹא פָּחוֹת, וְלֹא יוֹתֵר. כְּרַכִּין הַמּוּקָּפִין חוֹמָה מִימוֹת יְהוֹשֻׁעַ בִּן נוּן — קוֹרִין בַּחֲמִשָּׁה עָשָׂר, כְּפָרִים וַעֲיָירוֹת גְּדוֹלוֹת — קוֹרִין בְּאַרְבָּעָה עָשָׂר, אֶלָּא שֶׁהַכְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה.
 
 
-**MISHNA:** **The Megilla is read on the eleventh, on the twelfth, on the thirteenth, on the fourteenth,** or **on the fifteenth** of the month of Adar, **not earlier and not later.** The mishna explains the circumstances when the Megilla is read on each of these days. **Cities [*kerakin*] that have been surrounded by a wall since the days of Joshua, son of Nun, read** the Megilla **on the fifteenth** of Adar, whereas **villages and large towns** that have not been walled since the days of Joshua, son of Nun, **read** it **on the fourteenth. However,** the Sages instituted **that the villages may advance** their reading **to the day of assembly,** i.e., Monday or Thursday, when the rabbinical courts are in session and the Torah is read publicly, and the villagers therefore come to the larger towns.
+**MISHNA: The Megilla is read on the eleventh, on the twelfth, on the thirteenth, on the fourteenth,** or **on the fifteenth** of the month of Adar, **not earlier and not later.** The mishna explains the circumstances when the Megilla is read on each of these days. **Cities [*kerakin*] that have been surrounded by a wall since the days of Joshua, son of Nun, read** the Megilla **on the fifteenth** of Adar, whereas **villages and large towns** that have not been walled since the days of Joshua, son of Nun, **read** it **on the fourteenth. However,** the Sages instituted **that the villages may advance** their reading **to the day of assembly,** i.e., Monday or Thursday, when the rabbinical courts are in session and the Torah is read publicly, and the villagers therefore come to the larger towns.
 
 
 ###### Megillah 2a:2
@@ -1020,7 +1020,7 @@ The Gemara asks: **Did Joshua**, son of Nun, really **build these** cities? **Di
 דַּיְקָא נָמֵי, דִּכְתִיב: ״וַיֹּאמֶר לִיהוּדָה נִבְנֶה אֶת הֶעָרִים הָאֵלֶּה״, מִכְּלָל דְּעָרִים הֲווֹ מֵעִיקָּרָא. שְׁמַע מִינַּהּ.
 
 
-The Gemara comments: The language of the verse **is also precise** according to this explanation, **as it is written**with regard to Asa: **“And he said to Judah: Let us build these cities”** (II Chronicles 14:6), which proves **by inference that they had** already **been cities at the outset,** and that he did not build new cities. The Gemara concludes: Indeed, **learn from this** that it is so.
+The Gemara comments: The language of the verse **is also precise** according to this explanation, **as it is written** with regard to Asa: **“And he said to Judah: Let us build these cities”** (II Chronicles 14:6), which proves **by inference that they had** already **been cities at the outset,** and that he did not build new cities. The Gemara concludes: Indeed, **learn from this** that it is so.
 
 
 ###### Megillah 4a:5
@@ -1422,7 +1422,7 @@ The Gemara rejects this argument: Rav’s statement was **not** made **with rega
 **מַתְנִי׳** אִי זוֹ הִיא עִיר גְּדוֹלָה — כֹּל שֶׁיֵּשׁ בָּהּ עֲשָׂרָה בַּטְלָנִין. פָּחוֹת מִכָּאן — הֲרֵי זֶה כְּפָר.
 
 
-**MISHNA:** **What is** considered **a large city,** where the Megilla is read on the fourteenth of Adar? **Any** city **in which there are ten idlers.** However, if there are **fewer than that, it is** considered **a village,** even if it has many inhabitants.
+**MISHNA: What is** considered **a large city,** where the Megilla is read on the fourteenth of Adar? **Any** city **in which there are ten idlers.** However, if there are **fewer than that, it is** considered **a village,** even if it has many inhabitants.
 
 
 ###### Megillah 5a:6
@@ -2724,7 +2724,7 @@ The Gemara asks further: **And** for **the other** *tanna*, Rabbi Yehuda, **too,
 **מַתְנִי׳** אֵין בֵּין שַׁבָּת לְיוֹם הַכִּפּוּרִים, אֶלָּא שֶׁזֶּה — זְדוֹנוֹ בִּידֵי אָדָם, וְזֶה — זְדוֹנוֹ בְּכָרֵת.
 
 
-**MISHNA:** **The difference between Shabbat and Yom Kippur** with regard to the labor prohibited on those days **is only that** in **this** case, i.e., Shabbat, **its intentional** desecration is punishable **at the hand of Man,** as he is stoned by a court based on the testimony of witnesses who forewarned the transgressor; **and** in **that** case, i.e., Yom Kippur, **its intentional** desecration is punishable at the hand of God, **with *karet*.**
+**MISHNA: The difference between Shabbat and Yom Kippur** with regard to the labor prohibited on those days **is only that** in **this** case, i.e., Shabbat, **its intentional** desecration is punishable **at the hand of Man,** as he is stoned by a court based on the testimony of witnesses who forewarned the transgressor; **and** in **that** case, i.e., Yom Kippur, **its intentional** desecration is punishable at the hand of God, **with *karet*.**
 
 
 ###### Megillah 7b:17
@@ -2804,7 +2804,7 @@ The Gemara asks: According to **whose** opinion is **the mishna** taught? The Ge
 **מַתְנִי׳** אֵין בֵּין הַמּוּדָּר הֲנָאָה מֵחֲבֵירוֹ לַמּוּדָּר מִמֶּנּוּ מַאֲכָל, אֶלָּא דְּרִיסַת הָרֶגֶל וְכֵלִים שֶׁאֵין עוֹשִׂין בָּהֶן אוֹכֶל נֶפֶשׁ.
 
 
-**MISHNA:** **The difference between one for whom benefit from another is forbidden by vow and one for whom benefit from** another’s **food is forbidden by vow is only** with regard to **stepping foot** on his property, **and** with regard to borrowing **utensils** from him **that one does not use** in the **preparation of food,** but for other purposes; as those two benefits are prohibited to the former, but permitted to the latter.
+**MISHNA: The difference between one for whom benefit from another is forbidden by vow and one for whom benefit from** another’s **food is forbidden by vow is only** with regard to **stepping foot** on his property, **and** with regard to borrowing **utensils** from him **that one does not use** in the **preparation of food,** but for other purposes; as those two benefits are prohibited to the former, but permitted to the latter.
 
 
 ###### Megillah 8a:2
@@ -2837,7 +2837,7 @@ The mishna stated that for one for whom benefit from another is forbidden by vow
 **מַתְנִי׳** אֵין בֵּין נְדָרִים לִנְדָבוֹת, אֶלָּא שֶׁהַנְּדָרִים חַיָּיב בְּאַחְרָיוּתָן, וּנְדָבוֹת אֵינוֹ חַיָּיב בְּאַחְרָיוּתָן.
 
 
-**MISHNA:** **The difference between** animals consecrated to the Temple as **vow** offerings **and** animals consecrated as **gift** offerings **is only that** in the case of **vow** offerings, if they died or were lost before being sacrificed on the altar, one **is obligated in** the **responsibility** to replace **them, and** in the case of **gift** offerings, if they died or were lost, one **is not obligated in** the **responsibility** to replace **them.**
+**MISHNA: The difference between** animals consecrated to the Temple as **vow** offerings **and** animals consecrated as **gift** offerings **is only that** in the case of **vow** offerings, if they died or were lost before being sacrificed on the altar, one **is obligated in** the **responsibility** to replace **them, and** in the case of **gift** offerings, if they died or were lost, one **is not obligated in** the **responsibility** to replace **them.**
 
 
 ###### Megillah 8a:5
@@ -2892,7 +2892,7 @@ The Gemara asks: **From where may** that conclusion **be inferred** from the ver
 **מַתְנִי׳** אֵין בֵּין זָב הָרוֹאֶה שְׁתֵּי רְאִיּוֹת לָרוֹאֶה שָׁלֹשׁ אֶלָּא קׇרְבָּן.
 
 
-**MISHNA:** **The difference between a *zav* who experiences two emissions** of a pus-like discharge from his penis **and one who experiences three** emissions **is only** that the *zav* who experienced three emissions is obligated to bring **an offering** after he recovers, in order to complete his purification process.
+**MISHNA: The difference between a *zav* who experiences two emissions** of a pus-like discharge from his penis **and one who experiences three** emissions **is only** that the *zav* who experienced three emissions is obligated to bring **an offering** after he recovers, in order to complete his purification process.
 
 
 ###### Megillah 8a:10
@@ -3060,7 +3060,7 @@ Abaye **said to him: If it enters your mind** to say that **this** instance of t
 **מַתְנִי׳** אֵין בֵּין מְצוֹרָע מוּסְגָּר לִמְצוֹרָע מוּחְלָט אֶלָּא פְּרִיעָה וּפְרִימָה.
 
 
-**MISHNA:** **The difference between a quarantined leper,** i.e., one examined by a priest who found his symptoms to be inconclusive, and who must therefore remain in isolation for a period of up to two weeks waiting to see if conclusive symptoms develop; **and a confirmed leper,** i.e., one whose symptoms were conclusive and the priest declared him an absolute leper, **is only** with regard to **letting** the hair on one’s head grow **wild and rending** one’s garments. A confirmed leper is obligated to let the hair on his head grow wild and rend his garments; a quarantined leper is not.
+**MISHNA: The difference between a quarantined leper,** i.e., one examined by a priest who found his symptoms to be inconclusive, and who must therefore remain in isolation for a period of up to two weeks waiting to see if conclusive symptoms develop; **and a confirmed leper,** i.e., one whose symptoms were conclusive and the priest declared him an absolute leper, **is only** with regard to **letting** the hair on one’s head grow **wild and rending** one’s garments. A confirmed leper is obligated to let the hair on his head grow wild and rend his garments; a quarantined leper is not.
 
 
 ###### Megillah 8b:7
@@ -3203,7 +3203,7 @@ The Gemara asks: **If that is so, what is the reason** that a quarantined leper 
 **מַתְנִי׳** אֵין בֵּין סְפָרִים לִתְפִלִּין וּמְזוּזוֹת, אֶלָּא שֶׁהַסְּפָרִים נִכְתָּבִין בְּכׇל לָשׁוֹן, וּתְפִלִּין וּמְזוּזוֹת אֵינָן נִכְתָּבוֹת אֶלָּא אַשּׁוּרִית.
 
 
-**MISHNA:** **The difference between** Torah **scrolls, and phylacteries and *mezuzot*,** in terms of the manner in which they are written, **is only that** Torah **scrolls are written in any language, whereas phylacteries and *mezuzot* are written only in *Ashurit*,** i.e., in Hebrew and using the Hebrew script.
+**MISHNA: The difference between** Torah **scrolls, and phylacteries and *mezuzot*,** in terms of the manner in which they are written, **is only that** Torah **scrolls are written in any language, whereas phylacteries and *mezuzot* are written only in *Ashurit*,** i.e., in Hebrew and using the Hebrew script.
 
 
 ###### Megillah 8b:20
@@ -3495,7 +3495,7 @@ The Gemara asks: **And say** that it is the languages of **Gomer and Magog** tha
 **מַתְנִי׳** אֵין בֵּין כֹּהֵן מָשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה לִמְרוּבֵּה בְגָדִים אֶלָּא פַּר הַבָּא עַל כׇּל הַמִּצְוֹת.
 
 
-**MISHNA:** **The difference between a** High **Priest anointed with the oil of anointing,** which was the method through which High Priests were consecrated until the oil was sequestered toward the end of the First Temple period, **and** one consecrated by donning **multiple garments** unique to the High Priest, which was the practice during the Second Temple period, **is only** that the latter does not bring the **bull that comes for** transgression of **any of the mitzvot.** An anointed High Priest who unwittingly issued an erroneous halakhic ruling and acted upon that ruling, and transgressed a mitzva whose unwitting violation renders one liable to bring a sin-offering, is obligated to bring a sin-offering unique to one in his position.
+**MISHNA: The difference between a** High **Priest anointed with the oil of anointing,** which was the method through which High Priests were consecrated until the oil was sequestered toward the end of the First Temple period, **and** one consecrated by donning **multiple garments** unique to the High Priest, which was the practice during the Second Temple period, **is only** that the latter does not bring the **bull that comes for** transgression of **any of the mitzvot.** An anointed High Priest who unwittingly issued an erroneous halakhic ruling and acted upon that ruling, and transgressed a mitzva whose unwitting violation renders one liable to bring a sin-offering, is obligated to bring a sin-offering unique to one in his position.
 
 
 ###### Megillah 9b:7
@@ -3594,7 +3594,7 @@ The Gemara explains: Neither as a **High Priest, due to hatred,** jealousy, and 
 **מַתְנִי׳** אֵין בֵּין בָּמָה גְּדוֹלָה לַבָּמָה קְטַנָּה אֶלָּא פְּסָחִים. זֶה הַכְּלָל: כֹּל שֶׁהוּא נִידָּר וְנִידָּב — קָרֵב בְּבָמָה, וְכֹל שֶׁאֵינוֹ לֹא נִידָּר וְלֹא נִידָּב — אֵינוֹ קָרֵב בְּבָמָה.
 
 
-**MISHNA:** **The difference between a great,** public **altar,** such as the altars established at Nob and Gibeon, which served as religious centers following the destruction of the Tabernacle in Shiloh, **and a small,** personal **altar** on which individuals would sacrifice their offerings, **is only** with regard to **Paschal lambs,** which may not be sacrificed on a small altar. **This is the principle: Any** offering **that is vowed or contributed** voluntarily **is sacrificed on a** small **altar, and any** offering **that is neither vowed nor contributed** voluntarily, but rather is compulsory, e.g., a sin-offering, **is not sacrificed on a** small **altar.**
+**MISHNA: The difference between a great,** public **altar,** such as the altars established at Nob and Gibeon, which served as religious centers following the destruction of the Tabernacle in Shiloh, **and a small,** personal **altar** on which individuals would sacrifice their offerings, **is only** with regard to **Paschal lambs,** which may not be sacrificed on a small altar. **This is the principle: Any** offering **that is vowed or contributed** voluntarily **is sacrificed on a** small **altar, and any** offering **that is neither vowed nor contributed** voluntarily, but rather is compulsory, e.g., a sin-offering, **is not sacrificed on a** small **altar.**
 
 
 ###### Megillah 9b:16
@@ -3627,7 +3627,7 @@ The Gemara asks: According to **whose** opinion is the mishna taught? The Gemara
 **מַתְנִי׳** אֵין בֵּין שִׁילֹה לִירוּשָׁלַיִם, אֶלָּא שֶׁבְּשִׁילֹה אוֹכְלִין קָדָשִׁים קַלִּים וּמַעֲשֵׂר שֵׁנִי בְּכׇל הָרוֹאֶה, וּבִירוּשָׁלַיִם לִפְנִים מִן הַחוֹמָה.
 
 
-**MISHNA:** **The difference between** the Tabernacle in **Shilo and** the Temple in **Jerusalem is only that in Shiloh one eats offerings of lesser sanctity,** e.g., individual peace-offerings, thanks-offerings, and the Paschal lamb, **and** also **the second tithe, in any place that overlooks** Shiloh, as Shiloh was not a walled city and any place within its Shabbat boundary was regarded as part of the city. **And in Jerusalem** one eats those consecrated items only **within the walls.**
+**MISHNA: The difference between** the Tabernacle in **Shilo and** the Temple in **Jerusalem is only that in Shiloh one eats offerings of lesser sanctity,** e.g., individual peace-offerings, thanks-offerings, and the Paschal lamb, **and** also **the second tithe, in any place that overlooks** Shiloh, as Shiloh was not a walled city and any place within its Shabbat boundary was regarded as part of the city. **And in Jerusalem** one eats those consecrated items only **within the walls.**
 
 
 ###### Megillah 9b:19
@@ -3663,7 +3663,7 @@ The Gemara asks: According to **whose** opinion is the mishna taught? The Gemara
 **גְּמָ׳** אָמַר רַבִּי יִצְחָק: שָׁמַעְתִּי שֶׁמַּקְרִיבִין בְּבֵית חוֹנְיוֹ בִּזְמַן הַזֶּה. קָסָבַר: בֵּית חוֹנְיוֹ לָאו בֵּית עֲבוֹדָה זָרָה הִיא, וְקָא סָבַר: קְדוּשָּׁה רִאשׁוֹנָה — קִידְּשָׁה לִשְׁעָתָהּ וְלֹא קִידְּשָׁה לְעָתִיד לָבוֹא.
 
 
-**GEMARA:** **Rabbi Yitzḥak said: I heard that one sacrifices** offerings **in the temple of Onias** in Egypt **at the present time.** The Gemara cites the basis for the statement of Rabbi Yitzḥak. **He maintains** that **the temple of Onias is not a house of idol worship** but rather a temple devoted to the service of God, **and he maintains** that **the initial consecration sanctified** Jerusalem **for its time and did not sanctify** Jerusalem **forever.** Therefore, after the destruction of the Temple, the sanctity of Jerusalem lapsed and the sacrifice of offerings elsewhere was no longer prohibited. For these reasons it was permitted to sacrifice offerings in the temple of Onias after the Temple was destroyed.
+**GEMARA: Rabbi Yitzḥak said: I heard that one sacrifices** offerings **in the temple of Onias** in Egypt **at the present time.** The Gemara cites the basis for the statement of Rabbi Yitzḥak. **He maintains** that **the temple of Onias is not a house of idol worship** but rather a temple devoted to the service of God, **and he maintains** that **the initial consecration sanctified** Jerusalem **for its time and did not sanctify** Jerusalem **forever.** Therefore, after the destruction of the Temple, the sanctity of Jerusalem lapsed and the sacrifice of offerings elsewhere was no longer prohibited. For these reasons it was permitted to sacrifice offerings in the temple of Onias after the Temple was destroyed.
 
 
 ###### Megillah 10a:3
@@ -7850,7 +7850,7 @@ Beginning **from where must a person read the Megilla in order to fulfill his ob
 **גְּמָ׳** אָמַר רָבָא: לֹא שָׁנוּ אֶלָּא שֶׁעָתִיד לַחְזוֹר בְּלֵילֵי אַרְבָּעָה עָשָׂר, אֲבָל אֵין עָתִיד לַחְזוֹר בְּלֵילֵי אַרְבָּעָה עָשָׂר — קוֹרֵא עִמָּהֶן. אָמַר רָבָא: מְנָא אָמֵינָא לַהּ? דִּכְתִיב: ״עַל כֵּן הַיְּהוּדִים הַפְּרָזִים הַיּוֹשְׁבִים בְּעָרֵי הַפְּרָזוֹת״. מִכְּדֵי כְּתִיב: ״הַיְּהוּדִים הַפְּרָזִים״, לְמָה לִי לְמִיכְתַּב ״הַיּוֹשְׁבִים בְּעָרֵי הַפְּרָזוֹת״? הָא קָא מַשְׁמַע לַן, דְּפָרוּז בֶּן יוֹמוֹ נִקְרָא פָּרוּז.
 
 
-**GEMARA:** **Rava said: They taught** the mishna that one who is destined to return to his own place reads according to the *halakha* governing his own place **only** with regard to **one who is destined to return** to his own place **on the night of the fourteenth** of Adar. **But if he is not destined to return on the night of the fourteenth, although** he does intend to return to his own place eventually, **he reads with** the residents of his current location. **Rava said: From where do I say this? As it is written: “Therefore the Jews of unwalled towns, who dwell in the unwalled towns,** make the fourteenth day of the month Adar a day of gladness and feasting” (Esther 9:19). **Since it is** already **written: “The Jews of unwalled towns,” why do I** need it **to write** further, **“who dwell in the unwalled towns”?** It comes to **teach us this: That one who is in an unwalled town** even **for the day is** also **called one who** lives **in an unwalled town.**
+**GEMARA: Rava said: They taught** the mishna that one who is destined to return to his own place reads according to the *halakha* governing his own place **only** with regard to **one who is destined to return** to his own place **on the night of the fourteenth** of Adar. **But if he is not destined to return on the night of the fourteenth, although** he does intend to return to his own place eventually, **he reads with** the residents of his current location. **Rava said: From where do I say this? As it is written: “Therefore the Jews of unwalled towns, who dwell in the unwalled towns,** make the fourteenth day of the month Adar a day of gladness and feasting” (Esther 9:19). **Since it is** already **written: “The Jews of unwalled towns,” why do I** need it **to write** further, **“who dwell in the unwalled towns”?** It comes to **teach us this: That one who is in an unwalled town** even **for the day is** also **called one who** lives **in an unwalled town.**
 
 
 ###### Megillah 19a:7
@@ -8095,7 +8095,7 @@ It was related that **Levi bar Shmuel was** once **reading before Rav Yehuda fro
 **מַתְנִי׳** הַכֹּל כְּשֵׁרִין לִקְרוֹת אֶת הַמְּגִילָּה, חוּץ מֵחֵרֵשׁ שׁוֹטֶה וְקָטָן. רַבִּי יְהוּדָה מַכְשִׁיר בְּקָטָן.
 
 
-**MISHNA:** **Everyone is fit to read the Megilla, except for a deaf person, an imbecile, and a minor. Rabbi Yehuda** disagrees and **says that a minor is fit** to read the Megilla.
+**MISHNA: Everyone is fit to read the Megilla, except for a deaf person, an imbecile, and a minor. Rabbi Yehuda** disagrees and **says that a minor is fit** to read the Megilla.
 
 
 ###### Megillah 19b:7
@@ -8274,7 +8274,7 @@ The Gemara asks: **And let them say to him,** as the Sages said to Rabbi Yehuda 
 **מַתְנִי׳** אֵין קוֹרִין אֶת הַמְּגִילָּה, וְלֹא מָלִין, וְלֹא טוֹבְלִין, וְלֹא מַזִּין, וְכֵן שׁוֹמֶרֶת יוֹם כְּנֶגֶד יוֹם — לֹא תִּטְבּוֹל עַד שֶׁתָּנֵץ הַחַמָּה. וְכוּלָּן שֶׁעָשׂוּ מִשֶּׁעָלָה עַמּוּד הַשַּׁחַר — כָּשֵׁר.
 
 
-**MISHNA:** **One may not read the Megilla, nor perform a circumcision, nor immerse** himself in a ritual bath, **nor sprinkle** water of purification to purify people and objects that had contracted ritual impurity through contact with a corpse until after sunrise. **And also a woman who observes a** clean **day for** each **day** she experiences a discharge, i.e., a woman who experienced one or two days of non-menstrual bleeding, and must now wait until a day has passed without any discharge of blood before regaining ritual purity, she too **may not immerse herself until the sun has risen. And** with regard to **all these** activities that are supposed to be performed during the day, **if one did them after daybreak,** i.e., after the appearance of the first light of the sun, even before sunrise, **they are valid,** as at this point it is already considered daytime.
+**MISHNA: One may not read the Megilla, nor perform a circumcision, nor immerse** himself in a ritual bath, **nor sprinkle** water of purification to purify people and objects that had contracted ritual impurity through contact with a corpse until after sunrise. **And also a woman who observes a** clean **day for** each **day** she experiences a discharge, i.e., a woman who experienced one or two days of non-menstrual bleeding, and must now wait until a day has passed without any discharge of blood before regaining ritual purity, she too **may not immerse herself until the sun has risen. And** with regard to **all these** activities that are supposed to be performed during the day, **if one did them after daybreak,** i.e., after the appearance of the first light of the sun, even before sunrise, **they are valid,** as at this point it is already considered daytime.
 
 
 ###### Megillah 20a:8
@@ -8640,7 +8640,7 @@ The Gemara answers: It comes **to include the eating of the Paschal offering,** 
 **הַקּוֹרֵא** אֶת הַמְּגִילָּה — **עוֹמֵד** וְיוֹשֵׁב. קְרָאָהּ אֶחָד, קְרָאוּהָ שְׁנַיִם — יָצְאוּ. מָקוֹם שֶׁנָּהֲגוּ לְבָרֵךְ — יְבָרֵךְ, וְשֶׁלֹּא לְבָרֵךְ — לֹא יְבָרֵךְ.
 
 
-**MISHNA:** **One who reads the Megilla** may position himself as he wishes, either **standing or sitting.** Whether **one** person **reads** the Megilla or **two** people **read it** together, **they have fulfilled** their obligation. In **a place where** the people **are accustomed to recite a blessing** over the reading, **one should recite a blessing. And** in a place where it is customary **not to recite a blessing, one should not recite a blessing.**
+**MISHNA: One who reads the Megilla** may position himself as he wishes, either **standing or sitting.** Whether **one** person **reads** the Megilla or **two** people **read it** together, **they have fulfilled** their obligation. In **a place where** the people **are accustomed to recite a blessing** over the reading, **one should recite a blessing. And** in a place where it is customary **not to recite a blessing, one should not recite a blessing.**
 
 
 ###### Megillah 21a:11
@@ -9623,7 +9623,7 @@ The Gemara asks: **But** is it true that **where the topic is not completed,** w
 **מַתְנִי׳** אֵין פּוֹרְסִין עַל שְׁמַע, וְאֵין עוֹבְרִין לִפְנֵי הַתֵּיבָה, וְאֵין נוֹשְׂאִין אֶת כַּפֵּיהֶם, וְאֵין קוֹרִין בְּתוֹרָה, וְאֵין מַפְטִירִין בַּנָּבִיא,
 
 
-**MISHNA:** **One does not recite the** introductory prayers and **blessing [*poresin*]** before ***Shema*; nor does one pass before the ark** to repeat the *Amida* prayer; **nor do the** priests **lift their hands** to recite the Priestly Benediction; **nor is the Torah read** in public; **nor does one conclude with** a reading from **the Prophets** [*haftara*] in the presence of fewer than ten men.
+**MISHNA: One does not recite the** introductory prayers and **blessing [*poresin*]** before ***Shema*; nor does one pass before the ark** to repeat the *Amida* prayer; **nor do the** priests **lift their hands** to recite the Priestly Benediction; **nor is the Torah read** in public; **nor does one conclude with** a reading from **the Prophets** [*haftara*] in the presence of fewer than ten men.
 
 
 ###### Megillah 23b:5
@@ -9766,7 +9766,7 @@ We learned in the mishna: **And similarly,** assessing the value of **a person**
 **מַתְנִי׳** הַקּוֹרֵא בְּתוֹרָה — לֹא יִפְחוֹת מִשְּׁלֹשָׁה פְּסוּקִים, וְלֹא יִקְרָא לִמְתוּרְגְּמָן יוֹתֵר מִפָּסוּק אֶחָד.
 
 
-**MISHNA:** **One who reads from the Torah** in the synagogue **should not read fewer than three verses. And** when it is being translated, **he should not read to the translator more than one verse** at a time, so that the translator will not become confused.
+**MISHNA: One who reads from the Torah** in the synagogue **should not read fewer than three verses. And** when it is being translated, **he should not read to the translator more than one verse** at a time, so that the translator will not become confused.
 
 
 
@@ -9879,7 +9879,7 @@ The Gemara asks: **Wasn’t it taught** in the mishna **with regard to that** is
 **מַתְנִי׳** הַמַּפְטִיר בַּנָּבִיא — הוּא פּוֹרֵס עַל שְׁמַע, וְהוּא עוֹבֵר לִפְנֵי הַתֵּיבָה, וְהוּא נוֹשֵׂא אֶת כַּפָּיו. וְאִם הָיָה קָטָן — אָבִיו אוֹ רַבּוֹ עוֹבְרִין עַל יָדוֹ.
 
 
-**MISHNA:** **The one who concludes with** a reading from **the Prophets** [*haftara*] **is** also **the one** who is honored to **recite the** introductory prayers and **blessing** before ***Shema*, and he passes before the ark** to repeat the *Amida* prayer, **and** if he is a priest **he lifts his hands** to recite the Priestly Benediction. **And if** the one who reads the *haftara* **is a minor,** who may read the *haftara* but is not qualified to lead the congregation in prayer, **his father or teacher** is honored to **pass** before the ark **in his place.**
+**MISHNA: The one who concludes with** a reading from **the Prophets** [*haftara*] **is** also **the one** who is honored to **recite the** introductory prayers and **blessing** before ***Shema*, and he passes before the ark** to repeat the *Amida* prayer, **and** if he is a priest **he lifts his hands** to recite the Priestly Benediction. **And if** the one who reads the *haftara* **is a minor,** who may read the *haftara* but is not qualified to lead the congregation in prayer, **his father or teacher** is honored to **pass** before the ark **in his place.**
 
 
 ###### Megillah 24a:11
@@ -10047,7 +10047,7 @@ I continued to ponder the matter **until** the following **incident occurred to 
 **מַתְנִי׳** כֹּהֵן שֶׁיֵּשׁ בְּיָדָיו מוּמִין לֹא יִשָּׂא אֶת כַּפָּיו. רַבִּי יְהוּדָה אוֹמֵר: אַף מִי שֶׁהָיוּ יָדָיו צְבוּעוֹת סְטֵיס לֹא יִשָּׂא אֶת כַּפָּיו, מִפְּנֵי שֶׁהָעָם מִסְתַּכְּלִין בּוֹ.
 
 
-**MISHNA:** **A priest who has blemishes on his hands may not lift his hands** to recite the Priestly Benediction. Because of his blemish, people will look at his hands, and it is prohibited to look at the hands of the priests during the Priestly Benediction. **Rabbi Yehuda says: Even one whose hands were colored with *satis*,** a blue dye, **may not lift his hands** to recite the Priestly Benediction **because the congregation will look at him.**
+**MISHNA: A priest who has blemishes on his hands may not lift his hands** to recite the Priestly Benediction. Because of his blemish, people will look at his hands, and it is prohibited to look at the hands of the priests during the Priestly Benediction. **Rabbi Yehuda says: Even one whose hands were colored with *satis*,** a blue dye, **may not lift his hands** to recite the Priestly Benediction **because the congregation will look at him.**
 
 
 ###### Megillah 24b:9
@@ -10124,7 +10124,7 @@ We learned in the mishna that **Rabbi Yehuda said: One whose hands are colored s
 **מַתְנִי׳** הָאוֹמֵר: אֵינִי עוֹבֵר לִפְנֵי הַתֵּיבָה בִּצְבוּעִין — אַף בִּלְבָנִים לֹא יַעֲבוֹר. בְּסַנְדָּל אֵינִי עוֹבֵר — אַף יָחֵף לֹא יַעֲבוֹר.
 
 
-**MISHNA:** **One who says: I will not pass before the ark** to lead the prayer service **in colored** garments, **may not pass** before the ark to lead the prayer service **even in white** garments. There is concern that one who insists on wearing clothing of a specific color during his prayers is a heretic and therefore unfit to lead the service. Similarly, if one says: **I will not pass** before the ark **wearing sandals, he may not pass** before it **even barefoot,** as he is not acting in accordance with the teachings of the Sages.
+**MISHNA: One who says: I will not pass before the ark** to lead the prayer service **in colored** garments, **may not pass** before the ark to lead the prayer service **even in white** garments. There is concern that one who insists on wearing clothing of a specific color during his prayers is a heretic and therefore unfit to lead the service. Similarly, if one says: **I will not pass** before the ark **wearing sandals, he may not pass** before it **even barefoot,** as he is not acting in accordance with the teachings of the Sages.
 
 
 ###### Megillah 24b:16
@@ -10146,7 +10146,7 @@ We learned in the mishna that **Rabbi Yehuda said: One whose hands are colored s
 **גְּמָ׳** מַאי טַעְמָא — חָיְישִׁינַן שֶׁמָּא מִינוּת נִזְרְקָה בּוֹ.
 
 
-**GEMARA:** **What is the reason** that one who wishes to pray only with white clothes or barefoot is not permitted to lead the prayer? **We are concerned that perhaps he has been imbued with heresy,** as these are the practices of idolaters. He is therefore barred from leading the service.
+**GEMARA: What is the reason** that one who wishes to pray only with white clothes or barefoot is not permitted to lead the prayer? **We are concerned that perhaps he has been imbued with heresy,** as these are the practices of idolaters. He is therefore barred from leading the service.
 
 
 ###### Megillah 24b:18
@@ -10358,7 +10358,7 @@ We learned in the mishna: If **one says,** while translating the verse: **“And
 **מַתְנִי׳** מַעֲשֵׂה רְאוּבֵן — נִקְרָא וְלֹא מִתַּרְגֵּם. מַעֲשֵׂה תָמָר — נִקְרָא וּמִתַּרְגֵּם. מַעֲשֵׂה עֵגֶל הָרִאשׁוֹן — נִקְרָא וּמִתַּרְגֵּם, וְהַשֵּׁנִי — נִקְרָא וְלֹא מִתַּרְגֵּם. בִּרְכַּת כֹּהֲנִים, מַעֲשֵׂה דָוִד וְאַמְנוֹן — נִקְרָאִין וְלֹא מִתַּרְגְּמִין.
 
 
-**MISHNA:** **The incident of Reuben,** about which it says: “And Reuben went and lay with Bilhah, his father’s concubine” (Genesis 35:22), **is read** from the Torah in public **but not translated,** so that the uneducated not come to denigrate Reuben. **The incident of Tamar** (Genesis, chapter 38) **is read** in public **and** also **translated. The first** report of the **incident of the** Golden **Calf,** i.e., the Torah’s account of the incident itself (Exodus 32:1–20), **is read and translated, but the second** narrative, i.e., Aaron’s report to Moses of what had taken place (Exodus 32:21–24) **is read but not translated.** The verses constituting **the Priestly Benediction** (Numbers 6:24–26) **and the incident of David and Amnon** (II Samuel, chapter 13) are **read, but not translated.**
+**MISHNA: The incident of Reuben,** about which it says: “And Reuben went and lay with Bilhah, his father’s concubine” (Genesis 35:22), **is read** from the Torah in public **but not translated,** so that the uneducated not come to denigrate Reuben. **The incident of Tamar** (Genesis, chapter 38) **is read** in public **and** also **translated. The first** report of the **incident of the** Golden **Calf,** i.e., the Torah’s account of the incident itself (Exodus 32:1–20), **is read and translated, but the second** narrative, i.e., Aaron’s report to Moses of what had taken place (Exodus 32:21–24) **is read but not translated.** The verses constituting **the Priestly Benediction** (Numbers 6:24–26) **and the incident of David and Amnon** (II Samuel, chapter 13) are **read, but not translated.**
 
 
 ###### Megillah 25a:17
@@ -10380,7 +10380,7 @@ We learned in the mishna: If **one says,** while translating the verse: **“And
 **גְּמָ׳** תָּנוּ רַבָּנַן: יֵשׁ נִקְרִין וּמִתַּרְגְּמִין, וְיֵשׁ נִקְרִין וְלֹא מִתַּרְגְּמִין, וְיֵשׁ לֹא נִקְרִין וְלֹא מִתַּרְגְּמִין. אֵלּוּ נִקְרִין וּמִתַּרְגְּמִין. בָּלַ״‎ת עָקָ״‎ן נִשְׁפֶּ״‎ה סִימָן.
 
 
-**GEMARA:** **The Sages taught** in the *Tosefta* (3:31): **There are** portions of the Bible that are **read and translated; there are** portions that **are read but not translated; and there are** portions that **are neither read nor translated. The following are read and translated:** The Hebrew acronym ***bet*, *lamed*, *tav*; *ayin*, *kuf*, *nun*; *nun*, *shin*, *peh*, *heh*** comprise **a mnemonic** for the sections included in this category, as the Gemara will explain.
+**GEMARA: The Sages taught** in the *Tosefta* (3:31): **There are** portions of the Bible that are **read and translated; there are** portions that **are read but not translated; and there are** portions that **are neither read nor translated. The following are read and translated:** The Hebrew acronym ***bet*, *lamed*, *tav*; *ayin*, *kuf*, *nun*; *nun*, *shin*, *peh*, *heh*** comprise **a mnemonic** for the sections included in this category, as the Gemara will explain.
 
 
 ###### Megillah 25a:19
@@ -10611,7 +10611,7 @@ Similarly, **Rav Naḥman said: All mockery** and obscenity **is forbidden excep
 **בְּנֵי הָעִיר** שֶׁמָּכְרוּ רְחוֹבָהּ שֶׁל עִיר — לוֹקְחִין בְּדָמָיו בֵּית הַכְּנֶסֶת. בֵּית הַכְּנֶסֶת — לוֹקְחִין תֵּיבָה. תֵּיבָה — לוֹקְחִין מִטְפָּחוֹת. מִטְפָּחוֹת —
 
 
-**MISHNA:** **Residents of a town who sold the town square,** which was at times used for public prayer and therefore attained a certain degree of sanctity, may use the proceeds of the sale only to purchase something of a greater degree of sanctity. They may therefore **purchase a synagogue with the proceeds** of the sale. If they sold **a synagogue, they may purchase an ark** in which to house sacred scrolls. If they sold **an ark, they may purchase wrapping cloths** for the sacred scrolls. If they sold **wrapping cloths,**
+**MISHNA: Residents of a town who sold the town square,** which was at times used for public prayer and therefore attained a certain degree of sanctity, may use the proceeds of the sale only to purchase something of a greater degree of sanctity. They may therefore **purchase a synagogue with the proceeds** of the sale. If they sold **a synagogue, they may purchase an ark** in which to house sacred scrolls. If they sold **an ark, they may purchase wrapping cloths** for the sacred scrolls. If they sold **wrapping cloths,**
 
 
 
@@ -11305,7 +11305,7 @@ The Gemara relates: **Rav Huna** once **decreed a fast day.** On the day of the 
 **מַתְנִי׳** אֵין מוֹכְרִין אֶת שֶׁל רַבִּים לְיָחִיד, מִפְּנֵי שֶׁמּוֹרִידִין אוֹתוֹ מִקְּדוּשָּׁתוֹ, דִּבְרֵי רַבִּי מֵאִיר. אָמְרוּ לוֹ: אִם כֵּן אַף לֹא מֵעִיר גְּדוֹלָה לְעִיר קְטַנָּה.
 
 
-**MISHNA:** **They may not sell** a sacred object **belonging to the community to an individual,** even if the object will still be used for the same purpose, **due to** the fact **that** by doing so **they downgrade its** degree of **sanctity,** as an item used by fewer people is considered to have a lower degree of sanctity than one used by many; this is **the statement of Rabbi Meir.** The Rabbis **said to him: If so,** by your logic, it should **also not** be permitted to sell a sacred object **from a large town to a small town.** However, such a sale is certainly permitted, and therefore it must also be permitted to sell such an object to an individual.
+**MISHNA: They may not sell** a sacred object **belonging to the community to an individual,** even if the object will still be used for the same purpose, **due to** the fact **that** by doing so **they downgrade its** degree of **sanctity,** as an item used by fewer people is considered to have a lower degree of sanctity than one used by many; this is **the statement of Rabbi Meir.** The Rabbis **said to him: If so,** by your logic, it should **also not** be permitted to sell a sacred object **from a large town to a small town.** However, such a sale is certainly permitted, and therefore it must also be permitted to sell such an object to an individual.
 
 
 ###### Megillah 27b:3
@@ -11338,7 +11338,7 @@ The Gemara relates: **Rav Huna** once **decreed a fast day.** On the day of the 
 **מַתְנִי׳** אֵין מוֹכְרִין בֵּית הַכְּנֶסֶת אֶלָּא עַל תְּנַאי, שֶׁאִם יִרְצוּ יַחְזִירוּהוּ, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: מוֹכְרִין אוֹתוֹ מִמְכַּר עוֹלָם, חוּץ מֵאַרְבָּעָה דְּבָרִים: לְמֶרְחָץ, וּלְבוּרְסְקִי, לִטְבִילָה, וּלְבֵית הַמַּיִם. רַבִּי יְהוּדָה אוֹמֵר: מוֹכְרִין אוֹתָהּ לְשֵׁם חָצֵר, וְהַלּוֹקֵחַ — מַה שֶּׁיִּרְצֶה יַעֲשֶׂה.
 
 
-**MISHNA:** **They may sell a synagogue only with a stipulation that if** the sellers so **desire it,** the buyers **will return it** to them; this is **the statement of Rabbi Meir. And the Rabbis say: They may sell a synagogue with a permanent sale** for any usage, **except** the following **four things,** which would be an affront to the synagogue’s previous sanctity: **For a bathhouse,** where people stand undressed; **or for a tannery [*burseki*],** due to the foul smell; **for immersion,** i.e., to be used as a ritual bath, where people also stand undressed; **or for a lavatory. Rabbi Yehuda says: They may sell** a synagogue **for** the generic purpose of **serving as a courtyard, and** then **the buyer may** then **do** with it **as he wishes,** even if that is one of the above four purposes.
+**MISHNA: They may sell a synagogue only with a stipulation that if** the sellers so **desire it,** the buyers **will return it** to them; this is **the statement of Rabbi Meir. And the Rabbis say: They may sell a synagogue with a permanent sale** for any usage, **except** the following **four things,** which would be an affront to the synagogue’s previous sanctity: **For a bathhouse,** where people stand undressed; **or for a tannery [*burseki*],** due to the foul smell; **for immersion,** i.e., to be used as a ritual bath, where people also stand undressed; **or for a lavatory. Rabbi Yehuda says: They may sell** a synagogue **for** the generic purpose of **serving as a courtyard, and** then **the buyer may** then **do** with it **as he wishes,** even if that is one of the above four purposes.
 
 
 ###### Megillah 27b:6
@@ -11792,7 +11792,7 @@ The Gemara presents a similar incident: **Rabbi Zeira was** once **asked by his 
 **מַתְנִי׳** וְעוֹד אָמַר רַבִּי יְהוּדָה: בֵּית הַכְּנֶסֶת שֶׁחָרַב — אֵין מַסְפִּידִין בְּתוֹכוֹ, וְאֵין מַפְשִׁילִין בְּתוֹכוֹ חֲבָלִים, וְאֵין פּוֹרְשִׂין לְתוֹכוֹ מְצוּדוֹת, וְאֵין שׁוֹטְחִין עַל גַּגּוֹ פֵּירוֹת, וְאֵין עוֹשִׂין אוֹתוֹ קַפֶּנְדַּרְיָא,
 
 
-**MISHNA:** **And Rabbi Yehuda said further: A synagogue that fell into ruin** still may not be used for a mundane purpose. Therefore, **one may not eulogize in it. And nor may one stretch out** and repair **ropes in it.** The wide expanse of the synagogue would have been particularly suitable for this. **And nor may one spread** animal **traps within it. And nor may one spread out produce upon its roof** to dry. **And nor may one make it** into **a shortcut.**
+**MISHNA: And Rabbi Yehuda said further: A synagogue that fell into ruin** still may not be used for a mundane purpose. Therefore, **one may not eulogize in it. And nor may one stretch out** and repair **ropes in it.** The wide expanse of the synagogue would have been particularly suitable for this. **And nor may one spread** animal **traps within it. And nor may one spread out produce upon its roof** to dry. **And nor may one make it** into **a shortcut.**
 
 
 ###### Megillah 28a:23
@@ -11825,7 +11825,7 @@ However, if **grass sprang up** of its own accord **in** the ruined synagogue, a
 **גְּמָ׳** תָּנוּ רַבָּנַן: בָּתֵּי כְנֵסִיּוֹת אֵין נוֹהֲגִין בָּהֶן קַלּוּת רֹאשׁ. אֵין אוֹכְלִין בָּהֶן, וְאֵין שׁוֹתִין בָּהֶן,
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to **synagogues: One may not act inside them with frivolity.** Therefore, **one may not eat in them; nor may one drink in them;**
+**GEMARA: The Sages taught** in a *baraita*: With regard to **synagogues: One may not act inside them with frivolity.** Therefore, **one may not eat in them; nor may one drink in them;**
 
 
 
@@ -12249,7 +12249,7 @@ The Gemara clarifies: With regard to the phrase: Out of respect for the dead, **
 **גְּמָ׳** תְּנַן הָתָם: בְּאֶחָד בַּאֲדָר מַשְׁמִיעִין עַל הַשְּׁקָלִים,
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Shekalim* 1:1): **On the first of Adar they make** a public **announcement concerning** the forthcoming collection of half-**shekels.** The money is used for the communal offerings in the Temple in the coming year.
+**GEMARA: We learned** in a mishna **there** (*Shekalim* 1:1): **On the first of Adar they make** a public **announcement concerning** the forthcoming collection of half-**shekels.** The money is used for the communal offerings in the Temple in the coming year.
 
 
 
@@ -12951,7 +12951,7 @@ The Gemara objects: **But** perhaps **I should reverse** the order, and the firs
 **מַתְנִי׳** בַּפֶּסַח קוֹרִין בְּפָרָשַׁת מוֹעֲדוֹת שֶׁל תּוֹרַת כֹּהֲנִים. בָּעֲצֶרֶת — ״שִׁבְעָה שָׁבוּעוֹת״. בְּרֹאשׁ הַשָּׁנָה — ״בַּחֹדֶשׁ הַשְּׁבִיעִי בְּאֶחָד לַחֹדֶשׁ״. בְּיוֹם הַכִּפּוּרִים — ״אַחֲרֵי מוֹת״. בְּיוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג קוֹרִין בְּפָרָשַׁת מוֹעֲדוֹת שֶׁבְּתוֹרַת כֹּהֲנִים, וּבִשְׁאָר כׇּל יְמוֹת הַחַג בְּקׇרְבְּנוֹת הַחַג.
 
 
-**MISHNA:** **On** the first day of **Passover,** the congregation **reads from the portion of the Festivals of Leviticus** (Leviticus 22:26–23:44). **On *Shavuot*** they read the portion of **“Seven weeks”** (Deuteronomy 16:9–12). **On Rosh HaShana** they read the portion of “And **on the seventh month on the first of the month”** (Leviticus 23:23–25). **On Yom Kippur** they read the portion of **“After the death”** (Leviticus 16). **On the first Festival day of *Sukkot* they read from the portion of the Festivals of Leviticus** (Leviticus 22:26–23:44), **and on the other days of *Sukkot*** they read selections **from** the portion of **the offerings of *Sukkot*** (Numbers 29:12–39).
+**MISHNA: On** the first day of **Passover,** the congregation **reads from the portion of the Festivals of Leviticus** (Leviticus 22:26–23:44). **On *Shavuot*** they read the portion of **“Seven weeks”** (Deuteronomy 16:9–12). **On Rosh HaShana** they read the portion of “And **on the seventh month on the first of the month”** (Leviticus 23:23–25). **On Yom Kippur** they read the portion of **“After the death”** (Leviticus 16). **On the first Festival day of *Sukkot* they read from the portion of the Festivals of Leviticus** (Leviticus 22:26–23:44), **and on the other days of *Sukkot*** they read selections **from** the portion of **the offerings of *Sukkot*** (Numbers 29:12–39).
 
 
 ###### Megillah 30b:10
@@ -13009,7 +13009,7 @@ On Festivals and holidays, they read a portion relating to the character of the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: בְּפֶסַח קוֹרִין בְּפָרָשַׁת מוֹעֲדוֹת וּמַפְטִירִין בְּפֶסַח גִּלְגָּל, וְהָאִידָּנָא דְּאִיכָּא תְּרֵי יוֹמֵי, יוֹמָא קַמָּא — בְּפֶסַח גִּלְגָּל, וּלְמָחָר — בְּפֶסַח יֹאשִׁיָּהוּ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **On** the first day of **Passover,** the congregation **reads from the portion of the Festivals** (Leviticus 22:26–23:44), **and they read as the *haftara*** the account of the **Passover** celebrated at **Gilgal** (Joshua 5:2–14). The Gemara comments: **And nowadays,** in the Diaspora, **when there are two** Festival **days of Passover, on the first day** they read as the *haftara* the account of the **Passover** celebrated **at Gilgal, and on the next day** they read **from** the account of the **Passover** observed **by Josiah** (II Kings 23).
+**GEMARA: The Sages taught** in a *baraita*: **On** the first day of **Passover,** the congregation **reads from the portion of the Festivals** (Leviticus 22:26–23:44), **and they read as the *haftara*** the account of the **Passover** celebrated at **Gilgal** (Joshua 5:2–14). The Gemara comments: **And nowadays,** in the Diaspora, **when there are two** Festival **days of Passover, on the first day** they read as the *haftara* the account of the **Passover** celebrated **at Gilgal, and on the next day** they read **from** the account of the **Passover** observed **by Josiah** (II Kings 23).
 
 
 ###### Megillah 31a:5

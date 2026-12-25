@@ -441,7 +441,7 @@ Version (He): Vilna Edition (Segments: 129, License: unknown)
 [https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Pesachim/r/42b:4](https://torahapp.org/share/book/Haggahot%20Ya%27avetz%20on%20Pesachim/r/42b:4)
 
 
-**שם זומן של צבעים כו' דצבעי בהו לבא.**נ"ב כמדומני צ"ל לכא בכ"ף דוגמתו בחולין (כ"ח א'):
+**שם זומן של צבעים כו' דצבעי בהו לבא.** נ"ב כמדומני צ"ל לכא בכ"ף דוגמתו בחולין (כ"ח א'):
 
 
 ###### Haggahot Ya'avetz on Pesachim 42b:5

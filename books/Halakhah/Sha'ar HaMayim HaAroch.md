@@ -32,7 +32,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/2](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/2)
 
 
-**השער הראשון:**אבאר בו הנדה והזבה והיולדת טבילת אם במעיין דוקא או אפילו במי מקוה נוטפין ואכלול בו שצריך דבר תורה ארבעים ואפילו חסר קרטוב פסול.
+**השער הראשון:** אבאר בו הנדה והזבה והיולדת טבילת אם במעיין דוקא או אפילו במי מקוה נוטפין ואכלול בו שצריך דבר תורה ארבעים ואפילו חסר קרטוב פסול.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 3
@@ -40,7 +40,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/3](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/3)
 
 
-**השער השני:**אבאר בו שארבעים סאה אלו אין מטהרין בזוחלין אלא באשבורן ואכלול בו אם נפרץ המקוה ומים שבו מתחילין לצאת במה מעמיד את הנקב שלא יצאו מימיו ואבאר בכלל זה המקוה שנשבר ולא יכיל המים ונוטף מעט מעט או שמימיו נבלעין בקרקע שאין הזחילה נראת ונכרת אם יקראו מימיו זוחלין שלא לטבול בו ואפילו יש בו ארבעים סאה אם לאו.
+**השער השני:** אבאר בו שארבעים סאה אלו אין מטהרין בזוחלין אלא באשבורן ואכלול בו אם נפרץ המקוה ומים שבו מתחילין לצאת במה מעמיד את הנקב שלא יצאו מימיו ואבאר בכלל זה המקוה שנשבר ולא יכיל המים ונוטף מעט מעט או שמימיו נבלעין בקרקע שאין הזחילה נראת ונכרת אם יקראו מימיו זוחלין שלא לטבול בו ואפילו יש בו ארבעים סאה אם לאו.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 4
@@ -48,7 +48,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/4](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/4)
 
 
-**השער השלישי:**אבאר בו שאין הטבילה דבר אלא במים הנתונים על גבי קרקע ולא בעצורין בכלים לא בטובל בתוכן וכל שכן בנותן על גביו, ואבאר כי לעתים יטבול בתוך הכלים בין כלים בין אדם.
+**השער השלישי:** אבאר בו שאין הטבילה דבר אלא במים הנתונים על גבי קרקע ולא בעצורין בכלים לא בטובל בתוכן וכל שכן בנותן על גביו, ואבאר כי לעתים יטבול בתוך הכלים בין כלים בין אדם.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 5
@@ -56,7 +56,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/5](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/5)
 
 
-**השער הרביעי:**אבאר בו השאובין שאין מטהרין אם מדברי תורה אם מדברי סופרים כדי לעמוד על דין ספקו לפי הכלל המסור בידינו ספיקא דאורייתא לחומרא ורבנן לולא ואבאר כמה מים שאובין פוסלין את המקוה.
+**השער הרביעי:** אבאר בו השאובין שאין מטהרין אם מדברי תורה אם מדברי סופרים כדי לעמוד על דין ספקו לפי הכלל המסור בידינו ספיקא דאורייתא לחומרא ורבנן לולא ואבאר כמה מים שאובין פוסלין את המקוה.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 6
@@ -64,7 +64,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/6](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/6)
 
 
-**השער שחמישי:**אבאר איזה יקרא שאוב לפסול את המקוה ואבאר המים הגדלים מאיליהן בגלגל כגון באלו שקורין נעורא אם פוסלין את המקוה אם לאו.
+**השער שחמישי:** אבאר איזה יקרא שאוב לפסול את המקוה ואבאר המים הגדלים מאיליהן בגלגל כגון באלו שקורין נעורא אם פוסלין את המקוה אם לאו.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 7
@@ -72,7 +72,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/7](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/7)
 
 
-**השער השישי:**אבאר שלשת לוגין מים שאובין שפוסלין את המקוה אם פוסלין אפילו נפלו שם לסירוגין אפילו מארבעה וחמשה כלים אם לאו וכן אם יש הפרש בזה בין נתכוון לרבות ואין לא נתכוון לרבות, ואבאר בכלל זה אם נפלו שם שלשת לוגין הפוסלין אותו אם חוזר להכשרו אם לאו וכמה יהיה תקונו ועוד אבאר בכלל זה מקוה חסר שנפלו לתוכו פחות משלשת לוגין מים שאובין שאינן פוסלין אותו אם מצטרפין להשלימו אם לאו וכמה יהיה הכשרו.
+**השער השישי:** אבאר שלשת לוגין מים שאובין שפוסלין את המקוה אם פוסלין אפילו נפלו שם לסירוגין אפילו מארבעה וחמשה כלים אם לאו וכן אם יש הפרש בזה בין נתכוון לרבות ואין לא נתכוון לרבות, ואבאר בכלל זה אם נפלו שם שלשת לוגין הפוסלין אותו אם חוזר להכשרו אם לאו וכמה יהיה תקונו ועוד אבאר בכלל זה מקוה חסר שנפלו לתוכו פחות משלשת לוגין מים שאובין שאינן פוסלין אותו אם מצטרפין להשלימו אם לאו וכמה יהיה הכשרו.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 8
@@ -80,7 +80,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/8](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/8)
 
 
-**השער השביעי:**אבאר מקוה שיש בו ארבעים סאה אם נפסל לאחר מיכן ברבוי מים שאובין אם לאו, ואבאר עוד בכלל זה מקוה שמימיו מרודדין ואין גופה עולה בהן בבת אחת כיצד היא עושה, ואבאר בכלל זה שאובה שהמשיכוה רובה או אפילו כולה אם לאו.
+**השער השביעי:** אבאר מקוה שיש בו ארבעים סאה אם נפסל לאחר מיכן ברבוי מים שאובין אם לאו, ואבאר עוד בכלל זה מקוה שמימיו מרודדין ואין גופה עולה בהן בבת אחת כיצד היא עושה, ואבאר בכלל זה שאובה שהמשיכוה רובה או אפילו כולה אם לאו.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 9
@@ -88,7 +88,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/9](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/9)
 
 
-**השער השמיני:**אבאר מקוה שנעשה על ידי דבר שמקבל טומאה ואפילו ממילא שלא על ידי שאיבה אם הוא כשר אם לאו.
+**השער השמיני:** אבאר מקוה שנעשה על ידי דבר שמקבל טומאה ואפילו ממילא שלא על ידי שאיבה אם הוא כשר אם לאו.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 10
@@ -96,7 +96,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/10](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/10)
 
 
-**השער התשיעי:**אבאר מקוה אם נפסל בשנוי מראה אם חוזר להכשירו אם לאו.
+**השער התשיעי:** אבאר מקוה אם נפסל בשנוי מראה אם חוזר להכשירו אם לאו.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 11
@@ -104,7 +104,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/11](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/11)
 
 
-**השער העשירי:**אבאר שני מקומות זה בצד זה ואין אחד מהם ארבעים במה יתערבו להכשיר את שניהם כאלו הם אחד.
+**השער העשירי:** אבאר שני מקומות זה בצד זה ואין אחד מהם ארבעים במה יתערבו להכשיר את שניהם כאלו הם אחד.
 
 
 ###### Sha'ar HaMayim HaAroch, Preface 12
@@ -112,7 +112,7 @@ Version (He): Gerlitz edition, published by Oraita (Segments: 27, License: CC0)
 [https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/12](https://torahapp.org/share/book/Sha%27ar%20HaMayim%20HaAroch/s/Preface/r/12)
 
 
-**השער האחד עשר:**אבאר המעין אם צריך ארבעים סאה כמקוה אם לאו, וכן אבאר אם מטהר אפילו בזוחלין או דוקא באשבורן כנוטפין וכן אבאר אם יפסל ברבוי מים שאובין כמקוה ואם יש הפרש בין שקדמו מי המעין לשאובין ובין שקדמו השאובין למי מעיין וכן אם רבו עליו בין נוטפין בין שאובין אם מטהר בזחילה כמות שהיא אם לאו. וכן אבאר אם נפסל בשנוי מראה כמקוה אם לאו. וכן אבאר בכלל זה אלו שמנקין את המקואות בין של מים נוטפין בין שמימיו נובעין כיצד עושין להכשרו ושלא יפסל מחמת שאובין שנשפכין שם מתוך הכלים שדולין בהם את המים כדי לנקותו.
+**השער האחד עשר:** אבאר המעין אם צריך ארבעים סאה כמקוה אם לאו, וכן אבאר אם מטהר אפילו בזוחלין או דוקא באשבורן כנוטפין וכן אבאר אם יפסל ברבוי מים שאובין כמקוה ואם יש הפרש בין שקדמו מי המעין לשאובין ובין שקדמו השאובין למי מעיין וכן אם רבו עליו בין נוטפין בין שאובין אם מטהר בזחילה כמות שהיא אם לאו. וכן אבאר אם נפסל בשנוי מראה כמקוה אם לאו. וכן אבאר בכלל זה אלו שמנקין את המקואות בין של מים נוטפין בין שמימיו נובעין כיצד עושין להכשרו ושלא יפסל מחמת שאובין שנשפכין שם מתוך הכלים שדולין בהם את המים כדי לנקותו.
 
 
 

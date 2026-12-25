@@ -702,7 +702,7 @@ footnotes:
 ¹ These two sentences are stated, for Sabbatical produce and money, in Mishnah Ševi‘it 8:2.
 ² Since then the oil is no longer food.
 ³ Even though anointing with Second Tithe oil is permitted, one may buy only what is used by the majority of people, not what is reserved for a minority of the rich and pampered.
-⁴ If some dish offered for sale in Jerusalem was prepared with Second Tithe material worth a, and profane material worth b, and now the dish is worth c  a + b, then cb/(a+b) is profane and may be paid with Second Tithe money; the rest must be paid with profane money.
+⁴ If some dish offered for sale in Jerusalem was prepared with Second Tithe material worth a, and profane material worth b, and now the dish is worth c > a + b, then cb/(a+b) is profane and may be paid with Second Tithe money; the rest must be paid with profane money.
 ⁵ Since the profane fuel did not change the body of the bread, the entire bread made from Second Tithe flour has the status of Second Tithe.
 ⁶ The meaning of this expression will be discussed in the Halakhah.
 
@@ -2693,7 +2693,7 @@ footnotes:
 [https://torahapp.org/share/book/Jerusalem%20Talmud%20Maaser%20Sheni/r/4:6:1](https://torahapp.org/share/book/Jerusalem%20Talmud%20Maaser%20Sheni/r/4:6:1)
 
 
-**משנה:** כָּל הַמָּעוֹת הַנִּמְצָאִין הֲרֵי אֵילּוֹ חוּלִין וַאֲפִילוּ דֵינָרֵי זָהָב עִם הַכֶּסֶף וְעִם הַמָּעוֹת. מָצָא בְּתוֹכָן חֶרֶשׂ וְכָתוּב עָלָיו מַעֲשֵׂר הֲרֵי זֶה מַעֲשֵׂר. הַמּוֹצֵיא כֵּלִי וְכָתוּב עָלָיו קָרְבָּן רִבִּי יְהוּדָה אוֹמֵר אִם הָיָה שֶׁל חֶרֶשׂ הוּא חוּלִין וּמָה שֶׁבְּתוֹכוֹ קָרְבָּן וְאִם הָיָה שֶׁל מַתֶּכֶת הוּא קָרְבָּן וּמָה שֶׁבְּתוֹכוֹ חוּלִין. אָמְרוּ לוֹ אֵין דֶּרֶךְ בְּנֵי אָדָם לִהְיוֹת כּוֹנְסִין חוּלִין בְּקָרְבָּן. הַמּוֹצֵיא כֵּלִי וְכָתוּב עָלָיו קוֹ״ף קָרְבָּן מֵ״ם מַעֲשֵׂר דַּלֵּי״ת דְּמַאי טֵי״ת טֵבֵל. תָּ״יו תְּרוּמָה שֶׁבִּשְׁעַת הַסַּכָּנָה הָיוּ כוֹתְבִין תָּי״ו תַּחַת תְּרוּמָה. רִבִּי יוֹסֵי אוֹמֵר וְכוּלָּן שְׁמוֹת אָדָם הֵן. אָמַר רִבִּי יוֹסֵי אֲפִילוּ מָצָא חָבִית וְהִיא מְלֵיאָה פֵירוֹת וְכָתוּב עָלֶיהֵ תְּרוּמָה הֲרֵי אֵלּוּ חוּלִין שֶׁאֲנִי אוֹמֵר אֵישְׁתְּקַד הָיְתָה מְלֵיאָה פֵירוֹת תְּרוּמָה וּפִינָּהּ. הָאוֹמֵר לִבְנוֹ מַעֲשֵׂר שֵׁינִי שֶׁבְּזָוִית זוֹ **וּמְצָאוֹ בְּזָוִית אֲחֶרֶת הֲרֵי אֵלּוּ חוּלִין. הֲרֵי שָׁם מְנָה וּמָצָא מָאתַיִם הַשְּׁאָר חוּלִין. מָאתַיִם וּמָצָא מְנָה הַכֹּל מַעֲשֵׂר.
+**משנה:** כָּל הַמָּעוֹת הַנִּמְצָאִין הֲרֵי אֵילּוֹ חוּלִין וַאֲפִילוּ דֵינָרֵי זָהָב עִם הַכֶּסֶף וְעִם הַמָּעוֹת. מָצָא בְּתוֹכָן חֶרֶשׂ וְכָתוּב עָלָיו מַעֲשֵׂר הֲרֵי זֶה מַעֲשֵׂר. הַמּוֹצֵיא כֵּלִי וְכָתוּב עָלָיו קָרְבָּן רִבִּי יְהוּדָה אוֹמֵר אִם הָיָה שֶׁל חֶרֶשׂ הוּא חוּלִין וּמָה שֶׁבְּתוֹכוֹ קָרְבָּן וְאִם הָיָה שֶׁל מַתֶּכֶת הוּא קָרְבָּן וּמָה שֶׁבְּתוֹכוֹ חוּלִין. אָמְרוּ לוֹ אֵין דֶּרֶךְ בְּנֵי אָדָם לִהְיוֹת כּוֹנְסִין חוּלִין בְּקָרְבָּן. הַמּוֹצֵיא כֵּלִי וְכָתוּב עָלָיו קוֹ״ף קָרְבָּן מֵ״ם מַעֲשֵׂר דַּלֵּי״ת דְּמַאי טֵי״ת טֵבֵל. תָּ״יו תְּרוּמָה שֶׁבִּשְׁעַת הַסַּכָּנָה הָיוּ כוֹתְבִין תָּי״ו תַּחַת תְּרוּמָה. רִבִּי יוֹסֵי אוֹמֵר וְכוּלָּן שְׁמוֹת אָדָם הֵן. אָמַר רִבִּי יוֹסֵי אֲפִילוּ מָצָא חָבִית וְהִיא מְלֵיאָה פֵירוֹת וְכָתוּב עָלֶיהֵ תְּרוּמָה הֲרֵי אֵלּוּ חוּלִין שֶׁאֲנִי אוֹמֵר אֵישְׁתְּקַד הָיְתָה מְלֵיאָה פֵירוֹת תְּרוּמָה וּפִינָּהּ. הָאוֹמֵר לִבְנוֹ מַעֲשֵׂר שֵׁינִי שֶׁבְּזָוִית זוֹ וּמְצָאוֹ בְּזָוִית אֲחֶרֶת הֲרֵי אֵלּוּ חוּלִין. הֲרֵי שָׁם מְנָה וּמָצָא מָאתַיִם הַשְּׁאָר חוּלִין. מָאתַיִם וּמָצָא מְנָה הַכֹּל מַעֲשֵׂר.
 
 
 **MISHNAH:** All found coins¹⁴⁰ are profane, even gold denars with silver or change¹⁴¹. If one found with them a potsherd reading “tithe”, it is tithe.

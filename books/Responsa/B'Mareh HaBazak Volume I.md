@@ -5671,14 +5671,6 @@ footnotes:
 
 ## Teshuva 51
 
-###### B'Mareh HaBazak Volume I 51:1
-
-[https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:1](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:1)
-
-
-****
-
-
 ###### B'Mareh HaBazak Volume I 51:2
 
 [https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:2](https://torahapp.org/share/book/B%27Mareh%20HaBazak%20Volume%20I/r/51:2)

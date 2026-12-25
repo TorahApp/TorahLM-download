@@ -48,7 +48,7 @@ to whom the word of the Lord came in the days of Yoshiyyahu the son of Amon king
 [https://torahapp.org/share/book/Jeremiah/r/1:3](https://torahapp.org/share/book/Jeremiah/r/1:3)
 
 
-וַיְהִ֗י בִּימֵ֨י יְהוֹיָקִ֤ים בֶּן־יֹאשִׁיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה עַד־תֹּם֙ עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לְצִדְקִיָּ֥הוּ בֶן־יֹאשִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה עַד־גְּל֥וֹת יְרוּשָׁלַ֖͏ִם בַּחֹ֥דֶשׁ הַחֲמִישִֽׁי׃{פ}
+וַיְהִ֗י בִּימֵ֨י יְהוֹיָקִ֤ים בֶּן־יֹאשִׁיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה עַד־תֹּם֙ עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לְצִדְקִיָּ֥הוּ בֶן־יֹאשִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה עַד־גְּל֥וֹת יְרוּשָׁלַ֖͏ִם בַּחֹ֥דֶשׁ הַחֲמִישִֽׁי׃ {פ}
 
 
 It came also in the days of Yehoyaqim the son of Yoshiyyahu king of Yehuda to the end of the eleventh year of Żidqiyyahu the son of Yoshiyyahu king of Yehuda, to the carrying away of Yerushalayim captive in the fifth month.
@@ -81,7 +81,7 @@ Before I formed thee in the belly I knew thee; and before thou didst come out of
 [https://torahapp.org/share/book/Jeremiah/r/1:6](https://torahapp.org/share/book/Jeremiah/r/1:6)
 
 
-וָאֹמַ֗ר אֲהָהּ֙ אֲדֹנָ֣י יֱהֹוִ֔ה הִנֵּ֥ה לֹֽא־יָדַ֖עְתִּי דַּבֵּ֑ר כִּי־נַ֖עַר אָנֹֽכִי׃{ס}
+וָאֹמַ֗ר אֲהָהּ֙ אֲדֹנָ֣י יֱהֹוִ֔ה הִנֵּ֥ה לֹֽא־יָדַ֖עְתִּי דַּבֵּ֑ר כִּי־נַ֖עַר אָנֹֽכִי׃ {ס}
 
 
 Then said I, Ah, Lord God! behold, I cannot speak: for I am a child.
@@ -125,7 +125,7 @@ Then the Lord put out his hand, and touched my mouth. And the Lord said to me, B
 [https://torahapp.org/share/book/Jeremiah/r/1:10](https://torahapp.org/share/book/Jeremiah/r/1:10)
 
 
-רְאֵ֞ה הִפְקַדְתִּ֣יךָ**׀** הַיּ֣וֹם הַזֶּ֗ה עַל־הַגּוֹיִם֙ וְעַל־הַמַּמְלָכ֔וֹת לִנְת֥וֹשׁ וְלִנְת֖וֹץ וּלְהַאֲבִ֣יד וְלַהֲר֑וֹס לִבְנ֖וֹת וְלִנְטֽוֹעַ׃{פ}
+רְאֵ֞ה הִפְקַדְתִּ֣יךָ **׀** הַיּ֣וֹם הַזֶּ֗ה עַל־הַגּוֹיִם֙ וְעַל־הַמַּמְלָכ֔וֹת לִנְת֥וֹשׁ וְלִנְת֖וֹץ וּלְהַאֲבִ֣יד וְלַהֲר֑וֹס לִבְנ֖וֹת וְלִנְטֽוֹעַ׃ {פ}
 
 
 See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.
@@ -147,7 +147,7 @@ Moreover the word of the Lord came to me, saying, What dost thou see, Yirmeyahu?
 [https://torahapp.org/share/book/Jeremiah/r/1:12](https://torahapp.org/share/book/Jeremiah/r/1:12)
 
 
-וַיֹּ֧אמֶר יְהֹוָ֛ה אֵלַ֖י הֵיטַ֣בְתָּ לִרְא֑וֹת כִּֽי־שֹׁקֵ֥ד אֲנִ֛י עַל־דְּבָרִ֖י לַעֲשֹׂתֽוֹ׃{ס}
+וַיֹּ֧אמֶר יְהֹוָ֛ה אֵלַ֖י הֵיטַ֣בְתָּ לִרְא֑וֹת כִּֽי־שֹׁקֵ֥ד אֲנִ֛י עַל־דְּבָרִ֖י לַעֲשֹׂתֽוֹ׃ {ס}
 
 
 Then the Lord said to me, Thou hast seen well: for I will hasten my word to perform it.
@@ -158,7 +158,7 @@ Then the Lord said to me, Thou hast seen well: for I will hasten my word to perf
 [https://torahapp.org/share/book/Jeremiah/r/1:13](https://torahapp.org/share/book/Jeremiah/r/1:13)
 
 
-וַיְהִ֨י דְבַר־יְהֹוָ֤ה׀אֵלַי֙ שֵׁנִ֣ית לֵאמֹ֔ר מָ֥ה אַתָּ֖ה רֹאֶ֑ה וָאֹמַ֗ר סִ֤יר נָפ֙וּחַ֙ אֲנִ֣י רֹאֶ֔ה וּפָנָ֖יו מִפְּנֵ֥י צָפֽוֹנָה׃
+וַיְהִ֨י דְבַר־יְהֹוָ֤ה ׀ אֵלַי֙ שֵׁנִ֣ית לֵאמֹ֔ר מָ֥ה אַתָּ֖ה רֹאֶ֑ה וָאֹמַ֗ר סִ֤יר נָפ֙וּחַ֙ אֲנִ֣י רֹאֶ֔ה וּפָנָ֖יו מִפְּנֵ֥י צָפֽוֹנָה׃
 
 
 And the word of the Lord came to me a second time, saying, What dost thou see? And I said, I see a boiling pot; and its face is from the north.
@@ -180,7 +180,7 @@ Then the Lord said to me, Out of the north the evil shall break forth upon all t
 [https://torahapp.org/share/book/Jeremiah/r/1:15](https://torahapp.org/share/book/Jeremiah/r/1:15)
 
 
-כִּ֣י**׀** הִנְנִ֣י קֹרֵ֗א לְכׇֽל־מִשְׁפְּח֛וֹת מַמְלְכ֥וֹת צָפ֖וֹנָה נְאֻם־יְהֹוָ֑ה וּבָ֡אוּ וְֽנָתְנוּ֩ אִ֨ישׁ כִּסְא֜וֹ פֶּ֣תַח**׀** שַׁעֲרֵ֣י יְרוּשָׁלַ֗͏ִם וְעַ֤ל כׇּל־חוֹמֹתֶ֙יהָ֙ סָבִ֔יב וְעַ֖ל כׇּל־עָרֵ֥י יְהוּדָֽה׃
+כִּ֣י **׀** הִנְנִ֣י קֹרֵ֗א לְכׇֽל־מִשְׁפְּח֛וֹת מַמְלְכ֥וֹת צָפ֖וֹנָה נְאֻם־יְהֹוָ֑ה וּבָ֡אוּ וְֽנָתְנוּ֩ אִ֨ישׁ כִּסְא֜וֹ פֶּ֣תַח **׀** שַׁעֲרֵ֣י יְרוּשָׁלַ֗͏ִם וְעַ֤ל כׇּל־חוֹמֹתֶ֙יהָ֙ סָבִ֔יב וְעַ֖ל כׇּל־עָרֵ֥י יְהוּדָֽה׃
 
 
 For, lo, I will call all the families of the kingdoms of the north, says the Lord; and they shall come, and they shall set everyone his throne at the entrance of the gates of Yerushalayim, and against all its walls round about, and against all the cities of Yehuda.
@@ -224,7 +224,7 @@ For, behold, I have made thee this day a fortified city, and an iron pillar, and
 [https://torahapp.org/share/book/Jeremiah/r/1:19](https://torahapp.org/share/book/Jeremiah/r/1:19)
 
 
-וְנִלְחֲמ֥וּ אֵלֶ֖יךָ וְלֹא־י֣וּכְלוּ לָ֑ךְ כִּי־אִתְּךָ֥ אֲנִ֛י נְאֻם־יְהֹוָ֖ה לְהַצִּילֶֽךָ׃{פ}
+וְנִלְחֲמ֥וּ אֵלֶ֖יךָ וְלֹא־י֣וּכְלוּ לָ֑ךְ כִּי־אִתְּךָ֥ אֲנִ֛י נְאֻם־יְהֹוָ֖ה לְהַצִּילֶֽךָ׃ {פ}
 
 
 And they shall fight against thee; but they shall not prevail against thee; for I am with thee, says the Lord, to deliver thee.
@@ -260,7 +260,7 @@ Go and cry in the ears of Yerushalayim, saying, Thus says the Lord; I remember i
 [https://torahapp.org/share/book/Jeremiah/r/2:3](https://torahapp.org/share/book/Jeremiah/r/2:3)
 
 
-קֹ֤דֶשׁ יִשְׂרָאֵל֙ לַיהֹוָ֔ה רֵאשִׁ֖ית תְּבוּאָתֹ֑ה כׇּל־אֹכְלָ֣יו יֶאְשָׁ֔מוּ רָעָ֛ה תָּבֹ֥א אֲלֵיהֶ֖ם נְאֻם־יְהֹוָֽה׃{פ}
+קֹ֤דֶשׁ יִשְׂרָאֵל֙ לַיהֹוָ֔ה רֵאשִׁ֖ית תְּבוּאָתֹ֑ה כׇּל־אֹכְלָ֣יו יֶאְשָׁ֔מוּ רָעָ֛ה תָּבֹ֥א אֲלֵיהֶ֖ם נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 Israel is holy to the Lord, the firstfruits of his increase: all that devour him shall be held guilty; evil shall come upon them, says the Lord.
@@ -282,7 +282,7 @@ Hear the word of the Lord, O house of Ya῾aqov, and all the families of the hou
 [https://torahapp.org/share/book/Jeremiah/r/2:5](https://torahapp.org/share/book/Jeremiah/r/2:5)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה מַה־מָּצְא֨וּ אֲבוֹתֵיכֶ֥ם בִּי֙ עָ֔וֶל כִּ֥י רָחֲק֖וּ מֵעָלָ֑י וַיֵּ֥לְכ֛וּ אַחֲרֵ֥י הַהֶ֖בֶל וַיֶּהְבָּֽלוּ׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה מַה־מָּצְא֨וּ אֲבוֹתֵיכֶ֥ם בִּי֙ עָ֔וֶל כִּ֥י רָחֲק֖וּ מֵעָלָ֑י וַיֵּ֥לְכ֛וּ אַחֲרֵ֥י הַהֶ֖בֶל וַיֶּהְבָּֽלוּ׃
 
 
 Thus says the Lord, What iniquity have your fathers found in me, that they have gone far from me, and have walked after vanity, and are become themselves worthless?
@@ -370,7 +370,7 @@ Be astonished, O heavens, at this, and be horribly afraid, be greatly appalled, 
 [https://torahapp.org/share/book/Jeremiah/r/2:13](https://torahapp.org/share/book/Jeremiah/r/2:13)
 
 
-כִּֽי־שְׁתַּ֥יִם רָע֖וֹת עָשָׂ֣ה עַמִּ֑י אֹתִ֨י עָזְב֜וּ מְק֣וֹר**׀** מַ֣יִם חַיִּ֗ים לַחְצֹ֤ב לָהֶם֙ בֹּאר֔וֹת בֹּארֹת֙ נִשְׁבָּרִ֔ים אֲשֶׁ֥ר לֹֽא־יָכִ֖לוּ הַמָּֽיִם׃
+כִּֽי־שְׁתַּ֥יִם רָע֖וֹת עָשָׂ֣ה עַמִּ֑י אֹתִ֨י עָזְב֜וּ מְק֣וֹר **׀** מַ֣יִם חַיִּ֗ים לַחְצֹ֤ב לָהֶם֙ בֹּאר֔וֹת בֹּארֹת֙ נִשְׁבָּרִ֔ים אֲשֶׁ֥ר לֹֽא־יָכִ֖לוּ הַמָּֽיִם׃
 
 
 For my people have committed two evils; they have forsaken me the fountain of living waters, and have hewn them out cisterns, broken cisterns, that can hold no water.
@@ -491,7 +491,7 @@ How canst thou say, I am not polluted, I have not gone after the Be῾alim? see 
 [https://torahapp.org/share/book/Jeremiah/r/2:24](https://torahapp.org/share/book/Jeremiah/r/2:24)
 
 
-פֶּ֣רֶה**׀** לִמֻּ֣ד מִדְבָּ֗ר בְּאַוַּ֤ת (נפשו) [נַפְשָׁהּ֙] שָׁאֲפָ֣ה ר֔וּחַ תַּאֲנָתָ֖הּ מִ֣י יְשִׁיבֶ֑נָּה כׇּל־מְבַקְשֶׁ֙יהָ֙ לֹ֣א יִיעָ֔פוּ בְּחׇדְשָׁ֖הּ יִמְצָאֽוּנְהָ׃
+פֶּ֣רֶה **׀** לִמֻּ֣ד מִדְבָּ֗ר בְּאַוַּ֤ת (נפשו) [נַפְשָׁהּ֙] שָׁאֲפָ֣ה ר֔וּחַ תַּאֲנָתָ֖הּ מִ֣י יְשִׁיבֶ֑נָּה כׇּל־מְבַקְשֶׁ֙יהָ֙ לֹ֣א יִיעָ֔פוּ בְּחׇדְשָׁ֖הּ יִמְצָאֽוּנְהָ׃
 
 
 a wild ass used to the wilderness, that snuffs up the wind in her desire; in her lust who can turn her away? all they that seek her will not weary themselves; in her month they shall find her.
@@ -535,7 +535,7 @@ saying to a stock of wood, Thou art my father; and to a stone, Thou hast brought
 [https://torahapp.org/share/book/Jeremiah/r/2:28](https://torahapp.org/share/book/Jeremiah/r/2:28)
 
 
-וְאַיֵּ֤ה אֱלֹהֶ֙יךָ֙ אֲשֶׁ֣ר עָשִׂ֣יתָ לָּ֔ךְ יָק֕וּמוּ אִם־יוֹשִׁיע֖וּךָ בְּעֵ֣ת רָעָתֶ֑ךָ כִּ֚י מִסְפַּ֣ר עָרֶ֔יךָ הָי֥וּ אֱלֹהֶ֖יךָ יְהוּדָֽה׃{ס}
+וְאַיֵּ֤ה אֱלֹהֶ֙יךָ֙ אֲשֶׁ֣ר עָשִׂ֣יתָ לָּ֔ךְ יָק֕וּמוּ אִם־יוֹשִׁיע֖וּךָ בְּעֵ֣ת רָעָתֶ֑ךָ כִּ֚י מִסְפַּ֣ר עָרֶ֔יךָ הָי֥וּ אֱלֹהֶ֖יךָ יְהוּדָֽה׃ {ס}
 
 
 But where are thy gods that thou hast made thee? let them arise, if they can save thee in the time of thy trouble: for according to the number of thy cities are thy gods, O Yehuda.
@@ -692,7 +692,7 @@ Wilt thou not from this time cry to me, My father, Thou art the guide of my yout
 [https://torahapp.org/share/book/Jeremiah/r/3:5](https://torahapp.org/share/book/Jeremiah/r/3:5)
 
 
-הֲיִנְטֹ֣ר לְעוֹלָ֔ם אִם־יִשְׁמֹ֖ר לָנֶ֑צַח הִנֵּ֥ה דִבַּ֛רְתְּ וַתַּעֲשִׂ֥י הָרָע֖וֹת וַתּוּכָֽל׃{פ}
+הֲיִנְטֹ֣ר לְעוֹלָ֔ם אִם־יִשְׁמֹ֖ר לָנֶ֑צַח הִנֵּ֥ה דִבַּ֛רְתְּ וַתַּעֲשִׂ֥י הָרָע֖וֹת וַתּוּכָֽל׃ {פ}
 
 
 Will he bear a grudge for ever? will he keep it to the end? Behold, thou hast spoken and done evil things and hast had thy way.
@@ -747,7 +747,7 @@ And it came to pass through the lightness of her harlotry, that she defiled the 
 [https://torahapp.org/share/book/Jeremiah/r/3:10](https://torahapp.org/share/book/Jeremiah/r/3:10)
 
 
-וְגַם־בְּכׇל־זֹ֗את לֹא־שָׁ֨בָה אֵלַ֜י בָּגוֹדָ֧ה אֲחוֹתָ֛הּ יְהוּדָ֖ה בְּכׇל־לִבָּ֑הּ כִּ֥י אִם־בְּשֶׁ֖קֶר נְאֻם־יְהֹוָֽה׃{ס}
+וְגַם־בְּכׇל־זֹ֗את לֹא־שָׁ֨בָה אֵלַ֜י בָּגוֹדָ֧ה אֲחוֹתָ֛הּ יְהוּדָ֖ה בְּכׇל־לִבָּ֑הּ כִּ֥י אִם־בְּשֶׁ֖קֶר נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 And yet for all this her treacherous sister Yehuda has not turned to me with her whole heart, but in pretence, says the Lord.
@@ -824,7 +824,7 @@ And it shall come to pass, when you multiply and increase in the land, in those 
 [https://torahapp.org/share/book/Jeremiah/r/3:17](https://torahapp.org/share/book/Jeremiah/r/3:17)
 
 
-בָּעֵ֣ת הַהִ֗יא יִקְרְא֤וּ לִירוּשָׁלַ֙͏ִם֙ כִּסֵּ֣א יְהֹוָ֔ה וְנִקְו֨וּ אֵלֶ֧יהָ כׇֽל־הַגּוֹיִ֛ם לְשֵׁ֥ם יְהֹוָ֖ה לִירוּשָׁלָ֑͏ִם וְלֹא־יֵלְכ֣וּ ע֔וֹד אַחֲרֵ֕י שְׁרִר֖וּת לִבָּ֥ם הָרָֽע׃{ס}
+בָּעֵ֣ת הַהִ֗יא יִקְרְא֤וּ לִירוּשָׁלַ֙͏ִם֙ כִּסֵּ֣א יְהֹוָ֔ה וְנִקְו֨וּ אֵלֶ֧יהָ כׇֽל־הַגּוֹיִ֛ם לְשֵׁ֥ם יְהֹוָ֖ה לִירוּשָׁלָ֑͏ִם וְלֹא־יֵלְכ֣וּ ע֔וֹד אַחֲרֵ֕י שְׁרִר֖וּת לִבָּ֥ם הָרָֽע׃ {ס}
 
 
 At that time they shall call Yerushalayim the throne of the Lord; and all the nations shall be gathered to it, to the name of the Lord, to Yerushalayim: nor shall they walk any more after the stubbornness of their evil heart.
@@ -912,7 +912,7 @@ For the shameful idolatry has devoured the labour of our fathers from our youth;
 [https://torahapp.org/share/book/Jeremiah/r/3:25](https://torahapp.org/share/book/Jeremiah/r/3:25)
 
 
-נִשְׁכְּבָ֣ה בְּבׇשְׁתֵּ֗נוּ וּֽתְכַסֵּ֘נוּ֮ כְּלִמָּתֵ֒נוּ֒ כִּי֩ לַיהֹוָ֨ה אֱלֹהֵ֜ינוּ חָטָ֗אנוּ אֲנַ֙חְנוּ֙ וַאֲבוֹתֵ֔ינוּ מִנְּעוּרֵ֖ינוּ וְעַד־הַיּ֣וֹם הַזֶּ֑ה וְלֹ֣א שָׁמַ֔עְנוּ בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵֽינוּ׃{ס}
+נִשְׁכְּבָ֣ה בְּבׇשְׁתֵּ֗נוּ וּֽתְכַסֵּ֘נוּ֮ כְּלִמָּתֵ֒נוּ֒ כִּי֩ לַיהֹוָ֨ה אֱלֹהֵ֜ינוּ חָטָ֗אנוּ אֲנַ֙חְנוּ֙ וַאֲבוֹתֵ֔ינוּ מִנְּעוּרֵ֖ינוּ וְעַד־הַיּ֣וֹם הַזֶּ֑ה וְלֹ֣א שָׁמַ֔עְנוּ בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ {ס}
 
 
 Let us lie down in our shame, and let our confusion cover us: for we have sinned against the Lord our God, we and our fathers, from our youth even to this day, and have not obeyed the voice of the Lord our God.
@@ -926,7 +926,7 @@ Let us lie down in our shame, and let our confusion cover us: for we have sinned
 [https://torahapp.org/share/book/Jeremiah/r/4:1](https://torahapp.org/share/book/Jeremiah/r/4:1)
 
 
-אִם־תָּשׁ֨וּב יִשְׂרָאֵ֧ל׀נְאֻם־יְהֹוָ֛ה אֵלַ֖י תָּשׁ֑וּב וְאִם־תָּסִ֧יר שִׁקּוּצֶ֛יךָ מִפָּנַ֖י וְלֹ֥א תָנֽוּד׃
+אִם־תָּשׁ֨וּב יִשְׂרָאֵ֧ל ׀ נְאֻם־יְהֹוָ֛ה אֵלַ֖י תָּשׁ֑וּב וְאִם־תָּסִ֧יר שִׁקּוּצֶ֛יךָ מִפָּנַ֖י וְלֹ֥א תָנֽוּד׃
 
 
 If thou wilt return, O Yisra᾽el, says the Lord, return to me: and if thou wilt put away thy abominations out of my sight, without wavering,
@@ -937,7 +937,7 @@ If thou wilt return, O Yisra᾽el, says the Lord, return to me: and if thou wilt
 [https://torahapp.org/share/book/Jeremiah/r/4:2](https://torahapp.org/share/book/Jeremiah/r/4:2)
 
 
-וְנִשְׁבַּ֙עְתָּ֙ חַי־יְהֹוָ֔ה בֶּאֱמֶ֖ת בְּמִשְׁפָּ֣ט וּבִצְדָקָ֑ה וְהִתְבָּ֥רְכוּ ב֛וֹ גּוֹיִ֖ם וּב֥וֹ יִתְהַלָּֽלוּ׃{ס}
+וְנִשְׁבַּ֙עְתָּ֙ חַי־יְהֹוָ֔ה בֶּאֱמֶ֖ת בְּמִשְׁפָּ֣ט וּבִצְדָקָ֑ה וְהִתְבָּ֥רְכוּ ב֛וֹ גּוֹיִ֖ם וּב֥וֹ יִתְהַלָּֽלוּ׃ {ס}
 
 
 and wilt swear, As the Lord lives, in truth, in judgment, and in righteousness; then the nations shall bless themselves in him, and in him shall they glory.
@@ -948,7 +948,7 @@ and wilt swear, As the Lord lives, in truth, in judgment, and in righteousness; 
 [https://torahapp.org/share/book/Jeremiah/r/4:3](https://torahapp.org/share/book/Jeremiah/r/4:3)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה לְאִ֤ישׁ יְהוּדָה֙ וְלִיר֣וּשָׁלַ֔͏ִם נִ֥ירוּ לָכֶ֖ם נִ֑יר וְאַֽל־תִּזְרְע֖וּ אֶל־קֹצִֽים׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה לְאִ֤ישׁ יְהוּדָה֙ וְלִיר֣וּשָׁלַ֔͏ִם נִ֥ירוּ לָכֶ֖ם נִ֑יר וְאַֽל־תִּזְרְע֖וּ אֶל־קֹצִֽים׃
 
 
 For thus says the Lord to the men of Yehuda and Yerushalayim, Break up your fallow ground, and sow not among thorns.
@@ -1003,7 +1003,7 @@ The lion is come up from his thicket, and the destroyer of nations is on his way
 [https://torahapp.org/share/book/Jeremiah/r/4:8](https://torahapp.org/share/book/Jeremiah/r/4:8)
 
 
-עַל־זֹ֛את חִגְר֥וּ שַׂקִּ֖ים סִפְד֣וּ וְהֵילִ֑ילוּ כִּ֥י לֹֽא־שָׁ֛ב חֲר֥וֹן אַף־יְהֹוָ֖ה מִמֶּֽנּוּ׃{פ}
+עַל־זֹ֛את חִגְר֥וּ שַׂקִּ֖ים סִפְד֣וּ וְהֵילִ֑ילוּ כִּ֥י לֹֽא־שָׁ֛ב חֲר֥וֹן אַף־יְהֹוָ֖ה מִמֶּֽנּוּ׃ {פ}
 
 
 For this gird on sackcloth, lament and howl: for the fierce anger of the Lord is not turned back from us.
@@ -1014,7 +1014,7 @@ For this gird on sackcloth, lament and howl: for the fierce anger of the Lord is
 [https://torahapp.org/share/book/Jeremiah/r/4:9](https://torahapp.org/share/book/Jeremiah/r/4:9)
 
 
-וְהָיָ֤ה בַיּוֹם־הַהוּא֙ נְאֻם־יְהֹוָ֔ה יֹאבַ֥ד לֵב־הַמֶּ֖לֶךְ וְלֵ֣ב הַשָּׂרִ֑ים וְנָשַׁ֙מּוּ֙ הַכֹּ֣הֲנִ֔ים וְהַנְּבִאִ֖ים יִתְמָֽהוּ׃{ס}
+וְהָיָ֤ה בַיּוֹם־הַהוּא֙ נְאֻם־יְהֹוָ֔ה יֹאבַ֥ד לֵב־הַמֶּ֖לֶךְ וְלֵ֣ב הַשָּׂרִ֑ים וְנָשַׁ֙מּוּ֙ הַכֹּ֣הֲנִ֔ים וְהַנְּבִאִ֖ים יִתְמָֽהוּ׃ {ס}
 
 
 And it shall come to pass on that day, says the Lord, that the heart of the king shall fail, and the heart of the princes; and the priests shall be astonished, and the prophets shall wonder.
@@ -1025,7 +1025,7 @@ And it shall come to pass on that day, says the Lord, that the heart of the king
 [https://torahapp.org/share/book/Jeremiah/r/4:10](https://torahapp.org/share/book/Jeremiah/r/4:10)
 
 
-וָֽאֹמַ֞ר אֲהָ֣הּ**׀** אֲדֹנָ֣י יֱהֹוִ֗ה אָכֵן֩ הַשֵּׁ֨א הִשֵּׁ֜אתָ לָעָ֤ם הַזֶּה֙ וְלִירוּשָׁלַ֣͏ִם לֵאמֹ֔ר שָׁל֖וֹם יִהְיֶ֣ה לָכֶ֑ם וְנָגְעָ֥ה חֶ֖רֶב עַד־הַנָּֽפֶשׁ׃
+וָֽאֹמַ֞ר אֲהָ֣הּ **׀** אֲדֹנָ֣י יֱהֹוִ֗ה אָכֵן֩ הַשֵּׁ֨א הִשֵּׁ֜אתָ לָעָ֤ם הַזֶּה֙ וְלִירוּשָׁלַ֣͏ִם לֵאמֹ֔ר שָׁל֖וֹם יִהְיֶ֣ה לָכֶ֑ם וְנָגְעָ֥ה חֶ֖רֶב עַד־הַנָּֽפֶשׁ׃
 
 
 Then said I, Ah, Lord God surely Thou hast greatly deceived this people and Yerushalayim, saying, You shall have peace; whereas the sword reaches to the soul.
@@ -1058,7 +1058,7 @@ but a wind stronger than those shall come for me: now also will I give sentence 
 [https://torahapp.org/share/book/Jeremiah/r/4:13](https://torahapp.org/share/book/Jeremiah/r/4:13)
 
 
-הִנֵּ֣ה**׀** כַּעֲנָנִ֣ים יַעֲלֶ֗ה וְכַסּוּפָה֙ מַרְכְּבוֹתָ֔יו קַלּ֥וּ מִנְּשָׁרִ֖ים סוּסָ֑יו א֥וֹי לָ֖נוּ כִּ֥י שֻׁדָּֽדְנוּ׃
+הִנֵּ֣ה **׀** כַּעֲנָנִ֣ים יַעֲלֶ֗ה וְכַסּוּפָה֙ מַרְכְּבוֹתָ֔יו קַלּ֥וּ מִנְּשָׁרִ֖ים סוּסָ֑יו א֥וֹי לָ֖נוּ כִּ֥י שֻׁדָּֽדְנוּ׃
 
 
 Behold, he shall come up as clouds, and his chariots shall be as a storm wind: his horses are swifter than eagles. Woe to us! for we are ruined.
@@ -1113,7 +1113,7 @@ As keepers of a field, are they against her round about; because she has been re
 [https://torahapp.org/share/book/Jeremiah/r/4:18](https://torahapp.org/share/book/Jeremiah/r/4:18)
 
 
-דַּרְכֵּךְ֙ וּמַ֣עֲלָלַ֔יִךְ עָשׂ֥וֹ אֵ֖לֶּה לָ֑ךְ זֹ֤את רָעָתֵךְ֙ כִּ֣י מָ֔ר כִּ֥י נָגַ֖ע עַד־לִבֵּֽךְ׃{פ}
+דַּרְכֵּךְ֙ וּמַ֣עֲלָלַ֔יִךְ עָשׂ֥וֹ אֵ֖לֶּה לָ֑ךְ זֹ֤את רָעָתֵךְ֙ כִּ֣י מָ֔ר כִּ֥י נָגַ֖ע עַד־לִבֵּֽךְ׃ {פ}
 
 
 Thy way and thy doings have brought these things upon thee; this is thy wickedness, and it is bitter; it reaches to thy heart.
@@ -1124,7 +1124,7 @@ Thy way and thy doings have brought these things upon thee; this is thy wickedne
 [https://torahapp.org/share/book/Jeremiah/r/4:19](https://torahapp.org/share/book/Jeremiah/r/4:19)
 
 
-מֵעַ֣י**׀** מֵעַ֨י׀[אוֹחִ֜ילָה] (אחולה) קִיר֥וֹת לִבִּ֛י הֹמֶה־לִּ֥י לִבִּ֖י לֹ֣א אַחֲרִ֑שׁ כִּ֣י ק֤וֹל שׁוֹפָר֙ (שמעתי) [שָׁמַ֣עַתְּ] נַפְשִׁ֔י תְּרוּעַ֖ת מִלְחָמָֽה׃
+מֵעַ֣י **׀** מֵעַ֨י ׀ [אוֹחִ֜ילָה] (אחולה) קִיר֥וֹת לִבִּ֛י הֹמֶה־לִּ֥י לִבִּ֖י לֹ֣א אַחֲרִ֑שׁ כִּ֣י ק֤וֹל שׁוֹפָר֙ (שמעתי) [שָׁמַ֣עַתְּ] נַפְשִׁ֔י תְּרוּעַ֖ת מִלְחָמָֽה׃
 
 
 My bowels, my bowels! I am shaken in the chambers of my heart; my heart moans within me; I cannot hold my peace, because thou hast heard, O my soul, the sound of the shofar, the alarm of war.
@@ -1146,7 +1146,7 @@ Destruction follows upon destruction; for the whole land is spoiled: suddenly ar
 [https://torahapp.org/share/book/Jeremiah/r/4:21](https://torahapp.org/share/book/Jeremiah/r/4:21)
 
 
-עַד־מָתַ֖י אֶרְאֶה־נֵּ֑ס אֶשְׁמְעָ֖ה ק֥וֹל שׁוֹפָֽר׃{פ}
+עַד־מָתַ֖י אֶרְאֶה־נֵּ֑ס אֶשְׁמְעָ֖ה ק֥וֹל שׁוֹפָֽר׃ {פ}
 
 
 How long shall I see the standard, and hear the sound of the shofar?
@@ -1157,7 +1157,7 @@ How long shall I see the standard, and hear the sound of the shofar?
 [https://torahapp.org/share/book/Jeremiah/r/4:22](https://torahapp.org/share/book/Jeremiah/r/4:22)
 
 
-כִּ֣י**׀** אֱוִ֣יל עַמִּ֗י אוֹתִי֙ לֹ֣א יָדָ֔עוּ בָּנִ֤ים סְכָלִים֙ הֵ֔מָּה וְלֹ֥א נְבוֹנִ֖ים הֵ֑מָּה חֲכָמִ֥ים הֵ֙מָּה֙ לְהָרַ֔ע וּלְהֵיטִ֖יב לֹ֥א יָדָֽעוּ׃
+כִּ֣י **׀** אֱוִ֣יל עַמִּ֗י אוֹתִי֙ לֹ֣א יָדָ֔עוּ בָּנִ֤ים סְכָלִים֙ הֵ֔מָּה וְלֹ֥א נְבוֹנִ֖ים הֵ֑מָּה חֲכָמִ֥ים הֵ֙מָּה֙ לְהָרַ֔ע וּלְהֵיטִ֖יב לֹ֥א יָדָֽעוּ׃
 
 
 For my people is foolish, they do not know me; they are sottish children, and they have no understanding: they are wise to do evil, but to do good they have no knowledge.
@@ -1201,7 +1201,7 @@ I beheld, and, lo, there was no man, and all the birds of the sky were fled.
 [https://torahapp.org/share/book/Jeremiah/r/4:26](https://torahapp.org/share/book/Jeremiah/r/4:26)
 
 
-רָאִ֕יתִי וְהִנֵּ֥ה הַכַּרְמֶ֖ל הַמִּדְבָּ֑ר וְכׇל־עָרָ֗יו נִתְּצוּ֙ מִפְּנֵ֣י יְהֹוָ֔ה מִפְּנֵ֖י חֲר֥וֹן אַפּֽוֹ׃{ס}
+רָאִ֕יתִי וְהִנֵּ֥ה הַכַּרְמֶ֖ל הַמִּדְבָּ֑ר וְכׇל־עָרָ֗יו נִתְּצוּ֙ מִפְּנֵ֣י יְהֹוָ֔ה מִפְּנֵ֖י חֲר֥וֹן אַפּֽוֹ׃ {ס}
 
 
 I beheld, and, lo, the fruitful place was a wilderness, and all its cities were broken down, at the presence of the Lord, and by his fierce anger.
@@ -1256,7 +1256,7 @@ And thou, O ruined one, what wilt thou do? Though thou clothest thyself with cri
 [https://torahapp.org/share/book/Jeremiah/r/4:31](https://torahapp.org/share/book/Jeremiah/r/4:31)
 
 
-כִּי֩ ק֨וֹל כְּחוֹלָ֜ה שָׁמַ֗עְתִּי צָרָה֙ כְּמַבְכִּירָ֔ה ק֧וֹל בַּת־צִיּ֛וֹן תִּתְיַפֵּ֖חַ תְּפָרֵ֣שׂ כַּפֶּ֑יהָ אֽוֹי־נָ֣א לִ֔י כִּֽי־עָיְפָ֥ה נַפְשִׁ֖י לְהֹרְגִֽים׃{פ}
+כִּי֩ ק֨וֹל כְּחוֹלָ֜ה שָׁמַ֗עְתִּי צָרָה֙ כְּמַבְכִּירָ֔ה ק֧וֹל בַּת־צִיּ֛וֹן תִּתְיַפֵּ֖חַ תְּפָרֵ֣שׂ כַּפֶּ֑יהָ אֽוֹי־נָ֣א לִ֔י כִּֽי־עָיְפָ֥ה נַפְשִׁ֖י לְהֹרְגִֽים׃ {פ}
 
 
 For I have heard a voice as of a woman in travail, the anguish as of her that brings forth her first child, the voice of the daughter of Żiyyon, sobbing and spreading out her hands, saying, Woe is me, now! for my soul faints before the slayers.
@@ -1358,7 +1358,7 @@ They were up betimes like well fed horses; every one neighed after his neighbour
 [https://torahapp.org/share/book/Jeremiah/r/5:9](https://torahapp.org/share/book/Jeremiah/r/5:9)
 
 
-הַעַל־אֵ֥לֶּה לֽוֹא־אֶפְקֹ֖ד נְאֻם־יְהֹוָ֑ה וְאִם֙ בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃{ס}
+הַעַל־אֵ֥לֶּה לֽוֹא־אֶפְקֹ֖ד נְאֻם־יְהֹוָ֑ה וְאִם֙ בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃ {ס}
 
 
 Shall I not punish for these things? says the Lord: and shall not my soul be avenged on such a nation as this?
@@ -1402,7 +1402,7 @@ They have belied the Lord, and said, It is not he; neither shall evil come upon 
 [https://torahapp.org/share/book/Jeremiah/r/5:13](https://torahapp.org/share/book/Jeremiah/r/5:13)
 
 
-וְהַנְּבִיאִים֙ יִהְי֣וּ לְר֔וּחַ וְהַדִּבֵּ֖ר אֵ֣ין בָּהֶ֑ם כֹּ֥ה יֵעָשֶׂ֖ה לָהֶֽם׃{ס}
+וְהַנְּבִיאִים֙ יִהְי֣וּ לְר֔וּחַ וְהַדִּבֵּ֖ר אֵ֣ין בָּהֶ֑ם כֹּ֥ה יֵעָשֶׂ֖ה לָהֶֽם׃ {ס}
 
 
 And the prophets shall become wind, and the word is not in them: thus shall it be done to them.
@@ -1424,7 +1424,7 @@ Wherefore thus says the Lord God of hosts, Because you speak this word, behold, 
 [https://torahapp.org/share/book/Jeremiah/r/5:15](https://torahapp.org/share/book/Jeremiah/r/5:15)
 
 
-הִנְנִ֣י מֵבִיא֩ עֲלֵיכֶ֨ם גּ֧וֹי מִמֶּרְחָ֛ק בֵּ֥ית יִשְׂרָאֵ֖ל נְאֻם־יְהֹוָ֑ה גּ֣וֹי**׀** אֵיתָ֣ן ה֗וּא גּ֤וֹי מֵֽעוֹלָם֙ ה֔וּא גּ֚וֹי לֹא־תֵדַ֣ע לְשֹׁנ֔וֹ וְלֹ֥א תִשְׁמַ֖ע מַה־יְדַבֵּֽר׃
+הִנְנִ֣י מֵבִיא֩ עֲלֵיכֶ֨ם גּ֧וֹי מִמֶּרְחָ֛ק בֵּ֥ית יִשְׂרָאֵ֖ל נְאֻם־יְהֹוָ֑ה גּ֣וֹי **׀** אֵיתָ֣ן ה֗וּא גּ֤וֹי מֵֽעוֹלָם֙ ה֔וּא גּ֚וֹי לֹא־תֵדַ֣ע לְשֹׁנ֔וֹ וְלֹ֥א תִשְׁמַ֖ע מַה־יְדַבֵּֽר׃
 
 
 Lo, I will bring a nation upon you from far, O house of Yisra᾽el, says the Lord: it is a mighty nation, it is an ancient nation, a nation whose language thou knowst not, neither dost thou understand what they say.
@@ -1468,7 +1468,7 @@ Nevertheless in those days, says the Lord, I will not make a full end with you.
 [https://torahapp.org/share/book/Jeremiah/r/5:19](https://torahapp.org/share/book/Jeremiah/r/5:19)
 
 
-וְהָיָה֙ כִּ֣י תֹאמְר֔וּ תַּ֣חַת מֶ֗ה עָשָׂ֨ה יְהֹוָ֧ה אֱלֹהֵ֛ינוּ לָ֖נוּ אֶת־כׇּל־אֵ֑לֶּה וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם כַּאֲשֶׁ֨ר עֲזַבְתֶּ֤ם אוֹתִי֙ וַתַּעַבְד֞וּ אֱלֹהֵ֤י נֵכָר֙ בְּאַרְצְכֶ֔ם כֵּ֚ן תַּעַבְד֣וּ זָרִ֔ים בְּאֶ֖רֶץ לֹ֥א לָכֶֽם׃{פ}
+וְהָיָה֙ כִּ֣י תֹאמְר֔וּ תַּ֣חַת מֶ֗ה עָשָׂ֨ה יְהֹוָ֧ה אֱלֹהֵ֛ינוּ לָ֖נוּ אֶת־כׇּל־אֵ֑לֶּה וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם כַּאֲשֶׁ֨ר עֲזַבְתֶּ֤ם אוֹתִי֙ וַתַּעַבְד֞וּ אֱלֹהֵ֤י נֵכָר֙ בְּאַרְצְכֶ֔ם כֵּ֚ן תַּעַבְד֣וּ זָרִ֔ים בְּאֶ֖רֶץ לֹ֥א לָכֶֽם׃ {פ}
 
 
 And it shall come to pass, when you shall say, Why does the Lord our God do all these things to us? then shalt thou answer them, As you have forsaken me, and served strange gods in your land, so shall you serve strangers in a land that is not yours.
@@ -1578,7 +1578,7 @@ They are grown fat, and sleek: yea, they overpass in deeds of wickedness: they j
 [https://torahapp.org/share/book/Jeremiah/r/5:29](https://torahapp.org/share/book/Jeremiah/r/5:29)
 
 
-הַעַל־אֵ֥לֶּה לֹֽא־אֶפְקֹ֖ד נְאֻם־יְהֹוָ֑ה אִ֚ם בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃{ס}
+הַעַל־אֵ֥לֶּה לֹֽא־אֶפְקֹ֖ד נְאֻם־יְהֹוָ֑ה אִ֚ם בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃ {ס}
 
 
 Shall I not punish for these things? says the Lord: shall not my soul be avenged on such a nation as this?
@@ -1614,7 +1614,7 @@ the prophets prophesy falsely, and the priests bear rule by their means; and my 
 [https://torahapp.org/share/book/Jeremiah/r/6:1](https://torahapp.org/share/book/Jeremiah/r/6:1)
 
 
-הָעִ֣זוּ**׀** בְּנֵ֣י בִנְיָמִ֗ן מִקֶּ֙רֶב֙ יְר֣וּשָׁלַ֔͏ִם וּבִתְק֙וֹעַ֙ תִּקְע֣וּ שׁוֹפָ֔ר וְעַל־בֵּ֥ית הַכֶּ֖רֶם שְׂא֣וּ מַשְׂאֵ֑ת כִּ֥י רָעָ֛ה נִשְׁקְפָ֥ה מִצָּפ֖וֹן וְשֶׁ֥בֶר גָּדֽוֹל׃
+הָעִ֣זוּ **׀** בְּנֵ֣י בִנְיָמִ֗ן מִקֶּ֙רֶב֙ יְר֣וּשָׁלַ֔͏ִם וּבִתְק֙וֹעַ֙ תִּקְע֣וּ שׁוֹפָ֔ר וְעַל־בֵּ֥ית הַכֶּ֖רֶם שְׂא֣וּ מַשְׂאֵ֑ת כִּ֥י רָעָ֛ה נִשְׁקְפָ֥ה מִצָּפ֖וֹן וְשֶׁ֥בֶר גָּדֽוֹל׃
 
 
 O children of Binyamin, flee for safety out of the midst of Yerushalayim, and blow the shofar in Teqoa, and set up a beacon in Bet-hakkerem: for evil appears out of the north, and great destruction.
@@ -1658,7 +1658,7 @@ Prepare war against her; arise, and let us go up at noon. Woe to us! for the day
 [https://torahapp.org/share/book/Jeremiah/r/6:5](https://torahapp.org/share/book/Jeremiah/r/6:5)
 
 
-ק֚וּמוּ וְנַעֲלֶ֣ה בַלָּ֔יְלָה וְנַשְׁחִ֖יתָה אַרְמְנוֹתֶֽיהָ׃{פ}
+ק֚וּמוּ וְנַעֲלֶ֣ה בַלָּ֔יְלָה וְנַשְׁחִ֖יתָה אַרְמְנוֹתֶֽיהָ׃ {פ}
 
 
 Arise, and let us go by night, and let us destroy her palaces.
@@ -1691,7 +1691,7 @@ As a well keeps its water fresh, so she keeps fresh her wickedness: violence and
 [https://torahapp.org/share/book/Jeremiah/r/6:8](https://torahapp.org/share/book/Jeremiah/r/6:8)
 
 
-הִוָּֽסְרִי֙ יְר֣וּשָׁלַ֔͏ִם פֶּן־תֵּקַ֥ע נַפְשִׁ֖י מִמֵּ֑ךְ פֶּן־אֲשִׂימֵ֣ךְ שְׁמָמָ֔ה אֶ֖רֶץ ל֥וֹא נוֹשָֽׁבָה׃{פ}
+הִוָּֽסְרִי֙ יְר֣וּשָׁלַ֔͏ִם פֶּן־תֵּקַ֥ע נַפְשִׁ֖י מִמֵּ֑ךְ פֶּן־אֲשִׂימֵ֣ךְ שְׁמָמָ֔ה אֶ֖רֶץ ל֥וֹא נוֹשָֽׁבָה׃ {פ}
 
 
 Be thou instructed, O Yerushalayim, lest my soul depart from thee; lest I make thee desolate, a land not inhabited.
@@ -1724,7 +1724,7 @@ To whom shall I speak, and give warning, that they may hear? behold, their ear i
 [https://torahapp.org/share/book/Jeremiah/r/6:11](https://torahapp.org/share/book/Jeremiah/r/6:11)
 
 
-וְאֵת֩ חֲמַ֨ת יְהֹוָ֤ה׀מָלֵ֙אתִי֙ נִלְאֵ֣יתִי הָכִ֔יל שְׁפֹ֤ךְ עַל־עוֹלָל֙ בַּח֔וּץ וְעַ֛ל ס֥וֹד בַּחוּרִ֖ים יַחְדָּ֑ו כִּֽי־גַם־אִ֤ישׁ עִם־אִשָּׁה֙ יִלָּכֵ֔דוּ זָקֵ֖ן עִם־מְלֵ֥א יָמִֽים׃
+וְאֵת֩ חֲמַ֨ת יְהֹוָ֤ה ׀ מָלֵ֙אתִי֙ נִלְאֵ֣יתִי הָכִ֔יל שְׁפֹ֤ךְ עַל־עוֹלָל֙ בַּח֔וּץ וְעַ֛ל ס֥וֹד בַּחוּרִ֖ים יַחְדָּ֑ו כִּֽי־גַם־אִ֤ישׁ עִם־אִשָּׁה֙ יִלָּכֵ֔דוּ זָקֵ֖ן עִם־מְלֵ֥א יָמִֽים׃
 
 
 Therefore I am full of the fury of the Lord; I am weary of holding it in: I will pour it out upon the infants in the street, and upon the assembly of young men together: for even the husband with the wife shall be taken, the aged with him that is full of days.
@@ -1757,7 +1757,7 @@ For from the least of them even to the greatest of them everyone is greedy for g
 [https://torahapp.org/share/book/Jeremiah/r/6:14](https://torahapp.org/share/book/Jeremiah/r/6:14)
 
 
-וַֽיְרַפְּא֞וּ אֶת־שֶׁ֤בֶר עַמִּי֙ עַל־נְקַלָּ֔ה לֵאמֹ֖ר שָׁל֣וֹם׀שָׁל֑וֹם וְאֵ֖ין שָׁלֽוֹם׃
+וַֽיְרַפְּא֞וּ אֶת־שֶׁ֤בֶר עַמִּי֙ עַל־נְקַלָּ֔ה לֵאמֹ֖ר שָׁל֣וֹם ׀ שָׁל֑וֹם וְאֵ֖ין שָׁלֽוֹם׃
 
 
 They have healed the hurt of the daughter of my people superficially, saying, Peace, peace; when there is no peace.
@@ -1768,7 +1768,7 @@ They have healed the hurt of the daughter of my people superficially, saying, Pe
 [https://torahapp.org/share/book/Jeremiah/r/6:15](https://torahapp.org/share/book/Jeremiah/r/6:15)
 
 
-הֹבִ֕ישׁוּ כִּ֥י תוֹעֵבָ֖ה עָשׂ֑וּ גַּם־בּ֣וֹשׁ לֹֽא־יֵב֗וֹשׁוּ גַּם־הַכְלִים֙ לֹ֣א יָדָ֔עוּ לָכֵ֞ן יִפְּל֧וּ בַנֹּפְלִ֛ים בְּעֵת־פְּקַדְתִּ֥ים יִכָּשְׁל֖וּ אָמַ֥ר יְהֹוָֽה׃{ס}
+הֹבִ֕ישׁוּ כִּ֥י תוֹעֵבָ֖ה עָשׂ֑וּ גַּם־בּ֣וֹשׁ לֹֽא־יֵב֗וֹשׁוּ גַּם־הַכְלִים֙ לֹ֣א יָדָ֔עוּ לָכֵ֞ן יִפְּל֧וּ בַנֹּפְלִ֛ים בְּעֵת־פְּקַדְתִּ֥ים יִכָּשְׁל֖וּ אָמַ֥ר יְהֹוָֽה׃ {ס}
 
 
 They should have been ashamed when they had committed abomination; but they were not at all ashamed, neither could they blush: therefore they shall fall among the fallen: at the time that I punish them they shall stumble, says the Lord.
@@ -1779,7 +1779,7 @@ They should have been ashamed when they had committed abomination; but they were
 [https://torahapp.org/share/book/Jeremiah/r/6:16](https://torahapp.org/share/book/Jeremiah/r/6:16)
 
 
-כֹּ֣ה אָמַ֣ר יְהֹוָ֡ה עִמְדוּ֩ עַל־דְּרָכִ֨ים וּרְא֜וּ וְשַׁאֲל֣וּ**׀** לִנְתִב֣וֹת עוֹלָ֗ם אֵי־זֶ֨ה דֶ֤רֶךְ הַטּוֹב֙ וּלְכוּ־בָ֔הּ וּמִצְא֥וּ מַרְגּ֖וֹעַ לְנַפְשְׁכֶ֑ם וַיֹּאמְר֖וּ לֹ֥א נֵלֵֽךְ׃
+כֹּ֣ה אָמַ֣ר יְהֹוָ֡ה עִמְדוּ֩ עַל־דְּרָכִ֨ים וּרְא֜וּ וְשַׁאֲל֣וּ **׀** לִנְתִב֣וֹת עוֹלָ֗ם אֵי־זֶ֨ה דֶ֤רֶךְ הַטּוֹב֙ וּלְכוּ־בָ֔הּ וּמִצְא֥וּ מַרְגּ֖וֹעַ לְנַפְשְׁכֶ֑ם וַיֹּאמְר֖וּ לֹ֥א נֵלֵֽךְ׃
 
 
 Thus says the Lord, Stand on the highways, and see, and ask for the old paths, where the good way is, and walk upon it, and you shall find rest for your souls. But they said, We will not walk therein.
@@ -1834,7 +1834,7 @@ To what purpose comes incense to me from Sheva, and the sweet cane from a far co
 [https://torahapp.org/share/book/Jeremiah/r/6:21](https://torahapp.org/share/book/Jeremiah/r/6:21)
 
 
-לָכֵ֗ן כֹּ֚ה אָמַ֣ר יְהֹוָ֔ה הִנְנִ֥י נֹתֵ֛ן אֶל־הָעָ֥ם הַזֶּ֖ה מִכְשֹׁלִ֑ים וְכָ֣שְׁלוּ בָ֠ם אָב֨וֹת וּבָנִ֥ים יַחְדָּ֛ו שָׁכֵ֥ן וְרֵע֖וֹ (יאבדו) [וְאָבָֽדוּ]׃{פ}
+לָכֵ֗ן כֹּ֚ה אָמַ֣ר יְהֹוָ֔ה הִנְנִ֥י נֹתֵ֛ן אֶל־הָעָ֥ם הַזֶּ֖ה מִכְשֹׁלִ֑ים וְכָ֣שְׁלוּ בָ֠ם אָב֨וֹת וּבָנִ֥ים יַחְדָּ֛ו שָׁכֵ֥ן וְרֵע֖וֹ (יאבדו) [וְאָבָֽדוּ]׃ {פ}
 
 
 Therefore thus says the Lord, Behold, I will lay stumblingblocks before this people, and the fathers and the sons together shall fall upon them; the neighbour and his friend shall perish.
@@ -1933,7 +1933,7 @@ The bellows blow fiercely, the lead is consumed by the fire; but the founder mel
 [https://torahapp.org/share/book/Jeremiah/r/6:30](https://torahapp.org/share/book/Jeremiah/r/6:30)
 
 
-כֶּ֣סֶף נִמְאָ֔ס קָרְא֖וּ לָהֶ֑ם כִּֽי־מָאַ֥ס יְהֹוָ֖ה בָּהֶֽם׃{פ}
+כֶּ֣סֶף נִמְאָ֔ס קָרְא֖וּ לָהֶ֑ם כִּֽי־מָאַ֥ס יְהֹוָ֖ה בָּהֶֽם׃ {פ}
 
 
 Base silver shall they be called, for the Lord has rejected them.
@@ -1958,7 +1958,7 @@ The word that came to Yirmeyahu from the Lord, saying,
 [https://torahapp.org/share/book/Jeremiah/r/7:2](https://torahapp.org/share/book/Jeremiah/r/7:2)
 
 
-עֲמֹ֗ד בְּשַׁ֙עַר֙ בֵּ֣ית יְהֹוָ֔ה וְקָרָ֣אתָ שָּׁ֔ם אֶת־הַדָּבָ֖ר הַזֶּ֑ה וְאָמַרְתָּ֞ שִׁמְע֣וּ דְבַר־יְהֹוָ֗ה כׇּל־יְהוּדָה֙ הַבָּאִים֙ בַּשְּׁעָרִ֣ים הָאֵ֔לֶּה לְהִֽשְׁתַּחֲוֺ֖ת לַיהֹוָֽה׃{ס}
+עֲמֹ֗ד בְּשַׁ֙עַר֙ בֵּ֣ית יְהֹוָ֔ה וְקָרָ֣אתָ שָּׁ֔ם אֶת־הַדָּבָ֖ר הַזֶּ֑ה וְאָמַרְתָּ֞ שִׁמְע֣וּ דְבַר־יְהֹוָ֗ה כׇּל־יְהוּדָה֙ הַבָּאִים֙ בַּשְּׁעָרִ֣ים הָאֵ֔לֶּה לְהִֽשְׁתַּחֲוֺ֖ת לַיהֹוָֽה׃ {ס}
 
 
 Stand in the gate of the Lord’s house, and proclaim there this word, and say, Hear the word of the Lord, all Yehuda, that enter in at these gates to worship the Lord.
@@ -2035,7 +2035,7 @@ Behold, you trust in lying words, that cannot profit.
 [https://torahapp.org/share/book/Jeremiah/r/7:9](https://torahapp.org/share/book/Jeremiah/r/7:9)
 
 
-הֲגָנֹ֤ב׀רָצֹ֙חַ֙ וְֽנָאֹ֔ף וְהִשָּׁבֵ֥עַ לַשֶּׁ֖קֶר וְקַטֵּ֣ר לַבָּ֑עַל וְהָלֹ֗ךְ אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים אֲשֶׁ֥ר לֹֽא־יְדַעְתֶּֽם׃
+הֲגָנֹ֤ב ׀ רָצֹ֙חַ֙ וְֽנָאֹ֔ף וְהִשָּׁבֵ֥עַ לַשֶּׁ֖קֶר וְקַטֵּ֣ר לַבָּ֑עַל וְהָלֹ֗ךְ אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים אֲשֶׁ֥ר לֹֽא־יְדַעְתֶּֽם׃
 
 
 Will you steal, murder, and commit adultery, and swear falsely, and burn incense to the Ba῾al, and walk after other gods whom you know not;
@@ -2090,7 +2090,7 @@ And now, because you have done all these deeds, says the Lord, and though I spok
 [https://torahapp.org/share/book/Jeremiah/r/7:14](https://torahapp.org/share/book/Jeremiah/r/7:14)
 
 
-וְעָשִׂ֜יתִי לַבַּ֣יִת**׀** אֲשֶׁ֧ר נִֽקְרָא־שְׁמִ֣י עָלָ֗יו אֲשֶׁ֤ר אַתֶּם֙ בֹּטְחִ֣ים בּ֔וֹ וְלַ֨מָּק֔וֹם אֲשֶׁר־נָתַ֥תִּי לָכֶ֖ם וְלַאֲבוֹתֵיכֶ֑ם כַּאֲשֶׁ֥ר עָשִׂ֖יתִי לְשִׁלֽוֹ׃
+וְעָשִׂ֜יתִי לַבַּ֣יִת **׀** אֲשֶׁ֧ר נִֽקְרָא־שְׁמִ֣י עָלָ֗יו אֲשֶׁ֤ר אַתֶּם֙ בֹּטְחִ֣ים בּ֔וֹ וְלַ֨מָּק֔וֹם אֲשֶׁר־נָתַ֥תִּי לָכֶ֖ם וְלַאֲבוֹתֵיכֶ֑ם כַּאֲשֶׁ֥ר עָשִׂ֖יתִי לְשִׁלֽוֹ׃
 
 
 therefore will I do to this house, which is called by my name, and in which you trust, and to the place which I gave to you and to your fathers, as I have done to Shilo.
@@ -2101,7 +2101,7 @@ therefore will I do to this house, which is called by my name, and in which you 
 [https://torahapp.org/share/book/Jeremiah/r/7:15](https://torahapp.org/share/book/Jeremiah/r/7:15)
 
 
-וְהִשְׁלַכְתִּ֥י אֶתְכֶ֖ם מֵעַ֣ל פָּנָ֑י כַּאֲשֶׁ֤ר הִשְׁלַ֙כְתִּי֙ אֶת־כׇּל־אֲחֵיכֶ֔ם אֵ֖ת כׇּל־זֶ֥רַע אֶפְרָֽיִם׃{פ}
+וְהִשְׁלַכְתִּ֥י אֶתְכֶ֖ם מֵעַ֣ל פָּנָ֑י כַּאֲשֶׁ֤ר הִשְׁלַ֙כְתִּי֙ אֶת־כׇּל־אֲחֵיכֶ֔ם אֵ֖ת כׇּל־זֶ֥רַע אֶפְרָֽיִם׃ {פ}
 
 
 And I will cast you out of my sight, as I have cast out all your brethren, the whole seed of Efrayim.
@@ -2112,7 +2112,7 @@ And I will cast you out of my sight, as I have cast out all your brethren, the w
 [https://torahapp.org/share/book/Jeremiah/r/7:16](https://torahapp.org/share/book/Jeremiah/r/7:16)
 
 
-וְאַתָּ֞ה אַל־תִּתְפַּלֵּ֣ל**׀** בְּעַד־הָעָ֣ם הַזֶּ֗ה וְאַל־תִּשָּׂ֧א בַעֲדָ֛ם רִנָּ֥ה וּתְפִלָּ֖ה וְאַל־תִּפְגַּע־בִּ֑י כִּֽי־אֵינֶ֥נִּי שֹׁמֵ֖עַ אֹתָֽךְ׃
+וְאַתָּ֞ה אַל־תִּתְפַּלֵּ֣ל **׀** בְּעַד־הָעָ֣ם הַזֶּ֗ה וְאַל־תִּשָּׂ֧א בַעֲדָ֛ם רִנָּ֥ה וּתְפִלָּ֖ה וְאַל־תִּפְגַּע־בִּ֑י כִּֽי־אֵינֶ֥נִּי שֹׁמֵ֖עַ אֹתָֽךְ׃
 
 
 Therefore pray not thou for this people, neither lift up cry nor prayer for them, neither make intercession to me: for I will not hear thee.
@@ -2156,7 +2156,7 @@ Do they provoke me to anger? says the Lord: do they not provoke themselves to th
 [https://torahapp.org/share/book/Jeremiah/r/7:20](https://torahapp.org/share/book/Jeremiah/r/7:20)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנֵּ֨ה אַפִּ֤י וַחֲמָתִי֙ נִתֶּ֙כֶת֙ אֶל־הַמָּק֣וֹם הַזֶּ֔ה עַל־הָאָדָם֙ וְעַל־הַבְּהֵמָ֔ה וְעַל־עֵ֥ץ הַשָּׂדֶ֖ה וְעַל־פְּרִ֣י הָאֲדָמָ֑ה וּבָעֲרָ֖ה וְלֹ֥א תִכְבֶּֽה׃{פ}
+לָכֵ֞ן כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנֵּ֨ה אַפִּ֤י וַחֲמָתִי֙ נִתֶּ֙כֶת֙ אֶל־הַמָּק֣וֹם הַזֶּ֔ה עַל־הָאָדָם֙ וְעַל־הַבְּהֵמָ֔ה וְעַל־עֵ֥ץ הַשָּׂדֶ֖ה וְעַל־פְּרִ֣י הָאֲדָמָ֑ה וּבָעֲרָ֖ה וְלֹ֥א תִכְבֶּֽה׃ {פ}
 
 
 Therefore thus says the Lord God; Behold, my anger and my fury shall be poured out upon this place, upon man, and upon beast, and upon the trees of the field, and upon the fruit of the ground; and it shall burn, and shall not be quenched.
@@ -2244,7 +2244,7 @@ Therefore thou shalt speak all these words to them; but they will not hearken to
 [https://torahapp.org/share/book/Jeremiah/r/7:28](https://torahapp.org/share/book/Jeremiah/r/7:28)
 
 
-וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם זֶ֤ה הַגּוֹי֙ אֲשֶׁ֣ר לֽוֹא־שָׁמְע֗וּ בְּקוֹל֙ יְהֹוָ֣ה אֱלֹהָ֔יו וְלֹ֥א לָקְח֖וּ מוּסָ֑ר אָֽבְדָה֙ הָאֱמוּנָ֔ה וְנִכְרְתָ֖ה מִפִּיהֶֽם׃{ס}
+וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם זֶ֤ה הַגּוֹי֙ אֲשֶׁ֣ר לֽוֹא־שָׁמְע֗וּ בְּקוֹל֙ יְהֹוָ֣ה אֱלֹהָ֔יו וְלֹ֥א לָקְח֖וּ מוּסָ֑ר אָֽבְדָה֙ הָאֱמוּנָ֔ה וְנִכְרְתָ֖ה מִפִּיהֶֽם׃ {ס}
 
 
 But thou shalt say to them, This is a nation that does not obey the voice of the Lord their God, nor does it receive correction: truthfulness is perished, and is cut off from their mouth.
@@ -2277,7 +2277,7 @@ For the children of Yehuda have done evil in my sight, says the Lord: they have 
 [https://torahapp.org/share/book/Jeremiah/r/7:31](https://torahapp.org/share/book/Jeremiah/r/7:31)
 
 
-וּבָנ֞וּ בָּמ֣וֹת הַתֹּ֗פֶת אֲשֶׁר֙ בְּגֵ֣יא בֶן־הִנֹּ֔ם לִשְׂרֹ֛ף אֶת־בְּנֵיהֶ֥ם וְאֶת־בְּנֹתֵיהֶ֖ם בָּאֵ֑שׁ אֲשֶׁר֙ לֹ֣א צִוִּ֔יתִי וְלֹ֥א עָלְתָ֖ה עַל־לִבִּֽי׃{פ}
+וּבָנ֞וּ בָּמ֣וֹת הַתֹּ֗פֶת אֲשֶׁר֙ בְּגֵ֣יא בֶן־הִנֹּ֔ם לִשְׂרֹ֛ף אֶת־בְּנֵיהֶ֥ם וְאֶת־בְּנֹתֵיהֶ֖ם בָּאֵ֑שׁ אֲשֶׁר֙ לֹ֣א צִוִּ֔יתִי וְלֹ֥א עָלְתָ֖ה עַל־לִבִּֽי׃ {פ}
 
 
 And they have built the high places of Tofet, which is in the valley of Ben-hinnom, to burn their sons and their daughters in the fire, which I did not command them, nor did it come into my heart.
@@ -2310,7 +2310,7 @@ And the carcasses of this people shall be food for the birds of the heaven, and 
 [https://torahapp.org/share/book/Jeremiah/r/7:34](https://torahapp.org/share/book/Jeremiah/r/7:34)
 
 
-וְהִשְׁבַּתִּ֣י**׀** מֵעָרֵ֣י יְהוּדָ֗ה וּמֵֽחֻצוֹת֙ יְר֣וּשָׁלַ֔͏ִם ק֤וֹל שָׂשׂוֹן֙ וְק֣וֹל שִׂמְחָ֔ה ק֥וֹל חָתָ֖ן וְק֣וֹל כַּלָּ֑ה כִּ֥י לְחׇרְבָּ֖ה תִּהְיֶ֥ה הָאָֽרֶץ׃
+וְהִשְׁבַּתִּ֣י **׀** מֵעָרֵ֣י יְהוּדָ֗ה וּמֵֽחֻצוֹת֙ יְר֣וּשָׁלַ֔͏ִם ק֤וֹל שָׂשׂוֹן֙ וְק֣וֹל שִׂמְחָ֔ה ק֥וֹל חָתָ֖ן וְק֣וֹל כַּלָּ֑ה כִּ֥י לְחׇרְבָּ֖ה תִּהְיֶ֥ה הָאָֽרֶץ׃
 
 
 Then will I cause to cease from the cities of Yehuda, and from the streets of Yerushalayim, the voice of mirth, and the voice of gladness, the voice of the bridegroom, and the voice of the bride: for the land shall be desolate.
@@ -2324,7 +2324,7 @@ Then will I cause to cease from the cities of Yehuda, and from the streets of Ye
 [https://torahapp.org/share/book/Jeremiah/r/8:1](https://torahapp.org/share/book/Jeremiah/r/8:1)
 
 
-בָּעֵ֣ת הַהִ֣יא נְאֻם־יְהֹוָ֡ה (ויציאו) [יוֹצִ֣יאוּ] אֶת־עַצְמ֣וֹת מַלְכֵי־יְהוּדָ֣ה וְאֶת־עַצְמוֹת־שָׂרָיו֩ וְאֶת־עַצְמ֨וֹת הַכֹּהֲנִ֜ים וְאֵ֣ת**׀** עַצְמ֣וֹת הַנְּבִיאִ֗ים וְאֵ֛ת עַצְמ֥וֹת יוֹשְׁבֵֽי־יְרוּשָׁלָ֖͏ִם מִקִּבְרֵיהֶֽם׃
+בָּעֵ֣ת הַהִ֣יא נְאֻם־יְהֹוָ֡ה (ויציאו) [יוֹצִ֣יאוּ] אֶת־עַצְמ֣וֹת מַלְכֵי־יְהוּדָ֣ה וְאֶת־עַצְמוֹת־שָׂרָיו֩ וְאֶת־עַצְמ֨וֹת הַכֹּהֲנִ֜ים וְאֵ֣ת **׀** עַצְמ֣וֹת הַנְּבִיאִ֗ים וְאֵ֛ת עַצְמ֥וֹת יוֹשְׁבֵֽי־יְרוּשָׁלָ֖͏ִם מִקִּבְרֵיהֶֽם׃
 
 
 At that time, says the Lord, they shall bring out the bones of the kings of Yehuda, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Yerushalayim, out of their graves:
@@ -2335,7 +2335,7 @@ At that time, says the Lord, they shall bring out the bones of the kings of Yehu
 [https://torahapp.org/share/book/Jeremiah/r/8:2](https://torahapp.org/share/book/Jeremiah/r/8:2)
 
 
-וּשְׁטָחוּם֩ לַשֶּׁ֨מֶשׁ וְלַיָּרֵ֜חַ וּלְכֹ֣ל**׀** צְבָ֣א הַשָּׁמַ֗יִם אֲשֶׁ֨ר אֲהֵב֜וּם וַאֲשֶׁ֤ר עֲבָדוּם֙ וַֽאֲשֶׁר֙ הָלְכ֣וּ אַחֲרֵיהֶ֔ם וַאֲשֶׁ֣ר דְּרָשׁ֔וּם וַאֲשֶׁ֥ר הִֽשְׁתַּחֲו֖וּ לָהֶ֑ם לֹ֤א יֵאָֽסְפוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִהְיֽוּ׃
+וּשְׁטָחוּם֩ לַשֶּׁ֨מֶשׁ וְלַיָּרֵ֜חַ וּלְכֹ֣ל **׀** צְבָ֣א הַשָּׁמַ֗יִם אֲשֶׁ֨ר אֲהֵב֜וּם וַאֲשֶׁ֤ר עֲבָדוּם֙ וַֽאֲשֶׁר֙ הָלְכ֣וּ אַחֲרֵיהֶ֔ם וַאֲשֶׁ֣ר דְּרָשׁ֔וּם וַאֲשֶׁ֥ר הִֽשְׁתַּחֲו֖וּ לָהֶ֑ם לֹ֤א יֵאָֽסְפוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִהְיֽוּ׃
 
 
 and they shall spread them before the sun, and the moon, and all the host of heaven, whom they have loved, and whom they have served, and after whom they have walked, and whom they have sought, and whom they have worshipped: they shall not be gathered, nor be buried; they shall be for dung upon the face of the earth.
@@ -2346,7 +2346,7 @@ and they shall spread them before the sun, and the moon, and all the host of hea
 [https://torahapp.org/share/book/Jeremiah/r/8:3](https://torahapp.org/share/book/Jeremiah/r/8:3)
 
 
-וְנִבְחַ֥ר מָ֙וֶת֙ מֵחַיִּ֔ים לְכֹ֗ל הַשְּׁאֵרִית֙ הַנִּשְׁאָרִ֔ים מִן־הַמִּשְׁפָּחָ֥ה הָרָעָ֖ה הַזֹּ֑את בְּכׇל־הַמְּקֹמ֤וֹת הַנִּשְׁאָרִים֙ אֲשֶׁ֣ר הִדַּחְתִּ֣ים שָׁ֔ם נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃{ס}
+וְנִבְחַ֥ר מָ֙וֶת֙ מֵחַיִּ֔ים לְכֹ֗ל הַשְּׁאֵרִית֙ הַנִּשְׁאָרִ֔ים מִן־הַמִּשְׁפָּחָ֥ה הָרָעָ֖ה הַזֹּ֑את בְּכׇל־הַמְּקֹמ֤וֹת הַנִּשְׁאָרִים֙ אֲשֶׁ֣ר הִדַּחְתִּ֣ים שָׁ֔ם נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃ {ס}
 
 
 And death shall be chosen rather than life by all the residue of those who remain of this evil family, who remain in all the places into which I have driven them, says the Lord of hosts.
@@ -2434,7 +2434,7 @@ Therefore will I give their wives to others, and their fields to those who shall
 [https://torahapp.org/share/book/Jeremiah/r/8:11](https://torahapp.org/share/book/Jeremiah/r/8:11)
 
 
-וַיְרַפּ֞וּ אֶת־שֶׁ֤בֶר בַּת־עַמִּי֙ עַל־נְקַלָּ֔ה לֵאמֹ֖ר שָׁל֣וֹם׀שָׁל֑וֹם וְאֵ֖ין שָׁלֽוֹם׃
+וַיְרַפּ֞וּ אֶת־שֶׁ֤בֶר בַּת־עַמִּי֙ עַל־נְקַלָּ֔ה לֵאמֹ֖ר שָׁל֣וֹם ׀ שָׁל֑וֹם וְאֵ֖ין שָׁלֽוֹם׃
 
 
 For they have healed the hurt of the daughter of my people superficially, saying, Peace, peace; when there is no peace.
@@ -2445,7 +2445,7 @@ For they have healed the hurt of the daughter of my people superficially, saying
 [https://torahapp.org/share/book/Jeremiah/r/8:12](https://torahapp.org/share/book/Jeremiah/r/8:12)
 
 
-הֹבִ֕שׁוּ כִּ֥י תוֹעֵבָ֖ה עָשׂ֑וּ גַּם־בּ֣וֹשׁ לֹֽא־יֵבֹ֗שׁוּ וְהִכָּלֵם֙ לֹ֣א יָדָ֔עוּ לָכֵ֞ן יִפְּל֣וּ בַנֹּפְלִ֗ים בְּעֵ֧ת פְּקֻדָּתָ֛ם יִכָּשְׁל֖וּ אָמַ֥ר יְהֹוָֽה׃{פ}
+הֹבִ֕שׁוּ כִּ֥י תוֹעֵבָ֖ה עָשׂ֑וּ גַּם־בּ֣וֹשׁ לֹֽא־יֵבֹ֗שׁוּ וְהִכָּלֵם֙ לֹ֣א יָדָ֔עוּ לָכֵ֞ן יִפְּל֣וּ בַנֹּפְלִ֗ים בְּעֵ֧ת פְּקֻדָּתָ֛ם יִכָּשְׁל֖וּ אָמַ֥ר יְהֹוָֽה׃ {פ}
 
 
 They should have been ashamed when they had committed abomination; but they were not at all ashamed, neither could they blush; therefore shall they fall among the fallen: in the time of their punishment they shall stumble, says the Lord.
@@ -2489,7 +2489,7 @@ We looked for peace, but no good came; and for a time of health, and behold terr
 [https://torahapp.org/share/book/Jeremiah/r/8:16](https://torahapp.org/share/book/Jeremiah/r/8:16)
 
 
-מִדָּ֤ן נִשְׁמַע֙ נַחְרַ֣ת סוּסָ֔יו מִקּוֹל֙ מִצְהֲל֣וֹת אַבִּירָ֔יו רָעֲשָׁ֖ה כׇּל־הָאָ֑רֶץ וַיָּב֗וֹאוּ וַיֹּֽאכְלוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֥שְׁבֵי בָֽהּ׃{פ}
+מִדָּ֤ן נִשְׁמַע֙ נַחְרַ֣ת סוּסָ֔יו מִקּוֹל֙ מִצְהֲל֣וֹת אַבִּירָ֔יו רָעֲשָׁ֖ה כׇּל־הָאָ֑רֶץ וַיָּב֗וֹאוּ וַיֹּֽאכְלוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֥שְׁבֵי בָֽהּ׃ {פ}
 
 
 The snorting of his horses is heard from Dan: the whole land trembles at the sound of the neighing of his strong ones; for they are come, and have devoured the land, and all that is in it; the city, and those who dwell therein.
@@ -2500,7 +2500,7 @@ The snorting of his horses is heard from Dan: the whole land trembles at the sou
 [https://torahapp.org/share/book/Jeremiah/r/8:17](https://torahapp.org/share/book/Jeremiah/r/8:17)
 
 
-כִּי֩ הִנְנִ֨י מְשַׁלֵּ֜חַ בָּכֶ֗ם נְחָשִׁים֙ צִפְעֹנִ֔ים אֲשֶׁ֥ר אֵין־לָהֶ֖ם לָ֑חַשׁ וְנִשְּׁכ֥וּ אֶתְכֶ֖ם נְאֻם־יְהֹוָֽה׃{ס}
+כִּי֩ הִנְנִ֨י מְשַׁלֵּ֜חַ בָּכֶ֗ם נְחָשִׁים֙ צִפְעֹנִ֔ים אֲשֶׁ֥ר אֵין־לָהֶ֖ם לָ֑חַשׁ וְנִשְּׁכ֥וּ אֶתְכֶ֖ם נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 For, behold, I will send venomous serpents among you, which will not be charmed, and they shall bite you, says the Lord.
@@ -2555,7 +2555,7 @@ For the hurt of the daughter of my people, I am broken; I am thrown into gloom: 
 [https://torahapp.org/share/book/Jeremiah/r/8:22](https://torahapp.org/share/book/Jeremiah/r/8:22)
 
 
-הַצֳּרִי֙ אֵ֣ין בְּגִלְעָ֔ד אִם־רֹפֵ֖א אֵ֣ין שָׁ֑ם כִּ֗י מַדּ֙וּעַ֙ לֹ֣א עָֽלְתָ֔ה אֲרֻכַ֖ת בַּת־עַמִּֽי׃{ס}
+הַצֳּרִי֙ אֵ֣ין בְּגִלְעָ֔ד אִם־רֹפֵ֖א אֵ֣ין שָׁ֑ם כִּ֗י מַדּ֙וּעַ֙ לֹ֣א עָֽלְתָ֔ה אֲרֻכַ֖ת בַּת־עַמִּֽי׃ {ס}
 
 
 Is there no balm in Gil῾ad; is there no physician there? why then is not the health of the daughter of my people recovered?
@@ -2566,7 +2566,7 @@ Is there no balm in Gil῾ad; is there no physician there? why then is not the h
 [https://torahapp.org/share/book/Jeremiah/r/8:23](https://torahapp.org/share/book/Jeremiah/r/8:23)
 
 
-מִֽי־יִתֵּ֤ן רֹאשִׁי֙ מַ֔יִם וְעֵינִ֖י מְק֣וֹר דִּמְעָ֑ה וְאֶבְכֶּה֙ יוֹמָ֣ם וָלַ֔יְלָה אֵ֖ת חַֽלְלֵ֥י בַת־עַמִּֽי׃{ס}
+מִֽי־יִתֵּ֤ן רֹאשִׁי֙ מַ֔יִם וְעֵינִ֖י מְק֣וֹר דִּמְעָ֑ה וְאֶבְכֶּה֙ יוֹמָ֣ם וָלַ֔יְלָה אֵ֖ת חַֽלְלֵ֥י בַת־עַמִּֽי׃ {ס}
 
 
 Oh, that my head were waters, and my eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!
@@ -2591,7 +2591,7 @@ Oh, that I were in the wilderness, in a lodging place of wayfaring men; that I m
 [https://torahapp.org/share/book/Jeremiah/r/9:2](https://torahapp.org/share/book/Jeremiah/r/9:2)
 
 
-וַֽיַּדְרְכ֤וּ אֶת־לְשׁוֹנָם֙ קַשְׁתָּ֣ם שֶׁ֔קֶר וְלֹ֥א לֶאֱמוּנָ֖ה גָּבְר֣וּ בָאָ֑רֶץ כִּי֩ מֵרָעָ֨ה אֶל־רָעָ֧ה׀יָצָ֛אוּ וְאֹתִ֥י לֹא־יָדָ֖עוּ נְאֻם־יְהֹוָֽה׃
+וַֽיַּדְרְכ֤וּ אֶת־לְשׁוֹנָם֙ קַשְׁתָּ֣ם שֶׁ֔קֶר וְלֹ֥א לֶאֱמוּנָ֖ה גָּבְר֣וּ בָאָ֑רֶץ כִּי֩ מֵרָעָ֨ה אֶל־רָעָ֧ה ׀ יָצָ֛אוּ וְאֹתִ֥י לֹא־יָדָ֖עוּ נְאֻם־יְהֹוָֽה׃
 
 
 And they bend their tongues, their bow of falsehood: but they are not valiant for the truth upon the earth; for they proceed from evil to evil, and they know me not, says the Lord.
@@ -2624,7 +2624,7 @@ And they deceive everyone his neighbour, and do not speak the truth: they have t
 [https://torahapp.org/share/book/Jeremiah/r/9:5](https://torahapp.org/share/book/Jeremiah/r/9:5)
 
 
-שִׁבְתְּךָ֖ בְּת֣וֹךְ מִרְמָ֑ה בְּמִרְמָ֛ה מֵאֲנ֥וּ דַעַת־אוֹתִ֖י נְאֻם־יְהֹוָֽה׃{ס}
+שִׁבְתְּךָ֖ בְּת֣וֹךְ מִרְמָ֑ה בְּמִרְמָ֛ה מֵאֲנ֥וּ דַעַת־אוֹתִ֖י נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 Thy habitation is in the midst of deceit; through deceit they refuse to know me, says the Lord.
@@ -2657,7 +2657,7 @@ Their tongue is a sharpened arrow; it speaks deceit: one speaks peaceably to his
 [https://torahapp.org/share/book/Jeremiah/r/9:8](https://torahapp.org/share/book/Jeremiah/r/9:8)
 
 
-הַעַל־אֵ֥לֶּה לֹא־אֶפְקׇד־בָּ֖ם נְאֻם־יְהֹוָ֑ה אִ֚ם בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃{ס}
+הַעַל־אֵ֥לֶּה לֹא־אֶפְקׇד־בָּ֖ם נְאֻם־יְהֹוָ֑ה אִ֚ם בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃ {ס}
 
 
 Shall I not punish them for these things? says the Lord: shall not my soul be avenged on such a nation as this?
@@ -2679,7 +2679,7 @@ For the mountains will I take up a weeping and wailing, and for the pastures of 
 [https://torahapp.org/share/book/Jeremiah/r/9:10](https://torahapp.org/share/book/Jeremiah/r/9:10)
 
 
-וְנָתַתִּ֧י אֶת־יְרוּשָׁלַ֛͏ִם לְגַלִּ֖ים מְע֣וֹן תַּנִּ֑ים וְאֶת־עָרֵ֧י יְהוּדָ֛ה אֶתֵּ֥ן שְׁמָמָ֖ה מִבְּלִ֥י יוֹשֵֽׁב׃{ס}
+וְנָתַתִּ֧י אֶת־יְרוּשָׁלַ֛͏ִם לְגַלִּ֖ים מְע֣וֹן תַּנִּ֑ים וְאֶת־עָרֵ֧י יְהוּדָ֛ה אֶתֵּ֥ן שְׁמָמָ֖ה מִבְּלִ֥י יוֹשֵֽׁב׃ {ס}
 
 
 And I will make Yerushalayim heaps, a den of jackals; and I will make the cities of Yehuda desolate, without inhabitant.
@@ -2690,7 +2690,7 @@ And I will make Yerushalayim heaps, a den of jackals; and I will make the cities
 [https://torahapp.org/share/book/Jeremiah/r/9:11](https://torahapp.org/share/book/Jeremiah/r/9:11)
 
 
-מִֽי־הָאִ֤ישׁ הֶחָכָם֙ וְיָבֵ֣ן אֶת־זֹ֔את וַאֲשֶׁ֨ר דִּבֶּ֧ר פִּֽי־יְהֹוָ֛ה אֵלָ֖יו וְיַגִּדָ֑הּ עַל־מָה֙ אָבְדָ֣ה הָאָ֔רֶץ נִצְּתָ֥ה כַמִּדְבָּ֖ר מִבְּלִ֥י עֹבֵֽר׃{ס}
+מִֽי־הָאִ֤ישׁ הֶחָכָם֙ וְיָבֵ֣ן אֶת־זֹ֔את וַאֲשֶׁ֨ר דִּבֶּ֧ר פִּֽי־יְהֹוָ֛ה אֵלָ֖יו וְיַגִּדָ֑הּ עַל־מָה֙ אָבְדָ֣ה הָאָ֔רֶץ נִצְּתָ֥ה כַמִּדְבָּ֖ר מִבְּלִ֥י עֹבֵֽר׃ {ס}
 
 
 Who is the wise man, that may understand this? and who is he to whom the mouth of the Lord has spoken, that he may declare it? Why does the land perish, and is burned up like a wilderness, that none passes through?
@@ -2712,7 +2712,7 @@ And the Lord says, Because they have forsaken my Tora which I set before them, a
 [https://torahapp.org/share/book/Jeremiah/r/9:13](https://torahapp.org/share/book/Jeremiah/r/9:13)
 
 
-וַיֵּ֣לְכ֔וּ אַחֲרֵ֖י שְׁרִר֣וּת לִבָּ֑ם וְאַֽחֲרֵי֙ הַבְּעָלִ֔ים אֲשֶׁ֥ר לִמְּד֖וּם אֲבוֹתָֽם׃{פ}
+וַיֵּ֣לְכ֔וּ אַחֲרֵ֖י שְׁרִר֣וּת לִבָּ֑ם וְאַֽחֲרֵי֙ הַבְּעָלִ֔ים אֲשֶׁ֥ר לִמְּד֖וּם אֲבוֹתָֽם׃ {פ}
 
 
 but have walked after the stubbornness of their own heart, and after the Be῾alim, as their fathers taught them:
@@ -2734,7 +2734,7 @@ therefore thus says the Lord of hosts, the God of Yisra᾽el; Behold, I will fee
 [https://torahapp.org/share/book/Jeremiah/r/9:15](https://torahapp.org/share/book/Jeremiah/r/9:15)
 
 
-וַהֲפִֽצוֹתִים֙ בַּגּוֹיִ֔ם אֲשֶׁר֙ לֹ֣א יָדְע֔וּ הֵ֖מָּה וַאֲבוֹתָ֑ם וְשִׁלַּחְתִּ֤י אַֽחֲרֵיהֶם֙ אֶת־הַחֶ֔רֶב עַ֥ד כַּלּוֹתִ֖י אוֹתָֽם׃{פ}
+וַהֲפִֽצוֹתִים֙ בַּגּוֹיִ֔ם אֲשֶׁר֙ לֹ֣א יָדְע֔וּ הֵ֖מָּה וַאֲבוֹתָ֑ם וְשִׁלַּחְתִּ֤י אַֽחֲרֵיהֶם֙ אֶת־הַחֶ֔רֶב עַ֥ד כַּלּוֹתִ֖י אוֹתָֽם׃ {פ}
 
 
 I will scatter them also among the nations, whom neither they nor their fathers have known: and I will send a sword after them, till I have consumed them.
@@ -2767,7 +2767,7 @@ and let them make haste, and take up a wailing for us, that our eyes may run dow
 [https://torahapp.org/share/book/Jeremiah/r/9:18](https://torahapp.org/share/book/Jeremiah/r/9:18)
 
 
-כִּ֣י ק֥וֹל נְהִ֛י נִשְׁמַ֥ע מִצִּיּ֖וֹן אֵ֣יךְ שֻׁדָּ֑דְנוּ בֹּ֤שְׁנֽוּ מְאֹד֙ כִּֽי־עָזַ֣בְנוּ אָ֔רֶץ כִּ֥י הִשְׁלִ֖יכוּ מִשְׁכְּנוֹתֵֽינוּ׃{ס}
+כִּ֣י ק֥וֹל נְהִ֛י נִשְׁמַ֥ע מִצִּיּ֖וֹן אֵ֣יךְ שֻׁדָּ֑דְנוּ בֹּ֤שְׁנֽוּ מְאֹד֙ כִּֽי־עָזַ֣בְנוּ אָ֔רֶץ כִּ֥י הִשְׁלִ֖יכוּ מִשְׁכְּנוֹתֵֽינוּ׃ {ס}
 
 
 For a voice of wailing is heard out of Żiyyon, How are we ruined! we are greatly confounded, because we have forsaken the land, because our dwellings have cast us out.
@@ -2800,7 +2800,7 @@ For death is come up into our windows, and is entered into our palaces, to cut o
 [https://torahapp.org/share/book/Jeremiah/r/9:21](https://torahapp.org/share/book/Jeremiah/r/9:21)
 
 
-דַּבֵּ֗ר כֹּ֚ה נְאֻם־יְהֹוָ֔ה וְנָֽפְלָה֙ נִבְלַ֣ת הָאָדָ֔ם כְּדֹ֖מֶן עַל־פְּנֵ֣י הַשָּׂדֶ֑ה וּכְעָמִ֛יר מֵאַחֲרֵ֥י הַקֹּצֵ֖ר וְאֵ֥ין מְאַסֵּֽף׃{ס}
+דַּבֵּ֗ר כֹּ֚ה נְאֻם־יְהֹוָ֔ה וְנָֽפְלָה֙ נִבְלַ֣ת הָאָדָ֔ם כְּדֹ֖מֶן עַל־פְּנֵ֣י הַשָּׂדֶ֑ה וּכְעָמִ֛יר מֵאַחֲרֵ֥י הַקֹּצֵ֖ר וְאֵ֥ין מְאַסֵּֽף׃ {ס}
 
 
 Speak, Thus says the Lord, And the carcasses of men shall fall as dung upon the open field, and as the handful after the harvester, and none shall gather them.
@@ -2811,7 +2811,7 @@ Speak, Thus says the Lord, And the carcasses of men shall fall as dung upon the 
 [https://torahapp.org/share/book/Jeremiah/r/9:22](https://torahapp.org/share/book/Jeremiah/r/9:22)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אַל־יִתְהַלֵּ֤ל חָכָם֙ בְּחׇכְמָת֔וֹ וְאַל־יִתְהַלֵּ֥ל הַגִּבּ֖וֹר בִּגְבוּרָת֑וֹ אַל־יִתְהַלֵּ֥ל עָשִׁ֖יר בְּעׇשְׁרֽוֹ׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אַל־יִתְהַלֵּ֤ל חָכָם֙ בְּחׇכְמָת֔וֹ וְאַל־יִתְהַלֵּ֥ל הַגִּבּ֖וֹר בִּגְבוּרָת֑וֹ אַל־יִתְהַלֵּ֥ל עָשִׁ֖יר בְּעׇשְׁרֽוֹ׃
 
 
 Thus says the Lord, Let not the wise man glory in his wisdom, neither let the mighty man glory in his might, let not the rich man glory in his riches:
@@ -2822,7 +2822,7 @@ Thus says the Lord, Let not the wise man glory in his wisdom, neither let the mi
 [https://torahapp.org/share/book/Jeremiah/r/9:23](https://torahapp.org/share/book/Jeremiah/r/9:23)
 
 
-כִּ֣י אִם־בְּזֹ֞את יִתְהַלֵּ֣ל הַמִּתְהַלֵּ֗ל הַשְׂכֵּל֮ וְיָדֹ֣עַ אוֹתִי֒ כִּ֚י אֲנִ֣י יְהֹוָ֔ה עֹ֥שֶׂה חֶ֛סֶד מִשְׁפָּ֥ט וּצְדָקָ֖ה בָּאָ֑רֶץ כִּֽי־בְאֵ֥לֶּה חָפַ֖צְתִּי נְאֻם־יְהֹוָֽה׃{ס}
+כִּ֣י אִם־בְּזֹ֞את יִתְהַלֵּ֣ל הַמִּתְהַלֵּ֗ל הַשְׂכֵּל֮ וְיָדֹ֣עַ אוֹתִי֒ כִּ֚י אֲנִ֣י יְהֹוָ֔ה עֹ֥שֶׂה חֶ֛סֶד מִשְׁפָּ֥ט וּצְדָקָ֖ה בָּאָ֑רֶץ כִּֽי־בְאֵ֥לֶּה חָפַ֖צְתִּי נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 but let him that glories glory in this, that he understands and knows me, that I am the Lord who exercise faithful love, justice, and righteousness, in the earth: for in these things I delight, says the Lord.
@@ -2844,7 +2844,7 @@ Behold, days are coming, says the Lord, when I will punish all the circumcised w
 [https://torahapp.org/share/book/Jeremiah/r/9:25](https://torahapp.org/share/book/Jeremiah/r/9:25)
 
 
-עַל־מִצְרַ֣יִם וְעַל־יְהוּדָ֗ה וְעַל־אֱד֞וֹם וְעַל־בְּנֵ֤י עַמּוֹן֙ וְעַל־מוֹאָ֔ב וְעַל֙ כׇּל־קְצוּצֵ֣י פֵאָ֔ה הַיֹּשְׁבִ֖ים בַּמִּדְבָּ֑ר כִּ֤י כׇל־הַגּוֹיִם֙ עֲרֵלִ֔ים וְכׇל־בֵּ֥ית יִשְׂרָאֵ֖ל עַרְלֵי־לֵֽב׃{פ}
+עַל־מִצְרַ֣יִם וְעַל־יְהוּדָ֗ה וְעַל־אֱד֞וֹם וְעַל־בְּנֵ֤י עַמּוֹן֙ וְעַל־מוֹאָ֔ב וְעַל֙ כׇּל־קְצוּצֵ֣י פֵאָ֔ה הַיֹּשְׁבִ֖ים בַּמִּדְבָּ֑ר כִּ֤י כׇל־הַגּוֹיִם֙ עֲרֵלִ֔ים וְכׇל־בֵּ֥ית יִשְׂרָאֵ֖ל עַרְלֵי־לֵֽב׃ {פ}
 
 
 Miżrayim, and Yehuda, and Edom, and the children of ῾Ammon, and Mo᾽av, and all the desert dwellers that have the corners of their hair cut off; for all these nations are uncircumcised, and all the house of Yisra᾽el are uncircumcised in the heart.
@@ -2869,7 +2869,7 @@ Hear the word which the Lord speaks to you, O house of Yisra᾽el:
 [https://torahapp.org/share/book/Jeremiah/r/10:2](https://torahapp.org/share/book/Jeremiah/r/10:2)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אֶל־דֶּ֤רֶךְ הַגּוֹיִם֙ אַל־תִּלְמָ֔דוּ וּמֵאֹת֥וֹת הַשָּׁמַ֖יִם אַל־תֵּחָ֑תּוּ כִּי־יֵחַ֥תּוּ הַגּוֹיִ֖ם מֵהֵֽמָּה׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אֶל־דֶּ֤רֶךְ הַגּוֹיִם֙ אַל־תִּלְמָ֔דוּ וּמֵאֹת֥וֹת הַשָּׁמַ֖יִם אַל־תֵּחָ֑תּוּ כִּי־יֵחַ֥תּוּ הַגּוֹיִ֖ם מֵהֵֽמָּה׃
 
 
 thus says the Lord, Learn not the way of the nations, and be not dismayed at the signs of heaven; for the nations are dismayed at them.
@@ -2902,7 +2902,7 @@ They deck it with silver and with gold; they fasten it with nails and with hamme
 [https://torahapp.org/share/book/Jeremiah/r/10:5](https://torahapp.org/share/book/Jeremiah/r/10:5)
 
 
-כְּתֹ֨מֶר מִקְשָׁ֥ה הֵ֙מָּה֙ וְלֹ֣א יְדַבֵּ֔רוּ נָשׂ֥וֹא יִנָּשׂ֖וּא כִּ֣י לֹ֣א יִצְעָ֑דוּ אַל־תִּֽירְא֤וּ מֵהֶם֙ כִּי־לֹ֣א יָרֵ֔עוּ וְגַם־הֵיטֵ֖יב אֵ֥ין אוֹתָֽם׃{פ}
+כְּתֹ֨מֶר מִקְשָׁ֥ה הֵ֙מָּה֙ וְלֹ֣א יְדַבֵּ֔רוּ נָשׂ֥וֹא יִנָּשׂ֖וּא כִּ֣י לֹ֣א יִצְעָ֑דוּ אַל־תִּֽירְא֤וּ מֵהֶם֙ כִּי־לֹ֣א יָרֵ֔עוּ וְגַם־הֵיטֵ֖יב אֵ֥ין אוֹתָֽם׃ {פ}
 
 
 They are like a rigid post, and they cannot speak; they must needs be carried, because they cannot walk. Be not afraid of them; for they cannot do evil, neither is it in them to do good.
@@ -2957,7 +2957,7 @@ Beaten silver is brought from Tarshish, and gold from Ufaz, the work of the craf
 [https://torahapp.org/share/book/Jeremiah/r/10:10](https://torahapp.org/share/book/Jeremiah/r/10:10)
 
 
-וַיהֹוָ֤ה אֱלֹהִים֙ אֱמֶ֔ת הֽוּא־אֱלֹהִ֥ים חַיִּ֖ים וּמֶ֣לֶךְ עוֹלָ֑ם מִקִּצְפּוֹ֙ תִּרְעַ֣שׁ הָאָ֔רֶץ וְלֹא־יָכִ֥לוּ גוֹיִ֖ם זַעְמֽוֹ׃{פ}
+וַיהֹוָ֤ה אֱלֹהִים֙ אֱמֶ֔ת הֽוּא־אֱלֹהִ֥ים חַיִּ֖ים וּמֶ֣לֶךְ עוֹלָ֑ם מִקִּצְפּוֹ֙ תִּרְעַ֣שׁ הָאָ֔רֶץ וְלֹא־יָכִ֥לוּ גוֹיִ֖ם זַעְמֽוֹ׃ {פ}
 
 
 But the Lord is the true God, he is the living God, and an everlasting king: at his anger the earth shall tremble, and the nations shall not be able to abide his indignation.
@@ -2968,7 +2968,7 @@ But the Lord is the true God, he is the living God, and an everlasting king: at 
 [https://torahapp.org/share/book/Jeremiah/r/10:11](https://torahapp.org/share/book/Jeremiah/r/10:11)
 
 
-כִּדְנָה֙ תֵּאמְר֣וּן לְה֔וֹם אֱלָ֣הַיָּ֔א דִּֽי־שְׁמַיָּ֥א וְאַרְקָ֖א לָ֣א עֲבַ֑דוּ יֵאבַ֧דוּ מֵאַרְעָ֛א וּמִן־תְּח֥וֹת שְׁמַיָּ֖א אֵֽלֶּה׃{ס}
+כִּדְנָה֙ תֵּאמְר֣וּן לְה֔וֹם אֱלָ֣הַיָּ֔א דִּֽי־שְׁמַיָּ֥א וְאַרְקָ֖א לָ֣א עֲבַ֑דוּ יֵאבַ֧דוּ מֵאַרְעָ֛א וּמִן־תְּח֥וֹת שְׁמַיָּ֖א אֵֽלֶּה׃ {ס}
 
 
 Thus shall you say to them, The gods that have not made the heavens and the earth, they shall perish from the earth, and from under these heavens.
@@ -3023,7 +3023,7 @@ They are vanity, the work of delusion: in the time of their punishment they shal
 [https://torahapp.org/share/book/Jeremiah/r/10:16](https://torahapp.org/share/book/Jeremiah/r/10:16)
 
 
-לֹֽא־כְאֵ֜לֶּה חֵ֣לֶק יַעֲקֹ֗ב כִּֽי־יוֹצֵ֤ר הַכֹּל֙ ה֔וּא וְיִ֨שְׂרָאֵ֔ל שֵׁ֖בֶט נַחֲלָת֑וֹ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃{ס}
+לֹֽא־כְאֵ֜לֶּה חֵ֣לֶק יַעֲקֹ֗ב כִּֽי־יוֹצֵ֤ר הַכֹּל֙ ה֔וּא וְיִ֨שְׂרָאֵ֔ל שֵׁ֖בֶט נַחֲלָת֑וֹ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃ {ס}
 
 
 The portion of Ya῾aqov is not like them: for he is the former of all things; and Yisra᾽el is the tribe of his inheritance: The Lord of hosts is his name.
@@ -3034,7 +3034,7 @@ The portion of Ya῾aqov is not like them: for he is the former of all things; a
 [https://torahapp.org/share/book/Jeremiah/r/10:17](https://torahapp.org/share/book/Jeremiah/r/10:17)
 
 
-אִסְפִּ֥י מֵאֶ֖רֶץ כִּנְעָתֵ֑ךְ (ישבתי) [יֹשֶׁ֖בֶת] בַּמָּצֽוֹר׃{ס}
+אִסְפִּ֥י מֵאֶ֖רֶץ כִּנְעָתֵ֑ךְ (ישבתי) [יֹשֶׁ֖בֶת] בַּמָּצֽוֹר׃ {ס}
 
 
 Gather up thy wares out of the land, O inhabitant of the besieged city.
@@ -3045,7 +3045,7 @@ Gather up thy wares out of the land, O inhabitant of the besieged city.
 [https://torahapp.org/share/book/Jeremiah/r/10:18](https://torahapp.org/share/book/Jeremiah/r/10:18)
 
 
-כִּי־כֹה֙ אָמַ֣ר יְהֹוָ֔ה הִנְנִ֥י קוֹלֵ֛עַ אֶת־יוֹשְׁבֵ֥י הָאָ֖רֶץ בַּפַּ֣עַם הַזֹּ֑את וַהֲצֵרֹ֥תִי לָהֶ֖ם לְמַ֥עַן יִמְצָֽאוּ׃{ס}
+כִּי־כֹה֙ אָמַ֣ר יְהֹוָ֔ה הִנְנִ֥י קוֹלֵ֛עַ אֶת־יוֹשְׁבֵ֥י הָאָ֖רֶץ בַּפַּ֣עַם הַזֹּ֑את וַהֲצֵרֹ֥תִי לָהֶ֖ם לְמַ֥עַן יִמְצָֽאוּ׃ {ס}
 
 
 For thus says the Lord, Behold, I will sling out the inhabitants of the land at this time, and will distress them, that they may feel it.
@@ -3078,7 +3078,7 @@ My tent is spoiled, and all my cords are broken: my children are gone out of me,
 [https://torahapp.org/share/book/Jeremiah/r/10:21](https://torahapp.org/share/book/Jeremiah/r/10:21)
 
 
-כִּ֤י נִבְעֲרוּ֙ הָרֹעִ֔ים וְאֶת־יְהֹוָ֖ה לֹ֣א דָרָ֑שׁוּ עַל־כֵּן֙ לֹ֣א הִשְׂכִּ֔ילוּ וְכׇל־מַרְעִיתָ֖ם נָפֽוֹצָה׃{פ}
+כִּ֤י נִבְעֲרוּ֙ הָרֹעִ֔ים וְאֶת־יְהֹוָ֖ה לֹ֣א דָרָ֑שׁוּ עַל־כֵּן֙ לֹ֣א הִשְׂכִּ֔ילוּ וְכׇל־מַרְעִיתָ֖ם נָפֽוֹצָה׃ {פ}
 
 
 For the shepherds are become brutish, and have not sought the Lord: therefore they have not prospered, and all their flocks are scattered.
@@ -3089,7 +3089,7 @@ For the shepherds are become brutish, and have not sought the Lord: therefore th
 [https://torahapp.org/share/book/Jeremiah/r/10:22](https://torahapp.org/share/book/Jeremiah/r/10:22)
 
 
-ק֤וֹל שְׁמוּעָה֙ הִנֵּ֣ה בָאָ֔ה וְרַ֥עַשׁ גָּד֖וֹל מֵאֶ֣רֶץ צָפ֑וֹן לָשׂ֞וּם אֶת־עָרֵ֧י יְהוּדָ֛ה שְׁמָמָ֖ה מְע֥וֹן תַּנִּֽים׃{ס}
+ק֤וֹל שְׁמוּעָה֙ הִנֵּ֣ה בָאָ֔ה וְרַ֥עַשׁ גָּד֖וֹל מֵאֶ֣רֶץ צָפ֑וֹן לָשׂ֞וּם אֶת־עָרֵ֧י יְהוּדָ֛ה שְׁמָמָ֖ה מְע֥וֹן תַּנִּֽים׃ {ס}
 
 
 Behold, the noise of the report is come, and a great commotion out of the north country, to make the cities of Yehuda desolate, and a den of jackals.
@@ -3122,7 +3122,7 @@ O Lord, correct me, but in due measure, not in Thy anger, lest Thou bring me to 
 [https://torahapp.org/share/book/Jeremiah/r/10:25](https://torahapp.org/share/book/Jeremiah/r/10:25)
 
 
-שְׁפֹ֣ךְ חֲמָתְךָ֗ עַל־הַגּוֹיִם֙ אֲשֶׁ֣ר לֹֽא־יְדָע֔וּךָ וְעַל֙ מִשְׁפָּח֔וֹת אֲשֶׁ֥ר בְּשִׁמְךָ֖ לֹ֣א קָרָ֑אוּ כִּֽי־אָכְל֣וּ אֶֽת־יַעֲקֹ֗ב וַאֲכָלֻ֙הוּ֙ וַיְכַלֻּ֔הוּ וְאֶת־נָוֵ֖הוּ הֵשַֽׁמּוּ׃{פ}
+שְׁפֹ֣ךְ חֲמָתְךָ֗ עַל־הַגּוֹיִם֙ אֲשֶׁ֣ר לֹֽא־יְדָע֔וּךָ וְעַל֙ מִשְׁפָּח֔וֹת אֲשֶׁ֥ר בְּשִׁמְךָ֖ לֹ֣א קָרָ֑אוּ כִּֽי־אָכְל֣וּ אֶֽת־יַעֲקֹ֗ב וַאֲכָלֻ֙הוּ֙ וַיְכַלֻּ֔הוּ וְאֶת־נָוֵ֖הוּ הֵשַֽׁמּוּ׃ {פ}
 
 
 Pour out Thy fury upon the nations that know Thee not, and upon the families that call not on Thy name: for they have devoured Ya῾aqov, devoured him, and consumed him, and have made his habitation desolate.
@@ -3180,7 +3180,7 @@ which I commanded your fathers on the day that I brought them out of the land of
 [https://torahapp.org/share/book/Jeremiah/r/11:5](https://torahapp.org/share/book/Jeremiah/r/11:5)
 
 
-לְמַ֩עַן֩ הָקִ֨ים אֶת־הַשְּׁבוּעָ֜ה אֲשֶׁר־נִשְׁבַּ֣עְתִּי לַאֲבֽוֹתֵיכֶ֗ם לָתֵ֤ת לָהֶם֙ אֶ֣רֶץ זָבַ֥ת חָלָ֛ב וּדְבַ֖שׁ כַּיּ֣וֹם הַזֶּ֑ה וָאַ֥עַן וָאֹמַ֖ר אָמֵ֥ן׀יְהֹוָֽה׃{פ}
+לְמַ֩עַן֩ הָקִ֨ים אֶת־הַשְּׁבוּעָ֜ה אֲשֶׁר־נִשְׁבַּ֣עְתִּי לַאֲבֽוֹתֵיכֶ֗ם לָתֵ֤ת לָהֶם֙ אֶ֣רֶץ זָבַ֥ת חָלָ֛ב וּדְבַ֖שׁ כַּיּ֣וֹם הַזֶּ֑ה וָאַ֥עַן וָאֹמַ֖ר אָמֵ֥ן ׀ יְהֹוָֽה׃ {פ}
 
 
 that I may perform the oath which I have sworn to your fathers, to give them a land flowing with milk and honey, as it is this day. Then answered I, and said, Amen, O Lord.
@@ -3213,7 +3213,7 @@ For I earnestly forewarned your fathers on the day that I brought them up out of
 [https://torahapp.org/share/book/Jeremiah/r/11:8](https://torahapp.org/share/book/Jeremiah/r/11:8)
 
 
-וְלֹ֤א שָֽׁמְעוּ֙ וְלֹא־הִטּ֣וּ אֶת־אׇזְנָ֔ם וַיֵּ֣לְכ֔וּ אִ֕ישׁ בִּשְׁרִיר֖וּת לִבָּ֣ם הָרָ֑ע וָאָבִ֨יא עֲלֵיהֶ֜ם אֶֽת־כׇּל־דִּבְרֵ֧י הַבְּרִית־הַזֹּ֛את אֲשֶׁר־צִוִּ֥יתִי לַעֲשׂ֖וֹת וְלֹ֥א עָשֽׂוּ׃{ס}
+וְלֹ֤א שָֽׁמְעוּ֙ וְלֹא־הִטּ֣וּ אֶת־אׇזְנָ֔ם וַיֵּ֣לְכ֔וּ אִ֕ישׁ בִּשְׁרִיר֖וּת לִבָּ֣ם הָרָ֑ע וָאָבִ֨יא עֲלֵיהֶ֜ם אֶֽת־כׇּל־דִּבְרֵ֧י הַבְּרִית־הַזֹּ֛את אֲשֶׁר־צִוִּ֥יתִי לַעֲשׂ֖וֹת וְלֹ֥א עָשֽׂוּ׃ {ס}
 
 
 Yet they obeyed not, nor inclined their ear, but walked every one in the stubbornness of their evil heart: therefore I brought upon them all the words of this covenant, which I commanded them to do; but they did them not.
@@ -3235,7 +3235,7 @@ And the Lord said to me, A conspiracy is found among the men of Yehuda, and amon
 [https://torahapp.org/share/book/Jeremiah/r/11:10](https://torahapp.org/share/book/Jeremiah/r/11:10)
 
 
-שָׁ֩בוּ֩ עַל־עֲוֺנֹ֨ת אֲבוֹתָ֜ם הָרִאשֹׁנִ֗ים אֲשֶׁ֤ר מֵֽאֲנוּ֙ לִשְׁמ֣וֹעַ אֶת־דְּבָרַ֔י וְהֵ֣מָּה הָלְכ֗וּ אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים לְעׇבְדָ֑ם הֵפֵ֤רוּ בֵֽית־יִשְׂרָאֵל֙ וּבֵ֣ית יְהוּדָ֔ה אֶת־בְּרִיתִ֕י אֲשֶׁ֥ר כָּרַ֖תִּי אֶת־אֲבוֹתָֽם׃{ס}
+שָׁ֩בוּ֩ עַל־עֲוֺנֹ֨ת אֲבוֹתָ֜ם הָרִאשֹׁנִ֗ים אֲשֶׁ֤ר מֵֽאֲנוּ֙ לִשְׁמ֣וֹעַ אֶת־דְּבָרַ֔י וְהֵ֣מָּה הָלְכ֗וּ אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים לְעׇבְדָ֑ם הֵפֵ֤רוּ בֵֽית־יִשְׂרָאֵל֙ וּבֵ֣ית יְהוּדָ֔ה אֶת־בְּרִיתִ֕י אֲשֶׁ֥ר כָּרַ֖תִּי אֶת־אֲבוֹתָֽם׃ {ס}
 
 
 They have turned back to the iniquities of their forefathers, who refused to hear my words; and they have gone after other gods to serve them: the house of Yisra᾽el and the house of Yehuda have broken my covenant which I made with their fathers.
@@ -3268,7 +3268,7 @@ Then shall the cities of Yehuda and inhabitants of Yerushalayim go, and cry to t
 [https://torahapp.org/share/book/Jeremiah/r/11:13](https://torahapp.org/share/book/Jeremiah/r/11:13)
 
 
-כִּ֚י מִסְפַּ֣ר עָרֶ֔יךָ הָי֥וּ אֱלֹהֶ֖יךָ יְהוּדָ֑ה וּמִסְפַּ֞ר חֻצ֣וֹת יְרוּשָׁלַ֗͏ִם שַׂמְתֶּ֤ם מִזְבְּחוֹת֙ לַבֹּ֔שֶׁת מִזְבְּח֖וֹת לְקַטֵּ֥ר לַבָּֽעַל׃{ס}
+כִּ֚י מִסְפַּ֣ר עָרֶ֔יךָ הָי֥וּ אֱלֹהֶ֖יךָ יְהוּדָ֑ה וּמִסְפַּ֞ר חֻצ֣וֹת יְרוּשָׁלַ֗͏ִם שַׂמְתֶּ֤ם מִזְבְּחוֹת֙ לַבֹּ֔שֶׁת מִזְבְּח֖וֹת לְקַטֵּ֥ר לַבָּֽעַל׃ {ס}
 
 
 For according to the number of thy cities are thy gods, O Yehuda; and according to the number of the streets of Yerushalayim have you set up altars to the shameful thing, altars to burn incense to the Ba῾al.
@@ -3279,7 +3279,7 @@ For according to the number of thy cities are thy gods, O Yehuda; and according 
 [https://torahapp.org/share/book/Jeremiah/r/11:14](https://torahapp.org/share/book/Jeremiah/r/11:14)
 
 
-וְאַתָּ֗ה אַל־תִּתְפַּלֵּל֙ בְּעַד־הָעָ֣ם הַזֶּ֔ה וְאַל־תִּשָּׂ֥א בַעֲדָ֖ם רִנָּ֣ה וּתְפִלָּ֑ה כִּ֣י**׀** אֵינֶ֣נִּי שֹׁמֵ֗עַ בְּעֵ֛ת קׇרְאָ֥ם אֵלַ֖י בְּעַ֥ד רָעָתָֽם׃{ס}
+וְאַתָּ֗ה אַל־תִּתְפַּלֵּל֙ בְּעַד־הָעָ֣ם הַזֶּ֔ה וְאַל־תִּשָּׂ֥א בַעֲדָ֖ם רִנָּ֣ה וּתְפִלָּ֑ה כִּ֣י **׀** אֵינֶ֣נִּי שֹׁמֵ֗עַ בְּעֵ֛ת קׇרְאָ֥ם אֵלַ֖י בְּעַ֥ד רָעָתָֽם׃ {ס}
 
 
 Therefore pray not thou for this people, nor lift up a cry or prayer for them: for I will not hear them at the time that they cry to me for their trouble.
@@ -3301,7 +3301,7 @@ What has my beloved to do in my house, seeing she has acted vilely with many, an
 [https://torahapp.org/share/book/Jeremiah/r/11:16](https://torahapp.org/share/book/Jeremiah/r/11:16)
 
 
-זַ֤יִת רַֽעֲנָן֙ יְפֵ֣ה פְרִי־תֹ֔אַר קָרָ֥א יְהֹוָ֖ה שְׁמֵ֑ךְ לְק֣וֹל**׀** הֲמוּלָּ֣ה גְדֹלָ֗ה הִצִּ֥ית אֵשׁ֙ עָלֶ֔יהָ וְרָע֖וּ דָּלִיּוֹתָֽיו׃
+זַ֤יִת רַֽעֲנָן֙ יְפֵ֣ה פְרִי־תֹ֔אַר קָרָ֥א יְהֹוָ֖ה שְׁמֵ֑ךְ לְק֣וֹל **׀** הֲמוּלָּ֣ה גְדֹלָ֗ה הִצִּ֥ית אֵשׁ֙ עָלֶ֔יהָ וְרָע֖וּ דָּלִיּוֹתָֽיו׃
 
 
 The Lord called thy name, A green olive tree, fair with goodly fruit: with the noise of a great tumult he has kindled fire upon it, and the branches of it are broken.
@@ -3312,7 +3312,7 @@ The Lord called thy name, A green olive tree, fair with goodly fruit: with the n
 [https://torahapp.org/share/book/Jeremiah/r/11:17](https://torahapp.org/share/book/Jeremiah/r/11:17)
 
 
-וַיהֹוָ֤ה צְבָאוֹת֙ הַנּוֹטֵ֣עַ אוֹתָ֔ךְ דִּבֶּ֥ר עָלַ֖יִךְ רָעָ֑ה בִּ֠גְלַ֠ל רָעַ֨ת בֵּֽית־יִשְׂרָאֵ֜ל וּבֵ֣ית יְהוּדָ֗ה אֲשֶׁ֨ר עָשׂ֥וּ לָהֶ֛ם לְהַכְעִסֵ֖נִי לְקַטֵּ֥ר לַבָּֽעַל׃{פ}
+וַיהֹוָ֤ה צְבָאוֹת֙ הַנּוֹטֵ֣עַ אוֹתָ֔ךְ דִּבֶּ֥ר עָלַ֖יִךְ רָעָ֑ה בִּ֠גְלַ֠ל רָעַ֨ת בֵּֽית־יִשְׂרָאֵ֜ל וּבֵ֣ית יְהוּדָ֗ה אֲשֶׁ֨ר עָשׂ֥וּ לָהֶ֛ם לְהַכְעִסֵ֖נִי לְקַטֵּ֥ר לַבָּֽעַל׃ {פ}
 
 
 For the Lord of hosts, that planted thee, has pronounced evil against thee, because of the evil which the house of Yisra᾽el and the house of Yehuda, have done to provoke me to anger in offering incense to the Ba῾al.
@@ -3334,7 +3334,7 @@ And the Lord has given me knowledge of it, and I know it: then Thou didst show m
 [https://torahapp.org/share/book/Jeremiah/r/11:19](https://torahapp.org/share/book/Jeremiah/r/11:19)
 
 
-וַאֲנִ֕י כְּכֶ֥בֶשׂ אַלּ֖וּף יוּבַ֣ל לִטְב֑וֹחַ וְלֹֽא־יָדַ֜עְתִּי כִּֽי־עָלַ֣י**׀** חָשְׁב֣וּ מַחֲשָׁב֗וֹת נַשְׁחִ֨יתָה עֵ֤ץ בְּלַחְמוֹ֙ וְנִכְרְתֶ֙נּוּ֙ מֵאֶ֣רֶץ חַיִּ֔ים וּשְׁמ֖וֹ לֹא־יִזָּכֵ֥ר עֽוֹד׃
+וַאֲנִ֕י כְּכֶ֥בֶשׂ אַלּ֖וּף יוּבַ֣ל לִטְב֑וֹחַ וְלֹֽא־יָדַ֜עְתִּי כִּֽי־עָלַ֣י **׀** חָשְׁב֣וּ מַחֲשָׁב֗וֹת נַשְׁחִ֨יתָה עֵ֤ץ בְּלַחְמוֹ֙ וְנִכְרְתֶ֙נּוּ֙ מֵאֶ֣רֶץ חַיִּ֔ים וּשְׁמ֖וֹ לֹא־יִזָּכֵ֥ר עֽוֹד׃
 
 
 But I was like a gentle lamb brought to the slaughter; and I knew not that they had devised devices against me, saying, Let us destroy the tree with its fruit, and let us cut him off from the land of the living, that his name may be no more remembered.
@@ -3345,7 +3345,7 @@ But I was like a gentle lamb brought to the slaughter; and I knew not that they 
 [https://torahapp.org/share/book/Jeremiah/r/11:20](https://torahapp.org/share/book/Jeremiah/r/11:20)
 
 
-וַיהֹוָ֤ה צְבָאוֹת֙ שֹׁפֵ֣ט צֶ֔דֶק בֹּחֵ֥ן כְּלָי֖וֹת וָלֵ֑ב אֶרְאֶ֤ה נִקְמָֽתְךָ֙ מֵהֶ֔ם כִּ֥י אֵלֶ֖יךָ גִּלִּ֥יתִי אֶת־רִיבִֽי׃{ס}
+וַיהֹוָ֤ה צְבָאוֹת֙ שֹׁפֵ֣ט צֶ֔דֶק בֹּחֵ֥ן כְּלָי֖וֹת וָלֵ֑ב אֶרְאֶ֤ה נִקְמָֽתְךָ֙ מֵהֶ֔ם כִּ֥י אֵלֶ֖יךָ גִּלִּ֥יתִי אֶת־רִיבִֽי׃ {ס}
 
 
 But, O Lord of hosts, that dost judge righteously, that dost try the reins and the heart, let me see Thy vengeance on them: for to Thee have I revealed my cause.
@@ -3356,7 +3356,7 @@ But, O Lord of hosts, that dost judge righteously, that dost try the reins and t
 [https://torahapp.org/share/book/Jeremiah/r/11:21](https://torahapp.org/share/book/Jeremiah/r/11:21)
 
 
-לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהֹוָה֙ עַל־אַנְשֵׁ֣י עֲנָת֔וֹת הַֽמְבַקְשִׁ֥ים אֶֽת־נַפְשְׁךָ֖ לֵאמֹ֑ר לֹ֤א תִנָּבֵא֙ בְּשֵׁ֣ם יְהֹוָ֔ה וְלֹ֥א תָמ֖וּת בְּיָדֵֽנוּ׃{פ}
+לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהֹוָה֙ עַל־אַנְשֵׁ֣י עֲנָת֔וֹת הַֽמְבַקְשִׁ֥ים אֶֽת־נַפְשְׁךָ֖ לֵאמֹ֑ר לֹ֤א תִנָּבֵא֙ בְּשֵׁ֣ם יְהֹוָ֔ה וְלֹ֥א תָמ֖וּת בְּיָדֵֽנוּ׃ {פ}
 
 
 Therefore thus says the Lord concerning the men of ῾Anatot, that seek thy life, saying, Prophesy not in the name of the Lord, that thou die not by our hand:
@@ -3378,7 +3378,7 @@ therefore thus says the Lord of hosts, Behold, I will punish them: the young men
 [https://torahapp.org/share/book/Jeremiah/r/11:23](https://torahapp.org/share/book/Jeremiah/r/11:23)
 
 
-וּשְׁאֵרִ֕ית לֹ֥א תִהְיֶ֖ה לָהֶ֑ם כִּי־אָבִ֥יא רָעָ֛ה אֶל־אַנְשֵׁ֥י עֲנָת֖וֹת שְׁנַ֥ת פְּקֻדָּתָֽם׃{ס}
+וּשְׁאֵרִ֕ית לֹ֥א תִהְיֶ֖ה לָהֶ֑ם כִּי־אָבִ֥יא רָעָ֛ה אֶל־אַנְשֵׁ֥י עֲנָת֖וֹת שְׁנַ֥ת פְּקֻדָּתָֽם׃ {ס}
 
 
 and there shall be no remnant of them: for I will bring evil upon the men of ῾Anatot, the year of their punishment.
@@ -3414,7 +3414,7 @@ Thou hast planted them, indeed, they have taken root: they grow, indeed they bri
 [https://torahapp.org/share/book/Jeremiah/r/12:3](https://torahapp.org/share/book/Jeremiah/r/12:3)
 
 
-וְאַתָּ֤ה יְהֹוָה֙ יְדַעְתָּ֔נִי תִּרְאֵ֕נִי וּבָחַנְתָּ֥ לִבִּ֖י אִתָּ֑ךְ הַתִּקֵם֙ כְּצֹ֣אן לְטִבְחָ֔ה וְהַקְדִּשֵׁ֖ם לְי֥וֹם הֲרֵגָֽה׃{פ}
+וְאַתָּ֤ה יְהֹוָה֙ יְדַעְתָּ֔נִי תִּרְאֵ֕נִי וּבָחַנְתָּ֥ לִבִּ֖י אִתָּ֑ךְ הַתִּקֵם֙ כְּצֹ֣אן לְטִבְחָ֔ה וְהַקְדִּשֵׁ֖ם לְי֥וֹם הֲרֵגָֽה׃ {פ}
 
 
 But Thou, O Lord, knowst me: Thou hast seen me, and tried my heart towards Thee: pull them out like sheep for the slaughter, and prepare them for the day of slaughter.
@@ -3436,7 +3436,7 @@ How long shall the land mourn, and the herbs of the whole field wither? for the 
 [https://torahapp.org/share/book/Jeremiah/r/12:5](https://torahapp.org/share/book/Jeremiah/r/12:5)
 
 
-כִּ֣י אֶת־רַגְלִ֥ים׀רַ֙צְתָּה֙ וַיַּלְא֔וּךָ וְאֵ֥יךְ תְּתַחֲרֶ֖ה אֶת־הַסּוּסִ֑ים וּבְאֶ֤רֶץ שָׁלוֹם֙ אַתָּ֣ה בוֹטֵ֔חַ וְאֵ֥יךְ תַּעֲשֶׂ֖ה בִּגְא֥וֹן הַיַּרְדֵּֽן׃
+כִּ֣י אֶת־רַגְלִ֥ים ׀ רַ֙צְתָּה֙ וַיַּלְא֔וּךָ וְאֵ֥יךְ תְּתַחֲרֶ֖ה אֶת־הַסּוּסִ֑ים וּבְאֶ֤רֶץ שָׁלוֹם֙ אַתָּ֣ה בוֹטֵ֔חַ וְאֵ֥יךְ תַּעֲשֶׂ֖ה בִּגְא֥וֹן הַיַּרְדֵּֽן׃
 
 
 If thou hast run with the footmen, and they have wearied thee, then how canst thou contend with horses? And dost thou feel secure in the land of peace? how wilt thou do in the wild country of the Yarden?
@@ -3447,7 +3447,7 @@ If thou hast run with the footmen, and they have wearied thee, then how canst th
 [https://torahapp.org/share/book/Jeremiah/r/12:6](https://torahapp.org/share/book/Jeremiah/r/12:6)
 
 
-כִּ֧י גַם־אַחֶ֣יךָ וּבֵית־אָבִ֗יךָ גַּם־הֵ֙מָּה֙ בָּ֣גְדוּ בָ֔ךְ גַּם־הֵ֛מָּה קָרְא֥וּ אַחֲרֶ֖יךָ מָלֵ֑א אַל־תַּאֲמֵ֣ן בָּ֔ם כִּֽי־יְדַבְּר֥וּ אֵלֶ֖יךָ טוֹבֽוֹת׃{ס}
+כִּ֧י גַם־אַחֶ֣יךָ וּבֵית־אָבִ֗יךָ גַּם־הֵ֙מָּה֙ בָּ֣גְדוּ בָ֔ךְ גַּם־הֵ֛מָּה קָרְא֥וּ אַחֲרֶ֖יךָ מָלֵ֑א אַל־תַּאֲמֵ֣ן בָּ֔ם כִּֽי־יְדַבְּר֥וּ אֵלֶ֖יךָ טוֹבֽוֹת׃ {ס}
 
 
 For even thy brethren, and the house of thy father, even they deal treacherously with thee: indeed, they are in full cry after thee: believe them not, though they speak fair words to thee.
@@ -3513,7 +3513,7 @@ They have made it desolate, and being desolate it mourns to me; the whole land i
 [https://torahapp.org/share/book/Jeremiah/r/12:12](https://torahapp.org/share/book/Jeremiah/r/12:12)
 
 
-עַֽל־כׇּל־שְׁפָיִ֣ם בַּמִּדְבָּ֗ר בָּ֚אוּ שֹֽׁדְדִ֔ים כִּ֣י חֶ֤רֶב לַֽיהֹוָה֙ אֹֽכְלָ֔ה מִקְצֵה־אֶ֖רֶץ וְעַד־קְצֵ֣ה הָאָ֑רֶץ אֵ֥ין שָׁל֖וֹם לְכׇל־בָּשָֽׂר׃{ס}
+עַֽל־כׇּל־שְׁפָיִ֣ם בַּמִּדְבָּ֗ר בָּ֚אוּ שֹֽׁדְדִ֔ים כִּ֣י חֶ֤רֶב לַֽיהֹוָה֙ אֹֽכְלָ֔ה מִקְצֵה־אֶ֖רֶץ וְעַד־קְצֵ֣ה הָאָ֑רֶץ אֵ֥ין שָׁל֖וֹם לְכׇל־בָּשָֽׂר׃ {ס}
 
 
 The spoilers are come upon all high hills through the wilderness: for the sword of the Lord devours from the one end of the land to the other end of the land: no flesh has peace.
@@ -3524,7 +3524,7 @@ The spoilers are come upon all high hills through the wilderness: for the sword 
 [https://torahapp.org/share/book/Jeremiah/r/12:13](https://torahapp.org/share/book/Jeremiah/r/12:13)
 
 
-זָרְע֤וּ חִטִּים֙ וְקֹצִ֣ים קָצָ֔רוּ נֶחְל֖וּ לֹ֣א יוֹעִ֑לוּ וּבֹ֙שׁוּ֙ מִתְּבוּאֹ֣תֵיכֶ֔ם מֵחֲר֖וֹן אַף־יְהֹוָֽה׃{פ}
+זָרְע֤וּ חִטִּים֙ וְקֹצִ֣ים קָצָ֔רוּ נֶחְל֖וּ לֹ֣א יוֹעִ֑לוּ וּבֹ֙שׁוּ֙ מִתְּבוּאֹ֣תֵיכֶ֔ם מֵחֲר֖וֹן אַף־יְהֹוָֽה׃ {פ}
 
 
 They have sown wheat, but have reaped thorns: they have put themselves to pain, but shall not profit: be then ashamed of your harvests because of the fierce anger of the Lord.
@@ -3535,7 +3535,7 @@ They have sown wheat, but have reaped thorns: they have put themselves to pain, 
 [https://torahapp.org/share/book/Jeremiah/r/12:14](https://torahapp.org/share/book/Jeremiah/r/12:14)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה עַל־כׇּל־שְׁכֵנַי֙ הָֽרָעִ֔ים הַנֹּֽגְעִים֙ בַּֽנַּחֲלָ֔ה אֲשֶׁר־הִנְחַ֥לְתִּי אֶת־עַמִּ֖י אֶת־יִשְׂרָאֵ֑ל הִנְנִ֤י נֹֽתְשָׁם֙ מֵעַ֣ל אַדְמָתָ֔ם וְאֶת־בֵּ֥ית יְהוּדָ֖ה אֶתּ֥וֹשׁ מִתּוֹכָֽם׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה עַל־כׇּל־שְׁכֵנַי֙ הָֽרָעִ֔ים הַנֹּֽגְעִים֙ בַּֽנַּחֲלָ֔ה אֲשֶׁר־הִנְחַ֥לְתִּי אֶת־עַמִּ֖י אֶת־יִשְׂרָאֵ֑ל הִנְנִ֤י נֹֽתְשָׁם֙ מֵעַ֣ל אַדְמָתָ֔ם וְאֶת־בֵּ֥ית יְהוּדָ֖ה אֶתּ֥וֹשׁ מִתּוֹכָֽם׃
 
 
 Thus says the Lord against all my evil neighbours, that touch the inheritance which I have caused my people Yisra᾽el to inherit; Behold, I will pluck them out of their land, and pluck out the house of Yehuda from among them.
@@ -3568,7 +3568,7 @@ And it shall come to pass, if they will diligently learn the ways of my people, 
 [https://torahapp.org/share/book/Jeremiah/r/12:17](https://torahapp.org/share/book/Jeremiah/r/12:17)
 
 
-וְאִ֖ם לֹ֣א יִשְׁמָ֑עוּ וְנָ֨תַשְׁתִּ֜י אֶת־הַגּ֥וֹי הַה֛וּא נָת֥וֹשׁ וְאַבֵּ֖ד נְאֻם־יְהֹוָֽה׃{ס}
+וְאִ֖ם לֹ֣א יִשְׁמָ֑עוּ וְנָ֨תַשְׁתִּ֜י אֶת־הַגּ֥וֹי הַה֛וּא נָת֥וֹשׁ וְאַבֵּ֖ד נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 But if they will not obey, I will utterly pluck up and destroy that nation, says the Lord.
@@ -3593,7 +3593,7 @@ Thus says the Lord to me, Go and get thee a linen girdle, and put it upon thy lo
 [https://torahapp.org/share/book/Jeremiah/r/13:2](https://torahapp.org/share/book/Jeremiah/r/13:2)
 
 
-וָאֶקְנֶ֥ה אֶת־הָאֵז֖וֹר כִּדְבַ֣ר יְהֹוָ֑ה וָאָשִׂ֖ם עַל־מׇתְנָֽי׃{פ}
+וָאֶקְנֶ֥ה אֶת־הָאֵז֖וֹר כִּדְבַ֣ר יְהֹוָ֑ה וָאָשִׂ֖ם עַל־מׇתְנָֽי׃ {פ}
 
 
 So I got a girdle according to the word of the Lord, and put in on my loins.
@@ -3648,7 +3648,7 @@ And it came to pass after many days, that the Lord said to me, Arise, go to Pera
 [https://torahapp.org/share/book/Jeremiah/r/13:7](https://torahapp.org/share/book/Jeremiah/r/13:7)
 
 
-וָאֵלֵ֣ךְ פְּרָ֔תָה וָאֶחְפֹּ֗ר וָֽאֶקַּח֙ אֶת־הָ֣אֵז֔וֹר מִן־הַמָּק֖וֹם אֲשֶׁר־טְמַנְתִּ֣יו שָׁ֑מָּה וְהִנֵּה֙ נִשְׁחַ֣ת הָאֵז֔וֹר לֹ֥א יִצְלַ֖ח לַכֹּֽל׃{פ}
+וָאֵלֵ֣ךְ פְּרָ֔תָה וָאֶחְפֹּ֗ר וָֽאֶקַּח֙ אֶת־הָ֣אֵז֔וֹר מִן־הַמָּק֖וֹם אֲשֶׁר־טְמַנְתִּ֣יו שָׁ֑מָּה וְהִנֵּה֙ נִשְׁחַ֣ת הָאֵז֔וֹר לֹ֥א יִצְלַ֖ח לַכֹּֽל׃ {פ}
 
 
 Then I went to Perat, and dug, and took the girdle from the place where I had hid it: and, behold, the girdle was spoilt, it was profitable for nothing.
@@ -3681,7 +3681,7 @@ Thus says the Lord, After this manner will I spoil the pride of Yehuda, and the 
 [https://torahapp.org/share/book/Jeremiah/r/13:10](https://torahapp.org/share/book/Jeremiah/r/13:10)
 
 
-הָעָם֩ הַזֶּ֨ה הָרָ֜ע הַֽמֵּאֲנִ֣ים**׀** לִשְׁמ֣וֹעַ אֶת־דְּבָרַ֗י הַהֹֽלְכִים֙ בִּשְׁרִר֣וּת לִבָּ֔ם וַיֵּלְכ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעׇבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם וִיהִי֙ כָּאֵז֣וֹר הַזֶּ֔ה אֲשֶׁ֥ר לֹֽא־יִצְלַ֖ח לַכֹּֽל׃{ס}
+הָעָם֩ הַזֶּ֨ה הָרָ֜ע הַֽמֵּאֲנִ֣ים **׀** לִשְׁמ֣וֹעַ אֶת־דְּבָרַ֗י הַהֹֽלְכִים֙ בִּשְׁרִר֣וּת לִבָּ֔ם וַיֵּלְכ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעׇבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם וִיהִי֙ כָּאֵז֣וֹר הַזֶּ֔ה אֲשֶׁ֥ר לֹֽא־יִצְלַ֖ח לַכֹּֽל׃ {ס}
 
 
 This evil people, which refuse to hear my words, which walk in the stubbornness of their heart, and go after other gods, to serve them, and to worship them, shall even be as this girdle, which is good for nothing.
@@ -3703,7 +3703,7 @@ For as the girdle cleaves to the loins of a man, so have I caused the whole hous
 [https://torahapp.org/share/book/Jeremiah/r/13:12](https://torahapp.org/share/book/Jeremiah/r/13:12)
 
 
-וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם אֶת־הַדָּבָ֣ר הַזֶּ֗ה{ס}כֹּֽה־אָמַ֤ר יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כׇּל־נֵ֖בֶל יִמָּ֣לֵא יָ֑יִן וְאָמְר֣וּ אֵלֶ֔יךָ הֲיָדֹ֙עַ֙ לֹ֣א נֵדַ֔ע כִּ֥י כׇל־נֵ֖בֶל יִמָּ֥לֵא יָֽיִן׃
+וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם אֶת־הַדָּבָ֣ר הַזֶּ֗ה {ס} כֹּֽה־אָמַ֤ר יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כׇּל־נֵ֖בֶל יִמָּ֣לֵא יָ֑יִן וְאָמְר֣וּ אֵלֶ֔יךָ הֲיָדֹ֙עַ֙ לֹ֣א נֵדַ֔ע כִּ֥י כׇל־נֵ֖בֶל יִמָּ֥לֵא יָֽיִן׃
 
 
 Therefore thou shalt speak to them this word; Thus says the Lord God of Yisra᾽el, Every bottle shall be filled with wine; and when they shall say to thee, Do we not certainly know that every bottle shall be filled with wine?
@@ -3758,7 +3758,7 @@ Give glory to the Lord your God, before it grows dark, and before your feet stum
 [https://torahapp.org/share/book/Jeremiah/r/13:17](https://torahapp.org/share/book/Jeremiah/r/13:17)
 
 
-וְאִם֙ לֹ֣א תִשְׁמָע֔וּהָ בְּמִסְתָּרִ֥ים תִּבְכֶּֽה־נַפְשִׁ֖י מִפְּנֵ֣י גֵוָ֑ה וְדָמֹ֨עַ תִּדְמַ֜ע וְתֵרַ֤ד עֵינִי֙ דִּמְעָ֔ה כִּ֥י נִשְׁבָּ֖ה עֵ֥דֶר יְהֹוָֽה׃{ס}
+וְאִם֙ לֹ֣א תִשְׁמָע֔וּהָ בְּמִסְתָּרִ֥ים תִּבְכֶּֽה־נַפְשִׁ֖י מִפְּנֵ֣י גֵוָ֑ה וְדָמֹ֨עַ תִּדְמַ֜ע וְתֵרַ֤ד עֵינִי֙ דִּמְעָ֔ה כִּ֥י נִשְׁבָּ֖ה עֵ֥דֶר יְהֹוָֽה׃ {ס}
 
 
 But if you will not hear it, my soul shall weep in secret for your pride; and my eye shall weep sore, and run down with tears, because the Lord’s flock is carried away captive.
@@ -3780,7 +3780,7 @@ Say to the king and to the queen mother, Humble yourselves, sit down: for your g
 [https://torahapp.org/share/book/Jeremiah/r/13:19](https://torahapp.org/share/book/Jeremiah/r/13:19)
 
 
-עָרֵ֥י הַנֶּ֛גֶב סֻגְּר֖וּ וְאֵ֣ין פֹּתֵ֑חַ הׇגְלָ֧ת יְהוּדָ֛ה כֻּלָּ֖הּ הׇגְלָ֥ת שְׁלוֹמִֽים׃{ס}
+עָרֵ֥י הַנֶּ֛גֶב סֻגְּר֖וּ וְאֵ֣ין פֹּתֵ֑חַ הׇגְלָ֧ת יְהוּדָ֛ה כֻּלָּ֖הּ הׇגְלָ֥ת שְׁלוֹמִֽים׃ {ס}
 
 
 The cities of the Negev shall be shut up, and none shall open them: Yehuda shall be carried away captive entirely, it shall be wholly carried away captive.
@@ -3868,7 +3868,7 @@ Therefore will I strip thy skirts about thy face, that thy shame may be seen.
 [https://torahapp.org/share/book/Jeremiah/r/13:27](https://torahapp.org/share/book/Jeremiah/r/13:27)
 
 
-נִאֻפַ֤יִךְ וּמִצְהֲלוֹתַ֙יִךְ֙ זִמַּ֣ת זְנוּתֵ֔ךְ עַל־גְּבָעוֹת֙ בַּשָּׂדֶ֔ה רָאִ֖יתִי שִׁקּוּצָ֑יִךְ א֥וֹי לָךְ֙ יְר֣וּשָׁלַ֔͏ִם לֹ֣א תִטְהֲרִ֔י אַחֲרֵ֥י מָתַ֖י עֹֽד׃{ס}
+נִאֻפַ֤יִךְ וּמִצְהֲלוֹתַ֙יִךְ֙ זִמַּ֣ת זְנוּתֵ֔ךְ עַל־גְּבָעוֹת֙ בַּשָּׂדֶ֔ה רָאִ֖יתִי שִׁקּוּצָ֑יִךְ א֥וֹי לָךְ֙ יְר֣וּשָׁלַ֔͏ִם לֹ֣א תִטְהֲרִ֔י אַחֲרֵ֥י מָתַ֖י עֹֽד׃ {ס}
 
 
 I have seen thy adulteries, and thy neighings, thy disgusting harlotry, and thy abominable idols on the hills in the field. Woe to thee, O Yerushalayim! wilt thou not be made clean? How much longer will it be?
@@ -3970,7 +3970,7 @@ O the hope of Yisra᾽el, its saviour in time of trouble, why shouldst Thou be a
 [https://torahapp.org/share/book/Jeremiah/r/14:9](https://torahapp.org/share/book/Jeremiah/r/14:9)
 
 
-לָ֤מָּה תִֽהְיֶה֙ כְּאִ֣ישׁ נִדְהָ֔ם כְּגִבּ֖וֹר לֹא־יוּכַ֣ל לְהוֹשִׁ֑יעַ וְאַתָּ֧ה בְקִרְבֵּ֣נוּ יְהֹוָ֗ה וְשִׁמְךָ֛ עָלֵ֥ינוּ נִקְרָ֖א אַל־תַּנִּחֵֽנוּ׃{ס}
+לָ֤מָּה תִֽהְיֶה֙ כְּאִ֣ישׁ נִדְהָ֔ם כְּגִבּ֖וֹר לֹא־יוּכַ֣ל לְהוֹשִׁ֑יעַ וְאַתָּ֧ה בְקִרְבֵּ֣נוּ יְהֹוָ֗ה וְשִׁמְךָ֛ עָלֵ֥ינוּ נִקְרָ֖א אַל־תַּנִּחֵֽנוּ׃ {ס}
 
 
 Why shouldst Thou be as a man surprised, as a mighty man that cannot save? yet Thou, O Lord, art in the midst of us, and we are called by Thy name; leave us not.
@@ -3981,7 +3981,7 @@ Why shouldst Thou be as a man surprised, as a mighty man that cannot save? yet T
 [https://torahapp.org/share/book/Jeremiah/r/14:10](https://torahapp.org/share/book/Jeremiah/r/14:10)
 
 
-כֹּה־אָמַ֨ר יְהֹוָ֜ה לָעָ֣ם הַזֶּ֗ה כֵּ֤ן אָֽהֲבוּ֙ לָנ֔וּעַ רַגְלֵיהֶ֖ם לֹ֣א חָשָׂ֑כוּ וַֽיהֹוָה֙ לֹ֣א רָצָ֔ם עַתָּה֙ יִזְכֹּ֣ר עֲוֺנָ֔ם וְיִפְקֹ֖ד חַטֹּאתָֽם׃{פ}
+כֹּה־אָמַ֨ר יְהֹוָ֜ה לָעָ֣ם הַזֶּ֗ה כֵּ֤ן אָֽהֲבוּ֙ לָנ֔וּעַ רַגְלֵיהֶ֖ם לֹ֣א חָשָׂ֑כוּ וַֽיהֹוָה֙ לֹ֣א רָצָ֔ם עַתָּה֙ יִזְכֹּ֣ר עֲוֺנָ֔ם וְיִפְקֹ֖ד חַטֹּאתָֽם׃ {פ}
 
 
 Thus says the Lord to this people, Thus have they loved to wander, they have not restrained their feet, therefore the Lord does not accept them; he will now remember their iniquity, and punish their sins.
@@ -4003,7 +4003,7 @@ Then said the Lord to me, Pray not for this people for their good.
 [https://torahapp.org/share/book/Jeremiah/r/14:12](https://torahapp.org/share/book/Jeremiah/r/14:12)
 
 
-כִּ֣י יָצֻ֗מוּ אֵינֶ֤נִּי שֹׁמֵ֙עַ֙ אֶל־רִנָּתָ֔ם וְכִ֧י יַעֲל֛וּ עֹלָ֥ה וּמִנְחָ֖ה אֵינֶ֣נִּי רֹצָ֑ם כִּ֗י בַּחֶ֙רֶב֙ וּבָרָעָ֣ב וּבַדֶּ֔בֶר אָנֹכִ֖י מְכַלֶּ֥ה אוֹתָֽם׃{ס}
+כִּ֣י יָצֻ֗מוּ אֵינֶ֤נִּי שֹׁמֵ֙עַ֙ אֶל־רִנָּתָ֔ם וְכִ֧י יַעֲל֛וּ עֹלָ֥ה וּמִנְחָ֖ה אֵינֶ֣נִּי רֹצָ֑ם כִּ֗י בַּחֶ֙רֶב֙ וּבָרָעָ֣ב וּבַדֶּ֔בֶר אָנֹכִ֖י מְכַלֶּ֥ה אוֹתָֽם׃ {ס}
 
 
 When they fast, I will not hear their cry; and when they offer burnt offering and a meal offering, I will not accept them: but I will consume them by the sword, and by the famine, and by the pestilence.
@@ -4014,7 +4014,7 @@ When they fast, I will not hear their cry; and when they offer burnt offering an
 [https://torahapp.org/share/book/Jeremiah/r/14:13](https://torahapp.org/share/book/Jeremiah/r/14:13)
 
 
-וָאֹמַ֞ר אֲהָ֣הּ**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנֵּ֨ה הַנְּבִאִ֜ים אֹמְרִ֤ים לָהֶם֙ לֹא־תִרְא֣וּ חֶ֔רֶב וְרָעָ֖ב לֹֽא־יִהְיֶ֣ה לָכֶ֑ם כִּֽי־שְׁל֤וֹם אֱמֶת֙ אֶתֵּ֣ן לָכֶ֔ם בַּמָּק֖וֹם הַזֶּֽה׃{ס}
+וָאֹמַ֞ר אֲהָ֣הּ **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנֵּ֨ה הַנְּבִאִ֜ים אֹמְרִ֤ים לָהֶם֙ לֹא־תִרְא֣וּ חֶ֔רֶב וְרָעָ֖ב לֹֽא־יִהְיֶ֣ה לָכֶ֑ם כִּֽי־שְׁל֤וֹם אֱמֶת֙ אֶתֵּ֣ן לָכֶ֔ם בַּמָּק֖וֹם הַזֶּֽה׃ {ס}
 
 
 Then said I, Ah, Lord God! behold, the prophets say to them, You shall not see the sword, neither shall you have famine; but I will give you assured peace in this place.
@@ -4025,7 +4025,7 @@ Then said I, Ah, Lord God! behold, the prophets say to them, You shall not see t
 [https://torahapp.org/share/book/Jeremiah/r/14:14](https://torahapp.org/share/book/Jeremiah/r/14:14)
 
 
-וַיֹּ֨אמֶר יְהֹוָ֜ה אֵלַ֗י שֶׁ֚קֶר הַנְּבִאִים֙ נִבְּאִ֣ים בִּשְׁמִ֔י לֹ֤א שְׁלַחְתִּים֙ וְלֹ֣א צִוִּיתִ֔ים וְלֹ֥א דִבַּ֖רְתִּי אֲלֵיהֶ֑ם חֲז֨וֹן שֶׁ֜קֶר וְקֶ֤סֶם (ואלול ותרמות) [וֶאֱלִיל֙ וְתַרְמִ֣ית] לִבָּ֔ם הֵ֖מָּה מִֽתְנַבְּאִ֥ים לָכֶֽם׃{ס}
+וַיֹּ֨אמֶר יְהֹוָ֜ה אֵלַ֗י שֶׁ֚קֶר הַנְּבִאִים֙ נִבְּאִ֣ים בִּשְׁמִ֔י לֹ֤א שְׁלַחְתִּים֙ וְלֹ֣א צִוִּיתִ֔ים וְלֹ֥א דִבַּ֖רְתִּי אֲלֵיהֶ֑ם חֲז֨וֹן שֶׁ֜קֶר וְקֶ֤סֶם (ואלול ותרמות) [וֶאֱלִיל֙ וְתַרְמִ֣ית] לִבָּ֔ם הֵ֖מָּה מִֽתְנַבְּאִ֥ים לָכֶֽם׃ {ס}
 
 
 Then the Lord said to me, The prophets prophesy lies in my name: I sent them not, neither have I commanded them, neither spoke I to them: they prophesy to you a false vision and divination, and a thing of nought, and the deceit of their own heart.
@@ -4047,7 +4047,7 @@ Therefore thus says the Lord concerning the prophets that prophesy in my name, a
 [https://torahapp.org/share/book/Jeremiah/r/14:16](https://torahapp.org/share/book/Jeremiah/r/14:16)
 
 
-וְהָעָ֣ם אֲשֶׁר־הֵ֣מָּה נִבְּאִ֣ים לָהֶ֡ם יִהְי֣וּ מֻשְׁלָכִים֩ בְּחֻצ֨וֹת יְרוּשָׁלַ֜͏ִם מִפְּנֵ֣י**׀** הָרָעָ֣ב וְהַחֶ֗רֶב וְאֵ֤ין מְקַבֵּר֙ לָהֵ֔מָּה הֵ֣מָּה נְשֵׁיהֶ֔ם וּבְנֵיהֶ֖ם וּבְנֹתֵיהֶ֑ם וְשָׁפַכְתִּ֥י עֲלֵיהֶ֖ם אֶת־רָעָתָֽם׃
+וְהָעָ֣ם אֲשֶׁר־הֵ֣מָּה נִבְּאִ֣ים לָהֶ֡ם יִהְי֣וּ מֻשְׁלָכִים֩ בְּחֻצ֨וֹת יְרוּשָׁלַ֜͏ִם מִפְּנֵ֣י **׀** הָרָעָ֣ב וְהַחֶ֗רֶב וְאֵ֤ין מְקַבֵּר֙ לָהֵ֔מָּה הֵ֣מָּה נְשֵׁיהֶ֔ם וּבְנֵיהֶ֖ם וּבְנֹתֵיהֶ֑ם וְשָׁפַכְתִּ֥י עֲלֵיהֶ֖ם אֶת־רָעָתָֽם׃
 
 
 And the people to whom they prophesy shall be cast out in the streets of Yerushalayim because of the famine and the sword; and they shall have none to bury them, neither them, their wives, nor their sons, nor their daughters: for I will pour their wickedness upon them.
@@ -4069,7 +4069,7 @@ Therefore thou shalt say this word to them; Let my eyes run down with tears nigh
 [https://torahapp.org/share/book/Jeremiah/r/14:18](https://torahapp.org/share/book/Jeremiah/r/14:18)
 
 
-אִם־יָצָ֣אתִי הַשָּׂדֶ֗ה וְהִנֵּה֙ חַלְלֵי־חֶ֔רֶב וְאִם֙ בָּ֣אתִי הָעִ֔יר וְהִנֵּ֖ה תַּחֲלוּאֵ֣י רָעָ֑ב כִּֽי־גַם־נָבִ֧יא גַם־כֹּהֵ֛ן סָחֲר֥וּ אֶל־אֶ֖רֶץ וְלֹ֥א יָדָֽעוּ׃{ס}
+אִם־יָצָ֣אתִי הַשָּׂדֶ֗ה וְהִנֵּה֙ חַלְלֵי־חֶ֔רֶב וְאִם֙ בָּ֣אתִי הָעִ֔יר וְהִנֵּ֖ה תַּחֲלוּאֵ֣י רָעָ֑ב כִּֽי־גַם־נָבִ֧יא גַם־כֹּהֵ֛ן סָחֲר֥וּ אֶל־אֶ֖רֶץ וְלֹ֥א יָדָֽעוּ׃ {ס}
 
 
 If I go forth into the field, then behold the slain with the sword! and if I enter into the city, then behold those that are sick with famine! for both prophet and priest go about into a land that they know not.
@@ -4113,7 +4113,7 @@ Do not abhor us, for Thy name’s sake, do not dishonour the throne of Thy glory
 [https://torahapp.org/share/book/Jeremiah/r/14:22](https://torahapp.org/share/book/Jeremiah/r/14:22)
 
 
-הֲיֵ֨שׁ בְּהַבְלֵ֤י הַגּוֹיִם֙ מַגְשִׁמִ֔ים וְאִם־הַשָּׁמַ֖יִם יִתְּנ֣וּ רְבִבִ֑ים הֲלֹ֨א אַתָּה־ה֜וּא יְהֹוָ֤ה אֱלֹהֵ֙ינוּ֙ וּנְקַוֶּה־לָּ֔ךְ כִּֽי־אַתָּ֥ה עָשִׂ֖יתָ אֶת־כׇּל־אֵֽלֶּה׃{פ}
+הֲיֵ֨שׁ בְּהַבְלֵ֤י הַגּוֹיִם֙ מַגְשִׁמִ֔ים וְאִם־הַשָּׁמַ֖יִם יִתְּנ֣וּ רְבִבִ֑ים הֲלֹ֨א אַתָּה־ה֜וּא יְהֹוָ֤ה אֱלֹהֵ֙ינוּ֙ וּנְקַוֶּה־לָּ֔ךְ כִּֽי־אַתָּ֥ה עָשִׂ֖יתָ אֶת־כׇּל־אֵֽלֶּה׃ {פ}
 
 
 Are there any among the worthless gods of the nations that can cause rain? or can the heavens give showers? art not Thou he, O Lord our God? therefore we set our hope on Thee: for Thou hast made all these things.
@@ -4215,7 +4215,7 @@ Their widows are increased to me above the sand of the seas: I have brought upon
 [https://torahapp.org/share/book/Jeremiah/r/15:9](https://torahapp.org/share/book/Jeremiah/r/15:9)
 
 
-אֻמְלְלָ֞ה יֹלֶ֣דֶת הַשִּׁבְעָ֗ה נָפְחָ֥ה נַפְשָׁ֛הּ (באה) [בָּ֥א] שִׁמְשָׁ֛הּ בְּעֹ֥ד יוֹמָ֖ם בּ֣וֹשָׁה וְחָפֵ֑רָה וּשְׁאֵרִיתָ֗ם לַחֶ֧רֶב אֶתֵּ֛ן לִפְנֵ֥י אֹיְבֵיהֶ֖ם נְאֻם־יְהֹוָֽה׃{ס}
+אֻמְלְלָ֞ה יֹלֶ֣דֶת הַשִּׁבְעָ֗ה נָפְחָ֥ה נַפְשָׁ֛הּ (באה) [בָּ֥א] שִׁמְשָׁ֛הּ בְּעֹ֥ד יוֹמָ֖ם בּ֣וֹשָׁה וְחָפֵ֑רָה וּשְׁאֵרִיתָ֗ם לַחֶ֧רֶב אֶתֵּ֛ן לִפְנֵ֥י אֹיְבֵיהֶ֖ם נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 She that has born seven languishes: she has fainted away; her sun is gone down while it was yet day: she has been ashamed and confounded: and the residue of them will I deliver to the sword before their enemies, says the Lord.
@@ -4226,7 +4226,7 @@ She that has born seven languishes: she has fainted away; her sun is gone down w
 [https://torahapp.org/share/book/Jeremiah/r/15:10](https://torahapp.org/share/book/Jeremiah/r/15:10)
 
 
-אֽוֹי־לִ֣י אִמִּ֔י כִּ֣י יְלִדְתִּ֗נִי אִ֥ישׁ רִ֛יב וְאִ֥ישׁ מָד֖וֹן לְכׇל־הָאָ֑רֶץ לֹֽא־נָשִׁ֥יתִי וְלֹא־נָֽשׁוּ־בִ֖י כֻּלֹּ֥ה מְקַֽלְלַֽוְנִי׃{ס}
+אֽוֹי־לִ֣י אִמִּ֔י כִּ֣י יְלִדְתִּ֗נִי אִ֥ישׁ רִ֛יב וְאִ֥ישׁ מָד֖וֹן לְכׇל־הָאָ֑רֶץ לֹֽא־נָשִׁ֥יתִי וְלֹא־נָֽשׁוּ־בִ֖י כֻּלֹּ֥ה מְקַֽלְלַֽוְנִי׃ {ס}
 
 
 Woe is me, my mother, that thou hast born me a man of strife and a man of contention to the whole earth! I have neither lent, nor have men lent to me; yet every one of them curses me.
@@ -4237,7 +4237,7 @@ Woe is me, my mother, that thou hast born me a man of strife and a man of conten
 [https://torahapp.org/share/book/Jeremiah/r/15:11](https://torahapp.org/share/book/Jeremiah/r/15:11)
 
 
-אָמַ֣ר יְהֹוָ֔ה אִם־לֹ֥א (שרותך) [שֵׁרִיתִ֖יךָ] לְט֑וֹב אִם־ל֣וֹא**׀** הִפְגַּ֣עְתִּֽי בְךָ֗ בְּעֵ֥ת רָעָ֛ה וּבְעֵ֥ת צָרָ֖ה אֶת־הָאֹיֵֽב׃
+אָמַ֣ר יְהֹוָ֔ה אִם־לֹ֥א (שרותך) [שֵׁרִיתִ֖יךָ] לְט֑וֹב אִם־ל֣וֹא **׀** הִפְגַּ֣עְתִּֽי בְךָ֗ בְּעֵ֥ת רָעָ֛ה וּבְעֵ֥ת צָרָ֖ה אֶת־הָאֹיֵֽב׃
 
 
 The Lord said, Have I not provided for thy welfare; have I not made the enemy entreat thy intercession, in the time of evil and in the time of affliction.
@@ -4248,7 +4248,7 @@ The Lord said, Have I not provided for thy welfare; have I not made the enemy en
 [https://torahapp.org/share/book/Jeremiah/r/15:12](https://torahapp.org/share/book/Jeremiah/r/15:12)
 
 
-הֲיָרֹ֨עַ בַּרְזֶ֧ל׀בַּרְזֶ֛ל מִצָּפ֖וֹן וּנְחֹֽשֶׁת׃
+הֲיָרֹ֨עַ בַּרְזֶ֧ל ׀ בַּרְזֶ֛ל מִצָּפ֖וֹן וּנְחֹֽשֶׁת׃
 
 
 Shall iron break iron from the north, and brass.
@@ -4270,7 +4270,7 @@ Thy substance and thy treasures will I give to the spoil without price, and that
 [https://torahapp.org/share/book/Jeremiah/r/15:14](https://torahapp.org/share/book/Jeremiah/r/15:14)
 
 
-וְהַֽעֲבַרְתִּי֙ אֶת־אֹ֣יְבֶ֔יךָ בְּאֶ֖רֶץ לֹ֣א יָדָ֑עְתָּ כִּי־אֵ֛שׁ קָדְחָ֥ה בְאַפִּ֖י עֲלֵיכֶ֥ם תּוּקָֽד׃{ס}
+וְהַֽעֲבַרְתִּי֙ אֶת־אֹ֣יְבֶ֔יךָ בְּאֶ֖רֶץ לֹ֣א יָדָ֑עְתָּ כִּי־אֵ֛שׁ קָדְחָ֥ה בְאַפִּ֖י עֲלֵיכֶ֥ם תּוּקָֽד׃ {ס}
 
 
 And I will cause thee to pass with thy enemies into a land which thou knowst not: for a fire is kindled in my anger, which shall burn upon you.
@@ -4292,7 +4292,7 @@ O Lord, Thou knowst: remember me, and be mindful of me, and revenge me of my per
 [https://torahapp.org/share/book/Jeremiah/r/15:16](https://torahapp.org/share/book/Jeremiah/r/15:16)
 
 
-נִמְצְא֤וּ דְבָרֶ֙יךָ֙ וָאֹ֣כְלֵ֔ם וַיְהִ֤י (דבריך) [דְבָֽרְךָ֙] לִ֔י לְשָׂשׂ֖וֹן וּלְשִׂמְחַ֣ת לְבָבִ֑י כִּֽי־נִקְרָ֤א שִׁמְךָ֙ עָלַ֔י יְהֹוָ֖ה אֱלֹהֵ֥י צְבָאֽוֹת׃{ס}
+נִמְצְא֤וּ דְבָרֶ֙יךָ֙ וָאֹ֣כְלֵ֔ם וַיְהִ֤י (דבריך) [דְבָֽרְךָ֙] לִ֔י לְשָׂשׂ֖וֹן וּלְשִׂמְחַ֣ת לְבָבִ֑י כִּֽי־נִקְרָ֤א שִׁמְךָ֙ עָלַ֔י יְהֹוָ֖ה אֱלֹהֵ֥י צְבָאֽוֹת׃ {ס}
 
 
 Thy words were found, and I did eat them; and Thy word was to me the joy and rejoicing of my heart: for I am called by Thy name, O Lord God of hosts.
@@ -4314,7 +4314,7 @@ I sat not in the assembly of the merrymakers, nor rejoiced; I sat alone because 
 [https://torahapp.org/share/book/Jeremiah/r/15:18](https://torahapp.org/share/book/Jeremiah/r/15:18)
 
 
-לָ֣מָּה הָיָ֤ה כְאֵבִי֙ נֶ֔צַח וּמַכָּתִ֖י אֲנוּשָׁ֑ה מֵֽאֲנָה֙ הֵרָפֵ֔א הָי֨וֹ תִהְיֶ֥ה לִי֙ כְּמ֣וֹ אַכְזָ֔ב מַ֖יִם לֹ֥א נֶאֱמָֽנוּ׃{ס}
+לָ֣מָּה הָיָ֤ה כְאֵבִי֙ נֶ֔צַח וּמַכָּתִ֖י אֲנוּשָׁ֑ה מֵֽאֲנָה֙ הֵרָפֵ֔א הָי֨וֹ תִהְיֶ֥ה לִי֙ כְּמ֣וֹ אַכְזָ֔ב מַ֖יִם לֹ֥א נֶאֱמָֽנוּ׃ {ס}
 
 
 Why is my pain perpetual, and my wound incurable, refusing to be healed? wilt Thou be to me like a deceitful stream, like waters that fail?
@@ -4347,7 +4347,7 @@ And I will make thee to this people a fortified wall of brass: and they shall fi
 [https://torahapp.org/share/book/Jeremiah/r/15:21](https://torahapp.org/share/book/Jeremiah/r/15:21)
 
 
-וְהִצַּלְתִּ֖יךָ מִיַּ֣ד רָעִ֑ים וּפְדִתִ֖יךָ מִכַּ֥ף עָרִצִֽים׃{ס}
+וְהִצַּלְתִּ֖יךָ מִיַּ֣ד רָעִ֑ים וּפְדִתִ֖יךָ מִכַּ֥ף עָרִצִֽים׃ {ס}
 
 
 And I will deliver thee out of the hand of the wicked, and I will redeem thee out of the hand of the terrible.
@@ -4372,7 +4372,7 @@ The word of the Lord came also to me, saying,
 [https://torahapp.org/share/book/Jeremiah/r/16:2](https://torahapp.org/share/book/Jeremiah/r/16:2)
 
 
-לֹא־תִקַּ֥ח לְךָ֖ אִשָּׁ֑ה וְלֹֽא־יִהְי֤וּ לְךָ֙ בָּנִ֣ים וּבָנ֔וֹת בַּמָּק֖וֹם הַזֶּֽה׃{ס}
+לֹא־תִקַּ֥ח לְךָ֖ אִשָּׁ֑ה וְלֹֽא־יִהְי֤וּ לְךָ֙ בָּנִ֣ים וּבָנ֔וֹת בַּמָּק֖וֹם הַזֶּֽה׃ {ס}
 
 
 Thou shalt not take thee a wife, neither shalt thou have sons or daughters in this place.
@@ -4383,7 +4383,7 @@ Thou shalt not take thee a wife, neither shalt thou have sons or daughters in th
 [https://torahapp.org/share/book/Jeremiah/r/16:3](https://torahapp.org/share/book/Jeremiah/r/16:3)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה עַל־הַבָּנִים֙ וְעַל־הַבָּנ֔וֹת הַיִּלּוֹדִ֖ים בַּמָּק֣וֹם הַזֶּ֑ה וְעַֽל־אִמֹּתָ֞ם הַיֹּלְד֣וֹת אוֹתָ֗ם וְעַל־אֲבוֹתָ֛ם הַמּוֹלִדִ֥ים אוֹתָ֖ם בָּאָ֥רֶץ הַזֹּֽאת׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה עַל־הַבָּנִים֙ וְעַל־הַבָּנ֔וֹת הַיִּלּוֹדִ֖ים בַּמָּק֣וֹם הַזֶּ֑ה וְעַֽל־אִמֹּתָ֞ם הַיֹּלְד֣וֹת אוֹתָ֗ם וְעַל־אֲבוֹתָ֛ם הַמּוֹלִדִ֥ים אוֹתָ֖ם בָּאָ֥רֶץ הַזֹּֽאת׃
 
 
 For thus says the Lord concerning the sons and concerning the daughters that are born in this place, and concerning their mothers that bore them, and concerning their fathers that begot them in this land;
@@ -4394,7 +4394,7 @@ For thus says the Lord concerning the sons and concerning the daughters that are
 [https://torahapp.org/share/book/Jeremiah/r/16:4](https://torahapp.org/share/book/Jeremiah/r/16:4)
 
 
-מְמוֹתֵ֨י תַחֲלֻאִ֜ים יָמֻ֗תוּ לֹ֤א יִסָּֽפְדוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִהְי֑וּ וּבַחֶ֤רֶב וּבָֽרָעָב֙ יִכְל֔וּ וְהָיְתָ֤ה נִבְלָתָם֙ לְמַאֲכָ֔ל לְע֥וֹף הַשָּׁמַ֖יִם וּלְבֶהֱמַ֥ת הָאָֽרֶץ׃{ס}
+מְמוֹתֵ֨י תַחֲלֻאִ֜ים יָמֻ֗תוּ לֹ֤א יִסָּֽפְדוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִהְי֑וּ וּבַחֶ֤רֶב וּבָֽרָעָב֙ יִכְל֔וּ וְהָיְתָ֤ה נִבְלָתָם֙ לְמַאֲכָ֔ל לְע֥וֹף הַשָּׁמַ֖יִם וּלְבֶהֱמַ֥ת הָאָֽרֶץ׃ {ס}
 
 
 they shall die of grievous deaths; they shall not be lamented; neither shall they be buried; but they shall be as dung upon the face of the earth: and they shall be consumed by the sword, and by famine; and their carcasses shall be food for the birds of the sky, and for the beasts of the earth.
@@ -4405,7 +4405,7 @@ they shall die of grievous deaths; they shall not be lamented; neither shall the
 [https://torahapp.org/share/book/Jeremiah/r/16:5](https://torahapp.org/share/book/Jeremiah/r/16:5)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אַל־תָּבוֹא֙ בֵּ֣ית מַרְזֵ֔חַ וְאַל־תֵּלֵ֣ךְ לִסְפּ֔וֹד וְאַל־תָּנֹ֖ד לָהֶ֑ם כִּֽי־אָסַ֨פְתִּי אֶת־שְׁלוֹמִ֜י מֵאֵ֨ת הָעָ֤ם הַזֶּה֙ נְאֻם־יְהֹוָ֔ה אֶת־הַחֶ֖סֶד וְאֶת־הָרַחֲמִֽים׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אַל־תָּבוֹא֙ בֵּ֣ית מַרְזֵ֔חַ וְאַל־תֵּלֵ֣ךְ לִסְפּ֔וֹד וְאַל־תָּנֹ֖ד לָהֶ֑ם כִּֽי־אָסַ֨פְתִּי אֶת־שְׁלוֹמִ֜י מֵאֵ֨ת הָעָ֤ם הַזֶּה֙ נְאֻם־יְהֹוָ֔ה אֶת־הַחֶ֖סֶד וְאֶת־הָרַחֲמִֽים׃
 
 
 For thus says the Lord, Enter not into the house of mourning, neither go to lament nor bemoan them: for I have taken away my peace from this people, says the Lord, both love and mercy.
@@ -4438,7 +4438,7 @@ neither shall men break bread for them during the mourning, to comfort him for t
 [https://torahapp.org/share/book/Jeremiah/r/16:8](https://torahapp.org/share/book/Jeremiah/r/16:8)
 
 
-וּבֵית־מִשְׁתֶּ֥ה לֹֽא־תָב֖וֹא לָשֶׁ֣בֶת אוֹתָ֑ם לֶאֱכֹ֖ל וְלִשְׁתּֽוֹת׃{פ}
+וּבֵית־מִשְׁתֶּ֥ה לֹֽא־תָב֖וֹא לָשֶׁ֣בֶת אוֹתָ֑ם לֶאֱכֹ֖ל וְלִשְׁתּֽוֹת׃ {פ}
 
 
 Thou shalt also not go into the house of feasting, to sit with them to eat and to drink.
@@ -4493,7 +4493,7 @@ and you have done worse than your fathers; for, behold, you walk every one after
 [https://torahapp.org/share/book/Jeremiah/r/16:13](https://torahapp.org/share/book/Jeremiah/r/16:13)
 
 
-וְהֵטַלְתִּ֣י אֶתְכֶ֗ם מֵעַל֙ הָאָ֣רֶץ הַזֹּ֔את עַל־הָאָ֕רֶץ אֲשֶׁר֙ לֹ֣א יְדַעְתֶּ֔ם אַתֶּ֖ם וַאֲבוֹתֵיכֶ֑ם וַעֲבַדְתֶּם־שָׁ֞ם אֶת־אֱלֹהִ֤ים אֲחֵרִים֙ יוֹמָ֣ם וָלַ֔יְלָה אֲשֶׁ֛ר לֹא־אֶתֵּ֥ן לָכֶ֖ם חֲנִינָֽה׃{פ}
+וְהֵטַלְתִּ֣י אֶתְכֶ֗ם מֵעַל֙ הָאָ֣רֶץ הַזֹּ֔את עַל־הָאָ֕רֶץ אֲשֶׁר֙ לֹ֣א יְדַעְתֶּ֔ם אַתֶּ֖ם וַאֲבוֹתֵיכֶ֑ם וַעֲבַדְתֶּם־שָׁ֞ם אֶת־אֱלֹהִ֤ים אֲחֵרִים֙ יוֹמָ֣ם וָלַ֔יְלָה אֲשֶׁ֛ר לֹא־אֶתֵּ֥ן לָכֶ֖ם חֲנִינָֽה׃ {פ}
 
 
 therefore will I cast you out of this land into a land that you know not, neither you nor your fathers; and there shall you serve other gods day and night; for I will show you no favour.
@@ -4515,7 +4515,7 @@ Therefore, behold, days are coming, says the Lord, when it shall no more be said
 [https://torahapp.org/share/book/Jeremiah/r/16:15](https://torahapp.org/share/book/Jeremiah/r/16:15)
 
 
-כִּ֣י אִם־חַי־יְהֹוָ֗ה אֲשֶׁ֨ר הֶעֱלָ֜ה אֶת־בְּנֵ֤י יִשְׂרָאֵל֙ מֵאֶ֣רֶץ צָפ֔וֹן וּמִכֹּל֙ הָאֲרָצ֔וֹת אֲשֶׁ֥ר הִדִּיחָ֖ם שָׁ֑מָּה וַהֲשִֽׁבֹתִים֙ עַל־אַדְמָתָ֔ם אֲשֶׁ֥ר נָתַ֖תִּי לַאֲבוֹתָֽם׃{פ}
+כִּ֣י אִם־חַי־יְהֹוָ֗ה אֲשֶׁ֨ר הֶעֱלָ֜ה אֶת־בְּנֵ֤י יִשְׂרָאֵל֙ מֵאֶ֣רֶץ צָפ֔וֹן וּמִכֹּל֙ הָאֲרָצ֔וֹת אֲשֶׁ֥ר הִדִּיחָ֖ם שָׁ֑מָּה וַהֲשִֽׁבֹתִים֙ עַל־אַדְמָתָ֔ם אֲשֶׁ֥ר נָתַ֖תִּי לַאֲבוֹתָֽם׃ {פ}
 
 
 but, As the Lord lives, that brought up the children of Yisra᾽el from the land of the north, and from all the lands into which he had driven them: and I will bring them back into their land that I gave to their fathers.
@@ -4548,7 +4548,7 @@ For my eyes are upon all their ways: they are not hid from my face, neither is t
 [https://torahapp.org/share/book/Jeremiah/r/16:18](https://torahapp.org/share/book/Jeremiah/r/16:18)
 
 
-וְשִׁלַּמְתִּ֣י רִאשׁוֹנָ֗ה מִשְׁנֵ֤ה עֲוֺנָם֙ וְחַטָּאתָ֔ם עַ֖ל חַלְּלָ֣ם אֶת־אַרְצִ֑י בְּנִבְלַ֤ת שִׁקּֽוּצֵיהֶם֙ וְתוֹעֲב֣וֹתֵיהֶ֔ם מָלְא֖וּ אֶת־נַחֲלָתִֽי׃{פ}
+וְשִׁלַּמְתִּ֣י רִאשׁוֹנָ֗ה מִשְׁנֵ֤ה עֲוֺנָם֙ וְחַטָּאתָ֔ם עַ֖ל חַלְּלָ֣ם אֶת־אַרְצִ֑י בְּנִבְלַ֤ת שִׁקּֽוּצֵיהֶם֙ וְתוֹעֲב֣וֹתֵיהֶ֔ם מָלְא֖וּ אֶת־נַחֲלָתִֽי׃ {פ}
 
 
 And first I will recompense their iniquity and their sin double; because they have profaned my land, they have filled my inheritance with the carcasses of their detestable and abominable things.
@@ -4581,7 +4581,7 @@ Shall a man make gods to himself, and they are no gods?
 [https://torahapp.org/share/book/Jeremiah/r/16:21](https://torahapp.org/share/book/Jeremiah/r/16:21)
 
 
-לָכֵן֙ הִנְנִ֣י מֽוֹדִיעָ֔ם בַּפַּ֣עַם הַזֹּ֔את אוֹדִיעֵ֥ם אֶת־יָדִ֖י וְאֶת־גְּבוּרָתִ֑י וְיָדְע֖וּ כִּֽי־שְׁמִ֥י יְהֹוָֽה׃{ס}
+לָכֵן֙ הִנְנִ֣י מֽוֹדִיעָ֔ם בַּפַּ֣עַם הַזֹּ֔את אוֹדִיעֵ֥ם אֶת־יָדִ֖י וְאֶת־גְּבוּרָתִ֑י וְיָדְע֖וּ כִּֽי־שְׁמִ֥י יְהֹוָֽה׃ {ס}
 
 
 Therefore, behold, I will make known to them this once, I will cause them to know my hand and my might; and they shall know that my name is The Lord.
@@ -4628,7 +4628,7 @@ O mountain dweller in the fields, I will give thy substance and all thy treasure
 [https://torahapp.org/share/book/Jeremiah/r/17:4](https://torahapp.org/share/book/Jeremiah/r/17:4)
 
 
-וְשָׁמַטְתָּ֗ה וּבְךָ֙ מִנַּחֲלָֽתְךָ֙ אֲשֶׁ֣ר נָתַ֣תִּי לָ֔ךְ וְהַעֲבַדְתִּ֙יךָ֙ אֶת־אֹ֣יְבֶ֔יךָ בָּאָ֖רֶץ אֲשֶׁ֣ר לֹא־יָדָ֑עְתָּ כִּֽי־אֵ֛שׁ קְדַחְתֶּ֥ם בְּאַפִּ֖י עַד־עוֹלָ֥ם תּוּקָֽד׃{ס}
+וְשָׁמַטְתָּ֗ה וּבְךָ֙ מִנַּחֲלָֽתְךָ֙ אֲשֶׁ֣ר נָתַ֣תִּי לָ֔ךְ וְהַעֲבַדְתִּ֙יךָ֙ אֶת־אֹ֣יְבֶ֔יךָ בָּאָ֖רֶץ אֲשֶׁ֣ר לֹא־יָדָ֑עְתָּ כִּֽי־אֵ֛שׁ קְדַחְתֶּ֥ם בְּאַפִּ֖י עַד־עוֹלָ֥ם תּוּקָֽד׃ {ס}
 
 
 And thou, even thyself, shalt discontinue from thy heritage that I gave thee; and I will cause thee to serve thy enemies in the land which thou knowst not: for you have kindled a fire in my anger, which shall burn for ever.
@@ -4639,7 +4639,7 @@ And thou, even thyself, shalt discontinue from thy heritage that I gave thee; an
 [https://torahapp.org/share/book/Jeremiah/r/17:5](https://torahapp.org/share/book/Jeremiah/r/17:5)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אָר֤וּר הַגֶּ֙בֶר֙ אֲשֶׁ֣ר יִבְטַ֣ח בָּאָדָ֔ם וְשָׂ֥ם בָּשָׂ֖ר זְרֹע֑וֹ וּמִן־יְהֹוָ֖ה יָס֥וּר לִבּֽוֹ׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אָר֤וּר הַגֶּ֙בֶר֙ אֲשֶׁ֣ר יִבְטַ֣ח בָּאָדָ֔ם וְשָׂ֥ם בָּשָׂ֖ר זְרֹע֑וֹ וּמִן־יְהֹוָ֖ה יָס֥וּר לִבּֽוֹ׃
 
 
 Thus says the Lord; Cursed be the man who trusts in man, and makes flesh his arm, and whose heart departs from the Lord.
@@ -4650,7 +4650,7 @@ Thus says the Lord; Cursed be the man who trusts in man, and makes flesh his arm
 [https://torahapp.org/share/book/Jeremiah/r/17:6](https://torahapp.org/share/book/Jeremiah/r/17:6)
 
 
-וְהָיָה֙ כְּעַרְעָ֣ר בָּעֲרָבָ֔ה וְלֹ֥א יִרְאֶ֖ה כִּֽי־יָ֣בוֹא ט֑וֹב וְשָׁכַ֤ן חֲרֵרִים֙ בַּמִּדְבָּ֔ר אֶ֥רֶץ מְלֵחָ֖ה וְלֹ֥א תֵשֵֽׁב׃{ס}
+וְהָיָה֙ כְּעַרְעָ֣ר בָּעֲרָבָ֔ה וְלֹ֥א יִרְאֶ֖ה כִּֽי־יָ֣בוֹא ט֑וֹב וְשָׁכַ֤ן חֲרֵרִים֙ בַּמִּדְבָּ֔ר אֶ֥רֶץ מְלֵחָ֖ה וְלֹ֥א תֵשֵֽׁב׃ {ס}
 
 
 For he shall be like the juniper tree in the desert, and shall not see when good comes; but shall inhabit the parched places in the wilderness, a salt land and not inhabited.
@@ -4672,7 +4672,7 @@ Blessed is the man who trusts in the Lord, and whose hope the Lord is.
 [https://torahapp.org/share/book/Jeremiah/r/17:8](https://torahapp.org/share/book/Jeremiah/r/17:8)
 
 
-וְהָיָ֞ה כְּעֵ֣ץ**׀** שָׁת֣וּל עַל־מַ֗יִם וְעַל־יוּבַל֙ יְשַׁלַּ֣ח שׇׁרָשָׁ֔יו וְלֹ֤א (ירא) [יִרְאֶה֙] כִּי־יָ֣בֹא חֹ֔ם וְהָיָ֥ה עָלֵ֖הוּ רַעֲנָ֑ן וּבִשְׁנַ֤ת בַּצֹּ֙רֶת֙ לֹ֣א יִדְאָ֔ג וְלֹ֥א יָמִ֖ישׁ מֵעֲשׂ֥וֹת פֶּֽרִי׃
+וְהָיָ֞ה כְּעֵ֣ץ **׀** שָׁת֣וּל עַל־מַ֗יִם וְעַל־יוּבַל֙ יְשַׁלַּ֣ח שׇׁרָשָׁ֔יו וְלֹ֤א (ירא) [יִרְאֶה֙] כִּי־יָ֣בֹא חֹ֔ם וְהָיָ֥ה עָלֵ֖הוּ רַעֲנָ֑ן וּבִשְׁנַ֤ת בַּצֹּ֙רֶת֙ לֹ֣א יִדְאָ֔ג וְלֹ֥א יָמִ֖ישׁ מֵעֲשׂ֥וֹת פֶּֽרִי׃
 
 
 For he shall be like a tree planted by the waters, and that spreads out its roots by the river, and shall not see when the heat comes, but its leaf shall be green; and shall not be anxious in the year of drought, nor shall it cease from yielding fruit.
@@ -4694,7 +4694,7 @@ The heart is deceitful above all things, and grievously weak: who can know it?
 [https://torahapp.org/share/book/Jeremiah/r/17:10](https://torahapp.org/share/book/Jeremiah/r/17:10)
 
 
-אֲנִ֧י יְהֹוָ֛ה חֹקֵ֥ר לֵ֖ב בֹּחֵ֣ן כְּלָי֑וֹת וְלָתֵ֤ת לְאִישׁ֙ כִּדְרָכָ֔ו כִּפְרִ֖י מַעֲלָלָֽיו׃{ס}
+אֲנִ֧י יְהֹוָ֛ה חֹקֵ֥ר לֵ֖ב בֹּחֵ֣ן כְּלָי֑וֹת וְלָתֵ֤ת לְאִישׁ֙ כִּדְרָכָ֔ו כִּפְרִ֖י מַעֲלָלָֽיו׃ {ס}
 
 
 I, the Lord, search the heart, I try the inward parts, even to give every man according to his ways, and according to the fruit of his doings.
@@ -4727,7 +4727,7 @@ A glorious throne exalted from the beginning is the place of our sanctuary.
 [https://torahapp.org/share/book/Jeremiah/r/17:13](https://torahapp.org/share/book/Jeremiah/r/17:13)
 
 
-מִקְוֵ֤ה יִשְׂרָאֵל֙ יְהֹוָ֔ה כׇּל־עֹזְבֶ֖יךָ יֵבֹ֑שׁוּ (יסורי) [וְסוּרַי֙] בָּאָ֣רֶץ יִכָּתֵ֔בוּ כִּ֥י עָזְב֛וּ מְק֥וֹר מַֽיִם־חַיִּ֖ים אֶת־יְהֹוָֽה׃{פ}
+מִקְוֵ֤ה יִשְׂרָאֵל֙ יְהֹוָ֔ה כׇּל־עֹזְבֶ֖יךָ יֵבֹ֑שׁוּ (יסורי) [וְסוּרַי֙] בָּאָ֣רֶץ יִכָּתֵ֔בוּ כִּ֥י עָזְב֛וּ מְק֥וֹר מַֽיִם־חַיִּ֖ים אֶת־יְהֹוָֽה׃ {פ}
 
 
 O Lord, the hope of Yisra᾽el, all that forsake Thee shall be ashamed, and they who depart from me shall be written in the earth, because they have forsaken the Lord, the fountain of living waters.
@@ -4760,7 +4760,7 @@ Behold, they say to me, Where is the word of the Lord? let it come now.
 [https://torahapp.org/share/book/Jeremiah/r/17:16](https://torahapp.org/share/book/Jeremiah/r/17:16)
 
 
-וַאֲנִ֞י לֹא־אַ֣צְתִּי**׀** מֵרֹעֶ֣ה אַחֲרֶ֗יךָ וְי֥וֹם אָנ֛וּשׁ לֹ֥א הִתְאַוֵּ֖יתִי אַתָּ֣ה יָדָ֑עְתָּ מוֹצָ֣א שְׂפָתַ֔י נֹ֥כַח פָּנֶ֖יךָ הָיָֽה׃
+וַאֲנִ֞י לֹא־אַ֣צְתִּי **׀** מֵרֹעֶ֣ה אַחֲרֶ֗יךָ וְי֥וֹם אָנ֛וּשׁ לֹ֥א הִתְאַוֵּ֖יתִי אַתָּ֣ה יָדָ֑עְתָּ מוֹצָ֣א שְׂפָתַ֔י נֹ֥כַח פָּנֶ֖יךָ הָיָֽה׃
 
 
 As for me, I did not hasten to be a shepherd to follow Thee: neither have I desired the woeful day; Thou knowst: that which came out of my lips was before Thee.
@@ -4782,7 +4782,7 @@ Be not a terror to me: Thou art my hope in the day of evil.
 [https://torahapp.org/share/book/Jeremiah/r/17:18](https://torahapp.org/share/book/Jeremiah/r/17:18)
 
 
-יֵבֹ֤שׁוּ רֹֽדְפַי֙ וְאַל־אֵבֹ֣שָׁה אָ֔נִי יֵחַ֣תּוּ הֵ֔מָּה וְאַל־אֵחַ֖תָּה אָ֑נִי הָבִ֤יא עֲלֵיהֶם֙ י֣וֹם רָעָ֔ה וּמִשְׁנֶ֥ה שִׁבָּר֖וֹן שׇׁבְרֵֽם׃{ס}
+יֵבֹ֤שׁוּ רֹֽדְפַי֙ וְאַל־אֵבֹ֣שָׁה אָ֔נִי יֵחַ֣תּוּ הֵ֔מָּה וְאַל־אֵחַ֖תָּה אָ֑נִי הָבִ֤יא עֲלֵיהֶם֙ י֣וֹם רָעָ֔ה וּמִשְׁנֶ֥ה שִׁבָּר֖וֹן שׇׁבְרֵֽם׃ {ס}
 
 
 Let them be confounded that persecute me, but let me not be confounded: let them be dismayed, but let me not be dismayed: bring upon them the day of evil, and destroy them with double destruction.
@@ -4848,7 +4848,7 @@ But they obeyed not, neither inclined their ear, but made their neck stiff, that
 [https://torahapp.org/share/book/Jeremiah/r/17:24](https://torahapp.org/share/book/Jeremiah/r/17:24)
 
 
-וְ֠הָיָ֠ה אִם־שָׁמֹ֨עַ תִּשְׁמְע֤וּן אֵלַי֙ נְאֻם־יְהֹוָ֔ה לְבִלְתִּ֣י**׀** הָבִ֣יא מַשָּׂ֗א בְּשַׁעֲרֵ֛י הָעִ֥יר הַזֹּ֖את בְּי֣וֹם הַשַּׁבָּ֑ת וּלְקַדֵּשׁ֙ אֶת־י֣וֹם הַשַּׁבָּ֔ת לְבִלְתִּ֥י עֲשֽׂוֹת־בֹּ֖ה כׇּל־מְלָאכָֽה׃
+וְ֠הָיָ֠ה אִם־שָׁמֹ֨עַ תִּשְׁמְע֤וּן אֵלַי֙ נְאֻם־יְהֹוָ֔ה לְבִלְתִּ֣י **׀** הָבִ֣יא מַשָּׂ֗א בְּשַׁעֲרֵ֛י הָעִ֥יר הַזֹּ֖את בְּי֣וֹם הַשַּׁבָּ֑ת וּלְקַדֵּשׁ֙ אֶת־י֣וֹם הַשַּׁבָּ֔ת לְבִלְתִּ֥י עֲשֽׂוֹת־בֹּ֖ה כׇּל־מְלָאכָֽה׃
 
 
 And it shall come to pass, if you diligently hearken to me, says the Lord, to bring in no burden through the gates of this city on the sabbath day, but hallow the sabbath day, to do no work on it;
@@ -4859,7 +4859,7 @@ And it shall come to pass, if you diligently hearken to me, says the Lord, to br
 [https://torahapp.org/share/book/Jeremiah/r/17:25](https://torahapp.org/share/book/Jeremiah/r/17:25)
 
 
-וּבָ֣אוּ בְשַׁעֲרֵ֣י הָעִ֣יר הַזֹּ֡את מְלָכִ֣ים׀וְשָׂרִ֡ים יֹשְׁבִים֩ עַל־כִּסֵּ֨א דָוִ֜ד רֹכְבִ֣ים**׀** בָּרֶ֣כֶב וּבַסּוּסִ֗ים הֵ֚מָּה וְשָׂ֣רֵיהֶ֔ם אִ֥ישׁ יְהוּדָ֖ה וְיֹשְׁבֵ֣י יְרוּשָׁלָ֑͏ִם וְיָשְׁבָ֥ה הָעִיר־הַזֹּ֖את לְעוֹלָֽם׃
+וּבָ֣אוּ בְשַׁעֲרֵ֣י הָעִ֣יר הַזֹּ֡את מְלָכִ֣ים ׀ וְשָׂרִ֡ים יֹשְׁבִים֩ עַל־כִּסֵּ֨א דָוִ֜ד רֹכְבִ֣ים **׀** בָּרֶ֣כֶב וּבַסּוּסִ֗ים הֵ֚מָּה וְשָׂ֣רֵיהֶ֔ם אִ֥ישׁ יְהוּדָ֖ה וְיֹשְׁבֵ֣י יְרוּשָׁלָ֑͏ִם וְיָשְׁבָ֥ה הָעִיר־הַזֹּ֖את לְעוֹלָֽם׃
 
 
 then shall there enter into the gates of this city kings and princes who sit upon the throne of David, riding in chariots and on horses, they, and their princes, the men of Yehuda, and the inhabitants of Yerushalayim: and this city shall remain for ever.
@@ -4881,7 +4881,7 @@ And they shall come from the cities of Yehuda, and from the places about Yerusha
 [https://torahapp.org/share/book/Jeremiah/r/17:27](https://torahapp.org/share/book/Jeremiah/r/17:27)
 
 
-וְאִם־לֹ֨א תִשְׁמְע֜וּ אֵלַ֗י לְקַדֵּשׁ֙ אֶת־י֣וֹם הַשַּׁבָּ֔ת וּלְבִלְתִּ֣י**׀** שְׂאֵ֣ת מַשָּׂ֗א וּבֹ֛א בְּשַׁעֲרֵ֥י יְרוּשָׁלַ֖͏ִם בְּי֣וֹם הַשַּׁבָּ֑ת וְהִצַּ֧תִּי אֵ֣שׁ בִּשְׁעָרֶ֗יהָ וְאָ֥כְלָ֛ה אַרְמְנ֥וֹת יְרוּשָׁלַ֖͏ִם וְלֹ֥א תִכְבֶּֽה׃{פ}
+וְאִם־לֹ֨א תִשְׁמְע֜וּ אֵלַ֗י לְקַדֵּשׁ֙ אֶת־י֣וֹם הַשַּׁבָּ֔ת וּלְבִלְתִּ֣י **׀** שְׂאֵ֣ת מַשָּׂ֗א וּבֹ֛א בְּשַׁעֲרֵ֥י יְרוּשָׁלַ֖͏ִם בְּי֣וֹם הַשַּׁבָּ֑ת וְהִצַּ֧תִּי אֵ֣שׁ בִּשְׁעָרֶ֗יהָ וְאָ֥כְלָ֛ה אַרְמְנ֥וֹת יְרוּשָׁלַ֖͏ִם וְלֹ֥א תִכְבֶּֽה׃ {פ}
 
 
 But if you will not hearken to me to hallow the sabbath day, and not to bear a burden, and if you enter in at the gates of Yerushalayim on the sabbath day; then will I kindle a fire in its gates, and it shall devour the palaces of Yerushalayim, and it shall not be quenched.
@@ -4928,7 +4928,7 @@ Then I went down to the potter’s house, and, behold, he was at work on the whe
 [https://torahapp.org/share/book/Jeremiah/r/18:4](https://torahapp.org/share/book/Jeremiah/r/18:4)
 
 
-וְנִשְׁחַ֣ת הַכְּלִ֗י אֲשֶׁ֨ר ה֥וּא עֹשֶׂ֛ה בַּחֹ֖מֶר בְּיַ֣ד הַיּוֹצֵ֑ר וְשָׁ֗ב וַֽיַּעֲשֵׂ֙הוּ֙ כְּלִ֣י אַחֵ֔ר כַּאֲשֶׁ֥ר יָשַׁ֛ר בְּעֵינֵ֥י הַיּוֹצֵ֖ר לַעֲשֽׂוֹת׃{ס}
+וְנִשְׁחַ֣ת הַכְּלִ֗י אֲשֶׁ֨ר ה֥וּא עֹשֶׂ֛ה בַּחֹ֖מֶר בְּיַ֣ד הַיּוֹצֵ֑ר וְשָׁ֗ב וַֽיַּעֲשֵׂ֙הוּ֙ כְּלִ֣י אַחֵ֔ר כַּאֲשֶׁ֥ר יָשַׁ֛ר בְּעֵינֵ֥י הַיּוֹצֵ֖ר לַעֲשֽׂוֹת׃ {ס}
 
 
 And the vessel that he was making of clay was spoiled in the hand of the potter: so he made it again into another vessel, as it seemed good to the potter to make it.
@@ -4950,7 +4950,7 @@ Then the word of the Lord came to me, saying,
 [https://torahapp.org/share/book/Jeremiah/r/18:6](https://torahapp.org/share/book/Jeremiah/r/18:6)
 
 
-הֲכַיּוֹצֵ֨ר הַזֶּ֜ה לֹא־אוּכַ֨ל לַעֲשׂ֥וֹת לָכֶ֛ם בֵּ֥ית יִשְׂרָאֵ֖ל נְאֻם־יְהֹוָ֑ה הִנֵּ֤ה כַחֹ֙מֶר֙ בְּיַ֣ד הַיּוֹצֵ֔ר כֵּן־אַתֶּ֥ם בְּיָדִ֖י בֵּ֥ית יִשְׂרָאֵֽל׃{ס}
+הֲכַיּוֹצֵ֨ר הַזֶּ֜ה לֹא־אוּכַ֨ל לַעֲשׂ֥וֹת לָכֶ֛ם בֵּ֥ית יִשְׂרָאֵ֖ל נְאֻם־יְהֹוָ֑ה הִנֵּ֤ה כַחֹ֙מֶר֙ בְּיַ֣ד הַיּוֹצֵ֔ר כֵּן־אַתֶּ֥ם בְּיָדִ֖י בֵּ֥ית יִשְׂרָאֵֽל׃ {ס}
 
 
 O house of Yisra᾽el, cannot I do with you as this potter? says the Lord. Behold, as the clay is in the potter’s hand, so are you in my hand, O house of Yisra᾽el.
@@ -4972,7 +4972,7 @@ At one time I speak concerning a nation, and concerning a kingdom, to pluck up, 
 [https://torahapp.org/share/book/Jeremiah/r/18:8](https://torahapp.org/share/book/Jeremiah/r/18:8)
 
 
-וְשָׁב֙ הַגּ֣וֹי הַה֔וּא מֵרָ֣עָת֔וֹ אֲשֶׁ֥ר דִּבַּ֖רְתִּי עָלָ֑יו וְנִֽחַמְתִּי֙ עַל־הָ֣רָעָ֔ה אֲשֶׁ֥ר חָשַׁ֖בְתִּי לַעֲשׂ֥וֹת לֽוֹ׃{ס}
+וְשָׁב֙ הַגּ֣וֹי הַה֔וּא מֵרָ֣עָת֔וֹ אֲשֶׁ֥ר דִּבַּ֖רְתִּי עָלָ֑יו וְנִֽחַמְתִּי֙ עַל־הָ֣רָעָ֔ה אֲשֶׁ֥ר חָשַׁ֖בְתִּי לַעֲשׂ֥וֹת לֽוֹ׃ {ס}
 
 
 but if that nation, against whom I have pronounced, turn from their evil, I repent of the evil that I thought to do to them.
@@ -4994,7 +4994,7 @@ And at another time, I speak concerning a nation, and concerning a kingdom, to b
 [https://torahapp.org/share/book/Jeremiah/r/18:10](https://torahapp.org/share/book/Jeremiah/r/18:10)
 
 
-וְעָשָׂ֤ה (הרעה) [הָרַע֙] בְּעֵינַ֔י לְבִלְתִּ֖י שְׁמֹ֣עַ בְּקוֹלִ֑י וְנִֽחַמְתִּי֙ עַל־הַטּוֹבָ֔ה אֲשֶׁ֥ר אָמַ֖רְתִּי לְהֵיטִ֥יב אוֹתֽוֹ׃{ס}
+וְעָשָׂ֤ה (הרעה) [הָרַע֙] בְּעֵינַ֔י לְבִלְתִּ֖י שְׁמֹ֣עַ בְּקוֹלִ֑י וְנִֽחַמְתִּי֙ עַל־הַטּוֹבָ֔ה אֲשֶׁ֥ר אָמַ֖רְתִּי לְהֵיטִ֥יב אוֹתֽוֹ׃ {ס}
 
 
 but if it do evil in my sight, that it obey not my voice, then I repent of the good, with which I said I would benefit them.
@@ -5016,7 +5016,7 @@ Now therefore speak to the men of Yehuda, and to the inhabitants of Yerushalayim
 [https://torahapp.org/share/book/Jeremiah/r/18:12](https://torahapp.org/share/book/Jeremiah/r/18:12)
 
 
-וְאָמְר֖וּ נוֹאָ֑שׁ כִּֽי־אַחֲרֵ֤י מַחְשְׁבוֹתֵ֙ינוּ֙ נֵלֵ֔ךְ וְאִ֛ישׁ שְׁרִר֥וּת לִבּֽוֹ־הָרָ֖ע נַעֲשֶֽׂה׃{פ}
+וְאָמְר֖וּ נוֹאָ֑שׁ כִּֽי־אַחֲרֵ֤י מַחְשְׁבוֹתֵ֙ינוּ֙ נֵלֵ֔ךְ וְאִ֛ישׁ שְׁרִר֥וּת לִבּֽוֹ־הָרָ֖ע נַעֲשֶֽׂה׃ {פ}
 
 
 And they said, There is no hope: but we will walk after our own devices, and we will every one do after the stubbornness of his evil heart.
@@ -5071,7 +5071,7 @@ to make their land an astonishment, a perpetual hissing; everyone that passes by
 [https://torahapp.org/share/book/Jeremiah/r/18:17](https://torahapp.org/share/book/Jeremiah/r/18:17)
 
 
-כְּרוּחַ־קָדִ֥ים אֲפִיצֵ֖ם לִפְנֵ֣י אוֹיֵ֑ב עֹ֧רֶף וְלֹֽא־פָנִ֛ים אֶרְאֵ֖ם בְּי֥וֹם אֵידָֽם׃{ס}
+כְּרוּחַ־קָדִ֥ים אֲפִיצֵ֖ם לִפְנֵ֣י אוֹיֵ֑ב עֹ֧רֶף וְלֹֽא־פָנִ֛ים אֶרְאֵ֖ם בְּי֥וֹם אֵידָֽם׃ {ס}
 
 
 I will scatter them as with an east wind before the enemy; I will show them my back, and not my face, in the day of their calamity.
@@ -5104,7 +5104,7 @@ Give heed to me, O Lord, and hearken to the voice of them that contend with me.
 [https://torahapp.org/share/book/Jeremiah/r/18:20](https://torahapp.org/share/book/Jeremiah/r/18:20)
 
 
-הַיְשֻׁלַּ֤ם תַּֽחַת־טוֹבָה֙ רָעָ֔ה כִּי־כָר֥וּ שׁוּחָ֖ה לְנַפְשִׁ֑י זְכֹ֣ר**׀** עׇמְדִ֣י לְפָנֶ֗יךָ לְדַבֵּ֤ר עֲלֵיהֶם֙ טוֹבָ֔ה לְהָשִׁ֥יב אֶת־חֲמָתְךָ֖ מֵהֶֽם׃
+הַיְשֻׁלַּ֤ם תַּֽחַת־טוֹבָה֙ רָעָ֔ה כִּי־כָר֥וּ שׁוּחָ֖ה לְנַפְשִׁ֑י זְכֹ֣ר **׀** עׇמְדִ֣י לְפָנֶ֗יךָ לְדַבֵּ֤ר עֲלֵיהֶם֙ טוֹבָ֔ה לְהָשִׁ֥יב אֶת־חֲמָתְךָ֖ מֵהֶֽם׃
 
 
 Shall evil be recompensed for good? for they have dug a pit for my soul. Remember that I stood before Thee to speak good for them, and to turn away Thy wrath from them.
@@ -5137,7 +5137,7 @@ Let a cry be heard from their houses, when thou shalt bring a troop suddenly upo
 [https://torahapp.org/share/book/Jeremiah/r/18:23](https://torahapp.org/share/book/Jeremiah/r/18:23)
 
 
-וְאַתָּ֣ה יְ֠הֹוָ֠ה יָדַ֜עְתָּ אֶֽת־כׇּל־עֲצָתָ֤ם עָלַי֙ לַמָּ֔וֶת אַל־תְּכַפֵּר֙ עַל־עֲוֺנָ֔ם וְחַטָּאתָ֖ם מִלְּפָנֶ֣יךָ אַל־תֶּ֑מְחִי (והיו) [וְיִהְי֤וּ] מֻכְשָׁלִים֙ לְפָנֶ֔יךָ בְּעֵ֥ת אַפְּךָ֖ עֲשֵׂ֥ה בָהֶֽם׃{ס}
+וְאַתָּ֣ה יְ֠הֹוָ֠ה יָדַ֜עְתָּ אֶֽת־כׇּל־עֲצָתָ֤ם עָלַי֙ לַמָּ֔וֶת אַל־תְּכַפֵּר֙ עַל־עֲוֺנָ֔ם וְחַטָּאתָ֖ם מִלְּפָנֶ֣יךָ אַל־תֶּ֑מְחִי (והיו) [וְיִהְי֤וּ] מֻכְשָׁלִים֙ לְפָנֶ֔יךָ בְּעֵ֥ת אַפְּךָ֖ עֲשֵׂ֥ה בָהֶֽם׃ {ס}
 
 
 Yet, Lord, Thou knowst all their counsel against me to slay me: forgive not their iniquity, neither blot out their sin from Thy sight, but let them be overthrown before Thee; deal thus with them in the time of Thy anger.
@@ -5184,7 +5184,7 @@ And say, Hear the word of the Lord, O kings of Yehuda, and inhabitants of Yerush
 [https://torahapp.org/share/book/Jeremiah/r/19:4](https://torahapp.org/share/book/Jeremiah/r/19:4)
 
 
-יַ֣עַן**׀** אֲשֶׁ֣ר עֲזָבֻ֗נִי וַֽיְנַכְּר֞וּ אֶת־הַמָּק֤וֹם הַזֶּה֙ וַיְקַטְּרוּ־בוֹ֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים אֲשֶׁ֧ר לֹא־יְדָע֛וּם הֵ֥מָּה וַאֲבוֹתֵיהֶ֖ם וּמַלְכֵ֣י יְהוּדָ֑ה וּמָ֥לְא֛וּ אֶת־הַמָּק֥וֹם הַזֶּ֖ה דַּ֥ם נְקִיִּֽם׃
+יַ֣עַן **׀** אֲשֶׁ֣ר עֲזָבֻ֗נִי וַֽיְנַכְּר֞וּ אֶת־הַמָּק֤וֹם הַזֶּה֙ וַיְקַטְּרוּ־בוֹ֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים אֲשֶׁ֧ר לֹא־יְדָע֛וּם הֵ֥מָּה וַאֲבוֹתֵיהֶ֖ם וּמַלְכֵ֣י יְהוּדָ֑ה וּמָ֥לְא֛וּ אֶת־הַמָּק֥וֹם הַזֶּ֖ה דַּ֥ם נְקִיִּֽם׃
 
 
 Because they have forsaken me, and have estranged this place, and have burned incense in it to other gods, whom neither they nor their fathers have known, nor the kings of Yehuda, and have filled this place with the blood of innocents;
@@ -5195,7 +5195,7 @@ Because they have forsaken me, and have estranged this place, and have burned in
 [https://torahapp.org/share/book/Jeremiah/r/19:5](https://torahapp.org/share/book/Jeremiah/r/19:5)
 
 
-וּבָנ֞וּ אֶת־בָּמ֣וֹת הַבַּ֗עַל לִשְׂרֹ֧ף אֶת־בְּנֵיהֶ֛ם בָּאֵ֖שׁ עֹל֣וֹת לַבָּ֑עַל אֲשֶׁ֤ר לֹֽא־צִוִּ֙יתִי֙ וְלֹ֣א דִבַּ֔רְתִּי וְלֹ֥א עָלְתָ֖ה עַל־לִבִּֽי׃{פ}
+וּבָנ֞וּ אֶת־בָּמ֣וֹת הַבַּ֗עַל לִשְׂרֹ֧ף אֶת־בְּנֵיהֶ֛ם בָּאֵ֖שׁ עֹל֣וֹת לַבָּ֑עַל אֲשֶׁ֤ר לֹֽא־צִוִּ֙יתִי֙ וְלֹ֣א דִבַּ֔רְתִּי וְלֹ֥א עָלְתָ֖ה עַל־לִבִּֽי׃ {פ}
 
 
 they have built also the high places of the Ba῾al, to burn their sons with fire for burnt offerings to the Ba῾al, which I commanded not, nor spoke it, neither came it into my mind:
@@ -5261,7 +5261,7 @@ Then shalt thou break the bottle in the sight of the men that go with thee,
 [https://torahapp.org/share/book/Jeremiah/r/19:11](https://torahapp.org/share/book/Jeremiah/r/19:11)
 
 
-וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם כֹּה־אָמַ֣ר**׀** יְהֹוָ֣ה צְבָא֗וֹת כָּ֣כָה אֶשְׁבֹּ֞ר אֶת־הָעָ֤ם הַזֶּה֙ וְאֶת־הָעִ֣יר הַזֹּ֔את כַּאֲשֶׁ֤ר יִשְׁבֹּר֙ אֶת־כְּלִ֣י הַיּוֹצֵ֔ר אֲשֶׁ֛ר לֹא־יוּכַ֥ל לְהֵרָפֵ֖ה ע֑וֹד וּבְתֹ֣פֶת יִקְבְּר֔וּ מֵאֵ֥ין מָק֖וֹם לִקְבּֽוֹר׃
+וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם כֹּה־אָמַ֣ר **׀** יְהֹוָ֣ה צְבָא֗וֹת כָּ֣כָה אֶשְׁבֹּ֞ר אֶת־הָעָ֤ם הַזֶּה֙ וְאֶת־הָעִ֣יר הַזֹּ֔את כַּאֲשֶׁ֤ר יִשְׁבֹּר֙ אֶת־כְּלִ֣י הַיּוֹצֵ֔ר אֲשֶׁ֛ר לֹא־יוּכַ֥ל לְהֵרָפֵ֖ה ע֑וֹד וּבְתֹ֣פֶת יִקְבְּר֔וּ מֵאֵ֥ין מָק֖וֹם לִקְבּֽוֹר׃
 
 
 And shalt say to them, Thus says the Lord of hosts; Even so will I break this people and this city, as one breaks a potter’s vessel, that cannot be made whole again: and they shall bury them in Tofet, till there be no place to bury.
@@ -5283,7 +5283,7 @@ Thus will I do to this place, says the Lord, and to its inhabitants, and make th
 [https://torahapp.org/share/book/Jeremiah/r/19:13](https://torahapp.org/share/book/Jeremiah/r/19:13)
 
 
-וְהָי֞וּ בָּתֵּ֣י יְרוּשָׁלַ֗͏ִם וּבָתֵּי֙ מַלְכֵ֣י יְהוּדָ֔ה כִּמְק֥וֹם הַתֹּ֖פֶת הַטְּמֵאִ֑ים לְכֹ֣ל הַבָּתִּ֗ים אֲשֶׁ֨ר קִטְּר֜וּ עַל־גַּגֹּֽתֵיהֶם֙ לְכֹל֙ צְבָ֣א הַשָּׁמַ֔יִם וְהַסֵּ֥ךְ נְסָכִ֖ים לֵאלֹהִ֥ים אֲחֵרִֽים׃{פ}
+וְהָי֞וּ בָּתֵּ֣י יְרוּשָׁלַ֗͏ִם וּבָתֵּי֙ מַלְכֵ֣י יְהוּדָ֔ה כִּמְק֥וֹם הַתֹּ֖פֶת הַטְּמֵאִ֑ים לְכֹ֣ל הַבָּתִּ֗ים אֲשֶׁ֨ר קִטְּר֜וּ עַל־גַּגֹּֽתֵיהֶם֙ לְכֹל֙ צְבָ֣א הַשָּׁמַ֔יִם וְהַסֵּ֥ךְ נְסָכִ֖ים לֵאלֹהִ֥ים אֲחֵרִֽים׃ {פ}
 
 
 and the houses of Yerushalayim, and the houses of the kings of Yehuda, shall be defiled as the place of the Tofet, with all the houses upon the roofs of which they have burned incense to all the host of heaven, and have poured out drink offerings to other gods.
@@ -5294,7 +5294,7 @@ and the houses of Yerushalayim, and the houses of the kings of Yehuda, shall be 
 [https://torahapp.org/share/book/Jeremiah/r/19:14](https://torahapp.org/share/book/Jeremiah/r/19:14)
 
 
-וַיָּבֹ֤א יִרְמְיָ֙הוּ֙ מֵֽהַתֹּ֔פֶת אֲשֶׁ֨ר שְׁלָח֧וֹ יְהֹוָ֛ה שָׁ֖ם לְהִנָּבֵ֑א וַֽיַּעֲמֹד֙ בַּחֲצַ֣ר בֵּית־יְהֹוָ֔ה וַיֹּ֖אמֶר אֶל־כׇּל־הָעָֽם׃{ס}
+וַיָּבֹ֤א יִרְמְיָ֙הוּ֙ מֵֽהַתֹּ֔פֶת אֲשֶׁ֨ר שְׁלָח֧וֹ יְהֹוָ֛ה שָׁ֖ם לְהִנָּבֵ֑א וַֽיַּעֲמֹד֙ בַּחֲצַ֣ר בֵּית־יְהֹוָ֔ה וַיֹּ֖אמֶר אֶל־כׇּל־הָעָֽם׃ {ס}
 
 
 Then came Yirmeyahu from the Tofet, to which the Lord had sent him to prophesy; and he stood in the court of the Lord’s house; and said to all the people,
@@ -5341,7 +5341,7 @@ Then Pashĥur smote Yirmeyahu the prophet, and put him in the stocks that were i
 [https://torahapp.org/share/book/Jeremiah/r/20:3](https://torahapp.org/share/book/Jeremiah/r/20:3)
 
 
-וַֽיְהִי֙ מִֽמׇּחֳרָ֔ת וַיֹּצֵ֥א פַשְׁח֛וּר אֶֽת־יִרְמְיָ֖הוּ מִן־הַמַּהְפָּ֑כֶת וַיֹּ֨אמֶר אֵלָ֜יו יִרְמְיָ֗הוּ לֹ֤א פַשְׁחוּר֙ קָרָ֤א יְהֹוָה֙ שְׁמֶ֔ךָ כִּ֖י אִם־מָג֥וֹר מִסָּבִֽיב׃{ס}
+וַֽיְהִי֙ מִֽמׇּחֳרָ֔ת וַיֹּצֵ֥א פַשְׁח֛וּר אֶֽת־יִרְמְיָ֖הוּ מִן־הַמַּהְפָּ֑כֶת וַיֹּ֨אמֶר אֵלָ֜יו יִרְמְיָ֗הוּ לֹ֤א פַשְׁחוּר֙ קָרָ֤א יְהֹוָה֙ שְׁמֶ֔ךָ כִּ֖י אִם־מָג֥וֹר מִסָּבִֽיב׃ {ס}
 
 
 And it came to pass on the morrow, that Pashĥur brought Yirmeyahu out of the stocks. Then Yirmeyahu said to him, The Lord has called thy name not Pashĥur, but Magor-missaviv (Terror all Around.)
@@ -5374,7 +5374,7 @@ Moreover I will deliver all the wealth of this city, and all its gains, and all 
 [https://torahapp.org/share/book/Jeremiah/r/20:6](https://torahapp.org/share/book/Jeremiah/r/20:6)
 
 
-וְאַתָּ֣ה פַשְׁח֗וּר וְכֹל֙ יֹשְׁבֵ֣י בֵיתֶ֔ךָ תֵּלְכ֖וּ בַּשֶּׁ֑בִי וּבָבֶ֣ל תָּב֗וֹא וְשָׁ֤ם תָּמוּת֙ וְשָׁ֣ם תִּקָּבֵ֔ר אַתָּה֙ וְכׇל־אֹֽהֲבֶ֔יךָ אֲשֶׁר־נִבֵּ֥אתָ לָהֶ֖ם בַּשָּֽׁקֶר׃{פ}
+וְאַתָּ֣ה פַשְׁח֗וּר וְכֹל֙ יֹשְׁבֵ֣י בֵיתֶ֔ךָ תֵּלְכ֖וּ בַּשֶּׁ֑בִי וּבָבֶ֣ל תָּב֗וֹא וְשָׁ֤ם תָּמוּת֙ וְשָׁ֣ם תִּקָּבֵ֔ר אַתָּה֙ וְכׇל־אֹֽהֲבֶ֔יךָ אֲשֶׁר־נִבֵּ֥אתָ לָהֶ֖ם בַּשָּֽׁקֶר׃ {פ}
 
 
 And thou, Pashĥur, and all that dwell in thy house shall go into captivity: and thou shalt come to Bavel, and there thou shalt die, and shalt be buried there, thou, and all thy friends, to whom thou hast prophesied lies.
@@ -5440,7 +5440,7 @@ But the Lord is with me as a mighty terrible one: therefore my persecutors shall
 [https://torahapp.org/share/book/Jeremiah/r/20:12](https://torahapp.org/share/book/Jeremiah/r/20:12)
 
 
-וַיהֹוָ֤ה צְבָאוֹת֙ בֹּחֵ֣ן צַדִּ֔יק רֹאֶ֥ה כְלָי֖וֹת וָלֵ֑ב אֶרְאֶ֤ה נִקְמָֽתְךָ֙ מֵהֶ֔ם כִּ֥י אֵלֶ֖יךָ גִּלִּ֥יתִי אֶת־רִיבִֽי׃{ס}
+וַיהֹוָ֤ה צְבָאוֹת֙ בֹּחֵ֣ן צַדִּ֔יק רֹאֶ֥ה כְלָי֖וֹת וָלֵ֑ב אֶרְאֶ֤ה נִקְמָֽתְךָ֙ מֵהֶ֔ם כִּ֥י אֵלֶ֖יךָ גִּלִּ֥יתִי אֶת־רִיבִֽי׃ {ס}
 
 
 But, O Lord of hosts, that triest the righteous, and seest the inward parts and the heart, let me see Thy vengeance on them: for to Thee have I opened my cause.
@@ -5451,7 +5451,7 @@ But, O Lord of hosts, that triest the righteous, and seest the inward parts and 
 [https://torahapp.org/share/book/Jeremiah/r/20:13](https://torahapp.org/share/book/Jeremiah/r/20:13)
 
 
-שִׁ֚ירוּ לַֽיהֹוָ֔ה הַֽלְל֖וּ אֶת־יְהֹוָ֑ה כִּ֥י הִצִּ֛יל אֶת־נֶ֥פֶשׁ אֶבְי֖וֹן מִיַּ֥ד מְרֵעִֽים׃{ס}
+שִׁ֚ירוּ לַֽיהֹוָ֔ה הַֽלְל֖וּ אֶת־יְהֹוָ֑ה כִּ֥י הִצִּ֛יל אֶת־נֶ֥פֶשׁ אֶבְי֖וֹן מִיַּ֥ד מְרֵעִֽים׃ {ס}
 
 
 Sing to the Lord, praise the Lord: for he has delivered the soul of the needy from the hand of evildoers.
@@ -5506,7 +5506,7 @@ because he slew me not from the womb; so that my mother might have been my grave
 [https://torahapp.org/share/book/Jeremiah/r/20:18](https://torahapp.org/share/book/Jeremiah/r/20:18)
 
 
-לָ֤מָּה זֶּה֙ מֵרֶ֣חֶם יָצָ֔אתִי לִרְא֥וֹת עָמָ֖ל וְיָג֑וֹן וַיִּכְל֥וּ בְּבֹ֖שֶׁת יָמָֽי׃{פ}
+לָ֤מָּה זֶּה֙ מֵרֶ֣חֶם יָצָ֔אתִי לִרְא֥וֹת עָמָ֖ל וְיָג֑וֹן וַיִּכְל֥וּ בְּבֹ֖שֶׁת יָמָֽי׃ {פ}
 
 
 Why did I come out of the womb to see labour and sorrow, that my days should be consumed with shame?
@@ -5542,7 +5542,7 @@ Inquire, I pray thee, of the Lord for us; for Nevukhadreżżar, king of Bavel is
 [https://torahapp.org/share/book/Jeremiah/r/21:3](https://torahapp.org/share/book/Jeremiah/r/21:3)
 
 
-וַיֹּ֥אמֶר יִרְמְיָ֖הוּ אֲלֵיהֶ֑ם כֹּ֥ה תֹאמְרֻ֖ן אֶל־צִדְקִיָּֽהוּ׃{ס}
+וַיֹּ֥אמֶר יִרְמְיָ֖הוּ אֲלֵיהֶ֑ם כֹּ֥ה תֹאמְרֻ֖ן אֶל־צִדְקִיָּֽהוּ׃ {ס}
 
 
 Then said Yirmeyahu to them, Thus shall you say to Żidqiyyahu;
@@ -5586,7 +5586,7 @@ And I will smite the inhabitants of this city, both man and beast: they shall di
 [https://torahapp.org/share/book/Jeremiah/r/21:7](https://torahapp.org/share/book/Jeremiah/r/21:7)
 
 
-וְאַחֲרֵי־כֵ֣ן נְאֻם־יְהֹוָ֡ה אֶתֵּ֣ן אֶת־צִדְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֣ה וְאֶת־עֲבָדָ֣יו׀וְאֶת־הָעָ֡ם וְאֶת־הַנִּשְׁאָרִים֩ בָּעִ֨יר הַזֹּ֜את מִן־הַדֶּ֣בֶר**׀** מִן־הַחֶ֣רֶב וּמִן־הָרָעָ֗ב בְּיַד֙ נְבוּכַדְרֶאצַּ֣ר מֶלֶךְ־בָּבֶ֔ל וּבְיַד֙ אֹֽיְבֵיהֶ֔ם וּבְיַ֖ד מְבַקְשֵׁ֣י נַפְשָׁ֑ם וְהִכָּ֣ם לְפִי־חֶ֔רֶב לֹא־יָח֣וּס עֲלֵיהֶ֔ם וְלֹ֥א יַחְמֹ֖ל וְלֹ֥א יְרַחֵֽם׃
+וְאַחֲרֵי־כֵ֣ן נְאֻם־יְהֹוָ֡ה אֶתֵּ֣ן אֶת־צִדְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֣ה וְאֶת־עֲבָדָ֣יו ׀ וְאֶת־הָעָ֡ם וְאֶת־הַנִּשְׁאָרִים֩ בָּעִ֨יר הַזֹּ֜את מִן־הַדֶּ֣בֶר **׀** מִן־הַחֶ֣רֶב וּמִן־הָרָעָ֗ב בְּיַד֙ נְבוּכַדְרֶאצַּ֣ר מֶלֶךְ־בָּבֶ֔ל וּבְיַד֙ אֹֽיְבֵיהֶ֔ם וּבְיַ֖ד מְבַקְשֵׁ֣י נַפְשָׁ֑ם וְהִכָּ֣ם לְפִי־חֶ֔רֶב לֹא־יָח֣וּס עֲלֵיהֶ֔ם וְלֹ֥א יַחְמֹ֖ל וְלֹ֥א יְרַחֵֽם׃
 
 
 And afterwards, says the Lord, I will deliver Żidqiyyahu king of Yehuda, and his servants, and the people, and such as are left over in this city from the pestilence, from the sword, and from the famine, into the hand of Nevukhadreżżar king of Bavel, and into the hand of their enemies, and into the hand of those that seek their life: and he shall smite them with the edge of the sword; he shall not spare them, neither have pity, nor have mercy.
@@ -5619,7 +5619,7 @@ He that abides in this city shall die by the sword, and by the famine, and by th
 [https://torahapp.org/share/book/Jeremiah/r/21:10](https://torahapp.org/share/book/Jeremiah/r/21:10)
 
 
-כִּ֣י שַׂ֣מְתִּי פָ֠נַי בָּעִ֨יר הַזֹּ֧את לְרָעָ֛ה וְלֹ֥א לְטוֹבָ֖ה נְאֻם־יְהֹוָ֑ה בְּיַד־מֶ֤לֶךְ בָּבֶל֙ תִּנָּתֵ֔ן וּשְׂרָפָ֖הּ בָּאֵֽשׁ׃{ס}
+כִּ֣י שַׂ֣מְתִּי פָ֠נַי בָּעִ֨יר הַזֹּ֧את לְרָעָ֛ה וְלֹ֥א לְטוֹבָ֖ה נְאֻם־יְהֹוָ֑ה בְּיַד־מֶ֤לֶךְ בָּבֶל֙ תִּנָּתֵ֔ן וּשְׂרָפָ֖הּ בָּאֵֽשׁ׃ {ס}
 
 
 For I have set my face against this city for evil, and not for good, says the Lord: it shall be given into the hand of the king of Bavel, and he shall burn it with fire.
@@ -5699,7 +5699,7 @@ and say, Hear the word of the Lord, O king of Yehuda, that sittest upon the thro
 [https://torahapp.org/share/book/Jeremiah/r/22:3](https://torahapp.org/share/book/Jeremiah/r/22:3)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה עֲשׂ֤וּ מִשְׁפָּט֙ וּצְדָקָ֔ה וְהַצִּ֥ילוּ גָז֖וּל מִיַּ֣ד עָשׁ֑וֹק וְגֵר֩ יָת֨וֹם וְאַלְמָנָ֤ה אַל־תֹּנוּ֙ אַל־תַּחְמֹ֔סוּ וְדָ֣ם נָקִ֔י אַֽל־תִּשְׁפְּכ֖וּ בַּמָּק֥וֹם הַזֶּֽה׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה עֲשׂ֤וּ מִשְׁפָּט֙ וּצְדָקָ֔ה וְהַצִּ֥ילוּ גָז֖וּל מִיַּ֣ד עָשׁ֑וֹק וְגֵר֩ יָת֨וֹם וְאַלְמָנָ֤ה אַל־תֹּנוּ֙ אַל־תַּחְמֹ֔סוּ וְדָ֣ם נָקִ֔י אַֽל־תִּשְׁפְּכ֖וּ בַּמָּק֥וֹם הַזֶּֽה׃
 
 
 thus says the Lord; Execute judgment and righteousness, and deliver the robbed out of the hand of the oppressor: and do no wrong, do no violence to the stranger, the fatherless, or the widow, neither shed innocent blood in this place.
@@ -5721,7 +5721,7 @@ For if you do this thing indeed, then shall there enter in by the gates of this 
 [https://torahapp.org/share/book/Jeremiah/r/22:5](https://torahapp.org/share/book/Jeremiah/r/22:5)
 
 
-וְאִם֙ לֹ֣א תִשְׁמְע֔וּ אֶת־הַדְּבָרִ֖ים הָאֵ֑לֶּה בִּ֤י נִשְׁבַּ֙עְתִּי֙ נְאֻם־יְהֹוָ֔ה כִּֽי־לְחׇרְבָּ֥ה יִֽהְיֶ֖ה הַבַּ֥יִת הַזֶּֽה׃{פ}
+וְאִם֙ לֹ֣א תִשְׁמְע֔וּ אֶת־הַדְּבָרִ֖ים הָאֵ֑לֶּה בִּ֤י נִשְׁבַּ֙עְתִּי֙ נְאֻם־יְהֹוָ֔ה כִּֽי־לְחׇרְבָּ֥ה יִֽהְיֶ֖ה הַבַּ֥יִת הַזֶּֽה׃ {פ}
 
 
 But if you will not hear these words, I swear by myself, says the Lord, that this house shall become a desolation.
@@ -5732,7 +5732,7 @@ But if you will not hear these words, I swear by myself, says the Lord, that thi
 [https://torahapp.org/share/book/Jeremiah/r/22:6](https://torahapp.org/share/book/Jeremiah/r/22:6)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה עַל־בֵּית֙ מֶ֣לֶךְ יְהוּדָ֔ה גִּלְעָ֥ד אַתָּ֛ה לִ֖י רֹ֣אשׁ הַלְּבָנ֑וֹן אִם־לֹ֤א אֲשִֽׁיתְךָ֙ מִדְבָּ֔ר עָרִ֖ים לֹ֥א (נושבה) [נוֹשָֽׁבוּ]׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה עַל־בֵּית֙ מֶ֣לֶךְ יְהוּדָ֔ה גִּלְעָ֥ד אַתָּ֛ה לִ֖י רֹ֣אשׁ הַלְּבָנ֑וֹן אִם־לֹ֤א אֲשִֽׁיתְךָ֙ מִדְבָּ֔ר עָרִ֖ים לֹ֥א (נושבה) [נוֹשָֽׁבוּ]׃
 
 
 For thus says the Lord to the house of the king of Yehuda; Thou art as Gil῾ad to me, the summit of Levanon: yet surely I will make thee a wilderness, cities which are not inhabited.
@@ -5765,7 +5765,7 @@ And many nations shall pass by this city, and they shall say every man to his ne
 [https://torahapp.org/share/book/Jeremiah/r/22:9](https://torahapp.org/share/book/Jeremiah/r/22:9)
 
 
-וְאָ֣מְר֔וּ עַ֚ל אֲשֶׁ֣ר עָזְב֔וּ אֶת־בְּרִ֥ית יְהֹוָ֖ה אֱלֹהֵיהֶ֑ם וַיִּֽשְׁתַּחֲו֛וּ לֵאלֹהִ֥ים אֲחֵרִ֖ים וַיַּעַבְדֽוּם׃{ס}
+וְאָ֣מְר֔וּ עַ֚ל אֲשֶׁ֣ר עָזְב֔וּ אֶת־בְּרִ֥ית יְהֹוָ֖ה אֱלֹהֵיהֶ֑ם וַיִּֽשְׁתַּחֲו֛וּ לֵאלֹהִ֥ים אֲחֵרִ֖ים וַיַּעַבְדֽוּם׃ {ס}
 
 
 Then they shall answer, Because they have forsaken the covenant of the Lord their God, and worshipped other gods, and served them.
@@ -5798,7 +5798,7 @@ For thus says the Lord concerning Shallum the son of Yoshiyyahu king of Yehuda, 
 [https://torahapp.org/share/book/Jeremiah/r/22:12](https://torahapp.org/share/book/Jeremiah/r/22:12)
 
 
-כִּ֗י בִּמְק֛וֹם אֲשֶׁר־הִגְל֥וּ אֹת֖וֹ שָׁ֣ם יָמ֑וּת וְאֶת־הָאָ֥רֶץ הַזֹּ֖את לֹא־יִרְאֶ֥ה עֽוֹד׃{ס}
+כִּ֗י בִּמְק֛וֹם אֲשֶׁר־הִגְל֥וּ אֹת֖וֹ שָׁ֣ם יָמ֑וּת וְאֶת־הָאָ֥רֶץ הַזֹּ֖את לֹא־יִרְאֶ֥ה עֽוֹד׃ {ס}
 
 
 but he shall die in the place to which they have led him into exile, and shall see this land no more.
@@ -5853,7 +5853,7 @@ He judged the cause of the poor and needy; then it was well with him: was not th
 [https://torahapp.org/share/book/Jeremiah/r/22:17](https://torahapp.org/share/book/Jeremiah/r/22:17)
 
 
-כִּ֣י אֵ֤ין עֵינֶ֙יךָ֙ וְלִבְּךָ֔ כִּ֖י אִם־עַל־בִּצְעֶ֑ךָ וְעַ֤ל דַּֽם־הַנָּקִי֙ לִשְׁפּ֔וֹךְ וְעַל־הָעֹ֥שֶׁק וְעַל־הַמְּרוּצָ֖ה לַעֲשֽׂוֹת׃{ס}
+כִּ֣י אֵ֤ין עֵינֶ֙יךָ֙ וְלִבְּךָ֔ כִּ֖י אִם־עַל־בִּצְעֶ֑ךָ וְעַ֤ל דַּֽם־הַנָּקִי֙ לִשְׁפּ֔וֹךְ וְעַל־הָעֹ֥שֶׁק וְעַל־הַמְּרוּצָ֖ה לַעֲשֽׂוֹת׃ {ס}
 
 
 But thou hast eyes and heart only for thy dishonest gain, and for shedding innocent blood, and for oppression, and for practising violence.
@@ -5875,7 +5875,7 @@ Therefore thus says the Lord concerning Yehoyaqim the son of Yoshiyyahu king of 
 [https://torahapp.org/share/book/Jeremiah/r/22:19](https://torahapp.org/share/book/Jeremiah/r/22:19)
 
 
-קְבוּרַ֥ת חֲמ֖וֹר יִקָּבֵ֑ר סָח֣וֹב וְהַשְׁלֵ֔ךְ מֵהָ֖לְאָה לְשַׁעֲרֵ֥י יְרוּשָׁלָֽ͏ִם׃{ס}
+קְבוּרַ֥ת חֲמ֖וֹר יִקָּבֵ֑ר סָח֣וֹב וְהַשְׁלֵ֔ךְ מֵהָ֖לְאָה לְשַׁעֲרֵ֥י יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 He shall be buried with the burial of an ass, drawn and cast forth beyond the gates of Yerushalayim.
@@ -5963,7 +5963,7 @@ And I will cast thee out, and thy mother that bore thee, into another country, w
 [https://torahapp.org/share/book/Jeremiah/r/22:27](https://torahapp.org/share/book/Jeremiah/r/22:27)
 
 
-וְעַל־הָאָ֗רֶץ אֲשֶׁר־הֵ֛ם מְנַשְּׂאִ֥ים אֶת־נַפְשָׁ֖ם לָשׁ֣וּב שָׁ֑ם שָׁ֖מָּה לֹ֥א יָשֽׁוּבוּ׃{פ}
+וְעַל־הָאָ֗רֶץ אֲשֶׁר־הֵ֛ם מְנַשְּׂאִ֥ים אֶת־נַפְשָׁ֖ם לָשׁ֣וּב שָׁ֑ם שָׁ֖מָּה לֹ֥א יָשֽׁוּבוּ׃ {פ}
 
 
 But to the land to which they desire to return, to it shall they not return.
@@ -5996,7 +5996,7 @@ O land, land, land, hear the word of the Lord.
 [https://torahapp.org/share/book/Jeremiah/r/22:30](https://torahapp.org/share/book/Jeremiah/r/22:30)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה כִּתְב֞וּ אֶת־הָאִ֤ישׁ הַזֶּה֙ עֲרִירִ֔י גֶּ֖בֶר לֹא־יִצְלַ֣ח בְּיָמָ֑יו כִּי֩ לֹ֨א יִצְלַ֜ח מִזַּרְע֗וֹ אִ֚ישׁ יֹשֵׁב֙ עַל־כִּסֵּ֣א דָוִ֔ד וּמֹשֵׁ֥ל ע֖וֹד בִּיהוּדָֽה׃{פ}
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה כִּתְב֞וּ אֶת־הָאִ֤ישׁ הַזֶּה֙ עֲרִירִ֔י גֶּ֖בֶר לֹא־יִצְלַ֣ח בְּיָמָ֑יו כִּי֩ לֹ֨א יִצְלַ֜ח מִזַּרְע֗וֹ אִ֚ישׁ יֹשֵׁב֙ עַל־כִּסֵּ֣א דָוִ֔ד וּמֹשֵׁ֥ל ע֖וֹד בִּיהוּדָֽה׃ {פ}
 
 
 Thus says the Lord, Write this man childless, a man that shall not prosper in his days: for no man of his seed shall pros­per, sitting upon the throne of David, and ruling any more in Yehuda.
@@ -6010,7 +6010,7 @@ Thus says the Lord, Write this man childless, a man that shall not prosper in hi
 [https://torahapp.org/share/book/Jeremiah/r/23:1](https://torahapp.org/share/book/Jeremiah/r/23:1)
 
 
-ה֣וֹי רֹעִ֗ים מְאַבְּדִ֧ים וּמְפִצִ֛ים אֶת־צֹ֥אן מַרְעִיתִ֖י נְאֻם־יְהֹוָֽה׃{ס}
+ה֣וֹי רֹעִ֗ים מְאַבְּדִ֧ים וּמְפִצִ֛ים אֶת־צֹ֥אן מַרְעִיתִ֖י נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 Woe to the shepherds that destroy and scatter the sheep of my pasture! says the Lord.
@@ -6043,7 +6043,7 @@ And I will gather the remnant of my flock out of all countries into which I have
 [https://torahapp.org/share/book/Jeremiah/r/23:4](https://torahapp.org/share/book/Jeremiah/r/23:4)
 
 
-וַהֲקִמֹתִ֧י עֲלֵיהֶ֛ם רֹעִ֖ים וְרָע֑וּם וְלֹא־יִֽירְא֨וּ ע֧וֹד וְלֹא־יֵחַ֛תּוּ וְלֹ֥א יִפָּקֵ֖דוּ נְאֻם־יְהֹוָֽה׃{ס}
+וַהֲקִמֹתִ֧י עֲלֵיהֶ֛ם רֹעִ֖ים וְרָע֑וּם וְלֹא־יִֽירְא֨וּ ע֧וֹד וְלֹא־יֵחַ֛תּוּ וְלֹ֥א יִפָּקֵ֖דוּ נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 And I will set up shepherds over them who shall feed them: and they shall fear no more, nor be dismayed, neither shall any be lacking, says the Lord.
@@ -6065,7 +6065,7 @@ Behold, days are coming, says the Lord, when I will raise to David a righteous o
 [https://torahapp.org/share/book/Jeremiah/r/23:6](https://torahapp.org/share/book/Jeremiah/r/23:6)
 
 
-בְּיָמָיו֙ תִּוָּשַׁ֣ע יְהוּדָ֔ה וְיִשְׂרָאֵ֖ל יִשְׁכֹּ֣ן לָבֶ֑טַח וְזֶה־שְּׁמ֥וֹ אֲֽשֶׁר־יִקְרְא֖וֹ יְהֹוָ֥ה׀צִדְקֵֽנוּ׃{פ}
+בְּיָמָיו֙ תִּוָּשַׁ֣ע יְהוּדָ֔ה וְיִשְׂרָאֵ֖ל יִשְׁכֹּ֣ן לָבֶ֑טַח וְזֶה־שְּׁמ֥וֹ אֲֽשֶׁר־יִקְרְא֖וֹ יְהֹוָ֥ה ׀ צִדְקֵֽנוּ׃ {פ}
 
 
 In his days Yehuda shall be saved, and Yisra᾽el shall dwell safely: and this is his name whereby he shall be called, The Lord is our righteousness.
@@ -6087,7 +6087,7 @@ Therefore, behold, days are coming, says the Lord, when they shall no more say, 
 [https://torahapp.org/share/book/Jeremiah/r/23:8](https://torahapp.org/share/book/Jeremiah/r/23:8)
 
 
-כִּ֣י אִם־חַי־יְהֹוָ֗ה אֲשֶׁ֣ר הֶעֱלָה֩ וַאֲשֶׁ֨ר הֵבִ֜יא אֶת־זֶ֨רַע בֵּ֤ית יִשְׂרָאֵל֙ מֵאֶ֣רֶץ צָפ֔וֹנָה וּמִכֹּל֙ הָאֲרָצ֔וֹת אֲשֶׁ֥ר הִדַּחְתִּ֖ים שָׁ֑ם וְיָשְׁב֖וּ עַל־אַדְמָתָֽם׃{פ}
+כִּ֣י אִם־חַי־יְהֹוָ֗ה אֲשֶׁ֣ר הֶעֱלָה֩ וַאֲשֶׁ֨ר הֵבִ֜יא אֶת־זֶ֨רַע בֵּ֤ית יִשְׂרָאֵל֙ מֵאֶ֣רֶץ צָפ֔וֹנָה וּמִכֹּל֙ הָאֲרָצ֔וֹת אֲשֶׁ֥ר הִדַּחְתִּ֖ים שָׁ֑ם וְיָשְׁב֖וּ עַל־אַדְמָתָֽם׃ {פ}
 
 
 but, As the Lord lives, who brought up and who led the seed of the house of Yisra᾽el out of the north country, and from all countries into which I have driven them; and they shall dwell in their own land.
@@ -6153,7 +6153,7 @@ And I have seen folly in the prophets of Shomeron; they prophesied by the Ba῾a
 [https://torahapp.org/share/book/Jeremiah/r/23:14](https://torahapp.org/share/book/Jeremiah/r/23:14)
 
 
-וּבִנְבִאֵ֨י יְרוּשָׁלַ֜͏ִם רָאִ֣יתִי שַׁעֲרוּרָ֗ה נָא֞וֹף וְהָלֹ֤ךְ בַּשֶּׁ֙קֶר֙ וְחִזְּקוּ֙ יְדֵ֣י מְרֵעִ֔ים לְבִ֨לְתִּי־שָׁ֔בוּ אִ֖ישׁ מֵרָעָת֑וֹ הָיוּ־לִ֤י כֻלָּם֙ כִּסְדֹ֔ם וְיֹשְׁבֶ֖יהָ כַּעֲמֹרָֽה׃{פ}
+וּבִנְבִאֵ֨י יְרוּשָׁלַ֜͏ִם רָאִ֣יתִי שַׁעֲרוּרָ֗ה נָא֞וֹף וְהָלֹ֤ךְ בַּשֶּׁ֙קֶר֙ וְחִזְּקוּ֙ יְדֵ֣י מְרֵעִ֔ים לְבִ֨לְתִּי־שָׁ֔בוּ אִ֖ישׁ מֵרָעָת֑וֹ הָיוּ־לִ֤י כֻלָּם֙ כִּסְדֹ֔ם וְיֹשְׁבֶ֖יהָ כַּעֲמֹרָֽה׃ {פ}
 
 
 But in the prophets of Yerushalayim I have seen a horrible thing: they commit adultery, and walk in lies: they strengthen also the hands of evildoers, so that none returns from his wickedness: they are all of them become to me like Sedom, and its inhabitants like ῾Amora.
@@ -6164,7 +6164,7 @@ But in the prophets of Yerushalayim I have seen a horrible thing: they commit ad
 [https://torahapp.org/share/book/Jeremiah/r/23:15](https://torahapp.org/share/book/Jeremiah/r/23:15)
 
 
-לָכֵ֞ן כֹּה־אָמַ֨ר יְהֹוָ֤ה צְבָאוֹת֙ עַל־הַנְּבִאִ֔ים הִנְנִ֨י מַאֲכִ֤יל אוֹתָם֙ לַעֲנָ֔ה וְהִשְׁקִתִ֖ים מֵי־רֹ֑אשׁ כִּ֗י מֵאֵת֙ נְבִיאֵ֣י יְרוּשָׁלַ֔͏ִם יָצְאָ֥ה חֲנֻפָּ֖ה לְכׇל־הָאָֽרֶץ׃{פ}
+לָכֵ֞ן כֹּה־אָמַ֨ר יְהֹוָ֤ה צְבָאוֹת֙ עַל־הַנְּבִאִ֔ים הִנְנִ֨י מַאֲכִ֤יל אוֹתָם֙ לַעֲנָ֔ה וְהִשְׁקִתִ֖ים מֵי־רֹ֑אשׁ כִּ֗י מֵאֵת֙ נְבִיאֵ֣י יְרוּשָׁלַ֔͏ִם יָצְאָ֥ה חֲנֻפָּ֖ה לְכׇל־הָאָֽרֶץ׃ {פ}
 
 
 Therefore thus says the Lord of hosts concerning the prophets; Behold, I will feed them with wormwood, and make them drink the water of gall: for from the prophets of Yerushalayim has hypocrisy gone out to all the land.
@@ -6197,7 +6197,7 @@ They say still to them that despise me, The Lord has said, You shall have peace;
 [https://torahapp.org/share/book/Jeremiah/r/23:18](https://torahapp.org/share/book/Jeremiah/r/23:18)
 
 
-כִּ֣י מִ֤י עָמַד֙ בְּס֣וֹד יְהֹוָ֔ה וְיֵ֖רֶא וְיִשְׁמַ֣ע אֶת־דְּבָר֑וֹ מִי־הִקְשִׁ֥יב (דברי) [דְּבָר֖וֹ] וַיִּשְׁמָֽע׃{ס}
+כִּ֣י מִ֤י עָמַד֙ בְּס֣וֹד יְהֹוָ֔ה וְיֵ֖רֶא וְיִשְׁמַ֣ע אֶת־דְּבָר֑וֹ מִי־הִקְשִׁ֥יב (דברי) [דְּבָר֖וֹ] וַיִּשְׁמָֽע׃ {ס}
 
 
 For who has stood in the counsel of the Lord, that he might perceive and hear his word? who has marked his word, and heard it?
@@ -6208,7 +6208,7 @@ For who has stood in the counsel of the Lord, that he might perceive and hear hi
 [https://torahapp.org/share/book/Jeremiah/r/23:19](https://torahapp.org/share/book/Jeremiah/r/23:19)
 
 
-הִנֵּ֣ה**׀** סַעֲרַ֣ת יְהֹוָ֗ה חֵמָה֙ יָֽצְאָ֔ה וְסַ֖עַר מִתְחוֹלֵ֑ל עַ֛ל רֹ֥אשׁ רְשָׁעִ֖ים יָחֽוּל׃
+הִנֵּ֣ה **׀** סַעֲרַ֣ת יְהֹוָ֗ה חֵמָה֙ יָֽצְאָ֔ה וְסַ֖עַר מִתְחוֹלֵ֑ל עַ֛ל רֹ֥אשׁ רְשָׁעִ֖ים יָחֽוּל׃
 
 
 Behold the storm wind of the Lord, fury has gone forth, a whirling tempest, it shall fall upon the head of the wicked.
@@ -6241,7 +6241,7 @@ I have not sent these prophets, yet they ran: I have not spoken to them, yet the
 [https://torahapp.org/share/book/Jeremiah/r/23:22](https://torahapp.org/share/book/Jeremiah/r/23:22)
 
 
-וְאִם־עָמְד֖וּ בְּסוֹדִ֑י וְיַשְׁמִ֤עוּ דְבָרַי֙ אֶת־עַמִּ֔י וִֽישִׁבוּם֙ מִדַּרְכָּ֣ם הָרָ֔ע וּמֵרֹ֖עַ מַעַלְלֵיהֶֽם׃{ס}
+וְאִם־עָמְד֖וּ בְּסוֹדִ֑י וְיַשְׁמִ֤עוּ דְבָרַי֙ אֶת־עַמִּ֔י וִֽישִׁבוּם֙ מִדַּרְכָּ֣ם הָרָ֔ע וּמֵרֹ֖עַ מַעַלְלֵיהֶֽם׃ {ס}
 
 
 But if they had stood in my counsel, then they should have caused my people to hear my words, and turned them from their evil way, and from the evil of their doings.
@@ -6318,7 +6318,7 @@ The prophet that has a dream, let him tell a dream; and he that has My word, let
 [https://torahapp.org/share/book/Jeremiah/r/23:29](https://torahapp.org/share/book/Jeremiah/r/23:29)
 
 
-הֲל֨וֹא כֹ֧ה דְבָרִ֛י כָּאֵ֖שׁ נְאֻם־יְהֹוָ֑ה וּכְפַטִּ֖ישׁ יְפֹ֥צֵֽץ סָֽלַע׃{ס}
+הֲל֨וֹא כֹ֧ה דְבָרִ֛י כָּאֵ֖שׁ נְאֻם־יְהֹוָ֑ה וּכְפַטִּ֖ישׁ יְפֹ֥צֵֽץ סָֽלַע׃ {ס}
 
 
 Is not My word like a fire? says the Lord; and like a hammer that breaks the rock in pieces?
@@ -6439,7 +6439,7 @@ therefore, behold, I myself, will utterly forget you, and I will forsake you, an
 [https://torahapp.org/share/book/Jeremiah/r/23:40](https://torahapp.org/share/book/Jeremiah/r/23:40)
 
 
-וְנָתַתִּ֥י עֲלֵיכֶ֖ם חֶרְפַּ֣ת עוֹלָ֑ם וּכְלִמּ֣וּת עוֹלָ֔ם אֲשֶׁ֖ר לֹ֥א תִשָּׁכֵֽחַ׃{פ}
+וְנָתַתִּ֥י עֲלֵיכֶ֖ם חֶרְפַּ֣ת עוֹלָ֑ם וּכְלִמּ֣וּת עוֹלָ֔ם אֲשֶׁ֖ר לֹ֥א תִשָּׁכֵֽחַ׃ {פ}
 
 
 And I will bring an everlasting reproach upon you, and a perpetual shame, which shall not be forgotten.
@@ -6464,7 +6464,7 @@ The Lord showed me, and, behold, two baskets of figs were set before the temple 
 [https://torahapp.org/share/book/Jeremiah/r/24:2](https://torahapp.org/share/book/Jeremiah/r/24:2)
 
 
-הַדּ֣וּד אֶחָ֗ד תְּאֵנִים֙ טֹב֣וֹת מְאֹ֔ד כִּתְאֵנֵ֖י הַבַּכֻּר֑וֹת וְהַדּ֣וּד אֶחָ֗ד תְּאֵנִים֙ רָע֣וֹת מְאֹ֔ד אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹֽעַ׃{פ}
+הַדּ֣וּד אֶחָ֗ד תְּאֵנִים֙ טֹב֣וֹת מְאֹ֔ד כִּתְאֵנֵ֖י הַבַּכֻּר֑וֹת וְהַדּ֣וּד אֶחָ֗ד תְּאֵנִים֙ רָע֣וֹת מְאֹ֔ד אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹֽעַ׃ {פ}
 
 
 One basket had very good figs, like the figs that are first ripe: and the other basket had very poor figs, which could not be eaten, they were so poor.
@@ -6475,7 +6475,7 @@ One basket had very good figs, like the figs that are first ripe: and the other 
 [https://torahapp.org/share/book/Jeremiah/r/24:3](https://torahapp.org/share/book/Jeremiah/r/24:3)
 
 
-וַיֹּ֨אמֶר יְהֹוָ֜ה אֵלַ֗י מָה־אַתָּ֤ה רֹאֶה֙ יִרְמְיָ֔הוּ וָאֹמַ֖ר תְּאֵנִ֑ים הַתְּאֵנִ֤ים הַטֹּבוֹת֙ טֹב֣וֹת מְאֹ֔ד וְהָֽרָעוֹת֙ רָע֣וֹת מְאֹ֔ד אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹֽעַ׃{פ}
+וַיֹּ֨אמֶר יְהֹוָ֜ה אֵלַ֗י מָה־אַתָּ֤ה רֹאֶה֙ יִרְמְיָ֔הוּ וָאֹמַ֖ר תְּאֵנִ֑ים הַתְּאֵנִ֤ים הַטֹּבוֹת֙ טֹב֣וֹת מְאֹ֔ד וְהָֽרָעוֹת֙ רָע֣וֹת מְאֹ֔ד אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹֽעַ׃ {פ}
 
 
 Then said the Lord to me, What seest thou, Yirmeyahu? And I said, Figs; the good figs, very good; and the bad, very bad, that cannot be eaten, they are so poor.
@@ -6519,7 +6519,7 @@ For I will set my eyes upon them for good, and I will bring them again to this l
 [https://torahapp.org/share/book/Jeremiah/r/24:7](https://torahapp.org/share/book/Jeremiah/r/24:7)
 
 
-וְנָתַתִּי֩ לָהֶ֨ם לֵ֜ב לָדַ֣עַת אֹתִ֗י כִּ֚י אֲנִ֣י יְהֹוָ֔ה וְהָיוּ־לִ֣י לְעָ֔ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה לָהֶ֖ם לֵאלֹהִ֑ים כִּֽי־יָשֻׁ֥בוּ אֵלַ֖י בְּכׇל־לִבָּֽם׃{ס}
+וְנָתַתִּי֩ לָהֶ֨ם לֵ֜ב לָדַ֣עַת אֹתִ֗י כִּ֚י אֲנִ֣י יְהֹוָ֔ה וְהָיוּ־לִ֣י לְעָ֔ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה לָהֶ֖ם לֵאלֹהִ֑ים כִּֽי־יָשֻׁ֥בוּ אֵלַ֖י בְּכׇל־לִבָּֽם׃ {ס}
 
 
 And I will give them a heart to know me, that I am the Lord: and they shall be my people, and I will be their God: for they shall return to me with their whole heart.
@@ -6530,7 +6530,7 @@ And I will give them a heart to know me, that I am the Lord: and they shall be m
 [https://torahapp.org/share/book/Jeremiah/r/24:8](https://torahapp.org/share/book/Jeremiah/r/24:8)
 
 
-וְכַתְּאֵנִים֙ הָרָע֔וֹת אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹ֑עַ כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה כֵּ֣ן אֶ֠תֵּ֠ן אֶת־צִדְקִיָּ֨הוּ מֶלֶךְ־יְהוּדָ֤ה וְאֶת־שָׂרָיו֙ וְאֵ֣ת**׀** שְׁאֵרִ֣ית יְרוּשָׁלַ֗͏ִם הַנִּשְׁאָרִים֙ בָּאָ֣רֶץ הַזֹּ֔את וְהַיֹּשְׁבִ֖ים בְּאֶ֥רֶץ מִצְרָֽיִם׃
+וְכַתְּאֵנִים֙ הָרָע֔וֹת אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹ֑עַ כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה כֵּ֣ן אֶ֠תֵּ֠ן אֶת־צִדְקִיָּ֨הוּ מֶלֶךְ־יְהוּדָ֤ה וְאֶת־שָׂרָיו֙ וְאֵ֣ת **׀** שְׁאֵרִ֣ית יְרוּשָׁלַ֗͏ִם הַנִּשְׁאָרִים֙ בָּאָ֣רֶץ הַזֹּ֔את וְהַיֹּשְׁבִ֖ים בְּאֶ֥רֶץ מִצְרָֽיִם׃
 
 
 And as the bad figs, which cannot be eaten, they are so evil; surely thus says the Lord, So will I make Żidqiyyahu the king of Yehuda, and his princes, and the residue of Yerushalayim, that remain in this land, and them that dwell in the land of Miżrayim:
@@ -6552,7 +6552,7 @@ I will make them a horror for evil to all the kingdoms of the earth, a reproach 
 [https://torahapp.org/share/book/Jeremiah/r/24:10](https://torahapp.org/share/book/Jeremiah/r/24:10)
 
 
-וְשִׁלַּ֣חְתִּי בָ֔ם אֶת־הַחֶ֖רֶב אֶת־הָרָעָ֣ב וְאֶת־הַדָּ֑בֶר עַד־תֻּמָּם֙ מֵעַ֣ל הָאֲדָמָ֔ה אֲשֶׁר־נָתַ֥תִּי לָהֶ֖ם וְלַאֲבוֹתֵיהֶֽם׃{פ}
+וְשִׁלַּ֣חְתִּי בָ֔ם אֶת־הַחֶ֖רֶב אֶת־הָרָעָ֣ב וְאֶת־הַדָּ֑בֶר עַד־תֻּמָּם֙ מֵעַ֣ל הָאֲדָמָ֔ה אֲשֶׁר־נָתַ֥תִּי לָהֶ֖ם וְלַאֲבוֹתֵיהֶֽם׃ {פ}
 
 
 And I will send the sword, the famine, and the pestilence, among them, till they are consumed from off the land that I gave to them and to their fathers.
@@ -6588,7 +6588,7 @@ which Yirmeyahu the prophet spoke to all the people of Yehuda, and to all the in
 [https://torahapp.org/share/book/Jeremiah/r/25:3](https://torahapp.org/share/book/Jeremiah/r/25:3)
 
 
-מִן־שְׁלֹ֣שׁ עֶשְׂרֵ֣ה שָׁנָ֡ה לְיֹאשִׁיָּ֣הוּ בֶן־אָמוֹן֩ מֶ֨לֶךְ יְהוּדָ֜ה וְעַ֣ד**׀** הַיּ֣וֹם הַזֶּ֗ה זֶ֚ה שָׁלֹ֤שׁ וְעֶשְׂרִים֙ שָׁנָ֔ה הָיָ֥ה דְבַר־יְהֹוָ֖ה אֵלָ֑י וָאֲדַבֵּ֧ר אֲלֵיכֶ֛ם אַשְׁכֵּ֥ים וְדַבֵּ֖ר וְלֹ֥א שְׁמַעְתֶּֽם׃
+מִן־שְׁלֹ֣שׁ עֶשְׂרֵ֣ה שָׁנָ֡ה לְיֹאשִׁיָּ֣הוּ בֶן־אָמוֹן֩ מֶ֨לֶךְ יְהוּדָ֜ה וְעַ֣ד **׀** הַיּ֣וֹם הַזֶּ֗ה זֶ֚ה שָׁלֹ֤שׁ וְעֶשְׂרִים֙ שָׁנָ֔ה הָיָ֥ה דְבַר־יְהֹוָ֖ה אֵלָ֑י וָאֲדַבֵּ֧ר אֲלֵיכֶ֛ם אַשְׁכֵּ֥ים וְדַבֵּ֖ר וְלֹ֥א שְׁמַעְתֶּֽם׃
 
 
 From the thirteenth year of Yoshiyyahu, the son of Amon king of Yehuda, and until this day, these twenty three years, the word of the Lord has come to me, and I have spoken to you, from morning till night; but you have not hearkened.
@@ -6632,7 +6632,7 @@ and do not go after other gods to serve them, and to worship them, and do not pr
 [https://torahapp.org/share/book/Jeremiah/r/25:7](https://torahapp.org/share/book/Jeremiah/r/25:7)
 
 
-וְלֹא־שְׁמַעְתֶּ֥ם אֵלַ֖י נְאֻם־יְהֹוָ֑ה לְמַ֧עַן (הכעסוני) [הַכְעִיסֵ֛נִי] בְּמַעֲשֵׂ֥ה יְדֵיכֶ֖ם לְרַ֥ע לָכֶֽם׃{פ}
+וְלֹא־שְׁמַעְתֶּ֥ם אֵלַ֖י נְאֻם־יְהֹוָ֑ה לְמַ֧עַן (הכעסוני) [הַכְעִיסֵ֛נִי] בְּמַעֲשֵׂ֥ה יְדֵיכֶ֖ם לְרַ֥ע לָכֶֽם׃ {פ}
 
 
 Yet you have not hearkened to me, says the Lord; that you might provoke me to anger with the work of your hands to your own hurt.
@@ -6709,7 +6709,7 @@ And I will bring upon that land all my words which I have pronounced against it,
 [https://torahapp.org/share/book/Jeremiah/r/25:14](https://torahapp.org/share/book/Jeremiah/r/25:14)
 
 
-כִּ֣י עָֽבְדוּ־בָ֤ם גַּם־הֵ֙מָּה֙ גּוֹיִ֣ם רַבִּ֔ים וּמְלָכִ֖ים גְּדוֹלִ֑ים וְשִׁלַּמְתִּ֥י לָהֶ֛ם כְּפׇעֳלָ֖ם וּכְמַעֲשֵׂ֥ה יְדֵיהֶֽם׃{פ}
+כִּ֣י עָֽבְדוּ־בָ֤ם גַּם־הֵ֙מָּה֙ גּוֹיִ֣ם רַבִּ֔ים וּמְלָכִ֖ים גְּדוֹלִ֑ים וְשִׁלַּמְתִּ֥י לָהֶ֛ם כְּפׇעֳלָ֖ם וּכְמַעֲשֵׂ֥ה יְדֵיהֶֽם׃ {פ}
 
 
 For many nations and great kings shall enslave them also: and I will recompense them according to their deeds, and according to the works of their own hands.
@@ -6830,7 +6830,7 @@ and all the kings of ῾Arav, and all the kings of the ῾Erev that dwell in the
 [https://torahapp.org/share/book/Jeremiah/r/25:25](https://torahapp.org/share/book/Jeremiah/r/25:25)
 
 
-וְאֵ֣ת**׀** כׇּל־מַלְכֵ֣י זִמְרִ֗י וְאֵת֙ כׇּל־מַלְכֵ֣י עֵילָ֔ם וְאֵ֖ת כׇּל־מַלְכֵ֥י מָדָֽי׃
+וְאֵ֣ת **׀** כׇּל־מַלְכֵ֣י זִמְרִ֗י וְאֵת֙ כׇּל־מַלְכֵ֣י עֵילָ֔ם וְאֵ֖ת כׇּל־מַלְכֵ֥י מָדָֽי׃
 
 
 and all the kings of Zimri, and all the kings of ῾Elam, and all the kings of the Maday,
@@ -6841,7 +6841,7 @@ and all the kings of Zimri, and all the kings of ῾Elam, and all the kings of t
 [https://torahapp.org/share/book/Jeremiah/r/25:26](https://torahapp.org/share/book/Jeremiah/r/25:26)
 
 
-וְאֵ֣ת**׀** כׇּל־מַלְכֵ֣י הַצָּפ֗וֹן הַקְּרֹבִ֤ים וְהָרְחֹקִים֙ אִ֣ישׁ אֶל־אָחִ֔יו וְאֵת֙ כׇּל־הַמַּמְלְכ֣וֹת הָאָ֔רֶץ אֲשֶׁ֖ר עַל־פְּנֵ֣י הָאֲדָמָ֑ה וּמֶ֥לֶךְ שֵׁשַׁ֖ךְ יִשְׁתֶּ֥ה אַחֲרֵיהֶֽם׃
+וְאֵ֣ת **׀** כׇּל־מַלְכֵ֣י הַצָּפ֗וֹן הַקְּרֹבִ֤ים וְהָרְחֹקִים֙ אִ֣ישׁ אֶל־אָחִ֔יו וְאֵת֙ כׇּל־הַמַּמְלְכ֣וֹת הָאָ֔רֶץ אֲשֶׁ֖ר עַל־פְּנֵ֣י הָאֲדָמָ֑ה וּמֶ֥לֶךְ שֵׁשַׁ֖ךְ יִשְׁתֶּ֥ה אַחֲרֵיהֶֽם׃
 
 
 and all the kings of the north both far and near, one after another, and all the kingdoms of the world, who are upon the face of the earth: and the king of Sheshakh shall drink after them.
@@ -6852,7 +6852,7 @@ and all the kings of the north both far and near, one after another, and all the
 [https://torahapp.org/share/book/Jeremiah/r/25:27](https://torahapp.org/share/book/Jeremiah/r/25:27)
 
 
-וְאָמַרְתָּ֣ אֲלֵיהֶ֡ם{פ}
+וְאָמַרְתָּ֣ אֲלֵיהֶ֡ם {פ}
 כֹּה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל שְׁת֤וּ וְשִׁכְרוּ֙ וּקְי֔וּ וְנִפְל֖וּ וְלֹ֣א תָק֑וּמוּ מִפְּנֵ֣י הַחֶ֔רֶב אֲשֶׁ֛ר אָנֹכִ֥י שֹׁלֵ֖חַ בֵּינֵיכֶֽם׃
 
 
@@ -6897,7 +6897,7 @@ Therefore prophesy against them all these words, and say to them, The Lord shall
 [https://torahapp.org/share/book/Jeremiah/r/25:31](https://torahapp.org/share/book/Jeremiah/r/25:31)
 
 
-בָּ֤א שָׁאוֹן֙ עַד־קְצֵ֣ה הָאָ֔רֶץ כִּ֣י רִ֤יב לַיהֹוָה֙ בַּגּוֹיִ֔ם נִשְׁפָּ֥ט ה֖וּא לְכׇל־בָּשָׂ֑ר הָרְשָׁעִ֛ים נְתָנָ֥ם לַחֶ֖רֶב נְאֻם־יְהֹוָֽה׃{ס}
+בָּ֤א שָׁאוֹן֙ עַד־קְצֵ֣ה הָאָ֔רֶץ כִּ֣י רִ֤יב לַיהֹוָה֙ בַּגּוֹיִ֔ם נִשְׁפָּ֥ט ה֖וּא לְכׇל־בָּשָׂ֑ר הָרְשָׁעִ֛ים נְתָנָ֥ם לַחֶ֖רֶב נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 A noise shall come even to the ends of the earth; for the Lord has a controversy with the nations, he will enter into judgment with all flesh; he will give them that are wicked to the sword, says the Lord.
@@ -6974,7 +6974,7 @@ And the peaceable pastures are silent because of the fierce anger of the Lord.
 [https://torahapp.org/share/book/Jeremiah/r/25:38](https://torahapp.org/share/book/Jeremiah/r/25:38)
 
 
-עָזַ֥ב כַּכְּפִ֖יר סֻכּ֑וֹ כִּֽי־הָיְתָ֤ה אַרְצָם֙ לְשַׁמָּ֔ה מִפְּנֵי֙ חֲר֣וֹן הַיּוֹנָ֔ה וּמִפְּנֵ֖י חֲר֥וֹן אַפּֽוֹ׃{פ}
+עָזַ֥ב כַּכְּפִ֖יר סֻכּ֑וֹ כִּֽי־הָיְתָ֤ה אַרְצָם֙ לְשַׁמָּ֔ה מִפְּנֵי֙ חֲר֣וֹן הַיּוֹנָ֔ה וּמִפְּנֵ֖י חֲר֥וֹן אַפּֽוֹ׃ {פ}
 
 
 He has forsaken his covert, like the lion: for their land is desolate because of the fierceness of the oppressor, and because of his fierce anger.
@@ -6999,7 +6999,7 @@ In the beginning of the reign of Yehoyaqim son of Yoshiyyahu king of Yehuda came
 [https://torahapp.org/share/book/Jeremiah/r/26:2](https://torahapp.org/share/book/Jeremiah/r/26:2)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה עֲמֹד֮ בַּחֲצַ֣ר בֵּית־יְהֹוָה֒ וְדִבַּרְתָּ֞ עַל־כׇּל־עָרֵ֣י יְהוּדָ֗ה הַבָּאִים֙ לְהִשְׁתַּחֲוֺ֣ת בֵּית־יְהֹוָ֔ה אֵ֚ת כׇּל־הַדְּבָרִ֔ים אֲשֶׁ֥ר צִוִּיתִ֖יךָ לְדַבֵּ֣ר אֲלֵיהֶ֑ם אַל־תִּגְרַ֖ע דָּבָֽר׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה עֲמֹד֮ בַּחֲצַ֣ר בֵּית־יְהֹוָה֒ וְדִבַּרְתָּ֞ עַל־כׇּל־עָרֵ֣י יְהוּדָ֗ה הַבָּאִים֙ לְהִשְׁתַּחֲוֺ֣ת בֵּית־יְהֹוָ֔ה אֵ֚ת כׇּל־הַדְּבָרִ֔ים אֲשֶׁ֥ר צִוִּיתִ֖יךָ לְדַבֵּ֣ר אֲלֵיהֶ֑ם אַל־תִּגְרַ֖ע דָּבָֽר׃
 
 
 Thus says the Lord; Stand in the court of the Lord’s house, and speak to all the cities of Yehuda, which come to worship in the Lord’s house, all the words that I command thee to speak to them; leave nothing out:
@@ -7043,7 +7043,7 @@ to hearken to the words of my servants the prophets, whom I send to you, (sendin
 [https://torahapp.org/share/book/Jeremiah/r/26:6](https://torahapp.org/share/book/Jeremiah/r/26:6)
 
 
-וְנָתַתִּ֛י אֶת־הַבַּ֥יִת הַזֶּ֖ה כְּשִׁלֹ֑ה וְאֶת־הָעִ֤יר (הזאתה) [הַזֹּאת֙] אֶתֵּ֣ן לִקְלָלָ֔ה לְכֹ֖ל גּוֹיֵ֥ הָאָֽרֶץ׃{פ}
+וְנָתַתִּ֛י אֶת־הַבַּ֥יִת הַזֶּ֖ה כְּשִׁלֹ֑ה וְאֶת־הָעִ֤יר (הזאתה) [הַזֹּאת֙] אֶתֵּ֣ן לִקְלָלָ֔ה לְכֹ֖ל גּוֹיֵ֥ הָאָֽרֶץ׃ {פ}
 
 
 then will I make this house like Shilo, and will make this city a curse to all the nations of the earth.
@@ -7065,7 +7065,7 @@ So the priests and the prophets and all the people heard Yirmeyahu as he spoke t
 [https://torahapp.org/share/book/Jeremiah/r/26:8](https://torahapp.org/share/book/Jeremiah/r/26:8)
 
 
-וַיְהִ֣י**׀** כְּכַלּ֣וֹת יִרְמְיָ֗הוּ לְדַבֵּר֙ אֵ֣ת כׇּל־אֲשֶׁר־צִוָּ֣ה יְהֹוָ֔ה לְדַבֵּ֖ר אֶל־כׇּל־הָעָ֑ם וַיִּתְפְּשׂ֨וּ אֹת֜וֹ הַכֹּהֲנִ֧ים וְהַנְּבִיאִ֛ים וְכׇל־הָעָ֥ם לֵאמֹ֖ר מ֥וֹת תָּמֽוּת׃
+וַיְהִ֣י **׀** כְּכַלּ֣וֹת יִרְמְיָ֗הוּ לְדַבֵּר֙ אֵ֣ת כׇּל־אֲשֶׁר־צִוָּ֣ה יְהֹוָ֔ה לְדַבֵּ֖ר אֶל־כׇּל־הָעָ֑ם וַיִּתְפְּשׂ֨וּ אֹת֜וֹ הַכֹּהֲנִ֧ים וְהַנְּבִיאִ֛ים וְכׇל־הָעָ֥ם לֵאמֹ֖ר מ֥וֹת תָּמֽוּת׃
 
 
 Now it came to pass, when Yirmeyahu had made an end of speaking all that the Lord had commanded him to speak to all the people, that the priests and the prophets and all the people took hold of him, saying, Thou shalt surely die.
@@ -7087,7 +7087,7 @@ Why hast thou prophesied in the name of the Lord, saying, This house shall be li
 [https://torahapp.org/share/book/Jeremiah/r/26:10](https://torahapp.org/share/book/Jeremiah/r/26:10)
 
 
-וַֽיִּשְׁמְע֣וּ**׀** שָׂרֵ֣י יְהוּדָ֗ה אֵ֚ת הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיַּעֲל֥וּ מִבֵּית־הַמֶּ֖לֶךְ בֵּ֣ית יְהֹוָ֑ה וַיֵּ֥שְׁב֛וּ בְּפֶ֥תַח שַֽׁעַר־יְהֹוָ֖ה הֶחָדָֽשׁ׃{ס}
+וַֽיִּשְׁמְע֣וּ **׀** שָׂרֵ֣י יְהוּדָ֗ה אֵ֚ת הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיַּעֲל֥וּ מִבֵּית־הַמֶּ֖לֶךְ בֵּ֣ית יְהֹוָ֑ה וַיֵּ֥שְׁב֛וּ בְּפֶ֥תַח שַֽׁעַר־יְהֹוָ֖ה הֶחָדָֽשׁ׃ {ס}
 
 
 When the princes of Yehuda heard these things, then they came up from the king’s house unto the house of the Lord, and sat down in the entry of the new gate of the Lord’s house.
@@ -7142,7 +7142,7 @@ As for me, behold, I am in your hand: do with me as seems good and proper in you
 [https://torahapp.org/share/book/Jeremiah/r/26:15](https://torahapp.org/share/book/Jeremiah/r/26:15)
 
 
-אַ֣ךְ**׀** יָדֹ֣עַ תֵּדְע֗וּ כִּ֣י אִם־מְמִתִ֣ים אַתֶּם֮ אֹתִי֒ כִּי־דָ֣ם נָקִ֗י אַתֶּם֙ נֹתְנִ֣ים עֲלֵיכֶ֔ם וְאֶל־הָעִ֥יר הַזֹּ֖את וְאֶל־יֹשְׁבֶ֑יהָ כִּ֣י בֶאֱמֶ֗ת שְׁלָחַ֤נִי יְהֹוָה֙ עֲלֵיכֶ֔ם לְדַבֵּר֙ בְּאׇזְנֵיכֶ֔ם אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃{ס}
+אַ֣ךְ **׀** יָדֹ֣עַ תֵּדְע֗וּ כִּ֣י אִם־מְמִתִ֣ים אַתֶּם֮ אֹתִי֒ כִּי־דָ֣ם נָקִ֗י אַתֶּם֙ נֹתְנִ֣ים עֲלֵיכֶ֔ם וְאֶל־הָעִ֥יר הַזֹּ֖את וְאֶל־יֹשְׁבֶ֑יהָ כִּ֣י בֶאֱמֶ֗ת שְׁלָחַ֤נִי יְהֹוָה֙ עֲלֵיכֶ֔ם לְדַבֵּר֙ בְּאׇזְנֵיכֶ֔ם אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃ {ס}
 
 
 But know for certain, that if you put me to death, you shall surely bring innocent blood upon yourselves, and upon this city, and upon its inhabitants: for of a truth the Lord has sent me to you to speak all these words in your ears.
@@ -7175,7 +7175,7 @@ Then rose up certain of the elders of the land, and spoke to all the assembly of
 [https://torahapp.org/share/book/Jeremiah/r/26:18](https://torahapp.org/share/book/Jeremiah/r/26:18)
 
 
-(מיכיה) [מִיכָה֙] הַמּ֣וֹרַשְׁתִּ֔י הָיָ֣ה נִבָּ֔א בִּימֵ֖י חִזְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֑ה וַיֹּ֣אמֶר אֶל־כׇּל־עַם֩ יְהוּדָ֨ה לֵאמֹ֜ר כֹּה־אָמַ֣ר**׀** יְהֹוָ֣ה צְבָא֗וֹת צִיּ֞וֹן שָׂדֶ֤ה תֵחָרֵשׁ֙ וִירוּשָׁלַ֙יִם֙ עִיִּ֣ים תִּֽהְיֶ֔ה וְהַ֥ר הַבַּ֖יִת לְבָמ֥וֹת יָֽעַר׃
+(מיכיה) [מִיכָה֙] הַמּ֣וֹרַשְׁתִּ֔י הָיָ֣ה נִבָּ֔א בִּימֵ֖י חִזְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֑ה וַיֹּ֣אמֶר אֶל־כׇּל־עַם֩ יְהוּדָ֨ה לֵאמֹ֜ר כֹּה־אָמַ֣ר **׀** יְהֹוָ֣ה צְבָא֗וֹת צִיּ֞וֹן שָׂדֶ֤ה תֵחָרֵשׁ֙ וִירוּשָׁלַ֙יִם֙ עִיִּ֣ים תִּֽהְיֶ֔ה וְהַ֥ר הַבַּ֖יִת לְבָמ֥וֹת יָֽעַר׃
 
 
 Mikha the Morashti prophesied in the days of Ḥizqiyyahu king of Yehuda, and spoke to all the people of Yehuda, saying, Thus says the Lord of hosts; Żiyyon shall be plowed like a field, and Yerushalayim shall become heaps, and the mountain of the house as the high places of a forest.
@@ -7241,7 +7241,7 @@ And they fetched Uriyyahu out of Miżrayim, and brought him to Yehoyaqim the kin
 [https://torahapp.org/share/book/Jeremiah/r/26:24](https://torahapp.org/share/book/Jeremiah/r/26:24)
 
 
-אַ֗ךְ יַ֚ד אֲחִיקָ֣ם בֶּן־שָׁפָ֔ן הָיְתָ֖ה אֶֽת־יִרְמְיָ֑הוּ לְבִלְתִּ֛י תֵּת־אֹת֥וֹ בְיַד־הָעָ֖ם לַהֲמִיתֽוֹ׃{פ}
+אַ֗ךְ יַ֚ד אֲחִיקָ֣ם בֶּן־שָׁפָ֔ן הָיְתָ֖ה אֶֽת־יִרְמְיָ֑הוּ לְבִלְתִּ֛י תֵּת־אֹת֥וֹ בְיַד־הָעָ֖ם לַהֲמִיתֽוֹ׃ {פ}
 
 
 Nevertheless the hand of Aĥiqam the son of Shafan was with Yirmeyahu, that they should not give him into the hand of the people to put him to death.
@@ -7442,7 +7442,7 @@ Hearken not to them; serve the king of Bavel, and live: why should this city be 
 [https://torahapp.org/share/book/Jeremiah/r/27:18](https://torahapp.org/share/book/Jeremiah/r/27:18)
 
 
-וְאִם־נְבִאִ֣ים הֵ֔ם וְאִם־יֵ֥שׁ דְּבַר־יְהֹוָ֖ה אִתָּ֑ם יִפְגְּעוּ־נָא֙ בַּיהֹוָ֣ה צְבָא֔וֹת לְבִלְתִּי־בֹ֜אוּ הַכֵּלִ֣ים**׀** הַנּוֹתָרִ֣ים בְּבֵית־יְהֹוָ֗ה וּבֵ֨ית מֶ֧לֶךְ יְהוּדָ֛ה וּבִירוּשָׁלַ֖͏ִם בָּבֶֽלָה׃
+וְאִם־נְבִאִ֣ים הֵ֔ם וְאִם־יֵ֥שׁ דְּבַר־יְהֹוָ֖ה אִתָּ֑ם יִפְגְּעוּ־נָא֙ בַּיהֹוָ֣ה צְבָא֔וֹת לְבִלְתִּי־בֹ֜אוּ הַכֵּלִ֣ים **׀** הַנּוֹתָרִ֣ים בְּבֵית־יְהֹוָ֗ה וּבֵ֨ית מֶ֧לֶךְ יְהוּדָ֛ה וּבִירוּשָׁלַ֖͏ִם בָּבֶֽלָה׃
 
 
 But if they are prophets, and if the word of the Lord be with them, let them now make intercession to the Lord of hosts, that the vessels which are left in the house of the Lord, and in the house of the king of Yehuda, and at Yerushalayim, go not to Bavel.
@@ -7486,7 +7486,7 @@ for thus says the Lord of hosts, the God of Yisra᾽el, concerning the vessels t
 [https://torahapp.org/share/book/Jeremiah/r/27:22](https://torahapp.org/share/book/Jeremiah/r/27:22)
 
 
-בָּבֶ֥לָה יוּבָ֖אוּ וְשָׁ֣מָּה יִֽהְי֑וּ עַ֠ד י֣וֹם פׇּקְדִ֤י אֹתָם֙ נְאֻם־יְהֹוָ֔ה וְהַֽעֲלִיתִים֙ וַהֲשִׁ֣יבֹתִ֔ים אֶל־הַמָּק֖וֹם הַזֶּֽה׃{פ}
+בָּבֶ֥לָה יוּבָ֖אוּ וְשָׁ֣מָּה יִֽהְי֑וּ עַ֠ד י֣וֹם פׇּקְדִ֤י אֹתָם֙ נְאֻם־יְהֹוָ֔ה וְהַֽעֲלִיתִים֙ וַהֲשִׁ֣יבֹתִ֔ים אֶל־הַמָּק֖וֹם הַזֶּֽה׃ {פ}
 
 
 they shall be carried to Bavel, and there shall they be until the day that I take heed of them, says the Lord; then will I bring them up, and restore them to this place.
@@ -7500,7 +7500,7 @@ they shall be carried to Bavel, and there shall they be until the day that I tak
 [https://torahapp.org/share/book/Jeremiah/r/28:1](https://torahapp.org/share/book/Jeremiah/r/28:1)
 
 
-וַיְהִ֣י**׀** בַּשָּׁנָ֣ה הַהִ֗יא בְּרֵאשִׁית֙ מַמְלֶ֙כֶת֙ צִדְקִיָּ֣ה מֶלֶךְ־יְהוּדָ֔ה (בשנת) [בַּשָּׁנָה֙] הָרְבִעִ֔ית בַּחֹ֖דֶשׁ הַחֲמִישִׁ֑י אָמַ֣ר אֵלַ֡י חֲנַנְיָה֩ בֶן־עַזּ֨וּר הַנָּבִ֜יא אֲשֶׁ֤ר מִגִּבְעוֹן֙ בְּבֵ֣ית יְהֹוָ֔ה לְעֵינֵ֧י הַכֹּהֲנִ֛ים וְכׇל־הָעָ֖ם לֵאמֹֽר׃
+וַיְהִ֣י **׀** בַּשָּׁנָ֣ה הַהִ֗יא בְּרֵאשִׁית֙ מַמְלֶ֙כֶת֙ צִדְקִיָּ֣ה מֶלֶךְ־יְהוּדָ֔ה (בשנת) [בַּשָּׁנָה֙] הָרְבִעִ֔ית בַּחֹ֖דֶשׁ הַחֲמִישִׁ֑י אָמַ֣ר אֵלַ֡י חֲנַנְיָה֩ בֶן־עַזּ֨וּר הַנָּבִ֜יא אֲשֶׁ֤ר מִגִּבְעוֹן֙ בְּבֵ֣ית יְהֹוָ֔ה לְעֵינֵ֧י הַכֹּהֲנִ֛ים וְכׇל־הָעָ֖ם לֵאמֹֽר׃
 
 
 And it came to pass the same year, in the beginning of the reign of Żidqiyya king of Yehuda, in the fourth year and in the fifth month, that Ḥananya the son of Azur the prophet, who was of Giv῾on, spoke to me in the house of the Lord, in the presence of the priests and of all the people, saying,
@@ -7522,7 +7522,7 @@ Thus speaks the Lord of hosts, the God of Yisra᾽el, saying, I have broken the 
 [https://torahapp.org/share/book/Jeremiah/r/28:3](https://torahapp.org/share/book/Jeremiah/r/28:3)
 
 
-בְּע֣וֹד**׀** שְׁנָתַ֣יִם יָמִ֗ים אֲנִ֤י מֵשִׁיב֙ אֶל־הַמָּק֣וֹם הַזֶּ֔ה אֶֽת־כׇּל־כְּלֵ֖י בֵּ֣ית יְהֹוָ֑ה אֲשֶׁ֨ר לָקַ֜ח נְבוּכַדְנֶאצַּ֤ר מֶֽלֶךְ־בָּבֶל֙ מִן־הַמָּק֣וֹם הַזֶּ֔ה וַיְבִיאֵ֖ם בָּבֶֽל׃
+בְּע֣וֹד **׀** שְׁנָתַ֣יִם יָמִ֗ים אֲנִ֤י מֵשִׁיב֙ אֶל־הַמָּק֣וֹם הַזֶּ֔ה אֶֽת־כׇּל־כְּלֵ֖י בֵּ֣ית יְהֹוָ֑ה אֲשֶׁ֨ר לָקַ֜ח נְבוּכַדְנֶאצַּ֤ר מֶֽלֶךְ־בָּבֶל֙ מִן־הַמָּק֣וֹם הַזֶּ֔ה וַיְבִיאֵ֖ם בָּבֶֽל׃
 
 
 Within two full years will I bring again to this place all the vessels of the Lord’s house, that Nevukhadneżżar king of Bavel took away from this place, and carried them to Bavel:
@@ -7610,7 +7610,7 @@ Then Ḥananya the prophet took the bar from off the prophet Yirmeya’s neck, a
 [https://torahapp.org/share/book/Jeremiah/r/28:11](https://torahapp.org/share/book/Jeremiah/r/28:11)
 
 
-וַיֹּ֣אמֶר חֲנַנְיָה֩ לְעֵינֵ֨י כׇל־הָעָ֜ם לֵאמֹ֗ר כֹּה֮ אָמַ֣ר יְהֹוָה֒ כָּ֣כָה אֶשְׁבֹּ֞ר אֶת־עֹ֣ל**׀** נְבֻכַדְנֶאצַּ֣ר מֶלֶךְ־בָּבֶ֗ל בְּעוֹד֙ שְׁנָתַ֣יִם יָמִ֔ים מֵעַ֕ל צַוַּ֖אר כׇּל־הַגּוֹיִ֑ם וַיֵּ֛לֶךְ יִרְמְיָ֥ה הַנָּבִ֖יא לְדַרְכּֽוֹ׃{פ}
+וַיֹּ֣אמֶר חֲנַנְיָה֩ לְעֵינֵ֨י כׇל־הָעָ֜ם לֵאמֹ֗ר כֹּה֮ אָמַ֣ר יְהֹוָה֒ כָּ֣כָה אֶשְׁבֹּ֞ר אֶת־עֹ֣ל **׀** נְבֻכַדְנֶאצַּ֣ר מֶלֶךְ־בָּבֶ֗ל בְּעוֹד֙ שְׁנָתַ֣יִם יָמִ֔ים מֵעַ֕ל צַוַּ֖אר כׇּל־הַגּוֹיִ֑ם וַיֵּ֛לֶךְ יִרְמְיָ֥ה הַנָּבִ֖יא לְדַרְכּֽוֹ׃ {פ}
 
 
 And Ḥananya spoke in the presence of all the people, saying, Thus said the Lord; Even so will I break the yoke of Nevukhadneżżar king of Bavel from the neck of all the nations within the space of two years. And the prophet Yirmeya went his way.
@@ -7643,7 +7643,7 @@ Go and tell Ḥananya, saying, Thus says the Lord; Thou hast broken the bars of 
 [https://torahapp.org/share/book/Jeremiah/r/28:14](https://torahapp.org/share/book/Jeremiah/r/28:14)
 
 
-כִּ֣י כֹֽה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל עֹ֣ל בַּרְזֶ֡ל נָתַ֜תִּי עַל־צַוַּ֣אר**׀** כׇּל־הַגּוֹיִ֣ם הָאֵ֗לֶּה לַעֲבֹ֛ד אֶת־נְבֻכַדְנֶאצַּ֥ר מֶלֶךְ־בָּבֶ֖ל וַעֲבָדֻ֑הוּ וְגַ֛ם אֶת־חַיַּ֥ת הַשָּׂדֶ֖ה נָתַ֥תִּי לֽוֹ׃
+כִּ֣י כֹֽה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל עֹ֣ל בַּרְזֶ֡ל נָתַ֜תִּי עַל־צַוַּ֣אר **׀** כׇּל־הַגּוֹיִ֣ם הָאֵ֗לֶּה לַעֲבֹ֛ד אֶת־נְבֻכַדְנֶאצַּ֥ר מֶלֶךְ־בָּבֶ֖ל וַעֲבָדֻ֑הוּ וְגַ֛ם אֶת־חַיַּ֥ת הַשָּׂדֶ֖ה נָתַ֥תִּי לֽוֹ׃
 
 
 For thus says the Lord of hosts, the God of Yisra᾽el; I have put a yoke of iron upon the neck of all these nations, that they may serve Nevukhadneżżar king of Bavel; and they shall serve him: and I have given him the beasts of the field also.
@@ -7676,7 +7676,7 @@ Therefore thus says the Lord; Behold, I will cast thee from off the face of the 
 [https://torahapp.org/share/book/Jeremiah/r/28:17](https://torahapp.org/share/book/Jeremiah/r/28:17)
 
 
-וַיָּ֛מׇת חֲנַנְיָ֥ה הַנָּבִ֖יא בַּשָּׁנָ֣ה הַהִ֑יא בַּחֹ֖דֶשׁ הַשְּׁבִיעִֽי׃{פ}
+וַיָּ֛מׇת חֲנַנְיָ֥ה הַנָּבִ֖יא בַּשָּׁנָ֣ה הַהִ֑יא בַּחֹ֖דֶשׁ הַשְּׁבִיעִֽי׃ {פ}
 
 
 So Ḥananya the prophet died the same year in the seventh month.
@@ -7778,7 +7778,7 @@ For thus says the Lord of hosts, the God of Yisra᾽el; Let not your prophets an
 [https://torahapp.org/share/book/Jeremiah/r/29:9](https://torahapp.org/share/book/Jeremiah/r/29:9)
 
 
-כִּ֣י בְשֶׁ֔קֶר הֵ֛ם נִבְּאִ֥ים לָכֶ֖ם בִּשְׁמִ֑י לֹ֥א שְׁלַחְתִּ֖ים נְאֻם־יְהֹוָֽה׃{ס}
+כִּ֣י בְשֶׁ֔קֶר הֵ֛ם נִבְּאִ֥ים לָכֶ֖ם בִּשְׁמִ֑י לֹ֥א שְׁלַחְתִּ֖ים נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 For they prophesy falsely to you in my name: I have not sent them, says the Lord.
@@ -7844,7 +7844,7 @@ And I will allow myself to be found by you, says the Lord: and I will restore yo
 [https://torahapp.org/share/book/Jeremiah/r/29:15](https://torahapp.org/share/book/Jeremiah/r/29:15)
 
 
-כִּ֖י אֲמַרְתֶּ֑ם הֵקִ֨ים לָ֧נוּ יְהֹוָ֛ה נְבִאִ֖ים בָּבֶֽלָה׃{ס}
+כִּ֖י אֲמַרְתֶּ֑ם הֵקִ֨ים לָ֧נוּ יְהֹוָ֛ה נְבִאִ֖ים בָּבֶֽלָה׃ {ס}
 
 
 Because you have said, The Lord has raised us up prophets in Bavel;
@@ -7855,7 +7855,7 @@ Because you have said, The Lord has raised us up prophets in Bavel;
 [https://torahapp.org/share/book/Jeremiah/r/29:16](https://torahapp.org/share/book/Jeremiah/r/29:16)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אֶל־הַמֶּ֙לֶךְ֙ הַיּוֹשֵׁב֙ אֶל־כִּסֵּ֣א דָוִ֔ד וְאֶ֨ל־כׇּל־הָעָ֔ם הַיּוֹשֵׁ֖ב בָּעִ֣יר הַזֹּ֑את אֲחֵיכֶ֕ם אֲשֶׁ֛ר לֹֽא־יָצְא֥וּ אִתְּכֶ֖ם בַּגּוֹלָֽה׃{ס}
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אֶל־הַמֶּ֙לֶךְ֙ הַיּוֹשֵׁב֙ אֶל־כִּסֵּ֣א דָוִ֔ד וְאֶ֨ל־כׇּל־הָעָ֔ם הַיּוֹשֵׁ֖ב בָּעִ֣יר הַזֹּ֑את אֲחֵיכֶ֕ם אֲשֶׁ֛ר לֹֽא־יָצְא֥וּ אִתְּכֶ֖ם בַּגּוֹלָֽה׃ {ס}
 
 
 thus says the Lord of the king that sits upon the throne of David, and of all the people that dwell in this city, of your brethren that did not go out with you into captivity;
@@ -7877,7 +7877,7 @@ thus says the Lord of hosts; Behold, I will send upon them the sword, the famine
 [https://torahapp.org/share/book/Jeremiah/r/29:18](https://torahapp.org/share/book/Jeremiah/r/29:18)
 
 
-וְרָֽדַפְתִּי֙ אַֽחֲרֵיהֶ֔ם בַּחֶ֖רֶב בָּרָעָ֣ב וּבַדָּ֑בֶר וּנְתַתִּ֨ים (לזועה) [לְזַעֲוָ֜ה] לְכֹ֣ל**׀** מַמְלְכ֣וֹת הָאָ֗רֶץ לְאָלָ֤ה וּלְשַׁמָּה֙ וְלִשְׁרֵקָ֣ה וּלְחֶרְפָּ֔ה בְּכׇל־הַגּוֹיִ֖ם אֲשֶׁר־הִדַּחְתִּ֥ים שָֽׁם׃
+וְרָֽדַפְתִּי֙ אַֽחֲרֵיהֶ֔ם בַּחֶ֖רֶב בָּרָעָ֣ב וּבַדָּ֑בֶר וּנְתַתִּ֨ים (לזועה) [לְזַעֲוָ֜ה] לְכֹ֣ל **׀** מַמְלְכ֣וֹת הָאָ֗רֶץ לְאָלָ֤ה וּלְשַׁמָּה֙ וְלִשְׁרֵקָ֣ה וּלְחֶרְפָּ֔ה בְּכׇל־הַגּוֹיִ֖ם אֲשֶׁר־הִדַּחְתִּ֥ים שָֽׁם׃
 
 
 And I will persecute them with the sword, with the famine, and with the pestilence, and will make them for a horror to all the kingdoms of the earth, to be a curse, and an astonishment, and a hissing, and a reproach, among all the nations where I have driven them:
@@ -7899,7 +7899,7 @@ because they have not hearkened to my words, says the Lord, which I sent to them
 [https://torahapp.org/share/book/Jeremiah/r/29:20](https://torahapp.org/share/book/Jeremiah/r/29:20)
 
 
-וְאַתֶּ֖ם שִׁמְע֣וּ דְבַר־יְהֹוָ֑ה כׇּ֨ל־הַגּוֹלָ֔ה אֲשֶׁר־שִׁלַּ֥חְתִּי מִירוּשָׁלַ֖͏ִם בָּבֶֽלָה׃{ס}
+וְאַתֶּ֖ם שִׁמְע֣וּ דְבַר־יְהֹוָ֑ה כׇּ֨ל־הַגּוֹלָ֔ה אֲשֶׁר־שִׁלַּ֥חְתִּי מִירוּשָׁלַ֖͏ִם בָּבֶֽלָה׃ {ס}
 
 
 Hear therefore the word of the Lord, all you of the captivity, whom I have sent from Yerushalayim to Bavel:
@@ -7910,7 +7910,7 @@ Hear therefore the word of the Lord, all you of the captivity, whom I have sent 
 [https://torahapp.org/share/book/Jeremiah/r/29:21](https://torahapp.org/share/book/Jeremiah/r/29:21)
 
 
-כֹּֽה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אֶל־אַחְאָ֤ב בֶּן־קֽוֹלָיָה֙ וְאֶל־צִדְקִיָּ֣הוּ בֶן־מַֽעֲשֵׂיָ֔ה הַֽנִּבְּאִ֥ים לָכֶ֛ם בִּשְׁמִ֖י שָׁ֑קֶר הִנְנִ֣י**׀** נֹתֵ֣ן אֹתָ֗ם בְּיַד֙ נְבֽוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֔ל וְהִכָּ֖ם לְעֵינֵיכֶֽם׃
+כֹּֽה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אֶל־אַחְאָ֤ב בֶּן־קֽוֹלָיָה֙ וְאֶל־צִדְקִיָּ֣הוּ בֶן־מַֽעֲשֵׂיָ֔ה הַֽנִּבְּאִ֥ים לָכֶ֛ם בִּשְׁמִ֖י שָׁ֑קֶר הִנְנִ֣י **׀** נֹתֵ֣ן אֹתָ֗ם בְּיַד֙ נְבֽוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֔ל וְהִכָּ֖ם לְעֵינֵיכֶֽם׃
 
 
 Thus says the Lord of hosts, the God of Yisra᾽el, of Aĥ᾽av the son of Qolaya, and of Żidqiyyahu the son of Ma῾aseya, who prophesy a lie to you in my name; Behold, I will deliver them into the hand of Nevukhadneżżar king of Bavel; and he shall slay them before your eyes;
@@ -7932,7 +7932,7 @@ And of them shall be taken up a curse by all the captivity of Yehuda who are in 
 [https://torahapp.org/share/book/Jeremiah/r/29:23](https://torahapp.org/share/book/Jeremiah/r/29:23)
 
 
-יַ֡עַן אֲשֶׁר֩ עָשׂ֨וּ נְבָלָ֜ה בְּיִשְׂרָאֵ֗ל וַיְנַֽאֲפוּ֙ אֶת־נְשֵׁ֣י רֵֽעֵיהֶ֔ם וַיְדַבְּר֨וּ דָבָ֤ר בִּשְׁמִי֙ שֶׁ֔קֶר אֲשֶׁ֖ר ל֣וֹא צִוִּיתִ֑ם וְאָנֹכִ֛י (הוידע) [הַיּוֹדֵ֥עַ] וָעֵ֖ד נְאֻם־יְהֹוָֽה׃{ס}
+יַ֡עַן אֲשֶׁר֩ עָשׂ֨וּ נְבָלָ֜ה בְּיִשְׂרָאֵ֗ל וַיְנַֽאֲפוּ֙ אֶת־נְשֵׁ֣י רֵֽעֵיהֶ֔ם וַיְדַבְּר֨וּ דָבָ֤ר בִּשְׁמִי֙ שֶׁ֔קֶר אֲשֶׁ֖ר ל֣וֹא צִוִּיתִ֑ם וְאָנֹכִ֛י (הוידע) [הַיּוֹדֵ֥עַ] וָעֵ֖ד נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 because they have committed baseness in Yisra᾽el, and have committed adultery with their neighbours’ wives, and have spoken lying words in my name, which I have not commanded them; but I am he who knows, and I am a witness, says the Lord.
@@ -7998,7 +7998,7 @@ seeing that he sent to us in Bavel, saying, This captivity is long: build houses
 [https://torahapp.org/share/book/Jeremiah/r/29:29](https://torahapp.org/share/book/Jeremiah/r/29:29)
 
 
-וַיִּקְרָ֛א צְפַנְיָ֥ה הַכֹּהֵ֖ן אֶת־הַסֵּ֣פֶר הַזֶּ֑ה בְּאׇזְנֵ֖י יִרְמְיָ֥הוּ הַנָּבִֽיא׃{פ}
+וַיִּקְרָ֛א צְפַנְיָ֥ה הַכֹּהֵ֖ן אֶת־הַסֵּ֣פֶר הַזֶּ֑ה בְּאׇזְנֵ֖י יִרְמְיָ֥הוּ הַנָּבִֽיא׃ {פ}
 
 
 And Żefanya the priest read this letter in the ears of Yirmeyahu the prophet.
@@ -8031,7 +8031,7 @@ Send to all them of the captivity, saying, Thus says the Lord concerning Shema�
 [https://torahapp.org/share/book/Jeremiah/r/29:32](https://torahapp.org/share/book/Jeremiah/r/29:32)
 
 
-לָכֵ֞ן כֹּֽה־אָמַ֣ר יְהֹוָ֗ה הִנְנִ֨י פֹקֵ֜ד עַל־שְׁמַעְיָ֣ה הַנֶּחֱלָמִי֮ וְעַל־זַרְעוֹ֒ לֹא־יִהְיֶ֨ה ל֜וֹ אִ֣ישׁ**׀** יוֹשֵׁ֣ב**׀** בְּתוֹךְ־הָעָ֣ם הַזֶּ֗ה וְלֹֽא־יִרְאֶ֥ה בַטּ֛וֹב אֲשֶׁר־אֲנִ֥י עֹשֶֽׂה־לְעַמִּ֖י נְאֻם־יְהֹוָ֑ה כִּֽי־סָרָ֥ה דִבֶּ֖ר עַל־יְהֹוָֽה׃{פ}
+לָכֵ֞ן כֹּֽה־אָמַ֣ר יְהֹוָ֗ה הִנְנִ֨י פֹקֵ֜ד עַל־שְׁמַעְיָ֣ה הַנֶּחֱלָמִי֮ וְעַל־זַרְעוֹ֒ לֹא־יִהְיֶ֨ה ל֜וֹ אִ֣ישׁ **׀** יוֹשֵׁ֣ב **׀** בְּתוֹךְ־הָעָ֣ם הַזֶּ֗ה וְלֹֽא־יִרְאֶ֥ה בַטּ֛וֹב אֲשֶׁר־אֲנִ֥י עֹשֶֽׂה־לְעַמִּ֖י נְאֻם־יְהֹוָ֑ה כִּֽי־סָרָ֥ה דִבֶּ֖ר עַל־יְהֹוָֽה׃ {פ}
 
 
 therefore thus says the Lord; Behold, I will punish Shema῾ya the Neĥelamite, and his posterity: he shall not have a man to dwell among this people; neither shall he behold the good that I will do for my people, says the Lord; because he has uttered rebellion against the Lord.
@@ -8067,7 +8067,7 @@ Thus speaks the Lord God of Yisra᾽el, saying, Write all the words that I have 
 [https://torahapp.org/share/book/Jeremiah/r/30:3](https://torahapp.org/share/book/Jeremiah/r/30:3)
 
 
-כִּ֠י הִנֵּ֨ה יָמִ֤ים בָּאִים֙ נְאֻם־יְהֹוָ֔ה וְ֠שַׁבְתִּ֠י אֶת־שְׁב֨וּת עַמִּ֧י יִשְׂרָאֵ֛ל וִֽיהוּדָ֖ה אָמַ֣ר יְהֹוָ֑ה וַהֲשִׁבֹתִ֗ים אֶל־הָאָ֛רֶץ אֲשֶׁר־נָתַ֥תִּי לַאֲבוֹתָ֖ם וִֽירֵשֽׁוּהָ׃{פ}
+כִּ֠י הִנֵּ֨ה יָמִ֤ים בָּאִים֙ נְאֻם־יְהֹוָ֔ה וְ֠שַׁבְתִּ֠י אֶת־שְׁב֨וּת עַמִּ֧י יִשְׂרָאֵ֛ל וִֽיהוּדָ֖ה אָמַ֣ר יְהֹוָ֑ה וַהֲשִׁבֹתִ֗ים אֶל־הָאָ֛רֶץ אֲשֶׁר־נָתַ֥תִּי לַאֲבוֹתָ֖ם וִֽירֵשֽׁוּהָ׃ {פ}
 
 
 For, lo, days are coming, says the Lord, when I will bring back the captivity of my people Yisra᾽el and Yehuda, says the Lord: and I will cause them to return to the land that I gave to their fathers, and they shall possess it.
@@ -8122,7 +8122,7 @@ Alas! for that day is great, so that none is like it: and it is a time of troubl
 [https://torahapp.org/share/book/Jeremiah/r/30:8](https://torahapp.org/share/book/Jeremiah/r/30:8)
 
 
-וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם**׀** יְהֹוָ֣ה צְבָא֗וֹת אֶשְׁבֹּ֤ר עֻלּוֹ֙ מֵעַ֣ל צַוָּארֶ֔ךָ וּמוֹסְרוֹתֶ֖יךָ אֲנַתֵּ֑ק וְלֹא־יַעַבְדוּ־ב֥וֹ ע֖וֹד זָרִֽים׃
+וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם **׀** יְהֹוָ֣ה צְבָא֗וֹת אֶשְׁבֹּ֤ר עֻלּוֹ֙ מֵעַ֣ל צַוָּארֶ֔ךָ וּמוֹסְרוֹתֶ֖יךָ אֲנַתֵּ֑ק וְלֹא־יַעַבְדוּ־ב֥וֹ ע֖וֹד זָרִֽים׃
 
 
 For it shall come to pass on that day, says the Lord of hosts, that I will break his yoke from off thy neck, and will burst thy hands, and strangers shall no more enslave him:
@@ -8133,7 +8133,7 @@ For it shall come to pass on that day, says the Lord of hosts, that I will break
 [https://torahapp.org/share/book/Jeremiah/r/30:9](https://torahapp.org/share/book/Jeremiah/r/30:9)
 
 
-וְעָ֣בְד֔וּ אֵ֖ת יְהֹוָ֣ה אֱלֹֽהֵיהֶ֑ם וְאֵת֙ דָּוִ֣ד מַלְכָּ֔ם אֲשֶׁ֥ר אָקִ֖ים לָהֶֽם׃{ס}
+וְעָ֣בְד֔וּ אֵ֖ת יְהֹוָ֣ה אֱלֹֽהֵיהֶ֑ם וְאֵת֙ דָּוִ֣ד מַלְכָּ֔ם אֲשֶׁ֥ר אָקִ֖ים לָהֶֽם׃ {ס}
 
 
 but they shall serve the Lord their God, and David their king, whom I will raise up for them.
@@ -8155,7 +8155,7 @@ Therefore fear thou not, O my servant Ya῾aqov, says the Lord; neither be disma
 [https://torahapp.org/share/book/Jeremiah/r/30:11](https://torahapp.org/share/book/Jeremiah/r/30:11)
 
 
-כִּֽי־אִתְּךָ֥ אֲנִ֛י נְאֻם־יְהֹוָ֖ה לְהֽוֹשִׁיעֶ֑ךָ כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכׇֽל־הַגּוֹיִ֣ם**׀** אֲשֶׁ֧ר הֲפִצוֹתִ֣יךָ שָּׁ֗ם אַ֤ךְ אֹֽתְךָ֙ לֹֽא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃{ס}
+כִּֽי־אִתְּךָ֥ אֲנִ֛י נְאֻם־יְהֹוָ֖ה לְהֽוֹשִׁיעֶ֑ךָ כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכׇֽל־הַגּוֹיִ֣ם **׀** אֲשֶׁ֧ר הֲפִצוֹתִ֣יךָ שָּׁ֗ם אַ֤ךְ אֹֽתְךָ֙ לֹֽא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃ {ס}
 
 
 For I am with thee, says the Lord, to save thee: for I will make a full end of all the nations where I have scattered thee, yet will I not make a full end of thee: but I will correct thee in due measure, and will not leave thee altogether unpunished.
@@ -8199,7 +8199,7 @@ All thy lovers have forgotten thee; they seek thee not; for I have wounded thee 
 [https://torahapp.org/share/book/Jeremiah/r/30:15](https://torahapp.org/share/book/Jeremiah/r/30:15)
 
 
-מַה־תִּזְעַק֙ עַל־שִׁבְרֵ֔ךְ אָנ֖וּשׁ מַכְאֹבֵ֑ךְ עַ֣ל**׀** רֹ֣ב עֲוֺנֵ֗ךְ עָֽצְמוּ֙ חַטֹּאתַ֔יִךְ עָשִׂ֥יתִי אֵ֖לֶּה לָֽךְ׃
+מַה־תִּזְעַק֙ עַל־שִׁבְרֵ֔ךְ אָנ֖וּשׁ מַכְאֹבֵ֑ךְ עַ֣ל **׀** רֹ֣ב עֲוֺנֵ֗ךְ עָֽצְמוּ֙ חַטֹּאתַ֔יִךְ עָשִׂ֥יתִי אֵ֖לֶּה לָֽךְ׃
 
 
 Why criest thou for thy hurt, that thy sorrow is incurable? for the multitude of thy iniquity, because thy sins were increased, I have done these things to thee.
@@ -8221,7 +8221,7 @@ Therefore all they that devour thee shall be devoured; and all thy adversaries, 
 [https://torahapp.org/share/book/Jeremiah/r/30:17](https://torahapp.org/share/book/Jeremiah/r/30:17)
 
 
-כִּי֩ אַעֲלֶ֨ה אֲרֻכָ֥ה לָ֛ךְ וּמִמַּכּוֹתַ֥יִךְ אֶרְפָּאֵ֖ךְ נְאֻם־יְהֹוָ֑ה כִּ֤י נִדָּחָה֙ קָ֣רְאוּ לָ֔ךְ צִיּ֣וֹן הִ֔יא דֹּרֵ֖שׁ אֵ֥ין לָֽהּ׃{ס}
+כִּי֩ אַעֲלֶ֨ה אֲרֻכָ֥ה לָ֛ךְ וּמִמַּכּוֹתַ֥יִךְ אֶרְפָּאֵ֖ךְ נְאֻם־יְהֹוָ֑ה כִּ֤י נִדָּחָה֙ קָ֣רְאוּ לָ֔ךְ צִיּ֣וֹן הִ֔יא דֹּרֵ֖שׁ אֵ֥ין לָֽהּ׃ {ס}
 
 
 For I will restore health to thee, and I will heal thee of thy wounds, says the Lord; because they called thee an Outcast, saying, This is Żiyyon, for whom no one cares.
@@ -8232,7 +8232,7 @@ For I will restore health to thee, and I will heal thee of thy wounds, says the 
 [https://torahapp.org/share/book/Jeremiah/r/30:18](https://torahapp.org/share/book/Jeremiah/r/30:18)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִי־שָׁב֙ שְׁבוּת֙ אׇהֳלֵ֣י יַֽעֲק֔וֹב וּמִשְׁכְּנֹתָ֖יו אֲרַחֵ֑ם וְנִבְנְתָ֥ה עִיר֙ עַל־תִּלָּ֔הּ וְאַרְמ֖וֹן עַל־מִשְׁפָּט֥וֹ יֵשֵֽׁב׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִי־שָׁב֙ שְׁבוּת֙ אׇהֳלֵ֣י יַֽעֲק֔וֹב וּמִשְׁכְּנֹתָ֖יו אֲרַחֵ֑ם וְנִבְנְתָ֥ה עִיר֙ עַל־תִּלָּ֔הּ וְאַרְמ֖וֹן עַל־מִשְׁפָּט֥וֹ יֵשֵֽׁב׃
 
 
 Thus says the Lord; Behold, I will bring back the captivity of Ya῾aqov’s tents, and have mercy on his dwellingplaces; and the city shall be built upon her own tel, and the palace shall stand on its proper place.
@@ -8276,7 +8276,7 @@ And their prince shall be of themselves, and their governor shall proceed from t
 [https://torahapp.org/share/book/Jeremiah/r/30:22](https://torahapp.org/share/book/Jeremiah/r/30:22)
 
 
-וִהְיִ֥יתֶם לִ֖י לְעָ֑ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה לָכֶ֖ם לֵאלֹהִֽים׃{ס}
+וִהְיִ֥יתֶם לִ֖י לְעָ֑ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה לָכֶ֖ם לֵאלֹהִֽים׃ {ס}
 
 
 And you shall be my people, and I will be your God.
@@ -8287,7 +8287,7 @@ And you shall be my people, and I will be your God.
 [https://torahapp.org/share/book/Jeremiah/r/30:23](https://torahapp.org/share/book/Jeremiah/r/30:23)
 
 
-הִנֵּ֣ה**׀** סַעֲרַ֣ת יְהֹוָ֗ה חֵמָה֙ יָֽצְאָ֔ה סַ֖עַר מִתְגּוֹרֵ֑ר עַ֛ל רֹ֥אשׁ רְשָׁעִ֖ים יָחֽוּל׃
+הִנֵּ֣ה **׀** סַעֲרַ֣ת יְהֹוָ֗ה חֵמָה֙ יָֽצְאָ֔ה סַ֖עַר מִתְגּוֹרֵ֑ר עַ֛ל רֹ֥אשׁ רְשָׁעִ֖ים יָחֽוּל׃
 
 
 Behold, the storm wind of the Lord goes out with fury, a sweeping storm: it shall fall with pain upon the head of the wicked.
@@ -8312,7 +8312,7 @@ The fierce anger of the Lord shall not turn back, until he has done it, and unti
 [https://torahapp.org/share/book/Jeremiah/r/31:1](https://torahapp.org/share/book/Jeremiah/r/31:1)
 
 
-בָּעֵ֤ת הַהִיא֙ נְאֻם־יְהֹוָ֔ה אֶֽהְיֶה֙ לֵֽאלֹהִ֔ים לְכֹ֖ל מִשְׁפְּח֣וֹת יִשְׂרָאֵ֑ל וְהֵ֖מָּה יִֽהְיוּ־לִ֥י לְעָֽם׃{ס}
+בָּעֵ֤ת הַהִיא֙ נְאֻם־יְהֹוָ֔ה אֶֽהְיֶה֙ לֵֽאלֹהִ֔ים לְכֹ֖ל מִשְׁפְּח֣וֹת יִשְׂרָאֵ֑ל וְהֵ֖מָּה יִֽהְיוּ־לִ֥י לְעָֽם׃ {ס}
 
 
 At that time, says the Lord, will I be the God of all the families of Yisra᾽el, and they shall be my people.
@@ -8367,7 +8367,7 @@ Thou shalt yet plant vines upon the mountains of Shomron: the planters shall pla
 [https://torahapp.org/share/book/Jeremiah/r/31:6](https://torahapp.org/share/book/Jeremiah/r/31:6)
 
 
-כִּ֣י יֶשׁ־י֔וֹם קָרְא֥וּ נֹצְרִ֖ים בְּהַ֣ר אֶפְרָ֑יִם ק֚וּמוּ וְנַעֲלֶ֣ה צִיּ֔וֹן אֶל־יְהֹוָ֖ה אֱלֹהֵֽינוּ׃{פ}
+כִּ֣י יֶשׁ־י֔וֹם קָרְא֥וּ נֹצְרִ֖ים בְּהַ֣ר אֶפְרָ֑יִם ק֚וּמוּ וְנַעֲלֶ֣ה צִיּ֔וֹן אֶל־יְהֹוָ֖ה אֱלֹהֵֽינוּ׃ {פ}
 
 
 For there shall be a day, that the watchmen upon the mount Efrayim shall cry, Arise, and let us go up to Żiyyon to the Lord our God.
@@ -8378,7 +8378,7 @@ For there shall be a day, that the watchmen upon the mount Efrayim shall cry, Ar
 [https://torahapp.org/share/book/Jeremiah/r/31:7](https://torahapp.org/share/book/Jeremiah/r/31:7)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה רׇנּ֤וּ לְיַֽעֲקֹב֙ שִׂמְחָ֔ה וְצַהֲל֖וּ בְּרֹ֣אשׁ הַגּוֹיִ֑ם הַשְׁמִ֤יעוּ הַֽלְלוּ֙ וְאִמְר֔וּ הוֹשַׁ֤ע יְהֹוָה֙ אֶֽת־עַמְּךָ֔ אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה רׇנּ֤וּ לְיַֽעֲקֹב֙ שִׂמְחָ֔ה וְצַהֲל֖וּ בְּרֹ֣אשׁ הַגּוֹיִ֑ם הַשְׁמִ֤יעוּ הַֽלְלוּ֙ וְאִמְר֔וּ הוֹשַׁ֤ע יְהֹוָה֙ אֶֽת־עַמְּךָ֔ אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל׃
 
 
 For thus says the Lord; Sing with gladness for Ya῾aqov, and shout on the hilltops of the nations: announce, praise, and say, O Lord, save Thy people, the remnant of Yisra᾽el.
@@ -8400,7 +8400,7 @@ Behold, I will bring them from the north country, and gather them from the ends 
 [https://torahapp.org/share/book/Jeremiah/r/31:9](https://torahapp.org/share/book/Jeremiah/r/31:9)
 
 
-בִּבְכִ֣י יָבֹ֗אוּ וּֽבְתַחֲנוּנִים֮ אֽוֹבִילֵם֒ אֽוֹלִיכֵם֙ אֶל־נַ֣חֲלֵי מַ֔יִם בְּדֶ֣רֶךְ יָשָׁ֔ר לֹ֥א יִכָּשְׁל֖וּ בָּ֑הּ כִּֽי־הָיִ֤יתִי לְיִשְׂרָאֵל֙ לְאָ֔ב וְאֶפְרַ֖יִם בְּכֹ֥רִי הֽוּא׃{פ}
+בִּבְכִ֣י יָבֹ֗אוּ וּֽבְתַחֲנוּנִים֮ אֽוֹבִילֵם֒ אֽוֹלִיכֵם֙ אֶל־נַ֣חֲלֵי מַ֔יִם בְּדֶ֣רֶךְ יָשָׁ֔ר לֹ֥א יִכָּשְׁל֖וּ בָּ֑הּ כִּֽי־הָיִ֤יתִי לְיִשְׂרָאֵל֙ לְאָ֔ב וְאֶפְרַ֖יִם בְּכֹ֥רִי הֽוּא׃ {פ}
 
 
 They shall come with weeping, and with supplications will I lead them: I will cause them to walk by the rivers of waters in a straight way, in which they shall not stumble: for I am a father to Yisra᾽el, and Efrayim is my firstborn.
@@ -8455,7 +8455,7 @@ Then shall the virgin rejoice in the dance, both young men and old together: for
 [https://torahapp.org/share/book/Jeremiah/r/31:14](https://torahapp.org/share/book/Jeremiah/r/31:14)
 
 
-וְרִוֵּיתִ֛י נֶ֥פֶשׁ הַכֹּהֲנִ֖ים דָּ֑שֶׁן וְעַמִּ֛י אֶת־טוּבִ֥י יִשְׂבָּ֖עוּ נְאֻם־יְהֹוָֽה׃{פ}
+וְרִוֵּיתִ֛י נֶ֥פֶשׁ הַכֹּהֲנִ֖ים דָּ֑שֶׁן וְעַמִּ֛י אֶת־טוּבִ֥י יִשְׂבָּ֖עוּ נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 And I will satiate the soul of the priests with fatness, and my people shall be satisfied with my goodness, says the Lord.
@@ -8466,7 +8466,7 @@ And I will satiate the soul of the priests with fatness, and my people shall be 
 [https://torahapp.org/share/book/Jeremiah/r/31:15](https://torahapp.org/share/book/Jeremiah/r/31:15)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה ק֣וֹל בְּרָמָ֤ה נִשְׁמָע֙ נְהִי֙ בְּכִ֣י תַמְרוּרִ֔ים רָחֵ֖ל מְבַכָּ֣ה עַל־בָּנֶ֑יהָ מֵאֲנָ֛ה לְהִנָּחֵ֥ם עַל־בָּנֶ֖יהָ כִּ֥י אֵינֶֽנּוּ׃{ס}
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה ק֣וֹל בְּרָמָ֤ה נִשְׁמָע֙ נְהִי֙ בְּכִ֣י תַמְרוּרִ֔ים רָחֵ֖ל מְבַכָּ֣ה עַל־בָּנֶ֑יהָ מֵאֲנָ֛ה לְהִנָּחֵ֥ם עַל־בָּנֶ֖יהָ כִּ֥י אֵינֶֽנּוּ׃ {ס}
 
 
 Thus says the Lord; A voice was heard in Rama, lamentation, and bitter weeping; Raĥel weeping for her children; she refused to be comforted for her children, because they are not.
@@ -8477,7 +8477,7 @@ Thus says the Lord; A voice was heard in Rama, lamentation, and bitter weeping; 
 [https://torahapp.org/share/book/Jeremiah/r/31:16](https://torahapp.org/share/book/Jeremiah/r/31:16)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה מִנְעִ֤י קוֹלֵךְ֙ מִבֶּ֔כִי וְעֵינַ֖יִךְ מִדִּמְעָ֑ה כִּי֩ יֵ֨שׁ שָׂכָ֤ר לִפְעֻלָּתֵךְ֙ נְאֻם־יְהֹוָ֔ה וְשָׁ֖בוּ מֵאֶ֥רֶץ אוֹיֵֽב׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה מִנְעִ֤י קוֹלֵךְ֙ מִבֶּ֔כִי וְעֵינַ֖יִךְ מִדִּמְעָ֑ה כִּי֩ יֵ֨שׁ שָׂכָ֤ר לִפְעֻלָּתֵךְ֙ נְאֻם־יְהֹוָ֔ה וְשָׁ֖בוּ מֵאֶ֥רֶץ אוֹיֵֽב׃
 
 
 Thus says the Lord; Keep thy voice from weeping, and thy eyes from tears: for thy work shall be rewarded, says the Lord; and they shall come back again from the land of the enemy.
@@ -8521,7 +8521,7 @@ For after I had returned away, I repented; and after I was instructed, I smote u
 [https://torahapp.org/share/book/Jeremiah/r/31:20](https://torahapp.org/share/book/Jeremiah/r/31:20)
 
 
-הֲבֵן֩ יַקִּ֨יר לִ֜י אֶפְרַ֗יִם אִ֚ם יֶ֣לֶד שַׁעֲשֻׁעִ֔ים כִּֽי־מִדֵּ֤י דַבְּרִי֙ בּ֔וֹ זָכֹ֥ר אֶזְכְּרֶ֖נּוּ ע֑וֹד עַל־כֵּ֗ן הָמ֤וּ מֵעַי֙ ל֔וֹ רַחֵ֥ם אֲֽרַחֲמֶ֖נּוּ נְאֻם־יְהֹוָֽה׃{ס}
+הֲבֵן֩ יַקִּ֨יר לִ֜י אֶפְרַ֗יִם אִ֚ם יֶ֣לֶד שַׁעֲשֻׁעִ֔ים כִּֽי־מִדֵּ֤י דַבְּרִי֙ בּ֔וֹ זָכֹ֥ר אֶזְכְּרֶ֖נּוּ ע֑וֹד עַל־כֵּ֗ן הָמ֤וּ מֵעַי֙ ל֔וֹ רַחֵ֥ם אֲֽרַחֲמֶ֖נּוּ נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 Is Efrayim my dear son? is he a darling child? for whenever I speak of him, I earnestly remember him still: therefore my inward parts are moved for him; I will surely have mercy on him, says the Lord.
@@ -8543,7 +8543,7 @@ Set up waymarks for thyself, make thee signposts: set thy heart towards the high
 [https://torahapp.org/share/book/Jeremiah/r/31:22](https://torahapp.org/share/book/Jeremiah/r/31:22)
 
 
-עַד־מָתַי֙ תִּתְחַמָּקִ֔ין הַבַּ֖ת הַשּֽׁוֹבֵבָ֑ה כִּֽי־בָרָ֨א יְהֹוָ֤ה חֲדָשָׁה֙ בָּאָ֔רֶץ נְקֵבָ֖ה תְּס֥וֹבֵֽב גָּֽבֶר׃{פ}
+עַד־מָתַי֙ תִּתְחַמָּקִ֔ין הַבַּ֖ת הַשּֽׁוֹבֵבָ֑ה כִּֽי־בָרָ֨א יְהֹוָ֤ה חֲדָשָׁה֙ בָּאָ֔רֶץ נְקֵבָ֖ה תְּס֥וֹבֵֽב גָּֽבֶר׃ {פ}
 
 
 How long wilt thou turn about, O thou faithless daughter? for the Lord has created a new thing in the earth, a woman shall court a man.
@@ -8587,7 +8587,7 @@ For I will satisfy the weary soul, and I replenish every languishing soul.
 [https://torahapp.org/share/book/Jeremiah/r/31:26](https://torahapp.org/share/book/Jeremiah/r/31:26)
 
 
-עַל־זֹ֖את הֱקִיצֹ֣תִי וָאֶרְאֶ֑ה וּשְׁנָתִ֖י עָ֥רְבָה לִּֽי׃{ס}
+עַל־זֹ֖את הֱקִיצֹ֣תִי וָאֶרְאֶ֑ה וּשְׁנָתִ֖י עָ֥רְבָה לִּֽי׃ {ס}
 
 
 Upon this I awoke, and beheld; and my sleep was sweet to me.
@@ -8631,7 +8631,7 @@ In those days they shall say no more, The fathers have eaten sour grapes, and th
 [https://torahapp.org/share/book/Jeremiah/r/31:30](https://torahapp.org/share/book/Jeremiah/r/31:30)
 
 
-כִּ֛י אִם־אִ֥ישׁ בַּעֲוֺנ֖וֹ יָמ֑וּת כׇּל־הָֽאָדָ֛ם הָאֹכֵ֥ל הַבֹּ֖סֶר תִּקְהֶ֥ינָה שִׁנָּֽיו׃{ס}
+כִּ֛י אִם־אִ֥ישׁ בַּעֲוֺנ֖וֹ יָמ֑וּת כׇּל־הָֽאָדָ֛ם הָאֹכֵ֥ל הַבֹּ֖סֶר תִּקְהֶ֥ינָה שִׁנָּֽיו׃ {ס}
 
 
 But every one shall die for his own iniquity: every man that eats sour grapes, his teeth shall be set on edge.
@@ -8675,7 +8675,7 @@ but this shall be the covenant that I will make with the house of Yisra᾽el aft
 [https://torahapp.org/share/book/Jeremiah/r/31:34](https://torahapp.org/share/book/Jeremiah/r/31:34)
 
 
-וְלֹ֧א יְלַמְּד֣וּ ע֗וֹד אִ֣ישׁ אֶת־רֵעֵ֜הוּ וְאִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר דְּע֖וּ אֶת־יְהֹוָ֑ה כִּֽי־כוּלָּם֩ יֵדְע֨וּ אוֹתִ֜י לְמִקְּטַנָּ֤ם וְעַד־גְּדוֹלָם֙ נְאֻם־יְהֹוָ֔ה כִּ֤י אֶסְלַח֙ לַֽעֲוֺנָ֔ם וּלְחַטָּאתָ֖ם לֹ֥א אֶזְכָּר־עֽוֹד׃{ס}
+וְלֹ֧א יְלַמְּד֣וּ ע֗וֹד אִ֣ישׁ אֶת־רֵעֵ֜הוּ וְאִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר דְּע֖וּ אֶת־יְהֹוָ֑ה כִּֽי־כוּלָּם֩ יֵדְע֨וּ אוֹתִ֜י לְמִקְּטַנָּ֤ם וְעַד־גְּדוֹלָם֙ נְאֻם־יְהֹוָ֔ה כִּ֤י אֶסְלַח֙ לַֽעֲוֺנָ֔ם וּלְחַטָּאתָ֖ם לֹ֥א אֶזְכָּר־עֽוֹד׃ {ס}
 
 
 and they shall teach no more every man his neighbour, and every man his brother, saying, Know the Lord: for they shall all know me, from the least of them to the greatest of them, says the Lord: for I will forgive their iniquity, and I will remember their sin no more.
@@ -8686,7 +8686,7 @@ and they shall teach no more every man his neighbour, and every man his brother,
 [https://torahapp.org/share/book/Jeremiah/r/31:35](https://torahapp.org/share/book/Jeremiah/r/31:35)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה נֹתֵ֥ן שֶׁ֙מֶשׁ֙ לְא֣וֹר יוֹמָ֔ם חֻקֹּ֛ת יָרֵ֥חַ וְכוֹכָבִ֖ים לְא֣וֹר לָ֑יְלָה רֹגַ֤ע הַיָּם֙ וַיֶּהֱמ֣וּ גַלָּ֔יו יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה נֹתֵ֥ן שֶׁ֙מֶשׁ֙ לְא֣וֹר יוֹמָ֔ם חֻקֹּ֛ת יָרֵ֥חַ וְכוֹכָבִ֖ים לְא֣וֹר לָ֑יְלָה רֹגַ֤ע הַיָּם֙ וַיֶּהֱמ֣וּ גַלָּ֔יו יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃
 
 
 Thus says the Lord, who gives the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, who stirs up the sea that its waves roar; the Lord of hosts is his name:
@@ -8697,7 +8697,7 @@ Thus says the Lord, who gives the sun for a light by day, and the ordinances of 
 [https://torahapp.org/share/book/Jeremiah/r/31:36](https://torahapp.org/share/book/Jeremiah/r/31:36)
 
 
-אִם־יָמֻ֜שׁוּ הַחֻקִּ֥ים הָאֵ֛לֶּה מִלְּפָנַ֖י נְאֻם־יְהֹוָ֑ה גַּם֩ זֶ֨רַע יִשְׂרָאֵ֜ל יִשְׁבְּת֗וּ מִהְי֥וֹת גּ֛וֹי לְפָנַ֖י כׇּל־הַיָּמִֽים׃{ס}
+אִם־יָמֻ֜שׁוּ הַחֻקִּ֥ים הָאֵ֛לֶּה מִלְּפָנַ֖י נְאֻם־יְהֹוָ֑ה גַּם֩ זֶ֨רַע יִשְׂרָאֵ֜ל יִשְׁבְּת֗וּ מִהְי֥וֹת גּ֛וֹי לְפָנַ֖י כׇּל־הַיָּמִֽים׃ {ס}
 
 
 If those ordinances depart from before me, says the Lord, then the seed of Yisra᾽el also shall cease from being a nation before me for ever.
@@ -8708,7 +8708,7 @@ If those ordinances depart from before me, says the Lord, then the seed of Yisra
 [https://torahapp.org/share/book/Jeremiah/r/31:37](https://torahapp.org/share/book/Jeremiah/r/31:37)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אִם־יִמַּ֤דּוּ שָׁמַ֙יִם֙ מִלְמַ֔עְלָה וְיֵחָקְר֥וּ מוֹסְדֵי־אֶ֖רֶץ לְמָ֑טָּה גַּם־אֲנִ֞י אֶמְאַ֨ס בְּכׇל־זֶ֧רַע יִשְׂרָאֵ֛ל עַֽל־כׇּל־אֲשֶׁ֥ר עָשׂ֖וּ נְאֻם־יְהֹוָֽה׃{ס}
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אִם־יִמַּ֤דּוּ שָׁמַ֙יִם֙ מִלְמַ֔עְלָה וְיֵחָקְר֥וּ מוֹסְדֵי־אֶ֖רֶץ לְמָ֑טָּה גַּם־אֲנִ֞י אֶמְאַ֨ס בְּכׇל־זֶ֧רַע יִשְׂרָאֵ֛ל עַֽל־כׇּל־אֲשֶׁ֥ר עָשׂ֖וּ נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 Thus says the Lord; If heaven above can be measured, and the foundations of the earth searched out beneath, then I will also cast off all the seed of Yisra᾽el for all that they have done, says the Lord God.
@@ -8741,7 +8741,7 @@ And the measuring line shall go out further straight to the hill Garev, and shal
 [https://torahapp.org/share/book/Jeremiah/r/31:40](https://torahapp.org/share/book/Jeremiah/r/31:40)
 
 
-וְכׇל־הָעֵ֣מֶק הַפְּגָרִ֣ים׀וְהַדֶּ֡שֶׁן וְכׇֽל־[הַשְּׁדֵמוֹת֩] (השרמות) עַד־נַ֨חַל קִדְר֜וֹן עַד־פִּנַּ֨ת שַׁ֤עַר הַסּוּסִים֙ מִזְרָ֔חָה קֹ֖דֶשׁ לַיהֹוָ֑ה לֹא־יִנָּתֵ֧שׁ וְֽלֹא־יֵהָרֵ֛ס ע֖וֹד לְעוֹלָֽם׃{פ}
+וְכׇל־הָעֵ֣מֶק הַפְּגָרִ֣ים ׀ וְהַדֶּ֡שֶׁן וְכׇֽל־[הַשְּׁדֵמוֹת֩] (השרמות) עַד־נַ֨חַל קִדְר֜וֹן עַד־פִּנַּ֨ת שַׁ֤עַר הַסּוּסִים֙ מִזְרָ֔חָה קֹ֖דֶשׁ לַיהֹוָ֑ה לֹא־יִנָּתֵ֧שׁ וְֽלֹא־יֵהָרֵ֛ס ע֖וֹד לְעוֹלָֽם׃ {פ}
 
 
 And the whole valley of the dead bodies, and of the ashes, and all the fields as far as the wadi of Qidron, to the corner of the horse gate towards the east, shall be holy to the Lord; it shall not be plucked up, nor thrown down any more for ever.
@@ -8799,7 +8799,7 @@ and Żidqiyyahu king of Yehuda shall not escape out of the hand of the Kasdim, b
 [https://torahapp.org/share/book/Jeremiah/r/32:5](https://torahapp.org/share/book/Jeremiah/r/32:5)
 
 
-וּבָבֶ֞ל יוֹלִ֤ךְ אֶת־צִדְקִיָּ֙הוּ֙ וְשָׁ֣ם יִֽהְיֶ֔ה עַד־פׇּקְדִ֥י אֹת֖וֹ נְאֻם־יְהֹוָ֑ה כִּ֧י תִֽלָּחֲמ֛וּ אֶת־הַכַּשְׂדִּ֖ים לֹ֥א תַצְלִֽיחוּ׃{פ}
+וּבָבֶ֞ל יוֹלִ֤ךְ אֶת־צִדְקִיָּ֙הוּ֙ וְשָׁ֣ם יִֽהְיֶ֔ה עַד־פׇּקְדִ֥י אֹת֖וֹ נְאֻם־יְהֹוָ֑ה כִּ֧י תִֽלָּחֲמ֛וּ אֶת־הַכַּשְׂדִּ֖ים לֹ֥א תַצְלִֽיחוּ׃ {פ}
 
 
 and he shall lead Żidqiyyahu to Bavel, and there shall he be until I visit him, says the Lord: though you fight with the Kasdim, you shall not prosper?
@@ -8832,7 +8832,7 @@ Behold, Ḥanam᾽el the son of Shallum thy uncle shall come to thee, saying, Bu
 [https://torahapp.org/share/book/Jeremiah/r/32:8](https://torahapp.org/share/book/Jeremiah/r/32:8)
 
 
-וַיָּבֹ֣א אֵ֠לַ֠י חֲנַמְאֵ֨ל בֶּן־דֹּדִ֜י כִּדְבַ֣ר יְהֹוָה֮ אֶל־חֲצַ֣ר הַמַּטָּרָה֒ וַיֹּ֣אמֶר אֵלַ֡י קְנֵ֣ה נָ֠א אֶת־שָׂדִ֨י אֲשֶׁר־בַּעֲנָת֜וֹת אֲשֶׁ֣ר**׀** בְּאֶ֣רֶץ בִּנְיָמִ֗ין כִּֽי־לְךָ֞ מִשְׁפַּ֧ט הַיְרֻשָּׁ֛ה וּלְךָ֥ הַגְּאֻלָּ֖ה קְנֵה־לָ֑ךְ וָאֵדַ֕ע כִּ֥י דְבַר־יְהֹוָ֖ה הֽוּא׃
+וַיָּבֹ֣א אֵ֠לַ֠י חֲנַמְאֵ֨ל בֶּן־דֹּדִ֜י כִּדְבַ֣ר יְהֹוָה֮ אֶל־חֲצַ֣ר הַמַּטָּרָה֒ וַיֹּ֣אמֶר אֵלַ֡י קְנֵ֣ה נָ֠א אֶת־שָׂדִ֨י אֲשֶׁר־בַּעֲנָת֜וֹת אֲשֶׁ֣ר **׀** בְּאֶ֣רֶץ בִּנְיָמִ֗ין כִּֽי־לְךָ֞ מִשְׁפַּ֧ט הַיְרֻשָּׁ֛ה וּלְךָ֥ הַגְּאֻלָּ֖ה קְנֵה־לָ֑ךְ וָאֵדַ֕ע כִּ֥י דְבַר־יְהֹוָ֖ה הֽוּא׃
 
 
 So Ḥanam᾽el my uncle’s son came to me in the court of the guard according to the word of the Lord, and said to me, Buy my field, I pray thee, that is in ῾Anatot, which is in the country of Binyamin: for the right of inheritance is thine, and the redemption is thine; buy it for thyself. Then I knew that this was the word of the Lord.
@@ -8898,7 +8898,7 @@ And I charged Barukh before them, saying,
 [https://torahapp.org/share/book/Jeremiah/r/32:14](https://torahapp.org/share/book/Jeremiah/r/32:14)
 
 
-כֹּה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל לָק֣וֹחַ אֶת־הַסְּפָרִ֣ים הָאֵ֡לֶּה אֵ֣ת סֵ֩פֶר֩ הַמִּקְנָ֨ה הַזֶּ֜ה וְאֵ֣ת הֶחָת֗וּם וְאֵ֨ת סֵ֤פֶר הַגָּלוּי֙ הַזֶּ֔ה וּנְתַתָּ֖ם בִּכְלִי־חָ֑רֶשׂ לְמַ֥עַן יַעַמְד֖וּ יָמִ֥ים רַבִּֽים׃{ס}
+כֹּה־אָמַר֩ יְהֹוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל לָק֣וֹחַ אֶת־הַסְּפָרִ֣ים הָאֵ֡לֶּה אֵ֣ת סֵ֩פֶר֩ הַמִּקְנָ֨ה הַזֶּ֜ה וְאֵ֣ת הֶחָת֗וּם וְאֵ֨ת סֵ֤פֶר הַגָּלוּי֙ הַזֶּ֔ה וּנְתַתָּ֖ם בִּכְלִי־חָ֑רֶשׂ לְמַ֥עַן יַעַמְד֖וּ יָמִ֥ים רַבִּֽים׃ {ס}
 
 
 Thus says the Lord of hosts, the God of Yisra᾽el; Take these documents, this deed of the purchase, both that which is sealed, and this open deed; and put them in an earthen vessel, that they may last for many days.
@@ -8909,7 +8909,7 @@ Thus says the Lord of hosts, the God of Yisra᾽el; Take these documents, this d
 [https://torahapp.org/share/book/Jeremiah/r/32:15](https://torahapp.org/share/book/Jeremiah/r/32:15)
 
 
-כִּ֣י כֹ֥ה אָמַ֛ר יְהֹוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל ע֣וֹד יִקָּנ֥וּ בָתִּ֛ים וְשָׂד֥וֹת וּכְרָמִ֖ים בָּאָ֥רֶץ הַזֹּֽאת׃{פ}
+כִּ֣י כֹ֥ה אָמַ֛ר יְהֹוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל ע֣וֹד יִקָּנ֥וּ בָתִּ֛ים וְשָׂד֥וֹת וּכְרָמִ֖ים בָּאָ֥רֶץ הַזֹּֽאת׃ {פ}
 
 
 For thus says the Lord of hosts, the God of Yisra᾽el; Houses and fields and vineyards shall be bought again in this land.
@@ -8931,7 +8931,7 @@ Now when I had delivered the deed of the purchase to Barukh the son of Neriyya, 
 [https://torahapp.org/share/book/Jeremiah/r/32:17](https://torahapp.org/share/book/Jeremiah/r/32:17)
 
 
-אֲהָהּ֮ אֲדֹנָ֣י יֱהֹוִה֒ הִנֵּ֣ה**׀** אַתָּ֣ה עָשִׂ֗יתָ אֶת־הַשָּׁמַ֙יִם֙ וְאֶת־הָאָ֔רֶץ בְּכֹֽחֲךָ֙ הַגָּד֔וֹל וּבִֽזְרֹעֲךָ֖ הַנְּטוּיָ֑ה לֹֽא־יִפָּלֵ֥א מִמְּךָ֖ כׇּל־דָּבָֽר׃
+אֲהָהּ֮ אֲדֹנָ֣י יֱהֹוִה֒ הִנֵּ֣ה **׀** אַתָּ֣ה עָשִׂ֗יתָ אֶת־הַשָּׁמַ֙יִם֙ וְאֶת־הָאָ֔רֶץ בְּכֹֽחֲךָ֙ הַגָּד֔וֹל וּבִֽזְרֹעֲךָ֖ הַנְּטוּיָ֑ה לֹֽא־יִפָּלֵ֥א מִמְּךָ֖ כׇּל־דָּבָֽר׃
 
 
 Ah Lord God! behold, Thou hast made the heaven and the earth by Thy great power and stretched out arm, and there is nothing too hard for Thee:
@@ -9019,7 +9019,7 @@ behold the siege works are come to the city to take it; and the city is given in
 [https://torahapp.org/share/book/Jeremiah/r/32:25](https://torahapp.org/share/book/Jeremiah/r/32:25)
 
 
-וְאַתָּ֞ה אָמַ֤רְתָּ אֵלַי֙ אֲדֹנָ֣י יֱהֹוִ֔ה קְנֵֽה־לְךָ֧ הַשָּׂדֶ֛ה בַּכֶּ֖סֶף וְהָעֵ֣ד עֵדִ֑ים וְהָעִ֥יר נִתְּנָ֖ה בְּיַ֥ד הַכַּשְׂדִּֽים׃{ס}
+וְאַתָּ֞ה אָמַ֤רְתָּ אֵלַי֙ אֲדֹנָ֣י יֱהֹוִ֔ה קְנֵֽה־לְךָ֧ הַשָּׂדֶ֛ה בַּכֶּ֖סֶף וְהָעֵ֣ד עֵדִ֑ים וְהָעִ֥יר נִתְּנָ֖ה בְּיַ֥ד הַכַּשְׂדִּֽים׃ {ס}
 
 
 And Thou hast said to me, O Lord God, Buy the field for money and take witnesses; though the city is given into the hand of the Kasdim.
@@ -9129,7 +9129,7 @@ But they set their abominations in the house, which is called by my name, to def
 [https://torahapp.org/share/book/Jeremiah/r/32:35](https://torahapp.org/share/book/Jeremiah/r/32:35)
 
 
-וַיִּבְנוּ֩ אֶת־בָּמ֨וֹת הַבַּ֜עַל אֲשֶׁ֣ר**׀** בְּגֵ֣יא בֶן־הִנֹּ֗ם לְ֠הַעֲבִ֠יר אֶת־בְּנֵיהֶ֣ם וְאֶת־בְּנוֹתֵיהֶם֮ לַמֹּ֒לֶךְ֒ אֲשֶׁ֣ר לֹֽא־צִוִּיתִ֗ים וְלֹ֤א עָֽלְתָה֙ עַל־לִבִּ֔י לַעֲשׂ֖וֹת הַתּוֹעֵבָ֣ה הַזֹּ֑את לְמַ֖עַן הַחֲטִ֥י אֶת־יְהוּדָֽה׃{ס}
+וַיִּבְנוּ֩ אֶת־בָּמ֨וֹת הַבַּ֜עַל אֲשֶׁ֣ר **׀** בְּגֵ֣יא בֶן־הִנֹּ֗ם לְ֠הַעֲבִ֠יר אֶת־בְּנֵיהֶ֣ם וְאֶת־בְּנוֹתֵיהֶם֮ לַמֹּ֒לֶךְ֒ אֲשֶׁ֣ר לֹֽא־צִוִּיתִ֗ים וְלֹ֤א עָֽלְתָה֙ עַל־לִבִּ֔י לַעֲשׂ֖וֹת הַתּוֹעֵבָ֣ה הַזֹּ֑את לְמַ֖עַן הַחֲטִ֥י אֶת־יְהוּדָֽה׃ {ס}
 
 
 And they built the high places of the Ba῾al, which are in the valley of Ben-hinnom, to cause their sons and their daughters to pass through the fire to Molekh; which I did not command them, nor did it come into my mind that they should do this abomination, to cause Yehuda to sin.
@@ -9140,7 +9140,7 @@ And they built the high places of the Ba῾al, which are in the valley of Ben-hi
 [https://torahapp.org/share/book/Jeremiah/r/32:36](https://torahapp.org/share/book/Jeremiah/r/32:36)
 
 
-וְעַתָּ֕ה לָכֵ֛ן כֹּה־אָמַ֥ר יְהֹוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל אֶל־הָעִ֣יר הַזֹּ֔את אֲשֶׁ֣ר**׀** אַתֶּ֣ם אֹמְרִ֗ים נִתְּנָה֙ בְּיַ֣ד מֶֽלֶךְ־בָּבֶ֔ל בַּחֶ֖רֶב וּבָרָעָ֥ב וּבַדָּֽבֶר׃
+וְעַתָּ֕ה לָכֵ֛ן כֹּה־אָמַ֥ר יְהֹוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל אֶל־הָעִ֣יר הַזֹּ֔את אֲשֶׁ֣ר **׀** אַתֶּ֣ם אֹמְרִ֗ים נִתְּנָה֙ בְּיַ֣ד מֶֽלֶךְ־בָּבֶ֔ל בַּחֶ֖רֶב וּבָרָעָ֥ב וּבַדָּֽבֶר׃
 
 
 And now therefore thus says the Lord, the God of Yisra᾽el, concerning this city, of which you say, It shall be delivered into the hand of the king of Bavel by the sword, and by the famine, and by the pestilence;
@@ -9195,7 +9195,7 @@ and I will make an everlasting covenant with them, that I will not turn away fro
 [https://torahapp.org/share/book/Jeremiah/r/32:41](https://torahapp.org/share/book/Jeremiah/r/32:41)
 
 
-וְשַׂשְׂתִּ֥י עֲלֵיהֶ֖ם לְהֵטִ֣יב אוֹתָ֑ם וּנְטַעְתִּ֞ים בָּאָ֤רֶץ הַזֹּאת֙ בֶּאֱמֶ֔ת בְּכׇל־לִבִּ֖י וּבְכׇל־נַפְשִֽׁי׃{ס}
+וְשַׂשְׂתִּ֥י עֲלֵיהֶ֖ם לְהֵטִ֣יב אוֹתָ֑ם וּנְטַעְתִּ֞ים בָּאָ֤רֶץ הַזֹּאת֙ בֶּאֱמֶ֔ת בְּכׇל־לִבִּ֖י וּבְכׇל־נַפְשִֽׁי׃ {ס}
 
 
 And I will rejoice over them to do them good, and I will truly plant them in this land, with My whole heart and with My whole soul.
@@ -9217,7 +9217,7 @@ For thus says the Lord; Just as I have brought all this great evil upon this peo
 [https://torahapp.org/share/book/Jeremiah/r/32:43](https://torahapp.org/share/book/Jeremiah/r/32:43)
 
 
-וְנִקְנָ֥ה הַשָּׂדֶ֖ה בָּאָ֣רֶץ הַזֹּ֑את אֲשֶׁ֣ר**׀** אַתֶּ֣ם אֹמְרִ֗ים שְׁמָמָ֥ה הִיא֙ מֵאֵ֤ין אָדָם֙ וּבְהֵמָ֔ה נִתְּנָ֖ה בְּיַ֥ד הַכַּשְׂדִּֽים׃
+וְנִקְנָ֥ה הַשָּׂדֶ֖ה בָּאָ֣רֶץ הַזֹּ֑את אֲשֶׁ֣ר **׀** אַתֶּ֣ם אֹמְרִ֗ים שְׁמָמָ֥ה הִיא֙ מֵאֵ֤ין אָדָם֙ וּבְהֵמָ֔ה נִתְּנָ֖ה בְּיַ֥ד הַכַּשְׂדִּֽים׃
 
 
 And fields shall be brought in this land of which you say, It is desolate without man or beast; it is given into the hand of the Kasdim.
@@ -9228,7 +9228,7 @@ And fields shall be brought in this land of which you say, It is desolate withou
 [https://torahapp.org/share/book/Jeremiah/r/32:44](https://torahapp.org/share/book/Jeremiah/r/32:44)
 
 
-שָׂד֞וֹת בַּכֶּ֣סֶף יִקְנ֗וּ וְכָת֨וֹב בַּסֵּ֥פֶר׀וְחָתוֹם֮ וְהָעֵ֣ד עֵדִים֒ בְּאֶ֨רֶץ בִּנְיָמִ֜ן וּבִסְבִיבֵ֣י יְרוּשָׁלַ֗͏ִם וּבְעָרֵ֤י יְהוּדָה֙ וּבְעָרֵ֣י הָהָ֔ר וּבְעָרֵ֥י הַשְּׁפֵלָ֖ה וּבְעָרֵ֣י הַנֶּ֑גֶב כִּֽי־אָשִׁ֥יב אֶת־שְׁבוּתָ֖ם נְאֻם־יְהֹוָֽה׃{פ}
+שָׂד֞וֹת בַּכֶּ֣סֶף יִקְנ֗וּ וְכָת֨וֹב בַּסֵּ֥פֶר ׀ וְחָתוֹם֮ וְהָעֵ֣ד עֵדִים֒ בְּאֶ֨רֶץ בִּנְיָמִ֜ן וּבִסְבִיבֵ֣י יְרוּשָׁלַ֗͏ִם וּבְעָרֵ֤י יְהוּדָה֙ וּבְעָרֵ֣י הָהָ֔ר וּבְעָרֵ֥י הַשְּׁפֵלָ֖ה וּבְעָרֵ֣י הַנֶּ֑גֶב כִּֽי־אָשִׁ֥יב אֶת־שְׁבוּתָ֖ם נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 Men shall buy fields for money, and subscribe deeds, and seal them, and take witnesses, in the land of Binyamin, and in the places about Yerushalayim, and in the cities of Yehuda, and in the cities of the mountains, and in the cities of the coastal plain, and in the cities of the Negev: for I will cause their captivity to return, says the Lord.
@@ -9264,7 +9264,7 @@ Thus says the Lord the maker of it, the Lord that formed it, to establish it; th
 [https://torahapp.org/share/book/Jeremiah/r/33:3](https://torahapp.org/share/book/Jeremiah/r/33:3)
 
 
-קְרָ֥א אֵלַ֖י וְאֶעֱנֶ֑ךָּ וְאַגִּ֧ידָה לְּךָ֛ גְּדֹל֥וֹת וּבְצֻר֖וֹת לֹ֥א יְדַעְתָּֽם׃{פ}
+קְרָ֥א אֵלַ֖י וְאֶעֱנֶ֑ךָּ וְאַגִּ֧ידָה לְּךָ֛ גְּדֹל֥וֹת וּבְצֻר֖וֹת לֹ֥א יְדַעְתָּֽם׃ {פ}
 
 
 Call to me, and I will answer thee, and show thee great and mighty things, which thou knowst not.
@@ -9330,7 +9330,7 @@ And I will cleanse them from all their iniquity, in which they have sinned again
 [https://torahapp.org/share/book/Jeremiah/r/33:9](https://torahapp.org/share/book/Jeremiah/r/33:9)
 
 
-וְהָ֣יְתָה לִּ֗י לְשֵׁ֤ם שָׂשׂוֹן֙ לִתְהִלָּ֣ה וּלְתִפְאֶ֔רֶת לְכֹ֖ל גּוֹיֵ֣י הָאָ֑רֶץ אֲשֶׁ֨ר יִשְׁמְע֜וּ אֶת־כׇּל־הַטּוֹבָ֗ה אֲשֶׁ֤ר אָנֹכִי֙ עֹשֶׂ֣ה אוֹתָ֔ם וּפָחֲד֣וּ וְרָגְז֗וּ עַ֤ל כׇּל־הַטּוֹבָה֙ וְעַ֣ל כׇּל־הַשָּׁל֔וֹם אֲשֶׁ֥ר אָנֹכִ֖י עֹ֥שֶׂה לָּֽהּ׃{ס}
+וְהָ֣יְתָה לִּ֗י לְשֵׁ֤ם שָׂשׂוֹן֙ לִתְהִלָּ֣ה וּלְתִפְאֶ֔רֶת לְכֹ֖ל גּוֹיֵ֣י הָאָ֑רֶץ אֲשֶׁ֨ר יִשְׁמְע֜וּ אֶת־כׇּל־הַטּוֹבָ֗ה אֲשֶׁ֤ר אָנֹכִי֙ עֹשֶׂ֣ה אוֹתָ֔ם וּפָחֲד֣וּ וְרָגְז֗וּ עַ֤ל כׇּל־הַטּוֹבָה֙ וְעַ֣ל כׇּל־הַשָּׁל֔וֹם אֲשֶׁ֥ר אָנֹכִ֖י עֹ֥שֶׂה לָּֽהּ׃ {ס}
 
 
 And it shall be to me a name of joy, a praise and an honour before all the nations of the earth, who shall hear all the good that I do to them: and they shall fear and tremble for all the goodness and for all the prosperity that I procure to it:
@@ -9341,7 +9341,7 @@ And it shall be to me a name of joy, a praise and an honour before all the natio
 [https://torahapp.org/share/book/Jeremiah/r/33:10](https://torahapp.org/share/book/Jeremiah/r/33:10)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה עוֹד֮ יִשָּׁמַ֣ע בַּמָּקוֹם־הַזֶּה֒ אֲשֶׁר֙ אַתֶּ֣ם אֹֽמְרִ֔ים חָרֵ֣ב ה֔וּא מֵאֵ֥ין אָדָ֖ם וּמֵאֵ֣ין בְּהֵמָ֑ה בְּעָרֵ֤י יְהוּדָה֙ וּבְחֻצ֣וֹת יְרוּשָׁלַ֔͏ִם הַֽנְשַׁמּ֗וֹת מֵאֵ֥ין אָדָ֛ם וּמֵאֵ֥ין יוֹשֵׁ֖ב וּמֵאֵ֥ין בְּהֵמָֽה׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה עוֹד֮ יִשָּׁמַ֣ע בַּמָּקוֹם־הַזֶּה֒ אֲשֶׁר֙ אַתֶּ֣ם אֹֽמְרִ֔ים חָרֵ֣ב ה֔וּא מֵאֵ֥ין אָדָ֖ם וּמֵאֵ֣ין בְּהֵמָ֑ה בְּעָרֵ֤י יְהוּדָה֙ וּבְחֻצ֣וֹת יְרוּשָׁלַ֔͏ִם הַֽנְשַׁמּ֗וֹת מֵאֵ֥ין אָדָ֛ם וּמֵאֵ֥ין יוֹשֵׁ֖ב וּמֵאֵ֥ין בְּהֵמָֽה׃
 
 
 Thus says the Lord; Again there shall be heard in this place, (which you say shall be desolate without man and without beast, namely, in the cities of Yehuda, and in the desolate streets of Yerushalayim, that are without man, and without inhabitant, and without beast,)
@@ -9352,7 +9352,7 @@ Thus says the Lord; Again there shall be heard in this place, (which you say sha
 [https://torahapp.org/share/book/Jeremiah/r/33:11](https://torahapp.org/share/book/Jeremiah/r/33:11)
 
 
-ק֣וֹל שָׂשׂ֞וֹן וְק֣וֹל שִׂמְחָ֗ה ק֣וֹל חָתָן֮ וְק֣וֹל כַּלָּה֒ ק֣וֹל אֹמְרִ֡ים הוֹדוּ֩ אֶת־יְהֹוָ֨ה צְבָא֜וֹת כִּי־ט֤וֹב יְהֹוָה֙ כִּֽי־לְעוֹלָ֣ם חַסְדּ֔וֹ מְבִאִ֥ים תּוֹדָ֖ה בֵּ֣ית יְהֹוָ֑ה כִּֽי־אָשִׁ֧יב אֶת־שְׁבוּת־הָאָ֛רֶץ כְּבָרִאשֹׁנָ֖ה אָמַ֥ר יְהֹוָֽה׃{ס}
+ק֣וֹל שָׂשׂ֞וֹן וְק֣וֹל שִׂמְחָ֗ה ק֣וֹל חָתָן֮ וְק֣וֹל כַּלָּה֒ ק֣וֹל אֹמְרִ֡ים הוֹדוּ֩ אֶת־יְהֹוָ֨ה צְבָא֜וֹת כִּי־ט֤וֹב יְהֹוָה֙ כִּֽי־לְעוֹלָ֣ם חַסְדּ֔וֹ מְבִאִ֥ים תּוֹדָ֖ה בֵּ֣ית יְהֹוָ֑ה כִּֽי־אָשִׁ֧יב אֶת־שְׁבוּת־הָאָ֛רֶץ כְּבָרִאשֹׁנָ֖ה אָמַ֥ר יְהֹוָֽה׃ {ס}
 
 
 the voice of joy, and the voice of gladness, the voice of the bridegroom, and the voice of the bride, the voice of them that shall say, Praise the Lord of hosts: for the Lord is good; for his loyal love endures for ever: when they shall bring the sacrifice of thanksgiving into the house of the Lord. For I will cause the captivity of the land to return, as at the first, says the Lord.
@@ -9363,7 +9363,7 @@ the voice of joy, and the voice of gladness, the voice of the bridegroom, and th
 [https://torahapp.org/share/book/Jeremiah/r/33:12](https://torahapp.org/share/book/Jeremiah/r/33:12)
 
 
-כֹּה־אָמַר֮ יְהֹוָ֣ה צְבָאוֹת֒ ע֞וֹד יִהְיֶ֣ה**׀** בַּמָּק֣וֹם הַזֶּ֗ה הֶחָרֵ֛ב מֵאֵין־אָדָ֥ם וְעַד־בְּהֵמָ֖ה וּבְכׇל־עָרָ֑יו נְוֵ֣ה רֹעִ֔ים מַרְבִּצִ֖ים צֹֽאן׃
+כֹּה־אָמַר֮ יְהֹוָ֣ה צְבָאוֹת֒ ע֞וֹד יִהְיֶ֣ה **׀** בַּמָּק֣וֹם הַזֶּ֗ה הֶחָרֵ֛ב מֵאֵין־אָדָ֥ם וְעַד־בְּהֵמָ֖ה וּבְכׇל־עָרָ֑יו נְוֵ֣ה רֹעִ֔ים מַרְבִּצִ֖ים צֹֽאן׃
 
 
 Thus says the Lord of hosts; Again in this place, which is desolate without man and without beast, and in all its cities, shall be a habitation of shepherds who make their flocks lie down.
@@ -9374,7 +9374,7 @@ Thus says the Lord of hosts; Again in this place, which is desolate without man 
 [https://torahapp.org/share/book/Jeremiah/r/33:13](https://torahapp.org/share/book/Jeremiah/r/33:13)
 
 
-בְּעָרֵ֨י הָהָ֜ר בְּעָרֵ֤י הַשְּׁפֵלָה֙ וּבְעָרֵ֣י הַנֶּ֔גֶב וּבְאֶ֧רֶץ בִּנְיָמִ֛ן וּבִסְבִיבֵ֥י יְרוּשָׁלַ֖͏ִם וּבְעָרֵ֣י יְהוּדָ֑ה עֹ֣ד תַּעֲבֹ֧רְנָה הַצֹּ֛אן עַל־יְדֵ֥י מוֹנֶ֖ה אָמַ֥ר יְהֹוָֽה׃{ס}
+בְּעָרֵ֨י הָהָ֜ר בְּעָרֵ֤י הַשְּׁפֵלָה֙ וּבְעָרֵ֣י הַנֶּ֔גֶב וּבְאֶ֧רֶץ בִּנְיָמִ֛ן וּבִסְבִיבֵ֥י יְרוּשָׁלַ֖͏ִם וּבְעָרֵ֣י יְהוּדָ֑ה עֹ֣ד תַּעֲבֹ֧רְנָה הַצֹּ֛אן עַל־יְדֵ֥י מוֹנֶ֖ה אָמַ֥ר יְהֹוָֽה׃ {ס}
 
 
 In the cities of the mountains, in the cities of the lowland, and in the cities of the Negev, and in the land of Binyamin, and in the places about Yerushalayim, and in the cities of Yehuda, shall the flocks pass again under the hands of him that counts them, says the Lord.
@@ -9407,7 +9407,7 @@ In those days, and at that time, will I cause an offshoot of righteousness to gr
 [https://torahapp.org/share/book/Jeremiah/r/33:16](https://torahapp.org/share/book/Jeremiah/r/33:16)
 
 
-בַּיָּמִ֤ים הָהֵם֙ תִּוָּשַׁ֣ע יְהוּדָ֔ה וִירוּשָׁלַ֖͏ִם תִּשְׁכּ֣וֹן לָבֶ֑טַח וְזֶ֥ה אֲשֶׁר־יִקְרָא־לָ֖הּ יְהֹוָ֥ה׀צִדְקֵֽנוּ׃{ס}
+בַּיָּמִ֤ים הָהֵם֙ תִּוָּשַׁ֣ע יְהוּדָ֔ה וִירוּשָׁלַ֖͏ִם תִּשְׁכּ֣וֹן לָבֶ֑טַח וְזֶ֥ה אֲשֶׁר־יִקְרָא־לָ֖הּ יְהֹוָ֥ה ׀ צִדְקֵֽנוּ׃ {ס}
 
 
 In those days shall Yehuda be saved, and Yerushalayim shall dwell safely: and this is the name whereby she shall be called, namely, The Lord is our righteousness.
@@ -9429,7 +9429,7 @@ For thus says the Lord; David shall never lack a man sitting upon the throne of 
 [https://torahapp.org/share/book/Jeremiah/r/33:18](https://torahapp.org/share/book/Jeremiah/r/33:18)
 
 
-וְלַכֹּֽהֲנִים֙ הַלְוִיִּ֔ם לֹא־יִכָּרֵ֥ת אִ֖ישׁ מִלְּפָנָ֑י מַעֲלֶ֨ה עוֹלָ֜ה וּמַקְטִ֥יר מִנְחָ֛ה וְעֹ֥שֶׂה זֶּ֖בַח כׇּל־הַיָּמִֽים׃{פ}
+וְלַכֹּֽהֲנִים֙ הַלְוִיִּ֔ם לֹא־יִכָּרֵ֥ת אִ֖ישׁ מִלְּפָנָ֑י מַעֲלֶ֨ה עוֹלָ֜ה וּמַקְטִ֥יר מִנְחָ֛ה וְעֹ֥שֶׂה זֶּ֖בַח כׇּל־הַיָּמִֽים׃ {פ}
 
 
 Neither shall the priests the Levites lack a man before me to offer burnt offerings, and to burn meal offerings, and to do sacrifice continually.
@@ -9473,7 +9473,7 @@ then also My covenant may be broken with David My servant, that he should not ha
 [https://torahapp.org/share/book/Jeremiah/r/33:22](https://torahapp.org/share/book/Jeremiah/r/33:22)
 
 
-אֲשֶׁ֤ר לֹֽא־יִסָּפֵר֙ צְבָ֣א הַשָּׁמַ֔יִם וְלֹ֥א יִמַּ֖ד ח֣וֹל הַיָּ֑ם כֵּ֣ן אַרְבֶּ֗ה אֶת־זֶ֙רַע֙ דָּוִ֣ד עַבְדִּ֔י וְאֶת־הַלְוִיִּ֖ם מְשָֽׁרְתֵ֥י אֹתִֽי׃{ס}
+אֲשֶׁ֤ר לֹֽא־יִסָּפֵר֙ צְבָ֣א הַשָּׁמַ֔יִם וְלֹ֥א יִמַּ֖ד ח֣וֹל הַיָּ֑ם כֵּ֣ן אַרְבֶּ֗ה אֶת־זֶ֙רַע֙ דָּוִ֣ד עַבְדִּ֔י וְאֶת־הַלְוִיִּ֖ם מְשָֽׁרְתֵ֥י אֹתִֽי׃ {ס}
 
 
 As the host of heaven cannot be numbered, neither the sand of the sea measured: so will I multiply the seed of David My servant, and the Levites that minister to me.
@@ -9495,7 +9495,7 @@ Moreover the word of the Lord came to Yirmeyahu, saying,
 [https://torahapp.org/share/book/Jeremiah/r/33:24](https://torahapp.org/share/book/Jeremiah/r/33:24)
 
 
-הֲל֣וֹא רָאִ֗יתָ מָֽה־הָעָ֤ם הַזֶּה֙ דִּבְּר֣וּ לֵאמֹ֔ר שְׁתֵּ֣י הַמִּשְׁפָּח֗וֹת אֲשֶׁ֨ר בָּחַ֧ר יְהֹוָ֛ה בָּהֶ֖ם וַיִּמְאָסֵ֑ם וְאֶת־עַמִּי֙ יִנְאָצ֔וּן מִֽהְי֥וֹת ע֖וֹד גּ֥וֹי לִפְנֵיהֶֽם׃{ס}
+הֲל֣וֹא רָאִ֗יתָ מָֽה־הָעָ֤ם הַזֶּה֙ דִּבְּר֣וּ לֵאמֹ֔ר שְׁתֵּ֣י הַמִּשְׁפָּח֗וֹת אֲשֶׁ֨ר בָּחַ֧ר יְהֹוָ֛ה בָּהֶ֖ם וַיִּמְאָסֵ֑ם וְאֶת־עַמִּי֙ יִנְאָצ֔וּן מִֽהְי֥וֹת ע֖וֹד גּ֥וֹי לִפְנֵיהֶֽם׃ {ס}
 
 
 Hast thou not observed what this people have spoken, saying, The two families which the Lord has chosen, he has cast them off? thus they have despised My people, so that they should no more be a nation in their sight.
@@ -9517,7 +9517,7 @@ Thus says the Lord; If I have not appointed my covenant with day and night, the 
 [https://torahapp.org/share/book/Jeremiah/r/33:26](https://torahapp.org/share/book/Jeremiah/r/33:26)
 
 
-גַּם־זֶ֣רַע יַעֲקוֹב֩ וְדָוִ֨ד עַבְדִּ֜י אֶמְאַ֗ס מִקַּ֤חַת מִזַּרְעוֹ֙ מֹֽשְׁלִ֔ים אֶל־זֶ֥רַע אַבְרָהָ֖ם יִשְׂחָ֣ק וְיַעֲקֹ֑ב כִּי־[אָשִׁ֥יב] (אשוב) אֶת־שְׁבוּתָ֖ם וְרִחַמְתִּֽים׃{פ}
+גַּם־זֶ֣רַע יַעֲקוֹב֩ וְדָוִ֨ד עַבְדִּ֜י אֶמְאַ֗ס מִקַּ֤חַת מִזַּרְעוֹ֙ מֹֽשְׁלִ֔ים אֶל־זֶ֥רַע אַבְרָהָ֖ם יִשְׂחָ֣ק וְיַעֲקֹ֑ב כִּי־[אָשִׁ֥יב] (אשוב) אֶת־שְׁבוּתָ֖ם וְרִחַמְתִּֽים׃ {פ}
 
 
 then will I cast away the seed of Ya῾aqov and David my servant, and not take any of his seed to be rulers over the seed of Avraham, Yiżĥaq, and Ya῾aqov. No, for I will cause their captivity to return, and have mercy on them.
@@ -9531,7 +9531,7 @@ then will I cast away the seed of Ya῾aqov and David my servant, and not take a
 [https://torahapp.org/share/book/Jeremiah/r/34:1](https://torahapp.org/share/book/Jeremiah/r/34:1)
 
 
-הַדָּבָ֛ר אֲשֶׁר־הָיָ֥ה אֶֽל־יִרְמְיָ֖הוּ מֵאֵ֣ת יְהֹוָ֑ה וּנְבוּכַדְרֶאצַּ֣ר מֶלֶךְ־בָּבֶ֣ל׀וְכׇל־חֵיל֡וֹ וְכׇל־מַמְלְכ֣וֹת אֶ֩רֶץ֩ מֶמְשֶׁ֨לֶת יָד֜וֹ וְכׇל־הָעַמִּ֗ים נִלְחָמִ֧ים עַל־יְרוּשָׁלַ֛͏ִם וְעַל־כׇּל־עָרֶ֖יהָ לֵאמֹֽר׃
+הַדָּבָ֛ר אֲשֶׁר־הָיָ֥ה אֶֽל־יִרְמְיָ֖הוּ מֵאֵ֣ת יְהֹוָ֑ה וּנְבוּכַדְרֶאצַּ֣ר מֶלֶךְ־בָּבֶ֣ל ׀ וְכׇל־חֵיל֡וֹ וְכׇל־מַמְלְכ֣וֹת אֶ֩רֶץ֩ מֶמְשֶׁ֨לֶת יָד֜וֹ וְכׇל־הָעַמִּ֗ים נִלְחָמִ֧ים עַל־יְרוּשָׁלַ֛͏ִם וְעַל־כׇּל־עָרֶ֖יהָ לֵאמֹֽר׃
 
 
 The word which came to Yirmeyahu from the Lord, when Nevukhadreżżar king of Bavel, and all his army, and all the kingdoms of the earth of his dominion, and all the people, fought against Yerushalayim, and against all its cities, saying,
@@ -9575,7 +9575,7 @@ Yet hear the word of the Lord, O Żidqiyyahu king of Yehuda; Thus says the Lord 
 [https://torahapp.org/share/book/Jeremiah/r/34:5](https://torahapp.org/share/book/Jeremiah/r/34:5)
 
 
-בְּשָׁל֣וֹם תָּמ֗וּת וּֽכְמִשְׂרְפ֣וֹת אֲ֠בוֹתֶ֠יךָ הַמְּלָכִ֨ים הָרִאשֹׁנִ֜ים אֲשֶׁר־הָי֣וּ לְפָנֶ֗יךָ כֵּ֚ן יִשְׂרְפוּ־לָ֔ךְ וְה֥וֹי אָד֖וֹן יִסְפְּדוּ־לָ֑ךְ כִּֽי־דָבָ֥ר אֲנִֽי־דִבַּ֖רְתִּי נְאֻם־יְהֹוָֽה׃{ס}
+בְּשָׁל֣וֹם תָּמ֗וּת וּֽכְמִשְׂרְפ֣וֹת אֲ֠בוֹתֶ֠יךָ הַמְּלָכִ֨ים הָרִאשֹׁנִ֜ים אֲשֶׁר־הָי֣וּ לְפָנֶ֗יךָ כֵּ֚ן יִשְׂרְפוּ־לָ֔ךְ וְה֥וֹי אָד֖וֹן יִסְפְּדוּ־לָ֑ךְ כִּֽי־דָבָ֥ר אֲנִֽי־דִבַּ֖רְתִּי נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 but thou shalt die in peace: and with the burnings of thy fathers, the former kings which were before thee, so shall they make a burning for thee; and they will lament thee, saying, Ah master! for I have pronounced a word, says the Lord.
@@ -9597,7 +9597,7 @@ Then Yirmeyahu the prophet spoke all these words to Żidqiyyahu king of Yehuda i
 [https://torahapp.org/share/book/Jeremiah/r/34:7](https://torahapp.org/share/book/Jeremiah/r/34:7)
 
 
-וְחֵ֣יל מֶלֶךְ־בָּבֶ֗ל נִלְחָמִים֙ עַל־יְר֣וּשָׁלַ֔͏ִם וְעַ֛ל כׇּל־עָרֵ֥י יְהוּדָ֖ה הַנּוֹתָר֑וֹת אֶל־לָכִישׁ֙ וְאֶל־עֲזֵקָ֔ה כִּ֣י הֵ֗נָּה נִשְׁאֲר֛וּ בְּעָרֵ֥י יְהוּדָ֖ה עָרֵ֥י מִבְצָֽר׃{פ}
+וְחֵ֣יל מֶלֶךְ־בָּבֶ֗ל נִלְחָמִים֙ עַל־יְר֣וּשָׁלַ֔͏ִם וְעַ֛ל כׇּל־עָרֵ֥י יְהוּדָ֖ה הַנּוֹתָר֑וֹת אֶל־לָכִישׁ֙ וְאֶל־עֲזֵקָ֔ה כִּ֣י הֵ֗נָּה נִשְׁאֲר֛וּ בְּעָרֵ֥י יְהוּדָ֖ה עָרֵ֥י מִבְצָֽר׃ {פ}
 
 
 when the army of the king of Bavel fought against Yerushalayim, and against all the cities of Yehuda that were left, against Lakhish, and against ῾Azeqa; for these fortified cities remained of the cities of Yehuda.
@@ -9641,7 +9641,7 @@ Now when all the princes, and all the people, who had entered into the covenant,
 [https://torahapp.org/share/book/Jeremiah/r/34:11](https://torahapp.org/share/book/Jeremiah/r/34:11)
 
 
-וַיָּשׁ֙וּבוּ֙ אַחֲרֵי־כֵ֔ן וַיָּשִׁ֗בוּ אֶת־הָֽעֲבָדִים֙ וְאֶת־הַשְּׁפָח֔וֹת אֲשֶׁ֥ר שִׁלְּח֖וּ חׇפְשִׁ֑ים (ויכבישום) [וַֽיִּכְבְּשׁ֔וּם] לַעֲבָדִ֖ים וְלִשְׁפָחֽוֹת׃{פ}
+וַיָּשׁ֙וּבוּ֙ אַחֲרֵי־כֵ֔ן וַיָּשִׁ֗בוּ אֶת־הָֽעֲבָדִים֙ וְאֶת־הַשְּׁפָח֔וֹת אֲשֶׁ֥ר שִׁלְּח֖וּ חׇפְשִׁ֑ים (ויכבישום) [וַֽיִּכְבְּשׁ֔וּם] לַעֲבָדִ֖ים וְלִשְׁפָחֽוֹת׃ {פ}
 
 
 But afterwards they relapsed, and caused the servants and the handmaids, whom they had let go free, to return, and brought them into subjection for servants and for handmaids.
@@ -9696,7 +9696,7 @@ And you now turned, and had done right in My sight, in proclaiming liberty every
 [https://torahapp.org/share/book/Jeremiah/r/34:16](https://torahapp.org/share/book/Jeremiah/r/34:16)
 
 
-וַתָּשֻׁ֙בוּ֙ וַתְּחַלְּל֣וּ אֶת־שְׁמִ֔י וַתָּשִׁ֗בוּ אִ֤ישׁ אֶת־עַבְדּוֹ֙ וְאִ֣ישׁ אֶת־שִׁפְחָת֔וֹ אֲשֶׁר־שִׁלַּחְתֶּ֥ם חׇפְשִׁ֖ים לְנַפְשָׁ֑ם וַתִּכְבְּשׁ֣וּ אֹתָ֔ם לִֽהְי֣וֹת לָכֶ֔ם לַעֲבָדִ֖ים וְלִשְׁפָחֽוֹת׃{ס}
+וַתָּשֻׁ֙בוּ֙ וַתְּחַלְּל֣וּ אֶת־שְׁמִ֔י וַתָּשִׁ֗בוּ אִ֤ישׁ אֶת־עַבְדּוֹ֙ וְאִ֣ישׁ אֶת־שִׁפְחָת֔וֹ אֲשֶׁר־שִׁלַּחְתֶּ֥ם חׇפְשִׁ֖ים לְנַפְשָׁ֑ם וַתִּכְבְּשׁ֣וּ אֹתָ֔ם לִֽהְי֣וֹת לָכֶ֔ם לַעֲבָדִ֖ים וְלִשְׁפָחֽוֹת׃ {ס}
 
 
 nevertheless you relapsed and have profaned My name, and everyone of you has caused his servant, and his handmaid, (whom he had set at liberty at their pleasure,) to return, and has brought them into subjection, to be to you for servants and for handmaids.
@@ -9762,7 +9762,7 @@ And Żidqiyyahu king of Yehuda and his princes will I give into the hand of thei
 [https://torahapp.org/share/book/Jeremiah/r/34:22](https://torahapp.org/share/book/Jeremiah/r/34:22)
 
 
-הִנְנִ֨י מְצַוֶּ֜ה נְאֻם־יְהֹוָ֗ה וַהֲשִׁ֨בֹתִ֜ים אֶל־הָעִ֤יר הַזֹּאת֙ וְנִלְחֲמ֣וּ עָלֶ֔יהָ וּלְכָד֖וּהָ וּשְׂרָפֻ֣הָ בָאֵ֑שׁ וְאֶת־עָרֵ֧י יְהוּדָ֛ה אֶתֵּ֥ן שְׁמָמָ֖ה מֵאֵ֥ין יֹשֵֽׁב׃{פ}
+הִנְנִ֨י מְצַוֶּ֜ה נְאֻם־יְהֹוָ֗ה וַהֲשִׁ֨בֹתִ֜ים אֶל־הָעִ֤יר הַזֹּאת֙ וְנִלְחֲמ֣וּ עָלֶ֔יהָ וּלְכָד֖וּהָ וּשְׂרָפֻ֣הָ בָאֵ֑שׁ וְאֶת־עָרֵ֧י יְהוּדָ֛ה אֶתֵּ֥ן שְׁמָמָ֖ה מֵאֵ֥ין יֹשֵֽׁב׃ {פ}
 
 
 Behold, I will command, says the Lord, and cause them to return to this city; and they shall fight against it, and burn it with fire: and I will make the cities of Yehuda a desolation without inhabitant.
@@ -9820,7 +9820,7 @@ and I brought them into the house of the Lord, into the chamber of the sons of �
 [https://torahapp.org/share/book/Jeremiah/r/35:5](https://torahapp.org/share/book/Jeremiah/r/35:5)
 
 
-וָאֶתֵּ֞ן לִפְנֵ֣י**׀** בְּנֵ֣י בֵית־הָרֵכָבִ֗ים גְּבִעִ֛ים מְלֵאִ֥ים יַ֖יִן וְכֹס֑וֹת וָאֹמַ֥ר אֲלֵיהֶ֖ם שְׁתוּ־יָֽיִן׃
+וָאֶתֵּ֞ן לִפְנֵ֣י **׀** בְּנֵ֣י בֵית־הָרֵכָבִ֗ים גְּבִעִ֛ים מְלֵאִ֥ים יַ֖יִן וְכֹס֑וֹת וָאֹמַ֥ר אֲלֵיהֶ֖ם שְׁתוּ־יָֽיִן׃
 
 
 and I set before the sons of the house of the Rekhavim goblets full of wine, and cups, and I said to them, Drink wine.
@@ -9886,7 +9886,7 @@ but we have dwelt in tents, and have obeyed, and done according to all that Yona
 [https://torahapp.org/share/book/Jeremiah/r/35:11](https://torahapp.org/share/book/Jeremiah/r/35:11)
 
 
-וַיְהִ֗י בַּעֲל֨וֹת נְבוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶל֮ אֶל־הָאָ֒רֶץ֒ וַנֹּ֗אמֶר בֹּ֚אוּ וְנָב֣וֹא יְרוּשָׁלַ֔͏ִם מִפְּנֵי֙ חֵ֣יל הַכַּשְׂדִּ֔ים וּמִפְּנֵ֖י חֵ֣יל אֲרָ֑ם וַנֵּ֖שֶׁב בִּירוּשָׁלָֽ͏ִם׃{פ}
+וַיְהִ֗י בַּעֲל֨וֹת נְבוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶל֮ אֶל־הָאָ֒רֶץ֒ וַנֹּ֗אמֶר בֹּ֚אוּ וְנָב֣וֹא יְרוּשָׁלַ֔͏ִם מִפְּנֵי֙ חֵ֣יל הַכַּשְׂדִּ֔ים וּמִפְּנֵ֖י חֵ֣יל אֲרָ֑ם וַנֵּ֖שֶׁב בִּירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 But it came to pass, when Nevukhadreżżar king of Bavel came up into the land that we said, Come, and let us go to Yerushalayim for fear of the army of the Kasdim, and for fear of the army of Aram: so we dwell at Yerushalayim.
@@ -9930,7 +9930,7 @@ The words of Yonadav the son of Rekhav, that he commanded his sons not to drink 
 [https://torahapp.org/share/book/Jeremiah/r/35:15](https://torahapp.org/share/book/Jeremiah/r/35:15)
 
 
-וָאֶשְׁלַ֣ח אֲלֵיכֶ֣ם אֶת־כׇּל־עֲבָדַ֣י הַנְּבִאִ֣ים׀הַשְׁכֵּ֣ם וְשָׁלֹ֣חַ׀לֵאמֹ֡ר שֻֽׁבוּ־נָ֡א אִישׁ֩ מִדַּרְכּ֨וֹ הָרָעָ֜ה וְהֵיטִ֣יבוּ מַעַלְלֵיכֶ֗ם וְאַל־תֵּ֨לְכ֜וּ אַחֲרֵ֨י אֱלֹהִ֤ים אֲחֵרִים֙ לְעׇבְדָ֔ם וּשְׁבוּ֙ אֶל־הָ֣אֲדָמָ֔ה אֲשֶׁר־נָתַ֥תִּי לָכֶ֖ם וְלַאֲבֹֽתֵיכֶ֑ם וְלֹ֤א הִטִּיתֶם֙ אֶֽת־אׇזְנְכֶ֔ם וְלֹ֥א שְׁמַעְתֶּ֖ם אֵלָֽי׃
+וָאֶשְׁלַ֣ח אֲלֵיכֶ֣ם אֶת־כׇּל־עֲבָדַ֣י הַנְּבִאִ֣ים ׀ הַשְׁכֵּ֣ם וְשָׁלֹ֣חַ ׀ לֵאמֹ֡ר שֻֽׁבוּ־נָ֡א אִישׁ֩ מִדַּרְכּ֨וֹ הָרָעָ֜ה וְהֵיטִ֣יבוּ מַעַלְלֵיכֶ֗ם וְאַל־תֵּ֨לְכ֜וּ אַחֲרֵ֨י אֱלֹהִ֤ים אֲחֵרִים֙ לְעׇבְדָ֔ם וּשְׁבוּ֙ אֶל־הָ֣אֲדָמָ֔ה אֲשֶׁר־נָתַ֥תִּי לָכֶ֖ם וְלַאֲבֹֽתֵיכֶ֑ם וְלֹ֤א הִטִּיתֶם֙ אֶֽת־אׇזְנְכֶ֔ם וְלֹ֥א שְׁמַעְתֶּ֖ם אֵלָֽי׃
 
 
 I have also sent to you all my servants the prophets, sending them from morning till night, saying, Return now every man from his evil way, and amend your doings, and go not after other gods to serve them, and then you shall dwell in the land which I have given to you and to your fathers: but you have not inclined your ear, nor hearkened to me.
@@ -9974,7 +9974,7 @@ And Yirmeyahu said to the house of the Rekhavim, Thus says the Lord of hosts, th
 [https://torahapp.org/share/book/Jeremiah/r/35:19](https://torahapp.org/share/book/Jeremiah/r/35:19)
 
 
-לָכֵ֗ן כֹּ֥ה אָמַ֛ר יְהֹוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל לֹא־יִכָּרֵ֨ת אִ֜ישׁ לְיוֹנָדָ֧ב בֶּן־רֵכָ֛ב עֹמֵ֥ד לְפָנַ֖י כׇּל־הַיָּמִֽים׃{פ}
+לָכֵ֗ן כֹּ֥ה אָמַ֛ר יְהֹוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל לֹא־יִכָּרֵ֨ת אִ֜ישׁ לְיוֹנָדָ֧ב בֶּן־רֵכָ֛ב עֹמֵ֥ד לְפָנַ֖י כׇּל־הַיָּמִֽים׃ {פ}
 
 
 therefore thus says the Lord of hosts, the God of Yisra᾽el; Yonadav the son of Rekhav shall not lack a man to stand before me for ever.
@@ -10010,7 +10010,7 @@ Take a scroll, and write in it all the words which I have spoken to thee about Y
 [https://torahapp.org/share/book/Jeremiah/r/36:3](https://torahapp.org/share/book/Jeremiah/r/36:3)
 
 
-אוּלַ֤י יִשְׁמְעוּ֙ בֵּ֣ית יְהוּדָ֔ה אֵ֚ת כׇּל־הָ֣רָעָ֔ה אֲשֶׁ֛ר אָנֹכִ֥י חֹשֵׁ֖ב לַעֲשׂ֣וֹת לָהֶ֑ם לְמַ֣עַן יָשׁ֗וּבוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָרָעָ֔ה וְסָלַחְתִּ֥י לַעֲוֺנָ֖ם וּלְחַטָּאתָֽם׃{ס}
+אוּלַ֤י יִשְׁמְעוּ֙ בֵּ֣ית יְהוּדָ֔ה אֵ֚ת כׇּל־הָ֣רָעָ֔ה אֲשֶׁ֛ר אָנֹכִ֥י חֹשֵׁ֖ב לַעֲשׂ֣וֹת לָהֶ֑ם לְמַ֣עַן יָשׁ֗וּבוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָרָעָ֔ה וְסָלַחְתִּ֥י לַעֲוֺנָ֖ם וּלְחַטָּאתָֽם׃ {ס}
 
 
 It may be that the house of Yehuda will hear all the evil which I purpose to do to them; that they may return every man from his evil way; that I may forgive their iniquity and their sin.
@@ -10065,7 +10065,7 @@ It may be they will present their supplication before the Lord, and will return 
 [https://torahapp.org/share/book/Jeremiah/r/36:8](https://torahapp.org/share/book/Jeremiah/r/36:8)
 
 
-וַיַּ֗עַשׂ בָּרוּךְ֙ בֶּן־נֵ֣רִיָּ֔ה כְּכֹ֥ל אֲשֶׁר־צִוָּ֖הוּ יִרְמְיָ֣הוּ הַנָּבִ֑יא לִקְרֹ֥א בַסֵּ֛פֶר דִּבְרֵ֥י יְהֹוָ֖ה בֵּ֥ית יְהֹוָֽה׃{פ}
+וַיַּ֗עַשׂ בָּרוּךְ֙ בֶּן־נֵ֣רִיָּ֔ה כְּכֹ֥ל אֲשֶׁר־צִוָּ֖הוּ יִרְמְיָ֣הוּ הַנָּבִ֑יא לִקְרֹ֥א בַסֵּ֛פֶר דִּבְרֵ֥י יְהֹוָ֖ה בֵּ֥ית יְהֹוָֽה׃ {פ}
 
 
 And Barukh the son of Neriyya did according to all that Yirmeyahu the prophet commanded him, reading in the book the words of the Lord in the Lord’s house.
@@ -10175,7 +10175,7 @@ and they asked Barukh, saying, Tell us now, How didst thou write all these words
 [https://torahapp.org/share/book/Jeremiah/r/36:18](https://torahapp.org/share/book/Jeremiah/r/36:18)
 
 
-וַיֹּ֤אמֶר לָהֶם֙ בָּר֔וּךְ מִפִּיו֙ יִקְרָ֣א אֵלַ֔י אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵ֑לֶּה וַאֲנִ֛י כֹּתֵ֥ב עַל־הַסֵּ֖פֶר בַּדְּיֽוֹ׃{ס}
+וַיֹּ֤אמֶר לָהֶם֙ בָּר֔וּךְ מִפִּיו֙ יִקְרָ֣א אֵלַ֔י אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵ֑לֶּה וַאֲנִ֛י כֹּתֵ֥ב עַל־הַסֵּ֖פֶר בַּדְּיֽוֹ׃ {ס}
 
 
 Then Barukh answered them, He dictated all these words to me, and I wrote them with ink in the book.
@@ -10230,7 +10230,7 @@ Now the king sat in the winter house in the ninth month: and there was a fire in
 [https://torahapp.org/share/book/Jeremiah/r/36:23](https://torahapp.org/share/book/Jeremiah/r/36:23)
 
 
-וַיְהִ֣י**׀** כִּקְר֣וֹא יְהוּדִ֗י שָׁלֹ֣שׁ דְּלָתוֹת֮ וְאַרְבָּעָה֒ יִֽקְרָעֶ֙הָ֙ בְּתַ֣עַר הַסֹּפֵ֔ר וְהַשְׁלֵ֕ךְ אֶל־הָאֵ֖שׁ אֲשֶׁ֣ר אֶל־הָאָ֑ח עַד־תֹּם֙ כׇּל־הַמְּגִלָּ֔ה עַל־הָאֵ֖שׁ אֲשֶׁ֥ר עַל־הָאָֽח׃
+וַיְהִ֣י **׀** כִּקְר֣וֹא יְהוּדִ֗י שָׁלֹ֣שׁ דְּלָתוֹת֮ וְאַרְבָּעָה֒ יִֽקְרָעֶ֙הָ֙ בְּתַ֣עַר הַסֹּפֵ֔ר וְהַשְׁלֵ֕ךְ אֶל־הָאֵ֖שׁ אֲשֶׁ֣ר אֶל־הָאָ֑ח עַד־תֹּם֙ כׇּל־הַמְּגִלָּ֔ה עַל־הָאֵ֖שׁ אֲשֶׁ֥ר עַל־הָאָֽח׃
 
 
 And it came to pass, that when Yehudi had read three or four leaves, he would cut it with a penknife, and cast it into the fire that was in the brazier, until all the roll was consumed in the fire that was in the brazier.
@@ -10263,7 +10263,7 @@ Elnatan and Delayahu and Gemaryahu even pleaded with the king not to burn the sc
 [https://torahapp.org/share/book/Jeremiah/r/36:26](https://torahapp.org/share/book/Jeremiah/r/36:26)
 
 
-וַיְצַוֶּ֣ה הַ֠מֶּ֠לֶךְ אֶת־יְרַחְמְאֵ֨ל בֶּן־הַמֶּ֜לֶךְ וְאֶת־שְׂרָיָ֣הוּ בֶן־עַזְרִיאֵ֗ל וְאֶת־שֶׁלֶמְיָ֙הוּ֙ בֶּֽן־עַבְדְּאֵ֔ל לָקַ֙חַת֙ אֶת־בָּר֣וּךְ הַסֹּפֵ֔ר וְאֵ֖ת יִרְמְיָ֣הוּ הַנָּבִ֑יא וַיַּסְתִּרֵ֖ם יְהֹוָֽה׃{ס}
+וַיְצַוֶּ֣ה הַ֠מֶּ֠לֶךְ אֶת־יְרַחְמְאֵ֨ל בֶּן־הַמֶּ֜לֶךְ וְאֶת־שְׂרָיָ֣הוּ בֶן־עַזְרִיאֵ֗ל וְאֶת־שֶׁלֶמְיָ֙הוּ֙ בֶּֽן־עַבְדְּאֵ֔ל לָקַ֙חַת֙ אֶת־בָּר֣וּךְ הַסֹּפֵ֔ר וְאֵ֖ת יִרְמְיָ֣הוּ הַנָּבִ֑יא וַיַּסְתִּרֵ֖ם יְהֹוָֽה׃ {ס}
 
 
 But the king commanded Yeraĥme᾽el the king’s son, and Serayahu the son of ῾Azri᾽el, and Shelemyahu the son of ῾Avde᾽el, to seize Barukh the scribe and Yirmeyahu the prophet: but the Lord hid them.
@@ -10274,7 +10274,7 @@ But the king commanded Yeraĥme᾽el the king’s son, and Serayahu the son of �
 [https://torahapp.org/share/book/Jeremiah/r/36:27](https://torahapp.org/share/book/Jeremiah/r/36:27)
 
 
-וַיְהִ֥י דְבַר־יְהֹוָ֖ה אֶֽל־יִרְמְיָ֑הוּ אַחֲרֵ֣י**׀** שְׂרֹ֣ף הַמֶּ֗לֶךְ אֶת־הַמְּגִלָּה֙ וְאֶת־הַדְּבָרִ֔ים אֲשֶׁ֨ר כָּתַ֥ב בָּר֛וּךְ מִפִּ֥י יִרְמְיָ֖הוּ לֵאמֹֽר׃
+וַיְהִ֥י דְבַר־יְהֹוָ֖ה אֶֽל־יִרְמְיָ֑הוּ אַחֲרֵ֣י **׀** שְׂרֹ֣ף הַמֶּ֗לֶךְ אֶת־הַמְּגִלָּה֙ וְאֶת־הַדְּבָרִ֔ים אֲשֶׁ֨ר כָּתַ֥ב בָּר֛וּךְ מִפִּ֥י יִרְמְיָ֖הוּ לֵאמֹֽר׃
 
 
 Then the word of the Lord came to Yirmeyahu, after the king had burned the scroll, with the words which Barukh wrote at the mouth of Yirmeyahu, saying,
@@ -10296,7 +10296,7 @@ Take thee again another scroll, and write in it all the former words that were i
 [https://torahapp.org/share/book/Jeremiah/r/36:29](https://torahapp.org/share/book/Jeremiah/r/36:29)
 
 
-וְעַל־יְהוֹיָקִ֤ים מֶֽלֶךְ־יְהוּדָה֙ תֹּאמַ֔ר כֹּ֖ה אָמַ֣ר יְהֹוָ֑ה אַ֠תָּ֠ה שָׂרַ֜פְתָּ אֶת־הַמְּגִלָּ֤ה הַזֹּאת֙ לֵאמֹ֔ר מַדּ֩וּעַ֩ כָּתַ֨בְתָּ עָלֶ֜יהָ לֵאמֹ֗ר בֹּֽא־יָב֤וֹא מֶֽלֶךְ־בָּבֶל֙ וְהִשְׁחִית֙ אֶת־הָאָ֣רֶץ הַזֹּ֔את וְהִשְׁבִּ֥ית מִמֶּ֖נָּה אָדָ֥ם וּבְהֵמָֽה׃{ס}
+וְעַל־יְהוֹיָקִ֤ים מֶֽלֶךְ־יְהוּדָה֙ תֹּאמַ֔ר כֹּ֖ה אָמַ֣ר יְהֹוָ֑ה אַ֠תָּ֠ה שָׂרַ֜פְתָּ אֶת־הַמְּגִלָּ֤ה הַזֹּאת֙ לֵאמֹ֔ר מַדּ֩וּעַ֩ כָּתַ֨בְתָּ עָלֶ֜יהָ לֵאמֹ֗ר בֹּֽא־יָב֤וֹא מֶֽלֶךְ־בָּבֶל֙ וְהִשְׁחִית֙ אֶת־הָאָ֣רֶץ הַזֹּ֔את וְהִשְׁבִּ֥ית מִמֶּ֖נָּה אָדָ֥ם וּבְהֵמָֽה׃ {ס}
 
 
 And thou shalt say to Yehoyaqim king of Yehuda, Thus says the Lord; Thou hast burned this scroll, saying, Why hast thou written in it to say that The king of Bavel shall certainly come and destroy this land, and shall cut off from it both man and beast?
@@ -10329,7 +10329,7 @@ And I will punish him and his seed and his servants for their iniquity; and I wi
 [https://torahapp.org/share/book/Jeremiah/r/36:32](https://torahapp.org/share/book/Jeremiah/r/36:32)
 
 
-וְיִרְמְיָ֜הוּ לָקַ֣ח**׀** מְגִלָּ֣ה אַחֶ֗רֶת וַֽיִּתְּנָהּ֮ אֶל־בָּר֣וּךְ בֶּן־נֵרִיָּ֘הוּ֮ הַסֹּפֵר֒ וַיִּכְתֹּ֤ב עָלֶ֙יהָ֙ מִפִּ֣י יִרְמְיָ֔הוּ אֵ֚ת כׇּל־דִּבְרֵ֣י הַסֵּ֔פֶר אֲשֶׁ֥ר שָׂרַ֛ף יְהוֹיָקִ֥ים מֶלֶךְ־יְהוּדָ֖ה בָּאֵ֑שׁ וְע֨וֹד נוֹסַ֧ף עֲלֵיהֶ֛ם דְּבָרִ֥ים רַבִּ֖ים כָּהֵֽמָּה׃{פ}
+וְיִרְמְיָ֜הוּ לָקַ֣ח **׀** מְגִלָּ֣ה אַחֶ֗רֶת וַֽיִּתְּנָהּ֮ אֶל־בָּר֣וּךְ בֶּן־נֵרִיָּ֘הוּ֮ הַסֹּפֵר֒ וַיִּכְתֹּ֤ב עָלֶ֙יהָ֙ מִפִּ֣י יִרְמְיָ֔הוּ אֵ֚ת כׇּל־דִּבְרֵ֣י הַסֵּ֔פֶר אֲשֶׁ֥ר שָׂרַ֛ף יְהוֹיָקִ֥ים מֶלֶךְ־יְהוּדָ֖ה בָּאֵ֑שׁ וְע֨וֹד נוֹסַ֧ף עֲלֵיהֶ֛ם דְּבָרִ֥ים רַבִּ֖ים כָּהֵֽמָּה׃ {פ}
 
 
 Then Yirmeyahu took another scroll, and gave it to Barukh the scribe, the son of Neriyya; who wrote in it from the mouth of Yirmeyahu all the words of the book which Yehoyaqim king of Yehuda had burned in the fire: and there were added to them besides many similar words.
@@ -10387,7 +10387,7 @@ Now Yirmeyahu came in and went out among the people: for they had not put him in
 [https://torahapp.org/share/book/Jeremiah/r/37:5](https://torahapp.org/share/book/Jeremiah/r/37:5)
 
 
-וְחֵ֥יל פַּרְעֹ֖ה יָצָ֣א מִמִּצְרָ֑יִם וַיִּשְׁמְע֨וּ הַכַּשְׂדִּ֜ים הַצָּרִ֤ים עַל־יְרוּשָׁלַ֙͏ִם֙ אֶת־שִׁמְעָ֔ם וַיֵּ֣עָל֔וּ מֵעַ֖ל יְרוּשָׁלָֽ͏ִם׃{פ}
+וְחֵ֥יל פַּרְעֹ֖ה יָצָ֣א מִמִּצְרָ֑יִם וַיִּשְׁמְע֨וּ הַכַּשְׂדִּ֜ים הַצָּרִ֤ים עַל־יְרוּשָׁלַ֙͏ִם֙ אֶת־שִׁמְעָ֔ם וַיֵּ֣עָל֔וּ מֵעַ֖ל יְרוּשָׁלָֽ͏ִם׃ {פ}
 
 
 Then Par῾o’s army was come out of Miżrayim: and when the Kasdim that besieged Yerushalayim heard tidings of them, they departed from Yerushalayim.
@@ -10409,7 +10409,7 @@ Then came the word of the Lord to the prophet Yirmeyahu saying,
 [https://torahapp.org/share/book/Jeremiah/r/37:7](https://torahapp.org/share/book/Jeremiah/r/37:7)
 
 
-כֹּה־אָמַ֤ר יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כֹּ֤ה תֹֽאמְרוּ֙ אֶל־מֶ֣לֶךְ יְהוּדָ֔ה הַשֹּׁלֵ֧חַ אֶתְכֶ֛ם אֵלַ֖י לְדׇרְשֵׁ֑נִי הִנֵּ֣ה**׀** חֵ֣יל פַּרְעֹ֗ה הַיֹּצֵ֤א לָכֶם֙ לְעֶזְרָ֔ה שָׁ֥ב לְאַרְצ֖וֹ מִצְרָֽיִם׃
+כֹּה־אָמַ֤ר יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כֹּ֤ה תֹֽאמְרוּ֙ אֶל־מֶ֣לֶךְ יְהוּדָ֔ה הַשֹּׁלֵ֧חַ אֶתְכֶ֛ם אֵלַ֖י לְדׇרְשֵׁ֑נִי הִנֵּ֣ה **׀** חֵ֣יל פַּרְעֹ֗ה הַיֹּצֵ֤א לָכֶם֙ לְעֶזְרָ֔ה שָׁ֥ב לְאַרְצ֖וֹ מִצְרָֽיִם׃
 
 
 Thus says the Lord, the God of Yisra᾽el; Thus shall you say to the king of Yehuda, that sent you to me to inquire of me; Behold, Par῾o’s army, which is come out to help you, shall return to Miżrayim into their own land.
@@ -10420,7 +10420,7 @@ Thus says the Lord, the God of Yisra᾽el; Thus shall you say to the king of Yeh
 [https://torahapp.org/share/book/Jeremiah/r/37:8](https://torahapp.org/share/book/Jeremiah/r/37:8)
 
 
-וְשָׁ֙בוּ֙ הַכַּשְׂדִּ֔ים וְנִלְחֲמ֖וּ עַל־הָעִ֣יר הַזֹּ֑את וּלְכָדֻ֖הָ וּשְׂרָפֻ֥הָ בָאֵֽשׁ׃{פ}
+וְשָׁ֙בוּ֙ הַכַּשְׂדִּ֔ים וְנִלְחֲמ֖וּ עַל־הָעִ֣יר הַזֹּ֑את וּלְכָדֻ֖הָ וּשְׂרָפֻ֥הָ בָאֵֽשׁ׃ {פ}
 
 
 And the Kasdim shall come back, and fight against this city, and take it, and burn it with fire.
@@ -10431,7 +10431,7 @@ And the Kasdim shall come back, and fight against this city, and take it, and bu
 [https://torahapp.org/share/book/Jeremiah/r/37:9](https://torahapp.org/share/book/Jeremiah/r/37:9)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אַל־תַּשִּׁ֤אוּ נַפְשֹֽׁתֵיכֶם֙ לֵאמֹ֔ר הָלֹ֛ךְ יֵלְכ֥וּ מֵעָלֵ֖ינוּ הַכַּשְׂדִּ֑ים כִּי־לֹ֖א יֵלֵֽכוּ׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אַל־תַּשִּׁ֤אוּ נַפְשֹֽׁתֵיכֶם֙ לֵאמֹ֔ר הָלֹ֛ךְ יֵלְכ֥וּ מֵעָלֵ֖ינוּ הַכַּשְׂדִּ֑ים כִּי־לֹ֖א יֵלֵֽכוּ׃
 
 
 Thus says the Lord; Do not deceive yourselves, saying, The Kasdim shall surely depart from us: for they shall not depart.
@@ -10453,7 +10453,7 @@ For even if you had smitten the whole army of the Kasdim that fight against you,
 [https://torahapp.org/share/book/Jeremiah/r/37:11](https://torahapp.org/share/book/Jeremiah/r/37:11)
 
 
-וְהָיָ֗ה בְּהֵעָלוֹת֙ חֵ֣יל הַכַּשְׂדִּ֔ים מֵעַ֖ל יְרוּשָׁלָ֑͏ִם מִפְּנֵ֖י חֵ֥יל פַּרְעֹֽה׃{ס}
+וְהָיָ֗ה בְּהֵעָלוֹת֙ חֵ֣יל הַכַּשְׂדִּ֔ים מֵעַ֖ל יְרוּשָׁלָ֑͏ִם מִפְּנֵ֖י חֵ֥יל פַּרְעֹֽה׃ {ס}
 
 
 And it came to pass that when the army of the Kasdim had withdrawn from Yerushalayim for fear of Par῾o’s army,
@@ -10588,7 +10588,7 @@ Then Shefatya the son of Mattan, and Gedalyahu the son of Pashĥur and Yukhal th
 [https://torahapp.org/share/book/Jeremiah/r/38:2](https://torahapp.org/share/book/Jeremiah/r/38:2)
 
 
-כֹּה֮ אָמַ֣ר יְהֹוָה֒ הַיֹּשֵׁב֙ בָּעִ֣יר הַזֹּ֔את יָמ֕וּת בַּחֶ֖רֶב בָּרָעָ֣ב וּבַדָּ֑בֶר וְהַיֹּצֵ֤א אֶל־הַכַּשְׂדִּים֙ (יחיה) [וְחָיָ֔ה] וְהָיְתָה־לּ֥וֹ נַפְשׁ֛וֹ לְשָׁלָ֖ל וָחָֽי׃{ס}
+כֹּה֮ אָמַ֣ר יְהֹוָה֒ הַיֹּשֵׁב֙ בָּעִ֣יר הַזֹּ֔את יָמ֕וּת בַּחֶ֖רֶב בָּרָעָ֣ב וּבַדָּ֑בֶר וְהַיֹּצֵ֤א אֶל־הַכַּשְׂדִּים֙ (יחיה) [וְחָיָ֔ה] וְהָיְתָה־לּ֥וֹ נַפְשׁ֛וֹ לְשָׁלָ֖ל וָחָֽי׃ {ס}
 
 
 Thus says the Lord, He that remains in this city shall die by the sword, by the famine, and by the pestilence: but he that goes over to the Kasdim shall live; for he shall have his life for a prey, and shall live.
@@ -10610,7 +10610,7 @@ Thus says the Lord, This city shall surely be given into the hand of the army of
 [https://torahapp.org/share/book/Jeremiah/r/38:4](https://torahapp.org/share/book/Jeremiah/r/38:4)
 
 
-וַיֹּאמְר֨וּ הַשָּׂרִ֜ים אֶל־הַמֶּ֗לֶךְ י֣וּמַת נָא֮ אֶת־הָאִ֣ישׁ הַזֶּה֒ כִּֽי־עַל־כֵּ֡ן הֽוּא־מְרַפֵּ֡א אֶת־יְדֵי֩ אַנְשֵׁ֨י הַמִּלְחָמָ֜ה הַֽנִּשְׁאָרִ֣ים**׀** בָּעִ֣יר הַזֹּ֗את וְאֵת֙ יְדֵ֣י כׇל־הָעָ֔ם לְדַבֵּ֣ר אֲלֵיהֶ֔ם כַּדְּבָרִ֖ים הָאֵ֑לֶּה כִּ֣י**׀** הָאִ֣ישׁ הַזֶּ֗ה אֵינֶ֨נּוּ דֹרֵ֧שׁ לְשָׁל֛וֹם לָעָ֥ם הַזֶּ֖ה כִּ֥י אִם־לְרָעָֽה׃
+וַיֹּאמְר֨וּ הַשָּׂרִ֜ים אֶל־הַמֶּ֗לֶךְ י֣וּמַת נָא֮ אֶת־הָאִ֣ישׁ הַזֶּה֒ כִּֽי־עַל־כֵּ֡ן הֽוּא־מְרַפֵּ֡א אֶת־יְדֵי֩ אַנְשֵׁ֨י הַמִּלְחָמָ֜ה הַֽנִּשְׁאָרִ֣ים **׀** בָּעִ֣יר הַזֹּ֗את וְאֵת֙ יְדֵ֣י כׇל־הָעָ֔ם לְדַבֵּ֣ר אֲלֵיהֶ֔ם כַּדְּבָרִ֖ים הָאֵ֑לֶּה כִּ֣י **׀** הָאִ֣ישׁ הַזֶּ֗ה אֵינֶ֨נּוּ דֹרֵ֧שׁ לְשָׁל֛וֹם לָעָ֥ם הַזֶּ֖ה כִּ֥י אִם־לְרָעָֽה׃
 
 
 Therefore the princes said to the king, We pray thee, let this man be put to death: for thus he weakens the hands of the men of war that remain in this city, and the hands of all the people, in speaking such words to them: for this man seeks not the welfare of this people, but their hurt.
@@ -10632,7 +10632,7 @@ Then Żidqiyyahu, the king said, Behold, he is in your hand: for the king can do
 [https://torahapp.org/share/book/Jeremiah/r/38:6](https://torahapp.org/share/book/Jeremiah/r/38:6)
 
 
-וַיִּקְח֣וּ אֶֽת־יִרְמְיָ֗הוּ וַיַּשְׁלִ֨כוּ אֹת֜וֹ אֶל־הַבּ֣וֹר**׀** מַלְכִּיָּ֣הוּ בֶן־הַמֶּ֗לֶךְ אֲשֶׁר֙ בַּחֲצַ֣ר הַמַּטָּרָ֔ה וַיְשַׁלְּח֥וּ אֶֽת־יִרְמְיָ֖הוּ בַּחֲבָלִ֑ים וּבַבּ֤וֹר אֵֽין־מַ֙יִם֙ כִּ֣י אִם־טִ֔יט וַיִּטְבַּ֥ע יִרְמְיָ֖הוּ בַּטִּֽיט׃{ס}
+וַיִּקְח֣וּ אֶֽת־יִרְמְיָ֗הוּ וַיַּשְׁלִ֨כוּ אֹת֜וֹ אֶל־הַבּ֣וֹר **׀** מַלְכִּיָּ֣הוּ בֶן־הַמֶּ֗לֶךְ אֲשֶׁר֙ בַּחֲצַ֣ר הַמַּטָּרָ֔ה וַיְשַׁלְּח֥וּ אֶֽת־יִרְמְיָ֖הוּ בַּחֲבָלִ֑ים וּבַבּ֤וֹר אֵֽין־מַ֙יִם֙ כִּ֣י אִם־טִ֔יט וַיִּטְבַּ֥ע יִרְמְיָ֖הוּ בַּטִּֽיט׃ {ס}
 
 
 Then they took Yirmeyahu and cast him into the pit of Malkiyyahu the king’s son, which was in the court of the guard: and they let Yirmeyahu down with ropes. And in the pit there was no water, but only mire; and Yirmeyahu sank in the mire.
@@ -10687,7 +10687,7 @@ Then the king commanded ῾Eved-melekh the Kushi, saying, Take from here thirty 
 [https://torahapp.org/share/book/Jeremiah/r/38:11](https://torahapp.org/share/book/Jeremiah/r/38:11)
 
 
-וַיִּקַּ֣ח**׀** עֶבֶד־מֶ֨לֶךְ אֶת־הָאֲנָשִׁ֜ים בְּיָד֗וֹ וַיָּבֹ֤א בֵית־הַמֶּ֙לֶךְ֙ אֶל־תַּ֣חַת הָאוֹצָ֔ר וַיִּקַּ֤ח מִשָּׁם֙ בְּלוֹיֵ֣ (הסחבות) [סְחָב֔וֹת] וּבְלוֹיֵ֖ מְלָחִ֑ים וַיְשַׁלְּחֵ֧ם אֶֽל־יִרְמְיָ֛הוּ אֶל־הַבּ֖וֹר בַּחֲבָלִֽים׃
+וַיִּקַּ֣ח **׀** עֶבֶד־מֶ֨לֶךְ אֶת־הָאֲנָשִׁ֜ים בְּיָד֗וֹ וַיָּבֹ֤א בֵית־הַמֶּ֙לֶךְ֙ אֶל־תַּ֣חַת הָאוֹצָ֔ר וַיִּקַּ֤ח מִשָּׁם֙ בְּלוֹיֵ֣ (הסחבות) [סְחָב֔וֹת] וּבְלוֹיֵ֖ מְלָחִ֑ים וַיְשַׁלְּחֵ֧ם אֶֽל־יִרְמְיָ֛הוּ אֶל־הַבּ֖וֹר בַּחֲבָלִֽים׃
 
 
 So ῾Eved-melekh took the men with him, and went into the house of the king under the treasury, and took from there old rags and worn out clothes, and let them down by ropes into the pit to Yirmeyahu.
@@ -10709,7 +10709,7 @@ And ῾Eved-melekh the Kushi said to Yirmeyahu, Put now these old rags and cloth
 [https://torahapp.org/share/book/Jeremiah/r/38:13](https://torahapp.org/share/book/Jeremiah/r/38:13)
 
 
-וַיִּמְשְׁכ֤וּ אֶֽת־יִרְמְיָ֙הוּ֙ בַּחֲבָלִ֔ים וַיַּעֲל֥וּ אֹת֖וֹ מִן־הַבּ֑וֹר וַיֵּ֣שֶׁב יִרְמְיָ֔הוּ בַּחֲצַ֖ר הַמַּטָּרָֽה׃{ס}
+וַיִּמְשְׁכ֤וּ אֶֽת־יִרְמְיָ֙הוּ֙ בַּחֲבָלִ֔ים וַיַּעֲל֥וּ אֹת֖וֹ מִן־הַבּ֑וֹר וַיֵּ֣שֶׁב יִרְמְיָ֔הוּ בַּחֲצַ֖ר הַמַּטָּרָֽה׃ {ס}
 
 
 So they drew up Yirmeyahu with the ropes, and took him up out of the pit: and Yirmeyahu remained in the court of the guard.
@@ -10742,7 +10742,7 @@ Then Yirmeyahu said to Żidqiyyahu, If I declare it to thee, wilt thou not surel
 [https://torahapp.org/share/book/Jeremiah/r/38:16](https://torahapp.org/share/book/Jeremiah/r/38:16)
 
 
-וַיִּשָּׁבַ֞ע הַמֶּ֧לֶךְ צִדְקִיָּ֛הוּ אֶֽל־יִרְמְיָ֖הוּ בַּסֵּ֣תֶר לֵאמֹ֑ר חַי־יְהֹוָ֞ה (את) אֲשֶׁר֩ עָשָׂה־לָ֨נוּ אֶת־הַנֶּ֤פֶשׁ הַזֹּאת֙ אִם־אֲמִיתֶ֔ךָ וְאִם־אֶתֶּנְךָ֗ בְּיַד֙ הָאֲנָשִׁ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר מְבַקְשִׁ֖ים אֶת־נַפְשֶֽׁךָ׃{ס}
+וַיִּשָּׁבַ֞ע הַמֶּ֧לֶךְ צִדְקִיָּ֛הוּ אֶֽל־יִרְמְיָ֖הוּ בַּסֵּ֣תֶר לֵאמֹ֑ר חַי־יְהֹוָ֞ה (את) אֲשֶׁר֩ עָשָׂה־לָ֨נוּ אֶת־הַנֶּ֤פֶשׁ הַזֹּאת֙ אִם־אֲמִיתֶ֔ךָ וְאִם־אֶתֶּנְךָ֗ בְּיַד֙ הָאֲנָשִׁ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר מְבַקְשִׁ֖ים אֶת־נַפְשֶֽׁךָ׃ {ס}
 
 
 So Żidqiyyahu the king swore secretly to Yirmeyahu, saying, As the Lord lives, that made us this soul, I will not put thee to death, neither will I give thee into the hand of these men that seek thy life.
@@ -10753,7 +10753,7 @@ So Żidqiyyahu the king swore secretly to Yirmeyahu, saying, As the Lord lives, 
 [https://torahapp.org/share/book/Jeremiah/r/38:17](https://torahapp.org/share/book/Jeremiah/r/38:17)
 
 
-וַיֹּ֣אמֶר יִרְמְיָ֣הוּ אֶל־צִדְקִיָּ֡הוּ{ס}כֹּה־אָמַ֣ר יְהֹוָה֩ אֱלֹהֵ֨י צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אִם־יָצֹ֨א תֵצֵ֜א אֶל־שָׂרֵ֤י מֶֽלֶךְ־בָּבֶל֙ וְחָיְתָ֣ה נַפְשֶׁ֔ךָ וְהָעִ֣יר הַזֹּ֔את לֹ֥א תִשָּׂרֵ֖ף בָּאֵ֑שׁ וְחָיִ֖תָה אַתָּ֥ה וּבֵיתֶֽךָ׃
+וַיֹּ֣אמֶר יִרְמְיָ֣הוּ אֶל־צִדְקִיָּ֡הוּ {ס} כֹּה־אָמַ֣ר יְהֹוָה֩ אֱלֹהֵ֨י צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אִם־יָצֹ֨א תֵצֵ֜א אֶל־שָׂרֵ֤י מֶֽלֶךְ־בָּבֶל֙ וְחָיְתָ֣ה נַפְשֶׁ֔ךָ וְהָעִ֣יר הַזֹּ֔את לֹ֥א תִשָּׂרֵ֖ף בָּאֵ֑שׁ וְחָיִ֖תָה אַתָּ֥ה וּבֵיתֶֽךָ׃
 
 
 Then Yirmeyahu said to Żidqiyyahu, Thus says the Lord, the God of hosts, the God of Yisra᾽el; If thou wilt indeed go out to the princes of the king of Bavel, then thy soul shall live, and this city shall not be burned with fire; and thou and thy house shall live:
@@ -10764,7 +10764,7 @@ Then Yirmeyahu said to Żidqiyyahu, Thus says the Lord, the God of hosts, the Go
 [https://torahapp.org/share/book/Jeremiah/r/38:18](https://torahapp.org/share/book/Jeremiah/r/38:18)
 
 
-וְאִ֣ם לֹֽא־תֵצֵ֗א אֶל־שָׂרֵי֙ מֶ֣לֶךְ בָּבֶ֔ל וְנִתְּנָ֞ה הָעִ֤יר הַזֹּאת֙ בְּיַ֣ד הַכַּשְׂדִּ֔ים וּשְׂרָפ֖וּהָ בָּאֵ֑שׁ וְאַתָּ֖ה לֹא־תִמָּלֵ֥ט מִיָּדָֽם׃{ס}
+וְאִ֣ם לֹֽא־תֵצֵ֗א אֶל־שָׂרֵי֙ מֶ֣לֶךְ בָּבֶ֔ל וְנִתְּנָ֞ה הָעִ֤יר הַזֹּאת֙ בְּיַ֣ד הַכַּשְׂדִּ֔ים וּשְׂרָפ֖וּהָ בָּאֵ֑שׁ וְאַתָּ֖ה לֹא־תִמָּלֵ֥ט מִיָּדָֽם׃ {ס}
 
 
 but if thou wilt not go out to the princes of the king of Bavel, then shall this city be given into the hand of the Kasdim, and they shall burn it with fire, and thou shalt not escape out of their hand.
@@ -10786,7 +10786,7 @@ And Żidqiyyahu the king said to Yirmeyahu, I am afraid of the men of Yehuda who
 [https://torahapp.org/share/book/Jeremiah/r/38:20](https://torahapp.org/share/book/Jeremiah/r/38:20)
 
 
-וַיֹּ֥אמֶר יִרְמְיָ֖הוּ לֹ֣א יִתֵּ֑נוּ שְֽׁמַֽע־נָ֣א**׀** בְּק֣וֹל יְהֹוָ֗ה לַאֲשֶׁ֤ר אֲנִי֙ דֹּבֵ֣ר אֵלֶ֔יךָ וְיִ֥יטַב לְךָ֖ וּתְחִ֥י נַפְשֶֽׁךָ׃
+וַיֹּ֥אמֶר יִרְמְיָ֖הוּ לֹ֣א יִתֵּ֑נוּ שְֽׁמַֽע־נָ֣א **׀** בְּק֣וֹל יְהֹוָ֗ה לַאֲשֶׁ֤ר אֲנִי֙ דֹּבֵ֣ר אֵלֶ֔יךָ וְיִ֥יטַב לְךָ֖ וּתְחִ֥י נַפְשֶֽׁךָ׃
 
 
 But Yirmeyahu said, They shall not deliver thee. Obey now the voice of the Lord, which I speak to thee: so it shall be well with thee, and thy soul shall live.
@@ -10819,7 +10819,7 @@ And, behold, all the women that are left in the king of Yehuda’s house shall b
 [https://torahapp.org/share/book/Jeremiah/r/38:23](https://torahapp.org/share/book/Jeremiah/r/38:23)
 
 
-וְאֶת־כׇּל־נָשֶׁ֣יךָ וְאֶת־בָּנֶ֗יךָ מֽוֹצִאִים֙ אֶל־הַכַּשְׂדִּ֔ים וְאַתָּ֖ה לֹא־תִמָּלֵ֣ט מִיָּדָ֑ם כִּ֣י בְיַ֤ד מֶֽלֶךְ־בָּבֶל֙ תִּתָּפֵ֔שׂ וְאֶת־הָעִ֥יר הַזֹּ֖את תִּשְׂרֹ֥ף בָּאֵֽשׁ׃{ס}
+וְאֶת־כׇּל־נָשֶׁ֣יךָ וְאֶת־בָּנֶ֗יךָ מֽוֹצִאִים֙ אֶל־הַכַּשְׂדִּ֔ים וְאַתָּ֖ה לֹא־תִמָּלֵ֣ט מִיָּדָ֑ם כִּ֣י בְיַ֤ד מֶֽלֶךְ־בָּבֶל֙ תִּתָּפֵ֔שׂ וְאֶת־הָעִ֥יר הַזֹּ֖את תִּשְׂרֹ֥ף בָּאֵֽשׁ׃ {ס}
 
 
 So they shall bring out all thy wives and thy children to the Kasdim: and thou shalt not escape out of their hand, but shalt be taken by the hand of the king of Bavel: and thou shalt cause this city to be burned with fire.
@@ -10852,7 +10852,7 @@ But if the princes hear that I have talked with thee, and they come to thee, and
 [https://torahapp.org/share/book/Jeremiah/r/38:26](https://torahapp.org/share/book/Jeremiah/r/38:26)
 
 
-וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם מַפִּיל־אֲנִ֥י תְחִנָּתִ֖י לִפְנֵ֣י הַמֶּ֑לֶךְ לְבִלְתִּ֧י הֲשִׁיבֵ֛נִי בֵּ֥ית יְהוֹנָתָ֖ן לָמ֥וּת שָֽׁם׃{פ}
+וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם מַפִּיל־אֲנִ֥י תְחִנָּתִ֖י לִפְנֵ֣י הַמֶּ֑לֶךְ לְבִלְתִּ֧י הֲשִׁיבֵ֛נִי בֵּ֥ית יְהוֹנָתָ֖ן לָמ֥וּת שָֽׁם׃ {פ}
 
 
 then thou shalt say to them, I presented my supplication before the king, that he would not cause me to return to Yonatan’s house, to die there.
@@ -10874,7 +10874,7 @@ Then all the princes came to Yirmeyahu and asked him: and he told them according
 [https://torahapp.org/share/book/Jeremiah/r/38:28](https://torahapp.org/share/book/Jeremiah/r/38:28)
 
 
-וַיֵּ֤שֶׁב יִרְמְיָ֙הוּ֙ בַּחֲצַ֣ר הַמַּטָּרָ֔ה עַד־י֖וֹם אֲשֶׁר־נִלְכְּדָ֣ה יְרוּשָׁלָ֑͏ִם{ס}וְהָיָ֕ה כַּאֲשֶׁ֥ר נִלְכְּדָ֖ה יְרוּשָׁלָֽ͏ִם׃
+וַיֵּ֤שֶׁב יִרְמְיָ֙הוּ֙ בַּחֲצַ֣ר הַמַּטָּרָ֔ה עַד־י֖וֹם אֲשֶׁר־נִלְכְּדָ֣ה יְרוּשָׁלָ֑͏ִם {ס} וְהָיָ֕ה כַּאֲשֶׁ֥ר נִלְכְּדָ֖ה יְרוּשָׁלָֽ͏ִם׃
 
 
 So Yirmeyahu remained in the court of the guard until the day that Yerushalayim was taken: And he was there when Yerushalayim was taken.
@@ -10921,7 +10921,7 @@ And all the princes of the king of Bavel, came in, and sat in the middle gate, n
 [https://torahapp.org/share/book/Jeremiah/r/39:4](https://torahapp.org/share/book/Jeremiah/r/39:4)
 
 
-וַיְהִ֡י כַּאֲשֶׁ֣ר רָ֠אָ֠ם צִדְקִיָּ֨הוּ מֶלֶךְ־יְהוּדָ֜ה וְכֹ֣ל**׀** אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַֽ֠יִּבְרְח֠וּ וַיֵּצְא֨וּ לַ֤יְלָה מִן־הָעִיר֙ דֶּ֚רֶךְ גַּ֣ן הַמֶּ֔לֶךְ בְּשַׁ֖עַר בֵּ֣ין הַחֹמֹתָ֑יִם וַיֵּצֵ֖א דֶּ֥רֶךְ הָעֲרָבָֽה׃
+וַיְהִ֡י כַּאֲשֶׁ֣ר רָ֠אָ֠ם צִדְקִיָּ֨הוּ מֶלֶךְ־יְהוּדָ֜ה וְכֹ֣ל **׀** אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַֽ֠יִּבְרְח֠וּ וַיֵּצְא֨וּ לַ֤יְלָה מִן־הָעִיר֙ דֶּ֚רֶךְ גַּ֣ן הַמֶּ֔לֶךְ בְּשַׁ֖עַר בֵּ֣ין הַחֹמֹתָ֑יִם וַיֵּצֵ֖א דֶּ֥רֶךְ הָעֲרָבָֽה׃
 
 
 And it came to pass, that when Żidqiyyahu the king of Yehuda, and all the men of war saw them, then they fled, and went out of the city by night, by the way of the king’s garden, by the gate between the two walls: and he went out the way of the Arava.
@@ -11031,7 +11031,7 @@ Then sent Nevuzar᾽adan the captain of the guard, and Nevushazban, the Rav-sari
 [https://torahapp.org/share/book/Jeremiah/r/39:14](https://torahapp.org/share/book/Jeremiah/r/39:14)
 
 
-וַיִּשְׁלְחוּ֩ וַיִּקְח֨וּ אֶֽת־יִרְמְיָ֜הוּ מֵחֲצַ֣ר הַמַּטָּרָ֗ה וַיִּתְּנ֤וּ אֹתוֹ֙ אֶל־גְּדַלְיָ֙הוּ֙ בֶּן־אֲחִיקָ֣ם בֶּן־שָׁפָ֔ן לְהוֹצִאֵ֖הוּ אֶל־הַבָּ֑יִת וַיֵּ֖שֶׁב בְּת֥וֹךְ הָעָֽם׃{ס}
+וַיִּשְׁלְחוּ֩ וַיִּקְח֨וּ אֶֽת־יִרְמְיָ֜הוּ מֵחֲצַ֣ר הַמַּטָּרָ֗ה וַיִּתְּנ֤וּ אֹתוֹ֙ אֶל־גְּדַלְיָ֙הוּ֙ בֶּן־אֲחִיקָ֣ם בֶּן־שָׁפָ֔ן לְהוֹצִאֵ֖הוּ אֶל־הַבָּ֑יִת וַיֵּ֖שֶׁב בְּת֥וֹךְ הָעָֽם׃ {ס}
 
 
 and they sent, and took Yirmeyahu out of the court of the guard, and committed him to Gedalyahu the son of Aĥiqam the son of Shafan, that he should carry him home: so he dwelt among the people.
@@ -11075,7 +11075,7 @@ But I will deliver thee on that day, says the Lord: and thou shalt not be given 
 [https://torahapp.org/share/book/Jeremiah/r/39:18](https://torahapp.org/share/book/Jeremiah/r/39:18)
 
 
-כִּ֤י מַלֵּט֙ אֲמַלֶּטְךָ֔ וּבַחֶ֖רֶב לֹ֣א תִפֹּ֑ל וְהָיְתָ֨ה לְךָ֤ נַפְשְׁךָ֙ לְשָׁלָ֔ל כִּֽי־בָטַ֥חְתָּ בִּ֖י נְאֻם־יְהֹוָֽה׃{פ}
+כִּ֤י מַלֵּט֙ אֲמַלֶּטְךָ֔ וּבַחֶ֖רֶב לֹ֣א תִפֹּ֑ל וְהָיְתָ֨ה לְךָ֤ נַפְשְׁךָ֙ לְשָׁלָ֔ל כִּֽי־בָטַ֥חְתָּ בִּ֖י נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 for I will surely deliver thee, and thou shalt not fall by the sword, but thy life shall be for a prey to thee: because thou hast put thy trust in me, says the Lord.
@@ -11089,7 +11089,7 @@ for I will surely deliver thee, and thou shalt not fall by the sword, but thy li
 [https://torahapp.org/share/book/Jeremiah/r/40:1](https://torahapp.org/share/book/Jeremiah/r/40:1)
 
 
-הַדָּבָ֞ר אֲשֶׁר־הָיָ֤ה אֶֽל־יִרְמְיָ֙הוּ֙ מֵאֵ֣ת יְהֹוָ֔ה אַחַ֣ר**׀** שַׁלַּ֣ח אֹת֗וֹ נְבוּזַרְאֲדָ֛ן רַב־טַבָּחִ֖ים מִן־הָרָמָ֑ה בְּקַחְתּ֣וֹ אֹת֗וֹ וְהֽוּא־אָס֤וּר בָּֽאזִקִּים֙ בְּת֨וֹךְ כׇּל־גָּל֤וּת יְרוּשָׁלַ֙͏ִם֙ וִֽיהוּדָ֔ה הַמֻּגְלִ֖ים בָּבֶֽלָה׃
+הַדָּבָ֞ר אֲשֶׁר־הָיָ֤ה אֶֽל־יִרְמְיָ֙הוּ֙ מֵאֵ֣ת יְהֹוָ֔ה אַחַ֣ר **׀** שַׁלַּ֣ח אֹת֗וֹ נְבוּזַרְאֲדָ֛ן רַב־טַבָּחִ֖ים מִן־הָרָמָ֑ה בְּקַחְתּ֣וֹ אֹת֗וֹ וְהֽוּא־אָס֤וּר בָּֽאזִקִּים֙ בְּת֨וֹךְ כׇּל־גָּל֤וּת יְרוּשָׁלַ֙͏ִם֙ וִֽיהוּדָ֔ה הַמֻּגְלִ֖ים בָּבֶֽלָה׃
 
 
 The word that came to Yirmeyahu from the Lord, after Nevuzar᾽adan the captain of the guard had let him go from Rama, when he had taken him bound as he was in chains among all the exiles of Yerushalayim and Yehuda who were carried away as exiles to Bavel.
@@ -11144,7 +11144,7 @@ And now, behold, I release thee this day from the chains which were upon thy han
 [https://torahapp.org/share/book/Jeremiah/r/40:6](https://torahapp.org/share/book/Jeremiah/r/40:6)
 
 
-וַיָּבֹ֧א יִרְמְיָ֛הוּ אֶל־גְּדַלְיָ֥ה בֶן־אֲחִיקָ֖ם הַמִּצְפָּ֑תָה וַיֵּ֤שֶׁב אִתּוֹ֙ בְּת֣וֹךְ הָעָ֔ם הַנִּשְׁאָרִ֖ים בָּאָֽרֶץ׃{פ}
+וַיָּבֹ֧א יִרְמְיָ֛הוּ אֶל־גְּדַלְיָ֥ה בֶן־אֲחִיקָ֖ם הַמִּצְפָּ֑תָה וַיֵּ֤שֶׁב אִתּוֹ֙ בְּת֣וֹךְ הָעָ֔ם הַנִּשְׁאָרִ֖ים בָּאָֽרֶץ׃ {פ}
 
 
 Then Yirmeyahu went to Gedalya the son of Aĥiqam to Miżpa; and dwelt with him among the people that were left in the land.
@@ -11155,7 +11155,7 @@ Then Yirmeyahu went to Gedalya the son of Aĥiqam to Miżpa; and dwelt with him 
 [https://torahapp.org/share/book/Jeremiah/r/40:7](https://torahapp.org/share/book/Jeremiah/r/40:7)
 
 
-וַיִּשְׁמְעוּ֩ כׇל־שָׂרֵ֨י הַחֲיָלִ֜ים אֲשֶׁ֣ר בַּשָּׂדֶ֗ה הֵ֚מָּה וְאַנְשֵׁיהֶ֔ם כִּֽי־הִפְקִ֧יד מֶלֶךְ־בָּבֶ֛ל אֶת־גְּדַלְיָ֥הוּ בֶן־אֲחִיקָ֖ם בָּאָ֑רֶץ וְכִ֣י**׀** הִפְקִ֣יד אִתּ֗וֹ אֲנָשִׁ֤ים וְנָשִׁים֙ וָטָ֔ף וּמִדַּלַּ֣ת הָאָ֔רֶץ מֵאֲשֶׁ֥ר לֹא־הׇגְל֖וּ בָּבֶֽלָה׃
+וַיִּשְׁמְעוּ֩ כׇל־שָׂרֵ֨י הַחֲיָלִ֜ים אֲשֶׁ֣ר בַּשָּׂדֶ֗ה הֵ֚מָּה וְאַנְשֵׁיהֶ֔ם כִּֽי־הִפְקִ֧יד מֶלֶךְ־בָּבֶ֛ל אֶת־גְּדַלְיָ֥הוּ בֶן־אֲחִיקָ֖ם בָּאָ֑רֶץ וְכִ֣י **׀** הִפְקִ֣יד אִתּ֗וֹ אֲנָשִׁ֤ים וְנָשִׁים֙ וָטָ֔ף וּמִדַּלַּ֣ת הָאָ֔רֶץ מֵאֲשֶׁ֥ר לֹא־הׇגְל֖וּ בָּבֶֽלָה׃
 
 
 Now when all the captains of the forces which were in the fields, they and their men, heard that the king of Bavel had made Gedalya the son of Aĥiqam governor in the land, and had committed to him men, and women, and children, and of the poor of the land, of them that were not carried away captive to Bavel;
@@ -11166,7 +11166,7 @@ Now when all the captains of the forces which were in the fields, they and their
 [https://torahapp.org/share/book/Jeremiah/r/40:8](https://torahapp.org/share/book/Jeremiah/r/40:8)
 
 
-וַיָּבֹ֥אוּ אֶל־גְּדַלְיָ֖ה הַמִּצְפָּ֑תָה וְיִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֡הוּ וְיוֹחָנָ֣ן וְיוֹנָתָ֣ן בְּנֵֽי־קָ֠רֵ֠חַ וּשְׂרָיָ֨ה בֶן־תַּנְחֻ֜מֶת וּבְנֵ֣י**׀** (עופי) [עֵיפַ֣י] הַנְּטֹפָתִ֗י וִֽיזַנְיָ֙הוּ֙ בֶּן־הַמַּ֣עֲכָתִ֔י הֵ֖מָּה וְאַנְשֵׁיהֶֽם׃
+וַיָּבֹ֥אוּ אֶל־גְּדַלְיָ֖ה הַמִּצְפָּ֑תָה וְיִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֡הוּ וְיוֹחָנָ֣ן וְיוֹנָתָ֣ן בְּנֵֽי־קָ֠רֵ֠חַ וּשְׂרָיָ֨ה בֶן־תַּנְחֻ֜מֶת וּבְנֵ֣י **׀** (עופי) [עֵיפַ֣י] הַנְּטֹפָתִ֗י וִֽיזַנְיָ֙הוּ֙ בֶּן־הַמַּ֣עֲכָתִ֔י הֵ֖מָּה וְאַנְשֵׁיהֶֽם׃
 
 
 then they came to Gedalya to Miżpa, namely, Yishma᾽el the son of Netanyahu, and Yoĥanan and Yonatan the sons of Qareaĥ, and Seraya the son of Tanĥumet, and the sons of ῾Efay the Netofatite, and Yezanyahu the son of the Ma῾akhatite, they and their men.
@@ -11199,7 +11199,7 @@ As for me, behold, I will dwell at Miżpa to stand before the Kasdim who will co
 [https://torahapp.org/share/book/Jeremiah/r/40:11](https://torahapp.org/share/book/Jeremiah/r/40:11)
 
 
-וְגַ֣ם כׇּֽל־הַיְּהוּדִ֡ים אֲשֶׁר־בְּמוֹאָ֣ב**׀** וּבִבְנֵֽי־עַמּ֨וֹן וּבֶאֱד֜וֹם וַאֲשֶׁ֤ר בְּכׇל־הָֽאֲרָצוֹת֙ שָֽׁמְע֔וּ כִּֽי־נָתַ֧ן מֶלֶךְ־בָּבֶ֛ל שְׁאֵרִ֖ית לִיהוּדָ֑ה וְכִי֙ הִפְקִ֣יד עֲלֵיהֶ֔ם אֶת־גְּדַלְיָ֖הוּ בֶּן־אֲחִיקָ֥ם בֶּן־שָׁפָֽן׃
+וְגַ֣ם כׇּֽל־הַיְּהוּדִ֡ים אֲשֶׁר־בְּמוֹאָ֣ב **׀** וּבִבְנֵֽי־עַמּ֨וֹן וּבֶאֱד֜וֹם וַאֲשֶׁ֤ר בְּכׇל־הָֽאֲרָצוֹת֙ שָֽׁמְע֔וּ כִּֽי־נָתַ֧ן מֶלֶךְ־בָּבֶ֛ל שְׁאֵרִ֖ית לִיהוּדָ֑ה וְכִי֙ הִפְקִ֣יד עֲלֵיהֶ֔ם אֶת־גְּדַלְיָ֖הוּ בֶּן־אֲחִיקָ֥ם בֶּן־שָׁפָֽן׃
 
 
 Likewise when all the men of Yehuda that were in Mo᾽av, and among the children of ῾Ammon, and in Edom, and that were in all the countries, heard that the king of Bavel had left a remnant of Yehuda, and that he had set over them Gedalyahu the son of Aĥiqam the son of Shafan;
@@ -11210,7 +11210,7 @@ Likewise when all the men of Yehuda that were in Mo᾽av, and among the children
 [https://torahapp.org/share/book/Jeremiah/r/40:12](https://torahapp.org/share/book/Jeremiah/r/40:12)
 
 
-וַיָּשֻׁ֣בוּ כׇל־הַיְּהוּדִ֗ים מִכׇּל־הַמְּקֹמוֹת֙ אֲשֶׁ֣ר נִדְּחוּ־שָׁ֔ם וַיָּבֹ֧אוּ אֶרֶץ־יְהוּדָ֛ה אֶל־גְּדַלְיָ֖הוּ הַמִּצְפָּ֑תָה וַיַּאַסְפ֛וּ יַ֥יִן וָקַ֖יִץ הַרְבֵּ֥ה מְאֹֽד׃{ס}
+וַיָּשֻׁ֣בוּ כׇל־הַיְּהוּדִ֗ים מִכׇּל־הַמְּקֹמוֹת֙ אֲשֶׁ֣ר נִדְּחוּ־שָׁ֔ם וַיָּבֹ֧אוּ אֶרֶץ־יְהוּדָ֛ה אֶל־גְּדַלְיָ֖הוּ הַמִּצְפָּ֑תָה וַיַּאַסְפ֛וּ יַ֥יִן וָקַ֖יִץ הַרְבֵּ֥ה מְאֹֽד׃ {ס}
 
 
 then all the men of Yehuda returned out of all places unto which they were driven, and came to the land of Yehuda, to Gedalyahu, to Miżpa, and gathered a great abundance of wine and summer fruits.
@@ -11232,7 +11232,7 @@ Moreover Yoĥanan the son of Qareaĥ, and all the captains of the forces that we
 [https://torahapp.org/share/book/Jeremiah/r/40:14](https://torahapp.org/share/book/Jeremiah/r/40:14)
 
 
-וַיֹּאמְר֣וּ אֵלָ֗יו הֲיָדֹ֤עַ תֵּדַע֙ כִּ֞י בַּעֲלִ֣יס**׀** מֶ֣לֶךְ בְּנֵֽי־עַמּ֗וֹן שָׁלַח֙ אֶת־יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֔ה לְהַכֹּתְךָ֖ נָ֑פֶשׁ וְלֹא־הֶאֱמִ֣ין לָהֶ֔ם גְּדַלְיָ֖הוּ בֶּן־אֲחִיקָֽם׃
+וַיֹּאמְר֣וּ אֵלָ֗יו הֲיָדֹ֤עַ תֵּדַע֙ כִּ֞י בַּעֲלִ֣יס **׀** מֶ֣לֶךְ בְּנֵֽי־עַמּ֗וֹן שָׁלַח֙ אֶת־יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֔ה לְהַכֹּתְךָ֖ נָ֑פֶשׁ וְלֹא־הֶאֱמִ֣ין לָהֶ֔ם גְּדַלְיָ֖הוּ בֶּן־אֲחִיקָֽם׃
 
 
 and said to him, Dost thou certainly know that Ba῾alis the king of the children of ῾Ammon has sent Yishma᾽el the son of Netanya to slay thee? But Gedalyahu the son of Aĥiqam did not believe them.
@@ -11254,7 +11254,7 @@ Then Yoĥanan the son of Qareaĥ spoke to Gedalyahu in Miżpa secretly, saying, 
 [https://torahapp.org/share/book/Jeremiah/r/40:16](https://torahapp.org/share/book/Jeremiah/r/40:16)
 
 
-וַיֹּ֨אמֶר גְּדַלְיָ֤הוּ בֶן־אֲחִיקָם֙ אֶל־יוֹחָנָ֣ן בֶּן־קָרֵ֔חַ אַֽל־[תַּעֲשֵׂ֖ה] (תעש) אֶת־הַדָּבָ֣ר הַזֶּ֑ה כִּי־שֶׁ֛קֶר אַתָּ֥ה דֹבֵ֖ר אֶל־יִשְׁמָעֵֽאל׃{פ}
+וַיֹּ֨אמֶר גְּדַלְיָ֤הוּ בֶן־אֲחִיקָם֙ אֶל־יוֹחָנָ֣ן בֶּן־קָרֵ֔חַ אַֽל־[תַּעֲשֵׂ֖ה] (תעש) אֶת־הַדָּבָ֣ר הַזֶּ֑ה כִּי־שֶׁ֛קֶר אַתָּ֥ה דֹבֵ֖ר אֶל־יִשְׁמָעֵֽאל׃ {פ}
 
 
 But Gedalyahu the son of Aĥiqam said to Yoĥanan the son of Qareaĥ, Thou shalt not do this thing: for thou speakest falsely of Yishma᾽el.
@@ -11268,7 +11268,7 @@ But Gedalyahu the son of Aĥiqam said to Yoĥanan the son of Qareaĥ, Thou shalt
 [https://torahapp.org/share/book/Jeremiah/r/41:1](https://torahapp.org/share/book/Jeremiah/r/41:1)
 
 
-וַיְהִ֣י**׀** בַּחֹ֣דֶשׁ הַשְּׁבִיעִ֗י בָּ֣א יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֣ה בֶן־אֱלִישָׁמָ֣ע מִזֶּ֣רַע הַ֠מְּלוּכָ֠ה וְרַבֵּ֨י הַמֶּ֜לֶךְ וַעֲשָׂרָ֨ה אֲנָשִׁ֥ים אִתּ֛וֹ אֶל־גְּדַלְיָ֥הוּ בֶן־אֲחִיקָ֖ם הַמִּצְפָּ֑תָה וַיֹּ֨אכְלוּ שָׁ֥ם לֶ֛חֶם יַחְדָּ֖ו בַּמִּצְפָּֽה׃
+וַיְהִ֣י **׀** בַּחֹ֣דֶשׁ הַשְּׁבִיעִ֗י בָּ֣א יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֣ה בֶן־אֱלִישָׁמָ֣ע מִזֶּ֣רַע הַ֠מְּלוּכָ֠ה וְרַבֵּ֨י הַמֶּ֜לֶךְ וַעֲשָׂרָ֨ה אֲנָשִׁ֥ים אִתּ֛וֹ אֶל־גְּדַלְיָ֥הוּ בֶן־אֲחִיקָ֖ם הַמִּצְפָּ֑תָה וַיֹּ֨אכְלוּ שָׁ֥ם לֶ֛חֶם יַחְדָּ֖ו בַּמִּצְפָּֽה׃
 
 
 Now it came to pass in the seventh month, that Yishma᾽el the son of Netanya the son of Elishama, of the seed royal, and some of the chief officers of the king, and ten men with him, came to Gedalyahu the son of Aĥiqam to Miżpa; and there they did eat bread together in Miżpa.
@@ -11279,7 +11279,7 @@ Now it came to pass in the seventh month, that Yishma᾽el the son of Netanya th
 [https://torahapp.org/share/book/Jeremiah/r/41:2](https://torahapp.org/share/book/Jeremiah/r/41:2)
 
 
-וַיָּ֩קׇם֩ יִשְׁמָעֵ֨אל בֶּן־נְתַנְיָ֜ה וַעֲשֶׂ֥רֶת הָאֲנָשִׁ֣ים**׀** אֲשֶׁר־הָי֣וּ אִתּ֗וֹ וַ֠יַּכּ֠וּ אֶת־גְּדַלְיָ֨הוּ בֶן־אֲחִיקָ֧ם בֶּן־שָׁפָ֛ן בַּחֶ֖רֶב וַיָּ֣מֶת אֹת֑וֹ אֲשֶׁר־הִפְקִ֥יד מֶלֶךְ־בָּבֶ֖ל בָּאָֽרֶץ׃
+וַיָּ֩קׇם֩ יִשְׁמָעֵ֨אל בֶּן־נְתַנְיָ֜ה וַעֲשֶׂ֥רֶת הָאֲנָשִׁ֣ים **׀** אֲשֶׁר־הָי֣וּ אִתּ֗וֹ וַ֠יַּכּ֠וּ אֶת־גְּדַלְיָ֨הוּ בֶן־אֲחִיקָ֧ם בֶּן־שָׁפָ֛ן בַּחֶ֖רֶב וַיָּ֣מֶת אֹת֑וֹ אֲשֶׁר־הִפְקִ֥יד מֶלֶךְ־בָּבֶ֖ל בָּאָֽרֶץ׃
 
 
 Then Yishma᾽el the son of Netanya and the ten men that were with him arose, and struck Gedalyahu the son of Aĥiqam the son of Shafan with the sword, and slew him, whom the king of Bavel had made governor over the land.
@@ -11356,7 +11356,7 @@ But ten men were found among them that said to Yishma᾽el, Slay us not: for we 
 [https://torahapp.org/share/book/Jeremiah/r/41:9](https://torahapp.org/share/book/Jeremiah/r/41:9)
 
 
-וְהַבּ֗וֹר אֲשֶׁר֩ הִשְׁלִ֨יךְ שָׁ֤ם יִשְׁמָעֵאל֙ אֵ֣ת**׀** כׇּל־פִּגְרֵ֣י הָאֲנָשִׁ֗ים אֲשֶׁ֤ר הִכָּה֙ בְּיַד־גְּדַלְיָ֔הוּ ה֗וּא אֲשֶׁ֤ר עָשָׂה֙ הַמֶּ֣לֶךְ אָסָ֔א מִפְּנֵ֖י בַּעְשָׁ֣א מֶלֶךְ־יִשְׂרָאֵ֑ל אֹת֗וֹ מִלֵּ֛א יִשְׁמָעֵ֥אל בֶּן־נְתַנְיָ֖הוּ חֲלָלִֽים׃
+וְהַבּ֗וֹר אֲשֶׁר֩ הִשְׁלִ֨יךְ שָׁ֤ם יִשְׁמָעֵאל֙ אֵ֣ת **׀** כׇּל־פִּגְרֵ֣י הָאֲנָשִׁ֗ים אֲשֶׁ֤ר הִכָּה֙ בְּיַד־גְּדַלְיָ֔הוּ ה֗וּא אֲשֶׁ֤ר עָשָׂה֙ הַמֶּ֣לֶךְ אָסָ֔א מִפְּנֵ֖י בַּעְשָׁ֣א מֶלֶךְ־יִשְׂרָאֵ֑ל אֹת֗וֹ מִלֵּ֛א יִשְׁמָעֵ֥אל בֶּן־נְתַנְיָ֖הוּ חֲלָלִֽים׃
 
 
 Now the pit wherein into which Yishma᾽el had cast all the dead bodies of the men, whom he had slain because of Gedalyahu, was that which Asa the king had made for fear of Ba῾sha king of Yisra᾽el: and Yishma᾽el the son of Netanyahu filled it with the slain.
@@ -11367,7 +11367,7 @@ Now the pit wherein into which Yishma᾽el had cast all the dead bodies of the m
 [https://torahapp.org/share/book/Jeremiah/r/41:10](https://torahapp.org/share/book/Jeremiah/r/41:10)
 
 
-וַיִּ֣שְׁבְּ׀יִ֠שְׁמָעֵ֠אל אֶת־כׇּל־שְׁאֵרִ֨ית הָעָ֜ם אֲשֶׁ֣ר בַּמִּצְפָּ֗ה אֶת־בְּנ֤וֹת הַמֶּ֙לֶךְ֙ וְאֶת־כׇּל־הָעָם֙ הַנִּשְׁאָרִ֣ים בַּמִּצְפָּ֔ה אֲשֶׁ֣ר הִפְקִ֗יד נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים אֶת־גְּדַלְיָ֖הוּ בֶּן־אֲחִיקָ֑ם וַיִּשְׁבֵּם֙ יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֔ה וַיֵּ֕לֶךְ לַעֲבֹ֖ר אֶל־בְּנֵ֥י עַמּֽוֹן׃{ס}
+וַיִּ֣שְׁבְּ ׀ יִ֠שְׁמָעֵ֠אל אֶת־כׇּל־שְׁאֵרִ֨ית הָעָ֜ם אֲשֶׁ֣ר בַּמִּצְפָּ֗ה אֶת־בְּנ֤וֹת הַמֶּ֙לֶךְ֙ וְאֶת־כׇּל־הָעָם֙ הַנִּשְׁאָרִ֣ים בַּמִּצְפָּ֔ה אֲשֶׁ֣ר הִפְקִ֗יד נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים אֶת־גְּדַלְיָ֖הוּ בֶּן־אֲחִיקָ֑ם וַיִּשְׁבֵּם֙ יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֔ה וַיֵּ֕לֶךְ לַעֲבֹ֖ר אֶל־בְּנֵ֥י עַמּֽוֹן׃ {ס}
 
 
 Then Yishma᾽el carried away captive all the residue of the people that were in Miżpa, the king’s daughters, and all the people that remained in Miżpa, whom Nevuzar᾽adan the captain of the guard had committed to Gedalyahu the son of Aĥiqam: and Yishma᾽el the son of Netanya carried them away captive, and departed to go over to the children of ῾Ammon.
@@ -11422,7 +11422,7 @@ So all the people that Yishma᾽el had carried away captive from Miżpa turned a
 [https://torahapp.org/share/book/Jeremiah/r/41:15](https://torahapp.org/share/book/Jeremiah/r/41:15)
 
 
-וְיִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֗ה נִמְלַט֙ בִּשְׁמֹנָ֣ה אֲנָשִׁ֔ים מִפְּנֵ֖י יוֹחָנָ֑ן וַיֵּ֖לֶךְ אֶל־בְּנֵ֥י עַמּֽוֹן׃{ס}
+וְיִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֗ה נִמְלַט֙ בִּשְׁמֹנָ֣ה אֲנָשִׁ֔ים מִפְּנֵ֖י יוֹחָנָ֑ן וַיֵּ֖לֶךְ אֶל־בְּנֵ֥י עַמּֽוֹן׃ {ס}
 
 
 But Yishma᾽el the son of Netanya escaped from Yoĥanan with eight men, and went to the children of ‘Ammon.
@@ -11455,7 +11455,7 @@ and they departed, and dwelt in Gerut-kimaham, which is by Bet-leĥem, to go to 
 [https://torahapp.org/share/book/Jeremiah/r/41:18](https://torahapp.org/share/book/Jeremiah/r/41:18)
 
 
-מִפְּנֵי֙ הַכַּשְׂדִּ֔ים כִּ֥י יָֽרְא֖וּ מִפְּנֵיהֶ֑ם כִּֽי־הִכָּ֞ה יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֗ה אֶת־גְּדַלְיָ֙הוּ֙ בֶּן־אֲחִיקָ֔ם אֲשֶׁר־הִפְקִ֥יד מֶלֶךְ־בָּבֶ֖ל בָּאָֽרֶץ׃{פ}
+מִפְּנֵי֙ הַכַּשְׂדִּ֔ים כִּ֥י יָֽרְא֖וּ מִפְּנֵיהֶ֑ם כִּֽי־הִכָּ֞ה יִשְׁמָעֵ֣אל בֶּן־נְתַנְיָ֗ה אֶת־גְּדַלְיָ֙הוּ֙ בֶּן־אֲחִיקָ֔ם אֲשֶׁר־הִפְקִ֥יד מֶלֶךְ־בָּבֶ֖ל בָּאָֽרֶץ׃ {פ}
 
 
 because of the Kasdim: for they were afraid of them, because of Yishma᾽el the son of Netanya had slain Gedalyahu the son of Aĥiqam, whom the king of Bavel had made governor over the land.
@@ -11524,7 +11524,7 @@ Then they said to Yirmeyahu, The Lord be a true and faithful witness between us,
 [https://torahapp.org/share/book/Jeremiah/r/42:6](https://torahapp.org/share/book/Jeremiah/r/42:6)
 
 
-אִם־ט֣וֹב וְאִם־רָ֔ע בְּק֣וֹל**׀** יְהֹוָ֣ה אֱלֹהֵ֗ינוּ אֲשֶׁ֨ר (אנו) [אֲנַ֜חְנוּ] שֹׁלְחִ֥ים אֹתְךָ֛ אֵלָ֖יו נִשְׁמָ֑ע לְמַ֙עַן֙ אֲשֶׁ֣ר יִֽיטַב־לָ֔נוּ כִּ֣י נִשְׁמַ֔ע בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵֽינוּ׃{פ}
+אִם־ט֣וֹב וְאִם־רָ֔ע בְּק֣וֹל **׀** יְהֹוָ֣ה אֱלֹהֵ֗ינוּ אֲשֶׁ֨ר (אנו) [אֲנַ֜חְנוּ] שֹׁלְחִ֥ים אֹתְךָ֛ אֵלָ֖יו נִשְׁמָ֑ע לְמַ֙עַן֙ אֲשֶׁ֣ר יִֽיטַב־לָ֔נוּ כִּ֣י נִשְׁמַ֔ע בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ {פ}
 
 
 Whether it be good, or whether it be evil, we will obey the voice of the Lord our God, to whom we send thee; that it may be well with us, when we obey the voice of the Lord our God.
@@ -11634,7 +11634,7 @@ and now therefore hear the word of the Lord, you remnant of Yehuda; thus says th
 [https://torahapp.org/share/book/Jeremiah/r/42:16](https://torahapp.org/share/book/Jeremiah/r/42:16)
 
 
-וְהָיְתָ֣ה הַחֶ֗רֶב אֲשֶׁ֤ר אַתֶּם֙ יְרֵאִ֣ים מִמֶּ֔נָּה שָׁ֛ם תַּשִּׂ֥יג אֶתְכֶ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם וְהָרָעָ֞ב אֲשֶׁר־אַתֶּ֣ם**׀** דֹּאֲגִ֣ים מִמֶּ֗נּוּ שָׁ֣ם יִדְבַּ֧ק אַחֲרֵיכֶ֛ם מִצְרַ֖יִם וְשָׁ֥ם תָּמֻֽתוּ׃
+וְהָיְתָ֣ה הַחֶ֗רֶב אֲשֶׁ֤ר אַתֶּם֙ יְרֵאִ֣ים מִמֶּ֔נָּה שָׁ֛ם תַּשִּׂ֥יג אֶתְכֶ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם וְהָרָעָ֞ב אֲשֶׁר־אַתֶּ֣ם **׀** דֹּאֲגִ֣ים מִמֶּ֗נּוּ שָׁ֣ם יִדְבַּ֧ק אַחֲרֵיכֶ֛ם מִצְרַ֖יִם וְשָׁ֥ם תָּמֻֽתוּ׃
 
 
 then it shall come to pass, that the sword, which you feared, shall overtake you there in the land of Miżrayim, and the famine, of which you were afraid, shall follow close after you there in Miżrayim; and there you shall die.
@@ -11700,7 +11700,7 @@ And now I have this day declared it to you; but you have not obeyed the voice of
 [https://torahapp.org/share/book/Jeremiah/r/42:22](https://torahapp.org/share/book/Jeremiah/r/42:22)
 
 
-וְעַתָּה֙ יָדֹ֣עַ תֵּדְע֔וּ כִּ֗י בַּחֶ֛רֶב בָּרָעָ֥ב וּבַדֶּ֖בֶר תָּמ֑וּתוּ בַּמָּקוֹם֙ אֲשֶׁ֣ר חֲפַצְתֶּ֔ם לָב֖וֹא לָג֥וּר שָֽׁם׃{ס}
+וְעַתָּה֙ יָדֹ֣עַ תֵּדְע֔וּ כִּ֗י בַּחֶ֛רֶב בָּרָעָ֥ב וּבַדֶּ֖בֶר תָּמ֑וּתוּ בַּמָּקוֹם֙ אֲשֶׁ֣ר חֲפַצְתֶּ֔ם לָב֖וֹא לָג֥וּר שָֽׁם׃ {ס}
 
 
 Now therefore know certainly that you shall die by the sword, by the famine, and by the pestilence, in the place where you desire to go and to sojourn.
@@ -11714,7 +11714,7 @@ Now therefore know certainly that you shall die by the sword, by the famine, and
 [https://torahapp.org/share/book/Jeremiah/r/43:1](https://torahapp.org/share/book/Jeremiah/r/43:1)
 
 
-וַיְהִי֩ כְּכַלּ֨וֹת יִרְמְיָ֜הוּ לְדַבֵּ֣ר אֶל־כׇּל־הָעָ֗ם אֶת־כׇּל־דִּבְרֵי֙ יְהֹוָ֣ה אֱלֹהֵיהֶ֔ם אֲשֶׁ֧ר שְׁלָח֛וֹ יְהֹוָ֥ה אֱלֹהֵיהֶ֖ם אֲלֵיהֶ֑ם אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃{ס}
+וַיְהִי֩ כְּכַלּ֨וֹת יִרְמְיָ֜הוּ לְדַבֵּ֣ר אֶל־כׇּל־הָעָ֗ם אֶת־כׇּל־דִּבְרֵי֙ יְהֹוָ֣ה אֱלֹהֵיהֶ֔ם אֲשֶׁ֧ר שְׁלָח֛וֹ יְהֹוָ֥ה אֱלֹהֵיהֶ֖ם אֲלֵיהֶ֑ם אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃ {ס}
 
 
 And it came to pass, that when Yirmeyahu had made an end of speaking to all the people all the words of the Lord their God, for which the Lord their God had sent him to them, all these words,
@@ -11780,7 +11780,7 @@ men, and women, and children, and the king’s daughters, and every person that 
 [https://torahapp.org/share/book/Jeremiah/r/43:7](https://torahapp.org/share/book/Jeremiah/r/43:7)
 
 
-וַיָּבֹ֙אוּ֙ אֶ֣רֶץ מִצְרַ֔יִם כִּ֛י לֹ֥א שָׁמְע֖וּ בְּק֣וֹל יְהֹוָ֑ה וַיָּבֹ֖אוּ עַד־תַּחְפַּנְחֵֽס׃{ס}
+וַיָּבֹ֙אוּ֙ אֶ֣רֶץ מִצְרַ֔יִם כִּ֛י לֹ֥א שָׁמְע֖וּ בְּק֣וֹל יְהֹוָ֑ה וַיָּבֹ֖אוּ עַד־תַּחְפַּנְחֵֽס׃ {ס}
 
 
 And they came into the land of Miżrayim: for they did not obey the voice of the Lord: thus they came to Taĥpanĥes.
@@ -11846,7 +11846,7 @@ And I will kindle a fire in the houses of the gods of Miżrayim, and he shall bu
 [https://torahapp.org/share/book/Jeremiah/r/43:13](https://torahapp.org/share/book/Jeremiah/r/43:13)
 
 
-וְשִׁבַּ֗ר אֶֽת־מַצְּבוֹת֙ בֵּ֣ית שֶׁ֔מֶשׁ אֲשֶׁ֖ר בְּאֶ֣רֶץ מִצְרָ֑יִם וְאֶת־בָּתֵּ֥י אֱלֹהֵֽי־מִצְרַ֖יִם יִשְׂרֹ֥ף בָּאֵֽשׁ׃{פ}
+וְשִׁבַּ֗ר אֶֽת־מַצְּבוֹת֙ בֵּ֣ית שֶׁ֔מֶשׁ אֲשֶׁ֖ר בְּאֶ֣רֶץ מִצְרָ֑יִם וְאֶת־בָּתֵּ֥י אֱלֹהֵֽי־מִצְרַ֖יִם יִשְׂרֹ֥ף בָּאֵֽשׁ׃ {פ}
 
 
 And he shall break up the pillars of Bet-Shemesh, that are in the land of Miż­rayim; and he shall burn with fire the houses of the gods of Miżrayim.
@@ -11915,7 +11915,7 @@ But they hearkened not, nor inclined their ear to turn from their wickedness, to
 [https://torahapp.org/share/book/Jeremiah/r/44:6](https://torahapp.org/share/book/Jeremiah/r/44:6)
 
 
-וַתִּתַּ֤ךְ חֲמָתִי֙ וְאַפִּ֔י וַתִּבְעַר֙ בְּעָרֵ֣י יְהוּדָ֔ה וּבְחֻצ֖וֹת יְרוּשָׁלָ֑͏ִם וַתִּהְיֶ֛ינָה לְחׇרְבָּ֥ה לִשְׁמָמָ֖ה כַּיּ֥וֹם הַזֶּֽה׃{ס}
+וַתִּתַּ֤ךְ חֲמָתִי֙ וְאַפִּ֔י וַתִּבְעַר֙ בְּעָרֵ֣י יְהוּדָ֔ה וּבְחֻצ֖וֹת יְרוּשָׁלָ֑͏ִם וַתִּהְיֶ֛ינָה לְחׇרְבָּ֥ה לִשְׁמָמָ֖ה כַּיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 So that my fury and my anger was poured forth, and was kindled in the cities of Yehuda and in the streets of Yerushalayim; and they have become a waste and a desolation, as at this day.
@@ -11948,7 +11948,7 @@ in that you provoke me to anger with the works of your hands, burning incense to
 [https://torahapp.org/share/book/Jeremiah/r/44:9](https://torahapp.org/share/book/Jeremiah/r/44:9)
 
 
-הַֽשְׁכַחְתֶּם֩ אֶת־רָע֨וֹת אֲבוֹתֵיכֶ֜ם וְאֶת־רָע֣וֹת**׀** מַלְכֵ֣י יְהוּדָ֗ה וְאֵת֙ רָע֣וֹת נָשָׁ֔יו וְאֵת֙ רָעֹ֣תֵכֶ֔ם וְאֵ֖ת רָעֹ֣ת נְשֵׁיכֶ֑ם אֲשֶׁ֤ר עָשׂוּ֙ בְּאֶ֣רֶץ יְהוּדָ֔ה וּבְחֻצ֖וֹת יְרוּשָׁלָֽ͏ִם׃
+הַֽשְׁכַחְתֶּם֩ אֶת־רָע֨וֹת אֲבוֹתֵיכֶ֜ם וְאֶת־רָע֣וֹת **׀** מַלְכֵ֣י יְהוּדָ֗ה וְאֵת֙ רָע֣וֹת נָשָׁ֔יו וְאֵת֙ רָעֹ֣תֵכֶ֔ם וְאֵ֖ת רָעֹ֣ת נְשֵׁיכֶ֑ם אֲשֶׁ֤ר עָשׂוּ֙ בְּאֶ֣רֶץ יְהוּדָ֔ה וּבְחֻצ֖וֹת יְרוּשָׁלָֽ͏ִם׃
 
 
 Have you forgotten the wickedness of your fathers, and the wickedness of the kings of Yehuda, and the wickedness of their wives, and your own wickedness, and the wickedness of your wives which they have committed in the land of Yehuda, and in the streets of Yerushalayim?
@@ -11959,7 +11959,7 @@ Have you forgotten the wickedness of your fathers, and the wickedness of the kin
 [https://torahapp.org/share/book/Jeremiah/r/44:10](https://torahapp.org/share/book/Jeremiah/r/44:10)
 
 
-לֹ֣א דֻכְּא֔וּ עַ֖ד הַיּ֣וֹם הַזֶּ֑ה וְלֹ֣א יָֽרְא֗וּ וְלֹא־הָלְכ֤וּ בְתֽוֹרָתִי֙ וּבְחֻקֹּתַ֔י אֲשֶׁר־נָתַ֥תִּי לִפְנֵיכֶ֖ם וְלִפְנֵ֥י אֲבוֹתֵיכֶֽם׃{ס}
+לֹ֣א דֻכְּא֔וּ עַ֖ד הַיּ֣וֹם הַזֶּ֑ה וְלֹ֣א יָֽרְא֗וּ וְלֹא־הָלְכ֤וּ בְתֽוֹרָתִי֙ וּבְחֻקֹּתַ֔י אֲשֶׁר־נָתַ֥תִּי לִפְנֵיכֶ֖ם וְלִפְנֵ֥י אֲבוֹתֵיכֶֽם׃ {ס}
 
 
 They are not humbled to this day, neither have they feared, nor followed my Tora, nor my statutes, that I set before you and before your fathers.
@@ -12003,7 +12003,7 @@ For I will punish those who dwell in the land of Miżrayim, as I have punished Y
 [https://torahapp.org/share/book/Jeremiah/r/44:14](https://torahapp.org/share/book/Jeremiah/r/44:14)
 
 
-וְלֹ֨א יִהְיֶ֜ה פָּלִ֤יט וְשָׂרִיד֙ לִשְׁאֵרִ֣ית יְהוּדָ֔ה הַבָּאִ֥ים לָגֽוּר־שָׁ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם וְלָשׁ֣וּב**׀** אֶ֣רֶץ יְהוּדָ֗ה אֲשֶׁר־הֵ֜מָּה מְנַשְּׂאִ֤ים אֶת־נַפְשָׁם֙ לָשׁוּב֙ לָשֶׁ֣בֶת שָׁ֔ם כִּ֥י לֹֽא־יָשׁ֖וּבוּ כִּ֥י אִם־פְּלֵטִֽים׃{פ}
+וְלֹ֨א יִהְיֶ֜ה פָּלִ֤יט וְשָׂרִיד֙ לִשְׁאֵרִ֣ית יְהוּדָ֔ה הַבָּאִ֥ים לָגֽוּר־שָׁ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם וְלָשׁ֣וּב **׀** אֶ֣רֶץ יְהוּדָ֗ה אֲשֶׁר־הֵ֜מָּה מְנַשְּׂאִ֤ים אֶת־נַפְשָׁם֙ לָשׁוּב֙ לָשֶׁ֣בֶת שָׁ֔ם כִּ֥י לֹֽא־יָשׁ֖וּבוּ כִּ֥י אִם־פְּלֵטִֽים׃ {פ}
 
 
 so that none of the remnant of Yehuda, who are gone into the land of Miżrayim to sojourn there, shall escape or survive, to return to the land of Yehuda, to which they have a desire to return to dwell there: for none but fugitives shall return.
@@ -12036,7 +12036,7 @@ As for the word that thou hast spoken to us in the name of the Lord, we will not
 [https://torahapp.org/share/book/Jeremiah/r/44:17](https://torahapp.org/share/book/Jeremiah/r/44:17)
 
 
-כִּי֩ עָשֹׂ֨ה נַעֲשֶׂ֜ה אֶֽת־כׇּל־הַדָּבָ֣ר**׀** אֲשֶׁר־יָצָ֣א מִפִּ֗ינוּ לְקַטֵּ֞ר לִמְלֶ֣כֶת הַשָּׁמַ֘יִם֮ וְהַסֵּֽיךְ־לָ֣הּ נְסָכִים֒ כַּאֲשֶׁ֨ר עָשִׂ֜ינוּ אֲנַ֤חְנוּ וַאֲבֹתֵ֙ינוּ֙ מְלָכֵ֣ינוּ וְשָׂרֵ֔ינוּ בְּעָרֵ֣י יְהוּדָ֔ה וּבְחֻצ֖וֹת יְרוּשָׁלָ֑͏ִם וַנִּֽשְׂבַּֽע־לֶ֙חֶם֙ וַנִּהְיֶ֣ה טוֹבִ֔ים וְרָעָ֖ה לֹ֥א רָאִֽינוּ׃
+כִּי֩ עָשֹׂ֨ה נַעֲשֶׂ֜ה אֶֽת־כׇּל־הַדָּבָ֣ר **׀** אֲשֶׁר־יָצָ֣א מִפִּ֗ינוּ לְקַטֵּ֞ר לִמְלֶ֣כֶת הַשָּׁמַ֘יִם֮ וְהַסֵּֽיךְ־לָ֣הּ נְסָכִים֒ כַּאֲשֶׁ֨ר עָשִׂ֜ינוּ אֲנַ֤חְנוּ וַאֲבֹתֵ֙ינוּ֙ מְלָכֵ֣ינוּ וְשָׂרֵ֔ינוּ בְּעָרֵ֣י יְהוּדָ֔ה וּבְחֻצ֖וֹת יְרוּשָׁלָ֑͏ִם וַנִּֽשְׂבַּֽע־לֶ֙חֶם֙ וַנִּהְיֶ֣ה טוֹבִ֔ים וְרָעָ֖ה לֹ֥א רָאִֽינוּ׃
 
 
 but we will certainly do everything that we uttered with our mouth, to burn incense to the queen of heaven, and to pour out drink offerings to her, as we have done, we, and our fathers, our kings and our princes, in the cities of Yehuda, and in the streets of Yerushalayim: for then we had plenty of bread, and were well off, and saw no evil.
@@ -12058,7 +12058,7 @@ But since we left off burning incense to the queen of heaven, and pouring out dr
 [https://torahapp.org/share/book/Jeremiah/r/44:19](https://torahapp.org/share/book/Jeremiah/r/44:19)
 
 
-וְכִֽי־אֲנַ֤חְנוּ מְקַטְּרִים֙ לִמְלֶ֣כֶת הַשָּׁמַ֔יִם וּלְהַסֵּ֥ךְ לָ֖הּ נְסָכִ֑ים הֲמִֽבַּלְעֲדֵ֣י אֲנָשֵׁ֗ינוּ עָשִׂ֨ינוּ לָ֤הּ כַּוָּנִים֙ לְהַ֣עֲצִבָ֔הֿ וְהַסֵּ֥ךְ לָ֖הּ נְסָכִֽים׃{ס}
+וְכִֽי־אֲנַ֤חְנוּ מְקַטְּרִים֙ לִמְלֶ֣כֶת הַשָּׁמַ֔יִם וּלְהַסֵּ֥ךְ לָ֖הּ נְסָכִ֑ים הֲמִֽבַּלְעֲדֵ֣י אֲנָשֵׁ֗ינוּ עָשִׂ֨ינוּ לָ֤הּ כַּוָּנִים֙ לְהַ֣עֲצִבָ֔הֿ וְהַסֵּ֥ךְ לָ֖הּ נְסָכִֽים׃ {ס}
 
 
 And when we burned incense to the queen of heaven, and poured out drink offerings to her, did we alone make her cakes to worship her, and pour out drink offerings unto her, without our menfolk?
@@ -12102,7 +12102,7 @@ so that the Lord could no longer bear the evil of your doings, and the abominati
 [https://torahapp.org/share/book/Jeremiah/r/44:23](https://torahapp.org/share/book/Jeremiah/r/44:23)
 
 
-מִפְּנֵי֩ אֲשֶׁ֨ר קִטַּרְתֶּ֜ם וַאֲשֶׁ֧ר חֲטָאתֶ֣ם לַיהֹוָ֗ה וְלֹ֤א שְׁמַעְתֶּם֙ בְּק֣וֹל יְהֹוָ֔ה וּבְתֹרָת֧וֹ וּבְחֻקֹּתָ֛יו וּבְעֵדְוֺתָ֖יו לֹ֣א הֲלַכְתֶּ֑ם עַל־כֵּ֞ן קָרָ֥את אֶתְכֶ֛ם הָרָעָ֥ה הַזֹּ֖את כַּיּ֥וֹם הַזֶּֽה׃{ס}
+מִפְּנֵי֩ אֲשֶׁ֨ר קִטַּרְתֶּ֜ם וַאֲשֶׁ֧ר חֲטָאתֶ֣ם לַיהֹוָ֗ה וְלֹ֤א שְׁמַעְתֶּם֙ בְּק֣וֹל יְהֹוָ֔ה וּבְתֹרָת֧וֹ וּבְחֻקֹּתָ֛יו וּבְעֵדְוֺתָ֖יו לֹ֣א הֲלַכְתֶּ֑ם עַל־כֵּ֞ן קָרָ֥את אֶתְכֶ֛ם הָרָעָ֥ה הַזֹּ֖את כַּיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 Because you burned incense, and because you sinned against the Lord, and did not obey the voice of the Lord, nor followed his Tora, nor his statutes, nor his testimonies; therefore this evil has happened to you, as at this day.
@@ -12124,7 +12124,7 @@ Moreover Yirmeyahu said to all the people, and to all the women, Hear the word o
 [https://torahapp.org/share/book/Jeremiah/r/44:25](https://torahapp.org/share/book/Jeremiah/r/44:25)
 
 
-כֹּֽה־אָמַ֣ר יְהֹוָֽה־צְבָאוֹת֩ אֱלֹהֵ֨י יִשְׂרָאֵ֜ל לֵאמֹ֗ר אַתֶּ֨ם וּנְשֵׁיכֶ֜ם וַתְּדַבֵּ֣רְנָה בְּפִיכֶם֮ וּבִידֵיכֶ֣ם מִלֵּאתֶ֣ם׀לֵאמֹר֒ עָשֹׂ֨ה נַעֲשֶׂ֜ה אֶת־נְדָרֵ֗ינוּ אֲשֶׁ֤ר נָדַ֙רְנוּ֙ לְקַטֵּר֙ לִמְלֶ֣כֶת הַשָּׁמַ֔יִם וּלְהַסֵּ֥ךְ לָ֖הּ נְסָכִ֑ים הָקֵ֤ים תָּקִ֙ימְנָה֙ אֶת־נִדְרֵיכֶ֔ם וְעָשֹׂ֥ה תַעֲשֶׂ֖ינָה אֶת־נִדְרֵיכֶֽם׃{ס}
+כֹּֽה־אָמַ֣ר יְהֹוָֽה־צְבָאוֹת֩ אֱלֹהֵ֨י יִשְׂרָאֵ֜ל לֵאמֹ֗ר אַתֶּ֨ם וּנְשֵׁיכֶ֜ם וַתְּדַבֵּ֣רְנָה בְּפִיכֶם֮ וּבִידֵיכֶ֣ם מִלֵּאתֶ֣ם ׀ לֵאמֹר֒ עָשֹׂ֨ה נַעֲשֶׂ֜ה אֶת־נְדָרֵ֗ינוּ אֲשֶׁ֤ר נָדַ֙רְנוּ֙ לְקַטֵּר֙ לִמְלֶ֣כֶת הַשָּׁמַ֔יִם וּלְהַסֵּ֥ךְ לָ֖הּ נְסָכִ֑ים הָקֵ֤ים תָּקִ֙ימְנָה֙ אֶת־נִדְרֵיכֶ֔ם וְעָשֹׂ֥ה תַעֲשֶׂ֖ינָה אֶת־נִדְרֵיכֶֽם׃ {ס}
 
 
 thus says the Lord of hosts, the God of Yisra᾽el saying; You and your wives have both spoken with your mouths, and fulfilled with your hands, saying, We will surely perform our vows that we have vowed, to burn incense to the queen of heaven, and to pour out drink offerings to her: if you will accomplish your vows, accomplish them; and if you will perform your vows, then perform them.
@@ -12135,7 +12135,7 @@ thus says the Lord of hosts, the God of Yisra᾽el saying; You and your wives ha
 [https://torahapp.org/share/book/Jeremiah/r/44:26](https://torahapp.org/share/book/Jeremiah/r/44:26)
 
 
-לָכֵן֙ שִׁמְע֣וּ דְבַר־יְהֹוָ֔ה כׇּל־יְהוּדָ֕ה הַיֹּשְׁבִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם הִנְנִ֨י נִשְׁבַּ֜עְתִּי בִּשְׁמִ֤י הַגָּדוֹל֙ אָמַ֣ר יְהֹוָ֔ה אִם־יִהְיֶה֩ ע֨וֹד שְׁמִ֜י נִקְרָ֣א**׀** בְּפִ֣י**׀** כׇּל־אִ֣ישׁ יְהוּדָ֗ה אֹמֵ֛ר חַי־אֲדֹנָ֥י יֱהֹוִ֖ה בְּכׇל־אֶ֥רֶץ מִצְרָֽיִם׃
+לָכֵן֙ שִׁמְע֣וּ דְבַר־יְהֹוָ֔ה כׇּל־יְהוּדָ֕ה הַיֹּשְׁבִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם הִנְנִ֨י נִשְׁבַּ֜עְתִּי בִּשְׁמִ֤י הַגָּדוֹל֙ אָמַ֣ר יְהֹוָ֔ה אִם־יִהְיֶה֩ ע֨וֹד שְׁמִ֜י נִקְרָ֣א **׀** בְּפִ֣י **׀** כׇּל־אִ֣ישׁ יְהוּדָ֗ה אֹמֵ֛ר חַי־אֲדֹנָ֥י יֱהֹוִ֖ה בְּכׇל־אֶ֥רֶץ מִצְרָֽיִם׃
 
 
 Therefore hear the word of the Lord, all those of Yehuda who dwell in the land of Miżrayim; Behold, I have sworn by my great name, says the Lord, that my name shall no more be named in the mouth of any man of Yehuda in all the land of Miżrayim, saying, the Lord God lives.
@@ -12168,7 +12168,7 @@ Yet a small number that escape the sword shall return out of the land of Miżray
 [https://torahapp.org/share/book/Jeremiah/r/44:29](https://torahapp.org/share/book/Jeremiah/r/44:29)
 
 
-וְזֹאת־לָכֶ֤ם הָאוֹת֙ נְאֻם־יְהֹוָ֔ה כִּי־פֹקֵ֥ד אֲנִ֛י עֲלֵיכֶ֖ם בַּמָּק֣וֹם הַזֶּ֑ה לְמַ֙עַן֙ תֵּֽדְע֔וּ כִּי֩ ק֨וֹם יָק֧וּמוּ דְבָרַ֛י עֲלֵיכֶ֖ם לְרָעָֽה׃{פ}
+וְזֹאת־לָכֶ֤ם הָאוֹת֙ נְאֻם־יְהֹוָ֔ה כִּי־פֹקֵ֥ד אֲנִ֛י עֲלֵיכֶ֖ם בַּמָּק֣וֹם הַזֶּ֑ה לְמַ֙עַן֙ תֵּֽדְע֔וּ כִּי֩ ק֨וֹם יָק֧וּמוּ דְבָרַ֛י עֲלֵיכֶ֖ם לְרָעָֽה׃ {פ}
 
 
 And this shall be a sign to you, says the Lord, that I will punish you in this place, that you may know that my words shall surely stand against you for evil:
@@ -12179,7 +12179,7 @@ And this shall be a sign to you, says the Lord, that I will punish you in this p
 [https://torahapp.org/share/book/Jeremiah/r/44:30](https://torahapp.org/share/book/Jeremiah/r/44:30)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִ֣י נֹ֠תֵ֠ן אֶת־פַּרְעֹ֨ה חׇפְרַ֤ע מֶֽלֶךְ־מִצְרַ֙יִם֙ בְּיַ֣ד אֹֽיְבָ֔יו וּבְיַ֖ד מְבַקְשֵׁ֣י נַפְשׁ֑וֹ כַּאֲשֶׁ֨ר נָתַ֜תִּי אֶת־צִדְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֗ה בְּיַ֨ד נְבוּכַדְרֶאצַּ֧ר מֶלֶךְ־בָּבֶ֛ל אֹיְב֖וֹ וּמְבַקֵּ֥שׁ נַפְשֽׁוֹ׃{ס}
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִ֣י נֹ֠תֵ֠ן אֶת־פַּרְעֹ֨ה חׇפְרַ֤ע מֶֽלֶךְ־מִצְרַ֙יִם֙ בְּיַ֣ד אֹֽיְבָ֔יו וּבְיַ֖ד מְבַקְשֵׁ֣י נַפְשׁ֑וֹ כַּאֲשֶׁ֨ר נָתַ֜תִּי אֶת־צִדְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֗ה בְּיַ֨ד נְבוּכַדְרֶאצַּ֧ר מֶלֶךְ־בָּבֶ֛ל אֹיְב֖וֹ וּמְבַקֵּ֥שׁ נַפְשֽׁוֹ׃ {ס}
 
 
 thus says the Lord; Behold, I will give Par῾o Ḥofra king of Miżrayim into the hand of his enemies, and into the hand of them that seek his life; as I gave Żidqiyyahu king of Yehuda into the hand of Nevukhadreżżar king of Bavel, who was his enemy, and sought his life.
@@ -12226,7 +12226,7 @@ Thou didst say, Woe is me now! for the Lord has added grief to my pain; I am wea
 [https://torahapp.org/share/book/Jeremiah/r/45:4](https://torahapp.org/share/book/Jeremiah/r/45:4)
 
 
-כֹּ֣ה**׀** תֹּאמַ֣ר אֵלָ֗יו כֹּ֚ה אָמַ֣ר יְהֹוָ֔ה הִנֵּ֤ה אֲשֶׁר־בָּנִ֙יתִי֙ אֲנִ֣י הֹרֵ֔ס וְאֵ֥ת אֲשֶׁר־נָטַ֖עְתִּי אֲנִ֣י נֹתֵ֑שׁ וְאֶת־כׇּל־הָאָ֖רֶץ הִֽיא׃
+כֹּ֣ה **׀** תֹּאמַ֣ר אֵלָ֗יו כֹּ֚ה אָמַ֣ר יְהֹוָ֔ה הִנֵּ֤ה אֲשֶׁר־בָּנִ֙יתִי֙ אֲנִ֣י הֹרֵ֔ס וְאֵ֥ת אֲשֶׁר־נָטַ֖עְתִּי אֲנִ֣י נֹתֵ֑שׁ וְאֶת־כׇּל־הָאָ֖רֶץ הִֽיא׃
 
 
 Thus shalt thou say to him, The Lord says thus; Behold, that which I have built I break down, and that which I have planted I pluck up, namely this whole land.
@@ -12237,7 +12237,7 @@ Thus shalt thou say to him, The Lord says thus; Behold, that which I have built 
 [https://torahapp.org/share/book/Jeremiah/r/45:5](https://torahapp.org/share/book/Jeremiah/r/45:5)
 
 
-וְאַתָּ֛ה תְּבַקֶּשׁ־לְךָ֥ גְדֹל֖וֹת אַל־תְּבַקֵּ֑שׁ כִּ֡י הִנְנִי֩ מֵבִ֨יא רָעָ֤ה עַל־כׇּל־בָּשָׂר֙ נְאֻם־יְהֹוָ֔ה וְנָתַתִּ֨י לְךָ֤ אֶֽת־נַפְשְׁךָ֙ לְשָׁלָ֔ל עַ֥ל כׇּל־הַמְּקֹמ֖וֹת אֲשֶׁ֥ר תֵּלֶךְ־שָֽׁם׃{פ}
+וְאַתָּ֛ה תְּבַקֶּשׁ־לְךָ֥ גְדֹל֖וֹת אַל־תְּבַקֵּ֑שׁ כִּ֡י הִנְנִי֩ מֵבִ֨יא רָעָ֤ה עַל־כׇּל־בָּשָׂר֙ נְאֻם־יְהֹוָ֔ה וְנָתַתִּ֨י לְךָ֤ אֶֽת־נַפְשְׁךָ֙ לְשָׁלָ֔ל עַ֥ל כׇּל־הַמְּקֹמ֖וֹת אֲשֶׁ֥ר תֵּלֶךְ־שָֽׁם׃ {פ}
 
 
 And seekest thou great things for thyself? seek them not: for, behold, I will bring evil upon all flesh, says the Lord: but thy life I will give to thee for a prey in all the places to which thou goest.
@@ -12372,7 +12372,7 @@ Go up to Gil῾ad, and take balm, O virgin, daughter of Miżrayim: in vain shalt
 [https://torahapp.org/share/book/Jeremiah/r/46:12](https://torahapp.org/share/book/Jeremiah/r/46:12)
 
 
-שָׁמְע֤וּ גוֹיִם֙ קְלוֹנֵ֔ךְ וְצִוְחָתֵ֖ךְ מָלְאָ֣ה הָאָ֑רֶץ כִּֽי־גִבּ֤וֹר בְּגִבּוֹר֙ כָּשָׁ֔לוּ יַחְדָּ֖יו נָפְל֥וּ שְׁנֵיהֶֽם׃{פ}
+שָׁמְע֤וּ גוֹיִם֙ קְלוֹנֵ֔ךְ וְצִוְחָתֵ֖ךְ מָלְאָ֣ה הָאָ֑רֶץ כִּֽי־גִבּ֤וֹר בְּגִבּוֹר֙ כָּשָׁ֔לוּ יַחְדָּ֖יו נָפְל֥וּ שְׁנֵיהֶֽם׃ {פ}
 
 
 The nations have heard of thy shame, and thy cry has filled the land: for the mighty man has stumbled against the mighty, and they are both fallen together.
@@ -12416,7 +12416,7 @@ Why are thy valiant men swept away? None of them stood, because the Lord did thr
 [https://torahapp.org/share/book/Jeremiah/r/46:16](https://torahapp.org/share/book/Jeremiah/r/46:16)
 
 
-הִרְבָּ֖ה כּוֹשֵׁ֑ל גַּם־נָפַ֞ל אִ֣ישׁ אֶל־רֵעֵ֗הוּ וַיֹּֽאמְרוּ֙ ק֣וּמָה**׀** וְנָשֻׁ֣בָה אֶל־עַמֵּ֗נוּ וְאֶל־אֶ֙רֶץ֙ מוֹלַדְתֵּ֔נוּ מִפְּנֵ֖י חֶ֥רֶב הַיּוֹנָֽה׃
+הִרְבָּ֖ה כּוֹשֵׁ֑ל גַּם־נָפַ֞ל אִ֣ישׁ אֶל־רֵעֵ֗הוּ וַיֹּֽאמְרוּ֙ ק֣וּמָה **׀** וְנָשֻׁ֣בָה אֶל־עַמֵּ֗נוּ וְאֶל־אֶ֙רֶץ֙ מוֹלַדְתֵּ֔נוּ מִפְּנֵ֖י חֶ֥רֶב הַיּוֹנָֽה׃
 
 
 He made many to fall, indeed, one fell upon another: and they said, Arise, and let us go again to our own people, and to the land of our nativity, from the oppressing sword.
@@ -12449,7 +12449,7 @@ As I live, says the King, whose name is the Lord of hosts, Surely as Tavor is am
 [https://torahapp.org/share/book/Jeremiah/r/46:19](https://torahapp.org/share/book/Jeremiah/r/46:19)
 
 
-כְּלֵ֤י גוֹלָה֙ עֲשִׂ֣י לָ֔ךְ יוֹשֶׁ֖בֶת בַּת־מִצְרָ֑יִם כִּי־נֹף֙ לְשַׁמָּ֣ה תִֽהְיֶ֔ה וְנִצְּתָ֖ה מֵאֵ֥ין יוֹשֵֽׁב׃{ס}
+כְּלֵ֤י גוֹלָה֙ עֲשִׂ֣י לָ֔ךְ יוֹשֶׁ֖בֶת בַּת־מִצְרָ֑יִם כִּי־נֹף֙ לְשַׁמָּ֣ה תִֽהְיֶ֔ה וְנִצְּתָ֖ה מֵאֵ֥ין יוֹשֵֽׁב׃ {ס}
 
 
 O thou daughter dwelling in Miżrayim, furnish thyself with the baggage of Exile: for Nof shall be waste and desolate without inhabitant.
@@ -12526,7 +12526,7 @@ The Lord of hosts, the God of Yisra᾽el, says; Behold, I will punish Amon of No
 [https://torahapp.org/share/book/Jeremiah/r/46:26](https://torahapp.org/share/book/Jeremiah/r/46:26)
 
 
-וּנְתַתִּ֗ים בְּיַד֙ מְבַקְשֵׁ֣י נַפְשָׁ֔ם וּבְיַ֛ד נְבוּכַדְרֶאצַּ֥ר מֶלֶךְ־בָּבֶ֖ל וּבְיַד־עֲבָדָ֑יו וְאַחֲרֵי־כֵ֛ן תִּשְׁכֹּ֥ן כִּֽימֵי־קֶ֖דֶם נְאֻם־יְהֹוָֽה׃{פ}
+וּנְתַתִּ֗ים בְּיַד֙ מְבַקְשֵׁ֣י נַפְשָׁ֔ם וּבְיַ֛ד נְבוּכַדְרֶאצַּ֥ר מֶלֶךְ־בָּבֶ֖ל וּבְיַד־עֲבָדָ֑יו וְאַחֲרֵי־כֵ֛ן תִּשְׁכֹּ֥ן כִּֽימֵי־קֶ֖דֶם נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 and I will deliver them into the hand of those who seek their lives, and into the hand of Nevukhadreżżar king of Bavel, and into the hand of his servants: and afterwards it shall be inhabited, as in the days of old, says the Lord.
@@ -12548,7 +12548,7 @@ But fear not thou, O my servant Ya῾aqov, and be not dismayed, O Yisra᾽el: fo
 [https://torahapp.org/share/book/Jeremiah/r/46:28](https://torahapp.org/share/book/Jeremiah/r/46:28)
 
 
-אַ֠תָּ֠ה אַל־תִּירָ֞א עַבְדִּ֤י יַֽעֲקֹב֙ נְאֻם־יְהֹוָ֔ה כִּ֥י אִתְּךָ֖ אָ֑נִי כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכׇֽל־הַגּוֹיִ֣ם**׀** אֲשֶׁ֧ר הִדַּחְתִּ֣יךָ שָּׁ֗מָּה וְאֹֽתְךָ֙ לֹא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃{פ}
+אַ֠תָּ֠ה אַל־תִּירָ֞א עַבְדִּ֤י יַֽעֲקֹב֙ נְאֻם־יְהֹוָ֔ה כִּ֥י אִתְּךָ֖ אָ֑נִי כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכׇֽל־הַגּוֹיִ֣ם **׀** אֲשֶׁ֧ר הִדַּחְתִּ֣יךָ שָּׁ֗מָּה וְאֹֽתְךָ֙ לֹא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃ {פ}
 
 
 Fear thou not, O Ya῾aqov my servant, says the Lord: for I am with thee; for I will make a full end of all the nations where I have driven thee: but I will not make a full end of thee, but correct thee in due measure; yet will I not utterly destroy thee.
@@ -12573,7 +12573,7 @@ The word of the Lord that came to Yirmeyahu the prophet against the Pelishtim, b
 [https://torahapp.org/share/book/Jeremiah/r/47:2](https://torahapp.org/share/book/Jeremiah/r/47:2)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה הִנֵּה־מַ֜יִם עֹלִ֤ים מִצָּפוֹן֙ וְהָיוּ֙ לְנַ֣חַל שׁוֹטֵ֔ף וְיִשְׁטְפוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֣שְׁבֵי בָ֑הּ וְזָעֲקוּ֙ הָאָדָ֔ם וְהֵילִ֕ל כֹּ֖ל יוֹשֵׁ֥ב הָאָֽרֶץ׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה הִנֵּה־מַ֜יִם עֹלִ֤ים מִצָּפוֹן֙ וְהָיוּ֙ לְנַ֣חַל שׁוֹטֵ֔ף וְיִשְׁטְפוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֣שְׁבֵי בָ֑הּ וְזָעֲקוּ֙ הָאָדָ֔ם וְהֵילִ֕ל כֹּ֖ל יוֹשֵׁ֥ב הָאָֽרֶץ׃
 
 
 Thus says the Lord; Behold, waters rise up out of the north, and shall be an overflowing flood, and shall overflow the land, and all its fullness; the city, and those who dwell in it; then the men shall cry, and all the inhabitants of the land shall howl.
@@ -12628,7 +12628,7 @@ O thou sword of the Lord, how long will it be ere thou be quiet? put up thyself 
 [https://torahapp.org/share/book/Jeremiah/r/47:7](https://torahapp.org/share/book/Jeremiah/r/47:7)
 
 
-אֵ֣יךְ תִּשְׁקֹ֔טִי וַיהֹוָ֖ה צִוָּה־לָ֑הּ אֶֽל־אַשְׁקְל֛וֹן וְאֶל־ח֥וֹף הַיָּ֖ם שָׁ֥ם יְעָדָֽהּ׃{פ}
+אֵ֣יךְ תִּשְׁקֹ֔טִי וַיהֹוָ֖ה צִוָּה־לָ֑הּ אֶֽל־אַשְׁקְל֛וֹן וְאֶל־ח֥וֹף הַיָּ֖ם שָׁ֥ם יְעָדָֽהּ׃ {פ}
 
 
 How can it be quiet, seeing the Lord has given it a charge against Ashqelon, and against the sea shore? there he has appointed it.
@@ -12752,7 +12752,7 @@ Cursed be he that does the work of the Lord negligently, and cursed be he that k
 [https://torahapp.org/share/book/Jeremiah/r/48:11](https://torahapp.org/share/book/Jeremiah/r/48:11)
 
 
-שַׁאֲנַ֨ן מוֹאָ֜ב מִנְּעוּרָ֗יו וְשֹׁקֵ֥ט הוּא֙ אֶל־שְׁמָרָ֔יו וְלֹֽא־הוּרַ֤ק מִכְּלִי֙ אֶל־כֶּ֔לִי וּבַגּוֹלָ֖ה לֹ֣א הָלָ֑ךְ עַל־כֵּ֗ן עָמַ֤ד טַעְמוֹ֙ בּ֔וֹ וְרֵיח֖וֹ לֹ֥א נָמָֽר׃{ס}
+שַׁאֲנַ֨ן מוֹאָ֜ב מִנְּעוּרָ֗יו וְשֹׁקֵ֥ט הוּא֙ אֶל־שְׁמָרָ֔יו וְלֹֽא־הוּרַ֤ק מִכְּלִי֙ אֶל־כֶּ֔לִי וּבַגּוֹלָ֖ה לֹ֣א הָלָ֑ךְ עַל־כֵּ֗ן עָמַ֤ד טַעְמוֹ֙ בּ֔וֹ וְרֵיח֖וֹ לֹ֥א נָמָֽר׃ {ס}
 
 
 Mo᾽av has been at ease from his youth, and he has settled on his lees, and has not been emptied from vessel to vessel, neither has he gone into exile: therefore his taste remained in him, and his scent is not changed.
@@ -12851,7 +12851,7 @@ O inhabitant of ῾Aro῾er, stand by the way, and espy; ask him that flees, and
 [https://torahapp.org/share/book/Jeremiah/r/48:20](https://torahapp.org/share/book/Jeremiah/r/48:20)
 
 
-הֹבִ֥ישׁ מוֹאָ֛ב כִּי־חַ֖תָּה (הילילי וזעקי) [הֵילִ֣ילוּ׀וּֽזְעָ֑קוּ] הַגִּ֣ידוּ בְאַרְנ֔וֹן כִּ֥י שֻׁדַּ֖ד מוֹאָֽב׃
+הֹבִ֥ישׁ מוֹאָ֛ב כִּי־חַ֖תָּה (הילילי וזעקי) [הֵילִ֣ילוּ ׀ וּֽזְעָ֑קוּ] הַגִּ֣ידוּ בְאַרְנ֔וֹן כִּ֥י שֻׁדַּ֖ד מוֹאָֽב׃
 
 
 Mo᾽av is confounded; for it is broken down: howl and cry; tell it in Arnon, that Mo᾽av is spoiled,
@@ -12928,7 +12928,7 @@ Make him drunk: for he magnified himself against the Lord: Mo᾽av shall wallow 
 [https://torahapp.org/share/book/Jeremiah/r/48:27](https://torahapp.org/share/book/Jeremiah/r/48:27)
 
 
-וְאִ֣ם**׀** ל֣וֹא הַשְּׂחֹ֗ק הָיָ֤ה לְךָ֙ יִשְׂרָאֵ֔ל אִם־בְּגַנָּבִ֖ים (נמצאה) [נִמְצָ֑א] כִּֽי־מִדֵּ֧י דְבָרֶ֛יךָ בּ֖וֹ תִּתְנוֹדָֽד׃
+וְאִ֣ם **׀** ל֣וֹא הַשְּׂחֹ֗ק הָיָ֤ה לְךָ֙ יִשְׂרָאֵ֔ל אִם־בְּגַנָּבִ֖ים (נמצאה) [נִמְצָ֑א] כִּֽי־מִדֵּ֧י דְבָרֶ֛יךָ בּ֖וֹ תִּתְנוֹדָֽד׃
 
 
 For was not Yisra᾽el a derision to thee? was he found among thieves? for since thou didst speak of him, thou didst wag the head.
@@ -13060,7 +13060,7 @@ There shall be lamentation generally upon all the housetops of Mo᾽av, and in i
 [https://torahapp.org/share/book/Jeremiah/r/48:39](https://torahapp.org/share/book/Jeremiah/r/48:39)
 
 
-אֵ֥יךְ חַ֙תָּה֙ הֵילִ֔ילוּ אֵ֛יךְ הִפְנָה־עֹ֥רֶף מוֹאָ֖ב בּ֑וֹשׁ וְהָיָ֥ה מוֹאָ֛ב לִשְׂחֹ֥ק וְלִמְחִתָּ֖ה לְכׇל־סְבִיבָֽיו׃{ס}
+אֵ֥יךְ חַ֙תָּה֙ הֵילִ֔ילוּ אֵ֛יךְ הִפְנָה־עֹ֥רֶף מוֹאָ֖ב בּ֑וֹשׁ וְהָיָ֥ה מוֹאָ֛ב לִשְׂחֹ֥ק וְלִמְחִתָּ֖ה לְכׇל־סְבִיבָֽיו׃ {ס}
 
 
 They shall howl, saying, How is it broken down! how has Mo᾽av turned her back with shame! so shall Mo᾽av be a derision and a cause of despair to all them about him.
@@ -13148,7 +13148,7 @@ Woe to these, O Mo᾽av! The people of Kemosh is perishing: for thy sons are tak
 [https://torahapp.org/share/book/Jeremiah/r/48:47](https://torahapp.org/share/book/Jeremiah/r/48:47)
 
 
-וְשַׁבְתִּ֧י שְׁבוּת־מוֹאָ֛ב בְּאַחֲרִ֥ית הַיָּמִ֖ים נְאֻם־יְהֹוָ֑ה עַד־הֵ֖נָּה מִשְׁפַּ֥ט מוֹאָֽב׃{ס}
+וְשַׁבְתִּ֧י שְׁבוּת־מוֹאָ֛ב בְּאַחֲרִ֥ית הַיָּמִ֖ים נְאֻם־יְהֹוָ֑ה עַד־הֵ֖נָּה מִשְׁפַּ֥ט מוֹאָֽב׃ {ס}
 
 
 Yet I will bring back the captivity of Mo᾽av in the latter days, says the Lord. Thus for the judgment of Mo᾽av.
@@ -13217,7 +13217,7 @@ Behold, I will bring terror upon thee, says the Lord God of hosts, from all thos
 [https://torahapp.org/share/book/Jeremiah/r/49:6](https://torahapp.org/share/book/Jeremiah/r/49:6)
 
 
-וְאַחֲרֵי־כֵ֗ן אָשִׁ֛יב אֶת־שְׁב֥וּת בְּנֵֽי־עַמּ֖וֹן נְאֻם־יְהֹוָֽה׃{פ}
+וְאַחֲרֵי־כֵ֗ן אָשִׁ֛יב אֶת־שְׁב֥וּת בְּנֵֽי־עַמּ֖וֹן נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 And afterwards I will bring back the captivity of the children of ῾Ammon, says the Lord.
@@ -13272,7 +13272,7 @@ But I have stripped ῾Esav bare, I have uncovered his secret places, and he sha
 [https://torahapp.org/share/book/Jeremiah/r/49:11](https://torahapp.org/share/book/Jeremiah/r/49:11)
 
 
-עׇזְבָ֥ה יְתֹמֶ֖יךָ אֲנִ֣י אֲחַיֶּ֑ה וְאַלְמְנוֹתֶ֖יךָ עָלַ֥י תִּבְטָֽחוּ׃{ס}
+עׇזְבָ֥ה יְתֹמֶ֖יךָ אֲנִ֣י אֲחַיֶּ֑ה וְאַלְמְנוֹתֶ֖יךָ עָלַ֥י תִּבְטָֽחוּ׃ {ס}
 
 
 Leave thy fatherless children, I will preserve them alive; and let thy widows trust in me.
@@ -13283,7 +13283,7 @@ Leave thy fatherless children, I will preserve them alive; and let thy widows tr
 [https://torahapp.org/share/book/Jeremiah/r/49:12](https://torahapp.org/share/book/Jeremiah/r/49:12)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה הִ֠נֵּ֠ה אֲשֶׁר־אֵ֨ין מִשְׁפָּטָ֜ם לִשְׁתּ֤וֹת הַכּוֹס֙ שָׁת֣וֹ יִשְׁתּ֔וּ וְאַתָּ֣ה ה֔וּא נָקֹ֖ה תִּנָּקֶ֑ה לֹ֣א תִנָּקֶ֔ה כִּ֥י שָׁתֹ֖ה תִּשְׁתֶּֽה׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה הִ֠נֵּ֠ה אֲשֶׁר־אֵ֨ין מִשְׁפָּטָ֜ם לִשְׁתּ֤וֹת הַכּוֹס֙ שָׁת֣וֹ יִשְׁתּ֔וּ וְאַתָּ֣ה ה֔וּא נָקֹ֖ה תִּנָּקֶ֑ה לֹ֣א תִנָּקֶ֔ה כִּ֥י שָׁתֹ֖ה תִּשְׁתֶּֽה׃
 
 
 For thus says the Lord; Behold, they to whom it did not appertain to drink of the cup shall surely drink; and art thou one who shall go scot free? thou shalt not go unpunished, but thou shalt surely drink.
@@ -13360,7 +13360,7 @@ As in the overthrow of Sedom and ῾Amora and its neighbour cities, says the Lor
 [https://torahapp.org/share/book/Jeremiah/r/49:19](https://torahapp.org/share/book/Jeremiah/r/49:19)
 
 
-הִ֠נֵּ֠ה כְּאַרְיֵ֞ה יַעֲלֶ֨ה מִגְּא֣וֹן הַיַּרְדֵּן֮ אֶל־נְוֵ֣ה אֵיתָן֒ כִּֽי־אַרְגִּ֤יעָה אֲרִיצֶ֙נּוּ֙ מֵעָלֶ֔יהָ וּמִ֥י בָח֖וּר אֵלֶ֣יהָ אֶפְקֹ֑ד כִּ֣י מִ֤י כָמ֙וֹנִי֙ וּמִ֣י יֹעִידֶ֔נִּי וּמִי־זֶ֣ה רֹעֶ֔ה אֲשֶׁ֥ר יַעֲמֹ֖ד לְפָנָֽי׃{ס}
+הִ֠נֵּ֠ה כְּאַרְיֵ֞ה יַעֲלֶ֨ה מִגְּא֣וֹן הַיַּרְדֵּן֮ אֶל־נְוֵ֣ה אֵיתָן֒ כִּֽי־אַרְגִּ֤יעָה אֲרִיצֶ֙נּוּ֙ מֵעָלֶ֔יהָ וּמִ֥י בָח֖וּר אֵלֶ֣יהָ אֶפְקֹ֑ד כִּ֣י מִ֤י כָמ֙וֹנִי֙ וּמִ֣י יֹעִידֶ֔נִּי וּמִי־זֶ֣ה רֹעֶ֔ה אֲשֶׁ֥ר יַעֲמֹ֖ד לְפָנָֽי׃ {ס}
 
 
 Behold, he shall come up like a lion from the wild country of the Yarden against a strong sheepfold: for in a moment I will make him run over her: and whoever is chosen, I will appoint him over her; for who is like me? and who will set me a time? and who is that shepherd that will stand before me?
@@ -13393,7 +13393,7 @@ The earth is moved at the noise of their fall; the sound of her cry is heard at 
 [https://torahapp.org/share/book/Jeremiah/r/49:22](https://torahapp.org/share/book/Jeremiah/r/49:22)
 
 
-הִנֵּ֤ה כַנֶּ֙שֶׁר֙ יַעֲלֶ֣ה וְיִדְאֶ֔ה וְיִפְרֹ֥שׂ כְּנָפָ֖יו עַל־בׇּצְרָ֑ה וְֽ֠הָיָ֠ה לֵ֞ב גִּבּוֹרֵ֤י אֱדוֹם֙ בַּיּ֣וֹם הַה֔וּא כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה׃{פ}
+הִנֵּ֤ה כַנֶּ֙שֶׁר֙ יַעֲלֶ֣ה וְיִדְאֶ֔ה וְיִפְרֹ֥שׂ כְּנָפָ֖יו עַל־בׇּצְרָ֑ה וְֽ֠הָיָ֠ה לֵ֞ב גִּבּוֹרֵ֤י אֱדוֹם֙ בַּיּ֣וֹם הַה֔וּא כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה׃ {פ}
 
 
 Behold, he shall come up and fly like the eagle, and spread his wings over Bożra: and at that day shall the heart of the mighty men of Edom be as the heart of a woman in her pangs.
@@ -13415,7 +13415,7 @@ Concerning Dammeseq. Ḥamat is confounded, and Arpad: for they have heard evil 
 [https://torahapp.org/share/book/Jeremiah/r/49:24](https://torahapp.org/share/book/Jeremiah/r/49:24)
 
 
-רָפְתָ֥ה דַמֶּ֛שֶׂק הִפְנְתָ֥ה לָנ֖וּס וְרֶ֣טֶט׀הֶחֱזִ֑יקָה צָרָ֧ה וַחֲבָלִ֛ים אֲחָזַ֖תָּה כַּיּוֹלֵדָֽה׃
+רָפְתָ֥ה דַמֶּ֛שֶׂק הִפְנְתָ֥ה לָנ֖וּס וְרֶ֣טֶט ׀ הֶחֱזִ֑יקָה צָרָ֧ה וַחֲבָלִ֛ים אֲחָזַ֖תָּה כַּיּוֹלֵדָֽה׃
 
 
 Dammeseq is grown feeble, and turns herself to flee, and fear has gripped her: anguish and sorrows have seized on her, like a woman in travail.
@@ -13448,7 +13448,7 @@ Therefore her young men shall fall in her streets, and all the men of war shall 
 [https://torahapp.org/share/book/Jeremiah/r/49:27](https://torahapp.org/share/book/Jeremiah/r/49:27)
 
 
-וְהִצַּ֥תִּי אֵ֖שׁ בְּחוֹמַ֣ת דַּמָּ֑שֶׂק וְאָכְלָ֖ה אַרְמְנ֥וֹת בֶּן־הֲדָֽד׃{פ}
+וְהִצַּ֥תִּי אֵ֖שׁ בְּחוֹמַ֣ת דַּמָּ֑שֶׂק וְאָכְלָ֖ה אַרְמְנ֥וֹת בֶּן־הֲדָֽד׃ {פ}
 
 
 And I will kindle a fire in the wall of Dammeseq, and it shall consume the palaces of Ben-hadad.
@@ -13459,7 +13459,7 @@ And I will kindle a fire in the wall of Dammeseq, and it shall consume the palac
 [https://torahapp.org/share/book/Jeremiah/r/49:28](https://torahapp.org/share/book/Jeremiah/r/49:28)
 
 
-לְקֵדָ֣ר**׀** וּֽלְמַמְלְכ֣וֹת חָצ֗וֹר אֲשֶׁ֤ר הִכָּה֙ (נבוכדראצור) [נְבוּכַדְרֶאצַּ֣ר] מֶלֶךְ־בָּבֶ֔ל כֹּ֖ה אָמַ֣ר יְהֹוָ֑ה ק֚וּמוּ עֲל֣וּ אֶל־קֵדָ֔ר וְשׇׁדְד֖וּ אֶת־בְּנֵי־קֶֽדֶם׃
+לְקֵדָ֣ר **׀** וּֽלְמַמְלְכ֣וֹת חָצ֗וֹר אֲשֶׁ֤ר הִכָּה֙ (נבוכדראצור) [נְבוּכַדְרֶאצַּ֣ר] מֶלֶךְ־בָּבֶ֔ל כֹּ֖ה אָמַ֣ר יְהֹוָ֑ה ק֚וּמוּ עֲל֣וּ אֶל־קֵדָ֔ר וְשׇׁדְד֖וּ אֶת־בְּנֵי־קֶֽדֶם׃
 
 
 Concerning Qedar, and concerning the kingdoms of Ḥażor, which Nevukhadreżżar king of Bavel shall smite, thus says the Lord; Arise, go up to Qedar, and plunder the men of the east.
@@ -13514,7 +13514,7 @@ And their camels shall be a booty, and the multitude of their cattle a spoil: an
 [https://torahapp.org/share/book/Jeremiah/r/49:33](https://torahapp.org/share/book/Jeremiah/r/49:33)
 
 
-וְהָיְתָ֨ה חָצ֜וֹר לִמְע֥וֹן תַּנִּ֛ים שְׁמָמָ֖ה עַד־עוֹלָ֑ם לֹא־יֵשֵׁ֥ב שָׁם֙ אִ֔ישׁ וְלֹא־יָג֥וּר בָּ֖הּ בֶּן־אָדָֽם׃{ס}
+וְהָיְתָ֨ה חָצ֜וֹר לִמְע֥וֹן תַּנִּ֛ים שְׁמָמָ֖ה עַד־עוֹלָ֑ם לֹא־יֵשֵׁ֥ב שָׁם֙ אִ֔ישׁ וְלֹא־יָג֥וּר בָּ֖הּ בֶּן־אָדָֽם׃ {ס}
 
 
 And Ḥażor shall be a den of jackals, and a desolation for ever: there shall no man abide there, nor any son of man dwell in it.
@@ -13558,7 +13558,7 @@ And upon ῾Elam will I bring the four winds from the four quarters of heaven, a
 [https://torahapp.org/share/book/Jeremiah/r/49:37](https://torahapp.org/share/book/Jeremiah/r/49:37)
 
 
-וְהַחְתַּתִּ֣י אֶת־עֵ֠ילָ֠ם לִפְנֵ֨י אֹיְבֵיהֶ֜ם וְלִפְנֵ֣י**׀** מְבַקְשֵׁ֣י נַפְשָׁ֗ם וְהֵבֵאתִ֨י עֲלֵיהֶ֧ם׀רָעָ֛ה אֶת־חֲר֥וֹן אַפִּ֖י נְאֻם־יְהֹוָ֑ה וְשִׁלַּחְתִּ֤י אַחֲרֵיהֶם֙ אֶת־הַחֶ֔רֶב עַ֥ד כַּלּוֹתִ֖י אוֹתָֽם׃
+וְהַחְתַּתִּ֣י אֶת־עֵ֠ילָ֠ם לִפְנֵ֨י אֹיְבֵיהֶ֜ם וְלִפְנֵ֣י **׀** מְבַקְשֵׁ֣י נַפְשָׁ֗ם וְהֵבֵאתִ֨י עֲלֵיהֶ֧ם ׀ רָעָ֛ה אֶת־חֲר֥וֹן אַפִּ֖י נְאֻם־יְהֹוָ֑ה וְשִׁלַּחְתִּ֤י אַחֲרֵיהֶם֙ אֶת־הַחֶ֔רֶב עַ֥ד כַּלּוֹתִ֖י אוֹתָֽם׃
 
 
 For I will cause ῾Elam to lose heart before their enemies, and before them that seek their life: and I will bring evil upon them, my fierce anger, says the Lord; and I will send the sword after them, till I have consumed them:
@@ -13580,7 +13580,7 @@ and I will set my throne in ῾Elam, and will destroy from there the king and th
 [https://torahapp.org/share/book/Jeremiah/r/49:39](https://torahapp.org/share/book/Jeremiah/r/49:39)
 
 
-וְהָיָ֣ה**׀** בְּאַחֲרִ֣ית הַיָּמִ֗ים (אשוב) [אָשִׁ֛יב] אֶת־[שְׁב֥וּת] (שבית) עֵילָ֖ם נְאֻם־יְהֹוָֽה׃{פ}
+וְהָיָ֣ה **׀** בְּאַחֲרִ֣ית הַיָּמִ֗ים (אשוב) [אָשִׁ֛יב] אֶת־[שְׁב֥וּת] (שבית) עֵילָ֖ם נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 But it shall come to pass in the latter days, that I will bring back the captivity of ῾Elam, says the Lord.
@@ -13660,7 +13660,7 @@ My people has been lost sheep: their shepherds have caused them to go astray, th
 [https://torahapp.org/share/book/Jeremiah/r/50:7](https://torahapp.org/share/book/Jeremiah/r/50:7)
 
 
-כׇּל־מוֹצְאֵיהֶ֣ם אֲכָל֔וּם וְצָרֵיהֶ֥ם אָמְר֖וּ לֹ֣א נֶאְשָׁ֑ם תַּ֗חַת אֲשֶׁ֨ר חָטְא֤וּ לַֽיהֹוָה֙ נְוֵה־צֶ֔דֶק וּמִקְוֵ֥ה אֲבוֹתֵיהֶ֖ם יְהֹוָֽה׃{ס}
+כׇּל־מוֹצְאֵיהֶ֣ם אֲכָל֔וּם וְצָרֵיהֶ֥ם אָמְר֖וּ לֹ֣א נֶאְשָׁ֑ם תַּ֗חַת אֲשֶׁ֨ר חָטְא֤וּ לַֽיהֹוָה֙ נְוֵה־צֶ֔דֶק וּמִקְוֵ֥ה אֲבוֹתֵיהֶ֖ם יְהֹוָֽה׃ {ס}
 
 
 All that found them have devoured them: and their adversaries have said, We are not guilty, because they have sinned against the Lord, the habitation of justice, even the Lord, the hope of their fathers.
@@ -13737,7 +13737,7 @@ Because of the wrath of the Lord it shall not be inhabited, but it shall be whol
 [https://torahapp.org/share/book/Jeremiah/r/50:14](https://torahapp.org/share/book/Jeremiah/r/50:14)
 
 
-עִרְכ֨וּ עַל־בָּבֶ֤ל׀סָבִיב֙ כׇּל־דֹּ֣רְכֵי קֶ֔שֶׁת יְד֣וּ אֵלֶ֔יהָ אַֽל־תַּחְמְל֖וּ אֶל־חֵ֑ץ כִּ֥י לַיהֹוָ֖ה חָטָֽאָה׃
+עִרְכ֨וּ עַל־בָּבֶ֤ל ׀ סָבִיב֙ כׇּל־דֹּ֣רְכֵי קֶ֔שֶׁת יְד֣וּ אֵלֶ֔יהָ אַֽל־תַּחְמְל֖וּ אֶל־חֵ֑ץ כִּ֥י לַיהֹוָ֖ה חָטָֽאָה׃
 
 
 Array yourselves against Bavel round about: all you that bend the bow, shoot at her, spare no arrows: for she has sinned against the Lord.
@@ -13759,7 +13759,7 @@ Shout against her round about: she has submitted herself: her butresses are fall
 [https://torahapp.org/share/book/Jeremiah/r/50:16](https://torahapp.org/share/book/Jeremiah/r/50:16)
 
 
-כִּרְת֤וּ זוֹרֵ֙עַ֙ מִבָּבֶ֔ל וְתֹפֵ֥שׂ מַגָּ֖ל בְּעֵ֣ת קָצִ֑יר מִפְּנֵי֙ חֶ֣רֶב הַיּוֹנָ֔ה אִ֤ישׁ אֶל־עַמּוֹ֙ יִפְנ֔וּ וְאִ֥ישׁ לְאַרְצ֖וֹ יָנֻֽסוּ׃{ס}
+כִּרְת֤וּ זוֹרֵ֙עַ֙ מִבָּבֶ֔ל וְתֹפֵ֥שׂ מַגָּ֖ל בְּעֵ֣ת קָצִ֑יר מִפְּנֵי֙ חֶ֣רֶב הַיּוֹנָ֔ה אִ֤ישׁ אֶל־עַמּוֹ֙ יִפְנ֔וּ וְאִ֥ישׁ לְאַרְצ֖וֹ יָנֻֽסוּ׃ {ס}
 
 
 Cut off the sower from Bavel, and him that handles the sickle in the time of harvest! For fear of the oppressing sword they shall turn everyone to his people, and they shall flee everyone to his own land.
@@ -13770,7 +13770,7 @@ Cut off the sower from Bavel, and him that handles the sickle in the time of har
 [https://torahapp.org/share/book/Jeremiah/r/50:17](https://torahapp.org/share/book/Jeremiah/r/50:17)
 
 
-שֶׂ֧ה פְזוּרָ֛ה יִשְׂרָאֵ֖ל אֲרָי֣וֹת הִדִּ֑יחוּ הָרִאשׁ֤וֹן אֲכָלוֹ֙ מֶ֣לֶךְ אַשּׁ֔וּר וְזֶ֤ה הָאַֽחֲרוֹן֙ עִצְּמ֔וֹ נְבוּכַדְרֶאצַּ֖ר מֶ֥לֶךְ בָּבֶֽל׃{פ}
+שֶׂ֧ה פְזוּרָ֛ה יִשְׂרָאֵ֖ל אֲרָי֣וֹת הִדִּ֑יחוּ הָרִאשׁ֤וֹן אֲכָלוֹ֙ מֶ֣לֶךְ אַשּׁ֔וּר וְזֶ֤ה הָאַֽחֲרוֹן֙ עִצְּמ֔וֹ נְבוּכַדְרֶאצַּ֖ר מֶ֥לֶךְ בָּבֶֽל׃ {פ}
 
 
 Yisra᾽el is a scattered sheep; the lions have driven him away: first the king of Ashshur devoured him; and last this Nevukhadreżżar has broken his bones.
@@ -13803,7 +13803,7 @@ And I will bring Yisra᾽el back again to his habitation, and he shall feed on t
 [https://torahapp.org/share/book/Jeremiah/r/50:20](https://torahapp.org/share/book/Jeremiah/r/50:20)
 
 
-בַּיָּמִ֣ים הָהֵם֩ וּבָעֵ֨ת הַהִ֜יא נְאֻם־יְהֹוָ֗ה יְבֻקַּ֞שׁ אֶת־עֲוֺ֤ן יִשְׂרָאֵל֙ וְאֵינֶ֔נּוּ וְאֶת־חַטֹּ֥את יְהוּדָ֖ה וְלֹ֣א תִמָּצֶ֑אינָה כִּ֥י אֶסְלַ֖ח לַאֲשֶׁ֥ר אַשְׁאִֽיר׃{פ}
+בַּיָּמִ֣ים הָהֵם֩ וּבָעֵ֨ת הַהִ֜יא נְאֻם־יְהֹוָ֗ה יְבֻקַּ֞שׁ אֶת־עֲוֺ֤ן יִשְׂרָאֵל֙ וְאֵינֶ֔נּוּ וְאֶת־חַטֹּ֥את יְהוּדָ֖ה וְלֹ֣א תִמָּצֶ֑אינָה כִּ֥י אֶסְלַ֖ח לַאֲשֶׁ֥ר אַשְׁאִֽיר׃ {פ}
 
 
 In those days, and in that time, says the Lord, the iniquity of Yisra᾽el shall be sought for, and there shall be none; and the sins of Yehuda, but they shall not be found: for I will pardon them whom I will leave as a remnant.
@@ -13814,7 +13814,7 @@ In those days, and in that time, says the Lord, the iniquity of Yisra᾽el shall
 [https://torahapp.org/share/book/Jeremiah/r/50:21](https://torahapp.org/share/book/Jeremiah/r/50:21)
 
 
-עַל־הָאָ֤רֶץ מְרָתַ֙יִם֙ עֲלֵ֣ה עָלֶ֔יהָ וְאֶל־יוֹשְׁבֵ֖י פְּק֑וֹד חֲרֹ֨ב וְהַחֲרֵ֤ם אַחֲרֵיהֶם֙ נְאֻם־יְהֹוָ֔ה וַעֲשֵׂ֕ה כְּכֹ֖ל אֲשֶׁ֥ר צִוִּיתִֽיךָ׃{ס}
+עַל־הָאָ֤רֶץ מְרָתַ֙יִם֙ עֲלֵ֣ה עָלֶ֔יהָ וְאֶל־יוֹשְׁבֵ֖י פְּק֑וֹד חֲרֹ֨ב וְהַחֲרֵ֤ם אַחֲרֵיהֶם֙ נְאֻם־יְהֹוָ֔ה וַעֲשֵׂ֕ה כְּכֹ֖ל אֲשֶׁ֥ר צִוִּיתִֽיךָ׃ {ס}
 
 
 Go up against the land of Meratayim, against it, and against the inhabitants of Peqod: lay waste and utterly destroy after them, says the Lord, and do according to all that I have commanded thee.
@@ -13880,7 +13880,7 @@ Come against her from the utmost border, open her stables: cast her up like heap
 [https://torahapp.org/share/book/Jeremiah/r/50:27](https://torahapp.org/share/book/Jeremiah/r/50:27)
 
 
-חִרְבוּ֙ כׇּל־פָּרֶ֔יהָ יֵרְד֖וּ לַטָּ֑בַח ה֣וֹי עֲלֵיהֶ֔ם כִּי־בָ֥א יוֹמָ֖ם עֵ֥ת פְּקֻדָּתָֽם׃{ס}
+חִרְבוּ֙ כׇּל־פָּרֶ֔יהָ יֵרְד֖וּ לַטָּ֑בַח ה֣וֹי עֲלֵיהֶ֔ם כִּי־בָ֥א יוֹמָ֖ם עֵ֥ת פְּקֻדָּתָֽם׃ {ס}
 
 
 Slay all her bullocks; let them go down to the slaughter: woe to them! for their day is come, the time of their punishment.
@@ -13902,7 +13902,7 @@ The voice of them that flee and escape out of the land of Bavel, to declare in �
 [https://torahapp.org/share/book/Jeremiah/r/50:29](https://torahapp.org/share/book/Jeremiah/r/50:29)
 
 
-הַשְׁמִ֣יעוּ אֶל־בָּבֶ֣ל׀רַ֠בִּ֠ים כׇּל־דֹּ֨רְכֵי קֶ֜שֶׁת חֲנ֧וּ עָלֶ֣יהָ סָבִ֗יב אַל־יְהִי־[לָהּ֙] פְּלֵיטָ֔ה שַׁלְּמוּ־לָ֣הּ כְּפׇעֳלָ֔הּ כְּכֹ֛ל אֲשֶׁ֥ר עָשְׂתָ֖ה עֲשׂוּ־לָ֑הּ כִּ֧י אֶל־יְהֹוָ֛ה זָ֖דָה אֶל־קְד֥וֹשׁ יִשְׂרָאֵֽל׃
+הַשְׁמִ֣יעוּ אֶל־בָּבֶ֣ל ׀ רַ֠בִּ֠ים כׇּל־דֹּ֨רְכֵי קֶ֜שֶׁת חֲנ֧וּ עָלֶ֣יהָ סָבִ֗יב אַל־יְהִי־[לָהּ֙] פְּלֵיטָ֔ה שַׁלְּמוּ־לָ֣הּ כְּפׇעֳלָ֔הּ כְּכֹ֛ל אֲשֶׁ֥ר עָשְׂתָ֖ה עֲשׂוּ־לָ֑הּ כִּ֧י אֶל־יְהֹוָ֛ה זָ֖דָה אֶל־קְד֥וֹשׁ יִשְׂרָאֵֽל׃
 
 
 Call together the archers against Bavel: all you that bend the bow, camp against it round about; let none thereof escape: recompense her according to her deeds; according to all that she has done, do to her: for she has been proud against the Lord, against the Holy One of Yisra᾽el.
@@ -13913,7 +13913,7 @@ Call together the archers against Bavel: all you that bend the bow, camp against
 [https://torahapp.org/share/book/Jeremiah/r/50:30](https://torahapp.org/share/book/Jeremiah/r/50:30)
 
 
-לָכֵ֛ן יִפְּל֥וּ בַחוּרֶ֖יהָ בִּרְחֹבֹתֶ֑יהָ וְכׇל־אַנְשֵׁ֨י מִלְחַמְתָּ֥הּ יִדַּ֛מּוּ בַּיּ֥וֹם הַה֖וּא נְאֻם־יְהֹוָֽה׃{פ}
+לָכֵ֛ן יִפְּל֥וּ בַחוּרֶ֖יהָ בִּרְחֹבֹתֶ֑יהָ וְכׇל־אַנְשֵׁ֨י מִלְחַמְתָּ֥הּ יִדַּ֛מּוּ בַּיּ֥וֹם הַה֖וּא נְאֻם־יְהֹוָֽה׃ {פ}
 
 
 Therefore shall her young men fall in the streets, and all her men of war shall be cut off in that day, says the Lord.
@@ -13935,7 +13935,7 @@ Behold, I am against thee, O thou arrogant one, says the Lord God of hosts: for 
 [https://torahapp.org/share/book/Jeremiah/r/50:32](https://torahapp.org/share/book/Jeremiah/r/50:32)
 
 
-וְכָשַׁ֤ל זָדוֹן֙ וְנָפַ֔ל וְאֵ֥ין ל֖וֹ מֵקִ֑ים וְהִצַּ֤תִּי אֵשׁ֙ בְּעָרָ֔יו וְאָכְלָ֖ה כׇּל־סְבִיבֹתָֽיו׃{ס}
+וְכָשַׁ֤ל זָדוֹן֙ וְנָפַ֔ל וְאֵ֥ין ל֖וֹ מֵקִ֑ים וְהִצַּ֤תִּי אֵשׁ֙ בְּעָרָ֔יו וְאָכְלָ֖ה כׇּל־סְבִיבֹתָֽיו׃ {ס}
 
 
 And the arrogant one shall stumble and fall, and none shall raise him up: and I will kindle a fire in his cities and it shall devour all round about him.
@@ -13957,7 +13957,7 @@ Thus says the Lord of hosts; The children of Yisra᾽el and the children of Yehu
 [https://torahapp.org/share/book/Jeremiah/r/50:34](https://torahapp.org/share/book/Jeremiah/r/50:34)
 
 
-גֹּאֲלָ֣ם**׀** חָזָ֗ק יְהֹוָ֤ה צְבָאוֹת֙ שְׁמ֔וֹ רִ֥יב יָרִ֖יב אֶת־רִיבָ֑ם לְמַ֙עַן֙ הִרְגִּ֣יעַ אֶת־הָאָ֔רֶץ וְהִרְגִּ֖יז לְיֹשְׁבֵ֥י בָבֶֽל׃
+גֹּאֲלָ֣ם **׀** חָזָ֗ק יְהֹוָ֤ה צְבָאוֹת֙ שְׁמ֔וֹ רִ֥יב יָרִ֖יב אֶת־רִיבָ֑ם לְמַ֙עַן֙ הִרְגִּ֣יעַ אֶת־הָאָ֔רֶץ וְהִרְגִּ֖יז לְיֹשְׁבֵ֥י בָבֶֽל׃
 
 
 Their redeemer is strong; the Lord of hosts is his name: he will surely plead their cause, that he may give rest to the land, but unrest to the inhabitants of Bavel.
@@ -14089,7 +14089,7 @@ Therefore hear the counsel of the Lord, that he has taken against Bavel; and his
 [https://torahapp.org/share/book/Jeremiah/r/50:46](https://torahapp.org/share/book/Jeremiah/r/50:46)
 
 
-מִקּוֹל֙ נִתְפְּשָׂ֣ה בָבֶ֔ל נִרְעֲשָׁ֖ה הָאָ֑רֶץ וּזְעָקָ֖ה בַּגּוֹיִ֥ם נִשְׁמָֽע׃{ס}
+מִקּוֹל֙ נִתְפְּשָׂ֣ה בָבֶ֔ל נִרְעֲשָׁ֖ה הָאָ֑רֶץ וּזְעָקָ֖ה בַּגּוֹיִ֥ם נִשְׁמָֽע׃ {ס}
 
 
 At the noise of the taking of Bavel the earth is moved, and the cry is heard among the nations.
@@ -14114,7 +14114,7 @@ Thus says the Lord; Behold, I will raise up against Bavel, and against them that
 [https://torahapp.org/share/book/Jeremiah/r/51:2](https://torahapp.org/share/book/Jeremiah/r/51:2)
 
 
-וְשִׁלַּחְתִּ֨י לְבָבֶ֤ל׀זָרִים֙ וְזֵר֔וּהָ וִיבֹקְק֖וּ אֶת־אַרְצָ֑הּ כִּי־הָי֥וּ עָלֶ֛יהָ מִסָּבִ֖יב בְּי֥וֹם רָעָֽה׃
+וְשִׁלַּחְתִּ֨י לְבָבֶ֤ל ׀ זָרִים֙ וְזֵר֔וּהָ וִיבֹקְק֖וּ אֶת־אַרְצָ֑הּ כִּי־הָי֥וּ עָלֶ֛יהָ מִסָּבִ֖יב בְּי֥וֹם רָעָֽה׃
 
 
 and will send to Bavel winnowers, and they shall winnow her, and shall empty her land: for in the day of trouble they shall be against her round about.
@@ -14158,7 +14158,7 @@ For Yisra᾽el has not been widowed, nor Yehuda of his God, of the Lord of hosts
 [https://torahapp.org/share/book/Jeremiah/r/51:6](https://torahapp.org/share/book/Jeremiah/r/51:6)
 
 
-נֻ֣סוּ**׀** מִתּ֣וֹךְ בָּבֶ֗ל וּמַלְּטוּ֙ אִ֣ישׁ נַפְשׁ֔וֹ אַל־תִּדַּ֖מּוּ בַּעֲוֺנָ֑הּ כִּי֩ עֵ֨ת נְקָמָ֥ה הִיא֙ לַיהֹוָ֔ה גְּמ֕וּל ה֥וּא מְשַׁלֵּ֖ם לָֽהּ׃
+נֻ֣סוּ **׀** מִתּ֣וֹךְ בָּבֶ֗ל וּמַלְּטוּ֙ אִ֣ישׁ נַפְשׁ֔וֹ אַל־תִּדַּ֖מּוּ בַּעֲוֺנָ֑הּ כִּי֩ עֵ֨ת נְקָמָ֥ה הִיא֙ לַיהֹוָ֔ה גְּמ֕וּל ה֥וּא מְשַׁלֵּ֖ם לָֽהּ׃
 
 
 Flee out of the midst of Bavel, and let every man save his life: be not cut off in her iniquity; for this is the time of the Lord’s vengeance; he will render to her a recompense.
@@ -14202,7 +14202,7 @@ We would have healed Bavel, but she was not healed: forsake her, and let us go e
 [https://torahapp.org/share/book/Jeremiah/r/51:10](https://torahapp.org/share/book/Jeremiah/r/51:10)
 
 
-הוֹצִ֥יא יְהֹוָ֖ה אֶת־צִדְקֹתֵ֑ינוּ בֹּ֚אוּ וּנְסַפְּרָ֣ה בְצִיּ֔וֹן אֶֽת־מַעֲשֵׂ֖ה יְהֹוָ֥ה אֱלֹהֵֽינוּ׃{ס}
+הוֹצִ֥יא יְהֹוָ֖ה אֶת־צִדְקֹתֵ֑ינוּ בֹּ֚אוּ וּנְסַפְּרָ֣ה בְצִיּ֔וֹן אֶֽת־מַעֲשֵׂ֖ה יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ {ס}
 
 
 The Lord has brought forth our vindication: come, and let us declare in Żiyyon the work of the Lord our God.
@@ -14246,7 +14246,7 @@ O thou that dwellest upon many waters, abundant in treasures, thy end is come, a
 [https://torahapp.org/share/book/Jeremiah/r/51:14](https://torahapp.org/share/book/Jeremiah/r/51:14)
 
 
-נִשְׁבַּ֛ע יְהֹוָ֥ה צְבָא֖וֹת בְּנַפְשׁ֑וֹ כִּ֣י אִם־מִלֵּאתִ֤יךְ אָדָם֙ כַּיֶּ֔לֶק וְעָנ֥וּ עָלַ֖יִךְ הֵידָֽד׃{ס}
+נִשְׁבַּ֛ע יְהֹוָ֥ה צְבָא֖וֹת בְּנַפְשׁ֑וֹ כִּ֣י אִם־מִלֵּאתִ֤יךְ אָדָם֙ כַּיֶּ֔לֶק וְעָנ֥וּ עָלַ֖יִךְ הֵידָֽד׃ {ס}
 
 
 The Lord of hosts has sworn by himself, saying, Surely I will fill thee with men as with locusts; and they shall raise shout against thee.
@@ -14301,7 +14301,7 @@ They are vanity, the work of delusion: in the time of their punishment they shal
 [https://torahapp.org/share/book/Jeremiah/r/51:19](https://torahapp.org/share/book/Jeremiah/r/51:19)
 
 
-לֹֽא־כְאֵ֜לֶּה חֵ֣לֶק יַעֲק֗וֹב כִּֽי־יוֹצֵ֤ר הַכֹּל֙ ה֔וּא וְשֵׁ֖בֶט נַחֲלָת֑וֹ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃{פ}
+לֹֽא־כְאֵ֜לֶּה חֵ֣לֶק יַעֲק֗וֹב כִּֽי־יוֹצֵ֤ר הַכֹּל֙ ה֔וּא וְשֵׁ֖בֶט נַחֲלָת֑וֹ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃ {פ}
 
 
 The portion of Ya῾aqov is not like them; for he is the fashioner of all things, and (Yisra᾽el) is the tribe of his inheritance: the Lord of hosts is his name.
@@ -14356,7 +14356,7 @@ I will also break in pieces with thee the shepherd and his flock; and with thee 
 [https://torahapp.org/share/book/Jeremiah/r/51:24](https://torahapp.org/share/book/Jeremiah/r/51:24)
 
 
-וְשִׁלַּמְתִּ֨י לְבָבֶ֜ל וּלְכֹ֣ל**׀** יוֹשְׁבֵ֣י כַשְׂדִּ֗ים אֵ֧ת כׇּל־רָעָתָ֛ם אֲשֶׁר־עָשׂ֥וּ בְצִיּ֖וֹן לְעֵינֵיכֶ֑ם נְאֻ֖ם יְהֹוָֽה׃{ס}
+וְשִׁלַּמְתִּ֨י לְבָבֶ֜ל וּלְכֹ֣ל **׀** יוֹשְׁבֵ֣י כַשְׂדִּ֗ים אֵ֧ת כׇּל־רָעָתָ֛ם אֲשֶׁר־עָשׂ֥וּ בְצִיּ֖וֹן לְעֵינֵיכֶ֑ם נְאֻ֖ם יְהֹוָֽה׃ {ס}
 
 
 And I will pay back to Bavel and to all the inhabitants of Kasdim all their evil that they have done in Żiyyon in your sight, says the Lord.
@@ -14444,7 +14444,7 @@ One runner shall run to meet another, and one messenger to meet another, to tell
 [https://torahapp.org/share/book/Jeremiah/r/51:32](https://torahapp.org/share/book/Jeremiah/r/51:32)
 
 
-וְהַמַּעְבָּר֣וֹת נִתְפָּ֔שׂוּ וְאֶת־הָאֲגַמִּ֖ים שָׂרְפ֣וּ בָאֵ֑שׁ וְאַנְשֵׁ֥י הַמִּלְחָמָ֖ה נִבְהָֽלוּ׃{ס}
+וְהַמַּעְבָּר֣וֹת נִתְפָּ֔שׂוּ וְאֶת־הָאֲגַמִּ֖ים שָׂרְפ֣וּ בָאֵ֑שׁ וְאַנְשֵׁ֥י הַמִּלְחָמָ֖ה נִבְהָֽלוּ׃ {ס}
 
 
 and that the fords are seized, and the thickets have been burned with fire, and the men of war are panic stricken.
@@ -14477,7 +14477,7 @@ Nevukhadreżżar the king of Bavel has devoured me, he has crushed me, he has ma
 [https://torahapp.org/share/book/Jeremiah/r/51:35](https://torahapp.org/share/book/Jeremiah/r/51:35)
 
 
-חֲמָסִ֤י וּשְׁאֵרִי֙ עַל־בָּבֶ֔ל תֹּאמַ֖ר יֹשֶׁ֣בֶת צִיּ֑וֹן וְדָמִי֙ אֶל־יֹשְׁבֵ֣י כַשְׂדִּ֔ים תֹּאמַ֖ר יְרוּשָׁלָֽ͏ִם׃{ס}
+חֲמָסִ֤י וּשְׁאֵרִי֙ עַל־בָּבֶ֔ל תֹּאמַ֖ר יֹשֶׁ֣בֶת צִיּ֑וֹן וְדָמִי֙ אֶל־יֹשְׁבֵ֣י כַשְׂדִּ֔ים תֹּאמַ֖ר יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 The violence done to me and to my flesh shall be upon Bavel, shall the inhabitant of Żiyyon say; and my blood upon the inhabitants of Kasdim, shall Yerushalayim say.
@@ -14499,7 +14499,7 @@ Therefore thus says the Lord; Behold, I will plead thy cause, and take vengeance
 [https://torahapp.org/share/book/Jeremiah/r/51:37](https://torahapp.org/share/book/Jeremiah/r/51:37)
 
 
-וְהָיְתָה֩ בָבֶ֨ל׀לְגַלִּ֧ים׀מְעוֹן־תַּנִּ֛ים שַׁמָּ֥ה וּשְׁרֵקָ֖ה מֵאֵ֥ין יוֹשֵֽׁב׃
+וְהָיְתָה֩ בָבֶ֨ל ׀ לְגַלִּ֧ים ׀ מְעוֹן־תַּנִּ֛ים שַׁמָּ֥ה וּשְׁרֵקָ֖ה מֵאֵ֥ין יוֹשֵֽׁב׃
 
 
 And Bavel shall become heaps, a dwellingplace for jackals, an astonishment, and a hissing, without inhabitant.
@@ -14653,7 +14653,7 @@ You that have escaped the sword, go away, stand not still; remember the Lord afa
 [https://torahapp.org/share/book/Jeremiah/r/51:51](https://torahapp.org/share/book/Jeremiah/r/51:51)
 
 
-בֹּ֚שְׁנוּ כִּֽי־שָׁמַ֣עְנוּ חֶרְפָּ֔ה כִּסְּתָ֥ה כְלִמָּ֖ה פָּנֵ֑ינוּ כִּ֚י בָּ֣אוּ זָרִ֔ים עַֽל־מִקְדְּשֵׁ֖י בֵּ֥ית יְהֹוָֽה׃{פ}
+בֹּ֚שְׁנוּ כִּֽי־שָׁמַ֣עְנוּ חֶרְפָּ֔ה כִּסְּתָ֥ה כְלִמָּ֖ה פָּנֵ֑ינוּ כִּ֚י בָּ֣אוּ זָרִ֔ים עַֽל־מִקְדְּשֵׁ֖י בֵּ֥ית יְהֹוָֽה׃ {פ}
 
 
 We are ashamed, because we have heard reproach: shame has covered our faces: for strangers are come into the sanctuaries of the Lord’s house.
@@ -14675,7 +14675,7 @@ Therefore, behold, days are coming, says the Lord, when I will do judgment upon 
 [https://torahapp.org/share/book/Jeremiah/r/51:53](https://torahapp.org/share/book/Jeremiah/r/51:53)
 
 
-כִּֽי־תַעֲלֶ֤ה בָבֶל֙ הַשָּׁמַ֔יִם וְכִ֥י תְבַצֵּ֖ר מְר֣וֹם עֻזָּ֑הּ מֵאִתִּ֗י יָבֹ֧אוּ שֹׁדְדִ֛ים לָ֖הּ נְאֻם־יְהֹוָֽה׃{ס}
+כִּֽי־תַעֲלֶ֤ה בָבֶל֙ הַשָּׁמַ֔יִם וְכִ֥י תְבַצֵּ֖ר מְר֣וֹם עֻזָּ֑הּ מֵאִתִּ֗י יָבֹ֧אוּ שֹׁדְדִ֛ים לָ֖הּ נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 Though Bavel should mount up to heaven, and though she should fortify the height of her strength, yet from Me shall spoilers come to her, says the Lord.
@@ -14719,7 +14719,7 @@ because the spoiler is come upon her, upon Bavel, and her mighty men are taken, 
 [https://torahapp.org/share/book/Jeremiah/r/51:57](https://torahapp.org/share/book/Jeremiah/r/51:57)
 
 
-וְ֠הִשְׁכַּרְתִּ֠י שָׂרֶ֨יהָ וַחֲכָמֶ֜יהָ פַּחוֹתֶ֤יהָ וּסְגָנֶ֙יהָ֙ וְגִבּוֹרֶ֔יהָ וְיָשְׁנ֥וּ שְׁנַת־עוֹלָ֖ם וְלֹ֣א יָקִ֑יצוּ נְאֻ֨ם־הַמֶּ֔לֶךְ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃{ס}
+וְ֠הִשְׁכַּרְתִּ֠י שָׂרֶ֨יהָ וַחֲכָמֶ֜יהָ פַּחוֹתֶ֤יהָ וּסְגָנֶ֙יהָ֙ וְגִבּוֹרֶ֔יהָ וְיָשְׁנ֥וּ שְׁנַת־עוֹלָ֖ם וְלֹ֣א יָקִ֑יצוּ נְאֻ֨ם־הַמֶּ֔לֶךְ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃ {ס}
 
 
 And I will make drunk her princes, and her wise men, her governors, and her deputies, and her mighty men: and they shall sleep a perpetual sleep, and not awake, says the King, whose name is the Lord of hosts.
@@ -14730,7 +14730,7 @@ And I will make drunk her princes, and her wise men, her governors, and her depu
 [https://torahapp.org/share/book/Jeremiah/r/51:58](https://torahapp.org/share/book/Jeremiah/r/51:58)
 
 
-כֹּֽה־אָמַ֞ר יְהֹוָ֣ה צְבָא֗וֹת חֹ֠מ֠וֹת בָּבֶ֤ל הָרְחָבָה֙ עַרְעֵ֣ר תִּתְעַרְעָ֔ר וּשְׁעָרֶ֥יהָ הַגְּבֹהִ֖ים בָּאֵ֣שׁ יִצַּ֑תּוּ וְיִֽגְע֨וּ עַמִּ֧ים בְּדֵי־רִ֛יק וּלְאֻמִּ֥ים בְּדֵי־אֵ֖שׁ וְיָעֵֽפוּ׃{ס}
+כֹּֽה־אָמַ֞ר יְהֹוָ֣ה צְבָא֗וֹת חֹ֠מ֠וֹת בָּבֶ֤ל הָרְחָבָה֙ עַרְעֵ֣ר תִּתְעַרְעָ֔ר וּשְׁעָרֶ֥יהָ הַגְּבֹהִ֖ים בָּאֵ֣שׁ יִצַּ֑תּוּ וְיִֽגְע֨וּ עַמִּ֧ים בְּדֵי־רִ֛יק וּלְאֻמִּ֥ים בְּדֵי־אֵ֖שׁ וְיָעֵֽפוּ׃ {ס}
 
 
 Thus says the Lord of hosts; The broad walls of Bavel shall be utterly broken, and her high gates shall be burned with fire; and the people shall labour in vain, and the nations for the fire; and they shall be weary.
@@ -14741,7 +14741,7 @@ Thus says the Lord of hosts; The broad walls of Bavel shall be utterly broken, a
 [https://torahapp.org/share/book/Jeremiah/r/51:59](https://torahapp.org/share/book/Jeremiah/r/51:59)
 
 
-הַדָּבָ֞ר אֲשֶׁר־צִוָּ֣ה**׀** יִרְמְיָ֣הוּ הַנָּבִ֗יא אֶת־שְׂרָיָ֣ה בֶן־נֵרִיָּה֮ בֶּן־מַחְסֵיָה֒ בְּלֶכְתּ֞וֹ אֶת־צִדְקִיָּ֤הוּ מֶֽלֶךְ־יְהוּדָה֙ בָּבֶ֔ל בִּשְׁנַ֥ת הָרְבִעִ֖ית לְמׇלְכ֑וֹ וּשְׂרָיָ֖ה שַׂ֥ר מְנוּחָֽה׃
+הַדָּבָ֞ר אֲשֶׁר־צִוָּ֣ה **׀** יִרְמְיָ֣הוּ הַנָּבִ֗יא אֶת־שְׂרָיָ֣ה בֶן־נֵרִיָּה֮ בֶּן־מַחְסֵיָה֒ בְּלֶכְתּ֞וֹ אֶת־צִדְקִיָּ֤הוּ מֶֽלֶךְ־יְהוּדָה֙ בָּבֶ֔ל בִּשְׁנַ֥ת הָרְבִעִ֖ית לְמׇלְכ֑וֹ וּשְׂרָיָ֖ה שַׂ֥ר מְנוּחָֽה׃
 
 
 The word which Yirmeyahu the prophet commanded Seraya the son of Neriyya, son of Maĥseya, when he went with Żidqiyyahu, the king of Yehuda into Bavel in the fourth year of his reign. And this Seraya was marshal of the camp.
@@ -14796,7 +14796,7 @@ And it shall be, when thou hast made an end of reading this book, that thou shal
 [https://torahapp.org/share/book/Jeremiah/r/51:64](https://torahapp.org/share/book/Jeremiah/r/51:64)
 
 
-וְאָמַרְתָּ֗ כָּ֠כָה תִּשְׁקַ֨ע בָּבֶ֤ל וְלֹֽא־תָקוּם֙ מִפְּנֵ֣י הָרָעָ֗ה אֲשֶׁ֧ר אָנֹכִ֛י מֵבִ֥יא עָלֶ֖יהָ וְיָעֵ֑פוּ עַד־הֵ֖נָּה דִּבְרֵ֥י יִרְמְיָֽהוּ׃{פ}
+וְאָמַרְתָּ֗ כָּ֠כָה תִּשְׁקַ֨ע בָּבֶ֤ל וְלֹֽא־תָקוּם֙ מִפְּנֵ֣י הָרָעָ֗ה אֲשֶׁ֧ר אָנֹכִ֛י מֵבִ֥יא עָלֶ֖יהָ וְיָעֵ֑פוּ עַד־הֵ֖נָּה דִּבְרֵ֥י יִרְמְיָֽהוּ׃ {פ}
 
 
 and thou shalt say, Thus shall Bavel sink, and shall not rise, because of the evil that I will bring upon her: and they shall be weary. Thus far the words of Yirmeyahu.
@@ -14832,7 +14832,7 @@ And he did that which was evil in the eyes of the Lord, according to all that Ye
 [https://torahapp.org/share/book/Jeremiah/r/52:3](https://torahapp.org/share/book/Jeremiah/r/52:3)
 
 
-כִּ֣י**׀** עַל־אַ֣ף יְהֹוָ֗ה הָֽיְתָה֙ בִּירוּשָׁלַ֣͏ִם וִֽיהוּדָ֔ה עַד־הִשְׁלִיכ֥וֹ אוֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל׃
+כִּ֣י **׀** עַל־אַ֣ף יְהֹוָ֗ה הָֽיְתָה֙ בִּירוּשָׁלַ֣͏ִם וִֽיהוּדָ֔ה עַד־הִשְׁלִיכ֥וֹ אוֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל׃
 
 
 For through the anger of the Lord it came to pass in Yerushalayim and Yehuda, till he cast them out from his presence. Then Żidqiyyahu rebelled against the king of Bavel.
@@ -14964,7 +14964,7 @@ and all the army of the Kasdim, that were with the captain of the guard, broke d
 [https://torahapp.org/share/book/Jeremiah/r/52:15](https://torahapp.org/share/book/Jeremiah/r/52:15)
 
 
-וּמִדַּלּ֨וֹת הָעָ֜ם וְֽאֶת־יֶ֥תֶר הָעָ֣ם**׀** הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־הַנֹּֽפְלִים֙ אֲשֶׁ֤ר נָֽפְלוּ֙ אֶל־מֶ֣לֶךְ בָּבֶ֔ל וְאֵ֖ת יֶ֣תֶר הָאָמ֑וֹן הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִֽים׃
+וּמִדַּלּ֨וֹת הָעָ֜ם וְֽאֶת־יֶ֥תֶר הָעָ֣ם **׀** הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־הַנֹּֽפְלִים֙ אֲשֶׁ֤ר נָֽפְלוּ֙ אֶל־מֶ֣לֶךְ בָּבֶ֔ל וְאֵ֖ת יֶ֣תֶר הָאָמ֑וֹן הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִֽים׃
 
 
 Then Nevuzar᾽adan the captain of the guard carried away into exile certain of the poor of the people, and the residue of the people that remained in the city, and the deserts who had deserted to the king of Bavel, and the rest of the multitude.
@@ -15019,7 +15019,7 @@ And the bowls, and the firepans, and the basins, and the pans, and the candlesti
 [https://torahapp.org/share/book/Jeremiah/r/52:20](https://torahapp.org/share/book/Jeremiah/r/52:20)
 
 
-הָעַמּוּדִ֣ים**׀** שְׁנַ֗יִם הַיָּ֤ם אֶחָד֙ וְהַבָּקָ֞ר שְׁנֵים־עָשָׂ֤ר נְחֹ֙שֶׁת֙ אֲשֶׁר־תַּ֣חַת הַמְּכֹנ֔וֹת אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהֹוָ֑ה לֹא־הָיָ֣ה מִשְׁקָ֔ל לִנְחֻשְׁתָּ֖ם כׇּל־הַכֵּלִ֥ים הָאֵֽלֶּה׃
+הָעַמּוּדִ֣ים **׀** שְׁנַ֗יִם הַיָּ֤ם אֶחָד֙ וְהַבָּקָ֞ר שְׁנֵים־עָשָׂ֤ר נְחֹ֙שֶׁת֙ אֲשֶׁר־תַּ֣חַת הַמְּכֹנ֔וֹת אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהֹוָ֑ה לֹא־הָיָ֣ה מִשְׁקָ֔ל לִנְחֻשְׁתָּ֖ם כׇּל־הַכֵּלִ֥ים הָאֵֽלֶּה׃
 
 
 The two pillars, one sea, and twelve brass bulls that were under the bases, which king Shelomo had made in the house of the Lord: the brass of all these vessels was unweighed.
@@ -15052,7 +15052,7 @@ And a capital of brass was upon it; and the height of one capital was five cubit
 [https://torahapp.org/share/book/Jeremiah/r/52:23](https://torahapp.org/share/book/Jeremiah/r/52:23)
 
 
-וַיִּֽהְיוּ֙ הָרִמֹּנִ֔ים תִּשְׁעִ֥ים וְשִׁשָּׁ֖ה ר֑וּחָה כׇּל־הָרִמּוֹנִ֥ים מֵאָ֛ה עַל־הַשְּׂבָכָ֖ה סָבִֽיב׃{ס}
+וַיִּֽהְיוּ֙ הָרִמֹּנִ֔ים תִּשְׁעִ֥ים וְשִׁשָּׁ֖ה ר֑וּחָה כׇּל־הָרִמּוֹנִ֥ים מֵאָ֛ה עַל־הַשְּׂבָכָ֖ה סָבִֽיב׃ {ס}
 
 
 And there were ninety six pomegranates on a side; and all the pomegranates upon the network were a hundred round about.
@@ -15074,7 +15074,7 @@ And the captain of the guard took Seraya the chief priest, and Żefanya the seco
 [https://torahapp.org/share/book/Jeremiah/r/52:25](https://torahapp.org/share/book/Jeremiah/r/52:25)
 
 
-וּמִן־הָעִ֡יר לָקַח֩ סָרִ֨יס אֶחָ֜ד אֲֽשֶׁר־הָיָ֥ה פָקִ֣יד**׀** עַל־אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וְשִׁבְעָ֨ה אֲנָשִׁ֜ים מֵרֹאֵ֤י פְנֵֽי־הַמֶּ֙לֶךְ֙ אֲשֶׁ֣ר נִמְצְא֣וּ בָעִ֔יר וְאֵ֗ת סֹפֵר֙ שַׂ֣ר הַצָּבָ֔א הַמַּצְבִּ֖א אֶת־עַ֣ם הָאָ֑רֶץ וְשִׁשִּׁ֥ים אִישׁ֙ מֵעַ֣ם הָאָ֔רֶץ הַֽנִּמְצְאִ֖ים בְּת֥וֹךְ הָעִֽיר׃
+וּמִן־הָעִ֡יר לָקַח֩ סָרִ֨יס אֶחָ֜ד אֲֽשֶׁר־הָיָ֥ה פָקִ֣יד **׀** עַל־אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וְשִׁבְעָ֨ה אֲנָשִׁ֜ים מֵרֹאֵ֤י פְנֵֽי־הַמֶּ֙לֶךְ֙ אֲשֶׁ֣ר נִמְצְא֣וּ בָעִ֔יר וְאֵ֗ת סֹפֵר֙ שַׂ֣ר הַצָּבָ֔א הַמַּצְבִּ֖א אֶת־עַ֣ם הָאָ֑רֶץ וְשִׁשִּׁ֥ים אִישׁ֙ מֵעַ֣ם הָאָ֔רֶץ הַֽנִּמְצְאִ֖ים בְּת֥וֹךְ הָעִֽיר׃
 
 
 he also took out of the city an officer, who had the charge of the men of war; and seven of those men who were near the king’s person, who were found in the city; and the scribe of the chief of the army, who mustered the people of the land; and sixty men of the people of the land, that were found in the midst of the city.
@@ -15096,7 +15096,7 @@ So Nevuzar᾽adan the captain of the guard took them, and brought them to the ki
 [https://torahapp.org/share/book/Jeremiah/r/52:27](https://torahapp.org/share/book/Jeremiah/r/52:27)
 
 
-וַיַּכֶּ֣ה אוֹתָם֩ מֶ֨לֶךְ בָּבֶ֧ל וַיְמִתֵ֛ם בְּרִבְלָ֖ה בְּאֶ֣רֶץ חֲמָ֑ת וַיִּ֥גֶל יְהוּדָ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃{ס}
+וַיַּכֶּ֣ה אוֹתָם֩ מֶ֨לֶךְ בָּבֶ֧ל וַיְמִתֵ֛ם בְּרִבְלָ֖ה בְּאֶ֣רֶץ חֲמָ֑ת וַיִּ֥גֶל יְהוּדָ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃ {ס}
 
 
 And the king of Bavel smote them, and put them to death in Rivla in the land of Ḥamat. Thus Yehuda was exiled out of his own land.
@@ -15129,7 +15129,7 @@ in the eighteenth year of Nevukhadreżżar he carried away from Yerushalayim eig
 [https://torahapp.org/share/book/Jeremiah/r/52:30](https://torahapp.org/share/book/Jeremiah/r/52:30)
 
 
-בִּשְׁנַ֨ת שָׁלֹ֣שׁ וְעֶשְׂרִים֮ לִנְבוּכַדְרֶאצַּר֒ הֶגְלָ֗ה נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים יְהוּדִ֕ים נֶ֕פֶשׁ שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֣ים וַחֲמִשָּׁ֑ה כׇּל־נֶ֕פֶשׁ אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃{ס}
+בִּשְׁנַ֨ת שָׁלֹ֣שׁ וְעֶשְׂרִים֮ לִנְבוּכַדְרֶאצַּר֒ הֶגְלָ֗ה נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים יְהוּדִ֕ים נֶ֕פֶשׁ שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֣ים וַחֲמִשָּׁ֑ה כׇּל־נֶ֕פֶשׁ אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 in the twenty third year of Nevukhadreżżar, Nevuzar᾽adan the captain of the guard carried away into exile of the men of Yehuda seven hundred and forty five persons: all the persons were four thousand and six hundred.

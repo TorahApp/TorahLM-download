@@ -541,7 +541,7 @@ Version (He): Budapest, 1938 (Segments: 496, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger%20HaChadashot/r/13:2](https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger%20HaChadashot/r/13:2)
 
 
-לכבוד ידידי הרב המה"ג אב"ד ור"מ מו"ה יצחק איצק**נ"י.**
+לכבוד ידידי הרב המה"ג אב"ד ור"מ מו"ה יצחק איצק **נ"י.**
 
 
 ###### Teshuvot Rabbi Akiva Eiger HaChadashot 13:3
@@ -2062,7 +2062,7 @@ Version (He): Budapest, 1938 (Segments: 496, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger%20HaChadashot/r/48:2](https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger%20HaChadashot/r/48:2)
 
 
-לאחי הרב המאור הגאון מו"ה **בונם**נ"י אב"ד ק"ק **ראגזני**.
+לאחי הרב המאור הגאון מו"ה **בונם** נ"י אב"ד ק"ק **ראגזני**.
 
 
 ###### Teshuvot Rabbi Akiva Eiger HaChadashot 48:3

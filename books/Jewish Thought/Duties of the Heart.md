@@ -1444,7 +1444,7 @@ You should study this chapter of Shema Yisrael until its close, and you will see
 וְהוּא שֶׁצִּוָּנוּ לְהַאֲמִין בַּבּוֹרֵא יִתְבָּרַךְ בְּאָמְרוֹ שְׁמַע יִשְׂרָאֵל ה׳. וְלֹא הִתְכַּוֵּן בְּכָאן בְּאָמְרוֹ שְׁמַע לְשֵׁמַע הָאֹזֶן אַךְ הִתְכַּוֵּן לֶאֱמוּנַת הַלֵּב כְּמוֹ שֶׁאָמַר הַכָּתוּב (שמות כד) נַעֲשֶׂה וְנִשְׁמָע (דברים ו) וְשָׁמַעְתָּ יִשְׂרָאֵל וְשָׁמַרְתָּ לַעֲשׂוֹת וְגוֹ׳ וְכָל מָה שֶׁבָּא עַל הַדֶּרֶךְ הַזֶּה בִּלְשׁוֹן שְׁמִיעָה לֹא הִתְכַּוֵּן בּוֹ כִּי אִם לְהַאֲמִין וּלְקַבֵּל.
 
 
-First there is the command to believe in the Creator, when it says *"Hear O Israel the L-ord"*. His intent was not for hearing of the ear, but rather for belief and acceptance of the heart, as the verse says *"we will do and we will hear"*(Ex. 24:7), and *"Hear therefore, O Israel, and observe to do it"*(Deut. 6:3), and similarly for all other verses which come in this way using a term denoting "hearing", the intent is only to bring to belief and acceptance.
+First there is the command to believe in the Creator, when it says *"Hear O Israel the L-ord"*. His intent was not for hearing of the ear, but rather for belief and acceptance of the heart, as the verse says *"we will do and we will hear"* (Ex. 24:7), and *"Hear therefore, O Israel, and observe to do it"* (Deut. 6:3), and similarly for all other verses which come in this way using a term denoting "hearing", the intent is only to bring to belief and acceptance.
 
 
 ###### Duties of the Heart, First Treatise on Unity, Introduction 5
@@ -1466,7 +1466,7 @@ After He placed us under obligation to believe in the reality of His existence (
 וְאַחַר שֶׁחִיְּבָנוּ לְהַאֲמִין וּלְקַבֵּל שְׁלֹשָׁה הָעִנְיָנִים הָאֵלֶּה אֲשֶׁר זָכַרְנוּ נֶעְתַּק מֵהֶם אֶל מָה שֶׁאָנוּ חַיָּבִין לְחַבֵּר אֲלֵיהֶם וְהוּא אַהֲבַת הָאֵל בְּלֵב שָׁלֵם בַּסֵּתֶר וּבַגָּלוּי בְּנַפְשֵׁנוּ וּבִמְאוֹדֵנוּ כְּמוֹ שֶׁאָמַר (שם) וְאָהַבְתָּ אֵת ה׳ אֱלֹהֶיךָ בְּכָל לְבָבְךָ וּבְכָל נַפְשְׁךָ וּבְכָל מְאֹדֶךָ וַאֲנִי עָתִיד לְבָאֵר הָעִנְיָן הַזֶּה בְּשַׁעַר אַהֲבַת הָאֵל בְּעֵזֶר הַצּוּר.
 
 
-After He bid us to believe and accept these three principles we mentioned, He proceeded to what is incumbent on us to follow them with, namely, to love G-d wholeheartedly, in private and in public, with our life and with our might, as He said: *"And you shall love the L-ord your G-d with all your heart, and with all your soul, and with all your might"*(Deut. 6:5). I intend to clarify this matter in the Gate of Love of G-d (Gate #10), with the Al-mighty's help.
+After He bid us to believe and accept these three principles we mentioned, He proceeded to what is incumbent on us to follow them with, namely, to love G-d wholeheartedly, in private and in public, with our life and with our might, as He said: *"And you shall love the L-ord your G-d with all your heart, and with all your soul, and with all your might"* (Deut. 6:5). I intend to clarify this matter in the Gate of Love of G-d (Gate #10), with the Al-mighty's help.
 
 
 ###### Duties of the Heart, First Treatise on Unity, Introduction 7
@@ -1521,7 +1521,7 @@ Afterwards, He continued: *"and you shall speak in them when you sit in your hou
 וְכָל זֶה לְהַזְהִיר עַל מָה שֶׁהִקְדִּים בְּמַאֲמַר וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם עַל-לְבָבֶךָ שֶׁתִּהְיֶה רְגִילוּת לְשׁוֹנוֹ בָּהֶם תָּמִיד מְבִיאָה לִידֵי זִכְרוֹן הַלֵּב וְלֹא יִפְנֶה לְבָבוֹ מִזְּכֹר הָאֱלֹהִים תָּמִיד. וְזֶה דּוֹמֶה לְמַה שֶׁאָמַר דָּוִד הַמֶּלֶךְ ע״ה (תהלים טז) שִׁוִּיתִי ה׳ לְנֶגְדִּי תָמִיד וְאָמַר הַכָּתוּב (דברים ל) כִּי קָרוֹב אֵלֶיךָ הַדָּבָר מְאֹד בְּפִיךָ וּבִלְבָבְךָ לַעֲשֹׂתוֹ.
 
 
-And the purpose of all of this is to exhort on what He said previously: *"And these words, which I command you this day, shall be on your heart"*, which means that habitually having them on one's tongue always, brings to remembrance of the heart, and to never turn one's heart away from always remembering G-d, and this is similar to what King David, peace be unto him, said: *"I have set the L-ord always before me"*(Tehilim 16:8). And scripture says: *"But the word is very near unto you, in your mouth, and in your heart, that you may do it"*(Deut. 30:14)*.*
+And the purpose of all of this is to exhort on what He said previously: *"And these words, which I command you this day, shall be on your heart"*, which means that habitually having them on one's tongue always, brings to remembrance of the heart, and to never turn one's heart away from always remembering G-d, and this is similar to what King David, peace be unto him, said: *"I have set the L-ord always before me"* (Tehilim 16:8). And scripture says: *"But the word is very near unto you, in your mouth, and in your heart, that you may do it"* (Deut. 30:14)*.*
 
 
 ###### Duties of the Heart, First Treatise on Unity, Introduction 12
@@ -1532,7 +1532,7 @@ And the purpose of all of this is to exhort on what He said previously: *"And th
 וְאַחַר כֵּן נֶעְתַּק מֵחוֹבוֹת הָאֵבָרִים אֶל מַה שֶּׁיֵּשׁ בּוֹ מַעֲשֶׂה בִּלְבַד, וְשָׂמָהוּ שְׁלֹשָׁה חֲלָקִים, בְּאָמְרוֹ: "וּקְשַׁרְתָּם לְאוֹת עַל יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ וּכְתַבְתָּם עַל מְזוּזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ", וְהֵם תְּפִלָּה שֶׁל יָד וּתְפִלָּה שֶׁל רֹאשׁ וְהַמְּזוּזָה. וְכֻלָּם גּוֹרְמִים לִזְכֹּר אֶת הַבּוֹרֵא וּלְאָהֳבוֹ בְּלֵב שָׁלֵם וְלִכְסֹף לוֹ. וּכְמוֹ שֶׁאָמַר הַכָּתוּב בְּחֻקֵּי זִכָּרוֹן אַהֲבַת הָאוֹהֲבִים (שיר השירים ח, ו): "שִׂימֵנִי כַחוֹתָם עַל לִבֶּךָ כַּחוֹתָם עַל זְרוֹעֶךָ" וְגוֹמֵר. וְאָמַר (ישעיהו מט, טז): "הֵן עַל כַּפַּיִם חַקֹּתִיךְ". וְאָמַר (חגי ב, כג): "אֶקָּחֲךָ זְרֻבָּבֶל... וְשַׂמְתִּיךָ כַּחוֹתָם". וְאָמַר (שיר השירים א, יג): "צְרוֹר הַמֹּר דּוֹדִי לִי בֵּין שָׁדַי יָלִין". וְשָׂם אוֹתָם שְׁלֹשָׁה, כְּדֵי שֶׁיִּהְיוּ חֲזָקִים וְקַיָּמִים יוֹתֵר, כַּאֲשֶׁר אָמַר הֶחָכָם (קהלת ד, יב): "וְהַחוּט הַמְשֻׁלָּשׁ לֹא בִמְהֵרָה יִנָּתֵק".
 
 
-Afterwards, He proceeded to the duties of the limbs which consist of action only, and gave three examples, as He said: *"And you shall bind them for a sign upon your hand; And they shall be as Totafot between your eyes; And you shall write them upon the doorposts of your house, and on your gates"*, which refers to the Tefilin of the hand and of the head, and the Mezuza, all of whom cause one to remember the Creator, and to wholeheartedly love Him, and yearn to Him, and as scripture says regarding how lovers keep their love in mind: *"Set me as a seal upon your heart, as a seal upon your arm"* (Songs 8:6), and *"Behold, I have engraved you upon the palms of my hands"* (Isaiah 49:16), and *"In that day, says the L-ord of hosts, will I take you, O Zerubavel, my servant, the son of Shealtiel, says the L-ord, and will make you as a signet ring: for I have chosen you"* (Chagai 2:23), and *"A bundle of myrrh is my beloved unto me; it*(the myrrh)*shall lie between my breasts"* (Songs 1:13). G-d ordained three signs in order that they be stronger and more enduring, as the wise man said: *"a threefold cord is not quickly broken"*(Eccles. 4:12).
+Afterwards, He proceeded to the duties of the limbs which consist of action only, and gave three examples, as He said: *"And you shall bind them for a sign upon your hand; And they shall be as Totafot between your eyes; And you shall write them upon the doorposts of your house, and on your gates"*, which refers to the Tefilin of the hand and of the head, and the Mezuza, all of whom cause one to remember the Creator, and to wholeheartedly love Him, and yearn to Him, and as scripture says regarding how lovers keep their love in mind: *"Set me as a seal upon your heart, as a seal upon your arm"* (Songs 8:6), and *"Behold, I have engraved you upon the palms of my hands"* (Isaiah 49:16), and *"In that day, says the L-ord of hosts, will I take you, O Zerubavel, my servant, the son of Shealtiel, says the L-ord, and will make you as a signet ring: for I have chosen you"* (Chagai 2:23), and *"A bundle of myrrh is my beloved unto me; it* (the myrrh) *shall lie between my breasts"* (Songs 1:13). G-d ordained three signs in order that they be stronger and more enduring, as the wise man said: *"a threefold cord is not quickly broken"*(Eccles. 4:12).
 
 
 ###### Duties of the Heart, First Treatise on Unity, Introduction 13
@@ -1854,7 +1854,7 @@ Because of this the acceptance of the Unity falls into four divisions, correspon
 וְכֵן הַמְיַחֵד מִצַּד הַקַּבָּלָה אֵין בּוֹטְחִין בּוֹ שֶׁלֹּא יָבֹא לִידֵי שִׁתּוּף שֶׁאִם יִשְׁמַע דִּבְרֵי הַמִּינִים וְטַעֲנוֹתָם אֶפְשָׁר שֶׁתִּשְׁתַּנֶּה דַּעְתּוֹ וְיִטְעֶה וְלֹא יַכִּיר וּמִפְּנֵי זֶה אָמְרוּ רז״ל הֱוֵי שָׁקוּד לִלְמוֹד תּוֹרָה וְדַע מָה שֶׁתָּשִׁיב לָאֶפִּיקוֹרוֹס.
 
 
-Similarly for one who proclaims the unity out of tradition, one cannot be sure he will not come to association, that if he hears the words of the Meshanim and their claims, it is possible that he will change his outlook, and will err without noticing. Because of this our Sages said: *"Be eager to study the Torah and know what to respond to an apikoros*(heretic)*"* (Pirkei Avos 2:14).
+Similarly for one who proclaims the unity out of tradition, one cannot be sure he will not come to association, that if he hears the words of the Meshanim and their claims, it is possible that he will change his outlook, and will err without noticing. Because of this our Sages said: *"Be eager to study the Torah and know what to respond to an apikoros* (heretic)*"* (Pirkei Avos 2:14).
 
 
 ###### Duties of the Heart, First Treatise on Unity 2:8
@@ -2822,7 +2822,7 @@ Hence, what is weak (finite) cannot possibly be Eternal since the Eternal does n
 א״כ אֵין הַבּוֹרֵא יוֹתֵר מֵאֶחָד וְאִלּוּ הָיָה אֶפְשָׁר לִהְיוֹת יוֹתֵר מֵאֶחָד הָיָה אֶפְשָׁר שֶׁתִּהְיֶה בֵּינֵיהֶם מַחְלֹקֶת בִּבְרִיאַת הַבְּרוּאִים וְלֹא הָיְתָה נִגְמֶרֶת מֵהֶם יְצִירַת הַבְּרוּאִים. וּבְמָצְאֵנוּ כָּל הָעוֹלָם הַזֶּה עַל סֵדֶר אֶחָד וּתְנוּעָה אַחַת נִמְצֵאת בְּכָל חֵלֶק מֵחֲלָקָיו לֹא נִשְׁתַּנָּה וְעִם הַדּוֹרוֹת נֵדַע שֶׁיּוֹצְרוֹ וּמַנְהִיגוֹ אֶחָד לֹא יְשַׁנֶּה מַעֲשֵׂהוּ וְלֹא יַחְלִיף הַנְהָגָתוֹ זוּלָתוֹ כְּמוֹ שֶׁאָמַר (ישעיה מד) וּמִי כָמוֹנִי יִקְרָא וְיַגִּידֶהָ וְיַעְרְכֶהָ לִי וְגוֹ׳. וְאָמַר דָּוִד (תהלים קי״ט:פ״ט-צ׳) לְעוֹלָם ה׳ דְּבָרְךָ נִצָּב בַּשָּׁמָיִם לְדֹר וָדֹר אֱמוּנָתֶךָ כּוֹנַנְתָּ אֶרֶץ וַתַּעֲמֹד.
 
 
-If it were possible for the Creator to be more than one, it would also be possible that there would be disagreement between them in the creation of the world and that the matter would not have been completed. Since we find that all of this world follows one order, and a uniform movement for all of its parts, which does not change over generations nor does it seem to change in the nature of its conduct, therefore, we know that its Creator and Ruler is One, and that none besides Him alters His work or changes His rule, as scripture says: *"And who, as I do, shall call, and shall proclaim it, and set it in order for Me"*(Isaiah 44:7), and David said: *"Forever, O L-ord, your word is stands fast in heaven; Your faithfulness is unto all generations: You have established the earth, and it abides"*(Ps. 119:89-90)
+If it were possible for the Creator to be more than one, it would also be possible that there would be disagreement between them in the creation of the world and that the matter would not have been completed. Since we find that all of this world follows one order, and a uniform movement for all of its parts, which does not change over generations nor does it seem to change in the nature of its conduct, therefore, we know that its Creator and Ruler is One, and that none besides Him alters His work or changes His rule, as scripture says: *"And who, as I do, shall call, and shall proclaim it, and set it in order for Me"* (Isaiah 44:7), and David said: *"Forever, O L-ord, your word is stands fast in heaven; Your faithfulness is unto all generations: You have established the earth, and it abides"* (Ps. 119:89-90)
 
 
 ###### Duties of the Heart, First Treatise on Unity 7:37
@@ -2943,7 +2943,7 @@ True (absolute) unity is also of two kinds. The first in abstract thought and th
 וְהַמַּחְשָׁבָה הוּא הָאֶחָד הַמִּנְיָנִי אֲשֶׁר הוּא שֹׁרֶשׁ כָּל מִנְיָן וּתְחִלָּתוֹ וְטַעַם הָאֶחָד הַמִּנְיָנִי שֶׁהוּא אוֹת וְסִימָן לִתְחִלָּה שֶׁאֵין תְּחִלָּה לְפָנֶיהָ כִּי כָל תְּחִלָּה אֲמִתִּית תִּקָּרֵא אֶחָד כְּמוֹ שֶׁנֶּאֱמַר (בראשית א) וַיְהִי עֶרֶב וַיְהִי בֹקֶר יוֹם אֶחָד בִּמְקוֹם יוֹם רִאשׁוֹן הוֹצִיאוֹ בִּלְשׁוֹן אֶחָד מִפְּנֵי שֶׁהָאֶחָד שֵׁם לִתְחִלָּה שֶׁאֵין לְפָנֶיהָ תְּחִלָּה וּכְשֶׁהוּא שׁוֹנֶה יִקָּרֵא שֵׁנִי וּכְשֶׁהוּא מְשַׁלֵּשׁ יִקָּרֵא שְׁלִישִׁי וְכֵן עַד עֲשָׂרָה וְאַחַר כֵּן יָשׁוּב אֶל הָאֶחָד וְאַחַר כֵּן יָשׁוּב אֶל מֵאָה וְאֶל אֶלֶף אֵין תַּכְלִית לַמִּנְיָן.
 
 
-The abstract thought version is numerical unity, namely, the root and beginning of all numbers. It is the sign and symbol of a beginning unprecedented by any other beginning. For every true beginning is termed "One", as for example: *"And there was evening and there was morning, one day"*(Gen. 1:5). Instead of saying "the first day", the verse uses the term "one (day)", because the term "one" refers to any beginning unprecedented by any other beginning. When repeated, it is called "the second", and when repeated again - "the third", and so on until the number "ten", "a hundred", "a thousand", which are also units of new series, and so on to infinity.
+The abstract thought version is numerical unity, namely, the root and beginning of all numbers. It is the sign and symbol of a beginning unprecedented by any other beginning. For every true beginning is termed "One", as for example: *"And there was evening and there was morning, one day"* (Gen. 1:5). Instead of saying "the first day", the verse uses the term "one (day)", because the term "one" refers to any beginning unprecedented by any other beginning. When repeated, it is called "the second", and when repeated again - "the third", and so on until the number "ten", "a hundred", "a thousand", which are also units of new series, and so on to infinity.
 
 
 ###### Duties of the Heart, First Treatise on Unity 8:9
@@ -3284,7 +3284,7 @@ We ascribe to Him these three attributes and speak of them in order to indicate 
 וְהֻצְרַכְנוּ לְסַפֵּר אוֹתוֹ בְּנִמְצָא מִפְּנֵי שֶׁהָרְאָיוֹת הוֹרוּ עַל מְצִיאוּתוֹ בְּעֵדוּת סִימָנֵי מַעֲשָׂיו בָּעוֹלָם כְּמוֹ שֶׁנֶּאֱמַר (ישעיה מ) שְׂאוּ מָרוֹם עֵינֵיכֶם וּרְאוּ מִי בָרָא אֵלֶּה הַמּוֹצִיא בְמִסְפָּר צְבָאָם לְכֻלָּם בְּשֵׁם יִקְרָא מֵרֹב אוֹנִים וְאַמִּיץ כֹּחַ אִישׁ לֹא נֶעְדָּר,
 
 
-We must ascribe to Him "existence", for His existence is demonstrated by proofs based on the evidence of His handiworks, as written: *"Lift up your eyes on high, and behold who has created these things? He that brings out their host by number: He calls them all by name. By the greatness of His might, and for He is strong in power; not one fails"*(Isaiah 40:26).
+We must ascribe to Him "existence", for His existence is demonstrated by proofs based on the evidence of His handiworks, as written: *"Lift up your eyes on high, and behold who has created these things? He that brings out their host by number: He calls them all by name. By the greatness of His might, and for He is strong in power; not one fails"* (Isaiah 40:26).
 
 
 ###### Duties of the Heart, First Treatise on Unity 10:10
@@ -3306,7 +3306,7 @@ We must necessarily ascribe existence to Him because it is a principle accepted 
 אַךְ מַה שֶׁאָנוּ מְסַפְּרִים אוֹתוֹ בּוֹ מִן הַקְדָּמוֹת מִפְּנֵי שֶׁהָרְאָיוֹת הוֹרוּ כִּי לָעוֹלָם הַזֶּה רִאשׁוֹן אֵין רִאשׁוֹן לְפָנָיו וּתְחִלָּה שֶׁאֵין תְּחִלָּה לְפָנֶיהָ וְהִתְבָּרֵר כִּי הַהַתְחָלוֹת א״א שֶׁתִּהְיֶינָה מֵאֵין תַּכְלִית מִנְיָן בִּתְחִלָּתָן וְהַדִּין נוֹתֵן עַל כָּל פָּנִים שֶׁהַבּוֹרֵא יִתְעַלֶּה רִאשׁוֹן אֵין רִאשׁוֹן לְפָנָיו וְזֶהוּ עִנְיַן הַקַּדְמוּת כְּמוֹ שֶׁאָמַר (תהלים צ) וּמֵעוֹלָם עַד עוֹלָם אַתָּה אֵל וְנֶאֱמַר (ישעיה מג) לְפָנַי לֹא נוֹצַר אֵל וְאַחֲרַי לֹא יִהְיֶה.
 
 
-We ascribe to Him Eternity (no beginning), because rational arguments have demonstrated that the world must have a First (cause) which had no previous cause before it and a Beginning which had no prior beginning. It has been demonstrated that the number of causes cannot be infinite. It logically follows, that the Creator is the First Beginning before whom there is no Beginning, and this is what is meant by His Eternity, as written: *"From everlasting to everlasting, You are G-d"*(Ps. 90:2), and *"before Me there was no god formed, neither shall any be after Me"*(Isaiah 43:10).
+We ascribe to Him Eternity (no beginning), because rational arguments have demonstrated that the world must have a First (cause) which had no previous cause before it and a Beginning which had no prior beginning. It has been demonstrated that the number of causes cannot be infinite. It logically follows, that the Creator is the First Beginning before whom there is no Beginning, and this is what is meant by His Eternity, as written: *"From everlasting to everlasting, You are G-d"* (Ps. 90:2), and *"before Me there was no god formed, neither shall any be after Me"* (Isaiah 43:10).
 
 
 ###### Duties of the Heart, First Treatise on Unity 10:12
@@ -18243,7 +18243,7 @@ Regarding how many ways is the accounting of a man with himself on his duties to
 הָרִאשׁוֹן, כְּשֶׁיִּסְתַּכֵּל הָאָדָם בְּעִנְיַן עַצְמוֹ וְיַחְשֹׁב בִּתְחִלַּת הֲוָיָתוֹ וִיצִיאָתוֹ מְלֹא מְצִיאָה אֶל מְצִיאָה וְהַעְתָּקָתוֹ מֵאַיִן לְיֵשׁ לְלֹא יִתְרוֹן שֶׁקָּדַם לוֹ אַךְ חֶסֶד אֱלֹהִים וְטוּבוֹ וְנִדְבָתוֹ וְיִרְאֶה בְּשִׂכְלוֹ כִּי הוּא חָשׁוּב בְּעִנְיָנוֹ וְנִשָּׂא בְּמַדְרֵגָתוֹ וּמְעֻלֶּה בְּמַתְכֻּנְתּוֹ מִן הַבְּהֵמָה וְהַצֶּמַח וְהַמּוּצָק יִתְחַיֵּב לְהוֹדוֹת לְבוֹרְאוֹ יִתְבָּרַךְ,
 
 
-**THE FIRST:***(Obligation to serve G-d for creating him, elevating him over other creations, and taking care of his needs)*When a man reflects on his own matter, and considers the first beginning of his being, his emergence from non-existence to existence, from nothing to something, without his meriting any of this, but rather solely out of pure kindness of the Almighty, out of His benevolence and generosity. And when he will see with his understanding that he is more important in his matter, more exalted in level, and more elevated in form over the animals, plants, and inanimate objects, he will realize that he is under an obligation to thank his Creator, blessed be He.
+**THE FIRST:** *(Obligation to serve G-d for creating him, elevating him over other creations, and taking care of his needs)* When a man reflects on his own matter, and considers the first beginning of his being, his emergence from non-existence to existence, from nothing to something, without his meriting any of this, but rather solely out of pure kindness of the Almighty, out of His benevolence and generosity. And when he will see with his understanding that he is more important in his matter, more exalted in level, and more elevated in form over the animals, plants, and inanimate objects, he will realize that he is under an obligation to thank his Creator, blessed be He.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:3
@@ -18276,7 +18276,7 @@ Likewise according to the Creator's protection of him, and providing for all of 
 וְהַשֵּׁנִי, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּגֹדֶל טוֹבוֹת הָאֱלֹהִים עָלָיו בְּחִבּוּר גּוּפוֹ וְהַשְׁלָמַת צוּרָתוֹ וּמַהוּתוֹ (ס״א ומינותו) וְתַבְנִית אֵבָרָיו וְהוֹצָאָתוֹ מִבֶּטֶן אִמּוֹ בִּיכָלְתּוֹ יִתְבָּרַךְ וַהֲכָנַת טַרְפּוֹ קֹדֶם לָזֶה וְאַחֲרָיו כְּפִי הָרָאוּי לוֹ וּכְשִׁעוּר צָרְכּוֹ חֶסֶד מֵאֱלֹהָיו עָלָיו וְיַחְשֹׁב בְּנַפְשׁוֹ אִלּוּ הָיָה חָסֵר בִּתְחִלַּת בְּרִיאָתוֹ מִבְּלִי עֵינַיִם אוֹ יָדַיִם אוֹ רַגְלַיִם וְיִהְיֶה בִּיכֹלֶת אָדָם לַעֲשׂוֹתָם לוֹ עַד שֶׁיִּהְיֶה גּוּפוֹ שָׁלֵם בָּהֶם הֵיאַךְ תִּהְיֶה הוֹדָאָתוֹ לוֹ וְשִׁבְחוֹ וְהִמָּשְׁכוֹ לְמִצְוָתוֹ וְהִדָּבְקוֹ בַּעֲבוֹדָתוֹ וּכְפִי זֶה צָרִיךְ שֶׁיִּמָּשֵׁךְ אַחַר בּוֹרְאוֹ יִתְבָּרַךְ אֲשֶׁר תִּקֵּן גּוּפוֹ וְהִשְׁלִים אֵבָרָיו כֻּלָּם בְּתַכְלִית הַתִּקּוּן וְהַתִּכּוּן כְּמוֹ שֶׁאָמַר (איוב י) זְכָר נָא כִּי כַחֹמֶר עֲשִׂיתָנִי וְגוֹ׳ וּשְׁאָר הָעִנְיָן וְאָמַר (תהלים קלט) כִּי אַתָּה קָנִיתָ כִלְיֹתָי.
 
 
-**THE SECOND:***(debt to G-d for one's body)*To bring oneself to an accounting for the great favor of G-d on him in composing his body and completing his form, his essence, and the anatomy of his limbs, taking him out of his mother's belly, and preparing his sustenance before this and after this - as fitting for him and according to the amount he needs - all this is a kindness of G-d on him. Let him think to himself, that if in his early creation he were lacking eyes or hands or feet, and a certain man was able to make them for him so that his body would be complete, how would he thank the man, and praise him, and be drawn to do his will, and cling to serving him. According to this one should correspondingly be drawn towards the Creator, who built his body and all of his limbs according to perfect functionality, as written "Remember now that You made me like clay and to the dust You will return me" (Iyov 10:9), and the rest of the matter, and "For You created my reins, You covered me in my mother's womb" (Tehilim 139:13).
+**THE SECOND:** *(debt to G-d for one's body)* To bring oneself to an accounting for the great favor of G-d on him in composing his body and completing his form, his essence, and the anatomy of his limbs, taking him out of his mother's belly, and preparing his sustenance before this and after this - as fitting for him and according to the amount he needs - all this is a kindness of G-d on him. Let him think to himself, that if in his early creation he were lacking eyes or hands or feet, and a certain man was able to make them for him so that his body would be complete, how would he thank the man, and praise him, and be drawn to do his will, and cling to serving him. According to this one should correspondingly be drawn towards the Creator, who built his body and all of his limbs according to perfect functionality, as written "Remember now that You made me like clay and to the dust You will return me" (Iyov 10:9), and the rest of the matter, and "For You created my reins, You covered me in my mother's womb" (Tehilim 139:13).
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:6
@@ -18298,7 +18298,7 @@ And "For You drew me from the womb" (Tehilim 22:10).
 וְהַשְּׁלִישִׁי, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ וְהִסְתַּכְּלוֹ בְּגֹדֶל טוֹבַת הָאֱלֹהִים עָלָיו בְּמָה שֶׁהוֹעִילוֹ מִן הַשֵּׂכֶל וְהַהַכָּרָה עִם הַרְבֵּה מִדּוֹת טוֹבוֹת וַחֲמוּדוֹת וְנִכְבָּדוֹת.
 
 
-**THE THIRD:***(debt to G-d for one's intellect)*To observe and bring oneself to an accounting for the great favor of G-d on him for bestowing him with intellect and understanding and with many good, noble, and honorable traits.
+**THE THIRD:** *(debt to G-d for one's intellect)* To observe and bring oneself to an accounting for the great favor of G-d on him for bestowing him with intellect and understanding and with many good, noble, and honorable traits.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:8
@@ -18320,7 +18320,7 @@ Through these he has superiority over the irrational creatures (animals), as wri
 וְהָרְבִיעִי, חֶשְׁבּוֹנוֹ עִם נַפְשׁוֹ בְּגֹדֶל טוֹבוֹת הָאֱלֹהִים עָלָיו בְּהֶעָרָתוֹ אֶל מָה שֶׁיֵּשׁ בּוֹ חַיּוּתוֹ בִּשְׁנֵי הָעוֹלָמִים בְּתוֹרָה נִכְבֶּדֶת נֶאֱמָנָה לְהָסִיר עִוְרוֹנוֹ וּלְבַעֵר סִכְלוּתוֹ וּלְהָאִיר עֵינָיו וּלְהַקְרִיבוֹ אֶל רְצוֹן אֱלֹהָיו וְתוֹדִיעֶנּוּ אֲמִתַּת בּוֹרְאוֹ וּמָה שֶׁהוּא חַיָּב לוֹ אֲשֶׁר בּוֹ תֻּשְׁלַם הַצְלָחָתוֹ בִּשְׁנֵי הָעוֹלָמִים כְּמוֹ שֶׁכָּתוּב (שם יט) תּוֹרַת ה׳ תְּמִימָה מְשִׁיבַת נָפֶשׁ וְגוֹ׳ פִּקּוּדֵי ה׳ יְשָׁרִים מְשַׂמְּחֵי לֵב וְגוֹ׳,
 
 
-**THE FOURTH:***(debt to G-d for the torah)*To bring oneself to an accounting for the great favor of G-d on him for arousing him to what will bring him life in both worlds - the exalted and faithful torah, to remove his blindness, root out his ignorance, enlighten his eyes, bring him nearer to the will of G-d, make known to him the truth of the existence of his Creator and what is his duty towards Him, and through which he will be successful in both worlds, as written "The statutes of the L-ord are right, rejoicing the heart" (Tehilim 19:8).
+**THE FOURTH:** *(debt to G-d for the torah)* To bring oneself to an accounting for the great favor of G-d on him for arousing him to what will bring him life in both worlds - the exalted and faithful torah, to remove his blindness, root out his ignorance, enlighten his eyes, bring him nearer to the will of G-d, make known to him the truth of the existence of his Creator and what is his duty towards Him, and through which he will be successful in both worlds, as written "The statutes of the L-ord are right, rejoicing the heart" (Tehilim 19:8).
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:10
@@ -18342,7 +18342,7 @@ Let him imagine to himself after he recognized its worth, that if it had been un
 וְהַחֲמִישִׁי, שֶׁיַּחְשֹׁב עִם נַפְשׁוֹ בְּהִתְאַחֲרוֹ מֵהָבִין סֵפֶר תּוֹרַת הָאֱלֹהִים וּמְנוּחַת נַפְשׁוֹ מִבִּלְתִּי עֲמֹד עַל עִנְיָנָיו.
 
 
-**THE FIFTH:***(obligation to study the torah beyond superficial)*To bring oneself to an accounting for delaying coming to understand the book of G-d's torah, and his being contented not to grasp its matters.
+**THE FIFTH:** *(obligation to study the torah beyond superficial)* To bring oneself to an accounting for delaying coming to understand the book of G-d's torah, and his being contented not to grasp its matters.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:12
@@ -18397,7 +18397,7 @@ This is similar to the story of who it was said: "But over the L-ord of heaven y
 וְהַשִּׁשִּׁי, שֶׁיַּחְשֹׁב בְּנַפְשׁוֹ כְּשֶׁהוּא מַרְגִּישׁ בְּמִדּוֹתָיו שֶׁהֵן נוֹטוֹת לְהַמְרוֹת הַבּוֹרֵא וּלְהָפֵר בְּרִיתוֹ וְיַחְשֹׁב בְּנַפְשׁוֹ וְיַעֲבִיר עַל לִבּוֹ כָּל מָה שֶׁהִשִּׂיג בְּחוּשָׁיו מִשָּׁרְשֵׁי הָעוֹלָם וַעֲנָפָיו וּפְשׁוּטוֹ וּמֶרְכָּבוֹ וְעֶלְיוֹנוֹ וְתַחְתּוֹנוֹ שֶׁכֻּלּוֹ עוֹמֵד בִּדְבַר ה׳ וְשׁוֹמֵר בְּרִית ה׳.
 
 
-**THE SIXTH:***(obligation to not disobey G-d)*To make an accounting with oneself, when one feels that his tendencies are to rebel against the Creator and to break His covenant. Let him take account with himself and put to heart that all of what he perceives in the world with his senses - whether the foundations of the earth and its branches, or its elements and compounds, its higher (stars, planets) and its lower creations (i.e. physical creatures) - all of them exist by the word of G-d and guard His covenant (follow the laws of physics, etc).
+**THE SIXTH:** *(obligation to not disobey G-d)* To make an accounting with oneself, when one feels that his tendencies are to rebel against the Creator and to break His covenant. Let him take account with himself and put to heart that all of what he perceives in the world with his senses - whether the foundations of the earth and its branches, or its elements and compounds, its higher (stars, planets) and its lower creations (i.e. physical creatures) - all of them exist by the word of G-d and guard His covenant (follow the laws of physics, etc).
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:17
@@ -18485,7 +18485,7 @@ Consider, my brother, if one of your limbs were to transgress the Creator's comm
 וְהַשְּׁבִיעִי, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ לֵאלֹהָיו בִּתְנָאֵי הָעַבְדוּת וְשֶׁיְּקַבֵּל עַל עַצְמוֹ חוֹבוֹת הָאַדְנוּת לְבוֹרְאוֹ וּכְבָר זָכַרְנוּ רֻבָּם בַּשַּׁעַר הַשְּׁלִישִׁי מִן הַסֵּפֶר הַזֶּה יִדְרְשֵׁם הַמְּבַקֵּשׁ שָׁמָּה.
 
 
-**THE SEVENTH:***(to complete the conditions of slavehood to G-d)*To bring oneself to an accounting to His G-d regarding assuming the conditions of slavehood, and to take on himself the obligation of masterhood due to His Creator. We have noted most of the conditions in the third gate of this book. Let the seeker find them there.
+**THE SEVENTH:** *(to complete the conditions of slavehood to G-d)* To bring oneself to an accounting to His G-d regarding assuming the conditions of slavehood, and to take on himself the obligation of masterhood due to His Creator. We have noted most of the conditions in the third gate of this book. Let the seeker find them there.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:25
@@ -18562,7 +18562,7 @@ Therefore, my brother, bring yourself to an accounting on this matter and do not
 וְהַשְּׁמִינִי, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּמָה שֶׁהוּא חַיָּב בּוֹ מִיִּחוּד לִבּוֹ לֵאלֹהִים ית׳.
 
 
-**THE EIGHTH:***(obligation to serve G-d sincerely)*To bring oneself to an accounting in what one is obligated regarding devoting one's heart to G-d alone.
+**THE EIGHTH:** *(obligation to serve G-d sincerely)* To bring oneself to an accounting in what one is obligated regarding devoting one's heart to G-d alone.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:32
@@ -18706,7 +18706,7 @@ When the understanding person will reflect on this matter, he will feel disgrace
 וְהַתְּשִׁיעִי, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּמִינֵי מַעֲשֵׂה הָעֲבוֹדָה וְהִשְׁתַּדְּלוּתוֹ בָּהֶם לְמַחְלְקוֹתֵיהֶם בְּהִשְׁתַּדְּלוּתוֹ בְּמַעֲשֵׂי מַלְכּוֹ כְּשֶׁהוּא מֵטִיל עָלָיו מַעֲשֶׂה מִן הַמַּעֲשִׂים שֶׁיִּהְיוּ בִּתְנוּעוֹת גּוּפוֹ וְלֹא יַנִּיחַ מֵהִשְׁתַּדְּלוּתוֹ וִיכָלְתּוֹ מְאוּמָה שֶׁלֹּא יְשִׂימֵהוּ בּוֹ,
 
 
-**THE NINTH:***(intent in prayer and mitzvos)*To bring oneself to an accounting that his acts and exertion in doing the various religious activities in the service of G-d be at least as much as what he would do if his (human) king would request of him to do for some physical activity. Surely, he would not hold himself back in the least from exerting himself fully and to the best of his ability [for the human king].
+**THE NINTH:** *(intent in prayer and mitzvos)* To bring oneself to an accounting that his acts and exertion in doing the various religious activities in the service of G-d be at least as much as what he would do if his (human) king would request of him to do for some physical activity. Surely, he would not hold himself back in the least from exerting himself fully and to the best of his ability [for the human king].
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:45
@@ -19049,7 +19049,7 @@ As David said: "to do your will, O G-d, I desired" (Tehilim 40:9), and one shoul
 וְהָעֲשִׂירִי, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּהַשְׁקָפַת הַבּוֹרֵא עַל נִגְלֵהוּ וְנִסְתָּרוֹ וְשֶׁהוּא רוֹאֶה אוֹתוֹ וְזוֹכֵר כָּל מַעֲשָׂיו וּמָה שֶׁעוֹבֵר עַל לִבּוֹ מִן הַמַּחְשָׁבוֹת הַטּוֹבוֹת וְהָרָעוֹת וְיִהְיֶה מְפַחֵד תָּמִיד מִמֶּנּוּ וּמִשְׁתַּדֵּל לְתַקֵּן נִגְלֵהוּ וְנִסְתָּרוֹ לֵאלֹהִים יִתְבָּרַךְ,
 
 
-**THE TENTH:***(the watching of the Creator)*To make an accounting with oneself regarding the Creator's watching his outer and inner life. That G-d sees him, remembers all of his deeds and all of the thoughts that go through his mind, whether good or bad. And therefore, one should fear Him always, and make efforts to rectify one's public and private life to be in accord with G-d's will.
+**THE TENTH:** *(the watching of the Creator)* To make an accounting with oneself regarding the Creator's watching his outer and inner life. That G-d sees him, remembers all of his deeds and all of the thoughts that go through his mind, whether good or bad. And therefore, one should fear Him always, and make efforts to rectify one's public and private life to be in accord with G-d's will.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:76
@@ -19181,7 +19181,7 @@ And he makes his will like G-d's will, and his love, what He loves. He will cher
 וְהָאַחַד עָשָׂר, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ עַל מָה שֶׁעָבַר מִיָּמָיו אִם הִתְעַסֵּק בָּהֶם בַּעֲבוֹדַת אֱלֹהָיו אוֹ בַּעֲבוֹדַת יִצְרוֹ.
 
 
-**THE ELEVENTH:***(regular accounting of one's deeds)*To make an accounting with oneself regarding one's days which have already passed whether he was engaged in the service of G-d or the service of his own yetzer.
+**THE ELEVENTH:** *(regular accounting of one's deeds)* To make an accounting with oneself regarding one's days which have already passed whether he was engaged in the service of G-d or the service of his own yetzer.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:88
@@ -19225,7 +19225,7 @@ It was already said that the days are like scrolls, write on them what you would
 וְהַשְּׁנֵים עָשָׂר, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּעֵת הֶמְיַת לִבּוֹ וַחֲרִיצוּתוֹ עַל הָעוֹלָם בְּכָל הִשְׁתַּדְּלוּתוֹ וְתַכְלִית תַּחְבּוּלוֹתָיו וְסוֹף יְכָלְתּוֹ וְיִשְׁקֹל עִמָּהּ בְּזוֹתוֹ בְּעִנְיְנֵי אַחֲרִיתוֹ וְעַוְּתוֹ (ס״א ונטותו) מֵעֲבוֹדַת אֱלֹהָיו.
 
 
-**THE TWELFTH:***(the pursuit of physical)*To make an accounting with oneself at a time when one's heart is excited and diligent for worldly matters, applying himself fully with his utmost ingenuity and maximum ability, and to weigh this against one's laxness in matters of his final end, and his straying from the service of his G-d.
+**THE TWELFTH:** *(the pursuit of physical)* To make an accounting with oneself at a time when one's heart is excited and diligent for worldly matters, applying himself fully with his utmost ingenuity and maximum ability, and to weigh this against one's laxness in matters of his final end, and his straying from the service of his G-d.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:92
@@ -19335,7 +19335,7 @@ The discussion to complete this subject is too lengthy, let it be enough for you
 וְהַשְּׁלֹשָׁה עָשָׂר חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ עַל מַעֲשֵׂהוּ וְתוֹסֶפֶת הַכָּרָתוֹ עַל הִשְׁתַּדְּלוּתוֹ בַּעֲבוֹדַת הַבּוֹרֵא וְהַגָּעַת יְכָלְתּוֹ עַל מָה שֶׁהוּא מְשַׁלֵּם מֵחוֹבוֹת הַבּוֹרֵא עַל טוֹבוֹתָיו עָלָיו.
 
 
-**THE THIRTEENTH:***(not to waste any time)*To make an accounting with oneself regarding that one's wisdom is greater than his deeds, that one's recognition (of his duties) exceeds his efforts in the service of the Creator, and that one's capabilities exceeds what he is actually paying back to the Creator for His many favors to him.
+**THE THIRTEENTH:** *(not to waste any time)* To make an accounting with oneself regarding that one's wisdom is greater than his deeds, that one's recognition (of his duties) exceeds his efforts in the service of the Creator, and that one's capabilities exceeds what he is actually paying back to the Creator for His many favors to him.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:102
@@ -19412,7 +19412,7 @@ Instead, make this procrastination time into a bounty (use it properly), while y
 וְהָאַרְבָּעָה עָשָׂר, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּעֵת אַהֲבָתוֹ וּנְטוֹת נַפְשׁוֹ וּכְלוֹת רוּחוֹ אֶל כָּל מִי שֶׁשּׁוֹעֵר מִמֶּנּוּ שֶׁהוּא אוֹהֲבוֹ כְּמוֹ כֵן כְּמוֹ שֶׁכָּתוּב (משלי כז) כַּמַּיִם הַפָּנִים לַפָּנִים כֵּן לֵב הָאָדָם לָאָדָם,
 
 
-**THE FOURTEENTH:***(the spider web)*To make an accounting with oneself when feeling love, closeness, or devotion towards someone who one thinks loves him, as written: "As in water, face reflects face, so the heart of man to another man" (Mishlei 27:19).
+**THE FOURTEENTH:** *(the spider web)* To make an accounting with oneself when feeling love, closeness, or devotion towards someone who one thinks loves him, as written: "As in water, face reflects face, so the heart of man to another man" (Mishlei 27:19).
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:109
@@ -19533,7 +19533,7 @@ Commune with your soul, my brother, on this and on similar ideas to it, and forc
 וְהַחֲמִשָּׁה עָשָׂר חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּהַזְמָנָתוֹ בִּמְזוֹנוֹתָיו קֹדֶם הַצֹּרֶךְ אֲלֵיהֶם וְאֵינֶנּוּ יוֹדֵעַ אִם יַעֲמֹד וְיִחְיֶה עַד עֵת שֶׁיֵּהָנֶה מֵהֶם וְכֵן כְּשֶׁהוּא צָרִיךְ לָלֶכֶת בְּדֶרֶךְ רְחוֹקָה מַזְמִין עִנְיְנֵי הֲלִיכָתוֹ קֹדֶם לָכֵן בְּיָמִים וִיעַיֵּן בְּמָה שֶׁהוּא עוֹבֵר בַּמָּקוֹם שֶׁהוּא הוֹלֵךְ אֵלָיו מִן הַמִּסְחָרִים ואח״כ בְּמָה שֶׁיִּרְכַּב וּבְמָה שֶׁיַּגִּיעֵהוּ מִן הַצֵּדָה וּבְחֶבְרָה וּבַמַּחֲנוֹת אֲשֶׁר יַחֲנֶה בָּהֶם בְּדַרְכּוֹ וְהַדּוֹמֶה לָזֶה וְאֵינֶנּוּ יוֹדֵעַ בְּמָה שֶׁגָּזַר לוֹ הַבּוֹרֵא מִזֶּה וְלֹא בַּאֲרִיכוּת יָמָיו.
 
 
-**THE FIFTEENTH:***(preparing for the journey)*To make an accounting with oneself when preparing provisions before needing them, without knowing whether he will live until the time that he will be able to benefit from them. Likewise, when one needs to go on a long journey, he will prepare matters of his journey many days in advance: he researches which merchandise he will be able to sell at the place he is going, and then prepares what he will ride on, and what he can of provisions and company, and which stations he will stop along the way, and similar to this, despite not knowing what the Creator decreed for him on all of this nor how long he will live.
+**THE FIFTEENTH:** *(preparing for the journey)* To make an accounting with oneself when preparing provisions before needing them, without knowing whether he will live until the time that he will be able to benefit from them. Likewise, when one needs to go on a long journey, he will prepare matters of his journey many days in advance: he researches which merchandise he will be able to sell at the place he is going, and then prepares what he will ride on, and what he can of provisions and company, and which stations he will stop along the way, and similar to this, despite not knowing what the Creator decreed for him on all of this nor how long he will live.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:120
@@ -19577,7 +19577,7 @@ Alas to this confusion! How so universal it is! And to this drunkenness, how str
 וְהַשִּׁשָּׁה עָשָׂר חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ עַל אֹרֶךְ זְמַן עָמְדוֹ בָּעוֹלָם וְיַעֲלֶה עַל לִבּוֹ קִרְבַת קִצּוֹ וּבוֹא הַמָּוֶת אֵלָיו בְּעֵת שֶׁהוּא רוֹאֶה מִיתַת שְׁאָר הַחַיִּים פִּתְאוֹם מִמְּדַבֵּר וְזוּלָתוֹ מִבְּלִי הַקְדָּמַת יְדִיעָה בַּדָּבָר וְלֹא רֶמֶז וְלֹא מוֹעֵד יָדוּעַ שֶׁיִּהְיֶה בָּטוּחַ מֵהֱיוֹתוֹ בּוֹ, אֵינֶנּוּ מִתְעַכֵּב מִבּוֹא בְּכָל חֹדֶשׁ מֵחָדְשֵׁי הַשָּׁנָה וְלֹא בְּיוֹם מִיְּמוֹת הַחֹדֶשׁ וְלֹא בְּשָׁעָה מִשְּׁעוֹת הַיּוֹם וְאֵינֶנּוּ בָּא בִּימֵי הַזְּקֵנָה מִבַּלְעֲדֵי הַיְּשִׁישׁוּת וְהַבַּחֲרוּת וְהַנַּעֲרוּת וְהַיַּלְדוּת וְהַיַּנְקוּת, אַךְ הוּא קוֹרֶה (ס״א קורא) אֶת הַחַיִּים בְּכָל זְמַן וּבְכָל עֵת וּבְכָל מָקוֹם,
 
 
-**THE SIXTEENTH:***(reflecting when seeing sudden death)*To make an accounting with oneself on the lengthy amount of time he survived in this world, and to put to heart the approaching of his end, and the coming of death on him, at a time when he sees that other living things, whether of the speaking (human beings) or otherwise (the animals), die suddenly without foreknowledge, nor even any hint, and (to put to heart) that there is no time that a person can be assured that it is not his time. It does not refrain from coming any month of the months of the year, nor any day of the days of the month, nor any hour of the hours of the day. It does not come only in old age, sparing the middle aged, or the young men, the young girls, the children or babies, rather it befalls all the living at all times, in every stage, and in every place.
+**THE SIXTEENTH:** *(reflecting when seeing sudden death)* To make an accounting with oneself on the lengthy amount of time he survived in this world, and to put to heart the approaching of his end, and the coming of death on him, at a time when he sees that other living things, whether of the speaking (human beings) or otherwise (the animals), die suddenly without foreknowledge, nor even any hint, and (to put to heart) that there is no time that a person can be assured that it is not his time. It does not refrain from coming any month of the months of the year, nor any day of the days of the month, nor any hour of the hours of the day. It does not come only in old age, sparing the middle aged, or the young men, the young girls, the children or babies, rather it befalls all the living at all times, in every stage, and in every place.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:124
@@ -19643,7 +19643,7 @@ And the wise man said: "the heart of the wise is in the house of mourning" (Kohe
 וְהַשִּׁבְעָה עָשָׂר: הִשְׂתַּכְּלוּתוֹ בְּעֵת שֶׁתִּטֶּה נַפְשׁוֹ לְחֶבְרַת בְּנֵי אָדָם וּלְהִשְׁתַּעֲשֵׁעַ בָּהֶם בְּמַעֲלוֹת הַבְּדִידוּת וְהַפְּרֵדָה מִבְּנֵי אָדָם וּבְרֹעַ חֶבְרַת כְּסִילֵיהֶם מִבְּלִי דֹּחַק שֶׁיְּבִיאֶנּוּ לְכָךְ.
 
 
-**THE SEVENTEENTH:***(benefits of solitude)*At a time when one sees himself tending towards association with people and enjoying their company, he should reflect on the benefits of solitude, and separation from people, and with the evil resulting from being in the company of fools without necessity.
+**THE SEVENTEENTH:** *(benefits of solitude)* At a time when one sees himself tending towards association with people and enjoying their company, he should reflect on the benefits of solitude, and separation from people, and with the evil resulting from being in the company of fools without necessity.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:130
@@ -19852,7 +19852,7 @@ And the wise man said: "He that walks with the wise shall become wise" (Mishlei 
 וְהַשְּׁמוֹנָה עָשָׂר, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בְּעֵת גַּבְהוּתָהּ וְהִתְגַּדְּלָהּ וְרֹחַק מִשְׁאָלֶיהָ (ס״א מאויה) בעוה״ז וְהוּא שֶׁיִּתְבּוֹנֵן עֶרְכּוֹ בֵּין הָעֶלְיוֹנִים וְהַתַּחְתּוֹנִים וְיִתְבָּאֵר לוֹ קַטְנוּתוֹ וּזְעִירוּתוֹ בֵּין יְצִירוֹת הַבּוֹרֵא יִתְבָּרַךְ כְּמוֹ שֶׁבֵּאַרְתִּי בָּעִנְיָן הַזֶּה בַּשַּׁעַר הַשִּׁשִּׁי מִן הַסֵּפֶר הַזֶּה.
 
 
-**THE EIGHTEENTH:***(the elevation of man)*To make an accounting with oneself when one feels himself becoming arrogant and proud, and (as a result) overly ambitious in this world - to then contemplate one's significance in the creation (before being elevated by G-d), among the lower and the celestial creations, then one will understand his puniness and lowliness among the works of the Creator, as I clarified on this matter in the sixth gate of this book.
+**THE EIGHTEENTH:** *(the elevation of man)* To make an accounting with oneself when one feels himself becoming arrogant and proud, and (as a result) overly ambitious in this world - to then contemplate one's significance in the creation (before being elevated by G-d), among the lower and the celestial creations, then one will understand his puniness and lowliness among the works of the Creator, as I clarified on this matter in the sixth gate of this book.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:149
@@ -19929,7 +19929,7 @@ You know what is beneficial for me, and how to guide me. I mentioned to You my n
 וְהַתִּשְׁעָה עָשָׂר, חֶשְׁבּוֹנוֹ עִם נַפְשׁוֹ בְּהַצָּלַת הַבּוֹרֵא אוֹתוֹ מִפִּגְעֵי הָעוֹלָם וְצָרוֹתָיו וּמִינֵי חֳלָאֵי בְּנֵי אָדָם בּוֹ וְאָפְנֵי הַמְּאֹרָעִים וְהַמְּצוּקִים מִמַּאֲסָר וְרָעָב וְצָמָא וְקוֹר וָחֹם וְסַמֵּי הַמָּוֶת וְהַחַיּוֹת הָרָעוֹת וְהַצָּרַעַת וְטֵרוּף הַדַּעַת וּמִינֵי בִּטּוּל הַהַרְגָּשׁוֹת וּמָה שֶׁדּוֹמֶה לָזֶה עִם יְדִיעָתוֹ שֶׁהוּא רָאוּי לָהֶם וּמְחֻיָּב בָּהֶם עַל מָה שֶׁקָּדְמוּ לוֹ מִן הָעֲוֹנוֹת וְהַחֲטָאִים לִפְנֵי הַבּוֹרֵא וְגֹדֶל מָה שֶׁעָבַר מֵהַמְרוֹתוֹ אֶת אֱלֹהָיו וּבְזוֹתוֹ בִּדְבָרָיו וְעָזְבוֹ הוֹדָאָתוֹ וְשִׁבְחוֹ וְסוּרוֹ מֵעֲבוֹדָתוֹ וְהַנָּחַת הַתְּשׁוּבָה וְהַהוֹדָאָה לִפְנֵי הָאֱלֹהִים מֵאֹרֶךְ זְמַן מֶרְיוֹ עִם הַתְמָדַת טוֹבוֹתָיו לוֹ וּתְדִירוּת חַסְדּוֹ עָלָיו,
 
 
-**THE NINETEENTH:***(disasters of the world)*To make an accounting with oneself in that the Creator has spared him from the disasters of the world, its sufferings, the various diseases which strike people, the calamities which befall them such as imprisonment, hunger, thirst, cold, burning, lethal poisons, dangerous animals, leprosy, insanity, paralysis, or the like - all the while knowing that they are fitting for him and he deserves them due to his previous sins and iniquities before the Creator, and the greatness of what occurred in the past, of his rebelling against G-d, and disrespecting His words, and leaving his duty of thanking and praising Him, and turning away from His service, and neglecting repentance and confession before G-d for his prolonged rebellion despite G-d's continuous favors and constant good on him.
+**THE NINETEENTH:** *(disasters of the world)* To make an accounting with oneself in that the Creator has spared him from the disasters of the world, its sufferings, the various diseases which strike people, the calamities which befall them such as imprisonment, hunger, thirst, cold, burning, lethal poisons, dangerous animals, leprosy, insanity, paralysis, or the like - all the while knowing that they are fitting for him and he deserves them due to his previous sins and iniquities before the Creator, and the greatness of what occurred in the past, of his rebelling against G-d, and disrespecting His words, and leaving his duty of thanking and praising Him, and turning away from His service, and neglecting repentance and confession before G-d for his prolonged rebellion despite G-d's continuous favors and constant good on him.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:156
@@ -19951,7 +19951,7 @@ When the intelligent man will look and contemplate how the Creator tests people 
 וְהָעֶשְׂרִים, חֶשְׁבּוֹנוֹ עִם נַפְשׁוֹ אִם יִהְיֶה לוֹ מָמוֹן בְּפָנִים שֶׁקָּנָהוּ וּבְאָפְנֵי הוֹצָאָתוֹ וְהוֹצָאַת חוֹבוֹת הַבּוֹרֵא מִמֶּנּוּ וּפְרֹעַ חוֹבוֹת בְּנֵי אָדָם כְּמוֹ שֶׁהוּא חַיָּב בּוֹ מִמֶּנּוּ וְאַל יַחֲשִׁיבֶנּוּ מֵעֲמֹד עָלָיו בִּלְבַד וְיֵדַע כִּי הוּא אֶצְלוֹ כְּמוֹ הַפִּקָּדוֹן יִשָּׁאֵר כָּל עוֹד (ס״א עת) שֶׁיִּרְצֶה הַבּוֹרֵא בְּיָדוֹ ואח״כ יַפְקִירֶנּוּ אֵצֶל אַחֵר בְּעֵת שֶׁיִּרְצֶה.
 
 
-**THE TWENTIETH:***(acquiring and spending money)*To make an accounting with oneself if he has wealth, in the manners he acquired it, and the ways he spends it, and whether he is fulfilling his obligations to G-d with it, and paying his debts to man according to how much he has, and not to think that the money will be for him alone, rather, to know that it is by him like a deposit - it will remain by him for as long as the Creator desires that it be in his hand, and afterwards He will transfer it to someone else when He wishes.
+**THE TWENTIETH:** *(acquiring and spending money)* To make an accounting with oneself if he has wealth, in the manners he acquired it, and the ways he spends it, and whether he is fulfilling his obligations to G-d with it, and paying his debts to man according to how much he has, and not to think that the money will be for him alone, rather, to know that it is by him like a deposit - it will remain by him for as long as the Creator desires that it be in his hand, and afterwards He will transfer it to someone else when He wishes.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:158
@@ -19973,7 +19973,7 @@ When the rich man contemplates this, he will not fear the damages time brings on
 וְהָאֶחָד וְעֶשְׂרִים, חֶשְׁבּוֹנוֹ עִם נַפְשׁוֹ עַל מָה שֶׁיֵּשׁ בִּיכָלְתּוֹ מִמַּעֲשֵׂה הָעֲבוֹדָה וּלְהַרְגִּיל בָּהּ וּלְהַתְמִיד עָלֶיהָ וְיָרוּץ וְיֶחֱרַץ לַעֲשׂוֹתָהּ עַר שֶׁתָּשׁוּב לוֹ לְמִנְהָג. ואח״כ יִשְׁתַּדֵּל לְהוֹסִיף עַל מָה שֶׁיֵּשׁ בִּיכָלְתּוֹ וְיִכְסֹף לוֹ בְּלִבּוֹ וְיַעֲלֶה אֵלָיו בְּמַחְשַׁבְתּוֹ וְיִשְׁאַל מֵהָאֵל לְעָזְרוֹ וּלְאַמְּצוֹ עַל יוֹתֵר מִמָּה שֶׁיֵּשׁ בִּיכָלְתּוֹ מִן הַיְּדִיעָה וְהַמַּעֲשֶׂה בְּלֵב וּמַצְפּוּן נֶאֱמָן.
 
 
-**THE TWENTY FIRST:***(on Divine help)* Accounting with oneself on the extent of his capability in the service of G-d and to train oneself in it, and be diligent in it, and to hasten and be zealous in doing it until it becomes habit to him, and afterwards to endeavor to do more than what was within one's ability, and to long for it in his heart, and desire it in his thoughts, and to plea to G-d with a faithful and genuine heart and mind to help him and strengthen him for what is above his current ability in understanding (torah) and in good deeds.
+**THE TWENTY FIRST:** *(on Divine help)* Accounting with oneself on the extent of his capability in the service of G-d and to train oneself in it, and be diligent in it, and to hasten and be zealous in doing it until it becomes habit to him, and afterwards to endeavor to do more than what was within one's ability, and to long for it in his heart, and desire it in his thoughts, and to plea to G-d with a faithful and genuine heart and mind to help him and strengthen him for what is above his current ability in understanding (torah) and in good deeds.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:160
@@ -20105,7 +20105,7 @@ But if one neglects from doing what is within his ability, and is lax in doing w
 וְהַשְּׁנַיִם וְעֶשְׂרִים, חֶשְׁבּוֹנוֹ עִם נַפְשׁוֹ עַל הִתְעָרְבוֹ עִם בְּנֵי אָדָם בְּתַקָּנַת הָעוֹלָם מֵחֲרִישָׁה וּקְצִירָה וּמִקָּח וּמִמְכָּר וְהָעִנְיָנִים שֶׁנֶּעֱזָרִים בָּהֶם קְצָת בְּנֵי אָדָם בִּקְצָתָם עַל יִשּׁוּב הָעוֹלָם שֶׁיֹּאהַב לָהֶם מָה שֶׁיֹּאהַב לְנַפְשׁוֹ מֵהֶם וְיִשְׂנָא לָהֶם מָה שֶׁיִּשְׂנָא לְנַפְשׁוֹ מֵהֶם וְיַחְמֹל עֲלֵיהֶם וְיִדְחֶה מֵהֶם כְּפִי יְכָלְתּוֹ מָה שֶׁיַּזִּיקֵם כְּמוֹ שֶׁכָּתוּב (ויקרא יט) וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ.
 
 
-**THE TWENTY SECOND:***(to love for others what you would love for yourself)*To make an accounting with oneself regarding his joining with people for furthering the general welfare, such as plowing or harvesting, buying and selling, and other societal matters which people help each other in - that he loves for them what he would love would happen to himself, and that he hates for them what he would hate would happen to himself, and that he has compassion for them, and saves them, according to his ability, from what would damage them, as written: "love your fellow as you love yourself" (Vayikra 19:18).
+**THE TWENTY SECOND:** *(to love for others what you would love for yourself)* To make an accounting with oneself regarding his joining with people for furthering the general welfare, such as plowing or harvesting, buying and selling, and other societal matters which people help each other in - that he loves for them what he would love would happen to himself, and that he hates for them what he would hate would happen to himself, and that he has compassion for them, and saves them, according to his ability, from what would damage them, as written: "love your fellow as you love yourself" (Vayikra 19:18).
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:172
@@ -20193,7 +20193,7 @@ And the wise man said: "Ointment and perfume rejoice the heart: so does the swee
 וְהַשְּׁלֹשָׁה וְעֶשְׂרִים, הַבְּחִינָה בְּכָל מָה שֶׁיֵּשׁ בָּעוֹלָם מִקְּטַנֵּי הַבְּרִיאוֹת וּגְדוֹלֵיהֶם וּמַעֲלוֹת הַמְדַבְּרִים בּוֹ וּמַדְרֵגוֹת הַבְּרוּאִים בְּתַחְתּוֹנוֹ וְעֶלְיוֹנוֹ וּתְכוּנַת הַגַּלְגַּלִּים וּתְנוּעוֹת הַשֶּׁמֶשׁ וְהַיָּרֵחַ וְהַכּוֹכָבִים הָעוֹמְדִים וְהַהוֹלְכִים וִירִידַת הַגְּשָׁמִים וּנְשִׁיבַת הָרוּחוֹת וִיצִיאַת הַוָּלָד מִן הָרֶחֶם, וּמָה שֶׁהוּא יוֹתֵר נִפְלָא מִזֶּה וְיוֹתֵר דַּק וְיוֹתֵר נִרְאֶה וְיוֹתֵר נִסְתָּר מִפִּלְאֵי הַבּוֹרֵא יִתְבָּרַךְ הַמּוֹרִים עַל תְּמִימוּת חָכְמָתוֹ וִיכָלְתּוֹ וְהַנְהָגָתוֹ הַטּוֹבָה וַחֲנִינָתוֹ הַכּוֹלֶלֶת וְרַחֲמָיו וְרֹב הַשְׁגָּחָתוֹ עַל הַבְּרוּאִים.
 
 
-**THE TWENTY THIRD:***(seeing G-d in nature)*To investigate all that exists in the universe, from the smallest creations to the largest, and the superior qualities human beings have in the world, and the levels of the creations below and above, and the arrangement of the heavenly spheres, the movement of the sun, the moon, the stars, those stationary and those which move, the falling of the rain, the blowing of the wind, the emergence of a baby from the womb, and other wonders of the Creator, which are more wondrous, more subtle, more apparent (yet) more mysterious which teach on His perfect wisdom and power, and His good guidance, and all encompassing grace, His mercy, and His abundant providence over His creations.
+**THE TWENTY THIRD:** *(seeing G-d in nature)* To investigate all that exists in the universe, from the smallest creations to the largest, and the superior qualities human beings have in the world, and the levels of the creations below and above, and the arrangement of the heavenly spheres, the movement of the sun, the moon, the stars, those stationary and those which move, the falling of the rain, the blowing of the wind, the emergence of a baby from the womb, and other wonders of the Creator, which are more wondrous, more subtle, more apparent (yet) more mysterious which teach on His perfect wisdom and power, and His good guidance, and all encompassing grace, His mercy, and His abundant providence over His creations.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:180
@@ -20259,7 +20259,7 @@ Do not hide yourself from contemplating them, and from investigating all of them
 וְהָאַרְבָּעָה וְעֶשְׂרִים, שֶׁתַּחְשֹׁב עִם נַפְשְׁךָ וְתִתְבָּעֶנָּה עַל כָּל עִנְיָן שֶׁנִּתְיַשֵּׁב אֶצְלָהּ מֵעִנְיְנֵי יְדִיעַת הָאֱלֹהִים וְתוֹרָתוֹ וְדִבְרֵי הָרִאשׁוֹנִים וְחִידוֹת הַחֲכָמִים וְעִנְיְנֵי הַתְּפִלּוֹת אֲשֶׁר יָדַעְתָּ מֵעֵת נַעֲרוּתְךָ וּבְרֹב יְמֵי גִּדּוּלְךָ וְלִמּוּדְךָ תְּחִלָּה כִּי צוּרוֹת הָעִנְיָנִים הַדַּקִּים אֵצֶל מִי שֶׁהַכָּרָתוֹ חֲלוּשָׁה אֵינָם כְּצוּרָתָם אֵצֶל מִי שֶׁהַכָּרָתוֹ חֲזָקָה וְכָל אֲשֶׁר תּוֹסִיף הַכָּרַת הָאָדָם יוֹסִיף בֵּרוּר בָּעִנְיָנִים,
 
 
-**THE TWENTY FOURTH:***(child's eyes)*That you make an accounting with yourself and claim from yourself on all matters which have been established in you regarding knowledge of G-d and His torah, and the words of the ancients, and the metaphors of the wise, and the contents of prayers, which you started learning in your childhood and youth. For the picture of a complex matter by one whose understanding is weak is not like the picture for one whose understanding is strong, and the more a man increases understanding, the more he will increase clarity.
+**THE TWENTY FOURTH:** *(child's eyes)* That you make an accounting with yourself and claim from yourself on all matters which have been established in you regarding knowledge of G-d and His torah, and the words of the ancients, and the metaphors of the wise, and the contents of prayers, which you started learning in your childhood and youth. For the picture of a complex matter by one whose understanding is weak is not like the picture for one whose understanding is strong, and the more a man increases understanding, the more he will increase clarity.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:186
@@ -20347,7 +20347,7 @@ But the fool ignores all of this, as one who walks in the darkness of night on a
 וְהַחֲמִשָּׁה וְעֶשְׂרִים, שֶׁיַּחְשֹׁב עִם נַפְשׁוֹ עַל מָה שֶׁשָּׁקַע בָּהּ מֵאַהֲבַת העוה״ז וְהַגְבָּרַת תַּאֲווֹתֶיהָ עַל אַהֲבַת העוה״ב וְיִשְׁתַּדֵּל לְהוֹצִיא אַהֲבַת העוה״ז מִלִּבּוֹ וּלְהַגְבִּיר אַהֲבַת העוה״ב עָלֶיהָ בְּהִסְתַּכְּלוֹ בְּאַחֲרִית שְׁנֵי הָעוֹלָמִים וּמָה שֶׁיִּהְיֶה סוֹף עִנְיָנוֹ בִּשְׁנֵי הַמְּעוֹנִים וְיִשְׁתַּדֵּל לְהַרְחִיק אַהֲבַת העוה״ז מִלִּבּוֹ וּלְקַיֵּם בּוֹ אַהֲבַת העוה״ב תָּמִיד.
 
 
-**THE TWENTY FIFTH:***(fire and water)*To make an accounting with oneself for being sunk in love of this world and strengthening its lusts over the love of Olam Haba (the next world), and to make efforts to remove the love of this world from one's heart, and strengthen the love of Olam Haba over it, by contemplating what will be one's end from both worlds and what will be one's final condition from both abodes, and to try to remove the love of this world from one's heart and to maintain the love of Olam Haba in it always.
+**THE TWENTY FIFTH:** *(fire and water)* To make an accounting with oneself for being sunk in love of this world and strengthening its lusts over the love of Olam Haba (the next world), and to make efforts to remove the love of this world from one's heart, and strengthen the love of Olam Haba over it, by contemplating what will be one's end from both worlds and what will be one's final condition from both abodes, and to try to remove the love of this world from one's heart and to maintain the love of Olam Haba in it always.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:194
@@ -20512,7 +20512,7 @@ But as for foolishness and frivolity he warned us against the smallest amount of
 וְהַשִּׁשָּׁה וְעֶשְׂרִים, חֶשְׁבּוֹנוֹ עִם נַפְשׁוֹ כְּשֶׁהוּא עוֹמֵד בְּמִצְוַת הַמֶּלֶךְ וְיִירָא מֵעָנְשׁוֹ אִם יַעֲבֹר עַל מִצְוֹתָיו וְלֹא יַרְגִּישׁ לְמִצְוֹת אֱלֹהָיו וְלֹא יִירָא מֵעָנְשׁוֹ בְּעָבְרוֹ עַל מִצְוֹתָיו.
 
 
-**THE TWENTY SIXTH:***(fearing a mortal king)*To make an accounting with oneself that when one is standing in the commandment of a king, he fears being punished if he transgresses the king's command, yet one does not trouble himself about the commandments of G-d, and does not fear His punishment if he transgresses His command.
+**THE TWENTY SIXTH:** *(fearing a mortal king)* To make an accounting with oneself that when one is standing in the commandment of a king, he fears being punished if he transgresses the king's command, yet one does not trouble himself about the commandments of G-d, and does not fear His punishment if he transgresses His command.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:209
@@ -20545,7 +20545,7 @@ How can an intelligent man not be ashamed of his G-d, whose decree cannot be ove
 וְהַשִּׁבְעָה וְעֶשְׂרִים, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ כְּשֶׁתָּבֹא עָלָיו רָעָה בְּגוּפוֹ אוֹ בְּמָמוֹנוֹ אוֹ בְּעִנְיָן מֵעִנְיָנָיו וִיקַבֵּל הַכֹּל מֵאֱלֹהָיו בְּשִׂמְחָה וְיִסְבֹּל סֵבֶל רוֹצֶה בְּדִין הָאֱלֹהִים וְלֹא סֵבֶל מִתְקַצֵּף עַל גְּזֵרָתוֹ.
 
 
-**THE TWENTY SEVENTH:***(bearing suffering)*To make an accounting with oneself when trouble strikes him, whether physically, financially, or any of his other matters. He should receive everything from his G-d with joy, and bear it as one who accepts the judgment of G-d and not bear it as one who is angry on His decree.
+**THE TWENTY SEVENTH:** *(bearing suffering)* To make an accounting with oneself when trouble strikes him, whether physically, financially, or any of his other matters. He should receive everything from his G-d with joy, and bear it as one who accepts the judgment of G-d and not bear it as one who is angry on His decree.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:212
@@ -20732,7 +20732,7 @@ Therefore, my brother, do not neglect to check your thoughts constantly in this 
 וְהַשְּׁמוֹנָה וְעֶשְׂרִים, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ אַחַר בִּטְחוֹנוֹ עַל הָאֱלֹהִים וּמָסְרוֹ אֵלָיו אֶת נַפְשׁוֹ וְאֶת מָמוֹנוֹ וּבָנָיו וְכָל עִנְיָנָיו כְּשֶׁיִּשְׁתַּנֶּה עִנְיָנוֹ וְיִגְזֹר הַבּוֹרֵא בְּמָה שֶׁאֵינוֹ מֵפִיק רְצוֹנוֹ.
 
 
-**THE TWENTY EIGHTH:***(total acceptance)* Making an accounting with oneself if, after putting his trust in G-d, giving himself over to Him, his money, his children, and all his matters to G-d's service, then his matters change and the Creator decrees for him something which is against his wishes.
+**THE TWENTY EIGHTH:** *(total acceptance)* Making an accounting with oneself if, after putting his trust in G-d, giving himself over to Him, his money, his children, and all his matters to G-d's service, then his matters change and the Creator decrees for him something which is against his wishes.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:229
@@ -20765,7 +20765,7 @@ Same for you, my brother, if you have given yourself and your possessions to G-d
 וְהַתִּשְׁעָה וְעֶשְׂרִים, שֶׁיִּתְבּוֹנֵן יִתְרוֹן נַפְשׁוֹ עַל גּוּפוֹ וְיַכִּיר יִתְרוֹן קְצָת בְּנֵי אָדָם עַל קְצָתָם עַד שֶׁאָדָם אֶחָד שָׁקוּל כְּנֶגֶד אֶלֶף בְּנֵי אָדָם וְיֵדַע כִּי יִתְרוֹנוֹ אֵינוֹ מִכֹּחוֹת גּוּפוֹ אַךְ מִצַּד מַעֲלוֹת נַפְשׁוֹ כְּמוֹ שֶׁנֶּאֱמַר לְדָוִד (שמואל ב יח) כִּי עַתָּה כָמֹנוּ עֲשָׂרָה אֲלָפִים.
 
 
-**THE TWENTY NINTH:***(greatness of the soul)*To contemplate the superiority of the soul over the body, and to realize that some men are greater than other men, until one man can be worth as much as a thousand men, and to know that this superiority is not due to superior qualities of his body, but rather due to the higher degree of his soul, as was said to David: "but now you are worth ten thousand of us" (Shmuel II 18:3).
+**THE TWENTY NINTH:** *(greatness of the soul)* To contemplate the superiority of the soul over the body, and to realize that some men are greater than other men, until one man can be worth as much as a thousand men, and to know that this superiority is not due to superior qualities of his body, but rather due to the higher degree of his soul, as was said to David: "but now you are worth ten thousand of us" (Shmuel II 18:3).
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:232
@@ -20809,7 +20809,7 @@ Therefore tend to her matters always, more than you tend to the matters of your 
 הַמַּשְׁלִים הַשְּׁלֹשִׁים, חֶשְׁבּוֹן הָאָדָם עִם נַפְשׁוֹ בִּתְנָאֵי הַגֵּרוּת בעוה״ז וְיַחְשֹׁב מַעֲלָתוֹ בּוֹ כְּמַעֲלַת אָדָם נָכְרִי הִגִּיעַ אֶל אֶרֶץ נָכְרִיָּה וְלֹא הִכִּיר א׳ מֵאַנְשֵׁי הַמְּדִינָה שֶׁהִגִּיעַ אֵלֶיהָ וְלֹא הָיָה א׳ מֵהֶם יוֹדֵעַ בּוֹ אֶלָּא שֶׁאֲדוֹנֵי הַמְּדִינָה חָמַל עָלָיו לְגֵרוּתוֹ וְהוֹרָהוּ מָה שֶׁיְּתַקֵּן עִנְיָנוֹ בָּהּ וְנָתַן לוֹ מְזוֹנוֹ יוֹם יוֹם וְצִוָּהוּ שֶׁלֹּא יַמְרֶה אֶת פִּיהוּ וְלֹא יַעֲבֹר עַל מִצְוָתוֹ וְיִחֲלוֹ וְהִפְחִידוֹ בִּגְמוּלוֹ וּבָעֹנֶשׁ כְּפִי הָרָאוּי לַזְּמַן וְלַמָּקוֹם וְהִזְהִירָהוּ עַל הַנְּסִיעָה וְלֹא הוֹדִיעוֹ הָעֵת.
 
 
-**THE THIRTIETH:***(stranger in a strange land)*The thirtieth and concluding accounting - to make an accounting with oneself regarding the conditions which a foreigner in this world. He should consider his status in it like that of a stranger who came from a faraway land and did not know even one of the inhabitants of the country he came to, and not one of them knew him. The king of the country had pity on him in that he was a stranger, and instructed him in that which will further his welfare. He provided him with his daily sustenance, and commanded him not to rebel against his laws, and not to transgress his commands. And he informed him of the benefit and reward if he obeyed him and scared him with the punishments (he would receive if he disobeyed him), appropriate for the time and place. And the king warned the immigrant that a time will come when he must leave there, but he did not reveal to him when this time would be.
+**THE THIRTIETH:** *(stranger in a strange land)* The thirtieth and concluding accounting - to make an accounting with oneself regarding the conditions which a foreigner in this world. He should consider his status in it like that of a stranger who came from a faraway land and did not know even one of the inhabitants of the country he came to, and not one of them knew him. The king of the country had pity on him in that he was a stranger, and instructed him in that which will further his welfare. He provided him with his daily sustenance, and commanded him not to rebel against his laws, and not to transgress his commands. And he informed him of the benefit and reward if he obeyed him and scared him with the punishments (he would receive if he disobeyed him), appropriate for the time and place. And the king warned the immigrant that a time will come when he must leave there, but he did not reveal to him when this time would be.
 
 
 ###### Duties of the Heart, Eighth Treatise on Examining the Soul 3:236

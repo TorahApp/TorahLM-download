@@ -198,7 +198,7 @@ Version (He): Friedberg Edition (Segments: 58, License: Public Domain)
 
 -העתקה מסוף פרק ה-
 [
-**ודיני** קיום שטרות שבפרק ששי ושביעי ושמיני מדרבנן:]
+ **ודיני** קיום שטרות שבפרק ששי ושביעי ושמיני מדרבנן:]
 
 
 
@@ -214,7 +214,7 @@ Version (He): Friedberg Edition (Segments: 58, License: Public Domain)
 
 -העתקה מסוף פרק ה-
 [
-**ודיני** קיום שטרות שבפרק ששי ושביעי ושמיני מדרבנן:]
+ **ודיני** קיום שטרות שבפרק ששי ושביעי ושמיני מדרבנן:]
 
 
 
@@ -230,7 +230,7 @@ Version (He): Friedberg Edition (Segments: 58, License: Public Domain)
 
 -העתקה מסוף פרק ה-
 [
-**ודיני** קיום שטרות שבפרק ששי ושביעי ושמיני מדרבנן:]
+ **ודיני** קיום שטרות שבפרק ששי ושביעי ושמיני מדרבנן:]
 
 
 
@@ -676,7 +676,7 @@ Version (He): Friedberg Edition (Segments: 58, License: Public Domain)
 [https://torahapp.org/share/book/Kiryat%20Sefer%20on%20Mishneh%20Torah%2C%20Testimony/r/21:3:1](https://torahapp.org/share/book/Kiryat%20Sefer%20on%20Mishneh%20Torah%2C%20Testimony/r/21:3:1)
 
 
-**העידו** על שורו של זה שנגח או על פלוני שהפיל שן עבדו וסומא עינו או איפכא משלמים כאשר זממו שישלם.
+**העידו**  על שורו של זה שנגח או על פלוני שהפיל שן עבדו וסומא עינו או איפכא משלמים כאשר זממו שישלם.
 
 
 

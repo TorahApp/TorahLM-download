@@ -466,7 +466,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Demai/r/2:12](https://torahapp.org/share/book/Tosefta%20Demai/r/2:12)
 
 
-בת ע"ה שנשאת לחבר אשת ע"ה שנשאת לחבר עבדו של ע"ה שנמכר לחבר צריכין לקבל עליהן בתחלה בת חבר שנשאת לעם הארץ אשת חבר שנשאת לעם הארץ עבדו של חבר שנמכר לעם הארץ הרי הן בחזקתן עד שיחשדו ר"ש בן אליעזר אומר צריכין לקבל עליהן בתחלה וכן היה ר"ש בן אלעזר אומר משום ר"מ מעשה באשה אחת שנשאת לחבר והיתה קומטת [קומעת] על ידו תפלין נשאת למוכס והיתה קושרת על ידו קשורין בנו של חבר שהיה למוד אצל עם הארץ עבדו של חבר שהיה למוד אצל עם הארץ הרי הן בחזקתן עד שיחשדו. בנו של עם הארץ שלמוד אצל חבר [עבדו של עם הארץ שהיה למוד אצל חבר] כל זמן שהן אצלו הרי הן כחבר יצאו מאצלו הרי הן כעם הארץ.
+בת ע"ה שנשאת לחבר אשת ע"ה שנשאת לחבר עבדו של ע"ה שנמכר לחבר צריכין לקבל עליהן בתחלה בת חבר שנשאת לעם הארץ אשת חבר שנשאת לעם הארץ עבדו של חבר שנמכר לעם הארץ הרי הן בחזקתן עד שיחשדו ר"ש בן אליעזר אומר צריכין לקבל עליהן בתחלה וכן היה ר"ש בן אלעזר אומר משום ר"מ מעשה באשה אחת שנשאת לחבר והיתה (קומטת) [קומעת] על ידו תפלין נשאת למוכס והיתה קושרת על ידו קשורין בנו של חבר שהיה למוד אצל עם הארץ עבדו של חבר שהיה למוד אצל עם הארץ הרי הן בחזקתן עד שיחשדו. בנו של עם הארץ שלמוד אצל חבר [עבדו של עם הארץ שהיה למוד אצל חבר] כל זמן שהן אצלו הרי הן כחבר יצאו מאצלו הרי הן כעם הארץ.
 
 
 [With respect to] the daughter of an am ha'aretz who marries a chaver, [or] the [former [?]] wife of an am ha'aretz who marries a chaver, [or] the servant of an am ha'aretz who is sold to a chaver, they [all] need to accept [the yoke of being a chaver] at the beginning (see Avodah Zarah 39a:17). The daughter of a chaver who marries an am ha'aretz, the wife of a chaver who marries an am ha'aretz, and the servant of an chaver who is sold to an am ha'aretz, behold, they are presumed [to maintain the strictures of a chaver] until they are suspected [of not doing so] (see *ibid.*). Rabbi Shimon ben Elazar (אלעזר not אליעזר) says, they need to accept it upon themselves at the beginning, and moreover Rabbi Shimon ben Elazar said in the name of Rabbi Meir (see Bekh. 31b:18), it so happened that there was a woman who married a chaver and who would tie tefillin on his hand, and she married a tax collector, and she would tie tax seals on his hand. The son of a chaver that was learning [presumably, a craft] at the home of an am ha'aretz, a servant of a chaver that was learning at the home of an am ha'aretz, behold, they are [nonetheless] presumed to [maintain the strictures of a chaver] until they are suspected. The son of an am ha'aretz who was learning at the home of a chaver, the worker of an am ha'aretz who was learning at the home of a chaver, whenever they're at his (i.e., the chaver's) house, behold, they are like a chaver. [But once they] leave from his home, behold, they are like an am ha'aretz.
@@ -718,7 +718,7 @@ They did not permit selling Demai except to a wholesale dealer. A homeowner who 
 [https://torahapp.org/share/book/Tosefta%20Demai/r/3:17](https://torahapp.org/share/book/Tosefta%20Demai/r/3:17)
 
 
-[המשלח] בין לעם הארץ ובין לחבר צריך לעשר רבן שמעון בן גמליאל אומר לעם הארץ צריך לעשר לחבר צריך להודיע אמר רבן שמעון בן גמליאל מעשה ששלח לו [לי] ר' יוסי ברבי אתרוג גדול מציפורי ואמר זה בא בידי מקסרי ולמדתי ממנו שלשה דברים אחד שהיה ודאי ושהיה טמא ושלא היה בידו אלא זה בלבד שאילו היה בידו אחר היה מעשר ממנו עליו.
+[המשלח] בין לעם הארץ ובין לחבר צריך לעשר רבן שמעון בן גמליאל אומר לעם הארץ צריך לעשר לחבר צריך להודיע אמר רבן שמעון בן גמליאל מעשה ששלח (לו) [לי] ר' יוסי ברבי אתרוג גדול מציפורי ואמר זה בא בידי מקסרי ולמדתי ממנו שלשה דברים אחד שהיה ודאי ושהיה טמא ושלא היה בידו אלא זה בלבד שאילו היה בידו אחר היה מעשר ממנו עליו.
 
 
 [With respect to one who] sends [produce to another], whether [through] an am ha'aretz or [through] a chaver, he [presumably, the sender] needs to tithe it. Rabban Shimon ben Gamliel says, [if he sends it] to an am ha'aretz, he [the sender] needs to tithe it, and [if he sends it] to a chaver, he [the chaver] needs to know (i.e., that it needs to be tithed, and therefore the sender doesn't need to tithe it). Rabban Shimon ben Gamliel said, it so happened that Rabbi Yosah son of Rabbi sent me a large etrog from Tizippori, and he said, "This came into my hands from Caesarea." And I learned from this three things: first, that it was certainly untithed, [second] that it was impure, and [third] that the [messenger] only had this one [etrog] in the hands, for if he had in his hands another one, he would have taken tithes from that one for it (i.e., on behalf of the etrog that was delivered to Rabban Shimon ben Gamliel).
@@ -740,7 +740,7 @@ One who purchases from a merchant, and he says, this one is "fixed" (i.e., tithe
 [https://torahapp.org/share/book/Tosefta%20Demai/r/3:19](https://torahapp.org/share/book/Tosefta%20Demai/r/3:19)
 
 
-חבר שהיה מוכר משפיע ומתוקן ונתמנה לו דבר שהוא דמאי צריך להודיע שכל דבר שהוא של דמאי צריך להודיע לכל ר"ג היה מאכיל את פועליו דמאי ומודיע ואם בידוע [של בעל הבית] מאותו המין אין צריך להודיע.
+חבר שהיה מוכר משפיע ומתוקן ונתמנה לו דבר שהוא דמאי צריך להודיע שכל דבר שהוא של דמאי צריך להודיע (לכל) ר"ג היה מאכיל את פועליו דמאי ומודיע ואם בידוע [של בעל הבית] מאותו המין אין צריך להודיע.
 
 
 A chaver that was selling [produce] in abundance and [which] was tithed, and he was assigned something that was Demai, he needs to inform [the purchaser] because everything that is Demai, one needs to inform. Rabban Gamliel used to feed his workers Demai (see Dem. 3:1), and he let them know. But if a homeowner [has already] informed them about the same type [of produce (i.e., that he subsequently sells or provides them)], then he doesn't need to inform them [again].
@@ -926,7 +926,7 @@ If he said to him, "Sell me aged wine," and he said to him, "[This is from] last
 חזקת תגר בכל מקום דמאי ואחד הנכרי ואחד הישראל ואחד הכותי במה דברים אמורים בזמן שמביאין לו מישראל אבל מביאין לו מן הנכרי ומן הכותי חזקתו ודאי איזהו תגר כל שהביא ושנה ושלש.
 
 
-[The produce sold by] a merchant in every place presumed to be Demai, regardless of whether he is a Gentile or a Jew or a Samaritan. What case does this refer to? To a situation where they bring him [produce to sell] from a Jew, but if they bring him [produce to sell] from a Gentile or from a Samaritan, it is presumed to be certainly untithed. What is a "merchant"? Anyone who brings [produce] and comes back a second time and a third time¹**<b>.**</b>
+[The produce sold by] a merchant in every place presumed to be Demai, regardless of whether he is a Gentile or a Jew or a Samaritan. What case does this refer to? To a situation where they bring him [produce to sell] from a Jew, but if they bring him [produce to sell] from a Gentile or from a Samaritan, it is presumed to be certainly untithed. What is a "merchant"? Anyone who brings [produce] and comes back a second time and a third time¹**.**
 
 footnotes:
 ¹ וְשָׁנָה, וְשִׁלֵּשׁ (see Shab. 61a:16)

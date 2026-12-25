@@ -171,8 +171,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/1:13:1)
 
 
-****
- השתא מפרש כנויי נדרים מה הן:
+השתא מפרש כנויי נדרים מה הן:
 
 
 
@@ -5961,8 +5960,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/11:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/11:31:1)
 
 
-****
- וקיי"ל כחכמים, ואפילו לא ידע שזה נדר של ענוי נפש, יפר ביום שנודע לו. מיהו בלא ידע שצריך להפר ביום שמעו, מודו לר"מ [שם כ"ד]:
+וקיי"ל כחכמים, ואפילו לא ידע שזה נדר של ענוי נפש, יפר ביום שנודע לו. מיהו בלא ידע שצריך להפר ביום שמעו, מודו לר"מ [שם כ"ד]:
 
 
 

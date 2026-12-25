@@ -2449,7 +2449,7 @@ The forms of animals: The Ra’avad wrote that the likeness of four faces togeth
 [https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Foreign%20Worship%20and%20Customs%20of%20the%20Nations/r/9:10:1](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Foreign%20Worship%20and%20Customs%20of%20the%20Nations/r/9:10:1)
 
 
-****וכתב עוד הראב"ד אבל אם יש דרך אחרת וכו'. א"א אין דבריו מיושבים כלל וכו' שאין כאן חשד עכ"ל. נראה שהוא ז"ל מדקדק מלשון רבינו שכתב ונקרה והלך בזו דדוקא בשקרה מקרה שהלך בזו אבל לכתחלה לא ילך בזו ולפיכך כתב אין דבריו מיושבים וכו'. ואני אומר שגם רבינו סבר כן שמותר לכתחלה ולא כתב ונקרה לומר דדוקא בשקרה מקרה שרי ולא לכתחלה אלא אורחא דמלתא נקט:
+וכתב עוד הראב"ד אבל אם יש דרך אחרת וכו'. א"א אין דבריו מיושבים כלל וכו' שאין כאן חשד עכ"ל. נראה שהוא ז"ל מדקדק מלשון רבינו שכתב ונקרה והלך בזו דדוקא בשקרה מקרה שהלך בזו אבל לכתחלה לא ילך בזו ולפיכך כתב אין דבריו מיושבים וכו'. ואני אומר שגם רבינו סבר כן שמותר לכתחלה ולא כתב ונקרה לומר דדוקא בשקרה מקרה שרי ולא לכתחלה אלא אורחא דמלתא נקט:
 
 
 ###### Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 9:10:2

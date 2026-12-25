@@ -2192,7 +2192,7 @@ Version (En): Sefaria Community Translation (Segments: 11)
 [https://torahapp.org/share/book/Pri%20Etz%20Chaim/s/Gate%20of%20Fringes/r/1:1](https://torahapp.org/share/book/Pri%20Etz%20Chaim/s/Gate%20of%20Fringes/r/1:1)
 
 
-**שער הה' - שער הציצית**ויתחלק לו' פרקים
+**שער הה' - שער הציצית** ויתחלק לו' פרקים
 
 
 ###### Pri Etz Chaim, Gate of Fringes 1:2

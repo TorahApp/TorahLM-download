@@ -3654,7 +3654,7 @@ Version (He): Milhamot Hashem, Leipzig, 1866 (Segments: 723, License: Public Dom
 [https://torahapp.org/share/book/The%20Wars%20of%20the%20Lord/s/Sixth%20Treatise,_Part%20One/r/1:2](https://torahapp.org/share/book/The%20Wars%20of%20the%20Lord/s/Sixth%20Treatise,_Part%20One/r/1:2)
 
 
-**חלק ראשון:****נשלים בו החקירה בזה הדרוש ונסיר הספקות הנופלות בה לפי מה שאפשר לנו.**
+**חלק ראשון: נשלים בו החקירה בזה הדרוש ונסיר הספקות הנופלות בה לפי מה שאפשר לנו.**
 
 
 ###### The Wars of the Lord, Sixth Treatise, Part One 1:3
@@ -5204,7 +5204,7 @@ Version (He): Milhamot Hashem, Leipzig, 1866 (Segments: 723, License: Public Dom
 [https://torahapp.org/share/book/The%20Wars%20of%20the%20Lord/s/Sixth%20Treatise,_Part%20Two/r/1:1](https://torahapp.org/share/book/The%20Wars%20of%20the%20Lord/s/Sixth%20Treatise,_Part%20Two/r/1:1)
 
 
-**חלק שני:****נבאר בו שמה שהביא אליו העיון הוא דעת תורתנו. ושם יתבאר מה שנזכר ממעשה בראשית. ואחר כן נביא בזה החלק שתי שאלות דתיות ונחקור בהם לפי מה שיתנהו העיון והתורה, והם הבמה יתכן שיהיו האותות והמופתים ואיך יהיו ועל יד מי יהיו ומי הוא הפועל, ובמה יבחן הנביא.**
+**חלק שני: נבאר בו שמה שהביא אליו העיון הוא דעת תורתנו. ושם יתבאר מה שנזכר ממעשה בראשית. ואחר כן נביא בזה החלק שתי שאלות דתיות ונחקור בהם לפי מה שיתנהו העיון והתורה, והם הבמה יתכן שיהיו האותות והמופתים ואיך יהיו ועל יד מי יהיו ומי הוא הפועל, ובמה יבחן הנביא.**
 
 
 ###### The Wars of the Lord, Sixth Treatise, Part Two 1:2
@@ -5212,7 +5212,7 @@ Version (He): Milhamot Hashem, Leipzig, 1866 (Segments: 723, License: Public Dom
 [https://torahapp.org/share/book/The%20Wars%20of%20the%20Lord/s/Sixth%20Treatise,_Part%20Two/r/1:2](https://torahapp.org/share/book/The%20Wars%20of%20the%20Lord/s/Sixth%20Treatise,_Part%20Two/r/1:2)
 
 
-**פרק ראשון:****נבאר בו שלא יתחייב מפני מה שנזכר בתורה ובדברי הנביאים שיהיה העולם הווה יש מאין במוחלט.**
+**פרק ראשון: נבאר בו שלא יתחייב מפני מה שנזכר בתורה ובדברי הנביאים שיהיה העולם הווה יש מאין במוחלט.**
 
 
 ###### The Wars of the Lord, Sixth Treatise, Part Two 1:3

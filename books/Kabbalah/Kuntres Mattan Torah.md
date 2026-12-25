@@ -3133,7 +3133,7 @@ footnotes:
 ⁴⁹ וִיז אַ פְרֹאנְטא – כוח המושך לאיזה דבר מלפניו [front – חזית, מלפנים].
 
 
-The first benefit is that the forces that manifest with God’s service are present before them as an attracting force, pulling from the front like magnetic attraction. They run towards it, attracted by it willingly, moved by yearning based on the spirit of love. Needless to say, they are devoid of any sorrow or suffering that the first category undergoes. The second benefit is that they hurry toward the desired outcome, because they are the righteous and the prophets that attain the aim in every generation, as explained in the article The****essence of the wisdom of Kabbalah (section 2)?
+The first benefit is that the forces that manifest with God’s service are present before them as an attracting force, pulling from the front like magnetic attraction. They run towards it, attracted by it willingly, moved by yearning based on the spirit of love. Needless to say, they are devoid of any sorrow or suffering that the first category undergoes. The second benefit is that they hurry toward the desired outcome, because they are the righteous and the prophets that attain the aim in every generation, as explained in the article The essence of the wisdom of Kabbalah (section 2)?
 
 
 ###### Kuntres Mattan Torah, Fifth Discourse; The Peace 65

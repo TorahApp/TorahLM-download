@@ -7554,7 +7554,7 @@ Fortunate is one who fulfils the will of God: The Tosafot Yom Tov explains that 
 [https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Soferim/r/18:4:1](https://torahapp.org/share/book/Nachalat%20Ya%27akov%20on%20Tractate%20Soferim/r/18:4:1)
 
 
-**** בק"ש נ"ל דתיבת בק"ש מיותר דהא בהדיא תנן בפ"ג דברכות דנשים פטורות מק"ש:
+בק"ש נ"ל דתיבת בק"ש מיותר דהא בהדיא תנן בפ"ג דברכות דנשים פטורות מק"ש:
 
 
 ###### Nachalat Ya'akov on Tractate Soferim 18:4:2

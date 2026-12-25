@@ -81,7 +81,7 @@ And your eyes shall see, and you shall say, The Lord is great beyond the border 
 [https://torahapp.org/share/book/Malachi/r/1:6](https://torahapp.org/share/book/Malachi/r/1:6)
 
 
-בֵּ֛ן יְכַבֵּ֥ד אָ֖ב וְעֶ֣בֶד אֲדֹנָ֑יו וְאִם־אָ֣ב אָ֣נִי אַיֵּ֣ה כְבוֹדִ֡י וְאִם־אֲדוֹנִ֣ים אָ֩נִי֩ אַיֵּ֨ה מוֹרָאִ֜י אָמַ֣ר**׀** יְהֹוָ֣ה צְבָא֗וֹת לָכֶם֙ הַכֹּֽהֲנִים֙ בּוֹזֵ֣י שְׁמִ֔י וַאֲמַרְתֶּ֕ם בַּמֶּ֥ה בָזִ֖ינוּ אֶת־שְׁמֶֽךָ׃
+בֵּ֛ן יְכַבֵּ֥ד אָ֖ב וְעֶ֣בֶד אֲדֹנָ֑יו וְאִם־אָ֣ב אָ֣נִי אַיֵּ֣ה כְבוֹדִ֡י וְאִם־אֲדוֹנִ֣ים אָ֩נִי֩ אַיֵּ֨ה מוֹרָאִ֜י אָמַ֣ר **׀** יְהֹוָ֣ה צְבָא֗וֹת לָכֶם֙ הַכֹּֽהֲנִים֙ בּוֹזֵ֣י שְׁמִ֔י וַאֲמַרְתֶּ֕ם בַּמֶּ֥ה בָזִ֖ינוּ אֶת־שְׁמֶֽךָ׃
 
 
 A son honours his father, and a servant his master: if then I am a father, where is my honour? and if I am a master, where is my fear? says the Lord of hosts to you, O priests, who despise my name. And you say, In what have we despised Thy name?
@@ -158,7 +158,7 @@ But you profane it, in that you suppose that the table of the Lord is disgusting
 [https://torahapp.org/share/book/Malachi/r/1:13](https://torahapp.org/share/book/Malachi/r/1:13)
 
 
-וַאֲמַרְתֶּם֩ הִנֵּ֨ה מַתְּלָאָ֜ה וְהִפַּחְתֶּ֣ם אוֹת֗וֹ אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת וַהֲבֵאתֶ֣ם גָּז֗וּל וְאֶת־הַפִּסֵּ֙חַ֙ וְאֶת־הַ֣חוֹלֶ֔ה וַהֲבֵאתֶ֖ם אֶת־הַמִּנְחָ֑ה הַאֶרְצֶ֥ה אוֹתָ֛הּ מִיֶּדְכֶ֖ם אָמַ֥ר יְהֹוָֽה׃{ס}
+וַאֲמַרְתֶּם֩ הִנֵּ֨ה מַתְּלָאָ֜ה וְהִפַּחְתֶּ֣ם אוֹת֗וֹ אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת וַהֲבֵאתֶ֣ם גָּז֗וּל וְאֶת־הַפִּסֵּ֙חַ֙ וְאֶת־הַ֣חוֹלֶ֔ה וַהֲבֵאתֶ֖ם אֶת־הַמִּנְחָ֑ה הַאֶרְצֶ֥ה אוֹתָ֛הּ מִיֶּדְכֶ֖ם אָמַ֥ר יְהֹוָֽה׃ {ס}
 
 
 And you have said, Behold, what a weariness it is! and you have snuffed at it, says the Lord of hosts; and you have brought that which was torn, and the lame, and the sick; so you have brought an offering: should I accept this at your hand? says the Lord.
@@ -227,7 +227,7 @@ And you shall know that I have sent this commandment to you, that my covenant mi
 [https://torahapp.org/share/book/Malachi/r/2:5](https://torahapp.org/share/book/Malachi/r/2:5)
 
 
-בְּרִיתִ֣י**׀** הָיְתָ֣ה אִתּ֗וֹ הַֽחַיִּים֙ וְהַשָּׁל֔וֹם וָאֶתְּנֵֽם־ל֥וֹ מוֹרָ֖א וַיִּֽירָאֵ֑נִי וּמִפְּנֵ֥י שְׁמִ֖י נִחַ֥ת הֽוּא׃
+בְּרִיתִ֣י **׀** הָיְתָ֣ה אִתּ֗וֹ הַֽחַיִּים֙ וְהַשָּׁל֔וֹם וָאֶתְּנֵֽם־ל֥וֹ מוֹרָ֖א וַיִּֽירָאֵ֑נִי וּמִפְּנֵ֥י שְׁמִ֖י נִחַ֥ת הֽוּא׃
 
 
 My covenant was with him for life and peace; and I gave them to him for the fear with which he feared me, and was afraid of my name.
@@ -271,7 +271,7 @@ But you have turned aside out of the way; you have caused many to stumble in the
 [https://torahapp.org/share/book/Malachi/r/2:9](https://torahapp.org/share/book/Malachi/r/2:9)
 
 
-וְגַם־אֲנִ֞י נָתַ֧תִּי אֶתְכֶ֛ם נִבְזִ֥ים וּשְׁפָלִ֖ים לְכׇל־הָעָ֑ם כְּפִ֗י אֲשֶׁ֤ר אֵֽינְכֶם֙ שֹׁמְרִ֣ים אֶת־דְּרָכַ֔י וְנֹשְׂאִ֥ים פָּנִ֖ים בַּתּוֹרָֽה׃{פ}
+וְגַם־אֲנִ֞י נָתַ֧תִּי אֶתְכֶ֛ם נִבְזִ֥ים וּשְׁפָלִ֖ים לְכׇל־הָעָ֑ם כְּפִ֗י אֲשֶׁ֤ר אֵֽינְכֶם֙ שֹׁמְרִ֣ים אֶת־דְּרָכַ֔י וְנֹשְׂאִ֥ים פָּנִ֖ים בַּתּוֹרָֽה׃ {פ}
 
 
 Therefore I also have made you contemptible and base before all the people, since you have not kept my ways, but have been partial in regard to the Tora.
@@ -293,7 +293,7 @@ Have we not all one father? has not one God created us? why do we deal treachero
 [https://torahapp.org/share/book/Malachi/r/2:11](https://torahapp.org/share/book/Malachi/r/2:11)
 
 
-בָּגְדָ֣ה יְהוּדָ֔ה וְתוֹעֵבָ֛ה נֶעֶשְׂתָ֥ה בְיִשְׂרָאֵ֖ל וּבִירוּשָׁלָ֑͏ִם כִּ֣י**׀** חִלֵּ֣ל יְהוּדָ֗ה קֹ֤דֶשׁ יְהֹוָה֙ אֲשֶׁ֣ר אָהֵ֔ב וּבָעַ֖ל בַּת־אֵ֥ל נֵכָֽר׃
+בָּגְדָ֣ה יְהוּדָ֔ה וְתוֹעֵבָ֛ה נֶעֶשְׂתָ֥ה בְיִשְׂרָאֵ֖ל וּבִירוּשָׁלָ֑͏ִם כִּ֣י **׀** חִלֵּ֣ל יְהוּדָ֗ה קֹ֤דֶשׁ יְהֹוָה֙ אֲשֶׁ֣ר אָהֵ֔ב וּבָעַ֖ל בַּת־אֵ֥ל נֵכָֽר׃
 
 
 Yehuda has dealt treacherously, and a disgusting thing has been done in Yisra᾽el and in Yerushalayim; for Yehuda has profaned the holiness of the Lord which he loved, and has married the daughter of a strange god.
@@ -304,7 +304,7 @@ Yehuda has dealt treacherously, and a disgusting thing has been done in Yisra᾽
 [https://torahapp.org/share/book/Malachi/r/2:12](https://torahapp.org/share/book/Malachi/r/2:12)
 
 
-יַכְרֵ֨ת יְהֹוָ֜ה לָאִ֨ישׁ אֲשֶׁ֤ר יַעֲשֶׂ֙נָּה֙ עֵ֣ר וְעֹנֶ֔ה מֵאׇהֳלֵ֖י יַעֲקֹ֑ב וּמַגִּ֣ישׁ מִנְחָ֔ה לַיהֹוָ֖ה צְבָאֽוֹת׃{פ}
+יַכְרֵ֨ת יְהֹוָ֜ה לָאִ֨ישׁ אֲשֶׁ֤ר יַעֲשֶׂ֙נָּה֙ עֵ֣ר וְעֹנֶ֔ה מֵאׇהֳלֵ֖י יַעֲקֹ֑ב וּמַגִּ֣ישׁ מִנְחָ֔ה לַיהֹוָ֖ה צְבָאֽוֹת׃ {פ}
 
 
 The Lord will cut off from the man that does this all living offspring from the tents of Ya῾aqov, or any to present an offering to the Lord of hosts.
@@ -326,7 +326,7 @@ And this is the second thing you do: you cover the altar of the Lord with tears,
 [https://torahapp.org/share/book/Malachi/r/2:14](https://torahapp.org/share/book/Malachi/r/2:14)
 
 
-וַאֲמַרְתֶּ֖ם עַל־מָ֑ה עַ֡ל כִּֽי־יְהֹוָה֩ הֵעִ֨יד בֵּינְךָ֜ וּבֵ֣ין**׀** אֵ֣שֶׁת נְעוּרֶ֗יךָ אֲשֶׁ֤ר אַתָּה֙ בָּגַ֣דְתָּה בָּ֔הּ וְהִ֥יא חֲבֶרְתְּךָ֖ וְאֵ֥שֶׁת בְּרִיתֶֽךָ׃
+וַאֲמַרְתֶּ֖ם עַל־מָ֑ה עַ֡ל כִּֽי־יְהֹוָה֩ הֵעִ֨יד בֵּינְךָ֜ וּבֵ֣ין **׀** אֵ֣שֶׁת נְעוּרֶ֗יךָ אֲשֶׁ֤ר אַתָּה֙ בָּגַ֣דְתָּה בָּ֔הּ וְהִ֥יא חֲבֶרְתְּךָ֖ וְאֵ֥שֶׁת בְּרִיתֶֽךָ׃
 
 
 And you say, Why is this? It is because the Lord has been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet she is thy companion, and the wife of thy covenant.
@@ -348,7 +348,7 @@ And has he not ordained one flesh, so that one should have a spiritual kin? And 
 [https://torahapp.org/share/book/Malachi/r/2:16](https://torahapp.org/share/book/Malachi/r/2:16)
 
 
-כִּֽי־שָׂנֵ֣א שַׁלַּ֗ח אָמַ֤ר יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל וְכִסָּ֤ה חָמָס֙ עַל־לְבוּשׁ֔וֹ אָמַ֖ר יְהֹוָ֣ה צְבָא֑וֹת וְנִשְׁמַרְתֶּ֥ם בְּרוּחֲכֶ֖ם וְלֹ֥א תִבְגֹּֽדוּ׃{פ}
+כִּֽי־שָׂנֵ֣א שַׁלַּ֗ח אָמַ֤ר יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל וְכִסָּ֤ה חָמָס֙ עַל־לְבוּשׁ֔וֹ אָמַ֖ר יְהֹוָ֣ה צְבָא֑וֹת וְנִשְׁמַרְתֶּ֥ם בְּרוּחֲכֶ֖ם וְלֹ֥א תִבְגֹּֽדוּ׃ {פ}
 
 
 For to put away is hateful, says the Lord, the God of Yisra᾽el, and violence will cover his garment, says the Lord of hosts: therefore take heed to your spirit, that you do not deal treacherously.
@@ -359,7 +359,7 @@ For to put away is hateful, says the Lord, the God of Yisra᾽el, and violence w
 [https://torahapp.org/share/book/Malachi/r/2:17](https://torahapp.org/share/book/Malachi/r/2:17)
 
 
-הוֹגַעְתֶּ֤ם יְהֹוָה֙ בְּדִבְרֵיכֶ֔ם וַאֲמַרְתֶּ֖ם בַּמָּ֣ה הוֹגָ֑עְנוּ בֶּאֱמׇרְכֶ֗ם כׇּל־עֹ֨שֵׂה רָ֜ע ט֣וֹב**׀** בְּעֵינֵ֣י יְהֹוָ֗ה וּבָהֶם֙ ה֣וּא חָפֵ֔ץ א֥וֹ אַיֵּ֖ה אֱלֹהֵ֥י הַמִּשְׁפָּֽט׃
+הוֹגַעְתֶּ֤ם יְהֹוָה֙ בְּדִבְרֵיכֶ֔ם וַאֲמַרְתֶּ֖ם בַּמָּ֣ה הוֹגָ֑עְנוּ בֶּאֱמׇרְכֶ֗ם כׇּל־עֹ֨שֵׂה רָ֜ע ט֣וֹב **׀** בְּעֵינֵ֣י יְהֹוָ֗ה וּבָהֶם֙ ה֣וּא חָפֵ֔ץ א֥וֹ אַיֵּ֖ה אֱלֹהֵ֥י הַמִּשְׁפָּֽט׃
 
 
 You have wearied the Lord with your words. Yet you say, In what have we wearied him? When you say, Everyone that does evil is good in the sight of the Lord, and he delights in them; or, Where is the God of judgment?
@@ -373,7 +373,7 @@ You have wearied the Lord with your words. Yet you say, In what have we wearied 
 [https://torahapp.org/share/book/Malachi/r/3:1](https://torahapp.org/share/book/Malachi/r/3:1)
 
 
-הִנְנִ֤י שֹׁלֵ֙חַ֙ מַלְאָכִ֔י וּפִנָּה־דֶ֖רֶךְ לְפָנָ֑י וּפִתְאֹם֩ יָב֨וֹא אֶל־הֵיכָל֜וֹ הָאָד֣וֹן**׀** אֲשֶׁר־אַתֶּ֣ם מְבַקְשִׁ֗ים וּמַלְאַ֨ךְ הַבְּרִ֜ית אֲשֶׁר־אַתֶּ֤ם חֲפֵצִים֙ הִנֵּה־בָ֔א אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃
+הִנְנִ֤י שֹׁלֵ֙חַ֙ מַלְאָכִ֔י וּפִנָּה־דֶ֖רֶךְ לְפָנָ֑י וּפִתְאֹם֩ יָב֨וֹא אֶל־הֵיכָל֜וֹ הָאָד֣וֹן **׀** אֲשֶׁר־אַתֶּ֣ם מְבַקְשִׁ֗ים וּמַלְאַ֨ךְ הַבְּרִ֜ית אֲשֶׁר־אַתֶּ֤ם חֲפֵצִים֙ הִנֵּה־בָ֔א אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃
 
 
 Behold, I send my messenger, and he shall clear the way before me: and the Lord, whom you seek, shall suddenly come to his temple; and the messenger of the covenant, whom you delight in, behold, he shall come, says the Lord of hosts.
@@ -417,7 +417,7 @@ Then shall the offering of Yehuda and Yerushalayim be pleasant to the Lord, as i
 [https://torahapp.org/share/book/Malachi/r/3:5](https://torahapp.org/share/book/Malachi/r/3:5)
 
 
-וְקָרַבְתִּ֣י אֲלֵיכֶם֮ לַמִּשְׁפָּט֒ וְהָיִ֣יתִי**׀** עֵ֣ד מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙ וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר וּבְעֹשְׁקֵ֣י שְׂכַר־שָׂ֠כִ֠יר אַלְמָנָ֨ה וְיָת֤וֹם וּמַטֵּי־גֵר֙ וְלֹ֣א יְרֵא֔וּנִי אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃
+וְקָרַבְתִּ֣י אֲלֵיכֶם֮ לַמִּשְׁפָּט֒ וְהָיִ֣יתִי **׀** עֵ֣ד מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙ וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר וּבְעֹשְׁקֵ֣י שְׂכַר־שָׂ֠כִ֠יר אַלְמָנָ֨ה וְיָת֤וֹם וּמַטֵּי־גֵר֙ וְלֹ֣א יְרֵא֔וּנִי אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃
 
 
 And I will come near to you to judgment; and I will be a swift witness against the sorcerers, and against the adulterers, and against false swearers, and against those who oppress the hireling in his wages, the widow, and the fatherless, and who turn aside the stranger from his right, and fear not me, says the Lord of hosts.
@@ -494,7 +494,7 @@ And I will rebuke the devourer for your sakes, and he shall not destroy the frui
 [https://torahapp.org/share/book/Malachi/r/3:12](https://torahapp.org/share/book/Malachi/r/3:12)
 
 
-וְאִשְּׁר֥וּ אֶתְכֶ֖ם כׇּל־הַגּוֹיִ֑ם כִּֽי־תִהְי֤וּ אַתֶּם֙ אֶ֣רֶץ חֵ֔פֶץ אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃{פ}
+וְאִשְּׁר֥וּ אֶתְכֶ֖ם כׇּל־הַגּוֹיִ֑ם כִּֽי־תִהְי֤וּ אַתֶּם֙ אֶ֣רֶץ חֵ֔פֶץ אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃ {פ}
 
 
 And all nations shall call you blessed: for you shall be a land of delight, says the Lord of hosts.
@@ -560,7 +560,7 @@ And they shall be mine, says the Lord of hosts, on that day which I appoint as m
 [https://torahapp.org/share/book/Malachi/r/3:18](https://torahapp.org/share/book/Malachi/r/3:18)
 
 
-וְשַׁבְתֶּם֙ וּרְאִיתֶ֔ם בֵּ֥ין צַדִּ֖יק לְרָשָׁ֑ע בֵּ֚ין עֹבֵ֣ד אֱלֹהִ֔ים לַאֲשֶׁ֖ר לֹ֥א עֲבָדֽוֹ׃{פ}
+וְשַׁבְתֶּם֙ וּרְאִיתֶ֔ם בֵּ֥ין צַדִּ֖יק לְרָשָׁ֑ע בֵּ֚ין עֹבֵ֣ד אֱלֹהִ֔ים לַאֲשֶׁ֖ר לֹ֥א עֲבָדֽוֹ׃ {פ}
 
 
 Then you shall return, and see the difference between the righteous and the wicked, between him that serves God and him that does not serve him.
@@ -593,7 +593,7 @@ But to you who fear my name the sun of righteousness shall arise with healing in
 [https://torahapp.org/share/book/Malachi/r/3:21](https://torahapp.org/share/book/Malachi/r/3:21)
 
 
-וְעַסּוֹתֶ֣ם רְשָׁעִ֔ים כִּֽי־יִהְי֣וּ אֵ֔פֶר תַּ֖חַת כַּפּ֣וֹת רַגְלֵיכֶ֑ם בַּיּוֹם֙ אֲשֶׁ֣ר אֲנִ֣י עֹשֶׂ֔ה אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃{פ}
+וְעַסּוֹתֶ֣ם רְשָׁעִ֔ים כִּֽי־יִהְי֣וּ אֵ֔פֶר תַּ֖חַת כַּפּ֣וֹת רַגְלֵיכֶ֑ם בַּיּוֹם֙ אֲשֶׁ֣ר אֲנִ֣י עֹשֶׂ֔ה אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃ {פ}
 
 
 And you shall tread down the wicked; for they shall be ashes under the soles of your feet on the day that I do this, says the Lord of hosts.

@@ -239,7 +239,7 @@ If he owed him money, he should return it to his heirs. If he is unaware of the 
 כָּל אֶחָד וְאֶחָד מִבְּנֵי הָאָדָם יֵשׁ לוֹ זְכֻיּוֹת וַעֲוֹנוֹת. מִי שֶׁזְּכֻיּוֹתָיו יְתֵרוֹת עַל עֲוֹנוֹתָיו צַדִּיק. וּמִי שֶׁעֲוֹנוֹתָיו יְתֵרוֹת עַל זְכֻיּוֹתָיו רָשָׁע. מֶחֱצָה לְמֶחֱצָה בֵּינוֹנִי. וְכֵן הַמְּדִינָה אִם הָיוּ זְכֻיּוֹת כָּל יוֹשְׁבֶיהָ מְרֻבּוֹת עַל עֲוֹנוֹתֵיהֶן הֲרֵי זוֹ צַדֶּקֶת. וְאִם הָיוּ עֲוֹנוֹתֵיהֶם מְרֻבִּין הֲרֵי זוֹ רְשָׁעָה. וְכֵן כָּל הָעוֹלָם כֻּלּוֹ:
 
 
-Each and every person has merits and sins. A person whose merits exceed his sins is [termed] righteous. A person whose sins exceed his merits is [termed] wicked. If [his sins and merits] are equal, he is termed *a* *Beinoni.*
+Each and every person has merits and sins. A person whose merits exceed his sins is [termed] righteous. A person whose sins exceed his merits is [termed] wicked. If [his sins and merits] are equal, he is termed *a Beinoni.*
 The same applies to an entire country. If the merits of all its inhabitants exceed their sins, it is [termed] righteous. If their sins are greater, it is [termed] wicked. The same applies to the entire world.
 
 

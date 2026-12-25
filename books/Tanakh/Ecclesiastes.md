@@ -129,7 +129,7 @@ The sun also rises, and the sun goes down, and hastens to its place where it ris
 [https://torahapp.org/share/book/Ecclesiastes/r/1:6](https://torahapp.org/share/book/Ecclesiastes/r/1:6)
 
 
-הוֹלֵךְ֙ אֶל־דָּר֔וֹם וְסוֹבֵ֖ב אֶל־צָפ֑וֹן סוֹבֵ֤ב׀סֹבֵב֙ הוֹלֵ֣ךְ הָר֔וּחַ וְעַל־סְבִיבֹתָ֖יו שָׁ֥ב הָרֽוּחַ׃
+הוֹלֵךְ֙ אֶל־דָּר֔וֹם וְסוֹבֵ֖ב אֶל־צָפ֑וֹן סוֹבֵ֤ב ׀ סֹבֵב֙ הוֹלֵ֣ךְ הָר֔וּחַ וְעַל־סְבִיבֹתָ֖יו שָׁ֥ב הָרֽוּחַ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -229,7 +229,7 @@ There is a thing [(in the world)] of which one might say: See, this is new. But,
 [https://torahapp.org/share/book/Ecclesiastes/r/1:11](https://torahapp.org/share/book/Ecclesiastes/r/1:11)
 
 
-אֵ֥ין זִכְר֖וֹן לָרִאשֹׁנִ֑ים וְגַ֨ם לָאַחֲרֹנִ֜ים שֶׁיִּהְי֗וּ לֹֽא־יִהְיֶ֤ה לָהֶם֙ זִכָּר֔וֹן עִ֥ם שֶׁיִּהְי֖וּ לָאַחֲרֹנָֽה׃{פ}
+אֵ֥ין זִכְר֖וֹן לָרִאשֹׁנִ֑ים וְגַ֨ם לָאַחֲרֹנִ֜ים שֶׁיִּהְי֗וּ לֹֽא־יִהְיֶ֤ה לָהֶם֙ זִכָּר֔וֹן עִ֥ם שֶׁיִּהְי֖וּ לָאַחֲרֹנָֽה׃ {פ}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -269,7 +269,7 @@ I, Koheleth, was king [(over all the world, and then, only] over Israel, [and th
 [https://torahapp.org/share/book/Ecclesiastes/r/1:13](https://torahapp.org/share/book/Ecclesiastes/r/1:13)
 
 
-וְנָתַ֣תִּי אֶת־לִבִּ֗י לִדְר֤וֹשׁ וְלָתוּר֙ בַּֽחׇכְמָ֔ה עַ֛ל כׇּל־אֲשֶׁ֥ר נַעֲשָׂ֖ה תַּ֣חַת הַשָּׁמָ֑יִם ה֣וּא**׀** עִנְיַ֣ן רָ֗ע נָתַ֧ן אֱלֹהִ֛ים לִבְנֵ֥י הָאָדָ֖ם לַעֲנ֥וֹת בּֽוֹ׃
+וְנָתַ֣תִּי אֶת־לִבִּ֗י לִדְר֤וֹשׁ וְלָתוּר֙ בַּֽחׇכְמָ֔ה עַ֛ל כׇּל־אֲשֶׁ֥ר נַעֲשָׂ֖ה תַּ֣חַת הַשָּׁמָ֑יִם ה֣וּא **׀** עִנְיַ֣ן רָ֗ע נָתַ֧ן אֱלֹהִ֛ים לִבְנֵ֥י הָאָדָ֖ם לַעֲנ֥וֹת בּֽוֹ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -612,7 +612,7 @@ And I turned [from all my affairs to consider] all my works that my hands had wr
 [https://torahapp.org/share/book/Ecclesiastes/r/2:12](https://torahapp.org/share/book/Ecclesiastes/r/2:12)
 
 
-וּפָנִ֤יתִֽי אֲנִי֙ לִרְא֣וֹת חׇכְמָ֔ה וְהוֹלֵל֖וֹת וְסִכְל֑וּת כִּ֣י**׀** מֶ֣ה הָאָדָ֗ם שֶׁיָּבוֹא֙ אַחֲרֵ֣י הַמֶּ֔לֶךְ אֵ֥ת אֲשֶׁר־כְּבָ֖ר עָשֽׂוּהוּ׃
+וּפָנִ֤יתִֽי אֲנִי֙ לִרְא֣וֹת חׇכְמָ֔ה וְהוֹלֵל֖וֹת וְסִכְל֑וּת כִּ֣י **׀** מֶ֣ה הָאָדָ֗ם שֶׁיָּבוֹא֙ אַחֲרֵ֣י הַמֶּ֔לֶךְ אֵ֥ת אֲשֶׁר־כְּבָ֖ר עָשֽׂוּהוּ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -915,7 +915,7 @@ For to the man who is good before Him, He has given [(viz. 2:24)] wisdom, and kn
 [https://torahapp.org/share/book/Ecclesiastes/r/3:1](https://torahapp.org/share/book/Ecclesiastes/r/3:1)
 
 
-לַכֹּ֖ל זְמָ֑ן וְעֵ֥ת לְכׇל־חֵ֖פֶץ תַּ֥חַת הַשָּׁמָֽיִם׃{ס}
+לַכֹּ֖ל זְמָ֑ן וְעֵ֥ת לְכׇל־חֵ֖פֶץ תַּ֥חַת הַשָּׁמָֽיִם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -935,7 +935,7 @@ For all there is a season, and there is a time for every thing under the heavens
 [https://torahapp.org/share/book/Ecclesiastes/r/3:2](https://torahapp.org/share/book/Ecclesiastes/r/3:2)
 
 
-עֵ֥ת לָלֶ֖דֶתוְעֵ֣ת לָמ֑וּתעֵ֣ת לָטַ֔עַתוְעֵ֖ת לַעֲק֥וֹר נָטֽוּעַ׃
+עֵ֥ת לָלֶ֖דֶת וְעֵ֣ת לָמ֑וּת עֵ֣ת לָטַ֔עַת וְעֵ֖ת לַעֲק֥וֹר נָטֽוּעַ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -955,7 +955,7 @@ There is a time to be born [(nine months)] and a time to die [(the allotted year
 [https://torahapp.org/share/book/Ecclesiastes/r/3:3](https://torahapp.org/share/book/Ecclesiastes/r/3:3)
 
 
-עֵ֤ת לַהֲרוֹג֙וְעֵ֣ת לִרְפּ֔וֹאעֵ֥ת לִפְר֖וֹץוְעֵ֥ת לִבְנֽוֹת׃
+עֵ֤ת לַהֲרוֹג֙ וְעֵ֣ת לִרְפּ֔וֹא עֵ֥ת לִפְר֖וֹץ וְעֵ֥ת לִבְנֽוֹת׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -975,7 +975,7 @@ A time to kill [(an entire people, e.g., Isaiah 14:30)], and a time to heal [tha
 [https://torahapp.org/share/book/Ecclesiastes/r/3:4](https://torahapp.org/share/book/Ecclesiastes/r/3:4)
 
 
-עֵ֤ת לִבְכּוֹת֙וְעֵ֣ת לִשְׂח֔וֹקעֵ֥ת סְפ֖וֹדוְעֵ֥ת רְקֽוֹד׃
+עֵ֤ת לִבְכּוֹת֙ וְעֵ֣ת לִשְׂח֔וֹק עֵ֥ת סְפ֖וֹד וְעֵ֥ת רְקֽוֹד׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -995,7 +995,7 @@ A time to cry, [(on the ninth of Av)], and a time to laugh, [(in time to come, v
 [https://torahapp.org/share/book/Ecclesiastes/r/3:5](https://torahapp.org/share/book/Ecclesiastes/r/3:5)
 
 
-עֵ֚ת לְהַשְׁלִ֣יךְ אֲבָנִ֔יםוְעֵ֖ת כְּנ֣וֹס אֲבָנִ֑יםעֵ֣ת לַחֲב֔וֹקוְעֵ֖ת לִרְחֹ֥ק מֵחַבֵּֽק׃
+עֵ֚ת לְהַשְׁלִ֣יךְ אֲבָנִ֔ים וְעֵ֖ת כְּנ֣וֹס אֲבָנִ֑ים עֵ֣ת לַחֲב֔וֹק וְעֵ֖ת לִרְחֹ֥ק מֵחַבֵּֽק׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1015,7 +1015,7 @@ A time to cast out "stones" [(the youths of Israel, cast out at the ruin of the 
 [https://torahapp.org/share/book/Ecclesiastes/r/3:6](https://torahapp.org/share/book/Ecclesiastes/r/3:6)
 
 
-עֵ֤ת לְבַקֵּשׁ֙וְעֵ֣ת לְאַבֵּ֔דעֵ֥ת לִשְׁמ֖וֹרוְעֵ֥ת לְהַשְׁלִֽיךְ׃
+עֵ֤ת לְבַקֵּשׁ֙ וְעֵ֣ת לְאַבֵּ֔ד עֵ֥ת לִשְׁמ֖וֹר וְעֵ֥ת לְהַשְׁלִֽיךְ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1035,7 +1035,7 @@ A time to seek [(the outcasts of Israel, viz. Ezekiel 34:16)], and a time to cau
 [https://torahapp.org/share/book/Ecclesiastes/r/3:7](https://torahapp.org/share/book/Ecclesiastes/r/3:7)
 
 
-עֵ֤ת לִקְר֙וֹעַ֙וְעֵ֣ת לִתְפּ֔וֹרעֵ֥ת לַחֲשׁ֖וֹתוְעֵ֥ת לְדַבֵּֽר׃
+עֵ֤ת לִקְר֙וֹעַ֙ וְעֵ֣ת לִתְפּ֔וֹר עֵ֥ת לַחֲשׁ֖וֹת וְעֵ֥ת לְדַבֵּֽר׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1055,7 +1055,7 @@ A time to rend [(the kingdom of the house of David, viz. I Kings 14:8)], and a t
 [https://torahapp.org/share/book/Ecclesiastes/r/3:8](https://torahapp.org/share/book/Ecclesiastes/r/3:8)
 
 
-עֵ֤ת לֶֽאֱהֹב֙וְעֵ֣ת לִשְׂנֹ֔אעֵ֥ת מִלְחָמָ֖הוְעֵ֥ת שָׁלֽוֹם׃{ס}
+עֵ֤ת לֶֽאֱהֹב֙ וְעֵ֣ת לִשְׂנֹ֔א עֵ֥ת מִלְחָמָ֖ה וְעֵ֥ת שָׁלֽוֹם׃ {ס}
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1358,7 +1358,7 @@ And I have seen [(through all these things)] that there is no good [(for a man)]
 [https://torahapp.org/share/book/Ecclesiastes/r/4:1](https://torahapp.org/share/book/Ecclesiastes/r/4:1)
 
 
-וְשַׁ֣בְתִּֽי אֲנִ֗י וָאֶרְאֶה֙ אֶת־כׇּל־הָ֣עֲשֻׁקִ֔ים אֲשֶׁ֥ר נַעֲשִׂ֖ים תַּ֣חַת הַשָּׁ֑מֶשׁ וְהִנֵּ֣ה**׀** דִּמְעַ֣ת הָעֲשֻׁקִ֗ים וְאֵ֤ין לָהֶם֙ מְנַחֵ֔ם וּמִיַּ֤ד עֹֽשְׁקֵיהֶם֙ כֹּ֔חַ וְאֵ֥ין לָהֶ֖ם מְנַחֵֽם׃
+וְשַׁ֣בְתִּֽי אֲנִ֗י וָאֶרְאֶה֙ אֶת־כׇּל־הָ֣עֲשֻׁקִ֔ים אֲשֶׁ֥ר נַעֲשִׂ֖ים תַּ֣חַת הַשָּׁ֑מֶשׁ וְהִנֵּ֣ה **׀** דִּמְעַ֣ת הָעֲשֻׁקִ֗ים וְאֵ֤ין לָהֶם֙ מְנַחֵ֔ם וּמִיַּ֤ד עֹֽשְׁקֵיהֶם֙ כֹּ֔חַ וְאֵ֥ין לָהֶ֖ם מְנַחֵֽם׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -1498,7 +1498,7 @@ And I again saw vanity under the sun.
 [https://torahapp.org/share/book/Ecclesiastes/r/4:8](https://torahapp.org/share/book/Ecclesiastes/r/4:8)
 
 
-יֵ֣שׁ אֶחָד֩ וְאֵ֨ין שֵׁנִ֜י גַּ֣ם בֵּ֧ן וָאָ֣ח אֵֽין־ל֗וֹ וְאֵ֥ין קֵץ֙ לְכׇל־עֲמָל֔וֹ גַּם־[עֵינ֖וֹ] (עיניו) לֹא־תִשְׂבַּ֣ע עֹ֑שֶׁר וּלְמִ֣י**׀** אֲנִ֣י עָמֵ֗ל וּמְחַסֵּ֤ר אֶת־נַפְשִׁי֙ מִטּוֹבָ֔ה גַּם־זֶ֥ה הֶ֛בֶל וְעִנְיַ֥ן רָ֖ע הֽוּא׃
+יֵ֣שׁ אֶחָד֩ וְאֵ֨ין שֵׁנִ֜י גַּ֣ם בֵּ֧ן וָאָ֣ח אֵֽין־ל֗וֹ וְאֵ֥ין קֵץ֙ לְכׇל־עֲמָל֔וֹ גַּם־[עֵינ֖וֹ] (עיניו) לֹא־תִשְׂבַּ֣ע עֹ֑שֶׁר וּלְמִ֣י **׀** אֲנִ֣י עָמֵ֗ל וּמְחַסֵּ֤ר אֶת־נַפְשִׁי֙ מִטּוֹבָ֔ה גַּם־זֶ֥ה הֶ֛בֶל וְעִנְיַ֥ן רָ֖ע הֽוּא׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2021,7 +2021,7 @@ Also, all of his days shall he eat in darkness, and [know] much ire, and sicknes
 [https://torahapp.org/share/book/Ecclesiastes/r/5:17](https://torahapp.org/share/book/Ecclesiastes/r/5:17)
 
 
-הִנֵּ֞ה אֲשֶׁר־רָאִ֣יתִי אָ֗נִי ט֣וֹב אֲשֶׁר־יָפֶ֣ה לֶֽאֱכוֹל־וְ֠לִשְׁתּ֠וֹת וְלִרְא֨וֹת טוֹבָ֜ה בְּכׇל־עֲמָל֣וֹ**׀** שֶׁיַּעֲמֹ֣ל תַּֽחַת־הַשֶּׁ֗מֶשׁ מִסְפַּ֧ר יְמֵי־חַיָּ֛ו אֲשֶׁר־נָֽתַן־ל֥וֹ הָאֱלֹהִ֖ים כִּי־ה֥וּא חֶלְקֽוֹ׃
+הִנֵּ֞ה אֲשֶׁר־רָאִ֣יתִי אָ֗נִי ט֣וֹב אֲשֶׁר־יָפֶ֣ה לֶֽאֱכוֹל־וְ֠לִשְׁתּ֠וֹת וְלִרְא֨וֹת טוֹבָ֜ה בְּכׇל־עֲמָל֣וֹ **׀** שֶׁיַּעֲמֹ֣ל תַּֽחַת־הַשֶּׁ֗מֶשׁ מִסְפַּ֧ר יְמֵי־חַיָּ֛ו אֲשֶׁר־נָֽתַן־ל֥וֹ הָאֱלֹהִ֖ים כִּי־ה֥וּא חֶלְקֽוֹ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2104,7 +2104,7 @@ There is an evil that I have seen under the sun, and it besets many men:
 [https://torahapp.org/share/book/Ecclesiastes/r/6:2](https://torahapp.org/share/book/Ecclesiastes/r/6:2)
 
 
-אִ֣ישׁ אֲשֶׁ֣ר יִתֶּן־ל֣וֹ הָאֱלֹהִ֡ים עֹ֩שֶׁר֩ וּנְכָסִ֨ים וְכָב֜וֹד וְֽאֵינֶ֨נּוּ חָסֵ֥ר לְנַפְשׁ֣וֹ**׀** מִכֹּ֣ל אֲשֶׁר־יִתְאַוֶּ֗ה וְלֹֽא־יַשְׁלִיטֶ֤נּוּ הָֽאֱלֹהִים֙ לֶאֱכֹ֣ל מִמֶּ֔נּוּ כִּ֛י אִ֥ישׁ נׇכְרִ֖י יֹֽאכְלֶ֑נּוּ זֶ֥ה הֶ֛בֶל וׇחֳלִ֥י רָ֖ע הֽוּא׃
+אִ֣ישׁ אֲשֶׁ֣ר יִתֶּן־ל֣וֹ הָאֱלֹהִ֡ים עֹ֩שֶׁר֩ וּנְכָסִ֨ים וְכָב֜וֹד וְֽאֵינֶ֨נּוּ חָסֵ֥ר לְנַפְשׁ֣וֹ **׀** מִכֹּ֣ל אֲשֶׁר־יִתְאַוֶּ֗ה וְלֹֽא־יַשְׁלִיטֶ֤נּוּ הָֽאֱלֹהִים֙ לֶאֱכֹ֣ל מִמֶּ֔נּוּ כִּ֛י אִ֥ישׁ נׇכְרִ֖י יֹֽאכְלֶ֑נּוּ זֶ֥ה הֶ֛בֶל וׇחֳלִ֥י רָ֖ע הֽוּא׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2124,7 +2124,7 @@ a man whom G-d gives wealth, and possessions, and honor, and his soul lacks noth
 [https://torahapp.org/share/book/Ecclesiastes/r/6:3](https://torahapp.org/share/book/Ecclesiastes/r/6:3)
 
 
-אִם־יוֹלִ֣יד אִ֣ישׁ מֵאָ֡ה וְשָׁנִים֩ רַבּ֨וֹת יִֽחְיֶ֜ה וְרַ֣ב**׀** שֶׁיִּהְי֣וּ יְמֵֽי־שָׁנָ֗יו וְנַפְשׁוֹ֙ לֹא־תִשְׂבַּ֣ע מִן־הַטּוֹבָ֔ה וְגַם־קְבוּרָ֖ה לֹא־הָ֣יְתָה לּ֑וֹ אָמַ֕רְתִּי ט֥וֹב מִמֶּ֖נּוּ הַנָּֽפֶל׃
+אִם־יוֹלִ֣יד אִ֣ישׁ מֵאָ֡ה וְשָׁנִים֩ רַבּ֨וֹת יִֽחְיֶ֜ה וְרַ֣ב **׀** שֶׁיִּהְי֣וּ יְמֵֽי־שָׁנָ֗יו וְנַפְשׁוֹ֙ לֹא־תִשְׂבַּ֣ע מִן־הַטּוֹבָ֔ה וְגַם־קְבוּרָ֖ה לֹא־הָ֣יְתָה לּ֑וֹ אָמַ֕רְתִּי ט֥וֹב מִמֶּ֖נּוּ הַנָּֽפֶל׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -2787,7 +2787,7 @@ All this I probed through wisdom [(the Torah)]. I said I would become wise [(and
 [https://torahapp.org/share/book/Ecclesiastes/r/7:24](https://torahapp.org/share/book/Ecclesiastes/r/7:24)
 
 
-רָח֖וֹק מַה־שֶּׁהָיָ֑ה וְעָמֹ֥ק׀עָמֹ֖ק מִ֥י יִמְצָאֶֽנּוּ׃
+רָח֖וֹק מַה־שֶּׁהָיָ֑ה וְעָמֹ֥ק ׀ עָמֹ֖ק מִ֥י יִמְצָאֶֽנּוּ׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -3170,7 +3170,7 @@ But it shall not go well for the wicked one and his days will not be prolonged, 
 [https://torahapp.org/share/book/Ecclesiastes/r/8:14](https://torahapp.org/share/book/Ecclesiastes/r/8:14)
 
 
-יֶשׁ־הֶ֘בֶל֮ אֲשֶׁ֣ר נַעֲשָׂ֣ה עַל־הָאָ֒רֶץ֒ אֲשֶׁ֣ר**׀** יֵ֣שׁ צַדִּיקִ֗ים אֲשֶׁ֨ר מַגִּ֤יעַ אֲלֵהֶם֙ כְּמַעֲשֵׂ֣ה הָרְשָׁעִ֔ים וְיֵ֣שׁ רְשָׁעִ֔ים שֶׁמַּגִּ֥יעַ אֲלֵהֶ֖ם כְּמַעֲשֵׂ֣ה הַצַּדִּיקִ֑ים אָמַ֕רְתִּי שֶׁגַּם־זֶ֖ה הָֽבֶל׃
+יֶשׁ־הֶ֘בֶל֮ אֲשֶׁ֣ר נַעֲשָׂ֣ה עַל־הָאָ֒רֶץ֒ אֲשֶׁ֣ר **׀** יֵ֣שׁ צַדִּיקִ֗ים אֲשֶׁ֨ר מַגִּ֤יעַ אֲלֵהֶם֙ כְּמַעֲשֵׂ֣ה הָרְשָׁעִ֔ים וְיֵ֣שׁ רְשָׁעִ֔ים שֶׁמַּגִּ֥יעַ אֲלֵהֶ֖ם כְּמַעֲשֵׂ֣ה הַצַּדִּיקִ֑ים אָמַ֕רְתִּי שֶׁגַּם־זֶ֖ה הָֽבֶל׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**
@@ -3293,7 +3293,7 @@ All [take it to heart] when [they perceive that] all [men receive their just des
 [https://torahapp.org/share/book/Ecclesiastes/r/9:3](https://torahapp.org/share/book/Ecclesiastes/r/9:3)
 
 
-זֶ֣ה**׀** רָ֗ע בְּכֹ֤ל אֲשֶֽׁר־נַעֲשָׂה֙ תַּ֣חַת הַשֶּׁ֔מֶשׁ כִּֽי־מִקְרֶ֥ה אֶחָ֖ד לַכֹּ֑ל וְגַ֣ם לֵ֣ב בְּֽנֵי־הָ֠אָדָ֠ם מָלֵא־רָ֨ע וְהוֹלֵל֤וֹת בִּלְבָבָם֙ בְּחַיֵּיהֶ֔ם וְאַחֲרָ֖יו אֶל־הַמֵּתִֽים׃
+זֶ֣ה **׀** רָ֗ע בְּכֹ֤ל אֲשֶֽׁר־נַעֲשָׂה֙ תַּ֣חַת הַשֶּׁ֔מֶשׁ כִּֽי־מִקְרֶ֥ה אֶחָ֖ד לַכֹּ֑ל וְגַ֣ם לֵ֣ב בְּֽנֵי־הָ֠אָדָ֠ם מָלֵא־רָ֨ע וְהוֹלֵל֤וֹת בִּלְבָבָם֙ בְּחַיֵּיהֶ֔ם וְאַחֲרָ֖יו אֶל־הַמֵּתִֽים׃
 
 
 **The Metsudah Five Megillot, Lakewood, N.J., 2001:**

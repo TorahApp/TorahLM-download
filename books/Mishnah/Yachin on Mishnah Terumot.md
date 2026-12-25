@@ -1280,8 +1280,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:24:1)
 
 
-****
- אי או:
+אי או:
 
 
 
@@ -2996,8 +2995,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:10:1)
 
 
-****
- או או:
+או או:
 
 
 
@@ -5324,8 +5322,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:20:1)
 
 
-****
- וכ"כ שאר וכו':
+וכ"כ שאר וכו':
 
 
 

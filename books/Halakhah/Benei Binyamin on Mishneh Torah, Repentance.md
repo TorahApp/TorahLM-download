@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:1:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:1:1)
 
 
-**כל**
-**מ"ע שבתורה כו'.** מקורו טהור מדברי המכילתא שהיה לפני רבינו והביאו בלשונו בס' המצות מצוה ע"ג ובס' החינוך במקומו:
+**כל** 
+ **מ"ע שבתורה כו'.** מקורו טהור מדברי המכילתא שהיה לפני רבינו והביאו בלשונו בס' המצות מצוה ע"ג ובס' החינוך במקומו:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 1:1:2
@@ -36,8 +36,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:1:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:1:2)
 
 
-**ולעולם**
-**אינו חוזר לדבר זה.** ד"ז לא נמצא בבבלי אבל הוא מבואר להדיא בירושלמי דיומא ספ"ח ושם הנוסח ובדרך רחוקה הייתי מהלך וכשם שעשיתי איני עושה יהרמ"א וכו' וכ"ה בויק"ר פ"ו ולפלא על הפוסקים רו"א שלא כ' ד"ז בנוסח הוידוים שהוא עיקר גדול בתשובה כמ"ש בכל ספרי הפוס' והוא תלמוד ערוך בפי רבינו מד' הירושלמי ואחז"ר מצאתי לשארי הג"ר רפאל כ"ץ בס' דעת קדושים שקדמני בזה תלי"ת:
+**ולעולם** 
+ **אינו חוזר לדבר זה.** ד"ז לא נמצא בבבלי אבל הוא מבואר להדיא בירושלמי דיומא ספ"ח ושם הנוסח ובדרך רחוקה הייתי מהלך וכשם שעשיתי איני עושה יהרמ"א וכו' וכ"ה בויק"ר פ"ו ולפלא על הפוסקים רו"א שלא כ' ד"ז בנוסח הוידוים שהוא עיקר גדול בתשובה כמ"ש בכל ספרי הפוס' והוא תלמוד ערוך בפי רבינו מד' הירושלמי ואחז"ר מצאתי לשארי הג"ר רפאל כ"ץ בס' דעת קדושים שקדמני בזה תלי"ת:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 1:1:3
@@ -45,8 +45,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:1:3](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:1:3)
 
 
-**שנאמר**
-**מכל חטאת האדם.** הוא מספרי זוטא ומובא בילקוט מכל חה"א ממה שחטא לחבירו בגניבה וגזילה ולה"ר ועכ"מ פ"ב ה"ט מש"כ בזה אבל באמת בכל חטא יש בו ב' חטאים למקום ולחבירו והכא מיירי מתשובה למקום ושם מתשובה לחבירו שהוא הריצוי והפיוס וא"ש כ"כ בס' ת"א להגר"ז ז"ל. כאאמו"ר ז"ל:
+**שנאמר** 
+ **מכל חטאת האדם.** הוא מספרי זוטא ומובא בילקוט מכל חה"א ממה שחטא לחבירו בגניבה וגזילה ולה"ר ועכ"מ פ"ב ה"ט מש"כ בזה אבל באמת בכל חטא יש בו ב' חטאים למקום ולחבירו והכא מיירי מתשובה למקום ושם מתשובה לחבירו שהוא הריצוי והפיוס וא"ש כ"כ בס' ת"א להגר"ז ז"ל. כאאמו"ר ז"ל:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 1:1:4
@@ -76,8 +76,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:3:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/1:3:1)
 
 
-**אפי'**
-**רשע כל ימיו.** לקמן פ"ג הי"ד תוספתא פ"א דקדושין:
+**אפי'** 
+ **רשע כל ימיו.** לקמן פ"ג הי"ד תוספתא פ"א דקדושין:
 
 
 
@@ -91,8 +91,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:2:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:2:1)
 
 
-**ומה**
-**היא התשובה כו' ויעיד עליו יודע תעלומות.** דברי קדשו נובעים מילקוט הושע סי' תקל"ב ע"פ שובה ישראל שא"ל ישראל להקב"ה אם אנו עושים תשובה מי מעיד בנו א"ל הקב"ה אם לרעה כו' ה"א שוי"ש עד ד"א. מש"כ הכ"מ פ"ק דר"ה כוונתו על הרי"ף [ורא"ש] שם:
+**ומה** 
+ **היא התשובה כו' ויעיד עליו יודע תעלומות.** דברי קדשו נובעים מילקוט הושע סי' תקל"ב ע"פ שובה ישראל שא"ל ישראל להקב"ה אם אנו עושים תשובה מי מעיד בנו א"ל הקב"ה אם לרעה כו' ה"א שוי"ש עד ד"א. מש"כ הכ"מ פ"ק דר"ה כוונתו על הרי"ף [ורא"ש] שם:
 
 
 
@@ -103,8 +103,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:4:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:4:1)
 
 
-**ומשנה**
-**שמו כלומר כו'.** ר"ה ט"ז ב' וירושלמי ספ"ז דשבת פעמים ששה"ש גורם:
+**ומשנה** 
+ **שמו כלומר כו'.** ר"ה ט"ז ב' וירושלמי ספ"ז דשבת פעמים ששה"ש גורם:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 2:4:2
@@ -112,8 +112,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:4:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:4:2)
 
 
-**וגולה**
-**ממקומו שגלות מכפרת עון.** סנהדרין ל"ז ב' ואולי זהו בכלל מש"ש בר"ה שינוי מקום גורם וע' מ"ק י"ז א' תוד"ה אם:
+**וגולה** 
+ **ממקומו שגלות מכפרת עון.** סנהדרין ל"ז ב' ואולי זהו בכלל מש"ש בר"ה שינוי מקום גורם וע' מ"ק י"ז א' תוד"ה אם:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 2:4:3
@@ -121,8 +121,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:4:3](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:4:3)
 
 
-**שגלות**
-**מכפרת עון.** סנהדרין ל"ז.
+**שגלות** 
+ **מכפרת עון.** סנהדרין ל"ז.
 
 
 
@@ -133,8 +133,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:7:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:7:1)
 
 
-**שמא**
-**יחנק בסעודתו.** גי' אחרת "שמא תטרף דעתו" ע"י לח"מ ויש להעיר לפי הגירסא שמא יחנק והרי למיתה דזמן מועט לא חיישינן ועי' שעה"מ ה' סוכה ומש"ש בס"ד ואפ"ל דזהו רק כשאנו דנין על אדם אחד פרטי משא"כ בדבר שהוא לאלפים ולרבבות בעת אחת ודאי שכיחא גם מיתה פתאומית ל"ע ע"כ ראוי לכ"ע לחוש לזה ובזה א"ש ד' רש"י יומא ו' ב' ועד שאתה כו' ע"ש [ובחי' שם כ' ד"נ בשם אאמו"ר ז"ל עפ"ד הירושלמי פ"י דשקלים ה"א וערובין מ"א ב' ושפת"י] וכה"ג כ' המפ' בענין חזקת כשרות ואכמ"ל:
+**שמא** 
+ **יחנק בסעודתו.** גי' אחרת "שמא תטרף דעתו" ע"י לח"מ ויש להעיר לפי הגירסא שמא יחנק והרי למיתה דזמן מועט לא חיישינן ועי' שעה"מ ה' סוכה ומש"ש בס"ד ואפ"ל דזהו רק כשאנו דנין על אדם אחד פרטי משא"כ בדבר שהוא לאלפים ולרבבות בעת אחת ודאי שכיחא גם מיתה פתאומית ל"ע ע"כ ראוי לכ"ע לחוש לזה ובזה א"ש ד' רש"י יומא ו' ב' ועד שאתה כו' ע"ש [ובחי' שם כ' ד"נ בשם אאמו"ר ז"ל עפ"ד הירושלמי פ"י דשקלים ה"א וערובין מ"א ב' ושפת"י] וכה"ג כ' המפ' בענין חזקת כשרות ואכמ"ל:
 
 
 
@@ -145,8 +145,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:8:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:8:1)
 
 
-**אבל**
-**אנחנו חטאנו.** ע' לקמן בסדר תפלה כתב אבל אנחנו ואבותינו אשמנו וכו'. בכ"מ: ופסק כראב"י וכו'. עי' כ"מ ספ"ב מה' בה"ד וצ"ע:
+**אבל** 
+ **אנחנו חטאנו.** ע' לקמן בסדר תפלה כתב אבל אנחנו ואבותינו אשמנו וכו'. בכ"מ: ופסק כראב"י וכו'. עי' כ"מ ספ"ב מה' בה"ד וצ"ע:
 
 
 
@@ -157,8 +157,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:9:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:9:1)
 
 
-**או**
-**גוזלו.** ע' בפ' חובל ומזיק פ"ה ה"ט צ"ע. במגדל עוז כתב ומעשה (של דיהודא בן טבאי) [דשמעון בו שטח וכו']כדפריך רב זוטרא בר טוביה משמיה דרב נחמן:
+**או** 
+ **גוזלו.** ע' בפ' חובל ומזיק פ"ה ה"ט צ"ע. במגדל עוז כתב ומעשה (של דיהודא בן טבאי) [דשמעון בו שטח וכו']כדפריך רב זוטרא בר טוביה משמיה דרב נחמן:
 
 
 
@@ -169,8 +169,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:10:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:10:1)
 
 
-**וכה"א**
-**על הגבעונים.** עי' יבמות ע"ח ב' וירושלמי רפ"ד דקדושין וע' בבלי ביצה ל"ב ב':
+**וכה"א** 
+ **על הגבעונים.** עי' יבמות ע"ח ב' וירושלמי רפ"ד דקדושין וע' בבלי ביצה ל"ב ב':
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 2:10:2
@@ -178,8 +178,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:10:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/2:10:2)
 
 
-**ונוח**
-**לרצות.** פ"ה דאבות:
+**ונוח** 
+ **לרצות.** פ"ה דאבות:
 
 
 
@@ -193,8 +193,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:2:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:2:1)
 
 
-**אדם**
-**שעונותיו וכו'.** ר"ה ט"ז:
+**אדם** 
+ **שעונותיו וכו'.** ר"ה ט"ז:
 
 
 
@@ -224,8 +224,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:5:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:5:2)
 
 
-**שכל**
-**ישראל י"ל חלעה"ב.** סנהדרין צ"ו א':
+**שכל** 
+ **ישראל י"ל חלעה"ב.** סנהדרין צ"ו א':
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 3:5:3
@@ -233,8 +233,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:5:3](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:5:3)
 
 
-**כ"י**
-**י"ל חלעוה"ב.** ר"פ חלק:
+**כ"י** 
+ **י"ל חלעוה"ב.** ר"פ חלק:
 
 
 
@@ -245,8 +245,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:6:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:6:1)
 
 
-**והעושים**
-**עבירות ביד רמה כיהויקים.** ירושלמי פ"ק דפאה ופ"י דסנהדרין וע"ש בבלי ק"ד א' מ"מ לא מנו את יהויקים עוד אחרת היתה בו משמע דזו"ז ג"כ ל"ה לו חלע"ה. ומש"כ רבינו שופכי דמים פשוט הדבר בק"ו מבעלי לה"ר דעיקר עונשו משום דהוא לשון תליתאי. ע"ל פ"ז מדיעות ה"ג ומש"ש בס"ד וא"כ כ"ש שפ"ד עצמה. ולפה"נ זהו עיקר חטא מנשה ואחאב עמ"ש רבינו פ"ד מרוצח ה"ט. ומש"כ ומושך ערלתו עמש"ל סוף ה' מילה בכ"מ ויו"נ מקורו בירושלמי פ"א דפאה ופ"י דסנהדרין ועמש"ל בה' מילה בס"ד:
+**והעושים** 
+ **עבירות ביד רמה כיהויקים.** ירושלמי פ"ק דפאה ופ"י דסנהדרין וע"ש בבלי ק"ד א' מ"מ לא מנו את יהויקים עוד אחרת היתה בו משמע דזו"ז ג"כ ל"ה לו חלע"ה. ומש"כ רבינו שופכי דמים פשוט הדבר בק"ו מבעלי לה"ר דעיקר עונשו משום דהוא לשון תליתאי. ע"ל פ"ז מדיעות ה"ג ומש"ש בס"ד וא"כ כ"ש שפ"ד עצמה. ולפה"נ זהו עיקר חטא מנשה ואחאב עמ"ש רבינו פ"ד מרוצח ה"ט. ומש"כ ומושך ערלתו עמש"ל סוף ה' מילה בכ"מ ויו"נ מקורו בירושלמי פ"א דפאה ופ"י דסנהדרין ועמש"ל בה' מילה בס"ד:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 3:6:2
@@ -254,8 +254,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:6:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:6:2)
 
 
-**ובעלי**
-**לשון הרע.** ע' פ' היוצא ממס' ד"א דמבואר שם דהמספר לשון הרע א"ל חלעו"ה:
+**ובעלי** 
+ **לשון הרע.** ע' פ' היוצא ממס' ד"א דמבואר שם דהמספר לשון הרע א"ל חלעו"ה:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 3:6:3
@@ -263,8 +263,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:6:3](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:6:3)
 
 
-**והמושך**
-**ערלתו.** פ"ג דאבות. וע' כ"מ הי"ד. ע' סוף מסכת ד"א.
+**והמושך** 
+ **ערלתו.** פ"ג דאבות. וע' כ"מ הי"ד. ע' סוף מסכת ד"א.
 
 
 
@@ -286,8 +286,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:14:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:14:1)
 
 
-**המתכבד**
-**בק"ח.** עמש"ל פ"ו מדיעות ה"ג בס"ד ומל' רבינו מ' רק ברגיל בזה ולא אם רק באקראי בעלמא:
+**המתכבד** 
+ **בק"ח.** עמש"ל פ"ו מדיעות ה"ג בס"ד ומל' רבינו מ' רק ברגיל בזה ולא אם רק באקראי בעלמא:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 3:14:2
@@ -295,8 +295,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:14:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/3:14:2)
 
 
-**המחלל**
-**את הקדשים.** וצ"ע שהשמיט רבינו הא דא' בברכות ס"א א' העובר אחורי הנהר א"ל חלעוה"ב וע"ע עמסכ"ת וע"ל בה' דעות פ"י ה"ג על הגליון על מרן הכ"מ שם בנידן מתכבד ע"ש וע"ע בהקדמת ספר שאילת שלום להגאון ר"י פיק שהראה ג"כ להירושלמי פ' אין דורשין וע"ע פ"א מאיסורי ביאה הכ"ב שהשמיט ג"כ שם ע"ש: בכ"מ: וי"ל דבפ' חלק אמרינן. היינו לאיכא דמתני לה אסיפא וצ"ע:
+**המחלל** 
+ **את הקדשים.** וצ"ע שהשמיט רבינו הא דא' בברכות ס"א א' העובר אחורי הנהר א"ל חלעוה"ב וע"ע עמסכ"ת וע"ל בה' דעות פ"י ה"ג על הגליון על מרן הכ"מ שם בנידן מתכבד ע"ש וע"ע בהקדמת ספר שאילת שלום להגאון ר"י פיק שהראה ג"כ להירושלמי פ' אין דורשין וע"ע פ"א מאיסורי ביאה הכ"ב שהשמיט ג"כ שם ע"ש: בכ"מ: וי"ל דבפ' חלק אמרינן. היינו לאיכא דמתני לה אסיפא וצ"ע:
 
 
 
@@ -310,8 +310,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/4:1:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/4:1:1)
 
 
-**האומר**
-**אחטא ואשוב.** עי' לח"מ וע' ק"נ יומא פ"ח אות ס"ה שבדבריו מתיישבת קושיתו וע"ש אות ס"ז שלא זכר דברי רבינו בכאן:
+**האומר** 
+ **אחטא ואשוב.** עי' לח"מ וע' ק"נ יומא פ"ח אות ס"ה שבדבריו מתיישבת קושיתו וע"ש אות ס"ז שלא זכר דברי רבינו בכאן:
 
 
 
@@ -322,8 +322,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/4:2:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/4:2:1)
 
 
-**צריך**
-**להעמיד כו'.** ילקוט הושע סי' תקל"ג פ' קחו עמכם דברים ר"נ אומר קחו עמכם קראים טובים דרשנים טובים כגון ר' לוי בר סיסי וחבריו דרש דברים דברנים:
+**צריך** 
+ **להעמיד כו'.** ילקוט הושע סי' תקל"ג פ' קחו עמכם דברים ר"נ אומר קחו עמכם קראים טובים דרשנים טובים כגון ר' לוי בר סיסי וחבריו דרש דברים דברנים:
 
 
 
@@ -334,8 +334,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/4:4:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/4:4:1)
 
 
-**שהיא**
-**גורמת לגופן של עריות.** ברכות י"ב יומא ע"ד ב':
+**שהיא** 
+ **גורמת לגופן של עריות.** ברכות י"ב יומא ע"ד ב':
 
 
 
@@ -349,8 +349,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/5:4:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/5:4:1)
 
 
-**ובענין**
-**זה א' שלמה שמח בחור כו'** שבת ס"ג ב':
+**ובענין** 
+ **זה א' שלמה שמח בחור כו'** שבת ס"ג ב':
 
 
 
@@ -364,8 +364,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/6:1:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/6:1:1)
 
 
-**יש**
-**חטא שנפרעים ממנו על חטאו בעה"ז בגופו או בממונו או בבנים.** לא כתב רבינו גם באשתו ע' שבת ל"ב ב' כ"ה ו' וא' סוטה י"ג ב' ב"מ ק"ב א' ובכ"מ דודאי גם האשה נענשה ע"ז וכדמוכח בכתובות ע"ב א' [ודברי הפמ"ג א"ח ס' רכ"ה תמוהים ע"ש] משום דכוונת רבינו כאן הוא גם על האשה כמו על האיש. ומש"כ בממונו וכו' מקור כל דבריו ע' יומא פ"ז א' על חטא כריתות מתכפר ביסורים. ושבועות ח' ב' וכריתות כ"ו א' דאשם תלוי בא להגן מן היסורים וע' ברכות ה' א' ב' ובכ"מ כה"ג ובירושלמי סוטה פ"א ה"ז דרש פ' אחת לא' למצוא חשבון עי"ש ובבמ"ר פ"ט וקה"ר ספ"ז וע' בבלי ברכות ה' ב' בעובדא דר"ה ובפסחים קי"ח א' מ"ד הודו כו' וע' חולין ז' ב' ערכין ט"ז ב' ובכ"מ פ"ד מביאת מקדש ה"ד ומש"ש בס"ד. ומש"כ רבינו הקטנים שבת ל"ב ב' ל"ג א' ב' ק"ה ב' וב"מ ק"ב א' סוטה יג ב' ועכ"מ. ומש"כ מדכ' איש בחטאו כו' הוא מדברי הספרי פ' תצא על אותו פסוק. אולם מש"כ דבניו הקטנים הם כקנינו ל"י מקום הדברים וע' ערכין כ"ח א' ופ"ו מערכין הכ"א דל"מ כן ולפי מיעוט זכרוני ל"י מקומו כעת:
+**יש** 
+ **חטא שנפרעים ממנו על חטאו בעה"ז בגופו או בממונו או בבנים.** לא כתב רבינו גם באשתו ע' שבת ל"ב ב' כ"ה ו' וא' סוטה י"ג ב' ב"מ ק"ב א' ובכ"מ דודאי גם האשה נענשה ע"ז וכדמוכח בכתובות ע"ב א' [ודברי הפמ"ג א"ח ס' רכ"ה תמוהים ע"ש] משום דכוונת רבינו כאן הוא גם על האשה כמו על האיש. ומש"כ בממונו וכו' מקור כל דבריו ע' יומא פ"ז א' על חטא כריתות מתכפר ביסורים. ושבועות ח' ב' וכריתות כ"ו א' דאשם תלוי בא להגן מן היסורים וע' ברכות ה' א' ב' ובכ"מ כה"ג ובירושלמי סוטה פ"א ה"ז דרש פ' אחת לא' למצוא חשבון עי"ש ובבמ"ר פ"ט וקה"ר ספ"ז וע' בבלי ברכות ה' ב' בעובדא דר"ה ובפסחים קי"ח א' מ"ד הודו כו' וע' חולין ז' ב' ערכין ט"ז ב' ובכ"מ פ"ד מביאת מקדש ה"ד ומש"ש בס"ד. ומש"כ רבינו הקטנים שבת ל"ב ב' ל"ג א' ב' ק"ה ב' וב"מ ק"ב א' סוטה יג ב' ועכ"מ. ומש"כ מדכ' איש בחטאו כו' הוא מדברי הספרי פ' תצא על אותו פסוק. אולם מש"כ דבניו הקטנים הם כקנינו ל"י מקום הדברים וע' ערכין כ"ח א' ופ"ו מערכין הכ"א דל"מ כן ולפי מיעוט זכרוני ל"י מקומו כעת:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 6:1:2
@@ -373,8 +373,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/6:1:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/6:1:2)
 
 
-**ויש**
-**חטא שנפרעין.** ע' פ"ז מדעות ה"י:
+**ויש** 
+ **חטא שנפרעין.** ע' פ"ז מדעות ה"י:
 
 
 
@@ -385,8 +385,8 @@ Version (He): Friedberg Edition (Segments: 47, License: Public Domain)
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/6:5:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/6:5:1)
 
 
-**בא**
-**לטהר מסייעין אותו.** שבת ק"ד ¹ :
+**בא** 
+ **לטהר מסייעין אותו.** שבת ק"ד ¹ :
 
 footnotes:
 ¹ *)יומא ל"ח ע"ז נ"ה מנחות כ"ט. המגיה:
@@ -403,8 +403,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:2:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:2:1)
 
 
-**ולא**
-**יאמר כשאזקין אשוב.** שבת קנ"ג. שם בכל עת יהי' בגדיך לבנים. ע"ז י"ט.
+**ולא** 
+ **יאמר כשאזקין אשוב.** שבת קנ"ג. שם בכל עת יהי' בגדיך לבנים. ע"ז י"ט.
 
 
 
@@ -415,8 +415,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:5:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:5:1)
 
 
-**ואין**
-**ישראל נגאלים אלא בתשובה.** עכ"מ ואינו ענין לכאן והל"ל מסנהדרין צ"ז ב'. וירושלמי ריש תענית:
+**ואין** 
+ **ישראל נגאלים אלא בתשובה.** עכ"מ ואינו ענין לכאן והל"ל מסנהדרין צ"ז ב'. וירושלמי ריש תענית:
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 7:5:2
@@ -424,8 +424,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:5:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:5:2)
 
 
-**אין**
-**ישראל נגאלים אלא בתשובה.** ע' סנהדרין צ"ז ואין הדבר תלוי אלא בתשובה:
+**אין** 
+ **ישראל נגאלים אלא בתשובה.** ע' סנהדרין צ"ז ואין הדבר תלוי אלא בתשובה:
 
 
 
@@ -436,8 +436,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:6:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/7:6:1)
 
 
-**גדולה**
-**תשובה שמקרבת האדם לשכינה כו'.** יומא פ"ו א' גדולה תשובה שמגעת עד כה"כ:
+**גדולה** 
+ **תשובה שמקרבת האדם לשכינה כו'.** יומא פ"ו א' גדולה תשובה שמגעת עד כה"כ:
 
 
 
@@ -451,8 +451,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:4:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:4:1)
 
 
-**וחכמים**
-**קראו לה וכו'.** פסחים קי"ט. ב"ב ע"ה:
+**וחכמים** 
+ **קראו לה וכו'.** פסחים קי"ט. ב"ב ע"ה:
 
 
 
@@ -463,8 +463,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:6:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:6:1)
 
 
-**אלו**
-**הערביים הטיפשים.** בקדושין מ"ט ב':
+**אלו** 
+ **הערביים הטיפשים.** בקדושין מ"ט ב':
 
 
 
@@ -475,8 +475,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:7:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:7:1)
 
 
-**וכמה**
-**כמה דוד והתאוה לחיי עוה"ב.** ברכות ד' א':
+**וכמה** 
+ **כמה דוד והתאוה לחיי עוה"ב.** ברכות ד' א':
 
 
 ###### Benei Binyamin on Mishneh Torah, Repentance 8:7:2
@@ -484,8 +484,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:7:2](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/8:7:2)
 
 
-**וכמה**
-**הי' דוד מתאוה וכו'.** ברכות ד' א':
+**וכמה** 
+ **הי' דוד מתאוה וכו'.** ברכות ד' א':
 
 
 
@@ -499,8 +499,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/9:1:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/9:1:1)
 
 
-**וייטב**
-**לך לעולם שכולו טוב וכו'.** קדושין ל"ט חולין קמ"ב:
+**וייטב** 
+ **לך לעולם שכולו טוב וכו'.** קדושין ל"ט חולין קמ"ב:
 
 
 
@@ -511,8 +511,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/9:2:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/9:2:1)
 
 
-**וכבר**
-**א"ח הראשונים וכו'.** פי"ב ממלכים ה"ב:
+**וכבר** 
+ **א"ח הראשונים וכו'.** פי"ב ממלכים ה"ב:
 
 
 
@@ -526,8 +526,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/10:2:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/10:2:1)
 
 
-**אלא**
-**מאהבה.** סוטה ל"א:
+**אלא** 
+ **מאהבה.** סוטה ל"א:
 
 
 
@@ -538,8 +538,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/10:4:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/10:4:1)
 
 
-**אמרו**
-**חכמים הראשונים שמא תאמר כו'.** נדרים מ"ב א' וספרי פ' ואתחנן:
+**אמרו** 
+ **חכמים הראשונים שמא תאמר כו'.** נדרים מ"ב א' וספרי פ' ואתחנן:
 
 
 
@@ -550,8 +550,8 @@ footnotes:
 [https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/10:5:1](https://torahapp.org/share/book/Benei%20Binyamin%20on%20Mishneh%20Torah%2C%20Repentance/r/10:5:1)
 
 
-**לעולם**
-**יעסוק אדם בתורה וכו'.** ברכות י"ז. שם וכדי לקבל שכר [מנחות צ"ט ב']:
+**לעולם** 
+ **יעסוק אדם בתורה וכו'.** ברכות י"ז. שם וכדי לקבל שכר [מנחות צ"ט ב']:
 
 
 

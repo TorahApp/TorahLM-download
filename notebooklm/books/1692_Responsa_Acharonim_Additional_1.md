@@ -291,8 +291,8 @@ Version (En): Sefaria Community Translation (Segments: 10)
 [https://torahapp.org/share/book/Yein%20HaTov/s/Index/r/1:1](https://torahapp.org/share/book/Yein%20HaTov/s/Index/r/1:1)
 
 
-**מפתחות החלק הראשון
-אורח חיים**
+**מפתחות החלק הראשון**
+**אורח חיים**
 א שיל"ת דוקא בשעת תפלה או תמיד
 
 

@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 3
@@ -1835,7 +1835,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/227](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/227)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 228
@@ -1843,7 +1843,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/228](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/228)
 
 
-אשל באר שבע ח אֵלון - מישר - aulon (י' אליצור)
+אשל באר שבע ח > אֵלון - מישר - aulon (י' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 229
@@ -1851,7 +1851,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/229](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/229)
 
 
-בר אילן כ-כא על החברייא (מ' בר)
+בר אילן כ-כא > על החברייא (מ' בר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 230
@@ -1859,7 +1859,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/230](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/230)
 
 
-בר אילן ל-לא סיומה של מגילת תענית וגלגולי ביאורו בתלמודים (ד' הנשקה)
+בר אילן ל-לא > סיומה של מגילת תענית וגלגולי ביאורו בתלמודים (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 231
@@ -1867,7 +1867,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/231](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/231)
 
 
-בר אילן ל-לא מסביב ל'סידרא' (מ' עסיס)
+בר אילן ל-לא > מסביב ל'סידרא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 232
@@ -1875,7 +1875,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/232](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/232)
 
 
-דברי הקונגרס העולמי השישי למדעי היהדות א לתולדות המזוזה (ב"צ לוריא)
+דברי הקונגרס העולמי השישי למדעי היהדות א > לתולדות המזוזה (ב"צ לוריא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 233
@@ -1883,7 +1883,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/233](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/233)
 
 
-דברי הקונגרס העולמי השמיני למדעי היהדות ב לשאלת מקומם של בתי המדרש של בר קפרא ורבי הושעיה רבה (ד' אורמן)
+דברי הקונגרס העולמי השמיני למדעי היהדות ב > לשאלת מקומם של בתי המדרש של בר קפרא ורבי הושעיה רבה (ד' אורמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 234
@@ -1891,7 +1891,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/234](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/234)
 
 
-דברי הקונגרס העולמי השנים עשר למדעי היהדות ב בית המדרש בארץ ישראל בתקופת המשנה והתלמוד - המושג והמוסד (ח' שפירא)
+דברי הקונגרס העולמי השנים עשר למדעי היהדות ב > בית המדרש בארץ ישראל בתקופת המשנה והתלמוד - המושג והמוסד (ח' שפירא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 235
@@ -1899,7 +1899,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/235](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/235)
 
 
-חינוך והיסטוריה חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
+חינוך והיסטוריה > חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 236
@@ -1907,7 +1907,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/236](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/236)
 
 
-יובל שי לשונות סופרים (א"ש רוזנטל)
+יובל שי > לשונות סופרים (א"ש רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 237
@@ -1915,7 +1915,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/237](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/237)
 
 
-כנישתא 1 מה ראוי להסתיר בקריאת המקרא? על מקראות ותרגומים שקריאתם נאסרה (ד' הנשקה)
+כנישתא 1 > מה ראוי להסתיר בקריאת המקרא? על מקראות ותרגומים שקריאתם נאסרה (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 238
@@ -1923,7 +1923,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/238](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/238)
 
 
-כנישתא 2 השתלשלות מנהגי קריאת התורה בפרשת התוכחה (ח' טלבי)
+כנישתא 2 > השתלשלות מנהגי קריאת התורה בפרשת התוכחה (ח' טלבי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 239
@@ -1931,7 +1931,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/239](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/239)
 
 
-כנישתא 3 ברכת חתנים וברכת אבלים (מ' כ"ץ ומ' סבתו)
+כנישתא 3 > ברכת חתנים וברכת אבלים (מ' כ"ץ ומ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 240
@@ -1939,7 +1939,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/240](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/240)
 
 
-לשוננו י מנצפ"ך צופים אמרום (נ"ה טור-סיני)
+לשוננו י > מנצפ"ך צופים אמרום (נ"ה טור-סיני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 241
@@ -1947,7 +1947,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/241](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/241)
 
 
-לשוננו ע על כתב התורה בדברי חז"ל (א): המסורת על החלפת הכתב בידי עזרא (ש' נאה)
+לשוננו ע > על כתב התורה בדברי חז"ל (א): המסורת על החלפת הכתב בידי עזרא (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 242
@@ -1955,7 +1955,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/242](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/242)
 
 
-לשוננו עב על כתב התורה בדברי חז"ל (ב): תעתיקים וקוצים (ש' נאה)
+לשוננו עב > על כתב התורה בדברי חז"ל (ב): תעתיקים וקוצים (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 243
@@ -1963,7 +1963,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/243](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/243)
 
 
-מדעי היהדות 41 מהדורת הירושלמי של המילון ההיסטורי (ב' אליצור)
+מדעי היהדות 41 > מהדורת הירושלמי של המילון ההיסטורי (ב' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 244
@@ -1971,7 +1971,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/244](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/244)
 
 
-מהות כג פיוטים ארמיים מארץ ישראל ואחיזתם במציאות (מ' בר-אילן)
+מהות כג > פיוטים ארמיים מארץ ישראל ואחיזתם במציאות (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 245
@@ -1979,7 +1979,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/245](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/245)
 
 
-מחקרי תלמוד ב שלוש מחלוקות מוחלפות בבתי-מדרשותיהם של רב ושמואל (מ' כהנא)
+מחקרי תלמוד ב > שלוש מחלוקות מוחלפות בבתי-מדרשותיהם של רב ושמואל (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 246
@@ -1987,7 +1987,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/246](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/246)
 
 
-מחקרי תלמוד ג 'תורה שבעל פה' פשוטה כמשמעה (י' זוסמן)
+מחקרי תלמוד ג > 'תורה שבעל פה' פשוטה כמשמעה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 247
@@ -1995,7 +1995,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/247](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/247)
 
 
-סידרא ח 'לישני אחריני' בירושלמי (ל' מוסקוביץ)
+סידרא ח > 'לישני אחריני' בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 248
@@ -2003,7 +2003,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/248](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/248)
 
 
-סידרא י הערות וביאורים בירושלמי (ל' מוסקוביץ)
+סידרא י > הערות וביאורים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 249
@@ -2011,7 +2011,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/249](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/249)
 
 
-סידרא כו עיון במשנת מגילה ד,א לאור מגמת עריכתה של המסכת (מ' סבתו)
+סידרא כו > עיון במשנת מגילה ד,א לאור מגמת עריכתה של המסכת (מ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 250
@@ -2019,7 +2019,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/250](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/250)
 
 
-סידרא כז-כח ברכת המצוות (ד' הנשקה)
+סידרא כז-כח > ברכת המצוות (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 251
@@ -2027,7 +2027,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/251](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/251)
 
 
-סיני צח אופייה ומקורה של מגילת תענית (מ' בר-אילן)
+סיני צח > אופייה ומקורה של מגילת תענית (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 252
@@ -2035,7 +2035,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/252](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/252)
 
 
-סיני קז המעבר ממגילה לקודקס ורישומו בקריאת התורה (מ' בר-אילן)
+סיני קז > המעבר ממגילה לקודקס ורישומו בקריאת התורה (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 253
@@ -2043,7 +2043,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/253](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/253)
 
 
-ספר זכרון להרב יצחק נסים ב 'ואפילו על דרבי... לית היא מקשייא' (מ' עסיס)
+ספר זכרון להרב יצחק נסים ב > 'ואפילו על דרבי... לית היא מקשייא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 254
@@ -2051,7 +2051,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/254](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/254)
 
 
-עטרה לחיים: מחקרים בספרות התלמודית והרבנית 'ויידא אמרה דא' (ל' מוסקוביץ)
+עטרה לחיים: מחקרים בספרות התלמודית והרבנית > 'ויידא אמרה דא' (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 255
@@ -2059,7 +2059,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/255](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/255)
 
 
-עיונים בהיסטוריוגרפיה מקורות ארץ ישראליים היסטוריוגרפיים קדומים במסורת התלמוד הבבלי (ש' ספראי)
+עיונים בהיסטוריוגרפיה > מקורות ארץ ישראליים היסטוריוגרפיים קדומים במסורת התלמוד הבבלי (ש' ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 256
@@ -2067,7 +2067,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/256](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/256)
 
 
-ציון כח העלילה שהיהודים עובדים לחמור בימי יוון ורומא (ר' נהר-ברנהיים)
+ציון כח > העלילה שהיהודים עובדים לחמור בימי יוון ורומא (ר' נהר-ברנהיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 257
@@ -2075,7 +2075,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/257](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/257)
 
 
-קדמוניות טז החפירות בבית מגורים יהודי בחורבת סוסיה (י' הירשפלד)
+קדמוניות טז > החפירות בבית מגורים יהודי בחורבת סוסיה (י' הירשפלד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 258
@@ -2083,7 +2083,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/258](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/258)
 
 
-קתדרה 60 ממרכז קהילתי למקדש מעט: הריהוט והפנים של בית הכנסת העתיק (י"ל לוין)
+קתדרה 60 > ממרכז קהילתי למקדש מעט: הריהוט והפנים של בית הכנסת העתיק (י"ל לוין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 259
@@ -2091,7 +2091,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/259](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/259)
 
 
-קתדרה 99 'המטהרת שבמרחץ' - מקווה טהרה בבית המרחץ (א' גרוסברג)
+קתדרה 99 > 'המטהרת שבמרחץ' - מקווה טהרה בבית המרחץ (א' גרוסברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 260
@@ -2099,7 +2099,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/260](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/260)
 
 
-תרביץ כ שוב על כתב יד ליידן של הירושלמי (ש' ליברמן)
+תרביץ כ > שוב על כתב יד ליידן של הירושלמי (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 261
@@ -2107,7 +2107,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/261](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/261)
 
 
-תרביץ לו רבי זירא ומנהג בבל בארץ ישראל (א' גולדברג)
+תרביץ לו > רבי זירא ומנהג בבל בארץ ישראל (א' גולדברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 262
@@ -2115,7 +2115,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/262](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/262)
 
 
-תרביץ נא מגילות הספרים בין קומראן לימי הביניים: עורות יהודיים ונכריים למיניהם ולתקופותיהם (מ' הרן)
+תרביץ נא > מגילות הספרים בין קומראן לימי הביניים: עורות יהודיים ונכריים למיניהם ולתקופותיהם (מ' הרן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 263
@@ -2123,7 +2123,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/263](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/263)
 
 
-תרביץ נג כתובות יהודיות מתקופת המשנה והתלמוד באיזור קצרין שבגולן (ד' אורמן)
+תרביץ נג > כתובות יהודיות מתקופת המשנה והתלמוד באיזור קצרין שבגולן (ד' אורמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 264
@@ -2131,7 +2131,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/264](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/264)
 
 
-תרביץ ס סוגיות מוחלפות בירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מוחלפות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 265
@@ -2139,7 +2139,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/265](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/265)
 
 
-תרביץ סד לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
+תרביץ סד > לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 266
@@ -2147,7 +2147,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/266](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/266)
 
 
-תרביץ סה מקום השכינה בתודעת המתפלל (א' ארליך)
+תרביץ סה > מקום השכינה בתודעת המתפלל (א' ארליך)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 267
@@ -2155,7 +2155,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/267](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/267)
 
 
-תרביץ סה עלילת הדם ההלניסטית - תוכנה, מקורותיה וגלגוליה (ב' בר-כוכבא)
+תרביץ סה > עלילת הדם ההלניסטית - תוכנה, מקורותיה וגלגוליה (ב' בר-כוכבא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 268
@@ -2163,7 +2163,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/268](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/268)
 
 
-תרביץ סו כפלי גרסה בירושלמי (ל' מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 269
@@ -2171,7 +2171,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/269](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/269)
 
 
-תרביץ סו הכל עולין למניין שבעה (ח' וש' ספראי)
+תרביץ סו > הכל עולין למניין שבעה (ח' וש' ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 270
@@ -2179,7 +2179,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/270](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/270)
 
 
-תרביץ סט מבנהו וחלוקתו של מדרש תורת כוהנים (ב): פרשות, פרקים, הלכות (ש' נאה)
+תרביץ סט > מבנהו וחלוקתו של מדרש תורת כוהנים (ב): פרשות, פרקים, הלכות (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 271
@@ -2187,7 +2187,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/271](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/271)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 272
@@ -2195,7 +2195,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/272](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/272)
 
 
-תרביץ עד 'פרשת ראש חודש כיצד קורין אותה?' (מ' סבתו)
+תרביץ עד > 'פרשת ראש חודש כיצד קורין אותה?' (מ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 273
@@ -2203,7 +2203,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/273](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/273)
 
 
-תרביץ עז בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
+תרביץ עז > בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 274
@@ -2211,7 +2211,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/274](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/274)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 275
@@ -2219,7 +2219,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/275](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/275)
 
 
-תרביץ פב להיקפה הקדום של פרשת שקלים (ש' אליצור)
+תרביץ פב > להיקפה הקדום של פרשת שקלים (ש' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 276
@@ -2227,7 +2227,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/276](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/276)
 
 
-48 HUCA הגהות ופירושים בירושלמי שבת (מ' עסיס)
+48 HUCA > הגהות ופירושים בירושלמי שבת (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 277
@@ -2267,7 +2267,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/281](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/281)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 282
@@ -2760,7 +2760,7 @@ footnotes:
 
 מציעים קושיה: **בעון קומי** – שאלו (הקשו) לפני **רבי זעירא** (רבי זירא, מגדולי אמוראי ארץ ישראל בדור השלישי)**: איתא חמי!** – בוא (ו)ראה! **חל להיות לכרכים בשבת** – אם חל חמישה עשר באדר בשבת, **- קורין בערב שבת** – כרכים קוראים את המגילה ביום שישי עם העיירות (כמו ששנינו במשנה, שאם חל ארבעה עשר באדר ביום שישי - כפרים מקדימים ליום הכניסה, ועיירות וכרכים קוראים בו ביום)**, חל להיות לעיירות בשבת** – אם חל ארבעה עשר באדר בשבת, **- ידחו ליום הכניסה** – עיירות קוראים את המגילה ביום הכניסה עם הכפרים (כמו ששנינו במשנה, שאם חל ארבעה עשר באדר בשבת - כפרים ועיירות מקדימים ליום הכניסה, וכרכים למחר)**?!** (בתמיהה) – מן הדין שעיירות מקדימים ליום הכניסה אם חל ארבעה עשר באדר בשבת, יש להסיק שאם זמן קריאת המגילה חל בשבת מקדימים ליום הכניסה, ולאור זה יש לתמוה על הדין שכרכים קוראים ביום שישי אם חל חמישה עשר באדר בשבת!
 
-ומתרצים: **אמר רבי לא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי. - אולי צריך לומר: 'אמר **לון**' (אמר להם רבי זעירא), כרגיל בירושלמי אחרי 'בעון קומי ר' פלוני', וכמו שהוא בסוגיה השנייה. והשיבוש נוצר כך: אמר לון אמ' ר' לא)**: מפני כבוד כרכים, שלא יהו אומרים: ראינו כרכים ו(עיירות)[כפרים]** (כך הגרסה בהבאת הירושלמי שבתוספות רי"ד, וכפי שתיקנו "קורבן העדה" ו"שערי תורת ארץ ישראל") **קורין כאחת** – אם חל חמישה עשר באדר בשבת כרכים אינם מקדימים ליום הכניסה, משום שחוששים לכבודם של הכרכים, אם יהיו כרכים וכפרים קוראים באותו היום, ולכן כרכים קוראים ביום שישי**.**
+ומתרצים: **אמר רבי לא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי. - אולי צריך לומר: 'אמר **לון**' (אמר להם רבי זעירא), כרגיל בירושלמי אחרי 'בעון קומי ר' פלוני', וכמו שהוא בסוגיה השנייה. והשיבוש נוצר כך: אמר לון > אמ' ר' לא)**: מפני כבוד כרכים, שלא יהו אומרים: ראינו כרכים ו(עיירות)[כפרים]** (כך הגרסה בהבאת הירושלמי שבתוספות רי"ד, וכפי שתיקנו "קורבן העדה" ו"שערי תורת ארץ ישראל") **קורין כאחת** – אם חל חמישה עשר באדר בשבת כרכים אינם מקדימים ליום הכניסה, משום שחוששים לכבודם של הכרכים, אם יהיו כרכים וכפרים קוראים באותו היום, ולכן כרכים קוראים ביום שישי**.**
 
 ומציעים קושיה (כדי לפרוך את דעת רבי לא): **מעתה** – אם כן (אם הדברים שלפני כן נכונים, מתעורר קושי)**,** (צריך להוסיף: '**חל להיות לעיירות בשבת**' ("שערי תורת ארץ ישראל")) **לא ידחו** (בהבאת הירושלמי שבתוספות רי"ד נוסף 'עיירות') **ליום הכניסה, שלא יהו אומרין: ראינו כפרים ועיירות קורין כאחת!** – מדוע לא אמרו שאם חל ארבעה עשר באדר בשבת עיירות קוראים ביום שישי ולא מקדימים ליום הכניסה, משום שחוששים לכבודם של העיירות, אם יהיו עיירות וכפרים קוראים באותו היום? - ומציעים קושיה נוספת: **מעתה** – אם כן (אם הדברים שלפני כן נכונים, מתעורר קושי)**, חל להיות בשֵיני, חל להיות בחמישי, חל להיות בשבת!** (המילים 'בחמישי חל להיות' הושלמו במסירה שלפנינו על ידי מגיה. אבל יש למחוק את המילים 'חל להיות בשבת', ואינן בהבאת הירושלמי שבתוספות רי"ד, והן יתירות כאן, ואפשר שהן שייכות לעיל אחרי המילה 'מעתה' הראשונה או שהן שייכות להלן אחרי המילים 'אשכח תני') – מדוע אמרו שעיירות וכפרים קוראים באותו היום אם חל ארבעה עשר באדר ביום שני או ביום חמישי (בימי הכניסה), ואין חוששים לכבודם של העיירות, אם יהיו עיירות וכפרים קוראים באותו היום? (אין מתרצים את הקושיה)
 
@@ -3208,7 +3208,7 @@ footnotes:
 ניתן לשער שלא היו הספדים אלו אלא קינות, בקשות כפרה, בקשות מחילת עוון ווידוי, בקשות סליחה והבעת תקווה לעתיד טוב יותר. מסתבר שכנגד אותם מנהגים רווחים של הספד פולחני פסק מחבר מגילת תענית שאין לספוד, ממש כשם שקבע שאין להתענות, שכן התענית וההספד מנהגים פולחניים היו ("אופייה ומקורה של מגילת תענית", "סיני" צח, עמודים קיד-קלז).
 • • •
 
-דעותיהם של רבי מאיר ושל רבי יוסי במשנה בתעניות בעניין תענית והספד בימים של מגילת תענית, לפניהם ולאחריהם:table
+דעותיהם של רבי מאיר ושל רבי יוסי במשנה בתעניות בעניין תענית והספד בימים של מגילת תענית, לפניהם ולאחריהם:(table)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah 1:4:10
@@ -5827,7 +5827,7 @@ footnotes:
 **תלמוד**
 ב**משנה זבחים** יד,ו שנינו: "**באו לשילה ונאסרו הבמות**. לא היה שם תקרה, אלא **בית של אבנים מלמטן ויריעות מלמעלן. והיא היתה מנוחה**. **קודשי קודשים נאכלים לפנים מן הקלעים, קודשים קלים ומעשר שני בכל הרואה**".
 
-**רבי פינחס בשם רבי יוסה בירבי אילעאי** (נראה שצריך לומר: '**רבי פינחס** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) שאמר **בשם רבי אילא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי)'. - השיבוש נוצר כך: ב' ר' (=בשם רבי) ביר' (=בירבי). ובשל כך נוסף 'בשם' לפני 'רבי יוסה')**: כתוב אחד** – במקרא (בסקירת תולדות ישראל מיציאת מצרים עד בחירת דוד למלך) **אומר: "וַיִּטֹּשׁ מִשְׁכַּן שִׁלוֹ**, אֹהֶל שִׁכֵּן בָּאָדָם**"** (תהילים עח,ס) – ה' עזב (ויש עוד במשמע: הרס והחריב) את המשכן בעיר שילה, האוהל שנטה לו ה' בקרב בני האדם**, וכתוב אחר** – במקרא (בסיפור על הולדת שמואל והקדשתו לה') **אומר: "וַתְּבִאֵהוּ בֵית י'י שִׁלוֹ"** (שמואל א א,כד) – חנה הביאה את שמואל לבית ה' בשילה**. הא כיצד?** – איך יתיישבו שני הכתובים הללו? (שבכתוב אחד משכן שילה נקרא "אוהל" ובכתוב אחד הוא נקרא "בית") - **בית של אבנים מלמטן ויריעות מלמעלן** – במשכן שילה היו מלמטה כתלים העשויים אבנים, ולכן נקרא "בית", והיו מלמעלה יריעות פרוסות במקום תקרה (היריעות שהיו במשכן שבמדבר), ולכן נקרא "אוהל"**. והיא היתה 'מְנוּחָה'** (דברים יב,ט) – תקופת משכן שילה מכונה בתורה "מנוחה", שכתוב בעניין ההקרבה כשייכנסו בני ישראל לארץ ויותרו הבמות: "לֹא תַעֲשׂוּן כְּכֹל אֲשֶׁר אֲנַחְנוּ עֹשִׂים פֹּה הַיּוֹם אִישׁ כָּל הַיָּשָׁר בְּעֵינָיו, כִּי לֹא בָאתֶם עַד עָתָּה אֶל הַמְּנוּחָה וְאֶל הַנַּחֲלָה אֲשֶׁר ה' אֱלֹהֶיךָ נֹתֵן לָךְ" (דברים יב,ח-ט) (בירושלמי להלן נחלקו תנאים האם "מנוחה" זו שילה או שזו ירושלים)**.**
+**רבי פינחס בשם רבי יוסה בירבי אילעאי** (נראה שצריך לומר: '**רבי פינחס** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) שאמר **בשם רבי אילא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי)'. - השיבוש נוצר כך: ב' ר' (=בשם רבי) > ביר' (=בירבי). ובשל כך נוסף 'בשם' לפני 'רבי יוסה')**: כתוב אחד** – במקרא (בסקירת תולדות ישראל מיציאת מצרים עד בחירת דוד למלך) **אומר: "וַיִּטֹּשׁ מִשְׁכַּן שִׁלוֹ**, אֹהֶל שִׁכֵּן בָּאָדָם**"** (תהילים עח,ס) – ה' עזב (ויש עוד במשמע: הרס והחריב) את המשכן בעיר שילה, האוהל שנטה לו ה' בקרב בני האדם**, וכתוב אחר** – במקרא (בסיפור על הולדת שמואל והקדשתו לה') **אומר: "וַתְּבִאֵהוּ בֵית י'י שִׁלוֹ"** (שמואל א א,כד) – חנה הביאה את שמואל לבית ה' בשילה**. הא כיצד?** – איך יתיישבו שני הכתובים הללו? (שבכתוב אחד משכן שילה נקרא "אוהל" ובכתוב אחד הוא נקרא "בית") - **בית של אבנים מלמטן ויריעות מלמעלן** – במשכן שילה היו מלמטה כתלים העשויים אבנים, ולכן נקרא "בית", והיו מלמעלה יריעות פרוסות במקום תקרה (היריעות שהיו במשכן שבמדבר), ולכן נקרא "אוהל"**. והיא היתה 'מְנוּחָה'** (דברים יב,ט) – תקופת משכן שילה מכונה בתורה "מנוחה", שכתוב בעניין ההקרבה כשייכנסו בני ישראל לארץ ויותרו הבמות: "לֹא תַעֲשׂוּן כְּכֹל אֲשֶׁר אֲנַחְנוּ עֹשִׂים פֹּה הַיּוֹם אִישׁ כָּל הַיָּשָׁר בְּעֵינָיו, כִּי לֹא בָאתֶם עַד עָתָּה אֶל הַמְּנוּחָה וְאֶל הַנַּחֲלָה אֲשֶׁר ה' אֱלֹהֶיךָ נֹתֵן לָךְ" (דברים יב,ח-ט) (בירושלמי להלן נחלקו תנאים האם "מנוחה" זו שילה או שזו ירושלים)**.**
 
 הכתובים קוראים למשכן שילה "בית ה'" או "בית האלוהים" (שופטים יח,לא; שם יט,יח; שמואל א א,ז; שם א,כד; שם ג,טו), וגם קוראים לו בשם הקדום של המשכן "אוהל מועד" (יהושע יט,נא; שמואל א ב,כב).
 
@@ -5976,7 +5976,7 @@ footnotes:
 
 ומציעים תמיהה: **רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני) **בעא קומי** – שאל (הקשה) לפני **רבי יוחנן: מעתה** – אם כן (אם הדברים שלפני כן נכונים, מתעורר קושי כמוצע בהמשך)**, אם אין ארון - אין פסח?!** (בתמיהה) – וכי יש ללמוד בדרך "גזירה שווה" זו גם כן, שאם אין ארון - אין פסח?! שכן גם בפסח נאמר "שָׁם": "וְזָבַחְתָּ פֶּסַח לה' אֱלֹהֶיךָ צֹאן וּבָקָר בַּמָּקוֹם אֲשֶׁר יִבְחַר ה' לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ב); "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם תִּזְבַּח אֶת הַפֶּסַח" (דברים טז,ו). והרי גם כשהיו הבמות מותרות נהג פסח, שהיה קרב בבמה גדולה!
 
-ומציעים דרשה חלופה: **אמר רבי יוסי בירבי בון** (הראשון, אמורא ארץ ישראלי בדור השני והשלישי)**: אזכרה, אזכרה** (אזכרה לא נאמרה בארון ולא במעשר שני. וצריך לומר: '**שׂוּמָה, שומה**', כעין מה שהגיה ב"שערי תורת ארץ ישראל". נראה שהשיבוש נוצר כך: שׂוּמה שׁוּם ה' אזכרה (אזכרה היא שם ה'). - בירושלמי כתובות ד,ג אמר רבי יוסי בירבי בון בשם רבי יוחנן ורבי שמעון בן לקיש לימוד אחר 'שומה' 'שומה'. ואפשר שגם כאן אמר רבי יוסי בירבי בון בשם רבי יוחנן) – במעשר שני נאמר: "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֵיכֶם מִכָּל שִׁבְטֵיכֶם **לָשׂוּם** אֶת שְׁמוֹ שָׁם... וַהֲבֵאתֶם שָׁמָּה עֹלֹתֵיכֶם וְזִבְחֵיכֶם וְאֵת מַעְשְׂרֹתֵיכֶם" (דברים יב,ה-ו). ובארון נאמר: "**וְשַׂמְתָּ** שָׁם אֵת אֲרוֹן הָעֵדוּת" (שמות מ,ג)**. מה אזכרה** (צריך לומר: '**שומה**') **שנאמר להלן - הבמות אסורות** – כשם שבהקמת המשכן, כשהיה הארון במקומו במשכן היו הבמות אסורות**, אף אזכרה** (צריך לומר: '**שומה**') **שנאמר כאן - הבמות אסורות** – כך גם בכניסתם של ישראל לארץ, כשנהג מעשר שני היו הבמות אסורות. אבל כשהיו הבמות מותרות לא נהג מעשר שני. ברם בפסח לא נאמרה שימה, ולכן אין ללמוד שאם אין ארון אין פסח (בפסח נאמר: "בַּמָּקוֹם אֲשֶׁר יִבְחַר ה' לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ב); "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ו))**.**
+ומציעים דרשה חלופה: **אמר רבי יוסי בירבי בון** (הראשון, אמורא ארץ ישראלי בדור השני והשלישי)**: אזכרה, אזכרה** (אזכרה לא נאמרה בארון ולא במעשר שני. וצריך לומר: '**שׂוּמָה, שומה**', כעין מה שהגיה ב"שערי תורת ארץ ישראל". נראה שהשיבוש נוצר כך: שׂוּמה > שׁוּם ה' > אזכרה (אזכרה היא שם ה'). - בירושלמי כתובות ד,ג אמר רבי יוסי בירבי בון בשם רבי יוחנן ורבי שמעון בן לקיש לימוד אחר 'שומה' 'שומה'. ואפשר שגם כאן אמר רבי יוסי בירבי בון בשם רבי יוחנן) – במעשר שני נאמר: "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֵיכֶם מִכָּל שִׁבְטֵיכֶם **לָשׂוּם** אֶת שְׁמוֹ שָׁם... וַהֲבֵאתֶם שָׁמָּה עֹלֹתֵיכֶם וְזִבְחֵיכֶם וְאֵת מַעְשְׂרֹתֵיכֶם" (דברים יב,ה-ו). ובארון נאמר: "**וְשַׂמְתָּ** שָׁם אֵת אֲרוֹן הָעֵדוּת" (שמות מ,ג)**. מה אזכרה** (צריך לומר: '**שומה**') **שנאמר להלן - הבמות אסורות** – כשם שבהקמת המשכן, כשהיה הארון במקומו במשכן היו הבמות אסורות**, אף אזכרה** (צריך לומר: '**שומה**') **שנאמר כאן - הבמות אסורות** – כך גם בכניסתם של ישראל לארץ, כשנהג מעשר שני היו הבמות אסורות. אבל כשהיו הבמות מותרות לא נהג מעשר שני. ברם בפסח לא נאמרה שימה, ולכן אין ללמוד שאם אין ארון אין פסח (בפסח נאמר: "בַּמָּקוֹם אֲשֶׁר יִבְחַר ה' לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ב); "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ו))**.**
 
 אף ששאר המעשרות נהגו כבר החל מתקופת שילה ושוב לא פסקו, שונה מעשר שני משאר המעשרות, שמעשר שני צריך לאוכלו בקדושה "לפני ה'", וכיון שבנוב ובגבעון לא היה שם הארון ואין זה "לפני ה'", לא נהג כלל מעשר שני בתקופת נוב וגבעון.
 
@@ -6700,9 +6700,9 @@ footnotes:
 כיוון שהביאו לעיל מימרה שאמר עולא בירייה בשם רבי לעזר שאמר בשם רבי חנינה, מביאים מימרה נוספת בשם אמוראים אלה, אף על פי שאין קשר ענייני בין המימרות. מימרה זו מובאת בירושלמי מועד קטן ג,ז, וגם שם היא מובאת מטעם זה. שלשלת מוסרים זו אינה מצויה בשום מקום אחר בתלמוד. תופעה זו, של הבאת מימרות מפני שכולן מיוחסות לאותו חכם או לאותה שלשלת מוסרים אף על פי שאין קשר ענייני ביניהן, מצויה בהרבה מקומות באגדות הירושלמי (על פי "לחקר הגופים הזרים האגדיים בירושלמי", "תרביץ" סד, עמוד 257 והערה 113; "לדרכי שילובן של האגדות בירושלמי", "אסופות" יא, עמוד רא והערה 23).
 
 
-**רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי חלבו** (אמורא בדור השלישי) שאמר בשם **עולא בירייה** שאמר בשם **רבי לעזר** שאמר **בשם רבי חנינה: עתיד הקב"ה להיעשות ראש חוּלָה** (ראש המחול, מנהל המחולות, המנצח על המחולות) **לצדיקים לעתיד לבוא** – באחרית הימים יחולל וירקוד הקב"ה עם הצדיקים, כשהוא באמצע מעגל החוגגים והצדיקים מסביבו. ראש המחול הוא המנצח על הריקודים, ומקומו במרכז העיגול, והכול רוקדים סביבו ומסתכלים בו**. -** ומציעים מקור לקביעה: **מה טעמא?** – מה הטעם? (מה המקור בכתוב לדבר זה?) נאמר: **"שִׁיתוּ לִבְּכֶם לְחֵילָה"** (תהילים מח,יד) – שימו ליבכם לחֵיל (חומה) של ירושלים (כתוב לפניו: "יִשְׂמַח הַר צִיּוֹן, תָּגֵלְנָה בְּנוֹת יְהוּדָה... סֹבּוּ צִיּוֹן וְהַקִּיפוּהָ..." (תהילים מח,יב-יג) - החוגגים שייאספו בהר ציון ישמחו וייצאו במחול, וגם בנות יהודה החוגגות יגילו וייצאו במחול, והחוגגים יקיפו את ירושלים סביב), **- 'לחולה' כתיב** – כתוב (הכתיב הוא 'לחולה' - שימו ליבכם למחול שעתיד להיות. - בספרים שלפנינו גם הכתיב הוא "לחילה". אפשר שהיה לפני בעל המדרש נוסח אחר, או שהכוונה היא: דרוש כאילו כך הוא הכתיב)**. - והצדיקים מראין אותו באצבע** – מצביעים על הקב"ה בשעת הריקוד (במקבילה במדרשי האגדה: '**והם חלים** (רוקדים) **לפניו בעלמות** **ומראים עליו באצבע**'), **ואומרים: "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד**, **הוּא יְנַהֲגֵנוּ עַל מוּת"** (תהילים מח,טו) – ה' הוא אלוהינו לעולם ("על מות" - לא נתברר הפירוש). ודרשו לשון "זה", שהוא כינוי רומז למי שמראים עליו. ודרשו "הוא ינהגנו על מות", שהקב"ה ינהל את הרוקדים בעלמות**.**
+**רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי חלבו** (אמורא בדור השלישי) שאמר בשם **עולא בירייה** שאמר בשם **רבי לעזר** שאמר **בשם רבי חנינה: עתיד הקב"ה להיעשות ראש חוּלָה** (ראש המחול, מנהל המחולות, המנצח על המחולות) **לצדיקים לעתיד לבוא** – באחרית הימים יחולל וירקוד הקב"ה עם הצדיקים, כשהוא באמצע מעגל החוגגים והצדיקים מסביבו. ראש המחול הוא המנצח על הריקודים, ומקומו במרכז העיגול, והכול רוקדים סביבו ומסתכלים בו**. -** ומציעים מקור לקביעה: **מה טעמא?** – מה הטעם? (מה המקור בכתוב לדבר זה?) נאמר: **"שִׁיתוּ לִבְּכֶם לְחֵילָה"** (תהילים מח,יד) – שימו ליבכם לחֵיל (חומה) של ירושלים (כתוב לפניו: "יִשְׂמַח הַר צִיּוֹן, תָּגֵלְנָה בְּנוֹת יְהוּדָה... סֹבּוּ צִיּוֹן וְהַקִּיפוּהָ..." (תהילים מח,יב-יג) - החוגגים שייאספו בהר ציון ישמחו וייצאו במחול, וגם בנות יהודה החוגגות יגילו וייצאו במחול, והחוגגים יקיפו את ירושלים סביב), **- 'לחולה' כתיב** – כתוב (הכתיב הוא 'לחולה' - שימו ליבכם למחול שעתיד להיות. - בספרים שלפנינו גם הכתיב הוא "לחילה". אפשר שהיה לפני בעל המדרש נוסח אחר, או שהכוונה היא: דרוש כאילו כך הוא הכתיב)**. - והצדיקים מראין אותו באצבע** – מצביעים על הקב"ה בשעת הריקוד (במקבילה במדרשי האגדה: '**והם חלים** (רוקדים) **לפניו בעלמות ומראים עליו באצבע**'), **ואומרים: "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד**, **הוּא יְנַהֲגֵנוּ עַל מוּת"** (תהילים מח,טו) – ה' הוא אלוהינו לעולם ("על מות" - לא נתברר הפירוש). ודרשו לשון "זה", שהוא כינוי רומז למי שמראים עליו. ודרשו "הוא ינהגנו על מות", שהקב"ה ינהל את הרוקדים בעלמות**.**
 
-ומבארים את המילים "על מות" בכמה דרכים (מחלוקת בספרים האם היא מילה אחת או שתי מילים, ולפי הפירושים כאן היא מילה אחת): **פירוש אחד:** **"עלמות" - בעלימות** (מגיה במסירה שלפנינו הוסיף 'בזריזות'. ובמקבילות בירושלמי מועד קטן ובמדרשי האגדה נוסף '"עלמות" - בזריזות') – הקב"ה ינהיג אותנו (בריקוד) בחוזק ("עלמות" - עַלְמוּת (כוח עלומים))**; פירוש שני:** **"עלמות" - כאילין עלמות** (צריך לומר כמו במקבילות: '**עולימתא**') – הקב"ה ינהיג אותנו (בריקוד) בזריזות כמו העֲלָמוֹת (נערות, נשים צעירות) האלו המחוללות ומרקדות בזריזות ("עלמות" - עֲלָמוֹת). העלמות האלה היו משתתפות קבועות במשתה בריקודים ובזמר**. פירוש שלישי:** **תירגם עקילס** – מתרגם התורה ליוונית בהשגחת חכמי יבנה (ירושלמי לעיל א,ח)**: אתאנסייא** (מילה יוונית שפירושה: חיי נצח, אלמוות)**, עולם שאין בו מות** – הקב"ה ינהיג אותנו בעולם העתיד שיש בו חיים נצחיים (עקילס תרגם את המילה "עלמות" כאילו היה כתוב 'אַלְמָוֶת' בחילוף אותיות א ו-ע. ואפשר שעקילס תרגם "על מות" - למעלה מן המוות)**. פירוש רביעי:** **והצדיקים מראין אותו באצבע ואומרים: "כי זה אלהים אלהינו עולם ועד הוא ינהגנו עלמות"** (תהילים מח,טו) (משפט זה חוזר על האמור לעיל, ונראה שהוא ייתור) [צריך להוסיף כמו במקבילה במדרשי האגדה: **"עלמות" - בשני עולמות**] **- הוא ינהגנו** (במקבילה בירושלמי מועד קטן בהעתקה ראשונה: 'הוא ניהגנו') **בעולם הזה, הוא ינהגנו לעתיד לבוא** (במקבילה בירושלמי מועד קטן בהעתקה שנייה: 'לעולם הבא') – הקב"ה ינהיג אותנו בשני העולמות, העולם הזה והעולם הבא ("עלמות" - עולמות), כלומר, כשם שהוא הנהיג אותנו בעולם הזה, כך הוא ינהיג אותנו גם לעולם הבא. כך יהיו הצדיקים אומרים לעתיד לבוא (הנוסח 'הוא ניהגנו (בעבר) בעולם הזה' במועד קטן בהעתקה ראשונה הוא הנכון. כאן ובמועד קטן בהעתקה שנייה נכתב 'הוא ינהגנו (בעתיד) בעולם הזה' בהשפעת הפסוק המצוטט לפני כן ובהשפעת המשך המשפט. הנוסח 'לעתיד לבוא' כאן ובמועד קטן בהעתקה ראשונה מתאים לנוסח הדרשה בתחילתה: 'עתיד הקב"ה להיעשות ראש חולה לצדיקים לעתיד לבוא'. במועד קטן בהעתקה שנייה נכתב 'לעולם הבא' בהשפעת ההנגדה ל'בעולם הזה')**.**
+ומבארים את המילים "על מות" בכמה דרכים (מחלוקת בספרים האם היא מילה אחת או שתי מילים, ולפי הפירושים כאן היא מילה אחת): **פירוש אחד: "עלמות" - בעלימות** (מגיה במסירה שלפנינו הוסיף 'בזריזות'. ובמקבילות בירושלמי מועד קטן ובמדרשי האגדה נוסף '"עלמות" - בזריזות') – הקב"ה ינהיג אותנו (בריקוד) בחוזק ("עלמות" - עַלְמוּת (כוח עלומים))**; פירוש שני: "עלמות" - כאילין עלמות** (צריך לומר כמו במקבילות: '**עולימתא**') – הקב"ה ינהיג אותנו (בריקוד) בזריזות כמו העֲלָמוֹת (נערות, נשים צעירות) האלו המחוללות ומרקדות בזריזות ("עלמות" - עֲלָמוֹת). העלמות האלה היו משתתפות קבועות במשתה בריקודים ובזמר**. פירוש שלישי: תירגם עקילס** – מתרגם התורה ליוונית בהשגחת חכמי יבנה (ירושלמי לעיל א,ח)**: אתאנסייא** (מילה יוונית שפירושה: חיי נצח, אלמוות)**, עולם שאין בו מות** – הקב"ה ינהיג אותנו בעולם העתיד שיש בו חיים נצחיים (עקילס תרגם את המילה "עלמות" כאילו היה כתוב 'אַלְמָוֶת' בחילוף אותיות א ו-ע. ואפשר שעקילס תרגם "על מות" - למעלה מן המוות)**. פירוש רביעי: והצדיקים מראין אותו באצבע ואומרים: "כי זה אלהים אלהינו עולם ועד הוא ינהגנו עלמות"** (תהילים מח,טו) (משפט זה חוזר על האמור לעיל, ונראה שהוא ייתור) [צריך להוסיף כמו במקבילה במדרשי האגדה: **"עלמות" - בשני עולמות**] **- הוא ינהגנו** (במקבילה בירושלמי מועד קטן בהעתקה ראשונה: 'הוא ניהגנו') **בעולם הזה, הוא ינהגנו לעתיד לבוא** (במקבילה בירושלמי מועד קטן בהעתקה שנייה: 'לעולם הבא') – הקב"ה ינהיג אותנו בשני העולמות, העולם הזה והעולם הבא ("עלמות" - עולמות), כלומר, כשם שהוא הנהיג אותנו בעולם הזה, כך הוא ינהיג אותנו גם לעולם הבא. כך יהיו הצדיקים אומרים לעתיד לבוא (הנוסח 'הוא ניהגנו (בעבר) בעולם הזה' במועד קטן בהעתקה ראשונה הוא הנכון. כאן ובמועד קטן בהעתקה שנייה נכתב 'הוא ינהגנו (בעתיד) בעולם הזה' בהשפעת הפסוק המצוטט לפני כן ובהשפעת המשך המשפט. הנוסח 'לעתיד לבוא' כאן ובמועד קטן בהעתקה ראשונה מתאים לנוסח הדרשה בתחילתה: 'עתיד הקב"ה להיעשות ראש חולה לצדיקים לעתיד לבוא'. במועד קטן בהעתקה שנייה נכתב 'לעולם הבא' בהשפעת ההנגדה ל'בעולם הזה')**.**
 
 ב**בבלי תענית** לא,א אמרו: אמר רבי חלבו אמר עולא ביראה אמר רבי אלעזר: עתיד הקב"ה לעשות מחול לצדיקים בגן עדן, והוא עומד באמצע / יושב ביניהם, וכל אחד ואחד (מהצדיקים) מראה עליו (על הקב"ה) באצבעו, שנאמר: "ואמר ביום ההוא: הנה אלוהינו, זה קיווינו לו ויושיענו, זה ה' קיווינו לו, נגילה ונשמחה בישועתו" (ישעיהו כה,ט) (כל אחד יאמר "זה אלוהינו" כמראה באצבע).
 
@@ -8365,9 +8365,9 @@ footnotes:
 
 **צורת כתיבת עשרת בני המן**
 
-**אריח על גבי אריח ולבינה על גבי לבינה**table
+**אריח על גבי אריח ולבינה על גבי לבינה**(table)
 
-**לפי רבי יוסי בירבי בון**table
+**לפי רבי יוסי בירבי בון**(table)
 
 כיוון שדיברו על אופן קריאתם של עשרת בני המן, מדברים על מה שצריך לומר בעת הזכרת שמותיהם של המן ובניו ובעת הזכרת שמות אחרים.
 
@@ -9440,7 +9440,7 @@ footnotes:
 
 כאן המשך המקבילה בירושלמי סנהדרין.
 
-מציעים ברייתא: **תני:** – שונה (התנא): **עבדים ושפחות** (צריך לומר כמו במקבילה: 'ו**שטרות**', וכמו שהוא להלן בהסבר הברייתא. הטעות 'שטרות' 'שפחות' נגרמה בשל הדמיון בצורת האותיות 'טר' 'פח' וכן בשל שגרת הלשון 'עבדים ושפחות' הרווח בספרות חכמים) **ומיטלטלין אין להם איגרת ביקורת** (כתב הערכה ושומה, או כתב חקירה ודרישה) – כשבית דין מוכרים אותם, אין כותבים איגרת ביקורת**.**
+מציעים ברייתא: **תני:** – שונה (התנא): **עבדים ושפחות** (צריך לומר כמו במקבילה: 'ו**שטרות**', וכמו שהוא להלן בהסבר הברייתא. הטעות 'שטרות' > 'שפחות' נגרמה בשל הדמיון בצורת האותיות 'טר' > 'פח' וכן בשל שגרת הלשון 'עבדים ושפחות' הרווח בספרות חכמים) **ומיטלטלין אין להם איגרת ביקורת** (כתב הערכה ושומה, או כתב חקירה ודרישה) – כשבית דין מוכרים אותם, אין כותבים איגרת ביקורת**.**
 
 כאן התחלת מקבילה גם בירושלמי כתובות יא,ה.
 
@@ -9644,7 +9644,7 @@ footnotes:
 ומציעים סיוע ממקור אמוראי לאמור לפני כן: **תדע לך** – מכאן תוכל להוכיח**, דאמר רבי שמעון בן לקיש: בכל מקום אינו קורא על פה** – הקורא בתורה אסור לקרוא על פה (ירושלמי לעיל ד,א), **והכא** – וכאן, **קורא על פה** – ביום הכיפורים, לאחר שהכוהן הגדול קורא "אחרי מות" ו"אך בעשור", הוא קורא בעל פה את פרשת מוסף של יום הכיפורים "ובעשור לחודש השביעי" (במדבר כט,ז-יא), כמו ששנינו במשנה יומא ז,א, אף שאסור לקרוא על פה דברים שבכתב. הרי שמותר לקרוא על פה אם הוא סדרו של היום, והוא הדין שמותר לדלג מפרשה לפרשה אם הוא סדרו של היום (בדילוג מ"אחרי מות" ל"אך בעשור" צריך הכוהן הגדול לגלול את ספר התורה מעט בשל קרבתן של שתי הפרשות זו לזו, ולכן הוא קורא "אך בעשור" מן הכתב. אבל בדילוג מ"אך בעשור" ל"ובעשור", אילו היה קורא "ובעשור" מן הכתב, היה צריך הכוהן הגדול לגלול את ספר התורה הרבה בשל ריחוקן של שתי הפרשות זו מזו, אך משום חולשתו של הכוהן הגדול ביום הכיפורים מחמת הצום ועבודת היום המוטלת עליו אין להטריחו יותר מדי ואינו גולל, ולכן הוא קורא "ובעשור" בעל פה)**.**
 
 
-ומספרים: **רבי יוסה מפקד לבר עולא חזנא דכנישתא דבבלייא** – (היה) מצַווה את בר עולא החזן של בית הכנסת של הבבליים (של היהודים מבבל שעלו לארץ ישראל. בתי כנסת של הבבליים היו בטבריה ובציפורי. כאן מדובר בבית הכנסת שהיה בטבריה, כי מקומו של רבי יוסה היה בטבריה. - חזן הוא משגיח בבית כנסת. מקור המילה באכדית, אולי מן השורש 'חזה')**: כד דהיא הדא** (צריך לומר כמו במקבילה ביומא: '**ח**דא', וכן הוא במקבילה בסוטה בכתב יד רומי) **אורייא, תהוי גוילא** (צריך לומר כמו במקבילות: '**גייל לה**') **אחורי** (במקבילה ביומא: 'להדי', ובמקבילה בסוטה: 'לחורי'. 'להדי' אינה בארמית גלילית אלא בארמית בבלית ופירושה 'לפני', והיא שיבוש של 'לחורי' שנגרם בשל הדמיון בצורת האותיות 'חר' 'הד') **פרוכתא** – כאשר היא תורה אחת (כשיש לכם ספר תורה אחד בלבד ביום שקוראים בו שתי פרשות, ואתם צריכים לגלול את הספר בשעת הקריאה מפרשה אחת לפרשה אחרת), תהיה גולל אותה אחורי הפרוכת (ולא במקום שבו קוראים בתורה באמצע אולם בית הכנסת, לפי שאין גוללים ספר תורה ברבים, כדברי רבי שמעון בן לקיש לעיל, מפני כבוד ספר התורה)**. כד דאינון תרתיי, תי מייבל חדא ומייתי חדא** (שתי המילים האחרונות נוספו במסירה שלפנינו על ידי מגיה כמו שהוא במקבילות) – (ו)כאשר הן שתיים (כשיש לכם שני ספרי תורה ביום שקוראים בו שתי פרשות), תהיה מוביל (לוקח למקום אחר) אחת ומביא אחת (תחילה מביאים לאולם בית הכנסת ספר תורה אחד וקוראים בו פרשה אחת, ואחר כך מחזירים אותו למקומו ומביאים ספר תורה שני וקוראים בו פרשה אחרת, כדי לחלוק כבוד לכל ספר בפני עצמו (שמהלכים אחר ספר התורה מפני כבודו), אבל אין מביאים ומחזירים את שניהם יחד)**.**
+ומספרים: **רבי יוסה מפקד לבר עולא חזנא דכנישתא דבבלייא** – (היה) מצַווה את בר עולא החזן של בית הכנסת של הבבליים (של היהודים מבבל שעלו לארץ ישראל. בתי כנסת של הבבליים היו בטבריה ובציפורי. כאן מדובר בבית הכנסת שהיה בטבריה, כי מקומו של רבי יוסה היה בטבריה. - חזן הוא משגיח בבית כנסת. מקור המילה באכדית, אולי מן השורש 'חזה')**: כד דהיא הדא** (צריך לומר כמו במקבילה ביומא: '**ח**דא', וכן הוא במקבילה בסוטה בכתב יד רומי) **אורייא, תהוי גוילא** (צריך לומר כמו במקבילות: '**גייל לה**') **אחורי** (במקבילה ביומא: 'להדי', ובמקבילה בסוטה: 'לחורי'. 'להדי' אינה בארמית גלילית אלא בארמית בבלית ופירושה 'לפני', והיא שיבוש של 'לחורי' שנגרם בשל הדמיון בצורת האותיות 'חר' > 'הד') **פרוכתא** – כאשר היא תורה אחת (כשיש לכם ספר תורה אחד בלבד ביום שקוראים בו שתי פרשות, ואתם צריכים לגלול את הספר בשעת הקריאה מפרשה אחת לפרשה אחרת), תהיה גולל אותה אחורי הפרוכת (ולא במקום שבו קוראים בתורה באמצע אולם בית הכנסת, לפי שאין גוללים ספר תורה ברבים, כדברי רבי שמעון בן לקיש לעיל, מפני כבוד ספר התורה)**. כד דאינון תרתיי, תי מייבל חדא ומייתי חדא** (שתי המילים האחרונות נוספו במסירה שלפנינו על ידי מגיה כמו שהוא במקבילות) – (ו)כאשר הן שתיים (כשיש לכם שני ספרי תורה ביום שקוראים בו שתי פרשות), תהיה מוביל (לוקח למקום אחר) אחת ומביא אחת (תחילה מביאים לאולם בית הכנסת ספר תורה אחד וקוראים בו פרשה אחת, ואחר כך מחזירים אותו למקומו ומביאים ספר תורה שני וקוראים בו פרשה אחרת, כדי לחלוק כבוד לכל ספר בפני עצמו (שמהלכים אחר ספר התורה מפני כבודו), אבל אין מביאים ומחזירים את שניהם יחד)**.**
 
 הפרוכת היתה על פני קיתון קטון שהיה בבית הכנסת והיה מיועד לתיבה עם הספרים, או שהפרוכת היתה פרושה בתוך בית הכנסת וייחדה פינה לתיבה ("בשלהי הבית השני ובתקופת המשנה", עמוד 160).
 
@@ -9951,7 +9951,7 @@ footnotes:
 ב**בבלי ברכות** לג,ב ו**מגילה** כה,א אמרו: "על קן ציפור יגיעו רחמיך". - מאי טעמא? - אמר עולא: פליגי בה תרי אמוראי במערבא (בארץ ישראל), רבי יוסי בר אבין ורבי יוסי בר זבידא; חד אמר: מפני שמטיל (מעורר) קנאה במעשה בראשית (בתוך מעשה בראשית, שאומר על זה הגיעו רחמיו ועל זה לא הגיעו, ועל ידי זה מעורר קנאה ביניהם), וחד אמר: מפני שעושה מידותיו של הקב"ה רחמים, ואינן אלא גזירות.
 
 שני אמוראי ארץ ישראל הנזכרים בבבלי, רבי יוסי בר אבין ורבי יוסי בר זבידא, הם שניים מהאמוראים הנזכרים בירושלמי, רבי יוסי בירבי בון ורבי יוסי. לפי הבבלי, שני האמוראים באו לתת טעם מדוע משתקים את האומר "על קן ציפור יגיעו רחמיך". ואילו לפי הירושלמי, רבי יוסי בא לפרש את דברי האומר כך, ורבי יוסי בירבי בון בא לשלול את דברי המתרגמים הנותנים טעם של רחמים למצוות "שילוח הקן" (לפי הגהתנו ופירושנו). לפי הירושלמי, הטעם שמשתקים את האומר כך נאמר להלן מפי רבי שמואל בר רב יצחק.
-הטעם הנזכר בבבלי "מפני שמטיל קנאה במעשה בראשית" אינו נזכר בירושלמי, וגם הטעם "מפני שעושה מידותיו של הקב"ה רחמים" אינו נזכר בירושלמי אלא נראה כהרכבה של המילים "מידותיו של הקב"ה" שבדברי רבי פינחס ורבי יוסי בשם רבי סימון עם המילים "שהן עושין גזירותיו של הקב"ה רחמים" שבדברי רבי יוסי בירבי בון. ברם נראה שיש להגיה בבבלי: 'מפני שעושה **מצוותיו** של הקב"ה רחמים' (מצותיו מדותיו). לפי הגהה זו בבבלי, טעם זה מתאים לדברי רבי יוסי בירבי בון בירושלמי, ו"מצוותיו" בבבלי הן הן "גזירותיו" בירושלמי (המילים "ואינן אלא גזירות" בבבלי הן תוספת מאוחרת על פי לשון דומה המצויה במקומות אחרים: "אלא גזירת המלך הוא", "אלא גזירתו של הקב"ה הוא"). ואם כן, מי שאמר את הטעם הזה בבבלי הוא רבי יוסי בר אבין. ומזה יוצא שמי שאמר את הטעם האחר בבבלי הוא רבי יוסי בר זבידא. ומעתה אפשר לשער שהביטוי "נותן קצבה" שבדברי רבי יוסי בירושלמי הפך לביטוי "מטיל קנאה" בבבלי (קצבה קנאה). הביטוי "מטיל קנאה" מופיע בעיקר בבבלי.
+הטעם הנזכר בבבלי "מפני שמטיל קנאה במעשה בראשית" אינו נזכר בירושלמי, וגם הטעם "מפני שעושה מידותיו של הקב"ה רחמים" אינו נזכר בירושלמי אלא נראה כהרכבה של המילים "מידותיו של הקב"ה" שבדברי רבי פינחס ורבי יוסי בשם רבי סימון עם המילים "שהן עושין גזירותיו של הקב"ה רחמים" שבדברי רבי יוסי בירבי בון. ברם נראה שיש להגיה בבבלי: 'מפני שעושה **מצוותיו** של הקב"ה רחמים' (מצותיו > מדותיו). לפי הגהה זו בבבלי, טעם זה מתאים לדברי רבי יוסי בירבי בון בירושלמי, ו"מצוותיו" בבבלי הן הן "גזירותיו" בירושלמי (המילים "ואינן אלא גזירות" בבבלי הן תוספת מאוחרת על פי לשון דומה המצויה במקומות אחרים: "אלא גזירת המלך הוא", "אלא גזירתו של הקב"ה הוא"). ואם כן, מי שאמר את הטעם הזה בבבלי הוא רבי יוסי בר אבין. ומזה יוצא שמי שאמר את הטעם האחר בבבלי הוא רבי יוסי בר זבידא. ומעתה אפשר לשער שהביטוי "נותן קצבה" שבדברי רבי יוסי בירושלמי הפך לביטוי "מטיל קנאה" בבבלי (קצבה > קנאה). הביטוי "מטיל קנאה" מופיע בעיקר בבבלי.
 
 לפי הבבלי, המזכיר בתפילתו קן ציפור בדרך תחנונים (שאומר: 'כרחמיך על קן ציפור, כך יגיעו רחמיך עליי' - "**י**גיעו" בזמן עתיד), משתקים אותו, מפני שעושה מצוותיו של הקב"ה רחמים, שכן בבבלי אמרו טעם זה בעניין תפילה. אבל לפי הירושלמי, לא במקרה הזה שנינו שמשתקים אותו, שלא אמרו בירושלמי טעם זה אלא בעניין תרגום המקרא אבל לא בעניין תפילה.
 
@@ -10274,7 +10274,7 @@ footnotes:
 תניא נמי הכי: תלאה במקל או שהניחה (קבע אותה) אחר הדלת - סכנה ואין בה מצווה. של בית מונבז המלך היו עושים בפונדקות כן (היו תולים מזוזה במקל), זכר למזוזה (כדי להזכיר את מצוות מזוזה, אבל לא היו מקיימים בכך את המצווה).
 
 בירושלמי: בית מלוון, פולמסיות. בתוספתא: בית מולבז / מונבז, פונדקאות. בבבלי: בית מונבז המלך, פונדקות.
-אולי יש להגיה בירושלמי על פי התוספתא והבבלי: מלוון מלווז מלבז (כך הוגה ב"עיונים ומחקרים" ב עמוד 166 וב"עלי תמר").
+אולי יש להגיה בירושלמי על פי התוספתא והבבלי: מלוון > מלווז > מלבז (כך הוגה ב"עיונים ומחקרים" ב עמוד 166 וב"עלי תמר").
 
 מונבז השני או מונבז המלך היה בנם של הלני המלכה ומונבז הראשון. הוא התגייר כמו אימו ואחיו הצעיר איזטס השני. לאחר מותו של אחיו איזטס בערך בשנת 55 לספירה, מונבז שלט כמלך של חדייב (ממלכה עתיקה באשור).
 
@@ -10320,9 +10320,9 @@ footnotes:
 להלן סדר המשפטים לפי השערתנו:
 
 
-**... היאך "שמע" שלה רואה את הפתח?**
+**(...) היאך "שמע" שלה רואה את הפתח?**
 
-**רבי ירמיה בשם רבי זעורה: כיני מתניתא: ...**
+**רבי ירמיה בשם רבי זעורה: כיני מתניתא: (...)**
 
 בדרך כלל 'כיני מתניתא' בא מיד אחרי המקור שעליו הוא מוסב, אולם יש שהמונח בא בתגובה לקושיה שלפניו ("הטרמינולוגיה של הירושלמי", עמוד 277).
 

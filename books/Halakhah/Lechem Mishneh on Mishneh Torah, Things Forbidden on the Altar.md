@@ -539,14 +539,6 @@ Version (He): Friedberg Edition (Segments: 65, License: unknown)
 **והעופות והעצים וכו'.** בפ"ה מה' ערכין כתב רבינו ז"ל כן ושם הארכתי. [לא מצאתי בל"מ שום אריכות]:
 
 
-###### Lechem Mishneh on Mishneh Torah, Things Forbidden on the Altar 6:4:2
-
-[https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Things%20Forbidden%20on%20the%20Altar/r/6:4:2](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Things%20Forbidden%20on%20the%20Altar/r/6:4:2)
-
-
-****
-
-
 
 ### Halakhah 5
 

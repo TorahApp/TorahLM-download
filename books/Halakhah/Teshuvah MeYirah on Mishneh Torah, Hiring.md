@@ -27,6 +27,6 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Hiring/r/2:3:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Hiring/r/2:3:1)
 
 
-**יראה**
-**לי שאם פשע השומר בעבדים וכו'.** ע"ש בהשגות ובקצה"ח סי' צ"ה ואכמ"ל.
+**יראה** 
+ **לי שאם פשע השומר בעבדים וכו'.** ע"ש בהשגות ובקצה"ח סי' צ"ה ואכמ"ל.
 

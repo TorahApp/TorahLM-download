@@ -21347,7 +21347,7 @@ May we, even we, attain the true, ultimate goal of all created beings in the wor
 [https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/28:31](https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/28:31)
 
 
-</b>לְשַׁבַּת־קוֹדֶשׁ<b>
+לְשַׁבַּת־קוֹדֶשׁ
 
 
 **For the Holy Shabbat**
@@ -23368,7 +23368,7 @@ God’s Name is clothed and partnered in the name of the true Tzaddik. Thus, whe
 When such a Tzaddik is revealed and a person bonds with his beauty, the person’s eyes are opened. Then he can evaluate his traits and he can see the greatness of God.
 Therefore, the Tzaddikim are called the “eyes of the community,” for through them, people’s eyes are opened. *
 The Torah starts with the word *Bereishit* (In the beginning) and ends with “in the eyes of all Israel.”
-The letters of *BeReiShYT* (בראשית) may be** rearranged to form the phrase *ROSh BaYiT*ראש בית*)* head of the house). *Bereishit* is the landlord, the Tzaddik, the beauty of the world. Through him, the eyes of all Israel are opened.
+The letters of *BeReiShYT* (בראשית) may be rearranged to form the phrase *ROSh BaYiT*ראש בית*)* head of the house). *Bereishit* is the landlord, the Tzaddik, the beauty of the world. Through him, the eyes of all Israel are opened.
 The Shabbat is the power of sight that illuminates the Temple. The Shabbat shines its colors — the colors of higher consciousness — into the Temple. The eye itself corresponds to the Temple.
 In the phrase *rosh bayit* (head of the house), *rosh* (head) corresponds to consciousness and *bayit* (house) is the Temple. *
 There are two types of light: “bright lights,” which are beneficial, and “fiery lights,” which represent the destruction of the Temple. When the power of the bright lights increases, the fiery lights are subdued, and vice versa. *
@@ -27921,7 +27921,7 @@ Perform wondrous and awesome miracles for us, the miracles of Purim. Bring about
 [https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/37:33](https://torahapp.org/share/book/Likutei%20Tefilot/s/Volume%20II/r/37:33)
 
 
-<b>לְפֶּסַח
+לְפֶּסַח
 רִבּוֹנוֹ שֶׁל עוֹלָם, מְחַיֵּה חַיִּים, אֱלֹהִים חַיִּים וּמֶלֶךְ עוֹלָם. רַחֵם עָלֵינוּ וְהַחֲיֵינוּ וְקַיְּמֵנוּ, וְקַדְּשֵׁנוּ וְטַהֲרֵנוּ מִטֻּמְאַת מֵת שֶׁהִיא אֲבִי אֲבוֹת הַטֻּמְאָה, שֶׁהֵם הִרְהוּרֵי נִאוּף שֶׁהִתְגַּבְּרוּ וְהִתְפַּשְּׁטוּ בָּעוֹלָם מְאֹד, עַד אֲשֶׁר טָבַעְנוּ בִּיוֵן מְצוּלָה וְאֵין מָעֳמָד, בָּאנוּ בְמַעֲמַקֵּי מַיִם וְשִׁבֹּלֶת שְׁטָפָתְנוּ.
 
 
@@ -31990,7 +31990,7 @@ In Elul a person should bear in mind the intention to rectify the blemish to the
 Should a man does not achieve that rectification, if he is unmarried he may find it hard to find his wife. And even if he finds her, she may oppose him and not accept his will.
 This happens because he turned away from *malkhut* and did not illumine her. Thus, *malkhut*, as embodied in the form of a physical wife, has a will that opposes his.
 A man can rectify this in the month of Elul. Then he can find his wife and she will not oppose his will.
-Our patriarch Abraham imparted this secret to his servant Eliezer when he sent him to find a wife for Isaac. Abraham said, “If the woman is not willing to go after you (ואם לא תאבה האשה ללכת אחריך*,Ve-im Lo toveh ha’ishah Lalekhet Acharekha*)” (Genesis 24:8). The initials of the first two and last two words of this verse spell *ELUL* (אלול) and in the middle are the words *toveh ha’ishah* (תאבה האשה, the woman is willing). Through** the mystical intentions of Elul, the woman is willing, since this makes her want him.
+Our patriarch Abraham imparted this secret to his servant Eliezer when he sent him to find a wife for Isaac. Abraham said, “If the woman is not willing to go after you (ואם לא תאבה האשה ללכת אחריך*,Ve-im Lo toveh ha’ishah Lalekhet Acharekha*)” (Genesis 24:8). The initials of the first two and last two words of this verse spell *ELUL* (אלול) and in the middle are the words *toveh ha’ishah* (תאבה האשה, the woman is willing). Through the mystical intentions of Elul, the woman is willing, since this makes her want him.
 A person must avoid eating fruit that is not fully ripe. Just as it is forbidden to cut down a tree before its time (Deuteronomy 20:19), one should not pick or eat a fruit before its time.
 As long as the fruit is on the tree, it has a “pulling” power with which it draws its nourishment and vitality. It loses this power after it fully ripens. If it is picked before its time, that “pulling” power is still present in it, and will draw the life force of the person who eats the fruit. Then that person can lose his soul.
 However, one who recites the blessing over the fruit with concentration and awe of God can be saved from this. One who is strong in his service of God can even extract more vitality from the unripe fruit and find lost sparks of holiness there.
@@ -32589,7 +32589,7 @@ In Your compassion, command that all of the objects that we have lost, whether i
 
 
 וְזַכֵּנוּ בְּרַחֲמֶיךָ הָרַבִּים לְקַיֵּם מִצְוַת תְּקִיעַת שׁוֹפָר בְּרֹאשׁ הַשָּׁנָה בִּשְׁלֵמוּת כָּרָאוּי בְּכָל פְּרָטֶיהָ וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ וְתַרְיַ"ג מִצְוֹת הַתְּלוּיִם בָּהּ, בְּאֵימָה וּבְיִרְאָה וּבְאַהֲבָה וּבְשִׂמְחָה וְחֶדְוָה גְּדוֹלָה, 
-</b>לְרֹאשׁ־הַשָּׁנָה<b>
+לְרֹאשׁ־הַשָּׁנָה
 
 
 **For Rosh HaShanah**
@@ -37738,8 +37738,8 @@ When we recite the names of Tzaddikim, the light of their holiness is drawn onto
 Then these Tzaddikim shield us and speak well on our behalf before God’s throne of glory, so that God will have compassion on us and inspire our hearts to return to Him.
 God then nullifies nature and oversees us with His providence for good and for blessing, for life and for peace. All of the rules of Heaven and earth then change for the good on our behalf.
 **A prayer to be said after reciting *Shemot***
-*
-**HaTzaddikim* (Names of the Tzaddikim)**²⁰
+
+***HaTzaddikim* (Names of the Tzaddikim)**²⁰
 **May the Light of the Great Tzaddikim Shine upon Us**
 May it be Your will, HaShem our God and God of our fathers, that in the merit of all of these Tzaddikim whom I have mentioned before You — these pious, mighty masters of Torah, these prophets and pious men — in the merit of their holy names, and in the merit of their Torah and good deeds that they performed before You, that You will have compassion on us in Your vast compassion.
 

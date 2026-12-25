@@ -6908,7 +6908,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וַיְהִי דְבַר ה׳ אֵלַי לֵאמֹר. מַה לָּכֶם אַתֶּם מֹשְׁלִים אֶת הַמָּשָׁל.** אשנפלאנ״ץ בְּלַעַ״ז:
 
 
-**And the word of the Lord came to me, saying:** **What do you mean that you use this parable** Asanplanz in Old French, comparison, parable.
+**And the word of the Lord came to me, saying: What do you mean that you use this parable** Asanplanz in Old French, comparison, parable.
 
 
 ###### Rashi on Ezekiel 18:2:2

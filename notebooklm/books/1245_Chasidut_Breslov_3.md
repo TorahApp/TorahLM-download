@@ -2268,7 +2268,7 @@ Reciting Grace after Meals brings the country’s government relief from dispute
 ה. מִי שֶׁלִּמּוּדוֹ בַּתּוֹרָה בְּמחִין זַכִּים, שֶׁאֲכִילָתוֹ כָּל־כָּךְ בִּקְדֻשָּׁה, שֶׁנִּזּוֹן מִמָּזוֹן שֶׁהַמַּלְאָכִים נִזּוֹנִין מִמֶּנּוּ, עַל־יְדֵי זֶה שֹוֹנְאָיו נִדּוֹנִין בְּחֶנֶק. וְסִימָן לַדָּבָר: "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבּקֶר", "וּבַבּקֶר הָיְתָה שִׁכְבַת הַטָּל", "וַיְהִי בְּאַשְׁמרֶת הַבּקֶר". ·. (פֵּרוּשׁ סִימָן זֶה שָׁמַעְתִּי מִפִּיו הַקָּדוֹשׁ, כִּי "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבּקֶר" נֶאֱמַר בְּמַתַּן־תּוֹרָה, שֶׁזֶּהוּ בְּחִינַת מַה שֶּׁמְבאָר לְעֵיל, מִי שֶׁלִּמּוּדוֹ בְּמחִין זַכִּים. "וּבַבּקֶר הָיְתָה שִׁכְבַת הַטָּל" נֶאֱמַר בַּמָּן, שֶׁהוּא מָזוֹן שֶׁהַמַּלְאָכִים נִזּוֹנִין מִמֶּנּוּ, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה. "וַיְהִי בְּאַשְׁמרֶת הַבּקֶר" נֶאֱמַר בִּקְרִיעַת יַם־סוּף, שֶׁנִּטְבְּעוּ הַמִּצְרִים בַּיָּם, שֶׁזֶּהוּ בְּחִינַת חֶנֶק כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה. וְלָמַד בּקֶר מִבּקֶר, עַל־יְדֵי זֶה מָצָא [הַשָׂגָה] הַנַּ"ל בְּתוֹךְ הַתּוֹרָה).
 
 
-When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (ibid. 16:13); “And it was at the morning watch...” (ibid. 14:24). (I heard this explanation from the Rebbe’s holy mouth: ‘“And it was on the third day, in the morning’ was said during the Giving of the Torah and refers to a person who studies Torah with pure thoughts. ‘Then in the morning there was a layer of dew’ was said about the manna, the food from which the angels draw sustenance, as our Sages taught (see *Yoma* 75b). ‘And it was at the morning watch’ was said at the splitting of the Red Sea, when the Egyptians were drowned, which is an aspect of strangulation, as our Sages taught (see *Ketuvot*30b).” Rebbe Nachman learned from one “morning” and applied it to the other, thereby deriving the above {insight} from the Torah.)
+When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (ibid. 16:13); “And it was at the morning watch...” (ibid. 14:24). (I heard this explanation from the Rebbe’s holy mouth: ‘“And it was on the third day, in the morning’ was said during the Giving of the Torah and refers to a person who studies Torah with pure thoughts. ‘Then in the morning there was a layer of dew’ was said about the manna, the food from which the angels draw sustenance, as our Sages taught (see *Yoma* 75b). ‘And it was at the morning watch’ was said at the splitting of the Red Sea, when the Egyptians were drowned, which is an aspect of strangulation, as our Sages taught (see *Ketuvot* 30b).” Rebbe Nachman learned from one “morning” and applied it to the other, thereby deriving the above {insight} from the Torah.)
 
 
 ###### Sefer HaMiddot, Eating, Part II 6
@@ -2356,7 +2356,7 @@ A person’s lust for food causes him to favor one child over the others.
 יג. לְ'כוּ לַ'חֲמוּ בְ'לַחְמִי וּ'שְׁתוּ רָאשֵׁי־תֵבוֹת לוּלָב; "בְּיֵין" עִם הָאוֹתִיּוֹת גִּימַטְרִיָּא רָאשֵׁי־תֵבוֹת שֶׁל אֶ'תְרוֹג הֲ'דַס עֲ'רָבָה "מָסָכְתִּי" בְּחִינַת סֻכּוֹת. עַל־יְדֵי מִצְוַת נְטִילַת אַרְבָּעָה מִינִים וְעַל־יְדֵי סֻכָּה אָדָם זוֹכֶה לַאֲכִילָה וּשְׁתִיָּה וּמַלְבּוּשִׁים, וְגַם לְחִיּוּת הַנְּשָׁמָה; עַל־יְדֵי סֻכָּה זוֹכֶה לְמַלְבּוּשִׁים, בְּחִינַת "בְּשֹוּמִי עָנָן לְבוּשׁוֹ". עַל־יְדֵי עַרְבֵי נַחַל זוֹכֶה לִשְׁתִיָּה, עַל־יְדֵי הֲדַס זוֹכֶה לְחִיּוּת הַנְּשָׁמָה וְעַל־יְדֵי לוּלָב וְאֶתְרוֹג זוֹכֶה לַאֲכִילָה, כִּי יֵשׁ בָּהֶם פְּרִי, שֶׁהֵם מִינֵי מַאֲכָל.
 
 
-*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi*is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah*he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
+*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi* is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah* he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
 
 
 ###### Sefer HaMiddot, Eating, Part II 14
@@ -3139,7 +3139,7 @@ A person who shows love for the Sages will have sons who are sages. By honoring 
 נו. בַּעֲווֹן נְדָרִים גַּם בַּעֲווֹן בִּטּוּל תּוֹרָה גַּם בַּעֲווֹן מְזוּזָה גַּם בַּעֲווֹן צִיצִית גַּם בַּעֲווֹן שִׂנְאַת חִנָּם בָּנִים מֵתִים כְּשֶׁהֵם קְטַנִּים.
 
 
-One’s children die in youth for his sins of not fulfilling his oaths, neglecting to study Torah, failing to keep the *mitzvot*of *mezuzah* and *tzitzit,* and for the sin of unwarranted hatred.
+One’s children die in youth for his sins of not fulfilling his oaths, neglecting to study Torah, failing to keep the *mitzvot* of *mezuzah* and *tzitzit,* and for the sin of unwarranted hatred.
 
 
 ###### Sefer HaMiddot, Children, Part I 57
@@ -4978,7 +4978,7 @@ When a person wears his father’s clothing, it is easier for him to follow in h
 ז לְ'כוּ לַ'חֲמוּ בְ'לַחְמִי וּ'שְׁתוּ – רָאשֵׁי־תֵבוֹת לוּלָב; "בְּיֵין" עִם הָאוֹתִיּוֹת – גִּימַטְרִיָּא רָאשֵׁי־תֵבוֹת שֶׁל אֶ'תְרוֹג הֲ'דַס עֲ'רָבָה; "מָסַכְתִּי" זוּ בְּחִינַת סֻכּוֹת עַל־יְדֵי מִצְוַת נְטִילַת אַרְבָּעָה מִינִים וְעַל־יְדֵי סֻכָּה – אָדָם זוֹכֶה לַאֲכִילָה וּשְׁתִיָּה וּמַלְבּוּשִׁים וְגַם לְחִיּוּת הַנְּשָׁמָה; עַל־יְדֵי סֻכָּה זוֹכֶה לְמַלְבּוּשִׁים, בְּחִינַת "בְּשֹוּמִי עָנָן לְבוּשׁוֹ" עַל־יְדֵי עַרְבֵי נַחַל זוֹכֶה לִשְׁתִיָּה, עַל־יְדֵי הֲדַס זוֹכֶה לְחִיּוּת הַנְּשָׁמָה וְעַל־יְדֵי לוּלָב וְאֶתְרוֹג זוֹכֶה לַאֲכִילָה, כִּי יֵשׁ בָּהֶם פְּרִי, שֶׁהֵם מִינֵי מַאֲכָל
 
 
-*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi*is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah*he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
+*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi* is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah* he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
 
 
 
@@ -5354,7 +5354,7 @@ Crying nullifies immoral thoughts.
 ג. סְגֻלָּה לְחוֹלֵי הַצַּוָּאר, שֶׁיִּבְכֶּה עַל חֻרְבַּן הַבֵּית־הַמִּקְדָּשׁ.
 
 
-Crying over the destruction of the Holy Temple is a *segulah*for healing a neck ailment.
+Crying over the destruction of the Holy Temple is a *segulah* for healing a neck ailment.
 
 
 
@@ -7945,7 +7945,7 @@ To mitigate harsh judgments, recite the Torah sections about the eleven curtains
 פז. וּפָרָשַׁת נְדָרִים (בְּמִדְבַּר ל') וּמִשְׁנָיוֹת שֶׁל מַסֶּכֶת שְׁבוּעוֹת.
 
 
-Also, recite the Torah section on vows (Numbers 30), and the *Mishnayot*of the tractate *Shavuot.*
+Also, recite the Torah section on vows (Numbers 30), and the *Mishnayot* of the tractate *Shavuot.*
 
 
 ###### Sefer HaMiddot, Mitigating Judgment, Part I 88
@@ -9845,7 +9845,7 @@ When a person’s mind is confused, it ruins his fear of Heaven. It also causes 
 ד. עַל־יְדֵי זְרִיזוּת זוֹכֶה לִהְיוֹת רוֹעֶה נֶאֱמָן. וְסִימָן לַדָּבָר: לֵךְ אֶל נְ'מָ'לָ'ה' עָצֵל וּכְתִיב: מִשָּׁם רוֹעֶה אֶבֶן יִשְׂרָאֵל.
 
 
-When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH*(ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
+When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH* (ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
 
 
 ###### Sefer HaMiddot, Prestige and Importance, Part II 5
@@ -10707,7 +10707,7 @@ The prestige of elders who lack wisdom comes mainly from young women.
 א. עַל־יְדֵי זְרִיזוּת זוֹכֶה לִהְיוֹת רוֹעֶה נֶאֱמָן, וְסִימָן לַדָּבָר: לֵךְ אֶל נְ'מָ'לָ'ה' עָצֵל, וּכְתִיב: מִשָׁ'ם רוֹעֶ'ה אֶבֶ'ן יִשְׂרָאֵ'ל.
 
 
-When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH*(ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
+When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH* (ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
 
 
 
@@ -12246,7 +12246,7 @@ Immersing in a *mikvah* 310 times is a *segulah* for achieving the fear of God.
 לח. הַחֵשֶׁק שֶׁחוֹשֵׁק הָאָדָם לַעֲשֹוֹת מִצְוָה הוּא סִימָן שֶׁיֵּשׁ לוֹ יִרְאָה.
 
 
-The desire that a person shows for performing a *mitzvah*indicates that he is God-fearing.
+The desire that a person shows for performing a *mitzvah* indicates that he is God-fearing.
 
 
 
@@ -12315,7 +12315,7 @@ An individual has the ability to throw off the yoke of Heaven; a community does 
 ו. הַקּוֹל הַיּוֹצֵא מִבַּר־דַּעַת שֶׁבִּקְדֻשָּׁה מְסֻגָּל לְיִרְאָה.
 
 
-Hearing the voice of one who is wise in holiness is a *segulah*for acquiring the fear of God.
+Hearing the voice of one who is wise in holiness is a *segulah* for acquiring the fear of God.
 
 
 ###### Sefer HaMiddot, Fear of God, Part II 7
@@ -14322,7 +14322,7 @@ Studying the *Shulchan Arukh* brings one to fear God.
 ד. מִי שֶׁלִּמּוּדוֹ בַּתּוֹרָה בְּמחִין זַכִּים, שֶׁאֲכִילָתוֹ כָּל־כָּךְ בִּקְדֻשָּׁה, שֶׁנִּזּוֹן מִמָּזוֹן, שֶׁהַמַּלְאָכִים נִזּוֹנִין מִמֶּנּוּ, עַל־יְדֵי זֶה שֹוֹנְאָיו נִדּוֹנִין בְּחֶנֶק. וְסִימָן לַדָּבָר: "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבּקֶר"; "וּבַבּקֶר הָיְתָה שִׁכְבַת הַטָּל"; "וַיְהִי בְּאַשְׁמרֶת הַבּקֶר".
 
 
-When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (Exodus 16:13); “And it was at the morning watch...” (Exodus 14:24; see above, *Eating*B:5).
+When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (Exodus 16:13); “And it was at the morning watch...” (Exodus 14:24; see above, *Eating* B:5).
 
 
 ###### Sefer HaMiddot, Torah Study, Part II 5
@@ -15561,7 +15561,7 @@ Satan is found wherever there is conflict and dispute.
 סז. מִי שֶׁמְּקַיֵּם קְרִיאַת־שְׁמַע שַׁחֲרִית וְעַרְבִית, אֵינוֹ נִמְסָר בְּיַד שֹוֹנְאָיו.
 
 
-A person who fulfills the obligation to recite *Shema Yisrael*morning and evening will not be handed over to his enemies.
+A person who fulfills the obligation to recite *Shema Yisrael* morning and evening will not be handed over to his enemies.
 
 
 ###### Sefer HaMiddot, Conflict and Strife, Part I 68
@@ -18573,7 +18573,7 @@ The way to make amends for wasting seed is by striving to bring people back to G
 מב. מִי שֶׁהוּא נוֹטֵר בְּרִית, אַף־עַל־פִּי שֶׁאֵין לוֹ זְכוּת אָבוֹת, הַקָּדוֹשׁ־בָּרוּךְ־הוּא עוֹשֶׂה לוֹ זְכוּת.
 
 
-The Holy One grants merit to a person who guards the *brit,*even if he has no ancestral merit.
+The Holy One grants merit to a person who guards the *brit,* even if he has no ancestral merit.
 
 
 ###### Sefer HaMiddot, Immoral Behavior, Part I 43
@@ -18967,7 +18967,7 @@ Whoever refrains from staring at women is rewarded with offspring who will autho
 א. אִשָּׁה שֶׁהִיא מְרֻבָּה בְּדָמִים, הִיא דַּבְּרָנִית; וְאַל תִּתְיַפֶּה בְּעֵינֵי בְּנֵי אָדָם, גַּם תִּרְחַץ אֶת עַצְמָהּ בְּמֵי מַעֲיָנוֹת, גַּם אַל תְּיַגַע אֶת עַצְמָהּ הַרְבֵּה, גַּם בַּעֲלָהּ יִזָּהֵר בִּנְטִילַת־יָדַיִם, גַּם אַל תִּכְעַס, גַּם אַחַר הַטְּבִילָה תִּתֵּן צְדָקָה. גַּם בַּעְלָהּ יִלְמַד מַסֶּכֶת נִדָּה וְאַחַר־כָּךְ יאמַר שִׁיר שֶׁל יוֹם. גַּם תִּרְחַץ אֶת עַצְמוֹ בִּדְבָרִים, הָעוֹלִים מִתּוֹךְ הַמְּצוּדָה מִן הַנָּהָר, גַּם תִּשְׁתֶּה חֲלֵב עֵז, גַּם תִּרְחַץ בְּנוֹצַת עִזִּים, גַּם תְּעַשֵּׁן אֶת עַצְמָהּ בִּלְבוֹנָה.
 
 
-A woman with an abnormally heavy menstrual flow will talk a lot. [To lessen the flow], she should refrain from appearing beautiful in public, bathe in spring water, and not overly exert herself—and her husband should perform the *mitzvah*of hand-washing meticulously. She should also avoid getting angry, and give charity after her ritual immersion—and her husband should study the tractate *Nidah* and afterwards recite the daily psalm [sung in the Holy Temple]. And she should wash herself with things brought up from the river’s depth, drink goat’s milk, scrub herself with [a brush of] goat’s hair when bathing, and perfume herself with frankincense.
+A woman with an abnormally heavy menstrual flow will talk a lot. [To lessen the flow], she should refrain from appearing beautiful in public, bathe in spring water, and not overly exert herself—and her husband should perform the *mitzvah* of hand-washing meticulously. She should also avoid getting angry, and give charity after her ritual immersion—and her husband should study the tractate *Nidah* and afterwards recite the daily psalm [sung in the Holy Temple]. And she should wash herself with things brought up from the river’s depth, drink goat’s milk, scrub herself with [a brush of] goat’s hair when bathing, and perfume herself with frankincense.
 
 
 ###### Sefer HaMiddot, Menstruation, Part I 2
@@ -18978,7 +18978,7 @@ A woman with an abnormally heavy menstrual flow will talk a lot. [To lessen the 
 ב. אִשָּׁה שֶׁשּׁוֹפַעַת דָּם, תִּכְתּב אוֹתִיּוֹת "לא אֶחָד" וְתִשָּׂא עָלֶיהָ.
 
 
-A woman whose menstrual flow is heavy should write down the words *10)* לא אחד*echod),* [from the verse (Job 14:4), “Who can bring the pure from the impure? *Lo echod* (not one)”] and carry it around with her.
+A woman whose menstrual flow is heavy should write down the words *10)* לא אחד *echod),* [from the verse (Job 14:4), “Who can bring the pure from the impure? *Lo echod* (not one)”] and carry it around with her.
 
 
 ###### Sefer HaMiddot, Menstruation, Part I 3
@@ -19130,7 +19130,7 @@ When a person stumbles and falls, it is because he feels secure in his sinful be
 ח. כְּשֶׁאַתָּה מַתְחִיל לַעֲשֹוֹת אֵיזֶה מִצְוָה וְהַהַתְחָלָה הִיא בְּכָל לֵבָב, תַּצְלִיחַ בְּזוֹ הַמִּצְוָה וְלא יֶאֱרַע לְךָ שׁוּם הֶזֵּק.
 
 
-When you wholeheartedly begin performing some *mitzvah,*you will complete it unharmed.
+When you wholeheartedly begin performing some *mitzvah,* you will complete it unharmed.
 
 
 ###### Sefer HaMiddot, A Fall, Part I 9
@@ -19782,7 +19782,7 @@ Hospitality is a *segulah* for restoring a woman’s menses.
 ו. מִי שֶׁשַּׂעֲרוֹתָיו מְרֻבִּים שֶׁלּא עַל־פִּי הַטֶּבַע, זֶה עָלוּל לִנְזָקִים הַרְבֵּה וְלִפְגָעִים רָעִים מֵהַסִּטְרָא־אַחַרָא, סְגֻלָּתוֹ שֶׁיִּקְרָא הַפָּרָשָׁה שֶׁקּוֹרִין בְּיוֹם־כִּפּוּרִים.
 
 
-An abnormally hairy person is susceptible to much harm and misfortune at the hand of the Other Side. A *segulah*is for him to recite the Torah section read on Yom Kippur (Leviticus 16).
+An abnormally hairy person is susceptible to much harm and misfortune at the hand of the Other Side. A *segulah* is for him to recite the Torah section read on Yom Kippur (Leviticus 16).
 
 
 ###### Sefer HaMiddot, A Divine Remedy 7
@@ -19815,7 +19815,7 @@ A *segulah* for eliminating the difficulty a woman has in childbirth is to hang 
 ט. סְגֻלָּה לָחֳלִי הַצַּוָּאר, שֶׁיִּבְכֶּה עַל חֻרְבַּן בֵּית־הַמִּקְדָּשׁ.
 
 
-Crying over the destruction of the Holy Temple is a *segulah*for healing a neck ailment.
+Crying over the destruction of the Holy Temple is a *segulah* for healing a neck ailment.
 
 
 ###### Sefer HaMiddot, A Divine Remedy 10
@@ -26266,7 +26266,7 @@ There are people who, despite being filled with heresy and atheism, are able to 
 ה. הָרְשָׁעִים אֵינָם מְבַלְבְּלִים אוֹתָנוּ מֵעֲבוֹדָתֵנוּ בַּעֲבֵרוֹת שֶׁעוֹבְרִים, כְּמוֹ שֶׁמְּבַלְבְּלִים אוֹתָנוּ בְּמִצְווֹת שֶׁהֵם עוֹשִׂים, בִּשְׁבִיל זֶה: גּוֹי שֶׁשָּׁבַת חַיָּב מִיתָה.
 
 
-The wicked disrupt our serving God more by the *mitzvot*they do than by the sins they commit. This is the reason a gentile who observes Shabbat deserves death.
+The wicked disrupt our serving God more by the *mitzvot* they do than by the sins they commit. This is the reason a gentile who observes Shabbat deserves death.
 
 
 
@@ -28031,7 +28031,7 @@ Sin saps a person’s strength.
 כא. כְּשֶׁבָּאִין שְׁנֵי מִצְווֹת לְיָדְךָ, תַּעֲשֶׂה זאת הַמִּצְוָה שֶׁיֵּשׁ בָּהּ כְּפִיַּת. הַיֵּצֶר יוֹתֵר.
 
 
-Given the possibility of performing one of two *mitzvot,*choose the one that involves overcoming your evil inclination.
+Given the possibility of performing one of two *mitzvot,* choose the one that involves overcoming your evil inclination.
 
 
 ###### Sefer HaMiddot, Repentance, Part I 22
@@ -28636,7 +28636,7 @@ We often see that a person is beset by suffering when he begins serving God. The
 עו. הַמַּתְחִיל לַעֲבד אֶת ה', הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר לוֹ: יוֹדֵעַ אֲנִי, שֶׁחֶפְצְךָ וּרְצוֹנְךָ לַעֲבד אוֹתִי, אֲבָל מַה הוּא הַבְּטוּחוֹת שֶׁמָּא לְמָחָר תַּעֲזב אוֹתִי, אִם כֵּן אֵיךְ אֲקָרֵב אוֹתְךָ בִּשְׁבִיל הָרָצוֹן שֶׁרָצִיתָ, וְאֵיךְ אֲגַלֶּה לְךָ תֵּכֶף דְּבָרִים נִסְתָּרִים, אֶלָּא כֵּן תַּעֲשֶׂה: בִּתְחִלָּה אֱהַב אוֹתִי כָּךְ וְתַעֲשֶׂה מִצְווֹתַי, אַף עַל פִּי שֶׁאֵין אַתָּה יוֹדֵעַ הַשֵּׂכֶל שֶׁל הַמִּצְוָה, וַעֲבד אוֹתִי פָּשׁוּט. בְּלא חָכְמוֹת, וּכְשֶׁתַּעֲבד אוֹתִי כַּמָּה זְמַנִּים, אֲזַי אַאֲמִין לְךָ וַאֲגַּלֶּה לְךָ טַעַם וְשֵׂכֶל שֶׁל כָּל דָּבָר וְדָבָר וַאֲקָרֵב אוֹתְךָ בְּכָל מִינֵי הִתְקָרְבוּת, כִּי הַזְּמַן הָרַב שֶׁעָבַדְתָּ אוֹתִי מִקּדֶם הוּא בְּטוּחוֹת, שֶׁלּא תַּעֲזב אוֹתִי [הֵן אֱמֶת].
 
 
-When a person begins serving God, the Holy One says to him: “I know that your desire and will is to serve Me, but what assurances do I have that tomorrow you won’t leave Me? If so, how can I draw you closer by virtue of your will alone? And how can I immediately reveal hidden things to you? Rather, you must do as follows: Start by showing your love for Me in the present situation, and perform My *mitzvot*even though you do not comprehend them. And serve Me with simplicity, without sophistication. After you’ve done this for some time, I will then believe you and reveal to you the reason and wisdom behind each and every thing. I will also draw you closer in all kinds of ways. For the extended time you served Me previously will guarantee that you won’t leave Me.”
+When a person begins serving God, the Holy One says to him: “I know that your desire and will is to serve Me, but what assurances do I have that tomorrow you won’t leave Me? If so, how can I draw you closer by virtue of your will alone? And how can I immediately reveal hidden things to you? Rather, you must do as follows: Start by showing your love for Me in the present situation, and perform My *mitzvot* even though you do not comprehend them. And serve Me with simplicity, without sophistication. After you’ve done this for some time, I will then believe you and reveal to you the reason and wisdom behind each and every thing. I will also draw you closer in all kinds of ways. For the extended time you served Me previously will guarantee that you won’t leave Me.”
 
 
 ###### Sefer HaMiddot, Repentance, Part I 77
@@ -28757,7 +28757,7 @@ It is a *mitzvah* to warn people about any transgression. Should you fear that t
 פז.. כָּל הָאוֹמֵר "וַיְכֻלוּ" בְּכַוָּנָה וּמִתְפַּלֵּל בְּכַוָּנָה, מַלְאֲכֵי הַשָּׁרֵת מְבַקְשִׁין מֵהַשֵּׁם יִתְבָּרַךְ שֶׁיְּכַפֵּר לוֹ.
 
 
-When anyone attentively recites the verses of *Va’yechulu*(Genesis 2:1-3) and prays with concentration, the ministering angels ask God to pardon his sins.
+When anyone attentively recites the verses of *Va’yechulu* (Genesis 2:1-3) and prays with concentration, the ministering angels ask God to pardon his sins.
 
 
 ###### Sefer HaMiddot, Repentance, Part I 88
@@ -34270,7 +34270,7 @@ footnotes:
 וְעַל־כֵּן בִּשְׁעַת שֵׁנָה – סִטְרָא דְמוֹתָא שַׁלִּיט, כַּמּוּבָא בַּזֹהַר הַקָּדוֹשׁ (במדבר קיט.). כִּי אָז מִסְתַּלֵּק הַחַיִּים שֶׁנִּמְשָׁךְ מֵאוֹר הַפָּנִים, וּמִתְגַּבְּרִים בְּחִינַת הָאַרְבַּע מַלְכֻיּוֹת שֶׁהֵם סִטְרָא דְמוֹתָא. וְאָז עִקַּר הַקִּיּוּם עַל־יְדֵי אֱמוּנָה, עַל־יְדֵי שֶׁקּוֹרִין קְרִיאַת־שְׁמַע שֶׁעַל הַמִּטָּה בְּכַוָּנָה, שֶׁהִיא בְּחִינַת אֱמוּנָה.
 
 
-**And so during sleep the power of death holds sway, as cited in the holy *Zohar*.**³⁰ **For at that time, the vitality drawn from the *Ohr HaPanim***to invigorate lower wisdom³¹ **disappears, and the Four Kingdoms**/extraneous wisdom, **which are** associated with **the power of death, take control. Thus at that time,** with higher and lower wisdom concealed, the world **exists mainly through *emunah***—**on the strength of our reciting Kriat Shema al HaMitah,** a declaration of our ***emunah***in HaShem’s absolute unity, **with *kavanah*,** focused intent*.*
+**And so during sleep the power of death holds sway, as cited in the holy *Zohar*.**³⁰ **For at that time, the vitality drawn from the *Ohr HaPanim*** to invigorate lower wisdom³¹ **disappears, and the Four Kingdoms**/extraneous wisdom, **which are** associated with **the power of death, take control. Thus at that time,** with higher and lower wisdom concealed, the world **exists mainly through *emunah***—**on the strength of our reciting Kriat Shema al HaMitah,** a declaration of our ***emunah*** in HaShem’s absolute unity, **with *kavanah*,** focused intent*.*
 
 footnotes:
 ³⁰ Zohar I, 207b; see also above, p. 91, note 32.
@@ -34385,7 +34385,7 @@ footnotes:
 כִּי הַצַּדִּיק הַגָּדוֹל הָאֲמִתִּי מְסַבֵּב עִמָּנוּ בְּסִבּוּבִים נוֹרָאִים כָּאֵלֶּה וּבְצִמְצוּמִים נִפְלָאִים כָּאֵלֶּה, עַד שֶׁיָּאִיר בָּנוּ הַשָּׂגַת אֱלֹקוּת גַּם בְּעוֹדֵינוּ בְּגוּפֵנוּ, כְּדֵי שֶׁיַּגִּיעַ גַּם לְהַגּוּף הֶאָרָה מִזֶּה, כִּי זֶה עִקַּר הַשְּׁלֵמוּת, לְהוֹדִיעַ גַּם לְהַגּוּף מִכָּל הַהֶאָרוֹת וְהַהַשָּׂגוֹת שֶׁהַנְּשָׁמָה מַשֶּׂגֶת, כְּמוֹ שֶׁכָּתוּב בְּהַתּוֹרָה ״חוֹתָם בְּתוֹךְ חוֹתָם״ (סימן כב). וְזֶהוּ בְּחִינַת ״אַף בְּשָׂרִי יִשְׁכֹּן לָבֶטַח״ – שֶׁגַּם בְּשַׂר הַגּוּף יִשְׁכֹּן לָבֶטַח, עַל־יְדֵי שֶׁיִּזְכֶּה בְּחַיָּיו, בְּעוֹדוֹ בְּגוּפוֹ לְהַכִּיר אֶת בּוֹרְאוֹ, עַל־יְדֵי הַצַדִּיק הָאֱמֶת שֶׁהֵאִיר בּוֹ הַשָּׂגוֹת אֱלֹקוּת, וְכַנַּ״ל.
 
 
-We achieve this sanctity and purity **because** of **the great and true *tzaddik***whom Rebbe Nachman encourages us to find. This *tzaddik* **guides us around** lofty insights **with such awesome, indirect explanations and such wondrous constrictions until he enlightens us with a perception of Godliness even while we are still** spiritually constrained **in our bodies.** He does this **so that the body too will be enlightened by this. For this is the essence of** spiritual **perfection: to impart** spiritual **awareness even to the body,** so that it too benefits **from all the illuminations and perceptions** of Godliness **that the *neshamah* attains, as explained in the lesson *Chotem be-tokh Chotem*.**³⁸ **This is the significance of “my flesh too rests secure.”** This verse alludes to the idea **that even the flesh of** a person’s **body will rest securely when during his lifetime, while still in his body, he merits awareness of his Creator through the true *tzaddik* who enlightens him with perceptions of Godliness.**
+We achieve this sanctity and purity **because** of **the great and true *tzaddik*** whom Rebbe Nachman encourages us to find. This *tzaddik* **guides us around** lofty insights **with such awesome, indirect explanations and such wondrous constrictions until he enlightens us with a perception of Godliness even while we are still** spiritually constrained **in our bodies.** He does this **so that the body too will be enlightened by this. For this is the essence of** spiritual **perfection: to impart** spiritual **awareness even to the body,** so that it too benefits **from all the illuminations and perceptions** of Godliness **that the *neshamah* attains, as explained in the lesson *Chotem be-tokh Chotem*.**³⁸ **This is the significance of “my flesh too rests secure.”** This verse alludes to the idea **that even the flesh of** a person’s **body will rest securely when during his lifetime, while still in his body, he merits awareness of his Creator through the true *tzaddik* who enlightens him with perceptions of Godliness.**
 
 footnotes:
 ³⁸ The Rebbe discusses this at length in LM I, 22:5, where he teaches, “It is necessary to show great compassion for the body, to see to purify it, and thus to be able to inform it of all the insights and perceptions that the soul perceives.”
@@ -34415,7 +34415,7 @@ footnotes:
 אֲבָל אֲנִי בָּטוּחַ ״כִּי לֹא תַעֲזֹב נַפְשִׁי לִשְׁאוֹל״, כִּי ״לֹא תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת״. ״חֲסִידְךָ״ זֶה בְּחִינַת הָרַבִּי הַצַּדִּיק הָאֱמֶת הָעוֹסֵק בְּתִקּוּנוֹ, שֶׁבִּזְכוּתוֹ וְכֹחוֹ אֲנִי בָּטוּחַ ״כִּי לֹא תַעֲזֹב נַפְשִׁי לִשְׁאוֹל״, כִּי ״לֹא תִתֵּן חֲסִידְךָ״ – שֶׁהוּא הָרַבִּי הַצַדִּיק הָאֱמֶת ״לִרְאוֹת שָׁחַת״, כְּדֵי שֶׁהוּא לֹא יִרְאֶה הַשַּׁחַת, שֶׁלֹּא יִצְטָרֵךְ לִרְאוֹת וּלְהִסְתַּכֵּל לְשָׁם בְּכָל עֵת לְהַעֲלוֹתֵינוּ מִשָּׁם.
 
 
-**However, I am certain that “You will not abandon my *nefesh* to the grave,” because “You will not allow Your pious one to see destruction.” “Your pious one”** here **refers to the *rav*, the true *tzaddik*, who is devoted to** my **spiritual rectification. In his merit and** through **his power, I am certain that “You will not abandon my *nefesh* to the grave.” For “You will not allow Your pious one,” namely the *rav***and **the true *tzaddik*, “to see destruction”**—**in order that he not witness the destruction** of his followers’ souls in Gehennom. You will save us, **so that he will not have to always see and look at that place from which** he seeks **to elevate us.**
+**However, I am certain that “You will not abandon my *nefesh* to the grave,” because “You will not allow Your pious one to see destruction.” “Your pious one”** here **refers to the *rav*, the true *tzaddik*, who is devoted to** my **spiritual rectification. In his merit and** through **his power, I am certain that “You will not abandon my *nefesh* to the grave.” For “You will not allow Your pious one,” namely the *rav*** and **the true *tzaddik*, “to see destruction”**—**in order that he not witness the destruction** of his followers’ souls in Gehennom. You will save us, **so that he will not have to always see and look at that place from which** he seeks **to elevate us.**
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 4:4:8
@@ -34464,7 +34464,7 @@ Having shown that rising early to “awaken the *shachar*” effects a rectifica
 שֶׁצְּרִיכִין לְהִתְגַּבֵּר מְאֹד לָקוּם בַּחֲצוֹת לַיְלָה לְהִתְאַבֵּל מְאֹד עַל חֻרְבַּן בֵּית־הַמִּקְדָּשׁ, וְעַל־יְדֵי־זֶה עִקַּר עֲלִיַּת הַמַּלְכוּת מִן הַחִצּוֹנִים וְהַקְּלִפּוֹת הַנַּ״ל, כַּיָּדוּעַ בַּכַּוָּנוֹת (פרי עץ חיים חצות פרק א).
 
 
-**For a person must strengthen himself greatly,** exerting utmost willpower **to rise** from sleep **at midnight and greatly mourn the destruction of the Beit HaMikdash. This is the primary means for elevating Malkhut from the** impure **extraneous forces and the *kelipot*, as is known from the *Kavanot***of the Arizal.
+**For a person must strengthen himself greatly,** exerting utmost willpower **to rise** from sleep **at midnight and greatly mourn the destruction of the Beit HaMikdash. This is the primary means for elevating Malkhut from the** impure **extraneous forces and the *kelipot*, as is known from the *Kavanot*** of the Arizal.
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 4:5:3
@@ -34541,7 +34541,7 @@ footnotes:
 וְעַל־יְדֵי הַתּוֹרָה שֶׁעוֹסְקִין אָז בַּלַּיְלָה נִמְשָׁךְ עָלָיו חוּט שֶׁל חֶסֶד בַּיּוֹם, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זַ״ל (חגיגה יב:), וְעַל־יְדֵי הַחֶסֶד הַזֶּה קוֹצְרִין וְחוֹתְכִין אֶת הַמַּלְכוּת וּבוֹנִין אוֹתָהּ בִּשְׁלֵמוּת בַּעֲלִיַּת השַַּׁחַר, בִּבְחִינַת (ישעיה טז, ה): ״וְהוּכַן בַּחֶסֶד כִּסֵּא״, כַּנַּ״ל בְּהַתּוֹרָה הַנַּ״ל (אות ו), וְכַמּוּבָן בַּכַּוָּנוֹת (פרי עץ חיים שם).
 
 
-**And, as Chazal teach: Through the Torah a person studies at that time of night, “he is endowed with a touch of *chesed* during the day.”**⁴⁶ **By means of this *chesed* we** are able to **sever and disconnect Malkhut** from extraneous wisdom, **and build it to perfection with the** arrival of **dawn. This is alluded to in** the verse **“A throne is established with *chesed*.”**⁴⁷ **As stated in the** Rebbe’s **lesson and** inferred from **the *Kavanot***of the Arizal, this refers to the enthronement of Malkhut.⁴⁸
+**And, as Chazal teach: Through the Torah a person studies at that time of night, “he is endowed with a touch of *chesed* during the day.”**⁴⁶ **By means of this *chesed* we** are able to **sever and disconnect Malkhut** from extraneous wisdom, **and build it to perfection with the** arrival of **dawn. This is alluded to in** the verse **“A throne is established with *chesed*.”**⁴⁷ **As stated in the** Rebbe’s **lesson and** inferred from **the *Kavanot*** of the Arizal, this refers to the enthronement of Malkhut.⁴⁸
 
 footnotes:
 ⁴⁶ Chagigah 12b states, “Whoever engages in Torah study at night, HaShem endows him with (lit. ‘draws upon him a string’) of chesed during the day, as it is written, ‘By day HaShem will command His chesed, [because] in the night His song [of Torah] is with me’” (Tehillim 42:9).
@@ -34768,7 +34768,7 @@ footnotes:
 כִּי תְּפִלִּין הֵם מחִֹין (סימן נד), הֵם עִקַּר הַמְשָׁכַת הַשָּגַׂת אֱלֹקוּת הַנֶּאֱמַר בְּהַתּוֹרָה הַנַּ״ל, שֶׁעִקָּרָהּ הוּא בְּחִינַת תְּפִלִּין, כַּיָּדוּעַ לַמֵּבִין דְּבָרָיו, כִּי תְּפִלִּין שֶׁל רֹאשׁ וְשֶׁל יָד הֵם בְּחִינַת חָכְמָה עִילָּאָה וְחָכְמָה תַּתָּאהָ (זהר ואתחנן רסב.). וְזֶה בְּחִינַת שַׁחֲרוּת שֶׁל תְּפִלִּין, בְּחִינַת שַׁחֲרוּת הַנַּ״ל בַּתּוֹרָה הַנַּ״ל.
 
 
-**Now,** in kabbalistic teaching, **the *tefillin* signify *mochin*,** the elements of consciousness **which are the primary means for drawing a perception of Godliness, as discussed in the** Rebbe’s **lesson. Essentially,** such perception entails the constriction of Divine wisdom into lower wisdom, and so **it is conceptually related to *tefillin*, as those who comprehend** the Rebbe’s **words know. For the *tefillin* of the head and the arm correspond to upper wisdom and lower wisdom. The blackness of the *tefillin***boxes and straps **likewise alludes to this** constriction, **similar to the blackness mentioned previously, in** the above outline of **that lesson.**⁶⁹
+**Now,** in kabbalistic teaching, **the *tefillin* signify *mochin*,** the elements of consciousness **which are the primary means for drawing a perception of Godliness, as discussed in the** Rebbe’s **lesson. Essentially,** such perception entails the constriction of Divine wisdom into lower wisdom, and so **it is conceptually related to *tefillin*, as those who comprehend** the Rebbe’s **words know. For the *tefillin* of the head and the arm correspond to upper wisdom and lower wisdom. The blackness of the *tefillin*** boxes and straps **likewise alludes to this** constriction, **similar to the blackness mentioned previously, in** the above outline of **that lesson.**⁶⁹
 
 footnotes:
 ⁶⁹ See also note 11 above.
@@ -34988,7 +34988,7 @@ footnotes:
 שֶׁזֶּהוּ בְּחִינַת תִּקּוּן הַמְבֹאָר שָׁם בְּהַתּוֹרָה הַנַּ״ל, שֶׁכָּל מַה שֶּׁהַחוֹלֶה גָּדוֹל בְּיוֹתֵר – הוּא צָרִיךְ רַבִּי גָּדוֹל בְּיוֹתֵר, שֶׁיִּהְיֶה אֻמָּן וְחָכָם כָּזֶה, שֶׁיּוּכַל לַעֲשוֹת צִמְצוּמִים נִפְלָאִים שֶׁיָּאִיר גַּם בּוֹ הַשָּׂגַת אֱלֹקוּת כַּנַּ״ל. וּבְחִינָה זֹאת נִמְשֶׁכֶת עָלֵינוּ בַּחֲנֻכָּה עַל־יְדֵי הַצַּדִּיקִים הַגְּדוֹלִים הַמֻּפְלָגִים בְּמַעֲלָה שֶׁתִּקְּנוּ לְהַדְלִיק נֵר חֲנֻכָּה, שֶׁעַל־יְדֵי־זֶה יֵשׁ כֹּחַ לְהַמְשִׁיךְ בְּחִינַת הֶאָרָה הַנַּ״ל עַל כָּל אֶחָד בְּבֵיתוֹ, אֲפִלּוּ אִם הוּא כְּמוֹ שֶׁהוּא. כִּי מְבֹאָר בְּכַוָּנוֹת חֲנֻכָּה (פרי עץ חיים חנכה פרק ד), שֶׁעִנְיַן חֲנֻכָּה הוּא, שֶׁמַּמְשִׁיכִין הָאוֹר הַנִּפְלָא, שֶׁכּוֹלֵל כָּל הַיִּחוּדִים – שֶׁמַּמְשִׁיכִין אוֹתוֹ לְמַטָּה, הַיְנוּ לְמַטָּה מֵעֲשָׂרָה טְפָחִים.
 
 
-**This corresponds to the rectification explained in the** Rebbe’s **lesson, that the greater a person’s** spiritual **illness, the greater the *rav* he requires.** This **would be the kind of master and sage who is able to produce** the **wondrous constrictions** required **to instill a perception of Godliness even into** such a person. **This influence is drawn upon us during Chanukah by way of the superlatively great *tsaddikim* who instituted the kindling of Chanukah lights. As a result of this** mitzvah, **it is** now **possible to draw illumination to every individual, in his home, regardless of how** spiritually ill **he is. For** the Arizal similarly **clarifies in the *Kavanot* of Chanukah that the** mystical **idea of Chanukah is that we draw the wondrous light**—the light **that encompasses all the *yichudim***of HaShem’s Names⁸⁵—**downwards, to below** a height of **ten handbreadths.**⁸⁶
+**This corresponds to the rectification explained in the** Rebbe’s **lesson, that the greater a person’s** spiritual **illness, the greater the *rav* he requires.** This **would be the kind of master and sage who is able to produce** the **wondrous constrictions** required **to instill a perception of Godliness even into** such a person. **This influence is drawn upon us during Chanukah by way of the superlatively great *tsaddikim* who instituted the kindling of Chanukah lights. As a result of this** mitzvah, **it is** now **possible to draw illumination to every individual, in his home, regardless of how** spiritually ill **he is. For** the Arizal similarly **clarifies in the *Kavanot* of Chanukah that the** mystical **idea of Chanukah is that we draw the wondrous light**—the light **that encompasses all the *yichudim*** of HaShem’s Names⁸⁵—**downwards, to below** a height of **ten handbreadths.**⁸⁶
 
 footnotes:
 ⁸⁵ Yichudim, unifications, are a form of kabbalistic meditation designed to unify the potencies of the different Names of HaShem through the permutation and combination of their letters. The Arizal teaches that when lowering our hand to light the Chanukah candles, we should have in mind that we are drawing light from the head downward. The yichudim that pertain to this act entail unifying YHVH with ADoNaI and ,(י־הוה + אלהים) YHVH with ELoHIM ,(י־הוה + אדני) The numerical value .(י־הוה + אהיה) YHVH with EHYeH of all the letters of these Holy Names totals 250, the candle) (Pri Eitz Chaim, Shaar ,נר) same as that of NeR Chanukah 4; see Charts, p. 256).
@@ -35103,7 +35103,7 @@ Now, the truth is that **Beit Shammai and Beit Hillel both agree that we ought t
 אַךְ בֵּית שַׁמַּאי סוֹבְרִים שֶׁמֵּחֲמַת זֶה בְּעַצְמוֹ, מֵחֲמַת גּדֶֹל הָאוֹר שֶׁנִּמְשַׁךְ בְּכָל יוֹם בְּיוֹתֵר, מֵחֲמַת זֶה בְּעַצְמוֹ ״פּוֹחֵת וְהוֹלֵךְ״, כִּי אֵין הָרְשָׁעִים וְהָרְחוֹקִים כְּדַאי לְהִשְׁתַּמֵּשׁ עִם זֶה הָאוֹר. וּכְעֵין שֶׁאָמְרוּ רַבּוֹתֵינוּ זַ״ל (חגיגה יב.): שֶׁרָאָה הַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁאֵין הָעוֹלָם כְּדַאי לְהִשְׁתַּמֵּשׁ עִם הָאוֹר שֶׁל שִׁבְעַת יְמֵי בְּרֵאשִׁית וְעָמַד וּגְנָזוֹ לַצַּדִּיקִים וְכוּ׳, עַל־כֵּן הֵם סוֹבְרִים, שֶׁגַּם עַתָּה כְּשֶׁהַצַּדִּיקִים מַשִּׂיגִים אוֹר גָּדוֹל – צְרִיכִים לְהַעֲלִים הָאוֹר, וְכָל מַה שֶּׁמַּשִּׂיגִים יוֹתֵר וְיוֹתֵר – צְרִיכִים לְהַעֲלִים הָאוֹר יוֹתֵר וְיוֹתֵר, כְּדֵי שֶׁלֹּא יֶהֱנוּ מִמֶּנּוּ הָרְשָׁעִים וְהָרְחוֹקִים כַּנַּ״ל, שֶׁזֶּהוּ בְּחִינַת ״פּוֹחֵת וְהוֹלֵךְ״.
 
 
-**Nevertheless, Beit Shammai maintains that it is precisely for this reason**—**due to the ever increasing light that is drawn as the days pass**—**that** we need to **“keep decreasing”** the number of lights that we kindle, **since the wicked and** spiritually **distant are unworthy of making use of this** wondrous **light. This is similar to Chazal’s teaching that HaKadosh Barukh Hu saw that the world was unworthy of using the light of the seven days of Creation and so proceeded to store it away for the *tzaddikim*.**⁹⁰ **Therefore** Beit Shammai **maintains that even in our time, when the *tzaddikim***are able to **attain great** spiritual **light, they must hide it away. And the more** light **they** are able to **attain, the more they must conceal it, so that the wicked and** spiritually **distant** from HaShem **will not benefit from it. Correspondingly,** they maintain that the lights should **“keep decreasing.”**
+**Nevertheless, Beit Shammai maintains that it is precisely for this reason**—**due to the ever increasing light that is drawn as the days pass**—**that** we need to **“keep decreasing”** the number of lights that we kindle, **since the wicked and** spiritually **distant are unworthy of making use of this** wondrous **light. This is similar to Chazal’s teaching that HaKadosh Barukh Hu saw that the world was unworthy of using the light of the seven days of Creation and so proceeded to store it away for the *tzaddikim*.**⁹⁰ **Therefore** Beit Shammai **maintains that even in our time, when the *tzaddikim*** are able to **attain great** spiritual **light, they must hide it away. And the more** light **they** are able to **attain, the more they must conceal it, so that the wicked and** spiritually **distant** from HaShem **will not benefit from it. Correspondingly,** they maintain that the lights should **“keep decreasing.”**
 
 footnotes:
 ⁹⁰ Chagigah 12a; Bereishit Rabbah 12:6. With this light Adam was able to see from one end of the world to the other. But HaShem foresaw the corruption and depravity of the early generations and so concealed the light to keep them from exploiting it. Reb Noson cites this teaching here as another example of light being hidden from the wicked, but also to teach that sparks of the light of Creation are revealed in the lights of Chanukah (see Rokei’ach, Hilkhot Chanukah; also B’nei Yissachar, Maamarei Kislev-Tevet 2).
@@ -35491,7 +35491,7 @@ footnotes:
 **CHANUKAH TZEDAKAH TO THE POOR**
 Here Reb Noson will connect Chanukah, the *Ohr HaPanim*, and the mitzvah of *tzedakah*, charity.
 
-**This also relates to the** custom **on Chanukah for the poor to go around** from house to house **collecting** *tzedakah* that is called “**Chanukah money.”**¹¹² **This is an expression of the illumination of the Supernal *Panim***—**that HaShem shines His *Panim* towards us, into our homes. For the only way to receive “the Light of the *Panim* of the Living King”**¹¹³.”</b>¹¹⁴114 Reb Noson is here equating *tZeDeK* charity). ,צדקה) ness) with *tZeDaKah*
+**This also relates to the** custom **on Chanukah for the poor to go around** from house to house **collecting** *tzedakah* that is called “**Chanukah money.”**¹¹² **This is an expression of the illumination of the Supernal *Panim***—**that HaShem shines His *Panim* towards us, into our homes. For the only way to receive “the Light of the *Panim* of the Living King”**¹¹³.”¹¹⁴114 Reb Noson is here equating *tZeDeK* charity). ,צדקה) ness) with *tZeDaKah*
 
 footnotes:
 ¹¹² This custom, commonly known by its Yiddish name “Chanukah gelt,” is brought in Shulchan Arukh, Magen Avraham 670.
@@ -35571,7 +35571,7 @@ Earlier (§11), Reb Noson explained that the basis of the dispute between Beit S
 הִנֵּה עִנְיַן מַחֲלֹקֶת זֹאת זֶהוּ בְּחִינַת כְּלַל הַמַּחֲלֹקֶת שֶׁבְּכָל דּוֹר עַל הַצַּדִּיקִים הַשְּׁלֵמִים הָעוֹסְקִים לְקָרֵב נְפָשׁוֹת הָרְחוֹקִים לְהַשֵּׁם־יִתְבָּרַךְ, שֶׁרַבִּים מְאֹד קָמִים עֲלֵיהֶם, וְגַם רַבִּים מִגְּדוֹלֵי הַצַּדִּיקִים חוֹלְקִים עֲלֵיהֶם, מֵחֲמַת שֶׁמִּדַּת הַדִּין מִתְלַבֵּשׁ בָּהֶם, וְעַל־יְדֵי־זֶה נִכְנַס בְּלִבָּם טִינָא, עַד שֶׁנִּדְמֶה לָהֶם כְּאִלּוּ אֵינוֹ מִתְנַהֵג כָּרָאוּי וְחוֹלְקִים עָלָיו, כַּאֲשֶׁר כְּבָר הָיָה לְעוֹלָמִים בְּרוֹב הַדּוֹרוֹת. וּבִפְרָט בְּיָמֵינוּ בְּעִקְּבוֹת מְשִׁיחָא שֶׁנִּתְרַבֶּה הַקָּטֵגוֹרְיָא בֵּין הַתַּלְמִידֵי חֲכָמִים מְאֹד (כתבות קיב:), וּבְיוֹתֵר עַל רַבֵּנוּ הַגָּדוֹל וְהַנּוֹרָא, זֵכֶר צַדִּיק וְקָדוֹשׁ לִבְרָכָה, עַל אֲשֶׁר מָסַר נַפְשׁוֹ מִנֶּגֶד, וְעָסַק כָּל יָמָיו לְרַחֵם עַל יִשְׂרָאֵל עַל כָּל הָרְחוֹקִים לְקָרְבָם לְהַשֵּׁם־יִתְבָּרַךְ.
 
 
-**The matter of their dispute is related to a more general polemic in every generation regarding the perfect *tzaddikim* who engage in drawing near those who are** spiritually **distant from HaShem. For a great many rise up against them. Even many of the great *tzaddikim* oppose them, due to the attribute of judgment that has embedded itself inside them. This causes them to harbor enmity in their heart** towards such a *tzaddik*, **until it appears to them as if he is acting inappropriately and** so they openly **oppose him. It has been this way for ages, in almost every generation, yet especially so in our time, in this era preceding the coming of Mashiach, when vilification among Torah scholars has become commonplace.**¹²⁰**And the greatest** opposition has been **against our great and awesome Rebbe, may the memory of the righteous and holy be a blessing. This was because he sacrificed himself and spent all his days showing compassion for the Jewish people**— **drawing closer to HaShem all those** spiritually **distant** from Him.
+**The matter of their dispute is related to a more general polemic in every generation regarding the perfect *tzaddikim* who engage in drawing near those who are** spiritually **distant from HaShem. For a great many rise up against them. Even many of the great *tzaddikim* oppose them, due to the attribute of judgment that has embedded itself inside them. This causes them to harbor enmity in their heart** towards such a *tzaddik*, **until it appears to them as if he is acting inappropriately and** so they openly **oppose him. It has been this way for ages, in almost every generation, yet especially so in our time, in this era preceding the coming of Mashiach, when vilification among Torah scholars has become commonplace.**¹²⁰ **And the greatest** opposition has been **against our great and awesome Rebbe, may the memory of the righteous and holy be a blessing. This was because he sacrificed himself and spent all his days showing compassion for the Jewish people**— **drawing closer to HaShem all those** spiritually **distant** from Him.
 
 footnotes:
 ¹²⁰ Ketuvot 112b teaches: The generation in which the son of David comes will see vilification among the Torah scholars.
@@ -35666,7 +35666,7 @@ footnotes:
 וְעַל שֵׁם זֶה נִקְרָאִים הָרְחוֹקִים ״בְּנֵי בִלְהָה וּבְנֵי זִלְפָּה״, זֶה רֶמֶז שֶׁנֶּאֱחַז בָּהֶם בְּיוֹתֵר הַבַּעַל דָּבָר וְחֵילוֹתָיו, שֶׁזֶּהוּ בְּחִינַת ״בְּנֵי בִּלְהָה״, בְּחִינַת (יחזקאל כו, כא): ״בַּלָּהוֹת אֶתְּנֵךְ וְכוּ׳״, וּפֵרֵשׁ רַשִׁ״י: ״שֵׁדִים״, הַיְנוּ חֵילוֹת הַיֵּצֶר הָרַע, שֶׁהֵם שֵׁדִים וּקְלִפּוֹת, שֶׁהֵם מְבַהֲלִים וּמְבַלְבְּלִים וּמַרְשִׁיעִים אֶת הָאָדָם. וְזֶה בְּחִינַת ״בְּנֵי זִלְפָּה״, בְּחִינַת (תהלים קיט, נג): ״זַלְעָפָה אֲחָזַתְנִי מֵרְשָׁעִים״, כִּי חֵילוֹת הַיֵּצֶר הָרַע הֵם בְּחִינַת בַּלָּהוֹת וְזַלְעֲפוֹת, וְכָל הַנִּמְשָׁכִים אַחֲרֵיהֶם נִקְרָאִים ״בְּנֵי בִלְהָה וּבְנֵי זִלְפָּה״. וְהַצַּדִּיק הַגָּדוֹל, בְּחִינַת יוֹסֵף, עוֹסֵק עִמָּהֶם וּמוֹרִיד אֶת עַצְמוֹ אֲלֵיהֶם כְּדֵי לְקָרְבָם לְהַשֵּׁם־יִתְבָּרַךְ.
 
 
-**For this reason, those who are distant** from HaShem **are called “the sons of Bilhah and the sons of Zilpah,” hinting to** the fact **that the Evil One and its forces have a tight grip on** such people. **“Sons of Bilhah” alludes to “I will make you into *balahot*,”**¹²⁸128 The name *BiLHah* .(בלהות) tive of *BaLaHot* is etymologically sugges- (זלפה) ** **which Rashi interprets as “demons,” meaning the forces of the *Yetzer Hara*. These are the demons and *kelipot* that terrify, confuse and bring a person to evil.** Similarly, **“sons of Zilpah” alludes to “*zalaphah* has gripped me on account of the wicked.”**¹²⁹129 The name *ZiLPaH* .(זלעפה) tive of *ZaLaPhaH* **The forces of the *Yetzer Hara* are synonymous with *balahot* and *zalaphot*,** fright and rage, **and** so **all those drawn after them are called “the sons of Bilhah and the sons of Zilpah.” But the great *tzaddik*, represented by Yosef, engages with** these people. **He lowers himself to their level in order to draw them near to HaShem.**
+**For this reason, those who are distant** from HaShem **are called “the sons of Bilhah and the sons of Zilpah,” hinting to** the fact **that the Evil One and its forces have a tight grip on** such people. **“Sons of Bilhah” alludes to “I will make you into *balahot*,”**¹²⁸128 The name *BiLHah* .(בלהות) tive of *BaLaHot* is etymologically sugges- (זלפה) **which Rashi interprets as “demons,” meaning the forces of the *Yetzer Hara*. These are the demons and *kelipot* that terrify, confuse and bring a person to evil.** Similarly, **“sons of Zilpah” alludes to “*zalaphah* has gripped me on account of the wicked.”**¹²⁹129 The name *ZiLPaH* .(זלעפה) tive of *ZaLaPhaH* **The forces of the *Yetzer Hara* are synonymous with *balahot* and *zalaphot*,** fright and rage, **and** so **all those drawn after them are called “the sons of Bilhah and the sons of Zilpah.” But the great *tzaddik*, represented by Yosef, engages with** these people. **He lowers himself to their level in order to draw them near to HaShem.**
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 4:16:10
@@ -35915,7 +35915,7 @@ A person should strengthen himself like a lion to rise up in the morning … so 
 עַל פִּי הַתּוֹרָה ״תִּקְעוּ תּוֹכָחָה״ בְּלִקּוּטֵי תִּנְיָנָא סִימָן ח׳, עַיֵּן שָׁם כָּל הַתּוֹרָה מֵרֵישָׁא לְסֵיפָא.
 
 
-This discourse is **based on** Rebbe Nachman’s <b>lesson *Tik’u Tokhachah*, LM II, 8. Study the full lesson there, from start to finish.
+This discourse is **based on** Rebbe Nachman’s lesson *Tik’u Tokhachah*, LM II, 8. Study the full lesson there, from start to finish.
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 5:1:3
@@ -36393,7 +36393,7 @@ footnotes:
 **RENEWAL**
 Having explained that as a judgment-prayer, Tikkun Chatzot brings us to a revelation of HaShem’s glory, Reb Noson expounds the next stage in the night’s devotions: learning Torah. He shows how this too aligns with the key concepts highlighted from Rebbe Nachman’s lesson, particularly *emunah* in *chiddush ha-olam*.
 
-**And,** as cited above from the Rebbe’s lesson,⁵⁵ **the** magnification and revelation of HaShem’s **glory causes** the spirit of **prophecy,** the clarity of His Immanence, **to be channeled** into the world. **This corresponds to the Torah, which** is encapsulated in the Ten Commandments and **includes all ten levels of prophecy. Through** the spirit of prophecy, <b>the *medameh* is refined, which in turn brings about the essential revelation of holy *emunah*.
+**And,** as cited above from the Rebbe’s lesson,⁵⁵ **the** magnification and revelation of HaShem’s **glory causes** the spirit of **prophecy,** the clarity of His Immanence, **to be channeled** into the world. **This corresponds to the Torah, which** is encapsulated in the Ten Commandments and **includes all ten levels of prophecy. Through** the spirit of prophecy, the *medameh* is refined, which in turn brings about the essential revelation of holy *emunah*.
 
 footnotes:
 ⁵⁵ See §1 and notes 15 and 20 above. The Rebbe discusses these topics in §5-§8 of his lesson.
@@ -36407,7 +36407,7 @@ footnotes:
 וְזֶהוּ בְּחִינַת עֵסֶק הַתּוֹרָה שֶׁצְּרִיכִין לַעֲסֹק אַחַר חֲצוֹת, שֶׁאָז עִקַּר הַזְּמַן הַמֻּבְחָר לַעֲסֹק בַּתּוֹרָה, כַּמּוּבָא. כִּי עֵסֶק הַתּוֹרָה אָז זֶה בְּחִינַת הַמְשָׁכַת רוּחַ נְבוּאָה הַנַּ״ל, כִּי כָּל הַמַּדְרֵגוֹת שֶׁל נְבוּאָה כְּלוּלִים בַּתּוֹרָה כַּנַּ״ל.
 
 
-**This is the** very **idea underlying the Torah study a person must engage in after midnight, which is the most ideal time for such study, as brought** in Kabbalah.⁵⁶ **Engaging in Torah study then,** after the recital of Tikkun Chatzot has revealed HaShem’s glory, <b>equates with channeling the spirit of prophecy, since all the levels of prophecy are included in the Torah.
+**This is the** very **idea underlying the Torah study a person must engage in after midnight, which is the most ideal time for such study, as brought** in Kabbalah.⁵⁶ **Engaging in Torah study then,** after the recital of Tikkun Chatzot has revealed HaShem’s glory, equates with channeling the spirit of prophecy, since all the levels of prophecy are included in the Torah.
 
 footnotes:
 ⁵⁶ The ideal time for Torah study is after midnight, after waking from sleep (Zohar II, 27a; Pardes Rimonim, Shaar 8, Perek 19; see also Tur, Orach Chaim 238).
@@ -36478,7 +36478,7 @@ footnotes:
 **THE NEW SONG**
 After exploring the deeper meaning of the nighttime devotions, Reb Noson turns to the final subject of the Rebbe’s lesson: the new song of the future that emerges by dint of our perfection of *emunah* in *chiddush ha-olam*. Although this new song will fully manifest only in the future world, through the power of the *tzaddik’s* prayer of *din* we can awaken it even now, in the melodies and songs of praise in our morning prayers.
 
-Sing to HaShem a new song, for He has performed wonders”</b>— **is channeled** into the world. **All the songs and praises that we recite in the morning, in the Shacharit prayer,** stem **from** this song of the World to Come, **since all the present-day songs and praises are channeled from the voice**⁶¹ **of the song that will burst forth in the future.**
+Sing to HaShem a new song, for He has performed wonders”— **is channeled** into the world. **All the songs and praises that we recite in the morning, in the Shacharit prayer,** stem **from** this song of the World to Come, **since all the present-day songs and praises are channeled from the voice**⁶¹ **of the song that will burst forth in the future.**
 
 footnotes:
 ⁶¹ See note 28 above, that “voice” here refers to the melody of the new song that will be sung when HaShem renews His creation in the future.
@@ -36666,7 +36666,7 @@ Reb Noson concludes with the significance of purifying the hands with water.
 וְזֶה בְּחִינַת יָארצַייט, שֶׁהוּא הַיּוֹם שֶׁמֵּת בּוֹ אָבִיו אוֹ אִמּוֹ, שֶׁאוֹמְרִים אָז קַדִּישׁ (יורה דעה סימן שעו, סעיף ד ברמ״א), וּמִתְעַנִּין בּוֹ (ארח חיים סימן תקסח, סעיף ח).
 
 
-**</b>SAYING KADDISH ON A YAHRTZEIT**
+SAYING KADDISH ON A YAHRTZEIT
 Before clarifying how the concepts he has developed thus far apply to our morning devotions and prayers, Reb Noson introduces the topics of *yahrtzeit* and the recital of Kaddish, and shows how these connect to revealing *daat*.
 
 **Now,** all **this** that we have said about the revelation of *daat* following sleep **is conceptually related to *yahrtzeit*, the anniversary of the passing of one’s father or mother, when one recites Kaddish and fasts.**⁷⁴
@@ -36748,7 +36748,7 @@ footnotes:
 וְזֶהוּ ״אָמֵן יְהֵא שְמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְכוּ׳, לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחֱמָתָא״, שֶׁכָּל זֶה הוּא בְּחִינַת הַשִּׁיר שֶׁיִּתְעַר לֶעָתִיד הַנַּ״ל, שֶׁהוּא לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא וְכוּ׳.
 
 
-**And this is** why we then say, **“Amen. May His Great Name be blessed forever and for all eternity. Blessed and praised … more exalted than any blessing and song, praise and consolation.” All of this corresponds to the song that will burst forth in the future, which is** likewise <b>“more exalted than any blessing and song.”
+**And this is** why we then say, **“Amen. May His Great Name be blessed forever and for all eternity. Blessed and praised … more exalted than any blessing and song, praise and consolation.” All of this corresponds to the song that will burst forth in the future, which is** likewise “more exalted than any blessing and song.”
 
 
 ####### Likutei Halakhot, Orach Chaim, Laws of Morning Conduct 5:7:7
@@ -36818,7 +36818,7 @@ footnotes:
 וְעַל־כֵּן כְּשֶׁמְּסַבֵּב שָׁנָה עַל נֶפֶשׁ הַמֵּת – צְרִיכִין הַבָּנִים לַעֲסֹק בְּתִקּוּנוֹ בִּגְמַר הַשָּׁנָָה, שֶׁהוּא בְּחִינַת סִבּוּב לַיְלָה וָיוֹם, שֶׁבָּהֶם נַעֲשָׂה בְּחִינַת תִּקּוּן שֶׁל חִדּוּשׁ הָעוֹלָם, שֶׁהוּא בְּחִינַת אוֹר יוֹם שֶׁבָּא אַחַר חֶשְׁכַּת לַיְלָה, עַל־יְדֵי שֶׁהִתְחַזְּקוּ בֶּאֱמוּנָה בְּכָל תֹּקֶף הַחֹשֶׁךְ שֶׁל הַלַּיְלָה, שֶׁהוּא בְּחִינַת הַגָּלוּת, בְּחִינַת הָעוֹלָם הַזֶּה, שֶׁזֶּה הַמֵּת שֶׁהָיָה בָּעוֹלָם הַזֶּה, וְעַכְשָׁיו הוּא צָרִיךְ לַעֲלוֹת לִמְקוֹמוֹ לְכָל הַבְּחִינוֹת הַנַּ״ל שֶׁהֵם בְּחִינַת אוֹר כַּנַּ״ל, וְעַל־כֵּן אָז עוֹסְקִין הַבָּנִים בְּתִקּוּנוֹ עַל־יְדֵי הַקַּדִּישׁ וְכוּ׳ וְכַנַּ״ל.
 
 
-**Therefore once a period of a year cycles over the soul of the deceased, the sons must** again **apply themselves to** the soul’s ***tikkun* at the year’s completion.** **This** yearly cycle of the soul **parallels the cycle of night and day, through which a dimension of the rectification of** *emunah* in ***chiddush ha-olam* is implemented.** **This is the idea that the light of day** that shines in the morning always **appears after the darkness of night by dint of our having bolstered ourselves with *emunah* throughout the darkest darkness of the night,**⁸⁵ **which is synonymous with exile and this world. For this deceased person had been in this world** of darkness, **and now he must ascend to his station** in order **to attain all the aforementioned concepts**— clarifying the imagination, achieving *emunah* in *chiddush ha-olam*, and hearing the new song of the future—**which are comparable to light. Thus the sons engage** once again **in** the soul’s ***tikkun* by** reciting **the Kaddish, and so on.**
+**Therefore once a period of a year cycles over the soul of the deceased, the sons must** again **apply themselves to** the soul’s ***tikkun* at the year’s completion. This** yearly cycle of the soul **parallels the cycle of night and day, through which a dimension of the rectification of** *emunah* in ***chiddush ha-olam* is implemented. This is the idea that the light of day** that shines in the morning always **appears after the darkness of night by dint of our having bolstered ourselves with *emunah* throughout the darkest darkness of the night,**⁸⁵ **which is synonymous with exile and this world. For this deceased person had been in this world** of darkness, **and now he must ascend to his station** in order **to attain all the aforementioned concepts**— clarifying the imagination, achieving *emunah* in *chiddush ha-olam*, and hearing the new song of the future—**which are comparable to light. Thus the sons engage** once again **in** the soul’s ***tikkun* by** reciting **the Kaddish, and so on.**
 
 footnotes:
 ⁸⁵ See §3 above.
@@ -37077,7 +37077,7 @@ The soul of **David, on the other hand, is** the soul of **Mashiach,** the one w
 שֶׁזֶּהוּ בְּחִינַת (תהלים מה, ד): ״חֲגוֹר חַרְבְּךָ עַל יָרֵךְ גִבּוֹר וְכוּ׳״, עַד ״עַמִּים תַּחְתֶּיךָ יִפְּלוּ בְּלֵב אוֹיְבֵי הַמֶּלֶךְ״. וְכֵן הַפָּסוּק (שם קי, ב): ״מַטֵה עֻזְּךָ יִשְׁלַח ה׳ מִצִּיּוֹן וְכוּ׳״, שֶׁמֵּבִיא שָׁם בְּהַתּוֹרָה הַנַּ״ל לְעִנְיַן הַתְּפִלָּה הַנַּ״ל, נֶאֱמַר עִקָּרוֹ עַל דָּוִד מָשִׁיחַ, שֶׁעָלָיו נֶאֱמַר (שם קי, א): ״נְאֻם ה׳ לַאדֹנִי שֵׁב לִימִינִי עַד אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶיךָ, מַטֵּה עֻזְּךָ וְכוּ׳״, כִּי הוּא יִגְמֹר הַגְּאֻלָּה בִּשְׁלֵמוּת, כִּי הוּא יוֹשֵב לִימִין הַשֵּׁם־יִתְבָּרַךְ, עַד יָשִׁית אוֹיְבָיו הֲדוֹם לְרַגְלָיו וְכוּ׳.
 
 
-**This** final redemption brought about through the might of Mashiach **is referenced in “O mighty warrior, gird your sword upon your thigh,”** alluding to the sword of prayer,¹⁰⁸ **until** such time that **“nations fall beneath you, [and your arrows pierce] the hearts of the king’s enemies.” In a similar vein, the verse “HaShem will dispatch from Tzion the staff of your strength,” which is cited in the** Rebbe’s **lesson in regard to prayer,**¹⁰⁹ **was said mainly about David-Mashiach. He is** also **the subject of** the preceding verse, **“The word of HaShem to my master: <b>‘Sit at My right, until I make your enemies your footstool’… the staff of your strength…”** Mashiach **will fully complete the redemption, for he sits at HaShem’s “right,”**¹¹⁰ the side of *chesed*,¹¹¹, ¹¹² **until He makes his enemies his footstool.**
+**This** final redemption brought about through the might of Mashiach **is referenced in “O mighty warrior, gird your sword upon your thigh,”** alluding to the sword of prayer,¹⁰⁸ **until** such time that **“nations fall beneath you, [and your arrows pierce] the hearts of the king’s enemies.” In a similar vein, the verse “HaShem will dispatch from Tzion the staff of your strength,” which is cited in the** Rebbe’s **lesson in regard to prayer,**¹⁰⁹ **was said mainly about David-Mashiach. He is** also **the subject of** the preceding verse, **“The word of HaShem to my master: ‘Sit at My right, until I make your enemies your footstool’… the staff of your strength…”** Mashiach **will fully complete the redemption, for he sits at HaShem’s “right,”**¹¹⁰ the side of *chesed*,¹¹¹, ¹¹² **until He makes his enemies his footstool.**
 
 footnotes:
 ¹⁰⁸ See LM I, 2:1.

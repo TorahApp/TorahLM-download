@@ -97,7 +97,7 @@ Rabbi Chanina, the adjunct head of the *Kohanim* [the priestly caste, a subgroup
 אָמַר רַבִּי מֵאִיר, מִדִּבְרֵיהֶם לָמַדְנוּ, שֶׁשּׂוֹרְפִין תְּרוּמָה טְהוֹרָה עִם הַטְּמֵאָה בְּפֶסַח. אָמַר לוֹ רַבִּי יוֹסֵי, אֵינָהּ הִיא הַמִּדָּה. וּמוֹדִים רַבִּי אֱלִיעֶזֶר וְרַבִּי יְהוֹשֻׁעַ, שֶׁשּׂוֹרְפִין זוֹ לְעַצְמָהּ וְזוֹ לְעַצְמָהּ. עַל מַה נֶּחֱלְקוּ, עַל הַתְּלוּיָה וְעַל הַטְּמֵאָה, שֶׁרַבִּי אֱלִיעֶזֶר אוֹמֵר, תִּשָּׂרֵף זוֹ לְעַצְמָהּ וְזוֹ לְעַצְמָהּ, וְרַבִּי יְהוֹשֻׁעַ אוֹמֵר, שְׁתֵּיהֶן כְּאֶחָת:
 
 
-Said Rabbi Meir, "From their words we learn that we may burn *terumah* that is pure [but is *chamets*, together] with [*terumah*] that is impure on Pesach." Rabbi Yose said to him, "This is not analogous. [Even] Rabbi Eliezer and Rabbi Yehoshua concede that each is burned separately. About what do they disagree? About [*terumah* whose status of purity was] in question and impure [*terumah*], where Rabbi Eliezer says, 'Each must be burned separately;' and Rabbi Yehoshua says, 'Both [of them may be burned] together.'"
+Said Rabbi Meir, "From their words we learn that we may burn *terumah* that is pure [but is *chamets*, together] with [ *terumah*] that is impure on Pesach." Rabbi Yose said to him, "This is not analogous. [Even] Rabbi Eliezer and Rabbi Yehoshua concede that each is burned separately. About what do they disagree? About [*terumah* whose status of purity was] in question and impure [*terumah*], where Rabbi Eliezer says, 'Each must be burned separately;' and Rabbi Yehoshua says, 'Both [of them may be burned] together.'"
 
 
 

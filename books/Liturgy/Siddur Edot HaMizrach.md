@@ -464,7 +464,7 @@ One does not say tikkun chatzot on the night of Shabbat, Rosh Hashanah, Yom Kipp
 **אָנָּא** יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. תָּבֹא לְפָנֶיךָ תְּפִלָּתֵנוּ. וְאַל תִּתְעַלַּם מַלְכֵּנוּ מִתְּחִנָּתֵנוּ. שֶׁאֵין אֲנַחְנוּ עַזֵּי פָנִים וּקְשֵׁי עֹרֶף לוֹמַר לְפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ צַדִּיקִים אֲנַחְנוּ וְלא חָטָאנוּ. אֲבָל חָטָאנוּ. עָוִינוּ. פָּשַׁעְנוּ. אֲנַחְנוּ וַאֲבוֹתֵינוּ וְאַנְשֵׁי בֵיתֵנוּ: **אָ**שַׁמְנוּ. **בָּ**גַדְנוּ. **גָּ**זַלְנוּ. **דִּ**בַּרְנוּ דֹפִי וְלָשׁון הָרָע. **הֶ**עֱוִינוּ. **וְ**הִרְשַׁעְנוּ. **זַ**דְנוּ. **חָ**מַסְנוּ. **טָ**פַלְנוּ שֶׁקֶר וּמִרְמָה. **יָ**עַצְנוּ עֵצוֹת רָעוֹת. **כִּ**זַּבְנוּ. כָּעַסְנוּ. **לַ**צְנוּ. **מָ**רַדְנוּ. מָרִינוּ דְבָרֶיךָ. **נִ**אַצְנוּ. נִאַפְנוּ. **סָ**רַרְנוּ. **עָ**וִינוּ. **פָּ**שַׁעְנוּ. פָּגַמְנוּ. **צָ**רַרְנוּ. צִעַרְנוּ אָב וָאֵם. **קִ**שִּׁינוּ עֹרֶף. **רָ**שַׁעְנוּ. **שִׁ**חַתְנוּ. **תִּ**עַבְנוּ. תָּעִינוּ וְתִעֲתַעְנוּ. וְסַרְנוּ מִמִּצְוֹתֶיךָ וּמִמִּשְׁפָּטֶיךָ הַטּוֹבִים וְלֹא שָׁוָה לָנוּ. וְאַתָּה צַדִּיק עַל כָּל הַבָּא עָלֵינוּ. כִּי אֱמֶת עָשִׂיתָ. וַאֲנַחְנוּ הִרְשָׁעְנוּ:
 
 
-Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before You do not conceal Yourself, Our King, from our supplications. For we are not brazen faced stiff necked to say before You, L·rd, our G-d G-d of our Fathers – we are righteous and we have not sinned. Rather we have sinned, we have been crooked and transgressed – we and our fathers and the people of our household. We were guilty. We Rebelled. We Stole. We spoke slander and evil speech. We caused iniquity, We caused evil. We did intentional bad. We did violence. We accused falsely and deceitfully. We provided bad advice. We spoke falsity. We became angry. We mocked. We rebelled. We rebelled against your word. We provoked. We committed adultery. We left the path. We transgressed deliberately. We damaged. We caused pain. We caused pain to our father and mother. We were stiff necked. We were evil. We destroyed. We did despicable things. We made people err. We left Your Commandments and Your good laws they were not worthy of us. And You are righteous on everything that happens to us – for You did truth and we acted wickedly.
+Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before You & do not conceal Yourself, Our King, from our supplications. For we are not brazen faced & stiff necked to say before You, L·rd, our G-d & G-d of our Fathers – we are righteous and we have not sinned. Rather we have sinned, we have been crooked and transgressed – we and our fathers and the people of our household. We were guilty. We Rebelled. We Stole. We spoke slander and evil speech. We caused iniquity, We caused evil. We did intentional bad. We did violence. We accused falsely and deceitfully. We provided bad advice. We spoke falsity. We became angry. We mocked. We rebelled. We rebelled against your word. We provoked. We committed adultery. We left the path. We transgressed deliberately. We damaged. We caused pain. We caused pain to our father and mother. We were stiff necked. We were evil. We destroyed. We did despicable things. We made people err. We left Your Commandments and Your good laws & they were not worthy of us. And You are righteous on everything that happens to us – for You did truth and we acted wickedly.
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, LeShem Yichud 4
@@ -1091,7 +1091,7 @@ You are the L·rd, Our G·d, that our Forefathers burned before You the incense 
 **וַיֹּ֩אמֶר֩** יְהֹוָ֨ה אֶל־מֹשֶׁ֜ה קַח־לְךָ֣ סַמִּ֗ים נָטָ֤ף | וּשְׁחֵ֙לֶת֙ וְחֶלְבְּנָ֔ה סַמִּ֖ים וּלְבֹנָ֣ה זַכָּ֑ה בַּ֥ד בְּבַ֖ד יִהְיֶֽה׃ וְעָשִׂ֤יתָ אֹתָהּ֙ קְטֹ֔רֶת רֹ֖קַח מַעֲשֵׂ֣ה רוֹקֵ֑חַ מְמֻלָּ֖ח טָה֥וֹר קֹֽדֶשׁ׃ וְשָֽׁחַקְתָּ֣ מִמֶּ֘נָּה֮ הָדֵק֒ וְנָתַתָּ֨ה מִמֶּ֜נָּה לִפְנֵ֤י הָעֵדֻת֙ בְּאֹ֣הֶל מוֹעֵ֔ד אֲשֶׁ֛ר אִוָּעֵ֥ד לְךָ֖ שָׁ֑מָּה קֹ֥דֶשׁ קׇֽדָשִׁ֖ים תִּהְיֶ֥ה לָכֶֽם׃ וְנֶֽאֱמַר וְהִקְטִ֥יר עָלָ֛יו אַהֲרֹ֖ן קְטֹ֣רֶת סַמִּ֑ים בַּבֹּ֣קֶר בַּבֹּ֗קֶר בְּהֵיטִיב֛וֹ אֶת־הַנֵּרֹ֖ת יַקְטִירֶֽנָּה: וּבְהַעֲלֹ֨ת אַהֲרֹ֧ן אֶת־הַנֵּרֹ֛ת בֵּ֥ין הָעַרְבַּ֖יִם יַקְטִירֶ֑נָּה קְטֹ֧רֶת תָּמִ֛יד לִפְנֵ֥י יְהֹוָ֖ה לְדֹרֹתֵיכֶֽם:
 
 
-And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / onycha / Sh-h'elet galbanum / H'elbona, spices pure frankincense / Levona – each shall be of equal weight. And you shall prepare it (the spices) as incense – a compound, the work of a spice mixer, blended (or salted) pure holy. And you shall grind from it very well, and you shall take from it, before the [tent of] testimony – in the Tent of Meeting - that I shall meet with you there – holy, holy it shall be for you. And it says – and Aharon shall offer as incense, the incense spices each every morning when he cleans the lamps he shall offer it. And when Aharon Ascends, he shall offer the incense – a regular incense offering before the L·rd – throughout your generations.
+And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / & onycha / Sh-h'elet & galbanum / H'elbona, spices & pure frankincense / Levona – each shall be of equal weight. And you shall prepare it (the spices) as incense – a compound, the work of a spice mixer, blended (or salted) pure & holy. And you shall grind from it very well, and you shall take from it, before the [tent of] testimony – in the Tent of Meeting - that I shall meet with you there – holy, holy it shall be for you. And it says – and Aharon shall offer as incense, the incense spices each & every morning when he cleans the lamps he shall offer it. And when Aharon Ascends, he shall offer the incense – a regular incense offering before the L·rd – throughout your generations.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 4
@@ -1102,7 +1102,7 @@ And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / o
 **תָּנוּ** רַבָּנָן: פִּטּוּם הַקְּטֹֽרֶת כֵּיצַד? שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וּשְׁמוֹנָה מָנִים הָיוּ בָהּ. שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וַֽחֲמִשָּׁה כְּמִנְיַן יְמוֹת הַחַמָּה, מָנֶה בְּכָל־יוֹם, מַֽחֲצִיתוֹ בַּבֹּֽקֶר וּמַֽחֲצִיתוֹ בָּעֶרֶב. וּשְׁלֹשָׁה מָנִים יְתֵרִים, שֶׁמֵּהֶם מַכְנִיס כֹּהֵן גָּדוֹל, וְנוֹטֵל מֵהֶם מְלֹא חָפְנָיו בְּיוֹם הַכִּפּוּרִים, וּמַֽחֲזִירָן לְמַכְתֶּֽשֶׁת בְּעֶֽרֶב יוֹם הַכִּפּוּרִים, כְּדֵי לְקַיֵּם מִצְוַת דַקָּה מִן הַדַּקָּה. וְאַחַד־עָשָׂר סַמָּנִים הָיוּ בָהּ, וְאֵֽלּוּ הֵן:
 
 
-Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred Sixty-eight Maneh (a measure) was in it – 365 [maneh] – like the count of the days of the solar year. One Maneh daily – half in the morning and half in the evening and the three extra maneh – where those of which the Chief Kohen entered [the holy of holies] and took from them a full palm-full on the Yom Kippur – he would return them to the grinder on the eve of Yom Kippur, in order to accomplish the mitzvah – in the finest of finest [way] and 11 spices were in it – and these are they:
+Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred & Sixty-eight Maneh (a measure) was in it – 365 [maneh] – like the count of the days of the solar year. One Maneh daily – half in the morning and half in the evening and the three extra maneh – where those of which the Chief Kohen entered [the holy of holies] and took from them a full palm-full on the Yom Kippur – he would return them to the grinder on the eve of Yom Kippur, in order to accomplish the mitzvah – in the finest of finest [way] and 11 spices were in it – and these are they:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 5
@@ -1113,7 +1113,7 @@ Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred S
 א הַצֳּרִי ב וְהַצִּפֹּֽרֶן ג וְהַחֶלְבְּנָה ד וְהַלְּבוֹנָה, מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנֶה. ה מוֹר, ו וּקְצִיעָה ז וְשִׁבֹּֽלֶת נֵרְדְּ ח וְכַרְכֹּם, מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה. ט קֹשְׁטְ שְׁנֵים עָשָׂר, י קִלּוּפָה שְׁלֹשָׁה, יא קִנָּמוֹן תִּשְׁעָה, בּוֹרִית־כַּרְשִׁינָה תִּשְׁעָה קַבִּין. יֵין קַפְרִיסִין סְאִין תְּלָת וְקַבִּין תְּלָתָא. וְאִם לֹא מָצָא יֵין קַפְרִיסִין, מֵבִיא חֲמַר חִיוָר עַתִּיק. מֶֽלַח סְדוֹמִית, רֽוֹבַע. מַעֲלֶה עָשָׁן, כָּל־שֶׁהוּא. רִבִּי נָתָן הַבַּבְלִי אוֹמֵר: אַף כִּפַּת הַיַּרְדֵּן כָּל־שֶׁהִיא, אִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ, וְאִם חִסֵּר אַחַת מִכָּל־סַמְמָנֶֽיהָ, חַיָּיב מִיתָה:
 
 
-1) Balsam, 2) onycha, 3) galbanum 4) frankincense – the weight of 70 maneh each. 5) myrrh, 6) cassia 7) spikenard 8) saffron – [each] a weight of 16, 16 maneh. 9) costus – 12 maneh 10) aromatic bark – three [maneh] 11) cinnamon – 9 (maneh) [Added also were] Lye of Carsina – 9 Kavs (a measure), Wine of Cypres – 3 Seahs and 3 kavs- and if one did not find wine of Cypres – he brings old wine. Salt of Sodom – a quarter [of a kav.] An ascension of smoke – a small amount. Rabbi Nathan, the Babylonian, says – even the resin of the Jordan – a bit. If he put in it honey it is invalid and if he omitted one from all of its spices, he is liable for death [penalty].
+1) Balsam, 2) onycha, 3) & galbanum 4) frankincense – the weight of 70 maneh each. 5) myrrh, 6) cassia & 7) spikenard & 8) saffron – [each] a weight of 16, 16 maneh. 9) costus – 12 maneh 10) aromatic bark – three [maneh] 11) cinnamon – 9 (maneh) [Added also were] Lye of Carsina – 9 Kavs (a measure), Wine of Cypres – 3 Seahs and 3 kavs- and if one did not find wine of Cypres – he brings old wine. Salt of Sodom – a quarter [of a kav.] An ascension of smoke – a small amount. Rabbi Nathan, the Babylonian, says – even the resin of the Jordan – a bit. If he put in it honey it is invalid and if he omitted one from all of its spices, he is liable for death [penalty].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 6
@@ -1135,7 +1135,7 @@ Rabban Shimeon Son of Gamliel says : The Tzorit is sap, that flows from the Bals
 **תַּנְיָא** רִבִּי נָתָן אוֹמֵר: כְּשֶׁהוּא שׁוֹחֵק, אוֹמֵר: הָדֵק הֵיטֵב, הֵיטֵב הָדֵק. מִפְּנֵי שֶׁהַקּוֹל יָפֶה לַבְּשָׂמִים. פִּטְּמָהּ לַֽחֲצָאִין, כְּשֵׁרָה. לְשָׁלִישׁ וּלְרָבִֽיעַ, לֹא שָׁמַֽעְנוּ. אָמַר רִבִּי יְהוּדָה: זֶה הַכְּלָל, אִם כְּמִדָּתָהּ, כְּשֵׁרָה לַֽחֲצָאִין. וְאִם חִסֵּר אַחַת מִכָּל־סַמְמָנֶֽיהָ, חַיָּיב מִיתָה:
 
 
-We learned in [a Baraita] Rabbi Nathan Says - When he chops – he says “Hadek Heitev, Hetitev Hadek / Chop Well, Well Chop” because the voice is good for spices. The incense compound divided in half is Kosher. For a third or a-quarter we did not hear [the law]. Rabbi Yehuda said “This is the general rule – if it is in the same proportion – it is Kosher for half, if it lacks one from all of the spices – he is liable for the death penalty.
+We learned in [a Baraita] Rabbi Nathan Says - When he chops – he says “Hadek Heitev, Hetitev Hadek / Chop Well, Well Chop” because the voice is good for spices. The incense compound divided in half is Kosher. For a third or a-quarter we did not hear [the law]. Rabbi Yehuda said “This is the general rule – if it is in the same proportion – it is Kosher for half, & if it lacks one from all of the spices – he is liable for the death penalty.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 8
@@ -1176,7 +1176,7 @@ Please [G·d] with the power of the greatness of Your right hand, free the capti
 קַבֵּל רִנַּת. עַמֶּֽךָ שַׂגְּבֵֽנוּ. טַהֲרֵֽנוּ נוֹרָא: (קר"ע שט"ן)
 
 
-Accept the singing [prayer] of Your people. Strengthen us purify us, Awesome One.
+Accept the singing [prayer] of Your people. Strengthen us & purify us, Awesome One.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 12
@@ -1198,7 +1198,7 @@ Please, Mighty One, those that seek Your unity - like the pupil of the eyes - gu
 בָּֽרְכֵֽם טַהֲרֵם. רַחֲמֵי צִדְקָתֶֽךָ. תָּמִיד גָּמְלֵם: (בט"ר צת"ג)
 
 
-Bless them purify them. The mercy of Your righteousness always bestow upon them.
+Bless them & purify them. The mercy of Your righteousness always bestow upon them.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 14
@@ -1209,7 +1209,7 @@ Bless them purify them. The mercy of Your righteousness always bestow upon them.
 חֲסִין קָדוֹשׁ. בְּרֹב טֽוּבְךָֽ. נַהֵל עֲדָתֶֽךָ: (חק"ב טנ"ע)
 
 
-Mighty Holy One with the abundance of your good, lead Your congregation.
+Mighty & Holy One with the abundance of your good, lead Your congregation.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 15
@@ -1231,7 +1231,7 @@ Single Exalted One, turn to Your people - those that remind of Your Holiness .
 שַׁוְעָתֵֽנוּ קַבֵּל. וּשְׁמַע צַעֲקָתֵֽנוּ. יוֹדֵֽעַ תַּעֲלוּמוֹת: (שק"ו צי"ת)
 
 
-Accept our pleading hear our wailing - [You] Who knows the hidden.
+Accept our pleading & hear our wailing - [You] Who knows the hidden.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 17
@@ -1264,7 +1264,7 @@ Blessed be the Name of His glorious kingdom forever more.
 **רִבּוֹן** הָעוֹלָמִים, אַתָּה צִוִיתָנוּ לְהַקְרִיב קָרְבַּן הַתָּמִיד בְּמוֹעֲדוֹ, וְלִהְיוֹת כֹּהֲנִים בַּעֲבוֹדָתָם, וּלְוִיִּם בְּדוּכָנָם, וְיִשְׂרָאֵל בְּמַעֲמָדָם. וְעַתָּה בַּעֲווֹנוֹתֵינוּ חָרַב בֵּית הַמִּקְדָּשׁ וּבֻטַּל הַתָּמִיד, וְאֵין לָנוּ לֹא כֹּהֵן בַּעֲבוֹדָתוֹ וְלֹא לֵוִי בְּדוּכָנוֹ, וְלֹא יִשְׂרָאֵל בְּמַעֲמָדוֹ, וְאַתָּה אָמַרְתָּ: וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ:
 
 
-Exalted sanctified be His (G·d's) great Name. [cong. Amen.] In this world that He created according to His will. May His Kingdom reign, may he cause His redemption to sprout may He hasten His Messiah. [cong. Amen.] In your lifetime in your days, in the lifetime of the whole house of Israel, speedily soon; say ye, Amen. [cong. Amen - Yehe Shmeh Raba ...] [May] His great Name be blessed forever throughout eternity. Blessed, lauded, glorified, exalted, extolled honored, uplifted supremely exalted, the Name of the Holy One, Blessed be He. [cong. Amen.] Beyond all blessings, songs, praises consolations of this world to express; say ye, Amen [cong. Amen.] Upon Israel, upon our rabbis, upon their disciples the pupils of their disciples, who engage in [study of] the holy Torah, in this place every single place, may we you, find grace kindness mercy from before the Master of heaven earth; say ye, Amen. [cong. Amen.] May peace be abundant from heaven, with life contentment, salvation solace, deliverance healing, redemption, forgiveness atonement plenty salvation, for us all His people Israel; say ye, Amen. (cong.) Amen. May He Who creates peace in His high places, may He with His mercy, make peace upon us all His people Israel, say ye, Amen. [cong. Amen]
+Exalted & sanctified be His (G·d's) great Name. [cong. Amen.] In this world that He created according to His will. May His Kingdom reign, & may he cause His redemption to sprout & may He hasten His Messiah. [cong. Amen.] In your lifetime & in your days, & in the lifetime of the whole house of Israel, speedily & soon; & say ye, Amen. [cong. Amen - Yehe Shmeh Raba ...] [May] His great Name be blessed forever & throughout eternity. Blessed, lauded, glorified, exalted, extolled & honored, uplifted & supremely exalted, the Name of the Holy One, Blessed be He. [cong. Amen.] Beyond all blessings, songs, praises & consolations of this world to express; & say ye, Amen [cong. Amen.] Upon Israel, & upon our rabbis, & upon their disciples & the pupils of their disciples, who engage in [study of] the holy Torah, in this place & every single place, may we & you, find grace & kindness & mercy from before the Master of heaven & earth; & say ye, Amen. [cong. Amen.] May peace be abundant from heaven, with life & contentment, & salvation & solace, & deliverance & healing, & redemption, & forgiveness & atonement & plenty & salvation, for us & all His people Israel; & say ye, Amen. (cong.) Amen. May He Who creates peace in His high places, may He with His mercy, make peace upon us & all His people Israel, & say ye, Amen. [cong. Amen]
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 20
@@ -1544,7 +1544,7 @@ Barukh She'Amar / Blessed is the One Who Said - Pesukei D'Zimra - Verses of Musi
 אם סיים האדם ברוך שאמר קודם שסיים החזן, יזדרז לומר תיכף מזמור לתודה, ויענה אמן על ברכת החזן (בא"ח ויגש ה"ח)
 
 
-Blessed is He Who spoke the world was [formed]. Blessed is He. Blessed is He Who speaks does. Blessed is He Who decrees fulfills. Blessed is He Who maintains creation. Blessed is He Who is merciful on the earth. Blessed is He Who is merciful upon the creatures. Blessed is He Who pays good reward to those who fear Him. Blessed is He Who lives forever Exists for Eternity. Blessed is He Who redeems saves. Blessed is His Name. Blessed are You, L·rd, Our G·d, King of the Universe, the G·d, the Merciful Father, Who is lauded by the mouth of His people, Praised glorified by the tongue of His pious ones His servants, with the songs of David, Your servant. We will laud you, L·rd, our G·d, with praises, with songs. And we shall exalt You, praise You, glorify You, proclaim You King speak Your Name, our King, our G·d. Unique One! Life of the worlds, King Who is praised glorified - forever ever, is His Great Name. Blessed are You, L·rd, King Who is lauded with praises.
+Blessed is He Who spoke & the world was [formed]. Blessed is He. Blessed is He Who speaks & does. Blessed is He Who decrees & fulfills. Blessed is He Who maintains creation. Blessed is He Who is merciful on the earth. Blessed is He Who is merciful upon the creatures. Blessed is He Who pays good reward to those who fear Him. Blessed is He Who lives forever & Exists for Eternity. Blessed is He Who redeems & saves. Blessed is His Name. Blessed are You, L·rd, Our G·d, King of the Universe, the G·d, the Merciful Father, Who is lauded by the mouth of His people, Praised & glorified by the tongue of His pious ones & His servants, & with the songs of David, Your servant. We will laud you, L·rd, our G·d, with praises, & with songs. And we shall exalt You, & praise You, & glorify You, proclaim You King & speak Your Name, our King, our G·d. Unique One! Life of the worlds, King Who is praised & glorified - forever & ever, is His Great Name. Blessed are You, L·rd, King Who is lauded with praises.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 3
@@ -1590,7 +1590,7 @@ Happy are those that dwell in Your house, they will yet praise You forever. Happ
 **תְּהִלָּ֗ה לְדָ֫וִ֥ד** (תהילים קמ״ה:א׳-ב׳) אֲרוֹמִמְךָ֣ אֱלוֹהַ֣י הַמֶּ֑לֶךְ וַאֲבָרְכָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃ בְּכָל־י֥וֹם אֲבָֽרְכֶ֑ךָּ וַאֲהַֽלְלָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃ גָּ֘ד֤וֹל יְהֹוָ֣ה וּמְהֻלָּ֣ל מְאֹ֑ד וְ֝לִגְדֻלָּת֗וֹ אֵ֣ין חֵֽקֶר׃ דּ֣וֹר לְ֭דוֹר יְשַׁבַּ֣ח מַעֲשֶׂ֑יךָ וּגְב֖וּרֹתֶ֣יךָ יַגִּֽידוּ׃ הֲ֭דַר כְּב֣וֹד הוֹדֶ֑ךָ וְדִבְרֵ֖י נִפְלְאֹתֶ֣יךָ אָשִֽׂיחָה׃ וֶעֱז֣וּז נֽוֹרְאֹתֶ֣יךָ יֹאמֵ֑רוּ וגדלותיך [וּגְדֻלָּתְךָ֥] אֲסַפְּרֶֽנָּה׃ זֵ֣כֶר רַב־טוּבְךָ֣ יַבִּ֑יעוּ וְצִדְקָתְךָ֥ יְרַנֵּֽנוּ׃ חַנּ֣וּן וְרַח֣וּם יְהֹוָ֑ה אֶ֥רֶךְ אַ֝פַּ֗יִם וּגְדׇל־חָֽסֶד׃ טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃ יוֹד֣וּךָ יְ֭הֹוָה כׇּל־מַעֲשֶׂ֑יךָ וַ֝חֲסִידֶ֗יךָ יְבָרְכֽוּכָה׃ כְּב֣וֹד מַלְכוּתְךָ֣ יֹאמֵ֑רוּ וּגְבוּרָתְךָ֥ יְדַבֵּֽרוּ׃ לְהוֹדִ֤יעַ ׀ לִבְנֵ֣י הָ֭אָדָם גְּבוּרֹתָ֑יו וּ֝כְב֗וֹד הֲדַ֣ר מַלְכוּתֽוֹ׃ מַֽלְכוּתְךָ֗ מַלְכ֥וּת כׇּל־עֹלָמִ֑ים וּ֝מֶֽמְשַׁלְתְּךָ֗ בְּכׇל־דּ֥וֹר וָדֹֽר׃ סוֹמֵ֣ךְ יְ֭הֹוָה לְכׇל־הַנֹּפְלִ֑ים וְ֝זוֹקֵ֗ף לְכׇל־הַכְּפוּפִֽים׃ עֵֽינֵי־כֹ֭ל אֵלֶ֣יךָ יְשַׂבֵּ֑רוּ וְאַתָּ֤ה נֽוֹתֵן־לָהֶ֖ם אֶת־אׇכְלָ֣ם בְּעִתּֽוֹ׃ פּוֹתֵ֥חַ אֶת־יָדֶ֑ךָ וּמַשְׂבִּ֖יעַ לְכׇל־חַ֣י רָצֽוֹן׃ צַדִּ֣יק יְ֭הֹוָה בְּכׇל־דְּרָכָ֑יו וְ֝חָסִ֗יד בְּכׇל־מַעֲשָֽׂיו׃ קָר֣וֹב יְ֭הֹוָה לְכׇל־קֹרְאָ֑יו לְכֹ֤ל אֲשֶׁ֖ר יִקְרָאֻ֣הוּ בֶֽאֱמֶֽת׃ רְצוֹן־יְרֵאָ֥יו יַעֲשֶׂ֑ה וְֽאֶת־שַׁוְעָתָ֥ם יִ֝שְׁמַ֗ע וְיוֹשִׁיעֵֽם׃ שׁוֹמֵ֣ר יְ֭הֹוָה אֶת־כׇּל־אֹהֲבָ֑יו וְאֵ֖ת כׇּל־הָרְשָׁעִ֣ים יַשְׁמִֽיד׃ תְּהִלַּ֥ת יְהֹוָ֗ה יְֽדַבֶּ֫ר פִּ֥י וִיבָרֵ֣ךְ כׇּל־בָּ֭שָׂר שֵׁ֥ם קׇדְשׁ֗וֹ לְעוֹלָ֥ם וָעֶֽד׃ וַאֲנַ֤חְנוּ ׀ נְבָ֘רֵ֤ךְ יָ֗הּ מֵעַתָּ֥ה וְעַד־עוֹלָ֗ם הַֽלְלוּיָֽהּ׃
 
 
-A praise of David, I will exalt You my G·d, the King, I will bless Your Name forever ever. Every day I will bless you, I will laud Your Name forever ever. Great is the L·rd He is greatly lauded, His Greatness is unfathomable. Generation to generation will praise Your deeds, Your mighty acts they will relate. The splendorous glory of Your Majesty Your wondrous acts I shall discuss. And the might of Your awesome acts they will speak Your greatness, I will relate. A recollection of Your great goodness they will express Your righteousness they will sing. Gracious Merciful is the L·rd, Slow-to anger Great in kindness. The L·rd is good to all His Mercies are on all His works. All Your works shall thank You, L·rd, Your pious ones shall bless You. Of the glory of Your Kingdom they will relate, Your Might they shall speak. To inform human beings of Your Mighty acts of the glorious Majesty of His Kingdom. Your Kingship is Kingship of all worlds Your dominion is for all generations. The L·rd supports all those who fall, He straightens all who are bent over. The eyes of all are [looking] upon You for hope, You provide them their food in the proper time. * You open Your hand, You satisfy all the living's wants. Righteous is the L·rd in all His ways, Pious in all His deeds. The L·rd is close to all who call Him, to all that call upon Him with sincerity. The will of those that fear Him He will do, their cries He will hear save them. The L·rd protects all who love Him, all of the wicked He will destroy. Praise of the L·rd will my mouth speak, all flesh shall bless His holy Name for ever ever. And we will bless G·d from now to eternity. [Let us all] Praise G·d!
+A praise of David, I will exalt You my G·d, the King, & I will bless Your Name forever & ever. Every day I will bless you, & I will laud Your Name forever & ever. Great is the L·rd & He is greatly lauded, & His Greatness is unfathomable. Generation to generation will praise Your deeds, & Your mighty acts they will relate. The splendorous glory of Your Majesty & Your wondrous acts I shall discuss. And the might of Your awesome acts they will speak & Your greatness, I will relate. A recollection of Your great goodness they will express & Your righteousness they will sing. Gracious & Merciful is the L·rd, Slow-to anger & Great in kindness. The L·rd is good to all & His Mercies are on all His works. All Your works shall thank You, L·rd, & Your pious ones shall bless You. Of the glory of Your Kingdom they will relate, & Your Might they shall speak. To inform human beings of Your Mighty acts & of the glorious Majesty of His Kingdom. Your Kingship is Kingship of all worlds & Your dominion is for all generations. The L·rd supports all those who fall, & He straightens all who are bent over. The eyes of all are [looking] upon You for hope, & You provide them their food in the proper time. * You open Your hand, & You satisfy all the living's wants. Righteous is the L·rd in all His ways, & Pious in all His deeds. The L·rd is close to all who call Him, to all that call upon Him with sincerity. The will of those that fear Him He will do, & their cries He will hear & save them. The L·rd protects all who love Him, & all of the wicked He will destroy. Praise of the L·rd will my mouth speak, & all flesh shall bless His holy Name for ever & ever. And we will bless G·d from now to eternity. [Let us all] Praise G·d!
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 8
@@ -1689,7 +1689,7 @@ A praise of David, I will exalt You my G·d, the King, I will bless Your Name fo
 **יִשְׁתַּבַּח** שִׁמְךָ לָעַד מַלְכֵּֽנוּ, הָאֵל הַמֶּֽלֶךְ הַגָּדוֹל וְהַקָּדוֹשׁ, בַּשָּׁמַֽיִם וּבָאָֽרֶץ. כִּי לְךָ נָאֶה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ לְעוֹלָם וָעֶד. א שִׁיר, ב וּשְׁבָחָה, ג הַלֵּל, ד וְזִמְרָה, ה עֹז, ו וּמֶמְשָׁלָה, ז נֶֽצַח, ח גְּדֻלָּה, ט גְּבוּרָה, י תְּהִלָּה, יא וְתִפְאֶֽרֶת, יב קְדֻשָּׁה, יג וּמַלְכוּת. בְּרָכוֹת וְהוֹדָאוֹת, לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, וּמֵעוֹלָם וְעַד עוֹלָם אַתָּה אֵל. בָּרוּךְ אַתָּה יְהֹוָה, מֶֽלֶךְ גָּדוֹל וּמְהֻלָּל בַּתִּשְׁבָּחוֹת, אֵל הַהוֹדָאוֹת, אֲדוֹן הַנִּפְלָאוֹת, בּוֹרֵא כָּל־הַנְּשָׁמוֹת, רִבּוֹן כָּל־הַמַּעֲשִׂים, הַבּוֹחֵר בְּשִׁירֵי זִמְרָה, מֶֽלֶךְ אֵל חַי הָעוֹלָמִים, אָמֵן:
 
 
-May Your Name be Praised forever, our King, G·d, the Great Holy King in the heavens and on the Earth. Because You are befitting, L·rd, our G·d and G·d of our forefathers forever and ever. 1. Song 2. and Praise,3. Exultation 4. and Music 5. Strength 6. and Dominion 7. Eternity 8. Greatness 9. and Might 10. Praise11. and Glory 12. Holiness 13. and Kingship. Blessings and thanksgiving - to Your great and Holy Name. And from ever until eternity You are God. Blessed are You L·rd, the King, Great and glorified by Praises, the G·d to Whom thanks are given. The Master of wonders, Creator of all souls, L·rd of all acts. The One Who prefers musical songs [of praise]. King, G·d, Life of the worlds. Amen.
+May Your Name be Praised forever, our King, G·d, the Great & Holy King in the heavens and on the Earth. Because You are befitting, L·rd, our G·d and G·d of our forefathers forever and ever. 1. Song 2. and Praise,3. Exultation 4. and Music 5. Strength 6. and Dominion 7. Eternity 8. Greatness 9. and Might 10. Praise11. and Glory 12. Holiness 13. and Kingship. Blessings and thanksgiving - to Your great and Holy Name. And from ever until eternity You are God. Blessed are You L·rd, the King, Great and glorified by Praises, the G·d to Whom thanks are given. The Master of wonders, Creator of all souls, L·rd of all acts. The One Who prefers musical songs [of praise]. King, G·d, Life of the worlds. Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 20
@@ -1803,7 +1803,7 @@ You are Blessed eternally, our Rock, our King, our Redeemer – Creator of Holy 
 **קָד֧וֹשׁ** ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כׇל־הָאָ֖רֶץ כְּבוֹדֽוֹ: וְהָאוֹפַנִּים וְחַיּוֹת הַקֹדֶשׁ בְּרַעַשׁ גָּדוֹל מִתְנַשְּׂאִים לְעֻמַּת הַשְׂרָפִים, לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: בָּר֥וּךְ כְּבוֹד־יְהֹוָ֖ה מִמְּקוֹמֽוֹ:
 
 
-Holy, Holy, Holy is the L·rd of hosts. the entire world is filled with His glory. And the Ofanim and the Hayot HaKodesh – with great tumult – lift themselves facing the Serafim and those facing them, give praise say: Blessed is the honor of the L·rd from His place.
+Holy, Holy, Holy is the L·rd of hosts. the entire world is filled with His glory. And the Ofanim and the Hayot HaKodesh – with great tumult – lift themselves facing the Serafim and those facing them, give praise & say: Blessed is the honor of the L·rd from His place.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 6
@@ -1878,7 +1878,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE (cover eyes when above is 
 בלחש: בָּרוּךְ, שֵׁם כְּבוֹד מַלְכוּתוֹ, לְעוֹלָם וָעֶד:
 
 
-Blessed be His Name glorious sovereignty forever.
+Blessed be His Name & glorious sovereignty forever.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 13
@@ -1889,7 +1889,7 @@ Blessed be His Name glorious sovereignty forever.
 **וְאָ֣הַבְתָּ֔** (דברים ו ה) אֵ֖ת יְהֹוָ֣ה אֱלֹהֶ֑יךָ בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃ וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃ וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ ימשמש בתפלין של יד (בא"ח וארא הכ"א) וְהָי֥וּ לְטֹטָפֹ֖ת ימשמש בתפלין של ראש בֵּ֥ין עֵינֶֽיךָ׃ וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃
 
 
-And you shall love the L·rd, your G·d, with all your heart with all your soul with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house when you walk by the way, when your lie down when you rise up. And you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house upon your gates. (Devarim / Deut. 6:4-9)
+And you shall love the L·rd, your G·d, with all your heart & with all your soul & with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house & when you walk by the way, when your lie down & when you rise up. And you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house & upon your gates. (Devarim / Deut. 6:4-9)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 14
@@ -1900,7 +1900,7 @@ And you shall love the L·rd, your G·d, with all your heart with all your soul 
 **וְהָיָ֗ה** (דברים יא יג) אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לְאַהֲבָ֞ה אֶת־יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ וּלְעׇבְד֔וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃ וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִֽירֹשְׁךָ֖ וְיִצְהָרֶֽךָ׃ וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃ הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃ וְחָרָ֨ה אַף־יְהֹוָ֜ה בָּכֶ֗ם וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְהֹוָ֖ה נֹתֵ֥ן לָכֶֽם׃ וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם ימשמש בתפלין של יד וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם ימשמש בתפלין של ראש׃ וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃ לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃
 
 
-And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d to serve Him with all your heart all your soul, then I will send rain for your land in its proper time, the autumn rain the spring rain, that you may gather in your grain, your wine your oil. And I will give grass in your field for your cattle you shall eat be satisfied. Take heed to yourselves lest your heart be deceived, you turn aside serve other gods bow to them. For then the L·rd's wrath will be kindled against you, He will close up the heavens that there be no rain, land shall not yield her produce, you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart upon your soul, you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down when you rise. And you shall write them upon the doorposts of your house upon your gates. So that the L·rd will lengthen your days the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth, (Devarim / Deuteronomy 11:13-21)
+And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d & to serve Him with all your heart & all your soul, then I will send rain for your land in its proper time, the autumn rain & the spring rain, that you may gather in your grain, your wine & your oil. And I will give grass in your field for your cattle & you shall eat & be satisfied. Take heed to yourselves lest your heart be deceived, & you turn aside & serve other gods & bow to them. For then the L·rd's wrath will be kindled against you, & He will close up the heavens that there be no rain, & land shall not yield her produce, & you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart & upon your soul, & you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down & when you rise. And you shall write them upon the doorposts of your house & upon your gates. So that the L·rd will lengthen your days & the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth, (Devarim / Deuteronomy 11:13-21)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 15
@@ -1911,7 +1911,7 @@ And it shall be that if you hearken diligently unto My commandments which I comm
 **וַיֹּ֥אמֶר** (במדבר טו לז) יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃ דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָ֥תְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃ וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ וּרְאִיתֶ֣ם אֹת֗וֹ יסתכל בציציות שבידיו, יעבירם על גבי עיניו וינשקם שתי פעמים וּזְכַרְתֶּם֙ אֶת־כׇּל־מִצְוֺ֣ת יְהֹוָ֔ה וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְלֹֽא־תָת֜וּרוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם יעביר הציציות על גבי עיניו וינשקם אֲשֶׁר־אַתֶּ֥ם זֹנִ֖ים אַחֲרֵיהֶֽם׃ לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם אֶת־כׇּל־מִצְוֺתָ֑י וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵאלֹֽהֵיכֶֽם׃ אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ אֱמֶת.
 
 
-And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool.(From the sea worm bonellia viridis) And it shall be to you a fringe that you may look upon, remember all the commandments of the L·rd to do them. Then shall you not stray after your heart your eyes whereafter you are wont to stray. So may you remember do all My commandments be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41) True.
+And the L·rd spoke unto Moses, saying, speak unto the children of Israel & say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool.(From the sea worm bonellia viridis) And it shall be to you a fringe that you may look upon, & remember all the commandments of the L·rd & to do them. Then shall you not stray after your heart & your eyes whereafter you are wont to stray. So may you remember & do all My commandments & be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41) True.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 16
@@ -1955,7 +1955,7 @@ Truth – You are the G·d of the Universe, our King, the Rock of Yaakov, Shield
 **עֶזְרַת** אֲבוֹתֵינוּ אַתָּה הוּא מֵעוֹלָם, מָגֵן וּמוֹשִׁיעַ לָהֶם וְלִבְנֵיהֶם אַחֲרֵיהֶם בְּכָל דּוֹר וָדוֹר, בְּרוּם עוֹלָם מוֹשָׁבֶךָ, וּמִשְׁפָּטֶיךָ, וְצִדְקָתְךָ עַד אַפְסֵי אָרֶץ, אֱמֶת אַשְׁרֵי אִישׁ שֶׁיִּשְׁמַע לְמִצְוֹתֶיךָ וְתוֹרָתְךָ וּדְבָרְךָ יָשִׂים עַל לִבּוֹ. אֱמֶת שֶׁאַתָּה הוּא אֲדוֹן לְעַמֶּךָ וּמֶלֶךְ גִּבּוֹר לָרִיב רִיבָם לְאָבוֹת וּבָנִים, אֱמֶת אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶיךָ אֵין לָנוּ מֶלֶךְ גּוֹאֵל וּמוֹשִׁיעַ. אֱמֶת מִמִּצְרַיִם גְּאַלְתָּנוּ יְהֹוָה אֱלֹהֵינוּ, מִבֵּית עֲבָדִים פְּדִיתָנוּ, כָּל בְּכוֹרֵיהֶם הָרַגְתָּ, וּבְכוֹרְךָ יִשְׂרָאֵל גָּאַלְתָּ, וְיַם־סוּף לָהֶם בָּקַעְתָּ, וְזֵדִים טִבַּעְתָּ, וִידִידִים עָבְרוּ יָם. וַיְכַסּוּ מַיִם צָרֵיהֶם אֶחָד מֵהֶם לֹא נוֹתַר. עַל זֹאת שִׁבְּחוּ אֲהוּבִים, וְרוֹמְמוּ לָאֵל, וְנָתְנוּ יְדִידִים זְמִירוֹת שִׁירוֹת וְתִשְׁבָּחוֹת בְּרָכוֹת וְהוֹדָאוֹת לַמֶּלֶךְ אֶל חַי וְקַיָּם, רָם וְנִשָּׂא, גָּדוֹל וְנוֹרָא, מַשְׁפִּיל גֵּאִים עֲדֵי אָרֶץ, מַגְבִּיהַּ שְׁפָלִים עַד מָרוֹם, מוֹצִיא אֲסִירִים, פּוֹדֶה עֲנָוִים, עוֹזֵר דַּלִּים, הָעוֹנֶה לְעַמּוֹ יִשְׂרָאֵל בְּעֵת שַׁוְּעָם אֵלָיו.
 
 
-You are the Helper of our fathers – from ever before. A Shield and a Savior for them and their children after them – in every single generation. In the heights of the Universe is Your abode. And Your Justice and Righteousness arrives to the end of the earth. Truth – Happy is the man that listens to Your commandments and Your Torah [law] and Your Word he places upon his heart. Truth – that You are the Master of Your people and a Mighty King that fights their battles – for the fathers the children. Truth – that You are the first and You are the last and apart from You we have no king, redeemer or savior. Truth – From Egypt You redeemed us – L·rd, our G·d. From the house of bondage you ransomed us. All their first born You killed and Your first born – Yisrael – you redeemed. The Sea of Reeds, You split for them. And the intentionally wicked [Egyptians] You drowned. And the Beloved – passed [through] the sea. And the water covered their tormentors – not one of them remained. Upon this – give praise beloved ones – exultations to G·d, blessings and thanks to the King, Living and Standing G·d, Exalted Uplifted, Great Awesome, Who causes the Haughty to fall to the earth and the Lifts up the fallen to the heights. He takes out the emprisoned and redeems the humble , helps the pneedy and answers His people Yisrael at the time they Him.
+You are the Helper of our fathers – from ever before. A Shield and a Savior for them and their children after them – in every single generation. In the heights of the Universe is Your abode. And Your Justice and Righteousness arrives to the end of the earth. Truth – Happy is the man that listens to Your commandments and Your Torah [law] and Your Word he places upon his heart. Truth – that You are the Master of Your people and a Mighty King that fights their battles – for the fathers & the children. Truth – that You are the first and You are the last and apart from You we have no king, redeemer or savior. Truth – From Egypt You redeemed us – L·rd, our G·d. From the house of bondage you ransomed us. All their first born You killed and Your first born – Yisrael – you redeemed. The Sea of Reeds, You split for them. And the intentionally wicked [Egyptians] You drowned. And the Beloved – passed [through] the sea. And the water covered their tormentors – not one of them remained. Upon this – give praise beloved ones – exultations to G·d, blessings and thanks to the King, Living and Standing G·d, Exalted & Uplifted, Great & Awesome, Who causes the Haughty to fall to the earth and the Lifts up the fallen to the heights. He takes out the emprisoned and redeems the humble , helps the pneedy and answers His people Yisrael at the time they Him.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 20
@@ -2002,7 +2002,7 @@ Amida of Shah'rit / Morning Prayer of Regular Weekday
 **אֲ֭דֹנָי** שְׂפָתַ֣י תִּפְתָּ֑ח וּ֝פִ֗י יַגִּ֥יד תְּהִלָּתֶֽךָ׃
 
 
-My L·rd, open my lips, my mouth will speak Your praises.
+My L·rd, open my lips, & my mouth will speak Your praises.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 3
@@ -2013,7 +2013,7 @@ My L·rd, open my lips, my mouth will speak Your praises.
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵֽאלֹהֵי יַעֲקֹב. הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, וְזוֹכֵר חַסְדֵּי אָבוֹת, וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַֽהֲבָה: בעשרת ימי תשובה אומרים: זָכְרֵנוּ לְחַיִּים, מֶלֶךְ חָפֵץ בַּחַיִּים, כָּתְבֵנוּ בְּסֵפֶר חַיִּים, לְמַעַנָךְ אֱלֹהִים חַיִּים. מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יַהַוַהַ, מָגֵן אַבְרָהָם:
 
 
-Blessed are You L·rd, our G·d, G·d of our fathers, G·d of Avraham, G·d of Yitshak G·d of Yaacov. The great, the mighty the awesome G·d. Exalted G·d. Who bestows good kindness. He possesses everything recalls the kindness of the patriarchs. And brings the redeemer to their children's children, for His Name's sake, with love. King, helper, savior a shield, blessed are You L·rd, Shield of Avraham.
+Blessed are You L·rd, our G·d, & G·d of our fathers, G·d of Avraham, G·d of Yitshak & G·d of Yaacov. The great, the mighty & the awesome G·d. Exalted G·d. Who bestows good kindness. He possesses everything & recalls the kindness of the patriarchs. And brings the redeemer to their children's children, for His Name's sake, with love. King, helper, savior & a shield, blessed are You L·rd, Shield of Avraham.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 4
@@ -2035,7 +2035,7 @@ You are mighty forever, my L·rd, You revive the dead - Greatly capable of savin
 בקיץ: מוֹרִיד הַטָּל. בחורף: מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם.
 
 
-(summer) who causes the dew to fall (winter) who causes the winds to blow the rain to fall.
+(summer) who causes the dew to fall (winter) who causes the winds to blow & the rain to fall.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 6
@@ -2046,7 +2046,7 @@ You are mighty forever, my L·rd, You revive the dead - Greatly capable of savin
 מְכַלְכֵּל חַיִּים בְּחֶֽסֶד, מְחַיֵּה מֵתִים בְּרַֽחֲמִים רַבִּים, סוֹמֵךְ נֽוֹפְלִים, וְרוֹפֵא חוֹלִים, וּמַתִּיר אֲסוּרִים, וּמְקַיֵּם אֱמֽוּנָתוֹ לִֽישֵׁנֵי עָפָר. מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת, וּמִי דֽוֹמֶה לָךְ, מֶֽלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִֽיחַ יְשׁוּעָה. בעשרת ימי תשובה אומרים: מִי כָמוֹךָ אָב הָרַחֲמָן, זוֹכֵר יְצוּרָיו בְּרַחֲמִים לְחַיִּים. וְנֶֽאֱמָן אַתָּה לְהַֽחֲיוֹת מֵתִים: בָּרוּךְ אַתָּה יֵהֵוֵהֵ, מְחַיֵּה הַמֵּתִים:
 
 
-You sustain the living with loving-kindness. You revive the dead with great compassion. You support the fallen heal the ill. And You release those bound. And You fulfill Your faithfulness to those who sleep in the ground. Who is like You, Master of [all] powers, King, Who causes death gives life causes salvation to sprout. You are trustworthy to revive the dead. Blessed are You L·rd, Who revives the dead.
+You sustain the living with loving-kindness. You revive the dead with great compassion. You support the fallen & heal the ill. And You release those bound. And You fulfill Your faithfulness to those who sleep in the ground. Who is like You, Master of [all] powers, King, Who causes death & gives life & causes salvation to sprout. & You are trustworthy to revive the dead. Blessed are You L·rd, Who revives the dead.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 7
@@ -2076,7 +2076,7 @@ Kedousha (said in repetition of Amida in quorum of 10 men – in prayer alone sk
 **נַקְדִּישָׁךְ וְנַעֲרִיצָךְ**, כְּנֹֽעַם שִֽׂיחַ סוֹד שַׂרְפֵי קֹֽדֶשׁ, הַמְשַׁלְּשִׁים לְךָ קְדֻשָּׁה, וְכֵן כָּתוּב עַל יַד נְבִיאָךְ: וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר **קָד֧וֹשׁ ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כָל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃** לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: **בָּר֥וּךְ כְּבוֹד־יְהֹוָ֖ה מִמְּקוֹמֽוֹ׃** וּבְדִבְרֵי קָדְשָׁךְ כָּתוּב לֵאמֹר: **יִמְלֹ֤ךְ יְהֹוָ֨ה ׀ לְעוֹלָ֗ם אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר הַֽלְלוּיָֽהּ:**
 
 
-We will sanctify You revere You, like the pleasant conversation, of the assembly of the holy Serafim (angels) that recite holiness thrice before You. And as it is written by Your prophet: And one calls to the other says : Holy, Holy, Holy is the L·rd of hosts; the entire world is filled with His glory. Those facing them, give praise say: Blessed is the honor of the L·rd from His place. And in Your holy words it is written, stating: The L·rd will reign forever, your G·d, oh zion, for every generation, Halleluy·ah. (Praise G·d!)
+We will sanctify You & revere You, like the pleasant conversation, of the assembly of the holy Serafim (angels) that recite holiness thrice before You. And as it is written by Your prophet: And one calls to the other & says : Holy, Holy, Holy is the L·rd of hosts; the entire world is filled with His glory. Those facing them, give praise & say: Blessed is the honor of the L·rd from His place. And in Your holy words it is written, stating: The L·rd will reign forever, your G·d, oh zion, for every generation, Halleluy·ah. (Praise G·d!)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 10
@@ -2087,7 +2087,7 @@ We will sanctify You revere You, like the pleasant conversation, of the assembly
 **אַתָּה** קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ, וּקְדוֹשִׁים בְּכָל־יוֹם יְהַֽלְלֽוּךָ סֶּֽלָה: בָּרוּךְ אַתָּה יֹהֵוָהֵ, הָאֵל הַקָּדוֹשׁ: בעשרת ימי תשובה אומרים: הַמֶּלֶךְ הַקָּדוֹשׁ:
 
 
-You are Holy, Your Name is holy, Your holy ones will praise You every day, forever. Blessed are You L·rd the Holy G·d. (10 days of repentance – the Holy King)
+You are Holy, & Your Name is holy, & Your holy ones will praise You every day, forever. Blessed are You L·rd the Holy G·d. (10 days of repentance – the Holy King)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 11
@@ -2098,7 +2098,7 @@ You are Holy, Your Name is holy, Your holy ones will praise You every day, forev
 **אַתָּה** חוֹנֵן לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה. וְחָנֵּֽנוּ מֵאִתְּךָ חָכְמָה בִּינָה וָדָֽעַת: בָּרוּךְ אַתָּה יַהַוַהַ, חוֹנֵן הַדָּֽעַת:
 
 
-You graciously bestow knowledge to man, teach mortals understanding, graciously bestow upon us from Yourself wisdom, understanding knowledge. Blessed are You L·rd, Who graciously bestows knowledge.
+You graciously bestow knowledge to man, & teach mortals understanding, graciously bestow upon us from Yourself wisdom, understanding & knowledge. Blessed are You L·rd, Who graciously bestows knowledge.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 12
@@ -2109,7 +2109,7 @@ You graciously bestow knowledge to man, teach mortals understanding, graciously 
 **הֲשִׁיבֵֽנוּ** אָבִֽינוּ לְתֽוֹרָתֶֽךָ, וְקָֽרְבֵֽנוּ מַלְכֵּֽנוּ לַֽעֲבֽוֹדָתֶֽךָ, וְהַֽחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ: בָּרוּךְ אַתָּה יֵהֵוֵהֵ, הָרוֹצֶה בִּתְשׁוּבָה:
 
 
-Return us, our Father, to Your Torah approach us, our King, to Your service, bring us back to complete repentance before You. Blessed are You L·rd, Who desires repentance.
+Return us, our Father, to Your Torah & approach us, our King, to Your service, & bring us back to complete repentance before You. Blessed are You L·rd, Who desires repentance.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 13
@@ -2120,7 +2120,7 @@ Return us, our Father, to Your Torah approach us, our King, to Your service, bri
 **סְלַח** לָֽנוּ אָבִֽינוּ כִּי חָטָֽאנוּ, מְחוֹל לָֽנוּ מַלְכֵּֽנוּ כִּי פָשָֽׁעְנוּ, כִּי אֵל טוֹב וְסַלָּח אָֽתָּה: בָּרוּךְ אַתָּה יֶהֶוֶהֶ, חַנּוּן הַמַּרְבֶּה לִסְלֹחַ:
 
 
-Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. For You are a good forgiving G·d. Blessed are You L·rd, gracious One, Who abundantly pardons.
+Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. For You are a good & forgiving G·d. Blessed are You L·rd, gracious One, Who abundantly pardons.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 14
@@ -2131,7 +2131,7 @@ Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. 
 **רְאֵה** נָא בְעָנְיֵֽנוּ, וְרִיבָֽה רִיבֵֽנוּ, וּמַהֵר לְגָאֳלֵֽנוּ גְאוּלָּה שְׁלֵמָה לְמַֽעַן שְׁמֶֽךָ, כִּי אֵל גּוֹאֵל חָזָק אָֽתָּה: בָּרוּךְ אַתָּה יְהְוְהְ, גּוֹאֵל יִשְׂרָאֵל:
 
 
-Behold, please, our affliction fight our battle, speedily redeem us, [with] a complete redemption, for Your Name. For You G·d, are a mighty Redeemer, Blessed are You L·rd, Redeemer of Yisrael.
+Behold, please, our affliction & fight our battle, & speedily redeem us, [with] a complete redemption, for Your Name. For You G·d, are a mighty Redeemer, Blessed are You L·rd, Redeemer of Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 15
@@ -2166,7 +2166,7 @@ Behold, please, our affliction fight our battle, speedily redeem us, [with] a co
 **רְפָאֵֽנוּ** יְהֹוָה וְנֵֽרָפֵא, הֽוֹשִׁיעֵֽנוּ וְנִוָּשֵֽׁעָה, כִּי תְהִלָּתֵֽנוּ אָֽתָּה, וְהַֽעֲלֵה אֲרוּכָה וּמַרְפֵּא לְכָל־תַּֽחֲלוּאֵֽינוּ וּלְכָל־מַכְאוֹבֵֽינוּ וּלְכָל־מַכּוֹתֵֽינוּ. כִּי אֵל רוֹפֵא רַחְמָן וְנֶֽאֱמָן אָֽתָּה: בָּרוּךְ אַתָּה יֹהֹוֹהֹ, רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:
 
 
-Heal us, L·rd, we will be healed. Save us we will be saved, for You are our Praise. And bring a cure healing for all of our ailments, all our pains, all our wounds for, G·d You are a compassionate faithful healer. Blessed are You L·rd, Who heals the ill of His people, Yisrael.
+Heal us, L·rd, & we will be healed. Save us & we will be saved, for You are our Praise. And bring a cure & healing for all of our ailments, & all our pains, & all our wounds for, G·d You are a compassionate & faithful healer. Blessed are You L·rd, Who heals the ill of His people, Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 19
@@ -2188,7 +2188,7 @@ Heal us, L·rd, we will be healed. Save us we will be saved, for You are our Pra
 **בָּֽרְכֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ בְּכָל־מַֽעֲשֵׂי יָדֵֽינוּ, וּבָרֵךְ שְׁנָתֵֽנוּ בְּטַֽלְלֵי רָצוֹן בְּרָכָה וּנְדָבָה, וּתְהִי אַֽחֲרִיתָהּ חַיִּים וְשָׂבָע וְשָׁלוֹם כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה, כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים: בָּרוּךְ אַתָּה יִהִוִהִ, מְבָרֵךְ הַשָּׁנִים:
 
 
-Bless us, L·rd, our G·d, in all the works of our hands bless our years with dews of favor, blessing benevolence, let its end be with life, satiety peace, like the best years of blessing, for You are a good benevolent G·d You bless the years. Blessed are You L·rd, Who blesses the years.
+Bless us, L·rd, our G·d, in all the works of our hands & bless our years with dews of favor, blessing & benevolence, & let its end be with life, & satiety & peace, like the best years of blessing, for You are a good & benevolent G·d & You bless the years. Blessed are You L·rd, Who blesses the years.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 21
@@ -2210,7 +2210,7 @@ Bless us, L·rd, our G·d, in all the works of our hands bless our years with de
 **בָּרֵךְ עָלֵֽינוּ** יְהֹוָה אֱלֹהֵֽינוּ אֶת־הַשָּׁנָה הַזֹּאת וְאֶת־כָּל־מִינֵי תְּבוּאָתָהּ לְטוֹבָה, וְתֵן טַל וּמָטָר לִבְרָכָה עַל כָּל־פְּנֵי הָאֲדָמָה, וְרַוֵּה פְּנֵי תֵבֵל וְשַׂבַּע אֶת־הָעוֹלָם כֻּלּוֹ מִטּוּבָךְ, וּמַלֵּא יָדֵֽינוּ מִבִּרְכוֹתֶֽיךָ וּמֵעֹֽשֶׁר מַתְּנוֹת יָדֶֽיךָ. שָׁמְרָה וְהַצִּֽילָה שָׁנָה זוֹ מִכָּל־דָּבָר רָע, וּמִכָּל־מִינֵי מַשְׁחִית וּמִכָּל־מִינֵי פֻרְעָנוּת, וַעֲשֵׂה לָהּ תִּקְוָה טוֹבָה וְאַחֲרִית שָׁלוֹם. חוּס וְרַחֵם עָלֶֽיהָ וְעַל כָּל־תְּבוּאָתָהּ וּפֵירוֹתֶיהָ, וּבָֽרְכָֽהּ בְּגִשְׁמֵי רָצוֹן בְּרָכָה וּנְדָבָה, וּתְהִי אַחֲרִיתָהּ חַיִּים וְשָׂבָע וְשָׁלוֹם. כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה, כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים. בָּרוּךְ אַתָּה יִהִוִהִ, מְבָרֵךְ הַשָּׁנִים:
 
 
-Bless for us, L·rd, our G·d, this year, all types of its produce for good, provide dew rain for blessing on the entire face of the land quench the face of the earth, satiate the entire world with Your good, fill our hands from Your blessings the wealth of the gifts of Your hands. Protect save this year from any bad thing, any kind of destruction, any kind of retribution, make for it good hope, an ending of peace. Have compassion mercy upon it upon all of its produce fruits, bless it with rains of goodwill, blessing benevolence, let its end be with life, satiety peace, like the good years of blessing, for You are a good benevolent G·d You bless the years. Blessed are You L·rd, Who blesses the years.
+Bless for us, L·rd, our G·d, this year, & all types of its produce for good, & provide dew & rain for blessing on the entire face of the land & quench the face of the earth, & satiate the entire world with Your good, & fill our hands from Your blessings & the wealth of the gifts of Your hands. Protect & save this year from any bad thing, & any kind of destruction, & any kind of retribution, & make for it good hope, & an ending of peace. Have compassion & mercy upon it & upon all of its produce & fruits, & bless it with rains of goodwill, blessing & benevolence, & let its end be with life, & satiety & peace, like the good years of blessing, for You are a good & benevolent G·d & You bless the years. Blessed are You L·rd, Who blesses the years.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 23
@@ -2221,7 +2221,7 @@ Bless for us, L·rd, our G·d, this year, all types of its produce for good, pro
 **תְּקַע** בְּשׁוֹפָר גָּדוֹל לְחֵֽרוּתֵֽנוּ, וְשָׂא נֵס לְקַבֵּץ גָּֽלֻיּוֹתֵֽינוּ, וְקַבְּצֵֽנוּ יַֽחַד מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ לְאַרְצֵֽנוּ: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:
 
 
-Sound a great Shofar (rams horn for Mashiah'), for our freedom, raise a flag to gather our exiles, assemble us together quickly from the four corners of the earth to our land (of Israel). Blessed are You, that assembles the displaced of His people, Israel.
+Sound a great Shofar (rams horn for Mashiah'), for our freedom, & raise a flag to gather our exiles, & assemble us together quickly from the four corners of the earth to our land (of Israel). Blessed are You, that assembles the displaced of His people, Israel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 24
@@ -2232,7 +2232,7 @@ Sound a great Shofar (rams horn for Mashiah'), for our freedom, raise a flag to 
 **הָשִֽׁיבָה** שֽׁוֹפְטֵֽינוּ כְּבָרִֽאשׁוֹנָה, וְיֽוֹעֲצֵֽינוּ כְּבַתְּחִלָּה, וְהָסֵר מִמֶּֽנּוּ יָגוֹן וַֽאֲנָחָה. וּמְלוֹךְ עָלֵֽינוּ מְהֵרָה אַתָּה יְהֹוָה לְבַדְּךָ, בְּחֶֽסֶד וּבְרַֽחֲמִים, בְּצֶֽדֶק וּבְמִשְׁפָּט: בָּרוּךְ אַתָּה יוּהוּווּהוּ, מֶֽלֶךְ אוֹהֵב צְדָקָה וּמִשְׁפָּט: בעשרת ימי תשובה אומרים: הַמֶּלֶךְ הַמִּשְׁפָּט:
 
 
-Restore our Judges (of the Sanhedrin) as at first, our advisers as in the beginning, remove from us sorrow groan, rule upon us speedily, You alone L·rd, with lovingkindness compassion, with righteousness justice Blessed are You, L·rd, King Who loves righteousness justice. [In 10 Days of Repentance Say instead: The King, The Judge]
+Restore our Judges (of the Sanhedrin) as at first, & our advisers as in the beginning, & remove from us sorrow & groan, & rule upon us speedily, You alone L·rd, with lovingkindness & compassion, with righteousness & justice Blessed are You, L·rd, King Who loves righteousness & justice. [In 10 Days of Repentance Say instead: The King, The Judge]
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 25
@@ -2243,7 +2243,7 @@ Restore our Judges (of the Sanhedrin) as at first, our advisers as in the beginn
 **לַמִּינִים** וְלַמַּלְשִׁינִים אַל־תְּהִי תִקְוָה, וְכָל־הַזֵּדִים כְּרֶֽגַע יֹאבֵֽדוּ, וְכָל־אֽוֹיְבֶֽיךָ וְכָל־שֽׂוֹנְאֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ, וּמַלְכוּת הָֽרִשְׁעָה מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְכַלֵּם וְתַכְנִיעֵם בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יָהָוָהָ, שׁוֹבֵר אוֹיְבִים וּמַכְנִֽיעַ מִינִים:
 
 
-For the informers the heretics, let there be no hope. And all the wicked, let them perish in an instant, And all Your enemies all Your haters, may they quickly be terminated, as for a wicked government, may You uproot smash terminate subdue them speedily in our days. Blessed are You, L·rd, Who smashes the enemies subdues wicked. (the Heretics)
+For the informers & the heretics, let there be no hope. And all the wicked, let them perish in an instant, And all Your enemies & all Your haters, may they quickly be terminated, & as for a wicked government, may You uproot & smash & terminate & subdue them speedily in our days. Blessed are You, L·rd, Who smashes the enemies & subdues wicked. (the Heretics)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 26
@@ -2254,7 +2254,7 @@ For the informers the heretics, let there be no hope. And all the wicked, let th
 **עַל** הַצַּדִּיקִים וְעַל הַֽחֲסִידִים, וְעַל שְׁאֵרִית עַמְּךָ בֵּית יִשְׂרָאֵל, וְעַל פְּלֵיטַת בֵּית סֽוֹפְרֵיהֶם, וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ, יֶֽהֱמוּ נָא רַֽחֲמֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ, וְתֵן שָׂכָר טוֹב לְכָל־הַבּֽוֹטְחִים בְּשִׁמְךָ בֶּֽאֱמֶת, וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם. וּלְעוֹלָם לֹא נֵבוֹשׁ כִּי בְךָ בָטָֽחְנוּ, וְעַל חַסְדְּךָ הַגָּדוֹל בֶּֽאֱמֶת נִשְׁעָֽנְנוּ: בָּרוּךְ אַתָּה יוּהוּווּהוּ, מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:
 
 
-Upon the righteous the pious, all the remnant of Your people, the House of Israel, on their elders, on the remnant of the academies of [Torah] sages, upon the righteous converts upon us, awaken, please, Your mercy L·rd, our G·d, give us good reward, to all that have true faith in Your Name, place our lot with them, upon Your great mercy, we truly rely. Blessed are You, L·rd, a support an assurance, for the righteous.
+Upon the righteous & the pious, & all the remnant of Your people, the House of Israel, & on their elders, & on the remnant of the academies of [Torah] sages, & upon the righteous converts & upon us, awaken, please, Your mercy L·rd, our G·d, & give us good reward, to all that have true faith in Your Name, & place our lot with them, & upon Your great mercy, we truly rely. Blessed are You, L·rd, a support & an assurance, for the righteous.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 27
@@ -2265,7 +2265,7 @@ Upon the righteous the pious, all the remnant of Your people, the House of Israe
 **תִּשְׁכּוֹן** בְּתוֹךְ יְרוּשָׁלַֽיִם עִֽירְךָ כַּאֲשֶׁר דִּבַּֽרְתָּ, וְכִסֵּא דָוִד עַבְדְּךָ מְהֵרָה בְּתוֹכָהּ תָּכִין, וּבְנֵה אוֹתָהּ בִּנְיַן עוֹלָם בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, בּוֹנֵה יְרוּשָׁלָיִם:
 
 
-Dwell within Jerusalem Your city, as You spoke about, the throne of David, Your servant, speedily prepare it within it, build it an eternal structure speedily in our days. Blessed are You, L·rd, Who builds Jerusalem.
+Dwell within Jerusalem Your city, as You spoke about, & the throne of David, Your servant, speedily prepare it within it, & build it an eternal structure speedily in our days. Blessed are You, L·rd, Who builds Jerusalem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 28
@@ -2276,7 +2276,7 @@ Dwell within Jerusalem Your city, as You spoke about, the throne of David, Your 
 **אֶת** צֶֽמַח דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִֽיחַ, וְקַרְנוֹ תָּרוּם בִּישֽׁוּעָתֶֽךָ, כִּי לִֽישׁוּעָֽתְךָ קִוִּֽינוּ כָּל־הַיּוֹם: בָּרוּךְ אַתָּה יִהִוִהִ, מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:
 
 
-The offspring of [the Kingship of] David, Your servant, may you speedily cause to blossom, raise his horn (i.e., Power) with Your salvation, for Your salvation, for we hope for look forward to all day. Blessed are You, L·rd, Who causes the horn of salvation to sprout.
+The offspring of [the Kingship of] David, Your servant, may you speedily cause to blossom, & raise his horn (i.e., Power) with Your salvation, for Your salvation, for we hope for & look forward to all day. Blessed are You, L·rd, Who causes the horn of salvation to sprout.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 29
@@ -2287,7 +2287,7 @@ The offspring of [the Kingship of] David, Your servant, may you speedily cause t
 **שְׁמַע** קוֹלֵֽנוּ, יְהֹוָה אֱלֹהֵֽינוּ, אָב הָרַֽחֲמָן, רַחֵם עָלֵֽינוּ, וְקַבֵּל בְּרַֽחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ, כִּי אֵל שׁוֹמֵֽעַ תְּפִלּוֹת וְתַֽחֲנוּנִים אָֽתָּה. וּמִלְּפָנֶֽיךָ מַלְכֵּֽנוּ, רֵיקָם אַל־תְּשִׁיבֵֽנוּ, חָנֵּֽנוּ וַֽעֲנֵֽנוּ וּשְׁמַע תְּפִלָּתֵֽנוּ.
 
 
-Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept with mercy favor our prayers, for You are G·d, Who hears prayers supplications. And from before You, our King, do not send us back empty [handed], grace us [with benevolence], respond to us hear our prayers,...
+Hear our voice L·rd our G·d, merciful Father, have pity & mercy upon us, & accept with mercy & favor our prayers, for You are G·d, Who hears prayers & supplications. And from before You, our King, do not send us back empty [handed], grace us [with benevolence], & respond to us & hear our prayers,...
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 30
@@ -2327,7 +2327,7 @@ Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept 
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וְלִתְפִלָּתָם שְׁעֵה, וְהָשֵׁב הָֽעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ, וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם, מְהֵרָה בְּאַֽהֲבָה תְקַבֵּל בְּרָצוֹן, וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, restore the [divine offering] service to the inner Sanctuary of Your house, the fires [of the offerings] of Israel their prayers speedily lovingly accept with favor, let You continually have satisfaction from the service of Your people Israel.
+Find favor, L·rd, our G·d, in Your people Israel, & to their prayers turn, & restore the [divine offering] service to the inner Sanctuary of Your house, & the fires [of the offerings] of Israel & their prayers speedily lovingly accept with favor, & let You continually have satisfaction from the service of Your people Israel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 34
@@ -2338,7 +2338,7 @@ Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, resto
 בראש חודש ובחול המועד אומרים:
 
 
-(Rosh Hodesh, Intermed. days Passover Sukot say)
+(Rosh Hodesh, Intermed. days Passover & Sukot say)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 35
@@ -2349,7 +2349,7 @@ Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, resto
 אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּֽיעַ וְיֵרָאֶה, וְיֵרָצֶה וְיִשָּׁמַע, וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ, זִכְרוֹן יְרוּשָׁלַֽיִם עִירָךְ, וְזִכְרוֹן מָשִֽׁיחַ בֶּן־דָּוִד עַבְדָּךְ, וְזִכְרוֹן כָּל־עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ, לִפְלֵיטָה, לְטוֹבָה, לְחֵן, לְחֶֽסֶד וּלְרַחֲמִים, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, בְּיוֹם
 
 
-Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor, be heard, be considered, be remembered our remembrance, the remembrance of our Patriarchs, the remembrance of Jerusalem, Your city, the remembrance of the Messiah, the son of David, Your servant, the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, mercy, for a good life, on this day of
+Our G·d, & G·d of Our forefathers, may it rise, & come, arrive, appear, find favor, & be heard, & be considered, & be remembered & our remembrance, & the remembrance of our Patriarchs, & the remembrance of Jerusalem, Your city, & the remembrance of the Messiah, the son of David, Your servant, & the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, & mercy, for a good life, on this day of
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 36
@@ -2393,7 +2393,7 @@ Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor
 לְרַחֵם בּוֹ עָלֵֽינוּ וּלְהוֹשִׁיעֵֽנוּ. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה, וּפָקְדֵֽנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים טוֹבִים, בִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּֽנוּ, וַחֲמוֹל וְרַחֵם עָלֵֽינוּ, וְהוֹשִׁיעֵֽנוּ כִּי אֵלֶֽיךָ עֵינֵֽינוּ, כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
-to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on it for good, consider us on it with blessing, deliver us on it for good life, With a pronouncement of deliverance mercy. Take pity be gracious to us, have mercy be compassionate with us save us for upon You are our eyes turned, For You are G·d, King, gracious compassionate.
+to have mercy on it (this day) upon us & to save us. Remember L·rd, our G·d, on it for good, & consider us on it with blessing, & deliver us on it for good life, With a pronouncement of deliverance & mercy. Take pity & be gracious to us, & have mercy & be compassionate with us & save us for upon You are our eyes turned, For You are G·d, King, gracious & compassionate.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 40
@@ -2404,7 +2404,7 @@ to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on 
 **וְאַתָּה** בְּרַֽחֲמֶֽיךָ הָרַבִּים, תַּחְפֹּץ בָּֽנוּ וְתִרְצֵֽנוּ, וְתֶֽחֱזֶֽינָה עֵינֵֽינוּ בְּשֽׁוּבְךָ לְצִיּוֹן בְּרַֽחֲמִים: בָּרוּךְ אַתָּה יִהִוִהִ, הַמַּֽחֲזִיר שְׁכִֽינָתוֹ לְצִיּוֹן:
 
 
-And You, with Your great compassion, desire us let us be dear, may our eyes see Your return to Zion with compassion. Bless You, L·rd, Who returns His Divine Presence to Zion.
+And You, with Your great compassion, desire us & let us be dear, & may our eyes see Your return to Zion with compassion. Bless You, L·rd, Who returns His Divine Presence to Zion.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 41
@@ -2426,7 +2426,7 @@ And You, with Your great compassion, desire us let us be dear, may our eyes see 
 **מוֹדִים** אֲנַֽחְנוּ לָךְ, שֶׁאַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ לְעוֹלָם וָעֶד, צוּרֵֽנוּ צוּר חַיֵּֽינוּ וּמָגֵן יִשְׁעֵֽנוּ אַתָּה הוּא, לְדוֹר וָדוֹר נוֹדֶה לְךָ וּנְסַפֵּר תְּהִלָּתֶֽךָ, עַל חַיֵּֽינוּ הַמְּסוּרִים בְּיָדֶֽךָ, וְעַל נִשְׁמוֹתֵֽינוּ הַפְּקוּדוֹת לָךְ, וְעַל נִסֶּֽיךָ שֶׁבְּכָל־יוֹם עִמָּֽנוּ, וְעַל נִפְלְאוֹתֶֽיךָ וְטֽוֹבוֹתֶֽיךָ שֶׁבְּכָל־עֵת, עֶֽרֶב וָבֹֽקֶר וְצָֽהֳרָֽיִם. הַטּוֹב, כִּי לֹא כָלוּ רַחֲמֶֽיךָ, הַמְּרַחֵם, כִּי לֹא תַֽמּוּ חֲסָדֶֽיךָ, כִּי מֵֽעוֹלָם קִוִּֽינוּ לָךְ:
 
 
-We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our fathers forever, our Rock, the Rock of our lives You are He Who is a Shield of salvation. For each every generation, we will thank You will relate Your praise, upon our lives that are placed in Your Hands, upon our souls, that are entrusted in Your hands (when we sleep), upon Your miracles that all day are with us, all Your wonders goodness at all times, at night, morning afternoon. The Good [One], for Your mercy never ends, The Merciful [One are You], for Your loving-kindness never ceases, forever we have hope in You.
+We are grateful to You, that You are He Who is the L·rd, our G·d, & G·d of our fathers forever, & our Rock, the Rock of our lives & You are He Who is a Shield of salvation. For each & every generation, we will thank You & will relate Your praise, upon our lives that are placed in Your Hands, & upon our souls, that are entrusted in Your hands (when we sleep), & upon Your miracles that all day are with us, & all Your wonders & goodness at all times, at night, & morning & afternoon. The Good [One], for Your mercy never ends, The Merciful [One are You], for Your loving-kindness never ceases, forever we have hope in You.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 43
@@ -2461,7 +2461,7 @@ We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our 
 בחנוכה ופורים אומרים:
 
 
-*(Al HaNissim) (on Purim Hanuka an extra prayer is added here)
+*(Al HaNissim) (on Purim & Hanuka an extra prayer is added here)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 47
@@ -2496,7 +2496,7 @@ We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our 
 **וְעַל** כֻּלָּם יִתְבָּרַךְ, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, תָּמִיד, שִׁמְךָ מַלְכֵּֽנוּ, לְעוֹלָם וָעֶד. וְכָל־הַחַיִּים יוֹדֽוּךָ סֶּֽלָה: בעשרת ימי תשובה אומרים: וּכְתֹב לְחַיִּים טוֹבִים כָּל בְּנֵי בְרִיתֶךָ. וִֽיהַֽלְלוּ וִֽיבָֽרְכוּ אֶת־שִׁמְךָ הַגָּדוֹל בֶּֽאֱמֶת לְעוֹלָם כִּי טוֹב, הָאֵל יְשֽׁוּעָתֵֽנוּ וְעֶזְרָתֵֽנוּ סֶֽלָה, הָאֵל הַטּוֹב: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, הַטּוֹב שִׁמְךָ וּלְךָ נָאֶה לְהוֹדוֹת:
 
 
-Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) always, Your Name, our King, forever ever all the living will praise You evermore. And they will praise, they will bless Your Great Name truely, constantly, for It is good, the G·d of our Salvation our Assistance, the Good G·d. Blessed are You L·rd, the Good, Your Name You are befitting to give thanks.
+Upon all of these, You are Blessed, You are Exalted & Uplifted (in our mouths) always, Your Name, our King, forever & ever & all the living will praise You evermore. And they will praise, & they will bless Your Great Name truely, constantly, for It is good, the G·d of our Salvation & our Assistance, the Good G·d. Blessed are You L·rd, the Good, Your Name & You are befitting to give thanks.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 51
@@ -2671,7 +2671,7 @@ Master of the worlds, we have done what You have decreed upon us. You [should th
 **שִׂים** שָׁלוֹם טוֹבָה וּבְרָכָה, חַיִּים חֵן וָחֶֽסֶד וְרַֽחֲמִים, עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּֽךָ. וּבָֽרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרָה וְחַיִּים, אַֽהֲבָה וָחֶֽסֶד, צְדָקָה וְרַֽחֲמִים, בְּרָכָה וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָֽרְכֵֽנוּ וּלְבָרֵךְ אֶת־כָּל־עַמְּךָ יִשְׂרָאֵל, בְּרֹב עֹז וְשָׁלוֹם: בעשרת ימי תשובה אומרים: וּבְסֵפֶר חַיִּים, בְּרָכָה וְשָׁלוֹם, וּפַרְנָסָה טוֹבָה וִישׁוּעָה וְנֶחָמָה, וּגְזֵרוֹת טוֹבוֹת, נִזָּכֵר וְנִכָּתֵב לְפָנֶיךָ, אֲנַחְנוּ וְכָל עַמְּךָ בֵּית יִשְׂרָאֵל, לְחַיִּים טוֹבִים וּלְשָׁלוֹם. בָּרוּךְ אַתָּה יוּהוּווּהוּ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם. אָמֵן:
 
 
-Establish peace, good, blessing, life, grace kindness, compassion upon us upon all Israel, Your Nation, bless us our Father all of us together with the light of Your countenance, For with the light of Your countenance, You gave us, L·rd, our G·d, Torah Life, Love Kindness, Righteousness Compassion, Blessing Peace, it is Good in Your eyes to bless us, to bless all Your people Israel, with great force peace. Blessed are You L·rd, Who Blesses His people of Israel with Peace. Amen.
+Establish peace, good, & blessing, life, grace & kindness, & compassion upon us & upon all Israel, Your Nation, & bless us our Father all of us together with the light of Your countenance, For with the light of Your countenance, You gave us, L·rd, our G·d, Torah & Life, Love & Kindness, Righteousness & Compassion, Blessing & Peace, & it is Good in Your eyes to bless us, & to bless all Your people Israel, with great force & peace. Blessed are You L·rd, Who Blesses His people of Israel with Peace. Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 67
@@ -2682,7 +2682,7 @@ Establish peace, good, blessing, life, grace kindness, compassion upon us upon a
 **יִֽהְי֥וּ** לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
-May they find favor, the words of my mouth the thoughts of my heart, before You, L·rd, my Rock my Redeemer.
+May they find favor, the words of my mouth & the thoughts of my heart, before You, L·rd, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 68
@@ -2693,7 +2693,7 @@ May they find favor, the words of my mouth the thoughts of my heart, before You,
 **אֱלֹהַי**, נְצֹר לְשׁוֹנִי מֵרָע וְשִׂפְתוֹתַי מִדַּבֵּר מִרְמָה, וְלִמְקַלְלַי נַפְשִׁי תִדֹּם, וְנַפְשִׁי כֶּֽעָפָר לַכֹּל תִּֽהְיֶה, פְּתַח לִבִּי בְּתוֹרָתֶֽךָ, וְאַחֲרֵי מִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכָל־הַקָּמִים עָלַי לְרָעָה, מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחְשְׁבוֹתָם. יִֽהְי֗וּ כְּמֹ֥ץ לִפְנֵי־ר֑וּחַ וּמַלְאַ֖ךְ יְהֹוָ֣ה דּוֹחֶֽה. קַבֵּל רִנַּת עַמֶּךָ. שַׂגְּבֵנוּ טַהֲרֵנוּ נוֹרָא. עֲשֵׂה לְמַֽעַן שְׁמָךְ, עֲשֵׂה לְמַֽעַן יְמִינָךְ, עֲשֵׂה לְמַֽעַן תּֽוֹרָתָךְ, עֲשֵׂה לְמַֽעַן קְדֻשָּׁתָךְ.
 
 
-My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those that curse me, let my soul be silent. And let my soul be like the dust to all. Open my heart to Your Torah, after Your Mitzvot (commandments) let my soul pursue, all that rise against me for bad, quickly nullify their counsel ruin their thoughts. Do [it] for the sake of Your Name, do [it] for the sake of Your right (mercy), do [it] for the sake of Your Torah, do [it] for the sake of Your Holiness. For the sake of refraining Your beloved (Israel, from sufferance), Your right (mercy) Deliver [us], answer us.
+My G·d! Guard my tongue from Bad, & my lips from [speaking] deceit. And those that curse me, let my soul be silent. And let my soul be like the dust to all. Open my heart to Your Torah, & after Your Mitzvot (commandments) let my soul pursue, & all that rise against me for bad, quickly nullify their counsel & ruin their thoughts. Do [it] for the sake of Your Name, do [it] for the sake of Your right (mercy), do [it] for the sake of Your Torah, do [it] for the sake of Your Holiness. For the sake of refraining Your beloved (Israel, from sufferance), Your right (mercy) Deliver [us], & answer us.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 69
@@ -2715,7 +2715,7 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 יְהִי רָצוֹן מִלְּפָנֶיךָ, יְהֹוָה אֱלהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתִתֶּן לָֽנוּ חַיִּים אֲרוּכִים, חַיִּים שֶׁל שָׁלוֹם, חַיִּים שֶׁל טוֹבָה, חַיִּים שֶׁל בְּרָכָה, חַיִּים שֶׁל פַּרְנָסָה, חַיִּים שֶׁל חִלּוּץ עֲצָמוֹת, חַיִּים שֶׁיֵשׁ בָּהֶם יִרְאַת חֵטְא, חַיִּים שֶׁאֵין בָּהֶם בּוּשָׁה וּכְלִמָּה, חַיִּים שֶׁל עֹֽשֶׁר וְכָבוֹד, חַיִּים שֶׁתְּהֵא בָֽנוּ אַהֲבַת תּוֹרָה וְיִרְאַת שָׁמַֽיִם, חַיִּים שֶׁתְּמַּלֵא אֶת־כָל־מִשְׁאֲלוֹת לִבֵּֽנוּ לְטוֹבָה:
 
 
-May they find favor [from You] - the saying of my mouth the reflections of my heart before You, my L·rd, my Rock my Redeemer.
+May they find favor [from You] - the saying of my mouth & the reflections of my heart before You, my L·rd, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 71
@@ -2726,7 +2726,7 @@ May they find favor [from You] - the saying of my mouth the reflections of my he
 **עֹשֶׂה** שָׁלוֹם בעשרת ימי תשובה אומר: הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ, וְעַל כָּל־עַמּוֹ יִשְׂרָאֵל, וְאִמְרוּ אָמֵן:
 
 
-He Who makes peace from the heights, may He with His compassion, make peace upon us all His people Israel, [Let us] say, Amen.
+He Who makes peace from the heights, may He with His compassion, make peace upon us & all His people Israel, & [Let us] say, Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 72
@@ -2814,7 +2814,7 @@ Our Father, Our King, Renew for us a Good Year
 אָבִינוּ מַלְכֵּנוּ בַּטֵּל מֵעָלֵינוּ כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת:
 
 
-Our Father, Our King nullify from us all All Evil Hard Decrees
+Our Father, Our King nullify from us all All Evil & Hard Decrees
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 80
@@ -2847,7 +2847,7 @@ Our Father, Our King, overturn the counsel of our enemies
 אָבִינוּ מַלְכֵּנוּ כַּלֵּה כָּל צַר וּמַשְׂטִין מֵעָלֵינוּ:
 
 
-Our Father, Our King – extinguish all pain accusations against us
+Our Father, Our King – extinguish all pain & accusations against us
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 83
@@ -2979,7 +2979,7 @@ Our Father, Our King, inscribe us in the book of the straight and simple
 אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר פַּרְנָסָה וְכַלְכָּלָה טוֹבָה:
 
 
-Our Father, Our King, inscribe us in the book of good income sustenance
+Our Father, Our King, inscribe us in the book of good income & sustenance
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 95
@@ -2990,7 +2990,7 @@ Our Father, Our King, inscribe us in the book of good income sustenance
 אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר מְחִילָה וּסְלִיחָה וְכַפָּרָה:
 
 
-Our Father, Our King, inscribe us in the book of forgiveness, pardon atonement
+Our Father, Our King, inscribe us in the book of forgiveness, pardon & atonement
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 96
@@ -3001,7 +3001,7 @@ Our Father, Our King, inscribe us in the book of forgiveness, pardon atonement
 אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר גְּאֻלָּה וִישׁוּעָה:
 
 
-Our Father, Our King inscribe us in the book of redemption salvation
+Our Father, Our King inscribe us in the book of redemption & salvation
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 97
@@ -3078,7 +3078,7 @@ Our Father, Our King, return us to complete repentance before You
 אָבִינוּ מַלְכֵּנוּ שְׁמַע קוֹלֵנוּ חוּס וְרַחֵם עָלֵינוּ:
 
 
-Our Father, Our King, listen to our voice [of prayer] have pity be merciful upon us
+Our Father, Our King, listen to our voice [of prayer] & have pity & be merciful upon us
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 104
@@ -3151,7 +3151,7 @@ Our Father, Our King, do not return us empty-[handed] before You
 **אָנָּא** יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. תָּבֹא לְפָנֶיךָ תְּפִלָּתֵנוּ. וְאַל־תִּתְעַלַּם מַלְכֵּנוּ מִתְּחִנָּתֵנוּ. שֶׁאֵין אֲנַחְנוּ עַזֵּי פָנִים וּקְשֵׁי עֹרֶף לוֹמַר לְפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ צַדִּיקִים אֲנַחְנוּ וְלֹא חָטָאנוּ. אֲבָל חָטָאנוּ. עָוִינוּ. פָּשַׁעְנוּ. אֲנַחְנוּ וַאֲבוֹתֵינוּ וְאַנְשֵׁי בֵיתֵנוּ: **אָ**שַׁמְנוּ. **בָּ**גַדְנוּ. **גָּ**זַלְנוּ. **דִּ**בַּרְנוּ דֹפִי וְלָשׁוֹן הָרָע. **הֶ**עֱוִינוּ. **וְ**הִרְשַׁעְנוּ. **זַ**דְנוּ. **חָ**מַסְנוּ. **טָ**פַלְנוּ שֶׁקֶר וּמִרְמָה. **יָ**עַצְנוּ עֵצוֹת רָעוֹת. **כִּ**זַּבְנוּ. כָּעַסְנוּ. **לַ**צְנוּ. **מָ**רַדְנוּ. מָרִינוּ דְבָרֶיךָ. **נִ**אַצְנוּ. נִאַפְנוּ. **סָ**רַרְנוּ. **עָ**וִינוּ. **פָּ**שַׁעְנוּ. פָּגַמְנוּ. **צָ**רַרְנוּ. צִעַרְנוּ אָב וָאֵם. **קִ**שִּׁינוּ עֹרֶף. **רָ**שַׁעְנוּ. **שִׁ**חַתְנוּ. **תִּ**עַבְנוּ. תָּעִינוּ וְתִעֲתַעְנוּ. וְסַרְנוּ מִמִּצְוֹתֶיךָ וּמִמִּשְׁפָּטֶיךָ הַטּוֹבִים וְלֹא שָׁוָה לָנוּ. וְאַתָּה צַדִּיק עַל־כָּל־הַבָּא עָלֵינוּ. כִּי אֱמֶת עָשִׂיתָ. וַאֲנַחְנוּ הִרְשָׁעְנוּ:
 
 
-Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before You do not conceal Yourself, Our King, from our supplications. For we are not brazen faced stiff necked to say before You, L·rd, our G-d G-d of our Fathers – we are righteous and we have not sinned. Rather we have sinned, we have been crooked and transgressed – we and our fathers and the people of our household. We were guilty. We Rebelled. We Stole. We spoke slander and evil speech. We caused iniquity, We caused evil. We did intentional bad. We did violence. We accused falsely and deceitfully. We provided bad advice. We spoke falsity. We became angry. We mocked. We rebelled. We rebelled against your word. We provoked. We committed adultery. We left the path. We transgressed deliberately. We damaged. We caused pain. We caused pain to our father and mother. We were stiff necked. We were evil. We destroyed. We did despicable things. We made people err. We left Your Commandments and Your good laws they were not worthy of us. And You are righteous on everything that happens to us – for You did truth and we acted wickedly.
+Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before You & do not conceal Yourself, Our King, from our supplications. For we are not brazen faced & stiff necked to say before You, L·rd, our G-d & G-d of our Fathers – we are righteous and we have not sinned. Rather we have sinned, we have been crooked and transgressed – we and our fathers and the people of our household. We were guilty. We Rebelled. We Stole. We spoke slander and evil speech. We caused iniquity, We caused evil. We did intentional bad. We did violence. We accused falsely and deceitfully. We provided bad advice. We spoke falsity. We became angry. We mocked. We rebelled. We rebelled against your word. We provoked. We committed adultery. We left the path. We transgressed deliberately. We damaged. We caused pain. We caused pain to our father and mother. We were stiff necked. We were evil. We destroyed. We did despicable things. We made people err. We left Your Commandments and Your good laws & they were not worthy of us. And You are righteous on everything that happens to us – for You did truth and we acted wickedly.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 3
@@ -3162,7 +3162,7 @@ Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before Yo
 **אֵל** אֶרֶךְ אַפַּיִם אַתָּה וּבַעַל הָרַחֲמִים. גְּדֻלַּת רַחֲמֶיךָ וַחֲסָדֶיךָ הוֹדַעְתָּ לֶעָנָו מִקֶּדֶם. וְכֵן כָּתוּב בְּתוֹרָתָךְ. וַיֵּ֤רֶד יְהֹוָה֙ בֶּֽעָנָ֔ן וַיִּתְיַצֵּ֥ב עִמּ֖וֹ שָׁ֑ם וַיִּקְרָ֥א בְשֵׁ֖ם יְהֹוָֽה: וְשָׁם נֶאֱמַר:
 
 
-G·d, long to anger You are and a Master of mercy. The Greatness of Your mercifulness and kindness recall today for Your beloved seed, like You told the humble one [Moshe / Moses] from old. And also it is written in Your Torah: “And the L·rd descended in a cloud stood with him [Moshe/ Moses] there [in the tent of meeting]. And he called out with name – L·rd – and there it is said:...
+G·d, long to anger You are and a Master of mercy. The Greatness of Your mercifulness and kindness recall today for Your beloved seed, like You told the humble one [Moshe / Moses] from old. And also it is written in Your Torah: “And the L·rd descended in a cloud & stood with him [Moshe/ Moses] there [in the tent of meeting]. And he called out with name – L·rd – and there it is said:...
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 4
@@ -3173,7 +3173,7 @@ G·d, long to anger You are and a Master of mercy. The Greatness of Your mercifu
 **וַיַּעֲבֹ֨ר** יְהֹוָ֥ה ׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהֹוָ֣ה ׀ יְהֹוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃ נֹצֵ֥ר‏ חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙:
 
 
-And the L·rd passed by before him [Moshe] and he called: L·rd, L·rd – 1) G·d 2) Merciful 3) Gracious, 4) Long 5) to anger and 6) Great in Kindness 7) and Truth. 8) His Kindness is faithful 9) for thousands [of generations] 10) He bears iniquity, 11) and sin 12) and transgression 13) and absolves [those who repent].
+And the L·rd passed by before him [Moshe] and he called: L·rd, L·rd – 1) G·d 2) Merciful & 3) Gracious, 4) Long 5) to anger and 6) Great in Kindness 7) and Truth. 8) His Kindness is faithful 9) for thousands [of generations] 10) He bears iniquity, 11) and sin 12) and transgression 13) and absolves [those who repent].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 5
@@ -3184,7 +3184,7 @@ And the L·rd passed by before him [Moshe] and he called: L·rd, L·rd – 1) G�
 **רַחוּם וְחַנּוּן** חָטָאנוּ לְפָנֶיךָ רַחֵם עָלֵינוּ וְהושִׁיעֵנוּ:
 
 
-Merciful Gracious One, We sinned before you – have mercy upon us and save us.
+Merciful & Gracious One, We sinned before you – have mercy upon us and save us.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 6
@@ -3207,7 +3207,7 @@ Merciful Gracious One, We sinned before you – have mercy upon us and save us.
 וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל עֲוֺנֹתָֽיו׃
 
 
-[A Psalm] by David – To You L·rd do I lift my soul. My G·d I have faith in You – Don't let me be embarrassed or let my enemies exult. Also all who have faith – let them not be embarrassed, let the enemies be embarrassed for naught. Let me understand me your ways L·rd and teach me your paths. Guide me in your truth and teach [it to] me – for You are the G·d of my salvation – in You I have faith all day. Remember Your mercy – L·rd – and Your kindness – for they are eternal. The sins of my youth and transgressions do not recall because of your kindness You remember me because of Your goodness. Good justare You L·rd – therefor You show sinners the [proper] path. You guide the humble with justice and You teach the humble his way. All the paths of the L·rd are kindness truth to those faithful to His covenant testimonies. For the sake of Your name L·rd – forgive my transgressions – for they are many. Who is this man that fears the L·rd – You lead him on the select path. His soul depends on good and his seed will inherit the land. The foundation of the L·rd is for those who fear Him and His covenant is for those that accept them. My eyes are constantly towards the L·rd – for he brings me out of the net on my feet. Turn to me and have grace upon me for I am unique and needy [person]. The sufferings of my heart have widened – from their pains You took me out. Observe my poverty and effort remove all my sins. Observe my enemies, for they have increased. And with a violent hate did they despise me. Guard my soul and save me don't make me embarrassed for I place my trust in You. Simple and just You formed me – thus I put my trust in You. Redeem G·d Yisrael from all who cause them pain. And He will redeem Yisrael from all its sins:
+[A Psalm] by David – To You L·rd do I lift my soul. My G·d I have faith in You – Don't let me be embarrassed or let my enemies exult. Also all who have faith – let them not be embarrassed, let the enemies be embarrassed for naught. Let me understand me your ways L·rd and teach me your paths. Guide me in your truth and teach [it to] me – for You are the G·d of my salvation – in You I have faith all day. Remember Your mercy – L·rd – and Your kindness – for they are eternal. The sins of my youth and transgressions do not recall because of your kindness You remember me because of Your goodness. Good & justare You L·rd – therefor You show sinners the [proper] path. You guide the humble with justice and You teach the humble his way. All the paths of the L·rd are kindness & truth to those faithful to His covenant & testimonies. For the sake of Your name L·rd – forgive my transgressions – for they are many. Who is this man that fears the L·rd – You lead him on the select path. His soul depends on good and his seed will inherit the land. The foundation of the L·rd is for those who fear Him and His covenant is for those that accept them. My eyes are constantly towards the L·rd – for he brings me out of the net on my feet. Turn to me and have grace upon me for I am unique and needy [person]. The sufferings of my heart have widened – from their pains You took me out. Observe my poverty and effort & remove all my sins. Observe my enemies, for they have increased. And with a violent hate did they despise me. Guard my soul and save me don't make me embarrassed for I place my trust in You. Simple and just You formed me – thus I put my trust in You. Redeem G·d Yisrael from all who cause them pain. And He will redeem Yisrael from all its sins:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 8
@@ -3648,7 +3648,7 @@ Happy are those that dwell in Your house, they will yet praise You forever. Happ
 **תְּהִלָּ֗ה לְדָ֫וִ֥ד** (תהילים קמ״ה:א׳-ב׳) אֲרוֹמִמְךָ֣ אֱלוֹהַ֣י הַמֶּ֑לֶךְ וַאֲבָרְכָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃ בְּכָל־י֥וֹם אֲבָֽרְכֶ֑ךָּ וַאֲהַֽלְלָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃ גָּ֘ד֤וֹל יְהֹוָ֣ה וּמְהֻלָּ֣ל מְאֹ֑ד וְ֝לִגְדֻלָּת֗וֹ אֵ֣ין חֵֽקֶר׃ דּ֣וֹר לְ֭דוֹר יְשַׁבַּ֣ח מַעֲשֶׂ֑יךָ וּגְב֖וּרֹתֶ֣יךָ יַגִּֽידוּ׃ הֲ֭דַר כְּב֣וֹד הוֹדֶ֑ךָ וְדִבְרֵ֖י נִפְלְאֹתֶ֣יךָ אָשִֽׂיחָה׃ וֶעֱז֣וּז נֽוֹרְאֹתֶ֣יךָ יֹאמֵ֑רוּ וגדלותיך [וּגְדֻלָּתְךָ֥] אֲסַפְּרֶֽנָּה׃ זֵ֣כֶר רַב־טוּבְךָ֣ יַבִּ֑יעוּ וְצִדְקָתְךָ֥ יְרַנֵּֽנוּ׃ חַנּ֣וּן וְרַח֣וּם יְהֹוָ֑ה אֶ֥רֶךְ אַ֝פַּ֗יִם וּגְדׇל־חָֽסֶד׃ טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃ יוֹד֣וּךָ יְ֭הֹוָה כׇּל־מַעֲשֶׂ֑יךָ וַ֝חֲסִידֶ֗יךָ יְבָרְכֽוּכָה׃ כְּב֣וֹד מַלְכוּתְךָ֣ יֹאמֵ֑רוּ וּגְבוּרָתְךָ֥ יְדַבֵּֽרוּ׃ לְהוֹדִ֤יעַ ׀ לִבְנֵ֣י הָ֭אָדָם גְּבוּרֹתָ֑יו וּ֝כְב֗וֹד הֲדַ֣ר מַלְכוּתֽוֹ׃ מַֽלְכוּתְךָ֗ מַלְכ֥וּת כׇּל־עֹלָמִ֑ים וּ֝מֶֽמְשַׁלְתְּךָ֗ בְּכׇל־דּ֥וֹר וָדֹֽר׃ סוֹמֵ֣ךְ יְ֭הֹוָה לְכׇל־הַנֹּפְלִ֑ים וְ֝זוֹקֵ֗ף לְכׇל־הַכְּפוּפִֽים׃ עֵֽינֵי־כֹ֭ל אֵלֶ֣יךָ יְשַׂבֵּ֑רוּ וְאַתָּ֤ה נֽוֹתֵן־לָהֶ֖ם אֶת־אׇכְלָ֣ם בְּעִתּֽוֹ׃ פּוֹתֵ֥חַ אֶת־יָדֶ֑ךָ וּמַשְׂבִּ֖יעַ לְכׇל־חַ֣י רָצֽוֹן׃ צַדִּ֣יק יְ֭הֹוָה בְּכׇל־דְּרָכָ֑יו וְ֝חָסִ֗יד בְּכׇל־מַעֲשָֽׂיו׃ קָר֣וֹב יְ֭הֹוָה לְכׇל־קֹרְאָ֑יו לְכֹ֤ל אֲשֶׁ֖ר יִקְרָאֻ֣הוּ בֶֽאֱמֶֽת׃ רְצוֹן־יְרֵאָ֥יו יַעֲשֶׂ֑ה וְֽאֶת־שַׁוְעָתָ֥ם יִ֝שְׁמַ֗ע וְיוֹשִׁיעֵֽם׃ שׁוֹמֵ֣ר יְ֭הֹוָה אֶת־כׇּל־אֹהֲבָ֑יו וְאֵ֖ת כׇּל־הָרְשָׁעִ֣ים יַשְׁמִֽיד׃ תְּהִלַּ֥ת יְהֹוָ֗ה יְֽדַבֶּ֫ר פִּ֥י וִיבָרֵ֣ךְ כׇּל־בָּ֭שָׂר שֵׁ֥ם קׇדְשׁ֗וֹ לְעוֹלָ֥ם וָעֶֽד׃ וַאֲנַ֤חְנוּ ׀ נְבָ֘רֵ֤ךְ יָ֗הּ מֵעַתָּ֥ה וְעַד־עוֹלָ֗ם הַֽלְלוּיָֽהּ׃
 
 
-A praise of David, I will exalt You my G·d, the King, I will bless Your Name forever ever. Every day I will bless you, I will laud Your Name forever ever. Great is the L·rd He is greatly lauded, His Greatness is unfathomable. Generation to generation will praise Your deeds, Your mighty acts they will relate. The splendorous glory of Your Majesty Your wondrous acts I shall discuss. And the might of Your awesome acts they will speak Your greatness, I will relate. A recollection of Your great goodness they will express Your righteousness they will sing. Gracious Merciful is the L·rd, Slow-to anger Great in kindness. The L·rd is good to all His Mercies are on all His works. All Your works shall thank You, L·rd, Your pious ones shall bless You. Of the glory of Your Kingdom they will relate, Your Might they shall speak. To inform human beings of Your Mighty acts of the glorious Majesty of His Kingdom. Your Kingship is Kingship of all worlds Your dominion is for all generations. The L·rd supports all those who fall, He straightens all who are bent over. The eyes of all are [looking] upon You for hope, You provide them their food in the proper time. * You open Your hand, You satisfy all the living's wants. Righteous is the L·rd in all His ways, Pious in all His deeds. The L·rd is close to all who call Him, to all that call upon Him with sincerity. The will of those that fear Him He will do, their cries He will hear save them. The L·rd protects all who love Him, all of the wicked He will destroy. Praise of the L·rd will my mouth speak, all flesh shall bless His holy Name for ever ever. And we will bless G·d from now to eternity. [Let us all] Praise G·d!
+A praise of David, I will exalt You my G·d, the King, & I will bless Your Name forever & ever. Every day I will bless you, & I will laud Your Name forever & ever. Great is the L·rd & He is greatly lauded, & His Greatness is unfathomable. Generation to generation will praise Your deeds, & Your mighty acts they will relate. The splendorous glory of Your Majesty & Your wondrous acts I shall discuss. And the might of Your awesome acts they will speak & Your greatness, I will relate. A recollection of Your great goodness they will express & Your righteousness they will sing. Gracious & Merciful is the L·rd, Slow-to anger & Great in kindness. The L·rd is good to all & His Mercies are on all His works. All Your works shall thank You, L·rd, & Your pious ones shall bless You. Of the glory of Your Kingdom they will relate, & Your Might they shall speak. To inform human beings of Your Mighty acts & of the glorious Majesty of His Kingdom. Your Kingship is Kingship of all worlds & Your dominion is for all generations. The L·rd supports all those who fall, & He straightens all who are bent over. The eyes of all are [looking] upon You for hope, & You provide them their food in the proper time. * You open Your hand, & You satisfy all the living's wants. Righteous is the L·rd in all His ways, & Pious in all His deeds. The L·rd is close to all who call Him, to all that call upon Him with sincerity. The will of those that fear Him He will do, & their cries He will hear & save them. The L·rd protects all who love Him, & all of the wicked He will destroy. Praise of the L·rd will my mouth speak, & all flesh shall bless His holy Name for ever & ever. And we will bless G·d from now to eternity. [Let us all] Praise G·d!
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Ashrei 5
@@ -4107,7 +4107,7 @@ You are the L·rd, Our G·d, that our Forefathers burned before You the incense 
 **וַיֹּ֩אמֶר֩** יְהֹוָ֨ה אֶל־מֹשֶׁ֜ה קַח־לְךָ֣ סַמִּ֗ים נָטָ֤ף ׀ וּשְׁחֵ֙לֶת֙ וְחֶלְבְּנָ֔ה סַמִּ֖ים וּלְבֹנָ֣ה זַכָּ֑ה בַּ֥ד בְּבַ֖ד יִהְיֶֽה׃ וְעָשִׂ֤יתָ אֹתָהּ֙ קְטֹ֔רֶת רֹ֖קַח מַעֲשֵׂ֣ה רוֹקֵ֑חַ מְמֻלָּ֖ח טָה֥וֹר קֹֽדֶשׁ׃ וְשָֽׁחַקְתָּ֣ מִמֶּ֘נָּה֮ הָדֵק֒ וְנָתַתָּ֨ה מִמֶּ֜נָּה לִפְנֵ֤י הָעֵדֻת֙ בְּאֹ֣הֶל מוֹעֵ֔ד אֲשֶׁ֛ר אִוָּעֵ֥ד לְךָ֖ שָׁ֑מָּה קֹ֥דֶשׁ קׇֽדָשִׁ֖ים תִּהְיֶ֥ה לָכֶֽם׃ וְנֶאֱמַר: וְהִקְטִ֥יר עָלָ֛יו אַהֲרֹ֖ן קְטֹ֣רֶת סַמִּ֑ים בַּבֹּ֣קֶר בַּבֹּ֗קֶר בְּהֵיטִיב֛וֹ אֶת־הַנֵּרֹ֖ת יַקְטִירֶֽנָּה: וּבְהַעֲלֹ֨ת אַהֲרֹ֧ן אֶת־הַנֵּרֹ֛ת בֵּ֥ין הָעַרְבַּ֖יִם יַקְטִירֶ֑נָּה קְטֹ֧רֶת תָּמִ֛יד לִפְנֵ֥י יְהֹוָ֖ה לְדֹרֹתֵיכֶֽם:
 
 
-And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / onycha / Sh-h'elet galbanum / H'elbona, spices pure frankincense / Levona – each shall be of equal weight. And you shall prepare it (the spices) as incense – a compound, the work of a spice mixer, blended (or salted) pure holy. And you shall grind from it very well, and you shall take from it, before the [tent of] testimony – in the Tent of Meeting - that I shall meet with you there – holy, holy it shall be for you. And it says – and Aharon shall offer as incense, the incense spices each every morning when he cleans the lamps he shall offer it. And when Aharon Ascends, he shall offer the incense – a regular incense offering before the L·rd – throughout your generations.
+And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / & onycha / Sh-h'elet & galbanum / H'elbona, spices & pure frankincense / Levona – each shall be of equal weight. And you shall prepare it (the spices) as incense – a compound, the work of a spice mixer, blended (or salted) pure & holy. And you shall grind from it very well, and you shall take from it, before the [tent of] testimony – in the Tent of Meeting - that I shall meet with you there – holy, holy it shall be for you. And it says – and Aharon shall offer as incense, the incense spices each & every morning when he cleans the lamps he shall offer it. And when Aharon Ascends, he shall offer the incense – a regular incense offering before the L·rd – throughout your generations.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 7
@@ -4118,7 +4118,7 @@ And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / o
 **תָּנוּ** רַבָּנָן: פִּטּוּם הַקְּטֹֽרֶת כֵּיצַד? שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וּשְׁמוֹנָה מָנִים הָיוּ בָהּ. שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וַֽחֲמִשָּׁה כְּמִנְיַן יְמוֹת הַחַמָּה, מָנֶה בְּכָל־יוֹם, מַֽחֲצִיתוֹ בַּבֹּֽקֶר וּמַֽחֲצִיתוֹ בָּעֶרֶב. וּשְׁלֹשָׁה מָנִים יְתֵרִים, שֶׁמֵּהֶם מַכְנִיס כֹּהֵן גָּדוֹל, וְנוֹטֵל מֵהֶם מְלֹא חָפְנָיו בְּיוֹם הַכִּפּוּרִים, וּמַֽחֲזִירָן לְמַכְתֶּֽשֶׁת בְּעֶֽרֶב יוֹם הַכִּפּוּרִים, כְּדֵי לְקַיֵּם מִצְוַת דַקָּה מִן הַדַּקָּה. וְאַחַד־עָשָׂר סַמָּנִים הָיוּ בָהּ, וְאֵֽלּוּ הֵן:
 
 
-Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred Sixty-eight Maneh (a measure) was in it – 365 [maneh] – like the count of the days of the solar year. One Maneh daily – half in the morning and half in the evening and the three extra maneh – where those of which the Chief Kohen entered [the holy of holies] and took from them a full palm-full on the Yom Kippur – he would return them to the grinder on the eve of Yom Kippur, in order to accomplish the mitzvah – in the finest of finest [way] and 11 spices were in it – and these are they:
+Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred & Sixty-eight Maneh (a measure) was in it – 365 [maneh] – like the count of the days of the solar year. One Maneh daily – half in the morning and half in the evening and the three extra maneh – where those of which the Chief Kohen entered [the holy of holies] and took from them a full palm-full on the Yom Kippur – he would return them to the grinder on the eve of Yom Kippur, in order to accomplish the mitzvah – in the finest of finest [way] and 11 spices were in it – and these are they:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 8
@@ -4129,7 +4129,7 @@ Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred S
 א הַצֳּרִי ב וְהַצִּפֹּֽרֶן ג וְהַחֶלְבְּנָה ד וְהַלְּבוֹנָה, מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנֶה. ה מוֹר, ו וּקְצִיעָה ז וְשִׁבֹּֽלֶת נֵרְדְּ ח וְכַרְכֹּם, מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה. ט קֹשְׁטְ שְׁנֵים עָשָׂר, י קִלּוּפָה שְׁלֹשָׁה, יא קִנָּמוֹן תִּשְׁעָה, בּוֹרִית־כַּרְשִׁינָה תִּשְׁעָה קַבִּין. יֵין קַפְרִיסִין סְאִין תְּלָת וְקַבִּין תְּלָתָא. וְאִם לֹא מָצָא יֵין קַפְרִיסִין, מֵבִיא חֲמַר חִיוָר עַתִּיק. מֶֽלַח סְדוֹמִית, רֽוֹבַע. מַעֲלֶה עָשָׁן, כָּל־שֶׁהוּא. רִבִּי נָתָן הַבַּבְלִי אוֹמֵר: אַף כִּפַּת הַיַּרְדֵּן כָּל־שֶׁהִיא, אִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ, וְאִם חִסֵּר אַחַת מִכָּל־סַמְמָנֶֽיהָ, חַיָּיב מִיתָה:
 
 
-1) Balsam, 2) onycha, 3) galbanum 4) frankincense – the weight of 70 maneh each. 5) myrrh, 6) cassia 7) spikenard 8) saffron – [each] a weight of 16, 16 maneh. 9) costus – 12 maneh 10) aromatic bark – three [maneh] 11) cinnamon – 9 (maneh) [Added also were] Lye of Carsina – 9 Kavs (a measure), Wine of Cypres – 3 Seahs and 3 kavs- and if one did not find wine of Cypres – he brings old wine. Salt of Sodom – a quarter [of a kav.] An ascension of smoke – a small amount. Rabbi Nathan, the Babylonian, says – even the resin of the Jordan – a bit. If he put in it honey it is invalid and if he omitted one from all of its spices, he is liable for death [penalty].
+1) Balsam, 2) onycha, 3) & galbanum 4) frankincense – the weight of 70 maneh each. 5) myrrh, 6) cassia & 7) spikenard & 8) saffron – [each] a weight of 16, 16 maneh. 9) costus – 12 maneh 10) aromatic bark – three [maneh] 11) cinnamon – 9 (maneh) [Added also were] Lye of Carsina – 9 Kavs (a measure), Wine of Cypres – 3 Seahs and 3 kavs- and if one did not find wine of Cypres – he brings old wine. Salt of Sodom – a quarter [of a kav.] An ascension of smoke – a small amount. Rabbi Nathan, the Babylonian, says – even the resin of the Jordan – a bit. If he put in it honey it is invalid and if he omitted one from all of its spices, he is liable for death [penalty].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 9
@@ -4151,7 +4151,7 @@ Rabban Shimeon Son of Gamliel says : The Tzorit is sap, that flows from the Bals
 **תַּנְיָא** רִבִּי נָתָן אוֹמֵר: כְּשֶׁהוּא שׁוֹחֵק, אוֹמֵר: הָדֵק הֵיטֵב, הֵיטֵב הָדֵק. מִפְּנֵי שֶׁהַקּוֹל יָפֶה לַבְּשָׂמִים. פִּטְּמָהּ לַֽחֲצָאִין, כְּשֵׁרָה. לְשָׁלִישׁ וּלְרָבִֽיעַ, לֹא שָׁמַֽעְנוּ. אָמַר רִבִּי יְהוּדָה: זֶה הַכְּלָל, אִם כְּמִדָּתָהּ, כְּשֵׁרָה לַֽחֲצָאִין. וְאִם חִסֵּר אַחַת מִכָּל־סַמְמָנֶֽיהָ, חַיָּיב מִיתָה:
 
 
-We learned in [a Baraita] Rabbi Nathan Says - When he chops – he says “Hadek Heitev, Hetitev Hadek / Chop Well, Well Chop” because the voice is good for spices. The incense compound divided in half is Kosher. For a third or a-quarter we did not hear [the law]. Rabbi Yehuda said “This is the general rule – if it is in the same proportion – it is Kosher for half, if it lacks one from all of the spices – he is liable for the death penalty.
+We learned in [a Baraita] Rabbi Nathan Says - When he chops – he says “Hadek Heitev, Hetitev Hadek / Chop Well, Well Chop” because the voice is good for spices. The incense compound divided in half is Kosher. For a third or a-quarter we did not hear [the law]. Rabbi Yehuda said “This is the general rule – if it is in the same proportion – it is Kosher for half, & if it lacks one from all of the spices – he is liable for the death penalty.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 11
@@ -4192,7 +4192,7 @@ Please [G·d] with the power of the greatness of Your right hand, free the capti
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Accept the singing [prayer] of Your people. Strengthen us purify us, Awesome One.
+Accept the singing [prayer] of Your people. Strengthen us & purify us, Awesome One.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 15
@@ -4216,7 +4216,7 @@ Please, Mighty One, those that seek Your unity - like the pupil of the eyes - gu
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל־עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Bless them purify them. The mercy of Your righteousness always bestow upon them.
+Bless them & purify them. The mercy of Your righteousness always bestow upon them.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 17
@@ -4227,7 +4227,7 @@ Bless them purify them. The mercy of Your righteousness always bestow upon them.
 ואומר החזן: (רַבָּנָן) בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:
 
 
-Mighty Holy One with the abundance of your good, lead Your congregation.
+Mighty & Holy One with the abundance of your good, lead Your congregation.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Kaveh 18
@@ -4249,7 +4249,7 @@ Single Exalted One, turn to Your people - those that remind of Your Holiness .
 ואומר החזן: בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
 
 
-Accept our pleading hear our wailing - [You] Who knows the hidden.
+Accept our pleading & hear our wailing - [You] Who knows the hidden.
 
 
 
@@ -4274,7 +4274,7 @@ Aleinu Leshabeah'
 **עָלֵֽינוּ** לְשַׁבֵּֽחַ לַֽאֲדוֹן הַכֹּל, לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית, שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָֽאֲרָצוֹת, וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָֽאֲדָמָה, שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל־הֲמוֹנָם, שֶׁהֵם מִשְׁתַּֽחֲוִים לָהֶֽבֶל וָרִיק, וּמִתְפַּלְּלִים אֶל־אֵל לֹֽא יוֹשִׁיעַ. וַֽאֲנַֽחְנוּ מִשְׁתַּחֲוִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַֽמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים. הוּא אֱלֹהֵֽינוּ, וְאֵין עוֹד אַחֵר, אֱמֶת מַלְכֵּֽנוּ וְאֶֽפֶס זוּלָתוֹ. כַּכָּתוּב בַּתּוֹרָה. וְיָדַעְתָּ֣ הַיּ֗וֹם וַהֲשֵׁבֹתָ֮ אֶל־לְבָבֶךָ֒ כִּ֤י יְהֹוָה֙ ה֣וּא הָֽאֱלֹהִ֔ים בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּ֑חַת אֵ֖ין עֽוֹד:
 
 
-It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the Molder of creation, for He did not make us as the nations of the lands, he did not establish us like the families of the earth, for He did not assign our portion as theirs, our lot like all the multitudes - for they bow to vanity emptiness pray to a god that saves not. And we bow before the King, the King of all Kings, the Holy One, Blessed be He, Who spreads out the heavens creates the foundation of the earth. And the seat of His precious abode is in Heaven above the divine presence of his power, is in the highest heights. He is our G·d, there is no other. Our G·d is true, no other is beside Him. Like it is written in the Torah - "And you shall know today, you shall take it to heart, that it is the L·rd (Hash·m), Who is G·d in the heavens above upon the earth below. There is no other.”
+It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the Molder of creation, for He did not make us as the nations of the lands, & he did not establish us like the families of the earth, for He did not assign our portion as theirs, & our lot like all the multitudes - for they bow to vanity & emptiness & pray to a god that saves not. And we bow before the King, the King of all Kings, the Holy One, Blessed be He, Who spreads out the heavens & creates the foundation of the earth. And the seat of His precious abode is in Heaven above & the divine presence of his power, is in the highest heights. He is our G·d, & there is no other. Our G·d is true, & no other is beside Him. Like it is written in the Torah - "And you shall know today, & you shall take it to heart, that it is the L·rd (Hash·m), Who is G·d in the heavens above & upon the earth below. There is no other.”
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Alenu 3
@@ -4285,7 +4285,7 @@ It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the
 **עַל** כֵּן נְקַוֶּה לָךְ, יְהֹוָה אֱלֹהֵֽינוּ, לִרְאוֹת מְהֵרָה בְּתִפְאֶֽרֶת עֻזָּךְ, לְהַֽעֲבִיר גִּלּוּלִים מִן הָאָֽרֶץ, וְהָֽאֱלִילִים כָּרוֹת יִכָּֽרֵתוּן, לְתַקֵּן עוֹלָם בְּמַלְכוּת שַׁדַּי, וְכָל־בְּנֵי בָשָׂר יִקְרְאוּ בִשְׁמֶֽךָ, לְהַפְנוֹת אֵלֶֽיךָ כָּל־רִשְׁעֵי אָֽרֶץ. יַכִּֽירוּ וְיֵֽדְעוּ כָּל־יֽוֹשְׁבֵי תֵבֵֽל, כִּי לְךָ תִכְרַע כָּל־בֶּֽרֶךְ, תִּשָּׁבַע כָּל־לָשׁוֹן. לְפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ יִכְרְעוּ וְיִפֹּֽלוּ, וְלִכְבוֹד שִׁמְךָ יְקָר יִתֵּֽנוּ, וִיקַבְּלוּ כֻלָּם אֶת־עֹל מַלְכוּתֶֽךָ, וְתִמְלוֹךְ עֲלֵיהֶם מְהֵרָה לְעוֹלָם וָעֶד. כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא, וּלְעֽוֹלְמֵי עַד תִּמְלוֹךְ בְּכָבוֹד. כַּכָּתוּב בְּתוֹרָתָךְ: יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ וְנֶאֱמַר. וְהָיָ֧ה יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כָּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד׃
 
 
-Therefor, we will hope to You L·rd, our G·d to see speedily the glory of Your Might - to remove abominable idolatry from the earth the false gods be utterly terminated, to repair the world with the Kingship of the Al·mighty. And all living flesh will call in Your Name to turn back to You all the wicked of the earth. They will recognize will know, all the inhabitants of the earth, that to You that every knee shall bow down, every tongue. Before you they will kneel bow down give honor to Your glorious name they will all accept the yolk of Your Kingship. And Reign upon them speedily forever ever. For the Kingship, it is Yours. And forevermore reign in glory. Like it is written in your Torah, “The L·rd will reign forever ever.” And it is said “and it will be the L·rd will Be King upon all of the earth. On that day the L·rd will be One (ie, only He will be worshiped) His name One.” And in Your Torah, L·rd, Our G·d, it is written saying “Hear Oh Israel, the L·rd is our G·d the L·rd is One.”
+Therefor, we will hope to You L·rd, our G·d to see speedily the glory of Your Might - to remove abominable idolatry from the earth & the false gods be utterly terminated, to repair the world with the Kingship of the Al·mighty. And all living flesh will call in Your Name to turn back to You all the wicked of the earth. They will recognize & will know, all the inhabitants of the earth, that to You that every knee shall bow down, & every tongue. Before you they will kneel & bow down & give honor to Your glorious name & they will all accept the yolk of Your Kingship. And Reign upon them speedily forever & ever. For the Kingship, it is Yours. And forevermore reign in glory. Like it is written in your Torah, “The L·rd will reign forever & ever.” And it is said “and it will be the L·rd will Be King upon all of the earth. On that day the L·rd will be One (ie, only He will be worshiped) & His name One.” And in Your Torah, L·rd, Our G·d, it is written saying “Hear Oh Israel, the L·rd is our G·d the L·rd is One.”
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Alenu 4
@@ -4348,7 +4348,7 @@ Additions for Morning Prayer
 הֲרֵי אֲנִי מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה בִּשְׁלֹשָׁה עָשָׂר עִקָּרִים שֶׁל הַתּוֹרָה הַקְּדוֹשָׁה: א שֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא מָצוּי וּמַשְׁגִּיחַ, ב וְהוּא אֶחָד, ג וְאֵין לוֹ גּוּף וְאֵין לוֹ דְּמוּת הַגּוּף, ד וְשֶׁהוּא קַדְמוֹן לְכָל-קְדוּמִים, ה וְאֵין עֲבוֹדָה לְזוּלָתוֹ, ו וְיוֹדֵעַ מַחְשְׁבוֹת בְּנֵי אָדָם, ז וּנְבוּאַת מֹשֶׁה רַבֵּינוּ עָלָיו הַשָּׁלוֹם אֱמֶת, ח וְשֶׁהוּא אֲדוֹן לְכָל-הַנְּבִיאִים, ט וְשֶׁהַתּוֹרָה נְתוּנָה מִן הַשָּׁמַיִם, י וְשֶׁלֹּא תִשְׁתַּנֶּה בְּשׁוּם זְמָן חַס וְשָׁלוֹם, יא וְשֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא מַעֲנִישׁ לָרְשָׁעִים וּמְשַׁלֵּם שָׂכָר טוֹב לַצַּדִּיקִים, יב וְשֶׁיָּבוֹא מֶלֶךְ הַמָּשִׁיחַ, יג וְשֶׁהַמֵּתִים עֲתִידִים לְהֵחָיוֹת, יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבֹתֵינוּ שֶׁתָּכוֹף יִצְרֵנוּ לַעֲבוֹדָתֶךָ כָּל-יְמֵי חַיֵּינוּ תָּמִיד, אָמֵן כֵּן יְהִי רָצוֹן:
 
 
-I believe with perfect faith the 13 principles of the Holy Torah: 1. That the Holy One, Blessed Be He exists supervises. 2. that He is One 3. that He has no body no likeness of a body 4. He was before anything from before 5. that there is no worship except to Him. 6. He knows the thoughts of people. 7. the prophesy of Moses our teacher is true. 8. that he (Moses) is the master of all prophets. 9. that the Torah was given from Heaven. 10. that it [the Torah] will not change at any time, G-d Forbid. 11. that G·d punishes evil greatly rewards the good. 12. that the king Messiah will come. 13. that the dead will be resurrected in the future. May it be Your Will, Before You, L-rd, our G-d, and G-d of our Fathers, that you strengthen our inclination, to your Service - all the days of our life. Amen. Thus, May it be Your Will.
+I believe with perfect faith the 13 principles of the Holy Torah: 1. That the Holy One, Blessed Be He exists & supervises. 2. & that He is One 3. & that He has no body & no likeness of a body 4. & He was before anything from before 5. & that there is no worship except to Him. 6. & He knows the thoughts of people. 7. & the prophesy of Moses our teacher is true. 8. & that he (Moses) is the master of all prophets. 9. & that the Torah was given from Heaven. 10. & that it [the Torah] will not change at any time, G-d Forbid. 11. & that G·d punishes evil & greatly rewards the good. 12. & that the king Messiah will come. 13. & that the dead will be resurrected in the future. May it be Your Will, Before You, L-rd, our G-d, and G-d of our Fathers, that you strengthen our inclination, to your Service - all the days of our life. Amen. Thus, May it be Your Will.
 
 
 
@@ -4585,7 +4585,7 @@ Weekday Afternoon Prayer
 **לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים בְּשֵׁם כָּל־יִשְׂרָאֵל. הִנֵּה אֲנַחְנוּ בָּאִים לְהִתְפַּלֵּל תְּפִלַּת מִנְחָה, שֶׁתִּקֵּן יִצְחָק אָבִינוּ עָלָיו הַשָּׁלוֹם, עִם כָּל־הַמִּצְוֹת הַכְּלוּלוֹת בָּהּ, לְתַקֵּן אֶת־שָׁרְשָׁהּ בְּמָקוֹם עֶלְיוֹן, לַעֲשׂוֹת נַחַת רוּחַ לְיוֹצְרֵנוּ וְלַעֲשׂוֹת רְצוֹן בּוֹרְאֵנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
 
 
-For the sake of the unification of the Holy One, Blessed be He, His Divine Presence – with awe love love awe - to unify of the Name of [letter] Yud, Hei with Vav Hei with a Complete Unity in the name of all Yisrael. Behold we come to pray the Afternoon Service, that was instituted by Yitzhak / Isaac our Patriarch, peace be upon him, with all of the Mitzvot / commandments included in it, to repair its source in a high place, to give serenity to the One Who Formed us and to do the will of our Creator. May the goodwill of our L·rd, our G·d, be upon us. [Oh, G·d] establish our handiwork for us. And our handiwork establish (two times) (Tehillim / Psalm 84)
+For the sake of the unification of the Holy One, Blessed be He, & His Divine Presence – with awe & love & love & awe - to unify of the Name of [letter] Yud, Hei with Vav Hei with a Complete Unity in the name of all Yisrael. Behold we come to pray the Afternoon Service, that was instituted by Yitzhak / Isaac our Patriarch, peace be upon him, with all of the Mitzvot / commandments included in it, to repair its source in a high place, to give serenity to the One Who Formed us and to do the will of our Creator. May the goodwill of our L·rd, our G·d, be upon us. [Oh, G·d] establish our handiwork for us. And our handiwork establish (two times) (Tehillim / Psalm 84)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 3
@@ -4596,7 +4596,7 @@ For the sake of the unification of the Holy One, Blessed be He, His Divine Prese
 **לַמְנַצֵּ֥חַ** עַֽל־הַגִּתִּ֑ית לִבְנֵי־קֹ֥רַח מִזְמֽוֹר׃ מַה־יְּדִיד֥וֹת מִשְׁכְּנוֹתֶ֗יךָ יְהֹוָ֥ה צְבָאֽוֹת׃ נִכְסְפָ֬ה וְגַם־כָּֽלְתָ֨ה ׀ נַפְשִׁי֮ לְחַצְר֢וֹת יְהֹ֫וָ֥ה לִבִּ֥י וּבְשָׂרִ֑י יְ֝רַנְּנ֗וּ אֶ֣ל אֵֽל־חָֽי׃ גַּם־צִפּ֨וֹר מָ֪צְאָה בַ֡יִת וּדְר֤וֹר ׀ קֵ֥ן לָהּ֮ אֲשֶׁר־שָׁ֢תָה אֶפְרֹ֫חֶ֥יהָ אֶֽת־מִ֭זְבְּחוֹתֶיךָ יְהֹוָ֣ה צְבָא֑וֹת מַ֝לְכִּ֗י וֵאלֹהָֽי׃ אַ֭שְׁרֵי יוֹשְׁבֵ֣י בֵיתֶ֑ךָ ע֗֝וֹד יְֽהַלְל֥וּךָ סֶּֽלָה׃ אַשְׁרֵ֣י אָ֭דָם עֽוֹז־ל֥וֹ בָ֑ךְ מְ֝סִלּ֗וֹת בִּלְבָבָֽם׃ עֹבְרֵ֤י ׀ בְּעֵ֣מֶק הַ֭בָּכָא מַעְיָ֣ן יְשִׁית֑וּהוּ גַּם־בְּ֝רָכ֗וֹת יַעְטֶ֥ה מוֹרֶֽה׃ יֵ֭לְכוּ מֵחַ֣יִל אֶל־חָ֑יִל יֵרָאֶ֖ה אֶל־אֱלֹהִ֣ים בְּצִיּֽוֹן׃ יְהֹ֘וָ֤ה אֱלֹהִ֣ים צְ֭בָאוֹת שִׁמְעָ֣ה תְפִלָּתִ֑י הַאֲזִ֨ינָה אֱלֹהֵ֖י יַעֲקֹ֣ב סֶֽלָה׃ מָ֭גִנֵּנוּ רְאֵ֣ה אֱלֹהִ֑ים וְ֝הַבֵּ֗ט פְּנֵ֣י מְשִׁיחֶֽךָ׃ כִּ֤י טֽוֹב־י֥וֹם בַּחֲצֵרֶ֗יךָ מֵ֫אָ֥לֶף בָּחַ֗רְתִּי הִ֭סְתּוֹפֵף בְּבֵ֣ית אֱלֹהַ֑י מִ֝דּ֗וּר בְּאׇהֳלֵי־רֶֽשַׁע׃ כִּ֤י שֶׁ֨מֶשׁ ׀ וּמָגֵן֮ יְהֹוָ֢ה אֱלֹ֫הִ֥ים חֵ֣ן וְ֭כָבוֹד יִתֵּ֣ן יְהֹוָ֑ה לֹ֥א יִמְנַע־ט֗֝וֹב לַֽהֹלְכִ֥ים בְּתָמִֽים׃ יְהֹוָ֥ה צְבָא֑וֹת אַֽשְׁרֵ֥י אָ֝דָ֗ם בֹּטֵ֥חַ בָּֽךְ׃
 
 
-To the conductor: [set] on the Gitit (musical instrument from city of Gat) by the sons of Korah – a psalm: How beloved are your dwelling places (The Holy Temple / Beit Hamikdash) L·rd of Hosts. My soul yearns is consumed [with love] for Your courtyards, oh L·rd, my heart my flesh sing to [You, oh] Living G·d. Even the bird found a house a sparrow has its nest – that it places its fledglings (chicks) - upon Your altars - L·rd of hosts – my King my G·d. Happy are those that dwell in Your house – they will praise You forever more. Happy is the man that finds his strength in You [Hash·m] - whose paths [wishing to travel to Beit Hamikdash] are in their hearts. Those that traverse the valley of tears, will make it a spring also blessings will enwrap those who taught. They will go from strength to strength will appear before G·d in Tzion. L·rd, G·d of hosts, hear my prayer listen G·d of Yaakov forever. See our shield (the Temple), G·d let us see the face of Your anointed one. For greater is one day in Your courtyard G·d than a 1000 [days in exile], I have chosen [to stand] at the threshold of the house of G·d than to live [in comfort] among tents of the wicked. For a sun shield [are You] L·rd - my G·d, grace honor do you give L·rd - You do not withhold good from those that go in simple faith. L·rd of Hosts - Fortunate is the man that trusts in You.
+To the conductor: [set] on the Gitit (musical instrument from city of Gat) by the sons of Korah – a psalm: How beloved are your dwelling places (The Holy Temple / Beit Hamikdash) L·rd of Hosts. My soul yearns & is consumed [with love] for Your courtyards, oh L·rd, my heart & my flesh sing to [You, oh] Living G·d. Even the bird found a house & a sparrow has its nest – that it places its fledglings (chicks) - upon Your altars - L·rd of hosts – my King & my G·d. Happy are those that dwell in Your house – they will praise You forever more. Happy is the man that finds his strength in You [Hash·m] - whose paths [wishing to travel to Beit Hamikdash] are in their hearts. Those that traverse the valley of tears, will make it a spring & also blessings will enwrap those who taught. They will go from strength to strength & will appear before G·d in Tzion. L·rd, G·d of hosts, hear my prayer & listen G·d of Yaakov forever. See our shield (the Temple), G·d & let us see the face of Your anointed one. For greater is one day in Your courtyard G·d than a 1000 [days in exile], I have chosen [to stand] at the threshold of the house of G·d than to live [in comfort] among tents of the wicked. For a sun & shield [are You] L·rd - my G·d, grace & honor do you give L·rd - You do not withhold good from those that go in simple faith. L·rd of Hosts - Fortunate is the man that trusts in You.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 4
@@ -4629,7 +4629,7 @@ To the conductor: [set] on the Gitit (musical instrument from city of Gat) by th
 **וַיֹּ֩אמֶר֩** יְהֹוָ֨ה אֶל־מֹשֶׁ֜ה קַח־לְךָ֣ סַמִּ֗ים נָטָ֤ף | וּשְׁחֵ֙לֶת֙ וְחֶלְבְּנָ֔ה סַמִּ֖ים וּלְבֹנָ֣ה זַכָּ֑ה בַּ֥ד בְּבַ֖ד יִהְיֶֽה׃ וְעָשִׂ֤יתָ אֹתָהּ֙ קְטֹ֔רֶת רֹ֖קַח מַעֲשֵׂ֣ה רוֹקֵ֑חַ מְמֻלָּ֖ח טָה֥וֹר קֹֽדֶשׁ׃ וְשָֽׁחַקְתָּ֣ מִמֶּ֘נָּה֮ הָדֵק֒ וְנָתַתָּ֨ה מִמֶּ֜נָּה לִפְנֵ֤י הָעֵדֻת֙ בְּאֹ֣הֶל מוֹעֵ֔ד אֲשֶׁ֛ר אִוָּעֵ֥ד לְךָ֖ שָׁ֑מָּה קֹ֥דֶשׁ קׇֽדָשִׁ֖ים תִּהְיֶ֥ה לָכֶֽם׃ וְנֶֽאֱמַר וְהִקְטִ֥יר עָלָ֛יו אַהֲרֹ֖ן קְטֹ֣רֶת סַמִּ֑ים בַּבֹּ֣קֶר בַּבֹּ֗קֶר בְּהֵיטִיב֛וֹ אֶת־הַנֵּרֹ֖ת יַקְטִירֶֽנָּה: וּבְהַעֲלֹ֨ת אַהֲרֹ֧ן אֶת־הַנֵּרֹ֛ת בֵּ֥ין הָעַרְבַּ֖יִם יַקְטִירֶ֑נָּה קְטֹ֧רֶת תָּמִ֛יד לִפְנֵ֥י יְהֹוָ֖ה לְדֹרֹתֵיכֶֽם:
 
 
-And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / onycha / Sh-h'elet galbanum / H'elbona, spices pure frankincense / Levona – each shall be of equal weight. And you shall prepare it (the spices) as incense – a compound, the work of a spice mixer, blended (or salted) pure holy. And you shall grind from it very well, and you shall take from it, before the [tent of] testimony – in the Tent of Meeting - that I shall meet with you there – holy, holy it shall be for you. And it says – and Aharon shall offer as incense, the incense spices each every morning when he cleans the lamps he shall offer it. And when Aharon Ascends, he shall offer the incense – a regular incense offering before the L·rd – throughout your generations.
+And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / & onycha / Sh-h'elet & galbanum / H'elbona, spices & pure frankincense / Levona – each shall be of equal weight. And you shall prepare it (the spices) as incense – a compound, the work of a spice mixer, blended (or salted) pure & holy. And you shall grind from it very well, and you shall take from it, before the [tent of] testimony – in the Tent of Meeting - that I shall meet with you there – holy, holy it shall be for you. And it says – and Aharon shall offer as incense, the incense spices each & every morning when he cleans the lamps he shall offer it. And when Aharon Ascends, he shall offer the incense – a regular incense offering before the L·rd – throughout your generations.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 7
@@ -4640,7 +4640,7 @@ And the L·rd said to Moshe – Take for yourself spices- balsam sap / Nataf / o
 **תָּנוּ** רַבָּנָן: פִּטּוּם הַקְּטֹֽרֶת כֵּיצַד? שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וּשְׁמוֹנָה מָנִים הָיוּ בָהּ. שְׁלֹשׁ מֵאוֹת וְשִׁשִּׁים וַֽחֲמִשָּׁה כְּמִנְיַן יְמוֹת הַחַמָּה, מָנֶה בְּכָל־יוֹם, מַֽחֲצִיתוֹ בַּבֹּֽקֶר וּמַֽחֲצִיתוֹ בָּעֶרֶב. וּשְׁלֹשָׁה מָנִים יְתֵרִים, שֶׁמֵּהֶם מַכְנִיס כֹּהֵן גָּדוֹל, וְנוֹטֵל מֵהֶם מְלֹא חָפְנָיו בְּיוֹם הַכִּפּוּרִים, וּמַֽחֲזִירָן לְמַכְתֶּֽשֶׁת בְּעֶֽרֶב יוֹם הַכִּפּוּרִים, כְּדֵי לְקַיֵּם מִצְוַת דַקָּה מִן הַדַּקָּה. וְאַחַד־עָשָׂר סַמָּנִים הָיוּ בָהּ, וְאֵֽלּוּ הֵן:
 
 
-Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred Sixty-eight Maneh (a measure) was in it – 365 [maneh] – like the count of the days of the solar year. One Maneh daily – half in the morning and half in the evening and the three extra maneh – where those of which the Chief Kohen entered [the holy of holies] and took from them a full palm-full on the Yom Kippur – he would return them to the grinder on the eve of Yom Kippur, in order to accomplish the mitzvah – in the finest of finest [way] and 11 spices were in it – and these are they:
+Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred & Sixty-eight Maneh (a measure) was in it – 365 [maneh] – like the count of the days of the solar year. One Maneh daily – half in the morning and half in the evening and the three extra maneh – where those of which the Chief Kohen entered [the holy of holies] and took from them a full palm-full on the Yom Kippur – he would return them to the grinder on the eve of Yom Kippur, in order to accomplish the mitzvah – in the finest of finest [way] and 11 spices were in it – and these are they:
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 8
@@ -4651,7 +4651,7 @@ Our Rabbis Taught, The compound of the Incense, how was it done? Three-hundred S
 א הַצֳּרִי ב וְהַצִּפֹּֽרֶן ג וְהַחֶלְבְּנָה ד וְהַלְּבוֹנָה, מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנֶה. ה מוֹר, ו וּקְצִיעָה ז וְשִׁבֹּֽלֶת נֵרְדְּ ח וְכַרְכֹּם, מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה. ט קֹשְׁטְ שְׁנֵים עָשָׂר, י קִלּוּפָה שְׁלֹשָׁה, יא קִנָּמוֹן תִּשְׁעָה, בּוֹרִית־כַּרְשִׁינָה תִּשְׁעָה קַבִּין. יֵין קַפְרִיסִין סְאִין תְּלָת וְקַבִּין תְּלָתָא. וְאִם לֹא מָצָא יֵין קַפְרִיסִין, מֵבִיא חֲמַר חִיוָר עַתִּיק. מֶֽלַח סְדוֹמִית, רֽוֹבַע. מַעֲלֶה עָשָׁן, כָּל־שֶׁהוּא. רִבִּי נָתָן הַבַּבְלִי אוֹמֵר: אַף כִּפַּת הַיַּרְדֵּן כָּל־שֶׁהִיא, אִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ, וְאִם חִסֵּר אַחַת מִכָּל־סַמְמָנֶֽיהָ, חַיָּיב מִיתָה:
 
 
-1) Balsam, 2) onycha, 3) galbanum 4) frankincense – the weight of 70 maneh each. 5) myrrh, 6) cassia 7) spikenard 8) saffron – [each] a weight of 16, 16 maneh. 9) costus – 12 maneh 10) aromatic bark – three [maneh] 11) cinnamon – 9 (maneh) [Added also were] Lye of Carsina – 9 Kavs (a measure), Wine of Cypres – 3 Seahs and 3 kavs- and if one did not find wine of Cypres – he brings old wine. Salt of Sodom – a quarter [of a kav.] An ascension of smoke – a small amount. Rabbi Nathan, the Babylonian, says – even the resin of the Jordan – a bit. If he put in it honey it is invalid and if he omitted one from all of its spices, he is liable for death [penalty].
+1) Balsam, 2) onycha, 3) & galbanum 4) frankincense – the weight of 70 maneh each. 5) myrrh, 6) cassia & 7) spikenard & 8) saffron – [each] a weight of 16, 16 maneh. 9) costus – 12 maneh 10) aromatic bark – three [maneh] 11) cinnamon – 9 (maneh) [Added also were] Lye of Carsina – 9 Kavs (a measure), Wine of Cypres – 3 Seahs and 3 kavs- and if one did not find wine of Cypres – he brings old wine. Salt of Sodom – a quarter [of a kav.] An ascension of smoke – a small amount. Rabbi Nathan, the Babylonian, says – even the resin of the Jordan – a bit. If he put in it honey it is invalid and if he omitted one from all of its spices, he is liable for death [penalty].
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 9
@@ -4673,7 +4673,7 @@ Rabban Shimeon Son of Gamliel says : The Tzorit is sap, that flows from the Bals
 **תַּנְיָא** רִבִּי נָתָן אוֹמֵר: כְּשֶׁהוּא שׁוֹחֵק, אוֹמֵר: הָדֵק הֵיטֵב, הֵיטֵב הָדֵק. מִפְּנֵי שֶׁהַקּוֹל יָפֶה לַבְּשָׂמִים. פִּטְּמָהּ לַֽחֲצָאִין, כְּשֵׁרָה. לְשָׁלִישׁ וּלְרָבִֽיעַ, לֹא שָׁמַֽעְנוּ. אָמַר רִבִּי יְהוּדָה: זֶה הַכְּלָל, אִם כְּמִדָּתָהּ, כְּשֵׁרָה לַֽחֲצָאִין. וְאִם חִסֵּר אַחַת מִכָּל־סַמְמָנֶֽיהָ, חַיָּיב מִיתָה:
 
 
-We learned in [a Baraita] Rabbi Nathan Says - When he chops – he says “Hadek Heitev, Hetitev Hadek / Chop Well, Well Chop” because the voice is good for spices. The incense compound divided in half is Kosher. For a third or a-quarter we did not hear [the law]. Rabbi Yehuda said “This is the general rule – if it is in the same proportion – it is Kosher for half, if it lacks one from all of the spices – he is liable for the death penalty.
+We learned in [a Baraita] Rabbi Nathan Says - When he chops – he says “Hadek Heitev, Hetitev Hadek / Chop Well, Well Chop” because the voice is good for spices. The incense compound divided in half is Kosher. For a third or a-quarter we did not hear [the law]. Rabbi Yehuda said “This is the general rule – if it is in the same proportion – it is Kosher for half, & if it lacks one from all of the spices – he is liable for the death penalty.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 11
@@ -4706,7 +4706,7 @@ Happy are those that dwell in Your house, they will yet praise You forever. Happ
 **תְּהִלָּ֗ה** לְדָ֫וִ֥ד אֲרוֹמִמְךָ֣ אֱלוֹהַ֣י הַמֶּ֑לֶךְ וַאֲבָרְכָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃ בְּכָל־י֥וֹם אֲבָֽרְכֶ֑ךָּ וַאֲהַֽלְלָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃ גָּ֘ד֤וֹל יְהֹוָ֣ה וּמְהֻלָּ֣ל מְאֹ֑ד וְ֝לִגְדֻלָּת֗וֹ אֵ֣ין חֵֽקֶר׃ דּ֣וֹר לְ֭דוֹר יְשַׁבַּ֣ח מַעֲשֶׂ֑יךָ וּגְב֖וּרֹתֶ֣יךָ יַגִּֽידוּ׃ הֲ֭דַר כְּב֣וֹד הוֹדֶ֑ךָ וְדִבְרֵ֖י נִפְלְאֹתֶ֣יךָ אָשִֽׂיחָה׃ וֶעֱז֣וּז נֽוֹרְאֹתֶ֣יךָ יֹאמֵ֑רוּ וגדלותיך [וּגְדֻלָּתְךָ֥] אֲסַפְּרֶֽנָּה׃ זֵ֣כֶר רַב־טוּבְךָ֣ יַבִּ֑יעוּ וְצִדְקָתְךָ֥ יְרַנֵּֽנוּ׃ חַנּ֣וּן וְרַח֣וּם יְהֹוָ֑ה אֶ֥רֶךְ אַ֝פַּ֗יִם וּגְדׇל־חָֽסֶד׃ טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃ יוֹד֣וּךָ יְ֭הֹוָה כׇּל־מַעֲשֶׂ֑יךָ וַ֝חֲסִידֶ֗יךָ יְבָרְכֽוּכָה׃ כְּב֣וֹד מַלְכוּתְךָ֣ יֹאמֵ֑רוּ וּגְבוּרָתְךָ֥ יְדַבֵּֽרוּ׃ לְהוֹדִ֤יעַ ׀ לִבְנֵ֣י הָ֭אָדָם גְּבוּרֹתָ֑יו וּ֝כְב֗וֹד הֲדַ֣ר מַלְכוּתֽוֹ׃ מַֽלְכוּתְךָ֗ מַלְכ֥וּת כׇּל־עֹלָמִ֑ים וּ֝מֶֽמְשַׁלְתְּךָ֗ בְּכׇל־דּ֥וֹר וָדֹֽר׃ סוֹמֵ֣ךְ יְ֭הֹוָה לְכׇל־הַנֹּפְלִ֑ים וְ֝זוֹקֵ֗ף לְכׇל־הַכְּפוּפִֽים׃ עֵֽינֵי־כֹ֭ל אֵלֶ֣יךָ יְשַׂבֵּ֑רוּ וְאַתָּ֤ה נֽוֹתֵן־לָהֶ֖ם אֶת־אׇכְלָ֣ם בְּעִתּֽוֹ׃ פּוֹתֵ֥חַ אֶת־יָדֶ֑ךָ וּמַשְׂבִּ֖יעַ לְכׇל־חַ֣י רָצֽוֹן׃ צַדִּ֣יק יְ֭הֹוָה בְּכׇל־דְּרָכָ֑יו וְ֝חָסִ֗יד בְּכׇל־מַעֲשָֽׂיו׃ קָר֣וֹב יְ֭הֹוָה לְכׇל־קֹרְאָ֑יו לְכֹ֤ל אֲשֶׁ֖ר יִקְרָאֻ֣הוּ בֶֽאֱמֶֽת׃ רְצוֹן־יְרֵאָ֥יו יַעֲשֶׂ֑ה וְֽאֶת־שַׁוְעָתָ֥ם יִ֝שְׁמַ֗ע וְיוֹשִׁיעֵֽם׃ שׁוֹמֵ֣ר יְ֭הֹוָה אֶת־כׇּל־אֹהֲבָ֑יו וְאֵ֖ת כׇּל־הָרְשָׁעִ֣ים יַשְׁמִֽיד׃ תְּהִלַּ֥ת יְהֹוָ֗ה יְֽדַבֶּ֫ר פִּ֥י וִיבָרֵ֣ךְ כׇּל־בָּ֭שָׂר שֵׁ֥ם קׇדְשׁ֗וֹ לְעוֹלָ֥ם וָעֶֽד׃ וַאֲנַ֤חְנוּ ׀ נְבָ֘רֵ֤ךְ יָ֗הּ מֵעַתָּ֥ה וְעַד־עוֹלָ֗ם הַֽלְלוּיָֽהּ׃
 
 
-A praise of David, I will exalt You my G·d, the King, I will bless Your Name forever ever. Every day I will bless you, I will laud Your Name forever ever. Great is the L·rd He is greatly lauded, His Greatness is unfathomable. Generation to generation will praise Your deeds, Your mighty acts they will relate. The splendorous glory of Your Majesty Your wondrous acts I shall discuss. And the might of Your awesome acts they will speak Your greatness, I will relate. A recollection of Your great goodness they will express Your righteousness they will sing. Gracious Merciful is the L·rd, Slow-to anger Great in kindness. The L·rd is good to all His Mercies are on all His works. All Your works shall thank You, L·rd, Your pious ones shall bless You. Of the glory of Your Kingdom they will relate, Your Might they shall speak.To inform human beings of Your Mighty acts of the glorious Majesty of His Kingdom. Your Kingship is Kingship of all worlds Your dominion is for all generations.The L·rd supports all those who fall, He straightens all who are bent over. The eyes of all are [looking] upon You for hope, You provide them their food in the proper time. * You open Your hand, You satisfy all the living's wants. Righteous is the L·rd in all His ways, Pious in all His deeds. The L·rd is close to all who call Him, to all that call upon Him with sincerity. The will of those that fear Him He will do, their cries He will hear save them. The L·rd protects all who love Him, all of the wicked He will destroy. Praise of the L·rd will my mouth speak, all flesh shall bless His holy Name for ever ever. And we will bless G·d from now to eternity. [Let us all] Praise G·d!
+A praise of David, I will exalt You my G·d, the King, & I will bless Your Name forever & ever. Every day I will bless you, & I will laud Your Name forever & ever. Great is the L·rd & He is greatly lauded, & His Greatness is unfathomable. Generation to generation will praise Your deeds, & Your mighty acts they will relate. The splendorous glory of Your Majesty & Your wondrous acts I shall discuss. And the might of Your awesome acts they will speak & Your greatness, I will relate. A recollection of Your great goodness they will express & Your righteousness they will sing. Gracious & Merciful is the L·rd, Slow-to anger & Great in kindness. The L·rd is good to all & His Mercies are on all His works. All Your works shall thank You, L·rd, & Your pious ones shall bless You. Of the glory of Your Kingdom they will relate, & Your Might they shall speak.To inform human beings of Your Mighty acts & of the glorious Majesty of His Kingdom. Your Kingship is Kingship of all worlds & Your dominion is for all generations.The L·rd supports all those who fall, & He straightens all who are bent over. The eyes of all are [looking] upon You for hope, & You provide them their food in the proper time. * You open Your hand, & You satisfy all the living's wants. Righteous is the L·rd in all His ways, & Pious in all His deeds. The L·rd is close to all who call Him, to all that call upon Him with sincerity. The will of those that fear Him He will do, & their cries He will hear & save them. The L·rd protects all who love Him, & all of the wicked He will destroy. Praise of the L·rd will my mouth speak, & all flesh shall bless His holy Name for ever & ever. And we will bless G·d from now to eternity. [Let us all] Praise G·d!
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Offerings 14
@@ -4739,7 +4739,7 @@ Fix my prayer before you as an incense offering – my handiwork, as a pleasant 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Exalted sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, may he cause His redemption to sprout may He hasten His Messiah. [cong. - Amen.] In your lifetime in your days, in the lifetime of the whole house of Israel, speedily soon; say ye, Amen. [cong. - Amen.] Be His great Name blessed forever throughout eternity. Blessed, lauded, glorified, exalted, extolled honored, uplifted supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises consolations of this world to express; say ye, [cong. - Amen.]
+Exalted & sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, & may he cause His redemption to sprout & may He hasten His Messiah. [cong. - Amen.] In your lifetime & in your days, & in the lifetime of the whole house of Israel, speedily & soon; & say ye, Amen. [cong. - Amen.] Be His great Name blessed forever & throughout eternity. Blessed, lauded, glorified, exalted, extolled & honored, uplifted & supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises & consolations of this world to express; & say ye, [cong. - Amen.]
 
 
 
@@ -4764,7 +4764,7 @@ Amida [of Minh'a / Afternoon] Prayer of Regular Weekday
 **אֲ֭דֹנָי** שְׂפָתַ֣י תִּפְתָּ֑ח וּ֝פִ֗י יַגִּ֥יד תְּהִלָּתֶֽךָ׃
 
 
-My L·rd, open my lips , my mouth will speak Your praises.
+My L·rd, open my lips , & my mouth will speak Your praises.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 3
@@ -4775,7 +4775,7 @@ My L·rd, open my lips , my mouth will speak Your praises.
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵֽאלֹהֵי יַעֲקֹב. הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, וְזוֹכֵר חַסְדֵּי אָבוֹת, וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַֽהֲבָה: בעשרת ימי תשובה אומרים: זָכְרֵנוּ לְחַיִּים, מֶלֶךְ חָפֵץ בַּחַיִּים, כָּתְבֵנוּ בְּסֵפֶר חַיִּים, לְמַעַנָךְ אֱלֹהִים חַיִּים. מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יַהַוַהַ, מָגֵן אַבְרָהָם:
 
 
-Blessed are You L·rd, our G·d, G·d of our fathers, G·d of Avraham, G·d of Yitshak G·d of Yaacov. The great, the mighty the awesome G·d. Exalted G·d. Who bestows good kindness. He possesses everything recalls the kindness of the patriarchs. And brings the redeemer to their children's children, for His Name's sake, with love. King, helper, savior a shield, blessed are You L·rd, Shield of Avraham.
+Blessed are You L·rd, our G·d, & G·d of our fathers, G·d of Avraham, G·d of Yitshak & G·d of Yaacov. The great, the mighty & the awesome G·d. Exalted G·d. Who bestows good kindness. He possesses everything & recalls the kindness of the patriarchs. And brings the redeemer to their children's children, for His Name's sake, with love. King, helper, savior & a shield, blessed are You L·rd, Shield of Avraham.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 4
@@ -4797,7 +4797,7 @@ You are mighty forever, my L·rd, You revive the dead - Greatly capable of savin
 בקיץ: מוֹרִיד הַטָּל. בחורף: מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם.
 
 
-(summer) who causes dew to fall (winter) who causes the winds to blow the rain to fall.
+(summer) who causes dew to fall (winter) who causes the winds to blow & the rain to fall.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 6
@@ -4808,7 +4808,7 @@ You are mighty forever, my L·rd, You revive the dead - Greatly capable of savin
 מְכַלְכֵּל חַיִּים בְּחֶֽסֶד, מְחַיֵּה מֵתִים בְּרַֽחֲמִים רַבִּים, סוֹמֵךְ נֽוֹפְלִים, וְרוֹפֵא חוֹלִים, וּמַתִּיר אֲסוּרִים, וּמְקַיֵּם אֱמֽוּנָתוֹ לִֽישֵׁנֵי עָפָר. מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת, וּמִי דֽוֹמֶה לָךְ, מֶֽלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִֽיחַ יְשׁוּעָה. בעשרת ימי תשובה אומרים: מִי כָמוֹךָ אָב הָרַחֲמָן, זוֹכֵר יְצוּרָיו בְּרַחֲמִים לְחַיִּים. וְנֶֽאֱמָן אַתָּה לְהַֽחֲיוֹת מֵתִים: בָּרוּךְ אַתָּה יֵהֵוֵהֵ, מְחַיֵּה הַמֵּתִים:
 
 
-You sustain the living with loving-kindness. You revive the dead with great compassion. You support the fallen heal the ill. And You release those bound. And You fulfill Your faithfulness to those who sleep in the ground. Who is like You, Master of [all] powers, King, Who causes death gives life causes salvation to sprout. You are trustworthy to revive the dead. Blessed are You L·rd, Who revives the dead.
+You sustain the living with loving-kindness. You revive the dead with great compassion. You support the fallen & heal the ill. And You release those bound. And You fulfill Your faithfulness to those who sleep in the ground. Who is like You, Master of [all] powers, King, Who causes death & gives life & causes salvation to sprout. & You are trustworthy to revive the dead. Blessed are You L·rd, Who revives the dead.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 7
@@ -4832,7 +4832,7 @@ Kedousha (said in repetition of Amida in quorum of 10 men – in prayer alone sk
 **נַקְדִּישָׁךְ** וְנַעֲרִיצָךְ, כְּנֹֽעַם שִֽׂיחַ סוֹד שַׂרְפֵי קֹֽדֶשׁ, הַמְשַׁלְּשִׁים לְךָ קְדֻשָּׁה, וְכֵן כָּתוּב עַל יַד נְבִיאָךְ: וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר **קָד֧וֹשׁ ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כָל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃** לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: **בָּר֥וּךְ כְּבוֹד־יְהֹוָ֖ה מִמְּקוֹמֽוֹ׃** וּבְדִבְרֵי קָדְשָׁךְ כָּתוּב לֵאמֹר: **יִמְלֹ֤ךְ יְהֹוָ֨ה ׀ לְעוֹלָ֗ם אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר הַֽלְלוּיָֽהּ:**
 
 
-We will sanctify You revere You, like the pleasant conversation, of the assembly of the holy Serafim (angels) that recite holiness thrice before You. And as it is written by Your prophet: And one calls to the other says : Holy, Holy, Holy is the L·rd of hosts. the entire world is filled with His glory. Those facing them, give praise say: Blessed is the honor of the L·rd from His place. And in Your holy words it is written, stating: The L·rd will reign forever, your G·d, oh zion, for every generation, Halleluy·ah. (Praise G·d!)
+We will sanctify You & revere You, like the pleasant conversation, of the assembly of the holy Serafim (angels) that recite holiness thrice before You. And as it is written by Your prophet: And one calls to the other & says : Holy, Holy, Holy is the L·rd of hosts. the entire world is filled with His glory. Those facing them, give praise & say: Blessed is the honor of the L·rd from His place. And in Your holy words it is written, stating: The L·rd will reign forever, your G·d, oh zion, for every generation, Halleluy·ah. (Praise G·d!)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 9
@@ -4843,7 +4843,7 @@ We will sanctify You revere You, like the pleasant conversation, of the assembly
 **אַתָּה** קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ, וּקְדוֹשִׁים בְּכָל־יוֹם יְהַֽלְלֽוּךָ סֶּֽלָה: בָּרוּךְ אַתָּה יֹהֵוָהֵ, הָאֵל הַקָּדוֹשׁ: בעשרת ימי תשובה אומרים: הַמֶּלֶךְ הַקָּדוֹשׁ:
 
 
-You are Holy, Your Name is holy, Your holy ones will praise You every day, forever. Blessed are You L·rd the Holy G·d. (10 days of repentance – the Holy King)
+You are Holy, & Your Name is holy, & Your holy ones will praise You every day, forever. Blessed are You L·rd the Holy G·d. (10 days of repentance – the Holy King)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 10
@@ -4854,7 +4854,7 @@ You are Holy, Your Name is holy, Your holy ones will praise You every day, forev
 **אַתָּה** חוֹנֵן לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה. וְחָנֵּֽנוּ מֵאִתְּךָ חָכְמָה בִּינָה וָדָֽעַת: בָּרוּךְ אַתָּה יַהַוַהַ, חוֹנֵן הַדָּֽעַת:
 
 
-You graciously bestow knowledge to man, teach mortals understanding, graciously bestow upon us from Yourself wisdom, understanding knowledge. Blessed are You L·rd, Who graciously bestows knowledge.
+You graciously bestow knowledge to man, & teach mortals understanding, graciously bestow upon us from Yourself wisdom, understanding & knowledge. Blessed are You L·rd, Who graciously bestows knowledge.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 11
@@ -4865,7 +4865,7 @@ You graciously bestow knowledge to man, teach mortals understanding, graciously 
 **הֲשִׁיבֵֽנוּ** אָבִֽינוּ לְתֽוֹרָתֶֽךָ, וְקָֽרְבֵֽנוּ מַלְכֵּֽנוּ לַֽעֲבֽוֹדָתֶֽךָ, וְהַֽחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ: בָּרוּךְ אַתָּה יֵהֵוֵהֵ, הָרוֹצֶה בִּתְשׁוּבָה:
 
 
-Return us, our Father, to Your Torah approach us, our King, to Your service, bring us back to complete repentance before You. Blessed are You the L·rd Who desires repentance.
+Return us, our Father, to Your Torah & approach us, our King, to Your service, & bring us back to complete repentance before You. Blessed are You the L·rd Who desires repentance.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 12
@@ -4876,7 +4876,7 @@ Return us, our Father, to Your Torah approach us, our King, to Your service, bri
 **סְלַח** לָֽנוּ אָבִֽינוּ כִּי חָטָֽאנוּ, מְחוֹל לָֽנוּ מַלְכֵּֽנוּ כִּי פָשָֽׁעְנוּ, כִּי אֵל טוֹב וְסַלָּח אָֽתָּה: בָּרוּךְ אַתָּה יֶהֶוֶהֶ, חַנּוּן הַמַּרְבֶּה לִסְלֹחַ:
 
 
-Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. For You are a good forgiving G·d. Blessed are You L·rd, gracious One, Who abundantly pardons.
+Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. For You are a good & forgiving G·d. Blessed are You L·rd, gracious One, Who abundantly pardons.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 13
@@ -4887,7 +4887,7 @@ Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. 
 **רְאֵה** נָא בְעָנְיֵֽנוּ, וְרִיבָֽה רִיבֵֽנוּ, וּמַהֵר לְגָאֳלֵֽנוּ גְאוּלָּה שְׁלֵמָה לְמַֽעַן שְׁמֶֽךָ, כִּי אֵל גּוֹאֵל חָזָק אָֽתָּה: בָּרוּךְ אַתָּה יְהְוְהְ, גּוֹאֵל יִשְׂרָאֵל:
 
 
-Behold, please, our affliction fight our battle, speedily redeem us, [with] a complete redemption, for Your Name. For You G·d, are a mighty Redeemer, Blessed are You L·rd, Redeemer of Yisrael.
+Behold, please, our affliction & fight our battle, & speedily redeem us, [with] a complete redemption, for Your Name. For You G·d, are a mighty Redeemer, Blessed are You L·rd, Redeemer of Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 14
@@ -4922,7 +4922,7 @@ Behold, please, our affliction fight our battle, speedily redeem us, [with] a co
 **רְפָאֵֽנוּ** יְהֹוָה וְנֵֽרָפֵא, הֽוֹשִׁיעֵֽנוּ וְנִוָּשֵֽׁעָה, כִּי תְהִלָּתֵֽנוּ אָֽתָּה, וְהַֽעֲלֵה אֲרוּכָה וּמַרְפֵּא לְכָל־תַּֽחֲלוּאֵֽינוּ וּלְכָל־מַכְאוֹבֵֽינוּ וּלְכָל־מַכּוֹתֵֽינוּ. כִּי אֵל רוֹפֵא רַחְמָן וְנֶֽאֱמָן אָֽתָּה: בָּרוּךְ אַתָּה יֹהֹוֹהֹ, רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:
 
 
-Heal us, L·rd, we will be healed. Save us we will be saved, for You are our Praise. And bring a cure healing for all of our ailments, all our pains, all our wounds for, G·d You are a compassionate faithful healer. Blessed are You L·rd, Who heals the ill of His people, Yisrael.
+Heal us, L·rd, & we will be healed. Save us & we will be saved, for You are our Praise. And bring a cure & healing for all of our ailments, & all our pains, & all our wounds for, G·d You are a compassionate & faithful healer. Blessed are You L·rd, Who heals the ill of His people, Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 18
@@ -4944,7 +4944,7 @@ Heal us, L·rd, we will be healed. Save us we will be saved, for You are our Pra
 **בָּֽרְכֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ בְּכָל־מַֽעֲשֵׂי יָדֵֽינוּ, וּבָרֵךְ שְׁנָתֵֽנוּ בְּטַֽלְלֵי רָצוֹן בְּרָכָה וּנְדָבָה, וּתְהִי אַֽחֲרִיתָהּ חַיִּים וְשָׂבָע וְשָׁלוֹם כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה, כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים: בָּרוּךְ אַתָּה יִהִוִהִ, מְבָרֵךְ הַשָּׁנִים:
 
 
-Bless us, L·rd, our G·d, in all the works of our hands bless our years with dews of favor, blessing benevolence, let its end be with life, satiety peace, like the best years of blessing, for You are a good benevolent G·d You bless the years. Blessed are You L·rd, Who blesses the years.
+Bless us, L·rd, our G·d, in all the works of our hands & bless our years with dews of favor, blessing & benevolence, & let its end be with life, & satiety & peace, like the best years of blessing, for You are a good & benevolent G·d & You bless the years. Blessed are You L·rd, Who blesses the years.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 20
@@ -4966,7 +4966,7 @@ Bless us, L·rd, our G·d, in all the works of our hands bless our years with de
 **בָּרֵךְ עָלֵֽינוּ** יְהֹוָה אֱלֹהֵֽינוּ אֶת־הַשָּׁנָה הַזֹּאת וְאֶת־כָּל־מִינֵי תְּבוּאָתָהּ לְטוֹבָה, וְתֵן טַל וּמָטָר לִבְרָכָה עַל כָּל־פְּנֵי הָאֲדָמָה, וְרַוֵּה פְּנֵי תֵבֵל וְשַׂבַּע אֶת־הָעוֹלָם כֻּלּוֹ מִטּוּבָךְ, וּמַלֵּא יָדֵֽינוּ מִבִּרְכוֹתֶֽיךָ וּמֵעֹֽשֶׁר מַתְּנוֹת יָדֶֽיךָ. שָׁמְרָה וְהַצִּֽילָה שָׁנָה זוֹ מִכָּל־דָּבָר רָע, וּמִכָּל־מִינֵי מַשְׁחִית וּמִכָּל־מִינֵי פֻרְעָנוּת, וַעֲשֵׂה לָהּ תִּקְוָה טוֹבָה וְאַחֲרִית שָׁלוֹם. חוּס וְרַחֵם עָלֶֽיהָ וְעַל כָּל־תְּבוּאָתָהּ וּפֵירוֹתֶיהָ, וּבָֽרְכָֽהּ בְּגִשְׁמֵי רָצוֹן בְּרָכָה וּנְדָבָה, וּתְהִי אַחֲרִיתָהּ חַיִּים וְשָׂבָע וְשָׁלוֹם. כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה, כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים. בָּרוּךְ אַתָּה יִהִוִהִ, מְבָרֵךְ הַשָּׁנִים:
 
 
-Bless for us, L·rd, our G·d, this year, all types of its produce for good, provide dew rain for blessing on the entire face of the land quench the face of the earth, satiate the entire world with Your good, fill our hands from Your blessings the wealth of the gifts of Your hands. Protect save this year from any bad thing, any kind of destruction, any kind of retribution, make for it good hope, an ending of peace. Have compassion mercy upon it upon all of its produce fruits, bless it with rains of goodwill, blessing benevolence, let its end be with life, satiety peace, like the good years of blessing, for You are a good benevolent G·d You bless the years. Blessed are You L·rd, Who blesses the years.
+Bless for us, L·rd, our G·d, this year, & all types of its produce for good, & provide dew & rain for blessing on the entire face of the land & quench the face of the earth, & satiate the entire world with Your good, & fill our hands from Your blessings & the wealth of the gifts of Your hands. Protect & save this year from any bad thing, & any kind of destruction, & any kind of retribution, & make for it good hope, & an ending of peace. Have compassion & mercy upon it & upon all of its produce & fruits, & bless it with rains of goodwill, blessing & benevolence, & let its end be with life, & satiety & peace, like the good years of blessing, for You are a good & benevolent G·d & You bless the years. Blessed are You L·rd, Who blesses the years.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 22
@@ -4977,7 +4977,7 @@ Bless for us, L·rd, our G·d, this year, all types of its produce for good, pro
 **תְּקַע** בְּשׁוֹפָר גָּדוֹל לְחֵֽרוּתֵֽנוּ, וְשָׂא נֵס לְקַבֵּץ גָּֽלֻיּוֹתֵֽינוּ, וְקַבְּצֵֽנוּ יַֽחַד מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ לְאַרְצֵֽנוּ: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:
 
 
-Sound a great Shofar (rams horn for Mashiah'), for our freedom, raise a flag to gather our exiles, assemble us together quickly from the four corners of the earth to our land (of Israel). Blessed are You, that assembles the displaced of His people, Israel.
+Sound a great Shofar (rams horn for Mashiah'), for our freedom, & raise a flag to gather our exiles, & assemble us together quickly from the four corners of the earth to our land (of Israel). Blessed are You, that assembles the displaced of His people, Israel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 23
@@ -4988,7 +4988,7 @@ Sound a great Shofar (rams horn for Mashiah'), for our freedom, raise a flag to 
 **הָשִֽׁיבָה** שֽׁוֹפְטֵֽינוּ כְּבָרִֽאשׁוֹנָה, וְיֽוֹעֲצֵֽינוּ כְּבַתְּחִלָּה, וְהָסֵר מִמֶּֽנּוּ יָגוֹן וַֽאֲנָחָה. וּמְלוֹךְ עָלֵֽינוּ מְהֵרָה אַתָּה יְהֹוָה לְבַדְּךָ, בְּחֶֽסֶד וּבְרַֽחֲמִים, בְּצֶֽדֶק וּבְמִשְׁפָּט: בָּרוּךְ אַתָּה יוּהוּווּהוּ, מֶֽלֶךְ אוֹהֵב צְדָקָה וּמִשְׁפָּט: בעשרת ימי תשובה אומרים: הַמֶּלֶךְ הַמִּשְׁפָּט:
 
 
-Restore our Judges (of the Sanhedrin) as at first, our advisers as in the beginning, remove from us sorrow groan, rule upon us speedily, You alone L·rd, with lovingkindness compassion, with righteousness justice Blessed are You, L·rd, King Who loves righteousness justice. [In 10 Days of Repentance Say instead: The King, The Judge]
+Restore our Judges (of the Sanhedrin) as at first, & our advisers as in the beginning, & remove from us sorrow & groan, & rule upon us speedily, You alone L·rd, with lovingkindness & compassion, with righteousness & justice Blessed are You, L·rd, King Who loves righteousness & justice. [In 10 Days of Repentance Say instead: The King, The Judge]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 24
@@ -4999,7 +4999,7 @@ Restore our Judges (of the Sanhedrin) as at first, our advisers as in the beginn
 **לַמִּינִים** וְלַמַּלְשִׁינִים אַל־תְּהִי תִקְוָה, וְכָל־הַזֵּדִים כְּרֶֽגַע יֹאבֵֽדוּ, וְכָל־אֽוֹיְבֶֽיךָ וְכָל־שֽׂוֹנְאֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ, וּמַלְכוּת הָֽרִשְׁעָה מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְכַלֵּם וְתַכְנִיעֵם בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יָהָוָהָ, שׁוֹבֵר אוֹיְבִים וּמַכְנִֽיעַ מִינִים:
 
 
-For the informers the heretics, let their be no hope. And all the wicked, let them perish in an instant, And all Your enemies all Your haters, may they quickly be terminated, as for a wicked government, may You uproot smash terminate subdue them speedily in our days. Blessed are You, L·rd, Who smashes the enemies subdues wicked. (the Heretics)
+For the informers & the heretics, let their be no hope. And all the wicked, let them perish in an instant, And all Your enemies & all Your haters, may they quickly be terminated, & as for a wicked government, may You uproot & smash & terminate & subdue them speedily in our days. Blessed are You, L·rd, Who smashes the enemies & subdues wicked. (the Heretics)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 25
@@ -5010,7 +5010,7 @@ For the informers the heretics, let their be no hope. And all the wicked, let th
 **עַל** הַצַּדִּיקִים וְעַל הַֽחֲסִידִים, וְעַל שְׁאֵרִית עַמְּךָ בֵּית יִשְׂרָאֵל, וְעַל פְּלֵיטַת בֵּית סֽוֹפְרֵיהֶם, וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ, יֶֽהֱמוּ נָא רַֽחֲמֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ, וְתֵן שָׂכָר טוֹב לְכָל־הַבּֽוֹטְחִים בְּשִׁמְךָ בֶּֽאֱמֶת, וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם. וּלְעוֹלָם לֹא נֵבוֹשׁ כִּי בְךָ בָטָֽחְנוּ, וְעַל חַסְדְּךָ הַגָּדוֹל בֶּֽאֱמֶת נִשְׁעָֽנְנוּ: בָּרוּךְ אַתָּה יוּהוּווּהוּ, מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:
 
 
-Upon the righteous the pious, all the remnant of Your people, the House of Israel, on their elders, on the remnant of the academies of [Torah] sages, upon the righteous converts upon us, awaken, please, Your mercy L·rd, our G·d, give us good reward, to all that have true faith in Your Name, place our lot with them, upon Your great mercy, we truly rely. Blessed are You, L·rd, a support an assurance, for the righteous.
+Upon the righteous & the pious, & all the remnant of Your people, the House of Israel, & on their elders, & on the remnant of the academies of [Torah] sages, & upon the righteous converts & upon us, awaken, please, Your mercy L·rd, our G·d, & give us good reward, to all that have true faith in Your Name, & place our lot with them, & upon Your great mercy, we truly rely. Blessed are You, L·rd, a support & an assurance, for the righteous.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 26
@@ -5021,7 +5021,7 @@ Upon the righteous the pious, all the remnant of Your people, the House of Israe
 **תִּשְׁכּוֹן** בְּתוֹךְ יְרוּשָׁלַֽיִם עִֽירְךָ כַּאֲשֶׁר דִּבַּֽרְתָּ, וְכִסֵּא דָוִד עַבְדְּךָ מְהֵרָה בְּתוֹכָהּ תָּכִין, וּבְנֵה אוֹתָהּ בִּנְיַן עוֹלָם בִּמְהֵרָה בְיָמֵֽינוּ:
 
 
-Dwell within Jerusalem Your city, as You spoke about, the throne of David, Your servant, speedily prepare it within it, build it an eternal structure speedily in our days....
+Dwell within Jerusalem Your city, as You spoke about, & the throne of David, Your servant, speedily prepare it within it, & build it an eternal structure speedily in our days....
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 27
@@ -5060,7 +5060,7 @@ Blessed are You, L·rd, Who builds Jerusalem.
 **אֶת** צֶֽמַח דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִֽיחַ, וְקַרְנוֹ תָּרוּם בִּישֽׁוּעָתֶֽךָ, כִּי לִֽישׁוּעָֽתְךָ קִוִּֽינוּ כָּל־הַיּוֹם: בָּרוּךְ אַתָּה יִהִוִהִ, מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:
 
 
-The offspring of [the Kingship of] David, Your servant, may you speedily cause to blossom, raise his horn (i.e., Power) with Your salvation, for Your salvation, for we hope for look forward to all day. Blessed are You, L·rd, Who causes the horn of salvation to sprout.
+The offspring of [the Kingship of] David, Your servant, may you speedily cause to blossom, & raise his horn (i.e., Power) with Your salvation, for Your salvation, for we hope for & look forward to all day. Blessed are You, L·rd, Who causes the horn of salvation to sprout.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 31
@@ -5071,7 +5071,7 @@ The offspring of [the Kingship of] David, Your servant, may you speedily cause t
 **שְׁמַע** קוֹלֵֽנוּ, יְהֹוָה אֱלֹהֵֽינוּ, אָב הָרַֽחֲמָן, רַחֵם עָלֵֽינוּ, וְקַבֵּל בְּרַֽחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ, כִּי אֵל שׁוֹמֵֽעַ תְּפִלּוֹת וְתַֽחֲנוּנִים אָֽתָּה. וּמִלְּפָנֶֽיךָ מַלְכֵּֽנוּ, רֵיקָם אַל־תְּשִׁיבֵֽנוּ, חָנֵּֽנוּ וַֽעֲנֵֽנוּ וּשְׁמַע תְּפִלָּתֵֽנוּ.
 
 
-Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept with mercy favor our prayers, for You are G·d, Who hears prayers supplications. And from before You, our King, do not send us back empty [handed], grace us [with benevolence], respond to us hear our prayers,
+Hear our voice L·rd our G·d, merciful Father, have pity & mercy upon us, & accept with mercy & favor our prayers, for You are G·d, Who hears prayers & supplications. And from before You, our King, do not send us back empty [handed], grace us [with benevolence], & respond to us & hear our prayers,
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 32
@@ -5111,7 +5111,7 @@ for You hear the prayer of each mouth. *** Blessed are You, our G·d, Who hears 
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וְלִתְפִלָּתָם שְׁעֵה, וְהָשֵׁב הָֽעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ, וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם, מְהֵרָה בְּאַֽהֲבָה תְקַבֵּל בְּרָצוֹן, וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, restore the [divine offering] service to the inner Sanctuary of Your house, the fires [of the offerings] of Israel their prayers speedily lovingly accept with favor, let You continually have satisfaction from the service of Your people Israel.
+Find favor, L·rd, our G·d, in Your people Israel, & to their prayers turn, & restore the [divine offering] service to the inner Sanctuary of Your house, & the fires [of the offerings] of Israel & their prayers speedily lovingly accept with favor, & let You continually have satisfaction from the service of Your people Israel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 36
@@ -5122,7 +5122,7 @@ Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, resto
 בראש חודש ובחול המועד אומרים:
 
 
-(Rosh Hodesh, Intermed. days Passover Sukot say)
+(Rosh Hodesh, Intermed. days Passover & Sukot say)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 37
@@ -5133,7 +5133,7 @@ Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, resto
 אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּֽיעַ וְיֵרָאֶה, וְיֵרָצֶה וְיִשָּׁמַע, וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ, זִכְרוֹן יְרוּשָׁלַֽיִם עִירָךְ, וְזִכְרוֹן מָשִֽׁיחַ בֶּן־דָּוִד עַבְדָּךְ, וְזִכְרוֹן כָּל־עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ, לִפְלֵיטָה, לְטוֹבָה, לְחֵן, לְחֶֽסֶד וּלְרַחֲמִים, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, בְּיוֹם
 
 
-Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor, be heard, be considered, be remembered our remembrance, the remembrance of our Patriarchs, the remembrance of Jerusalem, Your city, the remembrance of the Messiah, the son of David, Your servant, the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, mercy, for a good life, on this day of
+Our G·d, & G·d of Our forefathers, may it rise, & come, arrive, appear, find favor, & be heard, & be considered, & be remembered & our remembrance, & the remembrance of our Patriarchs, & the remembrance of Jerusalem, Your city, & the remembrance of the Messiah, the son of David, Your servant, & the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, & mercy, for a good life, on this day of
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 38
@@ -5177,7 +5177,7 @@ Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor
 לְרַחֵם בּוֹ עָלֵֽינוּ וּלְהוֹשִׁיעֵֽנוּ. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה, וּפָקְדֵֽנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים טוֹבִים, בִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּֽנוּ, וַחֲמוֹל וְרַחֵם עָלֵֽינוּ, וְהוֹשִׁיעֵֽנוּ כִּי אֵלֶֽיךָ עֵינֵֽינוּ, כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
-to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on it for good, consider us on it with blessing, deliver us on it for good life, With a pronouncement of deliverance mercy. Take pity be gracious to us, have mercy be compassionate with us save us for upon You are our eyes turned, For You are G·d, King, gracious compassionate.
+to have mercy on it (this day) upon us & to save us. Remember L·rd, our G·d, on it for good, & consider us on it with blessing, & deliver us on it for good life, With a pronouncement of deliverance & mercy. Take pity & be gracious to us, & have mercy & be compassionate with us & save us for upon You are our eyes turned, For You are G·d, King, gracious & compassionate.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 42
@@ -5188,7 +5188,7 @@ to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on 
 **וְאַתָּה** בְּרַֽחֲמֶֽיךָ הָרַבִּים, תַּחְפֹּץ בָּֽנוּ וְתִרְצֵֽנוּ, וְתֶֽחֱזֶֽינָה עֵינֵֽינוּ בְּשֽׁוּבְךָ לְצִיּוֹן בְּרַֽחֲמִים: בָּרוּךְ אַתָּה יִהִוִהִ, הַמַּֽחֲזִיר שְׁכִֽינָתוֹ לְצִיּוֹן:
 
 
-And You, with Your great compassion, desire us let us be dear, may our eyes see Your return to Zion with compassion. Bless You, L·rd, Who returns His Divine Presence to Zion.
+And You, with Your great compassion, desire us & let us be dear, & may our eyes see Your return to Zion with compassion. Bless You, L·rd, Who returns His Divine Presence to Zion.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 43
@@ -5210,7 +5210,7 @@ And You, with Your great compassion, desire us let us be dear, may our eyes see 
 **מוֹדִים** אֲנַֽחְנוּ לָךְ, שֶׁאַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ לְעוֹלָם וָעֶד, צוּרֵֽנוּ צוּר חַיֵּֽינוּ וּמָגֵן יִשְׁעֵֽנוּ אַתָּה הוּא, לְדוֹר וָדוֹר נוֹדֶה לְךָ וּנְסַפֵּר תְּהִלָּתֶֽךָ, עַל חַיֵּֽינוּ הַמְּסוּרִים בְּיָדֶֽךָ, וְעַל נִשְׁמוֹתֵֽינוּ הַפְּקוּדוֹת לָךְ, וְעַל נִסֶּֽיךָ שֶׁבְּכָל־יוֹם עִמָּֽנוּ, וְעַל נִפְלְאוֹתֶֽיךָ וְטֽוֹבוֹתֶֽיךָ שֶׁבְּכָל־עֵת, עֶֽרֶב וָבֹֽקֶר וְצָֽהֳרָֽיִם. הַטּוֹב, כִּי לֹא כָלוּ רַחֲמֶֽיךָ, הַמְּרַחֵם, כִּי לֹא תַֽמּוּ חֲסָדֶֽיךָ, כִּי מֵֽעוֹלָם קִוִּֽינוּ לָךְ:
 
 
-We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our fathers forever, our Rock, the Rock of our lives You are He Who is a Shield of salvation. For each every generation, we will thank You will relate Your praise, upon our lives that are placed in Your Hands, upon our souls, that are entrusted in Your hands (when we sleep), upon Your miracles that all day are with us, all Your wonders goodness at all times, at night, morning afternoon. The Good [One], for Your mercy never ends, The Merciful [One are You], for Your loving-kindness never ceases, forever we have hope in You.
+We are grateful to You, that You are He Who is the L·rd, our G·d, & G·d of our fathers forever, & our Rock, the Rock of our lives & You are He Who is a Shield of salvation. For each & every generation, we will thank You & will relate Your praise, upon our lives that are placed in Your Hands, & upon our souls, that are entrusted in Your hands (when we sleep), & upon Your miracles that all day are with us, & all Your wonders & goodness at all times, at night, & morning & afternoon. The Good [One], for Your mercy never ends, The Merciful [One are You], for Your loving-kindness never ceases, forever we have hope in You.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 45
@@ -5234,7 +5234,7 @@ Thanks Of the rabbis / Said at repetition of Amid (In the repetition Of the stan
 בחנוכה ופורים אומרים:
 
 
-*(Al HaNissim) (on Purim Hanuka an extra prayer is added here)
+*(Al HaNissim) (on Purim & Hanuka an extra prayer is added here)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 47
@@ -5267,7 +5267,7 @@ On Hanukkah continue: In the days of Matitya son of Yohanan, The high priest, Th
 בפורים אומרים **בִּימֵי מָרְדְּכַי** וְאֶסְתֵּר בְּשׁוּשַׁן הַבִּירָה. כְּשֶׁעָמַד עֲלֵיהֶם הָמָן הָרָשָׁע. בִּקֵּשׁ לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד אֶת־כָּל־הַיְּהוּדִים מִנַּֽעַר וְעַד זָקֵן טַף וְנָשִׁים בְּיוֹם אֶחָד. בִּשְׁלֹשָׁה עָשָׂר לְחֹֽדֶשׁ שְׁנֵים עָשָׂר. הוּא חֹֽדֶשׁ אֲדָר. וּשְׁלָלָם לָבוֹז. וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים הֵפַֽרְתָּ אֶת־עֲצָתוֹ וְקִלְקַֽלְתָּ אֶת־מַחֲשַׁבְתּוֹ. וַהֲשֵׁבֽוֹתָ לּוֹ גְּמוּלוֹ בְרֹאשׁוֹ. וְתָלוּ אוֹתוֹ וְאֶת־בָּנָיו עַל הָעֵץ. וְעָשִֽׂיתָ עִמָּהֶם נֵס וָפֶֽלֶא וְנוֹדֶה לְשִׁמְךָ הַגָּדוֹל סֶֽלָה:
 
 
-On Purim Continue: In the days of Mordekhai Esther, in Shushan, the Capital (of Ancient Persia) – When Haman, the wicked, stood against them, asking to destroy and kill and annihilate all the Jews – from the Youth to the Elderly, Baby Women – in a single day – on the 13th of the Twelfth month – which is the month of Adar – and to pillage and take booty and You with Your great mercy – You uprooted his advice confused his thought He returned to him his wiles upon his own head – and they hung him His children upon the gallows. And You did for them miracles and wonders - and we will thank Your great name, Forever.
+On Purim Continue: In the days of Mordekhai & Esther, in Shushan, the Capital (of Ancient Persia) – When Haman, the wicked, stood against them, asking to destroy and kill and annihilate all the Jews – from the Youth to the Elderly, Baby & Women – in a single day – on the 13th of the Twelfth month – which is the month of Adar – and to pillage and take booty and You with Your great mercy – You uprooted his advice & confused his thought & He returned to him his wiles upon his own head – and they hung him & His children upon the gallows. And You did for them miracles and wonders - and we will thank Your great name, Forever.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 50
@@ -5278,7 +5278,7 @@ On Purim Continue: In the days of Mordekhai Esther, in Shushan, the Capital (of 
 **וְעַל** כֻּלָּם יִתְבָּרַךְ, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, תָּמִיד, שִׁמְךָ מַלְכֵּֽנוּ, לְעוֹלָם וָעֶד. וְכָל־הַחַיִּים יוֹדֽוּךָ סֶּֽלָה: בעשרת ימי תשובה אומרים: וּכְתֹב לְחַיִּים טוֹבִים כָּל בְּנֵי בְרִיתֶךָ. וִֽיהַֽלְלוּ וִֽיבָֽרְכוּ אֶת־שִׁמְךָ הַגָּדוֹל בֶּֽאֱמֶת לְעוֹלָם כִּי טוֹב, הָאֵל יְשֽׁוּעָתֵֽנוּ וְעֶזְרָתֵֽנוּ סֶֽלָה, הָאֵל הַטּוֹב: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, הַטּוֹב שִׁמְךָ וּלְךָ נָאֶה לְהוֹדוֹת:
 
 
-Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) always, Your Name, our King, forever ever all the living will praise You evermore. And they will praise, they will bless Your Great Name truely, constantly, for It is good, the G·d of our Salvation our Assistance, the Good G·d. Blessed are You L·rd, the Good, Your Name You are befitting to give thanks.
+Upon all of these, You are Blessed, You are Exalted & Uplifted (in our mouths) always, Your Name, our King, forever & ever & all the living will praise You evermore. And they will praise, & they will bless Your Great Name truely, constantly, for It is good, the G·d of our Salvation & our Assistance, the Good G·d. Blessed are You L·rd, the Good, Your Name & You are befitting to give thanks.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 51
@@ -5332,7 +5332,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 ואומר החזן והכהנים אחריו מילה במילה:
 
 
-[May the] L·rd bless you protect you. [Cong. Answers : Amen]
+[May the] L·rd bless you & protect you. [Cong. Answers : Amen]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 57
@@ -5345,7 +5345,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
  יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃ ועונים אָמֵן:
 
 
-[May the] L·rd shine His countenance upon you give you grace. [Cong. Answers : Amen]
+[May the] L·rd shine His countenance upon you & give you grace. [Cong. Answers : Amen]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 58
@@ -5357,7 +5357,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 רִבּוֹן הָעוֹלָמִים עָשִֽׂינוּ מַה־שֶּׁגָּזַֽרְתָּ עָלֵֽינוּ, עַשֵׂה אַתָּה מַה־שֶּׁהִבְטָחְתָּֽנוּ. הַשְׁקִ֩יפָה֩ מִמְּע֨וֹן קׇדְשְׁךָ֜ מִן־הַשָּׁמַ֗יִם וּבָרֵ֤ךְ אֶֽת־עַמְּךָ֙ אֶת־יִשְׂרָאֵ֔ל:
 
 
-[May the] L·rd lift His countenance upon you place peace upon you. [Cong. Answers : Amen]
+[May the] L·rd lift His countenance upon you & place peace upon you. [Cong. Answers : Amen]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 59
@@ -5384,7 +5384,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ ועונים כֵּן יְהִי רָצוֹן:
 
 
-[May the] L·rd bless you protect you. [Cong. Answers : Thus, May it Be His Will]
+[May the] L·rd bless you & protect you. [Cong. Answers : Thus, May it Be His Will]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 62
@@ -5395,7 +5395,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ ועונים כֵּן יְהִי רָצוֹן:
 
 
-[May the] L·rd shine His countenance upon you give you grace. [Cong. Answers : Thus, May it Be His Will]
+[May the] L·rd shine His countenance upon you & give you grace. [Cong. Answers : Thus, May it Be His Will]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 63
@@ -5406,7 +5406,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃ ועונים כֵּן יְהִי רָצוֹן: וְשָׂמ֥וּ אֶת־שְׁמִ֖י עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַאֲנִ֖י אֲבָרְכֵֽם:
 
 
-[May the] L·rd lift His countenance upon you place peace upon you. [Cong. Answers : Thus, May it Be His Will]
+[May the] L·rd lift His countenance upon you & place peace upon you. [Cong. Answers : Thus, May it Be His Will]
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 64
@@ -5417,7 +5417,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 **שִׂים** שָׁלוֹם טוֹבָה וּבְרָכָה, חַיִּים חֵן וָחֶֽסֶד וְרַֽחֲמִים, עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּֽךָ. וּבָֽרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרָה וְחַיִּים, אַֽהֲבָה וָחֶֽסֶד, צְדָקָה וְרַֽחֲמִים, בְּרָכָה וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָֽרְכֵֽנוּ וּלְבָרֵךְ אֶת־כָּל־עַמְּךָ יִשְׂרָאֵל, בְּרֹב עֹז וְשָׁלוֹם: בעשרת ימי תשובה אומרים: וּבְסֵפֶר חַיִּים, בְּרָכָה וְשָׁלוֹם, וּפַרְנָסָה טוֹבָה וִישׁוּעָה וְנֶחָמָה, וּגְזֵרוֹת טוֹבוֹת, נִזָּכֵר וְנִכָּתֵב לְפָנֶיךָ, אֲנַחְנוּ וְכָל עַמְּךָ בֵּית יִשְׂרָאֵל, לְחַיִּים טוֹבִים וּלְשָׁלוֹם. בָּרוּךְ אַתָּה יוּהוּווּהוּ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם. אָמֵן:
 
 
-Establish peace, good, blessing, life, grace kindness, compassion upon us upon all Israel, Your Nation, bless us our Father all of us together with the light of Your countenance, For with the light of Your countenance, You gave us, L·rd, our G·d, Torah Life, Love Kindness, Righteousness Compassion, Blessing Peace, it is Good in Your eyes to bless us, to bless all Your people Israel, with great force peace. Blessed are You L·rd, Who Blesses His people of Israel with Peace. Amen.
+Establish peace, good, & blessing, life, grace & kindness, & compassion upon us & upon all Israel, Your Nation, & bless us our Father all of us together with the light of Your countenance, For with the light of Your countenance, You gave us, L·rd, our G·d, Torah & Life, Love & Kindness, Righteousness & Compassion, Blessing & Peace, & it is Good in Your eyes to bless us, & to bless all Your people Israel, with great force & peace. Blessed are You L·rd, Who Blesses His people of Israel with Peace. Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 65
@@ -5428,7 +5428,7 @@ Establish peace, good, blessing, life, grace kindness, compassion upon us upon a
 **יִֽהְי֥וּ** לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
-May they find favor, the words of my mouth the thoughts of my heart, before You, L·rd, my Rock my Redeemer.
+May they find favor, the words of my mouth & the thoughts of my heart, before You, L·rd, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 66
@@ -5439,7 +5439,7 @@ May they find favor, the words of my mouth the thoughts of my heart, before You,
 **אֱלֹהַי**, נְצֹר לְשׁוֹנִי מֵרָע וְשִׂפְתוֹתַי מִדַּבֵּר מִרְמָה, וְלִמְקַלְלַי נַפְשִׁי תִדֹּם, וְנַפְשִׁי כֶּֽעָפָר לַכֹּל תִּֽהְיֶה, פְּתַח לִבִּי בְּתוֹרָתֶֽךָ, וְאַחֲרֵי מִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכָל־הַקָּמִים עָלַי לְרָעָה, מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחְשְׁבוֹתָם. יִֽהְי֗וּ כְּמֹ֥ץ לִפְנֵי־ר֑וּחַ וּמַלְאַ֖ךְ יְהֹוָ֣ה דּוֹחֶֽה. קַבֵּל רִנַּת עַמֶּךָ. שַׂגְּבֵנוּ טַהֲרֵנוּ נוֹרָא. עֲשֵׂה לְמַֽעַן שְׁמָךְ, עֲשֵׂה לְמַֽעַן יְמִינָךְ, עֲשֵׂה לְמַֽעַן תּֽוֹרָתָךְ, עֲשֵׂה לְמַֽעַן קְדֻשָּׁתָךְ.
 
 
-My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those that curse me, let my soul be silent. And let my soul be like the dust to all. Open my heart to Your Torah, after Your Mitzvot (commandments) let my soul pursue, all that rise against me for bad, quickly nullify their counsel ruin their thoughts. Do [it] for the sake of Your Name, do [it] for the sake of Your right (mercy), do [it] for the sake of Your Torah, do [it] for the sake of Your Holiness. For the sake of refraining Your beloved (Israel, from sufferance), Your right (mercy) Deliver [us], answer us.
+My G·d! Guard my tongue from Bad, & my lips from [speaking] deceit. And those that curse me, let my soul be silent. And let my soul be like the dust to all. Open my heart to Your Torah, & after Your Mitzvot (commandments) let my soul pursue, & all that rise against me for bad, quickly nullify their counsel & ruin their thoughts. Do [it] for the sake of Your Name, do [it] for the sake of Your right (mercy), do [it] for the sake of Your Torah, do [it] for the sake of Your Holiness. For the sake of refraining Your beloved (Israel, from sufferance), Your right (mercy) Deliver [us], & answer us.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 67
@@ -5479,7 +5479,7 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 רִבּוֹן הָעוֹלָמִים גָּלוּי לְפָנֶֽיךָ בִּזְמַן שֶׁבֵּית הַמִּקְדָּשׁ קַיָּם אָדָם חוֹטֵא וּמַקְרִיב קָרְבָּן, וְאֵין מַקְרִיבִים מִמֶּנוּ אֶלָא חֶלְבּוֹ וְדָמוֹ וּמִתְכַפֵר לוֹ. וְעַכְשָׁו יָשַׁבְתִּי בְּתַעֲנִית וְנִתְמָעֵט חֶלְבִּי וְדָמִי. יְהִי רָצוֹן מִלְּפָנֶֽיךָ שֶׁיְּהֵי חֶלְבִּי וְדָמִי שֶׁנִּתְמָעֵט כְּאִלּוּ הִקְרַבְתִּיו לְפָנֶיךָ עַל־גַּבֵּי הַמִזְבֵחַ וְתִרְצֵנִי:
 
 
-May they find favor [from You] - the saying of my mouth the reflections of my heart before You, my L·rd, my Rock my Redeemer.
+May they find favor [from You] - the saying of my mouth & the reflections of my heart before You, my L·rd, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 71
@@ -5490,7 +5490,7 @@ May they find favor [from You] - the saying of my mouth the reflections of my he
 **עֹשֶׂה** שָׁלוֹם בעשרת ימי תשובה אומר: הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ, וְעַל כָּל־עַמּוֹ יִשְׂרָאֵל, וְאִמְרוּ אָמֵן:
 
 
-He Who makes peace from the heights, may He with His compassion, make peace upon us all His people Israel, [Let us] say, Amen.
+He Who makes peace from the heights, may He with His compassion, make peace upon us & all His people Israel, & [Let us] say, Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 72
@@ -5567,7 +5567,7 @@ Our Father, Our King, Renew for us a Good Year
 אָבִינוּ מַלְכֵּנוּ בַּטֵּל מֵעָלֵינוּ כָּל גְּזֵרוֹת קָשׁוֹת וְרָעוֹת:
 
 
-Our Father, Our King nullify from us all All Evil Hard Decrees
+Our Father, Our King nullify from us all All Evil & Hard Decrees
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 79
@@ -5600,7 +5600,7 @@ Our Father, Our King, overturn the counsel of our enemies
 אָבִינוּ מַלְכֵּנוּ כַּלֵּה כָּל צַר וּמַשְׂטִין מֵעָלֵינוּ:
 
 
-Our Father, Our King – extinguish all pain accusations against us
+Our Father, Our King – extinguish all pain & accusations against us
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 82
@@ -5732,7 +5732,7 @@ Our Father, Our King, inscribe us in the book of the straight and simple
 אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר פַּרְנָסָה וְכַלְכָּלָה טוֹבָה:
 
 
-Our Father, Our King, inscribe us in the book of good income sustenance
+Our Father, Our King, inscribe us in the book of good income & sustenance
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 94
@@ -5743,7 +5743,7 @@ Our Father, Our King, inscribe us in the book of good income sustenance
 אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר מְחִילָה וּסְלִיחָה וְכַפָּרָה:
 
 
-Our Father, Our King, inscribe us in the book of forgiveness, pardon atonement
+Our Father, Our King, inscribe us in the book of forgiveness, pardon & atonement
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 95
@@ -5754,7 +5754,7 @@ Our Father, Our King, inscribe us in the book of forgiveness, pardon atonement
 אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר גְּאֻלָּה וִישׁוּעָה:
 
 
-Our Father, Our King inscribe us in the book of redemption salvation
+Our Father, Our King inscribe us in the book of redemption & salvation
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 96
@@ -5831,7 +5831,7 @@ Our Father, Our King, return us to complete repentance before You
 אָבִינוּ מַלְכֵּנוּ שְׁמַע קוֹלֵנוּ חוּס וְרַחֵם עָלֵינוּ:
 
 
-Our Father, Our King, listen to our voice [of prayer] have pity be merciful upon us
+Our Father, Our King, listen to our voice [of prayer] & have pity & be merciful upon us
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 103
@@ -5910,7 +5910,7 @@ Confession
 **אָנָּא** יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. תָּבֹא לְפָנֶיךָ תְּפִלָּתֵנוּ. וְאַל־תִּתְעַלַּם מַלְכֵּנוּ מִתְּחִנָּתֵנוּ. שֶׁאֵין אֲנַחְנוּ עַזֵּי פָנִים וּקְשֵׁי עֹרֶף לוֹמַר לְפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ צַדִּיקִים אֲנַחְנוּ וְלֹא חָטָאנוּ. אֲבָל חָטָאנוּ. עָוִינוּ. פָּשַׁעְנוּ. אֲנַחְנוּ וַאֲבוֹתֵינוּ וְאַנְשֵׁי בֵיתֵנוּ: **אָ**שַׁמְנוּ. **בָּ**גַדְנוּ. **גָּ**זַלְנוּ. **דִּ**בַּרְנוּ דֹפִי וְלָשׁוֹן הָרָע. **הֶ**עֱוִינוּ. **וְ**הִרְשַׁעְנוּ. **זַ**דְנוּ. **חָ**מַסְנוּ. **טָ**פַלְנוּ שֶׁקֶר וּמִרְמָה. **יָ**עַצְנוּ עֵצוֹת רָעוֹת. **כִּ**זַּבְנוּ. כָּעַסְנוּ. **לַ**צְנוּ. **מָ**רַדְנוּ. מָרִינוּ דְבָרֶיךָ. **נִ**אַצְנוּ. נִאַפְנוּ. **סָ**רַרְנוּ. **עָ**וִינוּ. **פָּ**שַׁעְנוּ. פָּגַמְנוּ. **צָ**רַרְנוּ. צִעַרְנוּ אָב וָאֵם. **קִ**שִּׁינוּ עֹרֶף. **רָ**שַׁעְנוּ. **שִׁ**חַתְנוּ. **תִּ**עַבְנוּ. תָּעִינוּ וְתִעֲתַעְנוּ. וְסַרְנוּ מִמִּצְוֹתֶיךָ וּמִמִּשְׁפָּטֶיךָ הַטּוֹבִים וְלֹא שָׁוָה לָנוּ. וְאַתָּה צַדִּיק עַל־כָּל־הַבָּא עָלֵינוּ. כִּי אֱמֶת עָשִׂיתָ. וַאֲנַחְנוּ הִרְשָׁעְנוּ:
 
 
-Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before You do not conceal Yourself, Our King, from our supplications. For we are not brazen faced stiff necked to say before You, L·rd, our G-d G-d of our Fathers – we are righteous and we have not sinned. Rather we have sinned, we have been crooked and transgressed – we and our fathers and the people of our household. We were guilty. We Rebelled. We Stole. We spoke slander and evil speech. We caused iniquity, We caused evil. We did intentional bad. We did violence. We accused falsely and deceitfully. We provided bad advice. We spoke falsity. We became angry. We mocked. We rebelled. We rebelled against your word. We provoked. We committed adultery. We left the path. We transgressed deliberately. We damaged. We caused pain. We caused pain to our father and mother. We were stiff necked. We were evil. We destroyed. We did despicable things. We made people err. We left Your Commandments and Your good laws they were not worthy of us. And You are righteous on everything that happens to us – for You did truth and we acted wickedly.
+Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before You & do not conceal Yourself, Our King, from our supplications. For we are not brazen faced & stiff necked to say before You, L·rd, our G-d & G-d of our Fathers – we are righteous and we have not sinned. Rather we have sinned, we have been crooked and transgressed – we and our fathers and the people of our household. We were guilty. We Rebelled. We Stole. We spoke slander and evil speech. We caused iniquity, We caused evil. We did intentional bad. We did violence. We accused falsely and deceitfully. We provided bad advice. We spoke falsity. We became angry. We mocked. We rebelled. We rebelled against your word. We provoked. We committed adultery. We left the path. We transgressed deliberately. We damaged. We caused pain. We caused pain to our father and mother. We were stiff necked. We were evil. We destroyed. We did despicable things. We made people err. We left Your Commandments and Your good laws & they were not worthy of us. And You are righteous on everything that happens to us – for You did truth and we acted wickedly.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 3
@@ -5921,7 +5921,7 @@ Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before Yo
 **אֵל** אֶרֶךְ אַפַּיִם אַתָּה וּבַעַל הָרַחֲמִים. גְּדֻלַּת רַחֲמֶיךָ וַחֲסָדֶיךָ הוֹדַעְתָּ לֶעָנָו מִקֶּדֶם. וְכֵן כָּתוּב בְּתוֹרָתָךְ. וַיֵּ֤רֶד יְהֹוָה֙ בֶּֽעָנָ֔ן וַיִּתְיַצֵּ֥ב עִמּ֖וֹ שָׁ֑ם וַיִּקְרָ֥א בְשֵׁ֖ם יְהֹוָֽה: וְשָׁם נֶאֱמַר:
 
 
-G·d, long to anger You are and a Master of mercy. The Greatness of Your mercy and kindness recall today for Your beloved seed, like You told the humble one [Moshe / Moses] from old. And also it is written in Your Torah: “And the L·rd descended in a cloud stood with him [Moshe/ Moses] there [in the tent of meeting]. And he called out with name – L·rd – and there it is said:
+G·d, long to anger You are and a Master of mercy. The Greatness of Your mercy and kindness recall today for Your beloved seed, like You told the humble one [Moshe / Moses] from old. And also it is written in Your Torah: “And the L·rd descended in a cloud & stood with him [Moshe/ Moses] there [in the tent of meeting]. And he called out with name – L·rd – and there it is said:
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 4
@@ -5932,7 +5932,7 @@ G·d, long to anger You are and a Master of mercy. The Greatness of Your mercy a
 **וַיַּעֲבֹ֨ר** יְהֹוָ֥ה ׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהֹוָ֣ה ׀ יְהֹוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃ נֹצֵ֥ר‏ חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙:
 
 
-And the L·rd passed by before him [Moshe] and he called: L·rd, L·rd – 1) G·d 2) Merciful 3) Gracious, 4) Long 5) to anger and 6) Great in Kindness 7) and Truth. 8) His Kindness is faithful 9) for thousands [of generations] 10) He bears iniquity, 11) and sin 12) and transgression 13) and absolves [those who repent].
+And the L·rd passed by before him [Moshe] and he called: L·rd, L·rd – 1) G·d 2) Merciful & 3) Gracious, 4) Long 5) to anger and 6) Great in Kindness 7) and Truth. 8) His Kindness is faithful 9) for thousands [of generations] 10) He bears iniquity, 11) and sin 12) and transgression 13) and absolves [those who repent].
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 5
@@ -5943,7 +5943,7 @@ And the L·rd passed by before him [Moshe] and he called: L·rd, L·rd – 1) G�
 **רַחוּם** וְחַנּוּן חָטָאנוּ לְפָנֶיךָ רַחֵם עָלֵינוּ וְהושִׁיעֵנוּ:
 
 
-Merciful Gracious One, We sinned before you – have mercy upon us and save us.
+Merciful & Gracious One, We sinned before you – have mercy upon us and save us.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 6
@@ -5966,7 +5966,7 @@ Merciful Gracious One, We sinned before you – have mercy upon us and save us.
 וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל עֲוֺנֹתָֽיו׃
 
 
-[A Psalm] by David – To You L·rd do I lift my soul. My G·d I have faith in You – Don't let me be embarrassed or let my enemies exult. Also all who have faith – let them not be embarrassed, let the enemies be embarrassed for naught. Let me understand me your ways L·rd and teach me your paths. Guide me in your truth and teach [it to] me – for You are the G·d of my salvation – in You I have faith all day. Remember Your mercy – L·rd – and Your kindness – for they are eternal. The sins of my youth and transgressions do not recall because of your kindness You remember me because of Your goodness. Good justare You L·rd – therefor You show sinners the [proper] path. You guide the humble with justice and You teach the humble his way. All the paths of the L·rd are kindness truth to those faithful to His covenant testimonies. For the sake of Your name L·rd – forgive my transgressions – for they are many. Who is this man that fears the L·rd – You lead him on the select path. His soul depends on good and his seed will inherit the land. The foundation of the L·rd is for those who fear Him and His covenant is for those that accept them. My eyes are constantly towards the L·rd – for he brings me out of the net on my feet. Turn to me and have grace upon me for I am unique and needy [person]. The sufferings of my heart have widened – from their pains You took me out. Observe my poverty and effort remove all my sins. Observe my enemies, for they have increased. And with a violent hate did they despise me. Guard my soul and save me don't make me embarrassed for I place my trust in You. Simple and just You formed me – thus I put my trust in You. Redeem G·d Yisrael from all who cause them pain. And He will redeem Yisrael from all its sins
+[A Psalm] by David – To You L·rd do I lift my soul. My G·d I have faith in You – Don't let me be embarrassed or let my enemies exult. Also all who have faith – let them not be embarrassed, let the enemies be embarrassed for naught. Let me understand me your ways L·rd and teach me your paths. Guide me in your truth and teach [it to] me – for You are the G·d of my salvation – in You I have faith all day. Remember Your mercy – L·rd – and Your kindness – for they are eternal. The sins of my youth and transgressions do not recall because of your kindness You remember me because of Your goodness. Good & justare You L·rd – therefor You show sinners the [proper] path. You guide the humble with justice and You teach the humble his way. All the paths of the L·rd are kindness & truth to those faithful to His covenant & testimonies. For the sake of Your name L·rd – forgive my transgressions – for they are many. Who is this man that fears the L·rd – You lead him on the select path. His soul depends on good and his seed will inherit the land. The foundation of the L·rd is for those who fear Him and His covenant is for those that accept them. My eyes are constantly towards the L·rd – for he brings me out of the net on my feet. Turn to me and have grace upon me for I am unique and needy [person]. The sufferings of my heart have widened – from their pains You took me out. Observe my poverty and effort & remove all my sins. Observe my enemies, for they have increased. And with a violent hate did they despise me. Guard my soul and save me don't make me embarrassed for I place my trust in You. Simple and just You formed me – thus I put my trust in You. Redeem G·d Yisrael from all who cause them pain. And He will redeem Yisrael from all its sins
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 8
@@ -6021,7 +6021,7 @@ Kaddish Titkabal – Said by Shaliach Tzibur
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא.[אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Exalted sanctified be His (G·d's) great Name. (cong.) Amen. In this world that He created according to His will. May His Kingdom reign, may he cause His redemption to sprout may He hasten His Messiah. (cong.) Amen. In your lifetime in your days, in the lifetime of the whole house of Israel, speedily soon; say ye, Amen. (cong.) Amen. Be His great Name blessed forever throughout eternity. Blessed, lauded, glorified, exalted, extolled honored, uplifted supremely exalted, the Name of the Holy One, Blessed be He. (cong.) Amen. Beyond all blessings, songs, praises consolations of this world to express; say ye, (cong.) Amen. (For
+Exalted & sanctified be His (G·d's) great Name. (cong.) Amen. In this world that He created according to His will. May His Kingdom reign, & may he cause His redemption to sprout & may He hasten His Messiah. (cong.) Amen. In your lifetime & in your days, & in the lifetime of the whole house of Israel, speedily & soon; & say ye, Amen. (cong.) Amen. Be His great Name blessed forever & throughout eternity. Blessed, lauded, glorified, exalted, extolled & honored, uplifted & supremely exalted, the Name of the Holy One, Blessed be He. (cong.) Amen. Beyond all blessings, songs, praises & consolations of this world to express; & say ye, (cong.) Amen. (For
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 13
@@ -6043,7 +6043,7 @@ Exalted sanctified be His (G·d's) great Name. (cong.) Amen. In this world that 
 **יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-May peace be abundant from heaven, with life contentment, salvation solace, deliverance healing, redemption, forgiveness atonement plenty salvation, for us all His people Israel; say ye, Amen. (cong.) Amen.
+May peace be abundant from heaven, with life & contentment, & salvation & solace, & deliverance & healing, & redemption, & forgiveness & atonement & plenty & salvation, for us & all His people Israel; & say ye, Amen. (cong.) Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 15
@@ -6055,7 +6055,7 @@ May peace be abundant from heaven, with life contentment, salvation solace, deli
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-May He Who creates peace in His high places, may He with His mercy, make peace upon us all His people Israel, say ye, Amen. (cong.) Amen
+May He Who creates peace in His high places, may He with His mercy, make peace upon us & all His people Israel, & say ye, Amen. (cong.) Amen
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 16
@@ -6074,7 +6074,7 @@ May He Who creates peace in His high places, may He with His mercy, make peace u
 (תהלים סז) **לַמְנַצֵּ֥חַ** בִּנְגִינֹ֗ת מִזְמ֥וֹר שִֽׁיר׃ אֱֽלֹהִ֗ים יְחׇנֵּ֥נוּ וִיבָרְכֵ֑נוּ יָ֤אֵֽר פָּנָ֖יו אִתָּ֣נוּ סֶֽלָה׃ לָדַ֣עַת בָּאָ֣רֶץ דַּרְכֶּ֑ךָ בְּכׇל־גּ֝וֹיִ֗ם יְשׁוּעָתֶֽךָ׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ יִ֥שְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר וּלְאֻמִּ֓ים ׀ בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ אֶ֭רֶץ נָתְנָ֣ה יְבוּלָ֑הּ יְ֝בָרְכֵ֗נוּ אֱלֹהִ֥ים אֱלֹהֵֽינוּ׃ יְבָרְכֵ֥נוּ אֱלֹהִ֑ים וְיִֽירְא֥וּ א֝וֹת֗וֹ כׇּל־אַפְסֵי־אָֽרֶץ׃
 
 
-To the Chief Musician with instrumental music, a psalm, a Song. May G·d, give us grace bless us, May He shine His countenance among us – forever. For the world to know Your way, among all the nations, Your salvation. Peoples [of the world] will thank You, G·d. All the peoples will thank You. The Nations will rejoice sing [praises] the people [of earth] for you judge the people with righteousness that You lead the nations of the earth, forever. Peoples [of the world] will thank You, G·d. All the peoples will thank You. The land will have yielded its produce – May You bless us L·rd, our G·d. L·rd bless us they will fear Him. - from the ends of the earth. (Tehillim / Psalms 67)
+To the Chief Musician with instrumental music, a psalm, a Song. May G·d, give us grace & bless us, May He shine His countenance among us – forever. For the world to know Your way, & among all the nations, Your salvation. Peoples [of the world] will thank You, G·d. All the peoples will thank You. The Nations will rejoice & sing [praises] the people [of earth] for you judge the people with righteousness & that You lead the nations of the earth, forever. Peoples [of the world] will thank You, G·d. All the peoples will thank You. The land will have yielded its produce – May You bless us L·rd, our G·d. L·rd bless us & they will fear Him. - from the ends of the earth. (Tehillim / Psalms 67)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 18
@@ -6096,7 +6096,7 @@ On Friday Afternoon - we say Mizmor of "Hash-m Melech" instead of "Lamnatzeac'"
 (תהלים צג) **יְהֹוָ֣ה** מָלָךְ֮ גֵּא֢וּת לָ֫בֵ֥שׁ לָבֵ֣שׁ יְ֭הֹוָה עֹ֣ז הִתְאַזָּ֑ר אַף־תִּכּ֥וֹן תֵּ֝בֵ֗ל בַּל־תִּמּֽוֹט׃ נָכ֣וֹן כִּסְאֲךָ֣ מֵאָ֑ז מֵעוֹלָ֣ם אָֽתָּה׃ נָשְׂא֤וּ נְהָר֨וֹת ׀ יְֽהֹוָ֗ה נָשְׂא֣וּ נְהָר֣וֹת קוֹלָ֑ם יִשְׂא֖וּ נְהָר֣וֹת דׇּכְיָֽם׃ מִקֹּל֨וֹת ׀ מַ֤יִם רַבִּ֗ים אַדִּירִ֣ים מִשְׁבְּרֵי־יָ֑ם אַדִּ֖יר בַּמָּר֣וֹם יְהֹוָֽה׃ עֵֽדֹתֶ֨יךָ ׀ נֶאֶמְנ֬וּ מְאֹ֗ד לְבֵיתְךָ֥ נַאֲוָה־קֹ֑דֶשׁ יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃
 
 
-The L·rd has reigned. He attired Himself in Majesty. The L·rd has attired girded Himself with might. You also established the world [that] it should not falter. Your Throne is established from old, You have always been. The rivers have lifted, L·rd. The rivers have lifted up their voice. The rivers will lift up their nadir. [Mightier] than the voices of many waters [ than] the powerful waves of the sea are You, in the lofty heights, L·rd. Your Testimonies are extremely trustworthy, concerning Your House, the Holy Dwelling; L·rd – for the length of days. (Tehillim / Psalm 93)
+The L·rd has reigned. He attired Himself in Majesty. The L·rd has attired & girded Himself with might. You also established the world [that] it should not falter. Your Throne is established from old, You have always been. The rivers have lifted, L·rd. The rivers have lifted up their voice. The rivers will lift up their nadir. [Mightier] than the voices of many waters [& than] the powerful waves of the sea are You, in the lofty heights, L·rd. Your Testimonies are extremely trustworthy, concerning Your House, the Holy Dwelling; L·rd – for the length of days. (Tehillim / Psalm 93)
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 20
@@ -6162,7 +6162,7 @@ Aleinu Leshabeah'
 **עָלֵֽינוּ** לְשַׁבֵּֽחַ לַֽאֲדוֹן הַכֹּל, לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית, שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָֽאֲרָצוֹת, וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָֽאֲדָמָה, שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל-הֲמוֹנָם, שֶׁהֵם מִשְׁתַּֽחֲוִים לָהֶֽבֶל וָרִיק, וּמִתְפַּלְּלִים אֶל-אֵל לֹֽא יוֹשִׁיעַ. וַֽאֲנַֽחְנוּ מִשְׁתַּחֲוִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַֽמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים. הוּא אֱלֹהֵֽינוּ, וְאֵין עוֹד אַחֵר, אֱמֶת מַלְכֵּֽנוּ וְאֶֽפֶס זוּלָתוֹ. כַּכָּתוּב בַּתּוֹרָה. וְיָדַעְתָּ֣ הַיּ֗וֹם וַהֲשֵׁבֹתָ֮ אֶל־לְבָבֶךָ֒ כִּ֤י יְהֹוָה֙ ה֣וּא הָֽאֱלֹהִ֔ים בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּ֑חַת אֵ֖ין עֽוֹד:
 
 
-It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the Molder of creation, for He did not make us as the nations of the lands, he did not establish us like the families of the earth, for He did not assign our portion as theirs, our lot like all the multitudes - for they bow to vanity emptiness pray to a god that saves not. And we bow before the King, the King of all Kings, the Holy One, Blessed be He, Who spreads out the heavens creates the foundation of the earth. And the seat of His precious abode is in Heaven above the divine presence of his power, is in the highest heights. He is our G·d, there is no other. Our G·d is true, no other is beside Him. Like it is written in the Torah - "And you shall know today, you shall take it to heart, that it is the L·rd (Hash·m), Who is G·d in the heavens above upon the earth below. There is no other.”
+It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the Molder of creation, for He did not make us as the nations of the lands, & he did not establish us like the families of the earth, for He did not assign our portion as theirs, & our lot like all the multitudes - for they bow to vanity & emptiness & pray to a god that saves not. And we bow before the King, the King of all Kings, the Holy One, Blessed be He, Who spreads out the heavens & creates the foundation of the earth. And the seat of His precious abode is in Heaven above & the divine presence of his power, is in the highest heights. He is our G·d, & there is no other. Our G·d is true, & no other is beside Him. Like it is written in the Torah - "And you shall know today, & you shall take it to heart, that it is the L·rd (Hash·m), Who is G·d in the heavens above & upon the earth below. There is no other.”
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Alenu 3
@@ -6173,7 +6173,7 @@ It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the
 **עַל** כֵּן נְקַוֶּה לָךְ, יְהֹוָה אֱלֹהֵֽינוּ, לִרְאוֹת מְהֵרָה בְּתִפְאֶֽרֶת עֻזָּךְ, לְהַֽעֲבִיר גִּלּוּלִים מִן הָאָֽרֶץ, וְהָֽאֱלִילִים כָּרוֹת יִכָּֽרֵתוּן, לְתַקֵּן עוֹלָם בְּמַלְכוּת שַׁדַּי, וְכָל-בְּנֵי בָשָׂר יִקְרְאוּ בִשְׁמֶֽךָ, לְהַפְנוֹת אֵלֶֽיךָ כָּל-רִשְׁעֵי אָֽרֶץ. יַכִּֽירוּ וְיֵֽדְעוּ כָּל-יֽוֹשְׁבֵי תֵבֵֽל, כִּי לְךָ תִכְרַע כָּל-בֶּֽרֶךְ, תִּשָּׁבַע כָּל-לָשׁוֹן. לְפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ יִכְרְעוּ וְיִפֹּֽלוּ, וְלִכְבוֹד שִׁמְךָ יְקָר יִתֵּֽנוּ, וִיקַבְּלוּ כֻלָּם אֶת-עֹל מַלְכוּתֶֽךָ, וְתִמְלוֹךְ עֲלֵיהֶם מְהֵרָה לְעוֹלָם וָעֶד. כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא, וּלְעֽוֹלְמֵי עַד תִּמְלוֹךְ בְּכָבוֹד. כַּכָּתוּב בְּתוֹרָתָךְ: יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ וְנֶאֱמַר. וְהָיָ֧ה יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כָּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד׃
 
 
-Therefore, we will hope to You L·rd, our G·d to see speedily the glory of Your Might - to remove abominable idolatry from the earth the false gods be utterly terminated, to repair the world with the Kingship of the Al·mighty. And all living flesh will call in Your Name to turn back to You all the wicked of the earth. They will recognize will know, all the inhabitants of the earth, that to You that every knee shall bow down, every tongue. Before you they will kneel bow down give honor to Your glorious name they will all accept the yolk of Your Kingship. And Reign upon them speedily forever ever. For the Kingship, it is Yours. And forevermore reign in glory. Like it is written in your Torah, “The L·rd will reign forever ever.” And it is said “and it will be the L·rd will Be King upon all of the earth. On that day the L·rd will be One (ie, only He will be worshiped) His name One.” And in Your Torah, L·rd, Our G·d, it is written saying “Hear Oh Israel, the L·rd is our G·d the L·rd is One.”
+Therefore, we will hope to You L·rd, our G·d to see speedily the glory of Your Might - to remove abominable idolatry from the earth & the false gods be utterly terminated, to repair the world with the Kingship of the Al·mighty. And all living flesh will call in Your Name to turn back to You all the wicked of the earth. They will recognize & will know, all the inhabitants of the earth, that to You that every knee shall bow down, & every tongue. Before you they will kneel & bow down & give honor to Your glorious name & they will all accept the yolk of Your Kingship. And Reign upon them speedily forever & ever. For the Kingship, it is Yours. And forevermore reign in glory. Like it is written in your Torah, “The L·rd will reign forever & ever.” And it is said “and it will be the L·rd will Be King upon all of the earth. On that day the L·rd will be One (ie, only He will be worshiped) & His name One.” And in Your Torah, L·rd, Our G·d, it is written saying “Hear Oh Israel, the L·rd is our G·d the L·rd is One.”
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Alenu 4
@@ -6220,7 +6220,7 @@ On the Night of Rosh H'odesh - there are those that have custom to say this Mizm
 **בָּרְכִ֥י** (תהילים ק״ד) נַפְשִׁ֗י אֶת־יְהֹ֫וָ֥ה יְהֹוָ֣ה אֱ֭לֹהַי גָּדַ֣לְתָּ מְּאֹ֑ד ה֖וֹד וְהָדָ֣ר לָבָֽשְׁתָּ׃ עֹֽטֶה־א֭וֹר כַּשַּׂלְמָ֑ה נוֹטֶ֥ה שָׁ֝מַ֗יִם כַּיְרִיעָֽה׃ הַ֥מְקָרֶ֥ה בַמַּ֗יִם עֲֽלִיּ֫וֹתָ֥יו הַשָּׂם־עָבִ֥ים רְכוּב֑וֹ הַֽ֝מְהַלֵּ֗ךְ עַל־כַּנְפֵי־רֽוּחַ׃ עֹשֶׂ֣ה מַלְאָכָ֣יו רוּח֑וֹת מְ֝שָׁרְתָ֗יו אֵ֣שׁ לֹהֵֽט׃ יָֽסַד־אֶ֭רֶץ עַל־מְכוֹנֶ֑יהָ בַּל־תִּ֝מּ֗וֹט עוֹלָ֥ם וָעֶֽד׃ תְּ֭הוֹם כַּלְּב֣וּשׁ כִּסִּית֑וֹ עַל־הָ֝רִ֗ים יַ֖עַמְדוּ מָֽיִם׃ מִן־גַּעֲרָ֣תְךָ֣ יְנוּס֑וּן מִן־ק֥וֹל רַֽ֝עַמְךָ֗ יֵחָפֵזֽוּן׃ יַעֲל֣וּ הָ֭רִים יֵרְד֣וּ בְקָע֑וֹת אֶל־מְ֝ק֗וֹם זֶ֤ה ׀ יָסַ֬דְתָּ לָהֶֽם׃ גְּֽבוּל־שַׂ֭מְתָּ בַּל־יַעֲבֹר֑וּן בַּל־יְ֝שֻׁב֗וּן לְכַסּ֥וֹת הָאָֽרֶץ׃ הַֽמְשַׁלֵּ֣חַ מַ֭עְיָנִים בַּנְּחָלִ֑ים בֵּ֥ין הָ֝רִ֗ים יְהַלֵּכֽוּן׃ יַ֭שְׁקוּ כׇּל־חַיְת֣וֹ שָׂדָ֑י יִשְׁבְּר֖וּ פְרָאִ֣ים צְמָאָֽם׃ עֲ֭לֵיהֶם עוֹף־הַשָּׁמַ֣יִם יִשְׁכּ֑וֹן מִבֵּ֥ין עֳ֝פָאיִ֗ם יִתְּנוּ־קֽוֹל׃ מַשְׁקֶ֣ה הָ֭רִים מֵעֲלִיּוֹתָ֑יו מִפְּרִ֥י מַ֝עֲשֶׂ֗יךָ תִּשְׂבַּ֥ע הָאָֽרֶץ׃ מַצְמִ֤יחַ חָצִ֨יר ׀ לַבְּהֵמָ֗ה וְ֭עֵשֶׂב לַעֲבֹדַ֣ת הָאָדָ֑ם לְה֥וֹצִיא לֶ֗֝חֶם מִן־הָאָֽרֶץ׃ וְיַ֤יִן ׀ יְשַׂמַּ֬ח לְֽבַב־אֱנ֗וֹשׁ לְהַצְהִ֣יל פָּנִ֣ים מִשָּׁ֑מֶן וְ֝לֶ֗חֶם לְֽבַב־אֱנ֥וֹשׁ יִסְעָֽד׃ יִ֭שְׂבְּעוּ עֲצֵ֣י יְהֹוָ֑ה אַֽרְזֵ֥י לְ֝בָנ֗וֹן אֲשֶׁ֣ר נָטָֽע׃ אֲשֶׁר־שָׁ֭ם צִפֳּרִ֣ים יְקַנֵּ֑נוּ חֲ֝סִידָ֗ה בְּרוֹשִׁ֥ים בֵּיתָֽהּ׃ הָרִ֣ים הַ֭גְּבֹהִים לַיְּעֵלִ֑ים סְ֝לָעִ֗ים מַחְסֶ֥ה לַֽשְׁפַנִּֽים׃ עָשָׂ֣ה יָ֭רֵחַ לְמוֹעֲדִ֑ים שֶׁ֝֗מֶשׁ יָדַ֥ע מְבוֹאֽוֹ׃ תָּֽשֶׁת־חֹ֭שֶׁךְ וִ֣יהִי לָ֑יְלָה בּוֹ־תִ֝רְמֹ֗שׂ כׇּל־חַיְתוֹ־יָֽעַר׃ הַ֭כְּפִירִים שֹׁאֲגִ֣ים לַטָּ֑רֶף וּלְבַקֵּ֖שׁ מֵאֵ֣ל אׇכְלָֽם׃ תִּזְרַ֣ח הַ֭שֶּׁמֶשׁ יֵאָסֵפ֑וּן וְאֶל־מְ֝עוֹנֹתָ֗ם יִרְבָּצֽוּן׃ יֵצֵ֣א אָדָ֣ם לְפׇעֳל֑וֹ וְֽלַעֲבֹ֖דָת֣וֹ עֲדֵי־עָֽרֶב׃ מָה־רַבּ֬וּ מַעֲשֶׂ֨יךָ ׀ יְֽהֹוָ֗ה כֻּ֭לָּם בְּחׇכְמָ֣ה עָשִׂ֑יתָ מָלְאָ֥ה הָ֝אָ֗רֶץ קִנְיָנֶֽךָ׃ זֶ֤ה ׀ הַיָּ֥ם גָּדוֹל֮ וּרְחַ֢ב יָ֫דָ֥יִם שָֽׁם־רֶ֭מֶשׂ וְאֵ֣ין מִסְפָּ֑ר חַיּ֥וֹת קְ֝טַנּ֗וֹת עִם־גְּדֹלֽוֹת׃ שָׁ֭ם אֳנִיּ֣וֹת יְהַלֵּכ֑וּן לִ֝וְיָתָ֗ן זֶֽה־יָצַ֥רְתָּ לְשַֽׂחֶק־בּֽוֹ׃ כֻּ֭לָּם אֵלֶ֣יךָ יְשַׂבֵּר֑וּן לָתֵ֖ת אׇכְלָ֣ם בְּעִתּֽוֹ׃ תִּתֵּ֣ן לָ֭הֶם יִלְקֹט֑וּן תִּפְתַּ֥ח יָ֝דְךָ֗ יִשְׂבְּע֥וּן טֽוֹב׃ תַּסְתִּ֥יר פָּנֶיךָ֮ יִֽבָּהֵ֫ל֥וּן תֹּסֵ֣ף ר֭וּחָם יִגְוָע֑וּן וְֽאֶל־עֲפָרָ֥ם יְשׁוּבֽוּן׃ תְּשַׁלַּ֣ח ר֭וּחֲךָ יִבָּרֵא֑וּן וּ֝תְחַדֵּ֗שׁ פְּנֵ֣י אֲדָמָֽה׃ יְהִ֤י כְב֣וֹד יְהֹוָ֣ה לְעוֹלָ֑ם יִשְׂמַ֖ח יְהֹוָ֣ה בְּמַעֲשָֽׂיו׃ הַמַּבִּ֣יט לָ֭אָרֶץ וַתִּרְעָ֑ד יִגַּ֖ע בֶּהָרִ֣ים וְֽיֶעֱשָֽׁנוּ׃ אָשִׁ֣ירָה לַיהֹוָ֣ה בְּחַיָּ֑י אֲזַמְּרָ֖ה לֵאלֹהַ֣י בְּעוֹדִֽי׃ יֶעֱרַ֣ב עָלָ֣יו שִׂיחִ֑י אָ֝נֹכִ֗י אֶשְׂמַ֥ח בַּיהֹוָֽה׃ יִתַּ֤מּוּ חַטָּאִ֨ים ׀ מִן־הָאָ֡רֶץ וּרְשָׁעִ֤ים ׀ ע֤וֹד אֵינָ֗ם בָּרְכִ֣י נַ֭פְשִׁי אֶת־יְהֹוָ֗ה הַֽלְלוּיָֽהּ׃
 
 
-Bless my soul L·rd. L·rd - my G·d – You are Very Great – Majesty splendor You have attired; He enwraps [Himself] with light like a garment, [and] stretches out the heavens like a curtain. He Who roofs with waters His upper chambers. He makes the clouds His chariot – Who walks on the wings of wind. Who makes His Messengers [from] winds – His servants – are flaming fire. He founded the earth upon its firmament – it will not falter forever. The depths, as with a garment He covered them, upon the mountains stand the water. From Your rebuke they flee; from the voice of your Thunder – they rushed away; Ascending mountains and descending to valleys – to this place that you founded for them. A boundary did You establish without letting them pass; without letting them return to cover the earth. He sends streams in the valleys, between the mountains they flow. They (the rivers) irrigate all of the beasts the field, they satiate the wild animals thirst. Near them do birds of the sky dwell, from among the branches they give their voice [in song]. He irrigates mountains from His upper chambers, with the fruits of Your handiwork You satiate the earth. He sprouts grass for the animals and vegetation for the service, for man to extract bread from the earth. And wine gladdens the heart of man – to make the face shine from oil and with bread are the hearts of man satiated. You satiate the trees – L·rd – the cedars of Lebanon – that were planted. Where are birds – You direct the stork with to her house in the junipers. High mountains are for the chamois - rocks a refuge for the rock badgers. He made the moon for the seasons – the sun to know its coming. You spread Darkness and it is night – when all creatures swarm the forest. The Young lions roar upon their prey – and ask from G·d their food. You shine the sun – and gather them and to their dwelling they go to lie. A man goes to his labor and to his work while it is night. How great are Your works, L·rd, all of them with great wisdom did You make them – the earth is full of Your creatures. This is the great ocean – and width of hands – there swarms – and there uncountable small creatures with the large ones. There the ships go – this You created to sail in it. All of them you give sustenance – to give them food in their proper time. You give to them their gatherings, You open your hands and hey are sustained well. You conceal Your face – they are bewildered – You remove their breath and they die and they return to their dust. You send Your spirit – you created them and renew the face of the earth. May the Honor of the L·rd be eternal - let the L·rd rejoice in his creations. He looks to the earth and it trembles, He touches the mountains and they smoke. I will sing to the L·rd while alive, I will chant to my G·d while I still remain [alive]. I will make my conversations pleasant to Him – I will rejoice with the L·rd. Sins will cease from the land and the wicked will be no more – Bless my soul L·rd – Halleluy-a (Tehillim / Psalm 104)
+Bless my soul L·rd. L·rd - my G·d – You are Very Great – Majesty & splendor You have attired; He enwraps [Himself] with light like a garment, [and] stretches out the heavens like a curtain. He Who roofs with waters His upper chambers. He makes the clouds His chariot – Who walks on the wings of wind. Who makes His Messengers [from] winds – His servants – are flaming fire. He founded the earth upon its firmament – it will not falter forever. The depths, as with a garment He covered them, upon the mountains stand the water. From Your rebuke they flee; from the voice of your Thunder – they rushed away; Ascending mountains and descending to valleys – to this place that you founded for them. A boundary did You establish without letting them pass; without letting them return to cover the earth. He sends streams in the valleys, between the mountains they flow. They (the rivers) irrigate all of the beasts the field, they satiate the wild animals thirst. Near them do birds of the sky dwell, from among the branches they give their voice [in song]. He irrigates mountains from His upper chambers, with the fruits of Your handiwork You satiate the earth. He sprouts grass for the animals and vegetation for the service, for man to extract bread from the earth. And wine gladdens the heart of man – to make the face shine from oil and with bread are the hearts of man satiated. You satiate the trees – L·rd – the cedars of Lebanon – that were planted. Where are birds – You direct the stork with to her house in the junipers. High mountains are for the chamois - rocks a refuge for the rock badgers. He made the moon for the seasons – the sun to know its coming. You spread Darkness and it is night – when all creatures swarm the forest. The Young lions roar upon their prey – and ask from G·d their food. You shine the sun – and gather them and to their dwelling they go to lie. A man goes to his labor and to his work while it is night. How great are Your works, L·rd, all of them with great wisdom did You make them – the earth is full of Your creatures. This is the great ocean – and width of hands – there swarms – and there uncountable small creatures with the large ones. There the ships go – this You created to sail in it. All of them you give sustenance – to give them food in their proper time. You give to them their gatherings, You open your hands and hey are sustained well. You conceal Your face – they are bewildered – You remove their breath and they die and they return to their dust. You send Your spirit – you created them and renew the face of the earth. May the Honor of the L·rd be eternal - let the L·rd rejoice in his creations. He looks to the earth and it trembles, He touches the mountains and they smoke. I will sing to the L·rd while alive, I will chant to my G·d while I still remain [alive]. I will make my conversations pleasant to Him – I will rejoice with the L·rd. Sins will cease from the land and the wicked will be no more – Bless my soul L·rd – Halleluy-a (Tehillim / Psalm 104)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Barchu 4
@@ -6231,7 +6231,7 @@ Bless my soul L·rd. L·rd - my G·d – You are Very Great – Majesty splendor
 **לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל יִשְׂרָאֵל, הִנֵּה אֲנַחְנוּ בָּאִים לְהִתְפַּלֵּל תְּפִלַּת עַרְבִית שֶׁתִּקֵּן יַעֲקֹב אָבִינוּ עָלָיו הַשָּׁלוֹם, עִם כָּל־הַמִּצְוֹת הַכְּלוּלוֹת בָּהּ, לְתַקֵּן אֶת שָׁרְשָׁהּ בְּמָקוֹם עֶלְיוֹן, לַעֲשׂות נַחַת רוּחַ לְיוֹצְרֵנוּ וְלַעֲשׂוֹת רְצוֹן בּוֹרְאֵנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃ שתי פעמים
 
 
-For the sake of the unification of the Holy One, Blessed be He, His Divine Presence – with awe love love awe - to unify of the Name of [letter] Yud, Hei with Vav Hei with a Complete Unity in the name of all Yisrael. Behold we come to pray the Evening Service, that was instituted by Yaakov / Jacob our Patriarch, peace be upon him, with all of the Mitzvot / commandments included in it, to repair the source in a high place, to give serenity to the One Who Formed us and to do the will of our Creator. May the goodwill of our L·rd, our G·d, be upon us. [Oh, G·d] establish our handiwork for us. And our handiwork establish (two times)
+For the sake of the unification of the Holy One, Blessed be He, & His Divine Presence – with awe & love & love & awe - to unify of the Name of [letter] Yud, Hei with Vav Hei with a Complete Unity in the name of all Yisrael. Behold we come to pray the Evening Service, that was instituted by Yaakov / Jacob our Patriarch, peace be upon him, with all of the Mitzvot / commandments included in it, to repair the source in a high place, to give serenity to the One Who Formed us and to do the will of our Creator. May the goodwill of our L·rd, our G·d, be upon us. [Oh, G·d] establish our handiwork for us. And our handiwork establish (two times)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Barchu 5
@@ -6264,7 +6264,7 @@ The L·rd of Hosts is with us – He is a refuge for us – the G-d of Yaakov / 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Exalted sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, may he cause His redemption to sprout may He hasten His Messiah. [cong. - Amen.] In your lifetime in your days, in the lifetime of the whole house of Israel, speedily soon; say ye, Amen. [cong. - Amen.] Be His great Name blessed forever throughout eternity. Blessed, lauded, glorified, exalted, extolled honored, uplifted supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises consolations of this world to express; say ye, [cong. - Amen.]
+Exalted & sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, & may he cause His redemption to sprout & may He hasten His Messiah. [cong. - Amen.] In your lifetime & in your days, & in the lifetime of the whole house of Israel, speedily & soon; & say ye, Amen. [cong. - Amen.] Be His great Name blessed forever & throughout eternity. Blessed, lauded, glorified, exalted, extolled & honored, uplifted & supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises & consolations of this world to express; & say ye, [cong. - Amen.]
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Barchu 8
@@ -6275,7 +6275,7 @@ Exalted sanctified be His (G·d's) great Name. [cong. - Amen.] In this world tha
 **וְה֤וּא** רַח֨וּם ׀ יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ:
 
 
-And He is Merciful, He Atones for Sin Does not Destroy. And He abundantly removes his anger and he does not flare up his entire wrath. L-rd, Save. The King who answers us on the day we call out to Him.
+And He is Merciful, He Atones for Sin & Does not Destroy. And He abundantly removes his anger and he does not flare up his entire wrath. L-rd, Save. The King who answers us on the day we call out to Him.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Barchu 9
@@ -6344,7 +6344,7 @@ Blessed are You, L·rd, Our G-d, King of the Universe – that with His word –
 **אַהֲבַת** עוֹלָם בֵּית יִשְׂרָאֵל עַמְּךָ אָהָבְתָּ, תּוֹרָה וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָֽנוּ לִמַּֽדְתָּ, עַל־כֵּן יְהֹוָה אֱלֹהֵֽינוּ, בְּשָׁכְבֵֽנוּ וּבְקוּמֵֽנוּ נָשִֽׂיחַ בְּחֻקֶּֽיךָ, וְנִשְׂמַח וְנַֽעֲלוֹז בְּדִבְרֵי תַלְמוּד תּֽוֹרָתֶֽךָ וּמִצְוֹתֶֽיךָ וְחֻקּוֹתֶֽיךָ לְעוֹלָם וָעֶד, כִּי־הֵם חַיֵּֽינוּ וְאֹֽרֶךְ יָמֵֽינוּ, וּבָהֶם נֶהְגֶּה יוֹמָם וָלָֽיְלָה, וְאַֽהֲבָֽתְךָ לֹא תָסוּר מִמֶּֽנּוּ לְעֽוֹלָמִים: בָּרוּךְ אַתָּה יְהֹוָה, אוֹהֵב אֶת־עַמּוֹ יִשְׂרָאֵל:
 
 
-With Eternal Love of the House of Israel – Your people – you loved – Torah Mitzvot decrees and ordinances – You taught us. Therefore, L·rd our G-d, upon our lying down and upon our rising – we will converse in your laws and rejoice and exult in the words of Your Torah's Teachings, and commandments and decrees forever more. For they are our lives and the length of our days, and with them we will delve day and night. And your love – do not remove from us forever – Blessed are You, L·rd, who loves his people – Yisrael.
+With Eternal Love of the House of Israel – Your people – you loved – Torah & Mitzvot & decrees and ordinances – You taught us. Therefore, L·rd our G-d, upon our lying down and upon our rising – we will converse in your laws and rejoice and exult in the words of Your Torah's Teachings, and commandments and decrees forever more. For they are our lives and the length of our days, and with them we will delve day and night. And your love – do not remove from us forever – Blessed are You, L·rd, who loves his people – Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 4
@@ -6374,7 +6374,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE
 בלחש: בָּרוּךְ, שֵּׁם כְּבוֹד מַלְכוּתוֹ, לְעוֹלָם וָעֶד:
 
 
-(Silently) Blessed be His Name glorious sovereignty forever.
+(Silently) Blessed be His Name & glorious sovereignty forever.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 7
@@ -6385,7 +6385,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE
 **וְאָ֣הַבְתָּ֔** (דברים ו ה) אֵ֖ת יְהֹוָ֣ה אֱלֹהֶ֑יךָ בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃ וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃ וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃ וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃
 
 
-And you shall love the L·rd, your G·d, with all your heart with all your soul with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house when you walk by the way, when your lie down when you rise up. And you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house upon your gates. (Devarim / Deut. 6:4-9)
+And you shall love the L·rd, your G·d, with all your heart & with all your soul & with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house & when you walk by the way, when your lie down & when you rise up. And you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house & upon your gates. (Devarim / Deut. 6:4-9)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 8
@@ -6396,7 +6396,7 @@ And you shall love the L·rd, your G·d, with all your heart with all your soul 
 **וְהָיָ֗ה** (דברים יא יג) אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לְאַהֲבָ֞ה אֶת־יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ וּלְעׇבְד֔וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃ וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִֽירֹשְׁךָ֖ וְיִצְהָרֶֽךָ׃ וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃ הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃ וְחָרָ֨ה אַף־יְהֹוָ֜ה בָּכֶ֗ם וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְהֹוָ֖ה נֹתֵ֥ן לָכֶֽם׃ וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם׃ וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃ לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃
 
 
-And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d to serve Him with all your heart all your soul, then I will send rain for your land in its proper time, the autumn rain the spring rain, that you may gather in your grain, your wine your oil. And I will give grass in your field for your cattle you shall eat be satisfied. Take heed to yourselves lest your heart be deceived, you turn aside serve other gods bow to them. For then the L·rd's wrath will be kindled against you, He will close up the heavens that there be no rain, land shall not yield her produce, you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart upon your soul, you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down when you rise. And you shall write them upon the doorposts of your house upon your gates. So that the L·rd will lengthen your days the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth (Devarim / Deuteronomy 11:13-21)
+And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d & to serve Him with all your heart & all your soul, then I will send rain for your land in its proper time, the autumn rain & the spring rain, that you may gather in your grain, your wine & your oil. And I will give grass in your field for your cattle & you shall eat & be satisfied. Take heed to yourselves lest your heart be deceived, & you turn aside & serve other gods & bow to them. For then the L·rd's wrath will be kindled against you, & He will close up the heavens that there be no rain, & land shall not yield her produce, & you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart & upon your soul, & you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down & when you rise. And you shall write them upon the doorposts of your house & upon your gates. So that the L·rd will lengthen your days & the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth (Devarim / Deuteronomy 11:13-21)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 9
@@ -6408,7 +6408,7 @@ And it shall be that if you hearken diligently unto My commandments which I comm
 וחוזר החזן: יְהֹוָה אֱלֹהֵיכֶם אֱמֶת:
 
 
-And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool. And it shall be to you a fringe that you may look upon, remember all the commandments of the L·rd to do them. Then shall you not stray after your heart your eyes whereafter you are wont to stray. So may you remember do all My commandments be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41) (Cong. Answers) True. (Repeat Say) The L-rd, Your G-d is True.
+And the L·rd spoke unto Moses, saying, speak unto the children of Israel & say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool. And it shall be to you a fringe that you may look upon, & remember all the commandments of the L·rd & to do them. Then shall you not stray after your heart & your eyes whereafter you are wont to stray. So may you remember & do all My commandments & be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41) (Cong. Answers) True. (Repeat & Say) The L-rd, Your G-d is True.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 10
@@ -6419,7 +6419,7 @@ And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to
 **וֶֽאֱמוּנָה** כָּל־זֹאת וְקַיָּם עָלֵֽינוּ, כִּי הוּא יְהֹוָה אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ, וַֽאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ. הַפּוֹדֵֽנוּ מִיַּד מְלָכִים, הַגֹּֽאֲלֵֽנוּ מַלְכֵּֽנוּ מִכַּף כָּל־עָֽרִיצִים, הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ, הַֽמְשַׁלֵּם גְּמוּל לְכָל־אֽוֹיְבֵי נַפְשֵֽׁנוּ. הַשָּׂם נַפְשֵֽׁנוּ בַּֽחַיִּים, וְלֹא נָתַן לַמּוֹט רַגְלֵֽנוּ, הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֽוֹיְבֵֽינוּ, וַיָּֽרֶם קַרְנֵֽנוּ עַל־כָּל־שֽׂוֹנְאֵֽינוּ. הָאֵל הָעֹשֶׂה לָֽנוּ נְקָמָה בְּפַרְעֹה, בְּאוֹתוֹת וּבְמֽוֹפְתִים בְּאַדְמַת בְּנֵי חָם. הַמַּכֶּה בְעֶבְרָתוֹ כָּל־בְּכוֹרֵי מִצְרָֽיִם, וַיּוֹצִיא אֶת־עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם. הַמַּֽעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם־סוּף, וְאֶת־רוֹדְפֵיהֶם וְאֶת־שׂוֹנְאֵיהֶם בִּתְהוֹמוֹת טִבַּע. רָאוּ בָנִים אֶת־גְּבוּרָתוֹ, שִׁבְּחוּ וְהוֹדוּ לִשְׁמוֹ, וּמַלְכוּתוֹ בְרָצוֹן קִבְּלוּ עֲלֵיהֶם. מֹשֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה, וְאָֽמְרוּ כֻלָּם. מִֽי־כָמֹ֤כָה בָּֽאֵלִם֙ יְהֹוָ֔ה מִ֥י כָּמֹ֖כָה נֶאְדָּ֣ר בַּקֹּ֑דֶשׁ נוֹרָ֥א תְהִלֹּ֖ת עֹ֥שֵׂה פֶֽלֶא׃ מַלְכֽוּתְךָ יְהֹוָה אֱלֹהֵֽינוּ רָאוּ בָנֶֽיךָ עַל הַיָּם, יַֽחַד כֻּלָּם הוֹדוּ וְהִמְלִֽיכוּ וְאָמְרוּ. יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ וְנֶֽאֱמַר. כִּֽי־פָדָ֥ה יְהֹוָ֖ה אֶֽת־יַעֲקֹ֑ב וּגְאָל֕וֹ מִיַּ֖ד חָזָ֥ק מִמֶּֽנּוּ׃ בָּרוּךְ אַתָּה יְהֹוָה, גָּאַל יִשְׂרָאֵל:
 
 
-and [we have] Faith in all this – and it is established for us, for He is the L·rd Our G-d there is none other than Him – and we are Yisrael, His people. [He is] The One Who redeems us from the hand of kings, Our King, Who Delivers us from from the hands of all tyrants, the G-d that avenges for us those that cause us pain, the One that will pay back all that was bestowed upon us to all the enemies of our souls, the One Who keeps our souls alive, and did not allow our feet to stumble, the One Who guides us upon the altars of our enemies. And who raises our countenance [horn] upon all our foes, the G-d that takes vengeance upon Pharaoh, with signs and wonders – in the land of the people of H'am, the One that Strikes with His wrath all the first-born of Egypt, He Brings out His people, Yisrael from among them to eternal freedom. Who causes His children to pass between the splittings of the Sea of Reeds, their pursuers their foes He drowned in the depths. His children observed His might – gave praise lauded Him for His Name's sake – His Kingship, they willingly, accepted upon themselves. Moshe / Moses the Children of Yisrael answered with Song great joy, they all said “Who is like You among the mighty, L·rd. Who is like You supreme in holiness, [too] awesome [for] praises - Who does wonders. Your Kingship, L·rd, our G-d Your Children saw by the Sea, united all of them gave thanks and accepted Your Kingship and said “The L·rd will reign, forever more.” And it is said “For the L·rd redeemed Yaakov / Jacob he saved him from the hand of one stronger than he.” (Jeremiah 31:10) Blessed are You L·rd, who redeems Yisrael.
+and [we have] Faith in all this – and it is established for us, for He is the L·rd Our G-d & there is none other than Him – and we are Yisrael, His people. [He is] The One Who redeems us from the hand of kings, Our King, Who Delivers us from from the hands of all tyrants, the G-d that avenges for us those that cause us pain, the One that will pay back all that was bestowed upon us to all the enemies of our souls, the One Who keeps our souls alive, and did not allow our feet to stumble, the One Who guides us upon the altars of our enemies. And who raises our countenance [horn] upon all our foes, the G-d that takes vengeance upon Pharaoh, with signs and wonders – in the land of the people of H'am, the One that Strikes with His wrath all the first-born of Egypt, & He Brings out His people, Yisrael from among them to eternal freedom. Who causes His children to pass between the splittings of the Sea of Reeds, & their pursuers & their foes He drowned in the depths. His children observed His might – & gave praise & lauded Him for His Name's sake – & His Kingship, they willingly, accepted upon themselves. Moshe / Moses & the Children of Yisrael answered with Song & great joy, & they all said “Who is like You among the mighty, L·rd. Who is like You supreme in holiness, [too] awesome [for] praises - Who does wonders. Your Kingship, L·rd, our G-d Your Children saw by the Sea, united all of them gave thanks and accepted Your Kingship and said “The L·rd will reign, forever more.” And it is said “For the L·rd redeemed Yaakov / Jacob & he saved him from the hand of one stronger than he.” (Jeremiah 31:10) Blessed are You L·rd, who redeems Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 11
@@ -6430,7 +6430,7 @@ and [we have] Faith in all this – and it is established for us, for He is the 
 **הַשְׁכִּיבֵֽנוּ** אָבִֽינוּ לְשָׁלוֹם, וְהַֽעֲמִידֵֽנוּ מַלְכֵּֽנוּ לְחַיִּים טוֹבִים וּלְשָׁלוֹם. וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ, וְתַקְּנֵֽנוּ מַלְכֵּֽנוּ בְּעֵצָה טוֹבָה מִלְּפָנֶֽיךָ, וְהוֹשִׁיעֵֽנוּ מְהֵרָה לְמַֽעַן שְׁמֶֽךָ. וְהָגֵן בַּֽעֲדֵֽנוּ, וְהָסֵר מֵעָלֵֽינוּ מַכַּת אוֹיֵב, דֶּֽבֶר, חֶֽרֶב, חֽוֹלִי, צָרָה, רָעָה, רָעָב, וְיָגוֹן, וּמַשְׁחִית, וּמַגֵּפָה. שְׁבוֹר וְהָסֵר הַשָּׂטָן מִלְּפָנֵֽינוּ וּמֵאַֽחֲרֵֽינוּ, וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ, וּשְׁמוֹר צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים טוֹבִים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם. כִּי אֵל שֽׁוֹמְרֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה מִכָּל־דָּבָר רָע וּמִפַּֽחַד לָֽיְלָה. בָּרוּךְ אַתָּה יְהֹוָה, שׁוֹמֵר אֶת־עַמּוֹ יִשְׂרָאֵל לָעַד אָמֵן:
 
 
-...Lay us down, our Father, in peace, raise us up, our King, for a good life peace. And spread upon us the shelter of Your peace, fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, [upon saying "and spread upon us" stand and concentrate upon receiving the additional Neshama / soul] and spread upon us and upon Jerusalem your city your shelter of peace. Blessed is the One spreads the shelter of peace upon us and upon His entire people Israel and upon Jerusalem. Amen.
+...Lay us down, our Father, in peace, & raise us up, our King, for a good life & peace. And spread upon us the shelter of Your peace, & fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, [upon saying "and spread upon us" stand and concentrate upon receiving the additional Neshama / soul] and spread upon us and upon Jerusalem your city your shelter of peace. Blessed is the One spreads the shelter of peace upon us and upon His entire people Israel and upon Jerusalem. Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 12
@@ -6449,7 +6449,7 @@ and [we have] Faith in all this – and it is established for us, for He is the 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Exalted sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, may he cause His redemption to sprout may He hasten His Messiah. [cong. - Amen.] In your lifetime in your days, in the lifetime of the whole house of Israel, speedily soon; say ye, Amen. [cong. - Amen.] Be His great Name blessed forever throughout eternity. Blessed, lauded, glorified, exalted, extolled honored, uplifted supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises consolations of this world to express; say ye, [cong. - Amen.]
+Exalted & sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, & may he cause His redemption to sprout & may He hasten His Messiah. [cong. - Amen.] In your lifetime & in your days, & in the lifetime of the whole house of Israel, speedily & soon; & say ye, Amen. [cong. - Amen.] Be His great Name blessed forever & throughout eternity. Blessed, lauded, glorified, exalted, extolled & honored, uplifted & supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises & consolations of this world to express; & say ye, [cong. - Amen.]
 
 
 
@@ -6474,7 +6474,7 @@ Amida [of A'rvit / Evening] Prayer of Regular Weekday
 **אֲ֭דֹנָי** שְׂפָתַ֣י תִּפְתָּ֑ח וּ֝פִ֗י יַגִּ֥יד תְּהִלָּתֶֽךָ׃
 
 
-My L·rd, open my lips , my mouth will speak Your praises.
+My L·rd, open my lips , & my mouth will speak Your praises.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 3
@@ -6485,7 +6485,7 @@ My L·rd, open my lips , my mouth will speak Your praises.
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ, אֱלֹהֵי אַבְרָהָם, אֱלֹהֵי יִצְחָק, וֵֽאלֹהֵי יַעֲקֹב. הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, אֵל עֶלְיוֹן, גּוֹמֵל חֲסָדִים טוֹבִים, קוֹנֵה הַכֹּל, וְזוֹכֵר חַסְדֵּי אָבוֹת, וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַֽהֲבָה: בעשרת ימי תשובה אומרים: זָכְרֵנוּ לְחַיִּים, מֶלֶךְ חָפֵץ בַּחַיִּים, כָּתְבֵנוּ בְּסֵפֶר חַיִּים, לְמַעַנָךְ אֱלֹהִים חַיִּים. מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יַהַוַהַ, מָגֵן אַבְרָהָם:
 
 
-Blessed are You L·rd, our G·d, G·d of our fathers, G·d of Avraham, G·d of Yitshak G·d of Yaacov. The great, the mighty the awesome G·d. Exalted G·d. Who bestows good kindness. He possesses everything recalls the kindness of the patriarchs. And brings the redeemer to their children's children, for His Name's sake, with love. King, helper, savior a shield, blessed are You L·rd, Shield of Avraham.
+Blessed are You L·rd, our G·d, & G·d of our fathers, G·d of Avraham, G·d of Yitshak & G·d of Yaacov. The great, the mighty & the awesome G·d. Exalted G·d. Who bestows good kindness. He possesses everything & recalls the kindness of the patriarchs. And brings the redeemer to their children's children, for His Name's sake, with love. King, helper, savior & a shield, blessed are You L·rd, Shield of Avraham.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 4
@@ -6507,7 +6507,7 @@ You are mighty forever, my L·rd, You revive the dead - Greatly capable of savin
 בקיץ: מוֹרִיד הַטָּל. בחורף: מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם.
 
 
-(summer) who causes dew to fall (winter) who causes the winds to blow the rain to fall.
+(summer) who causes dew to fall (winter) who causes the winds to blow & the rain to fall.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 6
@@ -6518,7 +6518,7 @@ You are mighty forever, my L·rd, You revive the dead - Greatly capable of savin
 מְכַלְכֵּל חַיִּים בְּחֶֽסֶד, מְחַיֵּה מֵתִים בְּרַֽחֲמִים רַבִּים, סוֹמֵךְ נֽוֹפְלִים, וְרוֹפֵא חוֹלִים, וּמַתִּיר אֲסוּרִים, וּמְקַיֵּם אֱמֽוּנָתוֹ לִֽישֵׁנֵי עָפָר. מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת, וּמִי דֽוֹמֶה לָךְ, מֶֽלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִֽיחַ יְשׁוּעָה. בעשרת ימי תשובה אומרים: מִי כָמוֹךָ אָב הָרַחֲמָן, זוֹכֵר יְצוּרָיו בְּרַחֲמִים לְחַיִּים. וְנֶֽאֱמָן אַתָּה לְהַֽחֲיוֹת מֵתִים: בָּרוּךְ אַתָּה יֵהֵוֵהֵ, מְחַיֵּה הַמֵּתִים:
 
 
-You sustain the living with loving-kindness. You revive the dead with great compassion. You support the fallen heal the ill. And You release those bound. And You fulfill Your faithfulness to those who sleep in the ground. Who is like You, Master of [all] powers, King, Who causes death gives life causes salvation to sprout. You are trustworthy to revive the dead. Blessed are You L·rd, Who revives the dead.
+You sustain the living with loving-kindness. You revive the dead with great compassion. You support the fallen & heal the ill. And You release those bound. And You fulfill Your faithfulness to those who sleep in the ground. Who is like You, Master of [all] powers, King, Who causes death & gives life & causes salvation to sprout. & You are trustworthy to revive the dead. Blessed are You L·rd, Who revives the dead.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 7
@@ -6529,7 +6529,7 @@ You sustain the living with loving-kindness. You revive the dead with great comp
 **אַתָּה** קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ, וּקְדוֹשִׁים בְּכָל־יוֹם יְהַֽלְלֽוּךָ סֶּֽלָה: בָּרוּךְ אַתָּה יֹהֵוָהֵ, הָאֵל הַקָּדוֹשׁ: בעשרת ימי תשובה אומרים: הַמֶּלֶךְ הַקָּדוֹשׁ:
 
 
-You are Holy, Your Name is holy, Your holy ones will praise You every day, forever. Blessed are You L·rd the Holy G·d. (10 days of repentance – the Holy King)
+You are Holy, & Your Name is holy, & Your holy ones will praise You every day, forever. Blessed are You L·rd the Holy G·d. (10 days of repentance – the Holy King)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 8
@@ -6540,7 +6540,7 @@ You are Holy, Your Name is holy, Your holy ones will praise You every day, forev
 **אַתָּה** חוֹנֵן לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה.
 
 
-You graciously bestow knowledge to man, teach mortals understanding,
+You graciously bestow knowledge to man, & teach mortals understanding,
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 9
@@ -6567,7 +6567,7 @@ You graciously bestow knowledge to man, teach mortals understanding,
 וְחָנֵּֽנוּ מֵאִתְּךָ חָכְמָה בִּינָה וָדָֽעַת: בָּרוּךְ אַתָּה יַהַוַהַ, חוֹנֵן הַדָּֽעַת:
 
 
-graciously bestow upon us from Yourself wisdom, understanding knowledge. Blessed are You L·rd, Who graciously bestows knowledge.
+graciously bestow upon us from Yourself wisdom, understanding & knowledge. Blessed are You L·rd, Who graciously bestows knowledge.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 12
@@ -6578,7 +6578,7 @@ graciously bestow upon us from Yourself wisdom, understanding knowledge. Blessed
 **הֲשִׁיבֵֽנוּ** אָבִֽינוּ לְתֽוֹרָתֶֽךָ, וְקָֽרְבֵֽנוּ מַלְכֵּֽנוּ לַֽעֲבֽוֹדָתֶֽךָ, וְהַֽחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ: בָּרוּךְ אַתָּה יֵהֵוֵהֵ, הָרוֹצֶה בִּתְשׁוּבָה:
 
 
-Return us, our Father, to Your Torah approach us, our King, to Your service, bring us back to complete repentance before You. Blessed are You the L·rd Who desires repentance.
+Return us, our Father, to Your Torah & approach us, our King, to Your service, & bring us back to complete repentance before You. Blessed are You the L·rd Who desires repentance.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 13
@@ -6589,7 +6589,7 @@ Return us, our Father, to Your Torah approach us, our King, to Your service, bri
 **סְלַח** לָֽנוּ אָבִֽינוּ כִּי חָטָֽאנוּ, מְחוֹל לָֽנוּ מַלְכֵּֽנוּ כִּי פָשָֽׁעְנוּ, כִּי אֵל טוֹב וְסַלָּח אָֽתָּה: בָּרוּךְ אַתָּה יֶהֶוֶהֶ, חַנּוּן הַמַּרְבֶּה לִסְלֹחַ:
 
 
-Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. For You are a good forgiving G·d. Blessed are You L·rd, gracious One, Who abundantly pardons.
+Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. For You are a good & forgiving G·d. Blessed are You L·rd, gracious One, Who abundantly pardons.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 14
@@ -6600,7 +6600,7 @@ Pardon us, our Father, for we transgressed. Forgive us, our King for we sinned. 
 **רְאֵה** נָא בְעָנְיֵֽנוּ, וְרִיבָֽה רִיבֵֽנוּ, וּמַהֵר לְגָאֳלֵֽנוּ גְאוּלָּה שְׁלֵמָה לְמַֽעַן שְׁמֶֽךָ, כִּי אֵל גּוֹאֵל חָזָק אָֽתָּה: בָּרוּךְ אַתָּה יְהְוְהְ, גּוֹאֵל יִשְׂרָאֵל:
 
 
-Behold, please, our affliction fight our battle, speedily redeem us, [with] a complete redemption, for Your Name. For You G·d, are a mighty Redeemer, Blessed are You L·rd, Redeemer of Yisrael.
+Behold, please, our affliction & fight our battle, & speedily redeem us, [with] a complete redemption, for Your Name. For You G·d, are a mighty Redeemer, Blessed are You L·rd, Redeemer of Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 15
@@ -6611,7 +6611,7 @@ Behold, please, our affliction fight our battle, speedily redeem us, [with] a co
 **רְפָאֵֽנוּ** יְהֹוָה וְנֵֽרָפֵא, הֽוֹשִׁיעֵֽנוּ וְנִוָּשֵֽׁעָה, כִּי תְהִלָּתֵֽנוּ אָֽתָּה, וְהַֽעֲלֵה אֲרוּכָה וּמַרְפֵּא לְכָל־תַּֽחֲלוּאֵֽינוּ וּלְכָל־מַכְאוֹבֵֽינוּ וּלְכָל־מַכּוֹתֵֽינוּ. כִּי אֵל רוֹפֵא רַחְמָן וְנֶֽאֱמָן אָֽתָּה: בָּרוּךְ אַתָּה יֹהֹוֹהֹ, רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:
 
 
-Heal us, L·rd, we will be healed. Save us we will be saved, for You are our Praise. And bring a cure healing for all of our ailments, all our pains, all our wounds for, G·d You are a compassionate faithful healer. Blessed are You L·rd, Who heals the ill of His people, Yisrael.
+Heal us, L·rd, & we will be healed. Save us & we will be saved, for You are our Praise. And bring a cure & healing for all of our ailments, & all our pains, & all our wounds for, G·d You are a compassionate & faithful healer. Blessed are You L·rd, Who heals the ill of His people, Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 16
@@ -6633,7 +6633,7 @@ Heal us, L·rd, we will be healed. Save us we will be saved, for You are our Pra
 **בָּֽרְכֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ בְּכָל־מַֽעֲשֵׂי יָדֵֽינוּ, וּבָרֵךְ שְׁנָתֵֽנוּ בְּטַֽלְלֵי רָצוֹן בְּרָכָה וּנְדָבָה, וּתְהִי אַֽחֲרִיתָהּ חַיִּים וְשָׂבָע וְשָׁלוֹם כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה, כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים: בָּרוּךְ אַתָּה יִהִוִהִ, מְבָרֵךְ הַשָּׁנִים:
 
 
-Bless us, L·rd, our G·d, in all the works of our hands bless our years with dews of favor, blessing benevolence, let its end be with life, satiety peace, like the best years of blessing, for You are a good benevolent G·d You bless the years. Blessed are You L·rd, Who blesses the years.
+Bless us, L·rd, our G·d, in all the works of our hands & bless our years with dews of favor, blessing & benevolence, & let its end be with life, & satiety & peace, like the best years of blessing, for You are a good & benevolent G·d & You bless the years. Blessed are You L·rd, Who blesses the years.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 18
@@ -6655,7 +6655,7 @@ Bless us, L·rd, our G·d, in all the works of our hands bless our years with de
 **בָּרֵךְ** עָלֵֽינוּ יְהֹוָה אֱלֹהֵֽינוּ אֶת־הַשָּׁנָה הַזֹּאת וְאֶת־כָּל־מִינֵי תְּבוּאָתָהּ לְטוֹבָה, וְתֵן טַל וּמָטָר לִבְרָכָה עַל כָּל־פְּנֵי הָאֲדָמָה, וְרַוֵּה פְּנֵי תֵבֵל וְשַׂבַּע אֶת־הָעוֹלָם כֻּלּוֹ מִטּוּבָךְ, וּמַלֵּא יָדֵֽינוּ מִבִּרְכוֹתֶֽיךָ וּמֵעֹֽשֶׁר מַתְּנוֹת יָדֶֽיךָ. שָׁמְרָה וְהַצִּֽילָה שָׁנָה זוֹ מִכָּל־דָּבָר רָע, וּמִכָּל־מִינֵי מַשְׁחִית וּמִכָּל־מִינֵי פֻרְעָנוּת, וַעֲשֵׂה לָהּ תִּקְוָה טוֹבָה וְאַחֲרִית שָׁלוֹם. חוּס וְרַחֵם עָלֶֽיהָ וְעַל כָּל־תְּבוּאָתָהּ וּפֵירוֹתֶיהָ, וּבָֽרְכָֽהּ בְּגִשְׁמֵי רָצוֹן בְּרָכָה וּנְדָבָה, וּתְהִי אַחֲרִיתָהּ חַיִּים וְשָׂבָע וְשָׁלוֹם. כַּשָּׁנִים הַטּוֹבוֹת לִבְרָכָה, כִּי אֵל טוֹב וּמֵטִיב אַתָּה וּמְבָרֵךְ הַשָּׁנִים. בָּרוּךְ אַתָּה יִהִוִהִ, מְבָרֵךְ הַשָּׁנִים:
 
 
-Bless for us, L·rd, our G·d, this year, all types of its produce for good, provide dew rain for blessing on the entire face of the land quench the face of the earth, satiate the entire world with Your good, fill our hands from Your blessings the wealth of the gifts of Your hands. Protect save this year from any bad thing, any kind of destruction, any kind of retribution, make for it good hope, an ending of peace. Have compassion mercy upon it upon all of its produce fruits, bless it with rains of goodwill, blessing benevolence, let its end be with life, satiety peace, like the good years of blessing, for You are a good benevolent G·d You bless the years. Blessed are You L·rd, Who blesses the years.
+Bless for us, L·rd, our G·d, this year, & all types of its produce for good, & provide dew & rain for blessing on the entire face of the land & quench the face of the earth, & satiate the entire world with Your good, & fill our hands from Your blessings & the wealth of the gifts of Your hands. Protect & save this year from any bad thing, & any kind of destruction, & any kind of retribution, & make for it good hope, & an ending of peace. Have compassion & mercy upon it & upon all of its produce & fruits, & bless it with rains of goodwill, blessing & benevolence, & let its end be with life, & satiety & peace, like the good years of blessing, for You are a good & benevolent G·d & You bless the years. Blessed are You L·rd, Who blesses the years.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 20
@@ -6666,7 +6666,7 @@ Bless for us, L·rd, our G·d, this year, all types of its produce for good, pro
 **תְּקַע** בְּשׁוֹפָר גָּדוֹל לְחֵֽרוּתֵֽנוּ, וְשָׂא נֵס לְקַבֵּץ גָּֽלֻיּוֹתֵֽינוּ, וְקַבְּצֵֽנוּ יַֽחַד מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ לְאַרְצֵֽנוּ: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:
 
 
-Sound a great Shofar (rams horn for Mashiah'), for our freedom, raise a flag to gather our exiles, assemble us together quickly from the four corners of the earth to our land (of Israel). Blessed are You, that assembles the displaced of His people, Israel.
+Sound a great Shofar (rams horn for Mashiah'), for our freedom, & raise a flag to gather our exiles, & assemble us together quickly from the four corners of the earth to our land (of Israel). Blessed are You, that assembles the displaced of His people, Israel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 21
@@ -6677,7 +6677,7 @@ Sound a great Shofar (rams horn for Mashiah'), for our freedom, raise a flag to 
 **הָשִֽׁיבָה** שֽׁוֹפְטֵֽינוּ כְּבָרִֽאשׁוֹנָה, וְיֽוֹעֲצֵֽינוּ כְּבַתְּחִלָּה, וְהָסֵר מִמֶּֽנּוּ יָגוֹן וַֽאֲנָחָה. וּמְלוֹךְ עָלֵֽינוּ מְהֵרָה אַתָּה יְהֹוָה לְבַדְּךָ, בְּחֶֽסֶד וּבְרַֽחֲמִים, בְּצֶֽדֶק וּבְמִשְׁפָּט: בָּרוּךְ אַתָּה יוּהוּווּהוּ, מֶֽלֶךְ אוֹהֵב צְדָקָה וּמִשְׁפָּט: בעשרת ימי תשובה אומרים: הַמֶּלֶךְ הַמִּשְׁפָּט:
 
 
-Restore our Judges (of the Sanhedrin) as at first, our advisers as in the beginning, remove from us sorrow groan, rule upon us speedily, You alone L·rd, with lovingkindness compassion, with righteousness justice Blessed are You, L·rd, King Who loves righteousness justice. [In 10 Days of Repentance Say instead: The King, The Judge]
+Restore our Judges (of the Sanhedrin) as at first, & our advisers as in the beginning, & remove from us sorrow & groan, & rule upon us speedily, You alone L·rd, with lovingkindness & compassion, with righteousness & justice Blessed are You, L·rd, King Who loves righteousness & justice. [In 10 Days of Repentance Say instead: The King, The Judge]
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 22
@@ -6688,7 +6688,7 @@ Restore our Judges (of the Sanhedrin) as at first, our advisers as in the beginn
 **לַמִּינִים** וְלַמַּלְשִׁינִים אַל־תְּהִי תִקְוָה, וְכָל־הַזֵּדִים כְּרֶֽגַע יֹאבֵֽדוּ, וְכָל־אֽוֹיְבֶֽיךָ וְכָל־שֽׂוֹנְאֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ, וּמַלְכוּת הָֽרִשְׁעָה מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְכַלֵּם וְתַכְנִיעֵם בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יָהָוָהָ, שׁוֹבֵר אוֹיְבִים וּמַכְנִֽיעַ מִינִים:
 
 
-For the informers the heretics, let their be no hope. And all the wicked, let them perish in an instant, And all Your enemies all Your haters, may they quickly be terminated, as for a wicked government, may You uproot smash terminate subdue them speedily in our days. Blessed are You, L·rd, Who smashes the enemies subdues wicked. (the Heretics)
+For the informers & the heretics, let their be no hope. And all the wicked, let them perish in an instant, And all Your enemies & all Your haters, may they quickly be terminated, & as for a wicked government, may You uproot & smash & terminate & subdue them speedily in our days. Blessed are You, L·rd, Who smashes the enemies & subdues wicked. (the Heretics)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 23
@@ -6699,7 +6699,7 @@ For the informers the heretics, let their be no hope. And all the wicked, let th
 **עַל** הַצַּדִּיקִים וְעַל הַֽחֲסִידִים, וְעַל שְׁאֵרִית עַמְּךָ בֵּית יִשְׂרָאֵל, וְעַל פְּלֵיטַת בֵּית סֽוֹפְרֵיהֶם, וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ, יֶֽהֱמוּ נָא רַֽחֲמֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ, וְתֵן שָׂכָר טוֹב לְכָל־הַבּֽוֹטְחִים בְּשִׁמְךָ בֶּֽאֱמֶת, וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם. וּלְעוֹלָם לֹא נֵבוֹשׁ כִּי בְךָ בָטָֽחְנוּ, וְעַל חַסְדְּךָ הַגָּדוֹל בֶּֽאֱמֶת נִשְׁעָֽנְנוּ: בָּרוּךְ אַתָּה יוּהוּווּהוּ, מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:
 
 
-Upon the righteous the pious, all the remnant of Your people, the House of Israel, on their elders, on the remnant of the academies of [Torah] sages, upon the righteous converts upon us, awaken, please, Your mercy L·rd, our G·d, give us good reward, to all that have true faith in Your Name, place our lot with them, upon Your great mercy, we truly rely. Blessed are You, L·rd, a support an assurance, for the righteous.
+Upon the righteous & the pious, & all the remnant of Your people, the House of Israel, & on their elders, & on the remnant of the academies of [Torah] sages, & upon the righteous converts & upon us, awaken, please, Your mercy L·rd, our G·d, & give us good reward, to all that have true faith in Your Name, & place our lot with them, & upon Your great mercy, we truly rely. Blessed are You, L·rd, a support & an assurance, for the righteous.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 24
@@ -6710,7 +6710,7 @@ Upon the righteous the pious, all the remnant of Your people, the House of Israe
 **תִּשְׁכּוֹן** בְּתוֹךְ יְרוּשָׁלַֽיִם עִֽירְךָ כַּאֲשֶׁר דִּבַּֽרְתָּ, וְכִסֵּא דָוִד עַבְדְּךָ מְהֵרָה בְּתוֹכָהּ תָּכִין, וּבְנֵה אוֹתָהּ בִּנְיַן עוֹלָם בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, בּוֹנֵה יְרוּשָׁלָיִם:
 
 
-Dwell within Jerusalem Your city, as You spoke about, the throne of David, Your servant, speedily prepare it within it, build it an eternal structure speedily in our days. Blessed are You, L·rd, Who builds Jerusalem.
+Dwell within Jerusalem Your city, as You spoke about, & the throne of David, Your servant, speedily prepare it within it, & build it an eternal structure speedily in our days. Blessed are You, L·rd, Who builds Jerusalem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 25
@@ -6721,7 +6721,7 @@ Dwell within Jerusalem Your city, as You spoke about, the throne of David, Your 
 **אֶת** צֶֽמַח דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִֽיחַ, וְקַרְנוֹ תָּרוּם בִּישֽׁוּעָתֶֽךָ, כִּי לִֽישׁוּעָֽתְךָ קִוִּֽינוּ כָּל־הַיּוֹם: בָּרוּךְ אַתָּה יִהִוִהִ, מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:
 
 
-The offspring of [the Kingship of] David, Your servant, may you speedily cause to blossom, raise his horn (i.e., Power) with Your salvation, for Your salvation, for we hope for look forward to all day. Blessed are You, L·rd, Who causes the horn of salvation to sprout.
+The offspring of [the Kingship of] David, Your servant, may you speedily cause to blossom, & raise his horn (i.e., Power) with Your salvation, for Your salvation, for we hope for & look forward to all day. Blessed are You, L·rd, Who causes the horn of salvation to sprout.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 26
@@ -6732,7 +6732,7 @@ The offspring of [the Kingship of] David, Your servant, may you speedily cause t
 **שְׁמַע** קוֹלֵֽנוּ, יְהֹוָה אֱלֹהֵֽינוּ, אָב הָרַֽחֲמָן, רַחֵם עָלֵֽינוּ, וְקַבֵּל בְּרַֽחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ, כִּי אֵל שׁוֹמֵֽעַ תְּפִלּוֹת וְתַֽחֲנוּנִים אָֽתָּה. וּמִלְּפָנֶֽיךָ מַלְכֵּֽנוּ, רֵיקָם אַל-תְּשִׁיבֵֽנוּ, חָנֵּֽנוּ וַֽעֲנֵֽנוּ וּשְׁמַע תְּפִלָּתֵֽנוּ.
 
 
-Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept with mercy favor our prayers, for You are G·d, Who hears prayers supplications. And from before You, our King, do not send us back empty [handed], grace us [with benevolence], respond to us hear our prayers,
+Hear our voice L·rd our G·d, merciful Father, have pity & mercy upon us, & accept with mercy & favor our prayers, for You are G·d, Who hears prayers & supplications. And from before You, our King, do not send us back empty [handed], grace us [with benevolence], & respond to us & hear our prayers,
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 27
@@ -6772,7 +6772,7 @@ for You hear the prayer of each mouth. *** Blessed are You, our G·d, Who hears 
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וְלִתְפִלָּתָם שְׁעֵה, וְהָשֵׁב הָֽעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ, וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם, מְהֵרָה בְּאַֽהֲבָה תְקַבֵּל בְּרָצוֹן, וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, restore the [divine offering] service to the inner Sanctuary of Your house, the fires [of the offerings] of Israel their prayers speedily lovingly accept with favor, let You continually have satisfaction from the service of Your people Israel.
+Find favor, L·rd, our G·d, in Your people Israel, & to their prayers turn, & restore the [divine offering] service to the inner Sanctuary of Your house, & the fires [of the offerings] of Israel & their prayers speedily lovingly accept with favor, & let You continually have satisfaction from the service of Your people Israel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 31
@@ -6783,7 +6783,7 @@ Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, resto
 בראש חודש ובחול המועד אומרים:
 
 
-(Rosh Hodesh, Intermed. days Passover Sukot say)
+(Rosh Hodesh, Intermed. days Passover & Sukot say)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 32
@@ -6794,7 +6794,7 @@ Find favor, L·rd, our G·d, in Your people Israel, to their prayers turn, resto
 אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּֽיעַ וְיֵרָאֶה, וְיֵרָצֶה וְיִשָּׁמַע, וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ, זִכְרוֹן יְרוּשָׁלַֽיִם עִירָךְ, וְזִכְרוֹן מָשִֽׁיחַ בֶּן־דָּוִד עַבְדָּךְ, וְזִכְרוֹן כָּל־עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ, לִפְלֵיטָה, לְטוֹבָה, לְחֵן, לְחֶֽסֶד וּלְרַחֲמִים, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, בְּיוֹם
 
 
-Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor, be heard, be considered, be remembered our remembrance, the remembrance of our Patriarchs, the remembrance of Jerusalem, Your city, the remembrance of the Messiah, the son of David, Your servant, the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, mercy, for a good life, on this day of
+Our G·d, & G·d of Our forefathers, may it rise, & come, arrive, appear, find favor, & be heard, & be considered, & be remembered & our remembrance, & the remembrance of our Patriarchs, & the remembrance of Jerusalem, Your city, & the remembrance of the Messiah, the son of David, Your servant, & the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, & mercy, for a good life, on this day of
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 33
@@ -6838,7 +6838,7 @@ Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor
 לְרַחֵם בּוֹ עָלֵֽינוּ וּלְהוֹשִׁיעֵֽנוּ. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה, וּפָקְדֵֽנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים טוֹבִים, בִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּֽנוּ, וַחֲמוֹל וְרַחֵם עָלֵֽינוּ, וְהוֹשִׁיעֵֽנוּ כִּי אֵלֶֽיךָ עֵינֵֽינוּ, כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
-to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on it for good, consider us on it with blessing, deliver us on it for good life, With a pronouncement of deliverance mercy. Take pity be gracious to us, have mercy be compassionate with us save us for upon You are our eyes turned, For You are G·d, King, gracious compassionate.
+to have mercy on it (this day) upon us & to save us. Remember L·rd, our G·d, on it for good, & consider us on it with blessing, & deliver us on it for good life, With a pronouncement of deliverance & mercy. Take pity & be gracious to us, & have mercy & be compassionate with us & save us for upon You are our eyes turned, For You are G·d, King, gracious & compassionate.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 37
@@ -6849,7 +6849,7 @@ to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on 
 **וְאַתָּה** בְּרַֽחֲמֶֽיךָ הָרַבִּים, תַּחְפֹּץ בָּֽנוּ וְתִרְצֵֽנוּ, וְתֶֽחֱזֶֽינָה עֵינֵֽינוּ בְּשֽׁוּבְךָ לְצִיּוֹן בְּרַֽחֲמִים: בָּרוּךְ אַתָּה יִהִוִהִ, הַמַּֽחֲזִיר שְׁכִֽינָתוֹ לְצִיּוֹן:
 
 
-And You, with Your great compassion, desire us let us be dear, may our eyes see Your return to Zion with compassion. Bless You, L·rd, Who returns His Divine Presence to Zion.
+And You, with Your great compassion, desire us & let us be dear, & may our eyes see Your return to Zion with compassion. Bless You, L·rd, Who returns His Divine Presence to Zion.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 38
@@ -6871,7 +6871,7 @@ And You, with Your great compassion, desire us let us be dear, may our eyes see 
 **מוֹדִים** אֲנַֽחְנוּ לָךְ, שֶׁאַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ לְעוֹלָם וָעֶד, צוּרֵֽנוּ צוּר חַיֵּֽינוּ וּמָגֵן יִשְׁעֵֽנוּ אַתָּה הוּא, לְדוֹר וָדוֹר נוֹדֶה לְךָ וּנְסַפֵּר תְּהִלָּתֶֽךָ, עַל חַיֵּֽינוּ הַמְּסוּרִים בְּיָדֶֽךָ, וְעַל נִשְׁמוֹתֵֽינוּ הַפְּקוּדוֹת לָךְ, וְעַל נִסֶּֽיךָ שֶׁבְּכָל־יוֹם עִמָּֽנוּ, וְעַל נִפְלְאוֹתֶֽיךָ וְטֽוֹבוֹתֶֽיךָ שֶׁבְּכָל־עֵת, עֶֽרֶב וָבֹֽקֶר וְצָֽהֳרָֽיִם. הַטּוֹב, כִּי לֹא כָלוּ רַחֲמֶֽיךָ, הַמְּרַחֵם, כִּי לֹא תַֽמּוּ חֲסָדֶֽיךָ, כִּי מֵֽעוֹלָם קִוִּֽינוּ לָךְ:
 
 
-We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our fathers forever, our Rock, the Rock of our lives You are He Who is a Shield of salvation. For each every generation, we will thank You will relate Your praise, upon our lives that are placed in Your Hands, upon our souls, that are entrusted in Your hands (when we sleep), upon Your miracles that all day are with us, all Your wonders goodness at all times, at night, morning afternoon. The Good [One], for Your mercy never ends, The Merciful [One are You], for Your loving-kindness never ceases, forever we have hope in You.
+We are grateful to You, that You are He Who is the L·rd, our G·d, & G·d of our fathers forever, & our Rock, the Rock of our lives & You are He Who is a Shield of salvation. For each & every generation, we will thank You & will relate Your praise, upon our lives that are placed in Your Hands, & upon our souls, that are entrusted in Your hands (when we sleep), & upon Your miracles that all day are with us, & all Your wonders & goodness at all times, at night, & morning & afternoon. The Good [One], for Your mercy never ends, The Merciful [One are You], for Your loving-kindness never ceases, forever we have hope in You.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 40
@@ -6882,7 +6882,7 @@ We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our 
 בחנוכה ופורים אומרים:
 
 
-...*(Al HaNissim) (on Purim Hanuka an extra prayer is added here)
+...*(Al HaNissim) (on Purim & Hanuka an extra prayer is added here)
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 41
@@ -6917,7 +6917,7 @@ We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our 
 **וְעַל** כֻּלָּם יִתְבָּרַךְ, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, תָּמִיד, שִׁמְךָ מַלְכֵּֽנוּ, לְעוֹלָם וָעֶד. וְכָל־הַחַיִּים יוֹדֽוּךָ סֶּֽלָה: בעשרת ימי תשובה אומרים: וּכְתֹב לְחַיִּים טוֹבִים כָּל בְּנֵי בְרִיתֶךָ. וִֽיהַֽלְלוּ וִֽיבָֽרְכוּ אֶת־שִׁמְךָ הַגָּדוֹל בֶּֽאֱמֶת לְעוֹלָם כִּי טוֹב, הָאֵל יְשֽׁוּעָתֵֽנוּ וְעֶזְרָתֵֽנוּ סֶֽלָה, הָאֵל הַטּוֹב: בָּרוּךְ אַתָּה יֻהֻוֻהֻ, הַטּוֹב שִׁמְךָ וּלְךָ נָאֶה לְהוֹדוֹת:
 
 
-Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) always, Your Name, our King, forever ever all the living will praise You evermore. And they will praise, they will bless Your Great Name truely, constantly, for It is good, the G·d of our Salvation our Assistance, the Good G·d. Blessed are You L·rd, the Good, Your Name You are befitting to give thanks.
+Upon all of these, You are Blessed, You are Exalted & Uplifted (in our mouths) always, Your Name, our King, forever & ever & all the living will praise You evermore. And they will praise, & they will bless Your Great Name truely, constantly, for It is good, the G·d of our Salvation & our Assistance, the Good G·d. Blessed are You L·rd, the Good, Your Name & You are befitting to give thanks.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 45
@@ -6928,7 +6928,7 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 **שִׂים** שָׁלוֹם טוֹבָה וּבְרָכָה, חַיִּים חֵן וָחֶֽסֶד וְרַֽחֲמִים, עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּֽךָ. וּבָֽרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרָה וְחַיִּים, אַֽהֲבָה וָחֶֽסֶד, צְדָקָה וְרַֽחֲמִים, בְּרָכָה וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָֽרְכֵֽנוּ וּלְבָרֵךְ אֶת־כָּל־עַמְּךָ יִשְׂרָאֵל, בְּרֹב עֹז וְשָׁלוֹם: בעשרת ימי תשובה אומרים: וּבְסֵפֶר חַיִּים, בְּרָכָה וְשָׁלוֹם, וּפַרְנָסָה טוֹבָה וִישׁוּעָה וְנֶחָמָה, וּגְזֵרוֹת טוֹבוֹת, נִזָּכֵר וְנִכָּתֵב לְפָנֶיךָ, אֲנַחְנוּ וְכָל עַמְּךָ בֵּית יִשְׂרָאֵל, לְחַיִּים טוֹבִים וּלְשָׁלוֹם. בָּרוּךְ אַתָּה יוּהוּווּהוּ, הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם. אָמֵן:
 
 
-Establish peace, good, blessing, life, grace kindness, compassion upon us upon all Israel, Your Nation, bless us our Father all of us together with the light of Your countenance, For with the light of Your countenance, You gave us, L·rd, our G·d, Torah Life, Love Kindness, Righteousness Compassion, Blessing Peace, it is Good in Your eyes to bless us, to bless all Your people Israel, with great force peace. Blessed are You L·rd, Who Blesses His people of Israel with Peace. Amen.
+Establish peace, good, & blessing, life, grace & kindness, & compassion upon us & upon all Israel, Your Nation, & bless us our Father all of us together with the light of Your countenance, For with the light of Your countenance, You gave us, L·rd, our G·d, Torah & Life, Love & Kindness, Righteousness & Compassion, Blessing & Peace, & it is Good in Your eyes to bless us, & to bless all Your people Israel, with great force & peace. Blessed are You L·rd, Who Blesses His people of Israel with Peace. Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 46
@@ -6939,7 +6939,7 @@ Establish peace, good, blessing, life, grace kindness, compassion upon us upon a
 **יִֽהְי֥וּ** לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
-May they find favor, the words of my mouth the thoughts of my heart, before You, L·rd, my Rock my Redeemer.
+May they find favor, the words of my mouth & the thoughts of my heart, before You, L·rd, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 47
@@ -6950,7 +6950,7 @@ May they find favor, the words of my mouth the thoughts of my heart, before You,
 **אֱלֹהַי**, נְצֹר לְשׁוֹנִי מֵרָע וְשִׂפְתוֹתַי מִדַּבֵּר מִרְמָה, וְלִמְקַלְלַי נַפְשִׁי תִדֹּם, וְנַפְשִׁי כֶּֽעָפָר לַכֹּל תִּֽהְיֶה, פְּתַח לִבִּי בְּתוֹרָתֶֽךָ, וְאַחֲרֵי מִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכָל־הַקָּמִים עָלַי לְרָעָה, מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחְשְׁבוֹתָם. יִֽהְי֗וּ כְּמֹ֥ץ לִפְנֵי־ר֑וּחַ וּמַלְאַ֖ךְ יְהֹוָ֣ה דּוֹחֶֽה. קַבֵּל רִנַּת עַמֶּךָ. שַׂגְּבֵנוּ טַהֲרֵנוּ נוֹרָא. עֲשֵׂה לְמַֽעַן שְׁמָךְ, עֲשֵׂה לְמַֽעַן יְמִינָךְ, עֲשֵׂה לְמַֽעַן תּֽוֹרָתָךְ, עֲשֵׂה לְמַֽעַן קְדֻשָּׁתָךְ.
 
 
-My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those that curse me, let my soul be silent. And let my soul be like the dust to all. Open my heart to Your Torah, after Your Mitzvot (commandments) let my soul pursue, all that rise against me for bad, quickly nullify their counsel ruin their thoughts. Do [it] for the sake of Your Name, do [it] for the sake of Your right (mercy), do [it] for the sake of Your Torah, do [it] for the sake of Your Holiness. For the sake of refraining Your beloved (Israel, from sufferance), Your right (mercy) Deliver [us], answer us.
+My G·d! Guard my tongue from Bad, & my lips from [speaking] deceit. And those that curse me, let my soul be silent. And let my soul be like the dust to all. Open my heart to Your Torah, & after Your Mitzvot (commandments) let my soul pursue, & all that rise against me for bad, quickly nullify their counsel & ruin their thoughts. Do [it] for the sake of Your Name, do [it] for the sake of Your right (mercy), do [it] for the sake of Your Torah, do [it] for the sake of Your Holiness. For the sake of refraining Your beloved (Israel, from sufferance), Your right (mercy) Deliver [us], & answer us.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 48
@@ -6972,7 +6972,7 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 יְהִי רָצוֹן מִלְּפָנֶיךָ, יְהֹוָה אֱלהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתִתֶּן לָֽנוּ חַיִּים אֲרֻכִּים, חַיִּים שֶׁל שָׁלוֹם, חַיִּים שֶׁל טוֹבָה, חַיִּים שֶׁל בְּרָכָה, חַיִּים שֶׁל פַּרְנָסָה, חַיִּים שֶׁל חִלּוּץ עֲצָמוֹת, חַיִּים שֶׁיֵשׁ בָּהֶם יִרְאַת חֵטְא, חַיִּים שֶׁאֵין בָּהֶם בּוּשָׁה וּכְלִמָּה, חַיִּים שֶׁל עֹֽשֶׁר וְכָבוֹד, חַיִּים שֶׁתְּהֵא בָֽנוּ אַהֲבַת תּוֹרָה וְיִרְאַת שָׁמַֽיִם, חַיִּים שֶׁתְּמַּלֵא אֶת־כָל־מִשְׁאֲלוֹת לִבֵּֽנוּ לְטוֹבָה:
 
 
-...May they find favor [from You] - the saying of my mouth the reflections of my heart before You, my L·rd, my Rock my Redeemer.
+...May they find favor [from You] - the saying of my mouth & the reflections of my heart before You, my L·rd, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 50
@@ -6983,7 +6983,7 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 **עֹשֶׂה** שָׁלוֹם בעשרת ימי תשובה אומר: הַשָּׁלוֹם בִּמְרוֹמָיו, הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ, וְעַל כָּל־עַמּוֹ יִשְׂרָאֵל, וְאִמְרוּ אָמֵן:
 
 
-He Who makes peace from the heights, may He with His compassion, make peace upon us all His people Israel, [Let us] say, Amen.
+He Who makes peace from the heights, may He with His compassion, make peace upon us & all His people Israel, & [Let us] say, Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 51
@@ -7070,7 +7070,7 @@ Return, L·rd, until when? And have console Your servant. Gratify us in the morn
 **יֹ֭שֵׁב** (תהלים צא) בְּסֵ֣תֶר עֶלְי֑וֹן בְּצֵ֥ל שַׁ֝דַּ֗י יִתְלוֹנָֽן׃ אֹמַ֗ר לַ֭יהֹוָה מַחְסִ֣י וּמְצוּדָתִ֑י אֱ֝לֹהַ֗י אֶבְטַח־בּֽוֹ׃ כִּ֤י ה֣וּא יַ֭צִּילְךָ מִפַּ֥ח יָק֗וּשׁ מִדֶּ֥בֶר הַוּֽוֹת׃ בְּאֶבְרָת֨וֹ ׀ יָ֣סֶךְ לָ֭ךְ וְתַחַת־כְּנָפָ֣יו תֶּחְסֶ֑ה צִנָּ֖ה וְסֹחֵרָ֣ה אֲמִתּֽוֹ׃ לֹֽא־תִ֭ירָא מִפַּ֣חַד לָ֑יְלָה מֵ֝חֵ֗ץ יָע֥וּף יוֹמָֽם׃ מִ֭דֶּבֶר בָּאֹ֣פֶל יַהֲלֹ֑ךְ מִ֝קֶּ֗טֶב יָשׁ֥וּד צׇהֳרָֽיִם׃ יִפֹּ֤ל מִצִּדְּךָ֨ ׀ אֶ֗לֶף וּרְבָבָ֥ה מִימִינֶ֑ךָ אֵ֝לֶ֗יךָ לֹ֣א יִגָּֽשׁ׃ רַ֭ק בְּעֵינֶ֣יךָ תַבִּ֑יט וְשִׁלֻּמַ֖ת רְשָׁעִ֣ים תִּרְאֶֽה׃ כִּֽי־אַתָּ֣ה יְהֹוָ֣ה מַחְסִ֑י עֶ֝לְי֗וֹן שַׂ֣מְתָּ מְעוֹנֶֽךָ׃ לֹא־תְאֻנֶּ֣ה אֵלֶ֣יךָ רָעָ֑ה וְ֝נֶ֗גַע לֹא־יִקְרַ֥ב בְּאׇהֳלֶֽךָ׃ כִּ֣י מַ֭לְאָכָיו יְצַוֶּה־לָּ֑ךְ לִ֝שְׁמׇרְךָ֗ בְּכׇל־דְּרָכֶֽיךָ׃ עַל־כַּפַּ֥יִם יִשָּׂא֑וּנְךָ פֶּן־תִּגֹּ֖ף בָּאֶ֣בֶן רַגְלֶֽךָ׃ עַל־שַׁ֣חַל וָפֶ֣תֶן תִּדְרֹ֑ךְ תִּרְמֹ֖ס כְּפִ֣יר וְתַנִּֽין׃ כִּ֤י בִ֣י חָ֭שַׁק וַאֲפַלְּטֵ֑הוּ אֲ֝שַׂגְּבֵ֗הוּ כִּֽי־יָדַ֥ע שְׁמִֽי׃ יִקְרָאֵ֨נִי ׀ וְֽאֶעֱנֵ֗הוּ עִמּֽוֹ־אָנֹכִ֥י בְצָרָ֑ה אֲ֝חַלְּצֵ֗הוּ וַאֲכַבְּדֵֽהוּ׃ אֹ֣רֶךְ יָ֭מִים אַשְׂבִּיעֵ֑הוּ וְ֝אַרְאֵ֗הוּ בִּישׁוּעָתִֽי׃
 
 
-He who sits in the shelter of the Supreme One, in the Shadow of the L·rd will he dwell. I say to the L·rd "You are my refuge my fortress my L·rd, I will trust in Him" For He will save you from the ensnared trap from destructive pestilence. With his pinion will he cover you, under His wings you will be protected. Shield Armor are His truth. You shall not fear from terror of night, [nor] from the arrow that flies by day. From pestilence that stalks in the dark, from a destroyer that ravages at noon. A thousand will encamp at your [left] side ten-thousand by your right to you they will not come near. Only with your eyes you shall peer, the retribution of the wicked you shall see. Because [you said] "You, L·rd are my refuge" you made the Supreme G·d your abode. No evil shall befall you a plague will not arrive to your tent. For His angels He will command for you, to protect you in all your ways. On palms they will carry you, lest you stub your foot on a stone. Upon a lion a serpent you shall tread, you will trample a young lion a snake. Because he desired My Name - I will protect him I will lift him - for he knows My Name. He will call Me I will answer him - I am with him in distress I will release him Honor him I will satiate him with longevity of days I will demonstrate to him My salvation.
+He who sits in the shelter of the Supreme One, in the Shadow of the L·rd will he dwell. I say to the L·rd "You are my refuge & my fortress my L·rd, I will trust in Him" For He will save you from the ensnared trap from destructive pestilence. With his pinion will he cover you, & under His wings you will be protected. Shield & Armor are His truth. You shall not fear from terror of night, [nor] from the arrow that flies by day. From pestilence that stalks in the dark, from a destroyer that ravages at noon. A thousand will encamp at your [left] side & ten-thousand by your right & to you they will not come near. Only with your eyes you shall peer, & the retribution of the wicked you shall see. Because [you said] "You, L·rd are my refuge" you made the Supreme G·d your abode. No evil shall befall you & a plague will not arrive to your tent. For His angels He will command for you, to protect you in all your ways. On palms they will carry you, lest you stub your foot on a stone. Upon a lion & a serpent you shall tread, you will trample a young lion & a snake. Because he desired My Name - I will protect him & I will lift him - for he knows My Name. He will call Me & I will answer him - I am with him in distress & I will release him & Honor him I will satiate him with longevity of days & I will demonstrate to him My salvation.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 60
@@ -7092,7 +7092,7 @@ And You are Holy, throned upon the praises of Israel. And One [angel] calls to t
 **בָּרוּךְ** אֱלֹהֵינוּ שֶׁבְּרָאָנוּ לִכְבוֹדוֹ, וְהִבְדִּילָנוּ מִן הַתּוֹעִים, וְנָתַן לָנוּ תּוֹרַת אֱמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. הוּא יִפְתַּח לִבֵּנוּ בְּתוֹרָתוֹ, וְיָשִׂים בְּלִבֵּנוּ אַהֲבָתוֹ וְיִרְאָתוֹ לַעֲשׂוֹת רְצוֹנוֹ וּלְעָבְדוֹ בְּלֵבָב שָׁלֵם. לֹא נִיגַע לָרִיק, וְלֹא נֵלֵד לַבֶּהָלָה. יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ שֶׁנִּשְׁמֹר חֻקֶּיךָ וּמִצְוֹתֶיךָ בָּעוֹלָם הַזֶּה, וְנִזְכֶּה וְנִחְיֶה וְנִירַשׁ טוֹבָה וּבְרָכָה לְחַיֵּי הָעוֹלָם הַבָּא: לְמַ֤עַן ׀ יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהֹוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ׃ יְהֹוָ֥ה חָפֵ֖ץ לְמַ֣עַן צִדְק֑וֹ יַגְדִּ֥יל תּוֹרָ֖ה וְיַאְדִּֽיר׃ וְיִבְטְח֣וּ בְ֭ךָ יוֹדְעֵ֣י שְׁמֶ֑ךָ כִּ֤י לֹֽא־עָזַ֖בְתָּ דֹרְשֶׁ֣יךָ יְהֹוָֽה׃ יְהֹוָ֥ה אֲדֹנֵ֑ינוּ מָה־אַדִּ֥יר שִׁ֝מְךָ֗ בְּכׇל־הָאָֽרֶץ׃ חִ֭זְקוּ וְיַאֲמֵ֣ץ לְבַבְכֶ֑ם כׇּל־הַ֝מְיַחֲלִ֗ים לַֽיהֹוָֽה׃
 
 
-Blessed is our L·rd that created us in his honor, and separated us from those who are wayward, and gave us the Torah of Truth, and life of the world He planted among us. May He open our hearts to His Torah place in our hearts His Love and Awe to do His will and to serve Him with a complete heart. Let us not toil in vain, let us not be born for pursuit of vanities. May it be a will Before You, L·rd our G·d that Your laws be observed [by me] in this world and I will merit and live and inherit good and blessing to life of the World to Come. In order that I shall sing of Your Honor and I will not be silent. (pause) L·rd, My G·d, forever I will thank You. The L·rd wanted, due to His righteousness, that the Torah be increased and strengthened. And They will Have Faith in You, those that know Your name, for You did not abandon, those that seek You, L·rd. L·rd, our Master, How mighty is Your name throughout the World. Strengthen and Fortify your hearts all those that put their trust in the L·rd.
+Blessed is our L·rd that created us in his honor, and separated us from those who are wayward, and gave us the Torah of Truth, and life of the world He planted among us. May He open our hearts to His Torah & place in our hearts His Love and Awe to do His will and to serve Him with a complete heart. Let us not toil in vain, let us not be born for pursuit of vanities. May it be a will Before You, L·rd our G·d that Your laws be observed [by me] in this world and I will merit and live and inherit good and blessing to life of the World to Come. In order that I shall sing of Your Honor and I will not be silent. (pause) L·rd, My G·d, forever I will thank You. The L·rd wanted, due to His righteousness, that the Torah be increased and strengthened. And They will Have Faith in You, those that know Your name, for You did not abandon, those that seek You, L·rd. L·rd, our Master, How mighty is Your name throughout the World. Strengthen and Fortify your hearts all those that put their trust in the L·rd.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 62
@@ -7143,7 +7143,7 @@ Blessed is our L·rd that created us in his honor, and separated us from those w
 **שִׁ֗יר** (תהילים קכ״א:א׳-ב׳) לַֽמַּ֫עֲל֥וֹת אֶשָּׂ֣א עֵ֭ינַי אֶל־הֶהָרִ֑ים מֵ֝אַ֗יִן יָבֹ֥א עֶזְרִֽי׃ עֶ֭זְרִי מֵעִ֣ם יְהֹוָ֑ה עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ׃ אַל־יִתֵּ֣ן לַמּ֣וֹט רַגְלֶ֑ךָ אַל־יָ֝נ֗וּם שֹׁמְרֶֽךָ׃ הִנֵּ֣ה לֹֽא־יָ֭נוּם וְלֹ֣א יִישָׁ֑ן שׁ֝וֹמֵ֗ר יִשְׂרָאֵֽל׃ יְהֹוָ֥ה שֹׁמְרֶ֑ךָ יְהֹוָ֥ה צִ֝לְּךָ֗ עַל־יַ֥ד יְמִינֶֽךָ׃ יוֹמָ֗ם הַשֶּׁ֥מֶשׁ לֹֽא־יַכֶּ֗כָּה וְיָרֵ֥חַ בַּלָּֽיְלָה׃ יְֽהֹוָ֗ה יִשְׁמׇרְךָ֥ מִכָּל־רָ֑ע יִ֝שְׁמֹ֗ר אֶת־נַפְשֶֽׁךָ׃ יְֽהֹוָ֗ה יִשְׁמׇר־צֵאתְךָ֥ וּבוֹאֶ֑ךָ מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם׃
 
 
-A Song of Ascents - I raise my eyes [upward] towards the mountains – [to find] from where will my assistance arrive? My Assistance is from the L·rd - Maker of Heaven Earth. He will not let your foot falter. Your Guardian will not slumber. Behold He does not slumber nor sleep - the Guardian of Israel. The L·rd is your Guardian; He is your Shadow at your right side. By day, the sun will not harm you nor the moon by night. The L·rd will protect you from all evil - He will guard your soul. The L·rd will guard your departure arrival from now forever more.
+A Song of Ascents - I raise my eyes [upward] towards the mountains – [to find] from where will my assistance arrive? My Assistance is from the L·rd - Maker of Heaven & Earth. He will not let your foot falter. Your Guardian will not slumber. Behold He does not slumber nor sleep - the Guardian of Israel. The L·rd is your Guardian; He is your Shadow at your right side. By day, the sun will not harm you nor the moon by night. The L·rd will protect you from all evil - He will guard your soul. The L·rd will guard your departure & arrival from now & forever more.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 68
@@ -7218,7 +7218,7 @@ A'leinu LeShabeah' / Upon us to Praise
 **עָלֵֽינוּ** לְשַׁבֵּֽחַ לַֽאֲדוֹן הַכֹּל, לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית, שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָֽאֲרָצוֹת, וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָֽאֲדָמָה, שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל־הֲמוֹנָם, שֶׁהֵם מִשְׁתַּֽחֲוִים לָהֶֽבֶל וָרִיק, וּמִתְפַּלְּלִים אֶל־אֵל לֹֽא יוֹשִׁיעַ. וַֽאֲנַֽחְנוּ מִשְׁתַּחֲוִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַֽמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים. הוּא אֱלֹהֵֽינוּ, וְאֵין עוֹד אַחֵר, אֱמֶת מַלְכֵּֽנוּ וְאֶֽפֶס זוּלָתוֹ. כַּכָּתוּב בַּתּוֹרָה. וְיָדַעְתָּ֣ הַיּ֗וֹם וַהֲשֵׁבֹתָ֮ אֶל־לְבָבֶךָ֒ כִּ֤י יְהֹוָה֙ ה֣וּא הָֽאֱלֹהִ֔ים בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּ֑חַת אֵ֖ין עֽוֹד:
 
 
-It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the Molder of creation, for He did not make us as the nations of the lands, he did not establish us like the families of the earth, for He did not assign our portion as theirs, our lot like all the multitudes - for they bow to vanity emptiness pray to a god that saves not. And we bow before the King, the King of all Kings, the Holy One, Blessed be He, Who spreads out the heavens creates the foundation of the earth. And the seat of His precious abode is in Heaven above the divine presence of his power, is in the highest heights. He is our G·d, there is no other. Our G·d is true, no other is beside Him. Like it is written in the Torah - "And you shall know today, you shall take it to heart, that it is the L·rd (Hash·m), Who is G·d in the heavens above upon the earth below. There is no other.”
+It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the Molder of creation, for He did not make us as the nations of the lands, & he did not establish us like the families of the earth, for He did not assign our portion as theirs, & our lot like all the multitudes - for they bow to vanity & emptiness & pray to a god that saves not. And we bow before the King, the King of all Kings, the Holy One, Blessed be He, Who spreads out the heavens & creates the foundation of the earth. And the seat of His precious abode is in Heaven above & the divine presence of his power, is in the highest heights. He is our G·d, & there is no other. Our G·d is true, & no other is beside Him. Like it is written in the Torah - "And you shall know today, & you shall take it to heart, that it is the L·rd (Hash·m), Who is G·d in the heavens above & upon the earth below. There is no other.”
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Alenu 3
@@ -7229,7 +7229,7 @@ It is [incumbent] upon us to praise the L·rd of all. To bestow Greatness to the
 **עַל** כֵּן נְקַוֶּה לָךְ, יְהֹוָה אֱלֹהֵֽינוּ, לִרְאוֹת מְהֵרָה בְּתִפְאֶֽרֶת עֻזָּךְ, לְהַֽעֲבִיר גִּלּוּלִים מִן הָאָֽרֶץ, וְהָֽאֱלִילִים כָּרוֹת יִכָּֽרֵתוּן, לְתַקֵּן עוֹלָם בְּמַלְכוּת שַׁדַּי, וְכָל־בְּנֵי בָשָׂר יִקְרְאוּ בִשְׁמֶֽךָ, לְהַפְנוֹת אֵלֶֽיךָ כָּל־רִשְׁעֵי אָֽרֶץ. יַכִּֽירוּ וְיֵֽדְעוּ כָּל־יֽוֹשְׁבֵי תֵבֵֽל, כִּי לְךָ תִכְרַע כָּל־בֶּֽרֶךְ, תִּשָּׁבַע כָּל־לָשׁוֹן. לְפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ יִכְרְעוּ וְיִפֹּֽלוּ, וְלִכְבוֹד שִׁמְךָ יְקָר יִתֵּֽנוּ, וִיקַבְּלוּ כֻלָּם אֶת־עֹל מַלְכוּתֶֽךָ, וְתִמְלוֹךְ עֲלֵיהֶם מְהֵרָה לְעוֹלָם וָעֶד. כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא, וּלְעֽוֹלְמֵי עַד תִּמְלוֹךְ בְּכָבוֹד. כַּכָּתוּב בְּתוֹרָתָךְ: יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ וְנֶאֱמַר. וְהָיָ֧ה יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כָּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד׃
 
 
-Therefore, we will hope to You L·rd, our G·d to see speedily the glory of Your Might - to remove abominable idolatry from the earth the false gods be utterly terminated, to repair the world with the Kingship of the Al·mighty. And all living flesh will call in Your Name to turn back to You all the wicked of the earth. They will recognize will know, all the inhabitants of the earth, that to You that every knee shall bow down, every tongue. Before you they will kneel bow down give honor to Your glorious name they will all accept the yolk of Your Kingship. And Reign upon them speedily forever ever. For the Kingship, it is Yours. And forevermore reign in glory. Like it is written in your Torah, “The L·rd will reign forever ever.” And it is said “and it will be the L·rd will Be King upon all of the earth. On that day the L·rd will be One (ie, only He will be worshiped) His name One.” And in Your Torah, L·rd, Our G·d, it is written saying “Hear Oh Israel, the L·rd is our G·d the L·rd is One.”
+Therefore, we will hope to You L·rd, our G·d to see speedily the glory of Your Might - to remove abominable idolatry from the earth & the false gods be utterly terminated, to repair the world with the Kingship of the Al·mighty. And all living flesh will call in Your Name to turn back to You all the wicked of the earth. They will recognize & will know, all the inhabitants of the earth, that to You that every knee shall bow down, & every tongue. Before you they will kneel & bow down & give honor to Your glorious name & they will all accept the yolk of Your Kingship. And Reign upon them speedily forever & ever. For the Kingship, it is Yours. And forevermore reign in glory. Like it is written in your Torah, “The L·rd will reign forever & ever.” And it is said “and it will be the L·rd will Be King upon all of the earth. On that day the L·rd will be One (ie, only He will be worshiped) & His name One.” And in Your Torah, L·rd, Our G·d, it is written saying “Hear Oh Israel, the L·rd is our G·d the L·rd is One.”
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Alenu 4
@@ -7270,7 +7270,7 @@ Counting of the Omer
 לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא שֵׁם יוֹ"ד קֵ"א בְּוָא"ו קֵ"א בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל. הִנֵּה אֲנַֽחְנוּ בָּאִים לְקַיֵּם מִצְוַת עֲשֵׂה שֶׁל סְפִירַת הָעֹֽמֶר לִסְפּוֹר יָמִים וְשָׁבוּעוֹת כַּאֲשֶׁר צִוָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּתוֹרָתוֹ הַקְּדוֹשָׁה (בליל מ"ט ידלג הפסוקים) וּסְפַרְתֶּ֤ם לָכֶם֙ מִמׇּחֳרַ֣ת הַשַּׁבָּ֔ת מִיּוֹם֙ הֲבִ֣יאֲכֶ֔ם אֶת־עֹ֖מֶר הַתְּנוּפָ֑ה שֶׁ֥בַע שַׁבָּת֖וֹת תְּמִימֹ֥ת תִּהְיֶֽינָה: עַ֣ד מִֽמׇּחֳרַ֤ת הַשַּׁבָּת֙ הַשְּׁבִיעִ֔ת תִּסְפְּר֖וּ חֲמִשִּׁ֣ים י֑וֹם וְהִקְרַבְתֶּ֛ם מִנְחָ֥ה חֲדָשָׁ֖ה לַיהֹוָֽה: וְנֶאֱמַר שִׁבְעָ֥ה שָׁבֻעֹ֖ת תִּסְפׇּר־לָ֑ךְ מֵהָחֵ֤ל חֶרְמֵשׁ֙ בַּקָּמָ֔ה תָּחֵ֣ל לִסְפֹּ֔ר שִׁבְעָ֖ה שָׁבֻעֽוֹת׃ לַעֲשׂוֹת נַֽחַת רֽוּחַ לְיֽוֹצְרֵֽנוּ וְלַעֲשׂוֹת רְצוֹן בּֽוֹרְאֵֽנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ: יְהֹוָה֮ יִגְמֹ֢ר בַּ֫עֲדִ֥י יְ֭הֹוָה חַסְדְּךָ֣ לְעוֹלָ֑ם מַעֲשֵׂ֖י יָדֶ֣יךָ אַל־תֶּֽרֶף: אֶ֭קְרָא לֵֽאלֹהִ֣ים עֶלְי֑וֹן לָ֝אֵ֗ל גֹּמֵ֥ר עָלָֽי: וְנֶאֱמַר: וָאֶעֱבֹ֤ר עָלַ֙יִךְ֙ וָֽאֶרְאֵ֔ךְ מִתְבּוֹסֶ֖סֶת בְּדָמָ֑יִךְ וָאֹ֤מַר לָךְ֙ בְּדָמַ֣יִךְ חֲיִ֔י וָאֹ֥מַר לָ֖ךְ בְּדָמַ֥יִךְ חֲיִֽי: בָּרְכִ֥י נַפְשִׁ֗י אֶת־יְהֹ֫וָ֥ה יְהֹוָ֣ה אֱ֭לֹהַי גָּדַ֣לְתָּ מְּאֹ֑ד ה֖וֹד וְהָדָ֣ר לָבָֽשְׁתָּ: עֹֽטֶה־א֭וֹר כַּשַּׂלְמָ֑ה נוֹטֶ֥ה שָׁ֝מַ֗יִם כַּיְרִיעָֽה:
 
 
-For the sake of the unification of the Holy One, Blessed be He, His Divine Presence His Fear His Mercy His Mercy His Fear, to unify of the Name of Yud Hei with Vav Hei with a Complete Unity in the name of all Yisrael behold we come to observe the Mitzvah of counting the Omer to repair the root of this Mitzvah from the lofty place with all of the Mitzvot which are included in it. To provide pleasure to the One Who formed us. to do the will of our Creator. May the grace of the L·rd, our G-d be upon us; [oh G-d] Establish the work of our hands establish the work of our hands....
+For the sake of the unification of the Holy One, Blessed be He, & His Divine Presence & His Fear & His Mercy & His Mercy & His Fear, to unify of the Name of Yud Hei with Vav Hei with a Complete Unity in the name of all Yisrael behold we come to observe the Mitzvah of counting the Omer to repair the root of this Mitzvah from the lofty place with all of the Mitzvot which are included in it. To provide pleasure to the One Who formed us. & to do the will of our Creator. May the grace of the L·rd, our G-d be upon us; [oh G-d] Establish the work of our hands & establish the work of our hands....
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 3
@@ -7292,7 +7292,7 @@ For the sake of the unification of the Holy One, Blessed be He, His Divine Prese
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל סְפִירַת הָעֹֽמֶר: הַיּוֹם
 
 
-Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us by His Mitzvot commanded us on the counting of the Omer.
+Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us by His Mitzvot & commanded us on the counting of the Omer.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 5
@@ -7506,7 +7506,7 @@ Today is Seven Days of the Omer, which are One Week.
 שְׁמוֹנָה יָמִים לָעֹֽמֶר, שֶׁהֵם שָׁבֽוּעַ אֶחָד וְיוֹם אֶחָד:
 
 
-Today is Eight Days of the Omer, which are One Week One Day.
+Today is Eight Days of the Omer, which are One Week & One Day.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 28
@@ -7533,7 +7533,7 @@ Today is Eight Days of the Omer, which are One Week One Day.
 תִּשְׁעָה יָמִים לָעֹֽמֶר, שֶׁהֵם שָׁבֽוּעַ אֶחָד וּשְׁנֵי יָמִים:
 
 
-Today is Nine Days of the Omer, which are One Week Two Days.
+Today is Nine Days of the Omer, which are One Week & Two Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 31
@@ -7560,7 +7560,7 @@ Today is Nine Days of the Omer, which are One Week Two Days.
 עֲשָׂרָה יָמִים לָעֹֽמֶר, שֶׁהֵם שָׁבֽוּעַ אֶחָד וּשְׁלֹשָׁה יָמִים:
 
 
-Today is Ten Days of the Omer, which are One Week Three Days.
+Today is Ten Days of the Omer, which are One Week & Three Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 34
@@ -7587,7 +7587,7 @@ Today is Ten Days of the Omer, which are One Week Three Days.
 אַחַד עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שָׁבֽוּעַ אֶחָד וְאַרְבָּעָה יָמִים:
 
 
-Today is Eleven Days of the Omer, which are One Week Four Days.
+Today is Eleven Days of the Omer, which are One Week & Four Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 37
@@ -7614,7 +7614,7 @@ Today is Eleven Days of the Omer, which are One Week Four Days.
 שְׁנֵים עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שָׁבֽוּעַ אֶחָד וַחֲמִשָּׁה יָמִים:
 
 
-Today is Twelve Days of the Omer, which are One Week Five Days.
+Today is Twelve Days of the Omer, which are One Week & Five Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 40
@@ -7641,7 +7641,7 @@ Today is Twelve Days of the Omer, which are One Week Five Days.
 שְׁלֹשָׁה עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שָׁבֽוּעַ אֶחָד וְשִׁשָּׁה יָמִים:
 
 
-Today is Thirteen Days of the Omer, which are One Week Six Days.
+Today is Thirteen Days of the Omer, which are One Week & Six Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 43
@@ -7695,7 +7695,7 @@ Today is Fourteen Days of the Omer, which are Two Weeks.
 חֲמִשָּׁה עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁנֵי שָׁבוּעוֹת ויוֹם אֶחָד:
 
 
-Today is Fifteen Days of the Omer, which are Two Weeks One Day.
+Today is Fifteen Days of the Omer, which are Two Weeks & One Day.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 49
@@ -7722,7 +7722,7 @@ Today is Fifteen Days of the Omer, which are Two Weeks One Day.
 שִׁשָּׁה עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁנֵי שָׁבוּעוֹת וּשְׁנֵי יָמִים:
 
 
-Today is Sixteen Days of the Omer, which are Two Weeks Two Days.
+Today is Sixteen Days of the Omer, which are Two Weeks & Two Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 52
@@ -7749,7 +7749,7 @@ Today is Sixteen Days of the Omer, which are Two Weeks Two Days.
 שִׁבְעָה עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁנֵי שָׁבוּעוֹת וּשְׁלֹשָׁה יָמִים:
 
 
-Today is Seventeen Days of the Omer, which are Two Weeks Three Days.
+Today is Seventeen Days of the Omer, which are Two Weeks & Three Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 55
@@ -7776,7 +7776,7 @@ Today is Seventeen Days of the Omer, which are Two Weeks Three Days.
 שְׁמוֹנָה עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁנֵי שָׁבוּעוֹת וְאַרְבָּעָה יָמִים:
 
 
-Today is Eighteen Days of the Omer, which are Two Weeks Four Days.
+Today is Eighteen Days of the Omer, which are Two Weeks & Four Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 58
@@ -7803,7 +7803,7 @@ Today is Eighteen Days of the Omer, which are Two Weeks Four Days.
 תִּשְׁעָה עָשָׂר יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁנֵי שָׁבוּעוֹת וַחֲמִשָּׁה יָמִים:
 
 
-Today is Nineteen Days of the Omer, which are Two Weeks Five Days.
+Today is Nineteen Days of the Omer, which are Two Weeks & Five Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 61
@@ -7830,7 +7830,7 @@ Today is Nineteen Days of the Omer, which are Two Weeks Five Days.
 עֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁנֵי שָׁבוּעוֹת וְשִׁשָּׁה יָמִים:
 
 
-Today is Twenty Days of the Omer, which are Two Weeks Six Days.
+Today is Twenty Days of the Omer, which are Two Weeks & Six Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 64
@@ -7884,7 +7884,7 @@ Today is Twenty-One Days of the Omer, which are Three Weeks.
 שְׁנַיִם וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁלֹשָׁה שָׁבוּעוֹת וְיוֹם אֶחָד:
 
 
-Today is Twenty-Two Days of the Omer, which are Three Weeks One Day.
+Today is Twenty-Two Days of the Omer, which are Three Weeks & One Day.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 70
@@ -7911,7 +7911,7 @@ Today is Twenty-Two Days of the Omer, which are Three Weeks One Day.
 שְׁלֹשָׁה וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁלֹשָׁה שָׁבוּעוֹת וּשְׁנֵי יָמִים:
 
 
-Today is Twenty-Three Days of the Omer, which are Three Weeks Two Days.
+Today is Twenty-Three Days of the Omer, which are Three Weeks & Two Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 73
@@ -7938,7 +7938,7 @@ Today is Twenty-Three Days of the Omer, which are Three Weeks Two Days.
 אַרְבָּעָה וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁלֹשָׁה שָׁבוּעוֹת וּשְׁלֹשָׁה יָמִים:
 
 
-Today is Twenty-Four Days of the Omer, which are Three Weeks Three Days.
+Today is Twenty-Four Days of the Omer, which are Three Weeks & Three Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 76
@@ -7965,7 +7965,7 @@ Today is Twenty-Four Days of the Omer, which are Three Weeks Three Days.
 חֲמִשָּׁה וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁלֹשָׁה שָׁבוּעוֹת וְאַרְבָּעָה יָמִים:
 
 
-Today is Twenty-Five Days of the Omer, which are Three Weeks Four Days.
+Today is Twenty-Five Days of the Omer, which are Three Weeks & Four Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 79
@@ -7992,7 +7992,7 @@ Today is Twenty-Five Days of the Omer, which are Three Weeks Four Days.
 שִׁשָּׁה וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁלֹשָׁה שָׁבוּעוֹת וַחֲמִשָּׁה יָמִים:
 
 
-Today is Twenty-Six Days of the Omer, which are Three Weeks Five Days.
+Today is Twenty-Six Days of the Omer, which are Three Weeks & Five Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 82
@@ -8019,7 +8019,7 @@ Today is Twenty-Six Days of the Omer, which are Three Weeks Five Days.
 שִׁבְעָה וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם שְׁלֹשָׁה שָׁבוּעוֹת וְשִׁשָּׁה יָמִים:
 
 
-Today is Twenty-Seven Days of the Omer, which are Three Weeks Six Days.
+Today is Twenty-Seven Days of the Omer, which are Three Weeks & Six Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 85
@@ -8073,7 +8073,7 @@ Today is Twenty-Eight Days of the Omer, which are Four Weeks.
 תִּשְׁעָה וְעֶשְׂרִים יוֹם לָעֹֽמֶר, שֶׁהֵם אַרְבָּעָה שָׁבוּעוֹת וְיוֹם אֶחָד:
 
 
-Today is Twenty-Nine Days of the Omer, which are Four Weeks One Day.
+Today is Twenty-Nine Days of the Omer, which are Four Weeks & One Day.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 91
@@ -8100,7 +8100,7 @@ Today is Twenty-Nine Days of the Omer, which are Four Weeks One Day.
 שְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם אַרְבָּעָה שָׁבוּעוֹת וּשְׁנֵי יָמִים:
 
 
-Today is Thirty Days of the Omer, which are Four Weeks Two Days.
+Today is Thirty Days of the Omer, which are Four Weeks & Two Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 94
@@ -8127,7 +8127,7 @@ Today is Thirty Days of the Omer, which are Four Weeks Two Days.
 אֶחָד וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם אַרְבָּעָה שָׁבוּעוֹת וּשְׁלֹשָׁה יָמִים:
 
 
-Today is Thirty-One Days of the Omer, which are Four Weeks Three Days.
+Today is Thirty-One Days of the Omer, which are Four Weeks & Three Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 97
@@ -8154,7 +8154,7 @@ Today is Thirty-One Days of the Omer, which are Four Weeks Three Days.
 שְׁנַיִם וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם אַרְבָּעָה שָׁבוּעוֹת וְאַרְבָּעָה יָמִים:
 
 
-Today is Thirty-Two Days of the Omer, which are Four Weeks Four Days.
+Today is Thirty-Two Days of the Omer, which are Four Weeks & Four Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 100
@@ -8181,7 +8181,7 @@ Today is Thirty-Two Days of the Omer, which are Four Weeks Four Days.
 שְׁלֹשָׁה וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם אַרְבָּעָה שָׁבוּעוֹת וַחֲמִשָּׁה יָמִים:
 
 
-Today is Thirty-Three Days of the Omer, which are Four Weeks Five Days.
+Today is Thirty-Three Days of the Omer, which are Four Weeks & Five Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 103
@@ -8208,7 +8208,7 @@ Today is Thirty-Three Days of the Omer, which are Four Weeks Five Days.
 אַרְבָּעָה וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם אַרְבָּעָה שָׁבוּעוֹת וְשִׁשָּׁה יָמִים:
 
 
-Today is Thirty-Four Days of the Omer, which are Four Weeks Six Days.
+Today is Thirty-Four Days of the Omer, which are Four Weeks & Six Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 106
@@ -8262,7 +8262,7 @@ Today is Thirty-Five Days of the Omer, which are Five Weeks.
 שִׁשָּׁה וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם חֲמִשָּׁה שָׁבוּעוֹת וְיוֹם אֶחָד:
 
 
-Today is Thirty-Six Days of the Omer, which are Five Weeks One Day.
+Today is Thirty-Six Days of the Omer, which are Five Weeks & One Day.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 112
@@ -8289,7 +8289,7 @@ Today is Thirty-Six Days of the Omer, which are Five Weeks One Day.
 שִׁבְעָה וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם חֲמִשָּׁה שָׁבוּעוֹת וּשְׁנֵי יָמִים:
 
 
-Today is Thirty-Seven Days of the Omer, which are Five Weeks Two Days.
+Today is Thirty-Seven Days of the Omer, which are Five Weeks & Two Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 115
@@ -8316,7 +8316,7 @@ Today is Thirty-Seven Days of the Omer, which are Five Weeks Two Days.
 שְׁמוֹנָה וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם חֲמִשָּׁה שָׁבוּעוֹת וּשְׁלֹשָׁה יָמִים:
 
 
-Today is Thirty-Eight Days of the Omer, which are Five Weeks Three Days.
+Today is Thirty-Eight Days of the Omer, which are Five Weeks & Three Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 118
@@ -8343,7 +8343,7 @@ Today is Thirty-Eight Days of the Omer, which are Five Weeks Three Days.
 תִּשְׁעָה וּשְׁלֹשִׁים יוֹם לָעֹֽמֶר, שֶׁהֵם חֲמִשָּׁה שָׁבוּעוֹת וְאַרְבָּעָה יָמִים:
 
 
-Thirty-Nine Days of the Omer, which are Five Weeks Four Days.
+Thirty-Nine Days of the Omer, which are Five Weeks & Four Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 121
@@ -8370,7 +8370,7 @@ Thirty-Nine Days of the Omer, which are Five Weeks Four Days.
 אַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם חֲמִשָּׁה שָׁבוּעוֹת וַחֲמִשָּׁה יָמִים:
 
 
-Today is Fourty Days of the Omer, which are Five Weeks Five Days.
+Today is Fourty Days of the Omer, which are Five Weeks & Five Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 124
@@ -8397,7 +8397,7 @@ Today is Fourty Days of the Omer, which are Five Weeks Five Days.
 אֶחָד וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם חֲמִשָּׁה שָׁבוּעוֹת וְשִׁשָּׁה יָמִים:
 
 
-Today is Fourty-One Days of the Omer, which are Five Weeks Six Days.
+Today is Fourty-One Days of the Omer, which are Five Weeks & Six Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 127
@@ -8451,7 +8451,7 @@ Today is Fourty-Two Days of the Omer, which are Six Weeks.
 שְׁלֹשָׁה וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם שִׁשָּׁה שָׁבוּעוֹת וְיוֹם אֶחָד:
 
 
-Today is Fourty-Three Days of the Omer, which are Six Weeks One Day.
+Today is Fourty-Three Days of the Omer, which are Six Weeks & One Day.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 133
@@ -8478,7 +8478,7 @@ Today is Fourty-Three Days of the Omer, which are Six Weeks One Day.
 אַרְבָּעָה וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם שִׁשָּׁה שָׁבוּעוֹת וּשְׁנֵי יָמִים:
 
 
-Today is Fourty-Four Days of the Omer, which are Six Weeks Two Days.
+Today is Fourty-Four Days of the Omer, which are Six Weeks & Two Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 136
@@ -8505,7 +8505,7 @@ Today is Fourty-Four Days of the Omer, which are Six Weeks Two Days.
 חֲמִשָּׁה וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם שִׁשָּׁה שָׁבוּעוֹת וּשְׁלֹשָׁה יָמִים:
 
 
-Fourty-Five Days of the Omer, which are Six Weeks Three Days.
+Fourty-Five Days of the Omer, which are Six Weeks & Three Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 139
@@ -8532,7 +8532,7 @@ Fourty-Five Days of the Omer, which are Six Weeks Three Days.
 שִׁשָּׁה וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם שִׁשָּׁה שָׁבוּעוֹת וְאַרְבָּעָה יָמִים:
 
 
-Today is Fourty-Six Days of the Omer, which are Six Weeks Four Days.
+Today is Fourty-Six Days of the Omer, which are Six Weeks & Four Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 142
@@ -8559,7 +8559,7 @@ Today is Fourty-Six Days of the Omer, which are Six Weeks Four Days.
 שִׁבְעָה וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם שִׁשָּׁה שָׁבוּעוֹת וַחֲמִשָּׁה יָמִים:
 
 
-Today is Fourty-Seven Days of the Omer, which are Six Weeks Five Days.
+Today is Fourty-Seven Days of the Omer, which are Six Weeks & Five Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 145
@@ -8586,7 +8586,7 @@ Today is Fourty-Seven Days of the Omer, which are Six Weeks Five Days.
 שְׁמוֹנָה וְאַרְבָּעִים יוֹם לָעֹֽמֶר, שֶׁהֵם שִׁשָּׁה שָׁבוּעוֹת וְשִׁשָּׁה יָמִים:
 
 
-Today is Fourty-Eight Days of the Omer, which are Six Weeks Six Days.
+Today is Fourty-Eight Days of the Omer, which are Six Weeks & Six Days.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 148
@@ -8643,7 +8643,7 @@ The Merciful One, May You Return the Service of the Holy Temple to its place, sp
 **לַמְנַצֵּ֥חַ** (תהילים ס״ז:א׳-ג׳) בִּנְגִינֹ֗ת מִזְמ֥וֹר שִֽׁיר׃ אֱֽלֹהִ֗ים יְחׇנֵּ֥נוּ וִיבָרְכֵ֑נוּ יָ֤אֵֽר פָּנָ֖יו אִתָּ֣נוּ סֶֽלָה׃ לָדַ֣עַת בָּאָ֣רֶץ דַּרְכֶּ֑ךָ בְּכׇל־גּ֝וֹיִ֗ם יְשׁוּעָתֶֽךָ׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ יִ֥שְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר וּלְאֻמִּ֓ים ׀ בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ אֶ֭רֶץ נָתְנָ֣ה יְבוּלָ֑הּ יְ֝בָרְכֵ֗נוּ אֱלֹהִ֥ים אֱלֹהֵֽינוּ׃ יְבָרְכֵ֥נוּ אֱלֹהִ֑ים וְיִֽירְא֥וּ א֝וֹת֗וֹ כׇּל־אַפְסֵי־אָֽרֶץ׃
 
 
-To the Chief Musician a psalm with instrumental music, a Song. May G-d, give us grace bless us, May He shine His countenance among us – forever. For the world to know Your way, among all the nations, Your salvation. Peoples [of the world] will thank You, G-d. All the peoples will thank You. The Nations will rejoice sing [praises] the people [of earth] for you judge the people with righteousness that You lead the nations of the earth, forever. Peoples [of the world] will thank You, G-d. All the peoples will thank You. The land will have yielded its produce – May You bless us L·rd, our G-d. L·rd bless us they will fear Him. - from the ends of the earth. (Tehillim / Psalm 67)
+To the Chief Musician a psalm with instrumental music, a Song. May G-d, give us grace & bless us, May He shine His countenance among us – forever. For the world to know Your way, & among all the nations, Your salvation. Peoples [of the world] will thank You, G-d. All the peoples will thank You. The Nations will rejoice & sing [praises] the people [of earth] for you judge the people with righteousness & that You lead the nations of the earth, forever. Peoples [of the world] will thank You, G-d. All the peoples will thank You. The land will have yielded its produce – May You bless us L·rd, our G-d. L·rd bless us & they will fear Him. - from the ends of the earth. (Tehillim / Psalm 67)
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 154
@@ -8665,7 +8665,7 @@ Please [God] with the power of the greatness of Your right hand, free the captiv
 קַבֵּל רִנַּת. עַמֶּֽךָ שַׂגְּבֵֽנוּ. טַהֲרֵֽנוּ נוֹרָא: (קר"ע שט"ן)
 
 
-Accept the singing [prayer] of Your people. Strengthen us purify us, Awesome One.
+Accept the singing [prayer] of Your people. Strengthen us & purify us, Awesome One.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 156
@@ -8687,7 +8687,7 @@ Please, Mighty One, those that seek Your unity - like the pupil of the eyes - gu
 בָּֽרְכֵֽם טַהֲרֵם. רַחֲמֵי צִדְקָתֶֽךָ. תָּמִיד גָּמְלֵם: (בט"ר צת"ג)
 
 
-Bless them purify them. The mercy of Your righteousness always bestow upon them.
+Bless them & purify them. The mercy of Your righteousness always bestow upon them.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 158
@@ -8698,7 +8698,7 @@ Bless them purify them. The mercy of Your righteousness always bestow upon them.
 חֲסִין קָדוֹשׁ. בְּרֹב טֽוּבְךָֽ. נַהֵל עֲדָתֶֽךָ: (חק"ב טנ"ע)
 
 
-Mighty Holy One with the abundance of your good, lead Your congregation.
+Mighty & Holy One with the abundance of your good, lead Your congregation.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 159
@@ -8720,7 +8720,7 @@ Single Exalted One, turn to Your people - those that remind of Your Holiness .
 שַׁוְעָתֵֽנוּ קַבֵּל. וּשְׁמַע צַעֲקָתֵֽנוּ. יוֹדֵֽעַ תַּעֲלוּמוֹת: (שק"ו צי"ת)
 
 
-Accept our pleading hear our wailing - [You] Who knows the hidden.
+Accept our pleading & hear our wailing - [You] Who knows the hidden.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 161
@@ -9054,7 +9054,7 @@ Recitation of Shema' upon the Bed
 **לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹ"ד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵֽינִי מְקַבֵּל עָלַי אֱלָהוּתוּ יִתְבָּרַךְ וְאַהֲבָתוֹ וְיִרְאָתוֹ. וַהֲרֵֽינִי יָרֵא מִמֶּֽנּוּ בְּגִין דְּאִֽיהוּ רַב וְשַׁלִּיט עַל כֹּֽלָּא. וְכֹֽלָּא קַמֵּיהּ כְּלָא. וַהֲרֵֽינִי מַמְלִיכוֹ עַל כָּל־אֵֽבֶר וְאֵֽבֶר וְגִיד וָגִיד מֵרַמַ"ח אֵבָרִים וְשַׁסַ"הּ גִּידִים שֶׁל גּוּפִי וְנַפְשִׁי רוּחִי וְנִשְׁמָתִי. מַלְכוּת גְּמוּרָה וּשְׁלֵמָה. וַהֲרֵֽינִי עֶֽבֶד לְהַשֵּׁם יִתְבָּרַךְ וְהוּא בְרַחֲמָיו יְזַכֵּֽנִי לְעָבְדּוֹ בְּלֵבָב שָׁלֵם וְנֶֽפֶשׁ חֲפֵצָה. אָמֵן כֵּן יְהִי רָצוֹן:
 
 
-For the sake of the unification of the Holy One, Blessed be He, His Divine Presence His Fear His Mercy His Mercy His Fear, to unify of the Name of letter Yud, letter Hei with letter Vav letter Hei with a Complete Unity in the name of all Yisrael to lift the Divine Presence from the dust to raise the Divine Presence – our Force. Behold I accept upon myself the Divinity of the Blessed One [Hash·m] His love His fear. And behold I fear from him because he is the master rules over all, all is before Him entirely. And behold I accept His Sovereignty on each every member vein from the 248 members 365 veins of my body my soul – a total complete sovereignty. And behold I am a servant to the L·rd May He Be Blessed. And He in His Mercy will aid us to Merit to serve Him with a complete heart a willing soul. Amen – May it be His Will.
+For the sake of the unification of the Holy One, Blessed be He, & His Divine Presence & His Fear & His Mercy & His Mercy & His Fear, to unify of the Name of letter Yud, letter Hei with letter Vav letter Hei with a Complete Unity in the name of all Yisrael to lift the Divine Presence from the dust & to raise the Divine Presence – our Force. Behold I accept upon myself the Divinity of the Blessed One [Hash·m] & His love & His fear. And behold I fear from him because he is the master & rules over all, & all is before Him entirely. And behold I accept His Sovereignty on each & every member & vein from the 248 members & 365 veins of my body & my soul – a total & complete sovereignty. And behold I am a servant to the L·rd May He Be Blessed. And He in His Mercy will aid us to Merit to serve Him with a complete heart & a willing soul. Amen – May it be His Will.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 4
@@ -9073,7 +9073,7 @@ For the sake of the unification of the Holy One, Blessed be He, His Divine Prese
 **רִבּוֹנוֹ** שֶׁל עוֹלָם הֲרֵֽינִי מוֹחֵל וְסוֹלֵֽחַ לְכָל־מִי־שֶׁהִכְעִיס וְהִקְנִיט אוֹתִי אוֹ שֶׁחָטָא כְּנֶגְדִּי. בֵּין בְּגוּפִי בֵּין בְּמָמוֹנִי בֵּין בִּכְבוֹדִי בֵּין בְּכָל־אֲשֶׁר לִי. בֵּין בְּאֽוֹנֶס בֵּין בְּרָצוֹן בֵּין בְּשׁוֹגֵג בֵּין בְּמֵזִיד בֵּין בְּדִבּוּר בֵּין בְּמַעֲשֶׂה. בֵּין בְּגִלְגּוּל זֶה בֵּין בְּגִלְגּוּל אַחֵר. לְכָל־בַּר־יִשְׂרָאֵל. וְלֹא יֵעָנֵשׁ שׁוּם אָדָם בְּסִבָּתִי. יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁלֹּא אֶחֱטָא עוֹד. וּמַה־שֶּׁחָטָֽאתִי לְפָנֶֽיךָ מְחוֹק בְּרַחֲמֶֽיךָ הָרַבִּים. אֲבָל לֹא עַל־יְדֵי יִסּוּרִין וְחוֹלָאִים רָעִים. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
-Master of the Universe, behold I forgive pardon anyone who angered me, or antagonized me or who sinned against me, whether relating to my body, or my money, or my honor, or anything that belongs to me, whether done accidentally, or willingly, unintentionally or intentionally, or whether with words, whether with actions, whether in this present incarnation, whether in another incarnation - any person of Israel. And may no person be punished because of me. May it be Your will, My G·d, G·d of my forefathers, that I will not sin again. And that that I did sin erase with Your abundant mercies, however, not through suffering or bad illnesses. May the expressions of my mouth the thoughts of my heart find favor before You, G·d, my Rock my Redeemer.
+Master of the Universe, behold I forgive & pardon anyone who angered me, or antagonized me or who sinned against me, whether relating to my body, or my money, or my honor, or anything that belongs to me, whether done accidentally, or willingly, unintentionally or intentionally, or whether with words, whether with actions, whether in this present incarnation, whether in another incarnation - any person of Israel. And may no person be punished because of me. May it be Your will, My G·d, & G·d of my forefathers, that I will not sin again. And that that I did sin erase with Your abundant mercies, however, not through suffering or bad illnesses. May the expressions of my mouth & the thoughts of my heart find favor before You, G·d, my Rock & my Redeemer.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 6
@@ -9085,10 +9085,10 @@ Master of the Universe, behold I forgive pardon anyone who angered me, or antago
 
 
 On Nights of Weekday we Say
-Lay us down, our Father, in peace, raise us up, our King, for a good life peace. And spread upon us the shelter of Your peace, fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, refrain from us the striking of an enemy, pestilence, the sword, illness, suffering, evil, pain destruction plague. Break remove the bad force from before us after us. And in the shadow of Your wings hide us. And guard our goings comings for good life peace from now ever more. For You are G·d that guards us saves us from all evil occurrence from the terror of night. Blessed is the One that guards His people Israel for eternity.
+Lay us down, our Father, in peace, & raise us up, our King, for a good life & peace. And spread upon us the shelter of Your peace, & fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, & refrain from us the striking of an enemy, pestilence, the sword, illness, suffering, evil, & pain & destruction & plague. Break & remove the bad force from before us & after us. And in the shadow of Your wings hide us. And guard our goings & comings for good life & peace from now & ever more. For You are G·d that guards us & saves us from all evil occurrence & from the terror of night. Blessed is the One that guards His people Israel for eternity.
 
-On Nights of Shabbat Holy Days we Say
-Lay us down, our Father, in peace, raise us up, our King, for a good life peace. And spread upon us the shelter of Your peace, fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, and spread upon us and upon Jerusalem your city your shelter of peace. Blessed is the One spreads the shelter of peace upon us and upon His entire people Israel and upon Jerusalem.
+On Nights of Shabbat & Holy Days we Say
+Lay us down, our Father, in peace, & raise us up, our King, for a good life & peace. And spread upon us the shelter of Your peace, & fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, and spread upon us and upon Jerusalem your city your shelter of peace. Blessed is the One spreads the shelter of peace upon us and upon His entire people Israel and upon Jerusalem.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 7
@@ -9099,7 +9099,7 @@ Lay us down, our Father, in peace, raise us up, our King, for a good life peace.
 **בָּרוּךְ** (אַתָּה יְהֹוָה, אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם) הַמַּפִּיל חֶבְלֵי שֵׁנָה עַל־עֵינָי וּתְנוּמָה עַל־עַפְעַפַּי, וּמֵאִיר לְאִישׁוֹן בַּת־עָֽיִן. יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁתַּשְׁכִּיבֵֽנִי לְשָׁלוֹם, וְתַעֲמִידֵֽנִי לְחַיִּים טוֹבִים וּלְשָׁלוֹם, וְתֵן חֶלְקִי בְּתוֹרָתֶֽךָ, וְתַרְגִּילֵֽנִי לִדְבַר מִצְוָה, וְאַל־תַּרְגִּילֵֽנִי לִדְבַר עֲבֵרָה, וְאַל־תְּבִיאֵֽנִי לִידֵי חֵטְא. וְלֹא לִידֵי נִסָּיוֹן וְלֹא לִידֵי בִזָּיוֹן, וְיִשְׁלוֹט בִּי יֵֽצֶר הַטּוֹב וְאַל־יִשְׁלוֹט בִּי יֵֽצֶר הָרָע. וְתַצִּילֵֽנִי מִיֵּֽצֶר הָרָע וּמֵחוֹלָאִים רָעִים, וְאַל־יַבְהִילֽוּנִי חֲלוֹמוֹת רָעִים וְהִרְהוּרִים רָעִים, וּתְהֵא מִטָּתִי שְׁלֵמָה לְפָנֶֽיךָ, וְהָאֵר עֵינַי פֶּן אִישַׁן הַמָּֽוֶת. בָּרוּךְ (אַתָּה יְהֹוָה) הַמֵּאִיר לָעוֹלָם כֻּלּוֹ בִּכְבוֹדוֹ:
 
 
-Blessed [are You, L·rd, our G·d, King of the Universe] that casts the pangs of sleep upon my eyes, slumber upon my eyelids, that enlightens the pupil of the Eye. May it be Your will, L·rd, my G·d , G·d of my forefathers, that You will lay me down in peace, that You will raise me up for good life peace. And place my portion in your Torah accustom me in a matter of Mitzvah. And don't accustom me to a matter of sin. And do not bring me into the hands of sin, nor in the hands of trials, nor the hands of degradation. And let the Good Inclination rule over me let not the Evil inclination rule over me. And save me from the Evil Inclination, from bad illnesses. And let not bad dreams or bad thoughts disturb me. And may my bed be complete before you. And enlighten my eyes lest I die in sleep. Blessed [are you L·rd] that enlightens the world all with His glory.
+Blessed [are You, L·rd, our G·d, King of the Universe] that casts the pangs of sleep upon my eyes, & slumber upon my eyelids, & that enlightens the pupil of the Eye. May it be Your will, L·rd, my G·d , & G·d of my forefathers, that You will lay me down in peace, & that You will raise me up for good life & peace. And place my portion in your Torah & accustom me in a matter of Mitzvah. And don't accustom me to a matter of sin. And do not bring me into the hands of sin, nor in the hands of trials, nor the hands of degradation. And let the Good Inclination rule over me & let not the Evil inclination rule over me. And save me from the Evil Inclination, & from bad illnesses. And let not bad dreams or bad thoughts disturb me. And may my bed be complete before you. And enlighten my eyes lest I die in sleep. Blessed [are you L·rd] that enlightens the world all with His glory.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 8
@@ -9110,7 +9110,7 @@ Blessed [are You, L·rd, our G·d, King of the Universe] that casts the pangs of
 צריך להזהר מאד בקריאת שמע שעל המטה, והיא אחת מן ארבעה קריאת שמע שחייב אדם בכל יום (בא"ח פקודי הי"א)
 
 
-(Concentrate on the Saying of this Shema to accomplish the Mitzvah of Oneness of G·d) [cover eyes when Shema is said think of Oneness of G·d]
+(Concentrate on the Saying of this Shema to accomplish the Mitzvah of Oneness of G·d) [cover eyes when Shema is said & think of Oneness of G·d]
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 9
@@ -9132,7 +9132,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE
 בלחש: בָּרוּךְ שֵּׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
-(Silently) Blessed be His Name glorious sovereignty forever.
+(Silently) Blessed be His Name & glorious sovereignty forever.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 11
@@ -9143,7 +9143,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE
 **וְאָ֣הַבְתָּ֔** אֵ֖ת יְהֹוָ֣ה אֱלֹהֶ֑יךָ בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃ וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃ וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃ וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃
 
 
-And you shall love the L·rd, your G·d, with all your heart with all your soul with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house when you walk by the way, when your lie down when you rise up. And you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house upon your gates. (Devarim / Deut. 6:4-9)
+And you shall love the L·rd, your G·d, with all your heart & with all your soul & with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house & when you walk by the way, when your lie down & when you rise up. And you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house & upon your gates. (Devarim / Deut. 6:4-9)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 12
@@ -9154,7 +9154,7 @@ And you shall love the L·rd, your G·d, with all your heart with all your soul 
 **וְהָיָ֗ה** אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לְאַהֲבָ֞ה אֶת־יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ וּלְעׇבְד֔וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃ וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִֽירֹשְׁךָ֖ וְיִצְהָרֶֽךָ׃ וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃ הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃ וְחָרָ֨ה אַף־יְהֹוָ֜ה בָּכֶ֗ם וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְהֹוָ֖ה נֹתֵ֥ן לָכֶֽם׃ וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם׃ וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃ לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃
 
 
-And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d to serve Him with all your heart all your soul, then I will send rain for your land in its proper time, the autumn rain the spring rain, that you may gather in your grain, your wine your oil. And I will give grass in your field for your cattle you shall eat be satisfied. Take heed to yourselves lest your heart be deceived, you turn aside serve other gods bow to them. For then the L·rd's wrath will be kindled against you, He will close up the heavens that there be no rain, land shall not yield her produce, you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart upon your soul, you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down when you rise. And you shall write them upon the doorposts of your house upon your gates. So that the L·rd will lengthen your days the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth (Devarim / Deuteronomy 11:13-21)
+And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d & to serve Him with all your heart & all your soul, then I will send rain for your land in its proper time, the autumn rain & the spring rain, that you may gather in your grain, your wine & your oil. And I will give grass in your field for your cattle & you shall eat & be satisfied. Take heed to yourselves lest your heart be deceived, & you turn aside & serve other gods & bow to them. For then the L·rd's wrath will be kindled against you, & He will close up the heavens that there be no rain, & land shall not yield her produce, & you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart & upon your soul, & you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down & when you rise. And you shall write them upon the doorposts of your house & upon your gates. So that the L·rd will lengthen your days & the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth (Devarim / Deuteronomy 11:13-21)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 13
@@ -9165,7 +9165,7 @@ And it shall be that if you hearken diligently unto My commandments which I comm
 **וַיֹּ֥אמֶר** יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃ דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָ֥תְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃ וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ וּרְאִיתֶ֣ם אֹת֗וֹ וּזְכַרְתֶּם֙ אֶת־כׇּל־מִצְוֺ֣ת יְהֹוָ֔ה וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְלֹֽא־תָת֜וּרוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם אֲשֶׁר־אַתֶּ֥ם זֹנִ֖ים אַחֲרֵיהֶֽם׃ לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם אֶת־כׇּל־מִצְוֺתָ֑י וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵאלֹֽהֵיכֶֽם׃ אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃
 
 
-And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool. And it shall be to you a fringe that you may look upon, remember all the commandments of the L·rd to do them. Then shall you not stray after your heart your eyes whereafter you are wont to stray. So may you remember do all My commandments be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41)
+And the L·rd spoke unto Moses, saying, speak unto the children of Israel & say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool. And it shall be to you a fringe that you may look upon, & remember all the commandments of the L·rd & to do them. Then shall you not stray after your heart & your eyes whereafter you are wont to stray. So may you remember & do all My commandments & be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 14
@@ -9176,7 +9176,7 @@ And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to
 וחוזר ואומר יְהֹוָה אֱלֹהֵיכֶם אֱמֶת.
 
 
-(Repeat Say) The L-rd, Your G-d is True.
+(Repeat & Say) The L-rd, Your G-d is True.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 15
@@ -9187,7 +9187,7 @@ And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to
 **יַעְלְז֣וּ** חֲסִידִ֣ים בְּכָב֑וֹד יְ֝רַנְּנ֗וּ עַל־מִשְׁכְּבוֹתָֽם׃ רוֹמְמ֣וֹת אֵ֭ל בִּגְרוֹנָ֑ם וְחֶ֖רֶב פִּיפִיּ֣וֹת בְּיָדָֽם׃
 
 
-The Pious shall Exult in Honor, let us sing upon our beds. The spears of G·d are in their throats a double edged sword is in their hands.
+The Pious shall Exult in Honor, let us sing upon our beds. The spears of G·d are in their throats & a double edged sword is in their hands.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 16
@@ -9209,7 +9209,7 @@ Behold the bed of Solomon, sixty Strong men surrounded it – among the Strong M
 **יְבָרֶכְךָ֥** יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃
 
 
-The L·rd will bless you protect you. L·rd will shine His countenance upon you give you grace. The L·rd will lift His countenance upon you place peace upon you.
+The L·rd will bless you & protect you. L·rd will shine His countenance upon you & give you grace. The L·rd will lift His countenance upon you & place peace upon you.
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 18
@@ -9220,9 +9220,9 @@ The L·rd will bless you protect you. L·rd will shine His countenance upon you 
 **יֹ֭שֵׁב** (תהילים צ״א) בְּסֵ֣תֶר עֶלְי֑וֹן בְּצֵ֥ל שַׁ֝דַּ֗י יִתְלוֹנָֽן׃ אֹמַ֗ר לַ֭יהֹוָה מַחְסִ֣י וּמְצוּדָתִ֑י אֱ֝לֹהַ֗י אֶבְטַח־בּֽוֹ׃ כִּ֤י ה֣וּא יַ֭צִּילְךָ מִפַּ֥ח יָק֗וּשׁ מִדֶּ֥בֶר הַוּֽוֹת׃ בְּאֶבְרָת֨וֹ ׀ יָ֣סֶךְ לָ֭ךְ וְתַחַת־כְּנָפָ֣יו תֶּחְסֶ֑ה צִנָּ֖ה וְסֹחֵרָ֣ה אֲמִתּֽוֹ׃ לֹֽא־תִ֭ירָא מִפַּ֣חַד לָ֑יְלָה מֵ֝חֵ֗ץ יָע֥וּף יוֹמָֽם׃ מִ֭דֶּבֶר בָּאֹ֣פֶל יַהֲלֹ֑ךְ מִ֝קֶּ֗טֶב יָשׁ֥וּד צׇהֳרָֽיִם׃ יִפֹּ֤ל מִצִּדְּךָ֨ ׀ אֶ֗לֶף וּרְבָבָ֥ה מִימִינֶ֑ךָ אֵ֝לֶ֗יךָ לֹ֣א יִגָּֽשׁ׃ רַ֭ק בְּעֵינֶ֣יךָ תַבִּ֑יט וְשִׁלֻּמַ֖ת רְשָׁעִ֣ים תִּרְאֶֽה׃ כִּֽי־אַתָּ֣ה יְהֹוָ֣ה מַחְסִ֑י.
 
 
-When you lie down, do not fear let your sleep be pleasant. Guard me as the pupil of You eye, in the shadow of Your wings guard me. And I will place my name on the Children of Israel I will bless them. I lied down I will sleep, awaken me for G·d, I rely upon You. In Your Hands I deposit my Soul. Redeem me, L·rd, G·d of Truth.
+When you lie down, do not fear & let your sleep be pleasant. Guard me as the pupil of You eye, in the shadow of Your wings guard me. And I will place my name on the Children of Israel & I will bless them. I lied down & I will sleep, awaken me for G·d, I rely upon You. In Your Hands I deposit my Soul. Redeem me, L·rd, G·d of Truth.
 
-He who sits in the shelter of the Supreme One, in the Shadow of the L·rd will he dwell. I say to the L·rd "You are my refuge my fortress my L·rd, I will trust in Him" For He will save you from the ensnared trap from destructive pestilence. With his pinion will he cover you, under His wings you will be protected. Shield Armor are His truth. You shall not fear from terror of night, [nor] from the arrow that flies by day. From pestilence that walks in the dark, from a destroyer that damages? in the noon. A thousand will encamp at your [left] side ten-thousand by your right to you they will not come near. Only with your eyes you shall peer, the retribution of the wicked you shall see. Because [you said] "You, L·rd are my refuge" you made the Supreme G·d your abode. No evil shall befall you a plague will not arrive to your tent. For His angels He will command for you, to protect you in all your ways. On palms they will carry you, lest you stub your foot on a stone. Upon a lion a serpent you shall tread, you will trample a young lion a snake. Because he desired My Name - I will protect him I will lift him - for he knows My Name. He will call Me I will answer him - I am with him in distress I will release him Honor him I will satiate him with longevity of days I will demonstrate to him My salvation. (Tehillim / Psalm 91)
+He who sits in the shelter of the Supreme One, in the Shadow of the L·rd will he dwell. I say to the L·rd "You are my refuge & my fortress my L·rd, I will trust in Him" For He will save you from the ensnared trap from destructive pestilence. With his pinion will he cover you, & under His wings you will be protected. Shield & Armor are His truth. You shall not fear from terror of night, [nor] from the arrow that flies by day. From pestilence that walks in the dark, from a destroyer that damages? in the noon. A thousand will encamp at your [left] side & ten-thousand by your right & to you they will not come near. Only with your eyes you shall peer, & the retribution of the wicked you shall see. Because [you said] "You, L·rd are my refuge" you made the Supreme G·d your abode. No evil shall befall you & a plague will not arrive to your tent. For His angels He will command for you, to protect you in all your ways. On palms they will carry you, lest you stub your foot on a stone. Upon a lion & a serpent you shall tread, you will trample a young lion & a snake. Because he desired My Name - I will protect him & I will lift him - for he knows My Name. He will call Me & I will answer him - I am with him in distress & I will release him & Honor him I will satiate him with longevity of days & I will demonstrate to him My salvation. (Tehillim / Psalm 91)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 19
@@ -9324,7 +9324,7 @@ He who sits in the shelter of the Supreme One, in the Shadow of the L·rd will h
 **אַתָּ֣ה** תָ֭קוּם תְּרַחֵ֣ם צִיּ֑וֹן כִּי־עֵ֥ת לְ֝חֶֽנְנָ֗הּ כִּי־בָ֥א מוֹעֵֽד׃ בְּיָדְךָ֮ אַפְקִ֢יד ר֫וּחִ֥י פָּדִ֖יתָ אוֹתִ֥י יְהֹוָ֗ה אֵ֣ל אֱמֶֽת׃
 
 
-[May] You Rise have mercy upon Zion, for it is a time of grace, because the moment has come. In Your hands I deposit my Soul, redeem me, L·rd, G·d of Truth.
+[May] You Rise & have mercy upon Zion, for it is a time of grace, because the moment has come. In Your hands I deposit my Soul, redeem me, L·rd, G·d of Truth.
 
 
 
@@ -9384,7 +9384,7 @@ Blessed are You, Lord our God, King of the universe, who has sanctified us with 
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ לְהַדְלִיק נֵר שֶׁל אם חל בשבת תוסיף: (שַׁבָּת וְ)יוֹם טוֹב:
 
 
-Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us with His Commandments commanded us to light the candle [If Yom Tov falls on Shabbat, add: of Shabbat and] of the Holy Day.
+Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us with His Commandments & commanded us to light the candle [If Yom Tov falls on Shabbat, add: of Shabbat and] of the Holy Day.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Candle Lighting 6
@@ -9799,7 +9799,7 @@ Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us with H
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Kabbalat%20Shabbat/r/29](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Kabbalat%20Shabbat/r/29)
 
 
-**א.** **בַּמֶּה מַדְלִיקִין** וּבַמֶּה אֵין מַדְלִיקִין אֵין מַדְלִיקִין לֹא בְלֶכֶשׁ, וְלֹא בְחֹסֶן, וְלֹא בְכָלָךְ, וְלֹא בִּפְתִילַת הָאִידָן, וְלֹא בִּפְתִילַת הַמִּדְבָּר, וְלֹא בִירוֹקָה שֶׁעַל פּנֵי הַמָּיִם. לֹא בְזֶפֶת וְלֹא בשַׁעֲוָה, וְלֹא בְשֶׁמֶן קִיק, וְלֹא בְשֶׁמֶן שְׂרֵפָה, וְלֹא בְאַלְיָה, וְלֹא בְחֵלֶב. נַחוּם הַמָּדִי אוֹמֵר מַדְלִיקִין בְּחֵלֶב מְבֻשָּׁל, וַחֲכָמִים אוֹמְרִים אֶחָד מְבֻשָּׁל וְאֶחָד שֶׁאֵינוֹ מְבֻשָּׁל אֵין מַדְלִיקִין בּוֹ: **ב.** אֵין מַדְלִיקִין בְּשֶׁמֶן שְׂרֵפָה בְּיוֹם טוֹב, רִבִּי יִשְׁמָעֵאל אוֹמֵר אֵין מַדְלִיקִין בְּעִטְרָן מִפְּנֵי כְּבוֹד הַשַּׁבָּת, וַחֲכָמִים מַתִּירִים בְּכָל הַשּׁמָנִים בְּשֶׁמֶן שֻׁמְשְׁמִין, בְּשֶׁמֶן אֱגוֹזִים, בְּשֶׁמֶן צְנוֹנוֹת, בְּשֶׁמֶן דָּגִים, בְּשֶׁמֶן פַּקּוּעוֹת, בְּעִטְרָן וּבְנֵפְטְ. רִבִּי טַרְפוֹן אוֹמֵר אֵין מַדְלִיקִין אֶלָּא בְשֶׁמֶן זַיִת בִּלְבָד: **ג.** כָּל הַיּוֹצֵא מִן הָעֵץ אֵין מַדְלִיקִין בּוֹ אֶלָּא פִשְׁתָּן, וְכָל הַיּוֹצֵא מִן הָעֵץ אֵינוֹ מִטַּמֵּא טֻמְאַת אֹהָלִים, אֶלָּא פִשְׁתָּן. פְּתִילַת הַבֶּגֶד שֶׁקִּפְּלָהּ וְלֹא הִבְהֲבָהּ, רִבִּי אֱלִיעֶזֶר אוֹמֵר טְמֵאָה הִיא, וְאֵין מַדְלִיקִין בָּהּ, רִבִּי עֲקִיבָא אוֹמֵר טְהוֹרָה הִיא, וּמַדְלִיקִין בָּהּ: **ד.** לֹא יִקּוֹב אָדָם שְׁפוֹפֶרֶת שֶׁל בֵּיצָה, וִימַלּאֶנָּה שֶׁמֶן, וְיִתּנֶנָּה עַל פִּי הַנֵּר בִּשְׁבִיל שֶׁתְּהֵא מְנַטֶּפֶת, וַאֲפִלּוּ הִיא שֶׁל חֶרֶס, וְרִבִּי יְהוּדָה מַתִּיר, אֲבָל אִם חִבְּרָהּ הַיּוֹצֵר מִתְּחִלָּה מֻתָּר, מִפְּנֵי שֶׁהוּא כְּלִי אֶחָד: לֹא יְמַלֵּא אָדָם קְעָרָה שֶׁמֶן, וְיִתּנֶנָּה בְּצַד הַנֵּר, ויִתֵּן רֹאשׁ הַפְּתִילָה בְּתוֹכָהּ, בִּשְׁבִיל שֶׁתְּהֵא שׁוֹאֶבֶת, וְרִבִּי יְהוּדָה מַתִּיר: **ה.** הַמְכַבֶּה אֶת הַנֵּר מִפְּנֵי שֶׁהוּא מִתְיָרֵא מִפְּנֵי גוֹיִם, מִפְּנֵי לִסְטִים, מִפְּנֵי רוּחַ רָעָה, מִפְּנֵי הַחוֹלֶה שֶׁיִּשָׁן פָּטוּר. כְּחָס עַל הַנֵּר, כְּחָס עַל הַשֶּׁמֶן, כְּחָס עַל הַפְּתִילָה חַיָּב, וְרִבִּי יוֹסֵי פּוֹטֵר בְּכֻלָּן, חוּץ מִן הַפְּתִילָה, מִפְּנֵי שֶׁהוּא עוֹשָׂהּ פֶּחָם: **ו.** עַל שָׁלֹשׁ עֲבֵירוֹת נָשִׁים מֵתוֹת בִּשְׁעַת לִדְתָּן עַל שֶׁאֵינָן זְהִירוֹת בַּנִּדָּה וּבַחַלָּה וּבְהַדְלָקַת הַנֵּר: **ז.** שְׁלֹשָׁה דְבָרִים צָרִיךְ אָדָם לוֹמַר בּתוֹךְ בֵּיתוֹ עֶרֶב שַׁבָּת עִם חֲשֵׁכָה, עִשַּׂרְתֶּן, עֵרַבְתֶּן, הַדְלִיקוּ אֶת הַנֵּר. סָפֵק חֲשֵׁכָה, סָפֵק אֵינָהּ חֲשֵׁכָה, אֵין מעַשְּׂרִין אֶת הַוַּדַּאי, וְאֵין מַטְבִּילִין אֶת הַכֵּלִים, וְאֵין מַדְלִיקִין אֶת הַנֵּרוֹת, אֲבָל מעַשְּׂרִין אֶת הַדְּמַאי, וּמְעָרבִין וְטוֹמנִין אֶת הַחַמִּין:
+**א. בַּמֶּה מַדְלִיקִין** וּבַמֶּה אֵין מַדְלִיקִין אֵין מַדְלִיקִין לֹא בְלֶכֶשׁ, וְלֹא בְחֹסֶן, וְלֹא בְכָלָךְ, וְלֹא בִּפְתִילַת הָאִידָן, וְלֹא בִּפְתִילַת הַמִּדְבָּר, וְלֹא בִירוֹקָה שֶׁעַל פּנֵי הַמָּיִם. לֹא בְזֶפֶת וְלֹא בשַׁעֲוָה, וְלֹא בְשֶׁמֶן קִיק, וְלֹא בְשֶׁמֶן שְׂרֵפָה, וְלֹא בְאַלְיָה, וְלֹא בְחֵלֶב. נַחוּם הַמָּדִי אוֹמֵר מַדְלִיקִין בְּחֵלֶב מְבֻשָּׁל, וַחֲכָמִים אוֹמְרִים אֶחָד מְבֻשָּׁל וְאֶחָד שֶׁאֵינוֹ מְבֻשָּׁל אֵין מַדְלִיקִין בּוֹ: **ב.** אֵין מַדְלִיקִין בְּשֶׁמֶן שְׂרֵפָה בְּיוֹם טוֹב, רִבִּי יִשְׁמָעֵאל אוֹמֵר אֵין מַדְלִיקִין בְּעִטְרָן מִפְּנֵי כְּבוֹד הַשַּׁבָּת, וַחֲכָמִים מַתִּירִים בְּכָל הַשּׁמָנִים בְּשֶׁמֶן שֻׁמְשְׁמִין, בְּשֶׁמֶן אֱגוֹזִים, בְּשֶׁמֶן צְנוֹנוֹת, בְּשֶׁמֶן דָּגִים, בְּשֶׁמֶן פַּקּוּעוֹת, בְּעִטְרָן וּבְנֵפְטְ. רִבִּי טַרְפוֹן אוֹמֵר אֵין מַדְלִיקִין אֶלָּא בְשֶׁמֶן זַיִת בִּלְבָד: **ג.** כָּל הַיּוֹצֵא מִן הָעֵץ אֵין מַדְלִיקִין בּוֹ אֶלָּא פִשְׁתָּן, וְכָל הַיּוֹצֵא מִן הָעֵץ אֵינוֹ מִטַּמֵּא טֻמְאַת אֹהָלִים, אֶלָּא פִשְׁתָּן. פְּתִילַת הַבֶּגֶד שֶׁקִּפְּלָהּ וְלֹא הִבְהֲבָהּ, רִבִּי אֱלִיעֶזֶר אוֹמֵר טְמֵאָה הִיא, וְאֵין מַדְלִיקִין בָּהּ, רִבִּי עֲקִיבָא אוֹמֵר טְהוֹרָה הִיא, וּמַדְלִיקִין בָּהּ: **ד.** לֹא יִקּוֹב אָדָם שְׁפוֹפֶרֶת שֶׁל בֵּיצָה, וִימַלּאֶנָּה שֶׁמֶן, וְיִתּנֶנָּה עַל פִּי הַנֵּר בִּשְׁבִיל שֶׁתְּהֵא מְנַטֶּפֶת, וַאֲפִלּוּ הִיא שֶׁל חֶרֶס, וְרִבִּי יְהוּדָה מַתִּיר, אֲבָל אִם חִבְּרָהּ הַיּוֹצֵר מִתְּחִלָּה מֻתָּר, מִפְּנֵי שֶׁהוּא כְּלִי אֶחָד: לֹא יְמַלֵּא אָדָם קְעָרָה שֶׁמֶן, וְיִתּנֶנָּה בְּצַד הַנֵּר, ויִתֵּן רֹאשׁ הַפְּתִילָה בְּתוֹכָהּ, בִּשְׁבִיל שֶׁתְּהֵא שׁוֹאֶבֶת, וְרִבִּי יְהוּדָה מַתִּיר: **ה.** הַמְכַבֶּה אֶת הַנֵּר מִפְּנֵי שֶׁהוּא מִתְיָרֵא מִפְּנֵי גוֹיִם, מִפְּנֵי לִסְטִים, מִפְּנֵי רוּחַ רָעָה, מִפְּנֵי הַחוֹלֶה שֶׁיִּשָׁן פָּטוּר. כְּחָס עַל הַנֵּר, כְּחָס עַל הַשֶּׁמֶן, כְּחָס עַל הַפְּתִילָה חַיָּב, וְרִבִּי יוֹסֵי פּוֹטֵר בְּכֻלָּן, חוּץ מִן הַפְּתִילָה, מִפְּנֵי שֶׁהוּא עוֹשָׂהּ פֶּחָם: **ו.** עַל שָׁלֹשׁ עֲבֵירוֹת נָשִׁים מֵתוֹת בִּשְׁעַת לִדְתָּן עַל שֶׁאֵינָן זְהִירוֹת בַּנִּדָּה וּבַחַלָּה וּבְהַדְלָקַת הַנֵּר: **ז.** שְׁלֹשָׁה דְבָרִים צָרִיךְ אָדָם לוֹמַר בּתוֹךְ בֵּיתוֹ עֶרֶב שַׁבָּת עִם חֲשֵׁכָה, עִשַּׂרְתֶּן, עֵרַבְתֶּן, הַדְלִיקוּ אֶת הַנֵּר. סָפֵק חֲשֵׁכָה, סָפֵק אֵינָהּ חֲשֵׁכָה, אֵין מעַשְּׂרִין אֶת הַוַּדַּאי, וְאֵין מַטְבִּילִין אֶת הַכֵּלִים, וְאֵין מַדְלִיקִין אֶת הַנֵּרוֹת, אֲבָל מעַשְּׂרִין אֶת הַדְּמַאי, וּמְעָרבִין וְטוֹמנִין אֶת הַחַמִּין:
 
 
 ###### Siddur Edot HaMizrach, Kabbalat Shabbat 30
@@ -9953,7 +9953,7 @@ Blessed are You, L·rd, Our G-d, King of the Universe – that with His word –
 **אַהֲבַת** עוֹלָם בֵּית יִשְׂרָאֵל עַמְּךָ אָהַבְתָּ, תּוֹרָה וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָנוּ לִמַּדְתָּ. עַל כֵּן יְהֹוָה אֱלֹהֵינוּ, בְּשֹׁכְבֵנוּ וּבְקוּמֵנוּ נָשִׂיחַ בְּחֻקֶּיךָ, וְנִשְׂמַח וְנַעֲלֹז בְּדִבְרֵי תַלְמוּד תּוֹרָתֶךָ, וּמִצְוֹתֶיךָ וְחֻקּוֹתֶיךָ לְעוֹלָם וָעֶד, כִּי הֵם חַיֵּינוּ וְאֹרֶךְ יָמֵינוּ, וּבָהֶם נֶהְגֶּה יוֹמָם וָלָיְלָה. וְאַהֲבָתְךָ לֹא תָסוּר מִמֶּנּוּ לְעוֹלָמִים, בָּרוּךְ אַתָּה יְהֹוָה, אוֹהֵב אֶת עַמּוֹ יִשְׂרָאֵל:
 
 
-With Eternal Love of the House of Israel – Your people – you loved – Torah Mitzvot decrees and ordinances – You taught us. Therefore, L·rd our G-d, upon our lying down and upon our rising – we will converse in your laws and rejoice and exult in the words of Your Torah's Teachings, and commandments and decrees forever more. For they are our lives and the length of our days, and with them we will delve day and night. And your love – do not remove from us forever – Blessed are You, L·rd, who loves his people – Yisrael.
+With Eternal Love of the House of Israel – Your people – you loved – Torah & Mitzvot & decrees and ordinances – You taught us. Therefore, L·rd our G-d, upon our lying down and upon our rising – we will converse in your laws and rejoice and exult in the words of Your Torah's Teachings, and commandments and decrees forever more. For they are our lives and the length of our days, and with them we will delve day and night. And your love – do not remove from us forever – Blessed are You, L·rd, who loves his people – Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 4
@@ -9983,7 +9983,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE
 בלחש: בָּרוּךְ שֵּׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
-(Silently) Blessed be His Name glorious sovereignty forever.
+(Silently) Blessed be His Name & glorious sovereignty forever.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 7
@@ -9994,7 +9994,7 @@ HEAR, O ISRAEL, Ado·nai Is Our G·D, Ado·nai Is ONE
 **וְאָ֣הַבְתָּ֔** (דברים ו ה) אֵ֖ת יְהֹוָ֣ה אֱלֹהֶ֑יךָ בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃ וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃ וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃ וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃
 
 
-And you shall love the L·rd, your G·d, with all your heart with all your soul with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house when you walk by the way, when your lie down when you rise up. And you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house upon your gates. (Devarim / Deut. 6:4-9)
+And you shall love the L·rd, your G·d, with all your heart & with all your soul & with all your might. And these words which I command you this day shall be upon your heart. And you shall teach them diligently unto your children, speaking of them when you sit in your house & when you walk by the way, when your lie down & when you rise up. And you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall write them upon the doorposts of your house & upon your gates. (Devarim / Deut. 6:4-9)
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 8
@@ -10005,7 +10005,7 @@ And you shall love the L·rd, your G·d, with all your heart with all your soul 
 **וְהָיָ֗ה** (דברים יא יג) אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לְאַהֲבָ֞ה אֶת־יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ וּלְעׇבְד֔וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃ וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִֽירֹשְׁךָ֖ וְיִצְהָרֶֽךָ׃ וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃ הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃ וְחָרָ֨ה אַף־יְהֹוָ֜ה בָּכֶ֗ם וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְהֹוָ֖ה נֹתֵ֥ן לָכֶֽם׃ וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם׃ וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃ וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃ לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃
 
 
-And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d to serve Him with all your heart all your soul, then I will send rain for your land in its proper time, the autumn rain the spring rain, that you may gather in your grain, your wine your oil. And I will give grass in your field for your cattle you shall eat be satisfied. Take heed to yourselves lest your heart be deceived, you turn aside serve other gods bow to them. For then the L·rd's wrath will be kindled against you, He will close up the heavens that there be no rain, land shall not yield her produce, you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart upon your soul, you shall bind them for a sign upon your hand, they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down when you rise. And you shall write them upon the doorposts of your house upon your gates. So that the L·rd will lengthen your days the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth (Devarim / Deuteronomy 11:13-21)
+And it shall be that if you hearken diligently unto My commandments which I command you today, to love the L·rd your G·d & to serve Him with all your heart & all your soul, then I will send rain for your land in its proper time, the autumn rain & the spring rain, that you may gather in your grain, your wine & your oil. And I will give grass in your field for your cattle & you shall eat & be satisfied. Take heed to yourselves lest your heart be deceived, & you turn aside & serve other gods & bow to them. For then the L·rd's wrath will be kindled against you, & He will close up the heavens that there be no rain, & land shall not yield her produce, & you shall perish quickly from off the goodly land which the L·rd gives you. You shall lay My words, these upon your heart & upon your soul, & you shall bind them for a sign upon your hand, & they shall be as frontlets between your eyes. And you shall teach them to your children, speaking of them when you sit in your house, when you walk by the way, when you lie down & when you rise. And you shall write them upon the doorposts of your house & upon your gates. So that the L·rd will lengthen your days & the days of your children upon the land which the L·rd promised to give to your fathers, as the days of the heavens above the earth (Devarim / Deuteronomy 11:13-21)
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 9
@@ -10016,7 +10016,7 @@ And it shall be that if you hearken diligently unto My commandments which I comm
 **וַיֹּ֥אמֶר** (במדבר טו לז) יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃ דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָ֥תְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃ וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ וּרְאִיתֶ֣ם אֹת֗וֹ וּזְכַרְתֶּם֙ אֶת־כׇּל־מִצְוֺ֣ת יְהֹוָ֔ה וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְלֹֽא־תָת֜וּרוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם אֲשֶׁר־אַתֶּ֥ם זֹנִ֖ים אַחֲרֵיהֶֽם׃ לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם אֶת־כׇּל־מִצְוֺתָ֑י וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵאלֹֽהֵיכֶֽם׃ אֲנִ֞י יְהֹוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ אֱמֶת.
 
 
-And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool. And it shall be to you a fringe that you may look upon, remember all the commandments of the L·rd to do them. Then shall you not stray after your heart your eyes whereafter you are wont to stray. So may you remember do all My commandments be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41)
+And the L·rd spoke unto Moses, saying, speak unto the children of Israel & say to them to make for themselves a fringe on the borders of their garments, throughout their generations. And they shall place upon the fringe of the border, a thread of blue wool. And it shall be to you a fringe that you may look upon, & remember all the commandments of the L·rd & to do them. Then shall you not stray after your heart & your eyes whereafter you are wont to stray. So may you remember & do all My commandments & be holy for your G·d. I am the L·rd your G·d who brought you out of the land of Egypt to be your G·d; I am the L·rd your G·d. (Bamidbar / Numbers 15:37-41)
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 10
@@ -10027,7 +10027,7 @@ And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to
 וחוזר החזן: יְהֹוָה אֱלֹהֵיכֶם אֱמֶת:
 
 
-(Cong. Answers) True. (Repeat Say) The L-rd, Your G-d is True.
+(Cong. Answers) True. (Repeat & Say) The L-rd, Your G-d is True.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 11
@@ -10038,7 +10038,7 @@ And the L·rd spoke unto Moses, saying, speak unto the children of Israel say to
 **וֶאֱמוּנָה** כָּל זֹאת וְקַיָּם עָלֵינוּ, כִּי הוּא יְהֹוָה אֱלֹהֵינוּ וְאֵין זוּלָתוֹ, וַאֲנַחְנוּ יִשְׂרָאֵל עַמּוֹ, הַפּוֹדֵנוּ מִיַּד מְלָכִים, הַגֹּאֲלֵנוּ מַלְכֵּנוּ מִכַּף כָּל עָרִיצִים, הָאֵל הַנִּפְרָע לָנוּ מִצָּרֵינוּ, הַמְשַׁלֵּם גְּמוּל לְכָל אוֹיְבֵי נַפְשֵׁנוּ, הַשָּׂם נַפְשֵׁנוּ בַּחַיִּים, וְלֹא נָתַן לַמּוֹט רַגְלֵנוּ, הַמַּדְרִיכֵנוּ עַל בָּמוֹת אוֹיְבֵינוּ, וַיָּרֶם קַרְנֵנוּ עַל כָּל שׂוֹנְאֵינוּ, הָאֵל הָעֹשֶׂה לָנוּ נְקָמָה בְּפַרְעֹה, בְּאוֹתוֹת וּבְמוֹפְתִים בְּאַדְמַת בְּנֵי חָם. הַמַּכֶּה בְעֶבְרָתו כָּל בְּכוֹרֵי מִצְרָיִם, וַיּוֹצִיא אֶת עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם, הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף, וְאֶת רוֹדְפֵיהֶם וְאֶת שׂונְאֵיהֶם בִּתְהוֹמוֹת טִבַּע. רָאוּ בָנִים אֶת גְּבוּרָתוֹ, שִׁבְּחוּ וְהוֹדוּ לִשְׁמוֹ, וּמַלְכוּתוֹ בְּרָצוֹן קִבְּלוּ עֲלֵיהֶם. מֹשֶׁה וּבְנֵי יִשְׂרָאֵל, לְךָ עָנוּ שִׁירָה בְשִׂמְחָה רַבָּה, וְאָמְרוּ כֻלָּם מִֽי־כָמֹ֤כָה בָּֽאֵלִם֙ יְהֹוָ֔ה מִ֥י כָּמֹ֖כָה נֶאְדָּ֣ר בַּקֹּ֑דֶשׁ נוֹרָ֥א תְהִלֹּ֖ת עֹ֥שֵׂה פֶֽלֶא׃ מַלְכוּתְךָ יְהֹוָה אֱלֹהֵינוּ רָאוּ בָנֶיךָ עַל הַיָּם, יַחַד כֻּלָּם הוֹדוּ וְהִמְלִיכוּ וְאָמְרוּ יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ וְנֶאֱמַר: כִּֽי־פָדָ֥ה יְהֹוָ֖ה אֶֽת־יַעֲקֹ֑ב וּגְאָל֕וֹ מִיַּ֖ד חָזָ֥ק מִמֶּֽנּוּ׃ בָּרוּךְ אַתָּה יְהֹוָה, גָּאַל יִשְׂרָאֵל:
 
 
-and [we have] Faith in all this – and it is established for us, for He is the L·rd Our G-d there is none other than Him – and we are Yisrael, His people. [He is] The One Who redeems us from the hand of kings, Our King, Who Delivers us from from the hands of all tyrants, the G-d that avenges for us those that cause us pain, the One that will pay back all that was bestowed upon us to all the enemies of our souls, the One Who keeps our souls alive, and did not allow our feet to stumble, the One Who guides us upon the altars of our enemies. And who raises our countenance [horn] upon all our foes, the G-d that takes vengeance upon Pharaoh, with signs and wonders – in the land of the people of H'am, the One that Strikes with His wrath all the first-born of Egypt, He Brings out His people, Yisrael from among them to eternal freedom. Who causes His children to pass between the splittings of the Sea of Reeds, their pursuers their foes He drowned in the depths. His children observed His might – gave praise lauded Him for His Name's sake – His Kingship, they willingly, accepted upon themselves. Moshe / Moses the Children of Yisrael answered with Song great joy, they all said “Who is like You among the mighty, L·rd. Who is like You supreme in holiness, [too] awesome [for] praises - Who does wonders. Your Kingship, L·rd, our G-d Your Children saw by the Sea, united all of them gave thanks and accepted Your Kingship and said “The L·rd will reign, forever more.” And it is said “For the L·rd redeemed Yaakov / Jacob he saved him from the hand of one stronger than he.” (Jeremiah 31:10) Blessed are You L·rd, who redeems Yisrael.
+and [we have] Faith in all this – and it is established for us, for He is the L·rd Our G-d & there is none other than Him – and we are Yisrael, His people. [He is] The One Who redeems us from the hand of kings, Our King, Who Delivers us from from the hands of all tyrants, the G-d that avenges for us those that cause us pain, the One that will pay back all that was bestowed upon us to all the enemies of our souls, the One Who keeps our souls alive, and did not allow our feet to stumble, the One Who guides us upon the altars of our enemies. And who raises our countenance [horn] upon all our foes, the G-d that takes vengeance upon Pharaoh, with signs and wonders – in the land of the people of H'am, the One that Strikes with His wrath all the first-born of Egypt, & He Brings out His people, Yisrael from among them to eternal freedom. Who causes His children to pass between the splittings of the Sea of Reeds, & their pursuers & their foes He drowned in the depths. His children observed His might – & gave praise & lauded Him for His Name's sake – & His Kingship, they willingly, accepted upon themselves. Moshe / Moses & the Children of Yisrael answered with Song & great joy, & they all said “Who is like You among the mighty, L·rd. Who is like You supreme in holiness, [too] awesome [for] praises - Who does wonders. Your Kingship, L·rd, our G-d Your Children saw by the Sea, united all of them gave thanks and accepted Your Kingship and said “The L·rd will reign, forever more.” And it is said “For the L·rd redeemed Yaakov / Jacob & he saved him from the hand of one stronger than he.” (Jeremiah 31:10) Blessed are You L·rd, who redeems Yisrael.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 12
@@ -10049,7 +10049,7 @@ and [we have] Faith in all this – and it is established for us, for He is the 
 **הַשְׁכִּיבֵנוּ** אָבִינוּ לְשָׁלוֹם, וְהַעֲמִידֵנוּ מַלְכֵּנוּ לְחַיִּים טוֹבִים וּלְשָׁלוֹם, וּפְרֹשׂ עָלֵינוּ סֻכַּת שְׁלוֹמֶךָ, וְתַקְּנֵנוּ מַלְכֵּנוּ בְּעֵצָה טוֹבָה מִלְּפָנֶיךָ, וְהוֹשִׁיעֵנוּ מְהֵרָה לְמַעַן שְׁמְךָ, וְהָגֵן בַּעֲדֵנוּ, באמרו "ופרש עלינו" יעמוד ויכון לקבל תוספת נשמה וּפְרֹשׂ עָלֵינוּ וְעַל יְרוּשָׁלַיִם עִירְךָ סֻכַּת [רַחֲמִים וְ]שָׁלוֹם. בָּרוּךְ אַתָּה יְהֹוָה, הַפּוֹרֵשׂ סֻכַּת שָׁלוֹם עָלֵינוּ וְעַל־כָּל־עַמּוֹ יִשְׂרָאֵל, וְעַל־יְרוּשָׁלַיִם. אָמֵן:
 
 
-Lay us down, our Father, in peace, raise us up, our King, for a good life peace. And spread upon us the shelter of Your peace, fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, [upon saying "and spread upon us" stand and concentrate upon receiving the additional Neshama / soul] and spread upon us and upon Jerusalem your city your shelter of peace. Blessed is the One spreads the shelter of peace upon us and upon His entire people Israel and upon Jerusalem. Amen.
+Lay us down, our Father, in peace, & raise us up, our King, for a good life & peace. And spread upon us the shelter of Your peace, & fix us, our King, with good advice before You. And deliver us speedily for the sake of Your name. And guard us, [upon saying "and spread upon us" stand and concentrate upon receiving the additional Neshama / soul] and spread upon us and upon Jerusalem your city your shelter of peace. Blessed is the One spreads the shelter of peace upon us and upon His entire people Israel and upon Jerusalem. Amen.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 13
@@ -10060,7 +10060,7 @@ Lay us down, our Father, in peace, raise us up, our King, for a good life peace.
 **וְשָׁמְר֥וּ** בְנֵֽי־יִשְׂרָאֵ֖ל אֶת־הַשַּׁבָּ֑ת לַעֲשׂ֧וֹת אֶת־הַשַּׁבָּ֛ת לְדֹרֹתָ֖ם בְּרִ֥ית עוֹלָֽם׃ בֵּינִ֗י וּבֵין֙ בְּנֵ֣י יִשְׂרָאֵ֔ל א֥וֹת הִ֖וא לְעֹלָ֑ם כִּי־שֵׁ֣שֶׁת יָמִ֗ים עָשָׂ֤ה יְהֹוָה֙ אֶת־הַשָּׁמַ֣יִם וְאֶת־הָאָ֔רֶץ וּבַיּוֹם֙ הַשְּׁבִיעִ֔י שָׁבַ֖ת וַיִּנָּפַֽשׁ׃
 
 
-And the Children of Israel shall keep the Shabbat to observe the Shabbat in their generations – an eternal covenant. Between Me the Children of Israel, it is a sign forever, that in six days G·d created the Heaven the Earth on the Seventh Day He ceased work He Rested.
+And the Children of Israel shall keep the Shabbat to observe the Shabbat in their generations – an eternal covenant. Between Me & the Children of Israel, it is a sign forever, that in six days G·d created the Heaven & the Earth & on the Seventh Day He ceased work & He Rested.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Arvit, The Shema 14
@@ -10079,7 +10079,7 @@ And the Children of Israel shall keep the Shabbat to observe the Shabbat in thei
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Exalted sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, may he cause His redemption to sprout may He hasten His Messiah. [cong. - Amen.] In your lifetime in your days, in the lifetime of the whole house of Israel, speedily soon; say ye, Amen. [cong. - Amen.] Be His great Name blessed forever throughout eternity. Blessed, lauded, glorified, exalted, extolled honored, uplifted supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises consolations of this world to express; say ye, [cong. - Amen.]
+Exalted & sanctified be His (G·d's) great Name. [cong. - Amen.] In this world that He created according to His will. May His Kingdom reign, & may he cause His redemption to sprout & may He hasten His Messiah. [cong. - Amen.] In your lifetime & in your days, & in the lifetime of the whole house of Israel, speedily & soon; & say ye, Amen. [cong. - Amen.] Be His great Name blessed forever & throughout eternity. Blessed, lauded, glorified, exalted, extolled & honored, uplifted & supremely exalted, the Name of the Holy One, Blessed be He. [cong. - Amen.] Beyond all blessings, songs, praises & consolations of this world to express; & say ye, [cong. - Amen.]
 
 
 
@@ -11063,7 +11063,7 @@ Kiddush Of Friday Night
 **י֥**וֹם **הַ**שִּׁשִּֽׁי׃ **וַ**יְכֻלּ֛וּ **הַ**שָּׁמַ֥יִם וְהָאָ֖רֶץ וְכׇל־צְבָאָֽם וַיְכַ֤ל אֱלֹהִים֙ בַּיּ֣וֹם הַשְּׁבִיעִ֔י מְלַאכְתּ֖וֹ אֲשֶׁ֣ר עָשָׂ֑ה וַיִּשְׁבֹּת֙ בַּיּ֣וֹם הַשְּׁבִיעִ֔י מִכׇּל־מְלַאכְתּ֖וֹ אֲשֶׁ֥ר עָשָֽׂה׃ וַיְבָ֤רֶךְ אֱלֹהִים֙ אֶת־י֣וֹם הַשְּׁבִיעִ֔י וַיְקַדֵּ֖שׁ אֹת֑וֹ כִּ֣י ב֤וֹ שָׁבַת֙ מִכׇּל־מְלַאכְתּ֔וֹ אֲשֶׁר־בָּרָ֥א אֱלֹהִ֖ים לַעֲשֽׂוֹת׃
 
 
-The Sixth Day: And they were completed - the Heavens the Earth all their Hosts. And G·d finished, on the Seventh Day, all the work that He had done He rested on the Seventh Day from all the work that He had done. And G·d Blessed the Seventh Day sanctified it, for on it He rested from all His work – that G·d created to make.
+The Sixth Day: And they were completed - the Heavens & the Earth & all their Hosts. And G·d finished, on the Seventh Day, all the work that He had done & He rested on the Seventh Day from all the work that He had done. And G·d Blessed the Seventh Day & sanctified it, for on it He rested from all His work – that G·d created to make.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Evening, Kiddush 10
@@ -11104,7 +11104,7 @@ Blessed are You, L·rd, Our G·d, King of the Universe, Who creates fruit of the
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו, וְרָֽצָה בָֽנוּ, וְשַׁבַּת קָדְשׁוֹ בְּאַהֲבָה וּבְרָצוֹן הִנְחִילָֽנוּ, זִכָּרוֹן לְמַעֲשֵׂה בְרֵאשִׁית. תְּחִלָּה לְמִקְרָאֵי קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם, וְשַׁבַּת קָדְשְׁךָ, בְּאַהֲבָה וּבְרָצוֹן הִנְחַלְתָּֽנוּ. בָּרוּךְ אַתָּה יְהֹוָה, מְקַדֵּשׁ הַשַּׁבָּת:
 
 
-Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us with His Commandments has favored us His Holy Shabbat, with Love favor did He bequeath to us, a remembrance of the act of Creation, the beginning of all holy callings, a remembrance of the Exodus from Egypt, Your Holy Shabbat with love favor, You bequeathed to us. Blessed are You, L·rd, Who sanctifies the Shabbat.
+Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us with His Commandments & has favored us & His Holy Shabbat, with Love & favor did He bequeath to us, a remembrance of the act of Creation, the beginning of all holy callings, a remembrance of the Exodus from Egypt, & Your Holy Shabbat with love & favor, You bequeathed to us. Blessed are You, L·rd, Who sanctifies the Shabbat.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Evening, Kiddush 14
@@ -11156,7 +11156,7 @@ Blessing of the Children...
 **יְשִֽׂמְךָ֣** אֱלֹהִ֔ים כְּאֶפְרַ֖יִם וְכִמְנַשֶּׁ֑ה: יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃
 
 
-May G·d place you like Ephraim like Menasheh. May G·d Bless you Guard you. May G·d shine His Countenance upon you bestow grace upon you. May G·d lift His Countenance to you give you peace.
+May G·d place you like Ephraim & like Menasheh. May G·d Bless you & Guard you. May G·d shine His Countenance upon you & bestow grace upon you. May G·d lift His Countenance to you & give you peace.
 
 
 ###### Siddur Edot HaMizrach, Shabbat Evening, Blessing of Children 5
@@ -11178,7 +11178,7 @@ May G·d place you like Ephraim like Menasheh. May G·d Bless you Guard you. May
 **יְשִׂימֵךְ** אֱלֹהִים כְּשָׂרָה, רִבְקָה, רָחֵל וְלֵאָה אֲשֶׁר בָּנוּ אֶת־בֵּית יִשְׂרָאֵל: יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃
 
 
-May G·d place you like Sarah, Rivka, Rah'el Leah. May G·d Bless you Guard you. May G·d shine His Countenance upon you bestow grace upon you. May G·d lift His Countenance to you give you peace.
+May G·d place you like Sarah, Rivka, Rah'el & Leah. May G·d Bless you & Guard you. May G·d shine His Countenance upon you & bestow grace upon you. May G·d lift His Countenance to you & give you peace.
 
 
 
@@ -11227,7 +11227,7 @@ First [Shabbat] Meal
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו, וְצִוָּֽנוּ עַל נְטִילַת יָדָֽיִם:
 
 
-Blessed are You, L·rd, Our G·d, King of the Universe Who sanctified us by His Mitzvot commanded us on washing hands
+Blessed are You, L·rd, Our G·d, King of the Universe Who sanctified us by His Mitzvot & commanded us on washing hands
 
 
 ###### Siddur Edot HaMizrach, Shabbat Evening, First Meal 6
@@ -12743,7 +12743,7 @@ The leader responds:
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, הָאֵל הַזָּן אוֹתָֽנוּ וְאֶת־הָעוֹלָם כֻּלּוֹ בְּטוּבוֹ, בְּחֵן בְּחֶֽסֶד בְּרֶֽוַח וּבְרַחֲמִים רַבִּים, נֹתֵ֣ן לֶ֭חֶם לְכָל־בָּשָׂ֑ר כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ. וּבְטוּבוֹ הַגָּדוֹל תָּמִיד לֹא חָֽסַר לָֽנוּ, וְאַל־יֶחְסַר לָֽנוּ מָזוֹן תָּמִיד לְעוֹלָם וָעֶד, כִּי הוּא אֵל זָן וּמְפַרְנֵס לַכֹּל וְשֻׁלְחָנוֹ עָרוּךְ לַכֹּל, וְהִתְקִין מִחְיָה וּמָזוֹן לְכָל־בְּרִיּוֹתָיו אֲשֶׁר בָּרָא בְּרַחֲמָיו וּבְרוֹב חֲסָדָיו. כָּאָמוּר, פּוֹתֵ֥חַ אֶת־יָדֶ֑ךָ (ר"ת **פא"י** שהוא מספר **יאהדונהי** ומספר **סא"ל** וס"ת **חת"ך**) וּמַשְׂבִּ֖יעַ (כמספר **חת"ך**) לְכָל־חַ֣י רָצֽוֹן. בָּרוּךְ אַתָּה יְהֹוָה, הַזָּן אֶת־הַכֹּל:
 
 
-Blessed are You, L·rd, our G·d, King of the universe. The G·d, Who feeds us the entire world, with His Goodness, with Grace, with Kindness, with Abundance, with great Mercy. He Provides bread to all flesh – because forever is His kindness. (Psalms 136, 25) And with His great goodness, we continually never lack. And May You never let us lack food continually forever ever. For He is G·d, Who feeds provides livelihood to everyone. And His table is set for all. For He prepares sustenance food for all His creations that He created with His mercy great kindness. As it says “You Open Your Hand, You Satiate all the Living with its wants.” (Psalms 145, 16). Blessed are You, L·rd, our G·d, King of the universe Who feeds all.
+Blessed are You, L·rd, our G·d, King of the universe. The G·d, Who feeds us & the entire world, with His Goodness, with Grace, with Kindness, with Abundance, & with great Mercy. He Provides bread to all flesh – because forever is His kindness. (Psalms 136, 25) And with His great goodness, we continually never lack. And May You never let us lack food continually forever & ever. For He is G·d, Who feeds & provides livelihood to everyone. And His table is set for all. For He prepares sustenance & food for all His creations that He created with His mercy & great kindness. As it says “You Open Your Hand, & You Satiate all the Living with its wants.” (Psalms 145, 16). Blessed are You, L·rd, our G·d, King of the universe Who feeds all.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 17
@@ -12754,7 +12754,7 @@ Blessed are You, L·rd, our G·d, King of the universe. The G·d, Who feeds us t
 **נוֹדֶה** לְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל שֶׁהִנְחַֽלְתָּ לַאֲבוֹתֵֽינוּ, אֶֽרֶץ חֶמְדָּה טוֹבָה וּרְחָבָה בְּרִית וְתוֹרָה חַיִּים וּמָזוֹן, עַל שֶׁהוֹצֵאתָֽנוּ מֵאֶֽרֶץ מִצְרַֽיִם, וּפְדִיתָֽנוּ מִבֵּית עֲבָדִים, וְעַל בְּרִֽיתְךָֽ שֶׁחָתַֽמְתָּ בִּבְשָׂרֵֽנוּ, וְעַל תּוֹרָֽתְךָֽ שֶׁלִּמַּדְתָּֽנוּ, וְעַל חֻקֵּי רְצוֹנָךְ שֶׁהוֹדַעְתָּֽנוּ, וְעַל חַיִּים וּמָזוֹן שֶׁאַתָּה זָן וּמְפַרְנֵס אוֹתָֽנוּ:
 
 
-We thank You, L·rd, our G·d, that You bequeathed to our Forefathers a desirable, good spacious land, a Covenant Torah, life food. And that You took us out from the land of Egypt that You redeemed us from the house of bondage. And upon the Your Covenant that you stamped upon our flesh. And for Your Torah that You taught us. And upon the laws of Your Will – that You taught us. And upon life, food that you feed sustain us.
+We thank You, L·rd, our G·d, that You bequeathed to our Forefathers a desirable, good & spacious land, a Covenant & Torah, life & food. And that You took us out from the land of Egypt & that You redeemed us from the house of bondage. And upon the Your Covenant that you stamped upon our flesh. And for Your Torah that You taught us. And upon the laws of Your Will – that You taught us. And upon life, & food that you feed & sustain us.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 18
@@ -12765,7 +12765,7 @@ We thank You, L·rd, our G·d, that You bequeathed to our Forefathers a desirabl
 בחנוכה ופורים אומרים
 
 
-(On Hanukah Purim Al HaNissim is recited)...
+(On Hanukah & Purim Al HaNissim is recited)...
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 19
@@ -12798,7 +12798,7 @@ On Hanukkah continue: In the days of Matitya son of Yohanan, The high priest, Th
 בפורים אומרים **בִּימֵי מָרְדְּכַי** וְאֶסְתֵּר בְּשׁוּשַׁן הַבִּירָה, כְּשֶׁעָמַד עֲלֵיהֶם הָמָן הָרָשָׁע, בִּקֵּשׁ לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד אֶת־כָּל־הַיְּהוּדִים מִנַּֽעַר וְעַד זָקֵן טַף וְנָשִׁים בְּיוֹם אֶחָד, בִּשְׁלֹשָׁה עָשָׂר לְחֹֽדֶשׁ שְׁנֵים עָשָׂר, הוּא חֹֽדֶשׁ אֲדָר, וּשְׁלָלָם לָבוֹז. וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים הֵפַֽרְתָּ אֶת־עֲצָתוֹ, וְקִלְקַֽלְתָּ אֶת־מַחֲשַׁבְתּוֹ, וַהֲשֵׁבֽוֹתָ לּוֹ גְּמוּלוֹ בְרֹאשׁוֹ. וְתָלוּ אוֹתוֹ וְאֶת־בָּנָיו עַל הָעֵץ. וְעָשִֽׂיתָ עִמָּהֶם נֵס וָפֶֽלֶא וְנוֹדֶה לְשִׁמְךָ הַגָּדוֹל סֶֽלָה:
 
 
-On Purim Continue: In the days of Mordekhai Esther, in Shushan, the Capital (of Ancient Persia) – When Haman, the wicked, stood against them, asking to destroy and kill and annihilate all the Jews – from the Youth to the Elderly, Baby Women – in a single day – on the 13th of the Twelfth month – which is the month of Adar – and to pillage and take booty and You with Your great mercy – You uprooted his advice confused his thought He returned to him his wiles upon his own head – and they hung him His children upon the gallows. And You did for them miracles and wonders - and we will thank Your great name, Forever.
+On Purim Continue: In the days of Mordekhai & Esther, in Shushan, the Capital (of Ancient Persia) – When Haman, the wicked, stood against them, asking to destroy and kill and annihilate all the Jews – from the Youth to the Elderly, Baby & Women – in a single day – on the 13th of the Twelfth month – which is the month of Adar – and to pillage and take booty and You with Your great mercy – You uprooted his advice & confused his thought & He returned to him his wiles upon his own head – and they hung him & His children upon the gallows. And You did for them miracles and wonders - and we will thank Your great name, Forever.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 22
@@ -12809,7 +12809,7 @@ On Purim Continue: In the days of Mordekhai Esther, in Shushan, the Capital (of 
 **עַל** הַכֹּל יְהֹוָה אֱלֹהֵֽינוּ אֲנַֽחְנוּ מוֹדִים לָךְ, וּמְבָֽרְכִֽים אֶת־שְׁמָךְ. כָּאָמוּר, וְאָֽכַלְתָּ֖ וְשָׂבָ֑עְתָּ וּבֵֽרַכְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ עַל־הָאָ֥רֶץ הַטֹּבָ֖ה אֲשֶׁ֥ר נָֽתַן־לָֽךְ. בָּרוּךְ אַתָּה יְהֹוָה, עַל הָאָֽרֶץ וְעַל הַמָּזוֹן:
 
 
-And Upon all, L·rd, our G·d, do we thank You bless Your Name. As it says “And you shall eat be satiated you shall bless the L·rd, our G·d for the good land that He gave you.” Blessed are You, L·rd, for the land the food.
+And Upon all, L·rd, our G·d, do we thank You & bless Your Name. As it says “And you shall eat & be satiated & you shall bless the L·rd, our G·d for the good land that He gave you.” Blessed are You, L·rd, for the land & the food.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 23
@@ -12820,7 +12820,7 @@ And Upon all, L·rd, our G·d, do we thank You bless Your Name. As it says “An
 **רַחֵם** יְהֹוָה אֱלֹהֵֽינוּ עָלֵֽינוּ וְעַל יִשְׂרָאֵל עַמָּךְ, וְעַל יְרוּשָׁלַֽיִם עִירָךְ, וְעַל הַר צִיּוֹן מִשְׁכַּן כְּבוֹדָךְ, וְעַל הֵיכָלָךְ, וְעַל מְעוֹנָךְ, וְעַל דְּבִירָךְ, וְעַל הַבַּֽיִת הַגָּדוֹל וְהַקָּדוֹשׁ שֶׁנִּקְרָא שִׁמְךָ עָלָיו. אָבִֽינוּ, רְעֵֽנוּ, זוּנֵֽנוּ, פַּרְנְסֵֽנוּ, כַּלְכְּלֵֽנוּ, הַרְוִיחֵֽנוּ הַרְוַח־לָֽנוּ מְהֵרָה מִכָּל־צָרוֹתֵֽינוּ. וְנָא, אַל תַּצְרִיכֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ, לִידֵי מַתְּנוֹת בָּשָׂר וָדָם וְלֹא לִידֵי הַלְוָאָתָם, אֶלָּא לְיָֽדְךָֽ הַמְּלֵאָה וְהָרְחָבָה, הָעֲשִׁירָה וְהַפְּתוּחָה, יְהִי רָצוֹן שֶׁלֹּא נֵבוֹשׁ בָּעוֹלָם הַזֶּה, וְלֹא נִכָּלֵם לָעוֹלָם הַבָּא, וּמַלְכוּת בֵּית דָּוִד מְשִׁיחָךְ תַּחֲזִירֶֽנָּה לִמְקוֹמָהּ בִּמְהֵרָה בְיָמֵֽינוּ:
 
 
-Have Mercy L·rd, our G·d upon us upon Israel Your people upon Jerusalem, Your city. And upon Mount Tzion – the Tabernacle of Your glory upon Your sanctuary. And upon Your Abode upon Your Inner Chamber. And upon the great holy abode upon which Your Name is called (Temple). Our father, Our Shepherd, Our Feeder, Our Sustainer, Our Provider. Our Deliverer. Deliver us speedily from all our sufferings. And please, let us not need, L·rd, our G·d, from the hands [of others], gifts from flesh blood. And not from their hands – their loans – rather from Your hand – Full plentiful, rich open. May it be Your Will that we will not be embarrassed in this world we will not be denigrated in the next world. And upon the Kingship of the house of David Your Messiah - restore it in place speedily in our days.
+Have Mercy L·rd, our G·d upon us & upon Israel Your people & upon Jerusalem, Your city. And upon Mount Tzion – the Tabernacle of Your glory & upon Your sanctuary. And upon Your Abode & upon Your Inner Chamber. And upon the great & holy abode upon which Your Name is called (Temple). Our father, Our Shepherd, Our Feeder, Our Sustainer, Our Provider. Our Deliverer. Deliver us speedily from all our sufferings. And please, let us not need, L·rd, our G·d, from the hands [of others], gifts from flesh & blood. And not from their hands – their loans – rather from Your hand – Full & plentiful, rich & open. May it be Your Will that we will not be embarrassed in this world & we will not be denigrated in the next world. And upon the Kingship of the house of David Your Messiah - restore it in place speedily in our days.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 24
@@ -12831,7 +12831,7 @@ Have Mercy L·rd, our G·d upon us upon Israel Your people upon Jerusalem, Your 
 בשבת אומרים
 
 
-(On Shabbat we add : Retze: Desire Release … On Rosh Hodesh Festivals, Intermediate Holidays we add: Elo-keinu)
+(On Shabbat we add : Retze: Desire & Release … On Rosh Hodesh & Festivals, & Intermediate Holidays we add: Elo-keinu)
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 25
@@ -12842,7 +12842,7 @@ Have Mercy L·rd, our G·d upon us upon Israel Your people upon Jerusalem, Your 
 **רְצֵה** וְהַחֲלִיצֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּמִצְוֹתֶֽיךָ וּבְמִצְוַת יוֹם הַשְּׁבִיעִי, הַשַּׁבָּת הַגָּדוֹל וְהַקָּדוֹשׁ הַזֶּה. כִּי יוֹם גָּדוֹל וְקָדוֹשׁ הוּא מִלְּפָנֶֽיךָ, נִשְׁבּוֹת בּוֹ וְנָנֽוּחַ בּוֹ וְנִתְעַנֵּג בּוֹ כְּמִצְוַת חֻקֵּי רְצוֹנָךְ, וְאַל־תְּהִי צָרָה וְיָגוֹן בְּיוֹם מְנוּחָתֵֽנוּ. וְהַרְאֵֽנוּ בְּנֶחָמַת צִיּוֹן בִּמְהֵרָה בְיָמֵֽינוּ, כִּי אַתָּה הוּא בַּֽעַל הַנֶּחָמוֹת. וַהֲגַם שֶׁאָכַֽלְנוּ וְשָׁתִֽינוּ חָרְבַּן בֵּֽיתְךָֽ הַגָּדוֹל וְהַקָּדוֹשׁ לֹא שָׁכַֽחְנוּ. אַל־תִּשְׁכָּחֵֽנוּ לָנֶֽצַח וְאַל־תִּזְנָחֵֽנוּ לָעַד כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה:
 
 
-May it please You, L·rd our G·d, to give us Rest Hash·m, our G·d from your Commandments from the commandments of the Seventh day, this Great and Holy Shabbat day, for this day is a great and holy day before you. Let us rest on it and let us have serenity and have pleasure with your commandments – the decrees of Your will. And do not let there be pain and suffering on the day of our rest. And let us see the consolation of Zion speedily in our days. For you are the one that is the master of rest. And even though we ate and drank, the destruction of the of your great and holy house – we did not forget. Do not forget us forever and do not abandon us forever, for you are G-d, a Great and Holy King.
+May it please You, L·rd our G·d, to give us Rest Hash·m, our G·d from your Commandments & from the commandments of the Seventh day, this Great and Holy Shabbat day, for this day is a great and holy day before you. Let us rest on it and let us have serenity and have pleasure with your commandments – the decrees of Your will. And do not let there be pain and suffering on the day of our rest. And let us see the consolation of Zion speedily in our days. For you are the one that is the master of rest. And even though we ate and drank, the destruction of the of your great and holy house – we did not forget. Do not forget us forever and do not abandon us forever, for you are G-d, a Great and Holy King.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 26
@@ -12853,7 +12853,7 @@ May it please You, L·rd our G·d, to give us Rest Hash·m, our G·d from your C
 בראש חודש ביום טוב ובחול המועד אומרים
 
 
-(Rosh Hodesh, Intermed. days Passover Sukot say)
+(Rosh Hodesh, Intermed. days Passover & Sukot say)
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 27
@@ -12864,7 +12864,7 @@ May it please You, L·rd our G·d, to give us Rest Hash·m, our G·d from your C
 **אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּֽיעַ וְיֵרָאֶה, וְיֵרָצֶה וְיִשָּׁמַע, וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ, זִכְרוֹן יְרוּשָׁלַֽיִם עִירָךְ, וְזִכְרוֹן מָשִֽׁיחַ בֶּן־דָּוִד עַבְדָּךְ, וְזִכְרוֹן כָּל־עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ, לִפְלֵיטָה, לְטוֹבָה, לְחֵן, לְחֶֽסֶד וּלְרַחֲמִים, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, בְּיוֹם
 
 
-Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor, be heard, be considered, be remembered our remembrance, the remembrance of our Patriarchs, the remembrance of Jerusalem, Your city, the remembrance of the Messiah, the son of David, Your servant, the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, mercy, for a good life, and for peace on this day of
+Our G·d, & G·d of Our forefathers, may it rise, & come, arrive, appear, find favor, & be heard, & be considered, & be remembered & our remembrance, & the remembrance of our Patriarchs, & the remembrance of Jerusalem, Your city, & the remembrance of the Messiah, the son of David, Your servant, & the remembrance of your entire People, the house of Israel before You – for deliverance, for good, for grace, for kindness, & mercy, for a good life, and for peace on this day of
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 28
@@ -12932,7 +12932,7 @@ Our G·d, G·d of Our forefathers, may it rise, come, arrive, appear, find favor
 לְרַחֵם בּוֹ עָלֵֽינוּ וּלְהוֹשִׁיעֵֽנוּ. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה, וּפָקְדֵֽנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים טוֹבִים, בִּדְבַר יְשׁוּעָה וְרַחֲמִים, חוּס וְחָנֵּֽנוּ, וַחֲמוֹל וְרַחֵם עָלֵֽינוּ, וְהוֹשִׁיעֵֽנוּ כִּי אֵלֶֽיךָ עֵינֵֽינוּ, כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
-to have mercy on it (this day) upon us to save us. Remember L·rd, our G·d, on it for good, consider us on it with blessing, deliver us on it for good life, With a pronouncement of deliverance mercy. Take pity be gracious to us, have mercy be compassionate with us save us for upon You are our eyes turned, For You are G·d, King, gracious compassionate....
+to have mercy on it (this day) upon us & to save us. Remember L·rd, our G·d, on it for good, & consider us on it with blessing, & deliver us on it for good life, With a pronouncement of deliverance & mercy. Take pity & be gracious to us, & have mercy & be compassionate with us & save us for upon You are our eyes turned, For You are G·d, King, gracious & compassionate....
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 35
@@ -13004,7 +13004,7 @@ And build Jerusalem, Your city, speedily in our days. Blessed are You, L·rd, Wh
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, (לָעַד) הָאֵל אָבִֽינוּ, מַלְכֵּֽנוּ, אַדִּירֵֽנוּ, בּֽוֹרְאֵֽנוּ, גּוֹאֲלֵֽנוּ, קְדוֹשֵֽׁנוּ קְדוֹשׁ יַעֲקֹב, רוֹעֵֽנוּ רוֹעֵה יִשְׂרָאֵל. הַמֶּֽלֶךְ הַטּוֹב, וְהַמֵּטִיב לַכֹּל, שֶׁבְּכָל־יוֹם וָיוֹם הוּא הֵטִיב לָֽנוּ, הוּא מֵטִיב לָֽנוּ, הוּא יֵיטִיב לָֽנוּ, הוּא גְמָלָֽנוּ, הוּא גֽוֹמְלֵֽנוּ, הוּא יִגְמְלֵֽנוּ לָעַד חֵן וָחֶֽסֶד וְרַחֲמִים וְרֶֽוַח וְהַצָּלָה וְכָל־טוֹב: יענו אמן
 
 
-Blessed are You, L·rd, our G·d, King of the universe, G·d, our Father, our King, our Glorious One, our Creator, our Redeemer, our Holiness. The Holiness of Jacob, our Shepherd, Shephard of Yisrael. The Good King that does good to all. Every single day He does Good, He causes good, will do good to us. He bestowed, bestows will bestow forever grace, kindness mercy bounty salvation all good.
+Blessed are You, L·rd, our G·d, King of the universe, G·d, our Father, our King, our Glorious One, our Creator, our Redeemer, our Holiness. The Holiness of Jacob, our Shepherd, Shephard of Yisrael. The Good King that does good to all. Every single day He does Good, He causes good, & will do good to us. He bestowed, bestows & will bestow forever grace, & kindness & mercy & bounty & salvation & all good.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 43
@@ -13015,7 +13015,7 @@ Blessed are You, L·rd, our G·d, King of the universe, G·d, our Father, our Ki
 **הָרַחֲמָן** הוּא יִשְׁתַּבַּח עַל כִּסֵּא כְבוֹדוֹ: הָרַחֲמָן הוּא יִשְׁתַּבַּח בַּשָּׁמַֽיִם וּבָאָֽרֶץ: הָרַחֲמָן הוּא יִשְׁתַּבַּח בָּֽנוּ לְדוֹר דּוֹרִים: הָרַחֲמָן הוּא קֶֽרֶן לְעַמּוֹ יָרִים: הָרַחֲמָן הוּא יִתְפָּאַר בָּֽנוּ לְנֵֽצַח נְצָחִים: הָרַחֲמָן הוּא יְפַרְנְסֵֽנוּ בְּכָבוֹד וְלֹא בְבִזּוּי בְּהֶתֵּר וְלֹא בְאִסּוּר בְּנַֽחַת וְלֹא בְצַֽעַר: הָרַחֲמָן הוּא יִתֵּן שָׁלוֹם בֵּינֵֽינוּ: הָרַחֲמָן הוּא יִשְׁלַח בְּרָכָה רְוָחָה וְהַצְלָחָה בְּכָל־מַעֲשֵׂה יָדֵֽינוּ: הָרַחֲמָן הוּא יַצְלִֽיחַ אֶת־דְּרָכֵֽינוּ: הָרַחֲמָן הוּא יִשְׁבֹּר עֹל גָּלוּת מְהֵרָה מֵעַל צַוָּארֵֽנוּ: הָרַחֲמָן הוּא יוֹלִיכֵֽנוּ מְהֵרָה קוֹמְמִיּוּת לְאַרְצֵֽנוּ: הָרַחֲמָן הוּא יִרְפָּאֵֽנוּ רְפוּאָה שְׁלֵמָה, רְפוּאַת הַנֶּֽפֶשׁ וּרְפוּאַת הַגּוּף: הָרַחֲמָן הוּא יִפְתַּח לָנוּ אֶת יָדוֹ הָרְחָבָה: הָרַחֲמָן הוּא יְבָרֵךְ כָּל־אֶחָד וְאֶחָד מִמֶּֽנּוּ בִּשְׁמוֹ הַגָּדוֹל כְּמוֹ שֶׁנִּתְבָּֽרְכֽוּ אֲבוֹתֵֽינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב, בַּכֹּל מִכֹּל כֹּל, כֵּן יְבָרֵךְ אוֹתָֽנוּ יַֽחַד בְּרָכָה שְׁלֵמָה, וְכֵן יְהִי רָצוֹן וְנֹאמַר אָמֵן: הָרַחֲמָן הוּא יִפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמוֹ:
 
 
-The Merciful One, He will Be Praised upon His Throne of GloryThe Merciful One, He will in Heaven upon the Earth. The Merciful One, He will Be Praised by us each every generation. The Merciful One, He will raise the horn of His people The Merciful One, He will Be Glorified by us Eternally Forever The Merciful One, He will will give us sustenance with honor not denigration; with permission not prohibitions; with tranquility not with suffering The Merciful One, He will provide peace among usThe Merciful One, He will send blessing abundance success in all our handiwork. The Merciful One, He will provide success in our paths. The Merciful One, He will break the yoke of the exile, speedily, from our necks The Merciful One, He will guide us speedily to independence in our land The Merciful One, He will heal us – a complete healing – healing of the soul healing of the body The Merciful One, He will open for us His Hand of plenty. The Merciful One, He will bless each every one of us with his Great Name – as were blessed our forefathers - Avraham, Yitzhak Yaakov – with all, from all of all. Thus may You bless us together – with a complete blessing. And thus, may it be Your Will. And let us say Amen. The Merciful One, He will spread upon us the Shelter of His peace.
+The Merciful One, He will Be Praised upon His Throne of GloryThe Merciful One, He will in Heaven & upon the Earth. The Merciful One, He will Be Praised by us each & every generation. The Merciful One, He will raise the horn of His people The Merciful One, He will Be Glorified by us Eternally Forever The Merciful One, He will will give us sustenance with honor & not denigration; with permission & not prohibitions; with tranquility & not with suffering The Merciful One, He will provide peace among usThe Merciful One, He will send blessing & abundance & success in all our handiwork. The Merciful One, He will provide success in our paths. The Merciful One, He will break the yoke of the exile, speedily, from our necks The Merciful One, He will guide us speedily to independence in our land The Merciful One, He will heal us – a complete healing – healing of the soul & healing of the body The Merciful One, He will open for us His Hand of plenty. The Merciful One, He will bless each & every one of us with his Great Name – as were blessed our forefathers - Avraham, Yitzhak & Yaakov – with all, from all of all. Thus may You bless us together – with a complete blessing. And thus, may it be Your Will. And let us say Amen. The Merciful One, He will spread upon us the Shelter of His peace.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 44
@@ -13059,7 +13059,7 @@ The Merciful One, He will bequeath to us a world that is complete rest and seren
 הָרַחֲמָן הוּא יְחַדֵּשׁ עָלֵֽינוּ אֶת הַחֹֽדֶשׁ הַזֶּה לְטוֹבָה וְלִבְרָכָה:
 
 
-The Merciful One, He will renew upon us this month for good blessing.
+The Merciful One, He will renew upon us this month for good & blessing.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 48
@@ -13081,7 +13081,7 @@ The Merciful One, He will renew upon us this month for good blessing.
 הָרַחֲמָן הוּא יְחַדֵּשׁ עָלֵֽינוּ אֶת הַשָּׁנָה הַזֹּאת לְטוֹבָה וְלִבְרָכָה:
 
 
-The Merciful One, He will renew upon us this year for good blessing.
+The Merciful One, He will renew upon us this year for good & blessing.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 50
@@ -13158,7 +13158,7 @@ The Merciful One, He will bequeath upon us a day that is completely good. ...
 **הָרַחֲמָן** הוּא יִטַּע תּוֹרָתוֹ וְאַהֲבָתוֹ בְּלִבֵּֽנוּ וְתִהְיֶה יִרְאָתוֹ עַל פָּנֵֽינוּ לְבִלְתִּי נֶחֱטָא. וְיִהְיוּ כָל־מַעֲשֵֽׂינוּ לְשֵׁם שָׁמָֽיִם:
 
 
-The Merciful One, He will plant His Torah His love into our hearts. And his awe should be on our faces – without any sin. And all our deeds should be for the sake of heaven....
+The Merciful One, He will plant His Torah & His love into our hearts. And his awe should be on our faces – without any sin. And all our deeds should be for the sake of heaven....
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 57
@@ -13176,7 +13176,7 @@ The Merciful One, He will plant His Torah His love into our hearts. And his awe 
 הָרַחֲמָן הוּא יְבָרֵךְ אֶת בַּֽעַל הַבַּֽיִת הַזֶּה, אֲבִי הַבֵּן, הוּא וְאִשְׁתּוֹ הַיּוֹלֶֽדֶת, מֵעַתָּה וְעַד עוֹלָם: הָרַחֲמָן הוּא יְבָרֵךְ אֶת הַיֶּֽלֶד הַנּוֹלָד, וּכְשֵׁם שֶׁזִּכָּֽהוּ הַקָּדוֹשׁ בָּרוּךְ הוּא לַמִּילָה, כֵּן יְזַכֵּֽהוּ לְהִכָּנֵס לַתּוֹרָה וְלַחֻפָּה וְלַמִּצְוֹת וּלְמַעֲשִׂים טוֹבִים, וְכֵן יְהִי רָצוֹן וְנֹאמַר אָמֵן: הָרַחֲמָן הוּא יְבָרֵךְ אֶת מַעֲלַת הַסַּנְדָּק וְהַמּוֹהֵל וּשְׁאָר הַמִּשְׁתַּדְּלִים בַּמִּצְוָה הֵם וְכָל־אֲשֶׁר לָהֶם:
 
 
-A guest says: The Merciful One, He will bless this table that we ate upon and set it with all the delicacies in the world, may it be like the table of Abraham our father (may he rest in peace), every hungry person shall eat from it and every thirsty person shall drink from it, and it shall not lack any good, for all eternity, amen. The Merciful one, He will bless the master of this house and the host of this meal, him and his children and his wife and all he owns, with children who will live and assets that will multiply, Bless, Hashem, his substance, And favor his undertakings. and may his possessions and our possessions be successful and near the city. May thoughts of sin and transgression not appear before him and before us. Happy shall he be and glad all his days, with wealth and honor, from here to eternity. He shall not suffer shame in this world, nor humiliation in the World-to-Come. amen, so be itThe Merciful One, He will give us life merit approach us to the days of the Messiah the building of the Holy Temple life of the World to Come.
+A guest says: The Merciful One, He will bless this table that we ate upon and set it with all the delicacies in the world, may it be like the table of Abraham our father (may he rest in peace), every hungry person shall eat from it and every thirsty person shall drink from it, and it shall not lack any good, for all eternity, amen. The Merciful one, He will bless the master of this house and the host of this meal, him and his children and his wife and all he owns, with children who will live and assets that will multiply, Bless, Hashem, his substance, And favor his undertakings. and may his possessions and our possessions be successful and near the city. May thoughts of sin and transgression not appear before him and before us. Happy shall he be and glad all his days, with wealth and honor, from here to eternity. He shall not suffer shame in this world, nor humiliation in the World-to-Come. amen, so be itThe Merciful One, He will give us life & merit & approach us to the days of the Messiah & the building of the Holy Temple & life of the World to Come.
 
 
 ###### Siddur Edot HaMizrach, Post Meal Blessing 58
@@ -13198,7 +13198,7 @@ At a Seduat Chatan: The merciful one, bless the groom and bridge, with male chil
 מַגְדִּיל (ביום שמתפללים מוסף, במוצ"ש, בסעודת פורים ובסעודת מילה יאמר: מִגְדּ֖וֹל) יְשׁוּע֣וֹת מַלְכּ֑וֹ וְעֹֽשֶׂה־חֶ֧סֶד לִמְשִׁיח֛וֹ לְדָוִ֥ד וּלְזַרְע֖וֹ עַד־עוֹלָֽם: כְּ֭פִירִים רָשׁ֣וּ וְרָעֵ֑בוּ וְדֹרְשֵׁ֥י יְ֝הֹוָ֗ה לֹא־יַחְסְר֥וּ כָל־טֽוֹב: נַ֤עַר ׀ הָיִ֗יתִי גַּם־זָ֫קַ֥נְתִּי וְֽלֹא־רָ֭אִיתִי צַדִּ֣יק נֶעֱזָ֑ב וְ֝זַרְע֗וֹ מְבַקֶּשׁ־לָֽחֶם: כָּל־הַ֭יּוֹם חוֹנֵ֣ן וּמַלְוֶ֑ה וְ֝זַרְע֗וֹ לִבְרָכָֽה: מַה־שֶּׁאָכַֽלְנוּ יִהְיֶה לְשָׂבְעָה. וּמַה־שֶּׁשָּׁתִֽינוּ יִהְיֶה לִרְפוּאָה. וּמַה־שֶּׁהוֹתַֽרְנוּ יִהְיֶה לִבְרָכָה. כְּדִכְתִיב. וַיִּתֵּ֧ן לִפְנֵיהֶ֛ם וַיֹּאכְל֥וּ וַיּוֹתִ֖רוּ כִּדְבַ֥ר יְהֹוָֽה: בְּרוּכִ֣ים אַ֭תֶּם לַיהֹוָ֑ה עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ: בָּר֣וּךְ הַגֶּ֔בֶר אֲשֶׁ֥ר יִבְטַ֖ח בַּיהֹוָ֑ה וְהָיָ֥ה יְהֹוָ֖ה מִבְטַחֽוֹֹ: יְֽהֹוָ֗ה עֹ֭ז לְעַמּ֣וֹ יִתֵּ֑ן יְהֹוָ֓ה ׀ יְבָרֵ֖ךְ אֶת־עַמּ֣וֹ בַשָּׁלֽוֹם: עֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו, הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ. וְעַל כָּל־עַמּוֹ יִשְׂרָאֵל, וְאִמְרוּ אָמֵן:
 
 
-He makes great (On Shabbat Holidays days when Musaf (additional prayer service) is said, say instead: He is a tower of) Salvation of His Kingship. And does kindness to his anointed one – to [King] David his descendants forever. Young lions became needy and starved But, those that seek, the L·rd, did not lack any good. (Psalms 34:11) I was a youth I also became older, I did not see a Righteous person abandoned his children seeking bread. (Psalms 37:25) All day He is graceful lends his children are held blessed. (Psalms 37, 26) That that we ate, may it be to satiate. And that which we drank, may it be for healing. And that that we left over, may it be for blessing. As it is written: As it is written: “and he gave it [the food] before them and when they had eaten, they had some left over as [according to] the word of the L·rd. (II Kings 4:44 ) Blessed are you to the L·rd – Who makes the Heaven and Earth. Blessed is the man that will place trust in the L·rd. And the L·rd is his trust. (Jeremiah 17:7 ) The L·rd gives strength to His People. The L·rd will bless his people with peace. (Psalms 29:11) May He Who creates peace in His high places, may He with His mercy, make peace upon us all His people Israel, say ye, Amen.
+He makes great (On Shabbat & Holidays days when Musaf (additional prayer service) is said, say instead: He is a tower of) Salvation of His Kingship. And does kindness to his anointed one – to [King] David & his descendants forever. Young lions became needy and starved But, those that seek, the L·rd, did not lack any good. (Psalms 34:11) I was a youth & I also became older, & I did not see a Righteous person abandoned & his children seeking bread. (Psalms 37:25) All day He is graceful & lends & his children are held blessed. (Psalms 37, 26) That that we ate, may it be to satiate. And that which we drank, may it be for healing. And that that we left over, may it be for blessing. As it is written: As it is written: “and he gave it [the food] before them and when they had eaten, they had some left over as [according to] the word of the L·rd. (II Kings 4:44 ) Blessed are you to the L·rd – Who makes the Heaven and Earth. Blessed is the man that will place trust in the L·rd. And the L·rd is his trust. (Jeremiah 17:7 ) The L·rd gives strength to His People. The L·rd will bless his people with peace. (Psalms 29:11) May He Who creates peace in His high places, may He with His mercy, make peace upon us & all His people Israel, & say ye, Amen.
 
 
 
@@ -13497,7 +13497,7 @@ Blessed are You, L·rd, Our G·d, King of the Universe that all was (made) by Hi
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא נְפָשׁוֹת רַבּוֹת וְחֶסְרוֹנָן עַל כָּל־מַה־שֶּׁבָּרָֽאתָ לְהַחֲיוֹת בָּהֶם נֶֽפֶשׁ כָּל־חָי, בָּרוּךְ חַי הָעוֹלָמִים.
 
 
-Blessed are You, L·rd, our G·d, King of the universe, Who creates Many Souls, their lackings on all that You created to give life to them – all living souls. Blessed is He Who lives Forever.
+Blessed are You, L·rd, our G·d, King of the universe, Who creates Many Souls, & their lackings on all that You created to give life to them – all living souls. Blessed is He Who lives Forever.
 
 
 ###### Siddur Edot HaMizrach, Blessings on Enjoyments 14
@@ -18099,7 +18099,7 @@ Havdala / Separation from Shabbat
 **רִאשׁ֥וֹן** לְצִיּ֖וֹן הִנֵּ֣ה הִנָּ֑ם וְלִירוּשָׁלַ֖‍ִם מְבַשֵּׂ֥ר אֶתֵּֽן: אַֽל־תִּשְׂמְחִ֤י אֹיַ֙בְתִּי֙ לִ֔י כִּ֥י נָפַ֖לְתִּי קָ֑מְתִּי כִּֽי־אֵשֵׁ֣ב בַּחֹ֔שֶׁךְ יְהֹוָ֖ה א֥וֹר לִֽי׃ לַיְּהוּדִ֕ים הָֽיְתָ֥ה אוֹרָ֖ה וְשִׂמְחָ֑ה וְשָׂשֹׂ֖ן וִיקָֽר׃ וַיְהִ֥י דָוִ֛ד לְכׇל־דְּרָכָ֖ו מַשְׂכִּ֑יל וַיהֹוָ֖ה עִמּֽוֹ׃ וְנֹ֕חַ מָ֥צָא חֵ֖ן בְּעֵינֵ֥י יְהֹוָֽה׃ כֵּן נִמְצָא חֵן וְתִמְצְאוּ חֵן וְשֵׂכֶל טוֹב בְּעֵינֵי אֱלֹהִים וְאָדָם:
 
 
-The First to [come to] Zion [will say] Behold they [Your children] are coming for Jerusalem, a messenger of good tidings, I shall appoint....
+The First to [come to] Zion [will say] Behold they [Your children] are coming & for Jerusalem, a messenger of good tidings, I shall appoint....
 
 
 ###### Siddur Edot HaMizrach, Havdalah, Havdala 3
@@ -18129,7 +18129,7 @@ The First to [come to] Zion [will say] Behold they [Your children] are coming fo
 **כּוֹס־יְשׁוּע֥וֹת** אֶשָּׂ֑א וּבְשֵׁ֖ם יְהֹוָ֣ה אֶקְרָֽא׃
 
 
-The Cup of Salvations, I shall Lift in the Name of the L·rd I Shall call.
+The Cup of Salvations, I shall Lift & in the Name of the L·rd I Shall call.
 
 
 ###### Siddur Edot HaMizrach, Havdalah, Havdala 6
@@ -18162,7 +18162,7 @@ Please L·rd Give Success Now. Please L·rd Give Success Now.
 **הַצְלִיחֵֽנוּ**, הַצְלִֽיחַ דְּרָכֵֽינוּ, הַצְלִֽיחַ לִמּוּדֵֽינוּ, וּשְׁלַח בְּרָכָה רְוָחָה וְהַצְלָחָה בְּכָל־מַעֲשֵׂה יָדֵֽינוּ, כְּדִכְתִיב יִשָּׂ֣א בְ֭רָכָה מֵאֵ֣ת יְהֹוָ֑ה וּ֝צְדָקָ֗ה מֵאֱלֹהֵ֥י יִשְׁעֽוֹ: לַיְּהוּדִ֕ים הָֽיְתָ֥ה אוֹרָ֖ה וְשִׂמְחָ֑ה וְשָׂשֹׂ֖ן וִיקָֽר׃ וּכְתִיב וַיְהִ֥י דָוִ֛ד לְכׇל־דְּרָכָ֖ו מַשְׂכִּ֑יל וַיהֹוָ֖ה עִמּֽוֹ׃ כֵּן יִהְיֶה עִמָּֽנוּ:
 
 
-Give us success make prosper our matters our [Torah] learning send blessing, abundance success to all our undertakings. As it is written “He shall receive a blessing from the L·rd benevolence from the G·d of his Salvation.” “To the Jews there was light joy, happiness, honor.” And as it is written “And David was prosperous in all his matters G·d was with him.” Thus should be with us always.
+Give us success & make prosper our matters & our [Torah] learning & send blessing, abundance & success to all our undertakings. As it is written “He shall receive a blessing from the L·rd & benevolence from the G·d of his Salvation.” “To the Jews there was light & joy, happiness, & honor.” And as it is written “And David was prosperous in all his matters & G·d was with him.” Thus should be with us always.
 
 
 ###### Siddur Edot HaMizrach, Havdalah, Havdala 9
@@ -18233,7 +18233,7 @@ Blessed are You, L·rd, our G·d, King of the universe, Who creates lights of fi
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶלֶֽךְ הָעוֹלָם, הַמַּבְדִּיל בֵּין קֹֽדֶשׁ לְחוֹל, וּבֵין אוֹר לְחֹֽשֶׁךְ, וּבֵין יִשְׂרָאֵל לָעַמִּים, וּבֵין יוֹם הַשְּׁבִיעִי לְשֵֽׁשֶׁת יְמֵי הַמַּעֲשֶׂה. בָּרוּךְ אַתָּה יְהֹוָה, הַמַּבְדִּיל בֵּין קֹֽדֶשׁ לְחוֹל:
 
 
-Blessed are You, L·rd, Our G·d, King of the Universe, Who distinguishes between the Holy the mundane, between light dark, between Yisrael the Nations, between Seventh Day the Six Workdays. Blessed are You, L·rd, Our G·d, King of the Universe, Who distinguishes between the Holy the mundane. ...
+Blessed are You, L·rd, Our G·d, King of the Universe, Who distinguishes between the Holy & the mundane, & between light & dark, & between Yisrael & the Nations, & between Seventh Day & the Six Workdays. Blessed are You, L·rd, Our G·d, King of the Universe, Who distinguishes between the Holy & the mundane. ...
 
 
 ###### Siddur Edot HaMizrach, Havdalah, Havdala 16
@@ -18735,7 +18735,7 @@ Blessed are You, L·rd, Our G·d, King of the Universe, Who distinguishes betwee
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Havdalah,_Motzei%20Shabbat%20Songs/r/56](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Havdalah,_Motzei%20Shabbat%20Songs/r/56)
 
 
-**לַנֵּר**וְלִבְשָׂמִים, נַפְשִׁי מְיַחֵלָה. אִם תִּתְּנוּ לִי כּוֹס יַיִן לְהַבְדָּלָה: (אם תתנו)
+**לַנֵּר** וְלִבְשָׂמִים, נַפְשִׁי מְיַחֵלָה. אִם תִּתְּנוּ לִי כּוֹס יַיִן לְהַבְדָּלָה: (אם תתנו)
 
 
 ###### Siddur Edot HaMizrach, Havdalah, Motzei Shabbat Songs 57
@@ -20978,7 +20978,7 @@ The recitation of Hallel is performed standing up and on the first day of Chasho
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Prayers%20for%20Three%20Festivals,_Amidah/r/65](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Prayers%20for%20Three%20Festivals,_Amidah/r/65)
 
 
-**<b>בשבועות, סוכות, ושמיני עצרת** אומרים </b>
+**בשבועות, סוכות, ושמיני עצרת** אומרים
 
 
 ###### Siddur Edot HaMizrach, Prayers for Three Festivals, Amidah 66
@@ -26484,7 +26484,7 @@ Order of Hafrishat H'allah – Separating a Portion from Bread Dough (Challah)
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ לְהַפְרִישׁ חַלָּה תְּרוּמָה:
 
 
-Blessed are You, L·rd, our G·d, King of the Universe, Who has sanctified us with His commandments commanded us to separate h'allah [Terumah]."
+Blessed are You, L·rd, our G·d, King of the Universe, Who has sanctified us with His commandments & commanded us to separate h'allah [Terumah]."
 
 
 ###### Siddur Edot HaMizrach, Assorted Blessings and Prayers, Separating Hallah 9
@@ -26495,7 +26495,7 @@ Blessed are You, L·rd, our G·d, King of the Universe, Who has sanctified us wi
 ואחר כך לוקחת חתיכה כל שהיא ואומרת
 
 
-Detach h'allah say:
+Detach h'allah & say:
 
 
 ###### Siddur Edot HaMizrach, Assorted Blessings and Prayers, Separating Hallah 10
@@ -26830,7 +26830,7 @@ Blessed are You (Hashem, King of the world,) whose strength and might fill the w
 הלוקח תרופה יאמר לפני שנוטלה בקשה זו
 
 
-...Before Taking Medicine or Medical Procedure Say Personal Prayer Text Below...
+...Before Taking Medicine or Medical Procedure Say Personal Prayer & Text Below...
 
 
 ###### Siddur Edot HaMizrach, Assorted Blessings and Prayers, Prayer for Taking Medicine 3
@@ -26871,7 +26871,7 @@ May it be Your Will, L·rd, Our G·d that this Endeavor bring healing, for You a
 **יְהִי** רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתּוֹלִיכֵֽנוּ לְשָׁלוֹם, וְתַצְעִידֵֽנוּ לְשָׁלוֹם, וְתִסְמְכֵֽנוּ לְשָׁלוֹם, (אם חוזר בו ביום מוסיף וְתַחֲזִירֵֽנוּ לְשָׁלוֹם), וְתַצִּילֵֽנוּ מִכַּף כָּל־אוֹיֵב וְאוֹרֵב בַּדֶּֽרֶךְ, וְתִשְׁלַח בְּרָכָה בְּמַעֲשֵׂה יָדֵֽינוּ, וְתִתְּנֵֽנוּ לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים בְּעֵינֶֽיךָ וּבְעֵינֵי כָל־רוֹאֵֽינוּ. בָּרוּךְ (אַתָּה יְהֹוָה) שׁוֹמֵֽעַ תְּפִלָּה:
 
 
-May it be Your Will, our G·d G·d of our fathers, that You will direct us in peace... And save us from the hand of any enemy or ambush on the way, or any bad situation or encounter. And allow us to arrive to our desired destination in peace. And give us grace kindness mercy, in Your eyes in the eyes of all who see us. Blessed is He Who Listens to prayer.
+May it be Your Will, our G·d & G·d of our fathers, that You will direct us in peace... And save us from the hand of any enemy or ambush on the way, or any bad situation or encounter. And allow us to arrive to our desired destination in peace. And give us grace & kindness & mercy, in Your eyes & in the eyes of all who see us. Blessed is He Who Listens to prayer.
 
 
 ###### Siddur Edot HaMizrach, Assorted Blessings and Prayers, Traveler's Prayer 4
@@ -29278,7 +29278,7 @@ On the tenth month, my oppressors raised an embankment against my city. On the t
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Mishna%20Study%20for%20Shabbat,_Pirkei%20Avot/r/80](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Mishna%20Study%20for%20Shabbat,_Pirkei%20Avot/r/80)
 
 
-**<b><b><b>יא** רִבִּי יוֹנָתָן אוֹמֵר, כָּל־הַמְקַיֵּם אֶת־הַתּוֹרָה מֵעוֹנִי, סוֹפוֹ לְקַיְּמָהּ מֵעֹשֶׁר. וְכָל־הַמְבַטֵּל אֶת־הַתּוֹרָה מֵעֹשֶׁר, סוֹפוֹ לְבַטְּלָהּ מֵעוֹנִי:</b></b></b>
+**יא** רִבִּי יוֹנָתָן אוֹמֵר, כָּל־הַמְקַיֵּם אֶת־הַתּוֹרָה מֵעוֹנִי, סוֹפוֹ לְקַיְּמָהּ מֵעֹשֶׁר. וְכָל־הַמְבַטֵּל אֶת־הַתּוֹרָה מֵעֹשֶׁר, סוֹפוֹ לְבַטְּלָהּ מֵעוֹנִי:
 
 
 ###### Siddur Edot HaMizrach, Mishna Study for Shabbat, Pirkei Avot 81

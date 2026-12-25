@@ -27,5 +27,5 @@ Version (He): Vilna, 1908-1909 (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tevul%20Yom/r/4:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tevul%20Yom/r/4:7:1)
 
 
-[אות א] **ת"ח ד"ה דטומאה ל"ש. וטעמא דר"ש דבט"י.**וראיה לזה מדקתני במתני' זו הכא במס' טב"י ומקומה במס' תרומות אא"כ דהכא רק בט"י. תשו' פני משה (ח"א סי' י"ב):
+[אות א] **ת"ח ד"ה דטומאה ל"ש. וטעמא דר"ש דבט"י.** וראיה לזה מדקתני במתני' זו הכא במס' טב"י ומקומה במס' תרומות אא"כ דהכא רק בט"י. תשו' פני משה (ח"א סי' י"ב):
 

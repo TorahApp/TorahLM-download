@@ -109,7 +109,7 @@ And G-d saw that the light was good, [and that it was not appropriate for light 
 [https://torahapp.org/share/book/Genesis/r/1:5](https://torahapp.org/share/book/Genesis/r/1:5)
 
 
-וַיִּקְרָ֨א אֱלֹהִ֤ים׀לָאוֹר֙ י֔וֹם וְלַחֹ֖שֶׁךְ קָ֣רָא לָ֑יְלָה וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם אֶחָֽד׃{פ}
+וַיִּקְרָ֨א אֱלֹהִ֤ים ׀ לָאוֹר֙ י֔וֹם וְלַחֹ֖שֶׁךְ קָ֣רָא לָ֑יְלָה וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם אֶחָֽד׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -169,7 +169,7 @@ And G-d made [i.e., fixed in place] the firmament, and He divided between the wa
 [https://torahapp.org/share/book/Genesis/r/1:8](https://torahapp.org/share/book/Genesis/r/1:8)
 
 
-וַיִּקְרָ֧א אֱלֹהִ֛ים לָֽרָקִ֖יעַ שָׁמָ֑יִם וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שֵׁנִֽי׃{פ}
+וַיִּקְרָ֧א אֱלֹהִ֛ים לָֽרָקִ֖יעַ שָׁמָ֑יִם וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שֵׁנִֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -209,7 +209,7 @@ And G-d said: Let the waters below the heavens, [which were spread over the enti
 [https://torahapp.org/share/book/Genesis/r/1:10](https://torahapp.org/share/book/Genesis/r/1:10)
 
 
-וַיִּקְרָ֨א אֱלֹהִ֤ים׀לַיַּבָּשָׁה֙ אֶ֔רֶץ וּלְמִקְוֵ֥ה הַמַּ֖יִם קָרָ֣א יַמִּ֑ים וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃
+וַיִּקְרָ֨א אֱלֹהִ֤ים ׀ לַיַּבָּשָׁה֙ אֶ֔רֶץ וּלְמִקְוֵ֥ה הַמַּ֖יִם קָרָ֣א יַמִּ֑ים וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -269,7 +269,7 @@ And the earth put forth herbage, grass yielding seed according to its kind [thou
 [https://torahapp.org/share/book/Genesis/r/1:13](https://torahapp.org/share/book/Genesis/r/1:13)
 
 
-וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שְׁלִישִֽׁי׃{פ}
+וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שְׁלִישִֽׁי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -389,7 +389,7 @@ And to rule by day and by night, and to divide between the light and the darknes
 [https://torahapp.org/share/book/Genesis/r/1:19](https://torahapp.org/share/book/Genesis/r/1:19)
 
 
-וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם רְבִיעִֽי׃{פ}
+וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם רְבִיעִֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -429,7 +429,7 @@ And G-d said: Let the waters swarm a swarming (sheretz) [creatures not higher th
 [https://torahapp.org/share/book/Genesis/r/1:21](https://torahapp.org/share/book/Genesis/r/1:21)
 
 
-וַיִּבְרָ֣א אֱלֹהִ֔ים אֶת־הַתַּנִּינִ֖ם הַגְּדֹלִ֑ים וְאֵ֣ת כׇּל־נֶ֣פֶשׁ הַֽחַיָּ֣ה׀הָֽרֹמֶ֡שֶׂת אֲשֶׁר֩ שָׁרְצ֨וּ הַמַּ֜יִם לְמִֽינֵהֶ֗ם וְאֵ֨ת כׇּל־ע֤וֹף כָּנָף֙ לְמִינֵ֔הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃
+וַיִּבְרָ֣א אֱלֹהִ֔ים אֶת־הַתַּנִּינִ֖ם הַגְּדֹלִ֑ים וְאֵ֣ת כׇּל־נֶ֣פֶשׁ הַֽחַיָּ֣ה ׀ הָֽרֹמֶ֡שֶׂת אֲשֶׁר֩ שָׁרְצ֨וּ הַמַּ֜יִם לְמִֽינֵהֶ֗ם וְאֵ֨ת כׇּל־ע֤וֹף כָּנָף֙ לְמִינֵ֔הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -469,7 +469,7 @@ And G-d blessed them, saying: Be fruitful and multiply, and fill the waters in t
 [https://torahapp.org/share/book/Genesis/r/1:23](https://torahapp.org/share/book/Genesis/r/1:23)
 
 
-וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם חֲמִישִֽׁי׃{פ}
+וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם חֲמִישִֽׁי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -549,7 +549,7 @@ And G-d said: Let us make man [(G-d in His humility "asking leave" of the angels
 [https://torahapp.org/share/book/Genesis/r/1:27](https://torahapp.org/share/book/Genesis/r/1:27)
 
 
-וַיִּבְרָ֨א אֱלֹהִ֤ים׀אֶת־הָֽאָדָם֙ בְּצַלְמ֔וֹ בְּצֶ֥לֶם אֱלֹהִ֖ים בָּרָ֣א אֹת֑וֹ זָכָ֥ר וּנְקֵבָ֖ה בָּרָ֥א אֹתָֽם׃
+וַיִּבְרָ֨א אֱלֹהִ֤ים ׀ אֶת־הָֽאָדָם֙ בְּצַלְמ֔וֹ בְּצֶ֥לֶם אֱלֹהִ֖ים בָּרָ֣א אֹת֑וֹ זָכָ֥ר וּנְקֵבָ֖ה בָּרָ֥א אֹתָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -589,7 +589,7 @@ And G-d blessed them, and G-d said to them: Be fruitful and multiply and fill th
 [https://torahapp.org/share/book/Genesis/r/1:29](https://torahapp.org/share/book/Genesis/r/1:29)
 
 
-וַיֹּ֣אמֶר אֱלֹהִ֗ים הִנֵּה֩ נָתַ֨תִּי לָכֶ֜ם אֶת־כׇּל־עֵ֣שֶׂב**׀** זֹרֵ֣עַ זֶ֗רַע אֲשֶׁר֙ עַל־פְּנֵ֣י כׇל־הָאָ֔רֶץ וְאֶת־כׇּל־הָעֵ֛ץ אֲשֶׁר־בּ֥וֹ פְרִי־עֵ֖ץ זֹרֵ֣עַ זָ֑רַע לָכֶ֥ם יִֽהְיֶ֖ה לְאׇכְלָֽה׃
+וַיֹּ֣אמֶר אֱלֹהִ֗ים הִנֵּה֩ נָתַ֨תִּי לָכֶ֜ם אֶת־כׇּל־עֵ֣שֶׂב **׀** זֹרֵ֣עַ זֶ֗רַע אֲשֶׁר֙ עַל־פְּנֵ֣י כׇל־הָאָ֔רֶץ וְאֶת־כׇּל־הָעֵ֛ץ אֲשֶׁר־בּ֥וֹ פְרִי־עֵ֖ץ זֹרֵ֣עַ זָ֑רַע לָכֶ֥ם יִֽהְיֶ֖ה לְאׇכְלָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -609,7 +609,7 @@ And G-d said: Behold, I have given you every herb bearing seed upon the face of 
 [https://torahapp.org/share/book/Genesis/r/1:30](https://torahapp.org/share/book/Genesis/r/1:30)
 
 
-וּֽלְכׇל־חַיַּ֣ת הָ֠אָ֠רֶץ וּלְכׇל־ע֨וֹף הַשָּׁמַ֜יִם וּלְכֹ֣ל**׀** רוֹמֵ֣שׂ עַל־הָאָ֗רֶץ אֲשֶׁר־בּוֹ֙ נֶ֣פֶשׁ חַיָּ֔ה אֶת־כׇּל־יֶ֥רֶק עֵ֖שֶׂב לְאׇכְלָ֑ה וַֽיְהִי־כֵֽן׃
+וּֽלְכׇל־חַיַּ֣ת הָ֠אָ֠רֶץ וּלְכׇל־ע֨וֹף הַשָּׁמַ֜יִם וּלְכֹ֣ל **׀** רוֹמֵ֣שׂ עַל־הָאָ֗רֶץ אֲשֶׁר־בּוֹ֙ נֶ֣פֶשׁ חַיָּ֔ה אֶת־כׇּל־יֶ֥רֶק עֵ֖שֶׂב לְאׇכְלָ֑ה וַֽיְהִי־כֵֽן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -629,7 +629,7 @@ And to all the animals of the earth and to all the birds of heaven, and to all t
 [https://torahapp.org/share/book/Genesis/r/1:31](https://torahapp.org/share/book/Genesis/r/1:31)
 
 
-וַיַּ֤רְא אֱלֹהִים֙ אֶת־כׇּל־אֲשֶׁ֣ר עָשָׂ֔ה וְהִנֵּה־ט֖וֹב מְאֹ֑ד וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם הַשִּׁשִּֽׁי׃{פ}
+וַיַּ֤רְא אֱלֹהִים֙ אֶת־כׇּל־אֲשֶׁ֣ר עָשָׂ֔ה וְהִנֵּה־ט֖וֹב מְאֹ֑ד וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם הַשִּׁשִּֽׁי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -692,7 +692,7 @@ And G-d completed on [i.e., precisely upon the advent of] the seventh day His wo
 [https://torahapp.org/share/book/Genesis/r/2:3](https://torahapp.org/share/book/Genesis/r/2:3)
 
 
-וַיְבָ֤רֶךְ אֱלֹהִים֙ אֶת־י֣וֹם הַשְּׁבִיעִ֔י וַיְקַדֵּ֖שׁ אֹת֑וֹ כִּ֣י ב֤וֹ שָׁבַת֙ מִכׇּל־מְלַאכְתּ֔וֹ אֲשֶׁר־בָּרָ֥א אֱלֹהִ֖ים לַעֲשֽׂוֹת׃{פ}
+וַיְבָ֤רֶךְ אֱלֹהִים֙ אֶת־י֣וֹם הַשְּׁבִיעִ֔י וַיְקַדֵּ֖שׁ אֹת֑וֹ כִּ֣י ב֤וֹ שָׁבַת֙ מִכׇּל־מְלַאכְתּ֔וֹ אֲשֶׁר־בָּרָ֥א אֱלֹהִ֖ים לַעֲשֽׂוֹת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -732,7 +732,7 @@ These [the above-mentioned] are the engenderings of the heaven and the earth, wh
 [https://torahapp.org/share/book/Genesis/r/2:5](https://torahapp.org/share/book/Genesis/r/2:5)
 
 
-וְכֹ֣ל**׀** שִׂ֣יחַ הַשָּׂדֶ֗ה טֶ֚רֶם יִֽהְיֶ֣ה בָאָ֔רֶץ וְכׇל־עֵ֥שֶׂב הַשָּׂדֶ֖ה טֶ֣רֶם יִצְמָ֑ח כִּי֩ לֹ֨א הִמְטִ֜יר יְהֹוָ֤ה אֱלֹהִים֙ עַל־הָאָ֔רֶץ וְאָדָ֣ם אַ֔יִן לַֽעֲבֹ֖ד אֶת־הָֽאֲדָמָֽה׃
+וְכֹ֣ל **׀** שִׂ֣יחַ הַשָּׂדֶ֗ה טֶ֚רֶם יִֽהְיֶ֣ה בָאָ֔רֶץ וְכׇל־עֵ֥שֶׂב הַשָּׂדֶ֖ה טֶ֣רֶם יִצְמָ֑ח כִּי֩ לֹ֨א הִמְטִ֜יר יְהֹוָ֤ה אֱלֹהִים֙ עַל־הָאָ֔רֶץ וְאָדָ֣ם אַ֔יִן לַֽעֲבֹ֖ד אֶת־הָֽאֲדָמָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1052,7 +1052,7 @@ And the man named every beast and bird of heaven and all the animals of the fiel
 [https://torahapp.org/share/book/Genesis/r/2:21](https://torahapp.org/share/book/Genesis/r/2:21)
 
 
-וַיַּפֵּל֩ יְהֹוָ֨ה אֱלֹהִ֧ים׀תַּרְדֵּמָ֛ה עַל־הָאָדָ֖ם וַיִּישָׁ֑ן וַיִּקַּ֗ח אַחַת֙ מִצַּלְעֹתָ֔יו וַיִּסְגֹּ֥ר בָּשָׂ֖ר תַּחְתֶּֽנָּה׃
+וַיַּפֵּל֩ יְהֹוָ֨ה אֱלֹהִ֧ים ׀ תַּרְדֵּמָ֛ה עַל־הָאָדָ֖ם וַיִּישָׁ֑ן וַיִּקַּ֗ח אַחַת֙ מִצַּלְעֹתָ֔יו וַיִּסְגֹּ֥ר בָּשָׂ֖ר תַּחְתֶּֽנָּה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1072,7 +1072,7 @@ And the L-rd G-d cast a deep sleep upon the man and he slept. And He took one of
 [https://torahapp.org/share/book/Genesis/r/2:22](https://torahapp.org/share/book/Genesis/r/2:22)
 
 
-וַיִּ֩בֶן֩ יְהֹוָ֨ה אֱלֹהִ֧ים׀אֶֽת־הַצֵּלָ֛ע אֲשֶׁר־לָקַ֥ח מִן־הָֽאָדָ֖ם לְאִשָּׁ֑ה וַיְבִאֶ֖הָ אֶל־הָֽאָדָֽם׃
+וַיִּ֩בֶן֩ יְהֹוָ֨ה אֱלֹהִ֧ים ׀ אֶֽת־הַצֵּלָ֛ע אֲשֶׁר־לָקַ֥ח מִן־הָֽאָדָ֖ם לְאִשָּׁ֑ה וַיְבִאֶ֖הָ אֶל־הָֽאָדָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1415,7 +1415,7 @@ And the L-rd G-d said to the woman: What is this that you have done? And the wom
 [https://torahapp.org/share/book/Genesis/r/3:14](https://torahapp.org/share/book/Genesis/r/3:14)
 
 
-וַיֹּ֩אמֶר֩ יְהֹוָ֨ה אֱלֹהִ֥ים׀אֶֽל־הַנָּחָשׁ֮ כִּ֣י עָשִׂ֣יתָ זֹּאת֒ אָר֤וּר אַתָּה֙ מִכׇּל־הַבְּהֵמָ֔ה וּמִכֹּ֖ל חַיַּ֣ת הַשָּׂדֶ֑ה עַל־גְּחֹנְךָ֣ תֵלֵ֔ךְ וְעָפָ֥ר תֹּאכַ֖ל כׇּל־יְמֵ֥י חַיֶּֽיךָ׃
+וַיֹּ֩אמֶר֩ יְהֹוָ֨ה אֱלֹהִ֥ים ׀ אֶֽל־הַנָּחָשׁ֮ כִּ֣י עָשִׂ֣יתָ זֹּאת֒ אָר֤וּר אַתָּה֙ מִכׇּל־הַבְּהֵמָ֔ה וּמִכֹּ֖ל חַיַּ֣ת הַשָּׂדֶ֑ה עַל־גְּחֹנְךָ֣ תֵלֵ֔ךְ וְעָפָ֥ר תֹּאכַ֖ל כׇּל־יְמֵ֥י חַיֶּֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1435,7 +1435,7 @@ And the L-rd G-d said to the serpent: Because you did this, you are more accurse
 [https://torahapp.org/share/book/Genesis/r/3:15](https://torahapp.org/share/book/Genesis/r/3:15)
 
 
-וְאֵיבָ֣ה**׀** אָשִׁ֗ית בֵּֽינְךָ֙ וּבֵ֣ין הָֽאִשָּׁ֔ה וּבֵ֥ין זַרְעֲךָ֖ וּבֵ֣ין זַרְעָ֑הּ ה֚וּא יְשׁוּפְךָ֣ רֹ֔אשׁ וְאַתָּ֖ה תְּשׁוּפֶ֥נּוּ עָקֵֽב׃{ס}
+וְאֵיבָ֣ה **׀** אָשִׁ֗ית בֵּֽינְךָ֙ וּבֵ֣ין הָֽאִשָּׁ֔ה וּבֵ֥ין זַרְעֲךָ֖ וּבֵ֣ין זַרְעָ֑הּ ה֚וּא יְשׁוּפְךָ֣ רֹ֔אשׁ וְאַתָּ֖ה תְּשׁוּפֶ֥נּוּ עָקֵֽב׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1455,7 +1455,7 @@ And hatred shall I place between you and between the woman, [whom you seduced wi
 [https://torahapp.org/share/book/Genesis/r/3:16](https://torahapp.org/share/book/Genesis/r/3:16)
 
 
-אֶֽל־הָאִשָּׁ֣ה אָמַ֗ר הַרְבָּ֤ה אַרְבֶּה֙ עִצְּבוֹנֵ֣ךְ וְהֵֽרֹנֵ֔ךְ בְּעֶ֖צֶב תֵּֽלְדִ֣י בָנִ֑ים וְאֶל־אִישֵׁךְ֙ תְּשׁ֣וּקָתֵ֔ךְ וְה֖וּא יִמְשׇׁל־בָּֽךְ׃{ס}
+אֶֽל־הָאִשָּׁ֣ה אָמַ֗ר הַרְבָּ֤ה אַרְבֶּה֙ עִצְּבוֹנֵ֣ךְ וְהֵֽרֹנֵ֔ךְ בְּעֶ֖צֶב תֵּֽלְדִ֣י בָנִ֑ים וְאֶל־אִישֵׁךְ֙ תְּשׁ֣וּקָתֵ֔ךְ וְה֖וּא יִמְשׇׁל־בָּֽךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1555,7 +1555,7 @@ And [(reversion to 2:20, "And the man named every beast, etc.")] the man called 
 [https://torahapp.org/share/book/Genesis/r/3:21](https://torahapp.org/share/book/Genesis/r/3:21)
 
 
-וַיַּ֩עַשׂ֩ יְהֹוָ֨ה אֱלֹהִ֜ים לְאָדָ֧ם וּלְאִשְׁתּ֛וֹ כׇּתְנ֥וֹת ע֖וֹר וַיַּלְבִּשֵֽׁם׃{פ}
+וַיַּ֩עַשׂ֩ יְהֹוָ֨ה אֱלֹהִ֜ים לְאָדָ֧ם וּלְאִשְׁתּ֛וֹ כׇּתְנ֥וֹת ע֖וֹר וַיַּלְבִּשֵֽׁם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1575,7 +1575,7 @@ And the L-rd G-d made for the man and his wife skin-vestments and He clothed the
 [https://torahapp.org/share/book/Genesis/r/3:22](https://torahapp.org/share/book/Genesis/r/3:22)
 
 
-וַיֹּ֣אמֶר**׀** יְהֹוָ֣ה אֱלֹהִ֗ים הֵ֤ן הָֽאָדָם֙ הָיָה֙ כְּאַחַ֣ד מִמֶּ֔נּוּ לָדַ֖עַת ט֣וֹב וָרָ֑ע וְעַתָּ֣ה**׀** פֶּן־יִשְׁלַ֣ח יָד֗וֹ וְלָקַח֙ גַּ֚ם מֵעֵ֣ץ הַֽחַיִּ֔ים וְאָכַ֖ל וָחַ֥י לְעֹלָֽם׃
+וַיֹּ֣אמֶר **׀** יְהֹוָ֣ה אֱלֹהִ֗ים הֵ֤ן הָֽאָדָם֙ הָיָה֙ כְּאַחַ֣ד מִמֶּ֔נּוּ לָדַ֖עַת ט֣וֹב וָרָ֑ע וְעַתָּ֣ה **׀** פֶּן־יִשְׁלַ֣ח יָד֗וֹ וְלָקַח֙ גַּ֚ם מֵעֵ֣ץ הַֽחַיִּ֔ים וְאָכַ֖ל וָחַ֥י לְעֹלָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -1615,7 +1615,7 @@ And the Lord God sent him from the garden of Eden to work the ground whence he w
 [https://torahapp.org/share/book/Genesis/r/3:24](https://torahapp.org/share/book/Genesis/r/3:24)
 
 
-וַיְגָ֖רֶשׁ אֶת־הָֽאָדָ֑ם וַיַּשְׁכֵּן֩ מִקֶּ֨דֶם לְגַן־עֵ֜דֶן אֶת־הַכְּרֻבִ֗ים וְאֵ֨ת לַ֤הַט הַחֶ֙רֶב֙ הַמִּתְהַפֶּ֔כֶת לִשְׁמֹ֕ר אֶת־דֶּ֖רֶךְ עֵ֥ץ הַֽחַיִּֽים׃{ס}
+וַיְגָ֖רֶשׁ אֶת־הָֽאָדָ֑ם וַיַּשְׁכֵּן֩ מִקֶּ֨דֶם לְגַן־עֵ֜דֶן אֶת־הַכְּרֻבִ֗ים וְאֵ֨ת לַ֤הַט הַחֶ֙רֶב֙ הַמִּתְהַפֶּ֔כֶת לִשְׁמֹ֕ר אֶת־דֶּ֖רֶךְ עֵ֥ץ הַֽחַיִּֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2141,7 +2141,7 @@ And Adam knew his wife again [after having reproached Lemech's wives for separat
 [https://torahapp.org/share/book/Genesis/r/4:26](https://torahapp.org/share/book/Genesis/r/4:26)
 
 
-וּלְשֵׁ֤ת גַּם־הוּא֙ יֻלַּד־בֵּ֔ן וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ אֱנ֑וֹשׁ אָ֣ז הוּחַ֔ל לִקְרֹ֖א בְּשֵׁ֥ם יְהֹוָֽה׃{ס}
+וּלְשֵׁ֤ת גַּם־הוּא֙ יֻלַּד־בֵּ֔ן וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ אֱנ֑וֹשׁ אָ֣ז הוּחַ֔ל לִקְרֹ֖א בְּשֵׁ֥ם יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2247,7 +2247,7 @@ And the days of Adam after he begot Sheth were eight hundred years, and he begot
 [https://torahapp.org/share/book/Genesis/r/5:5](https://torahapp.org/share/book/Genesis/r/5:5)
 
 
-וַיִּֽהְי֞וּ כׇּל־יְמֵ֤י אָדָם֙ אֲשֶׁר־חַ֔י תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וּשְׁלֹשִׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּֽהְי֞וּ כׇּל־יְמֵ֤י אָדָם֙ אֲשֶׁר־חַ֔י תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וּשְׁלֹשִׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2307,7 +2307,7 @@ And Sheth lived, after he begot Enosh, eight hundred and seven years, and he beg
 [https://torahapp.org/share/book/Genesis/r/5:8](https://torahapp.org/share/book/Genesis/r/5:8)
 
 
-וַיִּֽהְיוּ֙ כׇּל־יְמֵי־שֵׁ֔ת שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּֽהְיוּ֙ כׇּל־יְמֵי־שֵׁ֔ת שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2367,7 +2367,7 @@ And Enosh lived, after he begot Keinan, eight hundred and fifteen years, and he 
 [https://torahapp.org/share/book/Genesis/r/5:11](https://torahapp.org/share/book/Genesis/r/5:11)
 
 
-וַיִּֽהְיוּ֙ כׇּל־יְמֵ֣י אֱנ֔וֹשׁ חָמֵ֣שׁ שָׁנִ֔ים וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּֽהְיוּ֙ כׇּל־יְמֵ֣י אֱנ֔וֹשׁ חָמֵ֣שׁ שָׁנִ֔ים וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2427,7 +2427,7 @@ And Keinan lived, after he begot Mahalalel, eight hundred and forty years, and h
 [https://torahapp.org/share/book/Genesis/r/5:14](https://torahapp.org/share/book/Genesis/r/5:14)
 
 
-וַיִּֽהְיוּ֙ כׇּל־יְמֵ֣י קֵינָ֔ן עֶ֣שֶׂר שָׁנִ֔ים וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּֽהְיוּ֙ כׇּל־יְמֵ֣י קֵינָ֔ן עֶ֣שֶׂר שָׁנִ֔ים וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2487,7 +2487,7 @@ And Mahalalel lived, after he begot Yared, eight hundred and thirty years, and h
 [https://torahapp.org/share/book/Genesis/r/5:17](https://torahapp.org/share/book/Genesis/r/5:17)
 
 
-וַיִּהְיוּ֙ כׇּל־יְמֵ֣י מַהֲלַלְאֵ֔ל חָמֵ֤שׁ וְתִשְׁעִים֙ שָׁנָ֔ה וּשְׁמֹנֶ֥ה מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּהְיוּ֙ כׇּל־יְמֵ֣י מַהֲלַלְאֵ֔ל חָמֵ֤שׁ וְתִשְׁעִים֙ שָׁנָ֔ה וּשְׁמֹנֶ֥ה מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2547,7 +2547,7 @@ And Yered lived, after he begot Chanoch, eight hundred years, and he begot sons 
 [https://torahapp.org/share/book/Genesis/r/5:20](https://torahapp.org/share/book/Genesis/r/5:20)
 
 
-וַיִּֽהְיוּ֙ כׇּל־יְמֵי־יֶ֔רֶד שְׁתַּ֤יִם וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּֽהְיוּ֙ כׇּל־יְמֵי־יֶ֔רֶד שְׁתַּ֤יִם וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2627,7 +2627,7 @@ And all the days of Chanoch were three hundred and sixty-five years.
 [https://torahapp.org/share/book/Genesis/r/5:24](https://torahapp.org/share/book/Genesis/r/5:24)
 
 
-וַיִּתְהַלֵּ֥ךְ חֲנ֖וֹךְ אֶת־הָֽאֱלֹהִ֑ים וְאֵינֶ֕נּוּ כִּֽי־לָקַ֥ח אֹת֖וֹ אֱלֹהִֽים׃{ס}
+וַיִּתְהַלֵּ֥ךְ חֲנ֖וֹךְ אֶת־הָֽאֱלֹהִ֑ים וְאֵינֶ֕נּוּ כִּֽי־לָקַ֥ח אֹת֖וֹ אֱלֹהִֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2687,7 +2687,7 @@ And Methuselah lived, after he begot Lemech, seven hundred and eighty-two years,
 [https://torahapp.org/share/book/Genesis/r/5:27](https://torahapp.org/share/book/Genesis/r/5:27)
 
 
-וַיִּהְיוּ֙ כׇּל־יְמֵ֣י מְתוּשֶׁ֔לַח תֵּ֤שַׁע וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַיִּהְיוּ֙ כׇּל־יְמֵ֣י מְתוּשֶׁ֔לַח תֵּ֤שַׁע וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2767,7 +2767,7 @@ And Lemech lived, after he begot Noach, five hundred and ninety-five years, and 
 [https://torahapp.org/share/book/Genesis/r/5:31](https://torahapp.org/share/book/Genesis/r/5:31)
 
 
-וַֽיְהִי֙ כׇּל־יְמֵי־לֶ֔מֶךְ שֶׁ֤בַע וְשִׁבְעִים֙ שָׁנָ֔ה וּשְׁבַ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃{ס}
+וַֽיְהִי֙ כׇּל־יְמֵי־לֶ֔מֶךְ שֶׁ֤בַע וְשִׁבְעִים֙ שָׁנָ֔ה וּשְׁבַ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2870,7 +2870,7 @@ And the L-rd said: My spirit shall not contend [in Me] forever [i.e., interminab
 [https://torahapp.org/share/book/Genesis/r/6:4](https://torahapp.org/share/book/Genesis/r/6:4)
 
 
-הַנְּפִלִ֞ים הָי֣וּ בָאָ֘רֶץ֮ בַּיָּמִ֣ים הָהֵם֒ וְגַ֣ם אַֽחֲרֵי־כֵ֗ן אֲשֶׁ֨ר יָבֹ֜אוּ בְּנֵ֤י הָֽאֱלֹהִים֙ אֶל־בְּנ֣וֹת הָֽאָדָ֔ם וְיָלְד֖וּ לָהֶ֑ם הֵ֧מָּה הַגִּבֹּרִ֛ים אֲשֶׁ֥ר מֵעוֹלָ֖ם אַנְשֵׁ֥י הַשֵּֽׁם׃{פ}
+הַנְּפִלִ֞ים הָי֣וּ בָאָ֘רֶץ֮ בַּיָּמִ֣ים הָהֵם֒ וְגַ֣ם אַֽחֲרֵי־כֵ֗ן אֲשֶׁ֨ר יָבֹ֜אוּ בְּנֵ֤י הָֽאֱלֹהִים֙ אֶל־בְּנ֣וֹת הָֽאָדָ֔ם וְיָלְד֖וּ לָהֶ֑ם הֵ֧מָּה הַגִּבֹּרִ֛ים אֲשֶׁ֥ר מֵעוֹלָ֖ם אַנְשֵׁ֥י הַשֵּֽׁם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -2950,7 +2950,7 @@ And the L-rd said: I will blot out the man that I have created from off the face
 [https://torahapp.org/share/book/Genesis/r/6:8](https://torahapp.org/share/book/Genesis/r/6:8)
 
 
-וְנֹ֕חַ מָ֥צָא חֵ֖ן בְּעֵינֵ֥י יְהֹוָֽה׃{פ}
+וְנֹ֕חַ מָ֥צָא חֵ֖ן בְּעֵינֵ֥י יְהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3030,7 +3030,7 @@ And the earth became corrupt [(with illicit relations and idolatry)] before G-d,
 [https://torahapp.org/share/book/Genesis/r/6:12](https://torahapp.org/share/book/Genesis/r/6:12)
 
 
-וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָאָ֖רֶץ וְהִנֵּ֣ה נִשְׁחָ֑תָה כִּֽי־הִשְׁחִ֧ית כׇּל־בָּשָׂ֛ר אֶת־דַּרְכּ֖וֹ עַל־הָאָֽרֶץ׃{ס}
+וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָאָ֖רֶץ וְהִנֵּ֣ה נִשְׁחָ֑תָה כִּֽי־הִשְׁחִ֧ית כׇּל־בָּשָׂ֛ר אֶת־דַּרְכּ֖וֹ עַל־הָאָֽרֶץ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3110,7 +3110,7 @@ And this is how you shall make it: three hundred cubits, the length of the ark; 
 [https://torahapp.org/share/book/Genesis/r/6:16](https://torahapp.org/share/book/Genesis/r/6:16)
 
 
-צֹ֣הַר**׀** תַּעֲשֶׂ֣ה לַתֵּבָ֗ה וְאֶל־אַמָּה֙ תְּכַלֶּ֣נָּה מִלְמַ֔עְלָה וּפֶ֥תַח הַתֵּבָ֖ה בְּצִדָּ֣הּ תָּשִׂ֑ים תַּחְתִּיִּ֛ם שְׁנִיִּ֥ם וּשְׁלִשִׁ֖ים תַּֽעֲשֶֽׂהָ׃
+צֹ֣הַר **׀** תַּעֲשֶׂ֣ה לַתֵּבָ֗ה וְאֶל־אַמָּה֙ תְּכַלֶּ֣נָּה מִלְמַ֔עְלָה וּפֶ֥תַח הַתֵּבָ֖ה בְּצִדָּ֣הּ תָּשִׂ֑ים תַּחְתִּיִּ֛ם שְׁנִיִּ֥ם וּשְׁלִשִׁ֖ים תַּֽעֲשֶֽׂהָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3273,7 +3273,7 @@ And the L-rd said to Noach: Come, you and all your household into the ark; for y
 [https://torahapp.org/share/book/Genesis/r/7:2](https://torahapp.org/share/book/Genesis/r/7:2)
 
 
-מִכֹּ֣ל**׀** הַבְּהֵמָ֣ה הַטְּהוֹרָ֗ה תִּֽקַּח־לְךָ֛ שִׁבְעָ֥ה שִׁבְעָ֖ה אִ֣ישׁ וְאִשְׁתּ֑וֹ וּמִן־הַבְּהֵמָ֡ה אֲ֠שֶׁ֠ר לֹ֣א טְהֹרָ֥ה הִ֛וא שְׁנַ֖יִם אִ֥ישׁ וְאִשְׁתּֽוֹ׃
+מִכֹּ֣ל **׀** הַבְּהֵמָ֣ה הַטְּהוֹרָ֗ה תִּֽקַּח־לְךָ֛ שִׁבְעָ֥ה שִׁבְעָ֖ה אִ֣ישׁ וְאִשְׁתּ֑וֹ וּמִן־הַבְּהֵמָ֡ה אֲ֠שֶׁ֠ר לֹ֣א טְהֹרָ֥ה הִ֛וא שְׁנַ֖יִם אִ֥ישׁ וְאִשְׁתּֽוֹ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3656,7 +3656,7 @@ The waters grew stronger [until they were] fifteen cubits above [the mountains],
 [https://torahapp.org/share/book/Genesis/r/7:21](https://torahapp.org/share/book/Genesis/r/7:21)
 
 
-וַיִּגְוַ֞ע כׇּל־בָּשָׂ֣ר**׀** הָרֹמֵ֣שׂ עַל־הָאָ֗רֶץ בָּע֤וֹף וּבַבְּהֵמָה֙ וּבַ֣חַיָּ֔ה וּבְכׇל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ וְכֹ֖ל הָאָדָֽם׃
+וַיִּגְוַ֞ע כׇּל־בָּשָׂ֣ר **׀** הָרֹמֵ֣שׂ עַל־הָאָ֗רֶץ בָּע֤וֹף וּבַבְּהֵמָה֙ וּבַ֣חַיָּ֔ה וּבְכׇל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ וְכֹ֖ל הָאָדָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3696,7 +3696,7 @@ Whatever had the breath of the spirit of life in its nostrils, of all that was o
 [https://torahapp.org/share/book/Genesis/r/7:23](https://torahapp.org/share/book/Genesis/r/7:23)
 
 
-וַיִּ֜מַח אֶֽת־כׇּל־הַיְק֣וּם**׀** אֲשֶׁ֣ר**׀** עַל־פְּנֵ֣י הָֽאֲדָמָ֗ה מֵאָדָ֤ם עַד־בְּהֵמָה֙ עַד־רֶ֙מֶשׂ֙ וְעַד־ע֣וֹף הַשָּׁמַ֔יִם וַיִּמָּח֖וּ מִן־הָאָ֑רֶץ וַיִּשָּׁ֧אֶר אַךְ־נֹ֛חַ וַֽאֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָֽה׃
+וַיִּ֜מַח אֶֽת־כׇּל־הַיְק֣וּם **׀** אֲשֶׁ֣ר **׀** עַל־פְּנֵ֣י הָֽאֲדָמָ֗ה מֵאָדָ֤ם עַד־בְּהֵמָה֙ עַד־רֶ֙מֶשׂ֙ וְעַד־ע֣וֹף הַשָּׁמַ֔יִם וַיִּמָּח֖וּ מִן־הָאָ֑רֶץ וַיִּשָּׁ֧אֶר אַךְ־נֹ֛חַ וַֽאֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -3999,7 +3999,7 @@ And it was in the six hundred and first year (of Noach's life), in the first mon
 [https://torahapp.org/share/book/Genesis/r/8:14](https://torahapp.org/share/book/Genesis/r/8:14)
 
 
-וּבַחֹ֙דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים י֖וֹם לַחֹ֑דֶשׁ יָבְשָׁ֖ה הָאָֽרֶץ׃{ס}
+וּבַחֹ֙דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָ֧ה וְעֶשְׂרִ֛ים י֖וֹם לַחֹ֑דֶשׁ יָבְשָׁ֖ה הָאָֽרֶץ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4119,7 +4119,7 @@ Every animal, every creeping thing, and every bird — every thing that creeps u
 [https://torahapp.org/share/book/Genesis/r/8:20](https://torahapp.org/share/book/Genesis/r/8:20)
 
 
-וַיִּ֥בֶן נֹ֛חַ מִזְבֵּ֖חַ לַֽיהֹוָ֑ה וַיִּקַּ֞ח מִכֹּ֣ל**׀** הַבְּהֵמָ֣ה הַטְּהֹרָ֗ה וּמִכֹּל֙ הָע֣וֹף הַטָּה֔וֹר וַיַּ֥עַל עֹלֹ֖ת בַּמִּזְבֵּֽחַ׃
+וַיִּ֥בֶן נֹ֛חַ מִזְבֵּ֖חַ לַֽיהֹוָ֑ה וַיִּקַּ֞ח מִכֹּ֣ל **׀** הַבְּהֵמָ֣ה הַטְּהֹרָ֗ה וּמִכֹּל֙ הָע֣וֹף הַטָּה֔וֹר וַיַּ֥עַל עֹלֹ֖ת בַּמִּזְבֵּֽחַ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4302,7 +4302,7 @@ One who spills the blood of man [in the presence of witnesses], by man shall his
 [https://torahapp.org/share/book/Genesis/r/9:7](https://torahapp.org/share/book/Genesis/r/9:7)
 
 
-וְאַתֶּ֖ם פְּר֣וּ וּרְב֑וּ שִׁרְצ֥וּ בָאָ֖רֶץ וּרְבוּ־בָֽהּ׃{ס}
+וְאַתֶּ֖ם פְּר֣וּ וּרְב֑וּ שִׁרְצ֥וּ בָאָ֖רֶץ וּרְבוּ־בָֽהּ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4502,7 +4502,7 @@ And the bow will be in the cloud and I will see it, to remember the eternal cove
 [https://torahapp.org/share/book/Genesis/r/9:17](https://torahapp.org/share/book/Genesis/r/9:17)
 
 
-וַיֹּ֥אמֶר אֱלֹהִ֖ים אֶל־נֹ֑חַ זֹ֤את אֽוֹת־הַבְּרִית֙ אֲשֶׁ֣ר הֲקִמֹ֔תִי בֵּינִ֕י וּבֵ֥ין כׇּל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃{פ}
+וַיֹּ֥אמֶר אֱלֹהִ֖ים אֶל־נֹ֑חַ זֹ֤את אֽוֹת־הַבְּרִית֙ אֲשֶׁ֣ר הֲקִמֹ֔תִי בֵּינִ֕י וּבֵ֥ין כׇּל־בָּשָׂ֖ר אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -4742,7 +4742,7 @@ And Noach lived after the flood three hundred and fifty years.
 [https://torahapp.org/share/book/Genesis/r/9:29](https://torahapp.org/share/book/Genesis/r/9:29)
 
 
-וַיִּֽהְיוּ֙¹ כׇּל־יְמֵי־נֹ֔חַ תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וַחֲמִשִּׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃{פ}
+וַיִּֽהְיוּ֙¹ כׇּל־יְמֵי־נֹ֔חַ תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וַחֲמִשִּׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃ {פ}
 
 footnotes:
 ¹ (בספרי ספרד ואשכנז וַֽיְהִי֙)
@@ -5028,7 +5028,7 @@ And Mitzrayim begot Ludim and Anamim and Lehavim [so called because of their fie
 [https://torahapp.org/share/book/Genesis/r/10:14](https://torahapp.org/share/book/Genesis/r/10:14)
 
 
-וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃{ס}
+וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5148,7 +5148,7 @@ And the border of the Canaani was from Tziddon as you come to Gerar, until Azzah
 [https://torahapp.org/share/book/Genesis/r/10:20](https://torahapp.org/share/book/Genesis/r/10:20)
 
 
-אֵ֣לֶּה בְנֵי־חָ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹֽׁנֹתָ֑ם בְּאַרְצֹתָ֖ם בְּגוֹיֵהֶֽם׃{ס}
+אֵ֣לֶּה בְנֵי־חָ֔ם לְמִשְׁפְּחֹתָ֖ם לִלְשֹֽׁנֹתָ֑ם בְּאַרְצֹתָ֖ם בְּגוֹיֵהֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5388,7 +5388,7 @@ These are the sons of Shem by their families according to their tongues, in thei
 [https://torahapp.org/share/book/Genesis/r/10:32](https://torahapp.org/share/book/Genesis/r/10:32)
 
 
-אֵ֣לֶּה מִשְׁפְּחֹ֧ת בְּנֵי־נֹ֛חַ לְתוֹלְדֹתָ֖ם בְּגוֹיֵהֶ֑ם וּמֵאֵ֜לֶּה נִפְרְד֧וּ הַגּוֹיִ֛ם בָּאָ֖רֶץ אַחַ֥ר הַמַּבּֽוּל׃{פ}
+אֵ֣לֶּה מִשְׁפְּחֹ֧ת בְּנֵי־נֹ֛חַ לְתוֹלְדֹתָ֖ם בְּגוֹיֵהֶ֑ם וּמֵאֵ֜לֶּה נִפְרְד֧וּ הַגּוֹיִ֛ם בָּאָ֖רֶץ אַחַ֥ר הַמַּבּֽוּל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5471,7 +5471,7 @@ And one [nation] said to the other: Ready yourselves. Let us make bricks, [there
 [https://torahapp.org/share/book/Genesis/r/11:4](https://torahapp.org/share/book/Genesis/r/11:4)
 
 
-וַיֹּאמְר֞וּ הָ֣בָה**׀** נִבְנֶה־לָּ֣נוּ עִ֗יר וּמִגְדָּל֙ וְרֹאשׁ֣וֹ בַשָּׁמַ֔יִם וְנַֽעֲשֶׂה־לָּ֖נוּ שֵׁ֑ם פֶּן־נָפ֖וּץ עַל־פְּנֵ֥י כׇל־הָאָֽרֶץ׃
+וַיֹּאמְר֞וּ הָ֣בָה **׀** נִבְנֶה־לָּ֣נוּ עִ֗יר וּמִגְדָּל֙ וְרֹאשׁ֣וֹ בַשָּׁמַ֔יִם וְנַֽעֲשֶׂה־לָּ֖נוּ שֵׁ֑ם פֶּן־נָפ֖וּץ עַל־פְּנֵ֥י כׇל־הָאָֽרֶץ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5571,7 +5571,7 @@ And the L-rd scattered them from there [in this world ("measure for measure" for
 [https://torahapp.org/share/book/Genesis/r/11:9](https://torahapp.org/share/book/Genesis/r/11:9)
 
 
-עַל־כֵּ֞ן קָרָ֤א שְׁמָהּ֙ בָּבֶ֔ל כִּי־שָׁ֛ם בָּלַ֥ל יְהֹוָ֖ה שְׂפַ֣ת כׇּל־הָאָ֑רֶץ וּמִשָּׁם֙ הֱפִיצָ֣ם יְהֹוָ֔ה עַל־פְּנֵ֖י כׇּל־הָאָֽרֶץ׃{פ}
+עַל־כֵּ֞ן קָרָ֤א שְׁמָהּ֙ בָּבֶ֔ל כִּי־שָׁ֛ם בָּלַ֥ל יְהֹוָ֖ה שְׂפַ֣ת כׇּל־הָאָ֑רֶץ וּמִשָּׁם֙ הֱפִיצָ֣ם יְהֹוָ֔ה עַל־פְּנֵ֖י כׇּל־הָאָֽרֶץ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5611,7 +5611,7 @@ These are the progeny of Shem. Shem was a hundred years old when he begot Arpach
 [https://torahapp.org/share/book/Genesis/r/11:11](https://torahapp.org/share/book/Genesis/r/11:11)
 
 
-וַֽיְחִי־שֵׁ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־אַרְפַּכְשָׁ֔ד חֲמֵ֥שׁ מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַֽיְחִי־שֵׁ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־אַרְפַּכְשָׁ֔ד חֲמֵ֥שׁ מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5651,7 +5651,7 @@ And Arpachshad lived thirty-five years and he begot Shalach.
 [https://torahapp.org/share/book/Genesis/r/11:13](https://torahapp.org/share/book/Genesis/r/11:13)
 
 
-וַיְחִ֣י אַרְפַּכְשַׁ֗ד אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֶׁ֔לַח שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַיְחִ֣י אַרְפַּכְשַׁ֗ד אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֶׁ֔לַח שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5691,7 +5691,7 @@ And Shelach lived thirty years and he begot Ever.
 [https://torahapp.org/share/book/Genesis/r/11:15](https://torahapp.org/share/book/Genesis/r/11:15)
 
 
-וַֽיְחִי־שֶׁ֗לַח אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־עֵ֔בֶר שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַֽיְחִי־שֶׁ֗לַח אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־עֵ֔בֶר שָׁלֹ֣שׁ שָׁנִ֔ים וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5731,7 +5731,7 @@ And Ever lived thirty-four years and he begot Paleg.
 [https://torahapp.org/share/book/Genesis/r/11:17](https://torahapp.org/share/book/Genesis/r/11:17)
 
 
-וַֽיְחִי־עֵ֗בֶר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־פֶּ֔לֶג שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַֽיְחִי־עֵ֗בֶר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־פֶּ֔לֶג שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5771,7 +5771,7 @@ And Peleg lived thirty years and he begot Re'u.
 [https://torahapp.org/share/book/Genesis/r/11:19](https://torahapp.org/share/book/Genesis/r/11:19)
 
 
-וַֽיְחִי־פֶ֗לֶג אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־רְע֔וּ תֵּ֥שַׁע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַֽיְחִי־פֶ֗לֶג אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־רְע֔וּ תֵּ֥שַׁע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5811,7 +5811,7 @@ And Re'u lived thirty-two years and he begot Serug.
 [https://torahapp.org/share/book/Genesis/r/11:21](https://torahapp.org/share/book/Genesis/r/11:21)
 
 
-וַיְחִ֣י רְע֗וּ אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שְׂר֔וּג שֶׁ֥בַע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַיְחִ֣י רְע֗וּ אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שְׂר֔וּג שֶׁ֥בַע שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5851,7 +5851,7 @@ And Serug lived thirty years and he begot Nachor.
 [https://torahapp.org/share/book/Genesis/r/11:23](https://torahapp.org/share/book/Genesis/r/11:23)
 
 
-וַיְחִ֣י שְׂר֗וּג אַחֲרֵ֛י הוֹלִיד֥וֹ אֶת־נָח֖וֹר מָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַיְחִ֣י שְׂר֗וּג אַחֲרֵ֛י הוֹלִיד֥וֹ אֶת־נָח֖וֹר מָאתַ֣יִם שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -5891,7 +5891,7 @@ And Nachor lived twenty-nine years and he begot Terach.
 [https://torahapp.org/share/book/Genesis/r/11:25](https://torahapp.org/share/book/Genesis/r/11:25)
 
 
-וַיְחִ֣י נָח֗וֹר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־תֶּ֔רַח תְּשַֽׁע־עֶשְׂרֵ֥ה שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃{ס}
+וַיְחִ֣י נָח֗וֹר אַחֲרֵי֙ הוֹלִיד֣וֹ אֶת־תֶּ֔רַח תְּשַֽׁע־עֶשְׂרֵ֥ה שָׁנָ֖ה וּמְאַ֣ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6031,7 +6031,7 @@ And Terach took Avram, his son, and Lot, the son of Haran, his son's son, and Sa
 [https://torahapp.org/share/book/Genesis/r/11:32](https://torahapp.org/share/book/Genesis/r/11:32)
 
 
-וַיִּהְי֣וּ יְמֵי־תֶ֔רַח חָמֵ֥שׁ שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיָּ֥מׇת תֶּ֖רַח בְּחָרָֽן׃{פ}
+וַיִּהְי֣וּ יְמֵי־תֶ֔רַח חָמֵ֥שׁ שָׁנִ֖ים וּמָאתַ֣יִם שָׁנָ֑ה וַיָּ֥מׇת תֶּ֖רַח בְּחָרָֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6214,7 +6214,7 @@ And he removed from there [his tent] to the mountain east of Bethel. And he pitc
 [https://torahapp.org/share/book/Genesis/r/12:9](https://torahapp.org/share/book/Genesis/r/12:9)
 
 
-וַיִּסַּ֣ע אַבְרָ֔ם הָל֥וֹךְ וְנָס֖וֹעַ הַנֶּֽגְבָּה׃{פ}
+וַיִּסַּ֣ע אַבְרָ֔ם הָל֥וֹךְ וְנָס֖וֹעַ הַנֶּֽגְבָּה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6374,7 +6374,7 @@ And he [Pharaoh] benefitted Avram for her sake, and he had flocks and herds, and
 [https://torahapp.org/share/book/Genesis/r/12:17](https://torahapp.org/share/book/Genesis/r/12:17)
 
 
-וַיְנַגַּ֨ע יְהֹוָ֧ה׀אֶת־פַּרְעֹ֛ה נְגָעִ֥ים גְּדֹלִ֖ים וְאֶת־בֵּית֑וֹ עַל־דְּבַ֥ר שָׂרַ֖י אֵ֥שֶׁת אַבְרָֽם׃
+וַיְנַגַּ֨ע יְהֹוָ֧ה ׀ אֶת־פַּרְעֹ֛ה נְגָעִ֥ים גְּדֹלִ֖ים וְאֶת־בֵּית֑וֹ עַל־דְּבַ֥ר שָׂרַ֖י אֵ֥שֶׁת אַבְרָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6637,7 +6637,7 @@ Is not the whole land before you? Part, I pray you, from me. If you go to the le
 [https://torahapp.org/share/book/Genesis/r/13:10](https://torahapp.org/share/book/Genesis/r/13:10)
 
 
-וַיִּשָּׂא־ל֣וֹט אֶת־עֵינָ֗יו וַיַּרְא֙ אֶת־כׇּל־כִּכַּ֣ר הַיַּרְדֵּ֔ן כִּ֥י כֻלָּ֖הּ מַשְׁקֶ֑ה לִפְנֵ֣י**׀** שַׁחֵ֣ת יְהֹוָ֗ה אֶת־סְדֹם֙ וְאֶת־עֲמֹרָ֔ה כְּגַן־יְהֹוָה֙ כְּאֶ֣רֶץ מִצְרַ֔יִם בֹּאֲכָ֖ה צֹֽעַר׃
+וַיִּשָּׂא־ל֣וֹט אֶת־עֵינָ֗יו וַיַּרְא֙ אֶת־כׇּל־כִּכַּ֣ר הַיַּרְדֵּ֔ן כִּ֥י כֻלָּ֖הּ מַשְׁקֶ֑ה לִפְנֵ֣י **׀** שַׁחֵ֣ת יְהֹוָ֗ה אֶת־סְדֹם֙ וְאֶת־עֲמֹרָ֔ה כְּגַן־יְהֹוָה֙ כְּאֶ֣רֶץ מִצְרַ֔יִם בֹּאֲכָ֖ה צֹֽעַר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6757,7 +6757,7 @@ For all the land that you see, to you shall I give it, and to your seed forever.
 [https://torahapp.org/share/book/Genesis/r/13:16](https://torahapp.org/share/book/Genesis/r/13:16)
 
 
-וְשַׂמְתִּ֥י אֶֽת־זַרְעֲךָ֖ כַּעֲפַ֣ר הָאָ֑רֶץ אֲשֶׁ֣ר**׀** אִם־יוּכַ֣ל אִ֗ישׁ לִמְנוֹת֙ אֶת־עֲפַ֣ר הָאָ֔רֶץ גַּֽם־זַרְעֲךָ֖ יִמָּנֶֽה׃
+וְשַׂמְתִּ֥י אֶֽת־זַרְעֲךָ֖ כַּעֲפַ֣ר הָאָ֑רֶץ אֲשֶׁ֣ר **׀** אִם־יוּכַ֣ל אִ֗ישׁ לִמְנוֹת֙ אֶת־עֲפַ֣ר הָאָ֔רֶץ גַּֽם־זַרְעֲךָ֖ יִמָּנֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6797,7 +6797,7 @@ Arise, walk in the land, in its length and its breadth, for to you shall I give 
 [https://torahapp.org/share/book/Genesis/r/13:18](https://torahapp.org/share/book/Genesis/r/13:18)
 
 
-וַיֶּאֱהַ֣ל אַבְרָ֗ם וַיָּבֹ֛א וַיֵּ֛שֶׁב בְּאֵלֹנֵ֥י מַמְרֵ֖א אֲשֶׁ֣ר בְּחֶבְר֑וֹן וַיִּֽבֶן־שָׁ֥ם מִזְבֵּ֖חַ לַֽיהֹוָֽה׃{פ}
+וַיֶּאֱהַ֣ל אַבְרָ֗ם וַיָּבֹ֛א וַיֵּ֛שֶׁב בְּאֵלֹנֵ֥י מַמְרֵ֖א אֲשֶׁ֣ר בְּחֶבְר֑וֹן וַיִּֽבֶן־שָׁ֥ם מִזְבֵּ֖חַ לַֽיהֹוָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -6840,7 +6840,7 @@ And it was in the days of Amrafel [Nimrod (10:8-9)], king of Shinar; Aryoch, kin
 [https://torahapp.org/share/book/Genesis/r/14:2](https://torahapp.org/share/book/Genesis/r/14:2)
 
 
-עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֙רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב**׀** מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֙בֶר֙ מֶ֣לֶךְ (צביים) [צְבוֹיִ֔ם] וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃
+עָשׂ֣וּ מִלְחָמָ֗ה אֶת־בֶּ֙רַע֙ מֶ֣לֶךְ סְדֹ֔ם וְאֶת־בִּרְשַׁ֖ע מֶ֣לֶךְ עֲמֹרָ֑ה שִׁנְאָ֣ב **׀** מֶ֣לֶךְ אַדְמָ֗ה וְשֶׁמְאֵ֙בֶר֙ מֶ֣לֶךְ (צביים) [צְבוֹיִ֔ם] וּמֶ֥לֶךְ בֶּ֖לַע הִיא־צֹֽעַר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7100,7 +7100,7 @@ And Avram heard that his brother had been taken captive, and he spurred his novi
 [https://torahapp.org/share/book/Genesis/r/14:15](https://torahapp.org/share/book/Genesis/r/14:15)
 
 
-וַיֵּחָלֵ֨ק עֲלֵיהֶ֧ם׀לַ֛יְלָה ה֥וּא וַעֲבָדָ֖יו וַיַּכֵּ֑ם וַֽיִּרְדְּפֵם֙ עַד־חוֹבָ֔ה אֲשֶׁ֥ר מִשְּׂמֹ֖אל לְדַמָּֽשֶׂק׃
+וַיֵּחָלֵ֨ק עֲלֵיהֶ֧ם ׀ לַ֛יְלָה ה֥וּא וַעֲבָדָ֖יו וַיַּכֵּ֑ם וַֽיִּרְדְּפֵם֙ עַד־חוֹבָ֔ה אֲשֶׁ֥ר מִשְּׂמֹ֖אל לְדַמָּֽשֶׂק׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7280,7 +7280,7 @@ Nothing — from a thread until a sandal latchet [shall I keep for myself], nor 
 [https://torahapp.org/share/book/Genesis/r/14:24](https://torahapp.org/share/book/Genesis/r/14:24)
 
 
-בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אָֽכְל֣וּ הַנְּעָרִ֔ים וְחֵ֙לֶק֙ הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃{ס}
+בִּלְעָדַ֗י רַ֚ק אֲשֶׁ֣ר אָֽכְל֣וּ הַנְּעָרִ֔ים וְחֵ֙לֶק֙ הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר הָלְכ֖וּ אִתִּ֑י עָנֵר֙ אֶשְׁכֹּ֣ל וּמַמְרֵ֔א הֵ֖ם יִקְח֥וּ חֶלְקָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7303,7 +7303,7 @@ Except what the youths have eaten, and the portion of the men [my bondsmen], who
 [https://torahapp.org/share/book/Genesis/r/15:1](https://torahapp.org/share/book/Genesis/r/15:1)
 
 
-אַחַ֣ר**׀** הַדְּבָרִ֣ים הָאֵ֗לֶּה הָיָ֤ה דְבַר־יְהֹוָה֙ אֶל־אַבְרָ֔ם בַּֽמַּחֲזֶ֖ה לֵאמֹ֑ר אַל־תִּירָ֣א אַבְרָ֗ם אָנֹכִי֙ מָגֵ֣ן לָ֔ךְ שְׂכָרְךָ֖ הַרְבֵּ֥ה מְאֹֽד׃
+אַחַ֣ר **׀** הַדְּבָרִ֣ים הָאֵ֗לֶּה הָיָ֤ה דְבַר־יְהֹוָה֙ אֶל־אַבְרָ֔ם בַּֽמַּחֲזֶ֖ה לֵאמֹ֑ר אַל־תִּירָ֣א אַבְרָ֗ם אָנֹכִי֙ מָגֵ֣ן לָ֔ךְ שְׂכָרְךָ֖ הַרְבֵּ֥ה מְאֹֽד׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7543,7 +7543,7 @@ And the sun was about to set when a great sleep fell over Avram, and behold, a g
 [https://torahapp.org/share/book/Genesis/r/15:13](https://torahapp.org/share/book/Genesis/r/15:13)
 
 
-וַיֹּ֣אמֶר לְאַבְרָ֗ם יָדֹ֨עַ תֵּדַ֜ע כִּי־גֵ֣ר**׀** יִהְיֶ֣ה זַרְעֲךָ֗ בְּאֶ֙רֶץ֙ לֹ֣א לָהֶ֔ם וַעֲבָד֖וּם וְעִנּ֣וּ אֹתָ֑ם אַרְבַּ֥ע מֵא֖וֹת שָׁנָֽה׃
+וַיֹּ֣אמֶר לְאַבְרָ֗ם יָדֹ֨עַ תֵּדַ֜ע כִּי־גֵ֣ר **׀** יִהְיֶ֣ה זַרְעֲךָ֗ בְּאֶ֙רֶץ֙ לֹ֣א לָהֶ֔ם וַעֲבָד֖וּם וְעִנּ֣וּ אֹתָ֑ם אַרְבַּ֥ע מֵא֖וֹת שָׁנָֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -7703,7 +7703,7 @@ And the Chitti and the Perizi and the Refaim.
 [https://torahapp.org/share/book/Genesis/r/15:21](https://torahapp.org/share/book/Genesis/r/15:21)
 
 
-וְאֶת־הָֽאֱמֹרִי֙ וְאֶת־הַֽכְּנַעֲנִ֔י וְאֶת־הַגִּרְגָּשִׁ֖י וְאֶת־הַיְבוּסִֽי׃{ס}
+וְאֶת־הָֽאֱמֹרִי֙ וְאֶת־הַֽכְּנַעֲנִ֔י וְאֶת־הַגִּרְגָּשִׁ֖י וְאֶת־הַיְבוּסִֽי׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8026,7 +8026,7 @@ And Hagar bore a son to Avram. And Avram called [through the Holy Spirit] the na
 [https://torahapp.org/share/book/Genesis/r/16:16](https://torahapp.org/share/book/Genesis/r/16:16)
 
 
-וְאַבְרָ֕ם בֶּן־שְׁמֹנִ֥ים שָׁנָ֖ה וְשֵׁ֣שׁ שָׁנִ֑ים בְּלֶֽדֶת־הָגָ֥ר אֶת־יִשְׁמָעֵ֖אל לְאַבְרָֽם׃{ס}
+וְאַבְרָ֕ם בֶּן־שְׁמֹנִ֥ים שָׁנָ֖ה וְשֵׁ֣שׁ שָׁנִ֑ים בְּלֶֽדֶת־הָגָ֥ר אֶת־יִשְׁמָעֵ֖אל לְאַבְרָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8189,7 +8189,7 @@ And I will establish My covenant between Me and you and your seed after you thro
 [https://torahapp.org/share/book/Genesis/r/17:8](https://torahapp.org/share/book/Genesis/r/17:8)
 
 
-וְנָתַתִּ֣י לְ֠ךָ֠ וּלְזַרְעֲךָ֨ אַחֲרֶ֜יךָ אֵ֣ת**׀** אֶ֣רֶץ מְגֻרֶ֗יךָ אֵ֚ת כׇּל־אֶ֣רֶץ כְּנַ֔עַן לַאֲחֻזַּ֖ת עוֹלָ֑ם וְהָיִ֥יתִי לָהֶ֖ם לֵאלֹהִֽים׃
+וְנָתַתִּ֣י לְ֠ךָ֠ וּלְזַרְעֲךָ֨ אַחֲרֶ֜יךָ אֵ֣ת **׀** אֶ֣רֶץ מְגֻרֶ֗יךָ אֵ֚ת כׇּל־אֶ֣רֶץ כְּנַ֔עַן לַאֲחֻזַּ֖ת עוֹלָ֑ם וְהָיִ֥יתִי לָהֶ֖ם לֵאלֹהִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8289,7 +8289,7 @@ And at eight days old, every male of yours throughout your generations shall be 
 [https://torahapp.org/share/book/Genesis/r/17:13](https://torahapp.org/share/book/Genesis/r/17:13)
 
 
-הִמּ֧וֹל׀יִמּ֛וֹל יְלִ֥יד בֵּֽיתְךָ֖ וּמִקְנַ֣ת כַּסְפֶּ֑ךָ וְהָיְתָ֧ה בְרִיתִ֛י בִּבְשַׂרְכֶ֖ם לִבְרִ֥ית עוֹלָֽם׃
+הִמּ֧וֹל ׀ יִמּ֛וֹל יְלִ֥יד בֵּֽיתְךָ֖ וּמִקְנַ֣ת כַּסְפֶּ֑ךָ וְהָיְתָ֧ה בְרִיתִ֛י בִּבְשַׂרְכֶ֖ם לִבְרִ֥ית עוֹלָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8309,7 +8309,7 @@ Circumcised, he shall be circumcised, [in any event, even (in certain cases) aft
 [https://torahapp.org/share/book/Genesis/r/17:14](https://torahapp.org/share/book/Genesis/r/17:14)
 
 
-וְעָרֵ֣ל**׀** זָכָ֗ר אֲשֶׁ֤ר לֹֽא־יִמּוֹל֙ אֶת־בְּשַׂ֣ר עׇרְלָת֔וֹ וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּ֑יהָ אֶת־בְּרִיתִ֖י הֵפַֽר׃{ס}
+וְעָרֵ֣ל **׀** זָכָ֗ר אֲשֶׁ֤ר לֹֽא־יִמּוֹל֙ אֶת־בְּשַׂ֣ר עׇרְלָת֔וֹ וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּ֑יהָ אֶת־בְּרִיתִ֖י הֵפַֽר׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8429,7 +8429,7 @@ And G-d said: In truth, Sarah your wife shall bear a son unto you, and you shall
 [https://torahapp.org/share/book/Genesis/r/17:20](https://torahapp.org/share/book/Genesis/r/17:20)
 
 
-וּֽלְיִשְׁמָעֵאל֮ שְׁמַעְתִּ֒יךָ֒ הִנֵּ֣ה**׀** בֵּרַ֣כְתִּי אֹת֗וֹ וְהִפְרֵיתִ֥י אֹת֛וֹ וְהִרְבֵּיתִ֥י אֹת֖וֹ בִּמְאֹ֣ד מְאֹ֑ד שְׁנֵים־עָשָׂ֤ר נְשִׂיאִם֙ יוֹלִ֔יד וּנְתַתִּ֖יו לְג֥וֹי גָּדֽוֹל׃
+וּֽלְיִשְׁמָעֵאל֮ שְׁמַעְתִּ֒יךָ֒ הִנֵּ֣ה **׀** בֵּרַ֣כְתִּי אֹת֗וֹ וְהִפְרֵיתִ֥י אֹת֛וֹ וְהִרְבֵּיתִ֥י אֹת֖וֹ בִּמְאֹ֣ד מְאֹ֑ד שְׁנֵים־עָשָׂ֤ר נְשִׂיאִם֙ יוֹלִ֔יד וּנְתַתִּ֖יו לְג֥וֹי גָּדֽוֹל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8569,7 +8569,7 @@ On this very same day, [when Abraham had completed his ninety-ninth year, and Is
 [https://torahapp.org/share/book/Genesis/r/17:27](https://torahapp.org/share/book/Genesis/r/17:27)
 
 
-וְכׇל־אַנְשֵׁ֤י בֵיתוֹ֙ יְלִ֣יד בָּ֔יִת וּמִקְנַת־כֶּ֖סֶף מֵאֵ֣ת בֶּן־נֵכָ֑ר נִמֹּ֖לוּ אִתּֽוֹ׃{פ}
+וְכׇל־אַנְשֵׁ֤י בֵיתוֹ֙ יְלִ֣יד בָּ֔יִת וּמִקְנַת־כֶּ֖סֶף מֵאֵ֣ת בֶּן־נֵכָ֑ר נִמֹּ֖לוּ אִתּֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8872,7 +8872,7 @@ Is anything beyond the L-rd? At the appointed time I will return to you, at this
 [https://torahapp.org/share/book/Genesis/r/18:15](https://torahapp.org/share/book/Genesis/r/18:15)
 
 
-וַתְּכַחֵ֨שׁ שָׂרָ֧ה׀לֵאמֹ֛ר לֹ֥א צָחַ֖קְתִּי כִּ֣י׀יָרֵ֑אָה וַיֹּ֥אמֶֽר׀לֹ֖א כִּ֥י צָחָֽקְתְּ׃
+וַתְּכַחֵ֨שׁ שָׂרָ֧ה ׀ לֵאמֹ֛ר לֹ֥א צָחַ֖קְתִּי כִּ֣י ׀ יָרֵ֑אָה וַיֹּ֥אמֶֽר ׀ לֹ֖א כִּ֥י צָחָֽקְתְּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -8992,7 +8992,7 @@ And the L-rd said: The outcry of Sodom and Amorah, because it has become great, 
 [https://torahapp.org/share/book/Genesis/r/18:21](https://torahapp.org/share/book/Genesis/r/18:21)
 
 
-אֵֽרְדָה־נָּ֣א וְאֶרְאֶ֔ה הַכְּצַעֲקָתָ֛הּ הַבָּ֥אָה אֵלַ֖י עָשׂ֣וּ׀כָּלָ֑ה וְאִם־לֹ֖א אֵדָֽעָה׃
+אֵֽרְדָה־נָּ֣א וְאֶרְאֶ֔ה הַכְּצַעֲקָתָ֛הּ הַבָּ֥אָה אֵלַ֖י עָשׂ֣וּ ׀ כָּלָ֑ה וְאִם־לֹ֖א אֵדָֽעָה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9072,7 +9072,7 @@ Perhaps there are fifty righteous ones in the midst of the city, [ten for each d
 [https://torahapp.org/share/book/Genesis/r/18:25](https://torahapp.org/share/book/Genesis/r/18:25)
 
 
-חָלִ֨לָה לְּךָ֜ מֵעֲשֹׂ֣ת**׀** כַּדָּבָ֣ר הַזֶּ֗ה לְהָמִ֤ית צַדִּיק֙ עִם־רָשָׁ֔ע וְהָיָ֥ה כַצַּדִּ֖יק כָּרָשָׁ֑ע חָלִ֣לָה לָּ֔ךְ הֲשֹׁפֵט֙ כׇּל־הָאָ֔רֶץ לֹ֥א יַעֲשֶׂ֖ה מִשְׁפָּֽט׃
+חָלִ֨לָה לְּךָ֜ מֵעֲשֹׂ֣ת **׀** כַּדָּבָ֣ר הַזֶּ֗ה לְהָמִ֤ית צַדִּיק֙ עִם־רָשָׁ֔ע וְהָיָ֥ה כַצַּדִּ֖יק כָּרָשָׁ֑ע חָלִ֣לָה לָּ֔ךְ הֲשֹׁפֵט֙ כׇּל־הָאָ֔רֶץ לֹ֥א יַעֲשֶׂ֖ה מִשְׁפָּֽט׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9415,7 +9415,7 @@ Behold, now, I have two daughters who have not known a man. Let me take them out
 [https://torahapp.org/share/book/Genesis/r/19:9](https://torahapp.org/share/book/Genesis/r/19:9)
 
 
-וַיֹּאמְר֣וּ**׀** גֶּשׁ־הָ֗לְאָה וַיֹּֽאמְרוּ֙ הָאֶחָ֤ד בָּֽא־לָגוּר֙ וַיִּשְׁפֹּ֣ט שָׁפ֔וֹט עַתָּ֕ה נָרַ֥ע לְךָ֖ מֵהֶ֑ם וַיִּפְצְר֨וּ בָאִ֤ישׁ בְּלוֹט֙ מְאֹ֔ד וַֽיִּגְּשׁ֖וּ לִשְׁבֹּ֥ר הַדָּֽלֶת׃
+וַיֹּאמְר֣וּ **׀** גֶּשׁ־הָ֗לְאָה וַיֹּֽאמְרוּ֙ הָאֶחָ֤ד בָּֽא־לָגוּר֙ וַיִּשְׁפֹּ֣ט שָׁפ֔וֹט עַתָּ֕ה נָרַ֥ע לְךָ֖ מֵהֶ֑ם וַיִּפְצְר֨וּ בָאִ֤ישׁ בְּלוֹט֙ מְאֹ֔ד וַֽיִּגְּשׁ֖וּ לִשְׁבֹּ֥ר הַדָּֽלֶת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9515,7 +9515,7 @@ For we are going to destroy this place. For their outcry has grown great before 
 [https://torahapp.org/share/book/Genesis/r/19:14](https://torahapp.org/share/book/Genesis/r/19:14)
 
 
-וַיֵּצֵ֨א ל֜וֹט וַיְדַבֵּ֣ר**׀** אֶל־חֲתָנָ֣יו**׀** לֹקְחֵ֣י בְנֹתָ֗יו וַיֹּ֙אמֶר֙ ק֤וּמוּ צְּאוּ֙ מִן־הַמָּק֣וֹם הַזֶּ֔ה כִּֽי־מַשְׁחִ֥ית יְהֹוָ֖ה אֶת־הָעִ֑יר וַיְהִ֥י כִמְצַחֵ֖ק בְּעֵינֵ֥י חֲתָנָֽיו׃
+וַיֵּצֵ֨א ל֜וֹט וַיְדַבֵּ֣ר **׀** אֶל־חֲתָנָ֣יו **׀** לֹקְחֵ֣י בְנֹתָ֗יו וַיֹּ֙אמֶר֙ ק֤וּמוּ צְּאוּ֙ מִן־הַמָּק֣וֹם הַזֶּ֔ה כִּֽי־מַשְׁחִ֥ית יְהֹוָ֖ה אֶת־הָעִ֑יר וַיְהִ֥י כִמְצַחֵ֖ק בְּעֵינֵ֥י חֲתָנָֽיו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9555,7 +9555,7 @@ And when the morning star rose [see 24], the angels rushed Lot, saying: Arise, t
 [https://torahapp.org/share/book/Genesis/r/19:16](https://torahapp.org/share/book/Genesis/r/19:16)
 
 
-וַֽיִּתְמַהְמָ֓הּ**׀** וַיַּחֲזִ֨יקוּ הָאֲנָשִׁ֜ים בְּיָד֣וֹ וּבְיַד־אִשְׁתּ֗וֹ וּבְיַד֙ שְׁתֵּ֣י בְנֹתָ֔יו בְּחֶמְלַ֥ת יְהֹוָ֖ה עָלָ֑יו וַיֹּצִאֻ֥הוּ וַיַּנִּחֻ֖הוּ מִח֥וּץ לָעִֽיר׃
+וַֽיִּתְמַהְמָ֓הּ **׀** וַיַּחֲזִ֨יקוּ הָאֲנָשִׁ֜ים בְּיָד֣וֹ וּבְיַד־אִשְׁתּ֗וֹ וּבְיַד֙ שְׁתֵּ֣י בְנֹתָ֔יו בְּחֶמְלַ֥ת יְהֹוָ֖ה עָלָ֑יו וַיֹּצִאֻ֥הוּ וַיַּנִּחֻ֖הוּ מִח֥וּץ לָעִֽיר׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -9995,7 +9995,7 @@ And the elder bore a son, and she called him Moav (lit., "from the father"). He 
 [https://torahapp.org/share/book/Genesis/r/19:38](https://torahapp.org/share/book/Genesis/r/19:38)
 
 
-וְהַצְּעִירָ֤ה גַם־הִוא֙ יָ֣לְדָה בֵּ֔ן וַתִּקְרָ֥א שְׁמ֖וֹ בֶּן־עַמִּ֑י ה֛וּא אֲבִ֥י בְנֵֽי־עַמּ֖וֹן עַד־הַיּֽוֹם׃{ס}
+וְהַצְּעִירָ֤ה גַם־הִוא֙ יָ֣לְדָה בֵּ֔ן וַתִּקְרָ֥א שְׁמ֖וֹ בֶּן־עַמִּ֑י ה֛וּא אֲבִ֥י בְנֵֽי־עַמּ֖וֹן עַד־הַיּֽוֹם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10358,7 +10358,7 @@ And Abraham prayed to G-d, and G-d healed Avimelech and his wife and his bondswo
 [https://torahapp.org/share/book/Genesis/r/20:18](https://torahapp.org/share/book/Genesis/r/20:18)
 
 
-כִּֽי־עָצֹ֤ר עָצַר֙ יְהֹוָ֔ה בְּעַ֥ד כׇּל־רֶ֖חֶם לְבֵ֣ית אֲבִימֶ֑לֶךְ עַל־דְּבַ֥ר שָׂרָ֖ה אֵ֥שֶׁת אַבְרָהָֽם׃{ס}
+כִּֽי־עָצֹ֤ר עָצַר֙ יְהֹוָ֔ה בְּעַ֥ד כׇּל־רֶ֖חֶם לְבֵ֣ית אֲבִימֶ֑לֶךְ עַל־דְּבַ֥ר שָׂרָ֖ה אֵ֥שֶׁת אַבְרָהָֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10641,7 +10641,7 @@ And also the son of the maidservant I shall make a nation of him, for he is your
 [https://torahapp.org/share/book/Genesis/r/21:14](https://torahapp.org/share/book/Genesis/r/21:14)
 
 
-וַיַּשְׁכֵּ֣ם אַבְרָהָ֣ם׀בַּבֹּ֡קֶר וַיִּֽקַּֽח־לֶ֩חֶם֩ וְחֵ֨מַת מַ֜יִם וַיִּתֵּ֣ן אֶל־הָ֠גָ֠ר שָׂ֧ם עַל־שִׁכְמָ֛הּ וְאֶת־הַיֶּ֖לֶד וַֽיְשַׁלְּחֶ֑הָ וַתֵּ֣לֶךְ וַתֵּ֔תַע בְּמִדְבַּ֖ר בְּאֵ֥ר שָֽׁבַע׃
+וַיַּשְׁכֵּ֣ם אַבְרָהָ֣ם ׀ בַּבֹּ֡קֶר וַיִּֽקַּֽח־לֶ֩חֶם֩ וְחֵ֨מַת מַ֜יִם וַיִּתֵּ֣ן אֶל־הָ֠גָ֠ר שָׂ֧ם עַל־שִׁכְמָ֛הּ וְאֶת־הַיֶּ֖לֶד וַֽיְשַׁלְּחֶ֑הָ וַתֵּ֣לֶךְ וַתֵּ֔תַע בְּמִדְבַּ֖ר בְּאֵ֥ר שָֽׁבַע׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10701,7 +10701,7 @@ And she went and she sat from afar, about two bow shots away. For she said: Let 
 [https://torahapp.org/share/book/Genesis/r/21:17](https://torahapp.org/share/book/Genesis/r/21:17)
 
 
-וַיִּשְׁמַ֣ע אֱלֹהִים֮ אֶת־ק֣וֹל הַנַּ֒עַר֒ וַיִּקְרָא֩ מַלְאַ֨ךְ אֱלֹהִ֤ים׀אֶל־הָגָר֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֥אמֶר לָ֖הּ מַה־לָּ֣ךְ הָגָ֑ר אַל־תִּ֣ירְאִ֔י כִּֽי־שָׁמַ֧ע אֱלֹהִ֛ים אֶל־ק֥וֹל הַנַּ֖עַר בַּאֲשֶׁ֥ר הוּא־שָֽׁם׃
+וַיִּשְׁמַ֣ע אֱלֹהִים֮ אֶת־ק֣וֹל הַנַּ֒עַר֒ וַיִּקְרָא֩ מַלְאַ֨ךְ אֱלֹהִ֤ים ׀ אֶל־הָגָר֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֥אמֶר לָ֖הּ מַה־לָּ֣ךְ הָגָ֑ר אַל־תִּ֣ירְאִ֔י כִּֽי־שָׁמַ֧ע אֱלֹהִ֛ים אֶל־ק֥וֹל הַנַּ֖עַר בַּאֲשֶׁ֥ר הוּא־שָֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -10781,7 +10781,7 @@ And G-d was with the youth, and he grew up, and he dwelt in the desert and becam
 [https://torahapp.org/share/book/Genesis/r/21:21](https://torahapp.org/share/book/Genesis/r/21:21)
 
 
-וַיֵּ֖שֶׁב בְּמִדְבַּ֣ר פָּארָ֑ן וַתִּֽקַּֽח־ל֥וֹ אִמּ֛וֹ אִשָּׁ֖ה מֵאֶ֥רֶץ מִצְרָֽיִם׃{פ}
+וַיֵּ֖שֶׁב בְּמִדְבַּ֣ר פָּארָ֑ן וַתִּֽקַּֽח־ל֥וֹ אִמּ֛וֹ אִשָּׁ֖ה מֵאֶ֥רֶץ מִצְרָֽיִם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11041,7 +11041,7 @@ And he planted a fruit grove in Beersheva, and he called there in the name of th
 [https://torahapp.org/share/book/Genesis/r/21:34](https://torahapp.org/share/book/Genesis/r/21:34)
 
 
-וַיָּ֧גׇר אַבְרָהָ֛ם בְּאֶ֥רֶץ פְּלִשְׁתִּ֖ים יָמִ֥ים רַבִּֽים׃{פ}
+וַיָּ֧גׇר אַבְרָהָ֛ם בְּאֶ֥רֶץ פְּלִשְׁתִּ֖ים יָמִ֥ים רַבִּֽים׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11264,7 +11264,7 @@ And Abraham sent forth his hand and he took the knife to slaughter his son.
 [https://torahapp.org/share/book/Genesis/r/22:11](https://torahapp.org/share/book/Genesis/r/22:11)
 
 
-וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהֹוָה֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֖אמֶר אַבְרָהָ֣ם׀אַבְרָהָ֑ם וַיֹּ֖אמֶר הִנֵּֽנִי׃
+וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהֹוָה֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֖אמֶר אַבְרָהָ֣ם ׀ אַבְרָהָ֑ם וַיֹּ֖אמֶר הִנֵּֽנִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11284,7 +11284,7 @@ And an angel of the L-rd called to him from heaven, saying: "Abraham, Abraham" [
 [https://torahapp.org/share/book/Genesis/r/22:12](https://torahapp.org/share/book/Genesis/r/22:12)
 
 
-וַיֹּ֗אמֶר אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָה כִּ֣י**׀** עַתָּ֣ה יָדַ֗עְתִּי כִּֽי־יְרֵ֤א אֱלֹהִים֙ אַ֔תָּה וְלֹ֥א חָשַׂ֛כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידְךָ֖ מִמֶּֽנִּי׃
+וַיֹּ֗אמֶר אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָה כִּ֣י **׀** עַתָּ֣ה יָדַ֗עְתִּי כִּֽי־יְרֵ֤א אֱלֹהִים֙ אַ֔תָּה וְלֹ֥א חָשַׂ֛כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידְךָ֖ מִמֶּֽנִּי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11324,7 +11324,7 @@ And Abraham lifted his eyes and he saw, and, behold, a ram afterwards, [i.e., af
 [https://torahapp.org/share/book/Genesis/r/22:14](https://torahapp.org/share/book/Genesis/r/22:14)
 
 
-וַיִּקְרָ֧א אַבְרָהָ֛ם שֵֽׁם־הַמָּק֥וֹם הַה֖וּא יְהֹוָ֣ה׀יִרְאֶ֑ה אֲשֶׁר֙ יֵאָמֵ֣ר הַיּ֔וֹם בְּהַ֥ר יְהֹוָ֖ה יֵרָאֶֽה׃
+וַיִּקְרָ֧א אַבְרָהָ֛ם שֵֽׁם־הַמָּק֥וֹם הַה֖וּא יְהֹוָ֣ה ׀ יִרְאֶ֑ה אֲשֶׁר֙ יֵאָמֵ֣ר הַיּ֔וֹם בְּהַ֥ר יְהֹוָ֖ה יֵרָאֶֽה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11424,7 +11424,7 @@ And there will bless themselves in your seed all the nations of the earth, becau
 [https://torahapp.org/share/book/Genesis/r/22:19](https://torahapp.org/share/book/Genesis/r/22:19)
 
 
-וַיָּ֤שׇׁב אַבְרָהָם֙ אֶל־נְעָרָ֔יו וַיָּקֻ֛מוּ וַיֵּלְכ֥וּ יַחְדָּ֖ו אֶל־בְּאֵ֣ר שָׁ֑בַע וַיֵּ֥שֶׁב אַבְרָהָ֖ם בִּבְאֵ֥ר שָֽׁבַע׃{פ}
+וַיָּ֤שׇׁב אַבְרָהָם֙ אֶל־נְעָרָ֔יו וַיָּקֻ֛מוּ וַיֵּלְכ֥וּ יַחְדָּ֖ו אֶל־בְּאֵ֣ר שָׁ֑בַע וַיֵּ֥שֶׁב אַבְרָהָ֖ם בִּבְאֵ֥ר שָֽׁבַע׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11524,7 +11524,7 @@ And Bethuel begot Rivkah [(The entire genealogy was recorded for the sake of thi
 [https://torahapp.org/share/book/Genesis/r/22:24](https://torahapp.org/share/book/Genesis/r/22:24)
 
 
-וּפִֽילַגְשׁ֖וֹ וּשְׁמָ֣הּ רְאוּמָ֑ה וַתֵּ֤לֶד גַּם־הִוא֙ אֶת־טֶ֣בַח וְאֶת־גַּ֔חַם וְאֶת־תַּ֖חַשׁ וְאֶֽת־מַעֲכָֽה׃{פ}
+וּפִֽילַגְשׁ֖וֹ וּשְׁמָ֣הּ רְאוּמָ֑ה וַתֵּ֤לֶד גַּם־הִוא֙ אֶת־טֶ֣בַח וְאֶת־גַּ֔חַם וְאֶת־תַּ֖חַשׁ וְאֶֽת־מַעֲכָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11647,7 +11647,7 @@ And the sons of Cheth answered Abraham, saying to him:
 [https://torahapp.org/share/book/Genesis/r/23:6](https://torahapp.org/share/book/Genesis/r/23:6)
 
 
-שְׁמָעֵ֣נוּ**׀** אֲדֹנִ֗י נְשִׂ֨יא אֱלֹהִ֤ים אַתָּה֙ בְּתוֹכֵ֔נוּ בְּמִבְחַ֣ר קְבָרֵ֔ינוּ קְבֹ֖ר אֶת־מֵתֶ֑ךָ אִ֣ישׁ מִמֶּ֔נּוּ אֶת־קִבְר֛וֹ לֹֽא־יִכְלֶ֥ה מִמְּךָ֖ מִקְּבֹ֥ר מֵתֶֽךָ׃
+שְׁמָעֵ֣נוּ **׀** אֲדֹנִ֗י נְשִׂ֨יא אֱלֹהִ֤ים אַתָּה֙ בְּתוֹכֵ֔נוּ בְּמִבְחַ֣ר קְבָרֵ֔ינוּ קְבֹ֖ר אֶת־מֵתֶ֑ךָ אִ֣ישׁ מִמֶּ֔נּוּ אֶת־קִבְר֛וֹ לֹֽא־יִכְלֶ֥ה מִמְּךָ֖ מִקְּבֹ֥ר מֵתֶֽךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11867,7 +11867,7 @@ And Abraham hearkened to Efron, and Abraham weighed out to Efron the silver wher
 [https://torahapp.org/share/book/Genesis/r/23:17](https://torahapp.org/share/book/Genesis/r/23:17)
 
 
-וַיָּ֣קׇם**׀** שְׂדֵ֣ה עֶפְר֗וֹן אֲשֶׁר֙ בַּמַּכְפֵּלָ֔ה אֲשֶׁ֖ר לִפְנֵ֣י מַמְרֵ֑א הַשָּׂדֶה֙ וְהַמְּעָרָ֣ה אֲשֶׁר־בּ֔וֹ וְכׇל־הָעֵץ֙ אֲשֶׁ֣ר בַּשָּׂדֶ֔ה אֲשֶׁ֥ר בְּכׇל־גְּבֻל֖וֹ סָבִֽיב׃
+וַיָּ֣קׇם **׀** שְׂדֵ֣ה עֶפְר֗וֹן אֲשֶׁר֙ בַּמַּכְפֵּלָ֔ה אֲשֶׁ֖ר לִפְנֵ֣י מַמְרֵ֑א הַשָּׂדֶה֙ וְהַמְּעָרָ֣ה אֲשֶׁר־בּ֔וֹ וְכׇל־הָעֵץ֙ אֲשֶׁ֣ר בַּשָּׂדֶ֔ה אֲשֶׁ֥ר בְּכׇל־גְּבֻל֖וֹ סָבִֽיב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -11927,7 +11927,7 @@ And after that, Abraham buried Sarah, his wife, in the cave of the field of the 
 [https://torahapp.org/share/book/Genesis/r/23:20](https://torahapp.org/share/book/Genesis/r/23:20)
 
 
-וַיָּ֨קׇם הַשָּׂדֶ֜ה וְהַמְּעָרָ֧ה אֲשֶׁר־בּ֛וֹ לְאַבְרָהָ֖ם לַאֲחֻזַּת־קָ֑בֶר מֵאֵ֖ת בְּנֵי־חֵֽת׃{ס}
+וַיָּ֨קׇם הַשָּׂדֶ֜ה וְהַמְּעָרָ֧ה אֲשֶׁר־בּ֛וֹ לְאַבְרָהָ֖ם לַאֲחֻזַּת־קָ֑בֶר מֵאֵ֖ת בְּנֵי־חֵֽת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12070,7 +12070,7 @@ And Abraham said to him: Take heed unto yourself lest you return my son there.
 [https://torahapp.org/share/book/Genesis/r/24:7](https://torahapp.org/share/book/Genesis/r/24:7)
 
 
-יְהֹוָ֣ה**׀** אֱלֹהֵ֣י הַשָּׁמַ֗יִם אֲשֶׁ֨ר לְקָחַ֜נִי מִבֵּ֣ית אָבִי֮ וּמֵאֶ֣רֶץ מֽוֹלַדְתִּי֒ וַאֲשֶׁ֨ר דִּבֶּר־לִ֜י וַאֲשֶׁ֤ר נִֽשְׁבַּֽע־לִי֙ לֵאמֹ֔ר לְזַ֨רְעֲךָ֔ אֶתֵּ֖ן אֶת־הָאָ֣רֶץ הַזֹּ֑את ה֗וּא יִשְׁלַ֤ח מַלְאָכוֹ֙ לְפָנֶ֔יךָ וְלָקַחְתָּ֥ אִשָּׁ֛ה לִבְנִ֖י מִשָּֽׁם׃
+יְהֹוָ֣ה **׀** אֱלֹהֵ֣י הַשָּׁמַ֗יִם אֲשֶׁ֨ר לְקָחַ֜נִי מִבֵּ֣ית אָבִי֮ וּמֵאֶ֣רֶץ מֽוֹלַדְתִּי֒ וַאֲשֶׁ֨ר דִּבֶּר־לִ֜י וַאֲשֶׁ֤ר נִֽשְׁבַּֽע־לִי֙ לֵאמֹ֔ר לְזַ֨רְעֲךָ֔ אֶתֵּ֖ן אֶת־הָאָ֣רֶץ הַזֹּ֑את ה֗וּא יִשְׁלַ֤ח מַלְאָכוֹ֙ לְפָנֶ֔יךָ וְלָקַחְתָּ֥ אִשָּׁ֛ה לִבְנִ֖י מִשָּֽׁם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12170,7 +12170,7 @@ And he made his camels kneel outside the city by a well of water towards evening
 [https://torahapp.org/share/book/Genesis/r/24:12](https://torahapp.org/share/book/Genesis/r/24:12)
 
 
-וַיֹּאמַ֓ר**׀** יְהֹוָ֗ה אֱלֹהֵי֙ אֲדֹנִ֣י אַבְרָהָ֔ם הַקְרֵה־נָ֥א לְפָנַ֖י הַיּ֑וֹם וַעֲשֵׂה־חֶ֕סֶד עִ֖ם אֲדֹנִ֥י אַבְרָהָֽם׃
+וַיֹּאמַ֓ר **׀** יְהֹוָ֗ה אֱלֹהֵי֙ אֲדֹנִ֣י אַבְרָהָ֔ם הַקְרֵה־נָ֥א לְפָנַ֖י הַיּ֑וֹם וַעֲשֵׂה־חֶ֕סֶד עִ֖ם אֲדֹנִ֥י אַבְרָהָֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -12530,7 +12530,7 @@ And Rivkah had a brother, and his name was Lavan, and Lavan ran to the man outsi
 [https://torahapp.org/share/book/Genesis/r/24:30](https://torahapp.org/share/book/Genesis/r/24:30)
 
 
-וַיְהִ֣י**׀** כִּרְאֹ֣ת אֶת־הַנֶּ֗זֶם וְֽאֶת־הַצְּמִדִים֮ עַל־יְדֵ֣י אֲחֹתוֹ֒ וּכְשׇׁמְע֗וֹ אֶת־דִּבְרֵ֞י רִבְקָ֤ה אֲחֹתוֹ֙ לֵאמֹ֔ר כֹּֽה־דִבֶּ֥ר אֵלַ֖י הָאִ֑ישׁ וַיָּבֹא֙ אֶל־הָאִ֔ישׁ וְהִנֵּ֛ה עֹמֵ֥ד עַל־הַגְּמַלִּ֖ים עַל־הָעָֽיִן׃
+וַיְהִ֣י **׀** כִּרְאֹ֣ת אֶת־הַנֶּ֗זֶם וְֽאֶת־הַצְּמִדִים֮ עַל־יְדֵ֣י אֲחֹתוֹ֒ וּכְשׇׁמְע֗וֹ אֶת־דִּבְרֵ֞י רִבְקָ֤ה אֲחֹתוֹ֙ לֵאמֹ֔ר כֹּֽה־דִבֶּ֥ר אֵלַ֖י הָאִ֑ישׁ וַיָּבֹא֙ אֶל־הָאִ֔ישׁ וְהִנֵּ֛ה עֹמֵ֥ד עַל־הַגְּמַלִּ֖ים עַל־הָעָֽיִן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13270,7 +13270,7 @@ And the bondsman told Isaac all the things that he had done [i.e., all the mirac
 [https://torahapp.org/share/book/Genesis/r/24:67](https://torahapp.org/share/book/Genesis/r/24:67)
 
 
-וַיְבִאֶ֣הָ יִצְחָ֗ק הָאֹ֙הֱלָה֙ שָׂרָ֣ה אִמּ֔וֹ וַיִּקַּ֧ח אֶת־רִבְקָ֛ה וַתְּהִי־ל֥וֹ לְאִשָּׁ֖ה וַיֶּאֱהָבֶ֑הָ וַיִּנָּחֵ֥ם יִצְחָ֖ק אַחֲרֵ֥י אִמּֽוֹ׃{פ}
+וַיְבִאֶ֣הָ יִצְחָ֗ק הָאֹ֙הֱלָה֙ שָׂרָ֣ה אִמּ֔וֹ וַיִּקַּ֧ח אֶת־רִבְקָ֛ה וַתְּהִי־ל֥וֹ לְאִשָּׁ֖ה וַיֶּאֱהָבֶ֑הָ וַיִּנָּחֵ֥ם יִצְחָ֖ק אַחֲרֵ֥י אִמּֽוֹ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13493,7 +13493,7 @@ The field which Abraham bought from the sons of Cheth. There was Abraham buried,
 [https://torahapp.org/share/book/Genesis/r/25:11](https://torahapp.org/share/book/Genesis/r/25:11)
 
 
-וַיְהִ֗י אַחֲרֵי֙ מ֣וֹת אַבְרָהָ֔ם וַיְבָ֥רֶךְ אֱלֹהִ֖ים אֶת־יִצְחָ֣ק בְּנ֑וֹ וַיֵּ֣שֶׁב יִצְחָ֔ק עִם־בְּאֵ֥ר לַחַ֖י רֹאִֽי׃{פ}
+וַיְהִ֗י אַחֲרֵי֙ מ֣וֹת אַבְרָהָ֔ם וַיְבָ֥רֶךְ אֱלֹהִ֖ים אֶת־יִצְחָ֣ק בְּנ֑וֹ וַיֵּ֣שֶׁב יִצְחָ֔ק עִם־בְּאֵ֥ר לַחַ֖י רֹאִֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13633,7 +13633,7 @@ And these are the years of the life of Ishmael: a hundred years, and thirty year
 [https://torahapp.org/share/book/Genesis/r/25:18](https://torahapp.org/share/book/Genesis/r/25:18)
 
 
-וַיִּשְׁכְּנ֨וּ מֵֽחֲוִילָ֜ה עַד־שׁ֗וּר אֲשֶׁר֙ עַל־פְּנֵ֣י מִצְרַ֔יִם בֹּאֲכָ֖ה אַשּׁ֑וּרָה עַל־פְּנֵ֥י כׇל־אֶחָ֖יו נָפָֽל׃{פ}
+וַיִּשְׁכְּנ֨וּ מֵֽחֲוִילָ֜ה עַד־שׁ֗וּר אֲשֶׁר֙ עַל־פְּנֵ֣י מִצְרַ֔יִם בֹּאֲכָ֖ה אַשּׁ֑וּרָה עַל־פְּנֵ֥י כׇל־אֶחָ֖יו נָפָֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -13953,7 +13953,7 @@ And Jacob said: Swear to me as the day [is clear]. And he swore to him, and he s
 [https://torahapp.org/share/book/Genesis/r/25:34](https://torahapp.org/share/book/Genesis/r/25:34)
 
 
-וְיַעֲקֹ֞ב נָתַ֣ן לְעֵשָׂ֗ו לֶ֚חֶם וּנְזִ֣יד עֲדָשִׁ֔ים וַיֹּ֣אכַל וַיֵּ֔שְׁתְּ וַיָּ֖קׇם וַיֵּלַ֑ךְ וַיִּ֥בֶז עֵשָׂ֖ו אֶת־הַבְּכֹרָֽה׃{פ}
+וְיַעֲקֹ֞ב נָתַ֣ן לְעֵשָׂ֗ו לֶ֚חֶם וּנְזִ֣יד עֲדָשִׁ֔ים וַיֹּ֣אכַל וַיֵּ֔שְׁתְּ וַיָּ֖קׇם וַיֵּלַ֑ךְ וַיִּ֥בֶז עֵשָׂ֖ו אֶת־הַבְּכֹרָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14316,7 +14316,7 @@ And Isaac went thence, and he camped in the valley of Gerar, and he dwelt there.
 [https://torahapp.org/share/book/Genesis/r/26:18](https://torahapp.org/share/book/Genesis/r/26:18)
 
 
-וַיָּ֨שׇׁב יִצְחָ֜ק וַיַּחְפֹּ֣ר**׀** אֶת־בְּאֵרֹ֣ת הַמַּ֗יִם אֲשֶׁ֤ר חָֽפְרוּ֙ בִּימֵי֙ אַבְרָהָ֣ם אָבִ֔יו וַיְסַתְּמ֣וּם פְּלִשְׁתִּ֔ים אַחֲרֵ֖י מ֣וֹת אַבְרָהָ֑ם וַיִּקְרָ֤א לָהֶן֙ שֵׁמ֔וֹת כַּשֵּׁמֹ֕ת אֲשֶׁר־קָרָ֥א לָהֶ֖ן אָבִֽיו׃
+וַיָּ֨שׇׁב יִצְחָ֜ק וַיַּחְפֹּ֣ר **׀** אֶת־בְּאֵרֹ֣ת הַמַּ֗יִם אֲשֶׁ֤ר חָֽפְרוּ֙ בִּימֵי֙ אַבְרָהָ֣ם אָבִ֔יו וַיְסַתְּמ֣וּם פְּלִשְׁתִּ֔ים אַחֲרֵ֖י מ֣וֹת אַבְרָהָ֑ם וַיִּקְרָ֤א לָהֶן֙ שֵׁמ֔וֹת כַּשֵּׁמֹ֕ת אֲשֶׁר־קָרָ֥א לָהֶ֖ן אָבִֽיו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14516,7 +14516,7 @@ And Isaac said to them: Why have you come to me when you hate me and you sent me
 [https://torahapp.org/share/book/Genesis/r/26:28](https://torahapp.org/share/book/Genesis/r/26:28)
 
 
-וַיֹּאמְר֗וּ רָא֣וֹ רָאִ֘ינוּ֮ כִּֽי־הָיָ֣ה יְהֹוָ֣ה׀עִמָּךְ֒ וַנֹּ֗אמֶר תְּהִ֨י נָ֥א אָלָ֛ה בֵּינוֹתֵ֖ינוּ בֵּינֵ֣ינוּ וּבֵינֶ֑ךָ וְנִכְרְתָ֥ה בְרִ֖ית עִמָּֽךְ׃
+וַיֹּאמְר֗וּ רָא֣וֹ רָאִ֘ינוּ֮ כִּֽי־הָיָ֣ה יְהֹוָ֣ה ׀ עִמָּךְ֒ וַנֹּ֗אמֶר תְּהִ֨י נָ֥א אָלָ֛ה בֵּינוֹתֵ֖ינוּ בֵּינֵ֣ינוּ וּבֵינֶ֑ךָ וְנִכְרְתָ֥ה בְרִ֖ית עִמָּֽךְ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14596,7 +14596,7 @@ And they arose early in the morning, and they swore to each other, and Isaac sen
 [https://torahapp.org/share/book/Genesis/r/26:32](https://torahapp.org/share/book/Genesis/r/26:32)
 
 
-וַיְהִ֣י**׀** בַּיּ֣וֹם הַה֗וּא וַיָּבֹ֙אוּ֙ עַבְדֵ֣י יִצְחָ֔ק וַיַּגִּ֣דוּ ל֔וֹ עַל־אֹד֥וֹת הַבְּאֵ֖ר אֲשֶׁ֣ר חָפָ֑רוּ וַיֹּ֥אמְרוּ ל֖וֹ מָצָ֥אנוּ מָֽיִם׃
+וַיְהִ֣י **׀** בַּיּ֣וֹם הַה֗וּא וַיָּבֹ֙אוּ֙ עַבְדֵ֣י יִצְחָ֔ק וַיַּגִּ֣דוּ ל֔וֹ עַל־אֹד֥וֹת הַבְּאֵ֖ר אֲשֶׁ֣ר חָפָ֑רוּ וַיֹּ֥אמְרוּ ל֖וֹ מָצָ֥אנוּ מָֽיִם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14616,7 +14616,7 @@ And it was on that day that the servants of Isaac came and told him about the we
 [https://torahapp.org/share/book/Genesis/r/26:33](https://torahapp.org/share/book/Genesis/r/26:33)
 
 
-וַיִּקְרָ֥א אֹתָ֖הּ שִׁבְעָ֑ה עַל־כֵּ֤ן שֵׁם־הָעִיר֙ בְּאֵ֣ר שֶׁ֔בַע עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{ס}
+וַיִּקְרָ֥א אֹתָ֖הּ שִׁבְעָ֑ה עַל־כֵּ֤ן שֵׁם־הָעִיר֙ בְּאֵ֣ר שֶׁ֔בַע עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14656,7 +14656,7 @@ And when Esau was forty years, he took as a wife Yehudith, the daughter of Be'er
 [https://torahapp.org/share/book/Genesis/r/26:35](https://torahapp.org/share/book/Genesis/r/26:35)
 
 
-וַתִּהְיֶ֖יןָ מֹ֣רַת ר֑וּחַ לְיִצְחָ֖ק וּלְרִבְקָֽה׃{ס}
+וַתִּהְיֶ֖יןָ מֹ֣רַת ר֑וּחַ לְיִצְחָ֖ק וּלְרִבְקָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -14679,7 +14679,7 @@ And they were a vexation of spirit to Isaac and to Rivkah [in that they served i
 [https://torahapp.org/share/book/Genesis/r/27:1](https://torahapp.org/share/book/Genesis/r/27:1)
 
 
-וַֽיְהִי֙ כִּֽי־זָקֵ֣ן יִצְחָ֔ק וַתִּכְהֶ֥יןָ עֵינָ֖יו מֵרְאֹ֑ת וַיִּקְרָ֞א אֶת־עֵשָׂ֣ו**׀** בְּנ֣וֹ הַגָּדֹ֗ל וַיֹּ֤אמֶר אֵלָיו֙ בְּנִ֔י וַיֹּ֥אמֶר אֵלָ֖יו הִנֵּֽנִי׃
+וַֽיְהִי֙ כִּֽי־זָקֵ֣ן יִצְחָ֔ק וַתִּכְהֶ֥יןָ עֵינָ֖יו מֵרְאֹ֑ת וַיִּקְרָ֞א אֶת־עֵשָׂ֣ו **׀** בְּנ֣וֹ הַגָּדֹ֗ל וַיֹּ֤אמֶר אֵלָיו֙ בְּנִ֔י וַיֹּ֥אמֶר אֵלָ֖יו הִנֵּֽנִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -15762,7 +15762,7 @@ And Esau saw that the daughters of Canaan were evil in the eyes of Isaac his fat
 [https://torahapp.org/share/book/Genesis/r/28:9](https://torahapp.org/share/book/Genesis/r/28:9)
 
 
-וַיֵּ֥לֶךְ עֵשָׂ֖ו אֶל־יִשְׁמָעֵ֑אל וַיִּקַּ֡ח אֶֽת־מָחֲלַ֣ת**׀** בַּת־יִשְׁמָעֵ֨אל בֶּן־אַבְרָהָ֜ם אֲח֧וֹת נְבָי֛וֹת עַל־נָשָׁ֖יו ל֥וֹ לְאִשָּֽׁה׃{ס}
+וַיֵּ֥לֶךְ עֵשָׂ֖ו אֶל־יִשְׁמָעֵ֑אל וַיִּקַּ֡ח אֶֽת־מָחֲלַ֣ת **׀** בַּת־יִשְׁמָעֵ֨אל בֶּן־אַבְרָהָ֜ם אֲח֧וֹת נְבָי֛וֹת עַל־נָשָׁ֖יו ל֥וֹ לְאִשָּֽׁה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16205,7 +16205,7 @@ And they said: We will not be able to do so until all the flocks are gathered an
 [https://torahapp.org/share/book/Genesis/r/29:9](https://torahapp.org/share/book/Genesis/r/29:9)
 
 
-עוֹדֶ֖נּוּ מְדַבֵּ֣ר עִמָּ֑ם וְרָחֵ֣ל**׀** בָּ֗אָה עִם־הַצֹּאן֙ אֲשֶׁ֣ר לְאָבִ֔יהָ כִּ֥י רֹעָ֖ה הִֽוא׃
+עוֹדֶ֖נּוּ מְדַבֵּ֣ר עִמָּ֑ם וְרָחֵ֣ל **׀** בָּ֗אָה עִם־הַצֹּאן֙ אֲשֶׁ֣ר לְאָבִ֔יהָ כִּ֥י רֹעָ֖ה הִֽוא׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16285,7 +16285,7 @@ And Jacob told Rachel that he was her father's kin and Rivkah's son, and she ran
 [https://torahapp.org/share/book/Genesis/r/29:13](https://torahapp.org/share/book/Genesis/r/29:13)
 
 
-וַיְהִי֩ כִשְׁמֹ֨עַ לָבָ֜ן אֶת־שֵׁ֣מַע**׀** יַעֲקֹ֣ב בֶּן־אֲחֹת֗וֹ וַיָּ֤רׇץ לִקְרָאתוֹ֙ וַיְחַבֶּק־לוֹ֙ וַיְנַשֶּׁק־ל֔וֹ וַיְבִיאֵ֖הוּ אֶל־בֵּית֑וֹ וַיְסַפֵּ֣ר לְלָבָ֔ן אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
+וַיְהִי֩ כִשְׁמֹ֨עַ לָבָ֜ן אֶת־שֵׁ֣מַע **׀** יַעֲקֹ֣ב בֶּן־אֲחֹת֗וֹ וַיָּ֤רׇץ לִקְרָאתוֹ֙ וַיְחַבֶּק־לוֹ֙ וַיְנַשֶּׁק־ל֔וֹ וַיְבִיאֵ֖הוּ אֶל־בֵּית֑וֹ וַיְסַפֵּ֣ר לְלָבָ֔ן אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -16888,7 +16888,7 @@ And she conceived again, and Bilhah, Rachel's handmaid, bore a second son to Jac
 [https://torahapp.org/share/book/Genesis/r/30:8](https://torahapp.org/share/book/Genesis/r/30:8)
 
 
-וַתֹּ֣אמֶר רָחֵ֗ל נַפְתּוּלֵ֨י אֱלֹהִ֧ים׀נִפְתַּ֛לְתִּי עִם־אֲחֹתִ֖י גַּם־יָכֹ֑לְתִּי וַתִּקְרָ֥א שְׁמ֖וֹ נַפְתָּלִֽי׃
+וַתֹּ֣אמֶר רָחֵ֗ל נַפְתּוּלֵ֨י אֱלֹהִ֧ים ׀ נִפְתַּ֛לְתִּי עִם־אֲחֹתִ֖י גַּם־יָכֹ֑לְתִּי וַתִּקְרָ֥א שְׁמ֖וֹ נַפְתָּלִֽי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17128,7 +17128,7 @@ And Leah conceived again, and she bore a sixth son to Jacob.
 [https://torahapp.org/share/book/Genesis/r/30:20](https://torahapp.org/share/book/Genesis/r/30:20)
 
 
-וַתֹּ֣אמֶר לֵאָ֗ה זְבָדַ֨נִי אֱלֹהִ֥ים׀אֹתִי֮ זֵ֣בֶד טוֹב֒ הַפַּ֙עַם֙ יִזְבְּלֵ֣נִי אִישִׁ֔י כִּֽי־יָלַ֥דְתִּי ל֖וֹ שִׁשָּׁ֣ה בָנִ֑ים וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ זְבֻלֽוּן׃
+וַתֹּ֣אמֶר לֵאָ֗ה זְבָדַ֨נִי אֱלֹהִ֥ים ׀ אֹתִי֮ זֵ֣בֶד טוֹב֒ הַפַּ֙עַם֙ יִזְבְּלֵ֣נִי אִישִׁ֔י כִּֽי־יָלַ֥דְתִּי ל֖וֹ שִׁשָּׁ֣ה בָנִ֑ים וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ זְבֻלֽוּן׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -17368,7 +17368,7 @@ And he said: What shall I give you? And Jacob said: You will not give me anythin
 [https://torahapp.org/share/book/Genesis/r/30:32](https://torahapp.org/share/book/Genesis/r/30:32)
 
 
-אֶֽעֱבֹ֨ר בְּכׇל־צֹֽאנְךָ֜ הַיּ֗וֹם הָסֵ֨ר מִשָּׁ֜ם כׇּל־שֶׂ֣ה**׀** נָקֹ֣ד וְטָל֗וּא וְכׇל־שֶׂה־חוּם֙ בַּכְּשָׂבִ֔ים וְטָל֥וּא וְנָקֹ֖ד בָּעִזִּ֑ים וְהָיָ֖ה שְׂכָרִֽי׃
+אֶֽעֱבֹ֨ר בְּכׇל־צֹֽאנְךָ֜ הַיּ֗וֹם הָסֵ֨ר מִשָּׁ֜ם כׇּל־שֶׂ֣ה **׀** נָקֹ֣ד וְטָל֗וּא וְכׇל־שֶׂה־חוּם֙ בַּכְּשָׂבִ֔ים וְטָל֥וּא וְנָקֹ֖ד בָּעִזִּ֑ים וְהָיָ֖ה שְׂכָרִֽי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18171,7 +18171,7 @@ And you did not allow me to kiss my sons and my daughters. You have now done foo
 [https://torahapp.org/share/book/Genesis/r/31:29](https://torahapp.org/share/book/Genesis/r/31:29)
 
 
-יֶשׁ־לְאֵ֣ל יָדִ֔י לַעֲשׂ֥וֹת עִמָּכֶ֖ם רָ֑ע וֵֽאלֹהֵ֨י אֲבִיכֶ֜ם אֶ֣מֶשׁ**׀** אָמַ֧ר אֵלַ֣י לֵאמֹ֗ר הִשָּׁ֧מֶר לְךָ֛ מִדַּבֵּ֥ר עִֽם־יַעֲקֹ֖ב מִטּ֥וֹב עַד־רָֽע׃
+יֶשׁ־לְאֵ֣ל יָדִ֔י לַעֲשׂ֥וֹת עִמָּכֶ֖ם רָ֑ע וֵֽאלֹהֵ֨י אֲבִיכֶ֜ם אֶ֣מֶשׁ **׀** אָמַ֧ר אֵלַ֣י לֵאמֹ֗ר הִשָּׁ֧מֶר לְךָ֛ מִדַּבֵּ֥ר עִֽם־יַעֲקֹ֖ב מִטּ֥וֹב עַד־רָֽע׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18251,7 +18251,7 @@ With whomever you find your gods, let him not live [(for which reason Rachel die
 [https://torahapp.org/share/book/Genesis/r/31:33](https://torahapp.org/share/book/Genesis/r/31:33)
 
 
-וַיָּבֹ֨א לָבָ֜ן בְּאֹ֥הֶל יַעֲקֹ֣ב**׀** וּבְאֹ֣הֶל לֵאָ֗ה וּבְאֹ֛הֶל שְׁתֵּ֥י הָאֲמָהֹ֖ת וְלֹ֣א מָצָ֑א וַיֵּצֵא֙ מֵאֹ֣הֶל לֵאָ֔ה וַיָּבֹ֖א בְּאֹ֥הֶל רָחֵֽל׃
+וַיָּבֹ֨א לָבָ֜ן בְּאֹ֥הֶל יַעֲקֹ֣ב **׀** וּבְאֹ֣הֶל לֵאָ֗ה וּבְאֹ֛הֶל שְׁתֵּ֥י הָאֲמָהֹ֖ת וְלֹ֣א מָצָ֑א וַיֵּצֵא֙ מֵאֹ֣הֶל לֵאָ֔ה וַיָּבֹ֖א בְּאֹ֥הֶל רָחֵֽל׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18611,7 +18611,7 @@ If you afflict my daughters [by withholding their conjugal times] and if you tak
 [https://torahapp.org/share/book/Genesis/r/31:51](https://torahapp.org/share/book/Genesis/r/31:51)
 
 
-וַיֹּ֥אמֶר לָבָ֖ן לְיַעֲקֹ֑ב הִנֵּ֣ה**׀** הַגַּ֣ל הַזֶּ֗ה וְהִנֵּה֙ הַמַּצֵּבָ֔ה אֲשֶׁ֥ר יָרִ֖יתִי בֵּינִ֥י וּבֵינֶֽךָ׃
+וַיֹּ֥אמֶר לָבָ֖ן לְיַעֲקֹ֑ב הִנֵּ֣ה **׀** הַגַּ֣ל הַזֶּ֗ה וְהִנֵּה֙ הַמַּצֵּבָ֔ה אֲשֶׁ֥ר יָרִ֖יתִי בֵּינִ֥י וּבֵינֶֽךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -18734,7 +18734,7 @@ And Jacob went on his way, and angels of G d [from Eretz Yisrael] met him [to ac
 [https://torahapp.org/share/book/Genesis/r/32:3](https://torahapp.org/share/book/Genesis/r/32:3)
 
 
-וַיֹּ֤אמֶר יַעֲקֹב֙ כַּאֲשֶׁ֣ר רָאָ֔ם מַחֲנֵ֥ה אֱלֹהִ֖ים זֶ֑ה וַיִּקְרָ֛א שֵֽׁם־הַמָּק֥וֹם הַה֖וּא מַֽחֲנָֽיִם׃{פ}
+וַיֹּ֤אמֶר יַעֲקֹב֙ כַּאֲשֶׁ֣ר רָאָ֔ם מַחֲנֵ֥ה אֱלֹהִ֖ים זֶ֑ה וַיִּקְרָ֛א שֵֽׁם־הַמָּק֥וֹם הַה֖וּא מַֽחֲנָֽיִם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19134,7 +19134,7 @@ And the present passed before him, and he slept that night in the camp.
 [https://torahapp.org/share/book/Genesis/r/32:23](https://torahapp.org/share/book/Genesis/r/32:23)
 
 
-וַיָּ֣קׇם**׀** בַּלַּ֣יְלָה ה֗וּא וַיִּקַּ֞ח אֶת־שְׁתֵּ֤י נָשָׁיו֙ וְאֶת־שְׁתֵּ֣י שִׁפְחֹתָ֔יו וְאֶת־אַחַ֥ד עָשָׂ֖ר יְלָדָ֑יו וַֽיַּעֲבֹ֔ר אֵ֖ת מַעֲבַ֥ר יַבֹּֽק׃
+וַיָּ֣קׇם **׀** בַּלַּ֣יְלָה ה֗וּא וַיִּקַּ֞ח אֶת־שְׁתֵּ֤י נָשָׁיו֙ וְאֶת־שְׁתֵּ֣י שִׁפְחֹתָ֔יו וְאֶת־אַחַ֥ד עָשָׂ֖ר יְלָדָ֑יו וַֽיַּעֲבֹ֔ר אֵ֖ת מַעֲבַ֥ר יַבֹּֽק׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19677,7 +19677,7 @@ And Esau [alone] returned on that day on his way to Seir, [having been abandoned
 [https://torahapp.org/share/book/Genesis/r/33:17](https://torahapp.org/share/book/Genesis/r/33:17)
 
 
-וְיַעֲקֹב֙ נָסַ֣ע סֻכֹּ֔תָה וַיִּ֥בֶן ל֖וֹ בָּ֑יִת וּלְמִקְנֵ֙הוּ֙ עָשָׂ֣ה סֻכֹּ֔ת עַל־כֵּ֛ן קָרָ֥א שֵׁם־הַמָּק֖וֹם סֻכּֽוֹת׃{ס}
+וְיַעֲקֹב֙ נָסַ֣ע סֻכֹּ֔תָה וַיִּ֥בֶן ל֖וֹ בָּ֑יִת וּלְמִקְנֵ֙הוּ֙ עָשָׂ֣ה סֻכֹּ֔ת עַל־כֵּ֛ן קָרָ֥א שֵׁם־הַמָּק֖וֹם סֻכּֽוֹת׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -19737,7 +19737,7 @@ And he bought the part of the field where he had pitched his tent from the sons 
 [https://torahapp.org/share/book/Genesis/r/33:20](https://torahapp.org/share/book/Genesis/r/33:20)
 
 
-וַיַּצֶּב־שָׁ֖ם מִזְבֵּ֑חַ וַיִּ֨קְרָא־ל֔וֹ אֵ֖ל אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{ס}
+וַיַּצֶּב־שָׁ֖ם מִזְבֵּ֑חַ וַיִּ֨קְרָא־ל֔וֹ אֵ֖ל אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20360,7 +20360,7 @@ And Jacob said to Shimon and to Levi: You have sullied me, to make me odious wit
 [https://torahapp.org/share/book/Genesis/r/34:31](https://torahapp.org/share/book/Genesis/r/34:31)
 
 
-וַיֹּאמְר֑וּ הַכְזוֹנָ֕ה יַעֲשֶׂ֖ה אֶת־אֲחוֹתֵֽנוּ׃{פ}
+וַיֹּאמְר֑וּ הַכְזוֹנָ֕ה יַעֲשֶׂ֖ה אֶת־אֲחוֹתֵֽנוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20463,7 +20463,7 @@ And they gave to Jacob all the strange gods which were in their hands and the ri
 [https://torahapp.org/share/book/Genesis/r/35:5](https://torahapp.org/share/book/Genesis/r/35:5)
 
 
-וַיִּסָּ֑עוּ וַיְהִ֣י**׀** חִתַּ֣ת אֱלֹהִ֗ים עַל־הֶֽעָרִים֙ אֲשֶׁר֙ סְבִיב֣וֹתֵיהֶ֔ם וְלֹ֣א רָֽדְפ֔וּ אַחֲרֵ֖י בְּנֵ֥י יַעֲקֹֽב׃
+וַיִּסָּ֑עוּ וַיְהִ֣י **׀** חִתַּ֣ת אֱלֹהִ֗ים עַל־הֶֽעָרִים֙ אֲשֶׁר֙ סְבִיב֣וֹתֵיהֶ֔ם וְלֹ֣א רָֽדְפ֔וּ אַחֲרֵ֖י בְּנֵ֥י יַעֲקֹֽב׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20523,7 +20523,7 @@ And he built an altar there, and he called the place "The Almighty is in Bethel"
 [https://torahapp.org/share/book/Genesis/r/35:8](https://torahapp.org/share/book/Genesis/r/35:8)
 
 
-וַתָּ֤מׇת דְּבֹרָה֙ מֵינֶ֣קֶת רִבְקָ֔ה וַתִּקָּבֵ֛ר מִתַּ֥חַת לְבֵֽית־אֵ֖ל תַּ֣חַת הָֽאַלּ֑וֹן וַיִּקְרָ֥א שְׁמ֖וֹ אַלּ֥וֹן בָּכֽוּת׃{פ}
+וַתָּ֤מׇת דְּבֹרָה֙ מֵינֶ֣קֶת רִבְקָ֔ה וַתִּקָּבֵ֛ר מִתַּ֥חַת לְבֵֽית־אֵ֖ל תַּ֣חַת הָֽאַלּ֑וֹן וַיִּקְרָ֥א שְׁמ֖וֹ אַלּ֥וֹן בָּכֽוּת׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -20803,7 +20803,7 @@ And Israel journeyed and he pitched his tent beyond Migdal Eder.
 [https://torahapp.org/share/book/Genesis/r/35:22](https://torahapp.org/share/book/Genesis/r/35:22)
 
 
-וַיְהִ֗י בִּשְׁכֹּ֤ן יִשְׂרָאֵל֙ בָּאָ֣רֶץ הַהִ֔וא וַיֵּ֣לֶךְ רְאוּבֵ֗֔ן וַיִּשְׁכַּ֕ב֙ אֶת־בִּלְהָ֖ה֙ פִּילֶ֣גֶשׁ אָבִ֑֔יו וַיִּשְׁמַ֖ע יִשְׂרָאֵ֑͏ֽל׃{פ}
+וַיְהִ֗י בִּשְׁכֹּ֤ן יִשְׂרָאֵל֙ בָּאָ֣רֶץ הַהִ֔וא וַיֵּ֣לֶךְ רְאוּבֵ֗֔ן וַיִּשְׁכַּ֕ב֙ אֶת־בִּלְהָ֖ה֙ פִּילֶ֣גֶשׁ אָבִ֑֔יו וַיִּשְׁמַ֖ע יִשְׂרָאֵ֑͏ֽל׃ {פ}
 וַיִּֽהְי֥וּ בְנֵֽי־יַעֲקֹ֖ב שְׁנֵ֥ים עָשָֽׂר׃
 
 
@@ -20944,7 +20944,7 @@ And the days of Isaac were a hundred and eighty years.
 [https://torahapp.org/share/book/Genesis/r/35:29](https://torahapp.org/share/book/Genesis/r/35:29)
 
 
-וַיִּגְוַ֨ע יִצְחָ֤ק וַיָּ֙מׇת֙ וַיֵּאָ֣סֶף אֶל־עַמָּ֔יו זָקֵ֖ן וּשְׂבַ֣ע יָמִ֑ים וַיִּקְבְּר֣וּ אֹת֔וֹ עֵשָׂ֥ו וְיַעֲקֹ֖ב בָּנָֽיו׃{פ}
+וַיִּגְוַ֨ע יִצְחָ֤ק וַיָּ֙מׇת֙ וַיֵּאָ֣סֶף אֶל־עַמָּ֔יו זָקֵ֖ן וּשְׂבַ֣ע יָמִ֑ים וַיִּקְבְּר֣וּ אֹת֔וֹ עֵשָׂ֥ו וְיַעֲקֹ֖ב בָּנָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21187,7 +21187,7 @@ And the sons of Elifaz were Teman, Omar, Tz'fo, Ga'atam, and Kenaz.
 [https://torahapp.org/share/book/Genesis/r/36:12](https://torahapp.org/share/book/Genesis/r/36:12)
 
 
-וְתִמְנַ֣ע**׀** הָיְתָ֣ה פִילֶ֗גֶשׁ לֶֽאֱלִיפַז֙ בֶּן־עֵשָׂ֔ו וַתֵּ֥לֶד לֶאֱלִיפַ֖ז אֶת־עֲמָלֵ֑ק אֵ֕לֶּה בְּנֵ֥י עָדָ֖ה אֵ֥שֶׁת עֵשָֽׂו׃
+וְתִמְנַ֣ע **׀** הָיְתָ֣ה פִילֶ֗גֶשׁ לֶֽאֱלִיפַז֙ בֶּן־עֵשָׂ֔ו וַתֵּ֥לֶד לֶאֱלִיפַ֖ז אֶת־עֲמָלֵ֑ק אֵ֕לֶּה בְּנֵ֥י עָדָ֖ה אֵ֥שֶׁת עֵשָֽׂו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21327,7 +21327,7 @@ And these are the sons of Ahalivamah the wife of Esau: Chief Yeush, Chief Ya'ala
 [https://torahapp.org/share/book/Genesis/r/36:19](https://torahapp.org/share/book/Genesis/r/36:19)
 
 
-אֵ֧לֶּה בְנֵי־עֵשָׂ֛ו וְאֵ֥לֶּה אַלּוּפֵיהֶ֖ם ה֥וּא אֱדֽוֹם׃{ס}
+אֵ֧לֶּה בְנֵי־עֵשָׂ֛ו וְאֵ֥לֶּה אַלּוּפֵיהֶ֖ם ה֥וּא אֱדֽוֹם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21547,7 +21547,7 @@ These are the chiefs of the Chori: Chief Lotan, Chief Shoval, Chief Tzivon, Chie
 [https://torahapp.org/share/book/Genesis/r/36:30](https://torahapp.org/share/book/Genesis/r/36:30)
 
 
-אַלּ֥וּף דִּשֹׁ֛ן אַלּ֥וּף אֵ֖צֶר אַלּ֣וּף דִּישָׁ֑ן אֵ֣לֶּה אַלּוּפֵ֧י הַחֹרִ֛י לְאַלֻּפֵיהֶ֖ם בְּאֶ֥רֶץ שֵׂעִֽיר׃{פ}
+אַלּ֥וּף דִּשֹׁ֛ן אַלּ֥וּף אֵ֖צֶר אַלּ֣וּף דִּישָׁ֑ן אֵ֣לֶּה אַלּוּפֵ֧י הַחֹרִ֛י לְאַלֻּפֵיהֶ֖ם בְּאֶ֥רֶץ שֵׂעִֽיר׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21807,7 +21807,7 @@ Chief Kenaz, Chief Teman, Chief Mivtzar.
 [https://torahapp.org/share/book/Genesis/r/36:43](https://torahapp.org/share/book/Genesis/r/36:43)
 
 
-אַלּ֥וּף מַגְדִּיאֵ֖ל אַלּ֣וּף עִירָ֑ם אֵ֣לֶּה**׀** אַלּוּפֵ֣י אֱד֗וֹם לְמֹֽשְׁבֹתָם֙ בְּאֶ֣רֶץ אֲחֻזָּתָ֔ם ה֥וּא עֵשָׂ֖ו אֲבִ֥י אֱדֽוֹם׃{פ}
+אַלּ֥וּף מַגְדִּיאֵ֖ל אַלּ֣וּף עִירָ֑ם אֵ֣לֶּה **׀** אַלּוּפֵ֣י אֱד֗וֹם לְמֹֽשְׁבֹתָם֙ בְּאֶ֣רֶץ אֲחֻזָּתָ֔ם ה֥וּא עֵשָׂ֖ו אֲבִ֥י אֱדֽוֹם׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -21850,7 +21850,7 @@ And Jacob dwelt in the land of his father's sojournings, in the land of Canaan.
 [https://torahapp.org/share/book/Genesis/r/37:2](https://torahapp.org/share/book/Genesis/r/37:2)
 
 
-אֵ֣לֶּה**׀** תֹּלְד֣וֹת יַעֲקֹ֗ב יוֹסֵ֞ף בֶּן־שְׁבַֽע־עֶשְׂרֵ֤ה שָׁנָה֙ הָיָ֨ה רֹעֶ֤ה אֶת־אֶחָיו֙ בַּצֹּ֔אן וְה֣וּא נַ֗עַר אֶת־בְּנֵ֥י בִלְהָ֛ה וְאֶת־בְּנֵ֥י זִלְפָּ֖ה נְשֵׁ֣י אָבִ֑יו וַיָּבֵ֥א יוֹסֵ֛ף אֶת־דִּבָּתָ֥ם רָעָ֖ה אֶל־אֲבִיהֶֽם׃
+אֵ֣לֶּה **׀** תֹּלְד֣וֹת יַעֲקֹ֗ב יוֹסֵ֞ף בֶּן־שְׁבַֽע־עֶשְׂרֵ֤ה שָׁנָה֙ הָיָ֨ה רֹעֶ֤ה אֶת־אֶחָיו֙ בַּצֹּ֔אן וְה֣וּא נַ֗עַר אֶת־בְּנֵ֥י בִלְהָ֛ה וְאֶת־בְּנֵ֥י זִלְפָּ֖ה נְשֵׁ֣י אָבִ֑יו וַיָּבֵ֥א יוֹסֵ֛ף אֶת־דִּבָּתָ֥ם רָעָ֖ה אֶל־אֲבִיהֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22210,7 +22210,7 @@ And each said to the other: Behold, this dreamer of dreams is coming.
 [https://torahapp.org/share/book/Genesis/r/37:20](https://torahapp.org/share/book/Genesis/r/37:20)
 
 
-וְעַתָּ֣ה**׀** לְכ֣וּ וְנַֽהַרְגֵ֗הוּ וְנַשְׁלִכֵ֙הוּ֙ בְּאַחַ֣ד הַבֹּר֔וֹת וְאָמַ֕רְנוּ חַיָּ֥ה רָעָ֖ה אֲכָלָ֑תְהוּ וְנִרְאֶ֕ה מַה־יִּהְי֖וּ חֲלֹמֹתָֽיו׃
+וְעַתָּ֣ה **׀** לְכ֣וּ וְנַֽהַרְגֵ֗הוּ וְנַשְׁלִכֵ֙הוּ֙ בְּאַחַ֣ד הַבֹּר֔וֹת וְאָמַ֕רְנוּ חַיָּ֥ה רָעָ֖ה אֲכָלָ֑תְהוּ וְנִרְאֶ֕ה מַה־יִּהְי֖וּ חֲלֹמֹתָֽיו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22250,7 +22250,7 @@ And Reuven heard and he rescued him from their hand, saying: Let us not strike h
 [https://torahapp.org/share/book/Genesis/r/37:22](https://torahapp.org/share/book/Genesis/r/37:22)
 
 
-וַיֹּ֨אמֶר אֲלֵהֶ֣ם׀רְאוּבֵן֮ אַל־תִּשְׁפְּכוּ־דָם֒ הַשְׁלִ֣יכוּ אֹת֗וֹ אֶל־הַבּ֤וֹר הַזֶּה֙ אֲשֶׁ֣ר בַּמִּדְבָּ֔ר וְיָ֖ד אַל־תִּשְׁלְחוּ־ב֑וֹ לְמַ֗עַן הַצִּ֤יל אֹתוֹ֙ מִיָּדָ֔ם לַהֲשִׁיב֖וֹ אֶל־אָבִֽיו׃
+וַיֹּ֨אמֶר אֲלֵהֶ֣ם ׀ רְאוּבֵן֮ אַל־תִּשְׁפְּכוּ־דָם֒ הַשְׁלִ֣יכוּ אֹת֗וֹ אֶל־הַבּ֤וֹר הַזֶּה֙ אֲשֶׁ֣ר בַּמִּדְבָּ֔ר וְיָ֖ד אַל־תִּשְׁלְחוּ־ב֑וֹ לְמַ֗עַן הַצִּ֤יל אֹתוֹ֙ מִיָּדָ֔ם לַהֲשִׁיב֖וֹ אֶל־אָבִֽיו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -22530,7 +22530,7 @@ And all his sons and all his daughters arose to console him [(one view: a twin g
 [https://torahapp.org/share/book/Genesis/r/37:36](https://torahapp.org/share/book/Genesis/r/37:36)
 
 
-וְהַ֨מְּדָנִ֔ים מָכְר֥וּ אֹת֖וֹ אֶל־מִצְרָ֑יִם לְפֽוֹטִיפַר֙ סְרִ֣יס פַּרְעֹ֔ה שַׂ֖ר הַטַּבָּחִֽים׃{פ}
+וְהַ֨מְּדָנִ֔ים מָכְר֥וּ אֹת֖וֹ אֶל־מִצְרָ֑יִם לְפֽוֹטִיפַר֙ סְרִ֣יס פַּרְעֹ֔ה שַׂ֖ר הַטַּבָּחִֽים׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23013,7 +23013,7 @@ And Judah said: Let her take it [what she had], lest we be put to shame [i.e., e
 [https://torahapp.org/share/book/Genesis/r/38:24](https://torahapp.org/share/book/Genesis/r/38:24)
 
 
-וַיְהִ֣י**׀** כְּמִשְׁלֹ֣שׁ חֳדָשִׁ֗ים וַיֻּגַּ֨ד לִֽיהוּדָ֤ה לֵאמֹר֙ זָֽנְתָה֙ תָּמָ֣ר כַּלָּתֶ֔ךָ וְגַ֛ם הִנֵּ֥ה הָרָ֖ה לִזְנוּנִ֑ים וַיֹּ֣אמֶר יְהוּדָ֔ה הוֹצִיא֖וּהָ וְתִשָּׂרֵֽף׃
+וַיְהִ֣י **׀** כְּמִשְׁלֹ֣שׁ חֳדָשִׁ֗ים וַיֻּגַּ֨ד לִֽיהוּדָ֤ה לֵאמֹר֙ זָֽנְתָה֙ תָּמָ֣ר כַּלָּתֶ֔ךָ וְגַ֛ם הִנֵּ֥ה הָרָ֖ה לִזְנוּנִ֑ים וַיֹּ֣אמֶר יְהוּדָ֔ה הוֹצִיא֖וּהָ וְתִשָּׂרֵֽף׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23113,7 +23113,7 @@ And it was, as she bore, that one put forth his hand. And the midwife took and t
 [https://torahapp.org/share/book/Genesis/r/38:29](https://torahapp.org/share/book/Genesis/r/38:29)
 
 
-וַיְהִ֣י**׀** כְּמֵשִׁ֣יב יָד֗וֹ וְהִנֵּה֙ יָצָ֣א אָחִ֔יו וַתֹּ֕אמֶר מַה־פָּרַ֖צְתָּ עָלֶ֣יךָ פָּ֑רֶץ וַיִּקְרָ֥א שְׁמ֖וֹ פָּֽרֶץ׃
+וַיְהִ֣י **׀** כְּמֵשִׁ֣יב יָד֗וֹ וְהִנֵּה֙ יָצָ֣א אָחִ֔יו וַתֹּ֕אמֶר מַה־פָּרַ֖צְתָּ עָלֶ֣יךָ פָּ֑רֶץ וַיִּקְרָ֥א שְׁמ֖וֹ פָּֽרֶץ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23133,7 +23133,7 @@ And it was, when he drew back his hand, that his brother came out. And she said:
 [https://torahapp.org/share/book/Genesis/r/38:30](https://torahapp.org/share/book/Genesis/r/38:30)
 
 
-וְאַחַר֙ יָצָ֣א אָחִ֔יו אֲשֶׁ֥ר עַל־יָד֖וֹ הַשָּׁנִ֑י וַיִּקְרָ֥א שְׁמ֖וֹ זָֽרַח׃{ס}
+וְאַחַר֙ יָצָ֣א אָחִ֔יו אֲשֶׁ֥ר עַל־יָד֖וֹ הַשָּׁנִ֑י וַיִּקְרָ֥א שְׁמ֖וֹ זָֽרַח׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23296,7 +23296,7 @@ And it was [immediately] after these things that his master's wife lifted her ey
 [https://torahapp.org/share/book/Genesis/r/39:8](https://torahapp.org/share/book/Genesis/r/39:8)
 
 
-וַיְמָאֵ֓ן**׀** וַיֹּ֙אמֶר֙ אֶל־אֵ֣שֶׁת אֲדֹנָ֔יו הֵ֣ן אֲדֹנִ֔י לֹא־יָדַ֥ע אִתִּ֖י מַה־בַּבָּ֑יִת וְכֹ֥ל אֲשֶׁר־יֶשׁ־ל֖וֹ נָתַ֥ן בְּיָדִֽי׃
+וַיְמָאֵ֓ן **׀** וַיֹּ֙אמֶר֙ אֶל־אֵ֣שֶׁת אֲדֹנָ֔יו הֵ֣ן אֲדֹנִ֔י לֹא־יָדַ֥ע אִתִּ֖י מַה־בַּבָּ֑יִת וְכֹ֥ל אֲשֶׁר־יֶשׁ־ל֖וֹ נָתַ֥ן בְּיָדִֽי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23336,7 +23336,7 @@ There is no one greater in this house than I, and he has withheld nothing from m
 [https://torahapp.org/share/book/Genesis/r/39:10](https://torahapp.org/share/book/Genesis/r/39:10)
 
 
-וַיְהִ֕י כְּדַבְּרָ֥הּ אֶל־יוֹסֵ֖ף י֣וֹם׀י֑וֹם וְלֹא־שָׁמַ֥ע אֵלֶ֛יהָ לִשְׁכַּ֥ב אֶצְלָ֖הּ לִהְי֥וֹת עִמָּֽהּ׃
+וַיְהִ֕י כְּדַבְּרָ֥הּ אֶל־יוֹסֵ֖ף י֣וֹם ׀ י֑וֹם וְלֹא־שָׁמַ֥ע אֵלֶ֛יהָ לִשְׁכַּ֥ב אֶצְלָ֖הּ לִהְי֥וֹת עִמָּֽהּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23596,7 +23596,7 @@ And the overseer of the prison house placed all of the prisoners in the prison h
 [https://torahapp.org/share/book/Genesis/r/39:23](https://torahapp.org/share/book/Genesis/r/39:23)
 
 
-אֵ֣ין**׀** שַׂ֣ר בֵּית־הַסֹּ֗הַר רֹאֶ֤ה אֶֽת־כׇּל־מְא֙וּמָה֙ בְּיָד֔וֹ בַּאֲשֶׁ֥ר יְהֹוָ֖ה אִתּ֑וֹ וַֽאֲשֶׁר־ה֥וּא עֹשֶׂ֖ה יְהֹוָ֥ה מַצְלִֽיחַ׃{פ}
+אֵ֣ין **׀** שַׂ֣ר בֵּית־הַסֹּ֗הַר רֹאֶ֤ה אֶֽת־כׇּל־מְא֙וּמָה֙ בְּיָד֔וֹ בַּאֲשֶׁ֥ר יְהֹוָ֖ה אִתּ֑וֹ וַֽאֲשֶׁר־ה֥וּא עֹשֶׂ֖ה יְהֹוָ֥ה מַצְלִֽיחַ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23859,7 +23859,7 @@ And Joseph said to him: This is its interpretation: The three shoots are three d
 [https://torahapp.org/share/book/Genesis/r/40:13](https://torahapp.org/share/book/Genesis/r/40:13)
 
 
-בְּע֣וֹד**׀** שְׁלֹ֣שֶׁת יָמִ֗ים יִשָּׂ֤א פַרְעֹה֙ אֶת־רֹאשֶׁ֔ךָ וַהֲשִֽׁיבְךָ֖ עַל־כַּנֶּ֑ךָ וְנָתַתָּ֤ כוֹס־פַּרְעֹה֙ בְּיָד֔וֹ כַּמִּשְׁפָּט֙ הָֽרִאשׁ֔וֹן אֲשֶׁ֥ר הָיִ֖יתָ מַשְׁקֵֽהוּ׃
+בְּע֣וֹד **׀** שְׁלֹ֣שֶׁת יָמִ֗ים יִשָּׂ֤א פַרְעֹה֙ אֶת־רֹאשֶׁ֔ךָ וַהֲשִֽׁיבְךָ֖ עַל־כַּנֶּ֑ךָ וְנָתַתָּ֤ כוֹס־פַּרְעֹה֙ בְּיָד֔וֹ כַּמִּשְׁפָּט֙ הָֽרִאשׁ֔וֹן אֲשֶׁ֥ר הָיִ֖יתָ מַשְׁקֵֽהוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23979,7 +23979,7 @@ And Joseph answered and he said: This is its interpretation: The three baskets a
 [https://torahapp.org/share/book/Genesis/r/40:19](https://torahapp.org/share/book/Genesis/r/40:19)
 
 
-בְּע֣וֹד**׀** שְׁלֹ֣שֶׁת יָמִ֗ים יִשָּׂ֨א פַרְעֹ֤ה אֶת־רֹֽאשְׁךָ֙ מֵֽעָלֶ֔יךָ וְתָלָ֥ה אוֹתְךָ֖ עַל־עֵ֑ץ וְאָכַ֥ל הָע֛וֹף אֶת־בְּשָׂרְךָ֖ מֵעָלֶֽיךָ׃
+בְּע֣וֹד **׀** שְׁלֹ֣שֶׁת יָמִ֗ים יִשָּׂ֨א פַרְעֹ֤ה אֶת־רֹֽאשְׁךָ֙ מֵֽעָלֶ֔יךָ וְתָלָ֥ה אוֹתְךָ֖ עַל־עֵ֑ץ וְאָכַ֥ל הָע֛וֹף אֶת־בְּשָׂרְךָ֖ מֵעָלֶֽיךָ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -23999,7 +23999,7 @@ In another three days, Pharaoh will lift your head from you and hang you upon a 
 [https://torahapp.org/share/book/Genesis/r/40:20](https://torahapp.org/share/book/Genesis/r/40:20)
 
 
-וַיְהִ֣י**׀** בַּיּ֣וֹם הַשְּׁלִישִׁ֗י י֚וֹם הֻלֶּ֣דֶת אֶת־פַּרְעֹ֔ה וַיַּ֥עַשׂ מִשְׁתֶּ֖ה לְכׇל־עֲבָדָ֑יו וַיִּשָּׂ֞א אֶת־רֹ֣אשׁ**׀** שַׂ֣ר הַמַּשְׁקִ֗ים וְאֶת־רֹ֛אשׁ שַׂ֥ר הָאֹפִ֖ים בְּת֥וֹךְ עֲבָדָֽיו׃
+וַיְהִ֣י **׀** בַּיּ֣וֹם הַשְּׁלִישִׁ֗י י֚וֹם הֻלֶּ֣דֶת אֶת־פַּרְעֹ֔ה וַיַּ֥עַשׂ מִשְׁתֶּ֖ה לְכׇל־עֲבָדָ֑יו וַיִּשָּׂ֞א אֶת־רֹ֣אשׁ **׀** שַׂ֣ר הַמַּשְׁקִ֗ים וְאֶת־רֹ֛אשׁ שַׂ֥ר הָאֹפִ֖ים בְּת֥וֹךְ עֲבָדָֽיו׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24059,7 +24059,7 @@ And the chief baker he hanged, as Joseph had interpreted for them.
 [https://torahapp.org/share/book/Genesis/r/40:23](https://torahapp.org/share/book/Genesis/r/40:23)
 
 
-וְלֹֽא־זָכַ֧ר שַֽׂר־הַמַּשְׁקִ֛ים אֶת־יוֹסֵ֖ף וַיִּשְׁכָּחֵֽהוּ׃{פ}
+וְלֹֽא־זָכַ֧ר שַֽׂר־הַמַּשְׁקִ֛ים אֶת־יוֹסֵ֖ף וַיִּשְׁכָּחֵֽהוּ׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24162,7 +24162,7 @@ And the seven kine of bad appearance and of thin flesh ate the seven kine of goo
 [https://torahapp.org/share/book/Genesis/r/41:5](https://torahapp.org/share/book/Genesis/r/41:5)
 
 
-וַיִּישָׁ֕ן וַֽיַּחֲלֹ֖ם שֵׁנִ֑ית וְהִנֵּ֣ה**׀** שֶׁ֣בַע שִׁבֳּלִ֗ים עֹל֛וֹת בְּקָנֶ֥ה אֶחָ֖ד בְּרִיא֥וֹת וְטֹבֽוֹת׃
+וַיִּישָׁ֕ן וַֽיַּחֲלֹ֖ם שֵׁנִ֑ית וְהִנֵּ֣ה **׀** שֶׁ֣בַע שִׁבֳּלִ֗ים עֹל֛וֹת בְּקָנֶ֥ה אֶחָ֖ד בְּרִיא֥וֹת וְטֹבֽוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -24502,7 +24502,7 @@ And they came into their midst, but it could not be known that they had come int
 [https://torahapp.org/share/book/Genesis/r/41:22](https://torahapp.org/share/book/Genesis/r/41:22)
 
 
-וָאֵ֖רֶא בַּחֲלֹמִ֑י וְהִנֵּ֣ה**׀** שֶׁ֣בַע שִׁבֳּלִ֗ים עֹלֹ֛ת בְּקָנֶ֥ה אֶחָ֖ד מְלֵאֹ֥ת וְטֹבֽוֹת׃
+וָאֵ֖רֶא בַּחֲלֹמִ֑י וְהִנֵּ֣ה **׀** שֶׁ֣בַע שִׁבֳּלִ֗ים עֹלֹ֛ת בְּקָנֶ֥ה אֶחָ֖ד מְלֵאֹ֥ת וְטֹבֽוֹת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25025,7 +25025,7 @@ And the land was made in the seven years of plenty into fistfuls [i.e., the inha
 [https://torahapp.org/share/book/Genesis/r/41:48](https://torahapp.org/share/book/Genesis/r/41:48)
 
 
-וַיִּקְבֹּ֞ץ אֶת־כׇּל־אֹ֣כֶל**׀** שֶׁ֣בַע שָׁנִ֗ים אֲשֶׁ֤ר הָיוּ֙ בְּאֶ֣רֶץ מִצְרַ֔יִם וַיִּתֶּן־אֹ֖כֶל בֶּעָרִ֑ים אֹ֧כֶל שְׂדֵה־הָעִ֛יר אֲשֶׁ֥ר סְבִיבֹתֶ֖יהָ נָתַ֥ן בְּתוֹכָֽהּ׃
+וַיִּקְבֹּ֞ץ אֶת־כׇּל־אֹ֣כֶל **׀** שֶׁ֣בַע שָׁנִ֗ים אֲשֶׁ֤ר הָיוּ֙ בְּאֶ֣רֶץ מִצְרַ֔יִם וַיִּתֶּן־אֹ֖כֶל בֶּעָרִ֑ים אֹ֧כֶל שְׂדֵה־הָעִ֛יר אֲשֶׁ֥ר סְבִיבֹתֶ֖יהָ נָתַ֥ן בְּתוֹכָֽהּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25471,7 +25471,7 @@ And He said to them: No, but you came to see the nakedness of the land. [For, ot
 [https://torahapp.org/share/book/Genesis/r/42:13](https://torahapp.org/share/book/Genesis/r/42:13)
 
 
-וַיֹּאמְר֗וּ שְׁנֵ֣ים עָשָׂר֩ עֲבָדֶ֨יךָ אַחִ֧ים׀אֲנַ֛חְנוּ בְּנֵ֥י אִישׁ־אֶחָ֖ד בְּאֶ֣רֶץ כְּנָ֑עַן וְהִנֵּ֨ה הַקָּטֹ֤ן אֶת־אָבִ֙ינוּ֙ הַיּ֔וֹם וְהָאֶחָ֖ד אֵינֶֽנּוּ׃
+וַיֹּאמְר֗וּ שְׁנֵ֣ים עָשָׂר֩ עֲבָדֶ֨יךָ אַחִ֧ים ׀ אֲנַ֛חְנוּ בְּנֵ֥י אִישׁ־אֶחָ֖ד בְּאֶ֣רֶץ כְּנָ֑עַן וְהִנֵּ֨ה הַקָּטֹ֤ן אֶת־אָבִ֙ינוּ֙ הַיּ֔וֹם וְהָאֶחָ֖ד אֵינֶֽנּוּ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25631,7 +25631,7 @@ And your youngest brother bring to me, so that your words be confirmed and you n
 [https://torahapp.org/share/book/Genesis/r/42:21](https://torahapp.org/share/book/Genesis/r/42:21)
 
 
-וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־אָחִ֗יו אֲבָל֮ אֲשֵׁמִ֣ים׀אֲנַ֘חְנוּ֮ עַל־אָחִ֒ינוּ֒ אֲשֶׁ֨ר רָאִ֜ינוּ צָרַ֥ת נַפְשׁ֛וֹ בְּהִתְחַֽנְנ֥וֹ אֵלֵ֖ינוּ וְלֹ֣א שָׁמָ֑עְנוּ עַל־כֵּן֙ בָּ֣אָה אֵלֵ֔ינוּ הַצָּרָ֖ה הַזֹּֽאת׃
+וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־אָחִ֗יו אֲבָל֮ אֲשֵׁמִ֣ים ׀ אֲנַ֘חְנוּ֮ עַל־אָחִ֒ינוּ֒ אֲשֶׁ֨ר רָאִ֜ינוּ צָרַ֥ת נַפְשׁ֛וֹ בְּהִתְחַֽנְנ֥וֹ אֵלֵ֖ינוּ וְלֹ֣א שָׁמָ֑עְנוּ עַל־כֵּן֙ בָּ֣אָה אֵלֵ֔ינוּ הַצָּרָ֖ה הַזֹּֽאת׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -25651,7 +25651,7 @@ And they said one to the other: In truth, we are guilty over our brother for hav
 [https://torahapp.org/share/book/Genesis/r/42:22](https://torahapp.org/share/book/Genesis/r/42:22)
 
 
-וַיַּ֩עַן֩ רְאוּבֵ֨ן אֹתָ֜ם לֵאמֹ֗ר הֲלוֹא֩ אָמַ֨רְתִּי אֲלֵיכֶ֧ם׀לֵאמֹ֛ר אַל־תֶּחֶטְא֥וּ בַיֶּ֖לֶד וְלֹ֣א שְׁמַעְתֶּ֑ם וְגַם־דָּמ֖וֹ הִנֵּ֥ה נִדְרָֽשׁ׃
+וַיַּ֩עַן֩ רְאוּבֵ֨ן אֹתָ֜ם לֵאמֹ֗ר הֲלוֹא֩ אָמַ֨רְתִּי אֲלֵיכֶ֧ם ׀ לֵאמֹ֛ר אַל־תֶּחֶטְא֥וּ בַיֶּ֖לֶד וְלֹ֣א שְׁמַעְתֶּ֑ם וְגַם־דָּמ֖וֹ הִנֵּ֥ה נִדְרָֽשׁ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -26194,7 +26194,7 @@ For had we not been delayed [by you] we could now have returned twice [with Shim
 [https://torahapp.org/share/book/Genesis/r/43:11](https://torahapp.org/share/book/Genesis/r/43:11)
 
 
-וַיֹּ֨אמֶר אֲלֵהֶ֜ם יִשְׂרָאֵ֣ל אֲבִיהֶ֗ם אִם־כֵּ֣ן׀אֵפוֹא֮ זֹ֣את עֲשׂוּ֒ קְח֞וּ מִזִּמְרַ֤ת הָאָ֙רֶץ֙ בִּכְלֵיכֶ֔ם וְהוֹרִ֥ידוּ לָאִ֖ישׁ מִנְחָ֑ה מְעַ֤ט צֳרִי֙ וּמְעַ֣ט דְּבַ֔שׁ נְכֹ֣את וָלֹ֔ט בׇּטְנִ֖ים וּשְׁקֵדִֽים׃
+וַיֹּ֨אמֶר אֲלֵהֶ֜ם יִשְׂרָאֵ֣ל אֲבִיהֶ֗ם אִם־כֵּ֣ן ׀ אֵפוֹא֮ זֹ֣את עֲשׂוּ֒ קְח֞וּ מִזִּמְרַ֤ת הָאָ֙רֶץ֙ בִּכְלֵיכֶ֔ם וְהוֹרִ֥ידוּ לָאִ֖ישׁ מִנְחָ֑ה מְעַ֤ט צֳרִי֙ וּמְעַ֣ט דְּבַ֔שׁ נְכֹ֣את וָלֹ֔ט בׇּטְנִ֖ים וּשְׁקֵדִֽים׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -26997,7 +26997,7 @@ And Judah said: What shall we say to my lord? What shall we speak and how shall 
 [https://torahapp.org/share/book/Genesis/r/44:17](https://torahapp.org/share/book/Genesis/r/44:17)
 
 
-וַיֹּ֕אמֶר חָלִ֣ילָה לִּ֔י מֵעֲשׂ֖וֹת זֹ֑את הָאִ֡ישׁ אֲשֶׁר֩ נִמְצָ֨א הַגָּבִ֜יעַ בְּיָד֗וֹ ה֚וּא יִהְיֶה־לִּ֣י עָ֔בֶד וְאַתֶּ֕ם עֲל֥וּ לְשָׁל֖וֹם אֶל־אֲבִיכֶֽם׃{ס}
+וַיֹּ֕אמֶר חָלִ֣ילָה לִּ֔י מֵעֲשׂ֖וֹת זֹ֑את הָאִ֡ישׁ אֲשֶׁר֩ נִמְצָ֨א הַגָּבִ֜יעַ בְּיָד֗וֹ ה֚וּא יִהְיֶה־לִּ֣י עָ֔בֶד וְאַתֶּ֕ם עֲל֥וּ לְשָׁל֖וֹם אֶל־אֲבִיכֶֽם׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -27440,7 +27440,7 @@ And Joseph said to his brothers, [seeing them recoiling from him in shame]: "Dra
 [https://torahapp.org/share/book/Genesis/r/45:5](https://torahapp.org/share/book/Genesis/r/45:5)
 
 
-וְעַתָּ֣ה**׀** אַל־תֵּעָ֣צְב֗וּ וְאַל־יִ֙חַר֙ בְּעֵ֣ינֵיכֶ֔ם כִּֽי־מְכַרְתֶּ֥ם אֹתִ֖י הֵ֑נָּה כִּ֣י לְמִֽחְיָ֔ה שְׁלָחַ֥נִי אֱלֹהִ֖ים לִפְנֵיכֶֽם׃
+וְעַתָּ֣ה **׀** אַל־תֵּעָ֣צְב֗וּ וְאַל־יִ֙חַר֙ בְּעֵ֣ינֵיכֶ֔ם כִּֽי־מְכַרְתֶּ֥ם אֹתִ֖י הֵ֑נָּה כִּ֣י לְמִֽחְיָ֔ה שְׁלָחַ֥נִי אֱלֹהִ֖ים לִפְנֵיכֶֽם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -27943,7 +27943,7 @@ And Israel journeyed and all that was with him and he came to Beersheva, and he 
 [https://torahapp.org/share/book/Genesis/r/46:2](https://torahapp.org/share/book/Genesis/r/46:2)
 
 
-וַיֹּ֨אמֶר אֱלֹהִ֤ים׀לְיִשְׂרָאֵל֙ בְּמַרְאֹ֣ת הַלַּ֔יְלָה וַיֹּ֖אמֶר יַעֲקֹ֣ב׀יַעֲקֹ֑ב וַיֹּ֖אמֶר הִנֵּֽנִי׃
+וַיֹּ֨אמֶר אֱלֹהִ֤ים ׀ לְיִשְׂרָאֵל֙ בְּמַרְאֹ֣ת הַלַּ֔יְלָה וַיֹּ֖אמֶר יַעֲקֹ֣ב ׀ יַעֲקֹ֑ב וַיֹּ֖אמֶר הִנֵּֽנִי׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -28043,7 +28043,7 @@ And they took their cattle and their substance which they had acquired in the la
 [https://torahapp.org/share/book/Genesis/r/46:7](https://torahapp.org/share/book/Genesis/r/46:7)
 
 
-בָּנָ֞יו וּבְנֵ֤י בָנָיו֙ אִתּ֔וֹ בְּנֹתָ֛יו וּבְנ֥וֹת בָּנָ֖יו וְכׇל־זַרְע֑וֹ הֵבִ֥יא אִתּ֖וֹ מִצְרָֽיְמָה׃{ס}
+בָּנָ֞יו וּבְנֵ֤י בָנָיו֙ אִתּ֔וֹ בְּנֹתָ֛יו וּבְנ֥וֹת בָּנָ֖יו וְכׇל־זַרְע֑וֹ הֵבִ֥יא אִתּ֖וֹ מִצְרָֽיְמָה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -28203,7 +28203,7 @@ And the sons of Zevulun: Sered and Elon and Yachle'el.
 [https://torahapp.org/share/book/Genesis/r/46:15](https://torahapp.org/share/book/Genesis/r/46:15)
 
 
-אֵ֣לֶּה**׀** בְּנֵ֣י לֵאָ֗ה אֲשֶׁ֨ר יָֽלְדָ֤ה לְיַעֲקֹב֙ בְּפַדַּ֣ן אֲרָ֔ם וְאֵ֖ת דִּינָ֣ה בִתּ֑וֹ כׇּל־נֶ֧פֶשׁ בָּנָ֛יו וּבְנוֹתָ֖יו שְׁלֹשִׁ֥ים וְשָׁלֹֽשׁ׃
+אֵ֣לֶּה **׀** בְּנֵ֣י לֵאָ֗ה אֲשֶׁ֨ר יָֽלְדָ֤ה לְיַעֲקֹב֙ בְּפַדַּ֣ן אֲרָ֔ם וְאֵ֖ת דִּינָ֣ה בִתּ֑וֹ כׇּל־נֶ֧פֶשׁ בָּנָ֛יו וּבְנוֹתָ֖יו שְׁלֹשִׁ֥ים וְשָׁלֹֽשׁ׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -28446,7 +28446,7 @@ All of the soul [all one "soul" in that they served one G d] coming [i.e., at th
 [https://torahapp.org/share/book/Genesis/r/46:27](https://torahapp.org/share/book/Genesis/r/46:27)
 
 
-וּבְנֵ֥י יוֹסֵ֛ף אֲשֶׁר־יֻלַּד־ל֥וֹ בְמִצְרַ֖יִם נֶ֣פֶשׁ שְׁנָ֑יִם כׇּל־הַנֶּ֧פֶשׁ לְבֵֽית־יַעֲקֹ֛ב הַבָּ֥אָה מִצְרַ֖יְמָה שִׁבְעִֽים׃{ס}
+וּבְנֵ֥י יוֹסֵ֛ף אֲשֶׁר־יֻלַּד־ל֥וֹ בְמִצְרַ֖יִם נֶ֣פֶשׁ שְׁנָ֑יִם כׇּל־הַנֶּ֧פֶשׁ לְבֵֽית־יַעֲקֹ֛ב הַבָּ֥אָה מִצְרַ֖יְמָה שִׁבְעִֽים׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29169,7 +29169,7 @@ And Jacob lived in the land of Egypt seventeen years. And the days of Jacob, the
 [https://torahapp.org/share/book/Genesis/r/47:29](https://torahapp.org/share/book/Genesis/r/47:29)
 
 
-וַיִּקְרְב֣וּ יְמֵֽי־יִשְׂרָאֵל֮ לָמוּת֒ וַיִּקְרָ֣א**׀** לִבְנ֣וֹ לְיוֹסֵ֗ף וַיֹּ֤אמֶר לוֹ֙ אִם־נָ֨א מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ שִֽׂים־נָ֥א יָדְךָ֖ תַּ֣חַת יְרֵכִ֑י וְעָשִׂ֤יתָ עִמָּדִי֙ חֶ֣סֶד וֶאֱמֶ֔ת אַל־נָ֥א תִקְבְּרֵ֖נִי בְּמִצְרָֽיִם׃
+וַיִּקְרְב֣וּ יְמֵֽי־יִשְׂרָאֵל֮ לָמוּת֒ וַיִּקְרָ֣א **׀** לִבְנ֣וֹ לְיוֹסֵ֗ף וַיֹּ֤אמֶר לוֹ֙ אִם־נָ֨א מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ שִֽׂים־נָ֥א יָדְךָ֖ תַּ֣חַת יְרֵכִ֑י וְעָשִׂ֤יתָ עִמָּדִי֙ חֶ֣סֶד וֶאֱמֶ֔ת אַל־נָ֥א תִקְבְּרֵ֖נִי בְּמִצְרָֽיִם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29209,7 +29209,7 @@ And I will lie [i.e., expire] with my fathers, and you shall carry me from Egypt
 [https://torahapp.org/share/book/Genesis/r/47:31](https://torahapp.org/share/book/Genesis/r/47:31)
 
 
-וַיֹּ֗אמֶר הִשָּֽׁבְעָה֙ לִ֔י וַיִּשָּׁבַ֖ע ל֑וֹ וַיִּשְׁתַּ֥חוּ יִשְׂרָאֵ֖ל עַל־רֹ֥אשׁ הַמִּטָּֽה׃{פ}
+וַיֹּ֗אמֶר הִשָּֽׁבְעָה֙ לִ֔י וַיִּשָּׁבַ֖ע ל֑וֹ וַיִּשְׁתַּ֥חוּ יִשְׂרָאֵ֖ל עַל־רֹ֥אשׁ הַמִּטָּֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29352,7 +29352,7 @@ And if you have issue after them, they shall [not be numbered with my sons, but 
 [https://torahapp.org/share/book/Genesis/r/48:7](https://torahapp.org/share/book/Genesis/r/48:7)
 
 
-וַאֲנִ֣י**׀** בְּבֹאִ֣י מִפַּדָּ֗ן מֵ֩תָה֩ עָלַ֨י רָחֵ֜ל בְּאֶ֤רֶץ כְּנַ֙עַן֙ בַּדֶּ֔רֶךְ בְּע֥וֹד כִּבְרַת־אֶ֖רֶץ לָבֹ֣א אֶפְרָ֑תָה וָאֶקְבְּרֶ֤הָ שָּׁם֙ בְּדֶ֣רֶךְ אֶפְרָ֔ת הִ֖וא בֵּ֥ית לָֽחֶם׃
+וַאֲנִ֣י **׀** בְּבֹאִ֣י מִפַּדָּ֗ן מֵ֩תָה֩ עָלַ֨י רָחֵ֜ל בְּאֶ֤רֶץ כְּנַ֙עַן֙ בַּדֶּ֔רֶךְ בְּע֥וֹד כִּבְרַת־אֶ֖רֶץ לָבֹ֣א אֶפְרָ֑תָה וָאֶקְבְּרֶ֤הָ שָּׁם֙ בְּדֶ֣רֶךְ אֶפְרָ֔ת הִ֖וא בֵּ֥ית לָֽחֶם׃
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29652,7 +29652,7 @@ And Israel said to Joseph: Behold, I am going to die, and G d will be with you, 
 [https://torahapp.org/share/book/Genesis/r/48:22](https://torahapp.org/share/book/Genesis/r/48:22)
 
 
-וַאֲנִ֞י נָתַ֧תִּֽי לְךָ֛ שְׁכֶ֥ם אַחַ֖ד עַל־אַחֶ֑יךָ אֲשֶׁ֤ר לָקַ֙חְתִּי֙ מִיַּ֣ד הָֽאֱמֹרִ֔י בְּחַרְבִּ֖י וּבְקַשְׁתִּֽי׃{פ}
+וַאֲנִ֞י נָתַ֧תִּֽי לְךָ֛ שְׁכֶ֥ם אַחַ֖ד עַל־אַחֶ֑יךָ אֲשֶׁ֤ר לָקַ֙חְתִּי֙ מִיַּ֣ד הָֽאֱמֹרִ֔י בְּחַרְבִּ֖י וּבְקַשְׁתִּֽי׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29735,7 +29735,7 @@ Reuven, you are my first-born, my might, and the first of my strength [i.e., the
 [https://torahapp.org/share/book/Genesis/r/49:4](https://torahapp.org/share/book/Genesis/r/49:4)
 
 
-פַּ֤חַז כַּמַּ֙יִם֙ אַל־תּוֹתַ֔ר כִּ֥י עָלִ֖יתָ מִשְׁכְּבֵ֣י אָבִ֑יךָ אָ֥ז חִלַּ֖לְתָּ יְצוּעִ֥י עָלָֽה׃{פ}
+פַּ֤חַז כַּמַּ֙יִם֙ אַל־תּוֹתַ֔ר כִּ֥י עָלִ֖יתָ מִשְׁכְּבֵ֣י אָבִ֑יךָ אָ֥ז חִלַּ֖לְתָּ יְצוּעִ֥י עָלָֽה׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29795,7 +29795,7 @@ In their plot [against Moses in the episode of Zimri of the tribe of Shimon (Num
 [https://torahapp.org/share/book/Genesis/r/49:7](https://torahapp.org/share/book/Genesis/r/49:7)
 
 
-אָר֤וּר אַפָּם֙ כִּ֣י עָ֔ז וְעֶבְרָתָ֖ם כִּ֣י קָשָׁ֑תָה אֲחַלְּקֵ֣ם בְּיַעֲקֹ֔ב וַאֲפִיצֵ֖ם בְּיִשְׂרָאֵֽל׃{פ}
+אָר֤וּר אַפָּם֙ כִּ֣י עָ֔ז וְעֶבְרָתָ֖ם כִּ֣י קָשָׁ֑תָה אֲחַלְּקֵ֣ם בְּיַעֲקֹ֔ב וַאֲפִיצֵ֖ם בְּיִשְׂרָאֵֽל׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29895,7 +29895,7 @@ Binding his foal to the vine, and his ass’s colt to the choice vine; he washes
 [https://torahapp.org/share/book/Genesis/r/49:12](https://torahapp.org/share/book/Genesis/r/49:12)
 
 
-חַכְלִילִ֥י עֵינַ֖יִם מִיָּ֑יִן וּלְבֶן־שִׁנַּ֖יִם מֵחָלָֽב׃{פ}
+חַכְלִילִ֥י עֵינַ֖יִם מִיָּ֑יִן וּלְבֶן־שִׁנַּ֖יִם מֵחָלָֽב׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29915,7 +29915,7 @@ His eyes will be red from [the drinking of] wine, and his teeth white from [an a
 [https://torahapp.org/share/book/Genesis/r/49:13](https://torahapp.org/share/book/Genesis/r/49:13)
 
 
-זְבוּלֻ֕ן לְח֥וֹף יַמִּ֖ים יִשְׁכֹּ֑ן וְהוּא֙ לְח֣וֹף אֳנִיֹּ֔ת וְיַרְכָת֖וֹ עַל־צִידֹֽן׃{פ}
+זְבוּלֻ֕ן לְח֥וֹף יַמִּ֖ים יִשְׁכֹּ֑ן וְהוּא֙ לְח֣וֹף אֳנִיֹּ֔ת וְיַרְכָת֖וֹ עַל־צִידֹֽן׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -29955,7 +29955,7 @@ Issachar is a bony [staunch] ass, [bearing the yoke of Torah], lying down [for r
 [https://torahapp.org/share/book/Genesis/r/49:15](https://torahapp.org/share/book/Genesis/r/49:15)
 
 
-וַיַּ֤רְא מְנֻחָה֙ כִּ֣י ט֔וֹב וְאֶת־הָאָ֖רֶץ כִּ֣י נָעֵ֑מָה וַיֵּ֤ט שִׁכְמוֹ֙ לִסְבֹּ֔ל וַיְהִ֖י לְמַס־עֹבֵֽד׃{ס}
+וַיַּ֤רְא מְנֻחָה֙ כִּ֣י ט֔וֹב וְאֶת־הָאָ֖רֶץ כִּ֣י נָעֵ֑מָה וַיֵּ֤ט שִׁכְמוֹ֙ לִסְבֹּ֔ל וַיְהִ֖י לְמַס־עֹבֵֽד׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -30015,7 +30015,7 @@ Dan will be a serpent on the way, a shififon ["hisser"] on the path, that bites 
 [https://torahapp.org/share/book/Genesis/r/49:18](https://torahapp.org/share/book/Genesis/r/49:18)
 
 
-לִישׁוּעָֽתְךָ֖ קִוִּ֥יתִי יְהֹוָֽה׃{ס}
+לִישׁוּעָֽתְךָ֖ קִוִּ֥יתִי יְהֹוָֽה׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -30035,7 +30035,7 @@ For Your salvation I hope, O L rd. [An allusion to Samson's "Remember me, I pray
 [https://torahapp.org/share/book/Genesis/r/49:19](https://torahapp.org/share/book/Genesis/r/49:19)
 
 
-גָּ֖ד גְּד֣וּד יְגוּדֶ֑נּוּ וְה֖וּא יָגֻ֥ד עָקֵֽב׃{ס}
+גָּ֖ד גְּד֣וּד יְגוּדֶ֑נּוּ וְה֖וּא יָגֻ֥ד עָקֵֽב׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -30055,7 +30055,7 @@ Gad, troops (gedudim) will come forth from him. [They will cross the Jordan with
 [https://torahapp.org/share/book/Genesis/r/49:20](https://torahapp.org/share/book/Genesis/r/49:20)
 
 
-מֵאָשֵׁ֖ר שְׁמֵנָ֣ה לַחְמ֑וֹ וְה֥וּא יִתֵּ֖ן מַֽעֲדַנֵּי־מֶֽלֶךְ׃{ס}
+מֵאָשֵׁ֖ר שְׁמֵנָ֣ה לַחְמ֑וֹ וְה֥וּא יִתֵּ֖ן מַֽעֲדַנֵּי־מֶֽלֶךְ׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -30075,7 +30075,7 @@ Out of Asher his bread shall be fat, and he shall yield royal dainties.
 [https://torahapp.org/share/book/Genesis/r/49:21](https://torahapp.org/share/book/Genesis/r/49:21)
 
 
-נַפְתָּלִ֖י אַיָּלָ֣ה שְׁלֻחָ֑ה הַנֹּתֵ֖ן אִמְרֵי־שָֽׁפֶר׃{ס}
+נַפְתָּלִ֖י אַיָּלָ֣ה שְׁלֻחָ֑ה הַנֹּתֵ֖ן אִמְרֵי־שָֽׁפֶר׃ {ס}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**
@@ -30175,7 +30175,7 @@ by the God of thy father, Who shall help thee; and by the Almighty, Who shall bl
 [https://torahapp.org/share/book/Genesis/r/49:26](https://torahapp.org/share/book/Genesis/r/49:26)
 
 
-בִּרְכֹ֣ת אָבִ֗יךָ גָּֽבְרוּ֙ עַל־בִּרְכֹ֣ת הוֹרַ֔י עַֽד־תַּאֲוַ֖ת גִּבְעֹ֣ת עוֹלָ֑ם תִּֽהְיֶ֙יןָ֙ לְרֹ֣אשׁ יוֹסֵ֔ף וּלְקׇדְקֹ֖ד נְזִ֥יר אֶחָֽיו׃{פ}
+בִּרְכֹ֣ת אָבִ֗יךָ גָּֽבְרוּ֙ עַל־בִּרְכֹ֣ת הוֹרַ֔י עַֽד־תַּאֲוַ֖ת גִּבְעֹ֣ת עוֹלָ֑ם תִּֽהְיֶ֙יןָ֙ לְרֹ֣אשׁ יוֹסֵ֔ף וּלְקׇדְקֹ֖ד נְזִ֥יר אֶחָֽיו׃ {פ}
 
 
 **Metsudah Chumash, Metsudah Publications, 2009:**

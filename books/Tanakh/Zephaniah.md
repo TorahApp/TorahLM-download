@@ -26,7 +26,7 @@ Version (En): The Koren Jerusalem Bible (Segments: 53, License: CC-BY-NC)
 [https://torahapp.org/share/book/Zephaniah/r/1:1](https://torahapp.org/share/book/Zephaniah/r/1:1)
 
 
-דְּבַר־יְהֹוָ֣ה**׀** אֲשֶׁ֣ר הָיָ֗ה אֶל־צְפַנְיָה֙ בֶּן־כּוּשִׁ֣י בֶן־גְּדַלְיָ֔ה בֶּן־אֲמַרְיָ֖ה בֶּן־חִזְקִיָּ֑ה בִּימֵ֛י יֹאשִׁיָּ֥הוּ בֶן־אָמ֖וֹן מֶ֥לֶךְ יְהוּדָֽה׃
+דְּבַר־יְהֹוָ֣ה **׀** אֲשֶׁ֣ר הָיָ֗ה אֶל־צְפַנְיָה֙ בֶּן־כּוּשִׁ֣י בֶן־גְּדַלְיָ֔ה בֶּן־אֲמַרְיָ֖ה בֶּן־חִזְקִיָּ֑ה בִּימֵ֛י יֹאשִׁיָּ֥הוּ בֶן־אָמ֖וֹן מֶ֥לֶךְ יְהוּדָֽה׃
 
 
 The word of the Lord which came to Żefanya the son of Kushi, the son of Gedalya, the son of Amarya, the son of Ḥizqiyya, in the days of Yoshiyyahu the son of Amon, king of Yehuda.
@@ -136,7 +136,7 @@ And it shall come to pass on that day, says the Lord, that there shall be the no
 [https://torahapp.org/share/book/Zephaniah/r/1:11](https://torahapp.org/share/book/Zephaniah/r/1:11)
 
 
-הֵילִ֖ילוּ יֹשְׁבֵ֣י הַמַּכְתֵּ֑שׁ כִּ֤י נִדְמָה֙ כׇּל־עַ֣ם כְּנַ֔עַן נִכְרְת֖וּ כׇּל־נְטִ֥ילֵי כָֽסֶף׃{ס}
+הֵילִ֖ילוּ יֹשְׁבֵ֣י הַמַּכְתֵּ֑שׁ כִּ֤י נִדְמָה֙ כׇּל־עַ֣ם כְּנַ֔עַן נִכְרְת֖וּ כׇּל־נְטִ֥ילֵי כָֽסֶף׃ {ס}
 
 
 Wail, you inhabitants of Makhtesh, for all the merchant peoples are undone; all that weigh silver are cut off.
@@ -213,7 +213,7 @@ And I will bring distress upon men, that they shall walk like blind men, because
 [https://torahapp.org/share/book/Zephaniah/r/1:18](https://torahapp.org/share/book/Zephaniah/r/1:18)
 
 
-גַּם־כַּסְפָּ֨ם גַּם־זְהָבָ֜ם לֹא־יוּכַ֣ל לְהַצִּילָ֗ם בְּיוֹם֙ עֶבְרַ֣ת יְהֹוָ֔ה וּבְאֵשׁ֙ קִנְאָת֔וֹ תֵּאָכֵ֖ל כׇּל־הָאָ֑רֶץ כִּֽי־כָלָ֤ה אַךְ־נִבְהָלָה֙ יַעֲשֶׂ֔ה אֵ֥ת כׇּל־יֹשְׁבֵ֖י הָאָֽרֶץ׃{ס}
+גַּם־כַּסְפָּ֨ם גַּם־זְהָבָ֜ם לֹא־יוּכַ֣ל לְהַצִּילָ֗ם בְּיוֹם֙ עֶבְרַ֣ת יְהֹוָ֔ה וּבְאֵשׁ֙ קִנְאָת֔וֹ תֵּאָכֵ֖ל כׇּל־הָאָ֑רֶץ כִּֽי־כָלָ֤ה אַךְ־נִבְהָלָה֙ יַעֲשֶׂ֔ה אֵ֥ת כׇּל־יֹשְׁבֵ֖י הָאָֽרֶץ׃ {ס}
 
 
 Nor shall their silver or their gold be able to deliver them on the day of the Lord’s wrath; but the whole land will be devoured by the fire of his jealousy: for he shall make an end, indeed, a frightful end of all that dwell in the land.
@@ -238,7 +238,7 @@ Gather yourselves together, and assemble together, O unfeeling nation;
 [https://torahapp.org/share/book/Zephaniah/r/2:2](https://torahapp.org/share/book/Zephaniah/r/2:2)
 
 
-בְּטֶ֙רֶם֙ לֶ֣דֶת חֹ֔ק כְּמֹ֖ץ עָ֣בַר י֑וֹם בְּטֶ֣רֶם**׀** לֹא־יָב֣וֹא עֲלֵיכֶ֗ם חֲרוֹן֙ אַף־יְהֹוָ֔ה בְּטֶ֙רֶם֙ לֹא־יָב֣וֹא עֲלֵיכֶ֔ם י֖וֹם אַף־יְהֹוָֽה׃
+בְּטֶ֙רֶם֙ לֶ֣דֶת חֹ֔ק כְּמֹ֖ץ עָ֣בַר י֑וֹם בְּטֶ֣רֶם **׀** לֹא־יָב֣וֹא עֲלֵיכֶ֗ם חֲרוֹן֙ אַף־יְהֹוָ֔ה בְּטֶ֙רֶם֙ לֹא־יָב֣וֹא עֲלֵיכֶ֔ם י֖וֹם אַף־יְהֹוָֽה׃
 
 
 before the decree is brought forth, before the day when you pass away like chaff, before the fierce anger of the Lord come upon you, before the day of the Lord’s anger come upon you.
@@ -260,7 +260,7 @@ Seek the Lord, all you humble of the earth, who have performed his judgment; see
 [https://torahapp.org/share/book/Zephaniah/r/2:4](https://torahapp.org/share/book/Zephaniah/r/2:4)
 
 
-כִּ֤י עַזָּה֙ עֲזוּבָ֣ה תִֽהְיֶ֔ה וְאַשְׁקְל֖וֹן לִשְׁמָמָ֑ה אַשְׁדּ֗וֹד בַּֽצׇּהֳרַ֙יִם֙ יְגָ֣רְשׁ֔וּהָ וְעֶקְר֖וֹן תֵּעָקֵֽר׃{ס}
+כִּ֤י עַזָּה֙ עֲזוּבָ֣ה תִֽהְיֶ֔ה וְאַשְׁקְל֖וֹן לִשְׁמָמָ֑ה אַשְׁדּ֗וֹד בַּֽצׇּהֳרַ֙יִם֙ יְגָ֣רְשׁ֔וּהָ וְעֶקְר֖וֹן תֵּעָקֵֽר׃ {ס}
 
 
 For ῾Azza shall be forsaken, and Ashqelon shall be a desolation: they shall drive out Ashdod at the noon day, and ῾Eqron shall be rooted up.
@@ -381,7 +381,7 @@ And flocks shall lie down in the midst of her, all the beasts of the nations: bo
 [https://torahapp.org/share/book/Zephaniah/r/2:15](https://torahapp.org/share/book/Zephaniah/r/2:15)
 
 
-זֹ֞֠את הָעִ֤יר הָעַלִּיזָה֙ הַיּוֹשֶׁ֣בֶת לָבֶ֔טַח הָאֹֽמְרָה֙ בִּלְבָבָ֔הּ אֲנִ֖י וְאַפְסִ֣י ע֑וֹד אֵ֣יךְ**׀** הָיְתָ֣ה לְשַׁמָּ֗ה מַרְבֵּץ֙ לַֽחַיָּ֔ה כֹּ֚ל עוֹבֵ֣ר עָלֶ֔יהָ יִשְׁרֹ֖ק יָנִ֥יעַ יָדֽוֹ׃{פ}
+זֹ֞֠את הָעִ֤יר הָעַלִּיזָה֙ הַיּוֹשֶׁ֣בֶת לָבֶ֔טַח הָאֹֽמְרָה֙ בִּלְבָבָ֔הּ אֲנִ֖י וְאַפְסִ֣י ע֑וֹד אֵ֣יךְ **׀** הָיְתָ֣ה לְשַׁמָּ֗ה מַרְבֵּץ֙ לַֽחַיָּ֔ה כֹּ֚ל עוֹבֵ֣ר עָלֶ֔יהָ יִשְׁרֹ֖ק יָנִ֥יעַ יָדֽוֹ׃ {פ}
 
 
 This is the joyful city that dwelt securely, that said in her heart, I am, and there is none beside me: how is she become a desolation, a place for beasts to lie down in: every one that passes by her shall hiss, and gesture with his hand.
@@ -505,7 +505,7 @@ From beyond the rivers of Kush come my suppliants, the daughters of Pużay, who 
 [https://torahapp.org/share/book/Zephaniah/r/3:11](https://torahapp.org/share/book/Zephaniah/r/3:11)
 
 
-בַּיּ֣וֹם הַה֗וּא לֹ֤א תֵב֙וֹשִׁי֙ מִכֹּ֣ל עֲלִילֹתַ֔יִךְ אֲשֶׁ֥ר פָּשַׁ֖עַתְּ בִּ֑י כִּי־אָ֣ז**׀** אָסִ֣יר מִקִּרְבֵּ֗ךְ עַלִּיזֵי֙ גַּאֲוָתֵ֔ךְ וְלֹא־תוֹסִ֧פִי לְגׇבְהָ֛ה ע֖וֹד בְּהַ֥ר קׇדְשִֽׁי׃
+בַּיּ֣וֹם הַה֗וּא לֹ֤א תֵב֙וֹשִׁי֙ מִכֹּ֣ל עֲלִילֹתַ֔יִךְ אֲשֶׁ֥ר פָּשַׁ֖עַתְּ בִּ֑י כִּי־אָ֣ז **׀** אָסִ֣יר מִקִּרְבֵּ֗ךְ עַלִּיזֵי֙ גַּאֲוָתֵ֔ךְ וְלֹא־תוֹסִ֧פִי לְגׇבְהָ֛ה ע֖וֹד בְּהַ֥ר קׇדְשִֽׁי׃
 
 
 On that day thou shalt not be ashamed for all thy doings, in which thou hast transgressed against me: for then I will take away out of the midst of thee those who rejoice in thy pride, and thou shalt no more be haughty in 					My holy mountain.
@@ -527,7 +527,7 @@ And I will leave in the midst of thee a poor and lowly people, and they shall tr
 [https://torahapp.org/share/book/Zephaniah/r/3:13](https://torahapp.org/share/book/Zephaniah/r/3:13)
 
 
-שְׁאֵרִ֨ית יִשְׂרָאֵ֜ל לֹֽא־יַעֲשׂ֤וּ עַוְלָה֙ וְלֹֽא־יְדַבְּר֣וּ כָזָ֔ב וְלֹֽא־יִמָּצֵ֥א בְּפִיהֶ֖ם לְשׁ֣וֹן תַּרְמִ֑ית כִּי־הֵ֛מָּה יִרְע֥וּ וְרָבְצ֖וּ וְאֵ֥ין מַחֲרִֽיד׃{פ}
+שְׁאֵרִ֨ית יִשְׂרָאֵ֜ל לֹֽא־יַעֲשׂ֤וּ עַוְלָה֙ וְלֹֽא־יְדַבְּר֣וּ כָזָ֔ב וְלֹֽא־יִמָּצֵ֥א בְּפִיהֶ֖ם לְשׁ֣וֹן תַּרְמִ֑ית כִּי־הֵ֛מָּה יִרְע֥וּ וְרָבְצ֖וּ וְאֵ֥ין מַחֲרִֽיד׃ {פ}
 
 
 The remnant of Yisra᾽el shall not do iniquity, nor speak lies; neither shall a deceitful tongue be found in their mouth: for they shall feed and lie down, and none shall make them afraid.
@@ -549,7 +549,7 @@ Sing, O daughter of Żiyyon; shout, O Yisra᾽el; be glad and rejoice with all t
 [https://torahapp.org/share/book/Zephaniah/r/3:15](https://torahapp.org/share/book/Zephaniah/r/3:15)
 
 
-הֵסִ֤יר יְהֹוָה֙ מִשְׁפָּטַ֔יִךְ פִּנָּ֖ה אֹֽיְבֵ֑ךְ מֶ֣לֶךְ יִשְׂרָאֵ֤ל׀יְהֹוָה֙ בְּקִרְבֵּ֔ךְ לֹא־תִֽירְאִ֥י רָ֖ע עֽוֹד׃{פ}
+הֵסִ֤יר יְהֹוָה֙ מִשְׁפָּטַ֔יִךְ פִּנָּ֖ה אֹֽיְבֵ֑ךְ מֶ֣לֶךְ יִשְׂרָאֵ֤ל ׀ יְהֹוָה֙ בְּקִרְבֵּ֔ךְ לֹא־תִֽירְאִ֥י רָ֖ע עֽוֹד׃ {פ}
 
 
 The Lord has taken away thy judgments, he has cast out thy enemy: the king of Yisra᾽el, the Lord, is in the midst of thee: thou shalt not see evil any more.

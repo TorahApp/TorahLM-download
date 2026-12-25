@@ -20524,7 +20524,7 @@ Version (He):  Gevurot Hashem, with footnotes and annotations by Rabbi Yehoshua 
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Gevurot%20Hashem/r/49:130](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Gevurot%20Hashem/r/49:130)
 
 
-(130) לשון הגמרא שלפנינו "רבא אמר, כוס של ברכה מצטרף לטובה, ואינו מצטרף לרעה", ופירש הרשב"ם [שם] "רבא אמר כוס של ברכת המזון, שהוא שלישי, אינו מצטרף להשלים זוגות לסכנה, אם שותה רביעית אחריו".
+(130) <>לשון הגמרא שלפנינו "רבא אמר, כוס של ברכה מצטרף לטובה, ואינו מצטרף לרעה", ופירש הרשב"ם [שם] "רבא אמר כוס של ברכת המזון, שהוא שלישי, אינו מצטרף להשלים זוגות לסכנה, אם שותה רביעית אחריו".
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Gevurot Hashem 49:131

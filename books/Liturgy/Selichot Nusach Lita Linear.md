@@ -29,7 +29,7 @@ Version (En): The Metsudah Selichos: translated and annotated by Rabbi Avrohom D
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -645,7 +645,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -9423,7 +9423,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/7:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/7:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -10534,7 +10534,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/8:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/First%20Day/r/8:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -17251,7 +17251,7 @@ and for all Israel,
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -17867,7 +17867,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -24897,7 +24897,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/6:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/6:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -26008,7 +26008,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/7:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day/r/7:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -27197,7 +27197,7 @@ But indeed we and our fathers have sinned:
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -27813,7 +27813,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -35531,7 +35531,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/6:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/6:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -36642,7 +36642,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/7:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day/r/7:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -37831,7 +37831,7 @@ But indeed we and our fathers have sinned:
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -38447,7 +38447,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -46209,7 +46209,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/6:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/6:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -47320,7 +47320,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/7:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day/r/7:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -48509,7 +48509,7 @@ But indeed we and our fathers have sinned:
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -49125,7 +49125,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -56798,7 +56798,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/6:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/6:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -57909,7 +57909,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/7:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day/r/7:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -59098,7 +59098,7 @@ But indeed we and our fathers have sinned:
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -59714,7 +59714,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -67476,7 +67476,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/6:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/6:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -68587,7 +68587,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/7:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Sixth%20Day/r/7:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -69776,7 +69776,7 @@ But indeed we and our fathers have sinned:
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -70392,7 +70392,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -78600,7 +78600,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/6:47](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/6:47)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -79711,7 +79711,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/7:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Seventh%20Day/r/7:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -80900,7 +80900,7 @@ But indeed we and our fathers have sinned:
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -81516,7 +81516,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -83298,8 +83298,7 @@ with hymns let us raise our voices unto Him.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/2:145](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/2:145)
 
 
-**הָרִיעוּ לִפְנֵי הַמֶּלֶךְ יְהוָה׃
-**
+**הָרִיעוּ לִפְנֵי הַמֶּלֶךְ יְהוָה׃**
 
 
 **raise your voice before the King, Adonoy.**
@@ -122177,7 +122176,7 @@ on the throne of compassion.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/21:205](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/21:205)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -124831,7 +124830,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/24:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Erev%20Rosh%20Hashana/r/24:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -134086,7 +134085,7 @@ forgive iniquity and wickedness.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -134702,7 +134701,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -152537,7 +152536,7 @@ forgive us, our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/11:188](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/11:188)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -155471,7 +155470,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/14:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fast%20of%20Gedaliah/r/14:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -160120,7 +160119,7 @@ and my heart will rejoice.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -160736,7 +160735,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -176360,7 +176359,7 @@ Pardon us our Creator!
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:71](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:71)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -177471,7 +177470,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/11:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Second%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/11:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -179229,7 +179228,7 @@ to the later generations.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -179845,7 +179844,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -195157,7 +195156,7 @@ Pardon us our Creator!
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:83](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:83)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -196268,7 +196267,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/11:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Third%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/11:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -198191,7 +198190,7 @@ to Him Who rides on thick clouds.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -198807,7 +198806,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -216435,7 +216434,7 @@ Our Creator! forgive us!
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:113](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:113)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -217546,7 +217545,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/11:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fourth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/11:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -219213,7 +219212,7 @@ are forgiveness and mercy.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -219829,7 +219828,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -234741,7 +234740,7 @@ forgive us, our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:124](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/10:124)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -237050,7 +237049,7 @@ for all peoples.”
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/13:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Fifth%20Day%20of%20the%20Ten%20Days%20of%20Penitence/r/13:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;
@@ -238775,7 +238774,7 @@ are greatness and power.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/1:1](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/1:1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי
+**אַשְׁרֵי** יוֹשְׁבֵי
 
 
 Fortunate are those who dwell
@@ -239391,7 +239390,7 @@ Praise God.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/1:57](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/1:57)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
 Exalted and sanctified be His great Name
@@ -244891,7 +244890,7 @@ pardon us our Creator.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/5:159](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/5:159)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת
 
 
 Remember to us the covenant of the Patriarchs,
@@ -244990,7 +244989,7 @@ and the land I will remember.
 [https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/6:3](https://torahapp.org/share/book/Selichot%20Nusach%20Lita%20Linear/s/Yom%20Kippur%20Eve/r/6:3)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ
 
 
 Hear our voice, Adonoy, our God;

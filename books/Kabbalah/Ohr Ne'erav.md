@@ -487,7 +487,7 @@ footnotes:
 ומי גרם זה, רודפן אחר פשוטן של דברים ולא יביטו אל נסתרם. והיינו "וכסילים ישנאו דעת" דהיינו ידיעת הנעלמות, ובתריה מאי כתיב "תשובו לתוכחתי הנה אביעה לכם רוחי", פירוש, הנשמה המתלבשת בתוך הפשט, אביעה לכם רוחי, אודיעה דברי אתכם בנסתר שיש בי, ותפרעו וכו׳‎ אז יקראנני וכו׳‎, וזה שאמר, והכי למאן דגרים דאסתלק קבלה וחכמתא וכו׳‎, הכוונה כי התורה שבכתב היא הת״ת ותורה שבעל פה היא המלכות, והיינו סוד ו״ה, ונסתרות בתוכם י״ה, דכתיב (דברים כט, כח), "הנסתרות לה׳‎ אלהינו" שם סוד י״ה, "וה-נגלות לנו ולבנינו עד עולם".
 
 
-Who has caused these people to chase after the simple meaning [of Scripture] and ignore the esoteric portions? It is *you dullards [who] hate knowledge* (Prov. 1:23), meaning the knowledge of hidden things. What is written [in the verse] after that? *You are indifferent to my rebuke, I will now speak my mind to you*. This means that the soul which is enwrapped in the simple meaning [is now addressed]: *I will now speak my mind to you and let* *you know my thoughts* concerning the secrets which I possess. *And you spurned [my counsel]*(Prov: 1:25) … *Then they will call upon me [but I will not answer* (Prov. 1:28). This is why [the passage] states, “This concerns one who removes Kabbalah and wisdom. [Kabbalah] means the written Torah, [which symbolizes] Tiferet, and [wisdom] refers to the oral Torah, which is Malkhut. This is the mystery of the *vav heh* in which the *yod heh* is concealed,³⁴ as it is written, *The hidden things are for the Lord our God*. There the secret of God is revealed—*to us and our children forever* (Deut. 29:28).
+Who has caused these people to chase after the simple meaning [of Scripture] and ignore the esoteric portions? It is *you dullards [who] hate knowledge* (Prov. 1:23), meaning the knowledge of hidden things. What is written [in the verse] after that? *You are indifferent to my rebuke, I will now speak my mind to you*. This means that the soul which is enwrapped in the simple meaning [is now addressed]: *I will now speak my mind to you and let you know my thoughts* concerning the secrets which I possess. *And you spurned [my counsel]*(Prov: 1:25) … *Then they will call upon me [but I will not answer* (Prov. 1:28). This is why [the passage] states, “This concerns one who removes Kabbalah and wisdom. [Kabbalah] means the written Torah, [which symbolizes] Tiferet, and [wisdom] refers to the oral Torah, which is Malkhut. This is the mystery of the *vav heh* in which the *yod heh* is concealed,³⁴ as it is written, *The hidden things are for the Lord our God*. There the secret of God is revealed—*to us and our children forever* (Deut. 29:28).
 
 footnotes:
 ³⁴ Cf. n. 18 above.
@@ -2682,7 +2682,7 @@ Beside this there are other commandments which cannot be properly fulfilled with
 והנה העני חושב כי האלוה הוא זקן כאמרו (דניאל ז׳‎), "ועתיק יומין יתיב", ויש בו שערות לבנות מרוב זקנותו כדכתיב שער רישיה כעמר נקי, והוא יושב על כסא נפלא של עץ מתנוצץ לכמה נצוצות כדכתיב כורסייא שביבין די נור, ומראהו כאש כדכתיב כי ה׳‎ אלהיך אש אוכלה וגו׳‎, וכיוצא בזה מן הדמיונות שהפתי חושב בדעתו עד שיגשים האלוה והוא נופל באחד מן הפחתים המאבדים האמונה ולא יוסיף יראתו אלא כפי דמיונו:
 
 
-The poor man thinks that God is an old man, as it is written, *the ancient of days sits,* that he has white hair because of His great age, as it is written, *the hair of his head like pure wool*; and [that] He sits on a marvelous throne of fire which gives off flashes, as it is written, *His throne was fiery flames* (Dan. 7:9). [He thinks that] His appearance is similar to fire, as it is written, *For the Lord your God is a consuming* *fire* (Deut. 4:24, 9:3). There are other, similar fantasies which the fool believes in his mind, so that he anthropomorphizes God and [thus] falls into one of the traps which destroy [one’s] faith. His fear [of God] increases only on account of his imagination.¹
+The poor man thinks that God is an old man, as it is written, *the ancient of days sits,* that he has white hair because of His great age, as it is written, *the hair of his head like pure wool*; and [that] He sits on a marvelous throne of fire which gives off flashes, as it is written, *His throne was fiery flames* (Dan. 7:9). [He thinks that] His appearance is similar to fire, as it is written, *For the Lord your God is a consuming fire* (Deut. 4:24, 9:3). There are other, similar fantasies which the fool believes in his mind, so that he anthropomorphizes God and [thus] falls into one of the traps which destroy [one’s] faith. His fear [of God] increases only on account of his imagination.¹
 
 footnotes:
 ¹ Cf. Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah 1:9; idem, Guide of the Perplexed 2.13 ff.
@@ -4292,7 +4292,7 @@ For the holy names were not given to the [angels] but [rather] were given to the
 ומשבחין ואמרין (תהלים ח׳‎), ,ה׳‎ אדונינו מה אדיר שמך בכל הארץ אשר תנה הודך על השמים". מה אדיר שמך בכל הארץ,
 
 
-The [angels] worship and say, *O Lord, our God, how great is your Name throughout the earth;* *You have covered the heavens with Your splendor* (Ps. 8:2).
+The [angels] worship and say, *O Lord, our God, how great is your Name throughout the earth; You have covered the heavens with Your splendor* (Ps. 8:2).
 
 
 ###### Ohr Ne'erav, PART IV 2:6

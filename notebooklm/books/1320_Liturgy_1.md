@@ -3765,7 +3765,7 @@ The beginning of wisdom is fear of Adonoy, good understanding to all who perform
 לפני עטיפת הטלית קטן, יברך:
 
 
-*Before putting on your*tallis katan*say:*
+*Before putting on your* tallis katan *say:*
 
 
 ###### Siddur Sefard, Upon Arising, Modeh Ani 6
@@ -3804,7 +3804,7 @@ footnotes:
 וכשבודק הציציות, יאמר:
 
 
-*While examining the fringes of the*tallis*say:*
+*While examining the fringes of the* tallis *say:*
 
 
 ###### Siddur Sefard, Upon Arising, Tallit 2
@@ -3851,7 +3851,7 @@ Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with Hi
 בשעה שמניח אותו על ראשו להתעטף בו, יאמר:
 
 
-*Cover your head with the*tallis*and say:*
+*Cover your head with the* tallis *and say:*
 
 
 ###### Siddur Sefard, Upon Arising, Tallit 6
@@ -5374,7 +5374,7 @@ Therefore, we are obligated to thank You, to praise You, and to glorify You; to 
 **שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵֽינוּ יְהֹוָה אֶחָד:**
 
 
-**"Hear Israel, Adonoy is our God,** **Adonoy is One."**
+**"Hear Israel, Adonoy is our God, Adonoy is One."**
 
 
 ###### Siddur Sefard, Weekday Shacharit, Morning Prayer 10
@@ -6303,7 +6303,7 @@ To the Chief Musician: a Psalm with instrumental music, a song. [May] God favor 
 ברוך שאמר צריך לאומרו בניגון ובנעימה כי הוא שיר נאה ונחמד. וכתב בספר היכלות שיש בו פ"ז תיבות וסי' ראשו כתם פז (טור או"ח נא)
 
 
-This blessing introduces the*Pesukei Dezimrah* . It was mentioned by Rabbi Isaac Alfasi (Rif) over 800 years ago in his commentary to *Maseches Berachos* 32. The *Taz* (Orach Chaim 51:1) states that this prayer was instituted by the "Men of the Great Assembly." The blessing contains eighty-seven words suggesting the numerical value of פָּז*poz,* refined gold.
+This blessing introduces the *Pesukei Dezimrah* . It was mentioned by Rabbi Isaac Alfasi (Rif) over 800 years ago in his commentary to *Maseches Berachos* 32. The *Taz* (Orach Chaim 51:1) states that this prayer was instituted by the "Men of the Great Assembly." The blessing contains eighty-seven words suggesting the numerical value of פָּז *poz,* refined gold.
 
 
 ###### Siddur Sefard, Weekday Shacharit, Hodu 13
@@ -6359,7 +6359,7 @@ footnotes:
 שמונה עשר פסוקי יהי כבוד כנגד שמונה עשרה ברכות דשמונה עשרה. ולפיכך הכניסום בתוך פסוקי דזמרה. (ערוך השולחן, אורח חיים נ, ד)
 
 
-This prayer, mentioned in *Maseches Sof'rim* 17:11 is a collection of 18 verses from*Psalms, Chronicles,* and *Proverbs,* in which the Divine Name (הויה) is mentioned 18 times. Great care should be taken to pronounce the "Name" with the utmost concentration, keeping in mind that He is the Supreme Master of all that exists.
+This prayer, mentioned in *Maseches Sof'rim* 17:11 is a collection of 18 verses from *Psalms, Chronicles,* and *Proverbs,* in which the Divine Name (הויה) is mentioned 18 times. Great care should be taken to pronounce the "Name" with the utmost concentration, keeping in mind that He is the Supreme Master of all that exists.
 
 
 ###### Siddur Sefard, Weekday Shacharit, Hodu 17
@@ -7125,7 +7125,7 @@ In reading Shema, bear in mind that you are performing a Scriptural commandment.
 **שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵֽינוּ יְהֹוָה אֶחָד:**
 
 
-**Hear, Israel:** **Adonoy is our God,** **Adonoy is One.**¹
+**Hear, Israel: Adonoy is our God, Adonoy is One.**¹
 
 footnotes:
 ¹ Deuteronomy 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שמע and last letter of אחד arc written larger than the others. These two letters form the word עד “witness”—i.e., every Jew by saying Shema testifies to God's oneness.—Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all of one's thoughts on God's oneness. The last word, אחד, “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that God, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Israel, that He is alone in His world, ruling all four corners of the universe.
@@ -7549,7 +7549,7 @@ He causes the dew to descend.
 בחורף:
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:*
+*From the Musaf of* Shemini Atzeres *until the* Musaf *of the first day of Pesach you should say:*
 
 
 ###### Siddur Sefard, Weekday Shacharit, Amidah 13
@@ -8483,7 +8483,7 @@ Remember us Adonoy, our God, on this day for well-being; be mindful of us on thi
 שכח ולא אמר יעלה ויבא אם נזכר קודם שאמר יהיו לרצון חוזר ומתחיל רצה. ואפלו אם נזכר קודם שהתחיל מודים כיון שסים ברכת המחזיר שכינתו לציון צריך להתחיל רצה. אך אם נזכר קודם ברכת המחזיר שכינתו לציון אומרו שם ומסים ותחזינה עינינו וכו'. ואם לא נזכר עד לאחר יהיו לרצון וגו' חוזר לראש התפלה.
 
 
-If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, "We are thankful," you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying "מוֹדִים" "We are thankful," but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, "Be pleased." If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the*Shemoneh Esrei* of *Shacharis* be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.
+If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, "We are thankful," you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying "מוֹדִים" "We are thankful," but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, "Be pleased." If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the *Shemoneh Esrei* of *Shacharis* be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.
 
 
 ###### Siddur Sefard, Weekday Shacharit, Amidah 91
@@ -10217,7 +10217,7 @@ Blessed is the Name of the Master of the universe. Blessed is Your crown and You
 **גַּדְּ֒לוּ לַיהוָֹה אִתִּי וּנְ֒רוֹמְ֒מָה שְׁמוֹ יַחְדָּו:**
 
 
-**Declare the greatness of Adonoy, with me.** **and let us exalt His Name together.**
+**Declare the greatness of Adonoy, with me. and let us exalt His Name together.**
 
 
 ###### Siddur Sefard, Weekday Shacharit, Torah Reading 10
@@ -10895,7 +10895,7 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 **יְהַלְ֒לוּ אֶת־שֵׁם יְהֹוָה כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:**
 
 
-**They will praise the Name of Adonoy** **for His Name alone is exalted.**
+**They will praise the Name of Adonoy for His Name alone is exalted.**
 
 
 ###### Siddur Sefard, Weekday Shacharit, Ashrei 26
@@ -14834,7 +14834,7 @@ Remember us Adonoy, our God, on this day for well-being; be mindful of us on thi
 שכח ולא אמר יעלה ויבא אם נזכר קודם שאמר יהיו לרצון חוזר ומתחיל רצה. ואפלו אם נזכר קודם שהתחיל מודים כיון שסים ברכת המחזיר שכינתו לציון צריך להתחיל רצה. אך אם נזכר קודם ברכת המחזיר שכינתו לציון אומרו שם ומסים ותחזינה עינינו וכו'. ואם לא נזכר עד לאחר יהיו לרצון וגו' חוזר לראש התפלה.
 
 
-If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, "We are thankful," you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying "מוֹדִים" "We are thankful," but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, "Be pleased." If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the*Shemoneh Esrei* of *Shacharis* be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.
+If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, "We are thankful," you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying "מוֹדִים" "We are thankful," but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, "Be pleased." If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the *Shemoneh Esrei* of *Shacharis* be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.
 
 
 ###### Siddur Sefard, Weekday Mincha, Amidah 93
@@ -14867,7 +14867,7 @@ And may our eyes behold Your merciful return to Zion. Blessed are You, Adonoy, W
 כשאומר מודים כורע ראשו וגופו כאגמון עד שיתפקקו כל חוליות שבשדרה. וכשהוא כורע יכרע במהירות בפעם אחת וכשהוא זוקף זוקף בנחת ראשו תחלה ואחר כך גופו שלא תהא עליו כמשאוי (שו"ע או"ח סי' קיג)
 
 
-*At the words,*We are thankful, *bend forward; at*Adonoy *return to an upright position.*
+*At the words,* We are thankful, *bend forward; at* Adonoy *return to an upright position.*
 
 
 ###### Siddur Sefard, Weekday Mincha, Amidah 96
@@ -16417,7 +16417,7 @@ The following three words should be said when praying without a minyan:
 **שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵֽינוּ יְהֹוָה אֶחָד:**
 
 
-**Hear, Israel:** **Adonoy is our God, Adonoy is One.**
+**Hear, Israel: Adonoy is our God, Adonoy is One.**
 
 
 ###### Siddur Sefard, Weekday Maariv, The Shema 12
@@ -16854,7 +16854,7 @@ He causes the dew to descend.
 בחורף:
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:*
+*From the Musaf of* Shemini Atzeres *until the* Musaf *of the first day of Pesach you should say:*
 
 
 ###### Siddur Sefard, Weekday Maariv, Amidah 13
@@ -23906,7 +23906,7 @@ Blessed are You, Adonoy our God, King of the Universe, Who creates the fruit of 
 בחול קודם ברכת המזון אומרים:
 
 
-*Psalm 137 is recited before*Birkas Hamazon*on weekdays in memory of the destruction of the Beis Hamikdash:*
+*Psalm 137 is recited before* Birkas Hamazon *on weekdays in memory of the destruction of the Beis Hamikdash:*
 
 
 ###### Siddur Sefard, Birchat HaMazon, Birchat HaMazon 2
@@ -24038,7 +24038,7 @@ The Name of Adonoy will be blessed from now forever.
 **יְהִי שֵׁם** יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם:
 
 
-**"The Name of Adonoy will be blessed** **from now forever."**
+**"The Name of Adonoy will be blessed from now forever."**
 
 
 ###### Siddur Sefard, Birchat HaMazon, Birchat HaMazon 14
@@ -24060,7 +24060,7 @@ The Name of Adonoy will be blessed from now forever.
 **בִּרְשׁוּת** מָרָנָן וְרַבָּנָן וְרַבּוֹתַי נְבָרֵךְ (בעשרה אֱלֺהֵֽינוּ) שֶׁאָכַֽלְנוּ מִשֶּׁלּוֹ:
 
 
-**"With your permission** **our masters and teachers,** **Let us bless (our God,) Him,** **for we have eaten of His bounty."**
+**"With your permission our masters and teachers, Let us bless (our God,) Him, for we have eaten of His bounty."**
 
 
 ###### Siddur Sefard, Birchat HaMazon, Birchat HaMazon 16
@@ -24104,7 +24104,7 @@ Blessed is (our God) He for we have eaten of His bounty and through His goodness
 **בָּרוּךְ** (בעשרה אֱלֺהֵֽינוּ) שֶֽׁאָכַֽלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִֽינוּ:
 
 
-**"Blessed is (our God) He** **for we have eaten of His bounty** **and through His goodness we live."**
+**"Blessed is (our God) He for we have eaten of His bounty and through His goodness we live."**
 
 
 ###### Siddur Sefard, Birchat HaMazon, Birchat HaMazon 20
@@ -24589,7 +24589,7 @@ Remember us Adonoy, our God, on this day for well-being; be mindful of us on thi
 שכח לומר רצה בשבת או יעלה ויבא בראש חודש ויום טוב וחול המועד ונזכר קודם שאמר השם מברכת בונה ירושלים אומרו שם אבל אם אמר השם אם נזכר קודם שהתחיל הטוב והמטיב ראה להלן דיני שכחה:
 
 
-*If you forgot to say רְצֵה or יַעֲלֶה וְיָבֹא and became aware of it before starting the fourth blessing (הַטּוֹב וְהַמֵּטִיב), or even if you are in doubt, see below for the appropriate blessing. If you reminded yourself*after*you had already begun the fourth blessing and have said: בָּרוּךְ אַתָּה ה', then you must repeat the entire Birkas Hamazon. These laws apply only to Shabbos, and the Festival days of Pesach, Shavuos and Sukkos. On Chol Ha-Moed or on Rosh Chodesh days that do not fall on Shabbos, you need not repeat the Birkas Hamazon even though you began the blessing of הַטּוֹב וְהַמֵּטִיב.*
+*If you forgot to say רְצֵה or יַעֲלֶה וְיָבֹא and became aware of it before starting the fourth blessing (הַטּוֹב וְהַמֵּטִיב), or even if you are in doubt, see below for the appropriate blessing. If you reminded yourself* after *you had already begun the fourth blessing and have said: בָּרוּךְ אַתָּה ה', then you must repeat the entire Birkas Hamazon. These laws apply only to Shabbos, and the Festival days of Pesach, Shavuos and Sukkos. On Chol Ha-Moed or on Rosh Chodesh days that do not fall on Shabbos, you need not repeat the Birkas Hamazon even though you began the blessing of הַטּוֹב וְהַמֵּטִיב.*
 
 
 ###### Siddur Sefard, Birchat HaMazon, Birchat HaMazon 62
@@ -28683,7 +28683,7 @@ Refrain: Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
 חרוז זה של בואי בשלום יאמר האדם בשמחה עצומה עד מאד. כי בחרוז זה מקבל האדם נפש יתירה דליל שבת קודש ואנו קוראין לשכינה הקדושה בואי בשלום עטרת בעלה כו׳ תוך אמוני עם סגולה פי׳ שתשרה עלינו עם קדוש הישראלי שנקראים עם סגולה בסוד נפש יתירה: (יסוד ושרש העבודה)
 
 
-The chazzan and congregation turn to face the entrance while reciting this verse. While saying the words בּוֹאִי כַלָּה , Come Bride*bow and turn back, to signify that the Sabbath is entering.*
+The chazzan and congregation turn to face the entrance while reciting this verse. While saying the words בּוֹאִי כַלָּה , Come Bride *bow and turn back, to signify that the Sabbath is entering.*
 
 
 ###### Siddur Sefard, Kabbalat Shabbat 37
@@ -28834,7 +28834,7 @@ When one is praying without a minyan, continue with the following:
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Eve%20Maariv,_Shabbat%20Eve%20Maariv/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Eve%20Maariv,_Shabbat%20Eve%20Maariv/r/6)
 
 
-**חזן:** **בָּרְכוּ** אֶת יְהֹוָה הַמְּבֹרָךְ:
+**חזן: בָּרְכוּ** אֶת יְהֹוָה הַמְּבֹרָךְ:
 
 
 The Chazzan *says:* Bless Adonoy Who is blessed.
@@ -28845,7 +28845,7 @@ The Chazzan *says:* Bless Adonoy Who is blessed.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Eve%20Maariv,_Shabbat%20Eve%20Maariv/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Eve%20Maariv,_Shabbat%20Eve%20Maariv/r/7)
 
 
-**קהל וחזן:** **בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
+**קהל וחזן: בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
 
 
 The congregation responds and the Chazzan repeats: Blessed is Adonoy, Who is blessed forever and ever.
@@ -29224,7 +29224,7 @@ Sustainer of the living with kindliness, Resurrector of the dead with great merc
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Eve%20Maariv,_Amidah/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Eve%20Maariv,_Amidah/r/8)
 
 
-בשבת שובה: **מִי כָמוֹךָ אָב הָרַחֲמָן, זוֹכֵר יְצוּרָיו בְּרַחֲמִים לְחַיִּים **
+בשבת שובה: **מִי כָמוֹךָ אָב הָרַחֲמָן, זוֹכֵר יְצוּרָיו בְּרַחֲמִים לְחַיִּים**
 
 
 (During the Ten Days of Penitence add: Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)
@@ -29652,7 +29652,7 @@ Blessed are You, Adonoy, our God and God of our fathers, God of Abraham, God of 
 **מָגֵן** אָבוֹת בִּדְבָרוֹ, מְחַיֵּה מֵתִים בְּמַאֲמָרוֹ, הָאֵל (בְּשַׁבָּת שׁוּבָה: **הַמֶּלֶךְ**) הַקָּדוֹשׁ שֶׁאֵין כָּמוֹהוּ, הַמֵּנִיחַ לְעַמּוֹ בְּיוֹם שַׁבַּת קָדְשׁוֹ, כִּי בָם רָצָה לְהָנִיחַ לָהֶם. לְפָנָיו נַעֲבֹד בְּיִרְאָה וָפַחַד, וְנוֹדֶה לִשְׁמוֹ בְּכָל יוֹם תָּמִיד מֵעֵין הַבְּרָכוֹת, אֵל הַהוֹדָאוֹת, אֲדוֹן הַשָּׁלוֹם, מְקַדֵּשׁ הַשַּׁבָּת וּמְבָרֵךְ שְּׁבִיעִי, וּמֵנִיחַ בִּקְדֻשָּׁה לְעַם מְדֻשְּׁנֵי עֹנֶג, זֵכֶר לְמַעֲשֵׂה בְרֵאשִׁית:
 
 
-The congregation may recite the following paragraph, which should then be repeated aloud *and*in its entirety *by the Chazzan.*
+The congregation may recite the following paragraph, which should then be repeated aloud *and* in its entirety *by the Chazzan.*
 Shield of [our] fathers with His word,²⁸ Resurrector of the dead²⁹ with His utterance; *the Almighty, the Holy One³⁰ (*Between Rosh Hashanah and Yom Kippur, substitute:) the King, the Holy One) Who has no peer. He gives rest to His people³¹ on the day of His holy Shabbos for with them He was pleased to grant them rest. Before Him we will serve³² with fear and trepidation, and give thanks to His Name³³ every day continuously, from the essence of the blessings.³⁴ Almighty of thanksgiving, Master of peace,³⁵ Sanctifier of the Shabbos, Who blesses the seventh day and grants rest in sanctity to a people sated with delight— in commemoration of the work of creation.³⁶
 
 footnotes:
@@ -29774,7 +29774,7 @@ Exalted and sanctified be His great Name in the world which He created according
 חזן: **בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:**
 
 
-The Chazzan*says:* Bless Adonoy Who is blessed.
+The Chazzan *says:* Bless Adonoy Who is blessed.
 
 
 ###### Siddur Sefard, Shabbat Eve Maariv, Vayechulu 15
@@ -29944,7 +29944,7 @@ May Adonoy bless you and guard you. May Adonoy shine His countenance upon you an
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Evening%20Meal,_Blessing%20the%20Children/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Evening%20Meal,_Blessing%20the%20Children/r/9)
 
 
-**(ג"פ:)** **שַׁבָּת שָלוֹם וּמְבֹרָךְ**
+**(ג"פ:) שַׁבָּת שָלוֹם וּמְבֹרָךְ**
 
 
 
@@ -30557,7 +30557,7 @@ footnotes:
 מצות עשה לקדש על היין בכניסת ש"ק. גם הנשים חייבות בקידוש היום ומוציאות את הנשים בשעת הדחק וקטן אינו מוציא אותן לכן תקדש האשה לעצמה או תאמר עמו מלה במלה. אסור לטעום כלום קודם שיקדש אפילו מים. ואפילו התחיל לאכול מבעוד יום צריך להפסיק ופורס מפה על הפת ומקדש על היין ושותה ואחר כך מגלה את הפת. ואם היה סועד ושותה יין וקידש היום אומר קידוש על היין בלא ברכת היין. ולעולם אינו צריך ברכת המוציא כשחוזר לאכילתו. אם לא קידש בלילה בין בשוגג בין במזיד יש לו תשלומין למחר כל היום ואומר כל הקידוש של לילה מלבד ויכולו: אמר המחבר מה אעשה לפסקנים האחרונים שהתירו הקידוש על הפת. כי לפי הסוד הרמוז בו אין לקדש ואין להבדיל כי אם על היין וכו'. לכן ישתדל אדם לקדש על היין דוקא:
 
 
-The fourth of the Ten Commandments bids us “ זָכוֹר אֶת יוֹם הַשַׁבָּת לְקַדְשׁוֹ ”, Remember the Shabbos day,*Lekadsho* to keep it holy (*Exodus* 20:8). The word also implies*to sanctify it.* Jewish law therefore requires us to sanctify the Shabbos at its beginning—and at its conclusion—with an oral declaration. Thus we have the mitzvah of*Kiddush* upon the arrival of the Shabbos and*Havdala* at its conclusion. Most halachic authorities agree that the Scriptural command to proclaim the sanctity of the Shabbos is fulfilled by reciting the middle blessing of the Friday night *Shemoneh Esreh.* The command to recite the *Kiddush* at home, over wine, is rabbinic. In Babylonia it was customary to recite*Kiddush* over wine in the synagogue at the end of the Friday night service for the travelers who remained in the synagogue to eat and sleep. (*Pesachim* 101a, see*Tosofos* s.v. דְאָכְלוּ)
+The fourth of the Ten Commandments bids us “ זָכוֹר אֶת יוֹם הַשַׁבָּת לְקַדְשׁוֹ ”, Remember the Shabbos day, *Lekadsho* to keep it holy ( *Exodus* 20:8). The word also implies *to sanctify it.* Jewish law therefore requires us to sanctify the Shabbos at its beginning—and at its conclusion—with an oral declaration. Thus we have the mitzvah of *Kiddush* upon the arrival of the Shabbos and *Havdala* at its conclusion. Most halachic authorities agree that the Scriptural command to proclaim the sanctity of the Shabbos is fulfilled by reciting the middle blessing of the Friday night *Shemoneh Esreh.* The command to recite the *Kiddush* at home, over wine, is rabbinic. In Babylonia it was customary to recite *Kiddush* over wine in the synagogue at the end of the Friday night service for the travelers who remained in the synagogue to eat and sleep. ( *Pesachim* 101a, see *Tosofos* s.v. דְאָכְלוּ)
 In many synagogues in the diaspora it is still customary to recite this *Kiddush.* But in Eretz Yisroel, the custom was never instituted, and so to this day, *Kiddush* is not recited there on Friday night. It is forbidden to eat on Friday night without first reciting *Kiddush,* to be followed *immediately* by the meal. When *Kiddush* is said over wine, the *challa* loaves must be covered. When wine is not available on Friday night, it is permissible to recite *Kiddush* over two whole *challa* loaves; in such an instance, the *challa* need not be covered. When reciting *Kiddush* over bread, you must wash your hands and say the berachah *“Al netilas yodayim”* before reciting the *Kiddush.* Halachic opinions differ as to whether *Kiddush* should be said while standing or while seated at the table. Both practices are widespread and one should follow family tradition or the tradition of one's teachers in this matter.
 
 
@@ -30612,7 +30612,7 @@ footnotes:
 סַבְרִי מָרָנָן וְרַבָּנָן וְרַבּוֹתַי:
 
 
-(When reciting Kiddush*on wine)* Attention! our masters and our teachers
+(When reciting Kiddush *on wine)* Attention! our masters and our teachers
 
 
 ###### Siddur Sefard, Shabbat Evening Meal, Shabbat Eve Kiddush 7
@@ -32394,7 +32394,7 @@ footnotes:
 **מִזְמוֹר** שִׁירוּ לַיהֹוָה שִׁיר חָדָשׁ כִּי נִפְלָאוֹת עָשָׂה הוֹשִׁיעָה לוֹ יְמִינוֹ וּזְרוֹעַ קָדְשׁוֹ: הוֹדִיעַ יְהֹוָה יְשׁוּעָתוֹ לְעֵינֵי הַגּוֹיִם גִּלָּה צִדְקָתוֹ: זָכַר חַסְדּוֹ וֶאֱמוּנָתוֹ לְבֵית יִשְׂרָאֵל רָאוּ כָל אַפְסֵי אָרֶץ אֵת יְשׁוּעַת אֱלֹהֵינוּ: הָרִיעוּ לַיהֹוָה כָּל הָאָרֶץ פִּצְחוּ וְרַנְּנוּ וְזַמֵּרוּ: זַמְּרוּ לַיהֹוָה בְּכִנּוֹר בְּכִנּוֹר וְקוֹל זִמְרָה: בַּחֲצֹצְרוֹת וְקוֹל שׁוֹפָר הָרִיעוּ לִפְנֵי הַמֶּלֶךְ יְהֹוָה: יִרְעַם הַיָּם וּמְלֹאוֹ תֵּבֵל וְיֹשְׁבֵי בָהּ: נְהָרוֹת יִמְחֲאוֹ כָף יַחַד הָרִים יְרַנֵּנוּ: לִפְנֵי יְהֹוָה כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט תֵּבֵל בְּצֶדֶק וְעַמִּים בְּמֵישָׁרִים:
 
 
-A Psalm. Sing to Adonoy, a new song⁶⁶ for He has performed wonders; His right hand effected deliverance for Him [as did] His holy arm. Adonoy has made known⁶⁷ His deliverance, before the eyes of the nations He has revealed His justice. He remembered His kindliness and faithfulness⁶⁸ to the House of Israel; all the ends of the earth have seen the deliverance of our God. Raise your voice unto Adonoy all [inhabitants of] the earth! burst forth into exultation, sing, and play music! Play to Adonoy with a harp, with harp and the sound of music. With trumpets and the sound of the*shofar* raise your voices before the King, Adonoy. The sea and its fullness, will roar with joy! [also] the world and those who dwell therein. Rivers will clap hands, together, mountains will sing. Before Adonoy when He comes to judge the earth; He will judge mankind with righteousness and peoples with uprightness.
+A Psalm. Sing to Adonoy, a new song⁶⁶ for He has performed wonders; His right hand effected deliverance for Him [as did] His holy arm. Adonoy has made known⁶⁷ His deliverance, before the eyes of the nations He has revealed His justice. He remembered His kindliness and faithfulness⁶⁸ to the House of Israel; all the ends of the earth have seen the deliverance of our God. Raise your voice unto Adonoy all [inhabitants of] the earth! burst forth into exultation, sing, and play music! Play to Adonoy with a harp, with harp and the sound of music. With trumpets and the sound of the *shofar* raise your voices before the King, Adonoy. The sea and its fullness, will roar with joy! [also] the world and those who dwell therein. Rivers will clap hands, together, mountains will sing. Before Adonoy when He comes to judge the earth; He will judge mankind with righteousness and peoples with uprightness.
 
 footnotes:
 ⁶⁶ God will remember the kindness He promised to Israel, because of His faithfulness.— Etz Yosef
@@ -32472,7 +32472,7 @@ footnotes:
 **הוֹדוּ** לַיהֹוָה כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ:
 
 
-The Talmud (*Pesachim* 118a) calls this*psalm* הַלֵל הַגָדוֹל,*the great praise,* because it describes how God, enthroned on high, sustains every living creature. The first twenty four verses call on us to thank God, the Master of the Universe, Who created it, redeemed us from Egypt, caused us to inherit the lands of Sichon and Og, and delivered us from our enemies. The twenty-fifth verse, נוֹתֵן לֶחֶם לְכָל בָּשָׂר,*He gives food to all flesh,* is viewed as the climax of the entire*psalm* . Feeding every creature, day in and day out, is the greatest manifestation of God's provident kindliness. Though He rules in supreme splendor, God is close to the needs of every creature.
+The Talmud ( *Pesachim* 118a) calls this *psalm* הַלֵל הַגָדוֹל, *the great praise,* because it describes how God, enthroned on high, sustains every living creature. The first twenty four verses call on us to thank God, the Master of the Universe, Who created it, redeemed us from Egypt, caused us to inherit the lands of Sichon and Og, and delivered us from our enemies. The twenty-fifth verse, נוֹתֵן לֶחֶם לְכָל בָּשָׂר, *He gives food to all flesh,* is viewed as the climax of the entire *psalm* . Feeding every creature, day in and day out, is the greatest manifestation of God's provident kindliness. Though He rules in supreme splendor, God is close to the needs of every creature.
 Thank Adonoy for He is good, for His kindliness endures forever.⁷³
 
 footnotes:
@@ -33010,7 +33010,7 @@ song and praise [pertain] to Him Who lives eternally;
 **הֲרֵינִי** מְזַמֵּן אֶת פִּי לְהוֹדוֹת וּלְהַלֵּל וּלְשַׁבֵּחַ אֶת בּוֹרְאִי לְשֵׁם יִחוּד קוּדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ עַל יְדֵי הַהוּא טָמִיר וְנֶעְלָם בְּשֵׁם כָּל יִשְׂרָאֵל:
 
 
-This blessing introduces the*Pesukei Dezimrah* . It was mentioned by Rabbi Isaac Alfasi (Rif) over 800 years ago in his commentary to*Maseches Berachos* 32. The*Taz* (Orach Chaim 51:1) states that this prayer was instituted by the “Men of the Great Assembly.” The blessing contains eighty-seven words suggesting the numerical value of פָּז*poz,* refined gold.
+This blessing introduces the *Pesukei Dezimrah* . It was mentioned by Rabbi Isaac Alfasi (Rif) over 800 years ago in his commentary to *Maseches Berachos* 32. The *Taz* (Orach Chaim 51:1) states that this prayer was instituted by the “Men of the Great Assembly.” The blessing contains eighty-seven words suggesting the numerical value of פָּז *poz,* refined gold.
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Pesukei D'Zimrah 72
@@ -33338,7 +33338,7 @@ footnotes:
 תקנו לומר נשמת בשבת על שם נשמה יתירה הניתנת לאדם בשבת. יאמר כל השבח בשמחה עצומה. ומגודל התשוקה יקבל על עצמו מסירת נפש:
 
 
-The Mishna, (*Maseches Pesachim* 117b) refers to the following prayer as בִּרְכַּת הַשִּׁיר ,*the blessing of song.* Some commentaries suggest that it is so named because it forms a lengthy song that concludes with the blessing of יִשְׁתַּבַּח on page 000. On weekdays, when there is not sufficient time to concentrate adequately on our prayers, we merely recite the concluding blessing of יִשְׁתַּבַּח , but on Sabbaths and Festivals we recite the prayer in its entirety.
+The Mishna, ( *Maseches Pesachim* 117b) refers to the following prayer as בִּרְכַּת הַשִּׁיר , *the blessing of song.* Some commentaries suggest that it is so named because it forms a lengthy song that concludes with the blessing of יִשְׁתַּבַּח on page 000. On weekdays, when there is not sufficient time to concentrate adequately on our prayers, we merely recite the concluding blessing of יִשְׁתַּבַּח , but on Sabbaths and Festivals we recite the prayer in its entirety.
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Pesukei D'Zimrah 90
@@ -33513,10 +33513,10 @@ May His great Name be blessed forever and for all eternity. Blessed and praised,
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Morning%20Services,_Pesukei%20D%27Zimrah/r/104](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Morning%20Services,_Pesukei%20D%27Zimrah/r/104)
 
 
-חזן:**בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:**
+חזן: **בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:**
 
 
-The Chazzan*says:* Bless Adonoy Who is blessed.
+The Chazzan *says:* Bless Adonoy Who is blessed.
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Pesukei D'Zimrah 105
@@ -33543,7 +33543,7 @@ The Chazzan*says:* Bless Adonoy Who is blessed.
 קהל: **בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֶד:**
 
 
-The Congregation responds and the Chazzan*repeats:* Blessed is Adonoy, Who is blessed forever and ever.
+The Congregation responds and the Chazzan *repeats:* Blessed is Adonoy, Who is blessed forever and ever.
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Pesukei D'Zimrah 108
@@ -33565,7 +33565,7 @@ The Congregation responds and the Chazzan*repeats:* Blessed is Adonoy, Who is bl
 **ק"ש וברכותיה**
 
 
-The two blessings יוֹצֵר אוֹר “He Who forms light” and אַהֲבָה רַבָּה “Great love,” are referred to as the blessings preceding Shema (*Maseches Berachos* 11a). According to Rambam they were formulated by Ezra and his Court (*Laws of Shema* 1:7). You may not interrupt your prayers from this point on until after the*Shemoneh Esrei* . But you may answer “Amein” to the blessings of הָאֵל הַקָּדוֹשׁ “The Holy Powerful One” and שׁוֹמֵעַ תְּפִילָה “He Who heeds prayer;” say the thrice-repeated קָדוֹשׁ “Holy . . .” and בָּרוּךְ כְּבוֹד “Blessed is the glory . . .” of Kedusha; and answer Barechu. You may also answer אָמֵן יְהֵא שְׁמֵהּ רַבָּא “Amein, May His great Name,” when you hear Kaddish.” You may also answer Amein after the blessings of יוֹצֵר הַמְּאוֹרוֹת , “Who forms the luminaries,” and הָבּוֹחֵר בְּעַמוֹ יִשׂרָאֵל בְּאַהֲבָה , “Who chooses His people Israel with love.” For a more detailed exposition of these laws, see *Metsudah Kitzur Shulchan Aruch,* Vol. I, pp. 172-176.
+The two blessings יוֹצֵר אוֹר “He Who forms light” and אַהֲבָה רַבָּה “Great love,” are referred to as the blessings preceding Shema ( *Maseches Berachos* 11a). According to Rambam they were formulated by Ezra and his Court ( *Laws of Shema* 1:7). You may not interrupt your prayers from this point on until after the *Shemoneh Esrei* . But you may answer “Amein” to the blessings of הָאֵל הַקָּדוֹשׁ “The Holy Powerful One” and שׁוֹמֵעַ תְּפִילָה “He Who heeds prayer;” say the thrice-repeated קָדוֹשׁ “Holy . . .” and בָּרוּךְ כְּבוֹד “Blessed is the glory . . .” of Kedusha; and answer Barechu. You may also answer אָמֵן יְהֵא שְׁמֵהּ רַבָּא “Amein, May His great Name,” when you hear Kaddish.” You may also answer Amein after the blessings of יוֹצֵר הַמְּאוֹרוֹת , “Who forms the luminaries,” and הָבּוֹחֵר בְּעַמוֹ יִשׂרָאֵל בְּאַהֲבָה , “Who chooses His people Israel with love.” For a more detailed exposition of these laws, see *Metsudah Kitzur Shulchan Aruch,* Vol. I, pp. 172-176.
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Shema & Blessings 2
@@ -33816,7 +33816,7 @@ footnotes:
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Morning%20Services,_Shema%20%26%20Blessings/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Morning%20Services,_Shema%20%26%20Blessings/r/18)
 
 
-**אַהֲבַת** עוֹלָם ** (אַהֲבָה רַבָּה) ** אֲהַבְתָּנוּ יְהֹוָה אֱלֹהֵינוּ, חֶמְלָה גְּדוֹלָה וִיתֵרָה חָמַלְתָּ עָלֵינוּ. אָבִינוּ מַלְכֵּנוּ, בַּעֲבוּר שִׁמְךָ הַגָּדוֹל וּבַעֲבוּר אֲבוֹתֵינוּ שֶׁבָּטְחוּ בְּךָ וַתְּלַמְּדֵם חֻקֵּי חַיִּים לַעֲשׂוֹת רְצוֹנְךָ בְּלֵבָב שָׁלֵם, כֵּן תְּחָנֵּנוּ וּתְלַמְּדֵנוּ, אָבִינוּ אָב הָרַחֲמָן הַמְרַחֵם, רַחֵם עָלֵינוּ, וְתֵן בְּלִבֵּנוּ בִּינָה לְהָבִין, וּלְהַשְׂכִּיל, לִשְׁמֹעַ, לִלְמֹד וּלְלַמֵּד, לִשְׁמֹר וְלַעֲשׂוֹת וּלְקַיֵּים אֶת כָּל דִּבְרֵי תַּלְמוּד תוֹרָתֶךָ בְּאַהֲבָה: וְהָאֵר עֵינֵינוּ בְּתוֹרָתֶךָ וְדַבֵּק לִבֵּנוּ בְמִצְוֹתֶיךָ, וְיַחֵד לְבָבֵנוּ לְאַהֲבָה וּלְיִרְאָה אֶת שְׁמֶךָ. לְמַעַן לֹא נֵבושׁ וְלֹא נִכָּלֵם וְלֹא נִכָּשֵׁל לָעוֹלָם וָעֶד. כִּי בְשֵׁם קָדְשְׁךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא בָּטָחְנוּ, נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתֶךָ, וְרַחֲמֶיךָ יְהֹוָה אֱלֹהֵינוּ וַחֲסָדֶיךָ הָרַבִּים, אַל יַעַזְבוּנוּ נֶצַח סֶלָה וָעֶד: מַהֵר יאחוז בארבע הציציות בידו השמאלית בין קמיצה לזרת כנגד הלב וְהַבֵא עָלֵינוּ בְּרָכָה וְשָׁלוֹם מֵאַרְבַּע כַּנְפוֹת כָּל הָאָרֶץ, וּשְׁבוֹר עֻלֵּנוּ (נ"א עֹל הַגּוֹיִם) מֵעַל צַוָּארֵנוּ, וְתֹלִיכֵנוּ מְהֵרָה קוֹמְמִיּוּת לְאַרְצֵנוּ, כִּי אֵל פּוֹעֵל יְשׁוּעוֹת אַתָּה, וּבָנוּ בָחַרְתָּ מִכָּל עַם וְלָשׁוֹן, וְקֵרַבְתָּנוּ מַלְכֵּנוּ לְשִׁמְךָ הַגָּדוֹל סֶלָה בֶּאֱמֶת בְּאַהֲבָה, לְהוֹדוֹת לָךָ וּלְיַחֶדְךָ בְּאַהֲבָה, וּלְאַהֲבָה אֶת שְּׁמֶךָ, בָּרוּךְ אַתָּה יְהֹוָה, הַבּוֹחֵר בְּעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה:
+**אַהֲבַת** עוֹלָם **(אַהֲבָה רַבָּה)** אֲהַבְתָּנוּ יְהֹוָה אֱלֹהֵינוּ, חֶמְלָה גְּדוֹלָה וִיתֵרָה חָמַלְתָּ עָלֵינוּ. אָבִינוּ מַלְכֵּנוּ, בַּעֲבוּר שִׁמְךָ הַגָּדוֹל וּבַעֲבוּר אֲבוֹתֵינוּ שֶׁבָּטְחוּ בְּךָ וַתְּלַמְּדֵם חֻקֵּי חַיִּים לַעֲשׂוֹת רְצוֹנְךָ בְּלֵבָב שָׁלֵם, כֵּן תְּחָנֵּנוּ וּתְלַמְּדֵנוּ, אָבִינוּ אָב הָרַחֲמָן הַמְרַחֵם, רַחֵם עָלֵינוּ, וְתֵן בְּלִבֵּנוּ בִּינָה לְהָבִין, וּלְהַשְׂכִּיל, לִשְׁמֹעַ, לִלְמֹד וּלְלַמֵּד, לִשְׁמֹר וְלַעֲשׂוֹת וּלְקַיֵּים אֶת כָּל דִּבְרֵי תַּלְמוּד תוֹרָתֶךָ בְּאַהֲבָה: וְהָאֵר עֵינֵינוּ בְּתוֹרָתֶךָ וְדַבֵּק לִבֵּנוּ בְמִצְוֹתֶיךָ, וְיַחֵד לְבָבֵנוּ לְאַהֲבָה וּלְיִרְאָה אֶת שְׁמֶךָ. לְמַעַן לֹא נֵבושׁ וְלֹא נִכָּלֵם וְלֹא נִכָּשֵׁל לָעוֹלָם וָעֶד. כִּי בְשֵׁם קָדְשְׁךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא בָּטָחְנוּ, נָגִילָה וְנִשְׂמְחָה בִּישׁוּעָתֶךָ, וְרַחֲמֶיךָ יְהֹוָה אֱלֹהֵינוּ וַחֲסָדֶיךָ הָרַבִּים, אַל יַעַזְבוּנוּ נֶצַח סֶלָה וָעֶד: מַהֵר יאחוז בארבע הציציות בידו השמאלית בין קמיצה לזרת כנגד הלב וְהַבֵא עָלֵינוּ בְּרָכָה וְשָׁלוֹם מֵאַרְבַּע כַּנְפוֹת כָּל הָאָרֶץ, וּשְׁבוֹר עֻלֵּנוּ (נ"א עֹל הַגּוֹיִם) מֵעַל צַוָּארֵנוּ, וְתֹלִיכֵנוּ מְהֵרָה קוֹמְמִיּוּת לְאַרְצֵנוּ, כִּי אֵל פּוֹעֵל יְשׁוּעוֹת אַתָּה, וּבָנוּ בָחַרְתָּ מִכָּל עַם וְלָשׁוֹן, וְקֵרַבְתָּנוּ מַלְכֵּנוּ לְשִׁמְךָ הַגָּדוֹל סֶלָה בֶּאֱמֶת בְּאַהֲבָה, לְהוֹדוֹת לָךָ וּלְיַחֶדְךָ בְּאַהֲבָה, וּלְאַהֲבָה אֶת שְּׁמֶךָ, בָּרוּךְ אַתָּה יְהֹוָה, הַבּוֹחֵר בְּעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה:
 
 
 [With] everlasting love You have loved us⁵⁰ Adonoy, our God; [With] great and abundant pity⁵¹ have You pitied us. Our Father, our King! for the sake of your great Name and for the sake of our forefathers who trusted in You, and whom You taught statutes of life, carry out your will with a perfect heart, so too, be gracious to us and teach us. Our Father, merciful Father, Who acts with compassion have compassion on us and put into our hearts to understand, to comprehend, and to be intellectually creative, to listen, to learn, and to teach, to preserve, to practice, and to fulfill⁵² all the words of instruction in Your Torah with love. And enlighten our eyes in Your Torah, and cause our hearts to hold fast to Your commandments, and unify⁵³ our hearts to love and fear Your Name; and may we not be subject to shame,⁵⁴ disgrace or stumbling forever for in Your holy Name— great, mighty and awesome— have we trusted; may we exult and rejoice in Your deliverance. And may Your mercy Adonoy our God, and Your abundant kindness never forsake us. Hasten and bring upon us blessing and peace quickly from the four corners of the earth break the yoke of the nations from our neck and speedily lead us upright⁵⁵ to our land. Because, You are the Almighty, Who performs acts of deliverance,⁵⁶ and You have chosen us⁵⁷ from among all peoples and tongues, and You have brought us near our king to Your great Name, forever in truth; with love, that we may give thanks⁵⁸ to You, and proclaim Your Oneness, with love. and love Your Name. Blessed are You, Adonoy, Who chooses His people Israel with love.
@@ -33842,7 +33842,7 @@ footnotes:
 
 
 The recitation of Shema was part of the daily worship in the Holy Temple, and our Sages ordained that it be recited in the synagogue service, providing it a central place in the morning and evening prayers of each Jew. Its importance may be judged from the fact that the very first Mishnah in the Oral Torah opens with the question, “From what time may the evening Shema be read?”
-In reading Shema, bear in mind that you are performing a Scriptural commandment. All three paragraphs should be read with*kavanah,* concentrated intention, on what you are saying. The entire Shema should be recited in awe and reverence as it proclaims the existence and unity of God; the Jews' complete dedication to God and His commandments; the belief in Divine justice; the remembrance of the Exodus and the selection of the Jews as God's Chosen People. These concepts are the pillars of the Jewish faith. Whenever this sign (°) appears (e.g. בְּכָלּ־לְּבָבְ֒ךָ), it indicates that you should be careful to pronounce each word distinctly. In many instances, the last letter of the first word and first letter of the second word are the same, the words might be read as one, which is not the proper way to fulfill the mitzvah of Kerias Shema.
+In reading Shema, bear in mind that you are performing a Scriptural commandment. All three paragraphs should be read with *kavanah,* concentrated intention, on what you are saying. The entire Shema should be recited in awe and reverence as it proclaims the existence and unity of God; the Jews' complete dedication to God and His commandments; the belief in Divine justice; the remembrance of the Exodus and the selection of the Jews as God's Chosen People. These concepts are the pillars of the Jewish faith. Whenever this sign (°) appears (e.g. בְּכָלּ־לְּבָבְ֒ךָ), it indicates that you should be careful to pronounce each word distinctly. In many instances, the last letter of the first word and first letter of the second word are the same, the words might be read as one, which is not the proper way to fulfill the mitzvah of Kerias Shema.
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Shema & Blessings 20
@@ -34131,7 +34131,7 @@ You are mighty forever, my Master; You are the Resurrector of the dead the power
 בקיץ: מוֹרִיד הַטָּל. בחורף: מַשִּׁיב הָרוּחַ וּמוֹרִיד הַגֶּשֶׁם.
 
 
-From the Musaf*of the first day of Pesach until the*Musaf*of Shemini Atzeres you should say:* He causes the dew to descend. (From the Musaf*of Shemini Atzeres until the*Musaf*of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.)
+From the Musaf*of the first day of Pesach until the*Musaf *of Shemini Atzeres you should say:* He causes the dew to descend. (From the Musaf*of Shemini Atzeres until the* Musaf *of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.)
 
 
 ###### Siddur Sefard, Shabbat Morning Services, Amidah 7
@@ -35041,7 +35041,7 @@ On a regular Shabbos, continue “Blessed is the Name”. When Yom Tov occurs on
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Morning%20Services,_Shabbat%20Torah%20Reading/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Shabbat%20Morning%20Services,_Shabbat%20Torah%20Reading/r/7)
 
 
-**יְהֹוָה יְהֹוָה. אֵל רַחוּם וְחַנּוּן. אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וֶאֱמֶת: נֹצֵר חֶסֶד לָאֲלָפִים. נֹשֵׂא עָוֹן וָפֶשַׁע וְחַטָּאָה וְנַקֵּה:**ג"פ:
+**יְהֹוָה יְהֹוָה. אֵל רַחוּם וְחַנּוּן. אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וֶאֱמֶת: נֹצֵר חֶסֶד לָאֲלָפִים. נֹשֵׂא עָוֹן וָפֶשַׁע וְחַטָּאָה וְנַקֵּה:** ג"פ:
 
 
 Adonoy, Adonoy, Almighty, Compassionate, and Gracious, Slow to anger and Abounding in kindness and truth. He preserves kindness for thousands of generations, forgiving iniquity, transgression and sin, and He cleanses [the penitent].⁷
@@ -35544,7 +35544,7 @@ This is the Torah which Moses placed before the children of Israel. at Adonoy's 
 קודם קריאת ההפטרה יברך המפטיר:
 
 
-*The Haftarah,* a selected reading from the Prophets, usually contains some reference to the text or theme of the Sidrah, the Torah Reading, which precedes it. According to*Avudraham,* the recitation of the*Haftarah,* was instituted during the period of persecution preceding the revolt of the Maccabees, when the actual Torah reading was prohibited. Readings from the Prophets were then substituted in order to review some of the teachings contained in the Torah itself. The word הַפְטָרָה is derived from the root פטר , which means to discharge or conclude. By reading the Haftarah, we conclude the reading of the Torah.
+*The Haftarah,* a selected reading from the Prophets, usually contains some reference to the text or theme of the Sidrah, the Torah Reading, which precedes it. According to *Avudraham,* the recitation of the *Haftarah,* was instituted during the period of persecution preceding the revolt of the Maccabees, when the actual Torah reading was prohibited. Readings from the Prophets were then substituted in order to review some of the teachings contained in the Torah itself. The word הַפְטָרָה is derived from the root פטר , which means to discharge or conclude. By reading the Haftarah, we conclude the reading of the Torah.
 Berachah recited before the reading of the Haftarah:
 
 
@@ -36179,7 +36179,7 @@ You are mighty forever, my Master; You are the Resurrector of the dead the power
 בקיץ: מוֹרִיד הַטָּל. בחורף: מַשִּׁיב הָרוּחַ וּמוֹרִיד הַגֶּשֶׁם.
 
 
-From the Musaf*of the first day of Pesach until the*Musaf*of Shemini Atzeres you should say:* He causes the dew to descend. (From the Musaf*of Shemini Atzeres until the*Musaf*of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.)
+From the Musaf*of the first day of Pesach until the*Musaf *of Shemini Atzeres you should say:* He causes the dew to descend. (From the Musaf*of Shemini Atzeres until the* Musaf *of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.)
 
 
 ###### Siddur Sefard, Musaf 7
@@ -36959,7 +36959,7 @@ Upon Israel, and upon our Sages, and upon their disciples, and upon all the disc
 **בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:**
 
 
-The Chazzan*says:* Bless Adonoy Who is blessed.
+The Chazzan *says:* Bless Adonoy Who is blessed.
 
 
 ###### Siddur Sefard, Musaf 75
@@ -39082,7 +39082,7 @@ Blessed is the Name of the Master of the universe. Blessed is Your crown and You
 שליח ציבור: **גַּדְּ֒לוּ לַיהוָֹה אִתִּי וּנְ֒רוֹמְ֒מָה שְׁמוֹ יַחְדָּו:**
 
 
-*The Chazzan says:* **Declare the greatness of Adonoy, with me.** **and let us exalt His Name together.**
+*The Chazzan says:* **Declare the greatness of Adonoy, with me. and let us exalt His Name together.**
 
 
 ###### Siddur Sefard, Shabbat Mincha, Korbanot 26
@@ -41785,7 +41785,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Third%20Meal,_Gott%20Fun%20Avraham/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Third%20Meal,_Gott%20Fun%20Avraham/r/4)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם דוּ בִּיזְט דָאךְ הַנּוֹתֵן לַיָּעֵף כֹּחַ. גִּיבּ דַּיינֶע לִיבֶּע יוּדִישֶׁע קִינְדֶערְלִיךְ אוֹיךְ כֹּחַ דִיךְ צוּ לוֹיבֶּען. אוּן נָאר דִיךְ צוּ דִינֶען אוּן קֵיין אַנְדֶערִין חָלִילָה נִישְׁט. אוּן אַז דִי וָואךְ אוּן דֶער חוֹדֶשׁ אוּן דֶער יָאר זָאל אוּנְז קוּמֶען צוּ גֶעזוּנְד אוּן צוּ מַזָּל אוּן צוּ בְּרָכָה וְהַצְלָחָה. אוּן צוּ חֶסֶד אוּן צוּ בָּנֵי חַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְסִיַּעְתָּא דִשְׁמַיָּא לָנוּ וּלְכָל יִשְׂרָאֵל וְנאמַר אָמֵן: **<b>(ג"פ:)**</b>
+**רִבּוֹנוֹ** שֶׁל עוֹלָם דוּ בִּיזְט דָאךְ הַנּוֹתֵן לַיָּעֵף כֹּחַ. גִּיבּ דַּיינֶע לִיבֶּע יוּדִישֶׁע קִינְדֶערְלִיךְ אוֹיךְ כֹּחַ דִיךְ צוּ לוֹיבֶּען. אוּן נָאר דִיךְ צוּ דִינֶען אוּן קֵיין אַנְדֶערִין חָלִילָה נִישְׁט. אוּן אַז דִי וָואךְ אוּן דֶער חוֹדֶשׁ אוּן דֶער יָאר זָאל אוּנְז קוּמֶען צוּ גֶעזוּנְד אוּן צוּ מַזָּל אוּן צוּ בְּרָכָה וְהַצְלָחָה. אוּן צוּ חֶסֶד אוּן צוּ בָּנֵי חַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְסִיַּעְתָּא דִשְׁמַיָּא לָנוּ וּלְכָל יִשְׂרָאֵל וְנאמַר אָמֵן: **(ג"פ:)**
 
 
 ###### Siddur Sefard, Third Meal, Gott Fun Avraham 5
@@ -41801,7 +41801,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Third%20Meal,_Gott%20Fun%20Avraham/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Third%20Meal,_Gott%20Fun%20Avraham/r/6)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם, אַתָּה הִנְּךָ הַנּוֹתֵן לַיָּעֵף כּחַ, תֵּן גַּם לִבְנֵי הַיְּהוּדִים אֲהוּבֶיךָ כֹּחַ לְהוֹדוֹת לְךָ וְרַק לְךָ לַעֲבוֹד, וְלֹא לְאַחֵר חָלִילָה, אֲשֶׁר הַשָּׁבוּעַ הַחֹדֶשׁ וְהַשָּׁנָה, יָבוֹא לָנוּ לִבְּרִיאוּת וּלְמַזָּל טוֹב וְלִבְרָכָה וּלְהַצְלָחָה, וּלְחֶסֶד וּלְבָנֵי חַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְסִיַּעְתָּא דִשְׁמַיָּא לָנוּ וּלְכָל יִשְׂרָאֵל, וְנאמַר אָמֵן: **<b>(ג"פ:)**</b>
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, אַתָּה הִנְּךָ הַנּוֹתֵן לַיָּעֵף כּחַ, תֵּן גַּם לִבְנֵי הַיְּהוּדִים אֲהוּבֶיךָ כֹּחַ לְהוֹדוֹת לְךָ וְרַק לְךָ לַעֲבוֹד, וְלֹא לְאַחֵר חָלִילָה, אֲשֶׁר הַשָּׁבוּעַ הַחֹדֶשׁ וְהַשָּׁנָה, יָבוֹא לָנוּ לִבְּרִיאוּת וּלְמַזָּל טוֹב וְלִבְרָכָה וּלְהַצְלָחָה, וּלְחֶסֶד וּלְבָנֵי חַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְסִיַּעְתָּא דִשְׁמַיָּא לָנוּ וּלְכָל יִשְׂרָאֵל, וְנאמַר אָמֵן: **(ג"פ:)**
 
 
 
@@ -41890,7 +41890,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Motzaei%20Shabbat%20,_Hamavdil/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Motzaei%20Shabbat%20,_Hamavdil/r/2)
 
 
-**מחבר זמר זה שמו יצחק הקטן ושמו רשום בראשי החרוזים מהחרוז השני:******
+**מחבר זמר זה שמו יצחק הקטן ושמו רשום בראשי החרוזים מהחרוז השני:**
 
 
 ###### Siddur Sefard, Motzaei Shabbat , Hamavdil 3
@@ -43407,7 +43407,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/10](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/10)
 
 
-**(העולה אומר:)** **בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
+**(העולה אומר:) בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Torah Reading 11
@@ -43415,7 +43415,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/11)
 
 
-**(והקהל עונין:)** **בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
+**(והקהל עונין:) בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Torah Reading 12
@@ -43423,7 +43423,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/12)
 
 
-**(והעולה חוזר:)** **בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
+**(והעולה חוזר:) בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Torah Reading 13
@@ -43479,7 +43479,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Torah%20Reading/r/19)
 
 
-**(והקהל עונה:)** **אָמֵן.** מִי שֶׁגְּמָלְךָ כָּל טוֹב. הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה:
+**(והקהל עונה:) אָמֵן.** מִי שֶׁגְּמָלְךָ כָּל טוֹב. הוּא יִגְמָלְךָ כָּל טוֹב סֶלָה:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Torah Reading 20
@@ -44120,7 +44120,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Mussaf/r/49](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Mussaf/r/49)
 
 
-**(ג"פ:)** **יְהֹוָה** צְבָאוֹת עִמָּנוּ. מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה:
+**(ג"פ:) יְהֹוָה** צְבָאוֹת עִמָּנוּ. מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Mussaf 50
@@ -44128,7 +44128,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Mussaf/r/50](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Mussaf/r/50)
 
 
-**(ג"פ:)** **יְהֹוָה** צְבָאוֹת אַשְׁרֵי אָדָם בּוֹטֵחַ בָּךְ:
+**(ג"פ:) יְהֹוָה** צְבָאוֹת אַשְׁרֵי אָדָם בּוֹטֵחַ בָּךְ:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Mussaf 51
@@ -44136,7 +44136,7 @@ Blessed and praised, glorified, and exalted and uplifted, honored and elevated a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Mussaf/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Rosh%20Chodesh,_Mussaf/r/51)
 
 
-**(ג"פ:)** **יְהֹוָה** הוֹשִׁיעָה. הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ:
+**(ג"פ:) יְהֹוָה** הוֹשִׁיעָה. הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ:
 
 
 ###### Siddur Sefard, Rosh Chodesh, Mussaf 52
@@ -46584,7 +46584,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Musaf%20Amidah/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Musaf%20Amidah/r/23)
 
 
-וְאֶת מוּסַף (**בשבת:** **מוּסְפֵי יוֹם הַשַּׁבָּת הַזֶּה, וְ**)יוֹם
+וְאֶת מוּסַף (**בשבת: מוּסְפֵי יוֹם הַשַּׁבָּת הַזֶּה, וְ**)יוֹם
 
 
 ###### Siddur Sefard, Holidays, Yom Tov Musaf Amidah 24
@@ -47379,7 +47379,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/2)
 
 
-**(לשבת)** **אִם** תָּשִׁיב מִשַּׁבָּת רַגְלֶךָ עֲשׂוֹת חֲפָצֶךָ בְּיוֹם קָדְשִׁי. וְקָרָאתָ לַשַּׁבָּת עֹנֶג לִקְדוֹשׁ יְהֹוָה מְכֻבָּד. וְכִבַּדְתּוֹ מֵעֲשׂוֹת דְּרָכֶיךָ מִמְּצוֹא חֶפְצְךָ וְדַבֵּר דָּבָר: אָז תִּתְעַנַּג עַל יְהֹוָה וְהִרְכַּבְתִּיךָ עַל בָּמֳתֵי אָרֶץ. וְהַאֲכַלְתִּיךָ נַחֲלַת יַעֲקֹב אָבִיךָ. כִּי פִּי יְהֹוָה דִּבֵּר:
+**(לשבת) אִם** תָּשִׁיב מִשַּׁבָּת רַגְלֶךָ עֲשׂוֹת חֲפָצֶךָ בְּיוֹם קָדְשִׁי. וְקָרָאתָ לַשַּׁבָּת עֹנֶג לִקְדוֹשׁ יְהֹוָה מְכֻבָּד. וְכִבַּדְתּוֹ מֵעֲשׂוֹת דְּרָכֶיךָ מִמְּצוֹא חֶפְצְךָ וְדַבֵּר דָּבָר: אָז תִּתְעַנַּג עַל יְהֹוָה וְהִרְכַּבְתִּיךָ עַל בָּמֳתֵי אָרֶץ. וְהַאֲכַלְתִּיךָ נַחֲלַת יַעֲקֹב אָבִיךָ. כִּי פִּי יְהֹוָה דִּבֵּר:
 
 
 ###### Siddur Sefard, Holidays, Yom Tov Daytime Kiddush 3
@@ -47387,7 +47387,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/3)
 
 
-**(לשבת)** **וְשָׁמְרוּ** בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת. לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִיא לְעוֹלָם כִּי שֵׁשֶׁת יָמִים עָשָׂה יְהֹוָה אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ. וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ: זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ. שֵׁשֶׁת יָמִים תַּעֲבוֹד וְעָשִׂיתָ כָּל מְלַאכְתֶּךָ: וְיוֹם הַשְּׁבִיעִי שַׁבָּת לַיהֹוָה אֱלֹהֶיךָ לֹא תַעֲשֶׂה כָל מְלָאכָה אַתָּה וּבִנְךָ וּבִתֶּךָ עַבְדְּךָ וַאֲמָתְךָ וּבְהֶמְתֶּךָ וְגֵרְךָ אֲשֶׁר בִּשְׁעָרֶיךָ: כִּי שֵׁשֶׁת יָמִים עָשָׂה יְהֹוָה אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי: עַל כֵּן בֵּרַךְ יְהֹוָה אֶת יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ:
+**(לשבת) וְשָׁמְרוּ** בְנֵי יִשְׂרָאֵל אֶת הַשַּׁבָּת. לַעֲשׂוֹת אֶת הַשַּׁבָּת לְדֹרֹתָם בְּרִית עוֹלָם: בֵּינִי וּבֵין בְּנֵי יִשְׂרָאֵל אוֹת הִיא לְעוֹלָם כִּי שֵׁשֶׁת יָמִים עָשָׂה יְהֹוָה אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ. וּבַיּוֹם הַשְּׁבִיעִי שָׁבַת וַיִּנָּפַשׁ: זָכוֹר אֶת יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ. שֵׁשֶׁת יָמִים תַּעֲבוֹד וְעָשִׂיתָ כָּל מְלַאכְתֶּךָ: וְיוֹם הַשְּׁבִיעִי שַׁבָּת לַיהֹוָה אֱלֹהֶיךָ לֹא תַעֲשֶׂה כָל מְלָאכָה אַתָּה וּבִנְךָ וּבִתֶּךָ עַבְדְּךָ וַאֲמָתְךָ וּבְהֶמְתֶּךָ וְגֵרְךָ אֲשֶׁר בִּשְׁעָרֶיךָ: כִּי שֵׁשֶׁת יָמִים עָשָׂה יְהֹוָה אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי: עַל כֵּן בֵּרַךְ יְהֹוָה אֶת יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ:
 
 
 ###### Siddur Sefard, Holidays, Yom Tov Daytime Kiddush 4
@@ -47395,7 +47395,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/4)
 
 
-**(לר"ה)** **תִּקְעוּ** בַחֹדֶשׁ שׁוֹפָר בַּכֶּסֶה לְיוֹם חַגֵּנוּ כִּי חֹק לְיִשְׂרָאֵל הוּא מִשְׁפָּט לֵאלֹהֵי יַעֲקֹב:
+**(לר"ה) תִּקְעוּ** בַחֹדֶשׁ שׁוֹפָר בַּכֶּסֶה לְיוֹם חַגֵּנוּ כִּי חֹק לְיִשְׂרָאֵל הוּא מִשְׁפָּט לֵאלֹהֵי יַעֲקֹב:
 
 
 ###### Siddur Sefard, Holidays, Yom Tov Daytime Kiddush 5
@@ -47403,7 +47403,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/5)
 
 
-**(לג' רגלים)** **אֵלֶּה** מוֹעֲדֵי יְהֹוָה מִקְרָאֵי קֹדֶשׁ אֲשֶׁר תִּקְרְאוּ אֹתָם בְּמוֹעֲדָם: וַיְדַבֵּר מֹשֶׁה אֶת מוֹעֲדֵי יְהֹוָה אֶל בְּנֵי יִשְׂרָאֵל:
+**(לג' רגלים) אֵלֶּה** מוֹעֲדֵי יְהֹוָה מִקְרָאֵי קֹדֶשׁ אֲשֶׁר תִּקְרְאוּ אֹתָם בְּמוֹעֲדָם: וַיְדַבֵּר מֹשֶׁה אֶת מוֹעֲדֵי יְהֹוָה אֶל בְּנֵי יִשְׂרָאֵל:
 
 
 ###### Siddur Sefard, Holidays, Yom Tov Daytime Kiddush 6
@@ -47411,7 +47411,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Holidays,_Yom%20Tov%20Daytime%20Kiddush/r/6)
 
 
-**(על היין)** **סַבְרִי** מָרָנָן וְרַבָּנָן וְרַבּוֹתַי:
+**(על היין) סַבְרִי** מָרָנָן וְרַבָּנָן וְרַבּוֹתַי:
 
 
 ###### Siddur Sefard, Holidays, Yom Tov Daytime Kiddush 7
@@ -48328,7 +48328,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Nissan,_Letter%20of%20Rav%20Shimshon%20of%20Ostropol/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Nissan,_Letter%20of%20Rav%20Shimshon%20of%20Ostropol/r/17)
 
 
-**דְּהַיְנוּ** **עשר** אוֹתִיּוֹת **שרע**, **מכות** אוֹתִיּוֹת **תמוך**, **שהביא** אוֹתִיּוֹת **בישהא**, רֶמֶז לְאֵלּוּ שְׁלֹשָׁה רְקִיעִים שֶׁל טֻמְאָה שֶׁבָּהֶם יֵשׁ מְמֻנִּים כְּמִנְיַן שְׁלֹשָׁה אֲלָפִים וּמָאתַיִם וּשְׁמוֹנִים מַלְאֲכֵי חַבָּלָה מַמָּשׁ, כְּמִנְיַן עֶשֶׂר מַכּוֹת דָּם צְפַרְדֵּעַ וְכוּ', וְהֵם שֶׁהִכּוּ אֶת פַּרְעֹה וְאֶת הַמִּצְרִיִּים בְּמִצְרַיִם, כִּי מַלְאֲכֵי חַבָּלָה מְמֻנִּים לְהַכּוֹת אֶת הָרְשָׁעִים לְטַהֲרָם מֵעֲוֹנוֹתֵיהֶם כָּאָמוּר. וְעַל יָדָן הִכָּה אֶת פַּרְעֹה וְאֶת הַמִּצְרִיִּים בְּמִצְרַיִם מִנְיַן עֶשֶׂר מַכּוֹת אֵלּוּ, וְהוּא פֶּלֶא גָּדוֹל:
+**דְּהַיְנוּ עשר** אוֹתִיּוֹת **שרע**, **מכות** אוֹתִיּוֹת **תמוך**, **שהביא** אוֹתִיּוֹת **בישהא**, רֶמֶז לְאֵלּוּ שְׁלֹשָׁה רְקִיעִים שֶׁל טֻמְאָה שֶׁבָּהֶם יֵשׁ מְמֻנִּים כְּמִנְיַן שְׁלֹשָׁה אֲלָפִים וּמָאתַיִם וּשְׁמוֹנִים מַלְאֲכֵי חַבָּלָה מַמָּשׁ, כְּמִנְיַן עֶשֶׂר מַכּוֹת דָּם צְפַרְדֵּעַ וְכוּ', וְהֵם שֶׁהִכּוּ אֶת פַּרְעֹה וְאֶת הַמִּצְרִיִּים בְּמִצְרַיִם, כִּי מַלְאֲכֵי חַבָּלָה מְמֻנִּים לְהַכּוֹת אֶת הָרְשָׁעִים לְטַהֲרָם מֵעֲוֹנוֹתֵיהֶם כָּאָמוּר. וְעַל יָדָן הִכָּה אֶת פַּרְעֹה וְאֶת הַמִּצְרִיִּים בְּמִצְרַיִם מִנְיַן עֶשֶׂר מַכּוֹת אֵלּוּ, וְהוּא פֶּלֶא גָּדוֹל:
 
 
 ###### Siddur Sefard, Nissan, Letter of Rav Shimshon of Ostropol 18
@@ -49559,7 +49559,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/8)
 
 
-**המזמן אומר:** **רַבּוֹתַי.** מִיר וֶועלֶן בֶּענְטְשְׁן (אוֹ רַבּוֹתַי נְבָרֵךְ):
+**המזמן אומר: רַבּוֹתַי.** מִיר וֶועלֶן בֶּענְטְשְׁן (אוֹ רַבּוֹתַי נְבָרֵךְ):
 
 
 ###### Siddur Sefard, Pesach Haggadah, Barech 9
@@ -49567,7 +49567,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/9)
 
 
-**המסובים עונים:** **יְהִי** שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד עוֹלָם:
+**המסובים עונים: יְהִי** שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד עוֹלָם:
 
 
 ###### Siddur Sefard, Pesach Haggadah, Barech 10
@@ -49575,7 +49575,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/10](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/10)
 
 
-**המזמן אומר:** **יְהִי** שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד עוֹלָם:
+**המזמן אומר: יְהִי** שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד עוֹלָם:
 
 
 ###### Siddur Sefard, Pesach Haggadah, Barech 11
@@ -49591,7 +49591,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/12)
 
 
-**המסובים עונים:** **בָּרוּךְ** (בעשרה או יותר **אֱלֹהֵינוּ**) שֶׁאָכַלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִינוּ:
+**המסובים עונים: בָּרוּךְ** (בעשרה או יותר **אֱלֹהֵינוּ**) שֶׁאָכַלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִינוּ:
 
 
 ###### Siddur Sefard, Pesach Haggadah, Barech 13
@@ -49599,7 +49599,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/13)
 
 
-**והמזמן חוזר:** **בָּרוּךְ** (בעשרה או יותר **אֱלֹהֵינוּ**) שֶׁאָכַלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִינוּ:
+**והמזמן חוזר: בָּרוּךְ** (בעשרה או יותר **אֱלֹהֵינוּ**) שֶׁאָכַלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִינוּ:
 
 
 ###### Siddur Sefard, Pesach Haggadah, Barech 14
@@ -49607,7 +49607,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Barech/r/14)
 
 
-**מי שלא אכל עונה:** **בָּרוּךְ** (בעשרה או יותר **אֱלֹהֵינוּ**) וּמְבוֹרָךְ שְׁמוֹ תָּמִיד לְעוֹלָם וָעֶד:
+**מי שלא אכל עונה: בָּרוּךְ** (בעשרה או יותר **אֱלֹהֵינוּ**) וּמְבוֹרָךְ שְׁמוֹ תָּמִיד לְעוֹלָם וָעֶד:
 
 
 ###### Siddur Sefard, Pesach Haggadah, Barech 15
@@ -50581,7 +50581,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Nirtzah/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Nirtzah/r/13)
 
 
-**הַיּוֹם יוֹם אֶחָד לָעֹמֶר:**
+**(הַיּוֹם יוֹם אֶחָד לָעֹמֶר:)**
 
 
 ###### Siddur Sefard, Pesach Haggadah, Nirtzah 14
@@ -52764,7 +52764,7 @@ The Lord is beneficent in all His ways and faithful in all His works (Psalms 145
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/20)
 
 
-**לְךָ** יְהֹוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד כִּי כֹל בַּשָּׁמַיִם וּבָאָרֶץ: לְךָ יְהֹוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ: וְהָיָה יְהֹוָה לְמֶלֶךְ עַל כָּל הָאָרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד: וּבְתוֹרָתְךָ כָּתוּב לֵאמֹר **שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד:** **בָּרוּךְ** שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
+**לְךָ** יְהֹוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד כִּי כֹל בַּשָּׁמַיִם וּבָאָרֶץ: לְךָ יְהֹוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ: וְהָיָה יְהֹוָה לְמֶלֶךְ עַל כָּל הָאָרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד: וּבְתוֹרָתְךָ כָּתוּב לֵאמֹר **שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד: בָּרוּךְ** שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
 **Yours,** Lord, are greatness, might, splendor, triumph, and majesty, for all that is in heaven and on earth [is Yours] ; to You, Lord, belong kingship and preeminence above all (I Chronicles 29:11). And the Lord shall be king over all the earth; on that day the Lord shall be One, and his name One (Zechariah 14:9). And it is written in Your Torah, saying (Deuteronomy 6:4), "Hear Israel, the Lord is our God, the Lord is One" - blessed be the Name of His glorious kingdom forever and ever.
@@ -52918,7 +52918,7 @@ Please, God please, please save and please bring salvation, You are our Father.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/34)
 
 
-**(חזן וקהל:)** **הוֹשַׁע נָא אֵל נָא. אָנָּא הוֹשִׁיעָה נָּא:**
+**(חזן וקהל:) הוֹשַׁע נָא אֵל נָא. אָנָּא הוֹשִׁיעָה נָּא:**
 
 
 *(The prayer leader and the congregation:)* Please save, please God. Please, please bring salvation.
@@ -52962,7 +52962,7 @@ Please save, please forgive; and please bring success; and bring us salvation, G
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/38](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/38)
 
 
-**(חזן וקהל:)** **רַחֶם נָא קְהַל עֲדַת יְשֻׁרוּן. סְלַח וּמְחַל עֲוֹנָם וְהוֹשִׁיעֵנוּ אֱלֹהֵי יִשְׁעֵנוּ:**
+**(חזן וקהל:) רַחֶם נָא קְהַל עֲדַת יְשֻׁרוּן. סְלַח וּמְחַל עֲוֹנָם וְהוֹשִׁיעֵנוּ אֱלֹהֵי יִשְׁעֵנוּ:**
 
 
 *(The prayer leader and the congregation:)* Please have mercy upon the congregation of Jeshurun. Forgive and pardon their iniquities and bring us salvation, God of our salvation.
@@ -52984,7 +52984,7 @@ Please save, please forgive; and please bring success; and bring us salvation, G
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/40](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/40)
 
 
-**(חזן וקהל:)** **שַׁעֲרֵי שָׁמַיִם פְּתַח. וְאוֹצָרְךָ הַטּוֹב לָנוּ תִפְתַּח. תּוֹשִׁיעֵנוּ וְרִיב אַל תִּמְתַּח. וְהוֹשִׁיעֵנוּ אֱלֹהֵי יִשְׁעֵנוּ:**
+**(חזן וקהל:) שַׁעֲרֵי שָׁמַיִם פְּתַח. וְאוֹצָרְךָ הַטּוֹב לָנוּ תִפְתַּח. תּוֹשִׁיעֵנוּ וְרִיב אַל תִּמְתַּח. וְהוֹשִׁיעֵנוּ אֱלֹהֵי יִשְׁעֵנוּ:**
 
 
 *(The prayer leader and the congregation:)* Open the gates of the heavens, and open Your goodly storehouses. Bring us salvation and do not lengthen discord. So bring us salvation, God of our salvation.
@@ -52995,7 +52995,7 @@ Please save, please forgive; and please bring success; and bring us salvation, G
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/41](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/41)
 
 
-**(חזן:)** **קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
+**(חזן:) קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
 
 
 *(The prayer leader:)* The voice of the herald proclaims and says.
@@ -53006,7 +53006,7 @@ Please save, please forgive; and please bring success; and bring us salvation, G
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/42)
 
 
-**(והקהל חוזר:)** **קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
+**(והקהל חוזר:) קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
 
 
 *(The congregation repeats:)* The voice of the herald proclaims and says.
@@ -53028,7 +53028,7 @@ Please save, please forgive; and please bring success; and bring us salvation, G
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/44](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/44)
 
 
-**(חזן ג"פ:)** **קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
+**(חזן ג"פ:) קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
 
 
 *(The prayer leader three times:)* The voice of the herald proclaims and says.
@@ -53039,7 +53039,7 @@ Please save, please forgive; and please bring success; and bring us salvation, G
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Sukkot,_Hoshana%20Rabba/r/45)
 
 
-**(והקהל חוזר ג"פ:)** **קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
+**(והקהל חוזר ג"פ:) קוֹל מְבַשֵּׂר מְבַשֵּׂר וְאוֹמֵר:**
 
 
 *(The congregation repeats three times:)* The voice of the herald proclaims and says.
@@ -53661,7 +53661,7 @@ Strong One, unify the ten spheres (*sefirot*) as one, and the one who unites the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/51)
 
 
-**<b>אֵין** אַדִּיר כַּיְהֹוָה. אֵין בָּרוּךְ כְּבֶן עַמְרָם. אֵין גְּדוּלָה כַּתּוֹרָה. אֵין דּוֹרְשֶׁיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל: </b>
+**אֵין** אַדִּיר כַּיְהֹוָה. אֵין בָּרוּךְ כְּבֶן עַמְרָם. אֵין גְּדוּלָה כַּתּוֹרָה. אֵין דּוֹרְשֶׁיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל:
 
 
 **There is none as powerful** as the Lord; there is none as blessed as the son of Amram; there is no greatness like the Torah; there are no expositors of it like Israel. From the mouth of God, from the mouth of God, may Israel be blessed.
@@ -53672,7 +53672,7 @@ Strong One, unify the ten spheres (*sefirot*) as one, and the one who unites the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/52)
 
 
-**<b>אֵין** הָדוּר כַּיְהֹוָה. אֵין וָתִיק כְּבֶן עַמְרָם. אֵין זְכִיָּה כַּתּוֹרָה. אֵין חֲכָמֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל: </b>
+**אֵין** הָדוּר כַּיְהֹוָה. אֵין וָתִיק כְּבֶן עַמְרָם. אֵין זְכִיָּה כַּתּוֹרָה. אֵין חֲכָמֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל:
 
 
 There is none as beautiful as the Lord; there is none as distinguished as the son of Amram; there is no possession like the Torah; there are no scholars of it like Israel. From the mouth of God, from the mouth of God, may Israel be blessed.
@@ -53683,7 +53683,7 @@ There is none as beautiful as the Lord; there is none as distinguished as the so
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/53](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/53)
 
 
-**<b>אֵין** טָהוֹר כַּיְהֹוָה. אֵין יָשָׁר כְּבֶן עַמְרָם. אֵין כָּבוֹד כַּתּוֹרָה. אֵין לוֹמְדֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל: </b>
+**אֵין** טָהוֹר כַּיְהֹוָה. אֵין יָשָׁר כְּבֶן עַמְרָם. אֵין כָּבוֹד כַּתּוֹרָה. אֵין לוֹמְדֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל:
 
 
 There is none as pure as the Lord; there is none as just as the son of Amram; there is no glory like the Torah; there are no students of it like Israel. From the mouth of God, from the mouth of God, may Israel be blessed.
@@ -53694,7 +53694,7 @@ There is none as pure as the Lord; there is none as just as the son of Amram; th
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/54)
 
 
-**<b>אֵין** מֶלֶךְ כַּיְהֹוָה. אֵין נָבִיא כְּבֶן עַמְרָם. אֵין סְגוּלָה כַּתּוֹרָה. אֵין עוֹסְקֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל: </b>
+**אֵין** מֶלֶךְ כַּיְהֹוָה. אֵין נָבִיא כְּבֶן עַמְרָם. אֵין סְגוּלָה כַּתּוֹרָה. אֵין עוֹסְקֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל:
 
 
 There is no king like the Lord; there is no prophet like the son of Amram; there is no treasure like the Torah; there are no people involved with it like Israel. From the mouth of God, from the mouth of God, may Israel be blessed.
@@ -53705,7 +53705,7 @@ There is no king like the Lord; there is no prophet like the son of Amram; there
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/55)
 
 
-**<b>אֵין** פּוֹדֶה כַּיְהֹוָה. אֵין צַדִּיק כְּבֶן עַמְרָם. אֵין קְדוּשָׁה כַּתּוֹרָה. אֵין רוֹמְמֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל: </b>
+**אֵין** פּוֹדֶה כַּיְהֹוָה. אֵין צַדִּיק כְּבֶן עַמְרָם. אֵין קְדוּשָׁה כַּתּוֹרָה. אֵין רוֹמְמֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל:
 
 
 There is no redeemer like the Lord; there is no righteous one like the son of Amram; there is no holiness like the Torah; there are no people that exalt it like Israel. From the mouth of God, from the mouth of God, may Israel be blessed.
@@ -53716,7 +53716,7 @@ There is no redeemer like the Lord; there is no righteous one like the son of Am
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/56](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/56)
 
 
-**<b>אֵין** קָדוֹשׁ כַּיְהֹוָה. אֵין רַחוּם כְּבֶן עַמְרָם. אֵין שְׁמִירָה כַּתּוֹרָה. אֵין תּוֹמְכֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל: </b>
+**אֵין** קָדוֹשׁ כַּיְהֹוָה. אֵין רַחוּם כְּבֶן עַמְרָם. אֵין שְׁמִירָה כַּתּוֹרָה. אֵין תּוֹמְכֶיהָ כְּיִשְׂרָאֵל. מִפִּי אֵל. מִפִּי אֵל. יְבוֹרָךְ יִשְׂרָאֵל:
 
 
 There is none as holy as the Lord; there is none as merciful as the son of Amram; there is no protection like Torah (study); there are no supporters of it like Israel. From the mouth of God, from the mouth of God, may Israel be blessed.
@@ -53727,7 +53727,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/57)
 
 
-**<b>וְיֶאֱתָיוּ** כֹל לְעָבְדֶּךָ, וִיבָרְכוּ שֵׁם כְּבוֹדֶךָ, וְיַגִּידוּ בָאִיִּים צִדְקֶךָ, וְיִדְרְשׁוּךָ עַמִּים לֹא יְדָעוּךָ, וִיהַלְּלוּךָ כָּל אַפְסֵי אָרֶץ, וְיֹאמְרוּ תָמִיד יִגְדַּל יְהֹוָה. וְיִזְבְּחוּ לָךְ אֶת זִבְחֵיהֶם, וְיִזְנְחוּ אֶת עֲצַבֵּיהֶם, וְיַחְפְּרוּ עִם פְּסִילֵיהֶם, וְיַטּוּ שְׁכֶם אֶחָד לְעָבְדֶּךָ. וְיִירָאוּךָ עִם שָׁמֶשׁ מְבַקְּשֵׁי פָנֶיךָ, וְיַכִּירוּ כֹּחַ מַלְכוּתֶךָ, וִילַמְּדוּ תוֹעִים בִּינָה, וִימַלְּלוּ אֶת גְּבוּרָתֶךָ, וִינַשְׂאוּךָ מִתְנַשֵּׂא לְכֹל לְרֹאשׁ, וִיסַלְדּוּ בְחִילָה פָנֶיךָ, וִיעַטְּרוּךָ נֵזֶר תִּפְאָרָה. וְיִפְצְחוּ הָרִים רִנָּה, וְיִצְהֲלוּ אִיִּים בְּמָלְכֶךָ, וִיקַבְּלוּ עוֹל מַלְכוּתְךָ עֲלֵיהֶם, וִירוֹמְמוּךָ בִּקְהַל עָם, וְיִשְׁמְעוּ רְחוֹקִים וְיָבֹאוּ, וְיִתְּנוּ לְךָ כֶּתֶר מְלוּכָה: </b>
+**וְיֶאֱתָיוּ** כֹל לְעָבְדֶּךָ, וִיבָרְכוּ שֵׁם כְּבוֹדֶךָ, וְיַגִּידוּ בָאִיִּים צִדְקֶךָ, וְיִדְרְשׁוּךָ עַמִּים לֹא יְדָעוּךָ, וִיהַלְּלוּךָ כָּל אַפְסֵי אָרֶץ, וְיֹאמְרוּ תָמִיד יִגְדַּל יְהֹוָה. וְיִזְבְּחוּ לָךְ אֶת זִבְחֵיהֶם, וְיִזְנְחוּ אֶת עֲצַבֵּיהֶם, וְיַחְפְּרוּ עִם פְּסִילֵיהֶם, וְיַטּוּ שְׁכֶם אֶחָד לְעָבְדֶּךָ. וְיִירָאוּךָ עִם שָׁמֶשׁ מְבַקְּשֵׁי פָנֶיךָ, וְיַכִּירוּ כֹּחַ מַלְכוּתֶךָ, וִילַמְּדוּ תוֹעִים בִּינָה, וִימַלְּלוּ אֶת גְּבוּרָתֶךָ, וִינַשְׂאוּךָ מִתְנַשֵּׂא לְכֹל לְרֹאשׁ, וִיסַלְדּוּ בְחִילָה פָנֶיךָ, וִיעַטְּרוּךָ נֵזֶר תִּפְאָרָה. וְיִפְצְחוּ הָרִים רִנָּה, וְיִצְהֲלוּ אִיִּים בְּמָלְכֶךָ, וִיקַבְּלוּ עוֹל מַלְכוּתְךָ עֲלֵיהֶם, וִירוֹמְמוּךָ בִּקְהַל עָם, וְיִשְׁמְעוּ רְחוֹקִים וְיָבֹאוּ, וְיִתְּנוּ לְךָ כֶּתֶר מְלוּכָה:
 
 
 **And all shall come** to serve You and bless Your glorious Name, and [even] on the isles they shall declare Your righteousness. And peoples will seek You, who knew You not; and those who live in every part of the earth will praise You, and they will say, always, "Magnified be the Lord." And they will offer to You their sacrifices, and they will abandon their idols, and they will be humiliated with their graven images, and they will turn with unanimous accord to worship You. And they will fear You—as long as the sun is upon them—those who seek Your Presence, and they will realize the power of Your Kingship, and they will teach—those who have gone astray—understanding [of God]. And they will speak of Your might, and they will uplift You, causing You to be uplifted above all, and they will fervently beseech Your Presence, and crown You with a crown of glory. And the mountains will burst out in joyous song, and the isles will exult in Your Kingship, and they will accept the yoke of Your kingdom upon themselves and they will exalt You in the assembly of peoples. Those far away will hear and they will [also] come, and they will tender unto You the crown of kingship.
@@ -53738,7 +53738,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/58)
 
 
-**<b>שְׁכִינָה** הַקְּדוֹשָׁה בְּתוֹכֵנוּ. זְכוּתֵהּ דְּמֹשֶׁה רַעְיָא מְהֵימְנָא עִמָּנוּ. וְשָׁם נִשְׂמַח כּוּלָנוּ בְּבוֹא לְצִיּוֹן בִּרְנָנָה: </b>
+**שְׁכִינָה** הַקְּדוֹשָׁה בְּתוֹכֵנוּ. זְכוּתֵהּ דְּמֹשֶׁה רַעְיָא מְהֵימְנָא עִמָּנוּ. וְשָׁם נִשְׂמַח כּוּלָנוּ בְּבוֹא לְצִיּוֹן בִּרְנָנָה:
 
 
 **The Holy Divine Presence** is amongst us. The merit of Moses is with with us. And we will all rejoice there with song in His coming to Zion.
@@ -53749,7 +53749,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/59](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/59)
 
 
-**<b>רַחֲמָנָא** אִדְכַּר לָן זְכוּתֵהּ דְּמשֶׁה נְבִיאָה: </b>
+**רַחֲמָנָא** אִדְכַּר לָן זְכוּתֵהּ דְּמשֶׁה נְבִיאָה:
 
 
 **Merciful One,** remember for us the covenant of Moses the prophet.
@@ -53760,7 +53760,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/60)
 
 
-**<b>יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֵל מָלֵא רַחֲמִים, שֶׁתַּעֲשֶׂה לְמַעַן זְכוּת הַקָּפָה רְבִיעִית הָרוֹמֶזֶת לְמִדַּת נֶצַח, בְּרַחֲמֶיךָ הָרַבִּים אַל יַעַזְבֵנוּ נֶצַח סֶלָה וָעֶד, וְנִשְׂמְחָה וְנִרְאֶה נְעִימוֹת בִּימִינְךָ נֶצַח, וּתְזַכֵּנוּ לְכָל הַהַבְטָחוֹת וְנֶחָמוֹת שֶׁהִבְטַחְתָּנוּ ע"י נְבִיאֶיךָ הַקְּדוֹשִׁים, וְגַם נֵצַח יִשְׂרָאֵל לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם. וּתְחַזְּקֵנוּ וּתְאַמְּצֵנוּ לָנֶצַח, וּתְנַצֵּחַ אוֹיְבֵינוּ, וְתִסְתֹּם וְתַחֲסֹם פִּי כָּל הַמְקַטְרְגִים עָלֵינוּ, וּלְמַעַן זְכוּת מֹשֶׁה רַעְיָא מְהֵימְנָא הֶחָתוּם בְּמִדַּת הַנֶּצַח, תָּאִיר עֵינֵינוּ בְּתוֹרָתֶךָ, וְאַחֲרֵי מִצְוֹתֶיךָ תִּרְדֹּף נַפְשֵׁנוּ וְתִגְאָלֵנוּ גְּאֻלַּת עוֹלָם מִגָּלוּת הַחֵל הַזֶּה בִּזְכוּת מֹשֶׁה רַעְיָא מְהֵימְנָא. וְתִבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ. וְקוֹל בֶּן לֵוִי תִּסֹּב עַל שִׁירָ"ה וּנְבָלָ"ה עִמּוֹ כִּנּוֹר נָעִים עִם נָבֶל, לְנַצֵּחַ עַל מְלֶאכֶת בֵּית יְהֹוָה. (ר"ת נֶצַח). נוֹדָע בִּיהוּדָה אֱלֹהִים בְּיִשְׂרָאֵל גָּדוֹל שְׁמוֹ. צֶדֶק לְפָנָיו יְהַלֵּךְ וְיָשֵׂם לְדֶרֶךְ פְּעָמָיו. חָנֵּנִי יְהֹוָה כִּי אֵלֶיךָ אֶקְרָא כָּל הַיּוֹם: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהֹוָה צוּרִי וְגֹאֲלִי: </b>
+**יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֵל מָלֵא רַחֲמִים, שֶׁתַּעֲשֶׂה לְמַעַן זְכוּת הַקָּפָה רְבִיעִית הָרוֹמֶזֶת לְמִדַּת נֶצַח, בְּרַחֲמֶיךָ הָרַבִּים אַל יַעַזְבֵנוּ נֶצַח סֶלָה וָעֶד, וְנִשְׂמְחָה וְנִרְאֶה נְעִימוֹת בִּימִינְךָ נֶצַח, וּתְזַכֵּנוּ לְכָל הַהַבְטָחוֹת וְנֶחָמוֹת שֶׁהִבְטַחְתָּנוּ ע"י נְבִיאֶיךָ הַקְּדוֹשִׁים, וְגַם נֵצַח יִשְׂרָאֵל לֹא יְשַׁקֵּר וְלֹא יִנָּחֵם. וּתְחַזְּקֵנוּ וּתְאַמְּצֵנוּ לָנֶצַח, וּתְנַצֵּחַ אוֹיְבֵינוּ, וְתִסְתֹּם וְתַחֲסֹם פִּי כָּל הַמְקַטְרְגִים עָלֵינוּ, וּלְמַעַן זְכוּת מֹשֶׁה רַעְיָא מְהֵימְנָא הֶחָתוּם בְּמִדַּת הַנֶּצַח, תָּאִיר עֵינֵינוּ בְּתוֹרָתֶךָ, וְאַחֲרֵי מִצְוֹתֶיךָ תִּרְדֹּף נַפְשֵׁנוּ וְתִגְאָלֵנוּ גְּאֻלַּת עוֹלָם מִגָּלוּת הַחֵל הַזֶּה בִּזְכוּת מֹשֶׁה רַעְיָא מְהֵימְנָא. וְתִבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ. וְקוֹל בֶּן לֵוִי תִּסֹּב עַל שִׁירָ"ה וּנְבָלָ"ה עִמּוֹ כִּנּוֹר נָעִים עִם נָבֶל, לְנַצֵּחַ עַל מְלֶאכֶת בֵּית יְהֹוָה. (ר"ת נֶצַח). נוֹדָע בִּיהוּדָה אֱלֹהִים בְּיִשְׂרָאֵל גָּדוֹל שְׁמוֹ. צֶדֶק לְפָנָיו יְהַלֵּךְ וְיָשֵׂם לְדֶרֶךְ פְּעָמָיו. חָנֵּנִי יְהֹוָה כִּי אֵלֶיךָ אֶקְרָא כָּל הַיּוֹם: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהֹוָה צוּרִי וְגֹאֲלִי:
 
 
 **May it be** Your will in front of You, Lord God, and God of our fathers - God, that is full of mercy - that You should do [it] for the sake of the merit of the fourth circle that hints to the trait of eternity. In Your great mercy, do not abandon us forever, Eternal One, Selah; and we shall rejoice and see delight in Your right arm forever. And merit us all the promises and consolations that You have promised us through Your holy prophets. Moreover, the Glory of Israel does not deceive or change His mind (I Samuel 15:29). And strengthen us and give us courage forever, and defeat our enemies. And shut and seal the mouth of all of the accusers against us. And for the sake of the merit of Moses, the faithful servant sealed with the trait of eternity, light up our eyes in Your Torah, and make our spirits pursue Your commandments; and redeem us with a permanent redemption from the exile of this legion, in the merit of Moses, the faithful servant, and build the Temple quickly in our days. And the voice of the son of Levi will turn to its song and its harp; and with it, the melodious lyre and harp, to orchestrate over the work of the House of the Lord. (The next three verses begin with the Hebrew letters that spell out the word, eternity - *NeTsaCh*:) In Judah is God known; His name is great in Israel (Psalms 76:2). Justice goes before Him as He sets out on His way (Psalms 85:14). Be gracious to me, O Lord; for I cry to You all day long (Psalms 86:3). May the words of my mouth and the meditations of my heart be acceptable in front of You, Lord, my Rock and my Redeemer.
@@ -53771,7 +53771,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/61)
 
 
-**<b>הקפה ה:** </b>
+**הקפה ה:**
 
 
 **Circle 5:**
@@ -53782,7 +53782,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/62](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/62)
 
 
-**<b>מֶלֶךְ** עוֹלָמִים הוֹשִׁיעָה נָּא. נָאוֹר וְאַדִּיר הַצְלִיחָה נָא. סוֹמֵךְ נוֹפְלִים עֲנֵנוּ בְיוֹם קָרְאֵנוּ: </b>
+**מֶלֶךְ** עוֹלָמִים הוֹשִׁיעָה נָּא. נָאוֹר וְאַדִּיר הַצְלִיחָה נָא. סוֹמֵךְ נוֹפְלִים עֲנֵנוּ בְיוֹם קָרְאֵנוּ:
 
 
 **King of** the worlds, please bring salvation. Luminous and Powerful One, please bring success. The One who supports the falling, answer us on the day of our calling out.
@@ -53793,7 +53793,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/63](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/63)
 
 
-**<b>יִרְאַת** יְהֹוָה טְהוֹרָה, עוֹמֶדֶת לָעַד: קוֹל יְהֹוָה חוֹצֵב לַהֲבוֹת אֵשׁ: יוֹדוּךָ עַמִּים אֱלֹהִים, יוֹדוּךָ עַמִּים כֻּלָּם: חֲסִין קָדוֹשׁ בְּרוֹב טוּבְךָ נַהֵל עֲדָתֶךָ: יְהֹוָה אֲדוֹנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ, אֲשֶׁר תְּנָה הוֹדְךָ עַל הַשָּׁמָיִם: </b>
+**יִרְאַת** יְהֹוָה טְהוֹרָה, עוֹמֶדֶת לָעַד: קוֹל יְהֹוָה חוֹצֵב לַהֲבוֹת אֵשׁ: יוֹדוּךָ עַמִּים אֱלֹהִים, יוֹדוּךָ עַמִּים כֻּלָּם: חֲסִין קָדוֹשׁ בְּרוֹב טוּבְךָ נַהֵל עֲדָתֶךָ: יְהֹוָה אֲדוֹנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ, אֲשֶׁר תְּנָה הוֹדְךָ עַל הַשָּׁמָיִם:
 
 
 **The fear of** the Lord is pure, abiding forever (Psalms 19:10). The voice of the Lord divides the flames of fire (Psalms 29:7). The peoples will praise You, O God; all peoples will praise You (Psalms 67:6). Mighty Holy One, in Your abundant goodness, lead Your community. O Lord, our Lord, How majestic is Your name throughout the earth, You who have covered the heavens with Your majesty (Psalms 8:2).
@@ -53804,7 +53804,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/64)
 
 
-**<b>הָאַדֶּרֶת וְהָאֱמוּנָה**, לְחַי עוֹלָמִים: הַ**בִּ**ינָה וְהַבְּרָכָה, לְחַי עוֹלָמִים: הַ**גַּ**אֲוָה וְהַגְּדֻלָּה, לְחַי עוֹלָמִים: הַ**דֵּ**עָה וְהַדִּבּוּר, לְחַי עוֹלָמִים: הַ**ה**וֹד וְהֶהָדָר, לְחַי עוֹלָמִים: הַ**וַּ**עַד וְהַוָּתִיקוּת, לְחַי עוֹלָמִים: הַ**זָּ**ךְ וְהַזֹּהַר, לְחַי עוֹלָמִים: הַ**חַ**יִל וְהַחֹסֶן, לְחַי עוֹלָמִים: הַ**טֶּ**כֶס וְהַטֹּהַר, לְחַי עוֹלָמִים: הַ**יִּ**חוּד וְהַיִּרְאָה, לְחַי עוֹלָמִים: הַ**כֶּ**תֶר וְהַכָּבוֹד, לְחַי עוֹלָמִים: הַ**לֶּ**קַח וְהַלִּבּוּב, לְחַי עוֹלָמִים: הַ**מְּ**לוּכָה וְהַמֶּמְשָׁלָה, לְחַי עוֹלָמִים: הַ**נּ**וֹי וְהַנֵּצַח, לְחַי עוֹלָמִים: הַ**סִּ**גּוּי וְהַשֶּׂגֶּב, לְחַי עוֹלָמִים: הָ**ע**וֹז וְהָעֲנָוָה, לְחַי עוֹלָמִים: הַ**פְּ**דוּת וְהַפְּאֵר, לְחַי עוֹלָמִים: הַ**צְּ**בִי וְהַצֶּדֶק, לְחַי עוֹלָמִים: הַ**קְּ**רִיאָה וְהַקְּדֻשָּׁה, לְחַי עוֹלָמִים: הָ**ר**וֹן וְהָרוֹמֵמוֹת, לְחַי עוֹלָמִים: הַ**שִּׁ**יר וְהַשֶּׁבַח, לְחַי עוֹלָמִים: הַ**תְּ**הִלָּה וְהַתִּפְאֶרֶת, לְחַי עוֹלָמִים: </b>
+**הָאַדֶּרֶת וְהָאֱמוּנָה**, לְחַי עוֹלָמִים: הַ**בִּ**ינָה וְהַבְּרָכָה, לְחַי עוֹלָמִים: הַ**גַּ**אֲוָה וְהַגְּדֻלָּה, לְחַי עוֹלָמִים: הַ**דֵּ**עָה וְהַדִּבּוּר, לְחַי עוֹלָמִים: הַ**ה**וֹד וְהֶהָדָר, לְחַי עוֹלָמִים: הַ**וַּ**עַד וְהַוָּתִיקוּת, לְחַי עוֹלָמִים: הַ**זָּ**ךְ וְהַזֹּהַר, לְחַי עוֹלָמִים: הַ**חַ**יִל וְהַחֹסֶן, לְחַי עוֹלָמִים: הַ**טֶּ**כֶס וְהַטֹּהַר, לְחַי עוֹלָמִים: הַ**יִּ**חוּד וְהַיִּרְאָה, לְחַי עוֹלָמִים: הַ**כֶּ**תֶר וְהַכָּבוֹד, לְחַי עוֹלָמִים: הַ**לֶּ**קַח וְהַלִּבּוּב, לְחַי עוֹלָמִים: הַ**מְּ**לוּכָה וְהַמֶּמְשָׁלָה, לְחַי עוֹלָמִים: הַ**נּ**וֹי וְהַנֵּצַח, לְחַי עוֹלָמִים: הַ**סִּ**גּוּי וְהַשֶּׂגֶּב, לְחַי עוֹלָמִים: הָ**ע**וֹז וְהָעֲנָוָה, לְחַי עוֹלָמִים: הַ**פְּ**דוּת וְהַפְּאֵר, לְחַי עוֹלָמִים: הַ**צְּ**בִי וְהַצֶּדֶק, לְחַי עוֹלָמִים: הַ**קְּ**רִיאָה וְהַקְּדֻשָּׁה, לְחַי עוֹלָמִים: הָ**ר**וֹן וְהָרוֹמֵמוֹת, לְחַי עוֹלָמִים: הַ**שִּׁ**יר וְהַשֶּׁבַח, לְחַי עוֹלָמִים: הַ**תְּ**הִלָּה וְהַתִּפְאֶרֶת, לְחַי עוֹלָמִים:
 
 
 **Strength and faithfulness** [pertain] to Him Who lives eternally; understanding and blessing [pertain] to Him Who lives eternally; loftiness and greatness [pertain] to Him Who lives eternally; knowledge and speech [pertain] to Him Who lives eternally; beauty and splendor [pertain] to Him Who lives eternally; designation of time and steadfastness [pertain] to Him Who lives eternally; purity and brightness [pertain] to Him Who lives eternally; valor and might [pertain] to Him Who lives eternally; order and pureness [pertain] to Him Who lives eternally; Oneness and awe [pertain] to Him Who lives eternally; the crown and the honor [pertain] to Him Who lives eternally; teaching and wisdom [pertain] to Him Who lives eternally; kingship and rule [pertain] to Him Who lives eternally; beauty and victory [pertain] to Him Who lives eternally; eminence and exaltation [pertain] to Him Who lives eternally; power and humility [pertain] to Him Who lives eternally; redemption and adornment [pertain] to Him Who lives eternally; the glory and the righteousness [pertain] to Him Who lives eternally; the acclaim and the holiness [pertain] to Him Who lives eternally; shouts of joy and grandeur [pertain] to Him Who lives eternally; song and praise [pertain] to Him Who lives eternally; [hymns] of praise and glory [pertain] to Him Who lives eternally.
@@ -53815,7 +53815,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/65](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/65)
 
 
-**<b>שְׁכִינָה** הַקְּדוֹשָׁה בְּתוֹכֵנוּ. זְכוּתֵהּ דְּאַהֲרֹן כַּהֲנָא עִמָּנוּ. וְשָׁם נִשְׂמַח כּוּלָנוּ בְּבוֹא לְצִיּוֹן בִּרְנָנָה: </b>
+**שְׁכִינָה** הַקְּדוֹשָׁה בְּתוֹכֵנוּ. זְכוּתֵהּ דְּאַהֲרֹן כַּהֲנָא עִמָּנוּ. וְשָׁם נִשְׂמַח כּוּלָנוּ בְּבוֹא לְצִיּוֹן בִּרְנָנָה:
 
 
 **The Holy Divine Presence** is amongst us. The merit of Aaron is with with us. And we will all rejoice there with song in His coming to Zion.
@@ -53826,7 +53826,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/66](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/66)
 
 
-**<b>רַחֲמָנָא** אִדְכַּר לָן זְכוּתֵהּ דְּאַהֲרֹן כַּהֲנָא: </b>
+**רַחֲמָנָא** אִדְכַּר לָן זְכוּתֵהּ דְּאַהֲרֹן כַּהֲנָא:
 
 
 **Merciful One,** remember for us the covenant of Aaron the priest.
@@ -53837,7 +53837,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/67](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/67)
 
 
-**<b>יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתַּעֲשֶׂה לְמַעַן רַחֲמֶיךָ וּלְמַעַן הַקָּפָה חֲמִישִׁית הָרוֹמֶזֶת לְמִדַּת הַהוֹד. וּתְזַכֵּנוּ לְכַבֵּד הַתּוֹרָה וְלוֹמְדֶיהָ, וּלְהַחֲזִיק וּלְאַמֵּץ בִּרְכַּיִם כּוֹשְׁלוֹת, הַנֵּי בִּרְכֵּי דְרַבָּנָן דְּשַׁלְהֵי, וּתְזַכֵּנוּ שֶׁלֹּא נֵלֵךְ בַּעֲצַת רְשָׁעִים, וְלֹא נִהְיֶה מֵהוֹלְכֵי רָכִיל, וּלְמַעַן זְכוּת אַהֲרֹן קְדוֹשׁ יְהֹוָה הֶחָתוּם בְּמִדַּת הוֹד לְטוֹבָה, וּתְזַכֵּנוּ לִרְדֹּף שָׁלוֹם וּלְבַקֵּשׁ שָׁלוֹם וְלָשִׂים שָׁלוֹם וּלְהַרְבּוֹת שָׁלוֹם בָּעוֹלָם וּלְמֶעְבַּד עוּבְדָא דְאַהֲרֹן וְתָשִׂים שָׁלוֹם בֵּינֵינוּ וּתְבָרְכֵנוּ לְחַיִּים טוֹבִים וּלְשָׁלוֹם, וּבָא לְצִיּוֹן גּוֹאֵל. גָּדוֹל כְּבוֹדוֹ בִּישׁוּעָתֶךָ, הוֹד וְהָדָר תְּשַׁוֶּה עָלָיו בִּמְהֵרָה בְיָמֵינוּ (ר"ת הוֹד). הַשָּׂם נַפְשֵׁנוּ בַּחַיִּים, וְלֹא נָתַן לַמּוֹט רַגְלֵינוּ. וַיְהִי יְהֹוָה לִי לְמִשְׂגָּב, וֵאלֹהַי לְצוּר מַחְסִי. דֶּרֶךְ מִצְוֹתֶיךָ אָרוּץ, כִּי תַרְחִיב לִבִּי. יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהֹוָה צוּרִי וְגֹאֲלִי: </b>
+**יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתַּעֲשֶׂה לְמַעַן רַחֲמֶיךָ וּלְמַעַן הַקָּפָה חֲמִישִׁית הָרוֹמֶזֶת לְמִדַּת הַהוֹד. וּתְזַכֵּנוּ לְכַבֵּד הַתּוֹרָה וְלוֹמְדֶיהָ, וּלְהַחֲזִיק וּלְאַמֵּץ בִּרְכַּיִם כּוֹשְׁלוֹת, הַנֵּי בִּרְכֵּי דְרַבָּנָן דְּשַׁלְהֵי, וּתְזַכֵּנוּ שֶׁלֹּא נֵלֵךְ בַּעֲצַת רְשָׁעִים, וְלֹא נִהְיֶה מֵהוֹלְכֵי רָכִיל, וּלְמַעַן זְכוּת אַהֲרֹן קְדוֹשׁ יְהֹוָה הֶחָתוּם בְּמִדַּת הוֹד לְטוֹבָה, וּתְזַכֵּנוּ לִרְדֹּף שָׁלוֹם וּלְבַקֵּשׁ שָׁלוֹם וְלָשִׂים שָׁלוֹם וּלְהַרְבּוֹת שָׁלוֹם בָּעוֹלָם וּלְמֶעְבַּד עוּבְדָא דְאַהֲרֹן וְתָשִׂים שָׁלוֹם בֵּינֵינוּ וּתְבָרְכֵנוּ לְחַיִּים טוֹבִים וּלְשָׁלוֹם, וּבָא לְצִיּוֹן גּוֹאֵל. גָּדוֹל כְּבוֹדוֹ בִּישׁוּעָתֶךָ, הוֹד וְהָדָר תְּשַׁוֶּה עָלָיו בִּמְהֵרָה בְיָמֵינוּ (ר"ת הוֹד). הַשָּׂם נַפְשֵׁנוּ בַּחַיִּים, וְלֹא נָתַן לַמּוֹט רַגְלֵינוּ. וַיְהִי יְהֹוָה לִי לְמִשְׂגָּב, וֵאלֹהַי לְצוּר מַחְסִי. דֶּרֶךְ מִצְוֹתֶיךָ אָרוּץ, כִּי תַרְחִיב לִבִּי. יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהֹוָה צוּרִי וְגֹאֲלִי:
 
 
 **May it be** Your will in front of You, Lord God, and God of our fathers - that You should do [it] for the sake of Your mercies and for the sake of the fifth circle that hints to the trait of majesty (*hod*). And give us the merit to honor the Torah and those that study it, and to strengthen and invigorate weak knees - those are the knees of the rabbis that are fatigued. And merit us, not to follow the advice of evildoers; and that we not be from those that spread gossip. And in the merit of Aaron, the holy one of God, who was sealed with the trait of majesty for the good, merit us to pursue peace and to seek peace and to make peace - and enhance peace - in the world, and to do acts of Aaron; and make peace amongst us and bless us for goodly life and peace - and a redeemer shall come to Zion. Great is his glory through Your salvation; You have endowed him with majesty and splendor (Psalms 21:6) - speedily in our days. (The next three verses begin with the Hebrew letters that spell out the word, majesty - *HOD*:) He who has granted us life, and has not let our feet slip (Psalms 66:9). But the Lord is my haven; my God is my sheltering Rock (Psalms 94:22). I eagerly pursue Your commandments, for You broaden my understanding (Psalms 119:32). May the words of my mouth and the meditations of my heart be acceptable in front of You, Lord, my Rock and my Redeemer.
@@ -53848,7 +53848,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/68](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/68)
 
 
-**<b>הקפה ו:** </b>
+**הקפה ו:**
 
 
 **Circle 6:**
@@ -53859,7 +53859,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/69)
 
 
-**<b>עוֹזֵר** דַּלִּים הוֹשִׁיעָה נָּא. פּוֹדֶה וּמַצִּיל הַצְלִיחָה נָא. צוּר עוֹלָמִים עֲנֵנוּ בְיוֹם קָרְאֵנוּ: </b>
+**עוֹזֵר** דַּלִּים הוֹשִׁיעָה נָּא. פּוֹדֶה וּמַצִּיל הַצְלִיחָה נָא. צוּר עוֹלָמִים עֲנֵנוּ בְיוֹם קָרְאֵנוּ:
 
 
 **Helper of the poor,** please bring salvation. Redeemer and Rescuer, please bring success. Rock of the worlds, answer us on the day of our calling out.
@@ -53870,7 +53870,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/70](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/70)
 
 
-**<b>מִשְׁפְּטֵי** יְהֹוָה אֱמֶת, צָדְקוּ יַחְדָּו: קוֹל יְהֹוָה יָחִיל מִדְבָּר, יָחִיל יְהֹוָה מִדְבַּר קָדֵשׁ: אֶרֶץ נָתְנָה יְבוּלָהּ, יְבָרְכֵנוּ אֱלֹהִים אֱלֹהֵינוּ: יָחִיד גֵּאֶה לְעַמְּךָ פְּנֵה. זוֹכְרֵי קְדֻשָּׁתֶךָ: צַדִּיק יְהֹוָה בְּכָל דְּרָכָיו, וְחָסִיד בְּכָל מַעֲשָׂיו: </b>
+**מִשְׁפְּטֵי** יְהֹוָה אֱמֶת, צָדְקוּ יַחְדָּו: קוֹל יְהֹוָה יָחִיל מִדְבָּר, יָחִיל יְהֹוָה מִדְבַּר קָדֵשׁ: אֶרֶץ נָתְנָה יְבוּלָהּ, יְבָרְכֵנוּ אֱלֹהִים אֱלֹהֵינוּ: יָחִיד גֵּאֶה לְעַמְּךָ פְּנֵה. זוֹכְרֵי קְדֻשָּׁתֶךָ: צַדִּיק יְהֹוָה בְּכָל דְּרָכָיו, וְחָסִיד בְּכָל מַעֲשָׂיו:
 
 
 **The judgments of** the Lord are true, righteous altogether (Psalms 19:10). The voice of the Lord shakes the wilderness; the Lord shakes the wilderness of Kadesh (Psalms 29:8). May the earth yield its produce; may God, our God, bless us (Psalms 67:7). Unique One, Exalted, turn to Your people who are mindful of Your holiness. The Lord is beneficent in all His ways and gracious in all His works (Psalms 145:17).
@@ -53881,7 +53881,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/71](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/71)
 
 
-**<b>עַל יִשְׂרָאֵל אֱמוּנָתוֹ**. עַל יִשְׂרָאֵל **בִּ**רְכָתוֹ. עַל יִשְׂרָאֵל **גַּ**אֲוָתוֹ. עַל יִשְׂרָאֵל **דִּ**בְּרָתוֹ. עַל יִשְׂרָאֵל **הַ**דְרָתוֹ. עַל יִשְׂרָאֵל **וְ**עִידָתוֹ. עַל יִשְׂרָאֵל **זְ**כִירָתוֹ. עַל יִשְׂרָאֵל **חֶ**מְלָתוֹ. עַל יִשְׂרָאֵל **טָ**הֳרָתוֹ. עַל יִשְׂרָאֵל **יִ**שְׁרָתוֹ. עַל יִשְׂרָאֵל **כַּ**נָּתוֹ. עַל יִשְׂרָאֵל **לְ**אֻמָּתוֹ. עַל יִשְׂרָאֵל **מַ**לְכוּתוֹ. עַל יִשְׂרָאֵל **נְ**עִימָתוֹ. עַל יִשְׂרָאֵל **סְ**גֻלָּתוֹ. עַל יִשְׂרָאֵל **עֲ**דָתוֹ. עַל יִשְׂרָאֵל **פְּ**עֻלָּתוֹ. עַל יִשְׂרָאֵל **צִ**דְקָתוֹ. עַל יִשְׂרָאֵל **קְ**דֻשָּׁתוֹ. עַל יִשְׂרָאֵל **ר**וֹמְמוּתוֹ. עַל יִשְׂרָאֵל **שְׁ**כִינָתוֹ. עַל יִשְׂרָאֵל **תִּ**פְאַרְתּוֹ: </b>
+**עַל יִשְׂרָאֵל אֱמוּנָתוֹ**. עַל יִשְׂרָאֵל **בִּ**רְכָתוֹ. עַל יִשְׂרָאֵל **גַּ**אֲוָתוֹ. עַל יִשְׂרָאֵל **דִּ**בְּרָתוֹ. עַל יִשְׂרָאֵל **הַ**דְרָתוֹ. עַל יִשְׂרָאֵל **וְ**עִידָתוֹ. עַל יִשְׂרָאֵל **זְ**כִירָתוֹ. עַל יִשְׂרָאֵל **חֶ**מְלָתוֹ. עַל יִשְׂרָאֵל **טָ**הֳרָתוֹ. עַל יִשְׂרָאֵל **יִ**שְׁרָתוֹ. עַל יִשְׂרָאֵל **כַּ**נָּתוֹ. עַל יִשְׂרָאֵל **לְ**אֻמָּתוֹ. עַל יִשְׂרָאֵל **מַ**לְכוּתוֹ. עַל יִשְׂרָאֵל **נְ**עִימָתוֹ. עַל יִשְׂרָאֵל **סְ**גֻלָּתוֹ. עַל יִשְׂרָאֵל **עֲ**דָתוֹ. עַל יִשְׂרָאֵל **פְּ**עֻלָּתוֹ. עַל יִשְׂרָאֵל **צִ**דְקָתוֹ. עַל יִשְׂרָאֵל **קְ**דֻשָּׁתוֹ. עַל יִשְׂרָאֵל **ר**וֹמְמוּתוֹ. עַל יִשְׂרָאֵל **שְׁ**כִינָתוֹ. עַל יִשְׂרָאֵל **תִּ**פְאַרְתּוֹ:
 
 
 **Upon Israel** is His faith. Upon Israel is His blessing. Upon Israel is His pride. Upon Israel is His word. Upon Israel is His beautification. Upon Israel is His convening. Upon Israel is His mention. Upon Israel is His compassion. Upon Israel is His purity. Upon Israel is His fairness. Upon Israel is His openness. Upon Israel is His nationality. Upon Israel is His kingdom. Upon Israel is His pleasantness. Upon Israel is His treasure. Upon Israel is His community. Upon Israel is His action. Upon Israel is His charity. Upon Israel is His holiness. Upon Israel is His loftiness. Upon Israel is His Presence. Upon Israel is His splendor.
@@ -53925,7 +53925,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/75](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/75)
 
 
-**<b><b>הקפה ז:** </b></b>
+**הקפה ז:**
 
 
 **Circle 7**
@@ -53947,7 +53947,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/77](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/77)
 
 
-**<b><b>הַנֶּחֱמָדִים** מִזָּהָב וּמִפָּז רָב, וּמְתוּקִים מִדְבַשׁ וְנוֹפֶת צוּפִים: קוֹל יְהֹוָה יְחוֹלֵל אַיָּלוֹת וַיֶּחֱשׂוֹף יְעָרוֹת, וּבְהֵיכָלוֹ כֻּלּוֹ אוֹמֵר כָּבוֹד: יְהֹוָה לַמַּבּוּל יָשָׁב, וַיֵּשֶׁב יְהֹוָה מֶלֶךְ לְעוֹלָם: יְהֹוָה עֹז לְעַמּוֹ יִתֵּן, יְהֹוָה יְבָרֵךְ אֶת עַמּוֹ בַשָּׁלוֹם: יְבָרְכֵנוּ אֱלֹהִים, וְיִירְאוּ אוֹתוֹ כָּל אַפְסֵי אָרֶץ: שַׁוְעָתֵנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵנוּ, יוֹדֵעַ תַּעֲלוּמוֹת: </b></b>
+**הַנֶּחֱמָדִים** מִזָּהָב וּמִפָּז רָב, וּמְתוּקִים מִדְבַשׁ וְנוֹפֶת צוּפִים: קוֹל יְהֹוָה יְחוֹלֵל אַיָּלוֹת וַיֶּחֱשׂוֹף יְעָרוֹת, וּבְהֵיכָלוֹ כֻּלּוֹ אוֹמֵר כָּבוֹד: יְהֹוָה לַמַּבּוּל יָשָׁב, וַיֵּשֶׁב יְהֹוָה מֶלֶךְ לְעוֹלָם: יְהֹוָה עֹז לְעַמּוֹ יִתֵּן, יְהֹוָה יְבָרֵךְ אֶת עַמּוֹ בַשָּׁלוֹם: יְבָרְכֵנוּ אֱלֹהִים, וְיִירְאוּ אוֹתוֹ כָּל אַפְסֵי אָרֶץ: שַׁוְעָתֵנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵנוּ, יוֹדֵעַ תַּעֲלוּמוֹת:
 
 
 **More desirable than gold,** than much fine gold; sweeter than honey, than drippings of the comb (Psalms 19:11). The voice of the Lord causes hinds to calve, and strips forests bare; while in His temple all say, "Glory!" The Lord sat enthroned at the Flood; the Lord sits enthroned, King forever. May the Lord grant strength to His people; may the Lord bestow on His people wellbeing (Psalms 29:9-11). May God bless us, and be revered to the ends of the earth (Psalms 67:8). Accept our prayer and hear our cry, [You] Who knows hidden thoughts.
@@ -54002,7 +54002,7 @@ There is none as holy as the Lord; there is none as merciful as the son of Amram
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/82](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/82)
 
 
-**<b>בשמחת תורה בשחרית אומרים זה, מהרב המגיד הקדוש זצ"ל דקאזניץ:**</b>
+**בשמחת תורה בשחרית אומרים זה, מהרב המגיד הקדוש זצ"ל דקאזניץ:**
 
 
 *On Simchat Torah we say the following from the holy Rebbe and Maggid of Kozhnitz, may his memory be blessed:*
@@ -54145,7 +54145,7 @@ May the Omnipotent arrive quickly; may the Victorious One arrive in our days; ma
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/95](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/95)
 
 
-**<b>ג"פ: <b>דָּוִד מַלְכָּא מְשִׁיחָא יִשְׂמַח עִמָּנוּ:** </b></b>
+**ג"פ: דָּוִד מַלְכָּא מְשִׁיחָא יִשְׂמַח עִמָּנוּ:**
 
 
 *Three times:* David the anointed king will rejoice with us.
@@ -54156,7 +54156,7 @@ May the Omnipotent arrive quickly; may the Victorious One arrive in our days; ma
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/96](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/96)
 
 
-**<b>ג"פ: <b>לְשָׁנָה הַבָּאָה בִּירוּשָׁלָיִם:** </b></b>
+**ג"פ: לְשָׁנָה הַבָּאָה בִּירוּשָׁלָיִם:**
 
 
 *Three times:* Next year in Jerusalem.
@@ -54365,7 +54365,7 @@ Abraham rejoiced on Simchat Torah; Isaac rejoiced on Simchat Torah; Jacob rejoic
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/115](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/115)
 
 
-**<b>חזן: <b>יְהַלְלוּ אֶת שֵׁם יְהֹוָה כִּי נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:** </b></b>
+**חזן: יְהַלְלוּ אֶת שֵׁם יְהֹוָה כִּי נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:**
 
 
 *The prayer leader:* Praise the name of the Lord with me, for His name alone is exalted.
@@ -54376,7 +54376,7 @@ Abraham rejoiced on Simchat Torah; Isaac rejoiced on Simchat Torah; Jacob rejoic
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/116](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/116)
 
 
-**<b>קהל: <b>הוֹדוֹ עַל אֶרֶץ וְשָׁמָיִם:** </b></b>
+**קהל: הוֹדוֹ עַל אֶרֶץ וְשָׁמָיִם:**
 
 
 *The congregation:* His majesty is upon the earth and the heavens.
@@ -54398,7 +54398,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/118](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/118)
 
 
-**<b>ומחזירין כל ספרי התורה להיכל.**</b>
+**ומחזירין כל ספרי התורה להיכל.**
 
 
 *And we bring back all of the Torah scrolls to the ark.*
@@ -54409,7 +54409,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/119](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Hakafot/r/119)
 
 
-**<b>בארץ ישראל בליל שמיני עצרת ובחוץ לארץ בליל שמחת תורה משאירים ספר תורה אחד והש"ץ אומר שמע ישראל. גדלו. על הכל. ויעזור. ויש נוהגין לקרות ה' גברי בפרשת וזאת הברכה עד מעונה.**</b>
+**בארץ ישראל בליל שמיני עצרת ובחוץ לארץ בליל שמחת תורה משאירים ספר תורה אחד והש"ץ אומר שמע ישראל. גדלו. על הכל. ויעזור. ויש נוהגין לקרות ה' גברי בפרשת וזאת הברכה עד מעונה.**
 
 
 *In the Land of Israel on the night of Shemini Atzeret - and outside the Land, on the night of Simchat Torah - we leave one Torah scroll out, and the prayer leader says, "Shema Yisrael; Exalt; And may He help." And some have the custom to call up five men [to read] from Parashat Zot HaBerakha, until [the section that begins with the word,] Meoneh.*
@@ -54423,7 +54423,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Evening%20Torah%20Reading/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Evening%20Torah%20Reading/r/1)
 
 
-**<b><b>סדר הקריאה לליל שמחת תורה:**</b></b>
+**סדר הקריאה לליל שמחת תורה:**
 
 
 ###### Siddur Sefard, Simchat Torah, Evening Torah Reading 2
@@ -54455,7 +54455,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Evening%20Torah%20Reading/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Evening%20Torah%20Reading/r/5)
 
 
-**<b> (בקצת קהילות קוראים כאן לישראל): וַיַּרְא בִּלְעָם כִּי טוֹב בְּעֵינֵי יְהוָה לְבָרֵךְ אֶת יִשְׂרָאֵל וְלֹא הָלַךְ כְּפַעַם בְּפַעַם לִקְרַאת נְחָשִׁים וַיָּשֶׁת אֶל הַמִּדְבָּר פָּנָיו: וַיִּשָּׂא בִלְעָם אֶת עֵינָיו וַיַּרְא אֶת יִשְׂרָאֵל שֹׁכֵן לִשְׁבָטָיו וַתְּהִי עָלָיו רוּחַ אֱלֹהִים: וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר נְאֻם בִּלְעָם בְּנוֹ בְעֹר וּנְאֻם הַגֶּבֶר שְׁתֻם הָעָיִן: נְאֻם שֹׁמֵעַ אִמְרֵי אֵל אֲשֶׁר מַחֲזֵה שַׁדַּי יֶחֱזֶה נֹפֵל וּגְלוּי עֵינָיִם: מַה טֹּבוּ אֹהָלֶיךָ יַעֲקֹב מִשְׁכְּנֹתֶיךָ יִשְׂרָאֵל: כִּנְחָלִים נִטָּיוּ כְּגַנֹּת עֲלֵי נָהָר כַּאֲהָלִים נָטַע יְהוָה כַּאֲרָזִים עֲלֵי מָיִם: יִזַּל מַיִם מִדָּלְיָו וְזַרְעוֹ בְּמַיִם רַבִּים וְיָרֹם מֵאֲגַג מַלְכּוֹ וְתִנַּשֵּׂא מַלְכֻתוֹ: אֵל מוֹצִיאוֹ מִמִּצְרַיִם כְּתוֹעֲפֹת רְאֵם לוֹ יֹאכַל גּוֹיִם צָרָיו וְעַצְמֹתֵיהֶם יְגָרֵם וְחִצָּיו יִמְחָץ: כָּרַע שָׁכַב כַּאֲרִי וּכְלָבִיא מִי יְקִימֶנּוּ מְבָרֲכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר: וַיִּחַר אַף בָּלָק אֶל בִּלְעָם וַיִּסְפֹּק אֶת כַּפָּיו וַיֹּאמֶר בָּלָק אֶל בִּלְעָם לָקֹב אֹיְבַי קְרָאתִיךָ וְהִנֵּה בֵּרַכְתָּ בָרֵךְ זֶה שָׁלֹשׁ פְּעָמִים: וְעַתָּה בְּרַח לְךָ אֶל מְקוֹמֶךָ אָמַרְתִּי כַּבֵּד אֲכַבֶּדְךָ וְהִנֵּה מְנָעֲךָ יְהוָה מִכָּבוֹד: וַיֹּאמֶר בִּלְעָם אֶל בָּלָק הֲלֹא גַּם אֶל מַלְאָכֶיךָ אֲשֶׁר שָׁלַחְתָּ אֵלַי דִּבַּרְתִּי לֵאמֹר: אִם יִתֶּן לִי בָלָק מְלֹא בֵיתוֹ כֶּסֶף וְזָהָב לֹא אוּכַל לַעֲבֹר אֶת פִּי יְהוָה לַעֲשׂוֹת טוֹבָה אוֹ רָעָה מִלִּבִּי אֲשֶׁר יְדַבֵּר יְהוָה אֹתוֹ אֲדַבֵּר:**</b>
+**(בקצת קהילות קוראים כאן לישראל): וַיַּרְא בִּלְעָם כִּי טוֹב בְּעֵינֵי יְהוָה לְבָרֵךְ אֶת יִשְׂרָאֵל וְלֹא הָלַךְ כְּפַעַם בְּפַעַם לִקְרַאת נְחָשִׁים וַיָּשֶׁת אֶל הַמִּדְבָּר פָּנָיו: וַיִּשָּׂא בִלְעָם אֶת עֵינָיו וַיַּרְא אֶת יִשְׂרָאֵל שֹׁכֵן לִשְׁבָטָיו וַתְּהִי עָלָיו רוּחַ אֱלֹהִים: וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר נְאֻם בִּלְעָם בְּנוֹ בְעֹר וּנְאֻם הַגֶּבֶר שְׁתֻם הָעָיִן: נְאֻם שֹׁמֵעַ אִמְרֵי אֵל אֲשֶׁר מַחֲזֵה שַׁדַּי יֶחֱזֶה נֹפֵל וּגְלוּי עֵינָיִם: מַה טֹּבוּ אֹהָלֶיךָ יַעֲקֹב מִשְׁכְּנֹתֶיךָ יִשְׂרָאֵל: כִּנְחָלִים נִטָּיוּ כְּגַנֹּת עֲלֵי נָהָר כַּאֲהָלִים נָטַע יְהוָה כַּאֲרָזִים עֲלֵי מָיִם: יִזַּל מַיִם מִדָּלְיָו וְזַרְעוֹ בְּמַיִם רַבִּים וְיָרֹם מֵאֲגַג מַלְכּוֹ וְתִנַּשֵּׂא מַלְכֻתוֹ: אֵל מוֹצִיאוֹ מִמִּצְרַיִם כְּתוֹעֲפֹת רְאֵם לוֹ יֹאכַל גּוֹיִם צָרָיו וְעַצְמֹתֵיהֶם יְגָרֵם וְחִצָּיו יִמְחָץ: כָּרַע שָׁכַב כַּאֲרִי וּכְלָבִיא מִי יְקִימֶנּוּ מְבָרֲכֶיךָ בָרוּךְ וְאֹרְרֶיךָ אָרוּר: וַיִּחַר אַף בָּלָק אֶל בִּלְעָם וַיִּסְפֹּק אֶת כַּפָּיו וַיֹּאמֶר בָּלָק אֶל בִּלְעָם לָקֹב אֹיְבַי קְרָאתִיךָ וְהִנֵּה בֵּרַכְתָּ בָרֵךְ זֶה שָׁלֹשׁ פְּעָמִים: וְעַתָּה בְּרַח לְךָ אֶל מְקוֹמֶךָ אָמַרְתִּי כַּבֵּד אֲכַבֶּדְךָ וְהִנֵּה מְנָעֲךָ יְהוָה מִכָּבוֹד: וַיֹּאמֶר בִּלְעָם אֶל בָּלָק הֲלֹא גַּם אֶל מַלְאָכֶיךָ אֲשֶׁר שָׁלַחְתָּ אֵלַי דִּבַּרְתִּי לֵאמֹר: אִם יִתֶּן לִי בָלָק מְלֹא בֵיתוֹ כֶּסֶף וְזָהָב לֹא אוּכַל לַעֲבֹר אֶת פִּי יְהוָה לַעֲשׂוֹת טוֹבָה אוֹ רָעָה מִלִּבִּי אֲשֶׁר יְדַבֵּר יְהוָה אֹתוֹ אֲדַבֵּר:**
 
 
 ###### Siddur Sefard, Simchat Torah, Evening Torah Reading 6
@@ -54463,7 +54463,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Evening%20Torah%20Reading/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Simchat%20Torah,_Evening%20Torah%20Reading/r/6)
 
 
-**<b>ואומרים יהללו וכו' ומחזירין הס"ת להיכל, ובנחה יאמר וכו', ואח"כ אומרים עלינו לשבח, קדיש יתום.**</b>
+**ואומרים יהללו וכו' ומחזירין הס"ת להיכל, ובנחה יאמר וכו', ואח"כ אומרים עלינו לשבח, קדיש יתום.**
 
 
 
@@ -54474,7 +54474,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/1)
 
 
-**<b><b>פיוט אקדמות לשבועות**</b></b>
+**פיוט אקדמות לשבועות**
 
 
 ###### Siddur Sefard, Shavuot 2
@@ -54482,7 +54482,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/2)
 
 
-**<b>בחג השבועות לפני קריאת התורה נוהגים לומר אקדמות:**</b>
+**בחג השבועות לפני קריאת התורה נוהגים לומר אקדמות:**
 
 
 ###### Siddur Sefard, Shavuot 3
@@ -54498,7 +54498,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/4)
 
 
-**<b>אַוְלָא שָׁקִילְנָא, הַרְמָן וּרְשׁוּתָא:**</b>
+**אַוְלָא שָׁקִילְנָא, הַרְמָן וּרְשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 5
@@ -54506,7 +54506,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/5)
 
 
-**<b>בְּבָבֵי תְּרֵי וּתְלַת, דְאֶפְתַּח בְּנַקְשׁוּתָא:**</b>
+**בְּבָבֵי תְּרֵי וּתְלַת, דְאֶפְתַּח בְּנַקְשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 6
@@ -54514,7 +54514,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/6)
 
 
-**<b>בְּבָרֵי דְבָרֵי וְטָרֵי, עֲדֵי לְקַשִׁשׁוּתָא:**</b>
+**בְּבָרֵי דְבָרֵי וְטָרֵי, עֲדֵי לְקַשִׁשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 7
@@ -54522,7 +54522,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/7)
 
 
-**<b>גְבוּרָן עָלְמִין לֵיה, וְלֹא סִפֵּק פְּרִישׁוּתָא:**</b>
+**גְבוּרָן עָלְמִין לֵיה, וְלֹא סִפֵּק פְּרִישׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 8
@@ -54530,7 +54530,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/8)
 
 
-**<b>גְוִיל אִלּוּ רְקִיעֵי, קְנֵי כָּל חוּרְשָׁתָא:**</b>
+**גְוִיל אִלּוּ רְקִיעֵי, קְנֵי כָּל חוּרְשָׁתָא:**
 
 
 ###### Siddur Sefard, Shavuot 9
@@ -54538,7 +54538,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/9)
 
 
-**<b>דְיוֹ אִלּוּ יַמֵּי, וְכָל מֵי כְּנִישׁוּתָא:**</b>
+**דְיוֹ אִלּוּ יַמֵּי, וְכָל מֵי כְּנִישׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 10
@@ -54546,7 +54546,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/10](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/10)
 
 
-**<b>דַיְירֵי אַרְעָא סַפְרֵי, וְרַשְׁמֵי רַשְׁוָתָא:**</b>
+**דַיְירֵי אַרְעָא סַפְרֵי, וְרַשְׁמֵי רַשְׁוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 11
@@ -54554,7 +54554,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/11)
 
 
-**<b>הֲדַר מָרֵי שְׁמַיָא, וְשַׁלִיט בְּיַבֶּשְׁתָּא:**</b>
+**הֲדַר מָרֵי שְׁמַיָא, וְשַׁלִיט בְּיַבֶּשְׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 12
@@ -54562,7 +54562,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/12)
 
 
-**<b>הָקֵם עָלְמָא יְחִידָאֵי, וְכַבְּשֵׁיהּ בְּכַבְּשׁוּתָא:**</b>
+**הָקֵם עָלְמָא יְחִידָאֵי, וְכַבְּשֵׁיהּ בְּכַבְּשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 13
@@ -54570,7 +54570,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/13)
 
 
-**<b>וּבְלָא לֵאוּ שַׁכְלְלֵיה, וּבְלָא תְשָׁשׁוּתָא:**</b>
+**וּבְלָא לֵאוּ שַׁכְלְלֵיה, וּבְלָא תְשָׁשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 14
@@ -54578,7 +54578,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/14)
 
 
-**<b>וּבְאָתָא קַלִילָא, דְלֵית בָּהּ מְשָׁשׁוּתָא:**</b>
+**וּבְאָתָא קַלִילָא, דְלֵית בָּהּ מְשָׁשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 15
@@ -54586,7 +54586,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/15](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/15)
 
 
-**<b>זַמִין כָּל עֲבִידְתֵּיהּ, בְּהַךְ יוֹמֵי שִׁתָּא:**</b>
+**זַמִין כָּל עֲבִידְתֵּיהּ, בְּהַךְ יוֹמֵי שִׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 16
@@ -54594,7 +54594,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/16)
 
 
-**<b>זֵהוֹר יְקָרֵיה עֲלִי, עֲלֵי כּוּרְסֵיהּ דֶּאֱשָׁתָא:**</b>
+**זֵהוֹר יְקָרֵיה עֲלִי, עֲלֵי כּוּרְסֵיהּ דֶּאֱשָׁתָא:**
 
 
 ###### Siddur Sefard, Shavuot 17
@@ -54602,7 +54602,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/17)
 
 
-**<b>חֲיָל אֶלֶף אַלְפִין וְרִבּוֹא, לְשַׁמְשׁוּתָא:**</b>
+**חֲיָל אֶלֶף אַלְפִין וְרִבּוֹא, לְשַׁמְשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 18
@@ -54610,7 +54610,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/18)
 
 
-**<b>חַדְתִּין נְבוֹט לְצַפְרִין, סַגִיאָה טְרָשׁוּתָא:**</b>
+**חַדְתִּין נְבוֹט לְצַפְרִין, סַגִיאָה טְרָשׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 19
@@ -54618,7 +54618,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/19)
 
 
-**<b>טְפֵי יְקִידִין שְׂרָפִין, כְּלוּל גַפֵּי שִׁתָּא:**</b>
+**טְפֵי יְקִידִין שְׂרָפִין, כְּלוּל גַפֵּי שִׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 20
@@ -54626,7 +54626,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/20)
 
 
-**<b>טְעֵם עַד יִתְיְהֵב לְהוֹן, שְׁתִּיקִין בְּאַדִשְׁתָּא**</b>
+**טְעֵם עַד יִתְיְהֵב לְהוֹן, שְׁתִּיקִין בְּאַדִשְׁתָּא**
 
 
 ###### Siddur Sefard, Shavuot 21
@@ -54634,7 +54634,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/21)
 
 
-**<b>יְקַבְּלוּן דֵין מִן דֵין שָׁוֵי, דְלָא בְּשַׁשְׁתָּא:**</b>
+**יְקַבְּלוּן דֵין מִן דֵין שָׁוֵי, דְלָא בְּשַׁשְׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 22
@@ -54642,7 +54642,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/22)
 
 
-**<b>יְקַר מְלֵי כָל אַרְעָא, לִתְלוֹתֵי קְדוּשְׁתָּא:**</b>
+**יְקַר מְלֵי כָל אַרְעָא, לִתְלוֹתֵי קְדוּשְׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 23
@@ -54650,7 +54650,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/23)
 
 
-**<b>כְּקָל מִן קֳדָם שַׁדַי, כְּקָל מֵי נְפִישׁוּתָא:**</b>
+**כְּקָל מִן קֳדָם שַׁדַי, כְּקָל מֵי נְפִישׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 24
@@ -54658,7 +54658,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/24)
 
 
-**<b>כְּרוּבִין קֳבֵל גַלְגַלִין, מְרוֹמְמִין בְּאַוְשָׁתָא:**</b>
+**כְּרוּבִין קֳבֵל גַלְגַלִין, מְרוֹמְמִין בְּאַוְשָׁתָא:**
 
 
 ###### Siddur Sefard, Shavuot 25
@@ -54666,7 +54666,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/25)
 
 
-**<b>לְמֶחֱזֵי בְּאַנְפָּא עֵין, כְּוַת גִירֵי קַשְׁתָּא:**</b>
+**לְמֶחֱזֵי בְּאַנְפָּא עֵין, כְּוַת גִירֵי קַשְׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 26
@@ -54674,7 +54674,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/26](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/26)
 
 
-**<b>לְכָל אֲתַר דְמִשְׁתַּלְחִין, זְרִיזִין בְּאַשְׁוָתָא:**</b>
+**לְכָל אֲתַר דְמִשְׁתַּלְחִין, זְרִיזִין בְּאַשְׁוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 27
@@ -54682,7 +54682,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/27)
 
 
-**<b>מְבָרְכִין בְּרִיךְ יְקָרֵהּ, בְּכָל לְשָׁן לְחִישׁוּתָא:**</b>
+**מְבָרְכִין בְּרִיךְ יְקָרֵהּ, בְּכָל לְשָׁן לְחִישׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 28
@@ -54690,7 +54690,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/28)
 
 
-**<b>מֵאֲתַר בֵּית שְׁכִינְתֵּהּ, דְלָא צָרִיךְ בְּחִישׁוּתָא:**</b>
+**מֵאֲתַר בֵּית שְׁכִינְתֵּהּ, דְלָא צָרִיךְ בְּחִישׁוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 29
@@ -54698,7 +54698,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/29](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/29)
 
 
-**<b>נְהִים כָּל חֵיל מְרוֹמָא, מְקַלְסִין בַּחֲשַׁשְׁתָּא:**</b>
+**נְהִים כָּל חֵיל מְרוֹמָא, מְקַלְסִין בַּחֲשַׁשְׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 30
@@ -54706,7 +54706,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/30)
 
 
-**<b>נְהִירָא מַלְכוּתֵהּ, לְדָר וְדָר לְאַפְרַשְׁתָּא:**</b>
+**נְהִירָא מַלְכוּתֵהּ, לְדָר וְדָר לְאַפְרַשְׁתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 31
@@ -54714,7 +54714,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/31)
 
 
-**<b>סְדִירָא בְּהוֹן קְדוּשְׁתָּא, וְכַד חַלְפָא שַׁעְתָּא:**</b>
+**סְדִירָא בְּהוֹן קְדוּשְׁתָּא, וְכַד חַלְפָא שַׁעְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 32
@@ -54722,7 +54722,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/32](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/32)
 
 
-**<b>סִיוּמָא דִלְעָלַם, וְאוֹף לָא לִשְׁבוּעָתָא:**</b>
+**סִיוּמָא דִלְעָלַם, וְאוֹף לָא לִשְׁבוּעָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 33
@@ -54730,7 +54730,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/33)
 
 
-**<b>עֲדַב יְקַר אַחֲסַנְתֵּהּ, חֲבִיבִין דְבִקְבַעְתָּא:**</b>
+**עֲדַב יְקַר אַחֲסַנְתֵּהּ, חֲבִיבִין דְבִקְבַעְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 34
@@ -54738,7 +54738,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/34)
 
 
-**<b>עֲבִידִין לֵיהּ חֲטִיבָא, בִּדְנַח וּשְׁקַעְתָּא:**</b>
+**עֲבִידִין לֵיהּ חֲטִיבָא, בִּדְנַח וּשְׁקַעְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 35
@@ -54746,7 +54746,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/35](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/35)
 
 
-**<b>פְּרִישָׁן לְמָנָתֵהּ, לְמֶעְבַּד לֵיהּ רְעוּתָא:**</b>
+**פְּרִישָׁן לְמָנָתֵהּ, לְמֶעְבַּד לֵיהּ רְעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 36
@@ -54754,7 +54754,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/36](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/36)
 
 
-**<b>פְּרִישׁוּתֵהּ שְׁבָחֵהּ, יְחַווּן בְּשָׁעוּתָא:**</b>
+**פְּרִישׁוּתֵהּ שְׁבָחֵהּ, יְחַווּן בְּשָׁעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 37
@@ -54762,7 +54762,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/37)
 
 
-**<b>צְבִי וְחָמִיד וְרָגִיג, דְיִלְאוֹן בְּלָעוּתָא:**</b>
+**צְבִי וְחָמִיד וְרָגִיג, דְיִלְאוֹן בְּלָעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 38
@@ -54770,7 +54770,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/38](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/38)
 
 
-**<b>צְלוֹתְהוֹן בְּכֵן מְקַבֵּל, וְהַנְיָא בָּעוּתָא:**</b>
+**צְלוֹתְהוֹן בְּכֵן מְקַבֵּל, וְהַנְיָא בָּעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 39
@@ -54778,7 +54778,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/39](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/39)
 
 
-**<b>קְטִירָא לְחֵי עָלְמָא, בְּתָגָא בִּשְׁבוּעָתָא:**</b>
+**קְטִירָא לְחֵי עָלְמָא, בְּתָגָא בִּשְׁבוּעָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 40
@@ -54786,7 +54786,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/40](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/40)
 
 
-**<b>קֳבֵל יְקַר טוֹטֶפְתָּא, יְתִיבָא בִקְבִיעוּתָא:**</b>
+**קֳבֵל יְקַר טוֹטֶפְתָּא, יְתִיבָא בִקְבִיעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 41
@@ -54794,7 +54794,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/41](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/41)
 
 
-**<b>רְשִׁימָא הִיא גוּפָא, בְּחָכְמְתָא וּבְדַעְתָּא:**</b>
+**רְשִׁימָא הִיא גוּפָא, בְּחָכְמְתָא וּבְדַעְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 42
@@ -54802,7 +54802,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/42)
 
 
-**<b>רְבוּתְהוֹן דְיִשְׂרָאֵל, קְרָאֵי בִשְׁמַעְתָּא:**</b>
+**רְבוּתְהוֹן דְיִשְׂרָאֵל, קְרָאֵי בִשְׁמַעְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 43
@@ -54810,7 +54810,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/43](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/43)
 
 
-**<b>שְׁבַח רִבּוֹן עַלְמָא, אֲמִירָא דַכְוָתָא:**</b>
+**שְׁבַח רִבּוֹן עַלְמָא, אֲמִירָא דַכְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 44
@@ -54818,7 +54818,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/44](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/44)
 
 
-**<b>שְׁפַר עֲלֵיהּ לְחַווּיֵהּ, בְּאַפֵּי מַלְכְּוָתָא:**</b>
+**שְׁפַר עֲלֵיהּ לְחַווּיֵהּ, בְּאַפֵּי מַלְכְּוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 45
@@ -54826,7 +54826,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/45)
 
 
-**<b>תָּאִין וּמִתְכַּנְשִׁין, כְּחֵיזוּ אַדְוָתָא:**</b>
+**תָּאִין וּמִתְכַּנְשִׁין, כְּחֵיזוּ אַדְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 46
@@ -54834,7 +54834,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/46](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/46)
 
 
-**<b>תְּמֵהִין וְשַׁיְילִין לֵיהּ, בְּעֵסֶק אַתְוָתָא:**</b>
+**תְּמֵהִין וְשַׁיְילִין לֵיהּ, בְּעֵסֶק אַתְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 47
@@ -54842,7 +54842,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/47](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/47)
 
 
-**<b>מְנָן וּמָאן הוּא רְחִימָךְ, שַׁפִּירָא בְּרֵיוָתָא:**</b>
+**מְנָן וּמָאן הוּא רְחִימָךְ, שַׁפִּירָא בְּרֵיוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 48
@@ -54850,7 +54850,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/48](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/48)
 
 
-**<b>אֲרוּם בְּגִינֵהּ סָפִית, מִדוּר אַרְיְוָתָא:**</b>
+**אֲרוּם בְּגִינֵהּ סָפִית, מִדוּר אַרְיְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 49
@@ -54858,7 +54858,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/49](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/49)
 
 
-**<b>יְקָרָא וְיָאָה אַתְּ אִין, תַּעַרְבִי לְמַרְוָתָא:**</b>
+**יְקָרָא וְיָאָה אַתְּ אִין, תַּעַרְבִי לְמַרְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 50
@@ -54866,7 +54866,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/50](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/50)
 
 
-**<b>רְעוּתֵךְ נַעֲבֵיד לִיךְ, בְּכָל אַתְרְוָתָא:**</b>
+**רְעוּתֵךְ נַעֲבֵיד לִיךְ, בְּכָל אַתְרְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 51
@@ -54874,7 +54874,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/51)
 
 
-**<b>בְּחָכְמְתָא מְתִיבָתָא לְהוֹן, קְצַת לְהוֹדָעוּתָא:**</b>
+**בְּחָכְמְתָא מְתִיבָתָא לְהוֹן, קְצַת לְהוֹדָעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 52
@@ -54882,7 +54882,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/52)
 
 
-**<b>יְדַעְתּוּן חַכְּמִין לֵיהּ, בְּאִשְׁתְּמוֹדָעוּתָא:**</b>
+**יְדַעְתּוּן חַכְּמִין לֵיהּ, בְּאִשְׁתְּמוֹדָעוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 53
@@ -54890,7 +54890,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/53](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/53)
 
 
-**<b>רְבוּתְכוֹן מָה חֲשִׁיבָא, קֳבֵל הַהִיא שְׁבַחְתָּא:**</b>
+**רְבוּתְכוֹן מָה חֲשִׁיבָא, קֳבֵל הַהִיא שְׁבַחְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 54
@@ -54898,7 +54898,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/54)
 
 
-**<b>רְבוּתָא דְיַעֲבֵיד לִי, כַּד מַטְיָא שַׁעְתָּא:**</b>
+**רְבוּתָא דְיַעֲבֵיד לִי, כַּד מַטְיָא שַׁעְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 55
@@ -54906,7 +54906,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/55)
 
 
-**<b>בְּמֵיתֵי לִי נְהוֹרָא, וְתַחֲפֵי לְכוֹן בַּהֲתָא:**</b>
+**בְּמֵיתֵי לִי נְהוֹרָא, וְתַחֲפֵי לְכוֹן בַּהֲתָא:**
 
 
 ###### Siddur Sefard, Shavuot 56
@@ -54914,7 +54914,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/56](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/56)
 
 
-**<b>יְקָרֵיהּ כַּד אִתְגְלֵי, בְּתוּקְפָא וּבִגְבוּרְתָּא:**</b>
+**יְקָרֵיהּ כַּד אִתְגְלֵי, בְּתוּקְפָא וּבִגְבוּרְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 57
@@ -54922,7 +54922,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/57)
 
 
-**<b>יְשַׁלֵם גְמֻלַיָא, לְסַנְאֵי וְנַגְוָתָא:**</b>
+**יְשַׁלֵם גְמֻלַיָא, לְסַנְאֵי וְנַגְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 58
@@ -54930,7 +54930,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/58)
 
 
-**<b>צִדְקָתָא לְעַם חָבִיב, וְסַגְיָא זַכְוָתָא:**</b>
+**צִדְקָתָא לְעַם חָבִיב, וְסַגְיָא זַכְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 59
@@ -54938,7 +54938,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/59](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/59)
 
 
-**<b>חֲדוּ שְׁלֵמָא בְּמֵיתֵי, וּמָנָא דַכְוָתָא:**</b>
+**חֲדוּ שְׁלֵמָא בְּמֵיתֵי, וּמָנָא דַכְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 60
@@ -54946,7 +54946,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/60)
 
 
-**<b>קִרְיְתָא דִירוּשְׁלֵם, כַּד יְכַנֵשׁ גַלְוָתָא:**</b>
+**קִרְיְתָא דִירוּשְׁלֵם, כַּד יְכַנֵשׁ גַלְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 61
@@ -54954,7 +54954,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/61)
 
 
-**<b>יְקָרֵיהּ מָטֵיל עֲלֵיהּ, בְּיוֹמֵי וְלֵילָותָא:**</b>
+**יְקָרֵיהּ מָטֵיל עֲלֵיהּ, בְּיוֹמֵי וְלֵילָותָא:**
 
 
 ###### Siddur Sefard, Shavuot 62
@@ -54962,7 +54962,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/62](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/62)
 
 
-**<b>גְנוּנֵיהּ לְמֶעְבַּד בָּהּ, בְּתוּשְׁבְּחָן כְּלִילָתָא:**</b>
+**גְנוּנֵיהּ לְמֶעְבַּד בָּהּ, בְּתוּשְׁבְּחָן כְּלִילָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 63
@@ -54970,7 +54970,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/63](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/63)
 
 
-**<b>דְזֵיהוֹר עֲנָנַיָּא, לְמִשְׁפַּר כִּילָתָא:**</b>
+**דְזֵיהוֹר עֲנָנַיָּא, לְמִשְׁפַּר כִּילָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 64
@@ -54978,7 +54978,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/64)
 
 
-**<b>לְפוּמֵיהּ דַּעֲבִידְתָּא, עֲבִידָן מְטַלַּלְתָּא:**</b>
+**לְפוּמֵיהּ דַּעֲבִידְתָּא, עֲבִידָן מְטַלַּלְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 65
@@ -54986,7 +54986,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/65](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/65)
 
 
-**<b>בְּתַכְתַּקֵי דְהַב פִּיזָא, וּשְׁבַע מַעֲלָתָא:**</b>
+**בְּתַכְתַּקֵי דְהַב פִּיזָא, וּשְׁבַע מַעֲלָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 66
@@ -54994,7 +54994,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/66](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/66)
 
 
-**<b>תְּחִימִין צַדִיקֵי, קָדָם רַב פָּעֳלָתָא:**</b>
+**תְּחִימִין צַדִיקֵי, קָדָם רַב פָּעֳלָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 67
@@ -55002,7 +55002,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/67](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/67)
 
 
-**<b>וְרֵיוֵיהוֹן דָמֵי, לְשָׂבְעָא חֶדְוָתָא:**</b>
+**וְרֵיוֵיהוֹן דָמֵי, לְשָׂבְעָא חֶדְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 68
@@ -55010,7 +55010,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/68](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/68)
 
 
-**<b>רְקִיעָא בְּזֵיהוֹרֵיהּ, וְכוֹכְבֵי זִיוָתָא:**</b>
+**רְקִיעָא בְּזֵיהוֹרֵיהּ, וְכוֹכְבֵי זִיוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 69
@@ -55018,7 +55018,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/69)
 
 
-**<b>הֲדָרָא דְלָא אֶפְשַׁר, לְמִפְרַט בִּשִׂפְוָתָא:**</b>
+**הֲדָרָא דְלָא אֶפְשַׁר, לְמִפְרַט בִּשִׂפְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 70
@@ -55026,7 +55026,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/70](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/70)
 
 
-**<b>וְלָא אִשְׁתְּמַע וְחָמֵי, נְבִיאָן חֶזְוָתָא:**</b>
+**וְלָא אִשְׁתְּמַע וְחָמֵי, נְבִיאָן חֶזְוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 71
@@ -55034,7 +55034,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/71](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/71)
 
 
-**<b>בְּלָא שָׁלְטָא בֵיהּ עֵין, בְּגוֹ עֵדֶן גִנְתָא:**</b>
+**בְּלָא שָׁלְטָא בֵיהּ עֵין, בְּגוֹ עֵדֶן גִנְתָא:**
 
 
 ###### Siddur Sefard, Shavuot 72
@@ -55042,7 +55042,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/72](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/72)
 
 
-**<b>מְטַיְילֵי בֵיהּ חִנְגָּא, לְבַהֲדֵי דִשְׁכִינְתָּא:**</b>
+**מְטַיְילֵי בֵיהּ חִנְגָּא, לְבַהֲדֵי דִשְׁכִינְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 73
@@ -55050,7 +55050,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/73](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/73)
 
 
-**<b>עֲלֵיהּ רַמְזֵי דֵין הוּא, בְּרַם בְּאֶמְתָנוּתָא:**</b>
+**עֲלֵיהּ רַמְזֵי דֵין הוּא, בְּרַם בְּאֶמְתָנוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 74
@@ -55058,7 +55058,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/74](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/74)
 
 
-**<b>שַׂבַּרְנָא לֵיהּ בְּשִׁבְיָן, תְּקוֹף הֵמָנוּתָא:**</b>
+**שַׂבַּרְנָא לֵיהּ בְּשִׁבְיָן, תְּקוֹף הֵמָנוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 75
@@ -55066,7 +55066,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/75](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/75)
 
 
-**<b>יַדְבֵּר לָן עָלְמִין, עֲלֵמִין מְדַמוּתָא:**</b>
+**יַדְבֵּר לָן עָלְמִין, עֲלֵמִין מְדַמוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 76
@@ -55074,7 +55074,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/76)
 
 
-**<b>מְנָת דִילָן דְּמִלְּקַדְמִין, פָּרֵשׁ בַּאֲרָמוּתָא:**</b>
+**מְנָת דִילָן דְּמִלְּקַדְמִין, פָּרֵשׁ בַּאֲרָמוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 77
@@ -55082,7 +55082,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/77](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/77)
 
 
-**<b>טְלוּלָא דְלִוְיָתָן, וְתוֹר טוּר רָמוּתָא:**</b>
+**טְלוּלָא דְלִוְיָתָן, וְתוֹר טוּר רָמוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 78
@@ -55090,7 +55090,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/78](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/78)
 
 
-**<b>וְחַד בְּחַד כִּי סָבִיךְ, וְעָבִיד קְרָבוּתָא:**</b>
+**וְחַד בְּחַד כִּי סָבִיךְ, וְעָבִיד קְרָבוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 79
@@ -55098,7 +55098,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/79](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/79)
 
 
-**<b>בְּקַרְנוֹהִי מְנַגַּח בְּהֵמוֹת, בְּרַבְרְבוּתָא:**</b>
+**בְּקַרְנוֹהִי מְנַגַּח בְּהֵמוֹת, בְּרַבְרְבוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 80
@@ -55106,7 +55106,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/80](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/80)
 
 
-**<b>יְקַרְטַע נוּן לְקִבְלֵהּ, בְּצִיצוֹי בִּגְבוּרְתָּא:**</b>
+**יְקַרְטַע נוּן לְקִבְלֵהּ, בְּצִיצוֹי בִּגְבוּרְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 81
@@ -55114,7 +55114,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/81](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/81)
 
 
-**<b>מְקָרֵב לֵיה בָּרְיֵהּ, בְּחַרְבֵּהּ בְּרַבְרְבוּתָא:**</b>
+**מְקָרֵב לֵיה בָּרְיֵהּ, בְּחַרְבֵּהּ בְּרַבְרְבוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 82
@@ -55122,7 +55122,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/82](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/82)
 
 
-**<b>אֲרִיסְטוֹן לְצַדִּיקֵי יְתַקֵן, וְשֵׁרוּתָא:**</b>
+**אֲרִיסְטוֹן לְצַדִּיקֵי יְתַקֵן, וְשֵׁרוּתָא:**
 
 
 ###### Siddur Sefard, Shavuot 83
@@ -55130,7 +55130,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/83](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/83)
 
 
-**<b>מְסַחֲרִין עֲלֵי תַכֵּי, דְכַדְכּוֹד וְגוּמַרְתָּא:**</b>
+**מְסַחֲרִין עֲלֵי תַכֵּי, דְכַדְכּוֹד וְגוּמַרְתָּא:**
 
 
 ###### Siddur Sefard, Shavuot 84
@@ -55138,7 +55138,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/84](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/84)
 
 
-**<b>נְגִידִין קָמֵיהוֹן, אֲפַרְסְמוֹן נַהֲרָתָא:**</b>
+**נְגִידִין קָמֵיהוֹן, אֲפַרְסְמוֹן נַהֲרָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 85
@@ -55146,7 +55146,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/85](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/85)
 
 
-**<b>וּמִתְפַּנְקִין וְרָוֵי, בְּכַסֵי רְוָיָתָא:**</b>
+**וּמִתְפַּנְקִין וְרָוֵי, בְּכַסֵי רְוָיָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 86
@@ -55154,7 +55154,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/86](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/86)
 
 
-**<b>חֲמַר מְרַת דְמִבְּרֵאשִׁית, נְטִיר בֵּי נַעֲוָתָא:**</b>
+**חֲמַר מְרַת דְמִבְּרֵאשִׁית, נְטִיר בֵּי נַעֲוָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 87
@@ -55162,7 +55162,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/87](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/87)
 
 
-**<b>זַכָּאִין כַּד שְׁמַעְתּוּן, שְׁבַח דָא שִׁירָתָא:**</b>
+**זַכָּאִין כַּד שְׁמַעְתּוּן, שְׁבַח דָא שִׁירָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 88
@@ -55170,7 +55170,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/88](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/88)
 
 
-**<b>קְבִיעִין כֵּן תֶּהֱווּן, בְּהַנְהוּ חֲבוּרָתָא:**</b>
+**קְבִיעִין כֵּן תֶּהֱווּן, בְּהַנְהוּ חֲבוּרָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 89
@@ -55178,7 +55178,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/89](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/89)
 
 
-**<b>וְתִזְכּוּן דִי תֵיתְבוּן, בְּעֵילָא דָרָתָא:**</b>
+**וְתִזְכּוּן דִי תֵיתְבוּן, בְּעֵילָא דָרָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 90
@@ -55186,7 +55186,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/90](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/90)
 
 
-**<b>אֲרֵי תְצִיתוּן לְמִילָי, דְנָפְקִין בְּהַדְרָתָא:**</b>
+**אֲרֵי תְצִיתוּן לְמִילָי, דְנָפְקִין בְּהַדְרָתָא:**
 
 
 ###### Siddur Sefard, Shavuot 91
@@ -55194,7 +55194,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/91](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/91)
 
 
-**<b>מְרוֹמָם הוּא אֱלָהִין, בְּקַדְמָא וּבַתְרַיְתָא:**</b>
+**מְרוֹמָם הוּא אֱלָהִין, בְּקַדְמָא וּבַתְרַיְתָא:**
 
 
 ###### Siddur Sefard, Shavuot 92
@@ -55202,7 +55202,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/92](https://torahapp.org/share/book/Siddur%20Sefard/s/Shavuot/r/92)
 
 
-**<b>צְבִי וְאִתְרְעִי בָן, וּמְסַר לָן אוֹרַיְתָא:**</b>
+**צְבִי וְאִתְרְעִי בָן, וּמְסַר לָן אוֹרַיְתָא:**
 
 
 
@@ -55216,7 +55216,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/1)
 
 
-**<b><b>יוצרות**</b></b>
+**יוצרות**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 2
@@ -55224,7 +55224,7 @@ He has exalted the horn of His people for the glory of all His faithful ones, Is
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/2)
 
 
-**<b><b>יוצר לפרשת שקלים**</b></b>
+**יוצר לפרשת שקלים**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 3
@@ -55270,7 +55270,7 @@ From ancient times didst Thou plan, in all Thy works, to bring into being all th
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/7)
 
 
-**<b>חזן: <b>כָּפְרָם** פָּץ תֵּת לְאֻמִּים מַשְׂאֵת. לְנַטְּלָם לְנַשְּׂאָם בְּכִי תִשָּׂא אֶת: </b></b>
+**חזן: כָּפְרָם** פָּץ תֵּת לְאֻמִּים מַשְׂאֵת. לְנַטְּלָם לְנַשְּׂאָם בְּכִי תִשָּׂא אֶת:
 
 
 Pagans, He declared, would be given for their ransom; they would be borne aloft and exalted, when they brought this half shekel offering...
@@ -55292,7 +55292,7 @@ My head hast Thou exalted over all, and hast uplifted me to the heights of the c
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/9)
 
 
-**<b>חזן: <b>אַהֲבָה** עַל כָּל פֶּשַׁע כִּסִּיתָ. בְּגִין צֵל יְמִינְךָ לְגוֹנְנִי הִתְנַשֵּׂאתָ:</b></b>
+**חזן: אַהֲבָה** עַל כָּל פֶּשַׁע כִּסִּיתָ. בְּגִין צֵל יְמִינְךָ לְגוֹנְנִי הִתְנַשֵּׂאתָ:
 
 
 Thy love covered up my every transgression. Thou didst arise to shield me in the shadow of Thy right hand....
@@ -55341,7 +55341,7 @@ Thou who removest mountains, who formest and createst the wind, who dost measure
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/14)
 
 
-**<b>חזן: <b>צוּרַת** מַטְבֵּעַ כְּחָז אֲבִי חוֹזֶה. צִוָּה צוּר לְצִיר כֵּן תֵּת מַתַּן זֶה: </b></b>
+**חזן: צוּרַת** מַטְבֵּעַ כְּחָז אֲבִי חוֹזֶה. צִוָּה צוּר לְצִיר כֵּן תֵּת מַתַּן זֶה:
 
 
 When Moses, the chief of the prophets, beheld the fiery likeness of the coin, he was told by the Creator to command Israel to bring such a gift.
@@ -55363,7 +55363,7 @@ God’s name is interwoven with the name of the people that is joined unto Him, 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/16)
 
 
-**<b>חזן: <b>יָעִיר** וְיַחֲשׂוֹף זְרוֹעַ וְיַד מִמְּתִים. בְּזִיל נִטְפֵי לֶקֶשׁ לְהַחֲיוֹת מֵתִים:</b></b>
+**חזן: יָעִיר** וְיַחֲשׂוֹף זְרוֹעַ וְיַד מִמְּתִים. בְּזִיל נִטְפֵי לֶקֶשׁ לְהַחֲיוֹת מֵתִים:
 
 
 He will rouse and bare His arm and stretch forth His hand over all men when the dew of life shall trickle to quicken the dead....
@@ -55396,7 +55396,7 @@ The amount (of this ransom silver) is fixed for all; great and small; rich and p
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/19)
 
 
-**<b>חזן: <b>שִׁקְלֵי** כֶסֶף כִּפּוּרִים כָּפְרָם לְהַדְבֵּר. שְׁמוּרִים לְזִכָּרוֹן תֵּת לְכָל הָעוֹבֵר:</b></b>
+**חזן: שִׁקְלֵי** כֶסֶף כִּפּוּרִים כָּפְרָם לְהַדְבֵּר. שְׁמוּרִים לְזִכָּרוֹן תֵּת לְכָל הָעוֹבֵר:
 
 
 May the silver ransom shekels that everyone who is registered give bring them atonement.
@@ -55418,7 +55418,7 @@ From ancient times on has the Holy Congregation continued to bring this sacred o
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/21)
 
 
-**<b>חזן: <b>תְּכוּנָה** לְבֶדֶק הַבַּיִת וְכָל אִשִׁים. תֵּת בְּיַד הַכֹּהֲנִים כֶּסֶף הַקֳּדָשִׁים:</b></b>
+**חזן: תְּכוּנָה** לְבֶדֶק הַבַּיִת וְכָל אִשִׁים. תֵּת בְּיַד הַכֹּהֲנִים כֶּסֶף הַקֳּדָשִׁים:
 
 
 to the hands of the priests for the expense of the repair of the Temple and for the sacrifice.
@@ -55440,7 +55440,7 @@ O gaze upon our distress and misery, how we are trampled in the mire. Behold our
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/23)
 
 
-**<b>חזן: <b>תִּקְרָא** דְרוֹר כְּמֵאָז בּוֹ לְהַחְפִּישֵׁנוּ. תֵּת הֲמוֹן לְאֻמִּים תַּחַת נַפְשֵׁנוּ:</b></b>
+**חזן: תִּקְרָא** דְרוֹר כְּמֵאָז בּוֹ לְהַחְפִּישֵׁנוּ. תֵּת הֲמוֹן לְאֻמִּים תַּחַת נַפְשֵׁנוּ:
 
 
 Proclaim liberty as of yore, and free us from bondage, and let pagans be the ransom for our soul.
@@ -55462,7 +55462,7 @@ O remember to raise up from the surging waves of the sea them that were borne by
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/25)
 
 
-**<b>חזן: <b>תּוֹקֶף** עוֹז אִדְּרוּךָ עַל יָם. תִּזְכּוֹר לְעָם מִסְפָּרָם כְּחוֹל הַיָּם. </b></b>
+**חזן: תּוֹקֶף** עוֹז אִדְּרוּךָ עַל יָם. תִּזְכּוֹר לְעָם מִסְפָּרָם כְּחוֹל הַיָּם.
 
 
 Remember the mighty song of victory with which the people whose number is as the sand of the sea glorified Thy name on the Red Sea.
@@ -55473,7 +55473,7 @@ Remember the mighty song of victory with which the people whose number is as the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/26](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/26)
 
 
-**<b>חו"ק: <b>יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:</b></b>
+**חו"ק: יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:
 
 
 The Lord shall reign for ever, thy God, 0 Zion, through all generations, Halleluyah. Thou ART holy, O Thou that are enthroned upon the praises of Israel.
@@ -55495,7 +55495,7 @@ Who can compute all those that are mustered? Their number cannot be determined b
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/28)
 
 
-**<b>חו"ק: <b>חַי** וְקַיָם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:</b></b>
+**חו"ק: חַי** וְקַיָם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:
 
 
 LIVING AND ENDURING, AWE-INSPIRING, EXALTED AND HOLY!
@@ -55517,7 +55517,7 @@ When the nursing-father (Moses) heard the command “When you take the census of
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/30)
 
 
-**<b>חזן: <b>רַחוּם** כְּרִחַמְתָּ נְשׂוּאֶיךָ בְּכֶסֶף כִּפּוּרִים. כֵּן שְׁעֵה שְׂפָתֵינוּ בְּשִׁלּוּם פָּרִים:</b></b>
+**חזן: רַחוּם** כְּרִחַמְתָּ נְשׂוּאֶיךָ בְּכֶסֶף כִּפּוּרִים. כֵּן שְׁעֵה שְׂפָתֵינוּ בְּשִׁלּוּם פָּרִים:
 
 
 and didst show mercy to Thy children by the atonement silver, so do Thou accept the rendering of our lips for the offering of bullocks.
@@ -55539,7 +55539,7 @@ O Lord! Forever shalt Thou be adored and eternity and forever and aye shalt Thou
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/32](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/32)
 
 
-**<b>חו"ק: <b>עַד** אֶשָּׂא רֹאשׁ. כְּמוֹ מֵרֹאשׁ. לְהַקְדִּישׁ לְקָדוֹשׁ:</b></b>
+**חו"ק: עַד** אֶשָּׂא רֹאשׁ. כְּמוֹ מֵרֹאשׁ. לְהַקְדִּישׁ לְקָדוֹשׁ:
 
 
 Until my head on high I raise. / As I did in ancient days. / My holy God and Lord to praise;
@@ -55550,7 +55550,7 @@ Until my head on high I raise. / As I did in ancient days. / My holy God and Lor
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/33)
 
 
-**<b>חו"ק: <b>עַד** בְּמֹאזְנֵי צֶדֶק. יַכְרִיעֵנִי לְצֶדֶק. נוֹרָא וְקָדוֹשׁ:</b></b>
+**חו"ק: עַד** בְּמֹאזְנֵי צֶדֶק. יַכְרִיעֵנִי לְצֶדֶק. נוֹרָא וְקָדוֹשׁ:
 
 
 When in the balance me He lays. / His mercy justice far outweighs.
@@ -55572,7 +55572,7 @@ Well do I remember events of long ago, when I dwelt sale and secure on the tower
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/35](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/35)
 
 
-**<b>חזן: <b>עַד** אֶשָׂא רֹאשׁ. כְּמוֹ מֵרֹאשׁ. לְהַקְדִּישׁ לְקָדוֹשׁ:</b></b>
+**חזן: עַד** אֶשָׂא רֹאשׁ. כְּמוֹ מֵרֹאשׁ. לְהַקְדִּישׁ לְקָדוֹשׁ:
 
 
 Until my head on high I raise. / As I did in ancient days. / My holy God and Lord to praise.
@@ -55660,7 +55660,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/43](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/43)
 
 
-**<b> קדושה**</b>
+**קדושה**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 44
@@ -55668,7 +55668,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/44](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/44)
 
 
-**<b>נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר: **</b>
+**נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 45
@@ -55676,7 +55676,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/45)
 
 
-**<b>קו"ח: <b>קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח: קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 46
@@ -55684,7 +55684,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/46](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/46)
 
 
-**<b>קו"ח: <b>בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ: </b></b>
+**קו"ח: בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 47
@@ -55692,7 +55692,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/47](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/47)
 
 
-**<b>קו"ח: <b>יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>**<b>**</b>
+**קו"ח: יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 48
@@ -55756,7 +55756,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/55)
 
 
-**<b> <b>בראש חודש** אומרים כאן "יעלה ויבא":</b></b>
+**בראש חודש** אומרים כאן "יעלה ויבא":
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 56
@@ -55764,7 +55764,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/56](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/56)
 
 
-**<b> אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּיעַ וְיֵרָאֶה וְיֵרָצֶה, וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵנוּ וּפִקְדוֹנֵנו וְזִכְרוֹן אֲבוֹתֵינוּ, וְזִכְרוֹן מָשִׁיחַ בֶּן דָּוִד עַבְדָּךְ, וְזִכְרוֹן יְרוּשָׁלַיִם עִיר קָדְשֶׁךָ, וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶיךָ, לִפְלֵטָה, לְטוֹבָה, לְחֵן וּלְחֶסֶד וּלְרַחֲמִים לְחַיִּים טוֹבִים וּלְשָׁלוֹם בְּיוֹם:**</b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּיעַ וְיֵרָאֶה וְיֵרָצֶה, וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵנוּ וּפִקְדוֹנֵנו וְזִכְרוֹן אֲבוֹתֵינוּ, וְזִכְרוֹן מָשִׁיחַ בֶּן דָּוִד עַבְדָּךְ, וְזִכְרוֹן יְרוּשָׁלַיִם עִיר קָדְשֶׁךָ, וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶיךָ, לִפְלֵטָה, לְטוֹבָה, לְחֵן וּלְחֶסֶד וּלְרַחֲמִים לְחַיִּים טוֹבִים וּלְשָׁלוֹם בְּיוֹם:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 57
@@ -55772,7 +55772,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/57)
 
 
-**<b><b>רֹאשׁ הַחֹדֶשׁ** הַזֶּה. זָכְרֵנוּ יְהֹוָה אֱלֹהֵינוּ בּוֹ לְטוֹבָה, וּפָּקְדֵנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵנוּ בוֹ לְחַיִּים טוֹבִים, וּבִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּנוּ, וְרַחֵם עָלֵינוּ וְהוֹשִׁיעֵנוּ, כִּי אֵלֶיךָ עֵינֵינוּ, כִּי אֵל מֶלֶךְ חַנּוּן וְרַחוּם אָתָּה:</b></b>
+**רֹאשׁ הַחֹדֶשׁ** הַזֶּה. זָכְרֵנוּ יְהֹוָה אֱלֹהֵינוּ בּוֹ לְטוֹבָה, וּפָּקְדֵנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵנוּ בוֹ לְחַיִּים טוֹבִים, וּבִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּנוּ, וְרַחֵם עָלֵינוּ וְהוֹשִׁיעֵנוּ, כִּי אֵלֶיךָ עֵינֵינוּ, כִּי אֵל מֶלֶךְ חַנּוּן וְרַחוּם אָתָּה:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 58
@@ -55796,7 +55796,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/60)
 
 
-**<b> מודים דרבנן<b>בחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל: </b></b>
+**מודים דרבנןבחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 61
@@ -55804,7 +55804,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/61)
 
 
-**<b>מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**</b>
+**מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 62
@@ -55828,7 +55828,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/64)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 65
@@ -55868,7 +55868,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/69)
 
 
-**<b>יש אומרים כאן תפילה זו:**</b>
+**יש אומרים כאן תפילה זו:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 70
@@ -55884,7 +55884,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/71](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/71)
 
 
-**<b>נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**</b>
+**נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 72
@@ -55924,7 +55924,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/76)
 
 
-**<b><b>בראש חודש** אומרים כאן הלל...</b></b>
+**בראש חודש** אומרים כאן הלל...
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 77
@@ -55932,7 +55932,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/77](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/77)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 78
@@ -55940,7 +55940,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/78](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/78)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 79
@@ -55972,7 +55972,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/82](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/82)
 
 
-**<b>שיר של יום**</b>
+**שיר של יום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 83
@@ -55980,7 +55980,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/83](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/83)
 
 
-**<b><b>הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:</b></b>
+**הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 84
@@ -55996,7 +55996,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/85](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/85)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 86
@@ -56004,7 +56004,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/86](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/86)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 87
@@ -56020,7 +56020,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/88](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/88)
 
 
-**<b>בראש חדש אחר שיר של יום אומרים ברכי נפשי**</b>
+**בראש חדש אחר שיר של יום אומרים ברכי נפשי**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 89
@@ -56036,7 +56036,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/90](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/90)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 91
@@ -56044,7 +56044,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/91](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/91)
 
 
-**<b> <b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Sekalim 92
@@ -56052,7 +56052,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/92](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Sekalim/r/92)
 
 
-**יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: **עֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:</b></b><b><b>
+**יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: **עֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 
@@ -56063,7 +56063,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/1)
 
 
-**<b><b>מוסף לפרשת שקלים**</b></b>
+**מוסף לפרשת שקלים**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 2
@@ -56071,7 +56071,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/2)
 
 
-**<b><b>כִּי שֵׁם יְהֹוָה אֶקְרָא הָבוּ גֹדֶל לֵאלֹהֵינוּ:**</b></b>
+**כִּי שֵׁם יְהֹוָה אֶקְרָא הָבוּ גֹדֶל לֵאלֹהֵינוּ:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 3
@@ -56106,7 +56106,7 @@ As far as man is able to count he is permitted to measure as well as to count. A
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/6)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. גּוֹנְנֵנוּ בְּמָגֵן אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. גּוֹנְנֵנוּ בְּמָגֵן אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple. By the merit of reading the Biblical portion of “Ki Tisah’’ (When you take the census), shield us with Thy shield. Thou high and exalted God.
@@ -56152,7 +56152,7 @@ As for the atonement money, inquire about it, search diligently in the Book, eve
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/11)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. הַחֲיֵינוּ בְגֶשֶׁם אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. הַחֲיֵינוּ בְגֶשֶׁם אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple. By the merit of reading the Biblical portion of “Ki Tisa,’’quicken us with rain, Thou high and exalted God....
@@ -56171,7 +56171,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/13)
 
 
-**<b> כתר**</b>
+**כתר**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 14
@@ -56179,7 +56179,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/14)
 
 
-**<b> <b>כֶּתֶר יִתְּנוּ לְךָ**, יְהֹוָה אֱלֹהֵינוּ מַלְאָכִים הֲמוֹנֵי מַעְלָה. עִם עַמְּךָ יִשְׂרָאֵל קְבוּצֵי מַטָּה: יַחַד כֻּלָּם קְדֻשָּׁה לְךָ יְשַׁלֵּשׁוּ כַּדָּבָר הָאָמוּר עַל יַד נְבִיאֶךָ וְקָרָא זֶה אֶל זֶה וְאָמַר: </b></b>
+**כֶּתֶר יִתְּנוּ לְךָ**, יְהֹוָה אֱלֹהֵינוּ מַלְאָכִים הֲמוֹנֵי מַעְלָה. עִם עַמְּךָ יִשְׂרָאֵל קְבוּצֵי מַטָּה: יַחַד כֻּלָּם קְדֻשָּׁה לְךָ יְשַׁלֵּשׁוּ כַּדָּבָר הָאָמוּר עַל יַד נְבִיאֶךָ וְקָרָא זֶה אֶל זֶה וְאָמַר:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 15
@@ -56187,7 +56187,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/15](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/15)
 
 
-**<b><b>קו"ח:** קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: **חזן:** כְּבוֹדוֹ מָלֵא עוֹלָם. מְשָׁרְתָיו שׁוֹאֲלִים זֶה לָזֶה אַיֵּה מְקוֹם כְּבוֹדוֹ לְהַעֲרִיצוֹ. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח:** קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: **חזן:** כְּבוֹדוֹ מָלֵא עוֹלָם. מְשָׁרְתָיו שׁוֹאֲלִים זֶה לָזֶה אַיֵּה מְקוֹם כְּבוֹדוֹ לְהַעֲרִיצוֹ. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 16
@@ -56195,7 +56195,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/16)
 
 
-**<b><b>קו"ח:** בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: **חזן:** מִמְּקוֹמוֹ הוּא יִפֶן בְּרַחֲמָיו לְעַמּוֹ. וְיָחוֹן עַם הַמְיַחֲדִים שְׁמוֹ עֶרֶב וָבוֹקֶר בְּכָל יוֹם תָּמִיד. פַּעֲמַיִם בְּאַהֲבָה שְׁמַע אוֹמְרִים: </b></b>
+**קו"ח:** בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: **חזן:** מִמְּקוֹמוֹ הוּא יִפֶן בְּרַחֲמָיו לְעַמּוֹ. וְיָחוֹן עַם הַמְיַחֲדִים שְׁמוֹ עֶרֶב וָבוֹקֶר בְּכָל יוֹם תָּמִיד. פַּעֲמַיִם בְּאַהֲבָה שְׁמַע אוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 17
@@ -56203,7 +56203,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/17)
 
 
-**<b><b>קו"ח:** שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד: **חזן:** הוּא אֱלֹהֵינוּ הוּא אָבִינוּ. הוּא מַלְכֵּנוּ הוּא מוֹשִׁיעֵנוּ. וְהוּא יוֹשִׁיעֵנוּ וְיִגְאָלֵנוּ שֵׁנִית וְיַשְׁמִיעֵנוּ בְּרַחֲמָיו שֵׁנִית לְעֵינֵי כָּל חַי לֵאמֹר. הֵן גָּאַלְתִּי אֶתְכֶם אַחֲרִית כְּרֵאשִׁית לִהְיוֹת לָכֶם לֵאלֹהִים: </b></b>
+**קו"ח:** שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד: **חזן:** הוּא אֱלֹהֵינוּ הוּא אָבִינוּ. הוּא מַלְכֵּנוּ הוּא מוֹשִׁיעֵנוּ. וְהוּא יוֹשִׁיעֵנוּ וְיִגְאָלֵנוּ שֵׁנִית וְיַשְׁמִיעֵנוּ בְּרַחֲמָיו שֵׁנִית לְעֵינֵי כָּל חַי לֵאמֹר. הֵן גָּאַלְתִּי אֶתְכֶם אַחֲרִית כְּרֵאשִׁית לִהְיוֹת לָכֶם לֵאלֹהִים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 18
@@ -56211,7 +56211,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/18)
 
 
-**<b><b>קו"ח:** אֲנִי יְהֹוָה אֱלֹהֵיכֶם: **חזן:** וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר: **קו"ח:** יִמְלֹךְ יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>
+**קו"ח:** אֲנִי יְהֹוָה אֱלֹהֵיכֶם: **חזן:** וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר: **קו"ח:** יִמְלֹךְ יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 19
@@ -56219,7 +56219,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/19)
 
 
-**<b><b>חזן:**לְדוֹר וָדוֹר נַגִּיד גָּדְלֶךָ. וּלְנֵצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ. וְשִׁבְחֲךָ אֱלֹהֵינוּ מִפִּינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד. כִּי אֵל מֶלֶךְ גָּדוֹל וְקָדוֹשׁ אָתָּה:</b></b>**<b>**</b>
+**חזן:**לְדוֹר וָדוֹר נַגִּיד גָּדְלֶךָ. וּלְנֵצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ. וְשִׁבְחֲךָ אֱלֹהֵינוּ מִפִּינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד. כִּי אֵל מֶלֶךְ גָּדוֹל וְקָדוֹשׁ אָתָּה:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 20
@@ -56238,7 +56238,7 @@ My Beloved, remember unto me the shekels which the Patriarch Abraham weighed unt
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/21)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. וְנַקְדִּישָׁךְ קָדוֹשׁ אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. וְנַקְדִּישָׁךְ קָדוֹשׁ אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple, by the merit of reading the Biblical portion of “Ki Tisa.” Then shall we sanctify Thee, Thou holy, high and exalted God.
@@ -56257,7 +56257,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/23)
 
 
-**<b>כשחל <b>ראש חודש** בשבת אומרים:</b></b>
+**כשחל ראש חודש** בשבת אומרים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 24
@@ -56265,7 +56265,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/24)
 
 
-**<b><b>אַתָּה יָצַרְתָּ** עוֹלָמְךָ מִקֶּדֶם כִּלִּיתָ מְלַאכְתְּךָ בַּיּוֹם הַשְּׁבִיעִי. בָּחַרְתָּ בָּנוּ מִכָּל עָם אָהַבְתָּ אוֹתָנוּ וְרָצִיתָ בָּנוּ וְרוֹמַמְתָּנוּ מִכָּל הַלְּשׁוֹנוֹת וְקִדַּשְׁתָּנוּ בְּמִצְוֹתֶיךָ. וְקֵרַבְתָּנוּ מַלְכֵּנוּ לַעֲבוֹדָתֶךָ וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵינוּ קָרָאתָ:</b></b>
+**אַתָּה יָצַרְתָּ** עוֹלָמְךָ מִקֶּדֶם כִּלִּיתָ מְלַאכְתְּךָ בַּיּוֹם הַשְּׁבִיעִי. בָּחַרְתָּ בָּנוּ מִכָּל עָם אָהַבְתָּ אוֹתָנוּ וְרָצִיתָ בָּנוּ וְרוֹמַמְתָּנוּ מִכָּל הַלְּשׁוֹנוֹת וְקִדַּשְׁתָּנוּ בְּמִצְוֹתֶיךָ. וְקֵרַבְתָּנוּ מַלְכֵּנוּ לַעֲבוֹדָתֶךָ וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵינוּ קָרָאתָ:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 25
@@ -56321,7 +56321,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/31)
 
 
-**אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ. רְצֵה נָא בִמְנוּחָתֵנוּ וְחַדֵּשׁ עָלֵינוּ בְּיוֹם **הַשַּׁבָּת הַזֶּה** אֶת **הַחֹדֶשׁ הַזֶּה**. לְטוֹבָה וְלִבְרָכָה. לְשָׂשׂוֹן וּלְשִׂמְחָה. לִישׁוּעָה וּלְנֶחָמָה. לְפַרְנָסָה וּלְכַלְכָּלָה. לְחַיִּים טוֹבִים וּלְשָׁלוֹם. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן. (בשנת העיבור עד חודש ניסן **וּלְכַפָּרַת פָּשַׁע**). וִיהִי הַחֹדֶשׁ הַזֶה סוֹף וְקֵץ לְכָל צָרוֹתֵינוּ. תְּחִלָּה וָרֹאשׁ לְפִדְיוֹן נַפְשֵׁנוּ. כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַרְתָּ מִכָּל הָאֻמּוֹת וְשַׁבָּתוֹת לָהֶם הוֹדָעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָעְתָּ:</b></b><b><b>
+**אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ. רְצֵה נָא בִמְנוּחָתֵנוּ וְחַדֵּשׁ עָלֵינוּ בְּיוֹם **הַשַּׁבָּת הַזֶּה** אֶת **הַחֹדֶשׁ הַזֶּה**. לְטוֹבָה וְלִבְרָכָה. לְשָׂשׂוֹן וּלְשִׂמְחָה. לִישׁוּעָה וּלְנֶחָמָה. לְפַרְנָסָה וּלְכַלְכָּלָה. לְחַיִּים טוֹבִים וּלְשָׁלוֹם. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן. (בשנת העיבור עד חודש ניסן **וּלְכַפָּרַת פָּשַׁע**). וִיהִי הַחֹדֶשׁ הַזֶה סוֹף וְקֵץ לְכָל צָרוֹתֵינוּ. תְּחִלָּה וָרֹאשׁ לְפִדְיוֹן נַפְשֵׁנוּ. כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַרְתָּ מִכָּל הָאֻמּוֹת וְשַׁבָּתוֹת לָהֶם הוֹדָעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָעְתָּ:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 32
@@ -56372,7 +56372,7 @@ He will bear me on eagle’s pinions, for my upright devotions will intercede fo
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/37)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. עַנְגֵּנוּ בְנוֹפֶשׁ אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. עַנְגֵּנוּ בְנוֹפֶשׁ אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple. By the merit of reading the Biblical portion “Ki Tisa,” make us joyful in holy rest, O Thou high and exalted God.
@@ -56418,7 +56418,7 @@ In the vineyards of the Temple, on my breasts, I caused the Almighty to lodge fo
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/42)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. רְצֵנוּ כְשַׁי אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. רְצֵנוּ כְשַׁי אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple. By the merit of reading the Biblical portion “Ki Tisa” accept our prayers as offerings, Thou high and exalted God.
@@ -56445,7 +56445,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/45)
 
 
-**<b> מודים דרבנן<b>כשהחזן אומר מודים אומרים הקהל:** </b></b>
+**מודים דרבנןכשהחזן אומר מודים אומרים הקהל:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 46
@@ -56453,7 +56453,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/46](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/46)
 
 
-**<b><b>מוֹדִים** אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.</b></b>**<b>**</b>
+**מוֹדִים** אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 47
@@ -56488,7 +56488,7 @@ The mighty fountain of Jacob, the multitude numerous as the sand, who can number
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/50](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/50)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. וְתֵיטִיב לָנוּ בְּטוּבְךָ אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. וְתֵיטִיב לָנוּ בְּטוּבְךָ אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple. By the merit of reading the Biblical portion “Ki Tisa” prosper us in Thy goodness, O Thou high and exalted God.
@@ -56507,7 +56507,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/52)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 53
@@ -56534,7 +56534,7 @@ With goatskins bound on his hands Jacob approached to receive the blessing. He w
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/55)
 
 
-**<b>חזן: <b>אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. בָּרְכֵנוּ בַשָּׁלוֹם אֵל רָם וְנִשָּׂא:</b></b>
+**חזן: אוֹר** פָּנֶיךָ עָלֵינוּ אָדוֹן נְשָׂא. וְשֶׁקֶל אֶשָּׂא בְּבַיִת נָכוֹן וְנִשָּׂא. וּבְצֶדֶק הֶגֶה עֵרֶךְ כִּי תִשָּׂא. בָּרְכֵנוּ בַשָּׁלוֹם אֵל רָם וְנִשָּׂא:
 
 
 Lift up, O Lord, the light of Thy countenance upon us, that we may again bring the shekel into the established and exalted Temple. By the merit of reading the Biblical portion “Ki Tisa,” bless us with peace. Thou high and exalted God.
@@ -56553,7 +56553,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/57)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 58
@@ -56561,7 +56561,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/58)
 
 
-**<b> <b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 59
@@ -56641,7 +56641,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/68](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/68)
 
 
-**<b>קדיש דרבנן:**</b>
+**קדיש דרבנן:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 69
@@ -56649,7 +56649,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/69)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא, בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא. יִתְבָּרַךְ,** וְיִשְׁתַּבַּח, וְיִתְפָּאֵר, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, וְיִתְהַדָּר, וְיִתְעַלֶּה, וְיִתְהַלָּל, שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא, בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא. יִתְבָּרַךְ,** וְיִשְׁתַּבַּח, וְיִתְפָּאֵר, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, וְיִתְהַדָּר, וְיִתְעַלֶּה, וְיִתְהַלָּל, שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 70
@@ -56673,7 +56673,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/72](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/72)
 
 
-**<b>קהל וחזן: <b>בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:</b></b>
+**קהל וחזן: בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 73
@@ -56697,7 +56697,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/75](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/75)
 
 
-**<b>קדיש יתום:**</b>
+**קדיש יתום:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 76
@@ -56705,7 +56705,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Shekalim/r/76)
 
 
-**<b> <b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Shekalim 77
@@ -56724,7 +56724,7 @@ Lift up, O Lord, the light of Thy countenance upon us, that we may again bring t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/1)
 
 
-**<b><b>יוצר לפרשת זכור**</b></b>
+**יוצר לפרשת זכור**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 2
@@ -56770,7 +56770,7 @@ I will always make mention of the deeds which are remembered and kept in these d
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/6)
 
 
-**<b>חזן: <b>תְּמוּר** כִּי חֲשָׁלָיו הִמְלֵק. תָּבַע לְהִזָּכֵר מַעַשׂ עֲמָלֵק:</b></b>
+**חזן: תְּמוּר** כִּי חֲשָׁלָיו הִמְלֵק. תָּבַע לְהִזָּכֵר מַעַשׂ עֲמָלֵק:
 
 
 Because he strangled those who lagged behind, God enjoined that the deeds of Amalek be remembered.
@@ -56792,7 +56792,7 @@ The enemy prevailed over the hindmost of the army (Dan), for the sheltering clou
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/8)
 
 
-**<b>חזן: <b>לְעֵת** יִמָּחֶה וְלֹא יֻמְלַט. יְגוֹנֵן עַם גָּנוֹן וּמוּפְלָט:</b></b>
+**חזן: לְעֵת** יִמָּחֶה וְלֹא יֻמְלַט. יְגוֹנֵן עַם גָּנוֹן וּמוּפְלָט:
 
 
 But when Amalek will be blotted out, not one shall escape. But God will shield the people protected and delivered by Him.
@@ -56833,7 +56833,7 @@ While the upright were still encamped in Rephidim, robed in finery and adorned w
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/12)
 
 
-**<b>חזן: <b>אָמְרוּ** לְכוּ וְנַכְחִיד נִכְשָׁלִים. אָז כְּמֵאָז זִנֵּב כָּל הַנֶּחֱשָׁלִים:</b></b>
+**חזן: אָמְרוּ** לְכוּ וְנַכְחִיד נִכְשָׁלִים. אָז כְּמֵאָז זִנֵּב כָּל הַנֶּחֱשָׁלִים:
 
 
 declaring: “Come, let us annihilate those who stumble,’’ even as in ancient times he smote all that were enfeebled.
@@ -56855,7 +56855,7 @@ May Thine enemies be covered with shame, even as they rejoiced at my fall during
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/14)
 
 
-**<b>חזן: <b>בַּעֲטוֹתְךָ** עֲשֶׂרֶת עֶדְיֵי תִלְבּוֹשֶׁת. לְהַגְשִׁים תֶּחִי לְצוֹלַעַת תַּחְבּוֹשֶׁת:</b></b>
+**חזן: בַּעֲטוֹתְךָ** עֲשֶׂרֶת עֶדְיֵי תִלְבּוֹשֶׁת. לְהַגְשִׁים תֶּחִי לְצוֹלַעַת תַּחְבּוֹשֶׁת:
 
 
 when Thou wilt put on Thy ten garments of splendor to cause the rain of life to descend as a balm upon her that is lame.
@@ -56888,7 +56888,7 @@ The chieftains of my tormentor, the grandson of Esau, those descendants of the s
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/17)
 
 
-**<b>חזן: <b>יוֹם** בֹּא עִמָּם לְהִתְוַכַּח. מִכַּאן צִוִיתָ לְעַמְּךָ לֹא תִּשְׁכָּח:</b></b>
+**חזן: יוֹם** בֹּא עִמָּם לְהִתְוַכַּח. מִכַּאן צִוִיתָ לְעַמְּךָ לֹא תִּשְׁכָּח:
 
 
 on the day when He will come to contend with them. For Thou didst command Thy people, “Do not forget!”
@@ -56910,7 +56910,7 @@ The blasphemer (Amalek) laid a snare to injure the hosts that were marked with t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/19)
 
 
-**<b>חזן: <b>דַעַת** כִּי לְעֵת הַמְּצִיאוֹת. הוּא יִפָּקֵד בְּשֵׁם יְהֹוָה צְבָאוֹת:</b></b>
+**חזן: דַעַת** כִּי לְעֵת הַמְּצִיאוֹת. הוּא יִפָּקֵד בְּשֵׁם יְהֹוָה צְבָאוֹת:
 
 
 that all may know that at the time of Thy pleasure he will be punished in the name of the Lord of hosts.
@@ -56921,7 +56921,7 @@ that all may know that at the time of Thy pleasure he will be punished in the na
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/20)
 
 
-**<b>חו"ק: <b>יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:</b></b>
+**חו"ק: יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:
 
 
 THE LORD SHALL REIGN FOR EVER, THY GOD, O ZION, THROUGH ALL GENERATIONS, HALLELUYAH. THOU ART HOLY, O THOU THAT ART ENTHRONED UPON THE PRAISES OP ISRAEL.
@@ -56943,7 +56943,7 @@ O Lord, with the same expression with which Thou didst charge Thy followers “R
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/22)
 
 
-**<b>חזן: <b>נְכוּרֵי** בְלֶתֶךְ וָכוֹר. וּפְאֵרָךְ אֶזְכּוֹר. וַאֲרַצְּךָ לִזְכּוֹר. בְּפָרָשַׁת זָכוֹר:</b></b>
+**חזן: נְכוּרֵי** בְלֶתֶךְ וָכוֹר. וּפְאֵרָךְ אֶזְכּוֹר. וַאֲרַצְּךָ לִזְכּוֹר. בְּפָרָשַׁת זָכוֹר:
 
 
 that were bought by Thee for a LETECH and a KOR (Hosea 3:2). Then will I memorialize Thy glory and seek Thy favor, with the reading of the Scriptural section ZACHOR (Remember).
@@ -56954,7 +56954,7 @@ that were bought by Thee for a LETECH and a KOR (Hosea 3:2). Then will I memoria
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/23)
 
 
-**<b>חו"ק: <b>חַי** וְקַיָּם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:</b></b>
+**חו"ק: חַי** וְקַיָּם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:
 
 
 LIVING AND ENDURING, AWE-INSPIRING, EXALTED AND HOLY!
@@ -56998,7 +56998,7 @@ Remember, therefore, how Amalek treated you!
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/27)
 
 
-**<b>חו"ק: <b>וּמַח** שְׁמוֹ וְזִכְרוֹ. וְנִמַּח זְכוּרוֹ מִלְּהַזְכִּירוֹ. בְּזִכְרוֹן קָדוֹשׁ:</b></b>
+**חו"ק: וּמַח** שְׁמוֹ וְזִכְרוֹ. וְנִמַּח זְכוּרוֹ מִלְּהַזְכִּירוֹ. בְּזִכְרוֹן קָדוֹשׁ:
 
 
 Blot out his name, his very memory obliterate, that he ne'er be mentioned in the record of the Holy One.
@@ -57009,7 +57009,7 @@ Blot out his name, his very memory obliterate, that he ne'er be mentioned in the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/28)
 
 
-**<b>חו"ק: <b>יַעַן** אֲשֶׁר לֹא זָכַר. וְנֶחְשַׁב כַּנֵכָר. מִלְּהִזָּכֵר בְּזִכְרוֹן קָדוֹשׁ:</b></b>
+**חו"ק: יַעַן** אֲשֶׁר לֹא זָכַר. וְנֶחְשַׁב כַּנֵכָר. מִלְּהִזָּכֵר בְּזִכְרוֹן קָדוֹשׁ:
 
 
 Because he betrayed. and acted outrageously, he shall not be remembered in the record of the Holy One.
@@ -57064,7 +57064,7 @@ Keep not still, O God, Thy voice was heard as the sound of the roaring bellows w
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/33)
 
 
-**<b>חזן: <b>וְהַמַּזְכִּירִים** אֶת יְהֹוָה. יֹאמְרוּ תָמִיד יִגְדַּל יְהֹוָה. וְיֹאמְרוּ גְּאוּלֵי יְהֹוָה. כֵּן יֹאבְדוּ כָּל אֹיְבֶיךָ יְהֹוָה. וְהָעוֹמְדִים בְּבֵית יְהֹוָה. וְהַבּוֹטְחִים בַּיהֹוָה. וְהַשְּׁתוּלִים בְּבֵית יְהֹוָה. יֶחֱזוּ בְּנוֹעַם יְהֹוָה. וְיַגִּידוּ כִּי אֵין קָדוֹשׁ כַּיהֹוָה. כִּי אֵל רַחוּם יְהֹוָה. אַשְׁרֵי כָּל יְרֵא יְהֹוָה. טוֹב לְהוֹדוֹת לַיהֹוָה. טוֹב לַחֲסוֹת בַּיהֹוָה. רַנְנוּ צַדִיקִים בַּיהֹוָה. קוֹל אוֹמְרִים הוֹדוּ אֶת יְהֹוָה. כִּי הֵם זֶרַע בֵּרַךְ יְהֹוָה. זֶה הַיּוֹם עָשָׂה יְהֹוָה. כִּי אֵל גָּדוֹל יְהֹוָה. בָּרוּךְ הַבָּא בְּשֵׁם יְהֹוָה. שׂוֹשׂ אָשִׂישׂ בַּיהֹוָה. ע"כ: וְאִם כָּל הַמּוֹעֲדִים יִהְיוּ בְּטֵלִים. יְמֵי הַפּוּרִים לֹא נִבְטָלִים. וְזִכְרָם לֹא יָסוּף מִנֻּטָּלִים. וְיֻזְכְּרוּ לָעַד גְּאוּלִים. לְשָׂשׂוֹן וּלְשִׂמְחַת גִּילִים. מִפְעֲלוֹת אֱלֹהִים מְגַלִּים. וֶעֱזוּז נוֹרְאוֹתָיו מַגְדִּילִים. וְשָׁרִים כְּחוֹלְלִים. בַּעֲשֶׂרֶת מִינֵי עָשׂוֹר מְסַלְסְלִים. בְּכִנּוֹרוֹת וּבִנְבָלִים. בַּעֲשֶׂרֶת מִינֵי הַלֵּל מְהַלְלִים. בַּעֲשֶׂרֶת מִינֵי שִׂמְחָה צֹהֲלִים. וְשַׂרְפֵי הַקֹּדֶשׁ הַמְּעֻלִים. כְּתַלְמִיד לָרַב יִהְיוּ לָמוֹ שׁוֹאֲלִים. מַה פָּעַל אֵל אֵלִים: כִּי אֵלֶּה יִהְיוּ מִבִּפְנִים. וְאֵלֶּה מִלִּפְנֵיהֶם מְפַנִּים וְאֵלֶּה חוּצָה לָּמוֹ פּוֹנִים. וְאֵלֶּה לִפְנַי וְלִפְנִים. בְּצֵל שַׁדַּי מִתְלוֹנְנִים. וּבַחֲמִשָּׁה קוֹלוֹת הַצְּפוּנִים. קוֹל רִנָּה וִישׁוּעָה מַצְפִּינִים. בְּאָהֳלֵי צַדִיקִים צְפוּנִים. הַהוֹגִים בִּיקָרָה מִפְּנִינִים. וְקִדְּמוּ שָׁרִים אַחַר נוֹגְנִים. לָדַעַת אֵיךְ הֵם מְנַגְּנִים. בְּגַאֲוַת אֲפִיקֵי מָגִנִּים. בְּצִלָּם הֱיוֹת גְּנוּנִים. וּבְאֶבְרָתָם מִתְגּוֹנְנִים. וְעַל חוֹמוֹתָם מִתְמַנִּים. לַשׁוֹעֲרִים וּלְשׁוֹמְרִים מְמֻנִּים. כָּל הַיּוֹם וְכָל הַלַּיְלָה מְזֻמָּנִים. לְהַזְכִּיר קְדֻשַּׁת נוֹצֵר אֱמוּנִים. לְהַעֲרִיץ זְכִירַת גּוֹי שׁוֹמֵר אֱמוּנִים. וּבְשֵׁם יִשְׂרָאֵל מִתְכַּנִּים. וּבְשִׁלּוּשׁ קְדֻשָּׁה לְקָדוֹשׁ מִתְכַּוְּנִים. שְׁתַּיִם בְּרֹאשׁ בָּנִים מַשְׁכִּינִים. וְאַחַת בְּרֹאשׁ מַלְכָּם מַתְקִינִים. וּבִשְׁלָשְׁתָּם הֵם נְכוֹנִים. כִּסֵא שָׁלֵם וְשֵׁם שָׁלֵם מְכִינִים. וּבְשִׁלּוּשׁ קְדֻּשָּׁה עֲנוֹת כְּאָז מְבִינִים. קְרוֹא זֶה אֶל זֶה מְכַוְּנִים. וּבְכִנּוּי שֵׁם קָדוֹשׁ קוֹרְאִים וּמְכַנִּים:</b></b>
+**חזן: וְהַמַּזְכִּירִים** אֶת יְהֹוָה. יֹאמְרוּ תָמִיד יִגְדַּל יְהֹוָה. וְיֹאמְרוּ גְּאוּלֵי יְהֹוָה. כֵּן יֹאבְדוּ כָּל אֹיְבֶיךָ יְהֹוָה. וְהָעוֹמְדִים בְּבֵית יְהֹוָה. וְהַבּוֹטְחִים בַּיהֹוָה. וְהַשְּׁתוּלִים בְּבֵית יְהֹוָה. יֶחֱזוּ בְּנוֹעַם יְהֹוָה. וְיַגִּידוּ כִּי אֵין קָדוֹשׁ כַּיהֹוָה. כִּי אֵל רַחוּם יְהֹוָה. אַשְׁרֵי כָּל יְרֵא יְהֹוָה. טוֹב לְהוֹדוֹת לַיהֹוָה. טוֹב לַחֲסוֹת בַּיהֹוָה. רַנְנוּ צַדִיקִים בַּיהֹוָה. קוֹל אוֹמְרִים הוֹדוּ אֶת יְהֹוָה. כִּי הֵם זֶרַע בֵּרַךְ יְהֹוָה. זֶה הַיּוֹם עָשָׂה יְהֹוָה. כִּי אֵל גָּדוֹל יְהֹוָה. בָּרוּךְ הַבָּא בְּשֵׁם יְהֹוָה. שׂוֹשׂ אָשִׂישׂ בַּיהֹוָה. ע"כ: וְאִם כָּל הַמּוֹעֲדִים יִהְיוּ בְּטֵלִים. יְמֵי הַפּוּרִים לֹא נִבְטָלִים. וְזִכְרָם לֹא יָסוּף מִנֻּטָּלִים. וְיֻזְכְּרוּ לָעַד גְּאוּלִים. לְשָׂשׂוֹן וּלְשִׂמְחַת גִּילִים. מִפְעֲלוֹת אֱלֹהִים מְגַלִּים. וֶעֱזוּז נוֹרְאוֹתָיו מַגְדִּילִים. וְשָׁרִים כְּחוֹלְלִים. בַּעֲשֶׂרֶת מִינֵי עָשׂוֹר מְסַלְסְלִים. בְּכִנּוֹרוֹת וּבִנְבָלִים. בַּעֲשֶׂרֶת מִינֵי הַלֵּל מְהַלְלִים. בַּעֲשֶׂרֶת מִינֵי שִׂמְחָה צֹהֲלִים. וְשַׂרְפֵי הַקֹּדֶשׁ הַמְּעֻלִים. כְּתַלְמִיד לָרַב יִהְיוּ לָמוֹ שׁוֹאֲלִים. מַה פָּעַל אֵל אֵלִים: כִּי אֵלֶּה יִהְיוּ מִבִּפְנִים. וְאֵלֶּה מִלִּפְנֵיהֶם מְפַנִּים וְאֵלֶּה חוּצָה לָּמוֹ פּוֹנִים. וְאֵלֶּה לִפְנַי וְלִפְנִים. בְּצֵל שַׁדַּי מִתְלוֹנְנִים. וּבַחֲמִשָּׁה קוֹלוֹת הַצְּפוּנִים. קוֹל רִנָּה וִישׁוּעָה מַצְפִּינִים. בְּאָהֳלֵי צַדִיקִים צְפוּנִים. הַהוֹגִים בִּיקָרָה מִפְּנִינִים. וְקִדְּמוּ שָׁרִים אַחַר נוֹגְנִים. לָדַעַת אֵיךְ הֵם מְנַגְּנִים. בְּגַאֲוַת אֲפִיקֵי מָגִנִּים. בְּצִלָּם הֱיוֹת גְּנוּנִים. וּבְאֶבְרָתָם מִתְגּוֹנְנִים. וְעַל חוֹמוֹתָם מִתְמַנִּים. לַשׁוֹעֲרִים וּלְשׁוֹמְרִים מְמֻנִּים. כָּל הַיּוֹם וְכָל הַלַּיְלָה מְזֻמָּנִים. לְהַזְכִּיר קְדֻשַּׁת נוֹצֵר אֱמוּנִים. לְהַעֲרִיץ זְכִירַת גּוֹי שׁוֹמֵר אֱמוּנִים. וּבְשֵׁם יִשְׂרָאֵל מִתְכַּנִּים. וּבְשִׁלּוּשׁ קְדֻשָּׁה לְקָדוֹשׁ מִתְכַּוְּנִים. שְׁתַּיִם בְּרֹאשׁ בָּנִים מַשְׁכִּינִים. וְאַחַת בְּרֹאשׁ מַלְכָּם מַתְקִינִים. וּבִשְׁלָשְׁתָּם הֵם נְכוֹנִים. כִּסֵא שָׁלֵם וְשֵׁם שָׁלֵם מְכִינִים. וּבְשִׁלּוּשׁ קְדֻּשָּׁה עֲנוֹת כְּאָז מְבִינִים. קְרוֹא זֶה אֶל זֶה מְכַוְּנִים. וּבְכִנּוּי שֵׁם קָדוֹשׁ קוֹרְאִים וּמְכַנִּים:
 
 
 The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” And they who stand by night in the Lord’s house, and they who are planted in the Lord’s house, shall behold the Lord’s goodness and shall declare; “There is none holy as the Lord”; “Happy is everyone who reveres the Lord”; "It is good to give thanks unto the Lord”; “to rely on the Lord”; "Rejoice, ye just in the Lord”; “Singing, Give thanks unto the Lord”; ‘For they are the seed which the Lord has blessed”; “This is the day which the Lord has made”; “For the Lord is a great God,” “Blessed is he that comes in the name of the Lord,” “I will greatly rejoice in the Lord.” Even if all-festivals should be annulled, the Purim days will not be abolished, nor will the memorial of them perish from the God-fostered people. They will ever be remembered for redemption, joy, delight and gladness. They will reveal the marvelous works of God, and magnify the might of His tremendous acts. All, whether they sing or dance, will intune His paeans with ten forms of ten-stringed instruments, with psalteries and harps; they will praise Him with ten forms of praise, and exult with ten forms of rejoicing. And the sublime, holy Seraphim will ask them, as a scholar asks his master: “What has the God of all gods done?” For Israel shall be on the unside and the angels will clear the way before them, standing from without, while Israel are in the Innermost Presence, finding shelter in the shadow of the Almighty. And with the five sounds of joy reserved for them they will sound the voices of rejoicing and salvation which are preserved in the tents of the righteous, who meditate on the Torah, more precious than pearls. The singers (Israel) go before, the minstrels (angels) follow after, to learn how they sing. Under the shadow of the mighty shield-shaped skin of Leviathan will they be protected; under its pinions will they find shelter. Over Israel’s walls thee angels will be set as keepers and watchmen, at attention day and night, to proclaim the holiness of the faithful people, to glorify the memory of the nation that proclaims “Amen!” They call themselves by the name Israel and devotedly they declare thrice "Holy is God” —two times thus crowning the heads of the sons while one holy crown they prepare for the head of their King. Prepared with the Trisagion they set up the complete Throne and the complete Name. The threefold “Holy” the initiated will then call out as of yore by the Glorious Name, calling directly one to another, even as they now call the Holy One by the appellation. Lord. As it is written by the hand of Thy prophet, “And one called unto another and said; Holy, holy, holy is the Lord of Hosts.”
@@ -57075,7 +57075,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/34)
 
 
-**<b> קדושה**</b>
+**קדושה**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 35
@@ -57083,7 +57083,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/35](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/35)
 
 
-**<b>נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר: **</b>
+**נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 36
@@ -57091,7 +57091,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/36](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/36)
 
 
-**<b>קו"ח: <b>קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח: קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 37
@@ -57099,7 +57099,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/37)
 
 
-**<b>קו"ח: <b>בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ: </b></b>
+**קו"ח: בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 38
@@ -57107,7 +57107,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/38](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/38)
 
 
-**<b>קו"ח: <b>יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>**<b>**</b>
+**קו"ח: יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 39
@@ -57187,7 +57187,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/48](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/48)
 
 
-**<b> מודים דרבנן<b>בחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל: </b></b>
+**מודים דרבנןבחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 49
@@ -57195,7 +57195,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/49](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/49)
 
 
-**<b>מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**</b>
+**מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 50
@@ -57219,7 +57219,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/52)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 53
@@ -57259,7 +57259,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/57)
 
 
-**<b>יש אומרים כאן תפילה זו:**</b>
+**יש אומרים כאן תפילה זו:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 58
@@ -57275,7 +57275,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/59](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/59)
 
 
-**<b>נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**</b>
+**נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 60
@@ -57315,7 +57315,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/64)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 65
@@ -57323,7 +57323,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/65](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/65)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 66
@@ -57355,7 +57355,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/69)
 
 
-**<b>שיר של יום**</b>
+**שיר של יום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 70
@@ -57363,7 +57363,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/70](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/70)
 
 
-**<b><b>הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:</b></b>
+**הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 71
@@ -57379,7 +57379,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/72](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/72)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 73
@@ -57387,7 +57387,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/73](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Zachor/r/73)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Zachor 74
@@ -57406,7 +57406,7 @@ The redeemed of the Lord shall declare; “So perish all Thy foes, O Lord.” An
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/1)
 
 
-**<b><b>יוצר לפרשת פרה**</b></b>
+**יוצר לפרשת פרה**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 2
@@ -57452,7 +57452,7 @@ In the Torah, the nurseling of God, tried and purified, in the fountains thereof
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/6)
 
 
-**<b>חזן: כִּתְמַת חֲמּוּקָה. בָּהּ מְחוּקָה. לְטָהֳרַת חֲשׁוּקָה. נֶחֱקָקָה זֹאת חֻקָּה: מְקוֹמָהּ יִגְלֶה. מַעֲמַקֶּיהָ יִדְלֶה.**</b>
+**חזן: כִּתְמַת חֲמּוּקָה. בָּהּ מְחוּקָה. לְטָהֳרַת חֲשׁוּקָה. נֶחֱקָקָה זֹאת חֻקָּה: מְקוֹמָהּ יִגְלֶה. מַעֲמַקֶּיהָ יִדְלֶה.**
 
 
 The stains of the beautiful (people) are thereby washed away: for the purification of the beloved nation has this law been engraved. God will reveal its place; He will uncover its profundities,
@@ -57463,7 +57463,7 @@ The stains of the beautiful (people) are thereby washed away: for the purificati
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/7)
 
 
-**<b>חזן: לְעֵת יִגָּלֶה. גְּנוּנָיו יַעֲלֶּה:**</b>
+**חזן: לְעֵת יִגָּלֶה. גְּנוּנָיו יַעֲלֶּה:**
 
 
 when He will reveal Himself and exalt those shielded by Him.
@@ -57504,7 +57504,7 @@ In Marah He had decreed this statute; on Mount Sinai was this command enjoined. 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/11)
 
 
-**<b>חזן: צְפוּנָה לְטָהֳרַת עַם אֵל עָזָר. צִוָּה צוּר לְצִיר. צוֹר צְרוּרָה לְאֶלְעָזָר:**</b>
+**חזן: צְפוּנָה לְטָהֳרַת עַם אֵל עָזָר. צִוָּה צוּר לְצִיר. צוֹר צְרוּרָה לְאֶלְעָזָר:**
 
 
 It was reserved for the purification of the people helped by God. Thus did God command the messenger (Moses): "Seal up the secret message and give it to Elazar.”
@@ -57526,7 +57526,7 @@ The world and the fullness thereof are Thine; Thou didst delight to purify Thy p
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/13)
 
 
-**<b>חזן: עַל כֵּן אוֹחִיל לָךְ. לְהַגְשִׁים תֶּחִי אֲטוּמֵי פָעֳלָךְ:**</b>
+**חזן: עַל כֵּן אוֹחִיל לָךְ. לְהַגְשִׁים תֶּחִי אֲטוּמֵי פָעֳלָךְ:**
 
 
 I will, therefore, wait for Thee, to cause the rain of life to descend upon Thy creatures who are incased in the earth.
@@ -57559,7 +57559,7 @@ The obscure statute of the precious doctrine, wrapped in rare light, do Thou rev
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/16)
 
 
-**<b>חזן: טְהוֹרִים זְרוֹק כִּמְכַהֵן. תְּמוּר דַּם מִקַּח אֶלְעָזָר הַכֹּהֵן:**</b>
+**חזן: טְהוֹרִים זְרוֹק כִּמְכַהֵן. תְּמוּר דַּם מִקַּח אֶלְעָזָר הַכֹּהֵן:**
 
 
 Sprinkle pure water upon us, as a ministering priest, in place of the blood taken by Elazar the priest.
@@ -57570,7 +57570,7 @@ Sprinkle pure water upon us, as a ministering priest, in place of the blood take
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/17)
 
 
-**<b>חו"ק: <b>יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא: </b></b>
+**חו"ק: יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:
 
 
 THE LORD SHALL REIGN FOR EVER, THY GOD, O ZION, THROUGH ALL GENERATIONS, HALLELUYAH. THOU ART HOLY, O THOU ART ENTHRONED UPON THE PRAISES OF ISRAEL.
@@ -57592,7 +57592,7 @@ THE LORD SHALL REIGN FOR EVER, THY GOD, O ZION, THROUGH ALL GENERATIONS, HALLELU
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/19)
 
 
-**<b>חו"ק: <b>חַי** וְקַיָּם נוֹרָא וּמָרוֹם וְקָדוֹשׁ: </b></b>
+**חו"ק: חַי** וְקַיָּם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:
 
 
 LIVING AND ENDURING, AWE-INSPIRING, EXALTED AND HOLY!
@@ -57614,7 +57614,7 @@ Treasured up and reserved, hidden and unexplained, is the statute of the Biblica
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/21)
 
 
-**<b>חזן: רֻמַז בִּוְיִקְחוּ אֵלֶיךָ. הֱיוֹת פָּרָתוֹ מוּתְמֶדֶת. שֶׁכָּל הַפָּרוֹת כָּלוֹת וְשֶׁלְךָ לָעַד עוֹמֶדֶת:**</b>
+**חזן: רֻמַז בִּוְיִקְחוּ אֵלֶיךָ. הֱיוֹת פָּרָתוֹ מוּתְמֶדֶת. שֶׁכָּל הַפָּרוֹת כָּלוֹת וְשֶׁלְךָ לָעַד עוֹמֶדֶת:**
 
 
 In the words: “They shall take unto you” it was intimated to Moses that his heifer would remain continually, “for the ashes of all the heifers will be used up, and yours will remain forever.”
@@ -57636,7 +57636,7 @@ O God, forever shalt Thou be adored and eternally sanctified, and for ever and a
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/23)
 
 
-**<b>חו"ק: לְטַהֵר טְמֵאִים. לְטַמֵא טְהוֹרִים. בְּאוֹמֶר קָדוֹשׁ:**</b>
+**חו"ק: לְטַהֵר טְמֵאִים. לְטַמֵא טְהוֹרִים. בְּאוֹמֶר קָדוֹשׁ:**
 
 
 To purify the impure, to defile the pure—it was appointed by the Holy One.
@@ -57713,7 +57713,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/30)
 
 
-**<b> קדושה **</b>
+**קדושה**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 31
@@ -57721,7 +57721,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/31)
 
 
-**<b>נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר: **</b>
+**נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 32
@@ -57729,7 +57729,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/32](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/32)
 
 
-**<b>קו"ח: <b>קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח: קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 33
@@ -57737,7 +57737,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/33)
 
 
-**<b>קו"ח: <b>בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ: </b></b>
+**קו"ח: בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 34
@@ -57745,7 +57745,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/34)
 
 
-**<b>קו"ח: <b>יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>**<b>**</b>
+**קו"ח: יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 35
@@ -57825,7 +57825,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/44](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/44)
 
 
-**<b> מודים דרבנן<b>בחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל: </b></b>
+**מודים דרבנןבחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 45
@@ -57833,7 +57833,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/45)
 
 
-**<b>מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**</b>
+**מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 46
@@ -57857,7 +57857,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/48](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/48)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 49
@@ -57897,7 +57897,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/53](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/53)
 
 
-**<b>יש אומרים כאן תפילה זו:**</b>
+**יש אומרים כאן תפילה זו:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 54
@@ -57913,7 +57913,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/55)
 
 
-**<b>נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**</b>
+**נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 56
@@ -57953,7 +57953,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/60)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 61
@@ -57961,7 +57961,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/61)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 62
@@ -57993,7 +57993,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/65](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/65)
 
 
-**<b>שיר של יום**</b>
+**שיר של יום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 66
@@ -58001,7 +58001,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/66](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/66)
 
 
-**<b><b>הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ: </b></b>
+**הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 67
@@ -58017,7 +58017,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/68](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/68)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 69
@@ -58025,7 +58025,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20Parah/r/69)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat Parah 70
@@ -58044,7 +58044,7 @@ And as the golden calf was burnt in fire, so shall she be burnt in fire. And jus
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/1)
 
 
-**<b><b>יוצר לפרשת החודש**</b></b>
+**יוצר לפרשת החודש**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 2
@@ -58090,7 +58090,7 @@ When the time of love (redemption) arrived, Egypt was scourged with one and ten 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/6)
 
 
-**<b>חזן: <b>כָּסַף** וְדָפַק בְּפִתְחֵי יְשֵׁנָה. לְחַפְּשָׁהּ בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה: **לִי** עוֹד תִּגְנוֹן. בְּפָסוֹחַ וְגָנוֹן: </b></b>
+**חזן: כָּסַף** וְדָפַק בְּפִתְחֵי יְשֵׁנָה. לְחַפְּשָׁהּ בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה: **לִי** עוֹד תִּגְנוֹן. בְּפָסוֹחַ וְגָנוֹן:
 
 
 Yearningly He knocked at the doors of the sleeper (Israel) to free her on the first of the months of the year. 0 shield me yet again, sparing and shielding,
@@ -58101,7 +58101,7 @@ Yearningly He knocked at the doors of the sleeper (Israel) to free her on the fi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/7)
 
 
-**<b>חזן: <b>בְּגוֹנְנָךְ** לְבָנוֹן. בְּמָגִנַּת יִנּוֹן:</b></b>
+**חזן: בְּגוֹנְנָךְ** לְבָנוֹן. בְּמָגִנַּת יִנּוֹן:
 
 
 when Thou shieldest Lebanon (the Temple) with the shield of the enduring Messiah.
@@ -58142,7 +58142,7 @@ Those who bore the burdensome yoke of the heifer (Egypt) Thou didst rescue from 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/11)
 
 
-**<b>חזן: <b>צְלִיחַת** יַרְדֵּן בּוֹ לְהַתְווֹת. צְפִיַּת שֶׂה לְבֵית אָבוֹת:</b></b>
+**חזן: צְלִיחַת** יַרְדֵּן בּוֹ לְהַתְווֹת. צְפִיַּת שֶׂה לְבֵית אָבוֹת:
 
 
 The crossing of the Jordan (on the tenth of Nisan) was presaged and foreseen by the order of a lamb for each household.
@@ -58164,7 +58164,7 @@ Would that we continued to hearken unto Thee, that we might draw from the founta
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/13)
 
 
-**<b>חזן: <b>שְׂשׂוֹן** יִשְׁעֲךָ לָנוּ הָשִׁיבָה. וּבִתְחִיַּת גֶּשֶׁם נֵחָשֵׁבָה:</b></b>
+**חזן: שְׂשׂוֹן** יִשְׁעֲךָ לָנוּ הָשִׁיבָה. וּבִתְחִיַּת גֶּשֶׁם נֵחָשֵׁבָה:
 
 
 Restore unto us the joy of Thy salvation and may we be worthy of the quickening of our bodies....
@@ -58197,7 +58197,7 @@ The bringing of the bound offering (Isaac) was kept in eternal remembrance. The 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/16)
 
 
-**<b>חזן: <b>תּוֹקֶף** הַדְרַת מֶלֶךְ מִלְהִמָּעֵט. הוּרְשַׁם לְהִמָּנוֹת בִּוְאִם יִמְעַט:</b></b>
+**חזן: תּוֹקֶף** הַדְרַת מֶלֶךְ מִלְהִמָּעֵט. הוּרְשַׁם לְהִמָּנוֹת בִּוְאִם יִמְעַט:
 
 
 And in order that the glorious majesty of the King shall not be diminished it was indicated that one should join with his neighbor if any household was too small.
@@ -58219,7 +58219,7 @@ This month ye shall keep by the agreement of the Temple Assembly (Sanhedrin). Go
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/18)
 
 
-**<b>חזן: <b>יְדִידֵי** עַם קְדוֹשׁוֹ. הוֹשִׁיעָה לוֹ יְמִינוֹ וּזְרוֹעַ קָדְשׁוֹ:</b></b>
+**חזן: יְדִידֵי** עַם קְדוֹשׁוֹ. הוֹשִׁיעָה לוֹ יְמִינוֹ וּזְרוֹעַ קָדְשׁוֹ:
 
 
 for His beloved, His holy folk, whom His right hand and His holy arm have saved....
@@ -58241,7 +58241,7 @@ May Thy footstool (Temple), which the (man who sold his birthright for a) pot of
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/20)
 
 
-**<b>חזן: <b>וְנוֹבִיל** שַׁי בַּקּוֹדֶשׁ. בָּרִאשׁוֹן בְּאֶחָד לַחוֹדֶשׁ:</b></b>
+**חזן: וְנוֹבִיל** שַׁי בַּקּוֹדֶשׁ. בָּרִאשׁוֹן בְּאֶחָד לַחוֹדֶשׁ:
 
 
 We shall then bring offerings into the Temple on the first day of the first month.
@@ -58252,7 +58252,7 @@ We shall then bring offerings into the Temple on the first day of the first mont
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/21)
 
 
-**<b>חו"ק: <b>יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:</b></b>
+**חו"ק: יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:
 
 
 THE LORD SHALL REIGN FOR EVER, THY GOD, O ZION, THROUGH ALL GENERATIONS, HALLELUYAH. THOU ART HOLY, O THOU THAT ART ENTHRONED UPON THE PRAISES OF ISRAEL.
@@ -58274,7 +58274,7 @@ Much hast Thou accomplished, computed and calculated. Thou didst plan to consumm
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/23)
 
 
-**<b>חו"ק: <b>חַי** וְקַיָם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:</b></b>
+**חו"ק: חַי** וְקַיָם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:
 
 
 LIVING AND ENDURING, AWE-INSPIRING, EXALTED AND HOLY!
@@ -58296,7 +58296,7 @@ The father of all prophets (Moses) implored in the vision wherein it was said to
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/25)
 
 
-**<b>חזן: <b>רֵעִים** כְּנִתַּן לָמוֹ מַסּוֹרֶת אִמְּצוּ. לְחַשֵּׁב לְעַבֵּר וּלְקַדֵּשׁ סְפוֹרוֹת כְּמָצְאוּ:</b></b>
+**חזן: רֵעִים** כְּנִתַּן לָמוֹ מַסּוֹרֶת אִמְּצוּ. לְחַשֵּׁב לְעַבֵּר וּלְקַדֵּשׁ סְפוֹרוֹת כְּמָצְאוּ:
 
 
 The beloved (Israel) fixed the tradition as it was given them, to calculate, to intercalate, and to declare hallowed according to the mathematical result they found.
@@ -58318,7 +58318,7 @@ O God! Forever shalt Thou be adored and eternally sanctified, and fore’er and 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/27)
 
 
-**<b>חו"ק: <b>רִאשׁוֹן** הוּא לָכֶם. לִפְסוֹחַ עֲלֵיכֶם. לְהִתְקַדֵּשׁ בְּתוֹכְכֶם. קָדוֹשׁ:</b></b>
+**חו"ק: רִאשׁוֹן** הוּא לָכֶם. לִפְסוֹחַ עֲלֵיכֶם. לְהִתְקַדֵּשׁ בְּתוֹכְכֶם. קָדוֹשׁ:
 
 
 It is the first month to YOU, to pass over YOU, that there may be sanctified among YOU, the Holy God!
@@ -58329,7 +58329,7 @@ It is the first month to YOU, to pass over YOU, that there may be sanctified amo
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/28)
 
 
-**<b>חו"ק: <b>לָכֶם** הוּא רִאשׁוֹן. נְצוּרֵי כְאִישׁוֹן. לְהַעֲרִיץ לְאֵל אַחֲרוֹן וְרִאשׁוֹן. קָדוֹשׁ:</b></b>
+**חו"ק: לָכֶם** הוּא רִאשׁוֹן. נְצוּרֵי כְאִישׁוֹן. לְהַעֲרִיץ לְאֵל אַחֲרוֹן וְרִאשׁוֹן. קָדוֹשׁ:
 
 
 To you it is the FIRST, you who, like the apple of His eye, are guarded FIRST, that you may glorify Him who is last and FIRST, the Holy God!
@@ -58428,7 +58428,7 @@ And the intoning Holy Ones who each morning are newly-fashioned, do not sanctify
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/37)
 
 
-**<b> קדושה**</b>
+**קדושה**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 38
@@ -58436,7 +58436,7 @@ And the intoning Holy Ones who each morning are newly-fashioned, do not sanctify
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/38](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/38)
 
 
-**<b>נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר: **</b>
+**נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 39
@@ -58444,7 +58444,7 @@ And the intoning Holy Ones who each morning are newly-fashioned, do not sanctify
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/39](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/39)
 
 
-**<b>קו"ח: <b>קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח: קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
@@ -58455,7 +58455,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/40](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/40)
 
 
-**<b>קו"ח: <b>בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ: </b></b>
+**קו"ח: בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 41
@@ -58463,7 +58463,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/41](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/41)
 
 
-**<b>קו"ח: <b>יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>**<b>**</b>
+**קו"ח: יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 42
@@ -58527,7 +58527,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/49](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/49)
 
 
-**<b> <b>בראש חודש** אומרים כאן "יעלה ויבא":</b></b>
+**בראש חודש** אומרים כאן "יעלה ויבא":
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 50
@@ -58535,7 +58535,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/50](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/50)
 
 
-**<b> אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּיעַ וְיֵרָאֶה וְיֵרָצֶה, וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵנוּ וּפִקְדוֹנֵנו וְזִכְרוֹן אֲבוֹתֵינוּ, וְזִכְרוֹן מָשִׁיחַ בֶּן דָּוִד עַבְדָּךְ, וְזִכְרוֹן יְרוּשָׁלַיִם עִיר קָדְשֶׁךָ, וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶיךָ, לִפְלֵטָה, לְטוֹבָה, לְחֵן וּלְחֶסֶד וּלְרַחֲמִים לְחַיִּים טוֹבִים וּלְשָׁלוֹם בְּיוֹם:**</b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, יַעֲלֶה וְיָבֹא, וְיַגִּיעַ וְיֵרָאֶה וְיֵרָצֶה, וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר, זִכְרוֹנֵנוּ וּפִקְדוֹנֵנו וְזִכְרוֹן אֲבוֹתֵינוּ, וְזִכְרוֹן מָשִׁיחַ בֶּן דָּוִד עַבְדָּךְ, וְזִכְרוֹן יְרוּשָׁלַיִם עִיר קָדְשֶׁךָ, וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶיךָ, לִפְלֵטָה, לְטוֹבָה, לְחֵן וּלְחֶסֶד וּלְרַחֲמִים לְחַיִּים טוֹבִים וּלְשָׁלוֹם בְּיוֹם:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 51
@@ -58543,7 +58543,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/51)
 
 
-**<b><b>רֹאשׁ הַחֹדֶשׁ** הַזֶּה. זָכְרֵנוּ יְהֹוָה אֱלֹהֵינוּ בּוֹ לְטוֹבָה, וּפָּקְדֵנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵנוּ בוֹ לְחַיִּים טוֹבִים, וּבִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּנוּ, וְרַחֵם עָלֵינוּ וְהוֹשִׁיעֵנוּ, כִּי אֵלֶיךָ עֵינֵינוּ, כִּי אֵל מֶלֶךְ חַנּוּן וְרַחוּם אָתָּה:</b></b>
+**רֹאשׁ הַחֹדֶשׁ** הַזֶּה. זָכְרֵנוּ יְהֹוָה אֱלֹהֵינוּ בּוֹ לְטוֹבָה, וּפָּקְדֵנוּ בוֹ לִבְרָכָה, וְהוֹשִׁיעֵנוּ בוֹ לְחַיִּים טוֹבִים, וּבִּדְבַר יְשׁוּעָה וְרַחֲמִים. חוּס וְחָנֵּנוּ, וְרַחֵם עָלֵינוּ וְהוֹשִׁיעֵנוּ, כִּי אֵלֶיךָ עֵינֵינוּ, כִּי אֵל מֶלֶךְ חַנּוּן וְרַחוּם אָתָּה:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 52
@@ -58567,7 +58567,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/54)
 
 
-**<b> מודים דרבנן<b>בחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל: </b></b>
+**מודים דרבנןבחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 55
@@ -58575,7 +58575,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/55)
 
 
-**<b>מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**</b>
+**מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 56
@@ -58599,7 +58599,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/58)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 59
@@ -58639,7 +58639,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/63](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/63)
 
 
-**<b>יש אומרים כאן תפילה זו:**</b>
+**יש אומרים כאן תפילה זו:**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 64
@@ -58655,7 +58655,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/65](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/65)
 
 
-**<b>נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**</b>
+**נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 66
@@ -58695,7 +58695,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/70](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/70)
 
 
-**<b><b>בראש חודש** אומרים כאן הלל...</b></b>
+**בראש חודש** אומרים כאן הלל...
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 71
@@ -58703,7 +58703,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/71](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/71)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 72
@@ -58711,7 +58711,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/72](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/72)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 73
@@ -58743,7 +58743,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/76)
 
 
-**<b>שיר של יום**</b>
+**שיר של יום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 77
@@ -58751,7 +58751,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/77](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/77)
 
 
-**<b><b>הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:</b></b>
+**הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 78
@@ -58767,7 +58767,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/79](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/79)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 80
@@ -58775,7 +58775,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/80](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/80)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 81
@@ -58791,7 +58791,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/82](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/82)
 
 
-**<b>בראש חדש אחר שיר של יום אומרים ברכי נפשי**</b>
+**בראש חדש אחר שיר של יום אומרים ברכי נפשי**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 83
@@ -58807,7 +58807,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/84](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/84)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 85
@@ -58815,7 +58815,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/85](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/85)
 
 
-**<b> <b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Parashat HaChodesh 86
@@ -58823,7 +58823,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/86](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Parashat%20HaChodesh/r/86)
 
 
-**יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: **עֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:</b></b><b><b>
+**יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: **עֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 
@@ -58834,7 +58834,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/1)
 
 
-**<b><b>מוסף לפרשת החודש**</b></b>
+**מוסף לפרשת החודש**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 2
@@ -58842,7 +58842,7 @@ Holy, holy, holy, is the Lord of hosts! The whole earth is full of His glory.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/2)
 
 
-**<b><b>כִּי שֵׁם יְהֹוָה אֶקְרָא הָבוּ גֹדֶל לֵאלֹהֵינוּ:**</b></b>
+**כִּי שֵׁם יְהֹוָה אֶקְרָא הָבוּ גֹדֶל לֵאלֹהֵינוּ:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 3
@@ -58877,7 +58877,7 @@ The FIRST month Thou hast established for the blossoming lily (Israel); Thou has
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/6)
 
 
-**<b>חזן: <b>אַרְבָּעָה** רָאשֵׁי שָׁנִים בַּמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. לְגוֹנְנֵמוֹ בְּמָגֵן בַּחֹדֶשׁ הַזֶּה:</b></b>
+**חזן: אַרְבָּעָה** רָאשֵׁי שָׁנִים בַּמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. לְגוֹנְנֵמוֹ בְּמָגֵן בַּחֹדֶשׁ הַזֶּה:
 
 
 The four beginnings of the year in a vision Thou didst explain to the Prophet in the double tablets. As we have heard of yore, so may we behold again, that Thou shield us with Thy shield in this month.
@@ -58926,7 +58926,7 @@ UNTO ZION Thou didst hasten to cause freedom to appear, to reveal unto it the pr
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/11)
 
 
-**<b>חזן: <b>אַרְבַּע** תְּקוּפוֹת בַּשָּׁנָה. תְּחַדֵּשׁ אוֹרָם כְּבָרִאשׁוֹנָה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד חִישׁ נָא. הַחֲיֵינוּ בְגֶשֶׁם בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה:</b></b>
+**חזן: אַרְבַּע** תְּקוּפוֹת בַּשָּׁנָה. תְּחַדֵּשׁ אוֹרָם כְּבָרִאשׁוֹנָה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד חִישׁ נָא. הַחֲיֵינוּ בְגֶשֶׁם בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה:
 
 
 As for the four seasons of the year, mayest Thou renew their light as at first. As we have heard of yore, so do Thou vouchsafe unto us again, and quicken us with rain on the first of the months of the year. ...
@@ -58948,7 +58948,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/13)
 
 
-**<b> כתר**</b>
+**כתר**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 14
@@ -58956,7 +58956,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/14)
 
 
-**<b> <b>כֶּתֶר יִתְּנוּ לְךָ**, יְהֹוָה אֱלֹהֵינוּ מַלְאָכִים הֲמוֹנֵי מַעְלָה. עִם עַמְּךָ יִשְׂרָאֵל קְבוּצֵי מַטָּה: יַחַד כֻּלָּם קְדֻשָּׁה לְךָ יְשַׁלֵּשׁוּ כַּדָּבָר הָאָמוּר עַל יַד נְבִיאֶךָ וְקָרָא זֶה אֶל זֶה וְאָמַר: </b></b>
+**כֶּתֶר יִתְּנוּ לְךָ**, יְהֹוָה אֱלֹהֵינוּ מַלְאָכִים הֲמוֹנֵי מַעְלָה. עִם עַמְּךָ יִשְׂרָאֵל קְבוּצֵי מַטָּה: יַחַד כֻּלָּם קְדֻשָּׁה לְךָ יְשַׁלֵּשׁוּ כַּדָּבָר הָאָמוּר עַל יַד נְבִיאֶךָ וְקָרָא זֶה אֶל זֶה וְאָמַר:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 15
@@ -58964,7 +58964,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/15](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/15)
 
 
-**<b><b>קו"ח:** קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: **חזן:** כְּבוֹדוֹ מָלֵא עוֹלָם. מְשָׁרְתָיו שׁוֹאֲלִים זֶה לָזֶה אַיֵּה מְקוֹם כְּבוֹדוֹ לְהַעֲרִיצוֹ. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח:** קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: **חזן:** כְּבוֹדוֹ מָלֵא עוֹלָם. מְשָׁרְתָיו שׁוֹאֲלִים זֶה לָזֶה אַיֵּה מְקוֹם כְּבוֹדוֹ לְהַעֲרִיצוֹ. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 16
@@ -58972,7 +58972,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/16)
 
 
-**<b><b>קו"ח:** בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: **חזן:** מִמְּקוֹמוֹ הוּא יִפֶן בְּרַחֲמָיו לְעַמּוֹ. וְיָחוֹן עַם הַמְיַחֲדִים שְׁמוֹ עֶרֶב וָבוֹקֶר בְּכָל יוֹם תָּמִיד. פַּעֲמַיִם בְּאַהֲבָה שְׁמַע אוֹמְרִים: </b></b>
+**קו"ח:** בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: **חזן:** מִמְּקוֹמוֹ הוּא יִפֶן בְּרַחֲמָיו לְעַמּוֹ. וְיָחוֹן עַם הַמְיַחֲדִים שְׁמוֹ עֶרֶב וָבוֹקֶר בְּכָל יוֹם תָּמִיד. פַּעֲמַיִם בְּאַהֲבָה שְׁמַע אוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 17
@@ -58980,7 +58980,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/17)
 
 
-**<b><b>קו"ח:** שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד: **חזן:** הוּא אֱלֹהֵינוּ הוּא אָבִינוּ. הוּא מַלְכֵּנוּ הוּא מוֹשִׁיעֵנוּ. וְהוּא יוֹשִׁיעֵנוּ וְיִגְאָלֵנוּ שֵׁנִית וְיַשְׁמִיעֵנוּ בְּרַחֲמָיו שֵׁנִית לְעֵינֵי כָּל חַי לֵאמֹר. הֵן גָּאַלְתִּי אֶתְכֶם אַחֲרִית כְּרֵאשִׁית לִהְיוֹת לָכֶם לֵאלֹהִים: </b></b>
+**קו"ח:** שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד: **חזן:** הוּא אֱלֹהֵינוּ הוּא אָבִינוּ. הוּא מַלְכֵּנוּ הוּא מוֹשִׁיעֵנוּ. וְהוּא יוֹשִׁיעֵנוּ וְיִגְאָלֵנוּ שֵׁנִית וְיַשְׁמִיעֵנוּ בְּרַחֲמָיו שֵׁנִית לְעֵינֵי כָּל חַי לֵאמֹר. הֵן גָּאַלְתִּי אֶתְכֶם אַחֲרִית כְּרֵאשִׁית לִהְיוֹת לָכֶם לֵאלֹהִים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 18
@@ -58988,7 +58988,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/18)
 
 
-**<b><b>קו"ח:** אֲנִי יְהֹוָה אֱלֹהֵיכֶם: **חזן:** וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר: **קו"ח:** יִמְלֹךְ יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>
+**קו"ח:** אֲנִי יְהֹוָה אֱלֹהֵיכֶם: **חזן:** וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר: **קו"ח:** יִמְלֹךְ יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 19
@@ -58996,7 +58996,7 @@ Blessed art Thou, O Lord, who quickenest the dead.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/19)
 
 
-**<b><b>חזן:**לְדוֹר וָדוֹר נַגִּיד גָּדְלֶךָ. וּלְנֵצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ. וְשִׁבְחֲךָ אֱלֹהֵינוּ מִפִּינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד. כִּי אֵל מֶלֶךְ גָּדוֹל וְקָדוֹשׁ אָתָּה:</b></b>**<b>**</b>
+**חזן:**לְדוֹר וָדוֹר נַגִּיד גָּדְלֶךָ. וּלְנֵצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ. וְשִׁבְחֲךָ אֱלֹהֵינוּ מִפִּינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד. כִּי אֵל מֶלֶךְ גָּדוֹל וְקָדוֹשׁ אָתָּה:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 20
@@ -59015,7 +59015,7 @@ BEHOLD he (the Messiah) comes at intervals; he is appointed to redeem the oppres
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/21)
 
 
-**<b>חזן: <b>אַרְבָּעָה** פְרָקִים כְּבַמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. וְנַעֲרִיצָךְ קָדוֹשׁ בַּחֹדֶשׁ הַזֶּה:</b></b>
+**חזן: אַרְבָּעָה** פְרָקִים כְּבַמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. וְנַעֲרִיצָךְ קָדוֹשׁ בַּחֹדֶשׁ הַזֶּה:
 
 
 The four seasons as in a vision Thou didst explain to the Prophet in the tablets. As we have heard of yore, so may we behold again, that we may extol Thee, Holy God, in this month.
@@ -59037,7 +59037,7 @@ Blessed art Thou, 0 Lord, holy God.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/23)
 
 
-**<b>כשחל <b>ראש חודש** בשבת אומרים:</b></b>
+**כשחל ראש חודש** בשבת אומרים:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 24
@@ -59045,7 +59045,7 @@ Blessed art Thou, 0 Lord, holy God.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/24)
 
 
-**<b><b>אַתָּה יָצַרְתָּ** עוֹלָמְךָ מִקֶּדֶם כִּלִּיתָ מְלַאכְתְּךָ בַּיּוֹם הַשְּׁבִיעִי. בָּחַרְתָּ בָּנוּ מִכָּל עָם אָהַבְתָּ אוֹתָנוּ וְרָצִיתָ בָּנוּ וְרוֹמַמְתָּנוּ מִכָּל הַלְּשׁוֹנוֹת וְקִדַּשְׁתָּנוּ בְּמִצְוֹתֶיךָ. וְקֵרַבְתָּנוּ מַלְכֵּנוּ לַעֲבוֹדָתֶךָ וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵינוּ קָרָאתָ:</b></b>
+**אַתָּה יָצַרְתָּ** עוֹלָמְךָ מִקֶּדֶם כִּלִּיתָ מְלַאכְתְּךָ בַּיּוֹם הַשְּׁבִיעִי. בָּחַרְתָּ בָּנוּ מִכָּל עָם אָהַבְתָּ אוֹתָנוּ וְרָצִיתָ בָּנוּ וְרוֹמַמְתָּנוּ מִכָּל הַלְּשׁוֹנוֹת וְקִדַּשְׁתָּנוּ בְּמִצְוֹתֶיךָ. וְקֵרַבְתָּנוּ מַלְכֵּנוּ לַעֲבוֹדָתֶךָ וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵינוּ קָרָאתָ:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 25
@@ -59101,7 +59101,7 @@ Blessed art Thou, 0 Lord, holy God.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/31)
 
 
-**אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ. רְצֵה נָא בִמְנוּחָתֵנוּ וְחַדֵּשׁ עָלֵינוּ בְּיוֹם **הַשַּׁבָּת הַזֶּה** אֶת **הַחֹדֶשׁ הַזֶּה**. לְטוֹבָה וְלִבְרָכָה. לְשָׂשׂוֹן וּלְשִׂמְחָה. לִישׁוּעָה וּלְנֶחָמָה. לְפַרְנָסָה וּלְכַלְכָּלָה. לְחַיִּים טוֹבִים וּלְשָׁלוֹם. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן. וִיהִי הַחֹדֶשׁ הַזֶה סוֹף וְקֵץ לְכָל צָרוֹתֵינוּ. תְּחִלָּה וָרֹאשׁ לְפִדְיוֹן נַפְשֵׁנוּ. כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַרְתָּ מִכָּל הָאֻמּוֹת וְשַׁבָּתוֹת לָהֶם הוֹדָעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָעְתָּ:</b></b><b><b>
+**אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ. רְצֵה נָא בִמְנוּחָתֵנוּ וְחַדֵּשׁ עָלֵינוּ בְּיוֹם **הַשַּׁבָּת הַזֶּה** אֶת **הַחֹדֶשׁ הַזֶּה**. לְטוֹבָה וְלִבְרָכָה. לְשָׂשׂוֹן וּלְשִׂמְחָה. לִישׁוּעָה וּלְנֶחָמָה. לְפַרְנָסָה וּלְכַלְכָּלָה. לְחַיִּים טוֹבִים וּלְשָׁלוֹם. לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן. וִיהִי הַחֹדֶשׁ הַזֶה סוֹף וְקֵץ לְכָל צָרוֹתֵינוּ. תְּחִלָּה וָרֹאשׁ לְפִדְיוֹן נַפְשֵׁנוּ. כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַרְתָּ מִכָּל הָאֻמּוֹת וְשַׁבָּתוֹת לָהֶם הוֹדָעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָעְתָּ:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 32
@@ -59152,7 +59152,7 @@ THESE days are blessed; the early rain and the latter rain break out in their du
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/37)
 
 
-**<b>חזן: <b>אַרְבָּעָה** עֲרָכִים אֲשַׁנְנָה. סְפוֹר מִסּוֹת פִּרְחֵי שׁוֹשַׁנָּה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד חִישׁ נָא. עַנְגֵנוּ בְּנוֹפֶשׁ בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה:</b></b>
+**חזן: אַרְבָּעָה** עֲרָכִים אֲשַׁנְנָה. סְפוֹר מִסּוֹת פִּרְחֵי שׁוֹשַׁנָּה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד חִישׁ נָא. עַנְגֵנוּ בְּנוֹפֶשׁ בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה:
 
 
 The four discourses I will distinctly read, and I will enumerate the trials of the blossoming rose (Israel). As we have heard of yore so do Thou vouchsafe unto us speedily again, that we may delight in rest on the first of the months of the year.
@@ -59201,7 +59201,7 @@ The miracles destined FOR JERUSALEM in this month remain concealed, veiled from 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/42)
 
 
-**<b>חזן: <b>אַרְבָּעָה** כּוֹסוֹת כְּבַמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. רְצֵנוּ כְשַׁי בַּחֹדֶשׁ הַזֶּה:</b></b>
+**חזן: אַרְבָּעָה** כּוֹסוֹת כְּבַמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. רְצֵנוּ כְשַׁי בַּחֹדֶשׁ הַזֶּה:
 
 
 The four cups as in the vision (Genesis 40:11-13) Thou didst explain clearly in the Torah to the Prophet. As we have heard of yore, so may we behold again. Accept us graciously, as though we brought offerings in this month.
@@ -59231,7 +59231,7 @@ Blessed art Thou, 0 Lord, who restorest Thy Presence unto Zion in mercy....
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/45)
 
 
-**<b> מודים דרבנן<b>כשהחזן אומר מודים אומרים הקהל:** </b></b>
+**מודים דרבנןכשהחזן אומר מודים אומרים הקהל:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 46
@@ -59239,7 +59239,7 @@ Blessed art Thou, 0 Lord, who restorest Thy Presence unto Zion in mercy....
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/46](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/46)
 
 
-**<b><b>מוֹדִים** אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.</b></b>**<b>**</b>
+**מוֹדִים** אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 47
@@ -59274,7 +59274,7 @@ A HERALD OF GOOD NEWS to the meritorious people! He will bring up the prisoners 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/50](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/50)
 
 
-**<b>חזן: <b>אַרְבַּע** מַלְכֻיּוֹת נָדוּשׁ נָא. בְּמַדּוֹתְךָ פְּעֻלָּתָם כְּבָרִאשׁוֹנָה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד חִישׁ נָא. וְתֵיטִיב לָנוּ בְּטוּבְךָ בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה:</b></b>
+**חזן: אַרְבַּע** מַלְכֻיּוֹת נָדוּשׁ נָא. בְּמַדּוֹתְךָ פְּעֻלָּתָם כְּבָרִאשׁוֹנָה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד חִישׁ נָא. וְתֵיטִיב לָנוּ בְּטוּבְךָ בָּרִאשׁוֹן לְחָדְשֵׁי הַשָּׁנָה:
 
 
 O do Thou crush the four kingdoms, repaying them measure for measure as of yore, and favor us in Thy kindness on the first of the months of the year.
@@ -59296,7 +59296,7 @@ Blessed art Thou, 0 Lord, whose Name is good, and unto Thee it is proper to give
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/52)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 53
@@ -59323,7 +59323,7 @@ I SHALL THEN LIFT UP my voice as when the chiefs (Moses and Aaron) sang. I shall
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/55)
 
 
-**<b>חזן: <b>אַרְבָּעָה** חָרָשִׁים כְּבַמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. בָּרְכֵנוּ בַשָּׁלוֹם בַּחֹדֶשׁ הַזֶה:</b></b>
+**חזן: אַרְבָּעָה** חָרָשִׁים כְּבַמַּחֲזֶה. בֵּאַרְתָּ זֶה מִזֶּה לַחוֹזֶה. כַּאֲשֶׁר שָׁמַעְנוּ כֵּן עוֹד נֶחֱזֶה. בָּרְכֵנוּ בַשָּׁלוֹם בַּחֹדֶשׁ הַזֶה:
 
 
 The four craftsmen as in the vision (Zechariah 2:3) Thou didst point out clearly to the Prophet in the Torah. As we have heard of yore, so may we behold again. Bless us with peace in this month.
@@ -59345,7 +59345,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/57)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 58
@@ -59353,7 +59353,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/58)
 
 
-**<b> <b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 59
@@ -59401,7 +59401,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/64)
 
 
-**<b> <b>פִּטּוּם** הַקְּטֹרֶת הַצֳּרִי. וְהַצִּפֹּרֶן. הַחֶלְבְּנָה. וְהַלְּבוֹנָה. מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנֶה. מוֹר. וּקְצִיעָה. שִׁבֹּלֶת נֵרְדְּ. וְכַרְכֹּם. מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה. הַקֹּשְׁטְ שְׁנֵים עָשָׂר. וְקִלּוּפָה שְׁלֹשָׁה. וְקִנָּמוֹן תִּשְׁעָה. בֹּרִית כַּרְשִׁינָה תִּשְׁעָה קַבִּין. יֵין קַפְרִיסִין סְאִין תְּלָתָא וְקַבִּין תְּלָתָא. וְאִם אֵין לוֹ יֵין קַפְרִיסִין מֵבִיא חֲמַר חִוַּרְיָן עַתִּיק. מֶלַח סְדוֹמִית רוֹבַע מַעֲלֶה עָשָׁן כָּל שֶׁהוּא. רַבִּי נָתָן הַבַּבְלִי אוֹמֵר. אַף כִּפַּת הַיַּרְדֵּן כָּל שֶׁהוּא. וְאִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ. וְאִם חִסַּר אַחַת מִכָּל סַמָּנֶיהָ חַיָּב מִיתָה: רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר. הַצֳּרִי אֵינוֹ אֶלָּא שְׂרָף הַנּוֹטֵף מֵעֲצֵי הַקְּטָף. בֹּרִית כַּרְשִׁינָה שֶׁשָּׁפִין בָּהּ אֶת הַצִּפֹּרֶן. כְּדֵי שֶׁתְּהֵא נָאָה. יֵין קַפְרִיסִין שֶׁשּׁוֹרִין בּוֹ אֶת הַצִּפֹּרֶן. כְּדֵי שֶׁתְּהֵא עַזָּה. וַהֲלֹא מֵי רַגְלַיִם יָפִין לָהּ. אֶלָּא שֶׁאֵין מַכְנִיסִין מֵי רַגְלַיִם בַּמִּקְדָּשׁ מִפְּנֵי הַכָּבוֹד: </b></b>
+**פִּטּוּם** הַקְּטֹרֶת הַצֳּרִי. וְהַצִּפֹּרֶן. הַחֶלְבְּנָה. וְהַלְּבוֹנָה. מִשְׁקַל שִׁבְעִים שִׁבְעִים מָנֶה. מוֹר. וּקְצִיעָה. שִׁבֹּלֶת נֵרְדְּ. וְכַרְכֹּם. מִשְׁקַל שִׁשָּׁה עָשָׂר שִׁשָּׁה עָשָׂר מָנֶה. הַקֹּשְׁטְ שְׁנֵים עָשָׂר. וְקִלּוּפָה שְׁלֹשָׁה. וְקִנָּמוֹן תִּשְׁעָה. בֹּרִית כַּרְשִׁינָה תִּשְׁעָה קַבִּין. יֵין קַפְרִיסִין סְאִין תְּלָתָא וְקַבִּין תְּלָתָא. וְאִם אֵין לוֹ יֵין קַפְרִיסִין מֵבִיא חֲמַר חִוַּרְיָן עַתִּיק. מֶלַח סְדוֹמִית רוֹבַע מַעֲלֶה עָשָׁן כָּל שֶׁהוּא. רַבִּי נָתָן הַבַּבְלִי אוֹמֵר. אַף כִּפַּת הַיַּרְדֵּן כָּל שֶׁהוּא. וְאִם נָתַן בָּהּ דְּבַשׁ פְּסָלָהּ. וְאִם חִסַּר אַחַת מִכָּל סַמָּנֶיהָ חַיָּב מִיתָה: רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר. הַצֳּרִי אֵינוֹ אֶלָּא שְׂרָף הַנּוֹטֵף מֵעֲצֵי הַקְּטָף. בֹּרִית כַּרְשִׁינָה שֶׁשָּׁפִין בָּהּ אֶת הַצִּפֹּרֶן. כְּדֵי שֶׁתְּהֵא נָאָה. יֵין קַפְרִיסִין שֶׁשּׁוֹרִין בּוֹ אֶת הַצִּפֹּרֶן. כְּדֵי שֶׁתְּהֵא עַזָּה. וַהֲלֹא מֵי רַגְלַיִם יָפִין לָהּ. אֶלָּא שֶׁאֵין מַכְנִיסִין מֵי רַגְלַיִם בַּמִּקְדָּשׁ מִפְּנֵי הַכָּבוֹד:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 65
@@ -59433,7 +59433,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/68](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/68)
 
 
-**<b>קדיש דרבנן:**</b>
+**קדיש דרבנן:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 69
@@ -59441,7 +59441,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/69)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא, בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא. יִתְבָּרַךְ,** וְיִשְׁתַּבַּח, וְיִתְפָּאֵר, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, וְיִתְהַדָּר, וְיִתְעַלֶּה, וְיִתְהַלָּל, שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא, בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא. יִתְבָּרַךְ,** וְיִשְׁתַּבַּח, וְיִתְפָּאֵר, וְיִתְרוֹמָם, וְיִתְנַשֵּׂא, וְיִתְהַדָּר, וְיִתְעַלֶּה, וְיִתְהַלָּל, שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 70
@@ -59465,7 +59465,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/72](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/72)
 
 
-**<b>קהל וחזן: <b>בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:</b></b>
+**קהל וחזן: בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 73
@@ -59489,7 +59489,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/75](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/75)
 
 
-**<b>קדיש יתום:**</b>
+**קדיש יתום:**
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 76
@@ -59497,7 +59497,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Musaf%20for%20Hachodesh/r/76)
 
 
-**<b> <b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Musaf for Hachodesh 77
@@ -59516,7 +59516,7 @@ Blessed art Thou, 0 Lord, who blessest Thy people Israel with peace.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/1)
 
 
-**<b><b>יוצר לשבת הגדול**</b></b>
+**יוצר לשבת הגדול**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 2
@@ -59562,7 +59562,7 @@ O God, when Thou didst march forth to smite Egypt Thou didst pierce their hosts 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/6)
 
 
-**<b>חזן: <b>כִּתַּרְתָּ** כְלִיל לְנֶפֶשׁ מְשִׁיבַת. לְשֶׁעָבַר קִדַּמְתָּ מַתַּן שַׁבָּת:</b></b>
+**חזן: כִּתַּרְתָּ** כְלִיל לְנֶפֶשׁ מְשִׁיבַת. לְשֶׁעָבַר קִדַּמְתָּ מַתַּן שַׁבָּת:
 
 
 Even before Thou didst crown them with a soul-restoring Torah Thou didst bestow upon them the gift of the Sabbath (Exodus 16:23).
@@ -59584,7 +59584,7 @@ Ever will I extol Thee, Savior and Ruler, Who didst lead me forth to freedom fro
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/8)
 
 
-**<b>חזן: <b>סַכּוֹתָה** לְרֹאשִׁי לְהַשְׁאִיר פָּלִיט. גָּנוֹן וְהִצִיל פָּסוֹחַ וְהִמְלִיט:</b></b>
+**חזן: סַכּוֹתָה** לְרֹאשִׁי לְהַשְׁאִיר פָּלִיט. גָּנוֹן וְהִצִיל פָּסוֹחַ וְהִמְלִיט:
 
 
 Thou hast screened me against attack and hast left me a remnant, shielding and saving, sparing and preserving.
@@ -59625,7 +59625,7 @@ When the prisoners were about to go forth from prison to freedom; when to those 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/12)
 
 
-**<b>חזן: <b>תְּעוּבִים** פַּסּוּ בְּאַף לְהַכְנִיעָן. תָּקְפָה חֲרָדָה בַּעֲמָלֵק וּכְנָעַן:</b></b>
+**חזן: תְּעוּבִים** פַּסּוּ בְּאַף לְהַכְנִיעָן. תָּקְפָה חֲרָדָה בַּעֲמָלֵק וּכְנָעַן:
 
 
 The loathsome have vanished, in wrath they were crushed; terror seized Edom and Canaan.
@@ -59647,7 +59647,7 @@ O direct again Thy heart and eyes toward Thy Temple, and cause fat and plenteous
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/14](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/14)
 
 
-**<b>חזן: <b>תְּכוֹנֵן** אֻלָמְךָ מִזְבֵּחַ וְסוֹבֵב. לְהַגְשִׁים תֶּחִי יְשֵׁנִים דוֹבֵב:</b></b>
+**חזן: תְּכוֹנֵן** אֻלָמְךָ מִזְבֵּחַ וְסוֹבֵב. לְהַגְשִׁים תֶּחִי יְשֵׁנִים דוֹבֵב:
 
 
 Establish Thy fane and Thy altar, and cause the quickening rain to drop upon those who slumber.
@@ -59680,7 +59680,7 @@ My Savior, my Glory, my Fortress and Refuge takes a stand to fight my aggressor.
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/17)
 
 
-**<b>חזן: <b>לִמְדַּנִי** לָנוּחַ בְּשַׁבָּת מֵהַדְאִיבִי. לְהַאֲכִילִי נַחֲלַת יַעֲקֹב אָבִי:</b></b>
+**חזן: לִמְדַּנִי** לָנוּחַ בְּשַׁבָּת מֵהַדְאִיבִי. לְהַאֲכִילִי נַחֲלַת יַעֲקֹב אָבִי:
 
 
 He taught me to rest from all trouble on the Sabbath, and He granted me the enjoyment of the heritage of Jacob my father.
@@ -59691,7 +59691,7 @@ He taught me to rest from all trouble on the Sabbath, and He granted me the enjo
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/18)
 
 
-**<b>חו"ק: <b>יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:</b></b>
+**חו"ק: יִמְלוֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיוֹן לְדוֹר וָדוֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל אֵל נָא:
 
 
 THE LORD SHALL REIGN FOREVER, THY GOD. O ZION, THROUGH ALL GENERATIONS, HALLELUYAH. THOU ART HOLY. O THOU THAT ART ENTHRONED UPON THE PRAISES OF ISRAEL.
@@ -59713,7 +59713,7 @@ The pleasant vineyard, the delightful plant (Israel), was munched and crunched b
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/20)
 
 
-**<b>חו"ק: <b>חַי** וְקַיָם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:</b></b>
+**חו"ק: חַי** וְקַיָם נוֹרָא וּמָרוֹם וְקָדוֹשׁ:
 
 
 LIVING AND ENDURING, AWE-INSPIRING, EXALTED AND HOLY!
@@ -59735,7 +59735,7 @@ Thou didst come down to save Thy people, to acquaint them with Thy pleasant path
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/22)
 
 
-**<b>חזן: <b>חֲנָמַל** בָּרָד וּרְשָׁפִים. זִלְעֵף בַּעֲלֵי כְשָׁפִים. קָרְסוּ כָּרְעוּ כְשׁוּפִים. עֲפַר אֶרֶץ שׁוֹאֲפִים:</b></b>
+**חזן: חֲנָמַל** בָּרָד וּרְשָׁפִים. זִלְעֵף בַּעֲלֵי כְשָׁפִים. קָרְסוּ כָּרְעוּ כְשׁוּפִים. עֲפַר אֶרֶץ שׁוֹאֲפִים:
 
 
 Locusts, hail, coals of fire He showered down upon the master magicians; down they sank and crumpled up, like hissing serpents gasping for the dust of the earth.
@@ -59757,7 +59757,7 @@ Forever shalt Thou be adored and eternally sanctified, and fore’er and arc sha
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/24)
 
 
-**<b>חו"ק: <b>יוֹצְאֵי** חִפָּזוֹן. סִפְּקָם מָזוֹן. לְשׂוֹבַע וְלֹא לְרָזוֹן. קָדוֹשׁ:</b></b>
+**חו"ק: יוֹצְאֵי** חִפָּזוֹן. סִפְּקָם מָזוֹן. לְשׂוֹבַע וְלֹא לְרָזוֹן. קָדוֹשׁ:
 
 
 THEM WHO ESCAPED FROM SERVITUDE, HE DID PROVIDE WITH DAILY FOOD, NOT SCANTILY, IN PLENTITUDE, THE HOLY GOD!
@@ -59779,7 +59779,7 @@ The people showed great faith. This time they did not complain and cry: What sha
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/26](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/26)
 
 
-**<b>דֶּרֶךְ שְׁלֹשָׁה נֵלֵךְ בַּמִּדְבָּר. הִגִּיד מֵאָז מַנְהִיג וְדַבָּר. וְלֹא כִחַד מֵהֶם דָּבָר. <b>יוצאי:** </b></b>
+**דֶּרֶךְ שְׁלֹשָׁה נֵלֵךְ בַּמִּדְבָּר. הִגִּיד מֵאָז מַנְהִיג וְדַבָּר. וְלֹא כִחַד מֵהֶם דָּבָר. יוצאי:**
 
 
 “A three-days' journey we shall go in the wilderness,” their guide and leader told them in advance, not concealing anything from them.
@@ -59790,7 +59790,7 @@ The people showed great faith. This time they did not complain and cry: What sha
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/27)
 
 
-**<b>זְרִיזִים חָשׁוּ לְהַקְדִּישׁ קְרוּאָיו. חָסוּ בְּמַטְרִיף כָּל בְּרוּאָיו. טוֹב אֵין מַחְסוֹר לִירֵאָיו. <b>יוצאי:** </b></b>
+**זְרִיזִים חָשׁוּ לְהַקְדִּישׁ קְרוּאָיו. חָסוּ בְּמַטְרִיף כָּל בְּרוּאָיו. טוֹב אֵין מַחְסוֹר לִירֵאָיו. יוצאי:**
 
 
 The eager leaders hastened to invite His guests, putting their trust in Him who provides food for all His creatures, the good God, Whose faithful servants never want for anything.
@@ -59801,7 +59801,7 @@ The eager leaders hastened to invite His guests, putting their trust in Him who 
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/28)
 
 
-**<b>יָחִיד שְׁמָרָהּ לְמִדָּה שְׂרוּעָה. כְּלוּלוֹתַיִךְ אֶזְכּוֹר חֶסֶד לְפָרְעָה. לֶכְתֵּךְ אַחֲרַי בַּמִּדְבָּר בְּאֶרֶץ לֹא זְרוּעָה. <b>יוצאי:** </b></b>
+**יָחִיד שְׁמָרָהּ לְמִדָּה שְׂרוּעָה. כְּלוּלוֹתַיִךְ אֶזְכּוֹר חֶסֶד לְפָרְעָה. לֶכְתֵּךְ אַחֲרַי בַּמִּדְבָּר בְּאֶרֶץ לֹא זְרוּעָה. יוצאי:**
 
 
 The only God regarded this as a most excellent characteristic: “I shall remember your youthful affection and repay your love, how you followed me through the wolds, through lands that were not sown” (Jeremiah 2).
@@ -59812,7 +59812,7 @@ The only God regarded this as a most excellent characteristic: “I shall rememb
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/29](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/29)
 
 
-**<b>מְקוֹם צִפְעוֹנִים נָחָשׁ שָׂרָף וְעַקְרָב. נָסְעוּ קְדוֹשִׁים לַשֶׁמֶשׁ וְשָׁרָב. שָׂב וְעוֹלֵל וּמִקְנֶה רָב. <b>יוצאי:** </b></b>
+**מְקוֹם צִפְעוֹנִים נָחָשׁ שָׂרָף וְעַקְרָב. נָסְעוּ קְדוֹשִׁים לַשֶׁמֶשׁ וְשָׁרָב. שָׂב וְעוֹלֵל וּמִקְנֶה רָב. יוצאי:**
 
 
 Through places of vipers, stinging serpents, snakes and scorpions, the holy people journeyed under the burning sun, grey head and babe and vast herds.
@@ -59823,7 +59823,7 @@ Through places of vipers, stinging serpents, snakes and scorpions, the holy peop
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/30)
 
 
-**<b>עֲדָרִים הִשְׂכִּילוּ מַדָּע לְהַחֲכִּימָם. פִּסַּת מִשְׁאָרוֹת נָשְׂאוּ בְּהַשְׁכִּימָם. צְרוּרוֹת בְּשִׂמְלוֹתָם עַל שִׁכְמָם. <b>יוצאי:** </b></b>
+**עֲדָרִים הִשְׂכִּילוּ מַדָּע לְהַחֲכִּימָם. פִּסַּת מִשְׁאָרוֹת נָשְׂאוּ בְּהַשְׁכִּימָם. צְרוּרוֹת בְּשִׂמְלוֹתָם עַל שִׁכְמָם. יוצאי:**
 
 
 The holy flock, with prudence and alertness, snatched up early their dough, unleavened as it was, wrapped in their mantles and carried on their shoulders.
@@ -59834,7 +59834,7 @@ The holy flock, with prudence and alertness, snatched up early their dough, unle
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/31)
 
 
-**<b>קִטּוּף הָעִסָּה בַּחֲרָרָה קְמוּצָה. רְצוּפָה בְּרָאשֵׁיהֶם שֶׁלֹּא חֻמָּצָה. שֶׁמֶשׁ שֶׁזָפַתָּהּ וַאֲכָלוּהָ מַצָּה. <b>יוצאי:** </b></b>
+**קִטּוּף הָעִסָּה בַּחֲרָרָה קְמוּצָה. רְצוּפָה בְּרָאשֵׁיהֶם שֶׁלֹּא חֻמָּצָה. שֶׁמֶשׁ שֶׁזָפַתָּהּ וַאֲכָלוּהָ מַצָּה. יוצאי:**
 
 
 They nipped handfuls of pieces of dough and made unleavened cakes which they pressed upon their heads, and the glowing sun baked them and they ate unleavened cakes.
@@ -59845,7 +59845,7 @@ They nipped handfuls of pieces of dough and made unleavened cakes which they pre
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/32](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/32)
 
 
-**<b>תּוּפִינֵי שִׁשִּׁים וְאַחַת בְּמִשְׁטָר. טָעֲמוּ וְאָרְחוּ בְּשִׁיּוּר הַמְּנֻטָּר. עַד לֶחֶם מִשָׁמַיִם הוּמְטָר. <b>יוצאי:**</b></b>
+**תּוּפִינֵי שִׁשִּׁים וְאַחַת בְּמִשְׁטָר. טָעֲמוּ וְאָרְחוּ בְּשִׁיּוּר הַמְּנֻטָּר. עַד לֶחֶם מִשָׁמַיִם הוּמְטָר. יוצאי:**
 
 
 Sixty-one regular meals (until the sixteenth of the second month lyyar) they prepared and ate of the remains which they kept, until bread (Manna) rained down from heaven.
@@ -60076,7 +60076,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/53](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/53)
 
 
-**<b> קדושה**</b>
+**קדושה**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 54
@@ -60084,7 +60084,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/54)
 
 
-**<b>נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר: **</b>
+**נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ. הַמְּשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר:**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 55
@@ -60092,7 +60092,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/55)
 
 
-**<b>קו"ח: <b>קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: </b></b>
+**קו"ח: קָדוֹשׁ** קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ: חזן: **אָז.** בְּקוֹל רַעַשׁ גָּדוֹל אַדִּיר וְחָזָק. מַשְׁמִיעִים קוֹל. מִתְנַשְּׂאִים לְעֻמַּת שְׂרָפִים. לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 56
@@ -60100,7 +60100,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/56](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/56)
 
 
-**<b>קו"ח: <b>בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ: </b></b>
+**קו"ח: בָּרוּךְ** כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: חזן: מִמְּקוֹמְךָ מַלְכֵּנוּ תוֹפִיעַ. וְתִמְלוֹךְ עָלֵינוּ (מְהֵרָה) כִּי מְחַכִּים אֲנַחְנוּ לָךְ. מָתַי תִּמְלֹךְ בְּצִיּוֹן. בְּקָרוֹב בְּיָמֵינוּ לְעוֹלָם וָעֶד תִּשְׁכּוֹן. תִּתְגַּדֵּל וְתִתְקַדֵּשׁ בְּתוֹךְ יְרוּשָׁלַיִם עִירְךָ לְדוֹר וָדוֹר וּלְנֵצַח נְצָחִים. וְעֵינֵינוּ תִרְאֶינָה מַלְכוּתֶךָ כַּדָּבָר הָאָמוּר בְּשִׁירֵי עֻזֶּךָ. עַל יְדֵי דָּוִד מְשִׁיחַ צִדְקֶךָ:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 57
@@ -60108,7 +60108,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/57)
 
 
-**<b>קו"ח: <b>יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:</b></b>**<b>**</b>
+**קו"ח: יִמְלֹךְ** יְהֹוָה לְעוֹלָם. אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר. הַלְלוּיָהּ:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 58
@@ -60188,7 +60188,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/67](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/67)
 
 
-**<b> מודים דרבנן<b>בחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל: </b></b>
+**מודים דרבנןבחזרת הש"ץ** כשהוא אומר מודים, אומרים הקהל:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 68
@@ -60196,7 +60196,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/68](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/68)
 
 
-**<b>מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**</b>
+**מוֹדִים אֲנַחְנוּ לָךְ, שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְמֵנוּ, וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 69
@@ -60220,7 +60220,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/71](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/71)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 72
@@ -60260,7 +60260,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/76)
 
 
-**<b>יש אומרים כאן תפילה זו:**</b>
+**יש אומרים כאן תפילה זו:**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 77
@@ -60276,7 +60276,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/78](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/78)
 
 
-**<b>נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**</b>
+**נוהגים לומר כאן פסוק המתחיל וגומר באוֹת שבה מתחיל וגומר שמו הפרטי**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 79
@@ -60316,7 +60316,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/83](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/83)
 
 
-**<b>קדיש שלם**</b>
+**קדיש שלם**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 84
@@ -60324,7 +60324,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/84](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/84)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 85
@@ -60356,7 +60356,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/88](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/88)
 
 
-**<b>שיר של יום**</b>
+**שיר של יום**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 89
@@ -60364,7 +60364,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/89](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/89)
 
 
-**<b><b>הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:</b></b>
+**הַיּוֹם** יוֹם שַׁבָּת קֹדֶשׁ שֶׁבּו הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 90
@@ -60380,7 +60380,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/91](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/91)
 
 
-**<b>קדיש יתום**</b>
+**קדיש יתום**
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 92
@@ -60388,7 +60388,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/92](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Shabbat%20HaGadol/r/92)
 
 
-**<b><b>יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: </b></b>
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ.** וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. לְעֵלָּא מִן כָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 ###### Siddur Sefard, Yotzerot, Shabbat HaGadol 93
@@ -60407,7 +60407,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/1)
 
 
-**<b><b>הגדה ש"פ לשבת הגדול**</b></b>
+**הגדה ש"פ לשבת הגדול**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 2
@@ -60735,7 +60735,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/42)
 
 
-**<b>דָּם וָאֵשׁ וְתִימְרוֹת עָשָׁן.**</b>
+**דָּם וָאֵשׁ וְתִימְרוֹת עָשָׁן.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 43
@@ -60759,7 +60759,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/45)
 
 
-**<b>רַבִּי יְהוּדָה הָיָה נוֹתֵן בָּהֶם סִמָּנִים:**</b>
+**רַבִּי יְהוּדָה הָיָה נוֹתֵן בָּהֶם סִמָּנִים:**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 46
@@ -60807,7 +60807,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/51)
 
 
-**<b>אִלּוּ הוֹצִיאָנוּ מִמִצְרַיִם וְלֹא עָשָׂה בָּהֶם שְׁפָטִים,			<b>דַּיֵינוּ.**</b></b>
+**אִלּוּ הוֹצִיאָנוּ מִמִצְרַיִם וְלֹא עָשָׂה בָּהֶם שְׁפָטִים,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 52
@@ -60815,7 +60815,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/52)
 
 
-**<b>אִלוּ עָשָׂה בָּהֶם שְׁפָטִים, וְלֹא עָשָׂה בֵאלֹהֵיהֶם, 			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ עָשָׂה בָּהֶם שְׁפָטִים, וְלֹא עָשָׂה בֵאלֹהֵיהֶם, 			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 53
@@ -60823,7 +60823,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/53](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/53)
 
 
-**<b>אִלוּ עָשָׂה בֵאלֹהֵיהֶם, וְלֹא הָרַג אֶת בְּכוֹרֵיהֶם,				<b>דַּיֵינוּ.**</b></b>
+**אִלוּ עָשָׂה בֵאלֹהֵיהֶם, וְלֹא הָרַג אֶת בְּכוֹרֵיהֶם,				דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 54
@@ -60831,7 +60831,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/54)
 
 
-**<b>אִלוּ הָרַג אֶת בְּכוֹרֵיהֶם וְלֹא נָתַן לָנוּ אֶת מָמוֹנָם,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ הָרַג אֶת בְּכוֹרֵיהֶם וְלֹא נָתַן לָנוּ אֶת מָמוֹנָם,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 55
@@ -60839,7 +60839,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/55)
 
 
-**<b>אִלוּ נָתַן לָנוּ אֶת מָמוֹנָם וְלֹא קָרַע לָנוּ אֶת הַיָּם,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ נָתַן לָנוּ אֶת מָמוֹנָם וְלֹא קָרַע לָנוּ אֶת הַיָּם,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 56
@@ -60847,7 +60847,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/56](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/56)
 
 
-**<b>אִלוּ קָרַע לָנוּ אֶת הַיָּם וְלֹא הֶעֱבִירָנוּ בְּתוֹכוֹ בֶּחָרָבָה, 			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ קָרַע לָנוּ אֶת הַיָּם וְלֹא הֶעֱבִירָנוּ בְּתוֹכוֹ בֶּחָרָבָה, 			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 57
@@ -60855,7 +60855,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/57)
 
 
-**<b>אִלוּ הֶעֱבִירָנוּ בְּתוֹכוֹ בֶּחָרָבָה וְלֹא שִׁקַע צָרֵינוּ בְּתוֹכוֹ,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ הֶעֱבִירָנוּ בְּתוֹכוֹ בֶּחָרָבָה וְלֹא שִׁקַע צָרֵינוּ בְּתוֹכוֹ,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 58
@@ -60863,7 +60863,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/58)
 
 
-**<b>אִלוּ שִׁקַע צָרֵינוּ בְּתוֹכוֹ וְלֹא סִפֵּק צָרְכֵנוּ בַּמִדְבָּר אַרְבָּעִים שָׁנָה,		<b>דַּיֵינוּ.**</b></b>
+**אִלוּ שִׁקַע צָרֵינוּ בְּתוֹכוֹ וְלֹא סִפֵּק צָרְכֵנוּ בַּמִדְבָּר אַרְבָּעִים שָׁנָה,		דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 59
@@ -60871,7 +60871,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/59](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/59)
 
 
-**<b>אִלוּ סִפֵּק צָרְכֵּנוּ בַּמִדְבָּר אַרְבָּעִים שָׁנָה ולֹא הֶאֱכִילָנוּ אֶת הַמָּן,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ סִפֵּק צָרְכֵּנוּ בַּמִדְבָּר אַרְבָּעִים שָׁנָה ולֹא הֶאֱכִילָנוּ אֶת הַמָּן,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 60
@@ -60879,7 +60879,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/60)
 
 
-**<b>אִלוּ הֶאֱכִילָנוּ אֶת הַמָּן וְלֹא נָתַן לָנוּ אֶת הַשַׁבָּת,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ הֶאֱכִילָנוּ אֶת הַמָּן וְלֹא נָתַן לָנוּ אֶת הַשַׁבָּת,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 61
@@ -60887,7 +60887,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/61)
 
 
-**<b>אִלוּ נָתַן לָנוּ אֶת הַשַׁבָּת, וְלֹא קֵרְבָנוּ לִפְנֵי הַר סִינַי,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ נָתַן לָנוּ אֶת הַשַׁבָּת, וְלֹא קֵרְבָנוּ לִפְנֵי הַר סִינַי,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 62
@@ -60895,7 +60895,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/62](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/62)
 
 
-**<b>אִלוּ קֵרְבָנוּ לִפְנֵי הַר סִינַי, וְלֹא נָתַן לָנוּ אֶת הַתּוֹרָה.			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ קֵרְבָנוּ לִפְנֵי הַר סִינַי, וְלֹא נָתַן לָנוּ אֶת הַתּוֹרָה.			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 63
@@ -60903,7 +60903,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/63](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/63)
 
 
-**<b>אִלוּ נָתַן לָנוּ אֶת הַתּוֹרָה וְלֹא הִכְנִיסָנוּ לְאֶרֶץ יִשְׂרָאֵל,			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ נָתַן לָנוּ אֶת הַתּוֹרָה וְלֹא הִכְנִיסָנוּ לְאֶרֶץ יִשְׂרָאֵל,			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 64
@@ -60911,7 +60911,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/64)
 
 
-**<b>אִלוּ הִכְנִיסָנוּ לְאֶרֶץ יִשְׂרָאֵל וְלֹא בָנָה לָנוּ אֶת בֵּית הַבְּחִירָה			<b>דַּיֵינוּ.**</b></b>
+**אִלוּ הִכְנִיסָנוּ לְאֶרֶץ יִשְׂרָאֵל וְלֹא בָנָה לָנוּ אֶת בֵּית הַבְּחִירָה			דַּיֵינוּ.**
 
 
 ###### Siddur Sefard, Yotzerot, Haggadah for Shabbat Hagadol 65
@@ -60927,7 +60927,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/66](https://torahapp.org/share/book/Siddur%20Sefard/s/Yotzerot,_Haggadah%20for%20Shabbat%20Hagadol/r/66)
 
 
-**<b><b>עד כאן אומרים בשבת הגדול:**</b></b>
+**עד כאן אומרים בשבת הגדול:**
 
 
 
@@ -60941,7 +60941,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/1)
 
 
-**<b><b>חנוכה**</b></b>
+**חנוכה**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 2
@@ -60949,7 +60949,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/2)
 
 
-**<b><b>סֵדֶר הַדְלָקַת נֵרוֹת חֲנֻכָּה**</b></b>
+**סֵדֶר הַדְלָקַת נֵרוֹת חֲנֻכָּה**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 3
@@ -60957,7 +60957,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/3)
 
 
-**<b>מצות נר חנוכה להדליק בפתח הסמוך לרשות הרבים, משום הנס וכו', אם יש לו חלון לרשות הרבים ידליקם שם, ואם לא, מדליקם אצל הפתח. ומצוה שיניחם בטפח הסמוך לפתח משמאל, שתהא מזוזה מימין ונר משמאל, ונמצא שהוא מסובב במצוות:**</b>
+**מצות נר חנוכה להדליק בפתח הסמוך לרשות הרבים, משום הנס וכו', אם יש לו חלון לרשות הרבים ידליקם שם, ואם לא, מדליקם אצל הפתח. ומצוה שיניחם בטפח הסמוך לפתח משמאל, שתהא מזוזה מימין ונר משמאל, ונמצא שהוא מסובב במצוות:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 4
@@ -60965,7 +60965,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/4)
 
 
-**<b><b>תפילה מהגה"ק ר' צבי אלימלך מדינוב בעל בני יששכר זצוק"ל:**</b></b>
+**תפילה מהגה"ק ר' צבי אלימלך מדינוב בעל בני יששכר זצוק"ל:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 5
@@ -60981,7 +60981,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/6)
 
 
-**<b><b>לפני ההדלקה מברכים להדליק נר ושעשה נסים ובערב הראשון מוסיפים ברכת שהחיינו:** </b></b>
+**לפני ההדלקה מברכים להדליק נר ושעשה נסים ובערב הראשון מוסיפים ברכת שהחיינו:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 7
@@ -61005,7 +61005,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/9)
 
 
-**<b><b>רק בלילה הראשון:** </b></b>
+**רק בלילה הראשון:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 10
@@ -61021,7 +61021,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/11)
 
 
-**<b><b>אחרי שהדליק הנר הראשון משמאל יאמר זאת כשמדליק השאר:**</b></b>
+**אחרי שהדליק הנר הראשון משמאל יאמר זאת כשמדליק השאר:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 12
@@ -61085,7 +61085,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/19)
 
 
-**<b>תוספת שהוסיף הרמ"א מופיע בספר אשל הגדולים**</b>
+**תוספת שהוסיף הרמ"א מופיע בספר אשל הגדולים**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 20
@@ -61149,7 +61149,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/27)
 
 
-**<b><b>אומרים אנא בכח שש פעמים ובפעם השביעי מנגנים:**</b></b>
+**אומרים אנא בכח שש פעמים ובפעם השביעי מנגנים:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 28
@@ -61165,7 +61165,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/29](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/29)
 
 
-**<b>קַבֵּל רִנַּת עַמְּךָ שַׂגְּבֵנוּ טַהֲרֵנוּ נוֹרָא. קר"ע שט"ן:**</b>
+**קַבֵּל רִנַּת עַמְּךָ שַׂגְּבֵנוּ טַהֲרֵנוּ נוֹרָא. קר"ע שט"ן:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 30
@@ -61173,7 +61173,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/30)
 
 
-**<b>נָא גִבּוֹר דּוֹרְשֵׁי יִחוּדְךָ כְּבָבַת שָׁמְרֵם. נג"ד יכ"ש:**</b>
+**נָא גִבּוֹר דּוֹרְשֵׁי יִחוּדְךָ כְּבָבַת שָׁמְרֵם. נג"ד יכ"ש:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 31
@@ -61181,7 +61181,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/31)
 
 
-**<b>בָּרְכֵם טַהֲרֵם רַחֲמֵי צִדְקָתְךָ תָּמִיד גָּמְלֵם. בט"ר צת"ג:**</b>
+**בָּרְכֵם טַהֲרֵם רַחֲמֵי צִדְקָתְךָ תָּמִיד גָּמְלֵם. בט"ר צת"ג:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 32
@@ -61189,7 +61189,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/32](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/32)
 
 
-**<b>חֲסִין קָדוֹשׁ בְּרוֹב טוּבְךָ נַהֵל עֲדָתֶךָ. חק"ב טנ"ע:**</b>
+**חֲסִין קָדוֹשׁ בְּרוֹב טוּבְךָ נַהֵל עֲדָתֶךָ. חק"ב טנ"ע:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 33
@@ -61197,7 +61197,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/33)
 
 
-**<b>יָחִיד גֵּאֶה לְעַמְּךָ פְּנֵה זוֹכְרֵי קְדֻשָּׁתֶךָ. יג"ל פז"ק:**</b>
+**יָחִיד גֵּאֶה לְעַמְּךָ פְּנֵה זוֹכְרֵי קְדֻשָּׁתֶךָ. יג"ל פז"ק:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 34
@@ -61205,7 +61205,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/34)
 
 
-**<b>שַׁוְעָתֵנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵנוּ יוֹדֵעַ תַּעֲלוּמוֹת. שק"ו צי"ת:**</b>
+**שַׁוְעָתֵנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵנוּ יוֹדֵעַ תַּעֲלוּמוֹת. שק"ו צי"ת:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 35
@@ -61213,7 +61213,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/35](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Menorah%20Lighting/r/35)
 
 
-**<b>בלחש: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:**</b>
+**בלחש: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:**
 
 
 ###### Siddur Sefard, Chanukah, Menorah Lighting 36
@@ -61240,7 +61240,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/1)
 
 
-**<b><b>תפילת שחרית לחנוכה**</b></b>
+**תפילת שחרית לחנוכה**
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 2
@@ -61248,7 +61248,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/2)
 
 
-**<b><b>דיני שחרית לחנוכה**</b></b>
+**דיני שחרית לחנוכה**
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 3
@@ -61256,7 +61256,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/3)
 
 
-**<b>מתפללים כמו ביום חול, ואומרים על הנסים במודים. אחרי שמונה עשרה אומרים הלל שלם, חצי קדיש, ומוציאים ספר תורה, וקוראים ג' גברי בפרשת נשא, ביום הראשון קוראים לכהן עד "לחנכת המזבח", לוי עד "מלאה קטרת", ושלישי עד "עמינדב". וביום השני קורא הכהן עד "מלאה קטרת", לוי עד "בן צוער", ויִשְׂרָאֵל חוזר וקורא "ביום השני". וכן בכל שאר ימי החנוכה קורין הקרבן של אותו היום. אחר הקריאה אומרים חצי קדיש, אשרי ובא לציון (אין אומרים "למנצח" ו"תפילה לדוד", וממשיכים כמו שאר הימים, למעט ראש חדש שאז נוהגים כראש חודש לאחר הלל שיר של יום, ברכי נפשי, מוציאים ב' ספרים, בראשון קורין ג' גברי בפרשת ראש חדש, כהן קורא עד "רביעית ההין", לוי עד "ונסכה", שלישי עד סוף קריאת ראש חדש, ולא יאמר קדיש, ובספר שני קורא הרביעי בפרשת הנשיאים קרבן של אוֹתו היום, חצי קדיש, אשרי ובא לציון, בית יעקב, מחזירים הספרים למקומם, חצי קדיש, ומתפללים מוסף של ראש חדש, ואומרים על הנסים בהודאה. אחר מוסף אומר קדיש שלם, קדיש שלם, קוה אל ה' עלינו לשבח.**</b>
+**מתפללים כמו ביום חול, ואומרים על הנסים במודים. אחרי שמונה עשרה אומרים הלל שלם, חצי קדיש, ומוציאים ספר תורה, וקוראים ג' גברי בפרשת נשא, ביום הראשון קוראים לכהן עד "לחנכת המזבח", לוי עד "מלאה קטרת", ושלישי עד "עמינדב". וביום השני קורא הכהן עד "מלאה קטרת", לוי עד "בן צוער", ויִשְׂרָאֵל חוזר וקורא "ביום השני". וכן בכל שאר ימי החנוכה קורין הקרבן של אותו היום. אחר הקריאה אומרים חצי קדיש, אשרי ובא לציון (אין אומרים "למנצח" ו"תפילה לדוד", וממשיכים כמו שאר הימים, למעט ראש חדש שאז נוהגים כראש חודש לאחר הלל שיר של יום, ברכי נפשי, מוציאים ב' ספרים, בראשון קורין ג' גברי בפרשת ראש חדש, כהן קורא עד "רביעית ההין", לוי עד "ונסכה", שלישי עד סוף קריאת ראש חדש, ולא יאמר קדיש, ובספר שני קורא הרביעי בפרשת הנשיאים קרבן של אוֹתו היום, חצי קדיש, אשרי ובא לציון, בית יעקב, מחזירים הספרים למקומם, חצי קדיש, ומתפללים מוסף של ראש חדש, ואומרים על הנסים בהודאה. אחר מוסף אומר קדיש שלם, קדיש שלם, קוה אל ה' עלינו לשבח.**
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 4
@@ -61272,7 +61272,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/5)
 
 
-**<b><b>ביום הראשון** של חנוכה קוראים שלשה אנשים בפרשת נשא עד "נחשון בן עמינדב". כהן קורא עד "לחנכת המזבח", לוי עד "מלאה קטרת", ושלישי עד "נחשון בן עמינדב".</b></b>
+**ביום הראשון** של חנוכה קוראים שלשה אנשים בפרשת נשא עד "נחשון בן עמינדב". כהן קורא עד "לחנכת המזבח", לוי עד "מלאה קטרת", ושלישי עד "נחשון בן עמינדב".
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 6
@@ -61296,7 +61296,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/8)
 
 
-**<b><b>ביום השני** קוראים שלשה אנשים, כהן קורא עד "מלאה קטרת", לוי עד "נתנאל בן צוער", ושלישי חוזר וקורא מ"ביום השני" עד סוף הקרבן, וכן על זו הדרך יעשו בשאר ימי החנוכה.</b></b>
+**ביום השני** קוראים שלשה אנשים, כהן קורא עד "מלאה קטרת", לוי עד "נתנאל בן צוער", ושלישי חוזר וקורא מ"ביום השני" עד סוף הקרבן, וכן על זו הדרך יעשו בשאר ימי החנוכה.
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 9
@@ -61304,7 +61304,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/9)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הַשֵּׁנִי** הִקְרִיב נְתַנְאֵל בֶּן צוּעָר נְשִׂיא יִשָּׂשכָר: הִקְרִב אֶת קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתּוּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן נְתַנְאֵל בֶּן צוּעָר: </b></b>
+**כהן / שלישיבַּיּוֹם הַשֵּׁנִי** הִקְרִיב נְתַנְאֵל בֶּן צוּעָר נְשִׂיא יִשָּׂשכָר: הִקְרִב אֶת קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתּוּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן נְתַנְאֵל בֶּן צוּעָר:
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 10
@@ -61320,7 +61320,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/11)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הַשְּׁלִישִׁי** נָשִׂיא לִבְנֵי זְבוּלֻן אֱלִיאָב בֶּן חֵלֹן: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֱלִיאָב בֶּן חֵלֹן:</b></b>
+**כהן / שלישיבַּיּוֹם הַשְּׁלִישִׁי** נָשִׂיא לִבְנֵי זְבוּלֻן אֱלִיאָב בֶּן חֵלֹן: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֱלִיאָב בֶּן חֵלֹן:
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 12
@@ -61336,7 +61336,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/13)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הָרְבִיעִי** נָשִׂיא לִבְנֵי רְאוּבֵן אֱלִיצוּר בֶּן שְׁדֵיאוֹר: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֱלִיצוּר בֶּן שְׁדֵיאוֹר:</b></b>
+**כהן / שלישיבַּיּוֹם הָרְבִיעִי** נָשִׂיא לִבְנֵי רְאוּבֵן אֱלִיצוּר בֶּן שְׁדֵיאוֹר: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֱלִיצוּר בֶּן שְׁדֵיאוֹר:
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 14
@@ -61352,7 +61352,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/15](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/15)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הַחֲמִישִׁי** נָשִׂיא לִבְנֵי שִׁמְעוֹן שְׁלֻמִיאֵל בֶּן צוּרִישַׁדָּי: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן שְׁלֻמִיאֵל בֶּן צוּרִישַׁדָּי:</b></b>
+**כהן / שלישיבַּיּוֹם הַחֲמִישִׁי** נָשִׂיא לִבְנֵי שִׁמְעוֹן שְׁלֻמִיאֵל בֶּן צוּרִישַׁדָּי: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן שְׁלֻמִיאֵל בֶּן צוּרִישַׁדָּי:
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 16
@@ -61368,7 +61368,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/17](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/17)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הַשִּׁשִּׁי** נָשִׂיא לִבְנֵי גָד אֶלְיָסָף בֶּן דְּעוּאֵל: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֶלְיָסָף בֶּן דְּעוּאֵל:</b></b>
+**כהן / שלישיבַּיּוֹם הַשִּׁשִּׁי** נָשִׂיא לִבְנֵי גָד אֶלְיָסָף בֶּן דְּעוּאֵל: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֶלְיָסָף בֶּן דְּעוּאֵל:
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 18
@@ -61384,7 +61384,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/19)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הַשְּׁבִיעִי** נָשִׂיא לִבְנֵי אֶפְרָיִם אֱלִישָׁמָע בֶּן עַמִּיהוּד: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֱלִישָׁמָע בֶּן עַמִּיהוּד: </b></b>
+**כהן / שלישיבַּיּוֹם הַשְּׁבִיעִי** נָשִׂיא לִבְנֵי אֶפְרָיִם אֱלִישָׁמָע בֶּן עַמִּיהוּד: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֱלִישָׁמָע בֶּן עַמִּיהוּד:
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 20
@@ -61400,7 +61400,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/21)
 
 
-**<b><b>ביום השמיני**, קוראים ג"כ שלשה אנשים, כהן קורא עד "מלאה קטורת", לוי עד "זה קרבן גמליאל בן פדהצור", ושלישי חוזר וקורא מ"ביום השמיני" עד "כן עשה את המנורה".</b></b>
+**ביום השמיני**, קוראים ג"כ שלשה אנשים, כהן קורא עד "מלאה קטורת", לוי עד "זה קרבן גמליאל בן פדהצור", ושלישי חוזר וקורא מ"ביום השמיני" עד "כן עשה את המנורה".
 
 
 ###### Siddur Sefard, Chanukah, Torah Reading 22
@@ -61408,7 +61408,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Torah%20Reading/r/22)
 
 
-**<b>כהן / שלישי<b>בַּיּוֹם הַשְּׁמִינִי** נָשִׂיא לִבְנֵי מְנַשֶּׁה גַּמְלִיאֵל בֶּן פְּדָהצוּר: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן גַּמְלִיאֵל בֶּן פְּדָהצוּר: בַּיּוֹם הַתְּשִׁיעִי נָשִׂיא לִבְנֵי בִנְיָמִן אֲבִידָן בֶּן גִּדְעֹנִי: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲבִידָן בֶּן גִּדְעֹנִי: בַּיּוֹם הָעֲשִׂירִי נָשִׂיא לִבְנֵי דָן אֲחִיעֶזֶר בֶּן עַמִּישַׁדָּי: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲחִיעֶזֶר בֶּן עַמִּישַׁדָּי: בְּיוֹם עַשְׁתֵּי עָשָׂר יוֹם נָשִׂיא לִבְנֵי אָשֵׁר פַּגְעִיאֵל בֶּן עָכְרָן: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן פַּגְעִיאֵל בֶּן עָכְרָן: בְּיוֹם שְׁנֵים עָשָׂר יוֹם נָשִׂיא לִבְנֵי נַפְתָּלִי אֲחִירַע בֶּן עֵינָן: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲחִירַע בֶּן עֵינָן: זֹאת חֲנֻכַּת הַמִּזְבֵּחַ בְּיוֹם הִמָּשַׁח אֹתוֹ מֵאֵת נְשִׂיאֵי יִשְׂרָאֵל קַעֲרֹת כֶּסֶף שְׁתֵּים עֶשְׂרֵה מִזְרְקֵי כֶסֶף שְׁנֵים עָשָׂר כַּפּוֹת זָהָב שְׁתֵּים עֶשְׂרֵה: שְׁלֹשִׁים וּמֵאָה הַקְּעָרָה הָאַחַת כֶּסֶף וְשִׁבְעִים הַמִּזְרָק הָאֶחָד כָּל כֶּסֶף הַכֵּלִים אַלְפַּיִם וְאַרְבַּע מֵאוֹת בְּשֶׁקֶל הַקֹּדֶשׁ: כַּפּוֹת זָהָב שְׁתֵּים עֶשְׂרֵה מְלֵאֹת קְטֹרֶת עֲשָׂרָה עֲשָׂרָה הַכַּף בְּשֶׁקֶל הַקֹּדֶשׁ כָּל זְהַב הַכַּפּוֹת עֶשְׂרִים וּמֵאָה: כָּל הַבָּקָר לָעֹלָה שְׁנֵים עָשָׂר פָּרִים אֵילִם שְׁנֵים עָשָׂר כְּבָשִׂים בְּנֵי שָׁנָה שְׁנֵים עָשָׂר וּמִנְחָתָם וּשְׂעִירֵי עִזִּים שְׁנֵים עָשָׂר לְחַטָּאת: וְכֹל בְּקַר זֶבַח הַשְּׁלָמִים עֶשְׂרִים וְאַרְבָּעָה פָּרִים אֵילִם שִׁשִּׁים עַתֻּדִים שִׁשִּׁים כְּבָשִׂים בְּנֵי שָׁנָה שִׁשִּׁים זֹאת חֲנֻכַּת הַמִּזְבֵּחַ אַחֲרֵי הִמָּשַׁח אֹתוֹ: וּבְבֹא מֹשֶׁה אֶל אֹהֶל מוֹעֵד לְדַבֵּר אִתּוֹ וַיִּשְׁמַע אֶת הַקּוֹל מִדַּבֵּר אֵלָיו מֵעַל הַכַּפֹּרֶת אֲשֶׁר עַל אֲרֹן הָעֵדֻת מִבֵּין שְׁנֵי הַכְּרֻבִים וַיְדַבֵּר אֵלָיו: וַיְדַבֵּר יְהֹוָה אֶל מֹשֶׁה לֵּאמֹר: דַּבֵּר אֶל אַהֲרֹן וְאָמַרְתָּ אֵלָיו בְּהַעֲלֹתְךָ אֶת הַנֵּרֹת אֶל מוּל פְּנֵי הַמְּנוֹרָה יָאִירוּ שִׁבְעַת הַנֵּרוֹת: וַיַּעַשׂ כֵּן אַהֲרֹן אֶל מוּל פְּנֵי הַמְּנוֹרָה הֶעֱלָה נֵרֹתֶיהָ כַּאֲשֶׁר צִוָּה יְהֹוָה אֶת מֹשֶׁה: וְזֶה מַעֲשֵׂה הַמְּנֹרָה מִקְשָׁה זָהָב עַד יְרֵכָהּ עַד פִּרְחָהּ מִקְשָׁה הִוא כַּמַּרְאֶה אֲשֶׁר הֶרְאָה יְהֹוָה אֶת מֹשֶׁה כֵּן עָשָׂה אֶת הַמְּנֹרָה:</b></b>
+**כהן / שלישיבַּיּוֹם הַשְּׁמִינִי** נָשִׂיא לִבְנֵי מְנַשֶּׁה גַּמְלִיאֵל בֶּן פְּדָהצוּר: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת:לויפַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן גַּמְלִיאֵל בֶּן פְּדָהצוּר: בַּיּוֹם הַתְּשִׁיעִי נָשִׂיא לִבְנֵי בִנְיָמִן אֲבִידָן בֶּן גִּדְעֹנִי: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲבִידָן בֶּן גִּדְעֹנִי: בַּיּוֹם הָעֲשִׂירִי נָשִׂיא לִבְנֵי דָן אֲחִיעֶזֶר בֶּן עַמִּישַׁדָּי: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲחִיעֶזֶר בֶּן עַמִּישַׁדָּי: בְּיוֹם עַשְׁתֵּי עָשָׂר יוֹם נָשִׂיא לִבְנֵי אָשֵׁר פַּגְעִיאֵל בֶּן עָכְרָן: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן פַּגְעִיאֵל בֶּן עָכְרָן: בְּיוֹם שְׁנֵים עָשָׂר יוֹם נָשִׂיא לִבְנֵי נַפְתָּלִי אֲחִירַע בֶּן עֵינָן: קָרְבָּנוֹ קַעֲרַת כֶּסֶף אַחַת שְׁלֹשִׁים וּמֵאָה מִשְׁקָלָהּ מִזְרָק אֶחָד כֶּסֶף שִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ שְׁנֵיהֶם מְלֵאִים סֹלֶת בְּלוּלָה בַשֶּׁמֶן לְמִנְחָה: כַּף אַחַת עֲשָׂרָה זָהָב מְלֵאָה קְטֹרֶת: פַּר אֶחָד בֶּן בָּקָר אַיִל אֶחָד כֶּבֶשׂ אֶחָד בֶּן שְׁנָתוֹ לְעֹלָה: שְׂעִיר עִזִּים אֶחָד לְחַטָּאת: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲחִירַע בֶּן עֵינָן: זֹאת חֲנֻכַּת הַמִּזְבֵּחַ בְּיוֹם הִמָּשַׁח אֹתוֹ מֵאֵת נְשִׂיאֵי יִשְׂרָאֵל קַעֲרֹת כֶּסֶף שְׁתֵּים עֶשְׂרֵה מִזְרְקֵי כֶסֶף שְׁנֵים עָשָׂר כַּפּוֹת זָהָב שְׁתֵּים עֶשְׂרֵה: שְׁלֹשִׁים וּמֵאָה הַקְּעָרָה הָאַחַת כֶּסֶף וְשִׁבְעִים הַמִּזְרָק הָאֶחָד כָּל כֶּסֶף הַכֵּלִים אַלְפַּיִם וְאַרְבַּע מֵאוֹת בְּשֶׁקֶל הַקֹּדֶשׁ: כַּפּוֹת זָהָב שְׁתֵּים עֶשְׂרֵה מְלֵאֹת קְטֹרֶת עֲשָׂרָה עֲשָׂרָה הַכַּף בְּשֶׁקֶל הַקֹּדֶשׁ כָּל זְהַב הַכַּפּוֹת עֶשְׂרִים וּמֵאָה: כָּל הַבָּקָר לָעֹלָה שְׁנֵים עָשָׂר פָּרִים אֵילִם שְׁנֵים עָשָׂר כְּבָשִׂים בְּנֵי שָׁנָה שְׁנֵים עָשָׂר וּמִנְחָתָם וּשְׂעִירֵי עִזִּים שְׁנֵים עָשָׂר לְחַטָּאת: וְכֹל בְּקַר זֶבַח הַשְּׁלָמִים עֶשְׂרִים וְאַרְבָּעָה פָּרִים אֵילִם שִׁשִּׁים עַתֻּדִים שִׁשִּׁים כְּבָשִׂים בְּנֵי שָׁנָה שִׁשִּׁים זֹאת חֲנֻכַּת הַמִּזְבֵּחַ אַחֲרֵי הִמָּשַׁח אֹתוֹ: וּבְבֹא מֹשֶׁה אֶל אֹהֶל מוֹעֵד לְדַבֵּר אִתּוֹ וַיִּשְׁמַע אֶת הַקּוֹל מִדַּבֵּר אֵלָיו מֵעַל הַכַּפֹּרֶת אֲשֶׁר עַל אֲרֹן הָעֵדֻת מִבֵּין שְׁנֵי הַכְּרֻבִים וַיְדַבֵּר אֵלָיו: וַיְדַבֵּר יְהֹוָה אֶל מֹשֶׁה לֵּאמֹר: דַּבֵּר אֶל אַהֲרֹן וְאָמַרְתָּ אֵלָיו בְּהַעֲלֹתְךָ אֶת הַנֵּרֹת אֶל מוּל פְּנֵי הַמְּנוֹרָה יָאִירוּ שִׁבְעַת הַנֵּרוֹת: וַיַּעַשׂ כֵּן אַהֲרֹן אֶל מוּל פְּנֵי הַמְּנוֹרָה הֶעֱלָה נֵרֹתֶיהָ כַּאֲשֶׁר צִוָּה יְהֹוָה אֶת מֹשֶׁה: וְזֶה מַעֲשֵׂה הַמְּנֹרָה מִקְשָׁה זָהָב עַד יְרֵכָהּ עַד פִּרְחָהּ מִקְשָׁה הִוא כַּמַּרְאֶה אֲשֶׁר הֶרְאָה יְהֹוָה אֶת מֹשֶׁה כֵּן עָשָׂה אֶת הַמְּנֹרָה:
 
 
 
@@ -61419,7 +61419,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Song%20for%20Shabbat%20Chanuka/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Chanukah,_Song%20for%20Shabbat%20Chanuka/r/1)
 
 
-**<b><b>זמר לשבת חנוכה**</b></b>
+**זמר לשבת חנוכה**
 
 
 ###### Siddur Sefard, Chanukah, Song for Shabbat Chanuka 2
@@ -61513,7 +61513,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Parashat%20Zachor/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Parashat%20Zachor/r/1)
 
 
-**<b><b>פורים**</b></b>
+**פורים**
 
 
 ###### Siddur Sefard, Purim, Parashat Zachor 2
@@ -61521,7 +61521,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Parashat%20Zachor/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Parashat%20Zachor/r/2)
 
 
-**<b><b>פרשת זכור**</b></b>
+**פרשת זכור**
 
 
 ###### Siddur Sefard, Purim, Parashat Zachor 3
@@ -61529,7 +61529,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Parashat%20Zachor/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Parashat%20Zachor/r/3)
 
 
-**<b><b>מוציאים ספר התורה וקוראים בפרשת השבוע**, ולמפטיר קוראים בפרשת זכור. </b></b>
+**מוציאים ספר התורה וקוראים בפרשת השבוע**, ולמפטיר קוראים בפרשת זכור.
 
 
 ###### Siddur Sefard, Purim, Parashat Zachor 4
@@ -61548,7 +61548,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/1)
 
 
-**<b><b>קריאת המגילה**</b></b>
+**קריאת המגילה**
 
 
 ###### Siddur Sefard, Purim, Megillah Reading 2
@@ -61556,7 +61556,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/2)
 
 
-**<b>לפני קריאת המגילה מברך החזן בעמידה, וגם הקהל יעמדו בשעת הברכה ויכונו לצאת ידי חובת הברכה והקריאה:**</b>
+**לפני קריאת המגילה מברך החזן בעמידה, וגם הקהל יעמדו בשעת הברכה ויכונו לצאת ידי חובת הברכה והקריאה:**
 
 
 ###### Siddur Sefard, Purim, Megillah Reading 3
@@ -61580,7 +61580,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/5)
 
 
-**<b>בליל פורים, מברך ברכת "שהחיינו". ביום הפורים גם יברך ויכווין לכלל מצוות היום, <b>מ**קרא מגילה, **מ**שלוח מנות, **מ**שתה ושמחה, **מ**תנות לאביונים.</b></b>
+**בליל פורים, מברך ברכת "שהחיינו". ביום הפורים גם יברך ויכווין לכלל מצוות היום, מ**קרא מגילה, **מ**שלוח מנות, **מ**שתה ושמחה, **מ**תנות לאביונים.
 
 
 ###### Siddur Sefard, Purim, Megillah Reading 6
@@ -61596,7 +61596,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/7)
 
 
-**<b>קוראים את המגילה**</b>
+**קוראים את המגילה**
 
 
 ###### Siddur Sefard, Purim, Megillah Reading 8
@@ -61684,7 +61684,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/18)
 
 
-**<b>אחר קריאת המגילה גוללה ואחר כך מברך:**</b>
+**אחר קריאת המגילה גוללה ואחר כך מברך:**
 
 
 ###### Siddur Sefard, Purim, Megillah Reading 19
@@ -61700,7 +61700,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/20)
 
 
-**<b>בשחרית מתחילין שושנת יעקב:**</b>
+**בשחרית מתחילין שושנת יעקב:**
 
 
 ###### Siddur Sefard, Purim, Megillah Reading 21
@@ -61948,7 +61948,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Megillah%20Reading/r/51)
 
 
-**<b>ואחר כך אומרים ואתה קדוש וכו'. קדיש שלם בלא תתקבל. ובמוצאי שבת אומרים ויהי נועם ואתה קדוש. קדיש שלם. למנצח על אילת השחר. ק"י. ברכו. עלינו. תמצא לעיל אחר תפלת ערבית:**</b>
+**ואחר כך אומרים ואתה קדוש וכו'. קדיש שלם בלא תתקבל. ובמוצאי שבת אומרים ויהי נועם ואתה קדוש. קדיש שלם. למנצח על אילת השחר. ק"י. ברכו. עלינו. תמצא לעיל אחר תפלת ערבית:**
 
 
 
@@ -61959,7 +61959,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Order%20of%20Purim%20Day/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Order%20of%20Purim%20Day/r/1)
 
 
-**<b><b>סֵדֶר יוֹם פּוּרִים**</b></b>
+**סֵדֶר יוֹם פּוּרִים**
 
 
 ###### Siddur Sefard, Purim, Order of Purim Day 2
@@ -61967,7 +61967,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Order%20of%20Purim%20Day/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Order%20of%20Purim%20Day/r/2)
 
 
-**<b>ביום פורים מתפללים כמו כל יום חול (ויש שמתפללי "קרובץ" ואומרים בהודאה על הניסים, ולאחר שמונה עשרה חצי קדיש, ומוציאים ס"ת וקוראים ג' עולים בפרשת בשלח:**</b>
+**ביום פורים מתפללים כמו כל יום חול (ויש שמתפללי "קרובץ" ואומרים בהודאה על הניסים, ולאחר שמונה עשרה חצי קדיש, ומוציאים ס"ת וקוראים ג' עולים בפרשת בשלח:**
 
 
 
@@ -61978,7 +61978,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Krovetz%20L%27Purim/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Krovetz%20L%27Purim/r/1)
 
 
-**<b><b>קרובץ לפורים**</b></b>
+**קרובץ לפורים**
 
 
 ###### Siddur Sefard, Purim, Krovetz L'Purim 2
@@ -62042,7 +62042,7 @@ Exalted in His holiness is the high and holy God, for He is a holy God, sanctifi
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Krovetz%20L%27Purim/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Krovetz%20L%27Purim/r/9)
 
 
-**<b>נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ, הַמְשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ: וְקָרָא זֶה אֶל זֶה וְאָמַר: <b>קָדוֹש, קָדוֹש, קָדוֹש, יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ.** לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: **בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ.** וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵּאמֹר: **יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר, הַלְלוּיָהּ.** </b></b>
+**נַקְדִּישָׁךְ וְנַעֲרִיצָךְ כְּנֹעַם שִׂיחַ סוֹד שַׂרְפֵי קֹדֶשׁ, הַמְשַׁלְּשִׁים לְךָ קְדֻשָּׁה. כַּכָּתוּב עַל יַד נְבִיאֶךָ: וְקָרָא זֶה אֶל זֶה וְאָמַר: קָדוֹש, קָדוֹש, קָדוֹש, יְהֹוָה צְבָאוֹת. מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ.** לְעֻמָּתָם מְשַׁבְּחִים וְאוֹמְרִים: **בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ.** וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵּאמֹר: **יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר, הַלְלוּיָהּ.**
 
 
 ###### Siddur Sefard, Purim, Krovetz L'Purim 10
@@ -62464,7 +62464,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Krovetz%20L%27Purim/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Krovetz%20L%27Purim/r/61)
 
 
-**<b>ברכת כהנים**</b>
+**ברכת כהנים**
 
 
 ###### Siddur Sefard, Purim, Krovetz L'Purim 62
@@ -62499,7 +62499,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Torah%20Reading/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Torah%20Reading/r/1)
 
 
-**<b><b>קריאת התורה לפורים**</b></b>
+**קריאת התורה לפורים**
 
 
 ###### Siddur Sefard, Purim, Torah Reading 2
@@ -62515,7 +62515,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Torah%20Reading/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Purim,_Torah%20Reading/r/3)
 
 
-**<b>חצי קדיש, קורין המגילה בברכותיה לפניה ולאחריה. אחר המגילה ממשיכים אשרי ובא לציון עד סוף התפילה כשאר ימים:**</b>
+**חצי קדיש, קורין המגילה בברכותיה לפניה ולאחריה. אחר המגילה ממשיכים אשרי ובא לציון עד סוף התפילה כשאר ימים:**
 
 
 
@@ -62529,7 +62529,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/1)
 
 
-**<b><b>תעניות ואבלות**</b></b>
+**תעניות ואבלות**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 2
@@ -62537,7 +62537,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/2)
 
 
-**<b><b>סדר יום כיפור קטן**</b></b>
+**סדר יום כיפור קטן**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 3
@@ -62553,7 +62553,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/4)
 
 
-**<b>פיוט זה חיברו רבי יהודה אריה ממודינא ושמו רמוז בתחלת כל חרוז:**</b>
+**פיוט זה חיברו רבי יהודה אריה ממודינא ושמו רמוז בתחלת כל חרוז:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 5
@@ -62569,7 +62569,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/6)
 
 
-**<b>וַדַּאי זְדוֹן לִבִּי אֶצְלוֹ גָלוּי, חוּטֵי עֲוֹנוֹתַי עִם דּוֹק רִשְׁעִי, דִּינִי אֲנִי אֵדָע בָּאֵשׁ קָלוּי, כִּי רַע וּבִישׁ אָרַגְתִּי אֶל פִּשְׁעִי, הוֹלֵךְ בְּיוֹם וָיוֹם אַחַר בִּצְעִי, מִבֵּית מְקוֹם סֵפֶר תִּינוֹק בּוֹרֵחַ. <b>יום:**</b></b>
+**וַדַּאי זְדוֹן לִבִּי אֶצְלוֹ גָלוּי, חוּטֵי עֲוֹנוֹתַי עִם דּוֹק רִשְׁעִי, דִּינִי אֲנִי אֵדָע בָּאֵשׁ קָלוּי, כִּי רַע וּבִישׁ אָרַגְתִּי אֶל פִּשְׁעִי, הוֹלֵךְ בְּיוֹם וָיוֹם אַחַר בִּצְעִי, מִבֵּית מְקוֹם סֵפֶר תִּינוֹק בּוֹרֵחַ. יום:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 7
@@ -62577,7 +62577,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/7)
 
 
-**<b>אָכֵן בְּחַבְלֵי שָׁוְא עָוֹן מוֹשֵׁךְ, אָחוֹר, לְךָ אֵלִי בָּאתִי נִצָּב, רִפְאוּת לְאֶרֶס מַר נָחָשׁ נוֹשֵׁךְ, שׁוֹאֵל וּמִתְחַנֵּן נִכְאָב נֶעֱצָּב, יוֹשֵׁב בְּעִנוּיֵי אֶבֶן מַחֲצָב, יָד פֶּה וְעַיִן אֵין לִי טַעַם וָרֵיחַ. <b>יום:**</b></b>
+**אָכֵן בְּחַבְלֵי שָׁוְא עָוֹן מוֹשֵׁךְ, אָחוֹר, לְךָ אֵלִי בָּאתִי נִצָּב, רִפְאוּת לְאֶרֶס מַר נָחָשׁ נוֹשֵׁךְ, שׁוֹאֵל וּמִתְחַנֵּן נִכְאָב נֶעֱצָּב, יוֹשֵׁב בְּעִנוּיֵי אֶבֶן מַחֲצָב, יָד פֶּה וְעַיִן אֵין לִי טַעַם וָרֵיחַ. יום:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 8
@@ -62585,7 +62585,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/8)
 
 
-**<b>הֵן רֹאשׁ חֳדָשִׁים אֶל עַמְּךָ נָתַתָּ, לִזְמַן כַּפָּרָה עַל כָּל תּוֹלְדוֹתָם, מֵאֵת אֲהוּבֶיךָ שׂוֹטֵן הִשְׁבַּתָּ, עַל כֵּן אֲקַדֶּמְךָ בִּתְחִנָּתָם, מִיּוֹם לְפָנָיו בָּא כִּי אָז אֵיתָם, אָשׁוּב לְאִישׁ תּוֹשָׁב לֹא עוֹד אוֹרֵחַ. <b>יום:**</b></b>
+**הֵן רֹאשׁ חֳדָשִׁים אֶל עַמְּךָ נָתַתָּ, לִזְמַן כַּפָּרָה עַל כָּל תּוֹלְדוֹתָם, מֵאֵת אֲהוּבֶיךָ שׂוֹטֵן הִשְׁבַּתָּ, עַל כֵּן אֲקַדֶּמְךָ בִּתְחִנָּתָם, מִיּוֹם לְפָנָיו בָּא כִּי אָז אֵיתָם, אָשׁוּב לְאִישׁ תּוֹשָׁב לֹא עוֹד אוֹרֵחַ. יום:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 9
@@ -62593,7 +62593,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/9)
 
 
-**<b>וּבְרוֹב חֲסָדֶיךָ אַתָּה מַלְכִּי, תָּקוּם תְּרַחֵם אֶת צִיּוֹן קָדְשֵׁנוּ, דִּירַת מְנוּחָתְךָ שִׂים כָּבוֹד, כִּי בָהּ נַעֲלֶה עוֹלוֹת רָאשֵׁי חָדְשֵׁנוּ, נָא אֵל שְׁלַח נוֹשֵׂא נֵזֶר רֹאשֵׁנוּ, כִּי שָׁם לְבָבֵנוּ שׁוֹאֵף זוֹרֵחַ. <b>יום:**</b></b>
+**וּבְרוֹב חֲסָדֶיךָ אַתָּה מַלְכִּי, תָּקוּם תְּרַחֵם אֶת צִיּוֹן קָדְשֵׁנוּ, דִּירַת מְנוּחָתְךָ שִׂים כָּבוֹד, כִּי בָהּ נַעֲלֶה עוֹלוֹת רָאשֵׁי חָדְשֵׁנוּ, נָא אֵל שְׁלַח נוֹשֵׂא נֵזֶר רֹאשֵׁנוּ, כִּי שָׁם לְבָבֵנוּ שׁוֹאֵף זוֹרֵחַ. יום:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 10
@@ -62609,7 +62609,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/11)
 
 
-**<b>סדר קרבנות, אומרים אשרי, ח"ק, ומתפללין שמו"ע ואחר חזרת הש"ץ מתחילין כאן:**</b>
+**סדר קרבנות, אומרים אשרי, ח"ק, ומתפללין שמו"ע ואחר חזרת הש"ץ מתחילין כאן:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 12
@@ -62625,7 +62625,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/13)
 
 
-**<b><b>ג"פ:** **אֵל** מֶלֶךְ יוֹשֵׁב עַל כִּסֵּא רַחֲמִים מִתְנַהֵג בַּחֲסִידוּת, מוֹחֵל עֲוֹנוֹת עַמּוֹ מַעֲבִיר רִאשׁוֹן רִאשׁוֹן, מַרְבֶּה מְחִילָה לְחַטָּאִים וּסְלִיחָה לַפּוֹשְׁעִים, עֹשֶׂה צְדָקוֹת עִם כָּל בָּשָׂר וָרוּחַ, לֹא כְרָעָתָם תִּגְמוֹל, אֵל הוֹרֵיתָ לָּנוּ לוֹמַר שְׁלֹשׁ עֶשְׂרֵה, וּזְכָר לָנוּ הַיּוֹם בְּרִית שְׁלשׁ עֶשְׂרֵה, כְּהוֹדַעְתָּ לֶעָנָיו מִקֶּדֶם, כְּמוֹ שֶׁכָּתוּב וַיֵּרֶד יְהֹוָה בֶּעָנָן וַיִּתְיַצֵּב עִמּוֹ שָׁם, וַיִּקְרָא בְשֵׁם יְהֹוָה:</b></b>
+**ג"פ: אֵל** מֶלֶךְ יוֹשֵׁב עַל כִּסֵּא רַחֲמִים מִתְנַהֵג בַּחֲסִידוּת, מוֹחֵל עֲוֹנוֹת עַמּוֹ מַעֲבִיר רִאשׁוֹן רִאשׁוֹן, מַרְבֶּה מְחִילָה לְחַטָּאִים וּסְלִיחָה לַפּוֹשְׁעִים, עֹשֶׂה צְדָקוֹת עִם כָּל בָּשָׂר וָרוּחַ, לֹא כְרָעָתָם תִּגְמוֹל, אֵל הוֹרֵיתָ לָּנוּ לוֹמַר שְׁלֹשׁ עֶשְׂרֵה, וּזְכָר לָנוּ הַיּוֹם בְּרִית שְׁלשׁ עֶשְׂרֵה, כְּהוֹדַעְתָּ לֶעָנָיו מִקֶּדֶם, כְּמוֹ שֶׁכָּתוּב וַיֵּרֶד יְהֹוָה בֶּעָנָן וַיִּתְיַצֵּב עִמּוֹ שָׁם, וַיִּקְרָא בְשֵׁם יְהֹוָה:
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 14
@@ -62681,7 +62681,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/20)
 
 
-**<b>סליחה. חיברה רבי מרדכי בר שבתי ארוך ושמו רמוז בראש כל חרוז:**</b>
+**סליחה. חיברה רבי מרדכי בר שבתי ארוך ושמו רמוז בראש כל חרוז:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 21
@@ -62697,7 +62697,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/22)
 
 
-**<b>חזן: מַשְׂאַת כַּפַּי מִנְחַת עֶרֶב רְצֵה נָא בְכֹשֶׁר, תִּכּוֹן תְּפִלָּתִי קְטוֹרֶת לְפָנֶיךָ בְּתֹם וּבְיֹשֶׁר, בְּקָרְאִי עֲנֵנִי צוּרִי הַיּוֹם יִפְנֶה:**</b>
+**חזן: מַשְׂאַת כַּפַּי מִנְחַת עֶרֶב רְצֵה נָא בְכֹשֶׁר, תִּכּוֹן תְּפִלָּתִי קְטוֹרֶת לְפָנֶיךָ בְּתֹם וּבְיֹשֶׁר, בְּקָרְאִי עֲנֵנִי צוּרִי הַיּוֹם יִפְנֶה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 23
@@ -62705,7 +62705,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/23](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/23)
 
 
-**<b>קהל: כַּאֲשֶׁר יָבִיאוּ בְּנֵי יִשְׂרָאֵל אֶת הַמִּנְחָה:**</b>
+**קהל: כַּאֲשֶׁר יָבִיאוּ בְּנֵי יִשְׂרָאֵל אֶת הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 24
@@ -62713,7 +62713,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/24)
 
 
-**<b>חזן: רֵיחַ נִיחוֹחַ אִמְרֵי פִי לְפָנֶיךָ צוּר עוֹלָמִים, חֶלְבִּי וְדָמִי הַנִּמְעַט בְּצוֹמִי תְּמוּר חֲלָבִים וְדָמִים, קַבֵּל הֶגְיוֹן לִבִּי אֲשֶׁר עָרַכְתִּי הַיּוֹם (נ"א זֶה כַּמָה יָמִים) בַּנְעִימִים:**</b>
+**חזן: רֵיחַ נִיחוֹחַ אִמְרֵי פִי לְפָנֶיךָ צוּר עוֹלָמִים, חֶלְבִּי וְדָמִי הַנִּמְעַט בְּצוֹמִי תְּמוּר חֲלָבִים וְדָמִים, קַבֵּל הֶגְיוֹן לִבִּי אֲשֶׁר עָרַכְתִּי הַיּוֹם (נ"א זֶה כַּמָה יָמִים) בַּנְעִימִים:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 25
@@ -62721,7 +62721,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/25)
 
 
-**<b>קהל: כְּחַטָּאת כָּאָשָׁם וְכַמִּנְחָה:**</b>
+**קהל: כְּחַטָּאת כָּאָשָׁם וְכַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 26
@@ -62729,7 +62729,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/26](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/26)
 
 
-**<b>חזן: דְרוֹשׁ נָא בְּיוֹם זֶה דּוֹרְשֶׁיךָ וְהִדָּרֵשׁ לָהֶם בְּנִיב שְׂפָתָיִם, שְׁעֵה לְמַעֲמָדָם וְטַהֲרֵם כַּכֶּסֶף מְזֻקָּק שִׁבְעָתָיִם, וּרְצֵה שִׂיחָתָם כְּשֶׂה אַחַת מִן הַצֹאן מִן הַמָּאתָיִם:**</b>
+**חזן: דְרוֹשׁ נָא בְּיוֹם זֶה דּוֹרְשֶׁיךָ וְהִדָּרֵשׁ לָהֶם בְּנִיב שְׂפָתָיִם, שְׁעֵה לְמַעֲמָדָם וְטַהֲרֵם כַּכֶּסֶף מְזֻקָּק שִׁבְעָתָיִם, וּרְצֵה שִׂיחָתָם כְּשֶׂה אַחַת מִן הַצֹאן מִן הַמָּאתָיִם:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 27
@@ -62737,7 +62737,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/27)
 
 
-**<b>קהל: מִמַּשְׁקֵה יִשְׂרָאֵל לַמִּנְחָה:**</b>
+**קהל: מִמַּשְׁקֵה יִשְׂרָאֵל לַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 28
@@ -62745,7 +62745,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/28)
 
 
-**<b>חזן: כָּלִיל וְעוֹלָה תְּחִנָתִי תֵּחָשֵׁב וּמַשְׂטִינִי רִיב תָּרִיב, וְתוֹצִיא כָאוֹר צִדְקִי טֶרֶם יָבוֹא הַשֶּׁמֶשׁ וְיַעֲרִיב, שָׁפוֹךְ כַּמַיִם לִבּוֹ בִּתְפִלָּתוֹ כָּל אִישׁ.**</b>
+**חזן: כָּלִיל וְעוֹלָה תְּחִנָתִי תֵּחָשֵׁב וּמַשְׂטִינִי רִיב תָּרִיב, וְתוֹצִיא כָאוֹר צִדְקִי טֶרֶם יָבוֹא הַשֶּׁמֶשׁ וְיַעֲרִיב, שָׁפוֹךְ כַּמַיִם לִבּוֹ בִּתְפִלָּתוֹ כָּל אִישׁ.**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 29
@@ -62753,7 +62753,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/29](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/29)
 
 
-**<b>קהל: וְהִקְרִיב הַמַּקְרִיב קָרְבָּנוֹ לַיהֹוָה מִנְחָה:**</b>
+**קהל: וְהִקְרִיב הַמַּקְרִיב קָרְבָּנוֹ לַיהֹוָה מִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 30
@@ -62761,7 +62761,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/30)
 
 
-**<b>חזן: יְשֻׁרוּן עַמְּךָ יָשִׁיר חַסְדְּךָ בְּטוֹב לֶקַח, הַטֵּה אֵלָיו אָזְנְךָ וּשְׁמָע וְעֵינֶיךָ פְּקַח, וּרְאֵה כִּי טוֹב מִסְתּוֹפֵף בְּשַׁעֲרֵי רַחֲמֶיךָ:**</b>
+**חזן: יְשֻׁרוּן עַמְּךָ יָשִׁיר חַסְדְּךָ בְּטוֹב לֶקַח, הַטֵּה אֵלָיו אָזְנְךָ וּשְׁמָע וְעֵינֶיךָ פְּקַח, וּרְאֵה כִּי טוֹב מִסְתּוֹפֵף בְּשַׁעֲרֵי רַחֲמֶיךָ:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 31
@@ -62769,7 +62769,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/31)
 
 
-**<b>קהל: וַיִּקַּח מִן הַבָּא בְּיָדוֹ מִנְחָה:**</b>
+**קהל: וַיִּקַּח מִן הַבָּא בְּיָדוֹ מִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 32
@@ -62777,7 +62777,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/32](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/32)
 
 
-**<b>חזן: בְּרוֹב רַחֲמֶיךָ אֲמָרַי הַאֲזִינָה יְהֹוָה הֲגִיגִי בִּינָה, אִם נָא מָצָאתִי חֵן בְּעֵינֶיךָ אֱלֹהֵי קֶדֶם מְעוֹנָה, וְלָקַחְתָּ מִנְחָתִי מִיָּדִי אֲשֶׁר הֵבֵאתִי לְךָ בִּתְחִנָּה:**</b>
+**חזן: בְּרוֹב רַחֲמֶיךָ אֲמָרַי הַאֲזִינָה יְהֹוָה הֲגִיגִי בִּינָה, אִם נָא מָצָאתִי חֵן בְּעֵינֶיךָ אֱלֹהֵי קֶדֶם מְעוֹנָה, וְלָקַחְתָּ מִנְחָתִי מִיָּדִי אֲשֶׁר הֵבֵאתִי לְךָ בִּתְחִנָּה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 33
@@ -62785,7 +62785,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/33)
 
 
-**<b>קהל: וַיְהִי כַּעֲלוֹת הַמִּנְחָה:**</b>
+**קהל: וַיְהִי כַּעֲלוֹת הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 34
@@ -62793,7 +62793,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/34)
 
 
-**<b>חזן: שַׁדַּי לֹא מְצָאנוּךָ שַׂגִּיא כֹחַ לָעֵדָה מִקֶּדֶם קָנִיתָ, אֶחָד הַמַּרְבֶּה וְאֶחָד הַמַּמְעִיט בְּשׁוּבוֹ נַפְשׁוֹ רָצִיתָ, אַךְ יְכַוֵּן לִבּוֹ לְפָנֶיךָ בְּמִנְחָתוֹ בְּעֵת הַקְרִיב אוֹתָהּ:**</b>
+**חזן: שַׁדַּי לֹא מְצָאנוּךָ שַׂגִּיא כֹחַ לָעֵדָה מִקֶּדֶם קָנִיתָ, אֶחָד הַמַּרְבֶּה וְאֶחָד הַמַּמְעִיט בְּשׁוּבוֹ נַפְשׁוֹ רָצִיתָ, אַךְ יְכַוֵּן לִבּוֹ לְפָנֶיךָ בְּמִנְחָתוֹ בְּעֵת הַקְרִיב אוֹתָהּ:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 35
@@ -62801,7 +62801,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/35](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/35)
 
 
-**<b>קהל: וְזֹאת תּוֹרַת הַמִּנְחָה:**</b>
+**קהל: וְזֹאת תּוֹרַת הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 36
@@ -62809,7 +62809,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/36](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/36)
 
 
-**<b>חזן: בִּהְיוֹת מִזְבְּחִי וּמִקְדָּשִׁי עַל מְכוֹנוֹ וּגְבוּלוֹ, הָיוּ מְכַפְּרִים עָלֵינוּ בִּשְׂעִירִים הָעוֹלִים לְגוֹרָלוֹ, וְעַתָּה בְּאַשְׁמָתֵנוּ לוּ חָפֵץ יְהֹוָה לַהֲמִיתֵנוּ:**</b>
+**חזן: בִּהְיוֹת מִזְבְּחִי וּמִקְדָּשִׁי עַל מְכוֹנוֹ וּגְבוּלוֹ, הָיוּ מְכַפְּרִים עָלֵינוּ בִּשְׂעִירִים הָעוֹלִים לְגוֹרָלוֹ, וְעַתָּה בְּאַשְׁמָתֵנוּ לוּ חָפֵץ יְהֹוָה לַהֲמִיתֵנוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 37
@@ -62817,7 +62817,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/37)
 
 
-**<b>קהל: לֹא לָקַח מִיָּדֵנוּ עוֹלָה וּמִנְחָה:**</b>
+**קהל: לֹא לָקַח מִיָּדֵנוּ עוֹלָה וּמִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 38
@@ -62825,7 +62825,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/38](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/38)
 
 
-**<b>חזן: תַּחֲנוּנִים יְדַבֵּר עַמְּךָ יְבַקֵּשׁ סְלִיחָה בְּלֵב מָר, הִנּוֹ מִתְיַצֵּב עַל מָצוֹר וְעוֹמֵד עַל הַמִּשְׁמָר, מְחַלֶּה פָנֶיךָ לְעֵת מִנְחַת עֶרֶב וּמְצַפֶּה כּוֹפֶר:**</b>
+**חזן: תַּחֲנוּנִים יְדַבֵּר עַמְּךָ יְבַקֵּשׁ סְלִיחָה בְּלֵב מָר, הִנּוֹ מִתְיַצֵּב עַל מָצוֹר וְעוֹמֵד עַל הַמִּשְׁמָר, מְחַלֶּה פָנֶיךָ לְעֵת מִנְחַת עֶרֶב וּמְצַפֶּה כּוֹפֶר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 39
@@ -62833,7 +62833,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/39](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/39)
 
 
-**<b>קהל: כִּי אָמַר אֲכַפְּרָה פָנָיו בַּמִּנְחָה:**</b>
+**קהל: כִּי אָמַר אֲכַפְּרָה פָנָיו בַּמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 40
@@ -62841,7 +62841,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/40](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/40)
 
 
-**<b>חזן: יְרוּשָׁלַיִם עִירְךָ בְּנֵה וְעָרֶיהָ מִקָּצֶה, אֲסוּרִים רְעוּצִים פְּתַח וְלַחָפְשִׁי הוֹצֵא, וְעָרְבָה לַיהֹוָה מִנְחָתָם כִּימֵי עוֹלָם וְתָשׁוּב וְתִרְצֶה:**</b>
+**חזן: יְרוּשָׁלַיִם עִירְךָ בְּנֵה וְעָרֶיהָ מִקָּצֶה, אֲסוּרִים רְעוּצִים פְּתַח וְלַחָפְשִׁי הוֹצֵא, וְעָרְבָה לַיהֹוָה מִנְחָתָם כִּימֵי עוֹלָם וְתָשׁוּב וְתִרְצֶה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 41
@@ -62849,7 +62849,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/41](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/41)
 
 
-**<b>קהל: עוֹד פְּנוֹת אֶל הַמִּנְחָה:**</b>
+**קהל: עוֹד פְּנוֹת אֶל הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 42
@@ -62857,7 +62857,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/42)
 
 
-**<b>חזן: וּנְפוּצוֹת יִשְׂרָאֵל לְקַבֵּץ יָדְךָ שֵׁנִית תּוֹסֵף, כְּרוֹעֶה עֶדְרוֹ תִּרְעֵם בִּנְוֵה טוֹב תְּאַסֵּף, וְיָשֵׁב מְצָרֵף וְטִהַר אֶת בְּנֵי יִשְׂרָאֵל כַּזָּהָב וְכַכָּסֶף:**</b>
+**חזן: וּנְפוּצוֹת יִשְׂרָאֵל לְקַבֵּץ יָדְךָ שֵׁנִית תּוֹסֵף, כְּרוֹעֶה עֶדְרוֹ תִּרְעֵם בִּנְוֵה טוֹב תְּאַסֵּף, וְיָשֵׁב מְצָרֵף וְטִהַר אֶת בְּנֵי יִשְׂרָאֵל כַּזָּהָב וְכַכָּסֶף:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 43
@@ -62865,7 +62865,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/43](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/43)
 
 
-**<b>חו"ק: וְהָיוּ לַיהֹוָה מַגִּישֵׁי מִנְחָה:**</b>
+**חו"ק: וְהָיוּ לַיהֹוָה מַגִּישֵׁי מִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 44
@@ -62905,7 +62905,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/48](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/48)
 
 
-**<b>סליחה. חיברה רבי אליעזר ברבי יצחק הלוי ושמו רמוז בראש החרוזים:**</b>
+**סליחה. חיברה רבי אליעזר ברבי יצחק הלוי ושמו רמוז בראש החרוזים:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 49
@@ -62913,7 +62913,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/49](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/49)
 
 
-**<b>חזן: <b>אֱלֹהַי** בְּשַׂר עַמְּךָ מִפַּחְדְּךָ סָמָר, וְתָמִיד עוֹמֵד עַל מִשְׁמָר, וּמְצַפֶּה לְעֵת מִנְחַת עָרֶב:</b></b>
+**חזן: אֱלֹהַי** בְּשַׂר עַמְּךָ מִפַּחְדְּךָ סָמָר, וְתָמִיד עוֹמֵד עַל מִשְׁמָר, וּמְצַפֶּה לְעֵת מִנְחַת עָרֶב:
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 50
@@ -62921,7 +62921,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/50](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/50)
 
 
-**<b>קהל: כִּי אָמַר אֲכַפְּרָה פָנָיו בַּמִּנְחָה:**</b>
+**קהל: כִּי אָמַר אֲכַפְּרָה פָנָיו בַּמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 51
@@ -62929,7 +62929,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/51)
 
 
-**<b>חזן: לְהַקְשִׁיב לְמַשְׂטִינֵנוּ מָאֵן תְּמָאֵן, סְאוֹנוֹ בְרַעַשׁ אַל נָא תְּהִי סוֹאֵן, וְאִם עֲוֹנוֹת תִּשְׁמוֹר הֲלֹא רַבּוּ:**</b>
+**חזן: לְהַקְשִׁיב לְמַשְׂטִינֵנוּ מָאֵן תְּמָאֵן, סְאוֹנוֹ בְרַעַשׁ אַל נָא תְּהִי סוֹאֵן, וְאִם עֲוֹנוֹת תִּשְׁמוֹר הֲלֹא רַבּוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 52
@@ -62937,7 +62937,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/52)
 
 
-**<b>קהל: מֵאֵין עוֹד פְּנוֹת אֶל הַמִּנְחָה:**</b>
+**קהל: מֵאֵין עוֹד פְּנוֹת אֶל הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 53
@@ -62945,7 +62945,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/53](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/53)
 
 
-**<b>חזן: יִשְׂרָאֵל עַמְּךָ אֲשֶׁר בְּךָ מַאֲמִין, אִם בִּשְׂמֹאל דְּחִיתוֹ קָרְבֵהוּ בִּימִין, בָּא לְשַׁחֵר פָּנֶיךָ:**</b>
+**חזן: יִשְׂרָאֵל עַמְּךָ אֲשֶׁר בְּךָ מַאֲמִין, אִם בִּשְׂמֹאל דְּחִיתוֹ קָרְבֵהוּ בִּימִין, בָּא לְשַׁחֵר פָּנֶיךָ:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 54
@@ -62953,7 +62953,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/54)
 
 
-**<b>קהל: וַיִּקַּח מִן הַבָּא בְיָדוֹ מִנְחָה:**</b>
+**קהל: וַיִּקַּח מִן הַבָּא בְיָדוֹ מִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 55
@@ -62961,7 +62961,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/55)
 
 
-**<b>חזן: עוֹרְכֵי שֶׁוַע מְשַׁלְמֵי פָרִים שִׂפְתוֹתָם, רְצֵה וְהַשְׁלֵךְ בִּמְצוּלוֹת יָם כָּל חַטֹּאתָם, יֶעֱרַב עָלֶיךָ שִׂיחָתָם וְרִנָּתָם:**</b>
+**חזן: עוֹרְכֵי שֶׁוַע מְשַׁלְמֵי פָרִים שִׂפְתוֹתָם, רְצֵה וְהַשְׁלֵךְ בִּמְצוּלוֹת יָם כָּל חַטֹּאתָם, יֶעֱרַב עָלֶיךָ שִׂיחָתָם וְרִנָּתָם:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 56
@@ -62969,7 +62969,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/56](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/56)
 
 
-**<b>קהל: כַּחַטָּאת וְכָעוֹלָה וְכַמִּנְחָה:**</b>
+**קהל: כַּחַטָּאת וְכָעוֹלָה וְכַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 57
@@ -62977,7 +62977,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/57)
 
 
-**<b>חזן: זֵכֶר פַּר פְּנִים וְשָׂעִיר פְּנִימִי וְחִיצוֹן, יִהְיוּ נָא אֲמָרֵינוּ לְפָנֶיךָ לְרָצוֹן, וְתֶעֱרַב מִנְחָתֵנוּ כְּשֶׂה אַחַת מִן הַצֹּאן, מִן הַמָּאתָיִם:**</b>
+**חזן: זֵכֶר פַּר פְּנִים וְשָׂעִיר פְּנִימִי וְחִיצוֹן, יִהְיוּ נָא אֲמָרֵינוּ לְפָנֶיךָ לְרָצוֹן, וְתֶעֱרַב מִנְחָתֵנוּ כְּשֶׂה אַחַת מִן הַצֹּאן, מִן הַמָּאתָיִם:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 58
@@ -62985,7 +62985,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/58)
 
 
-**<b>קהל: מִמַּשְׁקֵה יִשְׂרָאֵל לַמִנְחָה:**</b>
+**קהל: מִמַּשְׁקֵה יִשְׂרָאֵל לַמִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 59
@@ -62993,7 +62993,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/59](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/59)
 
 
-**<b>חזן: רְאֵה כִּי אָזְלַת יָדֵינוּ וְיוֹשְׁבֵי מָרוֹם שָׁחוּ, פַּסּוּ אֱמוּנִים וּבְכֵן לָקָחוּ, כְּבַד פֶּה וַעֲרַל שָׂפָה:**</b>
+**חזן: רְאֵה כִּי אָזְלַת יָדֵינוּ וְיוֹשְׁבֵי מָרוֹם שָׁחוּ, פַּסּוּ אֱמוּנִים וּבְכֵן לָקָחוּ, כְּבַד פֶּה וַעֲרַל שָׂפָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 60
@@ -63001,7 +63001,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/60)
 
 
-**<b>קהל: וַיִּשְׁלְחוּ בְנֵי יִשְׂרָאֵל בְּיָדוֹ מִנְחָה:**</b>
+**קהל: וַיִּשְׁלְחוּ בְנֵי יִשְׂרָאֵל בְּיָדוֹ מִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 61
@@ -63009,7 +63009,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/61)
 
 
-**<b>חזן: בָּרֵר נִיב שְׂפָתַי כְּשַּׁחַר פָרוּשׂ, עֲנֵנִי וּרְפָא מִזְבַּחֲךָ הֶהָרוּס, חֶלְקַת לְשׁוֹנִי תֶּעֱרַב כַּשֶּׁמֶן לָרוֹס:**</b>
+**חזן: בָּרֵר נִיב שְׂפָתַי כְּשַּׁחַר פָרוּשׂ, עֲנֵנִי וּרְפָא מִזְבַּחֲךָ הֶהָרוּס, חֶלְקַת לְשׁוֹנִי תֶּעֱרַב כַּשֶּׁמֶן לָרוֹס:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 62
@@ -63017,7 +63017,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/62](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/62)
 
 
-**<b>קהל: אֶת הָעוֹלָה וְאֶת הַמִּנְחָה:**</b>
+**קהל: אֶת הָעוֹלָה וְאֶת הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 63
@@ -63025,7 +63025,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/63](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/63)
 
 
-**<b>חזן: בֵּית תְּפִלָּתָם מְקוֹם צָקוּן לַחֲשָׁם, חֲשׁוֹב כִּבִמְקוֹם אֲשֶׁר יְבַשְּׁלוּ שָׁם הַכֹּהֲנִים אֶת הַחַטָּאת וְאֶת הָאָשָׁם:**</b>
+**חזן: בֵּית תְּפִלָּתָם מְקוֹם צָקוּן לַחֲשָׁם, חֲשׁוֹב כִּבִמְקוֹם אֲשֶׁר יְבַשְּׁלוּ שָׁם הַכֹּהֲנִים אֶת הַחַטָּאת וְאֶת הָאָשָׁם:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 64
@@ -63033,7 +63033,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/64)
 
 
-**<b>קהל: וַאֲשֶׁר יֹאפוּ אֶת הַמִּנְחָה:**</b>
+**קהל: וַאֲשֶׁר יֹאפוּ אֶת הַמִּנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 65
@@ -63041,7 +63041,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/65](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/65)
 
 
-**<b>חזן: יְצַוֶּה יְהֹוָה חַסְדּוֹ קוֹמְמִיּוּת הֲשִׁיבֵנִי לְנָוִי, לְפָאֵר מְקוֹם מִקְדָּשִׁי לְחַדֵּשׁ הֲדַר זִיוִי, וְיָשַׁב מְצָרֵף וְטִהַר אֶת בְּנֵי לֵוִי.**</b>
+**חזן: יְצַוֶּה יְהֹוָה חַסְדּוֹ קוֹמְמִיּוּת הֲשִׁיבֵנִי לְנָוִי, לְפָאֵר מְקוֹם מִקְדָּשִׁי לְחַדֵּשׁ הֲדַר זִיוִי, וְיָשַׁב מְצָרֵף וְטִהַר אֶת בְּנֵי לֵוִי.**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 66
@@ -63049,7 +63049,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/66](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/66)
 
 
-**<b>חו"ק: וְהָיוּ לַיהֹוָה מַגִּישֵׁי מִנְחָה:**</b>
+**חו"ק: וְהָיוּ לַיהֹוָה מַגִּישֵׁי מִנְחָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 67
@@ -63089,7 +63089,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/71](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/71)
 
 
-**<b>פזמון. שם מחברו בנימין רמוז בראש כל חרוז:**</b>
+**פזמון. שם מחברו בנימין רמוז בראש כל חרוז:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 72
@@ -63137,7 +63137,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/77](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/77)
 
 
-**<b>חֵלֶף קָרְבְּנוֹת פֶּדֶר, תְּפִלָּתִי תֵרָאֶה, בְּזָכְרִי עַל הַסֵּדֶר, עֲבוֹדַת מְשָׁרְתִים בָּאֵי הֵיכָל חֶדֶר בְּחֶדֶר, וְשָׁמְעוּ מְבַשֵּׂר בְּמַרְאֶה, וְזָרְחָה לָכֶם יִרְאֵי שְׁמִי שֶׁמֶשׁ צְדָקָה: לַיהֹוָה מַגִּישֵׁי מִנְחָה בִּצְדָקָה:**</b>
+**חֵלֶף קָרְבְּנוֹת פֶּדֶר, תְּפִלָּתִי תֵרָאֶה, בְּזָכְרִי עַל הַסֵּדֶר, עֲבוֹדַת מְשָׁרְתִים בָּאֵי הֵיכָל חֶדֶר בְּחֶדֶר, וְשָׁמְעוּ מְבַשֵּׂר בְּמַרְאֶה, וְזָרְחָה לָכֶם יִרְאֵי שְׁמִי שֶׁמֶשׁ צְדָקָה: לַיהֹוָה מַגִּישֵׁי מִנְחָה בִּצְדָקָה:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 78
@@ -63169,7 +63169,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/81](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/81)
 
 
-**<b>אח"כ יאמר עשרה רחמנא למספר עשרה מאמרות ועשרת הדברות:**</b>
+**אח"כ יאמר עשרה רחמנא למספר עשרה מאמרות ועשרת הדברות:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 82
@@ -63177,7 +63177,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/82](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/82)
 
 
-**<b>חו"ק::**</b>
+**חו"ק::**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 83
@@ -63193,7 +63193,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/84](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/84)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּיִצְחָק עֲקֵידָא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּיִצְחָק עֲקֵידָא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 85
@@ -63201,7 +63201,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/85](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/85)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּיַעֲקֹב שְׁלֵימָא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּיַעֲקֹב שְׁלֵימָא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 86
@@ -63209,7 +63209,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/86](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/86)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן זְכוּתֵיהּ דְּיוֹסֵף צַדִּיקָא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן זְכוּתֵיהּ דְּיוֹסֵף צַדִּיקָא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 87
@@ -63217,7 +63217,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/87](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/87)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּמשֶׁה נְבִיָּא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּמשֶׁה נְבִיָּא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 88
@@ -63225,7 +63225,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/88](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/88)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּאַהֲרֹן כַּהֲנָא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּאַהֲרֹן כַּהֲנָא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 89
@@ -63233,7 +63233,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/89](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/89)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּפִינְחָס קַנָּאָה. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּפִינְחָס קַנָּאָה. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 90
@@ -63241,7 +63241,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/90](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/90)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּדָוִד מְשִׁיחָא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן קְיָמֵיהּ דְּדָוִד מְשִׁיחָא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 91
@@ -63249,7 +63249,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/91](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/91)
 
 
-**<b>רַחֲמָנָא אִדְכַּר לָן צְלוֹתֵיהּ דִּשְׁלֹמֹה מַלְכָּא. בְּדִיל וַיַּעֲבוֹר:**</b>
+**רַחֲמָנָא אִדְכַּר לָן צְלוֹתֵיהּ דִּשְׁלֹמֹה מַלְכָּא. בְּדִיל וַיַּעֲבוֹר:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 92
@@ -63257,7 +63257,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/92](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/92)
 
 
-**<b>רַחֲמָנָא תּוּב מֵרוּגְזָךְ וְלֹא נֶהֱדַּר רֵיקָם מִן קֳדָמָךְ:**</b>
+**רַחֲמָנָא תּוּב מֵרוּגְזָךְ וְלֹא נֶהֱדַּר רֵיקָם מִן קֳדָמָךְ:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 93
@@ -63297,7 +63297,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/97](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/97)
 
 
-**<b>וידוי הגדול של רבינו נסים זצ"ל:**</b>
+**וידוי הגדול של רבינו נסים זצ"ל:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 98
@@ -63385,7 +63385,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/108](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/108)
 
 
-**<b>פעם אחת: <b>שְׁמַע** יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד:</b></b>
+**פעם אחת: שְׁמַע** יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה אֶחָד:
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 109
@@ -63393,7 +63393,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/109](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/109)
 
 
-**<b>ג"פ בלחש: <b>בָּרוּךְ** שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:</b></b>
+**ג"פ בלחש: בָּרוּךְ** שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 110
@@ -63401,7 +63401,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/110](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/110)
 
 
-**<b>ז' פעמים: <b>יְהֹוָה הוּא הָאֱלֹהִים:**</b></b>
+**ז' פעמים: יְהֹוָה הוּא הָאֱלֹהִים:**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 111
@@ -63425,7 +63425,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/113](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Yom%20Kippur%20Katan/r/113)
 
 
-**<b>קדיש שלם, עלינו וק"י**</b>
+**קדיש שלם, עלינו וק"י**
 
 
 ###### Siddur Sefard, Fast Days, Yom Kippur Katan 114
@@ -63444,7 +63444,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20BaHaB/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20BaHaB/r/1)
 
 
-**<b><b>סליחות לתעניות שני וחמישי ושני**</b></b>
+**סליחות לתעניות שני וחמישי ושני**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for BaHaB 2
@@ -63487,7 +63487,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/1)
 
 
-**<b><b>סליחות לשני קמא**</b></b>
+**סליחות לשני קמא**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for First Monday 2
@@ -63511,7 +63511,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/4)
 
 
-**<b>חזן: <b>סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:</b></b>
+**חזן: סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for First Monday 5
@@ -63519,7 +63519,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/5)
 
 
-**<b>קהל: <b>וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:</b></b>
+**קהל: וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for First Monday 6
@@ -63535,7 +63535,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/7)
 
 
-**<b>שם המחבר יצחק הקטן ברבי מאיר חזק ואמץ:**</b>
+**שם המחבר יצחק הקטן ברבי מאיר חזק ואמץ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for First Monday 8
@@ -63599,7 +63599,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/15](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/15)
 
 
-**<b>סליחה מיוסד ע"פ א"ב:**</b>
+**סליחה מיוסד ע"פ א"ב:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for First Monday 16
@@ -63639,7 +63639,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/20)
 
 
-**<b>פזמון. חתום שם המחבר שמואל כהן יחי:**</b>
+**פזמון. חתום שם המחבר שמואל כהן יחי:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for First Monday 21
@@ -63775,7 +63775,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20First%20Monday/r/37)
 
 
-**<b>נפילת אפים. והוא רחום שומר ישראל**</b>
+**נפילת אפים. והוא רחום שומר ישראל**
 
 
 
@@ -63786,7 +63786,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/1)
 
 
-**<b><b>סליחות לחמישי**</b></b>
+**סליחות לחמישי**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 2
@@ -63842,7 +63842,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/8)
 
 
-**<b>חזן: <b>סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:</b></b>
+**חזן: סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 9
@@ -63850,7 +63850,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/9)
 
 
-**<b>קהל: <b>וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:</b></b>
+**קהל: וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 10
@@ -63866,7 +63866,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/11)
 
 
-**<b>סליחה מיוסד ע"פ תשר"ק ובסוף חתום שם המחבר מאיר חזק:**</b>
+**סליחה מיוסד ע"פ תשר"ק ובסוף חתום שם המחבר מאיר חזק:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 12
@@ -63874,7 +63874,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/12)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 13
@@ -63930,7 +63930,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/19)
 
 
-**<b>סליחה מיוסד ע"פ א"ב:**</b>
+**סליחה מיוסד ע"פ א"ב:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 20
@@ -63938,7 +63938,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/20)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 21
@@ -63978,7 +63978,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/25)
 
 
-**<b>פזמון שם המחבר שפטיה. ושמו חתום. שעריך. פחודים. טובותיך. יושעו. הקשיבה. ר"ת שפטיה:**</b>
+**פזמון שם המחבר שפטיה. ושמו חתום. שעריך. פחודים. טובותיך. יושעו. הקשיבה. ר"ת שפטיה:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Thursday 26
@@ -64122,7 +64122,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/43](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Thursday/r/43)
 
 
-**<b>נפילת אפים. והוא רחום שומר ישראל**</b>
+**נפילת אפים. והוא רחום שומר ישראל**
 
 
 
@@ -64133,7 +64133,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/1)
 
 
-**<b><b>סליחות לשני בתרא**</b></b>
+**סליחות לשני בתרא**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 2
@@ -64189,7 +64189,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/8)
 
 
-**<b>חזן: <b>סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:</b></b>
+**חזן: סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 9
@@ -64197,7 +64197,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/9)
 
 
-**<b>קהל: <b>וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:</b></b>
+**קהל: וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 10
@@ -64213,7 +64213,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/11)
 
 
-**<b>סליחה מיוסד ע"פ א"ב ובסוף חתום שם המחבר אמתי:**</b>
+**סליחה מיוסד ע"פ א"ב ובסוף חתום שם המחבר אמתי:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 12
@@ -64221,7 +64221,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/12)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 13
@@ -64277,7 +64277,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/19)
 
 
-**<b>מיוסד ע"פ א"ב כפול:**</b>
+**מיוסד ע"פ א"ב כפול:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 20
@@ -64285,7 +64285,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/20)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 21
@@ -64325,7 +64325,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Concluding%20Monday/r/25)
 
 
-**<b>פזמון שם המחבר בראשי תיבות אמתי:**</b>
+**פזמון שם המחבר בראשי תיבות אמתי:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Concluding Monday 26
@@ -64464,7 +64464,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/1)
 
 
-**<b><b>סליחות לעשרה בטבת**</b></b>
+**סליחות לעשרה בטבת**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 2
@@ -64520,7 +64520,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/8)
 
 
-**<b>חזן: <b>סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:</b></b>
+**חזן: סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 9
@@ -64528,7 +64528,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/9)
 
 
-**<b>קהל: <b>וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:</b></b>
+**קהל: וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 10
@@ -64544,7 +64544,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/11)
 
 
-**<b>סליחה מיוסד ע"פ א"ב ובסוף שם המחבר יוסף:**</b>
+**סליחה מיוסד ע"פ א"ב ובסוף שם המחבר יוסף:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 12
@@ -64552,7 +64552,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/12)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 13
@@ -64608,7 +64608,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/19)
 
 
-**<b>סליחה ע"פ א"ב ושם המחבר חתום אברהם בר מנחם חזק:**</b>
+**סליחה ע"פ א"ב ושם המחבר חתום אברהם בר מנחם חזק:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 20
@@ -64616,7 +64616,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/20](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/20)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 21
@@ -64656,7 +64656,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Asara%20B%27Tevet/r/25)
 
 
-**<b>פזמון שם המחבר בראשי החרוזות אברהם יצחק אפרים חזק:**</b>
+**פזמון שם המחבר בראשי החרוזות אברהם יצחק אפרים חזק:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Asara B'Tevet 26
@@ -64795,7 +64795,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/1)
 
 
-**<b><b>סליחות לתענית אסתר**</b></b>
+**סליחות לתענית אסתר**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Taanit Esther 2
@@ -64851,7 +64851,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/8)
 
 
-**<b>חזן: <b>סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:</b></b>
+**חזן: סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Taanit Esther 9
@@ -64859,7 +64859,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/9)
 
 
-**<b>קהל: <b>וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:</b></b>
+**קהל: וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Taanit Esther 10
@@ -64875,7 +64875,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/11)
 
 
-**<b>סליחה מיוסד ע"פ א"ב ובסוף חתום שם המחבר מנחם ברבי מכיר יחיה אמן ואמן:**</b>
+**סליחה מיוסד ע"פ א"ב ובסוף חתום שם המחבר מנחם ברבי מכיר יחיה אמן ואמן:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Taanit Esther 12
@@ -64931,7 +64931,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/18)
 
 
-**<b>סליחה מיוסד ע"פ א"ב ובסוף חתום שם המחבר שמעון בר יצחק:**</b>
+**סליחה מיוסד ע"פ א"ב ובסוף חתום שם המחבר שמעון בר יצחק:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Taanit Esther 19
@@ -64979,7 +64979,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Taanit%20Esther/r/24)
 
 
-**<b>פזמון מיוסד ע"פ תשר"ק ובסוף חתום שם המחבר משלם:**</b>
+**פזמון מיוסד ע"פ תשר"ק ובסוף חתום שם המחבר משלם:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Taanit Esther 25
@@ -65110,7 +65110,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/1)
 
 
-**<b><b>סליחות לכ' סיון**</b></b>
+**סליחות לכ' סיון**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 2
@@ -65166,7 +65166,7 @@ In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/8)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 9
@@ -65281,7 +65281,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/22)
 
 
-**<b>מיוסד ע"פ א"ב כפול ובסוף חתום שם המחבר שלמה הקטן חזק:**</b>
+**מיוסד ע"פ א"ב כפול ובסוף חתום שם המחבר שלמה הקטן חזק:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 23
@@ -65337,7 +65337,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/29](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/29)
 
 
-**<b>מיוסד ע"פ א"ב כל חרוז נשלם על לשון המקרא ובסוף חתום שם המחבר הילל בן יעקב חזק ואמץ אמן ואמן:**</b>
+**מיוסד ע"פ א"ב כל חרוז נשלם על לשון המקרא ובסוף חתום שם המחבר הילל בן יעקב חזק ואמץ אמן ואמן:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 30
@@ -65401,7 +65401,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/37)
 
 
-**<b>סליחה ע"פ א"ב כפול:**</b>
+**סליחה ע"פ א"ב כפול:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 38
@@ -65409,7 +65409,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/38](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/38)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**</b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 39
@@ -65449,7 +65449,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/43](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/43)
 
 
-**<b>פזמון שם המחבר בראשי תיבות אמתי:**</b>
+**פזמון שם המחבר בראשי תיבות אמתי:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 44
@@ -65489,7 +65489,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/48](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/48)
 
 
-**<b>עקדה מיוסד ע"פ א"ב ובסוף חתום שם המחבר מאיר ברבי יצחק אלעזר חזק ואמץ:**</b>
+**עקדה מיוסד ע"פ א"ב ובסוף חתום שם המחבר מאיר ברבי יצחק אלעזר חזק ואמץ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 20 Sivan 49
@@ -65617,7 +65617,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2020%20Sivan/r/64)
 
 
-**<b>נפילת אפים. והוא רחום שומר ישראל**</b>
+**נפילת אפים. והוא רחום שומר ישראל**
 
 
 
@@ -65628,7 +65628,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_El%20Maleh%20Prayer/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_El%20Maleh%20Prayer/r/1)
 
 
-**<b><b>אל מלא רחמים של כ' סיון**</b></b>
+**אל מלא רחמים של כ' סיון**
 
 
 ###### Siddur Sefard, Fast Days, El Maleh Prayer 2
@@ -65636,7 +65636,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_El%20Maleh%20Prayer/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_El%20Maleh%20Prayer/r/2)
 
 
-**<b>להרב המאור הגדול מו"ה יחיאל מיכל דק"ק נעמרוב הגדולה שנהרג על קידוש השם בשנת ת"ח לפ"ק:**</b>
+**להרב המאור הגדול מו"ה יחיאל מיכל דק"ק נעמרוב הגדולה שנהרג על קידוש השם בשנת ת"ח לפ"ק:**
 
 
 ###### Siddur Sefard, Fast Days, El Maleh Prayer 3
@@ -65644,7 +65644,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_El%20Maleh%20Prayer/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_El%20Maleh%20Prayer/r/3)
 
 
-**<b>מיוסד ע"פ א"ב:**</b>
+**מיוסד ע"פ א"ב:**
 
 
 ###### Siddur Sefard, Fast Days, El Maleh Prayer 4
@@ -65831,7 +65831,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/1)
 
 
-**<b><b>סליחות לשבעה עשר בתמוז**</b></b>
+**סליחות לשבעה עשר בתמוז**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 2
@@ -65887,7 +65887,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/8)
 
 
-**<b>חזן: <b>סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר: </b></b>
+**חזן: סְלַח** נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָ לָעָם הַזֶּה מִמִּצְרַיִם וְעַד הֵנָּה וְשָׁם נֶאֱמַר:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 9
@@ -65895,7 +65895,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/9)
 
 
-**<b>קהל: <b>וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ: </b></b>
+**קהל: וַיֹּאמֶר** יְהֹוָה סָלַחְתִּי כִּדְבָרֶךָ:
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 10
@@ -65911,7 +65911,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/11)
 
 
-**<b>סליחה מיוסד ע"פ א"ב:**</b>
+**סליחה מיוסד ע"פ א"ב:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 12
@@ -65919,7 +65919,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/12)
 
 
-**<b><b>אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:** </b></b>
+**אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 13
@@ -65975,7 +65975,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/19)
 
 
-**<b>סליחה מיוסד ע"פ א"ב ושם המחבר מנחם ברבי מכיר:**</b>
+**סליחה מיוסד ע"פ א"ב ושם המחבר מנחם ברבי מכיר:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 20
@@ -65991,7 +65991,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/21)
 
 
-**<b>אֲמָרֵר בְּבֶכִי מִפְּנֵי יָד שְׁלוּחָה בְּעִי. בְּנַאֲצִי בְּתוֹךְ בֵּיתוֹ בְּבִגְדִי וְקָבְעִי. גָּז וּבָרַח וְנָסַע עֶשֶׂר וְעָלָה לַשְּׁבִיעִי. דִּמַּנִי הִצִּיקַנִי הִסִּיקַנִי בַּחֹדֶשׁ הָרְבִיעִי: הֵבִיא מוֹעֵד בִּמְלֵאָתוֹ לִשְׁבּוֹר בַּחוּרֵי גִמּוּז. וְרִבָּה בוֹ פַעֲמַיִם בְּמִסְמוּס וּמִזְמוּז. זְבוּלוֹ כְּשָׁר שַׁאֲנַנּוֹת מְבַכּוֹת אֶת הַתַּמּוּז. חִיְּבַנִי אִיְּבַנִי אֲזַי בְּיֶרַח תַּמּוּז: טָמְנוּ פַחִים חֲמִשָּׁה בְּמִקְרָא תְּלָאוֹת מְשֻׁלָּחוֹת. יָכְלוּ לִי בְּשִׁבְעָה עָשָׂר בּוֹ בַּאֲלִיחוֹת. כִּי נוֹקַשְׁתִּי כְּכַלָּה עֲלוּבָה בְּחֻפַּת שַׁלְוָה וְהַצְלָחוֹת. לְרוֹעִי לֹא הִמְתַּנְתִּי שֵׁשׁ וְנִשְׁתַּבְּרוּ הַלֻּחוֹת: מִיָּדוֹ עָדִיתִי חֳלִי וָכֶתֶם אֶצְעָדָה וְצָמִיד. נִגָּרוֹת בְּיוֹם אַפּוֹ כְּשִׁחַתִּי דְרָכָי לְהַשְׁמִיד. סֵדֶר עֲבוֹדָתוֹ וְקַיִץ מִזְבְּחוֹ קַצְתִּי לְהַעֲמִיד. עַל כֵּן מִלִּשְׁכַּת הַטְּלָאִים בֻּטַּל הַתָּמִיד: פּוֹר הִתְפּוֹרְרָה וְנִתְפַּזְּרָה סוֹעֲרָה עֲנִיָּה. צִיָּה נִמְשְׁלָה מִבְּלִי חוֹבֵל וְנִטְרְפָה כָּאֳנִיָּה. קַחְתָּהּ בְּחַטָּאתָהּ בְּרֹאשָׁהּ וּבְכֶפֶל תַּאֲנִיָּה וַאֲנִיָּה. רִיבוּהָ צָרֶיהָ כְּהַיּוֹם וְהָבְקְעָה הָעִיר בַּשְּׁנִיָּה: שֻׁלְּחָה כִּצְבִי מֻדָּח מֵאֵין דּוֹרֵשׁ לְהַסְתִּירָה. שָׁנְנוּ לְשׁוֹנָם וּנְתָנוּהָ כְּשֶׂה צַמְרָהּ וְחֶלְבָּהּ לְהַתִּירָהּ. תִּצְעַק עַל כְּלִי חֶמְדָּה שֶׁבּוֹ נִכְתָּרָה. תַּחֲמוּד עֵינֶיהָ נֻצַּל כְּשָׂרַף אַפּוֹסְטְמוֹס הַתּוֹרָה: חֵרֵף עֲשׁוּקִים וּרְצוּצִים בַּעֲבוּר הַרְעִימָם סָכָל. יְרוּדִים בִּוְהָיָה לֶאֱכוֹל וּבְהַסְתֵּר פָּנִים מִלְּהִסְתַּכָּל. יָד הִשְׁלִים מִכְּנַף שִׁקּוּצִים נֶאֱכָל. עֵת צָרָה כְּהִתְכַּנֵּס וְהָעֲמַד צֶלֶם בְּהֵיכָל: דְּווּיִם סְגוּפִים בָּנִים הֶהָיוּ מִקֶּדֶם רִאשׁוֹנִים. סְמוּכוֹת צָרוֹתֵיהֶם זוֹ לְזוֹ כַּמָּה שָׁנִים. לוֹקִים כַּאֲשֶׁר תַּעֲשֶׂינָה הַדְּבוֹרִים וְהָעַקְרַבִּים שׁוֹנִים. הוֹגִים אָבַד שִׂבְרָם וּבָטֵל סִכּוּיָם בְּאִישׁוֹנִים: אֵל קַנָּא בְּהִתְאַפֵּק בְּמַקְנִיאֶיךָ דְּשֵׁנִים רְטוּבִים. מְחַכִּים תָּקִים עוֹמְדִים לְעוֹלָמִים. כִּנְטִיעִים מְחֻטָּבִים בַּאֲהָבִים. הָאֱמֶת וְהַשָּׁלוֹם בְּצוֹמוֹת חֲטוּבִים. נֶצַח הֱיוֹתָם לְשִׂמְחָה וּלְשָׂשׂוֹן וּלְמוֹעֲדִים טוֹבִים:**</b>
+**אֲמָרֵר בְּבֶכִי מִפְּנֵי יָד שְׁלוּחָה בְּעִי. בְּנַאֲצִי בְּתוֹךְ בֵּיתוֹ בְּבִגְדִי וְקָבְעִי. גָּז וּבָרַח וְנָסַע עֶשֶׂר וְעָלָה לַשְּׁבִיעִי. דִּמַּנִי הִצִּיקַנִי הִסִּיקַנִי בַּחֹדֶשׁ הָרְבִיעִי: הֵבִיא מוֹעֵד בִּמְלֵאָתוֹ לִשְׁבּוֹר בַּחוּרֵי גִמּוּז. וְרִבָּה בוֹ פַעֲמַיִם בְּמִסְמוּס וּמִזְמוּז. זְבוּלוֹ כְּשָׁר שַׁאֲנַנּוֹת מְבַכּוֹת אֶת הַתַּמּוּז. חִיְּבַנִי אִיְּבַנִי אֲזַי בְּיֶרַח תַּמּוּז: טָמְנוּ פַחִים חֲמִשָּׁה בְּמִקְרָא תְּלָאוֹת מְשֻׁלָּחוֹת. יָכְלוּ לִי בְּשִׁבְעָה עָשָׂר בּוֹ בַּאֲלִיחוֹת. כִּי נוֹקַשְׁתִּי כְּכַלָּה עֲלוּבָה בְּחֻפַּת שַׁלְוָה וְהַצְלָחוֹת. לְרוֹעִי לֹא הִמְתַּנְתִּי שֵׁשׁ וְנִשְׁתַּבְּרוּ הַלֻּחוֹת: מִיָּדוֹ עָדִיתִי חֳלִי וָכֶתֶם אֶצְעָדָה וְצָמִיד. נִגָּרוֹת בְּיוֹם אַפּוֹ כְּשִׁחַתִּי דְרָכָי לְהַשְׁמִיד. סֵדֶר עֲבוֹדָתוֹ וְקַיִץ מִזְבְּחוֹ קַצְתִּי לְהַעֲמִיד. עַל כֵּן מִלִּשְׁכַּת הַטְּלָאִים בֻּטַּל הַתָּמִיד: פּוֹר הִתְפּוֹרְרָה וְנִתְפַּזְּרָה סוֹעֲרָה עֲנִיָּה. צִיָּה נִמְשְׁלָה מִבְּלִי חוֹבֵל וְנִטְרְפָה כָּאֳנִיָּה. קַחְתָּהּ בְּחַטָּאתָהּ בְּרֹאשָׁהּ וּבְכֶפֶל תַּאֲנִיָּה וַאֲנִיָּה. רִיבוּהָ צָרֶיהָ כְּהַיּוֹם וְהָבְקְעָה הָעִיר בַּשְּׁנִיָּה: שֻׁלְּחָה כִּצְבִי מֻדָּח מֵאֵין דּוֹרֵשׁ לְהַסְתִּירָה. שָׁנְנוּ לְשׁוֹנָם וּנְתָנוּהָ כְּשֶׂה צַמְרָהּ וְחֶלְבָּהּ לְהַתִּירָהּ. תִּצְעַק עַל כְּלִי חֶמְדָּה שֶׁבּוֹ נִכְתָּרָה. תַּחֲמוּד עֵינֶיהָ נֻצַּל כְּשָׂרַף אַפּוֹסְטְמוֹס הַתּוֹרָה: חֵרֵף עֲשׁוּקִים וּרְצוּצִים בַּעֲבוּר הַרְעִימָם סָכָל. יְרוּדִים בִּוְהָיָה לֶאֱכוֹל וּבְהַסְתֵּר פָּנִים מִלְּהִסְתַּכָּל. יָד הִשְׁלִים מִכְּנַף שִׁקּוּצִים נֶאֱכָל. עֵת צָרָה כְּהִתְכַּנֵּס וְהָעֲמַד צֶלֶם בְּהֵיכָל: דְּווּיִם סְגוּפִים בָּנִים הֶהָיוּ מִקֶּדֶם רִאשׁוֹנִים. סְמוּכוֹת צָרוֹתֵיהֶם זוֹ לְזוֹ כַּמָּה שָׁנִים. לוֹקִים כַּאֲשֶׁר תַּעֲשֶׂינָה הַדְּבוֹרִים וְהָעַקְרַבִּים שׁוֹנִים. הוֹגִים אָבַד שִׂבְרָם וּבָטֵל סִכּוּיָם בְּאִישׁוֹנִים: אֵל קַנָּא בְּהִתְאַפֵּק בְּמַקְנִיאֶיךָ דְּשֵׁנִים רְטוּבִים. מְחַכִּים תָּקִים עוֹמְדִים לְעוֹלָמִים. כִּנְטִיעִים מְחֻטָּבִים בַּאֲהָבִים. הָאֱמֶת וְהַשָּׁלוֹם בְּצוֹמוֹת חֲטוּבִים. נֶצַח הֱיוֹתָם לְשִׂמְחָה וּלְשָׂשׂוֹן וּלְמוֹעֲדִים טוֹבִים:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 22
@@ -66023,7 +66023,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%2017%20Tamuz/r/25)
 
 
-**<b>פזמון שם המחבר שלמה (ומיוסד במשקל יתד ושני תנועות ויתד ושני תנועות):**</b>
+**פזמון שם המחבר שלמה (ומיוסד במשקל יתד ושני תנועות ויתד ושני תנועות):**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for 17 Tamuz 26
@@ -66154,7 +66154,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Childrens%27%20Illness/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Childrens%27%20Illness/r/1)
 
 
-**<b><b>סליחות לתחלואי ילדים ר"ל**</b></b>
+**סליחות לתחלואי ילדים ר"ל**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Childrens' Illness 2
@@ -66178,7 +66178,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Childrens%27%20Illness/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Fast%20Days,_Selichot%20for%20Childrens%27%20Illness/r/4)
 
 
-**<b>יש שמוסיפים את זה רק בתענית אסתר:**</b>
+**יש שמוסיפים את זה רק בתענית אסתר:**
 
 
 ###### Siddur Sefard, Fast Days, Selichot for Childrens' Illness 5
@@ -67458,7 +67458,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/1)
 
 
-**<b><b>סדר ברכת כהנים**</b></b>
+**סדר ברכת כהנים**
 
 
 ###### Siddur Sefard, Priestly Blessing 2
@@ -67466,7 +67466,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/2)
 
 
-**<b>לפני נשיאת כפים אומרים הכהנים והצבור בלחש:**</b>
+**לפני נשיאת כפים אומרים הכהנים והצבור בלחש:**
 
 
 ###### Siddur Sefard, Priestly Blessing 3
@@ -67482,7 +67482,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/4)
 
 
-**<b>החזן בלחש: <b>אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ, בָּרְכֵנוּ בַּבְּרָכָה הַמְשֻׁלֶּשֶׁת בַּתּוֹרָה הַכְּתוּבָה עַל יְדֵי מֹשֶׁה עַבְדֶּךָ, הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו:</b></b>
+**החזן בלחש: אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ, בָּרְכֵנוּ בַּבְּרָכָה הַמְשֻׁלֶּשֶׁת בַּתּוֹרָה הַכְּתוּבָה עַל יְדֵי מֹשֶׁה עַבְדֶּךָ, הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו:
 
 
 ###### Siddur Sefard, Priestly Blessing 5
@@ -67490,7 +67490,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/5)
 
 
-**<b><b>(החזן אומר בקול רם:)** **כֹּהֲנִים:** **(והקהל עונים:)** **עַם קְדוֹשֶׁיךָ, כָּאָמוּר:**</b></b>
+**(החזן אומר בקול רם:) כֹּהֲנִים: (והקהל עונים:) עַם קְדוֹשֶׁיךָ, כָּאָמוּר:**
 
 
 ###### Siddur Sefard, Priestly Blessing 6
@@ -67530,7 +67530,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/10](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/10)
 
 
-**<b><b>הצבור אומרים רבש"ע בשעה שהכהנים מזמרים בוישמרך ויחנך שלום אבל המקרא אפילו אינו ש"ץ לא יאמר הרבש"ע מפני הטירוף:**</b></b>
+**הצבור אומרים רבש"ע בשעה שהכהנים מזמרים בוישמרך ויחנך שלום אבל המקרא אפילו אינו ש"ץ לא יאמר הרבש"ע מפני הטירוף:**
 
 
 ###### Siddur Sefard, Priestly Blessing 11
@@ -67538,7 +67538,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/11)
 
 
-**<b><b>מאן דחזי חלמא ולא ידע מאי חזי ליקום קמי כהני בעידן דפרסי ידייהו ולימא רבש"ע ולסיים בהדי כהני דלעני צבורא אמן, ואי לא סיימו עדיין לימא אדיר וכו':**</b></b>
+**מאן דחזי חלמא ולא ידע מאי חזי ליקום קמי כהני בעידן דפרסי ידייהו ולימא רבש"ע ולסיים בהדי כהני דלעני צבורא אמן, ואי לא סיימו עדיין לימא אדיר וכו':**
 
 
 ###### Siddur Sefard, Priestly Blessing 12
@@ -67546,7 +67546,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/12)
 
 
-**<b><b>רִבּוֹנוֹ** שֶׁל עוֹלָם, אֲנִי שֶׁלָּךְ וַחֲלוֹמוֹתַי שֶׁלָּךְ, חֲלוֹם חָלַמְתִּי וְאֵינִי יוֹדֵעַ מַה הוּא. יְהִי רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁיִּהְיוּ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה, בֵּין שֶׁחָלַמְתִּי עַל עַצְמִי וּבֵין שֶׁחָלַמְתִּי עַל אֲחֵרִים, וּבֵין שֶׁחָלמוּ אֲחֵרִים עָלַי, אִם טוֹבִים הֵם חַזְּקֵם וְאַמְּצֵם, וְיִתְקַיְּמוּ בִי וּבָהֶם כַּחֲלוֹמוֹתָיו שֶׁל יוֹסֵף הַצַּדִּיק, וְאִם צְרִיכִים רְפוּאָה רְפָאֵם כְּחִזְקִיָּהוּ מֶלֶךְ יְהוּדָה מֵחָלְיוֹ, וּכְמִרְיָם הַנְּבִיאָה מִצָּרַעְתָּהּ, וּכְנַעֲמָן מִצָּרַעְתּוֹ, וּכְמֵי מָרָה עַל יְדֵי מֹשֶׁה רַבֵּנוּ, וּכְמֵי יְרִיחוֹ עַל יְדֵי אֱלִישָׂע. וּכְשֵׁם שֶׁהָפַכְתָּ אֶת קִלְלַת בִּלְעָם הָרָשָׂע מִקְּלָלָה לִבְרָכָה כֵּן תַּהֲפוֹךְ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה וְתִשְמְרֵנִי וּתְחָנֵּנֵי וְתִרְצֵנִי: אמן.</b></b>
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, אֲנִי שֶׁלָּךְ וַחֲלוֹמוֹתַי שֶׁלָּךְ, חֲלוֹם חָלַמְתִּי וְאֵינִי יוֹדֵעַ מַה הוּא. יְהִי רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁיִּהְיוּ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה, בֵּין שֶׁחָלַמְתִּי עַל עַצְמִי וּבֵין שֶׁחָלַמְתִּי עַל אֲחֵרִים, וּבֵין שֶׁחָלמוּ אֲחֵרִים עָלַי, אִם טוֹבִים הֵם חַזְּקֵם וְאַמְּצֵם, וְיִתְקַיְּמוּ בִי וּבָהֶם כַּחֲלוֹמוֹתָיו שֶׁל יוֹסֵף הַצַּדִּיק, וְאִם צְרִיכִים רְפוּאָה רְפָאֵם כְּחִזְקִיָּהוּ מֶלֶךְ יְהוּדָה מֵחָלְיוֹ, וּכְמִרְיָם הַנְּבִיאָה מִצָּרַעְתָּהּ, וּכְנַעֲמָן מִצָּרַעְתּוֹ, וּכְמֵי מָרָה עַל יְדֵי מֹשֶׁה רַבֵּנוּ, וּכְמֵי יְרִיחוֹ עַל יְדֵי אֱלִישָׂע. וּכְשֵׁם שֶׁהָפַכְתָּ אֶת קִלְלַת בִּלְעָם הָרָשָׂע מִקְּלָלָה לִבְרָכָה כֵּן תַּהֲפוֹךְ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה וְתִשְמְרֵנִי וּתְחָנֵּנֵי וְתִרְצֵנִי: אמן.
 
 
 ###### Siddur Sefard, Priestly Blessing 13
@@ -67594,7 +67594,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/18)
 
 
-**<b>	חָנֵּנִי אֱלֹהִים כְּחַסְדֶּךָ כְּרוֹב רַחֲמֶיךָ מְחֵה פְשָׁעָי:**</b>
+**חָנֵּנִי אֱלֹהִים כְּחַסְדֶּךָ כְּרוֹב רַחֲמֶיךָ מְחֵה פְשָׁעָי:**
 
 
 ###### Siddur Sefard, Priestly Blessing 19
@@ -67602,7 +67602,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/19)
 
 
-**<b><b>רִבּוֹנוֹ** שֶׁל עוֹלָם, אֲנִי שֶׁלָּךְ וַחֲלוֹמוֹתַי שֶׁלָּךְ, חֲלוֹם חָלַמְתִּי וְאֵינִי יוֹדֵעַ מַה הוּא. יְהִי רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁיִּהְיוּ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה, בֵּין שֶׁחָלַמְתִּי עַל עַצְמִי וּבֵין שֶׁחָלַמְתִּי עַל אֲחֵרִים, וּבֵין שֶׁחָלְמוּ אֲחֵרִים עָלַי, אִם טוֹבִים הֵם חַזְּקֵם וְאַמְּצֵם, וְיִתְקַיְּמוּ בִי וּבָהֶם כַּחֲלוֹמוֹתָיו שֶׁל יוֹסֵף הַצַּדִּיק, וְאִם צְרִיכִים רְפוּאָה רְפָאֵם כְּחִזְקִיָּהוּ מֶלֶךְ יְהוּדָה מֵחָלְיוֹ, וּכְמִרְיָם הַנְּבִיאָה מִצָּרַעְתָּהּ, וּכְנַעֲמָן מִצָּרַעְתּוֹ, וּכְמֵי מָרָה עַל יְדֵי מֹשֶׁה רַבֵּנוּ, וּכְמֵי יְרִיחוֹ עַל יְדֵי אֱלִישָׁע. וּכְשֵׁם שֶׁהָפַכְתָּ אֶת קִלְלַת בִּלְעָם הָרָשָׁע מִקְּלָלָה לִבְרָכָה כֵּן תַּהֲפוֹךְ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה וְתִשְׁמְרֵנִי וּתְחָנֵּנֵי וְתִרְצֵנִי: אמן.</b></b>
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, אֲנִי שֶׁלָּךְ וַחֲלוֹמוֹתַי שֶׁלָּךְ, חֲלוֹם חָלַמְתִּי וְאֵינִי יוֹדֵעַ מַה הוּא. יְהִי רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁיִּהְיוּ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה, בֵּין שֶׁחָלַמְתִּי עַל עַצְמִי וּבֵין שֶׁחָלַמְתִּי עַל אֲחֵרִים, וּבֵין שֶׁחָלְמוּ אֲחֵרִים עָלַי, אִם טוֹבִים הֵם חַזְּקֵם וְאַמְּצֵם, וְיִתְקַיְּמוּ בִי וּבָהֶם כַּחֲלוֹמוֹתָיו שֶׁל יוֹסֵף הַצַּדִּיק, וְאִם צְרִיכִים רְפוּאָה רְפָאֵם כְּחִזְקִיָּהוּ מֶלֶךְ יְהוּדָה מֵחָלְיוֹ, וּכְמִרְיָם הַנְּבִיאָה מִצָּרַעְתָּהּ, וּכְנַעֲמָן מִצָּרַעְתּוֹ, וּכְמֵי מָרָה עַל יְדֵי מֹשֶׁה רַבֵּנוּ, וּכְמֵי יְרִיחוֹ עַל יְדֵי אֱלִישָׁע. וּכְשֵׁם שֶׁהָפַכְתָּ אֶת קִלְלַת בִּלְעָם הָרָשָׁע מִקְּלָלָה לִבְרָכָה כֵּן תַּהֲפוֹךְ כָּל חֲלוֹמוֹתַי עָלַי וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה וְתִשְׁמְרֵנִי וּתְחָנֵּנֵי וְתִרְצֵנִי: אמן.
 
 
 ###### Siddur Sefard, Priestly Blessing 20
@@ -67666,7 +67666,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/27)
 
 
-**<b><b>כתוב בשערי ציון שלא יאמר אצל שלום רבונו של עולם רק יאמר זה:**</b></b>
+**כתוב בשערי ציון שלא יאמר אצל שלום רבונו של עולם רק יאמר זה:**
 
 
 ###### Siddur Sefard, Priestly Blessing 28
@@ -67674,7 +67674,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Priestly%20Blessing/r/28)
 
 
-**<b><b>יְהִי** רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁתַּעֲשֶׁה לְמַעַן קְדֻשַּׂת חֲסָדֶיך וְגֹדֶל רַחֲמֶיךָ הַפְּשׂוּטִים וּלְמַעַן טָהֳרַת שִׂמְךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, בֶּן עֶשְׂרִים וּשְׁתַּיִם אוֹתִיּוֹת הַיּוֹצְאִים מֵהַפְּסוּקִים שֶׁל בִּרְכַּת כֹּהֲנִים (אנקת"ם פסת"ם פספסי"ם דיונסי"ם) הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו עַם קְדוֹשֶׁיךָ, שֶׁתִּהְיֶה קָרוֹב לִי בְּקָרְאִי לְךְ, וְתִשְׁמַע תְּפִלָּתִי נַאֲקָתִי וְאֶנְקָתִי תָּמִיד, כְּמוֹ שֶׁשָּׁמַעְתָּ אֶנְקַת יַעֲקֹב תְּמִימֶךָ הַנִּקְרָא אִישׁ תָּם, וְתִתֶּן לִי וּלְכָל נַפְשׁוֹת בֵּיתִי מְזוֹנוֹתֵינוּ וּפַרְנָסָתֵנוּ בְּרֶוַח וְלֹא בְצִמְצוּם, בְּהֶתֶּר וְלֹא בְאִסּוּר, בְּנַחַת וְלֹא בְצַעַר, מִתַּחַת יָדְךָ הָרְחָבָה, כְּשֵׁם שֶׁנָתַתָּ פִּסַּת לֶחֶם לֶאֱכוֹל וּבֶגֶד לִלְבּוֹשׁ לְיַעֲקֹב אָבִינוּ הַנִּקְרָא אִישׁ תָּם, וְתִתְּנֵנוּ לְאַהֲבָה לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאֵינוּ, וְיִהְיוּ דְבָרַי נִשְׁמָעִים לַעֲבוֹדָתֶך, כְּשֵׁם שֶׁנָּתַתָּ אֶת יוֹסֵף צַדִּיקֶךָ בְּשָׁעָה שֶׁהִלְבִּישׁוֹ אָבִיו כְּתוֹנֶת פַּסִּים לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאָיו, וְתַעֲשֶׂה עִמִּי נִפְלָאוֹת וְנִסִּים וּלְטוֹבָה אוֹת, וְתַצְלִיחֵנִי בִּדְרָכַי, וְתֵן בְּלִבִּי בִּינָה לְהָבִין וּלְהַשְׂכִּיל וּלְקַיֵּם אֶת כָּל דִּבְרֵי תַלְמוּד תּוֹרָתֶךָ וְסוֹדוֹתֶיהָ, וְתַצִּילֵנִי מִשְּׁגִיאוֹת, וּתְטַהֵר רַעְיוֹנַי וְלִבִּי לַעֲבוֹדָתֶךָ וּלְיִרְאָתֶךָ וְתַאֲרִיךְ יָמַי (נשוי אומר וִימֵי אִשְׂתִּי וּבָנַי וּבְנוֹתַי) (ואם יש לו אב ואם יאמר וִימֵי אָבִי וְאִמִּי) בְּטוֹב וּבִנְעִימוֹת בְּרוֹב עוֹז וְשָׁלוֹם אָמֵן סֶלָה:</b></b>**<b>**</b>
+**יְהִי** רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁתַּעֲשֶׁה לְמַעַן קְדֻשַּׂת חֲסָדֶיך וְגֹדֶל רַחֲמֶיךָ הַפְּשׂוּטִים וּלְמַעַן טָהֳרַת שִׂמְךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, בֶּן עֶשְׂרִים וּשְׁתַּיִם אוֹתִיּוֹת הַיּוֹצְאִים מֵהַפְּסוּקִים שֶׁל בִּרְכַּת כֹּהֲנִים (אנקת"ם פסת"ם פספסי"ם דיונסי"ם) הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו עַם קְדוֹשֶׁיךָ, שֶׁתִּהְיֶה קָרוֹב לִי בְּקָרְאִי לְךְ, וְתִשְׁמַע תְּפִלָּתִי נַאֲקָתִי וְאֶנְקָתִי תָּמִיד, כְּמוֹ שֶׁשָּׁמַעְתָּ אֶנְקַת יַעֲקֹב תְּמִימֶךָ הַנִּקְרָא אִישׁ תָּם, וְתִתֶּן לִי וּלְכָל נַפְשׁוֹת בֵּיתִי מְזוֹנוֹתֵינוּ וּפַרְנָסָתֵנוּ בְּרֶוַח וְלֹא בְצִמְצוּם, בְּהֶתֶּר וְלֹא בְאִסּוּר, בְּנַחַת וְלֹא בְצַעַר, מִתַּחַת יָדְךָ הָרְחָבָה, כְּשֵׁם שֶׁנָתַתָּ פִּסַּת לֶחֶם לֶאֱכוֹל וּבֶגֶד לִלְבּוֹשׁ לְיַעֲקֹב אָבִינוּ הַנִּקְרָא אִישׁ תָּם, וְתִתְּנֵנוּ לְאַהֲבָה לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאֵינוּ, וְיִהְיוּ דְבָרַי נִשְׁמָעִים לַעֲבוֹדָתֶך, כְּשֵׁם שֶׁנָּתַתָּ אֶת יוֹסֵף צַדִּיקֶךָ בְּשָׁעָה שֶׁהִלְבִּישׁוֹ אָבִיו כְּתוֹנֶת פַּסִּים לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רוֹאָיו, וְתַעֲשֶׂה עִמִּי נִפְלָאוֹת וְנִסִּים וּלְטוֹבָה אוֹת, וְתַצְלִיחֵנִי בִּדְרָכַי, וְתֵן בְּלִבִּי בִּינָה לְהָבִין וּלְהַשְׂכִּיל וּלְקַיֵּם אֶת כָּל דִּבְרֵי תַלְמוּד תּוֹרָתֶךָ וְסוֹדוֹתֶיהָ, וְתַצִּילֵנִי מִשְּׁגִיאוֹת, וּתְטַהֵר רַעְיוֹנַי וְלִבִּי לַעֲבוֹדָתֶךָ וּלְיִרְאָתֶךָ וְתַאֲרִיךְ יָמַי (נשוי אומר וִימֵי אִשְׂתִּי וּבָנַי וּבְנוֹתַי) (ואם יש לו אב ואם יאמר וִימֵי אָבִי וְאִמִּי) בְּטוֹב וּבִנְעִימוֹת בְּרוֹב עוֹז וְשָׁלוֹם אָמֵן סֶלָה:
 
 
 
@@ -67688,7 +67688,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/1)
 
 
-**<b><b>תפילות וסגולות שונות**</b></b>
+**תפילות וסגולות שונות**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Formula Against Evil Eye 2
@@ -67696,7 +67696,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/2)
 
 
-**<b><b>לחש לעין הרע**</b></b>
+**לחש לעין הרע**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Formula Against Evil Eye 3
@@ -67704,7 +67704,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/3)
 
 
-**<b>לחש לעין הרע בדוק ומנוסה מספר עבודת הקודש להחיד"א זיע"א:**</b>
+**לחש לעין הרע בדוק ומנוסה מספר עבודת הקודש להחיד"א זיע"א:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Formula Against Evil Eye 4
@@ -67728,7 +67728,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/6)
 
 
-**<b><b>(ג"פ)** **אַתָּה** סֵתֶר לִי מִצַּר תִּצְרֵנִי רָנֵי פַלֵּט תְּסוֹבְבֵנִי סֶלָה:</b></b>
+**(ג"פ) אַתָּה** סֵתֶר לִי מִצַּר תִּצְרֵנִי רָנֵי פַלֵּט תְּסוֹבְבֵנִי סֶלָה:
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Formula Against Evil Eye 7
@@ -67736,7 +67736,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/7)
 
 
-**<b><b>(ג"פ)** **סֶלָה** תְּסוֹבְבֵנִי פַלֵּט רָנֵי תִּצְּרֵנִי מִצַּר לִי סֵתֶר אַתָּה:</b></b>
+**(ג"פ) סֶלָה** תְּסוֹבְבֵנִי פַלֵּט רָנֵי תִּצְּרֵנִי מִצַּר לִי סֵתֶר אַתָּה:
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Formula Against Evil Eye 8
@@ -67744,7 +67744,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Formula%20Against%20Evil%20Eye/r/8)
 
 
-**<b>כל זה יאמר ג' פעמים:**</b>
+**כל זה יאמר ג' פעמים:**
 
 
 
@@ -67755,7 +67755,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Letter%20of%20Ramban/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Letter%20of%20Ramban/r/1)
 
 
-**<b><b>אגרת הרמב"ן**</b></b>
+**אגרת הרמב"ן**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Letter of Ramban 2
@@ -67763,7 +67763,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Letter%20of%20Ramban/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Letter%20of%20Ramban/r/2)
 
 
-**<b>האגרת הזאת שלח הרמב"ן ז"ל מעירו לקטולניא לבנו על הענוה וצוה בו שיקראנה פעם אחת בשבוע וילמדו גם אחרים עמו ויהיה רגיל בו בעל פה כדי לחנכם בילדותם ביראת שמים. ובישר לו שביום שיקרא אגרת זה שיענוהו מן השמים כל מה שישאל. וכל מי שירגיל לאומרו בודאי יהא ניצול מכל צרה ומובטח לו שהוא בן עולם הבא**</b>
+**האגרת הזאת שלח הרמב"ן ז"ל מעירו לקטולניא לבנו על הענוה וצוה בו שיקראנה פעם אחת בשבוע וילמדו גם אחרים עמו ויהיה רגיל בו בעל פה כדי לחנכם בילדותם ביראת שמים. ובישר לו שביום שיקרא אגרת זה שיענוהו מן השמים כל מה שישאל. וכל מי שירגיל לאומרו בודאי יהא ניצול מכל צרה ומובטח לו שהוא בן עולם הבא**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Letter of Ramban 3
@@ -67771,7 +67771,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Letter%20of%20Ramban/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Letter%20of%20Ramban/r/3)
 
 
-**<b>מספר מעולפת ספירים:**</b>
+**מספר מעולפת ספירים:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Letter of Ramban 4
@@ -67790,7 +67790,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/1)
 
 
-**<b><b>תפילת השל"ה הקדוש**</b></b>
+**תפילת השל"ה הקדוש**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Prayer of the Shelah 2
@@ -67798,7 +67798,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/2)
 
 
-**<b>תפלה מספר של"ה הקדוש לכל עת, ובפרט לער"ח סיון המוכתר בכתר של תורה, להתפלל על עצמו ועל צאצאיו לילך בדרכי ישרים לחינוך הילדים ולזווגיהם בבנין בתים של תורה וקדושה. (ספר שני לוחות הברית מסכת תמיד פרק נר מצוה) **</b>
+**תפלה מספר של"ה הקדוש לכל עת, ובפרט לער"ח סיון המוכתר בכתר של תורה, להתפלל על עצמו ועל צאצאיו לילך בדרכי ישרים לחינוך הילדים ולזווגיהם בבנין בתים של תורה וקדושה. (ספר שני לוחות הברית מסכת תמיד פרק נר מצוה)**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Prayer of the Shelah 3
@@ -67806,7 +67806,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/3)
 
 
-**<b><b>חל** עלינו חובת התפלה ובקשה להשם יתברך בכל צרכינו, כי הכל מאיתו יתברך, על כן בכל מה שיצטרך האדם בכל עת ובכל שעה, ירגיל על לשונו תפלה קצרה להשליך על ה' יהבו. ובעת הפעולה יאמר בכל צרכיו לשם יחוד קודשא בריך הוא ושכינתיה, רבון העולמים הצליח דרכי כי מאתך הכל וכו'. וביותר צריך זירוז להתפלל שיהיה לו זרע כשר עד עולם, ואגב כל צרכיהם וזיווגם, מה' יצא הדבר. ולבי אומר שעת רצון לתפלה זו בערב ראש חודש סיון, הוא החודש שבו נתנה התורה, ואז נקראים בנים לה' אלקינו. וראוי לישב בתענית ביום ההוא הוא ואשתו, ויתעוררו בתשובה ויתקנו כל ענייני הבית איסור והיתר וטומאה וטהרה וכל העניינים, ויתנו צדקה לעניים הגונים. ואם אפשר לבעל להתענות אז הפסקה מה טוב ומה נעים, ועל כל פנים יהיה תענית גמור ככל דיני תענית צבור.</b></b>
+**חל** עלינו חובת התפלה ובקשה להשם יתברך בכל צרכינו, כי הכל מאיתו יתברך, על כן בכל מה שיצטרך האדם בכל עת ובכל שעה, ירגיל על לשונו תפלה קצרה להשליך על ה' יהבו. ובעת הפעולה יאמר בכל צרכיו לשם יחוד קודשא בריך הוא ושכינתיה, רבון העולמים הצליח דרכי כי מאתך הכל וכו'. וביותר צריך זירוז להתפלל שיהיה לו זרע כשר עד עולם, ואגב כל צרכיהם וזיווגם, מה' יצא הדבר. ולבי אומר שעת רצון לתפלה זו בערב ראש חודש סיון, הוא החודש שבו נתנה התורה, ואז נקראים בנים לה' אלקינו. וראוי לישב בתענית ביום ההוא הוא ואשתו, ויתעוררו בתשובה ויתקנו כל ענייני הבית איסור והיתר וטומאה וטהרה וכל העניינים, ויתנו צדקה לעניים הגונים. ואם אפשר לבעל להתענות אז הפסקה מה טוב ומה נעים, ועל כל פנים יהיה תענית גמור ככל דיני תענית צבור.
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Prayer of the Shelah 4
@@ -67814,7 +67814,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/4](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/4)
 
 
-**<b>נוהגים לומר לפני כן עשרה פרקי תהילים שהשל"ה תיקן לאומרם בכל יום: עט, פ, קלז, כה, נא, צ, פט, צח, קז, צו.**</b>
+**נוהגים לומר לפני כן עשרה פרקי תהילים שהשל"ה תיקן לאומרם בכל יום: עט, פ, קלז, כה, נא, צ, פט, צח, קז, צו.**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Prayer of the Shelah 5
@@ -67822,7 +67822,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/5](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20of%20the%20Shelah/r/5)
 
 
-**<b>ויש נוהגים אח"כ לקרוא אותיות קר"ע שט"ן מפרק קיט. ואחר כך אומרים את התפילה על הילדים:**</b>
+**ויש נוהגים אח"כ לקרוא אותיות קר"ע שט"ן מפרק קיט. ואחר כך אומרים את התפילה על הילדים:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Prayer of the Shelah 6
@@ -67897,7 +67897,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/1)
 
 
-**<b><b>פרשת המן שמו"ת ליום שלישי פרשת בשלח**</b></b>
+**פרשת המן שמו"ת ליום שלישי פרשת בשלח**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 2
@@ -67905,7 +67905,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/2)
 
 
-**<b>סגולה מהרה"ק ר' מנחם מנדל מרימנוב זי"א לומר ביום ג' דפרשת בשלח פרשת המן שנים מקרא ואחד תרגום:**</b>
+**סגולה מהרה"ק ר' מנחם מנדל מרימנוב זי"א לומר ביום ג' דפרשת בשלח פרשת המן שנים מקרא ואחד תרגום:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 3
@@ -67913,7 +67913,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/3](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/3)
 
 
-**<b> <b>יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ שֶׁתַּזְמִין פַּרְנָסָה לְכָל עַמְּךָ בֵּית יִשְׂרָאֵל וּפַרְנָסָתִי וּפַרְנָסַת אַנְשֵׁי בֵיתִי בִּכְלָלָם. בְּנַחַת וְלֹא בְּצַעַר בְּכָבוֹד וְלֹא בְּבִזּוּי בְּהֶתֵּר וְלֹא בְּאִסּוּר כְּדֵי שֶׁנּוּכַל לַעֲבוֹד עֲבוֹדָתֶךָ וְלִלְמוֹד תּוֹרָתֶךָ כְּמוֹ שֶׁזַנְתָּ לַאֲבוֹתֵינוּ מָן בַּמִּדְבָּר בְּאֶרֶץ צִיָּה וַעֲרָבָה: </b></b>
+**יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ שֶׁתַּזְמִין פַּרְנָסָה לְכָל עַמְּךָ בֵּית יִשְׂרָאֵל וּפַרְנָסָתִי וּפַרְנָסַת אַנְשֵׁי בֵיתִי בִּכְלָלָם. בְּנַחַת וְלֹא בְּצַעַר בְּכָבוֹד וְלֹא בְּבִזּוּי בְּהֶתֵּר וְלֹא בְּאִסּוּר כְּדֵי שֶׁנּוּכַל לַעֲבוֹד עֲבוֹדָתֶךָ וְלִלְמוֹד תּוֹרָתֶךָ כְּמוֹ שֶׁזַנְתָּ לַאֲבוֹתֵינוּ מָן בַּמִּדְבָּר בְּאֶרֶץ צִיָּה וַעֲרָבָה:
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 4
@@ -67937,7 +67937,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/6](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/6)
 
 
-**<b>וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן הַשָּׁמָיִם וְיָצָא הָעָם וְלָקְטוּ דְּבַר יוֹם בְּיוֹמוֹ לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם לֹא:**</b>
+**וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה הִנְנִי מַמְטִיר לָכֶם לֶחֶם מִן הַשָּׁמָיִם וְיָצָא הָעָם וְלָקְטוּ דְּבַר יוֹם בְּיוֹמוֹ לְמַעַן אֲנַסֶּנּוּ הֲיֵלֵךְ בְּתוֹרָתִי אִם לֹא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 7
@@ -67945,7 +67945,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/7)
 
 
-**<b>וַאֲמַר יְיָ לְמשֶׁה הָא אֲנָא מָחֵית לְכוֹן לַחְמָא מִן שְׁמַיָא וְיִפְקוּן עַמָא וְיִלְקְטוּן פִּתְגַם יוֹם בְּיוֹמֵהּ בְּדִיל דַאֲנַסִנוּן הַיְהָכוּן בְּאוֹרַיְתִי אִם לָא:**</b>
+**וַאֲמַר יְיָ לְמשֶׁה הָא אֲנָא מָחֵית לְכוֹן לַחְמָא מִן שְׁמַיָא וְיִפְקוּן עַמָא וְיִלְקְטוּן פִּתְגַם יוֹם בְּיוֹמֵהּ בְּדִיל דַאֲנַסִנוּן הַיְהָכוּן בְּאוֹרַיְתִי אִם לָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 8
@@ -67961,7 +67961,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/9)
 
 
-**<b>וְהָיָה בַּיּוֹם הַשִּׁשִּׁי וְהֵכִינוּ אֵת אֲשֶׁר יָבִיאוּ וְהָיָה מִשְׁנֶה עַל אֲשֶׁר יִלְקְטוּ יוֹם יוֹם:**</b>
+**וְהָיָה בַּיּוֹם הַשִּׁשִּׁי וְהֵכִינוּ אֵת אֲשֶׁר יָבִיאוּ וְהָיָה מִשְׁנֶה עַל אֲשֶׁר יִלְקְטוּ יוֹם יוֹם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 10
@@ -67969,7 +67969,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/10](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/10)
 
 
-**<b>וִיהֵי בְּיוֹמָא שְׁתִיתָאָה וִיתַקְנוּן יָת דְיַיְתוּן וִיהֵי עַל חַד תְּרֵין עַל דְיִלְקְטוּן יוֹם יוֹם:**</b>
+**וִיהֵי בְּיוֹמָא שְׁתִיתָאָה וִיתַקְנוּן יָת דְיַיְתוּן וִיהֵי עַל חַד תְּרֵין עַל דְיִלְקְטוּן יוֹם יוֹם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 11
@@ -67985,7 +67985,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/12)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה וְאַהֲרֹן אֶל כָּל בְּנֵי יִשְׂרָאֵל עֶרֶב וִידַעְתֶּם כִּי יְהֹוָה הוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרָיִם:**</b>
+**וַיֹּאמֶר מֹשֶׁה וְאַהֲרֹן אֶל כָּל בְּנֵי יִשְׂרָאֵל עֶרֶב וִידַעְתֶּם כִּי יְהֹוָה הוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרָיִם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 13
@@ -67993,7 +67993,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/13)
 
 
-**<b>וַאֲמַר משֶׁה וְאַהֲרֹן לְכָל בְּנֵי יִשְׂרָאֵל בְּרַמְשָׁא וְתִדְעוּן אֲרֵי יְיָ אַפֵּיק יָתְכוֹן מֵאַרְעָא דְמִצְרָיִם:**</b>
+**וַאֲמַר משֶׁה וְאַהֲרֹן לְכָל בְּנֵי יִשְׂרָאֵל בְּרַמְשָׁא וְתִדְעוּן אֲרֵי יְיָ אַפֵּיק יָתְכוֹן מֵאַרְעָא דְמִצְרָיִם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 14
@@ -68009,7 +68009,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/15](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/15)
 
 
-**<b>וּבֹקֶר וּרְאִיתֶם אֶת כְּבוֹד יְהֹוָה בְּשָׁמְעוֹ אֶת תְּלֻנֹּתֵיכֶם עַל יְהֹוָה וְנַחְנוּ מָה כִּי (תלונו) תַלִּינוּ עָלֵינוּ:**</b>
+**וּבֹקֶר וּרְאִיתֶם אֶת כְּבוֹד יְהֹוָה בְּשָׁמְעוֹ אֶת תְּלֻנֹּתֵיכֶם עַל יְהֹוָה וְנַחְנוּ מָה כִּי (תלונו) תַלִּינוּ עָלֵינוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 16
@@ -68017,7 +68017,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/16](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/16)
 
 
-**<b> וּבְצַפְרָא וְתֶחֱזוּן יָת יְקָרָא דַיְיָ כַּד שְׁמִיעַ (קֳדָמוֹהִי) יָת תֻּרְעֲמוּתְכוֹן עַל מֵימְרָא דַיְיָ וְנַחְנָא מָא אֲרֵי אַתְרַעַמְתּוּן עֲלָנָא:**</b>
+**וּבְצַפְרָא וְתֶחֱזוּן יָת יְקָרָא דַיְיָ כַּד שְׁמִיעַ (קֳדָמוֹהִי) יָת תֻּרְעֲמוּתְכוֹן עַל מֵימְרָא דַיְיָ וְנַחְנָא מָא אֲרֵי אַתְרַעַמְתּוּן עֲלָנָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 17
@@ -68033,7 +68033,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/18](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/18)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה בְּתֵת יְהֹוָה לָכֶם בָּעֶרֶב בָּשָׂר לֶאֱכֹל וְלֶחֶם בַּבֹּקֶר לִשְׂבֹּעַ בִּשְׁמֹעַ יְהֹוָה אֶת תְּלֻנֹּתֵיכֶם אֲשֶׁר אַתֶּם מַלִּינִם עָלָיו וְנַחְנוּ מָה לֹא עָלֵינוּ תְלֻנֹּתֵיכֶם כִּי עַל יְהֹוָה:**</b>
+**וַיֹּאמֶר מֹשֶׁה בְּתֵת יְהֹוָה לָכֶם בָּעֶרֶב בָּשָׂר לֶאֱכֹל וְלֶחֶם בַּבֹּקֶר לִשְׂבֹּעַ בִּשְׁמֹעַ יְהֹוָה אֶת תְּלֻנֹּתֵיכֶם אֲשֶׁר אַתֶּם מַלִּינִם עָלָיו וְנַחְנוּ מָה לֹא עָלֵינוּ תְלֻנֹּתֵיכֶם כִּי עַל יְהֹוָה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 19
@@ -68041,7 +68041,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/19](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/19)
 
 
-**<b>וַאֲמַר משֶׁה בִּדְיִתֵּן יְיָ לְכוֹן בְּרַמְשָׁא בִּסְרָא לְמֵיכַל וְלַחְמָא בְּצַפְרָא לְמִסְבַּע בְּדִשְׁמִיעַן קֳדָם יְיָ יָת תֻּרְעֲמוּתְכוֹן דִי אַתּוּן מִתְרַעֲמִין עֲלוֹהִי וְנַחְנָא מָא לָא עֲלָנָא תֻּרְעֲמוּתְכוֹן אֶלָהֵן עַל מֵימְרָא דַיְיָ:**</b>
+**וַאֲמַר משֶׁה בִּדְיִתֵּן יְיָ לְכוֹן בְּרַמְשָׁא בִּסְרָא לְמֵיכַל וְלַחְמָא בְּצַפְרָא לְמִסְבַּע בְּדִשְׁמִיעַן קֳדָם יְיָ יָת תֻּרְעֲמוּתְכוֹן דִי אַתּוּן מִתְרַעֲמִין עֲלוֹהִי וְנַחְנָא מָא לָא עֲלָנָא תֻּרְעֲמוּתְכוֹן אֶלָהֵן עַל מֵימְרָא דַיְיָ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 20
@@ -68057,7 +68057,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/21](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/21)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה אֶל אַהֲרֹן אֱמֹר אֶל כָּל עֲדַת בְּנֵי יִשְׂרָאֵל קִרְבוּ לִפְנֵי יְהֹוָה כִּי שָׁמַע אֵת תְּלֻנֹּתֵיכֶם:**</b>
+**וַיֹּאמֶר מֹשֶׁה אֶל אַהֲרֹן אֱמֹר אֶל כָּל עֲדַת בְּנֵי יִשְׂרָאֵל קִרְבוּ לִפְנֵי יְהֹוָה כִּי שָׁמַע אֵת תְּלֻנֹּתֵיכֶם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 22
@@ -68065,7 +68065,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/22](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/22)
 
 
-**<b>וַאֲמַר משֶׁה לְאַהֲרֹן אֱמַר לְכָל כְּנִשְׁתָּא דִבְנֵי יִשְׂרָאֵל קְרִיבוּ קֳדָם יְיָ אֲרֵי שְׁמִיעַן קֳדָמוֹהִי יָת תֻּרְעֲמוּתְכוֹן:**</b>
+**וַאֲמַר משֶׁה לְאַהֲרֹן אֱמַר לְכָל כְּנִשְׁתָּא דִבְנֵי יִשְׂרָאֵל קְרִיבוּ קֳדָם יְיָ אֲרֵי שְׁמִיעַן קֳדָמוֹהִי יָת תֻּרְעֲמוּתְכוֹן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 23
@@ -68081,7 +68081,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/24](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/24)
 
 
-**<b>וַיְהִי כְּדַבֵּר אַהֲרֹן אֶל כָּל עֲדַת בְּנֵי יִשְׂרָאֵל וַיִּפְנוּ אֶל הַמִּדְבָּר וְהִנֵּה כְּבוֹד יְהֹוָה נִרְאָה בֶּעָנָן:**</b>
+**וַיְהִי כְּדַבֵּר אַהֲרֹן אֶל כָּל עֲדַת בְּנֵי יִשְׂרָאֵל וַיִּפְנוּ אֶל הַמִּדְבָּר וְהִנֵּה כְּבוֹד יְהֹוָה נִרְאָה בֶּעָנָן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 25
@@ -68089,7 +68089,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/25](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/25)
 
 
-**<b>וַהֲוָה כַּד מַלִיל אַהֲרֹן עִם כָּל כְּנִשְׁתָּא דִבְנֵי יִשְׂרָאֵלּ וְאִתְפְּנִיוּ לְמַדְבְּרָא וְהָא יְקָרָא דַיְיָ אִתְגְלִי בַּעֲנָנָא:**</b>
+**וַהֲוָה כַּד מַלִיל אַהֲרֹן עִם כָּל כְּנִשְׁתָּא דִבְנֵי יִשְׂרָאֵלּ וְאִתְפְּנִיוּ לְמַדְבְּרָא וְהָא יְקָרָא דַיְיָ אִתְגְלִי בַּעֲנָנָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 26
@@ -68105,7 +68105,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/27](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/27)
 
 
-**<b>וַיְדַבֵּר יְהֹוָה אֶל מֹשֶׁה לֵּאמֹר:**</b>
+**וַיְדַבֵּר יְהֹוָה אֶל מֹשֶׁה לֵּאמֹר:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 28
@@ -68113,7 +68113,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/28](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/28)
 
 
-**<b>וּמַלֵיל יְיָ עִם משֶׁה לְמֵימָר:**</b>
+**וּמַלֵיל יְיָ עִם משֶׁה לְמֵימָר:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 29
@@ -68129,7 +68129,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/30](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/30)
 
 
-**<b>שָׁמַעְתִּי אֶת תְּלוּנֹּת בְּנֵי יִשְׂרָאֵל דַּבֵּר אֲלֵהֶם לֵאמֹר בֵּין הָעַרְבַּיִם תֹּאכְלוּ בָשָׂר וּבַבֹּקֶר תִּשְׂבְּעוּ לָחֶם וִידַעְתֶּם כִּי אֲנִי יְהֹוָה אֱלֹהֵיכֶם:**</b>
+**שָׁמַעְתִּי אֶת תְּלוּנֹּת בְּנֵי יִשְׂרָאֵל דַּבֵּר אֲלֵהֶם לֵאמֹר בֵּין הָעַרְבַּיִם תֹּאכְלוּ בָשָׂר וּבַבֹּקֶר תִּשְׂבְּעוּ לָחֶם וִידַעְתֶּם כִּי אֲנִי יְהֹוָה אֱלֹהֵיכֶם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 31
@@ -68137,7 +68137,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/31](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/31)
 
 
-**<b>שְׁמִיעַ קֳדָמַי יָת תֻּרְעֲמַת בְּנֵי יִשְּׂרָאֵל מַלֵיל עִמְהוֹן לְמֵימַר בֵּין שִׁמְשַׁיָא תֵּיכְלּוּן בִּסְרָא וּבְצַפְרָא תִּשְׂבְּעוּן לַחְמָא וְתִדְעוּן אֲרֵי אֲנָא יְיָ אֱלָהָכוֹן:**</b>
+**שְׁמִיעַ קֳדָמַי יָת תֻּרְעֲמַת בְּנֵי יִשְּׂרָאֵל מַלֵיל עִמְהוֹן לְמֵימַר בֵּין שִׁמְשַׁיָא תֵּיכְלּוּן בִּסְרָא וּבְצַפְרָא תִּשְׂבְּעוּן לַחְמָא וְתִדְעוּן אֲרֵי אֲנָא יְיָ אֱלָהָכוֹן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 32
@@ -68153,7 +68153,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/33](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/33)
 
 
-**<b>וַיְהִי בָעֶרֶב וַתַּעַל הַשְּׂלָו וַתְּכַס אֶת הַמַּחֲנֶה וּבַבֹּקֶר הָיְתָה שִׁכְבַת הַטַּל סָבִיב לַמַּחֲנֶה:**</b>
+**וַיְהִי בָעֶרֶב וַתַּעַל הַשְּׂלָו וַתְּכַס אֶת הַמַּחֲנֶה וּבַבֹּקֶר הָיְתָה שִׁכְבַת הַטַּל סָבִיב לַמַּחֲנֶה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 34
@@ -68161,7 +68161,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/34](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/34)
 
 
-**<b>וַהֲוָה בְרַמְשָׁא וּסְלֵיקַת סְלָיו וַחֲפַת יָת מַשְׁרִיתָא וּבְצַפְרָא הֲוַת נְחָתַת טַלָא סְחוֹר סְחוֹר לְמַשְׁרִיתָא:**</b>
+**וַהֲוָה בְרַמְשָׁא וּסְלֵיקַת סְלָיו וַחֲפַת יָת מַשְׁרִיתָא וּבְצַפְרָא הֲוַת נְחָתַת טַלָא סְחוֹר סְחוֹר לְמַשְׁרִיתָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 35
@@ -68177,7 +68177,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/36](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/36)
 
 
-**<b>וַתַּעַל שִׁכְבַת הַטָּל וְהִנֵּה עַל פְּנֵי הַמִּדְבָּר דַּק מְחֻסְפָּס דַּק כַּכְּפֹר עַל הָאָרֶץ:**</b>
+**וַתַּעַל שִׁכְבַת הַטָּל וְהִנֵּה עַל פְּנֵי הַמִּדְבָּר דַּק מְחֻסְפָּס דַּק כַּכְּפֹר עַל הָאָרֶץ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 37
@@ -68185,7 +68185,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/37](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/37)
 
 
-**<b>וּסְלֵיקַת נְחָתַת טַלָא וְהָא עַל אַפֵּי מַדְבְּרָא דַעְדַק מְקַלַף דַעְדַק כְּגִיר כִּגְלִידָא עַל אַרְעָא:**</b>
+**וּסְלֵיקַת נְחָתַת טַלָא וְהָא עַל אַפֵּי מַדְבְּרָא דַעְדַק מְקַלַף דַעְדַק כְּגִיר כִּגְלִידָא עַל אַרְעָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 38
@@ -68201,7 +68201,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/39](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/39)
 
 
-**<b>וַיִּרְאוּ בְנֵי יִשְׂרָאֵל וַיֹּאמְרוּ אִישׁ אֶל אָחִיו מָן הוּא כִּי לֹא יָדְעוּ מַה הוּא וַיֹּאמֶר מֹשֶׁה אֲלֵהֶם הוּא הַלֶּחֶם אֲשֶׁר נָתַן יְהֹוָה לָכֶם לְאָכְלָה:**</b>
+**וַיִּרְאוּ בְנֵי יִשְׂרָאֵל וַיֹּאמְרוּ אִישׁ אֶל אָחִיו מָן הוּא כִּי לֹא יָדְעוּ מַה הוּא וַיֹּאמֶר מֹשֶׁה אֲלֵהֶם הוּא הַלֶּחֶם אֲשֶׁר נָתַן יְהֹוָה לָכֶם לְאָכְלָה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 40
@@ -68209,7 +68209,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/40](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/40)
 
 
-**<b>וַחֲזוֹ בְנֵי יִשְׂרָאֵל וַאֲמָרוּ גְבַר לַאֲחוּהִי מַנָא הוּא אֲרֵי לָא יְדָעוּ מָא הוּא וַאֲמַר משֶׁה לְהוֹן הוּא לַחְמָא דִי יְהַב יְיָ לְכוֹן לְמֵיכַל:**</b>
+**וַחֲזוֹ בְנֵי יִשְׂרָאֵל וַאֲמָרוּ גְבַר לַאֲחוּהִי מַנָא הוּא אֲרֵי לָא יְדָעוּ מָא הוּא וַאֲמַר משֶׁה לְהוֹן הוּא לַחְמָא דִי יְהַב יְיָ לְכוֹן לְמֵיכַל:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 41
@@ -68225,7 +68225,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/42](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/42)
 
 
-**<b>זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהֹוָה לִקְטוּ מִמֶּנּוּ אִישׁ לְפִי אָכְלוֹ עֹמֶר לַגֻּלְגֹּלֶת מִסְפַּר נַפְשֹׁתֵיכֶם אִישׁ לַאֲשֶׁר בְּאָהֳלוֹ תִּקָּחוּ:**</b>
+**זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהֹוָה לִקְטוּ מִמֶּנּוּ אִישׁ לְפִי אָכְלוֹ עֹמֶר לַגֻּלְגֹּלֶת מִסְפַּר נַפְשֹׁתֵיכֶם אִישׁ לַאֲשֶׁר בְּאָהֳלוֹ תִּקָּחוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 43
@@ -68233,7 +68233,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/43](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/43)
 
 
-**<b>דֵין פִּתְגָמָא דִי פַקֵיד יְיָ לְקוּטוּ מִנֵהּ גְבַר לְפוּם מֵיכְלֵהּ עֻמְרָא לְגֻלְגַלְתָּא מִנְיַן נַפְשָׁתֵיכוֹן גְבַר לְדִי בְמַשְׁכְּנֵהּ תִּסְבוּן:**</b>
+**דֵין פִּתְגָמָא דִי פַקֵיד יְיָ לְקוּטוּ מִנֵהּ גְבַר לְפוּם מֵיכְלֵהּ עֻמְרָא לְגֻלְגַלְתָּא מִנְיַן נַפְשָׁתֵיכוֹן גְבַר לְדִי בְמַשְׁכְּנֵהּ תִּסְבוּן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 44
@@ -68249,7 +68249,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/45](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/45)
 
 
-**<b>וַיַּעֲשׂוּ כֵן בְּנֵי יִשְׂרָאֵל וַיִּלְקְטוּ הַמַּרְבֶּה וְהַמַּמְעִיט:**</b>
+**וַיַּעֲשׂוּ כֵן בְּנֵי יִשְׂרָאֵל וַיִּלְקְטוּ הַמַּרְבֶּה וְהַמַּמְעִיט:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 46
@@ -68257,7 +68257,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/46](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/46)
 
 
-**<b>וַעַבָדוּ כֵן בְּנֵי יִשְׂרָאֵל וּלְקָטוּ דְאַסְגֵי וּדְאַזְעֵר:**</b>
+**וַעַבָדוּ כֵן בְּנֵי יִשְׂרָאֵל וּלְקָטוּ דְאַסְגֵי וּדְאַזְעֵר:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 47
@@ -68273,7 +68273,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/48](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/48)
 
 
-**<b>וַיָּמֹדּוּ בָעֹמֶר וְלֹא הֶעְדִּיף הַמַּרְבֶּה וְהַמַּמְעִיט לֹא הֶחְסִיר אִישׁ לְפִי אָכְלוֹ לָקָטוּ:**</b>
+**וַיָּמֹדּוּ בָעֹמֶר וְלֹא הֶעְדִּיף הַמַּרְבֶּה וְהַמַּמְעִיט לֹא הֶחְסִיר אִישׁ לְפִי אָכְלוֹ לָקָטוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 49
@@ -68281,7 +68281,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/49](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/49)
 
 
-**<b>וּכְלוֹ בְעוּמְרָא וְלָא אוֹתַר דְאַסְגֵי וּדְאַזְעֵר לָא חַסִיר גְבַר לְפוּם מֵיכְלֵהּ לְקָטוּ:**</b>
+**וּכְלוֹ בְעוּמְרָא וְלָא אוֹתַר דְאַסְגֵי וּדְאַזְעֵר לָא חַסִיר גְבַר לְפוּם מֵיכְלֵהּ לְקָטוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 50
@@ -68297,7 +68297,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/51](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/51)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה אֲלֵהֶם אִישׁ אַל יוֹתֵר מִמֶּנּוּ עַד בֹּקֶר:**</b>
+**וַיֹּאמֶר מֹשֶׁה אֲלֵהֶם אִישׁ אַל יוֹתֵר מִמֶּנּוּ עַד בֹּקֶר:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 52
@@ -68305,7 +68305,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/52](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/52)
 
 
-**<b>וַאֲמַר משֶׁה לְהוֹן אֱנַשׁ לָא יַשְׁאַר מִנֵהּ עַד צַפְרָא:**</b>
+**וַאֲמַר משֶׁה לְהוֹן אֱנַשׁ לָא יַשְׁאַר מִנֵהּ עַד צַפְרָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 53
@@ -68321,7 +68321,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/54](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/54)
 
 
-**<b>וְלֹא שָׁמְעוּ אֶל מֹשֶׁה וַיּוֹתִרוּ אֲנָשִׁים מִמֶּנּוּ עַד בֹּקֶר וַיָּרֻם תּוֹלָעִים וַיִּבְאַשׁ וַיִּקְצֹף עֲלֵהֶם מֹשֶׁה:**</b>
+**וְלֹא שָׁמְעוּ אֶל מֹשֶׁה וַיּוֹתִרוּ אֲנָשִׁים מִמֶּנּוּ עַד בֹּקֶר וַיָּרֻם תּוֹלָעִים וַיִּבְאַשׁ וַיִּקְצֹף עֲלֵהֶם מֹשֶׁה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 55
@@ -68329,7 +68329,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/55](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/55)
 
 
-**<b>וְלָא קַבִּילוּ מִן משֶׁה וְאַשְׁאָרוּ גֻבְרַיָא מִנֵה עַד צַפְרָא וּרְחֵשׁ רִיחֲשָׁא וּסְרִי וּרְגַז עֲלֵיהוֹן משֶׁה:**</b>
+**וְלָא קַבִּילוּ מִן משֶׁה וְאַשְׁאָרוּ גֻבְרַיָא מִנֵה עַד צַפְרָא וּרְחֵשׁ רִיחֲשָׁא וּסְרִי וּרְגַז עֲלֵיהוֹן משֶׁה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 56
@@ -68345,7 +68345,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/57](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/57)
 
 
-**<b>וַיִּלְקְטוּ אֹתוֹ בַּבֹּקֶר בַּבֹּקֶר אִישׁ כְּפִי אָכְלוֹ וְחַם הַשֶּׁמֶשׁ וְנָמָס:**</b>
+**וַיִּלְקְטוּ אֹתוֹ בַּבֹּקֶר בַּבֹּקֶר אִישׁ כְּפִי אָכְלוֹ וְחַם הַשֶּׁמֶשׁ וְנָמָס:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 58
@@ -68353,7 +68353,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/58](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/58)
 
 
-**<b>וּלְקָטוּ יָתֵהּ בִּצְפַר בִּצְפָר גְבַר לְפוּם מֵיכְלֵהּ וּמָא דְמִשְׁתָּאַר מִנֵהּ עַל אַפֵּי חַקְלָא כַּד חֲמָא עֲלוֹהִי שִׁמְשָׁא פָּשָׁר:**</b>
+**וּלְקָטוּ יָתֵהּ בִּצְפַר בִּצְפָר גְבַר לְפוּם מֵיכְלֵהּ וּמָא דְמִשְׁתָּאַר מִנֵהּ עַל אַפֵּי חַקְלָא כַּד חֲמָא עֲלוֹהִי שִׁמְשָׁא פָּשָׁר:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 59
@@ -68369,7 +68369,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/60](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/60)
 
 
-**<b>וַיְהִי בַּיּוֹם הַשִּׁשִּׁי לָקְטוּ לֶחֶם מִשְׁנֶה שְׁנֵי הָעֹמֶר לָאֶחָד וַיָּבֹאוּ כָּל נְשִׂיאֵי הָעֵדָה וַיַּגִּידוּ לְמֹשֶׁה:**</b>
+**וַיְהִי בַּיּוֹם הַשִּׁשִּׁי לָקְטוּ לֶחֶם מִשְׁנֶה שְׁנֵי הָעֹמֶר לָאֶחָד וַיָּבֹאוּ כָּל נְשִׂיאֵי הָעֵדָה וַיַּגִּידוּ לְמֹשֶׁה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 61
@@ -68377,7 +68377,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/61](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/61)
 
 
-**<b>וַהֲוָה בְּיוֹמָא שְׁתִיתָאָה לְקָטוּ לַחְמָא עַל חַד תְּרֵין תְּרֵין עֻמְרִין לְחָד וַאֲתוֹ כָּל רַבְרְבֵי כְנִשְׁתָּא וְחַוִיאוּ לְמשֶׁה:**</b>
+**וַהֲוָה בְּיוֹמָא שְׁתִיתָאָה לְקָטוּ לַחְמָא עַל חַד תְּרֵין תְּרֵין עֻמְרִין לְחָד וַאֲתוֹ כָּל רַבְרְבֵי כְנִשְׁתָּא וְחַוִיאוּ לְמשֶׁה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 62
@@ -68393,7 +68393,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/63](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/63)
 
 
-**<b>וַיֹּאמֶר אֲלֵהֶם הוּא אֲשֶׁר דִּבֶּר יְהֹוָה שַׁבָּתוֹן שַׁבַּת קֹדֶשׁ לַיהוָה מָחָר אֵת אֲשֶׁר תֹּאפוּ אֵפוּ וְאֵת אֲשֶׁר תְּבַשְּׁלוּ בַּשֵּׁלוּ וְאֵת כָּל הָעֹדֵף הַנִּיחוּ לָכֶם לְמִשְׁמֶרֶת עַד הַבֹּקֶר:**</b>
+**וַיֹּאמֶר אֲלֵהֶם הוּא אֲשֶׁר דִּבֶּר יְהֹוָה שַׁבָּתוֹן שַׁבַּת קֹדֶשׁ לַיהוָה מָחָר אֵת אֲשֶׁר תֹּאפוּ אֵפוּ וְאֵת אֲשֶׁר תְּבַשְּׁלוּ בַּשֵּׁלוּ וְאֵת כָּל הָעֹדֵף הַנִּיחוּ לָכֶם לְמִשְׁמֶרֶת עַד הַבֹּקֶר:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 64
@@ -68401,7 +68401,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/64](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/64)
 
 
-**<b>וַאֲמַר לְהוֹן הוּא דִי מַלִיל יְיָ שְׁבָתָא שְׁבַת קוּדְשָׁא קֳדָם יְיָ מְחָר יָת דִי אַתּוּן עֲתִידִין לְמֵפָא אֲפוֹ וְיָת דִי אַתּוּן עֲתִידִין לְבַשָׁלָא בַּשִׁילוּ וְיָת כָּל מוֹתָרָא אַצְנָעוּ לְכוֹן לְמַטְּרַת עַד צַפְרָא:**</b>
+**וַאֲמַר לְהוֹן הוּא דִי מַלִיל יְיָ שְׁבָתָא שְׁבַת קוּדְשָׁא קֳדָם יְיָ מְחָר יָת דִי אַתּוּן עֲתִידִין לְמֵפָא אֲפוֹ וְיָת דִי אַתּוּן עֲתִידִין לְבַשָׁלָא בַּשִׁילוּ וְיָת כָּל מוֹתָרָא אַצְנָעוּ לְכוֹן לְמַטְּרַת עַד צַפְרָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 65
@@ -68417,7 +68417,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/66](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/66)
 
 
-**<b>וַיַּנִּיחוּ אֹתוֹ עַד הַבֹּקֶר כַּאֲשֶׁר צִוָּה מֹשֶׁה וְלֹא הִבְאִישׁ וְרִמָּה לֹא הָיְתָה בּוֹ:**</b>
+**וַיַּנִּיחוּ אֹתוֹ עַד הַבֹּקֶר כַּאֲשֶׁר צִוָּה מֹשֶׁה וְלֹא הִבְאִישׁ וְרִמָּה לֹא הָיְתָה בּוֹ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 67
@@ -68425,7 +68425,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/67](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/67)
 
 
-**<b>וְאַצְנָעוּ יָתֵהּ עַד צַפְרָא כְּמָא דְפַקִיד משֶׁה וְלָא סְרִי וְרִיחֲשָׁא לָא הֲוָה בֵהּ:**</b>
+**וְאַצְנָעוּ יָתֵהּ עַד צַפְרָא כְּמָא דְפַקִיד משֶׁה וְלָא סְרִי וְרִיחֲשָׁא לָא הֲוָה בֵהּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 68
@@ -68441,7 +68441,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/69](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/69)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה אִכְלֻהוּ הַיּוֹם כִּי שַׁבָּת הַיּוֹם לַיהוָה הַיּוֹם לֹא תִמְצָאֻהוּ בַּשָּׂדֶה:**</b>
+**וַיֹּאמֶר מֹשֶׁה אִכְלֻהוּ הַיּוֹם כִּי שַׁבָּת הַיּוֹם לַיהוָה הַיּוֹם לֹא תִמְצָאֻהוּ בַּשָּׂדֶה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 70
@@ -68449,7 +68449,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/70](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/70)
 
 
-**<b>וַאֲמַר משֶׁה אִכְלוּהִי יוֹמָא דֵין אֲרֵי שַׁבְּתָא יוֹמָא דֵין קֳדָם יְיָ יוֹמָא דֵין לָא תַשְׁכְּחֻנֵהּ בְּחַקְלָא:**</b>
+**וַאֲמַר משֶׁה אִכְלוּהִי יוֹמָא דֵין אֲרֵי שַׁבְּתָא יוֹמָא דֵין קֳדָם יְיָ יוֹמָא דֵין לָא תַשְׁכְּחֻנֵהּ בְּחַקְלָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 71
@@ -68465,7 +68465,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/72](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/72)
 
 
-**<b>שֵׁשֶׁת יָמִים תִּלְקְטֻהוּ וּבַיּוֹם הַשְּׁבִיעִי שַׁבָּת לֹא יִהְיֶה בּוֹ:**</b>
+**שֵׁשֶׁת יָמִים תִּלְקְטֻהוּ וּבַיּוֹם הַשְּׁבִיעִי שַׁבָּת לֹא יִהְיֶה בּוֹ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 73
@@ -68473,7 +68473,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/73](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/73)
 
 
-**<b>שִׁתָּא יוֹמִין תִּלְקְטֻנֵהּ וּבְיוֹמָא שְׁבִיעָאָה שַׁבְּתָא לָא יְהֵי בֵהּ:**</b>
+**שִׁתָּא יוֹמִין תִּלְקְטֻנֵהּ וּבְיוֹמָא שְׁבִיעָאָה שַׁבְּתָא לָא יְהֵי בֵהּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 74
@@ -68489,7 +68489,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/75](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/75)
 
 
-**<b>וַיְהִי בַּיּוֹם הַשְּׁבִיעִי יָצְאוּ מִן הָעָם לִלְקֹט וְלֹא מָצָאוּ:**</b>
+**וַיְהִי בַּיּוֹם הַשְּׁבִיעִי יָצְאוּ מִן הָעָם לִלְקֹט וְלֹא מָצָאוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 76
@@ -68497,7 +68497,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/76](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/76)
 
 
-**<b>וַהֲוָה בְּיוֹמָא שְׁבִיעָאָה נְפָקוּ מִן עַמָא לְמִלְקָטּ וְלָא אַשְׁכָּחוּ:**</b>
+**וַהֲוָה בְּיוֹמָא שְׁבִיעָאָה נְפָקוּ מִן עַמָא לְמִלְקָטּ וְלָא אַשְׁכָּחוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 77
@@ -68513,7 +68513,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/78](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/78)
 
 
-**<b>וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה עַד אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֹתַי וְתוֹרֹתָי:**</b>
+**וַיֹּאמֶר יְהֹוָה אֶל מֹשֶׁה עַד אָנָה מֵאַנְתֶּם לִשְׁמֹר מִצְוֹתַי וְתוֹרֹתָי:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 79
@@ -68521,7 +68521,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/79](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/79)
 
 
-**<b>וַאֲמַר יְיָ לְמשֶׁה עַד אֵימָתַי אַתּוּן מְסָרְבִין לְמִטַר פִּקוּדַי וְאוֹרָיָתַי:**</b>
+**וַאֲמַר יְיָ לְמשֶׁה עַד אֵימָתַי אַתּוּן מְסָרְבִין לְמִטַר פִּקוּדַי וְאוֹרָיָתַי:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 80
@@ -68537,7 +68537,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/81](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/81)
 
 
-**<b>רְאוּ כִּי יְהֹוָה נָתַן לָכֶם הַשַּׁבָּת עַל כֵּן הוּא נֹתֵן לָכֶם בַּיּוֹם הַשִּׁשִּׁי לֶחֶם יוֹמָיִם שְׁבוּ אִישׁ תַּחְתָּיו אַל יֵצֵא אִישׁ מִמְּקֹמוֹ בַּיּוֹם הַשְּׁבִיעִי:**</b>
+**רְאוּ כִּי יְהֹוָה נָתַן לָכֶם הַשַּׁבָּת עַל כֵּן הוּא נֹתֵן לָכֶם בַּיּוֹם הַשִּׁשִּׁי לֶחֶם יוֹמָיִם שְׁבוּ אִישׁ תַּחְתָּיו אַל יֵצֵא אִישׁ מִמְּקֹמוֹ בַּיּוֹם הַשְּׁבִיעִי:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 82
@@ -68545,7 +68545,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/82](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/82)
 
 
-**<b>חֲזוֹ אֲרֵי יְיָ יְהַב לְכוֹן שַׁבְּתָא עַל כֵּן הוּא יָהֵב לְכוֹן בְּיוֹמָא שְׁתִיתָאָה לְחֵם תְּרֵין יוֹמִין תִּיבוּ אֲנַשׁ תְּחוֹתוֹהִי לָא יִפּוֹק אֲנַשׁ מֵאַתְרֵהּ בְּיוֹמָא שְׁבִיעָאָה:**</b>
+**חֲזוֹ אֲרֵי יְיָ יְהַב לְכוֹן שַׁבְּתָא עַל כֵּן הוּא יָהֵב לְכוֹן בְּיוֹמָא שְׁתִיתָאָה לְחֵם תְּרֵין יוֹמִין תִּיבוּ אֲנַשׁ תְּחוֹתוֹהִי לָא יִפּוֹק אֲנַשׁ מֵאַתְרֵהּ בְּיוֹמָא שְׁבִיעָאָה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 83
@@ -68561,7 +68561,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/84](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/84)
 
 
-**<b>וַיִּשְׁבְּתוּ הָעָם בַּיּוֹם הַשְּׁבִעִי:**</b>
+**וַיִּשְׁבְּתוּ הָעָם בַּיּוֹם הַשְּׁבִעִי:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 85
@@ -68569,7 +68569,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/85](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/85)
 
 
-**<b> וְנָחוּ עַמָא בְּיוֹמָא שְׁבִיעָאָה:**</b>
+**וְנָחוּ עַמָא בְּיוֹמָא שְׁבִיעָאָה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 86
@@ -68585,7 +68585,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/87](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/87)
 
 
-**<b>וַיִּקְרְאוּ בֵית יִשְׂרָאֵל אֶת שְׁמוֹ מָן וְהוּא כְּזֶרַע גַּד לָבָן וְטַעְמוֹ כְּצַפִּיחִת בִּדְבָשׁ:**</b>
+**וַיִּקְרְאוּ בֵית יִשְׂרָאֵל אֶת שְׁמוֹ מָן וְהוּא כְּזֶרַע גַּד לָבָן וְטַעְמוֹ כְּצַפִּיחִת בִּדְבָשׁ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 88
@@ -68593,7 +68593,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/88](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/88)
 
 
-**<b>וּקְרוֹ בֵית יִשְׂרָאֵל יָת שְׁמֵהּ מָן וְהוּא כְּבַר זְרַע גִדָא חִוָר וְטַעְמֵה כְּאִסְקְרֵיטָוָן בִּדְבָשׁ:**</b>
+**וּקְרוֹ בֵית יִשְׂרָאֵל יָת שְׁמֵהּ מָן וְהוּא כְּבַר זְרַע גִדָא חִוָר וְטַעְמֵה כְּאִסְקְרֵיטָוָן בִּדְבָשׁ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 89
@@ -68609,7 +68609,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/90](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/90)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהֹוָה מְלֹא הָעֹמֶר מִמֶּנּוּ לְמִשְׁמֶרֶת לְדֹרֹתֵיכֶם לְמַעַן יִרְאוּ אֶת הַלֶּחֶם אֲשֶׁר הֶאֱכַלְתִּי אֶתְכֶם בַּמִּדְבָּר בְּהוֹצִיאִי אֶתְכֶם מֵאֶרֶץ מִצְרָיִם:**</b>
+**וַיֹּאמֶר מֹשֶׁה זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהֹוָה מְלֹא הָעֹמֶר מִמֶּנּוּ לְמִשְׁמֶרֶת לְדֹרֹתֵיכֶם לְמַעַן יִרְאוּ אֶת הַלֶּחֶם אֲשֶׁר הֶאֱכַלְתִּי אֶתְכֶם בַּמִּדְבָּר בְּהוֹצִיאִי אֶתְכֶם מֵאֶרֶץ מִצְרָיִם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 91
@@ -68617,7 +68617,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/91](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/91)
 
 
-**<b>וַאֲמַר משֶׁה דֵין פִּתְגָמָא דִי פַקִיד יְיָ מִלֵי עֻמְרָא מִנֵהּ לְמַטְרָא לְדָרֵיכוֹן בְּדִיל דְיֶחְזוּן יָת לַחְמָא דִי אוֹכָלִית יָתְכוֹן בְּמַדְבְּרָא בְּאַפָּקוּתִי יָתְכוֹן מֵאַרְעָא דְמִצְרָיִם:**</b>
+**וַאֲמַר משֶׁה דֵין פִּתְגָמָא דִי פַקִיד יְיָ מִלֵי עֻמְרָא מִנֵהּ לְמַטְרָא לְדָרֵיכוֹן בְּדִיל דְיֶחְזוּן יָת לַחְמָא דִי אוֹכָלִית יָתְכוֹן בְּמַדְבְּרָא בְּאַפָּקוּתִי יָתְכוֹן מֵאַרְעָא דְמִצְרָיִם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 92
@@ -68633,7 +68633,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/93](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/93)
 
 
-**<b>וַיֹּאמֶר מֹשֶׁה אֶל אַהֲרֹן קַח צִנְצֶנֶת אַחַת וְתֶן שָׁמָּה מְלֹא הָעֹמֶר מָן וְהַנַּח אֹתוֹ לִפְנֵי יְהֹוָה לְמִשְׁמֶרֶת לְדֹרֹתֵיכֶם:**</b>
+**וַיֹּאמֶר מֹשֶׁה אֶל אַהֲרֹן קַח צִנְצֶנֶת אַחַת וְתֶן שָׁמָּה מְלֹא הָעֹמֶר מָן וְהַנַּח אֹתוֹ לִפְנֵי יְהֹוָה לְמִשְׁמֶרֶת לְדֹרֹתֵיכֶם:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 94
@@ -68641,7 +68641,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/94](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/94)
 
 
-**<b>וַאֲמַר משֶׁה לְאַהֲרֹן סַב צְלוֹחִית חֲדָא וְהַב תַמָן מְלֵי עֻמְרָא מָן וְאַצְנַע יָתֵהּ קֳדָם יְיָ לְמַטְרָא לְדָרֵיכוֹן:**</b>
+**וַאֲמַר משֶׁה לְאַהֲרֹן סַב צְלוֹחִית חֲדָא וְהַב תַמָן מְלֵי עֻמְרָא מָן וְאַצְנַע יָתֵהּ קֳדָם יְיָ לְמַטְרָא לְדָרֵיכוֹן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 95
@@ -68657,7 +68657,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/96](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/96)
 
 
-**<b>כַּאֲשֶׁר צִוָּה יְהֹוָה אֶל מֹשֶׁה וַיַּנִּיחֵהוּ אַהֲרֹן לִפְנֵי הָעֵדֻת לְמִשְׁמָרֶת:**</b>
+**כַּאֲשֶׁר צִוָּה יְהֹוָה אֶל מֹשֶׁה וַיַּנִּיחֵהוּ אַהֲרֹן לִפְנֵי הָעֵדֻת לְמִשְׁמָרֶת:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 97
@@ -68665,7 +68665,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/97](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/97)
 
 
-**<b>כְּמָא דִי פַקִיד יְיָ לְמשֶׁה וְאַצְנְעֵהּ אַהֲרֹן קֳדָם סַהֲדוּתָא לְמַטְרָא:**</b>
+**כְּמָא דִי פַקִיד יְיָ לְמשֶׁה וְאַצְנְעֵהּ אַהֲרֹן קֳדָם סַהֲדוּתָא לְמַטְרָא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 98
@@ -68681,7 +68681,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/99](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/99)
 
 
-**<b>וּבְנֵי יִשְׂרָאֵל אָכְלוּ אֶת הַמָּן אַרְבָּעִים שָׁנָה עַד בֹּאָם אֶל אֶרֶץ נוֹשָׁבֶת אֶת הַמָּן אָכְלוּ עַד בֹּאָם אֶל קְצֵה אֶרֶץ כְּנָעַן:**</b>
+**וּבְנֵי יִשְׂרָאֵל אָכְלוּ אֶת הַמָּן אַרְבָּעִים שָׁנָה עַד בֹּאָם אֶל אֶרֶץ נוֹשָׁבֶת אֶת הַמָּן אָכְלוּ עַד בֹּאָם אֶל קְצֵה אֶרֶץ כְּנָעַן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 100
@@ -68689,7 +68689,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/100](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/100)
 
 
-**<b>וּבְנֵי יִשְׂרָאֵל אֲכָלוּ יָת מַנָא אַרְבְּעִין שְׁנִין עַד דְמֵיתֵיהוֹן לְאַרְעָא יָתְבָתָא יָת מַנָא אֲכָלוּ עַד דְאָתוֹ לִסְיָפֵי אַרְעָא דִכְנָעַן:**</b>
+**וּבְנֵי יִשְׂרָאֵל אֲכָלוּ יָת מַנָא אַרְבְּעִין שְׁנִין עַד דְמֵיתֵיהוֹן לְאַרְעָא יָתְבָתָא יָת מַנָא אֲכָלוּ עַד דְאָתוֹ לִסְיָפֵי אַרְעָא דִכְנָעַן:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 101
@@ -68705,7 +68705,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/102](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/102)
 
 
-**<b>וְהָעֹמֶר עֲשִׂרִית הָאֵיפָה הוּא:**</b>
+**וְהָעֹמֶר עֲשִׂרִית הָאֵיפָה הוּא:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Parashat Haman Reading for Tuesday Beshalach 103
@@ -68713,7 +68713,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/103](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Parashat%20Haman%20Reading%20for%20Tuesday%20Beshalach/r/103)
 
 
-**<b>וְעֻמְרָא חַד מִן עַסְרָא בִּתְלָת סְאִין הוּא:**</b>
+**וְעֻמְרָא חַד מִן עַסְרָא בִּתְלָת סְאִין הוּא:**
 
 
 
@@ -68724,7 +68724,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20for%20Livelihood/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Prayer%20for%20Livelihood/r/1)
 
 
-**<b><b>תפילה על הפרנסה:**</b></b>
+**תפילה על הפרנסה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Prayer for Livelihood 2
@@ -68751,7 +68751,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/1](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/1)
 
 
-**<b><b>תפילה נוראה וקדושה מרבנו תם זי"ע**</b></b>
+**תפילה נוראה וקדושה מרבנו תם זי"ע**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 2
@@ -68759,7 +68759,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/2](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/2)
 
 
-**<b>בספר <b>יוסף אומץ** (אות תפד): תפילה זו קבלה מרבינו תם: **"האומרה בכל יום, אני ערב בדבר שלא יארע לו שום פגע רע כל אותו יום ויצליח בכל דרכו"**:</b></b>
+**בספר יוסף אומץ** (אות תפד): תפילה זו קבלה מרבינו תם: **"האומרה בכל יום, אני ערב בדבר שלא יארע לו שום פגע רע כל אותו יום ויצליח בכל דרכו"**:
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 3
@@ -68799,7 +68799,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/7](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/7)
 
 
-**<b>ג' פעמים: <b>יְהֹוָה צְבָאוֹת עִמָּנוּ, מִשְׂגָב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה:** </b></b>
+**ג' פעמים: יְהֹוָה צְבָאוֹת עִמָּנוּ, מִשְׂגָב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 8
@@ -68807,7 +68807,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/8](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/8)
 
 
-**<b>ג' פעמים: <b>יְהֹוָה צְבָאוֹת, אַשְׁרֵי אָדָם בּוֹטֵחַ בָּךְ:**</b></b>
+**ג' פעמים: יְהֹוָה צְבָאוֹת, אַשְׁרֵי אָדָם בּוֹטֵחַ בָּךְ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 9
@@ -68815,7 +68815,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/9](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/9)
 
 
-**<b>ג' פעמים: <b>יְהֹוָה הוֹשִׁיעָה | הַמֶּלֶךְ יַעֲנֵנוּ בְּיוֹם קָרְאֵנוּ:**</b></b>
+**ג' פעמים: יְהֹוָה הוֹשִׁיעָה | הַמֶּלֶךְ יַעֲנֵנוּ בְּיוֹם קָרְאֵנוּ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 10
@@ -68823,7 +68823,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/10](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/10)
 
 
-**<b>ג' פעמים: <b>הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל רַע יְבָרֵך אֶת הַנְּעָרִים וְיִקָרֵא בָּהֶם שְׁמִי וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק וְיִדְגוּ לָרֹב בְּקֶרֶב הָאָרֶץ:**</b></b>
+**ג' פעמים: הַמַּלְאָךְ הַגֹּאֵל אֹתִי מִכָּל רַע יְבָרֵך אֶת הַנְּעָרִים וְיִקָרֵא בָּהֶם שְׁמִי וְשֵׁם אֲבֹתַי אַבְרָהָם וְיִצְחָק וְיִדְגוּ לָרֹב בְּקֶרֶב הָאָרֶץ:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 11
@@ -68831,7 +68831,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/11](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/11)
 
 
-**<b>ז' פעמים: <b>לִישׁוּעָתְךָ קִוִּיתִי יְהֹוָה. לְפֻרְקָנָךְ סַבָּרִית יְהֹוָה:**</b></b>
+**ז' פעמים: לִישׁוּעָתְךָ קִוִּיתִי יְהֹוָה. לְפֻרְקָנָךְ סַבָּרִית יְהֹוָה:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 12
@@ -68839,7 +68839,7 @@ In the day of dread, I call upon You. Let me not be oppressed by the insolent—
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/12](https://torahapp.org/share/book/Siddur%20Sefard/s/Various%20Prayers%20%26%20Segulot,_Awesome%20Prayer%20of%20Rabbeinu%20Tam/r/12)
 
 
-**<b>ז' פעמים: <b>גָּד גְּדוּד יְגוּדֶנּוּ וְהוּא יָגֻד עָקֵב:**</b></b>
+**ז' פעמים: גָּד גְּדוּד יְגוּדֶנּוּ וְהוּא יָגֻד עָקֵב:**
 
 
 ###### Siddur Sefard, Various Prayers & Segulot, Awesome Prayer of Rabbeinu Tam 13
@@ -69979,7 +69979,7 @@ And we are by the poplars. There we hang our lyres.
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Al%20Naharot%20Bavel/r/7](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Al%20Naharot%20Bavel/r/7)
 
 
-**עַ֥ל נַהֲר֨וֹת ׀**בָּבֶ֗ל שָׁ֣ם יָ֭שַׁבְנוּ גַּם־בָּכִ֑ינוּ בְּ֝זָכְרֵ֗נוּ אֶת־צִיּֽוֹן׃ עַֽל־עֲרָבִ֥ים בְּתוֹכָ֑הּ תָּ֝לִ֗ינוּ כִּנֹּרוֹתֵֽינוּ׃ כִּ֤י שָׁ֨ם שְֽׁאֵל֪וּנוּ שׁוֹבֵ֡ינוּ דִּבְרֵי־שִׁ֭יר וְתוֹלָלֵ֣ינוּ שִׂמְחָ֑ה שִׁ֥ירוּ לָ֝֗נוּ מִשִּׁ֥יר צִיּֽוֹן׃ אֵ֗יךְ נָשִׁ֥יר אֶת־שִׁיר־יְהֹוָ֑ה עַ֝֗ל אַדְמַ֥ת נֵכָֽר׃ אִֽם־אֶשְׁכָּחֵ֥ךְ יְֽרוּשָׁלִָ֗ם תִּשְׁכַּ֥ח יְמִינִֽי׃ תִּדְבַּ֥ק־לְשׁוֹנִ֨י ׀ לְחִכִּי֮ אִם־לֹ֪א אֶ֫זְכְּרֵ֥כִי אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלִַ֑ם עַ֝֗ל רֹ֣אשׁ שִׂמְחָתִֽי׃ זְכֹ֤ר יְהֹוָ֨ה ׀ לִבְנֵ֬י אֱד֗וֹם אֵת֮ י֤וֹם יְֽרוּשָׁ֫לִָ֥ם הָ֭אֹ֣מְרִים עָ֤רוּ ׀ עָ֑רוּ עַ֝֗ד הַיְס֥וֹד בָּֽהּ׃ בַּת־בָּבֶ֗ל הַשְּׁד֫וּדָ֥ה אַשְׁרֵ֥י שֶׁיְשַׁלֶּם־לָ֑ךְ אֶת־גְּ֝מוּלֵ֗ךְ שֶׁגָּמַ֥לְתְּ לָֽנוּ׃ אַשְׁרֵ֤י ׀ שֶׁיֹּאחֵ֓ז וְנִפֵּ֬ץ אֶֽת־עֹ֝לָלַ֗יִךְ אֶל־הַסָּֽלַע׃
+**עַ֥ל נַהֲר֨וֹת ׀** בָּבֶ֗ל שָׁ֣ם יָ֭שַׁבְנוּ גַּם־בָּכִ֑ינוּ בְּ֝זָכְרֵ֗נוּ אֶת־צִיּֽוֹן׃ עַֽל־עֲרָבִ֥ים בְּתוֹכָ֑הּ תָּ֝לִ֗ינוּ כִּנֹּרוֹתֵֽינוּ׃ כִּ֤י שָׁ֨ם שְֽׁאֵל֪וּנוּ שׁוֹבֵ֡ינוּ דִּבְרֵי־שִׁ֭יר וְתוֹלָלֵ֣ינוּ שִׂמְחָ֑ה שִׁ֥ירוּ לָ֝֗נוּ מִשִּׁ֥יר צִיּֽוֹן׃ אֵ֗יךְ נָשִׁ֥יר אֶת־שִׁיר־יְהֹוָ֑ה עַ֝֗ל אַדְמַ֥ת נֵכָֽר׃ אִֽם־אֶשְׁכָּחֵ֥ךְ יְֽרוּשָׁלִָ֗ם תִּשְׁכַּ֥ח יְמִינִֽי׃ תִּדְבַּ֥ק־לְשׁוֹנִ֨י ׀ לְחִכִּי֮ אִם־לֹ֪א אֶ֫זְכְּרֵ֥כִי אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלִַ֑ם עַ֝֗ל רֹ֣אשׁ שִׂמְחָתִֽי׃ זְכֹ֤ר יְהֹוָ֨ה ׀ לִבְנֵ֬י אֱד֗וֹם אֵת֮ י֤וֹם יְֽרוּשָׁ֫לִָ֥ם הָ֭אֹ֣מְרִים עָ֤רוּ ׀ עָ֑רוּ עַ֝֗ד הַיְס֥וֹד בָּֽהּ׃ בַּת־בָּבֶ֗ל הַשְּׁד֫וּדָ֥ה אַשְׁרֵ֥י שֶׁיְשַׁלֶּם־לָ֑ךְ אֶת־גְּ֝מוּלֵ֗ךְ שֶׁגָּמַ֥לְתְּ לָֽנוּ׃ אַשְׁרֵ֤י ׀ שֶׁיֹּאחֵ֓ז וְנִפֵּ֬ץ אֶֽת־עֹ֝לָלַ֗יִךְ אֶל־הַסָּֽלַע׃
 
 
 By the rivers of Babylon, there we sat, sat and wept, as we thought of Zion. There on the poplars we hung up our lyres, for our captors asked us there for songs, our tormentors, for amusement, “Sing us one of the songs of Zion.” How can we sing a song of the LORD on alien soil? If I forget you, O Jerusalem, let my right hand wither; let my tongue stick to my palate if I cease to think of you, if I do not keep Jerusalem in memory even at my happiest hour. Remember, O LORD, against the Edomites the day of Jerusalem’s fall; how they cried, “Strip her, strip her to her very foundations!” Fair Babylon, you predator, a blessing on him who repays you in kind what you have inflicted on us; a blessing on him who seizes your babies and dashes them against the rocks!
@@ -70082,7 +70082,7 @@ Note: I could not preserve the rhyming scheme. In most stanzas it is three ident
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Arvit/r/2](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Arvit/r/2)
 
 
-**לְשֵׁם יִחוּד**קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוּד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל יִשְׂרָאֵל, הִנֵּה אֲנַחְנוּ בָּאִים לְהִתְפַּלֵּל תְּפִלַּת עַרְבִית שֶׁל תִּשְׁעָה בְּאָב, שֶׁתִּקֵּן יַעֲקֹב אָבִינוּ עָלָיו הַשָּׁלוֹם, עִם כָּל־הַמִּצְוֹת הַכְּלוּלוֹת בָּהּ, לְתַקֵּן אֶת שָׁרְשָׁהּ בְּמָקוֹם עֶלְיוֹן, לַעֲשׂות נַחַת רוּחַ לְיוֹצְרֵנוּ וְלַעֲשׂוֹת רְצוֹן בּוֹרְאֵנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
+**לְשֵׁם יִחוּד** קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוּד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל יִשְׂרָאֵל, הִנֵּה אֲנַחְנוּ בָּאִים לְהִתְפַּלֵּל תְּפִלַּת עַרְבִית שֶׁל תִּשְׁעָה בְּאָב, שֶׁתִּקֵּן יַעֲקֹב אָבִינוּ עָלָיו הַשָּׁלוֹם, עִם כָּל־הַמִּצְוֹת הַכְּלוּלוֹת בָּהּ, לְתַקֵּן אֶת שָׁרְשָׁהּ בְּמָקוֹם עֶלְיוֹן, לַעֲשׂות נַחַת רוּחַ לְיוֹצְרֵנוּ וְלַעֲשׂוֹת רְצוֹן בּוֹרְאֵנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Night, Arvit 3
@@ -70470,7 +70470,7 @@ It is customary to recite a פסוק that corresponds to one’s name here
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Arvit/r/49](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night,_Arvit/r/49)
 
 
-**יִֽהְי֥וּ לְרָצ֨וֹן** ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃****
+**יִֽהְי֥וּ לְרָצ֨וֹן** ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Night, Arvit 50
@@ -70481,7 +70481,7 @@ It is customary to recite a פסוק that corresponds to one’s name here
 נהוג שהיחיד ישאל כאן את צרכיו ואז יחזור על הפסוק יהיו לרצון, וכן מי ששכח לומר עננו יאמרנו כאן
 
 
-One who forgot to recite עננו should say it here. It is customary to pray for personal requests at this point and repeat יהיו לרצון again.****
+One who forgot to recite עננו should say it here. It is customary to pray for personal requests at this point and repeat יהיו לרצון again.
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Night, Arvit 51
@@ -72435,7 +72435,7 @@ Remember, Hashem, the ten martyrs who fell by the hands of harsh kings to the sw
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night/r/13:1](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Night/r/13:1)
 
 
-**אֲלֵיכֶם עֵדָה**קְדוֹשָׁה. אֶשְׁאַל מִכֶּם שְׁאֵלוֹת.
+**אֲלֵיכֶם עֵדָה** קְדוֹשָׁה. אֶשְׁאַל מִכֶּם שְׁאֵלוֹת.
 
 
 To you, holy nation, I ask of you questions:
@@ -73060,7 +73060,7 @@ The seraphim stopped their song, and the chayot and ofanim stopped their watch o
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Day/r/6:1](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Day/r/6:1)
 
 
-**אַךְ זֶה**הַיּוֹם יוֹם פְּקוּדַת חוֹבִי. הֵלִילוּ לַיּוֹם נִשְׁמַע בְּכָל סְבִיבִי. כִּי בוֹ גָּבַר הָעִקֵּשׁ וַיִּטְרוֹף כְּלָבִיא. זִמּוֹתַי נִתְּקוּ מוֹרָשֵׁי לְבָבִי: בָּא שׁוֹדֵד בְּיוֹם שׁוֹאָה וְשָׁרָשָׁיו שֻׁבָּלוּ. וְשַׁעֲרֵי בֵית תִּפְאַרְתִּי בְּלַהַב אֵשׁ אֻכָּלוּ. מַלְכָּהּ וְשָׂרֶיהָ בַּגּוֹיִם בְּחֶרֶב זָר חֻלָּלוּ. וַיַּאֲבֵל חֵיל וְחוֹמָה יַחְדָּו אֻמְלָלוּ: גְּאוֹנֵי עֲלִיזִים דְּבִיר קָדְשִׁי חֵרַמּוּ. אֲכָלוּנִי הֲמָמוּנִי וְכָל טוּבִי הֵתַמּוּ. רָאִיתָ נִקְמָתָם עֵת קָרְאוּ וְלֹא דָמּוּ. כִּי אָכַל אֶת יַעֲקֹב וְאֶת נָוֵהוּ הֵשַׁמּוּ: דּוֹבִים בּוֹסְסוּ שַׁעַר וַיִּפְרְצוּ חוֹמָה. וְשָׂרָתִי בַמְּדִינוֹת שָׂמוּהָ שׁוֹמֵמָה. כֹּהֲנֶיהָ נֶהֶרְגוּ בְּזַעַם אַף וְחֵמָה. מִחוּץ תְּשַׁכֵּל חֶרֶב וּמֵחֲדָרִים אֵימָה: הֲשָׁכַח חַנּוֹת אֵל וְאִם יָדוֹ תִּקְצַר. אָמְרוּ בְנֵי צִיּוֹן עֵת עָמְדָם בַּמֵּצַר. דַּלְתֵי רַחֲמֶיךָ סָגַרְתָּ בְּמַעֲצַר. עוֹלָלֶיהָ הָלְכוּ שְׁבִי לִפְנֵי צָר: הֲמוֹנֵי יְוָנִים בָּאוּ מִקְדָּשׁ זְבוּלָךְ. חִלְּלוּ הַמִּקְדָּשׁ הַמָּעוֹז דְּבִיר הֵיכָלָךְ. בָּאוּ הַנְּבָלִים וְטִמְּאוּ בֵּית הִלּוּלָךְ. אֲשֶׁר צִוִּיתָ לֹא יָבוֹאוּ בַּקָּהָל לָךְ: וַתֹּאמֶר צִיּוֹן אַלְלַי לִי אַלְלַי. כִּי שַׁדַּי זְנָחָנִי וַיְשַׂגֵּב מְחַבְּלַי. בְּתוּלוֹתַי הָלְכוּ שְׁבִי וְרֻטְּשׁוּ עוֹלְלַי. מִי יִתֵּן אֵיפֹה וְיִכָּתְבוּן מִלָּי: זֶה כַמֶּה אֲנִי סְגוּרָה בִּמְגוּרֵי מַדּוּחַי. מִקְדָּשִׁי נָשַׁמּוּ וְנִשְׁבְּרוּ בְּרִיחַי. הֲיֵשׁ מַכְאוֹב כְּמַכְאוֹבִי רֵעוֹתַי וְאַחַי. אֲנִי יְתוֹמָה וְאָבִי חַי: (חַנּוּן עַד אָנָה תְּהִי נַחֲלָתְךָ חֲרֵבָה. נְטוּשָׁה בְיַד זָרִים וַעֲזוּבָה. שַׁדַּי שׁוּר תַּמְרוּרָהּ וְנַאֲקָתָהּ הַקְשִׁיבָה. הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ וְֽנָשׁ֔וּבָה:)
+**אַךְ זֶה** הַיּוֹם יוֹם פְּקוּדַת חוֹבִי. הֵלִילוּ לַיּוֹם נִשְׁמַע בְּכָל סְבִיבִי. כִּי בוֹ גָּבַר הָעִקֵּשׁ וַיִּטְרוֹף כְּלָבִיא. זִמּוֹתַי נִתְּקוּ מוֹרָשֵׁי לְבָבִי: בָּא שׁוֹדֵד בְּיוֹם שׁוֹאָה וְשָׁרָשָׁיו שֻׁבָּלוּ. וְשַׁעֲרֵי בֵית תִּפְאַרְתִּי בְּלַהַב אֵשׁ אֻכָּלוּ. מַלְכָּהּ וְשָׂרֶיהָ בַּגּוֹיִם בְּחֶרֶב זָר חֻלָּלוּ. וַיַּאֲבֵל חֵיל וְחוֹמָה יַחְדָּו אֻמְלָלוּ: גְּאוֹנֵי עֲלִיזִים דְּבִיר קָדְשִׁי חֵרַמּוּ. אֲכָלוּנִי הֲמָמוּנִי וְכָל טוּבִי הֵתַמּוּ. רָאִיתָ נִקְמָתָם עֵת קָרְאוּ וְלֹא דָמּוּ. כִּי אָכַל אֶת יַעֲקֹב וְאֶת נָוֵהוּ הֵשַׁמּוּ: דּוֹבִים בּוֹסְסוּ שַׁעַר וַיִּפְרְצוּ חוֹמָה. וְשָׂרָתִי בַמְּדִינוֹת שָׂמוּהָ שׁוֹמֵמָה. כֹּהֲנֶיהָ נֶהֶרְגוּ בְּזַעַם אַף וְחֵמָה. מִחוּץ תְּשַׁכֵּל חֶרֶב וּמֵחֲדָרִים אֵימָה: הֲשָׁכַח חַנּוֹת אֵל וְאִם יָדוֹ תִּקְצַר. אָמְרוּ בְנֵי צִיּוֹן עֵת עָמְדָם בַּמֵּצַר. דַּלְתֵי רַחֲמֶיךָ סָגַרְתָּ בְּמַעֲצַר. עוֹלָלֶיהָ הָלְכוּ שְׁבִי לִפְנֵי צָר: הֲמוֹנֵי יְוָנִים בָּאוּ מִקְדָּשׁ זְבוּלָךְ. חִלְּלוּ הַמִּקְדָּשׁ הַמָּעוֹז דְּבִיר הֵיכָלָךְ. בָּאוּ הַנְּבָלִים וְטִמְּאוּ בֵּית הִלּוּלָךְ. אֲשֶׁר צִוִּיתָ לֹא יָבוֹאוּ בַּקָּהָל לָךְ: וַתֹּאמֶר צִיּוֹן אַלְלַי לִי אַלְלַי. כִּי שַׁדַּי זְנָחָנִי וַיְשַׂגֵּב מְחַבְּלַי. בְּתוּלוֹתַי הָלְכוּ שְׁבִי וְרֻטְּשׁוּ עוֹלְלַי. מִי יִתֵּן אֵיפֹה וְיִכָּתְבוּן מִלָּי: זֶה כַמֶּה אֲנִי סְגוּרָה בִּמְגוּרֵי מַדּוּחַי. מִקְדָּשִׁי נָשַׁמּוּ וְנִשְׁבְּרוּ בְּרִיחַי. הֲיֵשׁ מַכְאוֹב כְּמַכְאוֹבִי רֵעוֹתַי וְאַחַי. אֲנִי יְתוֹמָה וְאָבִי חַי: (חַנּוּן עַד אָנָה תְּהִי נַחֲלָתְךָ חֲרֵבָה. נְטוּשָׁה בְיַד זָרִים וַעֲזוּבָה. שַׁדַּי שׁוּר תַּמְרוּרָהּ וְנַאֲקָתָהּ הַקְשִׁיבָה. הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ וְֽנָשׁ֔וּבָה:)
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Day 7:1
@@ -74724,7 +74724,7 @@ Some say the following
 [https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Day/r/24:1](https://torahapp.org/share/book/Seder%20Tisha%20B%27Av%20%28Edot%20HaMizrach%29/s/Tisha%20B%27Av%20Day/r/24:1)
 
 
-**לִשְׁכִינָה עָלְתָה.**וִילָלָה כִּי רָבְתָה. אַלְלַי לִי אוֹיָה לִי:
+**לִשְׁכִינָה עָלְתָה.** וִילָלָה כִּי רָבְתָה. אַלְלַי לִי אוֹיָה לִי:
 
 
 ###### Seder Tisha B'Av (Edot HaMizrach), Tisha B'Av Day 24:2

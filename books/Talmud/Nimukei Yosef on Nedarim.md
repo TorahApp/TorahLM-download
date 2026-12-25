@@ -1758,7 +1758,7 @@ Version (He): Vilna Edition (Segments: 945, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Nedarim/r/6b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Nedarim/r/6b:9)
 
 
-**ומדירו.**שא"ל קונם כל מה שתהנה ממני אם לא תבא לאכול עמי:
+**ומדירו.** שא"ל קונם כל מה שתהנה ממני אם לא תבא לאכול עמי:
 
 
 ###### Nimukei Yosef on Nedarim 6b:10

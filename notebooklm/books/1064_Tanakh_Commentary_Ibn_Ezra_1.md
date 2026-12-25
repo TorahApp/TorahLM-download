@@ -43952,7 +43952,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Numbers/r/2:32:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Numbers/r/2:32:1)
 
 
-**אלה פקודי בני ישראל.** **וכן נסעו.** כאשר היו ביום שהתפקדו והנה בעשרים יום לא מת אחד מהם וזה דבר פלא:
+**אלה פקודי בני ישראל. וכן נסעו.** כאשר היו ביום שהתפקדו והנה בעשרים יום לא מת אחד מהם וזה דבר פלא:
 
 
 THESE ARE THEY THAT WERE NUMBERED OF THE CHILDREN OF ISRAEL. When they journeyed,²⁶ they were the same number as on the day that they were counted.²⁷ Thus not one of them died in twenty days. This is a great wonder.
@@ -45233,7 +45233,7 @@ AND ALL THE INSTRUMENTS OF THEIR SERVICE. Such as tables, pegs, and cords.
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Numbers/r/4:26:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Numbers/r/4:26:2)
 
 
-**ואת כל אשר יעשה.** **להם.** לכלי העבודה או למשכן ולמזבח:
+**ואת כל אשר יעשה. להם.** לכלי העבודה או למשכן ולמזבח:
 
 
 AND WHATSOEVER THERE MAY BE TO DO WITH THEM. The instruments of service, or the tabernacle and the altar.
@@ -48591,7 +48591,7 @@ footnotes:
 A CAKE. Some say that the *lamed* of *leshad* (cake) is superfluous.⁴³ It is similar to the *lamed* of *shalanan* (at ease)⁴⁴ in *at ease and quiet* (Job 21:23). The word *ha-shamen* (with oil) should have been ultimately accented⁴⁵ because⁴⁶ the word *shamen* (oil) is an adjective.⁴⁷ However, I believe that the *lamed* of *leshad* is a root letter. The word *leshad* is similar to the word *leshadi* (my sap) in *My sap was turned* (Ps. 32:4). *My* (leshadi) *sap* stands in contrast to *the droughts* (charvone) in *the droughts of summer* (*Ibid*.)*. Leshad* refers to the finest part of the oil that floats on top of all oil. In this case, the word *ha-shamen* is penultimately vocalized in accordance with the meaning of the word.⁴⁸
 
 footnotes:
-⁴³ The basic word is shad (breast). According to this interpretation, leshad ha-shamen means breast of the oil. See Sifre on Num. 11:8. “Just as the suckling imbibes, so to speak, every possible flavor with the mother-milk, so the Israelites found all flavors in the manna” (translated by Rosenbaum  Silbermann, Num. p. 54). So too Rashi, “Our Rabbis explained it as meaning breasts.”
+⁴³ The basic word is shad (breast). According to this interpretation, leshad ha-shamen means breast of the oil. See Sifre on Num. 11:8. “Just as the suckling imbibes, so to speak, every possible flavor with the mother-milk, so the Israelites found all flavors in the manna” (translated by Rosenbaum & Silbermann, Num. p. 54). So too Rashi, “Our Rabbis explained it as meaning breasts.”
 ⁴⁴ The basic word being sha’anan.
 ⁴⁵ However, ha-shamen is ultimately accented. When the word shemen or shamen is a noun, it is penultimately accented; when an adjective, it is ultimately accented.
 ⁴⁶ According to this interpretation.
@@ -54522,7 +54522,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Numbers/r/20:26:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Numbers/r/20:26:1)
 
 
-**והפשט.** **והלבשתם.** יוצאים לשנים פעולים:
+**והפשט. והלבשתם.** יוצאים לשנים פעולים:
 
 
 AND STRIP…AND PUT THEM UPON. *Ve-hafshet* (and strip) and *ve-hilbashtam* (and put them upon) are *hifils*.
@@ -62340,7 +62340,7 @@ footnotes:
 **על הכסלים.** ידוע והוא מגזרת כוכבי השמים וכסיליהם:
 
 
-BY THE LOINS. The meaning of the term *kesalim* (loins) is known. It is related to the word *kesilehem*² (constellations thereof) in *and the constellations thereof* (Is**. 13:10).³
+BY THE LOINS. The meaning of the term *kesalim* (loins) is known. It is related to the word *kesilehem*² (constellations thereof) in *and the constellations thereof* (Is. 13:10).³
 
 footnotes:
 ² According to I.E. the literal meaning of kesilehem is, their flanks.
@@ -67716,7 +67716,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Leviticus/r/13:58:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Leviticus/r/13:58:3)
 
 
-ומלת **וכבס<b> פעל שלא נקרא שם פועלו:**</b>
+ומלת **וכבס פעל שלא נקרא שם פועלו:**
 
 
 *Ve-khubbas* (it shall be washed) is a *pu’al*.⁹³

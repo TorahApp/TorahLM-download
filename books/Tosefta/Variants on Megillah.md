@@ -27,7 +27,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:1)
 
 
-**כרכים**| ד א ל כרכין.
+**כרכים** | ד א ל כרכין.
 
 
 ###### Variants on Megillah 1:1:2
@@ -35,7 +35,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:2)
 
 
-**חומה מימות**| ד חומ' מימו'.
+**חומה מימות** | ד חומ' מימו'.
 
 
 ###### Variants on Megillah 1:1:3
@@ -43,7 +43,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:3)
 
 
-**בחמשה**| ד בחמש'.
+**בחמשה** | ד בחמש'.
 
 
 ###### Variants on Megillah 1:1:4
@@ -51,7 +51,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:4)
 
 
-**ר' (ב"פ)**| ד רבי.
+**ר' (ב"פ)** | ד רבי.
 
 
 ###### Variants on Megillah 1:1:5
@@ -59,7 +59,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:5)
 
 
-**יהושע**| ד יהודה.
+**יהושע** | ד יהודה.
 
 
 ###### Variants on Megillah 1:1:6
@@ -67,7 +67,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:6)
 
 
-**קרח'**| ד א קרחה ל קרחא.
+**קרח'** | ד א קרחה ל קרחא.
 
 
 ###### Variants on Megillah 1:1:7
@@ -75,7 +75,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:7)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Megillah 1:1:8
@@ -83,7 +83,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Megillah 1:1:9
@@ -91,7 +91,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:9)
 
 
-**יוסה**| ד א ל יוסי.
+**יוסה** | ד א ל יוסי.
 
 
 ###### Variants on Megillah 1:1:10
@@ -99,7 +99,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:10)
 
 
-**בן**| ד ברבי א ל בר'.
+**בן** | ד ברבי א ל בר'.
 
 
 ###### Variants on Megillah 1:1:11
@@ -107,7 +107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:11)
 
 
-**לשושן**| א בשושן.
+**לשושן** | א בשושן.
 
 
 ###### Variants on Megillah 1:1:12
@@ -115,7 +115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:12)
 
 
-**חומ'**| ד א ל חומה.
+**חומ'** | ד א ל חומה.
 
 
 ###### Variants on Megillah 1:1:13
@@ -123,7 +123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:13)
 
 
-**מימות... נון**| א ח'.
+**מימות... נון** | א ח'.
 
 
 ###### Variants on Megillah 1:1:14
@@ -131,7 +131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:14)
 
 
-**ומדינה**| ד ח'.
+**ומדינה** | ד ח'.
 
 
 ###### Variants on Megillah 1:1:15
@@ -139,7 +139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:15)
 
 
-**עיר**| פ ועיר.
+**עיר** | פ ועיר.
 
 
 ###### Variants on Megillah 1:1:16
@@ -147,7 +147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:1:16)
 
 
-**ונראין**| א והנראין ל והן נראין.
+**ונראין** | א והנראין ל והן נראין.
 
 
 
@@ -158,7 +158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:1)
 
 
-**היוצאין**| ל יוצאין.
+**היוצאין** | ל יוצאין.
 
 
 ###### Variants on Megillah 1:2:2
@@ -166,7 +166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:2)
 
 
-**בשיירה**| א בשיירא.
+**בשיירה** | א בשיירא.
 
 
 ###### Variants on Megillah 1:2:3
@@ -174,7 +174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:3)
 
 
-**ומפרשין**| א והמפרשין.
+**ומפרשין** | א והמפרשין.
 
 
 ###### Variants on Megillah 1:2:4
@@ -182,7 +182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:4)
 
 
-**קורין**| א קורין [עמהן] ל קוראין.
+**קורין** | א קורין [עמהן] ל קוראין.
 
 
 ###### Variants on Megillah 1:2:5
@@ -190,7 +190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:5)
 
 
-**בארבעה**| ד בארבע.
+**בארבעה** | ד בארבע.
 
 
 ###### Variants on Megillah 1:2:6
@@ -198,7 +198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:6)
 
 
-**עש'**| ד א ל עשר.
+**עש'** | ד א ל עשר.
 
 
 ###### Variants on Megillah 1:2:7
@@ -206,7 +206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:7)
 
 
-**בערב**| א ערב.
+**בערב** | א ערב.
 
 
 ###### Variants on Megillah 1:2:8
@@ -214,7 +214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:8)
 
 
-**המוקפין**| ל מוקפין.
+**המוקפין** | ל מוקפין.
 
 
 ###### Variants on Megillah 1:2:9
@@ -222,7 +222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:9)
 
 
-**בו**| ד א ל [קורין] בו.
+**בו** | ד א ל [קורין] בו.
 
 
 ###### Variants on Megillah 1:2:10
@@ -230,7 +230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:10)
 
 
-**ר'**| ד רבי א [אמ'] ר'.
+**ר'** | ד רבי א [אמ'] ר'.
 
 
 ###### Variants on Megillah 1:2:11
@@ -238,7 +238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:11)
 
 
-**יוסה**| ד א ל יוסי.
+**יוסה** | ד א ל יוסי.
 
 
 ###### Variants on Megillah 1:2:12
@@ -246,7 +246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:12)
 
 
-**אומ'1**| ד אומר. א ח'.
+**אומ'1** | ד אומר. א ח'.
 
 
 ###### Variants on Megillah 1:2:13
@@ -254,7 +254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:13)
 
 
-**אומ'2**| ד אומר.
+**אומ'2** | ד אומר.
 
 
 ###### Variants on Megillah 1:2:14
@@ -262,7 +262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:14)
 
 
-**אבל**| א אלא.
+**אבל** | א אלא.
 
 
 ###### Variants on Megillah 1:2:15
@@ -270,7 +270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:15)
 
 
-**בו ביום**| א בארבעה עשר.
+**בו ביום** | א בארבעה עשר.
 
 
 ###### Variants on Megillah 1:2:16
@@ -278,7 +278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:16)
 
 
-**ר' או'**| ד רבי אומר א אמ' ר' ל ר' אומ'.
+**ר' או'** | ד רבי אומר א אמ' ר' ל ר' אומ'.
 
 
 ###### Variants on Megillah 1:2:17
@@ -286,7 +286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:17)
 
 
-**אומ'**| ד אומר ל או'.
+**אומ'** | ד אומר ל או'.
 
 
 ###### Variants on Megillah 1:2:18
@@ -294,7 +294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:18)
 
 
-**ונדחו**| ד ונידחו.
+**ונדחו** | ד ונידחו.
 
 
 ###### Variants on Megillah 1:2:19
@@ -302,7 +302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:2:19)
 
 
-**הכניסה**| ד הכנסה ל כניסה.
+**הכניסה** | ד הכנסה ל כניסה.
 
 
 
@@ -313,7 +313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:1)
 
 
-**אמ' ר'**| ד אמר רבי.
+**אמ' ר'** | ד אמר רבי.
 
 
 ###### Variants on Megillah 1:3:2
@@ -321,7 +321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:2)
 
 
-**יוסי**| ד א ל יהודה.
+**יוסי** | ד א ל יהודה.
 
 
 ###### Variants on Megillah 1:3:3
@@ -329,7 +329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:3)
 
 
-**אימתי**| ד אימת.
+**אימתי** | ד אימת.
 
 
 ###### Variants on Megillah 1:3:4
@@ -337,7 +337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:4)
 
 
-**במקום**| ד א ל מקום.
+**במקום** | ד א ל מקום.
 
 
 ###### Variants on Megillah 1:3:5
@@ -345,7 +345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:5)
 
 
-**בשיני**| ד ל בשני.
+**בשיני** | ד ל בשני.
 
 
 ###### Variants on Megillah 1:3:6
@@ -353,7 +353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:6)
 
 
-**וחמישי**| ד א ובחמישי ל ובחמשי.
+**וחמישי** | ד א ובחמישי ל ובחמשי.
 
 
 ###### Variants on Megillah 1:3:7
@@ -361,7 +361,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:7)
 
 
-**מקום**| ד מקו'.
+**מקום** | ד מקו'.
 
 
 ###### Variants on Megillah 1:3:8
@@ -369,7 +369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:8)
 
 
-**לא**| א ח'.
+**לא** | א ח'.
 
 
 ###### Variants on Megillah 1:3:9
@@ -377,7 +377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:9)
 
 
-**בשיני**| ד ל בשני.
+**בשיני** | ד ל בשני.
 
 
 ###### Variants on Megillah 1:3:10
@@ -385,7 +385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:10)
 
 
-**ולא**| א ח'.
+**ולא** | א ח'.
 
 
 ###### Variants on Megillah 1:3:11
@@ -393,7 +393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:11)
 
 
-**בחמשי**| א ובחמישי ל בחמישי.
+**בחמשי** | א ובחמישי ל בחמישי.
 
 
 ###### Variants on Megillah 1:3:12
@@ -401,7 +401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:12)
 
 
-**ומסתכנין**| ד ל ומסתכלין א ומתכנסין.
+**ומסתכנין** | ד ל ומסתכלין א ומתכנסין.
 
 
 ###### Variants on Megillah 1:3:13
@@ -409,7 +409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:13)
 
 
-**אל**| ד אין א לא.
+**אל** | ד אין א לא.
 
 
 ###### Variants on Megillah 1:3:14
@@ -417,7 +417,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:14)
 
 
-**יסתכנו**| ד מסתכלן א יתכנסו ל יסתכלו.
+**יסתכנו** | ד מסתכלן א יתכנסו ל יסתכלו.
 
 
 ###### Variants on Megillah 1:3:15
@@ -425,7 +425,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:3:15)
 
 
-**בה**| א ח'.
+**בה** | א ח'.
 
 
 
@@ -436,7 +436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:1)
 
 
-**מקרא מגלה**| א קריית מגילה.
+**מקרא מגלה** | א קריית מגילה.
 
 
 ###### Variants on Megillah 1:4:2
@@ -444,7 +444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:2)
 
 
-**ותרומת**| ד ותרומות.
+**ותרומת** | ד ותרומות.
 
 
 ###### Variants on Megillah 1:4:3
@@ -452,7 +452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:3)
 
 
-**מילה**| א מעילה.
+**מילה** | א מעילה.
 
 
 ###### Variants on Megillah 1:4:4
@@ -460,7 +460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:4)
 
 
-**וזמן**| א ל זמן.
+**וזמן** | א ל זמן.
 
 
 ###### Variants on Megillah 1:4:5
@@ -468,7 +468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:5)
 
 
-**הכהנים**| ד כהנים.
+**הכהנים** | ד כהנים.
 
 
 ###### Variants on Megillah 1:4:6
@@ -476,7 +476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:6)
 
 
-**תשעה**| ל ותשעה.
+**תשעה** | ל ותשעה.
 
 
 ###### Variants on Megillah 1:4:7
@@ -484,7 +484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:7)
 
 
-**אע"פ**| ד א אף על פי.
+**אע"פ** | ד א אף על פי.
 
 
 ###### Variants on Megillah 1:4:8
@@ -492,7 +492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:8)
 
 
-**מקדימין**| ד מקדימי'.
+**מקדימין** | ד מקדימי'.
 
 
 ###### Variants on Megillah 1:4:9
@@ -500,7 +500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:9)
 
 
-**מאחרין קורין**| ד מאחרי' קורי'.
+**מאחרין קורין** | ד מאחרי' קורי'.
 
 
 ###### Variants on Megillah 1:4:10
@@ -508,7 +508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:10)
 
 
-**המגלה**| ד א המגילה.
+**המגלה** | ד א המגילה.
 
 
 ###### Variants on Megillah 1:4:11
@@ -516,7 +516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:11)
 
 
-**וגובין**| א גובין.
+**וגובין** | א גובין.
 
 
 ###### Variants on Megillah 1:4:12
@@ -524,7 +524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:12)
 
 
-**שאין**| א ל [לפי] שאין.
+**שאין** | א ל [לפי] שאין.
 
 
 ###### Variants on Megillah 1:4:13
@@ -532,7 +532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:13)
 
 
-**נשואות**| ד נשואו'.
+**נשואות** | ד נשואו'.
 
 
 ###### Variants on Megillah 1:4:14
@@ -540,7 +540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:14)
 
 
-**ליום**| ד ליו'.
+**ליום** | ד ליו'.
 
 
 ###### Variants on Megillah 1:4:15
@@ -548,7 +548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:15)
 
 
-**מקרא**| ל המקרא.
+**מקרא** | ל המקרא.
 
 
 ###### Variants on Megillah 1:4:16
@@ -556,7 +556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:16)
 
 
-**מגלה**| ד מגילה. א ל ח'.
+**מגלה** | ד מגילה. א ל ח'.
 
 
 ###### Variants on Megillah 1:4:17
@@ -564,7 +564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:17)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Megillah 1:4:18
@@ -572,7 +572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:18)
 
 
-**נזכרים**| ד א ל נזכרים [ונעשים].
+**נזכרים** | ד א ל נזכרים [ונעשים].
 
 
 ###### Variants on Megillah 1:4:19
@@ -580,7 +580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:19)
 
 
-**וגו'**| ד וגומר ל [בכל דור ודור משפחה ומשפחה] וגו'.
+**וגו'** | ד וגומר ל [בכל דור ודור משפחה ומשפחה] וגו'.
 
 
 ###### Variants on Megillah 1:4:20
@@ -588,7 +588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:20)
 
 
-**ועוד**| א ל ח'.
+**ועוד** | א ל ח'.
 
 
 ###### Variants on Megillah 1:4:21
@@ -596,7 +596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:21)
 
 
-**לקיים**| א ומקיימין.
+**לקיים** | א ומקיימין.
 
 
 ###### Variants on Megillah 1:4:22
@@ -604,7 +604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:4:22)
 
 
-**בזמנה**| ד בזמנ'.
+**בזמנה** | ד בזמנ'.
 
 
 
@@ -615,7 +615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:1)
 
 
-**ומגבית**| א ל מגבית.
+**ומגבית** | א ל מגבית.
 
 
 ###### Variants on Megillah 1:5:2
@@ -623,7 +623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:2)
 
 
-**פורים2**| ד פורי'.
+**פורים2** | ד פורי'.
 
 
 ###### Variants on Megillah 1:5:3
@@ -631,7 +631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:3)
 
 
-**ושוחטין**| א שוחטין.
+**ושוחטין** | א שוחטין.
 
 
 ###### Variants on Megillah 1:5:4
@@ -639,7 +639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:4)
 
 
-**אותן**| א ח'.
+**אותן** | א ח'.
 
 
 ###### Variants on Megillah 1:5:5
@@ -647,7 +647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:5)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 1:5:6
@@ -655,7 +655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:6)
 
 
-**ליעזר**| ד אליעזר א ל אלעזר.
+**ליעזר** | ד אליעזר א ל אלעזר.
 
 
 ###### Variants on Megillah 1:5:7
@@ -663,7 +663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:7)
 
 
-**או'**| ד אומר ל אומ'.
+**או'** | ד אומר ל אומ'.
 
 
 ###### Variants on Megillah 1:5:8
@@ -671,7 +671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:8)
 
 
-**ממנו**| ד המינו א מהן.
+**ממנו** | ד המינו א מהן.
 
 
 ###### Variants on Megillah 1:5:9
@@ -679,7 +679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:9)
 
 
-**מאיר**| ד מאי'.
+**מאיר** | ד מאי'.
 
 
 ###### Variants on Megillah 1:5:10
@@ -687,7 +687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:10)
 
 
-**או'**| ד אומר א ל אומ'.
+**או'** | ד אומר א ל אומ'.
 
 
 ###### Variants on Megillah 1:5:11
@@ -695,7 +695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:11)
 
 
-**הלוה**| ד הלווה.
+**הלוה** | ד הלווה.
 
 
 ###### Variants on Megillah 1:5:12
@@ -703,7 +703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:12)
 
 
-**מחבירו**| א לחבירו ל מחברו.
+**מחבירו** | א לחבירו ל מחברו.
 
 
 ###### Variants on Megillah 1:5:13
@@ -711,7 +711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:13)
 
 
-**אל יקח בהן**| א ולקח בהם.
+**אל יקח בהן** | א ולקח בהם.
 
 
 ###### Variants on Megillah 1:5:14
@@ -719,7 +719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:14)
 
 
-**כלים**| ד כלי'.
+**כלים** | ד כלי'.
 
 
 ###### Variants on Megillah 1:5:15
@@ -727,7 +727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:15)
 
 
-**אל יקח**| א ולקח.
+**אל יקח** | א ולקח.
 
 
 ###### Variants on Megillah 1:5:16
@@ -735,7 +735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:16)
 
 
-**פירות**| א פירות [אסור].
+**פירות** | א פירות [אסור].
 
 
 ###### Variants on Megillah 1:5:17
@@ -743,7 +743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:17)
 
 
-**מלוה**| ד א ל המלוה.
+**מלוה** | ד א ל המלוה.
 
 
 ###### Variants on Megillah 1:5:18
@@ -751,7 +751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:18)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Megillah 1:5:19
@@ -759,7 +759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:19)
 
 
-**לעזר**| ד ל אלעזר א אלע'.
+**לעזר** | ד ל אלעזר א אלע'.
 
 
 ###### Variants on Megillah 1:5:20
@@ -767,7 +767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:20)
 
 
-**או'**| ד א ל אומ'.
+**או'** | ד א ל אומ'.
 
 
 ###### Variants on Megillah 1:5:21
@@ -775,7 +775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:21)
 
 
-**משם**| א ל משום.
+**משם** | א ל משום.
 
 
 ###### Variants on Megillah 1:5:22
@@ -783,7 +783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:22)
 
 
-**הלוה**| ד הלווה.
+**הלוה** | ד הלווה.
 
 
 ###### Variants on Megillah 1:5:23
@@ -791,7 +791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:23)
 
 
-**מחבירו**| ד מחברו א לחבירו.
+**מחבירו** | ד מחברו א לחבירו.
 
 
 ###### Variants on Megillah 1:5:24
@@ -799,7 +799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:24)
 
 
-**אל**| א לא.
+**אל** | א לא.
 
 
 ###### Variants on Megillah 1:5:25
@@ -807,7 +807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:25)
 
 
-**בהן2**| א בהם.
+**בהן2** | א בהם.
 
 
 ###### Variants on Megillah 1:5:26
@@ -815,7 +815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:26)
 
 
-**טלת (ב"פ)**| א ל טלית.
+**טלת (ב"פ)** | א ל טלית.
 
 
 ###### Variants on Megillah 1:5:27
@@ -823,7 +823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:27](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:27)
 
 
-**אל**| א לא.
+**אל** | א לא.
 
 
 ###### Variants on Megillah 1:5:28
@@ -831,7 +831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:28](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:5:28)
 
 
-**מלוה**| ד מלווה א ל המלוה.
+**מלוה** | ד מלווה א ל המלוה.
 
 
 
@@ -842,7 +842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:1)
 
 
-**המגלה**| ד א המגילה.
+**המגלה** | ד א המגילה.
 
 
 ###### Variants on Megillah 1:6:2
@@ -850,7 +850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:2)
 
 
-**ונתעברה**| ד ונתעבר'.
+**ונתעברה** | ד ונתעבר'.
 
 
 ###### Variants on Megillah 1:6:3
@@ -858,7 +858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:3)
 
 
-**שנה**| א ל השנה.
+**שנה** | א ל השנה.
 
 
 ###### Variants on Megillah 1:6:4
@@ -866,7 +866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:4)
 
 
-**צריכין לקרותה**| א קורין אותה.
+**צריכין לקרותה** | א קורין אותה.
 
 
 ###### Variants on Megillah 1:6:5
@@ -874,7 +874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:5)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Megillah 1:6:6
@@ -882,7 +882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:6)
 
 
-**שכל... הראשון**| א ח'.
+**שכל... הראשון** | א ח'.
 
 
 ###### Variants on Megillah 1:6:7
@@ -890,7 +890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:7)
 
 
-**מצות**| ד מצוות ל מצוה.
+**מצות** | ד מצוות ל מצוה.
 
 
 ###### Variants on Megillah 1:6:8
@@ -898,7 +898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:8)
 
 
-**שנוהגות**| ל שנוהגת.
+**שנוהגות** | ל שנוהגת.
 
 
 ###### Variants on Megillah 1:6:9
@@ -906,7 +906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:9)
 
 
-**השני**| ל שני.
+**השני** | ל שני.
 
 
 ###### Variants on Megillah 1:6:10
@@ -914,7 +914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:10)
 
 
-**אין**| ד ח'.
+**אין** | ד ח'.
 
 
 ###### Variants on Megillah 1:6:11
@@ -922,7 +922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:11)
 
 
-**אין... השיני**| ל ח'.
+**אין... השיני** | ל ח'.
 
 
 ###### Variants on Megillah 1:6:12
@@ -930,7 +930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:12)
 
 
-**ר'1**| ד רבי.
+**ר'1** | ד רבי.
 
 
 ###### Variants on Megillah 1:6:13
@@ -938,7 +938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:13)
 
 
-**לעזר**| ד אליעזר א אלעזר.
+**לעזר** | ד אליעזר א אלעזר.
 
 
 ###### Variants on Megillah 1:6:14
@@ -946,7 +946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:14)
 
 
-**בי ר'**| ד ברבי א בר'.
+**בי ר'** | ד ברבי א בר'.
 
 
 ###### Variants on Megillah 1:6:15
@@ -954,7 +954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:15)
 
 
-**יוסה**| ד א יוסי.
+**יוסה** | ד א יוסי.
 
 
 ###### Variants on Megillah 1:6:16
@@ -962,7 +962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:16)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Megillah 1:6:17
@@ -970,7 +970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:17)
 
 
-**משם**| ד א משום.
+**משם** | ד א משום.
 
 
 ###### Variants on Megillah 1:6:18
@@ -978,7 +978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:18)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 1:6:19
@@ -986,7 +986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:19)
 
 
-**זכריה**| ד זכרי'.
+**זכריה** | ד זכרי'.
 
 
 ###### Variants on Megillah 1:6:20
@@ -994,7 +994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:20)
 
 
-**צריכין לקרותה**| א קורין אותה.
+**צריכין לקרותה** | א קורין אותה.
 
 
 ###### Variants on Megillah 1:6:21
@@ -1002,7 +1002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:21)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Megillah 1:6:22
@@ -1010,7 +1010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:22)
 
 
-**שכל... השיני1**| ד א ח'.
+**שכל... השיני1** | ד א ח'.
 
 
 ###### Variants on Megillah 1:6:23
@@ -1018,7 +1018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:23)
 
 
-**נוהגות**| ל נוהגת.
+**נוהגות** | ל נוהגת.
 
 
 ###### Variants on Megillah 1:6:24
@@ -1026,7 +1026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:24)
 
 
-**הראשון**| ל ראשון.
+**הראשון** | ל ראשון.
 
 
 ###### Variants on Megillah 1:6:25
@@ -1034,7 +1034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:25)
 
 
-**רבן... גמליאל**| ל רשב"ג.
+**רבן... גמליאל** | ל רשב"ג.
 
 
 ###### Variants on Megillah 1:6:26
@@ -1042,7 +1042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:26)
 
 
-**משם**| ל משום.
+**משם** | ל משום.
 
 
 ###### Variants on Megillah 1:6:27
@@ -1050,7 +1050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:27](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:27)
 
 
-**יוסה**| ל יוסי.
+**יוסה** | ל יוסי.
 
 
 ###### Variants on Megillah 1:6:28
@@ -1058,7 +1058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:28](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:28)
 
 
-**צריכין... השיני1**| ל ח'.
+**צריכין... השיני1** | ל ח'.
 
 
 ###### Variants on Megillah 1:6:29
@@ -1066,7 +1066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:29](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:29)
 
 
-**שכל**| ל כל.
+**שכל** | ל כל.
 
 
 ###### Variants on Megillah 1:6:30
@@ -1074,7 +1074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:30](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:30)
 
 
-**מצות**| ד א מצוות.
+**מצות** | ד א מצוות.
 
 
 ###### Variants on Megillah 1:6:31
@@ -1082,7 +1082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:31](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:31)
 
 
-**שנוהגות**| ד הנוהגו' א הנוהגות.
+**שנוהגות** | ד הנוהגו' א הנוהגות.
 
 
 ###### Variants on Megillah 1:6:32
@@ -1090,7 +1090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:32](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:32)
 
 
-**השיני2**| ד ל שני.
+**השיני2** | ד ל שני.
 
 
 ###### Variants on Megillah 1:6:33
@@ -1098,7 +1098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:33](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:33)
 
 
-**אין**| ל ח'.
+**אין** | ל ח'.
 
 
 ###### Variants on Megillah 1:6:34
@@ -1106,7 +1106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:34](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:34)
 
 
-**נוהגות**| ד נוהגו' ל נוהגת.
+**נוהגות** | ד נוהגו' ל נוהגת.
 
 
 ###### Variants on Megillah 1:6:35
@@ -1114,7 +1114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:35](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:35)
 
 
-**הראשון**| ד ל ראשון.
+**הראשון** | ד ל ראשון.
 
 
 ###### Variants on Megillah 1:6:36
@@ -1122,7 +1122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:36](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:36)
 
 
-**מספד**| ד א מהספד ל מן הספד.
+**מספד** | ד א מהספד ל מן הספד.
 
 
 ###### Variants on Megillah 1:6:37
@@ -1130,7 +1130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:37](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:37)
 
 
-**ותענית**| ל והתענית.
+**ותענית** | ל והתענית.
 
 
 ###### Variants on Megillah 1:6:38
@@ -1138,7 +1138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:38](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:38)
 
 
-**שבזה**| א ל של זה.
+**שבזה** | א ל של זה.
 
 
 ###### Variants on Megillah 1:6:39
@@ -1146,7 +1146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:39](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:39)
 
 
-**ושבזה**| ד ושבז' א ל ושל זה.
+**ושבזה** | ד ושבז' א ל ושל זה.
 
 
 ###### Variants on Megillah 1:6:40
@@ -1154,7 +1154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:40](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:40)
 
 
-**שיני**| ד ל שני.
+**שיני** | ד ל שני.
 
 
 ###### Variants on Megillah 1:6:41
@@ -1162,7 +1162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:41](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:41)
 
 
-**תניין**| א תינין.
+**תניין** | א תינין.
 
 
 ###### Variants on Megillah 1:6:42
@@ -1170,7 +1170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:42](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:42)
 
 
-**ר'... תיו**| ד ח'.
+**ר'... תיו** | ד ח'.
 
 
 ###### Variants on Megillah 1:6:43
@@ -1178,7 +1178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:43](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:43)
 
 
-**אומ'**| ל או'.
+**אומ'** | ל או'.
 
 
 ###### Variants on Megillah 1:6:44
@@ -1186,7 +1186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:44](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:44)
 
 
-**שיני2**| ל שני.
+**שיני2** | ל שני.
 
 
 ###### Variants on Megillah 1:6:45
@@ -1194,7 +1194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:45](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:6:45)
 
 
-**תיו**| ל תנין.
+**תיו** | ל תנין.
 
 
 
@@ -1205,7 +1205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:1)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 1:7:2
@@ -1213,7 +1213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:2)
 
 
-**אומ'**| ד אומר ל או'.
+**אומ'** | ד אומר ל או'.
 
 
 ###### Variants on Megillah 1:7:3
@@ -1221,7 +1221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:3)
 
 
-**אף**| א ל ח'.
+**אף** | א ל ח'.
 
 
 ###### Variants on Megillah 1:7:4
@@ -1229,7 +1229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:4)
 
 
-**ר'**| ד רבי. א ח'.
+**ר'** | ד רבי. א ח'.
 
 
 ###### Variants on Megillah 1:7:5
@@ -1237,7 +1237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:5)
 
 
-**נחוניה**| ד נחניה א נחוניא.
+**נחוניה** | ד נחניה א נחוניא.
 
 
 ###### Variants on Megillah 1:7:6
@@ -1245,7 +1245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:6)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Megillah 1:7:7
@@ -1253,7 +1253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:7:7)
 
 
-**הכפורים**| א הכיפורים.
+**הכפורים** | א הכיפורים.
 
 
 
@@ -1264,7 +1264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:1)
 
 
-**שניות**| א ח'.
+**שניות** | א ח'.
 
 
 ###### Variants on Megillah 1:8:2
@@ -1272,7 +1272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:2)
 
 
-**חנויות**| ד חניות.
+**חנויות** | ד חניות.
 
 
 ###### Variants on Megillah 1:8:3
@@ -1280,7 +1280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:3)
 
 
-**בלבד**| א ח'.
+**בלבד** | א ח'.
 
 
 ###### Variants on Megillah 1:8:4
@@ -1288,7 +1288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:4)
 
 
-**המודר**| ד מודר.
+**המודר** | ד מודר.
 
 
 ###### Variants on Megillah 1:8:5
@@ -1296,7 +1296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:5)
 
 
-**הנאה מחבירו סתם**| א סתם הנאה מחבירו ל הנאה סתם מחברו.
+**הנאה מחבירו סתם** | א סתם הנאה מחבירו ל הנאה סתם מחברו.
 
 
 ###### Variants on Megillah 1:8:6
@@ -1304,7 +1304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:6)
 
 
-**מחבירו**| ד מחברו.
+**מחבירו** | ד מחברו.
 
 
 ###### Variants on Megillah 1:8:7
@@ -1312,7 +1312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:7)
 
 
-**הימנו**| א ל ממנו.
+**הימנו** | א ל ממנו.
 
 
 ###### Variants on Megillah 1:8:8
@@ -1320,7 +1320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:8)
 
 
-**וכלים שאין**| ד וכלי' שאי'.
+**וכלים שאין** | ד וכלי' שאי'.
 
 
 ###### Variants on Megillah 1:8:9
@@ -1328,7 +1328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:8:9)
 
 
-**שאין עושין**| א שעושין.
+**שאין עושין** | א שעושין.
 
 
 
@@ -1339,7 +1339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:1)
 
 
-**אין**| ד אי'.
+**אין** | ד אי'.
 
 
 ###### Variants on Megillah 1:9:2
@@ -1347,7 +1347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:2)
 
 
-**סתם**| ד סת'.
+**סתם** | ד סת'.
 
 
 ###### Variants on Megillah 1:9:3
@@ -1355,7 +1355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:3)
 
 
-**שלשים1**| ד ל'.
+**שלשים1** | ד ל'.
 
 
 ###### Variants on Megillah 1:9:4
@@ -1363,7 +1363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:4)
 
 
-**שהנזיר**| א ל שנזיר.
+**שהנזיר** | א ל שנזיר.
 
 
 ###### Variants on Megillah 1:9:5
@@ -1371,7 +1371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:5)
 
 
-**יום1**| ד א ליום.
+**יום1** | ד א ליום.
 
 
 ###### Variants on Megillah 1:9:6
@@ -1379,7 +1379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:6)
 
 
-**שלשים2**| ד שלשי'.
+**שלשים2** | ד שלשי'.
 
 
 ###### Variants on Megillah 1:9:7
@@ -1387,7 +1387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:7)
 
 
-**ואם גלח**| א אם גילח.
+**ואם גלח** | א אם גילח.
 
 
 ###### Variants on Megillah 1:9:8
@@ -1395,7 +1395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:8)
 
 
-**יום2**| ד א ביום.
+**יום2** | ד א ביום.
 
 
 ###### Variants on Megillah 1:9:9
@@ -1403,7 +1403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:9)
 
 
-**שלשים3**| ד ל'.
+**שלשים3** | ד ל'.
 
 
 ###### Variants on Megillah 1:9:10
@@ -1411,7 +1411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:10)
 
 
-**יצא**| כ"ה ל. ד ב [לא] יצא.
+**יצא** | כ"ה ל. ד ב [לא] יצא.
 
 
 ###### Variants on Megillah 1:9:11
@@ -1419,7 +1419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:11)
 
 
-**נזיר... יצא**| א ח'.
+**נזיר... יצא** | א ח'.
 
 
 ###### Variants on Megillah 1:9:12
@@ -1427,7 +1427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:12)
 
 
-**נזיר שלשים**| ד נזי' שלשי'.
+**נזיר שלשים** | ד נזי' שלשי'.
 
 
 ###### Variants on Megillah 1:9:13
@@ -1435,7 +1435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:13)
 
 
-**יגלח**| ד ל מגלח.
+**יגלח** | ד ל מגלח.
 
 
 ###### Variants on Megillah 1:9:14
@@ -1443,7 +1443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:14)
 
 
-**ליום**| ל יום.
+**ליום** | ל יום.
 
 
 ###### Variants on Megillah 1:9:15
@@ -1451,7 +1451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:15)
 
 
-**ביום**| ל יום.
+**ביום** | ל יום.
 
 
 ###### Variants on Megillah 1:9:16
@@ -1459,7 +1459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:16)
 
 
-**שלשים3**| ד שלשי'.
+**שלשים3** | ד שלשי'.
 
 
 ###### Variants on Megillah 1:9:17
@@ -1467,7 +1467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:17)
 
 
-**לא**| כ"ה ל. ד ב ח'.
+**לא** | כ"ה ל. ד ב ח'.
 
 
 ###### Variants on Megillah 1:9:18
@@ -1475,7 +1475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:18)
 
 
-**וזה1**| ל זה.
+**וזה1** | ל זה.
 
 
 ###### Variants on Megillah 1:9:19
@@ -1483,7 +1483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:19)
 
 
-**מצותן**| א מצותו.
+**מצותן** | א מצותו.
 
 
 ###### Variants on Megillah 1:9:20
@@ -1491,7 +1491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:9:20)
 
 
-**ליום**| ד ליו' א יום.
+**ליום** | ד ליו' א יום.
 
 
 
@@ -1502,7 +1502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:1)
 
 
-**תפיסה**| ד תפוסה א ל תבוסה.
+**תפיסה** | ד תפוסה א ל תבוסה.
 
 
 ###### Variants on Megillah 1:10:2
@@ -1510,7 +1510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:2)
 
 
-**על טומאת**| א ל [עליו] על ביאת.
+**על טומאת** | א ל [עליו] על ביאת.
 
 
 ###### Variants on Megillah 1:10:3
@@ -1518,7 +1518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:3)
 
 
-**מקדש**| ל בין השורות "ה" (קרי: המקדש).
+**מקדש** | ל בין השורות "ה" (קרי: המקדש).
 
 
 ###### Variants on Megillah 1:10:4
@@ -1526,7 +1526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:4)
 
 
-**וקדשיו**| א ל ח'.
+**וקדשיו** | א ל ח'.
 
 
 ###### Variants on Megillah 1:10:5
@@ -1534,7 +1534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:5)
 
 
-**תפיסה**| א ל תבוסה.
+**תפיסה** | א ל תבוסה.
 
 
 ###### Variants on Megillah 1:10:6
@@ -1542,7 +1542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:6)
 
 
-**נזיר**| ד נזי'.
+**נזיר** | ד נזי'.
 
 
 ###### Variants on Megillah 1:10:7
@@ -1550,7 +1550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:7)
 
 
-**על טומאת**| א ל [עליו] על ביאת.
+**על טומאת** | א ל [עליו] על ביאת.
 
 
 ###### Variants on Megillah 1:10:8
@@ -1558,7 +1558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:8)
 
 
-**מקדש**| ל המקדש.
+**מקדש** | ל המקדש.
 
 
 ###### Variants on Megillah 1:10:9
@@ -1566,7 +1566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:10:9)
 
 
-**וקדשיו**| א ל ח'.
+**וקדשיו** | א ל ח'.
 
 
 
@@ -1577,7 +1577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:1)
 
 
-**אין בין כזית וכו'**| בא באה כאן הי"ג ואח"כ הי"א ואילך.
+**אין בין כזית וכו'** | בא באה כאן הי"ג ואח"כ הי"א ואילך.
 
 
 ###### Variants on Megillah 1:11:2
@@ -1585,7 +1585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:2)
 
 
-**כזית... למת**| א המת לכזית מן המת.
+**כזית... למת** | א המת לכזית מן המת.
 
 
 ###### Variants on Megillah 1:11:3
@@ -1593,7 +1593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:3)
 
 
-**כזית2**| ד א ל שכזית.
+**כזית2** | ד א ל שכזית.
 
 
 ###### Variants on Megillah 1:11:4
@@ -1601,7 +1601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:4)
 
 
-**פתחו1**| ד פיתחו.
+**פתחו1** | ד פיתחו.
 
 
 ###### Variants on Megillah 1:11:5
@@ -1609,7 +1609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:11:5)
 
 
-**והמת**| ל המת.
+**והמת** | ל המת.
 
 
 
@@ -1620,7 +1620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:12:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:12:1)
 
 
-**אהל**| א חול.
+**אהל** | א חול.
 
 
 
@@ -1631,7 +1631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:13:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:13:1)
 
 
-**הבשר (ב"פ)**| א ל בשר.
+**הבשר (ב"פ)** | א ל בשר.
 
 
 
@@ -1642,7 +1642,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:14:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:14:1)
 
 
-**ראיות**| ד ראיו'.
+**ראיות** | ד ראיו'.
 
 
 ###### Variants on Megillah 1:14:2
@@ -1650,7 +1650,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:14:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:14:2)
 
 
-**זבה**| א ל וזבה.
+**זבה** | א ל וזבה.
 
 
 ###### Variants on Megillah 1:14:3
@@ -1658,7 +1658,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:14:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:14:3)
 
 
-**אינה**| ד אין.
+**אינה** | ד אין.
 
 
 
@@ -1669,7 +1669,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:1)
 
 
-**זבה לנדה**| א זב לנידה.
+**זבה לנדה** | א זב לנידה.
 
 
 ###### Variants on Megillah 1:15:2
@@ -1677,7 +1677,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:2)
 
 
-**זבה2**| ד [קרבן] זבה א נידה ל נדה.
+**זבה2** | ד [קרבן] זבה א נידה ל נדה.
 
 
 ###### Variants on Megillah 1:15:3
@@ -1685,7 +1685,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:3)
 
 
-**נדה**| א נידה.
+**נדה** | א נידה.
 
 
 ###### Variants on Megillah 1:15:4
@@ -1693,7 +1693,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:4)
 
 
-**לשומרת**| ב לשומרת [יבם] (ונמחק המוסגר בנקודות).
+**לשומרת** | ב לשומרת [יבם] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 1:15:5
@@ -1701,7 +1701,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:5)
 
 
-**שבעה**| א שבע.
+**שבעה** | א שבע.
 
 
 ###### Variants on Megillah 1:15:6
@@ -1709,7 +1709,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:15:6)
 
 
-**בלבד**| א ח'.
+**בלבד** | א ח'.
 
 
 
@@ -1720,7 +1720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:1)
 
 
-**אין**| ב אין [בית] (ונמחק המוסגר בנקודות).
+**אין** | ב אין [בית] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 1:16:2
@@ -1728,7 +1728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:2)
 
 
-**בית**| ד ל ח'.
+**בית** | ד ל ח'.
 
 
 ###### Variants on Megillah 1:16:3
@@ -1736,7 +1736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:3)
 
 
-**המוסגר 1**| א ל מוסגר.
+**המוסגר 1** | א ל מוסגר.
 
 
 ###### Variants on Megillah 1:16:4
@@ -1744,7 +1744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:4)
 
 
-**המוחלט**| א ל מוחלט.
+**המוחלט** | א ל מוחלט.
 
 
 ###### Variants on Megillah 1:16:5
@@ -1752,7 +1752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:5)
 
 
-**שבית**| ד שהבית.
+**שבית** | ד שהבית.
 
 
 ###### Variants on Megillah 1:16:6
@@ -1760,7 +1760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:6)
 
 
-**המוסגר2**| ד מוסג' א מוסגר.
+**המוסגר2** | ד מוסג' א מוסגר.
 
 
 ###### Variants on Megillah 1:16:7
@@ -1768,7 +1768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:7)
 
 
-**מתוכו1**| ב מתוכו [ומאחריו] (ונמחק המוסגר בנקודות).
+**מתוכו1** | ב מתוכו [ומאחריו] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 1:16:8
@@ -1776,7 +1776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:8)
 
 
-**והמוחלט**| א ל ומוחלט.
+**והמוחלט** | א ל ומוחלט.
 
 
 ###### Variants on Megillah 1:16:9
@@ -1784,7 +1784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:9)
 
 
-**ומאחריו**| ד ל ומאחוריו.
+**ומאחריו** | ד ל ומאחוריו.
 
 
 ###### Variants on Megillah 1:16:10
@@ -1792,7 +1792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:10)
 
 
-**זה**| א וזה.
+**זה** | א וזה.
 
 
 ###### Variants on Megillah 1:16:11
@@ -1800,7 +1800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:11)
 
 
-**מטמין**| ד מטמא א ל מטמאין.
+**מטמין** | ד מטמא א ל מטמאין.
 
 
 ###### Variants on Megillah 1:16:12
@@ -1808,7 +1808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:12)
 
 
-**מטמות**| ד מטמו' א מטמאות (וכן תוקן בל).
+**מטמות** | ד מטמו' א מטמאות (וכן תוקן בל).
 
 
 ###### Variants on Megillah 1:16:13
@@ -1816,7 +1816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:13)
 
 
-**מאחוריהן**| ל מאחריהן.
+**מאחוריהן** | ל מאחריהן.
 
 
 ###### Variants on Megillah 1:16:14
@@ -1824,7 +1824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:14)
 
 
-**לנדבות**| ל ונדבות.
+**לנדבות** | ל ונדבות.
 
 
 ###### Variants on Megillah 1:16:15
@@ -1832,7 +1832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:15)
 
 
-**שהמקדיש**| ל שהמקדש.
+**שהמקדיש** | ל שהמקדש.
 
 
 ###### Variants on Megillah 1:16:16
@@ -1840,7 +1840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:16)
 
 
-**נדבות**| א ונדבות.
+**נדבות** | א ונדבות.
 
 
 ###### Variants on Megillah 1:16:17
@@ -1848,7 +1848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:17)
 
 
-**אין**| ל אינו.
+**אין** | ל אינו.
 
 
 ###### Variants on Megillah 1:16:18
@@ -1856,7 +1856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:18)
 
 
-**משלם**| א משלמין ל חייב.
+**משלם** | א משלמין ל חייב.
 
 
 ###### Variants on Megillah 1:16:19
@@ -1864,7 +1864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:16:19)
 
 
-**הנאתן**| ד הנאתו.
+**הנאתן** | ד הנאתו.
 
 
 
@@ -1875,7 +1875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:1)
 
 
-**צבור**| א ל ציבור.
+**צבור** | א ל ציבור.
 
 
 ###### Variants on Megillah 1:17:2
@@ -1883,7 +1883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:2)
 
 
-**שנידר**| ד שנדר א הנידר ל שהוא נידר.
+**שנידר** | ד שנדר א הנידר ל שהוא נידר.
 
 
 ###### Variants on Megillah 1:17:3
@@ -1891,7 +1891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:3)
 
 
-**ונידב**| ד ונדב.
+**ונידב** | ד ונדב.
 
 
 ###### Variants on Megillah 1:17:4
@@ -1899,7 +1899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:4)
 
 
-**קרב... ונידב**| א ח'.
+**קרב... ונידב** | א ח'.
 
 
 ###### Variants on Megillah 1:17:5
@@ -1907,7 +1907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:5)
 
 
-**בבמת**| ד בבמ'.
+**בבמת** | ד בבמ'.
 
 
 ###### Variants on Megillah 1:17:6
@@ -1915,7 +1915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:6)
 
 
-**כל שאין**| ל וכל שאינו.
+**כל שאין** | ל וכל שאינו.
 
 
 ###### Variants on Megillah 1:17:7
@@ -1923,7 +1923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:7)
 
 
-**נידר**| ד נדר.
+**נידר** | ד נדר.
 
 
 ###### Variants on Megillah 1:17:8
@@ -1931,7 +1931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:8)
 
 
-**ונידב**| ד ונדב.
+**ונידב** | ד ונדב.
 
 
 ###### Variants on Megillah 1:17:9
@@ -1939,7 +1939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:9)
 
 
-**בבמת**| ד בבמ'.
+**בבמת** | ד בבמ'.
 
 
 ###### Variants on Megillah 1:17:10
@@ -1947,7 +1947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:10)
 
 
-**צבור**| א ל ציבור.
+**צבור** | א ל ציבור.
 
 
 ###### Variants on Megillah 1:17:11
@@ -1955,7 +1955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:11)
 
 
-**אין**| ד אי'.
+**אין** | ד אי'.
 
 
 ###### Variants on Megillah 1:17:12
@@ -1963,7 +1963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:12)
 
 
-**אין... אלא**| א ל ח'.
+**אין... אלא** | א ל ח'.
 
 
 ###### Variants on Megillah 1:17:13
@@ -1971,7 +1971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:13)
 
 
-**שילו**| ד שילה.
+**שילו** | ד שילה.
 
 
 ###### Variants on Megillah 1:17:14
@@ -1979,7 +1979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:14)
 
 
-**שבשילו**| ד שבשילה א ל שילה.
+**שבשילו** | ד שבשילה א ל שילה.
 
 
 ###### Variants on Megillah 1:17:15
@@ -1987,7 +1987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:15)
 
 
-**בנין**| א בית.
+**בנין** | א בית.
 
 
 ###### Variants on Megillah 1:17:16
@@ -1995,7 +1995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:16)
 
 
-**אבנים**| א ל [של] אבנים.
+**אבנים** | א ל [של] אבנים.
 
 
 ###### Variants on Megillah 1:17:17
@@ -2003,7 +2003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:17)
 
 
-**וירושלם... מלמעלה**| ד ח'.
+**וירושלם... מלמעלה** | ד ח'.
 
 
 ###### Variants on Megillah 1:17:18
@@ -2011,7 +2011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:18)
 
 
-**וירושלם**| ל ירושלם.
+**וירושלם** | ל ירושלם.
 
 
 ###### Variants on Megillah 1:17:19
@@ -2019,7 +2019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:19)
 
 
-**בנין**| א בית.
+**בנין** | א בית.
 
 
 ###### Variants on Megillah 1:17:20
@@ -2027,7 +2027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:17:20)
 
 
-**אבנים**| א ל [של] אבנים.
+**אבנים** | א ל [של] אבנים.
 
 
 
@@ -2038,7 +2038,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:1)
 
 
-**כהן**| ל ח'.
+**כהן** | ל ח'.
 
 
 ###### Variants on Megillah 1:18:2
@@ -2046,7 +2046,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:2)
 
 
-**משוח**| ד ל משיח א [שומע] משיח (ונמחק המוסגר).
+**משוח** | ד ל משיח א [שומע] משיח (ונמחק המוסגר).
 
 
 ###### Variants on Megillah 1:18:3
@@ -2054,7 +2054,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:3)
 
 
-**בשמן המשחה**| א ל ח'.
+**בשמן המשחה** | א ל ח'.
 
 
 ###### Variants on Megillah 1:18:4
@@ -2062,7 +2062,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:4)
 
 
-**המשמש**| א ל משמש.
+**המשמש** | א ל משמש.
 
 
 ###### Variants on Megillah 1:18:5
@@ -2070,7 +2070,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:5)
 
 
-**פר**| כ"ה ד א ל. ב ח' (והושלם בגליון).
+**פר** | כ"ה ד א ל. ב ח' (והושלם בגליון).
 
 
 ###### Variants on Megillah 1:18:6
@@ -2078,7 +2078,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:6)
 
 
-**הכפורים**| ד הכפורי' א הכיפורי'.
+**הכפורים** | ד הכפורי' א הכיפורי'.
 
 
 ###### Variants on Megillah 1:18:7
@@ -2086,7 +2086,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:7)
 
 
-**האיפה**| ד האפה.
+**האיפה** | ד האפה.
 
 
 ###### Variants on Megillah 1:18:8
@@ -2094,7 +2094,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:8)
 
 
-**אין בין מרובה**| בא באה כאן הרישא של הי"ט, ואח"כ הבבא שלנו.
+**אין בין מרובה** | בא באה כאן הרישא של הי"ט, ואח"כ הבבא שלנו.
 
 
 ###### Variants on Megillah 1:18:9
@@ -2102,7 +2102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:9)
 
 
-**בין**| ל ח' (והושלם בין השורות).
+**בין** | ל ח' (והושלם בין השורות).
 
 
 ###### Variants on Megillah 1:18:10
@@ -2110,7 +2110,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:10)
 
 
-**בבגדים**| א בגדים.
+**בבגדים** | א בגדים.
 
 
 ###### Variants on Megillah 1:18:11
@@ -2118,7 +2118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:11)
 
 
-**בגדים**| ד ל בבגדים.
+**בגדים** | ד ל בבגדים.
 
 
 ###### Variants on Megillah 1:18:12
@@ -2126,7 +2126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:12)
 
 
-**אלא... משמש2**| ד ח'.
+**אלא... משמש2** | ד ח'.
 
 
 ###### Variants on Megillah 1:18:13
@@ -2134,7 +2134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:13)
 
 
-**אלא... שעבר2**| ל ח'.
+**אלא... שעבר2** | ל ח'.
 
 
 ###### Variants on Megillah 1:18:14
@@ -2142,7 +2142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:18:14)
 
 
-**הכיפורים**| א הכיפ'.
+**הכיפורים** | א הכיפ'.
 
 
 
@@ -2153,7 +2153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:1)
 
 
-**משוח**| א משיח.
+**משוח** | א משיח.
 
 
 ###### Variants on Megillah 1:19:2
@@ -2161,7 +2161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:2)
 
 
-**בבגדים**| א בגדים.
+**בבגדים** | א בגדים.
 
 
 ###### Variants on Megillah 1:19:3
@@ -2169,7 +2169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:3)
 
 
-**על**| ד א על [כל].
+**על** | ד א על [כל].
 
 
 ###### Variants on Megillah 1:19:4
@@ -2177,7 +2177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:4)
 
 
-**המצות**| א המצוות.
+**המצות** | א המצוות.
 
 
 ###### Variants on Megillah 1:19:5
@@ -2185,7 +2185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:5)
 
 
-**משוח**| א משיח.
+**משוח** | א משיח.
 
 
 ###### Variants on Megillah 1:19:6
@@ -2193,7 +2193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:6)
 
 
-**בבגדים**| א בגדים.
+**בבגדים** | א בגדים.
 
 
 ###### Variants on Megillah 1:19:7
@@ -2201,7 +2201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:7)
 
 
-**על**| ד א ל על [כל].
+**על** | ד א ל על [כל].
 
 
 ###### Variants on Megillah 1:19:8
@@ -2209,7 +2209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:19:8)
 
 
-**המצות**| א המצוות.
+**המצות** | א המצוות.
 
 
 
@@ -2220,7 +2220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:1)
 
 
-**אין בין וכו'**| בא באה כאן הלכ"א ואח"כ הבבא שלנו.
+**אין בין וכו'** | בא באה כאן הלכ"א ואח"כ הבבא שלנו.
 
 
 ###### Variants on Megillah 1:20:2
@@ -2228,7 +2228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:2)
 
 
-**כהן**| א ל ח'.
+**כהן** | א ל ח'.
 
 
 ###### Variants on Megillah 1:20:3
@@ -2236,7 +2236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:3)
 
 
-**בבגדים**| ד בבגדי' א ל בגדים.
+**בבגדים** | ד בבגדי' א ל בגדים.
 
 
 ###### Variants on Megillah 1:20:4
@@ -2244,7 +2244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:4)
 
 
-**משוח**| ד א ל משיח.
+**משוח** | ד א ל משיח.
 
 
 ###### Variants on Megillah 1:20:5
@@ -2252,7 +2252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:5)
 
 
-**יום... האיפה**| א הבא על כל המצות.
+**יום... האיפה** | א הבא על כל המצות.
 
 
 ###### Variants on Megillah 1:20:6
@@ -2260,7 +2260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:20:6)
 
 
-**ועשירית**| ד ועשירי'.
+**ועשירית** | ד ועשירי'.
 
 
 
@@ -2271,7 +2271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:1)
 
 
-**משוח**| א ל משיח.
+**משוח** | א ל משיח.
 
 
 ###### Variants on Megillah 1:21:2
@@ -2279,7 +2279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:2)
 
 
-**משמש**| א המשמש.
+**משמש** | א המשמש.
 
 
 ###### Variants on Megillah 1:21:3
@@ -2287,7 +2287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:3)
 
 
-**לכהן מרובה בבגדים**| א ל למרובה בגדים.
+**לכהן מרובה בבגדים** | א ל למרובה בגדים.
 
 
 ###### Variants on Megillah 1:21:4
@@ -2295,7 +2295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:4)
 
 
-**יום... המצות**| ל הבא על כל המצות ופר יום הכפורים ועשירית האיפה.
+**יום... המצות** | ל הבא על כל המצות ופר יום הכפורים ועשירית האיפה.
 
 
 ###### Variants on Megillah 1:21:5
@@ -2303,7 +2303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:5)
 
 
-**הכפורים**| א הכיפורים.
+**הכפורים** | א הכיפורים.
 
 
 ###### Variants on Megillah 1:21:6
@@ -2311,7 +2311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:6)
 
 
-**ופר... המצות**| א ח'.
+**ופר... המצות** | א ח'.
 
 
 ###### Variants on Megillah 1:21:7
@@ -2319,7 +2319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/1:21:7)
 
 
-**על**| ד על [כל].
+**על** | ד על [כל].
 
 
 
@@ -2333,7 +2333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:1)
 
 
-**המגלה**| א המגילה.
+**המגלה** | א המגילה.
 
 
 ###### Variants on Megillah 2:1:2
@@ -2341,7 +2341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:2)
 
 
-**למפרע**| ד למפר'.
+**למפרע** | ד למפר'.
 
 
 ###### Variants on Megillah 2:1:3
@@ -2349,7 +2349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:3)
 
 
-**בתפלה**| א בתפילה.
+**בתפלה** | א בתפילה.
 
 
 ###### Variants on Megillah 2:1:4
@@ -2357,7 +2357,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:1:4)
 
 
-**בקרית שמע**| ד בקרי' שמע א בשמע.
+**בקרית שמע** | ד בקרי' שמע א בשמע.
 
 
 
@@ -2368,7 +2368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:1)
 
 
-**הקורא**| ד הקור' ל קרא.
+**הקורא** | ד הקור' ל קרא.
 
 
 ###### Variants on Megillah 2:2:2
@@ -2376,7 +2376,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:2)
 
 
-**המגלה**| א המגילה.
+**המגלה** | א המגילה.
 
 
 ###### Variants on Megillah 2:2:3
@@ -2384,7 +2384,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:3)
 
 
-**טעה**| ד ל וטעה.
+**טעה** | ד ל וטעה.
 
 
 ###### Variants on Megillah 2:2:4
@@ -2392,7 +2392,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:4)
 
 
-**והשמיט**| ד והשמי'.
+**והשמיט** | ד והשמי'.
 
 
 ###### Variants on Megillah 2:2:5
@@ -2400,7 +2400,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:5)
 
 
-**פסוק**| ד א ל פסוק [אחד] ב פסוק [יחזור] (ונמחק המוסגר בנקודות).
+**פסוק** | ד א ל פסוק [אחד] ב פסוק [יחזור] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 2:2:6
@@ -2408,7 +2408,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:6)
 
 
-**יחזור**| א יתחיל.
+**יחזור** | א יתחיל.
 
 
 ###### Variants on Megillah 2:2:7
@@ -2416,7 +2416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:7)
 
 
-**אותו**| א ל [את] אותו.
+**אותו** | א ל [את] אותו.
 
 
 ###### Variants on Megillah 2:2:8
@@ -2424,7 +2424,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:8)
 
 
-**הפסוק1**| א פסוק.
+**הפסוק1** | א פסוק.
 
 
 ###### Variants on Megillah 2:2:9
@@ -2432,7 +2432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:9)
 
 
-**הפסוק2**| א ל פסוק.
+**הפסוק2** | א ל פסוק.
 
 
 ###### Variants on Megillah 2:2:10
@@ -2440,7 +2440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:10)
 
 
-**בתפלה**| א בתפילה.
+**בתפלה** | א בתפילה.
 
 
 ###### Variants on Megillah 2:2:11
@@ -2448,7 +2448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:2:11)
 
 
-**בקרית שמע**| א בשמע.
+**בקרית שמע** | א בשמע.
 
 
 
@@ -2459,7 +2459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:1)
 
 
-**נכנס**| א הנכנס.
+**נכנס** | א הנכנס.
 
 
 ###### Variants on Megillah 2:3:2
@@ -2467,7 +2467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:2)
 
 
-**ומצאן**| ד ומוצאן ל מצאן.
+**ומצאן** | ד ומוצאן ל מצאן.
 
 
 ###### Variants on Megillah 2:3:3
@@ -2475,7 +2475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:3)
 
 
-**עליהן**| ד א ל עמהן.
+**עליהן** | ד א ל עמהן.
 
 
 ###### Variants on Megillah 2:3:4
@@ -2483,7 +2483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:4)
 
 
-**יחזור**| א יתחיל.
+**יחזור** | א יתחיל.
 
 
 ###### Variants on Megillah 2:3:5
@@ -2491,7 +2491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:5)
 
 
-**מראשה**| ד מראש'.
+**מראשה** | ד מראש'.
 
 
 ###### Variants on Megillah 2:3:6
@@ -2499,7 +2499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:6)
 
 
-**בתפלה**| א בתפילה.
+**בתפלה** | א בתפילה.
 
 
 ###### Variants on Megillah 2:3:7
@@ -2507,7 +2507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:3:7)
 
 
-**בקרית שמע**| א בשמע.
+**בקרית שמע** | א בשמע.
 
 
 
@@ -2518,7 +2518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:1)
 
 
-**אמ' ר'**| ד אמר רבי.
+**אמ' ר'** | ד אמר רבי.
 
 
 ###### Variants on Megillah 2:4:2
@@ -2526,7 +2526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:2)
 
 
-**בר'**| ד ברבי.
+**בר'** | ד ברבי.
 
 
 ###### Variants on Megillah 2:4:3
@@ -2534,7 +2534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:3)
 
 
-**בצפורי**| א בציפורי ל בציפורין.
+**בצפורי** | א בציפורי ל בציפורין.
 
 
 ###### Variants on Megillah 2:4:4
@@ -2542,7 +2542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:4)
 
 
-**אמ'**| א ל אמרו.
+**אמ'** | א ל אמרו.
 
 
 ###### Variants on Megillah 2:4:5
@@ -2550,7 +2550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:4:5)
 
 
-**סכנה**| א ל הסכנה.
+**סכנה** | א ל הסכנה.
 
 
 
@@ -2561,7 +2561,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:1)
 
 
-**ידי... לעזר**| א ח'.
+**ידי... לעזר** | א ח'.
 
 
 ###### Variants on Megillah 2:5:2
@@ -2569,7 +2569,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 2:5:3
@@ -2577,7 +2577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:3)
 
 
-**לעזר**| ד אלעז' ל אלעזר.
+**לעזר** | ד אלעז' ל אלעזר.
 
 
 ###### Variants on Megillah 2:5:4
@@ -2585,7 +2585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:4)
 
 
-**מעשה**| א ומעשה.
+**מעשה** | א ומעשה.
 
 
 ###### Variants on Megillah 2:5:5
@@ -2593,7 +2593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:5)
 
 
-**מאיר**| ד מאי'.
+**מאיר** | ד מאי'.
 
 
 ###### Variants on Megillah 2:5:6
@@ -2601,7 +2601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:6)
 
 
-**לאסיא**| ד לאסיה.
+**לאסיא** | ד לאסיה.
 
 
 ###### Variants on Megillah 2:5:7
@@ -2609,7 +2609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:7)
 
 
-**את השנה**| א שנה.
+**את השנה** | א שנה.
 
 
 ###### Variants on Megillah 2:5:8
@@ -2617,7 +2617,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:8)
 
 
-**מגלה**| א מגילה.
+**מגלה** | א מגילה.
 
 
 ###### Variants on Megillah 2:5:9
@@ -2625,7 +2625,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:9)
 
 
-**כתבה**| כ"ה ד א ל. ב קראה.
+**כתבה** | כ"ה ד א ל. ב קראה.
 
 
 ###### Variants on Megillah 2:5:10
@@ -2633,7 +2633,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:10)
 
 
-**וחזר**| א ח'.
+**וחזר** | א ח'.
 
 
 ###### Variants on Megillah 2:5:11
@@ -2641,7 +2641,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:11)
 
 
-**בין מוטה**| א ח'.
+**בין מוטה** | א ח'.
 
 
 ###### Variants on Megillah 2:5:12
@@ -2649,7 +2649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:12)
 
 
-**בין שהעמיד**| ד בין שתעמיד א ל העמיד.
+**בין שהעמיד** | ד בין שתעמיד א ל העמיד.
 
 
 ###### Variants on Megillah 2:5:13
@@ -2657,7 +2657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:13)
 
 
-**בין שבירך**| א ל בירך.
+**בין שבירך** | א ל בירך.
 
 
 ###### Variants on Megillah 2:5:14
@@ -2665,7 +2665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:14)
 
 
-**ובין שבירך**| ד ובין שברך א ל ולא בירך.
+**ובין שבירך** | ד ובין שברך א ל ולא בירך.
 
 
 ###### Variants on Megillah 2:5:15
@@ -2673,7 +2673,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:15)
 
 
-**לא2**| ד ח'.
+**לא2** | ד ח'.
 
 
 ###### Variants on Megillah 2:5:16
@@ -2681,7 +2681,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:16)
 
 
-**אמ'... לעזר**| ל ח'.
+**אמ'... לעזר** | ל ח'.
 
 
 ###### Variants on Megillah 2:5:17
@@ -2689,7 +2689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:17)
 
 
-**אמ'**| א א'.
+**אמ'** | א א'.
 
 
 ###### Variants on Megillah 2:5:18
@@ -2697,7 +2697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:18)
 
 
-**בן לעזר**| א בן אלע'. ד ח'.
+**בן לעזר** | א בן אלע'. ד ח'.
 
 
 ###### Variants on Megillah 2:5:19
@@ -2705,7 +2705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:19)
 
 
-**בטבעון**| א של טיבעין ל שבטבעין.
+**בטבעון** | א של טיבעין ל שבטבעין.
 
 
 ###### Variants on Megillah 2:5:20
@@ -2713,7 +2713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:20)
 
 
-**בני**| ל [כל] בני.
+**בני** | ל [כל] בני.
 
 
 ###### Variants on Megillah 2:5:21
@@ -2721,7 +2721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:21)
 
 
-**הכנסת**| ד הכנס'.
+**הכנסת** | ד הכנס'.
 
 
 ###### Variants on Megillah 2:5:22
@@ -2729,7 +2729,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:22)
 
 
-**כיון**| ל וכיון.
+**כיון** | ל וכיון.
 
 
 ###### Variants on Megillah 2:5:23
@@ -2737,7 +2737,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:23)
 
 
-**שגמרה**| ד שנגמרה.
+**שגמרה** | ד שנגמרה.
 
 
 ###### Variants on Megillah 2:5:24
@@ -2745,7 +2745,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:5:24)
 
 
-**ובירך עליה**| ד וברך עלי'.
+**ובירך עליה** | ד וברך עלי'.
 
 
 
@@ -2756,7 +2756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:1)
 
 
-**הלעוזות**| ד הלעוזו'.
+**הלעוזות** | ד הלעוזו'.
 
 
 ###### Variants on Megillah 2:6:2
@@ -2764,7 +2764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:2)
 
 
-**ושאין שומעין**| א ואינן שומעין. ל ח'.
+**ושאין שומעין** | א ואינן שומעין. ל ח'.
 
 
 ###### Variants on Megillah 2:6:3
@@ -2772,7 +2772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:3)
 
 
-**לעולם**| א ל ולעולם.
+**לעולם** | א ל ולעולם.
 
 
 ###### Variants on Megillah 2:6:4
@@ -2780,7 +2780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:4)
 
 
-**כתוב'**| ד א ל כתובה.
+**כתוב'** | ד א ל כתובה.
 
 
 ###### Variants on Megillah 2:6:5
@@ -2788,7 +2788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:5)
 
 
-**בלשון עברי**| א לשון עברית. ל ח'.
+**בלשון עברי** | א לשון עברית. ל ח'.
 
 
 ###### Variants on Megillah 2:6:6
@@ -2796,7 +2796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:6)
 
 
-**הספר**| א ל העור.
+**הספר** | א ל העור.
 
 
 ###### Variants on Megillah 2:6:7
@@ -2804,7 +2804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:6:7)
 
 
-**בדיו**| ד ל ובדיו.
+**בדיו** | ד ל ובדיו.
 
 
 
@@ -2815,7 +2815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:1)
 
 
-**בקריאת מגלה**| א בקריית מגילה.
+**בקריאת מגלה** | א בקריית מגילה.
 
 
 ###### Variants on Megillah 2:7:2
@@ -2823,7 +2823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:2)
 
 
-**לוים**| א ל ולוים.
+**לוים** | א ל ולוים.
 
 
 ###### Variants on Megillah 2:7:3
@@ -2831,7 +2831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:3)
 
 
-**גרים**| ד ח'.
+**גרים** | ד ח'.
 
 
 ###### Variants on Megillah 2:7:4
@@ -2839,7 +2839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:4)
 
 
-**משוחררין**| ד משחררים א ל משוחררים.
+**משוחררין** | ד משחררים א ל משוחררים.
 
 
 ###### Variants on Megillah 2:7:5
@@ -2847,7 +2847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:5)
 
 
-**נתינים**| ד ל נתינין א ונתינים.
+**נתינים** | ד ל נתינין א ונתינים.
 
 
 ###### Variants on Megillah 2:7:6
@@ -2855,7 +2855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:6)
 
 
-**וממזרים**| ד וממזרין ל ממזרין.
+**וממזרים** | ד וממזרין ל ממזרין.
 
 
 ###### Variants on Megillah 2:7:7
@@ -2863,7 +2863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:7)
 
 
-**סריס2**| ד א וסריס.
+**סריס2** | ד א וסריס.
 
 
 ###### Variants on Megillah 2:7:8
@@ -2871,7 +2871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:8)
 
 
-**שפכה**| ד שופכה.
+**שפכה** | ד שופכה.
 
 
 ###### Variants on Megillah 2:7:9
@@ -2879,7 +2879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:9)
 
 
-**חייבין**| א חייבין [בקריאת מגילה].
+**חייבין** | א חייבין [בקריאת מגילה].
 
 
 ###### Variants on Megillah 2:7:10
@@ -2887,7 +2887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:10)
 
 
-**טומטום... חובתן**| ד ח'.
+**טומטום... חובתן** | ד ח'.
 
 
 ###### Variants on Megillah 2:7:11
@@ -2895,7 +2895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:11)
 
 
-**טומטום ואנדרוגינוס**| א טומט' ואנדרגינס.
+**טומטום ואנדרוגינוס** | א טומט' ואנדרגינס.
 
 
 ###### Variants on Megillah 2:7:12
@@ -2903,7 +2903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:12)
 
 
-**אנדרגינוס**| ד ל אנדרוגינוס.
+**אנדרגינוס** | ד ל אנדרוגינוס.
 
 
 ###### Variants on Megillah 2:7:13
@@ -2911,7 +2911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:13)
 
 
-**את1**| ד ח'.
+**את1** | ד ח'.
 
 
 ###### Variants on Megillah 2:7:14
@@ -2919,7 +2919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:14)
 
 
-**ואינו מוציא**| ד ולא.
+**ואינו מוציא** | ד ולא.
 
 
 ###### Variants on Megillah 2:7:15
@@ -2927,7 +2927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:15)
 
 
-**מינו**| ד ל מינו [מי שחציו עבד וחציו בן חורין אין (ל אינו) מוציא לא את מינו ולא את שאינו מינו].
+**מינו** | ד ל מינו [מי שחציו עבד וחציו בן חורין אין (ל אינו) מוציא לא את מינו ולא את שאינו מינו].
 
 
 ###### Variants on Megillah 2:7:16
@@ -2935,7 +2935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:7:16)
 
 
-**נשים ועבדים**| ד נשי' עבדים.
+**נשים ועבדים** | ד נשי' עבדים.
 
 
 
@@ -2946,7 +2946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Megillah 2:8:2
@@ -2954,7 +2954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:2)
 
 
-**ר' (ב"פ)**| ד רבי.
+**ר' (ב"פ)** | ד רבי.
 
 
 ###### Variants on Megillah 2:8:3
@@ -2962,7 +2962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:3)
 
 
-**קטן**| ל קטון.
+**קטן** | ל קטון.
 
 
 ###### Variants on Megillah 2:8:4
@@ -2970,7 +2970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:4)
 
 
-**וקריתיה**| ל וקראתיה.
+**וקריתיה** | ל וקראתיה.
 
 
 ###### Variants on Megillah 2:8:5
@@ -2978,7 +2978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:5)
 
 
-**ר'2... וקריתיה**| א ח'.
+**ר'2... וקריתיה** | א ח'.
 
 
 ###### Variants on Megillah 2:8:6
@@ -2986,7 +2986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:6)
 
 
-**וקבלני**| ד וקלסני ל וקיבלני.
+**וקבלני** | ד וקלסני ל וקיבלני.
 
 
 ###### Variants on Megillah 2:8:7
@@ -2994,7 +2994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:7)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Megillah 2:8:8
@@ -3002,7 +3002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:8)
 
 
-**ר' (ב"פ)**| ד רבי.
+**ר' (ב"פ)** | ד רבי.
 
 
 ###### Variants on Megillah 2:8:9
@@ -3010,7 +3010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:9)
 
 
-**קטן**| ל קטון.
+**קטן** | ל קטון.
 
 
 ###### Variants on Megillah 2:8:10
@@ -3018,7 +3018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:10)
 
 
-**הייתי**| ל הייתי [וקבלני] (והסופר העביר קו על המוסגר).
+**הייתי** | ל הייתי [וקבלני] (והסופר העביר קו על המוסגר).
 
 
 ###### Variants on Megillah 2:8:11
@@ -3026,7 +3026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:11)
 
 
-**וקריתיה**| ל וקראתי.
+**וקריתיה** | ל וקראתי.
 
 
 ###### Variants on Megillah 2:8:12
@@ -3034,7 +3034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:12)
 
 
-**יהודה**| א יהו'.
+**יהודה** | א יהו'.
 
 
 ###### Variants on Megillah 2:8:13
@@ -3042,7 +3042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:13)
 
 
-**באושה**| ד א ל באושא.
+**באושה** | ד א ל באושא.
 
 
 ###### Variants on Megillah 2:8:14
@@ -3050,7 +3050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:14)
 
 
-**זקנים**| ל הזקנים.
+**זקנים** | ל הזקנים.
 
 
 ###### Variants on Megillah 2:8:15
@@ -3058,7 +3058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:15)
 
 
-**אמר**| ל אמ'.
+**אמר** | ל אמ'.
 
 
 ###### Variants on Megillah 2:8:16
@@ -3066,7 +3066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:16)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Megillah 2:8:17
@@ -3074,7 +3074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:17)
 
 
-**לו**| ל לי.
+**לו** | ל לי.
 
 
 ###### Variants on Megillah 2:8:18
@@ -3082,7 +3082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:18)
 
 
-**מביאין**| ל ח'.
+**מביאין** | ל ח'.
 
 
 ###### Variants on Megillah 2:8:19
@@ -3090,7 +3090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:19)
 
 
-**מיכן**| ד מכאן.
+**מיכן** | ד מכאן.
 
 
 ###### Variants on Megillah 2:8:20
@@ -3098,7 +3098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:20)
 
 
-**ואילך**| ד ואלך.
+**ואילך** | ד ואלך.
 
 
 ###### Variants on Megillah 2:8:21
@@ -3106,7 +3106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:21)
 
 
-**הונהגו**| א הנהיגו. ל ח'.
+**הונהגו** | א הנהיגו. ל ח'.
 
 
 ###### Variants on Megillah 2:8:22
@@ -3114,7 +3114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:8:22)
 
 
-**קטנים שיהו**| ד שיהו קטן א ל שיהו קטנים.
+**קטנים שיהו** | ד שיהו קטן א ל שיהו קטנים.
 
 
 
@@ -3125,7 +3125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:1)
 
 
-**מגלה**| ד א מגילה.
+**מגלה** | ד א מגילה.
 
 
 ###### Variants on Megillah 2:9:2
@@ -3133,7 +3133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:2)
 
 
-**מתחלתה**| ד מתחלת א מראשה.
+**מתחלתה** | ד מתחלת א מראשה.
 
 
 ###### Variants on Megillah 2:9:3
@@ -3141,7 +3141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:3)
 
 
-**ר' (ג"פ)**| ד רבי.
+**ר' (ג"פ)** | ד רבי.
 
 
 ###### Variants on Megillah 2:9:4
@@ -3149,7 +3149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:4)
 
 
-**ר' יהודה**| השלמתי ע"פ ד א ל. ב ח'.
+**ר' יהודה** | השלמתי ע"פ ד א ל. ב ח'.
 
 
 ###### Variants on Megillah 2:9:5
@@ -3157,7 +3157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:5)
 
 
-**או'1**| ד א אומר.
+**או'1** | ד א אומר.
 
 
 ###### Variants on Megillah 2:9:6
@@ -3165,7 +3165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:6)
 
 
-**יוסה**| ד א ל יוסי.
+**יוסה** | ד א ל יוסי.
 
 
 ###### Variants on Megillah 2:9:7
@@ -3173,7 +3173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:7)
 
 
-**או'2**| ד אומר א אומ'.
+**או'2** | ד אומר א אומ'.
 
 
 ###### Variants on Megillah 2:9:8
@@ -3181,7 +3181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:8)
 
 
-**מאחר**| ד מאח'.
+**מאחר** | ד מאח'.
 
 
 ###### Variants on Megillah 2:9:9
@@ -3189,7 +3189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:9)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 2:9:10
@@ -3197,7 +3197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:10)
 
 
-**בן לעזר**| ד בן אליעזר. א ל ח'.
+**בן לעזר** | ד בן אליעזר. א ל ח'.
 
 
 ###### Variants on Megillah 2:9:11
@@ -3205,7 +3205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:11)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Megillah 2:9:12
@@ -3213,7 +3213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:12)
 
 
-**שמצותה**| ד שמצותי' א שמצוותה.
+**שמצותה** | ד שמצותי' א שמצוותה.
 
 
 ###### Variants on Megillah 2:9:13
@@ -3221,7 +3221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:9:13)
 
 
-**עד סוף**| א ח'.
+**עד סוף** | א ח'.
 
 
 
@@ -3232,7 +3232,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:1)
 
 
-**יום**| ל היום (ועל ההי"א נתונה נקודה לסימן מחיקה).
+**יום** | ל היום (ועל ההי"א נתונה נקודה לסימן מחיקה).
 
 
 ###### Variants on Megillah 2:10:2
@@ -3240,7 +3240,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:2)
 
 
-**השביעי**| ל שביעי.
+**השביעי** | ל שביעי.
 
 
 ###### Variants on Megillah 2:10:3
@@ -3248,7 +3248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:3)
 
 
-**בסוכה**| ד בסוכ'.
+**בסוכה** | ד בסוכ'.
 
 
 ###### Variants on Megillah 2:10:4
@@ -3256,7 +3256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:4)
 
 
-**וכל... ללולב**| א ל ח'.
+**וכל... ללולב** | א ל ח'.
 
 
 ###### Variants on Megillah 2:10:5
@@ -3264,7 +3264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:5)
 
 
-**יום3**| ד יו'.
+**יום3** | ד יו'.
 
 
 ###### Variants on Megillah 2:10:6
@@ -3272,7 +3272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:6)
 
 
-**השמיני**| ל שמיני.
+**השמיני** | ל שמיני.
 
 
 ###### Variants on Megillah 2:10:7
@@ -3280,7 +3280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:7)
 
 
-**וכל**| א ל כל.
+**וכל** | א ל כל.
 
 
 ###### Variants on Megillah 2:10:8
@@ -3288,7 +3288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:8)
 
 
-**לקצירת העומר**| ד לקציר' העומ'.
+**לקצירת העומר** | ד לקציר' העומ'.
 
 
 ###### Variants on Megillah 2:10:9
@@ -3296,7 +3296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:9)
 
 
-**ולהקטר**| ד ולהקטיר א ל להקטר.
+**ולהקטר** | ד ולהקטיר א ל להקטר.
 
 
 ###### Variants on Megillah 2:10:10
@@ -3304,7 +3304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:10)
 
 
-**ואיברים**| א המותרין ל המתירים.
+**ואיברים** | א המותרין ל המתירים.
 
 
 ###### Variants on Megillah 2:10:11
@@ -3312,7 +3312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:11)
 
 
-**כל**| ד א ל דבר.
+**כל** | ד א ל דבר.
 
 
 ###### Variants on Megillah 2:10:12
@@ -3320,7 +3320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:12)
 
 
-**שמצותו (ב"פ)**| א שמצוותו.
+**שמצותו (ב"פ)** | א שמצוותו.
 
 
 ###### Variants on Megillah 2:10:13
@@ -3328,7 +3328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:10:13)
 
 
-**ודבר**| א דבר.
+**ודבר** | א דבר.
 
 
 
@@ -3339,7 +3339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:1)
 
 
-**חייבין**| ד חייבי'.
+**חייבין** | ד חייבי'.
 
 
 ###### Variants on Megillah 2:11:2
@@ -3347,7 +3347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:2)
 
 
-**עליהן**| א עליהם.
+**עליהן** | א עליהם.
 
 
 ###### Variants on Megillah 2:11:3
@@ -3355,7 +3355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:3)
 
 
-**משם**| ד א ל משום.
+**משם** | ד א ל משום.
 
 
 ###### Variants on Megillah 2:11:4
@@ -3363,7 +3363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:4)
 
 
-**מחשבה**| כ"ה א. ד מחשב' ל המחשבה ב כחשכה.
+**מחשבה** | כ"ה א. ד מחשב' ל המחשבה ב כחשכה.
 
 
 ###### Variants on Megillah 2:11:5
@@ -3371,7 +3371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:5)
 
 
-**פוסלת**| ד פוסלה.
+**פוסלת** | ד פוסלה.
 
 
 ###### Variants on Megillah 2:11:6
@@ -3379,7 +3379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:11:6)
 
 
-**בהן**| ד א ל בהן [משום פיגול (ד פגול)].
+**בהן** | ד א ל בהן [משום פיגול (ד פגול)].
 
 
 
@@ -3390,7 +3390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:1)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 2:12:2
@@ -3398,7 +3398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:2)
 
 
-**מנחם בי ר'**| ד ל מנחם בר'. א ח'.
+**מנחם בי ר'** | ד ל מנחם בר'. א ח'.
 
 
 ###### Variants on Megillah 2:12:3
@@ -3406,7 +3406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:3)
 
 
-**יוסה**| ד א ל יוסי.
+**יוסה** | ד א ל יוסי.
 
 
 ###### Variants on Megillah 2:12:4
@@ -3414,7 +3414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:4)
 
 
-**או'**| ד אומר א אומ'.
+**או'** | ד אומר א אומ'.
 
 
 ###### Variants on Megillah 2:12:5
@@ -3422,7 +3422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:5)
 
 
-**בית**| ד א ל בני.
+**בית** | ד א ל בני.
 
 
 ###### Variants on Megillah 2:12:6
@@ -3430,7 +3430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:6)
 
 
-**אמ' ר' יהודה**| ד אמר רבי יהוד'.
+**אמ' ר' יהודה** | ד אמר רבי יהוד'.
 
 
 ###### Variants on Megillah 2:12:7
@@ -3438,7 +3438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:7)
 
 
-**במי וכו'**| ד ל בד"א א במה וכו'.
+**במי וכו'** | ד ל בד"א א במה וכו'.
 
 
 ###### Variants on Megillah 2:12:8
@@ -3446,7 +3446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:8)
 
 
-**שלא התנו**| א שהיתנו.
+**שלא התנו** | א שהיתנו.
 
 
 ###### Variants on Megillah 2:12:9
@@ -3454,7 +3454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:9)
 
 
-**עמהן**| ל עמהם.
+**עמהן** | ל עמהם.
 
 
 ###### Variants on Megillah 2:12:10
@@ -3462,7 +3462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:10)
 
 
-**אותה**| ל ח'.
+**אותה** | ל ח'.
 
 
 ###### Variants on Megillah 2:12:11
@@ -3470,7 +3470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:11)
 
 
-**אבל... העיר**| ל ח'.
+**אבל... העיר** | ל ח'.
 
 
 ###### Variants on Megillah 2:12:12
@@ -3478,7 +3478,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:12)
 
 
-**אבל אם התנו**| א לא היתנו.
+**אבל אם התנו** | א לא היתנו.
 
 
 ###### Variants on Megillah 2:12:13
@@ -3486,7 +3486,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:13)
 
 
-**אותה1**| ד ח'.
+**אותה1** | ד ח'.
 
 
 ###### Variants on Megillah 2:12:14
@@ -3494,7 +3494,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:12:14)
 
 
-**משנין אותה**| ד רשאין לשנותה א רשאין לשנותו ל רשאין לשנותן.
+**משנין אותה** | ד רשאין לשנותה א רשאין לשנותו ל רשאין לשנותן.
 
 
 
@@ -3505,7 +3505,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:1)
 
 
-**ומטפחות**| ל ומטפחת.
+**ומטפחות** | ל ומטפחת.
 
 
 ###### Variants on Megillah 2:13:2
@@ -3513,7 +3513,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:2)
 
 
-**גבוה**| ד גבו'.
+**גבוה** | ד גבו'.
 
 
 ###### Variants on Megillah 2:13:3
@@ -3521,7 +3521,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:3)
 
 
-**רשיי1**| ד א רשאי. ל ח'.
+**רשיי1** | ד א רשאי. ל ח'.
 
 
 ###### Variants on Megillah 2:13:4
@@ -3529,7 +3529,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:4)
 
 
-**להשתמש (ב"פ)**| ד לישתמש.
+**להשתמש (ב"פ)** | ד לישתמש.
 
 
 ###### Variants on Megillah 2:13:5
@@ -3537,7 +3537,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:5)
 
 
-**להשתמש בהן הדיוט**| א הדיוט להשתמש בהן.
+**להשתמש בהן הדיוט** | א הדיוט להשתמש בהן.
 
 
 ###### Variants on Megillah 2:13:6
@@ -3545,7 +3545,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:6)
 
 
-**ומשנשתמש**| א ל משנשתמש.
+**ומשנשתמש** | א ל משנשתמש.
 
 
 ###### Variants on Megillah 2:13:7
@@ -3553,7 +3553,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:7)
 
 
-**בהן2**| א בהם.
+**בהן2** | א בהם.
 
 
 ###### Variants on Megillah 2:13:8
@@ -3561,7 +3561,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:8)
 
 
-**רשיי2**| ד א רשאי ל [הדיוט] רשאי.
+**רשיי2** | ד א רשאי ל [הדיוט] רשאי.
 
 
 ###### Variants on Megillah 2:13:9
@@ -3569,7 +3569,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:9)
 
 
-**הדיוט**| ל ח'.
+**הדיוט** | ל ח'.
 
 
 ###### Variants on Megillah 2:13:10
@@ -3577,7 +3577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:10)
 
 
-**אבל**| ד [וכלים שנשתמש גבוה אל ישתמש בהן הדיוט] אבל א [כלים שנשתמש בהן גבוה אל ישתמש בהן הדיוט] אבל ל אבל [משתמש].
+**אבל** | ד [וכלים שנשתמש גבוה אל ישתמש בהן הדיוט] אבל א [כלים שנשתמש בהן גבוה אל ישתמש בהן הדיוט] אבל ל אבל [משתמש].
 
 
 ###### Variants on Megillah 2:13:11
@@ -3585,7 +3585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:11)
 
 
-**ממנו**| א הימנו.
+**ממנו** | א הימנו.
 
 
 ###### Variants on Megillah 2:13:12
@@ -3593,7 +3593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:13:12)
 
 
-**מטפחות**| ל מטפחו'.
+**מטפחות** | ל מטפחו'.
 
 
 
@@ -3604,7 +3604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:1)
 
 
-**הבעלים**| א ל בעלים.
+**הבעלים** | א ל בעלים.
 
 
 ###### Variants on Megillah 2:14:2
@@ -3612,7 +3612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:2)
 
 
-**[אין]**| כ"ה א. ל אינו. ד ב ח'.
+**[אין]** | כ"ה א. ל אינו. ד ב ח'.
 
 
 ###### Variants on Megillah 2:14:3
@@ -3620,7 +3620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:3)
 
 
-**רשיי (ב"פ)**| ד א ל רשאי.
+**רשיי (ב"פ)** | ד א ל רשאי.
 
 
 ###### Variants on Megillah 2:14:4
@@ -3628,7 +3628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:4)
 
 
-**הבעלים**| ד הבעלי' א ל בעלים.
+**הבעלים** | ד הבעלי' א ל בעלים.
 
 
 ###### Variants on Megillah 2:14:5
@@ -3636,7 +3636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:5)
 
 
-**מהן**| ל מהם.
+**מהן** | ל מהם.
 
 
 ###### Variants on Megillah 2:14:6
@@ -3644,7 +3644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:6)
 
 
-**(אין)**| א ל ח'.
+**(אין)** | א ל ח'.
 
 
 ###### Variants on Megillah 2:14:7
@@ -3652,7 +3652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:14:7)
 
 
-**לדבר אחר**| א לדברים אחרים.
+**לדבר אחר** | א לדברים אחרים.
 
 
 
@@ -3663,7 +3663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:1)
 
 
-**בעירו**| א לעירו.
+**בעירו** | א לעירו.
 
 
 ###### Variants on Megillah 2:15:2
@@ -3671,7 +3671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:2)
 
 
-**נותנה**| ד נותנם.
+**נותנה** | ד נותנם.
 
 
 ###### Variants on Megillah 2:15:3
@@ -3679,7 +3679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:3)
 
 
-**לעניי**| ל לעמי.
+**לעניי** | ל לעמי.
 
 
 ###### Variants on Megillah 2:15:4
@@ -3687,7 +3687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:4)
 
 
-**בעיר**| א לעיר.
+**בעיר** | א לעיר.
 
 
 ###### Variants on Megillah 2:15:5
@@ -3695,7 +3695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:5)
 
 
-**בעיר... אחרת2**| ל ח'.
+**בעיר... אחרת2** | ל ח'.
 
 
 ###### Variants on Megillah 2:15:6
@@ -3703,7 +3703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:6)
 
 
-**עיר אחרת**| א עירו.
+**עיר אחרת** | א עירו.
 
 
 ###### Variants on Megillah 2:15:7
@@ -3711,7 +3711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:7)
 
 
-**הפרנסין**| ד הפרנסים א פרנסין.
+**הפרנסין** | ד הפרנסים א פרנסין.
 
 
 ###### Variants on Megillah 2:15:8
@@ -3719,7 +3719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:8)
 
 
-**נותנה**| ד א ל נותנין אותה.
+**נותנה** | ד א ל נותנין אותה.
 
 
 ###### Variants on Megillah 2:15:9
@@ -3727,7 +3727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:9)
 
 
-**עירן**| ל אותה העיר.
+**עירן** | ל אותה העיר.
 
 
 ###### Variants on Megillah 2:15:10
@@ -3735,7 +3735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:10)
 
 
-**בעיר... אחרת2**| ל ח'.
+**בעיר... אחרת2** | ל ח'.
 
 
 ###### Variants on Megillah 2:15:11
@@ -3743,7 +3743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:11)
 
 
-**אותה**| ד אותן.
+**אותה** | ד אותן.
 
 
 ###### Variants on Megillah 2:15:12
@@ -3751,7 +3751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:12)
 
 
-**עיר אחרת**| א אותה העיר.
+**עיר אחרת** | א אותה העיר.
 
 
 ###### Variants on Megillah 2:15:13
@@ -3759,7 +3759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:13)
 
 
-**צדקה**| ד צדק'.
+**צדקה** | ד צדק'.
 
 
 ###### Variants on Megillah 2:15:14
@@ -3767,7 +3767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:14)
 
 
-**הפרנסין1**| א ל פרנסין.
+**הפרנסין1** | א ל פרנסין.
 
 
 ###### Variants on Megillah 2:15:15
@@ -3775,7 +3775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:15)
 
 
-**רשיי... הפרנסין**| א ח'.
+**רשיי... הפרנסין** | א ח'.
 
 
 ###### Variants on Megillah 2:15:16
@@ -3783,7 +3783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:16)
 
 
-**רשיי1**| ד רשאי ל רשאין.
+**רשיי1** | ד רשאי ל רשאין.
 
 
 ###### Variants on Megillah 2:15:17
@@ -3791,7 +3791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:17)
 
 
-**לשנותה**| ד ל לשנותן.
+**לשנותה** | ד ל לשנותן.
 
 
 ###### Variants on Megillah 2:15:18
@@ -3799,7 +3799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:18)
 
 
-**בה**| ד בו.
+**בה** | ד בו.
 
 
 ###### Variants on Megillah 2:15:19
@@ -3807,7 +3807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:19)
 
 
-**הפרנסין אין**| ל פרנסין אינו.
+**הפרנסין אין** | ל פרנסין אינו.
 
 
 ###### Variants on Megillah 2:15:20
@@ -3815,7 +3815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:20)
 
 
-**רשיי2**| ד א ל רשאי.
+**רשיי2** | ד א ל רשאי.
 
 
 ###### Variants on Megillah 2:15:21
@@ -3823,7 +3823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:21)
 
 
-**לשנותה**| ד לשנות' א לשנותן.
+**לשנותה** | ד לשנות' א לשנותן.
 
 
 ###### Variants on Megillah 2:15:22
@@ -3831,7 +3831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:15:22)
 
 
-**מדעתן**| ל מדעתם.
+**מדעתן** | ל מדעתם.
 
 
 
@@ -3842,7 +3842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:1)
 
 
-**קורה**| ד קור'.
+**קורה** | ד קור'.
 
 
 ###### Variants on Megillah 2:16:2
@@ -3850,7 +3850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:2)
 
 
-**הכנסת**| ד הכנס'.
+**הכנסת** | ד הכנס'.
 
 
 ###### Variants on Megillah 2:16:3
@@ -3858,7 +3858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:3)
 
 
-**וכתוב**| ד וכתו' ל וכתב.
+**וכתוב** | ד וכתו' ל וכתב.
 
 
 ###### Variants on Megillah 2:16:4
@@ -3866,7 +3866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:4)
 
 
-**עליו**| א עליה.
+**עליו** | א עליה.
 
 
 ###### Variants on Megillah 2:16:5
@@ -3874,7 +3874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:5)
 
 
-**אמ' לשם**| א א' לשום.
+**אמ' לשם** | א א' לשום.
 
 
 ###### Variants on Megillah 2:16:6
@@ -3882,7 +3882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:6)
 
 
-**גונזין... נדרתי**| כ"ה א. ב ח'.
+**גונזין... נדרתי** | כ"ה א. ב ח'.
 
 
 ###### Variants on Megillah 2:16:7
@@ -3890,7 +3890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:7)
 
 
-**גונזין**| ל ח' (הסופר התחיל לכתוב "נד" ומחקו).
+**גונזין** | ל ח' (הסופר התחיל לכתוב "נד" ומחקו).
 
 
 ###### Variants on Megillah 2:16:8
@@ -3898,7 +3898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:8)
 
 
-**ואם**| ד ל אם.
+**ואם** | ד ל אם.
 
 
 ###### Variants on Megillah 2:16:9
@@ -3906,7 +3906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:9)
 
 
-**א'**| ד ל אמ'.
+**א'** | ד ל אמ'.
 
 
 ###### Variants on Megillah 2:16:10
@@ -3914,7 +3914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:10)
 
 
-**לשום**| ד ל לשם.
+**לשום** | ד ל לשם.
 
 
 ###### Variants on Megillah 2:16:11
@@ -3922,7 +3922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:11)
 
 
-**בית הכנסת נדרתי**| ד ב"ה נדרתו.
+**בית הכנסת נדרתי** | ד ב"ה נדרתו.
 
 
 ###### Variants on Megillah 2:16:12
@@ -3930,7 +3930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:12)
 
 
-**גוררין**| ד גודרי' א גורדין ל גודרין.
+**גוררין** | ד גודרי' א גורדין ל גודרין.
 
 
 ###### Variants on Megillah 2:16:13
@@ -3938,7 +3938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:13)
 
 
-**מקום**| א ל [את] מקום.
+**מקום** | א ל [את] מקום.
 
 
 ###### Variants on Megillah 2:16:14
@@ -3946,7 +3946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:14)
 
 
-**אותו**| א אתו.
+**אותו** | א אתו.
 
 
 ###### Variants on Megillah 2:16:15
@@ -3954,7 +3954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:15)
 
 
-**במותר**| א [בהן] במותר.
+**במותר** | א [בהן] במותר.
 
 
 ###### Variants on Megillah 2:16:16
@@ -3962,7 +3962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:16)
 
 
-**גבוה (ב"פ)**| ד גבו'.
+**גבוה (ב"פ)** | ד גבו'.
 
 
 ###### Variants on Megillah 2:16:17
@@ -3970,7 +3970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:17)
 
 
-**רשיי**| ד א ל רשאי.
+**רשיי** | ד א ל רשאי.
 
 
 ###### Variants on Megillah 2:16:18
@@ -3978,7 +3978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:18)
 
 
-**לישתמש**| ל להשתמש.
+**לישתמש** | ל להשתמש.
 
 
 ###### Variants on Megillah 2:16:19
@@ -3986,7 +3986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:19)
 
 
-**לישתמש בהן הדיוט**| א הדיוט לישתמש בהן.
+**לישתמש בהן הדיוט** | א הדיוט לישתמש בהן.
 
 
 ###### Variants on Megillah 2:16:20
@@ -3994,7 +3994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:20)
 
 
-**גבוה**| ד גבו'.
+**גבוה** | ד גבו'.
 
 
 ###### Variants on Megillah 2:16:21
@@ -4002,7 +4002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:21)
 
 
-**רשיי**| ד רשאי א ל [הדיוט] רשאי.
+**רשיי** | ד רשאי א ל [הדיוט] רשאי.
 
 
 ###### Variants on Megillah 2:16:22
@@ -4010,7 +4010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:22)
 
 
-**לישתמש**| א ל להשתמש.
+**לישתמש** | א ל להשתמש.
 
 
 ###### Variants on Megillah 2:16:23
@@ -4018,7 +4018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:23)
 
 
-**הדיוט**| א ל ח'.
+**הדיוט** | א ל ח'.
 
 
 ###### Variants on Megillah 2:16:24
@@ -4026,7 +4026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:24)
 
 
-**וכלים**| א ל כלים.
+**וכלים** | א ל כלים.
 
 
 ###### Variants on Megillah 2:16:25
@@ -4034,7 +4034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:25)
 
 
-**מתחלתן**| א מתחילתן.
+**מתחלתן** | א מתחילתן.
 
 
 ###### Variants on Megillah 2:16:26
@@ -4042,7 +4042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:26)
 
 
-**אין... הכנסת**| ל ח'.
+**אין... הכנסת** | ל ח'.
 
 
 ###### Variants on Megillah 2:16:27
@@ -4050,7 +4050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:27](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:27)
 
 
-**שחצבן**| ד שחצבו א שנפסלו.
+**שחצבן** | ד שחצבו א שנפסלו.
 
 
 ###### Variants on Megillah 2:16:28
@@ -4058,7 +4058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:28](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:28)
 
 
-**מתחלה**| א מתחילה.
+**מתחלה** | א מתחילה.
 
 
 ###### Variants on Megillah 2:16:29
@@ -4066,7 +4066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:29](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:29)
 
 
-**לבית הכנסת**| ד א להדיוט.
+**לבית הכנסת** | ד א להדיוט.
 
 
 ###### Variants on Megillah 2:16:30
@@ -4074,7 +4074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:30](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:30)
 
 
-**אותן**| ל אותו.
+**אותן** | ל אותו.
 
 
 ###### Variants on Megillah 2:16:31
@@ -4082,7 +4082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:31](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:31)
 
 
-**הבית**| ד הבי'.
+**הבית** | ד הבי'.
 
 
 ###### Variants on Megillah 2:16:32
@@ -4090,7 +4090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:32](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:32)
 
 
-**ועזרות**| א ח'.
+**ועזרות** | א ח'.
 
 
 ###### Variants on Megillah 2:16:33
@@ -4098,7 +4098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:33](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:33)
 
 
-**שנפגמו**| ד שני פגמו.
+**שנפגמו** | ד שני פגמו.
 
 
 ###### Variants on Megillah 2:16:34
@@ -4106,7 +4106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:34](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:16:34)
 
 
-**ושנגממו**| ד א ל ח'.
+**ושנגממו** | ד א ל ח'.
 
 
 
@@ -4117,7 +4117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:1)
 
 
-**אמ'**| ד אמר א א'.
+**אמ'** | ד אמר א א'.
 
 
 ###### Variants on Megillah 2:17:2
@@ -4125,7 +4125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 2:17:3
@@ -4133,7 +4133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:3)
 
 
-**לעזר**| ד ל אלעזר א אלע'.
+**לעזר** | ד ל אלעזר א אלע'.
 
 
 ###### Variants on Megillah 2:17:4
@@ -4141,7 +4141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:4)
 
 
-**בי ר'**| ד א ל בר'.
+**בי ר'** | ד א ל בר'.
 
 
 ###### Variants on Megillah 2:17:5
@@ -4149,7 +4149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:5)
 
 
-**אכסנדריים**| ד אכסנדרים א אלכסנדריים.
+**אכסנדריים** | ד אכסנדרים א אלכסנדריים.
 
 
 ###### Variants on Megillah 2:17:6
@@ -4157,7 +4157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:6)
 
 
-**שהיתה**| א שהיו.
+**שהיתה** | א שהיו.
 
 
 ###### Variants on Megillah 2:17:7
@@ -4165,7 +4165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:7)
 
 
-**והיה**| ד והי'.
+**והיה** | ד והי'.
 
 
 ###### Variants on Megillah 2:17:8
@@ -4173,7 +4173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:17:8)
 
 
-**לא**| א [הוי] לא.
+**לא** | א [הוי] לא.
 
 
 
@@ -4184,7 +4184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:1)
 
 
-**נוהגין**| ד נוהגי'.
+**נוהגין** | ד נוהגי'.
 
 
 ###### Variants on Megillah 2:18:2
@@ -4192,7 +4192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:2)
 
 
-**בהן**| ד ל להן.
+**בהן** | ד ל להן.
 
 
 ###### Variants on Megillah 2:18:3
@@ -4200,7 +4200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:3)
 
 
-**בחמה**| ד [לא] בחמה.
+**בחמה** | ד [לא] בחמה.
 
 
 ###### Variants on Megillah 2:18:4
@@ -4208,7 +4208,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:4)
 
 
-**החמה**| ד החמ'.
+**החמה** | ד החמ'.
 
 
 ###### Variants on Megillah 2:18:5
@@ -4216,7 +4216,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:5)
 
 
-**ובצנה**| ד ובצינ' א ובצינה ל [ולא] בצנה.
+**ובצנה** | ד ובצינ' א ובצינה ל [ולא] בצנה.
 
 
 ###### Variants on Megillah 2:18:6
@@ -4224,7 +4224,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:6)
 
 
-**הצנה**| ד א הצינה.
+**הצנה** | ד א הצינה.
 
 
 ###### Variants on Megillah 2:18:7
@@ -4232,7 +4232,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:7)
 
 
-**ובגשמים**| ל [ולא] בגשמים.
+**ובגשמים** | ל [ולא] בגשמים.
 
 
 ###### Variants on Megillah 2:18:8
@@ -4240,7 +4240,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:8)
 
 
-**ואין1**| א ל אין.
+**ואין1** | א ל אין.
 
 
 ###### Variants on Megillah 2:18:9
@@ -4248,7 +4248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:9)
 
 
-**ישנין**| א ל ישינין.
+**ישנין** | א ל ישינין.
 
 
 ###### Variants on Megillah 2:18:10
@@ -4256,7 +4256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:10)
 
 
-**מטיילין**| ל מטילין.
+**מטיילין** | ל מטילין.
 
 
 ###### Variants on Megillah 2:18:11
@@ -4264,7 +4264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:11)
 
 
-**בהן1**| א בהם.
+**בהן1** | א בהם.
 
 
 ###### Variants on Megillah 2:18:12
@@ -4272,7 +4272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:12)
 
 
-**ניאותין**| ל נאותין.
+**ניאותין** | ל נאותין.
 
 
 ###### Variants on Megillah 2:18:13
@@ -4280,7 +4280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:13)
 
 
-**ושונין**| א ושונין [בהן] (ונמחק המוסגר בנקודות).
+**ושונין** | א ושונין [בהן] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 2:18:14
@@ -4288,7 +4288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:14)
 
 
-**הספד**| ד ל והספד א [ומספידין בהן] הספד.
+**הספד** | ד ל והספד א [ומספידין בהן] הספד.
 
 
 ###### Variants on Megillah 2:18:15
@@ -4296,7 +4296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:15)
 
 
-**יוספד בהן**| ד מספד בהן ל נספד בהן. א ח'.
+**יוספד בהן** | ד מספד בהן ל נספד בהן. א ח'.
 
 
 ###### Variants on Megillah 2:18:16
@@ -4304,7 +4304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:16)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 ###### Variants on Megillah 2:18:17
@@ -4312,7 +4312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:17)
 
 
-**במי וכו'**| ד בד"א א במה דבר' וכו' ל במה וכו'.
+**במי וכו'** | ד בד"א א במה דבר' וכו' ל במה וכו'.
 
 
 ###### Variants on Megillah 2:18:18
@@ -4320,7 +4320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:18)
 
 
-**בחורבנן... בהן**| ל בחרבנן מניחן מגדלין.
+**בחורבנן... בהן** | ל בחרבנן מניחן מגדלין.
 
 
 ###### Variants on Megillah 2:18:19
@@ -4328,7 +4328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:19)
 
 
-**בהן**| א [אותן מפנ' עג'] בהם (ונמחק המוסגר בנקודות).
+**בהן** | א [אותן מפנ' עג'] בהם (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 2:18:20
@@ -4336,7 +4336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:20)
 
 
-**עשבים**| ד העשבים.
+**עשבים** | ד העשבים.
 
 
 ###### Variants on Megillah 2:18:21
@@ -4344,7 +4344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/2:18:21)
 
 
-**אגומת**| ד א ל עגמת.
+**אגומת** | ד א ל עגמת.
 
 
 
@@ -4358,7 +4358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:1)
 
 
-**להיות**| ד להיו'.
+**להיות** | ד להיו'.
 
 
 ###### Variants on Megillah 3:1:2
@@ -4366,7 +4366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:2)
 
 
-**פרשת**| א בפרשת.
+**פרשת** | א בפרשת.
 
 
 ###### Variants on Megillah 3:1:3
@@ -4374,7 +4374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:3)
 
 
-**שקלים**| ד שקלי'.
+**שקלים** | ד שקלי'.
 
 
 ###### Variants on Megillah 3:1:4
@@ -4382,7 +4382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:4)
 
 
-**פרשת שקלים**| ד פרשת שקלי' ל בפרשת שקלים. א ח'.
+**פרשת שקלים** | ד פרשת שקלי' ל בפרשת שקלים. א ח'.
 
 
 ###### Variants on Megillah 3:1:5
@@ -4390,7 +4390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:5)
 
 
-**שביהוידע**| ד שביהודע א ביהוידע.
+**שביהוידע** | ד שביהודע א ביהוידע.
 
 
 ###### Variants on Megillah 3:1:6
@@ -4398,7 +4398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:6)
 
 
-**היא**| ל ח'.
+**היא** | ל ח'.
 
 
 ###### Variants on Megillah 3:1:7
@@ -4406,7 +4406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:7)
 
 
-**שראש**| א [שחל] ראש.
+**שראש** | א [שחל] ראש.
 
 
 ###### Variants on Megillah 3:1:8
@@ -4414,7 +4414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:8)
 
 
-**חל**| א ח'.
+**חל** | א ח'.
 
 
 ###### Variants on Megillah 3:1:9
@@ -4422,7 +4422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:9)
 
 
-**להיות בתוכה**| ד להיו' בתוכ'.
+**להיות בתוכה** | ד להיו' בתוכ'.
 
 
 ###### Variants on Megillah 3:1:10
@@ -4430,7 +4430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:1:10)
 
 
-**אפי'**| א ואפילו ל ואפלו.
+**אפי'** | א ואפילו ל ואפלו.
 
 
 
@@ -4441,7 +4441,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:1)
 
 
-**בשניה**| ד א ל בשנייה.
+**בשניה** | ד א ל בשנייה.
 
 
 ###### Variants on Megillah 3:2:2
@@ -4449,7 +4449,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:2)
 
 
-**אמר**| ד אמ'.
+**אמר** | ד אמ'.
 
 
 ###### Variants on Megillah 3:2:3
@@ -4457,7 +4457,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:3)
 
 
-**ה'**| ל ה' [צבאות].
+**ה'** | ל ה' [צבאות].
 
 
 ###### Variants on Megillah 3:2:4
@@ -4465,7 +4465,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:4)
 
 
-**לישראל**| א לישר'.
+**לישראל** | א לישר'.
 
 
 ###### Variants on Megillah 3:2:5
@@ -4473,7 +4473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:5)
 
 
-**היא**| ל ח'.
+**היא** | ל ח'.
 
 
 ###### Variants on Megillah 3:2:6
@@ -4481,7 +4481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:6)
 
 
-**כל**| ל ח'.
+**כל** | ל ח'.
 
 
 ###### Variants on Megillah 3:2:7
@@ -4489,7 +4489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:7)
 
 
-**שפורים**| א ל שהפורים.
+**שפורים** | א ל שהפורים.
 
 
 ###### Variants on Megillah 3:2:8
@@ -4497,7 +4497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:2:8)
 
 
-**ואפילו**| ד ל ואפי'.
+**ואפילו** | ד ל ואפי'.
 
 
 
@@ -4508,7 +4508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:1)
 
 
-**אדומה**| ד אדומ'.
+**אדומה** | ד אדומ'.
 
 
 ###### Variants on Megillah 3:3:2
@@ -4516,7 +4516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:2)
 
 
-**טהורים**| ל טהורין.
+**טהורים** | ל טהורין.
 
 
 ###### Variants on Megillah 3:3:3
@@ -4524,7 +4524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:3)
 
 
-**וטהרתם**| א ח'.
+**וטהרתם** | א ח'.
 
 
 ###### Variants on Megillah 3:3:4
@@ -4532,7 +4532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:3:4)
 
 
-**מאחוריו**| א ל מאחריו.
+**מאחוריו** | א ל מאחריו.
 
 
 
@@ -4543,7 +4543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:1)
 
 
-**רביעית**| א ל ברביעית.
+**רביעית** | א ל ברביעית.
 
 
 ###### Variants on Megillah 3:4:2
@@ -4551,7 +4551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:2)
 
 
-**ראש חדשי'**| ד ראש חדשים. א ל ח'.
+**ראש חדשי'** | ד ראש חדשים. א ל ח'.
 
 
 ###### Variants on Megillah 3:4:3
@@ -4559,7 +4559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:3)
 
 
-**לחודש**| ד לחדש.
+**לחודש** | ד לחדש.
 
 
 ###### Variants on Megillah 3:4:4
@@ -4567,7 +4567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:4)
 
 
-**אי**| ל ח'.
+**אי** | ל ח'.
 
 
 ###### Variants on Megillah 3:4:5
@@ -4575,7 +4575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:5)
 
 
-**רביעית**| ל שלישית.
+**רביעית** | ל שלישית.
 
 
 ###### Variants on Megillah 3:4:6
@@ -4583,7 +4583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:6)
 
 
-**שראש**| ל ראש.
+**שראש** | ל ראש.
 
 
 ###### Variants on Megillah 3:4:7
@@ -4591,7 +4591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:7)
 
 
-**חדש**| א חודש.
+**חדש** | א חודש.
 
 
 ###### Variants on Megillah 3:4:8
@@ -4599,7 +4599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:8)
 
 
-**ואפי'**| ד א ואפילו.
+**ואפי'** | ד א ואפילו.
 
 
 ###### Variants on Megillah 3:4:9
@@ -4607,7 +4607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:9)
 
 
-**היתה**| א [ואם] היתה ל [אם] הית'.
+**היתה** | א [ואם] היתה ל [אם] הית'.
 
 
 ###### Variants on Megillah 3:4:10
@@ -4615,7 +4615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:10)
 
 
-**סמוכה**| ד סמוכ'.
+**סמוכה** | ד סמוכ'.
 
 
 ###### Variants on Megillah 3:4:11
@@ -4623,7 +4623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:11)
 
 
-**בין2**| א ובין.
+**בין2** | א ובין.
 
 
 ###### Variants on Megillah 3:4:12
@@ -4631,7 +4631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:12)
 
 
-**מלאחריה**| ד מלאחריו.
+**מלאחריה** | ד מלאחריו.
 
 
 ###### Variants on Megillah 3:4:13
@@ -4639,7 +4639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:13)
 
 
-**קורין אותה**| א ח'.
+**קורין אותה** | א ח'.
 
 
 ###### Variants on Megillah 3:4:14
@@ -4647,7 +4647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:14)
 
 
-**וחוזרין**| א חוזרין.
+**וחוזרין** | א חוזרין.
 
 
 ###### Variants on Megillah 3:4:15
@@ -4655,7 +4655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:4:15)
 
 
-**וכן בחנוכה**| ד ח'.
+**וכן בחנוכה** | ד ח'.
 
 
 
@@ -4666,7 +4666,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:1)
 
 
-**שואלין... הפסח**| א ושואלין הילכות פסח.
+**שואלין... הפסח** | א ושואלין הילכות פסח.
 
 
 ###### Variants on Megillah 3:5:2
@@ -4674,7 +4674,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:2)
 
 
-**שואלין**| ד שואלי'.
+**שואלין** | ד שואלי'.
 
 
 ###### Variants on Megillah 3:5:3
@@ -4682,7 +4682,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:3)
 
 
-**והלכות1**| א והילכות.
+**והלכות1** | א והילכות.
 
 
 ###### Variants on Megillah 3:5:4
@@ -4690,7 +4690,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:4)
 
 
-**והלכות2**| ד ל הלכות א הילכות.
+**והלכות2** | ד ל הלכות א הילכות.
 
 
 ###### Variants on Megillah 3:5:5
@@ -4698,7 +4698,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:5)
 
 
-**בחג**| כ"ה ד א ל. ב ח'.
+**בחג** | כ"ה ד א ל. ב ח'.
 
 
 ###### Variants on Megillah 3:5:6
@@ -4706,7 +4706,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:6)
 
 
-**הועד**| א ל הוועד.
+**הועד** | א ל הוועד.
 
 
 ###### Variants on Megillah 3:5:7
@@ -4714,7 +4714,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:7)
 
 
-**שואלין**| ד שאלין א ושואלין.
+**שואלין** | ד שאלין א ושואלין.
 
 
 ###### Variants on Megillah 3:5:8
@@ -4722,7 +4722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:8)
 
 
-**בהלכות**| א לעינין ל הלכות.
+**בהלכות** | א לעינין ל הלכות.
 
 
 ###### Variants on Megillah 3:5:9
@@ -4730,7 +4730,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:9)
 
 
-**לפסח**| א לרגל.
+**לפסח** | א לרגל.
 
 
 ###### Variants on Megillah 3:5:10
@@ -4738,7 +4738,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:10)
 
 
-**רבן... שבתות**| א ח'.
+**רבן... שבתות** | א ח'.
 
 
 ###### Variants on Megillah 3:5:11
@@ -4746,7 +4746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:11)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Megillah 3:5:12
@@ -4754,7 +4754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:12)
 
 
-**שתי**| ל [אין פחות] משתי.
+**שתי** | ל [אין פחות] משתי.
 
 
 ###### Variants on Megillah 3:5:13
@@ -4762,7 +4762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:13)
 
 
-**שבתות**| ד שבתו'.
+**שבתות** | ד שבתו'.
 
 
 ###### Variants on Megillah 3:5:14
@@ -4770,7 +4770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:14)
 
 
-**יום... פסח**| א ל בפסח.
+**יום... פסח** | א ל בפסח.
 
 
 ###### Variants on Megillah 3:5:15
@@ -4778,7 +4778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:15)
 
 
-**הנף**| א מועדות.
+**הנף** | א מועדות.
 
 
 ###### Variants on Megillah 3:5:16
@@ -4786,7 +4786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:16)
 
 
-**מעניינות**| א בעניין ל מענינות.
+**מעניינות** | א בעניין ל מענינות.
 
 
 ###### Variants on Megillah 3:5:17
@@ -4794,7 +4794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:17)
 
 
-**הפסח**| א פסח.
+**הפסח** | א פסח.
 
 
 ###### Variants on Megillah 3:5:18
@@ -4802,7 +4802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:18)
 
 
-**הכתובין**| א האמורין ל הכתובים.
+**הכתובין** | א האמורין ל הכתובים.
 
 
 ###### Variants on Megillah 3:5:19
@@ -4810,7 +4810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:19)
 
 
-**שבועות**| ד שבועו'.
+**שבועות** | ד שבועו'.
 
 
 ###### Variants on Megillah 3:5:20
@@ -4818,7 +4818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:20)
 
 
-**ויש**| א ל אחרים.
+**ויש** | א ל אחרים.
 
 
 ###### Variants on Megillah 3:5:21
@@ -4826,7 +4826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:21)
 
 
-**אומ'**| ד אומרי' ל או'.
+**אומ'** | ד אומרי' ל או'.
 
 
 ###### Variants on Megillah 3:5:22
@@ -4834,7 +4834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:5:22)
 
 
-**בחדש**| א בחודש.
+**בחדש** | א בחודש.
 
 
 
@@ -4845,7 +4845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:1)
 
 
-**בראש שנה**| ד א בראש השנה. ל ח'.
+**בראש שנה** | ד א בראש השנה. ל ח'.
 
 
 ###### Variants on Megillah 3:6:2
@@ -4853,7 +4853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:2)
 
 
-**דבר... שבתון**| א קורין וה' פקד את שרה כאשר אמר (עיין להלן שו' 19).
+**דבר... שבתון** | א קורין וה' פקד את שרה כאשר אמר (עיין להלן שו' 19).
 
 
 ###### Variants on Megillah 3:6:3
@@ -4861,7 +4861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:3)
 
 
-**דבר**| ל [קורין] דבר.
+**דבר** | ל [קורין] דבר.
 
 
 ###### Variants on Megillah 3:6:4
@@ -4869,7 +4869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:4)
 
 
-**ישראל**| ד ל ישראל [לאמר].
+**ישראל** | ד ל ישראל [לאמר].
 
 
 ###### Variants on Megillah 3:6:5
@@ -4877,7 +4877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:5)
 
 
-**יהיה... שבתון**| ד וגומר. א ל ח'.
+**יהיה... שבתון** | ד וגומר. א ל ח'.
 
 
 ###### Variants on Megillah 3:6:6
@@ -4885,7 +4885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:6)
 
 
-**או'**| ד אומרים א אומ'.
+**או'** | ד אומרים א אומ'.
 
 
 ###### Variants on Megillah 3:6:7
@@ -4893,7 +4893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:6:7)
 
 
-**וה'... שרה**| א בחודש השביעי באחד לחודש (עיין לעיל שו' 18).
+**וה'... שרה** | א בחודש השביעי באחד לחודש (עיין לעיל שו' 18).
 
 
 
@@ -4904,7 +4904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:1)
 
 
-**ביום**| א יום.
+**ביום** | א יום.
 
 
 ###### Variants on Megillah 3:7:2
@@ -4912,7 +4912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:2)
 
 
-**הכפורים**| ד הכפורי' א הכיפורים.
+**הכפורים** | ד הכפורי' א הכיפורים.
 
 
 ###### Variants on Megillah 3:7:3
@@ -4920,7 +4920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:3)
 
 
-**קורין**| ל ח'.
+**קורין** | ל ח'.
 
 
 ###### Variants on Megillah 3:7:4
@@ -4928,7 +4928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:4)
 
 
-**מות**| ל מות [שני].
+**מות** | ל מות [שני].
 
 
 ###### Variants on Megillah 3:7:5
@@ -4936,7 +4936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:5)
 
 
-**ומפטירין**| א ומפט' ל ומפטירי'.
+**ומפטירין** | א ומפט' ל ומפטירי'.
 
 
 ###### Variants on Megillah 3:7:6
@@ -4944,7 +4944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:7:6)
 
 
-**הפקודים**| א הפיקודים [וקורא על פה].
+**הפקודים** | א הפיקודים [וקורא על פה].
 
 
 
@@ -4955,7 +4955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:1)
 
 
-**דבר... לאמר**| א ח'.
+**דבר... לאמר** | א ח'.
 
 
 ###### Variants on Megillah 3:8:2
@@ -4963,7 +4963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:2)
 
 
-**בחמשה**| ל בחמש'.
+**בחמשה** | ל בחמש'.
 
 
 ###### Variants on Megillah 3:8:3
@@ -4971,7 +4971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:3)
 
 
-**לחדש**| א לחודש. ל ח'.
+**לחדש** | א לחודש. ל ח'.
 
 
 ###### Variants on Megillah 3:8:4
@@ -4979,7 +4979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:4)
 
 
-**הזה**| ד פ [השביעי] הזה א השביעי. ל ח'.
+**הזה** | ד פ [השביעי] הזה א השביעי. ל ח'.
 
 
 ###### Variants on Megillah 3:8:5
@@ -4987,7 +4987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:5)
 
 
-**חג הסוכות**| ל ח'.
+**חג הסוכות** | ל ח'.
 
 
 ###### Variants on Megillah 3:8:6
@@ -4995,7 +4995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:6)
 
 
-**וגו'**| ד וגומ'. א ל ח'.
+**וגו'** | ד וגומ'. א ל ח'.
 
 
 ###### Variants on Megillah 3:8:7
@@ -5003,7 +5003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:7)
 
 
-**בשיני**| ד ל בשני.
+**בשיני** | ד ל בשני.
 
 
 ###### Variants on Megillah 3:8:8
@@ -5011,7 +5011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:8)
 
 
-**ביום**| ל פ וביום.
+**ביום** | ל פ וביום.
 
 
 ###### Variants on Megillah 3:8:9
@@ -5019,7 +5019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:9)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Megillah 3:8:10
@@ -5027,7 +5027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:10)
 
 
-**וביום (ב"פ)**| א ביום.
+**וביום (ב"פ)** | א ביום.
 
 
 ###### Variants on Megillah 3:8:11
@@ -5035,7 +5035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:11)
 
 
-**בחמשי**| א בחמישי.
+**בחמשי** | א בחמישי.
 
 
 ###### Variants on Megillah 3:8:12
@@ -5043,7 +5043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:12)
 
 
-**וביום (ב"פ)**| א ביום.
+**וביום (ב"פ)** | א ביום.
 
 
 ###### Variants on Megillah 3:8:13
@@ -5051,7 +5051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:13)
 
 
-**החמשי**| ד א החמישי.
+**החמשי** | ד א החמישי.
 
 
 ###### Variants on Megillah 3:8:14
@@ -5059,7 +5059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:14)
 
 
-**וביום1**| א ביום.
+**וביום1** | א ביום.
 
 
 ###### Variants on Megillah 3:8:15
@@ -5067,7 +5067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:15)
 
 
-**וביום2**| א פ ביום.
+**וביום2** | א פ ביום.
 
 
 ###### Variants on Megillah 3:8:16
@@ -5075,7 +5075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:8:16)
 
 
-**השמיני**| א השמיני [עצרת תהיה לכם].
+**השמיני** | א השמיני [עצרת תהיה לכם].
 
 
 
@@ -5086,7 +5086,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:1)
 
 
-**בראש חדש**| ד בר"ש.
+**בראש חדש** | ד בר"ש.
 
 
 ###### Variants on Megillah 3:9:2
@@ -5094,7 +5094,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:2)
 
 
-**חדש**| א חודש.
+**חדש** | א חודש.
 
 
 ###### Variants on Megillah 3:9:3
@@ -5102,7 +5102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:3)
 
 
-**של חנכה**| ד של חנוכה. א ל ח'.
+**של חנכה** | ד של חנוכה. א ל ח'.
 
 
 ###### Variants on Megillah 3:9:4
@@ -5110,7 +5110,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:4)
 
 
-**בתשעה... לי**| ד ח'.
+**בתשעה... לי** | ד ח'.
 
 
 ###### Variants on Megillah 3:9:5
@@ -5118,7 +5118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:5)
 
 
-**באב**| א באב [קורין כי תוליד בנים].
+**באב** | א באב [קורין כי תוליד בנים].
 
 
 ###### Variants on Megillah 3:9:6
@@ -5126,7 +5126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:6)
 
 
-**אומ'**| ל או'.
+**אומ'** | ל או'.
 
 
 ###### Variants on Megillah 3:9:7
@@ -5134,7 +5134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:7)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Megillah 3:9:8
@@ -5142,7 +5142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:9:8)
 
 
-**לי**| א ח'.
+**לי** | א ח'.
 
 
 
@@ -5153,7 +5153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:1)
 
 
-**ממקום**| ד ל מקום.
+**ממקום** | ד ל מקום.
 
 
 ###### Variants on Megillah 3:10:2
@@ -5161,7 +5161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:2)
 
 
-**שפוסקין**| ל שפסקו.
+**שפוסקין** | ל שפסקו.
 
 
 ###### Variants on Megillah 3:10:3
@@ -5169,7 +5169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:3)
 
 
-**שבת**| ד ל בשבת.
+**שבת** | ד ל בשבת.
 
 
 ###### Variants on Megillah 3:10:4
@@ -5177,7 +5177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:4)
 
 
-**בשחרית**| א ל שחרית.
+**בשחרית** | א ל שחרית.
 
 
 ###### Variants on Megillah 3:10:5
@@ -5185,7 +5185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:5)
 
 
-**שם**| ד א משם.
+**שם** | ד א משם.
 
 
 ###### Variants on Megillah 3:10:6
@@ -5193,7 +5193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:6)
 
 
-**משם1**| ל שם.
+**משם1** | ל שם.
 
 
 ###### Variants on Megillah 3:10:7
@@ -5201,7 +5201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:7)
 
 
-**בשיני (ב"פ)**| ד ל בשני.
+**בשיני (ב"פ)** | ד ל בשני.
 
 
 ###### Variants on Megillah 3:10:8
@@ -5209,7 +5209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:8)
 
 
-**משם2**| א ל שם.
+**משם2** | א ל שם.
 
 
 ###### Variants on Megillah 3:10:9
@@ -5217,7 +5217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:9)
 
 
-**מתחילין3**| ד מתחלין.
+**מתחילין3** | ד מתחלין.
 
 
 ###### Variants on Megillah 3:10:10
@@ -5225,7 +5225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:10)
 
 
-**בחמשי**| ד א בחמישי.
+**בחמשי** | ד א בחמישי.
 
 
 ###### Variants on Megillah 3:10:11
@@ -5233,7 +5233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:11)
 
 
-**בחמשי**| ד א בחמישי.
+**בחמשי** | ד א בחמישי.
 
 
 ###### Variants on Megillah 3:10:12
@@ -5241,7 +5241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:12)
 
 
-**משם**| א ל שם.
+**משם** | א ל שם.
 
 
 ###### Variants on Megillah 3:10:13
@@ -5249,7 +5249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:13)
 
 
-**מתחילין**| ד מתחלין.
+**מתחילין** | ד מתחלין.
 
 
 ###### Variants on Megillah 3:10:14
@@ -5257,7 +5257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:14)
 
 
-**לשבת**| ד א בשבת.
+**לשבת** | ד א בשבת.
 
 
 ###### Variants on Megillah 3:10:15
@@ -5265,7 +5265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:15)
 
 
-**ר'... הבאה**| כ"ה ד. ל ב ח'.
+**ר'... הבאה** | כ"ה ד. ל ב ח'.
 
 
 ###### Variants on Megillah 3:10:16
@@ -5273,7 +5273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:16)
 
 
-**אומר מקו'**| א או' ממקום.
+**אומר מקו'** | א או' ממקום.
 
 
 ###### Variants on Megillah 3:10:17
@@ -5281,7 +5281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:17)
 
 
-**בשבת**| א שבת.
+**בשבת** | א שבת.
 
 
 ###### Variants on Megillah 3:10:18
@@ -5289,7 +5289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:18)
 
 
-**בשחרית משם**| א שחרית שם.
+**בשחרית משם** | א שחרית שם.
 
 
 ###### Variants on Megillah 3:10:19
@@ -5297,7 +5297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:10:19)
 
 
-**לשבת**| א שבת.
+**לשבת** | א שבת.
 
 
 
@@ -5308,7 +5308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:1)
 
 
-**ביום טוב**| ד בי"ט.
+**ביום טוב** | ד בי"ט.
 
 
 ###### Variants on Megillah 3:11:2
@@ -5316,7 +5316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:2)
 
 
-**הכפורים**| ד הכפורי' א הכיפ' ב הכפורים [שבעה] (ונמחק המוסגר בנקודות).
+**הכפורים** | ד הכפורי' א הכיפ' ב הכפורים [שבעה] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 3:11:3
@@ -5324,7 +5324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:3)
 
 
-**בשבת**| א ובשבת.
+**בשבת** | א ובשבת.
 
 
 ###### Variants on Megillah 3:11:4
@@ -5332,7 +5332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:4)
 
 
-**ואם**| ד א אם.
+**ואם** | ד א אם.
 
 
 ###### Variants on Megillah 3:11:5
@@ -5340,7 +5340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:5)
 
 
-**רצו**| א רצה.
+**רצו** | א רצה.
 
 
 ###### Variants on Megillah 3:11:6
@@ -5348,7 +5348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:6)
 
 
-**אל... להוסיף**| ל ח'.
+**אל... להוסיף** | ל ח'.
 
 
 ###### Variants on Megillah 3:11:7
@@ -5356,7 +5356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:7)
 
 
-**יוסיפו**| א יוסיף.
+**יוסיפו** | א יוסיף.
 
 
 ###### Variants on Megillah 3:11:8
@@ -5364,7 +5364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:8)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:11:9
@@ -5372,7 +5372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:9)
 
 
-**ישמעאל**| א עקיבא.
+**ישמעאל** | א עקיבא.
 
 
 ###### Variants on Megillah 3:11:10
@@ -5380,7 +5380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:10)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:11:11
@@ -5388,7 +5388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:11)
 
 
-**עקיבא**| ד עקיב' א ישמע'.
+**עקיבא** | ד עקיב' א ישמע'.
 
 
 ###### Variants on Megillah 3:11:12
@@ -5396,7 +5396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:12)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Megillah 3:11:13
@@ -5404,7 +5404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:13)
 
 
-**וביום**| ד א ביום.
+**וביום** | ד א ביום.
 
 
 ###### Variants on Megillah 3:11:14
@@ -5412,7 +5412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:14)
 
 
-**הכפורים**| א הכיפור'.
+**הכפורים** | א הכיפור'.
 
 
 ###### Variants on Megillah 3:11:15
@@ -5420,7 +5420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:15)
 
 
-**שבעה**| ד א ששה.
+**שבעה** | ד א ששה.
 
 
 ###### Variants on Megillah 3:11:16
@@ -5428,7 +5428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:16)
 
 
-**ששה**| ד א שבעה.
+**ששה** | ד א שבעה.
 
 
 ###### Variants on Megillah 3:11:17
@@ -5436,7 +5436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:17)
 
 
-**ואם רצו**| א אם רצה.
+**ואם רצו** | א אם רצה.
 
 
 ###### Variants on Megillah 3:11:18
@@ -5444,7 +5444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:18)
 
 
-**והכל**| ד א ל הכל.
+**והכל** | ד א ל הכל.
 
 
 ###### Variants on Megillah 3:11:19
@@ -5452,7 +5452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:19)
 
 
-**למנין**| ד למניין א למינין.
+**למנין** | ד למניין א למינין.
 
 
 ###### Variants on Megillah 3:11:20
@@ -5460,7 +5460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:20)
 
 
-**אפי'1**| ד א אפילו.
+**אפי'1** | ד א אפילו.
 
 
 ###### Variants on Megillah 3:11:21
@@ -5468,7 +5468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:21)
 
 
-**אשה**| א קטן.
+**אשה** | א קטן.
 
 
 ###### Variants on Megillah 3:11:22
@@ -5476,7 +5476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:22)
 
 
-**אפי'2**| א ואפילו.
+**אפי'2** | א ואפילו.
 
 
 ###### Variants on Megillah 3:11:23
@@ -5484,7 +5484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:23)
 
 
-**קטן**| א אשה.
+**קטן** | א אשה.
 
 
 ###### Variants on Megillah 3:11:24
@@ -5492,7 +5492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:24)
 
 
-**מביאין**| ד מביאי'.
+**מביאין** | ד מביאי'.
 
 
 ###### Variants on Megillah 3:11:25
@@ -5500,7 +5500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:25)
 
 
-**את האשה**| א אשה.
+**את האשה** | א אשה.
 
 
 ###### Variants on Megillah 3:11:26
@@ -5508,7 +5508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:11:26)
 
 
-**לרבים**| ד ברבים.
+**לרבים** | ד ברבים.
 
 
 
@@ -5519,7 +5519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:1)
 
 
-**בית**| א ל בני.
+**בית** | א ל בני.
 
 
 ###### Variants on Megillah 3:12:2
@@ -5527,7 +5527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:2)
 
 
-**הכנסת**| כ"ה ד א ל. ב ח'.
+**הכנסת** | כ"ה ד א ל. ב ח'.
 
 
 ###### Variants on Megillah 3:12:3
@@ -5535,7 +5535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:3)
 
 
-**להם**| א ל להן.
+**להם** | א ל להן.
 
 
 ###### Variants on Megillah 3:12:4
@@ -5543,7 +5543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:4)
 
 
-**מי שיקרא**| א משיקרא.
+**מי שיקרא** | א משיקרא.
 
 
 ###### Variants on Megillah 3:12:5
@@ -5551,7 +5551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:5)
 
 
-**עומד1**| ב עומד [ויושב].
+**עומד1** | ב עומד [ויושב].
 
 
 ###### Variants on Megillah 3:12:6
@@ -5559,7 +5559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:6)
 
 
-**וקורא (ב"פ)**| א קורא.
+**וקורא (ב"פ)** | א קורא.
 
 
 ###### Variants on Megillah 3:12:7
@@ -5567,7 +5567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:7)
 
 
-**ויושב1**| ב [ועד] ויושב.
+**ויושב1** | ב [ועד] ויושב.
 
 
 ###### Variants on Megillah 3:12:8
@@ -5575,7 +5575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:8)
 
 
-**ועומד... ויושב**| ל ח'.
+**ועומד... ויושב** | ל ח'.
 
 
 ###### Variants on Megillah 3:12:9
@@ -5583,7 +5583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:9)
 
 
-**ועומד**| ד א עומד.
+**ועומד** | ד א עומד.
 
 
 ###### Variants on Megillah 3:12:10
@@ -5591,7 +5591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:10)
 
 
-**עומד2... ויושב**| א ח'.
+**עומד2... ויושב** | א ח'.
 
 
 ###### Variants on Megillah 3:12:11
@@ -5599,7 +5599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:11)
 
 
-**עומד2**| ד ועומד.
+**עומד2** | ד ועומד.
 
 
 ###### Variants on Megillah 3:12:12
@@ -5607,7 +5607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:12)
 
 
-**אפי'**| ד א אפילו.
+**אפי'** | ד א אפילו.
 
 
 ###### Variants on Megillah 3:12:13
@@ -5615,7 +5615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:12:13)
 
 
-**פעמים**| ד ל פעמי'.
+**פעמים** | ד ל פעמי'.
 
 
 
@@ -5626,7 +5626,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:1)
 
 
-**הכנסת**| ד הכנס'.
+**הכנסת** | ד הכנס'.
 
 
 ###### Variants on Megillah 3:13:2
@@ -5634,7 +5634,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:2)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Megillah 3:13:3
@@ -5642,7 +5642,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:3)
 
 
-**עברית1**| א ח'.
+**עברית1** | א ח'.
 
 
 ###### Variants on Megillah 3:13:4
@@ -5650,7 +5650,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:4)
 
 
-**עברית2**| ד עברי' א עברית [פותחין עברית].
+**עברית2** | ד עברי' א עברית [פותחין עברית].
 
 
 ###### Variants on Megillah 3:13:5
@@ -5658,7 +5658,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:5)
 
 
-**וחותמין עברית**| ד וחותמן. ל ח'.
+**וחותמין עברית** | ד וחותמן. ל ח'.
 
 
 ###### Variants on Megillah 3:13:6
@@ -5666,7 +5666,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:6)
 
 
-**להן**| ד א להם.
+**להן** | ד א להם.
 
 
 ###### Variants on Megillah 3:13:7
@@ -5674,7 +5674,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:7)
 
 
-**אלא**| א ח'.
+**אלא** | א ח'.
 
 
 ###### Variants on Megillah 3:13:8
@@ -5682,7 +5682,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:8)
 
 
-**אין... אחד**| ל ח'.
+**אין... אחד** | ל ח'.
 
 
 ###### Variants on Megillah 3:13:9
@@ -5690,7 +5690,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:13:9)
 
 
-**קורא**| ד קור' א קורין.
+**קורא** | ד קור' א קורין.
 
 
 
@@ -5701,7 +5701,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:1)
 
 
-**פחות**| ד פחו'.
+**פחות** | ד פחו'.
 
 
 ###### Variants on Megillah 3:14:2
@@ -5709,7 +5709,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:2)
 
 
-**מעשרה... פחות1**| ד ח' (ועיין להלן שו' 40).
+**מעשרה... פחות1** | ד ח' (ועיין להלן שו' 40).
 
 
 ###### Variants on Megillah 3:14:3
@@ -5717,7 +5717,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:3)
 
 
-**ואין (ב"פ)**| ל אין.
+**ואין (ב"פ)** | ל אין.
 
 
 ###### Variants on Megillah 3:14:4
@@ -5725,7 +5725,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:4)
 
 
-**משבעה**| ד משבע' ל משבע.
+**משבעה** | ד משבע' ל משבע.
 
 
 ###### Variants on Megillah 3:14:5
@@ -5733,7 +5733,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:5)
 
 
-**אומ'**| ד אומרים ל אומרין.
+**אומ'** | ד אומרים ל אומרין.
 
 
 ###### Variants on Megillah 3:14:6
@@ -5741,7 +5741,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:6)
 
 
-**ואין**| ד [ואין מעמד פחות מעשרה] ואין (עיין לעיל שו' 38–39).
+**ואין** | ד [ואין מעמד פחות מעשרה] ואין (עיין לעיל שו' 38–39).
 
 
 ###### Variants on Megillah 3:14:7
@@ -5749,7 +5749,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:7)
 
 
-**המנין**| ד המניין א המיניין.
+**המנין** | ד המניין א המיניין.
 
 
 ###### Variants on Megillah 3:14:8
@@ -5757,7 +5757,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:8)
 
 
-**אין**| א ואין.
+**אין** | א ואין.
 
 
 ###### Variants on Megillah 3:14:9
@@ -5765,7 +5765,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:9)
 
 
-**אומ'**| ד ל אומרין.
+**אומ'** | ד ל אומרין.
 
 
 ###### Variants on Megillah 3:14:10
@@ -5773,7 +5773,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:10)
 
 
-**פחות**| א בפחות.
+**פחות** | א בפחות.
 
 
 ###### Variants on Megillah 3:14:11
@@ -5781,7 +5781,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:11)
 
 
-**המנין**| ד המניין א המיניין.
+**המנין** | ד המניין א המיניין.
 
 
 ###### Variants on Megillah 3:14:12
@@ -5789,7 +5789,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:12)
 
 
-**אומ'**| ד אומרין. ל ח'.
+**אומ'** | ד אומרין. ל ח'.
 
 
 ###### Variants on Megillah 3:14:13
@@ -5797,7 +5797,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:13)
 
 
-**בסעודת (ב"פ)**| א מן.
+**בסעודת (ב"פ)** | א מן.
 
 
 ###### Variants on Megillah 3:14:14
@@ -5805,7 +5805,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:14)
 
 
-**אירוסין**| ד ארוסין א האירוסין.
+**אירוסין** | ד ארוסין א האירוסין.
 
 
 ###### Variants on Megillah 3:14:15
@@ -5813,7 +5813,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:15)
 
 
-**נישואין**| א הנישואין [בין מן האירוסין].
+**נישואין** | א הנישואין [בין מן האירוסין].
 
 
 ###### Variants on Megillah 3:14:16
@@ -5821,7 +5821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:16)
 
 
-**בין**| ד בי'.
+**בין** | ד בי'.
 
 
 ###### Variants on Megillah 3:14:17
@@ -5829,7 +5829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:17)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:14:18
@@ -5837,7 +5837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:18)
 
 
-**אומ'1**| ד אומר.
+**אומ'1** | ד אומר.
 
 
 ###### Variants on Megillah 3:14:19
@@ -5845,7 +5845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:19)
 
 
-**אומ'2**| ד אומר ל אומרין.
+**אומ'2** | ד אומר ל אומרין.
 
 
 ###### Variants on Megillah 3:14:20
@@ -5853,7 +5853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:20)
 
 
-**ברכת**| ד ברכ'.
+**ברכת** | ד ברכ'.
 
 
 ###### Variants on Megillah 3:14:21
@@ -5861,7 +5861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:21)
 
 
-**אומ'**| ד ל אומרין.
+**אומ'** | ד ל אומרין.
 
 
 ###### Variants on Megillah 3:14:22
@@ -5869,7 +5869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:14:22)
 
 
-**ברכת חתנים**| ד ברכ' חתני'.
+**ברכת חתנים** | ד ברכ' חתני'.
 
 
 
@@ -5880,7 +5880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:1)
 
 
-**אימתי**| ל מאימתי.
+**אימתי** | ל מאימתי.
 
 
 ###### Variants on Megillah 3:15:2
@@ -5888,7 +5888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:2)
 
 
-**מסיאין**| ד מסיעין א מסיבין ל מסובין.
+**מסיאין** | ד מסיעין א מסיבין ל מסובין.
 
 
 ###### Variants on Megillah 3:15:3
@@ -5896,7 +5896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:3)
 
 
-**החדש**| ד א החודש.
+**החדש** | ד א החודש.
 
 
 ###### Variants on Megillah 3:15:4
@@ -5904,7 +5904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:4)
 
 
-**כיצד**| א [הא] כיצד.
+**כיצד** | א [הא] כיצד.
 
 
 ###### Variants on Megillah 3:15:5
@@ -5912,7 +5912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:5)
 
 
-**מסיעין**| א מסובין.
+**מסיעין** | א מסובין.
 
 
 ###### Variants on Megillah 3:15:6
@@ -5920,7 +5920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:6)
 
 
-**שבת2**| ל שבת [אם נראה בזמנו מסובין עליו כל ראשי חדשים היו משיאין משואות].
+**שבת2** | ל שבת [אם נראה בזמנו מסובין עליו כל ראשי חדשים היו משיאין משואות].
 
 
 ###### Variants on Megillah 3:15:7
@@ -5928,7 +5928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:7)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Megillah 3:15:8
@@ -5936,7 +5936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:8)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:15:9
@@ -5944,7 +5944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:9)
 
 
-**לעזר**| ד ל אלעזר א אלע'.
+**לעזר** | ד ל אלעזר א אלע'.
 
 
 ###### Variants on Megillah 3:15:10
@@ -5952,7 +5952,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:10)
 
 
-**בי ר'**| ד א ל בר'.
+**בי ר'** | ד א ל בר'.
 
 
 ###### Variants on Megillah 3:15:11
@@ -5960,7 +5960,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:11)
 
 
-**נוהגין**| א ל נוהגות.
+**נוהגין** | א ל נוהגות.
 
 
 ###### Variants on Megillah 3:15:12
@@ -5968,7 +5968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:12)
 
 
-**אילו**| ד ל אלו.
+**אילו** | ד ל אלו.
 
 
 ###### Variants on Megillah 3:15:13
@@ -5976,7 +5976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:13)
 
 
-**אילו... האבל**| א ח' (ועיין להלן שו' 47 בשנו"ס).
+**אילו... האבל** | א ח' (ועיין להלן שו' 47 בשנו"ס).
 
 
 ###### Variants on Megillah 3:15:14
@@ -5984,7 +5984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:14)
 
 
-**לבית... נשואין**| ל לסעודת אירוסין ואלו לסעודת נישואין אלו לבית המשתה ואלו לבית האבל.
+**לבית... נשואין** | ל לסעודת אירוסין ואלו לסעודת נישואין אלו לבית המשתה ואלו לבית האבל.
 
 
 ###### Variants on Megillah 3:15:15
@@ -5992,7 +5992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:15)
 
 
-**ואילו (ב"פ)**| ד ל ואלו.
+**ואילו (ב"פ)** | ד ל ואלו.
 
 
 ###### Variants on Megillah 3:15:16
@@ -6000,7 +6000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:16)
 
 
-**לבית**| ד לבי'.
+**לבית** | ד לבי'.
 
 
 ###### Variants on Megillah 3:15:17
@@ -6008,7 +6008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:17)
 
 
-**אילו (ב"פ)**| ד ל אלו.
+**אילו (ב"פ)** | ד ל אלו.
 
 
 ###### Variants on Megillah 3:15:18
@@ -6016,7 +6016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:18)
 
 
-**אירוסין**| ד ארוסין.
+**אירוסין** | ד ארוסין.
 
 
 ###### Variants on Megillah 3:15:19
@@ -6024,7 +6024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:19)
 
 
-**לסעודת2**| ד לסעודו'.
+**לסעודת2** | ד לסעודו'.
 
 
 ###### Variants on Megillah 3:15:20
@@ -6032,7 +6032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:20)
 
 
-**נשואין**| ד א ל נישואין.
+**נשואין** | ד א ל נישואין.
 
 
 ###### Variants on Megillah 3:15:21
@@ -6040,7 +6040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:21)
 
 
-**לשבוע הבן**| ד לשבוע' בן.
+**לשבוע הבן** | ד לשבוע' בן.
 
 
 ###### Variants on Megillah 3:15:22
@@ -6048,7 +6048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:22)
 
 
-**ואילו**| ד ל ואלו.
+**ואילו** | ד ל ואלו.
 
 
 ###### Variants on Megillah 3:15:23
@@ -6056,7 +6056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:23)
 
 
-**לליקוט**| א ללקט ל ללקוט.
+**לליקוט** | א ללקט ל ללקוט.
 
 
 ###### Variants on Megillah 3:15:24
@@ -6064,7 +6064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:24)
 
 
-**עצמות**| א עצמות [אילו לבית המשתה ואילו לבית האבל] (ועיין לעיל שו' 45–46).
+**עצמות** | א עצמות [אילו לבית המשתה ואילו לבית האבל] (ועיין לעיל שו' 45–46).
 
 
 ###### Variants on Megillah 3:15:25
@@ -6072,7 +6072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:25)
 
 
-**שבוע1... עצמות**| ל ח'.
+**שבוע1... עצמות** | ל ח'.
 
 
 ###### Variants on Megillah 3:15:26
@@ -6080,7 +6080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:26)
 
 
-**המשתה**| ד המשת'.
+**המשתה** | ד המשת'.
 
 
 ###### Variants on Megillah 3:15:27
@@ -6088,7 +6088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:27](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:27)
 
 
-**המשת'**| ד א ל המשתה.
+**המשת'** | ד א ל המשתה.
 
 
 ###### Variants on Megillah 3:15:28
@@ -6096,7 +6096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:28](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:28)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:15:29
@@ -6104,7 +6104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:29](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:29)
 
 
-**בית**| ד בי'.
+**בית** | ד בי'.
 
 
 ###### Variants on Megillah 3:15:30
@@ -6112,7 +6112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:30](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:30)
 
 
-**לכולם**| א לכולן.
+**לכולם** | א לכולן.
 
 
 ###### Variants on Megillah 3:15:31
@@ -6120,7 +6120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:31](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:31)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Megillah 3:15:32
@@ -6128,7 +6128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:32](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:32)
 
 
-**אבל**| ל האבל.
+**אבל** | ל האבל.
 
 
 ###### Variants on Megillah 3:15:33
@@ -6136,7 +6136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:33](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:15:33)
 
 
-**וגו'**| ד וגומר ל מלכת אל בית המשתה באשר הוא סוף כל האדם והחי יתן על לבו.
+**וגו'** | ד וגומר ל מלכת אל בית המשתה באשר הוא סוף כל האדם והחי יתן על לבו.
 
 
 
@@ -6147,7 +6147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:1)
 
 
-**ר'1**| ד רבי.
+**ר'1** | ד רבי.
 
 
 ###### Variants on Megillah 3:16:2
@@ -6155,7 +6155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:2)
 
 
-**אמ'**| ד א אומ' ל או'.
+**אמ'** | ד א אומ' ל או'.
 
 
 ###### Variants on Megillah 3:16:3
@@ -6163,7 +6163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:3)
 
 
-**משם**| א ל משום.
+**משם** | א ל משום.
 
 
 ###### Variants on Megillah 3:16:4
@@ -6171,7 +6171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:4)
 
 
-**ת"ל**| ד ל תלמוד לומר א תלמ' לומ'.
+**ת"ל** | ד ל תלמוד לומר א תלמ' לומ'.
 
 
 ###### Variants on Megillah 3:16:5
@@ -6179,7 +6179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:5)
 
 
-**עביד**| ד עבד א [אלא] עבד ל עבוד.
+**עביד** | ד עבד א [אלא] עבד ל עבוד.
 
 
 ###### Variants on Megillah 3:16:6
@@ -6187,7 +6187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:6)
 
 
-**דילוון לך**| ד דיילוון לך א דילוונך ל דילונך.
+**דילוון לך** | ד דיילוון לך א דילוונך ל דילונך.
 
 
 ###### Variants on Megillah 3:16:7
@@ -6195,7 +6195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:16:7)
 
 
-**ספיד**| ד א ל ספוד.
+**ספיד** | ד א ל ספוד.
 
 
 
@@ -6206,7 +6206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:1)
 
 
-**פחות**| א יותר.
+**פחות** | א יותר.
 
 
 ###### Variants on Megillah 3:17:2
@@ -6214,7 +6214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:2)
 
 
-**משלשה**| ד משלש'.
+**משלשה** | ד משלש'.
 
 
 ###### Variants on Megillah 3:17:3
@@ -6222,7 +6222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:3)
 
 
-**פסוקים**| ד א פסוקין.
+**פסוקים** | ד א פסוקין.
 
 
 ###### Variants on Megillah 3:17:4
@@ -6230,7 +6230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:4)
 
 
-**ארבעה... של**| ל ח'.
+**ארבעה... של** | ל ח'.
 
 
 ###### Variants on Megillah 3:17:5
@@ -6238,7 +6238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:5)
 
 
-**של2**| א ושל.
+**של2** | א ושל.
 
 
 ###### Variants on Megillah 3:17:6
@@ -6246,7 +6246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:6)
 
 
-**כולה**| ד כולם.
+**כולה** | ד כולם.
 
 
 ###### Variants on Megillah 3:17:7
@@ -6254,7 +6254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:7)
 
 
-**היתה**| א [אם] היתה.
+**היתה** | א [אם] היתה.
 
 
 ###### Variants on Megillah 3:17:8
@@ -6262,7 +6262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:8)
 
 
-**וקרא**| א ל קורא.
+**וקרא** | א ל קורא.
 
 
 ###### Variants on Megillah 3:17:9
@@ -6270,7 +6270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:9)
 
 
-**והניח**| ל ומניח.
+**והניח** | ל ומניח.
 
 
 ###### Variants on Megillah 3:17:10
@@ -6278,7 +6278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:10)
 
 
-**את השנים**| א שנים. ל ח'.
+**את השנים** | א שנים. ל ח'.
 
 
 ###### Variants on Megillah 3:17:11
@@ -6286,7 +6286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:11)
 
 
-**העומד**| א והעמַיד ל והעומד.
+**העומד** | א והעמַיד ל והעומד.
 
 
 ###### Variants on Megillah 3:17:12
@@ -6294,7 +6294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:12)
 
 
-**לקרות**| ל ח'.
+**לקרות** | ל ח'.
 
 
 ###### Variants on Megillah 3:17:13
@@ -6302,7 +6302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:13)
 
 
-**בפרשה**| א ל מפרשה.
+**בפרשה** | א ל מפרשה.
 
 
 ###### Variants on Megillah 3:17:14
@@ -6310,7 +6310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:14)
 
 
-**פרשה**| א ח'.
+**פרשה** | א ח'.
 
 
 ###### Variants on Megillah 3:17:15
@@ -6318,7 +6318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:15)
 
 
-**חמשה**| ד ה'.
+**חמשה** | ד ה'.
 
 
 ###### Variants on Megillah 3:17:16
@@ -6326,7 +6326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:17:16)
 
 
-**קורא**| ד קור'.
+**קורא** | ד קור'.
 
 
 
@@ -6337,7 +6337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:1)
 
 
-**אין... כולה**| כ"ה ל. ב ח'.
+**אין... כולה** | כ"ה ל. ב ח'.
 
 
 ###### Variants on Megillah 3:18:2
@@ -6345,7 +6345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:2)
 
 
-**יתר**| ד פחות א יותר.
+**יתר** | ד פחות א יותר.
 
 
 ###### Variants on Megillah 3:18:3
@@ -6353,7 +6353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:3)
 
 
-**פסוקים**| ד פסוקי' א פסוקין.
+**פסוקים** | ד פסוקי' א פסוקין.
 
 
 ###### Variants on Megillah 3:18:4
@@ -6361,7 +6361,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:4)
 
 
-**אם**| א ח'.
+**אם** | א ח'.
 
 
 ###### Variants on Megillah 3:18:5
@@ -6369,7 +6369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:5)
 
 
-**חמשה**| ד חמש' [פסוקין].
+**חמשה** | ד חמש' [פסוקין].
 
 
 ###### Variants on Megillah 3:18:6
@@ -6377,7 +6377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:6)
 
 
-**כולה**| א כולן.
+**כולה** | א כולן.
 
 
 ###### Variants on Megillah 3:18:7
@@ -6385,7 +6385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:7)
 
 
-**המקצר... משבח**| א ח'.
+**המקצר... משבח** | א ח'.
 
 
 ###### Variants on Megillah 3:18:8
@@ -6393,7 +6393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:8)
 
 
-**המקצר**| ד המקצ'.
+**המקצר** | ד המקצ'.
 
 
 ###### Variants on Megillah 3:18:9
@@ -6401,7 +6401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:9)
 
 
-**משבח**| ד משובח ל משתבח.
+**משבח** | ד משובח ל משתבח.
 
 
 ###### Variants on Megillah 3:18:10
@@ -6409,7 +6409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:10)
 
 
-**ואם**| ד א ל אם.
+**ואם** | ד א ל אם.
 
 
 ###### Variants on Megillah 3:18:11
@@ -6417,7 +6417,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:11)
 
 
-**נמכרתם**| ל נמכרתם [ולא בכסף תגאלו].
+**נמכרתם** | ל נמכרתם [ולא בכסף תגאלו].
 
 
 ###### Variants on Megillah 3:18:12
@@ -6425,7 +6425,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:12)
 
 
-**קורא**| א ל קורין.
+**קורא** | א ל קורין.
 
 
 ###### Variants on Megillah 3:18:13
@@ -6433,7 +6433,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:13)
 
 
-**שבעה1**| ד שבע'.
+**שבעה1** | ד שבע'.
 
 
 ###### Variants on Megillah 3:18:14
@@ -6441,7 +6441,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:14)
 
 
-**ששה1**| א שבעה. ל ח'.
+**ששה1** | א שבעה. ל ח'.
 
 
 ###### Variants on Megillah 3:18:15
@@ -6449,7 +6449,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:15)
 
 
-**קורא אותה**| ד קורא אותן א וקראו. ל ח'.
+**קורא אותה** | ד קורא אותן א וקראו. ל ח'.
 
 
 ###### Variants on Megillah 3:18:16
@@ -6457,7 +6457,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:16)
 
 
-**ועוד**| א ועד.
+**ועוד** | א ועד.
 
 
 ###### Variants on Megillah 3:18:17
@@ -6465,7 +6465,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:17)
 
 
-**בחומש**| א מחומש.
+**בחומש** | א מחומש.
 
 
 ###### Variants on Megillah 3:18:18
@@ -6473,7 +6473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:18)
 
 
-**שבעה1**| ד ל ששה.
+**שבעה1** | ד ל ששה.
 
 
 ###### Variants on Megillah 3:18:19
@@ -6481,7 +6481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:19)
 
 
-**וקוראו אותן**| ד וקראו אות' א וקראו ל קורין אותם ב וקורא ואותן.
+**וקוראו אותן** | ד וקראו אות' א וקראו ל קורין אותם ב וקורא ואותן.
 
 
 ###### Variants on Megillah 3:18:20
@@ -6489,7 +6489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:20)
 
 
-**ששה**| א ח'.
+**ששה** | א ח'.
 
 
 ###### Variants on Megillah 3:18:21
@@ -6497,7 +6497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:21)
 
 
-**חוזר**| ל וחוזר.
+**חוזר** | ל וחוזר.
 
 
 ###### Variants on Megillah 3:18:22
@@ -6505,7 +6505,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:22)
 
 
-**לתחלת**| א לתחילת. ד ח'.
+**לתחלת** | א לתחילת. ד ח'.
 
 
 ###### Variants on Megillah 3:18:23
@@ -6513,7 +6513,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:23)
 
 
-**העניין**| א העינין ל הענין.
+**העניין** | א העינין ל הענין.
 
 
 ###### Variants on Megillah 3:18:24
@@ -6521,7 +6521,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:18:24)
 
 
-**אותן2**| א ל ח'.
+**אותן2** | א ל ח'.
 
 
 
@@ -6532,7 +6532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:1)
 
 
-**בתורה**| ד בתור' ל בתורה [מדלגין בנביא].
+**בתורה** | ד בתור' ל בתורה [מדלגין בנביא].
 
 
 ###### Variants on Megillah 3:19:2
@@ -6540,7 +6540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:2)
 
 
-**מדלגין**| א מדלגין [מדלגין מנביא לנביא] ל מדלג.
+**מדלגין** | א מדלגין [מדלגין מנביא לנביא] ל מדלג.
 
 
 ###### Variants on Megillah 3:19:3
@@ -6548,7 +6548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:3)
 
 
-**ידליג**| ד א ל ידלג.
+**ידליג** | ד א ל ידלג.
 
 
 ###### Variants on Megillah 3:19:4
@@ -6556,7 +6556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:19:4)
 
 
-**לראשו**| א לתחילתו.
+**לראשו** | א לתחילתו.
 
 
 
@@ -6567,7 +6567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:1)
 
 
-**נותנין... וחומשין**| בד ל באה כאן הבבא שלאחריה: מכרכין... וחומשין (שו' 66–68). ועיין גי' ב להלן שו' 68.
+**נותנין... וחומשין** | בד ל באה כאן הבבא שלאחריה: מכרכין... וחומשין (שו' 66–68). ועיין גי' ב להלן שו' 68.
 
 
 ###### Variants on Megillah 3:20:2
@@ -6575,7 +6575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:2)
 
 
-**נותנין**| ד ונותנין.
+**נותנין** | ד ונותנין.
 
 
 ###### Variants on Megillah 3:20:3
@@ -6583,7 +6583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:3)
 
 
-**על גבי1**| ד ע"ג.
+**על גבי1** | ד ע"ג.
 
 
 ###### Variants on Megillah 3:20:4
@@ -6591,7 +6591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:4)
 
 
-**וחומשין2**| א וחומש.
+**וחומשין2** | א וחומש.
 
 
 ###### Variants on Megillah 3:20:5
@@ -6599,7 +6599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:5)
 
 
-**וחומשין**| א וחומשים.
+**וחומשין** | א וחומשים.
 
 
 ###### Variants on Megillah 3:20:6
@@ -6607,7 +6607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:6)
 
 
-**מכרכין**| ד מכרכ' א כורכין ל מברכין.
+**מכרכין** | ד מכרכ' א כורכין ל מברכין.
 
 
 ###### Variants on Megillah 3:20:7
@@ -6615,7 +6615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:7)
 
 
-**תורה1**| ד תור' ל בתורה.
+**תורה1** | ד תור' ל בתורה.
 
 
 ###### Variants on Megillah 3:20:8
@@ -6623,7 +6623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:8)
 
 
-**במטפחות**| ד במטפחו'.
+**במטפחות** | ד במטפחו'.
 
 
 ###### Variants on Megillah 3:20:9
@@ -6631,7 +6631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:9)
 
 
-**וחומשין1**| א וחומש.
+**וחומשין1** | א וחומש.
 
 
 ###### Variants on Megillah 3:20:10
@@ -6639,7 +6639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:10)
 
 
-**במטפחות**| ד במטפחו'.
+**במטפחות** | ד במטפחו'.
 
 
 ###### Variants on Megillah 3:20:11
@@ -6647,7 +6647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:11)
 
 
-**וחומשין2**| א וחומשים.
+**וחומשין2** | א וחומשים.
 
 
 ###### Variants on Megillah 3:20:12
@@ -6655,7 +6655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:12)
 
 
-**במטפחות נביאים**| ד במטפח' נביאי'.
+**במטפחות נביאים** | ד במטפח' נביאי'.
 
 
 ###### Variants on Megillah 3:20:13
@@ -6663,7 +6663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:13)
 
 
-**נביאין**| ד נביאי' א ל נביאים.
+**נביאין** | ד נביאי' א ל נביאים.
 
 
 ###### Variants on Megillah 3:20:14
@@ -6671,7 +6671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:14)
 
 
-**במטפחות**| ד במטפח' ל במטפחו'.
+**במטפחות** | ד במטפח' ל במטפחו'.
 
 
 ###### Variants on Megillah 3:20:15
@@ -6679,7 +6679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:15)
 
 
-**תורה**| ד תור'.
+**תורה** | ד תור'.
 
 
 ###### Variants on Megillah 3:20:16
@@ -6687,7 +6687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:16)
 
 
-**וחומשין**| ד וחומשי' א וחומשים ב וחומשין [נותנין... וחומשין] (מלה במלה כל הרישא שלנו שו' 64–66). ועיין בשנו"ס שו' 64–66.
+**וחומשין** | ד וחומשי' א וחומשים ב וחומשין [נותנין... וחומשין] (מלה במלה כל הרישא שלנו שו' 64–66). ועיין בשנו"ס שו' 64–66.
 
 
 ###### Variants on Megillah 3:20:17
@@ -6695,7 +6695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:17)
 
 
-**לא**| א ולא.
+**לא** | א ולא.
 
 
 ###### Variants on Megillah 3:20:18
@@ -6703,7 +6703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:18)
 
 
-**קורא**| ד קור'.
+**קורא** | ד קור'.
 
 
 ###### Variants on Megillah 3:20:19
@@ -6711,7 +6711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:19)
 
 
-**ושנים (ב"פ)**| ד ושני'.
+**ושנים (ב"פ)** | ד ושני'.
 
 
 ###### Variants on Megillah 3:20:20
@@ -6719,7 +6719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:20)
 
 
-**מתרגמין1**| ד מתרגמי'.
+**מתרגמין1** | ד מתרגמי'.
 
 
 ###### Variants on Megillah 3:20:21
@@ -6727,7 +6727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:21)
 
 
-**אחד1... מתרגמין**| כ"ה ד ל. ב ח'.
+**אחד1... מתרגמין** | כ"ה ד ל. ב ח'.
 
 
 ###### Variants on Megillah 3:20:22
@@ -6735,7 +6735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:22)
 
 
-**אחד2**| א [ולא יהא] אחד.
+**אחד2** | א [ולא יהא] אחד.
 
 
 ###### Variants on Megillah 3:20:23
@@ -6743,7 +6743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:23)
 
 
-**אבל... מתרגם**| א ח'.
+**אבל... מתרגם** | א ח'.
 
 
 ###### Variants on Megillah 3:20:24
@@ -6751,7 +6751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:24)
 
 
-**ולא**| ל לא.
+**ולא** | ל לא.
 
 
 ###### Variants on Megillah 3:20:25
@@ -6759,7 +6759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:25)
 
 
-**אחד**| ד א'.
+**אחד** | ד א'.
 
 
 ###### Variants on Megillah 3:20:26
@@ -6767,7 +6767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:26)
 
 
-**במגלה**| ד ל מגלה א במגילה.
+**במגלה** | ד ל מגלה א במגילה.
 
 
 ###### Variants on Megillah 3:20:27
@@ -6775,7 +6775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:27](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:27)
 
 
-**ואחד (ב"פ)**| ד וא'.
+**ואחד (ב"פ)** | ד וא'.
 
 
 ###### Variants on Megillah 3:20:28
@@ -6783,7 +6783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:28](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:28)
 
 
-**אחד**| ד א'.
+**אחד** | ד א'.
 
 
 ###### Variants on Megillah 3:20:29
@@ -6791,7 +6791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:29](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:29)
 
 
-**שנים... מתרגם**| א ח'.
+**שנים... מתרגם** | א ח'.
 
 
 ###### Variants on Megillah 3:20:30
@@ -6799,7 +6799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:30](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:20:30)
 
 
-**שנים**| ל ושנים.
+**שנים** | ל ושנים.
 
 
 
@@ -6810,7 +6810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:1)
 
 
-**קטן**| ל קטון.
+**קטן** | ל קטון.
 
 
 ###### Variants on Megillah 3:21:2
@@ -6818,7 +6818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:2)
 
 
-**אין**| ד אי' א אינו.
+**אין** | ד אי' א אינו.
 
 
 ###### Variants on Megillah 3:21:3
@@ -6826,7 +6826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:3)
 
 
-**כבודו**| ד א ל כבוד.
+**כבודו** | ד א ל כבוד.
 
 
 ###### Variants on Megillah 3:21:4
@@ -6834,7 +6834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:4)
 
 
-**שיתרגם**| ד שיתרג'.
+**שיתרגם** | ד שיתרג'.
 
 
 ###### Variants on Megillah 3:21:5
@@ -6842,7 +6842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:5)
 
 
-**על ידי**| ד ע"י.
+**על ידי** | ד ע"י.
 
 
 ###### Variants on Megillah 3:21:6
@@ -6850,7 +6850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:6)
 
 
-**קטן**| ל קטון.
+**קטן** | ל קטון.
 
 
 ###### Variants on Megillah 3:21:7
@@ -6858,7 +6858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:7)
 
 
-**ואהרן**| ד ואהר' א אהרן.
+**ואהרן** | ד ואהר' א אהרן.
 
 
 ###### Variants on Megillah 3:21:8
@@ -6866,7 +6866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:8)
 
 
-**נביאיך**| א ל פ נביאך.
+**נביאיך** | א ל פ נביאך.
 
 
 ###### Variants on Megillah 3:21:9
@@ -6874,7 +6874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:9)
 
 
-**חזן**| א ראש ל ראש בית.
+**חזן** | א ראש ל ראש בית.
 
 
 ###### Variants on Megillah 3:21:10
@@ -6882,7 +6882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:10)
 
 
-**לא**| א אל.
+**לא** | א אל.
 
 
 ###### Variants on Megillah 3:21:11
@@ -6890,7 +6890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:11)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Megillah 3:21:12
@@ -6898,7 +6898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:12)
 
 
-**וכן... אחרים**| א ח'.
+**וכן... אחרים** | א ח'.
 
 
 ###### Variants on Megillah 3:21:13
@@ -6906,7 +6906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:13)
 
 
-**ראש בית**| ל חזן.
+**ראש בית** | ל חזן.
 
 
 ###### Variants on Megillah 3:21:14
@@ -6914,7 +6914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:14)
 
 
-**בית הכנסת**| ד ב"ה.
+**בית הכנסת** | ד ב"ה.
 
 
 ###### Variants on Megillah 3:21:15
@@ -6922,7 +6922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:15)
 
 
-**יקרא**| ד יקר'.
+**יקרא** | ד יקר'.
 
 
 ###### Variants on Megillah 3:21:16
@@ -6930,7 +6930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:16)
 
 
-**מבזבזהו**| א ל מבזבז.
+**מבזבזהו** | א ל מבזבז.
 
 
 ###### Variants on Megillah 3:21:17
@@ -6938,7 +6938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:17)
 
 
-**בידיו**| א ב....
+**בידיו** | א ב....
 
 
 ###### Variants on Megillah 3:21:18
@@ -6946,7 +6946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:18)
 
 
-**לעצמו**| א ל לו.
+**לעצמו** | א ל לו.
 
 
 ###### Variants on Megillah 3:21:19
@@ -6954,7 +6954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:19)
 
 
-**הכנסת**| ד הכנס'. א ל ח'.
+**הכנסת** | ד הכנס'. א ל ח'.
 
 
 ###### Variants on Megillah 3:21:20
@@ -6962,7 +6962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:20)
 
 
-**אחד**| ד א' א ואחד.
+**אחד** | ד א' א ואחד.
 
 
 ###### Variants on Megillah 3:21:21
@@ -6970,7 +6970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:21)
 
 
-**ומחזין**| ד ל ומחזן א מחזק.
+**ומחזין** | ד ל ומחזן א מחזק.
 
 
 ###### Variants on Megillah 3:21:22
@@ -6978,7 +6978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:22)
 
 
-**שיקרא**| כ"ה ד א ל. ב שיקראו.
+**שיקרא** | כ"ה ד א ל. ב שיקראו.
 
 
 ###### Variants on Megillah 3:21:23
@@ -6986,7 +6986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:23)
 
 
-**זקנים**| ד זקני' ל הזקנים.
+**זקנים** | ד זקני' ל הזקנים.
 
 
 ###### Variants on Megillah 3:21:24
@@ -6994,7 +6994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:24)
 
 
-**פניהם**| ד פניה'.
+**פניהם** | ד פניה'.
 
 
 ###### Variants on Megillah 3:21:25
@@ -7002,7 +7002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:25](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:25)
 
 
-**ואחריהן**| ד ואחריהם א ואחוריהם ל ואחוריהן.
+**ואחריהן** | ד ואחריהם א ואחוריהם ל ואחוריהן.
 
 
 ###### Variants on Megillah 3:21:26
@@ -7010,7 +7010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:26](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:26)
 
 
-**קודש**| ד קדש ל הקדש.
+**קודש** | ד קדש ל הקדש.
 
 
 ###### Variants on Megillah 3:21:27
@@ -7018,7 +7018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:27](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:27)
 
 
-**כשמניחין**| א וכשמניחין.
+**כשמניחין** | א וכשמניחין.
 
 
 ###### Variants on Megillah 3:21:28
@@ -7026,7 +7026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:28](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:28)
 
 
-**התיבה פניה**| ד התבה פני'.
+**התיבה פניה** | ד התבה פני'.
 
 
 ###### Variants on Megillah 3:21:29
@@ -7034,7 +7034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:29](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:29)
 
 
-**ואחריה**| ד ואחרי' א ואחוריה.
+**ואחריה** | ד ואחרי' א ואחוריה.
 
 
 ###### Variants on Megillah 3:21:30
@@ -7042,7 +7042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:30](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:30)
 
 
-**קודש**| ד ל קדש.
+**קודש** | ד ל קדש.
 
 
 ###### Variants on Megillah 3:21:31
@@ -7050,7 +7050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:31](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:31)
 
 
-**כשהכהנים**| ד כשהכהני' א וכשכהנים.
+**כשהכהנים** | ד כשהכהני' א וכשכהנים.
 
 
 ###### Variants on Megillah 3:21:32
@@ -7058,7 +7058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:32](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:32)
 
 
-**נושאין**| ד נושאי' ל נושאים.
+**נושאין** | ד נושאי' ל נושאים.
 
 
 ###### Variants on Megillah 3:21:33
@@ -7066,7 +7066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:33](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:33)
 
 
-**כפיהן**| ד כפיה' א [את] כפיהן ל [את] כפיהם.
+**כפיהן** | ד כפיה' א [את] כפיהן ל [את] כפיהם.
 
 
 ###### Variants on Megillah 3:21:34
@@ -7074,7 +7074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:34](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:34)
 
 
-**פניהם**| ד פניה'.
+**פניהם** | ד פניה'.
 
 
 ###### Variants on Megillah 3:21:35
@@ -7082,7 +7082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:35](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:35)
 
 
-**ואחריהם**| ד ואחריהן א ואחוריהם.
+**ואחריהם** | ד ואחריהן א ואחוריהם.
 
 
 ###### Variants on Megillah 3:21:36
@@ -7090,7 +7090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:36](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:36)
 
 
-**קדש**| א קודש.
+**קדש** | א קודש.
 
 
 ###### Variants on Megillah 3:21:37
@@ -7098,7 +7098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:37](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:37)
 
 
-**חזן**| א וחזן ל החזנין.
+**חזן** | א וחזן ל החזנין.
 
 
 ###### Variants on Megillah 3:21:38
@@ -7106,7 +7106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:38](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:38)
 
 
-**הכנסת**| ד הכנס'. ל ח'.
+**הכנסת** | ד הכנס'. ל ח'.
 
 
 ###### Variants on Megillah 3:21:39
@@ -7114,7 +7114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:39](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:39)
 
 
-**פניו**| ל פניהם.
+**פניו** | ל פניהם.
 
 
 ###### Variants on Megillah 3:21:40
@@ -7122,7 +7122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:40](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:40)
 
 
-**קודש**| ד ל קדש.
+**קודש** | ד ל קדש.
 
 
 ###### Variants on Megillah 3:21:41
@@ -7130,7 +7130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:41](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:41)
 
 
-**פניהם**| ד פניה'. ל ח'.
+**פניהם** | ד פניה'. ל ח'.
 
 
 ###### Variants on Megillah 3:21:42
@@ -7138,7 +7138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:42](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:42)
 
 
-**קדש**| א קודש.
+**קדש** | א קודש.
 
 
 ###### Variants on Megillah 3:21:43
@@ -7146,7 +7146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:43](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:43)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Megillah 3:21:44
@@ -7154,7 +7154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:44](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:44)
 
 
-**העדה**| ד העד'.
+**העדה** | ד העד'.
 
 
 ###### Variants on Megillah 3:21:45
@@ -7162,7 +7162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:45](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:21:45)
 
 
-**אהל**| ל אוהל.
+**אהל** | ל אוהל.
 
 
 
@@ -7173,7 +7173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:1)
 
 
-**פותחין**| כ"ה ד א ל. ב פותתין.
+**פותחין** | כ"ה ד א ל. ב פותתין.
 
 
 ###### Variants on Megillah 3:22:2
@@ -7181,7 +7181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:2)
 
 
-**כנסיות**| א כנסת.
+**כנסיות** | א כנסת.
 
 
 ###### Variants on Megillah 3:22:3
@@ -7189,7 +7189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:3)
 
 
-**[א]לא**| כ"ה ד א ל. ב לא.
+**[א]לא** | כ"ה ד א ל. ב לא.
 
 
 ###### Variants on Megillah 3:22:4
@@ -7197,7 +7197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:4)
 
 
-**בהיכל**| א במשכן.
+**בהיכל** | א במשכן.
 
 
 ###### Variants on Megillah 3:22:5
@@ -7205,7 +7205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:5)
 
 
-**שהיה פתוח**| ד שהי' פתוח א שפתחו.
+**שהיה פתוח** | ד שהי' פתוח א שפתחו.
 
 
 ###### Variants on Megillah 3:22:6
@@ -7213,7 +7213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:6)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Megillah 3:22:7
@@ -7221,7 +7221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:7)
 
 
-**והחונים**| א ל פ והחנים ב והחונים [עליו] (ונמחק המוסגר בנקודות).
+**והחונים** | א ל פ והחנים ב והחונים [עליו] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 3:22:8
@@ -7229,7 +7229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:22:8)
 
 
-**אוהל**| ד א ל פ אהל.
+**אוהל** | ד א ל פ אהל.
 
 
 
@@ -7240,7 +7240,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:1)
 
 
-**בונין**| א פותחין.
+**בונין** | א פותחין.
 
 
 ###### Variants on Megillah 3:23:2
@@ -7248,7 +7248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:2)
 
 
-**אותן**| א ל אותה.
+**אותן** | א ל אותה.
 
 
 ###### Variants on Megillah 3:23:3
@@ -7256,7 +7256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:3)
 
 
-**בגבוה**| ד בגובהה א בגובה.
+**בגבוה** | ד בגובהה א בגובה.
 
 
 ###### Variants on Megillah 3:23:4
@@ -7264,7 +7264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:4)
 
 
-**שבעיר**| ד א ל של עיר.
+**שבעיר** | ד א ל של עיר.
 
 
 ###### Variants on Megillah 3:23:5
@@ -7272,7 +7272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:5)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Megillah 3:23:6
@@ -7280,7 +7280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:6)
 
 
-**הומיות**| פ המיות.
+**הומיות** | פ המיות.
 
 
 ###### Variants on Megillah 3:23:7
@@ -7288,7 +7288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:23:7)
 
 
-**תקרא**| א תקרא [בפ' ש' בעיר] ל תקרא [בפתחי שערים בעיר אמריה תאמר].
+**תקרא** | א תקרא [בפ' ש' בעיר] ל תקרא [בפתחי שערים בעיר אמריה תאמר].
 
 
 
@@ -7299,7 +7299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:1)
 
 
-**היא**| ל ח'.
+**היא** | ל ח'.
 
 
 ###### Variants on Megillah 3:24:2
@@ -7307,7 +7307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:2)
 
 
-**תורה**| ל התורה.
+**תורה** | ל התורה.
 
 
 ###### Variants on Megillah 3:24:3
@@ -7315,7 +7315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:3)
 
 
-**תקום**| ד שקום.
+**תקום** | ד שקום.
 
 
 ###### Variants on Megillah 3:24:4
@@ -7323,7 +7323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:4)
 
 
-**עומד**| ל עמוד.
+**עומד** | ל עמוד.
 
 
 ###### Variants on Megillah 3:24:5
@@ -7331,7 +7331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:5)
 
 
-**שואל ומשיב**| ל ושואל משיב. ד ח'.
+**שואל ומשיב** | ל ושואל משיב. ד ח'.
 
 
 ###### Variants on Megillah 3:24:6
@@ -7339,7 +7339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:6)
 
 
-**זהו**| ד זה הוא א ל זו היא.
+**זהו** | ד זה הוא א ל זו היא.
 
 
 ###### Variants on Megillah 3:24:7
@@ -7347,7 +7347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:7)
 
 
-**הדרון**| ד ל הדור א הידור.
+**הדרון** | ד ל הדור א הידור.
 
 
 ###### Variants on Megillah 3:24:8
@@ -7355,7 +7355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:8)
 
 
-**תורה**| ל תור'.
+**תורה** | ל תור'.
 
 
 ###### Variants on Megillah 3:24:9
@@ -7363,7 +7363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:9)
 
 
-**דברו**| ד א ל דבריו.
+**דברו** | ד א ל דבריו.
 
 
 ###### Variants on Megillah 3:24:10
@@ -7371,7 +7371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:10)
 
 
-**נוהג**| ל ונוהג.
+**נוהג** | ל ונוהג.
 
 
 ###### Variants on Megillah 3:24:11
@@ -7379,7 +7379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:11)
 
 
-**בכניסה וביציאה**| א כניסה ויציאה ל וכניסה ויציאה.
+**בכניסה וביציאה** | א כניסה ויציאה ל וכניסה ויציאה.
 
 
 ###### Variants on Megillah 3:24:12
@@ -7387,7 +7387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:12)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Megillah 3:24:13
@@ -7395,7 +7395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:13)
 
 
-**ואתן**| א פ ויתן.
+**ואתן** | א פ ויתן.
 
 
 ###### Variants on Megillah 3:24:14
@@ -7403,7 +7403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:14)
 
 
-**אתם**| ד אותן ל אותם.
+**אתם** | ד אותן ל אותם.
 
 
 ###### Variants on Megillah 3:24:15
@@ -7411,7 +7411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:15)
 
 
-**על העם**| ד ל עליכם.
+**על העם** | ד ל עליכם.
 
 
 ###### Variants on Megillah 3:24:16
@@ -7419,7 +7419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:24:16)
 
 
-**העם**| א העם [וג'].
+**העם** | א העם [וג'].
 
 
 
@@ -7430,7 +7430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:1)
 
 
-**חופר1**| א חוזר (ותוקן: חופר).
+**חופר1** | א חוזר (ותוקן: חופר).
 
 
 ###### Variants on Megillah 3:25:2
@@ -7438,7 +7438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:2)
 
 
-**חופר2**| ל וחוזר (וכן תוקן בא: חוזר).
+**חופר2** | ל וחוזר (וכן תוקן בא: חוזר).
 
 
 ###### Variants on Megillah 3:25:3
@@ -7446,7 +7446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:3)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Megillah 3:25:4
@@ -7454,7 +7454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:25:4)
 
 
-**וגו'**| ד וגומר א ל וכסית את צאתך.
+**וגו'** | ד וגומר א ל וכסית את צאתך.
 
 
 
@@ -7465,7 +7465,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:1)
 
 
-**המיסך**| ד ל המסיך.
+**המיסך** | ד ל המסיך.
 
 
 ###### Variants on Megillah 3:26:2
@@ -7473,7 +7473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:2)
 
 
-**המיסך את רגליו**| א ח'.
+**המיסך את רגליו** | א ח'.
 
 
 ###### Variants on Megillah 3:26:3
@@ -7481,7 +7481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:3)
 
 
-**העם**| א קודש.
+**העם** | א קודש.
 
 
 ###### Variants on Megillah 3:26:4
@@ -7489,7 +7489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:4)
 
 
-**המיטיל**| ד ל המטיל א והמיטיל.
+**המיטיל** | ד ל המטיל א והמיטיל.
 
 
 ###### Variants on Megillah 3:26:5
@@ -7497,7 +7497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:5)
 
 
-**המים**| כ"ה א ל. ד המי' ב העם.
+**המים** | כ"ה א ל. ד המי' ב העם.
 
 
 ###### Variants on Megillah 3:26:6
@@ -7505,7 +7505,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:6)
 
 
-**אחוריו**| כ"ה ד. א ל אחריו ב פניו.
+**אחוריו** | כ"ה ד. א ל אחריו ב פניו.
 
 
 ###### Variants on Megillah 3:26:7
@@ -7513,7 +7513,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:7)
 
 
-**קדש**| א קודש.
+**קדש** | א קודש.
 
 
 ###### Variants on Megillah 3:26:8
@@ -7521,7 +7521,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:8)
 
 
-**אמ'**| ד א א'.
+**אמ'** | ד א א'.
 
 
 ###### Variants on Megillah 3:26:9
@@ -7529,7 +7529,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:9)
 
 
-**במה... אמורים**| ד בד"א.
+**במה... אמורים** | ד בד"א.
 
 
 ###### Variants on Megillah 3:26:10
@@ -7537,7 +7537,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:10)
 
 
-**הצופין (ב"פ)**| א הצופים ל הצופות.
+**הצופין (ב"פ)** | א הצופים ל הצופות.
 
 
 ###### Variants on Megillah 3:26:11
@@ -7545,7 +7545,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:26:11)
 
 
-**אין**| א ל אינו.
+**אין** | א ל אינו.
 
 
 
@@ -7556,7 +7556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:1)
 
 
-**על**| ל את.
+**על** | ל את.
 
 
 ###### Variants on Megillah 3:27:2
@@ -7564,7 +7564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:2)
 
 
-**הלחם**| ד א ל שמע.
+**הלחם** | ד א ל שמע.
 
 
 ###### Variants on Megillah 3:27:3
@@ -7572,7 +7572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:3)
 
 
-**הפירות**| ל המצות.
+**הפירות** | ל המצות.
 
 
 ###### Variants on Megillah 3:27:4
@@ -7580,7 +7580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:4)
 
 
-**המצות**| א המצוות ל הפירות.
+**המצות** | א המצוות ל הפירות.
 
 
 ###### Variants on Megillah 3:27:5
@@ -7588,7 +7588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:5)
 
 
-**הרי זה**| א ל ח'.
+**הרי זה** | א ל ח'.
 
 
 ###### Variants on Megillah 3:27:6
@@ -7596,7 +7596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:6)
 
 
-**אם**| א ל ואם.
+**אם** | א ל ואם.
 
 
 ###### Variants on Megillah 3:27:7
@@ -7604,7 +7604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:7)
 
 
-**דרך**| ל ח'.
+**דרך** | ל ח'.
 
 
 ###### Variants on Megillah 3:27:8
@@ -7612,7 +7612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:8)
 
 
-**בורות**| א הברות ל בור.
+**בורות** | א הברות ל בור.
 
 
 ###### Variants on Megillah 3:27:9
@@ -7620,7 +7620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:9)
 
 
-**עזיי**| ד א ל עזאי.
+**עזיי** | ד א ל עזאי.
 
 
 ###### Variants on Megillah 3:27:10
@@ -7628,7 +7628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:10)
 
 
-**אומ'**| ל או'.
+**אומ'** | ל או'.
 
 
 ###### Variants on Megillah 3:27:11
@@ -7636,7 +7636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:11)
 
 
-**יתומי'**| ד א יתומין ל יתומים.
+**יתומי'** | ד א יתומין ל יתומים.
 
 
 ###### Variants on Megillah 3:27:12
@@ -7644,7 +7644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:12)
 
 
-**יתקטפו**| א יקטפו.
+**יתקטפו** | א יקטפו.
 
 
 ###### Variants on Megillah 3:27:13
@@ -7652,7 +7652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:13)
 
 
-**חייו**| ד א ימיו.
+**חייו** | ד א ימיו.
 
 
 ###### Variants on Megillah 3:27:14
@@ -7660,7 +7660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:14)
 
 
-**יאריך**| א יאריכו [לו].
+**יאריך** | א יאריכו [לו].
 
 
 ###### Variants on Megillah 3:27:15
@@ -7668,7 +7668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:15)
 
 
-**על**| ל את.
+**על** | ל את.
 
 
 ###### Variants on Megillah 3:27:16
@@ -7676,7 +7676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:16)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Megillah 3:27:17
@@ -7684,7 +7684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:17)
 
 
-**אומ'**| ד אומר א ל או'.
+**אומ'** | ד אומר א ל או'.
 
 
 ###### Variants on Megillah 3:27:18
@@ -7692,7 +7692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:27:18)
 
 
-**בעצמו**| א על עצמו.
+**בעצמו** | א על עצמו.
 
 
 
@@ -7703,7 +7703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:1)
 
 
-**על**| ל את.
+**על** | ל את.
 
 
 ###### Variants on Megillah 3:28:2
@@ -7711,7 +7711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:28:3
@@ -7719,7 +7719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:3)
 
 
-**או'**| ד אומר א ל אומ'.
+**או'** | ד אומר א ל אומ'.
 
 
 ###### Variants on Megillah 3:28:4
@@ -7727,7 +7727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:4)
 
 
-**על**| ל את.
+**על** | ל את.
 
 
 ###### Variants on Megillah 3:28:5
@@ -7735,7 +7735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:5)
 
 
-**ולא**| א ולא [דרשו אותה] (ונמחק המוסגר בנקודות).
+**ולא** | א ולא [דרשו אותה] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Megillah 3:28:6
@@ -7743,7 +7743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:28:6)
 
 
-**מעולם**| א ל מימיהם.
+**מעולם** | א ל מימיהם.
 
 
 
@@ -7754,7 +7754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:1)
 
 
-**בו**| א ח'.
+**בו** | א ח'.
 
 
 ###### Variants on Megillah 3:29:2
@@ -7762,7 +7762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:2)
 
 
-**מום**| א ל מומין.
+**מום** | א ל מומין.
 
 
 ###### Variants on Megillah 3:29:3
@@ -7770,7 +7770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:3)
 
 
-**בפניו**| א ח'.
+**בפניו** | א ח'.
 
 
 ###### Variants on Megillah 3:29:4
@@ -7778,7 +7778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:4)
 
 
-**הרי זה**| א ל ח'.
+**הרי זה** | א ל ח'.
 
 
 ###### Variants on Megillah 3:29:5
@@ -7786,7 +7786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:5)
 
 
-**שהעם**| ד א ל [מפני] שהעם.
+**שהעם** | ד א ל [מפני] שהעם.
 
 
 ###### Variants on Megillah 3:29:6
@@ -7794,7 +7794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:6)
 
 
-**ואם**| א ל אם.
+**ואם** | א ל אם.
 
 
 ###### Variants on Megillah 3:29:7
@@ -7802,7 +7802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:29:7)
 
 
-**הרי זה**| ל ח'.
+**הרי זה** | ל ח'.
 
 
 
@@ -7813,7 +7813,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:1)
 
 
-**עוטף**| א עטוף.
+**עוטף** | א עטוף.
 
 
 ###### Variants on Megillah 3:30:2
@@ -7821,7 +7821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:2)
 
 
-**ובפילריס**| ד ובפילדים א [בכידוס] ובפלדוס ל [בבירים] ובפלדס.
+**ובפילריס** | ד ובפילדים א [בכידוס] ובפלדוס ל [בבירים] ובפלדס.
 
 
 ###### Variants on Megillah 3:30:3
@@ -7829,7 +7829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:3)
 
 
-**ויעבר**| א ויעבור.
+**ויעבר** | א ויעבור.
 
 
 ###### Variants on Megillah 3:30:4
@@ -7837,7 +7837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:4)
 
 
-**התיבה**| ד התבה.
+**התיבה** | ד התבה.
 
 
 ###### Variants on Megillah 3:30:5
@@ -7845,7 +7845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:5)
 
 
-**בתוך פתחו**| א ל בפתחו (בל בין השורות: תוך).
+**בתוך פתחו** | א ל בפתחו (בל בין השורות: תוך).
 
 
 ###### Variants on Megillah 3:30:6
@@ -7853,7 +7853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:6)
 
 
-**מצוה**| ד מצו'.
+**מצוה** | ד מצו'.
 
 
 ###### Variants on Megillah 3:30:7
@@ -7861,7 +7861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:7)
 
 
-**בית**| ד בי'.
+**בית** | ד בי'.
 
 
 ###### Variants on Megillah 3:30:8
@@ -7869,7 +7869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:8)
 
 
-**מולבז**| ד מונבז [המלך] א ל מונבז.
+**מולבז** | ד מונבז [המלך] א ל מונבז.
 
 
 ###### Variants on Megillah 3:30:9
@@ -7877,7 +7877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:9)
 
 
-**עושין**| ד עושי'.
+**עושין** | ד עושי'.
 
 
 ###### Variants on Megillah 3:30:10
@@ -7885,7 +7885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:10)
 
 
-**כן**| א ח'.
+**כן** | א ח'.
 
 
 ###### Variants on Megillah 3:30:11
@@ -7893,7 +7893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:30:11)
 
 
-**בפונדקאות**| ד בפנדקאו' ל בפונדקיות.
+**בפונדקאות** | ד בפנדקאו' ל בפונדקיות.
 
 
 
@@ -7904,7 +7904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:1)
 
 
-**נקראין**| ד נקראי'.
+**נקראין** | ד נקראי'.
 
 
 ###### Variants on Megillah 3:31:2
@@ -7912,7 +7912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:2)
 
 
-**ומיתרגמין**| ד ומתרגמי' א ומתרגמין ל [ולא] מתרגמין.
+**ומיתרגמין** | ד ומתרגמי' א ומתרגמין ל [ולא] מתרגמין.
 
 
 ###### Variants on Megillah 3:31:3
@@ -7920,7 +7920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:3)
 
 
-**נקראין**| ד ניקראי'.
+**נקראין** | ד ניקראי'.
 
 
 ###### Variants on Megillah 3:31:4
@@ -7928,7 +7928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:4)
 
 
-**ולא1**| ל ח'.
+**ולא1** | ל ח'.
 
 
 ###### Variants on Megillah 3:31:5
@@ -7936,7 +7936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:5)
 
 
-**מיתרגמין1**| א מתרגמין ל ומתרגמין.
+**מיתרגמין1** | א מתרגמין ל ומתרגמין.
 
 
 ###### Variants on Megillah 3:31:6
@@ -7944,7 +7944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:6)
 
 
-**לא... מיתרגמין2**| כ"ה ד. ב ח'.
+**לא... מיתרגמין2** | כ"ה ד. ב ח'.
 
 
 ###### Variants on Megillah 3:31:7
@@ -7952,7 +7952,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:7)
 
 
-**מיתרגמין2**| א ל מתרגמין.
+**מיתרגמין2** | א ל מתרגמין.
 
 
 ###### Variants on Megillah 3:31:8
@@ -7960,7 +7960,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:8)
 
 
-**ומיתרגם1**| א ומתרגם ל ומתרגמין.
+**ומיתרגם1** | א ומתרגם ל ומתרגמין.
 
 
 ###### Variants on Megillah 3:31:9
@@ -7968,7 +7968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:9)
 
 
-**ושתי**| ל ומעשה. א ח'.
+**ושתי** | ל ומעשה. א ח'.
 
 
 ###### Variants on Megillah 3:31:10
@@ -7976,7 +7976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:10)
 
 
-**בנותיו**| א ובנותיו.
+**בנותיו** | א ובנותיו.
 
 
 ###### Variants on Megillah 3:31:11
@@ -7984,7 +7984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:11)
 
 
-**נקרא (ב"פ)**| ל נקראין.
+**נקרא (ב"פ)** | ל נקראין.
 
 
 ###### Variants on Megillah 3:31:12
@@ -7992,7 +7992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:12)
 
 
-**ומיתרגם2**| ד א ומתרגם ל ומתרגמין.
+**ומיתרגם2** | ד א ומתרגם ל ומתרגמין.
 
 
 ###### Variants on Megillah 3:31:13
@@ -8000,7 +8000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:13)
 
 
-**ומיתרגם (ב"פ)**| ד א ומתרגם ל ומתרגמין.
+**ומיתרגם (ב"פ)** | ד א ומתרגם ל ומתרגמין.
 
 
 ###### Variants on Megillah 3:31:14
@@ -8008,7 +8008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:14)
 
 
-**הראשון**| ד ראשו'.
+**הראשון** | ד ראשו'.
 
 
 ###### Variants on Megillah 3:31:15
@@ -8016,7 +8016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:15)
 
 
-**נקרא**| ל נקראין.
+**נקרא** | ל נקראין.
 
 
 ###### Variants on Megillah 3:31:16
@@ -8024,7 +8024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:16)
 
 
-**הקללות וכו'**| בא באה כאן הסיפא (שו' 10) אזהרות וכו', ואח"כ הבבא שלנו.
+**הקללות וכו'** | בא באה כאן הסיפא (שו' 10) אזהרות וכו', ואח"כ הבבא שלנו.
 
 
 ###### Variants on Megillah 3:31:17
@@ -8032,7 +8032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:17)
 
 
-**הקללות**| א [ברכות] וקללות ל הקללות [והברכות].
+**הקללות** | א [ברכות] וקללות ל הקללות [והברכות].
 
 
 ###### Variants on Megillah 3:31:18
@@ -8040,7 +8040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:18)
 
 
-**שבתורה**| ד שבתור'. א ח'.
+**שבתורה** | ד שבתור'. א ח'.
 
 
 ###### Variants on Megillah 3:31:19
@@ -8048,7 +8048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:19)
 
 
-**ומיתרגמין**| ד א ל ומתרגמין.
+**ומיתרגמין** | ד א ל ומתרגמין.
 
 
 ###### Variants on Megillah 3:31:20
@@ -8056,7 +8056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:20)
 
 
-**המתחיל הוא גומר**| א הוא מתחיל וגומר.
+**המתחיל הוא גומר** | א הוא מתחיל וגומר.
 
 
 ###### Variants on Megillah 3:31:21
@@ -8064,7 +8064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:21)
 
 
-**הוא**| ל ח'.
+**הוא** | ל ח'.
 
 
 ###### Variants on Megillah 3:31:22
@@ -8072,7 +8072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:22)
 
 
-**שבתורה**| א ח'.
+**שבתורה** | א ח'.
 
 
 ###### Variants on Megillah 3:31:23
@@ -8080,7 +8080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:31:23)
 
 
-**ומיתרגמין**| ד א ל ומתרגמין.
+**ומיתרגמין** | ד א ל ומתרגמין.
 
 
 
@@ -8091,7 +8091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:1)
 
 
-**מעשה אמנון**| בא באה הל"ג לפני הל"ב.
+**מעשה אמנון** | בא באה הל"ג לפני הל"ב.
 
 
 ###### Variants on Megillah 3:32:2
@@ -8099,7 +8099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:2)
 
 
-**ומיתרגם1**| ד ומתרג' ל ומתרגם.
+**ומיתרגם1** | ד ומתרג' ל ומתרגם.
 
 
 ###### Variants on Megillah 3:32:3
@@ -8107,7 +8107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:3)
 
 
-**מעשה אבשלום**| ד מעש' אבשלו'.
+**מעשה אבשלום** | ד מעש' אבשלו'.
 
 
 ###### Variants on Megillah 3:32:4
@@ -8115,7 +8115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:4)
 
 
-**בפילגשי**| א ל בנשי.
+**בפילגשי** | א ל בנשי.
 
 
 ###### Variants on Megillah 3:32:5
@@ -8123,7 +8123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:32:5)
 
 
-**ומיתרגם2**| ד א ל ומתרגם.
+**ומיתרגם2** | ד א ל ומתרגם.
 
 
 
@@ -8134,7 +8134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:33:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:33:1)
 
 
-**פלגש**| ד א ל פילגש.
+**פלגש** | ד א ל פילגש.
 
 
 ###### Variants on Megillah 3:33:2
@@ -8142,7 +8142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:33:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:33:2)
 
 
-**ומיתרגם**| ד א ל ומתרגם.
+**ומיתרגם** | ד א ל ומתרגם.
 
 
 
@@ -8153,7 +8153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:1)
 
 
-**הודע את**| א תוכחת.
+**הודע את** | א תוכחת.
 
 
 ###### Variants on Megillah 3:34:2
@@ -8161,7 +8161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:2)
 
 
-**ומיתרגם**| ד א ל ומתרגם.
+**ומיתרגם** | ד א ל ומתרגם.
 
 
 ###### Variants on Megillah 3:34:3
@@ -8169,7 +8169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:3)
 
 
-**ומעשה**| ל מעשה.
+**ומעשה** | ל מעשה.
 
 
 ###### Variants on Megillah 3:34:4
@@ -8177,7 +8177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:4)
 
 
-**שהיה קורא**| א ל שעמד וקרא.
+**שהיה קורא** | א ל שעמד וקרא.
 
 
 ###### Variants on Megillah 3:34:5
@@ -8185,7 +8185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:5)
 
 
-**ליעזר**| ד א ל אליעזר.
+**ליעזר** | ד א ל אליעזר.
 
 
 ###### Variants on Megillah 3:34:6
@@ -8193,7 +8193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:6)
 
 
-**הודע את ירושלם**| א ח'.
+**הודע את ירושלם** | א ח'.
 
 
 ###### Variants on Megillah 3:34:7
@@ -8201,7 +8201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:7)
 
 
-**ירושלם**| ד ירושלם [ומתרגם] ל ירושלם [את תועבותיה].
+**ירושלם** | ד ירושלם [ומתרגם] ל ירושלם [את תועבותיה].
 
 
 ###### Variants on Megillah 3:34:8
@@ -8209,7 +8209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Megillah 3:34:9
@@ -8217,7 +8217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:9)
 
 
-**והודע**| ל והודיע.
+**והודע** | ל והודיע.
 
 
 ###### Variants on Megillah 3:34:10
@@ -8225,7 +8225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:34:10)
 
 
-**המרכבה**| א והמרכבה ל המרבה.
+**המרכבה** | א והמרכבה ל המרבה.
 
 
 
@@ -8236,7 +8236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:1)
 
 
-**מיתרגם**| ד א ל מתרגם.
+**מיתרגם** | ד א ל מתרגם.
 
 
 ###### Variants on Megillah 3:35:2
@@ -8244,7 +8244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:2)
 
 
-**ומעשה**| א ל מעשה.
+**ומעשה** | א ל מעשה.
 
 
 ###### Variants on Megillah 3:35:3
@@ -8252,7 +8252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:3)
 
 
-**בר'**| ד ברבי.
+**בר'** | ד ברבי.
 
 
 ###### Variants on Megillah 3:35:4
@@ -8260,7 +8260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:4)
 
 
-**חנינה**| ד א חנניא ל חנניה.
+**חנינה** | ד א חנניא ל חנניה.
 
 
 ###### Variants on Megillah 3:35:5
@@ -8268,7 +8268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:5)
 
 
-**שהיה קורא**| א שעמד וקרא.
+**שהיה קורא** | א שעמד וקרא.
 
 
 ###### Variants on Megillah 3:35:6
@@ -8276,7 +8276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:6)
 
 
-**בכבול**| ד בעכו.
+**בכבול** | ד בעכו.
 
 
 ###### Variants on Megillah 3:35:7
@@ -8284,7 +8284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:7)
 
 
-**את... עשר**| ל ח'.
+**את... עשר** | ל ח'.
 
 
 ###### Variants on Megillah 3:35:8
@@ -8292,7 +8292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:8)
 
 
-**וגו'**| א וג'.
+**וגו'** | א וג'.
 
 
 ###### Variants on Megillah 3:35:9
@@ -8300,7 +8300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:9)
 
 
-**ואמ'**| ד א ואמר ל אמ'.
+**ואמ'** | ד א ואמר ל אמ'.
 
 
 ###### Variants on Megillah 3:35:10
@@ -8308,7 +8308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:35:10)
 
 
-**למתרגם**| א למתורגמן.
+**למתרגם** | א למתורגמן.
 
 
 
@@ -8319,7 +8319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:1)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Megillah 3:36:2
@@ -8327,7 +8327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:2)
 
 
-**נקרא**| ד נקר'.
+**נקרא** | ד נקר'.
 
 
 ###### Variants on Megillah 3:36:3
@@ -8335,7 +8335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:3)
 
 
-**מיתרגם**| ד א ל מתרגם.
+**מיתרגם** | ד א ל מתרגם.
 
 
 ###### Variants on Megillah 3:36:4
@@ -8343,7 +8343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:4)
 
 
-**אילו**| ד ל אלו א ואילו.
+**אילו** | ד ל אלו א ואילו.
 
 
 ###### Variants on Megillah 3:36:5
@@ -8351,7 +8351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:5)
 
 
-**השני**| א השיני.
+**השני** | א השיני.
 
 
 ###### Variants on Megillah 3:36:6
@@ -8359,7 +8359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:6)
 
 
-**מויאמר**| ד ל מן ויאמר א ויאמר.
+**מויאמר** | ד ל מן ויאמר א ויאמר.
 
 
 ###### Variants on Megillah 3:36:7
@@ -8367,7 +8367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:7)
 
 
-**עד**| א כי הבאת עליו חטא' גדולה.
+**עד** | א כי הבאת עליו חטא' גדולה.
 
 
 ###### Variants on Megillah 3:36:8
@@ -8375,7 +8375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:8)
 
 
-**הוא**| א הוא [כי פרעה אה' לשמ' בקמ'].
+**הוא** | א הוא [כי פרעה אה' לשמ' בקמ'].
 
 
 ###### Variants on Megillah 3:36:9
@@ -8383,7 +8383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:9)
 
 
-**כת'**| ד כתוב.
+**כת'** | ד כתוב.
 
 
 ###### Variants on Megillah 3:36:10
@@ -8391,7 +8391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:10)
 
 
-**אחר**| ל ח'.
+**אחר** | ל ח'.
 
 
 ###### Variants on Megillah 3:36:11
@@ -8399,7 +8399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:11)
 
 
-**ויגף**| ד ויגוף.
+**ויגף** | ד ויגוף.
 
 
 ###### Variants on Megillah 3:36:12
@@ -8407,7 +8407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:12)
 
 
-**ויגף ה' את העם**| א את העגל אשר עשה אהרן.
+**ויגף ה' את העם** | א את העגל אשר עשה אהרן.
 
 
 ###### Variants on Megillah 3:36:13
@@ -8415,7 +8415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:36:13)
 
 
-**העם**| ל העם [על אשר עשו את העגל אשר עשה אהרן].
+**העם** | ל העם [על אשר עשו את העגל אשר עשה אהרן].
 
 
 
@@ -8426,7 +8426,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:1)
 
 
-**מיכן**| ד מכאן.
+**מיכן** | ד מכאן.
 
 
 ###### Variants on Megillah 3:37:2
@@ -8434,7 +8434,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:2)
 
 
-**אמ'**| א היה.
+**אמ'** | א היה.
 
 
 ###### Variants on Megillah 3:37:3
@@ -8442,7 +8442,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:3)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:37:4
@@ -8450,7 +8450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:4)
 
 
-**לעזר**| ד אלעז' ל אלעזר א אלעזר [אומ'].
+**לעזר** | ד אלעז' ל אלעזר א אלעזר [אומ'].
 
 
 ###### Variants on Megillah 3:37:5
@@ -8458,7 +8458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:5)
 
 
-**אדם**| א ל היחיד.
+**אדם** | א ל היחיד.
 
 
 ###### Variants on Megillah 3:37:6
@@ -8466,7 +8466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:6)
 
 
-**רשיי**| ד א ל רשאי.
+**רשיי** | ד א ל רשאי.
 
 
 ###### Variants on Megillah 3:37:7
@@ -8474,7 +8474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:7)
 
 
-**להשיב**| ד למשיב.
+**להשיב** | ד למשיב.
 
 
 ###### Variants on Megillah 3:37:8
@@ -8482,7 +8482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:8)
 
 
-**הקלקלה**| ל הקללה.
+**הקלקלה** | ל הקללה.
 
 
 ###### Variants on Megillah 3:37:9
@@ -8490,7 +8490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:9)
 
 
-**שמתשובה**| ד שמתשוב' א שבתשובה.
+**שמתשובה** | ד שמתשוב' א שבתשובה.
 
 
 ###### Variants on Megillah 3:37:10
@@ -8498,7 +8498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:10)
 
 
-**שהשיבו**| כ"ה ד א. ל שהשיב. ב ח'.
+**שהשיבו** | כ"ה ד א. ל שהשיב. ב ח'.
 
 
 ###### Variants on Megillah 3:37:11
@@ -8506,7 +8506,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:11)
 
 
-**אהרן למשה**| א משה לאהרן.
+**אהרן למשה** | א משה לאהרן.
 
 
 ###### Variants on Megillah 3:37:12
@@ -8514,7 +8514,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:12)
 
 
-**פרשו**| א [משם] פרשו.
+**פרשו** | א [משם] פרשו.
 
 
 ###### Variants on Megillah 3:37:13
@@ -8522,7 +8522,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:37:13)
 
 
-**המינין**| א מינין.
+**המינין** | א מינין.
 
 
 
@@ -8533,7 +8533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:1)
 
 
-**מעשה**| ד מעש' א ל [ברכת כהנים] ומעשה.
+**מעשה** | ד מעש' א ל [ברכת כהנים] ומעשה.
 
 
 ###### Variants on Megillah 3:38:2
@@ -8541,7 +8541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:2)
 
 
-**ובת**| א ל בבת.
+**ובת** | א ל בבת.
 
 
 ###### Variants on Megillah 3:38:3
@@ -8549,7 +8549,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:3)
 
 
-**נקרא**| א ל נקראין.
+**נקרא** | א ל נקראין.
 
 
 ###### Variants on Megillah 3:38:4
@@ -8557,7 +8557,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:38:4)
 
 
-**מיתרגם**| ד מתרג' א ל מתרגמין.
+**מיתרגם** | ד מתרג' א ל מתרגמין.
 
 
 
@@ -8568,7 +8568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:1)
 
 
-**המקראות**| ל המקראו'.
+**המקראות** | ל המקראו'.
 
 
 ###### Variants on Megillah 3:39:2
@@ -8576,7 +8576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:2)
 
 
-**הכתובות**| א הכתובין ל הכתובים.
+**הכתובות** | א הכתובין ל הכתובים.
 
 
 ###### Variants on Megillah 3:39:3
@@ -8584,7 +8584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:3)
 
 
-**לגניי**| ד א ל לגנאי.
+**לגניי** | ד א ל לגנאי.
 
 
 ###### Variants on Megillah 3:39:4
@@ -8592,7 +8592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:4)
 
 
-**קורין**| א מכנין ל מכנים.
+**קורין** | א מכנין ל מכנים.
 
 
 ###### Variants on Megillah 3:39:5
@@ -8600,7 +8600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:5)
 
 
-**אותן**| ל אותם.
+**אותן** | ל אותם.
 
 
 ###### Variants on Megillah 3:39:6
@@ -8608,7 +8608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:6)
 
 
-**תארש**| ל תארס.
+**תארש** | ל תארס.
 
 
 ###### Variants on Megillah 3:39:7
@@ -8616,7 +8616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:7)
 
 
-**כל**| א בכל.
+**כל** | א בכל.
 
 
 ###### Variants on Megillah 3:39:8
@@ -8624,7 +8624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:8)
 
 
-**קורין**| ל קוראין.
+**קורין** | ל קוראין.
 
 
 ###### Variants on Megillah 3:39:9
@@ -8632,7 +8632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:39:9)
 
 
-**אותה**| ד אותו. א ל ח'.
+**אותה** | ד אותו. א ל ח'.
 
 
 
@@ -8643,7 +8643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:1)
 
 
-**כגון**| א ח'.
+**כגון** | א ח'.
 
 
 ###### Variants on Megillah 3:40:2
@@ -8651,7 +8651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:2)
 
 
-**ובעפולים**| ד א ל פ ובעפלים.
+**ובעפולים** | ד א ל פ ובעפלים.
 
 
 ###### Variants on Megillah 3:40:3
@@ -8659,7 +8659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:3)
 
 
-**שכתו'**| ד א שכתוב ל שנ'.
+**שכתו'** | ד א שכתוב ל שנ'.
 
 
 ###### Variants on Megillah 3:40:4
@@ -8667,7 +8667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:4)
 
 
-**בעפולים**| ד בעפולי' א ל בעפלים.
+**בעפולים** | ד בעפולי' א ל בעפלים.
 
 
 ###### Variants on Megillah 3:40:5
@@ -8675,7 +8675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:5)
 
 
-**אותן**| ד ל אותו א אתו.
+**אותן** | ד ל אותו א אתו.
 
 
 ###### Variants on Megillah 3:40:6
@@ -8683,7 +8683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:6)
 
 
-**וכגון**| א ח'.
+**וכגון** | א ח'.
 
 
 ###### Variants on Megillah 3:40:7
@@ -8691,7 +8691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:7)
 
 
-**ורבע**| ד ל ורובע. א ח'.
+**ורבע** | ד ל ורובע. א ח'.
 
 
 ###### Variants on Megillah 3:40:8
@@ -8699,7 +8699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:8)
 
 
-**דביונים**| א הדיונים.
+**דביונים** | א הדיונים.
 
 
 ###### Variants on Megillah 3:40:9
@@ -8707,7 +8707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:9)
 
 
-**בחמשה**| א בחמ'. ל ח'.
+**בחמשה** | א בחמ'. ל ח'.
 
 
 ###### Variants on Megillah 3:40:10
@@ -8715,7 +8715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:10)
 
 
-**כסף**| ל ח'.
+**כסף** | ל ח'.
 
 
 ###### Variants on Megillah 3:40:11
@@ -8723,7 +8723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:11)
 
 
-**לאכל**| ד א ל לאכול.
+**לאכל** | ד א ל לאכול.
 
 
 ###### Variants on Megillah 3:40:12
@@ -8731,7 +8731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:12)
 
 
-**צאתם**| ד צואת' א צאתן ל צואתם.
+**צאתם** | ד צואת' א צאתן ל צואתם.
 
 
 ###### Variants on Megillah 3:40:13
@@ -8739,7 +8739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:13)
 
 
-**ולשתות**| ד ולשתו'.
+**ולשתות** | ד ולשתו'.
 
 
 ###### Variants on Megillah 3:40:14
@@ -8747,7 +8747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:14)
 
 
-**רגליהם**| ל רגליהן.
+**רגליהם** | ל רגליהן.
 
 
 ###### Variants on Megillah 3:40:15
@@ -8755,7 +8755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:15)
 
 
-**וישימם**| א וישימו ל וישימהו פ וישמהו.
+**וישימם** | א וישימו ל וישימהו פ וישמהו.
 
 
 ###### Variants on Megillah 3:40:16
@@ -8763,7 +8763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:16)
 
 
-**למוצאות**| ב למוצאות [עם] (ונמחק המוסגר).
+**למוצאות** | ב למוצאות [עם] (ונמחק המוסגר).
 
 
 ###### Variants on Megillah 3:40:17
@@ -8771,7 +8771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:17)
 
 
-**עד היום**| א ל ח'.
+**עד היום** | א ל ח'.
 
 
 ###### Variants on Megillah 3:40:18
@@ -8779,7 +8779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:18](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:18)
 
 
-**ר'... למוצאות**| א ח'.
+**ר'... למוצאות** | א ח'.
 
 
 ###### Variants on Megillah 3:40:19
@@ -8787,7 +8787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:19](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:19)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Megillah 3:40:20
@@ -8795,7 +8795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:20](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:20)
 
 
-**אומ'**| ד ל או'.
+**אומ'** | ד ל או'.
 
 
 ###### Variants on Megillah 3:40:21
@@ -8803,7 +8803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:21](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:21)
 
 
-**וישמם**| ל וישימהו.
+**וישמם** | ל וישימהו.
 
 
 ###### Variants on Megillah 3:40:22
@@ -8811,7 +8811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:22](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:22)
 
 
-**ככתובו**| ד א ל ככתבו.
+**ככתובו** | ד א ל ככתבו.
 
 
 ###### Variants on Megillah 3:40:23
@@ -8819,7 +8819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:23](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:23)
 
 
-**גנאה**| ד א ל גנאי.
+**גנאה** | ד א ל גנאי.
 
 
 ###### Variants on Megillah 3:40:24
@@ -8827,7 +8827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:24](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:40:24)
 
 
-**של ע"ז**| ד של עבדה זרה א ל לעבודה זרה.
+**של ע"ז** | ד של עבדה זרה א ל לעבודה זרה.
 
 
 
@@ -8838,7 +8838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:1](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:1)
 
 
-**הנכתב**| א הכתב ל הכתוב.
+**הנכתב** | א הכתב ל הכתוב.
 
 
 ###### Variants on Megillah 3:41:2
@@ -8846,7 +8846,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:2](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:2)
 
 
-**מכנין**| ל [אין] מכנים.
+**מכנין** | ל [אין] מכנים.
 
 
 ###### Variants on Megillah 3:41:3
@@ -8854,7 +8854,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:3](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:3)
 
 
-**אותו**| א אתו.
+**אותו** | א אתו.
 
 
 ###### Variants on Megillah 3:41:4
@@ -8862,7 +8862,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:4](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:4)
 
 
-**מכנין**| ד א ל [אין] מכנין (ל מכנים).
+**מכנין** | ד א ל [אין] מכנין (ל מכנים).
 
 
 ###### Variants on Megillah 3:41:5
@@ -8870,7 +8870,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:5](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:5)
 
 
-**אותו**| א אתו.
+**אותו** | א אתו.
 
 
 ###### Variants on Megillah 3:41:6
@@ -8878,7 +8878,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:6](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:6)
 
 
-**יהודה**| ל יהוד'.
+**יהודה** | ל יהוד'.
 
 
 ###### Variants on Megillah 3:41:7
@@ -8886,7 +8886,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:7](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:7)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Megillah 3:41:8
@@ -8894,7 +8894,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:8](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:8)
 
 
-**המתרגם**| ד המתרג'.
+**המתרגם** | ד המתרג'.
 
 
 ###### Variants on Megillah 3:41:9
@@ -8902,7 +8902,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:9](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:9)
 
 
-**פסוק**| ל ח'.
+**פסוק** | ל ח'.
 
 
 ###### Variants on Megillah 3:41:10
@@ -8910,7 +8910,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:10](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:10)
 
 
-**כצורתו**| ל בצורתו.
+**כצורתו** | ל בצורתו.
 
 
 ###### Variants on Megillah 3:41:11
@@ -8918,7 +8918,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:11](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:11)
 
 
-**בדי**| ד א ל בדאי.
+**בדי** | ד א ל בדאי.
 
 
 ###### Variants on Megillah 3:41:12
@@ -8926,7 +8926,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:12](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:12)
 
 
-**תרגמן**| ד תרגמ' א ל תורגמן.
+**תרגמן** | ד תרגמ' א ל תורגמן.
 
 
 ###### Variants on Megillah 3:41:13
@@ -8934,7 +8934,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:13](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:13)
 
 
-**רשיי**| ד א ל רשאי.
+**רשיי** | ד א ל רשאי.
 
 
 ###### Variants on Megillah 3:41:14
@@ -8942,7 +8942,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:14](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:14)
 
 
-**(לפֹדוֹת)**| ד א ל ח'.
+**(לפֹדוֹת)** | ד א ל ח'.
 
 
 ###### Variants on Megillah 3:41:15
@@ -8950,7 +8950,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:15](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:15)
 
 
-**אם**| ד א ל אם [כן].
+**אם** | ד א ל אם [כן].
 
 
 ###### Variants on Megillah 3:41:16
@@ -8958,7 +8958,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:16](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:16)
 
 
-**היה**| ד יהיה.
+**היה** | ד יהיה.
 
 
 ###### Variants on Megillah 3:41:17
@@ -8966,5 +8966,5 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:17](https://torahapp.org/share/book/Variants%20on%20Megillah/r/3:41:17)
 
 
-**רבו**| ל רבו חסלת מסכת מגלה פרקים ג'.
+**רבו** | ל רבו חסלת מסכת מגלה פרקים ג'.
 

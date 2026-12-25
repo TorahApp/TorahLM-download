@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 3
@@ -1739,7 +1739,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/215](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/215)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 216
@@ -1747,7 +1747,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/216](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/216)
 
 
-אסופות ומבואות בלשון ב עיונים לקסיקליים בעברית ובארמית (ש' נאה)
+אסופות ומבואות בלשון ב > עיונים לקסיקליים בעברית ובארמית (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 217
@@ -1755,7 +1755,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/217](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/217)
 
 
-בר אילן כ-כא על החברייא (מ' בר)
+בר אילן כ-כא > על החברייא (מ' בר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 218
@@ -1763,7 +1763,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/218](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/218)
 
 
-בר אילן ל-לא מסביב ל'סידרא' (מ' עסיס)
+בר אילן ל-לא > מסביב ל'סידרא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 219
@@ -1771,7 +1771,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/219](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/219)
 
 
-היֹה היָה 7 לשאלת מערך המינים בבית הכנסת בימי בית שני, המשנה והתלמוד (ג' לרר)
+היֹה היָה 7 > לשאלת מערך המינים בבית הכנסת בימי בית שני, המשנה והתלמוד (ג' לרר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 220
@@ -1779,7 +1779,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/220](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/220)
 
 
-הליכות שדה 66 גידול בדי הדס לחג הסוכות (מ' זקס)
+הליכות שדה 66 > גידול בדי הדס לחג הסוכות (מ' זקס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 221
@@ -1787,7 +1787,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/221](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/221)
 
 
-ואלה שמות 2 השם גורם (ש"י פרידמן)
+ואלה שמות 2 > השם גורם (ש"י פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 222
@@ -1795,7 +1795,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/222](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/222)
 
 
-חכמת בת שבע משך סוכה קטנה שבעה טפחים (א' טוקר)
+חכמת בת שבע > משך סוכה קטנה שבעה טפחים (א' טוקר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 223
@@ -1803,7 +1803,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/223](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/223)
 
 
-יובל שי לשונות סופרים (א"ש רוזנטל)
+יובל שי > לשונות סופרים (א"ש רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 224
@@ -1811,7 +1811,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/224](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/224)
 
 
-כתבור בהרים: מחקרים בתורה שבעל פה צריך לנענע שלוש פעמים (ש' נאה)
+כתבור בהרים: מחקרים בתורה שבעל פה > צריך לנענע שלוש פעמים (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 225
@@ -1819,7 +1819,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/225](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/225)
 
 
-לשוננו עב לקראת הוצאה חדשה של שרידי הירושלמי (ב' אליצור)
+לשוננו עב > לקראת הוצאה חדשה של שרידי הירושלמי (ב' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 226
@@ -1827,7 +1827,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/226](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/226)
 
 
-משלב מ העוסק במצוה פטור מן המצוה - שלוחי מצוה פטורין מן הסוכה (מ' כ"ץ)
+משלב מ > העוסק במצוה פטור מן המצוה - שלוחי מצוה פטורין מן הסוכה (מ' כ"ץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 227
@@ -1835,7 +1835,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/227](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/227)
 
 
-סידרא י הערות וביאורים בירושלמי (ל' מוסקוביץ)
+סידרא י > הערות וביאורים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 228
@@ -1843,7 +1843,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/228](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/228)
 
 
-סידרא כ בירורי ירושלמי (ל' מוסקוביץ)
+סידרא כ > בירורי ירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 229
@@ -1851,7 +1851,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/229](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/229)
 
 
-סידרא כא לפירושו של מונח מוקשה בירושלמי (מ' עסיס)
+סידרא כא > לפירושו של מונח מוקשה בירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 230
@@ -1859,7 +1859,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/230](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/230)
 
 
-סידרא כד-כה לחקר ה'גזרה שמא' בירושלמי (ל' מוסקוביץ)
+סידרא כד-כה > לחקר ה'גזרה שמא' בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 231
@@ -1867,7 +1867,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/231](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/231)
 
 
-סיני סג לפירוש הירושלמי סוף סוכה וסוף יומא (ש' אברמסון)
+סיני סג > לפירוש הירושלמי סוף סוכה וסוף יומא (ש' אברמסון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 232
@@ -1875,7 +1875,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/232](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/232)
 
 
-ספר אסף: קובץ מאמרי מחקר השפעת בית שמאי על ספרי דברים - הערה (ש' ליברמן)
+ספר אסף: קובץ מאמרי מחקר > השפעת בית שמאי על ספרי דברים - הערה (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 233
@@ -1883,7 +1883,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/233](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/233)
 
 
-עטרה לחיים: מחקרים בספרות התלמודית והרבנית הברייתות בתלמוד הבבלי ויחסן למקבילותיהן שבתוספתא (ש"י פרידמן)
+עטרה לחיים: מחקרים בספרות התלמודית והרבנית > הברייתות בתלמוד הבבלי ויחסן למקבילותיהן שבתוספתא (ש"י פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 234
@@ -1891,7 +1891,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/234](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/234)
 
 
-תרביץ א ללקסיקון התלמודי (י"נ אפשטיין)
+תרביץ א > ללקסיקון התלמודי (י"נ אפשטיין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 235
@@ -1899,7 +1899,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/235](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/235)
 
 
-תרביץ ב ל'תיקוני ירושלמי' (ש' ליברמן)
+תרביץ ב > ל'תיקוני ירושלמי' (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 236
@@ -1907,7 +1907,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/236](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/236)
 
 
-תרביץ ו שרידי שאילתות (י"נ אפשטיין)
+תרביץ ו > שרידי שאילתות (י"נ אפשטיין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 237
@@ -1915,7 +1915,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/237](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/237)
 
 
-תרביץ לה המקומות לקידוש חודשים ולעיבור השנה בארץ לאחר החורבן (ש' ספראי)
+תרביץ לה > המקומות לקידוש חודשים ולעיבור השנה בארץ לאחר החורבן (ש' ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 238
@@ -1923,7 +1923,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/238](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/238)
 
 
-תרביץ לז "ותו לא מידי" (ב' דה-פריס)
+תרביץ לז > "ותו לא מידי" (ב' דה-פריס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 239
@@ -1931,7 +1931,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/239](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/239)
 
 
-תרביץ נט חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
+תרביץ נט > חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 240
@@ -1939,7 +1939,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/240](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/240)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 241
@@ -1947,7 +1947,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/241](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/241)
 
 
-תרביץ סד לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
+תרביץ סד > לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 242
@@ -1955,7 +1955,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/242](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/242)
 
 
-תרביץ סו כפלי גרסה בירושלמי (ל' מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 243
@@ -1963,7 +1963,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/243](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/243)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 244
@@ -1971,7 +1971,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/244](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/244)
 
 
-תרביץ עב על חורבנה של יהדות מצרים בספרות חז"ל (נ' חכם)
+תרביץ עב > על חורבנה של יהדות מצרים בספרות חז"ל (נ' חכם)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 245
@@ -1979,7 +1979,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/245](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/245)
 
 
-תרביץ עט על ברכת המצוות בארץ ישראל ובבבל (ב' קצוף)
+תרביץ עט > על ברכת המצוות בארץ ישראל ובבבל (ב' קצוף)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 246
@@ -1987,7 +1987,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/246](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/246)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 247
@@ -1995,7 +1995,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/247](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/247)
 
 
-JQR 91 "אמרו דבר אחד" (ל' מוסקוביץ)
+JQR 91 > "אמרו דבר אחד" (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 248
@@ -2035,7 +2035,7 @@ JQR 91 "אמרו דבר אחד" (ל' מוסקוביץ)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/252](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sukkah/s/Introduction/r/252)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah, Introduction 253
@@ -2274,7 +2274,7 @@ JQR 91 "אמרו דבר אחד" (ל' מוסקוביץ)
 בשני התלמודים דנו במיעוט סוכה בתבן ובעפר. לפי שני התלמודים, עפר ממעט יותר מתבן.
 בבבלי דנו במיעוט סוכה בכרים וכסתות ובמיעוט סוכה בהוצים, ובירושלמי דנו במיעוט סוכה בעיטורים ובמיעוט סוכה בעשבים.
 
-אפשר שקובץ ההלכות בירושלמי הוא ברייתא, ואם כן, אפשר שהמאמר "כשם שאמרו למעלן, כך אמרו למטן" אינו מרבי שמי אלא מרבי שמעון (שמעון שמ' שמי), שרגיל לומר בכמה מקומות כסגנון הזה.
+אפשר שקובץ ההלכות בירושלמי הוא ברייתא, ואם כן, אפשר שהמאמר "כשם שאמרו למעלן, כך אמרו למטן" אינו מרבי שמי אלא מרבי שמעון (שמעון > שמ' > שמי), שרגיל לומר בכמה מקומות כסגנון הזה.
 
 ב**בבלי סוכה** י,ב אמרו: אתמר / תנא: נויי סוכה - אין ממעטים בסוכה (לא להכשירה אם היתה למעלה מעשרים אמה, ולא לפוסלה אם היתה למעלה מעשרה טפחים).
 
@@ -7258,7 +7258,7 @@ JQR 91 "אמרו דבר אחד" (ל' מוסקוביץ)
 
 במשנה שנינו: "הגיעו לשער היוצא למזרח, והפכו פניהן למערב ואמרו: אבותינו היו במקום הזה 'אחוריהם אל היכל י'י ופניהם קדמה והמה משתחויתם קדמה לשמש'".
 
-**אמר רבי חייה בר בא** (אמורא ארץ ישראלי בדור השלישי)**: 'והמה משתחוים' אין כתוב כאן, אלא "וְהֵמָּה מִשְׁתַּחֲוִיתֶם"** (יחזקאל ח,טז) – זו צורה שאין לה דוגמה אחרת במקרא**,** ויש לדרוש את המילה הזו: **שהיו משתחוים לחמה ומשתחוים להיכל** (רש"י ביחזקאל ח,טז הביא מימרה זו וגרס '**משחיתים** **ה**היכל', וכך צריך לומר כאן ולהלן) – היו משתחווים, כשפניהם כלפי השמש במזרח, שהיו עובדים את השמש, ואחוריהם כלפי בית המקדש במערב, שהיו מגלים את החלק האחורי והתחתון בגופם ומטילים צואה ומשחיתים (מקלקלים) את ההיכל. כך מלמדת הצורה הלא מצויה "משתחויתם" שמורכבת משתי מילים: משתחווים ומשחיתים**.**
+**אמר רבי חייה בר בא** (אמורא ארץ ישראלי בדור השלישי)**: 'והמה משתחוים' אין כתוב כאן, אלא "וְהֵמָּה מִשְׁתַּחֲוִיתֶם"** (יחזקאל ח,טז) – זו צורה שאין לה דוגמה אחרת במקרא**,** ויש לדרוש את המילה הזו: **שהיו משתחוים לחמה ומשתחוים להיכל** (רש"י ביחזקאל ח,טז הביא מימרה זו וגרס '**משחיתים ה**היכל', וכך צריך לומר כאן ולהלן) – היו משתחווים, כשפניהם כלפי השמש במזרח, שהיו עובדים את השמש, ואחוריהם כלפי בית המקדש במערב, שהיו מגלים את החלק האחורי והתחתון בגופם ומטילים צואה ומשחיתים (מקלקלים) את ההיכל. כך מלמדת הצורה הלא מצויה "משתחויתם" שמורכבת משתי מילים: משתחווים ומשחיתים**.**
 
 **אמר רבי אבא בר כהנא** (אמורא ארץ ישראלי בדור השלישי)**:** כתוב (בתוכחה על עבודה זרה): **"כִּי שְׁתַּיִם רָעוֹת עָשָׂה עַמִּי"** (ירמיהו ב,יג) – ישראל עשו שני מעשים רעים; ויש לתמוה: **- וכי שתים רעות עשה עמי, הא וותרה** – הנה ויתור (מחילה) **לאלף** – ויתר (מחל) ה' על אלף מעשים רעים אחרים שעשו ישראל**?!** – במה זכו שתי הרעות הללו שבגללן ויתר ה' על הרעות האחרות? **אלא שהיו משתחוים לחמה ומשתחוים להיכל** – שתי הרעות הללו הן מעשה אחד שהיה קשה כמו שני מעשים רעים, שהיו משתחווים לשמש וגם משחיתים את ההיכל, כאמור לעיל, ומעשה זה היה קשה על ה' מן כל המעשים הרעים האחרים שעשו**.**
 
@@ -7629,7 +7629,7 @@ JQR 91 "אמרו דבר אחד" (ל' מוסקוביץ)
 כיצד הוא עושה? נותן חצי חלה לכל משמר ומשמר, והם מחלקים ביניהם.
 
 **משנה**
-משנה זו היא המשך המשנה הקודמת והיא מוסיפה לדון בחילוק לחם הפנים. **חל יום אחד להפסיק בינתים** – בין יום טוב לשבת, שחל יום טוב הראשון של הרגל ביום שני, והמשמר היוצא מתעכב לרגל ואינו יכול לחזור לביתו ביום ראשון ושוהה בירושלים עד לאחר הרגל, **- משמר שזמנו קבוע** – לעבוד במקדש באותו שבוע, היינו המשמר היוצא והמשמר הנכנס, **הוא נוטל עשר חלות** – מתוך שתים עשרה החלות של לחם הפנים, והיו מחלקים אותן בין המשמר הנכנס ובין המשמר היוצא שווה בשווה, כדרך כל שבתות השנה, כמבואר להלן**, והמתעכב** – המשמר היוצא שמתעכב, **נוטל שתים** – עוד שתי חלות, נוסף על מה שהוא נוטל שווה בשווה בעשר החלות עם המשמר הנכנס. נמצא שהמשמר הנכנס נוטל חמש חלות, והמשמר היוצא נוטל שבע חלות (רבנו חננאל)**. ובשאר כל ימות השנה - הנכנס** – המשמר הנכנס, **נוטל שש** – חלות**, והיוצא** – המשמר היוצא, **נוטל שש** – חלות, שהיו מחלקים את לחם הפנים בין שני המשמרות המתחלפים בשבת שווה בשווה**. רבי יהודה** (בר אלעאי, מגדולי התנאים בדור הרביעי) **אומר: הנכנס נוטל שבע, והיוצא נוטל חמש** – המשמר הנכנס נוטל שתי חלות יותר מהמשמר היוצא, בשכר נעילת הדלתות בערב, שפתח אותן המשמר היוצא בשחר**.** **הנכנסין** – הכוהנים של המשמר הנכנס, **חולקין בצפון** – חולקים ביניהם את לחם הפנים בצפון העזרה**, והיוצאין** – הכוהנים של המשמר היוצא, **בדרום** – חולקים ביניהם את לחם הפנים בדרום העזרה**. בִּלְגָּה** – משמר כוהנים ששמו בלגה (דברי הימים א כד,יד), **לעולם חולקת בדרום** – קנס הוא שקנסו חכמים משמר זה, שיהא שונה משאר המשמרות, שאף כשהוא נכנס לעבודה הוא חולק את לחם הפנים בדרום, ולא בצפון ככל המשמרות הנכנסים**, וטבעתה קבועה** – עשרים וארבע טבעות היו קבועות ברצפת בית המטבחיים לצפונו של המזבח, טבעת אחת לכל משמר, שבהן היו מכניסים את צוואר הבהמה בשעת שחיטתה (משנה מידות ג,ה), וטבעתה של בלגה היתה קבועה, ולא היו יכולים להשתמש בה, והיה בזה משום גנאי לאותו משמר, **וחלונה סתומה** – בלשכת החלפות היו עשרים וארבעה חלונות, חלון אחד לכל משמר, שבהם היו המשמרות גונזים את סכיניהם (משנה מידות ד,ז), וחלונה של בלגה היתה סתומה, ולא היו יכולים להשתמש בו**.**
+משנה זו היא המשך המשנה הקודמת והיא מוסיפה לדון בחילוק לחם הפנים. **חל יום אחד להפסיק בינתים** – בין יום טוב לשבת, שחל יום טוב הראשון של הרגל ביום שני, והמשמר היוצא מתעכב לרגל ואינו יכול לחזור לביתו ביום ראשון ושוהה בירושלים עד לאחר הרגל, **- משמר שזמנו קבוע** – לעבוד במקדש באותו שבוע, היינו המשמר היוצא והמשמר הנכנס, **הוא נוטל עשר חלות** – מתוך שתים עשרה החלות של לחם הפנים, והיו מחלקים אותן בין המשמר הנכנס ובין המשמר היוצא שווה בשווה, כדרך כל שבתות השנה, כמבואר להלן**, והמתעכב** – המשמר היוצא שמתעכב, **נוטל שתים** – עוד שתי חלות, נוסף על מה שהוא נוטל שווה בשווה בעשר החלות עם המשמר הנכנס. נמצא שהמשמר הנכנס נוטל חמש חלות, והמשמר היוצא נוטל שבע חלות (רבנו חננאל)**. ובשאר כל ימות השנה - הנכנס** – המשמר הנכנס, **נוטל שש** – חלות**, והיוצא** – המשמר היוצא, **נוטל שש** – חלות, שהיו מחלקים את לחם הפנים בין שני המשמרות המתחלפים בשבת שווה בשווה**. רבי יהודה** (בר אלעאי, מגדולי התנאים בדור הרביעי) **אומר: הנכנס נוטל שבע, והיוצא נוטל חמש** – המשמר הנכנס נוטל שתי חלות יותר מהמשמר היוצא, בשכר נעילת הדלתות בערב, שפתח אותן המשמר היוצא בשחר**. הנכנסין** – הכוהנים של המשמר הנכנס, **חולקין בצפון** – חולקים ביניהם את לחם הפנים בצפון העזרה**, והיוצאין** – הכוהנים של המשמר היוצא, **בדרום** – חולקים ביניהם את לחם הפנים בדרום העזרה**. בִּלְגָּה** – משמר כוהנים ששמו בלגה (דברי הימים א כד,יד), **לעולם חולקת בדרום** – קנס הוא שקנסו חכמים משמר זה, שיהא שונה משאר המשמרות, שאף כשהוא נכנס לעבודה הוא חולק את לחם הפנים בדרום, ולא בצפון ככל המשמרות הנכנסים**, וטבעתה קבועה** – עשרים וארבע טבעות היו קבועות ברצפת בית המטבחיים לצפונו של המזבח, טבעת אחת לכל משמר, שבהן היו מכניסים את צוואר הבהמה בשעת שחיטתה (משנה מידות ג,ה), וטבעתה של בלגה היתה קבועה, ולא היו יכולים להשתמש בה, והיה בזה משום גנאי לאותו משמר, **וחלונה סתומה** – בלשכת החלפות היו עשרים וארבעה חלונות, חלון אחד לכל משמר, שבהם היו המשמרות גונזים את סכיניהם (משנה מידות ד,ז), וחלונה של בלגה היתה סתומה, ולא היו יכולים להשתמש בו**.**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sukkah 5:8:2

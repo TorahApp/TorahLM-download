@@ -2720,7 +2720,7 @@ Version (He): On Your Way (Segments: 919, License: Public Domain)
 [https://torahapp.org/share/book/Ralbag%20on%20Job/r/16:1:1](https://torahapp.org/share/book/Ralbag%20on%20Job/r/16:1:1)
 
 
-**ביאור מלות המענה**ויען איוב ויאמר:
+**ביאור מלות המענה** ויען איוב ויאמר:
 
 
 
@@ -3353,7 +3353,7 @@ Version (He): On Your Way (Segments: 919, License: Public Domain)
 [https://torahapp.org/share/book/Ralbag%20on%20Job/r/19:1:1](https://torahapp.org/share/book/Ralbag%20on%20Job/r/19:1:1)
 
 
-**ביאור מלות המענה**ויען איוב ויאמר:
+**ביאור מלות המענה** ויען איוב ויאמר:
 
 
 
@@ -4384,7 +4384,7 @@ Version (He): On Your Way (Segments: 919, License: Public Domain)
 [https://torahapp.org/share/book/Ralbag%20on%20Job/r/23:1:1](https://torahapp.org/share/book/Ralbag%20on%20Job/r/23:1:1)
 
 
-**ביאור מלות המענה**ויען איוב ויאמר:
+**ביאור מלות המענה** ויען איוב ויאמר:
 
 
 
@@ -4950,7 +4950,7 @@ Version (He): On Your Way (Segments: 919, License: Public Domain)
 [https://torahapp.org/share/book/Ralbag%20on%20Job/r/25:1:1](https://torahapp.org/share/book/Ralbag%20on%20Job/r/25:1:1)
 
 
-**ביאור מלות המענה ויען**בלדד השוחי ויאמר:
+**ביאור מלות המענה ויען** בלדד השוחי ויאמר:
 
 
 
@@ -5005,7 +5005,7 @@ Version (He): On Your Way (Segments: 919, License: Public Domain)
 [https://torahapp.org/share/book/Ralbag%20on%20Job/r/26:1:1](https://torahapp.org/share/book/Ralbag%20on%20Job/r/26:1:1)
 
 
-**ביאור מלות המענה**ויען איוב ויאמר:
+**ביאור מלות המענה** ויען איוב ויאמר:
 
 
 

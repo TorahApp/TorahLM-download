@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1175)
 מַתְנִי׳ **הַכֹּל מַעֲרִיכִין**, וְנֶעֱרָכִין, נוֹדְרִין וְנִידָּרִין — כֹּהֲנִים, לֹוִים וְיִשְׂרְאֵלִים, נָשִׁים וַעֲבָדִים.
 
 
-**MISHNA:** **Everyone takes** vows of **valuation** and is thereby obligated to donate to the Temple treasury the value fixed by the Torah (see Leviticus 27:3–7) for the age and sex of the person valuated. **And** similarly, everyone **is valuated,** and therefore one who vowed to donate his fixed value is obligated to pay. Likewise, everyone **vows** to donate to the Temple treasury the assessment of a person, based on his market value to be sold as a slave, and is thereby obligated to pay; **and** everyone is the object of **a vow** if others vowed to donate his assessment. This includes **priests, Levites and Israelites, women, and** Canaanite **slaves.**
+**MISHNA: Everyone takes** vows of **valuation** and is thereby obligated to donate to the Temple treasury the value fixed by the Torah (see Leviticus 27:3–7) for the age and sex of the person valuated. **And** similarly, everyone **is valuated,** and therefore one who vowed to donate his fixed value is obligated to pay. Likewise, everyone **vows** to donate to the Temple treasury the assessment of a person, based on his market value to be sold as a slave, and is thereby obligated to pay; **and** everyone is the object of **a vow** if others vowed to donate his assessment. This includes **priests, Levites and Israelites, women, and** Canaanite **slaves.**
 
 
 ###### Arakhin 2a:2
@@ -1510,7 +1510,7 @@ The Gemara explains the sides of the dilemma: One can argue that **we have not f
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמַּעֲרִיךְ פָּחוֹת מִבֶּן חֹדֶשׁ, רַבִּי מֵאִיר אוֹמֵר: נוֹתֵן דָּמָיו, וַחֲכָמִים אוֹמְרִים: לֹא אָמַר כְּלוּם.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to a case of **one who takes** a vow of **valuation** concerning a child **less than one month old, Rabbi Meir says:** The person who valuated is obligated to **give** the child’s **assessment. The Rabbis say: He has said nothing,** i.e., he is not obligated to give anything.
+**GEMARA: The Sages taught** in a *baraita*: With regard to a case of **one who takes** a vow of **valuation** concerning a child **less than one month old, Rabbi Meir says:** The person who valuated is obligated to **give** the child’s **assessment. The Rabbis say: He has said nothing,** i.e., he is not obligated to give anything.
 
 
 ###### Arakhin 5a:18
@@ -1645,7 +1645,7 @@ The Gemara asks: **But didn’t Rav** already **say** it **once? As Rav Giddel s
 **גְּמָ׳** תָּנוּ רַבָּנַן: בְּנֵי יִשְׂרָאֵל מַעֲרִיכִין וְאֵין הַגּוֹיִם מַעֲרִיכִין.
 
 
-**GEMARA:** **The Sages taught** the following in a *baraita* that deals with the reasoning for the rulings of Rabbi Meir and Rabbi Yehuda. It is written in the beginning of the passage in the Torah delineating valuations: “Speak to the children of Israel” (Leviticus 27:2). This teaches that **“the children of Israel” can take** a vow of **valuation, but gentiles cannot take** a vow of **valuation.**
+**GEMARA: The Sages taught** the following in a *baraita* that deals with the reasoning for the rulings of Rabbi Meir and Rabbi Yehuda. It is written in the beginning of the passage in the Torah delineating valuations: “Speak to the children of Israel” (Leviticus 27:2). This teaches that **“the children of Israel” can take** a vow of **valuation, but gentiles cannot take** a vow of **valuation.**
 
 
 ###### Arakhin 5b:9
@@ -2047,7 +2047,7 @@ The Gemara explains: The **one who changed** its purpose **holds that** it was p
 **מַתְנִי׳** הַגּוֹסֵס וְהַיּוֹצֵא לֵיהָרֵג — לֹא נִידָּר וְלֹא נֶעֱרָךְ. רַבִּי חֲנִינָא בֶּן עֲקַבְיָא אוֹמֵר: נֶעֱרָךְ, מִפְּנֵי שֶׁדָּמָיו קְצוּבִין. רַבִּי יוֹסֵי אוֹמֵר: נוֹדֵר וּמַעֲרִיךְ וּמַקְדִּישׁ, וְאִם הִזִּיק — חַיָּיב.
 
 
-**MISHNA:** **One who is moribund and one who is taken to be executed** after being sentenced by the court **is neither** the object of **a vow nor valuated. Rabbi Ḥanina ben Akavya says:** He is not the object of a vow, because he has no market value; but **he is valuated, due to** the fact **that one’s value is fixed** by the Torah based on age and sex. **Rabbi Yosei says:** One with that status **vows** to donate the assessment of another person to the Temple treasury, **and takes** vows of **valuation, and consecrates** his property; **and if he damages** the property of others, he is **liable** to pay compensation.
+**MISHNA: One who is moribund and one who is taken to be executed** after being sentenced by the court **is neither** the object of **a vow nor valuated. Rabbi Ḥanina ben Akavya says:** He is not the object of a vow, because he has no market value; but **he is valuated, due to** the fact **that one’s value is fixed** by the Torah based on age and sex. **Rabbi Yosei says:** One with that status **vows** to donate the assessment of another person to the Temple treasury, **and takes** vows of **valuation, and consecrates** his property; **and if he damages** the property of others, he is **liable** to pay compensation.
 
 
 ###### Arakhin 6b:9
@@ -2556,7 +2556,7 @@ The Gemara further explains: **It is taught** in a *baraita* **in accordance wit
 מַתְנִי׳ **אֵין נֶעֱרָכִין** פָּחוֹת מִסֶּלַע, וְלֹא יָתֵר עַל חֲמִשִּׁים סֶלַע. כֵּיצַד? נָתַן סֶלַע וְהֶעֱשִׁיר — אֵינוֹ נוֹתֵן כְּלוּם, פָּחוֹת מִסֶּלַע וְהֶעֱשִׁיר — נוֹתֵן חֲמִשִּׁים סֶלַע.
 
 
-**MISHNA:** **One cannot be charged for a valuation less than a *sela*, nor** can one be charged **more than fifty *sela*. How so?** If **one gave one *sela* and became wealthy,** he is **not** required to **give anything** more, as he has fulfilled his obligation. If he gave **less than a *sela* and became wealthy,** he is required to **give fifty *sela*,** as he has not fulfilled his obligation.
+**MISHNA: One cannot be charged for a valuation less than a *sela*, nor** can one be charged **more than fifty *sela*. How so?** If **one gave one *sela* and became wealthy,** he is **not** required to **give anything** more, as he has fulfilled his obligation. If he gave **less than a *sela* and became wealthy,** he is required to **give fifty *sela*,** as he has not fulfilled his obligation.
 
 
 ###### Arakhin 7b:16
@@ -2724,7 +2724,7 @@ The Gemara answers: **This** additional statement **teaches us** that **there is
 **גְּמָ׳** תָּנוּ רַבָּנַן: טוֹעָה שֶׁאָמְרָה ״יוֹם אֶחָד טָמֵא רָאִיתִי״, פִּתְחָהּ שִׁבְעָה עָשָׂר.
 
 
-**GEMARA:** **The Sages** elaborated on the principle of the mishna, as **taught** in a *baraita*: With regard to a woman who had a discharge of blood and is **unsure** whether it was during her days of menstruation or during the eleven days that would render her a *zava*, **who said: I saw one impure day,** i.e., I had a discharge of blood for one day, the **alleviation** of her state of uncertainty occurs after **seventeen** clean days, i.e., seventeen days without any discharge. If her discharge occurred on the first of her days of menstruation, she has another six days of menstruation followed by eleven days of *ziva*; if she experiences a discharge after these seventeen clean days, she has certainly returned to her days of menstruation. If the initial discharge had been on any of the other days of the seven-day followed by eleven-day cycle, she would return to her days of menstruation after fewer days, but the definitive alleviation of her uncertainty does not occur until seventeen days.
+**GEMARA: The Sages** elaborated on the principle of the mishna, as **taught** in a *baraita*: With regard to a woman who had a discharge of blood and is **unsure** whether it was during her days of menstruation or during the eleven days that would render her a *zava*, **who said: I saw one impure day,** i.e., I had a discharge of blood for one day, the **alleviation** of her state of uncertainty occurs after **seventeen** clean days, i.e., seventeen days without any discharge. If her discharge occurred on the first of her days of menstruation, she has another six days of menstruation followed by eleven days of *ziva*; if she experiences a discharge after these seventeen clean days, she has certainly returned to her days of menstruation. If the initial discharge had been on any of the other days of the seven-day followed by eleven-day cycle, she would return to her days of menstruation after fewer days, but the definitive alleviation of her uncertainty does not occur until seventeen days.
 
 
 ###### Arakhin 8a:7
@@ -2980,7 +2980,7 @@ The Gemara explains the connection between the two disputes: **Rabba** holds **i
 **מַתְנִי׳** אֵין פּוֹחֲתִין מֵאַרְבָּעָה חֳדָשִׁים הַמְעוּבָּרִים בְּשָׁנָה, וְלֹא נִרְאָה יָתֵר עַל שְׁמוֹנָה. שְׁתֵּי הַלֶּחֶם אֵין נֶאֱכָלִין פָּחוֹת מִשְּׁנַיִם, וְלֹא יָתֵר עַל שְׁלֹשָׁה. לֶחֶם הַפָּנִים אֵין נֶאֱכָל פָּחוֹת מִתִּשְׁעָה, וְלֹא יָתֵר עַל אַחַד עָשָׂר.
 
 
-**MISHNA:** **No fewer than four full** thirty-day **months** may be established **during** the course of **a year, and it did not seem** appropriate to establish **more than eight. The two loaves** that are brought to the Temple on *Shavuot* **are eaten** by the priests **not before the second and not after the third** day from when they were baked. **The shewbread is eaten not before the ninth** day from when it was baked, which is the situation in a regular week when the bread is baked on Friday and eaten on the following Shabbat; **and not after the eleventh** day, when the two Festival days of Rosh HaShana occur on Thursday and Friday, as the shewbread is baked on Wednesday and not eaten until the following Shabbat.
+**MISHNA: No fewer than four full** thirty-day **months** may be established **during** the course of **a year, and it did not seem** appropriate to establish **more than eight. The two loaves** that are brought to the Temple on *Shavuot* **are eaten** by the priests **not before the second and not after the third** day from when they were baked. **The shewbread is eaten not before the ninth** day from when it was baked, which is the situation in a regular week when the bread is baked on Friday and eaten on the following Shabbat; **and not after the eleventh** day, when the two Festival days of Rosh HaShana occur on Thursday and Friday, as the shewbread is baked on Wednesday and not eaten until the following Shabbat.
 
 
 ###### Arakhin 8b:16
@@ -3275,7 +3275,7 @@ The Gemara adds: **And Rabbi** Yehuda HaNasi **also holds in accordance with** t
 **מַתְנִי׳** אֵין פּוֹחֲתִין מֵעֶשְׂרִים וְאַחַת תְּקִיעוֹת בַּמִּקְדָּשׁ, וְלֹא מוֹסִיפִין עַל אַרְבָּעִים וּשְׁמֹנֶה.
 
 
-**MISHNA:** **No fewer than twenty-one** trumpet **blasts are** sounded daily **in the Temple,** as each day three blasts were sounded for the opening of the gates in the morning, nine for the daily morning offering, and nine for the daily afternoon offering, totaling twenty-one. **And no more than forty-eight are** ever sounded on a single day. This would occur on the Friday of *Sukkot*, when they would sound an additional twelve blasts during the ritual of drawing the water for the water libation; nine for the additional offerings; three to signal the population to cease their work before Shabbat; and three more to mark the beginning of Shabbat.
+**MISHNA: No fewer than twenty-one** trumpet **blasts are** sounded daily **in the Temple,** as each day three blasts were sounded for the opening of the gates in the morning, nine for the daily morning offering, and nine for the daily afternoon offering, totaling twenty-one. **And no more than forty-eight are** ever sounded on a single day. This would occur on the Friday of *Sukkot*, when they would sound an additional twelve blasts during the ritual of drawing the water for the water libation; nine for the additional offerings; three to signal the population to cease their work before Shabbat; and three more to mark the beginning of Shabbat.
 
 
 ###### Arakhin 10a:3
@@ -4701,7 +4701,7 @@ The mishna teaches that **Rabbi Eliezer ben Ya’akov says:** The minors **are n
 מַתְנִי׳ **יֵשׁ בַּעֲרָכִין** לְהָקֵל וּלְהַחְמִיר, וּבִשְׂדֵה אֲחוּזָּה לְהָקֵל וּלְהַחְמִיר, וּבְשׁוֹר הַמּוּעָד שֶׁהֵמִית הָעֶבֶד לְהָקֵל וּלְהַחְמִיר, בָּאוֹנֵס וּבַמְפַתֶּה וּבַמּוֹצִיא שֵׁם רַע לְהָקֵל וּלְהַחְמִיר.
 
 
-**MISHNA:** **There are** *halakhot* **with regard to valuations that are lenient and** others **that are stringent; and** there are *halakhot* **with regard to an ancestral field that are lenient and** others **that are stringent; and** there are *halakhot* **with regard to a forewarned ox that killed** a Canaanite **slave that are lenient and** others **that are stringent;** and there are *halakhot* **with regard to a rapist, and a seducer, and a defamer that are lenient and** others **that are stringent.**
+**MISHNA: There are** *halakhot* **with regard to valuations that are lenient and** others **that are stringent; and** there are *halakhot* **with regard to an ancestral field that are lenient and** others **that are stringent; and** there are *halakhot* **with regard to a forewarned ox that killed** a Canaanite **slave that are lenient and** others **that are stringent;** and there are *halakhot* **with regard to a rapist, and a seducer, and a defamer that are lenient and** others **that are stringent.**
 
 
 ###### Arakhin 13b:18
@@ -4825,7 +4825,7 @@ The Gemara challenges this answer: **And** does the mishna **not** deal with two
 **גְּמָ׳** אָמַר רַב הוּנָא: הִקְדִּישׁ שָׂדֶה מְלֵיאָה אִילָנוֹת, כְּשֶׁהוּא פּוֹדָן — פּוֹדֶה אִילָנוֹת בְּשׇׁוְויָן, וְחוֹזֵר וּפוֹדֶה קַרְקַע בֵּית זֶרַע חוֹמֶר שְׂעוֹרִים בַּחֲמִשִּׁים שֶׁקֶל כָּסֶף. אַלְמָא קָסָבַר רַב הוּנָא: אָדָם מַקְדִּישׁ — בְּעַיִן יָפָה מַקְדִּישׁ.
 
 
-**GEMARA:** **Rav Huna says:** In a case where one **consecrated a field full of trees, when he redeems** the trees and field, **he redeems** the **trees according to their value, and then redeems** the **land** according to the fixed formula, by which **an area** required **for the sowing of a *kor*** of **barley** seed is redeemed **for fifty silver shekels.** The Gemara notes that **evidently Rav Huna holds** that when **a person consecrates, he consecrates generously.** In this case he consecrated the trees and the land separately, so that he would have to redeem them each separately, rather than the trees being redeemed as part of the land.
+**GEMARA: Rav Huna says:** In a case where one **consecrated a field full of trees, when he redeems** the trees and field, **he redeems** the **trees according to their value, and then redeems** the **land** according to the fixed formula, by which **an area** required **for the sowing of a *kor*** of **barley** seed is redeemed **for fifty silver shekels.** The Gemara notes that **evidently Rav Huna holds** that when **a person consecrates, he consecrates generously.** In this case he consecrated the trees and the land separately, so that he would have to redeem them each separately, rather than the trees being redeemed as part of the land.
 
 
 ###### Arakhin 14a:8
@@ -6094,7 +6094,7 @@ whereas **that** robe atones for malicious speech spoken **in public.**
 מִנַּיִן לָרוֹאֶה בַּחֲבֵירוֹ דָּבָר מְגוּנֶּה שֶׁחַיָּיב לְהוֹכִיחוֹ? שֶׁנֶּאֱמַר: ״הוֹכֵחַ תּוֹכִיחַ״. הוֹכִיחוֹ וְלֹא קִבֵּל, מִנַּיִן שֶׁיַּחֲזוֹר וְיוֹכִיחֶנּוּ? תַּלְמוּד לוֹמַר: ״תּוֹכִיחַ״, מִכׇּל מָקוֹם. יָכוֹל אֲפִילּוּ מִשְׁתַּנִּים פָּנָיו? תַּלְמוּד לוֹמַר: ״לֹא תִשָּׂא עָלָיו חֵטְא״.
 
 
-**From where** is it derived **with regard to** one who **sees an unseemly matter in another that he is obligated to rebuke him? As it is stated: “You shall rebuke [*hokhe’aḥ tokhiaḥ*]** your neighbor.” If one **rebuked him** for his action **but he** did not **accept** the rebuke, **from where** is it derived **that he must rebuke him again? The verse states: “You shall rebuke [***hokhe’aḥ **tokhiaḥ*****],”** and the double language indicates he must rebuke **in any case.** One **might** have thought that one should continue rebuking him **even if his face changes** due to humiliation. Therefore, **the verse states: “Do not bear sin because of him”;** the one giving rebuke may not sin by embarrassing the other person.
+**From where** is it derived **with regard to** one who **sees an unseemly matter in another that he is obligated to rebuke him? As it is stated: “You shall rebuke [*hokhe’aḥ tokhiaḥ*]** your neighbor.” If one **rebuked him** for his action **but he** did not **accept** the rebuke, **from where** is it derived **that he must rebuke him again? The verse states: “You shall rebuke [***hokhe’aḥ **tokhiaḥ***],” and the double language indicates he must rebuke **in any case.** One **might** have thought that one should continue rebuking him **even if his face changes** due to humiliation. Therefore, **the verse states: “Do not bear sin because of him”;** the one giving rebuke may not sin by embarrassing the other person.
 
 
 ###### Arakhin 16b:6
@@ -6402,7 +6402,7 @@ The Gemara answers: **Rather, we are speaking in terms of harshness and gentlene
 מַתְנִי׳ **הֶשֵּׂג יָד** בַּנּוֹדֵר, וְהַשָּׁנִים בַּנִּידָּר, וְהָעֲרָכִין בַּנֶּעֱרָךְ, וְהָעֵרֶךְ בִּזְמַן הָעֵרֶךְ.
 
 
-**MISHNA:** **Affordability,** which is written in the Torah: “According to the means of him who vowed shall the priest valuate him” (Leviticus 27:8), is determined **in accordance with** the means of the **one taking the vow, and** the sum fixed by the Torah based on **the years** of age is **in accordance with** the age of **the subject of the vow. And the** distinction based on sex that is written in the *halakhot* of **valuations** is stated **with regard to the one valuated, and the** different **valuation** based on the age of the one valuated is determined **at the time** one takes **the** vow of **valuation.**
+**MISHNA: Affordability,** which is written in the Torah: “According to the means of him who vowed shall the priest valuate him” (Leviticus 27:8), is determined **in accordance with** the means of the **one taking the vow, and** the sum fixed by the Torah based on **the years** of age is **in accordance with** the age of **the subject of the vow. And the** distinction based on sex that is written in the *halakhot* of **valuations** is stated **with regard to the one valuated, and the** different **valuation** based on the age of the one valuated is determined **at the time** one takes **the** vow of **valuation.**
 
 
 ###### Arakhin 17a:10
@@ -7126,7 +7126,7 @@ With regard to valuations, the Gemara asks: **And what is different** with regar
 מַתְנִי׳ **הָאוֹמֵר: ״מְשַׁקְּלִי עָלַי״** נוֹתֵן מִשְׁקָלוֹ, אִם כֶּסֶף כָּסֶף, וְאִם זָהָב זָהָב. מַעֲשֶׂה בְּאַמָּה שֶׁל יַרְמַטְיָא שֶׁאָמְרָה: ״מִשְׁקַל בִּתִּי עָלַי״, וְעָלְתָה לִירוּשָׁלַיִם וְשַׁקְלַהּ מִשְׁקָלָהּ זָהָב.
 
 
-**MISHNA:** **One who says:** It is incumbent **upon me** to donate **my weight, gives his weight** to the Temple treasury; **if** he specified **silver** he donates **silver, and if** he specified **gold** he donates **gold.** There was **an incident involving the mother of Yirmatya, who said:** It is incumbent **upon me** to donate the **weight of my daughter, and she ascended to Jerusalem and paid her** daughter’s **weight** in **gold** to the Temple treasury.
+**MISHNA: One who says:** It is incumbent **upon me** to donate **my weight, gives his weight** to the Temple treasury; **if** he specified **silver** he donates **silver, and if** he specified **gold** he donates **gold.** There was **an incident involving the mother of Yirmatya, who said:** It is incumbent **upon me** to donate the **weight of my daughter, and she ascended to Jerusalem and paid her** daughter’s **weight** in **gold** to the Temple treasury.
 
 
 ###### Arakhin 19a:5
@@ -7148,7 +7148,7 @@ In the case of one who says: It is incumbent **upon me** to donate the **weight 
 **גְּמָ׳** מַאי ״אִם כֶּסֶף כֶּסֶף אִם זָהָב זָהָב״? אָמַר רַב יְהוּדָה: פֵּירַשׁ כֶּסֶף — כֶּסֶף, פֵּירַשׁ זָהָב — זָהָב. פְּשִׁיטָא! הָא קָא מַשְׁמַע לַן: טַעְמָא דְּפֵירַשׁ, הָא לֹא פֵּירֵשׁ — פָּטַר נַפְשֵׁיהּ בְּכֹל דְּהוּ.
 
 
-**GEMARA:** **What** is the meaning of the mishna’s statement: **If silver, silver,** and **if gold, gold? Rav Yehuda said:** If **one specified** that he vows to donate his weight in **silver** he donates **silver,** and if **he specified gold** he donates **gold.** The Gemara asks: Isn’t that **obvious?** The Gemara answers: **This** is what the mishna **is teaching us: The reason** he donates silver or gold is **that he specified** silver or gold, from which it may be inferred that if **he did not specify** the means of payment, he may **exempt himself with any** material.
+**GEMARA: What** is the meaning of the mishna’s statement: **If silver, silver,** and **if gold, gold? Rav Yehuda said:** If **one specified** that he vows to donate his weight in **silver** he donates **silver,** and if **he specified gold** he donates **gold.** The Gemara asks: Isn’t that **obvious?** The Gemara answers: **This** is what the mishna **is teaching us: The reason** he donates silver or gold is **that he specified** silver or gold, from which it may be inferred that if **he did not specify** the means of payment, he may **exempt himself with any** material.
 
 
 ###### Arakhin 19a:7
@@ -7393,7 +7393,7 @@ The Gemara answers: The term *regel* in the Torah actually is referring to the f
 **גְּמָ׳** הֵיכִי שָׁיְימִינַן לֵיהּ? אָמַר רָבָא: אוֹמְדִין אוֹתוֹ אוֹמֶד שֶׁל נִזָּקִין.
 
 
-**GEMARA:** **How do we assess him? Rava said:** The court **assesses him** by means of the same process of **assessment** used with regard to the *halakhot* **of damages.** If one’s hand was severed, the court considers the injured party as though he is a slave being sold in the slave market and appraises how much he was worth before the injury and how much he is worth after the injury. The difference between these two sums is the amount that the guilty party must pay for damages.
+**GEMARA: How do we assess him? Rava said:** The court **assesses him** by means of the same process of **assessment** used with regard to the *halakhot* **of damages.** If one’s hand was severed, the court considers the injured party as though he is a slave being sold in the slave market and appraises how much he was worth before the injury and how much he is worth after the injury. The difference between these two sums is the amount that the guilty party must pay for damages.
 
 
 ###### Arakhin 19b:15
@@ -7572,7 +7572,7 @@ With regard to **one who says:** It is incumbent **upon me** to donate **the val
 **גְּמָ׳** תָּנוּ רַבָּנַן: חוֹמֶר בַּנְּדָרִים מִבַּעֲרָכִין, שֶׁהַנְּדָרִים חָלִין עַל בְּהֵמָה חַיָּה וָעוֹף, וְאֵין נִדּוֹנִים בְּהֶשֵּׂג יָד, מָה שֶׁאֵין כֵּן בָּעֲרָכִין.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: There are *halakhot* that are more **stringent with regard to vows** of assessment **than with regard to valuations, as vows** of assessment **take effect with regard to a domesticated animal, an undomesticated animal, and a bird.** If one says: It is incumbent upon me to donate the assessment of this bird, he must donate that assessment. This is not the case with regard to valuations, as they do not take effect with regard to animals and birds. **And** another *halakha* that is more stringent with regard to vows of assessment than with regard to valuations is that the destitute who take vows of assessment **are not assessed based on affordability. This is not the case with regard to valuations,** which are assessed based on whether the one who vows can afford to pay what they vowed.
+**GEMARA: The Sages taught** in a *baraita*: There are *halakhot* that are more **stringent with regard to vows** of assessment **than with regard to valuations, as vows** of assessment **take effect with regard to a domesticated animal, an undomesticated animal, and a bird.** If one says: It is incumbent upon me to donate the assessment of this bird, he must donate that assessment. This is not the case with regard to valuations, as they do not take effect with regard to animals and birds. **And** another *halakha* that is more stringent with regard to vows of assessment than with regard to valuations is that the destitute who take vows of assessment **are not assessed based on affordability. This is not the case with regard to valuations,** which are assessed based on whether the one who vows can afford to pay what they vowed.
 
 
 ###### Arakhin 20a:12
@@ -7839,7 +7839,7 @@ This is necessary **lest you say:** Although the one who took the vow stood in j
 **גְּמָ׳** אָמַר רַבִּי חִיָּיא בַּר רַב: לֹא שָׁנוּ אֶלָּא דְּאָמַר ״דְּמֵי שׁוֹר זֶה עָלַי עוֹלָה״, אֲבָל אָמַר ״שׁוֹר זֶה עָלַי עוֹלָה״, כֵּיוָן דְּאָמַר ״זֶה״ וָמֵת — אֵינוֹ חַיָּיב בְּאַחְרָיוּתוֹ, ״עָלַי לַהֲבִיאוֹ״ קָאָמַר.
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Rav says:** The Sages **taught** in the mishna **only that** one who **said:** It is incumbent **upon me** to give **the monetary value of this bull** as **a burnt offering,** is obligated to pay its value if it dies. **But** if **he said:** It is incumbent **upon me** to give **this bull** as **a burnt offering, since he said: This,** thereby referring specifically to that animal, **and** then the bull **died, he does not bear** financial **responsibility for its** loss. And as for his statement: It is incumbent upon me, he did not intend to accept financial responsibility for the loss of the bull. Rather, he meant to **say:** It is incumbent **upon me to bring** this bull as an offering to the Temple.
+**GEMARA: Rabbi Ḥiyya bar Rav says:** The Sages **taught** in the mishna **only that** one who **said:** It is incumbent **upon me** to give **the monetary value of this bull** as **a burnt offering,** is obligated to pay its value if it dies. **But** if **he said:** It is incumbent **upon me** to give **this bull** as **a burnt offering, since he said: This,** thereby referring specifically to that animal, **and** then the bull **died, he does not bear** financial **responsibility for its** loss. And as for his statement: It is incumbent upon me, he did not intend to accept financial responsibility for the loss of the bull. Rather, he meant to **say:** It is incumbent **upon me to bring** this bull as an offering to the Temple.
 
 
 ###### Arakhin 20b:4
@@ -7996,7 +7996,7 @@ The Gemara answers: The *baraita* is discussing a case **where** the one renting
 **גְּמָ׳** אָמַר רַב פָּפָּא: פְּעָמִים שֶׁחַיָּיבֵי חַטָּאוֹת מְמַשְׁכְּנִין אוֹתָן, חַיָּיבֵי עוֹלוֹת אֵין מְמַשְׁכְּנִין אוֹתָן.
 
 
-**GEMARA:** **Rav Pappa says: Sometimes** with regard to **those obligated** to bring **sin offerings** the court **does repossess their** property, and likewise there are occasions involving those **obligated** to bring **burnt offerings** where the court **does not repossess their** property.
+**GEMARA: Rav Pappa says: Sometimes** with regard to **those obligated** to bring **sin offerings** the court **does repossess their** property, and likewise there are occasions involving those **obligated** to bring **burnt offerings** where the court **does not repossess their** property.
 
 
 ###### Arakhin 21a:8
@@ -9020,7 +9020,7 @@ The mishna teaches that if one consecrated property worth nine thousand dinars a
 **מַתְנִי׳** אַף עַל פִּי שֶׁאָמְרוּ חַיָּיבֵי עֲרָכִין מְמַשְׁכְּנִין (אוֹתוֹ) [אוֹתָן], נוֹתְנִין לוֹ מְזוֹן שְׁלֹשִׁים יוֹם, וּכְסוּת שְׁנֵים עָשָׂר חֹדֶשׁ, מִטָּה מוּצַּעַת, וְסַנְדָּלָיו, וּתְפִלָּיו — לוֹ, אֲבָל לֹא לְאִשְׁתּוֹ וּלְבָנָיו.
 
 
-**MISHNA:** **Although** the Sages **said** (21a): With regard to those **obligated** to pay **valuations,** the court **repossesses their** property to pay their debt to the Temple treasury; nevertheless, the treasurer **gives him** permission to keep **food** sufficient for **thirty days, and garments** sufficient for **twelve months,** and **a bed made** with linens, **and his sandals, and his phylacteries.** The treasurer leaves these items **for him, but** he does **not** leave items **for his wife or for his children.**
+**MISHNA: Although** the Sages **said** (21a): With regard to those **obligated** to pay **valuations,** the court **repossesses their** property to pay their debt to the Temple treasury; nevertheless, the treasurer **gives him** permission to keep **food** sufficient for **thirty days, and garments** sufficient for **twelve months,** and **a bed made** with linens, **and his sandals, and his phylacteries.** The treasurer leaves these items **for him, but** he does **not** leave items **for his wife or for his children.**
 
 
 ###### Arakhin 23b:13
@@ -9144,7 +9144,7 @@ The Gemara explains: It is necessary, **lest you say** that it is only **there,*
 **מַתְנִי׳** אֶחָד הַמַּקְדִּישׁ נְכָסָיו, וְאֶחָד הַמַּעֲרִיךְ עַצְמוֹ, אֵין לוֹ בִּכְסוּת אִשְׁתּוֹ, וְלֹא בִּכְסוּת בָּנָיו, וְלֹא בְּצֶבַע שֶׁצָּבַע לִשְׁמָן, וְלֹא בְּסַנְדָּלִים חֲדָשִׁים שֶׁלְּקָחָן לִשְׁמָן.
 
 
-**MISHNA:** **Both** in the case of **one who consecrates his property and** the case of **one who valuates himself,** when the Temple treasurer repossesses his property he **has** the right to repossess **neither the garment of his wife nor the garment of his children, nor the dyed** garments **that he dyed for their sake,** even if they have yet to wear them, **nor the new sandals that he purchased for their sake.**
+**MISHNA: Both** in the case of **one who consecrates his property and** the case of **one who valuates himself,** when the Temple treasurer repossesses his property he **has** the right to repossess **neither the garment of his wife nor the garment of his children, nor the dyed** garments **that he dyed for their sake,** even if they have yet to wear them, **nor the new sandals that he purchased for their sake.**
 
 
 ###### Arakhin 24a:9
@@ -9185,7 +9185,7 @@ The Gemara explains: It is necessary, **lest you say** that it is only **there,*
 מַתְנִי׳ **אֵין מַקְדִּישִׁין** לִפְנֵי הַיּוֹבֵל פָּחוֹת מִשְׁתֵּי שָׁנִים, וְלֹא גּוֹאֲלִין אַחַר הַיּוֹבֵל פָּחוֹת מִשָּׁנָה אַחַת. אֵין מְחַשְּׁבִין חֳדָשִׁים לַהֶקְדֵּשׁ, אֲבָל הֶקְדֵּשׁ מְחַשֵּׁב חֳדָשִׁים.
 
 
-**MISHNA:** **One may neither consecrate** an ancestral field, i.e., a field that he inherited, **less than two years before the Jubilee** Year, **nor may one redeem** such a field **less than one year after the Jubilee** Year. When redeeming an ancestral field that has been consecrated, the sum paid to redeem the field is calculated based on the number of years remaining until the Jubilee Year. When performing this calculation, **one does not count months** of a partial year in order to lower the price to be paid **to the Temple** treasury; rather, he pays for the entire year. **But the Temple** treasury may **count months** in order to raise the price of redemption, as will be explained.
+**MISHNA: One may neither consecrate** an ancestral field, i.e., a field that he inherited, **less than two years before the Jubilee** Year, **nor may one redeem** such a field **less than one year after the Jubilee** Year. When redeeming an ancestral field that has been consecrated, the sum paid to redeem the field is calculated based on the number of years remaining until the Jubilee Year. When performing this calculation, **one does not count months** of a partial year in order to lower the price to be paid **to the Temple** treasury; rather, he pays for the entire year. **But the Temple** treasury may **count months** in order to raise the price of redemption, as will be explained.
 
 
 ###### Arakhin 24a:13
@@ -10157,7 +10157,7 @@ The Gemara asks: Since it has been established that the term “anymore” is ne
 **מַתְנִי׳** הַלּוֹקֵחַ שָׂדֶה מֵאָבִיו, וּמֵת אָבִיו, וְאַחַר כָּךְ הִקְדִּישָׁהּ — הֲרֵי הִיא כִּשְׂדֵה אֲחוּזָּה. הִקְדִּישָׁהּ וְאַחַר כָּךְ מֵת אָבִיו — הֲרֵי הִיא כְּשָׂדֶה מִקְנָה, דִּבְרֵי רַבִּי מֵאִיר.
 
 
-**MISHNA:** **One who purchases** an ancestral **field from his father, and his father** subsequently **died and afterward** the son **consecrated it, its** halakhic status **is like** that of **an ancestral field,** as he inherited his father’s ancestral rights prior to the consecration. Consequently, the field’s redemption price is calculated on the basis of fifty *sela* per *beit kor*, and if another redeems it instead of the son, it is given to the priests during the Jubilee Year. But if the son **consecrated** the field **and afterward his father died, its** halakhic status **is like** that of **a purchased field,** whose redemption price is based on its monetary value, and which will return to the ancestral owner, i.e., the son, at the Jubilee; this is **the statement of Rabbi Meir.**
+**MISHNA: One who purchases** an ancestral **field from his father, and his father** subsequently **died and afterward** the son **consecrated it, its** halakhic status **is like** that of **an ancestral field,** as he inherited his father’s ancestral rights prior to the consecration. Consequently, the field’s redemption price is calculated on the basis of fifty *sela* per *beit kor*, and if another redeems it instead of the son, it is given to the priests during the Jubilee Year. But if the son **consecrated** the field **and afterward his father died, its** halakhic status **is like** that of **a purchased field,** whose redemption price is based on its monetary value, and which will return to the ancestral owner, i.e., the son, at the Jubilee; this is **the statement of Rabbi Meir.**
 
 
 ###### Arakhin 26b:15
@@ -10190,7 +10190,7 @@ The mishna continues: **A purchased field** that was consecrated **is not remove
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן לְלוֹקֵחַ שָׂדֶה מֵאָבִיו וְהִקְדִּישָׁהּ וְאַחַר כָּךְ מֵת אָבִיו, מִנַּיִן שֶׁתְּהֵא לְפָנָיו כִּשְׂדֵה אֲחוּזָּה? תַּלְמוּד לוֹמַר: ״וְאִם מִשְּׂדֵה מִקְנָתוֹ אֲשֶׁר לֹא מִשְּׂדֵה אֲחֻזָּתוֹ״ — שָׂדֶה שֶׁאֵינָהּ רְאוּיָה לִהְיוֹת שְׂדֵה אֲחוּזָּה, יָצְתָה זוֹ, שֶׁרְאוּיָה לִהְיוֹת שְׂדֵה אֲחוּזָּה, דִּבְרֵי רַבִּי יְהוּדָה וְרַבִּי שִׁמְעוֹן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **From where** is it derived that **one who purchases** an ancestral **field from his father and consecrated it, and afterward his father died, from where** is it derived **that it shall be** treated **for him like an ancestral field? The verse states: “And if** he will consecrate unto the Lord **a field that he has bought, which is not of his ancestral field”** (Leviticus 27:22), indicating that this *halakha* applies only to **a field that is not due to become** his **ancestral field,** thereby **excluding this** field that he purchased from his father, **which** at the time of consecration **is due to become** his **ancestral field;** this is **the statement of Rabbi Yehuda and Rabbi Shimon.**
+**GEMARA: The Sages taught** in a *baraita*: **From where** is it derived that **one who purchases** an ancestral **field from his father and consecrated it, and afterward his father died, from where** is it derived **that it shall be** treated **for him like an ancestral field? The verse states: “And if** he will consecrate unto the Lord **a field that he has bought, which is not of his ancestral field”** (Leviticus 27:22), indicating that this *halakha* applies only to **a field that is not due to become** his **ancestral field,** thereby **excluding this** field that he purchased from his father, **which** at the time of consecration **is due to become** his **ancestral field;** this is **the statement of Rabbi Yehuda and Rabbi Shimon.**
 
 
 ###### Arakhin 26b:18
@@ -10680,7 +10680,7 @@ The Gemara asks: **And** the additional **dinar** that the owner gives, **what i
 **מַתְנִי׳** מַחֲרִים אָדָם מִצֹּאנוֹ וּמִבְּקָרוֹ, וּמֵעֲבָדָיו וּמִשִּׁפְחוֹתָיו הַכְּנַעֲנִים, וּמִשְּׂדֵה אֲחוּזָּתוֹ, וְאִם הֶחְרִים אֶת כּוּלָּם אֵינָם מוּחְרָמִים, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. אָמַר רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה: מָה אִם לַגָּבוֹהַּ אֵין אָדָם רַשַּׁאי לְהַחְרִים כׇּל נְכָסָיו, עַל אַחַת כַּמָּה וְכַמָּה שֶׁיְּהֵא אָדָם חָס עַל נְכָסָיו!
 
 
-**MISHNA:** **A person** may **dedicate,** for sacred or priestly use, some **of his flock and** some **of his cattle, and** some **of his Canaanite slaves and maidservants, and some of his ancestral field. But if he dedicated all** that he has **of** any type of property, **they are not dedicated,** i.e., the dedication does not take effect; this is **the statement of Rabbi Eliezer. Rabbi Elazar ben Azarya said: If for the Most High a person may not dedicate all his property,** it is **all the more so** the case **that a person should spare his property** and not give all of it to others.
+**MISHNA: A person** may **dedicate,** for sacred or priestly use, some **of his flock and** some **of his cattle, and** some **of his Canaanite slaves and maidservants, and some of his ancestral field. But if he dedicated all** that he has **of** any type of property, **they are not dedicated,** i.e., the dedication does not take effect; this is **the statement of Rabbi Eliezer. Rabbi Elazar ben Azarya said: If for the Most High a person may not dedicate all his property,** it is **all the more so** the case **that a person should spare his property** and not give all of it to others.
 
 
 ###### Arakhin 28a:3
@@ -10958,7 +10958,7 @@ Rabbi Abbahu responded: **Is it not** a dispute between ***tanna’im*? As there
 **מַתְנִי׳** חֶרְמֵי כֹּהֲנִים, אֵין לָהֶם פִּדְיוֹן, אֶלָּא נִותָּנִים לַכֹּהֲנִים כִּתְרוּמָה. רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: סְתַם חֲרָמִים לְבֶדֶק הַבַּיִת, שֶׁנֶּאֱמַר: ״כׇּל חֵרֶם קֹדֶשׁ קָדָשִׁים הוּא לַה׳״.
 
 
-**MISHNA:** **Dedications** of property for **priests,** unlike consecrations of property for Temple maintenance, **have no redemption; rather, one gives** it **to the priests,** and it is their property in every sense, **like *teruma*. Rabbi Yehuda ben Beteira says: Dedications** dedicated **without specification** of their purpose are designated **for Temple maintenance, as it is stated: “Every dedicated item is most sacred to the Lord”** (Leviticus 27:28).
+**MISHNA: Dedications** of property for **priests,** unlike consecrations of property for Temple maintenance, **have no redemption; rather, one gives** it **to the priests,** and it is their property in every sense, **like *teruma*. Rabbi Yehuda ben Beteira says: Dedications** dedicated **without specification** of their purpose are designated **for Temple maintenance, as it is stated: “Every dedicated item is most sacred to the Lord”** (Leviticus 27:28).
 
 
 ###### Arakhin 28b:11
@@ -11016,7 +11016,7 @@ With regard to **a firstborn** animal, **whether** it is **unblemished** or **wh
 **גְּמָ׳** תָּנוּ רַבָּנַן: חֶרְמֵי כֹהֲנִים אֵין לָהֶן פִּדְיוֹן וְנִותָּנִין לַכֹּהֵן. חֲרָמִים כׇּל זְמַן שֶׁהֵן בְּבֵית בְּעָלִים הֲרֵי הֵן כְּהֶקְדֵּשׁ לְכׇל דִּבְרֵיהֶן, שֶׁנֶּאֱמַר: ״כׇּל חֵרֶם בְּיִשְׂרָאֵל קֹדֶשׁ קָדָשִׁים הוּא לַה׳״. נְתָנָן לְכֹהֵן — הֲרֵי הֵן לְכׇל דִּבְרֵיהֶן כְּחוּלִּין, שֶׁנֶּאֱמַר: ״כׇּל חֵרֶם בְּיִשְׂרָאֵל לְךָ יִהְיֶה״.
 
 
-**GEMARA:** **The Sages taught: Dedications** of property for **priests have no redemption, and one gives** the property **to the priest.** With regard to these **dedications, as long as they** remain **in the house of the owner they are** considered **like consecrated** property **in every sense, as it is stated: “Every dedicated item is most sacred to the Lord”** (Leviticus 27:28). Once the owner **has given them to the priest they are in every sense like non-sacred** property, **as it is stated: “Everything dedicated in Israel shall be yours”** (Numbers 18:14), i.e., it shall be like all other regular property belonging to a priest, which is non-sacred.
+**GEMARA: The Sages taught: Dedications** of property for **priests have no redemption, and one gives** the property **to the priest.** With regard to these **dedications, as long as they** remain **in the house of the owner they are** considered **like consecrated** property **in every sense, as it is stated: “Every dedicated item is most sacred to the Lord”** (Leviticus 27:28). Once the owner **has given them to the priest they are in every sense like non-sacred** property, **as it is stated: “Everything dedicated in Israel shall be yours”** (Numbers 18:14), i.e., it shall be like all other regular property belonging to a priest, which is non-sacred.
 
 
 ###### Arakhin 29a:2
@@ -11225,7 +11225,7 @@ The Gemara explains that it is **not difficult. This** *baraita* is discussing t
 **מַתְנִי׳** רַבִּי יִשְׁמָעֵאל אוֹמֵר: כָּתוּב אֶחָד אוֹמֵר ״תַּקְדִּישׁ״, וְכָתוּב אֶחָד אוֹמֵר ״לֹא יַקְדִּישׁ״. אִי אֶפְשָׁר לוֹמַר ״תַּקְדִּישׁ״ — שֶׁהֲרֵי כְּבָר נֶאֱמַר ״לֹא יַקְדִּישׁ״, אִי אֶפְשָׁר לוֹמַר ״לֹא יַקְדִּישׁ״ — שֶׁהֲרֵי כְּבָר נֶאֱמַר ״תַּקְדִּישׁ״.
 
 
-**MISHNA:** **Rabbi Yishmael says: One verse states:** “All the firstborn males that are born of your herd and of your flock **you shall consecrate** to the Lord your God” (Deuteronomy 15:19), **and one verse states:** “However, the firstborn among animals that is born first to the Lord, a man **shall not consecrate** it” (Leviticus 27:26). It is **impossible to say: “You shall consecrate,” as it is already stated:** “A man **shall not consecrate.”** It is likewise **impossible to say:** “A man **shall not consecrate,” as it is already stated: “You shall consecrate.”**
+**MISHNA: Rabbi Yishmael says: One verse states:** “All the firstborn males that are born of your herd and of your flock **you shall consecrate** to the Lord your God” (Deuteronomy 15:19), **and one verse states:** “However, the firstborn among animals that is born first to the Lord, a man **shall not consecrate** it” (Leviticus 27:26). It is **impossible to say: “You shall consecrate,” as it is already stated:** “A man **shall not consecrate.”** It is likewise **impossible to say:** “A man **shall not consecrate,” as it is already stated: “You shall consecrate.”**
 
 
 ###### Arakhin 29a:21
@@ -11280,7 +11280,7 @@ The Gemara explains that it is **not difficult. This** *baraita* is discussing t
 מַתְנִי׳ **הַמּוֹכֵר אֶת שָׂדֵהוּ** בִּשְׁעַת הַיּוֹבֵל — אֵינוֹ מוּתָּר לִגְאוֹל פָּחוֹת מִשְׁתֵּי שָׁנִים, שֶׁנֶּאֱמַר: ״בְּמִסְפַּר שְׁנֵי תְבוּאֹת יִמְכׇּר לָךְ״.
 
 
-**MISHNA:** **One who sells his field during a period** when **the Jubilee** Year is in effect **is not permitted to redeem it less than two years** after the sale, **as it is stated: “According to the number of years of the crops he shall sell to you”** (Leviticus 25:15). The plural form “years” indicates a minimum of two years.
+**MISHNA: One who sells his field during a period** when **the Jubilee** Year is in effect **is not permitted to redeem it less than two years** after the sale, **as it is stated: “According to the number of years of the crops he shall sell to you”** (Leviticus 25:15). The plural form “years” indicates a minimum of two years.
 
 
 ###### Arakhin 29b:2
@@ -11525,7 +11525,7 @@ One **may not sell** his ancestral field that is located **in a distant** area *
 **גְּמָ׳** תָּנוּ רַבָּנַן: מְכָרָהּ לָרִאשׁוֹן בְּמָנֶה, וּמְכָרָהּ רִאשׁוֹן לַשֵּׁנִי בְּמָאתַיִם, מִנַּיִן שֶׁאֵינוֹ מְחַשֵּׁב אֶלָּא עִם הָרִאשׁוֹן? תַּלְמוּד לוֹמַר: ״[לָאִישׁ] אֲשֶׁר מָכַר לוֹ״.
 
 
-**GEMARA:** **The Sages taught:** Consider the case where the owner of a field **sold it to the first** buyer **for one hundred** dinars **and the first** buyer then **sold it to the second** buyer **for two hundred** dinars. **From where** is it derived **that** when the original owner redeems the field, **he calculates** the payment **only** according to the price that he set **with the first** buyer? **The verse states:** “And he calculates the years of its sale, and he returns the remainder to the man **to whom he sold it”** (Leviticus 25:27).
+**GEMARA: The Sages taught:** Consider the case where the owner of a field **sold it to the first** buyer **for one hundred** dinars **and the first** buyer then **sold it to the second** buyer **for two hundred** dinars. **From where** is it derived **that** when the original owner redeems the field, **he calculates** the payment **only** according to the price that he set **with the first** buyer? **The verse states:** “And he calculates the years of its sale, and he returns the remainder to the man **to whom he sold it”** (Leviticus 25:27).
 
 
 ###### Arakhin 30a:11
@@ -11916,7 +11916,7 @@ The Gemara raises a contradiction between two *baraitot* with regard to redeemin
 **מַתְנִי׳** הַמּוֹכֵר בֵּית בְּבָתֵּי עָרֵי חוֹמָה — הֲרֵי זֶה גּוֹאֵל מִיָּד, וְגוֹאֵל כׇּל שְׁנֵים עָשָׂר חֹדֶשׁ, הֲרֵי זֶה כְּמִין רִבִּית, וְאֵינוֹ רִבִּית.
 
 
-**MISHNA:** **One who sells a house** from **among the houses of walled cities may redeem** the house **immediately,** even without the consent of the buyer, **and he may redeem** the house during **the entire twelve months** following the sale, but not after that. When he redeems the house within the twelve-month period, he returns the sale price to the buyer, and **this is** ostensibly **like a form of interest,** as the buyer has effectively resided in the house for free in exchange for the fact that the buyer’s money was in the possession of the seller. **It is not** considered **interest,** because the buyer owned the house during the period in which he resided in it.
+**MISHNA: One who sells a house** from **among the houses of walled cities may redeem** the house **immediately,** even without the consent of the buyer, **and he may redeem** the house during **the entire twelve months** following the sale, but not after that. When he redeems the house within the twelve-month period, he returns the sale price to the buyer, and **this is** ostensibly **like a form of interest,** as the buyer has effectively resided in the house for free in exchange for the fact that the buyer’s money was in the possession of the seller. **It is not** considered **interest,** because the buyer owned the house during the period in which he resided in it.
 
 
 ###### Arakhin 31a:3
@@ -12238,7 +12238,7 @@ The Gemara asks: **Why do I** need the phrase in the above verse: **“It shall 
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיָה נִטְמָן יוֹם שְׁנֵים עָשָׂר חוֹדֶשׁ, כְּדֵי שֶׁיְּהֵא חָלוּט לוֹ. הִתְקִין הִלֵּל שֶׁיְּהֵא חוֹלֵשׁ מְעוֹתָיו לַלִּשְׁכָּה, וִיהֵא שׁוֹבֵר אֶת הַדֶּלֶת וְנִכְנָס, אֵימָתַי שֶׁיִּרְצֶה הַלָּז יָבֹא וְיִטּוֹל אֶת מְעוֹתָיו.
 
 
-**MISHNA** **At first,** the buyer **would conceal himself** on the final **day of the twelve-month** period, **in order to** ensure **that it would become his in perpetuity. Hillel instituted that** the seller **would place [*ḥolesh*] his money in the chamber** of the court **and** that **he will break the door and enter** the house, and **when the other** individual, i.e., the buyer, **will wish** to do so, **he may come** to the chamber **and take his money.**
+**MISHNA At first,** the buyer **would conceal himself** on the final **day of the twelve-month** period, **in order to** ensure **that it would become his in perpetuity. Hillel instituted that** the seller **would place [*ḥolesh*] his money in the chamber** of the court **and** that **he will break the door and enter** the house, and **when the other** individual, i.e., the buyer, **will wish** to do so, **he may come** to the chamber **and take his money.**
 
 
 ###### Arakhin 31b:19
@@ -12249,7 +12249,7 @@ The Gemara asks: **Why do I** need the phrase in the above verse: **“It shall 
 **גְּמָ׳** אָמַר רָבָא: מִתַּקָּנָתוֹ שֶׁל הַלֵּל — ״הֲרֵי זֶה גִּיטִּיךְ עַל מְנָת שֶׁתִּתְּנִי לִי מָאתַיִם זוּז״, וּנְתָנָהּ לוֹ מִדַּעְתּוֹ — מְגוֹרֶשֶׁת, בְּעַל כׇּרְחוֹ — אֵינָהּ מְגוֹרֶשֶׁת.
 
 
-**GEMARA** **Rava says:** It may be inferred **from the ordinance of Hillel** in the mishna that if one says to his wife: **This is your bill of divorce on the condition that you will give me two hundred dinars, and she gave** the money to **him with his consent,** then she is **divorced.** But if she gave it to him **against his will, she is not divorced.**
+**GEMARA Rava says:** It may be inferred **from the ordinance of Hillel** in the mishna that if one says to his wife: **This is your bill of divorce on the condition that you will give me two hundred dinars, and she gave** the money to **him with his consent,** then she is **divorced.** But if she gave it to him **against his will, she is not divorced.**
 
 
 
@@ -12318,7 +12318,7 @@ The Gemara elaborates: **From** the fact **that** it **was necessary for Hillel 
 **גְּמָ׳** תָּנוּ רַבָּנַן: בַּיִת — אֵין לִי אֶלָּא בַּיִת, מִנַּיִן לְרַבּוֹת בָּתֵּי בַדִּים וּבָתֵּי מֶרְחֲצָאוֹת וּמִגְדָּלוֹת וְשׁוֹבָכִין וּבוֹרוֹת וְשִׁיחִין וּמְעָרוֹת? תַּלְמוּד לוֹמַר: ״אֲשֶׁר בָּעִיר״. יָכוֹל שֶׁאֲנִי מְרַבֶּה אַף הַשָּׂדוֹת? תַּלְמוּד לוֹמַר: ״בַּיִת״, דִּבְרֵי רַבִּי יְהוּדָה.
 
 
-**GEMARA** **The Sages taught:** The verse states: “Then the **house** that is in the walled city shall stand in possession of the one who bought it in perpetuity” (Leviticus 25:30). **I have** derived **only** that this is the *halakha* with regard to **a house; from where** is it derived **to include olive presses, bathhouses, towers, dovecotes, pits, ditches, and caves? The verse states: “That is in the** walled **city,”** indicating that anything situated within the city is included. If so, one **might** have thought **that I** should **include even the fields** that are inside the city. Therefore, **the verse states: “House,”** which excludes a field; it does not resemble a house in any way, since it does not contain any items. This is **the statement of Rabbi Yehuda.**
+**GEMARA The Sages taught:** The verse states: “Then the **house** that is in the walled city shall stand in possession of the one who bought it in perpetuity” (Leviticus 25:30). **I have** derived **only** that this is the *halakha* with regard to **a house; from where** is it derived **to include olive presses, bathhouses, towers, dovecotes, pits, ditches, and caves? The verse states: “That is in the** walled **city,”** indicating that anything situated within the city is included. If so, one **might** have thought **that I** should **include even the fields** that are inside the city. Therefore, **the verse states: “House,”** which excludes a field; it does not resemble a house in any way, since it does not contain any items. This is **the statement of Rabbi Yehuda.**
 
 
 ###### Arakhin 32a:7
@@ -12698,7 +12698,7 @@ The Gemara answers: **That** verse was not stated by Jeremiah in the form of a c
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״עַל שְׂדֵה הָאָרֶץ יֵחָשֵׁב״ — הִקִּישׁוֹ הַכָּתוּב לִשְׂדֵה אֲחוּזָּה, מָה שְׂדֵה אֲחוּזָּה יוֹצֵא בַּיּוֹבֵל וּבְגִרְעוֹן כֶּסֶף, אַף בָּתֵּי הַחֲצֵרִים יוֹצְאִין בַּיּוֹבֵל וּבְגִרְעוֹן כֶּסֶף.
 
 
-**GEMARA** **The Sages taught:** The verse states: “But the houses of the courtyards that have no wall round about them **shall be reckoned with the fields of the country;** they may be redeemed, and they shall go out in the Jubilee” (Leviticus 25:31). **The verse juxtaposed** houses of unwalled courtyards **to an ancestral field: Just as an ancestral field leaves** the possession of the buyer **in the Jubilee** Year **or with** a per annum **deduction** from the **money** of the sale price, **so too, houses of the** unwalled **courtyards leave** the possession of the buyer **in the Jubilee** Year **or with the** per annum **deduction** from the **money** of the sale price.
+**GEMARA The Sages taught:** The verse states: “But the houses of the courtyards that have no wall round about them **shall be reckoned with the fields of the country;** they may be redeemed, and they shall go out in the Jubilee” (Leviticus 25:31). **The verse juxtaposed** houses of unwalled courtyards **to an ancestral field: Just as an ancestral field leaves** the possession of the buyer **in the Jubilee** Year **or with** a per annum **deduction** from the **money** of the sale price, **so too, houses of the** unwalled **courtyards leave** the possession of the buyer **in the Jubilee** Year **or with the** per annum **deduction** from the **money** of the sale price.
 
 
 ###### Arakhin 33a:10
@@ -12844,7 +12844,7 @@ The Gemara notes: **It is taught** in a *baraita* **in accordance with** the opi
 **מַתְנִי׳** וְאֵלּוּ הֵן בָּתֵּי הַחֲצֵרִים — שְׁנֵי חֲצֵרִים שֶׁל שְׁנֵי בָתִּים, אַף עַל פִּי שֶׁמּוּקֶּפֶת חוֹמָה מִימוֹת יְהוֹשֻׁעַ בִּן נוּן, הֲרֵי הֵן כְּבָתֵּי חֲצֵרִים.
 
 
-**MISHNA** **And these are the houses of the** unwalled **courtyards** whose *halakha* was taught in the previous mishna: Any city in which there are **two courtyards** each containing **two houses, although it is surrounded by a wall from the era of Joshua, son of Nun, their** halakhic status **is like that of the houses of** the unwalled **courtyards.**
+**MISHNA And these are the houses of the** unwalled **courtyards** whose *halakha* was taught in the previous mishna: Any city in which there are **two courtyards** each containing **two houses, although it is surrounded by a wall from the era of Joshua, son of Nun, their** halakhic status **is like that of the houses of** the unwalled **courtyards.**
 
 
 ###### Arakhin 33b:2
@@ -12855,7 +12855,7 @@ The Gemara notes: **It is taught** in a *baraita* **in accordance with** the opi
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִמַּשְׁמַע שֶׁנֶּאֱמַר ״בָּתֵּי הַחֲצֵרִים״ אֵינִי יוֹדֵעַ שֶׁאֵין לָהֶם חוֹמָה? מָה תַּלְמוּד לוֹמַר ״אֲשֶׁר אֵין לָהֶם חוֹמָה״? אַף עַל פִּי שֶׁיֵּשׁ לָהֶם חוֹמָה כְּמִי שֶׁאֵין לָהֶם חוֹמָה. וְכַמָּה? בָּתִּים — שְׁנַיִם, חֲצֵירוֹת — שְׁנַיִם, שְׁתֵּי חֲצֵירוֹת שֶׁל שְׁנֵי בָתִּים.
 
 
-**GEMARA** **The Sages taught: By inference from** that **which is stated: “The houses of the courtyards”** (Leviticus 25:31), **do I not know that they have no wall** around them? If so, **what** is the meaning when **the verse states: “Which have no wall”?** It means that there are certain places that **even though they have a wall,** they are considered **like** places **that do not have a wall. And how many,** i.e., what is considered such a place? The term **“houses”** indicates a minimum of **two,** and the term **“courtyards”** likewise indicates a minimum of **two.** Therefore, if a city has only **two courtyards** each containing **two houses,** its houses are considered like the houses of the unwalled courtyards.
+**GEMARA The Sages taught: By inference from** that **which is stated: “The houses of the courtyards”** (Leviticus 25:31), **do I not know that they have no wall** around them? If so, **what** is the meaning when **the verse states: “Which have no wall”?** It means that there are certain places that **even though they have a wall,** they are considered **like** places **that do not have a wall. And how many,** i.e., what is considered such a place? The term **“houses”** indicates a minimum of **two,** and the term **“courtyards”** likewise indicates a minimum of **two.** Therefore, if a city has only **two courtyards** each containing **two houses,** its houses are considered like the houses of the unwalled courtyards.
 
 
 ###### Arakhin 33b:3
@@ -12877,7 +12877,7 @@ The Gemara objects: **But** you can **say** that the phrase: Houses of the court
 **מַתְנִי׳** יִשְׂרָאֵל שֶׁיָּרַשׁ אֲבִי אִמּוֹ לֵוִי — אֵינוֹ גּוֹאֵל כַּסֵּדֶר הַזֶּה. וְכֵן לֵוִי שֶׁיָּרַשׁ אֶת אֲבִי אִמּוֹ יִשְׂרָאֵל — אֵינוֹ גּוֹאֵל כַּסֵּדֶר הַזֶּה.
 
 
-**MISHNA** **An Israelite who inherited** a house in a walled city from **his mother’s father** who was **a Levite does not redeem** the house **in accordance with this procedure** delineated in the previous *mishnayot*; rather, if he sold the inherited house, he may redeem it always, like a Levite. **And likewise, a Levite who inherited** a house in a walled city from **his mother’s father** who was **an Israelite does not redeem** the house **in accordance with this procedure** delineated in the previous *mishnayot*.
+**MISHNA An Israelite who inherited** a house in a walled city from **his mother’s father** who was **a Levite does not redeem** the house **in accordance with this procedure** delineated in the previous *mishnayot*; rather, if he sold the inherited house, he may redeem it always, like a Levite. **And likewise, a Levite who inherited** a house in a walled city from **his mother’s father** who was **an Israelite does not redeem** the house **in accordance with this procedure** delineated in the previous *mishnayot*.
 
 
 ###### Arakhin 33b:5

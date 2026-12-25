@@ -233,7 +233,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/1:3:12](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/1:3:12)
 
 
-**תניא**בתורת כהנים והנה כהה יכול משהו מארבע מראות תלמוד לומר הנגע אי הנגע יכול במראיו תלמוד לומר והנה כהה הנגע הא כיצד כהה מן הכהה ולא למטה מארבע מראות והנה כהה שאם העז וכהה כאילו לא העז הנגע שאם כהה והעז כאילו לא כהה לא פשה שאם פשה וכבס כאילו לא פשה הנגע שאם כבס ופשה כאילו לא כבס אם נאמר בשבוע ראשון למה נאמר בשבוע שני מפני שבגדים עומד בראשון מסגיר ובשני שורף ובאדם עומד בראשון מסגיר ובשני פוטר צריך לומר בשבוע ראשון וצריך לומר בשבוע שני וטהרו הכהן מספחת היא אע"פ שלא נשתנה מראה יכול אע"פ שהלכה לה וחזרה ת"ל היא מה יעשה ר' יהודה אומר תראה כתחלה וחכמים מטהרין. פי' יכול משהו מד' מראות כלומר דאין מטהר אלא א"כ הוא למטה מארבע מראות. ת"ל הנגע דמשמע שאע"פ שיש בו עדיין מראה נגע אפ"ה טהור. אי הנגע יכול במראיו שעומד במראה הראשון אם שלג שלג ואם סיד סיד אבל נשתנה מזה לזה כנגע אחר דמי ומסגירו כתחלה ת"ל (ויקרא י״ג:ו׳) והנה כהה הא כיצד כהה מן כהה דאפי' ירד מן שלג לקרום מטהרו ואין נחשב כנגע אחר אע"ג דמתתאי משלג טובא. ולא למטה מד' מראות דאע"פ שעודנו עומד במראות נגעים מטהרו. שאם העז מלשון עזה כשלג. וכהה. כקרום:
+**תניא** בתורת כהנים והנה כהה יכול משהו מארבע מראות תלמוד לומר הנגע אי הנגע יכול במראיו תלמוד לומר והנה כהה הנגע הא כיצד כהה מן הכהה ולא למטה מארבע מראות והנה כהה שאם העז וכהה כאילו לא העז הנגע שאם כהה והעז כאילו לא כהה לא פשה שאם פשה וכבס כאילו לא פשה הנגע שאם כבס ופשה כאילו לא כבס אם נאמר בשבוע ראשון למה נאמר בשבוע שני מפני שבגדים עומד בראשון מסגיר ובשני שורף ובאדם עומד בראשון מסגיר ובשני פוטר צריך לומר בשבוע ראשון וצריך לומר בשבוע שני וטהרו הכהן מספחת היא אע"פ שלא נשתנה מראה יכול אע"פ שהלכה לה וחזרה ת"ל היא מה יעשה ר' יהודה אומר תראה כתחלה וחכמים מטהרין. פי' יכול משהו מד' מראות כלומר דאין מטהר אלא א"כ הוא למטה מארבע מראות. ת"ל הנגע דמשמע שאע"פ שיש בו עדיין מראה נגע אפ"ה טהור. אי הנגע יכול במראיו שעומד במראה הראשון אם שלג שלג ואם סיד סיד אבל נשתנה מזה לזה כנגע אחר דמי ומסגירו כתחלה ת"ל (ויקרא י״ג:ו׳) והנה כהה הא כיצד כהה מן כהה דאפי' ירד מן שלג לקרום מטהרו ואין נחשב כנגע אחר אע"ג דמתתאי משלג טובא. ולא למטה מד' מראות דאע"פ שעודנו עומד במראות נגעים מטהרו. שאם העז מלשון עזה כשלג. וכהה. כקרום:
 
 
 ###### Rash MiShantz on Mishnah Negaim 1:3:13
@@ -520,7 +520,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/2:1:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/2:1:6)
 
 
-**להקל.**כדתנן (לקמן פ"ה מ"ד)[כל] ספק נגעים בתחלה טהור והכא נמי מקילינן וטעמא דרבי יהודה מפרש בתורת כהנים כתוב אחד אומר (ויקרא י״ג:ב׳) בעור בשרו וכתוב אחד אומר (שם) בעור הבשר מצינו מראות נגעים להקל אבל לא להחמיר [כיצד] יראה גרמני כבשרו להקל נמצאת מקיים בעור בשרו את הכושי כבינוני להקל נמצאת מקיים בעור הבשר:
+**להקל.** כדתנן (לקמן פ"ה מ"ד)[כל] ספק נגעים בתחלה טהור והכא נמי מקילינן וטעמא דרבי יהודה מפרש בתורת כהנים כתוב אחד אומר (ויקרא י״ג:ב׳) בעור בשרו וכתוב אחד אומר (שם) בעור הבשר מצינו מראות נגעים להקל אבל לא להחמיר [כיצד] יראה גרמני כבשרו להקל נמצאת מקיים בעור בשרו את הכושי כבינוני להקל נמצאת מקיים בעור הבשר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 2:1:7
@@ -682,7 +682,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:1:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:1:3)
 
 
-**תניא**בתוספתא [ספ"א] כהן שטימא את הטהור וטיהר את הטמא ונזקק לו בסוף שבוע אע"פ שטימא את הטמא וטיהר את הטהור לא עשה ולא כלום לענין טומאה הוא אומר טמא הוא וטמאו הכהן לענין טהרה הוא אומר טהור הוא וטהרו הכהן וזה אחד מן הדברים שעליהן עלה הלל מבבל. פי' שהוצרכו לו בני בתירא כדאשכחן בפסחים (דף סו.):
+**תניא** בתוספתא [ספ"א] כהן שטימא את הטהור וטיהר את הטמא ונזקק לו בסוף שבוע אע"פ שטימא את הטמא וטיהר את הטהור לא עשה ולא כלום לענין טומאה הוא אומר טמא הוא וטמאו הכהן לענין טהרה הוא אומר טהור הוא וטהרו הכהן וזה אחד מן הדברים שעליהן עלה הלל מבבל. פי' שהוצרכו לו בני בתירא כדאשכחן בפסחים (דף סו.):
 
 
 ###### Rash MiShantz on Mishnah Negaim 3:1:4
@@ -778,7 +778,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:1:15](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:1:15)
 
 
-**תניא**בתוספתא [פ"א] לעולם אין הכהן רשאי לטמאו עד שיהו עיניו בו ובעור הבשר שחוצה לו עודהו מסגירו או פוטרו נולד בו נגע אחר הרי זה נזקק ואם משהסגירו נולד בו נגע אחר אינו נזקק לו לטומאה ולטהרה אלא עד סוף שבוע:
+**תניא** בתוספתא [פ"א] לעולם אין הכהן רשאי לטמאו עד שיהו עיניו בו ובעור הבשר שחוצה לו עודהו מסגירו או פוטרו נולד בו נגע אחר הרי זה נזקק ואם משהסגירו נולד בו נגע אחר אינו נזקק לו לטומאה ולטהרה אלא עד סוף שבוע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 3:1:16
@@ -816,7 +816,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:3:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:3:2)
 
 
-**בתחלה.**היינו בלא הסגר כשהובא אל הכהן בתחלה מטמא בשער לבן או במחיה אבל לא בפסיון עד סוף שבוע ראשון או סוף שבוע שני כדפרישית בריש מכילתין:
+**בתחלה.** היינו בלא הסגר כשהובא אל הכהן בתחלה מטמא בשער לבן או במחיה אבל לא בפסיון עד סוף שבוע ראשון או סוף שבוע שני כדפרישית בריש מכילתין:
 
 
 ###### Rash MiShantz on Mishnah Negaim 3:3:3
@@ -840,7 +840,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:3:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/3:3:5)
 
 
-**תניא**בתורת כהנים וכבס בגדיו וטהר (ויקרא י״ג:ו׳) יכול הרי הוא מסולק ת"ל (שם) אם פשה טמא אין לי אלא במראה מנין שלא במראה ת"ל (שם) אם פשה תפשה. פי' במראה שהנגע שלג והפסיון שלג. שלא במראה שהנגע שלג והפסיון סיד או קרום:
+**תניא** בתורת כהנים וכבס בגדיו וטהר (ויקרא י״ג:ו׳) יכול הרי הוא מסולק ת"ל (שם) אם פשה טמא אין לי אלא במראה מנין שלא במראה ת"ל (שם) אם פשה תפשה. פי' במראה שהנגע שלג והפסיון שלג. שלא במראה שהנגע שלג והפסיון סיד או קרום:
 
 
 
@@ -1059,7 +1059,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/4:3:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/4:3:1)
 
 
-**במכונס.**ב' שערות במקום אחד בנגע:
+**במכונס.** ב' שערות במקום אחד בנגע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 4:3:2
@@ -1075,7 +1075,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/4:3:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/4:3:3)
 
 
-**מבוצר.**שני שערות באמצע הנגע כמבצר באמצע העיר:
+**מבוצר.** שני שערות באמצע הנגע כמבצר באמצע העיר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 4:3:4
@@ -1190,7 +1190,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/4:4:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/4:4:5)
 
 
-**עוד**תניא בתורת כהנים ושערה לא הפך לבן והסגיר (ויקרא י״ג:ד׳) הא אם יש בה שער שחור אינו ממעטה שאלו תלמידיו את ר' יוסי בהרת ובה שער שחור חיישינן שמא מיעט מקומה את הבהרת מכגריס אמר להן ובה שער לבן חיישינן שמא מיעט מקומה את הבהרת מכגריס אמרו לו לא אם אמרת בשער לבן שסימן טומאה תאמר בשער שחור שאינו סימן טומאה אמר להן הרי שיש בהן שש שערות לבנות כלום הן סימני טומאה אלא שנים חוששין אנו על המותר שמא מיעט מקומן את הבהרת מכגריס אמרו לו לא אם אמרת בשער לבן שהוא מין טומאה תאמר בשער שחור שאינו מין טומאה אמר להן אף שער שחור הופך והוא מין טומאה ואומר ושערה לא הפך לבן והסגיר אם יש בה שער שחור אינו ממעטה. פירוש דמשמע אע"פ שעדיין שחור הוא והסגיר והכין איתא בתוספתא כהאי לישנא לא פחות ולא יותר:
+**עוד** תניא בתורת כהנים ושערה לא הפך לבן והסגיר (ויקרא י״ג:ד׳) הא אם יש בה שער שחור אינו ממעטה שאלו תלמידיו את ר' יוסי בהרת ובה שער שחור חיישינן שמא מיעט מקומה את הבהרת מכגריס אמר להן ובה שער לבן חיישינן שמא מיעט מקומה את הבהרת מכגריס אמרו לו לא אם אמרת בשער לבן שסימן טומאה תאמר בשער שחור שאינו סימן טומאה אמר להן הרי שיש בהן שש שערות לבנות כלום הן סימני טומאה אלא שנים חוששין אנו על המותר שמא מיעט מקומן את הבהרת מכגריס אמרו לו לא אם אמרת בשער לבן שהוא מין טומאה תאמר בשער שחור שאינו מין טומאה אמר להן אף שער שחור הופך והוא מין טומאה ואומר ושערה לא הפך לבן והסגיר אם יש בה שער שחור אינו ממעטה. פירוש דמשמע אע"פ שעדיין שחור הוא והסגיר והכין איתא בתוספתא כהאי לישנא לא פחות ולא יותר:
 
 
 
@@ -1739,7 +1739,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:1:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:1:1)
 
 
-**הקלקי.**שם מקום כדתנן במס' מעשרות (פ"ה מ"ח) גריסין הקילקין ועדשים המצריות:
+**הקלקי.** שם מקום כדתנן במס' מעשרות (פ"ה מ"ח) גריסין הקילקין ועדשים המצריות:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:1:2
@@ -1903,7 +1903,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:5:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:5:5)
 
 
-**נתמעטה.**המחיה שפשתה הבהרת עליה:
+**נתמעטה.** המחיה שפשתה הבהרת עליה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:5:6
@@ -2045,7 +2045,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:7:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:7:3)
 
 
-**היבלות.**כמו חתיכת יבלתו דפרק אלו דברים בפסחים (דף סה.) והיא יבלת דקרא דכתיב (ויקרא כ״ב:כ״ב) או חרוץ או יבלת פורו"ש בלע"ז:
+**היבלות.** כמו חתיכת יבלתו דפרק אלו דברים בפסחים (דף סה.) והיא יבלת דקרא דכתיב (ויקרא כ״ב:כ״ב) או חרוץ או יבלת פורו"ש בלע"ז:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:7:4
@@ -2053,7 +2053,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:7:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:7:4)
 
 
-**והדלדולים.**יש אומרים תלתולים כמו תל בשר ונתדלדל למטה:
+**והדלדולים.** יש אומרים תלתולים כמו תל בשר ונתדלדל למטה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:7:5
@@ -2096,7 +2096,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:8:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:8:3)
 
 
-**הקמטים.**שבשאר הגוף:
+**הקמטים.** שבשאר הגוף:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:8:4
@@ -2136,7 +2136,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:8:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:8:8)
 
 
-**והצפורן.**אין זה עור הבשר:
+**והצפורן.** אין זה עור הבשר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:8:9
@@ -2224,7 +2224,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:8:19](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/6:8:19)
 
 
-**הרי**אלו מיטמאין בנגעים בד' מראות וה"ה דהוה ליה למיתני נתפשטו הקמטים כדתניא בתוספתא (שם) הקמט שנתפשט הרי הוא כעור הבשר לכל דבר ותנן לקמן רפ"ז בקמט ונתגלה:
+**הרי** אלו מיטמאין בנגעים בד' מראות וה"ה דהוה ליה למיתני נתפשטו הקמטים כדתניא בתוספתא (שם) הקמט שנתפשט הרי הוא כעור הבשר לכל דבר ותנן לקמן רפ"ז בקמט ונתגלה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 6:8:20
@@ -2310,7 +2310,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:1:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:1:2)
 
 
-**ובמורדים.**כלומר בשחין ומכוה המורדים:
+**ובמורדים.** כלומר בשחין ומכוה המורדים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 7:1:3
@@ -2326,7 +2326,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:1:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:1:4)
 
 
-**וחיו.**שנתרפאו יפה:
+**וחיו.** שנתרפאו יפה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 7:1:5
@@ -2388,7 +2388,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:3:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:3:1)
 
 
-**בהרת.**מהשתא איירי בבהרות טמאות:
+**בהרת.** מהשתא איירי בבהרות טמאות:
 
 
 ###### Rash MiShantz on Mishnah Negaim 7:3:2
@@ -2404,7 +2404,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:3:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:3:3)
 
 
-**בתחלה.**כלומר יסגיר וכן בשבוע ראשון אם נולד בה כלום יסגיר:
+**בתחלה.** כלומר יסגיר וכן בשבוע ראשון אם נולד בה כלום יסגיר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 7:3:4
@@ -2428,7 +2428,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:3:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:3:6)
 
 
-**ופוטרו.**כלומר או פוטרו כגון בסוף שבוע שני ואפילו לאחר הפטור אם נולדו סימני טומאה יחליט:
+**ופוטרו.** כלומר או פוטרו כגון בסוף שבוע שני ואפילו לאחר הפטור אם נולדו סימני טומאה יחליט:
 
 
 ###### Rash MiShantz on Mishnah Negaim 7:3:7
@@ -2471,7 +2471,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:4:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/7:4:4)
 
 
-**ולטהרה.**כלומר מה שאמרנו לענין טומאה אבל לענין טהרה מה דינו:
+**ולטהרה.** כלומר מה שאמרנו לענין טומאה אבל לענין טהרה מה דינו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 7:4:5
@@ -2640,7 +2640,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/8:1:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/8:1:5)
 
 
-**תניא**בת"כ (שם) וטהר את הנגע כולו הפך לבן טהור מה ת"ל שיכול אין לי פריחה מטהרת אלא אחר חלוט מחיה בתחלה מניין בסוף שבוע ראשון ובסוף שבוע שני אחר הפטור ואחר הקלט. שער לבן בתחלה בסוף שבוע ראשון ובסוף שבוע שני אחר הפטור ואחר חלוט. הפסיון בסוף שבוע ראשון ובסוף שבוע שני אחר הפטור ופריחת הבגד ת"ל וטהר את הנגע טהור לרבות את כולן:
+**תניא** בת"כ (שם) וטהר את הנגע כולו הפך לבן טהור מה ת"ל שיכול אין לי פריחה מטהרת אלא אחר חלוט מחיה בתחלה מניין בסוף שבוע ראשון ובסוף שבוע שני אחר הפטור ואחר הקלט. שער לבן בתחלה בסוף שבוע ראשון ובסוף שבוע שני אחר הפטור ואחר חלוט. הפסיון בסוף שבוע ראשון ובסוף שבוע שני אחר הפטור ופריחת הבגד ת"ל וטהר את הנגע טהור לרבות את כולן:
 
 
 ###### Rash MiShantz on Mishnah Negaim 8:1:6
@@ -2952,7 +2952,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/8:9:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/8:9:4)
 
 
-**בכלו.**כלומר בכל ראשי אברים:
+**בכלו.** כלומר בכל ראשי אברים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 8:9:5
@@ -3009,7 +3009,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/9:1:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/9:1:2)
 
 
-**גפת.**פסולת של זיתים וחם מחמת עצמו:
+**גפת.** פסולת של זיתים וחם מחמת עצמו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 9:1:3
@@ -3017,7 +3017,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/9:1:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/9:1:3)
 
 
-**רמץ.**אפר כירה וחם מחמת האור:
+**רמץ.** אפר כירה וחם מחמת האור:
 
 
 
@@ -3117,7 +3117,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:1:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:1:2)
 
 
-**קצר.**משאר כל השער אי נמי קצר משיעור דתנן גבי שער לבן בפרק בא סימן (נדה דף נב:) וקצת משמע כן בתוספתא:
+**קצר.** משאר כל השער אי נמי קצר משיעור דתנן גבי שער לבן בפרק בא סימן (נדה דף נב:) וקצת משמע כן בתוספתא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:1:3
@@ -3144,7 +3144,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:1)
 
 
-**מכונס.**שתי שערות במקום אחד:
+**מכונס.** שתי שערות במקום אחד:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:2:2
@@ -3152,7 +3152,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:2)
 
 
-**מפוזר.**אחת במזרח ואחת במערב:
+**מפוזר.** אחת במזרח ואחת במערב:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:2:3
@@ -3160,7 +3160,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:3)
 
 
-**מבוצר.**שהנתק ט' עדשות והשער באמצע זהו לשון מבוצר כדפרישית לעיל בריש פ"ד:
+**מבוצר.** שהנתק ט' עדשות והשער באמצע זהו לשון מבוצר כדפרישית לעיל בריש פ"ד:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:2:4
@@ -3168,7 +3168,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:2:4)
 
 
-**הפוך.**שהנתק קדם לשער צהוב:
+**הפוך.** שהנתק קדם לשער צהוב:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:2:5
@@ -3211,7 +3211,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:3:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:3:3)
 
 
-**והמשואר.**שקדמו שתי שערות שחורות הללו לנתק דכשניתק שער ראשו או זקנו כגריס נשארו מהן שתים בתוך הנתק ואם הם מבוצרות באמצע הנתק מצילות אבל עומדות מן הצד אינם מצילות אלא א"כ רחוקות מסוף הנתק המוקף שערות כשיעור מקום ב' שערות ולשערות המקיפות את הנתק קמה קרי להו וכששערות הללו רחוקות מקום שתי שערות מן הקמה היינו נמי מבוצר וכי האי גוונא נמי אמרינן גבי מחיה כדפרישית לעיל בפרק רביעי דכי האי גוונא מבוצר מיקרי:
+**והמשואר.** שקדמו שתי שערות שחורות הללו לנתק דכשניתק שער ראשו או זקנו כגריס נשארו מהן שתים בתוך הנתק ואם הם מבוצרות באמצע הנתק מצילות אבל עומדות מן הצד אינם מצילות אלא א"כ רחוקות מסוף הנתק המוקף שערות כשיעור מקום ב' שערות ולשערות המקיפות את הנתק קמה קרי להו וכששערות הללו רחוקות מקום שתי שערות מן הקמה היינו נמי מבוצר וכי האי גוונא נמי אמרינן גבי מחיה כדפרישית לעיל בפרק רביעי דכי האי גוונא מבוצר מיקרי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:3:4
@@ -3490,7 +3490,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:8:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:8:8)
 
 
-**טמא.**אף על פי שנטהר הנתק כשפטרו ושמא בהא מודה ר' יהודה בן נקוסא כיון דעדיין לא בא לידי החלט:
+**טמא.** אף על פי שנטהר הנתק כשפטרו ושמא בהא מודה ר' יהודה בן נקוסא כיון דעדיין לא בא לידי החלט:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:8:9
@@ -3712,7 +3712,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:10:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/10:10:4)
 
 
-**נשם.**סם שהאוכלו אין מגדל שער ובמקום שסך בו אין מגדל שער:
+**נשם.** סם שהאוכלו אין מגדל שער ובמקום שסך בו אין מגדל שער:
 
 
 ###### Rash MiShantz on Mishnah Negaim 10:10:5
@@ -3849,7 +3849,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:2:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:2:1)
 
 
-**שטרפן.**שעירבן ועשה מהן בגד וצמר רחלים מתבטל ברוב. ותניא בת"כ והבגד (שם) יכול השיראין והכלך והסריקין וצמר גפן וצמר גמלי' וצמר ארנבי' והנוצה של עזים ת"ל (שם) בבגד צמר או בבגד פשתי' דאין קרוי צמר סתם אלא צמר רחלי' אבל דגמלי' ודארנבי' צמר סתמא לא איקרו:
+**שטרפן.** שעירבן ועשה מהן בגד וצמר רחלים מתבטל ברוב. ותניא בת"כ והבגד (שם) יכול השיראין והכלך והסריקין וצמר גפן וצמר גמלי' וצמר ארנבי' והנוצה של עזים ת"ל (שם) בבגד צמר או בבגד פשתי' דאין קרוי צמר סתם אלא צמר רחלי' אבל דגמלי' ודארנבי' צמר סתמא לא איקרו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:2:2
@@ -3876,7 +3876,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:3:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:3:1)
 
 
-**הצבועים.**אפי' בידי שמים ובת"כ יליף טעמייהו מקראי:
+**הצבועים.** אפי' בידי שמים ובת"כ יליף טעמייהו מקראי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:3:2
@@ -3908,7 +3908,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:3:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:3:5)
 
 
-**תניא**בתורת כהנים יכול יהו מטמאין בין צבועים בין שאינן צבועים ת"ל בבגד צמר או בבגד פשתים מה פשתן כברייתו אף צמר כברייתו אוציא את הצבוע בידי אדם ולא אוציא את הצבוע בידי שמים ת"ל לפשתים ולצמר מה פשתים לבנה אף צמר לבן:
+**תניא** בתורת כהנים יכול יהו מטמאין בין צבועים בין שאינן צבועים ת"ל בבגד צמר או בבגד פשתים מה פשתן כברייתו אף צמר כברייתו אוציא את הצבוע בידי אדם ולא אוציא את הצבוע בידי שמים ת"ל לפשתים ולצמר מה פשתים לבנה אף צמר לבן:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:3:6
@@ -4149,7 +4149,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:6:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:6:7)
 
 
-**ישרף.**המוסגר כ"מ שהוא כאילו היתה חתיכה זו מחוברת בו:
+**ישרף.** המוסגר כ"מ שהוא כאילו היתה חתיכה זו מחוברת בו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:6:8
@@ -4157,7 +4157,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:6:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:6:8)
 
 
-**והמטלית.**דהיינו חתיכה:
+**והמטלית.** דהיינו חתיכה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:6:9
@@ -4200,7 +4200,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:7:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:7:1)
 
 
-**קייטא.**בגד של צמר או של פשתים:
+**קייטא.** בגד של צמר או של פשתים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:7:2
@@ -4280,7 +4280,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:7:11](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:7:11)
 
 
-**החוזר.**כגון שכהה בשני דקורעו ושורף מה שקרע וכתיב ואם תראה עוד בבגד היינו החוזר דשיעורו כגריס:
+**החוזר.** כגון שכהה בשני דקורעו ושורף מה שקרע וכתיב ואם תראה עוד בבגד היינו החוזר דשיעורו כגריס:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:7:12
@@ -4379,7 +4379,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:8:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:8:2)
 
 
-**משישלק.**יש אומרים משישלה בה"א. שיהו שולין אותו מן היורה ששולקין אותו ללבנו:
+**משישלק.** יש אומרים משישלה בה"א. שיהו שולין אותו מן היורה ששולקין אותו ללבנו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:8:3
@@ -4395,7 +4395,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:8:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:8:4)
 
 
-**משיתלבנו.**נותנים היו החוטין של פשתן לתוך התנור כדי שיהבהבו ויתלבנו כדתנן בפ"ק דשבת (דף יז.):
+**משיתלבנו.** נותנים היו החוטין של פשתן לתוך התנור כדי שיהבהבו ויתלבנו כדתנן בפ"ק דשבת (דף יז.):
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:8:5
@@ -4403,7 +4403,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:8:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:8:5)
 
 
-**בפקעת.**כשהנשים טוות בכוש יש להן עץ שמסבבו' המטווה מן הכוש לתוכו והוא נקרא פקעת:
+**בפקעת.** כשהנשים טוות בכוש יש להן עץ שמסבבו' המטווה מן הכוש לתוכו והוא נקרא פקעת:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:8:6
@@ -4510,7 +4510,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:9:10](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:9:10)
 
 
-**פצעו.**כלומר שלא נחתך לגמרי לשנים אלא עודנו מחובר כבשעת האריגה אבל פצעו שנחלק לב' ואחר כך תפרו וחברו אין מצטרפין והשתא אי ר' נחמיה לפרושי קאתי ולא פליגי איך יתכן הא אמרן גבי טולה מן המוסגר לטהור שהמטלית תשמש את הבגד השני בסימנים אע"פ שאותו מטלית בא ממקום אחר ונתחבר ואי רבי נחמיה מפלג פליג ניחא דהיינו כרבנן ומתני' דקתני שני דפי חלוק אין מצטרפין לא פליגי דדילמא הני מילי בשלא נתחברו יפה ואין לפרש שני דפי חלוק כעין חלוקים שלנו שסמוך לאבנט מחוברין ומלמטה נחלקים לשנים דמכל מקום כשנראה נגע באחד מהן אמאי השני טהור הלא הכל חלוק אחד הוא:
+**פצעו.** כלומר שלא נחתך לגמרי לשנים אלא עודנו מחובר כבשעת האריגה אבל פצעו שנחלק לב' ואחר כך תפרו וחברו אין מצטרפין והשתא אי ר' נחמיה לפרושי קאתי ולא פליגי איך יתכן הא אמרן גבי טולה מן המוסגר לטהור שהמטלית תשמש את הבגד השני בסימנים אע"פ שאותו מטלית בא ממקום אחר ונתחבר ואי רבי נחמיה מפלג פליג ניחא דהיינו כרבנן ומתני' דקתני שני דפי חלוק אין מצטרפין לא פליגי דדילמא הני מילי בשלא נתחברו יפה ואין לפרש שני דפי חלוק כעין חלוקים שלנו שסמוך לאבנט מחוברין ומלמטה נחלקים לשנים דמכל מקום כשנראה נגע באחד מהן אמאי השני טהור הלא הכל חלוק אחד הוא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:9:11
@@ -4644,7 +4644,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:11:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:11:5)
 
 
-**גלגלון.**צלצול קטן מצמר או מפשתים:
+**גלגלון.** צלצול קטן מצמר או מפשתים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:11:6
@@ -4660,7 +4660,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:11:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:11:7)
 
 
-**סגוס.**בגד של צמר:
+**סגוס.** בגד של צמר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:11:8
@@ -4676,7 +4676,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:11:9](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/11:11:9)
 
 
-**תורמל.**הוא תרמילו הנזכר בש"ס שלנו וחמת ותורמל כלים של עור וקושרין אותן ונכפל העור במקום הקשר ואין הנגע שבכפליו נראה אלא א"כ מתפשט העור ולהכי קתני נראין כדרכן ואין פושטו אלא מה שיכול לראות כמו שהוא יראה:
+**תורמל.** הוא תרמילו הנזכר בש"ס שלנו וחמת ותורמל כלים של עור וקושרין אותן ונכפל העור במקום הקשר ואין הנגע שבכפליו נראה אלא א"כ מתפשט העור ולהכי קתני נראין כדרכן ואין פושטו אלא מה שיכול לראות כמו שהוא יראה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 11:11:10
@@ -4805,7 +4805,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:1:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:1:5)
 
 
-**טוריגון.**בת שלש זויות והוא הדין בת שתי זויות ובת חמש זויות:
+**טוריגון.** בת שלש זויות והוא הדין בת שתי זויות ובת חמש זויות:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:1:6
@@ -4821,7 +4821,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:1:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:1:7)
 
 
-**ובאסקריא.**הוא תורן של ספינה כדמפרש בפרק המוכר את הספינה (בבא בתרא דף עג.) ויש אומרים אסדה:
+**ובאסקריא.** הוא תורן של ספינה כדמפרש בפרק המוכר את הספינה (בבא בתרא דף עג.) ויש אומרים אסדה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:1:8
@@ -4942,7 +4942,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:4:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:4:4)
 
 
-**פצים.**לשון סדק וקרע. כדכתיב (תהילים ס׳:ד׳) הרעשתה ארץ פצמתה וכתיב (ירמיהו כ״ב:י״ד) וקרע לו חלוני תרגום ופצים ליה כוין כשקורעין בכותל לעשות פתח משוין הבניין משני צדדין והשווי נקרא פצים ושיעור האבנים אין מפורש במתניתין אבל בתוספתא קאמר רבי שמעון בן אלעזר משאוי שנים:
+**פצים.** לשון סדק וקרע. כדכתיב (תהילים ס׳:ד׳) הרעשתה ארץ פצמתה וכתיב (ירמיהו כ״ב:י״ד) וקרע לו חלוני תרגום ופצים ליה כוין כשקורעין בכותל לעשות פתח משוין הבניין משני צדדין והשווי נקרא פצים ושיעור האבנים אין מפורש במתניתין אבל בתוספתא קאמר רבי שמעון בן אלעזר משאוי שנים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:4:5
@@ -4950,7 +4950,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:4:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:4:5)
 
 
-**אבוס.**של בהמה. מחיצה. של חצירות גנות ופרדסים ובת"כ דרשינן בקירות הבית (ויקרא י״ד:ל״ז) ולא בקירות האיבוס ולא בקירות היציע ולא בקירות המחיצה ולא בקירות המגורה כלומר מגורה מלאה פירות:
+**אבוס.** של בהמה. מחיצה. של חצירות גנות ופרדסים ובת"כ דרשינן בקירות הבית (ויקרא י״ד:ל״ז) ולא בקירות האיבוס ולא בקירות היציע ולא בקירות המחיצה ולא בקירות המגורה כלומר מגורה מלאה פירות:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:4:6
@@ -4966,7 +4966,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:4:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:4:7)
 
 
-**תניא**בתוספתא [שם] היציע והאיבוס והמגורה אינן מיטמאין בנגעים ואין מצטרפין עם הנגע ואין הנגע פושה לתוכן וכשהוא נותץ את הבית אין ניתצין עמו העצים והאבני' והעפר מיטמאין בנגעים ומצטרפין עם הנגע והנגע פושה לתוכן וכשהוא נותץ את הבית ניתצין עמו. פי' אין מצטרפין כגון מגורה שבתוך הבית סמוכה לכותל הבית נגע כגריס בכותל חציו כנגד המגורה וחציו כנגד הבית. ואין הנגע פושה לתוכה דנגע ופסיון צריך שיהא הכל כנגד הבית. העצים והאבנים והעפר של בית דאם כגריס נגע על שלשתן מצטרפין. ניתצין עמו דאי כוליה נגע בחד השאר טעונין נתיצה כמוהו:
+**תניא** בתוספתא [שם] היציע והאיבוס והמגורה אינן מיטמאין בנגעים ואין מצטרפין עם הנגע ואין הנגע פושה לתוכן וכשהוא נותץ את הבית אין ניתצין עמו העצים והאבני' והעפר מיטמאין בנגעים ומצטרפין עם הנגע והנגע פושה לתוכן וכשהוא נותץ את הבית ניתצין עמו. פי' אין מצטרפין כגון מגורה שבתוך הבית סמוכה לכותל הבית נגע כגריס בכותל חציו כנגד המגורה וחציו כנגד הבית. ואין הנגע פושה לתוכה דנגע ופסיון צריך שיהא הכל כנגד הבית. העצים והאבנים והעפר של בית דאם כגריס נגע על שלשתן מצטרפין. ניתצין עמו דאי כוליה נגע בחד השאר טעונין נתיצה כמוהו:
 
 
 
@@ -4977,7 +4977,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:5:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:5:1)
 
 
-**לא**יגזור. מלשון גזירות בית דין דתנן בפרק ואלו מגלחים (מועד קטן דף יח:) שהם פסקי דינין וכאן נמי לא יפסוק לומר בלשון נגע ודאי אלא בלשון ספק ובת"כ דריש לה מדכתיב כנגע ולא כתיב נגע:
+**לא** יגזור. מלשון גזירות בית דין דתנן בפרק ואלו מגלחים (מועד קטן דף יח:) שהם פסקי דינין וכאן נמי לא יפסוק לומר בלשון נגע ודאי אלא בלשון ספק ובת"כ דריש לה מדכתיב כנגע ולא כתיב נגע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:5:2
@@ -5009,7 +5009,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:5:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:5:5)
 
 
-**פכו.**מלשון פכים קטנים (חולין דף צא.):
+**פכו.** מלשון פכים קטנים (חולין דף צא.):
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:5:6
@@ -5017,7 +5017,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:5:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:5:6)
 
 
-**תפיו.**מקום שאופה בו פתו ומבשל בו קדרתו כגון תנור וכיריים וכופח כי ההיא דפ' כיצד מברכין (ברכות דף לט.) דיתיב אבי תפי ועביד תוך תוך ובריש המוציא יין *(דף עז.) משום דדייר אבי טפי וכל הני כלי חרס הן:
+**תפיו.** מקום שאופה בו פתו ומבשל בו קדרתו כגון תנור וכיריים וכופח כי ההיא דפ' כיצד מברכין (ברכות דף לט.) דיתיב אבי תפי ועביד תוך תוך ובריש המוציא יין *(דף עז.) משום דדייר אבי טפי וכל הני כלי חרס הן:
 
 
 
@@ -5036,7 +5036,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:2)
 
 
-**וצוה**הכהן. כל הני קראי דמייתי דריש להו בת"כ:
+**וצוה** הכהן. כל הני קראי דמייתי דריש להו בת"כ:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:3
@@ -5076,7 +5076,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:7)
 
 
-**חולצין.**וחלצו את האבנים:
+**חולצין.** וחלצו את האבנים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:8
@@ -5084,7 +5084,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:8)
 
 
-**קוצעין.**ואת הבית יקציע:
+**קוצעין.** ואת הבית יקציע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:9
@@ -5100,7 +5100,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:10](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:10)
 
 
-**חלץ**לשון יחיד:
+**חלץ** לשון יחיד:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:11
@@ -5108,7 +5108,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:11](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:11)
 
 
-**יקיים**בהם מצות חליצה ואין צריך לחלוץ אלא ב':
+**יקיים** בהם מצות חליצה ואין צריך לחלוץ אלא ב':
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:12
@@ -5124,7 +5124,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:13](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:13)
 
 
-**קרמידין.**רעפים בלשון לע"ז קרמידו כעין לבנים מעשה יוצר:
+**קרמידין.** רעפים בלשון לע"ז קרמידו כעין לבנים מעשה יוצר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:14
@@ -5140,7 +5140,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:15](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:15)
 
 
-**שיהא**מקומו טמא. כדתניא בתוספתא שאין שם מקום טמא מקומו טמא כלומר דאם היה המקום טהור נעשה טמא:
+**שיהא** מקומו טמא. כדתניא בתוספתא שאין שם מקום טמא מקומו טמא כלומר דאם היה המקום טהור נעשה טמא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:6:16
@@ -5180,7 +5180,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:20](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:6:20)
 
 
-**יקח**וטח. לשון יחיד למעוטי חבירו דאין מיטפל עמו בטיחה:
+**יקח** וטח. לשון יחיד למעוטי חבירו דאין מיטפל עמו בטיחה:
 
 
 
@@ -5191,7 +5191,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:7:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:7:1)
 
 
-**בא**בסוף שבוע שני. אחרי הטוח את הבית חוזר ומסגירו אם בסוף שבוע שני חזר הנגע ונתץ את הבית:
+**בא** בסוף שבוע שני. אחרי הטוח את הבית חוזר ומסגירו אם בסוף שבוע שני חזר הנגע ונתץ את הבית:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:7:2
@@ -5199,7 +5199,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:7:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:7:2)
 
 
-**הסמוך.**שפשה סמוך לנגע:
+**הסמוך.** שפשה סמוך לנגע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:7:3
@@ -5223,7 +5223,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:7:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/12:7:5)
 
 
-**בבגדים.**עשה את העומד בשני כפושה בראשון לשריפה אף בבתים נעשה את העומד בשני כפושה בראשון לחליצה וחולץ וקוצה וטח ונותן לו שבוע שלישי:
+**בבגדים.** עשה את העומד בשני כפושה בראשון לשריפה אף בבתים נעשה את העומד בשני כפושה בראשון לחליצה וחולץ וקוצה וטח ונותן לו שבוע שלישי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 12:7:6
@@ -5373,7 +5373,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:1:15](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:1:15)
 
 
-**סלקן**הנסרים והיריעות הרי הוא כקמוט שנתפשט וכבית הסתרים שנתגלה ויראה כתחילה:
+**סלקן** הנסרים והיריעות הרי הוא כקמוט שנתפשט וכבית הסתרים שנתגלה ויראה כתחילה:
 
 
 
@@ -5384,7 +5384,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:2:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:2:1)
 
 
-**חולץ**את כולה. כדדרשינן וחלצו מלמד ששניהם חולצין:
+**חולץ** את כולה. כדדרשינן וחלצו מלמד ששניהם חולצין:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:2:2
@@ -5392,7 +5392,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:2:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:2:2)
 
 
-**נותץ**את שלו. כדכתיב (ויקרא י״ד:מ״ה) את אבניו שלו ואת עציו שלו. תניא בתוספתא [פ"ו] חומר בחליצה מבנתיצה ובנתיצה מבחליצה חומר בחליצה אבן שבזוית בזמן שהוא חולץ חולץ את כולה בזמן שהוא נותץ נותץ את שלו ומניח של חבירו חומר בנתיצה שהוא נותץ אבנים שיש בהן נגע ואבנים שאין בהן נגע ובחליצה אינו חולץ אלא אבנים שיש בהן נגע:
+**נותץ** את שלו. כדכתיב (ויקרא י״ד:מ״ה) את אבניו שלו ואת עציו שלו. תניא בתוספתא [פ"ו] חומר בחליצה מבנתיצה ובנתיצה מבחליצה חומר בחליצה אבן שבזוית בזמן שהוא חולץ חולץ את כולה בזמן שהוא נותץ נותץ את שלו ומניח של חבירו חומר בנתיצה שהוא נותץ אבנים שיש בהן נגע ואבנים שאין בהן נגע ובחליצה אינו חולץ אלא אבנים שיש בהן נגע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:2:3
@@ -5419,7 +5419,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:2)
 
 
-**ניתצין**עמו. כדדריש בת"כ אבניו כל אבנים שנבנו עמו עציו כל עצים שנבנו עמו עפר כל עפר שנבנה עמו וכיון דאין עליה על גביו הרי הכל נבנה עמו:
+**ניתצין** עמו. כדדריש בת"כ אבניו כל אבנים שנבנו עמו עציו כל עצים שנבנו עמו עפר כל עפר שנבנה עמו וכיון דאין עליה על גביו הרי הכל נבנה עמו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:3:3
@@ -5427,7 +5427,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:3)
 
 
-**מלבנים.**כמו מלבנות של פתחים דפרק המוכר את הבית (בבא בתרא דף סט.) ואיכא דמחברי בטינא ואיכא דלא מחברי:
+**מלבנים.** כמו מלבנות של פתחים דפרק המוכר את הבית (בבא בתרא דף סט.) ואיכא דמחברי בטינא ואיכא דלא מחברי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:3:4
@@ -5435,7 +5435,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:4)
 
 
-**סריגות.**עושין בחלונות שלא יפלו משם התינוקות ומצילם ואין מוציאין חוץ לעיר ולא מיתסרי בהנאה:
+**סריגות.** עושין בחלונות שלא יפלו משם התינוקות ומצילם ואין מוציאין חוץ לעיר ולא מיתסרי בהנאה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:3:5
@@ -5443,7 +5443,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:5)
 
 
-**מלבן**הבנוי על גביו. עץ ארוך שעל הקיר להושיב עליו ראשי הקורות שלא ירקבו מלחלוחית החומה:
+**מלבן** הבנוי על גביו. עץ ארוך שעל הקיר להושיב עליו ראשי הקורות שלא ירקבו מלחלוחית החומה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:3:6
@@ -5451,7 +5451,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:6)
 
 
-**כזית.**משום דצרעת איתקש למת כדכתיב (במדבר י״ב:י״ב) אל נא תהי כמת:
+**כזית.** משום דצרעת איתקש למת כדכתיב (במדבר י״ב:י״ב) אל נא תהי כמת:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:3:7
@@ -5459,7 +5459,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:3:7)
 
 
-**במשהו**יליף מאברים של מת דתנן בפ"ק דאהלות (מ"ז) האברים אין להם שיעור:
+**במשהו** יליף מאברים של מת דתנן בפ"ק דאהלות (מ"ז) האברים אין להם שיעור:
 
 
 
@@ -5470,7 +5470,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:4:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:4:1)
 
 
-**בפרק**מצות חליצה (דף קג:) מייתי לה ודייק דלא כבית דמי ודחי דאמר קרא ונתץ את הבית אפילו בשעת נתיצה קרוי בית:
+**בפרק** מצות חליצה (דף קג:) מייתי לה ודייק דלא כבית דמי ודחי דאמר קרא ונתץ את הבית אפילו בשעת נתיצה קרוי בית:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:4:2
@@ -5478,7 +5478,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:4:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:4:2)
 
 
-**מטמא**מתוכו. אבל לא מאחוריו שאר הבית חוץ מאבנים המנוגעות עצמן דקתני בתוספתא (פ"ז) אבנים שיש בהן נגע מטמאין מאחוריהן:
+**מטמא** מתוכו. אבל לא מאחוריו שאר הבית חוץ מאבנים המנוגעות עצמן דקתני בתוספתא (פ"ז) אבנים שיש בהן נגע מטמאין מאחוריהן:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:4:3
@@ -5537,7 +5537,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:5:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:5:2)
 
 
-**חזר.**נגע לבית המוסגר חולץ את האבנים שלקח ממנו ומסלקן מן הטהור ודינם כדין בית שניטלו ממנו:
+**חזר.** נגע לבית המוסגר חולץ את האבנים שלקח ממנו ומסלקן מן הטהור ודינם כדין בית שניטלו ממנו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:5:3
@@ -5615,7 +5615,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:7:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:7:4)
 
 
-**תניא**בתוספתא [פ"ז] וכן באבן המנוגעת הטהור עומד וזרקו אבני' מנוגעות תחת האילן טהור [ב] ואם הותצו טמא שנא' מושבו טמא. פי' הותצו כמו הותרו ואית דאמרי הותסו בסמ"ך והכל אחד דאם התיזו בארץ אף על פי שאחרי כן עברו כיושבות דמיין וטמא:
+**תניא** בתוספתא [פ"ז] וכן באבן המנוגעת הטהור עומד וזרקו אבני' מנוגעות תחת האילן טהור [ב] ואם הותצו טמא שנא' מושבו טמא. פי' הותצו כמו הותרו ואית דאמרי הותסו בסמ"ך והכל אחד דאם התיזו בארץ אף על פי שאחרי כן עברו כיושבות דמיין וטמא:
 
 
 
@@ -5661,7 +5661,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:9:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:9:2)
 
 
-**בידיו.**בקומצו שלא כדרך מלבוש:
+**בידיו.** בקומצו שלא כדרך מלבוש:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:9:3
@@ -5677,7 +5677,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:9:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:9:4)
 
 
-**היה**לבוש כליו. הוו להו בגדים דידיה והאוכל בבית יכבס בגדיו עד שישהה שיעור אכילת פרס חצי ככר של עירוב שהוא מזון שתי סעודות והככר שמנה ביצים כדאמרינן בעירובין בפרק כיצד משתתפין (עירובין דף פב:):
+**היה** לבוש כליו. הוו להו בגדים דידיה והאוכל בבית יכבס בגדיו עד שישהה שיעור אכילת פרס חצי ככר של עירוב שהוא מזון שתי סעודות והככר שמנה ביצים כדאמרינן בעירובין בפרק כיצד משתתפין (עירובין דף פב:):
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:9:5
@@ -5685,7 +5685,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:9:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:9:5)
 
 
-**תניא**בת"כ יטמא עד הערב (ויקרא י״ד:מ״ו) מלמד שאין מטמא בגדים יכול אפילו שהה שם כדי אכילת פרס ת"ל (שם) והאוכל בבית יכבס בגדיו אין לי אלא האוכל השוכב מניין ת"ל והשוכב בבית יכבס את בגדיו אין לי אלא האוכל והשוכב אוכל ולא שוכב שוכב ולא אוכל לא אוכל ולא שוכב מניין ת"ל יכבס בגדיו ריבה אם סופנו לרבות את הכל מה ת"ל האוכל והשוכב ליתן שיעור לאוכל כדי שיאכל שוכב וכמה שיעור אכילה כדי אכילת פרס פת חטין ולא פת שעורין מיסב ואוכלה בליפתן. פירוש שוכב היינו מיסב:
+**תניא** בת"כ יטמא עד הערב (ויקרא י״ד:מ״ו) מלמד שאין מטמא בגדים יכול אפילו שהה שם כדי אכילת פרס ת"ל (שם) והאוכל בבית יכבס בגדיו אין לי אלא האוכל השוכב מניין ת"ל והשוכב בבית יכבס את בגדיו אין לי אלא האוכל והשוכב אוכל ולא שוכב שוכב ולא אוכל לא אוכל ולא שוכב מניין ת"ל יכבס בגדיו ריבה אם סופנו לרבות את הכל מה ת"ל האוכל והשוכב ליתן שיעור לאוכל כדי שיאכל שוכב וכמה שיעור אכילה כדי אכילת פרס פת חטין ולא פת שעורין מיסב ואוכלה בליפתן. פירוש שוכב היינו מיסב:
 
 
 
@@ -5704,7 +5704,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:10:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:10:2)
 
 
-**אמרו**לו לרבי יהודה. בתוספתא מהדר להו רבי יהודה לרבנן:
+**אמרו** לו לרבי יהודה. בתוספתא מהדר להו רבי יהודה לרבנן:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:10:3
@@ -5731,7 +5731,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:11:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:11:2)
 
 
-**כלים**מיד טמאין. כלומר שאמרנו עד הקורות לתנא קמא ולר"ש עד ארבע אמות מיד מטמאין וצריך לדקדק דבכניסתו מיד אין מטמאין אם לא עמד דטמא עובר לא מטמא:
+**כלים** מיד טמאין. כלומר שאמרנו עד הקורות לתנא קמא ולר"ש עד ארבע אמות מיד מטמאין וצריך לדקדק דבכניסתו מיד אין מטמאין אם לא עמד דטמא עובר לא מטמא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:11:3
@@ -5758,7 +5758,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:1)
 
 
-**גבוהה**י' טפחים. דפחות מיכן אינה חשובה מחיצה להפסיק:
+**גבוהה** י' טפחים. דפחות מיכן אינה חשובה מחיצה להפסיק:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:2
@@ -5766,7 +5766,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:2)
 
 
-**רוחב**ארבע אמות משום ארבע אמות של תפלה אי נמי משום דזהו שיעור מקומו של אדם כדאמרן גבי עירוב בפרק מי שהוציאוהו (עירובין דף מח.) וקרא קא דרשינן התם שבו איש תחתיו כי תחתיו גופו של אדם ג' אמות ואמה כדי לפשוט ידיו ורגליו ובאמה דידיה משערינן כדאמרינן התם דאי לא תימא הכי עוג מלך הבשן מה תהא עליו והא דלא חשיב לה גבי יש שאמרו הכל לפי מה שהוא אדם לא פסיקא ליה משום דאיכא ננס באיבריו:
+**רוחב** ארבע אמות משום ארבע אמות של תפלה אי נמי משום דזהו שיעור מקומו של אדם כדאמרן גבי עירוב בפרק מי שהוציאוהו (עירובין דף מח.) וקרא קא דרשינן התם שבו איש תחתיו כי תחתיו גופו של אדם ג' אמות ואמה כדי לפשוט ידיו ורגליו ובאמה דידיה משערינן כדאמרינן התם דאי לא תימא הכי עוג מלך הבשן מה תהא עליו והא דלא חשיב לה גבי יש שאמרו הכל לפי מה שהוא אדם לא פסיקא ליה משום דאיכא ננס באיבריו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:3
@@ -5774,7 +5774,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:3)
 
 
-**נכנס**ראשון ויוצא אחרון. כדי שלא יטמאו אותן העומדין בבית הכנסת בכניסתו וביציאתו באויר שמן הפתח עד המחיצ':
+**נכנס** ראשון ויוצא אחרון. כדי שלא יטמאו אותן העומדין בבית הכנסת בכניסתו וביציאתו באויר שמן הפתח עד המחיצ':
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:4
@@ -5790,7 +5790,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:5)
 
 
-**כל**המציל מכוסה באהל המת. כגון בור ודות בפ"ה דאהלות דלא בעי צמיד פתיל אלא כיסוי:
+**כל** המציל מכוסה באהל המת. כגון בור ודות בפ"ה דאהלות דלא בעי צמיד פתיל אלא כיסוי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:6
@@ -5806,7 +5806,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:7)
 
 
-**הבור**והדות. קסבר רבי כר"מ בחדא וכר' יוסי בחדא דבמציל בצמיד פתיל באהל המת סבר לה כר' מאיר דבעי צמיד פתיל בבית המנוגע ובמציל מכוסה באהל המת סבר לה כר' יוסי דאפילו מגולה בבית המנוגע טהור:
+**הבור** והדות. קסבר רבי כר"מ בחדא וכר' יוסי בחדא דבמציל בצמיד פתיל באהל המת סבר לה כר' מאיר דבעי צמיד פתיל בבית המנוגע ובמציל מכוסה באהל המת סבר לה כר' יוסי דאפילו מגולה בבית המנוגע טהור:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:8
@@ -5814,7 +5814,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:8)
 
 
-**ובית**המנוגע כאהל המת. דכלים שבו אפילו עד הקורות טמאין כדקאמר ר"מ במתניתין ר"ש נמי כר"מ אלא דלית ליה בית המנוגע כאהל המת לטמא כלים שעד הקורו' ר"ש לטעמיה דקתני במתני' עד ד' אמות:
+**ובית** המנוגע כאהל המת. דכלים שבו אפילו עד הקורות טמאין כדקאמר ר"מ במתניתין ר"ש נמי כר"מ אלא דלית ליה בית המנוגע כאהל המת לטמא כלים שעד הקורו' ר"ש לטעמיה דקתני במתני' עד ד' אמות:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:9
@@ -5846,7 +5846,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:12](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:12)
 
 
-**בארבע**מראות. שאת ותולדתה בהרת ותולדתה דכולהו מין לבן. וחייב בקרבן שהמצורע מביא ג' בהמות ומנחתם ונסכיהם ולוג שמן הכל בכלל קרבן וטעון ציפורים וכל אביזרייהו כגון עץ ארז ואזוב ושני תולעת ומים חיים. הפסיון הרחוק אבל אדם עד שיפשה בסמוך כולהו אמרי' לעיל:
+**בארבע** מראות. שאת ותולדתה בהרת ותולדתה דכולהו מין לבן. וחייב בקרבן שהמצורע מביא ג' בהמות ומנחתם ונסכיהם ולוג שמן הכל בכלל קרבן וטעון ציפורים וכל אביזרייהו כגון עץ ארז ואזוב ושני תולעת ומים חיים. הפסיון הרחוק אבל אדם עד שיפשה בסמוך כולהו אמרי' לעיל:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:13
@@ -5854,7 +5854,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:13](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:13)
 
 
-**הפורח**בבגדים. שכל הבגד מכוסה בנגע:
+**הפורח** בבגדים. שכל הבגד מכוסה בנגע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:14
@@ -5862,7 +5862,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:14](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:14)
 
 
-**ומשתלח**בכל עיר. ודלא כר' יוסי הגלילי דתניא ר' יוסי הגלילי אומר מחוץ למחנה מושבו והבגד (שם) למד על הבגדים שטעונין שילוח חוץ לג' מחנות אלמא בגדים כאדם לשילוח ותנא דהכא סבר דאיתקוש לבית כדתניא בת"כ ולעיל כתבתיה וגבי בית כתיב והשליכו אתהן אל מחוץ לעיר ותניא בת"כ אתהן חוץ לכל עיר ולא אדם חוץ לכל העיר:
+**ומשתלח** בכל עיר. ודלא כר' יוסי הגלילי דתניא ר' יוסי הגלילי אומר מחוץ למחנה מושבו והבגד (שם) למד על הבגדים שטעונין שילוח חוץ לג' מחנות אלמא בגדים כאדם לשילוח ותנא דהכא סבר דאיתקוש לבית כדתניא בת"כ ולעיל כתבתיה וגבי בית כתיב והשליכו אתהן אל מחוץ לעיר ותניא בת"כ אתהן חוץ לכל עיר ולא אדם חוץ לכל העיר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:15
@@ -5870,7 +5870,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:15](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:15)
 
 
-**ואין**להן טהרה מטומאתן. אבל אדם כתיב ביה כי נרפא הנגע. הלוקח בגד מן העובד כוכבים יראה כתחילה אבל עובד כוכבים שהיה בו נגע ונתגייר אין מיטמא באותו נגע לעולם וכולהו תנן בפירקין דלעיל ומיטמא בכגריס אבל בית בעי שני גריסין:
+**ואין** להן טהרה מטומאתן. אבל אדם כתיב ביה כי נרפא הנגע. הלוקח בגד מן העובד כוכבים יראה כתחילה אבל עובד כוכבים שהיה בו נגע ונתגייר אין מיטמא באותו נגע לעולם וכולהו תנן בפירקין דלעיל ומיטמא בכגריס אבל בית בעי שני גריסין:
 
 
 ###### Rash MiShantz on Mishnah Negaim 13:12:16
@@ -5878,7 +5878,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:16](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/13:12:16)
 
 
-**ובחוצה**לארץ. אבל בבתים כתיב (שם יד) בבית ארץ אחוזתכם. שהעומד שלשה שבועות בבתים טמא לא משכחת לה אלא בשלא רצה לחלוץ בסוף שבוע שני דאי עביד כדיניה כשעמד שתי שבועות חולץ אבנים שבהן הנגע וקוצה וטח ואם חזר טעון נתיצה והאי לאו עמד שלש' שבועו' היא והיכא דנתעצל ולא חלץ מצאו עומד בסוף שבוע שלישי לא שנינו דינו מיהו באדם ודאי טהור אפילו עומד כל ימי חייו אם לא פשה. העומד שתי שבועות בבגדים בר שריפה ובבתים חולץ וקוצה וטח. ובשתי ובערב אבל סידר אבנים לעשות מהם בית דדמו לשתי וערב אין מיטמאין בנגעים ועוד הוה מצי למימר דבגד עגול מיטמא. ובית עגול אינו מיטמא. נזקקה להם טומאה שלשה שבועות מדלא תני הכי גבי חומר בבתים מבאדם צריך לפרש בכי האי גוונא דלא שייך התם דבבתים משכחת בהם דמיטמו בהו אבנים טהורות ועפר טהור בתלת זימני אבל בבגדים לא משכחת אלא תרי זימני כשקרע הנגע מן הבגד וטלה בו מטלית אחר והני תלת זימני נמי דבתי' לא משכחת להו בבית א' שבכל זמן וזמן יטמאו אבנים טהורות ועפר טהור. ומיטמאין צבועין אבל בגדים אין מיטמאין אלא לבנים כדתנן לעיל. וטעונין צפורים מה שאין כן בבגדים דממעט להו בת"כ מדכתיב זאת:
+**ובחוצה** לארץ. אבל בבתים כתיב (שם יד) בבית ארץ אחוזתכם. שהעומד שלשה שבועות בבתים טמא לא משכחת לה אלא בשלא רצה לחלוץ בסוף שבוע שני דאי עביד כדיניה כשעמד שתי שבועות חולץ אבנים שבהן הנגע וקוצה וטח ואם חזר טעון נתיצה והאי לאו עמד שלש' שבועו' היא והיכא דנתעצל ולא חלץ מצאו עומד בסוף שבוע שלישי לא שנינו דינו מיהו באדם ודאי טהור אפילו עומד כל ימי חייו אם לא פשה. העומד שתי שבועות בבגדים בר שריפה ובבתים חולץ וקוצה וטח. ובשתי ובערב אבל סידר אבנים לעשות מהם בית דדמו לשתי וערב אין מיטמאין בנגעים ועוד הוה מצי למימר דבגד עגול מיטמא. ובית עגול אינו מיטמא. נזקקה להם טומאה שלשה שבועות מדלא תני הכי גבי חומר בבתים מבאדם צריך לפרש בכי האי גוונא דלא שייך התם דבבתים משכחת בהם דמיטמו בהו אבנים טהורות ועפר טהור בתלת זימני אבל בבגדים לא משכחת אלא תרי זימני כשקרע הנגע מן הבגד וטלה בו מטלית אחר והני תלת זימני נמי דבתי' לא משכחת להו בבית א' שבכל זמן וזמן יטמאו אבנים טהורות ועפר טהור. ומיטמאין צבועין אבל בגדים אין מיטמאין אלא לבנים כדתנן לעיל. וטעונין צפורים מה שאין כן בבגדים דממעט להו בת"כ מדכתיב זאת:
 
 
 
@@ -5892,7 +5892,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:1)
 
 
-**פיילי.**מזרק השותים במזרקי יין (עמוס ו׳:ו׳) תרגום דשתיין בפיילי חמר בספל אדירים (שופטים ה׳:כ״ה) תרגום פיילי גיבריא ותניא בתורת כהנים אל כלי (במדבר יט) יכול אחד מן הכלים תלמוד לומר חרס יכול מקידה תלמוד לומר כלי הא כיצד זו פיילי של חרס:
+**פיילי.** מזרק השותים במזרקי יין (עמוס ו׳:ו׳) תרגום דשתיין בפיילי חמר בספל אדירים (שופטים ה׳:כ״ה) תרגום פיילי גיבריא ותניא בתורת כהנים אל כלי (במדבר יט) יכול אחד מן הכלים תלמוד לומר חרס יכול מקידה תלמוד לומר כלי הא כיצד זו פיילי של חרס:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:2
@@ -5900,7 +5900,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:2)
 
 
-**חדשה.**כדדרשינן בפרק שני דסוטה (דף טו:) מה מים שלא נעשה בהן מלאכה וכו':
+**חדשה.** כדדרשינן בפרק שני דסוטה (דף טו:) מה מים שלא נעשה בהן מלאכה וכו':
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:3
@@ -5908,7 +5908,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:3)
 
 
-**רביעית.**משום דכתיב (ויקרא י״ד:נ״א) בדם הצפור השחוטה ובמים החיים ותניא בת"כ ובפ"ב דסוטה (דף טז:) מים חיים שדם הצפור ניכר בהם ושיערו חכמים רביעית: (הגה"ה. וברוב משניות כתוב ונותן לתוכה חצי לוג מים והגיה הרב רבי יהודה בן הרב רבי יום טוב רביעית כדתנן במנחות בפרק שתי מדות (מנחות דף פח.) ובנזיר בפרק שלשה מינים (נזיר דף לח.) קא חשיב גבי עשר רביעיות והרב ר' י"ט בר' יצחק היה מקיים הגירסא דפלוגתא דתנאי היא בסוטה דרבנן לא בעו מים שדם הצפור ניכר בהם ודילמא בעי חצי לוג כדתנן התם גבי סוטה ונותן לתוכו חצי לוג מים מן הכיור רבי יהודה אומר רביעית ואשכחן דהתם לעיל בגמרא דילפינן סוטה כלי כלי ממצורע משמע שיש להשוותם ולא יתכן פירוש זה דהא בפרק שתי מדות (שם) תנן רביעי' מים למצורע וחצי לוג מים לסוטה ועוד דבעשר רביעיות דחשיב רביעית מים למצורע פריך דליחשוב רביעית מים לסוטה ומשני בפלוגתא לא קמיירי משמע דמצורע לאו פלוגתא היא ודוקא בסוטה פליגי רבנן התם דר' יהודה אומר רביעית כשם שממעט בכתב כך ממעט במים דלא הוה ניכר בחצי לוג אבל במצורע דלכ"ע ברביעית פליגי בהכי דמר בעי אדמימות דם גמור א) ומדלא חייש אלא אפי' נתבטל במים וליכא אלא חזותא בעלמא. ע"כ הגה"ה):
+**רביעית.** משום דכתיב (ויקרא י״ד:נ״א) בדם הצפור השחוטה ובמים החיים ותניא בת"כ ובפ"ב דסוטה (דף טז:) מים חיים שדם הצפור ניכר בהם ושיערו חכמים רביעית: (הגה"ה. וברוב משניות כתוב ונותן לתוכה חצי לוג מים והגיה הרב רבי יהודה בן הרב רבי יום טוב רביעית כדתנן במנחות בפרק שתי מדות (מנחות דף פח.) ובנזיר בפרק שלשה מינים (נזיר דף לח.) קא חשיב גבי עשר רביעיות והרב ר' י"ט בר' יצחק היה מקיים הגירסא דפלוגתא דתנאי היא בסוטה דרבנן לא בעו מים שדם הצפור ניכר בהם ודילמא בעי חצי לוג כדתנן התם גבי סוטה ונותן לתוכו חצי לוג מים מן הכיור רבי יהודה אומר רביעית ואשכחן דהתם לעיל בגמרא דילפינן סוטה כלי כלי ממצורע משמע שיש להשוותם ולא יתכן פירוש זה דהא בפרק שתי מדות (שם) תנן רביעי' מים למצורע וחצי לוג מים לסוטה ועוד דבעשר רביעיות דחשיב רביעית מים למצורע פריך דליחשוב רביעית מים לסוטה ומשני בפלוגתא לא קמיירי משמע דמצורע לאו פלוגתא היא ודוקא בסוטה פליגי רבנן התם דר' יהודה אומר רביעית כשם שממעט בכתב כך ממעט במים דלא הוה ניכר בחצי לוג אבל במצורע דלכ"ע ברביעית פליגי בהכי דמר בעי אדמימות דם גמור א) ומדלא חייש אלא אפי' נתבטל במים וליכא אלא חזותא בעלמא. ע"כ הגה"ה):
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:4
@@ -5916,7 +5916,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:4)
 
 
-**מים**חיים. שלעולם נובעים ולא פוסקים ותניא בת"כ מים חיים ולא מים מלוחים ולא מים פושרים ולא מים המכזבים ולא מים המנטפים דחיים משמע למעוטי כולהו ובפ"ב דזבחים (דף כב.) תנא דבי שמואל מים שאין להם שם לווי יצאו מי כיור שיש להם שם לווי ופי' שם בקונטרס לא ידענא היכא מיתניא. ושמא אהך מיתניא ומלוחי' ופושרי' נמי מטעם שם לווי מיפסלי ולמי פרה נמי מיפסלי כדתנן בפרה בפ"ח:
+**מים** חיים. שלעולם נובעים ולא פוסקים ותניא בת"כ מים חיים ולא מים מלוחים ולא מים פושרים ולא מים המכזבים ולא מים המנטפים דחיים משמע למעוטי כולהו ובפ"ב דזבחים (דף כב.) תנא דבי שמואל מים שאין להם שם לווי יצאו מי כיור שיש להם שם לווי ופי' שם בקונטרס לא ידענא היכא מיתניא. ושמא אהך מיתניא ומלוחי' ופושרי' נמי מטעם שם לווי מיפסלי ולמי פרה נמי מיפסלי כדתנן בפרה בפ"ח:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:5
@@ -5924,7 +5924,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:5)
 
 
-**דרור.**שדרה בבית כבשדה:
+**דרור.** שדרה בבית כבשדה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:6
@@ -5932,7 +5932,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:6)
 
 
-**וקוברה**בפניו. דאסורה בהנאה ובסוף תמורה (דף לג:) חשיב לה בהדי הנקברים:
+**וקוברה** בפניו. דאסורה בהנאה ובסוף תמורה (דף לג:) חשיב לה בהדי הנקברים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:7
@@ -5940,7 +5940,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:7)
 
 
-**נטל**עץ ארז. משמע אחר שחיטה מכלל דאחר שחיטה מביאן ואי אפשר לומר כן דתניא בפרק שני דקדושין (דף נז.) שחטה שלא באזוב שלא בעץ ארז שלא בשני תולעת ר' יעקב אומר הואיל והוקצה למצותה אסורה ור' שמעון אומר הואיל ונשחטה שלא כמצותה מותרת עד כאן לא פליגי אלא לענין אסורה אבל כולהו מודו דלאו כמצותה הוא וצ"ל דמתניתין נמי מעיקרא מייתי להו:
+**נטל** עץ ארז. משמע אחר שחיטה מכלל דאחר שחיטה מביאן ואי אפשר לומר כן דתניא בפרק שני דקדושין (דף נז.) שחטה שלא באזוב שלא בעץ ארז שלא בשני תולעת ר' יעקב אומר הואיל והוקצה למצותה אסורה ור' שמעון אומר הואיל ונשחטה שלא כמצותה מותרת עד כאן לא פליגי אלא לענין אסורה אבל כולהו מודו דלאו כמצותה הוא וצ"ל דמתניתין נמי מעיקרא מייתי להו:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:8
@@ -5948,7 +5948,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:8)
 
 
-**ושני**תולעת. לשון של צמר צבוע שני:
+**ושני** תולעת. לשון של צמר צבוע שני:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:9
@@ -5964,7 +5964,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:10](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:10)
 
 
-**והקיף.**לשון סמיכה כמו מקיפין שתי חביות דפרק המביא כדי יין (ביצה דף לב:) שסמך להם ראשי כנפים:
+**והקיף.** לשון סמיכה כמו מקיפין שתי חביות דפרק המביא כדי יין (ביצה דף לב:) שסמך להם ראשי כנפים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:11
@@ -5972,7 +5972,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:11](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:11)
 
 
-**וראש**הזנב של שניה. דהיא החיה וטובל כולם ביחד בדם ובמים שבכלי חרס והא דאינה עמהם באגודה משום דתניא בת"כ את הצפור החיה יקח אותה מלמד שהוא מפרישה לעצמה:
+**וראש** הזנב של שניה. דהיא החיה וטובל כולם ביחד בדם ובמים שבכלי חרס והא דאינה עמהם באגודה משום דתניא בת"כ את הצפור החיה יקח אותה מלמד שהוא מפרישה לעצמה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:12
@@ -5980,7 +5980,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:12](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:12)
 
 
-**תניא**בתוספתא [רפ"ח] אין מצורע מטהר מצורע אבל נשאל הוא על הטהרות ועל הטומאות של עצמו הכל כשרים לטהר את המצורע אפילו זב ואפי' טמא מת וכשם שמצוה לטהרו כך מצוה לטמאו וכהן שטמאו מצוה לטהר שנאמר (ויקרא יד) לטהרו או לטמאו ד"א לטהרו או לטמאו בארץ ובחו"ל אזוב הכשר לחטאת כשר למצורע הזה בו לחטאת כשר למצורע ר"א אומר עץ ואזוב ושני תולעת שנאמרו בתור' שלא נעשה בהן מלאכ' א"ר יהודה שבת היתה והלכתי אצל ר"ט אמר לי יהודה בני תן לי סנדליי ונתתי לו פשט ידו לחלון ונתן לי ממנה מקל אמר לי בני בזו טהרתי שלשה מצורעים ולמדתי בו שבע הלכות שהן אברות ובראשה טרף ארכה אמה ועוביה כרביע כרע המטה חלוק אחד לשנים ושנים לארבעה מזין ושונין ומשלשים ומטהרין בפני הבית ושלא בפני הבית ומטהרים בגבולין. היה מביא שתי ציפורין ואלו הן הדרות בעיר ר' שמעון אומר אלו הקיבלאות. פי' אין מצורע מטהר את המצורע כדתניא בתורת כהנים ויצא הכהן אל מחוץ למחנה (שם) כהן שאם אפשר לו להכנס לפנים מטהר המצורע ואין מצורע מטהר את המצורע. שלא נעשה בהן מלאכה דילפינן ממים כי היכי דבעינן כלי חרס חדשה:
+**תניא** בתוספתא [רפ"ח] אין מצורע מטהר מצורע אבל נשאל הוא על הטהרות ועל הטומאות של עצמו הכל כשרים לטהר את המצורע אפילו זב ואפי' טמא מת וכשם שמצוה לטהרו כך מצוה לטמאו וכהן שטמאו מצוה לטהר שנאמר (ויקרא יד) לטהרו או לטמאו ד"א לטהרו או לטמאו בארץ ובחו"ל אזוב הכשר לחטאת כשר למצורע הזה בו לחטאת כשר למצורע ר"א אומר עץ ואזוב ושני תולעת שנאמרו בתור' שלא נעשה בהן מלאכ' א"ר יהודה שבת היתה והלכתי אצל ר"ט אמר לי יהודה בני תן לי סנדליי ונתתי לו פשט ידו לחלון ונתן לי ממנה מקל אמר לי בני בזו טהרתי שלשה מצורעים ולמדתי בו שבע הלכות שהן אברות ובראשה טרף ארכה אמה ועוביה כרביע כרע המטה חלוק אחד לשנים ושנים לארבעה מזין ושונין ומשלשים ומטהרין בפני הבית ושלא בפני הבית ומטהרים בגבולין. היה מביא שתי ציפורין ואלו הן הדרות בעיר ר' שמעון אומר אלו הקיבלאות. פי' אין מצורע מטהר את המצורע כדתניא בתורת כהנים ויצא הכהן אל מחוץ למחנה (שם) כהן שאם אפשר לו להכנס לפנים מטהר המצורע ואין מצורע מטהר את המצורע. שלא נעשה בהן מלאכה דילפינן ממים כי היכי דבעינן כלי חרס חדשה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:1:13
@@ -5988,7 +5988,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:13](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:1:13)
 
 
-**אברות**ברוש מין ארז. כדאמרינן ב) בפרק המוכר את הספינה (בבא בתרא דף פ:) דעשרה מיני ארזים הן ברוש ברתא. ובראשה טרף עלה כדמתרגם (בראשית ח׳:י״א) עלה זית טרף זיתא וכמו בר תלתא טרפי בפרק מפנין (שבת דף קכט.) וטרפא דאסא בפ' חבית (שבת דף קמו:) ובתורת כהנים משמע ענין אחר דתניא עץ יכול כל עץ ת"ל ארז אי ארז יכול טרף ת"ל עץ הא כיצד זו בקעת של ארז ר' חנינא בן גמליאל אומר ראשה טרוף. א' לשנים וב' לארבעה. כרביע כרע של מטה חלוק א' לשנים וחוזר וחולק הב' לארבעה הוי עוביו של עץ ארז כשיעור אחד מהם. מזין ושונין ומשלשין כדאמרינן שטיהר בו שלשה מצורעים כתנא קמא דלא חייש ביה למלאכה. אלו הקיבלאות. המובחרות שבמינן והכי נמי תניא בתורת כהנים ר' שמעון אומר מה מים ברורין שבמינן אף צפור ברורה שבמינה זו קובלי. קובל שם מקום ששם הם המובחרים:
+**אברות** ברוש מין ארז. כדאמרינן ב) בפרק המוכר את הספינה (בבא בתרא דף פ:) דעשרה מיני ארזים הן ברוש ברתא. ובראשה טרף עלה כדמתרגם (בראשית ח׳:י״א) עלה זית טרף זיתא וכמו בר תלתא טרפי בפרק מפנין (שבת דף קכט.) וטרפא דאסא בפ' חבית (שבת דף קמו:) ובתורת כהנים משמע ענין אחר דתניא עץ יכול כל עץ ת"ל ארז אי ארז יכול טרף ת"ל עץ הא כיצד זו בקעת של ארז ר' חנינא בן גמליאל אומר ראשה טרוף. א' לשנים וב' לארבעה. כרביע כרע של מטה חלוק א' לשנים וחוזר וחולק הב' לארבעה הוי עוביו של עץ ארז כשיעור אחד מהם. מזין ושונין ומשלשין כדאמרינן שטיהר בו שלשה מצורעים כתנא קמא דלא חייש ביה למלאכה. אלו הקיבלאות. המובחרות שבמינן והכי נמי תניא בתורת כהנים ר' שמעון אומר מה מים ברורין שבמינן אף צפור ברורה שבמינה זו קובלי. קובל שם מקום ששם הם המובחרים:
 
 
 
@@ -6015,7 +6015,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:2:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:2:3)
 
 
-**תניא**בתורת כהנים ושלח את הצפור החיה (ויקרא י״ד:ז׳) שלא יעמוד ביפו וישלחנה לים ושלא יעמוד בגבת וישלחנה למדבר ושלא יעמוד חוץ לעיר וישלחנה כלפי העיר אל פני השדה הא אם שלחה וחזרה לתוך ידו מותרת באכילה שכבר נעשית מצותה. פי' מותרת באכילה שכבר נעשית מצותה ובפרק שני דקדושין (דף נז:) נפקא לן דשריא מדכתיב השדה בה"א כשדה ואית דאמרי לא אמרה תורה שלח לתקלה. תניא בתורת כהנים וכבס המטהר את בגדיו (ויקרא י״ד:ח׳) א"ר שמעון מה בא זה ללמדנו אם ללמד שמטמא בגדים במגע הרי ק"ו הוא ומה בימי ספירו שאינו מטמא בביאה מטמא בגדים במגע בימי גמרו שהוא מטמא בביאה אינו דין שיטמא בגדים במגע א"כ למה נאמר וכבס המטהר את בגדיו מטומאת משכב ומושב מפני שהן שני כבוסי בגדים אחד מלטמא משכב ומושב ואחד מלטמא בגדים במגע וגלח את כל שערו (שם) פרט לבית הסתרים הרי אתה דן נאמרה תגלחת בימי ספירו ונאמרה תגלחת בימי גמרו מה תגלחת האמורה בימי ספירו פרט לבית הסתרים אף תגלחת האמורה בימי גמרו פרט לבית הסתרים הן אם היקל בימי ספירו שאינו מיטמא משכב ומושב ואינו מטמא בביאה נקל בימי גמרו שהוא מטמא משכב ומושב ומטמא בביאה הואיל ומטמא משכב ומושב ומטמא בביאה יגלח את בית הסתרים ת"ל כל שערו לג"ש מה כל שערו האמור בימי ספירו פרט לבית הסתרים אף כל שערו האמור בימי גמרו פרט לבית הסתרים ורחץ במים (שם) אפי' במי מקוה והלא דין הוא ומה אם הזב שאינו טעון הזיית מים חיים טעון ביאת מים חיים מצורע שהוא טעון הזיית מים חיים אינו דין שיטעון ביאת מים חיים ת"ל ורחץ במים אפילו במי מקו' ורחץ במים וטהר ואחר יבא אל המחנה (שם) רחיצת גופו מעכבתו להכנס לפני' מן המחנה ואין כפרתו מעכבתו להכנס לפנים מן המחנה וישב מחוץ לאהלו (שם) יהא כמנודה ויהא אסור בתשמיש המטה אין אהלו אלא אשתו שנאמר (דברים ה׳:כ״ז) שובו לכם לאהליכ' ז' ימים בלבד ולא ימי חלוטו דברי רבי רבי יוסי בר' יהודה אומר ק"ו לימי חלוטו אמר ר' חייא השבתי לפניו והלא למדנו רבי שלא היה יותם לעוזיה אלא בימי חלוטו אמר לי אף אני כך אמרתי. פי' אם ללמד שמטמא בגדים במגע כלומר אם הצריך כבוס לפי מה שנטמא במגעו לישתוק קרא מיניה ומימי ספירו שמעינן ליה דכתיב ביה נמי כיבוס בגדים:
+**תניא** בתורת כהנים ושלח את הצפור החיה (ויקרא י״ד:ז׳) שלא יעמוד ביפו וישלחנה לים ושלא יעמוד בגבת וישלחנה למדבר ושלא יעמוד חוץ לעיר וישלחנה כלפי העיר אל פני השדה הא אם שלחה וחזרה לתוך ידו מותרת באכילה שכבר נעשית מצותה. פי' מותרת באכילה שכבר נעשית מצותה ובפרק שני דקדושין (דף נז:) נפקא לן דשריא מדכתיב השדה בה"א כשדה ואית דאמרי לא אמרה תורה שלח לתקלה. תניא בתורת כהנים וכבס המטהר את בגדיו (ויקרא י״ד:ח׳) א"ר שמעון מה בא זה ללמדנו אם ללמד שמטמא בגדים במגע הרי ק"ו הוא ומה בימי ספירו שאינו מטמא בביאה מטמא בגדים במגע בימי גמרו שהוא מטמא בביאה אינו דין שיטמא בגדים במגע א"כ למה נאמר וכבס המטהר את בגדיו מטומאת משכב ומושב מפני שהן שני כבוסי בגדים אחד מלטמא משכב ומושב ואחד מלטמא בגדים במגע וגלח את כל שערו (שם) פרט לבית הסתרים הרי אתה דן נאמרה תגלחת בימי ספירו ונאמרה תגלחת בימי גמרו מה תגלחת האמורה בימי ספירו פרט לבית הסתרים אף תגלחת האמורה בימי גמרו פרט לבית הסתרים הן אם היקל בימי ספירו שאינו מיטמא משכב ומושב ואינו מטמא בביאה נקל בימי גמרו שהוא מטמא משכב ומושב ומטמא בביאה הואיל ומטמא משכב ומושב ומטמא בביאה יגלח את בית הסתרים ת"ל כל שערו לג"ש מה כל שערו האמור בימי ספירו פרט לבית הסתרים אף כל שערו האמור בימי גמרו פרט לבית הסתרים ורחץ במים (שם) אפי' במי מקוה והלא דין הוא ומה אם הזב שאינו טעון הזיית מים חיים טעון ביאת מים חיים מצורע שהוא טעון הזיית מים חיים אינו דין שיטעון ביאת מים חיים ת"ל ורחץ במים אפילו במי מקו' ורחץ במים וטהר ואחר יבא אל המחנה (שם) רחיצת גופו מעכבתו להכנס לפני' מן המחנה ואין כפרתו מעכבתו להכנס לפנים מן המחנה וישב מחוץ לאהלו (שם) יהא כמנודה ויהא אסור בתשמיש המטה אין אהלו אלא אשתו שנאמר (דברים ה׳:כ״ז) שובו לכם לאהליכ' ז' ימים בלבד ולא ימי חלוטו דברי רבי רבי יוסי בר' יהודה אומר ק"ו לימי חלוטו אמר ר' חייא השבתי לפניו והלא למדנו רבי שלא היה יותם לעוזיה אלא בימי חלוטו אמר לי אף אני כך אמרתי. פי' אם ללמד שמטמא בגדים במגע כלומר אם הצריך כבוס לפי מה שנטמא במגעו לישתוק קרא מיניה ומימי ספירו שמעינן ליה דכתיב ביה נמי כיבוס בגדים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:2:4
@@ -6023,7 +6023,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:2:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:2:4)
 
 
-**בימי**גמרו היינו קודם טבילה דמטמא בביאה קודם שיטבול כדכתיב ורחץ במים ואחר יבא ואותן ז' ימים שסופר אחר טבילה הם ימי ספירו דלא מטמא בביאה מכיון שטבל מטומאת משכב ומושב שנטמא בימי גמרו אע"פ שלא נגע בהן כגון עשר מצעות זו על גב זו ושכב על העליונה כולן טמאו' דמושבו טמא אמר רחמנא ומטמא אותן אפילו אם הם תחת אבן מסמא. והא דמשמע בפסחים בפרק אלו דברים (פסחים דף סז:) דזב חמור ממצורע לענין משכב ומושב שמטמא בימי גמרו לאו דלא יעשה המצורע משכב ומושב כלל אלא משום דזב עושה משכב ומושב לטמא אדם ולטמא בגדים ומשכב ומושב דמצורע אינו אלא לאוכלין ומשקין כדפרישית בפרק קמא דכלים. מה תגלחת האמורה בימי ספירו פרט לבית הסתרים דכתיב (ויקרא י״ד:ט׳) והיה ביום השביעי יגלח את כל שערו את ראשו ואת זקנו ואת גבות עיניו ואת כל שערו יגלח ותניא בת"כ את כל שערו יכול אף בית הסתרי' ת"ל גבות עיניו מה גבות עיניו הם בנראה אף כל בנרא' פרט לבית הסתרים:
+**בימי** גמרו היינו קודם טבילה דמטמא בביאה קודם שיטבול כדכתיב ורחץ במים ואחר יבא ואותן ז' ימים שסופר אחר טבילה הם ימי ספירו דלא מטמא בביאה מכיון שטבל מטומאת משכב ומושב שנטמא בימי גמרו אע"פ שלא נגע בהן כגון עשר מצעות זו על גב זו ושכב על העליונה כולן טמאו' דמושבו טמא אמר רחמנא ומטמא אותן אפילו אם הם תחת אבן מסמא. והא דמשמע בפסחים בפרק אלו דברים (פסחים דף סז:) דזב חמור ממצורע לענין משכב ומושב שמטמא בימי גמרו לאו דלא יעשה המצורע משכב ומושב כלל אלא משום דזב עושה משכב ומושב לטמא אדם ולטמא בגדים ומשכב ומושב דמצורע אינו אלא לאוכלין ומשקין כדפרישית בפרק קמא דכלים. מה תגלחת האמורה בימי ספירו פרט לבית הסתרים דכתיב (ויקרא י״ד:ט׳) והיה ביום השביעי יגלח את כל שערו את ראשו ואת זקנו ואת גבות עיניו ואת כל שערו יגלח ותניא בת"כ את כל שערו יכול אף בית הסתרי' ת"ל גבות עיניו מה גבות עיניו הם בנראה אף כל בנרא' פרט לבית הסתרים:
 
 
 
@@ -6034,7 +6034,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:3:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:3:1)
 
 
-**כתגלחת**הראשונה. קתני הכי לאשמועינן דשתיהן שוות דמילי טובא כתיבי בשניה דלא כתיבי בראשונה וילפי מהדדי בגזירה שוה כדפרישית:
+**כתגלחת** הראשונה. קתני הכי לאשמועינן דשתיהן שוות דמילי טובא כתיבי בשניה דלא כתיבי בראשונה וילפי מהדדי בגזירה שוה כדפרישית:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:3:2
@@ -6042,7 +6042,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:3:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:3:2)
 
 
-**טהור**מלטמא כשרץ. ופוסל תרומה ותו לא:
+**טהור** מלטמא כשרץ. ופוסל תרומה ותו לא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:3:3
@@ -6050,7 +6050,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:3:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:3:3)
 
 
-**ושלש**טהרות ביולדת. והוא הדין בזב בעל ג' ראיות ובזבה דבכולהו טבל ועלה אוכל במעשר העריב שמשו אוכל בתרומ' הביא כפרתו אוכל בקדשים והא דתנא הכא יולדת טפי מזב וזבה משום דביולדת כתיב בהדיא כדדרשינן בפרק הערל (יבמות דף עד:) וכפר עליה הכהן וטהרה לקדשים. (הגה"ה. והא דמייתי בכמה דוכתי בגמרא טבל ועלה אוכל במעשר וכו' לא מיתניא ההיא לישנא בשום מקום והיא הך דהכא ע"כ):
+**ושלש** טהרות ביולדת. והוא הדין בזב בעל ג' ראיות ובזבה דבכולהו טבל ועלה אוכל במעשר העריב שמשו אוכל בתרומ' הביא כפרתו אוכל בקדשים והא דתנא הכא יולדת טפי מזב וזבה משום דביולדת כתיב בהדיא כדדרשינן בפרק הערל (יבמות דף עד:) וכפר עליה הכהן וטהרה לקדשים. (הגה"ה. והא דמייתי בכמה דוכתי בגמרא טבל ועלה אוכל במעשר וכו' לא מיתניא ההיא לישנא בשום מקום והיא הך דהכא ע"כ):
 
 
 
@@ -6061,7 +6061,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:4:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:4:1)
 
 
-**שלשה**מגלחין. בנזיר פרק שלשה מינים (נזיר דף מ.) מייתי לה ודריש התם מקראי דבעי תער ולעכב בשתים:
+**שלשה** מגלחין. בנזיר פרק שלשה מינים (נזיר דף מ.) מייתי לה ודריש התם מקראי דבעי תער ולעכב בשתים:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:4:2
@@ -6077,7 +6077,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:4:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:4:3)
 
 
-**עוד**תניא בתוספתא [שם] גילח ושייר שתי שערות בתגלחת הראשונה חזר וגלחן בתגלחת שניה לא עלתה לו אלא תגלחת הראשונה בלבד. פי' שניה בסוף ז' ימי ספירו חזר וגילח כל גופו ואותן שתי שערות התגלחת ראשונה כמאן דליתיה וזאת היא הראשונה וסופר ז' ומגלח עדיין:
+**עוד** תניא בתוספתא [שם] גילח ושייר שתי שערות בתגלחת הראשונה חזר וגלחן בתגלחת שניה לא עלתה לו אלא תגלחת הראשונה בלבד. פי' שניה בסוף ז' ימי ספירו חזר וגילח כל גופו ואותן שתי שערות התגלחת ראשונה כמאן דליתיה וזאת היא הראשונה וסופר ז' ומגלח עדיין:
 
 
 
@@ -6096,7 +6096,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:5:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:5:2)
 
 
-**שתיהן**אסורות משום דפסול זה לאחר שחיטה כדקתני שנעשית טרפה ושחיטה שהיתה כתקנה קבעתן אבל גבי שתיהן מותרות קתני שנמצאת טרפה דמשמע מקודם שחיטה נטרפה ולא היתה שחיטה כתקנה. שלא בעץ ארז. האי פסול הבא מחמת ד"א מר מדמי ליה לפסול דקודם שחיטה ומר מדמי ליה לפסול דלאחר שחיטה:
+**שתיהן** אסורות משום דפסול זה לאחר שחיטה כדקתני שנעשית טרפה ושחיטה שהיתה כתקנה קבעתן אבל גבי שתיהן מותרות קתני שנמצאת טרפה דמשמע מקודם שחיטה נטרפה ולא היתה שחיטה כתקנה. שלא בעץ ארז. האי פסול הבא מחמת ד"א מר מדמי ליה לפסול דקודם שחיטה ומר מדמי ליה לפסול דלאחר שחיטה:
 
 
 
@@ -6107,7 +6107,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:6:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:6:1)
 
 
-**כרביע**כרע המטה. בריש פירקין פירשתי:
+**כרביע** כרע המטה. בריש פירקין פירשתי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:6:2
@@ -6115,7 +6115,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:6:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:6:2)
 
 
-**שם**לויי. מלשון (במדבר י״ח:ב׳) וילוו עליך וישרתוך ובחולין (דף סב:) מחלקינן בין נשתנה שמן קודם מתן תורה ובאתה תורה והקפידה עליו לנשתנה שמן לאחר מתן תורה:
+**שם** לויי. מלשון (במדבר י״ח:ב׳) וילוו עליך וישרתוך ובחולין (דף סב:) מחלקינן בין נשתנה שמן קודם מתן תורה ובאתה תורה והקפידה עליו לנשתנה שמן לאחר מתן תורה:
 
 
 
@@ -6134,7 +6134,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:7:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:7:2)
 
 
-**תניא**בתורת כהנים גילח בשביעי מביא קרבנותיו בשמיני גילח בשמיני אין מביא קרבנותיו בו ביום דברי ר"ע אמר לו ר' טרפון מה בין זה לנזיר א"ל שהנזיר טהרתו תלויה בימים ומצורע טהרתו תלויה בתגלחתו אין מביא קרבנותיו אא"כ מעורב שמש. פי' מה בין זה לנזיר דתנן בפרק ג' מינין (נזיר דף מד:) גבי נזיר טמא שאם גילח בשביעי מביא קרבנותיו בשמיני ואם גילח בשמיני מביא קרבנותיו בו ביום דברי ר"ע והתם נמי תנן אמר לו ר' טרפון מה בין זה למצורע ומשני כי הכא:
+**תניא** בתורת כהנים גילח בשביעי מביא קרבנותיו בשמיני גילח בשמיני אין מביא קרבנותיו בו ביום דברי ר"ע אמר לו ר' טרפון מה בין זה לנזיר א"ל שהנזיר טהרתו תלויה בימים ומצורע טהרתו תלויה בתגלחתו אין מביא קרבנותיו אא"כ מעורב שמש. פי' מה בין זה לנזיר דתנן בפרק ג' מינין (נזיר דף מד:) גבי נזיר טמא שאם גילח בשביעי מביא קרבנותיו בשמיני ואם גילח בשמיני מביא קרבנותיו בו ביום דברי ר"ע והתם נמי תנן אמר לו ר' טרפון מה בין זה למצורע ומשני כי הכא:
 
 
 
@@ -6153,7 +6153,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:2)
 
 
-**ר'**יהודה אומר א"צ טבילה. בתוספתא קתני שכבר טבל מבערב אמרו לו לא מן השם הוא זה אלא כל הנכנס לעזרה דרך שער ניקנור היה טובל באותה לישכה: (הגה"ה ובפרק אמר להם הממונה מייתי הך ברייתא ותימה למה לא הביא המשנה*:
+**ר'** יהודה אומר א"צ טבילה. בתוספתא קתני שכבר טבל מבערב אמרו לו לא מן השם הוא זה אלא כל הנכנס לעזרה דרך שער ניקנור היה טובל באותה לישכה: (הגה"ה ובפרק אמר להם הממונה מייתי הך ברייתא ותימה למה לא הביא המשנה*:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:8:3
@@ -6161,7 +6161,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:3)
 
 
-**תניא**בתוספתא [פ"ח] היה מביא אשמו ולוגו בידו ומעמידן בשער ניקנור והכהן עומד מבפנים ומצורע מבחוץ ומצורע מניח ידו תחת ידו של כבש והכהן מניח ידו [ב] על המצורע ומוליך ומביא ומעלה ומוריד וסמך שתי ידיו עליו ונכנס ושחטו בצפון כל הסמיכות שבמקדש תכף לסמיכה שחיטה חוץ מזו שהיתה בשער ניקנור [ג] שאין יכול להכנס לעזרה עד שיזרוק עליו מדם חטאתו ומדם אשמו. פי' מניח ידו על המצורע לאו דווקא דבכל תנופה אמרינן בפרק כל המנחות באות מצה (מנחות דף סא:) כהן מניח ידו תחת ידי הבעלים ומניף והאי על כמו ועליו מטה מנשה (במדבר ב׳:כ׳) כלומר אצל המצורע תחת ידיו. ונכנס ושחטו כלומר הכהן נכנס לצפון העזרה ושחט:
+**תניא** בתוספתא [פ"ח] היה מביא אשמו ולוגו בידו ומעמידן בשער ניקנור והכהן עומד מבפנים ומצורע מבחוץ ומצורע מניח ידו תחת ידו של כבש והכהן מניח ידו [ב] על המצורע ומוליך ומביא ומעלה ומוריד וסמך שתי ידיו עליו ונכנס ושחטו בצפון כל הסמיכות שבמקדש תכף לסמיכה שחיטה חוץ מזו שהיתה בשער ניקנור [ג] שאין יכול להכנס לעזרה עד שיזרוק עליו מדם חטאתו ומדם אשמו. פי' מניח ידו על המצורע לאו דווקא דבכל תנופה אמרינן בפרק כל המנחות באות מצה (מנחות דף סא:) כהן מניח ידו תחת ידי הבעלים ומניף והאי על כמו ועליו מטה מנשה (במדבר ב׳:כ׳) כלומר אצל המצורע תחת ידיו. ונכנס ושחטו כלומר הכהן נכנס לצפון העזרה ושחט:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:8:4
@@ -6169,7 +6169,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:4)
 
 
-**חוץ**מזו. בפ' כל הפסולין בזבחים מפרש לה בלישנא טובא:
+**חוץ** מזו. בפ' כל הפסולין בזבחים מפרש לה בלישנא טובא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:8:5
@@ -6177,7 +6177,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:5)
 
 
-**עוד**תניא בתוספתא (פ"ט) היו שני כהנים מקבלים את דמו א' בכלי וא' ביד זה שקבל בכלי מקבל תחלה וזה שקבל ביד מקבל לאחריו ואם שינה כשר זה שקבל בכלי מקבל בימין וזה שקבל ביד מקבל בשמאל ואם שינה פסול זה שקבל בכלי בא לו לזורקו ע"ג המזבח וזה שקבל ביד בא לו אצל המצורע ואם שינ' פסול נשפך של יד לא יתן משל כלי ומשל כלי לא יתן משל יד אם [יש דם] הנפש [א] בכוס אחד יחזור ויקבל כשר. פי' מקבל בשמאל דכתיב (ויקרא י״ד:ט״ז) על כפו השמאלית וכתיב נמי (שם) וטבל באצבעו הימנית. לא יתן משל כלי דלמצורע בעינן קבלה ביד ולמזבח בעי' קבלה בכלי אפי' במצורע ובריש הקומץ רבה (מנחות דף כח.) יליף מקרא דכתיב כחטאת כאשם:
+**עוד** תניא בתוספתא (פ"ט) היו שני כהנים מקבלים את דמו א' בכלי וא' ביד זה שקבל בכלי מקבל תחלה וזה שקבל ביד מקבל לאחריו ואם שינה כשר זה שקבל בכלי מקבל בימין וזה שקבל ביד מקבל בשמאל ואם שינה פסול זה שקבל בכלי בא לו לזורקו ע"ג המזבח וזה שקבל ביד בא לו אצל המצורע ואם שינ' פסול נשפך של יד לא יתן משל כלי ומשל כלי לא יתן משל יד אם [יש דם] הנפש [א] בכוס אחד יחזור ויקבל כשר. פי' מקבל בשמאל דכתיב (ויקרא י״ד:ט״ז) על כפו השמאלית וכתיב נמי (שם) וטבל באצבעו הימנית. לא יתן משל כלי דלמצורע בעינן קבלה ביד ולמזבח בעי' קבלה בכלי אפי' במצורע ובריש הקומץ רבה (מנחות דף כח.) יליף מקרא דכתיב כחטאת כאשם:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:8:6
@@ -6185,7 +6185,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:8:6)
 
 
-**אם**יש דם הנפש בכוס אחד. כגון שקבל בשני כוסות ועדיין דם מקלח מצואר הבהמה יחזור ויקבל ביד וכשר והוא הדין אם נשפך של כוס דיחזור ויקבל בכוס:
+**אם** יש דם הנפש בכוס אחד. כגון שקבל בשני כוסות ועדיין דם מקלח מצואר הבהמה יחזור ויקבל ביד וכשר והוא הדין אם נשפך של כוס דיחזור ויקבל בכוס:
 
 
 
@@ -6196,7 +6196,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:9:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:9:1)
 
 
-**תנוך**אזנו (ויקרא י״ד:כ״ה) בת"כ דריש אי כתיב ונתן על תוך יכול על תוך ודאי ת"ל נוך אי על נוך יכול על גובה של אוזן ת"ל תוך נוך הא כיצד זה גדר אמצעי:
+**תנוך** אזנו (ויקרא י״ד:כ״ה) בת"כ דריש אי כתיב ונתן על תוך יכול על תוך ודאי ת"ל נוך אי על נוך יכול על גובה של אוזן ת"ל תוך נוך הא כיצד זה גדר אמצעי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:9:2
@@ -6204,7 +6204,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:9:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:9:2)
 
 
-**אין**לו טהרה עולמית. דבעינן קרא כדכתיב פליגי כדאי' בפ' נגמר הדין (סנהדרין דף מה:) וכגון שנקטעה משנזקק לטהרה דאי קודם לכן הא אפי' שמואל א) בעי קרא כדכתיב כדאמרי' התם ויש לתמוה היכי דייק מהכא דבעינן בנזיר קרא כדכתיב שאני מצורע דכתיב תהיה דדרשינן מיניה לעכב בכל מילי בפ"ק דמנחות (דף ה.) גבי הקדי' מתן שמן למתן דם ימלאנו משמן וכן בהקומץ רבה (דף כח.) גבי שלשה שבמצורע:
+**אין** לו טהרה עולמית. דבעינן קרא כדכתיב פליגי כדאי' בפ' נגמר הדין (סנהדרין דף מה:) וכגון שנקטעה משנזקק לטהרה דאי קודם לכן הא אפי' שמואל א) בעי קרא כדכתיב כדאמרי' התם ויש לתמוה היכי דייק מהכא דבעינן בנזיר קרא כדכתיב שאני מצורע דכתיב תהיה דדרשינן מיניה לעכב בכל מילי בפ"ק דמנחות (דף ה.) גבי הקדי' מתן שמן למתן דם ימלאנו משמן וכן בהקומץ רבה (דף כח.) גבי שלשה שבמצורע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:9:3
@@ -6212,7 +6212,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:9:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:9:3)
 
 
-**ר'**אליעזר אומר נותן על מקומו. כמו שהגירסא כאן כך היא מכוונת בפרק נגמר הדין (סנהדרין דף מה:) אבל בנזיר מתני איפכא בסוף שלשה מינין (נזיר דף מו:) ויש בש"ס גירסות הפוכות כיוצא בה בההיא שמעתא גופא פלוגתא דב"ש וב"ה בנזיר ממורט ומיתניא איפכא במס' יומא בפ' הוציאו לו (יומא דף סא:) עוד בההיא פירקא (דף לח:) פלוגתא דאביי ורבא דזג וחרצן נמי תניא איפכא בפרק המקבל (בבא מציעא דף קטו:) עוד פלוגתא דאביי ורבא בפרק בתרא דנזיר (דף סב.) ואיפכא בפ"ק דנדרים (דף ה:) עוד בפרק קמא דבכורו' (דף ג.) פלוגתא דרבה ורב חסדא דטרפה חיה ואיפכא בפ"ק דתמורה (דף יא:):
+**ר'** אליעזר אומר נותן על מקומו. כמו שהגירסא כאן כך היא מכוונת בפרק נגמר הדין (סנהדרין דף מה:) אבל בנזיר מתני איפכא בסוף שלשה מינין (נזיר דף מו:) ויש בש"ס גירסות הפוכות כיוצא בה בההיא שמעתא גופא פלוגתא דב"ש וב"ה בנזיר ממורט ומיתניא איפכא במס' יומא בפ' הוציאו לו (יומא דף סא:) עוד בההיא פירקא (דף לח:) פלוגתא דאביי ורבא דזג וחרצן נמי תניא איפכא בפרק המקבל (בבא מציעא דף קטו:) עוד פלוגתא דאביי ורבא בפרק בתרא דנזיר (דף סב.) ואיפכא בפ"ק דנדרים (דף ה:) עוד בפרק קמא דבכורו' (דף ג.) פלוגתא דרבה ורב חסדא דטרפה חיה ואיפכא בפ"ק דתמורה (דף יא:):
 
 
 
@@ -6223,7 +6223,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:1)
 
 
-**נטל**מלוג השמן. שהעלה הלוג עם האשם במקום שחיטתו בצפון והיה מזומן שם:
+**נטל** מלוג השמן. שהעלה הלוג עם האשם במקום שחיטתו בצפון והיה מזומן שם:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:10:2
@@ -6231,7 +6231,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:2)
 
 
-**לתוך**כפו של חבירו. משום דכתיב (ויקרא י״ד:ט״ו) ויצק על כף הכהן משמע שהכהן העושה את ההזאות היה יוצק על כף כהן אחר:
+**לתוך** כפו של חבירו. משום דכתיב (ויקרא י״ד:ט״ו) ויצק על כף הכהן משמע שהכהן העושה את ההזאות היה יוצק על כף כהן אחר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:10:3
@@ -6247,7 +6247,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:4](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:4)
 
 
-**על**כל הזיה טבילה. דשבע פעמים אטבילת אצבע ואהזאה קאי:
+**על** כל הזיה טבילה. דשבע פעמים אטבילת אצבע ואהזאה קאי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:10:5
@@ -6255,7 +6255,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:5)
 
 
-**כאילו**לא כפר. בפרק קמא דזבחים (דף ו:) בעי למימר כפר גברא לא כפר גבי שמיא כלומר שלא עשה מצוה מן המובחר ומסיק כפר מתן בהונות לא כפר מתנות הראש:
+**כאילו** לא כפר. בפרק קמא דזבחים (דף ו:) בעי למימר כפר גברא לא כפר גבי שמיא כלומר שלא עשה מצוה מן המובחר ומסיק כפר מתן בהונות לא כפר מתנות הראש:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:10:6
@@ -6263,7 +6263,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:6)
 
 
-**חסר**הלוג. שמן של מצורע עד שלא יצק על כפו השמאלית ימלאנו ולא אמרינן דקבעה ליה לוג שהוא כלי שרת ובפ"ק דמנחות (דף ט.) איתותב מהכא ר"ל דאמר מנחה שחסרה קודם קמיצה לא יביא מתוך ביתו וימלאנה משום דקדושת כלי קבעה לה ור' יוחנן קאמר התם יביא מתוך ביתו וימלאנה דקמיצה קבעה לה וה"נ יציקה קבעה לה ור"ש לא חשיב יציקה כקמיצה וקאמר עד שלא נתן מתן שבע:
+**חסר** הלוג. שמן של מצורע עד שלא יצק על כפו השמאלית ימלאנו ולא אמרינן דקבעה ליה לוג שהוא כלי שרת ובפ"ק דמנחות (דף ט.) איתותב מהכא ר"ל דאמר מנחה שחסרה קודם קמיצה לא יביא מתוך ביתו וימלאנה משום דקדושת כלי קבעה לה ור' יוחנן קאמר התם יביא מתוך ביתו וימלאנה דקמיצה קבעה לה וה"נ יציקה קבעה לה ור"ש לא חשיב יציקה כקמיצה וקאמר עד שלא נתן מתן שבע:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:10:7
@@ -6271,7 +6271,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:7)
 
 
-**תניא**בתוספתא [פ"ט] עד מתי מועלין בשמן עד [ב] שיתן מתנותיו רש"א עד שיזה הזאותיו הקדים מתן שמן למתן דם ימלאנו שמן ויחזור ויתן מתן שמן אחר מתן דם הקדים מתן בהונות למתן שבע ונשפך הלוג [ג] יביא לוג אחר ויתחיל כתחילה ע"ג בהונות הקדים מתן בהונות זו לזו יחזור ויתן על בהונות כסדרן שירי השמן שבלוג היה נאכל לזכרי כהונה ושביד נותנו על ראש המטהר וכפר חסר הלוג עד שלא יצק ימלאנו משיצק יביא אחר כתחלה דברי ר"ע ר"ש אומר אע"פ שיצק ימלאנו ואם משהזה חסר הלוג הכל מודים שיביא אחר כתחלה נתן מקצת המתנות בפנים ונשפך הלוג יביא לוג אחר ויתחיל כתחלה בפנים ר' אלעזר ור"ש אומרים יתחיל ממקום שפסק גמר את המתנות בפנים [ד] ונתן מקצת בהונות ונשפך הלוג יביא לוג אחר ויתחיל תחלה על הבהונות ר' אלעזר ור"ש אומרים [ה] ממקום שפסק וכולן אין נאכלין חוץ מן האחרון שהוא נאכל ר' אלעזר ור"ש אומרים כולם נאכלין. פי' עד שיתן מתנותיו מתן בהונות שאחר שבע הזאות שנגמרה מצותו בר מיציקת הראש והוה ליה כקדשים שהזריקה מוציאתן מידי מעילה ור"ש סבר דבתר הזאות שבע אזלינן. ימלאנו שמן ולא דמי לחסר משיצק לו משנתן דלא ימלאנו והני מילי ביצק במצותו או נתן במצותו אבל בשלא במצותו כאילו לא יצק ולא נתן כלל. והקדים מתן בהונות למתן שבע כלומר נתן אלו ואלו אלא שהקדים. ויתחיל כתחלה על גבי בהונות דמתן שבע עלו לו ומהאי לוג אחר יתחיל כתחלה על גבי בהונות. וא"ת ומתן ז' איך עלו לו הרי חסר לוג במתן בהונות שהקדים דשלא במצותו נעשו ולא עלו לאו פירכא היא דלא חיישינן בחסר אלא אשמן שבלוג אבל אשמן שביד לא מעכב ולהכי נקט נמי נשפך הלוג דאי לאו דנשפך לא היה צריך להביא לוג אחר אלא היה חוזר ויוצק ממנו על ידו ונותן ממנו מתן בהונות אחר מתן שבע דדמי למי שקבל הדם בכוס ונשפך דאם יש דם הנפש יחזור ויקבל:
+**תניא** בתוספתא [פ"ט] עד מתי מועלין בשמן עד [ב] שיתן מתנותיו רש"א עד שיזה הזאותיו הקדים מתן שמן למתן דם ימלאנו שמן ויחזור ויתן מתן שמן אחר מתן דם הקדים מתן בהונות למתן שבע ונשפך הלוג [ג] יביא לוג אחר ויתחיל כתחילה ע"ג בהונות הקדים מתן בהונות זו לזו יחזור ויתן על בהונות כסדרן שירי השמן שבלוג היה נאכל לזכרי כהונה ושביד נותנו על ראש המטהר וכפר חסר הלוג עד שלא יצק ימלאנו משיצק יביא אחר כתחלה דברי ר"ע ר"ש אומר אע"פ שיצק ימלאנו ואם משהזה חסר הלוג הכל מודים שיביא אחר כתחלה נתן מקצת המתנות בפנים ונשפך הלוג יביא לוג אחר ויתחיל כתחלה בפנים ר' אלעזר ור"ש אומרים יתחיל ממקום שפסק גמר את המתנות בפנים [ד] ונתן מקצת בהונות ונשפך הלוג יביא לוג אחר ויתחיל תחלה על הבהונות ר' אלעזר ור"ש אומרים [ה] ממקום שפסק וכולן אין נאכלין חוץ מן האחרון שהוא נאכל ר' אלעזר ור"ש אומרים כולם נאכלין. פי' עד שיתן מתנותיו מתן בהונות שאחר שבע הזאות שנגמרה מצותו בר מיציקת הראש והוה ליה כקדשים שהזריקה מוציאתן מידי מעילה ור"ש סבר דבתר הזאות שבע אזלינן. ימלאנו שמן ולא דמי לחסר משיצק לו משנתן דלא ימלאנו והני מילי ביצק במצותו או נתן במצותו אבל בשלא במצותו כאילו לא יצק ולא נתן כלל. והקדים מתן בהונות למתן שבע כלומר נתן אלו ואלו אלא שהקדים. ויתחיל כתחלה על גבי בהונות דמתן שבע עלו לו ומהאי לוג אחר יתחיל כתחלה על גבי בהונות. וא"ת ומתן ז' איך עלו לו הרי חסר לוג במתן בהונות שהקדים דשלא במצותו נעשו ולא עלו לאו פירכא היא דלא חיישינן בחסר אלא אשמן שבלוג אבל אשמן שביד לא מעכב ולהכי נקט נמי נשפך הלוג דאי לאו דנשפך לא היה צריך להביא לוג אחר אלא היה חוזר ויוצק ממנו על ידו ונותן ממנו מתן בהונות אחר מתן שבע דדמי למי שקבל הדם בכוס ונשפך דאם יש דם הנפש יחזור ויקבל:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:10:8
@@ -6279,7 +6279,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:10:8)
 
 
-**הקדים**מתן בהונות זו לזו שהקדים בהן רגל לבהן יד. נתן מקצת מתנות בפנים כלומר מקצת מתן שבע שבעזרה. יביא לוג אחר כתחלה בפנים קסברי רבנן דכל שבע הזאות מצוה אחת וכן כל מתן בהונות מצוה אחת ור' אלעזר ור"ש סברי כל הזאה והזאה מצוה בפני עצמה וכן כל בהן ובהן מצוה בפני עצמה וכי היכי דפליגי הכא פליגי ביומא בשילהי הוציאו לו (יומא דף סא.) גבי פרים הנשרפין והתם מייתי פלוגתא דהכא גבי שמן. וכולם אין נאכלים וכי תימא מה אכילה שייך בהו הרי נשפכו אפשר שנשאר כטיפה או כשתים או יאספנו לאותו שנשפך. חוץ מן האחרון שהוא נאכל שבו גמר כל המתנות ור"א ור"ש סברי כולן נאכלין שבכולן נעשית כפרה:
+**הקדים** מתן בהונות זו לזו שהקדים בהן רגל לבהן יד. נתן מקצת מתנות בפנים כלומר מקצת מתן שבע שבעזרה. יביא לוג אחר כתחלה בפנים קסברי רבנן דכל שבע הזאות מצוה אחת וכן כל מתן בהונות מצוה אחת ור' אלעזר ור"ש סברי כל הזאה והזאה מצוה בפני עצמה וכן כל בהן ובהן מצוה בפני עצמה וכי היכי דפליגי הכא פליגי ביומא בשילהי הוציאו לו (יומא דף סא.) גבי פרים הנשרפין והתם מייתי פלוגתא דהכא גבי שמן. וכולם אין נאכלים וכי תימא מה אכילה שייך בהו הרי נשפכו אפשר שנשאר כטיפה או כשתים או יאספנו לאותו שנשפך. חוץ מן האחרון שהוא נאכל שבו גמר כל המתנות ור"א ור"ש סברי כולן נאכלין שבכולן נעשית כפרה:
 
 
 
@@ -6290,7 +6290,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:11:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:11:1)
 
 
-**שהביא**קרבנו עני. אחד עני ואחד עשיר שוין באשם שאפילו עני מביא כבש לאשם ואין חלוקין אלא בחטאת ועולה דעשיר מביא מן הבהמה ועני מביא מן העוף ב' תורים או ב' בני יונה ר' יהודה אזיל בתר אשם שהוא ראשון לכל הקרבנות דאם בשעת הבאת אשם היה עשיר ואח"כ העני גומר בעשירות ואם היה עני והעשיר גומר בעניות ור"ש אזיל בתר חטאת שאחר האשם החטאת קריבה תחלה וממין החטאת יש לו להביא העולה אם בהמה אם עוף ובפרק ד' מחוסרי כפרה (כריתות דף ט:) תניא ר' אליעזר בן יעקב אומר הכל הולך אחר צפרין ואמרינן התם אמר רב יהודה אמר רב שלשתן מקרא אחד דרשו אשר לא תשיג ידו בטהרתו ר' שמעון סבר דבר המכפרו ור' יהודה סבר דבר המכשירו ור' אליעזר בן יעקב סבר דבר הגורם לו טהרה ומאי נינהו ציפורין:
+**שהביא** קרבנו עני. אחד עני ואחד עשיר שוין באשם שאפילו עני מביא כבש לאשם ואין חלוקין אלא בחטאת ועולה דעשיר מביא מן הבהמה ועני מביא מן העוף ב' תורים או ב' בני יונה ר' יהודה אזיל בתר אשם שהוא ראשון לכל הקרבנות דאם בשעת הבאת אשם היה עשיר ואח"כ העני גומר בעשירות ואם היה עני והעשיר גומר בעניות ור"ש אזיל בתר חטאת שאחר האשם החטאת קריבה תחלה וממין החטאת יש לו להביא העולה אם בהמה אם עוף ובפרק ד' מחוסרי כפרה (כריתות דף ט:) תניא ר' אליעזר בן יעקב אומר הכל הולך אחר צפרין ואמרינן התם אמר רב יהודה אמר רב שלשתן מקרא אחד דרשו אשר לא תשיג ידו בטהרתו ר' שמעון סבר דבר המכפרו ור' יהודה סבר דבר המכשירו ור' אליעזר בן יעקב סבר דבר הגורם לו טהרה ומאי נינהו ציפורין:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:11:2
@@ -6298,7 +6298,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:11:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:11:2)
 
 
-**תניא**בתורת כהנים אשר תשיג ידו מאשר תשיג ידו את אשר תשיג ידו מה ת"ל שיכול אימתי אני אומר יביא קרבן בזמן שהוא עני מתחלתו היה עשיר והעני מניין ת"ל (ויקרא יד) אשר תשיג ידו. מאשר תשיג ידו (שם) מה ת"ל שיכול אימתי אני אומר שיגמור בעני בזמן שהתחיל בעני הביא אשמו והעני מניין ת"ל מאשר תשיג ידו. את אשר תשיג ידו (שם) מה ת"ל שיכול אימתי אני אומר שיגמור בעשיר בזמן שהתחיל בעשיר הביא את אשמו עני והעשיר מניין ת"ל את אשר תשיג ידו יכול אפילו קרבנו עני והעשיר יגמרנו בעני ת"ל (שם) אחד לחטאת ואחד לעולה שממין חטאת יביא עולה. למנחה שתקדום מנחת בהמה לחטאת העוף יכול אף יולדת שהביאה קרבן ענייה והעשירה תגמור בענייה ת"ל זאת. פי' היה עשיר והעני. תלתא קראי כתיבי חד להיה עשיר והעני קודם הבאת אשם דמביא קרבן עני וחד להיה עשיר בהבאת האשם והעני דמביא קרבן עני וחד להיה עני בשעת האשם והעשיר דמביא קרבן עשיר. יכול אפי' קרבנו כלומר חטאת ואע"ג דסתם סיפרא ר' יהודה כדאמרינן בפ"ב דקדושין על כרחין הא דלא כר' יהודה:
+**תניא** בתורת כהנים אשר תשיג ידו מאשר תשיג ידו את אשר תשיג ידו מה ת"ל שיכול אימתי אני אומר יביא קרבן בזמן שהוא עני מתחלתו היה עשיר והעני מניין ת"ל (ויקרא יד) אשר תשיג ידו. מאשר תשיג ידו (שם) מה ת"ל שיכול אימתי אני אומר שיגמור בעני בזמן שהתחיל בעני הביא אשמו והעני מניין ת"ל מאשר תשיג ידו. את אשר תשיג ידו (שם) מה ת"ל שיכול אימתי אני אומר שיגמור בעשיר בזמן שהתחיל בעשיר הביא את אשמו עני והעשיר מניין ת"ל את אשר תשיג ידו יכול אפילו קרבנו עני והעשיר יגמרנו בעני ת"ל (שם) אחד לחטאת ואחד לעולה שממין חטאת יביא עולה. למנחה שתקדום מנחת בהמה לחטאת העוף יכול אף יולדת שהביאה קרבן ענייה והעשירה תגמור בענייה ת"ל זאת. פי' היה עשיר והעני. תלתא קראי כתיבי חד להיה עשיר והעני קודם הבאת אשם דמביא קרבן עני וחד להיה עשיר בהבאת האשם והעני דמביא קרבן עני וחד להיה עני בשעת האשם והעשיר דמביא קרבן עשיר. יכול אפי' קרבנו כלומר חטאת ואע"ג דסתם סיפרא ר' יהודה כדאמרינן בפ"ב דקדושין על כרחין הא דלא כר' יהודה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:11:3
@@ -6306,7 +6306,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:11:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:11:3)
 
 
-**ת"ל**זאת. דזאת מיעוטא הוא למעוטי יולדת:
+**ת"ל** זאת. דזאת מיעוטא הוא למעוטי יולדת:
 
 
 
@@ -6317,7 +6317,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:1](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:1)
 
 
-**שהביא**קרבן עשיר יצא. אפילו לכתחלה מביא ותבא עליו ברכה ואיידי דתנא סיפא לא יצא תנא רישא יצא וכולהו דריש בת"כ מקראי:
+**שהביא** קרבן עשיר יצא. אפילו לכתחלה מביא ותבא עליו ברכה ואיידי דתנא סיפא לא יצא תנא רישא יצא וכולהו דריש בת"כ מקראי:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:12:2
@@ -6325,7 +6325,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:2)
 
 
-**וכן**כל קרבן שהיא חייבת. כגון דלידה וזיבה וסוטה חייב הבעל להביא על אשתו אבל אם אכלה את החלב או שחללה שבת אין הבעל חייב:
+**וכן** כל קרבן שהיא חייבת. כגון דלידה וזיבה וסוטה חייב הבעל להביא על אשתו אבל אם אכלה את החלב או שחללה שבת אין הבעל חייב:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:12:3
@@ -6333,7 +6333,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:3)
 
 
-**תניא**בת"כ זאת תורת אשר בו נגע צרעת (ויקרא י״ד:ל״ב) מלמד שהעני שהביא קרבן עשיר יצא יכול אף עשיר שהביא קרבן עני יצא ת"ל זאת תורת אשר בו נגע צרעת מלמד שמביא אדם ע"י בנו וע"י בתו וע"י עבדו וע"י שפחתו קרבן עני ומאכילן בזבחים יכול אף ע"י אשתו יביא קרבן עני ת"ל זאת דברי ר' יהודה א"ר יהודה לפיכך אם פטרה אינו חייב לה שכך היא כותבת לו אחריות דאית לי עליך מן קדמת דנא: (הגה"ה. בריש המקבל מייתי לה והיא כתובה בספרים בשיבוש ורבינו שמשון הגיה אותה כך ע"כ*):
+**תניא** בת"כ זאת תורת אשר בו נגע צרעת (ויקרא י״ד:ל״ב) מלמד שהעני שהביא קרבן עשיר יצא יכול אף עשיר שהביא קרבן עני יצא ת"ל זאת תורת אשר בו נגע צרעת מלמד שמביא אדם ע"י בנו וע"י בתו וע"י עבדו וע"י שפחתו קרבן עני ומאכילן בזבחים יכול אף ע"י אשתו יביא קרבן עני ת"ל זאת דברי ר' יהודה א"ר יהודה לפיכך אם פטרה אינו חייב לה שכך היא כותבת לו אחריות דאית לי עליך מן קדמת דנא: (הגה"ה. בריש המקבל מייתי לה והיא כתובה בספרים בשיבוש ורבינו שמשון הגיה אותה כך ע"כ*):
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:12:4
@@ -6349,7 +6349,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:5](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:12:5)
 
 
-**תניא**בספרי זוטא והביא את קרבנה עליה יכול אף בזמן שחללה שבת ת"ל קרבנה כשאמר את קרבנה לרבות קרבן נגעה וזיבתה ומה ראית לרבות את אלו ולמעט את אלו מרבה אני את אלו שהן באין לטהרה וממעט אני את אלו שאין באין אלא לכפרה:
+**תניא** בספרי זוטא והביא את קרבנה עליה יכול אף בזמן שחללה שבת ת"ל קרבנה כשאמר את קרבנה לרבות קרבן נגעה וזיבתה ומה ראית לרבות את אלו ולמעט את אלו מרבה אני את אלו שהן באין לטהרה וממעט אני את אלו שאין באין אלא לכפרה:
 
 
 
@@ -6368,7 +6368,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:2](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:2)
 
 
-**תניא**בתוספתא [פ"ט] שני מצורעים שנתערבו כדאותיהן זה נותן שלו לזה וזה נותן שלו לזה נתערבו פרידיהן זה נותן שלו לזה וזה נותן שלו לזה ואם הזה משניהם על א' מהם יצא נתערבו אשמותיהן זה ישחט לשם מיטהר וזה ישחוט לשם מיטהר מזה [א] על שניהם נתערבו חטאתיהן זו תשחט לשם מה שהיא וזו תשחט לשם מה שהיא מתה אחת מן החטאות יביאו חטאת בשותפות ויתנו עליה ותאכל נזרק דם של א' מהן ומת א' מן המצורעין חטאת [ב] (דפרשי) [דמפרשה]*) מתה ואם שחוטה היא הדם ישפך ותעובר צורתה ותצא לבית השריפה מהו [ג] השאילה לתקן מצורע אחר הנשאר זה שאלו אנשי אלכסנדריא את ר' יהושע ואמר להן להביא חטאת בהמה אינו יכול שאין חטאת בהמה באה על הספק חטאת העוף אינו יכול שהעשיר שהביא קרבן עני לא יצא הא כיצד יכתוב נכסיו לאחרים ונמצא עני ומביא חטאת העוף אמר להם ר' יהושע עכשיו שאלתם דבר חכמה:
+**תניא** בתוספתא [פ"ט] שני מצורעים שנתערבו כדאותיהן זה נותן שלו לזה וזה נותן שלו לזה נתערבו פרידיהן זה נותן שלו לזה וזה נותן שלו לזה ואם הזה משניהם על א' מהם יצא נתערבו אשמותיהן זה ישחט לשם מיטהר וזה ישחוט לשם מיטהר מזה [א] על שניהם נתערבו חטאתיהן זו תשחט לשם מה שהיא וזו תשחט לשם מה שהיא מתה אחת מן החטאות יביאו חטאת בשותפות ויתנו עליה ותאכל נזרק דם של א' מהן ומת א' מן המצורעין חטאת [ב] (דפרשי) [דמפרשה]*) מתה ואם שחוטה היא הדם ישפך ותעובר צורתה ותצא לבית השריפה מהו [ג] השאילה לתקן מצורע אחר הנשאר זה שאלו אנשי אלכסנדריא את ר' יהושע ואמר להן להביא חטאת בהמה אינו יכול שאין חטאת בהמה באה על הספק חטאת העוף אינו יכול שהעשיר שהביא קרבן עני לא יצא הא כיצד יכתוב נכסיו לאחרים ונמצא עני ומביא חטאת העוף אמר להם ר' יהושע עכשיו שאלתם דבר חכמה:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:13:3
@@ -6376,7 +6376,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:3](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:3)
 
 
-**פי'**כדאותיהן מלשון כד והוא פיילי של חרס:
+**פי'** כדאותיהן מלשון כד והוא פיילי של חרס:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:13:4
@@ -6400,7 +6400,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:6](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:6)
 
 
-**יתנו**עליה. שתהא החיה לשם מי שהמתה שלו ותאכל דכשרה היא:
+**יתנו** עליה. שתהא החיה לשם מי שהמתה שלו ותאכל דכשרה היא:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:13:7
@@ -6408,7 +6408,7 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:7](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:7)
 
 
-**מת**אחד מן המצורעים והרי החטאות קיימות שתיהן ימותו דאיכא חדא שמתו בעליה ולא ידיעא וחטאת שמתו בעליה למיתה אזלא. ויביא חטאת כתחלה. המצורע הנשאר:
+**מת** אחד מן המצורעים והרי החטאות קיימות שתיהן ימותו דאיכא חדא שמתו בעליה ולא ידיעא וחטאת שמתו בעליה למיתה אזלא. ויביא חטאת כתחלה. המצורע הנשאר:
 
 
 ###### Rash MiShantz on Mishnah Negaim 14:13:8
@@ -6416,5 +6416,5 @@ Version (He): Talmud Bavli, Vilna, 1880. (Segments: 752, License: Public Domain)
 [https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:8](https://torahapp.org/share/book/Rash%20MiShantz%20on%20Mishnah%20Negaim/r/14:13:8)
 
 
-**נזרק**דם של אחד מהן ומת אחד מן המצורעים. היינו קרב קרבנו של אחד מהם דמתניתין דלענין החטאת שהופרשה ועומדת קתני הכא ודאי מתה ואם שחוטה היא דמה נשפך אבל לענין תקנת המצורע מה יעש' לאכול (בה) בקדשי' זו הית' שאלה של אנשי אלכסנדריא ולפי ששאלו לר' יהושע ג' דברי בורות כדאיתא בפרק תינוקת (נדה דף ע.) אמר להם על זו עכשיו שאלתם דבר חכמה:
+**נזרק** דם של אחד מהן ומת אחד מן המצורעים. היינו קרב קרבנו של אחד מהם דמתניתין דלענין החטאת שהופרשה ועומדת קתני הכא ודאי מתה ואם שחוטה היא דמה נשפך אבל לענין תקנת המצורע מה יעש' לאכול (בה) בקדשי' זו הית' שאלה של אנשי אלכסנדריא ולפי ששאלו לר' יהושע ג' דברי בורות כדאיתא בפרק תינוקת (נדה דף ע.) אמר להם על זו עכשיו שאלתם דבר חכמה:
 

@@ -2948,7 +2948,7 @@ The Gemara relates that **Ulla, when he would come from the house of his teacher
 **מַתְנִי׳** וְאֵלּוּ מִן הַהֲלָכוֹת שֶׁאָמְרוּ בַּעֲלִיַּית חֲנַנְיָה בֶּן חִזְקִיָּה בֶּן גָּרוֹן. שֶׁעָלוּ לְבַקְּרוֹ, נִמְנוּ, וְרַבּוּ בֵּית שַׁמַּאי עַל בֵּית הִלֵּל. וּשְׁמוֹנָה עָשָׂר דְּבָרִים גָּזְרוּ בּוֹ בַּיּוֹם.
 
 
-**MISHNA:** **And these are among the *halakhot* that** the Sages, **who went up to visit him, said in the upper story of Ḥananya ben Ḥizkiya ben Garon.** The precise nature of these *halakhot* will be explained in the Gemara. These *halakhot* are considered one unit because they share a distinctive element. Since many Sages were there, among them most of the generation’s Torah scholars in Eretz Yisrael, they engaged in discussion of various *halakhot* of the Torah. It turned out that when the people expressing opinions **were counted,** the students of **Beit Shammai outnumbered** the students of **Beit Hillel, and they issued decrees** with regard to **eighteen matters on that day** in accordance with the opinion of Beit Shammai.
+**MISHNA: And these are among the *halakhot* that** the Sages, **who went up to visit him, said in the upper story of Ḥananya ben Ḥizkiya ben Garon.** The precise nature of these *halakhot* will be explained in the Gemara. These *halakhot* are considered one unit because they share a distinctive element. Since many Sages were there, among them most of the generation’s Torah scholars in Eretz Yisrael, they engaged in discussion of various *halakhot* of the Torah. It turned out that when the people expressing opinions **were counted,** the students of **Beit Shammai outnumbered** the students of **Beit Hillel, and they issued decrees** with regard to **eighteen matters on that day** in accordance with the opinion of Beit Shammai.
 
 
 ###### Shabbat 13b:3
@@ -4281,7 +4281,7 @@ To this point, the Gemara was discussing a bonfire. However, the Gemara asks: Wh
 ״וְהָאָח לְפָנָיו מְבֹעָרֶת״. מַאי אָח? אָמַר רַב: אַחְווֹנָא. וּשְׁמוּאֵל אָמַר: עֵצִים שֶׁנִּדְלְקוּ בְּאַחְווֹנָא. הַהוּא דְּאָמַר לְהוּ מַאן בָּעֵי אַחְווֹנָא? אִשְׁתְּכַח עֲרַבְתָּא.
 
 
-Along the same lines, the Gemara cites a different verse that discusses burning fire, as it relates to King Jehoiakim: **“And the hearth [*aḥ*] was burning before him”** (Jeremiah 36:22). *Amora’im* disputed the question: **What is** the ***aḥ***mentioned in the verse? **Rav said** that it means **willow branch** [***aḥvana*]. And Shmuel said:** It is referring to **wood that was lit with *aḥvana*,** meaning with fraternity [*aḥva*], i.e., that each piece of wood is lit from another, even small ones from large ones. The meaning of the word *aḥvana* was forgotten; the Gemara relates that **this** man, **who said to** people in the marketplace: **Who wants *aḥvana*? And he was found** to be selling **willow,** and therefore, the meaning of the word was understood.
+Along the same lines, the Gemara cites a different verse that discusses burning fire, as it relates to King Jehoiakim: **“And the hearth [*aḥ*] was burning before him”** (Jeremiah 36:22). *Amora’im* disputed the question: **What is** the ***aḥ*** mentioned in the verse? **Rav said** that it means **willow branch** [***aḥvana*]. And Shmuel said:** It is referring to **wood that was lit with *aḥvana*,** meaning with fraternity [*aḥva*], i.e., that each piece of wood is lit from another, even small ones from large ones. The meaning of the word *aḥvana* was forgotten; the Gemara relates that **this** man, **who said to** people in the marketplace: **Who wants *aḥvana*? And he was found** to be selling **willow,** and therefore, the meaning of the word was understood.
 
 
 ###### Shabbat 20a:9
@@ -4352,7 +4352,7 @@ on a similar note, **Rav Kahana said: Reeds that one tied them** into a bundle, 
 
 This mishna cites a list of fuels and wicks that one may not use in kindling the Shabbat lights, either because their use might induce one to perform a prohibited labor on Shabbat or because they are not in keeping with the deference due Shabbat. The mishna begins by listing the materials that one may not use as wicks. That is followed by a list of the substances that one may not use as fuel.
 
-**MISHNA:** **With what may one light** the Shabbat lamp, **and with what may one not light** it? With regard to types of prohibited wicks, one may light **neither with cedar bast [*lekhesh*], nor with uncombed flax [*ḥosen*], nor with raw silk [*kalakh*], nor with willow bast [*petilat ha*’*idan*], nor with desert weed [*petilat hamidbar*], nor with green** moss **that is on** the **surface of the water.** With regard to types of prohibited oils, one may light **neither with pitch [*zefet*], nor with wax [*sha*’*ava*], nor with castor oil [*shemen kik*], nor with burnt oil [*shemen sereifa*], nor with** fat from **a sheep’s tail [*alya*], nor with tallow [*ḥelev*]. Naḥum the Mede says: One may light with boiled tallow. And the Rabbis say: Both** tallow that was **boiled and** tallow that was **not boiled, one may not light with them.**
+**MISHNA: With what may one light** the Shabbat lamp, **and with what may one not light** it? With regard to types of prohibited wicks, one may light **neither with cedar bast [*lekhesh*], nor with uncombed flax [*ḥosen*], nor with raw silk [*kalakh*], nor with willow bast [*petilat ha*’*idan*], nor with desert weed [*petilat hamidbar*], nor with green** moss **that is on** the **surface of the water.** With regard to types of prohibited oils, one may light **neither with pitch [*zefet*], nor with wax [*sha*’*ava*], nor with castor oil [*shemen kik*], nor with burnt oil [*shemen sereifa*], nor with** fat from **a sheep’s tail [*alya*], nor with tallow [*ḥelev*]. Naḥum the Mede says: One may light with boiled tallow. And the Rabbis say: Both** tallow that was **boiled and** tallow that was **not boiled, one may not light with them.**
 
 
 ###### Shabbat 20b:6
@@ -6072,7 +6072,7 @@ The Gemara comments: **From** the fact **that it is said** that the *taḥash* *
 **מַתְנִי׳** פְּתִילַת הַבֶּגֶד שֶׁקִּיפְּלָהּ וְלֹא הִבְהֲבָהּ, רַבִּי אֱלִיעֶזֶר אוֹמֵר: טְמֵאָה הִיא, וְאֵין מַדְלִיקִין בָּהּ. רַבִּי עֲקִיבָא אוֹמֵר טְהוֹרָה הִיא, וּמַדְלִיקִין בָּהּ.
 
 
-**MISHNA:** **The wick of a garment,** i.e., cloth made into a wick for a lamp, **that one folded it** into a size and shape suitable for a wick, **but did not** yet **singe it** slightly in order to facilitate its lighting, **Rabbi Eliezer says:** This wick is **ritually impure.** With regard to the laws of ritual impurity, it can, like other garments, still become ritually impure **and one may not light with it** on Shabbat. **Rabbi Akiva says: It is ritually pure and one may** even **light with it** on Shabbat.
+**MISHNA: The wick of a garment,** i.e., cloth made into a wick for a lamp, **that one folded it** into a size and shape suitable for a wick, **but did not** yet **singe it** slightly in order to facilitate its lighting, **Rabbi Eliezer says:** This wick is **ritually impure.** With regard to the laws of ritual impurity, it can, like other garments, still become ritually impure **and one may not light with it** on Shabbat. **Rabbi Akiva says: It is ritually pure and one may** even **light with it** on Shabbat.
 
 
 ###### Shabbat 28b:9
@@ -6353,7 +6353,7 @@ The Gemara answers that **Ulla reconciles** the objection **in accordance with h
 **מַתְנִי׳** הַמְכַבֶּה אֶת הַנֵּר מִפְּנֵי שֶׁהוּא מִתְיָרֵא מִפְּנֵי גּוֹיִם וּמִפְּנֵי לִיסְטִים, מִפְּנֵי רוּחַ רָעָה, מִפְּנֵי הַחוֹלֶה שֶׁיִּישַׁן — פָּטוּר. כְּחָס עַל הַנֵּר, כְּחָס עַל הַשֶּׁמֶן, כְּחָס עַל הַפְּתִילָה — חַיָּיב. רַבִּי יוֹסֵי פּוֹטֵר בְּכוּלָּן, חוּץ מִן הַפְּתִילָה — מִפְּנֵי שֶׁהוּא עוֹשָׂהּ פֶּחָם.
 
 
-**MISHNA:** **One who extinguishes the lamp** on Shabbat **because he is afraid due to gentiles,** from whom he is hiding in his home, **and due to thieves,** or if one is afraid **due to an evil spirit,** i.e., he is depressed and prefers sitting in the dark, or if he extinguished the flame **due to the sick person** so that he **will sleep,** he is **exempt.** However, in a case where he extinguishes the flame in order to **spare the lamp, spare the oil, or spare the wick,** he is **liable. Rabbi Yosei exempts** him **in all of** those cases, as in his opinion no labor prohibited by Torah law is being performed by extinguishing the flame, **except for** the case where he seeks to spare **the wick.** Only in that case is extinguishing a creative action **because he makes** the wick into **charcoal** by extinguishing the flame.
+**MISHNA: One who extinguishes the lamp** on Shabbat **because he is afraid due to gentiles,** from whom he is hiding in his home, **and due to thieves,** or if one is afraid **due to an evil spirit,** i.e., he is depressed and prefers sitting in the dark, or if he extinguished the flame **due to the sick person** so that he **will sleep,** he is **exempt.** However, in a case where he extinguishes the flame in order to **spare the lamp, spare the oil, or spare the wick,** he is **liable. Rabbi Yosei exempts** him **in all of** those cases, as in his opinion no labor prohibited by Torah law is being performed by extinguishing the flame, **except for** the case where he seeks to spare **the wick.** Only in that case is extinguishing a creative action **because he makes** the wick into **charcoal** by extinguishing the flame.
 
 
 
@@ -6367,7 +6367,7 @@ The Gemara answers that **Ulla reconciles** the objection **in accordance with h
 **גְּמָ׳** מִדְּקָתָנֵי סֵיפָא חַיָּיב — שְׁמַע מִינַּהּ רַבִּי יְהוּדָה הִיא. רֵישָׁא בְּמַאי עָסְקִינַן? אִי בְּחוֹלֶה שֶׁיֵּשׁ בּוֹ סַכָּנָה — ״מוּתָּר״ מִיבְּעֵי לֵיהּ. וְאִי בְּחוֹלֶה שֶׁאֵין בּוֹ סַכָּנָה ״חַיָּיב חַטָּאת״ מִיבְּעֵי לֵיהּ!
 
 
-**GEMARA:** **From** the fact that **it was taught** in **the latter clause** of the mishna that one who extinguishes a flame on Shabbat is **liable, conclude from it** that this mishna **is** in accordance with the opinion of **Rabbi Yehuda,** who holds that one who performs a prohibited labor on Shabbat is liable to bring a sin-offering even if it is a labor that is not necessary for its own sake [*melakha she*’*eina tzerikha legufa*]. In the mishna, one does not extinguish the flame to achieve the product produced by extinguishing it. He does so to prevent the light from shining. If so, **with what is the first clause** of the mishna **dealing? If** it is referring to one who extinguished the flame due **to a critically ill person,** the term exempt is imprecise. **It should have** said **permitted,** as it is permitted even *ab initio* to perform a prohibited labor on Shabbat in a case of danger. **And if** it is speaking **about a non-critically ill person,** why is one who extinguished the flame exempt? **It should have** said that one is **liable** to bring a **sin-offering.**
+**GEMARA: From** the fact that **it was taught** in **the latter clause** of the mishna that one who extinguishes a flame on Shabbat is **liable, conclude from it** that this mishna **is** in accordance with the opinion of **Rabbi Yehuda,** who holds that one who performs a prohibited labor on Shabbat is liable to bring a sin-offering even if it is a labor that is not necessary for its own sake [*melakha she*’*eina tzerikha legufa*]. In the mishna, one does not extinguish the flame to achieve the product produced by extinguishing it. He does so to prevent the light from shining. If so, **with what is the first clause** of the mishna **dealing? If** it is referring to one who extinguished the flame due **to a critically ill person,** the term exempt is imprecise. **It should have** said **permitted,** as it is permitted even *ab initio* to perform a prohibited labor on Shabbat in a case of danger. **And if** it is speaking **about a non-critically ill person,** why is one who extinguished the flame exempt? **It should have** said that one is **liable** to bring a **sin-offering.**
 
 
 ###### Shabbat 30a:2
@@ -7778,7 +7778,7 @@ The second object whose name was changed: That which was called **willow [*arava
 ״פָּתוּרָה״ — ״פָּתוּרְתָּא״, ״פָּתוּרְתָּא״ — ״פָּתוּרָה״. לְמַאי נָפְקָא מִינָּה? לְמִקָּח וּמִמְכָּר.
 
 
-The third item whose name was changed: That which was called ***petora***, originally meaning a large table, was called in later generations ***petorata*, and that which was called <b>*petorata*, orginally meaning a small table, was called <b>*petora*** in later generations. The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: With regard **to** the laws of **buying and selling.** A person who orders a *petora* should know that he ordered a small table and not a large one.</b></b>
+The third item whose name was changed: That which was called ***petora***, originally meaning a large table, was called in later generations ***petorata*, and that which was called *petorata*, orginally meaning a small table, was called *petora*** in later generations. The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: With regard **to** the laws of **buying and selling.** A person who orders a *petora* should know that he ordered a small table and not a large one.
 
 
 ###### Shabbat 36a:5
@@ -8340,7 +8340,7 @@ The mishna relates **a story about the people of** the city of **Tiberias, and t
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: גִּלְגֵּל מַאי? אָמַר רַב יוֹסֵף: גִּלְגֵּל — חַיָּיב חַטָּאת. אָמַר מָר בְּרֵיהּ דְּרָבִינָא: אַף אֲנַן נָמֵי תְּנֵינָא:
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: One who violated the *halakha* in the mishna and **slightly roasted** an egg next to an urn, **what is** the ruling? **Rav Yosef said: One** who **slightly cooked** an egg is **liable to** bring **a sin-offering,** as he performed the act of cooking on Shabbat, which is prohibited by Torah law. **Mar, son of Ravina, said: We also learned** something similar in the mishna:
+**GEMARA: A dilemma was raised before** the Sages: One who violated the *halakha* in the mishna and **slightly roasted** an egg next to an urn, **what is** the ruling? **Rav Yosef said: One** who **slightly cooked** an egg is **liable to** bring **a sin-offering,** as he performed the act of cooking on Shabbat, which is prohibited by Torah law. **Mar, son of Ravina, said: We also learned** something similar in the mishna:
 
 
 
@@ -9013,7 +9013,7 @@ The Gemara replies: **Do you think** that **Rabbi Shimon** ben Menasya **is refe
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי יְהוּדָה אַרֵישָׁא קָאֵי — וּלְקוּלָּא, אוֹ דִילְמָא אַסֵּיפָא קָאֵי — וּלְחוּמְרָא.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Is **Rabbi Yehuda referring to the first clause** of the mishna **and** being **lenient?** According to that possibility, the mishna prohibits placing spices into any boiling pot and Rabbi Yehuda holds that this only applies if there is fish brine or vinegar inside the pot. **Or perhaps he is referring to the latter clause of** the mishna **and** is being **stringent?** The Rabbis said that one is permitted to place spices into a bowl or a tureen, and Rabbi Yehuda came to add a stringency and say that if the bowl or tureen contains vinegar or brine, it is prohibited to place spices into it.
+**GEMARA: A dilemma was raised before** the Sages: Is **Rabbi Yehuda referring to the first clause** of the mishna **and** being **lenient?** According to that possibility, the mishna prohibits placing spices into any boiling pot and Rabbi Yehuda holds that this only applies if there is fish brine or vinegar inside the pot. **Or perhaps he is referring to the latter clause of** the mishna **and** is being **stringent?** The Rabbis said that one is permitted to place spices into a bowl or a tureen, and Rabbi Yehuda came to add a stringency and say that if the bowl or tureen contains vinegar or brine, it is prohibited to place spices into it.
 
 
 ###### Shabbat 42b:3
@@ -9068,7 +9068,7 @@ The Gemara replies: **Do you think** that **Rabbi Shimon** ben Menasya **is refe
 **גְּמָ׳** אָמַר רַב חִסְדָּא: אַף עַל פִּי שֶׁאָמְרוּ אֵין נוֹתְנִין כְּלִי תַּחַת תַּרְנְגוֹלֶת לְקַבֵּל בֵּיצָתָהּ, אֲבָל כּוֹפֶה עָלֶיהָ כְּלִי שֶׁלֹּא תִּשָּׁבֵר. אָמַר רַבָּה: מַאי טַעְמָא דְּרַב חִסְדָּא? קָסָבַר, תַּרְנְגוֹלֶת עֲשׂוּיָה לְהַטִּיל בֵּיצָתָהּ בָּאַשְׁפָּה, וְאֵינָהּ עֲשׂוּיָה לְהַטִּיל בֵּיצָתָהּ בִּמְקוֹם מִדְרוֹן. וְהַצָּלָה מְצוּיָה הִתִּירוּ, וְהַצָּלָה שֶׁאֵינָהּ מְצוּיָה — לֹא הִתִּירוּ.
 
 
-**GEMARA:** **Rav Ḥisda said: Although** the Sages **said** that **one may not place a vessel beneath a hen** preparing to lay an egg on Shabbat on an inclined surface, in order **to receive its egg** and prevent it from breaking when it falls; **however,** they permitted **overturning a vessel onto** an egg on Shabbat **so that it will not** be trampled and **break. Rabba said: What is Rav Ḥisda’s reason? He holds** that **a hen is likely to lay its egg in a garbage dump** and people or animals will oftentimes step on it, **but it is not likely to lay its egg on an inclined surface** where the egg could roll down and break. **And in a common** case of **preservation,** the Sages **permitted** overturning a vessel onto the egg that is located in the garbage dump to protect it from being broken. **And in an uncommon** case of **preservation,** i.e., placing a vessel beneath a hen to receive its egg so that it would not roll down an inclined surface, **they did not permit** doing so.
+**GEMARA: Rav Ḥisda said: Although** the Sages **said** that **one may not place a vessel beneath a hen** preparing to lay an egg on Shabbat on an inclined surface, in order **to receive its egg** and prevent it from breaking when it falls; **however,** they permitted **overturning a vessel onto** an egg on Shabbat **so that it will not** be trampled and **break. Rabba said: What is Rav Ḥisda’s reason? He holds** that **a hen is likely to lay its egg in a garbage dump** and people or animals will oftentimes step on it, **but it is not likely to lay its egg on an inclined surface** where the egg could roll down and break. **And in a common** case of **preservation,** the Sages **permitted** overturning a vessel onto the egg that is located in the garbage dump to protect it from being broken. **And in an uncommon** case of **preservation,** i.e., placing a vessel beneath a hen to receive its egg so that it would not roll down an inclined surface, **they did not permit** doing so.
 
 
 ###### Shabbat 42b:8
@@ -9385,7 +9385,7 @@ We learned in the mishna that **one may not make use of** the oil that drips fro
 **גְּמָ׳** תָּנוּ רַבָּנַן: מְטַלְטְלִין נֵר חָדָשׁ אֲבָל לֹא יָשָׁן, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: כׇּל הַנֵּרוֹת מִטַּלְטְלִין, חוּץ מִן הַנֵּר שֶׁהִדְלִיקוּ בּוֹ בְּשַׁבָּת. רַבִּי שִׁמְעוֹן אוֹמֵר: חוּץ מִן הַנֵּר הַדּוֹלֵק בְּשַׁבָּת. כָּבְתָה — מוּתָּר לְטַלְטְלָהּ. אֲבָל כּוֹס וּקְעָרָה וַעֲשָׁשִׁית לֹא יְזִיזֵם מִמְקוֹמָם. וְרַבִּי אֱלִיעֶזֶר בְּרַבִּי שִׁמְעוֹן אוֹמֵר: מִסְתַּפֵּק מִן הַנֵּר הַכָּבֶה וּמִן הַשֶּׁמֶן הַמְטַפְטֵף, וַאֲפִילּוּ בְּשָׁעָה שֶׁהַנֵּר דּוֹלֵק.
 
 
-**GEMARA:** **The Sages taught** the dispute in the mishna in greater detail in a *Tosefta*: **One may move a new** oil **lamp** on Shabbat **but not an old one;** this is **the statement of Rabbi Yehuda. Rabbi Meir says: All** oil **lamps may be moved** on Shabbat **except for an** oil **lamp that they kindled on** that **Shabbat.** Rabbi Meir does not hold that one must distance himself from objects that are disgusting. However, since the lamp was burning on Shabbat, it may not be moved, as it is an object set aside due to prohibition for the entire Shabbat. **Rabbi Shimon says:** All lamps may be moved **except for an** oil **lamp** that is **burning on Shabbat.** If the flame **was extinguished, one is permitted to move it. However, a cup and a bowl and a lantern** that are full of oil with a wick lit in them, **one may not move them from their place** even after the flame is extinguished. **And Rabbi Eliezer, son of Rabbi Shimon, says: One may supply** himself with oil **from an extinguished candle and from the oil that drips** from the lamp, **and even while the lamp is burning.**
+**GEMARA: The Sages taught** the dispute in the mishna in greater detail in a *Tosefta*: **One may move a new** oil **lamp** on Shabbat **but not an old one;** this is **the statement of Rabbi Yehuda. Rabbi Meir says: All** oil **lamps may be moved** on Shabbat **except for an** oil **lamp that they kindled on** that **Shabbat.** Rabbi Meir does not hold that one must distance himself from objects that are disgusting. However, since the lamp was burning on Shabbat, it may not be moved, as it is an object set aside due to prohibition for the entire Shabbat. **Rabbi Shimon says:** All lamps may be moved **except for an** oil **lamp** that is **burning on Shabbat.** If the flame **was extinguished, one is permitted to move it. However, a cup and a bowl and a lantern** that are full of oil with a wick lit in them, **one may not move them from their place** even after the flame is extinguished. **And Rabbi Eliezer, son of Rabbi Shimon, says: One may supply** himself with oil **from an extinguished candle and from the oil that drips** from the lamp, **and even while the lamp is burning.**
 
 
 ###### Shabbat 44a:5
@@ -10033,7 +10033,7 @@ The Gemara relates: **In the house of Rav Ḥama,** Rava’s grandfather, **ther
 **מַתְנִי׳** נוֹתְנִין כְּלִי תַּחַת הַנֵּר לְקַבֵּל נִיצוֹצוֹת, וְלֹא יִתֵּן לְתוֹכוֹ מַיִם מִפְּנֵי שֶׁהוּא מְכַבֶּה.
 
 
-**MISHNA:** **One may place a vessel beneath the** oil **lamp** in order **to receive** burning **sparks** of oil that fall from the lamp so that they will not cause a fire. **And he may not place water into** the vessel **because he** thereby **extinguishes** the sparks.
+**MISHNA: One may place a vessel beneath the** oil **lamp** in order **to receive** burning **sparks** of oil that fall from the lamp so that they will not cause a fire. **And he may not place water into** the vessel **because he** thereby **extinguishes** the sparks.
 
 
 ###### Shabbat 47b:4
@@ -10087,7 +10087,7 @@ The Gemara rejects this question in astonishment: **And** how can **you understa
 
 When a pot is removed from the fire on Shabbat eve it may be insulated in materials that preserve its heat, but not in materials that increase its heat. Raising the temperature of a pot is tantamount to cooking. The *mishnayot* that follow list those materials in which such a pot may be insulated on Shabbat eve and those materials in which it may not be insulated.
 
-**MISHNA:** **In what may one insulate** a pot of cooked food on Shabbat eve, **and in what may one not insulate** it? **One may neither insulate** it **in the solid residue** of produce that has been pressed free of its oil, **nor in manure, nor in salt, nor in lime, nor in sand, whether** those materials are **moist** or **whether** they are **dry.** All of these materials spontaneously generate heat when piled for an extended period. Therefore, they add heat to a pot insulated in them.
+**MISHNA: In what may one insulate** a pot of cooked food on Shabbat eve, **and in what may one not insulate** it? **One may neither insulate** it **in the solid residue** of produce that has been pressed free of its oil, **nor in manure, nor in salt, nor in lime, nor in sand, whether** those materials are **moist** or **whether** they are **dry.** All of these materials spontaneously generate heat when piled for an extended period. Therefore, they add heat to a pot insulated in them.
 
 
 ###### Shabbat 47b:9
@@ -10109,7 +10109,7 @@ When a pot is removed from the fire on Shabbat eve it may be insulated in materi
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: גֶּפֶת שֶׁל זֵיתִים תְּנַן, אֲבָל דְּשׁוּמְשְׁמִין שַׁפִּיר דָּמֵי, אוֹ דִילְמָא דְּשׁוּמְשְׁמִין תְּנַן וְכָל שֶׁכֵּן דְּזֵיתִים?!
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **Did we learn** with regard to **the residue of olives** in the mishna, **but** the residue **of sesame** seeds that were pressed for their oil, which produces less heat, may **well** be used for insulating food on Shabbat eve? **Or, perhaps, we learned** with regard to the residue **of sesame** in the mishna, **and all the more so** insulating food in the residue **of olives** is prohibited?
+**GEMARA: A dilemma was raised before** the Sages: **Did we learn** with regard to **the residue of olives** in the mishna, **but** the residue **of sesame** seeds that were pressed for their oil, which produces less heat, may **well** be used for insulating food on Shabbat eve? **Or, perhaps, we learned** with regard to the residue **of sesame** in the mishna, **and all the more so** insulating food in the residue **of olives** is prohibited?
 
 
 ###### Shabbat 47b:11
@@ -10459,7 +10459,7 @@ The Gemara continues with a similar question: **And that which Rabbi Oshaya taug
 **מַתְנִי׳** טוֹמְנִין בִּכְסוּת וּבְפֵירוֹת, בְּכַנְפֵי יוֹנָה וּבִנְסוֹרֶת שֶׁל חָרָשִׁים וּבִנְעוֹרֶת שֶׁל פִּשְׁתָּן דַּקָּה. רַבִּי יְהוּדָה אוֹסֵר בַּדַּקָּה וּמַתִּיר בַּגַּסָּה.
 
 
-**MISHNA:** **One** may **insulate** a pot of hot food on Shabbat eve **in clothing, in produce, in doves’ wings, in a carpenter’s wood-shavings, and in the chaff of fine flax. Rabbi Yehuda prohibits** doing so when it is **fine, and permits** doing so when it is **coarse.**
+**MISHNA: One** may **insulate** a pot of hot food on Shabbat eve **in clothing, in produce, in doves’ wings, in a carpenter’s wood-shavings, and in the chaff of fine flax. Rabbi Yehuda prohibits** doing so when it is **fine, and permits** doing so when it is **coarse.**
 
 
 ###### Shabbat 49a:6
@@ -10525,7 +10525,7 @@ The Gemara answers: **Come** and **hear** proof **as it was taught** in a *barai
 **מַתְנִי׳** טוֹמְנִין בְּשִׁלְחִין וּמְטַלְטְלִין אוֹתָן, בְּגִיזֵּי צֶמֶר וְאֵין מְטַלְטְלִין אוֹתָן. כֵּיצַד הוּא עוֹשֶׂה? נוֹטֵל אֶת הַכִּסּוּי, וְהֵן נוֹפְלוֹת.
 
 
-**MISHNA:** **One may insulate** cooked food on Shabbat eve **in** animal **hides and may move** those hides on Shabbat. So too, one may insulate food **in wool fleece and,** in contrast to hides, **one may not move** the fleece. **How,** then, **does one act** if he insulated food in fleece, and now wishes to remove the pot? **He lifts the cover,** which he is permitted to move, **and** the fleece **falls** by itself. He need not even touch it.
+**MISHNA: One may insulate** cooked food on Shabbat eve **in** animal **hides and may move** those hides on Shabbat. So too, one may insulate food **in wool fleece and,** in contrast to hides, **one may not move** the fleece. **How,** then, **does one act** if he insulated food in fleece, and now wishes to remove the pot? **He lifts the cover,** which he is permitted to move, **and** the fleece **falls** by itself. He need not even touch it.
 
 
 ###### Shabbat 49a:12
@@ -11175,7 +11175,7 @@ The Gemara records several rulings with regard to placing an object into another
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: מוּתָּר לְהַטְמִין אֶת הַצּוֹנֵן. אָמַר רַב יוֹסֵף: מַאי קָמַשְׁמַע לַן? תְּנֵינָא: מְמַלֵּא אָדָם קִיתוֹן וְנוֹתֵן תַּחַת הַכַּר אוֹ תַּחַת הַכֶּסֶת!
 
 
-**GEMARA:** **Rav Yehuda said** that **Shmuel said: It is permitted to insulate the cold** food on Shabbat to keep it cold. There is no concern that this will lead one to insulate hot food on Shabbat to keep it hot. **Rav Yosef said: What is** Shmuel **teaching us** with this statement? **We** already **learned** in our mishna: **One may fill a jug** with cold water on Shabbat **and place** it **beneath a pillow or a mattress** to prevent it from getting warm.
+**GEMARA: Rav Yehuda said** that **Shmuel said: It is permitted to insulate the cold** food on Shabbat to keep it cold. There is no concern that this will lead one to insulate hot food on Shabbat to keep it hot. **Rav Yosef said: What is** Shmuel **teaching us** with this statement? **We** already **learned** in our mishna: **One may fill a jug** with cold water on Shabbat **and place** it **beneath a pillow or a mattress** to prevent it from getting warm.
 
 
 ###### Shabbat 51a:4
@@ -11887,7 +11887,7 @@ The Gemara answers: **Didn’t Abaye** already **interpret** that *baraita* **in
 **מַתְנִי׳** חֲמוֹר יוֹצֵא בַּמַּרְדַּעַת בִּזְמַן שֶׁהִיא קְשׁוּרָה בּוֹ. זְכָרִים יוֹצְאִין לְבוּבִין. רְחֵלוֹת יוֹצְאוֹת שְׁחוּזוֹת, כְּבוּלוֹת וּכְבוּנוֹת. הָעִזִּים יוֹצְאוֹת צְרוּרוֹת. רַבִּי יוֹסֵי אוֹסֵר בְּכוּלָּן, חוּץ מִן הָרְחֵלִין הַכְּבוּנוֹת.
 
 
-**MISHNA:** **A donkey may go out** on Shabbat **with a saddlecloth** that protects it from the cold **when it is tied to** the animal, and there is no room for concern lest it fall. **Rams may go out *levuvin*. Ewes may go out *sheḥuzot, kevulot,* and *kevunot***. All of these terms are discussed and explained in the Gemara. **She-goats may go out** with their udders **bound. Rabbi Yosei prohibits** the animals from going out **with all** of **these** items, as he considers them burdens, **except for the ewes that are *kevunot*.**
+**MISHNA: A donkey may go out** on Shabbat **with a saddlecloth** that protects it from the cold **when it is tied to** the animal, and there is no room for concern lest it fall. **Rams may go out *levuvin*. Ewes may go out *sheḥuzot, kevulot,* and *kevunot***. All of these terms are discussed and explained in the Gemara. **She-goats may go out** with their udders **bound. Rabbi Yosei prohibits** the animals from going out **with all** of **these** items, as he considers them burdens, **except for the ewes that are *kevunot*.**
 
 
 ###### Shabbat 52b:20
@@ -11912,7 +11912,7 @@ The Gemara answers: **Didn’t Abaye** already **interpret** that *baraita* **in
 **גְּמָ׳** אָמַר שְׁמוּאֵל: וְהוּא שֶׁקְּשׁוּרָה לוֹ מֵעֶרֶב שַׁבָּת. אָמַר רַב נַחְמָן: מַתְנִיתִין נָמֵי דַּיְקָא, דְּקָתָנֵי: אֵין הַחֲמוֹר יוֹצֵא בַּמַּרְדַּעַת בִּזְמַן שֶׁאֵינָהּ קְשׁוּרָה לוֹ.
 
 
-**GEMARA:** **Shmuel said**: **And** with regard to the *halakha* taught in our mishna that a donkey may go out on Shabbat with its saddlecloth, **that** only applies to a case **where** it **was tied to** the animal **from Shabbat eve. Rav Naḥman said:** The wording of **our mishna is also precise** in support of Shmuel’s statement, **as it teaches** later in the chapter: **A donkey may not go out** into the public domain on Shabbat **with its saddlecloth when it is not tied to** its back.
+**GEMARA: Shmuel said**: **And** with regard to the *halakha* taught in our mishna that a donkey may go out on Shabbat with its saddlecloth, **that** only applies to a case **where** it **was tied to** the animal **from Shabbat eve. Rav Naḥman said:** The wording of **our mishna is also precise** in support of Shmuel’s statement, **as it teaches** later in the chapter: **A donkey may not go out** into the public domain on Shabbat **with its saddlecloth when it is not tied to** its back.
 
 
 ###### Shabbat 53a:2
@@ -12435,7 +12435,7 @@ Our mishna continues: **And the she-goats may go out** with their udders **bound
 **מַתְנִי׳** וּבַמָּה אֵינָהּ יוֹצְאָה? — לֹא יֵצֵא גָּמָל בִּמְטוּלְטֶלֶת, לֹא עָקוּד וְלֹא רָגוּל, וְכֵן שְׁאָר כׇּל הַבְּהֵמוֹת.
 
 
-**MISHNA:** **And with what may** an animal **not go out** into the public domain on Shabbat? **A camel may not go out with a saddlecloth, nor** may it go out ***akud* or *ragul***, which are different ways of tying its legs together, as will be explained in the Gemara. **And likewise,** tying **all other animals** in those manners is prohibited.
+**MISHNA: And with what may** an animal **not go out** into the public domain on Shabbat? **A camel may not go out with a saddlecloth, nor** may it go out ***akud* or *ragul***, which are different ways of tying its legs together, as will be explained in the Gemara. **And likewise,** tying **all other animals** in those manners is prohibited.
 
 
 ###### Shabbat 54a:10
@@ -12457,7 +12457,7 @@ And likewise, **one may not tie camels one to the other and pull** the lead came
 **גְּמָ׳**: תָּנָא לֹא יֵצֵא הַגָּמָל בִּמְטוּלְטֶלֶת הַקְּשׁוּרָה לוֹ בִּזְנָבוֹ, אֲבָל יוֹצֵא הוּא בִּמְטוּלְטֶלֶת הַקְּשׁוּרָה בִּזְנָבוֹ וּבְחוֹטַרְתּוֹ. אָמַר רַבָּה בַּר רַב הוּנָא: יוֹצֵא הַגָּמָל בִּמְטוּלְטֶלֶת הַקְּשׁוּרָה לוֹ בְּשִׁילְיְיתָא.
 
 
-**GEMARA:** **It was taught** in the *Tosefta*: **A camel may not go out with a saddlecloth tied to its tail** alone. **However, it may go out with a saddlecloth tied to** both **its tail and its hump,** as in that case one can assume that the saddlecloth will not fall off. **Rabba bar Rav Huna said: A** female **camel may go out with a saddlecloth tied to its afterbirth.** Because any movement of the saddlecloth will cause pain, the animal will not attempt to detach it. Therefore, there is no room for concern lest it fall.
+**GEMARA: It was taught** in the *Tosefta*: **A camel may not go out with a saddlecloth tied to its tail** alone. **However, it may go out with a saddlecloth tied to** both **its tail and its hump,** as in that case one can assume that the saddlecloth will not fall off. **Rabba bar Rav Huna said: A** female **camel may go out with a saddlecloth tied to its afterbirth.** Because any movement of the saddlecloth will cause pain, the animal will not attempt to detach it. Therefore, there is no room for concern lest it fall.
 
 
 ###### Shabbat 54a:12
@@ -13640,7 +13640,7 @@ The Gemara notes that Rabbi Yonatan **disagrees with Rav, as Rav said: There is 
 
 The mishna lists items that a woman may or may not carry into, or wear in the public domain on Shabbat. This depends on whether the particular object is considered an ornament, which she may wear, or merely a burden for the woman, which she may not. Even if it is considered an ornament, there is still concern that she might remove it and carry it in her hand in the public domain, which is prohibited by Torah law.
 
-**MISHNA:** **With what** items may **a woman go out** into the public domain on Shabbat **and with what** items may **she not go out?**
+**MISHNA: With what** items may **a woman go out** into the public domain on Shabbat **and with what** items may **she not go out?**
 
 
 ###### Shabbat 57a:2
@@ -14780,7 +14780,7 @@ We also learned in the mishna: **Nor with a needle that is not perforated.** The
 **מַתְנִי׳** לֹא יֵצֵא הָאִישׁ בְּסַנְדָּל הַמְסוּמָּר. וְלֹא בְּיָחִיד, בִּזְמַן שֶׁאֵין בְּרַגְלוֹ מַכָּה. וְלֹא בִּתְפִילִּין, וְלֹא בְּקָמֵיעַ בִּזְמַן שֶׁאֵינוֹ מִן הַמּוּמְחֶה. וְלֹא בְּשִׁרְיוֹן וְלֹא בְּקַסְדָּא וְלֹא בְּמַגָּפַיִים. וְאִם יָצָא — אֵינוֹ חַיָּיב חַטָּאת.
 
 
-**MISHNA:** **A man may not go out** on Shabbat **with a spiked sandal,** as will be explained in the Gemara. **And** he may **not** go out **with a single** sandal **when there is no wound on his foot. And** he may **neither** go out **with phylacteries, nor with an amulet when it is not from an expert,** but rather it was written by someone who has not established a reputation as an expert in writing amulets that are effective for those who carry them. **And** he may **neither** go out **with *shiryon*, nor with a *kasda*, nor with *maggafayim*.** These terms will be explained in the Gemara. **And if he went out** into the public domain with any of these, **he is not liable to bring a sin-offering.**
+**MISHNA: A man may not go out** on Shabbat **with a spiked sandal,** as will be explained in the Gemara. **And** he may **not** go out **with a single** sandal **when there is no wound on his foot. And** he may **neither** go out **with phylacteries, nor with an amulet when it is not from an expert,** but rather it was written by someone who has not established a reputation as an expert in writing amulets that are effective for those who carry them. **And** he may **neither** go out **with *shiryon*, nor with a *kasda*, nor with *maggafayim*.** These terms will be explained in the Gemara. **And if he went out** into the public domain with any of these, **he is not liable to bring a sin-offering.**
 
 
 ###### Shabbat 60a:8
@@ -15496,7 +15496,7 @@ We learned in the mishna: **And** he may **neither** go out **with *shiryon*, no
 **מַתְנִי׳** לֹא תֵּצֵא אִשָּׁה בַּמַּחַט הַנְּקוּבָה, וְלֹא בְּטַבַּעַת שֶׁיֵּשׁ עָלֶיהָ חוֹתָם, וְלֹא בְּכוֹלֵיאָר, וְלֹא בְּכוֹבֶלֶת, וְלֹא בִּצְלוֹחִית שֶׁל פִּלְיָיטוֹן.
 
 
-**MISHNA:** **A woman may neither go out** to the public domain **with a perforated needle,** i.e., a standard needle with an eye, **nor with a ring that has a seal on it, nor with a *kulyar*, nor with a *kovelet*,** the identity of which will be discussed in the Gemara, **nor with a flask of balsam oil.**
+**MISHNA: A woman may neither go out** to the public domain **with a perforated needle,** i.e., a standard needle with an eye, **nor with a ring that has a seal on it, nor with a *kulyar*, nor with a *kovelet*,** the identity of which will be discussed in the Gemara, **nor with a flask of balsam oil.**
 
 
 ###### Shabbat 62a:8
@@ -17014,7 +17014,7 @@ We learned in the mishna: A woman may go out **with pepper and with a grain of s
 שֵׁן תּוֹתֶבֶת שֵׁן שֶׁל זָהָב, רַבִּי מַתִּיר וַחֲכָמִים אוֹסְרִין. אָמַר רַבִּי זֵירָא לֹא שָׁנוּ אֶלָּא שֶׁל זָהָב, אֲבָל בְּשֶׁל כֶּסֶף דִּבְרֵי הַכֹּל מוּתָּר. תַּנְיָא נָמֵי הָכִי: בְּשֶׁל כֶּסֶף דִּבְרֵי הַכֹּל מוּתָּר. שֶׁל זָהָב, רַבִּי מַתִּיר וַחֲכָמִים אוֹסְרִין.
 
 
-We learned in the mishna that the Sages disagree whether or not a woman may go out on Shabbat **with a false tooth** and **a gold tooth; Rabbi** Yehuda HaNasi **permits**doing so **and the Rabbis prohibit** doing so. **Rabbi Zeira said: They only taught** the dispute with regard to a **gold** tooth. Since it is precious, she might remove it from her mouth to show her friends and come to carry it. **However, with regard to a silver** tooth, which is less precious, there is no concern that she will remove it from her mouth. **Everyone agrees that it is permitted. That** opinion **was also taught** in a *baraita*: With regard to a tooth made **of silver, everyone agrees** that it is **permitted.** With regard to a tooth **of gold, Rabbi** Yehuda HaNasi **permits** going out with it **and the Rabbis prohibit** going out with it.
+We learned in the mishna that the Sages disagree whether or not a woman may go out on Shabbat **with a false tooth** and **a gold tooth; Rabbi** Yehuda HaNasi **permits** doing so **and the Rabbis prohibit** doing so. **Rabbi Zeira said: They only taught** the dispute with regard to a **gold** tooth. Since it is precious, she might remove it from her mouth to show her friends and come to carry it. **However, with regard to a silver** tooth, which is less precious, there is no concern that she will remove it from her mouth. **Everyone agrees that it is permitted. That** opinion **was also taught** in a *baraita*: With regard to a tooth made **of silver, everyone agrees** that it is **permitted.** With regard to a tooth **of gold, Rabbi** Yehuda HaNasi **permits** going out with it **and the Rabbis prohibit** going out with it.
 
 
 ###### Shabbat 65a:9
@@ -17226,7 +17226,7 @@ The Gemara elaborates: This is a **dilemma according to the one who said that on
 **מַתְנִי׳** הַקִּיטֵּעַ יוֹצֵא בְּקַב שֶׁלּוֹ — דִּבְרֵי רַבִּי מֵאִיר,
 
 
-**MISHNA:** **One with an amputated leg may go out** on Shabbat **with his wooden leg,** as it has the legal status of a shoe; this is **the statement of Rabbi Meir.**
+**MISHNA: One with an amputated leg may go out** on Shabbat **with his wooden leg,** as it has the legal status of a shoe; this is **the statement of Rabbi Meir.**
 
 
 
@@ -17295,7 +17295,7 @@ However, if one who is crippled to the extent that he cannot walk at all sits on
 **גְּמָ׳** אֲמַר לֵיהּ רָבָא לְרַב נַחְמָן: הֵיכִי תְּנַן? אֲמַר לֵיהּ: לָא יָדַעְנָא. הִילְכְתָא מַאי? אֲמַר לֵיהּ: לָא יָדַעְנָא.
 
 
-**GEMARA:** **Rava said to Rav Naḥman: How did we learn** the dispute in our mishna? Does Rabbi Meir rule that the amputee may go out with a wooden leg and foot and Rabbi Yosei prohibits him from doing so? Or is it Rabbi Meir who prohibited him from doing so, and Rabbi Yosei’s opinion is the lenient one? Rav Naḥman **said to him: I don’t know.** And Rava asked: **What is the *halakha*** in this matter? Rav Naḥman **said to him: I don’t know.**
+**GEMARA: Rava said to Rav Naḥman: How did we learn** the dispute in our mishna? Does Rabbi Meir rule that the amputee may go out with a wooden leg and foot and Rabbi Yosei prohibits him from doing so? Or is it Rabbi Meir who prohibited him from doing so, and Rabbi Yosei’s opinion is the lenient one? Rav Naḥman **said to him: I don’t know.** And Rava asked: **What is the *halakha*** in this matter? Rav Naḥman **said to him: I don’t know.**
 
 
 ###### Shabbat 66a:7
@@ -17818,7 +17818,7 @@ We learned in the mishna that **princes** may go out **with bells,** and the sam
 **מַתְנִי׳** יוֹצְאִין בְּבֵיצַת הַחַרְגּוֹל וּבְשֵׁן שׁוּעָל וּבְמַסְמֵר מִן הַצָּלוּב, מִשּׁוּם רְפוּאָה — דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹסְרִין אַף בַּחוֹל, מִשּׁוּם דַּרְכֵי הָאֱמוֹרִי.
 
 
-**MISHNA:** **One may go out** on Shabbat **with a locust egg, and with a fox tooth, and with a nail from the crucified, for** the purpose of **healing;** this is **the statement of Rabbi Meir. The Rabbis prohibit** using these remedies **even during the week, due to the** prohibition of following the **ways of the Amorite.** These are superstitious beliefs and the customs of gentiles from which one must distance oneself.
+**MISHNA: One may go out** on Shabbat **with a locust egg, and with a fox tooth, and with a nail from the crucified, for** the purpose of **healing;** this is **the statement of Rabbi Meir. The Rabbis prohibit** using these remedies **even during the week, due to the** prohibition of following the **ways of the Amorite.** These are superstitious beliefs and the customs of gentiles from which one must distance oneself.
 
 
 ###### Shabbat 67a:12
@@ -19486,7 +19486,7 @@ The mishna concludes: **These are the primary categories of labor.** The Gemara 
 **מַתְנִי׳** וְעוֹד כְּלָל אַחֵר אָמְרוּ: כׇּל הַכָּשֵׁר לְהַצְנִיעַ וּמַצְנִיעִין כָּמוֹהוּ וְהוֹצִיאוֹ בְּשַׁבָּת — חַיָּיב חַטָּאת עָלָיו. וְכֹל שֶׁאֵינוֹ כָּשֵׁר לְהַצְנִיעַ וְאֵין מַצְנִיעִין כָּמוֹהוּ וְהוֹצִיאוֹ בְּשַׁבָּת — אֵינוֹ חַיָּיב אֶלָּא הַמַּצְנִיעוֹ.
 
 
-**MISHNA:** **And they stated an additional principle** with regard to the *halakhot* of Shabbat. **Anything fit to store,** in the sense that it is large enough to make it worthwhile to store for future use, **and** people typically **store** items **like it, and one carried it out** into a prohibited domain **on Shabbat, he is liable to** bring **a sin-offering for** that action. **And anything not fit to store and** people typically do **not store** items **like it,** since it is too insignificant to warrant storage, **and one carried it out on Shabbat, only the one who stores it is liable.** By storing the item, one indicates that the item is significant to him, even though it is not significant for the typical person. Therefore, he alone is liable for carrying it out into a prohibited domain.
+**MISHNA: And they stated an additional principle** with regard to the *halakhot* of Shabbat. **Anything fit to store,** in the sense that it is large enough to make it worthwhile to store for future use, **and** people typically **store** items **like it, and one carried it out** into a prohibited domain **on Shabbat, he is liable to** bring **a sin-offering for** that action. **And anything not fit to store and** people typically do **not store** items **like it,** since it is too insignificant to warrant storage, **and one carried it out on Shabbat, only the one who stores it is liable.** By storing the item, one indicates that the item is significant to him, even though it is not significant for the typical person. Therefore, he alone is liable for carrying it out into a prohibited domain.
 
 
 ###### Shabbat 75b:8
@@ -19646,7 +19646,7 @@ The Gemara questions this principle: **And do any** items **that are not equal i
 **מַתְנִי׳** הַמּוֹצִיא אוֹכָלִים כִּגְרוֹגֶרֶת — חַיָּיב, וּמִצְטָרְפִין זֶה עִם זֶה מִפְּנֵי שֶׁשָּׁווּ בְּשִׁיעוּרֵיהֶן. חוּץ מִקְּלִיפָּתָן, וְגַרְעִינֵיהֶן, וְעוּקְצֵיהֶן, וְסוּבָּן, וּמוּרְסָנָן. רַבִּי יְהוּדָה אוֹמֵר: חוּץ מִקְּלִיפֵּי עֲדָשִׁין שֶׁמִּתְבַּשְּׁלוֹת עִמָּהֶן.
 
 
-**MISHNA:** **One who carries out** a measure of **foods** fit for human consumption **equivalent to** a **dried fig-bulk** into a domain where carrying is prohibited on Shabbat **is liable. And** all those foods **join together with one another** to constitute that amount **because they are equal in their measures.** This amount is calculated **without their shells, and their seeds, and their stems, and their bran,** the husk that comes off of the wheat kernel when pounded, **and their coarse bran** that remains in the flour. **Rabbi Yehuda says:** None of the shells are calculated, **except for the shells of lentils,** which join together with the lentils to comprise the measure for liability because **they are cooked** and eaten **with them.**
+**MISHNA: One who carries out** a measure of **foods** fit for human consumption **equivalent to** a **dried fig-bulk** into a domain where carrying is prohibited on Shabbat **is liable. And** all those foods **join together with one another** to constitute that amount **because they are equal in their measures.** This amount is calculated **without their shells, and their seeds, and their stems, and their bran,** the husk that comes off of the wheat kernel when pounded, **and their coarse bran** that remains in the flour. **Rabbi Yehuda says:** None of the shells are calculated, **except for the shells of lentils,** which join together with the lentils to comprise the measure for liability because **they are cooked** and eaten **with them.**
 
 
 ###### Shabbat 76b:3
@@ -19687,7 +19687,7 @@ We learned in the mishna that shells do not join together to constitute the meas
 מַתְנִי׳ **הַמּוֹצִיא יַיִן** — כְּדֵי מְזִיגַת הַכּוֹס. חָלָב — כְּדֵי גְמִיעָה. דְּבַשׁ — כְּדֵי לִיתֵּן עַל הַכָּתִית. שֶׁמֶן — כְּדֵי לָסוּךְ אֵבֶר קָטָן. מַיִם — כְּדֵי לָשׁוּף בָּהֶם אֶת הַקִּילוֹר. וּשְׁאָר כׇּל הַמַּשְׁקִין בִּרְבִיעִית, וְכׇל הַשּׁוֹפְכִין בִּרְבִיעִית. רַבִּי שִׁמְעוֹן אוֹמֵר: כּוּלָּן בִּרְבִיעִית, וְלֹא נֶאֶמְרוּ כׇּל הַשִּׁיעוּרִין הַלָּלוּ אֶלָּא לְמַצְנִיעֵיהֶן.
 
 
-**MISHNA:** **One who carries out** undiluted **wine** from a private domain to a public domain or vice versa is liable only for a measure **equivalent to** the wine typically **diluted in a cup.** Pure wine was diluted with water. The measure that determines liability for carrying out wine is a measure suitable to be diluted for a significant cup of wine. The measure that determines liability for carrying out **milk** is **equivalent to** that which is **swallowed** in one gulp. The measure that determines liability for carrying out **honey** is **equivalent** to that which is used **to place on a sore** caused by chafing. The measure that determines liability for carrying out **oil** is **equivalent** to that which is used **to spread on a small limb.** The measure that determines liability for carrying out **water** is **equivalent** to that which is used **to rub** and spread on **an eye bandage. And** the measure that determines liability for carrying out **all other liquids** is **a quarter** of a *log*. **And** the measure that determines liability for carrying out **all waste water** is **a quarter** of a *log*. **Rabbi Shimon says:** The measure that determines liability for **all** liquids is **a quarter** of a *log*. He further stated: **And all these measures were only stated with regard to those who store them.** One indicates that he considers these liquids significant by storing them. One is only liable for carrying out an object that is significant to him. Others, for whom these measures are insignificant, are not liable for carrying them out.
+**MISHNA: One who carries out** undiluted **wine** from a private domain to a public domain or vice versa is liable only for a measure **equivalent to** the wine typically **diluted in a cup.** Pure wine was diluted with water. The measure that determines liability for carrying out wine is a measure suitable to be diluted for a significant cup of wine. The measure that determines liability for carrying out **milk** is **equivalent to** that which is **swallowed** in one gulp. The measure that determines liability for carrying out **honey** is **equivalent** to that which is used **to place on a sore** caused by chafing. The measure that determines liability for carrying out **oil** is **equivalent** to that which is used **to spread on a small limb.** The measure that determines liability for carrying out **water** is **equivalent** to that which is used **to rub** and spread on **an eye bandage. And** the measure that determines liability for carrying out **all other liquids** is **a quarter** of a *log*. **And** the measure that determines liability for carrying out **all waste water** is **a quarter** of a *log*. **Rabbi Shimon says:** The measure that determines liability for **all** liquids is **a quarter** of a *log*. He further stated: **And all these measures were only stated with regard to those who store them.** One indicates that he considers these liquids significant by storing them. One is only liable for carrying out an object that is significant to him. Others, for whom these measures are insignificant, are not liable for carrying them out.
 
 
 ###### Shabbat 76b:7
@@ -19698,7 +19698,7 @@ We learned in the mishna that shells do not join together to constitute the meas
 **גְּמָ׳** תָּנָא: כְּדֵי מְזִיגַת כּוֹס יָפֶה. וּמַאי כּוֹס יָפֶה — כּוֹס שֶׁל בְּרָכָה. אָמַר רַב נַחְמָן אָמַר רַבָּה בַּר אֲבוּהּ: כּוֹס שֶׁל בְּרָכָה צָרִיךְ שֶׁיְּהֵא בּוֹ רוֹבַע רְבִיעִית, כְּדֵי שֶׁיִּמְזְגֶנּוּ וְיַעֲמוֹד עַל רְבִיעִית.
 
 
-**GEMARA:** **It was taught** in a *Tosefta*: The measure that determines liability for carrying out wine is **equivalent to** the wine **diluted** for **a significant cup** of wine. The Gemara explains: **And what is** the **significant cup** of wine to which the *Tosefta* referred? It is **a cup of blessing.** And **Rav Naḥman said** that **Rabba bar Avuh said: A cup of blessing must have a quarter** of **a quarter** of a *log* of undiluted wine **in it, so that one will dilute it** with water, **and** the cup **will contain a quarter** of a *log*. The ratio of dilution is typically three parts water to one part wine.
+**GEMARA: It was taught** in a *Tosefta*: The measure that determines liability for carrying out wine is **equivalent to** the wine **diluted** for **a significant cup** of wine. The Gemara explains: **And what is** the **significant cup** of wine to which the *Tosefta* referred? It is **a cup of blessing.** And **Rav Naḥman said** that **Rabba bar Avuh said: A cup of blessing must have a quarter** of **a quarter** of a *log* of undiluted wine **in it, so that one will dilute it** with water, **and** the cup **will contain a quarter** of a *log*. The ratio of dilution is typically three parts water to one part wine.
 
 
 ###### Shabbat 76b:8
@@ -20037,7 +20037,7 @@ The Gemara cites a *Tosefta*: **In what** case **are these matters,** the measur
 **מַתְנִי׳** הַמּוֹצִיא חֶבֶל — כְּדֵי לַעֲשׂוֹת אוֹזֶן לַקּוּפָּה. גֶּמִי — כְּדֵי לַעֲשׂוֹת תְּלַאי לַנָּפָה וְלַכְּבָרָה. רַבִּי יְהוּדָה אוֹמֵר: כְּדֵי לִיטּוֹל מִמֶּנּוּ מִדַּת מִנְעָל לַקָּטָן. נְיָיר — כְּדֵי לִכְתּוֹב עָלָיו קֶשֶׁר מוֹכְסִין. וְהַמּוֹצִיא קֶשֶׁר מוֹכְסִין — חַיָּיב.
 
 
-**MISHNA:** **One who carries out a rope** is liable in a measure **equivalent** to that which is used **to form an ear-shaped handle for a basket.** The measure that determines liability for carrying out **reed grass** is **equivalent** to that which is used **to make a loop for hanging a sifter or a sieve. Rabbi Yehuda says:** The measure for liability is **equivalent** to that which is used **to take the measure of a shoe for a child,** as the reed is used to measure the size of the foot. The measure that determines liability for carrying out **paper** is **equivalent** to that which is used **to write a tax receipt. And one who carries out a tax receipt** itself on Shabbat **is liable.**
+**MISHNA: One who carries out a rope** is liable in a measure **equivalent** to that which is used **to form an ear-shaped handle for a basket.** The measure that determines liability for carrying out **reed grass** is **equivalent** to that which is used **to make a loop for hanging a sifter or a sieve. Rabbi Yehuda says:** The measure for liability is **equivalent** to that which is used **to take the measure of a shoe for a child,** as the reed is used to measure the size of the foot. The measure that determines liability for carrying out **paper** is **equivalent** to that which is used **to write a tax receipt. And one who carries out a tax receipt** itself on Shabbat **is liable.**
 
 
 
@@ -20842,7 +20842,7 @@ The Gemara continues to discuss the issue: **One who needed to defecate and is u
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שִׁיעוּרָא דְרַבִּי מֵאִיר נְפִישׁ, אוֹ שִׁיעוּרָא דְרַבִּי יוֹסֵי נְפִישׁ? מִסְּבָרָא — שִׁיעוּרָא דְרַבִּי יוֹסֵי נְפִישׁ, וּמִקְּרָא — שִׁיעוּרָא דְרַבִּי מֵאִיר נְפִישׁ. דְּאִי סָלְקָא דַּעְתָּךְ שִׁיעוּרָא דְרַבִּי יוֹסֵי נְפִישׁ, לָיֵיט לַהּ בְּמָנָא זוּטְרָא, וַהֲדַר לָיֵיט לַהּ בְּמָנָא רַבָּה?! אָמַר אַבָּיֵי: [מַתְנִיתִין נָמֵי] לַחְתּוֹת אֵשׁ מִיקִידָה גְּדוֹלָה.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Is **the measure** stated by **Rabbi Meir greater, or** is **the measure** stated by **Rabbi Yosei greater?** The Gemara responds: **It is reasonable** to say that **the measure** of **Rabbi Yosei is greater; however,** based on the **verse** it appears that **the measure** of **Rabbi Meir is greater. As, if it enters your mind** to say that **the measure** of **Rabbi Yosei** with regard to the shard of earthenware **is greater,** would the prophet first **curse him** by saying that **a small vessel** will not be found, **and then curse him** by saying that **a larger vessel** will not be found? **Abaye said: The mishna is also** referring to a large shard of earthenware required **to stoke the fire of a large conflagration.** Even in the mishna, Rabbi Meir’s measure is larger.
+**GEMARA: A dilemma was raised before** the Sages: Is **the measure** stated by **Rabbi Meir greater, or** is **the measure** stated by **Rabbi Yosei greater?** The Gemara responds: **It is reasonable** to say that **the measure** of **Rabbi Yosei is greater; however,** based on the **verse** it appears that **the measure** of **Rabbi Meir is greater. As, if it enters your mind** to say that **the measure** of **Rabbi Yosei** with regard to the shard of earthenware **is greater,** would the prophet first **curse him** by saying that **a small vessel** will not be found, **and then curse him** by saying that **a larger vessel** will not be found? **Abaye said: The mishna is also** referring to a large shard of earthenware required **to stoke the fire of a large conflagration.** Even in the mishna, Rabbi Meir’s measure is larger.
 
 
 ###### Shabbat 82a:10
@@ -20872,7 +20872,7 @@ We learned in the mishna that **Rabbi Yosei said to him:** Is there **proof from
 מַתְנִי׳ **אָמַר רַבִּי עֲקִיבָא:** מִנַּיִין לַעֲבוֹדָה זָרָה שֶׁמְּטַמְּאָה בְּמַשָּׂא כְּנִדָּה, שֶׁנֶּאֱמַר: ״תִּזְרֵם כְּמוֹ דָוָה צֵא תֹּאמַר לוֹ״ — מָה נִדָּה מְטַמְּאָה בְּמַשָּׂא, אַף עֲבוֹדָה זָרָה מְטַמְּאָה בְּמַשָּׂא.
 
 
-**MISHNA:** **Rabbi Akiva said: From where** is it derived **that idolatry, e.g.,** a statue of a deity**, transmits impurity** imparted **by carrying** even when the person who carries it does not come into contact with it**, just as** a **menstruating woman** does? **As it is stated: “**And you will defile the silver overlays of your statues**,** and the golden plating of your idols**, you will cast them away as you would a menstruating woman [*dava*], you will tell it, get out”** (Isaiah 30:22). **Just as a menstruating woman transmits impurity** imparted **by carrying, so too, idolatry transmits impurity** imparted **by carrying.**
+**MISHNA: Rabbi Akiva said: From where** is it derived **that idolatry, e.g.,** a statue of a deity**, transmits impurity** imparted **by carrying** even when the person who carries it does not come into contact with it**, just as** a **menstruating woman** does? **As it is stated: “**And you will defile the silver overlays of your statues**,** and the golden plating of your idols**, you will cast them away as you would a menstruating woman [*dava*], you will tell it, get out”** (Isaiah 30:22). **Just as a menstruating woman transmits impurity** imparted **by carrying, so too, idolatry transmits impurity** imparted **by carrying.**
 
 
 ###### Shabbat 82a:13
@@ -21919,7 +21919,7 @@ Satan **returned and said before the Holy One, Blessed be He: Master of the Univ
 אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: מַאי דִּכְתִיב: ״וַיַּרְא הָעָם כִּי בֹשֵׁשׁ מֹשֶׁה״ — אַל תִּקְרֵי ״בּוֹשֵׁשׁ״, אֶלָּא ״בָּאוּ שֵׁשׁ״. בְּשָׁעָה שֶׁעָלָה מֹשֶׁה לַמָּרוֹם אָמַר לָהֶן לְיִשְׂרָאֵל: לְסוֹף אַרְבָּעִים יוֹם בִּתְחִלַּת שֵׁשׁ אֲנִי בָּא. לְסוֹף אַרְבָּעִים יוֹם בָּא שָׂטָן וְעִירְבֵּב אֶת הָעוֹלָם. אָמַר לָהֶן: מֹשֶׁה רַבְּכֶם הֵיכָן הוּא? אָמְרוּ לוֹ: עָלָה לַמָּרוֹם. אָמַר לָהֶן: בָּאוּ שֵׁשׁ, וְלֹא הִשְׁגִּיחוּ עָלָיו. מֵת, וְלֹא הִשְׁגִּיחוּ עָלָיו. הֶרְאָה לָהֶן דְּמוּת מִטָּתוֹ, וְהַיְינוּ דְּקָאָמְרִי לֵיהּ לְאַהֲרֹן: ״כִּי זֶה מֹשֶׁה הָאִישׁ וְגוֹ׳״.
 
 
-And **Rabbi Yehoshua ben Levi said: What** is the meaning of that **which is written: “And the people saw that Moses delayed [*boshesh*]** to come down from the mount” (Exodus 32:1)? **Do not read** the word in the verse as ***boshesh*; rather,** read it as ***ba’u shesh*, six** hours **have arrived. When Moses ascended on High, he told** **the Jewish people: In forty days, at the beginning of six** hours, **I will come. After forty days, Satan came and brought confusion to the world** by means of a storm, and it was impossible to ascertain the time. Satan **said to** the Jews: **Where is your teacher Moses?** They **said to him: He ascended on High.** He **said to them: Six** hours **have arrived** and he has not yet come. Surely he won’t. **And they paid him no attention.** Satan said to them: Moses **died. And they paid him no attention.** Ultimately, **he showed them an image of his** death-**bed** and an image of Moses’ corpse in a cloud. **And that is what** the Jewish people **said to Aaron: “For this Moses, the man** who brought us up out of the land of Egypt, we know not what has become of him” (Exodus 32:1).
+And **Rabbi Yehoshua ben Levi said: What** is the meaning of that **which is written: “And the people saw that Moses delayed [*boshesh*]** to come down from the mount” (Exodus 32:1)? **Do not read** the word in the verse as ***boshesh*; rather,** read it as ***ba’u shesh*, six** hours **have arrived. When Moses ascended on High, he told the Jewish people: In forty days, at the beginning of six** hours, **I will come. After forty days, Satan came and brought confusion to the world** by means of a storm, and it was impossible to ascertain the time. Satan **said to** the Jews: **Where is your teacher Moses?** They **said to him: He ascended on High.** He **said to them: Six** hours **have arrived** and he has not yet come. Surely he won’t. **And they paid him no attention.** Satan said to them: Moses **died. And they paid him no attention.** Ultimately, **he showed them an image of his** death-**bed** and an image of Moses’ corpse in a cloud. **And that is what** the Jewish people **said to Aaron: “For this Moses, the man** who brought us up out of the land of Egypt, we know not what has become of him” (Exodus 32:1).
 
 
 ###### Shabbat 89a:7
@@ -22156,7 +22156,7 @@ We learned in the mishna: The measure that determines liability for carrying out
 **מַתְנִי׳** הַמּוֹצִיא קוּפַּת הָרוֹכְלִין, אַף עַל פִּי שֶׁיֵּשׁ בָּהּ מִינִין הַרְבֵּה — אֵינוֹ חַיָּיב אֶלָּא חַטָּאת אַחַת. זֵרְעוֹנֵי גִינָּה — פָּחוֹת מִכִּגְרוֹגֶרֶת. רַבִּי יְהוּדָה בֶּן בְּתִירָה אוֹמֵר: חֲמִשָּׁה.
 
 
-**MISHNA:** **One who carries out a merchant’s basket, even if there are many types** of spices and jewelry **in it, is obligated** to bring **only one sin-offering,** because he performed only one act of carrying out. The measure that determines liability for carrying out **garden seeds** on Shabbat is **less than a fig-bulk. Rabbi Yehuda ben Beteira says:** The measure for liability is **five** seeds.
+**MISHNA: One who carries out a merchant’s basket, even if there are many types** of spices and jewelry **in it, is obligated** to bring **only one sin-offering,** because he performed only one act of carrying out. The measure that determines liability for carrying out **garden seeds** on Shabbat is **less than a fig-bulk. Rabbi Yehuda ben Beteira says:** The measure for liability is **five** seeds.
 
 
 
@@ -22233,7 +22233,7 @@ We learned in the mishna that **Rabbi Yehuda says: Even one who carries out** a 
 מַתְנִי׳ **הַמַּצְנִיעַ לְזֶרַע** וּלְדוּגְמָא וְלִרְפוּאָה וְהוֹצִיאוֹ בְּשַׁבָּת — חַיָּיב בְּכׇל שֶׁהוּא. וְכׇל אָדָם — אֵין חַיָּיב עָלָיו אֶלָּא כְּשִׁיעוּרוֹ. חָזַר וְהִכְנִיסוֹ — אֵינוֹ חַיָּיב אֶלָּא כְּשִׁיעוּרוֹ.
 
 
-**MISHNA:** **One who stores** a seed **for sowing, or as a sample, or for medicinal purposes and carried it out on Shabbat is liable** for carrying out **any amount.** By storing that measure, he indicates that it is significant to him. Therefore, he is liable for carrying it, despite the fact that what he carried out is less than the halakhic measure that determines liability for that item. **And any** other **person is only liable** for carrying it out on Shabbat **if** he carries out **its measure** for liability. If one stored the seed, carried it out, **and then brought it back in,** with no intention to utilize it for the specific purpose for which he stored it, **he is only liable if** he brought in **its measure** for liability (Rav Shmuel Strashun).
+**MISHNA: One who stores** a seed **for sowing, or as a sample, or for medicinal purposes and carried it out on Shabbat is liable** for carrying out **any amount.** By storing that measure, he indicates that it is significant to him. Therefore, he is liable for carrying it, despite the fact that what he carried out is less than the halakhic measure that determines liability for that item. **And any** other **person is only liable** for carrying it out on Shabbat **if** he carries out **its measure** for liability. If one stored the seed, carried it out, **and then brought it back in,** with no intention to utilize it for the specific purpose for which he stored it, **he is only liable if** he brought in **its measure** for liability (Rav Shmuel Strashun).
 
 
 ###### Shabbat 90b:8
@@ -22360,7 +22360,7 @@ We learned in the mishna: If one stored the seed, carried it out, **and then bro
 **מַתְנִי׳** הַמּוֹצִיא אוֹכָלִין וּנְתָנָן עַל הָאַסְקוּפָּה, בֵּין שֶׁחָזַר וְהוֹצִיאָן, בֵּין שֶׁהוֹצִיאָן אַחֵר — פָּטוּר, מִפְּנֵי שֶׁלֹּא עָשָׂה מְלַאכְתּוֹ בְּבַת אַחַת. קוּפָּה שֶׁהִיא מְלֵיאָה פֵּירוֹת וּנְתָנָהּ עַל אַסְקוּפָּה הַחִיצוֹנָה, אַף עַל פִּי שֶׁרוֹב פֵּירוֹת מִבַּחוּץ — פָּטוּר, עַד שֶׁיּוֹצִיא אֶת כָּל הַקּוּפָּה.
 
 
-**MISHNA:** **One who carries out food** from his house on Shabbat **and placed it on the threshold** of the door, **whether he then carried it out** from the threshold into the public domain **or another person carried it out, he is exempt because he did not perform his prohibited labor** of carrying from domain to domain **all at once.** Similarly, if one **placed a basket that is full of fruit on the outer threshold,** which is in the public domain, and part of the basket remained inside, **even though most of** the **fruit** is **outside** in the public domain, he is **exempt until he carries out the entire basket.**
+**MISHNA: One who carries out food** from his house on Shabbat **and placed it on the threshold** of the door, **whether he then carried it out** from the threshold into the public domain **or another person carried it out, he is exempt because he did not perform his prohibited labor** of carrying from domain to domain **all at once.** Similarly, if one **placed a basket that is full of fruit on the outer threshold,** which is in the public domain, and part of the basket remained inside, **even though most of** the **fruit** is **outside** in the public domain, he is **exempt until he carries out the entire basket.**
 
 
 ###### Shabbat 91b:4
@@ -22506,7 +22506,7 @@ These are contrary to their opinions stated above. The Gemara answers: **Reverse
 **מַתְנִי׳** הַמּוֹצִיא, בֵּין בִּימִינוֹ בֵּין בִּשְׂמֹאלוֹ, בְּתוֹךְ חֵיקוֹ אוֹ עַל כְּתֵיפָיו — חַיָּיב, שֶׁכֵּן מַשָּׂא בְּנֵי קְהָת. כִּלְאַחַר יָדוֹ, בְּרַגְלוֹ, בְּפִיו וּבְמַרְפְּקוֹ, בְּאׇזְנוֹ וּבִשְׂעָרוֹ, וּבְפוּנְדָּתוֹ וּפִיהָ לְמַטָּה, בֵּין פּוּנְדָּתוֹ לַחֲלוּקוֹ, וּבִשְׂפַת חֲלוּקוֹ, בְּמִנְעָלוֹ, בְּסַנְדָּלוֹ — פָּטוּר, שֶׁלֹּא הוֹצִיא כְּדֶרֶךְ הַמּוֹצִיאִין.
 
 
-**MISHNA:** **One who carries out** an object into the public domain on Shabbat, **whether** he carried it out **in his right** hand **or in his left** hand, whether he carried it **in his lap or on his shoulders, he is liable.** All of these are typical methods of carrying out an object, **as** this was the method of **carrying** the sacred vessels of the Tabernacle employed **by the sons of Kehat** in the desert. All labors prohibited on Shabbat are derived from the Tabernacle, including the prohibited labor of carrying out from domain to domain. But one who carries an object out **in an** unusual, **backhanded** manner, or **with his foot,** or **with his mouth,** or **with his elbow, with his ear,** or **with his hair,** or **with his belt [*punda*] whose opening** faced **downward,** or **between his belt and his cloak,** or **with the hem of his cloak,** or **with his shoe,** or **with his sandal, he is exempt** because **he did not carry** it **out in a manner** typical **of those who carry.**
+**MISHNA: One who carries out** an object into the public domain on Shabbat, **whether** he carried it out **in his right** hand **or in his left** hand, whether he carried it **in his lap or on his shoulders, he is liable.** All of these are typical methods of carrying out an object, **as** this was the method of **carrying** the sacred vessels of the Tabernacle employed **by the sons of Kehat** in the desert. All labors prohibited on Shabbat are derived from the Tabernacle, including the prohibited labor of carrying out from domain to domain. But one who carries an object out **in an** unusual, **backhanded** manner, or **with his foot,** or **with his mouth,** or **with his elbow, with his ear,** or **with his hair,** or **with his belt [*punda*] whose opening** faced **downward,** or **between his belt and his cloak,** or **with the hem of his cloak,** or **with his shoe,** or **with his sandal, he is exempt** because **he did not carry** it **out in a manner** typical **of those who carry.**
 
 
 ###### Shabbat 92a:6
@@ -22517,7 +22517,7 @@ These are contrary to their opinions stated above. The Gemara answers: **Reverse
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: הַמּוֹצִיא מַשּׂאוֹי לְמַעְלָה מֵעֲשָׂרָה טְפָחִים — חַיָּיב, שֶׁכֵּן מַשָּׂא בְּנֵי קְהָת. וּמַשָּׂא בְּנֵי קְהָת מְנָלַן? דִּכְתִיב: ״עַל הַמִּשְׁכָּן וְעַל הַמִּזְבֵּחַ סָבִיב״ — מַקִּישׁ מִזְבֵּחַ לְמִשְׁכָּן: מָה מִשְׁכָּן עֶשֶׂר אַמּוֹת, אַף מִזְבֵּחַ עֶשֶׂר אַמּוֹת.
 
 
-**GEMARA:** **Rabbi Elazar said: One who carries out a load** from the private domain to the public domain, even if he does so at a height **above ten handbreadths,** which is beyond the parameters of the public domain, **he is liable, as** this was the method of **carrying** utilized **by the sons of Kehat.** The Gemara asks: **And from where do we** derive that the method of **carrying** utilized **by the sons of Kehat** was above ten handbreadths? The Gemara answers: **For it is written** about the Levites’ carrying: “And the hangings of the courtyard, and the screen for the courtyard entrance which **surrounds the Tabernacle, and the altar,** and its cords for all of its service” (Numbers 3:26). This verse **juxtaposes** the **altar to the Tabernacle.** It is derived that **just as the Tabernacle** was **ten cubits** high, **so too,** the **altar** was **ten cubits high.** The verse that indicates otherwise: “And you shall make the altar…and its height should be three cubits” (Exodus 27:1), must be understood differently.
+**GEMARA: Rabbi Elazar said: One who carries out a load** from the private domain to the public domain, even if he does so at a height **above ten handbreadths,** which is beyond the parameters of the public domain, **he is liable, as** this was the method of **carrying** utilized **by the sons of Kehat.** The Gemara asks: **And from where do we** derive that the method of **carrying** utilized **by the sons of Kehat** was above ten handbreadths? The Gemara answers: **For it is written** about the Levites’ carrying: “And the hangings of the courtyard, and the screen for the courtyard entrance which **surrounds the Tabernacle, and the altar,** and its cords for all of its service” (Numbers 3:26). This verse **juxtaposes** the **altar to the Tabernacle.** It is derived that **just as the Tabernacle** was **ten cubits** high, **so too,** the **altar** was **ten cubits high.** The verse that indicates otherwise: “And you shall make the altar…and its height should be three cubits” (Exodus 27:1), must be understood differently.
 
 
 ###### Shabbat 92a:7
@@ -22575,7 +22575,7 @@ The Gemara asks: **And from where do we** derive that **the Tabernacle itself** 
 **מַתְנִי׳** הַמִּתְכַּוֵּין לְהוֹצִיא לְפָנָיו, וּבָא לוֹ לְאַחֲרָיו — פָּטוּר. לְאַחֲרָיו וּבָא לוֹ לְפָנָיו — חַיָּיב. בֶּאֱמֶת אָמְרוּ: הָאִשָּׁה הַחוֹגֶרֶת בְּסִינָר, בֵּין מִלְּפָנֶיהָ וּבֵין מִלְּאַחֲרֶיהָ — חַיֶּיבֶת, שֶׁכֵּן רָאוּי לִהְיוֹת חוֹזֵר. רַבִּי יְהוּדָה אוֹמֵר: אַף מְקַבְּלֵי פִתְקִין.
 
 
-**MISHNA:** **One who intends to carry out** an object with the object **before him, and** as he was walking the object **came** to be carried **behind him, is exempt.** However, if he intended to carry it out **behind him and it came** to be carried **before him, he is liable. In truth they said: A woman who girded herself in a** pants-like ***sinar*** worn beneath the outer garments, **whether** she placed an object **before her or behind her,** and it came to be carried on the other side, **she is liable, as it is common** for the *sinar* **to be reversed. Rabbi Yehuda says: Even those** royal couriers, **who receive notes [*pittakin*],** carry those notes in their belts, and are not particular where on their belt they carry the notes (Rav Hai Gaon), are liable for carrying out the notes whether they carried them before them or behind them.
+**MISHNA: One who intends to carry out** an object with the object **before him, and** as he was walking the object **came** to be carried **behind him, is exempt.** However, if he intended to carry it out **behind him and it came** to be carried **before him, he is liable. In truth they said: A woman who girded herself in a** pants-like ***sinar*** worn beneath the outer garments, **whether** she placed an object **before her or behind her,** and it came to be carried on the other side, **she is liable, as it is common** for the *sinar* **to be reversed. Rabbi Yehuda says: Even those** royal couriers, **who receive notes [*pittakin*],** carry those notes in their belts, and are not particular where on their belt they carry the notes (Rav Hai Gaon), are liable for carrying out the notes whether they carried them before them or behind them.
 
 
 ###### Shabbat 92b:3
@@ -22663,7 +22663,7 @@ We learned in the mishna: **In truth they said: A woman who** girded herself in 
 **מַתְנִי׳** הַמּוֹצִיא כִּכָּר לִרְשׁוּת הָרַבִּים — חַיָּיב. הוֹצִיאוּהוּ שְׁנַיִם — פְּטוּרִין. לֹא יָכוֹל אֶחָד לְהוֹצִיאוֹ וְהוֹצִיאוּהוּ שְׁנַיִם — חַיָּיבִין. וְרַבִּי שִׁמְעוֹן פּוֹטֵר.
 
 
-**MISHNA:** **One who carries a** large **mass out to the public domain** on Shabbat **is liable.** If **two carried it out** together, **they are exempt** because neither performed a complete prohibited labor. However, if **one** person **is unable to carry it out** alone, **and** therefore **two** people **carried it out, they are liable. And Rabbi Shimon deems** them **exempt** even in that case.
+**MISHNA: One who carries a** large **mass out to the public domain** on Shabbat **is liable.** If **two carried it out** together, **they are exempt** because neither performed a complete prohibited labor. However, if **one** person **is unable to carry it out** alone, **and** therefore **two** people **carried it out, they are liable. And Rabbi Shimon deems** them **exempt** even in that case.
 
 
 ###### Shabbat 92b:11
@@ -22674,7 +22674,7 @@ We learned in the mishna: **In truth they said: A woman who** girded herself in 
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב, וְאָמְרִי לַהּ אָמַר אַבָּיֵי, וְאָמְרִי לַהּ בְּמַתְנִיתָא תָּנָא: זֶה יָכוֹל וְזֶה יָכוֹל — רַבִּי מֵאִיר מְחַיֵּיב, וְרַבִּי יְהוּדָה וְרַבִּי שִׁמְעוֹן פּוֹטְרִים. זֶה אֵינוֹ יָכוֹל וְזֶה אֵינוֹ יָכוֹל — רַבִּי יְהוּדָה וְרַבִּי מֵאִיר מְחַיְּיבִים וְרַבִּי שִׁמְעוֹן פּוֹטֵר. זֶה יָכוֹל וְזֶה אֵינוֹ יָכוֹל — דִּבְרֵי הַכֹּל חַיָּיב.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said, and some say** that **Abaye said** this, **and some say** that **it was taught in a *baraita*:** With regard to an action performed by two people, when **this** person **is capable** of performing it alone, **and that** person **is capable** of performing it alone, **Rabbi Meir deems** them **liable, and Rabbi Yehuda and Rabbi Shimon deem** them **exempt.** If both **this** person **is incapable and that** person **is incapable** of performing the action alone, and therefore they performed it together, **Rabbi Yehuda and Rabbi Meir deem** them **liable, and Rabbi Shimon deems** them **exempt.** If **this** person **is capable,** and **that** person **is incapable,** and they performed it together, **everyone agrees** that he is **liable.**
+**GEMARA: Rav Yehuda said** that **Rav said, and some say** that **Abaye said** this, **and some say** that **it was taught in a *baraita*:** With regard to an action performed by two people, when **this** person **is capable** of performing it alone, **and that** person **is capable** of performing it alone, **Rabbi Meir deems** them **liable, and Rabbi Yehuda and Rabbi Shimon deem** them **exempt.** If both **this** person **is incapable and that** person **is incapable** of performing the action alone, and therefore they performed it together, **Rabbi Yehuda and Rabbi Meir deem** them **liable, and Rabbi Shimon deems** them **exempt.** If **this** person **is capable,** and **that** person **is incapable,** and they performed it together, **everyone agrees** that he is **liable.**
 
 
 ###### Shabbat 92b:12
@@ -22856,7 +22856,7 @@ The *tanna* who recited *mishnayot* in the study hall **taught before Rav Naḥm
 **מַתְנִי׳** הַמּוֹצִיא אוֹכָלִין פָּחוֹת מִכְּשִׁיעוּר בִּכְלִי — פָּטוּר אַף עַל הַכְּלִי, שֶׁהַכְּלִי טְפֵלָה לוֹ, אֶת הַחַי בַּמִּטָּה — פָּטוּר אַף עַל הַמִּטָּה, שֶׁהַמִּטָּה טְפֵלָה לוֹ. אֶת הַמֵּת בַּמִּטָּה — חַיָּיב, וְכֵן כְּזַיִת מִן הַמֵּת וּכְזַיִת מִן הַנְּבֵלָה וְכַעֲדָשָׁה מִן הַשֶּׁרֶץ — חַיָּיב, וְרַבִּי שִׁמְעוֹן פּוֹטֵר.
 
 
-**MISHNA:** **One who carries out foods less than the measure** that determines liability for carrying out food **in a vessel** on Shabbat **is exempt, even for** carrying out **the vessel, because the vessel is secondary to** the food inside it. Since one is not liable for carrying out the food, he is not liable for carrying out the vessel either. Similarly, one who carries out a **living** person **on a bed is exempt, even for** carrying out **the bed, because the bed is secondary to** the person. One who carries out **a corpse on a bed is liable. And similarly,** one who carries out **an olive-bulk of a corpse, or an olive-bulk of an animal carcass, or a lentil-bulk of a creeping animal,** which are the minimal measures of these items that transmit ritual impurity, **is liable. And Rabbi Shimon deems** him **exempt.** He holds that one is only liable for performing a prohibited labor for its own sake. One who carries out an object in order to bring it to its destination is liable. However, people carry out a corpse or an animal carcass only to be rid of them.
+**MISHNA: One who carries out foods less than the measure** that determines liability for carrying out food **in a vessel** on Shabbat **is exempt, even for** carrying out **the vessel, because the vessel is secondary to** the food inside it. Since one is not liable for carrying out the food, he is not liable for carrying out the vessel either. Similarly, one who carries out a **living** person **on a bed is exempt, even for** carrying out **the bed, because the bed is secondary to** the person. One who carries out **a corpse on a bed is liable. And similarly,** one who carries out **an olive-bulk of a corpse, or an olive-bulk of an animal carcass, or a lentil-bulk of a creeping animal,** which are the minimal measures of these items that transmit ritual impurity, **is liable. And Rabbi Shimon deems** him **exempt.** He holds that one is only liable for performing a prohibited labor for its own sake. One who carries out an object in order to bring it to its destination is liable. However, people carry out a corpse or an animal carcass only to be rid of them.
 
 
 ###### Shabbat 93b:8
@@ -22867,7 +22867,7 @@ The *tanna* who recited *mishnayot* in the study hall **taught before Rav Naḥm
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמּוֹצִיא אוֹכָלִין כְּשִׁיעוּר, אִם בִּכְלִי — חַיָּיב עַל הָאוֹכָלִין וּפָטוּר עַל הַכְּלִי. וְאִם הָיָה כְּלִי צָרִיךְ לוֹ — חַיָּיב אַף עַל הַכְּלִי. שְׁמַע מִינַּהּ, אוֹכֵל שְׁנֵי זֵיתֵי חֵלֶב בְּהֶעְלֵם אֶחָד חַיָּיב שְׁתַּיִם! אָמַר רַב שֵׁשֶׁת: הָכָא בְּמַאי עָסְקִינַן — כְּגוֹן
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **One who carries out the measure** that determines liability for carrying out **foods in a vessel** on Shabbat **is liable for** carrying out **the food and exempt for** carrying out **the vessel. And if that vessel was needed by him** for another purpose, **he is liable even for** carrying out **the vessel.** The Gemara wonders with regard to the second *halakha*: Can we **conclude from it** that one who **eats two olive-bulks of forbidden fat in** the course of **one lapse of awareness is liable** to bring **two** sin-offerings? In that case, one who carries out a vessel with food inside it has performed two actions that fall under the rubric of one prohibited labor. Why should he be liable to bring two sin-offerings? **Rav Sheshet said: With what are we dealing here?** We are dealing with a case **where**
+**GEMARA: The Sages taught** in a *baraita*: **One who carries out the measure** that determines liability for carrying out **foods in a vessel** on Shabbat **is liable for** carrying out **the food and exempt for** carrying out **the vessel. And if that vessel was needed by him** for another purpose, **he is liable even for** carrying out **the vessel.** The Gemara wonders with regard to the second *halakha*: Can we **conclude from it** that one who **eats two olive-bulks of forbidden fat in** the course of **one lapse of awareness is liable** to bring **two** sin-offerings? In that case, one who carries out a vessel with food inside it has performed two actions that fall under the rubric of one prohibited labor. Why should he be liable to bring two sin-offerings? **Rav Sheshet said: With what are we dealing here?** We are dealing with a case **where**
 
 
 
@@ -22994,7 +22994,7 @@ The Gemara relates: There was **a corpse in** the city of **Derokera** and **Rav
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: מַחֲלוֹקֶת בַּיָּד, אֲבָל בִּכְלִי — חַיָּיב. פְּשִׁיטָא, ״זוֹ בָּזוֹ״ תְּנַן! מַהוּ דְּתֵימָא: רַבָּנַן בִּכְלִי נָמֵי פָּטְרִי, וְהָא דְּקָתָנֵי ״זוֹ בָּזוֹ״ — לְהוֹדִיעֲךָ כֹּחוֹ דְּרַבִּי אֱלִיעֶזֶר, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Rabbi Elazar said:** The **dispute** is specifically with regard to a case where one removes his fingernails **by hand; however,** everyone agrees that one is **liable** if he removes them **with a utensil.** The Gemara asks: This is **obvious. We** explicitly **learned** the phrase: **With one another,** in the mishna. The Gemara answers: **Lest you say** that **the Rabbis also exempt** one who removes his fingernail **with a utensil,** i.e., because one is not interested in the removed nail, he did not perform the prohibited labor of shearing, **and that which was taught** in the mishna: **With one another,** is intended **to convey the far-reaching nature of Rabbi Eliezer’s** statement that one is liable even in a case where he removed his fingernails with one another; therefore, Rabbi Elazar **teaches us** that this is not so.
+**GEMARA: Rabbi Elazar said:** The **dispute** is specifically with regard to a case where one removes his fingernails **by hand; however,** everyone agrees that one is **liable** if he removes them **with a utensil.** The Gemara asks: This is **obvious. We** explicitly **learned** the phrase: **With one another,** in the mishna. The Gemara answers: **Lest you say** that **the Rabbis also exempt** one who removes his fingernail **with a utensil,** i.e., because one is not interested in the removed nail, he did not perform the prohibited labor of shearing, **and that which was taught** in the mishna: **With one another,** is intended **to convey the far-reaching nature of Rabbi Eliezer’s** statement that one is liable even in a case where he removed his fingernails with one another; therefore, Rabbi Elazar **teaches us** that this is not so.
 
 
 ###### Shabbat 94b:7
@@ -23129,7 +23129,7 @@ One of the Sages **taught: A wise woman sprinkles** water on the floor of **her 
 **מַתְנִי׳** הַתּוֹלֵשׁ מֵעָצִיץ נָקוּב — חַיָּיב, וְשֶׁאֵינוֹ נָקוּב — פָּטוּר. וְרַבִּי שִׁמְעוֹן פּוֹטֵר בָּזֶה וּבָזֶה.
 
 
-**MISHNA:** **One who severs** a leaf or a fruit **from** a plant growing in **a perforated flowerpot** on Shabbat **is liable,** as a plant in a flowerpot with holes in it has the legal status of a plant connected to the ground. Picking from it is prohibited due to reaping. **And** one who picks from an **imperforated** pot **is exempt,** but it is prohibited to do so *ab initio*. **And Rabbi Shimon deems** one who does so **exempt in** both **this,** the case of the perforated flowerpot, **and that,** the case of the imperforated flowerpot.
+**MISHNA: One who severs** a leaf or a fruit **from** a plant growing in **a perforated flowerpot** on Shabbat **is liable,** as a plant in a flowerpot with holes in it has the legal status of a plant connected to the ground. Picking from it is prohibited due to reaping. **And** one who picks from an **imperforated** pot **is exempt,** but it is prohibited to do so *ab initio*. **And Rabbi Shimon deems** one who does so **exempt in** both **this,** the case of the perforated flowerpot, **and that,** the case of the imperforated flowerpot.
 
 
 ###### Shabbat 95a:8
@@ -23242,7 +23242,7 @@ Apropos the purification of an earthenware vessel, the Gemara cites that **Rava 
 מַתְנִי׳ **הַזּוֹרֵק** מֵרְשׁוּת הַיָּחִיד לִרְשׁוּת הָרַבִּים, מֵרְשׁוּת הָרַבִּים לִרְשׁוּת הַיָּחִיד — חַיָּיב. מֵרְשׁוּת הַיָּחִיד לִרְשׁוּת הַיָּחִיד וּרְשׁוּת הָרַבִּים בָּאֶמְצַע — רַבִּי עֲקִיבָא מְחַיֵּיב, וַחֲכָמִים פּוֹטְרִין.
 
 
-**MISHNA:** **One who throws** an object on Shabbat **from the private domain to the public domain** or **from the public domain to the private domain is liable.** However, one who throws an object **from the private domain to the** other **private domain, and** the object passes through **the public domain between** the two, **Rabbi Akiva deems him liable** for carrying into the public domain, **and the Rabbis deem** him **exempt.**
+**MISHNA: One who throws** an object on Shabbat **from the private domain to the public domain** or **from the public domain to the private domain is liable.** However, one who throws an object **from the private domain to the** other **private domain, and** the object passes through **the public domain between** the two, **Rabbi Akiva deems him liable** for carrying into the public domain, **and the Rabbis deem** him **exempt.**
 
 
 ###### Shabbat 96a:5
@@ -24435,7 +24435,7 @@ However, with regard to **oil** floating **on wine,** there is **a dispute betwe
 **מַתְנִי׳** הַזּוֹרֵק בַּיָּם אַרְבַּע אַמּוֹת — פָּטוּר. אִם הָיָה רְקַק מַיִם, וּרְשׁוּת הָרַבִּים מְהַלֶּכֶת בּוֹ, הַזּוֹרֵק לְתוֹכוֹ אַרְבַּע אַמּוֹת — חַיָּיב. וְכַמָּה הוּא רְקַק מַיִם — פָּחוֹת מֵעֲשָׂרָה טְפָחִים. רְקַק מַיִם וּרְשׁוּת הָרַבִּים מְהַלֶּכֶת בּוֹ, הַזּוֹרֵק בְּתוֹכוֹ אַרְבַּע אַמּוֹת — חַיָּיב.
 
 
-**MISHNA:** **One who throws** an object **four cubits into the sea is exempt. If there was a swamp and the public domain passes through it, one who throws** an object **four cubits into it is liable** like one who carried four cubits in the public domain. **And how** deep **is** this **swamp?** It is **less than ten handbreadths** deep. In the case of **a swamp that the public domain passes through, one who throws** an object **four cubits into** the swamp **is liable.**
+**MISHNA: One who throws** an object **four cubits into the sea is exempt. If there was a swamp and the public domain passes through it, one who throws** an object **four cubits into it is liable** like one who carried four cubits in the public domain. **And how** deep **is** this **swamp?** It is **less than ten handbreadths** deep. In the case of **a swamp that the public domain passes through, one who throws** an object **four cubits into** the swamp **is liable.**
 
 
 ###### Shabbat 100b:3
@@ -24446,7 +24446,7 @@ However, with regard to **oil** floating **on wine,** there is **a dispute betwe
 **גְּמָ׳** אֲמַר לֵיהּ הָהוּא מֵרַבָּנַן לְרָבָא: בִּשְׁלָמָא ״הִילּוּךְ״ ״הִילּוּךְ״ תְּרֵי זִימְנֵי, הָא קָא מַשְׁמַע לַן: הִילּוּךְ עַל יְדֵי הַדְּחָק — שְׁמֵיהּ הִילּוּךְ, תַּשְׁמִישׁ עַל יְדֵי הַדְּחָק — לָא שְׁמֵיהּ תַּשְׁמִישׁ. אֶלָּא ״רְקָק״ ״רְקָק״ תְּרֵי זִימְנֵי לְמָה לִי? חַד בִּימוֹת הַחַמָּה וְחַד בִּימוֹת הַגְּשָׁמִים. וּצְרִיכִי. דְּאִי תְּנָא חֲדָא, הֲוָה אָמֵינָא הָנֵי מִילֵּי בִּימוֹת הַחַמָּה, דַּעֲבִידִי אִינָשֵׁי דִּמְסַגִּי לְאֹקוֹרֵי נַפְשַׁיְיהוּ, אֲבָל בִּימוֹת הַגְּשָׁמִים — לָא. וְאִי אַשְׁמְעִינַן בִּימוֹת הַגְּשָׁמִים, דְּכֵיוָן דְּמִיטַּנְּפִי לָא אִיכְפַּת לְהוּ, אֲבָל בִּימוֹת הַחַמָּה — לָא.
 
 
-**GEMARA:** **One of the Sages said to Rava: Granted, passing passing** is mentioned **twice** in the mishna; **this teaches us** that **passage under duress is considered passage,** but **usage under duress is not considered usage. But why do I need it** to mention **swamp swamp twice?** Rava answered him: **One** case **is** referring **to the summer, and one** case **is** referring **to the winter. And** both cases **are necessary, as had** the mishna **taught** only **one** mention of swamp, I would have said that **these matters,** i.e., cases indicating that passage under duress is considered passage, **apply** only **in the summer because people commonly** pass through the swamp **to cool themselves; however, in the winter** I would have thought that it would **not** be so. **And had** the mishna **taught us** only the case of **winter,** I would have said that **since they are filthy** from mud anyway, **they do not mind** walking through the swamp, **but in the summer** it would **not** be so.
+**GEMARA: One of the Sages said to Rava: Granted, passing passing** is mentioned **twice** in the mishna; **this teaches us** that **passage under duress is considered passage,** but **usage under duress is not considered usage. But why do I need it** to mention **swamp swamp twice?** Rava answered him: **One** case **is** referring **to the summer, and one** case **is** referring **to the winter. And** both cases **are necessary, as had** the mishna **taught** only **one** mention of swamp, I would have said that **these matters,** i.e., cases indicating that passage under duress is considered passage, **apply** only **in the summer because people commonly** pass through the swamp **to cool themselves; however, in the winter** I would have thought that it would **not** be so. **And had** the mishna **taught us** only the case of **winter,** I would have said that **since they are filthy** from mud anyway, **they do not mind** walking through the swamp, **but in the summer** it would **not** be so.
 
 
 ###### Shabbat 100b:4
@@ -24479,7 +24479,7 @@ However, with regard to **oil** floating **on wine,** there is **a dispute betwe
 **מַתְנִי׳** הַזּוֹרֵק מִן הַיָּם לַיַּבָּשָׁה, וּמִן הַיַּבָּשָׁה לַיָּם, וּמִן הַיָּם לַסְּפִינָה, וּמִן הַסְּפִינָה לַיָּם, וּמִן הַסְּפִינָה לַחֲבֶירְתָּהּ — פָּטוּר. סְפִינוֹת קְשׁוּרוֹת זוֹ בָּזוֹ — מְטַלְטְלִין מִזּוֹ לָזוֹ. אִם אֵינָן קְשׁוּרוֹת, אַף עַל פִּי שֶׁמּוּקָּפוֹת — אֵין מְטַלְטְלִין מִזּוֹ לָזוֹ.
 
 
-**MISHNA:** **One who throws** an object **from the sea to dry land, or from dry land to the sea, or from the sea onto a boat, or from a boat into the sea, or from one boat to another is exempt** because the sea has the legal status of a *karmelit*. If **boats** are **tied together, one may carry** an object **from one to the other** on Shabbat. However, **if they are not tied, even though they are adjacent, one may not carry from one to the other.**
+**MISHNA: One who throws** an object **from the sea to dry land, or from dry land to the sea, or from the sea onto a boat, or from a boat into the sea, or from one boat to another is exempt** because the sea has the legal status of a *karmelit*. If **boats** are **tied together, one may carry** an object **from one to the other** on Shabbat. However, **if they are not tied, even though they are adjacent, one may not carry from one to the other.**
 
 
 ###### Shabbat 100b:7
@@ -24490,7 +24490,7 @@ However, with regard to **oil** floating **on wine,** there is **a dispute betwe
 **גְּמָ׳** אִיתְּמַר: סְפִינָה, רַב הוּנָא אָמַר: מוֹצִיאִין הֵימֶנָּה זִיז כׇּל שֶׁהוּא וּמְמַלֵּא. רַב חִסְדָּא וְרַבָּה בַּר רַב הוּנָא אָמְרִי: עוֹשֶׂה מְקוֹם אַרְבָּעָה וּמְמַלֵּא.
 
 
-**GEMARA:** **It was stated** that the Sages disagreed with regard to the manner in which one may draw seawater onto **a boat** on Shabbat. **Rav Huna said: One extends a projection of any size from** the side of the boat as a distinctive sign, **and fills** a receptacle with water from the sea. **Rav Ḥisda and Rabba bar Rav Huna say: One creates an area,** a frame **of four** by four handbreadths, **and fills** the water from inside it.
+**GEMARA: It was stated** that the Sages disagreed with regard to the manner in which one may draw seawater onto **a boat** on Shabbat. **Rav Huna said: One extends a projection of any size from** the side of the boat as a distinctive sign, **and fills** a receptacle with water from the sea. **Rav Ḥisda and Rabba bar Rav Huna say: One creates an area,** a frame **of four** by four handbreadths, **and fills** the water from inside it.
 
 
 ###### Shabbat 100b:8
@@ -24697,7 +24697,7 @@ The reason that the *halakha* is different **with regard to impurity is as it is
 **מַתְנִי׳** הַזּוֹרֵק, וְנִזְכַּר מֵאַחַר שֶׁיָּצְתָה מִיָּדוֹ, קְלָטָהּ אַחֵר, קְלָטָהּ כֶּלֶב אוֹ שֶׁנִּשְׂרְפָה — פָּטוּר. זָרַק לַעֲשׂוֹת חַבּוּרָה, בֵּין בְּאָדָם וּבֵין בַּבְּהֵמָה, וְנִזְכַּר עַד שֶׁלֹּא נַעֲשֵׂית חַבּוּרָה — פָּטוּר. זֶה הַכְּלָל: כׇּל חַיָּיבֵי חַטָּאוֹת — אֵינָן חַיָּיבִין עַד שֶׁתְּהֵא תְּחִלָּתָן וְסוֹפָן שְׁגָגָה. תְּחִלָּתָן שְׁגָגָה וְסוֹפָן זָדוֹן, תְּחִילָּתָן זָדוֹן וְסוֹפָן שְׁגָגָה — פְּטוּרִין, עַד שֶׁתְּהֵא תְּחִילָּתָן וְסוֹפָן שְׁגָגָה.
 
 
-**MISHNA:** **One who** unwittingly **throws** an object from one domain to another or one who throws an object four cubits within the public domain, **and after** the object **left his hand he remembered** that he is in violation of a prohibition, if **another caught it,** or if **a dog caught it, or if it was burned, he is exempt.** Similarly, if **one threw** a rock on Shabbat **to inflict a wound on a person or on an animal,** for which one is liable to bring a sin-offering, **and he remembered** that he was in violation of a prohibition **before** the **wound was inflicted, he is exempt. This is the principle: All** who are **liable** to bring **sin-offerings are only liable if the beginning** of their action **and the conclusion** of their action **are unwitting.** However, if **the beginning** of one’s action was **unwitting and the conclusion** was **intentional,** as he became aware that he was in violation of a prohibition, or if **the beginning** of one’s action was **intentional and the conclusion** was **unwitting,** the individuals in both of these cases **are exempt until** both **the beginning and the conclusion are unwitting.**
+**MISHNA: One who** unwittingly **throws** an object from one domain to another or one who throws an object four cubits within the public domain, **and after** the object **left his hand he remembered** that he is in violation of a prohibition, if **another caught it,** or if **a dog caught it, or if it was burned, he is exempt.** Similarly, if **one threw** a rock on Shabbat **to inflict a wound on a person or on an animal,** for which one is liable to bring a sin-offering, **and he remembered** that he was in violation of a prohibition **before** the **wound was inflicted, he is exempt. This is the principle: All** who are **liable** to bring **sin-offerings are only liable if the beginning** of their action **and the conclusion** of their action **are unwitting.** However, if **the beginning** of one’s action was **unwitting and the conclusion** was **intentional,** as he became aware that he was in violation of a prohibition, or if **the beginning** of one’s action was **intentional and the conclusion** was **unwitting,** the individuals in both of these cases **are exempt until** both **the beginning and the conclusion are unwitting.**
 
 
 ###### Shabbat 102a:2
@@ -24986,7 +24986,7 @@ We also learned in the mishna that **Rabban Shimon ben Gamliel says:** Even **on
 **מַתְנִי׳** הַחוֹרֵשׁ כׇּל שֶׁהוּא, הַמְנַכֵּשׁ וְהַמְקַרְסֵם וְהַמְזָרֵד כׇּל שֶׁהוּא — חַיָּיב. הַמְלַקֵּט עֵצִים, אִם לְתַקֵּן — כׇּל שֶׁהֵן, אִם לְהֶיסֵּק — כְּדֵי לְבַשֵּׁל בֵּיצָה קַלָּה. הַמְלַקֵּט עֲשָׂבִים, אִם לְתַקֵּן — כׇּל שֶׁהוּא, אִם לִבְהֵמָה — כִּמְלֹא פִי הַגְּדִי.
 
 
-**MISHNA:** **One who plows** is liable for plowing **any amount** of land on Shabbat. **One who weeds** and removes grass on Shabbat, **and one who removes dry branches and who prunes any amount is liable.** With regard to **one who gathers wood, if** he did so **to enhance** the tree or the land, he is liable for **any amount; if** he did so **for fuel,** he is liable for collecting a measure **equivalent** to that which is used **to cook an easily** cooked **egg.** With regard to **one who gathers grass, if** he did so **to enhance** the plants or the land, he is liable for **any amount; if** he did so to feed **an animal,** he is liable for collecting a measure **equivalent to a goat’s mouthful.**
+**MISHNA: One who plows** is liable for plowing **any amount** of land on Shabbat. **One who weeds** and removes grass on Shabbat, **and one who removes dry branches and who prunes any amount is liable.** With regard to **one who gathers wood, if** he did so **to enhance** the tree or the land, he is liable for **any amount; if** he did so **for fuel,** he is liable for collecting a measure **equivalent** to that which is used **to cook an easily** cooked **egg.** With regard to **one who gathers grass, if** he did so **to enhance** the plants or the land, he is liable for **any amount; if** he did so to feed **an animal,** he is liable for collecting a measure **equivalent to a goat’s mouthful.**
 
 
 ###### Shabbat 103a:5
@@ -25030,7 +25030,7 @@ The Gemara asks: **Aren’t all these** done **to enhance the land?** Each stalk
 **מַתְנִי׳** הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת, בֵּין בִּימִינוֹ בֵּין בִּשְׂמֹאלוֹ, בֵּין מִשֵּׁם אֶחָד בֵּין מִשְּׁנֵי שֵׁמוֹת בֵּין מִשְׁתֵּי סַמָּנִיּוֹת, בְּכׇל לָשׁוֹן — חַיָּיב. אָמַר רַבִּי יוֹסֵי: לֹא חִיְּיבוּ שְׁתֵּי אוֹתִיּוֹת אֶלָּא מִשּׁוּם רוֹשֵׁם, שֶׁכָּךְ כּוֹתְבִין עַל קַרְשֵׁי הַמִּשְׁכָּן לֵידַע אֵיזוֹ בֶּן זוּגוֹ. אָמַר רַבִּי יְהוּדָה: מָצִינוּ שֵׁם קָטָן מִשֵּׁם גָּדוֹל — ״שֵׁם״ מִשִּׁמְעוֹן וּמִשְּׁמוּאֵל, ״נֹחַ״ מִנָּחוֹר, ״דָּן״ מִדָּנִיאֵל, ״גָּד״ מִגַּדִּיאֵל.
 
 
-**MISHNA:** **One who writes two letters** on Shabbat, **whether** he did so **with his right** hand **or his left, whether** they were **the same letter or two** different **letters, whether** he did so **using two** different types of **ink, in any language, he is liable. Rabbi Yosei said: One is deemed liable** for writing **two letters only due to marking, as they** would **write** symbols **on** adjacent **beams of the Tabernacle to know which** beam was another beam’s **counterpart. Rabbi Yehuda said: We found** that one is liable for writing even if he did not complete what he was writing, so that he wrote **a small name** that constituted part **of a longer name,** e.g., **Shem [*shin mem*] from** the name **Shimon** or **from Shmuel; Noaḥ [*nun ḥet*] from Naḥor; Dan [*dalet nun*] from Daniel; Gad [*gimmel dalet*] from Gaddiel.** In all of these cases, the first two letters of the longer name constitute the shorter name.
+**MISHNA: One who writes two letters** on Shabbat, **whether** he did so **with his right** hand **or his left, whether** they were **the same letter or two** different **letters, whether** he did so **using two** different types of **ink, in any language, he is liable. Rabbi Yosei said: One is deemed liable** for writing **two letters only due to marking, as they** would **write** symbols **on** adjacent **beams of the Tabernacle to know which** beam was another beam’s **counterpart. Rabbi Yehuda said: We found** that one is liable for writing even if he did not complete what he was writing, so that he wrote **a small name** that constituted part **of a longer name,** e.g., **Shem [*shin mem*] from** the name **Shimon** or **from Shmuel; Noaḥ [*nun ḥet*] from Naḥor; Dan [*dalet nun*] from Daniel; Gad [*gimmel dalet*] from Gaddiel.** In all of these cases, the first two letters of the longer name constitute the shorter name.
 
 
 ###### Shabbat 103a:9
@@ -25447,7 +25447,7 @@ The Holy One, Blessed be He, **said to him** using another configuration of the 
 **מַתְנִי׳** הַכּוֹתֵב שְׁתֵּי אוֹתִיּוֹת בְּהֶעְלֵם אֶחָד — חַיָּיב. כָּתַב בִּדְיוֹ בְּסַם בְּסִיקְרָא בְּקוֹמוֹס וּבְקַנְקַנְתּוֹם וּבְכׇל דָּבָר שֶׁהוּא רוֹשֵׁם. עַל שְׁנֵי כּוֹתְלֵי זָוִיּוֹת וְעַל שְׁנֵי לוּחֵי פִינְקָס וְהֵן נֶהֱגִין זֶה עִם זֶה — חַיָּיב. הַכּוֹתֵב עַל בְּשָׂרוֹ — חַיָּיב. הַמְסָרֵט עַל בְּשָׂרוֹ — רַבִּי אֱלִיעֶזֶר מְחַיֵּיב חַטָּאת וַחֲכָמִים פּוֹטְרִין.
 
 
-**MISHNA:** **One who writes two letters** on Shabbat **during one lapse of awareness is liable.** The following substances used as ink are explained in the Gemara. One is liable if **he wrote with *deyo*, with *sam*, with *sikra*, with gum [*komos*], or with copper sulfate [*kankantom*] or with any substance that makes a mark.** If one wrote **on two walls** of a house that form **a corner, or on two parts of a writing tablet, and** the two items **are read together, he is liable. One who writes on his flesh** on Shabbat **is liable.** If **one** unwittingly **scratches** letters **on his flesh** on Shabbat, **Rabbi Eliezer deems** him **liable** to bring **a sin-offering and the Sages deem** him **exempt.**
+**MISHNA: One who writes two letters** on Shabbat **during one lapse of awareness is liable.** The following substances used as ink are explained in the Gemara. One is liable if **he wrote with *deyo*, with *sam*, with *sikra*, with gum [*komos*], or with copper sulfate [*kankantom*] or with any substance that makes a mark.** If one wrote **on two walls** of a house that form **a corner, or on two parts of a writing tablet, and** the two items **are read together, he is liable. One who writes on his flesh** on Shabbat **is liable.** If **one** unwittingly **scratches** letters **on his flesh** on Shabbat, **Rabbi Eliezer deems** him **liable** to bring **a sin-offering and the Sages deem** him **exempt.**
 
 
 ###### Shabbat 104b:2
@@ -25656,7 +25656,7 @@ We learned in the mishna If **one wrote one letter** as **an abbreviation [*nota
 מַתְנִי׳ רַבִּי אֱלִיעֶזֶר אוֹמֵר: **הָאוֹרֵג** שְׁלֹשָׁה חוּטִין בַּתְּחִילָּה וְאַחַת עַל הָאָרִיג — חַיָּיב. וַחֲכָמִים אוֹמְרִים: בֵּין בַּתְּחִילָּה בֵּין בַּסּוֹף — שִׁיעוּרוֹ שְׁנֵי חוּטִין. הָעוֹשֶׂה שְׁתֵּי בָתֵּי נִירִין בַּנִּירַיִם, בַּקֵּירוֹס, בַּנָּפָה, בַּכְּבָרָה וּבַסַּל — חַיָּיב. וְהַתּוֹפֵר שְׁתֵּי תְפִירוֹת, וְהַקּוֹרֵעַ עַל מְנָת לִתְפּוֹר שְׁתֵּי תְפִירוֹת.
 
 
-**MISHNA:** **Rabbi Eliezer says: One who weaves** on Shabbat is **liable** to bring a sin-offering if he wove **three threads at the beginning** of something new, **or** if he adds **one** thread **to a** preexisting **woven fabric. And the Rabbis say: Both at the beginning and at the end, its measure** for liability is **two threads. One who makes two meshes,** i.e., ties the threads of the warp, attaching them **to** either **the *nirin*** or **the *keiros*,** which will be explained in the Gemara, **in a winnow, sieve, or basket, is liable** for making meshes. **And one who sews** is liable if he sews **two stitches. And one who tears** is liable if he tears enough fabric **in order to sew two stitches** to repair it.
+**MISHNA: Rabbi Eliezer says: One who weaves** on Shabbat is **liable** to bring a sin-offering if he wove **three threads at the beginning** of something new, **or** if he adds **one** thread **to a** preexisting **woven fabric. And the Rabbis say: Both at the beginning and at the end, its measure** for liability is **two threads. One who makes two meshes,** i.e., ties the threads of the warp, attaching them **to** either **the *nirin*** or **the *keiros*,** which will be explained in the Gemara, **in a winnow, sieve, or basket, is liable** for making meshes. **And one who sews** is liable if he sews **two stitches. And one who tears** is liable if he tears enough fabric **in order to sew two stitches** to repair it.
 
 
 ###### Shabbat 105a:10
@@ -25667,7 +25667,7 @@ We learned in the mishna If **one wrote one letter** as **an abbreviation [*nota
 **גְּמָ׳** כִּי אֲתָא רַבִּי יִצְחָק תָּנֵי: ״שְׁתַּיִם״. וְהָאֲנַן תְּנַן: ״שָׁלֹשׁ״! לָא קַשְׁיָא: הָא בְּאַלִּימֵי, הָא בְּקַטִּינֵי. אָמְרִי לַהּ לְהַאי גִּיסָא, וְאָמְרִי לַהּ לְהַאי גִּיסָא. אָמְרִי לַהּ לְהַאי גִּיסָא: אַלִּימֵי — תְּלָתָא לָא סָתְרִי, תְּרֵי סָתְרִי. קַטִּינֵי — תְּרֵי נָמֵי לָא סָתְרִי. וְאָמְרִי לַהּ לְהַאי גִּיסָא: קַטִּינֵי — תְּלָתָא יְדִיעִי, תְּרֵי לָא יְדִיעִי. אַלִּימֵי — תְּרֵי נָמֵי יְדִיעִי.
 
 
-**GEMARA:** **When Rabbi Yitzḥak came** from Eretz Yisrael to Babylonia, **he taught** that Rabbi Eliezer said: **Two** threads is the measure that determines liability for beginning a weave. The Gemara asks: **Didn’t we learn three** in the mishna? The Gemara answers: This is **not difficult,** because **this** source is referring **to thick** threads and **that source** is referring **to thin** threads. **Some say it this way,** that one is liable when weaving two thick threads, **and some say it that way,** that one is liable when weaving two thin threads. The Gemara elaborates: **Some say it this way:** One who weaves **thick** threads, **three** threads **will not unravel,** but **two will unravel.** With regard to **thin** threads, **two will also not unravel. And some say it this way:** One who weaves **thin** threads, **three** threads **are conspicuous, two are not conspicuous.** With regard to **thick** threads, **two are also conspicuous.**
+**GEMARA: When Rabbi Yitzḥak came** from Eretz Yisrael to Babylonia, **he taught** that Rabbi Eliezer said: **Two** threads is the measure that determines liability for beginning a weave. The Gemara asks: **Didn’t we learn three** in the mishna? The Gemara answers: This is **not difficult,** because **this** source is referring **to thick** threads and **that source** is referring **to thin** threads. **Some say it this way,** that one is liable when weaving two thick threads, **and some say it that way,** that one is liable when weaving two thin threads. The Gemara elaborates: **Some say it this way:** One who weaves **thick** threads, **three** threads **will not unravel,** but **two will unravel.** With regard to **thin** threads, **two will also not unravel. And some say it this way:** One who weaves **thin** threads, **three** threads **are conspicuous, two are not conspicuous.** With regard to **thick** threads, **two are also conspicuous.**
 
 
 ###### Shabbat 105a:11
@@ -25747,7 +25747,7 @@ The Gemara explains: It is found in a case **where** a **pocketlike** protrusion
 **מַתְנִי׳** הַקּוֹרֵעַ בַּחֲמָתוֹ וְעַל מֵתוֹ, וְכׇל הַמְקַלְקְלִין — פְּטוּרִין. וְהַמְקַלְקֵל עַל מְנָת לְתַקֵּן — שִׁיעוּרוֹ כִּמְתַקֵּן. שִׁיעוּר הַמְלַבֵּן וְהַמְנַפֵּץ וְהַצּוֹבֵעַ וְהַטּוֹוֶה — כִּמְלֹא רֹחַב הַסִּיט כָּפוּל, וְהָאוֹרֵג שְׁנֵי חוּטִין — שִׁיעוּרוֹ כִּמְלֹא הַסִּיט.
 
 
-**MISHNA:** **One who rends** his garment **in his anger or** in anguish **over his dead** relative **is exempt. And anyone** else **who performs** labors **destructively** on Shabbat **is exempt. And one who** performs a labor **destructively in order to repair** is liable, and **his measure** for liability is equivalent to the measure for **one who** performs that labor **constructively. The measure** that determines liability **for one who whitens,** or **one who combs,** or **one who dyes,** or **one who spins** wool is **the full width of a double *sit*,** which is the distance between the forefinger and the middle finger. And for **one who weaves two threads, the measure** that determines liability **is one *sit*.**
+**MISHNA: One who rends** his garment **in his anger or** in anguish **over his dead** relative **is exempt. And anyone** else **who performs** labors **destructively** on Shabbat **is exempt. And one who** performs a labor **destructively in order to repair** is liable, and **his measure** for liability is equivalent to the measure for **one who** performs that labor **constructively. The measure** that determines liability **for one who whitens,** or **one who combs,** or **one who dyes,** or **one who spins** wool is **the full width of a double *sit*,** which is the distance between the forefinger and the middle finger. And for **one who weaves two threads, the measure** that determines liability **is one *sit*.**
 
 
 ###### Shabbat 105b:3
@@ -25937,7 +25937,7 @@ We learned in the mishna: **The measure** that determines liability **for one wh
 **מַתְנִי׳** רַבִּי יְהוּדָה אוֹמֵר: הַצָּד צִפּוֹר לַמִּגְדָּל, וּצְבִי לַבַּיִת — חַיָּיב. וַחֲכָמִים אוֹמְרִים: צִפּוֹר לַמִּגְדָּל
 
 
-**MISHNA:** **Rabbi Yehuda says: One who traps a bird into a closet** or cage, **and** one who traps **a deer into a house is liable. The Rabbis say:** One is liable for trapping **a bird into a closet**
+**MISHNA: Rabbi Yehuda says: One who traps a bird into a closet** or cage, **and** one who traps **a deer into a house is liable. The Rabbis say:** One is liable for trapping **a bird into a closet**
 
 
 
@@ -25962,7 +25962,7 @@ We learned in the mishna: **The measure** that determines liability **for one wh
 **גְּמָ׳** תְּנַן הָתָם: אֵין צָדִין דָּגִים מִן הַבֵּיבָרִין בְּיוֹם טוֹב, וְאֵין נוֹתְנִין לִפְנֵיהֶם מְזוֹנוֹת. אֲבָל צָדִין חַיָּה וָעוֹף, וְנוֹתְנִין לִפְנֵיהֶם מְזוֹנוֹת. וּרְמִינְהוּ: בֵּיבָרִין שֶׁל חַיּוֹת וְשֶׁל עוֹפוֹת וְשֶׁל דָּגִים — אֵין צָדִין מֵהֶם בְּיוֹם טוֹב, וְאֵין נוֹתְנִין לִפְנֵיהֶם מְזוֹנוֹת. קַשְׁיָא חַיָּה אַחַיָּה, קַשְׁיָא עוֹפוֹת אַעוֹפוֹת.
 
 
-**GEMARA:** **We learned** in the mishna **there** in tractate *Beitza*: **One may not trap fish from the enclosures on a Festival, nor may one place food before them,** because it is prohibited to feed an animal that may not be eaten on the Festival. **However, one may trap an animal or a bird** from its enclosures and slaughter them, **and one may** also **place food before them.** The Gemara **raises a contradiction** from that which was taught in the *Tosefta*: **From enclosures of animals, of birds, and of fish, one may not trap on a Festival, nor may one place food before them.** This is **difficult** due to a contradiction between the ruling with regard to **an animal** in the mishna and the ruling with regard to **an animal** in the *Tosefta*. This is similarly **difficult** due to the contradiction between the ruling with regard to **birds** in the mishna and the ruling with regard to **birds** in the *Tosefta*.
+**GEMARA: We learned** in the mishna **there** in tractate *Beitza*: **One may not trap fish from the enclosures on a Festival, nor may one place food before them,** because it is prohibited to feed an animal that may not be eaten on the Festival. **However, one may trap an animal or a bird** from its enclosures and slaughter them, **and one may** also **place food before them.** The Gemara **raises a contradiction** from that which was taught in the *Tosefta*: **From enclosures of animals, of birds, and of fish, one may not trap on a Festival, nor may one place food before them.** This is **difficult** due to a contradiction between the ruling with regard to **an animal** in the mishna and the ruling with regard to **an animal** in the *Tosefta*. This is similarly **difficult** due to the contradiction between the ruling with regard to **birds** in the mishna and the ruling with regard to **birds** in the *Tosefta*.
 
 
 ###### Shabbat 106b:3
@@ -26061,7 +26061,7 @@ We learned in the mishna that **Rabban Shimon ben Gamliel says: Not all enclosur
 **גְּמָ׳** אָמַר רַבִּי יִרְמְיָה בַּר אַבָּא אָמַר שְׁמוּאֵל: הַצָּד אֲרִי בְּשַׁבָּת — אֵינוֹ חַיָּיב עַד שֶׁיַּכְנִיסֶנּוּ לַגּוּרְזָקִי שֶׁלּוֹ.
 
 
-**GEMARA:** **Rabbi Yirmeya bar Abba said** that **Shmuel said: One who traps a lion on Shabbat is not liable** for trapping **unless he traps it in its cage,** and until that point it is not considered trapped.
+**GEMARA: Rabbi Yirmeya bar Abba said** that **Shmuel said: One who traps a lion on Shabbat is not liable** for trapping **unless he traps it in its cage,** and until that point it is not considered trapped.
 
 
 ###### Shabbat 106b:12
@@ -26086,7 +26086,7 @@ We learned in the mishna that **Rabban Shimon ben Gamliel says: Not all enclosur
 **גְּמָ׳** אָמַר רַבִּי אַבָּא אָמַר רַב חִיָּיא בַּר אָשֵׁי אָמַר רַב: נִכְנְסָה לוֹ צִפּוֹר תַּחַת כְּנָפָיו — יוֹשֵׁב וּמְשַׁמְּרָהּ עַד שֶׁתֶּחְשַׁךְ. מֵתִיב רַב נַחְמָן בַּר יִצְחָק: יָשַׁב הָרִאשׁוֹן עַל הַפֶּתַח וּמִלְּאָהוּ, וּבָא הַשֵּׁנִי וְיָשַׁב בְּצִדּוֹ, אַף עַל פִּי שֶׁעָמַד הָרִאשׁוֹן וְהָלַךְ לוֹ — הָרִאשׁוֹן חַיָּיב וְהַשֵּׁנִי פָּטוּר. מַאי לָאו, פָּטוּר אֲבָל אָסוּר? לָא, פָּטוּר וּמוּתָּר. הָכִי נָמֵי מִסְתַּבְּרָא, מִדְּקָתָנֵי סֵיפָא: לְמָה זֶה דּוֹמֶה — לְנוֹעֵל אֶת בֵּיתוֹ לְשׁוֹמְרוֹ וְנִמְצָא צְבִי שָׁמוּר בְּתוֹכוֹ, מִכְּלָל דְּפָטוּר וּמוּתָּר! שְׁמַע מִינַּהּ.
 
 
-**GEMARA:** **Rabbi Abba said** that **Rav Ḥiyya bar Ashi said** that **Rav said:** If **a bird flew under the flaps of one’s clothing** on Shabbat and cannot get out**, he may sit and secure it until dark** and then take it**. Rav Naḥman bar Yitzḥak raised an objection** based on that which we learned in the mishna**:** If **the first person sat in the doorway and filled it, and a second person came and sat next to him, the first person is liable and the second is exempt, even if the first person stood and went. What, does this not** mean here**,** as it does throughout tractate *Shabbat*, that he is **exempt** after the fact**,** but **it is prohibited** to do so *ab initio*? How then could Rav say one may sit and secure the bird *ab initio*? The Gemara rejects this**: No,** the statement in the mishna means that he is **exempt and** it is **permitted** *ab initio*. The Gemara adds**: So too, it is reasonable** to explain the mishna that way **from** the fact that it **was taught in the latter clause** of the mishna**: To what is this** second person’s action **similar? To one who locks his house to secure it, and it turns out a deer** that was trapped before Shabbat **is** also **secured inside it. By inference,** he is **exempt and** it is **permitted,** just like one who locks the door to his house**.** The Gemara concludes**:** Indeed**, learn from it** that it is so**.**
+**GEMARA: Rabbi Abba said** that **Rav Ḥiyya bar Ashi said** that **Rav said:** If **a bird flew under the flaps of one’s clothing** on Shabbat and cannot get out**, he may sit and secure it until dark** and then take it**. Rav Naḥman bar Yitzḥak raised an objection** based on that which we learned in the mishna**:** If **the first person sat in the doorway and filled it, and a second person came and sat next to him, the first person is liable and the second is exempt, even if the first person stood and went. What, does this not** mean here**,** as it does throughout tractate *Shabbat*, that he is **exempt** after the fact**,** but **it is prohibited** to do so *ab initio*? How then could Rav say one may sit and secure the bird *ab initio*? The Gemara rejects this**: No,** the statement in the mishna means that he is **exempt and** it is **permitted** *ab initio*. The Gemara adds**: So too, it is reasonable** to explain the mishna that way **from** the fact that it **was taught in the latter clause** of the mishna**: To what is this** second person’s action **similar? To one who locks his house to secure it, and it turns out a deer** that was trapped before Shabbat **is** also **secured inside it. By inference,** he is **exempt and** it is **permitted,** just like one who locks the door to his house**.** The Gemara concludes**:** Indeed**, learn from it** that it is so**.**
 
 
 ###### Shabbat 107a:2
@@ -26433,7 +26433,7 @@ The Gemara cites similar proofs. **The Sages taught: One may write phylacteries 
 **מַתְנִי׳** אֵין עוֹשִׂין הֵילְמֵי בְּשַׁבָּת,
 
 
-**MISHNA:** **One may not make brine [*hilmei*] on Shabbat,**
+**MISHNA: One may not make brine [*hilmei*] on Shabbat,**
 
 
 
@@ -26744,7 +26744,7 @@ The Gemara asks: **And how did you establish** this **last** *baraita*? Do you s
 **מַתְנִי׳** אֵין אוֹכְלִין אֵיזֹבְיוֹן בְּשַׁבָּת לְפִי שֶׁאֵינוֹ מַאֲכַל בְּרִיאִים, אֲבָל אוֹכֵל הוּא אֶת יוֹעֶזֶר, וְשׁוֹתֶה אַבּוּבְרוֹאֶה. כׇּל הָאוֹכָלִין — אוֹכֵל אָדָם לִרְפוּאָה, וְכׇל הַמַּשְׁקִין — שׁוֹתֶה, חוּץ מִמֵּי דְקָלִים וְכוֹס עִיקָּרִין, מִפְּנֵי שֶׁהֵן לִירוֹקָה. אֲבָל שׁוֹתֶה הוּא מֵי דְקָלִים לִצְמָאוֹ, וְסָךְ שֶׁמֶן עִיקָּרִין שֶׁלֹּא לִרְפוּאָה.
 
 
-**MISHNA:** **One may not eat *eizoveyon* on Shabbat because healthy people do not eat it,** and therefore it is clear that anyone eating it is doing so for its medicinal value. **However, one may eat** a plant called ***yo’ezer* and may drink *abuvro’e*.** Furthermore, **all** types of **food** that healthy people eat **may be eaten by a person** even **for medicinal** purposes. **And one may drink** all **drinks except for water from palm trees and a *kos ikarin* because they are** known as a remedy for **jaundice.** Therefore, it is prohibited to drink them on Shabbat for curative purposes. **However, one may drink palm tree water** on Shabbat **in order** to quench **his thirst, and one may smear *ikarin* oil** on himself **for non-medical purposes.**
+**MISHNA: One may not eat *eizoveyon* on Shabbat because healthy people do not eat it,** and therefore it is clear that anyone eating it is doing so for its medicinal value. **However, one may eat** a plant called ***yo’ezer* and may drink *abuvro’e*.** Furthermore, **all** types of **food** that healthy people eat **may be eaten by a person** even **for medicinal** purposes. **And one may drink** all **drinks except for water from palm trees and a *kos ikarin* because they are** known as a remedy for **jaundice.** Therefore, it is prohibited to drink them on Shabbat for curative purposes. **However, one may drink palm tree water** on Shabbat **in order** to quench **his thirst, and one may smear *ikarin* oil** on himself **for non-medical purposes.**
 
 
 ###### Shabbat 109b:5
@@ -26755,7 +26755,7 @@ The Gemara asks: **And how did you establish** this **last** *baraita*? Do you s
 **גְּמָ׳** אָמַר רַב יוֹסֵף: אֵזוֹב — ״אַבְרָתָה בַּר הֲמַג״, אֵיזֹבְיוֹן — ״אַבְרָתָה בַּר הִינְג״. עוּלָּא אָמַר: מָרְוָא חִיוָּרָא. עוּלָּא אִיקְּלַע לְבֵי רַב שְׁמוּאֵל בַּר יְהוּדָה, אַיְיתוֹ לְקַמֵּיהּ מָרְוָא חִיוָּרָא. אֲמַר: הַיְינוּ אֵזוֹב דִּכְתִיב בְּאוֹרָיְיתָא. רַב פַּפֵּי אָמַר: שׁוּמְשׁוּק. אָמַר רַב יִרְמְיָה מִדִּיפְתִּי: כְּווֹתֵיהּ דְּרַב פַּפֵּי מִסְתַּבְּרָא, דִּתְנַן: מִצְוַת אֵזוֹב שְׁלֹשָׁה קְלָחִין וּבָהֶן שְׁלֹשָׁה גִבְעוֹלִין, וְשׁוּמְשׁוּק הוּא דְּמִשְׁתַּכְחָא הָכִי. לְמַאי אָכְלִי לֵיהּ — לְקוּקְאיָנֵי. בְּמַאי אָכְלִי לֵיהּ — בִּשְׁבַע תַּמְרֵי אוּכָּמָתָא. מִמַּאי הָוְיָא — מִקִּימְחָא דִשְׂעָרֵי בְּמָנָא דַּחֲלֵיף עֲלֵיהּ אַרְבְּעִין יוֹמִין.
 
 
-**GEMARA:** **Rav Yosef said:** Unspecified **hyssop** mentioned in the Torah is called ***abarta bar hamag*** in Babylonia, and ***eizoveyon*** is called ***abarta bar hing*. Ulla said:** The hyssop mentioned in the Torah is **white sage.** The Gemara relates: **Ulla happened** to come **to the house of Rav Shmuel bar Yehuda. They brought white sage before him. He said: This is the hyssop that is written in the Torah. Rav Pappi said:** Hyssop is the root called ***shumeshuk*. Rav Yirmeya of Difti said: In accordance with** the opinion of **Rav Pappi it is reasonable, as we learned** in a mishna: **The mitzva of hyssop** is that one take **three branches each with three stems, and *shumeshuk* is** the species **that is found with that** configuration of three stems on each of its branches. The Gemara says: **For what purpose do** people **eat it?** It is eaten **for** curing **intestinal worms. And with what is it eaten?** It is eaten **with seven black dates. From what do** worms **come into being** in the intestines? They come into being **from** eating **barley flour from a vessel that held** the flour **for forty days** since it was ground.
+**GEMARA: Rav Yosef said:** Unspecified **hyssop** mentioned in the Torah is called ***abarta bar hamag*** in Babylonia, and ***eizoveyon*** is called ***abarta bar hing*. Ulla said:** The hyssop mentioned in the Torah is **white sage.** The Gemara relates: **Ulla happened** to come **to the house of Rav Shmuel bar Yehuda. They brought white sage before him. He said: This is the hyssop that is written in the Torah. Rav Pappi said:** Hyssop is the root called ***shumeshuk*. Rav Yirmeya of Difti said: In accordance with** the opinion of **Rav Pappi it is reasonable, as we learned** in a mishna: **The mitzva of hyssop** is that one take **three branches each with three stems, and *shumeshuk* is** the species **that is found with that** configuration of three stems on each of its branches. The Gemara says: **For what purpose do** people **eat it?** It is eaten **for** curing **intestinal worms. And with what is it eaten?** It is eaten **with seven black dates. From what do** worms **come into being** in the intestines? They come into being **from** eating **barley flour from a vessel that held** the flour **for forty days** since it was ground.
 
 
 ###### Shabbat 109b:6
@@ -27028,7 +27028,7 @@ The Gemara asks: **Didn’t Rabbi Yoḥanan say** with regard to remedies that r
 **מַתְנִי׳** הַחוֹשֵׁשׁ בְּשִׁינָּיו — לֹא יְגַמֵּעַ בָּהֶן אֶת הַחוֹמֶץ, אֲבָל מְטַבֵּל הוּא כְּדַרְכּוֹ, וְאִם נִתְרַפֵּא — נִתְרַפֵּא. הַחוֹשֵׁשׁ בְּמׇתְנָיו — לָא יָסוּךְ יַיִן וָחוֹמֶץ, אֲבָל סָךְ הוּא אֶת הַשֶּׁמֶן. וְלֹא שֶׁמֶן וֶורֶד. בְּנֵי מְלָכִים סָכִין שֶׁמֶן וֶרֶד עַל מַכּוֹתֵיהֶן, שֶׁכֵּן דַּרְכָּן לָסוּךְ בְּחוֹל. רַבִּי שִׁמְעוֹן אוֹמֵר: כׇּל יִשְׂרָאֵל בְּנֵי מְלָכִים הֵם.
 
 
-**MISHNA:** **One who is concerned** about pain **in his teeth may not sip vinegar through them** on Shabbat for medicinal purposes: **however, he may dip** his food in vinegar **in his** usual **manner** and eat it, **and if he is healed** by the vinegar, **he is healed. One who is concerned** about pain **in his loins may not smear wine and vinegar** on them on Shabbat because that is a medical treatment. **However, one may smear oil** on them. **However,** one may **not** use **rose oil,** which is very expensive and used exclusively as a cure. However, **princes may smear** with **rose oil** on **their wounds** on Shabbat **because it is their usual manner to smear** rose oil on themselves **during the week** for pleasure. **Rabbi Shimon says: All of the Jewish people are princes,** and it is permitted for them to smear rose oil on themselves on Shabbat.
+**MISHNA: One who is concerned** about pain **in his teeth may not sip vinegar through them** on Shabbat for medicinal purposes: **however, he may dip** his food in vinegar **in his** usual **manner** and eat it, **and if he is healed** by the vinegar, **he is healed. One who is concerned** about pain **in his loins may not smear wine and vinegar** on them on Shabbat because that is a medical treatment. **However, one may smear oil** on them. **However,** one may **not** use **rose oil,** which is very expensive and used exclusively as a cure. However, **princes may smear** with **rose oil** on **their wounds** on Shabbat **because it is their usual manner to smear** rose oil on themselves **during the week** for pleasure. **Rabbi Shimon says: All of the Jewish people are princes,** and it is permitted for them to smear rose oil on themselves on Shabbat.
 
 
 ###### Shabbat 111a:4
@@ -27039,7 +27039,7 @@ The Gemara asks: **Didn’t Rabbi Yoḥanan say** with regard to remedies that r
 **גְּמָ׳** רָמֵי לֵיהּ רַב אַחָא אֲרִיכָא דְּהוּא רַב אַחָא בַּר פָּפָּא לְרַבִּי אֲבָהוּ: תְּנַן, הַחוֹשֵׁשׁ בְּשִׁינָּיו — לֹא יְגַמֵּעַ בָּהֶן אֶת הַחוֹמֶץ. לְמֵימְרָא דְּחוֹמֶץ מְעַלֵּי לְשִׁינַּיִם?! וְהָכְתִיב: ״כַּחֹמֶץ לַשִּׁינַּיִם וְכֶעָשָׁן לָעֵינָיִם״! לָא קַשְׁיָא: הָא בְּקִיּוּהָא דְפֵרֵי, הָא בְּחַלָּא. וְאִיבָּעֵית אֵימָא, הָא וְהָא בְּחַלָּא: הָא דְּאִיכָּא מַכָּה, הָא דְּלֵיכָּא מַכָּה. אִיכָּא מַכָּה — מַסֵּי, לֵיכָּא מַכָּה — מְרַפֵּי.
 
 
-**GEMARA:** **Rav Aḥa Arikha,** so named for his height as the word *arikha* literally means long in Aramaic, **who is** also known as **Rav Aha bar Pappa, raised a contradiction before Rabbi Abbahu: We learned** in the mishna that **one who is concerned** about pain **in his teeth may not sip vinegar through** them on Shabbat. **Is that to say** that **vinegar is beneficial for teeth? Isn’t it written: “Like vinegar to the teeth, and like smoke to the eyes,** so is the lazy one to those who send him” (Proverbs 10:26)? The Gemara answers: This is **not difficult,** as there is a distinction. **This** verse, which indicates that vinegar is harmful for teeth, is referring **to fruit vinegar. The** mishna, which indicates that vinegar is beneficial for teeth, is referring **to** wine **vinegar. And if you wish, say** instead that both **this and that** are referring **to** wine **vinegar.** In that case, the distinction is as follows: **The** mishna, which states that vinegar is beneficial for teeth, is referring to a situation in which **there is a wound** in the teeth. **That** verse, which indicates that it is harmful for teeth, is referring to a situation in which **there is not a wound** in the teeth. The Gemara explains: Where **there is a wound,** vinegar **heals**; where **there is not a wound,** it **weakens** the teeth.
+**GEMARA: Rav Aḥa Arikha,** so named for his height as the word *arikha* literally means long in Aramaic, **who is** also known as **Rav Aha bar Pappa, raised a contradiction before Rabbi Abbahu: We learned** in the mishna that **one who is concerned** about pain **in his teeth may not sip vinegar through** them on Shabbat. **Is that to say** that **vinegar is beneficial for teeth? Isn’t it written: “Like vinegar to the teeth, and like smoke to the eyes,** so is the lazy one to those who send him” (Proverbs 10:26)? The Gemara answers: This is **not difficult,** as there is a distinction. **This** verse, which indicates that vinegar is harmful for teeth, is referring **to fruit vinegar. The** mishna, which indicates that vinegar is beneficial for teeth, is referring **to** wine **vinegar. And if you wish, say** instead that both **this and that** are referring **to** wine **vinegar.** In that case, the distinction is as follows: **The** mishna, which states that vinegar is beneficial for teeth, is referring to a situation in which **there is a wound** in the teeth. **That** verse, which indicates that it is harmful for teeth, is referring to a situation in which **there is not a wound** in the teeth. The Gemara explains: Where **there is a wound,** vinegar **heals**; where **there is not a wound,** it **weakens** the teeth.
 
 
 ###### Shabbat 111a:5
@@ -27138,9 +27138,9 @@ The Gemara explains: **What** exactly is the meaning of the statement: The ***ha
 [https://torahapp.org/share/book/Shabbat/r/111b:4](https://torahapp.org/share/book/Shabbat/r/111b:4)
 
 
-**הדרן עלך שמנה 
+**הדרן עלך שמנה** 
 
-שרצים**
+**שרצים**
 
 
 ###### Shabbat 111b:5
@@ -27151,7 +27151,7 @@ The Gemara explains: **What** exactly is the meaning of the statement: The ***ha
 מַתְנִי׳ **וְאֵלּוּ קְשָׁרִים** שֶׁחַיָּיבִין עֲלֵיהֶן: קֶשֶׁר הַגַּמָּלִין וְקֶשֶׁר הַסַּפָּנִין, וּכְשֵׁם שֶׁהוּא חַיָּיב עַל קִישּׁוּרָן, כָּךְ הוּא חַיָּיב עַל הֶיתֵּרָן. רַבִּי מֵאִיר אוֹמֵר: כׇּל קֶשֶׁר שֶׁהוּא יָכוֹל לְהַתִּירוֹ בְּאַחַת מִיָּדָיו — אֵין חַיָּיבִין עָלָיו.
 
 
-**MISHNA:** **And these are knots for which one is liable** to bring a sin-offering if one tied them on Shabbat: **A camel driver’s knot and a sailor’s knot,** both of which are meant to be permanent. **And just as one is liable** to bring a sin-offering **for tying these** knots, **so too, he is liable** to bring a sin-offering **for untying them. Rabbi Meir says** a principle: **For** tying **any knot that one can untie with one of his hands, one is not liable** to bring a sin-offering, because a loose knot of that sort is not considered permanent even if that was his intention.
+**MISHNA: And these are knots for which one is liable** to bring a sin-offering if one tied them on Shabbat: **A camel driver’s knot and a sailor’s knot,** both of which are meant to be permanent. **And just as one is liable** to bring a sin-offering **for tying these** knots, **so too, he is liable** to bring a sin-offering **for untying them. Rabbi Meir says** a principle: **For** tying **any knot that one can untie with one of his hands, one is not liable** to bring a sin-offering, because a loose knot of that sort is not considered permanent even if that was his intention.
 
 
 ###### Shabbat 111b:6
@@ -27184,7 +27184,7 @@ We learned in the mishna that **Rabbi Meir says** a principle: For tying **any k
 **מַתְנִי׳** יֵשׁ לְךָ קְשָׁרִין שֶׁאֵין חַיָּיבִין עֲלֵיהֶן כְּקֶשֶׁר הַגַּמָּלִין וּכְקֶשֶׁר הַסַּפָּנִין: קוֹשֶׁרֶת אִשָּׁה מִפְתַּח חֲלוּקָהּ, וְחוּטֵי סְבָכָה, וְשֶׁל פָּסִקְיָא, וּרְצוּעוֹת מִנְעָל וְסַנְדָּל, וְנוֹדוֹת יַיִן וָשֶׁמֶן, וּקְדֵירָה שֶׁל בָּשָׂר. רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: קוֹשְׁרִין לִפְנֵי הַבְּהֵמָה בִּשְׁבִיל שֶׁלֹּא תֵּצֵא.
 
 
-**MISHNA:** **You have knots for which one is not liable** to bring a sin-offering **as** one is liable for tying **a camel driver’s knot and a sailor’s knot;** however, it is nevertheless prohibited to tie them. **A woman may tie** closed the **opening of her robe** with straps, **as well as** the **strings of her hairnet and** the laces **of her girdle,** i.e., a wide belt tied with laces. One may **also** tie the **straps** of **a shoe** or **a sandal, as well as** the spouts of **wine** or **oil jugs.** One may **also** tie a garment over **a pot of meat. Rabbi Eliezer ben Ya’akov says: One may tie** a rope across an entrance **before an animal so that it will not go out.**
+**MISHNA: You have knots for which one is not liable** to bring a sin-offering **as** one is liable for tying **a camel driver’s knot and a sailor’s knot;** however, it is nevertheless prohibited to tie them. **A woman may tie** closed the **opening of her robe** with straps, **as well as** the **strings of her hairnet and** the laces **of her girdle,** i.e., a wide belt tied with laces. One may **also** tie the **straps** of **a shoe** or **a sandal, as well as** the spouts of **wine** or **oil jugs.** One may **also** tie a garment over **a pot of meat. Rabbi Eliezer ben Ya’akov says: One may tie** a rope across an entrance **before an animal so that it will not go out.**
 
 
 ###### Shabbat 111b:9
@@ -27468,7 +27468,7 @@ that **one of** the knots **one voids,** because he can enable the animal to go 
 **מַתְנִי׳** קוֹשְׁרִין דְּלִי בְּפָסִקְיָא, אֲבָל לֹא בְּחֶבֶל. רַבִּי יְהוּדָה מַתִּיר. כְּלָל אָמַר רַבִּי יְהוּדָה: כׇּל קֶשֶׁר שֶׁאֵינוֹ שֶׁל קַיָּימָא — אֵין חַיָּיבִין עָלָיו.
 
 
-**MISHNA:** **One may tie a bucket with a belt** on Shabbat, as he will certainly not leave it tied to the bucket, and therefore it is not a permanent knot. **But** one may **not** tie a bucket **with a rope. Rabbi Yehuda permits** doing so. **Rabbi Yehuda stated a principle:** With regard to **any knot that is not permanent, one is not liable** for tying **it.**
+**MISHNA: One may tie a bucket with a belt** on Shabbat, as he will certainly not leave it tied to the bucket, and therefore it is not a permanent knot. **But** one may **not** tie a bucket **with a rope. Rabbi Yehuda permits** doing so. **Rabbi Yehuda stated a principle:** With regard to **any knot that is not permanent, one is not liable** for tying **it.**
 
 
 ###### Shabbat 113a:3
@@ -27567,7 +27567,7 @@ Rav Naḥman answered him: The cases are not comparable. **In a field one will n
 **מַתְנִי׳** מְקַפְּלִין אֶת הַכֵּלִים אֲפִילּוּ אַרְבָּעָה וַחֲמִשָּׁה פְּעָמִים, וּמַצִּיעִין אֶת הַמִּטּוֹת מִלֵּילֵי שַׁבָּת לְשַׁבָּת, אֲבָל לֹא מִשַּׁבָּת לְמוֹצָאֵי שַׁבָּת. רַבִּי יִשְׁמָעֵאל אוֹמֵר: מְקַפְּלִין אֶת הַכֵּלִים, וּמַצִּיעִין אֶת הַמִּטּוֹת מִיּוֹם הַכִּיפּוּרִים לְשַׁבָּת. וְחֶלְבֵי שַׁבָּת קְרֵיבִין בְּיוֹם הַכִּיפּוּרִים, אֲבָל לֹא שֶׁל יוֹם הַכִּפּוּרִים בְּשַׁבָּת. רַבִּי עֲקִיבָא אוֹמֵר: לֹא שֶׁל שַׁבָּת קְרֵיבִין בְּיוֹם הַכִּיפּוּרִים, וְלֹא שֶׁל יוֹם הַכִּיפּוּרִים קְרֵיבִין בְּשַׁבָּת.
 
 
-**MISHNA:** **One may fold the garments** after removing them **even four or five times, and one may make the beds from Shabbat evening** in preparation **for Shabbat** day, **but not from Shabbat** in preparation **for the conclusion of Shabbat,** since one may not perform an action on Shabbat that is preparation for a weekday. **Rabbi Yishmael says: One may fold the garments and make the beds from Yom Kippur** in preparation **for Shabbat** if Yom Kippur occurs on Friday. **And the fats** of the offerings that were sacrificed on **Shabbat are offered on Yom Kippur, but not those of Yom Kippur on Shabbat,** because the sanctity of Shabbat is greater than the sanctity of Yom Kippur. **Rabbi Akiva says: Neither are** the fats **of** the offerings sacrificed on **Shabbat offered on Yom Kippur, nor are those of Yom Kippur offered on Shabbat.**
+**MISHNA: One may fold the garments** after removing them **even four or five times, and one may make the beds from Shabbat evening** in preparation **for Shabbat** day, **but not from Shabbat** in preparation **for the conclusion of Shabbat,** since one may not perform an action on Shabbat that is preparation for a weekday. **Rabbi Yishmael says: One may fold the garments and make the beds from Yom Kippur** in preparation **for Shabbat** if Yom Kippur occurs on Friday. **And the fats** of the offerings that were sacrificed on **Shabbat are offered on Yom Kippur, but not those of Yom Kippur on Shabbat,** because the sanctity of Shabbat is greater than the sanctity of Yom Kippur. **Rabbi Akiva says: Neither are** the fats **of** the offerings sacrificed on **Shabbat offered on Yom Kippur, nor are those of Yom Kippur offered on Shabbat.**
 
 
 ###### Shabbat 113a:12
@@ -28029,7 +28029,7 @@ With regard to trimming vegetables on Yom Kippur, the Gemara cites that which **
 **גְּמָ׳** אִיתְּמַר: הָיוּ כְּתוּבִים תַּרְגּוּם אוֹ בְּכׇל לָשׁוֹן, רַב הוּנָא אָמַר: אֵין מַצִּילִין אוֹתָן מִפְּנֵי הַדְּלֵיקָה, וְרַב חִסְדָּא אָמַר: מַצִּילִין אוֹתָן מִפְּנֵי הַדְּלֵיקָה. אַלִּיבָּא דְּמַאן דְּאָמַר נִיתְּנוּ לִקְרוֹת בָּהֶן — דְּכוּלֵּי עָלְמָא לָא פְּלִיגִי דְּמַצִּילִין. כִּי פְּלִיגִי אַלִּיבָּא דְּמַאן דְּאָמַר לֹא נִיתְּנוּ לִקְרוֹת בָּהֶן. רַב הוּנָא אָמַר: אֵין מַצִּילִין, דְּהָא לֹא נִיתְּנוּ לִקְרוֹת בָּהֶן. רַב חִסְדָּא: אָמַר מַצִּילִין מִשּׁוּם בִּזְיוֹן כִּתְבֵי הַקֹּדֶשׁ. תְּנַן: כׇּל כִּתְבֵי הַקֹּדֶשׁ מַצִּילִין אוֹתָן מִפְּנֵי הַדְּלֵיקָה, בֵּין שֶׁקּוֹרִין בָּהֶן בֵּין שֶׁאֵין קוֹרִין בָּהֶן, אַף עַל פִּי שֶׁכְּתוּבִין בְּכׇל לָשׁוֹן. מַאי לָאו, ״שֶׁקּוֹרִין בָּהֶן״ — נְבִיאִים, ״וְשֶׁאֵין קוֹרִין בָּהֶן״ — כְּתוּבִים, ״אַף עַל פִּי שֶׁכְּתוּבִין בְּכׇל לָשׁוֹן״ — דְּלֹא נִיתְּנוּ לִקְרוֹת בָּהֶן, וְקָתָנֵי: מַצִּילִין, וּתְיוּבְתָּא דְרַב הוּנָא!
 
 
-**GEMARA:** **It was stated** that *amora’im* debated the status of sacred writings **written in** Aramaic **translation or in any** other **language. Rav Huna said: One may not rescue them from the fire** on Shabbat. **And Rav Ḥisda said: One may rescue them from the fire** on Shabbat. The Gemara adds: **According to the one who said** that sacred writings written in other languages **may be read, everybody agrees** that **one may rescue** them. **Where they argue** is **according to the one who said that they may not be read. Rav Huna said: One may not rescue** them, **as they may not be read.** Whereas **Rav Ḥisda said: One may rescue** them **due to disgrace to sacred writings** that will result. **We learned** in the mishna: With regard to **all sacred writings, one may rescue them from the fire** on Shabbat **whether they are read** in public **or whether they are not read** in public, **even if they are written in any** foreign **language. What, is it not** that the phrase: **“That they are read”** is referring to the books of the **Prophets, and** the phrase: **“That they are not read”** is referring to the **Writings? Even though these are** books **written in any** foreign **language, which may not be read, it is taught that one may save them.** This then is **a conclusive refutation of** the opinion of **Rav Huna.**
+**GEMARA: It was stated** that *amora’im* debated the status of sacred writings **written in** Aramaic **translation or in any** other **language. Rav Huna said: One may not rescue them from the fire** on Shabbat. **And Rav Ḥisda said: One may rescue them from the fire** on Shabbat. The Gemara adds: **According to the one who said** that sacred writings written in other languages **may be read, everybody agrees** that **one may rescue** them. **Where they argue** is **according to the one who said that they may not be read. Rav Huna said: One may not rescue** them, **as they may not be read.** Whereas **Rav Ḥisda said: One may rescue** them **due to disgrace to sacred writings** that will result. **We learned** in the mishna: With regard to **all sacred writings, one may rescue them from the fire** on Shabbat **whether they are read** in public **or whether they are not read** in public, **even if they are written in any** foreign **language. What, is it not** that the phrase: **“That they are read”** is referring to the books of the **Prophets, and** the phrase: **“That they are not read”** is referring to the **Writings? Even though these are** books **written in any** foreign **language, which may not be read, it is taught that one may save them.** This then is **a conclusive refutation of** the opinion of **Rav Huna.**
 
 
 ###### Shabbat 115a:5
@@ -28335,7 +28335,7 @@ We learned in the mishna: **And why** does **one not read** the Writings on Shab
 **מַתְנִי׳** מַצִּילִין תִּיק הַסֵּפֶר עִם הַסֵּפֶר, וְתִיק הַתְּפִילִּין עִם הַתְּפִילִּין, וְאַף עַל פִּי שֶׁיֵּשׁ בְּתוֹכָן מָעוֹת. וּלְהֵיכָן מַצִּילִין אוֹתָן — לְמָבוֹי שֶׁאֵינוֹ מְפוּלָּשׁ. בֶּן בְּתֵירָא אוֹמֵר: אַף לִמְפוּלָּשׁ.
 
 
-**MISHNA:** **One may rescue the casing** of a Torah **scroll** from a fire on Shabbat together **with the Torah scroll, and the casing of phylacteries along with the phylacteries, even if they have money inside them. And to where may one rescue them? Into an alley that is closed,** which, if it is surrounded on three sides, is considered to be a private domain by Torah law. **Ben Beteira says: Even into an open** alley.
+**MISHNA: One may rescue the casing** of a Torah **scroll** from a fire on Shabbat together **with the Torah scroll, and the casing of phylacteries along with the phylacteries, even if they have money inside them. And to where may one rescue them? Into an alley that is closed,** which, if it is surrounded on three sides, is considered to be a private domain by Torah law. **Ben Beteira says: Even into an open** alley.
 
 
 ###### Shabbat 116b:7
@@ -28473,7 +28473,7 @@ We learned in the mishna: **And to where may one rescue them?** Into an alley th
 **מַתְנִי׳** מַצִּילִין מָזוֹן שָׁלֹשׁ סְעוּדוֹת. הָרָאוּי לָאָדָם — לָאָדָם, הָרָאוּי לַבְּהֵמָה — לַבְּהֵמָה. כֵּיצַד? נָפְלָה דְּלֵיקָה בְּלֵילֵי שַׁבָּת — מַצִּילִין מְזוֹן שָׁלֹשׁ סְעוּדוֹת. בַּשַּׁחֲרִית — מַצִּילִין מְזוֹן שְׁתֵּי סְעוּדוֹת. בַּמִּנְחָה — מְזוֹן סְעוּדָה אַחַת. רַבִּי יוֹסֵי אוֹמֵר: לְעוֹלָם מַצִּילִין מְזוֹן שָׁלֹשׁ סְעוּדוֹת.
 
 
-**MISHNA:** **One may rescue food for three meals** from a fire on Shabbat. One may rescue food **that is suitable for a person for a person;** and one may rescue food **that is suitable for an animal for an animal. How so?** If **a fire ignited on Friday night** before the Shabbat evening meal, **one may rescue food for three meals.** If a fire ignited **in the morning,** after the Shabbat evening meal has been eaten and before the meal of Shabbat day, **one may** only **rescue food for two meals.** If a fire ignited **in** the **afternoon,** one may rescue **food for one meal. Rabbi Yosei says: One may always rescue food for three meals,** which is the measure that the Sages permitted without distinguishing between the times of day.
+**MISHNA: One may rescue food for three meals** from a fire on Shabbat. One may rescue food **that is suitable for a person for a person;** and one may rescue food **that is suitable for an animal for an animal. How so?** If **a fire ignited on Friday night** before the Shabbat evening meal, **one may rescue food for three meals.** If a fire ignited **in the morning,** after the Shabbat evening meal has been eaten and before the meal of Shabbat day, **one may** only **rescue food for two meals.** If a fire ignited **in** the **afternoon,** one may rescue **food for one meal. Rabbi Yosei says: One may always rescue food for three meals,** which is the measure that the Sages permitted without distinguishing between the times of day.
 
 
 ###### Shabbat 117b:3
@@ -28586,7 +28586,7 @@ We learned in the mishna that one may rescue food for three meals on Shabbat. **
 מַצִּילִין מְזוֹן שָׁלֹשׁ סְעוּדוֹת, מַאי לָאו — דְּלָא אֲכַל! לָא, דַּאֲכַל. שַׁחֲרִית מַצִּילִין מְזוֹן שְׁתֵּי סְעוּדוֹת, מַאי לָאו — דְּלָא אֲכַל? לָא, דַּאֲכַל. בְּמִנְחָה מַצִּילִין מְזוֹן סְעוּדָה אַחַת, מַאי לָאו — דְּלָא אֲכַל? לָא, דַּאֲכַל!
 
 
-**one rescues food for three meals. What, is this not** referring to a situation where **he has not** yet **eaten** any meals? Apparently, one is obligated to eat only three meals on Shabbat. The Gemara rejects this: **No,** it is referring to a situation where **one** already **ate** one meal. Three meals still remain, in accordance with the opinion of Rabbi Ḥidka, who requires four meals. The Gemara challenges this from the continuation of the mishna: If a fire ignited in the **morning, one may** only **rescue food for two meals. What, is it not** referring to a situation where one **has not** yet **eaten** one’s morning meal and the obligation is to eat only three meals, one at night and two during the day? The Gemara rejects this: **No,** it is referring to a situation where **one has** already **eaten** the morning meal. The Gemara challenges this from the continuation of the mishna: If a fire ignited **in** the **afternoon,** one may rescue **food for one meal.** **What, is it not** referring to a situation where one **has not** yet **eaten** the afternoon meal and the obligation is to eat only three meals? The Gemara rejects this: **No,** it is referring to a situation where **one has** already **eaten.**
+**one rescues food for three meals. What, is this not** referring to a situation where **he has not** yet **eaten** any meals? Apparently, one is obligated to eat only three meals on Shabbat. The Gemara rejects this: **No,** it is referring to a situation where **one** already **ate** one meal. Three meals still remain, in accordance with the opinion of Rabbi Ḥidka, who requires four meals. The Gemara challenges this from the continuation of the mishna: If a fire ignited in the **morning, one may** only **rescue food for two meals. What, is it not** referring to a situation where one **has not** yet **eaten** one’s morning meal and the obligation is to eat only three meals, one at night and two during the day? The Gemara rejects this: **No,** it is referring to a situation where **one has** already **eaten** the morning meal. The Gemara challenges this from the continuation of the mishna: If a fire ignited **in** the **afternoon,** one may rescue **food for one meal. What, is it not** referring to a situation where one **has not** yet **eaten** the afternoon meal and the obligation is to eat only three meals? The Gemara rejects this: **No,** it is referring to a situation where **one has** already **eaten.**
 
 
 ###### Shabbat 118a:2
@@ -29075,7 +29075,7 @@ The Gemara suggests additional reasons for the destruction of Jerusalem.
 **מַתְנִי׳** מַצִּילִין סַל מָלֵא כִּכָּרוֹת, אַף עַל פִּי שֶׁיֵּשׁ בּוֹ מֵאָה סְעוּדוֹת, וְעִיגּוּל שֶׁל דְּבֵילָה, וְחָבִית שֶׁל יַיִן. וְאוֹמֵר לַאֲחֵרִים: בּוֹאוּ וְהַצִּילוּ לָכֶם. וְאִם הָיוּ פִּיקְחִין, עוֹשִׂין עִמּוֹ חֶשְׁבּוֹן אַחַר הַשַּׁבָּת.
 
 
-**MISHNA:** **One may rescue a basket full of loaves** and the like from a fire on Shabbat, **even if there is** food for **one hundred meals in it. And** one may rescue **a round** cake **of dried figs,** even though it is very large, **and** one may rescue **a barrel** full **of wine. And one may** even **say to others: Come and rescue for yourselves. And if** the people who rescue with him were **clever, they make a calculation with him after Shabbat** in order to receive payment for the items that they rescued.
+**MISHNA: One may rescue a basket full of loaves** and the like from a fire on Shabbat, **even if there is** food for **one hundred meals in it. And** one may rescue **a round** cake **of dried figs,** even though it is very large, **and** one may rescue **a barrel** full **of wine. And one may** even **say to others: Come and rescue for yourselves. And if** the people who rescue with him were **clever, they make a calculation with him after Shabbat** in order to receive payment for the items that they rescued.
 
 
 ###### Shabbat 120a:3
@@ -29152,7 +29152,7 @@ We learned in the mishna that one may say to others: Come and rescue for yoursel
 **מַתְנִי׳** רַבִּי שִׁמְעוֹן בֶּן נַנָּס אוֹמֵר: פּוֹרְסִין עוֹר שֶׁל גְּדִי עַל גַּבֵּי שִׁידָּה תֵּיבָה וּמִגְדָּל שֶׁאָחַז בָּהֶן אֶת הָאוּר, מִפְּנֵי שֶׁהוּא מְחָרֵךְ. וְעוֹשִׂין מְחִיצָה בְּכׇל הַכֵּלִים, בֵּין מְלֵאִין בֵּין רֵיקָנִים, בִּשְׁבִיל שֶׁלֹּא תַּעֲבוֹר הַדְּלֵיקָה. רַבִּי יוֹסֵי אוֹסֵר בִּכְלֵי חֶרֶס חֲדָשִׁים מְלֵאִין מַיִם, לְפִי שֶׁאֵין יְכוֹלִין לְקַבֵּל אֶת הָאוּר וְהֵן מִתְבַּקְּעִין וּמְכַבִּין אֶת הַדְּלֵיקָה.
 
 
-**MISHNA:** **Rabbi Shimon ben Nannas says: One may spread out a** moist **goat’s hide over a box, a chest, or a closet that caught fire, because** the fire **singes** and does not burn it. The fire does not burn the wet goat’s hide but merely singes it, and by doing so the wooden vessels are preserved. **And one may establish a barrier** against the fire **with all vessels, both full and empty, so that the fire will not pass. Rabbi Yosei prohibits** using **new earthenware vessels full of water, because they cannot withstand** the heat of **the fire and they** will **burst and extinguish the fire,** and it is prohibited to cause the fire to be extinguished on Shabbat even indirectly.
+**MISHNA: Rabbi Shimon ben Nannas says: One may spread out a** moist **goat’s hide over a box, a chest, or a closet that caught fire, because** the fire **singes** and does not burn it. The fire does not burn the wet goat’s hide but merely singes it, and by doing so the wooden vessels are preserved. **And one may establish a barrier** against the fire **with all vessels, both full and empty, so that the fire will not pass. Rabbi Yosei prohibits** using **new earthenware vessels full of water, because they cannot withstand** the heat of **the fire and they** will **burst and extinguish the fire,** and it is prohibited to cause the fire to be extinguished on Shabbat even indirectly.
 
 
 ###### Shabbat 120a:10
@@ -29163,7 +29163,7 @@ We learned in the mishna that one may say to others: Come and rescue for yoursel
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: טַלִּית שֶׁאָחַז בָּהּ הָאוּר מִצַּד אֶחָד — נוֹתְנִין עָלֶיהָ מַיִם מִצַּד אַחֵר, וְאִם כָּבְתָה — כָּבְתָה. מֵיתִיבִי: טַלִּית שֶׁאָחַז בָּהּ הָאוּר מִצַּד אֶחָד — פּוֹשְׁטָהּ וּמִתְכַּסֶּה בָּהּ, וְאִם כָּבְתָה — כָּבְתָה. וְכֵן סֵפֶר תּוֹרָה שֶׁאָחַז בּוֹ הָאוּר — פּוֹשְׁטוֹ וְקוֹרֵא בּוֹ, וְאִם כָּבָה — כָּבָה.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said:** If **a garment caught fire on one side, one may place water on its other side, and if** as a result the fire **is extinguished, it is extinguished.** The Gemara **raises an objection** based on the following *Tosefta*: If **a garment caught fire on one side, one may stretch it** out **and cover himself with it, and if** the fire **is extinguished, it is extinguished. And so too,** if **a Torah scroll caught fire, one may open it and read it, and if** the fire **is extinguished, it is extinguished.** Apparently, it is prohibited to actually pour water, but one may perform a permitted act that will incidentally extinguish.
+**GEMARA: Rav Yehuda said** that **Rav said:** If **a garment caught fire on one side, one may place water on its other side, and if** as a result the fire **is extinguished, it is extinguished.** The Gemara **raises an objection** based on the following *Tosefta*: If **a garment caught fire on one side, one may stretch it** out **and cover himself with it, and if** the fire **is extinguished, it is extinguished. And so too,** if **a Torah scroll caught fire, one may open it and read it, and if** the fire **is extinguished, it is extinguished.** Apparently, it is prohibited to actually pour water, but one may perform a permitted act that will incidentally extinguish.
 
 
 
@@ -29378,7 +29378,7 @@ The Gemara asks: **And does Rabbi Yosei hold** that **immersion at its** designa
 **גְּמָ׳** אָמַר רַבִּי אַמֵּי: בִּדְלֵיקָה הִתִּירוּ לוֹמַר ״כׇּל הַמְכַבֶּה אֵינוֹ מַפְסִיד״. נֵימָא מְסַיַּיע לֵיהּ: גּוֹי שֶׁבָּא לְכַבּוֹת — אֵין אוֹמְרִים לוֹ ״כַּבֵּה״ וְ״אַל תְּכַבֶּה״ מִפְּנֵי שֶׁאֵין שְׁבִיתָתוֹ עֲלֵיהֶן. ״כַּבֵּה״ הוּא דְּלָא אָמְרִינַן לֵיהּ, הָא ״כׇּל הַמְכַבֶּה אֵינוֹ מַפְסִיד״ — אָמְרִינַן לֵיהּ. אֵימָא סֵיפָא, ״אַל תְּכַבֶּה״ לָא אָמְרִינַן לֵיהּ, וְ״כׇל הַמְכַבֶּה אֵינוֹ מַפְסִיד״ נָמֵי לָא אָמְרִינַן לֵיהּ. אֶלָּא מֵהָא לֵיכָּא לְמִשְׁמַע מִינַּהּ.
 
 
-**GEMARA:** **Rabbi Ami said:** During **a fire, the** Sages **permitted to say** in the presence of gentiles: **Anyone who extinguishes** the fire **will not lose,** so that the gentiles will come and extinguish the fire; it is only prohibited to tell gentiles to do so explicitly. The Gemara suggests: **Let us say** that the mishna **supports his** statement: If **a gentile comes to extinguish** a Jew’s fire on Shabbat, **one may not say to him: Extinguish, and: Do not extinguish, because** responsibility for **his rest is not** incumbent **upon** the Jew. It can be inferred from the language of the mishna: **It is** a direct command, e.g., **extinguish, that we may not say to him; however, anyone who extinguishes will not lose, we** may **tell him,** which supports Rabbi Ami’s statement. The Gemara rejects this. **Say** the **latter** clause of the mishna: **Do not extinguish, we do not tell him.** It can be inferred that **neither do we say to him: Anyone who extinguishes will not lose. Rather, nothing can be inferred from this** mishna.
+**GEMARA: Rabbi Ami said:** During **a fire, the** Sages **permitted to say** in the presence of gentiles: **Anyone who extinguishes** the fire **will not lose,** so that the gentiles will come and extinguish the fire; it is only prohibited to tell gentiles to do so explicitly. The Gemara suggests: **Let us say** that the mishna **supports his** statement: If **a gentile comes to extinguish** a Jew’s fire on Shabbat, **one may not say to him: Extinguish, and: Do not extinguish, because** responsibility for **his rest is not** incumbent **upon** the Jew. It can be inferred from the language of the mishna: **It is** a direct command, e.g., **extinguish, that we may not say to him; however, anyone who extinguishes will not lose, we** may **tell him,** which supports Rabbi Ami’s statement. The Gemara rejects this. **Say** the **latter** clause of the mishna: **Do not extinguish, we do not tell him.** It can be inferred that **neither do we say to him: Anyone who extinguishes will not lose. Rather, nothing can be inferred from this** mishna.
 
 
 ###### Shabbat 121a:5
@@ -29411,7 +29411,7 @@ We learned in the mishna: **However,** if **a** Jewish **child comes to extingui
 **מַתְנִי׳** כּוֹפִין קְעָרָה עַל גַּבֵּי הַנֵּר בִּשְׁבִיל שֶׁלֹּא תֶּאֱחוֹז בַּקּוֹרָה, וְעַל צוֹאָה שֶׁל קָטָן, וְעַל עַקְרָב שֶׁלֹּא תִּישָּׁךְ. אָמַר רַבִּי יְהוּדָה: מַעֲשֶׂה בָּא לִפְנֵי רַבָּן יוֹחָנָן בֶּן זַכַּאי בַּעֲרָב, וְאָמַר: חוֹשְׁשַׁנִי לוֹ מֵחַטָּאת.
 
 
-**MISHNA:** **One may overturn a bowl on top of a lamp so that** fire **will not take hold in the** ceiling **beam** on Shabbat. **And** similarly, one may overturn a bowl **on top of a child’s feces** inside the house so he will not touch it and dirty himself, **and on top of a scorpion so that it will not bite. Rabbi Yehuda said: An incident came before Rabban Yoḥanan ben Zakkai in** his village of **Arav,** where a person covered a scorpion on Shabbat, **and** Rabban Yoḥanan **said: I am concerned** that **he** is liable to bring **a sin-offering** because he might have violated a Torah prohibition.
+**MISHNA: One may overturn a bowl on top of a lamp so that** fire **will not take hold in the** ceiling **beam** on Shabbat. **And** similarly, one may overturn a bowl **on top of a child’s feces** inside the house so he will not touch it and dirty himself, **and on top of a scorpion so that it will not bite. Rabbi Yehuda said: An incident came before Rabban Yoḥanan ben Zakkai in** his village of **Arav,** where a person covered a scorpion on Shabbat, **and** Rabban Yoḥanan **said: I am concerned** that **he** is liable to bring **a sin-offering** because he might have violated a Torah prohibition.
 
 
 ###### Shabbat 121a:8
@@ -29714,7 +29714,7 @@ The Gemara relates that **Shmuel happened** to come **to the house of Avin Toran
 מַתְנִי׳ **כׇּל הַכֵּלִים** נִיטָּלִין בַּשַּׁבָּת, וְדַלְתוֹתֵיהֶן עִמָּהֶן, אַף עַל פִּי שֶׁנִּתְפָּרְקוּ בַּשַּׁבָּת. שֶׁאֵינָן דּוֹמִין לְדַלְתוֹת הַבַּיִת, לְפִי שֶׁאֵינָן מִן הַמּוּכָן.
 
 
-**MISHNA:** **All vessels may be moved on Shabbat, and their doors,** which are part of these vessels, along **with them, even if they were dismantled on Shabbat, as** the doors of these vessels **are unlike the doors of the house.** It is prohibited to make use of the doors of a house on Shabbat, even if they were removed from the entrance, **because they are not prepared** from before Shabbat.
+**MISHNA: All vessels may be moved on Shabbat, and their doors,** which are part of these vessels, along **with them, even if they were dismantled on Shabbat, as** the doors of these vessels **are unlike the doors of the house.** It is prohibited to make use of the doors of a house on Shabbat, even if they were removed from the entrance, **because they are not prepared** from before Shabbat.
 
 
 ###### Shabbat 122b:5
@@ -30105,7 +30105,7 @@ With regard to the matter of **aligning the** limbs of an **infant** on Shabbat 
 **מַתְנִי׳** קָנֶה שֶׁל זֵיתִים, אִם יֵשׁ קֶשֶׁר בְּרֹאשׁוֹ — מְקַבֵּל טוּמְאָה, וְאִם לָאו — אֵין מְקַבֵּל טוּמְאָה. בֵּין כָּךְ וּבֵין כָּךְ — נִיטָּל בַּשַּׁבָּת.
 
 
-**MISHNA:** **A reed** that is used **for** turning **olives** in a bundle, **if there is a** cork-like **knot at the top of it,** it **can become ritually impure** as a vessel, **and if not,** it **cannot become ritually impure,** because it is not a vessel. **In either case, it may be moved on Shabbat** for use in a permitted action.
+**MISHNA: A reed** that is used **for** turning **olives** in a bundle, **if there is a** cork-like **knot at the top of it,** it **can become ritually impure** as a vessel, **and if not,** it **cannot become ritually impure,** because it is not a vessel. **In either case, it may be moved on Shabbat** for use in a permitted action.
 
 
 ###### Shabbat 123b:4
@@ -30127,7 +30127,7 @@ With regard to the matter of **aligning the** limbs of an **infant** on Shabbat 
 **מַתְנִי׳** רַבִּי יוֹסֵי אוֹמֵר: כׇּל הַכֵּלִים נִיטָּלִין, חוּץ מִן הַמַּסָּר הַגָּדוֹל וְיָתֵד שֶׁל מַחֲרֵישָׁה.
 
 
-**MISHNA:** **Rabbi Yosei says: All utensils may be moved** on Shabbat **except for a large saw and the blade of a plow.** Since they must be sharp and ready for use and there is concern that they might be damaged, one sets them aside from his consciousness and they may not be used for any other purpose.
+**MISHNA: Rabbi Yosei says: All utensils may be moved** on Shabbat **except for a large saw and the blade of a plow.** Since they must be sharp and ready for use and there is concern that they might be damaged, one sets them aside from his consciousness and they may not be used for any other purpose.
 
 
 ###### Shabbat 123b:6
@@ -30138,7 +30138,7 @@ With regard to the matter of **aligning the** limbs of an **infant** on Shabbat 
 **גְּמָ׳** אָמַר רַב נַחְמָן: הַאי אוּכְלָא דְקַצָּרֵי — כְּיָתֵד שֶׁל מַחֲרֵישָׁה דָּמְיָא.
 
 
-**GEMARA:** **Rav Naḥman says: A launderer’s sprinkler** is considered to be **like the blade of a plow.** Moving it is prohibited on Shabbat because one sets it aside from use out of concern that it might be damaged.
+**GEMARA: Rav Naḥman says: A launderer’s sprinkler** is considered to be **like the blade of a plow.** Moving it is prohibited on Shabbat because one sets it aside from use out of concern that it might be damaged.
 
 
 ###### Shabbat 123b:7
@@ -30317,7 +30317,7 @@ With regard to **a mortar,** the *halakha* **is** in accordance with the opinion
 **מַתְנִי׳** כׇּל הַכֵּלִים נִיטָּלִין לְצוֹרֶךְ וְשֶׁלֹּא לְצוֹרֶךְ. רַבִּי נְחֶמְיָה אוֹמֵר: אֵין נִיטָּלִין אֶלָּא לְצוֹרֶךְ.
 
 
-**MISHNA:** **All vessels may be moved for a** specific **purpose and not for a** specific **purpose. Rabbi Neḥemya says:** Vessels **may only be moved for a** specific **purpose.**
+**MISHNA: All vessels may be moved for a** specific **purpose and not for a** specific **purpose. Rabbi Neḥemya says:** Vessels **may only be moved for a** specific **purpose.**
 
 
 ###### Shabbat 124a:7
@@ -30573,7 +30573,7 @@ The Gemara relates that **Rav Mari bar Raḥel, had felt cushions in the sun** o
 **מַתְנִי׳** כׇּל הַכֵּלִים הַנִּיטָּלִין בַּשַּׁבָּת — שִׁבְרֵיהֶן נִיטָּלִין עִמָּהֶן, וּבִלְבַד שֶׁיְּהוּ עוֹשִׂין מֵעֵין מְלָאכָה.
 
 
-**MISHNA:** **All vessels that may be moved on Shabbat, their shards may be moved along with them, as long as they are suited for some purpose.**
+**MISHNA: All vessels that may be moved on Shabbat, their shards may be moved along with them, as long as they are suited for some purpose.**
 
 
 ###### Shabbat 124b:10
@@ -30606,7 +30606,7 @@ The Gemara relates that **Rav Mari bar Raḥel, had felt cushions in the sun** o
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: מַחֲלוֹקֶת שֶׁנִּשְׁבְּרוּ מֵעֶרֶב שַׁבָּת, דְּמָר סָבַר מֵעֵין מְלַאכְתָּן — אִין, מֵעֵין מְלָאכָה אַחֶרֶת — לָא. וּמָר סָבַר: אֲפִילּוּ מֵעֵין מְלָאכָה אַחֶרֶת.
 
 
-**GEMARA:** **Rav Yehuda said** that **Shmuel said:** This **dispute** in the mishna is only with regard to a case **where** the vessels **broke on Shabbat eve, as this Sage,** Rabbi Yehuda, **holds** that if they are suited for a purpose **similar to their** original **use, yes,** it is permitted, and for **some other use, no,** it is prohibited. **And this Sage,** the Rabbis, **hold: Even** if they are suited **for some other use,** it is also permitted.
+**GEMARA: Rav Yehuda said** that **Shmuel said:** This **dispute** in the mishna is only with regard to a case **where** the vessels **broke on Shabbat eve, as this Sage,** Rabbi Yehuda, **holds** that if they are suited for a purpose **similar to their** original **use, yes,** it is permitted, and for **some other use, no,** it is prohibited. **And this Sage,** the Rabbis, **hold: Even** if they are suited **for some other use,** it is also permitted.
 
 
 ###### Shabbat 124b:13
@@ -30906,7 +30906,7 @@ In that same *Tosefta* where **Rabbi Yosei testified in the name of Rabbi Elieze
 **מַתְנִי׳** הָאֶבֶן שֶׁבְּקֵירוּיָה, אִם מְמַלְּאִין בָּהּ וְאֵינָהּ נוֹפֶלֶת — מְמַלְּאִין בָּהּ, וְאִם לָאו — אֵין מְמַלְּאִין בָּהּ.
 
 
-**MISHNA:** **A stone that is in a gourd** used to draw water **[*kiruya*], if they fill it** with water **and** the stone **does not fall, one may fill with it** on Shabbat, **and if not,** and the stone does fall, **one may not fill with it.**
+**MISHNA: A stone that is in a gourd** used to draw water **[*kiruya*], if they fill it** with water **and** the stone **does not fall, one may fill with it** on Shabbat, **and if not,** and the stone does fall, **one may not fill with it.**
 
 
 
@@ -30942,7 +30942,7 @@ With regard to **a window shutter, Rabbi Eliezer says: When it is tied** to **an
 **גְּמָ׳** תְּנַן הָתָם: אֶבֶן שֶׁעַל פִּי הֶחָבִית — מַטָּהּ עַל צִידָּהּ, וְהִיא נוֹפֶלֶת. אָמַר רַבָּה אָמַר רַבִּי אַמֵּי אָמַר רַבִּי יוֹחָנָן: לֹא שָׁנוּ אֶלָּא בְּשׁוֹכֵחַ, אֲבָל בְּמַנִּיחַ — נַעֲשָׂה בָּסִיס לְדָבָר הָאָסוּר. וְרַב יוֹסֵף אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: לֹא שָׁנוּ אֶלָּא בְּשׁוֹכֵחַ, אֲבָל בְּמַנִּיחַ — נַעֲשָׂה כִּיסּוּי לֶחָבִית.
 
 
-**GEMARA:** **We learned** in a mishna **there:** In the case of **a stone that is atop a barrel** and one wants to open the barrel, **he tilts** the barrel **on its side and** the stone **falls. Rabba said** that **Rabbi Ami said** that **Rabbi Yoḥanan said: They only taught** this in a case **where one forgets** the stone atop the barrel; **however,** in a case **where one places** the stone atop the barrel intentionally, the barrel **becomes a base for a prohibited object,** and it is therefore prohibited to move the barrel. **And Rav Yosef** said that **Rabbi Asi said** that **Rabbi Yoḥanan said: They only taught** this in a case **where one forgets** it; **however,** in a case **where one places** it there, the stone **becomes a cover for the barrel** and it is permitted to use it like other barrel covers.
+**GEMARA: We learned** in a mishna **there:** In the case of **a stone that is atop a barrel** and one wants to open the barrel, **he tilts** the barrel **on its side and** the stone **falls. Rabba said** that **Rabbi Ami said** that **Rabbi Yoḥanan said: They only taught** this in a case **where one forgets** the stone atop the barrel; **however,** in a case **where one places** the stone atop the barrel intentionally, the barrel **becomes a base for a prohibited object,** and it is therefore prohibited to move the barrel. **And Rav Yosef** said that **Rabbi Asi said** that **Rabbi Yoḥanan said: They only taught** this in a case **where one forgets** it; **however,** in a case **where one places** it there, the stone **becomes a cover for the barrel** and it is permitted to use it like other barrel covers.
 
 
 ###### Shabbat 125b:4
@@ -31212,7 +31212,7 @@ The Gemara answers: **Rabbi Yoḥanan holds in accordance with** the opinion of 
 **מַתְנִי׳** כׇּל כִּיסּוּיֵי הַכֵּלִים שֶׁיֵּשׁ לָהֶם בֵּית אֲחִיזָה — נִיטָּלִין בַּשַּׁבָּת. אָמַר רַבִּי יוֹסֵי: בַּמֶּה דְּבָרִים אֲמוּרִים — בְּכִיסּוּי קַרְקָעוֹת, אֲבָל בְּכִיסּוּי הַכֵּלִים — בֵּין כָּךְ וּבֵין כָּךְ נִיטָּלִין בַּשַּׁבָּת.
 
 
-**MISHNA:** **All covers of vessels that have a handle may be moved on Shabbat. Rabbi Yosei said: In what** case **is this statement said?** In the case of **a cover for the ground,** i.e., the cover of a pit; **however, with regard to covers of vessels, both** in **this** case **and** in **that** case, even if they do not have handles, **they may be moved on Shabbat.**
+**MISHNA: All covers of vessels that have a handle may be moved on Shabbat. Rabbi Yosei said: In what** case **is this statement said?** In the case of **a cover for the ground,** i.e., the cover of a pit; **however, with regard to covers of vessels, both** in **this** case **and** in **that** case, even if they do not have handles, **they may be moved on Shabbat.**
 
 
 ###### Shabbat 126b:7
@@ -31223,7 +31223,7 @@ The Gemara answers: **Rabbi Yoḥanan holds in accordance with** the opinion of 
 **גְּמָ׳** אָמַר רַב יְהוּדָה בַּר שֵׁילָא אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: וְהוּא שֶׁיֵּשׁ תּוֹרַת כְּלִי עֲלֵיהֶן. דְּכוּלֵּי עָלְמָא כִּסּוּי קַרְקָעוֹת, אִם יֵשׁ לָהֶן בֵּית אֲחִיזָה — אִין, אִי לָא — לָא. כִּסּוּי הַכֵּלִים, אַף עַל גַּב דְּאֵין לָהֶם בֵּית אֲחִיזָה.
 
 
-**GEMARA:** **Rav Yehuda bar Sheila said** that **Rabbi Asi said** that **Rabbi Yoḥanan said: And this applies** specifically when **the status of a vessel applies to them** and they are suited for some use. The Gemara adds: **Everyone holds** that with regard to **a cover for the ground, if it has a handle, yes,** it is permitted to move it, and **if not, no,** it is prohibited to move it; with regard to **a cover of a vessel, even if it does not have a handle,** it is permitted to move it.
+**GEMARA: Rav Yehuda bar Sheila said** that **Rabbi Asi said** that **Rabbi Yoḥanan said: And this applies** specifically when **the status of a vessel applies to them** and they are suited for some use. The Gemara adds: **Everyone holds** that with regard to **a cover for the ground, if it has a handle, yes,** it is permitted to move it, and **if not, no,** it is prohibited to move it; with regard to **a cover of a vessel, even if it does not have a handle,** it is permitted to move it.
 
 
 ###### Shabbat 126b:8
@@ -32002,7 +32002,7 @@ With regard to **swollen meat** that began to putrefy, it is permitted to move i
 **מַתְנִי׳** כּוֹפִין אֶת הַסַּל לִפְנֵי הָאֶפְרוֹחִים כְּדֵי שֶׁיַּעֲלוּ וְיֵרְדוּ. תַּרְנְגוֹלֶת שֶׁבָּרְחָה — דּוֹחִין אוֹתָהּ עַד שֶׁתִּכָּנֵס.
 
 
-**MISHNA:** **One may overturn a basket in front of the chicks** so that **they can climb on and climb off** of it. Likewise, with regard to **a hen that fled** that one seeks to retrieve, **one may push it** even with his hands **until it reenters** the house.
+**MISHNA: One may overturn a basket in front of the chicks** so that **they can climb on and climb off** of it. Likewise, with regard to **a hen that fled** that one seeks to retrieve, **one may push it** even with his hands **until it reenters** the house.
 
 
 ###### Shabbat 128b:3
@@ -32024,7 +32024,7 @@ With regard to **swollen meat** that began to putrefy, it is permitted to move i
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: בְּהֵמָה שֶׁנָּפְלָה לְאַמַּת הַמַּיִם — מֵבִיא כָּרִים וּכְסָתוֹת וּמַנִּיחַ תַּחְתֶּיהָ, וְאִם עָלְתָה — עָלְתָה.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said:** With regard to **an animal that fell into an aqueduct, one brings cushions and blankets,** and throws them into the water ditch, **and places them beneath** the animal in the aqueduct. **And if** the animal thereby **emerges, it emerges.**
+**GEMARA: Rav Yehuda said** that **Rav said:** With regard to **an animal that fell into an aqueduct, one brings cushions and blankets,** and throws them into the water ditch, **and places them beneath** the animal in the aqueduct. **And if** the animal thereby **emerges, it emerges.**
 
 
 ###### Shabbat 128b:5
@@ -32123,7 +32123,7 @@ Having mentioned moving the hen, the Gemara cites that which **Abaye said: One w
 **מַתְנִי׳** אֵין מְיַלְּדִין אֶת הַבְּהֵמָה בְּיוֹם טוֹב, אֲבָל מְסַעֲדִין. וּמְיַלְּדִין אֶת הָאִשָּׁה בְּשַׁבָּת, וְקוֹרִין לָהּ חֲכָמָה מִמָּקוֹם לְמָקוֹם, וּמְחַלְּלִין עָלֶיהָ אֶת הַשַּׁבָּת, וְקוֹשְׁרִין אֶת הַטִּיבּוּר. רַבִּי יוֹסֵי אוֹמֵר: אַף חוֹתְכִין. וְכׇל צׇרְכֵי מִילָּה עוֹשִׂין בְּשַׁבָּת.
 
 
-**MISHNA:** **One may not birth an animal on a Festival,** and all the more one may not birth it on Shabbat. **However, one may assist it** to give birth. **And one may birth a woman** even **on Shabbat, and call a midwife for her** to travel **from place to place,** even when the midwife’s travel involves the desecration of Shabbat. **And one may desecrate Shabbat for** a woman giving birth. **And one may tie the umbilical cord** of a child born on Shabbat. **Rabbi Yosei says: One may even cut** the umbilical cord. **And all the requirements of circumcision may be performed** for a baby whose eighth day of life occurs **on Shabbat.**
+**MISHNA: One may not birth an animal on a Festival,** and all the more one may not birth it on Shabbat. **However, one may assist it** to give birth. **And one may birth a woman** even **on Shabbat, and call a midwife for her** to travel **from place to place,** even when the midwife’s travel involves the desecration of Shabbat. **And one may desecrate Shabbat for** a woman giving birth. **And one may tie the umbilical cord** of a child born on Shabbat. **Rabbi Yosei says: One may even cut** the umbilical cord. **And all the requirements of circumcision may be performed** for a baby whose eighth day of life occurs **on Shabbat.**
 
 
 ###### Shabbat 128b:14
@@ -32756,7 +32756,7 @@ Rabbi Eliezer’s approach was not universally accepted, and **a principle was s
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: טַעְמָא דְּרַבִּי אֱלִיעֶזֶר מִשּׁוּם חַבּוֹבֵי מִצְוָה, אוֹ דִילְמָא מִשּׁוּם חֲשָׁדָא. לְמַאי נָפְקָא מִינַּהּ? לְאֵתוֹיֵי מְכוּסֶּה עַל פִּי עֵדִים. אִי אָמְרַתְּ מִשּׁוּם חַבּוֹבֵי מִצְוָה, מְגוּלֶּה — אִין, מְכוּסֶּה — לָא. אֶלָּא אִי אָמְרַתְּ מִשּׁוּם חֲשָׁדָא — אֲפִילּוּ מְכוּסֶּה, שַׁפִּיר דָּמֵי. מַאי?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Is **the reason for Rabbi Eliezer’s** opinion that the scalpel must be uncovered **due to affection for the mitzva** and the desire to publicize it, **or perhaps** it is **due to** avoiding **suspicion?** The Gemara asks: **What** practical **difference is there** between the two reasons suggested for Rabbi Eliezer’s opinion? The Gemara answers: The difference is with regard to the question of whether or not it is permitted **to bring** the scalpel **covered in the presence of witnesses** who are aware that one is bringing the scalpel for the purpose of circumcision. **If you say** the reason is **due to affection for the mitzva,** then if it is **uncovered, yes,** there is a display of affection for the mitzva. If it is **covered, no,** there is no display of affection. **However, if you say** the reason for this ruling is **due to** avoiding **suspicion, even** if it is **covered** he may **well** do so, because the witnesses are aware that a circumcision will be performed. **What** is the resolution of this dilemma?
+**GEMARA: A dilemma was raised before** the Sages: Is **the reason for Rabbi Eliezer’s** opinion that the scalpel must be uncovered **due to affection for the mitzva** and the desire to publicize it, **or perhaps** it is **due to** avoiding **suspicion?** The Gemara asks: **What** practical **difference is there** between the two reasons suggested for Rabbi Eliezer’s opinion? The Gemara answers: The difference is with regard to the question of whether or not it is permitted **to bring** the scalpel **covered in the presence of witnesses** who are aware that one is bringing the scalpel for the purpose of circumcision. **If you say** the reason is **due to affection for the mitzva,** then if it is **uncovered, yes,** there is a display of affection for the mitzva. If it is **covered, no,** there is no display of affection. **However, if you say** the reason for this ruling is **due to** avoiding **suspicion, even** if it is **covered** he may **well** do so, because the witnesses are aware that a circumcision will be performed. **What** is the resolution of this dilemma?
 
 
 ###### Shabbat 130a:5
@@ -34393,7 +34393,7 @@ Rabbi Natan further related: **On another occasion I went to the state of Cappad
 **מַתְנִי׳** מַרְחִיצִין אֶת הַקָּטָן בֵּין לִפְנֵי הַמִּילָה וּבֵין לְאַחַר הַמִּילָה, וּמְזַלְּפִין עָלָיו בַּיָּד, אֲבָל לֹא בִּכְלִי. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: מַרְחִיצִין אֶת הַקָּטָן בַּיּוֹם הַשְּׁלִישִׁי שֶׁחָל לִהְיוֹת בְּשַׁבָּת, שֶׁנֶּאֱמַר: ״וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיוֹתָם כּוֹאֲבִים״.
 
 
-**MISHNA:** **One may wash the baby** on Shabbat, **both before the circumcision and after the circumcision. And one may sprinkle** hot water **on him by hand but not with a vessel,** in order to depart from the usual manner in which this is done. **Rabbi Elazar ben Azarya says: One may wash the baby on the third day** following his circumcision, even if **that** third day **occurs on Shabbat.** On the third day following circumcision, the baby is considered to be in danger, **as it is stated** with regard to the men of Shekhem, who were circumcised: **“And it came to pass on the third day, when they were in pain”** (Genesis 34:25). This teaches us that on the third day the pain of circumcision poses a danger.
+**MISHNA: One may wash the baby** on Shabbat, **both before the circumcision and after the circumcision. And one may sprinkle** hot water **on him by hand but not with a vessel,** in order to depart from the usual manner in which this is done. **Rabbi Elazar ben Azarya says: One may wash the baby on the third day** following his circumcision, even if **that** third day **occurs on Shabbat.** On the third day following circumcision, the baby is considered to be in danger, **as it is stated** with regard to the men of Shekhem, who were circumcised: **“And it came to pass on the third day, when they were in pain”** (Genesis 34:25). This teaches us that on the third day the pain of circumcision poses a danger.
 
 
 ###### Shabbat 134b:2
@@ -35266,7 +35266,7 @@ The Gemara asks: **What is different** about the *halakhot* of **circumcision,**
 **מַתְנִי׳** מִי שֶׁהָיוּ לוֹ שְׁנֵי תִינוֹקוֹת, אֶחָד לָמוּל אַחַר הַשַּׁבָּת וְאֶחָד לָמוּל בַּשַּׁבָּת, וְשָׁכַח וּמָל אֶת שֶׁל אַחַר הַשַּׁבָּת בַּשַּׁבָּת — חַיָּיב.
 
 
-**MISHNA:** **One who had two babies** to circumcise, **one** of whom he needed **to circumcise** on the day **after Shabbat, and one** of whom he needed **to circumcise on Shabbat, and he forgot and circumcised the one** that should have been circumcised **after Shabbat on Shabbat, he is liable** to bring a sin-offering, because he performed the prohibited labor of causing a wound not in the framework of performing a mitzva, as no obligation yet exists to circumcise the child.
+**MISHNA: One who had two babies** to circumcise, **one** of whom he needed **to circumcise** on the day **after Shabbat, and one** of whom he needed **to circumcise on Shabbat, and he forgot and circumcised the one** that should have been circumcised **after Shabbat on Shabbat, he is liable** to bring a sin-offering, because he performed the prohibited labor of causing a wound not in the framework of performing a mitzva, as no obligation yet exists to circumcise the child.
 
 
 ###### Shabbat 137a:5
@@ -35530,7 +35530,7 @@ The Gemara refutes this: **No, the day of his healing is superior to the day of 
 **מַתְנִי׳** אֵלּוּ הֵן צִיצִין הַמְעַכְּבִין אֶת הַמִּילָה: בָּשָׂר הַחוֹפֶה אֶת רוֹב הָעֲטָרָה, וְאֵינוֹ אוֹכֵל בִּתְרוּמָה.
 
 
-**MISHNA:** **These are the shreds** of flesh **that invalidate the circumcision** if they are not cut. The essential element of circumcision is the removal of **the flesh that covers most of the corona,** and a child that was not circumcised in this manner is considered uncircumcised, **and he does not eat *teruma*.**
+**MISHNA: These are the shreds** of flesh **that invalidate the circumcision** if they are not cut. The essential element of circumcision is the removal of **the flesh that covers most of the corona,** and a child that was not circumcised in this manner is considered uncircumcised, **and he does not eat *teruma*.**
 
 
 ###### Shabbat 137a:29
@@ -35566,7 +35566,7 @@ If **one circumcised but did not uncover** the flesh at **the** area of the **ci
 **גְּמָ׳** אָמַר רַבִּי אֲבִינָא אָמַר רַבִּי יִרְמְיָה בַּר אַבָּא אָמַר רַב: בָּשָׂר הַחוֹפֶה אֶת רוֹב גּוֹבְהָהּ שֶׁל עֲטָרָה.
 
 
-**GEMARA:** **Rabbi Avina said** that **Rabbi Yirmeya bar Abba said** that **Rav said:** When the mishna said most of the corona, they meant **the flesh that covers most of the height of the corona,** as well as most of its circumference.
+**GEMARA: Rabbi Avina said** that **Rabbi Yirmeya bar Abba said** that **Rav said:** When the mishna said most of the corona, they meant **the flesh that covers most of the height of the corona,** as well as most of its circumference.
 
 
 ###### Shabbat 137b:3
@@ -35662,7 +35662,7 @@ When a Jew buys a Canaanite slave, he is obligated to circumcise the slave, as t
 מַתְנִי׳ רַבִּי אֱלִיעֶזֶר אוֹמֵר: **תּוֹלִין** אֶת הַמְשַׁמֶּרֶת בְּיוֹם טוֹב, וְנוֹתְנִין לַתְּלוּיָה בַּשַּׁבָּת. וַחֲכָמִים אוֹמְרִים: אֵין תּוֹלִין אֶת הַמְשַׁמֶּרֶת בְּיוֹם טוֹב, וְאֵין נוֹתְנִין לַתְּלוּיָה בַּשַּׁבָּת, אֲבָל נוֹתְנִין לַתְּלוּיָה בְּיוֹם טוֹב.
 
 
-**MISHNA:** **Rabbi Eliezer says: One may suspend** and stretch over a base **the strainer** through which sediment is filtered from wine, **on a Festival. And one may place** wine **through** a strainer that was already **suspended** the day before; however, one may not suspend the strainer **on Shabbat. And the Rabbis say: One may not suspend the strainer on a Festival, and one may not place** wine for filtering **through a suspended** strainer **on Shabbat; however, one may place** wine **through a suspended** strainer **on a Festival.**
+**MISHNA: Rabbi Eliezer says: One may suspend** and stretch over a base **the strainer** through which sediment is filtered from wine, **on a Festival. And one may place** wine **through** a strainer that was already **suspended** the day before; however, one may not suspend the strainer **on Shabbat. And the Rabbis say: One may not suspend the strainer on a Festival, and one may not place** wine for filtering **through a suspended** strainer **on Shabbat; however, one may place** wine **through a suspended** strainer **on a Festival.**
 
 
 ###### Shabbat 137b:12

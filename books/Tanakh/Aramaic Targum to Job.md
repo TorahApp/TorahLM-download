@@ -51,7 +51,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וַהֲוָה גֵיתֵי שַׁבְעָא אַלְפִין דְעָן מִן אַלְפָא לְכָל בְּרָא וּתְלָתָא אַלְפִין דְגַמְלַיָא מִן אַלְפָא לְכָל בְּרַתָּא וַחֲמֵשׁ מְאָה פַּדְנִין דְתוֹרִין לְגַרְמֵיהּ וַחֲמֵשׁ מְאָה אַתְנָן לְגֶרֶם אִתְּתֵיהּ וּפוּלְחָנָא סַגִיאָה לַחֲדָא וַהֲוָה גַבְרָא הַהוּא רַב בְּנִכְסִין מִכָּל בְּנֵי מַדִנְחָא:
 
 
-**And his flock was seven thousand sheep** — one thousand for each son —**and three thousand camels** — one thousand for each daughter —**and five hundred yoked-pairs of oxen** for himself**and five hundred jennies**for his wife**and very much work, and the man was greater** in possessions**than all the easterners.**
+**And his flock was seven thousand sheep** — one thousand for each son —**and three thousand camels** — one thousand for each daughter — **and five hundred yoked-pairs of oxen** for himself **and five hundred jennies** for his wife **and very much work, and the man was greater** in possessions **than all the easterners.**
 
 
 ###### Aramaic Targum to Job 1:4
@@ -73,7 +73,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וַהֲוָה כַּד שְׁלִימוּ יוֹמֵי שֵׁירוּתָא וּשְׁדַר אִיוֹב וְזַמְנִנוּן וּמַקְדִים בְּצַפְרָא וּמַסֵק עַלְוָן סְכוֹמֵי כוֹלְהוֹן אֲרוּם אֲמַר אִיוֹב דִלְמָא חָבוּן בָּנַי וְאַרְגִיזוּ קֳדָם יְיָ בְּרַעְיָנֵהוֹן הֵכְדֵין יַעְבֵּד אִיוֹב כָּל יוֹמַיָא:
 
 
-**And when their banquet-days were complete, Job would send for and**invite **them and rise in the morning and offer up the number of them all, for Job would say "Perhaps my sons have sinned and** provoked anger before the LORD in their thoughts!" **Thus would Job do all days.**
+**And when their banquet-days were complete, Job would send for and** invite **them and rise in the morning and offer up the number of them all, for Job would say "Perhaps my sons have sinned and** provoked anger before the LORD in their thoughts!" **Thus would Job do all days.**
 
 
 ###### Aramaic Targum to Job 1:6
@@ -84,7 +84,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וַהֲוָה בְיוֹמָא דְדִינָא בְּרֵישׁ שַׁתָּא וַאֲתוֹ כִתֵּי מַלְאָכַיָא לְמֵקוּם בְּדִינָא קֳדָם יְיָ וְאָתֵי לְחוֹד סִטְנָא בִּמְצִיעֲהוֹן:
 
 
-**And it was on the day** of judgment, on the New Year, and the factions of the angels**came to stand** in judgment before**the LORD, and so too did the Adversary come amid them.**
+**And it was on the day** of judgment, on the New Year, and the factions of the angels **came to stand** in judgment before **the LORD, and so too did the Adversary come amid them.**
 
 
 ###### Aramaic Targum to Job 1:7
@@ -95,7 +95,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וַאֲמַר יְיָ לְסִטְנָא מִנָן אַתְּ אָתֵי וַאֲתִיב סִטְנָא קֳדָם יְיָ וַאֲמַר מִן שׁוּט בְּאַרְעָא לְמִבְדַק בְּעוֹבָדֵי בְּנֵי אֱנָשָׁא וּמִן מְהַלְכָא בָּהּ:
 
 
-**And the LORD said to the Adversary, "From where have you come?" And the Adversary responded** before **the LORD: "From going about the earth** to investigate the deeds of mortals**and from walking upon it."**
+**And the LORD said to the Adversary, "From where have you come?" And the Adversary responded** before **the LORD: "From going about the earth** to investigate the deeds of mortals **and from walking upon it."**
 
 
 ###### Aramaic Targum to Job 1:8
@@ -128,7 +128,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 הֲלָא מֵימְרָךְ טַלֵלְתָּא אַמְטוּלְתֵּיהּ וְאַמְטוּל בֵּיתֵיהּ וְאַמְטוּל כָּל דִי לֵיהּ מִן חֲזוֹר חֲזוֹר עוֹבָדֵי יְדוֹי בָּרֵכְתָּא וְגֵיתוֹי תְּקִיפוּ בְּאַרְעָא:
 
 
-**Is it not** Your Word**that has sheltered on his account and on his house's account and on the account of all that is his around him? The works of his hands You have blessed, and his flock** is strong **in the land!**
+**Is it not** Your Word **that has sheltered on his account and on his house's account and on the account of all that is his around him? The works of his hands You have blessed, and his flock** is strong **in the land!**
 
 
 ###### Aramaic Targum to Job 1:11
@@ -139,7 +139,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וּבְרַם אוֹשִׁיט כְּדוּן מְחַת יְדָךְ וּקְרִיב בְּכָל דִי לֵיהּ אִין לָא בְאַנְפֵּי מֵימְרָךְ יַרְגְזִנָךְ:
 
 
-**But**stretch out, **pray,**the plague of **Your hand, and strike all that is his — wouldn't he provoke anger before**Your word's**face!?"**
+**But** stretch out, **pray,** the plague of **Your hand, and strike all that is his — wouldn't he provoke anger before** Your word's **face!?"**
 
 
 ###### Aramaic Targum to Job 1:12
@@ -150,7 +150,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וַאֲמַר יְיָ לְסִיטְנָא הָא כָל דְאִית לֵיהּ מְסִיר בִּידָךְ לְחוֹד לְוָתֵיהּ לָא תוֹשִׁיט יְדָךְ וּנְפַק סִטְנָא בְהַרְמָנָא מִן קֳדָם יְיָ:
 
 
-**And the LORD said to the Adversary, "Behold, all that is his**is given over**in your hand, but to him do not**stretch out**your hand." And the Adversary went out** with permission**from before the LORD.**
+**And the LORD said to the Adversary, "Behold, all that is his** is given over **in your hand, but to him do not** stretch out **your hand." And the Adversary went out** with permission **from before the LORD.**
 
 
 ###### Aramaic Targum to Job 1:13
@@ -183,7 +183,7 @@ Version (En): Sefaria Community Translation (Segments: 22)
 וּנְפָלַת בִתְכֵּיף לִילִית מַלְכָּת זְמַרְגַד וּדְבַרְתִּנוּן וְיַת עוּלֵמַיָא קְטַלוּ אוּכְלוּסָהָא לְפִתְגַם דְחָרֶב וְאִשְׁתֵּיזְבֵית לְחוֹד אֲנָא לְבִלְחוֹדִי לְחַוָאָה לָךְ:
 
 
-and suddenly, Lilith, the Emerald Queen, **descended and led them off, and**her troops**killed the lads by the sword, and I alone remained to inform you!"**
+and suddenly, Lilith, the Emerald Queen, **descended and led them off, and** her troops **killed the lads by the sword, and I alone remained to inform you!"**
 
 
 ###### Aramaic Targum to Job 1:16
@@ -194,7 +194,7 @@ and suddenly, Lilith, the Emerald Queen, **descended and led them off, and**her 
 עַד כְּדוּן דֵין מְמַלֵיל וְדֵין אֲתָא וַאֲמַר אֶשְׁתָּא מִן קֳדָם יְיָ נְפָלַת מִן שְׁמַיָא וְאוֹקִידַת בְּעָנָא וּבְעוּלֵמַיָא וּגְמַרְתִּינוּן וְאִשְׁתֵּזְבִית לְחוֹד אֲנָא לְבִלְחוֹדִי לְחַוָאָה לָךְ:
 
 
-**This one spoke, and another one came, and said, "Fire**from before the LORD**descended from heaven and kindled the sheep and the lads and**finished them off**, and I alone remained to inform you!"**
+**This one spoke, and another one came, and said, "Fire** from before the LORD **descended from heaven and kindled the sheep and the lads and** finished them off**, and I alone remained to inform you!"**
 
 
 ###### Aramaic Targum to Job 1:17
@@ -205,7 +205,7 @@ and suddenly, Lilith, the Emerald Queen, **descended and led them off, and**her 
 עַד כְּדוּן דֵין מְמַלֵל וְדֵין אֲתָא וַאֲמַר כַּסְדָאֵי מַנִיאוּ תְּלָתָא רֵישֵׁי אוֹכְלוֹסִין וְאִתְפַּשְׁטוּ עַל גַמְלַיָא וְדַבְּרִנוּן וְיַת עוּלֵמַיָא קְטַלוּ לְפִתְגַם דְחָרֶב וְאִשְׁתֵּזְבִית לְחוֹד אֲנָא לְבִלְחוֹדִי לְחַוָאָה לָךְ:
 
 
-**This one spoke, and another one came, and said, "Chaldeans appointed three chiefs**of troops **and stripped the camels and led them off, and killed the lads by the sword, and I alone remained to inform you!"**
+**This one spoke, and another one came, and said, "Chaldeans appointed three chiefs** of troops **and stripped the camels and led them off, and killed the lads by the sword, and I alone remained to inform you!"**
 
 
 ###### Aramaic Targum to Job 1:18
@@ -249,7 +249,7 @@ and suddenly, Lilith, the Emerald Queen, **descended and led them off, and**her 
 וַאֲמַר עַרְטִילֵי נְפַקֵית מִן כְּרֵסָא דְאִמִי וְעַרְטִילֵי אֱתוּב לְבֵית קְבוּרְתָּא מֵימְרָא דַייָ יְהַב וּמֵימְרָא דַייָ וּבֵית דִינֵיהּ נְסִיב יְהֵי שְׁמָא דַייָ מְבָרָךְ:
 
 
-**And he said, "Naked did I descend from my mother's womb, and naked will I return** to the grave. The word of **the LORD has given, and**the word of **the LORD** and His court **has taken away; may the name of the LORD be blessed.**
+**And he said, "Naked did I descend from my mother's womb, and naked will I return** to the grave. The word of **the LORD has given, and** the word of **the LORD** and His court **has taken away; may the name of the LORD be blessed.**
 
 
 ###### Aramaic Targum to Job 1:22

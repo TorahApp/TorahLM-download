@@ -41,14 +41,14 @@ OVERVIEW
 **במכות (דף טז,א) גרסינן ברוב ספרים אמר אמימר הילכתא נדר שהודר ברבים יש לו הפרה –**
 **In** מסכת **מכות most of the texts read; ‘אמימר said; the ruling is; a vow that was taken publicly can be annulled,** however a vow that was taken **–**
 **על דעת רבים אין לו הפרה –**
-**על דעת רבים has no הפרה.** This concludes the גירסא in מסכת מכות **–
-ולפי גירסא זו משמע דכן הלכה דנדר שהודר ברבים יש לו הפרה –**
-**And according to this גירסא it appears that this is the הלכה, that a נדר שהודר ברבים does have הפרה –
-ולמאי דגרס נמי אפילו למאן דאמר כולי שלא בא לפסוק בהודר ברבים¹ –**
-**And also according to the texts that read, ‘even according to the מ"ד who maintains** (that a נדר שהודר ברבים יש לו הפרה)**, etc.’, which** indicates **that** אמימר **was** **not issuing a rule** on the case of a **נדר ברבים,** he was ruling only on a נדר ע"ד רבים –
+**על דעת רבים has no הפרה.** This concludes the גירסא in מסכת מכות **–**
+**ולפי גירסא זו משמע דכן הלכה דנדר שהודר ברבים יש לו הפרה –**
+**And according to this גירסא it appears that this is the הלכה, that a נדר שהודר ברבים does have הפרה –**
+**ולמאי דגרס נמי אפילו למאן דאמר כולי שלא בא לפסוק בהודר ברבים¹ –**
+**And also according to the texts that read, ‘even according to the מ"ד who maintains** (that a נדר שהודר ברבים יש לו הפרה)**, etc.’, which** indicates **that** אמימר **was not issuing a rule** on the case of a **נדר ברבים,** he was ruling only on a נדר ע"ד רבים –
 **מכל מקום מדפסק בעל דעת רבים דאין לו הפרה מכלל שסובר דברבים יש לו הפרה –**
-**Nevertheless since** אמימר **ruled by ע"ד רבים that אין לו הפרה, it is implicit that he maintains that** a נדר **ברבים has הפרה –
-דאי אין לו כל שכן על דעת רבים² –**
+**Nevertheless since** אמימר **ruled by ע"ד רבים that אין לו הפרה, it is implicit that he maintains that** a נדר **ברבים has הפרה –**
+**דאי אין לו כל שכן על דעת רבים² –**
 **For if** אמימר would maintain that a נדר ברבים **אין לו** הפרה, then he will **certainly** maintain that a נדר **ע"ד רבים** has no הפרה –
 **ומה הוצרך לפסוק הלכתא בעל דעת רבים כיון דאפילו ברבים אין לו הפרה –**
 **So why was it necessary** for אמימר **to give a ruling by ע"ד רבים** that it has no הפרה, **since even a** נדר **ברבים has no הפרה?**
@@ -57,8 +57,8 @@ OVERVIEW
 **And** אמימר **should have told** us this **not using the syntax of a ruling,** but merely saying, **even the one who maintains ברבים יש לו הפרה** (but ע"ד רבים אין לו הפרה), **etc.** [without mentioning the word הלכתא]. The fact that אמימר said הלכתא indicates that both items (ברבים יש לו הפרה and ע"ד רבים אין לו הפרה) are the view of אמימר.
 תוספות anticipates a difficulty:
 **אף על גב דקאמר לעיל דמדרינן ליה⁴ ברבים אליבא דרב נחמן⁵ דקיימא לן כוותיה בדיני –**
-**Even though** the גמרא **previously said that according to ר"נ** (who maintains that the אלמנה is נודרת even if she remarried, because) **we make her take the vow in public, and we follow the view of ר"נ regarding monetary issues –
-ולענין דינא איתשיל⁶ לענין פרעון כתובה –**
+**Even though** the גמרא **previously said that according to ר"נ** (who maintains that the אלמנה is נודרת even if she remarried, because) **we make her take the vow in public, and we follow the view of ר"נ regarding monetary issues –**
+**ולענין דינא איתשיל⁶ לענין פרעון כתובה –**
 **And** this issue of נדר ברבים **is discussing monetary issues regarding the payment of her כתובה** (so it appears that the rule is that a נדר ברבים אין לו הפרה) –
 תוספות responds, that there is no difficulty –
 **הא פריך בתר הכי הניחא למאן דאמר⁷ ואיכא למימר דאדרב נחמן נמי קאי⁸ –**
@@ -68,10 +68,10 @@ OVERVIEW
 **And from** the episode where **ר"א made a certain teacher take a vow ע"ד רבים** that he would not teach anymore –
 **משמע⁹ דקסבר דברבים יש לו הפרה –**
 **This indicates that** ר"א maintains **that a** נדר **ברבים יש לו הפרה** and only a נדר ע"ד רבים אין לו הפרה. Therefore since he did not want him to teach anymore he was מדיר him ע"ד רבים.
-תוספות responds to an anticipated difficulty:**
-ורב יוסף דאמר בערבי פסחים (פסחים קז,א) אדור ברבים דלא אישתי שיכרא –**
-**And ר"י who stated in** פרק **ערבי פסחים, ‘I take a vow ברבים not to drink beer –
-משמע דקסבר דברבים אין לו הפרה לא קיימא לן הכי:**
+תוספות responds to an anticipated difficulty:
+**ורב יוסף דאמר בערבי פסחים (פסחים קז,א) אדור ברבים דלא אישתי שיכרא –**
+**And ר"י who stated in** פרק **ערבי פסחים, ‘I take a vow ברבים not to drink beer –**
+**משמע דקסבר דברבים אין לו הפרה לא קיימא לן הכי:**
 **Indicating that** ר"י **maintains that** a נדר **ברבים אין לו הפרה; we do not accept his** opinion.
 
 SUMMARY
@@ -157,7 +157,7 @@ The משנה stated that ר"ג הזקן instituted that a widow makes a vow, etc
 **ושמא משום דהוה משמע דרבן גמליאל תיקן –**
 **And perhaps** the reason for this erasure **is because** והעדים (with a 'ו', as a continuation to what the משנה previously said התקין ר"ג הזקן שתהא נודרת כו') **would indicate that ר"ג instituted** that עדים should sign the גט, but this is not so –
 **ובגמרא אמר רבן גמליאל³ תקנה גדולה התקינו משמע דמקודם נתקנה:⁴**
-**For in the גמרא** it states, **‘ר"ג said** (referring to the עדים חותמין על הגט), **‘they instituted a great** **resolution’’; indicating that it was instituted prior** to ר"ג.
+**For in the גמרא** it states, **‘ר"ג said** (referring to the עדים חותמין על הגט), **‘they instituted a great resolution’’; indicating that it was instituted prior** to ר"ג.
 
 SUMMARY
 The תקנה that עדים should sign on a גט was instituted prior to ר"ג, therefore the text should read העדים (without a 'ו').
@@ -196,13 +196,13 @@ After the משנה was cited that הלל instituted a פרוסבול, so that ש
 **Because רבא had a difficulty,** which is **that הלל should not have uprooted** the rules of **שביעית which is מה"ת –**
 תוספות anticipates the following difficulty:
 **ואף על גב דדרשינן בספרי ואשר יהיה לך את אחיך תשמט ידך (דברים טו⁵) ולא של אחיך בידך-**
-**And even though the ספרי interprets the פסוק of ואשר יהיה לך את אחיך תשמט ידך (and whatever you have by your brother,⁶ your hand shall release),** that this excludes **that which your brother has in your hand;⁷** the ספרי continues **–
-מכאן אמרו המלוה חבירו על המשכון⁸ והמוסר שטרותיו לבית דין⁹ אין משמיטין¹⁰ –**
+**And even though the ספרי interprets the פסוק of ואשר יהיה לך את אחיך תשמט ידך (and whatever you have by your brother,⁶ your hand shall release),** that this excludes **that which your brother has in your hand;⁷** the ספרי continues **–**
+**מכאן אמרו המלוה חבירו על המשכון⁸ והמוסר שטרותיו לבית דין⁹ אין משמיטין¹⁰ –**
 **From this** the חכמים **said if someone lends his friend for collateral or if one delivers his notes** of debt **to בי"ד the** rules of **שמיטה do not** apply –
 תוספות replies:
 **מכל מקום לא היה לו לעשות תקנה ללמד לעשות כן¹¹ –**
-**Nevertheless הלל should not have made such a תקנה to teach** people **to do this –
-שביטל בכך השמטת כספים שצותה תורה –**
+**Nevertheless הלל should not have made such a תקנה to teach** people **to do this –**
+**שביטל בכך השמטת כספים שצותה תורה –**
 **For** in this manner **he nullified** the מצוה of **השמטת כספים which the תורה commanded.¹²**
 תוספות now cites פירוש רש"י:
 **ובקונטרס פירש דרבא קאי נמי לשנויי פרכא דהכא –**
@@ -211,7 +211,7 @@ After the משנה was cited that הלל instituted a פרוסבול, so that ש
 **ודרשא דספרי עיקרה אמלוה על המשכון –**
 **For the דרשה of the ספרי** from לך את אחיך **is mainly** referring to **a loan for collateral** (which שביעית is not משמט since it is של אחיך בידך), but not to המוסר שטרותיו –
 **דמוסר שטרותיו הוי מטעם דהפקר בית דין היה הפקר אלא דאקרא קסמיך לה:**
-**For** the היתר of **המוסר שטרותיו** לבי"ד **is on account of הפקר בי"ד הפקר** and not from the פסוק; **rather the פסוק** (of לך את אחיך) **¹⁴** **is** merely **an אסמכתא.¹⁵**
+**For** the היתר of **המוסר שטרותיו** לבי"ד **is on account of הפקר בי"ד הפקר** and not from the פסוק; **rather the פסוק** (of לך את אחיך) **¹⁴ is** merely **an אסמכתא.¹⁵**
 
 SUMMARY
 תוספות maintains that the חכמים would not use the power of הפקר בי"ד הפקר (which is vested in them) in order to be מבטל a מצוה מן התורה (of שמיטת כספים). רש"י maintains that the היתר of מוסר שטרותיו לבי"ד (and subsequently פרוסבול) is based solely on the power of הפקר בי"ד הפקר and the פסוק of לך את אחיך is merely an אסמכתא (in regards to מוסר שטרותיו לבי"ד).
@@ -258,9 +258,9 @@ OVERVIEW
 **פירש בקונטרס¹ דהשמטת קרקע² לא נהגא בבית שני –**
 **רש"י explained that שמיטת קרקע was not observed** during the **second בית** המקדש –
 **כדאמרינן בירושלמי בפרקין³ מנין שאין שמיטה נוהגת אלא בזמן שהיובל נוהג –**
-**As** רבי **states in the** תלמוד **ירושלמי in our פרק, ‘how do we derive that שמיטת** קרקע **is not observed unless it is the time when יובל is observed –
-שנאמר⁴ וזה דבר השמיטה שמוט אחת שמיטת יובל ואחת שמיטת שביעית כולי⁵ –**
-**For it is written** in the תורה, **'וזה דבר השמיטה שמוט' (and this is the rule of שמיטה; release);** the two words שמיטה and שמוט; **one** refers to **שמיטת יובל** **and one** refers to **שמיטת שביעית, etc.’** This concludes the citation from the ירושלמי. רש"י continues –
+**As** רבי **states in the** תלמוד **ירושלמי in our פרק, ‘how do we derive that שמיטת** קרקע **is not observed unless it is the time when יובל is observed –**
+**שנאמר⁴ וזה דבר השמיטה שמוט אחת שמיטת יובל ואחת שמיטת שביעית כולי⁵ –**
+**For it is written** in the תורה, **'וזה דבר השמיטה שמוט' (and this is the rule of שמיטה; release);** the two words שמיטה and שמוט; **one** refers to **שמיטת יובל and one** refers to **שמיטת שביעית, etc.’** This concludes the citation from the ירושלמי. רש"י continues –
 **ובבית שני הואיל ולא נהג יובל שלא היו כל יושביה עליה⁶ לא נהגא שמיטה מדאורייתא –**
 **And in the** time of **בית שני, since יובל was not observed, for all its** (Jewish) **inhabitants were not on** the land, **therefore שמיטה** of שביעית **was** also **not observed מדאורייתא’.**
 תוספות continues with רש"י (asking and answering):
@@ -279,16 +279,16 @@ In summation: The view of רש"י is that our גמרא knew already that there i
 **However, there it is not appropriate to cite** our ברייתא (which only teaches that when there is no שמיטת קרקע there is no שמיטת כספים, but it does not teach us that there is no שמיטת קרקע בזה"ז), but rather the ברייתא **mentioned in the ירושלמי** should have been cited there, since that ברייתא teaches us that there is no שמיטת קרקע מדאורייתא when there is no יובל (after בית הראשון).¹²
 תוספות offers his explanation:
 **ונראה לרבינו תם דהשמטת קרקע דהכא ודהתם לא איירי בחרישה וזריעה –**
-**And it is the view of the ר"ת that** the term **השמטת קרקע** both **here and there** (in the ירושלמי) **is not discussing חרישה וזריעה –
-אלא בשדות החוזרות לבעלים ביובל¹³ –**
+**And it is the view of the ר"ת that** the term **השמטת קרקע** both **here and there** (in the ירושלמי) **is not discussing חרישה וזריעה –**
+**אלא בשדות החוזרות לבעלים ביובל¹³ –**
 **But rather** the term השמטת קרקע is referring to **the fields that are returned to the** original **owners on יובל.**
 **והשמטת קרקע קרי ליובל ולשביעית השמטת כספים¹⁴ –**
 **And** the ברייתות refer **to יובל as השמטת קרקע** (for on יובל the קרקע is released by the buyer and it returns to the seller) **and** they refer **to השמטת כספים as שביעית,** the reason השמטת כספים is called שביעית (in the ירושלמי) –
 **דשמיטה משמטת כספים¹⁵ ולא יובל כדאמרינן בהדיא¹⁶ בפרשת ראה אנכי –**
-**For** only **שמיטה** (which is שביעית) **is משמטת כספים but not יובל, as the** [**ספרי]** **clearly states in פרשת ראה אנכי –
-ודריש לה מדבר השמיטה שמוט –**
-**And we derive it** **from** the פסוק of וזה¹⁷ **דבר השמיטה שמוט –
-והכי קאמר בזמן שאתה משמט יובל אתה משמט שביעית כי ההיא דירושלמי –**
+**For** only **שמיטה** (which is שביעית) **is משמטת כספים but not יובל, as the** [**ספרי] clearly states in פרשת ראה אנכי –**
+**ודריש לה מדבר השמיטה שמוט –**
+**And we derive it from** the פסוק of וזה¹⁷ **דבר השמיטה שמוט –**
+**והכי קאמר בזמן שאתה משמט יובל אתה משמט שביעית כי ההיא דירושלמי –**
 **And this is how** it is derived; **when you are משמט יובל** (which is only when כל יושביה עליה) **you are משמט שביעית** (read כספים) so that our ברייתא is actually the same **as that** ברייתא in **ירושלמי.**
 In summation: according to תוספות, שמיטת קרקע refers to יובל and שמיטת שביעית refers to שמיטת כספים (and שמיטת קרקע) and we derive directly from יובל (שמיטת קרקע) that שמיטת כספים is only when there is a יובל; thus making our ברייתא and the ברייתא in the ירושלמי identical.
 תוספות continues:
@@ -297,8 +297,8 @@ In summation: according to תוספות, שמיטת קרקע refers to יובל 
 **ואשמים¹⁹ איל צאן על אשמתם מלמד שכולן שפחות חרופות בעלו –**
 **ואשמים איל צאן על אשמתם (and for their guilt** they brought an **איל צאן for** their קרבן **אשם), this teaches us that all of** the people in the time of עזרא **were בועל a שפחה חרופה** (which requires an אשם שפחה חרופה)²⁰
 **ושפחה חרופה היינו חציה שפחה וחציה בת חורין²¹ המאורסת לעבד עברי –**
-**And a שפחה חרופה is a** woman **who is half שפחה** כנענית **and half free woman who was מקודשת to an עבד עברי –
-ועבד עברי אינו נוהג אלא בזמן שהיובל נוהג כדאמר בסוף פרק המקדיש שדהו (ערכין דף כט,א) –**
+**And a שפחה חרופה is a** woman **who is half שפחה** כנענית **and half free woman who was מקודשת to an עבד עברי –**
+**ועבד עברי אינו נוהג אלא בזמן שהיובל נוהג כדאמר בסוף פרק המקדיש שדהו (ערכין דף כט,א) –**
 **And an עבד עברי is not applicable only when יובל is observed as** the גמרא **states in the end of פרק המקדיש שדהו.** This proves that the יובל was נוהג (even) בזמן בית שני.
 תוספות responds to an anticipated difficulty:
 **ולא מסתבר לומר שהביאו על שבעלו שפחות חרופות בבית ראשון²² –**
@@ -307,18 +307,18 @@ In summation: according to תוספות, שמיטת קרקע refers to יובל 
 **כדאשכחן בסוף פרק קמא דהוריות (דף ו,א) שהביאו על עבודה זרה שעבדו בימי צדקיהו –**
 **As we find in the end of the first פרק of** מסכת **הוריות that they brought** קרבנות in בית שני **for the ע"ז which they served in the days of צדקיהו** (at the end of בית ראשון); the same can be said for שפחה חרופה. However, תוספות negates this –
 **דבעבודה זרה אשכחן דנחשדו אבל על שפחה חרופה לא אשכחן דנחשדו –**
-**For regarding ע"ז we find that** the בני ישראל in the בית ראשון **were suspect** of serving ע"ז, **²⁴**however, **regarding** **שפחה חרופה we do not find that they were suspect** during בית ראשון. Therefore it is logical to assume that the אשם שפחה חרופה was brought for their current transgressions.
+**For regarding ע"ז we find that** the בני ישראל in the בית ראשון **were suspect** of serving ע"ז, **²⁴**however, **regarding שפחה חרופה we do not find that they were suspect** during בית ראשון. Therefore it is logical to assume that the אשם שפחה חרופה was brought for their current transgressions.
 תוספות offers an additional proof that יובל was נוהג during בית שני:
 **ועוד דהא נהג בתי ערי חומה²⁵ בבית שני כדתנן במסכת ערכין (דף לא,ב) –**
-**And furthermore, for** the rules of **בתי ערי חומה were in effect in בית שני as we leant in a משנה in** מסכת **ערכין –
-ומייתי לה לקמן במי שאחזו (דף עד,ב) בראשונה היה נטמן²⁶ התקינו כולי²⁷ –**
+**And furthermore, for** the rules of **בתי ערי חומה were in effect in בית שני as we leant in a משנה in** מסכת **ערכין –**
+**ומייתי לה לקמן במי שאחזו (דף עד,ב) בראשונה היה נטמן²⁶ התקינו כולי²⁷ –**
 **And** the גמרא **cites this** משנה **later in** פרק **מי שאחזו, ‘initially** the buyer of a בית עיר חומה **would hide; so** הלל הזקן²⁸ **instituted, etc.**
 **ואמרינן נמי בסוף המקדיש שדהו (ערכין כט,א) דבתי ערי חומה אין נוהגין אלא בזמן שיובל נוהג-**
 **And** the ברייתא **at the end of** פרק **המקדיש שדהו also states that** the rules of **בתי ערי חומה are applicable only during the time when יובל is נוהג.** This (also) proves that יובל was נוהג בזמן בית שני.
 תוספות responds to an anticipated question:²⁹
 **ולא תיקון³⁰ הלל פרוסבול לדורו שהרי היה בזמן הבית –**
-**And הלל did not institute the פרוסבול for his generation, for הלל lived בזמן הבית –
-ודהלל³¹ ושמעון גמליאל ושמעון נהגו נשיאותן בפני הבית ק' שנה (שבת טו,א) –**
+**And הלל did not institute the פרוסבול for his generation, for הלל lived בזמן הבית –**
+**ודהלל³¹ ושמעון גמליאל ושמעון נהגו נשיאותן בפני הבית ק' שנה (שבת טו,א) –**
 **For הלל and** his son **שמעון, and גמליאל** (the son of שמעון) **and שמעון** (the son of גמליאל) **they conducted their נשיאות for one hundred years during בית** שני –
 **אלא לאחר חורבן דהוו ידעי דחרוב ביתא כדאמרינן בנזיר בפרק בית שמאי (דף לב,ב) –**
 **But rather** הלל was מתקן the פרוסבול **for** the generations **after the חורבן** בית שני, **for they knew** (in the days of הלל) **that the בית** המקדש **will be destroyed as** the גמרא **states in** מסכת **נזיר in פרק ב"ש –**
@@ -333,12 +333,12 @@ In summation: according to תוספות, שמיטת קרקע refers to יובל 
 **And that which** the גמרא **states in the end of** מסכת **ערכין, ‘they counted יובלות** in order **to be מקדש שמיטין’, which indicates that יובל was not נוהג during** בית שני –
 תוספות responds:
 **היינו למאי דסלקא דעתיה התם מעיקרא דלא חזרו עשרת השבטים שגלו –**
-**That** explanation **was according to what** the גמרא **there** **initially thought that once the ten tribes were exiled they never returned –
-ולא היו בגלות בבל אלא ב' שבטים וכשעלו בבית שני לא היו כל יושביה עליה –**
+**That** explanation **was according to what** the גמרא **there initially thought that once the ten tribes were exiled they never returned –**
+**ולא היו בגלות בבל אלא ב' שבטים וכשעלו בבית שני לא היו כל יושביה עליה –**
 **And in גלות בבל there were only two tribes** (יהודה and בנימין)**, and so when** these two tribes **went up** to א"י **by בית שני, all its inhabitants were not in** א"י and therefore יובל is not נוהג –
 **אבל במסקנא דאמרינן דירמיהו החזירן ויאשיהו מלך עליהן נמצאו דהיו שם מי"ב שבטים –**
-**However in the conclusion where** the גמרא **states that ירמיהו returned** the עשרת השבטים to א"י (during בית ראשון) **and יאשיהו reigned over them** (also), **it turns out that there were in** א"י during בית שני members **from** all the **twelve שבטים –
-ואף על גב שלא עלו כולם חשיב כל יושביה –**
+**However in the conclusion where** the גמרא **states that ירמיהו returned** the עשרת השבטים to א"י (during בית ראשון) **and יאשיהו reigned over them** (also), **it turns out that there were in** א"י during בית שני members **from** all the **twelve שבטים –**
+**ואף על גב שלא עלו כולם חשיב כל יושביה –**
 **And even though that not all them went up** to א"י, nevertheless **it is considered כל יושביה** עליה –
 תוספות concludes with a difficulty (on the ס"ד that there were no יב שבטים by בית שני:
 **ומיהו קשה דזיל קרי בי רב הוא³⁴ דבעזרא מני לכל י"ב שבטים:**
@@ -414,8 +414,8 @@ OVERVIEW
 The גמרא cited a ברייתא that שמיטת כספים is dependent on שמיטת קרקע, so when שמיטת קרקע ceased so too did שמיטת כספים cease מדאורייתא. However the רבנן instituted that there should be שמיטה in order to commemorate שביעית. Our תוספות discusses why this תקנה is limited to שמיטה.
 תוספות responds to an anticipated question:
 **והא דלא תקון נמי¹ יובל זכר ליובל –**
-**And** the reason **the** רבנן **did not institute יובל to commemorate יובל** (מדאורייתא) **–
-משום דאין רוב צבור יכולין לעמוד בה² ליאסר בעבודת קרקע שתי שנים³ רצופות:**
+**And** the reason **the** רבנן **did not institute יובל to commemorate יובל** (מדאורייתא) **–**
+**משום דאין רוב צבור יכולין לעמוד בה² ליאסר בעבודת קרקע שתי שנים³ רצופות:**
 **Because a majority of the public is not able to withstand** the difficulty **to be prohibited working the land for two consecutive years.**
 
 SUMMARY
@@ -453,22 +453,22 @@ The גמרא stated that if הלל instituted פרוסבול for all generations
 **ואם תאמר היכי דמי אי דפשט ברוב ישראל אפילו גדול הימנו אין יכול לבטל –**
 **And if you will say; what situation are we discussing; if** this ruling (regarding פרוסבול) **was accepted among the majority of Jews,** then **even if** the nullifying בי"ד **is greater that the** initial בי"ד, **it** still **cannot nullify** the initial ruling –
 **כדאמרינן בפרק אין מעמידין (עבודה זרה לו,א) גבי י"ח דבר¹ –**
-**As** רבב"ח said in the name of ר' יוחנן **in פרק אין מעמידין regarding the י"ח דבר (eighteen things) –
-שאפילו יבא אליהו ובית דינו אין שומעין לו –**
+**As** רבב"ח said in the name of ר' יוחנן **in פרק אין מעמידין regarding the י"ח דבר (eighteen things) –**
+**שאפילו יבא אליהו ובית דינו אין שומעין לו –**
 **‘That even if אליהו** הנביא **and his בי"ד will come** to nullify the י"ח דבר **we will not listen to him’** (as רב משרשיא explained), ‘since פשט איסורו ברוב ישראל’ –
 **ואי דלא פשט ברוב ישראל אפילו קטן יכול לבטל –**
 **And if** (פרוסבול) **was not פשט ברוב ישראל,** then **even a smaller** בי"ד בחכמה ובנין **can nullify** it –
 **כדאמרינן נמי התם גבי שמן² דרבי יהודה הנשיא³ ובית דינו נמנו עליו והתירוהו –**
-**As** רב משרשיא also **states there regarding oil** of gentiles **that ר"י הנשיא and his בי"ד, voted on it and permitted it –
-משום דלא פשט איסורו ברוב ישראל –**
+**As** רב משרשיא also **states there regarding oil** of gentiles **that ר"י הנשיא and his בי"ד, voted on it and permitted it –**
+**משום דלא פשט איסורו ברוב ישראל –**
 **Since לא פשט איסורו ברוב ישראל.**
 In summation: תוספות asks that it seems that the rule of אין בי"ד יכול לבטל דברי בי"ד חבירו אא"כ גדול ממנו בחכמה ובמנין, does not apply; for if the גזירה was פשט ברוב ישראל then even גדול ממנו cannot be מבטל (as in י"ח דבר) and if לא פשט then even a קטן can be מבטל (as in שמן עכו"ם).
 תוספות answers:
 **ויש לומר דהא קאמר התם וסמכו רבותינו על דברי רבן שמעון בן גמליאל –**
-**And one can say; for** the גמרא **there states** regarding the היתר שמן, ‘**and our teachers** (referring to ר"י הנשיא ובי"ד) **depended on the words of רשב"ג –
-ועל דברי רבי אלעזר בר צדוק שהיו אומרים –**
-**And on the words of ר"א בר צדוק who used to say –
-אין גוזרין גזירה על הצבור אלא אם כן רוב הצבור יכולים לעמוד בה –**
+**And one can say; for** the גמרא **there states** regarding the היתר שמן, ‘**and our teachers** (referring to ר"י הנשיא ובי"ד) **depended on the words of רשב"ג –**
+**ועל דברי רבי אלעזר בר צדוק שהיו אומרים –**
+**And on the words of ר"א בר צדוק who used to say –**
+**אין גוזרין גזירה על הצבור אלא אם כן רוב הצבור יכולים לעמוד בה –**
 **We do not issue a decree on the public, unless a majority of the public can bear it’** this concludes the citation of the גמרא there –
 **משמע משום דהוה תרתי היה להם כח להתיר דלא פשט וגם לא היו יכולים לעמוד בה –**
 **It seems because** regarding שמן where **there were two** reasons להתיר, therefore the בי"ד of ר"י הנשיא **had the power to permit it, for it was not פשט** ברוב ישראל **and also** רוב הצבור **was not able to bear** such a hardship (of not using שמן עכו"ם) –
@@ -477,16 +477,16 @@ In summation: תוספות asks that it seems that the rule of אין בי"ד י
 In summation: if it is פשט and יכולים לעמוד then no one can be מבטל it (י"ח דבר); if לא פשט and אין יכולים לעמוד then any בי"ד can be מבטל it (שמן); if it is פשט ואין יכולים לעמוד or לא פשט ויכולים לעמוד, then only a בי"ד גדול can be מבטל it (פרוסבול).
 תוספות presents a contradictory view:
 **ואין משמע כן בירושלמי בפרק קמא דשבת⁷ דאמר התם רבי יוחנן בעי ולא כן תנינן –**
-**However it does not seem so in** תלמוד **ירושלמי in first פרק of** מסכת **שבת; for it says there, ‘ר"י asked** (regarding the היתר of שמן עכו"ם) **but did we not learn –
-שאין בית דין יכולין לבטל דברי בית דין חברו אלא אם כן גדול הימנו בחכמה ובמנין –
-That אין בי"ד יכול לבטל דברי בי"ד חברו אא"כ גדול הימנו בחכמה ובמנין** and here –
+**However it does not seem so in** תלמוד **ירושלמי in first פרק of** מסכת **שבת; for it says there, ‘ר"י asked** (regarding the היתר of שמן עכו"ם) **but did we not learn –**
+**שאין בית דין יכולין לבטל דברי בית דין חברו אלא אם כן גדול הימנו בחכמה ובמנין –**
+**That אין בי"ד יכול לבטל דברי בי"ד חברו אא"כ גדול הימנו בחכמה ובמנין** and here –
 **ורבי יהודה הנשיא ובית דינו מתירין מה שאסר דניאל וחבורתו –**
-**ר"י הנשיא and his בי"ד are permitting what דניאל and his contemporaries forbade –
-אלא רבי יוחנן כדעתיה דאמר רבי יוחנן בשם רבי אלעזר בר צדוק –**
-**Rather ר"י** answers this difficulty by following **his view, for ר"י stated in the name of ראב"צ –
-מקובלני שכל גזירה שבית דין גוזרין על הצבור ולא קיבלו רוב צבור עליהן אינה גזירה –**
-**‘I have received** a tradition **that any decree which בי"ד issues on the public and the majority of the public did not accept it upon themselves, it is not a** valid **decree’⁸ –
-ובדקו ומצאו בגזירתו של שמן ולא קבלו רוב צבור עליהן –**
+**ר"י הנשיא and his בי"ד are permitting what דניאל and his contemporaries forbade –**
+**אלא רבי יוחנן כדעתיה דאמר רבי יוחנן בשם רבי אלעזר בר צדוק –**
+**Rather ר"י** answers this difficulty by following **his view, for ר"י stated in the name of ראב"צ –**
+**מקובלני שכל גזירה שבית דין גוזרין על הצבור ולא קיבלו רוב צבור עליהן אינה גזירה –**
+**‘I have received** a tradition **that any decree which בי"ד issues on the public and the majority of the public did not accept it upon themselves, it is not a** valid **decree’⁸ –**
+**ובדקו ומצאו בגזירתו של שמן ולא קבלו רוב צבור עליהן –**
 **And they investigated and found out** in regards **to the decree of שמן that רוב הצבור did not accept it upon themselves.** This concludes the citation from the ירושלמי –
 **אלמא משמע דבהאי טעמא לחודיה סגי⁹ –**
 **It seems evident that with this** (one) **reason alone** (that לא פשט) **it is sufficient** for any בי"ד to be מבטל and we do not require two reasons לא פשט and אין יכולים לעמוד.
@@ -501,12 +501,12 @@ That אין בי"ד יכול לבטל דברי בי"ד חברו אא"כ גדול
 **ויש לומר דדוקא בי"ח דבר אפילו גדול אין יכול לבטל כדאשכחן בירושלמי¹³ –**
 **And one can say that only regarding the י"ח דבר** then **even a** בי"ד **גדול cannot be מבטל** (the י"ח דבר) **as we find in** תלמוד **ירושלמי** that even a בי"ד גדול cannot be מבטל the י"ח דבר –
 **מפני שעמדו להם בנפשותיהם –**
-**Because they staked their lives on it –
-כדאיתא התם¹⁴ דתלמידי בית שמאי היו הורגין בתלמידי בית הלל –**
-**As is mentioned there that the students of ב"ש were killing the students of ב"ה
-ובכל דבר גדול יכול לבטל חוץ מי"ח דבר –**
-**And regarding any ruling** (even if פשט and יכולים לעמוד) a בי"ד **גדול can be מבטל except for the י"ח דבר –
-והיכא דלא פשט כגון שמן אף על גב דעמדו עליהן בנפשותיהן¹⁵ אפילו קטן יכול להתיר –**
+**Because they staked their lives on it –**
+**כדאיתא התם¹⁴ דתלמידי בית שמאי היו הורגין בתלמידי בית הלל –**
+**As is mentioned there that the students of ב"ש were killing the students of ב"ה**
+**ובכל דבר גדול יכול לבטל חוץ מי"ח דבר –**
+**And regarding any ruling** (even if פשט and יכולים לעמוד) a בי"ד **גדול can be מבטל except for the י"ח דבר –**
+**והיכא דלא פשט כגון שמן אף על גב דעמדו עליהן בנפשותיהן¹⁵ אפילו קטן יכול להתיר –**
 **And wherever** the איסור was **לא פשט for instance שמן** עכו"ם **even though they risked their lives for it** (it was one of the י"ח דבר)**,** nevertheless **even a** בי"ד **קטן can permit** it –
 תוספות anticipates a difficulty:
 **והא דקאמר וסמכו רבותינו¹⁶ אהא דאין גוזרים גזירה על הצבור –**
@@ -515,8 +515,8 @@ That אין בי"ד יכול לבטל דברי בי"ד חברו אא"כ גדול
 **לא מייתי ההוא טעמא אלא משום דלא תימא הואיל והראשונים נמנו עליו לאוסרו –**
 The גמרא **did not mention that reason** (of אין גוזרין וכו') in order to explain how they had the power to do it, for that was already explained by saying it was לא פשט, **rather** the (second) reason was mentioned **in order that you should not ask, since the** חכמים of **prior** generations **voted to prohibit** שמן עכו"ם –
 **למה נמנה הוא עליו להתירו אדרבה היה לו להמנות לאסור –**
-**Why did** the בי"ד of ר"י **vote to permit it; on the contrary they should have voted to** continue **the prohibition –
-דאשכחן בכמה דוכתי דראשונים גזרו ולא קיבלו מנייהו ובתראי גזור וקבלו מנייהו –**
+**Why did** the בי"ד of ר"י **vote to permit it; on the contrary they should have voted to** continue **the prohibition –**
+**דאשכחן בכמה דוכתי דראשונים גזרו ולא קיבלו מנייהו ובתראי גזור וקבלו מנייהו –**
 **For we find in many places where the earlier** חכמים **decreed and** the people **did not accept it from them, and the later** חכמים **decreed** it again **and** the people **did accept it from them;** we find this –
 **בפרק קמא דשבת (דף יד,ב) ובפרק קמא דחולין (דף ו,א) –**
 **In the first פרק of שבת¹⁷ and in the first פרק of חולין, ¹⁸** so here too even though the people did not accept the גזירה on שמן from the ראשונים, nevertheless ר"י ובית דינו should have attempted to uphold the first גזירה instead of abandoning it –
@@ -525,13 +525,13 @@ The גמרא **did not mention that reason** (of אין גוזרין וכו') in
 In summation: According to the ירושלמי when an איסור is פשט then only a בי"ד גדול can be מבטל (except for the י"ח דבר), however when it is not פשט then even a קטן can be מבטל.
 תוספות limits the ability of a בי"ד קטן to be מבטל a גזירה which was לא פשט:
 **ומיהו בדבר שלא תקנו שיתפשט האיסור בכל ישראל אלא במקום אחד דוקא –**
-**However regarding a תקנה which** initially **was not intended that it should apply to כל לישראל, but rather for one specific place –
-כההיא דבפרק כל הבשר (חולין קי,א) דרב איקלע לטטלופוש¹⁹ –**
-**Like that** incident **in פרק כל הבשר where רב came to טטלופוש –
-דאמר בקעה מצא וגדר בה גדר²⁰ ואסר להו כחל²¹ –**
+**However regarding a תקנה which** initially **was not intended that it should apply to כל לישראל, but rather for one specific place –**
+**כההיא דבפרק כל הבשר (חולין קי,א) דרב איקלע לטטלופוש¹⁹ –**
+**Like that** incident **in פרק כל הבשר where רב came to טטלופוש –**
+**דאמר בקעה מצא וגדר בה גדר²⁰ ואסר להו כחל²¹ –**
 **Where** the גמרא states that רב found an unfenced **valley and erected a fence,** meaning, **he forbade them** from eating **the udder** of a cow –
 **וכן כל הנך דפרק תולין (שבת קלט,א) דשלחו ליה בני בשכר ואסר להם לפי שאינן בני תורה –**
-**And similarly all those** issues **in פרק תולין where the בני בשכר sent** to לוי, **and** רב מנשיא (after the death of לוי) **forbade them** **because they were not בני תורה** (even though they would be permitted for others); in all these case even though the איסור was not פשט ברוב ישראל, only in one particular area, nevertheless, only a בי"ד –
+**And similarly all those** issues **in פרק תולין where the בני בשכר sent** to לוי, **and** רב מנשיא (after the death of לוי) **forbade them because they were not בני תורה** (even though they would be permitted for others); in all these case even though the איסור was not פשט ברוב ישראל, only in one particular area, nevertheless, only a בי"ד –
 **גדול יכול להתיר ולא קטן:²²**
 **גדול can be מתיר** (for these people who were prohibited) **but not a** בי"ד **קטן.**
 
@@ -590,18 +590,18 @@ OVERVIEW
 The גמרא stated that even if we assume that הלל was מתקן a פרוסבול for future generations but he limited the power of writing a פרוסבול to a respected בי"ד, which has the power to extricate money. תוספות qualifies this statement.
 --------------------
 **רבינו תם כתב פרוסבול כי היה אומר דלא בעינן אלא בית דין חשוב שבדור¹ –**
-**The ר"ת wrote a פרוסבול** (for those that needed it) **for he would say, the only requirement is** that it should be **a prominent בי"ד of** that **generation –
-ואשכחן נמי (לקמן לז,א) שהיו מקילין רבנן דבי רב אשי דמסרי מילייהו אהדדי² –
-And we also find that the students in the academy of רב אשי were lenient** (regarding פרוסבול); **they would** merely **‘give over’ words to each other** (without even writing a פרוסבול).³
+**The ר"ת wrote a פרוסבול** (for those that needed it) **for he would say, the only requirement is** that it should be **a prominent בי"ד of** that **generation –**
+**ואשכחן נמי (לקמן לז,א) שהיו מקילין רבנן דבי רב אשי דמסרי מילייהו אהדדי² –**
+**And we also find that the students in the academy of רב אשי were lenient** (regarding פרוסבול); **they would** merely **‘give over’ words to each other** (without even writing a פרוסבול).³
 תוספות continues with a (seemingly) unrelated issue:⁴
 **תנן במסכת שביעית (פרק י' משנה ה') פרוסבול המוקדם כשר והמאוחר פסול⁵ –**
-**We learnt in a משנה in מסכת שביעית; ‘a predated פרוסבול is כשר, however a postdated פרוסבול is פסול' –
-ומפרש בירושלמי⁶ משום דפרוסבול אינו מועיל מה שמלוה אחר כתיבת פרוסבול⁷ –**
-**And he explains in** תלמוד **ירושלמי, since a פרוסבול is not effective for that which he lends out after the writing of the פרוסבול;** it is **–
-אלא למה שהלוה קודם זמן⁸ הכתוב בפרוסבול –**
-**Only** effective **for what he lent before [the date written in] the פרוסבול –
-ולכך מאוחר פסול⁹ דמרויח שלא כדין כל מה שהלוה אחר כתיבת פרוסבול עד זמן הכתוב בו:**
-**And therefore a post dated פרוסבול is פסול because** the lender **unlawfully gains all** the loans **which he lent after the writing of the פרוסבול¹⁰ until the date which is written in** the פרוסבול.****
+**We learnt in a משנה in מסכת שביעית; ‘a predated פרוסבול is כשר, however a postdated פרוסבול is פסול' –**
+**ומפרש בירושלמי⁶ משום דפרוסבול אינו מועיל מה שמלוה אחר כתיבת פרוסבול⁷ –**
+**And he explains in** תלמוד **ירושלמי, since a פרוסבול is not effective for that which he lends out after the writing of the פרוסבול;** it is **–**
+**אלא למה שהלוה קודם זמן⁸ הכתוב בפרוסבול –**
+**Only** effective **for what he lent before [the date written in] the פרוסבול –**
+**ולכך מאוחר פסול⁹ דמרויח שלא כדין כל מה שהלוה אחר כתיבת פרוסבול עד זמן הכתוב בו:**
+**And therefore a post dated פרוסבול is פסול because** the lender **unlawfully gains all** the loans **which he lent after the writing of the פרוסבול¹⁰ until the date which is written in** the פרוסבול.
 
 SUMMARY
 A פרוסבול can be written by a בי"ד חשוב שבדור. The פרסבול is effective for all loans that were made before the writing (and dating?) of the פרוסבול. Any loans made after the writing of the פרוסבול are not exempt from שמיטת כספים.
@@ -642,10 +642,10 @@ OVERVIEW
 ---------------------
 תוספות anticipates a question:
 **אף על גב דאית ליה למכתב לישנא מעליא³ –**
-**Even though it is necessary** **to write a refined language** (נתן ריחו),⁴ and not use coarse language like הסריח –
+**Even though it is necessary to write a refined language** (נתן ריחו),⁴ and not use coarse language like הסריח –
 תוספות responds:
 **מכל מקום הוה מצי למכתב עזב:**
-**Nevertheless** in order to satisfy לישנא מעליא,**** the פסוק **could have written** נרדי **עזב** ריחו (the fragrance **left** my spice), which would also indicate that there is no fragrance left at all; since it merely wrote נתן ריחו this indicates that it merely gave up some [but not all] of the fragrance.
+**Nevertheless** in order to satisfy לישנא מעליא, the פסוק **could have written** נרדי **עזב** ריחו (the fragrance **left** my spice), which would also indicate that there is no fragrance left at all; since it merely wrote נתן ריחו this indicates that it merely gave up some [but not all] of the fragrance.
 
 SUMMARY
 If there was no dearness of the בנ"י to הקב"ה after the עגל, the פסוק should have used a more severe term than נתן, it should have stated עזב (which would have denoted הסריח).
@@ -681,8 +681,8 @@ OVERVIEW
 The גמרא cites a משנה which states that a פרוסבול is written only if the borrower has land (real estate). תוספות discusses the reason for this qualification.
 ------------------------
 **משום דמלתא דשכיחא היא¹ שמלוה למי שיש לו קרקע –**
-**Because this is something common that one lends money to someone who owns land;** it is common **–
-לפי שאין יכול לכלותו ועומדת בפניו² –**
+**Because this is something common that one lends money to someone who owns land;** it is common **–**
+**לפי שאין יכול לכלותו ועומדת בפניו² –**
 **Since** the borrower **cannot destroy it and it exists before him –**
 תוספות responds to an anticipated difficulty:
 **ואף על גב דעציץ נקוב יכול לכלותו³ לא פלוג רבנן במקרקעי –**
@@ -691,13 +691,13 @@ The גמרא cites a משנה which states that a פרוסבול is written only
 **והא דכתבינן אקרקע כל שהוא⁴ פירש בקונטרס משום דראוי לגבות בו כל החוב⁵ –**
 **And** regarding that **which we write** a פרוסבול even if the לוה owns **a miniscule property,** so **רש"י explains** that it is valid **since it is possible to collect the entire debt** even from a קרקע כל שהוא –
 **כמעשה דקטינא דאביי⁶ –**
-**Like the story** **of** **the small** field **with אביי.**
+**Like the story of the small** field **with אביי.**
 תוספות offers an alternate explanation:
 **ורבינו שמואל פירש משום דקרקע כל שהוא שוה כל החוב דאין אונאה לקרקעות⁷ –**
 **And the רש**(ב"ם) **explained** it is a valid פרוסבול, **since a קרקע כל שהוא is worth the entire** amount **of the loan for there is no** law of **אונאה by קרקע–**
 תוספות asks on פירוש הרשב"ם:
-**וקשה דהא אמרינן (כתובות דף ק,ב) דביטול מקח יש להם עד פלגא:⁸
-And this** explanation **is difficult, for** the גמרא **states in** מסכת **כתובות that there is ביטול מקח** for קרקע **up to half.**
+**וקשה דהא אמרינן (כתובות דף ק,ב) דביטול מקח יש להם עד פלגא:⁸**
+**And this** explanation **is difficult, for** the גמרא **states in** מסכת **כתובות that there is ביטול מקח** for קרקע **up to half.**
 
 SUMMARY
 A person usually lends only if his loan is guaranteed by the קרקע which is owned by the לוה, therefore a פרוסבול is written only in such as case. We write for an עציץ נקוב because of לא פלוג. If the קרקע is not worth the entire loan we write a פרוסבול either because it is possible to collect the entire loan (רש"י) or because אין אונאה לקרקעות (רשב"ם), [even though there is אונאה for more than half].
@@ -777,12 +777,12 @@ OVERVIEW
 --------------------
 תוספות anticipates a difficulty:
 **הא דאמרינן לעיל בפרק ב' (דף יח,א) דאונס² קנס³ ופיתוי⁴ שזקפן במלוה⁵ משמטין⁶ –**
-**That which** the ברייתא **taught us previously in the second פרק that אונס, קנס and פיתוי, which were converted into a loan, are משמט –
-ומפרש דהיינו משעת העמדה בדין⁷ –**
+**That which** the ברייתא **taught us previously in the second פרק that אונס, קנס and פיתוי, which were converted into a loan, are משמט –**
+**ומפרש דהיינו משעת העמדה בדין⁷ –**
 **And** the ברייתא there **explained that it is** considered זקפן במלוה **from the time that this case was settled in court,** and the accused was found guilty and was required to pay the קנס. This concludes the citation of the ברייתא. תוספות asks –
 **אף על גב דמשעמד בדין גבי ממשעבדי⁸ כדמוכח בכמה דוכתי –**
-**Even though once it was עמד בדין** the creditor **can collect** even **from משעבדי as is evident in many places –
-וכן כתובה משתפגום ותזקוף משמטת אף על גב דגבי ממשעבדי⁹ –**
+**Even though once it was עמד בדין** the creditor **can collect** even **from משעבדי as is evident in many places –**
+**וכן כתובה משתפגום ותזקוף משמטת אף על גב דגבי ממשעבדי⁹ –**
 **And similarly by כתובה** the rule is that **it is משמטת after she received partial payment and/or¹⁰ she converted it [the remainder] into a loan, even though** that כתובה **may be collected from משעבדי –**
 תוספות replies that even though they (קנסים and כתובה) are גבי ממשעבדי –
 **מכל מקום אלים טפי כשמפורש שיעבוד בשטר:¹¹**
@@ -826,7 +826,7 @@ OVERVIEW
 רבא explained the reason why המלוה על המשכון there is no השמטת כספים, because the מלוה is תופס the משכון. Our תוספות explains what is meant by דתפיס ליה.
 ---------------------
 **פירוש¹ בתורת משכון ודרשינן בספרי² ולא של אחיך בידך:³**
-**The explanation** of the phrase דתפיס ליה is that he is seizing **it as lawful collateral, and the ספרי** makes the **דרשה** that שמיטה does **not** apply **when your brother’s** debt is **in your hand,** as is the case here where he is holding a משכון.****
+**The explanation** of the phrase דתפיס ליה is that he is seizing **it as lawful collateral, and the ספרי** makes the **דרשה** that שמיטה does **not** apply **when your brother’s** debt is **in your hand,** as is the case here where he is holding a משכון.
 
 SUMMARY
 שביעית is not משמט המלוה על המשכון because it is של אחיך בידך.
@@ -862,8 +862,8 @@ OVERVIEW
 **אלא פריך הלוהו על חצירו ודר בחצירו –**
 **Rather** אביי **asked** from a case where **he lent him the money with the חצר** as collateral **and he dwelt in that חצר,** where it is similar to המלוה על המשכון –
 **דאפילו הכי משמט כדמוכח בפרק איזהו נשך (בבא מציעא דף סז,ב) –**
-**And nevertheless it is משמט as is evident in פרק איזהו נשך –
-דאמרינן האי משכנתא⁴ באתרא דמסלקי⁵ שביעית משמטת:**
+**And nevertheless it is משמט as is evident in פרק איזהו נשך –**
+**דאמרינן האי משכנתא⁴ באתרא דמסלקי⁵ שביעית משמטת:**
 **Where** the גמרא **states, ‘this משכון** of קרקע **in a place where** the לוה **can remove** the מלוה from the field by paying the debt, this type of loan **שביעית is משמטת’.⁶**
 
 SUMMARY
@@ -903,24 +903,24 @@ OVERVIEW
 ----------------------
 תוספות asks:
 **ואם תאמר והא דרבי יצחק שלא⁴ בשעת הלואתו⁵ –**
-**And if you will say, but ר"י** is discussing a משכון **שלא בשעת הלואתו –
-כדאמרינן בהאומנים (בבא מציעא פב,א) ובשלהי פרק הדיינין (שבועות מד,א) –**
-**As** the גמרא **states in פרק האומנים and in the end of פרק הדיינין –
-והכא המלוה על המשכון קתני דמשמע בשעת הלואתו –**
-**But here** the ברייתא **states המלוה על המשכון which indicates** that the משכון was taken **בשעת הלואתו –
-כדאמרינן התם⁶ והא אידי ואידי⁷ הלוהו על המשכון קתני –**
+**And if you will say, but ר"י** is discussing a משכון **שלא בשעת הלואתו –**
+**כדאמרינן בהאומנים (בבא מציעא פב,א) ובשלהי פרק הדיינין (שבועות מד,א) –**
+**As** the גמרא **states in פרק האומנים and in the end of פרק הדיינין –**
+**והכא המלוה על המשכון קתני דמשמע בשעת הלואתו –**
+**But here** the ברייתא **states המלוה על המשכון which indicates** that the משכון was taken **בשעת הלואתו –**
+**כדאמרינן התם⁶ והא אידי ואידי⁷ הלוהו על המשכון קתני –**
 **As** the גמרא **states there, ‘but here and there it states הלוהו על המשכון’,** which indicates that it was בשעת הלואה –
 תוספות rejects a possible solution:
 **ואין סברא לחלק בין המלוה להלוהו⁸ –**
 **And it is not logical to distinguish between המלוה** על המשכון (which may mean שלא בשעת הלואה) **and הלוהו** על המשכון (which means בשעת הלואה).
 תוספות argues that even if we assume that המלוה על המשכון means שלא בשעת הלואתו, nevertheless there is still a difficulty:
 **ועוד בפרק הזהב (בבא מציעא דף מח,ב) ובפרק הדיינין (שבועות מד,א) –**
-**And furthermore** from the גמרות **in פרק הזהב and in פרק הדיינין –
-משמע נמי דאפילו בשעת הלואתו אינו משמט גבי מלוה על המשכון ואינו שוה אלא פלגא –**
+**And furthermore** from the גמרות **in פרק הזהב and in פרק הדיינין –**
+**משמע נמי דאפילו בשעת הלואתו אינו משמט גבי מלוה על המשכון ואינו שוה אלא פלגא –**
 **It also seems that even** משכנו **בשעת הלואתו is not משמט.** This is **regarding** a case where one was **מלוה על המשכון and the** משכון **was only worth half** of the loan –
 **דקאמר רבן שמעון בן גמליאל דאינו משמט פירוש מה שכנגד המשכון –**
-**Where רשב"ג ruled that** שביעית **is not משמט;** meaning it is not משמט the loan **which is equal to** the value of **the משכון –
-ורבי יהודה הנשיא סבר דמשמט משום דלא תפיס ליה אלא לזכרון דברים בעלמא⁹ –**
+**Where רשב"ג ruled that** שביעית **is not משמט;** meaning it is not משמט the loan **which is equal to** the value of **the משכון –**
+**ורבי יהודה הנשיא סבר דמשמט משום דלא תפיס ליה אלא לזכרון דברים בעלמא⁹ –**
 **And ר"י הנשיא maintains that it is משמט, because he seized** the משכון **only that** the לוה **should merely remember** that he owes a loan. This concludes the citation –
 **והיינו על כרחך במשכון בשעת הלוואתו דשלא בשעת הלוואתו מאי דמשכן שקיל לגוביינא –**
 **And this means perforce** that the גמרא there was discussing a **משכון בשעת הלואתו, for if** it was a משכון **שלא בשעת הלואתו, whatever** the מלוה **took it was for collection,¹⁰** not for a זכרון דברים בעלמא as ר"י stated –
@@ -936,38 +936,38 @@ In summation: The rule of ר"י that בע"ח קונה משכון is only by מש
 **וכן צריך לפרש בפרק כל שעה (פסחים לא,ב) דמייתי דרבי יצחק –**
 **And similarly it is necessary to explain** the גמרא **in פרק כל שעה** in the same manner, **where** the גמרא **cited ר"י,** this is –
 **גבי ישראל שהלוה לעובד כוכבים על חמצו¹² דאלים שיעבודיה אפילו בשעת הלוואתו –**
-**Regarding a ישראל who lent** money **to a gentile for his חמץ** (as security), we need to say **that the שיעבוד** the ישראל has on this חמץ which he took as a משכן **even בשעת הלוואתו is strong** enough **–
-דמיקרי שלך לעבור בבל יראה הואיל שלא בשעת הלוואה קני לגמרי –**
-**That** this חמץ **is called שלך (it is yours) that** the ישראל **transgresses the** prohibition of **בל יראה, since** if he took this חמץ שלא בשעת הלוואה the ישראל **would acquire it completely –
-דאפילו מקבל פקדון** **מעובדי כוכבים אם מקבל עליה אחריות מחייב עליה בבל יראה¹³ –**
+**Regarding a ישראל who lent** money **to a gentile for his חמץ** (as security), we need to say **that the שיעבוד** the ישראל has on this חמץ which he took as a משכן **even בשעת הלוואתו is strong** enough **–**
+**דמיקרי שלך לעבור בבל יראה הואיל שלא בשעת הלוואה קני לגמרי –**
+**That** this חמץ **is called שלך (it is yours) that** the ישראל **transgresses the** prohibition of **בל יראה, since** if he took this חמץ שלא בשעת הלוואה the ישראל **would acquire it completely –**
+**דאפילו מקבל פקדון מעובדי כוכבים אם מקבל עליה אחריות מחייב עליה בבל יראה¹³ –**
 **For if even one accepts a deposit** of חמץ **from a עכו"ם,** the rule is that **if** the ישראל **accepted upon himself responsibility, he is liable for בל יראה on this** חמץ –
 תוספות continues in the reverse:
 **ועובד כוכבים שהלוה לישראל על חמצו¹⁴ –**
 **And** regarding **a gentile who lent money to a ישראל for his חמץ** as a security –
 **אי הוה קני עובד כוכבים מישראל לא מחייב ישראל¹⁵ אפילו משכנו בשעת הלוואה –**
-**If** the ruling **would be** that an **עכו"ם is קונה** a משכון **from a ישראל, the ישראל would not be חייב** for בל יראה **even if** the עכו"ם **took the משכון בשעת הלואה –
-משום דאלים שיעבודיה דלא חשיב מצוי ביד ישראל¹⁶ –**
+**If** the ruling **would be** that an **עכו"ם is קונה** a משכון **from a ישראל, the ישראל would not be חייב** for בל יראה **even if** the עכו"ם **took the משכון בשעת הלואה –**
+**משום דאלים שיעבודיה דלא חשיב מצוי ביד ישראל¹⁶ –**
 **Because since the שיעבוד** of the עכו"ם on the חמץ **is strong, it is not considered that** the חמץ **is ‘accessible’ in the possession of the ישראל –**
 תוספות explains from where we derive this requirement of מצוי for בל יראה:
 **דדרשינן לא ימצא¹⁷ מי שמצוי בידו למעוטי ייחד לו בית¹⁸ –**
-**For we interpret** the פסוק of **לא ימצא** to mean **something which is found in his hand, to exclude** the case of **ייחד לו בית
-אפילו קיבל עליו אחריות¹⁹ כדאמרינן בפרק קמא דפסחים (דף ו,א)²⁰ –**
+**For we interpret** the פסוק of **לא ימצא** to mean **something which is found in his hand, to exclude** the case of **ייחד לו בית**
+**אפילו קיבל עליו אחריות¹⁹ כדאמרינן בפרק קמא דפסחים (דף ו,א)²⁰ –**
 **Even if** the ישראל **accepted upon himself the responsibility, as** תוספות **states in the first פרק of** מסכת **פסחים –**
 In summation; since משכנו שלא בשעת הלואתו the מלוה acquires the משכון with a קנין גמור (to be liable for גניבה ואבידה), therefore even if משכנו בשעת הלואתו it is still אלים שיעבודו regarding שביעית that it is not משמט and regarding חמץ that he is עובר on בל יראה.
 תוספות mentions a case where we do not say אלים שיעבודו by משכנו בשעת הלואה:
 **ומיהו בפרק קמא דקידושין (דף ח,ב) גבי קדשה במשכון אחרים דמקודשת²¹ –**
-**However in the first פרק of** מסכת **קידושין regarding** the case where a man **was מקדש a** woman **with a משכון,** which the man held for a loan he made **to another,** the rule is that she is **מקודשת –
-ומייתי מדרבי יצחק צריך לומר דדוקא במשכנו שלא בשעת הלוואתו מקודשת –**
-**And** the גמרא **cites ר"י** (that בע"ח קונה משכון), there **it is necessary to say that she is מקודשת only where it was משכנו שלא בשעת הלוואתו –
-דבפרק האומנין (בבא מציעא פב,א) משמע דלא מהני דרבי יצחק להתחייב באונסין –**
-**For in פרק האומנין it seems** from the גמרא **that the ruling of ר"י** (that בע"ח קונה משכון) **is not sufficient that** the בע"ח **should be liable for אונסין –
-ולא חשיב אלא כשומר שכר אלמא לא חשיב כשלו לגמרי²² –**
-**And** the בע"ח **is only considered like a paid watchman** (and he is חייב only for גניבה ואבידה)**, it is evident that** the משכון **is not considered as if it is totally his –
-אם כן מאיזה טעם נחשב כשומר שכר –**
-**If so** (that it is not שלו לגמרי), **for what reason is he considered a ש"ש –
-אם לא משום דנהנה דקני ליה לקנות בו את האשה וקרקעות או בחליפין –**
-**If not** for the fact **that he derives a benefit** from the משכון, **that he acquired it to buy with** the משכון either **a woman or properties or** he can use it **for חליפין –
-ואם כן בשעת הלוואתו אינו יכול לקדש בו את האשה²³:**
+**However in the first פרק of** מסכת **קידושין regarding** the case where a man **was מקדש a** woman **with a משכון,** which the man held for a loan he made **to another,** the rule is that she is **מקודשת –**
+**ומייתי מדרבי יצחק צריך לומר דדוקא במשכנו שלא בשעת הלוואתו מקודשת –**
+**And** the גמרא **cites ר"י** (that בע"ח קונה משכון), there **it is necessary to say that she is מקודשת only where it was משכנו שלא בשעת הלוואתו –**
+**דבפרק האומנין (בבא מציעא פב,א) משמע דלא מהני דרבי יצחק להתחייב באונסין –**
+**For in פרק האומנין it seems** from the גמרא **that the ruling of ר"י** (that בע"ח קונה משכון) **is not sufficient that** the בע"ח **should be liable for אונסין –**
+**ולא חשיב אלא כשומר שכר אלמא לא חשיב כשלו לגמרי²² –**
+**And** the בע"ח **is only considered like a paid watchman** (and he is חייב only for גניבה ואבידה)**, it is evident that** the משכון **is not considered as if it is totally his –**
+**אם כן מאיזה טעם נחשב כשומר שכר –**
+**If so** (that it is not שלו לגמרי), **for what reason is he considered a ש"ש –**
+**אם לא משום דנהנה דקני ליה לקנות בו את האשה וקרקעות או בחליפין –**
+**If not** for the fact **that he derives a benefit** from the משכון, **that he acquired it to buy with** the משכון either **a woman or properties or** he can use it **for חליפין –**
+**ואם כן בשעת הלוואתו אינו יכול לקדש בו את האשה²³:**
 **And if indeed** this is so, then **he cannot be מקדש an אשה** with a משכון **בשעת הלוואתו**
 
 SUMMARY
@@ -1089,7 +1089,7 @@ OVERVIEW
 -------------------
 תוספות asks:
 **ואם תאמר מהאי טעמא כשפדאו לשום עבד ישתעבד לרבו שני –**
-**And if you will say; for this same reason, when he was redeemed to remain an עבד, he should serve רבו שני,** who redeemed him**** (for otherwise no one will redeem him, for they are not benefitting from it) –
+**And if you will say; for this same reason, when he was redeemed to remain an עבד, he should serve רבו שני,** who redeemed him (for otherwise no one will redeem him, for they are not benefitting from it) –
 תוספות answers:
 **ויש לומר דמטעם זה אין ראוי לגזול לזה¹ את עבדו וליתנו לחבירו –**
 **And one can say; that this reason is not sufficient to steal the slave from** רבו ראשון **and give it to** רבו שני –
@@ -1126,8 +1126,8 @@ OVERVIEW
 **פירש בקונטרס לרבו ראשון וכן מגיה רבינו תם¹ –**
 **רש"י explained** that ישתעבד means **to רבו ראשון, and similarly the ר"ת edited** רבו ראשון in the text –
 **דאי כשפדאו לשם עבד ישתעבד לשני יפיל עצמו לגייסות –**
-**For** if the rule would be **that when he redeemed him to remain an עבד, he would serve רבו שני,** the slave **would still give himself over to marauders –
-כדי שירויח לענין מציאה ומתנה דלא קני ליה שני אלא למעשה ידיו² –**
+**For** if the rule would be **that when he redeemed him to remain an עבד, he would serve רבו שני,** the slave **would still give himself over to marauders –**
+**כדי שירויח לענין מציאה ומתנה דלא קני ליה שני אלא למעשה ידיו² –**
 **In order that** the slave **should profit regarding a מציאה and gifts,³ since** רבו **שני only acquires** the עבד **for his מעשה ידיו,** but the עבד keeps the מציאה or מתנה **–**
 תוספות offers an additional reason why the עבד would be מפיל עצמו לגייסות:
 **ופעמים נמי שהוא שונא לרבו ראשון מתמול שלשום ומפקיע עצמו ממנו –**
@@ -1216,29 +1216,29 @@ OVERVIEW
 The ברייתא teaches that since a gentile can acquire a ישראל as a slave, he can certainly acquire a fellow gentile as a slave. The ברייתא continues that I may think that the עכו"ם may acquire the עכו"ם only with כסף but not with חזקה, however we derive from עמון ומואב טיהרו בסיחון that they can be acquired even בחזקה. The גמרא concludes that an עכו"ם can also acquire a ישראל בחזקה (from וישב ממנו שבי).
 ----------------------
 **פירש בקונטרס חזקה של עבדות כגון הלבישו הנעילו והרחיצו לרבו –**
-**רש"י explained** that when the גמרא is discussing חזקה it means **a חזקה of servitude, for instance** the slave, either **dressed, put on the shoes, or washed his** future **master –
-כדתניא בפרק קמא דקדושין (דף כב,ב) –**
+**רש"י explained** that when the גמרא is discussing חזקה it means **a חזקה of servitude, for instance** the slave, either **dressed, put on the shoes, or washed his** future **master –**
+**כדתניא בפרק קמא דקדושין (דף כב,ב) –**
 **As the ברייתא taught us in the first פרק of** מסכת **קדושין** that an עבד כנעני can be acquired through חזקה, by doing the above mentioned tasks for his master.
 תוספות disagrees with פירש"י:
 **וקשה דאפילו ישראל מישראל לא קני עבד עברי אלא בכסף ושטר –**
-**And** this interpretation **is difficult, for even a Jewish** slave **who is** acquired **by a Jew;** the master **cannot acquire the Jewish servant only with כסף or שטר –
-כדאמר בפרק קמא דקדושין (דף יד,ב) כל שכן עובד כוכבים¹ –**
+**And** this interpretation **is difficult, for even a Jewish** slave **who is** acquired **by a Jew;** the master **cannot acquire the Jewish servant only with כסף or שטר –**
+**כדאמר בפרק קמא דקדושין (דף יד,ב) כל שכן עובד כוכבים¹ –**
 **As** the גמרא **states in the first פרק** of מסכת **קדושין,** so **certainly a gentile** cannot acquire a ישראל with חזקה.
 תוספות asks another question on פירש"י:
 **ועוד דאמר התם אשכחן עברי הנמכר לעובד כוכבים הואיל וכל קניינו של עובד כוכבים בכסף-**
-**And furthermore** the גמרא **states there,² ‘we found** that **an ע"ע who is sold to an עכו"ם** is acquired with כסף, **since the entire קנין of an עכו"ם is with כסף’ –
-ופירש רבינו תם³ הואיל וכל קניינו של עובד כוכבים בעבד עברי –**
+**And furthermore** the גמרא **states there,² ‘we found** that **an ע"ע who is sold to an עכו"ם** is acquired with כסף, **since the entire קנין of an עכו"ם is with כסף’ –**
+**ופירש רבינו תם³ הואיל וכל קניינו של עובד כוכבים בעבד עברי –**
 **And the ר"ת explained there** that it (הואיל וכל קניינו של עכו"ם בכסף) means **since the entire קנין of an עכו"ם** with regard **to an ע"ע** is only with כסף –
 תוספות explains now why the ר"ת interpreted הואיל וכל קניינו של עכו"ם בכסף to mean כל קניינו של עכו"ם בע"ע בכסף, for we cannot say that an עכו"ם generally has only קנין כסף:
 **אבל בעלמא קניינו של עובד כוכבים במשיכה לרבי יוחנן דקיימא לן כוותיה לגבי ריש לקיש –**
-**However generally** (not by ע"ע) **the קנין of an עכו"ם is with משיכה⁴ according to ר"י whose ruling we follow** as opposed **to ר"ל⁵ –
-וכיון דאמר רבי יוחנן דבר תורה מעות קונות אם כן לעובד כוכבים במשיכה –**
-**And since ר"י maintains that מן התורה money is קונה, therefore עכו"ם** is קונה **with משיכה –
-כדמוכח בפרק ב' דבכורות (דף יג,א) –**
+**However generally** (not by ע"ע) **the קנין of an עכו"ם is with משיכה⁴ according to ר"י whose ruling we follow** as opposed **to ר"ל⁵ –**
+**וכיון דאמר רבי יוחנן דבר תורה מעות קונות אם כן לעובד כוכבים במשיכה –**
+**And since ר"י maintains that מן התורה money is קונה, therefore עכו"ם** is קונה **with משיכה –**
+**כדמוכח בפרק ב' דבכורות (דף יג,א) –**
 **As is evident in the second פרק of** מסכת **בכורות –**
 תוספות offers his explanation as to what חזקה means in our גמרא:
 **אלא צריך לפרש דהכא בחזקה של כבוש מלחמה איירי וכן פירש רבינו חננאל:**
-**Rather it is necessary to explain that here we are discussing a חזקה of a conquest by war, and** also **the ר"ח explained it in this** manner.****
+**Rather it is necessary to explain that here we are discussing a חזקה of a conquest by war, and** also **the ר"ח explained it in this** manner.
 
 SUMMARY
 There is a dispute, how an עכו"ם can acquire a ישראל, between רש"י (through חזקת עבדות) and תוספות (through כבוש מלחמה)
@@ -1353,9 +1353,9 @@ People redeemed the maid of שמואל and sent her to him saying we agree with 
 **ולמאי דפרישנא⁴ דלרבא מודה רבן שמעון בן גמליאל לרבנן –**
 **However, according to what I explained** previously **that according to רבא, רשב"ג agrees with the רבנן** –
 **דלשם עבד ישתעבד לרבו שני ניחא –**
-**That** if he was redeemed **to remain an עבד, he should be enslaved לרבו שני,** then **all is understood –
-דאם כן היתה שלהם ולא מסתבר שהיו באים לתתה לו במתנה:⁵**
-**For if** indeed this is **so**, the redeemed maid **belonged to them** for they are**** רבו שני (and not to שמואל [who was רבו ראשון)**, and it does not seem likely that they were intending to give her to** שמואל **as a gift.**
+**That** if he was redeemed **to remain an עבד, he should be enslaved לרבו שני,** then **all is understood –**
+**דאם כן היתה שלהם ולא מסתבר שהיו באים לתתה לו במתנה:⁵**
+**For if** indeed this is **so**, the redeemed maid **belonged to them** for they are רבו שני (and not to שמואל [who was רבו ראשון)**, and it does not seem likely that they were intending to give her to** שמואל **as a gift.**
 
 SUMMARY
 They could not have assumed that it was לאחר יאוש (even according to רבא); for everyone agrees that לשם עבד the rule is ישתעבד לרבו שני.
@@ -1424,25 +1424,25 @@ OVERVIEW
 **One cannot ask; if** indeed this is **so** (that המפקיר עבדו יצא לחירות וא"צ גט שיחרור), then **according to שמואל why do we need a שטר** שחרור to free **an עבד כנעני, let the** master **say to** the עבד כנעני **in the presence of two** witnesses, **‘go’! –**
 תוספות proves that this is a valid question:
 **כדאמרינן בפרק קמא דקידושין (דף טז,א ושם) גבי עבד עברי³ –**
-**As** the גמרא **states in the first פרק of** מסכת **קידושין regarding an עבד עברי –
-ומאי משני נמי התם דעבד עברי גופו קנוי אכתי יפקירנו⁴ –**
+**As** the גמרא **states in the first פרק of** מסכת **קידושין regarding an עבד עברי –**
+**ומאי משני נמי התם דעבד עברי גופו קנוי אכתי יפקירנו⁴ –**
 **And even** according to **what** the גמרא **answers there** in קידושין that he cannot merely say, ‘go’, **because the גוף of the ע"ע belongs** to the master, **nevertheless** (even if he cannot merely tell him, ‘go’), the master **can still free him⁵ –**
 תוספות proves his point that הפקר is efficient by an ע"ע (and ע"כ):
 **דאפילו מאן דצריך בעבד כנעני גט שיחרור⁶ היינו כדי להתירו בבת חורין –**
 **For even the one who requires a גט שחרור by an ע"כ** (and הפקר alone is insufficient), **that is in order to permit** the ע"כ to marry a **Jewess** (but not for his freedom per se) –
 **אבל בעבד עברי בלאו הכי מותר בה –**
-**However by an ע"ע without this** שחרור **he is permitted** to marry a בת חורין, so there is no need for a שטר שחרור for an ע"ע and according to שמואל there is also no need for a שטר שחרור by an עבד כנעני (since המפקיר עבדו יצא לחירות וא"צ שטר שחרור).****
+**However by an ע"ע without this** שחרור **he is permitted** to marry a בת חורין, so there is no need for a שטר שחרור for an ע"ע and according to שמואל there is also no need for a שטר שחרור by an עבד כנעני (since המפקיר עבדו יצא לחירות וא"צ שטר שחרור).
 In summation: תוספות asks that since we see in מסכת קידושין that the גמרא asks, why is a שטר necessary, he can merely tell the עבד, go (or be מפקיר him); why indeed is a שטר שחרור really necessary at all by ע"ע וע"כ.
 תוספות responds: Indeed there is no need for a שטר שחרור by either an ע"ע or ע"כ –
 **דהתם⁷ בקדושין (גם זה שם) לא קאמר אלא משום דסלקא דעתן דעבד עברי אין גופו קנוי –**
 **For there in** מסכת **קידושין the** גמרא **asked** (that the אדון should say זיל) **only because we initially thought that the גוף of the עבד** עברי **is not קנוי** to the master –
 **ולהכי פריך למה לי שטר –**
-**And therefore** the גמרא **asked why a שטר is necessary –
-דאותו לשון עצמו שכותב בשטר כגון הרי את בן חורין הרי את לעצמך יאמר לו בעל פה⁸ –**
-**For the exact same language that** the master **writes in the שטר, for instance, ‘you are a freeman’ or ‘you belong to yourself’,** the master **could tell** the ע"ע **orally –
-ומשני דגופו קנוי ולא מהני הרי את לעצמך שהוא לשון קנין או לשון מחילה בלא שטר⁹ –**
-**And** the גמרא **answered that** since **גופו קנוי** to the master, **therefore** saying **הרי את לעצמך which is an expression of קנין or an expression of מחילה** is not effective **without it** being written **in a שטר –
-ולאותן לשונות צריך שטר אבל הפקר שמסלק רשותו מעליו מהני לשמואל אפילו בלא שטר:**
+**And therefore** the גמרא **asked why a שטר is necessary –**
+**דאותו לשון עצמו שכותב בשטר כגון הרי את בן חורין הרי את לעצמך יאמר לו בעל פה⁸ –**
+**For the exact same language that** the master **writes in the שטר, for instance, ‘you are a freeman’ or ‘you belong to yourself’,** the master **could tell** the ע"ע **orally –**
+**ומשני דגופו קנוי ולא מהני הרי את לעצמך שהוא לשון קנין או לשון מחילה בלא שטר⁹ –**
+**And** the גמרא **answered that** since **גופו קנוי** to the master, **therefore** saying **הרי את לעצמך which is an expression of קנין or an expression of מחילה** is not effective **without it** being written **in a שטר –**
+**ולאותן לשונות צריך שטר אבל הפקר שמסלק רשותו מעליו מהני לשמואל אפילו בלא שטר:**
 **And** only **for these expressions a שטר is necessary; however regarding הפקר** where the owner **removes his possessiveness from** the עבד,¹⁰ that **will be effective according to שמואל without a שטר.¹¹**
 
 SUMMARY
@@ -1489,13 +1489,13 @@ OVERVIEW
 שמואל ruled that whoever frees his עבד כנעני transgresses the עשה of לעולם בהם תעבודו. Our תוספות qualifies this ruling.
 תוספות anticipates the following question:
 **והא דאמר לקמן (דף מ,א) במי שאמר בשעת מיתתו פלונית שפחתי אל ישתעבדו בה –**
-**And** regarding **that which** the גמרא **states later** concerning **one who said as he was dying, ‘they should not enslave that maid of mine’ –
-ומסקינן דאי אמר לשון שיחרור¹ כופין את היורשין לכתוב לה גט שיחרור –**
-**And** the גמרא **concludes that if** the deceased **used an expression of emancipation,** בי"ד **forces the heirs to write for her a גט שחרור –
-וכן בירושלמי² אמרינן בהדיא דאי אמר שחררו משחררין –**
+**And** regarding **that which** the גמרא **states later** concerning **one who said as he was dying, ‘they should not enslave that maid of mine’ –**
+**ומסקינן דאי אמר לשון שיחרור¹ כופין את היורשין לכתוב לה גט שיחרור –**
+**And** the גמרא **concludes that if** the deceased **used an expression of emancipation,** בי"ד **forces the heirs to write for her a גט שחרור –**
+**וכן בירושלמי² אמרינן בהדיא דאי אמר שחררו משחררין –**
 **And similarly in** תלמוד **ירושלמי it clearly states that if** the master **said, ‘free’ we** force the heirs to **free** the slave**.** The question in these cases is how can we force the יורשין to transgress the מצות עשה of לעולם בהם תעבודו?!³
-תוספות responds:**
-התם כיון דאין היורשין רשאין להשתעבד בה משום מצוה לקיים דברי המת –**
+תוספות responds:
+**התם כיון דאין היורשין רשאין להשתעבד בה משום מצוה לקיים דברי המת –**
 **There** (in the aforementioned cases) **since the heirs cannot enslave her because there is a מצוה to fulfill the words of the deceased** (who prohibited them from enslaving her), in that case –
 **לא קרינן בה לעולם בהם תעבודו –**
 **We do not apply** the verse of **לעולם בהם תעבודו,** since they are bound by מצוה לקיים דברי המת, not to enslave her; בי"ד is only forcing them to give her a שטר שחרור –
@@ -1503,7 +1503,7 @@ OVERVIEW
 **And on the account of giving the גט only, there is no עשה prohibition –**
 תוספות responds to an additional difficulty:
 **וחציו בן חורין (לקמן מא,ב) דכופין את רבו –**
-**And** regarding**** the עבד who was **a half freeman, ⁵ where we force his** half-**owner** to free him and are not concerned about the איסור עשה –
+**And** regarding the עבד who was **a half freeman, ⁵ where we force his** half-**owner** to free him and are not concerned about the איסור עשה –
 **התם משום דאיכא מצוה רבה דלשבת יצרה⁶ כדדרשינן⁷ הכא משום מצוה דרבים:**
 **There** (we transgress the עשה) **because there is the great מצוה of לשבת יצרה, as we interpreted here** (regarding the case of ר' אליעזר who freed his slave for a מנין), **because of מצוה דרבים** we overlook the עשה.
 
@@ -1549,10 +1549,10 @@ There are three types of קדושת דמים (which are not brought as a קרב�
 3. דמיו עלי, where the person says, ‘I am donating to the ביהמ"ק the value of this item’; the item (which does not necessarily need to belong to the נודר), remains in the possession of the owner, but whoever made this נדר must pay הקדש its value.
 --------------------------
 **פירש בקונטרס¹ שאינו ראוי למזבח ולא לבדק הבית² –**
-**רש"י explained** that גופיה לא קדיש, **for** the עבד **is not fit either for the מזבח** (to be brought as a קרבן) **nor** is he fit **for the בדק הבית;** רש"י continues explaining the גמרא, we cannot say he meant to give הקדש the value of the slave,**** for **–
-לדמי לא קאמר דהיה לו לומר דמי עבדי עלי –**
-**He did not say** I am **obligating myself** to pay**** הקדש the **value** of this slave, **for** if that was his intention,**** the master **should have said, I am giving to** הקדש **the value of my slave.** רש"י continues responding to an anticipated question **–
-ולא דמי למקדיש בהמה טמאה דהתם כיון דליכא למימר למיהוי עם קדוש קאמר –**
+**רש"י explained** that גופיה לא קדיש, **for** the עבד **is not fit either for the מזבח** (to be brought as a קרבן) **nor** is he fit **for the בדק הבית;** רש"י continues explaining the גמרא, we cannot say he meant to give הקדש the value of the slave, for **–**
+**לדמי לא קאמר דהיה לו לומר דמי עבדי עלי –**
+**He did not say** I am **obligating myself** to pay הקדש the **value** of this slave, **for** if that was his intention, the master **should have said, I am giving to** הקדש **the value of my slave.** רש"י continues responding to an anticipated question **–**
+**ולא דמי למקדיש בהמה טמאה דהתם כיון דליכא למימר למיהוי עם קדוש קאמר –**
 **And** the case of עבד **is not similar to one who is מקדיש a בהמה טמאה** (where the rule is that he has to pay הקדש the value of the בהמה טמאה; however we do not say this regarding המקדיש עבדו), **for there** (by המקדיש בהמה טמאה) **since we cannot say that** the master **meant that** the בהמה **should be** part of the **עם קדוש,** therefore –
 **על כרחך לדמי³ קאמר אף על גב דלא אמר דמיה עלי הרי היא קדושה לימכר קאמר –**
 **Perforce we must say that he meant** to be מקדיש **its value, even though he did not say, ‘I am giving its value’,** nevertheless it is understood that **he meant, ‘**the animal **is קדושה in order to sell it** (and give its value to הקדש) –
@@ -1563,22 +1563,22 @@ There are three types of קדושת דמים (which are not brought as a קרב�
 **And if you will say; but why did not** the גמרא **also explain** that the master **did not mean that** the עבד is **קדוש to be sold;** the גמרא should have explained this **since this is a different issue –**
 תוספות answers:
 **ויש לומר כדפירש בקונטרס בסמוך דאפילו אמר כן בהדיא שיהא קדוש לימכר יצא לחירות –**
-**And one can say; as רש"י explains shortly⁶ that even if he said so explicitly that the עבד should be קדוש so that he should be sold;** the עבד **goes free –
-מידי דהוה אמתפיס תמימים לבדק הבית דאין יוצאין מידי מזבח לעולם –**
+**And one can say; as רש"י explains shortly⁶ that even if he said so explicitly that the עבד should be קדוש so that he should be sold;** the עבד **goes free –**
+**מידי דהוה אמתפיס תמימים לבדק הבית דאין יוצאין מידי מזבח לעולם –**
 **For it is similar to one who designates whole [unblemished]** animals **for בד"ה,** where the rule is **they never leave the** sanctity of the **מזבח** (they are to be brought as קרבנות), similarly here since according to רב when he is מקדיש his עבד, the עבד is fit to become part of עם קדוש (similar to a בהמה תמימה which is ראויה למזבח), so even if he says קדוש לימכר (which is similar to מתפיס תמימים לבד"ה) the עבד becomes free, part of עם קדוש (just like the תמימים are not יוצא מידי מזבח לעולם) –
 **ולהכי לא מוקי ההיא דאין הגזברין כגון דאמר שיהו קדושין לדמיהן –**
-**And therefore** the גמרא **does not establish that** ברייתא of **אין הגזברין** in a case where **for instance** the master said regarding his slaves **that they should be קדושין for their value** (meaning קדוש לימכר)**, ⁷** for even if he said so, they still go free.****
+**And therefore** the גמרא **does not establish that** ברייתא of **אין הגזברין** in a case where **for instance** the master said regarding his slaves **that they should be קדושין for their value** (meaning קדוש לימכר)**, ⁷** for even if he said so, they still go free.
 In Summation: רש"י interprets גופו לא קדיש to mean that the עבד is not fit for the מזבח or בד"ה.⁸ לדמי לא קאמר means the master did not say that he wants to give הקדש the value of the עבד.⁹ Therefore the עבד is freed even if the master said he is קדוש לימכר, for it is similar to מתפיס תמימים לבד"ה.¹⁰
 תוספות has a difficulty with פירש"י:
 **ומיהו קשה דאי מדמינן למתפיס תמימים –**
-**However there is a difficulty; if we are comparing** מקדיש עבדו **to מתפיס תמימים –
-נימא דאף על פי שהעבד יצא לחירות צריך לפדייה ויפלו דמיו לבדק הבית¹¹ –**
-**Let us say that even though the slave is freed,** he still **requires redemption and** the redemption **money should be allocated for the בד"ה –
-כמו במתפיס תמימים שתימכר לצורכי מזבח¹² כדאמרינן בהמנחות והנסכים (מנחות קא,א) –**
-**Just as it is by מתפיס תמימים** for the בד"ה where the rule is **that** the animal **is sold for usage on the מזבח, as** the גמרא **states in** פרק **המנחות והנסכים –
-כשהן נפדין אין נפדין אלא למזבח והדמים הם לבדק הבית –**
-**That when they** (the תמימים that were נתפס לבד"ה) **are redeemed they can only be redeemed for use of the מזבח and the money** paid for the redemption goes **to the בד"ה –
-כדאמר בפרק קמא דתמורה (דף ו,א) דאף על פי שהוא בלא תעשה¹³ מה שעשה עשוי –**
+**However there is a difficulty; if we are comparing** מקדיש עבדו **to מתפיס תמימים –**
+**נימא דאף על פי שהעבד יצא לחירות צריך לפדייה ויפלו דמיו לבדק הבית¹¹ –**
+**Let us say that even though the slave is freed,** he still **requires redemption and** the redemption **money should be allocated for the בד"ה –**
+**כמו במתפיס תמימים שתימכר לצורכי מזבח¹² כדאמרינן בהמנחות והנסכים (מנחות קא,א) –**
+**Just as it is by מתפיס תמימים** for the בד"ה where the rule is **that** the animal **is sold for usage on the מזבח, as** the גמרא **states in** פרק **המנחות והנסכים –**
+**כשהן נפדין אין נפדין אלא למזבח והדמים הם לבדק הבית –**
+**That when they** (the תמימים that were נתפס לבד"ה) **are redeemed they can only be redeemed for use of the מזבח and the money** paid for the redemption goes **to the בד"ה –**
+**כדאמר בפרק קמא דתמורה (דף ו,א) דאף על פי שהוא בלא תעשה¹³ מה שעשה עשוי –**
 **As** the גמרא **states in the first פרק of** מסכת **תמורה, that even though** the one who was מתפיס תמימים לבד"ה transgressed **a לא תעשה,** nevertheless **what is done is done** and בד"ה receives the פדיון money. Similarly the same should be true here as well that the פדיון money for the עבד should go to בד"ה –
 **ולכאורה משמע דליהוי עם קדוש קאמר ואינו נותן שום דמים להקדש¹⁴ –**
 **But seemingly it appears** from our גמרא **that** the master **meant** that the עבד **should be עם קדוש, but no money needs to be given to הקדש.** The question is why is there a difference between מתפיס תמימים לבד"ה and מקדיש עבדו, since רש"י maintains they are similar?!
@@ -1589,10 +1589,10 @@ In Summation: רש"י interprets גופו לא קדיש to mean that the עבד 
 **For there** (in the case of the ברייתא) **where he used the term of חרם, it is not applicable to say that למיהוי עם קדוש קאמר** (for חרם has no connection to עם קדוש) therefore we can say he meant קדוש לימכר (like by a בהמה טמאה) but when he is מקדיש an עבד where we can say למיהוי עם קדוש קאמר, we say that יצא לחירות –
 תוספות continues to ask on פירש"י:
 **ועוד כי משני דאמר לדמי והיינו לפירוש הקונטרס דאמר דמי עבדי ושפחתי עלי¹⁵ –**
-**And in addition when** the גמרא **answered** that the ברייתא of אך כל חרם is discussing a case **where** the master **said לדמי** explicitly, **which according to פירש"י [**must] mean **that** the master **said, I am obligated to give the value of my עבד ושפחה** (only in that case do they not go free);**** the reason רש"י must interpret לדמי in this manner is –
+**And in addition when** the גמרא **answered** that the ברייתא of אך כל חרם is discussing a case **where** the master **said לדמי** explicitly, **which according to פירש"י [**must] mean **that** the master **said, I am obligated to give the value of my עבד ושפחה** (only in that case do they not go free); the reason רש"י must interpret לדמי in this manner is –
 **דאם הקדישם לדמים יצאו לחירות¹⁶ –**
-**For if he was מקדיש them for their value** (הקדישם לימכר) **they would go out free –
-ואם כן מאי איריא עבדיו ושפחותיו אפילו דחברו נמי –**
+**For if he was מקדיש them for their value** (הקדישם לימכר) **they would go out free –**
+**ואם כן מאי איריא עבדיו ושפחותיו אפילו דחברו נמי –**
 **So if** this is indeed **so** (that לדמי means merely דמיו עלי) **then why does the** ברייתא **teach** the case by **his servants and שפחות, even** if they are the עבדים ושפחות **of his friend** and he said דמיהם עלי, he is **also** obligated to pay בד"ה their value –
 תוספות continues to press his point –
 **ועוד מאי שנא כנענים אפילו עבדיו ושפחותיו העברים נמי –**
@@ -1605,16 +1605,16 @@ In summation: תוספות asks on פירש"י; 1. Why is there no חיוב פד
 **And similarly by** one who was מקדיש **the ground, if he uprooted a spade full and even** if he derived benefit from the קרקע while it is **still attached, there still is a prohibition** (מדרבנן)**;** however if he was מקדיש an עבד there can be no איסור הנאה.
 תוספות continues when the גמרא says –
 **לדמי לא קאמר²⁰ שיהא גופיה קדוש לימכר²¹ –**
-**He did not say לדמי;** it means the master did not say **that** the **body** of the עבד **should be קדוש that we sell it. ²²** תוספות concluded explaining these two expressions (גופו לא קדיש and לדמי לא קאמר), and now continues with explaining the גמרא **–
-והשתא פריך שפיר מכל חרם דמיתפסא בהון קדושה ליאסר בהנאה כמו מחרים שאר נכסים-**
-**And now it is well understood that the גמרא ask from כל חרם** for we see there **that קדושה takes hold** of the עבדים ושפחות that **they become ²³אסור בהנאה like one who is מחרים the rest of his assets²⁴ –
-ומשני דאמר לדמי שיהיו לימכר ולא מיירי במקדיש בלשון חרם –**
-**And** the גמרא **answered that he said לדמי** meaning that **they should be sold** for הקדש **and we are not discussing that he was מקדיש them** using the term **חרם,** but rather he was מקדיש them לימכר (which means לדמי)²⁵ **–
-והשתא ניחא דדוקא עבדיו ושפחותיו הכנענים²⁶ –**
-**And now it is understood** that this applies **exclusively to עבדיו ושפחותיו הכנענים –
-ופריך אידך נמי דאמר לדמי²⁷ –**
-**So the גמרא asked** let us say that **the other** ברייתא of אין הגזברין is **also** discussing a case **where he said לדמי** (meaning קדוש לימכר) **–
-ומשני אי הכי גזברין מאי עבידתייהו דאותו שהקדישו לדמיו הוא יפדנו ויהיה שלו:²⁸**
+**He did not say לדמי;** it means the master did not say **that** the **body** of the עבד **should be קדוש that we sell it. ²²** תוספות concluded explaining these two expressions (גופו לא קדיש and לדמי לא קאמר), and now continues with explaining the גמרא **–**
+**והשתא פריך שפיר מכל חרם דמיתפסא בהון קדושה ליאסר בהנאה כמו מחרים שאר נכסים-**
+**And now it is well understood that the גמרא ask from כל חרם** for we see there **that קדושה takes hold** of the עבדים ושפחות that **they become ²³אסור בהנאה like one who is מחרים the rest of his assets²⁴ –**
+**ומשני דאמר לדמי שיהיו לימכר ולא מיירי במקדיש בלשון חרם –**
+**And** the גמרא **answered that he said לדמי** meaning that **they should be sold** for הקדש **and we are not discussing that he was מקדיש them** using the term **חרם,** but rather he was מקדיש them לימכר (which means לדמי)²⁵ **–**
+**והשתא ניחא דדוקא עבדיו ושפחותיו הכנענים²⁶ –**
+**And now it is understood** that this applies **exclusively to עבדיו ושפחותיו הכנענים –**
+**ופריך אידך נמי דאמר לדמי²⁷ –**
+**So the גמרא asked** let us say that **the other** ברייתא of אין הגזברין is **also** discussing a case **where he said לדמי** (meaning קדוש לימכר) **–**
+**ומשני אי הכי גזברין מאי עבידתייהו דאותו שהקדישו לדמיו הוא יפדנו ויהיה שלו:²⁸**
 **And** the גמרא **answered if so** (that he was מקדיש them לימכר) **why are the גזברין involved here; whoever was מקדיש** the עבדים **for דמיו he will redeem them and it will belong to him** (and [only] he will be able to free the עבד)**.**
 
 SUMMARY
@@ -1673,12 +1673,12 @@ OVERVIEW
 The ברייתא stated that if someone was מקדיש his עבדים, the גזברין are not permitted to set the עבדים free, rather they may sell the עבדים to others (with the money going to הקדש), and the buyers may free them. תוספות explains the reason for this rule.¹
 ---------------------------
 **וכן אמר בפרק הנזקין (לקמן נב,א) גבי יתומין –**
-**And** the גמרא **states a similar ruling in פרק הנזקין regarding orphans –
-דאין האפוטרופסין רשאין להוציא אותן לחירות² אבל מוכרין אותן לאחרים כולי –**
+**And** the גמרא **states a similar ruling in פרק הנזקין regarding orphans –**
+**דאין האפוטרופסין רשאין להוציא אותן לחירות² אבל מוכרין אותן לאחרים כולי –**
 **that the trustees** of the estate **are not permitted to set** the slaves **free, but rather they can sell** the slaves **to others, etc.** and the others may free them –
 **ונראה דהיינו טעמא דאסור דרך שיחרור דסברי דקא מזלזלי בנכסי יתומים והקדש³ –**
-**And it seems that this is the reason, that it is forbidden** to dispose of the slaves **by means of emancipating them since** the trustees (and the גזברים) **are demeaning the property of יתומים and הקדש –
-אבל דרך מכירה ידעי כולי עלמא שמוכרין אותן בשויין:**
+**And it seems that this is the reason, that it is forbidden** to dispose of the slaves **by means of emancipating them since** the trustees (and the גזברים) **are demeaning the property of יתומים and הקדש –**
+**אבל דרך מכירה ידעי כולי עלמא שמוכרין אותן בשויין:**
 **However,** when the dispose of the עבדים **by selling them, everyone knows that the** אפוטרופסין וגזברין **are selling them for their** full **value.**
 
 SUMMARY
@@ -1718,25 +1718,25 @@ The גמרא cites a ברייתא which contradicts רב (regarding המקדיש
 **It seems** from **this** גמרא **that רב disagrees with ר"מ –**
 תוספות anticipates the following difficulty:
 **והא דאמר בפרק קמא דערכין (דף ה,א) האומר ערך² כלי עלי נותן דמיו כרבי מאיר³ –**
-**And** regarding **that which** רב **ruled in the first פרק of** מסכת **ערכין, one who said, ‘I am** obligating **myself** to give הקדש **the ערך of** this **vessel’, he gives its value** to הקדש, and the גמרא states that this ruling is **according to ר"מ –
-וכן בפרק האומר שקלי עלי (שם כ,א) דתנן ערך ידי ורגלי עלי לא אמר כלום –**
-**And similarly in פרק האומר שקלי עלי, where the משנה teaches,** if one said **‘I am obligated** to pay **the ערך of my hand or foot’, nothing has been said –
-ואמר רב עלה נותן דמיה ומפרש לרבי מאיר –**
+**And** regarding **that which** רב **ruled in the first פרק of** מסכת **ערכין, one who said, ‘I am** obligating **myself** to give הקדש **the ערך of** this **vessel’, he gives its value** to הקדש, and the גמרא states that this ruling is **according to ר"מ –**
+**וכן בפרק האומר שקלי עלי (שם כ,א) דתנן ערך ידי ורגלי עלי לא אמר כלום –**
+**And similarly in פרק האומר שקלי עלי, where the משנה teaches,** if one said **‘I am obligated** to pay **the ערך of my hand or foot’, nothing has been said –**
+**ואמר רב עלה נותן דמיה ומפרש לרבי מאיר –**
 **And רב commented on this** משנה, but **he gives** הקדש **the value** of ידי ורגלי, **and** the גמרא explained that sרב' ruling is **according to ר"מ;** we see in these two instances that רב rules like ר"מ (that א"א מוציא דבריו לבטלה) in contrast to our גמרא where רב disagrees with ר"מ –
 תוספות responds:
 **אליבא דרבי מאיר קאמר וליה לא סבירא ליה –**
 רב **taught** us how the ruling would be **according to ר"מ, but** רב **does not agree with it –**
 תוספות responds to an additional anticipated difficulty:
 **ואף על גב דבסוף פרק קמא דסנהדרין (דף טו,א) גבי הערכין המטלטלין⁴ –**
-**And even though** that **in the end of the first פרק of** מסכת **סנהדרין regarding ‘movable’ ערכין –
-מפרש רב באומר ערך כלי עלי כרבי מאיר⁵ לא סבירא ליה הכי –**
+**And even though** that **in the end of the first פרק of** מסכת **סנהדרין regarding ‘movable’ ערכין –**
+**מפרש רב באומר ערך כלי עלי כרבי מאיר⁵ לא סבירא ליה הכי –**
 **רב explained** that ערכין המטלטלין means **when** a person **says ערך כלי עלי,** so even though רב explained the משנה **according to ר"מ** that א"א מוציא דבריו לבטלה (and he has to pay)**,** nevertheless רב does not agree with this ruling –
 תוספות finds support for this explanation:
 **וכי האי גוונא אשכחן בריש אלמנה נזונית⁶ (כתובות דף צו,א) –**
-**And we find something similar in the beginning of** פרק **אלמנה נזונית –
-דבעי למימר שמואל⁷ דהניזונת תנן וכאנשי יהודה⁸ –**
-**Where** the גמרא **wanted to say, that** according to שמואל the **משנה reads הניזונת, like the אנשי יהודה –
-אף על גב דבסוף נערה שנתפתתה (שם נד,א) אמר שמואל הלכה כאנשי גליל:**
+**And we find something similar in the beginning of** פרק **אלמנה נזונית –**
+**דבעי למימר שמואל⁷ דהניזונת תנן וכאנשי יהודה⁸ –**
+**Where** the גמרא **wanted to say, that** according to שמואל the **משנה reads הניזונת, like the אנשי יהודה –**
+**אף על גב דבסוף נערה שנתפתתה (שם נד,א) אמר שמואל הלכה כאנשי גליל:**
 **Even though that in the end of** פרק **נערה שנתפתתה,** there **שמואל stated that the הלכה is like אנשי גליל** (not like אנשי יהודה) and nevertheless he tried to interpret the משנה according to אנשי יהודה, similar to רב interpreting the משנה according to ר"מ.
 
 SUMMARY
@@ -1775,13 +1775,13 @@ OVERVIEW
 The גמרא cited a dispute in a ברייתא whether there is מעילה if one was מקדיש an עבד. The גמרא initially assumed that this depends whether עבדא כמרקעי דמי or not. תוספות explains why the rule of מעילה is dependent on עבדא כמקרקעי דמי.
 -------------------------
 **ולכך אין מועלים בו דאין מעילה במחובר –**
-**And therefore,** since עבדא כמקרקעי דמי, **there is no מעילה** if one derives benefit from an עבד of הקדש, **for there is no** חיוב **מעילה** for something which is **attached** to the ground.**
-דבפרק הנהנה (מעילה יח,ב) ילפינן מעילה חטא חטא מתרומה¹ –**
+**And therefore,** since עבדא כמקרקעי דמי, **there is no מעילה** if one derives benefit from an עבד of הקדש, **for there is no** חיוב **מעילה** for something which is **attached** to the ground.
+**דבפרק הנהנה (מעילה יח,ב) ילפינן מעילה חטא חטא מתרומה¹ –**
 **For in פרק הנהנה we derive** laws of **מעילה from** laws of **תרומה** through the גזירה שוה of **חטא חטא.**
 תוספות responds to an anticipated difficulty:
 **והא דאמרינן בפרק המוכר את הספינה (בבא בתרא עט,א) –**
-**And regarding that which** the גמרא **states in פרק המוכר את הספינה –
-הקדיש בור מלא מים מועלין בו ובמה שבתוכו –**
+**And regarding that which** the גמרא **states in פרק המוכר את הספינה –**
+**הקדיש בור מלא מים מועלין בו ובמה שבתוכו –**
 **If one was מקדיש a cistern full of water, there is a** חיוב **מעילה for the cistern and what is inside it** (namely the water) if one derived benefit from them, the explanation of מועלין בו is –
 **לא כמו שפירש שם רבינו שמואל² שהצניע חפציו בבור דהא אין מעילה במחובר –**
 **Not like the רש**ב"ם **explained it there, that he placed his belongings in the בור** (and for that there is a חיוב מעילה), this is incorrect **because there is no מעילה in** something **attached** to the ground (like the בור; which is the ground) –
@@ -1819,8 +1819,8 @@ OVERVIEW
 The גמרא cites the view of אבא שאול in a ברייתא that if a גר died (the adult slaves acquire themselves and are freed, however), regarding the minor slaves whoever possesses them acquires them as slaves (while the ת"ק maintains that the עבדים קטנים are also freed). תוספות discusses the view of אבא שאול.
 -----------------------------
 **דאין להן יד לזכות בעצמן –**
-**For** the קטנים **do not have a ‘hand’** (the capability) **to acquire themselves –
-וכן בפרק מי שמת (בבא בתרא קנו,ב) גבי פלוגתא דזכין לקטן¹ ואין זכין לגדול² –**
+**For** the קטנים **do not have a ‘hand’** (the capability) **to acquire themselves –**
+**וכן בפרק מי שמת (בבא בתרא קנו,ב) גבי פלוגתא דזכין לקטן¹ ואין זכין לגדול² –**
 **And similarly in פרק מי שמת regarding the dispute whether we acquire on behalf of a קטן** (since he cannot acquire on his own) **but we do not acquire on behalf of a גדול** (since he can acquire on his own) **–**
 תוספות anticipates the following difficulty:
 **ואף על גב דאית ליה זכיה במציאה³ כדאמרינן בהניזקין (לקמן נט,ב) –**
@@ -1837,8 +1837,8 @@ The גמרא cites the view of אבא שאול in a ברייתא that if a גר 
 **וליכא למימר דהתם בפיקח כגון צרור וזרקו אגוז ונוטלו –**
 **And we cannot say that** the גמרא **there** in סוכה is discussing a bright child, that if he is given **a pebble he throws it away,** but if he is given **a walnut he takes it,** and the rule of ר' זירא was only by such a child, this is not so –
 **דהא בפרק קמא דקדושין (דף כב,ב) בההוא עובדא⁷ דאמר ליה שלוף לי מסנאי –**
-**Because in the first פרק of** מסכת **קדושין, in that story where** מר זוטרא **said to** the slave, ‘**take off my shoe** and bring it to my house**’ –
-משמע דהוה בו דעת וקאמר התם איכא דאמרי קטן הוה⁸ –**
+**Because in the first פרק of** מסכת **קדושין, in that story where** מר זוטרא **said to** the slave, ‘**take off my shoe** and bring it to my house**’ –**
+**משמע דהוה בו דעת וקאמר התם איכא דאמרי קטן הוה⁸ –**
 **It seems that** the slave **was mindful,** and **the** גמרא **says there, some say** this עבד **was a קטן⁹ –**
 תוספות answers:
 **ויש לומר דדעת אחרת מקנה אותן שאני:¹⁰**
@@ -1886,8 +1886,8 @@ OVERVIEW
 **אלמא לא בעי גט להתירו בבת חורין –**
 **It is evident** from this ברייתא that **a גט** שחרור **is not required** in order **to permit** the עבד to marry a **בת חורין,** contrary to the ruling of עולא –
 **והיינו כשמואל דאמר¹ מי שאין לו רשות רבו עליו אינו קרוי עבד² –**
-**And** the explanation why indeed they do not require a גט שחרור is because of the ruling of **שמואל who maintains that whoever is not under the jurisdiction of his master is not considered an עבד –
-וטעמא דאבא שאול בקטנים דחשיב רשות רבן עליהן³ כיון שאין להן יד בעצמן:**
+**And** the explanation why indeed they do not require a גט שחרור is because of the ruling of **שמואל who maintains that whoever is not under the jurisdiction of his master is not considered an עבד –**
+**וטעמא דאבא שאול בקטנים דחשיב רשות רבן עליהן³ כיון שאין להן יד בעצמן:**
 **And the reasoning of אב שאול regarding קטנים** (that they remain עבדים) even though we are following the view of שמואל is because **he considers that** these קטנים are still **under the jurisdiction of their master since that have no יד** to acquire **themselves.**
 
 SUMMARY
@@ -1924,7 +1924,7 @@ The גמרא explained that according to עולא אמר ר"י who maintains tha
 **And if you will say; what is** the **אי הכי, for if we follow** the ruling of **שמואל, there will certainly be a difficulty** with the ruling of **אמימר?!**
 תוספות answers:
 **ויש לומר דהא לא קשיא ליה משום דשמואל תנאי היא –**
-**And one can say; that this** contradiction with שמואל **was not difficult** to reconcile with אמימר, **since** the ruling **of** **שמואל is** a dispute between **תנאים,** as we find –
+**And one can say; that this** contradiction with שמואל **was not difficult** to reconcile with אמימר, **since** the ruling **of שמואל is** a dispute between **תנאים,** as we find –
 **בפרק החולץ³ (יבמות מח,א) ובפרק בתרא דנזיר⁴ (דף סב,ב) –**
 **In פרק החולץ and in the last פרק of** מסכת **נזיר,** therefore אמימר has no need to agree with שמואל since he can maintain like the תנא who disagrees with שמואל –
 **אבל הא קשיא ליה אי אתיא דאמימר דלא כרבי יוחנן רביה⁵ –**
@@ -1976,10 +1976,10 @@ OVERVIEW
 **אומר רבינו תם דהלכה כרבי יהושע בן לוי לגבי רבי יוחנן¹ –**
 **The ר"ת says the הלכה is like ריב"ל against ר"י** and the הלכה is like אבא שאול –
 **כדמוכח בפרק בתרא דמגילה (דף כז,א) דאמר כוותיה דרב פפי² מסתברא –**
-**As is evident in the last פרק of** מסכת **מגילה where** the גמרא **states it is reasonable** to rule **like רב פפי –
-דאמר רבי יהושע בן לוי בית הכנסת מותר לעשותו בית המדרש –**
-**Since ריב"ל states it is permissible to make a ביהכנ"ס into a ביהמ"ד –
-ואף על גב דרבי יוחנן פליג עליה התם³ דייק מדרבי יהושע בן לוי דהלכה כרב פפי:⁴**
+**As is evident in the last פרק of** מסכת **מגילה where** the גמרא **states it is reasonable** to rule **like רב פפי –**
+**דאמר רבי יהושע בן לוי בית הכנסת מותר לעשותו בית המדרש –**
+**Since ריב"ל states it is permissible to make a ביהכנ"ס into a ביהמ"ד –**
+**ואף על גב דרבי יוחנן פליג עליה התם³ דייק מדרבי יהושע בן לוי דהלכה כרב פפי:⁴**
 **And even though ר"י disagrees with** ריב"ל, nevertheless the גמרא **infers from ריב"ל,** who maintains that one can make a ביהמ"ד from a ביהכנ"ס that **the ruling is like רב פפי.**
 
 SUMMARY
@@ -2017,31 +2017,31 @@ OVERVIEW
 -----------------
 תוספות asks:
 **ואם תאמר היאך עבד משתחרר בשטר לאבא שאול⁷ אם לא יפקירנו תחלה –**
-**And if you will say; according to אבא שאול how can an עבד be emancipated with a שטר, unless** the master **first frees him –
-דמה אשה איסורא ולא ממונא אף כולי –**
+**And if you will say; according to אבא שאול how can an עבד be emancipated with a שטר, unless** the master **first frees him –**
+**דמה אשה איסורא ולא ממונא אף כולי –**
 **For just like a woman** (who is divorced by a גט), it is only **איסורא and not ממונא similarly, etc.** an עבד who is freed by a שטר the שטר can only effect איסורא but not ממונא, this can be accomplished only by the master first being מפקיר the עבד and then giving him the שטר שחרור. This seems to be too far-fetched.
 תוספות considers a possible solution:
 **וכי תימא דלשון הכתוב בשטר כגון הרי את בן חורין הרי את לעצמך הוי לשון הפקר –**
 **And if you will say that the language which is written in the שטר, for instance; ‘you are a free man’,** or ‘**you belong to yourself’,** these **are expressions of הפקר,** therefore it is indeed considered as if he is (first) מפקיר the עבד and consequently משחרר him, which would seemingly answer our question –
 תוספות negates this solution:
 **אם כן לשמואל למה לי שטרא יפקירנו⁸ –**
-**If this is indeed so, why, according to שמואל is a שטר necessary** to be משחרר the עבד, **he can** just be **מפקיר him,** since the expressions of שחרור, namely הרי את בן חורין, etc. are really expressions of הפקר!****
+**If this is indeed so, why, according to שמואל is a שטר necessary** to be משחרר the עבד, **he can** just be **מפקיר him,** since the expressions of שחרור, namely הרי את בן חורין, etc. are really expressions of הפקר!
 תוספות continues to ask:
 **ועוד⁹ דאפילו על ידי הפקר היאך משתחרר קטן לאבא שאול¹⁰ –**
 **And in addition, even with הפקר how can one emancipate an** עבד **קטן according to אבא שאול** (who maintains that a קטן has no יד לזכות and therefore is not הפקר even from a monetary standpoint)?!
 תוספות answers:
 **ואומר רבינו יצחק דדוקא בקנין דמיתה דילפינן מאשה¹¹ –**
-**And the ר"י explains that only regarding acquiring** oneself **through death** of the master **which we derive from אשה –
-אמרינן איסורא ולא ממונא דומיא דאשה¹² –
-Do we say** that the power of the master over the עבד need be **איסורא ולא ממונא just like אשה** (and it can only release the איסור aspect but not the ממון aspect) –
-**אבל שטר שכתוב בהדיא בקרא¹³ או חופשה לא ניתן לה (ויקרא יט)** **משוחררת בשטר לחודיה¹⁴ –**
+**And the ר"י explains that only regarding acquiring** oneself **through death** of the master **which we derive from אשה –**
+**אמרינן איסורא ולא ממונא דומיא דאשה¹² –**
+**Do we say** that the power of the master over the עבד need be **איסורא ולא ממונא just like אשה** (and it can only release the איסור aspect but not the ממון aspect) –
+**אבל שטר שכתוב בהדיא בקרא¹³ או חופשה לא ניתן לה (ויקרא יט) משוחררת בשטר לחודיה¹⁴ –**
 **However regarding** emancipation by **שטר, which is written explicitly in the פסוק** that **'או חופשה לא ניתן לה'; she is emancipated with a שטר alone** without needing הפקר to precede it, even though it is איסורא וממונא –
 **דמקרא מלא דיבר הכתוב¹⁵ –**
 **Since it is an explicit verse,** that a שפחה/עבד can be emancipated (with a שטר) –
 תוספות offers an additional explanation that שטר is effective for ממונא as well –
 **ועוד דאיתקש שטר לקנין כסף¹⁶ דכתיב (שם) והפדה לא נפדתה¹⁷ –**
-**And furthermore, שטר was likened to קנין כסף as is written, ‘and [redeemed] she was not redeemed’ –
-ועיקר קנין כסף מפקיע ממון כדאמר הכא נתייאשתי מפלוני עבדי אין לו תקנה אלא בשטר –**
+**And furthermore, שטר was likened to קנין כסף as is written, ‘and [redeemed] she was not redeemed’ –**
+**ועיקר קנין כסף מפקיע ממון כדאמר הכא נתייאשתי מפלוני עבדי אין לו תקנה אלא בשטר –**
 **And the main** aspect of **קנין כסף** (to redeem the slave) is that it **removes the money** obligation to the master, **as** the גמרא **states here,** if the master said, ‘**I have abandoned my slave’, there is no recourse** for the עבד **except for a שטר** שחרור –
 **אבל בכסף לא¹⁸ דפקע ליה כספיה מכי אפקריה:**
 **However** (in this case of יאוש בעלים)**,** the עבד will **not** be redeemed with **כסף** (the עבד cannot pay the master his value and become a בן חורין [as he usually can]), **for the monetary** connection to the master **has been removed when he was מפקיר** the עבד (at the time of יאוש); the only solution is a שטר שחרור. Therefore, just as כסף is מפקיע ממון, so too a שטר שחרור is also מפקיע ממון.
@@ -2090,10 +2090,10 @@ footnotes:
 OVERVIEW
 A שכיב מרע threw his hat to a שפחה and told her, ‘acquire the hat and acquire yourself’ (as a בת חורין). רב נחמן ruled that nothing was accomplished by this exchange. תוספות explains why other rulings do not set her free.
 --------------------
-**פירש בקונטרס¹ משום דדברי שכיב מרע ככתובין וכמסורין דמו² ליכא –
-רש"י explained that there is no** cause that the שפחה should be freed **because** of the ruling **that דברי שכ"מ ככתובין וכמסורין דמו –
-שהרי לא צוה כמוסר לבניו להקנותה לעצמה אלא בקנין זה נתכוון לשחררה והרי הוא טעות –**
-**Because he did not command that she should belong to herself** (through מתנת שכ"מ) in a manner **as one who is transmitting** his wishes **to his children** (the usual מתנת שכ"מ), **but rather he intended to free her through this קנין** (of acquiring the hat), **and that** קנין **was a mistake** (for the קנין is ineffective, as the גמרא explains). This concludes פירש"י.****
+**פירש בקונטרס¹ משום דדברי שכיב מרע ככתובין וכמסורין דמו² ליכא –**
+**רש"י explained that there is no** cause that the שפחה should be freed **because** of the ruling **that דברי שכ"מ ככתובין וכמסורין דמו –**
+**שהרי לא צוה כמוסר לבניו להקנותה לעצמה אלא בקנין זה נתכוון לשחררה והרי הוא טעות –**
+**Because he did not command that she should belong to herself** (through מתנת שכ"מ) in a manner **as one who is transmitting** his wishes **to his children** (the usual מתנת שכ"מ), **but rather he intended to free her through this קנין** (of acquiring the hat), **and that** קנין **was a mistake** (for the קנין is ineffective, as the גמרא explains). This concludes פירש"י.
 תוספות takes issue with פירש"י:
 **ולא שייך להזכיר כאן מתנת שכיב מרע דהויא ליה במקצת³ –**
 **And** the concept of **מתנת שכ"מ is not applicable here⁴ that** רש"י **should mention it, since it is a partial** gift. If anything –
@@ -2132,10 +2132,10 @@ OVERVIEW
 The גמרא explained the reason the woman did not acquire her freedom through the קנין חליפין (of her master’s hat) is because the חליפין were done using the כלי of the grantor and not the כלי of the acquirer as is wont to be. תוספות discusses the manner in which קנין חליפין is performed.
 -------------------------
 **אבל אם היה כליו¹ של קונה² היתה זוכה עצמה בחליפין –**
-**However if it were** done with **the כלים of the קונה, then she would acquire her freedom through קנין חליפין –
-דתניא בהדיא בפרק קמא דקידושין (דף כב,ב) דעבד כנעני נקנה בחליפין³ –**
-**For we learnt explicitly in a ברייתא in the first פרק of** מסכת **קידושין that an עבד כנעני is acquired through** קנין **חליפין –
-משום דחליפין דמו לכסף וכל היכא דכסף קני חליפין נמי קני לבר מאשה –**
+**However if it were** done with **the כלים of the קונה, then she would acquire her freedom through קנין חליפין –**
+**דתניא בהדיא בפרק קמא דקידושין (דף כב,ב) דעבד כנעני נקנה בחליפין³ –**
+**For we learnt explicitly in a ברייתא in the first פרק of** מסכת **קידושין that an עבד כנעני is acquired through** קנין **חליפין –**
+**משום דחליפין דמו לכסף וכל היכא דכסף קני חליפין נמי קני לבר מאשה –**
 **Since** קנין **חליפין is similar to** קנין **כסף, so wherever כסף acquires, חליפין also acquires, except** regarding **a woman** by קידושין where she is not נקנה בחליפין –
 **משום דבפחות משוה פרוטה⁴ לא מקניא נפשה⁵ כדאמר בריש קדושין (דף ג,א) –**
 **Because a** woman **will not deliver herself for less than a פרוטה,⁶ as** the גמרא **states in the beginning of** מסכת **קדושין.**
@@ -2262,7 +2262,7 @@ OVERVIEW
 אמימר ruled that if the master of an עבד is מפקיר the עבד, that עבד has no recourse, because the master no longer owns him, except for the איסור aspect (that his status is of an עבד not of a בן חורין), and the master cannot grant him (that he should be relieved of) hisאיסור status. There is a dispute between רש"י (elsewhere) and תוספות (here) as to the meaning of אותו העבד אין לו תקנה.
 -------------------------
 **פירוש לא בבת חורין ולא בשפחה כדפירש בקונטרס לעיל¹ –**
-**The explanation** of אין לו תקנה (according to רש"י) is that the עבד is permitted **neither** **to a בת ישראל and neither to a שפחה as רש"י explained previously –**
+**The explanation** of אין לו תקנה (according to רש"י) is that the עבד is permitted **neither to a בת ישראל and neither to a שפחה as רש"י explained previously –**
 תוספות disagrees with פירש"י:
 **ואין נראה² מדאמר לעיל (דף לח,א) עבד שברח מבית האסורין³ כולי –**
 **And** תוספות **does not have this view, since** רבי שמן בר אבא אמר ר"י **stated previously** regarding **a slave who escaped prison, etc.** he is freed –
@@ -2281,12 +2281,12 @@ OVERVIEW
 **You can derive** that כופין את היורשין, **since** this עבד **is אסור בשפחה ובבת חורין.**
 תוספות offers another proof against פירש"י:
 **ובפרק בתרא דכריתות (דף כד,ב) אמרינן דסבר⁷ רבן שמעון בן גמליאל –**
-**And in the last פרק of** מסכת **כריתות,** the גמרא **states, the [ת"ק of] רשב"ג maintains
-המפקיר עבדו יצא לחירות וצריך גט שחרור ומעוכב גט שחרור אוכל בתרומה –**
+**And in the last פרק of** מסכת **כריתות,** the גמרא **states, the [ת"ק of] רשב"ג maintains**
+**המפקיר עבדו יצא לחירות וצריך גט שחרור ומעוכב גט שחרור אוכל בתרומה –**
 **One who is מפקיר his slave,** the slave **goes free, but he needs a גט שחרור** (to marry a בת חורין); **and** the rule is that **one who is lacking a גט שחרור** (like this עבד) **may eat תרומה** (if his master is a כהן). This concludes the ירושלמי. תוספות surmises –
 **ומסתברא כיון דאוכל בתרומה דשרי נמי בשפחה –**
-**And it is logical that since he may eat תרומה, he is also permitted to a שפחה –
-ולכך נראה דאין לו תקנה בבת חורין קאמר אבל בשפחה שרי:**
+**And it is logical that since he may eat תרומה, he is also permitted to a שפחה –**
+**ולכך נראה דאין לו תקנה בבת חורין קאמר אבל בשפחה שרי:**
 **So therefore it is the view** of תוספות **that אין לו תקנה is referring to a בת חורין; however this** עבד who was made הפקר **is permitted to a שפחה.**
 
 SUMMARY
@@ -2327,7 +2327,7 @@ OVERVIEW
 **תימה דתיקשי ליה מאידך דרבי יוחנן¹ דאמר לעיל (לח,א) עבד שברח מבית האסורין כולי –**
 **It is astounding!** רב אשי **should have challenged** אמימר **from the other** ruling of **ר"י previously, where** ר"י **ruled** regarding **a slave who escaped from prison, etc.,** that the עבד is freed (from serving the master)² –
 **ולא עוד אלא כופין את רבו אלמא יש לו תקנה:**
-**And not** only is he free, **but in addition we force his master** to write a שטר שחרור for this עבד (to enable him to marry a בת חורין). **This indicates that the** עבד **has a תקנה,** so how can אמימר rule that אין לו תקנה!**** תוספות does not answer this question.³
+**And not** only is he free, **but in addition we force his master** to write a שטר שחרור for this עבד (to enable him to marry a בת חורין). **This indicates that the** עבד **has a תקנה,** so how can אמימר rule that אין לו תקנה! תוספות does not answer this question.³
 
 SUMMARY
 There is a statement from ר"י that there is a תקנה for an עבד who is הפקר, by writing a גט שחרור for him.
@@ -2411,10 +2411,10 @@ OVERVIEW
 The גמרא relates an incident where one of the partners freed the עבד. The remaining partner granted the עבד to his minor son in order that בי"ד should not coerce him to free the remaining half of the slave. רב פפא ruled (כאשר עשה כן יעשה לו), that we appoint an executor for the קטן, and have the עבד offer the child a minimal amount of money in exchange for his freedom and have the אפוטרופוס write a שטר שחרור for this עבד on ‘his’ name. There is a dispute between רש"י and תוספות as to the meaning of ‘his’ name.
 ----------------------
 **לא נהירא לרבינו שמואל פירוש הקונטרס¹ דמפרש על שמיה דקטן –**
-**The רש**ב"ם **does not agree with sרש"י explanation that ‘his name’ refers to the קטן –
-שאין מעשה קטן כלום להתירו בבת חורין –**
-**For the action of a קטן is meaningless** and the קטן cannot free him **to permit him marrying a בת חורין –
-כמו קטן שקנה יבמתו מן התורה דאינו נותן גט עד שיגדיל² –**
+**The רש**ב"ם **does not agree with sרש"י explanation that ‘his name’ refers to the קטן –**
+**שאין מעשה קטן כלום להתירו בבת חורין –**
+**For the action of a קטן is meaningless** and the קטן cannot free him **to permit him marrying a בת חורין –**
+**כמו קטן שקנה יבמתו מן התורה דאינו נותן גט עד שיגדיל² –**
 **Just as a קטן who acquires his יבמה מן התורה** (through ביאה), **that he cannot give her a גט** (if he chooses to divorce her), **until he matures** and becomes a גדול.
 תוספות responds to an anticipated question:
 **ואף על גב דפעוטות כבר שית כבר שבע ממכרן ממכר במטלטלים (לקמן נט,א) –**
@@ -2425,8 +2425,8 @@ The גמרא relates an incident where one of the partners freed the עבד. The
 תוספות offers his interpretation of 'על שמיה':
 **אלא נראה לו לפרש דכתב ליה גיטא על שמיה דאפוטרופוס –**
 **Rather** the רשב"ם **prefers to explain that** the אפוטרופוס **writes** the עבד **a גט on the name of the אפוטרופוס;** the אפוטרופוס as the guardian of the קטן frees the slave –
-תוספות anticipates the following question:**
-ואף על גב דבעלמא אין האפוטרופסין רשאין להוציאן לחירות –**
+תוספות anticipates the following question:
+**ואף על גב דבעלמא אין האפוטרופסין רשאין להוציאן לחירות –**
 **And even though that generally an אפוטרופוס is not permitted to free the slaves** of קטנים (as רש"י cited the ברייתא later in הנזקין [on נב,א]), so how do we allow the אפוטרופוס here to free the slave?!
 תוספות responds:
 **הכא כיון דעשה שלא כהוגן להקנותו לבנו קטן הפקירוהו בית דין –**
@@ -2435,8 +2435,8 @@ The גמרא relates an incident where one of the partners freed the עבד. The
 **And בי"ד gave** the עבד **to the אפוטרופוס** for the sole intent of **freeing him –**
 תוספות finds a comparable situation where בי"ד takes such action:
 **כדאמרינן³ דאפוטרופסין תורמין ומעשרין לאכול –**
-**As** the ברייתא **states that the אפוטרופסין** separate **תרומות and מעשרות** from the crops of the יתומים in order to allow the יתומים **to eat –
-ואף על גב דדרשינן (לקמן דף נב,א) אתם ולא אפוטרופסים⁴ –**
+**As** the ברייתא **states that the אפוטרופסין** separate **תרומות and מעשרות** from the crops of the יתומים in order to allow the יתומים **to eat –**
+**ואף על גב דדרשינן (לקמן דף נב,א) אתם ולא אפוטרופסים⁴ –**
 **And even though there is the דרשה of אתם ולא אפוטרופוס** (which seemingly prohibits the אפוטרופוס from tithing the fields of the יתומים, since it does not belong to the אפוטרופוס), so how does the ברייתא state תורמין ומעשרין –
 **אלא הפקר בית דין הפקר והפקירו בית דין התבואה של תינוק ונתנוה לאפוטרופוס –**
 **But rather** we must say that **הפקר בי"ד הפקר, so בי"ד was מפקיר the produce of the child and gave it to the אפוטרופוס,** for the sole purpose –
@@ -2444,8 +2444,8 @@ The גמרא relates an incident where one of the partners freed the עבד. The
 **So that** the אפוטרופוס **will be able to** separate **תרומה and** (the קטן) **will not eat טבל.**
 תוספות responds to an anticipated difficulty:⁷
 **ובלא קרקושי זוזי לא רצו בית דין להפקירו ליתן לאפטרופא לשחררו –**
-**However without קרקושי זוזי** by the slave, **בי"ד did not want to be מפקיר the slave and give him to the אפוטרופוס** in order **to free him –
-דאינו נכון לעבור על דעתו של תינוק⁸ –**
+**However without קרקושי זוזי** by the slave, **בי"ד did not want to be מפקיר the slave and give him to the אפוטרופוס** in order **to free him –**
+**דאינו נכון לעבור על דעתו של תינוק⁸ –**
 **For it is not proper that go against the will of the child.**
 תוספות offers an alternate explanation:⁹
 **ורבינו תם מפרש דהכא לאו קנסא הוא –**
@@ -2458,15 +2458,15 @@ The גמרא relates an incident where one of the partners freed the עבד. The
 **But rather** the expression רב פפא uses here, **‘as he did so shall be done to him’, indicates that this is a law, as we find in the end of פרק השואל,** and not a punishment –
 תוספות explains why the אפוטרופוס may free the עבד, even though he belongs to the יתומים:
 **ובדין יכול האפוטרופוס לשחררו דרך מכירה כדאמרינן¹² ומוכרין אותן לאחרים¹³ –**
-**And the אפוטרופוס may lawfully free him in a manner of a sale as** the ברייתא **states, ‘and the** אפוטרופסין **may sell** the עבדים **to others’ –
-ולרבי נותן דמי עצמו ויוצא¹⁴ –
-And according to רבי** (in this aforementioned ברייתא) the עבד **may give his value** to the אפוטרופוס **and he goes out** free; there is no need to sell them to others. We see that the אפוטרופוס has the right to free the עבד –
+**And the אפוטרופוס may lawfully free him in a manner of a sale as** the ברייתא **states, ‘and the** אפוטרופסין **may sell** the עבדים **to others’ –**
+**ולרבי נותן דמי עצמו ויוצא¹⁴ –**
+**And according to רבי** (in this aforementioned ברייתא) the עבד **may give his value** to the אפוטרופוס **and he goes out** free; there is no need to sell them to others. We see that the אפוטרופוס has the right to free the עבד –
 תוספות responds to an anticipated question:¹⁵
 **ואפילו בלא קרקושי זוזי –**
 **And even without the קרקושי זוזי,** the אפוטרופוס may free the עבד –
 **אלא משום דמי חזי כחוכא ואיטלולא –**
-**However,** the reason we require the קרקושי זוזי is **because it seems like a mockery-
-שהתינוק עומד וצווח שלא למכור לפי שאביו מלמדו לצווח ואיכא לזות שפתים –**
+**However,** the reason we require the קרקושי זוזי is **because it seems like a mockery-**
+**שהתינוק עומד וצווח שלא למכור לפי שאביו מלמדו לצווח ואיכא לזות שפתים –**
 **That the child stand** before us **screaming not to sell** the עבד; the child is screaming **because his father is telling him to scream; there will be rumor mongering** that the עבד is not really free if the אפוטרופוס frees him against the wishes of the child –
 **אבל כי מקרקש ליה זוזי לא יחוש לדברי אביו –**
 **However when the עבד is מקרקש ליה זוזי,** the child **will not heed the words of his father** for his is getting his few זוזי.
@@ -2474,8 +2474,8 @@ And according to רבי** (in this aforementioned ברייתא) the עבד **may
 **וגיטא דחירותא נמי לא הוה צריך דכסף גומר בלא שטר¹⁶ –**
 **And** in truth **there is no necessity for a שטר שחרור either, for the** transfer of כסף **completes the** emancipation of the slave **without a שטר** שחרור –
 **דדוקא ביוצא בראשי אברים איכא דמצריך שטר משום דכתיב¹⁷ ישלחנו –**
-**For only by** an עבד who is freed by cutting off his **ראשי אברים, specifically is there an** opinion that a **שטר** שחרור **is necessary, since** the תורה **writes ישלחנו –
-כדאמרינן בפרק קמא דקידושין (דף כד,ב) –**
+**For only by** an עבד who is freed by cutting off his **ראשי אברים, specifically is there an** opinion that a **שטר** שחרור **is necessary, since** the תורה **writes ישלחנו –**
+**כדאמרינן בפרק קמא דקידושין (דף כד,ב) –**
 **As** the גמרא **states in the first פרק of** מסכת **קידושין;** however by פדיון בכסף there is no need for a שטר שחרור –
 **אלא לפי שנעשה על כרחו של אב צריך מדרבנן לגיטא דחירותא שלא יאמר לו עבדי אתה:**
 **However,** the reason we do require a שטר שחרור in this instance is **because** the שחרור **was accomplished against the will of the father,** therefore **מדרבנן there is a necessity for a שטר שחרור, so that** the father **should not say** later **to** this slave, **עבדי אתה.**
@@ -2591,143 +2591,143 @@ footnotes:
 OVERVIEW
 **רבא** taught that **הקדש חמץ ושחרור מפקיעין מידי שעבוד**. See **רש"י** who explains that if a borrower (**לוה**) makes his ox as an **אפותיקי¹** for his creditor, and then the **לוה** was **מקדיש** this ox as a **קרבן,** the **מלוה** cannot collect from this ox anymore, since it is **הקדש** now and does not belong to the **לוה** (or **מלוה**).
 ----------------------------------
-**פירש בקונטרס² דוקא קדושת הגוף³ מפקיע מידי שעבוד אבל קדושת דמים⁴ לא –
-רש"י explained that only קדושת הגוף can revoke any lien, but not קדושת דמים –
-כדמשמע בערכין⁵ (דף כג,ב) ובפרק אף על פי (כתובות דף נט,ב) נמי אמרינן –
-As it seems in מסכת ערכין, and in פרק אע"פ we also say; –
-שאני קונמות⁶ דקדושת הגוף נינהו כדרבא כולי –
-‘קונמות are different, for they are** like **קדושת הגוף,** and **as רבא, etc.** ruled that הקדש וכו' מפקיעין מידי שעבוד’ –
-**משמע⁷ דווקא קדושת הגוף מפקיע מידי שעבוד –
-It seems** (from both גמרות) that **only קדושת הגוף can be מפקיע מידי שעבוד,** but not קדושת דמים.
+**פירש בקונטרס² דוקא קדושת הגוף³ מפקיע מידי שעבוד אבל קדושת דמים⁴ לא –**
+**רש"י explained that only קדושת הגוף can revoke any lien, but not קדושת דמים –**
+**כדמשמע בערכין⁵ (דף כג,ב) ובפרק אף על פי (כתובות דף נט,ב) נמי אמרינן –**
+**As it seems in מסכת ערכין, and in פרק אע"פ we also say; –**
+**שאני קונמות⁶ דקדושת הגוף נינהו כדרבא כולי –**
+**‘קונמות are different, for they are** like **קדושת הגוף,** and **as רבא, etc.** ruled that הקדש וכו' מפקיעין מידי שעבוד’ –
+**משמע⁷ דווקא קדושת הגוף מפקיע מידי שעבוד –**
+**It seems** (from both גמרות) that **only קדושת הגוף can be מפקיע מידי שעבוד,** but not קדושת דמים.
 תוספות asks:
-**וקשה לרבינו תם דאי חשיב ברשותו של לוה כל זמן שלא הגיע הזמן⁸ –
-And the ר"ת has a difficulty; for if** the item he was מקדיש **is considered in the possession of the לוה, as long as the time of payment has not arrived –
-אפילו קדושת דמים נמי תפקיע מיד שעבוד⁹ –
-Even קדושת דמים should also be מפקיע מידי שעבוד –
-ואי לא חשיבי ברשותו אפילו קדושת הגוף נמי לא –
-And if** this indentured item **is not considered** to be **in the possession** of the לוה, **so even if** he was מקדיש it **קדושת הגוף** it should **not** be effective –
-**דכי יקדיש את ביתו כתיב¹⁰ מה ביתו ברשותו אף כל ברשותו –
-For it is written; ‘when he will be מקדיש his house’,** and we expound this to mean, **just as his house is in his possession** and he can be מקדיש it, so **too** one can be מקדיש **also anything which is in his possession**, but not something which is not in his possession.**** Why is there a difference between קדושת דמים and קדושת הגוף?!
+**וקשה לרבינו תם דאי חשיב ברשותו של לוה כל זמן שלא הגיע הזמן⁸ –**
+**And the ר"ת has a difficulty; for if** the item he was מקדיש **is considered in the possession of the לוה, as long as the time of payment has not arrived –**
+**אפילו קדושת דמים נמי תפקיע מיד שעבוד⁹ –**
+**Even קדושת דמים should also be מפקיע מידי שעבוד –**
+**ואי לא חשיבי ברשותו אפילו קדושת הגוף נמי לא –**
+**And if** this indentured item **is not considered** to be **in the possession** of the לוה, **so even if** he was מקדיש it **קדושת הגוף** it should **not** be effective –
+**דכי יקדיש את ביתו כתיב¹⁰ מה ביתו ברשותו אף כל ברשותו –**
+**For it is written; ‘when he will be מקדיש his house’,** and we expound this to mean, **just as his house is in his possession** and he can be מקדיש it, so **too** one can be מקדיש **also anything which is in his possession**, but not something which is not in his possession. Why is there a difference between קדושת דמים and קדושת הגוף?!
 תוספות answers:
-**ואומר רבינו יצחק דרבא לטעמיה דאמר בפרק כל שעה (פסחים דף לא,א) –
-And the ר"י answers, that רבא** (who ruled הקדש מפקיע מידי שעבוד) **follows his view which he stated in פרק כל שעה –
-דבעל חוב מכאן ולהבא הוא גובה¹¹ וחשיב ברשותו –
-That a creditor collects from the present onwards, so** therefore **it is considered ברשות** of the לוה, therefore the לוה can be מקדיש it –
-**ודוקא קדושת הגוף שאין לו פדיון¹² מפקיע מידי שעבוד כגון שור תם למזבח –
-However** **only** if he was**** מקדיש it **a קדושת הגוף, which cannot be redeemed** can this הקדש **be מפקיע מידי שעבוד, for instance an unblemished ox for the מזבח** to be brought as a קרבן –
+**ואומר רבינו יצחק דרבא לטעמיה דאמר בפרק כל שעה (פסחים דף לא,א) –**
+**And the ר"י answers, that רבא** (who ruled הקדש מפקיע מידי שעבוד) **follows his view which he stated in פרק כל שעה –**
+**דבעל חוב מכאן ולהבא הוא גובה¹¹ וחשיב ברשותו –**
+**That a creditor collects from the present onwards, so** therefore **it is considered ברשות** of the לוה, therefore the לוה can be מקדיש it –
+**ודוקא קדושת הגוף שאין לו פדיון¹² מפקיע מידי שעבוד כגון שור תם למזבח –**
+**However only** if he was מקדיש it **a קדושת הגוף, which cannot be redeemed** can this הקדש **be מפקיע מידי שעבוד, for instance an unblemished ox for the מזבח** to be brought as a קרבן –
 **או קונמות דפרק אף על פי¹³ (כתובות דף נט,ב) –**
 **Or קונמות** mentioned **in פרק אע"פ** can also be מפקיע מידי שעבוד –
-**ואצטלא דפרסוה אמיתנא ביבמות בפרק אלמנה (דף סו,ב) –
-And** similarly **the cloak which they spread over the corpse,** which is mentioned **in** מסכת **יבמות in¹⁴ פרק אלמנה –
-דכיון שחל שעה אחת¹⁵ תו לא פקע דלא עדיף שעבוד מנתינת דמים¹⁶ –
-For since** the הקדש **is in effect for one moment, it can no longer be removed, for** the **שעבוד** which is on this הקדש item **is no better than giving money –
-וכן חמץ¹⁷ וכן שחרור¹⁸ –
-And similarly by חמץ and the same by שחרור** that once it is חל, it is מפקיע the שעבוד.
-**ומפרש בירושלמי טעמא משום דלא מצינו עבד משתחרר וחוזר ומשתעבד –
-And in the** תלמוד **ירושלמי he explains** the reason why שחרור is מפקיע מידי שעבוד, **because we never find** a case of an **עבד who is freed that he should be enslaved again –
-והיינו כדפרישית דקדושת הגוף כיון דחיילא תו לא פקע –
-And** this ירושלמי **is like I have explained that once קדושת הגוף takes effect** (the freeing of the slave is like קדושת הגוף [he becomes a ישראל גמור]) **it cannot be removed;** therefore in the three cases of הקדש (קדושת הגוף), חמץ ושחרור it is מפקיע the שעבוד, for שעבוד is not stronger than attempting to buy it back which is impossible by קדושת הגוף, חמץ ושחרור –
-**אבל קדושת דמים לא אלים כח הקדש מכח מקדיש כיון דיש לה פדיון וראויה לפקוע¹⁹ –
-However by קדושת דמים the strength of הקדש** (to be מפקיע the שעבוד) **is not stronger than the strength of the מקדיש, since it can be redeemed, so it is fit** that its קדושה **be undone**
-**כדאשכחן בשדה מקנה כשהקדיש לוקח דחוזרת לבעלים ביובל²⁰ –
-As we find by a purchased field that when the buyer was מקדיש** the field, **it returns to the** original **owner by יובל –**
+**ואצטלא דפרסוה אמיתנא ביבמות בפרק אלמנה (דף סו,ב) –**
+**And** similarly **the cloak which they spread over the corpse,** which is mentioned **in** מסכת **יבמות in¹⁴ פרק אלמנה –**
+**דכיון שחל שעה אחת¹⁵ תו לא פקע דלא עדיף שעבוד מנתינת דמים¹⁶ –**
+**For since** the הקדש **is in effect for one moment, it can no longer be removed, for** the **שעבוד** which is on this הקדש item **is no better than giving money –**
+**וכן חמץ¹⁷ וכן שחרור¹⁸ –**
+**And similarly by חמץ and the same by שחרור** that once it is חל, it is מפקיע the שעבוד.
+**ומפרש בירושלמי טעמא משום דלא מצינו עבד משתחרר וחוזר ומשתעבד –**
+**And in the** תלמוד **ירושלמי he explains** the reason why שחרור is מפקיע מידי שעבוד, **because we never find** a case of an **עבד who is freed that he should be enslaved again –**
+**והיינו כדפרישית דקדושת הגוף כיון דחיילא תו לא פקע –**
+**And** this ירושלמי **is like I have explained that once קדושת הגוף takes effect** (the freeing of the slave is like קדושת הגוף [he becomes a ישראל גמור]) **it cannot be removed;** therefore in the three cases of הקדש (קדושת הגוף), חמץ ושחרור it is מפקיע the שעבוד, for שעבוד is not stronger than attempting to buy it back which is impossible by קדושת הגוף, חמץ ושחרור –
+**אבל קדושת דמים לא אלים כח הקדש מכח מקדיש כיון דיש לה פדיון וראויה לפקוע¹⁹ –**
+**However by קדושת דמים the strength of הקדש** (to be מפקיע the שעבוד) **is not stronger than the strength of the מקדיש, since it can be redeemed, so it is fit** that its קדושה **be undone**
+**כדאשכחן בשדה מקנה כשהקדיש לוקח דחוזרת לבעלים ביובל²⁰ –**
+**As we find by a purchased field that when the buyer was מקדיש** the field, **it returns to the** original **owner by יובל –**
 In summation; the reason רבא maintains הקדש וכו' מפקיעין מידי שיעבוד is because רבא maintains בע"ח מכאן ולהבא הוא גובה, therefore the item המשועבד is ברשות לוה and he can be מקדיש it. If it is a קדושת הגוף than just as he cannot be פודה it with ממון, the שיעבוד cannot be מפקיע the הקדש, however if it is קדושת דמים where the מקדיש can be פודה this הקדש, it cannot be מפקיע the שיעבוד, but rather it is redeemed and collected by the מלוה.
 תוספות anticipates some difficulties:
-**והא דלא חשיב רבא מת כגון ההיא דאצטלא²¹ –
-And the reason רבא did not mention** that a **מת** is מפקיע מידי שעבוד, **for instance that** case of **איצטלא –
-ועבודה זרה כגון שעשה ביתו אפותיקי²² והשתחוה לו דמפקיעין מידי שיעבוד –
-And** (רבא also did not mention) the case of **ע"ז where for instance one made his house for an אפותיקי, and** then the לוה **bowed to it,** which made it אסור בהנאה so that**** the ע"ז is **מפקיע מידי שיעבוד;** the reason רבא does not mention these two cases –
+**והא דלא חשיב רבא מת כגון ההיא דאצטלא²¹ –**
+**And the reason רבא did not mention** that a **מת** is מפקיע מידי שעבוד, **for instance that** case of **איצטלא –**
+**ועבודה זרה כגון שעשה ביתו אפותיקי²² והשתחוה לו דמפקיעין מידי שיעבוד –**
+**And** (רבא also did not mention) the case of **ע"ז where for instance one made his house for an אפותיקי, and** then the לוה **bowed to it,** which made it אסור בהנאה so that the ע"ז is **מפקיע מידי שיעבוד;** the reason רבא does not mention these two cases –
 **משום דהוו בכלל הקדש²³ –**
 **Is because they are included in הקדש** (which רבא mentions) –
 תוספות anticipates an additional difficulty:
-**והא דלא חשיב מכר דעשה שורו אפותיקי²⁴ ומכרו (בבא קמא יא,ב) דאין בעל חוב גובה ממנו –
-And** the reason רבא **did not mention ‘a sale’ (מכר), for** the rule is **if one made his ox for an אפותיקי and then sold it, his creditor cannot collect it** from the buyers as payment –
+**והא דלא חשיב מכר דעשה שורו אפותיקי²⁴ ומכרו (בבא קמא יא,ב) דאין בעל חוב גובה ממנו –**
+**And** the reason רבא **did not mention ‘a sale’ (מכר), for** the rule is **if one made his ox for an אפותיקי and then sold it, his creditor cannot collect it** from the buyers as payment –
 תוספות responds:
-**התם תקנתא דרבנן היא משום פסידא דלקוחות דלית ליה קלא²⁵ –
-There it is** (merely) **an enactment of the רבנן** that he cannot collect from the buyers, **because** they were concerned for **the loss to the buyers, since there is no publicity** that this ox was made an אפותיקי –
+**התם תקנתא דרבנן היא משום פסידא דלקוחות דלית ליה קלא²⁵ –**
+**There it is** (merely) **an enactment of the רבנן** that he cannot collect from the buyers, **because** they were concerned for **the loss to the buyers, since there is no publicity** that this ox was made an אפותיקי –
 תוספות proves that מכר (per se) is not מפקיע מידי שיעבוד:
-**דהא בעשה עבדו אפותיקי ומכרו בעל חוב גובה הימנו (שם) –
-Because when he made his slave for an אפותיקי and sold him, the בע"ח collects** the עבד for his loan –
-**כיון דאית ליה קלא²⁶ ונזהרים הלקוחות –
-Since there is publicity** (when an עבד is made for an אפותיקי), **so the customers are careful** not to buy an עבד who is משעובד, for they know about it.
+**דהא בעשה עבדו אפותיקי ומכרו בעל חוב גובה הימנו (שם) –**
+**Because when he made his slave for an אפותיקי and sold him, the בע"ח collects** the עבד for his loan –
+**כיון דאית ליה קלא²⁶ ונזהרים הלקוחות –**
+**Since there is publicity** (when an עבד is made for an אפותיקי), **so the customers are careful** not to buy an עבד who is משעובד, for they know about it.
 תוספות offers an alternate explanation why רבא mentioned only הקדש חמץ ושחרור:
-**ועוד יש לומר דלא חשיב אלא הנך תלתא שהם משניות או ברייתות²⁷ –
-And additionally one may say, that** רבא **mentioned only these three** (הקדש, חמץ ושחרור) **for they are** stated in **משניות or ברייתות,** as תוספות continues to point out –
-**ודשחרור שמעינן ממתניתין דהכא וחמץ בפרק כל שעה (פסחים דף לא,א) –
-For** the case of **שחרור we derive from our משנה here, and חמץ from פרק כל שעה –
-וקונמות²⁸ בפרק אף על פי (כתובות דף נט:) –
-And (קונמות) [הקדש]** is mentioned **in פרק אע"פ –
-אבל מת ועבודה זרה ומכר דלא שמעינן להו ממשנה או מברייתא לא חשיב –
-However מת and ע"ז and מכר that we do not know of them from a משנה or a ברייתא,** therefore רבא **did not mention** them –
+**ועוד יש לומר דלא חשיב אלא הנך תלתא שהם משניות או ברייתות²⁷ –**
+**And additionally one may say, that** רבא **mentioned only these three** (הקדש, חמץ ושחרור) **for they are** stated in **משניות or ברייתות,** as תוספות continues to point out –
+**ודשחרור שמעינן ממתניתין דהכא וחמץ בפרק כל שעה (פסחים דף לא,א) –**
+**For** the case of **שחרור we derive from our משנה here, and חמץ from פרק כל שעה –**
+**וקונמות²⁸ בפרק אף על פי (כתובות דף נט:) –**
+**And (קונמות) [הקדש]** is mentioned **in פרק אע"פ –**
+**אבל מת ועבודה זרה ומכר דלא שמעינן להו ממשנה או מברייתא לא חשיב –**
+**However מת and ע"ז and מכר that we do not know of them from a משנה or a ברייתא,** therefore רבא **did not mention** them –
 In summation; רבא only mentions הקדש חמץ ושחרור, but not מת וע"ז because they are included in הקדש (and מכר is not really מפקיע, it is only משום פסידא דלקוחות). Alternately רבא only mentioned the cases which are cited in the משניות וברייתות.
 תוספות anticipates a possible difficulty:
-**ובפרק המניח (בבא קמא דף לג,ב) דאמר הקדישו מוקדש משום דרבי אבהו²⁹ אבל קדושה גמורה לא –
-And in פרק המניח where** a ברייתא was cited, saying **if he was מקדיש** a שור תם who was מזיק, **it is הקדש** (only) **on account of ר' אבהו, however** it **does not have a complete קדושה –
-איכא לאוקמי אפילו בראוי למזבח אפילו הכי אין מפקיע מידי שיעבוד דניזק³⁰ –
-We can establish** this הקדש **even** by an ox **which is fit for the מזבח** (so it is קדושת הגוף), but **nevertheless it cannot be מפקיע the שעבוד of the ניזק –
-דכיון דאינו יכול לסלקו בזוזי אפילו לרבי ישמעאל³¹ –
-For since** the מזיק **cannot prevent** the ניזק from taking the שור as payment, by paying him **money, even according to ר"י –
-כדמפרש בפרק המניח³² (שם) מודה רבא דלמפרע הוא גובה³³ –**
+**ובפרק המניח (בבא קמא דף לג,ב) דאמר הקדישו מוקדש משום דרבי אבהו²⁹ אבל קדושה גמורה לא –**
+**And in פרק המניח where** a ברייתא was cited, saying **if he was מקדיש** a שור תם who was מזיק, **it is הקדש** (only) **on account of ר' אבהו, however** it **does not have a complete קדושה –**
+**איכא לאוקמי אפילו בראוי למזבח אפילו הכי אין מפקיע מידי שיעבוד דניזק³⁰ –**
+**We can establish** this הקדש **even** by an ox **which is fit for the מזבח** (so it is קדושת הגוף), but **nevertheless it cannot be מפקיע the שעבוד of the ניזק –**
+**דכיון דאינו יכול לסלקו בזוזי אפילו לרבי ישמעאל³¹ –**
+**For since** the מזיק **cannot prevent** the ניזק from taking the שור as payment, by paying him **money, even according to ר"י –**
+**כדמפרש בפרק המניח³² (שם) מודה רבא דלמפרע הוא גובה³³ –**
 **As it states explicitly in פרק המניח,** therefore even **רבא will agree that למפרע הוא גובה –**
 תוספות asks:
-**ואם תאמר כיון דקונמות³⁴ מפקיעין מידי שיעבוד כהקדש –
-And if you will say; since קונמות are מפקיע מידי שיעבוד like הקדש –
-אם כן כל לוה יפקיע נכסיו מן המלוה שיאסר עליו בקונמות³⁵ –
-So therefore every לוה will be מפקיע his assets from the מלוה by prohibiting** the מלוה from deriving any benefit from them **through a קונם –**
+**ואם תאמר כיון דקונמות³⁴ מפקיעין מידי שיעבוד כהקדש –**
+**And if you will say; since קונמות are מפקיע מידי שיעבוד like הקדש –**
+**אם כן כל לוה יפקיע נכסיו מן המלוה שיאסר עליו בקונמות³⁵ –**
+**So therefore every לוה will be מפקיע his assets from the מלוה by prohibiting** the מלוה from deriving any benefit from them **through a קונם –**
 תוספות answers:
-**ויש לומר דאלמוה רבנן לשיעבודיה דבעל חוב –
-And one can say that the רבנן strengthened the שיעבוד of the מלוה** that it overrides the קונם and he is permitted to collect from these assets –
-**כדאמר בפרק אף על פי³⁶ דאלמוה רבנן לשיעבודא דבעל –
-As** the גמרא **states in פרק אע"פ that the רבנן strengthened the שיעבוד of the husband;** the same applies to a בע"ח **–**
+**ויש לומר דאלמוה רבנן לשיעבודיה דבעל חוב –**
+**And one can say that the רבנן strengthened the שיעבוד of the מלוה** that it overrides the קונם and he is permitted to collect from these assets –
+**כדאמר בפרק אף על פי³⁶ דאלמוה רבנן לשיעבודא דבעל –**
+**As** the גמרא **states in פרק אע"פ that the רבנן strengthened the שיעבוד of the husband;** the same applies to a בע"ח **–**
 תוספות proves that 'אלמוה רבנן לשיעבודיה דבעל', is not restricted only to the בעל, but it applies to others as well:
-**דעל כרחיך לאו דווקא דבעל דהא בריש המדיר (כתובות דף ע,א) –
-For perforce you must say that it is not only specifically regarding the בעל** that we say אלמוה רבנן לשיעבודא, **for in the beginning of** פרק **המדיר –
-פריך³⁷ וכיון דמשעבד לה כל כמיניה דמפקיע ליה לשיעבודה –**
+**דעל כרחיך לאו דווקא דבעל דהא בריש המדיר (כתובות דף ע,א) –**
+**For perforce you must say that it is not only specifically regarding the בעל** that we say אלמוה רבנן לשיעבודא, **for in the beginning of** פרק **המדיר –**
+**פריך³⁷ וכיון דמשעבד לה כל כמיניה דמפקיע ליה לשיעבודה –**
 The גמרא **asks; ‘but since he is indentured to her, how can he be מפקיע her שיעבוד’?!**
-**אלמא דאלמוה נמי לשיעבודה דאשה –
-It is evident that** the רבנן **were also מאלים the שיעבוד of the wife,** and so too we will say that אלמוה לשיעבודא דבע"ח so קונמות will not be effective.
+**אלמא דאלמוה נמי לשיעבודה דאשה –**
+**It is evident that** the רבנן **were also מאלים the שיעבוד of the wife,** and so too we will say that אלמוה לשיעבודא דבע"ח so קונמות will not be effective.
 תוספות anticipates a difficulty:
-**והא דאמרינן בפרק אלמנה³⁸ (יבמות דף סו,ב) דקנייה מיתנא ומפקע ליה לשעבודה דאשה³⁹ –
-And this which רבא ruled in פרק אלמנה that the corpse acquired** the garment **and removed the שיעבוד of the wife –**
+**והא דאמרינן בפרק אלמנה³⁸ (יבמות דף סו,ב) דקנייה מיתנא ומפקע ליה לשעבודה דאשה³⁹ –**
+**And this which רבא ruled in פרק אלמנה that the corpse acquired** the garment **and removed the שיעבוד of the wife –**
 תוספות responds:
-**יש לחלק דלא אמרינן אלמוה אלא בקונמות דלא מיתסרי אלא אבעל חוב –
-One can differentiate** between the two cases, **for we do not say 'אלמוה' only by קונמות where the prohibition** of deriving **benefit is only on the מלוה –
-דאילו לדידיה שרי כיון דאין מתכוין אלא להפקיע שיעבודא –
-However regarding himself** (the לוה) **it is permitted** for him to derive benefit, **since his only intent** with the קונם **is to remove the שיעובד;** therefore the רבנן nullified it –
-**אבל היכא דמיתסר אכולי עלמא כגון מיתנא והקדש דקדושת הגוף לא אלמוה לשיעבודיה –
-However where** through the הקדש, etc. **it became forbidden for everyone, like for instance** in the case of **the corpse or a הקדש of קדושת הגוף,** the רבנן **were not אלמוה לשיעבודיה** and the הקדש ואיסור is מפקיע מידי שיעבוד.
+**יש לחלק דלא אמרינן אלמוה אלא בקונמות דלא מיתסרי אלא אבעל חוב –**
+**One can differentiate** between the two cases, **for we do not say 'אלמוה' only by קונמות where the prohibition** of deriving **benefit is only on the מלוה –**
+**דאילו לדידיה שרי כיון דאין מתכוין אלא להפקיע שיעבודא –**
+**However regarding himself** (the לוה) **it is permitted** for him to derive benefit, **since his only intent** with the קונם **is to remove the שיעובד;** therefore the רבנן nullified it –
+**אבל היכא דמיתסר אכולי עלמא כגון מיתנא והקדש דקדושת הגוף לא אלמוה לשיעבודיה –**
+**However where** through the הקדש, etc. **it became forbidden for everyone, like for instance** in the case of **the corpse or a הקדש of קדושת הגוף,** the רבנן **were not אלמוה לשיעבודיה** and the הקדש ואיסור is מפקיע מידי שיעבוד.
 In summation; The rule of הקדש מפקיע מידי שיעבוד does not allow the לוה to be אוסר his assets on the מלוה (only), for אלמוה רבנן שיעבודא דבע"ח that it supersedes even קונמות (קדושת הגוף). However if the איסור is on everyone including the אוסר then הקדש מפקיע מידי שיעבוד.
 תוספות asks:
-**ואם תאמר ולאביי דאמר בפרק כל שעה (פסחים דף לא,א) דלמפרע הוא גובה⁴⁰ –
-And if you will say; but according to אביי who maintains in פרק כל שעה** that a בע"ח is **למפרע הוא גובה –
-היכי משני למתניתין⁴¹ דהכא דכדרבא⁴² לא מצי לשנויי –
-How can he explain our משנה here; for he cannot answer it according to רבא –
-דאביי לית ליה דמפקיע מידי שעבוד כיון דסבר דלמפרע הוא גובה⁴³ –
-Since אביי will not maintain** that הקדש חמץ) ושחרור) **are מפקיע מידי שיעבוד, because** אביי **maintains למפרע הוא גובה –
-וכעולא נמי לא מצי לשנויי דקאמר שורת הדין אין העבד חייב כלום במצות⁴⁴ –
-And** אביי **cannot also answer like עולא who explains** the words **שורת הדין אין העבד חייב כלום** to mean that he is not **obligated in מצות –
-ולאביי דאמר למפרע הוא גובה אמרינן דשפיר אקדיש ושפיר זבין⁴⁵ –
-For according to אביי who maintains למפרע הוא גובה, we say the** מלוה **was rightfully מקדיש** the עבד **and he rightfully sold** the עבד –
-**ואפילו העבד שוה יותר מן החוב לכל הפחות חלקו משוחרר –
-And even if the עבד is worth more than the loan,** nevertheless **at least his part** (the amount owed to him [in the עבד) **is freed.**
+**ואם תאמר ולאביי דאמר בפרק כל שעה (פסחים דף לא,א) דלמפרע הוא גובה⁴⁰ –**
+**And if you will say; but according to אביי who maintains in פרק כל שעה** that a בע"ח is **למפרע הוא גובה –**
+**היכי משני למתניתין⁴¹ דהכא דכדרבא⁴² לא מצי לשנויי –**
+**How can he explain our משנה here; for he cannot answer it according to רבא –**
+**דאביי לית ליה דמפקיע מידי שעבוד כיון דסבר דלמפרע הוא גובה⁴³ –**
+**Since אביי will not maintain** that הקדש חמץ) ושחרור) **are מפקיע מידי שיעבוד, because** אביי **maintains למפרע הוא גובה –**
+**וכעולא נמי לא מצי לשנויי דקאמר שורת הדין אין העבד חייב כלום במצות⁴⁴ –**
+**And** אביי **cannot also answer like עולא who explains** the words **שורת הדין אין העבד חייב כלום** to mean that he is not **obligated in מצות –**
+**ולאביי דאמר למפרע הוא גובה אמרינן דשפיר אקדיש ושפיר זבין⁴⁵ –**
+**For according to אביי who maintains למפרע הוא גובה, we say the** מלוה **was rightfully מקדיש** the עבד **and he rightfully sold** the עבד –
+**ואפילו העבד שוה יותר מן החוב לכל הפחות חלקו משוחרר –**
+**And even if the עבד is worth more than the loan,** nevertheless **at least his part** (the amount owed to him [in the עבד) **is freed.**
 תוספות answers:
-**ויש לומר דאביי מפרש כעולא וכגון דרוצה הלוה לסלקו בזוזי⁴⁶ –
-And one can say that אביי will explain** the משנה **like עולא** and the reason the עבד is not (freed and therefore not) מחוייב במצות **is where for instance the לוה wants to remove** the שיעבוד from the עבד **by paying money** to the מלוה,⁴⁷ in which case the entire concept of למפרע הוא גובה is moot since he is never receiving the עבד.
+**ויש לומר דאביי מפרש כעולא וכגון דרוצה הלוה לסלקו בזוזי⁴⁶ –**
+**And one can say that אביי will explain** the משנה **like עולא** and the reason the עבד is not (freed and therefore not) מחוייב במצות **is where for instance the לוה wants to remove** the שיעבוד from the עבד **by paying money** to the מלוה,⁴⁷ in which case the entire concept of למפרע הוא גובה is moot since he is never receiving the עבד.
 תוספות asks:
-**ואם תאמר ואצטלא דפרסוה אמיתנא⁴⁸ אמאי קנייה מיתנא הא אין יכולין לסלקה בזוזי –
-And if you will say; and regarding the garment** which the heirs **placed on the corpse, why does the corpse acquire it** (and make it אסור בהנאה), **since** the heirs **cannot remove her** from receiving this איצטלא **by** paying her off **with money –
-דהדין עמה⁴⁹ אם כן מודה רבא התם דלמפרע הוא גובה –
-For the law is on her** side, **so therefore רבא will agree in that** case **that למפרע הוא גובה** (she collects the איצטלא retroactively). תוספות explains why רבא will agree that in this case the woman is גובה the איצטלא למפרע –
-**דבפרק כל שעה (שם דף לא,א) מפרש טעמא דרבא –
-For in פרק כל שעה** the גמרא **explains the reason** why **רבא** maintains מכאן ולהבא הוא גובה –
-**כיון דאילו הוה ליה זוזי הוה מסליק ליה בזוזי אשתכח דהשתא הוא דקא קני⁵⁰ –
-That since if the** לוה **would have had money** to pay off the loan **he could have removed** the מלוה from the שיעבוד **by** paying him **money, so it turns out that** the מלוה **acquires** the שיעבוד **now** when he collects it but he had no right to it before –
+**ואם תאמר ואצטלא דפרסוה אמיתנא⁴⁸ אמאי קנייה מיתנא הא אין יכולין לסלקה בזוזי –**
+**And if you will say; and regarding the garment** which the heirs **placed on the corpse, why does the corpse acquire it** (and make it אסור בהנאה), **since** the heirs **cannot remove her** from receiving this איצטלא **by** paying her off **with money –**
+**דהדין עמה⁴⁹ אם כן מודה רבא התם דלמפרע הוא גובה –**
+**For the law is on her** side, **so therefore רבא will agree in that** case **that למפרע הוא גובה** (she collects the איצטלא retroactively). תוספות explains why רבא will agree that in this case the woman is גובה the איצטלא למפרע –
+**דבפרק כל שעה (שם דף לא,א) מפרש טעמא דרבא –**
+**For in פרק כל שעה** the גמרא **explains the reason** why **רבא** maintains מכאן ולהבא הוא גובה –
+**כיון דאילו הוה ליה זוזי הוה מסליק ליה בזוזי אשתכח דהשתא הוא דקא קני⁵⁰ –**
+**That since if the** לוה **would have had money** to pay off the loan **he could have removed** the מלוה from the שיעבוד **by** paying him **money, so it turns out that** the מלוה **acquires** the שיעבוד **now** when he collects it but he had no right to it before –
 תוספות answers:
-**ויש לומר דמכל מקום כיון דמשתמשין באצטלא לעשות בו כל חפצם⁵¹ –
-And one can say that nevertheless since they are using the איצטלא to do with it as they please –
-ואם מכרוה לא טרפה מלקוחות⁵² ומסלקו לה בזוזי אמרינן מכאן ולהבא הוא גובה:**
-**And** additionally **if they sold** the איצטלא, **she cannot reclaim it from the buyers, and** they can **remove her** from the claim **with money,** therefore **we consider it** to be a case of **מכאן ולהבא הוא גובה,** and הקדש וכו' can be מפקיע the שיעבוד.**
-Summary**
+**ויש לומר דמכל מקום כיון דמשתמשין באצטלא לעשות בו כל חפצם⁵¹ –**
+**And one can say that nevertheless since they are using the איצטלא to do with it as they please –**
+**ואם מכרוה לא טרפה מלקוחות⁵² ומסלקו לה בזוזי אמרינן מכאן ולהבא הוא גובה:**
+**And** additionally **if they sold** the איצטלא, **she cannot reclaim it from the buyers, and** they can **remove her** from the claim **with money,** therefore **we consider it** to be a case of **מכאן ולהבא הוא גובה,** and הקדש וכו' can be מפקיע the שיעבוד.
+**Summary**
 The rule of הקדש וכו' מפקיע מידי שיעבוד is dependent on בע"ח מכאן ולהבא הוא גובה; however whenever we say למפרע הוא גובה (where the לוה cannot be מסלק בזוזי), הקדש will not be מפקיע.
 **Thinking it over**
 1. תוספות writes the reason רבא does not mention מת וע"ז is because they are included in הקדש.⁵³ Seemingly the same should apply to חמץ, so why does רבא mention חמץ, but not מת וע"ז?!⁵⁴
@@ -2811,17 +2811,17 @@ footnotes:
 OVERVIEW
 רב explained the משנה that the לוה freed the slave (who was an אפותיקי for the מלוה), so even though the עבד is no longer indentured to the מלוה, nevertheless we force the מלוה to free the עבד and (according to the ת"ק) the עבד writes a promissory note to the מלוה for his value (since the לוה freed him and the מלוה lost his payment). However רשב"ג maintains that it is the לוה who writes the note to the מלוה. The גמרא explained that רשב"ג maintains that מזיק שעבודו של חברו is חייב and the ת"ק holds he is פטור. Our תוספות clarifies our case.
 -----------------------------------
-**וכגון דאמר ליה אין לך פרעון אלא מזה¹ דלא גבי משאר נכסים –
-And for instance that the** לוה **told the** מלוה**** regarding the אפותיקי of the עבד**, ‘you will receive no other payment except from this** עבד',**** in which case the מלוה **cannot collect his debt from the other assets** of the לוה –
-**דאי לאו הכי אמאי פטור² הרי עדיין חייב לו חובו –
-For if** we are **not** discussing an אפותיקי מפורש, **why** does it say that he is **פטור, since he still owes him his debt –**
+**וכגון דאמר ליה אין לך פרעון אלא מזה¹ דלא גבי משאר נכסים –**
+**And for instance that the** לוה **told the** מלוה regarding the אפותיקי of the עבד**, ‘you will receive no other payment except from this** עבד', in which case the מלוה **cannot collect his debt from the other assets** of the לוה –
+**דאי לאו הכי אמאי פטור² הרי עדיין חייב לו חובו –**
+**For if** we are **not** discussing an אפותיקי מפורש, **why** does it say that he is **פטור, since he still owes him his debt –**
 תוספות anticipates a difficulty:
-**והא דלא מוקי פלוגתייהו בדינא דגרמי³ –
-And** the reason the גמרא **did not establish** that **the argument** (between the ת"ק and רשב"ג) is regarding **the rule of גרמי –**
+**והא דלא מוקי פלוגתייהו בדינא דגרמי³ –**
+**And** the reason the גמרא **did not establish** that **the argument** (between the ת"ק and רשב"ג) is regarding **the rule of גרמי –**
 תוספות replies:
-**משום דאפילו מאן דפטר בדינא דגרמי אפשר דמחייב במזיק שעבוד חברו⁴ –
-Because even according to the one who exempts** from paying **in a case of גרמי, it is possible that he will hold him liable where he is מזיק שיעבוד חברו –
-כדמוכח בפרק המניח⁵ (בבא קמא דף לג,ב) :**
+**משום דאפילו מאן דפטר בדינא דגרמי אפשר דמחייב במזיק שעבוד חברו⁴ –**
+**Because even according to the one who exempts** from paying **in a case of גרמי, it is possible that he will hold him liable where he is מזיק שיעבוד חברו –**
+**כדמוכח בפרק המניח⁵ (בבא קמא דף לג,ב) :**
 **As is evident in פרק המניח.**
 
 SUMMARY
@@ -2829,7 +2829,7 @@ The case here is by an **אפותיקי מפורש**, in which there may be more
 
 THINKING IT OVER
 1. **תוספות** proves that we are discussing an **אפותיקי מפורש** for otherwise why is he **פטור**.⁶ Seemingly we can prove that it is an **אפותיקי מפורש,** for if it were an **אפותיקי סתם** (where the **מלוה** can collect from the other assets, why does **רשב"ג** require that the **לוה** (the **משחרר**) should write a **שטר**, when there is the **שטר** already that he owes him the money⁷ and the **עבד** is an **אפותיקי סתם**?⁸
-2. What would be the advantage of establishing the **מחלוקת** regarding **גרמי**,⁹ as opposed to having the **מחלוקת** regarding **מזיק שעבוד חברו**?****
+2. What would be the advantage of establishing the **מחלוקת** regarding **גרמי**,⁹ as opposed to having the **מחלוקת** regarding **מזיק שעבוד חברו**?
 
 footnotes:
 ¹ This is referred to as an אפותיקי מפורש. In such an אפותיקי, the מלוה can only collect from the אפותיקי, but not from any other assets of the לוה. See (however) רש"י in the משנה (מ,ב) who writes; אפותיקי. אם לא אפרע לך חובך ממקום אחר הרי זה לפניך לגבותה; which would indicate that it is an אפותיקי סתם (where he can collect from other assets as well), not an אפותיקי מפורש.
@@ -2859,13 +2859,13 @@ footnotes:
 OVERVIEW
 עולא explained our משנה that the מלוה (רבו שני) freed the slave and (after רבו ראשון is משחרר the עבד) the עבד (according to the ת"ק) writes a note of debt to the לוה for his value which exceeds the loan.¹ However רשב"ג maintains that the משחרר (the מלוה) writes the note (not the עבד) for the excess amount. The גמרא explained that the ת"ק maintains היזק שאינו ניכר לא שמיה היזק therefore the משחרר is not liable, however רשב"ג maintains שמיה היזק and therefore the משחרר is liable. תוספות clarifies various levels in היזק שאינו ניכר.
 ------------------------------
-**לרב² דמוקי לה בשחררו רבו ראשון חשיב שפיר היזק ניכר³ –
-According to רב who establishes** the משנה **where the first master** (the לוה) **freed him, it is definitely considered a היזק ניכר,** so all (ת"ק ורשב"ג) would agree that the משחרר (and not the עבד) writes the שטר על דמיו to the מלוה –
-**אבל שחרור דרבו שני דלא הוי אלא מדרבנן⁴ חשיב היזק שאינו ניכר –
-However the שחרור of רבו שני** (the מלוה), **which is** effective **only מדרבנן, is considered a היזק שאינו ניכר.**
-**וצריך לומר דהאי היזק שאינו ניכר חשיב ניכר טפי מההוא דפרק הניזקין⁵ (לקמן דף נג,ב) –
-And it will be necessary to say that this היזק שאינו ניכר** (by freeing the slave) **is considered more ניכר** (and therefore more liable for payment) **than those** cases of**** היזק שאינו ניכר **in פרק הניזקין –
-דהתם קיימא לן דלא שמיה היזק והכא קיימא לן כרבן שמעון בן גמליאל דמשנתנו דשמיה היזק:**
+**לרב² דמוקי לה בשחררו רבו ראשון חשיב שפיר היזק ניכר³ –**
+**According to רב who establishes** the משנה **where the first master** (the לוה) **freed him, it is definitely considered a היזק ניכר,** so all (ת"ק ורשב"ג) would agree that the משחרר (and not the עבד) writes the שטר על דמיו to the מלוה –
+**אבל שחרור דרבו שני דלא הוי אלא מדרבנן⁴ חשיב היזק שאינו ניכר –**
+**However the שחרור of רבו שני** (the מלוה), **which is** effective **only מדרבנן, is considered a היזק שאינו ניכר.**
+**וצריך לומר דהאי היזק שאינו ניכר חשיב ניכר טפי מההוא דפרק הניזקין⁵ (לקמן דף נג,ב) –**
+**And it will be necessary to say that this היזק שאינו ניכר** (by freeing the slave) **is considered more ניכר** (and therefore more liable for payment) **than those** cases of היזק שאינו ניכר **in פרק הניזקין –**
+**דהתם קיימא לן דלא שמיה היזק והכא קיימא לן כרבן שמעון בן גמליאל דמשנתנו דשמיה היזק:**
 **For there** in פרק הניזקין **we rule that** היזק שאינו ניכר **לא שמיה היזק, and here** (by עבד) **we follow רשב"ג of our משנה that שמיה היזק;** therefore we must conclude thar our case is more of a היזק ניכר than those cases.⁶
 
 SUMMARY
@@ -2874,7 +2874,7 @@ A שחרור which is חל מה"ת is considered a היזק ניכר (as opposed
 THINKING IT OVER
 1. Why is it that if the שחרור is חל מה"ת it is a היזק ניכר,⁷ but if it is only מדרבנן it is considered a היזק שאינו ניכר?
 2. תוספות states that in our case of עבד the היזק is more ניכר than in the cases of המטמא והמדמע והמנסך.⁸ How is it so?
-3.**** . תוספות states that in our case of עבד, the היזק is more ניכר than in the cases of המטמא והמדמע והמנסך. Why then does תוספות need to explain that according to רב it is a היזק ניכר since it is מה"ת as opposed to מדרבנן, perhaps רב maintains that this היזק שאינו ניכר by עבד is considered more ניכר and therefore the חכמים will agree that he is חייב.⁹
+3. . תוספות states that in our case of עבד, the היזק is more ניכר than in the cases of המטמא והמדמע והמנסך. Why then does תוספות need to explain that according to רב it is a היזק ניכר since it is מה"ת as opposed to מדרבנן, perhaps רב maintains that this היזק שאינו ניכר by עבד is considered more ניכר and therefore the חכמים will agree that he is חייב.⁹
 
 footnotes:
 ¹ If the loan was for 200 and the עבד is worth 300, the עבד writes a note that he owes the לוה 100. See רש"י ד"ה על.
@@ -2931,52 +2931,52 @@ footnotes:
 OVERVIEW
 רשב"ג ruled in the ברייתא that a woman collects her כתובה from the אפותיקי (even if the husband sold it). רש"י and תוספות qualify this ruling.
 ------------------------------------
-**פירש בקונטרס¹ דווקא הטילה אחריות על שדה זו ועל מנת כן ניסת –
-רש"י explained** that this rule is **specifically if she placed the responsibility** for her כתובה **on this field** (the אפותיקי) **and she married him with this stipulation –
-ולא שיהיו כל נכסיו אחראין לה ולא תדע על איזה לחזור מי קנה ראשון ומי אחרון² –
-And** she did **not** want **that all his assets should be responsible for her** כתובה, **for then she will not know who bought first and who** bought **last –
-ותצטרך לדון עם כל אחד ואחד –
-So she will need to litigate with each one.** This concludes פרש"י **–
-ונראה³ דאם מכר מכרו בטל לגמרי דאפילו בעל עצמו שמכר יכול לחזור ולבטל המכירה⁴ –
-And it is the view** of תוספות **that if** the husband **sold** the אפותיקי, **the sale is completely nullified, so that even the husband himself who sold the** אפותיקי **can go back and nullify the sale** (even while they are still married and no כתובה payment is due) –
-**דהכי אמרינן ביבמות⁵ בפרק אלמנה (דף סו,ב) גבי מכנסת שום⁶ לבעלה –
-For this is** what the ברייתא **states in** מסכת **יבמות regarding** a woman **who brought in assessed** items **to her husband –
-דתניא מכרו שניהם לפרנסה⁷ זה היה מעשה לפני רבן שמעון בן גמליאל –
-For** the ברייתא **taught, if both** (the husband or the wife) **sold** the שום **for their sustenance; this incident was** brought **before רשב"ג –
-ואמר הבעל מוציא מיד הלקוחות ופירש שם בקונטרס⁸ מכרו שניהם או זה או זה –
-And he ruled that the husband can take back** the שום **from the possession of the buyers; and רש"י explained there** that when the ברייתא states, **'מכרו שניהם',** it meant **either** the husband **or** the wife (but not both of them), and רש"י explains⁹ –
-**דאם מכר הבעל האשה מוציאה ואם מכרה האשה הבעל מוציא –
-That if the husband sold** the שום, **the woman can extract it** from the לקוחות (if he dies or divorces her), **and if the woman sold it the husband can extract it** from the לקוחות (if she dies). This concludes פרש"י. According to רש"י if the husband sold it, the sale is valid unless the wife dies so the husband can be מוציא מיד הלקוחות (and the wife can certainly be מוציא if the husband die or divorces her)¹⁰ –
+**פירש בקונטרס¹ דווקא הטילה אחריות על שדה זו ועל מנת כן ניסת –**
+**רש"י explained** that this rule is **specifically if she placed the responsibility** for her כתובה **on this field** (the אפותיקי) **and she married him with this stipulation –**
+**ולא שיהיו כל נכסיו אחראין לה ולא תדע על איזה לחזור מי קנה ראשון ומי אחרון² –**
+**And** she did **not** want **that all his assets should be responsible for her** כתובה, **for then she will not know who bought first and who** bought **last –**
+**ותצטרך לדון עם כל אחד ואחד –**
+**So she will need to litigate with each one.** This concludes פרש"י **–**
+**ונראה³ דאם מכר מכרו בטל לגמרי דאפילו בעל עצמו שמכר יכול לחזור ולבטל המכירה⁴ –**
+**And it is the view** of תוספות **that if** the husband **sold** the אפותיקי, **the sale is completely nullified, so that even the husband himself who sold the** אפותיקי **can go back and nullify the sale** (even while they are still married and no כתובה payment is due) –
+**דהכי אמרינן ביבמות⁵ בפרק אלמנה (דף סו,ב) גבי מכנסת שום⁶ לבעלה –**
+**For this is** what the ברייתא **states in** מסכת **יבמות regarding** a woman **who brought in assessed** items **to her husband –**
+**דתניא מכרו שניהם לפרנסה⁷ זה היה מעשה לפני רבן שמעון בן גמליאל –**
+**For** the ברייתא **taught, if both** (the husband or the wife) **sold** the שום **for their sustenance; this incident was** brought **before רשב"ג –**
+**ואמר הבעל מוציא מיד הלקוחות ופירש שם בקונטרס⁸ מכרו שניהם או זה או זה –**
+**And he ruled that the husband can take back** the שום **from the possession of the buyers; and רש"י explained there** that when the ברייתא states, **'מכרו שניהם',** it meant **either** the husband **or** the wife (but not both of them), and רש"י explains⁹ –
+**דאם מכר הבעל האשה מוציאה ואם מכרה האשה הבעל מוציא –**
+**That if the husband sold** the שום, **the woman can extract it** from the לקוחות (if he dies or divorces her), **and if the woman sold it the husband can extract it** from the לקוחות (if she dies). This concludes פרש"י. According to רש"י if the husband sold it, the sale is valid unless the wife dies so the husband can be מוציא מיד הלקוחות (and the wife can certainly be מוציא if the husband die or divorces her)¹⁰ –
 תוספות disagrees with פרש"י:
-**ורבינו תם¹¹ פירש דאפילו אם מוכר הבעל הוא עצמו מוציא –
-And the ר"ת explained that even if the husband sold** the שום, the husband **himself can be מוציא** from the לקוחות –
-**דתקון רבנן שלא יתקיים המקח כלל ובטל לאלתר שלא תטרח האשה לטרוף מהם¹² –
-For the רבנן instituted that sale should not take effect at all, and it is nullified immediately so that the woman should not need to bother to collect it from them** for her כתובה –
-**דרבן שמעון בן גמליאל לטעמיה דאמר הכא שאין דרכה של אשה לחזר אחר בתי דינים –
-For רשב"ג** in that ברייתא **follows the reasoning which he states here** (in our גמרא) **‘that it is not the manner of a woman to go searching for courts’** to litigate for her כתובה –
-**ולא דמי לשאר נכסים של בעל שהמקח קיים עד שתבא האשה ותטרוף –
-And** the case of שום (or אפותיקי) **is not similar to other assets of the husband where the sale is valid until the woman comes to collect** her כתובה –
-**דהתם אין כתובתה מיוחדת עליהן יותר משאר נכסים ואי איכא בני חרי לא גביא ממשעבדי –
-For in those** cases the liability **of** paying her כתובה **is not specifically designated on these s**old properties **more than on the other properties, so** therefore **if there are unsold properties** (בני חרי) which the estate still has, she **cannot collect from the sold** properties (משעבדי) –
-**אבל הכא אפילו איכא בני חרי יכולה היא לומר לא שקילנא אלא הני שנתייחדו לי –
-However here** by an אפותיקי/שום, **even if there are בני חורי,** the wife **can say, ‘I am not taking** the בני חרי, **but** I rather take **from those** properties **which were designated for me** as payment for my כתובה’ –
-**על כן הפקיעו חכמים כח המוכר לאלתר שלא תהא צריכה לחזר אחר בתי דינין –
-Therefore** since the wife can collect the אפותיקי משועבד even if there are בנ"ח, **the חכמים invalidated the power of the seller** (the husband) **immediately** (at the point of sale that it does not take effect) **so that she will not need to search for בתי דינין –
-וכן מוכח בירושלמי** (יבמות פ"ז ה"א) **דפליג רבי יוחנן ורבי אלעזר בנכסי צאן ברזל¹³ –
-And so it is evident in** תלמוד **ירושלמי where ר"י ור"א argue regarding צאן ברזל** slaves **–
-רבי יוחנן אמר מכרו אינן מכורין –**
+**ורבינו תם¹¹ פירש דאפילו אם מוכר הבעל הוא עצמו מוציא –**
+**And the ר"ת explained that even if the husband sold** the שום, the husband **himself can be מוציא** from the לקוחות –
+**דתקון רבנן שלא יתקיים המקח כלל ובטל לאלתר שלא תטרח האשה לטרוף מהם¹² –**
+**For the רבנן instituted that sale should not take effect at all, and it is nullified immediately so that the woman should not need to bother to collect it from them** for her כתובה –
+**דרבן שמעון בן גמליאל לטעמיה דאמר הכא שאין דרכה של אשה לחזר אחר בתי דינים –**
+**For רשב"ג** in that ברייתא **follows the reasoning which he states here** (in our גמרא) **‘that it is not the manner of a woman to go searching for courts’** to litigate for her כתובה –
+**ולא דמי לשאר נכסים של בעל שהמקח קיים עד שתבא האשה ותטרוף –**
+**And** the case of שום (or אפותיקי) **is not similar to other assets of the husband where the sale is valid until the woman comes to collect** her כתובה –
+**דהתם אין כתובתה מיוחדת עליהן יותר משאר נכסים ואי איכא בני חרי לא גביא ממשעבדי –**
+**For in those** cases the liability **of** paying her כתובה **is not specifically designated on these s**old properties **more than on the other properties, so** therefore **if there are unsold properties** (בני חרי) which the estate still has, she **cannot collect from the sold** properties (משעבדי) –
+**אבל הכא אפילו איכא בני חרי יכולה היא לומר לא שקילנא אלא הני שנתייחדו לי –**
+**However here** by an אפותיקי/שום, **even if there are בני חורי,** the wife **can say, ‘I am not taking** the בני חרי, **but** I rather take **from those** properties **which were designated for me** as payment for my כתובה’ –
+**על כן הפקיעו חכמים כח המוכר לאלתר שלא תהא צריכה לחזר אחר בתי דינין –**
+**Therefore** since the wife can collect the אפותיקי משועבד even if there are בנ"ח, **the חכמים invalidated the power of the seller** (the husband) **immediately** (at the point of sale that it does not take effect) **so that she will not need to search for בתי דינין –**
+**וכן מוכח בירושלמי** (יבמות פ"ז ה"א) **דפליג רבי יוחנן ורבי אלעזר בנכסי צאן ברזל¹³ –**
+**And so it is evident in** תלמוד **ירושלמי where ר"י ור"א argue regarding צאן ברזל** slaves **–**
+**רבי יוחנן אמר מכרו אינן מכורין –**
 **ר"י said if he sold the** עבדי צאן ברזל**, they are not sold** (the sale is invalid) –
-**אמר ליה רבי אלעזר אוכלין בתרומה מכחו¹⁴ ואת אמרת אינן מכורין –
-ר"א said to** ר"י; these עבדי צאן ברזל **are eating תרומה on account of** the master (the husband), **and you say they are not sold!**
-**והדר קאמר במאי פליגון במכרן לעולם או במכרן לשעה¹⁵ –
-And then** the ירושלמי **asks in which** case **are they arguing; when the** עבדים were **sold permanently or** when **they were sold temporarily –
-ומסיק דאתיא דרבי אלעזר כרבנן דאמרי הכא גובין משאר נכסים –
-And** the ירושלמי **concludes that ר"א agrees with the רבנן who rule here that** the woman **collects from the other assets** (not from the אפותיקי), meaning that it is a valid sale –
+**אמר ליה רבי אלעזר אוכלין בתרומה מכחו¹⁴ ואת אמרת אינן מכורין –**
+**ר"א said to** ר"י; these עבדי צאן ברזל **are eating תרומה on account of** the master (the husband), **and you say they are not sold!**
+**והדר קאמר במאי פליגון במכרן לעולם או במכרן לשעה¹⁵ –**
+**And then** the ירושלמי **asks in which** case **are they arguing; when the** עבדים were **sold permanently or** when **they were sold temporarily –**
+**ומסיק דאתיא דרבי אלעזר כרבנן דאמרי הכא גובין משאר נכסים –**
+**And** the ירושלמי **concludes that ר"א agrees with the רבנן who rule here that** the woman **collects from the other assets** (not from the אפותיקי), meaning that it is a valid sale –
 **ורבי יוחנן כרבן שמען בן גמליאל –**
 **And ר"י** agrees **with רשב"ג** that she collects from the אפותיקי, for the sale is invalid –
 **הוי¹⁶ כשמכרן לשעה אינון קיימין אבל מכרן לעולם דברי הכל אינן קיימין –**
-The ירושלמי concludes; **that is when they were sold temporarily,** that is when there is the מחלוקת between ר"י ור"א, and ר"א maintains that **it is a valid** sale, **however if he sold them permanently all agree** that the sale **is not valid¹⁷ –
-ומתיישב בהך פירוש הקונטרס¹⁸ דהאשה שנפלו (כתובות דף פא,א) :**
+The ירושלמי concludes; **that is when they were sold temporarily,** that is when there is the מחלוקת between ר"י ור"א, and ר"א maintains that **it is a valid** sale, **however if he sold them permanently all agree** that the sale **is not valid¹⁷ –**
+**ומתיישב בהך פירוש הקונטרס¹⁸ דהאשה שנפלו (כתובות דף פא,א) :**
 **And with this** interpretation, **sרש"י explanation in** פרק **האשה שנפלו will be understood.**
 
 SUMMARY
@@ -3024,109 +3024,109 @@ footnotes:
 OVERVIEW
 The משנה taught regarding an עבד כנעני who is half free and half slave, that he cannot marry neither a שפחה כנענית, nor a בת ישראל, so therefore in order from him to be מקיים the מצוה of פריה ורביה we force the master to free him, so he can marry a בת חורין. Our תוספות discusses various other options that would seemingly enable this עבד to be מקיים the מצוה of פריה ורביה (and rejects them all).
 -------------------------------
-**ואם תאמר אפילו יכול לישא שפחה הא אינו מקיים בכך פריה ורביה –
-And if you will say; even if** the חצי עבד וחצי בן חורין **could marry a שפחה, but he still would not fulfill** the מצוה of **פו"ר** with any children he will have with her –
-**כדמוכח בפרק הבא על יבמתו (יבמות סב,א) גבי היו לו בנים קודם שנתגייר ונתגייר¹ –
-As is evident in פרק הבא על יבמתו regarding** the issue of one **who had children before he converted and then he was מתגייר,** whether he was מקיים פו"ר with those children –
-**דאמר הכל מודין בעבד שאין לו חייס² –
-Where** רב **stated; ‘all agree regarding an עבד that he has no lineage’ –**
+**ואם תאמר אפילו יכול לישא שפחה הא אינו מקיים בכך פריה ורביה –**
+**And if you will say; even if** the חצי עבד וחצי בן חורין **could marry a שפחה, but he still would not fulfill** the מצוה of **פו"ר** with any children he will have with her –
+**כדמוכח בפרק הבא על יבמתו (יבמות סב,א) גבי היו לו בנים קודם שנתגייר ונתגייר¹ –**
+**As is evident in פרק הבא על יבמתו regarding** the issue of one **who had children before he converted and then he was מתגייר,** whether he was מקיים פו"ר with those children –
+**דאמר הכל מודין בעבד שאין לו חייס² –**
+**Where** רב **stated; ‘all agree regarding an עבד that he has no lineage’ –**
 תוספות answers:
-**ויש לומר דאם היה יכול לקיים שבת³ כל דהו –
-And one can say that if** the עבד **would be able to fulfill** the מצוה of **שבת in some manner –
-משום מצות פרו ורבו לחודיה לא הוה כפינן לרבו דלא מיחייב בה כיון דאנוס הוא –**
-**They would not have forced his master** to free him, **just** so that he could fulfill the **מצוה of פו"ר alone, since** the עבד **is precluded** legally**** from marrying**–**
+**ויש לומר דאם היה יכול לקיים שבת³ כל דהו –**
+**And one can say that if** the עבד **would be able to fulfill** the מצוה of **שבת in some manner –**
+**משום מצות פרו ורבו לחודיה לא הוה כפינן לרבו דלא מיחייב בה כיון דאנוס הוא –**
+**They would not have forced his master** to free him, **just** so that he could fulfill the **מצוה of פו"ר alone, since** the עבד **is precluded** legally from marrying**–**
 In summation; if the חעוחב"ח could be מקיים שבת, there would be not have been a תקנת חכמים to free him so he can be מקיים פו"ר.
 תוספות asks:
-**ואם תאמר וליתי עשה דפרו ורבו ולידחי לאו דלא יהיה קדש (דברים כג⁴) –
-And if you will say; and let the עשה of פו"ר come and push aside the prohibition of לא יהיה קדש,** why free the slave; let him marry a בת חורין and they will not be עובר the לאו, for עשה (פו"ר) דוחה לא תעשה (לא יהיה קדש) –
+**ואם תאמר וליתי עשה דפרו ורבו ולידחי לאו דלא יהיה קדש (דברים כג⁴) –**
+**And if you will say; and let the עשה of פו"ר come and push aside the prohibition of לא יהיה קדש,** why free the slave; let him marry a בת חורין and they will not be עובר the לאו, for עשה (פו"ר) דוחה לא תעשה (לא יהיה קדש) –
 תוספות answers:
-**ויש לומר דהכא אפשר לקיים שניהם על ידי כפייה⁵ –
-And one can say; that here it is possible to observe both** (the עשה and the ל"ת) **though forcing** the master to free the עבד –
+**ויש לומר דהכא אפשר לקיים שניהם על ידי כפייה⁵ –**
+**And one can say; that here it is possible to observe both** (the עשה and the ל"ת) **though forcing** the master to free the עבד –
 A second answer:
-**ועוד דכי מיעקרא לאו לא מקיים עשה אלא בגמר ביאה דחזיא להתעבר⁶ –
-And additionally when the לאו is being transgressed, the עשה** (of פו"ר) **is not being fulfiiled,** for the מצוה of פו"ר is fulfilled **only with the completion of ביאה when she becomes fit to conceive –**
+**ועוד דכי מיעקרא לאו לא מקיים עשה אלא בגמר ביאה דחזיא להתעבר⁶ –**
+**And additionally when the לאו is being transgressed, the עשה** (of פו"ר) **is not being fulfiiled,** for the מצוה of פו"ר is fulfilled **only with the completion of ביאה when she becomes fit to conceive –**
 A third and final answer:
-**ועוד דבדידה ליכא עשה דאפילו מיפקדא⁷ אפשר לה בכיוצא בה⁸ –
-And furthermore there is no עשה** for this woman to be with this חצי עבד וכו', **for even** if we assume that a woman **is commanded** to observe פו"ר, **it is possible for her** to observe it **with someone like her,** a ישראל, not a חצי עבד וכו'.
+**ועוד דבדידה ליכא עשה דאפילו מיפקדא⁷ אפשר לה בכיוצא בה⁸ –**
+**And furthermore there is no עשה** for this woman to be with this חצי עבד וכו', **for even** if we assume that a woman **is commanded** to observe פו"ר, **it is possible for her** to observe it **with someone like her,** a ישראל, not a חצי עבד וכו'.
 In Summation: There is no עדל"ת here because; 1. It is אפשר לקיים שניהם, 2. They are not simultaneous, 3. (she is not מצווה, and) she can do פו"ר with a ישראל.
 תוספות asks:
-**ואם תאמר וימכור עצמו בעבד עברי דעבד עברי שרי בשפחה⁹ –
-And if you will say, but let him sell himself as an ע"ע, for an ע"ע is permitted** to be together **with a שפחה –
-ואפילו אין לו אשה ובנים¹⁰ הא איכא למאן דאמר דרבו מוסר לו שפחה כנענית –
-And even** if the חצי עבד **has no wife and children,** nevertheless **there is one who maintains that his master may give him a שפחה כנענית** as a wife even to such an עבד –
+**ואם תאמר וימכור עצמו בעבד עברי דעבד עברי שרי בשפחה⁹ –**
+**And if you will say, but let him sell himself as an ע"ע, for an ע"ע is permitted** to be together **with a שפחה –**
+**ואפילו אין לו אשה ובנים¹⁰ הא איכא למאן דאמר דרבו מוסר לו שפחה כנענית –**
+**And even** if the חצי עבד **has no wife and children,** nevertheless **there is one who maintains that his master may give him a שפחה כנענית** as a wife even to such an עבד –
 תוספות answers:
-**ויש לומר דאמר באיזהו נשך (בבא מציעא עא,א עיין שם) גר ומשוחרר אין נמכרין בעבד עברי –
-And one can say, that** the גמרא **states in** פרק **איזהו נשך that a גר and a freed** עבד כנעני **cannot be sold as an ע"ע –
-משום דבעינן ושב¹¹ אל משפחתו –
-Because we require** that when he is freed he should **return to his family** (and a גר ומשוחרר have no family).
+**ויש לומר דאמר באיזהו נשך (בבא מציעא עא,א עיין שם) גר ומשוחרר אין נמכרין בעבד עברי –**
+**And one can say, that** the גמרא **states in** פרק **איזהו נשך that a גר and a freed** עבד כנעני **cannot be sold as an ע"ע –**
+**משום דבעינן ושב¹¹ אל משפחתו –**
+**Because we require** that when he is freed he should **return to his family** (and a גר ומשוחרר have no family).
 In summation; a חצי עבד וחצי בן חורין cannot sell himself as an ע"ע since an ע"כ משוחרר cannot become an ע"ע.
 תוספות asks:
-**ואם תאמר וישא חציה שפחה וחציה בת חורין כדאמרינן בפרק אותו ואת בנו (חולין דף עט,א) –
-And if you will say; but let him marry a חציה שפחה וחציה בת חורין** (who has the same status as he has), **as** ר' יהודה **stated in פרק אותו ואת בנו –
-דפרדה¹² שתבעה אין מרביעין עליה אלא מינה –
-That a female mule that was demanding** to be sired, **we only mate her with her kind,** a male mule
+**ואם תאמר וישא חציה שפחה וחציה בת חורין כדאמרינן בפרק אותו ואת בנו (חולין דף עט,א) –**
+**And if you will say; but let him marry a חציה שפחה וחציה בת חורין** (who has the same status as he has), **as** ר' יהודה **stated in פרק אותו ואת בנו –**
+**דפרדה¹² שתבעה אין מרביעין עליה אלא מינה –**
+**That a female mule that was demanding** to be sired, **we only mate her with her kind,** a male mule
 תוספות replies:
-**ויש לומר דגבי כלאים לא אסר אלא תרי מיני והנהו הוו חד מינא –
-And one can say, that regarding** the prohibition of **כלאים,** the תורה **only prohibited** the mating **of two species, but these** two (the פרד and the פרדה) **are one species –
-אבל הכא אתי צד עבדות ומשתמש בצד חירות –
-However here** (by the עבד ושפחה), **the עבדות** part of the חצי עבד **will be mating with the חירות part** of the חציה בת חורין, which is prohibited.
+**ויש לומר דגבי כלאים לא אסר אלא תרי מיני והנהו הוו חד מינא –**
+**And one can say, that regarding** the prohibition of **כלאים,** the תורה **only prohibited** the mating **of two species, but these** two (the פרד and the פרדה) **are one species –**
+**אבל הכא אתי צד עבדות ומשתמש בצד חירות –**
+**However here** (by the עבד ושפחה), **the עבדות** part of the חצי עבד **will be mating with the חירות part** of the חציה בת חורין, which is prohibited.
 In summation; a חצי עבד וחצי בן חורין cannot marry a חציה שפחה וחציה בת חורין because the צד עבדות is משתמש בצד חירות.
 תוספות asks:
-**ואם תאמר וישא ממזרת דצד עבדות שרי בה –
-And if you will say, so let** this חעוחב"ח **marry a ממזרת, for the צד עבדות** of the חצי עבד **is permitted to** marry a ממזרת –
-**כדתנן בפרק האומר (קידושין סט,א) יכולין ממזרים ליטהר כיצד ממזר נושא שפחה¹³ –
-As the משנה taught in פרק האומר, it is possible for ממזרים to become טהור** (eligible to marry a ישראל), **how is this** done, **a ממזר marries a שפחה, etc.** This indicates that a ממזר can marry a שפחה and the same applies for an עבד to marry a ממזרת –
-**וצד חירות נמי שרי בה כדתנן פרק י' יוחסין (שם סט,א) חרורי וממזרי מותרין לבא זה בזה –
-And the חירות part** of the חצי בן חורין **is also permitted to** marry a ממזרת, **as the משנה taught in פרק י' יוחסין; ‘freed עבדים כנענים and ממזרים are permitted to intermarry one with the other,** so this חצי עבד is permitted to marry a ממזרת from both his צד עבדות and צד חירות, why is the master required to free him; let him marry a ממזרת?!
+**ואם תאמר וישא ממזרת דצד עבדות שרי בה –**
+**And if you will say, so let** this חעוחב"ח **marry a ממזרת, for the צד עבדות** of the חצי עבד **is permitted to** marry a ממזרת –
+**כדתנן בפרק האומר (קידושין סט,א) יכולין ממזרים ליטהר כיצד ממזר נושא שפחה¹³ –**
+**As the משנה taught in פרק האומר, it is possible for ממזרים to become טהור** (eligible to marry a ישראל), **how is this** done, **a ממזר marries a שפחה, etc.** This indicates that a ממזר can marry a שפחה and the same applies for an עבד to marry a ממזרת –
+**וצד חירות נמי שרי בה כדתנן פרק י' יוחסין (שם סט,א) חרורי וממזרי מותרין לבא זה בזה –**
+**And the חירות part** of the חצי בן חורין **is also permitted to** marry a ממזרת, **as the משנה taught in פרק י' יוחסין; ‘freed עבדים כנענים and ממזרים are permitted to intermarry one with the other,** so this חצי עבד is permitted to marry a ממזרת from both his צד עבדות and צד חירות, why is the master required to free him; let him marry a ממזרת?!
 תוספות anticipates and resolves a possible difficulty with this solution:
-**וכי תימא דאתי צד עבדות ומשתמש באשת איש¹⁴ ישאנה באיסור בלא קדושין –
-And if you will say** that a חעוחב"ח cannot marry a ממזרת **because the עבדות part will come and be involved with an אשת איש,** that is not a problem, for **he can marry her illegally without קידושין** so she will not be an א"א **–
-כמו שממזר נושא שפחה¹⁵ וכמו לישא שפחה אינו יכול –
-Just like a ממזר marries a שפחה** without קידושין, **and just like** the גמרא says, ‘**he cannot marry a שפחה. ¹⁶** The question remains why cannot he marry a ממזרת without קידושין?!
+**וכי תימא דאתי צד עבדות ומשתמש באשת איש¹⁴ ישאנה באיסור בלא קדושין –**
+**And if you will say** that a חעוחב"ח cannot marry a ממזרת **because the עבדות part will come and be involved with an אשת איש,** that is not a problem, for **he can marry her illegally without קידושין** so she will not be an א"א **–**
+**כמו שממזר נושא שפחה¹⁵ וכמו לישא שפחה אינו יכול –**
+**Just like a ממזר marries a שפחה** without קידושין, **and just like** the גמרא says, ‘**he cannot marry a שפחה. ¹⁶** The question remains why cannot he marry a ממזרת without קידושין?!
 תוספות answers:
-**ואומר רבינו תם דאין זו תקנה להרבות ממזרים בישראל¹⁷ –
-And the ר"ת says there cannot be such an enactment to increase ממזרים in the Jewish** population.
+**ואומר רבינו תם דאין זו תקנה להרבות ממזרים בישראל¹⁷ –**
+**And the ר"ת says there cannot be such an enactment to increase ממזרים in the Jewish** population.
 In summation; the חעוחב"ח cannot marry a ממזרת (even without קידושין) because we do not want to increase ממזרים בישראל.
 תוספות asks:
-**ואם תאמר וישא נתינה¹⁸ דחרורי ונתיני¹⁹ מותרין לבא זה בזה בפרק י' יוחסין (שם) –
-And if you will say; but let** the חעוחב"ח **marry a נתינה, since freed** slaves **and נתינים are permitted to intermarry with each other** as it states in פרק **י' יוחסין –
-ועבד נמי מותר בה דאמרינן בפרק יש מותרות (יבמות פה,ב) ממזרת ונתינה לישראל איכא בינייהו –
-And an עבד** כנעני **is also permitted** to marry a נתינה, **as** the גמרא **states in פרק יש מותרות,²⁰ there is a difference between them regarding** whether **a ממזרת ונתינה** who marries **a ישראל** will receive a כתובה **–
-למאן דאמר מפני שהוא מרגילה וזו היא מרגילתו –
-According to the one who maintains** that she receives a כתובה **because he persuades her, however** by a ממזרת ונתינה לישראל **she persuades him** (so she will not receive a כתובה) –
-**פירוש שיוכל בנה ליטהר²¹ על ידי שישא שפחה²² –
-The explanation** (why she persuades him by ממזרת ונתינה לישראל) is because through this marriage **her son can be become טהור through marrying a שפחה.** We see that the son of a נתינה (who is a נתין) is marrying a שפחה, similarly an עבד may marry a נתינה**.** The חעוחב"ח may (seemingly) marry a נתינה**** both from the צד חירות and the צד עבדות.**¬**
+**ואם תאמר וישא נתינה¹⁸ דחרורי ונתיני¹⁹ מותרין לבא זה בזה בפרק י' יוחסין (שם) –**
+**And if you will say; but let** the חעוחב"ח **marry a נתינה, since freed** slaves **and נתינים are permitted to intermarry with each other** as it states in פרק **י' יוחסין –**
+**ועבד נמי מותר בה דאמרינן בפרק יש מותרות (יבמות פה,ב) ממזרת ונתינה לישראל איכא בינייהו –**
+**And an עבד** כנעני **is also permitted** to marry a נתינה, **as** the גמרא **states in פרק יש מותרות,²⁰ there is a difference between them regarding** whether **a ממזרת ונתינה** who marries **a ישראל** will receive a כתובה **–**
+**למאן דאמר מפני שהוא מרגילה וזו היא מרגילתו –**
+**According to the one who maintains** that she receives a כתובה **because he persuades her, however** by a ממזרת ונתינה לישראל **she persuades him** (so she will not receive a כתובה) –
+**פירוש שיוכל בנה ליטהר²¹ על ידי שישא שפחה²² –**
+**The explanation** (why she persuades him by ממזרת ונתינה לישראל) is because through this marriage **her son can be become טהור through marrying a שפחה.** We see that the son of a נתינה (who is a נתין) is marrying a שפחה, similarly an עבד may marry a נתינה**.** The חעוחב"ח may (seemingly) marry a נתינה both from the צד חירות and the צד עבדות.**¬**
 תוספות answers:
-**ויש לומר דאף על גב דאסור²³ בנה בשפחה אינה חוששת רק שיש לו טהרה –
-And one can say; that even though her son** (the נתין) **may not marry a שפחה,** nevertheless **she** (the שפחה) is **not concerned** about this איסור **as long as** eventually **there will be a טהרה** for her grandson; the reason she is not concerned²⁴ –
-**דסבורה שלא יחשב איסור כמו שהיא אינה חוששת דהא מינסבא לישראל –
-For** the נתינה **assumed that** her son **will not consider it an איסור** to marry a שפחה, **just as she is not concerned, for she married a ישראל** who is forbidden to her.
+**ויש לומר דאף על גב דאסור²³ בנה בשפחה אינה חוששת רק שיש לו טהרה –**
+**And one can say; that even though her son** (the נתין) **may not marry a שפחה,** nevertheless **she** (the שפחה) is **not concerned** about this איסור **as long as** eventually **there will be a טהרה** for her grandson; the reason she is not concerned²⁴ –
+**דסבורה שלא יחשב איסור כמו שהיא אינה חוששת דהא מינסבא לישראל –**
+**For** the נתינה **assumed that** her son **will not consider it an איסור** to marry a שפחה, **just as she is not concerned, for she married a ישראל** who is forbidden to her.
 In summation; a נתין/נתינה and an עבד/שפחה are not permitted to intermarry.
 תוספות anticipates a difficulty:
-**והא דאסור נתין בשפחה טפי מממזר אף על גב דשניהם פסולי קהל –
-And the reason why a נתין is forbidden to a שפחה more than a ממזר** (who is permitted to marry a שפחה), **even though both of them** (a נתין and a ממזר) **are forbidden** to marry into the Jewish **community;** תוספות will now explain why a נתין is included in פסולי קהל **–
-דנתין²⁵ אית ביה לאו דלא תתחתן²⁶ –
-For** regarding **marrying a נתין there is the prohibition of לא תתחתן,** so why is there a difference between a נתין and a ממזר –
+**והא דאסור נתין בשפחה טפי מממזר אף על גב דשניהם פסולי קהל –**
+**And the reason why a נתין is forbidden to a שפחה more than a ממזר** (who is permitted to marry a שפחה), **even though both of them** (a נתין and a ממזר) **are forbidden** to marry into the Jewish **community;** תוספות will now explain why a נתין is included in פסולי קהל **–**
+**דנתין²⁵ אית ביה לאו דלא תתחתן²⁶ –**
+**For** regarding **marrying a נתין there is the prohibition of לא תתחתן,** so why is there a difference between a נתין and a ממזר –
 תוספות responds:
-**אומר רבינו תם משום דבממזר לא שייך לא יהיה קדש²⁷ –
-The ר"ת says that the** prohibition of **לא יהיה קדש** (which prevents one from marrying a שפחה), **is not applicable to a ממזר –
-דכולי מקדשות קאתי מאיסור דלא תפסי קדושין²⁸ –
-For a** ממזר **comes entirely from a קדש prohibition,** meaning he is born **from** parents who **transgressed a prohibition where קידושין do not take effect –**
+**אומר רבינו תם משום דבממזר לא שייך לא יהיה קדש²⁷ –**
+**The ר"ת says that the** prohibition of **לא יהיה קדש** (which prevents one from marrying a שפחה), **is not applicable to a ממזר –**
+**דכולי מקדשות קאתי מאיסור דלא תפסי קדושין²⁸ –**
+**For a** ממזר **comes entirely from a קדש prohibition,** meaning he is born **from** parents who **transgressed a prohibition where קידושין do not take effect –**
 תוספות anticipates a difficulty:
-**ואף על גב דאסור בזכר ובבהמה דנפקי נמי מלא יהיה קדש –
-And even though that a** ממזר **is forbidden from a male** partner **and** from **bestiality, which are also derived from לא יהיה קדש**, we see therefore that the איסור of לא יהיה קדש applies to a ממזר, so why is he also not forbidden to a שפחה?!
-תוספות replies:**
-ובפרק²⁹ ד' מיתות (סנהדרין דף נד,ב) לא שרינן אלא קדשות דאתי מיניה³⁰ –
-That in פרק ד' מיתות we permit** ממזרים to be exempt from the איסור of לא יהיה קדש, **only if it is a קדש** which is similar **to where** the ממזר **came from –**
+**ואף על גב דאסור בזכר ובבהמה דנפקי נמי מלא יהיה קדש –**
+**And even though that a** ממזר **is forbidden from a male** partner **and** from **bestiality, which are also derived from לא יהיה קדש**, we see therefore that the איסור of לא יהיה קדש applies to a ממזר, so why is he also not forbidden to a שפחה?!
+תוספות replies:
+**ובפרק²⁹ ד' מיתות (סנהדרין דף נד,ב) לא שרינן אלא קדשות דאתי מיניה³⁰ –**
+**That in פרק ד' מיתות we permit** ממזרים to be exempt from the איסור of לא יהיה קדש, **only if it is a קדש** which is similar **to where** the ממזר **came from –**
 In summation; a ממזר may marry a שפחה but is אסור בזכור ובבהמה; he is only exempt from לא יהיה קדש prohibitions which entail relationships that can bear children.
 תוספות anticipates a difficulty:
-**והא דשרי חרורי בנתיני ואסירי בשפחה אף על גב דבתרווייהו איכא לאו³¹ –
-And** the reason **freed** slaves **are permitted to נתינים and prohibited with a שפחה, even though that there is a לאו by both of them –**
-תוספות replies:**
-אומר רבינו תם דנתיני ילפינן משאר פסולי קהל –
-The ר"ת explains that we derive** the rules regarding **נתינים from other פסולי קהל –
-כגון עמוני ומואבי ומצרי ואדומי דשרו בקהל גרים³² דלא אקרי קהל³³ –
-For instance עמוני ומואבי and מצרי ואדומי who are permitted to marry גרים,** since גרים **are not considered קהל** and neither are עבדים משוחררים considered קהל –
+**והא דשרי חרורי בנתיני ואסירי בשפחה אף על גב דבתרווייהו איכא לאו³¹ –**
+**And** the reason **freed** slaves **are permitted to נתינים and prohibited with a שפחה, even though that there is a לאו by both of them –**
+תוספות replies:
+**אומר רבינו תם דנתיני ילפינן משאר פסולי קהל –**
+**The ר"ת explains that we derive** the rules regarding **נתינים from other פסולי קהל –**
+**כגון עמוני ומואבי ומצרי ואדומי דשרו בקהל גרים³² דלא אקרי קהל³³ –**
+**For instance עמוני ומואבי and מצרי ואדומי who are permitted to marry גרים,** since גרים **are not considered קהל** and neither are עבדים משוחררים considered קהל –
 **אבל עבדות דלאו בני קדושין³⁴ נינהו לא ילפינן מינייהו:**
 **However** regarding **slaves** (like a שפחה) **where קידושין does not apply by them, we cannot derive** them **from** עמוני**,** etc. and say they are מותר בקהל גרים, but rather they are אסור to עבדים משוחררים (and גרים).
 In summation; נתינים, )where קידושין is תופס) may marry עבדים משוחררים וגרים just as עמוני וכו' (where קידושין are תופס) may marry עבדים משוחררים וגרים, however a שפחה (where אין קידושין תופסין) may not marry משוחררים וגרים.
@@ -3200,45 +3200,45 @@ footnotes:
 OVERVIEW
 The משנה taught regarding an עבד כנעני who is half free and half slave, that he cannot marry neither a שפחה כנענית, nor a בת ישראל, and he cannot remain unmarried, since the world was created for פריה ורביה as it is written¹ לא תוהו בראה לשבת יצרה. Our תוספות discusses why the גמרא cites the פסוק of שבת and not the פסוק of פרו ורבו, which is written in the תורה.²
 תוספות responds to an anticipated difficulty:
-**הא דלא נקט קרא דפרו ורבו –
-The** reason the ב"ש **did not cite the פסוק of פרו ורבו** (instead of שבת)³, is –
-**משום דאי הוה יכול לקיים שבת כל דהו משום מצות פרו ורבו לא הוה כפינן ליה⁴ –
-Because for if** the עבד **would have been able to fulfill somewhat** the מצוה **of שבת,** the חכמים **would not have forced** the master to free the עבד **on account** that he should also fulfill **the מצוה of פו"ר –
-והכא כפינן ליה כדפירשנו⁵ –
-But here we do force him** to free the עבד, and that is because he cannot even fulfill the מצוה of שבת **as we have explained –**
+**הא דלא נקט קרא דפרו ורבו –**
+**The** reason the ב"ש **did not cite the פסוק of פרו ורבו** (instead of שבת)³, is –
+**משום דאי הוה יכול לקיים שבת כל דהו משום מצות פרו ורבו לא הוה כפינן ליה⁴ –**
+**Because for if** the עבד **would have been able to fulfill somewhat** the מצוה **of שבת,** the חכמים **would not have forced** the master to free the עבד **on account** that he should also fulfill **the מצוה of פו"ר –**
+**והכא כפינן ליה כדפירשנו⁵ –**
+**But here we do force him** to free the עבד, and that is because he cannot even fulfill the מצוה of שבת **as we have explained –**
 תוספות offers an alternate reason why he mentions שבת and not פו"ר:
-**אי נמי נקט האי קרא משום דמוכחא דמצוה רבה היא⁶ –
-Or** you may **also** say; **he mentions this פסוק** of שבת **because it proves that** שבת **is a great מצוה –
-וכן בפרק בתרא דמגילה (דף כז,א) מייתי לה גבי מוכר ספר תורה ללמוד תורה ולישא אשה⁷ –
-And similarly** the גמרא **cites this** פסוק of שבת **in the last פרק of** מסכת **מגילה regarding** the discussion whether one may **sell a ס"ת in order to study תורה or to marry a wife –
-דקאמר שאני תלמוד תורה דאמר מר גדול תלמוד תורה כולי אשה נמי לא תוהו בראה –
-Where** ר' יוחנן rules in the name of ר"מ that **ת"ת is different since the master said that ת"ת is great, etc.** for it brings to action, so we may sell a ס"ת to learn תורה **and also to** marry **a woman, for** it is written **לא תהו בראה.** We see that in order to express the greatness of the מצוה of having children, the גמרא chooses the פסוק of לא לתוהו בראה as opposed to פו"ר, for לא לתוהו shows that it is a great מצוה (a מצוה רבה).
+**אי נמי נקט האי קרא משום דמוכחא דמצוה רבה היא⁶ –**
+**Or** you may **also** say; **he mentions this פסוק** of שבת **because it proves that** שבת **is a great מצוה –**
+**וכן בפרק בתרא דמגילה (דף כז,א) מייתי לה גבי מוכר ספר תורה ללמוד תורה ולישא אשה⁷ –**
+**And similarly** the גמרא **cites this** פסוק of שבת **in the last פרק of** מסכת **מגילה regarding** the discussion whether one may **sell a ס"ת in order to study תורה or to marry a wife –**
+**דקאמר שאני תלמוד תורה דאמר מר גדול תלמוד תורה כולי אשה נמי לא תוהו בראה –**
+**Where** ר' יוחנן rules in the name of ר"מ that **ת"ת is different since the master said that ת"ת is great, etc.** for it brings to action, so we may sell a ס"ת to learn תורה **and also to** marry **a woman, for** it is written **לא תהו בראה.** We see that in order to express the greatness of the מצוה of having children, the גמרא chooses the פסוק of לא לתוהו בראה as opposed to פו"ר, for לא לתוהו shows that it is a great מצוה (a מצוה רבה).
 Al final explanation why the גמרא mentions שבת instead of פו"ר:
-**והרב רבינו יצחק ברבי מרדכי מפרש דנקט לשבת יצרה משום דשייך אף בצד עבדות –
-And הרב ריב"ם explains that** the גמרא here **cites לשבת יצרה, because it is applicable even to the צד עבדות –
-אבל פרו ורבו לא שייך אלא בצד חירות –**
+**והרב רבינו יצחק ברבי מרדכי מפרש דנקט לשבת יצרה משום דשייך אף בצד עבדות –**
+**And הרב ריב"ם explains that** the גמרא here **cites לשבת יצרה, because it is applicable even to the צד עבדות –**
+**אבל פרו ורבו לא שייך אלא בצד חירות –**
 **However** the מצוה of **פו"ר is applicable only to the צד חירות,** but not to the צד עבדות, so therefore since the entire עבד is no מצווה on פו"ר we would not force the master; however since the entire עבד is מצווה on שבת (an he cannot do it in his present state), therefore we force the master –
-**וכן משמע קצת בירושלמי דפרקין (הלכה ה') ודפרק קמא דמועד קטן (הלכה ד') –
-And this is also somewhat indicated in the** תלמוד **ירושלמי of our פרק and in the first פרק of** מסכת **מו"ק –
-דאמר תמן תנן⁸ אין נושאין נשים במועד –
-Where** the ירושלמי **states, ‘the משנה there taught, one may not marry women on** חול **המועד –
-שמעון בר אבא בשם רבי יוחנן אומר מפני ביטול פריה ורביה –
-שב"א stated in the name of ר"י** the reason for this rule is because **it prevents פו"ר –
-פירוש שלא ימתין מלישא עד המועד שהוא זמן שמחה ופנוי מכלום –
-This means that one should not wait until חוה"מ to get married because it is a time of rejoicing and one is free from obligations;** there is no work to be done, rather he should marry as soon as possible so he can commence with פו"ר –
-**בעון קומי רבי אסי העבד מהו שישא במועד אמר להון נשמענה מן הדא⁹ –
-A query was posed before ר"א; ‘can an עבד marry on חוה"מ’, he answered them, ‘we know it from this** ruling –
-**יבטל והלא לא נברא העולם אלא לפריה ורביה –
-Shall he cease** from marrying, **but the whole world was created only for פו"ר’ –
-ואמר שמעון בר אבא בשם רבי יוחנן כל שהוא מצווה על פריה ורביה אסור לו לישא במועד –
-And שב"א said in the name of ר"י whoever is commanded on פו"ר is forbidden to marry on חוה"מ –
-פירוש¹⁰ כל שהוא מצווה על פריה ורביה משום לשבת יצרה כגון עבד –
-The meaning is, ‘whoever is commanded for פו"ר because of לשבת יצרה, for instance an עבד** (is forbidden to marry on חוה"מ) –
-**אבל אפרו ורבו ודאי לא מיחייב¹¹ ולפי זה בשפחה נמי שייך בה שבת¹² –
-However** an עבד **is certainly not liable for** transgressing **פו"ר, so according to this,** the חיוב of **שבת applies to a שפחה as well** (even though פו"ר does not apply to her) –
-**והא דלא כפינן בחציה שפחה וחציה בת חורין אלא היכא דנהגו בה מנהג הפקר –
-And so the reason why we do not force** the master of a **חציה שפחה וחציה בת חורין to free her, unless they are promiscuous with her –
-היינו משום כיון דלא מיפקדא אפרו ורבו¹³ שמא גם לאחר שתשתחרר לא תקיים:**
+**וכן משמע קצת בירושלמי דפרקין (הלכה ה') ודפרק קמא דמועד קטן (הלכה ד') –**
+**And this is also somewhat indicated in the** תלמוד **ירושלמי of our פרק and in the first פרק of** מסכת **מו"ק –**
+**דאמר תמן תנן⁸ אין נושאין נשים במועד –**
+**Where** the ירושלמי **states, ‘the משנה there taught, one may not marry women on** חול **המועד –**
+**שמעון בר אבא בשם רבי יוחנן אומר מפני ביטול פריה ורביה –**
+**שב"א stated in the name of ר"י** the reason for this rule is because **it prevents פו"ר –**
+**פירוש שלא ימתין מלישא עד המועד שהוא זמן שמחה ופנוי מכלום –**
+**This means that one should not wait until חוה"מ to get married because it is a time of rejoicing and one is free from obligations;** there is no work to be done, rather he should marry as soon as possible so he can commence with פו"ר –
+**בעון קומי רבי אסי העבד מהו שישא במועד אמר להון נשמענה מן הדא⁹ –**
+**A query was posed before ר"א; ‘can an עבד marry on חוה"מ’, he answered them, ‘we know it from this** ruling –
+**יבטל והלא לא נברא העולם אלא לפריה ורביה –**
+**Shall he cease** from marrying, **but the whole world was created only for פו"ר’ –**
+**ואמר שמעון בר אבא בשם רבי יוחנן כל שהוא מצווה על פריה ורביה אסור לו לישא במועד –**
+**And שב"א said in the name of ר"י whoever is commanded on פו"ר is forbidden to marry on חוה"מ –**
+**פירוש¹⁰ כל שהוא מצווה על פריה ורביה משום לשבת יצרה כגון עבד –**
+**The meaning is, ‘whoever is commanded for פו"ר because of לשבת יצרה, for instance an עבד** (is forbidden to marry on חוה"מ) –
+**אבל אפרו ורבו ודאי לא מיחייב¹¹ ולפי זה בשפחה נמי שייך בה שבת¹² –**
+**However** an עבד **is certainly not liable for** transgressing **פו"ר, so according to this,** the חיוב of **שבת applies to a שפחה as well** (even though פו"ר does not apply to her) –
+**והא דלא כפינן בחציה שפחה וחציה בת חורין אלא היכא דנהגו בה מנהג הפקר –**
+**And so the reason why we do not force** the master of a **חציה שפחה וחציה בת חורין to free her, unless they are promiscuous with her –**
+**היינו משום כיון דלא מיפקדא אפרו ורבו¹³ שמא גם לאחר שתשתחרר לא תקיים:**
 **That is because, since she is not commanded for פו"ר** we are concerned that **even after she is freed she will not be מקיים** (even) the מצוה of שבת.
 
 SUMMARY
@@ -3281,32 +3281,32 @@ The משנה teaches that we force the master of a חצי עבד וחצי בן �
 תוספות asks:
 **ואם תאמר וכי אומרים לאדם חטא כדי שיזכה חבירך² –**
 **And if you will say; but do we then say to a person; ‘sin in order that your friend shall merit’?!**
-**דהכי אמר בפרק קמא דשבת (דף ד,א) גבי הדביק פת בתנור³ –
-For this is what** רב ששת **stated in the first פרק of** מסכת **שבת regarding** the case where **one stuck a dough in the oven –**
+**דהכי אמר בפרק קמא דשבת (דף ד,א) גבי הדביק פת בתנור³ –**
+**For this is what** רב ששת **stated in the first פרק of** מסכת **שבת regarding** the case where **one stuck a dough in the oven –**
 תוספות answers:
-**ויש לומר דדוקא התם אמרינן הכי משום דפשע שהדביק סמוך לחשיכה⁴ –
-And one can say that it is only there** (by שבת) **that we say this** (וכי אומרים לאדם חטא בשביל שיזכה חבירך) b**ecause he was negligent for he stuck it on close to nightfall –
-אבל הכא דלא פשע לא –
-However here where** the עבד **was not פשע,** we do not say וכי אומרים לאדם וכו', but on the contrary we encourage (coerce) one to do a (smaller) sin to enable another to do a מצוה.
-**וכן בפרק בתרא דערובין (דף קג,א) אמר כהן שעלתה לו יבלת חברו חותכה לו בשיניו –
-And similarly in the last פרק of** מסכת **ערובין the** ברייתא **states if a wart appeared** on a כהן, **his friend would cut it off with his teeth –
-דקעביד שבות⁵ כדי שיזכה חברו בעבודה –
-So** the friend (who is biting off the יבלת) **is transgressing a שבות in order that his friend** (the one with the יבלת) **should merit** **doing the עבודה –
-וכן בריש תמיד נשחט (פסחים דף נט,א) אמר מחוסר כפרה⁶ בערבי פסחים
-And similarly in the beginning of** פרק **תמיד נשחט,** the ברייתא **states; ‘a מחוסר כפרה on ערב פסח –
-שמביא כפרתו אחר תמיד של בין הערבים דעשה דפסח שיש בו כרת דחי עשה דהשלמה⁷ –
-That** this מחוסר כפרה **can bring his כפרה** even **after the תמיד של בין הערביים** was brought, for we say **that the** מצות **עשה of bringing the קרבן פסח for which there is כרת** if one does not bring it, that מ"ע **pushes aside the** מצות **עשה** of **השלמה’ –
-אלמא קא עברי כהני בעשה דהשלמה כדי שיזכה זה בפסח⁸ –
-It is evident that the כהנים** who bring his קרבן **transgress the עשה of השלמה, in order that he should be זוכה to bring the קרבן פסח.**
+**ויש לומר דדוקא התם אמרינן הכי משום דפשע שהדביק סמוך לחשיכה⁴ –**
+**And one can say that it is only there** (by שבת) **that we say this** (וכי אומרים לאדם חטא בשביל שיזכה חבירך) b**ecause he was negligent for he stuck it on close to nightfall –**
+**אבל הכא דלא פשע לא –**
+**However here where** the עבד **was not פשע,** we do not say וכי אומרים לאדם וכו', but on the contrary we encourage (coerce) one to do a (smaller) sin to enable another to do a מצוה.
+**וכן בפרק בתרא דערובין (דף קג,א) אמר כהן שעלתה לו יבלת חברו חותכה לו בשיניו –**
+**And similarly in the last פרק of** מסכת **ערובין the** ברייתא **states if a wart appeared** on a כהן, **his friend would cut it off with his teeth –**
+**דקעביד שבות⁵ כדי שיזכה חברו בעבודה –**
+**So** the friend (who is biting off the יבלת) **is transgressing a שבות in order that his friend** (the one with the יבלת) **should merit doing the עבודה –**
+**וכן בריש תמיד נשחט (פסחים דף נט,א) אמר מחוסר כפרה⁶ בערבי פסחים**
+**And similarly in the beginning of** פרק **תמיד נשחט,** the ברייתא **states; ‘a מחוסר כפרה on ערב פסח –**
+**שמביא כפרתו אחר תמיד של בין הערבים דעשה דפסח שיש בו כרת דחי עשה דהשלמה⁷ –**
+**That** this מחוסר כפרה **can bring his כפרה** even **after the תמיד של בין הערביים** was brought, for we say **that the** מצות **עשה of bringing the קרבן פסח for which there is כרת** if one does not bring it, that מ"ע **pushes aside the** מצות **עשה** of **השלמה’ –**
+**אלמא קא עברי כהני בעשה דהשלמה כדי שיזכה זה בפסח⁸ –**
+**It is evident that the כהנים** who bring his קרבן **transgress the עשה of השלמה, in order that he should be זוכה to bring the קרבן פסח.**
 In summation; when the person we wish to assist was a פושע (like by הדביק פת בתנור) we do not say חטא בשביל שיזכה חברך, however if he was not פושע (like the חצי עבד or the כהן וזב) we say חטא בשביל שיזכה חברך.
 תוספות anticipates a difficulty:
-**וחציה שפחה וחציה בת חורין דכפו את רבה⁹ (לעיל לח,ב) משום דנהגו בה מנהג הפקר –
-And** regarding the **חציה שפחה וחציה בת חורין where the** בי"ד **forced her master** to free her, **because the** people **conducted themselves with her in a promiscuous manner –
-אף על גב דהם פושעים¹⁰ –
-Even though that the** people **were negligent,** so why do we force the master to do a sin for the benefit of others who are also sinning; the answer is –
-**כיון שהיתה מחזרת אחריהם ומשדלתן לזנות חשיבי כאונסים –
-That since** the שפחה **was seeking them out and encouraging them for זנות, they are considered as אונסים
-ועוד דמצוה דרבים¹¹ שאני :**
+**וחציה שפחה וחציה בת חורין דכפו את רבה⁹ (לעיל לח,ב) משום דנהגו בה מנהג הפקר –**
+**And** regarding the **חציה שפחה וחציה בת חורין where the** בי"ד **forced her master** to free her, **because the** people **conducted themselves with her in a promiscuous manner –**
+**אף על גב דהם פושעים¹⁰ –**
+**Even though that the** people **were negligent,** so why do we force the master to do a sin for the benefit of others who are also sinning; the answer is –
+**כיון שהיתה מחזרת אחריהם ומשדלתן לזנות חשיבי כאונסים –**
+**That since** the שפחה **was seeking them out and encouraging them for זנות, they are considered as אונסים**
+**ועוד דמצוה דרבים¹¹ שאני :**
 **And furthermore a מצוה** for the benefit of **the public is different.**
 
 SUMMARY
@@ -3347,10 +3347,10 @@ footnotes:
 OVERVIEW
 The ברייתא cites a dispute whether one can free half an עבד with a שטר. Initially the גמרא wanted to say that רבי, who maintains that he can be freed, relies on the היקש (of שטר to ממון), and the חכמים, who maintain he cannot be freed halfway, rely on the גזירה שוה of לה לה (from עבד to אשה). Their argument is which is more effective a גז"ש or a היקש. However רבא argues that all agree that a גז"ש is preferable than a היקש (and their argument hinges on something else). תוספות qualifies this statement of רבא.
 תוספות anticipates a difficulty:
-**בריש איזהו מקומן (זבחים דף מח,א) ובפרק דם שחיטה (כריתות דף כב,ב) פליגי רבי עקיבא ורבנן –
-In the beginning of** פרק **איזהו מקומן and in פרק דם שחיטה there is a dispute between ר"ע and the רבנן –
-בספק מעילות**¹ **ומשמע דלכולי עלמא הקישא עדיפא² –
-Regarding questionable מעילות, and it seems that all agree that a היקש is preferred** over a גז"ש, so how can רבא state here that כ"ע גז"ש עדיפא?!
+**בריש איזהו מקומן (זבחים דף מח,א) ובפרק דם שחיטה (כריתות דף כב,ב) פליגי רבי עקיבא ורבנן –**
+**In the beginning of** פרק **איזהו מקומן and in פרק דם שחיטה there is a dispute between ר"ע and the רבנן –**
+**בספק מעילות**¹ **ומשמע דלכולי עלמא הקישא עדיפא² –**
+**Regarding questionable מעילות, and it seems that all agree that a היקש is preferred** over a גז"ש, so how can רבא state here that כ"ע גז"ש עדיפא?!
 תוספות responds:
 **הכא שאני משום דעיקר שטר מגזירה שוה³ נפקא לן :**
 **Here** (by עבד) **it is different because the entire** concept that **שטר** is effective by an עבד **is derived through a גז"ש** from אשה, therefore in this case only, the גז"ש is dominant
@@ -3381,8 +3381,8 @@ Overview¹
 רבא explained that even though all agree that גז"ש עדיפא, nevertheless רבי felt that here הקישא עדיפא because we can refute the גז"ש לה להfrom אשה, by distinguishing between אשה and עבד. Our תוספות explains the view of רבי.
 -------------------------------------
 תוספות anticipates a difficulty:
-**אף על גב דגזירה שוה מופנה² היא דילפינן מינה³ מילי טובא⁴ –
-Even though that** the **גז"ש** of לה לה **is מופנה,** since we know **that we derive many things** from this גז"ש, so how can there be a refutation –
+**אף על גב דגזירה שוה מופנה² היא דילפינן מינה³ מילי טובא⁴ –**
+**Even though that** the **גז"ש** of לה לה **is מופנה,** since we know **that we derive many things** from this גז"ש, so how can there be a refutation –
 תוספות responds:
 **מכל מקום כיון דאיכא למיפרך שבקינן לה⁵ משום הקישא:**
 **Nevertheless, since we can ask** that there is a difference between עבד ואשה, **we abandon the** גז"ש **because of the היקש.**
@@ -3423,30 +3423,30 @@ OVERVIEW
 The גמרא explained that the case of a חצי עבד וחצי בן חורין is where the slave belonged to two partners, where everyone agrees that each one of them can free his share of the slave, so if one of them frees his part, the עבד is a חצי עבד וחצי בן חורין.
 --------------------------------
 תוספות asks:
-**ואם תאמר והא לרבי אליעזר דבפרק החובל¹ (בבא קמא דף צ,א) אינו יכול לשחרר חלקו² –
-And if you will say; but according to ר"א in פרק החובל,** a partner in an עבד **cannot free his share –
-כמו שאינו יוצא בשן ועין³ דבעינן עבדו המיוחד לו –
-Just like** this עבד who has two masters **cannot go free** if his **tooth or eye** are destroyed, **for we require** that it should be ‘**his slave’** one who is **designated specifically** for him, but not that it is designated for others as well –
-**ומוקי התם אליביה הא דאמר אמימר איש ואשה שמכרו בנכסי מלוג⁴ לא עשו ולא כלום⁵ –
-And the** גמרא there **established this which אמימר ruled, ‘a man and his wife who sold the נכסי מלוג they did not accomplish anything’,** this ruling **is according** to the teaching of ר"א –
+**ואם תאמר והא לרבי אליעזר דבפרק החובל¹ (בבא קמא דף צ,א) אינו יכול לשחרר חלקו² –**
+**And if you will say; but according to ר"א in פרק החובל,** a partner in an עבד **cannot free his share –**
+**כמו שאינו יוצא בשן ועין³ דבעינן עבדו המיוחד לו –**
+**Just like** this עבד who has two masters **cannot go free** if his **tooth or eye** are destroyed, **for we require** that it should be ‘**his slave’** one who is **designated specifically** for him, but not that it is designated for others as well –
+**ומוקי התם אליביה הא דאמר אמימר איש ואשה שמכרו בנכסי מלוג⁴ לא עשו ולא כלום⁵ –**
+**And the** גמרא there **established this which אמימר ruled, ‘a man and his wife who sold the נכסי מלוג they did not accomplish anything’,** this ruling **is according** to the teaching of ר"א –
 תוספות concludes his question⁶
-**וקאמר התם חציו עבד וחציו בן חורין –
-And** the גמרא there cites a ברייתא, which **states, ‘a חצי עבד וחצי בן חורין –
-וכן עבד של שני שותפין [פירוש אליביה דרבי אלעזר] אין יוצאין בראשי איברים⁷ –
-And similarly an עבד of two partners do not go out if the tips of their limbs'** were cut off, as it is by a regular עבד, **and** רבא there explained **that this** ברייתא **is according to ר"א,** so just as he cannot go out בראשי אברים since he is not עבדו המיוחד לו, he also cannot free him, so how can the גמרא here say that a חציו עבד וחציו בן חורין is possible by an עבד של ב' שותפין according to everyone, when we see from the גמרא in ב"ק that by an עבד של ב' שותפין neither one can free him (on their own).
+**וקאמר התם חציו עבד וחציו בן חורין –**
+**And** the גמרא there cites a ברייתא, which **states, ‘a חצי עבד וחצי בן חורין –**
+**וכן עבד של שני שותפין [פירוש אליביה דרבי אלעזר] אין יוצאין בראשי איברים⁷ –**
+**And similarly an עבד of two partners do not go out if the tips of their limbs'** were cut off, as it is by a regular עבד, **and** רבא there explained **that this** ברייתא **is according to ר"א,** so just as he cannot go out בראשי אברים since he is not עבדו המיוחד לו, he also cannot free him, so how can the גמרא here say that a חציו עבד וחציו בן חורין is possible by an עבד של ב' שותפין according to everyone, when we see from the גמרא in ב"ק that by an עבד של ב' שותפין neither one can free him (on their own).
 תוספות answers:
-**ויש לומר דשותפין דהתם היינו לזה גוף ולזה פירות⁸ –
-And one can say that** the term שותפין **there** in the ברייתא **means that one** owns the **גוף and the other** owns **the פירות –
-כמו מוכר עבדו⁹ לאחר ופסק עמו על מנת שישמשנו ל' יום דהוי דומיא דאיש ואשה¹⁰ –
-It is like** the case of one who **sold his slave to another with the stipulation that he should** still **service him** (the seller) **for thirty days, which** that case is also **similar to a man and his wife** regarding their ownership of נכסי מלוג; it is only in these cases where there is the issue of המיוחד לו and therefore neither owner is considered his total owner, and he will not be able to free him either –
-**אבל כשיש לו גוף ופירות יכול לשחרר חציו –
-However, when** each of the partners **owns** half **the גוף and** half **the פירות,** either one **can free his half** of the עבד –
+**ויש לומר דשותפין דהתם היינו לזה גוף ולזה פירות⁸ –**
+**And one can say that** the term שותפין **there** in the ברייתא **means that one** owns the **גוף and the other** owns **the פירות –**
+**כמו מוכר עבדו⁹ לאחר ופסק עמו על מנת שישמשנו ל' יום דהוי דומיא דאיש ואשה¹⁰ –**
+**It is like** the case of one who **sold his slave to another with the stipulation that he should** still **service him** (the seller) **for thirty days, which** that case is also **similar to a man and his wife** regarding their ownership of נכסי מלוג; it is only in these cases where there is the issue of המיוחד לו and therefore neither owner is considered his total owner, and he will not be able to free him either –
+**אבל כשיש לו גוף ופירות יכול לשחרר חציו –**
+**However, when** each of the partners **owns** half **the גוף and** half **the פירות,** either one **can free his half** of the עבד –
 תוספות responds to an anticipated difficulty:
-**והא דקאמר התם חציו עבד וחציו בן חורין¹¹ היינו למשנה אחרונה¹² –
-And this which** the ברייתא **states there** that **a חצי עבד וחצי ב"ח** does not go out בראשי אברים, **that it** (only) **according to the latter משנה** that ב"ה agreed to ב"ש that we force the remaining master to free the slave –****
+**והא דקאמר התם חציו עבד וחציו בן חורין¹¹ היינו למשנה אחרונה¹² –**
+**And this which** the ברייתא **states there** that **a חצי עבד וחצי ב"ח** does not go out בראשי אברים, **that it** (only) **according to the latter משנה** that ב"ה agreed to ב"ש that we force the remaining master to free the slave –
 תוספות asks:
-**ואם תאמר והא אמימר גופיה אית ליה לעיל¹³ לחד לישנא דמפקיר עבדו יש לו תקנה בשטר –
-And if you will say; but אמימר himself maintained previously according to one version, that one who frees his slave there is recourse** for this slave to gain his complete freedom if the owner gives him a **שטר** שחרור –
+**ואם תאמר והא אמימר גופיה אית ליה לעיל¹³ לחד לישנא דמפקיר עבדו יש לו תקנה בשטר –**
+**And if you will say; but אמימר himself maintained previously according to one version, that one who frees his slave there is recourse** for this slave to gain his complete freedom if the owner gives him a **שטר** שחרור –
 תוספות answers:
 **ויש לומר דשטר ודאי מפקיע האיסור כדאמרינן לעיל¹⁴ מה אשה איסורא¹⁵ ולא ממונא:**
 **And one can say that a שטר can certainly remove the prohibition, as** the גמרא **states previously, just like a woman** the גט removes only **the prohibition** aspect, **but not any monetary** obligation, the same is with a שטר שחרור of an עבד.
@@ -3498,52 +3498,52 @@ footnotes:
 
 OVERVIEW
 The גמרא is attempting to reconcile two contradictory ברייתות regarding one who delivered all his assets to his two slaves.¹ The ברייתא which states that the slaves acquire the assets is where he wrote over the entire assets to both slaves, and the ברייתא which states that they do not acquire the assets is where he wrote חצי חצי. There is a dispute between רש"י and תוספות as to the meaning of חצי חצי.
-**פירש בקונטרס² שכתב בשטר אחד חצי נכסיי לך וכן בשני לחברו –
-רש"י explained** that חצי חצי means **that he wrote in one שטר, ‘half of my assets are yours’, and** he wrote **the same** thing **in the second** שטר **to the other** עבד –
-**ואפילו מסר בבת אחת³ לא קנו דדלמא חד פלגא הוא דכתב לתרוייהו⁴ ואיכא שיור⁵ –
-So even if he delivered** both שטרות **simultaneously** to both עבדים**, they do not acquire** his assets, **for perhaps it is the same half** of his assets **that he wrote to both** of his slaves, **so there is a remainder**, and therefore they are not קונה **–**
+**פירש בקונטרס² שכתב בשטר אחד חצי נכסיי לך וכן בשני לחברו –**
+**רש"י explained** that חצי חצי means **that he wrote in one שטר, ‘half of my assets are yours’, and** he wrote **the same** thing **in the second** שטר **to the other** עבד –
+**ואפילו מסר בבת אחת³ לא קנו דדלמא חד פלגא הוא דכתב לתרוייהו⁴ ואיכא שיור⁵ –**
+**So even if he delivered** both שטרות **simultaneously** to both עבדים**, they do not acquire** his assets, **for perhaps it is the same half** of his assets **that he wrote to both** of his slaves, **so there is a remainder**, and therefore they are not קונה **–**
 תוספות asks on פרש"י:
-**וקשה לרבינו שמואל דהא מדקאמר כל נכסיי משמע שמפרש בשטר –
-And the ר"ש has a difficulty** with this explanation, **for since** the ברייתא of חצי חצי **states 'כל נכסי** נתונין לפלוני ולפלוני עבדי', **this indicates that it was explicit in the שטר –
-שחציו שנתן לזה לא נתן לזה אלא הכל נתן לשניהם –
-That the half which he gave to this** slave **he did not give to the other** slave, **but rather he gave all his** assets **to both** slaves, so how can רש"י state that he meant the same half, how would that fit with the expression **כל** נכסי?!
+**וקשה לרבינו שמואל דהא מדקאמר כל נכסיי משמע שמפרש בשטר –**
+**And the ר"ש has a difficulty** with this explanation, **for since** the ברייתא of חצי חצי **states 'כל נכסי** נתונין לפלוני ולפלוני עבדי', **this indicates that it was explicit in the שטר –**
+**שחציו שנתן לזה לא נתן לזה אלא הכל נתן לשניהם –**
+**That the half which he gave to this** slave **he did not give to the other** slave, **but rather he gave all his** assets **to both** slaves, so how can רש"י state that he meant the same half, how would that fit with the expression **כל** נכסי?!
 Another question on פרש"י:
-**ועוד מדמפליג בין אמר כולו לאמר חצי משמע דוקא אמר כולו קנו –
-And additionally since** the גמרא **differentiates whether he said כולו** (where the עבדים are קונה) **or whether he said חצי** (where they are not קונה), **this indicates that** the עבדים **are קונה only if he said כולו –
-אבל חצי אפילו פירש שלא חצי אחד נותן לשניהם אלא הכל אפילו הכי לא קנה⁶ –
-But if he said 'חצי', even if he specified that he is not giving them both the same half, but rather** he is giving them **everything, nevertheless they are not קונה,** but according to רש"י if he gave them everything בבת אחת even if he said חצי they would be קונה!
+**ועוד מדמפליג בין אמר כולו לאמר חצי משמע דוקא אמר כולו קנו –**
+**And additionally since** the גמרא **differentiates whether he said כולו** (where the עבדים are קונה) **or whether he said חצי** (where they are not קונה), **this indicates that** the עבדים **are קונה only if he said כולו –**
+**אבל חצי אפילו פירש שלא חצי אחד נותן לשניהם אלא הכל אפילו הכי לא קנה⁶ –**
+**But if he said 'חצי', even if he specified that he is not giving them both the same half, but rather** he is giving them **everything, nevertheless they are not קונה,** but according to רש"י if he gave them everything בבת אחת even if he said חצי they would be קונה!
 תוספות offers his interpretation:
-**ונראה לרבינו שמואל דרבה לטעמיה דאית ליה⁷ בפרק שני דקידושין (דף נ,ב) –
-And it is the view of the ר"ש** that חצי חצי is never קונה even if he explicitly gave it all away, **for רבה follows his reasoning in the second פרק of** מסכת **קידושין –
-ובמי שהוציאוהו (עירובין נ,א) כל שאין בזה אחר זה אפילו בבת אחת אינו –
-And in** the פרק **מי שהוציאוהו that anything which is not** effective **when** it occurs **consecutively,** it **is not** effective **even** when it occurs **simultaneously –
-ובזה אחר זה לא קנה כיון דשייר⁸ –
-And** by חצי if it were done **consecutively, the** עבדים **would not be קונה, since he left over** part of the עבד, so therefore they will not be קונה even בב"א –
+**ונראה לרבינו שמואל דרבה לטעמיה דאית ליה⁷ בפרק שני דקידושין (דף נ,ב) –**
+**And it is the view of the ר"ש** that חצי חצי is never קונה even if he explicitly gave it all away, **for רבה follows his reasoning in the second פרק of** מסכת **קידושין –**
+**ובמי שהוציאוהו (עירובין נ,א) כל שאין בזה אחר זה אפילו בבת אחת אינו –**
+**And in** the פרק **מי שהוציאוהו that anything which is not** effective **when** it occurs **consecutively,** it **is not** effective **even** when it occurs **simultaneously –**
+**ובזה אחר זה לא קנה כיון דשייר⁸ –**
+**And** by חצי if it were done **consecutively, the** עבדים **would not be קונה, since he left over** part of the עבד, so therefore they will not be קונה even בב"א –
 תוספות responds to an anticipated difficulty:
-**ולא דמי לשיחרר חציו ומכר חציו⁹ דהתם הוי בזה אחר זה אם מכר חציו תחילה –
-And this** case of חצי **is not similar to** a case **where he freed half** the slave **and sold** half the slave בב"א where it is effective; **because there it** would be effective **בזה אח"ז if he first sold half** the slave and then freed the other half, so he is not משייר in the שחרור, however here by חצי חצי it can never take effect בזה אח"ז therefore it cannot take effect by ב"א.
+**ולא דמי לשיחרר חציו ומכר חציו⁹ דהתם הוי בזה אחר זה אם מכר חציו תחילה –**
+**And this** case of חצי **is not similar to** a case **where he freed half** the slave **and sold** half the slave בב"א where it is effective; **because there it** would be effective **בזה אח"ז if he first sold half** the slave and then freed the other half, so he is not משייר in the שחרור, however here by חצי חצי it can never take effect בזה אח"ז therefore it cannot take effect by ב"א.
 תוספות asks:
-**וקצת קשה לפירושו דאם כן כי אמר כולו נמי לא ליקני בבת אחת –
-And there is a slight difficulty with the explanation of the** ר"ש, **for if indeed it is so** that since it is not effective בזה אח"ז it is not effective even בב"א, **so even if he said 'כולו' it should also not be effective** even **בב"א –
-כיון דבזה אחר זה שני לא קני כמו במקדש שתי אחיות דאינן מקודשות –
-Since by בזה אח"ז the second** עבד **will not acquire** anything, so it should be **like** one who is **מקדש two sisters** that both **are not מקודשות –
-כיון דבזה אחר זה לא תפסי קדושין בשניה¹⁰ –
-Since** in a case where he was מקדש them **בזה אח"ז the קידושין does not take effect by the second one,** the same should be here that since if he gave them his assets בזה אח"ז the second one receives nothing so (even) if he gave it to both of them בב"א neither should receive anything!
+**וקצת קשה לפירושו דאם כן כי אמר כולו נמי לא ליקני בבת אחת –**
+**And there is a slight difficulty with the explanation of the** ר"ש, **for if indeed it is so** that since it is not effective בזה אח"ז it is not effective even בב"א, **so even if he said 'כולו' it should also not be effective** even **בב"א –**
+**כיון דבזה אחר זה שני לא קני כמו במקדש שתי אחיות דאינן מקודשות –**
+**Since by בזה אח"ז the second** עבד **will not acquire** anything, so it should be **like** one who is **מקדש two sisters** that both **are not מקודשות –**
+**כיון דבזה אחר זה לא תפסי קדושין בשניה¹⁰ –**
+**Since** in a case where he was מקדש them **בזה אח"ז the קידושין does not take effect by the second one,** the same should be here that since if he gave them his assets בזה אח"ז the second one receives nothing so (even) if he gave it to both of them בב"א neither should receive anything!
 תוספות explains why the rule of כל שאין וכו' does not apply everywhere:
-**אלא ודאי לא שייך כל שאינו בזה אחר זה אלא היכא שהראשון מונע את השני מלחול –
-Rather** the rule of **כל שאין בזה אח"ז is certainly not applicable unless the first** act **prevents the second** act **from taking effect –
-כמו בשתי אחיות שמונעים קידושי הראשונה מלחול קידושי שניה –
-As it is by the** case of **the two sisters that the קידושין of the first** sister **prevents the קידושין of the second** sister **from taking effect
-אבל הכא הא דלא קני שני בזה אחר זה לאו משום דלא חזי לקנות –
-However here** by the עבד **this that the second** עבד **cannot acquire** the assets where it was **בזה אחר זה is not because** the second עבד **is not fit to acquire** the assets (as it is by the second sister who is now not fit to be מקודשת to her sister’s husband because of her sister) –
-**אלא משום דכבר נסתלק הנותן ואין לו בהן כלום –
-Rather** the reason the second עבד is not קונה **is because the grantor has already been removed** from his assets **and he owns nothing of them** anymore; he has nothing what to give. The case of the two עבדים –
-**מידי דהוה אנותן כל נכסיו לשנים וכתב לכל א' נכסיי נתונין לך במתנה –
-Is similar** to a case where **one gives his assets to two people and wrote to each of them my assets are given to you as a gift –
-וזיכה להן בבת אחת דקנו כל הנכסים¹¹ –
-And he was מזכה** it **to them בב"א that they** both **acquire all the assets** equally –
+**אלא ודאי לא שייך כל שאינו בזה אחר זה אלא היכא שהראשון מונע את השני מלחול –**
+**Rather** the rule of **כל שאין בזה אח"ז is certainly not applicable unless the first** act **prevents the second** act **from taking effect –**
+**כמו בשתי אחיות שמונעים קידושי הראשונה מלחול קידושי שניה –**
+**As it is by the** case of **the two sisters that the קידושין of the first** sister **prevents the קידושין of the second** sister **from taking effect**
+**אבל הכא הא דלא קני שני בזה אחר זה לאו משום דלא חזי לקנות –**
+**However here** by the עבד **this that the second** עבד **cannot acquire** the assets where it was **בזה אחר זה is not because** the second עבד **is not fit to acquire** the assets (as it is by the second sister who is now not fit to be מקודשת to her sister’s husband because of her sister) –
+**אלא משום דכבר נסתלק הנותן ואין לו בהן כלום –**
+**Rather** the reason the second עבד is not קונה **is because the grantor has already been removed** from his assets **and he owns nothing of them** anymore; he has nothing what to give. The case of the two עבדים –
+**מידי דהוה אנותן כל נכסיו לשנים וכתב לכל א' נכסיי נתונין לך במתנה –**
+**Is similar** to a case where **one gives his assets to two people and wrote to each of them my assets are given to you as a gift –**
+**וזיכה להן בבת אחת דקנו כל הנכסים¹¹ –**
+**And he was מזכה** it **to them בב"א that they** both **acquire all the assets** equally –
 **ואין לדמות ממון הראוי לחלק ואיתיה לחצאין כדאמר התם¹² אמעשר :**
-**For we cannot compare money which can be separated and divided, as** the **גמרא** **states there concerning מעשר.**
+**For we cannot compare money which can be separated and divided, as** the **גמרא states there concerning מעשר.**
 
 SUMMARY
 רש"י maintains that the reason they are not קונה by חצי is because it may be the same חצי. According to the ר"ש they are not קונה even if it is a different חצי, since כל שאין בזה אח"ז אפי' בב"א אין. The difficulty with this is why are they קונה by כולו. There is a need to differentiate between קידושין and ממון which is divisible.
@@ -3585,9 +3585,9 @@ OVERVIEW
 The גמרא reconciles the two ברייתות, saying that the ברייתא which stated לא קנו is where it was בשטר אחד. The גמרא asked why then does the סיפא of this ברייתא state that if it was חצי חצי in one שטר they are not קונה, but why mention חצי (which is more reason not to be קונה [since he is משייר]), since the rule of לא קנו applies even if he said כולו. Our תוספות explains why the גמרא did not attempt to answer this question with the same answer it gave previously in a similar situation.²
 -------------------------------------
 תוספות responds to an anticipated difficulty:
-**הכא ליכא לשנויי תנא סיפא לגלויי ארישא³ –
-Here** the גמרא **could not have answered תנא סיפא לגלויי ארישא –
-דפשיטא דבשטר אחד אין חילוק⁴ בין אמר חצי חצי לאמר כולו:**
+**הכא ליכא לשנויי תנא סיפא לגלויי ארישא³ –**
+**Here** the גמרא **could not have answered תנא סיפא לגלויי ארישא –**
+**דפשיטא דבשטר אחד אין חילוק⁴ בין אמר חצי חצי לאמר כולו:**
 **For it is obvious** that the רישא is discussing even כולו, **for** if he gave them both **one שטר, there is no difference whether he said חצי חצי** or **whether he said כולו.** It is (the same) פסול in either case
 
 SUMMARY
@@ -3621,24 +3621,24 @@ footnotes:
 OVERVIEW
 The גמרא states that if an ox gored a חצי עבד וחצי בן חורין on the day he is supposed to work for his master, the payment for the damage by the ox is paid to his master. Our תוספות discusses the practical application of this הלכה
 ----------------------------------
-**היינו למשנה ראשונה¹ דלמשנה אחרונה² מעשה ידיו שלו³ –
-This** ruling that יום של רבו לרבו **is** only according **to the first משנה, however according to the last משנה, the handiwork of** the עבד **belongs to him –
-דבסמוך מדמי ליה למעוכב גט שחרור⁴ –
-For shortly** the גמרא **compares** a חעוחב"ח **to one who is held back** from marrying a בת ישראל because he does not have **a שטר שחרור –**
+**היינו למשנה ראשונה¹ דלמשנה אחרונה² מעשה ידיו שלו³ –**
+**This** ruling that יום של רבו לרבו **is** only according **to the first משנה, however according to the last משנה, the handiwork of** the עבד **belongs to him –**
+**דבסמוך מדמי ליה למעוכב גט שחרור⁴ –**
+**For shortly** the גמרא **compares** a חעוחב"ח **to one who is held back** from marrying a בת ישראל because he does not have **a שטר שחרור –**
 תוספות responds to the anticipated difficulty:⁵
-**ומיהו נפקא מינה אף למשנה אחרונה כגון בשל יתומים קטנים⁶ דלאו בני כפייה נינהו –
-However there is relevance** to this rule of יום רבו לרבו **even according to the משנה אחרונה** in a case where **for instance** the חצי עבד **belonged to minor orphans, who cannot be coerced** to free their חצי עבד –
-**או בחציה שפחה וחציה בת חורין⁷ ולא נהגו בה מנהג הפקר –
-Or in** a case of a **חציה שפחה וחציה בת חורין where they were not acting with her in a promiscuous manner –**
+**ומיהו נפקא מינה אף למשנה אחרונה כגון בשל יתומים קטנים⁶ דלאו בני כפייה נינהו –**
+**However there is relevance** to this rule of יום רבו לרבו **even according to the משנה אחרונה** in a case where **for instance** the חצי עבד **belonged to minor orphans, who cannot be coerced** to free their חצי עבד –
+**או בחציה שפחה וחציה בת חורין⁷ ולא נהגו בה מנהג הפקר –**
+**Or in** a case of a **חציה שפחה וחציה בת חורין where they were not acting with her in a promiscuous manner –**
 תוספות asks:
-**וקצת תימה כיון דלפי משנה אחרונה מעשה ידיו שלו –
-And it is slightly puzzling; since according to the משנה אחרונה the מעשה ידיו** of a חעוחב"ח **belong to** the עבד, but not to the master, so –**
-מה הרויח לעיל⁸ ההוא גברא דאקני לבנו קטן –
-Previously,** regarding **that person who was מקנה** his חצי עבד **to his minor son; what did he gain by it –
-והא מכי משחרריה חבריה לפלגיה מיד זכה העבד בעצמו והוה ליה מעוכב גט שחרור⁹ –
-For as soon as his partner freed his half, the עבד immediately acquired** ownership **for himself** that he is not required to work anymore for the remaining partner, **and he became a מעוכב גט שחרור –
-ואין יכול להקנות לבנו אלא מה שיש לעצמו בו אבל טפי לא –
-And** the remaining partner **can be מקנה to his son, only whatever rights he owns** in this עבד, **but no more,** so since he has no rights in the מעשה ידיו of the עבד, what did he gain by transferring ownership to his son; the עבד no longer works for them!****
+**וקצת תימה כיון דלפי משנה אחרונה מעשה ידיו שלו –**
+**And it is slightly puzzling; since according to the משנה אחרונה the מעשה ידיו** of a חעוחב"ח **belong to** the עבד, but not to the master, so –
+**מה הרויח לעיל⁸ ההוא גברא דאקני לבנו קטן –**
+**Previously,** regarding **that person who was מקנה** his חצי עבד **to his minor son; what did he gain by it –**
+**והא מכי משחרריה חבריה לפלגיה מיד זכה העבד בעצמו והוה ליה מעוכב גט שחרור⁹ –**
+**For as soon as his partner freed his half, the עבד immediately acquired** ownership **for himself** that he is not required to work anymore for the remaining partner, **and he became a מעוכב גט שחרור –**
+**ואין יכול להקנות לבנו אלא מה שיש לעצמו בו אבל טפי לא –**
+**And** the remaining partner **can be מקנה to his son, only whatever rights he owns** in this עבד, **but no more,** so since he has no rights in the מעשה ידיו of the עבד, what did he gain by transferring ownership to his son; the עבד no longer works for them!
 תוספות answers:
 **ושמא הקנה לבנו קודם ששחררו חבירו¹⁰ לפי שהיה יודע שחברו היה רוצה לשחרר חלקו:**
 **And perhaps he was מקנה** the עבד **to his son before his partner freed** the עבד, **for he realized that his partner wants to free his share** of the עבד.
@@ -3682,30 +3682,30 @@ footnotes:
 OVERVIEW
 רבא rules in a case where one hit someone and damaged his hand, but it can be healed that the מזיק only pays for his inability to work during his rehabilitation (שבת), but does not pay for his decrease in value (נזק) if he were to be sold as a slave. The גמרא comments that if the damage was done by an animal, there would be no payment at all, since an animal pays only for נזק but not for שבת.
 -------------------------------
-**יש רוצים לפטור את השוכר או שואל סוס מחבירו –
-There are those who want to exempt, one who rents or borrows a horse from his friend, from paying** for any damage sustained by the horse –
-**אפילו הוזק בפשיעה ונתבטל הרבה ממלאכתו כיון דסופו לחזור להתרפאות –
-Even if the** horse **was injured through negligence and was not able to work for a long time, since eventually** the horse **will be healed**; their reasoning is **–
-דכי היכי דדרשינן איש בעמיתו¹ ולא שור בעמיתו –
-For just as we expound** the פסוק of **איש בעמיתו** (a man to his friend)**, but not שור בעמיתו** regarding שבת that the בעל השור in only חייב for נזק if he injured a person –
-**הכי נמי דרשינן איש בעמיתו ולא איש בשור –
-We also expound איש בעמיתו** (is חייב בד' דברים), **but not איש בשור;** if a person damages a שור there is no חיוב of ד' דברים **–
-ואין לחלק² בין שומרים לאדם המזיק –
-And we cannot differentiate between guardians** (who are perhaps חייב בד' דברים) **and a person who damages** (who is not חייב) **–
-מדפריך בבבא קמא (דף ד,ב) ותו³ שומר חנם והשואל כולי אדם דאזיק שור הוא –
-Since** the גמרא **asks in** מסכת **ב"ק; ‘but a ש"ח and a borrower, etc. are all** cases **of a person who damaged an ox’ –**
+**יש רוצים לפטור את השוכר או שואל סוס מחבירו –**
+**There are those who want to exempt, one who rents or borrows a horse from his friend, from paying** for any damage sustained by the horse –
+**אפילו הוזק בפשיעה ונתבטל הרבה ממלאכתו כיון דסופו לחזור להתרפאות –**
+**Even if the** horse **was injured through negligence and was not able to work for a long time, since eventually** the horse **will be healed**; their reasoning is **–**
+**דכי היכי דדרשינן איש בעמיתו¹ ולא שור בעמיתו –**
+**For just as we expound** the פסוק of **איש בעמיתו** (a man to his friend)**, but not שור בעמיתו** regarding שבת that the בעל השור in only חייב for נזק if he injured a person –
+**הכי נמי דרשינן איש בעמיתו ולא איש בשור –**
+**We also expound איש בעמיתו** (is חייב בד' דברים), **but not איש בשור;** if a person damages a שור there is no חיוב of ד' דברים **–**
+**ואין לחלק² בין שומרים לאדם המזיק –**
+**And we cannot differentiate between guardians** (who are perhaps חייב בד' דברים) **and a person who damages** (who is not חייב) **–**
+**מדפריך בבבא קמא (דף ד,ב) ותו³ שומר חנם והשואל כולי אדם דאזיק שור הוא –**
+**Since** the גמרא **asks in** מסכת **ב"ק; ‘but a ש"ח and a borrower, etc. are all** cases **of a person who damaged an ox’ –**
 תוספות replies to an anticipated question:
-**והא דפריך בריש הנחנקין (סנהדרין פד,ב) הכחישה באבנים הכי נמי דלא מיחייב⁴ –
-And this which** the גמרא **asks in the beginning of** פרק **הנחנקין, ‘if he weakened** the animal **by** loading it **with stones, is it indeed so that he will be liable’?!
-היינו בהכחשה דלא הדרא⁵ –
-There** we are discussing **a weakening that will not go back;** the animal will be permanently weakened –
+**והא דפריך בריש הנחנקין (סנהדרין פד,ב) הכחישה באבנים הכי נמי דלא מיחייב⁴ –**
+**And this which** the גמרא **asks in the beginning of** פרק **הנחנקין, ‘if he weakened** the animal **by** loading it **with stones, is it indeed so that he will be liable’?!**
+**היינו בהכחשה דלא הדרא⁵ –**
+**There** we are discussing **a weakening that will not go back;** the animal will be permanently weakened –
 תוספות offers a differing view:
-**ורבינו חיים⁶ אומר דלא שייך שבת אלא באדם דשבתו לא הוי בכלל נזק –
-And the ר"ח says that** the concept of an independent **שבת is not applicable, only by a person, for his שבת is not included in the נזק** payment –
-**דמשום שבת לא פחתי דמיו כל כך⁷ –
-Since the monetary** value **of a person does not decrease that much on account of שבת –
-אבל שור פשיטא דשבתו בכלל נזק הוא דפחתי דמיו⁸ –
-However by an ox it is obvious that his שבת** payment **is part of his נזק** payment, **because his value decreases** on account of his שבת –
+**ורבינו חיים⁶ אומר דלא שייך שבת אלא באדם דשבתו לא הוי בכלל נזק –**
+**And the ר"ח says that** the concept of an independent **שבת is not applicable, only by a person, for his שבת is not included in the נזק** payment –
+**דמשום שבת לא פחתי דמיו כל כך⁷ –**
+**Since the monetary** value **of a person does not decrease that much on account of שבת –**
+**אבל שור פשיטא דשבתו בכלל נזק הוא דפחתי דמיו⁸ –**
+**However by an ox it is obvious that his שבת** payment **is part of his נזק** payment, **because his value decreases** on account of his שבת –
 **ומתחלה כשהוזק שמין אותו כמה דמיו פחותים⁹ לימכר:**
 **And initially when he was injured we assess** the ox **how much has his selling** price **decreased.**
 
@@ -3744,12 +3744,12 @@ footnotes:
 OVERVIEW
 The גמרא posed a query; does the master of an עבד who is¹ מעוכב גט שחרור receive the קנס of שלושים שקלים if this עבד is killed by an animal. The גמרא cited a ברייתא which states that the קנס of a חצי עבד וחצי בן חורין is given half to the master and half to his heirs. The גמרא initially assumed that this ברייתא is following the משנה אחרונה, where all agree that we force the remaining partner to free the slave (he is a מעוכב גט שחרור) and nevertheless the master receives (half of) the קנס. Our תוספות explains why we cannot use this reasoning to resolve a previously cited contradiction.
 -------------------------------
-**ולעיל² לא בעי לאוקומי הא דנותן חצי קנס לרבו למשנה אחרונה³ –
-But previously** the גמרא **did not want to establish that the** ברייתא which rules **that he gives half the קנס to his master, follows the משנה אחרונה –
-דקנסא לרבו מעשה ידיו לעצמו⁴ –
-Where** assume that the **קנס belongs to the master and** the slave’s **handiwork belongs to him –
-והא דנגחו שור יום של רבו לרבו הוי למשנה ראשונה כדפרישית לעיל⁵ –
-And that** ברייתא **where an ox gored** and injured the עבד, **if it was יום של רבו,** the payment goes **לרבו,** that ברייתא **is according to the משנה ראשונה as I explained previously;** the reason the גמרא did not offer this resolution –
+**ולעיל² לא בעי לאוקומי הא דנותן חצי קנס לרבו למשנה אחרונה³ –**
+**But previously** the גמרא **did not want to establish that the** ברייתא which rules **that he gives half the קנס to his master, follows the משנה אחרונה –**
+**דקנסא לרבו מעשה ידיו לעצמו⁴ –**
+**Where** assume that the **קנס belongs to the master and** the slave’s **handiwork belongs to him –**
+**והא דנגחו שור יום של רבו לרבו הוי למשנה ראשונה כדפרישית לעיל⁵ –**
+**And that** ברייתא **where an ox gored** and injured the עבד, **if it was יום של רבו,** the payment goes **לרבו,** that ברייתא **is according to the משנה ראשונה as I explained previously;** the reason the גמרא did not offer this resolution –
 **כי היכי דלא לפשוט⁶ בעיא דהכא:**
 **Is in order that we should not resolve the query here** whether a מעוכב גט שחרור receives קנס at all
 
@@ -3786,9 +3786,9 @@ OVERVIEW
 The גמרא queried whether the master of a מעוכב גט שחרור receives the קנס. The גמרא assumed that if the master receives the קנס, it is obvious that if someone wounded a מעוכב גט שחרור, the payment would go to the master. תוספות rationalizes this assumption.
 ---------------------------
 תוספות responds to an anticipated difficulty:
-**אף על גב דמעשה ידיו לעצמו¹ כיון דקנסא לרבו חבלה נמי לרבו –
-Even though** that **the handiwork** of a מעוכב גט שחרור **belongs to** the slave, nevertheless **since the קנס belongs to the master** (according to the current assumption)**,** the payment for **a wound also belongs to the master –
-דמה² לי קטליה כולו ומה לי קטליה פלגא:**
+**אף על גב דמעשה ידיו לעצמו¹ כיון דקנסא לרבו חבלה נמי לרבו –**
+**Even though** that **the handiwork** of a מעוכב גט שחרור **belongs to** the slave, nevertheless **since the קנס belongs to the master** (according to the current assumption)**,** the payment for **a wound also belongs to the master –**
+**דמה² לי קטליה כולו ומה לי קטליה פלגא:**
 **For what** difference does it make **whether he killed him completely** (where קנסא לרבו) **or whether he killed him halfway** (meaning wounding him) in both cases the payment is to the master.
 
 SUMMARY
@@ -3819,8 +3819,8 @@ footnotes:
 OVERVIEW
 The גמרא says that (the מכריעין maintain) regarding a slave who goes free because one of his limbs were cut off (as opposed to going free because of שן ועין), requires a גט שחרור to be completely free, since this mode of emancipation is not stated explicitly in the תורה, rather it is expounded by the חכמים.¹ Our תוספות explains why this should make a difference.
 ----------------------------
-**אומר רבינו תם דחיישינן שמא ימצאנו בשוק ויאמר לו עבדי אתה² –
-The ר"ת says that** regarding this עבד who is going free because of the (other) ראשי אברים, **we are concerned perhaps** his master **will find him in the marketplace and say to him, ‘you are my slave’;** therefore we require the master to write a שטר שחרור for this עבד, so the master cannot make such a claim later on –
+**אומר רבינו תם דחיישינן שמא ימצאנו בשוק ויאמר לו עבדי אתה² –**
+**The ר"ת says that** regarding this עבד who is going free because of the (other) ראשי אברים, **we are concerned perhaps** his master **will find him in the marketplace and say to him, ‘you are my slave’;** therefore we require the master to write a שטר שחרור for this עבד, so the master cannot make such a claim later on –
 **אבל בשן ועין לא חיישינן³ דזיל קרי בי רב הוא:**
 **However** if the עבד was freed because **his שן ועין** were knocked out, **we are not concerned** that the master will claim 'עבדי אתה', for everyone knows that an עבד is freed with שן ועין, since **it is clearly written in the תורה!**
 **Summary**
@@ -3852,17 +3852,17 @@ footnotes:
 OVERVIEW
 The גמרא posed a query whether a מעוכב גט שחרור (whose master was a כהן) may continue to eat תרומה (until he receives his גט שחרור) or not. תוספות reconciles our גמרא with a seemingly contradictory גמרא.
 ---------------------------------
-**הך בעיא לא אתיא אליבא דריש לקיש דריש פרק בתרא דכריתות² (כד,ב) –
-This query** (whether a מג"ש eats תרומה) **is not according to ר"ל in the beginning of the last פרק of** מסכת **כריתות –
-דמסקינן³ אליבא דרבן שמעון בן גמליאל⁴ דמעוכב גט שחרור אוכל בתרומה –**
+**הך בעיא לא אתיא אליבא דריש לקיש דריש פרק בתרא דכריתות² (כד,ב) –**
+**This query** (whether a מג"ש eats תרומה) **is not according to ר"ל in the beginning of the last פרק of** מסכת **כריתות –**
+**דמסקינן³ אליבא דרבן שמעון בן גמליאל⁴ דמעוכב גט שחרור אוכל בתרומה –**
 **Who concludes that according to [the ת"ק of] רשב"ג, a מג"ש eats תרומה –**
 תוספות offers an alternate reconciliatory view:
-**אי נמי יש לחלק דהתם במעוכב גט שחרור על ידי הפקר אוכל בתרומה –
-Or one** may **also differentiate that there** in כריתות we are discussing a **מג"ש on account of הפקר;** this עבד **eats תרומה –
-כמו שמותר בשפחה כדפרישית לעיל⁵ –
-Just as he is permitted** to be **with a שפחה כנענית as I explained previously –
-והכא איירי בחציו עבד⁶ וחציו בן חורין:
-However** the query **here** **is by a חעוחב"ח** where he is אסור בשפחה כנענית and therefore there is the query whether he may eat תרומה or not.
+**אי נמי יש לחלק דהתם במעוכב גט שחרור על ידי הפקר אוכל בתרומה –**
+**Or one** may **also differentiate that there** in כריתות we are discussing a **מג"ש on account of הפקר;** this עבד **eats תרומה –**
+**כמו שמותר בשפחה כדפרישית לעיל⁵ –**
+**Just as he is permitted** to be **with a שפחה כנענית as I explained previously –**
+**והכא איירי בחציו עבד⁶ וחציו בן חורין:**
+**However** the query **here is by a חעוחב"ח** where he is אסור בשפחה כנענית and therefore there is the query whether he may eat תרומה or not.
 
 SUMMARY
 We can either assume that the rules of a מג"ש eating תרומה are the same for all types of מג"ש, or we can say that even if a מג"ש ע"י הפקר eats תרומה, there may still be a doubt by a מג"ש who is a חעוחב"ח.
@@ -3900,17 +3900,17 @@ OVERVIEW
 רב משרשיא ruled that if the baby of a כהנת got mixed up with the baby of her שפחה, both children may eat תרומה. Our תוספות reconciles our גמרא with a seemingly contradictory גמרא.
 ------------------------------
 תוספות anticipates a difficulty:
-**והא דאמרינן בפרק קמא דכתובות (דף יג,ב) גבי עשרה כהנים ופירש אחד מהם ובעל –
-And this which** שמואל **stated in the first פרק of** מסכת **כתובות regarding ten כהנים** who were before us **and one of them separated** himself from the group **and was בועל** a woman; the rule is –
-**הולד שתוקי¹ שמשתיקין אותו מדין כהונה**² **–
-That the child is a שתוקי,** meaning **that we silence him from the rights of כהונה –
-מדכתיב³ והיתה לו ולזרעו אחריו שיהא זרעו מיוחס אחריו⁴ –
-Since it is written, ‘and** (the כהונה) **shall be for him and his children after him’** we expound this to mean **that his children should be identified after him** (the father) –
+**והא דאמרינן בפרק קמא דכתובות (דף יג,ב) גבי עשרה כהנים ופירש אחד מהם ובעל –**
+**And this which** שמואל **stated in the first פרק of** מסכת **כתובות regarding ten כהנים** who were before us **and one of them separated** himself from the group **and was בועל** a woman; the rule is –
+**הולד שתוקי¹ שמשתיקין אותו מדין כהונה**² **–**
+**That the child is a שתוקי,** meaning **that we silence him from the rights of כהונה –**
+**מדכתיב³ והיתה לו ולזרעו אחריו שיהא זרעו מיוחס אחריו⁴ –**
+**Since it is written, ‘and** (the כהונה) **shall be for him and his children after him’** we expound this to mean **that his children should be identified after him** (the father) –
 תוספות responds:
-**הא אמרינן בפרק נושאין על האנוסה (יבמות דף ק,ב) דזרעו מיוחס אחריו דרבנן –
-However** the גמרא **states in פרק נושאין על האנוסה that** this requirement of **זרעו מיוחס אחריו is a Rabbinic** decree –
-**וכי גזור רבנן בזנות⁵ בנישואין לא גזרו⁶ –
-And when did the רבנן ordain** this decree **only in** a case of **זנות,** however if it was a legitimate **marriage they did not** issue this **decree –**
+**הא אמרינן בפרק נושאין על האנוסה (יבמות דף ק,ב) דזרעו מיוחס אחריו דרבנן –**
+**However** the גמרא **states in פרק נושאין על האנוסה that** this requirement of **זרעו מיוחס אחריו is a Rabbinic** decree –
+**וכי גזור רבנן בזנות⁵ בנישואין לא גזרו⁶ –**
+**And when did the רבנן ordain** this decree **only in** a case of **זנות,** however if it was a legitimate **marriage they did not** issue this **decree –**
 תוספות offers an alternate solution:
 **אי נמי⁷ הכא לאחר שנולדו נתערבו:**
 **Or** you may **also** say that **here they became mixed up after they were born;** initially we were aware who was the child of the כהן and who his father was, therefore he is מיוחס אחריו even though that later they became mixed up
@@ -3949,16 +3949,16 @@ footnotes:
 OVERVIEW
 The גמרא posed a query whether the owner of a slave can sell only the קנס aspect which the slave possesses.¹ תוספות explains why the query was not whether he can sell the קנס itself (instead of selling the עבד for his קנס).
 ---------------------------------
-**מכר קנס של עבד לא מיבעיא ליה דאפילו לרבי מאיר² לא קני דהא לא עבידי דאתי³ –
-He did not query** what the rule would be if **he sold the קנס of the עבד, for even according to ר"מ,** the buyer **would not acquire** the rights to the קנס, **since it is not expected to come –
-כדקאמרינן וכל שכן לרבנן –
-As** the גמרא **states; and certainly according to the רבנן,** the buyer will not acquire the קנס, since they maintain אין אדם מקנה דבר שלא בא לעולם –
-**אלא במכרו רבו לקנס מיבעיא ליה דדילמא אפילו לרבנן קני להו כמו דקל לפירותיו⁴ –
-Rather the query is where the master sold the slave for** the rights **to the קנס** (which the master possesses in this slave) in which case **perhaps** **even according to the רבנן** the buyer **will acquire it, just as in** the case where one sells **a tree for its fruit –
-כדאמרינן הא קאי שור והא קאי עבד⁵ –
-As** the גמרא **states, ‘the ox is standing and the עבד is standing** before us’, so it is not comparable to the rule of א"א מקנה דבר שלב"ל; this is one side of the query –
-**או דלמא אפילו לרבי מאיר לא קני דלא דמי [לפירות דקל] –
-Or perhaps even according to ר"מ** the buyer **will not acquire** the קנס **for it is not similar [**even **to the fruits of a tree]**
+**מכר קנס של עבד לא מיבעיא ליה דאפילו לרבי מאיר² לא קני דהא לא עבידי דאתי³ –**
+**He did not query** what the rule would be if **he sold the קנס of the עבד, for even according to ר"מ,** the buyer **would not acquire** the rights to the קנס, **since it is not expected to come –**
+**כדקאמרינן וכל שכן לרבנן –**
+**As** the גמרא **states; and certainly according to the רבנן,** the buyer will not acquire the קנס, since they maintain אין אדם מקנה דבר שלא בא לעולם –
+**אלא במכרו רבו לקנס מיבעיא ליה דדילמא אפילו לרבנן קני להו כמו דקל לפירותיו⁴ –**
+**Rather the query is where the master sold the slave for** the rights **to the קנס** (which the master possesses in this slave) in which case **perhaps even according to the רבנן** the buyer **will acquire it, just as in** the case where one sells **a tree for its fruit –**
+**כדאמרינן הא קאי שור והא קאי עבד⁵ –**
+**As** the גמרא **states, ‘the ox is standing and the עבד is standing** before us’, so it is not comparable to the rule of א"א מקנה דבר שלב"ל; this is one side of the query –
+**או דלמא אפילו לרבי מאיר לא קני דלא דמי [לפירות דקל] –**
+**Or perhaps even according to ר"מ** the buyer **will not acquire** the קנס **for it is not similar [**even **to the fruits of a tree]**
 **שהפירות יוצאים מגוף הדקל ועבידי דאתו אבל קנסא מעלמא אתי⁶ ולא עבידי דאתי:**
 **For the fruits come from the body of the tree** (which exists) **and they usually grow** from the tree, **however the קנס comes from elsewhere and לא עבידי דאתי.**
 
@@ -3998,23 +3998,23 @@ OVERVIEW
 The גמרא cited a ברייתא, which stated that even a קנין כספו (a slave) which is not worth a פרוטה, can also eat תרומה. The גמרא asked if one can sell his slave for קנס, how can there be a slave (קנין כספו) who is not worth a פרוטה.¹ This proves that a slave cannot be sold (only) for his קנס. Our תוספות challenges and explains this proof.
 ------------------------------
 תוספות asks:
-**ואם תאמר כי אמר נמי דאינו מכור תקשי ליה –
-And if you will say; even if we assume that** if an עבד is sold for his קנס **it is not a** valid **sale,** the גמרא **can** still **ask –
-מי איכא עבדא דלא מזדבן לקנסא שיוכל למכרו כולו לגמרי² –
-‘Is there a slave who cannot be sold for his קנס; since he can sell the entire** slave **completely –**
+**ואם תאמר כי אמר נמי דאינו מכור תקשי ליה –**
+**And if you will say; even if we assume that** if an עבד is sold for his קנס **it is not a** valid **sale,** the גמרא **can** still **ask –**
+**מי איכא עבדא דלא מזדבן לקנסא שיוכל למכרו כולו לגמרי² –**
+**‘Is there a slave who cannot be sold for his קנס; since he can sell the entire** slave **completely –**
 תוספות answers:
-**ויש לומר דלא ימצא קונים שיקנוהו לגמרי –
-And one can say that he will not find buyers who** are willing **to buy** the slave **completely;** they won’t be willing to do it –
-**אפילו לא לפרנסו שיוכל לומר עשה³ עמי ואיני זנך⁴ –
-Even** if they **will not feed him, for** the rule is that the master can say to his slave, **‘work for me, but I will not feed you’ –
-מכל מקום מימנעי אינשי לקנותו שלא יהא רגיל אצלם –
-But nevertheless people will refrain from buying him, so that he will not be by them frequently;** therefore he is not worth even a שוה פרוטה.This is true only if he has to buy him completely⁵ **–
-אבל אם מכרו לקנס מכור זמנין דזבני ליה⁶ –
-However if** the rule is that **a sale for קנס** only, **is a** valid **sale, occasionally** people **will buy him,** therefore he is worth a שוה פרוטה –****
+**ויש לומר דלא ימצא קונים שיקנוהו לגמרי –**
+**And one can say that he will not find buyers who** are willing **to buy** the slave **completely;** they won’t be willing to do it –
+**אפילו לא לפרנסו שיוכל לומר עשה³ עמי ואיני זנך⁴ –**
+**Even** if they **will not feed him, for** the rule is that the master can say to his slave, **‘work for me, but I will not feed you’ –**
+**מכל מקום מימנעי אינשי לקנותו שלא יהא רגיל אצלם –**
+**But nevertheless people will refrain from buying him, so that he will not be by them frequently;** therefore he is not worth even a שוה פרוטה.This is true only if he has to buy him completely⁵ **–**
+**אבל אם מכרו לקנס מכור זמנין דזבני ליה⁶ –**
+**However if** the rule is that **a sale for קנס** only, **is a** valid **sale, occasionally** people **will buy him,** therefore he is worth a שוה פרוטה –
 תוספות offers an alternate solution
-**ועוד יש לומר דאפילו מוכרו כולו לגמרי אינו מכור⁷ –
-And additionally one can say that even if he sells** this עבד **completely, it is not a sale –
-דהא אינו שוה כלום ואינו מוכרו אלא לקנס ולקנס אינו מכור:**
+**ועוד יש לומר דאפילו מוכרו כולו לגמרי אינו מכור⁷ –**
+**And additionally one can say that even if he sells** this עבד **completely, it is not a sale –**
+**דהא אינו שוה כלום ואינו מוכרו אלא לקנס ולקנס אינו מכור:**
 **Since** intrinsically this עבד **is worthless, so he is being sold only for קנס and there is no sale for קנס** only (if this is what we assume), therefore he is not worth even a שוה פרוטה.
 
 SUMMARY
@@ -4052,8 +4052,8 @@ footnotes:
 OVERVIEW
 The גמרא posed a query what is the ruling if a חצי עבד וחצי בן חורין was מקדש a בת ישראל, is she מקודשת or not. This query is valid (the גמרא says) whether we assume that התקדשי לי לחציי is מקודשת,¹ or whether we maintains חצייך מקודשת לי אינה מקודשת.
 ------------------------------
-**וגבי אשה קאמר אם תמצא לומר חצייך מקודשת לי² אינה מקודשת –
-And regarding** the half of **the woman** the גמרא **states, את"ל** when he says **‘half of you should be מקודשת לי’, she is not מקודשת;** in either את"ל the query is still valid –
+**וגבי אשה קאמר אם תמצא לומר חצייך מקודשת לי² אינה מקודשת –**
+**And regarding** the half of **the woman** the גמרא **states, את"ל** when he says **‘half of you should be מקודשת לי’, she is not מקודשת;** in either את"ל the query is still valid –
 תוספות comments:
 **והוי מצי למימר איפכא³ אלא האמת נקט⁴ דהכי מסיק בפרק קמא דקידושין (דף ז,ב):**
 **And the** גמרא **could have stated** the את"ל **in the opposite manner, but he chose the truth, for this is how** the גמרא **concludes in the first פרק of** מסכת **קידושין.**
@@ -4089,25 +4089,25 @@ OVERVIEW
 The גמרא queried in a case where a חצי עבד וחצי בן חורין was מקדש a בת ישראל, whether the קידושין are valid. The גמרא cited a ברייתא, which stated that if a שור killed a חעוחב"ח, half the קנס goes to his (remaining) master and the other half goes to his heirs. The גמרא infers from this that קידושיו קידושין, for if it is not a valid קידושין, how can he have heirs. תוספות analyzes this proof.
 ------------------------------
 תוספות asks:
-**תימה דמה תולה יורשין בקידושין¹ והלא בנו מן הפנויה יורשו –
-It is astounding! For why does he associate heirs with קידושין, for is not one’s son from an unmarried** woman **his heir;** תוספות proves this **–
-כדאמר (יבמות דף ק,ב) גבי עשרה כהנים שפירש אחד מהן ובעל דהולד שתוקי² –
-As** שמואל **ruled regarding ten כהנים, where one of them** (who remains unknown) **separated** himself from the group, **and had relations, that child** who is from this relationship, **is a שתוקי,** meaning
-**שמשתקין אותו מכנסי אביו משום דלא ידעינן אבוה מנו –
-That we silence him from the estate of his father, because we do not know who is father is,** however if we would know, the child would inherit, even though there was no קידושין (and she is a פנויה) **–
-ואפילו³ בנו ממזר מערוה דלא תפסי בה קידושין –
-And even if his son is a ממזר from an incestuous relation where קידושין do not take effect,** nevertheless –
-**תנן בפרק שני דיבמות (דף כב,א) דהוי בנו לכל דבר והיינו ליורשו –
-The משנה taught in the second פרק of** מסכת **יבמות that** this ממזר **is considered his son for all matters; this means that** the son **inherits him –
-והכא אי תפסי בה קידושין גרע טפי⁴ דאתי צד עבדות ומשתמש באשת איש –
-And here** by the חעוחב"ח **if קידושין would be effective it is even worse** for the עבד, **for the עבד part would be in a relationship with an א"א –
-כדאמרינן [בהחולץ] (שם דף מה,א⁵) –
-As** the גמרא **states in פרק החולץ.**
+**תימה דמה תולה יורשין בקידושין¹ והלא בנו מן הפנויה יורשו –**
+**It is astounding! For why does he associate heirs with קידושין, for is not one’s son from an unmarried** woman **his heir;** תוספות proves this **–**
+**כדאמר (יבמות דף ק,ב) גבי עשרה כהנים שפירש אחד מהן ובעל דהולד שתוקי² –**
+**As** שמואל **ruled regarding ten כהנים, where one of them** (who remains unknown) **separated** himself from the group, **and had relations, that child** who is from this relationship, **is a שתוקי,** meaning
+**שמשתקין אותו מכנסי אביו משום דלא ידעינן אבוה מנו –**
+**That we silence him from the estate of his father, because we do not know who is father is,** however if we would know, the child would inherit, even though there was no קידושין (and she is a פנויה) **–**
+**ואפילו³ בנו ממזר מערוה דלא תפסי בה קידושין –**
+**And even if his son is a ממזר from an incestuous relation where קידושין do not take effect,** nevertheless –
+**תנן בפרק שני דיבמות (דף כב,א) דהוי בנו לכל דבר והיינו ליורשו –**
+**The משנה taught in the second פרק of** מסכת **יבמות that** this ממזר **is considered his son for all matters; this means that** the son **inherits him –**
+**והכא אי תפסי בה קידושין גרע טפי⁴ דאתי צד עבדות ומשתמש באשת איש –**
+**And here** by the חעוחב"ח **if קידושין would be effective it is even worse** for the עבד, **for the עבד part would be in a relationship with an א"א –**
+**כדאמרינן [בהחולץ] (שם דף מה,א⁵) –**
+**As** the גמרא **states in פרק החולץ.**
 תוספות answers:
-**ויש לומר דסבר הש"ס דאם איתא דלאו בר קדושין הוא אין בנו מתייחס אחריו –
-And one can say that the גמרא maintains that if indeed** the חעוחב"ח **cannot perform קידושין, his son is not related to him** (he is not considered his son and cannot inherit him) –
-**ולא דמי לעריות דתפסי בה קדושין לעלמא –
-And it is not comparable to incestuous relationships, where קידושין is effective** by these people **with** people **in general** (they can marry others, therefore their children inherit them) –
+**ויש לומר דסבר הש"ס דאם איתא דלאו בר קדושין הוא אין בנו מתייחס אחריו –**
+**And one can say that the גמרא maintains that if indeed** the חעוחב"ח **cannot perform קידושין, his son is not related to him** (he is not considered his son and cannot inherit him) –
+**ולא דמי לעריות דתפסי בה קדושין לעלמא –**
+**And it is not comparable to incestuous relationships, where קידושין is effective** by these people **with** people **in general** (they can marry others, therefore their children inherit them) –
 **אבל האי דלאו בר קדושין הוא בשום מקום אין הבן⁶ מתייחס אחריו:**
 **However this** חעוחב"ח **who can never make an effective קידושין anywhere, his child is not related to him.**
 
@@ -4150,12 +4150,12 @@ OVERVIEW
 רב חסדא ruled regarding a woman who was half-slave and half free, and she received קידושין from ראובן and then she was freed completely and married שמעון (who is the brother of ראובן) and then ראובן ושמעון both died childless, this widow may receive יבום from לוי (the brother of ראובן ושמעון) and she is not considered a wife of two מתים (who is not eligible for יבום).
 ------------------------------------
 תוספות asks:
-**ואם תאמר והכא מאי נפקא מינה אם היא אשת שני מתים –
-And if you will say; but here why should I care if she is a wife of two מתים –
-הא אמרינן בפרק ד' אחין (יבמות דף לא,ב) דזיקת שני יבמין דרבנן –
-Since** the גמרא **states in פרק ד' אחין that** the prohibition **regarding a זיקה of two brothers is** merely **מדרבנן,** [and the פסוק is (presumably) only an אסמכתא] **–
-גזירה שמא יאמרו שתי יבמות הבאות מבית אחד² מתיבמות³ וזה לא שייך הכא⁴ –
-It is an injunction;** for if you will allow יבום in this case **perhaps** people **will say two יבמות who come from one house can be מתייבם, but this** concern **is not applicable here.**
+**ואם תאמר והכא מאי נפקא מינה אם היא אשת שני מתים –**
+**And if you will say; but here why should I care if she is a wife of two מתים –**
+**הא אמרינן בפרק ד' אחין (יבמות דף לא,ב) דזיקת שני יבמין דרבנן –**
+**Since** the גמרא **states in פרק ד' אחין that** the prohibition **regarding a זיקה of two brothers is** merely **מדרבנן,** [and the פסוק is (presumably) only an אסמכתא] **–**
+**גזירה שמא יאמרו שתי יבמות הבאות מבית אחד² מתיבמות³ וזה לא שייך הכא⁴ –**
+**It is an injunction;** for if you will allow יבום in this case **perhaps** people **will say two יבמות who come from one house can be מתייבם, but this** concern **is not applicable here.**
 תוספות answers:
 **ויש לומר דהתם⁵ במאמר דרבנן הויא זיקת ב' יבמין דרבנן אבל בעלמא⁶ הוי⁷ דאורייתא:**
 **And one can say; that there where** the **זיקת ב' יבמין was through a מאמר דרבנן,** indeed the prohibition is only **מדרבנן** (because of the גזירה שמא יאמרו וכו'); **however generally** the prohibition for זיקת ב' יבמין **is מה"ת.**
@@ -4191,13 +4191,13 @@ footnotes:
 Overview¹
 רב חסדא explained that this חצי שפחה וחצי בת חורין that married ראובן and then שמעון is fit to be מתייבם by לוי and she is not considered אשת שתי המתים, since it is a מה נפשך, for if the קידושין of ראובן are valid,² she is not מקודשת to שמעון, and if the קידושי ראובן are not valid, she is מקודשת only to שמעון. Our תוספות discusses why רב חסדא needed to resort to a מה נפשך.
 ----------------------------------
-**פירש בקונטרס³ דמשום פלוגתא דאמוראי דלעיל⁴ מספקא ליה הי מינייהו הוו קידושין⁵ –
-רש"י explained that since previously there is a dispute** between **the אמוראים** (whether קידושין are תופס by a חשוחב"ח) therefore רב חסדא **was in doubt which קידושין of the** two brothers is valid –****
+**פירש בקונטרס³ דמשום פלוגתא דאמוראי דלעיל⁴ מספקא ליה הי מינייהו הוו קידושין⁵ –**
+**רש"י explained that since previously there is a dispute** between **the אמוראים** (whether קידושין are תופס by a חשוחב"ח) therefore רב חסדא **was in doubt which קידושין of the** two brothers is valid –
 תוספות asks:
-**וקשה דרב חסדא גופיה פשיטא ליה דהוו קידושין –
-And there is a difficulty** with פרש"י, **since it is obvious to ר"ח himself** (who is making this ruling and saying this מה נפשך) **that it is a** valid **קידושין –
-ורבה בר רב הונא נמי חזר בו מכח דברי רב חסדא –
-And even רבה בר ר"ה retracted on account of sרב חסדא' argument**, and agreed that she is מקודשת,**** so there is no ספק here at all, seemingly she is מקודשת לראובן! Why the מה נפשך?!
+**וקשה דרב חסדא גופיה פשיטא ליה דהוו קידושין –**
+**And there is a difficulty** with פרש"י, **since it is obvious to ר"ח himself** (who is making this ruling and saying this מה נפשך) **that it is a** valid **קידושין –**
+**ורבה בר רב הונא נמי חזר בו מכח דברי רב חסדא –**
+**And even רבה בר ר"ה retracted on account of sרב חסדא' argument**, and agreed that she is מקודשת, so there is no ספק here at all, seemingly she is מקודשת לראובן! Why the מה נפשך?!
 תוספות offers his interpretation:
 **ונראה דמספקא ליה אי גמרי קדושי ראשון⁶ אי פקעי:**
 **And it appears** to תוספות that ר"ח **was in doubt whether the first קידושין are completed or they are uprooted**, when she was emancipated completely**.**
@@ -4234,30 +4234,30 @@ OVERVIEW
 רב נחמן maintains in the case of a חצי שפחה וחצי בת חורין who was מקודשת and then freed completely that the initial קידושין are now completed and if she received קידושין from someone else it is not effective. תוספות reconciles our גמרא with a seemingly contradictory גמרא.
 -----------------------------
 תוספות anticipates a difficulty:
-**והא דאמרינן בפרק קמא דקידושין (דף ז,א) בהמה של שני שותפין –
-And regarding this which** ר' יוחנן **stated in the first פרק of** מסכת **קידושין; ‘a cow which** belonged **to two partners –
-הקדיש חציה וחזר ולקחה והקדיש חציה כולי הא לא הקדישה לא גמרי¹ –**
-One partner **was מקדיש** his **half and then went and bought the** other **half** from his partner, **and was מקדיש the** second **half, etc.’** the rule is that it is הקדש (to a degree); ² **however if he was not** מקדיש**** the second half after he bought it, the initial half הקדש **is not completed** and extended to the other half automatically**,** by merely purchasing the other half, but he must be מקדיש it –
+**והא דאמרינן בפרק קמא דקידושין (דף ז,א) בהמה של שני שותפין –**
+**And regarding this which** ר' יוחנן **stated in the first פרק of** מסכת **קידושין; ‘a cow which** belonged **to two partners –**
+**הקדיש חציה וחזר ולקחה והקדיש חציה כולי הא לא הקדישה לא גמרי¹ –**
+One partner **was מקדיש** his **half and then went and bought the** other **half** from his partner, **and was מקדיש the** second **half, etc.’** the rule is that it is הקדש (to a degree); ² **however if he was not** מקדיש the second half after he bought it, the initial half הקדש **is not completed** and extended to the other half automatically**,** by merely purchasing the other half, but he must be מקדיש it –
 תוספות responds:
-**שאני התם דאפשר שתרעה ויהיו חציה דמיה הקדש וחציה חולין**³ **–
-There** by a בהמה **it is different, for it is possible that she should graze, and half her money will be הקדש and half will be חולין –
-אבל הכא דאי אפשר שתהא חציה מקודשת דכי יקח איש אשה כתיב⁴ לא חצי אשה –
-However here where it is impossible that** only **half of her should be מקודשת, for the תורה writes כי יקח איש אשה, but not a חצי אשה,** so the current status cannot remain; therefore –
-**מסתבר למימר או גמרי או פקעי –
-It is logical to say that either** the קידושין **are completed or they are uprooted –**
+**שאני התם דאפשר שתרעה ויהיו חציה דמיה הקדש וחציה חולין**³ **–**
+**There** by a בהמה **it is different, for it is possible that she should graze, and half her money will be הקדש and half will be חולין –**
+**אבל הכא דאי אפשר שתהא חציה מקודשת דכי יקח איש אשה כתיב⁴ לא חצי אשה –**
+**However here where it is impossible that** only **half of her should be מקודשת, for the תורה writes כי יקח איש אשה, but not a חצי אשה,** so the current status cannot remain; therefore –
+**מסתבר למימר או גמרי או פקעי –**
+**It is logical to say that either** the קידושין **are completed or they are uprooted –**
 תוספות anticipates a difficulty:
-**ואף על גב דהתם מדמי למקדש חצי אשה⁵ –
-And even though** the גמרא there in מס' קידושין **compared** the case of one who was מקדיש half a בהמה **to one who is מקדש half a woman –**
+**ואף על גב דהתם מדמי למקדש חצי אשה⁵ –**
+**And even though** the גמרא there in מס' קידושין **compared** the case of one who was מקדיש half a בהמה **to one who is מקדש half a woman –**
 תוספות responds:
-**לא קשה מידי דמייתי שפיר דהיכא דאיכא דעת אחרת לא פשטי בכולה⁶ –
-There is no difficulty at all; for** there he **brings a proper proof** from מקדיש חציו **that wherever there is ‘another mind’** the הקדש/קידושין **does not extend to the whole⁷ –**
+**לא קשה מידי דמייתי שפיר דהיכא דאיכא דעת אחרת לא פשטי בכולה⁶ –**
+**There is no difficulty at all; for** there he **brings a proper proof** from מקדיש חציו **that wherever there is ‘another mind’** the הקדש/קידושין **does not extend to the whole⁷ –**
 תוספות offers a alternate answer to the first question:⁸
-**אי נמי איכא למימר דבהמה של שני שותפין ששייר בקניינו קצת⁹ –
-Or it is also possible to say that** by **a בהמה of two partners, where he left something remaining in his acquiring** of this animal for הקדש –
-**שהרי בהמה היתה בת הקדש¹⁰ לפיכך לא גמרי –
-For the** entire **animal was capable of becoming הקדש, therefore** since there was this שיור, the **הקדש does not become complete,** even when he bought his partner’s share –
-**אבל הכא חציה שפחה¹¹ לא היתה בכלל קידושין:
-However here the half שפחה** part **was never included** in the concept **of קידושין,** therefore it is possible that when she was completely freed, the קידושין expands and becomes complete.
+**אי נמי איכא למימר דבהמה של שני שותפין ששייר בקניינו קצת⁹ –**
+**Or it is also possible to say that** by **a בהמה of two partners, where he left something remaining in his acquiring** of this animal for הקדש –
+**שהרי בהמה היתה בת הקדש¹⁰ לפיכך לא גמרי –**
+**For the** entire **animal was capable of becoming הקדש, therefore** since there was this שיור, the **הקדש does not become complete,** even when he bought his partner’s share –
+**אבל הכא חציה שפחה¹¹ לא היתה בכלל קידושין:**
+**However here the half שפחה** part **was never included** in the concept **of קידושין,** therefore it is possible that when she was completely freed, the קידושין expands and becomes complete.
 
 SUMMARY
 The difference between חשוחב"ח (where the קידושין may expand) and בהמה של ב' שותפין (where it does not) is that a בהמה can be both half הקדש and half חולין, but a woman cannot be half מקודשת, or by a בהמה he was שייר, but not by the חשוחב"ח.
@@ -4297,20 +4297,20 @@ OVERVIEW
 The ברייתא states that if someone sells his עבד to a נכרי, the עבד is freed but requires a גט שחרור from his Jewish master, unless (according to רשב"ג) the master wrote his אונו, then no other שטר שחרור is required. תוספות reconciles our ברייתא with a seemingly contradictory ruling.
 ----------------------------
 תוספות asks:
-**ואם תאמר הא דאמר אמימר לעיל (דף מ,א) המפקיר עבדו¹ אין לו תקנה –
-And if you will say; this which אמימר ruled previously, one who frees his slave,** that slave **has no recourse –
-דאיסורא דאיכא גביה לא מצי מקני ליה וכאן משמע דיש לו תקנה בשטר –
-For** the **איסור** interest **which** the master **has in this** slave, **he cannot grant him; however here it appears that he has recourse by** receiving a **שטר** שחרור (or אונו) –
-**ועל כרחך לא משחרר ליה עד שיברח² –
-And perforce** you must say **that he is not freeing him** with this אונו **until** after **he escapes –
-דאי לאלתר חייל השחרור היכי מזבין ליה ומסר ליה לעובד כוכבים להשתעבד בו³ –
-For if the שחרור is effective immediately** (when he wrote the אונו), **how can he sell him and deliver him to the נכרי to enslave him?!**
+**ואם תאמר הא דאמר אמימר לעיל (דף מ,א) המפקיר עבדו¹ אין לו תקנה –**
+**And if you will say; this which אמימר ruled previously, one who frees his slave,** that slave **has no recourse –**
+**דאיסורא דאיכא גביה לא מצי מקני ליה וכאן משמע דיש לו תקנה בשטר –**
+**For** the **איסור** interest **which** the master **has in this** slave, **he cannot grant him; however here it appears that he has recourse by** receiving a **שטר** שחרור (or אונו) –
+**ועל כרחך לא משחרר ליה עד שיברח² –**
+**And perforce** you must say **that he is not freeing him** with this אונו **until** after **he escapes –**
+**דאי לאלתר חייל השחרור היכי מזבין ליה ומסר ליה לעובד כוכבים להשתעבד בו³ –**
+**For if the שחרור is effective immediately** (when he wrote the אונו), **how can he sell him and deliver him to the נכרי to enslave him?!**
 תוספות answers:
-**ויש לומר דלא דמי למפקיר דעובד כוכבים לא קני ליה אלא למעשה ידיו –
-And one can say that** the case of selling to a נכרי **is not similar to** one who is **מפקיר** the עבד, **because the נכרי only acquires** the עבד **for his handiwork –
-ואכתי פש ליה גבי ישראל ממונא דקני ליה לקנס⁴ ולוולדות⁵ –
-But there still remains a monetary** interest **of the ישראל** in the עבד **regarding the** law **of קנס and for offspring –
-ולא הפקיעו ממנו חכמים עד אחר שיכתוב לו גט שחרור:**
+**ויש לומר דלא דמי למפקיר דעובד כוכבים לא קני ליה אלא למעשה ידיו –**
+**And one can say that** the case of selling to a נכרי **is not similar to** one who is **מפקיר** the עבד, **because the נכרי only acquires** the עבד **for his handiwork –**
+**ואכתי פש ליה גבי ישראל ממונא דקני ליה לקנס⁴ ולוולדות⁵ –**
+**But there still remains a monetary** interest **of the ישראל** in the עבד **regarding the** law **of קנס and for offspring –**
+**ולא הפקיעו ממנו חכמים עד אחר שיכתוב לו גט שחרור:**
 **Which the חכמים did not take away from him until after he writes a גט שחרור.**
 
 SUMMARY
@@ -4345,33 +4345,33 @@ footnotes:
 OVERVIEW
 The ברייתא rules that if a Jew borrowed money from a נכרי and put up his slave as collateral, the slave goes free.¹ The גמרא found a contradictory ברייתא which states that if a נכרי put up his field as collateral for a loan he took from a Jew, that field is פטור from מעשר.² The גמרא answered that both cases are where the loan was not yet due, and the reason for the difference is because one is for the גוף (the body) and the other is for the פירות. There is a dispute between רש"י and תוספות as how to explain this answer.
 -------------------------
-**פירש בקונטרס³ גבי עבד קבע לו זמן שאם לא יפדהו יהא גופו חלוט לעובד כוכבים –
-רש"י explained** that **regarding the עבד,** the case was that the ישראל **set a time** limit **that if** the ישראל **will not redeem** the עבד (meaning pay up the loan) by this date, **the body** of the slave **will belong completely to the נכרי,** moreover –
-**ומעכשיו משתעבד בו וכיון דמזלזל בתקנתא דרבנן⁴ קנסוה אף על גב דלא מטא זימניה –
-And** starting **from now** (when he is receiving the loan) the נכרי **can enslave** the עבד (the עבד begins working for the נכרי immediately even before the due date of the loan), **so since he was denigrating the enactment of the רבנן, they fined him** that the עבד goes free now, **even though the** due **date has not arrived** yet –
-**וגבי שדה איירי דקבע ליה זמן לפירי –
-However by a field we are discussing** a case where the ישראל **set a time** limit for the loan **regarding the fruits** of the field only, meaning –
-**שאם לא יפדהו עד הזמן יאכל הפירות משם ואילך עד שיפרע –
-That if** the נכרי **will not redeem (pay)** the loan **by the** designated **time** the ישראל **will eat the fruits from** the designated time **onwards until** the loan will be **paid –
-הלכך אפילו מטא זימניה אין לו אלא פירות –
-Therefore since even if the due date arrived** the ישראל merely **has only the פירות,** so therefore before the due date it is obvious that this field still belongs to the נכרי and is therefore פטור from מעשרות.
+**פירש בקונטרס³ גבי עבד קבע לו זמן שאם לא יפדהו יהא גופו חלוט לעובד כוכבים –**
+**רש"י explained** that **regarding the עבד,** the case was that the ישראל **set a time** limit **that if** the ישראל **will not redeem** the עבד (meaning pay up the loan) by this date, **the body** of the slave **will belong completely to the נכרי,** moreover –
+**ומעכשיו משתעבד בו וכיון דמזלזל בתקנתא דרבנן⁴ קנסוה אף על גב דלא מטא זימניה –**
+**And** starting **from now** (when he is receiving the loan) the נכרי **can enslave** the עבד (the עבד begins working for the נכרי immediately even before the due date of the loan), **so since he was denigrating the enactment of the רבנן, they fined him** that the עבד goes free now, **even though the** due **date has not arrived** yet –
+**וגבי שדה איירי דקבע ליה זמן לפירי –**
+**However by a field we are discussing** a case where the ישראל **set a time** limit for the loan **regarding the fruits** of the field only, meaning –
+**שאם לא יפדהו עד הזמן יאכל הפירות משם ואילך עד שיפרע –**
+**That if** the נכרי **will not redeem (pay)** the loan **by the** designated **time** the ישראל **will eat the fruits from** the designated time **onwards until** the loan will be **paid –**
+**הלכך אפילו מטא זימניה אין לו אלא פירות –**
+**Therefore since even if the due date arrived** the ישראל merely **has only the פירות,** so therefore before the due date it is obvious that this field still belongs to the נכרי and is therefore פטור from מעשרות.
 In summation; The terms of the collateral by the עבד is that he starts to work immediately for the נכרי and if the loan is not paid by the due date the גוף of the עבד belongs to the נכרי (therefore even before the due date the חכמים fined him that the עבד goes free as if he sold him). By the field the deal was that if the נכרי does not pay by the due date, the ישראל may eat the פירות until his loan is paid up; therefore if it is לא מטי זימני the field is פטור from מעשר.
 תוספות asks on פרש"י:
-**ותימה כיון דעד דלא מטא זימניה אין לו פירות מה שייך לומר פטור מן המעשר⁵ –
-And it is astounding! Since that until the due date the** ישראל **has no פירות, what does it even mean to say that it is exempt from מעשר?!**
+**ותימה כיון דעד דלא מטא זימניה אין לו פירות מה שייך לומר פטור מן המעשר⁵ –**
+**And it is astounding! Since that until the due date the** ישראל **has no פירות, what does it even mean to say that it is exempt from מעשר?!**
 An additional question on פרש"י:
-**ועוד דהוה ליה למימר אידי ואידי בין מטא זמניה בין לא מטא זמניה⁶ –
-And furthermore** the גמרא **should have said that both cases** (עבד and שדה) apply **whether the due date arrived or not –
-ומדנקט לא מטא זמניה משמע דלא מתוקמא ההיא דמעשר אלא בלא מטא זמניה –
-However since** the גמרא **mentioned לא מטא זמניה,** this **indicates that** the ברייתא **of מעשר cannot be established only by לא מטא זמניה**; not like רש"י.
+**ועוד דהוה ליה למימר אידי ואידי בין מטא זמניה בין לא מטא זמניה⁶ –**
+**And furthermore** the גמרא **should have said that both cases** (עבד and שדה) apply **whether the due date arrived or not –**
+**ומדנקט לא מטא זמניה משמע דלא מתוקמא ההיא דמעשר אלא בלא מטא זמניה –**
+**However since** the גמרא **mentioned לא מטא זמניה,** this **indicates that** the ברייתא **of מעשר cannot be established only by לא מטא זמניה**; not like רש"י.
 תוספות offers his explanation:
-**ונראה לפרש הא לגופא הא לפירא כמו הא גופא והא פירא⁷ –
-And it appears to** תוספות **that the explanation of הא לגופא הא לפירא means** the same as if it were written **הא גופא והא פירא –
-דגבי עבד אף על גב דלא מטא זמניה הגוף בבית העובד כוכבים⁸ ומפקיעו מן המצות –
-That by an עבד, even though it was לא מטא זמניה,** nevertheless **his גוף is in the house of the נכרי and it prevents him from** observing **the מצות** (this is the meaning of הא גופא – his body is by the נכרי)
-**ומשום הכי יוצא לחירות⁹ –
-And therefore he goes out free –
-אבל בשדה¹⁰ אין לו לישראל אלא פירות¹¹ והשדה ברשות העובד כוכבים ופטור:**
+**ונראה לפרש הא לגופא הא לפירא כמו הא גופא והא פירא⁷ –**
+**And it appears to** תוספות **that the explanation of הא לגופא הא לפירא means** the same as if it were written **הא גופא והא פירא –**
+**דגבי עבד אף על גב דלא מטא זמניה הגוף בבית העובד כוכבים⁸ ומפקיעו מן המצות –**
+**That by an עבד, even though it was לא מטא זמניה,** nevertheless **his גוף is in the house of the נכרי and it prevents him from** observing **the מצות** (this is the meaning of הא גופא – his body is by the נכרי)
+**ומשום הכי יוצא לחירות⁹ –**
+**And therefore he goes out free –**
+**אבל בשדה¹⁰ אין לו לישראל אלא פירות¹¹ והשדה ברשות העובד כוכבים ופטור:**
 **However by a field the ישראל only has the פירות, but the field is in the possession of the נכרי,** therefore he is **פטור** from מעשר.
 
 SUMMARY
@@ -4414,25 +4414,25 @@ footnotes:
 Overview**¹**
 The גמרא differentiated between עבד (where it is considered as if he was sold) and שדה (where it is not considered as if it was sold), in a case where he borrowed the money with the intent to use them (the עבד or the שדה) as security, but he did not collect the security as collateral. There is a dispute between רש"י and תוספות how to understand this answer.
 --------------------------------
-**פירש בקונטרס² שאם לא אפרע עד זמן פלוני בא ומשכנני מקרקע זו ותהא שלך –
-רש"י explained** (the case of שדה) that the נכרי said to the ישראל, **‘that if I do not repay** the loan **by this date, come and take this field as collateral and it will be yours’** (this is the meaning of בשלוה ע"מ למשכנו) **–
-וכל זמן שלא בא ישראל ומשכנו הוי בחזקת עובד כוכבים –
-So as long as the ישראל did not come and take it as collateral** (this is the meaning of ולא משכנו)**,** the field is **in the possession of the נכרי** and it is פטור from מעשר –
-**וגבי עבד כי האי גוונא³ קנסוה רבנן לישראל הואיל ועבר הזמן ולא פרע⁴ –
-And regarding an עבד in the same case, the רבנן penalized the ישראל, since the time** of payment **passed and he did not pay –
-ואף על פי שלא משכנו עדיין –
-So even though** the נכרי **did not** take the עבד **as collateral yet,** nevertheless the עבד goes out free,
+**פירש בקונטרס² שאם לא אפרע עד זמן פלוני בא ומשכנני מקרקע זו ותהא שלך –**
+**רש"י explained** (the case of שדה) that the נכרי said to the ישראל, **‘that if I do not repay** the loan **by this date, come and take this field as collateral and it will be yours’** (this is the meaning of בשלוה ע"מ למשכנו) **–**
+**וכל זמן שלא בא ישראל ומשכנו הוי בחזקת עובד כוכבים –**
+**So as long as the ישראל did not come and take it as collateral** (this is the meaning of ולא משכנו)**,** the field is **in the possession of the נכרי** and it is פטור from מעשר –
+**וגבי עבד כי האי גוונא³ קנסוה רבנן לישראל הואיל ועבר הזמן ולא פרע⁴ –**
+**And regarding an עבד in the same case, the רבנן penalized the ישראל, since the time** of payment **passed and he did not pay –**
+**ואף על פי שלא משכנו עדיין –**
+**So even though** the נכרי **did not** take the עבד **as collateral yet,** nevertheless the עבד goes out free,
 תוספות asks on פירש"י:
-**וקשה דהוה ליה למימר אידי ואידי דמטא זמניה⁵ –
-And there is a difficulty** with this explanation, **for** the גמרא **should have said; ‘that in both cases the time** of payment **has arrived’ –**
+**וקשה דהוה ליה למימר אידי ואידי דמטא זמניה⁵ –**
+**And there is a difficulty** with this explanation, **for** the גמרא **should have said; ‘that in both cases the time** of payment **has arrived’ –**
 תוספות offers his explanation:
-**לכך נראה דאתא לשנויי שנויא קמא הא דמטא זמניה והא דלא מטא זמניה –
-Therefore it appears** to תוספות **that the גמרא is coming to reinforce the first answer, that** by the עבד **it is מטא זמניה** (and therefore it is considered a מכירה), **and this** case by a שדה is where **לא מטא זמניה** (therefore it is not considered a מכירה) –
-**והא דאקשינן גבי עבד דמטא זמניה צריכא למימר בשלוה על מנת למשכנו ולא משכנו –
-And this** which the גמרא **asked** on this answer; ‘**is it necessary** for the ברייתא **to teach us regarding an עבד that** if **מטא זמניה** it is considered a מכירה;’ it is obvious! The גמרא is answering this question; indeed it is מטא זמניה, but we are discussing a case where the ישראל **borrowed** from the נכרי **with the intent to be ממשכן his** עבד, **but the נכרי did not** yet **take** the עבד **as a משכון –
-דסלקא דעתין כיון דלא משכנו עדיין לא יצא לחירות –
-So it may have entered our minds that since he was not ממשכן him yet,** the עבד **should not go free,** because he is not yet ברשות הנכרי **–
-קא משמע לן דהואיל ובידו למשכנו⁶ דיוצא לחירות:**
+**לכך נראה דאתא לשנויי שנויא קמא הא דמטא זמניה והא דלא מטא זמניה –**
+**Therefore it appears** to תוספות **that the גמרא is coming to reinforce the first answer, that** by the עבד **it is מטא זמניה** (and therefore it is considered a מכירה), **and this** case by a שדה is where **לא מטא זמניה** (therefore it is not considered a מכירה) –
+**והא דאקשינן גבי עבד דמטא זמניה צריכא למימר בשלוה על מנת למשכנו ולא משכנו –**
+**And this** which the גמרא **asked** on this answer; ‘**is it necessary** for the ברייתא **to teach us regarding an עבד that** if **מטא זמניה** it is considered a מכירה;’ it is obvious! The גמרא is answering this question; indeed it is מטא זמניה, but we are discussing a case where the ישראל **borrowed** from the נכרי **with the intent to be ממשכן his** עבד, **but the נכרי did not** yet **take** the עבד **as a משכון –**
+**דסלקא דעתין כיון דלא משכנו עדיין לא יצא לחירות –**
+**So it may have entered our minds that since he was not ממשכן him yet,** the עבד **should not go free,** because he is not yet ברשות הנכרי **–**
+**קא משמע לן דהואיל ובידו למשכנו⁶ דיוצא לחירות:**
 The ברייתא **informs us that since** the נכרי **has the right to be ממשכן** the עבד, therefore the עבד **goes out free.**
 
 SUMMARY
@@ -4467,24 +4467,24 @@ footnotes:
 OVERVIEW
 רב ruled that if one sells his slave to a פרהנג נכרי, the slave goes out free. There is a dispute between רש"י and תוספות, as to what this means.
 --------------------------------
-**פירש בקונטרס¹ מציק ושם עלילות ומכרו לו באותן דמים שהעליל² –
-רש"י explained** that פרהנג is a **מציק (an extortionist) and he created a libel** against the ישראל that the ישראל owes him a sum of money, **and** the ישראל **sold** the עבד **to** the מציק **for those monies which** the מציק **libelously** claimed –
+**פירש בקונטרס¹ מציק ושם עלילות ומכרו לו באותן דמים שהעליל² –**
+**רש"י explained** that פרהנג is a **מציק (an extortionist) and he created a libel** against the ישראל that the ישראל owes him a sum of money, **and** the ישראל **sold** the עבד **to** the מציק **for those monies which** the מציק **libelously** claimed –
 תוספות asks on פרש"י:
-**וקשה דלא שייך על זה לשון מכירה³ ולישנא שהיה לו לפייס ולא פייס⁴ לא משמע הכי⁵ –
-And there is a difficulty** with this explanation **for the expression 'מכירה' (sale) is not appropriate in this** case, **and the expression, ‘he should have appeased him and he did not appease him’, does not seem** to support פרש"י **–**
+**וקשה דלא שייך על זה לשון מכירה³ ולישנא שהיה לו לפייס ולא פייס⁴ לא משמע הכי⁵ –**
+**And there is a difficulty** with this explanation **for the expression 'מכירה' (sale) is not appropriate in this** case, **and the expression, ‘he should have appeased him and he did not appease him’, does not seem** to support פרש"י **–**
 Another question on פרש"י:
-**ועוד דמדמי⁶ למוכרו לשלשים יום –
-And additionally** the גמרא compares the case of מכרו לפרהנג **to** the case where **he sold** his עבד **for thirty days;** according to רש"י what is the comparison?!
+**ועוד דמדמי⁶ למוכרו לשלשים יום –**
+**And additionally** the גמרא compares the case of מכרו לפרהנג **to** the case where **he sold** his עבד **for thirty days;** according to רש"י what is the comparison?!
 תוספות offers his explanation:
-**ונראה דהפרהנג נוטל עבדו על כורחו אלא שנותן לו דמים⁷ –
-And it appears** to תוספות **that the פרהנג takes his slave against his will, however the** פרהנג **pays him** (the ישראל) **money** (the market value) –
-**לכך פריך דאמאי יצא לחירות כיון דהוי בעל כורחו כמו גבאו בחובו –
-Therefore** the גמרא **asks, why should the** עבד **be freed, since this happened against the** sישראל' **will; it is like when someone** (a נכרי) **collects** the עבד **for a loan** that is owed to him, where the ברייתא just ruled that לא יצא לחירות –
-**ומשני דהיה לו לפייס דכיון דנותן דמים ודאי היה מתפייס בדבר מועט⁸ –
-And** the גמרא **answered that he should have appeased him, for since he is paying money** (market price) for the עבד, **he surely would have been appeased with something minor –
-ומדמי לו נמי למוכרו לשלשים יום דאחר שגומר מלאכתו דרכו להחזירו לישראל –
-And** this explains why the גמרא **compares it to** the case of **selling the** עבד **for thirty days, since after the** slave **finishes his work** for the פרהנג, **he usually returns** the עבד back **to the ישראל –
-וישראל מחזיר לו הדמים:**
+**ונראה דהפרהנג נוטל עבדו על כורחו אלא שנותן לו דמים⁷ –**
+**And it appears** to תוספות **that the פרהנג takes his slave against his will, however the** פרהנג **pays him** (the ישראל) **money** (the market value) –
+**לכך פריך דאמאי יצא לחירות כיון דהוי בעל כורחו כמו גבאו בחובו –**
+**Therefore** the גמרא **asks, why should the** עבד **be freed, since this happened against the** sישראל' **will; it is like when someone** (a נכרי) **collects** the עבד **for a loan** that is owed to him, where the ברייתא just ruled that לא יצא לחירות –
+**ומשני דהיה לו לפייס דכיון דנותן דמים ודאי היה מתפייס בדבר מועט⁸ –**
+**And** the גמרא **answered that he should have appeased him, for since he is paying money** (market price) for the עבד, **he surely would have been appeased with something minor –**
+**ומדמי לו נמי למוכרו לשלשים יום דאחר שגומר מלאכתו דרכו להחזירו לישראל –**
+**And** this explains why the גמרא **compares it to** the case of **selling the** עבד **for thirty days, since after the** slave **finishes his work** for the פרהנג, **he usually returns** the עבד back **to the ישראל –**
+**וישראל מחזיר לו הדמים:**
 **And the ישראל returns to him his money;** therefore it is similar to a temporary sale.
 
 SUMMARY
@@ -4521,21 +4521,21 @@ footnotes:
 OVERVIEW
 The ברייתא states that if a נכרי forcibly took possession of a Jew’s house and the ישראל is not able to evict him, the ישראל is permitted to take payment from the נכרי for the house and write a bill of sale to the נכרי and he may bring it to the secular courts. There is a dispute between רש"י and תוספות as to what the novelty is in this ruling that he is כותב ומעלה בערכאות שלהם.
 ----------------------------------
-**פירש בקונטרס¹ אף על פי דחשיבות הוא להן –
-רש"י explained; even though** that by doing this he is giving **a recognition of importance to the** ערכאות**,** nevertheless one is permitted to be מעלה בערכאות –****
-תוספות asks on פרש"י:**
-וקשה דשטרות העולין בערכאות של עובדי כוכבים מכשרינן² –
-And there is a difficulty** with this explanation, **for** the משנה rules; **‘any documents which are brought before the secular courts are valid’ –
-ולא מפלגינן בין לכתחילה בין לדיעבד³ –
-And we do not distinguish whether it** was done **initially or** only where it **was already done;** it is always כשר, so what is the novelty here that he may bring the שטר מכירה to the ערכאות?!
+**פירש בקונטרס¹ אף על פי דחשיבות הוא להן –**
+**רש"י explained; even though** that by doing this he is giving **a recognition of importance to the** ערכאות**,** nevertheless one is permitted to be מעלה בערכאות –
+תוספות asks on פרש"י:
+**וקשה דשטרות העולין בערכאות של עובדי כוכבים מכשרינן² –**
+**And there is a difficulty** with this explanation, **for** the משנה rules; **‘any documents which are brought before the secular courts are valid’ –**
+**ולא מפלגינן בין לכתחילה בין לדיעבד³ –**
+**And we do not distinguish whether it** was done **initially or** only where it **was already done;** it is always כשר, so what is the novelty here that he may bring the שטר מכירה to the ערכאות?!
 תוספות offers his explanation as to what the novelty is here:
-**ומפרש רבינו תם דאף על גב דנראה כמקיים המקח⁴ שרי הכא –
-And the ר"ת explained that even though it appears that he is certifying the sale,** nevertheless **it is permitted here –**
+**ומפרש רבינו תם דאף על גב דנראה כמקיים המקח⁴ שרי הכא –**
+**And the ר"ת explained that even though it appears that he is certifying the sale,** nevertheless **it is permitted here –**
 תוספות responds to an anticipated difficulty:⁵
-**וההיא דפרק קמא דעבודה זרה (דף יג,א) הולכין ליריד של עובדי כוכבים –
-And that** ברייתא **in the first פרק of** מסכת **ע"ז** which states, ‘**we go to the fairs of נכרים –
-ולוקחים מהן בהמה ועבדים⁶ מפני שהוא כמציל מידם ומעלה בערכאות של עובדי כוכבים⁷ –
-And we buy from them animals and slaves, because he is saving it from them, and he may bring** the sales document **to the ערכאות of the נכרים’ –**
+**וההיא דפרק קמא דעבודה זרה (דף יג,א) הולכין ליריד של עובדי כוכבים –**
+**And that** ברייתא **in the first פרק of** מסכת **ע"ז** which states, ‘**we go to the fairs of נכרים –**
+**ולוקחים מהן בהמה ועבדים⁶ מפני שהוא כמציל מידם ומעלה בערכאות של עובדי כוכבים⁷ –**
+**And we buy from them animals and slaves, because he is saving it from them, and he may bring** the sales document **to the ערכאות of the נכרים’ –**
 תוספות replies:
 **התם נמי מקיים המקח ומתפרסם הדבר שמהנה לעבודת כוכבים⁸ ואפילו הכי שרי:**
 **There too he is certifying the sale and it becomes public knowledge that he is aiding the נכרים, and nevertheless it is permitted** because he is מציל מידם**.**
@@ -4578,21 +4578,21 @@ footnotes:
 OVERVIEW
 ר' יהושע בן לוי ruled that we penalize one who sold his slave to a נכרי that he must redeem him (buy him back) and pay up to a hundred times his sale price. The גמרא asked did ריב"ל mean precisely that he is obligated to redeem him for up to a hundred times his sale price, or perhaps he was not precise. There is a dispute between רש"י and תוספות as to the meaning of לאו דוקא.
 -------------------------------
-**פירש בקונטרס¹ דלא קנסינן ליה כולי האי וגוזמא קאמר –
-רש"י explained** that לאו דוקא means **that we do not penalize him that much** to actually pay a hundred times his value, **but** rather ריב"ל **exaggerated –**
+**פירש בקונטרס¹ דלא קנסינן ליה כולי האי וגוזמא קאמר –**
+**רש"י explained** that לאו דוקא means **that we do not penalize him that much** to actually pay a hundred times his value, **but** rather ריב"ל **exaggerated –**
 תוספות asks on פרש"י:
-**וקשה דאם כן איזה שיעור יהיב –
-And there is a difficulty** with this פרש"י, **for if indeed it is so** that he is not required to redeem him for a hundred times, **so what** maximum **amount is given** that he is required to redeem him –
-**דאכתי לא ידע ההיא² דקונסין אותו עד עשרה דנימא ביה ההוא שיעורא –
-For as yet** the גמרא **did not know that other** ruling **that we penalize him** **up to ten times** his value, **so we should use that limit –**
+**וקשה דאם כן איזה שיעור יהיב –**
+**And there is a difficulty** with this פרש"י, **for if indeed it is so** that he is not required to redeem him for a hundred times, **so what** maximum **amount is given** that he is required to redeem him –
+**דאכתי לא ידע ההיא² דקונסין אותו עד עשרה דנימא ביה ההוא שיעורא –**
+**For as yet** the גמרא **did not know that other** ruling **that we penalize him up to ten times** his value, **so we should use that limit –**
 תוספות offers his explanation:
-**ונראה לפרש או לאו דוקא אלא אפילו ביותר ממאה קנסינן ליה עד דפריק³ –
-And it appears** to תוספות **to explain 'או לאו דוקא'** to mean not precisely a hundred, **but rather we penalize him even for more than a hundred** times his worth **until he redeems** the slave, no matter at what price. This explanation –
-**כענין שפירש בקונטרס⁴ באיכא דאמרי⁵ –
-Is similar to how רש"י explained** 'או לאו דוקא' **in the איכא דאמרי** version of ריב"ל –
-**ומייתי מבהמה⁶ דקונסין אותו עד עשרה בדמיה אלמא לאו דוקא⁷ –
-And the** גמרא **cited from** the ברייתא of **בהמה where we penalize him up to ten times its value, indicating** that ten times is **לאו דוקא –
-דהוא הדין טפי כדקאמר הכא עד מאה גבי עבדים והוא הדין דהכא לאו דוקא:**
+**ונראה לפרש או לאו דוקא אלא אפילו ביותר ממאה קנסינן ליה עד דפריק³ –**
+**And it appears** to תוספות **to explain 'או לאו דוקא'** to mean not precisely a hundred, **but rather we penalize him even for more than a hundred** times his worth **until he redeems** the slave, no matter at what price. This explanation –
+**כענין שפירש בקונטרס⁴ באיכא דאמרי⁵ –**
+**Is similar to how רש"י explained** 'או לאו דוקא' **in the איכא דאמרי** version of ריב"ל –
+**ומייתי מבהמה⁶ דקונסין אותו עד עשרה בדמיה אלמא לאו דוקא⁷ –**
+**And the** גמרא **cited from** the ברייתא of **בהמה where we penalize him up to ten times its value, indicating** that ten times is **לאו דוקא –**
+**דהוא הדין טפי כדקאמר הכא עד מאה גבי עבדים והוא הדין דהכא לאו דוקא:**
 **For the law** requires that he redeem the בהמה for **more** than ten times, **as ריב"ל stated here regarding slaves that it is up to a hundred times,** so just as by a בהמה ten times is לאו דוקא, **so the same rule applies here** by an עבד that a hundred times is לאו דוקא.
 
 SUMMARY
@@ -4629,15 +4629,15 @@ footnotes:
 OVERVIEW
 ר' ירמיה posed a query what is the rule if a person sold his slave to a נכרי and died, do we penalize the son that he is required to redeem the slave from the נכרי, or not. The גמרא says (even) if we assume that in the case where a person made a מום in a בכור,¹ and died; we penalize the son (and do not permit him to slaughter it and eat it), nevertheless we cannot assume that the same law applies here by עבד, because by the בכור the father transgressed an איסור מה"ת, however here selling a בכור to a נכרי is only an איסור מדרבנן. Our תוספות suggests that there were more options to consider.
 -------------------------------
-**ובפרק כל פסולי המוקדשין (בכורות לד,ב) גבי צרם אוזן הבכור קאמר –
-And in פרק כל פסולי המוקדשין, regarding** the case where one **nicked the ear of a בכור** (making it into a בעל מום) and died, the גמרא there **states –
-דליכא למיפשט מהכא² דשאני עבד דמפקע ליה ממצות³ –
-That we cannot resolve** the case of בכור **from** the case of עבד **that we penalize the son, for an עבד is different** and stricter than בכור, **since** by selling him to a נכרי, you **remove him from** observing **the מצות,** so –
-**אם כן הוה מצי למימר הכא –
-Therefore** the גמרא **could have said here** (also) the opposite **–**
+**ובפרק כל פסולי המוקדשין (בכורות לד,ב) גבי צרם אוזן הבכור קאמר –**
+**And in פרק כל פסולי המוקדשין, regarding** the case where one **nicked the ear of a בכור** (making it into a בעל מום) and died, the גמרא there **states –**
+**דליכא למיפשט מהכא² דשאני עבד דמפקע ליה ממצות³ –**
+**That we cannot resolve** the case of בכור **from** the case of עבד **that we penalize the son, for an עבד is different** and stricter than בכור, **since** by selling him to a נכרי, you **remove him from** observing **the מצות,** so –
+**אם כן הוה מצי למימר הכא –**
+**Therefore** the גמרא **could have said here** (also) the opposite **–**
 **אם תימצי לומר דהתם לא קנסו הכא קנסו משום דמפקע ליה ממצות –**
-Even **if we assume that there** by בכור **they did not penalize** the son, nevertheless **here** by עבד **they did penalize** the son **because he removed him from מצות –
-וכן התם הוה מצי למימר איפכא⁴ כי הכא:**
+Even **if we assume that there** by בכור **they did not penalize** the son, nevertheless **here** by עבד **they did penalize** the son **because he removed him from מצות –**
+**וכן התם הוה מצי למימר איפכא⁴ כי הכא:**
 **And similarly there** in בכורות, the גמרא **could have said the opposite as the** reasoning **is here** that בכור is stricter than עבד.
 
 SUMMARY
@@ -4674,15 +4674,15 @@ footnotes:
 OVERVIEW
 The cited משנה stated that if a field was נתקווצה on שביעית it may be planted on מוצאי שביעית (as opposed to נטייבה או נדיירה were it is prohibited). תוספות clarifies which thorns were removed.
 ------------------------------------
-**פירש רבינו חננאל קוצין התלושים בה וכן מפרש בירושלמי² –
-The ר"ח explained** that he removed from the field **thorns which were unattached** to the ground, **and so too is it explained in** תלמוד **ירושלמי.
-אבל מחוברים הן אסורין מדאורייתא כדאמרינן בפרק הבונה (שבת דף קג,א) –
-However if** the thorns **were** still **attached** (to the bush) **it is forbidden מה"ת** to remove them **as** the ברייתא **states in פרק הבונה** regarding שבת that –
-**התולש עולשין והמזרד זרדין³ אם ליפות הקרקע כל שהוא –
-One who detaches endives or prunes reeds, if it is to improve the land** he is liable **even for a miniscule** amount, and the same applies to שביעית –****
+**פירש רבינו חננאל קוצין התלושים בה וכן מפרש בירושלמי² –**
+**The ר"ח explained** that he removed from the field **thorns which were unattached** to the ground, **and so too is it explained in** תלמוד **ירושלמי.**
+**אבל מחוברים הן אסורין מדאורייתא כדאמרינן בפרק הבונה (שבת דף קג,א) –**
+**However if** the thorns **were** still **attached** (to the bush) **it is forbidden מה"ת** to remove them **as** the ברייתא **states in פרק הבונה** regarding שבת that –
+**התולש עולשין והמזרד זרדין³ אם ליפות הקרקע כל שהוא –**
+**One who detaches endives or prunes reeds, if it is to improve the land** he is liable **even for a miniscule** amount, and the same applies to שביעית –
 תוספות anticipates a difficulty:
-**אף על פי דפטר התם בארעא דחבריה⁴ –
-Even though** the גמרא **there** exempts one who is תולש עולשין וכו' **in his neighbor’s field** (if he has no interest in improving the neighbor’s field [they are not that friendly]) –
+**אף על פי דפטר התם בארעא דחבריה⁴ –**
+**Even though** the גמרא **there** exempts one who is תולש עולשין וכו' **in his neighbor’s field** (if he has no interest in improving the neighbor’s field [they are not that friendly]) –
 תוספות responds:
 **הכא ליכא לאוקמי בהכי דשביעית לא מיפטר⁵ משום מלאכה שאינה צריכה לגופה:**
 **Here,** however **we cannot establish it in this** manner of בארעא דחבריה, **for regarding** the איסור **שביעית one is not exempt on account** that it is a **מלשאצ"ל.**
@@ -4716,43 +4716,43 @@ footnotes:
 OVERVIEW
 ר' ירמיה posed a query; if someone sold his עבד כנעני to a נכרי and then died, do we penalize his son to redeem the slave from the נכרי or not. ר' אסי resolved this query from a משנה which stated that if one improved **(נטייבה**) his field on שביעית, he may not plant it on מוצאי שביעית, and ר' יוסי בר' חנינא concluded that we only penalize the father but not the son. The same will apply by selling the עבד, that the son is not penalized. There is a dispute between רש"י and תוספות as to the meaning of נטייבה.
 -----------------------------------
-**פירש בקונטרס¹ נזדבלה –
-רש"י explained** that נטייבה means that the field **was fertilized.**
+**פירש בקונטרס¹ נזדבלה –**
+**רש"י explained** that נטייבה means that the field **was fertilized.**
 תוספות asks on פרש"י:
-**וקשה דהא איסורא דרבנן הוא² והיכי פשיט מינה בבכורות בפרק פסולי המוקדשין (דף לד,ב) –
-And there is a difficulty** with פרש"י, **since** fertilizing a field on שביעית is merely **prohibited מדרבנן, so how did** the גמרא, **in** מסכת **בכורות in פרק פסולי המוקדשין, resolve from this** ruling by שביעית, regarding the case –
-**אצרם אזן³ דהוי איסורא דאורייתא⁴ –
-Of nicking the ear** of a בכור, **which is a תורה prohibition?!**
+**וקשה דהא איסורא דרבנן הוא² והיכי פשיט מינה בבכורות בפרק פסולי המוקדשין (דף לד,ב) –**
+**And there is a difficulty** with פרש"י, **since** fertilizing a field on שביעית is merely **prohibited מדרבנן, so how did** the גמרא, **in** מסכת **בכורות in פרק פסולי המוקדשין, resolve from this** ruling by שביעית, regarding the case –
+**אצרם אזן³ דהוי איסורא דאורייתא⁴ –**
+**Of nicking the ear** of a בכור, **which is a תורה prohibition?!**
 An additional difficulty with פרש"י:
-**וכן⁵ הכא מפקע ליה ממצות היכי פשיט מינה⁶ –
-And similarly here** where **he denies** the עבד the ability to do **מצות; how can we derive this from** נטייבה?!
+**וכן⁵ הכא מפקע ליה ממצות היכי פשיט מינה⁶ –**
+**And similarly here** where **he denies** the עבד the ability to do **מצות; how can we derive this from** נטייבה?!
 תוספות offers his explanation:
-**ומפרש רבינו חננאל נטייבה חרש בה חרישה יתירא⁷ דהוי דאורייתא⁸ –
-And the ר"ח explained** that **נטייבה** means **he plowed it an extra plowing, which is a תורה** prohibition –
-**ונדיירה כפירוש הקונטרס⁹ ואף על פי¹⁰ שהוא דרבנן חשיב טפי מנתקווצה¹¹ –
-And נדיירה** means **as רש"י explained** it, **and even though** fertilizing is אסור only **מדרבנן,** nevertheless **it is considered a greater** improvement **than נתקווצה,** therefore by נדיירה there is an איסור למוצאי שביעית **–
-ומייתי ראיה מנטייבה –
-However** the **proof** to צרם אוזן **is brought from נטייבה** which is an איסור מה"ת, just like צרם אוזן; we derive that just as by נטייבה we do not penalize בנו אחריו, the same applies by צרם אוזן. We have resolved the גמרא in בכורות.
+**ומפרש רבינו חננאל נטייבה חרש בה חרישה יתירא⁷ דהוי דאורייתא⁸ –**
+**And the ר"ח explained** that **נטייבה** means **he plowed it an extra plowing, which is a תורה** prohibition –
+**ונדיירה כפירוש הקונטרס⁹ ואף על פי¹⁰ שהוא דרבנן חשיב טפי מנתקווצה¹¹ –**
+**And נדיירה** means **as רש"י explained** it, **and even though** fertilizing is אסור only **מדרבנן,** nevertheless **it is considered a greater** improvement **than נתקווצה,** therefore by נדיירה there is an איסור למוצאי שביעית **–**
+**ומייתי ראיה מנטייבה –**
+**However** the **proof** to צרם אוזן **is brought from נטייבה** which is an איסור מה"ת, just like צרם אוזן; we derive that just as by נטייבה we do not penalize בנו אחריו, the same applies by צרם אוזן. We have resolved the גמרא in בכורות.
 תוספות asks:
-**ומיהו אכתי קשה הכא היכי פשיט דילמא עבד שאני דמפקע ליה ממצות –
-However there is still a difficulty here, how are we resolving** the case of עבד from the case of נטייבה, **perhaps an עבד is different** and stricter, for **since he is denying him** his observance of the **מצות-**
-**חמיר טפי מאיסורא דאורייתא כדאמרינן¹² בפרק כל פסולי המוקדשין¹³ (שם דף לד,ב) –
-It is more strict than an איסור מה"ת as** the גמרא **states in פרק כל פסולי המוקדשין –**
+**ומיהו אכתי קשה הכא היכי פשיט דילמא עבד שאני דמפקע ליה ממצות –**
+**However there is still a difficulty here, how are we resolving** the case of עבד from the case of נטייבה, **perhaps an עבד is different** and stricter, for **since he is denying him** his observance of the **מצות-**
+**חמיר טפי מאיסורא דאורייתא כדאמרינן¹² בפרק כל פסולי המוקדשין¹³ (שם דף לד,ב) –**
+**It is more strict than an איסור מה"ת as** the גמרא **states in פרק כל פסולי המוקדשין –**
 תוספות answers:
-**ואומר רבינו תם דגבי שביעית אית לן להחמיר טפי מבשום מקום לפי שהיו מזלזלין בה¹⁴ –
-And the ר"ת says that regarding שביעית we need to be stricter than in any other place, because they belittled it –
-כדאמרינן בסוף הניזקין (לקמן נד,א) שהיו חשודין על השביעית –
-As** the גמרא **stated in the end of** פרק **הניזקין, that** the people **were suspect regarding שביעית** (they would not keep it properly) –
-**לכך מייתי שפיר מינה¹⁵ דלא קנסו בנו אחריו –
-So therefore** the גמרא **correctly brought** a resolution **from** שביעית **that they did not penalize the son after** the father’s death –
+**ואומר רבינו תם דגבי שביעית אית לן להחמיר טפי מבשום מקום לפי שהיו מזלזלין בה¹⁴ –**
+**And the ר"ת says that regarding שביעית we need to be stricter than in any other place, because they belittled it –**
+**כדאמרינן בסוף הניזקין (לקמן נד,א) שהיו חשודין על השביעית –**
+**As** the גמרא **stated in the end of** פרק **הניזקין, that** the people **were suspect regarding שביעית** (they would not keep it properly) –
+**לכך מייתי שפיר מינה¹⁵ דלא קנסו בנו אחריו –**
+**So therefore** the גמרא **correctly brought** a resolution **from** שביעית **that they did not penalize the son after** the father’s death –
 תוספות responds to an anticipated difficulty:
-**ובשטר שיש בו רבית¹⁶ שקונסים אותו דמשמע לעולם אפילו בנו כיון דקנסו זכה בו הלוה¹⁷ –
-And regarding a שטר where there is interest** payment due, where the ruling is **that we penalize him, and it seems** that this קנס **is forever,** so that **even the son** cannot collect, why is it more severe there; תוספות replies; **once they penalized** the father that he cannot collect, **the borrower acquired those** monies –
+**ובשטר שיש בו רבית¹⁶ שקונסים אותו דמשמע לעולם אפילו בנו כיון דקנסו זכה בו הלוה¹⁷ –**
+**And regarding a שטר where there is interest** payment due, where the ruling is **that we penalize him, and it seems** that this קנס **is forever,** so that **even the son** cannot collect, why is it more severe there; תוספות replies; **once they penalized** the father that he cannot collect, **the borrower acquired those** monies –
 תוספות responds to another difficulty:
-**ובשנים שהפקידו אצל אחד זה מנה וזה מאתים –
-And** regarding the case of **two** people **who deposited** money **by someone, one deposited a מנה and the other** deposited **two [מנה] hundred** דינרים –
-**דאמר ר' יוסי הכל יהא מונח¹⁸ עד שיבא אליהו (בבא מציעא דף לז,א) –
-Where ר"י ruled that all** the monies **should be set aside until אליהו will come** and ascertain who has the מנה and who the מאתיים, why do we penalize them and their children –
+**ובשנים שהפקידו אצל אחד זה מנה וזה מאתים –**
+**And** regarding the case of **two** people **who deposited** money **by someone, one deposited a מנה and the other** deposited **two [מנה] hundred** דינרים –
+**דאמר ר' יוסי הכל יהא מונח¹⁸ עד שיבא אליהו (בבא מציעא דף לז,א) –**
+**Where ר"י ruled that all** the monies **should be set aside until אליהו will come** and ascertain who has the מנה and who the מאתיים, why do we penalize them and their children –
 תוספות responds:
 **התם קנסינן להו כי היכי דלודי¹⁹ ואם היה מחזיר לבנו²⁰ לא היה מודה:**
 **There**, the reason **we penalize them is in order that they should admit, but if we would return** the מנה **to his son, he would not admit.**
@@ -4800,19 +4800,19 @@ footnotes:
 לחוצה לארץ יצא לחירות - ואם תאמר היכי דמ' אי אזיל מנפשיה איבד את זכותו כדאמר בשמעתין דבעל כרחו אינו יכול להוציאו כדאמרינן בשלהי כתובות (דף קי:) דאין הכל מוציאין ויש לומר דמיד כשמכרו קנסינן ליה פן ישתדלנו לוקח בדברים לילך אחריו:
 
 
-**לחוצה¹ לארץ יצא לחירות—To outside of *Eretz****Yisroel*; **he is emancipated**
+**לחוצה¹ לארץ יצא לחירות—To outside of *Eretz*** *Yisroel*; **he is emancipated**
 
 OVERVIEW
 The משנה stated that if one sold his slave to (a buyer in) חו"ל, the slave becomes emancipated. תוספות explains under which conditions this ruling applies.
 -----------------------------------
 תוספות asks:
-**ואם תאמר היכי דמי אי אזיל מנפשיה איבד את זכותו כדאמר בשמעתין² –
-And if you will say; under which circumstance is this, if** the עבד **went on his own volition** to חו"ל, **he lost his right** to be set free, **as** the גמרא **shortly states –
-דבעל כרחו³ אינו יכול להוציאו כדאמרינן בשלהי כתובות (דף קי,ב) דאין הכל מוציאין –
-For** the new master **cannot take** the עבד **out** of ארץ ישראל **against his will, as** the משנה **states in the end of** מסכת **כתובות that not everyone can take** someone **out** from א"י **–**
+**ואם תאמר היכי דמי אי אזיל מנפשיה איבד את זכותו כדאמר בשמעתין² –**
+**And if you will say; under which circumstance is this, if** the עבד **went on his own volition** to חו"ל, **he lost his right** to be set free, **as** the גמרא **shortly states –**
+**דבעל כרחו³ אינו יכול להוציאו כדאמרינן בשלהי כתובות (דף קי,ב) דאין הכל מוציאין –**
+**For** the new master **cannot take** the עבד **out** of ארץ ישראל **against his will, as** the משנה **states in the end of** מסכת **כתובות that not everyone can take** someone **out** from א"י **–**
 תוספות answers:
 **ויש לומר דמיד כשמכרו קנסינן ליה⁴ פן ישתדלנו לוקח בדברים לילך אחריו:**
-**And one can say that we penalize** the master **immediately when he** **sells him** to someone who lives in חו"ל, for we are concerned **perhaps the buyer with his** smooth **talking will convince** the עבד **to go with him** to חו"ל.
+**And one can say that we penalize** the master **immediately when he sells him** to someone who lives in חו"ל, for we are concerned **perhaps the buyer with his** smooth **talking will convince** the עבד **to go with him** to חו"ל.
 
 SUMMARY
 The קנס is levied as soon as the sale takes effect, so that the עבד will not be convinced to go to חו"ל.
@@ -4847,8 +4847,8 @@ footnotes:
 OVERVIEW
 שמואל ruled that if one sold his field during the יובל year the sale is not valid. רב ענן was not sure whether the buyer receives back the money or not. The גמרא explained that even though שמואל stated אינה מכורה it does not necessarily mean that the money goes back, because this case may be similar to one who is מקדש אחותו where שמואל rules that the money remains as a gift for the woman.
 ------------------------------------
-**ולפי האמת¹ יש לחלק דלא שייך התם למימר אדם יודע כמו במקדש אחותו² –
-And according to the truth** that מעות חוזרין (by מוכר שדהו ביובל), **we can differentiate, because there** (by יובל) **it is not** that **applicable to say that a person knows** that one cannot sell his field on יובל, **as it is** plausible to say that by **מקדש אחותו,** where everyone knows that one cannot be מקדש אחותו –
+**ולפי האמת¹ יש לחלק דלא שייך התם למימר אדם יודע כמו במקדש אחותו² –**
+**And according to the truth** that מעות חוזרין (by מוכר שדהו ביובל), **we can differentiate, because there** (by יובל) **it is not** that **applicable to say that a person knows** that one cannot sell his field on יובל, **as it is** plausible to say that by **מקדש אחותו,** where everyone knows that one cannot be מקדש אחותו –
 **דהא רב קאמר דמכורה³ ויוצאה:⁴**
 **For רב maintains that it is a sale, but it goes out** from the buyer to the seller, so obviously there is no universal agreement that a field cannot be sold on יובל.
 
@@ -4884,18 +4884,18 @@ OVERVIEW
 The משנה ruled that we should not redeem captives for more than they are worth. The גמרא asked, is it because it will place a greater burden on the community to pay for their redemption (so if an individual wants to redeem someone he may do so)¹, or is it because this will cause the gentiles to seize more and more people (in which case even an individual may not redeem for more than the value). תוספות reconciles this latter view with seemingly contradictory גמרות.
 --------------------------------------
 תוספות anticipates a difficulty:
-**והא דתניא בפרק נערה (כתובות נב,א) נשבית והיו מבקשין ממנה עד עשרה בדמיה –
-And this which the ברייתא taught in פרק נערה, ‘**if one’s wife **was captured and they wanted ten times her value** in order to release her –
-**פעם ראשון פודה² –
-The first time** it happens **he should redeem her’;** this would seemingly contradict this view of דלא ליגרבו!
+**והא דתניא בפרק נערה (כתובות נב,א) נשבית והיו מבקשין ממנה עד עשרה בדמיה –**
+**And this which the ברייתא taught in פרק נערה, ‘**if one’s wife **was captured and they wanted ten times her value** in order to release her –
+**פעם ראשון פודה² –**
+**The first time** it happens **he should redeem her’;** this would seemingly contradict this view of דלא ליגרבו!
 תוספות replies:
-**שאני אשתו דהויא כגופו יותר מבתו דהכא³ –
-His wife is different** (than all other captives) **for she is like his** own **body,** even **more** so than the case of the **daughter** mentioned **here,** so since she is כגופו **–
-ועל עצמו לא תיקנו שלא יתן כל אשר לו בעד נפשו –**
+**שאני אשתו דהויא כגופו יותר מבתו דהכא³ –**
+**His wife is different** (than all other captives) **for she is like his** own **body,** even **more** so than the case of the **daughter** mentioned **here,** so since she is כגופו **–**
+**ועל עצמו לא תיקנו שלא יתן כל אשר לו בעד נפשו –**
 **There was never an enactment that regarding one’s self he should not give whatever he possesses for himself,** rather there is no limit; the same applies to אשתו.
 תוספות anticipates another difficulty:
-**ורבי יהושע בן חנניא דפרקיה לההוא תינוק בממון הרבה בהניזקין (לקמן דף נח,א) –
-And** regarding **ריב"ח who redeemed that child for much money,** which is mentioned **in** פרק **הניזקין,** how was he permitted to do so if we assume דלא לגרבו?
+**ורבי יהושע בן חנניא דפרקיה לההוא תינוק בממון הרבה בהניזקין (לקמן דף נח,א) –**
+**And** regarding **ריב"ח who redeemed that child for much money,** which is mentioned **in** פרק **הניזקין,** how was he permitted to do so if we assume דלא לגרבו?
 תוספות responds:
 **לפי שהיה מופלג בחכמה⁴ אי נמי בשעת חורבן הבית לא שייך⁵ דלא ליגרבו :**
 **For he was exceedingly bright, or** you may **also** say **that during** the time of the **destruction** of the ביהמ"ק, the reason of **'לא ליגרבו', does not apply.**
@@ -4929,23 +4929,23 @@ footnotes:
 אמרי לה קורין בו - פי' בקונטרס דהוה ליה ספק ספיקא דשמא ישראל כתבו ואפילו כתבו עובד כוכבים שמא כתבו למכור לישראל ולא לשם עבודת כוכבים ואין נראה דרב נחמן קאמר. כתבו עובד כוכבים יגנז והיינו אפילו כתבו למכור לישראל דלקמן מפרש טעמא משום כל שאינו בקשירה אינו בכתיבה אלא טעמא דאמרי לה קורין בו משום דאיכא למתלי טפי שישראל כתבו דאין דרך עובד כוכבים לכתוב:
 
 
-**אמרי לה קורין בו—Some <b>say we read in it**
+**אמרי לה קורין בו—Some say we read in it**
 
 OVERVIEW
 The גמרא cited a dispute regarding a ספר תורה which was found in the possession of a נכרי, whether we may read from it or not. There is a dispute between רש"י and תוספות how to explain the reason of the one who maintains that it is permitted to read from it.
 ----------------------------
-**פירש בקונטרס¹ דהוה ליה ספק ספיקא² דשמא ישראל כתבו –
-רש"י explained** the reason for קורין בו is because **it is a doubt within a doubt; for perhaps a ישראל wrote it,** and then it is surely כשר –
-**ואפילו כתבו עובד כוכבים שמא כתבו למכור לישראל ולא לשם עבודת כוכבים –
-And even if a נכרי wrote it, perhaps he wrote it** with the intent **to sell it to a Jew** (which would [still] make it כשר), **but** he did not write it **for the sake of ע"ז** (which would have made it unfit to use).
+**פירש בקונטרס¹ דהוה ליה ספק ספיקא² דשמא ישראל כתבו –**
+**רש"י explained** the reason for קורין בו is because **it is a doubt within a doubt; for perhaps a ישראל wrote it,** and then it is surely כשר –
+**ואפילו כתבו עובד כוכבים שמא כתבו למכור לישראל ולא לשם עבודת כוכבים –**
+**And even if a נכרי wrote it, perhaps he wrote it** with the intent **to sell it to a Jew** (which would [still] make it כשר), **but** he did not write it **for the sake of ע"ז** (which would have made it unfit to use).
 תוספות disagrees:
-**ואין נראה דרב נחמן קאמר כתבו עובד כוכבים יגנז והיינו אפילו כתבו למכור לישראל –
-And** this explanation of רש"י **does not appear** to be correct, **for ר"נ ruled that if a נכרי wrote** a ס"ת **it should be interred, and that means even if he wrote it** with the intent of **selling it to a ישראל;** we know this is so –
-**דלקמן מפרש טעמא משום³ כל שאינו בקשירה אינו בכתיבה⁴ –
-For later** the גמרא **explains the reason** why by כתבו נכרי the rule is יגנז, **because whoever is not** fit **to tie** תפילין on himself (a נכרי) **is not** fit **to write** תפילין and ס"ת, etc.
+**ואין נראה דרב נחמן קאמר כתבו עובד כוכבים יגנז והיינו אפילו כתבו למכור לישראל –**
+**And** this explanation of רש"י **does not appear** to be correct, **for ר"נ ruled that if a נכרי wrote** a ס"ת **it should be interred, and that means even if he wrote it** with the intent of **selling it to a ישראל;** we know this is so –
+**דלקמן מפרש טעמא משום³ כל שאינו בקשירה אינו בכתיבה⁴ –**
+**For later** the גמרא **explains the reason** why by כתבו נכרי the rule is יגנז, **because whoever is not** fit **to tie** תפילין on himself (a נכרי) **is not** fit **to write** תפילין and ס"ת, etc.
 תוספות offers his interpretation:
-**אלא טעמא דאמרי לה קורין בו משום דאיכא למתלי טפי שישראל כתבו –
-Rather the reason** for those **who say קורין בו is because it is more likely that a ישראל wrote** the ס"ת, than that a נכרי wrote it –
+**אלא טעמא דאמרי לה קורין בו משום דאיכא למתלי טפי שישראל כתבו –**
+**Rather the reason** for those **who say קורין בו is because it is more likely that a ישראל wrote** the ס"ת, than that a נכרי wrote it –
 **דאין דרך עובד כוכבים לכתוב:**
 **Since it is not usual for a נכרי to write** a ס"ת.
 
@@ -4974,8 +4974,8 @@ footnotes:
 והא דתניא יגנז האי תנא הוא - הוה מצי למימר דרשב"ג הוא דבעי כתיבה לשמה כדאמר בסמוך אלא מייתי תנא דאיירי בה בהדיא:
 
 
-**והא דתניא יגנז האי תנא הוא—And this which was taught that it should
-be interred; it is this *Tannah***
+**והא דתניא יגנז האי תנא הוא—And this which was taught that it should**
+**be interred; it is this *Tannah***
 
 OVERVIEW
 The גמרא cites the ברייתא, which was taught by רב המנונא, as the תנא who maintains that a ס"ת שכתבו נכרי יגנז (because כל שאינו בקשירה אינה בכתיבה). Our תוספות explains why the גמרא chose this source.
@@ -5011,16 +5011,16 @@ footnotes:
 OVERVIEW
 The תורה writes;¹**וּקְשַׁרְתָּם** לְאוֹת עַל יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ. ט **וּכְתַבְתָּם** עַל מְזוּזֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ. We derive from these פסוקים that only one who is מחוייב בקשירה (excluding a נכרי) can be included in וכתבתם, to write (פרשיות of) the תורה. Our תוספות discusses the possibility of expanding this rule.
 ------------------------------
-**מכאן אומר רבינו תם² דאין אשה אוגדת לולב ועושה ציצית כיון דלא מיפקדה³ –
-The ר"ת derives from** the גמרא **here that a woman may not tie up the לולב or make the ציצית** , **since she is not commanded** to observe the מצות of לולב or ציצית.
+**מכאן אומר רבינו תם² דאין אשה אוגדת לולב ועושה ציצית כיון דלא מיפקדה³ –**
+**The ר"ת derives from** the גמרא **here that a woman may not tie up the לולב or make the ציצית** , **since she is not commanded** to observe the מצות of לולב or ציצית.
 תוספות disagrees:
-**ואין נראה דהא מדפסלינן בריש התכלת (מנחות דף מב,ב) ציצית בעובד כוכבים –
-And** the ר"ת **does not appear** to be correct, **for since in the beginning of** פרק **התכלת, we invalidate a נכרי** from making **ציצית –
-דדריש⁴ בני ישראל ועשו ולא בעובדי כוכבים מכלל⁵ דאשה כשרה –
-Because we expound** the פסוק that **בני ישראל ועשו** (the Jews make ציצית), **but not the נכרים,** we can **infer** from this דרשה **that a woman is fit** to make ציצית –
-**ואמרינן נמי סוכת גנב"ך⁶ כשרה בפרק קמא דסוכה (דף ח,ב) –
-And** the גמרא **in the first פרק of** מסכת **סוכה also states the סוכת גנב"ך is כשרה –
-ודוקא בספר תורה ותפילין ומזוזות דכתיב וקשרתם וכתבתם דרשינן הכי:**
+**ואין נראה דהא מדפסלינן בריש התכלת (מנחות דף מב,ב) ציצית בעובד כוכבים –**
+**And** the ר"ת **does not appear** to be correct, **for since in the beginning of** פרק **התכלת, we invalidate a נכרי** from making **ציצית –**
+**דדריש⁴ בני ישראל ועשו ולא בעובדי כוכבים מכלל⁵ דאשה כשרה –**
+**Because we expound** the פסוק that **בני ישראל ועשו** (the Jews make ציצית), **but not the נכרים,** we can **infer** from this דרשה **that a woman is fit** to make ציצית –
+**ואמרינן נמי סוכת גנב"ך⁶ כשרה בפרק קמא דסוכה (דף ח,ב) –**
+**And** the גמרא **in the first פרק of** מסכת **סוכה also states the סוכת גנב"ך is כשרה –**
+**ודוקא בספר תורה ותפילין ומזוזות דכתיב וקשרתם וכתבתם דרשינן הכי:**
 **And it is specifically only by ס"ת and תפילין and מזוזות where it is written וקשרתם וכתבתם that we expound it in this** manner דכל שאינו בקשירה אינו בכתיבה, but not by other מצות.
 
 SUMMARY
@@ -5055,13 +5055,13 @@ footnotes:
 OVERVIEW
 The גמרא cited a contradiction between two rulings of רשב"ג. In one ברייתא he rules that one may buy a ס"ת which a נכרי wrote (indicating that we do not need כתיבה לשמה [for presumably the נכרי is not writing לשמה]), while in another ברייתא we find that רשב"ג requires that the עיבוד העורות must be לשמה. The גמרא asks if רשב"ג requires the עיבוד לשמה, he should certainly require that the כתיבה be לשמה. Our תוספות has a difficulty with this question.
 תוספות asks:
-**קשה דלמא כתיבה לשמן ודאי לא בעי דמסתמא לשמן קאי² –
-There is a difficulty; perhaps we do not require that the כתיבה be explicitly לשמה, for presumably** a ס"ת is written **לשמה –
-אבל סתם עיבוד עורות לאו לתפילין קיימי –
-However curing hides generally are not intended to be used for תפילין,** therefore רשב"ג requires that the עיבוד be specifically לשמה –
+**קשה דלמא כתיבה לשמן ודאי לא בעי דמסתמא לשמן קאי² –**
+**There is a difficulty; perhaps we do not require that the כתיבה be explicitly לשמה, for presumably** a ס"ת is written **לשמה –**
+**אבל סתם עיבוד עורות לאו לתפילין קיימי –**
+**However curing hides generally are not intended to be used for תפילין,** therefore רשב"ג requires that the עיבוד be specifically לשמה –
 תוספות anticipates and rejects a possible solution to his question:
 **ולא מסתבר דפריך מעיבוד לעיבוד³ דמדקאמר כתיבה לשמן לא בעי משמע דמכתיבה פריך:**
-**And it is not logical to assume that** the גמרא **is asking a contradiction from** one rule regarding **עיבוד** (that לשמה is not required) **to** the other ruling regarding **עיבוד** (where לשמה is required); we cannot assume that, **since** the גמרא **states ‘do we not require כתיבה לשמה’; this indicates that he is asking from** the ruling regarding **כתיבה** on the ruling of עיבוד (but not from עיבוד לעיבוד)**,** so the question remains that by כתיבה we perhaps do not require an explicit לשמה!****
+**And it is not logical to assume that** the גמרא **is asking a contradiction from** one rule regarding **עיבוד** (that לשמה is not required) **to** the other ruling regarding **עיבוד** (where לשמה is required); we cannot assume that, **since** the גמרא **states ‘do we not require כתיבה לשמה’; this indicates that he is asking from** the ruling regarding **כתיבה** on the ruling of עיבוד (but not from עיבוד לעיבוד)**,** so the question remains that by כתיבה we perhaps do not require an explicit לשמה!
 
 SUMMARY
 There is seemingly no contradiction for כתיבה is סתמא לשמה, however by עיבוד עורות it is סתמא לא לשמה, therefore we require עיבוד לשמה.
@@ -5092,47 +5092,47 @@ footnotes:
 OVERVIEW
 The ברייתא cited the view of רשב"ג than even the hides of בהמות טהורות must be processed לשמן in order to be able to write סת"ם on them.
 ----------------------------
-**כרבן שמעון בן גמליאל קיימא לן דבעי עיבוד לשמה כדמוכח בהנזקין (לקמן דף נד,ב) –
-We establish** the ruling **like רשב"ג that** the hides **must be processed לשמה, as is evident in** פרק **הנזקין,** where it states –
-**דההוא דאתא לקמיה דרבי אבהו אמר ליה ספר תורה שכתבתי גוילין שלו לא עבדתים לשמן –
-That** there was **that** person **who came before ר"א** and **said to him; ‘I did not process לשמה the parchment on which I have written a ס"ת’ –
-ומסיק¹ דנאמן אתה להפסיד שכרך ואין אתה נאמן להפסיד ספר תורה –
-And** the גמרא **concludes** there that ר"א told him, ‘**you are believed to lose your payment, but you are not believed to ruin the ס"ת –**
+**כרבן שמעון בן גמליאל קיימא לן דבעי עיבוד לשמה כדמוכח בהנזקין (לקמן דף נד,ב) –**
+**We establish** the ruling **like רשב"ג that** the hides **must be processed לשמה, as is evident in** פרק **הנזקין,** where it states –
+**דההוא דאתא לקמיה דרבי אבהו אמר ליה ספר תורה שכתבתי גוילין שלו לא עבדתים לשמן –**
+**That** there was **that** person **who came before ר"א** and **said to him; ‘I did not process לשמה the parchment on which I have written a ס"ת’ –**
+**ומסיק¹ דנאמן אתה להפסיד שכרך ואין אתה נאמן להפסיד ספר תורה –**
+**And** the גמרא **concludes** there that ר"א told him, ‘**you are believed to lose your payment, but you are not believed to ruin the ס"ת –**
 תוספות anticipates a difficulty:
-**והא דאיפליגו אביי ורבא בפרק נגמר הדין (סנהדרין דף מח,ב) בהזמנה אי מילתא היא² –
-And regarding the dispute between אביי ורבא in פרק נגמר הדין, whether ‘preparation’ is significant,** or not –
-**ומוקי התם פלוגתייהו בפלוגתא דרבן שמעון בן גמליאל ורבנן –
-And** the גמרא **there established that the dispute** between אביי ורבא is dependent on the **dispute between רשב"ג ורבנן** regarding עיבוד לשמה; the explanation there –
-**לא כמו שפירש שם בקונטרס דאביי דאמר מילתא היא כרבן שמעון בן גמליאל –
-Is not like רש"י explained it there that אביי who maintains** הזמנה **מילתא היא is according to רשב"ג –
-דבעי עיבוד לשמן³ –
-Who requires עיבוד לשמן –
-דאם כן קשיא הלכתא אהלכתא דקיימא לן כרבא לגבי אביי⁴ בר מיע"ל קג"ם –**
+**והא דאיפליגו אביי ורבא בפרק נגמר הדין (סנהדרין דף מח,ב) בהזמנה אי מילתא היא² –**
+**And regarding the dispute between אביי ורבא in פרק נגמר הדין, whether ‘preparation’ is significant,** or not –
+**ומוקי התם פלוגתייהו בפלוגתא דרבן שמעון בן גמליאל ורבנן –**
+**And** the גמרא **there established that the dispute** between אביי ורבא is dependent on the **dispute between רשב"ג ורבנן** regarding עיבוד לשמה; the explanation there –
+**לא כמו שפירש שם בקונטרס דאביי דאמר מילתא היא כרבן שמעון בן גמליאל –**
+**Is not like רש"י explained it there that אביי who maintains** הזמנה **מילתא היא is according to רשב"ג –**
+**דבעי עיבוד לשמן³ –**
+**Who requires עיבוד לשמן –**
+**דאם כן קשיא הלכתא אהלכתא דקיימא לן כרבא לגבי אביי⁴ בר מיע"ל קג"ם –**
 **For if indeed** it would be as רש"י interprets it **there would be a contradiction from one ruling on another ruling, for we** always **follow רבא against אביי except** for their disputes in **יע"ל קג"ם,⁵** and we also rule like רשב"ג –
 תוספות offers his explanation of אביי ורבא בפלוגתא דרשב"ג ורבנן:
-**אלא מפרש רבינו תם דאביי כרבנן דלא בעי עיבוד לשמן דסגי בשאר הזמנות –
-Rather, explains the ר"ת that אביי follows the רבנן, who do not require עיבוד לשמן, for the other preparation are sufficient** to make it לשמן –
-**שמתקנין הקלפים ומשרטטין אותם לשמן כיון דהזמנה מילתא היא⁶ –
-For we prepare the parchment and score it לשמן,** that is sufficient **since הזמנה מילתא היא –
-ורבא כרבן שמעון בן גמליאל דבעי עיבוד לשמן ולא הזמנה מועטת⁷ –
-However רבא follows רשב"ג who requires** a total **עיבוד לשמן, but not a minimal preparing** since הזמנה לאו מילתא היא.
+**אלא מפרש רבינו תם דאביי כרבנן דלא בעי עיבוד לשמן דסגי בשאר הזמנות –**
+**Rather, explains the ר"ת that אביי follows the רבנן, who do not require עיבוד לשמן, for the other preparation are sufficient** to make it לשמן –
+**שמתקנין הקלפים ומשרטטין אותם לשמן כיון דהזמנה מילתא היא⁶ –**
+**For we prepare the parchment and score it לשמן,** that is sufficient **since הזמנה מילתא היא –**
+**ורבא כרבן שמעון בן גמליאל דבעי עיבוד לשמן ולא הזמנה מועטת⁷ –**
+**However רבא follows רשב"ג who requires** a total **עיבוד לשמן, but not a minimal preparing** since הזמנה לאו מילתא היא.
 תוספות anticipates an additional difficulty:
-**ואף על גב דאמרינן בהתכלת (מנחות דף מב,ב) דרב כרבנן ושמואל כרבן שמעון בן גמליאל –
-And even though** the גמרא **in** פרק **התכלת states that רב is according to the רבנן** (who do not require עיבוד לשמן) **and שמואל is according to רשב"ג** (who requires עיבוד לשמן) –
-**והלכתא כרב באיסורי⁸ –
-And** we know that **the ruling is like רב in איסור** laws against שמואל. Seemingly we have here a situation of קשיא הלכתא (כרב) אהלכתא (כרשב"ג)!
+**ואף על גב דאמרינן בהתכלת (מנחות דף מב,ב) דרב כרבנן ושמואל כרבן שמעון בן גמליאל –**
+**And even though** the גמרא **in** פרק **התכלת states that רב is according to the רבנן** (who do not require עיבוד לשמן) **and שמואל is according to רשב"ג** (who requires עיבוד לשמן) –
+**והלכתא כרב באיסורי⁸ –**
+**And** we know that **the ruling is like רב in איסור** laws against שמואל. Seemingly we have here a situation of קשיא הלכתא (כרב) אהלכתא (כרשב"ג)!
 תוספות responds:
-**הכא הלכתא כשמואל –
-Here,** regarding the laws of עיבוד לשמן, the **ruling is like שמואל,** not like רב –
+**הכא הלכתא כשמואל –**
+**Here,** regarding the laws of עיבוד לשמן, the **ruling is like שמואל,** not like רב –
 תוספות anticipates a difficulty:
-**ואף על גב דאמר ליה התם אביי לרב שמואל בר יהודה האי תכלתא היכי צבעיתו לה –
-And even though that אביי there said to רשב"י, ‘how do you dye the תכלת’ –
-אמר ליה מייתי לן דם חלזון וסמנים ורמינן לה ביורה ושקלינן פורתא בביעתא –**
+**ואף על גב דאמר ליה התם אביי לרב שמואל בר יהודה האי תכלתא היכי צבעיתו לה –**
+**And even though that אביי there said to רשב"י, ‘how do you dye the תכלת’ –**
+**אמר ליה מייתי לן דם חלזון וסמנים ורמינן לה ביורה ושקלינן פורתא בביעתא –**
 רשב"י **answered him, ‘we bring the blood of the חלזון and herbs** (for dying) **and we place it in a pot,** and boil it, **and we take some** of the dye **in an egg** shell –
-**וטעמינן לה באודרא ושדינן לההיא ביעתא וקלינן להאי אודרא בנורא⁹ –
-And we test it** by dyeing a piece of **wool and we throw away that egg** with the dye that is inside it **and we burn the wool in fire –
-משמע דבעינן צביעה לשמן¹⁰ –
-It is apparent that we require that the dyeing** of תכלת **be לשמן –**
+**וטעמינן לה באודרא ושדינן לההיא ביעתא וקלינן להאי אודרא בנורא⁹ –**
+**And we test it** by dyeing a piece of **wool and we throw away that egg** with the dye that is inside it **and we burn the wool in fire –**
+**משמע דבעינן צביעה לשמן¹⁰ –**
+**It is apparent that we require that the dyeing** of תכלת **be לשמן –**
 תוספות responds:
 **צריך לומר דאביי לא קיבלה דאיהו לא בעי לא עיבוד ולא טוייה ולא צביעה לשמן :**
 **It** will be **necessary to say that אביי did not accept** what רשב"י told him about making תכלת, **for according to** אביי **there is no requirement of לשמה neither by עיבוד** of the hides, **nor by spinning** of ציצית, **and not by dyeing** of תכלת.
@@ -5174,12 +5174,12 @@ footnotes:
 OVERVIEW
 The ברייתא stated that even though we are not supposed to redeem things (from נכרים) for more than their value, nevertheless we can pay up to a טרפעיק more in order to redeem them. There is a dispute between רש"י and תוספות as to what we are redeeming for an extra טרפעיק.
 -------------------------------
-**מתוך פירוש הקונטרס¹ משמע דקאי גם אספרים –
-From the content of sרש"י' explanation it seems that** this ruling **applies also to ספרי תורה –
-וקצת תימה דאיך משוה הש"ס ספרים שדמיהן יקרים –
-And it is slightly puzzling how the גמרא can compare ס"ת, which are expensive –
-להעלות כדי טרפעיק כמו בתפילין ומזוזות² –
-To raise** the payment only **up to a טרפעיק, just like תו"מ,** which cost much less –
+**מתוך פירוש הקונטרס¹ משמע דקאי גם אספרים –**
+**From the content of sרש"י' explanation it seems that** this ruling **applies also to ספרי תורה –**
+**וקצת תימה דאיך משוה הש"ס ספרים שדמיהן יקרים –**
+**And it is slightly puzzling how the גמרא can compare ס"ת, which are expensive –**
+**להעלות כדי טרפעיק כמו בתפילין ומזוזות² –**
+**To raise** the payment only **up to a טרפעיק, just like תו"מ,** which cost much less –
 **לכך נראה דקאי אתפילין ומזוזות:**
 **Therefore it seems** to תוספות that this addition of only a טרפעיק is **regarding תו"מ,** however for a ס"ת it would be a greater amount.
 
@@ -5213,42 +5213,42 @@ footnotes:
 OVERVIEW
 רב נחמן stated that the ruling of the משנה that one may not remarry his wife whom he divorced because of a שם רע or נדר, is only if he explicitly told her when he was divorcing her that he is doing so because of the ש"ר or נדר. The reason, says ר"נ, is because if he stated it so, he can ruin her.¹ There is a dispute between רש"י and תוספות as to what מקלקל לה means and how the חכמים prevent this from happening.
 --------------------------------
-**נראה דחששא זו אינה כי אם לעז בעלמא ולא שיהיה ממש גט בטל ובניה ממזרים –
-It appears to** תוספות **that this concern** of מצי מקלקל לה, **is merely** that he will **spread a rumor** that her divorce is invalid, **but not that the גט should be actually nullified and her children** from her second husband will be **ממזרים –
-דהא לא אמר על מנת² –
-For he did not make a stipulation** when he divorced her; he merely said, ‘I am divorcing you because of this reason’ –
+**נראה דחששא זו אינה כי אם לעז בעלמא ולא שיהיה ממש גט בטל ובניה ממזרים –**
+**It appears to** תוספות **that this concern** of מצי מקלקל לה, **is merely** that he will **spread a rumor** that her divorce is invalid, **but not that the גט should be actually nullified and her children** from her second husband will be **ממזרים –**
+**דהא לא אמר על מנת² –**
+**For he did not make a stipulation** when he divorced her; he merely said, ‘I am divorcing you because of this reason’ –
 תוספות anticipates a difficulty:
-**דאף על גב דבכמה דוכתי מהני גילוי דעת כמו שטר מברחת³ דהאשה שנפלו (כתובות דף עט,א) –
-For even though in many instances a ‘revelation of one’s mindset’ is effective** to nullify a transaction (even without saying ע"מ), **like** the case of a **שטר מברחת in** פרק **האשה שנפלו –
-וזבין ולא איצטריכו ליה זוזי דפרק אלמנה ניזונת (שם דף צז,א) –
-And** in the case **in פרק אלמנה ניזונת, where he sold** his property for he needed the money to buy something else, **and** it turned out **that he did not need** the money; the rule is that the sale is nullified because of this גילוי דעת. The question is why his גילוי דעת here is not sufficient to invalidate the גט?!⁴
+**דאף על גב דבכמה דוכתי מהני גילוי דעת כמו שטר מברחת³ דהאשה שנפלו (כתובות דף עט,א) –**
+**For even though in many instances a ‘revelation of one’s mindset’ is effective** to nullify a transaction (even without saying ע"מ), **like** the case of a **שטר מברחת in** פרק **האשה שנפלו –**
+**וזבין ולא איצטריכו ליה זוזי דפרק אלמנה ניזונת (שם דף צז,א) –**
+**And** in the case **in פרק אלמנה ניזונת, where he sold** his property for he needed the money to buy something else, **and** it turned out **that he did not need** the money; the rule is that the sale is nullified because of this גילוי דעת. The question is why his גילוי דעת here is not sufficient to invalidate the גט?!⁴
 תוספות responds:
-**הכא ליכא למימר הכי מדבעי לרבי מאיר תנאי כפול⁵ –
-Here we cannot say** that גילוי דעת should be effective; תוספות proves this, **since according to ר"מ, we require a double stipulation –
-לכך נראה דלא אתי אלא ללעז בעלמא שיוציא עליה לעז כדי להחזירה⁶ –
-Therefore** (since he cannot be מבטל the גט) **it appears** to תוספות **that it will only be merely a rumor; that he will spread the rumor** that the divorce is invalid, **in order to have** his wife **return** to him –****
+**הכא ליכא למימר הכי מדבעי לרבי מאיר תנאי כפול⁵ –**
+**Here we cannot say** that גילוי דעת should be effective; תוספות proves this, **since according to ר"מ, we require a double stipulation –**
+**לכך נראה דלא אתי אלא ללעז בעלמא שיוציא עליה לעז כדי להחזירה⁶ –**
+**Therefore** (since he cannot be מבטל the גט) **it appears** to תוספות **that it will only be merely a rumor; that he will spread the rumor** that the divorce is invalid, **in order to have** his wife **return** to him –
 תוספות responds to an anticipated difficulty:⁷
-**אף על גב דכבר נישאת לאחר שריא ליה דזנות דשוגג הוא⁸ –
-And even though she already married someone else,** nevertheless he assumes that she is **permitted to him for it was a זנות בשוגג –
-לכך אמרו חכמים דלא יחזיר דהשתא שוב לא יוציא לעז⁹ –
-Therefore the חכמים ruled that he cannot take her back** (even if she did not remarry), **so now he will not be מוציא לעז.**
+**אף על גב דכבר נישאת לאחר שריא ליה דזנות דשוגג הוא⁸ –**
+**And even though she already married someone else,** nevertheless he assumes that she is **permitted to him for it was a זנות בשוגג –**
+**לכך אמרו חכמים דלא יחזיר דהשתא שוב לא יוציא לעז⁹ –**
+**Therefore the חכמים ruled that he cannot take her back** (even if she did not remarry), **so now he will not be מוציא לעז.**
 In summation; according to תוס' if the rule would be יחזיר (if she did not remarry), he will claim the גט is void (in an attempt to take back his wife), and that will make a לעז on the children. Therefore the חכמים made a תקנה that he cannot take her back ever (even if she does not remarry), in which case there is no reason for him to be מוציא לעז, since he will never be able to have her back.
 תוספות cites sרש"י' explanation (why there is no concern):
-**ורש"י פירש¹⁰ דאפילו יאמר אילו הייתי יודע כולי אינו נאמן –
-And רש"י explained that even if he will say; ‘if I would have known** that my reasons are unfounded, **etc.** (I would not have divorced her)**’ he would** (still) **not be believed –
-דכיון דיודע שאסור להחזירה ולא חש להמתין ולבדוק אחר הדברים –
-For since he knows that he is forbidden to take her back and he was not concerned to wait and verify these issues –
-גילה בדעתו שלא היתה חביבה עליו –
-He revealed his mind that she is not so dear to him,** so he will not be believed when he said. ‘if I knew this was not true I would have not divorced you’.
+**ורש"י פירש¹⁰ דאפילו יאמר אילו הייתי יודע כולי אינו נאמן –**
+**And רש"י explained that even if he will say; ‘if I would have known** that my reasons are unfounded, **etc.** (I would not have divorced her)**’ he would** (still) **not be believed –**
+**דכיון דיודע שאסור להחזירה ולא חש להמתין ולבדוק אחר הדברים –**
+**For since he knows that he is forbidden to take her back and he was not concerned to wait and verify these issues –**
+**גילה בדעתו שלא היתה חביבה עליו –**
+**He revealed his mind that she is not so dear to him,** so he will not be believed when he said. ‘if I knew this was not true I would have not divorced you’.
 תוספות responds to an anticipated difficulty:¹¹
-**ולרבי מאיר דבעי תנאי כפול כי לא כפליה למילתיה אפילו לעז ליכא¹² –
-And according to ר"מ who requires a תנאי כפול, if he was not כופל the תנאי, there will not even be לעז –**
+**ולרבי מאיר דבעי תנאי כפול כי לא כפליה למילתיה אפילו לעז ליכא¹² –**
+**And according to ר"מ who requires a תנאי כפול, if he was not כופל the תנאי, there will not even be לעז –**
 תוספות responds to another anticipated difficulty:
-**והא דקאמר רבי מאיר כל נדר שצריך חקירת חכם לא יחזיר¹³ –
-And this which ר"מ stated** in our משנה; **‘any נדר which** the woman made that **requires the examination of a חכם, he may not take her back’ –
-היינו בדכפליה למילתיה¹⁴ ולא כפליה לתנאיה¹⁵ –
-This is in a case where he repeated the statement, but did not double the תנאי –
-דאי כפליה לתנאיה אין מועיל מה שלא יחזיר¹⁶ דלעולם איכא קלקולא:**
+**והא דקאמר רבי מאיר כל נדר שצריך חקירת חכם לא יחזיר¹³ –**
+**And this which ר"מ stated** in our משנה; **‘any נדר which** the woman made that **requires the examination of a חכם, he may not take her back’ –**
+**היינו בדכפליה למילתיה¹⁴ ולא כפליה לתנאיה¹⁵ –**
+**This is in a case where he repeated the statement, but did not double the תנאי –**
+**דאי כפליה לתנאיה אין מועיל מה שלא יחזיר¹⁶ דלעולם איכא קלקולא:**
 **For if he doubled the תנאי,** the rule **that he may never take her back is ineffective, for there will always be** the problem of **קלקול.**
 
 SUMMARY
@@ -5296,45 +5296,45 @@ footnotes:
 OVERVIEW
 The משנה stated that if one is divorcing his wife משום ש"ר or because of a נדר, he may never take her back as a wife. Various תנאים in the משנה (namely ר"י, ר"מ, ר"א) qualify this rule somewhat. The גמרא cited two versions in the name of רב יוסף why this prohibition was enacted; one was because of קלקול and the other because of פריצות.
 -----------------------------------
-**הני תרי לישני דרב יוסף¹ אליבא דתנא קמא פליגי² –
-These two versions of ר"י are arguing** (only) **according to the ת"ק** of the משנה –
-**דלישנא קמא סבר כיון דקתני במתניתין נמי משום שם רע –
-The first version** (of קלקול) **maintains that since the משנה also teaches** regarding one who is divorcing **because of a ש"ר –
-והתם אין שייך פריצות³ דמה לה לעשות אם מוציאין שם רע עליה⁴ –
-And there** (by ש"ר) the reason **of פריצות is not applicable, for what can she do if people are gossiping about her –
-אלא טעמא משום קלקולא הוא⁵ –
-But rather the reason** for לא יחזיר **is because** he may **ruin** her –
-**ולישנא בתרא סבר דבמוציא שם רע לא מצי מקלקל לה⁶ –
-And the latter version** (פריצות) **maintains that by מוציא ש"ר he cannot ruin her –
-דכיון דמשום שם רע מגרשה דעתו בכל ענין לגרשה אפילו יהא בטל –
-For since he is divorcing her because of a ש"ר, his intent is to divorce her in any event even if** the ש"ר **is retracted,** therefore the reason must be because of פרוצות –
-**וכן בנדרים דמסתברא דחד טעמא הוי בתרוייהו –
-And similarly by נדרים** the reason is because of פרוצות (and not because of קלקול) **for presumably there is one reason** (פריצותא) **for both** cases of ש"ר and נדר –****
+**הני תרי לישני דרב יוסף¹ אליבא דתנא קמא פליגי² –**
+**These two versions of ר"י are arguing** (only) **according to the ת"ק** of the משנה –
+**דלישנא קמא סבר כיון דקתני במתניתין נמי משום שם רע –**
+**The first version** (of קלקול) **maintains that since the משנה also teaches** regarding one who is divorcing **because of a ש"ר –**
+**והתם אין שייך פריצות³ דמה לה לעשות אם מוציאין שם רע עליה⁴ –**
+**And there** (by ש"ר) the reason **of פריצות is not applicable, for what can she do if people are gossiping about her –**
+**אלא טעמא משום קלקולא הוא⁵ –**
+**But rather the reason** for לא יחזיר **is because** he may **ruin** her –
+**ולישנא בתרא סבר דבמוציא שם רע לא מצי מקלקל לה⁶ –**
+**And the latter version** (פריצות) **maintains that by מוציא ש"ר he cannot ruin her –**
+**דכיון דמשום שם רע מגרשה דעתו בכל ענין לגרשה אפילו יהא בטל –**
+**For since he is divorcing her because of a ש"ר, his intent is to divorce her in any event even if** the ש"ר **is retracted,** therefore the reason must be because of פרוצות –
+**וכן בנדרים דמסתברא דחד טעמא הוי בתרוייהו –**
+**And similarly by נדרים** the reason is because of פרוצות (and not because of קלקול) **for presumably there is one reason** (פריצותא) **for both** cases of ש"ר and נדר –
 תוספות responds to an anticipated difficulty:⁷
-**והשתא⁸ אתי שפיר דמייתי תניא כלישנא קמא מדרבי מאיר אתנא קמא –
-And now it is quite justified that** the גמרא **cites a proof** (from a ברייתא) **to the ל"ק, from ר"מ to the ת"ק –
-דלא מייתי אלא דשייך במוציא שם רע משום קלקולא והוא הדין לתנא קמא⁹ –
-For he is not offering** a proof that ר"מ maintains קלקול, **but rather that the** concept **of קלקולא is applicable by מוציא ש"ר** (according to ר"מ) **and similarly according to the ת"ק –**
+**והשתא⁸ אתי שפיר דמייתי תניא כלישנא קמא מדרבי מאיר אתנא קמא –**
+**And now it is quite justified that** the גמרא **cites a proof** (from a ברייתא) **to the ל"ק, from ר"מ to the ת"ק –**
+**דלא מייתי אלא דשייך במוציא שם רע משום קלקולא והוא הדין לתנא קמא⁹ –**
+**For he is not offering** a proof that ר"מ maintains קלקול, **but rather that the** concept **of קלקולא is applicable by מוציא ש"ר** (according to ר"מ) **and similarly according to the ת"ק –**
 תוספות asks:
-**ואם תאמר ללישנא בתרא דרב יוסף דטעמא משום פריצותא –
-And if you will say; according the last version of ר"י that the reason** for לא יחזיר is **because of פריצותא,** but not on account of קלקולא –
-**מנא לן דפליגי רבנן עליה דרבי יהודה¹⁰ וסברי דנדר שהודר ברבים יש לו הפרה –
-How does** the גמרא **know that the רבנן argue with ר"י and maintain that a נדר which was made in public can be annulled;** we know the גמרא assumes this **–
-דקאמר¹¹ ורבנן מי חיילא כולי –**
+**ואם תאמר ללישנא בתרא דרב יוסף דטעמא משום פריצותא –**
+**And if you will say; according the last version of ר"י that the reason** for לא יחזיר is **because of פריצותא,** but not on account of קלקולא –
+**מנא לן דפליגי רבנן עליה דרבי יהודה¹⁰ וסברי דנדר שהודר ברבים יש לו הפרה –**
+**How does** the גמרא **know that the רבנן argue with ר"י and maintain that a נדר which was made in public can be annulled;** we know the גמרא assumes this **–**
+**דקאמר¹¹ ורבנן מי חיילא כולי –**
 **For** the גמרא **states, ‘and the רבנן** will respond to ר"י saying, **‘did** that נדר **take effect, etc.’ –**
 תוספות answers:
-**ויש לומר דהך סוגיא אתיא כלישנא קמא דטעמייהו משום קלקול¹² –
-And one can say; that this סוגיא** which assumes that the רבנן argue with ר"י **is according to the ל"ק that the reason** of the ת"ק **is because of קלקול –**
+**ויש לומר דהך סוגיא אתיא כלישנא קמא דטעמייהו משום קלקול¹² –**
+**And one can say; that this סוגיא** which assumes that the רבנן argue with ר"י **is according to the ל"ק that the reason** of the ת"ק **is because of קלקול –**
 תוספות offers an alternate solution:
-**אי נמי הא דקאמר ורבנן היינו רבי מאיר ורבי אלעזר דאמרי¹³ לא אסרו צריך¹⁴ כולי –
-Or** you may **also** say, **this which** the גמרא **states, ‘ורבנן’, that means** (not the ת"ק of our משנה, but rather) **ר"מ ור"א who say[s] they did not forbid צריך, etc. –
-דקסברי¹⁵ טעמא משום קלקולא –
-For they maintain the reason** for לא יחזיר **is because of קלקולא –
-ואפילו¹⁶ בהודר ברבים קאמר דלא אסרו אלא מפני שאינו צריך –
-For even** in a case of **הודר ברבים,** which ר"א may rule לא יחזיר,¹⁷ however ר"א **stated that they only prohibited** צריך **because of אינו צריך;** this would indicate that the איסור is not because of פריצותא –
-**דאי ברבים אסור משום פריצותא הוי ליה למיסר לא ידעו בו רבים אטו מפני דידעו בו רבים –
-For if a** נדר **ברבים is אסור משום פריצותא, he** (ר"א) **should have forbidden לא ידעו בו רבים on account of ידעו –
-ולא¹⁸ מפני שאין צריך:**
+**אי נמי הא דקאמר ורבנן היינו רבי מאיר ורבי אלעזר דאמרי¹³ לא אסרו צריך¹⁴ כולי –**
+**Or** you may **also** say, **this which** the גמרא **states, ‘ורבנן’, that means** (not the ת"ק of our משנה, but rather) **ר"מ ור"א who say[s] they did not forbid צריך, etc. –**
+**דקסברי¹⁵ טעמא משום קלקולא –**
+**For they maintain the reason** for לא יחזיר **is because of קלקולא –**
+**ואפילו¹⁶ בהודר ברבים קאמר דלא אסרו אלא מפני שאינו צריך –**
+**For even** in a case of **הודר ברבים,** which ר"א may rule לא יחזיר,¹⁷ however ר"א **stated that they only prohibited** צריך **because of אינו צריך;** this would indicate that the איסור is not because of פריצותא –
+**דאי ברבים אסור משום פריצותא הוי ליה למיסר לא ידעו בו רבים אטו מפני דידעו בו רבים –**
+**For if a** נדר **ברבים is אסור משום פריצותא, he** (ר"א) **should have forbidden לא ידעו בו רבים on account of ידעו –**
+**ולא¹⁸ מפני שאין צריך:**
 **And not** that צריך is אסור **because of אין צריך.**
 
 SUMMARY
@@ -5383,64 +5383,64 @@ OVERVIEW
 The גמרא taught that ר' יהודה derived his ruling that a נדר שהודר ברבים אין לו הפרה, from the story of the גבעונים, where the נשיאי העדה swore to make peace with them.¹ The רבנן, who disagree with ר"י and maintain that יש לו הפרה, say that the שבועה was never effective since it was mistakenly made, for the גבעונים claimed that they were from far away (not from the ז' אומות), so there was no need even for הפרה, the reason they did not kill the גבעונים is because of קדושת השם.
 -----------------------------
 תוספות asks:
-**ואם תאמר בלאו הכי מי חיילא שבועה והא הוי נשבע לבטל את המצוה –
-And if you will say; without this** issue that they made a false statement (so the שבועה was בטעות); **can this שבועה take effect, but it is a שבועה to nullify a מצוה –
-דכתיב (דברים כ,טז) לא תחיה כל נשמה² –**
+**ואם תאמר בלאו הכי מי חיילא שבועה והא הוי נשבע לבטל את המצוה –**
+**And if you will say; without this** issue that they made a false statement (so the שבועה was בטעות); **can this שבועה take effect, but it is a שבועה to nullify a מצוה –**
+**דכתיב (דברים כ,טז) לא תחיה כל נשמה² –**
 **For it is written, ‘you should not allow any soul to live’ –**
 תוספות anticipates a possible solution to his question:
-**ואף על גב דאמרינן בירושלמי דשביעית פרק ששי אמר רבי שמואל בר נחמני –
-And even though that in** תלמוד **ירושלמי in the sixth פרק of** מסכת **שביעית; רשב"נ stated –
-שלש פרוזדוגמאות שלח יהושע לארץ ישראל עד שלא יכנסו לארץ –
-יהושע sent three messages to** the inhabitants of **א"י before** the בנ"י **entered א"י –
-מי שהוא רוצה לפנות יפנה להשלים ישלים לעשות מלחמה יעשה מלחמה –
-Whoever desires to vacate, should vacate; to make peace, let them make peace; to wage war, let them wage war –
-גרגשי פינה והלך לאפריקא –**
-The nation of **גרגשי vacated and went to אפריקא –
-גבעונים השלימו שנאמר (יהושע י,א) וכי השלימו יושבי גבעון את ישראל –
-The גבעונים made peace as it states, ‘and that the inhabitants of גבעון made peace with ישראל’ –
-שלשים ואחד מלכים עשו מלחמה ונפלו –
-Thirty one kings waged war and were defeated;** this would seemingly answer the question³ –
+**ואף על גב דאמרינן בירושלמי דשביעית פרק ששי אמר רבי שמואל בר נחמני –**
+**And even though that in** תלמוד **ירושלמי in the sixth פרק of** מסכת **שביעית; רשב"נ stated –**
+**שלש פרוזדוגמאות שלח יהושע לארץ ישראל עד שלא יכנסו לארץ –**
+**יהושע sent three messages to** the inhabitants of **א"י before** the בנ"י **entered א"י –**
+**מי שהוא רוצה לפנות יפנה להשלים ישלים לעשות מלחמה יעשה מלחמה –**
+**Whoever desires to vacate, should vacate; to make peace, let them make peace; to wage war, let them wage war –**
+**גרגשי פינה והלך לאפריקא –**
+The nation of **גרגשי vacated and went to אפריקא –**
+**גבעונים השלימו שנאמר (יהושע י,א) וכי השלימו יושבי גבעון את ישראל –**
+**The גבעונים made peace as it states, ‘and that the inhabitants of גבעון made peace with ישראל’ –**
+**שלשים ואחד מלכים עשו מלחמה ונפלו –**
+**Thirty one kings waged war and were defeated;** this would seemingly answer the question³ –
 תוספות rejects this answer:
-**היינו קודם שעברו את הירדן כדקאמר עד שלא יכנסו לארץ –
-This** offer for peace was only **before** the בנ"י **crossed over the ירדן as** the ירושלמי **stated, ‘before the** בנ"י **entered the land’ –
-אבל משנכנסו משמע שלא היו יכולין להשלים –
-However, it seems that once the** בנ"י **entered** א"י **they could no longer make peace** and would have to be killed –
-**ולכך⁴ הוצרכו להערים ולומר מארץ רחוקה באנו –
-So therefore** the גבעונים **needed to be sly and say, ‘we came from a far land** and we are not from the ז' אומות’.
+**היינו קודם שעברו את הירדן כדקאמר עד שלא יכנסו לארץ –**
+**This** offer for peace was only **before** the בנ"י **crossed over the ירדן as** the ירושלמי **stated, ‘before the** בנ"י **entered the land’ –**
+**אבל משנכנסו משמע שלא היו יכולין להשלים –**
+**However, it seems that once the** בנ"י **entered** א"י **they could no longer make peace** and would have to be killed –
+**ולכך⁴ הוצרכו להערים ולומר מארץ רחוקה באנו –**
+**So therefore** the גבעונים **needed to be sly and say, ‘we came from a far land** and we are not from the ז' אומות’.
 תוספות answers:
-**ויש לומר דעל כרחך⁵ באין רוצים להשלים כתיב לא תחיה כל נשמה –
-And one can say that perforce we must say that** when the תורה writes **לא תחיה כל נשמה** that is only **if they do not want to make peace –
-כדמוכחי קראי (דברים כ⁶) וקראת אליה לשלום וגומר⁷ ואם לא תשלים עמך וגומר –
-As is evident from the פסוקים;** the פסוקים begin, ‘**and you shall call out to her for peace, etc. and if they will not make peace with you, etc.;** the פסוקים continue –
-**רק מערי העמים וגומר לא תחיה כל נשמה –
-Only from the cities of the nations, etc. leave no one alive’ –**
+**ויש לומר דעל כרחך⁵ באין רוצים להשלים כתיב לא תחיה כל נשמה –**
+**And one can say that perforce we must say that** when the תורה writes **לא תחיה כל נשמה** that is only **if they do not want to make peace –**
+**כדמוכחי קראי (דברים כ⁶) וקראת אליה לשלום וגומר⁷ ואם לא תשלים עמך וגומר –**
+**As is evident from the פסוקים;** the פסוקים begin, ‘**and you shall call out to her for peace, etc. and if they will not make peace with you, etc.;** the פסוקים continue –
+**רק מערי העמים וגומר לא תחיה כל נשמה –**
+**Only from the cities of the nations, etc. leave no one alive’ –**
 תוספות asks:
-**ואם תאמר מאי טעמא דרבי יהודה הא ודאי שבועה בטעות הואי⁸ –
-And if you will say; what is the reasoning of ר"י** (that he derives from this story that נדר שהודר ברבים אין לו הפרה); **but is was certainly a mistaken שבועה –**
+**ואם תאמר מאי טעמא דרבי יהודה הא ודאי שבועה בטעות הואי⁸ –**
+**And if you will say; what is the reasoning of ר"י** (that he derives from this story that נדר שהודר ברבים אין לו הפרה); **but is was certainly a mistaken שבועה –**
 An additional question:
-**ועוד לרבי יהודה איך הניחום בארץ הכתיב (שמות כג,לג) לא ישבו בארצך וגומר –
-And furthermore how, according to ר"י, did the** בנ"י **allow the** גבעונים to live in **ארץ** ישראל; but it is **written, ‘they shall not live in your land, etc.?!**
-**והוה ליה נשבע לבטל את המצוה ועל כרחך משום חילול השם הוא כדאמרי רבנן –
-So** it is a case of **swearing to be מבטל a מצוה** which is ineffective, **so perforce** we must say **like the רבנן say,** that they kept the ‘oath’ only **because** otherwise it would be a **חילול השם!**
+**ועוד לרבי יהודה איך הניחום בארץ הכתיב (שמות כג,לג) לא ישבו בארצך וגומר –**
+**And furthermore how, according to ר"י, did the** בנ"י **allow the** גבעונים to live in **ארץ** ישראל; but it is **written, ‘they shall not live in your land, etc.?!**
+**והוה ליה נשבע לבטל את המצוה ועל כרחך משום חילול השם הוא כדאמרי רבנן –**
+**So** it is a case of **swearing to be מבטל a מצוה** which is ineffective, **so perforce** we must say **like the רבנן say,** that they kept the ‘oath’ only **because** otherwise it would be a **חילול השם!**
 תוספות answers:
-**ויש לומר דקסבר רבי יהודה דאי איתא דיש לו הפרה לא היה בדבר חילול השם⁹ –
-And one can say; that ר"י maintains that if it is so that a** נדר שהודר ברבים **יש לו הפרה, there would not be a חילול השם** if they annulled the נדר –
+**ויש לומר דקסבר רבי יהודה דאי איתא דיש לו הפרה לא היה בדבר חילול השם⁹ –**
+**And one can say; that ר"י maintains that if it is so that a** נדר שהודר ברבים **יש לו הפרה, there would not be a חילול השם** if they annulled the נדר –
 תוספות asks:
-**ואם תאמר בלא חילול השם נמי אין יכולין להורגן כיון דבאין להתגייר –
-And if you will say; even without** the reason of **חילול השם,** the בנ"י **could not have killed** the גבעונים **since they came to convert –
-כדאמרינן לעיל (דף מה,א) לא ישבו בארצך פן יחטיאו אותך לי –
-As** the ברייתא **stated previously** on the פסוק, **‘they should not settle in your land, lest they cause you to sin against me’,** the ברייתא states –
-**יכול בעובד כוכבים שקיבל עליו שלא לעבוד עבודת כוכבים כולי –
-I may think** that this applies even to a **נכרי who accepted upon himself not to worship idols, etc.** so we derive from another פסוק that they may remain in the land –
-**ואמרינן נמי בפרק אלו נאמרין (סוטה דף לה,ב) –
-And** ר' שמעון **also stated in פרק אלו נאמרין –
-וכתבו להן מלמטה למען¹⁰ אשר לא ילמדו אתכם לעשות וגומר –
-And they wrote¹¹ on the bottom for** (the nations), ‘**in order that they should not teach you to do, etc.**
-**הא למדת שאם חוזרין בתשובה שמקבלין אותן וההוא קרא בז' אומות כתיב –
-You may derive from this that if they would repent that we would receive them, and that פסוק** (of אשר לא ילמדו and לא ישבו) **was written regarding the ז' אומות,** the question is why the need to mention חילול השם –
+**ואם תאמר בלא חילול השם נמי אין יכולין להורגן כיון דבאין להתגייר –**
+**And if you will say; even without** the reason of **חילול השם,** the בנ"י **could not have killed** the גבעונים **since they came to convert –**
+**כדאמרינן לעיל (דף מה,א) לא ישבו בארצך פן יחטיאו אותך לי –**
+**As** the ברייתא **stated previously** on the פסוק, **‘they should not settle in your land, lest they cause you to sin against me’,** the ברייתא states –
+**יכול בעובד כוכבים שקיבל עליו שלא לעבוד עבודת כוכבים כולי –**
+**I may think** that this applies even to a **נכרי who accepted upon himself not to worship idols, etc.** so we derive from another פסוק that they may remain in the land –
+**ואמרינן נמי בפרק אלו נאמרין (סוטה דף לה,ב) –**
+**And** ר' שמעון **also stated in פרק אלו נאמרין –**
+**וכתבו להן מלמטה למען¹⁰ אשר לא ילמדו אתכם לעשות וגומר –**
+**And they wrote¹¹ on the bottom for** (the nations), ‘**in order that they should not teach you to do, etc.**
+**הא למדת שאם חוזרין בתשובה שמקבלין אותן וההוא קרא בז' אומות כתיב –**
+**You may derive from this that if they would repent that we would receive them, and that פסוק** (of אשר לא ילמדו and לא ישבו) **was written regarding the ז' אומות,** the question is why the need to mention חילול השם –
 תוספות answers:
-**ויש לומר דאי לאו חילול השם נהי שלא היו יכולין להרגן¹² היו יכולין לגרשן מעריהם –
-And one can say, that if not for חילול השם,** so **granted that they would not be able to kill the** גבעונים (as תוספות just proved), nevertheless **they could have chased them away from their cities** (in which the בנ"י lived) –
+**ויש לומר דאי לאו חילול השם נהי שלא היו יכולין להרגן¹² היו יכולין לגרשן מעריהם –**
+**And one can say, that if not for חילול השם,** so **granted that they would not be able to kill the** גבעונים (as תוספות just proved), nevertheless **they could have chased them away from their cities** (in which the בנ"י lived) –
 An alternate answer:
 **ועוד דבאותה שעה לא באו להתגייר¹³ כי אם אחרי כן:**
 **And additionally at that time they did not come to be מתגייר** (only not to be killed), **but rather it was only later** that they agreed to be מתגייר.
@@ -5485,25 +5485,25 @@ footnotes:
 OVERVIEW
 ר' יהודה ruled that a נדר שהודר ברבים has no הפרה. The גמרא asked what is considered a רבים. According to רנב"י it means three people. תוספות discusses what are the requirements for a נדר על דעת רבים (which has no הפרה).
 ------------------------------
-**נראה דעל דעת רבים לא בעי אלא שנים –
-It is the view** of תוספות that a נדר **על דעת רבים only requires two** people, not three –
-**דבפרק שבועת הדיינין (שבועות דף לט,א) כשאמר להם משה לישראל –
-For in פרק שבועת הדיינים,** the גמרא states, **when משנה told the Jews –
-הוו יודעים שלא על דעתכם אני משביע אתכם וכולי –
-‘You should know that I am not adjuring you according to your mind, etc.,** but rather according to my mind and the mind of הקב"ה’ **–
-ופירש שם בקונטרס¹ דהיינו על דעת רבים² –
-And רש"י explained there that** משה meant to say that **it is על דעת רבים –**
+**נראה דעל דעת רבים לא בעי אלא שנים –**
+**It is the view** of תוספות that a נדר **על דעת רבים only requires two** people, not three –
+**דבפרק שבועת הדיינין (שבועות דף לט,א) כשאמר להם משה לישראל –**
+**For in פרק שבועת הדיינים,** the גמרא states, **when משנה told the Jews –**
+**הוו יודעים שלא על דעתכם אני משביע אתכם וכולי –**
+**‘You should know that I am not adjuring you according to your mind, etc.,** but rather according to my mind and the mind of הקב"ה’ **–**
+**ופירש שם בקונטרס¹ דהיינו על דעת רבים² –**
+**And רש"י explained there that** משה meant to say that **it is על דעת רבים –**
 תוספות anticipates a difficulty:
-**ומיהו לפי זה לא היה היתר לחרמות³ בזמן הזה –
-However according to this** understanding that two are sufficient to make it a נדר ע"ד רבים, which has no הפרה, **there would be no היתר for חרמות nowadays –**
+**ומיהו לפי זה לא היה היתר לחרמות³ בזמן הזה –**
+**However according to this** understanding that two are sufficient to make it a נדר ע"ד רבים, which has no הפרה, **there would be no היתר for חרמות nowadays –**
 תוספות offers his explanation:
-**ונראה דלא אמר משה כן אלא שלא יערימו כדמפרש התם משום קניא⁴ דרבא –
-And it is the view** of תוספות **that משה did not say this** (לא על דעתכם וכו' אלא ע"ד המקום וכו') in order to make it a נדר ע"ד הרבים, **but rather so that they should not be deceitful as** the גמרא **explained there, because of the reed of רבא –
-וכן עתה אין עושין אלא בשביל כך –
-And similarly now we do not do this** (saying על דעתנו), **only because of this** concern for הערמה, but not to make it a נדר ע"ד רבים.
+**ונראה דלא אמר משה כן אלא שלא יערימו כדמפרש התם משום קניא⁴ דרבא –**
+**And it is the view** of תוספות **that משה did not say this** (לא על דעתכם וכו' אלא ע"ד המקום וכו') in order to make it a נדר ע"ד הרבים, **but rather so that they should not be deceitful as** the גמרא **explained there, because of the reed of רבא –**
+**וכן עתה אין עושין אלא בשביל כך –**
+**And similarly now we do not do this** (saying על דעתנו), **only because of this** concern for הערמה, but not to make it a נדר ע"ד רבים.
 תוספות asks:
-**ואם תאמר⁵ על דעת יחיד נמי לא יהא לו הפרה כיון דתלה בו נדרו –
-And if you will say;** that in a case where he makes the נדר **ע"ד one** individual **it should also not have a הפרה, since he make his נדר dependent on this** person –
+**ואם תאמר⁵ על דעת יחיד נמי לא יהא לו הפרה כיון דתלה בו נדרו –**
+**And if you will say;** that in a case where he makes the נדר **ע"ד one** individual **it should also not have a הפרה, since he make his נדר dependent on this** person –
 תוספות answers:
 **ויש לומר דמבטל דעתו משום רבים ולא משום יחיד:**
 **And one can say that** a person **nullifies his mind to many, but not to an individual.**
@@ -5545,16 +5545,16 @@ footnotes:
 OVERVIEW
 ר' נתן taught that one who makes a vow is sinning as if he bult a במה (at the time when במות are prohibited)¹. תוספות explains the connection between נודר and (building) a במה
 ------------------------------
-**מפרש רבינו אליהו משום דאתיא בגזירה שוה דחדלה –
-ר"א explained because we derive** the connection between נדר and במה **through the גז"ש** of the word **חדלה (refraining) –
-כתיב הכא (דברים כג,כג) כי תחדל לנדור
-It is written here** regarding נדרים, ‘**if you will refrain from making a vow’ –
-וכתיב התם² (ישעיה ב,כב) חדלו לכם מן האדם וגומר כי במה נחשב הוא –
-And it is written elsewhere, ‘you should refrain from** listening to **a person, etc. for what is his importance’ –
-ודרשינן³ אל תיקרי במה אלא במה** (ב' ומ' קמוצים) **–**
+**מפרש רבינו אליהו משום דאתיא בגזירה שוה דחדלה –**
+**ר"א explained because we derive** the connection between נדר and במה **through the גז"ש** of the word **חדלה (refraining) –**
+**כתיב הכא (דברים כג,כג) כי תחדל לנדור**
+**It is written here** regarding נדרים, ‘**if you will refrain from making a vow’ –**
+**וכתיב התם² (ישעיה ב,כב) חדלו לכם מן האדם וגומר כי במה נחשב הוא –**
+**And it is written elsewhere, ‘you should refrain from** listening to **a person, etc. for what is his importance’ –**
+**ודרשינן³ אל תיקרי במה אלא במה** (ב' ומ' קמוצים) **–**
 **And we expound** the word במה, saying **do not read it** as **במה** (what is he)**, but rather read it as במה** (a private altar) –
-**ובריש פרק ארבעה נדרים⁴ (נדרים כב,א) יליף בהאי גזירה שוה דנקרא רשע –
-And in the beginning of פרק ארבעה נדים** the גמרא **derives through this גז"ש** of חדלה **that** one who is נודר **is called a wicked** person; for it says חדל by נדר –
+**ובריש פרק ארבעה נדרים⁴ (נדרים כב,א) יליף בהאי גזירה שוה דנקרא רשע –**
+**And in the beginning of פרק ארבעה נדים** the גמרא **derives through this גז"ש** of חדלה **that** one who is נודר **is called a wicked** person; for it says חדל by נדר –
 **דכתיב שם רשעים חדלו רוגז (איוב ג,יז):**
 **And it is** also **written, ‘there the רשעים refrain from** their **anger’.**
 
@@ -5589,62 +5589,62 @@ footnotes:
 OVERVIEW
 The משנה is discussing one who divorced his wife because she was an אילונית. Our תוספות examines whether an אילונית requires a גט or is it קדושי טעות.
 ---------------------------
-**משמע¹ הכא דאילונית בעיא גט –
-It seems** from the משנה **here that an אילונית requires a גט,** (meaning that even though the husband was not aware that she is an אילונית, nevertheless she is considered married to him and in order to marry someone else she requires a גט) –
+**משמע¹ הכא דאילונית בעיא גט –**
+**It seems** from the משנה **here that an אילונית requires a גט,** (meaning that even though the husband was not aware that she is an אילונית, nevertheless she is considered married to him and in order to marry someone else she requires a גט) –
 תוספות asks:
-**ותימה דבריש יבמות (דף ב,ב) משמע דלא בעיא גט דהוו קדושי טעות² –
-And it is astounding; for in the beginning of** מסכת **יבמות it seems that** an אילונית **does not require a גט, since it is a mistaken קידושין.** תוספות explains his proof –
-**דתנן³ וכולן שמתו או שמיאנו או שנמצאו אילונית צרותיהן מותרות –
-For the משנה teaches, and all of them who died or were ממאן, or were found to be אילונית, there rival** wives **are permitted** to be מתייבם.
+**ותימה דבריש יבמות (דף ב,ב) משמע דלא בעיא גט דהוו קדושי טעות² –**
+**And it is astounding; for in the beginning of** מסכת **יבמות it seems that** an אילונית **does not require a גט, since it is a mistaken קידושין.** תוספות explains his proof –
+**דתנן³ וכולן שמתו או שמיאנו או שנמצאו אילונית צרותיהן מותרות –**
+**For the משנה teaches, and all of them who died or were ממאן, or were found to be אילונית, there rival** wives **are permitted** to be מתייבם.
 תוספות answers:
-**ויש לומר דהכא מיירי בספק אילונית ומוציאה משום חשש אילונית –
-And one can say that here** in our משנה **we are discussing a possible אילונית and he is divorcing her because of** his **concern** that she may be an **אילונית,** therefore she requires a גט for it is not קדושי טעות (with a certainty) –
+**ויש לומר דהכא מיירי בספק אילונית ומוציאה משום חשש אילונית –**
+**And one can say that here** in our משנה **we are discussing a possible אילונית and he is divorcing her because of** his **concern** that she may be an **אילונית,** therefore she requires a גט for it is not קדושי טעות (with a certainty) –
 תוספות proves that we are discussing a ספק אילונית:
-**תדע מדקתני סיפא נישאת לאחר והיו לה בנים ואילו ודאי אילונית אין לה רפואה –
-You should know** that we are discussing a ספק אילונית, **since in the סיפא** of our משנה **it states, ‘she married another** person **and she had children** from him’, this proves that she was not a ודאי אילונית , **for a ודאי אילונית cannot be healed;** she will always be barren. תוספות goes on to prove that a ודאי אילונית אין לה רפואה –
-**מדפליגי רבי יהושע⁴ ורבי עקיבא בהערל (שם דף עט,ב) בסריס חמה דיש לו רפואה –
-Since (ר"י) [ר"א] ור"ע argue in** פרק **הערל regarding a born eunuch who can be healed,** whether **–
-וחולץ וחולצין לאשתו ובאילונית לא פליגי –**
+**תדע מדקתני סיפא נישאת לאחר והיו לה בנים ואילו ודאי אילונית אין לה רפואה –**
+**You should know** that we are discussing a ספק אילונית, **since in the סיפא** of our משנה **it states, ‘she married another** person **and she had children** from him’, this proves that she was not a ודאי אילונית , **for a ודאי אילונית cannot be healed;** she will always be barren. תוספות goes on to prove that a ודאי אילונית אין לה רפואה –
+**מדפליגי רבי יהושע⁴ ורבי עקיבא בהערל (שם דף עט,ב) בסריס חמה דיש לו רפואה –**
+**Since (ר"י) [ר"א] ור"ע argue in** פרק **הערל regarding a born eunuch who can be healed,** whether **–**
+**וחולץ וחולצין לאשתו ובאילונית לא פליגי –**
 **He can** perform **חליצה and whether חליצה can be performed on his** widowed **wife, however they do not argue regarding an אילונית,** all agree that there is no requirement to give her חליצה, the reason for this is - –
-**ודרשינן בפרק קמא דיבמות (דף יב,א) אשר תלד פרט לאילונית⁵ –
-As we expound in the first פרק of** מסכת **יבמות,** the פסוק of **אשר תלד (which she will give birth to) to exclude an אילונית** (who cannot bear a child), from the whole פרשה of יבום וחליצה. Therefore an אילונית ודאי does not require a גט, for it is קדושי טעות (since she can never bear children) however our משנה is discussing a ספק אילונית, therefore a גט is required.
+**ודרשינן בפרק קמא דיבמות (דף יב,א) אשר תלד פרט לאילונית⁵ –**
+**As we expound in the first פרק of** מסכת **יבמות,** the פסוק of **אשר תלד (which she will give birth to) to exclude an אילונית** (who cannot bear a child), from the whole פרשה of יבום וחליצה. Therefore an אילונית ודאי does not require a גט, for it is קדושי טעות (since she can never bear children) however our משנה is discussing a ספק אילונית, therefore a גט is required.
 תוספות responds to an anticipated difficulty:
-**והא דאמר (שם דף סד,ב) שרה אמנו אילונית היתה אין מזכירין מעשה נסים –
-And this** which רב נחמן **states that our matriarch שרה was an אילונית** (even though she later had a child; which seemingly contradicts this which תוספות maintains that an אילונית cannot bear a child); this is not a question because **we do not mention miracles** (שרה gave birth through a נס; naturally she was incapable of having children) –
-**כדאמרינן⁶ גבי איוב בריש אלו טריפות (חולין דף מג,א) –
-As** the גמרא **states regarding איוב in the beginning of** פרק **אלו טריפות –**
+**והא דאמר (שם דף סד,ב) שרה אמנו אילונית היתה אין מזכירין מעשה נסים –**
+**And this** which רב נחמן **states that our matriarch שרה was an אילונית** (even though she later had a child; which seemingly contradicts this which תוספות maintains that an אילונית cannot bear a child); this is not a question because **we do not mention miracles** (שרה gave birth through a נס; naturally she was incapable of having children) –
+**כדאמרינן⁶ גבי איוב בריש אלו טריפות (חולין דף מג,א) –**
+**As** the גמרא **states regarding איוב in the beginning of** פרק **אלו טריפות –**
 תוספות anticipated another difficulty:
-**והא דפליגי בהמדיר (כתובות דף עג,א) בקדשה על תנאי וכנסה סתם דבעיא גט –
-And regarding this which** רב and שמואל **argue in** פרק **המדיר** in a case where a person **was מקדש** a woman **with the stipulation** that she has made no vows, **and he married her סתם** (without mentioning his תנאי); רב maintains **that she requires a גט –
-משום דאין אדם עושה בעילתו בעילת זנות⁷ –
-Because a person does not make his בעילה a promiscuous ביאה** and the ביאה was made לשם קידושין –
+**והא דפליגי בהמדיר (כתובות דף עג,א) בקדשה על תנאי וכנסה סתם דבעיא גט –**
+**And regarding this which** רב and שמואל **argue in** פרק **המדיר** in a case where a person **was מקדש** a woman **with the stipulation** that she has made no vows, **and he married her סתם** (without mentioning his תנאי); רב maintains **that she requires a גט –**
+**משום דאין אדם עושה בעילתו בעילת זנות⁷ –**
+**Because a person does not make his בעילה a promiscuous ביאה** and the ביאה was made לשם קידושין –
 תוספות responds
-**היינו בשאר מומין דמחיל אבל באילונית לא מחיל⁸ –
-When** do we say אין אדם עושה בעילתו בעילת זנות **by other blemishes** (like נדרים) **where he** is willing **to forgo** his תנאי by the בעילה, **however regarding an אילונית he is not מוחל** and is not בועל לשם קדושין if she is an אילונית –
+**היינו בשאר מומין דמחיל אבל באילונית לא מחיל⁸ –**
+**When** do we say אין אדם עושה בעילתו בעילת זנות **by other blemishes** (like נדרים) **where he** is willing **to forgo** his תנאי by the בעילה, **however regarding an אילונית he is not מוחל** and is not בועל לשם קדושין if she is an אילונית –
 תוספות offers another distinction:
-**ועוד דמומין מסיק אדעתיה שמא לא יתקיים התנאי דשכיחי ובועל לשם קדושין⁹ –
-And furthermore by** regular **מומין he is aware that perhaps the תנאי will not be fulfilled** (she will have נדרים) **for it is common** for women to have this מום, so he is aware that his initial קדושין may be invalid **and** therefore **he is בועל לשם קדושין –
-אבל אילונית דלא שכיח לא מסיק לבעול לשם קדושין¹⁰ –
-However regarding an אילונית, which is uncommon it does not enter** his mind **to be בועל לשם קדושין –**
+**ועוד דמומין מסיק אדעתיה שמא לא יתקיים התנאי דשכיחי ובועל לשם קדושין⁹ –**
+**And furthermore by** regular **מומין he is aware that perhaps the תנאי will not be fulfilled** (she will have נדרים) **for it is common** for women to have this מום, so he is aware that his initial קדושין may be invalid **and** therefore **he is בועל לשם קדושין –**
+**אבל אילונית דלא שכיח לא מסיק לבעול לשם קדושין¹⁰ –**
+**However regarding an אילונית, which is uncommon it does not enter** his mind **to be בועל לשם קדושין –**
 תוספות anticipates a further difficulty:
-**והא דתנן פרק אלמנה ניזונת (שם ק,ב) הממאנת והשניה¹¹ והאילונית אין להן כתובה –
-And** regarding **this which the משנה taught** in **פרק אלמנה ניזונית that a ממאנת and a שניה and an אילונית, receive no כתובה** payment if divorced or widowed –
-**דמשמע אבל גיטא בעי –
-Which indicates that they require a גט.** This is in contradiction to what**** תוספות**** maintains that an אילונית is קידושי טעות and does not require a גט.
+**והא דתנן פרק אלמנה ניזונת (שם ק,ב) הממאנת והשניה¹¹ והאילונית אין להן כתובה –**
+**And** regarding **this which the משנה taught** in **פרק אלמנה ניזונית that a ממאנת and a שניה and an אילונית, receive no כתובה** payment if divorced or widowed –
+**דמשמע אבל גיטא בעי –**
+**Which indicates that they require a גט.** This is in contradiction to what תוספות maintains that an אילונית is קידושי טעות and does not require a גט.
 תוספות proves that this is the general inference when it states אין לה כתובה (that a גט is required)**:**
-**דהכי דייק בהמדיר¹² (שם דף עג,א) גבי כנסה סתם ונמצאו כולי –
-For this is what** the גמרא **in פרק המדיר infers regarding** the משנה of **כנסה סתם ונמצאו, etc.**
+**דהכי דייק בהמדיר¹² (שם דף עג,א) גבי כנסה סתם ונמצאו כולי –**
+**For this is what** the גמרא **in פרק המדיר infers regarding** the משנה of **כנסה סתם ונמצאו, etc.**
 תוספות responds:
 **משום שניה נקט הכי דעל כרחך ממאנת¹³ לא בעיא גט –**
 This implied inference of הא גיטה בעיא **is only regarding a שניה** (but not for an אילונית) **for perforce you must say that a ממאנת does not require a גט** and neither does an אילונית –
 תוספות offers an alternate solution:
-**אי נמי בהמדיר לא דייק אלא משום דתני ברישא אינה מקודשת ובסיפא תצא שלא בכתובה –
-Or** you may **also** say **that the only reason the** גמרא **makes this inference in** פרק **המדיר** (that כתובה הוא דלא בעיא הא גיטא בעיא) **is because in the רישא** of the משנה **it states, ‘she is not מקודשת’** (which mean no גט is required) **and in the סיפא** it states differently, **תצא בלא כתובה** (but it does not state אינה מקודשת; indicating that there is קדושין, and a גט is required); however in the משנה in אלמנה ניזונית where there is no statement of אינה מקודשת, only the statement of אין להן כתובה, that is insufficient to infer that גיטה בעיא.
+**אי נמי בהמדיר לא דייק אלא משום דתני ברישא אינה מקודשת ובסיפא תצא שלא בכתובה –**
+**Or** you may **also** say **that the only reason the** גמרא **makes this inference in** פרק **המדיר** (that כתובה הוא דלא בעיא הא גיטא בעיא) **is because in the רישא** of the משנה **it states, ‘she is not מקודשת’** (which mean no גט is required) **and in the סיפא** it states differently, **תצא בלא כתובה** (but it does not state אינה מקודשת; indicating that there is קדושין, and a גט is required); however in the משנה in אלמנה ניזונית where there is no statement of אינה מקודשת, only the statement of אין להן כתובה, that is insufficient to infer that גיטה בעיא.
 תוספות anticipates one more final question:
-**והא דאמרינן (יבמות סא,ב) קטן וקטנה לא חולצין כולי קטנה שמא תמצא אילונית¹⁴ –
-And regarding** the ברייתא which **states that we do not perform חליצה by a קטן וקטנה** and also no יבום**,** the reason given why there is no יבום, is that the **קטנה may turn out to be an אילונית –
-ולא אמרינן תתייבם ממה נפשך דאי אילונית היא הרי הן קדושי טעות ושריא לשני –
-But why do we not say that** this קטנה **should be מתייבם in any case. For if she is an אילונית.** her קידושין to the deceased brother **was קדושי טעות so she is permitted to marry the second brother** (she is not אשת אחיו)?! This would seem to disprove תוספות that by an אילונית it is קדושי טעות!
+**והא דאמרינן (יבמות סא,ב) קטן וקטנה לא חולצין כולי קטנה שמא תמצא אילונית¹⁴ –**
+**And regarding** the ברייתא which **states that we do not perform חליצה by a קטן וקטנה** and also no יבום**,** the reason given why there is no יבום, is that the **קטנה may turn out to be an אילונית –**
+**ולא אמרינן תתייבם ממה נפשך דאי אילונית היא הרי הן קדושי טעות ושריא לשני –**
+**But why do we not say that** this קטנה **should be מתייבם in any case. For if she is an אילונית.** her קידושין to the deceased brother **was קדושי טעות so she is permitted to marry the second brother** (she is not אשת אחיו)?! This would seem to disprove תוספות that by an אילונית it is קדושי טעות!
 תוספות responds:
 **אומר רבינו תם דהתם בדקבלה עילויה¹⁵ וכהאי גוונא משני בפרק¹⁶ בן סורר (סנהדרין דף סט,ב):**
 **The ר"ת explains that there** the case is where the deceased brother **accepted to** marry this קטנה even if she should turn out to be an אילונית**, and we use this answer also in פרק בן סורר.**
@@ -5695,50 +5695,50 @@ OVERVIEW
 ר' יהודה rules in our משנה that if someone divorces his wife because she is an אילונית,¹ he may never take her back as a wife. If she married someone else and bore children, and demands her כתובה payments from her first husband, ר"י rules that the (first) husband says to her שתיקותיך יפה מדיבוריך; meaning that if you persist in claiming the כתובה, I will be מבטל the גט, for I only divorced you because I assumed that you were an אילונית, but now that it turns out that you are not an אילונית, I may be מבטל the גט (and your marriage to the second husband will be null and the children will be ממזרים). This is how he is able to deny her request by making this threat. תוספות reconciles our גמרא with seemingly contradictory גמרות.
 ------------------------------
 תוספות asks:
-**ואם תאמר ואם היא שתקה אנן מי שתקינן –
-And if you will say; and if she is quiet, will we be quiet –
-דהכי פריך רב פפא בסוף פרק הבא על יבמתו² (יבמות דף סה,א) גבי נשאת לרביעי והיו לה בנים –
-For this is what רב פפא asks in the end of פרק הבא על יבמתו regarding the case where she married a fourth** husband **and bore children** to him –
+**ואם תאמר ואם היא שתקה אנן מי שתקינן –**
+**And if you will say; and if she is quiet, will we be quiet –**
+**דהכי פריך רב פפא בסוף פרק הבא על יבמתו² (יבמות דף סה,א) גבי נשאת לרביעי והיו לה בנים –**
+**For this is what רב פפא asks in the end of פרק הבא על יבמתו regarding the case where she married a fourth** husband **and bore children** to him –
 תוספות answers:
-**ויש לומר דהתם נמי לא הוי אלא לעז דהא סתם גירשה ולא התנה כדפרישית הכא³ –
-And one can say that there too** (in יבמות) we are **only concerned for rumor mongering,** but not to nullify the גט**, since he divorced her explicitly without making any stipulations** or reasons, **as I explained here –**
+**ויש לומר דהתם נמי לא הוי אלא לעז דהא סתם גירשה ולא התנה כדפרישית הכא³ –**
+**And one can say that there too** (in יבמות) we are **only concerned for rumor mongering,** but not to nullify the גט**, since he divorced her explicitly without making any stipulations** or reasons, **as I explained here –**
 תוספות responds to an anticipated difficulty:⁴
-**ופריך רב פפא דהוה לן לתקן נמי התם⁵ דלא יחזיר שלא יהא לעז כדתקין הכא⁶ –
-And sרב פפא' question was that** that the חכמים **should have enacted also there that he cannot take her back in order that there should be no לעז as they instituted here** (by אילונית, etc.) –
-**ומשני אלא ודאי בלאו הכי אפילו לעז ליכא דהשתא הוא דברית⁷ –
-And** the גמרא there **answers that even without** the תקנה of לא יחזיר, **there certainly will not be even a לעז,** for we will say, **that she became healthy now** when she married the fourth man
-**ומהאי טעמא⁸ לא מצי למתבע כתובה –
-And for this** very same **reason she cannot claim her כתובה** from the third husband –
+**ופריך רב פפא דהוה לן לתקן נמי התם⁵ דלא יחזיר שלא יהא לעז כדתקין הכא⁶ –**
+**And sרב פפא' question was that** that the חכמים **should have enacted also there that he cannot take her back in order that there should be no לעז as they instituted here** (by אילונית, etc.) –
+**ומשני אלא ודאי בלאו הכי אפילו לעז ליכא דהשתא הוא דברית⁷ –**
+**And** the גמרא there **answers that even without** the תקנה of לא יחזיר, **there certainly will not be even a לעז,** for we will say, **that she became healthy now** when she married the fourth man
+**ומהאי טעמא⁸ לא מצי למתבע כתובה –**
+**And for this** very same **reason she cannot claim her כתובה** from the third husband –
 תוספות explains now why here we do not say איהי שתקה אנן מי שתקינן:
-**אבל הכא אם היא שתקה אנן נמי שתקינן דליכא לעז כיון דתקון דלא יחזיר –
-However here** (by the אילונית) **if she is silent** (and does not claim her כתובה), **we will also be silent for there is no concern of לעז** by an אילונית **since** the חכמים **enacted that לא יחזיר –
-ואי אתיא למתבע כתובה מצי אמר לה אדעתא דיהיבנא כתובה לא גירשתיך⁹ –
-And if** the אילונית **comes to claim her כתובה** payment, **he can tell her, ‘I did not divorce you with the intent a paying you the כתובה’ –**
+**אבל הכא אם היא שתקה אנן נמי שתקינן דליכא לעז כיון דתקון דלא יחזיר –**
+**However here** (by the אילונית) **if she is silent** (and does not claim her כתובה), **we will also be silent for there is no concern of לעז** by an אילונית **since** the חכמים **enacted that לא יחזיר –**
+**ואי אתיא למתבע כתובה מצי אמר לה אדעתא דיהיבנא כתובה לא גירשתיך⁹ –**
+**And if** the אילונית **comes to claim her כתובה** payment, **he can tell her, ‘I did not divorce you with the intent a paying you the כתובה’ –**
 תוספות responds to another anticipated difficulty:¹⁰
-**והתם דאיירי בעקרה דוקא שייך השתא הוא דברית –
-For only there where she was (**merely) **a barren woman** (not an אילונית) **can we say השתא הוא דברית –
-אבל הכא דאיירי בספק אילונית כדפירשנו¹¹ לא שייך לומר השתא הוא דברית¹² –
-However here** in our משנה **where we are discussing a ספק אילונית, as we explained, it is not possible to say השתא הוא דברית –**
+**והתם דאיירי בעקרה דוקא שייך השתא הוא דברית –**
+**For only there where she was (**merely) **a barren woman** (not an אילונית) **can we say השתא הוא דברית –**
+**אבל הכא דאיירי בספק אילונית כדפירשנו¹¹ לא שייך לומר השתא הוא דברית¹² –**
+**However here** in our משנה **where we are discussing a ספק אילונית, as we explained, it is not possible to say השתא הוא דברית –**
 In summation; firstly in all cases there is only a concern of לעז, but not of ביטול הגט (since he divorced סתם). There are two ways in which לעז can be prevented; either by being מתקן that לא יחזיר (this is applicable in the cases of אילונית, etc. where the סברא of השתא הוא דברית is not applicable), or by the סברא of השתא הוא דברית (which is applicable by the four marriages), in which case there is no need to make a תקנה of לא יחזיר.
 תוספות responds to an additional anticipated difficulty:
-**ואפילו לרבנן דלא חיישי הכא לקלקולא פריך התם שפיר אנן מי שתקינן¹³ –
-And even according to the רבנן** of our משנה **who are not concerned for a problem** (they maintain יחזיר and are not concerned for לעז), **nevertheless** the גמרא **there** in יבמות, **correctly asks, אנן מי שתקינן –**
+**ואפילו לרבנן דלא חיישי הכא לקלקולא פריך התם שפיר אנן מי שתקינן¹³ –**
+**And even according to the רבנן** of our משנה **who are not concerned for a problem** (they maintain יחזיר and are not concerned for לעז), **nevertheless** the גמרא **there** in יבמות, **correctly asks, אנן מי שתקינן –**
 תוספות responds:
-**דמודו רבנן התם דמשום דאין לה בנים גירשה שכבר נשאת לשנים ולא היו לה בנים¹⁴ –
-There** the **רבנן admit** that there is a concern of לעז, **since he divorced her because of no children, for she was already married to two people and she had no children –**
+**דמודו רבנן התם דמשום דאין לה בנים גירשה שכבר נשאת לשנים ולא היו לה בנים¹⁴ –**
+**There** the **רבנן admit** that there is a concern of לעז, **since he divorced her because of no children, for she was already married to two people and she had no children –**
 תוספות asks:
-**ואם תאמר בסוף פרק קמא דנדה (דף יב,ב) גבי אשה שאין לה וסת¹⁵ פריך פשיטא דלא יחזיר –
-And if you will say;** we learnt in a ברייתא **in the end of the first פרק of** מסכת **נדה, regarding a woman who has no וסת,** that he needs to divorce her and never take her back; the גמרא there **asked; ‘it is obvious that לא יחזיר’**; why does the ברייתא need to teach it to us **–
-ומשני לא צריכא דהדר איתקן מהו דתימא ליהדרה –
-And** the גמרא **answered, it was necessary** to teach us this rule even in a case where, **she improved** and she now has a וסת, **I would think** perhaps **he may take her back –
-קא משמע לן זימנין דאזלה ומינסבה כולי¹⁶ –**
+**ואם תאמר בסוף פרק קמא דנדה (דף יב,ב) גבי אשה שאין לה וסת¹⁵ פריך פשיטא דלא יחזיר –**
+**And if you will say;** we learnt in a ברייתא **in the end of the first פרק of** מסכת **נדה, regarding a woman who has no וסת,** that he needs to divorce her and never take her back; the גמרא there **asked; ‘it is obvious that לא יחזיר’**; why does the ברייתא need to teach it to us **–**
+**ומשני לא צריכא דהדר איתקן מהו דתימא ליהדרה –**
+**And** the גמרא **answered, it was necessary** to teach us this rule even in a case where, **she improved** and she now has a וסת, **I would think** perhaps **he may take her back –**
+**קא משמע לן זימנין דאזלה ומינסבה כולי¹⁶ –**
 Therefore the ברייתא **teaches us** that he may not, **for sometimes she may go and marry, etc.** This concludes the citing of the גמרא. תוספות asks
-**ואמאי לא אמרינן התם השתא הוא דברית –
-But why do we not say there** (as we said in יבמות) that **השתא הוא דברית;** in which case there is no לעז?!
+**ואמאי לא אמרינן התם השתא הוא דברית –**
+**But why do we not say there** (as we said in יבמות) that **השתא הוא דברית;** in which case there is no לעז?!
 תוספות answers:
-**ויש לומר דהתם כיון שנתרפאת הרי היה מועיל לה סם רפואה ולהכי מצי מקלקל לה –
-And one can say that there** (by the וסת) **since she was healed, this shows that a medicine can cure her** (to give her a וסת), **therefore he can ruin her –
-דאומר אילו הייתי יודע שיש רפואה לזו הייתי מבקש לה סם לרפואה:**
+**ויש לומר דהתם כיון שנתרפאת הרי היה מועיל לה סם רפואה ולהכי מצי מקלקל לה –**
+**And one can say that there** (by the וסת) **since she was healed, this shows that a medicine can cure her** (to give her a וסת), **therefore he can ruin her –**
+**דאומר אילו הייתי יודע שיש רפואה לזו הייתי מבקש לה סם לרפואה:**
 **For he will say, ‘if I would have known that this** (וסת problem) **can be healed I would have found for her this medicine to heal her’,** but the same cannot be said for the case in יבמות.¹⁷
 
 SUMMARY
@@ -5851,23 +5851,23 @@ footnotes:
 OVERVIEW
 The משנה states, if someone sells his field to a נכרי, he must buy the ביכורים (first ripened fruits) from the נכרי and bring them to ירושלים as ביכורים. Our תוספות offers a different reading of the text.
 -------------------------------
-**זו¹ גירסת הקונטרס דקנסינן ליה לחזור וליקח ממנו –
-This is the text according to רש"י, that we penalize** the seller **to go back and buy** the ביכורים **from** the נכרי, and bring it to ירושלים –
-**אבל² כולי האי לא קנסינן ליקח ממנו להפריש תרומות ומעשרות –
-However, we do not penalize him that much** that he **should buy from** the נכרי sufficient produce in order **to separate תו"מ** from the crops –
+**זו¹ גירסת הקונטרס דקנסינן ליה לחזור וליקח ממנו –**
+**This is the text according to רש"י, that we penalize** the seller **to go back and buy** the ביכורים **from** the נכרי, and bring it to ירושלים –
+**אבל² כולי האי לא קנסינן ליקח ממנו להפריש תרומות ומעשרות –**
+**However, we do not penalize him that much** that he **should buy from** the נכרי sufficient produce in order **to separate תו"מ** from the crops –
 תוספות disagrees with פרש"י:
-**ומיהו קשה לרבינו תם דבגמרא³ מייתי ראיה מהא דיש קנין לעובד כוכבים –
-However the ר"ת has a difficulty** with this פרש"י, **for the גמרא brings proof** from our משנה **that a נכרי has an acquisition** in ארץ ישראל to remove the חיוב תו"מ from the field which he bought in א"י; the proof is that we require the seller to buy ביכורים from the נכרי, (only) –
-**דמפני תיקון העולם אין דאורייתא לא –
-Because of תיקון העולם, but מה"ת there is no** חיוב to buy the ביכורים from the נכרי, since once the נכרי bought the field he removed the חיוב from it, for יש קנין לעכו"ם. This concludes the גמרא. תוספות asks –
-**מנא ליה דילמא תיקון העולם קאי אהא דחייבוהו ליקח⁴ –
-How does** the גמרא **know** from our משנה that יש קנין לעכו"ם, **perhaps** אין קנין לעכו"ם and there is a חיוב ביכורים מה"ת, and the **תיקון העולם is referring to this** fact **that they obligated** the seller **to buy?!**
+**ומיהו קשה לרבינו תם דבגמרא³ מייתי ראיה מהא דיש קנין לעובד כוכבים –**
+**However the ר"ת has a difficulty** with this פרש"י, **for the גמרא brings proof** from our משנה **that a נכרי has an acquisition** in ארץ ישראל to remove the חיוב תו"מ from the field which he bought in א"י; the proof is that we require the seller to buy ביכורים from the נכרי, (only) –
+**דמפני תיקון העולם אין דאורייתא לא –**
+**Because of תיקון העולם, but מה"ת there is no** חיוב to buy the ביכורים from the נכרי, since once the נכרי bought the field he removed the חיוב from it, for יש קנין לעכו"ם. This concludes the גמרא. תוספות asks –
+**מנא ליה דילמא תיקון העולם קאי אהא דחייבוהו ליקח⁴ –**
+**How does** the גמרא **know** from our משנה that יש קנין לעכו"ם, **perhaps** אין קנין לעכו"ם and there is a חיוב ביכורים מה"ת, and the **תיקון העולם is referring to this** fact **that they obligated** the seller **to buy?!**
 תוספות offers his interpretation and rendition of the text:
-**ואומר רבינו תם דברוב ספרים לא גרסינן ומביא בוי"ו –
-And the ר"ת says that in most texts it does not read ומביא with a וי"ו,** but rather it reads לוקח מביא ביכורים –
-**והכי קאמר כל אדם הלוקח ממנו מביא בכורים לא שנא מוכר לא שנא אחר⁵ –
-And this is the meaning** of the משנה, **any person who buys from** the נכרי, **brings ביכורים, no difference whether it is the seller or someone else –
-ורבינו חננאל גרס הלוקח מביא כולי וכן בירושלמי:⁶**
+**ואומר רבינו תם דברוב ספרים לא גרסינן ומביא בוי"ו –**
+**And the ר"ת says that in most texts it does not read ומביא with a וי"ו,** but rather it reads לוקח מביא ביכורים –
+**והכי קאמר כל אדם הלוקח ממנו מביא בכורים לא שנא מוכר לא שנא אחר⁵ –**
+**And this is the meaning** of the משנה, **any person who buys from** the נכרי, **brings ביכורים, no difference whether it is the seller or someone else –**
+**ורבינו חננאל גרס הלוקח מביא כולי וכן בירושלמי:⁶**
 **And the ר"ח is גורס** that **הלוקח מביא, etc.** (without a וי"ו) **and so too** is the גירסא in תלמוד **ירושלמי**
 
 SUMMARY
@@ -5908,45 +5908,45 @@ OVERVIEW
 The גמרא cites a dispute between רבה who maintains אין קנין לעכו"ם בא"י להפקיע מידי מעשר, and רבי אלעזר who maintains יש קנין לעכו"ם וכו'. Our תוספות reconciles the view of רבה with seemingly contradictory sources.
 -------------------------------
 תוספות anticipates a difficulty:
-**והא דתניא לעיל¹ (דף מג,ב) אף על פי שעשה² ישראל נימוסו פטורה מן המעשר אלמא יש קנין –
-And this which the ברייתא taught previously, ‘even though** the נכרי **made** his field **as collateral for the ישראל,** nevertheless **it is exempt from מעשר’; it is evident that יש קנין,** which contradicts the view of רבה –
+**והא דתניא לעיל¹ (דף מג,ב) אף על פי שעשה² ישראל נימוסו פטורה מן המעשר אלמא יש קנין –**
+**And this which the ברייתא taught previously, ‘even though** the נכרי **made** his field **as collateral for the ישראל,** nevertheless **it is exempt from מעשר’; it is evident that יש קנין,** which contradicts the view of רבה –
 תוספות responds:
-**איכא לאוקמא בסוריא כדמשני לקמיה³ –
-We can establish** that ברייתא that the field was **in סוריא as the** גמרא **answers shortly –**
+**איכא לאוקמא בסוריא כדמשני לקמיה³ –**
+**We can establish** that ברייתא that the field was **in סוריא as the** גמרא **answers shortly –**
 תוספות anticipates another difficulty:
-**וההיא דהשואל (בבא מציעא דף קא,א) דהמקבל⁴ שדה אבותיו⁵ מן העובד כוכבים דמעשר⁶ ונותן לו –
-And** regarding **that** משנה which is cited in פרק **השואל, ‘one who contracts to service the field of his fathers from a נכרי,** the rule is **that** he must first **give מעשר** from the entire produce **and** then **give to** the נכרי his share’ –
-**ודחי לה התם דלעולם יש קנין⁷ –
-And** the גמרא **there rejects** the proof, **that really יש קנין,** and the reason he is required to give the entire מעשר is a קנס.
+**וההיא דהשואל (בבא מציעא דף קא,א) דהמקבל⁴ שדה אבותיו⁵ מן העובד כוכבים דמעשר⁶ ונותן לו –**
+**And** regarding **that** משנה which is cited in פרק **השואל, ‘one who contracts to service the field of his fathers from a נכרי,** the rule is **that** he must first **give מעשר** from the entire produce **and** then **give to** the נכרי his share’ –
+**ודחי לה התם דלעולם יש קנין⁷ –**
+**And** the גמרא **there rejects** the proof, **that really יש קנין,** and the reason he is required to give the entire מעשר is a קנס.
 תוספות responds:
-**אף על פי שהדיחוי אמת⁸ כדדייק מדנקט מציק⁹ מכל מקום ראיה גמורה ליכא –
-Even though the rejection is valid, as** the גמרא **infers** from another ברייתא **which mentions** that the נכרי **was a מציק, nevertheless it is not a perfect proof –
-ולעולם מצי למימר רבה דסבר אין קנין¹⁰ –
-So really רבה can still maintain that אין קנין.**
+**אף על פי שהדיחוי אמת⁸ כדדייק מדנקט מציק⁹ מכל מקום ראיה גמורה ליכא –**
+**Even though the rejection is valid, as** the גמרא **infers** from another ברייתא **which mentions** that the נכרי **was a מציק, nevertheless it is not a perfect proof –**
+**ולעולם מצי למימר רבה דסבר אין קנין¹⁰ –**
+**So really רבה can still maintain that אין קנין.**
 תוספות anticipate a different contradiction, regarding the view of רבי מאיר:
-**ומיהו אשכחן רבי מאיר דסבר יש קנין בסוף פרק קמא דעבודה זרה (דף כא,א) –
-However we do find that ר"מ maintains in the end of the first פרק of** מסכת **ע"ז that יש קנין –
-דאמר אין משכירין להן שדות¹¹ משום דמפקע להו ממעשרות –
-Where** ר"מ **states** there in the משנה, **we do not rent out fields to** נכרים, and as the גמרא there explains, **because he exempts** the field **from מעשרות –
-דכל זמן שהיא של ישראל כל מי שזורעה חייב במעשר –
-For as long as it is owned by a ישראל, whoever plants it is חייב במעשר –
-וכי זבנה לעובד כוכבים הזורעה¹² פטור דיש קנין –
-But when he sells it to a נכרי, whoever plants it is פטור** from מעשרות **since יש קנין –
-דאי אין קנין¹³ אין זו הפקעה מה שאין עובד כוכבים מעשר קרקע החייבת –
-For if** we maintain **אין קנין,** the fact that **the נכרי is not מעשר land which is מחוייב במעשר, would not be considered הפקעה** from מעשרות; תוספות proves this –
-**דהתם פריך¹⁴ בית נמי מפקיע ממזוזה ומשני מזוזה חובת הדר היא ואין זה הפקעה –
-For** the גמרא **asks there, by a house he is also exempting it from מזוזה, and** the גמרא **answers that the obligation of** putting up a **מזוזה is on the dweller, and it is not considered הפקעה. ¹⁵** We have thus established that ר"מ maintains יש קנין **–**
+**ומיהו אשכחן רבי מאיר דסבר יש קנין בסוף פרק קמא דעבודה זרה (דף כא,א) –**
+**However we do find that ר"מ maintains in the end of the first פרק of** מסכת **ע"ז that יש קנין –**
+**דאמר אין משכירין להן שדות¹¹ משום דמפקע להו ממעשרות –**
+**Where** ר"מ **states** there in the משנה, **we do not rent out fields to** נכרים, and as the גמרא there explains, **because he exempts** the field **from מעשרות –**
+**דכל זמן שהיא של ישראל כל מי שזורעה חייב במעשר –**
+**For as long as it is owned by a ישראל, whoever plants it is חייב במעשר –**
+**וכי זבנה לעובד כוכבים הזורעה¹² פטור דיש קנין –**
+**But when he sells it to a נכרי, whoever plants it is פטור** from מעשרות **since יש קנין –**
+**דאי אין קנין¹³ אין זו הפקעה מה שאין עובד כוכבים מעשר קרקע החייבת –**
+**For if** we maintain **אין קנין,** the fact that **the נכרי is not מעשר land which is מחוייב במעשר, would not be considered הפקעה** from מעשרות; תוספות proves this –
+**דהתם פריך¹⁴ בית נמי מפקיע ממזוזה ומשני מזוזה חובת הדר היא ואין זה הפקעה –**
+**For** the גמרא **asks there, by a house he is also exempting it from מזוזה, and** the גמרא **answers that the obligation of** putting up a **מזוזה is on the dweller, and it is not considered הפקעה. ¹⁵** We have thus established that ר"מ maintains יש קנין **–**
 תוספות therefore asks:
-**והא דאמר רבי מאיר בפרק רבי ישמעאל (מנחות דף סו,ב) –
-And this which ר"מ stated in פרק ר"י –
-תורמין משל עובד כוכבים על של ישראל –
-One may separate תרומה from** the produce of **a נכרי on the** produce **of a ישראל;** this would indicate that אין קנין, for if יש קנין the produce of the נכרי is פטור from תו"מ (and we cannot be תורם מן הפטור על החיוב); this contradicts what we said previously that ר"מ maintains יש קנין –
+**והא דאמר רבי מאיר בפרק רבי ישמעאל (מנחות דף סו,ב) –**
+**And this which ר"מ stated in פרק ר"י –**
+**תורמין משל עובד כוכבים על של ישראל –**
+**One may separate תרומה from** the produce of **a נכרי on the** produce **of a ישראל;** this would indicate that אין קנין, for if יש קנין the produce of the נכרי is פטור from תו"מ (and we cannot be תורם מן הפטור על החיוב); this contradicts what we said previously that ר"מ maintains יש קנין –
 תוספות responds:
-**התם איירי כשגדלו ביד ישראל ולהכי מוקי פלוגתייהו¹⁶ במירוח¹⁷ העובד כוכבים ולא ביש קנין –
-There we are discussing that it grew by a ישראל,¹⁸ and therefore** the גמרא there **establishes** that **their dispute¹⁹** is **regarding מירוח העכו"ם,²⁰ but not** whether **יש קנין –**
+**התם איירי כשגדלו ביד ישראל ולהכי מוקי פלוגתייהו¹⁶ במירוח¹⁷ העובד כוכבים ולא ביש קנין –**
+**There we are discussing that it grew by a ישראל,¹⁸ and therefore** the גמרא there **establishes** that **their dispute¹⁹** is **regarding מירוח העכו"ם,²⁰ but not** whether **יש קנין –**
 תוספות concludes that since ר"מ maintains יש קנין –
 **וכי פריך הכא²¹ לרבי אלעזר הוה מצי למימר אנא דאמרי כרבי מאיר אלא דמשני²² שפיר:**
-**So therefore when the** גמרא **here challenged ר"א** (who maintains יש קנין) from sources which maintain אין קנין, **he could have answered, ‘I agree with ר"מ’** who maintains יש קנין, **but** anyway the גמרא **answers properly** that there is no question from this source.****
+**So therefore when the** גמרא **here challenged ר"א** (who maintains יש קנין) from sources which maintain אין קנין, **he could have answered, ‘I agree with ר"מ’** who maintains יש קנין, **but** anyway the גמרא **answers properly** that there is no question from this source.
 
 SUMMARY
 רבה maintains אין קנין except in סוריא. ר"מ maintains יש קנין.
@@ -5996,48 +5996,48 @@ footnotes:
 OVERVIEW
 The גמרא cites a מחלוקת whether יש קנין לעכו"ם וכו' להפקיע ממעשרות (the view of ר"א) or אין קנין (the view of רבה. The גמרא explains that they argue how to understand the word דגנך (as in מעשר דגנך). ר"א understand it literally (grain); only your grain (which grows in the sישראל' field) is liable for מעשר, but not דגן עכו"ם, while רבה understands דגן to mean דיגון (piling up of the grain) therefore דגנך comes only to exclude דיגון עכו"ם, but not דגן עכו"ם. There is a dispute between רש"י and תוספות as how to understand the מחלוקת between ר"א ורבה.
 ---------------------------------------
-**מתוך פירוש הקונטרס² משמע דהא בהא תליא –
-From the content of sרש"י' explanation it seems the one** (יש קנין or אין קנין) **is dependent on the other** (מירוח נכרי פוטר or לא פוטר) –
-**דלרבה דאמר אין קנין ודריש דיגונך ולא דיגון עובד כוכבים –
-That according to רבה who maintains אין קנין, for he expound דיגונך** (not דגנך) **to exclude דיגון נכרי** only, but not דגן נכרי **–
-אית ליה מירוח העובד כוכבים פוטר –
-He will maintain** that **מירוח נכרי exempts** from מעשר –
-**ולרבי אלעזר דאמר יש קנין ודריש דגנך ולא דגן עובד כוכבים –
-And according to ר"א, who maintains יש קנין because he expounds 'דגנך' to exclude דגן נכרי –
-אית ליה דמירוח העובד כוכבים אינו פוטר³ –
-He will therefore maintain that מירוח נכרי does not exempt** from מעשרות.
+**מתוך פירוש הקונטרס² משמע דהא בהא תליא –**
+**From the content of sרש"י' explanation it seems the one** (יש קנין or אין קנין) **is dependent on the other** (מירוח נכרי פוטר or לא פוטר) –
+**דלרבה דאמר אין קנין ודריש דיגונך ולא דיגון עובד כוכבים –**
+**That according to רבה who maintains אין קנין, for he expound דיגונך** (not דגנך) **to exclude דיגון נכרי** only, but not דגן נכרי **–**
+**אית ליה מירוח העובד כוכבים פוטר –**
+**He will maintain** that **מירוח נכרי exempts** from מעשר –
+**ולרבי אלעזר דאמר יש קנין ודריש דגנך ולא דגן עובד כוכבים –**
+**And according to ר"א, who maintains יש קנין because he expounds 'דגנך' to exclude דגן נכרי –**
+**אית ליה דמירוח העובד כוכבים אינו פוטר³ –**
+**He will therefore maintain that מירוח נכרי does not exempt** from מעשרות.
 תוספות asks on פרש"י:
 **וקשה דכמה תנאים נחלקו במירוח העובד כוכבים –**
 **And this is difficult** to accept **for many תנאים argue** whether **מירוח נכרי** is פוטר or not –
-**ואם כן כל אותם תנאים נמי נחלקו ביש קנין ואין קנין –
-So therefore** it will turn out (according to פרש"י) **that all those תנאים will also argue whether יש קנין or אין קנין
-וזהו דוחק דרבה ורבי אלעזר נחלקו בפלוגתא דכל הנהו תנאי⁴ –
-And this is a difficulty** to say **that רבה ור"א are arguing in the dispute of all these תנאים –**
+**ואם כן כל אותם תנאים נמי נחלקו ביש קנין ואין קנין –**
+**So therefore** it will turn out (according to פרש"י) **that all those תנאים will also argue whether יש קנין or אין קנין**
+**וזהו דוחק דרבה ורבי אלעזר נחלקו בפלוגתא דכל הנהו תנאי⁴ –**
+**And this is a difficulty** to say **that רבה ור"א are arguing in the dispute of all these תנאים –**
 An additional question on פרש"י:
-**ועוד דמשמע במנחות בפרק רבי ישמעאל (דף סז,א) –
-And furthermore it seems in** מסכת **מנחות in פרק ר"י –
-דכולהו תנאי דרשי דיגונך ולא דיגון עובד כוכבים ואפילו מאן דמחייב מירוח העובד כוכבים –
-That all the תנאים** (both those that maintain מירוח נכרי פוטר and those that maintain אינו פוטר) **expound** דגנך to mean **דיגונך ולא דיגון עכו"ם and even the one who obligates מירוח נכרי** in מעשר –
+**ועוד דמשמע במנחות בפרק רבי ישמעאל (דף סז,א) –**
+**And furthermore it seems in** מסכת **מנחות in פרק ר"י –**
+**דכולהו תנאי דרשי דיגונך ולא דיגון עובד כוכבים ואפילו מאן דמחייב מירוח העובד כוכבים –**
+**That all the תנאים** (both those that maintain מירוח נכרי פוטר and those that maintain אינו פוטר) **expound** דגנך to mean **דיגונך ולא דיגון עכו"ם and even the one who obligates מירוח נכרי** in מעשר –
 **אלא דדריש מיעוט אחר מיעוט דתרי דגנך כתיבי⁵ –**
 **However** that תנא, who maintains דיגון נכרי חייב, **expounds ‘an exclusion after an exclusion’,⁶ for דגנך is written twice⁷ –**
 תוספות offers his interpretation:
-**לכך נראה דרבה ורבי אלעזר אתו ככולי עלמא –
-Therefore it appears** to תוס' **that רבה ור"א can work out according to everyone,** whether we maintain מירוח נכרי פוטר or not –
-**ודריש נמי רבי אלעזר דיגונך ולא דיגון עובד כוכבים מדכתיב דגנך ולא כתיב תבואתך⁸ –
-And ר"א also expounds דיגונך ולא דיגון עכו"ם** (to exclude מירוח נכרי) even though he expounds דגנך ולא דגן עכו"ם, **since it written דגנך and it is not written תבואתך;** the תורה could have written תבואתך –
-**דאי הוה כתיב תבואתך הוה דרשינן שפיר נמי תבואתך ולא תבואת עובד כוכבים –
-For if תבואתך were written we would have also correctly expounded it** to mean תבואתך (of a ישראל), **but not⁹ תבואת עכו"ם –**
+**לכך נראה דרבה ורבי אלעזר אתו ככולי עלמא –**
+**Therefore it appears** to תוס' **that רבה ור"א can work out according to everyone,** whether we maintain מירוח נכרי פוטר or not –
+**ודריש נמי רבי אלעזר דיגונך ולא דיגון עובד כוכבים מדכתיב דגנך ולא כתיב תבואתך⁸ –**
+**And ר"א also expounds דיגונך ולא דיגון עכו"ם** (to exclude מירוח נכרי) even though he expounds דגנך ולא דגן עכו"ם, **since it written דגנך and it is not written תבואתך;** the תורה could have written תבואתך –
+**דאי הוה כתיב תבואתך הוה דרשינן שפיר נמי תבואתך ולא תבואת עובד כוכבים –**
+**For if תבואתך were written we would have also correctly expounded it** to mean תבואתך (of a ישראל), **but not⁹ תבואת עכו"ם –**
 תוספות responds to an anticipated difficulty:¹⁰
-**ומכל מקום דריש נמי דגנך ולא דגן עובד כוכבים מדלא כתיב דיגונך בהדיא¹¹ –
-But nevertheless we also expound** דגנך to mean **דגנך ולא דגן עכו"ם, since it is not written דיגונך explicitly –**
+**ומכל מקום דריש נמי דגנך ולא דגן עובד כוכבים מדלא כתיב דיגונך בהדיא¹¹ –**
+**But nevertheless we also expound** דגנך to mean **דגנך ולא דגן עכו"ם, since it is not written דיגונך explicitly –**
 תוספות asks:
-**ואם תאמר כי היכי דדרשינן גבי דיגונך למאן דמחייב מירוח העובד כוכבים –
-And if you will say, according to the one who obligates מירוח נכרי, so just as we expound דיגונך** which is written twice to be מחייב מירוח נכרי, since –
-**אין מיעוט אחר מיעוט אלא לרבות הכי נמי נדרוש גבי דגנך –
-אין מיעוט אחר מיעוט אלא לרבות, we should similarly expound regarding דגנך** (which excludes תבואת נכרי) and say אין מיעוט אחר מיעוט אלא לרבות and תבואת נכרי should be חייב –
+**ואם תאמר כי היכי דדרשינן גבי דיגונך למאן דמחייב מירוח העובד כוכבים –**
+**And if you will say, according to the one who obligates מירוח נכרי, so just as we expound דיגונך** which is written twice to be מחייב מירוח נכרי, since –
+**אין מיעוט אחר מיעוט אלא לרבות הכי נמי נדרוש גבי דגנך –**
+**אין מיעוט אחר מיעוט אלא לרבות, we should similarly expound regarding דגנך** (which excludes תבואת נכרי) and say אין מיעוט אחר מיעוט אלא לרבות and תבואת נכרי should be חייב –
 תוספות answers:
 **ויש לומר דלא מיסתבר לאוקמי מיעוט אחר מיעוט לכל¹² מילי:**
-**And one can say that it is not logical** to assume **that we should establish** the rule of **מיעוט אחר מיעוט for all aspects** of this דרשה (both for דגן and for דיגון) it is sufficient that we apply it to only one דרשה (of דיגון).¹³****
+**And one can say that it is not logical** to assume **that we should establish** the rule of **מיעוט אחר מיעוט for all aspects** of this דרשה (both for דגן and for דיגון) it is sufficient that we apply it to only one דרשה (of דיגון).¹³
 
 SUMMARY
 According to (תוספות understanding of) רש"י, the two לימודים of דגנך and דיגונך are mutually exclusive, however according to תוספות both לימודים are applied since the תורה did not write תבואתך or דיגונך. The concept of אין מיעוט אחר מיעוט אלא לרבות, is applied only to דיגונך but not to דגנך.
@@ -6081,9 +6081,9 @@ The גמרא assumes that when a ישראל is מפקיר, he intends it to be �
 -------------------------
 תוספות anticipates a difficulty:
 **והא דפליגי רבי יוחנן וריש לקיש בירושלמי דפרק ו' דמסכת פאה –**
-**And regarding the dispute between ר"י ור"ל in the sixth פרק of מסכת פאה in the** תלמוד **ירושלמי –
-בהפקיר לישראל ולא לעובדי כוכבים דרבי יוחנן אמר הפקר¹ –
-In** a case **where one was מפקיר for ישראל** only, **but not for עכו"ם, where ר"י maintains that it is** a valid הפקר –
+**And regarding the dispute between ר"י ור"ל in the sixth פרק of מסכת פאה in the** תלמוד **ירושלמי –**
+**בהפקיר לישראל ולא לעובדי כוכבים דרבי יוחנן אמר הפקר¹ –**
+**In** a case **where one was מפקיר for ישראל** only, **but not for עכו"ם, where ר"י maintains that it is** a valid הפקר –
 תוספות responds:
 **הני מילי כי שקיל ליה ישראל אבל כי שקיל ליה עובד כוכבים הפקר בטעות הוא ואינו הפקר:**
 **When** did ר"י maintain that it is a valid הפקר, **when a ישראל took it, however if a נכרי took it, it is** considered as **a mistaken הפקר, and it is not הפקר!**
@@ -6118,55 +6118,55 @@ footnotes:
 OVERVIEW
 The ברייתא stated that if a ישראל and a נכרי bought a field in partnership the produce is an admixture of טבל and חולין according to רבי.¹ There is a dispute between רש"י and תוספות as to the exact status of this produce and how it can be מתוקן.
 -------------------------------------
-**פירש בקונטרס² אין לך כל חטה וחטה שאין חציה טבל וחציה חולין –
-רש"י explained that there is no single wheat that is not half טבל and half חולין –
-וצריך לעשר מיניה וביה³ ולא ממנו על טבל גמור ולא מטבל גמור עליו –
-And** so **it is necessary to tithe from this** mixture **itself, and not** to tithe **from this** mixture **on ‘regular’ טבל, and not from טבל גמור on this** mixture; the reason for this restriction –
-**מפני שמפריש מן החיוב על הפטור⁴ ומן הפטור על החיוב⁵ –
-Since he is separating from** grain which **requires** מעשר **to** grain **which is exempt** from מעשר, **or from the פטור on the חיוב –
-אבל כי מפריש מיניה וביה⁶ מעשר מן החיוב שבו על החיוב שבו –
-However if he is מפריש from this** mixture **itself he is tithing from the חיוב on the חיוב contained therein –
-ומן הפטור שבו על הפטור שבו –**
-**And from the פטור on the פטור therein –
-ואפילו חלקו בספקן הן עומדים דאין ברירה⁷ –
-And** this rule applies **even** after the ישראל ונכרי **divided** the grain, their **doubtful** status **still remains since** we maintain **אין ברירה –**
+**פירש בקונטרס² אין לך כל חטה וחטה שאין חציה טבל וחציה חולין –**
+**רש"י explained that there is no single wheat that is not half טבל and half חולין –**
+**וצריך לעשר מיניה וביה³ ולא ממנו על טבל גמור ולא מטבל גמור עליו –**
+**And** so **it is necessary to tithe from this** mixture **itself, and not** to tithe **from this** mixture **on ‘regular’ טבל, and not from טבל גמור on this** mixture; the reason for this restriction –
+**מפני שמפריש מן החיוב על הפטור⁴ ומן הפטור על החיוב⁵ –**
+**Since he is separating from** grain which **requires** מעשר **to** grain **which is exempt** from מעשר, **or from the פטור on the חיוב –**
+**אבל כי מפריש מיניה וביה⁶ מעשר מן החיוב שבו על החיוב שבו –**
+**However if he is מפריש from this** mixture **itself he is tithing from the חיוב on the חיוב contained therein –**
+**ומן הפטור שבו על הפטור שבו –**
+**And from the פטור on the פטור therein –**
+**ואפילו חלקו בספקן הן עומדים דאין ברירה⁷ –**
+**And** this rule applies **even** after the ישראל ונכרי **divided** the grain, their **doubtful** status **still remains since** we maintain **אין ברירה –**
 In summation; according to רש"י whenever a division takes place we do not assume that each party received the half initially designated as his share, but rather each item in the inheritance (each grain, for instance) belongs half to one party and half to the other party [it is only that each party agrees to relinquish his rights in the half that the other party took].
 תוספות disagrees with פרש"י:
-**וקשה דאמר לקמן⁸ דאי קנין פירות⁹ לאו כקנין הגוף¹⁰ דמי והאחים שחלקו לקוחות הן¹¹ –
-And there is a difficulty** with פרש"י, **for the** גמרא **states later, that if קנין פירות is not like קנין הגוף, and the brothers who divided** the estate **are buyers** from each other; if we make these two assumptions –
-**לא משכחת דמייתי בכורים¹² אלא חד בר חד¹³ –
-We cannot find** a case **that one brings ביכורים, unless he is a single** son, the **son of a single son** until יהושע; this is what the גמרא states, and תוספות asks –
-**הא אפילו למאן דאמר אין ברירה יש לו בודאי חלק בו דמחייב בבכורים¹⁴ –
-However even according to the one who maintains אין ברירה, nevertheless he certainly has a portion which is obligated in ביכורים –
-והמותר¹⁵ שהוא חולין מצי מקדיש ליה כדאמרינן בפרק הספינה (בבא בתרא דף פא,ב) –
-And the remainder which is חולין he can be מקדיש it, as** the גמרא **states¹⁶ in פרק הספינה –**
+**וקשה דאמר לקמן⁸ דאי קנין פירות⁹ לאו כקנין הגוף¹⁰ דמי והאחים שחלקו לקוחות הן¹¹ –**
+**And there is a difficulty** with פרש"י, **for the** גמרא **states later, that if קנין פירות is not like קנין הגוף, and the brothers who divided** the estate **are buyers** from each other; if we make these two assumptions –
+**לא משכחת דמייתי בכורים¹² אלא חד בר חד¹³ –**
+**We cannot find** a case **that one brings ביכורים, unless he is a single** son, the **son of a single son** until יהושע; this is what the גמרא states, and תוספות asks –
+**הא אפילו למאן דאמר אין ברירה יש לו בודאי חלק בו דמחייב בבכורים¹⁴ –**
+**However even according to the one who maintains אין ברירה, nevertheless he certainly has a portion which is obligated in ביכורים –**
+**והמותר¹⁵ שהוא חולין מצי מקדיש ליה כדאמרינן בפרק הספינה (בבא בתרא דף פא,ב) –**
+**And the remainder which is חולין he can be מקדיש it, as** the גמרא **states¹⁶ in פרק הספינה –**
 תוספות rejects a possible resolution according to רש"י:
-**ודוחק לומר דלא משכחת דמייתי בכורים כהלכתן שלא יצטרך להקדיש קאמר –
-And it is difficult to say that** the גמרא **means that we cannot find a case that one brings ביכורים properly, without needing to be מקדיש** part of **it –
-דלישנא משמע דלא מייתי כלל קאמר¹⁷ –
-For the expression** לא משכחת **indicates** that the גמרא means **that he cannot bring it at all** (even with מקדיש); the question is why not according to רש"י –
+**ודוחק לומר דלא משכחת דמייתי בכורים כהלכתן שלא יצטרך להקדיש קאמר –**
+**And it is difficult to say that** the גמרא **means that we cannot find a case that one brings ביכורים properly, without needing to be מקדיש** part of **it –**
+**דלישנא משמע דלא מייתי כלל קאמר¹⁷ –**
+**For the expression** לא משכחת **indicates** that the גמרא means **that he cannot bring it at all** (even with מקדיש); the question is why not according to רש"י –
 תוספות has an additional question on פרש"י:
-**ועוד בפרק יש בכור¹⁸ (בכורות דף מח,ב) גבי¹⁹ חמש סלעים ולא חצי חמש –
-And furthermore in פרק יש בכור regarding** the discussion of ‘**five סלעים but not half of five** סלעים’ –
+**ועוד בפרק יש בכור¹⁸ (בכורות דף מח,ב) גבי¹⁹ חמש סלעים ולא חצי חמש –**
+**And furthermore in פרק יש בכור regarding** the discussion of ‘**five סלעים but not half of five** סלעים’ –
 **קאמר דכולי עלמא אית להו דרב אסי דאמר האחין שחלקו מחצה יורשין ומחצה לקוחות²⁰ –**
-The גמרא there **states that all agree with ר"א who maintains, the brothers who divided** the estate are considered as **half inheritors and half buyers.** This concludes the citation from the גמרא there. תוספות continues **–
-משמע אבל אי לקוחות הן פטורין אפילו למאן דאמר חמש ואפילו חצי חמש²¹ –
-This implies that if they** are considered **לקוחות they would be exempt even** according to ר"י **who maintains חמש ואפילו חצי חמש;** the reason is –
-**דאפילו חצי חמש ליכא²² –
-For there is even no חצי חמש –**
+The גמרא there **states that all agree with ר"א who maintains, the brothers who divided** the estate are considered as **half inheritors and half buyers.** This concludes the citation from the גמרא there. תוספות continues **–**
+**משמע אבל אי לקוחות הן פטורין אפילו למאן דאמר חמש ואפילו חצי חמש²¹ –**
+**This implies that if they** are considered **לקוחות they would be exempt even** according to ר"י **who maintains חמש ואפילו חצי חמש;** the reason is –
+**דאפילו חצי חמש ליכא²² –**
+**For there is even no חצי חמש –**
 תוספות offers his view:
-**לכך נראה דאין תקנה לטבל זה דכיון דאין ברירה שמא הגיע לו כל חלקו של עובד כוכבים²³-
-Therefore it appears** to תוספות **that there is no way to rectify this טבל, for since** we maintain **אין ברירה, perhaps** the ישראל **received the entire portion of the עכו"ם –
-או חציו ולא ידעינן כמה –
-Of half** his portion, **but we do not know how much** of the sנכרי' portion the ישראל received –
-**ואי מעשר מיניה וביה שמא מעשר מחלקו²⁴ והשאר חלקו של עובד כוכבים²⁵ –
-So if he will be מעשר from the** produce **itself, perhaps the מעשר is from his share but the rest is the sנכרי' share –
-או איפכא²⁶ או מקצתו –
-Or the opposite, or partially** his and partially the sנכרי'. Therefore one cannot be מפריש מיניה וביה –
-**ומיהו יכול לתקנן שיפריש עליו ממקום אחר ויפריש גם עליו ממקום אחר²⁷ –
-However he can rectify** the produce **by separating** מעשר **for it from another place –
-ואחרון אחרון מקולקל עד שלא ישאר כי אם מעט –
-And each last** מעשר in this progression **is questionable, until there will remain only a small amount** which is questionable –
+**לכך נראה דאין תקנה לטבל זה דכיון דאין ברירה שמא הגיע לו כל חלקו של עובד כוכבים²³-**
+**Therefore it appears** to תוספות **that there is no way to rectify this טבל, for since** we maintain **אין ברירה, perhaps** the ישראל **received the entire portion of the עכו"ם –**
+**או חציו ולא ידעינן כמה –**
+**Of half** his portion, **but we do not know how much** of the sנכרי' portion the ישראל received –
+**ואי מעשר מיניה וביה שמא מעשר מחלקו²⁴ והשאר חלקו של עובד כוכבים²⁵ –**
+**So if he will be מעשר from the** produce **itself, perhaps the מעשר is from his share but the rest is the sנכרי' share –**
+**או איפכא²⁶ או מקצתו –**
+**Or the opposite, or partially** his and partially the sנכרי'. Therefore one cannot be מפריש מיניה וביה –
+**ומיהו יכול לתקנן שיפריש עליו ממקום אחר ויפריש גם עליו ממקום אחר²⁷ –**
+**However he can rectify** the produce **by separating** מעשר **for it from another place –**
+**ואחרון אחרון מקולקל עד שלא ישאר כי אם מעט –**
+**And each last** מעשר in this progression **is questionable, until there will remain only a small amount** which is questionable –
 **וכל המעשרות והתרומות²⁸ יתנם לכהן וללוי:**
 **And all the מעשרות and תרומות he should give to the כהן and לוי.**
 
@@ -6230,15 +6230,15 @@ OVERVIEW
 ריש לקיש maintains that if one buys a field only for the produce (קנין פירות) he is not obligated to being ביכורים.² ר' יוחנן asked on ר"ל that the ברייתא states that a man can bring his wife’s ביכורים (since the תורה writes ולביתך). A husband only has קנין פירות in his wife’s property, so how can he bring her fruits as ביכורים? Our תוספות clarifies this question.
 ------------------------
 תוספות asks:
-**ואם תאמר והא מן התורה אין לבעל פירות בנכסי אשתו³ אלא תקנתא דרבנן בעלמא היא –
-And if you will say; but מה"ת the husband has no rights to the פירות of his wife’s assets, rather it is a Rabbinic enactment** that he ‘eats’ the פירות **–
-אם כן על כרחך גזירת הכתוב הוא⁴ –
-Therefore perforce we must say that it is a** special **decree of the תורה,** that he can bring his wife’s ביכורים, so what is the question on ר"ל?!
+**ואם תאמר והא מן התורה אין לבעל פירות בנכסי אשתו³ אלא תקנתא דרבנן בעלמא היא –**
+**And if you will say; but מה"ת the husband has no rights to the פירות of his wife’s assets, rather it is a Rabbinic enactment** that he ‘eats’ the פירות **–**
+**אם כן על כרחך גזירת הכתוב הוא⁴ –**
+**Therefore perforce we must say that it is a** special **decree of the תורה,** that he can bring his wife’s ביכורים, so what is the question on ר"ל?!
 תוספות answers:
-**ויש לומר דרך נשים שנותנות פירות⁵ לבעליהן⁶ וכי האי גוונא איירי קרא⁷ –
-And one can say; that it is common among women to give their fruits** (of their assets) **to their husbands, and the פסוק** of ולביתך **is discussing such a case –
-וכענין זה אמרינן בריש קידושין (דף ד,א) אי כתב רחמנא מעשה ידיה לאביה דקא מיתזנא מיניה –
-And** the גמרא **says a similar thing in the beginning of** מסכת **קידושין;⁸ ‘if the תורה would have** just **written that her handiwork belongs to the father,** I would say that this is **because she is fed by him’** this concludes the citation from that גמרא –
+**ויש לומר דרך נשים שנותנות פירות⁵ לבעליהן⁶ וכי האי גוונא איירי קרא⁷ –**
+**And one can say; that it is common among women to give their fruits** (of their assets) **to their husbands, and the פסוק** of ולביתך **is discussing such a case –**
+**וכענין זה אמרינן בריש קידושין (דף ד,א) אי כתב רחמנא מעשה ידיה לאביה דקא מיתזנא מיניה –**
+**And** the גמרא **says a similar thing in the beginning of** מסכת **קידושין;⁸ ‘if the תורה would have** just **written that her handiwork belongs to the father,** I would say that this is **because she is fed by him’** this concludes the citation from that גמרא –
 **ואף על גב דמדאורייתא אינו חייב במזונות בתו⁹ אלא דאורחא דמילתא הוא שהוא זן אותה:**
 **But even though that מה"ת** a father **is not obligated to feed his daughter, nevertheless since the usual manner is that he feeds her,** therefore we can assume that is the reason the תורה granted him מעשה ידיה.¹⁰
 
@@ -6279,26 +6279,26 @@ OVERVIEW
 Previously ר' יוחנן brought a ברייתא (based on the פסוק of ולביתך), which indicated that קנין פירות is כקנין הגוף.¹ Subsequently ר"ל asked a question on ר"י from the ברייתא of מתה אשתו which indicates that קנין פירות is לאו כקנין הגוף. Our תוספות explains the nature of this latter question.
 ---------------------------
 תוספות asks:
-**ואם תאמר מאי קושיא דרבי יוחנן דאמר כתנא דלביתך² דמה נפשך פליג³ –
-And if you will say; what is the question** of ר"ל, **since ר"י can follow the תנא** of the ברייתא **of לביתך, for in any event** the two ברייתות of לביתך and מתה **argue** with each other?!
+**ואם תאמר מאי קושיא דרבי יוחנן דאמר כתנא דלביתך² דמה נפשך פליג³ –**
+**And if you will say; what is the question** of ר"ל, **since ר"י can follow the תנא** of the ברייתא **of לביתך, for in any event** the two ברייתות of לביתך and מתה **argue** with each other?!
 תוספות answers:
-**ויש לומר⁴ דאיכא לאוקמה במתה כי הך –
-And one can say that we can establish** the ברייתא of לביתך (which seemingly indicates כקנין הגוף דמי) **in a case of מתה like this** ברייתא of מתה, so the ברייתות do not necessarily conflict, which makes ר"ל question understandable.
+**ויש לומר⁴ דאיכא לאוקמה במתה כי הך –**
+**And one can say that we can establish** the ברייתא of לביתך (which seemingly indicates כקנין הגוף דמי) **in a case of מתה like this** ברייתא of מתה, so the ברייתות do not necessarily conflict, which makes ר"ל question understandable.
 תוספות has an additional question:
-**ואם תאמר ולישני דהך דמתה בשלא זכתה האשה פירות נכסיה לבעל –
-And if you will say; so let** ר"י **answer that this** ברייתא **of מתה is in** a case **where the woman did not transfer the פירות of her assets to her husband** in which case he does not even have קנין פירות, therefore he cannot bring them as ביכורים –
+**ואם תאמר ולישני דהך דמתה בשלא זכתה האשה פירות נכסיה לבעל –**
+**And if you will say; so let** ר"י **answer that this** ברייתא **of מתה is in** a case **where the woman did not transfer the פירות of her assets to her husband** in which case he does not even have קנין פירות, therefore he cannot bring them as ביכורים –
 תוספות answers:
-**ויש לומר דברייתא קתני אף בתר דתקון רבנן פירות לבעל –
-And one can say; that the ברייתא** of מתה **was taught even after the רבנן enacted** that the פירות of the wife belong **to the husband** so he has a קנין פירות and nevertheless he can only be מביא וקורא if she died, but not when she is alive –
+**ויש לומר דברייתא קתני אף בתר דתקון רבנן פירות לבעל –**
+**And one can say; that the ברייתא** of מתה **was taught even after the רבנן enacted** that the פירות of the wife belong **to the husband** so he has a קנין פירות and nevertheless he can only be מביא וקורא if she died, but not when she is alive –
 תוספות offers another answer to his question why we cannot establish the ברייתא where she was not מזכה to him her פירות:
-**ועוד דהוה ליה כקונה פירות בשוק ואחר כך קנה שדה דאינו קורא⁵ –
-And additionally** if she was not מזכה her פירות to him, he merely took them and then she died, **it is like one who buys fruit in the market and then he bought the field** where these fruits grew, where the rule is **that he cannot be קורא –
-כדאמרינן במסכת בכורים⁶ (פ"א) –
-As the** גמרא [in תלמוד ירושלמי] **states in מסכת בכורים –**
+**ועוד דהוה ליה כקונה פירות בשוק ואחר כך קנה שדה דאינו קורא⁵ –**
+**And additionally** if she was not מזכה her פירות to him, he merely took them and then she died, **it is like one who buys fruit in the market and then he bought the field** where these fruits grew, where the rule is **that he cannot be קורא –**
+**כדאמרינן במסכת בכורים⁶ (פ"א) –**
+**As the** גמרא [in תלמוד ירושלמי] **states in מסכת בכורים –**
 תוספות responds to an anticipated difficulty:⁷
-**אבל לריש לקיש שהיו לו פירות תחילה אתי שפיר –
-However according to ר"ל that he had the פירות initially it is properly understood –
-דבמתה מביא וקורא כיון דמעיקרא אגיד בה⁸ לפירות:**
+**אבל לריש לקיש שהיו לו פירות תחילה אתי שפיר –**
+**However according to ר"ל that he had the פירות initially it is properly understood –**
+**דבמתה מביא וקורא כיון דמעיקרא אגיד בה⁸ לפירות:**
 **That when she died he is מביא וקורא since initially he was attached** to the field **through the פירות.**
 
 SUMMARY
@@ -6334,37 +6334,37 @@ footnotes:
 OVERVIEW
 ר' יוסי בר חנינא stated in a ברייתא that if he harvested the produce and sent it for ביכורים through a שליח and the שליח died on the way to ירושלים, the rule is that the master may bring these ביכורים to ירושלים but he does not read פרשת ביכורים, because the תורה writes¹ ולקחת והבאת that the taking and the bringing must be as one.
 --------------------------------
-**פירוש רבינו שמואל בהספינה (בבא בתרא פא,ב) בצרן הבעל ושגרן ביד שליח –
-The רש**ב"ם **explains in** פרק **הספינה; the owner harvested them and sent it through a שליח –
-דאם בצרן שליח והביאן השליח בירושלים שליח ודאי אין יכול לקרות –
-For if the שליח harvested it and the שליח brought it to ירושלים, the שליח certainly cannot read** פרשת ביכורים –
+**פירוש רבינו שמואל בהספינה (בבא בתרא פא,ב) בצרן הבעל ושגרן ביד שליח –**
+**The רש**ב"ם **explains in** פרק **הספינה; the owner harvested them and sent it through a שליח –**
+**דאם בצרן שליח והביאן השליח בירושלים שליח ודאי אין יכול לקרות –**
+**For if the שליח harvested it and the שליח brought it to ירושלים, the שליח certainly cannot read** פרשת ביכורים –
 **כדתנן במסכת בכורים (פרק א' משנה ה') –**
 **As the משנה teaches in מסכת בכורים,** for he cannot say² אשר נתת לי ה' –
-**אבל הבעלים קורין³ דיכולין לומר הנה הבאתי⁴ דשלוחו של אדם כמותו⁵ –
-However** if the שליח both harvested and brought the ביכורים, **the owners could read, for they can say, ‘behold I brought’ since one’s agent is considered as himself –**
+**אבל הבעלים קורין³ דיכולין לומר הנה הבאתי⁴ דשלוחו של אדם כמותו⁵ –**
+**However** if the שליח both harvested and brought the ביכורים, **the owners could read, for they can say, ‘behold I brought’ since one’s agent is considered as himself –**
 תוספות disagrees with the רשב"ם:
-**וקשה לרבינו תם למאי דחשיב לבצירה לקיחה⁶ למה ליה למימר ומת שליח⁷ –
-And the ר"ת has a difficulty** with this רשב"ם, **for according** to the רשב"ם **who considers the בצירה to be the לקיחה, why did** ריב"ח **need to say, ‘and the שליח died’ –
-הוה ליה למתני בצרן הוא ושגרן ביד השליח או שבצרן שליח והביאן הוא –
-He could have said, ‘and** the owner **harvested them and sent them with the שליח’, or** he could have said, ‘**the שליח harvested them and he brought it’;** in these two cases he is מביא ואינו קורא since we require לקיחה והבאה כאחד **–**
+**וקשה לרבינו תם למאי דחשיב לבצירה לקיחה⁶ למה ליה למימר ומת שליח⁷ –**
+**And the ר"ת has a difficulty** with this רשב"ם, **for according** to the רשב"ם **who considers the בצירה to be the לקיחה, why did** ריב"ח **need to say, ‘and the שליח died’ –**
+**הוה ליה למתני בצרן הוא ושגרן ביד השליח או שבצרן שליח והביאן הוא –**
+**He could have said, ‘and** the owner **harvested them and sent them with the שליח’, or** he could have said, ‘**the שליח harvested them and he brought it’;** in these two cases he is מביא ואינו קורא since we require לקיחה והבאה כאחד **–**
 תוספות answers (according to שיטת הרשב"ם):
-**ויש לומר דאשמועינן רבותא דאף על גב דמת שליח וגמרו הבעלים הבאה –
-And one can say; that** ריב"ח **is informing us of a novelty that even though the שליח died and the owner completed the הבאה –
-דאיכא לקיחה⁸ ומקצת הבאה בבעלים אפילו הכי אינו קורא דבעינן לקיחה וכל הבאה באחד –
-So there is לקיחה** בבעלים, **and a partial הבאה בבעלים,** and **nevertheless he is not קורא, for we require the לקיחה and the entire הבאה כאחד,** but here part of the הבאה (which the שליח brought) was not כאחד –
+**ויש לומר דאשמועינן רבותא דאף על גב דמת שליח וגמרו הבעלים הבאה –**
+**And one can say; that** ריב"ח **is informing us of a novelty that even though the שליח died and the owner completed the הבאה –**
+**דאיכא לקיחה⁸ ומקצת הבאה בבעלים אפילו הכי אינו קורא דבעינן לקיחה וכל הבאה באחד –**
+**So there is לקיחה** בבעלים, **and a partial הבאה בבעלים,** and **nevertheless he is not קורא, for we require the לקיחה and the entire הבאה כאחד,** but here part of the הבאה (which the שליח brought) was not כאחד –
 תוספות offers another answer for the רשב"ם –
-**ואי גרסינן או מת אתי נמי שפיר⁹ וזו¹⁰ אף זו¹¹ קתני –
-And if the text reads 'או מת'** (instead of ומת) **it will also be understood, and** the ברייתא **is teaching** us in a manner of **this** (without מת) **and even this** (when מת) **–**
+**ואי גרסינן או מת אתי נמי שפיר⁹ וזו¹⁰ אף זו¹¹ קתני –**
+**And if the text reads 'או מת'** (instead of ומת) **it will also be understood, and** the ברייתא **is teaching** us in a manner of **this** (without מת) **and even this** (when מת) **–**
 תוספות offers an alternate explanation as to the nature of לקיחה:
-**ורבינו תם מפרש דבצירה לאו היינו לקיחה ובצרן אורחא דמילתא נקט –
-And the ר"ת** )who asked on the רשב"ם) **explains that בצירה is not the same as לקיחה, and** ריב"ח **mentioned ‘ובצרן’, as an aside –
-שבעלים בוצרים כדי לעשות בעין יפה לפי שאין שיעור לבכורים –
-Since the owners harvest the ביכורים in order to give** the ביכורים **with a ‘good eye’, since there is no** requisite **amount for ביכורים,** so to ensure that it is a fitting amount the owners do not trust their workers but rather do it themselves, but it is not לקיחה –
-**ולקיחה היינו לקיחה מתוך הבית –
-And the 'לקיחה'** of ריב"ח **that refers to taking** the ביכורים **out from the house –
-וחדא קתני בצרן ושגרן ביד השליח ומת שליח בדרך דאז הוא רגילות¹² שמביאן אחר –
-And** the ברייתא is **teaching one** case; ‘**he harvested it (**not relevant) **and sent it with the שליח** (at this point the לקיחה and the [partial] הבאה was כאחד [by the שליח]) **and the שליח died on the way’,** in which case **it is usual that another person** (שליח) **brings it –
-ולא הוי לקיחה והבאה באחד:**
+**ורבינו תם מפרש דבצירה לאו היינו לקיחה ובצרן אורחא דמילתא נקט –**
+**And the ר"ת** )who asked on the רשב"ם) **explains that בצירה is not the same as לקיחה, and** ריב"ח **mentioned ‘ובצרן’, as an aside –**
+**שבעלים בוצרים כדי לעשות בעין יפה לפי שאין שיעור לבכורים –**
+**Since the owners harvest the ביכורים in order to give** the ביכורים **with a ‘good eye’, since there is no** requisite **amount for ביכורים,** so to ensure that it is a fitting amount the owners do not trust their workers but rather do it themselves, but it is not לקיחה –
+**ולקיחה היינו לקיחה מתוך הבית –**
+**And the 'לקיחה'** of ריב"ח **that refers to taking** the ביכורים **out from the house –**
+**וחדא קתני בצרן ושגרן ביד השליח ומת שליח בדרך דאז הוא רגילות¹² שמביאן אחר –**
+**And** the ברייתא is **teaching one** case; ‘**he harvested it (**not relevant) **and sent it with the שליח** (at this point the לקיחה and the [partial] הבאה was כאחד [by the שליח]) **and the שליח died on the way’,** in which case **it is usual that another person** (שליח) **brings it –**
+**ולא הוי לקיחה והבאה באחד:**
 **So therefore it is not לקיחה והבאה כאחד** (since two שלוחים were involved in the הבאה).
 
 SUMMARY
@@ -6405,28 +6405,28 @@ Overview¹
 ריב"ח taught that we require לקיחה והבאה כאחד, and if it is not כאחד the rule is מביא ואינו קורא. Our תוספות has some difficulty with this ruling.
 -----------------------------------
 תוספות asks:
-**ואם תאמר ונימא ירקבו כדאמרינן בפרק בתרא דמכות (דף יח,ב) –
-And if you will say; but let us say that** the ביכורים **should rot, as** ר' אלעזר אמר ר' אושעיא **says in the last פרק of** מסכת **מכות –
-הפריש בכורים קודם החג² ועבר עליהן החג ירקבו משום דנראו³ לקריאה ונדחו –
-‘He separated ביכורים before the holiday** of סוכות, **and the holiday passed, they should rot’, since** initially these ביכורים **were fit for ‘reading’ and were pushed away.** The גמרא there continues –
-**וכל⁴ שאין ראוי לבילה בילה מעכבת בו⁵ והכא נמי⁶ כשבצרן נראו לקריאה⁷ וכששיגרן נדחו⁸ –
-For anything which is not fit for mixing,** the lack of **mixing prevents it** from being acceptable’, **so,** תוספות asks, **here too when he harvested them they were fit for קריאה and when he sent them** with the שליח **they were pushed aside –**
+**ואם תאמר ונימא ירקבו כדאמרינן בפרק בתרא דמכות (דף יח,ב) –**
+**And if you will say; but let us say that** the ביכורים **should rot, as** ר' אלעזר אמר ר' אושעיא **says in the last פרק of** מסכת **מכות –**
+**הפריש בכורים קודם החג² ועבר עליהן החג ירקבו משום דנראו³ לקריאה ונדחו –**
+**‘He separated ביכורים before the holiday** of סוכות, **and the holiday passed, they should rot’, since** initially these ביכורים **were fit for ‘reading’ and were pushed away.** The גמרא there continues –
+**וכל⁴ שאין ראוי לבילה בילה מעכבת בו⁵ והכא נמי⁶ כשבצרן נראו לקריאה⁷ וכששיגרן נדחו⁸ –**
+**For anything which is not fit for mixing,** the lack of **mixing prevents it** from being acceptable’, **so,** תוספות asks, **here too when he harvested them they were fit for קריאה and when he sent them** with the שליח **they were pushed aside –**
 תוספות answers:
-**ויש לומר דאמר בירושלמי דמסכת בכורים (פרק א' הלכה ה') –
-And one can say; that it says in** תלמוד **ירושלמי on מסכת בכורים –
-רבי אסי אמר ריש לקיש בשם רבי אושעיא כשליקטן לשלחן ביד אחר –
-ר"א said that ר"ל said in the name of ר"א; when he gathered** the produce for ביכורים with the intent **to send them with someone else,⁹** only then can he send them with a שליח (an it will be מביא ואינו קורא) **–
-אבל אם לקטן להביאן הוא לא ישלחם ביד אחר¹⁰ –
-However if he gathered them** with the intent **that he will bring them** to ירושלים, **he should not send them with someone else –
-שכל הבכורים שנראו לקריאה¹¹ אין ניתרין אלא בקריאה –
-For all ביכורים which were fit for קריאה cannot be ‘permitted’** (to be eaten by the כהן) **only with קריאה –
-ואמרינן התם מתניתין¹² פליגא הפריש בכורים¹³ ומכר שדהו¹⁴ מביא ואינו קורא¹⁵ –
-And** the ירושלמי **asks there;** it seems that **our משנה argues** with ר"א, for the משנה states; ‘**he separated ביכורים and sold his field, he brings but does not read’ –**
+**ויש לומר דאמר בירושלמי דמסכת בכורים (פרק א' הלכה ה') –**
+**And one can say; that it says in** תלמוד **ירושלמי on מסכת בכורים –**
+**רבי אסי אמר ריש לקיש בשם רבי אושעיא כשליקטן לשלחן ביד אחר –**
+**ר"א said that ר"ל said in the name of ר"א; when he gathered** the produce for ביכורים with the intent **to send them with someone else,⁹** only then can he send them with a שליח (an it will be מביא ואינו קורא) **–**
+**אבל אם לקטן להביאן הוא לא ישלחם ביד אחר¹⁰ –**
+**However if he gathered them** with the intent **that he will bring them** to ירושלים, **he should not send them with someone else –**
+**שכל הבכורים שנראו לקריאה¹¹ אין ניתרין אלא בקריאה –**
+**For all ביכורים which were fit for קריאה cannot be ‘permitted’** (to be eaten by the כהן) **only with קריאה –**
+**ואמרינן התם מתניתין¹² פליגא הפריש בכורים¹³ ומכר שדהו¹⁴ מביא ואינו קורא¹⁵ –**
+**And** the ירושלמי **asks there;** it seems that **our משנה argues** with ר"א, for the משנה states; ‘**he separated ביכורים and sold his field, he brings but does not read’ –**
 **קיימנוה כשנתן דעתו למכור משעה ראשונה¹⁶ –**
 The ירושלמי answers; **we have established** that משנה **that he intended to sell** his field **from the first hour** (before he harvested), therefore it was never נראה –
-**ולפי זה אם הפריש בכורים קודם החג על מנת להביאן אחר החג לא ירקבו –
-So according to this** (regarding the rule of ר"א) **if he separated ביכורים before סוכות with the intention to bring them after סוכות** (so it was never נראה), **they are not** left **to rot –
-אלא אחר החג מביא ואינו קורא:**
+**ולפי זה אם הפריש בכורים קודם החג על מנת להביאן אחר החג לא ירקבו –**
+**So according to this** (regarding the rule of ר"א) **if he separated ביכורים before סוכות with the intention to bring them after סוכות** (so it was never נראה), **they are not** left **to rot –**
+**אלא אחר החג מביא ואינו קורא:**
 **Rather after סוכות he is מביא ואינו קורא.**
 
 SUMMARY
@@ -6477,28 +6477,28 @@ Overview¹
 ריב"ח taught that we require לקיחה והבאה כאחד, and if it is not כאחד the rule is מביא ואינו קורא. Our תוספות has some difficulty with this ruling.
 -----------------------------------
 תוספות asks:
-**ואם תאמר ונימא ירקבו כדאמרינן בפרק בתרא דמכות (דף יח,ב) –
-And if you will say; but let us say that** the ביכורים **should rot, as** ר' אלעזר אמר ר' אושעיא **says in the last פרק of** מסכת **מכות –
-הפריש בכורים קודם החג² ועבר עליהן החג ירקבו משום דנראו³ לקריאה ונדחו –
-‘He separated ביכורים before the holiday** of סוכות, **and the holiday passed, they should rot’, since** initially these ביכורים **were fit for ‘reading’ and were pushed away.** The גמרא there continues –
-**וכל⁴ שאין ראוי לבילה בילה מעכבת בו⁵ והכא נמי⁶ כשבצרן נראו לקריאה⁷ וכששיגרן נדחו⁸ –
-For anything which is not fit for mixing,** the lack of **mixing prevents it** from being acceptable’, **so,** תוספות asks, **here too when he harvested them they were fit for קריאה and when he sent them** with the שליח **they were pushed aside –**
+**ואם תאמר ונימא ירקבו כדאמרינן בפרק בתרא דמכות (דף יח,ב) –**
+**And if you will say; but let us say that** the ביכורים **should rot, as** ר' אלעזר אמר ר' אושעיא **says in the last פרק of** מסכת **מכות –**
+**הפריש בכורים קודם החג² ועבר עליהן החג ירקבו משום דנראו³ לקריאה ונדחו –**
+**‘He separated ביכורים before the holiday** of סוכות, **and the holiday passed, they should rot’, since** initially these ביכורים **were fit for ‘reading’ and were pushed away.** The גמרא there continues –
+**וכל⁴ שאין ראוי לבילה בילה מעכבת בו⁵ והכא נמי⁶ כשבצרן נראו לקריאה⁷ וכששיגרן נדחו⁸ –**
+**For anything which is not fit for mixing,** the lack of **mixing prevents it** from being acceptable’, **so,** תוספות asks, **here too when he harvested them they were fit for קריאה and when he sent them** with the שליח **they were pushed aside –**
 תוספות answers:
-**ויש לומר דאמר בירושלמי דמסכת בכורים (פרק א' הלכה ה') –
-And one can say; that it says in** תלמוד **ירושלמי on מסכת בכורים –
-רבי אסי אמר ריש לקיש בשם רבי אושעיא כשליקטן לשלחן ביד אחר –
-ר"א said that ר"ל said in the name of ר"א; when he gathered** the produce for ביכורים with the intent **to send them with someone else,⁹** only then can he send them with a שליח (an it will be מביא ואינו קורא) **–
-אבל אם לקטן להביאן הוא לא ישלחם ביד אחר¹⁰ –
-However if he gathered them** with the intent **that he will bring them** to ירושלים, **he should not send them with someone else –
-שכל הבכורים שנראו לקריאה¹¹ אין ניתרין אלא בקריאה –
-For all ביכורים which were fir for קריאה cannot be ‘permitted’** (to be eaten by the כהן) **only with קריאה –
-ואמרינן התם מתניתין¹² פליגא הפריש בכורים¹³ ומכר שדהו¹⁴ מביא ואינו קורא¹⁵ –
-And** the ירושלמי **asks there;** it seems that **our משנה argues** with ר"א, for the משנה states; ‘**he separated ביכורים and sold his field he brings but does not read’ –**
+**ויש לומר דאמר בירושלמי דמסכת בכורים (פרק א' הלכה ה') –**
+**And one can say; that it says in** תלמוד **ירושלמי on מסכת בכורים –**
+**רבי אסי אמר ריש לקיש בשם רבי אושעיא כשליקטן לשלחן ביד אחר –**
+**ר"א said that ר"ל said in the name of ר"א; when he gathered** the produce for ביכורים with the intent **to send them with someone else,⁹** only then can he send them with a שליח (an it will be מביא ואינו קורא) **–**
+**אבל אם לקטן להביאן הוא לא ישלחם ביד אחר¹⁰ –**
+**However if he gathered them** with the intent **that he will bring them** to ירושלים, **he should not send them with someone else –**
+**שכל הבכורים שנראו לקריאה¹¹ אין ניתרין אלא בקריאה –**
+**For all ביכורים which were fir for קריאה cannot be ‘permitted’** (to be eaten by the כהן) **only with קריאה –**
+**ואמרינן התם מתניתין¹² פליגא הפריש בכורים¹³ ומכר שדהו¹⁴ מביא ואינו קורא¹⁵ –**
+**And** the ירושלמי **asks there;** it seems that **our משנה argues** with ר"א, for the משנה states; ‘**he separated ביכורים and sold his field he brings but does not read’ –**
 **קיימנוה כשנתן דעתו למכור משעה ראשונה¹⁶ –**
 The ירושלמי answers; **we have established** that משנה **that he intended to sell** his field **from the first hour** (before he harvested), therefore it was never נראה –
-**ולפי זה אם הפריש בכורים קודם החג על מנת להביאן אחר החג לא ירקבו –
-So according to this** (regarding the rule of ר"א) **if he separated ביכורים before סוכות with the intention to bring them after סוכות** (so it was never נראה), **they are not** left **to rot –
-אלא אחר החג מביא ואינו קורא:**
+**ולפי זה אם הפריש בכורים קודם החג על מנת להביאן אחר החג לא ירקבו –**
+**So according to this** (regarding the rule of ר"א) **if he separated ביכורים before סוכות with the intention to bring them after סוכות** (so it was never נראה), **they are not** left **to rot –**
+**אלא אחר החג מביא ואינו קורא:**
 **Rather after סוכות he is מביא ואינו קורא.**
 
 SUMMARY
@@ -6545,8 +6545,8 @@ footnotes:
 OVERVIEW
 The גמרא cited a ברייתא in which there was a מחלוקת between ר' יהודה ור' שמען and ר' מאיר. The גמרא initially assumed that they argue whether קנין פירות כקנין הגוף דמי (the view of ר"מ), or לאו כקנין הגוף דמי (the view of ר"י ור"ש). רב נחמן בר יצחק rejected this assumption saying that it is possible that all agree (even ר"י [ור"ש]) that קנין פירות כקנין הגוף דמי. Our תוספות qualifies this approach of רנב"י.
 --------------------------------
-**דיחויא בעלמא הוא –
-This is merely** an attempted **rejection** of the contention of the גמרא that whether קנין פירות is כקנין הגוף דמי or not, is a מחלוקת תנאים –
+**דיחויא בעלמא הוא –**
+**This is merely** an attempted **rejection** of the contention of the גמרא that whether קנין פירות is כקנין הגוף דמי or not, is a מחלוקת תנאים –
 **דרבי יהודה אית ליה בהחובל (בבא קמא דף צ,א) גבי² דין יום או יומים דלאו כקנין הגוף דמי :**
 **For ר"י maintains in** פרק **החובל, regarding the rule of ‘a day or two days’ that** קנין פירות **is not like קנין הגוף.**
 
@@ -6579,93 +6579,93 @@ OVERVIEW
 רבי יוחנן maintains that brothers who divided up their estate are considered as if they are buyers who bought out their brothers for their share.¹ The גמרא said that if ר' יוחנן would not maintain קנין פירות כקנין הגוף דמי we could not find anyone who could bring ביכורים unless he was a חד בר חד עד יהושע.² Our תוספות reconciles these two הלכות (of האחין שחלקו לקוחות הן and קנין פירות לאו כקנין הגוף דמי) according to how we rule.
 ----------------------------------
 תוספות asks:
-**הקשה רבינו תם ואנו איך מצאנו ידינו ורגלינו –
-The ר"ת asked but how can ‘we find our hands and feet’** to reconcile these two rulings –
-**דקיימא לן כריש לקיש דלאו כקנין הגוף דמי כדאמרינן בריש החולץ³ (יבמות דף לו,ב) –
-For we have established** the הלכה is **like ר"ל** that קנין פירות is **not like קנין הגוף, as** the גמרא **states in the beginning of** פרק **החולץ –
-וקיימא לן נמי דבדאורייתא אין ברירה⁴ –
-And we have also established that** regarding **דאורייתא** issues the rule is **אין ברירה.**
-תוספות offers various proofs that we maintain אין ברירה בדאורייתא **–
-דבסוף מסכת ביצה (דף לח,א) פסקינן כרבי אושעיא –
-For in the end of מסכת ביצה we rule like ר"א** that בדאורייתא אין ברירה –
-**ורב נחמן דקיימא לן (כתובות יג,א) כוותיה בדיני קאמר בריש פרק ב' דקדושין (דף מב,ב) –
-And** regarding **ר"נ, whose rulings we follow in monetary issues, states in the beginning of the second פרק of** מסכת **קדושין –
-האחים שחלקו הרי הן כלקוחות פחות משתות⁵ נקנה מקח –
-The brothers who divided** an estate **are considered like לקוחות** in this regard [as well] that if the assessment **was** off **less than a sixth, the sale is accomplished –
-ופסקינן נמי בהמוכר את הבית (בבא בתרא דף סה,א) דאין להן דרך זה על זה⁶ –
-And in** פרק **המוכר את הבית we also rule that** brothers who divided the estate **have no** claim of right of **way, one on the other;** the reason is **–
-דמוכר בעין רעה⁷ מוכר⁸ אלמא⁹ לקוחות הן¹⁰ –
-For one who sells, does so with a ‘(bad) [good] eye’; it is evident** that אחים שחלקו **are לקוחות.**
+**הקשה רבינו תם ואנו איך מצאנו ידינו ורגלינו –**
+**The ר"ת asked but how can ‘we find our hands and feet’** to reconcile these two rulings –
+**דקיימא לן כריש לקיש דלאו כקנין הגוף דמי כדאמרינן בריש החולץ³ (יבמות דף לו,ב) –**
+**For we have established** the הלכה is **like ר"ל** that קנין פירות is **not like קנין הגוף, as** the גמרא **states in the beginning of** פרק **החולץ –**
+**וקיימא לן נמי דבדאורייתא אין ברירה⁴ –**
+**And we have also established that** regarding **דאורייתא** issues the rule is **אין ברירה.**
+תוספות offers various proofs that we maintain אין ברירה בדאורייתא **–**
+**דבסוף מסכת ביצה (דף לח,א) פסקינן כרבי אושעיא –**
+**For in the end of מסכת ביצה we rule like ר"א** that בדאורייתא אין ברירה –
+**ורב נחמן דקיימא לן (כתובות יג,א) כוותיה בדיני קאמר בריש פרק ב' דקדושין (דף מב,ב) –**
+**And** regarding **ר"נ, whose rulings we follow in monetary issues, states in the beginning of the second פרק of** מסכת **קדושין –**
+**האחים שחלקו הרי הן כלקוחות פחות משתות⁵ נקנה מקח –**
+**The brothers who divided** an estate **are considered like לקוחות** in this regard [as well] that if the assessment **was** off **less than a sixth, the sale is accomplished –**
+**ופסקינן נמי בהמוכר את הבית (בבא בתרא דף סה,א) דאין להן דרך זה על זה⁶ –**
+**And in** פרק **המוכר את הבית we also rule that** brothers who divided the estate **have no** claim of right of **way, one on the other;** the reason is **–**
+**דמוכר בעין רעה⁷ מוכר⁸ אלמא⁹ לקוחות הן¹⁰ –**
+**For one who sells, does so with a ‘(bad) [good] eye’; it is evident** that אחים שחלקו **are לקוחות.**
 תוספות addresses various challenges to his assertion that we maintain לקוחות הן:
-**והא דפסקינן בפרק בית כור¹¹ (שם דף קז,א) כרב דאמר בטלה מחלוקת¹² –
-And regarding this which we rule in פרק בית כור like רב who maintains the division is nullified –**
+**והא דפסקינן בפרק בית כור¹¹ (שם דף קז,א) כרב דאמר בטלה מחלוקת¹² –**
+**And regarding this which we rule in פרק בית כור like רב who maintains the division is nullified –**
 תוספות replies:
 **לאו משום דיורשין הוו אלא משום דהוו כלקוחות¹³ באחריות –**
-The reason of רב why בטלה מחלוקת **is not because they are יורשין, but rather because they** are considered **as buying with a guarantee –
-ויורשין דקאמר רב לאו יורשין ממש אלא כלומר כיורשין¹⁴ –
-And this which רב says** that they are **יורשין, it does not mean actual יורשין, but rather it means like יורשין –
-וברוב ספרים גרסינן הכי בפרק קמא דבבא קמא (דף ט,א) –
-And in most text in the first פרק of ב"ק it reads this way;** כיורשין (but not יורשין).
+The reason of רב why בטלה מחלוקת **is not because they are יורשין, but rather because they** are considered **as buying with a guarantee –**
+**ויורשין דקאמר רב לאו יורשין ממש אלא כלומר כיורשין¹⁴ –**
+**And this which רב says** that they are **יורשין, it does not mean actual יורשין, but rather it means like יורשין –**
+**וברוב ספרים גרסינן הכי בפרק קמא דבבא קמא (דף ט,א) –**
+**And in most text in the first פרק of ב"ק it reads this way;** כיורשין (but not יורשין).
 תוספות addresses a related contradiction:
-**ומיהו רב אסי דאמר יחלוקו¹⁵ ומספקא ליה אי יורשין הוו היינו יורשין ממש –
-However רב אסי who maintains that they divide** the loss, **for he is unsure whether they are** כלקוחות or whether they are **יורשין,** there it means **actual יורשין** (not כלקוחות באחריות) –
-**כדמוכח בפרק יש בכור¹⁶ (בכורות דף מח,א) גבי¹⁷ חמש ולא חצי חמש –
-As is evident in פרק יש בכור regarding, ‘five but not five halves’.** On the other hand **–
-ורבי אסי אמר רבי יוחנן האחין שחלקו לקוחות הן לאו היינו רב אסי¹⁸ –
-ר"א אמר ר"י maintains האחין שחלקו לקוחות הן,** which would seem to contradict this which רב אסי said מספקא ליה אי יורשין הוו. We must answer that רבי אסי **is not the same as רב אסי –
-אי נמי הא דידיה הא דרביה –
-Or** you may **also** say; **one is his ruling** (מספקא ליה אי יורשין הוו), **and the other** (לקוחות הן) **is his teacher’s view** (ר"א אמר ר' יוחנן), so there is no contradiction.
+**ומיהו רב אסי דאמר יחלוקו¹⁵ ומספקא ליה אי יורשין הוו היינו יורשין ממש –**
+**However רב אסי who maintains that they divide** the loss, **for he is unsure whether they are** כלקוחות or whether they are **יורשין,** there it means **actual יורשין** (not כלקוחות באחריות) –
+**כדמוכח בפרק יש בכור¹⁶ (בכורות דף מח,א) גבי¹⁷ חמש ולא חצי חמש –**
+**As is evident in פרק יש בכור regarding, ‘five but not five halves’.** On the other hand **–**
+**ורבי אסי אמר רבי יוחנן האחין שחלקו לקוחות הן לאו היינו רב אסי¹⁸ –**
+**ר"א אמר ר"י maintains האחין שחלקו לקוחות הן,** which would seem to contradict this which רב אסי said מספקא ליה אי יורשין הוו. We must answer that רבי אסי **is not the same as רב אסי –**
+**אי נמי הא דידיה הא דרביה –**
+**Or** you may **also** say; **one is his ruling** (מספקא ליה אי יורשין הוו), **and the other** (לקוחות הן) **is his teacher’s view** (ר"א אמר ר' יוחנן), so there is no contradiction.
 תוספות discusses an additional contradiction:
-**והא דפסקינן בנדרים בפרק השותפין (דף מו,ב) כרבי אליעזר בן יעקב –
-And regarding this that we rule like ראב"י in** מסכת **נדרים in פרק השותפין –
-בשותפין שנדרו הנאה זה מזה דמותר ליכנס לחצר¹⁹ –
-In connection** to the case of **partners who vowed not to derive benefit from each other,** the view of ראב"י is **that they may enter into a courtyard** which belongs to both of them –
+**והא דפסקינן בנדרים בפרק השותפין (דף מו,ב) כרבי אליעזר בן יעקב –**
+**And regarding this that we rule like ראב"י in** מסכת **נדרים in פרק השותפין –**
+**בשותפין שנדרו הנאה זה מזה דמותר ליכנס לחצר¹⁹ –**
+**In connection** to the case of **partners who vowed not to derive benefit from each other,** the view of ראב"י is **that they may enter into a courtyard** which belongs to both of them –
 תוספות responds; the הלכה indeed is like ראב"י; however –
-**לאו מטעמיה דטעמיה משום ברירה כדמוכח²⁰ בפרק הפרה (בבא קמא דף נא,ב) –
-It is not because of his reason, for his reason** for permitting them to enter into the חצר **is on account of** יש **ברירה as is evident in פרק הפרה;** that however is not the reason we rule like ראב"י –
-**אלא משום דויתור²¹ הוא כרבינא בחזקת הבתים (בבא בתרא דף נז,ב) ומותר במודר הנאה –
-However** the reason we rule like ראב"י that they may enter the חצר השותפין **is because** **of ויתור as רבינא states in** פרק **ח"ה, and** ויתור **is permissible** even by a **מודר הנאה.**
+**לאו מטעמיה דטעמיה משום ברירה כדמוכח²⁰ בפרק הפרה (בבא קמא דף נא,ב) –**
+**It is not because of his reason, for his reason** for permitting them to enter into the חצר **is on account of** יש **ברירה as is evident in פרק הפרה;** that however is not the reason we rule like ראב"י –
+**אלא משום דויתור²¹ הוא כרבינא בחזקת הבתים (בבא בתרא דף נז,ב) ומותר במודר הנאה –**
+**However** the reason we rule like ראב"י that they may enter the חצר השותפין **is because of ויתור as רבינא states in** פרק **ח"ה, and** ויתור **is permissible** even by a **מודר הנאה.**
 In summation; תוספות has proven the we maintains האחין שחלקו לקוחות הן, and קנין פירות לאו כקנין הגוף דמי, so how can we reconcile this with the bringing of ביכורים.
 תוספות answers:
-**ויש לומר דדוקא בההיא לחודה בהכותב לבנו מהיום ולאחר מיתה קיימא לן כריש לקיש²² –
-And one can say; that it is specifically in that case alone, where he wrote over his assets to his son מהיום ולאחר מיתה, that we rule like ר"ל –
-דלאו כקנין הגוף דמי משום דאבא לגבי ברא אחולי מחיל –
-That** קנין פירות **is not like קנין הגוף, because a father in regards to his son²³ gives up** his rights that he has in the גוף on account of his פירות –
+**ויש לומר דדוקא בההיא לחודה בהכותב לבנו מהיום ולאחר מיתה קיימא לן כריש לקיש²² –**
+**And one can say; that it is specifically in that case alone, where he wrote over his assets to his son מהיום ולאחר מיתה, that we rule like ר"ל –**
+**דלאו כקנין הגוף דמי משום דאבא לגבי ברא אחולי מחיל –**
+**That** קנין פירות **is not like קנין הגוף, because a father in regards to his son²³ gives up** his rights that he has in the גוף on account of his פירות –
 תוספות proves that this is a valid reason why here there is this exception:
-**דהכי מצריך להו בפרק יש נוחלין²⁴ (שם דף קלו,ב) לתרי מילי דריש לקיש דהכא²⁵ ודהתם²⁶ –
-For this is how** the גמרא **in פרק יש נוחלין** explains **the necessity²⁷ for ר"ל** stating **his two rules here and there –
-אבל בעלמא קיימא לן דכקנין הגוף דמי²⁸ –
-But generally we establish** the rule **that** קנין פירות **כקנין הגוף דמי –**
+**דהכי מצריך להו בפרק יש נוחלין²⁴ (שם דף קלו,ב) לתרי מילי דריש לקיש דהכא²⁵ ודהתם²⁶ –**
+**For this is how** the גמרא **in פרק יש נוחלין** explains **the necessity²⁷ for ר"ל** stating **his two rules here and there –**
+**אבל בעלמא קיימא לן דכקנין הגוף דמי²⁸ –**
+**But generally we establish** the rule **that** קנין פירות **כקנין הגוף דמי –**
 תוספות responds to an anticipated difficulty:
-**ואף על גב דקאמר הכא²⁹ רבא קרא ומתניתא מסייעי ליה לריש לקיש לרבא לא סבירא ליה הכי –
-And even though that רבא states here that the פסוק and the ברייתא support ר"ל** (that by קנין פירות the rule is מביא ואינו קורא, since it is לאו כקנין הגוף דמי), nevertheless **רבא does not agree to** ר"ל that לאו כקנין כגוף דמי –
+**ואף על גב דקאמר הכא²⁹ רבא קרא ומתניתא מסייעי ליה לריש לקיש לרבא לא סבירא ליה הכי –**
+**And even though that רבא states here that the פסוק and the ברייתא support ר"ל** (that by קנין פירות the rule is מביא ואינו קורא, since it is לאו כקנין הגוף דמי), nevertheless **רבא does not agree to** ר"ל that לאו כקנין כגוף דמי –
 **דאם לא כן לא מצא ידיו ורגליו דרבא סבר לקוחות הן³⁰ בפרק ב' דקדושין (דף מב,ב) –**
-**For if** you will **not** say so (but rather that he agrees with ר"ל that לאו כקנין הגוף דמי),**** רבא **will not find ידיו ורגליו, since רבא maintains in the second פרק of** מסכת **קדושין that** האחין שחלקו **לקוחות הן –**
+**For if** you will **not** say so (but rather that he agrees with ר"ל that לאו כקנין הגוף דמי), רבא **will not find ידיו ורגליו, since רבא maintains in the second פרק of** מסכת **קדושין that** האחין שחלקו **לקוחות הן –**
 תוספות will prove that even though רבא states קרא ומתניתא מסייע ליה לר"ל, nevertheless רבא does not necessarily agree with ר"ל:
-**ובפרק הזהב (בבא מציעא דף מח,א) קאמר רבא נמי גבי משיכה מפורשת מן התורה –
-And in פרק הזהב,** where **רבא also states regarding** the view of ר"ל **that** קנין **משיכה is explicit³¹ in the תורה –
-קרא ומתניתא מסייעי ליה לריש לקיש –
-The פסוק and the ברייתא support ר"ל** that משיכה is קונה מה"ת –
-**אף על גב דרבא קאי כרבי יוחנן בר מתלת³² (יבמות דף לו,א) –
-Even though that רבא** always **agrees with ר"י except for three** cases where we rule like ר"ל, we see that even though he say קרא ומתניתא מסייע ליה לר"ל, nevertheless he disagrees with ר"ל and maintains מעות קונה מה"ת like ר"י. We can say the same regarding קנין פירות.
+**ובפרק הזהב (בבא מציעא דף מח,א) קאמר רבא נמי גבי משיכה מפורשת מן התורה –**
+**And in פרק הזהב,** where **רבא also states regarding** the view of ר"ל **that** קנין **משיכה is explicit³¹ in the תורה –**
+**קרא ומתניתא מסייעי ליה לריש לקיש –**
+**The פסוק and the ברייתא support ר"ל** that משיכה is קונה מה"ת –
+**אף על גב דרבא קאי כרבי יוחנן בר מתלת³² (יבמות דף לו,א) –**
+**Even though that רבא** always **agrees with ר"י except for three** cases where we rule like ר"ל, we see that even though he say קרא ומתניתא מסייע ליה לר"ל, nevertheless he disagrees with ר"ל and maintains מעות קונה מה"ת like ר"י. We can say the same regarding קנין פירות.
 This is תוספות first answer that we maintain לקוחות הן; however we also maintain קנין פירות כקנין הגוף דמי therefore the יורשין may be מביא וקורא.
 תוספות now offers an alternate solution:
-**ועוד יש לומר דדוקא רבי יוחנן אית ליה דמחזירין זה לזה ביובל –
-An additionally one can say; it is specifically only ר"י who maintains that** the brothers must **return the properties to each other on יובל** and redivide them since לאו כקנין הגוף דמי –
-**אבל שאר אמוראים סברי אף על גב דלקוחות הן אין מחזירין –
-However the rest of the אמוראים maintain that even though לקוחות הן** (since מה"ת אין ברירה), nevertheless **אין מחזירין** זל"ז ביובל –
-**דמכר הוא דאמר רחמנא דליהדר ירושה ומתנה לא והשתא אתי שפיר³³ –
-For** only **by a sale did the תורה state that it must be returned, but not by ירושה ומתנה so therefore it works out –**
+**ועוד יש לומר דדוקא רבי יוחנן אית ליה דמחזירין זה לזה ביובל –**
+**An additionally one can say; it is specifically only ר"י who maintains that** the brothers must **return the properties to each other on יובל** and redivide them since לאו כקנין הגוף דמי –
+**אבל שאר אמוראים סברי אף על גב דלקוחות הן אין מחזירין –**
+**However the rest of the אמוראים maintain that even though לקוחות הן** (since מה"ת אין ברירה), nevertheless **אין מחזירין** זל"ז ביובל –
+**דמכר הוא דאמר רחמנא דליהדר ירושה ומתנה לא והשתא אתי שפיר³³ –**
+**For** only **by a sale did the תורה state that it must be returned, but not by ירושה ומתנה so therefore it works out –**
 תוספות asks:
-**ואם תאמר לרבי יוחנן דמחזירין זה לזה ביובל תו לא משכחת שדה אחוזה³⁴ –
-And if you will say; according to ר"י that the** heirs **return** the properties **to each other on יובל, you will never find** a case **of a שדה אחוזה –
-דכולהו הוו שדה מקנה ולא תתחלק לכהנים³⁵ –
-For all** fields **are** considered as a **שדה מקנה and it will not be divided amongst the כהנים –
-וגם יפדוה בשוויה ולא בית זרע חומר שעורים³⁶ בחמשים שקל כסף³⁷ –
-And also it will be redeemed** from הקדש **for its worth, but not** according to the assessment **of בית זרע חומר שעורים for fifty silver שקלים –**
+**ואם תאמר לרבי יוחנן דמחזירין זה לזה ביובל תו לא משכחת שדה אחוזה³⁴ –**
+**And if you will say; according to ר"י that the** heirs **return** the properties **to each other on יובל, you will never find** a case **of a שדה אחוזה –**
+**דכולהו הוו שדה מקנה ולא תתחלק לכהנים³⁵ –**
+**For all** fields **are** considered as a **שדה מקנה and it will not be divided amongst the כהנים –**
+**וגם יפדוה בשוויה ולא בית זרע חומר שעורים³⁶ בחמשים שקל כסף³⁷ –**
+**And also it will be redeemed** from הקדש **for its worth, but not** according to the assessment **of בית זרע חומר שעורים for fifty silver שקלים –**
 תוספות answers:
-**ויש לומר כיון דתחת זו תחזור לו אחרת לא קרינן בה שדה מקנה אלא שדה אחוזה:
-And one can say; since that instead of this** field which he received from his father’s estate, **another field** from his father’s estate **will be returned to him; it is not considered a שדה מקנה, but rather a שדה אחוזה!**
+**ויש לומר כיון דתחת זו תחזור לו אחרת לא קרינן בה שדה מקנה אלא שדה אחוזה:**
+**And one can say; since that instead of this** field which he received from his father’s estate, **another field** from his father’s estate **will be returned to him; it is not considered a שדה מקנה, but rather a שדה אחוזה!**
 
 SUMMARY
 Generally קנין פירות כקנין הגוף except where the father (who has קנין פירות) is מוחל to the son (who has קנין הגוף). Alternately, although we maintain לקוחות הן, nevertheless אין מחזירין זל"ז ביובל.
@@ -9944,24 +9944,24 @@ The גמרא is discussing a case where a man gave his wife a גט which was att
 **For this is like** the case where the husband says to his wife, **‘take your גט from the ground’; where it is not a** valid **גט.²** It is therefore not understood how this rule of יכול לנתקו אצלו is applicable.
 תוספות explains:
 **אלא נראה לרבינו יצחק דמיירי שכבר היתה ידה קפוצה והוא תחב הגט לתוך ידה –**
-**But rather is seems to the ר"י that we are discussing** a case **where her hand was tightly closed and he stuffed the גט into her** (closed) **hand –
-ואם תחב כל כך בחוזק עד שאינו יכול להביאו אצלו הויא מגורשת –**
+**But rather is seems to the ר"י that we are discussing** a case **where her hand was tightly closed and he stuffed the גט into her** (closed) **hand –**
+**ואם תחב כל כך בחוזק עד שאינו יכול להביאו אצלו הויא מגורשת –**
 **So if he stuffed it** in her hand **so tightly that he cannot retrieve if back** (with the thread) **then she is divorced.** In this case it was the husband who made the effective כריתות.
 **ורבינו תם מפרש דבידה פתוחה איירי שפיר –**
 **And the ר"ת explains that we are discussing** a case where **indeed her hand was open (**and she never clasped it shut) and the meaning of –
 **ואם אינו יכול להביאו אצלו היינו כשהגט כבד ואם ימשוך אצלו תינתק המשיחה –**
-**‘and if he cannot bring it** back **to him’ is that the גט is heavy** (relative to the strength of the thread) **and if he will pull** the thread **towards himself,** **the thread will tear.** Therefore it is a valid גט; for he gave it to her, and the reason he cannot retrieve it is because of its weight; but it has nothing to do with any action on her part.³
+**‘and if he cannot bring it** back **to him’ is that the גט is heavy** (relative to the strength of the thread) **and if he will pull** the thread **towards himself, the thread will tear.** Therefore it is a valid גט; for he gave it to her, and the reason he cannot retrieve it is because of its weight; but it has nothing to do with any action on her part.³
 According to the abovementioned, תוספות continues with a practical הלכה ramification:
 **וצריך ליזהר שתהא יד האשה פתוחה עד שיניח כל הגט בידה –**
 **And it is necessary that one be careful that the hand of the woman remains open until the entire גט is placed in her hand.** The woman should not close her hand until the husband placed the entire גט in her hand and released it completely –
 **דאם תקפוץ ידה בעוד שהבעל אוחז בראש הגט בידו לא הוי גט –**
-**For if she will close her hand while the husband is** still **holding** the other **end** of the **גט in his hand** **it will not be a** valid **גט** (for at that point he is able to withdraw the גט to himself; which means that the כריתות is not yet effective) –
+**For if she will close her hand while the husband is** still **holding** the other **end** of the **גט in his hand it will not be a** valid **גט** (for at that point he is able to withdraw the גט to himself; which means that the כריתות is not yet effective) –
 **דהוי כמו גט בידה ומשיחה בידו –**
 **For it will be considered** the same case **as ‘the גט is in her hand and the thread is in his hand’;** in which case we say that if he can withdraw the גט it is not a valid גט. Similarly his holding on to the other end of the גט is similar to holding on to the thread and since he can retrieve the גט she is not yet divorced. When she closes her hand and prevents him from retrieving the גט she is causing the כריתות, which as mentioned previously is not valid⁴.
 תוספות offers a dissenting opinion:
 **ונראה דכשר דלא גרע מערק לה חרציה ושלפתו⁵ דהוי גט –**
-**And it seems that** the גט **is כשר** (in the case where she closed her hand before he released his hand from the גט) **for it is not worse than** the case where the husband **extended his hip to her and she removed** the ⁶גט, where the rule is that **it is a** valid **גט⁷ –
-אף על גב דביד הבעל להדק מתניו שלא תטול והמחמיר תבא עליו ברכה:**
+**And it seems that** the גט **is כשר** (in the case where she closed her hand before he released his hand from the גט) **for it is not worse than** the case where the husband **extended his hip to her and she removed** the ⁶גט, where the rule is that **it is a** valid **גט⁷ –**
+**אף על גב דביד הבעל להדק מתניו שלא תטול והמחמיר תבא עליו ברכה:**
 **Even though the husband is capable of tightening** (his belt around) **his loins that she should not be able to take it⁸;** and nevertheless it is כשר. The same will apply here where she closed her hand⁹. However **the one that is stringent** and insists that the woman leave her hand open until the husband releases his hand, **a blessing should come upon him!**
 
 footnotes:

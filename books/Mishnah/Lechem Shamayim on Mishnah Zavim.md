@@ -38,7 +38,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/1:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/1:3:1)
 
 
-**עיין**לשון רע"ב ל"ש לענין קרבן כגון ראה ג' ראיות. **ר"ל** והפסיק יום טהור ביניהם. שלא היו שלש הראיות רצופות.
+**עיין** לשון רע"ב ל"ש לענין קרבן כגון ראה ג' ראיות. **ר"ל** והפסיק יום טהור ביניהם. שלא היו שלש הראיות רצופות.
 
 
 
@@ -57,7 +57,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/1:5:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/1:5:2)
 
 
-**אמנם**התוספתא שהביאה הר"ש. פירשה חלוקה חדשה. שלא נזכרה במשנה זו וענינה. שראה ג' ראיות במשך זמן כזה. הנזכר כאן במשנה. אבל הפסיק ביניהם. שלא ראה ראיה אחת מרובה נמשכת כל הזמן הזה. אלא אחת בתחלתו. ואחת באמצעו. ואחת בסופו. קמ"ל כמה יהא ההפסק הגדול שביניהם להחשבם שלש. ושעורו של הפסק קטן. לשיחשבו ראיה אחת. וזה הענין לא נזכר במשנה. **ותי"ט** הרכיב שני הענינים יחד. ואינם עולים בקנה אחד. גם לא ידעתי מה עול מצא בתוספתא שהעתיקה הר"ש. וצ"ע בת"כ.
+**אמנם** התוספתא שהביאה הר"ש. פירשה חלוקה חדשה. שלא נזכרה במשנה זו וענינה. שראה ג' ראיות במשך זמן כזה. הנזכר כאן במשנה. אבל הפסיק ביניהם. שלא ראה ראיה אחת מרובה נמשכת כל הזמן הזה. אלא אחת בתחלתו. ואחת באמצעו. ואחת בסופו. קמ"ל כמה יהא ההפסק הגדול שביניהם להחשבם שלש. ושעורו של הפסק קטן. לשיחשבו ראיה אחת. וזה הענין לא נזכר במשנה. **ותי"ט** הרכיב שני הענינים יחד. ואינם עולים בקנה אחד. גם לא ידעתי מה עול מצא בתוספתא שהעתיקה הר"ש. וצ"ע בת"כ.
 
 
 
@@ -71,7 +71,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/2:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/2:1:1)
 
 
-**הכל**לאתויי תינוק. כתב תי"ט ונ"ל דהוי כעין מיעיט אחר מיעוט כו'. דהא איש משמעו בן י"ג. כדתנן פ"ה דאבות ע"כ. **הו"ל** לאתויי ההיא דתנן בפירוש ר"פ בן סורר. כי יהיה לאיש בן. בן ולא איש.
+**הכל** לאתויי תינוק. כתב תי"ט ונ"ל דהוי כעין מיעיט אחר מיעוט כו'. דהא איש משמעו בן י"ג. כדתנן פ"ה דאבות ע"כ. **הו"ל** לאתויי ההיא דתנן בפירוש ר"פ בן סורר. כי יהיה לאיש בן. בן ולא איש.
 
 
 
@@ -96,7 +96,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/3:1:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/3:1:1)
 
 
-**באסדא**עפ"ד דברכות.
+**באסדא** עפ"ד דברכות.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 3:1:2
@@ -120,7 +120,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/3:1:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/3:1:4)
 
 
-**הדלת**מהר"ם הגיה ונקד הדלי"ת כו' תי"ט. **ולא** משמע הכי. מדעשוין בטיט.
+**הדלת** מהר"ם הגיה ונקד הדלי"ת כו' תי"ט. **ולא** משמע הכי. מדעשוין בטיט.
 
 
 
@@ -131,7 +131,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/3:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/3:3:1)
 
 
-**אפילו מצד אחד**אפילו עלו מצד אחד. הר"מ בחבור. **ואינו** נ"ל דוק. ויש לפרש על ענין הקביעות והחבור דסמיך ליה קאי. ר"ל אפילו אינן עשוין בטיט אלא מצד אחד. וכן קבוע במסמר מצד אחד בלבד. דיו. **ולפירוש** הנ"ל קשיא תו. דהו"ל למתני נמי לעיל איפכא. וק"ל.
+**אפילו מצד אחד** אפילו עלו מצד אחד. הר"מ בחבור. **ואינו** נ"ל דוק. ויש לפרש על ענין הקביעות והחבור דסמיך ליה קאי. ר"ל אפילו אינן עשוין בטיט אלא מצד אחד. וכן קבוע במסמר מצד אחד בלבד. דיו. **ולפירוש** הנ"ל קשיא תו. דהו"ל למתני נמי לעיל איפכא. וק"ל.
 
 
 
@@ -153,7 +153,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:1:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:1:2)
 
 
-**נוטלת**לשון יחידה. היא גרסת ר"מ ורע"ב. ואינהו גרסי נמי בזמן שמשאה. דקאי אאשה או אערבה. **אבל** באמת אין פירושם מתקבל. דכשהטמאה נושאת לבדה. מה לי משא כבד או משא קל. ודתי"ט בזה אינם נשמעים.
+**נוטלת** לשון יחידה. היא גרסת ר"מ ורע"ב. ואינהו גרסי נמי בזמן שמשאה. דקאי אאשה או אערבה. **אבל** באמת אין פירושם מתקבל. דכשהטמאה נושאת לבדה. מה לי משא כבד או משא קל. ודתי"ט בזה אינם נשמעים.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 4:1:3
@@ -161,7 +161,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:1:3)
 
 
-**אכן**הר"ש ומהר"ם גרסי נוטלות. לשון רבות. וכן משאן בכינוי. כך העקר בלי ספק. גם לפי ג"א דלעיל. יתכן משאן ל"ר. דקאי אבגדים.
+**אכן** הר"ש ומהר"ם גרסי נוטלות. לשון רבות. וכן משאן בכינוי. כך העקר בלי ספק. גם לפי ג"א דלעיל. יתכן משאן ל"ר. דקאי אבגדים.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 4:1:4
@@ -180,7 +180,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:3:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:3:1)
 
 
-**השדה**לשון מקרא הוא. שדה ושדות (קהלת ב').
+**השדה** לשון מקרא הוא. שדה ושדות (קהלת ב').
 
 
 ###### Lechem Shamayim on Mishnah Zavim 4:3:2
@@ -188,7 +188,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:3:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:3:2)
 
 
-**ספסלים**עיין פכ"ב דכלים. ספסל ל"ז. וחמשה גרסינן.
+**ספסלים** עיין פכ"ב דכלים. ספסל ל"ז. וחמשה גרסינן.
 
 
 
@@ -199,7 +199,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:4:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:4:1)
 
 
-**פונדיות**מקובץ מן פונדיא (פכ"ז דכלים) ואפונדתו (פרק הרואה) וגרסינן חמש. ל"נ.
+**פונדיות** מקובץ מן פונדיא (פכ"ז דכלים) ואפונדתו (פרק הרואה) וגרסינן חמש. ל"נ.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 4:4:2
@@ -215,7 +215,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:4:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:4:3)
 
 
-**טליות**אינו לשון רבים של טלית. שממנו יאמרו ז"ל בלשונם טליתות של מצוה וכן הרבה. מכלל שתי"ו טלית שרשית היא. בשקל חנית חניתות (ועיין עזר אור) אבל טליות מקובץ מן טליה (שענינו כמו טלאי ומטלית. שהיו"ד נוספת במשקל משכית) שרשו טלה. בפלס בריה בריות קריה קריות.
+**טליות** אינו לשון רבים של טלית. שממנו יאמרו ז"ל בלשונם טליתות של מצוה וכן הרבה. מכלל שתי"ו טלית שרשית היא. בשקל חנית חניתות (ועיין עזר אור) אבל טליות מקובץ מן טליה (שענינו כמו טלאי ומטלית. שהיו"ד נוספת במשקל משכית) שרשו טלה. בפלס בריה בריות קריה קריות.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 4:4:4
@@ -231,7 +231,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:4:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:4:5)
 
 
-**והיינו**לאחר שפרשו. אבל בשעת חבורם. הרי הם כאב הטומאה. עפ"ה מ"ב.
+**והיינו** לאחר שפרשו. אבל בשעת חבורם. הרי הם כאב הטומאה. עפ"ה מ"ב.
 
 
 
@@ -242,7 +242,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:6:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:6:1)
 
 
-**טמאים**נעשו תחלה. כדין אוכלין ומשקין. שאינם נעשים אב הטומאה לעולם.
+**טמאים** נעשו תחלה. כדין אוכלין ומשקין. שאינם נעשים אב הטומאה לעולם.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 4:6:2
@@ -258,7 +258,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:6:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/4:6:3)
 
 
-**מדף**עקרו מנדף. וכן עלה נדף. שרשו נדף. ויעיד עליו הדגש. היותו מחסרי הנו"ן.
+**מדף** עקרו מנדף. וכן עלה נדף. שרשו נדף. ויעיד עליו הדגש. היותו מחסרי הנו"ן.
 
 
 
@@ -307,7 +307,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:1:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:1:3)
 
 
-**עיין**פיר"ש שהביא תוספתא (ומייתי לה נמי רע"ב) אין לך דבר שאין בו רוח חיים מטמא בהסט. שאין מטמא בהסט אלא דבר שיש בו רוח חיים.
+**עיין** פיר"ש שהביא תוספתא (ומייתי לה נמי רע"ב) אין לך דבר שאין בו רוח חיים מטמא בהסט. שאין מטמא בהסט אלא דבר שיש בו רוח חיים.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 5:1:4
@@ -315,7 +315,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:1:4](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:1:4)
 
 
-**בידוע**שאין בהמה ונכרי מיטמאין בשום טומאה. אם כן מה בא לומר בדבר שאין בו רו"ח ושיש בו. כאילו כל דבר שיש בו רו"ח מיטמא בהסט. והא לא שייכא בהו טומאה. חוץ מן האדם בלבד. וכדתנן לקמן מ"ג. ולמה הוסיף על לשון המשנה.
+**בידוע** שאין בהמה ונכרי מיטמאין בשום טומאה. אם כן מה בא לומר בדבר שאין בו רו"ח ושיש בו. כאילו כל דבר שיש בו רו"ח מיטמא בהסט. והא לא שייכא בהו טומאה. חוץ מן האדם בלבד. וכדתנן לקמן מ"ג. ולמה הוסיף על לשון המשנה.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 5:1:5
@@ -323,7 +323,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:1:5](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:1:5)
 
 
-**צ"ל**שבזה הלשון נכלל בהמה ונכרי. שהם אמצעיים בענין ההסט. שאם הטמא מסיט את הטהור. או הטהור את הטמא. ע"י דבר שיש בו רו"ח כל שהוא. נטמא הטהור. ושאין בו רו"ח. היינו כגון מטה וספסל. דבעינן מחגירין. וכן אילן וסוכה דרפ"ג. שאין מביאין טומאת הסט אלא בכחן יפה. משא"כ בבהמה דלא מפליג בין כחה יפה. לכחה רע. לעולם מביאה טומאת הסט.
+**צ"ל** שבזה הלשון נכלל בהמה ונכרי. שהם אמצעיים בענין ההסט. שאם הטמא מסיט את הטהור. או הטהור את הטמא. ע"י דבר שיש בו רו"ח כל שהוא. נטמא הטהור. ושאין בו רו"ח. היינו כגון מטה וספסל. דבעינן מחגירין. וכן אילן וסוכה דרפ"ג. שאין מביאין טומאת הסט אלא בכחן יפה. משא"כ בבהמה דלא מפליג בין כחה יפה. לכחה רע. לעולם מביאה טומאת הסט.
 
 
 
@@ -334,7 +334,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:2:1](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:2:1)
 
 
-**טמא**ולקמן מפרש כיצד. ושאין כל הנישאין ע"ג הזב שוין. תי"ט. **ולא** אדע מה ראה לומר כן. הלא לפי הגרסא שלפנינו. בודאי כל הנישאים שוים בכך. שקודם שפרשו מטמאים שנים כו'. ולאחר שפרשו אינם מטמאים אלא אחד. **אבל** הוא הולך לשטתו. שמשנה הגרסא לקמן. ועמ"ש בסמוך.
+**טמא** ולקמן מפרש כיצד. ושאין כל הנישאין ע"ג הזב שוין. תי"ט. **ולא** אדע מה ראה לומר כן. הלא לפי הגרסא שלפנינו. בודאי כל הנישאים שוים בכך. שקודם שפרשו מטמאים שנים כו'. ולאחר שפרשו אינם מטמאים אלא אחד. **אבל** הוא הולך לשטתו. שמשנה הגרסא לקמן. ועמ"ש בסמוך.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 5:2:2
@@ -342,7 +342,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:2:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:2:2)
 
 
-**הטהור**ר"ל הנדבך.
+**הטהור** ר"ל הנדבך.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 5:2:3
@@ -388,7 +388,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:9:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:9:2)
 
 
-**ואע"ג**דכך כתב הר"ש. אינו נ"ל דהתם הא דלא מטמא כ"ח. משום דכ"ח אינו מיטמא מגבו. והכא מתוכו מיירי. **אלא** נ"ל דהיינו טעמא דטהור התנור. משום דתוכו אמר רחמנא. ולא תוך תוכו. וזה תוך תוכו הוא (עיין חולין כה"א) שהטומאה אינה מונחת בתוכו של כ"ח. אלא תוך תוכו. וכיון שאין התנור מקבל טומאה מנבלת עוף עצמה. כ"ש שאינו מקבלה מן האדם שנטמא בה (ובזה לא נאמר. הז"א מטמאיך לא טמאוני כו'. כדתנן פ"ח דפרה מ"ג. התם גזרת הכתוב היא. והכא רחמנא מיעטיה) פשיטא לא עדיף גברא דאתי מחמתה דנבלת עוף. מהיא גופה.
+**ואע"ג** דכך כתב הר"ש. אינו נ"ל דהתם הא דלא מטמא כ"ח. משום דכ"ח אינו מיטמא מגבו. והכא מתוכו מיירי. **אלא** נ"ל דהיינו טעמא דטהור התנור. משום דתוכו אמר רחמנא. ולא תוך תוכו. וזה תוך תוכו הוא (עיין חולין כה"א) שהטומאה אינה מונחת בתוכו של כ"ח. אלא תוך תוכו. וכיון שאין התנור מקבל טומאה מנבלת עוף עצמה. כ"ש שאינו מקבלה מן האדם שנטמא בה (ובזה לא נאמר. הז"א מטמאיך לא טמאוני כו'. כדתנן פ"ח דפרה מ"ג. התם גזרת הכתוב היא. והכא רחמנא מיעטיה) פשיטא לא עדיף גברא דאתי מחמתה דנבלת עוף. מהיא גופה.
 
 
 ###### Lechem Shamayim on Mishnah Zavim 5:9:3
@@ -396,7 +396,7 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:9:3](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:9:3)
 
 
-**לפ"ז**יכולני ליישב גרסת טהור וטהור כו'. בלי שום דוחק. אלא היא כפשטה וכמשמעה בחד פתרא. דהכניס ראשו בעודה בבית הבליעה קמיירי. טהור כל מה שבאויר התנור. לא חזינן ליה לתנור כדמלא טומאה. וטהור התנור. וכשר הדבר וישר.
+**לפ"ז** יכולני ליישב גרסת טהור וטהור כו'. בלי שום דוחק. אלא היא כפשטה וכמשמעה בחד פתרא. דהכניס ראשו בעודה בבית הבליעה קמיירי. טהור כל מה שבאויר התנור. לא חזינן ליה לתנור כדמלא טומאה. וטהור התנור. וכשר הדבר וישר.
 
 
 
@@ -426,5 +426,5 @@ Version (He): Jerusalem, 1978 (Segments: 43, License: PD)
 [https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:11:2](https://torahapp.org/share/book/Lechem%20Shamayim%20on%20Mishnah%20Zavim/r/5:11:2)
 
 
-**אולי**ר"ל בסיפא דברייתא דר"ח מפרש לה.
+**אולי** ר"ל בסיפא דברייתא דר"ח מפרש לה.
 

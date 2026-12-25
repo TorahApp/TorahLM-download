@@ -1718,7 +1718,7 @@ Version (He): Friedberg Edition (Segments: 168, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:1)
 
 
-**טהרות.**בדפוס מגדל עוז כתוב וטהרות שעשו טמאות. ומ"ש בספרי רבינו
+**טהרות.** בדפוס מגדל עוז כתוב וטהרות שעשו טמאות. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Other Sources of Defilement 19:2:2
@@ -1726,7 +1726,7 @@ Version (He): Friedberg Edition (Segments: 168, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Other%20Sources%20of%20Defilement/r/19:2:2)
 
 
-**שהרי ודאי אחת מהם טמאה**בדפוס מג"ע כתוב טמא ועיין להמל"מ ז"ל שהאריך בביאור אלו החלוקות:
+**שהרי ודאי אחת מהם טמאה** בדפוס מג"ע כתוב טמא ועיין להמל"מ ז"ל שהאריך בביאור אלו החלוקות:
 
 
 

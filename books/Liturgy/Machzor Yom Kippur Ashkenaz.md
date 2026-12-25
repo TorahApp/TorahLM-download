@@ -98,7 +98,7 @@ These are our exchanges, these are our substitutes, these are our atonements. Th
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Ashrei/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Ashrei/r/1)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
+**אַשְׁרֵי** יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
 
 
 **Fortunate** are those who dwell in Your house; may they continue to praise You, Selah. Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God. A praise by Dovid! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words of Your wonders I will speak. Of Your awesome might, they will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful, slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You. Of the honor of Your Kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His Kingship. Your Kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds. Adonoy is near to all who call upon Him, to all who call upon Him in truth. The will of those who fear Him, He fulfills; He hears their cry and delivers them. Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His Holy Name forever and ever. And we will bless God from now forever. Praise God.
@@ -109,7 +109,7 @@ These are our exchanges, these are our substitutes, these are our atonements. Th
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Ashrei/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Ashrei/r/3)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world— and say Amein.
@@ -156,7 +156,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Shemoneh%20Esrei/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Shemoneh%20Esrei/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה: זָכְרֵֽנוּ לְחַיִּים מֶֽלֶךְ חָפֵץ בַּחַיִּים וְכָתְבֵֽנוּ בְּסֵֽפֶר הַחַיִּים לְמַעַנְךָ אֱלֹהִים חַיִּים: מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יְהֹוָה מָגֵן אַבְרָהָם:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה: זָכְרֵֽנוּ לְחַיִּים מֶֽלֶךְ חָפֵץ בַּחַיִּים וְכָתְבֵֽנוּ בְּסֵֽפֶר הַחַיִּים לְמַעַנְךָ אֱלֹהִים חַיִּים: מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יְהֹוָה מָגֵן אַבְרָהָם:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love. Remember us for life King, Who desires life; and inscribe us in the Book of Life, for Your sake, Living God. King, Helper, and Deliverer and Shield. Blessed are You, Adonoy, Shield of Avraham.
@@ -1636,7 +1636,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Shemoneh%20Esrei/r/133](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Shemoneh%20Esrei/r/133)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be acceptance of the prayers and supplications of the entire House of Yisrael before their Father in heaven. And say, Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -1650,7 +1650,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Aleinu/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Aleinu/r/1)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶֽבֶל וָרִיק וּמִתְפַּלְּלִים אֶל אֵל לֹא יוֹשִֽׁיעַ, וַאֲנַֽחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֹהֵֽינוּ אֵין עוֹד, אֱמֶת מַלְכֵּֽנוּ אֶֽפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶֽךָ כִּי יְהֹוָה הוּא הָאֱלֹהִים בַּשָּׁמַֽיִם מִמַּֽעַל וְעַל הָאָֽרֶץ מִתָּֽחַת אֵין עוֹד:
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶֽבֶל וָרִיק וּמִתְפַּלְּלִים אֶל אֵל לֹא יוֹשִֽׁיעַ, וַאֲנַֽחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֹהֵֽינוּ אֵין עוֹד, אֱמֶת מַלְכֵּֽנוּ אֶֽפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶֽךָ כִּי יְהֹוָה הוּא הָאֱלֹהִים בַּשָּׁמַֽיִם מִמַּֽעַל וְעַל הָאָֽרֶץ מִתָּֽחַת אֵין עוֹד:
 
 
 **It is** our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning: that He has not made us like the nations of the lands, and has not positioned us like the families of the earth; that He has not assigned our portion like theirs, nor our lot like that of all their multitudes. For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver. But we bow, prostrate ourselves, and offer thanks before the Supreme King of kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights. He is our God, there is nothing else. Our King is true, all else is insignificant, as it is written in His Torah: “And You shall know this day and take into your heart that Adonoy is God in the heavens above and upon the earth below; there is nothing else.”
@@ -1683,7 +1683,7 @@ We therefore put our hope in You, Adonoy our God, to soon behold the glory of Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha%20Service%20for%20Erev%20Yom%20Kippur,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -1697,7 +1697,7 @@ We therefore put our hope in You, Adonoy our God, to soon behold the glory of Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Blessing%20the%20Children/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Blessing%20the%20Children/r/4)
 
 
-**יְשִׂימְךָ**אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה, יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם:
+**יְשִׂימְךָ** אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה, יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם:
 
 
 **May** God make you like Ephraim and Menashe. May Adonoy bless you and guard you. May Adonoy shine His countenance upon you, and be gracious unto you. May Adonoy turn His countenance toward you and grant you peace.
@@ -1708,7 +1708,7 @@ We therefore put our hope in You, Adonoy our God, to soon behold the glory of Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Blessing%20the%20Children/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Blessing%20the%20Children/r/7)
 
 
-**יְשִׂימֵךְ**אֱלֹהִים כְּשָׂרָה רִבְקָה רָחֵל וְלֵאָה. יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם:
+**יְשִׂימֵךְ** אֱלֹהִים כְּשָׂרָה רִבְקָה רָחֵל וְלֵאָה. יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם:
 
 
 **May** God make you like Sarah, Rivkah, Rachel and Leah. May Adonoy bless you and guard you. May Adonoy shine His countenance upon you, and be gracious unto you. May Adonoy turn His countenance toward you and grant you peace.
@@ -1914,7 +1914,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/7)
 
 
-**כָּל**נִדְרֵי וֶאֱסָרֵי וּשְׁבוּעֵי וַחֲרָמֵי וְקוֹנָמֵי וְכִנּוּיֵי. וְקִנוּסֵי דִּנְדַֽרְנָא. וּדְאִשְׁתַּבַּֽעְנָא. וּדְאַחֲרִימְנָא. וּדְאָסַֽרְנָא עַל נַפְשָׁתָֽנָא. מִיּוֹם כִּפּוּרִים זֶה עַד יוֹם כִּפּוּרִים הַבָּא עָלֵֽינוּ לְטוֹבָה. בְּכֻלְּהוֹן אִחֲרַֽטְנָא בְהוֹן. כֻּלְּהוֹן יְהוֹן שָׁרָן. שְׁבִיקִין, שְׁבִיתִין, בְּטֵלִין וּמְבֻטָּלִין, לָא שְׁרִירִין וְלָא קַיָּמִין: נִדְרָֽנָא לָא נִדְרֵי. וֶאֱסָרָֽנָא לָא אֱסָרֵי. וּשְׁבוּעָתָֽנָא לָא שְׁבוּעוֹת:
+**כָּל** נִדְרֵי וֶאֱסָרֵי וּשְׁבוּעֵי וַחֲרָמֵי וְקוֹנָמֵי וְכִנּוּיֵי. וְקִנוּסֵי דִּנְדַֽרְנָא. וּדְאִשְׁתַּבַּֽעְנָא. וּדְאַחֲרִימְנָא. וּדְאָסַֽרְנָא עַל נַפְשָׁתָֽנָא. מִיּוֹם כִּפּוּרִים זֶה עַד יוֹם כִּפּוּרִים הַבָּא עָלֵֽינוּ לְטוֹבָה. בְּכֻלְּהוֹן אִחֲרַֽטְנָא בְהוֹן. כֻּלְּהוֹן יְהוֹן שָׁרָן. שְׁבִיקִין, שְׁבִיתִין, בְּטֵלִין וּמְבֻטָּלִין, לָא שְׁרִירִין וְלָא קַיָּמִין: נִדְרָֽנָא לָא נִדְרֵי. וֶאֱסָרָֽנָא לָא אֱסָרֵי. וּשְׁבוּעָתָֽנָא לָא שְׁבוּעוֹת:
 
 
 **All** vows,⁵ and things we have made forbidden on ourselves, and oaths,⁶ and items we have consecrated to the Temple,⁷ and vows issued with the expression “konum,”⁸ and vows which are abbreviated,⁹ and vows issued with the expression “kanos,”¹⁰ that we have vowed, and sworn, and dedicated,¹¹ and made forbidden upon ourselves; from this Yom Kippur until next Yom Kippur— may it come to us at a good time— We regret having made them; may they all be permitted,¹² forgiven, eradicated and nullified, and may they not be valid or exist any longer. Our vows shall no longer be vows, and our prohibitions shall no longer be prohibited, and our oaths are no longer oaths.
@@ -1935,7 +1935,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/9](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/9)
 
 
-**וְנִסְלַח**לְכָל עֲדַת בְּנֵי יִשְׂרָאֵל וְלַגֵּר הַגָּר בְּתוֹכָם כִּי לְכָל הָעָם בִּשְׁגָגָה:
+**וְנִסְלַח** לְכָל עֲדַת בְּנֵי יִשְׂרָאֵל וְלַגֵּר הַגָּר בְּתוֹכָם כִּי לְכָל הָעָם בִּשְׁגָגָה:
 
 
 **Forgive** the entire congregation of the Children of Yisrael and the stranger amongst them; for the entire people sin unintentionally.
@@ -1946,7 +1946,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/10](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/10)
 
 
-**סְלַח נָא**לַעֲו‍ֹן הָעָם הַזֶּה כְּגֹֽדֶל חַסְדֶּֽךָ וְכַאֲשֶׁר נָשָֽׂאתָה לָעָם הַזֶּה מִמִּצְרַֽיִם וְעַד הֵֽנָּה: וְשָׁם נֶאֱמַר:
+**סְלַח נָא** לַעֲו‍ֹן הָעָם הַזֶּה כְּגֹֽדֶל חַסְדֶּֽךָ וְכַאֲשֶׁר נָשָֽׂאתָה לָעָם הַזֶּה מִמִּצְרַֽיִם וְעַד הֵֽנָּה: וְשָׁם נֶאֱמַר:
 
 
 **Please** pardon the sins of this nation in accordance with the greatness of Your lovingkindness; and as You forgave this people from when it left Mitzrayim until now. And there it is said:
@@ -1968,7 +1968,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/14](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Kol%20Nidrei/r/14)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁהֶחֱיָֽנוּ וְקִיְּמָֽנוּ וְהִגִּיעָֽנוּ לַזְּמַן הַזֶּה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁהֶחֱיָֽנוּ וְקִיְּמָֽנוּ וְהִגִּיעָֽנוּ לַזְּמַן הַזֶּה:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe Who has kept us alive and sustained us and brought us to this time.
@@ -2026,7 +2026,7 @@ Adonoy had begun His reign He has clothed Himself with majesty; Adonoy has cloth
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Kabbalas%20Shabbos/r/5](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Kabbalas%20Shabbos/r/5)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world— and say Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -2040,7 +2040,7 @@ Adonoy had begun His reign He has clothed Himself with majesty; Adonoy has cloth
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/2)
 
 
-**בָּרְכוּ**אֶת יְהֹוָה הַמְבֹרָךְ:
+**בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
 
 
 **Bless** Adonoy Who is blessed.
@@ -2051,7 +2051,7 @@ Adonoy had begun His reign He has clothed Himself with majesty; Adonoy has cloth
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/4)
 
 
-**בָּרוּךְ**יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
+**בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
 
 
 **Blessed** is Adonoy, Who is blessed forever and ever.
@@ -2062,7 +2062,7 @@ Adonoy had begun His reign He has clothed Himself with majesty; Adonoy has cloth
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/5](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/5)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים בְּחָכְמָה פּוֹתֵֽחַ שְׁעָרִים וּבִתְבוּנָה מְשַׁנֶּה עִתִּים וּמַחֲלִיף אֶת הַזְּמַנִּים וּמְסַדֵּר אֶת הַכּוֹכָבִים בְּמִשְׁמְרוֹתֵיהֶם בָּרָקִֽיעַ כִּרְצוֹנוֹ. בּוֹרֵא יוֹם וָלָֽיְלָה גּוֹלֵל אוֹר מִפְּנֵי חֽשֶׁךְ וְחֽשֶׁךְ מִפְּנֵי אוֹר וּמַעֲבִיר יוֹם וּמֵבִיא לָֽיְלָה וּמַבְדִּיל בֵּין יוֹם וּבֵין לָֽיְלָה יְהֹוָה צְבָאוֹת שְׁמוֹ: **חזן: אֵל** חַי וְקַיָּם תָּמִיד יִמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה יְהֹוָה הַמַּעֲרִיב עֲרָבִים:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים בְּחָכְמָה פּוֹתֵֽחַ שְׁעָרִים וּבִתְבוּנָה מְשַׁנֶּה עִתִּים וּמַחֲלִיף אֶת הַזְּמַנִּים וּמְסַדֵּר אֶת הַכּוֹכָבִים בְּמִשְׁמְרוֹתֵיהֶם בָּרָקִֽיעַ כִּרְצוֹנוֹ. בּוֹרֵא יוֹם וָלָֽיְלָה גּוֹלֵל אוֹר מִפְּנֵי חֽשֶׁךְ וְחֽשֶׁךְ מִפְּנֵי אוֹר וּמַעֲבִיר יוֹם וּמֵבִיא לָֽיְלָה וּמַבְדִּיל בֵּין יוֹם וּבֵין לָֽיְלָה יְהֹוָה צְבָאוֹת שְׁמוֹ: **חזן: אֵל** חַי וְקַיָּם תָּמִיד יִמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד. בָּרוּךְ אַתָּה יְהֹוָה הַמַּעֲרִיב עֲרָבִים:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, With His word He brings on evenings, with wisdom He opens the gates¹ (of heaven); and with understanding changes² the times and alternates the seasons, and arranges the stars in their watches,³ in the sky, according to His will. He creates day and night, He rolls the light away from before darkness, and darkness from before light; He causes day to pass and brings night, and separates between day and night; Adonoy of Hosts⁴ is His Name. The Almighty, [Who is] living and enduring will always reign over us forever and ever. Blessed are You, Adonoy, Who brings on evening.
@@ -2079,7 +2079,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/6](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/6)
 
 
-**אַהֲבַת**עוֹלָם בֵּית יִשְׂרָאֵל עַמְּךָ אָהָֽבְתָּ תּוֹרָה וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָֽנוּ לִמַּֽדְתָּ. עַל כֵּן יְהֹוָה אֱלֹהֵֽינוּ בְּשָׁכְבֵֽנוּ וּבְקוּמֵֽנוּ נָשִֽׂיחַ בְּחֻקֶּֽיךָ וְנִשְׂמַח בְּדִבְרֵי תַלמוּד תּוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ לְעוֹלָם וָעֶד. כִּי הֵם חַיֵּֽינוּ וְאֹֽרֶךְ יָמֵֽינוּ וּבָהֶם נֶהְגֶּה יוֹמָם וָלָֽיְלָה. **חזן: וְאַהֲבָתְךָ** אַל תָּסִיר מִמֶּֽנּוּ לְעוֹלָמִים. בָּרוּךְ אַתָּה יְהֹוָה אוֹהֵב עַמּוֹ יִשְׂרָאֵל:
+**אַהֲבַת** עוֹלָם בֵּית יִשְׂרָאֵל עַמְּךָ אָהָֽבְתָּ תּוֹרָה וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָֽנוּ לִמַּֽדְתָּ. עַל כֵּן יְהֹוָה אֱלֹהֵֽינוּ בְּשָׁכְבֵֽנוּ וּבְקוּמֵֽנוּ נָשִֽׂיחַ בְּחֻקֶּֽיךָ וְנִשְׂמַח בְּדִבְרֵי תַלמוּד תּוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ לְעוֹלָם וָעֶד. כִּי הֵם חַיֵּֽינוּ וְאֹֽרֶךְ יָמֵֽינוּ וּבָהֶם נֶהְגֶּה יוֹמָם וָלָֽיְלָה. **חזן: וְאַהֲבָתְךָ** אַל תָּסִיר מִמֶּֽנּוּ לְעוֹלָמִים. בָּרוּךְ אַתָּה יְהֹוָה אוֹהֵב עַמּוֹ יִשְׂרָאֵל:
 
 
 **[With]** an everlasting love⁵ You loved the House of Yisrael, Your people. Torah and commandments, statutes and laws, You taught us. Therefore, Adonoy, our God, when we lie down and when we rise, we will discuss Your statutes, and rejoice in the words of the teachings of Your Torah and in Your commandments forever. For they are our life and they lengthen our days, and on them we will meditate day and night. [May] Your love never be removed from us Blessed are You, Adonoy, Who loves His people Yisrael.
@@ -2148,7 +2148,7 @@ And you shall love Adonoy your God with all your heart and with all your soul an
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/15](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/15)
 
 
-**וַֽיֹּאמֶר֯**יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר: דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם וְנָתְנוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת: וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם֯ אֹ֯תוֹ וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ יְ֯הֹוָה וַעֲשִׂיתֶם֯ אֹ֯תָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם: לְמַֽעַן תִּזְכְּרוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם: אֲנִי יְהֹוָה אֱלֹהֵיכֶם֯ אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵּאֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים֯ אֲ֯נִי יְהֹוָה אֱלֹהֵיכֶם֯: אֱ֯מֶת
+**וַֽיֹּאמֶר֯** יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר: דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם וְנָתְנוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת: וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם֯ אֹ֯תוֹ וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ יְ֯הֹוָה וַעֲשִׂיתֶם֯ אֹ֯תָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם: לְמַֽעַן תִּזְכְּרוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם: אֲנִי יְהֹוָה אֱלֹהֵיכֶם֯ אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵּאֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים֯ אֲ֯נִי יְהֹוָה אֱלֹהֵיכֶם֯: אֱ֯מֶת
 
 
 **And** Adonoy spoke to Moshe saying: Speak to the children of Yisrael, and tell them to make for themselves fringes on the corners of their garments throughout their generations; and they will place with the fringes of each corner a thread of blue. And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy, and you will perform them; and you will not turn aside after your hearts and after your eyes which cause you to go astray. In order that you will remember and perform all My commandments; and you will be holy unto your God. I am Adonoy, your God, Who brought you out of the land of Mitzrayim to be your God: I am Adonoy, your God— —is true—
@@ -2170,7 +2170,7 @@ Adonoy, your God, is true.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/19)
 
 
-**וֶאֱמוּנָה**כָּל זֹאת וְקַיָּם עָלֵֽינוּ כִּי הוּא יְהֹוָה אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ: הַפּוֹדֵֽנוּ מִיַּד מְלָכִים מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ מִכַּף כָּל הֶעָרִיצִים: הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ וְהַמְשַׁלֵּם גְּמוּל לְכָל אֹיְבֵי נַפְשֵֽׁנוּ: הָעֹשֶׂה גְדוֹלוֹת עַד אֵין חֵֽקֶר וְנִפְלָאוֹת עַד אֵין מִסְפָּר: הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים וְלֹא נָתַן לַמּוֹט רַגְלֵֽנוּ הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְבֵֽינוּ וַיָּֽרֶם קַרְנֵֽנוּ עַל כָּל שׂוֹנְאֵֽינוּ: הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה אוֹתוֹת וּמוֹפְתִים בְּאַדְמַת בְּנֵי חָם: הַמַּכֶּה בְעֶבְרָתוֹ כָּל בְּכוֹרֵי מִצְרָֽיִם וַיּוֹצֵא אֶת עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם: הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף אֶת רוֹדְפֵיהֶם וְאֶת שׂוֹנְאֵיהֶם בִּתְהוֹמוֹת טִבַּע: וְרָאוּ בָנָיו גְּבוּרָתוֹ שִׁבְּחוּ וְהוֹדוּ לִשְׁמוֹ. **חזן: וּמַלְכוּתוֹ** בְרָצוֹן קִבְּלוּ עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְרוּ כֻלָּם:
+**וֶאֱמוּנָה** כָּל זֹאת וְקַיָּם עָלֵֽינוּ כִּי הוּא יְהֹוָה אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ: הַפּוֹדֵֽנוּ מִיַּד מְלָכִים מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ מִכַּף כָּל הֶעָרִיצִים: הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ וְהַמְשַׁלֵּם גְּמוּל לְכָל אֹיְבֵי נַפְשֵֽׁנוּ: הָעֹשֶׂה גְדוֹלוֹת עַד אֵין חֵֽקֶר וְנִפְלָאוֹת עַד אֵין מִסְפָּר: הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים וְלֹא נָתַן לַמּוֹט רַגְלֵֽנוּ הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְבֵֽינוּ וַיָּֽרֶם קַרְנֵֽנוּ עַל כָּל שׂוֹנְאֵֽינוּ: הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה אוֹתוֹת וּמוֹפְתִים בְּאַדְמַת בְּנֵי חָם: הַמַּכֶּה בְעֶבְרָתוֹ כָּל בְּכוֹרֵי מִצְרָֽיִם וַיּוֹצֵא אֶת עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם: הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף אֶת רוֹדְפֵיהֶם וְאֶת שׂוֹנְאֵיהֶם בִּתְהוֹמוֹת טִבַּע: וְרָאוּ בָנָיו גְּבוּרָתוֹ שִׁבְּחוּ וְהוֹדוּ לִשְׁמוֹ. **חזן: וּמַלְכוּתוֹ** בְרָצוֹן קִבְּלוּ עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְרוּ כֻלָּם:
 
 
 —**and faithful** is all this,⁶ and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Yisrael, are His people. [He] Who liberated us from the hand of kings,⁷ [is] our King, Who redeemed us from the grasp of all the tyrants.⁸ [He is] the Almighty Who exacts payment [punishment] from our oppressors,⁹ and brings retribution on all those who are enemies of our soul. He does great things¹⁰ beyond comprehension, and wonders without number. He sustains our soul in life¹¹ and does not allow our feet to slip. He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us. He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites. He slew in His wrath, all the firstborn of Mitzrayim, and brought out His people, Yisrael, from their midst to everlasting¹² freedom. He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths. And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moshe and the children of Yisrael sang unto You with great joy, and they all said:
@@ -2220,7 +2220,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/22](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/22)
 
 
-**הַשְׁכִּיבֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם וְהַעֲמִידֵֽנוּ מַלְכֵּֽנוּ לְחַיִּים וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ וְתַקְּנֵֽנוּ בְּעֵצָה טוֹבָה מִלְּפָנֶֽיךָ וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ. וְהָגֵן בַּעֲדֵֽנוּ וְהָסֵר מֵעָלֵֽינוּ אוֹיֵב דֶּֽבֶר וְחֶֽרֶב וְרָעָב וְיָגוֹן וְהָסֵר שָׂטָן מִלְּפָנֵֽינוּ וּמֵאַחֲרֵֽינוּ וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ. כִּי אֵל שׁוֹמְרֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה. וּשְׁמוֹר צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם. **חזן: וּפְרוֹשׂ עָלֵֽינוּ** סֻכַּת שְׁלוֹמֶֽךָ: בָּרוּךְ אַתָּה יְהֹוָה הַפּוֹרֵשׂ סֻכַּת שָׁלוֹם עָלֵֽינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל וְעַל יְרוּשָׁלָֽיִם:
+**הַשְׁכִּיבֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם וְהַעֲמִידֵֽנוּ מַלְכֵּֽנוּ לְחַיִּים וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ וְתַקְּנֵֽנוּ בְּעֵצָה טוֹבָה מִלְּפָנֶֽיךָ וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ. וְהָגֵן בַּעֲדֵֽנוּ וְהָסֵר מֵעָלֵֽינוּ אוֹיֵב דֶּֽבֶר וְחֶֽרֶב וְרָעָב וְיָגוֹן וְהָסֵר שָׂטָן מִלְּפָנֵֽינוּ וּמֵאַחֲרֵֽינוּ וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ. כִּי אֵל שׁוֹמְרֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה. וּשְׁמוֹר צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם. **חזן: וּפְרוֹשׂ עָלֵֽינוּ** סֻכַּת שְׁלוֹמֶֽךָ: בָּרוּךְ אַתָּה יְהֹוָה הַפּוֹרֵשׂ סֻכַּת שָׁלוֹם עָלֵֽינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל וְעַל יְרוּשָׁלָֽיִם:
 
 
 **Adonoy** our God; make us lie down in peace, our King, raise us again to life.¹⁷ Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;¹⁸ and deliver us for Your Name's sake. Shield us, and remove from us¹⁹ enemies, pestilence, sword, famine and sorrow. Remove the adversary²⁰ from before us and from behind us, and shelter us in the shadow of Your wings. For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King. Guard our going out and our coming in for life and peace for now forever. And spread over us the shelter of Your peace. Blessed are You, Adonoy, Who spreads the shelter of peace over us and over all His people, Yisrael and over Yerushalayim.
@@ -2251,7 +2251,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/25](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/25)
 
 
-**כִּי**בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**כִּי** בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 For on this day He will make atonement for you, to cleanse you; from all your sins, before Adonoy, you will be cleansed.
@@ -2262,7 +2262,7 @@ For on this day He will make atonement for you, to cleanse you; from all your si
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/27](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Borechu/r/27)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
@@ -2301,7 +2301,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/3)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -2460,7 +2460,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/16](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/16)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -2471,7 +2471,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/17](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/17)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -2493,7 +2493,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/19)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -2504,7 +2504,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/20](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/20)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
 
 
 **And** You gave us Adonoy, our God, in love,
@@ -2564,7 +2564,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/27](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/27)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -2575,7 +2575,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/28](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/28)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -2628,7 +2628,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/31](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/31)
 
 
-**רְצֵה**יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
+**רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
 
 
 **Be pleased,** Adonoy, our God, with Your people Yisrael and their prayer; and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Yisrael; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Yisrael. And may our eyes behold Your merciful return to Tziyon. Blessed are You, Adonoy, Who returns His Divine Presence to Tziyon.
@@ -2694,7 +2694,7 @@ And all the living shall thank You forever and praise Your Name with sincerity t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/40](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Amidah/r/40)
 
 
-**שָׁלוֹם**רָב עַל יִשְׂרָאֵל עַמְּךָ. תָּשִׂים לְעוֹלָם כִּי אַתָּה הוּא מֶֽלֶךְ אָדוֹן לְכָל הַשָּׁלוֹם וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
+**שָׁלוֹם** רָב עַל יִשְׂרָאֵל עַמְּךָ. תָּשִׂים לְעוֹלָם כִּי אַתָּה הוּא מֶֽלֶךְ אָדוֹן לְכָל הַשָּׁלוֹם וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
 Abundant peace upon Yisrael, Your people, bestow forever, for You King are Master of all peace. And may it be good in Your eyes and to bless Your people Yisrael, at all times and at every moment with Your peace.
@@ -3634,7 +3634,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Vayechulu/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Vayechulu/r/2)
 
 
-**וַיְכֻלּוּ**הַשָּׁמַֽיִם וְהָאָֽרֶץ וְכָל־צְבָאָם: וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ אֲשֶׁר עָשָׂה. וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי מִכָּל־מְלַאכְתּוֹ אֲשֶׁר עָשָׂה: וַיְבָֽרֶךְ אֱלֹהִים אֶת־יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ. כִּי בוֹ שָׁבַת מִכָּל־מְלַאכְתּוֹ אֲשֶׁר־בָּרָא אֱלֹהִים לַעֲשׂוֹת:
+**וַיְכֻלּוּ** הַשָּׁמַֽיִם וְהָאָֽרֶץ וְכָל־צְבָאָם: וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ אֲשֶׁר עָשָׂה. וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי מִכָּל־מְלַאכְתּוֹ אֲשֶׁר עָשָׂה: וַיְבָֽרֶךְ אֱלֹהִים אֶת־יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ. כִּי בוֹ שָׁבַת מִכָּל־מְלַאכְתּוֹ אֲשֶׁר־בָּרָא אֱלֹהִים לַעֲשׂוֹת:
 
 
 **The heavens** and the earth were completed and [so were] all their hosts. And God completed by the seventh day His work which He had done, and He abstained on the seventh day, from all His work which He had done. And God blessed the seventh day and sanctified it for on it He abstained from all His work which God had created to do.
@@ -3681,7 +3681,7 @@ Our God, and God of our fathers, be pleased with our rest, sanctify us with Your
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/3)
 
 
-**יַעֲלֶה**תַחֲנוּנֵֽנוּ מֵעֶֽרֶב. וְיָבֹא שַׁוְעָתֵֽנוּ מִבֹּֽקֶר. וְיֵרָאֶה רִנּוּנֵֽנוּ עַד עָֽרֶב:
+**יַעֲלֶה** תַחֲנוּנֵֽנוּ מֵעֶֽרֶב. וְיָבֹא שַׁוְעָתֵֽנוּ מִבֹּֽקֶר. וְיֵרָאֶה רִנּוּנֵֽנוּ עַד עָֽרֶב:
 
 
 **May** our supplication ascend¹ from the evening,² and may our cry come¹ from the morning, and may our song appear¹ till evening.³
@@ -4448,7 +4448,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/78](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/78)
 
 
-**כִּי הִנֵּה**כַּחֹֽמֶר בְּיַד הַיּוֹצֵר. בִּרְצוֹתוֹ מַרְחִיב וּבִרְצוֹתוֹ מְקַצֵּר. כֵּן אֲנַֽחְנוּ בְּיָדְךָ חֶֽסֶד נוֹצֵר. לַבְּרִית הַבֵּט וְאַל תֵּֽפֶן לַיֵּֽצֶר:
+**כִּי הִנֵּה** כַּחֹֽמֶר בְּיַד הַיּוֹצֵר. בִּרְצוֹתוֹ מַרְחִיב וּבִרְצוֹתוֹ מְקַצֵּר. כֵּן אֲנַֽחְנוּ בְּיָדְךָ חֶֽסֶד נוֹצֵר. לַבְּרִית הַבֵּט וְאַל תֵּֽפֶן לַיֵּֽצֶר:
 
 
 **Like clay** in the hands of the potter, if he wills, he can expand it, if he wills, he can contract it; so too are we in Your hand, Preserver of kindliness⁵⁵ Heed the covenant⁵⁶ and not the accuser!
@@ -4584,7 +4584,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/92](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/92)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת כַּאֲשֶׁר אָמַֽרְתָּ. וְזָכַרְתִּי אֶת בְּרִיתִי יַעֲקוֹב וְאַף אֶת בְּרִיתִי יִצְחָק וְאַף אֶת בְּרִיתִי אַבְרָהָם אֶזְכֹּר וְהָאָֽרֶץ אֶזְכֹּר: זְכוֹר לָֽנוּ בְּרִית רִאשׁוֹנִים כַּאֲשֶׁר אָמַֽרְתָּ. וְזָכַרְתִּי לָהֶם בְּרִית רִאשׁוֹנִים אֲשֶׁר הוֹצֵֽאתִי אוֹתָם מֵאֶֽרֶץ מִצְרַֽיִם לְעֵינֵי הַגּוֹיִם לִהְיוֹת לָהֶם לֵאלֹהִים אֲנִי יְהֹוָה: עֲשֵׂה עִמָּֽנוּ כְּמָה שֶׁהִבְטַחְתָּֽנוּ. וְאַף גַּם זֹאת בִּהְיוֹתָם בְּאֶֽרֶץ אוֹיְבֵיהֶם לֹא מְאַסְתִּים וְלֹא גְעַלְתִּים לְכַלֹּתָם לְהָפֵר בְּרִיתִי אִתָּם כִּי אֲנִי יְהֹוָה אֱלֹהֵיהֶם: רַחֵם עָלֵֽינוּ וְאַל תַּשְׁחִיתֵֽנוּ כְּמָה שֶׁכָּתוּב כִּי אֵל רַחוּם יְהֹוָה אֱלֹהֶֽיךָ לֹא יַרְפְּךָ וְלֹא יַשְׁחִיתֶֽךָ וְלֹא יִשְׁכַּח אֶת בְּרִית אֲבוֹתֶֽיךָ אֲשֶׁר נִשְׁבַּע לָהֶם: מוֹל אֶת לְבָבֵֽנוּ לְאַהֲבָה אֶת שְׁמֶֽךָ כְּמָה שֶׁכָּתוּב וּמָל יְהֹוָה אֱלֹהֶֽיךָ אֶת לְבָבְךָ וְאֶת לְבַב זַרְעֶֽךָ לְאַהֲבָה אֶת יְהֹוָה אֱלֹהֶֽיךָ בְּכָל לְבָבְךָ וְכָל נַפְשְׁךָ לְמַֽעַן חַיֶּֽיךָ: הָשֵׁב שְׁבוּתֵֽנוּ וְרַחֲמֵֽנוּ כְּמָה שֶׁכָּתוּב. וְשָׁב יְהֹוָה אֱלֹהֶֽיךָ אֶת שְׁבוּתְךָ וְרִחֲמֶֽךָ וְשָׁב וְקִבֶּצְךָ מִכָּל הָעַמִּים אֲשֶׁר הֱפִיצְךָ יְהֹוָה אֱלֹהֶֽיךָ שָֽׁמָּה: קַבֵּץ נִדָּחֵֽינוּ כְּמָה שֶׁכָּתוּב. אִם יִהְיֶה נִדַּחֲךָ בִּקְצֵה הַשָּׁמָֽיִם מִשָּׁם יְקַבֶּצְךָ יְהֹוָה אֱלֹהֶֽיךָ וּמִשָּׁם יִקָּחֶֽךָ: הִמָּֽצֵא לָֽנוּ בְּבַקָּשָׁתֵֽנוּ כְּמָה שֶׁכָּתוּב. וּבִקַּשְׁתֶּם מִשָּׁם אֶת יְהֹוָה אֱלֹהֶֽיךָ וּמָצָֽאתָ כִּי תִדְרְשֶֽׁנּוּ בְּכָל לְבָבְךָ וּבְכָל נַפְשֶֽׁךָ: מְחֵה פְשָׁעֵֽינוּ לְמַעַנְךָ כַּאֲשֶׁר אָמַֽרְתָּ. אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: מְחֵה פְשָׁעֵֽינוּ כָּעָב וְכֶעָנָן כְּמָה שֶׁכָּתוּב. מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: הַלְבֵּן חֲטָאֵֽינוּ כַּשֶּֽׁלֶג וְכַצֶּֽמֶר כְּמָה שֶׁכָּתוּב. לְכוּ נָא וְנִוָּכְחָה יֹאמַר יְהֹוָה אִם יִהְיוּ חֲטָאֵיכֶם כַּשָּׁנִים כַּשֶּֽׁלֶג יַלְבִּֽינוּ אִם יַאְדִּֽימוּ כַתּוֹלָע כַּצֶּֽמֶר יִהְיוּ: זְרֹק עָלֵֽינוּ מַֽיִם טְהוֹרִים וְטַהֲרֵֽנוּ כְּמָה שֶׁכָּתוּב. וְזָרַקְתִּי עֲלֵיכֶם מַֽיִם טְהוֹרִים וּטְהַרְתֶּם מִכֹּל טֻמְאוֹתֵיכֶם וּמִכָּל גִּלּוּלֵיכֶם אֲטַהֵר אֶתְכֶם: כַּפֵּר חֲטָּאֵֽינוּ בַּיּוֹם הַזֶּה וְטַהֲרֵנוּ כְּמָה שֶׁכָּתוּב. כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ: תְּבִיאֵנוּ אֶל הַר קָדְשֶֽׁךָ וְשַׂמְּחֵֽנוּ בְּבֵית תְּפִלָּתֶֽךָ כְּמָה שֶׁכָּתוּב. וַהֲבִיאוֹתִים אֶל הַר קָדְשִׁי וְשִׂמַּחְתִּים בְּבֵית תְּפִלָּתִי עוֹלוֹתֵיהֶם וְזִבְחֵיהֶם לְרָצוֹן עַל מִזְבְּחִי כִּי בֵיתִי בֵּית תְּפִלָּה יִקָּרֵא לְכָל הָעַמִּים:
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת כַּאֲשֶׁר אָמַֽרְתָּ. וְזָכַרְתִּי אֶת בְּרִיתִי יַעֲקוֹב וְאַף אֶת בְּרִיתִי יִצְחָק וְאַף אֶת בְּרִיתִי אַבְרָהָם אֶזְכֹּר וְהָאָֽרֶץ אֶזְכֹּר: זְכוֹר לָֽנוּ בְּרִית רִאשׁוֹנִים כַּאֲשֶׁר אָמַֽרְתָּ. וְזָכַרְתִּי לָהֶם בְּרִית רִאשׁוֹנִים אֲשֶׁר הוֹצֵֽאתִי אוֹתָם מֵאֶֽרֶץ מִצְרַֽיִם לְעֵינֵי הַגּוֹיִם לִהְיוֹת לָהֶם לֵאלֹהִים אֲנִי יְהֹוָה: עֲשֵׂה עִמָּֽנוּ כְּמָה שֶׁהִבְטַחְתָּֽנוּ. וְאַף גַּם זֹאת בִּהְיוֹתָם בְּאֶֽרֶץ אוֹיְבֵיהֶם לֹא מְאַסְתִּים וְלֹא גְעַלְתִּים לְכַלֹּתָם לְהָפֵר בְּרִיתִי אִתָּם כִּי אֲנִי יְהֹוָה אֱלֹהֵיהֶם: רַחֵם עָלֵֽינוּ וְאַל תַּשְׁחִיתֵֽנוּ כְּמָה שֶׁכָּתוּב כִּי אֵל רַחוּם יְהֹוָה אֱלֹהֶֽיךָ לֹא יַרְפְּךָ וְלֹא יַשְׁחִיתֶֽךָ וְלֹא יִשְׁכַּח אֶת בְּרִית אֲבוֹתֶֽיךָ אֲשֶׁר נִשְׁבַּע לָהֶם: מוֹל אֶת לְבָבֵֽנוּ לְאַהֲבָה אֶת שְׁמֶֽךָ כְּמָה שֶׁכָּתוּב וּמָל יְהֹוָה אֱלֹהֶֽיךָ אֶת לְבָבְךָ וְאֶת לְבַב זַרְעֶֽךָ לְאַהֲבָה אֶת יְהֹוָה אֱלֹהֶֽיךָ בְּכָל לְבָבְךָ וְכָל נַפְשְׁךָ לְמַֽעַן חַיֶּֽיךָ: הָשֵׁב שְׁבוּתֵֽנוּ וְרַחֲמֵֽנוּ כְּמָה שֶׁכָּתוּב. וְשָׁב יְהֹוָה אֱלֹהֶֽיךָ אֶת שְׁבוּתְךָ וְרִחֲמֶֽךָ וְשָׁב וְקִבֶּצְךָ מִכָּל הָעַמִּים אֲשֶׁר הֱפִיצְךָ יְהֹוָה אֱלֹהֶֽיךָ שָֽׁמָּה: קַבֵּץ נִדָּחֵֽינוּ כְּמָה שֶׁכָּתוּב. אִם יִהְיֶה נִדַּחֲךָ בִּקְצֵה הַשָּׁמָֽיִם מִשָּׁם יְקַבֶּצְךָ יְהֹוָה אֱלֹהֶֽיךָ וּמִשָּׁם יִקָּחֶֽךָ: הִמָּֽצֵא לָֽנוּ בְּבַקָּשָׁתֵֽנוּ כְּמָה שֶׁכָּתוּב. וּבִקַּשְׁתֶּם מִשָּׁם אֶת יְהֹוָה אֱלֹהֶֽיךָ וּמָצָֽאתָ כִּי תִדְרְשֶֽׁנּוּ בְּכָל לְבָבְךָ וּבְכָל נַפְשֶֽׁךָ: מְחֵה פְשָׁעֵֽינוּ לְמַעַנְךָ כַּאֲשֶׁר אָמַֽרְתָּ. אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: מְחֵה פְשָׁעֵֽינוּ כָּעָב וְכֶעָנָן כְּמָה שֶׁכָּתוּב. מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: הַלְבֵּן חֲטָאֵֽינוּ כַּשֶּֽׁלֶג וְכַצֶּֽמֶר כְּמָה שֶׁכָּתוּב. לְכוּ נָא וְנִוָּכְחָה יֹאמַר יְהֹוָה אִם יִהְיוּ חֲטָאֵיכֶם כַּשָּׁנִים כַּשֶּֽׁלֶג יַלְבִּֽינוּ אִם יַאְדִּֽימוּ כַתּוֹלָע כַּצֶּֽמֶר יִהְיוּ: זְרֹק עָלֵֽינוּ מַֽיִם טְהוֹרִים וְטַהֲרֵֽנוּ כְּמָה שֶׁכָּתוּב. וְזָרַקְתִּי עֲלֵיכֶם מַֽיִם טְהוֹרִים וּטְהַרְתֶּם מִכֹּל טֻמְאוֹתֵיכֶם וּמִכָּל גִּלּוּלֵיכֶם אֲטַהֵר אֶתְכֶם: כַּפֵּר חֲטָּאֵֽינוּ בַּיּוֹם הַזֶּה וְטַהֲרֵנוּ כְּמָה שֶׁכָּתוּב. כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ: תְּבִיאֵנוּ אֶל הַר קָדְשֶֽׁךָ וְשַׂמְּחֵֽנוּ בְּבֵית תְּפִלָּתֶֽךָ כְּמָה שֶׁכָּתוּב. וַהֲבִיאוֹתִים אֶל הַר קָדְשִׁי וְשִׂמַּחְתִּים בְּבֵית תְּפִלָּתִי עוֹלוֹתֵיהֶם וְזִבְחֵיהֶם לְרָצוֹן עַל מִזְבְּחִי כִּי בֵיתִי בֵּית תְּפִלָּה יִקָּרֵא לְכָל הָעַמִּים:
 
 
 **Remember** to us the covenant of the Patriarchs, as You promised, “And I will remember my covenant with Yaakov, and also my covenant with Yitzchak, and also my covenant with Avraham will I remember,” and the land I will remember. Remember to us the covenant of the ancestors,⁵⁷ as You promised, “And I will remember for their sake, the covenant with their ancestors, whom I brought out of the land of Mitzrayim, in the sight of the nations; to be their God, I am Adonoy.”⁵⁸ Do unto us as You promised, “And yet for all that, when they are in the land of their enemies, I will not reject them and I will not abhor them, to destroy them, to annul My covenant with them; for I am Adonoy, their God.”⁵⁹ Have compassion on us and do not destroy us, as it is written: “For an Almighty of mercy is Adonoy, your God; He will not abandon you or destroy you, and He will not forget the covenant of your fathers which He swore to them.”⁶⁰ Open⁶¹ our hearts to love Your Name, as it is written: “And Adonoy, your God will open your heart, and the heart of your descendants, to love Adonoy, your God, with all your heart, and with all your soul, that you may live.”⁶² Bring back our captivity and have compassion on us, as it is written: “And Adonoy, your God will return your captivity and have compassion on you; and He will again gather you from [among] all the peoples, where Adonoy, your God has scattered you.”⁶³ Gather our dispersed ones, as it is written: “If your dispersed are in the farthermost part of heaven, from there Adonoy, your God will gather you, and from there He will take you.”⁶⁴ Be accessible to us when we seek You, as it is written: “And from there you will seek Adonoy, your God, and you will find Him; if you search after Him with all your heart and with all your soul.”⁶⁵ Blot out our transgressions for Your sake, as You promised: “I, I [alone] am He Who blots out your transgressions for My own sake; and your sins, I will not recall.”⁶⁶ Sweep aside our transgressions as a thick cloud and as a mist, as You have promised: “I have swept away like a thick cloud your transgressions, and like a mist, your sins; return to Me, for I have redeemed You.”⁶⁷ Make our sins as white as snow or wool, as it is written: “Come now, let us reason together, says Adonoy, though your sins be as scarlet, they shall be as white as snow; though they be red as crimson, they shall become [white] as wool.”⁶⁸ Sprinkle clean water upon us, and cleanse us, as it is written: “And I will sprinkle clean water upon you, and you will be clean; from all your defilements, and from all your idols, I will cleanse you.”⁶⁹ Atone our sins on this day, and cleanse us, as it is written: “For on this day He will make atonement for you, to cleanse you; from all your sins before Adonoy you will be cleansed.”⁷⁰ Bring us to Your holy mountain, and make us joyful in Your House of Prayer, as it is written: “And I will bring them to My holy mountain, and make them joyful in My House of Prayer; their burnt-offerings and sacrifices will be accepted with favor on My Altar, for My House, will be called a House of Prayer for all peoples.”⁷¹
@@ -4612,7 +4612,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/94](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/94)
 
 
-**שְׁמַע קוֹלֵֽנוּ**יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה
+**שְׁמַע קוֹלֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה
 
 
 **Hear our voice,** Adonoy, our God; spare us and have compassion on us, and accept our prayers mercifully and willingly. Lead us back to You, Adonoy and we shall find the way back;
@@ -4773,7 +4773,7 @@ What shall we say before You, Who dwells on high; and what shall we relate to Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/110](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Yaaleh/r/110)
 
 
-**שִׁמְךָ**מֵעוֹלָם עוֹבֵר עַל פֶּֽשַׁע. שַׁוְעָתֵֽנוּ תַאֲזִין בְּעָמְדֵֽנוּ לְפָנֶֽיךָ בִּתְפִלָּה: תַּעֲבֹר עַל פֶּֽשַׁע לְעַם שָֽׁבֵי פֶֽשַׁע. תִּמְחֶה פְּשָׁעֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ:
+**שִׁמְךָ** מֵעוֹלָם עוֹבֵר עַל פֶּֽשַׁע. שַׁוְעָתֵֽנוּ תַאֲזִין בְּעָמְדֵֽנוּ לְפָנֶֽיךָ בִּתְפִלָּה: תַּעֲבֹר עַל פֶּֽשַׁע לְעַם שָֽׁבֵי פֶֽשַׁע. תִּמְחֶה פְּשָׁעֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ:
 
 
 **Your Name** was always the “forbearer of transgression,” give ear to our plea as we stand before You in prayer. Forbear the transgression of a people who repent [their] transgression; blot out our transgression from before Your eyes.
@@ -6224,7 +6224,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Avinu%20Malkenu/r/49](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Avinu%20Malkenu/r/49)
 
 
-**לְדָוִד**מִזְמוֹר לַיהֹוָה הָאָֽרֶץ וּמְלוֹאָהּ תֵּבֵל וְיֽשְׁבֵי בָהּ: כִּי־הוּא עַל־יַמִּים יְסָדָהּ וְעַל־נְהָרוֹת יְכוֹנְנֶֽהָ: מִי־יַעֲלֶה בְהַר־יְהֹוָה וּמִי יָקוּם בִּמְקוֹם קָדְשׁוֹ: נְקִי כַפַּֽיִם וּבַר־לֵבָב אֲשֶׁר לֹא־נָשָׂא לַשָּׁוְא נַפְשִׁי וְלֹא נִשְׁבַּע לְמִרְמָה: יִשָּׂא בְרָכָה מֵאֵת יְהֹוָה וּצְדָקָה מֵאֱלֹהֵי יִשְׁעוֹ: זֶה דּוֹר דּוֹרְשָׁיו מְבַקְשֵׁי פָנֶֽיךָ יַעֲקֹב סֶֽלָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וְהִנָּשְׂאוּ פִּתְחֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה עִזּוּז וְגִבּוֹר יְהֹוָה גִּבּוֹר מִלְחָמָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וּשְׂאוּ פִּתְחֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי הוּא זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה צְבָאוֹת הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה:
+**לְדָוִד** מִזְמוֹר לַיהֹוָה הָאָֽרֶץ וּמְלוֹאָהּ תֵּבֵל וְיֽשְׁבֵי בָהּ: כִּי־הוּא עַל־יַמִּים יְסָדָהּ וְעַל־נְהָרוֹת יְכוֹנְנֶֽהָ: מִי־יַעֲלֶה בְהַר־יְהֹוָה וּמִי יָקוּם בִּמְקוֹם קָדְשׁוֹ: נְקִי כַפַּֽיִם וּבַר־לֵבָב אֲשֶׁר לֹא־נָשָׂא לַשָּׁוְא נַפְשִׁי וְלֹא נִשְׁבַּע לְמִרְמָה: יִשָּׂא בְרָכָה מֵאֵת יְהֹוָה וּצְדָקָה מֵאֱלֹהֵי יִשְׁעוֹ: זֶה דּוֹר דּוֹרְשָׁיו מְבַקְשֵׁי פָנֶֽיךָ יַעֲקֹב סֶֽלָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וְהִנָּשְׂאוּ פִּתְחֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה עִזּוּז וְגִבּוֹר יְהֹוָה גִּבּוֹר מִלְחָמָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וּשְׂאוּ פִּתְחֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי הוּא זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה צְבָאוֹת הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה:
 
 
 **A Psalm** of Dovid: the earth is Adonoy's and the fullness thereof, the inhabited world and those who dwell in it. For He founded it upon the seas, and established it upon rivers. Who may ascend the mountain of Adonoy, and who may stand in the place of His holiness? The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully. He will bear Adonoy's blessing and righteousness from the God of his deliverance. This is the generation of those who seek Him, the seekers of Your Presence, [God of] Yaakov, selah. Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter. Who is this King of Glory? Adonoy, strong and mighty; Adonoy, the Mighty One in battle. Lift up your heads, gates, and lift up, entranceways to eternity, so that the King of Glory may enter. Who is He, this King of Glory? Adonoy Tzevaos, He is the King of Glory, selah.
@@ -6235,7 +6235,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Avinu%20Malkenu/r/51](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Avinu%20Malkenu/r/51)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be acceptance of the prayers and supplications of the entire House of Yisrael before their Father in heaven. And say, Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -6249,7 +6249,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Aleinu/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Aleinu/r/2)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶֽבֶל וָרִיק וּמִתְפַּלְּלִים אֶל אֵל לֹא יוֹשִֽׁיעַ, וַאֲנַֽחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֹהֵֽינוּ אֵין עוֹד, אֱמֶת מַלְכֵּֽנוּ אֶֽפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶֽךָ כִּי יְהֹוָה הוּא הָאֱלֹהִים בַּשָּׁמַֽיִם מִמַּֽעַל וְעַל הָאָֽרֶץ מִתָּֽחַת אֵין עוֹד:
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶֽבֶל וָרִיק וּמִתְפַּלְּלִים אֶל אֵל לֹא יוֹשִֽׁיעַ, וַאֲנַֽחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֹהֵֽינוּ אֵין עוֹד, אֱמֶת מַלְכֵּֽנוּ אֶֽפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶֽךָ כִּי יְהֹוָה הוּא הָאֱלֹהִים בַּשָּׁמַֽיִם מִמַּֽעַל וְעַל הָאָֽרֶץ מִתָּֽחַת אֵין עוֹד:
 
 
 **It is** our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning: that He has not made us like the nations of the lands, and has not positioned us like the families of the earth; that He has not assigned our portion like theirs, nor our lot like that of all their multitudes. For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver. But we bow, prostrate ourselves, and offer thanks before the Supreme King of kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights. He is our God, there is nothing else. Our King is true, all else is insignificant, as it is written in His Torah: “And You shall know this day and take into your heart that Adonoy is God in the heavens above and upon the earth below; there is nothing else.”
@@ -6282,7 +6282,7 @@ We therefore put our hope in You, Adonoy our God, to soon behold the glory of Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Aleinu/r/5](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Aleinu/r/5)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -6319,7 +6319,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Maariv%20Service%20for%20Yom%20Kippur%20Eve,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -10322,7 +10322,7 @@ Blessed [is His] Name, Whose glorious kingdom is forever and ever.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Upon%20Arising%20in%20the%20Morning/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Upon%20Arising%20in%20the%20Morning/r/7)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל מִצְוַת צִיצִית:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל מִצְוַת צִיצִית:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe Who sanctified us with His commandments and commanded us concerning the mitzva of tzitzis (fringes).
@@ -10350,7 +10350,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Putting%20On%20the%20Tallis/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Putting%20On%20the%20Tallis/r/2)
 
 
-**בָּרְכִי נַפְשִׁי**אֶת־יְהֹוָה, יְהֹוָה אֱלֹהַי גָּדַֽלְתָּ מְאֹד, הוֹד וְהָדָר לָבָֽשְׁתָּ: עֹֽטֶה־אוֹר כַּשַּׂלְמָה, נוֹטֶה שָׁמַֽיִם כַּיְרִיעָה:
+**בָּרְכִי נַפְשִׁי** אֶת־יְהֹוָה, יְהֹוָה אֱלֹהַי גָּדַֽלְתָּ מְאֹד, הוֹד וְהָדָר לָבָֽשְׁתָּ: עֹֽטֶה־אוֹר כַּשַּׂלְמָה, נוֹטֶה שָׁמַֽיִם כַּיְרִיעָה:
 
 
 **My soul**, bless Adonoy, Adonoy, my God, You are greatly exalted. With beauty and splendor are You clothed enwrapped in light, garment-like; You spread out the heavens like a curtain.²
@@ -10400,7 +10400,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ma%20Tovu/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ma%20Tovu/r/2)
 
 
-**מַה טֹּֽבוּ**אֹהָלֶֽיךָ יַעֲקֹב מִשְׁכְּנֹתֶֽיךָ יִשְׂרָאֵל: וַאֲנִי בְּרֹב חַסְדְּךָ אָבוֹא בֵיתֶֽךָ אֶשְׁתַּחֲוֶה אֶל הֵיכַל־קָדְשְׁךָ בְּיִרְאָתֶֽךָ: יְהֹוָה אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ: וַאֲנִי אֶשְׁתַּחֲוֶה וְאֶכְרָֽעָה אֶבְרְכָה לִפְנֵי יְהֹוָה עֹשִׂי: וַאֲנִי תְפִלָּתִי־לְךָ יְהֹוָה עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:
+**מַה טֹּֽבוּ** אֹהָלֶֽיךָ יַעֲקֹב מִשְׁכְּנֹתֶֽיךָ יִשְׂרָאֵל: וַאֲנִי בְּרֹב חַסְדְּךָ אָבוֹא בֵיתֶֽךָ אֶשְׁתַּחֲוֶה אֶל הֵיכַל־קָדְשְׁךָ בְּיִרְאָתֶֽךָ: יְהֹוָה אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ: וַאֲנִי אֶשְׁתַּחֲוֶה וְאֶכְרָֽעָה אֶבְרְכָה לִפְנֵי יְהֹוָה עֹשִׂי: וַאֲנִי תְפִלָּתִי־לְךָ יְהֹוָה עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:
 
 
 **How good** are your tents, Yaakov: your dwelling places, Yisrael.⁴ As for me, through Your abundant kindness I will enter Your House; I will prostrate myself toward Your Holy Sanctuary in awe of You.⁵ Adonoy, I love the Dwelling, Your House, and the place where Your glory resides.⁶ I will prostrate myself, and bow, I will kneel⁷ before Adonoy, my Maker. May my prayer to You Adonoy be at a favorable time; God, in the abundance of Your kindness answer me with the truth of Your deliverance.⁸
@@ -10421,7 +10421,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Adon%20Olam/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Adon%20Olam/r/2)
 
 
-**אֲדוֹן עוֹלָם**אֲשֶׁר מָלַךְ, בְּטֶֽרֶם כָּל יְצִיר נִבְרָא: לְעֵת נַעֲשָׂה בְחֶפְצוֹ כֹּל, אֲזַי מֶֽלֶךְ שְׁמוֹ נִקְרָא: וְאַחֲרֵי כִּכְלוֹת הַכֹּל, לְבַדּוֹ יִמְלֹךְ נוֹרָא: וְהוּא הָיָה וְהוּא הֹוֶה, וְהוּא יִהְיֶה בְּתִפְאָרָה: וְהוּא אֶחָד וְאֵין שֵׁנִי, לְהַמְשִׁיל לוֹ לְהַחְבִּֽירָה: בְּלִי רֵאשִׁית בְּלִי תַכְלִית, וְלוֹ הָעֹז וְהַמִּשְׂרָה: וְהוּא אֵלִי וְחַי גּוֹאֲלִי, וְצוּר חֶבְלִי בְּעֵת צָרָה: וְהוּא נִסִּי וּמָנוֹס לִי, מְנָת כּוֹסִי בְּיוֹם אֶקְרָא: בְּיָדוֹ אַפְקִיד רוּחִי, בְּעֵת אִישַׁן וְאָעִֽירָה: וְעִם רוּחִי גְּוִיָּתִי, יְהֹוָה לִי וְלֹא אִירָא:
+**אֲדוֹן עוֹלָם** אֲשֶׁר מָלַךְ, בְּטֶֽרֶם כָּל יְצִיר נִבְרָא: לְעֵת נַעֲשָׂה בְחֶפְצוֹ כֹּל, אֲזַי מֶֽלֶךְ שְׁמוֹ נִקְרָא: וְאַחֲרֵי כִּכְלוֹת הַכֹּל, לְבַדּוֹ יִמְלֹךְ נוֹרָא: וְהוּא הָיָה וְהוּא הֹוֶה, וְהוּא יִהְיֶה בְּתִפְאָרָה: וְהוּא אֶחָד וְאֵין שֵׁנִי, לְהַמְשִׁיל לוֹ לְהַחְבִּֽירָה: בְּלִי רֵאשִׁית בְּלִי תַכְלִית, וְלוֹ הָעֹז וְהַמִּשְׂרָה: וְהוּא אֵלִי וְחַי גּוֹאֲלִי, וְצוּר חֶבְלִי בְּעֵת צָרָה: וְהוּא נִסִּי וּמָנוֹס לִי, מְנָת כּוֹסִי בְּיוֹם אֶקְרָא: בְּיָדוֹ אַפְקִיד רוּחִי, בְּעֵת אִישַׁן וְאָעִֽירָה: וְעִם רוּחִי גְּוִיָּתִי, יְהֹוָה לִי וְלֹא אִירָא:
 
 
 Master of the Universe Who reigned before any creature was created. At the time when all was made by His will, then was His Name proclaimed King. And after all things shall cease to be, the Awesome One will reign alone. He was, He is, and He shall be in glory. He is One, and there is no second to compare to Him, to associate [with Him]. Without beginning, without end, power and dominion are His. He is my God and my ever-living Redeemer, the Rock of my destiny in times of distress. He is my flag⁹ and my refuge; He is the portion of my cup on the day I call.¹⁰ Into His hand I entrust my spirit [both] when I sleep and when I awaken. And with my spirit my body [too], Adonoy is with me, I shall not fear.
@@ -10439,7 +10439,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yigdal/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yigdal/r/3)
 
 
-**יִגְדַּל**אֱלֹהִים חַי וְיִשְׁתַּבַּח, נִמְצָא וְאֵין עֵת אֶל מְצִיאוּתוֹ:
+**יִגְדַּל** אֱלֹהִים חַי וְיִשְׁתַּבַּח, נִמְצָא וְאֵין עֵת אֶל מְצִיאוּתוֹ:
 
 
 **Exalted** is the living God, and praised He exists, and His existence transcends time.
@@ -10591,7 +10591,7 @@ The Almighty will revive the dead because of His abundant kindness: Blessed fore
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/1)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל נְטִילַת יָדָֽיִם:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל נְטִילַת יָדָֽיִם:
 
 
 **Blessed**¹³ are You, Adonoy¹⁴ our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands.
@@ -10606,7 +10606,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Blessings%20Upon%20Arising/r/2)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר יָצַר אֶת הָאָדָם בְּחָכְמָה וּבָֽרָא בוֹ נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי וְיָדֽוּעַ לִפְנֵי כִסֵּא כְבוֹדֶֽךָ שֶׁאִם יִפָּתֵֽחַ אֶחָד מֵהֶם אוֹ יִסָּתֵם אֶחָד מֵהֶם אִי אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶֽיךָ אֲפִילוּ שָׁעָה אֶחָת. בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא כָל בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר יָצַר אֶת הָאָדָם בְּחָכְמָה וּבָֽרָא בוֹ נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי וְיָדֽוּעַ לִפְנֵי כִסֵּא כְבוֹדֶֽךָ שֶׁאִם יִפָּתֵֽחַ אֶחָד מֵהֶם אוֹ יִסָּתֵם אֶחָד מֵהֶם אִי אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶֽיךָ אֲפִילוּ שָׁעָה אֶחָת. בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא כָל בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Who formed man with wisdom¹⁵ and created within him openings and hollows. It is obvious and known in the presence of Your glorious throne¹⁶ that if one of them were ruptured, or if one of them were blocked, it would be impossible to exist and stand in Your Presence even for a short while. Blessed are You, Adonoy, Who heals all flesh and performs wonders.
@@ -10640,7 +10640,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Blessings%20of%20the%20Torah/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Blessings%20of%20the%20Torah/r/1)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ לַעֲסֹק בְּדִבְרֵי תוֹרָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ לַעֲסֹק בְּדִבְרֵי תוֹרָה:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Who sanctified²⁰ us with His commandments and commanded us to be engrossed in the words of Torah.
@@ -10725,7 +10725,7 @@ These are precepts, the fruits of which man enjoys in this world, [while] the pr
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Morning%20Blessings/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Morning%20Blessings/r/1)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לַשֶּֽׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָֽיְלָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לַשֶּֽׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָֽיְלָה:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Who gave the rooster understanding to distinguish between day and night.
@@ -10930,7 +10930,7 @@ May it be Your will, Adonoy, my God and God of my fathers, to save me today and 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/1)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ זָכְרֵֽנוּ בְּזִכָּרוֹן טוֹב לְפָנֶֽיךָ וּפָקְדֵֽנוּ בִּפְקֻדַּת יְשׁוּעָה וְרַחֲמִים מִשְּׁמֵי שְׁמֵי קֶֽדֶם וּזְכָר לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַהֲבַת הַקַּדְמוֹנִים אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל עֲבָדֶֽיךָ אֶת הַבְּרִית וְאֶת הַחֶֽסֶד וְאֶת הַשְּׁבוּעָה שֶׁנִּשְׁבַּֽעְתָּ לְאַבְרָהָם אָבִֽינוּ בְּהַר הַמֹּרִיָּה וְאֶת הָעֲקֵדָה שֶׁעָקַד אֶת יִצְחָק בְּנוֹ עַל גַּבֵּי הַמִּזְבֵּֽחַ כַּכָּתוּב בְּתוֹרָתֶֽךָ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ זָכְרֵֽנוּ בְּזִכָּרוֹן טוֹב לְפָנֶֽיךָ וּפָקְדֵֽנוּ בִּפְקֻדַּת יְשׁוּעָה וְרַחֲמִים מִשְּׁמֵי שְׁמֵי קֶֽדֶם וּזְכָר לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַהֲבַת הַקַּדְמוֹנִים אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל עֲבָדֶֽיךָ אֶת הַבְּרִית וְאֶת הַחֶֽסֶד וְאֶת הַשְּׁבוּעָה שֶׁנִּשְׁבַּֽעְתָּ לְאַבְרָהָם אָבִֽינוּ בְּהַר הַמֹּרִיָּה וְאֶת הָעֲקֵדָה שֶׁעָקַד אֶת יִצְחָק בְּנוֹ עַל גַּבֵּי הַמִּזְבֵּֽחַ כַּכָּתוּב בְּתוֹרָתֶֽךָ:
 
 
 **Our God** and God of our fathers, remember us favorably before You and be mindful of us for deliverance and compassion from the eternal high heavens. Remember in our behalf, Adonoy, our God: the love of our ancestors, Avraham, Yitzchak, and Yisrael, Your servants; the covenant, the kindness, and the oath which You swore to our father Avraham on Mount Moriah, and the binding of Yitzchak, his son on the altar, as it is written in Your Torah.³⁷
@@ -10944,7 +10944,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/2)
 
 
-**וַיְהִי**אַחַר הַדְּבָרִים הָאֵֽלֶּה וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם וַיֹּֽאמֶר אֵלָיו אַבְרָהָם וַיֹּֽאמֶר הִנֵּֽנִי: וַיֹּֽאמֶר קַח־נָא אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַֽבְתָּ אֶת־יִצְחָק וְלֶךְ־לְךָ אֶל־אֶֽרֶץ הַמֹּרִיָּה וְהַעֲלֵֽהוּ שָׁם לְעֹלָה עַל אַחַד הֶהָרִים אֲשֶׁר אֹמַר אֵלֶֽיךָ: וַיַּשְׁכֵּם אַבְרָהָם בַּבֹּֽקֶר וַיַּחֲבשׁ אֶת־חֲמֹרוֹ וַיִּקַּח אֶת־שְׁנֵי נְעָרָיו אִתּוֹ וְאֵת יִצְחָק בְּנוֹ וַיְבַקַּע עֲצֵי עֹלָה וַיָּֽקָם וַיֵּֽלֶךְ אֶל־הַמָּקוֹם אֲשֶׁר־אָֽמַר־לוֹ הָאֱלֹהִֽים: בַּיּוֹם הַשְּׁלִישִׁי וַיִּשָּׂא אַבְרָהָם אֶת־עֵינָיו וַיַּרְא אֶת־הַמָּקוֹם מֵרָחֹק: וַיֹּֽאמֶר אַבְרָהָם אֶל־נְעָרָיו שְׁבוּ־לָכֶם פֹּה עִם־הַחֲמוֹר וַאֲנִי וְהַנַּֽעַר נֵלְכָה עַד־כֹּה וְנִשְׁתַּחֲוֶה וְנָשֽׁוּבָה אֲלֵיכֶם: וַיִּקַּח אַבְרָהָם אֶת־עֲצֵי הָעֹלָה וַיָּֽשֶׂם עַל־יִצְחָק בְּנוֹ וַיִּקַּח בְּיָדוֹ אֶת־הָאֵשׁ וְאֶת־הַמַּאֲכֶֽלֶת וַיֵּלְכוּ שְׁנֵיהֶם יַחְדָּו: וַיֹּֽאמֶר יִצְחָק אֶל־אַבְרָהָם אָבִיו וַיֹּֽאמֶר אָבִי וַיֹּֽאמֶר הִנֶּֽנִּי בְנִי וַיֹּֽאמֶר הִנֵּה הָאֵשׁ וְהָעֵצִים וְאַיֵּה הַשֶּׂה לְעֹלָֽה: וַיֹּֽאמֶר אַבְרָהָם אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי וַיֵּלְכוּ שְׁנֵיהֶם יַחְדָּו: וַיָּבֹֽאוּ אֶל־הַמָּקוֹם אֲשֶׁר אָֽמַר־לוֹ הָאֱלֹהִים וַיִּֽבֶן שָׁם אַבְרָהָם אֶת־הַמִּזְבֵּֽחַ וַיַּעֲרֹךְ אֶת־הָעֵצִים וַיַּעֲקֹד אֶת־יִצְחָק בְּנוֹ וַיָּֽשֶׂם אֹתוֹ עַל־הַמִּזְבֵּֽחַ מִמַּֽעַל לָעֵצִים: וַיִּשְׁלַח אַבְרָהָם אֶת־יָדוֹ וַיִּקַּח אֶת־הַמַּאֲכֶֽלֶת לִשְׁחֹט אֶת־בְּנוֹ: וַיִּקְרָא אֵלָיו מַלְאַךְ יְהֹוָה מִן־הַשָּׁמַֽיִם וַיֹּֽאמֶר אַבְרָהָם אַבְרָהָם וַיֹּֽאמֶר הִנֵּֽנִי: וַיֹּֽאמֶר אַל־תִּשְׁלַח יָֽדְךָ אֶל־הַנַּֽעַר וְאַל־תַּֽעַשׂ לוֹ מְאוּמָה כִּי עַתָּה יָדַֽעְתִּי כִּי־יְרֵא אֱלֹהִים אַֽתָּה וְלֹא חָשַֽׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְךָ מִמֶּֽנִּי: וַיִּשָּׂא אַבְרָהָם אֶת־עֵינָיו וַיַּרְא וְהִנֵּה־אַֽיִל אַחַר נֶאֱחַז בַּסְּבַךְ בְּקַרְנָיו וַיֵּֽלֶךְ אַבְרָהָם וַיִּקַּח אֶת־הָאַֽיִל וַיַּעֲלֵֽהוּ לְעֹלָה תַּֽחַת בְּנוֹ: וַיִּקְרָא אַבְרָהָם שֵׁם־הַמָּקוֹם הַהוּא יְהֹוָה יִרְאֶה אֲשֶׁר יֵאָמֵר הַיּוֹם בְּהַר יְהֹוָה יֵרָאֶה: וַיִּקְרָא מַלְאַךְ יְהֹוָה אֶל־אַבְרָהָם שֵׁנִית מִן־הַשָּׁמָֽיִם: וַיֹּאמֶר בִּי נִשְׁבַּֽעְתִּי נְאֻם־יְהֹוָה כִּי יַֽעַן אֲשֶׁר עָשִֽׂיתָ אֶת־הַדָּבָר הַזֶּה וְלֹא חָשַֽׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידֶֽךָ: כִּי־בָרֵךְ אֲבָרֶכְךָ וְהַרְבָּה אַרְבֶּה אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַֽיִם וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם וְיִרַשׁ זַרְעֲךָ אֵת שַֽׁעַר אֹיְבָיו: וְהִתְבָּרְכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָֽרֶץ עֵֽקֶב אֲשֶׁר שָׁמַֽעְתָּ בְּקֹלִי: וַיָּֽשָׁב אַבְרָהָם אֶל־נְעָרָיו וַיָּקֻֽמוּ וַיֵּלְכוּ יַחְדָּו אֶל־בְּאֵר שָֽׁבַע וַיֵּֽשֶׁב אַבְרָהָם בִּבְאֵר שָֽׁבַע:
+**וַיְהִי** אַחַר הַדְּבָרִים הָאֵֽלֶּה וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם וַיֹּֽאמֶר אֵלָיו אַבְרָהָם וַיֹּֽאמֶר הִנֵּֽנִי: וַיֹּֽאמֶר קַח־נָא אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַֽבְתָּ אֶת־יִצְחָק וְלֶךְ־לְךָ אֶל־אֶֽרֶץ הַמֹּרִיָּה וְהַעֲלֵֽהוּ שָׁם לְעֹלָה עַל אַחַד הֶהָרִים אֲשֶׁר אֹמַר אֵלֶֽיךָ: וַיַּשְׁכֵּם אַבְרָהָם בַּבֹּֽקֶר וַיַּחֲבשׁ אֶת־חֲמֹרוֹ וַיִּקַּח אֶת־שְׁנֵי נְעָרָיו אִתּוֹ וְאֵת יִצְחָק בְּנוֹ וַיְבַקַּע עֲצֵי עֹלָה וַיָּֽקָם וַיֵּֽלֶךְ אֶל־הַמָּקוֹם אֲשֶׁר־אָֽמַר־לוֹ הָאֱלֹהִֽים: בַּיּוֹם הַשְּׁלִישִׁי וַיִּשָּׂא אַבְרָהָם אֶת־עֵינָיו וַיַּרְא אֶת־הַמָּקוֹם מֵרָחֹק: וַיֹּֽאמֶר אַבְרָהָם אֶל־נְעָרָיו שְׁבוּ־לָכֶם פֹּה עִם־הַחֲמוֹר וַאֲנִי וְהַנַּֽעַר נֵלְכָה עַד־כֹּה וְנִשְׁתַּחֲוֶה וְנָשֽׁוּבָה אֲלֵיכֶם: וַיִּקַּח אַבְרָהָם אֶת־עֲצֵי הָעֹלָה וַיָּֽשֶׂם עַל־יִצְחָק בְּנוֹ וַיִּקַּח בְּיָדוֹ אֶת־הָאֵשׁ וְאֶת־הַמַּאֲכֶֽלֶת וַיֵּלְכוּ שְׁנֵיהֶם יַחְדָּו: וַיֹּֽאמֶר יִצְחָק אֶל־אַבְרָהָם אָבִיו וַיֹּֽאמֶר אָבִי וַיֹּֽאמֶר הִנֶּֽנִּי בְנִי וַיֹּֽאמֶר הִנֵּה הָאֵשׁ וְהָעֵצִים וְאַיֵּה הַשֶּׂה לְעֹלָֽה: וַיֹּֽאמֶר אַבְרָהָם אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי וַיֵּלְכוּ שְׁנֵיהֶם יַחְדָּו: וַיָּבֹֽאוּ אֶל־הַמָּקוֹם אֲשֶׁר אָֽמַר־לוֹ הָאֱלֹהִים וַיִּֽבֶן שָׁם אַבְרָהָם אֶת־הַמִּזְבֵּֽחַ וַיַּעֲרֹךְ אֶת־הָעֵצִים וַיַּעֲקֹד אֶת־יִצְחָק בְּנוֹ וַיָּֽשֶׂם אֹתוֹ עַל־הַמִּזְבֵּֽחַ מִמַּֽעַל לָעֵצִים: וַיִּשְׁלַח אַבְרָהָם אֶת־יָדוֹ וַיִּקַּח אֶת־הַמַּאֲכֶֽלֶת לִשְׁחֹט אֶת־בְּנוֹ: וַיִּקְרָא אֵלָיו מַלְאַךְ יְהֹוָה מִן־הַשָּׁמַֽיִם וַיֹּֽאמֶר אַבְרָהָם אַבְרָהָם וַיֹּֽאמֶר הִנֵּֽנִי: וַיֹּֽאמֶר אַל־תִּשְׁלַח יָֽדְךָ אֶל־הַנַּֽעַר וְאַל־תַּֽעַשׂ לוֹ מְאוּמָה כִּי עַתָּה יָדַֽעְתִּי כִּי־יְרֵא אֱלֹהִים אַֽתָּה וְלֹא חָשַֽׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְךָ מִמֶּֽנִּי: וַיִּשָּׂא אַבְרָהָם אֶת־עֵינָיו וַיַּרְא וְהִנֵּה־אַֽיִל אַחַר נֶאֱחַז בַּסְּבַךְ בְּקַרְנָיו וַיֵּֽלֶךְ אַבְרָהָם וַיִּקַּח אֶת־הָאַֽיִל וַיַּעֲלֵֽהוּ לְעֹלָה תַּֽחַת בְּנוֹ: וַיִּקְרָא אַבְרָהָם שֵׁם־הַמָּקוֹם הַהוּא יְהֹוָה יִרְאֶה אֲשֶׁר יֵאָמֵר הַיּוֹם בְּהַר יְהֹוָה יֵרָאֶה: וַיִּקְרָא מַלְאַךְ יְהֹוָה אֶל־אַבְרָהָם שֵׁנִית מִן־הַשָּׁמָֽיִם: וַיֹּאמֶר בִּי נִשְׁבַּֽעְתִּי נְאֻם־יְהֹוָה כִּי יַֽעַן אֲשֶׁר עָשִֽׂיתָ אֶת־הַדָּבָר הַזֶּה וְלֹא חָשַֽׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידֶֽךָ: כִּי־בָרֵךְ אֲבָרֶכְךָ וְהַרְבָּה אַרְבֶּה אֶת־זַרְעֲךָ כְּכוֹכְבֵי הַשָּׁמַֽיִם וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם וְיִרַשׁ זַרְעֲךָ אֵת שַֽׁעַר אֹיְבָיו: וְהִתְבָּרְכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָֽרֶץ עֵֽקֶב אֲשֶׁר שָׁמַֽעְתָּ בְּקֹלִי: וַיָּֽשָׁב אַבְרָהָם אֶל־נְעָרָיו וַיָּקֻֽמוּ וַיֵּלְכוּ יַחְדָּו אֶל־בְּאֵר שָֽׁבַע וַיֵּֽשֶׁב אַבְרָהָם בִּבְאֵר שָֽׁבַע:
 
 
 **After** these events,³⁸ God tested Avraham and said to him, “Avraham!” and he [Avraham] said, “Here I am.” He said, “Please, take your son, your only one,³⁹ whom you love—Yitzchak— and go to the land of Moriah, and bring him up as a burnt-offering on one of the mountains which I will designate to you. Avraham awoke early in the morning, saddled his donkey, and took his two attendants⁴⁰ with him, and also his son Yitzchak. He split the wood of the burnt-offering, and rose up, and went to the place that God had designated to him. On the third day, Avraham lifted his eyes and saw the place from afar. Avraham said to his attendants, “You stay here with the donkey, and I and the boy will go to that place. We will prostrate ourselves [in worship] and return⁴¹ to you.” And Avraham took the wood of the burnt-offering and placed it on his son Yitzchak. In his hand he took the fire and the knife,⁴² and they both went together. Yitzchak spoke to Avraham his father and said, “Father,” and he said, “Here I am my son.” He said, “Here are the fire and the wood, but where is the lamb for the burnt-offering?” Avraham said, “God Himself will show the lamb for a burnt offering, my son.” And the two of them went together.⁴³ They came to the place that God had designated to him, and Avraham built the⁴⁴ altar there, and arranged the wood, and bound his son Yitzchak, and placed him on the altar, on top of the wood. Avraham reached out his hand and took the knife to slaughter his son. An angel of Adonoy called to him from heaven and said, “Avraham! Avraham!” and he said, “Here I am.” He [God] said, “Do not harm the boy, nor do anything to him; for now I know that you are one who fears God and have not withheld your son, your only one, from Me.” Avraham raised his eyes and beheld a ram⁴⁵ after it had been caught in the thicket by its horns; and Avraham went and took the ram, and brought it up as a burnt-offering instead of his son. Avraham called the name of that place, “Adonoy will see”;⁴⁶ as it is said [to] this day “On Adonoy's mountain, He will be seen.” An angel of Adonoy called to Avraham a second time from heaven, and said, “‘I have sworn by Myself,' declares Adonoy, ‘that because you performed this deed, and did not withhold your only son, I will greatly bless you and make your descendants as numerous⁴⁷ as the stars of the sky and like the sand on the seashore, and your descendants will inherit the gate of their enemies. Through your children, will be blessed all the nations of the world, because you heeded My voice.'” Avraham returned to his attendants, and they rose and went together to Beer Sheva, and Avraham dwelt in Beer Sheva.
@@ -10982,7 +10982,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/4)
 
 
-**לְעוֹלָם**יְהֵא אָדָם יְרֵא שָׁמַֽיִם בַּסֵּֽתֶר וּבַגָּלוּי וּמוֹדֶה עַל הָאֱמֶת וְדוֹבֵר אֱמֶת בִּלְבָבוֹ וְיַשְׁכֵּם וְיֹאמַר: רִבּוֹן כָּל הָעוֹלָמִים לֹא עַל צִדְקוֹתֵֽינוּ אֲנַֽחְנוּ מַפִּילִים תַּחֲנוּנֵֽינוּ לְפָנֶֽיךָ כִּי עַל רַחֲמֶֽיךָ הָרַבִּים, מָה אָֽנוּ מֶה חַיֵּֽינוּ מֶה חַסְדֵּֽנוּ, מַה צִּדְקוֹתֵֽינוּ, מַה יְּשׁוּעָתֵֽנוּ, מַה כֹּחֵֽנוּ מַה גְּבוּרָתֵֽנוּ, מַה נֹּאמַר לְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ הֲלֹא כָּל הַגִּבּוֹרִים כְּאַֽיִן לְפָנֶֽיךָ וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ וַחֲכָמִים כִּבְלִי מַדָּע וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל כִּי רוֹב מַעֲשֵׂיהֶם תֹּֽהוּ וִימֵי חַיֵּיהֶם הֶֽבֶל לְפָנֶֽיךָ, וּמוֹתַר הָאָדָם מִן הַבְּהֵמָה אָֽיִן כִּי הַכֹּל הָֽבֶל:
+**לְעוֹלָם** יְהֵא אָדָם יְרֵא שָׁמַֽיִם בַּסֵּֽתֶר וּבַגָּלוּי וּמוֹדֶה עַל הָאֱמֶת וְדוֹבֵר אֱמֶת בִּלְבָבוֹ וְיַשְׁכֵּם וְיֹאמַר: רִבּוֹן כָּל הָעוֹלָמִים לֹא עַל צִדְקוֹתֵֽינוּ אֲנַֽחְנוּ מַפִּילִים תַּחֲנוּנֵֽינוּ לְפָנֶֽיךָ כִּי עַל רַחֲמֶֽיךָ הָרַבִּים, מָה אָֽנוּ מֶה חַיֵּֽינוּ מֶה חַסְדֵּֽנוּ, מַה צִּדְקוֹתֵֽינוּ, מַה יְּשׁוּעָתֵֽנוּ, מַה כֹּחֵֽנוּ מַה גְּבוּרָתֵֽנוּ, מַה נֹּאמַר לְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ הֲלֹא כָּל הַגִּבּוֹרִים כְּאַֽיִן לְפָנֶֽיךָ וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ וַחֲכָמִים כִּבְלִי מַדָּע וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל כִּי רוֹב מַעֲשֵׂיהֶם תֹּֽהוּ וִימֵי חַיֵּיהֶם הֶֽבֶל לְפָנֶֽיךָ, וּמוֹתַר הָאָדָם מִן הַבְּהֵמָה אָֽיִן כִּי הַכֹּל הָֽבֶל:
 
 
 **A person** should always be in fear of God, privately as well as openly,⁵⁰ [he should] admit the truth,⁵¹ and speak truth in his heart,⁵² and rise early and proclaim: Master of all the worlds! Not on account of our righteousness do we offer our supplications before You, but on account of Your abundant mercy. What are we? What is our life? What are our acts of kindness? What is our righteousness? What is our deliverance?⁵³ What is our strength? What is our might? What can we say before You, Adonoy, our God and God of our fathers? Are not all the mighty men as nothing before You? Famous men as though they had never been? The wise as if they were without knowledge? And men of understanding, as if they were devoid of intelligence? For most of their actions are a waste,⁵⁴ and the days of their life are trivial⁵⁵ in Your presence. The superiority of man over the beast is nil, for all is futile.
@@ -11017,7 +11017,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/6](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/6)
 
 
-**לְפִיכָךְ**אֲנַֽחְנוּ חַיָּבִים לְהוֹדוֹת לְךָ וּלְשַׁבֵּחֲךָ וּלְפָאֶרְךָ וּלְבָרֵךְ וּלְקַדֵּשׁ וְלִתֵּן שֶֽׁבַח וְהוֹדָיָה לִשְׁמֶֽךָ: אַשְׁרֵֽינוּ מַה טּוֹב חֶלְקֵֽנוּ וּמַה נָּעִים גּוֹרָלֵֽנוּ וּמַה יָּפָה יְרֻשָּׁתֵֽנוּ: **חזן: אַשְׁרֵֽינוּ** שֶׁאֲנַֽחְנוּ מַשְׁכִּימִים וּמַעֲרִיבִים עֶֽרֶב וָבֹֽקֶר וְאוֹמְרִים פַּעֲמַֽיִם בְּכָל יוֹם:
+**לְפִיכָךְ** אֲנַֽחְנוּ חַיָּבִים לְהוֹדוֹת לְךָ וּלְשַׁבֵּחֲךָ וּלְפָאֶרְךָ וּלְבָרֵךְ וּלְקַדֵּשׁ וְלִתֵּן שֶֽׁבַח וְהוֹדָיָה לִשְׁמֶֽךָ: אַשְׁרֵֽינוּ מַה טּוֹב חֶלְקֵֽנוּ וּמַה נָּעִים גּוֹרָלֵֽנוּ וּמַה יָּפָה יְרֻשָּׁתֵֽנוּ: **חזן: אַשְׁרֵֽינוּ** שֶׁאֲנַֽחְנוּ מַשְׁכִּימִים וּמַעֲרִיבִים עֶֽרֶב וָבֹֽקֶר וְאוֹמְרִים פַּעֲמַֽיִם בְּכָל יוֹם:
 
 
 **Therefore,** we are obligated to thank You, to praise You, and to glorify You; to bless, to sanctify, and to offer praise and thanks to Your Name. We are fortunate! How good is our portion! How pleasant is our destiny! How beautiful is our heritage! We are fortunate that we rise early and stay late evening and morning, and say twice each day:
@@ -11061,7 +11061,7 @@ You existed before the world was created. You exist [in the same way] now that t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/11](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Akeidah%20%28The%20Binding%20of%20Yitzchak%29/r/11)
 
 
-**אַתָּה הוּא**יְהֹוָה אֱלֹהֵֽינוּ בַּשָּׁמַֽיִם וּבָאָֽרֶץ וּבִשְׁמֵי הַשָּׁמַֽיִם הָעֶלְיוֹנִים, אֱמֶת אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶֽיךָ אֵין אֱלֹהִים: קַבֵּץ קֹוֶֽיךָ מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ, יַכִּֽירוּ וְיֵדְעוּ כָּל בָּאֵי עוֹלָם כִּי אַתָּה הוּא הָאֱלֹהִים לְבַדְּךָ לְכֹל מַמְלְכוֹת הָאָֽרֶץ. אַתָּה עָשִֽׂיתָ אֶת הַשָּׁמַֽיִם וְאֶת הָאָֽרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וּמִי בְּכָל מַעֲשֵׂה יָדֶֽיךָ בָּעֶלְיוֹנִים אוֹ בַתַּחְתּוֹנִים שֶׁיֹּאמַר לְךָ מַה תַּעֲשֶׂה. אָבִינוּ שֶׁבַּשָּׁמַֽיִם עֲשֵׂה עִמָּֽנוּ חֶֽסֶד בַּעֲבוּר שִׁמְךָ הַגָּדוֹל שֶׁנִּקְרָא עָלֵֽינוּ וְקַיֶּם־לָֽנוּ יְהֹוָה אֶלֹהֵֽינוּ מַה שֶּׁכָּתוּב, בָּעֵת הַהִיא אָבִיא אֶתְכֶם וּבָעֵת קַבְּצִי אֶתְכֶם כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָֽרֶץ בְּשׁוּבִי אֶת־שְׁבוּתֵיכֶם לְעֵינֵיכֶם אָמַר יְהֹוָה:
+**אַתָּה הוּא** יְהֹוָה אֱלֹהֵֽינוּ בַּשָּׁמַֽיִם וּבָאָֽרֶץ וּבִשְׁמֵי הַשָּׁמַֽיִם הָעֶלְיוֹנִים, אֱמֶת אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶֽיךָ אֵין אֱלֹהִים: קַבֵּץ קֹוֶֽיךָ מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ, יַכִּֽירוּ וְיֵדְעוּ כָּל בָּאֵי עוֹלָם כִּי אַתָּה הוּא הָאֱלֹהִים לְבַדְּךָ לְכֹל מַמְלְכוֹת הָאָֽרֶץ. אַתָּה עָשִֽׂיתָ אֶת הַשָּׁמַֽיִם וְאֶת הָאָֽרֶץ אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם וּמִי בְּכָל מַעֲשֵׂה יָדֶֽיךָ בָּעֶלְיוֹנִים אוֹ בַתַּחְתּוֹנִים שֶׁיֹּאמַר לְךָ מַה תַּעֲשֶׂה. אָבִינוּ שֶׁבַּשָּׁמַֽיִם עֲשֵׂה עִמָּֽנוּ חֶֽסֶד בַּעֲבוּר שִׁמְךָ הַגָּדוֹל שֶׁנִּקְרָא עָלֵֽינוּ וְקַיֶּם־לָֽנוּ יְהֹוָה אֶלֹהֵֽינוּ מַה שֶּׁכָּתוּב, בָּעֵת הַהִיא אָבִיא אֶתְכֶם וּבָעֵת קַבְּצִי אֶתְכֶם כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָֽרֶץ בְּשׁוּבִי אֶת־שְׁבוּתֵיכֶם לְעֵינֵיכֶם אָמַר יְהֹוָה:
 
 
 **You are** Adonoy, our God, in heaven and on earth, and in the highest heavens. In truth, You are First,⁵⁹ and You are Last.⁶⁰ And besides You there is no God. Gather those who hope in You from the four corners of the earth. Let all mankind recognize and know that You alone are the God⁶¹ over all the kingdoms of the earth. You made the heavens, the earth, the sea, and all that is in them. Who is there among all Your handiwork, among the heavenly or earthly creatures, that can say to You, “What are You doing?” Our father in Heaven, deal kindly with us for the sake of Your great Name which is called upon us⁶² and fulfill for us, Adonoy, our God that which is written: “‘At that time, I will bring you in and at that time, I will gather you: for I will make you renowned and praised among all the peoples of the earth, when I bring back your captivity before your eyes,' said Adonoy.”⁶³
@@ -11082,7 +11082,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/4)
 
 
-**וַיְדַבֵּר**יְהֹוָה אֶל־משֶׁה לֵּאמֹר: וְעָשִֽׂיתָ כִּיּוֹר נְחֽשֶׁת וְכַנּוֹ נְחֽשֶׁת לְרָחְצָה וְנָתַתָּ אֹתוֹ בֵּין־אֹֽהֶל מוֹעֵד וּבֵין הַמִּזְבֵּֽחַ וְנָתַתָּ שָֽׁמָּה מָֽיִם: וְרָחֲצוּ אַהֲרֹן וּבָנָיו מִמֶּֽנּוּ אֶת־יְדֵיהֶם וְאֶת־רַגְלֵיהֶם: בְּבֹאָם אֶל־אֹֽהֶל מוֹעֵד יִרְחֲצוּ־מַֽיִם וְלֹא יָמֻֽתוּ אוֹ בְגִשְׁתָּם אֶל־הַמִּזְבֵּֽחַ לְשָׁרֵת לְהַקְטִיר אִשֶּׁה לַיהוָֹה: וְרָחֲצוּ יְדֵיהֶם וְרַגְלֵיהֶם וְלֹא יָמֻֽתוּ וְהָיְתָה לָהֶם חָק־עוֹלָם לוֹ וּלְזַרְעוֹ לְדֹרֹתָם:
+**וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר: וְעָשִֽׂיתָ כִּיּוֹר נְחֽשֶׁת וְכַנּוֹ נְחֽשֶׁת לְרָחְצָה וְנָתַתָּ אֹתוֹ בֵּין־אֹֽהֶל מוֹעֵד וּבֵין הַמִּזְבֵּֽחַ וְנָתַתָּ שָֽׁמָּה מָֽיִם: וְרָחֲצוּ אַהֲרֹן וּבָנָיו מִמֶּֽנּוּ אֶת־יְדֵיהֶם וְאֶת־רַגְלֵיהֶם: בְּבֹאָם אֶל־אֹֽהֶל מוֹעֵד יִרְחֲצוּ־מַֽיִם וְלֹא יָמֻֽתוּ אוֹ בְגִשְׁתָּם אֶל־הַמִּזְבֵּֽחַ לְשָׁרֵת לְהַקְטִיר אִשֶּׁה לַיהוָֹה: וְרָחֲצוּ יְדֵיהֶם וְרַגְלֵיהֶם וְלֹא יָמֻֽתוּ וְהָיְתָה לָהֶם חָק־עוֹלָם לוֹ וּלְזַרְעוֹ לְדֹרֹתָם:
 
 
 **And** Adonoy spoke to Moshe to say: Make a copper laver and a copper base, for washing; and place it between the Tent of Meeting and the Altar, and put water in it. Aharon and his sons will wash from it, their hands and their feet.⁶⁴ Upon entering the Tent of Meeting they will wash with water that they not die, or whenever they approach the Altar to serve, to burn a fire-offering to Adonoy. They will wash their hands and feet that they not die; and this is for them a perpetual statute for him [Aharon], and his descendants for all their generations.
@@ -11096,7 +11096,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korbanos%20%28Sacrificial%20Offerings%29/r/7)
 
 
-**וַיְדַבֵּר**יְהֹוָה אֶל־משֶׁה לֵּאמֹר: צַו אֶת־אַהֲרֹן וְאֶת־בָּנָיו לֵאמֹר זֹאת תּוֹרַת הָעֹלָה הִוא הָעֹלָה עַל מוֹקְדָה עַל־הַמִּזְבֵּֽחַ כָּל־הַלַּֽיְלָה עַד־הַבֹּֽקֶר וְאֵשׁ הַמִּזְבֵּֽחַ תּוּקַד בּוֹ: וְלָבַשׁ הַכֹּהֵן מִדּוֹ בַד וּמִכְנְסֵי־בַד יִלְבַּשׁ עַל־בְּשָׂרוֹ וְהֵרִים אֶת־הַדֶּֽשֶׁן אֲשֶׁר תֹּאכַל הָאֵשׁ אֶת הָעֹלָה עַל־הַמִּזְבֵּֽחַ וְשָׂמוֹ אֵֽצֶל הַמִּזְבֵּֽחַ: וּפָשַׁט אֶת־בְּגָדָיו וְלָבַשׁ בְּגָדִים אֲחֵרִים וְהוֹצִיא אֶת־הַדֶּֽשֶׁן אֶל־מִחוּץ לַמַּחֲנֶה אֶל־מָקוֹם טָהוֹר: וְהָאֵשׁ עַל־הַמִּזְבֵּֽחַ תּֽוּקַד־בּוֹ לֹא תִכְבֶּה וּבִעֵר עָלֶֽיהָ הַכֹּהֵן עֵצִים בַּבֹּֽקֶר בַּבֹּֽקֶר וְעָרַךְ עָלֶֽיהָ הָעֹלָה וְהִקְטִיר עָלֶֽיהָ חֶלְבֵי הַשְּׁלָמִים: אֵשׁ תָּמִיד תּוּקַד עַל־הַמִּזְבֵּֽחַ לֹא תִכְבֶּה:
+**וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר: צַו אֶת־אַהֲרֹן וְאֶת־בָּנָיו לֵאמֹר זֹאת תּוֹרַת הָעֹלָה הִוא הָעֹלָה עַל מוֹקְדָה עַל־הַמִּזְבֵּֽחַ כָּל־הַלַּֽיְלָה עַד־הַבֹּֽקֶר וְאֵשׁ הַמִּזְבֵּֽחַ תּוּקַד בּוֹ: וְלָבַשׁ הַכֹּהֵן מִדּוֹ בַד וּמִכְנְסֵי־בַד יִלְבַּשׁ עַל־בְּשָׂרוֹ וְהֵרִים אֶת־הַדֶּֽשֶׁן אֲשֶׁר תֹּאכַל הָאֵשׁ אֶת הָעֹלָה עַל־הַמִּזְבֵּֽחַ וְשָׂמוֹ אֵֽצֶל הַמִּזְבֵּֽחַ: וּפָשַׁט אֶת־בְּגָדָיו וְלָבַשׁ בְּגָדִים אֲחֵרִים וְהוֹצִיא אֶת־הַדֶּֽשֶׁן אֶל־מִחוּץ לַמַּחֲנֶה אֶל־מָקוֹם טָהוֹר: וְהָאֵשׁ עַל־הַמִּזְבֵּֽחַ תּֽוּקַד־בּוֹ לֹא תִכְבֶּה וּבִעֵר עָלֶֽיהָ הַכֹּהֵן עֵצִים בַּבֹּֽקֶר בַּבֹּֽקֶר וְעָרַךְ עָלֶֽיהָ הָעֹלָה וְהִקְטִיר עָלֶֽיהָ חֶלְבֵי הַשְּׁלָמִים: אֵשׁ תָּמִיד תּוּקַד עַל־הַמִּזְבֵּֽחַ לֹא תִכְבֶּה:
 
 
 And Adonoy spoke to Moshe to say: Command Aharon and his sons to say, this is the law of the burnt-offering. This is the burnt-offering [which must remain] on its pyre, upon the Altar all night, until morning, and the fire of the Altar will be kept burning on it. The Kohein will don his linen garment, and linen breeches upon his flesh, and he will remove the ashes when the fire consumes the burnt-offering on the Altar; and he will place it beside the Altar. He will remove his garments and don other garments, and carry the ashes outside the camp to an undefiled place. The fire upon the altar will be kept burning, it may not be extinguished. And the Kohein will burn wood on it every morning, and arrange on it the burnt-offering, and burn on it the fats of the peace-offerings. A constant fire will be kept burning on the Altar, it may not be extinguished.
@@ -11110,7 +11110,7 @@ And Adonoy spoke to Moshe to say: Command Aharon and his sons to say, this is th
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/2)
 
 
-**יְהִי רָצוֹן**מִלְּפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתְּרַחֵם עָלֵֽינוּ וְתִמְחָל לָֽנוּ עַל כָּל חַטֹּאתֵֽינוּ וּתְכַפֶּר לָֽנוּ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ וְתִסְלַח לָֽנוּ עַל־כָּל פְּשָׁעֵֽינוּ וְשֶׁתִּבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵֽינוּ וְנַקְרִיב לְפָנֶֽיךָ קָרְבַּן הַתָּמִיד שֶׁיְּכַפֵּר בַּעֲדֵֽנוּ כְּמוֹ שֶׁכָּתַֽבְתָּ עָלֵֽינוּ בְּתוֹרָתֶֽךָ, עַל יְדֵי משֶׁה עַבְדֶּֽךָ, מִפִּי כְבוֹדֶֽךָ כָּאָמוּר:
+**יְהִי רָצוֹן** מִלְּפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתְּרַחֵם עָלֵֽינוּ וְתִמְחָל לָֽנוּ עַל כָּל חַטֹּאתֵֽינוּ וּתְכַפֶּר לָֽנוּ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ וְתִסְלַח לָֽנוּ עַל־כָּל פְּשָׁעֵֽינוּ וְשֶׁתִּבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵֽינוּ וְנַקְרִיב לְפָנֶֽיךָ קָרְבַּן הַתָּמִיד שֶׁיְּכַפֵּר בַּעֲדֵֽנוּ כְּמוֹ שֶׁכָּתַֽבְתָּ עָלֵֽינוּ בְּתוֹרָתֶֽךָ, עַל יְדֵי משֶׁה עַבְדֶּֽךָ, מִפִּי כְבוֹדֶֽךָ כָּאָמוּר:
 
 
 May it be Your will, Adonoy, our God and God of our fathers, to have compassion on us, to forgive us all our sins, [done unknowingly], to atone all our iniquities, [done knowingly], to pardon all our [malicious] transgressions, and may You build the Holy Temple quickly, in our days, that we may offer, before You, the daily burnt-offering to atone for us, as You wrote for us in Your Torah by the hand of Moshe, Your servant, from the mouth of Your Reverence, as it is said:
@@ -11121,7 +11121,7 @@ May it be Your will, Adonoy, our God and God of our fathers, to have compassion 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/4)
 
 
-**וַיְדַבֵּר**יְהֹוָה אֶל־משֶׁה לֵּאמֹר: צַו אֶת־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם אֶת־קָרְבָּנִי לַחְמִי לְאִשַּׁי רֵֽיחַ נִיחֹחִי תִּשְׁמְרוּ לְהַקְרִיב לִי בְּמוֹעֲדוֹ: וְאָמַרְתָּ לָהֶם זֶה הָאִשֶּׁה אֲשֶׁר תַּקְרִֽיבוּ לַיהוָֹה כְּבָשִׂים בְּנֵי־שָׁנָה תְמִימִם שְׁנַֽיִם לַיּוֹם עֹלָה תָמִיד: אֶת־הַכֶּֽבֶשׂ אֶחָד תַּעֲשֶׂה בַבֹּֽקֶר וְאֵת הַכֶּֽבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּֽיִם: וַֽעֲשִׂירִית הָאֵיפָה סֹֽלֶת לְמִנְחָה בְּלוּלָה בְּשֶֽׁמֶן כָּתִית רְבִיעִת הַהִין: עֹלַת תָּמִיד הָעֲשֻׂיָה בְּהַר סִינַי לְרֵֽיחַ נִיחֹֽחַ אִשֶּׁה לַיהוָֹה: וְנִסְכּוֹ רְבִיעִת הַהִין לַכֶּֽבֶשׂ הָאֶחָד בַּקֹּֽדֶשׁ הַסֵּךְ נֶֽסֶךְ שֵׁכָר לַיהוָֹה: וְאֵת הַכֶּֽבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּֽיִם כְּמִנְחַת הַבֹּֽקֶר וּכְנִסְכּוֹ תַּעֲשֶׂה אִשֵּׁה רֵֽיחַ נִיחֹֽחַ לַיהוָֹה:
+**וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר: צַו אֶת־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם אֶת־קָרְבָּנִי לַחְמִי לְאִשַּׁי רֵֽיחַ נִיחֹחִי תִּשְׁמְרוּ לְהַקְרִיב לִי בְּמוֹעֲדוֹ: וְאָמַרְתָּ לָהֶם זֶה הָאִשֶּׁה אֲשֶׁר תַּקְרִֽיבוּ לַיהוָֹה כְּבָשִׂים בְּנֵי־שָׁנָה תְמִימִם שְׁנַֽיִם לַיּוֹם עֹלָה תָמִיד: אֶת־הַכֶּֽבֶשׂ אֶחָד תַּעֲשֶׂה בַבֹּֽקֶר וְאֵת הַכֶּֽבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּֽיִם: וַֽעֲשִׂירִית הָאֵיפָה סֹֽלֶת לְמִנְחָה בְּלוּלָה בְּשֶֽׁמֶן כָּתִית רְבִיעִת הַהִין: עֹלַת תָּמִיד הָעֲשֻׂיָה בְּהַר סִינַי לְרֵֽיחַ נִיחֹֽחַ אִשֶּׁה לַיהוָֹה: וְנִסְכּוֹ רְבִיעִת הַהִין לַכֶּֽבֶשׂ הָאֶחָד בַּקֹּֽדֶשׁ הַסֵּךְ נֶֽסֶךְ שֵׁכָר לַיהוָֹה: וְאֵת הַכֶּֽבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּֽיִם כְּמִנְחַת הַבֹּֽקֶר וּכְנִסְכּוֹ תַּעֲשֶׂה אִשֵּׁה רֵֽיחַ נִיחֹֽחַ לַיהוָֹה:
 
 
 And Adonoy spoke to Moshe to say: Command the Children of Yisrael,⁶⁵ and say to them: My offering, My food, to be consumed by My fires, a pleasing aroma to Me, You shall be diligent to bring unto Me, at its fixed time. And you will say to them: “This is the fire-offering that you will bring unto Adonoy: [male] lambs, in their first year, without blemish, two [of them] each day, as a constant burnt-offering. Offer one lamb in the morning, and the second lamb, offer in the afternoon. And a tenth of an ephah⁶⁶ of fine flour as a meal-offering, mixed with oil of crushed [olives] measuring one-fourth of a hin.⁶⁷ [This is] a constant burnt-offering as offered at Mount Sinai for a pleasing aroma, a fire-offering to Adonoy. And its libation will be a fourth of a hin for the one lamb; in the Holy⁶⁸ [Sanctuary] you will pour out a drink-offering of strong wine to Adonoy. And the second lamb you will offer in the afternoon; as the meal-offering of the morning [together] with its libation, you shall offer a fire-offering of pleasing aroma to Adonoy.
@@ -11149,7 +11149,7 @@ And he will slaughter it on the north side of the Altar, before Adonoy; and Ahar
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Korban%20Tamid%20%28Daily%20Offering%29/r/7)
 
 
-**יְהִי רָצוֹן**מִלְּפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתְּהֵא אֲמִירָה זוּ, חֲשׁוּבָה וּמְקֻבֶּֽלֶת, וּמְרֻצָּה לְפָנֶֽיךָ, כְּאִלּוּ הִקְרַֽבְנוּ קָרְבַּן הַתָּמִיד בְּמוֹעֲדוֹ, וּבִמְקוֹמוֹ וּכְהִלְכָתוֹ:
+**יְהִי רָצוֹן** מִלְּפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתְּהֵא אֲמִירָה זוּ, חֲשׁוּבָה וּמְקֻבֶּֽלֶת, וּמְרֻצָּה לְפָנֶֽיךָ, כְּאִלּוּ הִקְרַֽבְנוּ קָרְבַּן הַתָּמִיד בְּמוֹעֲדוֹ, וּבִמְקוֹמוֹ וּכְהִלְכָתוֹ:
 
 
 **May** it be Your will, Adonoy, our God and God of our fathers, that this recitation be important, acceptable and desirable before You, as if we sacrificed the daily burnt-offering at its proper time, in its proper place and according to its laws.
@@ -11163,7 +11163,7 @@ And he will slaughter it on the north side of the Altar, before Adonoy; and Ahar
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/1)
 
 
-**אַתָּה הוּא**יְהֹוָה אֱלֹהֵֽינוּ שֶׁהִקְטִֽירוּ אֲבוֹתֵֽינוּ לְפָנֶֽיךָ אֶת קְטֹֽרֶת הַסַּמִּים בִּזְמַן שֶׁבֵּית הַמִּקְדָּשׁ הָיָה קַיָּם כַּאֲשֶׁר צִוִּֽיתָ אוֹתָם עַל יְדֵי משֶׁה נְבִיאֶֽךָ כַּכָּתוּב בְּתוֹרָתֶֽךָ:
+**אַתָּה הוּא** יְהֹוָה אֱלֹהֵֽינוּ שֶׁהִקְטִֽירוּ אֲבוֹתֵֽינוּ לְפָנֶֽיךָ אֶת קְטֹֽרֶת הַסַּמִּים בִּזְמַן שֶׁבֵּית הַמִּקְדָּשׁ הָיָה קַיָּם כַּאֲשֶׁר צִוִּֽיתָ אוֹתָם עַל יְדֵי משֶׁה נְבִיאֶֽךָ כַּכָּתוּב בְּתוֹרָתֶֽךָ:
 
 
 **You are** Adonoy, our God, before Whom our fathers burned the incense of spices when the Holy Temple was standing, as You commanded them by the hand of Moshe Your prophet, as it is written in Your Torah:
@@ -11174,7 +11174,7 @@ And he will slaughter it on the north side of the Altar, before Adonoy; and Ahar
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/3)
 
 
-**וַיֹּֽאמֶר**יְהֹוָה אֶל־משֶׁה קַח־לְךָ סַמִּים נָטָף וּשְׁחֵֽלֶת וְחֶלְבְּנָה סַמִּים וּלְבֹנָה זַכָּה בַּד בְּבַד יִהְיֶה: וְעָשִֽׂיתָ אֹתָהּ קְטֹֽרֶת רֹֽקַח מַעֲשֵׂה רוֹקֵֽחַ מְמֻלָּח טָהוֹר קֹֽדֶשׁ: וְשָׁחַקְתָּ מִמֶּֽנָּה הָדֵק וְנָתַתָּה מִמֶּֽנָּה לִפְנֵי הָעֵדֻת בְּאֹֽהֶל מוֹעֵד אֲשֶׁר אִוָּעֵד לְךָ שָֽׁמָּה קֹֽדֶשׁ קָדָשִׁים תִּהְיֶה לָכֶם:
+**וַיֹּֽאמֶר** יְהֹוָה אֶל־משֶׁה קַח־לְךָ סַמִּים נָטָף וּשְׁחֵֽלֶת וְחֶלְבְּנָה סַמִּים וּלְבֹנָה זַכָּה בַּד בְּבַד יִהְיֶה: וְעָשִֽׂיתָ אֹתָהּ קְטֹֽרֶת רֹֽקַח מַעֲשֵׂה רוֹקֵֽחַ מְמֻלָּח טָהוֹר קֹֽדֶשׁ: וְשָׁחַקְתָּ מִמֶּֽנָּה הָדֵק וְנָתַתָּה מִמֶּֽנָּה לִפְנֵי הָעֵדֻת בְּאֹֽהֶל מוֹעֵד אֲשֶׁר אִוָּעֵד לְךָ שָֽׁמָּה קֹֽדֶשׁ קָדָשִׁים תִּהְיֶה לָכֶם:
 
 
 **And** Adonoy said to Moshe, “Take for yourself spices— stacte, onycha, and galbanum—⁶⁹ spices, and pure frankincense, [they] shall be in equal weights. You will make it into incense, a compound mixed by a compounder, salted,⁷⁰ undefiled, and holy. You will pulverize some of it very fine, and place it before the [Ark of] Testimony⁷¹ in the Tent of Meeting, where I will meet with you; it will be to you holy of holies.”
@@ -11322,7 +11322,7 @@ Let Adonoy be pleased with the offerings of Yehudah and Yerushalayim as in the d
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/16](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/16)
 
 
-**אַבַּיֵּי,**הֲוָה מְסַדֵּר סֵֽדֶר הַמַּעֲרָכָה מִשְּׁמָא דִגְמָרָא וְאַלִּבָּא דְאַבָּא שָׁאוּל, מַעֲרָכָה גְדוֹלָה קוֹדֶֽמֶת לְמַעֲרָכָה שְׁנִיָּה שֶׁל קְטֹֽרֶת, וּמַעֲרָכָה שְׁנִיָּה שֶׁל קְטֹֽרֶת קוֹדֶֽמֶת לְסִדּוּר שְׁנֵי גִזְרֵי עֵצִים, וְסִדּוּר שְׁנֵי גִזְרֵי עֵצִים קֽוֹדֶם לְדִשּׁוּן מִזְבֵּֽחַ הַפְּנִימִי, וְדִשּׁוּן מִזְבֵּֽחַ הַפְּנִימִי קֽוֹדֶם לְהַטָּבַת חָמֵשׁ נֵרוֹת, וְהַטָּבַת חָמֵשׁ נֵרוֹת קוֹדֶֽמֶת לְדַם הַתָּמִיד, וְדַם הַתָּמִיד קֽוֹדֶם לְהַטָּבַת שְׁתֵּי נֵרוֹת, וְהַטָּבַת שְׁתֵּי נֵרוֹת קוֹדֶֽמֶת לִקְטֹֽרֶת, וּקְטֹֽרֶת קוֹדֶֽמֶת לְאֵבָרִים, וְאֵבָרִים לְמִנְחָה, וּמִנְחָה לַחֲבִתִּין, וַחֲבִתִּין לִנְסָכִין, וּנְסָכִין לְמוּסָפִין, וּמוּסָפִין לְבָזִיכִין, וּבָזִיכִין קוֹדְמִין לְתָמִיד שֶׁל בֵּין הָעַרְבָּֽיִם, שֶׁנֶּאֱמַר וְעָרַךְ עָלֶֽיהָ הָעֹלָה וְהִקְטִיר עָלֶֽיהָ חֶלְבֵי הַשְּׁלָמִים, עָלֶֽיהָ הַשְׁלֵם כָּל הַקָּרְבָּנוֹת כֻּלָּם:
+**אַבַּיֵּי,** הֲוָה מְסַדֵּר סֵֽדֶר הַמַּעֲרָכָה מִשְּׁמָא דִגְמָרָא וְאַלִּבָּא דְאַבָּא שָׁאוּל, מַעֲרָכָה גְדוֹלָה קוֹדֶֽמֶת לְמַעֲרָכָה שְׁנִיָּה שֶׁל קְטֹֽרֶת, וּמַעֲרָכָה שְׁנִיָּה שֶׁל קְטֹֽרֶת קוֹדֶֽמֶת לְסִדּוּר שְׁנֵי גִזְרֵי עֵצִים, וְסִדּוּר שְׁנֵי גִזְרֵי עֵצִים קֽוֹדֶם לְדִשּׁוּן מִזְבֵּֽחַ הַפְּנִימִי, וְדִשּׁוּן מִזְבֵּֽחַ הַפְּנִימִי קֽוֹדֶם לְהַטָּבַת חָמֵשׁ נֵרוֹת, וְהַטָּבַת חָמֵשׁ נֵרוֹת קוֹדֶֽמֶת לְדַם הַתָּמִיד, וְדַם הַתָּמִיד קֽוֹדֶם לְהַטָּבַת שְׁתֵּי נֵרוֹת, וְהַטָּבַת שְׁתֵּי נֵרוֹת קוֹדֶֽמֶת לִקְטֹֽרֶת, וּקְטֹֽרֶת קוֹדֶֽמֶת לְאֵבָרִים, וְאֵבָרִים לְמִנְחָה, וּמִנְחָה לַחֲבִתִּין, וַחֲבִתִּין לִנְסָכִין, וּנְסָכִין לְמוּסָפִין, וּמוּסָפִין לְבָזִיכִין, וּבָזִיכִין קוֹדְמִין לְתָמִיד שֶׁל בֵּין הָעַרְבָּֽיִם, שֶׁנֶּאֱמַר וְעָרַךְ עָלֶֽיהָ הָעֹלָה וְהִקְטִיר עָלֶֽיהָ חֶלְבֵי הַשְּׁלָמִים, עָלֶֽיהָ הַשְׁלֵם כָּל הַקָּרְבָּנוֹת כֻּלָּם:
 
 
 **Abbaye** listed the order of the [daily] Altar service based on tradition, and according to the opinion of Abba Shaul: [the arranging on the Altar of the] great Pyre⁸⁴ precedes the second pyre [from which live coals are taken] for the incense-offering; the second pyre of the incense-offering [is arranged] before the placement of two logs [on the large pyre⁸⁵ ] the placement of the two logs precedes the removal of the ashes from the inner Altar; the removal of the ashes from the inner Altar precedes the cleaning of five lamps [of the Menorah];⁸⁶ the cleaning of the five lamps precedes [sprinkling] the blood of the daily-offering; the blood of the daily-offering precedes the cleaning of the [remaining] two lamps; the cleaning of the two lamps precedes the incense-offering; the incense-offering precedes [burning] the limbs [of the daily-offering]; burning the limbs [precedes] the meal-offering;⁸⁷ the meal-offering [precedes] the baking-pan-offering;⁸⁸ the baking-pan-offerings [precede] the wine libations; the wine-libations [precede] the Mussaf-offering;⁸⁹ the Mussaf-offering [precedes] the two bowls of frankincense;⁹⁰ and the two bowls of frankincense precede the daily afternoon-offering, for it is said, (Vayikra 6:5) “And [the Kohein] shall arrange on it the burnt-offering, and burn on it the fat of the peace-offerings.” Therewith complete⁹¹ all the offerings [of the day.]
@@ -11343,7 +11343,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/18)
 
 
-**אָֽנָּא, בְּכֹֽחַ**גְּדֻלַּת יְמִינְךָ תַּתִּיר צְרוּרָה: קַבֵּל רִנַּת עַמְּךָ שַׂגְּבֵֽנוּ טַהֲרֵֽנוּ נוֹרָא: נָא גִבּוֹר דּוֹרְשֵׁי יִחוּדְךָ כְּבָבַת שָׁמְרֵם: בָּרְכֵם טַהֲרֵם רַחֲמֵי צִדְקָתְךָ תָּמִיד גָּמְלֵם: חֲסִין קָדוֹשׁ בְּרֹב טוּבְךָ נַהֵל עֲדָתֶֽךָ: יָחִיד גֵּאֶה לְעַמְּךָ פְּנֵה, זוֹכְרֵי קְדֻשָּׁתֶֽךָ: שַׁוְעָתֵֽנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵֽנוּ יוֹדֵֽעַ תַּעֲלוּמוֹת: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
+**אָֽנָּא, בְּכֹֽחַ** גְּדֻלַּת יְמִינְךָ תַּתִּיר צְרוּרָה: קַבֵּל רִנַּת עַמְּךָ שַׂגְּבֵֽנוּ טַהֲרֵֽנוּ נוֹרָא: נָא גִבּוֹר דּוֹרְשֵׁי יִחוּדְךָ כְּבָבַת שָׁמְרֵם: בָּרְכֵם טַהֲרֵם רַחֲמֵי צִדְקָתְךָ תָּמִיד גָּמְלֵם: חֲסִין קָדוֹשׁ בְּרֹב טוּבְךָ נַהֵל עֲדָתֶֽךָ: יָחִיד גֵּאֶה לְעַמְּךָ פְּנֵה, זוֹכְרֵי קְדֻשָּׁתֶֽךָ: שַׁוְעָתֵֽנוּ קַבֵּל וּשְׁמַע צַעֲקָתֵֽנוּ יוֹדֵֽעַ תַּעֲלוּמוֹת: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
 Please, by the force of Your great right hand, release the bound one. Accept the prayer of Your people; strengthen us, purify us, Awesome One! Please! Mighty One, those who seek Your Unity, preserve them like the pupil [of Your eye]. Bless them, purify them; the compassion of Your benevolent righteousness [may You] always bestow upon them. Mighty, Holy One, in Your abundant goodness, lead Your community. Unique One, Exalted, turn to Your people who are mindful of Your holiness. Accept our prayer and hear our cry, [You] Who knows hidden thoughts. Blessed [is His] Name, Whose glorious kingdom is forever and ever.
@@ -11393,7 +11393,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/25](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/25)
 
 
-**אֵיזֶהוּ מְקוֹמָן**שֶׁל זְבָחִים קָדְשֵׁי קָדָשִׁים שְׁחִיטָתָן בַּצָּפוֹן פָּר וְשָׂעִיר שֶׁל יוֹם הַכִּפּוּרִים שְׁחִיטָתָן בַּצָּפוֹן וְקִבּוּל דָּמָן בִּכְלִי שָׁרֵת בַּצָּפוֹן וְדָמָן טָעוּן הַזָּיָה עַל בֵּין הַבַּדִּים וְעַל הַפָּרֹֽכֶת וְעַל מִזְבַּח הַזָּהָב מַתָּנָה אַחַת מֵהֶן מְעַכָּֽבֶת: שְׁיָרֵי הַדָּם הָיָה שׁוֹפֵךְ עַל יְסוֹד מַעֲרָבִי שֶׁל מִזְבֵּֽחַ הַחִיצוֹן אִם לֹא נָתַן לֹא עִכֵּב:
+**אֵיזֶהוּ מְקוֹמָן** שֶׁל זְבָחִים קָדְשֵׁי קָדָשִׁים שְׁחִיטָתָן בַּצָּפוֹן פָּר וְשָׂעִיר שֶׁל יוֹם הַכִּפּוּרִים שְׁחִיטָתָן בַּצָּפוֹן וְקִבּוּל דָּמָן בִּכְלִי שָׁרֵת בַּצָּפוֹן וְדָמָן טָעוּן הַזָּיָה עַל בֵּין הַבַּדִּים וְעַל הַפָּרֹֽכֶת וְעַל מִזְבַּח הַזָּהָב מַתָּנָה אַחַת מֵהֶן מְעַכָּֽבֶת: שְׁיָרֵי הַדָּם הָיָה שׁוֹפֵךְ עַל יְסוֹד מַעֲרָבִי שֶׁל מִזְבֵּֽחַ הַחִיצוֹן אִם לֹא נָתַן לֹא עִכֵּב:
 
 
 **Where** are the offerings slaughtered [in the Holy Temple?] The holiest of offerings⁹⁴ are slaughtered on the north side [of the Altar]. The bullock and he-goat of Yom Kippur are slaughtered on the north side, and their blood is received⁹⁵ in a sacred vessel, on the north side. Their blood must be thrown between the poles⁹⁶ [of the Ark], and in front of the curtain⁹⁷ and upon the Gold Altar;⁹⁸ [omission of] any one of these applications prevents [atonement].⁹⁹ The remainder of the blood [in the vessel] he [the Kohein] would pour on the western base of the Outer Altar; [but] if he did not do so, it did not prevent [atonement].
@@ -11598,7 +11598,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/39](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ketores%20%28Incense%20Offering%29/r/39)
 
 
-**רַבִּי יִשְׁמָעֵאל**אוֹמֵר בִּשְׁלשׁ עֶשְׂרֵה מִדּוֹת הַתּוֹרָה נִדְרֶֽשֶׁת בָּהֵן: מִקַּל וָחֹֽמֶר, וּמִגְּזֵרָה שָׁוָה, מִבִּנְיַן אָב מִכָּתוּב אֶחָד, וּמִבִּנְיַן אָב מִשְּׁנֵי כְתוּבִים, מִכְּלָל וּפְרָט, וּמִפְּרָט וּכְלָל, כְּלָל וּפְרָט וּכְלָל אִי אַתָּה דָן אֶלָּא כְּעֵין הַפְּרָט, מִכְּלָל שֶׁהוּא צָרִיךְ לִפְרָט וּמִפְּרָט שֶׁהוּא צָרִיךְ לִכְלָל, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא מִן הַכְּלָל לְלַמֵּד לֹא לְלַמֵּד עַל עַצְמוֹ יָצָא אֶלָּא לְלַמֵּד עַל הַכְּלָל כֻּלּוֹ יָצָא, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִטְעֹן טֹֽעַן אֶחָד שֶׁהוּא כְעִנְיָנוֹ יָצָא לְהָקֵל וְלֹא לְהַחֲמִיר, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִטְעֹן טֹֽעַן אַחֵר שֶׁלֹּא כְעִנְיָנוֹ יָצָא לְהָקֵל וּלְהַחֲמִיר, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִדּוֹן בַּדָּבָר הֶחָדָשׁ אִי אַתָּה יָכוֹל לְהַחֲזִירוֹ לִכְלָלוֹ עַד שֶׁיַּחֲזִירֶֽנּוּ הַכָּתוּב לִכְלָלוֹ בְּפֵרוּשׁ, דָּבָר הַלָּמֵד מֵעִנְיָנוֹ וְדָבָר הַלָּמֵד מִסּוֹפוֹ, וְכֵן שְׁנֵי כְתוּבִים הַמַּכְחִישִׁים זֶה אֶת זֶה עַד שֶׁיָּבֹא הַכָּתוּב הַשְּׁלִישִׁי וְיַכְרִֽיעַ בֵּינֵיהֶם:
+**רַבִּי יִשְׁמָעֵאל** אוֹמֵר בִּשְׁלשׁ עֶשְׂרֵה מִדּוֹת הַתּוֹרָה נִדְרֶֽשֶׁת בָּהֵן: מִקַּל וָחֹֽמֶר, וּמִגְּזֵרָה שָׁוָה, מִבִּנְיַן אָב מִכָּתוּב אֶחָד, וּמִבִּנְיַן אָב מִשְּׁנֵי כְתוּבִים, מִכְּלָל וּפְרָט, וּמִפְּרָט וּכְלָל, כְּלָל וּפְרָט וּכְלָל אִי אַתָּה דָן אֶלָּא כְּעֵין הַפְּרָט, מִכְּלָל שֶׁהוּא צָרִיךְ לִפְרָט וּמִפְּרָט שֶׁהוּא צָרִיךְ לִכְלָל, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא מִן הַכְּלָל לְלַמֵּד לֹא לְלַמֵּד עַל עַצְמוֹ יָצָא אֶלָּא לְלַמֵּד עַל הַכְּלָל כֻּלּוֹ יָצָא, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִטְעֹן טֹֽעַן אֶחָד שֶׁהוּא כְעִנְיָנוֹ יָצָא לְהָקֵל וְלֹא לְהַחֲמִיר, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִטְעֹן טֹֽעַן אַחֵר שֶׁלֹּא כְעִנְיָנוֹ יָצָא לְהָקֵל וּלְהַחֲמִיר, כָּל דָּבָר שֶׁהָיָה בִּכְלָל וְיָצָא לִדּוֹן בַּדָּבָר הֶחָדָשׁ אִי אַתָּה יָכוֹל לְהַחֲזִירוֹ לִכְלָלוֹ עַד שֶׁיַּחֲזִירֶֽנּוּ הַכָּתוּב לִכְלָלוֹ בְּפֵרוּשׁ, דָּבָר הַלָּמֵד מֵעִנְיָנוֹ וְדָבָר הַלָּמֵד מִסּוֹפוֹ, וְכֵן שְׁנֵי כְתוּבִים הַמַּכְחִישִׁים זֶה אֶת זֶה עַד שֶׁיָּבֹא הַכָּתוּב הַשְּׁלִישִׁי וְיַכְרִֽיעַ בֵּינֵיהֶם:
 
 
 **Rabbi Yishmael** says: through thirteen methods the Torah is expounded: 1) [A conclusion drawn] from a minor or lenient law, to a major or more strict one. 2) A clarification based on identical words or terms in the Biblical text. 3) A principle derived from one Biblical text or from two Biblical texts. 4) A rule followed by a detail. 5) A detail followed by a rule. 6) A rule followed by a detail, which is in turn followed by a rule, may infer only what is similar to the detail. 7) When a general rule requires an explicit rule; when an explicit rule requires generalization. 8) Something included in a general rule, which was singled out to teach— was not singled out to teach about itself, but to teach (something new) concerning the rule as a whole. 9) Something that was included in a rule and was singled out in a case similar to its rule, —it was singled out to lessen not to increase the severity of the case. 10) Something that was included in a rule and was singled out in a case which is not similar to its rule, —it was singled out either to lessen or to increase the severity of the case. 11) Something that was included in a rule and was singled out for a new stipulation— does not revert to its rule unless Scripture restores it to its rule expressly. 12) A matter deduced from its context, or from a subsequent expression. 13) Also, two passages that contradict each other until a third passage reconciles them.
@@ -11623,7 +11623,7 @@ May it be Your will Adonoy, our God and God of our fathers, that the Holy Temple
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kaddish%20d%27Rabanan/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kaddish%20d%27Rabanan/r/4)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: עַל יִשְׂרָאֵל וְעַל רַבָּנָן וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן, וְעַל כָּל מָאן דְּעָסְקִין בְּאוֹרַיְתָא, דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר, יְהֵא לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא חִנָּא וְחִסְדָּא וְרַחֲמִין וְחַיִּין אֲרִיכִין וּמְזוֹנֵי רְוִיחֵי וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא וְאַרְעָא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא בְרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: עַל יִשְׂרָאֵל וְעַל רַבָּנָן וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן, וְעַל כָּל מָאן דְּעָסְקִין בְּאוֹרַיְתָא, דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר, יְהֵא לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא חִנָּא וְחִסְדָּא וְרַחֲמִין וְחַיִּין אֲרִיכִין וּמְזוֹנֵי רְוִיחֵי וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא וְאַרְעָא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים טוֹבִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא בְרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 and the he-goats that are burned entirely,¹⁰⁰ in the world which He created according to His will; and may He rule His Kingdom¹³⁰ in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future¹³¹ — and say Amein. May His great Name be blessed forever and for all eternity.¹³² Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled¹³³ be the Name of the Holy One, blessed is He; far above all the blessings and hymns,¹³⁴ praises and consolations¹³⁵ which we utter in the world—and say Amein. Upon Yisrael, and upon our Sages, and upon their disciples, and upon all the disciples of their disciples, and upon all those who engage in Torah study in this land and in every land. May there be unto them and unto you abundant peace, favor, kindness, compassion, long life, ample sustenance and redemption from their Father Who is in heaven and on earth, —and say Amein. May there be abundant peace from heaven and a good life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, in His mercy, make peace for us and for all Yisrael, —and say Amein.
@@ -11675,7 +11675,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Mizmor%20Shir/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Mizmor%20Shir/r/4)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -11717,7 +11717,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/2)
 
 
-**הוֹדוּ**לַיהֹוָה קִרְאוּ בִּשְׁמוֹ הוֹדִֽיעוּ בָעַמִּים עֲלִילֹתָיו: שִֽׁירוּ לוֹ זַמְּרוּ־לוֹ שִֽׂיחוּ בְּכָל־נִפְלְאוֹתָיו: הִתְהַלְּלוּ בְּשֵׁם קָדְשׁוֹ יִשְׂמַח לֵב מְבַקְשֵׁי יְהֹוָה: דִּרְשׁוּ יְהֹוָה וְעֻזּוֹ בַּקְּשׁוּ פָנָיו תָּמִיד: זִכְרוּ נִפְלְאֹתָיו אֲשֶׁר עָשָׂה מֹפְתָיו וּמִשְׁפְּטֵי־פִֽיהוּ: זֶֽרַע יִשְׂרָאֵל עַבְדּוֹ בְּנֵי יַעֲקֹב בְּחִירָיו: הוּא יְהֹוָה אֱלֹהֵֽינוּ בְּכָל־הָאָֽרֶץ מִשְׁפָּטָיו: זִכְרוּ לְעוֹלָם בְּרִיתוֹ דָּבָר צִוָּה לְאֶֽלֶף דּוֹר: אֲשֶׁר כָּרַת אֶת־אַבְרָהָם וּשְׁבוּעָתוֹ לְיִצְחָק: וַיַּעֲמִידֶֽהָ לְיַעֲקֹב לְחֹק לְיִשְׂרָאֵל בְּרִית עוֹלָם: לֵאמֹר לְךָ אֶתֵּן אֶֽרֶץ־כְּנָעַן חֶֽבֶל נַחֲלַתְכֶם: בִּהְיוֹתְכֶם מְתֵי מִסְפָּר כִּמְעַט וְגָרִים בָּהּ: וַיִּתְהַלְּכוּ מִגּוֹי אֶל־גּוֹי וּמִמַּמְלָכָה אֶל־עַם אַחֵר: לֹא־הִנִּֽיחַ לְאִישׁ לְעָשְׁקָם וַיּֽוֹכַח עֲלֵיהֶם מְלָכִים: אַל־תִּגְּעוּ בִּמְשִׁיחָי וּבִנְבִיאַי אַל־תָּרֵֽעוּ: שִֽׁירוּ לַיהֹוָה כָּל־הָאָֽרֶץ בַּשְּׂרוּ מִיּוֹם־אֶל־יוֹם יְשׁוּעָתוֹ: סַפְּרוּ בַגּוֹיִם אֶת־כְּבוֹדוֹ בְּכָל־הָעַמִּים נִפְלְאֹתָיו: **חזן: כִּי גָדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד** וְנוֹרָא הוּא עַל־כָּל־אֱלֹהִים: כִּי כָּל־אֱלֹהֵי הָעַמִּים אֱלִילִים וַיהֹוָה שָׁמַֽיִם עָשָׂה:
+**הוֹדוּ** לַיהֹוָה קִרְאוּ בִּשְׁמוֹ הוֹדִֽיעוּ בָעַמִּים עֲלִילֹתָיו: שִֽׁירוּ לוֹ זַמְּרוּ־לוֹ שִֽׂיחוּ בְּכָל־נִפְלְאוֹתָיו: הִתְהַלְּלוּ בְּשֵׁם קָדְשׁוֹ יִשְׂמַח לֵב מְבַקְשֵׁי יְהֹוָה: דִּרְשׁוּ יְהֹוָה וְעֻזּוֹ בַּקְּשׁוּ פָנָיו תָּמִיד: זִכְרוּ נִפְלְאֹתָיו אֲשֶׁר עָשָׂה מֹפְתָיו וּמִשְׁפְּטֵי־פִֽיהוּ: זֶֽרַע יִשְׂרָאֵל עַבְדּוֹ בְּנֵי יַעֲקֹב בְּחִירָיו: הוּא יְהֹוָה אֱלֹהֵֽינוּ בְּכָל־הָאָֽרֶץ מִשְׁפָּטָיו: זִכְרוּ לְעוֹלָם בְּרִיתוֹ דָּבָר צִוָּה לְאֶֽלֶף דּוֹר: אֲשֶׁר כָּרַת אֶת־אַבְרָהָם וּשְׁבוּעָתוֹ לְיִצְחָק: וַיַּעֲמִידֶֽהָ לְיַעֲקֹב לְחֹק לְיִשְׂרָאֵל בְּרִית עוֹלָם: לֵאמֹר לְךָ אֶתֵּן אֶֽרֶץ־כְּנָעַן חֶֽבֶל נַחֲלַתְכֶם: בִּהְיוֹתְכֶם מְתֵי מִסְפָּר כִּמְעַט וְגָרִים בָּהּ: וַיִּתְהַלְּכוּ מִגּוֹי אֶל־גּוֹי וּמִמַּמְלָכָה אֶל־עַם אַחֵר: לֹא־הִנִּֽיחַ לְאִישׁ לְעָשְׁקָם וַיּֽוֹכַח עֲלֵיהֶם מְלָכִים: אַל־תִּגְּעוּ בִּמְשִׁיחָי וּבִנְבִיאַי אַל־תָּרֵֽעוּ: שִֽׁירוּ לַיהֹוָה כָּל־הָאָֽרֶץ בַּשְּׂרוּ מִיּוֹם־אֶל־יוֹם יְשׁוּעָתוֹ: סַפְּרוּ בַגּוֹיִם אֶת־כְּבוֹדוֹ בְּכָל־הָעַמִּים נִפְלְאֹתָיו: **חזן: כִּי גָדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד** וְנוֹרָא הוּא עַל־כָּל־אֱלֹהִים: כִּי כָּל־אֱלֹהֵי הָעַמִּים אֱלִילִים וַיהֹוָה שָׁמַֽיִם עָשָׂה:
 
 
 **Give thanks** to Adonoy, proclaim His Name; make His deeds¹⁰ known among the nations. Sing to Him, compose songs to Him, speak of all His wonders. Take pride¹¹ in [uttering] His Holy Name, let the heart rejoice of those who seek¹² Adonoy. Search for Adonoy and His might, seek His presence continually. Remember the wonders He has performed, His miracles,¹³ and the laws from His mouth. [You,] the seed of Yisrael¹⁴ His servant, children of Yaakov, His chosen ones. He is Adonoy our God; the entire earth is governed by His laws. Remember His covenant forever— the word He commanded to a thousand generations— which He made as a treaty with Avraham, and [which was] His oath to Yitzchak. He established it for Yaakov as a statute, for Yisrael as an everlasting covenant.¹⁵ Saying, “To you I will give the Land of Canaan, the portion of your inheritance.” When you were only few in number— very few, and strangers in it. They wandered from nation to nation, and from one kingdom to another people. He permitted no one to oppress them, and admonished kings¹⁶ for their sake. “Do not touch My anointed ones,¹⁷ and do not harm My prophets.” Sing to Adonoy all the earth,¹⁸ proclaim His deliverance from day to day.¹⁹ Recount His glory among the nations, His wonders among all the peoples. For Adonoy is great and most extolled; Awesome is He above all gods. For all the gods of the peoples are idols, whereas Adonoy made the heavens.
@@ -11853,7 +11853,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/12](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/12)
 
 
-**תְּפִלָּה לְמשֶׁה**אִישׁ־הָאֱלֹהִים אֲדֹנָי מָעוֹן אַתָּה הָיִֽיתָ לָּֽנוּ בְּדֹר וָדֹר: בְּטֶֽרֶם הָרִים יֻלָּֽדוּ וַתְּחוֹלֵל אֶֽרֶץ וְתֵבֵל וּמֵעוֹלָם עַד־עוֹלָם אַתָּה אֵל: תָּשֵׁב אֱנוֹשׁ עַד־דַּכָּא וַתֹּֽאמֶר שֽׁוּבוּ בְנֵי־אָדָם: כִּי אֶֽלֶף שָׁנִים בְּעֵינֶֽיךָ כְּיוֹם אֶתְמוֹל כִּי יַעֲבֹר וְאַשְׁמוּרָה בַלָּֽיְלָה: זְרַמְתָּם שֵׁנָה יִהְיוּ בַּבֹּֽקֶר כֶּחָצִיר יַחֲלֹף: בַּבֹּֽקֶר יָצִיץ וְחָלָף לָעֶֽרֶב יְמוֹלֵל וְיָבֵשׁ: כִּי־כָלִֽינוּ בְאַפֶּֽךָ וּבַחֲמָתְךָ נִבְהָֽלְנוּ: שַׁתָּה עֲו‍ֹנֹתֵֽינוּ לְנֶגְדֶּֽךָ עֲלֻמֵֽנוּ לִמְאוֹר פָּנֶֽיךָ: כִּי כָל־יָמֵֽינוּ פָּנוּ בְעֶבְרָתֶֽךָ כִּלִּֽינוּ שָׁנֵֽינוּ כְמוֹ־הֶֽגֶה: יְמֵי־שְׁנוֹתֵֽינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרֹת שְׁמוֹנִים שָׁנָה וְרָהְבָּם עָמָל וָאָֽוֶן כִּי־גָז חִישׁ וַנָּעֻֽפָה: מִי־יוֹדֵֽעַ עֹז אַפֶּֽךָ וּכְיִרְאָתְךָ עֶבְרָתֶֽךָ: לִמְנוֹת יָמֵֽינוּ כֵּן הוֹדַע וְנָבִא לְבַב חָכְמָה: שׁוּבָה יְהֹוָה עַד־מָתָי וְהִנָּחֵם עַל־עֲבָדֶֽיךָ: שַׂבְּעֵֽנוּ בַבֹּֽקֶר חַסְדֶּךָ וּנְרַנְּנָה וְנִשְׂמְחָה בְּכָל־יָמֵֽינוּ: שַׂמְּחֵֽנוּ כִּימוֹת עִנִּיתָֽנוּ שְׁנוֹת רָאִֽינוּ רָעָה: יֵרָאֶה אֶל־עֲבָדֶֽיךָ פָעָלֶֽךָ וַהֲדָרְךָ עַל־בְּנֵיהֶם: **חזן: וִיהִי נֹֽעַם אֲדֹנָי אֱלֹהֵֽינוּ** עָלֵֽינוּ וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְנָה עָלֵֽינוּ וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְנֵֽהוּ:
+**תְּפִלָּה לְמשֶׁה** אִישׁ־הָאֱלֹהִים אֲדֹנָי מָעוֹן אַתָּה הָיִֽיתָ לָּֽנוּ בְּדֹר וָדֹר: בְּטֶֽרֶם הָרִים יֻלָּֽדוּ וַתְּחוֹלֵל אֶֽרֶץ וְתֵבֵל וּמֵעוֹלָם עַד־עוֹלָם אַתָּה אֵל: תָּשֵׁב אֱנוֹשׁ עַד־דַּכָּא וַתֹּֽאמֶר שֽׁוּבוּ בְנֵי־אָדָם: כִּי אֶֽלֶף שָׁנִים בְּעֵינֶֽיךָ כְּיוֹם אֶתְמוֹל כִּי יַעֲבֹר וְאַשְׁמוּרָה בַלָּֽיְלָה: זְרַמְתָּם שֵׁנָה יִהְיוּ בַּבֹּֽקֶר כֶּחָצִיר יַחֲלֹף: בַּבֹּֽקֶר יָצִיץ וְחָלָף לָעֶֽרֶב יְמוֹלֵל וְיָבֵשׁ: כִּי־כָלִֽינוּ בְאַפֶּֽךָ וּבַחֲמָתְךָ נִבְהָֽלְנוּ: שַׁתָּה עֲו‍ֹנֹתֵֽינוּ לְנֶגְדֶּֽךָ עֲלֻמֵֽנוּ לִמְאוֹר פָּנֶֽיךָ: כִּי כָל־יָמֵֽינוּ פָּנוּ בְעֶבְרָתֶֽךָ כִּלִּֽינוּ שָׁנֵֽינוּ כְמוֹ־הֶֽגֶה: יְמֵי־שְׁנוֹתֵֽינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרֹת שְׁמוֹנִים שָׁנָה וְרָהְבָּם עָמָל וָאָֽוֶן כִּי־גָז חִישׁ וַנָּעֻֽפָה: מִי־יוֹדֵֽעַ עֹז אַפֶּֽךָ וּכְיִרְאָתְךָ עֶבְרָתֶֽךָ: לִמְנוֹת יָמֵֽינוּ כֵּן הוֹדַע וְנָבִא לְבַב חָכְמָה: שׁוּבָה יְהֹוָה עַד־מָתָי וְהִנָּחֵם עַל־עֲבָדֶֽיךָ: שַׂבְּעֵֽנוּ בַבֹּֽקֶר חַסְדֶּךָ וּנְרַנְּנָה וְנִשְׂמְחָה בְּכָל־יָמֵֽינוּ: שַׂמְּחֵֽנוּ כִּימוֹת עִנִּיתָֽנוּ שְׁנוֹת רָאִֽינוּ רָעָה: יֵרָאֶה אֶל־עֲבָדֶֽיךָ פָעָלֶֽךָ וַהֲדָרְךָ עַל־בְּנֵיהֶם: **חזן: וִיהִי נֹֽעַם אֲדֹנָי אֱלֹהֵֽינוּ** עָלֵֽינוּ וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְנָה עָלֵֽינוּ וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְנֵֽהוּ:
 
 
 **A prayer of Moshe,** the man of God: My Master a dwelling[-place] have You been for us in every generation. Before the mountains were born, and You brought forth the earth and the inhabited world; from world to world⁵⁵ You are Almighty. You push man down until the crushing point⁵⁶ and You say, “Return, children of man!”⁵⁷ For a thousand years are in Your eyes like the yesterday that has just passed, and like a night watch. The stream of their life is [but] slumber, in the morning they are as grass, freshly grown. [If] in the morning it blossoms, and grows afresh by evening it is cut off and shriveled. So are we consumed by Your anger and by Your rage are we terrified. You have set our iniquities before You, the sins of our youth⁵⁸ before the light of Your countenance. For all our days vanish in Your wrath; we terminate our years like an unspoken word. The days of our years in them⁵⁹ [total] seventy years, and with strength, eighty years, and their pride is frustration and falsehood; for, cut off quickly, we fly away.⁶⁰ Who can [get to] know the force of Your anger? And like the fear of You so is Your wrath.⁶¹ To count our days, teach us and we will acquire a heart of wisdom. Turn Adonoy—how long?⁶² And change Your mind about Your servants. Satisfy us in the morning⁶³ with Your kindliness, and we will sing and rejoice throughout our days.⁶⁴ Make us rejoice⁶⁵ like the days You afflicted us, the years [when] we saw evil. Let be revealed to Your servants, Your deeds and Your splendor be upon their children. May the pleasantness of my Master our God be upon us,⁶⁶ and the work of our hands established for us, and the work of our hands—establish it.
@@ -11910,7 +11910,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/18)
 
 
-**הוֹדוּ**לַיהֹוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ:
+**הוֹדוּ** לַיהֹוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ:
 
 
 **Thank** Adonoy for He is good, for His kindliness endures forever.⁷³
@@ -12205,7 +12205,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/45](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/45)
 
 
-**רַנְּנוּ**צַדִּיקִים בַּיהֹוָה לַיְשָׁרִים נָאוָה תְהִלָּה: הוֹדוּ לַיהֹוָה בְּכִנּוֹר בְּנֵֽבֶל עָשׂוֹר זַמְּרוּ־לוֹ: שִֽׁירוּ־לוֹ שִׁיר חָדָשׁ הֵיטִֽיבוּ נַגֵּן בִּתְרוּעָה: כִּי־יָשָׁר דְּבַר־יְהֹוָה וְכָל־מַעֲשֵֽׂהוּ בֶּאֱמוּנָה: אֹהֵב צְדָקָה וּמִשְׁפָּט חֶֽסֶד יְהֹוָה מָלְאָה הָאָֽרֶץ: בִּדְבַר יְהֹוָה שָׁמַֽיִם נַעֲשׂוּ וּבְרֽוּחַ פִּיו כָּל־צְבָאָם: כֹּנֵס כַּנֵּד מֵי הַיָּם נֹתֵן בְּאוֹצָרוֹת תְּהוֹמוֹת: יִירְאוּ מֵיְהֹוָה כָּל־הָאָֽרֶץ מִמֶּֽנּוּ יָגֽוּרוּ כָּל־ישְׁבֵי תֵבֵל: כִּי הוּא אָמַר וַיֶּֽהִי הוּא־צִוָּה וַיַּעֲמֹד: יְהֹוָה הֵפִיר עֲצַת־גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים: עֲצַת יְהֹוָה לְעוֹלָם תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר: אַשְׁרֵי הַגּוֹי אֲשֶׁר־יְהֹוָה אֱלֹהָיו הָעָם בָּחַר לְנַֽחֲלָה לוֹ: מִשָּׁמַֽיִם הִבִּיט יְהֹוָה רָאָה אֶת־כָּל־בְּנֵי הָאָדָם: מִמְּכוֹן־שִׁבְתּוֹ הִשְׁגִּֽיח אֶל כָּל־ישְׁבֵי הָאָֽרֶץ: הַיֹּצֵר יַֽחַד לִבָּם הַמֵּבִין אֶל־כָּל־מַעֲשֵׂיהֶם: אֵין הַמֶּֽלֶךְ נוֹשָׁע בְּרָב־חָֽיִל גִּבּוֹר לֹא־יִנָּצֵל בְּרָב־כֹּֽחַ: שֶֽׁקֶר הַסּוּס לִתְשׁוּעָה וּבְרֹב חֵילוֹ לֹא יְמַלֵּט: הִנֵּה עֵין יְהֹוָה אֶל־יְרֵאָיו לַמְיַחֲלִים לְחַסְדּוֹ: לְהַצִּיל מִמָּֽוֶת נַפְשָׁם וּלְחַיּוֹתָם בָּרָעָב: נַפְשֵֽׁנוּ חִכְּתָה לַיהֹוָה עֶזְרֵֽנוּ וּמָגִנֵּֽנוּ הוּא: **חזן: כִּי־בוֹ יִשְׂמַח לִבֵּֽנוּ** כִּי בְשֵׁם קָדְשׁוֹ בָטָֽחְנוּ: יְהִי־חַסְדְּךָ יְהֹוָה עָלֵֽינוּ כַּאֲשֶׁר יִחַֽלְנוּ לָךְ:
+**רַנְּנוּ** צַדִּיקִים בַּיהֹוָה לַיְשָׁרִים נָאוָה תְהִלָּה: הוֹדוּ לַיהֹוָה בְּכִנּוֹר בְּנֵֽבֶל עָשׂוֹר זַמְּרוּ־לוֹ: שִֽׁירוּ־לוֹ שִׁיר חָדָשׁ הֵיטִֽיבוּ נַגֵּן בִּתְרוּעָה: כִּי־יָשָׁר דְּבַר־יְהֹוָה וְכָל־מַעֲשֵֽׂהוּ בֶּאֱמוּנָה: אֹהֵב צְדָקָה וּמִשְׁפָּט חֶֽסֶד יְהֹוָה מָלְאָה הָאָֽרֶץ: בִּדְבַר יְהֹוָה שָׁמַֽיִם נַעֲשׂוּ וּבְרֽוּחַ פִּיו כָּל־צְבָאָם: כֹּנֵס כַּנֵּד מֵי הַיָּם נֹתֵן בְּאוֹצָרוֹת תְּהוֹמוֹת: יִירְאוּ מֵיְהֹוָה כָּל־הָאָֽרֶץ מִמֶּֽנּוּ יָגֽוּרוּ כָּל־ישְׁבֵי תֵבֵל: כִּי הוּא אָמַר וַיֶּֽהִי הוּא־צִוָּה וַיַּעֲמֹד: יְהֹוָה הֵפִיר עֲצַת־גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים: עֲצַת יְהֹוָה לְעוֹלָם תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר: אַשְׁרֵי הַגּוֹי אֲשֶׁר־יְהֹוָה אֱלֹהָיו הָעָם בָּחַר לְנַֽחֲלָה לוֹ: מִשָּׁמַֽיִם הִבִּיט יְהֹוָה רָאָה אֶת־כָּל־בְּנֵי הָאָדָם: מִמְּכוֹן־שִׁבְתּוֹ הִשְׁגִּֽיח אֶל כָּל־ישְׁבֵי הָאָֽרֶץ: הַיֹּצֵר יַֽחַד לִבָּם הַמֵּבִין אֶל־כָּל־מַעֲשֵׂיהֶם: אֵין הַמֶּֽלֶךְ נוֹשָׁע בְּרָב־חָֽיִל גִּבּוֹר לֹא־יִנָּצֵל בְּרָב־כֹּֽחַ: שֶֽׁקֶר הַסּוּס לִתְשׁוּעָה וּבְרֹב חֵילוֹ לֹא יְמַלֵּט: הִנֵּה עֵין יְהֹוָה אֶל־יְרֵאָיו לַמְיַחֲלִים לְחַסְדּוֹ: לְהַצִּיל מִמָּֽוֶת נַפְשָׁם וּלְחַיּוֹתָם בָּרָעָב: נַפְשֵֽׁנוּ חִכְּתָה לַיהֹוָה עֶזְרֵֽנוּ וּמָגִנֵּֽנוּ הוּא: **חזן: כִּי־בוֹ יִשְׂמַח לִבֵּֽנוּ** כִּי בְשֵׁם קָדְשׁוֹ בָטָֽחְנוּ: יְהִי־חַסְדְּךָ יְהֹוָה עָלֵֽינוּ כַּאֲשֶׁר יִחַֽלְנוּ לָךְ:
 
 
 **Joyfully exult** in Adonoy—righteous ones— for the upright, praise is fitting. Thank Adonoy with the harp, with the ten-stringed lyre sing to Him. Sing Him a new song, play skillfully with jubilation. For upright is the word of Adonoy and all His deeds [are done] with faithfulness. He loves righteousness and justice the kindliness of Adonoy fills the earth. By the word of God, the heavens were made, and by the breath of His mouth, all their hosts. He gathers like a mound the waters of the sea, He places in vaults the deep waters. Fear Adonoy, all the earth, of Him, be in dread all dwellers of the inhabited world. For He spoke and it became; He commanded and it stood. Adonoy annuls the counsel of nations, He disrupts the intention of peoples. The counsel of Adonoy will stand forever, the thoughts of His heart throughout all generations. Fortunate is the nation for whom Adonoy is their God, the people He chose as His heritage. From the heavens, Adonoy looks [down], He sees all mankind. From His dwelling place, He watches intently all the inhabitants of the earth. He forms their hearts all together;⁷⁶ He perceives all their doings. A king is not saved by a great army; a mighty man is not rescued with [his] great strength. A horse is deceptive [assurance] for deliverance, and with its great strength it provides no escape. Behold, the eye of Adonoy is on those who fear Him, on those who wait for His kindliness. To rescue their soul from death, and to keep them alive during famine. Our soul yearned for Adonoy, our help and our shield is He. For in Him our heart will rejoice, for in His Holy Name we trust, May Your kindliness, Adonoy, be upon us, as we have waited for You.
@@ -12238,7 +12238,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/47](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Hodu/r/47)
 
 
-**יְהֹוָה**מָלָךְ גֵּאוּת לָבֵשׁ לָבֵשׁ יְהֹוָה עֹז הִתְאַזָּר אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט: נָכוֹן כִּסְאֲךָ מֵאָז מֵעוֹלָם אָֽתָּה: נָשְׂאוּ נְהָרוֹת יְהֹוָה נָשְׂאוּ נְהָרוֹת קוֹלָם יִשְׂאוּ נְהָרוֹת דָּכְיָם: מִקֹּלוֹת מַֽיִם רַבִּים אַדִּירִים מִשְׁבְּרֵי־יָם אַדִּיר בַּמָּרוֹם יְהֹוָה: עֵדֹתֶֽיךָ נֶאֶמְנוּ מְאֹד לְבֵיתְךָ נָֽאֲוָה־קֹּֽדֶשׁ יְהֹוָה לְאֹֽרֶךְ יָמִים:
+**יְהֹוָה** מָלָךְ גֵּאוּת לָבֵשׁ לָבֵשׁ יְהֹוָה עֹז הִתְאַזָּר אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט: נָכוֹן כִּסְאֲךָ מֵאָז מֵעוֹלָם אָֽתָּה: נָשְׂאוּ נְהָרוֹת יְהֹוָה נָשְׂאוּ נְהָרוֹת קוֹלָם יִשְׂאוּ נְהָרוֹת דָּכְיָם: מִקֹּלוֹת מַֽיִם רַבִּים אַדִּירִים מִשְׁבְּרֵי־יָם אַדִּיר בַּמָּרוֹם יְהֹוָה: עֵדֹתֶֽיךָ נֶאֶמְנוּ מְאֹד לְבֵיתְךָ נָֽאֲוָה־קֹּֽדֶשׁ יְהֹוָה לְאֹֽרֶךְ יָמִים:
 
 
 **Adonoy** had begun His reign He has clothed Himself with majesty; Adonoy has clothed Himself, He has girded Himself with strength. He has firmly established the world so that it cannot be moved. Your throne stands firm from of old, You are from eternity. The rivers have raised—Adonoy— the rivers have raised their voice, the rivers raise their raging waves. More than the sound of many waters, mightier than the breakers of the sea Mighty on high, are You, Adonoy. Your testimonies are extremely faithful, holiness is becoming to Your House, Adonoy—for the length of days.
@@ -12252,7 +12252,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yehi%20Kevod/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yehi%20Kevod/r/2)
 
 
-**יְהִי כְבוֹד**יְהֹוָה לְעוֹלָם יִשְׂמַח יְהֹוָה בְּמַעֲשָׂיו: יְהִי שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם: מִמִּזְרַח־שֶֽׁמֶשׁ עַד־מְבוֹאוֹ מְהֻלָּל שֵׁם יְהֹוָה: רָם עַל־כָּל־גּוֹיִם יְהֹוָה עַל הַשָּׁמַֽיִם כְּבוֹדוֹ: יְהֹוָה שִׁמְךָ לְעוֹלָם יְהֹוָה זִכְרְךָ לְדֹר־וָדֹר: יְהֹוָה בַּשָּׁמַֽיִם הֵכִין כִּסְאוֹ וּמַלְכוּתוֹ בַּכֹּל מָשָֽׁלָה: יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ וְיֹאמְרוּ בַגּוֹיִם יְהֹוָה מָלָךְ: יְהֹוָה מֶֽלֶךְ יְהֹוָה מָלָךְ יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה מֶֽלֶךְ עוֹלָם וָעֶד אָבְדוּ גוֹיִם מֵאַרְצוֹ: יְהֹוָה הֵפִיר עֲצַת־גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים: רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ וַעֲצַת יְהֹוָה הִיא תָקוּם: עֲצַת יְהֹוָה לְעוֹלָם תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר: כִּי הוּא אָמַר וַיֶּֽהִי הוּא־צִוָּה וַיַּעֲמֹד: כִּי בָחַר יְהֹוָה בְּצִיּוֹן אִוָּהּ לְמוֹשָׁב לוֹ: כִּי־יַעֲקֹב בָּחַר לוֹ יָהּ יִשְׂרָאֵל לִסְגֻלָּתוֹ: כִּי לֹא יִטּשׁ יְהֹוָה עַמּוֹ וְנַחֲלָתוֹ לֹא יַעֲזֹב: **חזן: וְהוּא רַחוּם** יְכַפֵּר עָו‍ֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ: יְהֹוָה הוֹשִׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:
+**יְהִי כְבוֹד** יְהֹוָה לְעוֹלָם יִשְׂמַח יְהֹוָה בְּמַעֲשָׂיו: יְהִי שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם: מִמִּזְרַח־שֶֽׁמֶשׁ עַד־מְבוֹאוֹ מְהֻלָּל שֵׁם יְהֹוָה: רָם עַל־כָּל־גּוֹיִם יְהֹוָה עַל הַשָּׁמַֽיִם כְּבוֹדוֹ: יְהֹוָה שִׁמְךָ לְעוֹלָם יְהֹוָה זִכְרְךָ לְדֹר־וָדֹר: יְהֹוָה בַּשָּׁמַֽיִם הֵכִין כִּסְאוֹ וּמַלְכוּתוֹ בַּכֹּל מָשָֽׁלָה: יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ וְיֹאמְרוּ בַגּוֹיִם יְהֹוָה מָלָךְ: יְהֹוָה מֶֽלֶךְ יְהֹוָה מָלָךְ יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה מֶֽלֶךְ עוֹלָם וָעֶד אָבְדוּ גוֹיִם מֵאַרְצוֹ: יְהֹוָה הֵפִיר עֲצַת־גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים: רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ וַעֲצַת יְהֹוָה הִיא תָקוּם: עֲצַת יְהֹוָה לְעוֹלָם תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר: כִּי הוּא אָמַר וַיֶּֽהִי הוּא־צִוָּה וַיַּעֲמֹד: כִּי בָחַר יְהֹוָה בְּצִיּוֹן אִוָּהּ לְמוֹשָׁב לוֹ: כִּי־יַעֲקֹב בָּחַר לוֹ יָהּ יִשְׂרָאֵל לִסְגֻלָּתוֹ: כִּי לֹא יִטּשׁ יְהֹוָה עַמּוֹ וְנַחֲלָתוֹ לֹא יַעֲזֹב: **חזן: וְהוּא רַחוּם** יְכַפֵּר עָו‍ֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ: יְהֹוָה הוֹשִׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:
 
 
 **The glory** of Adonoy will endure forever; Adonoy will rejoice in His works.⁸³ The Name of Adonoy will be blessed from now forever. From the rising of the sun to its setting, praised is the Name of Adonoy. High above all nations is Adonoy, above the heavens is His glory.⁸⁴ Adonoy, Your Name⁸⁵ is forever, Adonoy, Your Mention⁸⁶ is for generations.⁸⁷ Adonoy has established His throne in heaven, [but] His dominion rules over all.⁸⁸ The heavens will rejoice, the earth will exult, and they will proclaim among the nations: “Adonoy has begun His reign.⁸⁹ Adonoy is King, Adonoy was King; Adonoy will be King forever and ever.” Adonoy will reign for all eternity [when] nations have perished from His earth.⁹⁰ Adonoy annuls the counsel of nations, He disrupts the intention of peoples.⁹¹ Many thoughts are in the heart of man, but [only] Adonoy's counsel will endure.⁹² The counsel of Adonoy will stand forever, the thoughts of His heart throughout all generations.⁹³ For He spoke and it came to be; He commanded and it stood.⁹⁴ For Adonoy has chosen Tziyon; He desired it for His dwelling place.⁹⁵ For God chose Yaakov to be His, Yisrael for His treasure.⁹⁶ For Adonoy will not cast off His people, and His inheritance, He will not abandon.⁹⁷ And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage.⁹⁸ Adonoy, deliver [us!] The King will answer us on the day we call.⁹⁹
@@ -12285,7 +12285,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ashrei/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Ashrei/r/2)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
+**אַשְׁרֵי** יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
 
 
 **Fortunate** are those who dwell in Your house;¹⁰⁰ may they continue to praise You, Selah.¹⁰¹ Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God.¹⁰² A praise by Dovid! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You¹⁰³ and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words¹⁰⁴ of Your wonders I will speak. Of Your awesome might, they¹⁰⁵ will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful,¹⁰⁶ slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You.¹⁰⁷ Of the honor of Your Kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His Kingship. Your Kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds.¹⁰⁸ Adonoy is near to all who call upon Him, to all who call upon Him in truth.¹⁰⁹ The will of those who fear Him, He fulfills; He hears their cry and delivers them.¹¹⁰ Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His Holy Name forever and ever. And we will bless God from now forever. Praise God.¹¹¹
@@ -12462,7 +12462,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Shiras%20Hayam/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Shiras%20Hayam/r/3)
 
 
-**וַיּֽוֹשַׁע יְהֹוָה**בַּיּוֹם הַהוּא אֶת־יִשְׂרָאֵל מִיַּד מִצְרָֽיִם וַיַּרְא יִשְׂרָאֵל אֶת־מִצְרַֽיִם מֵת עַל־שְׂפַת הַיָּם: **חזן: וַיַּרְא יִשְׂרָאֵל** אֶת־הַיָּד הַגְּדֹלָה אֲשֶׁר עָשָׂה יְהֹוָה בְּמִצְרַֽיִם וַיִּירְאוּ הָעָם אֶת יְהֹוָה וַיַּאֲמִֽינוּ בַּיהֹוָה וּבְמשֶׁה עַבְדּוֹ: **אָז יָשִׁיר**משֶׁה וּבְנֵי יִשְׂרָאֵל אֶת־הַשִּׁירָה הַזֹּאת לַיהֹוָה וַיֹּאמְרוּ לֵאמֹר אָשִֽׁירָה לַיהֹוָה כִּי־גָאֹה גָּאָה סוּס וְרֹכְבוֹ רָמָה בַיָּם: עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה זֶה אֵלִי וְאַנְוֵֽהוּ אֱלֹהֵי אָבִי וַאֲרֹמְמֶֽנְהוּ: יְהֹוָה אִישׁ מִלְחָמָה יְהֹוָה שְׁמוֹ: מַרְכְּבֹת פַּרְעֹה וְחֵילוֹ יָרָה בַיָּם וּמִבְחַר שָׁלִשָׁיו טֻבְּעוּ בְיַם־סוּף: תְּהֹמֹת יְכַסְיֻֽמוּ יָרְדוּ בִמְצוֹלֹת כְּמוֹ־אָֽבֶן: יְמִינְךָ יְהֹוָה נֶאְדָּרִי בַּכֹּֽחַ יְמִֽינְךָ יְהֹוָה תִּרְעַץ אוֹיֵב: וּבְרֹב גְּאוֹנְךָ תַּהֲרֹס קָמֶֽיךָ תְּשַׁלַּח חֲרֹנְךָ יֹֽאכְלֵמוֹ כַּקַּשׁ: וּבְרֽוּחַ אַפֶּֽיךָ נֶֽעֶרְמוּ מַֽיִם נִצְּבוּ כְמוֹ־נֵד נֹזְלִים קָפְאוּ תְהֹמֹת בְּלֶב־יָם: אָמַר אוֹיֵב אֶרְדֹּף אַשִּׂיג אֲחַלֵּק שָׁלָל תִּמְלָאֵֽמוֹ נַפְשִׁי אָרִיק חַרְבִּי תּוֹרִישֵֽׁמוֹ יָדִי: נָשַֽׁפְתָּ בְרוּחֲךָ כִּסָּֽמוֹ יָם צָלֲלוּ כַּעוֹפֶֽרֶת בְּמַֽיִם אַדִּירִים: מִי־כָמֹֽכָה בָּאֵלִם יְהֹוָה מִי כָּמֹֽכָה נֶאְדָּר בַּקֹּֽדֶשׁ נוֹרָא תְהִלֹּת עֹֽשֵׂה־פֶֽלֶא: נָטִֽיתָ יְמִינְךָ תִּבְלָעֵֽמוֹ אָֽרֶץ: נָחִֽיתָ בְחַסְדְּךָ עַם־זוּ גָּאָֽלְתָּ נֵהַֽלְתָּ בְעָזְּךָ אֶל־נְוֵה קָדְשֶֽׁךָ: שָֽׁמְעוּ עַמִּים יִרְגָּזוּן חִיל אָחַז ישְׁבֵי פְּלָֽשֶׁת: אָז נִבְהֲלוּ אַלּוּפֵי אֱדוֹם אֵילֵי מוֹאָב יֹֽאחֲזֵֽמוֹ רָֽעַד נָמֹֽגוּ כֹּל ישְׁבֵי כְנָֽעַן: תִּפֹּל עֲלֵיהֶם אֵימָֽתָה וָפַֽחַד בִּגְדֹל זְרוֹעֲךָ יִדְּמוּ כָּאָֽבֶן עַד־יַֽעֲבֹר עַמְּךָ יְהֹוָה עַד־יַֽעֲבֹר עַם־זוּ קָנִֽיתָ: תְּבִאֵֽמוֹ וְתִטָּעֵֽמוֹ בְּהַר נַחֲלָתְךָ מָכוֹן לְשִׁבְתְּךָ פָּעַֽלְתָּ יְהֹוָה מִקְּדָשׁ אֲדֹנָי כּוֹנְנוּ יָדֶֽיךָ: יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה מַלְכוּתֵהּ קָאֵם לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: כִּי בָא סוּס פַּרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו בַּיָּם וַיָּֽשֶׁב יְהֹוָה עֲלֵהֶם אֶת־מֵי הַיָּם וּבְנֵי יִשְׂרָאֵל הָלְכוּ בַיַּבָּשָׁה בְּתוֹךְ הַיָּֽם: כִּי לַיהֹוָה הַמְּלוּכָה וּמשֵׁל בַּגּוֹיִם: **חזן: וְעָלוּ מוֹשִׁיעִים בְּהַר צִיּוֹן** לִשְׁפֹּט אֶת־הַר עֵשָׂו, וְהָיְתָה לַיהֹוָה הַמְּלוּכָה: **חזן: וְהָיָה יְהֹוָה לְמֶֽלֶךְ** עַל־כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:
+**וַיּֽוֹשַׁע יְהֹוָה** בַּיּוֹם הַהוּא אֶת־יִשְׂרָאֵל מִיַּד מִצְרָֽיִם וַיַּרְא יִשְׂרָאֵל אֶת־מִצְרַֽיִם מֵת עַל־שְׂפַת הַיָּם: **חזן: וַיַּרְא יִשְׂרָאֵל** אֶת־הַיָּד הַגְּדֹלָה אֲשֶׁר עָשָׂה יְהֹוָה בְּמִצְרַֽיִם וַיִּירְאוּ הָעָם אֶת יְהֹוָה וַיַּאֲמִֽינוּ בַּיהֹוָה וּבְמשֶׁה עַבְדּוֹ: **אָז יָשִׁיר** משֶׁה וּבְנֵי יִשְׂרָאֵל אֶת־הַשִּׁירָה הַזֹּאת לַיהֹוָה וַיֹּאמְרוּ לֵאמֹר אָשִֽׁירָה לַיהֹוָה כִּי־גָאֹה גָּאָה סוּס וְרֹכְבוֹ רָמָה בַיָּם: עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה זֶה אֵלִי וְאַנְוֵֽהוּ אֱלֹהֵי אָבִי וַאֲרֹמְמֶֽנְהוּ: יְהֹוָה אִישׁ מִלְחָמָה יְהֹוָה שְׁמוֹ: מַרְכְּבֹת פַּרְעֹה וְחֵילוֹ יָרָה בַיָּם וּמִבְחַר שָׁלִשָׁיו טֻבְּעוּ בְיַם־סוּף: תְּהֹמֹת יְכַסְיֻֽמוּ יָרְדוּ בִמְצוֹלֹת כְּמוֹ־אָֽבֶן: יְמִינְךָ יְהֹוָה נֶאְדָּרִי בַּכֹּֽחַ יְמִֽינְךָ יְהֹוָה תִּרְעַץ אוֹיֵב: וּבְרֹב גְּאוֹנְךָ תַּהֲרֹס קָמֶֽיךָ תְּשַׁלַּח חֲרֹנְךָ יֹֽאכְלֵמוֹ כַּקַּשׁ: וּבְרֽוּחַ אַפֶּֽיךָ נֶֽעֶרְמוּ מַֽיִם נִצְּבוּ כְמוֹ־נֵד נֹזְלִים קָפְאוּ תְהֹמֹת בְּלֶב־יָם: אָמַר אוֹיֵב אֶרְדֹּף אַשִּׂיג אֲחַלֵּק שָׁלָל תִּמְלָאֵֽמוֹ נַפְשִׁי אָרִיק חַרְבִּי תּוֹרִישֵֽׁמוֹ יָדִי: נָשַֽׁפְתָּ בְרוּחֲךָ כִּסָּֽמוֹ יָם צָלֲלוּ כַּעוֹפֶֽרֶת בְּמַֽיִם אַדִּירִים: מִי־כָמֹֽכָה בָּאֵלִם יְהֹוָה מִי כָּמֹֽכָה נֶאְדָּר בַּקֹּֽדֶשׁ נוֹרָא תְהִלֹּת עֹֽשֵׂה־פֶֽלֶא: נָטִֽיתָ יְמִינְךָ תִּבְלָעֵֽמוֹ אָֽרֶץ: נָחִֽיתָ בְחַסְדְּךָ עַם־זוּ גָּאָֽלְתָּ נֵהַֽלְתָּ בְעָזְּךָ אֶל־נְוֵה קָדְשֶֽׁךָ: שָֽׁמְעוּ עַמִּים יִרְגָּזוּן חִיל אָחַז ישְׁבֵי פְּלָֽשֶׁת: אָז נִבְהֲלוּ אַלּוּפֵי אֱדוֹם אֵילֵי מוֹאָב יֹֽאחֲזֵֽמוֹ רָֽעַד נָמֹֽגוּ כֹּל ישְׁבֵי כְנָֽעַן: תִּפֹּל עֲלֵיהֶם אֵימָֽתָה וָפַֽחַד בִּגְדֹל זְרוֹעֲךָ יִדְּמוּ כָּאָֽבֶן עַד־יַֽעֲבֹר עַמְּךָ יְהֹוָה עַד־יַֽעֲבֹר עַם־זוּ קָנִֽיתָ: תְּבִאֵֽמוֹ וְתִטָּעֵֽמוֹ בְּהַר נַחֲלָתְךָ מָכוֹן לְשִׁבְתְּךָ פָּעַֽלְתָּ יְהֹוָה מִקְּדָשׁ אֲדֹנָי כּוֹנְנוּ יָדֶֽיךָ: יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה מַלְכוּתֵהּ קָאֵם לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: כִּי בָא סוּס פַּרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו בַּיָּם וַיָּֽשֶׁב יְהֹוָה עֲלֵהֶם אֶת־מֵי הַיָּם וּבְנֵי יִשְׂרָאֵל הָלְכוּ בַיַּבָּשָׁה בְּתוֹךְ הַיָּֽם: כִּי לַיהֹוָה הַמְּלוּכָה וּמשֵׁל בַּגּוֹיִם: **חזן: וְעָלוּ מוֹשִׁיעִים בְּהַר צִיּוֹן** לִשְׁפֹּט אֶת־הַר עֵשָׂו, וְהָיְתָה לַיהֹוָה הַמְּלוּכָה: **חזן: וְהָיָה יְהֹוָה לְמֶֽלֶךְ** עַל־כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:
 
 
 **On that day,**¹⁵⁹ **Adonoy delivered** Yisrael from the hand of Mitzrayim, and Yisrael saw the Mitzriyim dead on the seashore. And Yisrael saw the great hand¹⁶⁰ which Adonoy wielded against Mitzrayim, and the people feared Adonoy, and they believed in Adonoy, and that Moshe was His servant. **Then Moshe** and the Children of Yisrael sang this song to Adonoy, and they said: I will sing to Adonoy for He is most high;¹⁶¹ the horse with its rider, He threw into the sea. The strength and retribution of God was the cause of my deliverance;¹⁶² this is my Almighty and I will glorify Him, God of my father and I will exalt Him. Adonoy is master of war Adonoy is His Name. Pharaoh's chariots and army, He hurled into the sea; and his elite officers were drowned in the Sea of Reeds. The deep waters covered them; they descended into the depths like stone. Your right hand Adonoy is adorned with power, Your right hand Adonoy crushes the enemy. And in Your great majesty, You destroyed Your opponents; You sent forth Your fury, it consumed them like straw.¹⁶³ And with the wind from Your nostrils the waters were heaped up, flowing water stood erect like a wall; the deep waters congealed in the heart of the sea.¹⁶⁴ The enemy (Pharaoh) said: “I will pursue [them], I will overtake [them], I will divide the spoils; I will satisfy myself; I will unsheathe my sword, my hand will destroy them. You blew with Your wind, the sea covered them; they sank like lead in the mighty waters.¹⁶⁵ Who is like You among the mighty, Adonoy! who is like You? [You are] adorned in holiness, awesome in praise, performing wonders.¹⁶⁶ You stretched out Your right hand, the earth swallowed them. You led in Your kindliness, the people whom You redeemed; You guided them with Your might to Your holy dwelling place. The peoples heard and trembled, pangs of fear gripped the inhabitants of Philistia.¹⁶⁷ Then the chieftains of Edom panicked, the mighty men of Moab were seized with trembling, all the inhabitants of Canaan melted away.¹⁶⁸ Terror and dread fall upon them; at the greatness of Your arm they were still as stone; until Your people cross over, Adonoy, until [they] cross over,¹⁶⁹ —the people You have acquired. You will bring them and plant them¹⁷⁰ on the mountain of Your inheritance, the place for Your habitation which You, Adonoy, have made; the Sanctuary, my Master, [which] Your hands established.¹⁷¹ Adonoy will reign forever and ever. Adonoy will reign forever and ever.¹⁷² Adonoy! His sovereignty is established forever and to all eternity.¹⁷³ When Pharaoh's horses, with his chariots, and his horsemen, went into the sea, Adonoy turned back on them the waters of the sea; and the Children of Yisrael walked on dry land in the midst of the sea.¹⁷⁴ For the kingship is Adonoy's and He rules over nations.¹⁷⁵ And deliverers will go up to Mount Tziyon to judge the mount of Esav, and the kingdom will be Adonoy's.¹⁷⁶ And Adonoy will be King over the whole earth; on that day Adonoy will be One and His Name One.¹⁷⁷
@@ -12576,7 +12576,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/9](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/9)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
@@ -12587,7 +12587,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/13](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/13)
 
 
-**בָּרְכוּ**אֶת יְהֹוָה הַמְבֹרָךְ:
+**בָּרְכוּ** אֶת יְהֹוָה הַמְבֹרָךְ:
 
 
 **Bless** Adonoy Who is blessed.
@@ -12598,7 +12598,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/15](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/15)
 
 
-**בָּרוּךְ**יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
+**בָּרוּךְ** יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:
 
 
 **Blessed** is Adonoy, Who is blessed forever and ever.
@@ -12657,7 +12657,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/24](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Yishtabach/r/24)
 
 
-**הַמֵּאִיר**לָאָֽרֶץ וְלַדָּרִים עָלֶֽיהָ בְּרַחֲמִים, וּבְטוּבוֹ מְחַדֵּשׁ בְּכָל יוֹם תָּמִיד מַעֲשֵׂה בְרֵאשִׁית: מָה־רַבּוּ מַעֲשֶֽׂיךָ יְהֹוָה, כֻּלָּם בְּחָכְמָה עָשִֽׂיתָ, מָלְאָה הָאָֽרֶץ קִנְיָנֶֽךָ: הַמֶּֽלֶךְ הַמְּרוֹמָם לְבַדּוֹ מֵאָז, הַמְּשֻׁבָּח וְהַמְּפֹאָר וְהַמִּתְנַשֵּׂא מִימוֹת עוֹלָם: אֱלֹהֵי עוֹלָם בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ אֲדוֹן עֻזֵּֽנוּ צוּר מִשְׂגַּבֵּֽנוּ מָגֵן יִשְׁעֵֽנוּ מִשְׂגָּב בַּעֲדֵֽנוּ: אֵל בָּרוּךְ גְּדוֹל דֵּעָה, הֵכִין וּפָעַל זָהֳרֵי חַמָּה, טוֹב יָצַר כָּבוֹד לִשְׁמוֹ, מְאוֹרוֹת נָתַן סְבִיבוֹת עֻזּוֹ, פִּנּוֹת צְבָאָיו קְדוֹשִׁים רוֹמְמֵי שַׁדַּי, תָּמִיד מְסַפְּרִים כְּבוֹד אֵל וּקְדֻשָּׁתוֹ: תִּתְבָּרֵךְ יְהֹוָה אֱלֹהֵֽינוּ עַל שֶֽׁבַח מַעֲשֵׂה יָדֶֽיךָ וְעַל מְאֽוֹרֵי אוֹר שֶׁעָשִֽׂיתָ יְפָאֲרֽוּךָ סֶּֽלָה:
+**הַמֵּאִיר** לָאָֽרֶץ וְלַדָּרִים עָלֶֽיהָ בְּרַחֲמִים, וּבְטוּבוֹ מְחַדֵּשׁ בְּכָל יוֹם תָּמִיד מַעֲשֵׂה בְרֵאשִׁית: מָה־רַבּוּ מַעֲשֶֽׂיךָ יְהֹוָה, כֻּלָּם בְּחָכְמָה עָשִֽׂיתָ, מָלְאָה הָאָֽרֶץ קִנְיָנֶֽךָ: הַמֶּֽלֶךְ הַמְּרוֹמָם לְבַדּוֹ מֵאָז, הַמְּשֻׁבָּח וְהַמְּפֹאָר וְהַמִּתְנַשֵּׂא מִימוֹת עוֹלָם: אֱלֹהֵי עוֹלָם בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ אֲדוֹן עֻזֵּֽנוּ צוּר מִשְׂגַּבֵּֽנוּ מָגֵן יִשְׁעֵֽנוּ מִשְׂגָּב בַּעֲדֵֽנוּ: אֵל בָּרוּךְ גְּדוֹל דֵּעָה, הֵכִין וּפָעַל זָהֳרֵי חַמָּה, טוֹב יָצַר כָּבוֹד לִשְׁמוֹ, מְאוֹרוֹת נָתַן סְבִיבוֹת עֻזּוֹ, פִּנּוֹת צְבָאָיו קְדוֹשִׁים רוֹמְמֵי שַׁדַּי, תָּמִיד מְסַפְּרִים כְּבוֹד אֵל וּקְדֻשָּׁתוֹ: תִּתְבָּרֵךְ יְהֹוָה אֱלֹהֵֽינוּ עַל שֶֽׁבַח מַעֲשֵׂה יָדֶֽיךָ וְעַל מְאֽוֹרֵי אוֹר שֶׁעָשִֽׂיתָ יְפָאֲרֽוּךָ סֶּֽלָה:
 
 
 **He illuminates** the earth [and provides light] for those who dwell on it with compassion;⁴ and in His goodness renews every day, continually,⁵ the work of creation. How many are Your works, Adonoy; You made them all with wisdom, the earth is full of Your possessions.⁶ The King Who alone is exalted from then,⁷ Who is praised and glorified and uplifted, from the beginning of time.⁸ Eternal God, in Your abundant mercy, have compassion on us, Master, Who is our strength, Rock, Who is our stronghold Shield, of our deliverance, [Be] a stronghold for us. The blessed Almighty, great in knowledge, prepared and made the rays of the sun. [The] Good [One] created [everything] for the glory of His Name:⁹ the luminaries He set around His strength (His throne). The chiefs of His hosts are holy beings,¹⁰ the exalters of Shadai¹¹ continually recount the glory of the Almighty¹² and His holiness. Be Blessed, Adonoy, our God, for the excellent works of Your hands, and for the light-giving luminaries which You made; they will glorify You forever.¹³
@@ -12783,7 +12783,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/4)
 
 
-**אֶת שֵׁם**הָאֵל הַמֶּֽלֶךְ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא קָדוֹשׁ הוּא: וְכֻלָּם מְקַבְּלִים עֲלֵיהֶם עֹל מַלְכוּת שָׁמַֽיִם זֶה מִזֶּה, וְנוֹתְנִים רְשׁוּת זֶה לָזֶה לְהַקְדִּישׁ לְיוֹצְרָם בְּנַֽחַת רֽוּחַ בְּשָׂפָה בְרוּרָה וּבִנְעִימָה, קְדֻשָּׁה כֻּלָּם כְּאֶחָד עוֹנִים וְאוֹמְרִים בְּיִרְאָה
+**אֶת שֵׁם** הָאֵל הַמֶּֽלֶךְ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא קָדוֹשׁ הוּא: וְכֻלָּם מְקַבְּלִים עֲלֵיהֶם עֹל מַלְכוּת שָׁמַֽיִם זֶה מִזֶּה, וְנוֹתְנִים רְשׁוּת זֶה לָזֶה לְהַקְדִּישׁ לְיוֹצְרָם בְּנַֽחַת רֽוּחַ בְּשָׂפָה בְרוּרָה וּבִנְעִימָה, קְדֻשָּׁה כֻּלָּם כְּאֶחָד עוֹנִים וְאוֹמְרִים בְּיִרְאָה
 
 
 **the Name** of the Almighty, the King, the Great, the Mighty, the awesome One; holy³⁶ is He. And they all take upon themselves the yoke³⁷ of Divine sovereignty one from the other, and give leave to one another³⁸ to sanctify their Former in a spirit of serenity with clear speech and pleasantness,³⁹ all exclaim Kedushah in unison, and reverently exclaim:
@@ -12800,7 +12800,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/5](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/5)
 
 
-**קָדוֹשׁ**קָדוֹשׁ, קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל־הָאָֽרֶץ כְּבוֹדוֹ:
+**קָדוֹשׁ** קָדוֹשׁ, קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל־הָאָֽרֶץ כְּבוֹדוֹ:
 
 
 “**Holy,** holy, holy is Adonoy of Hosts, the fullness of all the earth is His glory.”⁴⁰
@@ -13306,7 +13306,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/67](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Eil%20Adon/r/67)
 
 
-**לָאֵל**בָּרוּךְ
+**לָאֵל** בָּרוּךְ
 
 
 To the Blessed Almighty,
@@ -13440,7 +13440,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Recitation%20of%20Shema/r/10](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Recitation%20of%20Shema/r/10)
 
 
-**וַֽיֹּאמֶר֯**יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר: דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם וְנָתְנוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת: וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם֯ אֹ֯תוֹ וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ יְ֯הֹוָה וַעֲשִׂיתֶם֯ אֹ֯תָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם: לְמַֽעַן תִּזְכְּרוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם: אֲנִי יְהֹוָה אֱלֹהֵיכֶם֯ אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵ֯אֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים֯ אֲ֯נִי יְהֹוָה אֱלֹהֵיכֶם֯: אֱ֯מֶת
+**וַֽיֹּאמֶר֯** יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר: דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם וְנָתְנוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת: וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם֯ אֹ֯תוֹ וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ יְ֯הֹוָה וַעֲשִׂיתֶם֯ אֹ֯תָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם: לְמַֽעַן תִּזְכְּרוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם: אֲנִי יְהֹוָה אֱלֹהֵיכֶם֯ אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵ֯אֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים֯ אֲ֯נִי יְהֹוָה אֱלֹהֵיכֶם֯: אֱ֯מֶת
 
 
 **And** Adonoy spoke to Moshe saying: Speak to the children of Yisrael, and tell them⁷⁴ to make for themselves fringes on the corners of their garments throughout their generations; and they will place with the fringes of each corner a thread of blue. And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy,⁷⁵ and you will perform them; and you will not turn aside after your hearts⁷⁶ and after your eyes which cause you to go astray. In order that you will remember and perform all My commandments; and you will be holy unto your God. I am Adonoy, your God, Who brought you out of the land of Mitzrayim to be your God: I am Adonoy, your God—⁷⁷ —is true—
@@ -13486,7 +13486,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Recitation%20of%20Shema/r/16](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Recitation%20of%20Shema/r/16)
 
 
-**עֶזְרַת**אֲבוֹתֵֽינוּ אַתָּה הוּא מֵעוֹלָם מָגֵן וּמוֹשִֽׁיעַ לִבְנֵיהֶם אַחֲרֵיהֶם בְּכָל דּוֹר וָדוֹר: בְּרוּם עוֹלָם מוֹשָׁבֶֽךָ וּמִשְׁפָּטֶֽיךָ וְצִדְקָתְךָ עַד אַפְסֵי אָֽרֶץ: אַשְׁרֵי אִישׁ שֶׁיִּשְׁמַע לְמִצְוֹתֶֽיךָ וְתוֹרָתְךָ וּדְבָרְךָ יָשִׂים עַל לִבּוֹ: אֱמֶת אַתָּה הוּא אָדוֹן לְעַמֶּֽךָ וּמֶֽלֶךְ גִּבּוֹר לָרִיב רִיבָם: אֱמֶת אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךְ גּוֹאֵל וּמוֹשִֽׁיעַ: מִמִּצְרַֽיִם גְּאַלְתָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ וּמִבֵּית עֲבָדִים פְּדִיתָֽנוּ: כָּל בְּכוֹרֵיהֶם הָרָֽגְתָּ וּבְכוֹרְךָ גָּאָֽלְתָּ וְיַם סוּף בָּקַֽעְתָּ וְזֵדִים טִבַּֽעְתָּ וִידִידִים הֶעֱבַֽרְתָּ וַיְכַסּוּ מַֽיִם צָרֵיהֶם אֶחָד מֵהֶם לֹא נוֹתָר: עַל זֹאת שִׁבְּחוּ אֲהוּבִים וְרוֹמְמוּ אֵל וְנָתְנוּ יְדִידִים זְמִירוֹת שִׁירוֹת וְתִשְׁבָּחוֹת בְּרָכוֹת וְהוֹדָאוֹת לְמֶּֽלֶךְ אֵל חַי וְקַיָּם: רָם וְנִשָּׂא גָּדוֹל וְנוֹרָא מַשְׁפִּיל גֵּאִים וּמַגְבִּֽיהַּ שְׁפָלִים מוֹצִיא אֲסִירִים וּפוֹדֶה עֲנָוִים וְעוֹזֵר דַּלִּים וְעוֹנֶה לְעַמּוֹ בְּעֵת שַׁוְּעָם אֵלָיו: **חזן: תְּהִלּוֹת לְאֵל עֶלְיוֹן** בָּרוּךְ הוּא וּמְבֹרָךְ, משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְרוּ כֻלָּם:
+**עֶזְרַת** אֲבוֹתֵֽינוּ אַתָּה הוּא מֵעוֹלָם מָגֵן וּמוֹשִֽׁיעַ לִבְנֵיהֶם אַחֲרֵיהֶם בְּכָל דּוֹר וָדוֹר: בְּרוּם עוֹלָם מוֹשָׁבֶֽךָ וּמִשְׁפָּטֶֽיךָ וְצִדְקָתְךָ עַד אַפְסֵי אָֽרֶץ: אַשְׁרֵי אִישׁ שֶׁיִּשְׁמַע לְמִצְוֹתֶֽיךָ וְתוֹרָתְךָ וּדְבָרְךָ יָשִׂים עַל לִבּוֹ: אֱמֶת אַתָּה הוּא אָדוֹן לְעַמֶּֽךָ וּמֶֽלֶךְ גִּבּוֹר לָרִיב רִיבָם: אֱמֶת אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךְ גּוֹאֵל וּמוֹשִֽׁיעַ: מִמִּצְרַֽיִם גְּאַלְתָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ וּמִבֵּית עֲבָדִים פְּדִיתָֽנוּ: כָּל בְּכוֹרֵיהֶם הָרָֽגְתָּ וּבְכוֹרְךָ גָּאָֽלְתָּ וְיַם סוּף בָּקַֽעְתָּ וְזֵדִים טִבַּֽעְתָּ וִידִידִים הֶעֱבַֽרְתָּ וַיְכַסּוּ מַֽיִם צָרֵיהֶם אֶחָד מֵהֶם לֹא נוֹתָר: עַל זֹאת שִׁבְּחוּ אֲהוּבִים וְרוֹמְמוּ אֵל וְנָתְנוּ יְדִידִים זְמִירוֹת שִׁירוֹת וְתִשְׁבָּחוֹת בְּרָכוֹת וְהוֹדָאוֹת לְמֶּֽלֶךְ אֵל חַי וְקַיָּם: רָם וְנִשָּׂא גָּדוֹל וְנוֹרָא מַשְׁפִּיל גֵּאִים וּמַגְבִּֽיהַּ שְׁפָלִים מוֹצִיא אֲסִירִים וּפוֹדֶה עֲנָוִים וְעוֹזֵר דַּלִּים וְעוֹנֶה לְעַמּוֹ בְּעֵת שַׁוְּעָם אֵלָיו: **חזן: תְּהִלּוֹת לְאֵל עֶלְיוֹן** בָּרוּךְ הוּא וּמְבֹרָךְ, משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְרוּ כֻלָּם:
 
 
 **The help⁸³ of our fathers** You have always been. A Shield and a Deliverer to their children after them in every generation. The heights of the universe, is Your habitation, and Your judgments and Your righteousness [reach] to the ends of the earth.⁸⁴ Fortunate is man who heeds Your commandments; and Your Torah and Your word⁸⁵ he takes to his heart. Truly, You are the Master of Your people and a mighty King to defend their cause. Truly, You are First and You are Last,⁸⁶ and besides You we have no king, redeemer, or deliverer. You redeemed us from Mitzrayim, Adonoy, our God, from the house of bondage You liberated us. All their firstborn You slew, and Your firstborn You redeemed.⁸⁷ The Sea of Reeds, You split, and the wicked, You drowned. You caused the beloved ones to pass through, while the waters covered their enemies; not one of them remained. Because of this, the beloved ones praised and exalted the Almighty; and the beloved ones offered hymns, songs, and praises, blessings and thanksgiving to the King, the Almighty, [Who is] living and enduring. (He is) exalted and uplifted, great and awesome; He humbles the haughty and raises the lowly;⁸⁸ He frees the captives and redeems the humble, (and) helps the impoverished,⁸⁹ and He answers His people when they cry out to Him. Praises to the most high Almighty blessed is He,⁹⁰ and He is blessed.⁹¹ Moshe and the Children of Yisrael sang a song to You with great joy, and they all proclaimed:
@@ -13573,7 +13573,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/3)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -13743,7 +13743,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/17](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/17)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -13754,7 +13754,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/18)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -13776,7 +13776,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/20](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/20)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -13787,7 +13787,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/21](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/21)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
 
 
 **And** You gave us Adonoy, our God, in love,
@@ -13847,7 +13847,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/28](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/28)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -13858,7 +13858,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/29](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/29)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -13912,7 +13912,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/32](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/32)
 
 
-**רְצֵה**יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
+**רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
 
 
 **Be pleased,** Adonoy, our God, with Your people Yisrael and their prayer; and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Yisrael; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Yisrael. And may our eyes behold Your merciful return to Tziyon. Blessed are You, Adonoy, Who returns His Divine Presence to Tziyon.
@@ -13978,7 +13978,7 @@ And all the living shall thank You forever and praise Your Name with sincerity t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/40](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Amidah/r/40)
 
 
-**שִׂים**שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ: בְּסֵֽפֶר חַיִּים בְּרָכָה וְשָׁלוֹם וּפַרְנָסָה טוֹבָה נִזָּכֵר וְנִכָּתֵב לְפָנֶֽיךָ אֲנַֽחְנוּ וְכָל עַמְּךָ בֵּית יִשְׂרָאֵל לְחַיִּים טוֹבִים וּלְשָׁלוֹם: בָּרוּךְ אַתָּה יְהֹוָה עֹשֶׂה הַשָּׁלוֹם: הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם:
+**שִׂים** שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ: בְּסֵֽפֶר חַיִּים בְּרָכָה וְשָׁלוֹם וּפַרְנָסָה טוֹבָה נִזָּכֵר וְנִכָּתֵב לְפָנֶֽיךָ אֲנַֽחְנוּ וְכָל עַמְּךָ בֵּית יִשְׂרָאֵל לְחַיִּים טוֹבִים וּלְשָׁלוֹם: בָּרוּךְ אַתָּה יְהֹוָה עֹשֶׂה הַשָּׁלוֹם: הַמְּבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם:
 
 
 Grant peace, goodness, and blessing, favor, kindness and compassion upon us and upon all Yisrael, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace. And may it be good in Your eyes and to bless Your people Yisrael, at all times and at every moment with Your peace. In the book of life, blessing, peace and abundant maintenance, may we be remembered and inscribed before You; we and all Your people, the House of Yisrael for a good life and peace. 
@@ -14905,7 +14905,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -14930,7 +14930,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/6](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/6)
 
 
-**אֵימֶֽךָ**נָשָֽׂאתִי חִין בְּעָרְכִי. בְּמַלְאֲכוּת עַמְּךָ בֶּֽרֶךְ בְּבָרְכִי: גּוֹחִי מִבֶּֽטֶן הַגִּיהַּ חָשְׁכִּי. דַּבֵּר צָחוֹת וּבַאֲמִתְּךָ הַדְרִיכִי: הוֹרֵֽנִי שְׁפֹךְ שִֽׂיחַ עָרֵב. וְלוֹנְנִי בְצִלְּךָ אוֹתִי לְקָרֵב: זַֽעַק יוּפַק בְּכִוּוּן קֶֽרֶב. חַלּוֹתִי פָנֶֽיךָ וְצִדְקָתְךָ תְקָרֵב: טְהוֹר עֵינַיִם מְאֹד נַעֲלָה. יַדְּעֵֽנִי בִין עֵֽרֶךְ תְּפִלָּה: כַּדָּת לְחַנֵּן בְּלִי תִפְלָה. לְהַמְצִיא לְשׁוֹלְחַי אֶֽרֶךְ וּתְעָלָה: מִפְתַּח שְׂפָתַי תְּבָרֵר וּתְיַשֵּׁר. נִדְבוֹת פִּי רְצֵה וְהַכְשֵׁר: סֵדֶר הֲגִיגִי כְּשַׁי יִתָּשֵׁר. עֶֽתֶר פִּצְחִי כְּזִלַּת חֶֽשֶׁר: פְּעָמַי הָכֵן פְּצוֹתִי מִכֶּֽשֶׁל. צוּר תְּמֹךְ אֲשׁוּרַי מֵהִנָּשֵׁל: קוֹמְמֵֽנִי וְחַזְּקֵֽנִי מֵרִפְיוֹן וָחֵֽשֶׁל. רְצוֹת אֲמָרַי וְלֹא אֶכָּשֵׁל: שָׁמְרֵֽנִי כְּאִישׁוֹן מִפֶּֽלֶץ וּבְעָתָה. שׁוּר בְּשִׁפְלוּתִי וּלְכָה לִישׁוּעָֽתָה: תָּחוֹן דִּכְאוּתִי כִּלְחוֹזָךְ פַּֽצְתָּ. תְּרַחֵם עַל בֵּן אִמַּֽצְתָּ:
+**אֵימֶֽךָ** נָשָֽׂאתִי חִין בְּעָרְכִי. בְּמַלְאֲכוּת עַמְּךָ בֶּֽרֶךְ בְּבָרְכִי: גּוֹחִי מִבֶּֽטֶן הַגִּיהַּ חָשְׁכִּי. דַּבֵּר צָחוֹת וּבַאֲמִתְּךָ הַדְרִיכִי: הוֹרֵֽנִי שְׁפֹךְ שִֽׂיחַ עָרֵב. וְלוֹנְנִי בְצִלְּךָ אוֹתִי לְקָרֵב: זַֽעַק יוּפַק בְּכִוּוּן קֶֽרֶב. חַלּוֹתִי פָנֶֽיךָ וְצִדְקָתְךָ תְקָרֵב: טְהוֹר עֵינַיִם מְאֹד נַעֲלָה. יַדְּעֵֽנִי בִין עֵֽרֶךְ תְּפִלָּה: כַּדָּת לְחַנֵּן בְּלִי תִפְלָה. לְהַמְצִיא לְשׁוֹלְחַי אֶֽרֶךְ וּתְעָלָה: מִפְתַּח שְׂפָתַי תְּבָרֵר וּתְיַשֵּׁר. נִדְבוֹת פִּי רְצֵה וְהַכְשֵׁר: סֵדֶר הֲגִיגִי כְּשַׁי יִתָּשֵׁר. עֶֽתֶר פִּצְחִי כְּזִלַּת חֶֽשֶׁר: פְּעָמַי הָכֵן פְּצוֹתִי מִכֶּֽשֶׁל. צוּר תְּמֹךְ אֲשׁוּרַי מֵהִנָּשֵׁל: קוֹמְמֵֽנִי וְחַזְּקֵֽנִי מֵרִפְיוֹן וָחֵֽשֶׁל. רְצוֹת אֲמָרַי וְלֹא אֶכָּשֵׁל: שָׁמְרֵֽנִי כְּאִישׁוֹן מִפֶּֽלֶץ וּבְעָתָה. שׁוּר בְּשִׁפְלוּתִי וּלְכָה לִישׁוּעָֽתָה: תָּחוֹן דִּכְאוּתִי כִּלְחוֹזָךְ פַּֽצְתָּ. תְּרַחֵם עַל בֵּן אִמַּֽצְתָּ:
 
 
 I bear Your awe as I set forth my plea, in the service of Your people, I bend my knees. You [Who] took me out of the womb, brighten my darkness; let me speak clearly, and lead me in Your truth. Teach me to pour forth sweet meditation, and shelter me in Your shadow; bring me near to You. My cry comes forth with deep concentration; I seek Your Presence; and may Your righteousness be near. [God], Pure of sight and greatly exalted, grant me understanding to set forth my prayer, properly to entreat You—without fault, to find healing relief for those who sent me. The opening [words] of my lips, purify and set straight. [With] the offerings of my mouth, be pleased, and make them worthy; may the order of my prayer, be pleasing as a sacrifice, may my plea be [welcome] as raindrops. Direct my steps that my speech not falter, [my] Rock, support my steps from falling; uphold and strengthen me from weakness and exhaustion, be pleased with my words and let me not stumble. Preserve me as the apple of Your eye, [keep me] from trembling and terror; regard my low state and come [be my] deliverance. Be gracious to me for my spirit is broken, as You spoke to Your prophet, have compassion on the son You strengthened.
@@ -15058,7 +15058,7 @@ And You are faithful to restore the dead to life. Blessed are You, Adonoy, Resur
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/21](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Reader%27s%20Repetition%20of%20the%20Amidah/r/21)
 
 
-**יִמְלֹךְ**יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל. אֵל נָא:
+**יִמְלֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל. אֵל נָא:
 
 
 Adonoy will reign forever; your God, Tziyon, throughout all generations! Praise God. And You, Holy One, are enthroned upon the praises of Yisrael. Almighty, we beseech You.
@@ -16996,7 +16996,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/35](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/35)
 
 
-**חֲמֹל**עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
+**חֲמֹל** עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
 
 
 **Have** compassion upon Your works, and rejoice in Your works; and let those who trust in You say— when You justify those borne by You— “Be sanctified, [our] Master over all Your works.” For those who sanctify You are themselves hallowed in Your holiness; becoming to the Holy One is the glory of those who are holy.
@@ -17029,7 +17029,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/38](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/38)
 
 
-**וּבְכֵן**יִתְקַדַּשׁ שִׁמְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל יִשְׂרָאֵל עַמֶּֽךָ וְעַל יְרוּשָׁלַֽיִם עִירֶֽךָ וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וְעַל מַלְכוּת בֵּית דָּוִד מְשִׁיחֶֽךָ וְעַל מְכוֹנְךָ וְהֵיכָלֶֽךָ:
+**וּבְכֵן** יִתְקַדַּשׁ שִׁמְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל יִשְׂרָאֵל עַמֶּֽךָ וְעַל יְרוּשָׁלַֽיִם עִירֶֽךָ וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וְעַל מַלְכוּת בֵּית דָּוִד מְשִׁיחֶֽךָ וְעַל מְכוֹנְךָ וְהֵיכָלֶֽךָ:
 
 
 **And thus** may Your Name be hallowed Adonoy, our God, over Yisrael, Your people, over Yerushalayim, Your city, over Tziyon, the dwelling place of Your glory, over the kingship of the House of Dovid, Your anointed, and over Your [holy] Dwelling, and Your Sanctuary.
@@ -17356,7 +17356,7 @@ You alone will be exalted, and reign over all in unity; as it is said by the han
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/77](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/77)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -17367,7 +17367,7 @@ You alone will be exalted, and reign over all in unity; as it is said by the han
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/78](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Kedushah/r/78)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -17381,7 +17381,7 @@ You alone will be exalted, and reign over all in unity; as it is said by the han
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/1)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -17392,7 +17392,7 @@ You alone will be exalted, and reign over all in unity; as it is said by the han
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/2)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
 
 
 **And** You gave us Adonoy, our God, in love,
@@ -17447,7 +17447,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/9](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/9)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -17646,7 +17646,7 @@ Remember to us the covenant of the ancestors, as You promised, “And I will rem
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/34](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/34)
 
 
-**שְׁמַע**קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם: אֲמָרֵֽינוּ הַאֲזִֽינָה יְהֹוָה בִּֽינָה הֲגִיגֵֽנוּ: יִהְיוּ לְרָצוֹן אִמְרֵי פִֽינוּ וְהֶגְיוֹן לִבֵּֽנוּ לְפָנֶֽיךָ יְהֹוָה צוּרֵֽנוּ וְגוֹאֲלֵֽנוּ: אַל תַּשְׁלִיכֵֽנוּ מִלְּפָנֶֽיךָ וְרֽוּחַ קָדְשְׁךָ אַל תִּקַּח מִמֶּֽנּוּ: אַל תַּשְׁלִיכֵֽנוּ לְעֵת זִקְנָה כִּכְלוֹת כֹּחֵֽנוּ אַל תַּעַזְבֵֽנוּ: אַל תַּעַזְבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַל תִּרְחַק מִמֶּֽנּוּ: עֲשֵׂה עִמָּֽנוּ אוֹת לְטוֹבָה וְיִרְאוּ שׂוֹנְאֵֽינוּ וְיֵבֽשׁוּ כִּי אַתָּה יְהֹוָה עֲזַרְתָּֽנוּ וְנִחַמְתָּֽנוּ: כִּי לְךָ יְהֹוָה הוֹחָֽלְנוּ אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהֵֽינוּ:
+**שְׁמַע** קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם: אֲמָרֵֽינוּ הַאֲזִֽינָה יְהֹוָה בִּֽינָה הֲגִיגֵֽנוּ: יִהְיוּ לְרָצוֹן אִמְרֵי פִֽינוּ וְהֶגְיוֹן לִבֵּֽנוּ לְפָנֶֽיךָ יְהֹוָה צוּרֵֽנוּ וְגוֹאֲלֵֽנוּ: אַל תַּשְׁלִיכֵֽנוּ מִלְּפָנֶֽיךָ וְרֽוּחַ קָדְשְׁךָ אַל תִּקַּח מִמֶּֽנּוּ: אַל תַּשְׁלִיכֵֽנוּ לְעֵת זִקְנָה כִּכְלוֹת כֹּחֵֽנוּ אַל תַּעַזְבֵֽנוּ: אַל תַּעַזְבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַל תִּרְחַק מִמֶּֽנּוּ: עֲשֵׂה עִמָּֽנוּ אוֹת לְטוֹבָה וְיִרְאוּ שׂוֹנְאֵֽינוּ וְיֵבֽשׁוּ כִּי אַתָּה יְהֹוָה עֲזַרְתָּֽנוּ וְנִחַמְתָּֽנוּ: כִּי לְךָ יְהֹוָה הוֹחָֽלְנוּ אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהֵֽינוּ:
 
 
 **Hear** our voice, Adonoy, our God; spare us and have compassion on us, and accept our prayers mercifully and willingly. Lead us back to You, Adonoy and we shall find the way back; renew our days as of old. Give ear to our words, Adonoy! Consider our meditations. May the words of our mouths be acceptable — and the thoughts of our hearts—before You, Adonoy, our Rock, and our Redeemer. Cast us not away from Your Presence, and Your holy spirit take not from us. Do not cast us off in time of old age, when our strength fails, do not forsake us. Forsake us not, Adonoy, our God, be not far removed from us. Give us a sign of Your goodness that our enemies may see it and be ashamed; for You, Adonoy, have helped us and comforted us. For You, Adonoy, do we wait, You will answer us, our Master, our God.
@@ -18536,7 +18536,7 @@ And You, Merciful One, accept the penitent. Concerning repentance, You promised 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/121](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Sanctification%20of%20the%20Day/r/121)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -19185,7 +19185,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Avinu%20Malkenu/r/49](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Avinu%20Malkenu/r/49)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be acceptance of the prayers and supplications of the entire House of Yisrael before their Father in heaven. And say, Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -19310,7 +19310,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Mourner%27s%20Kaddish/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/The%20Morning%20Prayers,_Mourner%27s%20Kaddish/r/1)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -19470,7 +19470,7 @@ Yours, Adonoy, is the greatness, the might, the glory, the victory, and the beau
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Berich%20Shemei/r/11](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Berich%20Shemei/r/11)
 
 
-**אָב הָרַחֲמִים**הוּא יְרַחֵם עַם עֲמוּסִים וְיִזְכֹּר בְּרִית אֵיתָנִים וְיַצִּיל נַפְשׁוֹתֵֽינוּ מִן הַשָּׁעוֹת הָרָעוֹת וְיִגְעַר בְּיֵֽצֶר הָרָע מִן הַנְּשׂוּאִים וְיָחוֹן אוֹתָֽנוּ לִפְלֵיטַת עוֹלָמִים וִימַלֵּא מִשְׁאֲלוֹתֵֽינוּ בְּמִדָּה טוֹבָה יְשׁוּעָה וְרַחֲמִים:
+**אָב הָרַחֲמִים** הוּא יְרַחֵם עַם עֲמוּסִים וְיִזְכֹּר בְּרִית אֵיתָנִים וְיַצִּיל נַפְשׁוֹתֵֽינוּ מִן הַשָּׁעוֹת הָרָעוֹת וְיִגְעַר בְּיֵֽצֶר הָרָע מִן הַנְּשׂוּאִים וְיָחוֹן אוֹתָֽנוּ לִפְלֵיטַת עוֹלָמִים וִימַלֵּא מִשְׁאֲלוֹתֵֽינוּ בְּמִדָּה טוֹבָה יְשׁוּעָה וְרַחֲמִים:
 
 
 May the Father of mercy have compassion on the people borne⁶ by Him, and may He remember the covenant with the patriarchs; may He rescue our souls from evil times; and may He rebuke the Evil Impulse from those who have been carried⁶ by Him; and may He graciously grant us eternal survival; and fulfill our requests in beneficent measure, [for] deliverance and compassion.
@@ -19485,7 +19485,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Berich%20Shemei/r/13](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Berich%20Shemei/r/13)
 
 
-**וְיַעֲזוֹר**וְיָגֵן וְיוֹשִֽׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן. הַכֹּל הָבוּ גֹֽדֶל לֵאלֹהֵֽינוּ וּתְנוּ כָבוֹד לַתּוֹרָה. כֹּהֵן קְרָב. יַעֲמֹד (פב"פ) הַכֹּהֵן. בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ:
+**וְיַעֲזוֹר** וְיָגֵן וְיוֹשִֽׁיעַ לְכָל הַחוֹסִים בּוֹ וְנֹאמַר אָמֵן. הַכֹּל הָבוּ גֹֽדֶל לֵאלֹהֵֽינוּ וּתְנוּ כָבוֹד לַתּוֹרָה. כֹּהֵן קְרָב. יַעֲמֹד (פב"פ) הַכֹּהֵן. בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ:
 
 
 **May** He help, shield, and deliver all who take refuge in Him, and let us say: Amein. Let us all ascribe greatness to our God and give honor to the Torah. Let the Kohein come forward. Arise, son of , the Kohein, Blessed is He Who gave the Torah to His people, Yisrael, in His holiness.
@@ -19678,7 +19678,7 @@ And on the tenth [day] of this seventh month, a day of holy assembly it shall be
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Berachos%20for%20the%20Haftarah/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Berachos%20for%20the%20Haftarah/r/3)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָֽעוֹלָם. אֲשֶׁר בָּחַר בִּנְבִיאִים טוֹבִים. וְרָצָה בְדִבְרֵיהֶם. הַנֶּאֱמָרִים בֶּאֱמֶת: בָּרוּךְ אַתָּה יְהֹוָה. הַבּוֹחֵר בַּתּוֹרָה. וּבְמשֶׁה עַבְדּוֹ. וּבְיִשְׂרָאֵל עַמּוֹ. וּבִנְבִיאֵי הָאֱמֶת וָצֶֽדֶק:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָֽעוֹלָם. אֲשֶׁר בָּחַר בִּנְבִיאִים טוֹבִים. וְרָצָה בְדִבְרֵיהֶם. הַנֶּאֱמָרִים בֶּאֱמֶת: בָּרוּךְ אַתָּה יְהֹוָה. הַבּוֹחֵר בַּתּוֹרָה. וּבְמשֶׁה עַבְדּוֹ. וּבְיִשְׂרָאֵל עַמּוֹ. וּבִנְבִיאֵי הָאֱמֶת וָצֶֽדֶק:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Who chose good prophets,¹⁶ and was pleased with their words¹⁷ which were spoken in truth. Blessed are You, Adonoy, Who chooses the Torah and Moshe, His servant, and Yisrael, His people, and the prophets of truth and righteousness.
@@ -19707,7 +19707,7 @@ And He said: Pave the way, clear the path, lift up the stumbling-blocks from the
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Haftarah%20for%20Yom%20Kippur%20Morning/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Haftarah%20for%20Yom%20Kippur%20Morning/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם. צוּר כָּל הָעֽוֹלָמִים. צַדִּיק בְּכָל־הַדּוֹרוֹת. הָאֵל הַנֶּאֱמָן. הָאוֹמֵר וְעוֹשֶׂה. הַמְדַבֵּר וּמְקַיֵּם. שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶֽדֶק: נֶאֱמָן אַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ. וְנֶאֱמָנִים דְּבָרֶֽיךָ. וְדָבָר אֶחָד מִדְּבָרֶֽיךָ. אָחוֹר לֹא־יָשׁוּב רֵיקָם. כִּי אֵל מֶֽלֶךְ נֶֽאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה. הָאֵל הַנֶּאֱמָן בְּכָל־דְּבָרָיו:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם. צוּר כָּל הָעֽוֹלָמִים. צַדִּיק בְּכָל־הַדּוֹרוֹת. הָאֵל הַנֶּאֱמָן. הָאוֹמֵר וְעוֹשֶׂה. הַמְדַבֵּר וּמְקַיֵּם. שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶֽדֶק: נֶאֱמָן אַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ. וְנֶאֱמָנִים דְּבָרֶֽיךָ. וְדָבָר אֶחָד מִדְּבָרֶֽיךָ. אָחוֹר לֹא־יָשׁוּב רֵיקָם. כִּי אֵל מֶֽלֶךְ נֶֽאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה. הָאֵל הַנֶּאֱמָן בְּכָל־דְּבָרָיו:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Rock of all the worlds, Righteous in all generations, the Almighty, the Faithful One, Who says and does, Who speaks and fulfills, for all His words are true and right. Dependable are You, Adonoy, our God, and dependable are Your words, and not one of Your words is ever retracted unfulfilled, for You are the Almighty, a King who is dependable and merciful. Blessed are You, Adonoy, the Almighty Who is dependable in all His words.
@@ -19766,7 +19766,7 @@ For the Torah, for the Divine Service for the Prophets,
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Yekum%20Purkon/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Reading%20of%20the%20Torah,_Yekum%20Purkon/r/1)
 
 
-**יְקוּם פֻּרְקָן**מִן שְׁמַיָּא חִנָּא וְחִסְדָּא וְרַחֲמֵי וְחַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְסִיַּעְתָּא דִשְׁמַיָּא וּבַרְיוּת גּוּפָא וּנְהוֹרָא מַעַלְיָא. זַרְעָא חַיָּא וְקַיָּמָא. זַרְעָא דִּי לָא יִפְסוֹק וְדִי לָא יִבְטוֹל מִפִּתְגָּמֵי אוֹרַיְתָא: לְמָרָנָן וְרַבָּנָן חֲבוּרָתָא קַדִּישָׁתָא. דִּי בְאַרְעָא דְיִשְׂרָאֵל וְדִי בְּבָבֶל. לְרֵישֵׁי כַלֵּי וּלְרֵישֵׁי גַלְוָתָא וּלְרֵישֵׁי מְתִיבָתָא וּלְדַיָּנֵי דִי בָבָא: לְכָל תַּלְמִידֵיהוֹן וּלְכָל תַּלְמִידֵי תַלְמִידֵיהוֹן וּלְכָל מָאן דְּעָסְקִין בְּאוֹרַיְתָא. מַלְכָּא דְעָלְמָא יְבָרֵךְ יַתְהוֹן יַפִּישׁ חַיֵּיהוֹן וְיַסְגֵּא יוֹמֵיהוֹן וְיִתֵּן אַרְכָא לִשְׁנֵיהוֹן וְיִתְפָּרְקוּן וְיִשְׁתֵּזְבוּן מִן כָּל עָקָא וּמִן כָּל מַרְעִין בִּישִׁין. מָרָן דִּי בִשְׁמַיָּא יְהֵא בְסַעְדְּהוֹן כָּל זְמַן וְעִדָּן. וְנֹאמַר אָמֵן:
+**יְקוּם פֻּרְקָן** מִן שְׁמַיָּא חִנָּא וְחִסְדָּא וְרַחֲמֵי וְחַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְסִיַּעְתָּא דִשְׁמַיָּא וּבַרְיוּת גּוּפָא וּנְהוֹרָא מַעַלְיָא. זַרְעָא חַיָּא וְקַיָּמָא. זַרְעָא דִּי לָא יִפְסוֹק וְדִי לָא יִבְטוֹל מִפִּתְגָּמֵי אוֹרַיְתָא: לְמָרָנָן וְרַבָּנָן חֲבוּרָתָא קַדִּישָׁתָא. דִּי בְאַרְעָא דְיִשְׂרָאֵל וְדִי בְּבָבֶל. לְרֵישֵׁי כַלֵּי וּלְרֵישֵׁי גַלְוָתָא וּלְרֵישֵׁי מְתִיבָתָא וּלְדַיָּנֵי דִי בָבָא: לְכָל תַּלְמִידֵיהוֹן וּלְכָל תַּלְמִידֵי תַלְמִידֵיהוֹן וּלְכָל מָאן דְּעָסְקִין בְּאוֹרַיְתָא. מַלְכָּא דְעָלְמָא יְבָרֵךְ יַתְהוֹן יַפִּישׁ חַיֵּיהוֹן וְיַסְגֵּא יוֹמֵיהוֹן וְיִתֵּן אַרְכָא לִשְׁנֵיהוֹן וְיִתְפָּרְקוּן וְיִשְׁתֵּזְבוּן מִן כָּל עָקָא וּמִן כָּל מַרְעִין בִּישִׁין. מָרָן דִּי בִשְׁמַיָּא יְהֵא בְסַעְדְּהוֹן כָּל זְמַן וְעִדָּן. וְנֹאמַר אָמֵן:
 
 
 **May** there arise deliverance from Heaven— favor, kindliness, compassion, long life, ample sustenance, Heavenly assistance, physical health, good vision,¹ and living, thriving children, children who will not interrupt nor desist from studying the words of the Torah— For our masters, and our sages, the holy fellowships, in the land of Yisrael and in Babylonia. For the heads of Torah assemblies,² for the heads of the communities in exile, for the heads of the yeshivos, and for the judges in the gateways;³ for all their disciples, and for all the disciples of their disciples, and for all who occupy themselves with Torah, the King of the Universe will bless them, prolong their lifespans, increase their days, and give length to their years. And they will be delivered and saved from all distress and from all severe illness. The Master in heaven, will help them at all times and at every season. And let us say Amein.
@@ -19902,7 +19902,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Memorial%20Services/r/17](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Memorial%20Services/r/17)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
+**אַשְׁרֵי** יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
 
 
 **Fortunate** are those who dwell in Your house; may they continue to praise You, Selah. Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God. A praise by Dovid! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words of Your wonders I will speak. Of Your awesome might, they will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful, slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You. Of the honor of Your Kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His Kingship. Your Kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds. Adonoy is near to all who call upon Him, to all who call upon Him in truth. The will of those who fear Him, He fulfills; He hears their cry and delivers them. Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His Holy Name forever and ever. And we will bless God from now forever. Praise God.
@@ -20040,7 +20040,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -20172,7 +20172,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/18)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -20183,7 +20183,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/19)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -20205,7 +20205,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/21](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/21)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -20216,7 +20216,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/22](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/22)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
 
 
 **And** You gave us Adonoy, our God, in love,
@@ -20241,7 +20241,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/24](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/24)
 
 
-**וּמִפְּנֵי**חֲטָאֵֽינוּ גָּלִֽינוּ מֵאַרְצֵֽנוּ וְנִתְרַחַֽקְנוּ מֵעַל אַדְמָתֵֽנוּ וְאֵין אֲנַֽחְנוּ יְכוֹלִים לַעֲשׂוֹת חוֹבוֹתֵֽינוּ בְּבֵית בְּחִירָתֶֽךָ בַּבַּֽיִת הַגָּדוֹל וְהַקָּדוֹשׁ שֶׁנִּקְרָא שִׁמְךָ עָלָיו מִפְּנֵי הַיָּד שֶׁנִּשְׁתַּלְּחָה בְּמִקְדָּשֶֽׁךָ: יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ מֶֽלֶךְ רַחֲמָן שֶׁתָּשׁוּב וּתְרַחֵם עָלֵֽינוּ וְעַל מִקְדָּשְׁךָ בְּרַחֲמֶֽיךָ הָרַבִּים וְתִבְנֵֽהוּ מְהֵרָה וּתְגַדֵּל כְּבוֹדוֹ: אָבִֽינוּ מַלְכֵּֽנוּ גַּלֵּה כְּבוֹד מַלְכוּתְךָ עָלֵֽינוּ מְהֵרָה וְהוֹפַע וְהִנָּשֵׂא עָלֵֽינוּ לְעֵינֵי כָּל חָי וְקָרֵב פְּזוּרֵֽינוּ מִבֵּין הַגּוֹיִם וּנְפוּצוֹתֵֽינוּ כַּנֵּס מִיַּרְכְּתֵי אָֽרֶץ. וַהֲבִיאֵֽנוּ לְצִיּוֹן עִירְךָ בְּרִנָּה וְלִירוּשָׁלַֽיִם בֵּית מִקְדָּשְׁךָ בְּשִׂמְחַת עוֹלָם. וְשָׁם נַעֲשֶׂה לְפָנֶֽיךָ אֶת קָרְבְּנוֹת חוֹבוֹתֵֽינוּ תְּמִידִים כְּסִדְרָם וּמוּסָפִים כְּהִלְכָתָם:
+**וּמִפְּנֵי** חֲטָאֵֽינוּ גָּלִֽינוּ מֵאַרְצֵֽנוּ וְנִתְרַחַֽקְנוּ מֵעַל אַדְמָתֵֽנוּ וְאֵין אֲנַֽחְנוּ יְכוֹלִים לַעֲשׂוֹת חוֹבוֹתֵֽינוּ בְּבֵית בְּחִירָתֶֽךָ בַּבַּֽיִת הַגָּדוֹל וְהַקָּדוֹשׁ שֶׁנִּקְרָא שִׁמְךָ עָלָיו מִפְּנֵי הַיָּד שֶׁנִּשְׁתַּלְּחָה בְּמִקְדָּשֶֽׁךָ: יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ מֶֽלֶךְ רַחֲמָן שֶׁתָּשׁוּב וּתְרַחֵם עָלֵֽינוּ וְעַל מִקְדָּשְׁךָ בְּרַחֲמֶֽיךָ הָרַבִּים וְתִבְנֵֽהוּ מְהֵרָה וּתְגַדֵּל כְּבוֹדוֹ: אָבִֽינוּ מַלְכֵּֽנוּ גַּלֵּה כְּבוֹד מַלְכוּתְךָ עָלֵֽינוּ מְהֵרָה וְהוֹפַע וְהִנָּשֵׂא עָלֵֽינוּ לְעֵינֵי כָּל חָי וְקָרֵב פְּזוּרֵֽינוּ מִבֵּין הַגּוֹיִם וּנְפוּצוֹתֵֽינוּ כַּנֵּס מִיַּרְכְּתֵי אָֽרֶץ. וַהֲבִיאֵֽנוּ לְצִיּוֹן עִירְךָ בְּרִנָּה וְלִירוּשָׁלַֽיִם בֵּית מִקְדָּשְׁךָ בְּשִׂמְחַת עוֹלָם. וְשָׁם נַעֲשֶׂה לְפָנֶֽיךָ אֶת קָרְבְּנוֹת חוֹבוֹתֵֽינוּ תְּמִידִים כְּסִדְרָם וּמוּסָפִים כְּהִלְכָתָם:
 
 
 **But because** of our sins, we were exiled from our land, and driven far away from our soil; and we are unable, and to perform our obligatory offerings in Your chosen House, in the great and holy House upon which Your Name is proclaimed, because of the hand [of violence] that was sent against Your Sanctuary. May it be Your will Adonoy, our God and God of our fathers, merciful King, to once again have compassion on us and on Your Sanctuary in Your abundant mercy; and rebuild it soon and greatly enhance its glory. Our Father, our King! reveal the glory of Your Kingship upon us soon, appear and be uplifted over us before the eyes of all living things. Bring near our scattered [people] from among the nations, and gather our dispersed from the ends of the earth. Bring us to Tziyon, Your city, with joyous song,— to Yerushalayim, House of Your Sanctuary, with everlasting joy. And there we will offer before You our obligatory sacrifices— the daily [burnt] offerings in their order, and the Musaf offerings according to their rule.
@@ -20300,7 +20300,7 @@ And the Musaf offering of
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/29](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Shemoneh%20Esrei/r/29)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -21353,7 +21353,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -22812,7 +22812,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/181](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/181)
 
 
-**בְּרֹאשׁ הַשָּׁנָה**יִכָּתֵבוּן וּבְיוֹם צוֹם כִּפּוּר יֵחָתֵמוּן. כַּמָּה יַעַבְרוּן. וְכַמָּה יִבָּרֵאוּן. מִי יִחְיֶה. וּמִי יָמוּת. מִי בְקִצּוֹ. וּמִי לֹא בְקִצּוֹ. מִי בַמַּֽיִם. וּמִי בָאֵשׁ. מִי בַחֶֽרֶב. וּמִי בַחַיָּה. מִי בָרָעָב. וּמִי בַצָּמָא. מִי בָרַֽעַשׁ. וּמִי בַמַּגֵּפָה. מִי בַחֲנִיקָה וּמִי בַסְּקִילָה. מִי יָנוּחַ. וּמִי יָנֽוּעַ. מִי יִשָּׁקֵט. וּמִי יִטָּרֵף. מִי יִשָּׁלֵו. וּמִי יִתְיַסָּר. מִי יֵעָנִי. וּמִי יֵעָשֵׁר. מִי יִשָּׁפֵל. וּמִי יָרוּם:
+**בְּרֹאשׁ הַשָּׁנָה** יִכָּתֵבוּן וּבְיוֹם צוֹם כִּפּוּר יֵחָתֵמוּן. כַּמָּה יַעַבְרוּן. וְכַמָּה יִבָּרֵאוּן. מִי יִחְיֶה. וּמִי יָמוּת. מִי בְקִצּוֹ. וּמִי לֹא בְקִצּוֹ. מִי בַמַּֽיִם. וּמִי בָאֵשׁ. מִי בַחֶֽרֶב. וּמִי בַחַיָּה. מִי בָרָעָב. וּמִי בַצָּמָא. מִי בָרַֽעַשׁ. וּמִי בַמַּגֵּפָה. מִי בַחֲנִיקָה וּמִי בַסְּקִילָה. מִי יָנוּחַ. וּמִי יָנֽוּעַ. מִי יִשָּׁקֵט. וּמִי יִטָּרֵף. מִי יִשָּׁלֵו. וּמִי יִתְיַסָּר. מִי יֵעָנִי. וּמִי יֵעָשֵׁר. מִי יִשָּׁפֵל. וּמִי יָרוּם:
 
 
 **On Rosh Hashana** their decree is inscribed, and on Yom Kippur it is sealed,¹² how many will pass away and how many will be created, who will live and who will die; who will come to his timely end, and who to an untimely end; who will perish by fire and who by water; who by the sword and who by beast; who by hunger and who by thirst; who by earthquake and who by the plague; who by strangling and who by stoning; who will be at rest and who will wander about; who will have serenity and who will be confused; who will be tranquil and who will be tormented; who will become poor and who will become wealthy; who will be brought to a low state and who will be uplifted.
@@ -22826,10 +22826,10 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/183](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/183)
 
 
-**וּתְשׁוּבָה וּתְפִלָּה וּצְדָקָה** **מַעֲבִירִין אֶת רֽוֹעַ הַגְּזֵרָה:**
+**וּתְשׁוּבָה וּתְפִלָּה וּצְדָקָה מַעֲבִירִין אֶת רֽוֹעַ הַגְּזֵרָה:**
 
 
-**But repentance, and prayer and charity** **annul the evil decree.¹³**
+**But repentance, and prayer and charity annul the evil decree.¹³**
 
 footnotes:
 ¹³ This is based on Midrash Rabbah, Bereishis 44:13.
@@ -22867,7 +22867,7 @@ But You are the King, the Almighty, the living and everlasting God.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/187](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Reader%27s%20Repetition%20of%20the%20Amidah/r/187)
 
 
-**אֵין קִצְבָה**לִשְׁנוֹתֶיֽךָ. וְאֵין קֵץ לְאֹֽרֶךְ יָמֶֽיךָ. וְאֵין לְשַׁעֵר מַרְכְּבוֹת כְּבוֹדֶֽךָ. וְאֵין לְפָרֵשׁ עֵלוּם שְׁמֶֽךָ. שִׁמְךָ נָאֶה לְךָ וְאַתָּה נָאֶה לִשְׁמֶֽךָ. וּשְׁמֵֽנוּ קָרָֽאתָ בִּשְׁמֶֽךָ:
+**אֵין קִצְבָה** לִשְׁנוֹתֶיֽךָ. וְאֵין קֵץ לְאֹֽרֶךְ יָמֶֽיךָ. וְאֵין לְשַׁעֵר מַרְכְּבוֹת כְּבוֹדֶֽךָ. וְאֵין לְפָרֵשׁ עֵלוּם שְׁמֶֽךָ. שִׁמְךָ נָאֶה לְךָ וְאַתָּה נָאֶה לִשְׁמֶֽךָ. וּשְׁמֵֽנוּ קָרָֽאתָ בִּשְׁמֶֽךָ:
 
 
 **There** is no end to Your years and there is no limit to the length of Your days. Immeasurable are the chariots of angels who glorify You, and there is no way to describe Your imperceptable Name. Your Name is fitting for You, and You are worthy of Your Name; and our name, You have called by Your Name.¹⁷
@@ -23164,7 +23164,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/39](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/39)
 
 
-**חֲמֹל**עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
+**חֲמֹל** עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
 
 
 **Have** compassion upon Your works, and rejoice in Your works; and let those who trust in You say— when You justify those borne by You— “Be sanctified, [our] Master over all Your works.” For those who sanctify You are themselves hallowed in Your holiness; becoming to the Holy One is the glory of those who are holy.
@@ -23175,7 +23175,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/40](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/40)
 
 
-**וּבְכֵן**יִתְקַדַּשׁ שִׁמְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל יִשְׂרָאֵל עַמֶּֽךָ וְעַל יְרוּשָׁלַֽיִם עִירֶֽךָ וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וְעַל מַלְכוּת בֵּית דָּוִד מְשִׁיחֶֽךָ וְעַל מְכוֹנְךָ וְהֵיכָלֶֽךָ:
+**וּבְכֵן** יִתְקַדַּשׁ שִׁמְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל יִשְׂרָאֵל עַמֶּֽךָ וְעַל יְרוּשָׁלַֽיִם עִירֶֽךָ וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וְעַל מַלְכוּת בֵּית דָּוִד מְשִׁיחֶֽךָ וְעַל מְכוֹנְךָ וְהֵיכָלֶֽךָ:
 
 
 **And thus** may Your Name be hallowed Adonoy, our God, over Yisrael, Your people, over Yerushalayim, Your city, over Tziyon, the dwelling place of Your glory, over the kingship of the House of Dovid, Your anointed, and over Your [holy] Dwelling, and Your Sanctuary.
@@ -23186,7 +23186,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/41](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/41)
 
 
-**עוֹד**יִזְכָּר לָֽנוּ אַהֲבַת אֵיתָן אֲדוֹנֵֽינוּ. וּבַבֵּן הַנֶּעֱקַד יַשְׁבִּית מְדַיְּנֵֽנוּ. וּבִזְכוּת הַתָּם יוֹצִיא אָיוֹם לְצֶֽדֶק דִּינֵֽנוּ. כִּי קָדוֹשׁ הַיּוֹם לַאֲדוֹנֵֽנוּ:
+**עוֹד** יִזְכָּר לָֽנוּ אַהֲבַת אֵיתָן אֲדוֹנֵֽינוּ. וּבַבֵּן הַנֶּעֱקַד יַשְׁבִּית מְדַיְּנֵֽנוּ. וּבִזְכוּת הַתָּם יוֹצִיא אָיוֹם לְצֶֽדֶק דִּינֵֽנוּ. כִּי קָדוֹשׁ הַיּוֹם לַאֲדוֹנֵֽנוּ:
 
 
 **It** will yet be remembered on our behalf,— the love of Avraham,— by our Master; and for the sake of the son [Yitzchak] who let himself be bound on the altar, He will put an end to our struggle; and in the merit of the perfect one [Yaakov], the Revered One will bring forth our judgment to a righteous conclusion; for this day is holy to our Master.
@@ -23197,7 +23197,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/42](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/42)
 
 
-**בְּאֵין**מֵלִיץ יֽשֶׁר מוּל מַגִּיד פֶּֽשַׁע. תַּגִּיד לְיַעֲקֹב דְּבַר חֹק וּמִשְׁפָּט. וְצַדְּקֵֽנוּ בַּמִּשְׁפָּט הַמֶּֽלֶךְ הַמִּשְׁפָּט
+**בְּאֵין** מֵלִיץ יֽשֶׁר מוּל מַגִּיד פֶּֽשַׁע. תַּגִּיד לְיַעֲקֹב דְּבַר חֹק וּמִשְׁפָּט. וְצַדְּקֵֽנוּ בַּמִּשְׁפָּט הַמֶּֽלֶךְ הַמִּשְׁפָּט
 
 
 **When** there is no one to plead [our] righteousness against the testimony of the accuser, speak on behalf of Yaakov regarding the statute and law, and make us righteous with justice, [You, Who are the] King of justice
@@ -23493,7 +23493,7 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/70](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/70)
 
 
-**וְיֶאֱתָֽיוּ**כֹל לְעָבְדֶּֽךָ וִיבָרְכוּ שֵׁם כְּבוֹדֶֽךָ. וְיַגִּידוּ בָאִיִּים צִדְקֶֽךָ. וְיִדְרְשֽׁוּךָ עַמִּים לֹא יְדָעֽוּךָ. וִיהַלְלֽוּךָ כָּל אַפְסֵי אָֽרֶץ. וְיֹאמְרוּ תָמִיד יִגְדַּל יְהֹוָה: וְיִזְבְּחוּ לְךָ אֶת זִבְחֵיהֶם. וְיִזְנְחוּ אֶת עֲצַבֵּיהֶם. וְיַחְפְּרוּ עִם פְּסִילֵיהֶם: וְיַטּוּ שְׁכֶם אֶחָד לְעָבְדֶּֽךָ: וְיִירָאֽוּךָ עִם שֶֽׁמֶשׁ מְבַקְשֵׁי פָנֶֽיךָ. וְיַכִּֽירוּ כֹּֽחַ מַלְכוּתֶֽךָ. וְיִלְמְדוּ תוֹעִים בִּינָה: וִימַלְּלוּ אֶת גְּבוּרָתֶֽךָ. וִינַשְּׂאֽוּךָ מִתְנַשֵּׂא לְכֹל לְרֹאשׁ. וִיסַלְּדוּ בְחִילָה פָּנֶֽיךָ. וִיעַטְּרֽוּךָ נֶֽזֶר תִּפְאָרָה: וְיִפְצְחוּ הָרִים רִנָּה. וְיִצְהֲלוּ אִיִּים בְּמָלְכֶֽךָ. וִיקַבְּלוּ עֹל מַלְכוּתְךָ עֲלֵיהֶם. וִירוֹמְמֽוּךָ בִּקְהַל עָם. וְיִשְׁמְעוּ רְחוֹקִים וְיָבֽוֹאוּ. וְיִתְּנוּ לְךָ כֶּֽתֶר מְלוּכָה:
+**וְיֶאֱתָֽיוּ** כֹל לְעָבְדֶּֽךָ וִיבָרְכוּ שֵׁם כְּבוֹדֶֽךָ. וְיַגִּידוּ בָאִיִּים צִדְקֶֽךָ. וְיִדְרְשֽׁוּךָ עַמִּים לֹא יְדָעֽוּךָ. וִיהַלְלֽוּךָ כָּל אַפְסֵי אָֽרֶץ. וְיֹאמְרוּ תָמִיד יִגְדַּל יְהֹוָה: וְיִזְבְּחוּ לְךָ אֶת זִבְחֵיהֶם. וְיִזְנְחוּ אֶת עֲצַבֵּיהֶם. וְיַחְפְּרוּ עִם פְּסִילֵיהֶם: וְיַטּוּ שְׁכֶם אֶחָד לְעָבְדֶּֽךָ: וְיִירָאֽוּךָ עִם שֶֽׁמֶשׁ מְבַקְשֵׁי פָנֶֽיךָ. וְיַכִּֽירוּ כֹּֽחַ מַלְכוּתֶֽךָ. וְיִלְמְדוּ תוֹעִים בִּינָה: וִימַלְּלוּ אֶת גְּבוּרָתֶֽךָ. וִינַשְּׂאֽוּךָ מִתְנַשֵּׂא לְכֹל לְרֹאשׁ. וִיסַלְּדוּ בְחִילָה פָּנֶֽיךָ. וִיעַטְּרֽוּךָ נֶֽזֶר תִּפְאָרָה: וְיִפְצְחוּ הָרִים רִנָּה. וְיִצְהֲלוּ אִיִּים בְּמָלְכֶֽךָ. וִיקַבְּלוּ עֹל מַלְכוּתְךָ עֲלֵיהֶם. וִירוֹמְמֽוּךָ בִּקְהַל עָם. וְיִשְׁמְעוּ רְחוֹקִים וְיָבֽוֹאוּ. וְיִתְּנוּ לְךָ כֶּֽתֶר מְלוּכָה:
 
 
 **And** all shall come to serve You and bless Your glorious Name, and throughout the isles they shall declare Your righteousness. And peoples will seek You, who knew You not before; and they will praise You, those who live in every part of the earth, and they will say, always, “Magnified be Adonoy.” And they will offer to You their sacrifices, and they will abandon their idols, and they will be humiliated with their graven images, and they will turn with unanimous accord to worship You. And they will fear You— as long as sun is upon them— those who seek Your Presence, and they will realize the power of Your Kingship, and they will teach— those who have gone astray— understanding [of God]. And they will speak of Your might, and they will uplift You causing You to be uplifted above all, and they will fervently beseech Your Presence and crown You with a crown of glory. And the mountains will burst out in joyous song, and the isles will exult in Your Kingship, and they will accept the yoke of Your kingdom, and they will exalt You in the assembly of peoples. Those from far-off lands will hear of this and they will come, and they will tender unto You the crown of sovereignty.
@@ -23504,7 +23504,7 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/71](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/71)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -23515,7 +23515,7 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/72](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/72)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -23537,7 +23537,7 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/74](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/74)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -23548,7 +23548,7 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/75](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/75)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה
 
 
 **And** You gave us Adonoy, our God, in love,
@@ -23603,7 +23603,7 @@ a day of holy assembly commemorating the exodus from Mitzrayim.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/82](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/82)
 
 
-**וּמִפְּנֵי**חֲטָאֵֽינוּ גָּלִֽינוּ מֵאַרְצֵֽנוּ וְנִתְרַחַֽקְנוּ מֵעַל אַדְמָתֵֽנוּ וְאֵין אֲנַֽחְנוּ יְכוֹלִים לַעֲשׂוֹת חוֹבוֹתֵֽינוּ בְּבֵית בְּחִירָתֶֽךָ בַּבַּֽיִת הַגָּדוֹל וְהַקָּדוֹשׁ שֶׁנִּקְרָא שִׁמְךָ עָלָיו מִפְּנֵי הַיָּד שֶׁנִּשְׁתַּלְּחָה בְּמִקְדָּשֶֽׁךָ: יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ מֶֽלֶךְ רַחֲמָן שֶׁתָּשׁוּב וּתְרַחֵם עָלֵֽינוּ וְעַל מִקְדָּשְׁךָ בְּרַחֲמֶֽיךָ הָרַבִּים וְתִבְנֵֽהוּ מְהֵרָה וּתְגַדֵּל כְּבוֹדוֹ: אָבִֽינוּ מַלְכֵּֽנוּ גַּלֵּה כְּבוֹד מַלְכוּתְךָ עָלֵֽינוּ מְהֵרָה וְהוֹפַע וְהִנָּשֵׂא עָלֵֽינוּ לְעֵינֵי כָּל חָי וְקָרֵב פְּזוּרֵֽינוּ מִבֵּין הַגּוֹיִם וּנְפוּצוֹתֵֽינוּ כַּנֵּס מִיַּרְכְּתֵי אָֽרֶץ. וַהֲבִיאֵֽנוּ לְצִיּוֹן עִירְךָ בְּרִנָּה וְלִירוּשָׁלַֽיִם בֵּית מִקְדָּשְׁךָ בְּשִׂמְחַת עוֹלָם. וְשָׁם נַעֲשֶׂה לְפָנֶֽיךָ אֶת קָרְבְּנוֹת חוֹבוֹתֵֽינוּ תְּמִידִים כְּסִדְרָם וּמוּסָפִים כְּהִלְכָתָם:
+**וּמִפְּנֵי** חֲטָאֵֽינוּ גָּלִֽינוּ מֵאַרְצֵֽנוּ וְנִתְרַחַֽקְנוּ מֵעַל אַדְמָתֵֽנוּ וְאֵין אֲנַֽחְנוּ יְכוֹלִים לַעֲשׂוֹת חוֹבוֹתֵֽינוּ בְּבֵית בְּחִירָתֶֽךָ בַּבַּֽיִת הַגָּדוֹל וְהַקָּדוֹשׁ שֶׁנִּקְרָא שִׁמְךָ עָלָיו מִפְּנֵי הַיָּד שֶׁנִּשְׁתַּלְּחָה בְּמִקְדָּשֶֽׁךָ: יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ מֶֽלֶךְ רַחֲמָן שֶׁתָּשׁוּב וּתְרַחֵם עָלֵֽינוּ וְעַל מִקְדָּשְׁךָ בְּרַחֲמֶֽיךָ הָרַבִּים וְתִבְנֵֽהוּ מְהֵרָה וּתְגַדֵּל כְּבוֹדוֹ: אָבִֽינוּ מַלְכֵּֽנוּ גַּלֵּה כְּבוֹד מַלְכוּתְךָ עָלֵֽינוּ מְהֵרָה וְהוֹפַע וְהִנָּשֵׂא עָלֵֽינוּ לְעֵינֵי כָּל חָי וְקָרֵב פְּזוּרֵֽינוּ מִבֵּין הַגּוֹיִם וּנְפוּצוֹתֵֽינוּ כַּנֵּס מִיַּרְכְּתֵי אָֽרֶץ. וַהֲבִיאֵֽנוּ לְצִיּוֹן עִירְךָ בְּרִנָּה וְלִירוּשָׁלַֽיִם בֵּית מִקְדָּשְׁךָ בְּשִׂמְחַת עוֹלָם. וְשָׁם נַעֲשֶׂה לְפָנֶֽיךָ אֶת קָרְבְּנוֹת חוֹבוֹתֵֽינוּ תְּמִידִים כְּסִדְרָם וּמוּסָפִים כְּהִלְכָתָם:
 
 
 **But because** of our sins, we were exiled from our land, and driven far away from our soil; and we are unable, and to perform our obligatory offerings in Your chosen House, in the great and holy House upon which Your Name is proclaimed, because of the hand [of violence] that was sent against Your Sanctuary. May it be Your will Adonoy, our God and God of our fathers, merciful King, to once again have compassion on us and on Your Sanctuary in Your abundant mercy; and rebuild it soon and greatly enhance its glory. Our Father, our King! reveal the glory of Your Kingship upon us soon, appear and be uplifted over us before the eyes of all living things. Bring near our scattered [people] from among the nations, and gather our dispersed from the ends of the earth. Bring us to Tziyon, Your city, with joyous song,— to Yerushalayim, House of Your Sanctuary, with everlasting joy. And there we will offer before You our obligatory sacrifices— the daily [burnt] offerings in their order, and the Musaf offerings according to their rule.
@@ -23662,7 +23662,7 @@ And the Musaf offering of
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/88](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/88)
 
 
-**עָלֵֽינוּ**לְשַׁבֵּֽחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לַהֶֽבֶל וָרִיק וּמִתְפַּלְּלִים אֶל אֵל לֹא יושִֽׁיעַ. וַאֲנַֽחְנוּ כֹּרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא. שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ. וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל. וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים. הוּא אֱלֹהֵֽינוּ אֵין עוֹד. אֱמֶת מַלְכֵּֽנוּ אֶֽפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶֽךָ כִּי יְהֹוָה הוּא הָאֱלֹהִים בַּשָּׁמַֽיִם מִמַּֽעַל וְעַל הָאָֽרֶץ מִתָּֽחַת אֵין עוֹד:
+**עָלֵֽינוּ** לְשַׁבֵּֽחַ לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֹּא עָשָֽׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֹא שָׂמָֽנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֹּא שָׂם חֶלְקֵֽנוּ כָּהֶם וְגוֹרָלֵֽנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לַהֶֽבֶל וָרִיק וּמִתְפַּלְּלִים אֶל אֵל לֹא יושִֽׁיעַ. וַאֲנַֽחְנוּ כֹּרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶֽלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא. שֶׁהוּא נוֹטֶה שָׁמַֽיִם וְיוֹסֵד אָֽרֶץ. וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַֽיִם מִמַּֽעַל. וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים. הוּא אֱלֹהֵֽינוּ אֵין עוֹד. אֱמֶת מַלְכֵּֽנוּ אֶֽפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶֽךָ כִּי יְהֹוָה הוּא הָאֱלֹהִים בַּשָּׁמַֽיִם מִמַּֽעַל וְעַל הָאָֽרֶץ מִתָּֽחַת אֵין עוֹד:
 
 
 **It is** our obligation to praise the Master of all, to ascribe greatness to the Creator of [the world in] the beginning: that He has not made us like the nations of the lands, and has not positioned us like the families of the earth; that He has not assigned our portion like theirs, nor our lot like that of all their multitudes. For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver. But we bow, prostrate ourselves, and offer thanks before the Supreme King of kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the seat of His glory is in the heaven above, and the abode of His invincible might is in the loftier heights. He is our God, there is nothing else. Our King is true, all else is insignificant, as it is written in His Torah: “And You shall know this day and take into your heart that Adonoy is God in the heavens above and upon the earth below; there is nothing else.”
@@ -23684,7 +23684,7 @@ Our God and God of our fathers, be with the mouths of those who have been sent b
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/92](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Kedushah/r/92)
 
 
-**אוֹחִֽילָה לָאֵל.**אֲחַלֶּה פָנָיו. אֶשְׁאֲלָה מִמֶּנּוּ מַעֲנֵה לָשׁוֹן: אֲשֶׁר בִּקְהַל עָם אָשִֽׁירָה עֻזּוֹ. אַבִּֽיעָה רְנָנוֹת בְּעַד מִפְעָלָיו: לְאָדָם מַעַרְכֵי לֵב. וּמֵיְהֹוָה מַעֲנֵה לָשׁוֹן: אֲדֹנָי, שְׂפָתַי תִּפְתָּח. וּפִי יַגִּיד תְּהִלָּתֶֽךָ: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:
+**אוֹחִֽילָה לָאֵל.** אֲחַלֶּה פָנָיו. אֶשְׁאֲלָה מִמֶּנּוּ מַעֲנֵה לָשׁוֹן: אֲשֶׁר בִּקְהַל עָם אָשִֽׁירָה עֻזּוֹ. אַבִּֽיעָה רְנָנוֹת בְּעַד מִפְעָלָיו: לְאָדָם מַעַרְכֵי לֵב. וּמֵיְהֹוָה מַעֲנֵה לָשׁוֹן: אֲדֹנָי, שְׂפָתַי תִּפְתָּח. וּפִי יַגִּיד תְּהִלָּתֶֽךָ: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:
 
 
 **I hope** in Almighty, I implore His Presence, I ask of Him to grant me eloquent speech, so that in the congregation of the people, I might sing of His might and utter joyful songs praising His deeds. The arrangements of thoughts belong to man, but [only] from God, comes eloquent speech. My Master, open my lips and my mouth will declare Your praise. May the words of my mouth be acceptable and the thoughts of my heart — before You Adonoy, my Rock and my Redeemer.
@@ -24640,7 +24640,7 @@ For because of our many inquities, and the iniquities of our fathers, we are lac
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Avodah%20Service/r/69](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Avodah%20Service/r/69)
 
 
-**זְכֹר רַחֲמֶֽיךָ**יְהֹוָה וַחֲסָדֶֽיךָ כִּי מֵעוֹלָם הֵֽמָּה: אַל תִּזְכָּר לָנוּ עֲו‍ֹנוֹת רִאשׁוֹנִים. מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ כִּי דַלּוֹנוּ מְאֹד: זָכְרֵֽנוּ יְהֹוָה בִּרְצוֹן עַמֶּֽךָ פָּקְדֵֽנוּ בִּישׁוּעָתֶֽךָ: זְכֹר עֲדָתְךָ קָנִֽיתָ קֶּֽדֶם גָּאַֽלְתָּ שֵֽׁבֶט נַחֲלָתֶֽךָ הַר צִיּוֹן זֶה שָׁכַנְתָּ בּוֹ: זְכוֹר יְהֹוָה חִבַּת יְרוּשָׁלָֽםִ אַהֲבַת צִיּוֹן אַל תִּשְׁכַּח לָנֶֽצַח: זְכֹר יְהֹוָה לִבְנֵי אֱדוֹם אֵת יוֹם יְרוּשָׁלָֽםִ הָאֹמְרִים עָֽרוּ עָֽרוּ עַד הַיְסוֹד בָּהּ: אַתָּה תָקוּם תְּרַחֵם צִיּוֹן. כִּי עֵת לְחֶנְנָהּ כִּי בָא מוֹעֵד: זְכֹר לְאַבְרָהָם לְיִצְחָק וּלְיִשְׂרָאֵל עֲבָדֶֽיךָ אֲשֶׁר נִשְׁבַּֽעְתָּ לָהֶם בָּךְ וַתְּדַבֵּר אֲלֵהֶם אַרְבֶּה אֶת זַרְעֲכֶם כְּכוֹכְבֵי הַשָּׁמָֽיִם. וְכָל הָאָֽרֶץ הַזֹּאת אֲשֶׁר אָמַֽרְתִּי אֶתֵּן לְזַרְעֲכֶם וְנָחֲלוּ לְעוֹלָם: זְכֹר לַעֲבָדֶֽיךָ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב. אַל תֵּֽפֶן אֶל קְשִׁי הָעָם הַזֶּה וְאֶל רִשְׁעוֹ וְאֶל חַטָּאתוֹ:
+**זְכֹר רַחֲמֶֽיךָ** יְהֹוָה וַחֲסָדֶֽיךָ כִּי מֵעוֹלָם הֵֽמָּה: אַל תִּזְכָּר לָנוּ עֲו‍ֹנוֹת רִאשׁוֹנִים. מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ כִּי דַלּוֹנוּ מְאֹד: זָכְרֵֽנוּ יְהֹוָה בִּרְצוֹן עַמֶּֽךָ פָּקְדֵֽנוּ בִּישׁוּעָתֶֽךָ: זְכֹר עֲדָתְךָ קָנִֽיתָ קֶּֽדֶם גָּאַֽלְתָּ שֵֽׁבֶט נַחֲלָתֶֽךָ הַר צִיּוֹן זֶה שָׁכַנְתָּ בּוֹ: זְכוֹר יְהֹוָה חִבַּת יְרוּשָׁלָֽםִ אַהֲבַת צִיּוֹן אַל תִּשְׁכַּח לָנֶֽצַח: זְכֹר יְהֹוָה לִבְנֵי אֱדוֹם אֵת יוֹם יְרוּשָׁלָֽםִ הָאֹמְרִים עָֽרוּ עָֽרוּ עַד הַיְסוֹד בָּהּ: אַתָּה תָקוּם תְּרַחֵם צִיּוֹן. כִּי עֵת לְחֶנְנָהּ כִּי בָא מוֹעֵד: זְכֹר לְאַבְרָהָם לְיִצְחָק וּלְיִשְׂרָאֵל עֲבָדֶֽיךָ אֲשֶׁר נִשְׁבַּֽעְתָּ לָהֶם בָּךְ וַתְּדַבֵּר אֲלֵהֶם אַרְבֶּה אֶת זַרְעֲכֶם כְּכוֹכְבֵי הַשָּׁמָֽיִם. וְכָל הָאָֽרֶץ הַזֹּאת אֲשֶׁר אָמַֽרְתִּי אֶתֵּן לְזַרְעֲכֶם וְנָחֲלוּ לְעוֹלָם: זְכֹר לַעֲבָדֶֽיךָ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב. אַל תֵּֽפֶן אֶל קְשִׁי הָעָם הַזֶּה וְאֶל רִשְׁעוֹ וְאֶל חַטָּאתוֹ:
 
 
 **Remember Your mercies,** Adonoy and Your kindnesses, for they are from the beginning of the world. Remember not the sins of our ancestors; let Your compassion come swiftly toward us, for we have been brought very low. Remember us Adonoy with favor for Your people recall us with Your deliverance. Remember Your congregation which You have acquired of old, You have redeemed the tribe of Your inheritance, this mountain of Tziyon where You have dwelled. Remember, Adonoy, the affection of Yerushalayim, the love of Tziyon, forget not until eternity. Remember, Adonoy, to the sons of Edom, the day of Yerushalayim, [it was they] who said, “Raze it, raze it to its very foundations.” You will arise and have compassion on Tziyon, for it is time to be gracious to her, for the appointed time has come. Remember Avraham, Yitzchak, Yisrael, Your servants, to whom You swore by Your very Self, and You said to them: “I will multiply your seed as the stars of the heavens; and all this land that I have promised, I will give to your descendants, and they will inherit it forever.” Remember Your servants, Avraham, Yitzchak and Yaakov; do not regard the stubborness of this people, or their wickedness, or their sin
@@ -24665,7 +24665,7 @@ Do not, we beseech You place upon us the sin, wherein we have acted foolishly an
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/1)
 
 
-**אֵֽלֶּה**אֶזְכְּרָה
+**אֵֽלֶּה** אֶזְכְּרָה
 
 
 **These** [martyrs] I will remember
@@ -25069,7 +25069,7 @@ Remember to us the covenant of the ancestors, as You promised, “And I will rem
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/31](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/31)
 
 
-**שְׁמַע**קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם: אֲמָרֵֽינוּ הַאֲזִֽינָה יְהֹוָה בִּֽינָה הֲגִיגֵֽנוּ: יִהְיוּ לְרָצוֹן אִמְרֵי פִֽינוּ וְהֶגְיוֹן לִבֵּֽנוּ לְפָנֶֽיךָ יְהֹוָה צוּרֵֽנוּ וְגוֹאֲלֵֽנוּ: אַל תַּשְׁלִיכֵֽנוּ מִלְּפָנֶֽיךָ וְרֽוּחַ קָדְשְׁךָ אַל תִּקַּח מִמֶּֽנּוּ: אַל תַּשְׁלִיכֵֽנוּ לְעֵת זִקְנָה כִּכְלוֹת כֹּחֵֽנוּ אַל תַּעַזְבֵֽנוּ: אַל תַּעַזְבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַל תִּרְחַק מִמֶּֽנּוּ: עֲשֵׂה עִמָּֽנוּ אוֹת לְטוֹבָה וְיִרְאוּ שׂוֹנְאֵֽינוּ וְיֵבֽשׁוּ כִּי אַתָּה יְהֹוָה עֲזַרְתָּֽנוּ וְנִחַמְתָּֽנוּ: כִּי לְךָ יְהֹוָה הוֹחָֽלְנוּ אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהֵֽינוּ:
+**שְׁמַע** קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם: אֲמָרֵֽינוּ הַאֲזִֽינָה יְהֹוָה בִּֽינָה הֲגִיגֵֽנוּ: יִהְיוּ לְרָצוֹן אִמְרֵי פִֽינוּ וְהֶגְיוֹן לִבֵּֽנוּ לְפָנֶֽיךָ יְהֹוָה צוּרֵֽנוּ וְגוֹאֲלֵֽנוּ: אַל תַּשְׁלִיכֵֽנוּ מִלְּפָנֶֽיךָ וְרֽוּחַ קָדְשְׁךָ אַל תִּקַּח מִמֶּֽנּוּ: אַל תַּשְׁלִיכֵֽנוּ לְעֵת זִקְנָה כִּכְלוֹת כֹּחֵֽנוּ אַל תַּעַזְבֵֽנוּ: אַל תַּעַזְבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַל תִּרְחַק מִמֶּֽנּוּ: עֲשֵׂה עִמָּֽנוּ אוֹת לְטוֹבָה וְיִרְאוּ שׂוֹנְאֵֽינוּ וְיֵבֽשׁוּ כִּי אַתָּה יְהֹוָה עֲזַרְתָּֽנוּ וְנִחַמְתָּֽנוּ: כִּי לְךָ יְהֹוָה הוֹחָֽלְנוּ אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהֵֽינוּ:
 
 
 **Hear** our voice, Adonoy, our God; spare us and have compassion on us, and accept our prayers mercifully and willingly. Lead us back to You, Adonoy and we shall find the way back; renew our days as of old. Give ear to our words, Adonoy! Consider our meditations. May the words of our mouths be acceptable — and the thoughts of our hearts—before You, Adonoy, our Rock, and our Redeemer. Cast us not away from Your Presence, and Your holy spirit take not from us. Do not cast us off in time of old age, when our strength fails, do not forsake us. Forsake us not, Adonoy, our God, be not far removed from us. Give us a sign of Your goodness that our enemies may see it and be ashamed; for You, Adonoy, have helped us and comforted us. For You, Adonoy, do we wait, You will answer us, our Master, our God.
@@ -25233,7 +25233,7 @@ You know the mysteries of the universe, and the hidden secrets of every individu
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/48](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/48)
 
 
-**עַל חֵטְא**שֶׁחָטָֽאנוּ לְפָנֶֽיךָ בְּאֹֽנֶס וּבְרָצוֹן:
+**עַל חֵטְא** שֶׁחָטָֽאנוּ לְפָנֶֽיךָ בְּאֹֽנֶס וּבְרָצוֹן:
 
 
 **For the sin** we committed before You under compulsion and willingly.
@@ -25927,7 +25927,7 @@ And You, Merciful One, accept the penitent. Concerning repentance, You promised 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/113](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_The%20Ten%20Martyrs/r/113)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -25981,7 +25981,7 @@ And may our eyes behold Your merciful return to Tziyon. Blessed are You, Adonoy,
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Avodah/r/8](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Musaf%20for%20Yom%20Kippur,_Avodah/r/8)
 
 
-**וְתֵעָרֵב**לְפָנֶֽיךָ עֲתִירָתֵֽנוּ כְּעוֹלָה וּכְקָרְבָּן אָנָּא רַחוּם בְרַחֲמֶֽיךָ הָרַבִּים הָשֵׁב שְׁכִינָתְךָ לְצִיּוֹן עִירֶֽךָ וְסֵֽדֶר הָעֲבוֹדָה לִירוּשָׁלָֽיִם וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים וְשָׁם נַעֲבָדְךָ בְּיִרְאָה כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמוֹנִיּוֹת:
+**וְתֵעָרֵב** לְפָנֶֽיךָ עֲתִירָתֵֽנוּ כְּעוֹלָה וּכְקָרְבָּן אָנָּא רַחוּם בְרַחֲמֶֽיךָ הָרַבִּים הָשֵׁב שְׁכִינָתְךָ לְצִיּוֹן עִירֶֽךָ וְסֵֽדֶר הָעֲבוֹדָה לִירוּשָׁלָֽיִם וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים וְשָׁם נַעֲבָדְךָ בְּיִרְאָה כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמוֹנִיּוֹת:
 
 
 **May** our prayer be sweet unto You from behind the separation²⁰⁷ Please, Merciful One, in Your abundant mercy return Your Divine Presence to Tziyon, Your city, and the order of the [Temple] Service to Yerushalayim. And may our eyes behold Your merciful return to Tziyon. And there we will serve You reverently as in the days of old, and in earlier years.
@@ -26669,7 +26669,7 @@ You shall not lie with a man [carnally] as with a woman; it is an abomination. Y
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/7)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָֽעוֹלָם. אֲשֶׁר בָּחַר בִּנְבִיאִים טוֹבִים. וְרָצָה בְדִבְרֵיהֶם. הַנֶּאֱמָרִים בֶּאֱמֶת: בָּרוּךְ אַתָּה יְהֹוָה. הַבּוֹחֵר בַּתּוֹרָה. וּבְמשֶׁה עַבְדּוֹ. וּבְיִשְׂרָאֵל עַמּוֹ. וּבִנְבִיאֵי הָאֱמֶת וָצֶֽדֶק:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָֽעוֹלָם. אֲשֶׁר בָּחַר בִּנְבִיאִים טוֹבִים. וְרָצָה בְדִבְרֵיהֶם. הַנֶּאֱמָרִים בֶּאֱמֶת: בָּרוּךְ אַתָּה יְהֹוָה. הַבּוֹחֵר בַּתּוֹרָה. וּבְמשֶׁה עַבְדּוֹ. וּבְיִשְׂרָאֵל עַמּוֹ. וּבִנְבִיאֵי הָאֱמֶת וָצֶֽדֶק:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Who chose good prophets, and was pleased with their words which were spoken in truth. Blessed are You, Adonoy, Who chooses the Torah and Moshe, His servant, and Yisrael, His people, and the prophets of truth and righteousness.
@@ -26707,7 +26707,7 @@ Who is Almighty like You, Forbearer of iniquity and Forgiver of transgression to
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/14](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/14)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם. צוּר כָּל הָעֽוֹלָמִים. צַדִּיק בְּכָל־הַדּוֹרוֹת. הָאֵל הַנֶּאֱמָן. הָאוֹמֵר וְעוֹשֶׂה. הַמְדַבֵּר וּמְקַיֵּם. שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶֽדֶק: נֶאֱמָן אַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ. וְנֶאֱמָנִים דְּבָרֶֽיךָ. וְדָבָר אֶחָד מִדְּבָרֶֽיךָ. אָחוֹר לֹא־יָשׁוּב רֵיקָם. כִּי אֵל מֶֽלֶךְ נֶֽאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה. הָאֵל הַנֶּאֱמָן בְּכָל־דְּבָרָיו:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם. צוּר כָּל הָעֽוֹלָמִים. צַדִּיק בְּכָל־הַדּוֹרוֹת. הָאֵל הַנֶּאֱמָן. הָאוֹמֵר וְעוֹשֶׂה. הַמְדַבֵּר וּמְקַיֵּם. שֶׁכָּל דְּבָרָיו אֱמֶת וָצֶֽדֶק: נֶאֱמָן אַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ. וְנֶאֱמָנִים דְּבָרֶֽיךָ. וְדָבָר אֶחָד מִדְּבָרֶֽיךָ. אָחוֹר לֹא־יָשׁוּב רֵיקָם. כִּי אֵל מֶֽלֶךְ נֶֽאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה. הָאֵל הַנֶּאֱמָן בְּכָל־דְּבָרָיו:
 
 
 **Blessed** are You, Adonoy, our God, King of the Universe, Rock of all the worlds, Righteous in all generations, the Almighty, the Faithful One, Who says and does, Who speaks and fulfills, for all His words are true and right. Dependable are You, Adonoy, our God, and dependable are Your words, and not one of Your words is ever retracted unfulfilled, for You are the Almighty, a King who is dependable and merciful. Blessed are You, Adonoy, the Almighty Who is dependable in all His words.
@@ -26740,7 +26740,7 @@ Cause us to rejoice, Adonoy, our God, with Elijah the prophet, Your servant, and
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/18)
 
 
-**חזן: <b>יְהַלְלוּ**אֶת־שֵׁם יְהֹוָה</b> כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:
+**חזן: יְהַלְלוּ** אֶת־שֵׁם יְהֹוָה כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:
 
 
 **They** will praise the Name of Adonoy for His Name alone is exalted.
@@ -26784,7 +26784,7 @@ And when it rested, he would say: Return, Adonoy, to the myriads and thousands o
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/25](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Torah%20Reading%20for%20Mincha%20Service/r/25)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
@@ -26831,7 +26831,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -26963,7 +26963,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/18)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -26974,7 +26974,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/19)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -26996,7 +26996,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/21](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/21)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -27007,7 +27007,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/22](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/22)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
 
 
 **And** You gave us Adonoy, our God, in love, 
@@ -27022,7 +27022,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/23](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/23)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -27033,7 +27033,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/24](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/24)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -27150,7 +27150,7 @@ And all the living shall thank You forever and praise Your Name with sincerity t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/36](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/36)
 
 
-**שִׂים שָׁלוֹם**טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
+**שִׂים שָׁלוֹם** טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
 **Grant peace,** goodness, and blessing, favor, kindness and compassion upon us and upon all Yisrael, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace. And may it be good in Your eyes and to bless Your people Yisrael, at all times and at every moment with Your peace.
@@ -27251,7 +27251,7 @@ You know the mysteries of the universe, and the hidden secrets of every individu
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/46](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Amidah%20for%20Mincha/r/46)
 
 
-**עַל חֵטְא**שֶׁחָטָֽאנוּ לְפָנֶֽיךָ בְּאֹֽנֶס וּבְרָצוֹן:
+**עַל חֵטְא** שֶׁחָטָֽאנוּ לְפָנֶֽיךָ בְּאֹֽנֶס וּבְרָצוֹן:
 
 
 **For the sin** we committed before You under compulsion and willingly.
@@ -27947,7 +27947,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -28101,7 +28101,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Reader%27s%20Repetition%20of%20the%20Amidah/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Reader%27s%20Repetition%20of%20the%20Amidah/r/19)
 
 
-**יִמְלֹךְ**יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל. אֵל נָא:
+**יִמְלֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל. אֵל נָא:
 
 
 Adonoy will reign forever; your God, Tziyon, throughout all generations! Praise God. And You, Holy One, are enthroned upon the praises of Yisrael. Almighty, we beseech You.
@@ -28320,7 +28320,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/17](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/17)
 
 
-**חֲמֹל**עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
+**חֲמֹל** עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
 
 
 **Have** compassion upon Your works, and rejoice in Your works; and let those who trust in You say— when You justify those borne by You— “Be sanctified, [our] Master over all Your works.” For those who sanctify You are themselves hallowed in Your holiness; becoming to the Holy One is the glory of those who are holy.
@@ -28331,7 +28331,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/18)
 
 
-**בְּאֵין**מֵלִיץ יֽשֶׁר מוּל מַגִּיד פֶּֽשַׁע. תַּגִּיד לְיַעֲקֹב דְּבַר חֹק וּמִשְׁפָּט. וְצַדְּקֵֽנוּ בַּמִּשְׁפָּט הַמֶּֽלֶךְ הַמִּשְׁפָּט:
+**בְּאֵין** מֵלִיץ יֽשֶׁר מוּל מַגִּיד פֶּֽשַׁע. תַּגִּיד לְיַעֲקֹב דְּבַר חֹק וּמִשְׁפָּט. וְצַדְּקֵֽנוּ בַּמִּשְׁפָּט הַמֶּֽלֶךְ הַמִּשְׁפָּט:
 
 
 **When** there is no one to plead [our] righteousness against the testimony of the accuser, speak on behalf of Yaakov regarding the statute and law, and make us righteous with justice, [You, Who are the] King of justice.
@@ -28342,7 +28342,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/19)
 
 
-**עוֹד**יִזְכָּר לָֽנוּ אַהֲבַת אֵיתָן אֲדוֹנֵֽינוּ. וּבַבֵּן הַנֶּעֱקַד יַשְׁבִּית מְדַיְּנֵֽנוּ. וּבִזְכוּת הַתָּם יוֹצִיא אָיוֹם לְצֶֽדֶק דִּינֵֽנוּ. כִּי קָדוֹשׁ הַיּוֹם לַאֲדוֹנֵֽנוּ:
+**עוֹד** יִזְכָּר לָֽנוּ אַהֲבַת אֵיתָן אֲדוֹנֵֽינוּ. וּבַבֵּן הַנֶּעֱקַד יַשְׁבִּית מְדַיְּנֵֽנוּ. וּבִזְכוּת הַתָּם יוֹצִיא אָיוֹם לְצֶֽדֶק דִּינֵֽנוּ. כִּי קָדוֹשׁ הַיּוֹם לַאֲדוֹנֵֽנוּ:
 
 
 **It** will yet be remembered in our behalf,— the love of Avraham,— by our Master; and for the sake of the son [Yitzchak] who let himself be bound on the altar, he will put an end to our struggle; and in the merit of the perfect one [Yaakov], the Revered One will bring forth our judgment to a righteous conclusion; for this day is holy to our Master.
@@ -28353,7 +28353,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/20](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/20)
 
 
-**וּבְכֵן**יִתְקַדַּשׁ שִׁמְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל יִשְׂרָאֵל עַמֶּֽךָ וְעַל יְרוּשָׁלַֽיִם עִירֶֽךָ וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וְעַל מַלְכוּת בֵּית דָּוִד מְשִׁיחֶֽךָ וְעַל מְכוֹנְךָ וְהֵיכָלֶֽךָ:
+**וּבְכֵן** יִתְקַדַּשׁ שִׁמְךָ יְהֹוָה אֱלֹהֵֽינוּ עַל יִשְׂרָאֵל עַמֶּֽךָ וְעַל יְרוּשָׁלַֽיִם עִירֶֽךָ וְעַל צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וְעַל מַלְכוּת בֵּית דָּוִד מְשִׁיחֶֽךָ וְעַל מְכוֹנְךָ וְהֵיכָלֶֽךָ:
 
 
 **And thus** may Your Name be hallowed Adonoy, our God, over Yisrael, Your people, over Yerushalayim, Your city, over Tziyon, the dwelling place of Your glory, over the kingship of the House of Dovid, Your anointed, and over Your [holy] Dwelling, and Your Sanctuary.
@@ -28397,7 +28397,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/24](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/24)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -28408,7 +28408,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/25](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/25)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -28430,7 +28430,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/27](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/27)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -28441,7 +28441,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/28](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/28)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
 
 
 **And** You gave us Adonoy, our God, in love, 
@@ -28456,7 +28456,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/29](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/29)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -28589,7 +28589,7 @@ We have sinned, our Rock; Pardon us our Creator.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/41](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/41)
 
 
-**זְכוֹר**לָֽנוּ בְּרִית אָבוֹת כַּאֲשֶׁר אָמַֽרְתָּ. וְזָכַרְתִּי אֶת בְּרִיתִי יַעֲקוֹב וְאַף אֶת בְּרִיתִי יִצְחָק וְאַף אֶת בְּרִיתִי אַבְרָהָם אֶזְכֹּר וְהָאָֽרֶץ אֶזְכֹּר:
+**זְכוֹר** לָֽנוּ בְּרִית אָבוֹת כַּאֲשֶׁר אָמַֽרְתָּ. וְזָכַרְתִּי אֶת בְּרִיתִי יַעֲקוֹב וְאַף אֶת בְּרִיתִי יִצְחָק וְאַף אֶת בְּרִיתִי אַבְרָהָם אֶזְכֹּר וְהָאָֽרֶץ אֶזְכֹּר:
 
 
 **Remember** to us the covenant of the Patriarchs, as You promised, “And I will remember my covenant with Yaakov, and also my covenant with Yitzchak, and also my covenant with Avraham will I remember,” and the land I will remember.
@@ -28611,7 +28611,7 @@ Remember to us the covenant of the ancestors, as You promised, “And I will rem
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/44](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/44)
 
 
-**שְׁמַע**קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם: אֲמָרֵֽינוּ הַאֲזִֽינָה יְהֹוָה בִּֽינָה הֲגִיגֵֽנוּ: יִהְיוּ לְרָצוֹן אִמְרֵי פִֽינוּ וְהֶגְיוֹן לִבֵּֽנוּ לְפָנֶֽיךָ יְהֹוָה צוּרֵֽנוּ וְגוֹאֲלֵֽנוּ: אַל תַּשְׁלִיכֵֽנוּ מִלְּפָנֶֽיךָ וְרֽוּחַ קָדְשְׁךָ אַל תִּקַּח מִמֶּֽנּוּ: אַל תַּשְׁלִיכֵֽנוּ לְעֵת זִקְנָה כִּכְלוֹת כֹּחֵֽנוּ אַל תַּעַזְבֵֽנוּ: אַל תַּעַזְבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַל תִּרְחַק מִמֶּֽנּוּ: עֲשֵׂה עִמָּֽנוּ אוֹת לְטוֹבָה וְיִרְאוּ שׂוֹנְאֵֽינוּ וְיֵבֽשׁוּ כִּי אַתָּה יְהֹוָה עֲזַרְתָּֽנוּ וְנִחַמְתָּֽנוּ: כִּי לְךָ יְהֹוָה הוֹחָֽלְנוּ אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהֵֽינוּ:
+**שְׁמַע** קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵֽנוּ: הֲשִׁיבֵֽנוּ יְהֹוָה אֵלֶֽיךָ וְנָשֽׁוּבָה חַדֵּשׁ יָמֵֽינוּ כְּקֶֽדֶם: אֲמָרֵֽינוּ הַאֲזִֽינָה יְהֹוָה בִּֽינָה הֲגִיגֵֽנוּ: יִהְיוּ לְרָצוֹן אִמְרֵי פִֽינוּ וְהֶגְיוֹן לִבֵּֽנוּ לְפָנֶֽיךָ יְהֹוָה צוּרֵֽנוּ וְגוֹאֲלֵֽנוּ: אַל תַּשְׁלִיכֵֽנוּ מִלְּפָנֶֽיךָ וְרֽוּחַ קָדְשְׁךָ אַל תִּקַּח מִמֶּֽנּוּ: אַל תַּשְׁלִיכֵֽנוּ לְעֵת זִקְנָה כִּכְלוֹת כֹּחֵֽנוּ אַל תַּעַזְבֵֽנוּ: אַל תַּעַזְבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אַל תִּרְחַק מִמֶּֽנּוּ: עֲשֵׂה עִמָּֽנוּ אוֹת לְטוֹבָה וְיִרְאוּ שׂוֹנְאֵֽינוּ וְיֵבֽשׁוּ כִּי אַתָּה יְהֹוָה עֲזַרְתָּֽנוּ וְנִחַמְתָּֽנוּ: כִּי לְךָ יְהֹוָה הוֹחָֽלְנוּ אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהֵֽינוּ:
 
 
 **Hear** our voice, Adonoy, our God; spare us and have compassion on us, and accept our prayers mercifully and willingly. Lead us back to You, Adonoy and we shall find the way back; renew our days as of old. Give ear to our words, Adonoy! Consider our meditations. May the words of our mouths be acceptable — and the thoughts of our hearts—before You, Adonoy, our Rock, and our Redeemer. Cast us not away from Your Presence, and Your holy spirit take not from us. Do not cast us off in time of old age, when our strength fails, do not forsake us. Forsake us not, Adonoy, our God, be not far removed from us. Give us a sign of Your goodness that our enemies may see it and be ashamed; for You, Adonoy, have helped us and comforted us. For You, Adonoy, do we wait, You will answer us, our Master, our God.
@@ -28734,7 +28734,7 @@ Our intentional and our unintentional sins— You recognize— [those committed]
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/57](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/57)
 
 
-מַה נֹּאמַר לְפָנֶֽיךָ יוֹשֵׁב מָרוֹם. וּמַה נְּסַפֵּר לְפָנֶֽיךָ שׁוֹכֵן שְׁחָקִים. הֲלֹא כָּל הַנִּסְתָּרוֹת וְהַנִּגְלוֹת אַתָּה יוֹדֵֽעַ: אַתָּה מֵבִין תַּעֲלוּמוֹת לֵב. אֶֽפֶס לְךָ נִגְלוֹת וְגַם נִסְתָּרוֹת: בָּֽאנוּ בִדְבָרִים לְפַתּוֹתְךָ בָם. בְּרִשְׁעֵֽנוּ אַל תֵּֽפֶן וְלֹא בְמַעֲלָלֵֽינוּ: גִּשְׁתֵּֽנוּ בְּיוֹם כְּיָרֵא וְחָרֵד. גֵּאֶה כְּרַחוּם לְמַעַנְךָ עֲשֵׂה חָֽסֶד: דִּין אַל תִּמְתַּח מוּל עָפָר וָאֵֽפֶר. דַּע אַחֲרִיתֵֽנוּ רִמָּה וְתוֹלֵעָה: הַאִם שָׁגַֽגְנוּ וְנֶעְלַם מִמֶּֽנּוּ. הֲלֹא אַתָּה לְבַד מֵבִין שְׁגִיאוֹת: וְאַל תַּחֲשָׁב לָֽנוּ כְּעוֹשֶׂה בְּזָדוֹן. וִדּוּי שְׂפָתֵֽינוּ שְׁעֵה בְּעֵת רָצוֹן: זֶה כַּפֶּר לָֽנוּ הוֹדַע וְלֹא הוֹדַע. זָדוֹן וְנֶעְלָם עֲשֵׂה וְלֹא תַעֲשֶׂה: חַלְּצֵֽנוּ מֵעֹֽנֶשׁ כָּרֵת וּמִיתָה. חֲמוֹל עַל חֹֽמֶר מַעֲשֵׂה יָדֶֽיךָ: טָפַֽשְׁנוּ בְּרֹֽעַ יֵֽצֶר אֲשֶׁר מִנְּעוּרֵֽינוּ. טָמוּן בְּקִרְבֵּֽנוּ כְּרֶֽשֶׁת לִפְעָמֵֽינוּ: יוֹצְרֵֽנוּ וְעוֹשֵֽׂנוּ יוֹדֵֽעַ יִצְרֵֽנוּ. יֶהֱמוּ רַחֲמֶֽיךָ וְאַל תַּשְׁחִיתֵֽנוּ: כִּי מִלְּפָנֶֽיךָ מִי יִסָּתֵר. כֹּל גָּלוּי לְךָ כָּאוֹר וְכַצָּהֳרָֽיִם: לְבֵית דִּין הוֹרֵיתָ אַרְבַּע מִיתוֹת. לְמַעַנְךָ עֲשֵׂה וּמֵהֶם חַלְּצֵֽנוּ: מֵאָז יְצַרְתָּֽנוּ חֲקַרְתָּֽנוּ וַתֵּדַע. מַעֲשֵֽׂינוּ כִּי הֵמָּה עָמָל וָאָֽוֶן: נְצֹר נַפְשׁוֹתֵֽינוּ כִּי בְיָדְךָ כָּל נֶֽפֶשׁ. נָא תִּיקַר נֶֽפֶשׁ מִמְּעַנֵּי לְךָ נָֽפֶשׁ: סְקִילָה שְׂרֵפָה הֶֽרֶג וְחֶֽנֶק. סוֹדָם גִּלִּֽיתָ לְיוֹדְעֵי אֲמִתֶּֽךָ: עַל כָּל פְּשָׁעֵֽינוּ אֱלֽוֹהַּ כַּפֶּר לָֽנוּ. עַל יָדֽוּעַ לָֽנוּ וְעַל נֶעְלָם מִמֶּֽנוּ: פְּשָׁעֵֽינוּ הוֹדִֽינוּ לְךָ חוֹקֵר לֵב. פְּדֵֽנוּ מֵחֵטְא נַקֵּֽנוּ מֵעָו‍ֹן: צוּר אַל תֵּֽפֶן בֶּאֱנוֹשׁ חָצִיר. צְדָקָה עֲשֵׂה עִמָּֽנוּ כְּעָשִֽׂיתָ עִם כָּל חָי: קִדַּֽמְנוּ בַנֶּֽשֶׁף קָרַבְנוּ בְשֶֽׁוַע. קָרַבְֽנוּ אֵלֶֽיךָ קְשֹׁב קְרִיאָתֵֽנוּ: רִשְׁעֵֽנוּ אַל תֵּֽפֶן רַחֲמֵֽנוּ וְנִצְטַדְּקָה. רַחֲמֶֽיךָ יְבֹאֽוּנוּ רַחוּם וְחַנּוּן: **שִׁמְךָ**מֵעוֹלָם עוֹבֵר עַל פֶּֽשַׁע. שַׁוְעָתֵֽנוּ תַאֲזִין בְּעָמְדֵֽנוּ לְפָנֶֽיךָ בִּתְפִלָּה: תַּעֲבֹר עַל פֶּֽשַׁע לְעַם שָֽׁבֵי פֶֽשַׁע. תִּמְחֶה פְּשָׁעֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ:
+מַה נֹּאמַר לְפָנֶֽיךָ יוֹשֵׁב מָרוֹם. וּמַה נְּסַפֵּר לְפָנֶֽיךָ שׁוֹכֵן שְׁחָקִים. הֲלֹא כָּל הַנִּסְתָּרוֹת וְהַנִּגְלוֹת אַתָּה יוֹדֵֽעַ: אַתָּה מֵבִין תַּעֲלוּמוֹת לֵב. אֶֽפֶס לְךָ נִגְלוֹת וְגַם נִסְתָּרוֹת: בָּֽאנוּ בִדְבָרִים לְפַתּוֹתְךָ בָם. בְּרִשְׁעֵֽנוּ אַל תֵּֽפֶן וְלֹא בְמַעֲלָלֵֽינוּ: גִּשְׁתֵּֽנוּ בְּיוֹם כְּיָרֵא וְחָרֵד. גֵּאֶה כְּרַחוּם לְמַעַנְךָ עֲשֵׂה חָֽסֶד: דִּין אַל תִּמְתַּח מוּל עָפָר וָאֵֽפֶר. דַּע אַחֲרִיתֵֽנוּ רִמָּה וְתוֹלֵעָה: הַאִם שָׁגַֽגְנוּ וְנֶעְלַם מִמֶּֽנּוּ. הֲלֹא אַתָּה לְבַד מֵבִין שְׁגִיאוֹת: וְאַל תַּחֲשָׁב לָֽנוּ כְּעוֹשֶׂה בְּזָדוֹן. וִדּוּי שְׂפָתֵֽינוּ שְׁעֵה בְּעֵת רָצוֹן: זֶה כַּפֶּר לָֽנוּ הוֹדַע וְלֹא הוֹדַע. זָדוֹן וְנֶעְלָם עֲשֵׂה וְלֹא תַעֲשֶׂה: חַלְּצֵֽנוּ מֵעֹֽנֶשׁ כָּרֵת וּמִיתָה. חֲמוֹל עַל חֹֽמֶר מַעֲשֵׂה יָדֶֽיךָ: טָפַֽשְׁנוּ בְּרֹֽעַ יֵֽצֶר אֲשֶׁר מִנְּעוּרֵֽינוּ. טָמוּן בְּקִרְבֵּֽנוּ כְּרֶֽשֶׁת לִפְעָמֵֽינוּ: יוֹצְרֵֽנוּ וְעוֹשֵֽׂנוּ יוֹדֵֽעַ יִצְרֵֽנוּ. יֶהֱמוּ רַחֲמֶֽיךָ וְאַל תַּשְׁחִיתֵֽנוּ: כִּי מִלְּפָנֶֽיךָ מִי יִסָּתֵר. כֹּל גָּלוּי לְךָ כָּאוֹר וְכַצָּהֳרָֽיִם: לְבֵית דִּין הוֹרֵיתָ אַרְבַּע מִיתוֹת. לְמַעַנְךָ עֲשֵׂה וּמֵהֶם חַלְּצֵֽנוּ: מֵאָז יְצַרְתָּֽנוּ חֲקַרְתָּֽנוּ וַתֵּדַע. מַעֲשֵֽׂינוּ כִּי הֵמָּה עָמָל וָאָֽוֶן: נְצֹר נַפְשׁוֹתֵֽינוּ כִּי בְיָדְךָ כָּל נֶֽפֶשׁ. נָא תִּיקַר נֶֽפֶשׁ מִמְּעַנֵּי לְךָ נָֽפֶשׁ: סְקִילָה שְׂרֵפָה הֶֽרֶג וְחֶֽנֶק. סוֹדָם גִּלִּֽיתָ לְיוֹדְעֵי אֲמִתֶּֽךָ: עַל כָּל פְּשָׁעֵֽינוּ אֱלֽוֹהַּ כַּפֶּר לָֽנוּ. עַל יָדֽוּעַ לָֽנוּ וְעַל נֶעְלָם מִמֶּֽנוּ: פְּשָׁעֵֽינוּ הוֹדִֽינוּ לְךָ חוֹקֵר לֵב. פְּדֵֽנוּ מֵחֵטְא נַקֵּֽנוּ מֵעָו‍ֹן: צוּר אַל תֵּֽפֶן בֶּאֱנוֹשׁ חָצִיר. צְדָקָה עֲשֵׂה עִמָּֽנוּ כְּעָשִֽׂיתָ עִם כָּל חָי: קִדַּֽמְנוּ בַנֶּֽשֶׁף קָרַבְנוּ בְשֶֽׁוַע. קָרַבְֽנוּ אֵלֶֽיךָ קְשֹׁב קְרִיאָתֵֽנוּ: רִשְׁעֵֽנוּ אַל תֵּֽפֶן רַחֲמֵֽנוּ וְנִצְטַדְּקָה. רַחֲמֶֽיךָ יְבֹאֽוּנוּ רַחוּם וְחַנּוּן: **שִׁמְךָ** מֵעוֹלָם עוֹבֵר עַל פֶּֽשַׁע. שַׁוְעָתֵֽנוּ תַאֲזִין בְּעָמְדֵֽנוּ לְפָנֶֽיךָ בִּתְפִלָּה: תַּעֲבֹר עַל פֶּֽשַׁע לְעַם שָֽׁבֵי פֶֽשַׁע. תִּמְחֶה פְּשָׁעֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ:
 
 
 What shall we say before You, Who dwells on high; and what shall we relate to You Who dwells in the heavens? For everything, both hidden and revealed, You know. **Your Name** was always the “forbearer of transgression,” give ear to our plea as we stand before You in prayer. Forbear the transgression of a people who repent [their] transgression; blot out our transgression from before Your eyes.
@@ -28756,7 +28756,7 @@ You know the mysteries of the universe, and the hidden secrets of every individu
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/59](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/59)
 
 
-**עַל חֵטְא**שֶׁחָטָֽאנוּ לְפָנֶֽיךָ בְּאֹֽנֶס וּבְרָצוֹן:
+**עַל חֵטְא** שֶׁחָטָֽאנוּ לְפָנֶֽיךָ בְּאֹֽנֶס וּבְרָצוֹן:
 
 
 **For the sin** we committed before You under compulsion and willingly.
@@ -29442,7 +29442,7 @@ Dovid, Your servant, said before You, “Errors—who can comprehend? From hidde
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/123](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Kedushah/r/123)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -29474,7 +29474,7 @@ Dovid, Your servant, said before You, “Errors—who can comprehend? From hidde
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Avodah/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Avodah/r/1)
 
 
-**רְצֵה**יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
+**רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
 
 
 **Be pleased,** Adonoy, our God, with Your people Yisrael and their prayer; and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Yisrael; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Yisrael. And may our eyes behold Your merciful return to Tziyon. Blessed are You, Adonoy, Who returns His Divine Presence to Tziyon.
@@ -29584,7 +29584,7 @@ And all the living shall thank You forever and praise Your Name with sincerity t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Avodah/r/13](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Avodah/r/13)
 
 
-**שִׂים**שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
+**שִׂים** שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
 Grant peace, goodness, and blessing, favor, kindness and compassion upon us and upon all Yisrael, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace. And may it be good in Your eyes and to bless Your people Yisrael, at all times and at every moment with Your peace.
@@ -30106,7 +30106,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Avinu%20Malkenu/r/49](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Mincha,_Avinu%20Malkenu/r/49)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן: תִּתְקַבֵּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן: יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: עוֹשֶׂה הַשָּׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein. May there be acceptance of the prayers and supplications of the entire House of Yisrael before their Father in heaven. And say, Amein. May there be abundant peace from heaven and life for us and for all Yisrael, —and say Amein. He Who makes the peace in His high heavens may He, make peace for us and or all Yisrael, and say, Amein.
@@ -30123,7 +30123,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Ashrei/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Ashrei/r/2)
 
 
-**אַשְׁרֵי**יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
+**אַשְׁרֵי** יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה: זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד: **חזן: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי** וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:
 
 
 **Fortunate** are those who dwell in Your house; may they continue to praise You, Selah. Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God. A praise by Dovid! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words of Your wonders I will speak. Of Your awesome might, they will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful, slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You. Of the honor of Your Kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His Kingship. Your Kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds. Adonoy is near to all who call upon Him, to all who call upon Him in truth. The will of those who fear Him, He fulfills; He hears their cry and delivers them. Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His Holy Name forever and ever. And we will bless God from now forever. Praise God.
@@ -30134,7 +30134,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Ashrei/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Ashrei/r/3)
 
 
-**וּבָא לְצִיּוֹן**גּוֹאֵל וּלְשָׁבֵי פֶֽשַׁע בְּיַעֲקֹב נְאֻם יְהֹוָה: וַאֲנִי זֹאת בְּרִיתִי אֹתָם אָמַר יְהֹוָה רוּחִי אֲשֶׁר עָלֶֽיךָ וּדְבָרַי אֲשֶׁר שַֽׂמְתִּי בְּפִֽיךָ לֹא יָמֽוּשׁוּ מִפִּֽיךָ וּמִפִּי זַרְעֲךָ וּמִפִּי זֶֽרַע זַרְעֲךָ אָמַר יְהֹוָה מֵעַתָּה וְעַד עוֹלָם: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל: וְקָרָא זֶה אֶל זֶה וְאָמַר קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ: וּמְקַבְּלִין דֵּין מִן דֵּין וְאָמְרִין קַדִּישׁ בִּשְׁמֵי מְרוֹמָא עִלָּאָה בֵּית שְׁכִינְתֵּהּ קַדִּישׁ עַל אַרְעָא עוֹבַד גְּבוּרְתֵּהּ קַדִּישׁ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יְהֹוָה צְבָאוֹת. מַלְיָא כָל אַרְעָא זִיו יְקָרֵהּ: וַתִּשָּׂאֵֽנִי רֽוּחַ וָאֶשְׁמַע אַחֲרַי קוֹל רַֽעַשׁ גָּדוֹל בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: וּנְטָלַתְנִי רוּחָא וּשְׁמָעִית בַּתְרַי קָל זִֽיעַ סַגִּיא דִּמְשַׁבְּחִין וְאָמְרִין בְּרִיךְ יְקָרָא דַיהֹוָה מֵאֲתַר בֵּית שְׁכִינְתֵּהּ: יְהֹוָה יִמְלֹךְ לְעוֹלָם וָעֶד: יְהֹוָה מַלְכוּתֵהּ קָאֵם לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יְהֹוָה אֱלֹהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל אֲבוֹתֵֽינוּ שָׁמְרָה זֹאת לְעוֹלָם לְיֵֽצֶר מַחְשְׁבוֹת לְבַב עַמֶּֽךָ וְהָכֵן לְבָבָם אֵלֶֽיךָ: וְהוּא רַחוּם יְכַפֵּר עָו‍ֹן וְלֹא יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא יָעִיר כָּל חֲמָתוֹ: כִּי אַתָּה אֲדֹנָי טוֹב וְסַלָּח וְרַב חֶֽסֶד לְכָל קֹרְאֶֽיךָ: צִדְקָתְךָ צֶֽדֶק לְעוֹלָם וְתוֹרָתְךָ אֱמֶת: תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶֽדֶם: בָּרוּךְ אֲדֹנָי יוֹם יוֹם יַעֲמָס לָֽנוּ הָאֵל יְשׁוּעָתֵֽנוּ סֶֽלָה: יְהֹוָה צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָֽנוּ אֱלֹהֵי יַעֲקֹב סֶֽלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵֽחַ בָּךְ: יְהֹוָה הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ: בָּרוּךְ הוּא אֱלֹהֵֽינוּ שֶׁבְּרָאָֽנוּ לִכְבוֹדוֹ וְהִבְדִּילָֽנוּ מִן הַתּוֹעִים וְנָֽתַן לָֽנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵֽנוּ הוּא יִפְתַּח לִבֵּֽנוּ בְּתוֹרָתוֹ וְיָשֵׂם בְּלִבֵּֽנוּ אַהֲבָתוֹ וְיִרְאָתוֹ וְלַעֲשׂוֹת רְצוֹנוֹ וּלְעָבְדוֹ בְּלֵבָב שָׁלֵם לְמַֽעַן לֹא נִיגַע לָרִיק וְלֹא נֵלֵד לַבֶּהָלָה: יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁנִּשְׁמֹר חֻקֶּֽיךָ בָּעוֹלָם הַזֶּה וְנִזְכֶּה וְנִחְיֶה וְנִרְאֶה וְנִירַשׁ טוֹבָה וּבְרָכָה לִשְׁנֵי יְמוֹת הַמָּשִֽׁיחַ וּלְחַיֵּי הָעוֹלָם הַבָּא: לְמַֽעַן יְזַמֶּרְךָ כָבוֹד וְלֹא יִדֹּם יְהֹוָה אֱלֹהַי לְעוֹלָם אוֹדֶֽךָּ: בָּרוּךְ הַגֶּֽבֶר אֲשֶׁר יִבְטַח בַּיהֹוָה וְהָיָה יְהֹוָה מִבְטַחוֹ: בִּטְחוּ בַיהֹוָה עֲדֵי עַד כִּי בְּיָהּ יְהֹוָה צוּר עוֹלָמִים: וְיִבְטְחוּ בְךָ יוֹדְעֵי שְׁמֶֽךָ כִּי לֹא עָזַֽבְתָּ דֹרְשֶֽׁיךָ יְהֹוָה: **חזן: יְהֹוָה חָפֵץ** לְמַֽעַן צִדְקוֹ יַגְדִּיל תּוֹרָה וְיַאְדִּיר:
+**וּבָא לְצִיּוֹן** גּוֹאֵל וּלְשָׁבֵי פֶֽשַׁע בְּיַעֲקֹב נְאֻם יְהֹוָה: וַאֲנִי זֹאת בְּרִיתִי אֹתָם אָמַר יְהֹוָה רוּחִי אֲשֶׁר עָלֶֽיךָ וּדְבָרַי אֲשֶׁר שַֽׂמְתִּי בְּפִֽיךָ לֹא יָמֽוּשׁוּ מִפִּֽיךָ וּמִפִּי זַרְעֲךָ וּמִפִּי זֶֽרַע זַרְעֲךָ אָמַר יְהֹוָה מֵעַתָּה וְעַד עוֹלָם: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל: וְקָרָא זֶה אֶל זֶה וְאָמַר קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ: וּמְקַבְּלִין דֵּין מִן דֵּין וְאָמְרִין קַדִּישׁ בִּשְׁמֵי מְרוֹמָא עִלָּאָה בֵּית שְׁכִינְתֵּהּ קַדִּישׁ עַל אַרְעָא עוֹבַד גְּבוּרְתֵּהּ קַדִּישׁ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יְהֹוָה צְבָאוֹת. מַלְיָא כָל אַרְעָא זִיו יְקָרֵהּ: וַתִּשָּׂאֵֽנִי רֽוּחַ וָאֶשְׁמַע אַחֲרַי קוֹל רַֽעַשׁ גָּדוֹל בָּרוּךְ כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ: וּנְטָלַתְנִי רוּחָא וּשְׁמָעִית בַּתְרַי קָל זִֽיעַ סַגִּיא דִּמְשַׁבְּחִין וְאָמְרִין בְּרִיךְ יְקָרָא דַיהֹוָה מֵאֲתַר בֵּית שְׁכִינְתֵּהּ: יְהֹוָה יִמְלֹךְ לְעוֹלָם וָעֶד: יְהֹוָה מַלְכוּתֵהּ קָאֵם לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יְהֹוָה אֱלֹהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל אֲבוֹתֵֽינוּ שָׁמְרָה זֹאת לְעוֹלָם לְיֵֽצֶר מַחְשְׁבוֹת לְבַב עַמֶּֽךָ וְהָכֵן לְבָבָם אֵלֶֽיךָ: וְהוּא רַחוּם יְכַפֵּר עָו‍ֹן וְלֹא יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא יָעִיר כָּל חֲמָתוֹ: כִּי אַתָּה אֲדֹנָי טוֹב וְסַלָּח וְרַב חֶֽסֶד לְכָל קֹרְאֶֽיךָ: צִדְקָתְךָ צֶֽדֶק לְעוֹלָם וְתוֹרָתְךָ אֱמֶת: תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶֽדֶם: בָּרוּךְ אֲדֹנָי יוֹם יוֹם יַעֲמָס לָֽנוּ הָאֵל יְשׁוּעָתֵֽנוּ סֶֽלָה: יְהֹוָה צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָֽנוּ אֱלֹהֵי יַעֲקֹב סֶֽלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵֽחַ בָּךְ: יְהֹוָה הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ: בָּרוּךְ הוּא אֱלֹהֵֽינוּ שֶׁבְּרָאָֽנוּ לִכְבוֹדוֹ וְהִבְדִּילָֽנוּ מִן הַתּוֹעִים וְנָֽתַן לָֽנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵֽנוּ הוּא יִפְתַּח לִבֵּֽנוּ בְּתוֹרָתוֹ וְיָשֵׂם בְּלִבֵּֽנוּ אַהֲבָתוֹ וְיִרְאָתוֹ וְלַעֲשׂוֹת רְצוֹנוֹ וּלְעָבְדוֹ בְּלֵבָב שָׁלֵם לְמַֽעַן לֹא נִיגַע לָרִיק וְלֹא נֵלֵד לַבֶּהָלָה: יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁנִּשְׁמֹר חֻקֶּֽיךָ בָּעוֹלָם הַזֶּה וְנִזְכֶּה וְנִחְיֶה וְנִרְאֶה וְנִירַשׁ טוֹבָה וּבְרָכָה לִשְׁנֵי יְמוֹת הַמָּשִֽׁיחַ וּלְחַיֵּי הָעוֹלָם הַבָּא: לְמַֽעַן יְזַמֶּרְךָ כָבוֹד וְלֹא יִדֹּם יְהֹוָה אֱלֹהַי לְעוֹלָם אוֹדֶֽךָּ: בָּרוּךְ הַגֶּֽבֶר אֲשֶׁר יִבְטַח בַּיהֹוָה וְהָיָה יְהֹוָה מִבְטַחוֹ: בִּטְחוּ בַיהֹוָה עֲדֵי עַד כִּי בְּיָהּ יְהֹוָה צוּר עוֹלָמִים: וְיִבְטְחוּ בְךָ יוֹדְעֵי שְׁמֶֽךָ כִּי לֹא עָזַֽבְתָּ דֹרְשֶֽׁיךָ יְהֹוָה: **חזן: יְהֹוָה חָפֵץ** לְמַֽעַן צִדְקוֹ יַגְדִּיל תּוֹרָה וְיַאְדִּיר:
 
 
 **The Redeemer** shall come to Tziyon and to those of Yaakov who repent from sin, says Adonoy. As for Me, this is My covenant with them, said Adonoy: My spirit which is upon you, and My words which I have put in your mouth shall not depart from your mouth, nor from the mouth of your children, nor from the mouth of your children's children, said Adonoy— from now to eternity. And You, Holy One, are enthroned upon the praises of Yisrael. And [the angels] call one to another and say: “Holy, holy, holy is Adonoy of Hosts: the fullness of all the earth is His glory.” And they receive [sanction] one from another, and say, “Holy in the highest heights of heaven, the abode of His Divine Presence; holy upon earth, the work of His mighty power; holy forever and to all eternity— is Adonoy of Hosts; the whole earth is filled with the radiance of His glory.” And a wind lifted me; and I heard behind me the sound of a great rushing; “Blessed is the glory of Adonoy from His place.” “And a wind lifted me and I heard behind me a sound of a great rushing of those who uttered praises and said, “Blessed is the glory of Adonoy from the place, the abode of His Divine Presence.” Adonoy will reign forever and ever. Adonoy, His Kingdom is established forever and to all eternity. Adonoy, God of Avraham, Yitzchak, and Yisrael, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You. And He, the merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage. For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You. Your righteousness is everlasting and Your Torah is truth. You will grant truth to Yaakov kindliness to Avraham, as You have sworn to our fathers from the days of old. Blessed is my Master day by day; He loads us, [with blessings] the Almighty Who is our deliverance, forever. Adonoy of Hosts is with us a stronghold for us is the God of Yaakov, selah. Adonoy of Hosts, fortunate is the man who trusts in You. Adonoy, deliver [us]; the King will answer us on the day we call. Blessed is He, our God, Who created us for His glory, and set us apart from those who go astray; and gave us the Torah of truth, and eternal life He implanted within us. May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay. May it be Your will, Adonoy, our God, and God of our fathers, that we keep Your statutes in this world, and [thus] be privileged to live and behold, and to inherit the goodness and blessing of the Messianic days and in the life of the World to Come. In order that my soul sing to You and not be stilled; Adonoy, my God, forever will I thank You. Blessed is the man who trusts in Adonoy, so that Adonoy is his security. Trust in Adonoy until the end of days, for in God, Adonoy, is the strength of the worlds. Those who know your Name will trust in You, for You have never forsaken those who seek You, Adonoy. Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it.
@@ -30145,7 +30145,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Ashrei/r/5](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Ashrei/r/5)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world and say Amein.
@@ -30192,7 +30192,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה: זָכְרֵֽנוּ לְחַיִּים מֶֽלֶךְ חָפֵץ בַּחַיִּים
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה: זָכְרֵֽנוּ לְחַיִּים מֶֽלֶךְ חָפֵץ בַּחַיִּים
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love. Remember us for life King, Who desires life;
@@ -30324,7 +30324,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/18)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -30335,7 +30335,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/19](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/19)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -30357,7 +30357,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/21](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/21)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -30368,7 +30368,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/22](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/22)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
 
 
 **And** You gave us Adonoy, our God, in love, 
@@ -30383,7 +30383,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/23](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/23)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -30394,7 +30394,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/24](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/24)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -30434,7 +30434,7 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/27](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/27)
 
 
-**רְצֵה**יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
+**רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם, וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל, וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ: וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:
 
 
 **Be pleased,** Adonoy, our God, with Your people Yisrael and their prayer; and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Yisrael; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Yisrael. And may our eyes behold Your merciful return to Tziyon. Blessed are You, Adonoy, Who returns His Divine Presence to Tziyon.
@@ -30511,7 +30511,7 @@ And all the living shall thank You forever and praise Your Name with sincerity t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/36](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/36)
 
 
-**שִׂים**שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
+**שִׂים** שָׁלוֹם טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
 **Grant peace,** goodness, and blessing, favor, kindness and compassion upon us and upon all Yisrael, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace. And may it be good in Your eyes and to bless Your people Yisrael, at all times and at every moment with Your peace.
@@ -30601,7 +30601,7 @@ What shall we say before You, Who dwells on high; and what shall we relate to Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/45](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/45)
 
 
-**אַתָּה**נוֹתֵן יָד לַפּוֹשְׁעִים, וִימִינְךָ פְשׁוּטָה לְקַבֵּל שָׁבִים. וַתְּלַמְּדֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ לְהִתְוַדּוֹת לְפָנֶֽיךָ עַל כָּל עֲו‍ֹנוֹתֵֽינוּ, לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽינוּ, וּתְקַבְּלֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ כְּאִשִּׁים וּכְנִיחוֹחִים לְמַֽעַן דְּבָרֶֽיךָ אֲשֶׁר אָמָֽרְתָּ: אֵין קֵץ לְאִשֵּׁי חוֹבוֹתֵֽינוּ, וְאֵין מִסְפָּר לְנִיחוֹחֵי אַשְׁמָתֵֽנוּ. וְאַתָּה יוֹדֵֽעַ שֶׁאַחֲרִיתֵֽנוּ רִמָּה וְתוֹלֵעָה, לְפִיכָךְ הִרְבֵּֽיתָ סְלִיחָתֵֽנוּ. מָה אָֽנוּ. מֶה חַיֵּֽינוּ. מֶה חַסְדֵּֽנוּ. מַה צִּדְקֵֽנוּ. מַה יְּשׁוּעָתֵֽנוּ. מַה כֹּחֵֽנוּ. מַה גְּבוּרָתֵֽנוּ. מַה נֹּאמַר לְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ הֲלֹא כָּל הַגִּבּוֹרִים כְּאַֽיִן לְפָנֶֽיךָ וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ וַחֲכָמִים כִּבְלִי מַדָּע וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל כִּי רֹב מַעֲשֵׂיהֶם תֹּֽהוּ וִימֵי חַיֵּיהֶם הֶֽבֶל לְפָנֶֽיךָ. וּמוֹתַר הָאָדָם מִן הַבְּהֵמָה אָֽיִן כִּי הַכֹּל הָֽבֶל.
+**אַתָּה** נוֹתֵן יָד לַפּוֹשְׁעִים, וִימִינְךָ פְשׁוּטָה לְקַבֵּל שָׁבִים. וַתְּלַמְּדֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ לְהִתְוַדּוֹת לְפָנֶֽיךָ עַל כָּל עֲו‍ֹנוֹתֵֽינוּ, לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽינוּ, וּתְקַבְּלֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ כְּאִשִּׁים וּכְנִיחוֹחִים לְמַֽעַן דְּבָרֶֽיךָ אֲשֶׁר אָמָֽרְתָּ: אֵין קֵץ לְאִשֵּׁי חוֹבוֹתֵֽינוּ, וְאֵין מִסְפָּר לְנִיחוֹחֵי אַשְׁמָתֵֽנוּ. וְאַתָּה יוֹדֵֽעַ שֶׁאַחֲרִיתֵֽנוּ רִמָּה וְתוֹלֵעָה, לְפִיכָךְ הִרְבֵּֽיתָ סְלִיחָתֵֽנוּ. מָה אָֽנוּ. מֶה חַיֵּֽינוּ. מֶה חַסְדֵּֽנוּ. מַה צִּדְקֵֽנוּ. מַה יְּשׁוּעָתֵֽנוּ. מַה כֹּחֵֽנוּ. מַה גְּבוּרָתֵֽנוּ. מַה נֹּאמַר לְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ הֲלֹא כָּל הַגִּבּוֹרִים כְּאַֽיִן לְפָנֶֽיךָ וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ וַחֲכָמִים כִּבְלִי מַדָּע וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל כִּי רֹב מַעֲשֵׂיהֶם תֹּֽהוּ וִימֵי חַיֵּיהֶם הֶֽבֶל לְפָנֶֽיךָ. וּמוֹתַר הָאָדָם מִן הַבְּהֵמָה אָֽיִן כִּי הַכֹּל הָֽבֶל.
 
 
 **You** reach out Your hand to transgressors, and Your right hand is extended to receive those who [truly] repent. You have taught us, Adonoy, our God, to confess before You all our iniquities so that we may refrain from the injustice of our hands; so that You will accept us in perfect repentance before You, [as You would accept] fire-offerings and sweet savours, for the sake of Your word which You spoke.¹ There is no end to the fire-offerings required [to atone] for our faults, and there is no number for the sacrifices, required [to atone] for our guilt. But You know that our ultimate end is the worm, and therefore You have increased the means of our pardon. What are we? What is our life? What are our acts of kindness? What is our righteousness? What is our deliverance? What is our strength? What is our might? What can we say before You, Adonoy, our God and God of our fathers? Are not all the mighty men as nothing before You? Famous men as though they had never been? The wise as if they were without knowledge? And men of understanding as if they were devoid of intelligence? For most of their actions are a waste and the days of their life are trivial in Your presence. The superiority of man over the beast is nil for all is futile.
@@ -30615,7 +30615,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/46](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Amidah%20for%20Neilah/r/46)
 
 
-**אַתָּה**הִבְדַּֽלְתָּ אֱנוֹשׁ מֵרֹאשׁ, וַתַּכִּירֵֽהוּ לַעֲמוֹד לְפָנֶֽיךָ. כִי מִי יֹאמַר לְךָ מַה תִּפְעַל, וְאִם יִצְדַּק מַה יִּתֶּן־לָךְ: וַתִּתֶּן לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה אֶת יוֹם הַכִּפֻּרִים הַזֶּה, קֵץ וּמְחִילָה וּסְלִיחָה עַל כָּל עֲו‍ֹנוֹתֵֽינוּ לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽנוּ, וְנָשׁוּב אֵלֶֽיךָ לַעֲשׂוֹת חֻקֵּי רְצוֹנְךָ בְּלֵבָב שָׁלֵם: וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ, כִּי לֹא תַחְפּוֹץ בְּהַשְׁחָתַת עוֹלָם. שֶׁנֶּאֱמַר דִּרְשׁוּ יְהֹוָה בְּהִמָּצְאוֹ, קְרָאֻֽהוּ בִּהְיוֹתוֹ קָרוֹב: וְנֶאֱמַר יַעֲזֹב רָשָׁע דַּרְכּוֹ, וְאִישׁ אָֽוֶן מַחְשְׁבֹתָיו, וְיָשֹׁב אֶל יְהֹוָה וִירַחֲמֵֽהוּ, וְאֶל אֱלֹהֵֽינוּ כִּי יַרְבֶּה לִסְלֽוֹחַ: וְאַתָּה אֱלֽוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם, אֶֽרֶךְ אַפַּֽיִם וְרַב חֶֽסֶד וֶאֱמֶת, וּמַרְבֶּה לְהֵיטִיב. וְרוֹצֶה אַתָּה בִּתְשׁוּבַת רְשָׁעִים וְאֵין אַתָּה חָפֵץ בְּמִיתָתָם. שֶׁנֶּאֱמַר אֱמֹר אֲלֵיהֶם חַי אָֽנִי נְאֻם אֲדֹנָי יֱהֹוִה, אִם אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה. וְנֶאֱמַר שֽׁוּבוּ שֽׁוּבוּ מִדַּרְכֵיכֶם הָרָעִים וְלָֽמָּה תָמֽוּתוּ בֵּית יִשְׂרָאֵל: וְנֶאֱמַר הֶחָפֹץ אֶחְפֹּץ מוֹת רָשָׁע נְאֻם אֲדֹנָי יֱהֹוִה, הֲלֹא בְּשׁוּבוֹ מִדְּרָכָיו וְחָיָה: וְנֶאֱמַר כִּי לֹא אֶחְפֹּץ בְּמוֹת הַמֵּת נְאֻם אֲדֹנָי יֱהֹוִה. וְהָשִֽׁיבוּ וִחְיוּ: כִּי אַתָּה סָלְחָן לְיִשְׂרָאֵל וּמָחֳלָן לְשִׁבְטֵי יְשֻׁרוּן בְּכָל דּוֹר וָדוֹר וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךָּ מוֹחֵל וְסוֹלֵֽחַ אֶלָּא אָֽתָּה:
+**אַתָּה** הִבְדַּֽלְתָּ אֱנוֹשׁ מֵרֹאשׁ, וַתַּכִּירֵֽהוּ לַעֲמוֹד לְפָנֶֽיךָ. כִי מִי יֹאמַר לְךָ מַה תִּפְעַל, וְאִם יִצְדַּק מַה יִּתֶּן־לָךְ: וַתִּתֶּן לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה אֶת יוֹם הַכִּפֻּרִים הַזֶּה, קֵץ וּמְחִילָה וּסְלִיחָה עַל כָּל עֲו‍ֹנוֹתֵֽינוּ לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽנוּ, וְנָשׁוּב אֵלֶֽיךָ לַעֲשׂוֹת חֻקֵּי רְצוֹנְךָ בְּלֵבָב שָׁלֵם: וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ, כִּי לֹא תַחְפּוֹץ בְּהַשְׁחָתַת עוֹלָם. שֶׁנֶּאֱמַר דִּרְשׁוּ יְהֹוָה בְּהִמָּצְאוֹ, קְרָאֻֽהוּ בִּהְיוֹתוֹ קָרוֹב: וְנֶאֱמַר יַעֲזֹב רָשָׁע דַּרְכּוֹ, וְאִישׁ אָֽוֶן מַחְשְׁבֹתָיו, וְיָשֹׁב אֶל יְהֹוָה וִירַחֲמֵֽהוּ, וְאֶל אֱלֹהֵֽינוּ כִּי יַרְבֶּה לִסְלֽוֹחַ: וְאַתָּה אֱלֽוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם, אֶֽרֶךְ אַפַּֽיִם וְרַב חֶֽסֶד וֶאֱמֶת, וּמַרְבֶּה לְהֵיטִיב. וְרוֹצֶה אַתָּה בִּתְשׁוּבַת רְשָׁעִים וְאֵין אַתָּה חָפֵץ בְּמִיתָתָם. שֶׁנֶּאֱמַר אֱמֹר אֲלֵיהֶם חַי אָֽנִי נְאֻם אֲדֹנָי יֱהֹוִה, אִם אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה. וְנֶאֱמַר שֽׁוּבוּ שֽׁוּבוּ מִדַּרְכֵיכֶם הָרָעִים וְלָֽמָּה תָמֽוּתוּ בֵּית יִשְׂרָאֵל: וְנֶאֱמַר הֶחָפֹץ אֶחְפֹּץ מוֹת רָשָׁע נְאֻם אֲדֹנָי יֱהֹוִה, הֲלֹא בְּשׁוּבוֹ מִדְּרָכָיו וְחָיָה: וְנֶאֱמַר כִּי לֹא אֶחְפֹּץ בְּמוֹת הַמֵּת נְאֻם אֲדֹנָי יֱהֹוִה. וְהָשִֽׁיבוּ וִחְיוּ: כִּי אַתָּה סָלְחָן לְיִשְׂרָאֵל וּמָחֳלָן לְשִׁבְטֵי יְשֻׁרוּן בְּכָל דּוֹר וָדוֹר וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךָּ מוֹחֵל וְסוֹלֵֽחַ אֶלָּא אָֽתָּה:
 
 
 **[Nevertheless],** You have set man apart from the beginning, and recognized him [as worthy] to stand before You. For who could tell You what You should do, and even if he be righteous, what [benefit] does he give You? And You, Adonoy, our God, gave us with love, this Day of Atonement to be the end [of sin] forgiveness, and pardon for all our iniquities, so that we may refrain from the injustice of our hands; and return to You, to fulfill the statutes of Your will with a perfect heart. And You in Your abundant mercy, have compassion on us, for You do not desire the destruction of the world; as it is stated: “Seek Adonoy while He may be found, call to Him while He is near.”² And it is said: “Let the wicked abandon his way, and the man of iniquity his thoughts, and let him return to Adonoy and He will have compassion on him, and to our God, for He pardons abundantly.”³ And You, God of pardon, are gracious and compassionate, slow to anger, abundant in kindness and truth, and abounding in goodness. You want the repentance of the wicked, and do not desire their death. As it is stated: “Say to them, as truly as I live, declares the Master, Adonoy, I have no desire for the death of the wicked, but only that the wicked return from his [evil] path and live; And it is said, “Return, return, from your evil ways, why should you die House of Yisrael?”⁴ And it is said, “Do I desire the death of the wicked? declares the Master, Adonoy; [I desire rather]that he return from his [evil] way and live.”⁵ And it is said: “For I do not desire the death of him who deserves death, declares the Master, Adonoy; [therefore] return and live.”⁶ For You are the Pardoner of Yisrael, and the Forgiver of the tribes of Yeshurun in every generation; and besides You we have no King Who forgives and pardons only You.
@@ -30702,7 +30702,7 @@ My Master, open my lips, and my mouth will declare Your praise.
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Reader%27s%20Repetition%20of%20the%20Amidah/r/4)
 
 
-**בָּרוּךְ**אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
+**בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
 **Blessed** are You, Adonoy, our God, and God of our fathers, God of Avraham, God of Yitzchak, and God of Yaakov, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
@@ -30849,7 +30849,7 @@ The radiant image of the patriarch Jacob, God, has engraved on His glorious thro
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Reader%27s%20Repetition%20of%20the%20Amidah/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Reader%27s%20Repetition%20of%20the%20Amidah/r/18)
 
 
-**יִמְלֹךְ**יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל. אֵל נָא:
+**יִמְלֹךְ** יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ: וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל. אֵל נָא:
 
 
 Adonoy will reign forever; your God, Tziyon, throughout all generations! Praise God. And You, Holy One, are enthroned upon the praises of Yisrael. Almighty, we beseech You.
@@ -31019,7 +31019,7 @@ From generation to generation we will declare Your greatness, and to all eternit
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Kedushah/r/18](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Kedushah/r/18)
 
 
-**חֲמֹל**עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
+**חֲמֹל** עַל מַעֲשֶֽׂיךָ וְתִשְׂמַח בְּמַעֲשֶֽׂיךָ. וְיֹאמְרוּ לְךָ חוֹסֶֽיךָ בְּצַדֶּקְךָ עֲמוּסֶֽיךָ תֻּקְדַּשׁ אָדוֹן עַל כָּל מַעֲשֶֽׂיךָ: כִּי מַקְדִּישֶֽׁיךָ בִּקְדֻשָּׁתְךָ קִדַּֽשְׁתָּ. נָאֶה לְקָדוֹשׁ פְּאֵר מִקְּדוֹשִׁים:
 
 
 **Have** compassion upon Your works, and rejoice in Your works; and let those who trust in You say— when You justify those borne by You— “Be sanctified, [our] Master over all Your works.” For those who sanctify You are themselves hallowed in Your holiness; becoming to the Holy One is the glory of those who are holy.
@@ -31085,7 +31085,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Kedushah/r/24](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Kedushah/r/24)
 
 
-**וְתִמְלוֹךְ**אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
+**וְתִמְלוֹךְ** אַתָּה יְהֹוָה לְבַדֶּֽךָ עַל כָּל מַעֲשֶֽׂיךָ בְּהַר צִיּוֹן מִשְׁכַּן כְּבוֹדֶֽךָ וּבִירוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. כַּכָּתוּב בְּדִבְרֵי קָדְשֶֽׁךָ יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּיָהּ:
 
 
 **And You** Adonoy will reign alone over all Your works on Mount Tziyon, dwelling place of Your glory, and in Yerushalayim, city of Your Sanctuary, as it is written in Your holy words, “Adonoy will reign forever; Your God, Tziyon, throughout all generations. Praise God.”
@@ -31096,7 +31096,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Kedushah/r/25](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Kedushah/r/25)
 
 
-**קָדוֹשׁ**אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
+**קָדוֹשׁ** אַתָּה וְנוֹרָא שְׁמֶֽךָ וְאֵין אֱלֽוֹהַּ מִבַּלְעָדֶֽיךָ. כַּכָּתוּב וַיִּגְבַּהּ יְהֹוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדַּשׁ בִּצְדָקָה. בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
 **Holy** are You, and awesome is Your Name, and there is no God beside You, as it is written, “And Adonoy Tzevaos is exalted through justice and the Almighty, the Holy One, is sanctified through righteousness.” Blessed are You, Adonoy, the King, the Holy One.
@@ -31110,7 +31110,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/1](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/1)
 
 
-**אַתָּה**בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
+**אַתָּה** בְחַרְתָּֽנוּ מִכָּל הָעַמִּים. אָהַֽבְתָּ אוֹתָֽנוּ וְרָצִֽיתָ בָּֽנוּ. וְרוֹמַמְתָּֽנוּ מִכָּל הַלְּשׁוֹנוֹת. וְקִדַּשְׁתָּֽנוּ בְּמִצְוֹתֶֽיךָ. וְקֵרַבְתָּֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ. וְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עָלֵֽינוּ קָרָֽאתָ:
 
 
 **You** chose us from [among] all the peoples; You loved us and took pleasure in us; You exalted us above all tongues, and You sanctified us with Your commandments; You drew us near, our King, to Your servitude and Your great and Holy Name, You have pronounced upon us.
@@ -31121,7 +31121,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/2](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/2)
 
 
-**וַתִּתֶּן**לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
+**וַתִּתֶּן** לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה (אֶת־יוֹם הַשַּׁבָּת הַזֶּה וְ) אֶת יוֹם הַכִּפֻּרִים הַזֶּה לִמְחִילָה וְלִסְלִיחָה וּלְכַפָּרָה וְלִמְחָל בּוֹ אֶת כָּל עֲו‍ֹנוֹתֵֽינוּ (בְּאַהֲבָה) מִקְרָא קֹֽדֶשׁ זֵֽכֶר לִיצִיאַת מִצְרָֽיִם:
 
 
 **And** You gave us Adonoy, our God, in love, 
@@ -31136,7 +31136,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/3](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/3)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם בְּיוֹם הַכִּפֻּרִים הַזֶּה. זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ. וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ. כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:
 
 
 **Our God** and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of Dovid, Your servant; the remembrance of Yerushalayim, city of Your Sanctuary and the remembrance of Your entire people, the House of Yisrael, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this Day of Atonement. Remember us Adonoy, our God on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
@@ -31147,7 +31147,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/5](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/5)
 
 
-**פְּתַח**לָֽנוּ שַֽׁעַר. בְּעֵת נְעִֽילַת שַֽׁעַר. כִּי פָנָה יוֹם:
+**פְּתַח** לָֽנוּ שַֽׁעַר. בְּעֵת נְעִֽילַת שַֽׁעַר. כִּי פָנָה יוֹם:
 
 
 **Open** for us the gate [of prayer] at the time of closing the gate for the day has declined.
@@ -31158,7 +31158,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/6](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/6)
 
 
-**הַיּוֹם**יִפְנֶה. הַשֶּׁמֶשׁ יָבֹא וְיִפְנֶה. נָבֽוֹאָה שְׁעָרֶֽיךָ:
+**הַיּוֹם** יִפְנֶה. הַשֶּׁמֶשׁ יָבֹא וְיִפְנֶה. נָבֽוֹאָה שְׁעָרֶֽיךָ:
 
 
 **The day** declines, the sun goes down and declines, let us [yet] enter Your gates.
@@ -31169,7 +31169,7 @@ When there is no one to plead [our] righteousness against the testimony of the a
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/7](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/7)
 
 
-**אָנָּא**אֵל נָא. שָׂא נָא. סְלַח נָא. מְחַל נָא. חֲמָל־נָא. רַחֶם־נָא. כַּפֶּר־נָא. כְּבוֹשׁ חֵטְא וְעָו‍ֹן.
+**אָנָּא** אֵל נָא. שָׂא נָא. סְלַח נָא. מְחַל נָא. חֲמָל־נָא. רַחֶם־נָא. כַּפֶּר־נָא. כְּבוֹשׁ חֵטְא וְעָו‍ֹן.
 
 
 **Please** Almighty, we beseech You, please bear [with] us, please pardon us, please forgive us, please have pity, please have compassion, please atone, suppress [our] sin and iniquity.
@@ -31521,7 +31521,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/45](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/45)
 
 
-**זְכוֹר**בְּרִית אַבְרָהָם וַעֲקֵדַת יִצְחָק. וְהָשֵׁב שְׁבוּת אָהֳלֵי יַעֲקֹב. וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ.
+**זְכוֹר** בְּרִית אַבְרָהָם וַעֲקֵדַת יִצְחָק. וְהָשֵׁב שְׁבוּת אָהֳלֵי יַעֲקֹב. וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ.
 
 
 **Remember** the covenant of Avraham and the binding of Yitzchak, and restore the captivity of the tents of Yaakov, and deliver us for the sake of Your Name.
@@ -31532,7 +31532,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/46](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/46)
 
 
-**גּוֹאֵל**חָזָק לְמַעַנְךָ פְּדֵֽנוּ. רְאֵה כִּי אָזְלַת יָדֵֽינוּ. שׁוּר כִּי אָבְדוּ חֲסִידֵֽינוּ. וּמַפְגִּֽיע אֵין בַּעֲדֵֽנוּ: וְשׁוּב בְּרַחֲמִים עַל שְׁאֵרִית יִשְׂרָאֵל. וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ.
+**גּוֹאֵל** חָזָק לְמַעַנְךָ פְּדֵֽנוּ. רְאֵה כִּי אָזְלַת יָדֵֽינוּ. שׁוּר כִּי אָבְדוּ חֲסִידֵֽינוּ. וּמַפְגִּֽיע אֵין בַּעֲדֵֽנוּ: וְשׁוּב בְּרַחֲמִים עַל שְׁאֵרִית יִשְׂרָאֵל. וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ.
 
 
 **Mighty** Redeemer, for Your sake, redeem us, see how helpless we are, look, our pious men are gone, and we have none to intercede for us. [Therefore] return in mercy to the remnant of Yisrael, and deliver us for the sake of Your Name.
@@ -31543,7 +31543,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/47](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/47)
 
 
-**הָעִיר**הַקֹּֽדֶשׁ וְהַמְחוֹזוֹת. הָיוּ לְחֶרְפָּה וּלְבִזּוֹת. וְכָל מַחֲמַדֶּֽיהָ טְבוּעוֹת וּגְנוּזוֹת. וְאֵין שִׁיּוּר רַק הַתּוֹרָה הַזֹּאת. וְהָשֵׁב שְׁבוּת אָהֳלֵי יַעֲקֹב. וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ.
+**הָעִיר** הַקֹּֽדֶשׁ וְהַמְחוֹזוֹת. הָיוּ לְחֶרְפָּה וּלְבִזּוֹת. וְכָל מַחֲמַדֶּֽיהָ טְבוּעוֹת וּגְנוּזוֹת. וְאֵין שִׁיּוּר רַק הַתּוֹרָה הַזֹּאת. וְהָשֵׁב שְׁבוּת אָהֳלֵי יַעֲקֹב. וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ.
 
 
 **The** holy city [Yerushalayim] and its environs, have become disgraced and plundered; all its treasures are buried and hidden, and nothing remains except this Torah. Restore the captivity of the tents of Yaakov, and deliver us for the sake of Your Name.
@@ -31554,7 +31554,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/48](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/48)
 
 
-**אֶנְקַת**מְסַלְּדֶֽיךָ. תַּֽעַל לִפְנֵי כִסֵּא כְבוֹדֶֽךָ. מַלֵּא מִשְׁאֲלוֹת עַם מְיַחֲדֶֽךָ. שׁוֹמֵֽעַ תְּפִלַּת בָּאֵי עָדֶֽיךָ.
+**אֶנְקַת** מְסַלְּדֶֽיךָ. תַּֽעַל לִפְנֵי כִסֵּא כְבוֹדֶֽךָ. מַלֵּא מִשְׁאֲלוֹת עַם מְיַחֲדֶֽךָ. שׁוֹמֵֽעַ תְּפִלַּת בָּאֵי עָדֶֽיךָ.
 
 
 **May** the cry of those who praise You, ascend to the throne of Your glory. Grant the requests of the people who proclaim Your Oneness, You Who hears the prayer of those who approach You.
@@ -31565,7 +31565,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/49](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/49)
 
 
-**יִשְׁרָאֵל**נוֹשַׁע בַּיהֹוָה תְּשׁוּעַת עוֹלָמִים. גַּם הַיּוֹם יִוָּשְׁעוּ מִפִּֽיךָ שׁוֹכֵן מְרוֹמִים. כִּי אַתָּה רַב סְלִיחוֹת וּבַֽעַל הָרַחֲמִים.
+**יִשְׁרָאֵל** נוֹשַׁע בַּיהֹוָה תְּשׁוּעַת עוֹלָמִים. גַּם הַיּוֹם יִוָּשְׁעוּ מִפִּֽיךָ שׁוֹכֵן מְרוֹמִים. כִּי אַתָּה רַב סְלִיחוֹת וּבַֽעַל הָרַחֲמִים.
 
 
 **Yisrael** will be delivered by Adonoy with everlasting deliverance. Even this day, may they be delivered by [the word of] Your mouth, You Who dwells on high; for You are abundant in pardon, and Master of [all] mercy.
@@ -31587,7 +31587,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/51](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/51)
 
 
-**יַשְׁמִיעֵֽנוּ**סָלַֽחְתִּי יוֹשֵׁב בְּסֵֽתֶר עֶלְיוֹן. בִּימִין יֶֽשַׁע לְהִוָּשַׁע עַם עָנִי וְאֶבְיוֹן. בְּשַׁוְּעֵֽנוּ אֵלֶֽיךָ נוֹרָאוֹת בְּצֶֽדֶק תַּעֲנֵֽנוּ. יְהֹוָה הֱיֵה עוֹזֵר לָֽנוּ.
+**יַשְׁמִיעֵֽנוּ** סָלַֽחְתִּי יוֹשֵׁב בְּסֵֽתֶר עֶלְיוֹן. בִּימִין יֶֽשַׁע לְהִוָּשַׁע עַם עָנִי וְאֶבְיוֹן. בְּשַׁוְּעֵֽנוּ אֵלֶֽיךָ נוֹרָאוֹת בְּצֶֽדֶק תַּעֲנֵֽנוּ. יְהֹוָה הֱיֵה עוֹזֵר לָֽנוּ.
 
 
 **Let** us hear [Your word] “I have pardoned,” You Who dwells in heavenly shelter. With Your right hand of deliverance, deliver a poor and needy people. When we cry to You in dread-fear, answer us with righteousness. Adonoy, be our help.
@@ -31609,7 +31609,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/53](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/53)
 
 
-**אֶזְכְּרָה**אֱלֹהִים וְאֶהֱמָֽיָה. בִּרְאוֹתִי כָּל עִיר עַל תִּלָּהּ בְּנוּיָה. וְעִיר הָאֱלֹהִים מֻשְׁפֶּֽלֶת עַד שְׁאוֹל תַּחְתִּיָּה. וּבְכָל זֹאת אָֽנוּ לְיָהּ וְעֵינֵֽינוּ לְיָהּ.
+**אֶזְכְּרָה** אֱלֹהִים וְאֶהֱמָֽיָה. בִּרְאוֹתִי כָּל עִיר עַל תִּלָּהּ בְּנוּיָה. וְעִיר הָאֱלֹהִים מֻשְׁפֶּֽלֶת עַד שְׁאוֹל תַּחְתִּיָּה. וּבְכָל זֹאת אָֽנוּ לְיָהּ וְעֵינֵֽינוּ לְיָהּ.
 
 
 **I remember** O God, and I moan when I see every city built on its site, and the city of God [Yerushalayim] is humbled to the bottom of the pit; and yet we cleave to God, and our eyes look to God.
@@ -31620,7 +31620,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/55](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/55)
 
 
-**מִדַּת הָרַחֲמִים**עָלֵֽינוּ הִתְגַּלְגְּלִי. וְלִפְנֵי קוֹנֵךְ תְּחִנָּתֵֽנוּ הַפִּילִי. וּבְעַד עַמֵּךְ רַחֲמִים שַׁאֲלִי. כִּי כָל לֵבָב דַּוָּי וְכָל רֹאשׁ לָחֳלִי.
+**מִדַּת הָרַחֲמִים** עָלֵֽינוּ הִתְגַּלְגְּלִי. וְלִפְנֵי קוֹנֵךְ תְּחִנָּתֵֽנוּ הַפִּילִי. וּבְעַד עַמֵּךְ רַחֲמִים שַׁאֲלִי. כִּי כָל לֵבָב דַּוָּי וְכָל רֹאשׁ לָחֳלִי.
 
 
 **Divine Mercy,** intercede for us, and before your Possessor, present our supplication, and on behalf of your people, plead for compassion; for every heart is faint and every head is ill.
@@ -31631,7 +31631,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/57](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/57)
 
 
-**תָּמַֽכְתִּי**יְתֵדוֹתַי בִּשְׁלֹשׁ עֶשְׂרֵה תֵבוֹת. וּבְשַׁעֲרֵי דְמָעוֹת כִּי לֹא נִשְׁלָבוֹת. לָכֵן שָׁפַֽכְתִּי שִֽׂיחַ פְּנֵי בוֹחֵן לִבּוֹת. בָּטֽוּחַ אֲנִי בְּאֵֽלֶּה וּבִזְכוּת שְׁלֹֽשֶׁת אָבוֹת.
+**תָּמַֽכְתִּי** יְתֵדוֹתַי בִּשְׁלֹשׁ עֶשְׂרֵה תֵבוֹת. וּבְשַׁעֲרֵי דְמָעוֹת כִּי לֹא נִשְׁלָבוֹת. לָכֵן שָׁפַֽכְתִּי שִֽׂיחַ פְּנֵי בוֹחֵן לִבּוֹת. בָּטֽוּחַ אֲנִי בְּאֵֽלֶּה וּבִזְכוּת שְׁלֹֽשֶׁת אָבוֹת.
 
 
 **I support** myself with the thirteen attributes [of God], and rely on the gates of [penitent] tears, which are never joined;²³ therfore, I have poured out my prayers, before Him, Who searches hearts. I trust in these,²⁴ and in the merit of the three Patriarchs.
@@ -31646,7 +31646,7 @@ footnotes:
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/59](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/59)
 
 
-**יְהִי רָצוֹן**לְפָנֶֽיךָ שׁוֹמֵעַ קוֹל בִּכְיוֹת. שֶׁתָּשִׂים דִּמְעוֹתֵֽינוּ בְּנֹאדְךָ לִהְיוֹת. וְתַצִּילֵֽנוּ מִכָּל גְּזֵרוֹת אַכְזָרִיּוֹת. כִּי לְךָ לְבַד עֵינֵֽינוּ תְלוּיוֹת.
+**יְהִי רָצוֹן** לְפָנֶֽיךָ שׁוֹמֵעַ קוֹל בִּכְיוֹת. שֶׁתָּשִׂים דִּמְעוֹתֵֽינוּ בְּנֹאדְךָ לִהְיוֹת. וְתַצִּילֵֽנוּ מִכָּל גְּזֵרוֹת אַכְזָרִיּוֹת. כִּי לְךָ לְבַד עֵינֵֽינוּ תְלוּיוֹת.
 
 
 **May** it be Your will, You Who hears the voice of weeping, that You place our tears in Your skin-flask [of tears] for preservation; and save us from all cruel decrees, for to You alone do our eyes focus.
@@ -31701,7 +31701,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/67](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/67)
 
 
-**שַׁעֲרֵי**שָׁמַֽיִם פְּתַח. וְאוֹצָרְךָ הַטּוֹב לָֽנוּ תִפְתַּח. תּוֹשִֽׁיעַ וְרִיב אַל תִּמְתַּח. וְהוֹשִׁיעֵֽנוּ אֱלֹהֵי יִשְׁעֵֽנוּ.
+**שַׁעֲרֵי** שָׁמַֽיִם פְּתַח. וְאוֹצָרְךָ הַטּוֹב לָֽנוּ תִפְתַּח. תּוֹשִֽׁיעַ וְרִיב אַל תִּמְתַּח. וְהוֹשִׁיעֵֽנוּ אֱלֹהֵי יִשְׁעֵֽנוּ.
 
 
 **Open** the gates of heaven, and Your good treasure, open for us; deliver us and do not extend dispute, and deliver us, God of our deliverance.
@@ -31745,7 +31745,7 @@ Adonoy, Adonoy, Almighty, Merciful, Gracious, Slow to Anger, and Abundant in Kin
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/72](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/72)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. סְלַח לָֽנוּ. מְחַל לָֽנוּ. כַּפֶּר לָֽנוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. סְלַח לָֽנוּ. מְחַל לָֽנוּ. כַּפֶּר לָֽנוּ:
 
 
 **Our God** and God of our fathers! Pardon us, forgive us, atone for us.
@@ -31823,7 +31823,7 @@ What shall we say before You, Who dwells on high; and what shall we relate to Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/79](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/79)
 
 
-**אַתָּה**נוֹתֵן יָד לַפּוֹשְׁעִים, וִימִינְךָ פְשׁוּטָה לְקַבֵּל שָׁבִים. וַתְּלַמְּדֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ לְהִתְוַדּוֹת לְפָנֶֽיךָ עַל כָּל עֲו‍ֹנוֹתֵֽינוּ, לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽינוּ, וּתְקַבְּלֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ כְּאִשִּׁים וּכְנִיחוֹחִים לְמַֽעַן דְּבָרֶֽיךָ אֲשֶׁר אָמָֽרְתָּ: אֵין קֵץ לְאִשֵּׁי חוֹבוֹתֵֽינוּ, וְאֵין מִסְפָּר לְנִיחוֹחֵי אַשְׁמָתֵֽנוּ. וְאַתָּה יוֹדֵֽעַ שֶׁאַחֲרִיתֵֽנוּ רִמָּה וְתוֹלֵעָה, לְפִיכָךְ הִרְבֵּֽיתָ סְלִיחָתֵֽנוּ. מָה אָֽנוּ. מֶה חַיֵּֽינוּ. מֶה חַסְדֵּֽנוּ. מַה צִּדְקֵֽנוּ. מַה יְּשׁוּעָתֵֽנוּ. מַה כֹּחֵֽנוּ. מַה גְּבוּרָתֵֽנוּ. מַה נֹּאמַר לְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ הֲלֹא כָּל הַגִּבּוֹרִים כְּאַֽיִן לְפָנֶֽיךָ וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ וַחֲכָמִים כִּבְלִי מַדָּע וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל כִּי רֹב מַעֲשֵׂיהֶם תֹּֽהוּ וִימֵי חַיֵּיהֶם הֶֽבֶל לְפָנֶֽיךָ. וּמוֹתַר הָאָדָם מִן הַבְּהֵמָה אָֽיִן כִּי הַכֹּל הָֽבֶל.
+**אַתָּה** נוֹתֵן יָד לַפּוֹשְׁעִים, וִימִינְךָ פְשׁוּטָה לְקַבֵּל שָׁבִים. וַתְּלַמְּדֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ לְהִתְוַדּוֹת לְפָנֶֽיךָ עַל כָּל עֲו‍ֹנוֹתֵֽינוּ, לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽינוּ, וּתְקַבְּלֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ כְּאִשִּׁים וּכְנִיחוֹחִים לְמַֽעַן דְּבָרֶֽיךָ אֲשֶׁר אָמָֽרְתָּ: אֵין קֵץ לְאִשֵּׁי חוֹבוֹתֵֽינוּ, וְאֵין מִסְפָּר לְנִיחוֹחֵי אַשְׁמָתֵֽנוּ. וְאַתָּה יוֹדֵֽעַ שֶׁאַחֲרִיתֵֽנוּ רִמָּה וְתוֹלֵעָה, לְפִיכָךְ הִרְבֵּֽיתָ סְלִיחָתֵֽנוּ. מָה אָֽנוּ. מֶה חַיֵּֽינוּ. מֶה חַסְדֵּֽנוּ. מַה צִּדְקֵֽנוּ. מַה יְּשׁוּעָתֵֽנוּ. מַה כֹּחֵֽנוּ. מַה גְּבוּרָתֵֽנוּ. מַה נֹּאמַר לְפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ הֲלֹא כָּל הַגִּבּוֹרִים כְּאַֽיִן לְפָנֶֽיךָ וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ וַחֲכָמִים כִּבְלִי מַדָּע וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל כִּי רֹב מַעֲשֵׂיהֶם תֹּֽהוּ וִימֵי חַיֵּיהֶם הֶֽבֶל לְפָנֶֽיךָ. וּמוֹתַר הָאָדָם מִן הַבְּהֵמָה אָֽיִן כִּי הַכֹּל הָֽבֶל.
 
 
 **You** reach out Your hand to transgressors, and Your right hand is extended to receive those who [truly] repent. You have taught us, Adonoy, our God, to confess before You all our iniquities so that we may refrain from the injustice of our hands; so that You will accept us in perfect repentance before You, [as You would accept] fire-offerings and sweet savours, for the sake of Your word which You spoke. There is no end to the fire-offerings required [to atone] for our faults, and there is no number for the sacrifices, required [to atone] for our guilt. But You know that our ultimate end is the worm, and therefore You have increased the means of our pardon. What are we? What is our life? What are our acts of kindness? What is our righteousness? What is our deliverance? What is our strength? What is our might? What can we say before You, Adonoy, our God and God of our fathers? Are not all the mighty men as nothing before You? Famous men as though they had never been? The wise as if they were without knowledge? And men of understanding as if they were devoid of intelligence? For most of their actions are a waste and the days of their life are trivial in Your presence. The superiority of man over the beast is nil for all is futile.
@@ -31834,7 +31834,7 @@ What shall we say before You, Who dwells on high; and what shall we relate to Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/80](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/80)
 
 
-**אַתָּה**הִבְדַּֽלְתָּ אֱנוֹשׁ מֵרֹאשׁ, וַתַּכִּירֵֽהוּ לַעֲמוֹד לְפָנֶֽיךָ. כִּי מִי יֹאמַר לְךָ מַה תִּפְעַל, וְאִם יִצְדַּק מַה יִּתֶּן־לָךְ: וַתִּתֶּן לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה אֶת יוֹם (הַשַּׁבָּת הַזֶּה וְאֶת יוֹם) צוֹם הַכִּפֻּרִים הַזֶּה, קֵץ וּמְחִילָה וּסְלִיחָה עַל כָּל עֲו‍ֹנוֹתֵֽינוּ לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽנוּ, וְנָשׁוּב אֵלֶֽיךָ לַעֲשׂוֹת חֻקֵּי רְצוֹנְךָ בְּלֵבָב שָׁלֵם: וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ, כִּי לֹא תַחְפּוֹץ בְּהַשְׁחָתַת עוֹלָם. שֶׁנֶּאֱמַר דִּרְשׁוּ יְהֹוָה בְּהִמָּצְאוֹ, קְרָאֻֽהוּ בִּהְיוֹתוֹ קָרוֹב: וְנֶאֱמַר יַעֲזֹב רָשָׁע דַּרְכּוֹ, וְאִישׁ אָֽוֶן מַחְשְׁבֹתָיו, וְיָשֹׁב אֶל יְהֹוָה וִירַחֲמֵֽהוּ, וְאֶל אֱלֹהֵֽינוּ כִּי יַרְבֶּה לִסְלֽוֹחַ: וְאַתָּה אֱלֽוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם, אֶֽרֶךְ אַפַּֽיִם וְרַב חֶֽסֶד וֶאֱמֶת, וּמַרְבֶּה לְהֵיטִיב. וְרוֹצֶה אַתָּה בִּתְשׁוּבַת רְשָׁעִים וְאֵין אַתָּה חָפֵץ בְּמִיתָתָם. שֶׁנֶּאֱמַר אֱמֹר אֲלֵיהֶם חַי אָֽנִי נְאֻם אֲדֹנָי יֱהֹוִה, אִם אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה. וְנֶאֱמַר שֽׁוּבוּ שֽׁוּבוּ מִדַּרְכֵיכֶם הָרָעִים וְלָֽמָּה תָמֽוּתוּ בֵּית יִשְׂרָאֵל: וְנֶאֱמַר הֶחָפֹץ אֶחְפֹּץ מוֹת רָשָׁע נְאֻם אֲדֹנָי יֱהֹוִה, הֲלֹא בְּשׁוּבוֹ מִדְּרָכָיו וְחָיָה: וְנֶאֱמַר כִּי לֹא אֶחְפֹּץ בְּמוֹת הַמֵּת נְאֻם אֲדֹנָי יֱהֹוִה. וְהָשִֽׁיבוּ וִחְיוּ: כִּי אַתָּה סָלְחָן לְיִשְׂרָאֵל וּמָחֳלָן לְשִׁבְטֵי יְשֻׁרוּן בְּכָל דּוֹר וָדוֹר וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךְ מוֹחֵל וְסוֹלֵֽחַ אֶלָּא אָֽתָּה:
+**אַתָּה** הִבְדַּֽלְתָּ אֱנוֹשׁ מֵרֹאשׁ, וַתַּכִּירֵֽהוּ לַעֲמוֹד לְפָנֶֽיךָ. כִּי מִי יֹאמַר לְךָ מַה תִּפְעַל, וְאִם יִצְדַּק מַה יִּתֶּן־לָךְ: וַתִּתֶּן לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּאַהֲבָה אֶת יוֹם (הַשַּׁבָּת הַזֶּה וְאֶת יוֹם) צוֹם הַכִּפֻּרִים הַזֶּה, קֵץ וּמְחִילָה וּסְלִיחָה עַל כָּל עֲו‍ֹנוֹתֵֽינוּ לְמַֽעַן נֶחְדַּל מֵעֽשֶׁק יָדֵֽנוּ, וְנָשׁוּב אֵלֶֽיךָ לַעֲשׂוֹת חֻקֵּי רְצוֹנְךָ בְּלֵבָב שָׁלֵם: וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ, כִּי לֹא תַחְפּוֹץ בְּהַשְׁחָתַת עוֹלָם. שֶׁנֶּאֱמַר דִּרְשׁוּ יְהֹוָה בְּהִמָּצְאוֹ, קְרָאֻֽהוּ בִּהְיוֹתוֹ קָרוֹב: וְנֶאֱמַר יַעֲזֹב רָשָׁע דַּרְכּוֹ, וְאִישׁ אָֽוֶן מַחְשְׁבֹתָיו, וְיָשֹׁב אֶל יְהֹוָה וִירַחֲמֵֽהוּ, וְאֶל אֱלֹהֵֽינוּ כִּי יַרְבֶּה לִסְלֽוֹחַ: וְאַתָּה אֱלֽוֹהַּ סְלִיחוֹת חַנּוּן וְרַחוּם, אֶֽרֶךְ אַפַּֽיִם וְרַב חֶֽסֶד וֶאֱמֶת, וּמַרְבֶּה לְהֵיטִיב. וְרוֹצֶה אַתָּה בִּתְשׁוּבַת רְשָׁעִים וְאֵין אַתָּה חָפֵץ בְּמִיתָתָם. שֶׁנֶּאֱמַר אֱמֹר אֲלֵיהֶם חַי אָֽנִי נְאֻם אֲדֹנָי יֱהֹוִה, אִם אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה. וְנֶאֱמַר שֽׁוּבוּ שֽׁוּבוּ מִדַּרְכֵיכֶם הָרָעִים וְלָֽמָּה תָמֽוּתוּ בֵּית יִשְׂרָאֵל: וְנֶאֱמַר הֶחָפֹץ אֶחְפֹּץ מוֹת רָשָׁע נְאֻם אֲדֹנָי יֱהֹוִה, הֲלֹא בְּשׁוּבוֹ מִדְּרָכָיו וְחָיָה: וְנֶאֱמַר כִּי לֹא אֶחְפֹּץ בְּמוֹת הַמֵּת נְאֻם אֲדֹנָי יֱהֹוִה. וְהָשִֽׁיבוּ וִחְיוּ: כִּי אַתָּה סָלְחָן לְיִשְׂרָאֵל וּמָחֳלָן לְשִׁבְטֵי יְשֻׁרוּן בְּכָל דּוֹר וָדוֹר וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךְ מוֹחֵל וְסוֹלֵֽחַ אֶלָּא אָֽתָּה:
 
 
 **[Nevertheless],** You have set man apart from the beginning, and recognized him [as worthy] to stand before You. For who could tell You what You should do, and even if he be righteous, what [benefit] does he give You? And You, Adonoy, our God, gave us with love, this Day 
@@ -31847,7 +31847,7 @@ What shall we say before You, Who dwells on high; and what shall we relate to Yo
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/81](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Sanctification%20of%20the%20Day/r/81)
 
 
-**אֱלֹהֵֽינוּ**וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
+**אֱלֹהֵֽינוּ** וֵאלֹהֵי אֲבוֹתֵֽינוּ. מְחֹל לַעֲו‍ֹנוֹתֵֽינוּ (בְּיוֹם הַשַּׁבָּת הַזֶּה וּ) בְּיוֹם הַכִּפֻּרִים הַזֶּה. מְחֵה וְהַעֲבֵר פְּשָׁעֵֽינוּ וְחַטֹּאתֵֽינוּ מִנֶּֽגֶד עֵינֶֽיךָ. כָּאָמוּר אָנֹכִי אָנֹכִי הוּא מוֹחֶה פְשָׁעֶֽיךָ לְמַעֲנִי וְחַטֹּאתֶֽיךָ לֹא אֶזְכֹּר: וְנֶאֱמַר מָחִֽיתִי כָעָב פְּשָׁעֶֽיךָ וְכֶעָנָן חַטֹּאתֶֽיךָ שׁוּבָה אֵלַי כִּי גְאַלְתִּֽיךָ: וְנֶאֱמַר כִּי בַיּוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם לְטַהֵר אֶתְכֶם מִכֹּל חַטֹּאתֵיכֶם לִפְנֵי יְהֹוָה תִּטְהָֽרוּ:
 
 
 **Our God** and God of our fathers, forgive our iniquities 
@@ -31989,7 +31989,7 @@ And all the living shall thank You forever and praise Your Name with sincerity t
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avodah/r/12](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avodah/r/12)
 
 
-**שִׂים שָׁלוֹם**טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
+**שִׂים שָׁלוֹם** טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ, בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם, וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
 **Grant peace,** goodness, and blessing, favor, kindness and compassion upon us and upon all Yisrael, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace. And may it be good in Your eyes and to bless Your people Yisrael, at all times and at every moment with Your peace.
@@ -32511,7 +32511,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/48](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/48)
 
 
-**שְׁמַע יִשְׂרָאֵל**יְהֹוָה אֱלֹהֵֽינוּ יְהֹוָה אֶחָד:
+**שְׁמַע יִשְׂרָאֵל** יְהֹוָה אֱלֹהֵֽינוּ יְהֹוָה אֶחָד:
 
 
 “**Hear Yisrael,** Adonoy is our God, Adonoy is One.”
@@ -32522,7 +32522,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/50](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/50)
 
 
-**בָּרוּךְ**שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
+**בָּרוּךְ** שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
 **Blessed** [is His] Name, Whose glorious kingdom is forever and ever.
@@ -32533,7 +32533,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/52](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/52)
 
 
-**יְהוָֹה**הוּא הָאֱלֹהִים:
+**יְהוָֹה** הוּא הָאֱלֹהִים:
 
 
 **Adonoy,** He is God.
@@ -32544,7 +32544,7 @@ Our Father, our King! favor us and answer us for we have no accomplishments; dea
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/54](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Ashkenaz/s/Neilah%3B%20Concluding%20Service,_Avinu%20Malkenu/r/54)
 
 
-**יִתְגַּדַּל**וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
+**יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא, בְּרִיךְ הוּא לְעֵֽלָּא וּלְעֵֽלָּא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן:
 
 
 **Exalted** and sanctified be His great Name in the world which He created according to His will; and may He rule His Kingdom in your lifetime and in your days, and in the lifetime of the entire House of Yisrael, speedily and in the near future— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He; far above all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.

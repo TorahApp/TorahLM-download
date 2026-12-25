@@ -1,3 +1,6357 @@
+# Yachin on Mishnah Kilayim
+
+יכין כלאים
+
+Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
+
+Sections: Chapter-Seif-Comment
+
+Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 1:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:1:1)
+
+
+**החטים והזונין**
+כלאים אינו רק בב' מינין שמשונים זמ"ז. בשם או מראה או טעם. כפר"ב במ"ה [וסי' שמט]. ודבר זה מסור לחכמים [כירושלמי פ"ק דכלאים ורמב"ם רפ"ג]. דיש מהן דומין כמין א' ואסרום. ויש שדומין לב' מינין והתירום:
+
+
+###### Yachin on Mishnah Kilayim 1:1:2
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:1:2](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:1:2)
+
+
+קוה ווייצען. מין חיטין גרועים. ואף דלא חזו למאכל אדם. שייך בהם איסור כלאים. מדדרך לזרען למאכל יונים. מש"ה לא דמו לקוצים דשרו:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 1:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:2:1)
+
+
+**אינן כלאים זה בזה**
+ ומותר לזרען בעירוב. ולהכי הפסיק בזוג קמא. לאשמועינן. דכולה פרקן זוגי זוגי קתני. מיהו דוקא בכלאים. מדהו"ל הגרעינין ניכרים. משא"כ בעיסה לחלה. בנשכו ב' עיסות יחד. הכל מצטרף עם השעורין חוץ מחיטין. ואין הכל מצטרף עם החיטין חוץ מכוסמין. מיהו בלש כמה מיני עיסות יחד לגוף א'. וכל שכן בעירבן קמח. הכל מצטרף (י"ד שכ"ד):
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 1:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:3:1)
+
+
+**השעורים ושבולת שועל**
+ האפער:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 1:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:4:1)
+
+
+**הכוסמין**
+ דינקעל:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 1:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:5:1)
+
+
+**והשיפון**
+ ראגגען:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 1:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:6:1)
+
+
+**הפול**
+ באהנען:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 1:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:7:1)
+
+
+**והספיר**
+ ציסרען. והן מין קטניות שחורות:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 1:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:8:1)
+
+
+**הפורקדן**
+ מין ערבזען:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 1:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:9:1)
+
+
+**והטופח**
+ קורטמאן:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 1:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:10:1)
+
+
+**ופול הלבן**
+ ווייסע באהנען:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 1:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:11:1)
+
+
+**והשעועים**
+ וועלשע באהנען:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 1:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:12:1)
+
+
+במשנה א' תני מינין הנעשין קמח. והשתא נקט מיני ירק:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 1:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:13:1)
+
+
+**הקשות**
+ גורקען:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 1:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:14:1)
+
+
+**והמלפפון**
+ ציטראנען קירביס:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 1:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:15:1)
+
+
+**חזרת**
+ מעעררעטטיג:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 1:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:16:1)
+
+
+**וחזרת גלים**
+ חזרת הגדל בהרים:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 1:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:17:1)
+
+
+**עולשין**
+ ענדיוויען:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 1:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:18:1)
+
+
+**ועולשי שדה**
+ שגדל בלי זריעה:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 1:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:19:1)
+
+
+**כרישים**
+ קרעססען הגדלים בגינה:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 1:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:20:1)
+
+
+**וכרישי שדה**
+ שגדל בלי זריעה:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 1:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:21:1)
+
+
+**כוסבר**
+ קאריאנדער:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 1:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:22:1)
+
+
+**חרדל**
+ זענפט:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 1:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:23:1)
+
+
+**ודלעת המצרי**
+ מעלאנע מתוקה:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 1:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:24:1)
+
+
+**והרמוצה**
+ מעלאנע מרה. וממתקין אותה ברמץ. והוא אפר חם:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 1:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:25:1)
+
+
+**ופול מצרי**
+ שמינקבאהנען:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 1:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:26:1)
+
+
+**והחרוב**
+ מין קטניות ומדשרביטיו דומין לחרובין. קוראין אותו חרוב. אבל בלשון יחיד כדי להפריד ביניהן לחרובין ממש:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 1:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:27:1)
+
+
+**הלפת**
+ ריבען:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 1:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:28:1)
+
+
+**והנפוץ**
+ שטעק ריבען ומדעלי שניהן דומין אינן כלאים זב"ז:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 1:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:29:1)
+
+
+**והכרוב**
+ קרויט:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 1:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:30:1)
+
+
+**התרו בתור**
+ קעפיס קרויט:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 1:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:31:1)
+
+
+**התרדים**
+ מאנגאלד קרויט:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 1:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:32:1)
+
+
+**והלעונים**
+ מעלטע קרויט:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 1:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:33:1)
+
+
+**השום**
+ קנאבעל:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 1:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:34:1)
+
+
+**והשומנית**
+ שום מדברי ואינו מחובר מחלקים כשאר שום. רק כולו גוף א'. ואפ"ה אינו כלאים עם שאר שום מדטעמן שוה:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 1:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:35:1)
+
+
+**הבצל**
+ צוויבעל:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 1:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:36:1)
+
+
+**והבצלצול**
+ בצל מדברי וטעמן שוה:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 1:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:37:1)
+
+
+**והתורמוס**
+ פייגעבאהנען:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 1:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:38:1)
+
+
+**והפלסלוס**
+ ווילדעפייגעבאהנען:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 1:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:39:1)
+
+
+**ובאילן**
+ השתא נקט כלאי אילן:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 1:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:40:1)
+
+
+**האגסים**
+ בירן:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 1:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:41:1)
+
+
+**והקרסתומלין**
+ הכא פי' ר"ב מין אגסים קטנים. ופ"א דמעשר פי' מין תפוחים קטנים. ואפשר שזה שם כולל לב' המינין:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 1:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:42:1)
+
+
+**והפרישים**
+ קוויטטען:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 1:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:43:1)
+
+
+**והעוזרדים**
+ מין פרי עץ:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 1:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:44:1)
+
+
+**התפוח והחזרד**
+ תפוח יערי:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 1:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:45:1)
+
+
+**הפרסקים**
+ פפירזיכע:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 1:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:46:1)
+
+
+**והשקדין**
+ מאנדלען ב' מינין אלו גרעינן שוה:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 1:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:47:1)
+
+
+**והשיזפין**
+ פרי מורכב מזית ורמון. וי"א הוא הנקרא פפלוימען:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 1:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:48:1)
+
+
+**והרימין**
+ מין פפלוימען ואפשר הפפלוימען הסגלגלין. ושזפין הן פפלוימען ארוכין. ובזמנינו אין א"י מגדלת פפלוימען. אבל הרכבה הרי גם בח"ל אסור. ובריש דמאי פירשנו רימין בראמבערען:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 1:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:49:1)
+
+
+**הצנון**
+ רעטטיג:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 1:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:50:1)
+
+
+**החרדל והלפסן**
+ אנדארענקרויט:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Kilayim 1:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:51:1)
+
+
+**אף על פי שדומין זה לזה כלאים זה בזה**
+ מדרחוק טעמן ביותר זמ"ז:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Kilayim 1:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:52:1)
+
+
+**כלב הכופרי**
+ הוא קטן ודומה לשועל:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Kilayim 1:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:53:1)
+
+
+**היעלים**
+ געמזע:
+
+
+
+### Seif 54
+
+###### Yachin on Mishnah Kilayim 1:54:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:54:1)
+
+
+**החמור והערוד**
+ חמור מדברי:
+
+
+
+### Seif 55
+
+###### Yachin on Mishnah Kilayim 1:55:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:55:1)
+
+
+**כלאים זה בזה**
+ לרמב"ם דוקא להרבעה. הם כלאים ולא להנהגה [עמ"ש בתי כלאים ק"ו]:
+
+
+
+### Seif 56
+
+###### Yachin on Mishnah Kilayim 1:56:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:56:1)
+
+
+**אין מביאין אילן באילן**
+ הכא מפרש דמה דאסרינן לעיל כלאי אילן. זהו דוקא להרכיבם יחד. אבל להסמיכן שרי. וקיי"ל דהרכבה אפי' בח"ל אפי' ע"י עובד כוכבים אסור [י"ד רצ"ה] אבל סרק בסרק או שחורות ולבנות ממין א'. שרי. ואפ"ה נוהגין להחמיר. מדלא בקיאינן במינן:
+
+
+
+### Seif 57
+
+###### Yachin on Mishnah Kilayim 1:57:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:57:1)
+
+
+**ירק בירק**
+ מין בא"מ:
+
+
+
+### Seif 58
+
+###### Yachin on Mishnah Kilayim 1:58:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:58:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:58:1)
+
+
+**ר' יהודה מתיר ירק באילן**
+ וה"ה איפכא וטעמיה משום דאין מתאחין. ולת"ק עכ"פ מדיונקים זמ"ז. הוה כלאים:
+
+
+
+### Seif 59
+
+###### Yachin on Mishnah Kilayim 1:59:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:59:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:59:1)
+
+
+**אין נוטעין ירקות בתוך סדן של שקמה**
+ עץ תאנה יערי כורתין גזעו ושרשיו שבארץ נקרא סדין ועי' לקמן (פ"ג מ"ד):
+
+
+
+### Seif 60
+
+###### Yachin on Mishnah Kilayim 1:60:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:60:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:60:1)
+
+
+**אין מרכיבין פיגם**
+ רויטעקרויט:
+
+
+
+### Seif 61
+
+###### Yachin on Mishnah Kilayim 1:61:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:61:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:61:1)
+
+
+**על גבי קדה לבנה**
+ ווייסען צימטבוים:
+
+
+
+### Seif 62
+
+###### Yachin on Mishnah Kilayim 1:62:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:62:1)
+
+
+**אין נוטעין יחור**
+ ענף:
+
+
+
+### Seif 63
+
+###### Yachin on Mishnah Kilayim 1:63:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:63:1)
+
+
+**של תאנה לתוך החצוב**
+ מין עשב ששרשיו נוקבין ויורדים בעמק בשוה. ובהם תיחם יהושע א"י. והוא חם ביותר. גונדעל רעבען בל"א:
+
+
+
+### Seif 64
+
+###### Yachin on Mishnah Kilayim 1:64:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:64:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:64:1)
+
+
+**שיהא מקירו**
+ ר"ל שיהיה לתקרה ולצל על החצוב. או שהוא לשון מקררו:
+
+
+
+### Seif 65
+
+###### Yachin on Mishnah Kilayim 1:65:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:65:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:65:1)
+
+
+**אין תוחבין זמורה של גפן לתוך האבטיח**
+ ראטהע ריבבע:
+
+
+
+### Seif 66
+
+###### Yachin on Mishnah Kilayim 1:66:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:66:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:66:1)
+
+
+**שתהא**
+ האבטיח:
+
+
+
+### Seif 67
+
+###### Yachin on Mishnah Kilayim 1:67:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:67:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:67:1)
+
+
+**אין נותנין זרע דלעת לתוך החלמית**
+ פאפפעל קרויט:
+
+
+
+### Seif 68
+
+###### Yachin on Mishnah Kilayim 1:68:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:68:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:68:1)
+
+
+**שתהא משמרתו**
+ שתהא החלמית מרטיב לזרע הדלעת ושומרו עד שישתרש בארץ:
+
+
+
+### Seif 69
+
+###### Yachin on Mishnah Kilayim 1:69:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:69:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:69:1)
+
+
+**הטומן לפת וצנונות תחת הגפן**
+ בטמנם אגודות של לפת או צנונות מיירי. דגלי דעתי' דלא רצה בהשרשה. דאל"כ חייב בכולן [כתוס' שבת ד"נ] חוץ משבת דאפי' נתכוון לזרען בלא השריש שרי ליטלן [מג"א שי"א סקכ"ב]:
+
+
+
+### Seif 70
+
+###### Yachin on Mishnah Kilayim 1:70:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:70:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:70:1)
+
+
+**אם היו מקצת עליו מגולין**
+ רק משום שבת נקט מגולין דאל"כ א"א ליטלן מבלי שיזיז עפר ממקומו:
+
+
+
+### Seif 71
+
+###### Yachin on Mishnah Kilayim 1:71:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:71:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:71:1)
+
+
+**לא משום כלאים**
+ משום זורע כלאים. או הוסיף מאתיים תחת הגפן. ואע"ג דמותר לערב גרעין זרעים עם גרעין אילן ולזרעם יחד במפולת יד [כרמב"ם פ"א מכלאים ה"ו]. עכ"פ גרעין זרע עם זרע גפן אסור לזרען יחד:
+
+
+
+### Seif 72
+
+###### Yachin on Mishnah Kilayim 1:72:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:72:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:72:1)
+
+
+**ולא משום שביעית**
+ בטמנם בשביעית. לא יהיה כזורע ומותרים. ואפי' הוציא ספיחין בטמינתו:
+
+
+
+### Seif 73
+
+###### Yachin on Mishnah Kilayim 1:73:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:73:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:73:1)
+
+
+**ולא משום מעשרות**
+ דאינו חייב לעשר מה שהוסיף בטמינתו. דלאו זריעה היא:
+
+
+
+### Seif 74
+
+###### Yachin on Mishnah Kilayim 1:74:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:74:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:74:1)
+
+
+**וניטלים בשבת**
+ דלאו תולש הוא. ואוחז בעלין ומוציאן. ואף דמטלטל להעפר. הו"ל טלטול מהצד לצורך דבר המותר. ואינו נוגע באיסור. דשרי. ואפי' נתכוון שישאר שם כל השבת. לא הו"ל הצנון בסיס לעפר. דאדרבה העפר משמש לצנון [מג"א שם]:
+
+
+
+### Seif 75
+
+###### Yachin on Mishnah Kilayim 1:75:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:75:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:75:1)
+
+
+**ה"ז כלאים**
+ לענין מלקות. אבל לענין איסור כל ב' מינין אסור עכ"פ מדרבנן אף שלא במפולת יד. כשזרען סמוכים אסורים ממראית עין [רכ"מ ספ"ד מכלאים]:
+
+
+
+### Seif 76
+
+###### Yachin on Mishnah Kilayim 1:76:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:76:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/1:76:1)
+
+
+**או חטה ושעורה וכוסמת**
+ פלוגתיי' בלישנא דקרא. שדך לא תזרע כלאים. לת"ק אפי' באינו זרוע נקרא שדה. ולר"י צריך שיהיה זרוע מלבד הכלאים. מיהו בכרם כעל"פ. דבאינו זרוע לא מקרי כרם. וקיי"ל כת"ק [י"ד רצ"ז]. וג' מדריגות יש. להרכיב אילן אסור גם בח"ל מדאוריי'. וכלאי כרם אסור בח"ל רק מד"ס אפי' באכילה. מיהו דוקא בזרע חרצן וב' מיני זרעים יחד במפולת יד. אבל מותר לזרען סמוכים בח"ל וא"צ הרחק ביניהן [שם ססרצ"ו]. וכלאי זרעים אפי' במפולת יד שרי אפי' לכתחילה בח"ל [רצ"ז]. וכל מקום שאסור לזרוע אסור לקיים. אבל פירות כלאים מותרים אפי' בא"י חוץ מכלאי כרם. ובא"י אסור באכילה [ובהנאה] מדאורייתא. ובח"ל מד"ס. מיהו מותר לנטוע ענף המורכב:
+
+
+
+## Chapter 2
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 2:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:1:1)
+
+
+**כל סאה שיש בו רובע**
+ רובע הקב. והוא א' מכ"ד לסאה:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 2:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:2:1)
+
+
+**ממין אחר ימעט**
+ קודם שיזרע ימעט המין המעורב או יוסיף על הסאה. וכ"כ במצא כלאים בשדהו סגי בממעט כך [י"ד רצ"ז ס"ח]. ואף דהו"ל מבטל איסור לכתחילה. דהרי רובע מדאורייתא ולוקה עליו [כרמב"ם פ"ב מכלאים]. ונ"ל טעמו משום דשיעורים חציצין ומחיצין הלממ"ס [סוכה ד"ה ב'] וליכא למימר דהרובע בטל ברוב מדאורייתא. דהרי מדניכר כל גרעין במקומו לא שייך ביטול [כי"ד סק"ט]. ואע"ג דבב"ד אזלינן בת"ר אף שניכר המיעוט. התם לא שיהא גוף החולק בטל. רק דעתו ודבורו. וזה לא ניכר. י"ל זהו בניחא לי' שיזרע בתערובת משא"כ הכא שנתערב ממילא וגם לא ניחא לי' כלל בתערובתן. דמי טפי לחטין שהתליעו דשרי לטחנן מה"ט מדלא ניחא ליה שיתבטלו [כי"ד פ"ד סקי"ד] והרי מבטלן קודם שיבוא לכלל איסור כדי שלא יעשה איסור בזריעה אינו רק מד"ס מפני מראית עין. שיחשבו אח"כ כשיראו אותן גדלין. שבכוונה זרען. ובממעט אינו ניכר כ"כ. מיהו בניחא ליה שיזרע בתערובת אפי' חטה א' בכרי אסור מד"ס:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 2:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:3:1)
+
+
+**רבי יוסי אומר יבור**
+ דמדהוזקק לברור יברר הכל. ואע"ג שיוסיף על המין המבטל. אעפ"כ מדצריך לעשות מעשה לבטלן הו"ל כמקיים התערובות בכוונה. אבל בהי' מתחלה פחות מרובע. א"צ:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 2:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:4:1)
+
+
+**בין משני מינין**
+ סגי ברובע. ואת"ק נמי קאי. ולא דמי לחלב ודם שנתערבו בקדירה. שכל א' מסייע לבטל חבירו כי"ד ססי' צ"ח. התם רק משום טעם האיסור הוא. וכיון שטעם האיסורים משונה זמ"ז לא נרגש זה וזה. משא"כ הכא הזריעה מאינו מינו נאסר. מיהו הא דקאמר דב' מיני' מצטרפין. היינו רק לענין הרובע. אבל לא לעניין הסאה ודו"ק:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 2:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:5:1)
+
+
+**וחכמים אומרים כל שהוא כלאים בסאה מצטרף לרובע**
+ ר"ל בנתערבו ב' מינין כשבולת שועל וכוסמין. בסאה שעורים. והרי שבולת שועל אינו כלאים בשעורים. להכי לחכמים אמ"צ. ולת"ק מצטרף. ולר"ש אפילו בשניהן כלאים בסאה אמ"צ:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 2:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:6:1)
+
+
+**במה דברים אמורים**
+ דצריך רובע לסאה:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 2:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:7:1)
+
+
+**באמת אמרו זרעוני גנה שאינן נאכלין**
+ ר"ל אותן שגרעיני זרען אינו נאכל. רק הפרי או העלין הצומחי' מהזרע [אכ"י ונו"ן של זרעונין הוא נו"ן המקטין כמו אשון בת עין] כזרע כרפס ולפת. אם נתערבו בתבואה. ולסימנא בעלמא נקט שאינו נאכל. דכל כה"ג זרע דק הוא:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 2:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:8:1)
+
+
+**מצטרפין אחד מעשרים וארבע בנופל לבית סאה**
+ ר"ל אם נתערב חלק כ"ד משיעור שצריך לזרוע מהן בבית סאה. בסאה תבואה. הר"ז מצטרף להיות כלאים. דבית סאה הוא נ' על נ' אמה. ועל אותו מקום זורעים סאה תבואה. מיהו זרעוני גנה שהן דקין זורעין על מקום כזה קב וחצי. דכל גרעין וגרעין צריך לגידולו רווח לבד. ולפיכך כשגרעיני הסאה הם רבים צריך רווח למקום זריעתן יותר ממקום שצריך לזרוע גרעינים גסים שאין בהן רק מעט בסאה ולהכי מדצריך בתבואה א' מכ"ד לסאה. סגי בזרעוני גנה בסאה תבואה א' מכ"ד מקב וחצי. והוא ביצה ומחצה:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 2:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:9:1)
+
+
+**רבי שמעון אומר כשם שאמרו להחמיר**
+ בזרעונים דקים. דאפי' בפחות מרובע ימעט:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 2:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:10:1)
+
+
+**כך אמרו להקל**
+ בזרעונים גסים יותר מתבואה דצריך מהן טפי מסאה לנ' על נ' כפשתן וכו':
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 2:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:11:1)
+
+
+**הפשתן**
+ דמדהוא גס זורע מהן ג' סאה לנ' על נ' [כך פי' הר"ב ע"ד הר"ש. ותמוה מאד שזה מכחיש המפורסם ועיני ראו ולא זר שזרע פשתן ליינזאמען בל"א הוא קטן הרבה והרבה מקטניות ותבואה. ולפיכך אין לנו לפרש רק כהרמב"ם דבבא דפשתן דברי ת"ק היא וקמ"ל דזרע פשתן אע"ג שאינו נאכל והוא דק. הוא נזרע בדוחק. וזורעין ממנו ג' סאה במקום שהוא נ' על נ'. ובזה יתורץ מה דק' להר"ב דאי דנקט פשתן מדהן זרע גדול. א"כ מ"ש פשתן דנקט טפי מאפונין הגמלנים שגדולי' הרבה והרבה מתבואה וקטניות. אע"כ כהרמב"ם דדברי ת"ק הוא וקמ"ל דזרע פשתן יוצא נמכלל של שאר זרעוני גנ ]:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 2:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:12:1)
+
+
+**בתבואה מצטרפת אחד מעשרים וארבעה בנופל לבית סאה**
+ דביש ג' רובע מהן. בסאה תבואה ימעט:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 2:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:13:1)
+
+
+**ימתין לה עד שתתליע**
+ ר"ל עד שיתפשטו שרשים מהחטין כתולעים דקים. והוא ג' ימים בקרקע לחה. וביבשה צריך טפי:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 2:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:14:1)
+
+
+**ויופך**
+ יהפוך הקרקע במחרישה. דאז לא יצמחו שוב החטין:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 2:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:15:1)
+
+
+**אלא הופך ואחר כך זורע**
+ והא דנקט לא יאמר והול"ל לא יזרע ואח"כ יופך. נ"ל דקמ"ל דאפי' אם בשעת זריעה גלי דעתי' להפיך אח"כ אפ"ה אסור. מיהו מדנקט הכי דוקא גבי אם צמחו. נ"ל דדוקא בשכבר צמחו אסור הכי. אי מדכבר צמחו דלמא ממלך. ואי מפני מראית עין. דהרואה שכבר צמחו רואה שזורע שם זרע אחר. הא אם רק התליעו. דהרואה שזורע שם מין אחר לא רואה שכבר זרוע שם מין אחר שכבר התליע. וגם מדלא צמח עדיין. לא חיישינן לממלך. רשאי לומר אזרע ואח"כ אופך. ולפ"ז מה דנקט במשנה ד' זרועה ונמלך לנטעה לא יאמר וכו' מיירי בכבר צמחו. וראייתי. דהרי בגומם עד פחות מטפח שם באמת מותר לזרוע ואח"כ משרש. ע"כ טעמא משום דבגומם כה"ג תו ליכא חשש מראית עין ולא חשש נמלך. ומרתוי"ט לא משמע כן שהרי כ' דצמחה לרבותא נקט:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 2:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:16:1)
+
+
+**כמה יהא חורש כתלמי**
+ פורכע בל"א. והוא תל גבוה שנעשה בין שורות המחרישה. וי"א שהן רוחב השורות העמוקות בעצמן:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 2:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:17:1)
+
+
+**הרביעה**
+ שא"צ להפוך במחרישה כל הקרקע. רק מניח תלמים רחבים כאותן שעושים אחר שירד רביעה ראשונה ואע"ג שישאר טפי מרובע לסאה. כיון דאינו אסור רק מד"ס. דלא תזרע כתיב. וזה לא ניח"ל בתערובתן. להכי בהופך וגלי דעתי' כך. ליכא תו משום מראית עין:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 2:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:18:1)
+
+
+**אבא שאול אומר כדי שלא ישייר**
+ קרקע שאינו מהופך:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 2:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:19:1)
+
+
+**רובע לבית סאה**
+ במקום א' וי"א אפילו ע"י צרוף הרבה מקומות שאינן מהופכין. לא יהיה רובע לסאה וכן מסתבר לפע"ד דמי עדיף מנתערב גרעיני סאה עם גרעיני רובע. דימעט כריש פרקן. אף שהגרעיני הרובע גדלין מפוזרין בהרבה מקומות:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 2:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:20:1)
+
+
+**זרועה ונמלך לנוטעה**
+ לרמב"ם [כלאים פ"א ה"ו] דמותר לערב גרעיני זרעים עם זרע אילנות לזרען כא' מכ"ש לזרוע זרעים אצל אילנות. א"כ ע"כ הכא בנטועה בגפנים מיירי. דאילו בשאר אילנות רק להרכיבן זב"ז אסור. מיהו הראב"ד שם הוכיח מירושלמי דאף שאר אילנות אסור לזרוע אצלם זרעונים. [ורכ"מ שם יישב קושיתו] ועי' לעיל [פ"א מ"ח]. אבל אי"ל דלרמב"ם מיירי הכא בשאר אילנות. ואפ"ה אסור מחשש הרכבה דגם מירק ואילן אסור [כפ"א מ"ז]. ליתא דהרי רק בגזע. אבל במרכיב תוך השרשים מותר [כי"ד רצ"ז] והרי הכא אינו זורע או נוטע ע"ג הגזעין רק על השרשים:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 2:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:21:1)
+
+
+**לא יאמר אטע ואחר כך אופך אלא הופך**
+ לאחר שהתליע:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 2:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:22:1)
+
+
+**לא יאמר אזרע ואח"כ אשרש**
+ אעקור שרשי הנטיעות:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 2:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:23:1)
+
+
+**אם רצה גומם**
+ כורת האילנות:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 2:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:24:1)
+
+
+**עד פחות מטפח**
+ שלא ישייר טפח ממעל לקרקע:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 2:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:25:1)
+
+
+**היתה שדהו זרועה קנבוס**
+ בלשון לאטינא מלת קאנאביס הוא האנף:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 2:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:26:1)
+
+
+**או לוף**
+ מין בצלים:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 2:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:27:1)
+
+
+**לא יהא זורע ובא על גביהם**
+ אף אחר זמן והיפוך כנ"ל:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 2:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:28:1)
+
+
+**שאינן עושין אלא לשלשה שנים**
+ נ"ל דר"ל אף שאנחנו רואין שצומחין לאלתר יש מהן שאינן מתליעין עד ג' שנים. ואף שיהפך יחזור ויצמח. ואילה"ק עכ"פ מה שיזרע השתא ע"ג יגמר בשנה זו ויתלשו מיד קודם שיצמח הקנבוס בסוף הג' שנים. נ"ל דג' שנים דקאמר אין ר"ל ג' שנים דוקא. אלא ר"ל יש מהן מאחרין ויש מקדימין לצמוח תוך הג' שנים. והיינו כדברינו הנ"ל דחיישי' שאחר שיהפוך במחרישה שוב יתליע הקנבים גם בשנה זו ויצמח בתערובות:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 2:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:29:1)
+
+
+**תבואה שעלה בה ספיחי אסטיס**
+ וויידעקרויט שעושין ממנו אינדיג. וספיחים הן גרעיני הזרע שנפלו בשעת קצירתו שחוזר וצומח בין התבואה שנזרע שם אח"כ. ונקט ספיחי מדמצוי כך טפי. ממה שיהיה זרע איסטיס מעורב בתבואה בשעת זריעה:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 2:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:30:1)
+
+
+**וכן מקום הגרנות**
+ שדשין שם מינים הרבה:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 2:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:31:1)
+
+
+**וכן תלתן**
+ פענכעל רגיל לצמוח בינו מינין הרבה:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 2:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:32:1)
+
+
+**שהעלה מיני צמחים אין מחייבין אותו לנכש**
+ לעקור התערובות עם השורש. מדנתערב ממילא. וגם לא ניחא ליה תערובתן. דצמחיהן קשין למינין הללו. ומקלקלין מקום הדישה להכי [לא הוי] דינו כסי' ב':
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 2:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:33:1)
+
+
+**אם נכש או כיסח**
+ ר"ל אפי' רק חתך עלי התערובות. ושייר השרשים:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 2:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:34:1)
+
+
+**אומרים לו עקור את הכל חוץ ממין אחד**
+ דאל"כ נראה כניחא לי' במה שמשייר. והו"ל כמקיים כלאים. דדוקא במ"א לעיל שנתערב קודם זריעה. א"צ לברור הכל. משא"כ הכא שכבר הגיע שעת איסור. עוקר הכל. כ"כ ע"ר אאמ"ו הגאון זצוק"ל. ואילה"ק הרי במשנה ג' שכבר זרוע ואפ"ה א"צ לעקור הכל. י"ל התם אף שכבר זרוע. עכ"פ בשעה שעוקר אין כאן עוד כלאים. ואי"ל דכמו במוצא כלאים בשדהו סגי בממעטו עד פחות מחלק כ"ד [כי"ד רצ"ז ס"ח] ה"נ מלת הכל לאו דוקא אלא ר"ל כל מה שמחויב לעקור. דהיינו עד שלא ישאר רובע לבית סאה. ליתא דיש לחלק הרבה דשאני הכא דניכש מתחילה כדי לקיים הנשאר. להכי לעקור הכל ממש צריך [וכ"כ הרמב"ם בפ"ב מכלאים ה"י]:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 2:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:35:1)
+
+
+**הרוצה לעשות שדהו משר משר**
+ בעטהע ארוכה. אבל מרובעת נקראת ערוגה:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 2:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:36:1)
+
+
+**מכל מין**
+ כל משר ממין אחר:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 2:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:37:1)
+
+
+**בשאומרים שלשה תלמים של פתיח**
+ ר"ל מניח רווח בין משר למשר ג' תלמים. כאותן שעושה מי שרוצה לפתח ולשדד אדמתו דשיעור שלשתן יחד ב' אמות כך מניח בין ראשי המשרים. והא דלא קאמר ב' אמות. הא קמ"ל. דאף שאח"כ מתקצר הרווח והולך בין המשרים. עד שלא יפסיק לבסוף בין המשרים רק כ"ש שרי. דתו אינן בערבובי'. והא דלקמן מ"י צריך להפסיק בין ב' מינין בית רובע. נ"ל דהתם בין ב' שדות גדולות בעי טפי. א"נ להכי נקט הכא משר דהיינו ערוגה ארוכה. דסגי בהכי. משא"כ לקמן דמיירי בקרחת דהיינו ערוגה מרובעת צריך מרחק רובע. והיינו משום דערוגות ארוכות הן הולכין מתחלת השדה עד סופה. ואין לנו לחוש רק שלא יהיו נראים ב' ראשי הערוגות מעורבים. להכי סגי בהכי. משא"כ התם שכל השדה בין לארכה בין לרחבה עשוי ערוגות ערוגות מרובעות. אי לא יניח רווח גדול מכל הצדדים לכל ערוגה וערוגה. יהיו נראים כמעורבים כל המינין:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 2:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:38:1)
+
+
+**ובה"א מלא העול השרוני**
+ כרוחב עול שחורשים בו בעמק. והוא רחב מאותו שחורשים בהר:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 2:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:39:1)
+
+
+**וקרובין דברי אלו להיות כדברי אלו**
+ ואעפ"כ שיעורו דב"ש נפיש מדב"ה דאם לא כן הו"ל חומרי דב"ה וקולי ב"ש והרי לא חשבינן בעדיות פ"ו:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 2:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:40:1)
+
+
+**היה ראש תור חטים**
+ תור הוא תכשיט זהב משולש שבראש הנשים. והושאל על שם ערוגה משולשת:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 2:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:41:1)
+
+
+**נכנס בתוך של שעורים**
+ ר"ל אם קרן ערוגת החטין נוגע לרוחב ערוגת השעורים:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 2:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:42:1)
+
+
+**מפני שהוא נראה כסוף שדהו**
+ דהרי נראים מובדלים וליכא ערבוביא דדוקא כשסמוכין ב' המינין ארכו של ערוגה זו אצל אורך ערוגה אחרת צריך שיהיה המשולש שמרחיקים זמ"ז רחב בראשו כמלא עול השרוני. וכמשנה ו'. משא"כ הכא שאורך ערוגה זו נגד רוחב הערוגה האחרת סגי גם בשמרחק המשולש בראשו הוא פחות מזה. אמנם טעם כל היתירים הללו. היינו משום דהתורה לא אסרה כלאים רק כשזרען במפולת יד. ורק חכמים אסרו גם שלא במפולת יד משום מראית עין. ולהכי נמי התירו בכמה גווני. בשניכר שחשש בעל השדה לאיסור כלאים. ומשלך נתנו לך [אב"י עי' מ"ש בסי' נ"ד אי"ה]:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 2:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:43:1)
+
+
+**מותר לסמוך לו מאותו המין**
+ מותר לסמוך לחיטין שלו מין אחר כאותו של חבירו. דנראה כאילו גם זה שייך לשדה חבירו. והרי בין ב' מינין של ב' בני אדם א"צ הרחקה. מדכתיב שדך לא תזרע כלאים:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 2:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:44:1)
+
+
+**מותר לסמוך לו תלם של פשתן**
+ דהרואה יודע דתלם א' פשתן לא חזי לכלום. ורק לבדוק שדהו עושה. והו"ל כזורע להשחתה. מיהו באמצע שדהו אסור לזרעו. דהו"ל מראית עין טפי. וכירושלמי. והא דנקט שלו ושל חבירו מין א'. דאי של חבירו מין אחר. לא הוה מצי למנקט בסיפא. ולא של מין אחר. דהרי מין של חבירו מותר להסמיך. כסי' מ"ג:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 2:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:45:1)
+
+
+**ולא תלם של מין אחר**
+ אפי' התכוון לבדוק שדהו. עכ"פ הרואה אינו יודע:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 2:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:46:1)
+
+
+**ר"ש אומר אחד זרע פשתן ואחד כל המינין**
+ מותר:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 2:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:47:1)
+
+
+**אף באמצע שדהו מותר לבדוק בתלם של פשתן**
+ דבפשתן ליכא משום מראית עין:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 2:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:48:1)
+
+
+**אין סומכין לשדה תבואה חרדל וחריע**
+ ווילדער זאפראן. וקאי אמתני' דלעיל דמיירי בשלו ושל חבירו. ה"נ מיירי דשל חבירו תבואה ומקיף לו חרדל וחריע בשדותיו סביב. והו"א דשרי. אע"ג דכל הקפה במין א' סביב למין אחר. אפילו מרחיק כראוי אסור. כר"ב מ"י. זהו בהכל של אדם א'. אבל הכא דהן של ב' בני אדם הו"א דשרי כמ"ש לעיל סי' מ"ג בשם הרמב"ם מדלא כתיב ארצך לא תזרע כלאים. ש"מ דב' בני אדם א"צ הרחקה בין שדותיהן. קמ"ל דאפ"ה הכא אסורים לסמוך זא"ז מפני הרואים. דמדמזקי חרדל וחריע לתבואה. יאמרו דשל אדם א' הן. דלולא כן היה מוחה בחבירו לסמוך אצל שלו. כדפסקי' באמת [בח"מ קנ"ה סל"א] דצריך להרחיק כרישין מבצלים ד"ט:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 2:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:49:1)
+
+
+**אבל סומבין לשדה ירקות חרדל וחריע**
+ דמדלא מזקי שרי לסמוך מב' בנ"א:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 2:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:50:1)
+
+
+**וסומך**
+ ב' מיני תבואה אם יש ביניהן בור או ניר וכו':
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Kilayim 2:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:51:1)
+
+
+**לבור**
+ מקום שלא נחרש ורחב וארוך כשיעור בית רובע. דהיינו י' אמות וחומש על י' אמות וחומש. ואפילו אח"כ מסמיכין יחד שרי:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Kilayim 2:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:52:1)
+
+
+**ולניר**
+ ארץ חרושה שארוך ורחב כבית רובע ואפילו אם בסוף מסמיכין יחד שרי [כרמב"ם פ"ג ה"ט]. וקמ"ל דכל שיש בית רובע ביניהן. בין שהוא בור או ניר מפסיק:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Kilayim 2:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:53:1)
+
+
+**ולגפה**
+ אבנים סדורות כחומה בלא טיט:
+
+
+
+### Seif 54
+
+###### Yachin on Mishnah Kilayim 2:54:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:54:1)
+
+
+**ולדרך**
+ מדנקט סתמא משמע כל דרך ואפי' של יחיד ששיעורו ד' אמות רחבו [כפאה רפ"ב]. ואע"ג דבבור וניר צריך שיהיו ברוחב ואורך בית רובע. וכלעיל. הכא מדהולכים שם אדם ובהמה יש היכר שפיר גם ברוחב ד' אמות. דמדלא זרען יחד במפולת לא אסור רק מדרבנן משום מראית מין. ולהכי כל שיש היכר שרי. וכדשרינן לבשל בשר בחלב שקדים ומניח שם שקדים [י"ד פ"ז]. מיהו שביל אפי' של רבים דרחב טפי מד' אמות. אפ"ה כיון דאינו עשוי רק להילוך בני אדם ולא לבהמה לא מחשב הפסק עד שיהא ארכו ורחבו כשיעור בית רובע. דאז לא גרע מבור וניר. ונחל ושלולית דמפסיקין לפאה [כרפ"ב דפאה] לרתוי"ט הכא מדלא קתני להו תנא הכא בכלאים. ש"מ דבכלאים אינן מפסיקין. ואילה"ק לדבריו הרי אמת המים שעמוק טפח זורעים בתוכו ג' זרעונים [כפ"ג מ"ב] מכ"ש בב' עבריה. וק"ו בן ק"ו נחל ושלולית שמפסיקין. י"ל התם בזרעונים מועטים. משא"כ בין ב' שדות גדולות צריך הפרש גדול [ועי' מ"ש בס"ד פ"ג סי' ג']. ול"מ נ"ל דנחל ושלולית דמפולשין בין ב' השדות ודאי מפסיקין. רק כל הני דנקט תנא במשנתינו מיירי באינן מפולשין. וכדבעינן למימר לקמן. ונקטינהו תנא לרבותא דאפ"ה מפסיקין:
+
+
+
+### Seif 55
+
+###### Yachin on Mishnah Kilayim 2:55:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:55:1)
+
+
+**ולגדר גבוה עשרה טפחים**
+ ר"ל חומה גבוה י"ט. ושיעור עיבי' לא הזכיר תנא משום דסגי בכ"ש. וליכא למימר דרוחב ד' שנזכר אצל חריץ אגדר נמי קאי. ליתא דממ"נ. אי רוחב גדר היינו עוביה. וכי גרע מאילן המיסך דסגי בעובי כ"ש [וכלקמן ס"ד מ"ד]. ואי רוחב גדר היינו גבהו. הרי בהדיא תנינן דצריך גובה י"ט. ונ"ל עוד דמשו"ה הפסיק עם דרך בין גפה לגדר. היינו דלא תימא דשיעור גובה דתני גבי גדר אגפה נמי קאי. אלא גפה מדאין האבנים שבה מחוברים ודבוקים יחד בטיט וסיד כגדר בנוי. מסתמא מניחין הרבה ביחד בעובי כבגל. ומדעב הרבה א"צ גובה י"ט:
+
+
+
+### Seif 56
+
+###### Yachin on Mishnah Kilayim 2:56:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:56:1)
+
+
+**ולחריץ שהוא עמוק עשרה**
+ טפחים:
+
+
+
+### Seif 57
+
+###### Yachin on Mishnah Kilayim 2:57:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:57:1)
+
+
+**ולאילן שהוא מיסך על הארץ**
+ אם זרוע תחת האילן מותר לסמוך בחוץ זרע אחר. אם מפסיק ביניהן נופו שאינו גבוה מן הארץ ג' טפחים:
+
+
+
+### Seif 58
+
+###### Yachin on Mishnah Kilayim 2:58:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:58:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:58:1)
+
+
+**ורחב ארבעה**
+ מיהו דוקא סלע דנתהווה ממילא צריך רוחב ד'. משא"כ גפה וגדר דבידי אדם סגי בעובי כ"ש. [אב"י ולא קשה מאילן שהוא מיסך דג"כ נתהווה ממילא וסגי בכ"ש כמ"ש ע"ר זצוק"ל לעיל סי' נ"ה. דהתם האילן מיסך סביב כל הזרע שנזרע תחתיו ומבדילו ממה שבחוץ משא"כ הכא ועי' מ"ש ע"ר בבועז כאן]: ונ"ל עוד דהא דלא תני תנא בכל המפסיקין הללו שיעור המשכן כמה. דליכא למימר דכולהו מיירי במפולשין בין ב' השדות. דהרי בור וניר בבית רובע סגי להו בשמפסיקין רק בהמשך י' אמות וחומש. אף שאח"כ ב' השדות דבוקות וסמוכות יחד. כלקמן סי' ע"ג. אלא שיעור המשך המפסיקין הללו הם כבור וניר. דהיינו באורך י' אמות וחומש אע"ג שאח"כ ב' המינין סמוכין יחד שרי:
+
+
+
+### Seif 59
+
+###### Yachin on Mishnah Kilayim 2:59:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:59:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:59:1)
+
+
+**הרוצה לעשות שדהו קרחת קרחת**
+ ערוגה מרובעת קודם שנזרעה נקראת קרחת:
+
+
+
+### Seif 60
+
+###### Yachin on Mishnah Kilayim 2:60:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:60:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:60:1)
+
+
+**עושה עשרים וארבעה קרחות לבית סאה**
+ בית סאה הוא נע"נ אמות אם תחלקו לה' קרחת אורך על ה' קרחת רוחב. יהיה הכל כ"ה קרחת. ויהיה אורך כל קרחה י' אמות אורך על י' אמות רוחב. וכל אמה בת ו' טפחים. קח א' מקרחת שרחבה ס' טפחים על ס' טפחים וחלקה לרחבה לכ"ד רצועות. יגיע לכל רצועה י' אמות אורך. על רוחב ב' טפחים ומחצה. תן רצועה א' לכל קרחה מכל הכ"ד קרחות. א"כ יהיה כל קרחה י' אמות אורך. על רוחב י' אמות וב"ט ומחצה:
+
+
+
+### Seif 61
+
+###### Yachin on Mishnah Kilayim 2:61:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:61:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:61:1)
+
+
+**מקרחת לבית רובע**
+ ר"ל וזה שיעור בית רובע הקב. מיהו הא דשרי ר"מ כ"ד קרחות לבית סאה. לאו דוקא. דכ"ש פחות מכ"ד קרחת לפחות מבית סאה דשרי לר"מ. ורק כ"ד דנקט היינו שלא יוסיף על כ"ד קרחות דוגמת ערוגה דלקמן רפ"ג. דרק ו' מינים שרי ולא יותר. דכשיוסיף על מניין כ"ד יהיה כל קרחת קטן מרובע ועי"ז יתהווה תערובות. וגם לא יהיה כל קרחת גדול מרובע. דאז מחזי כשדה. וכדקאמר בחרדל מדמחזי כשדה חרדל. וה"ה בשאר מיני זרעים רק בקרחת רובע ס"ל דמותר להסמיכן:
+
+
+
+### Seif 62
+
+###### Yachin on Mishnah Kilayim 2:62:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:62:1)
+
+
+**וזורע בתוכה כל מין שירצה**
+ דס"ל לר"מ דמדהן מרובעות נראות מופרשות וא"צ הרחק:
+
+
+
+### Seif 63
+
+###### Yachin on Mishnah Kilayim 2:63:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:63:1)
+
+
+**היתה קרחת אחת או שתים**
+ באמצע שדה תבואה. שהיא בית סאה או פחות או יותר:
+
+
+
+### Seif 64
+
+###### Yachin on Mishnah Kilayim 2:64:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:64:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:64:1)
+
+
+**זורעם חרדל**
+ ומ"ח דלא כר"מ:
+
+
+
+### Seif 65
+
+###### Yachin on Mishnah Kilayim 2:65:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:65:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:65:1)
+
+
+**שלש לא יזרע חרדל מפני שהיא נראית כשדה חרדל**
+ בתוך שדה תבואה. מיהו דוקא חרדל. אבל שאר זרעים. אפי' ב' קרחת מחזי כשדה. דרק בקרחת רובע מתיר:
+
+
+
+### Seif 66
+
+###### Yachin on Mishnah Kilayim 2:66:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:66:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:66:1)
+
+
+**וחכ"א תשע קרחות מותרות**
+ דעושה בבית סאה כ"ה קרחת. ה' על ה'. וזורע בשורה ראשונה ושלישית וחמישית. בכל אחת מהן קרחת א' ג' ה'. דהו"ל יחד ט' קרחת זרועות. ומניח שורה ב' וד' פנויות. ואי"ל יזרע י"ג קרחת. דבשורות ב' וד' יזרע נמי קרחת ב' וד'. ואף שיגעו בזוויות בקרחות שבשורות א' ג' ה'. יותרו בראש תור כמ"ז. י"ל דאין היתר ראש תור. רק בין שדה גדולה לקטנה [כך פי' רש"י [שבת דפ"ה ב] ותמוה והרי אין לך קטנה בקטנות טפי מהך דלקמן [רפ"ג] ואפ"ה שרי בהו ראש תור. אלא נ"ל דה"ט דאסור משום דקרחת האמצעי שבשורה ב' וד'. יהיה לפ"ז חבוש מכל הצדדים דאפי' נגד הקרנות יהיה ב' ראש תור סוגר נגד כל קרן וקרן]. מיהו אפ"ה מקילי הכא רבנן טפי מבשאר דוכתי דבעינן בהו בכל תבואה ותבואה הרחק רובע [וכמ"י]. ורק הכא דכל השדה עשוי רבועיי' רבועיי'. סגי להו לרבנן בריחוק י' על י' אמה. אולם מדמצרכו מרחק י' אמות גם ביש כמה ריבועים בהבית סאה. אם כן כל שכן דפליגי אדרבי מאיר דמיקל בקרחת א' או ב' של חרדל לזרעו בלי הרחק כלל. דלרבנן צריך הרחק רובע:
+
+
+
+### Seif 67
+
+###### Yachin on Mishnah Kilayim 2:67:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:67:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:67:1)
+
+
+**עשר אסורות**
+ דצריך הפסק כשיעור קרחה בין מין למין:
+
+
+
+### Seif 68
+
+###### Yachin on Mishnah Kilayim 2:68:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:68:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:68:1)
+
+
+**ר' אליעזר בן יעקב אומר אפילו כל שדהו בית כור**
+ הוא שלשים סאה:
+
+
+
+### Seif 69
+
+###### Yachin on Mishnah Kilayim 2:69:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:69:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:69:1)
+
+
+**לא יעשה בתוכה חוץ מקרחת אחת**
+ נראה לי דמדלא קאמר לא יעשה אותה רק קרחה אחת. שמע מינה דאין ר"ל שיזרע כל הבית כור רק מין א' בקרחת א' דמהיכא תיתא נימא כן. והרי ודאי יכול לזרוע בבית כור א' כמה מינים כשירחיק בין מין למין בית רובע. ודוחק לומר דראב"י פליג אמשנה דלקמן דקאמר' בפירוש תבואה בתבואה בית רובע. אלא ה"ק דאפילו בבית כור שכולו זרוע ממין א'. ויש באמציעותו קרחת א' ממין אחר סמוך להמין שחוצה לו סביב מותר. אבל טפי מקרחת א' אסור. אבל במרחיק בין מין למין בית רובע ודאי דגם לראב"י שרי. ולרבנן אפילו קרחת א' אסור לעשות בתוך השדה כשהוא סמוך למין אחר. בין באמצע בית סאה או באמצע בית כור ויותר:
+
+
+
+### Seif 70
+
+###### Yachin on Mishnah Kilayim 2:70:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:70:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:70:1)
+
+
+**כל שהוא בתוך בית רובע**
+ בתוך הקרחות המפסיקות לרבנן בין כל מין לחבירו:
+
+
+
+### Seif 71
+
+###### Yachin on Mishnah Kilayim 2:71:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:71:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:71:1)
+
+
+**עולה במדת בית רובע**
+ אפי' נקעין מלאין מים שאינן ראויין לזריעה:
+
+
+
+### Seif 72
+
+###### Yachin on Mishnah Kilayim 2:72:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:72:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:72:1)
+
+
+**אכילת הגפן והקבר והסלע עולין במדת בית רובע**
+ ר"ל אם היה בקרחות המפסיקות הנ"ל גפן. שצריך להרחיק ממנו זרע כדי עבודתו. דהיינו ו' טפחים לכל צד. או שהיה שם קבר. דמדאסור בהנאה. ג"כ לא חזי לזריעה. או שהיה שם סלע שאינו גבוה י' [דאל"כ הו"ל מחיצה] דג"כ לא חזי לזריעה. אפ"ה עולין למדת בית רובע. להיות הפסק בין מין למין:
+
+
+
+### Seif 73
+
+###### Yachin on Mishnah Kilayim 2:73:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:73:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:73:1)
+
+
+**תבואה בתבואה בית רובע**
+ ר"ל אם זורע ב' שדות גדולות מב' מיני תבואה. מרחיק ביניהן כשיעור רובע מרובע. והוא י' אמות וחומש אמה על י' אמות וחומש. בין שהרחיק כשיעור הזה בהתחלת השדות. בין שהרחיק באמצע השדות. ובתחילתן ובסופן סמוכים ומקורבים יחד. שרי. ודוקא באין מין א' מקיף לחבירו מד' רוחותיו דבמקיפו הו"ל חבוש. ולא מהני הרחקה כלל. מיהו נ"ל במקיפו באופן שאין הרוחות נוגעות זב"ז רק בראש תור. שרי. כדמוכח בפ"ג:
+
+
+
+### Seif 74
+
+###### Yachin on Mishnah Kilayim 2:74:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:74:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:74:1)
+
+
+**ירק בירק**
+ ב' שדה ירקות ב' מינים שנזרעו זא"ז:
+
+
+
+### Seif 75
+
+###### Yachin on Mishnah Kilayim 2:75:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:75:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:75:1)
+
+
+**ששהטפחים**
+ א"צ להרחיק ביניהן רק ו' טפחים על ו' טפחים בין בתחלת השדות בין באמצען כלעיל:
+
+
+
+### Seif 76
+
+###### Yachin on Mishnah Kilayim 2:76:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:76:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:76:1)
+
+
+**תבואה בירק ירק בתבואה בית רובע**
+ מיהו כל זה בב' שדות. אבל בשורה א' ירק סמיך לשדה תבואה א"צ רק ו' טפחים על ו' טפחים [כרמב"ם פ"ג דכלאים הי"ב]:
+
+
+
+### Seif 77
+
+###### Yachin on Mishnah Kilayim 2:77:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:77:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:77:1)
+
+
+**תבואה נוטה על גבי תבואה**
+ שהרחיקן זמ"ז כדינן לעיל. רק מחמת גידול נכפפו השבלים ושוכבים זע"ז. וא"ת כיון דתבואה בתבואה בית רובע וכלעיל. א"כ היכא אפשר שיהיו השבלים ארוכים כ"כ שיכפפו זע"ז. י"ל דמיירי הכא שמרוחקים רק במקום אחד. ואח"כ מקורבים:
+
+
+
+### Seif 78
+
+###### Yachin on Mishnah Kilayim 2:78:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:78:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:78:1)
+
+
+**הכל מותר**
+ נ"ל דקמ"ל אע"ג דבכלאי הכרם אסור כה"ג [כלקמן פ"ז מ"ד] אפ"ה בכלאי זרעים שרי:
+
+
+
+### Seif 79
+
+###### Yachin on Mishnah Kilayim 2:79:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:79:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:79:1)
+
+
+**חוץ מדלעת יונית**
+ שעליה מתפשטין ומסתבכין ביותר:
+
+
+
+### Seif 80
+
+###### Yachin on Mishnah Kilayim 2:80:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:80:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:80:1)
+
+
+**ר' מאיר אומר אף הקשות**
+ ברבוי נקרא קשואין. גורקע בל"א:
+
+
+
+### Seif 81
+
+###### Yachin on Mishnah Kilayim 2:81:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:81:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:81:1)
+
+
+**ופול המצרי**
+ שמינקבאהנען:
+
+
+
+### Seif 82
+
+###### Yachin on Mishnah Kilayim 2:82:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:82:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/2:82:1)
+
+
+**ורואה אני את דבריהן מדברי**
+ רק שכך קבלתי מרבותי ואי אפשר לי לחזור בי. ואף על גב דמסתבך דלעת יונית. הרי גם קישות ופולין מסתבכין. ואפילו הכי כיון דרק משום מראית עין נאסר סיבוך. לפיכך כל שאינו מסתבך מאד כדלעת אין לאסור:
+
+
+
+## Chapter 3
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 3:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:1:1)
+
+
+**זורעים בתוכה חמשה זרעונים**
+ אף דבכל דוכתא. מלת זרעונים כולל כל דבר הנזרע. הכא דוקא בירקות מותר לזרוע ה' מינין בערוגה. וכדמסיק במשנה ב'. מדאין זורעין מהן רק מעט מעט:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 3:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:2:1)
+
+
+**ארבעה בארבע רוחות הערוגה**
+ מניח בכל רוח טפח ע"ט בכל זוית פנוי. וזורע ד' טפחים האחרים ברוחב טפח. וכן בכל רוח ורוח ואף שארבע מינים שבארבע רוחות נוגעים זה את זה בקרנות. הרי נגיעה בראש תור מותר. כלעיל פ"ב מ"ז:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 3:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:3:1)
+
+
+**ואחד באמצע**
+ דהיינו צורה זו * ונמצא שיהיה זרוע כ"ד טפחים. שהם ב' שלישים מהל"ו טפחים של כל הערוגה. ובלבד שיהא הירק שבאמצע מובדל כדי יניקה. שהוא טפח ומחצה. מכל מין שברוחות. או שיגע בהן בראש תור. ואע"ג דבפ"ב מ"י אמרינן ירק בירק ו"ט. התם בשדה גדולה. משא"כ הכא בנזרע מעט. במרחיק שיעור יניקה ליכא ערבוב. מיהו טפי מה' מינים. אע"ג שמרחיקין זה מזה שיעור יניקה אסור. מדהו"ל ערבוב. ואסמכוה אקרא. שנאמר כי כארץ תוציא צמחה וכגנה זרועיה תצמיח צמחה תרי. וזרועיה תרי. ותצמיח חד. הו"ל ה' מינין וה"ה שיכול לזרוע בהיתר כתמונ' זו * ויהיה ג"כ רק ה' מיני'. אבל ירויח שיהיה זרוע כ"ז טפחים [והיינו כש"ס פרק רע"ק בשתירץ שימלא הקרנות]. אלא הא קמ"ל דאפי' בתמונה א' שזכרנו שרי. ולא אמרינן דהזרוע באמצע הו"ל חבוש. מדמוקף רק בד' ראשי תור [ועפ"ב סי' ע"ג]:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 3:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:4:1)
+
+
+**היה לה גבול גבוה טפח**
+ וגם ברחב הגבול טפח:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 3:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:5:1)
+
+
+**זורעין בתוכה שלשה עשר**
+ דמדהשתא הו"ל הערוגה עם הגבול ח' על ח' טפחים. גם כשיזרע בה י"ג מינין ליכא ערבוב:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 3:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:6:1)
+
+
+**שלשה על כל גבול וגבול**
+ דמניח טע"ט שבקרן. וזורע טע"ט ומניח טפח ומחצה וזורע טפח ומניח טפח ומחצה וזורע טפח ומניח טפח שסמוך לקרן. דהו"ל יחד ח' טפחים. וזרוע מהן ג"ט. וכן לכל רוח על הגבולים סביב. דהו"ל יחד י"ב מינין על הגבול. ומכ"ש דמותר למלאות כל הרוח כלעיל סי' ב'. רק דקמ"ל דהכא מדליכא ערבוב מותר גם להרבות במינין. ודוקא בשהגבול גבוה ג"כ טפח. וכדמסיק במשנה ב'. אבל בכל שטח שוה ח' על ח' אסור להרבות טפי מה' זרעונים:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 3:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:7:1)
+
+
+**לא יטע ראש הלפת בתוך הגבול מפני שהוא ממלאהו**
+ אף דמרחיק שיעור יניקה. מדאיכא מינין הרבה מתערבב. משא"כ ברישא דליכא רק ד' מינין שרי:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 3:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:8:1)
+
+
+**רבי יהודה אומר ששה באמצע**
+ גם ברישא פליג דס"ל דבערוגה וע"ז זורעין בה ו' מינין:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 3:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:9:1)
+
+
+**כל מין זרעים אין זורעים בערוגה**
+ ה' מינין:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 3:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:10:1)
+
+
+**חרדל ואפונים השופין**
+ באהנען קטנים:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 3:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:11:1)
+
+
+**אפונים הגמלנים**
+ באהנען גדולים:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 3:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:12:1)
+
+
+**מין ירק**
+ ושאר מיני זרעי' וירקות ידועים. רק הזכיר הנך ב'. דסד"א להיפך. להכי קמ"ל דאינו כך:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 3:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:13:1)
+
+
+**גבול שהיה גבוה טפח**
+ וזרע בה י"ג מינין כנ"ל:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 3:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:14:1)
+
+
+**ונתמעט**
+ נעשה נמוך מטפח:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 3:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:15:1)
+
+
+**כשר**
+ וא"צ לעקור מה שזרע כבר. ואסור לזרוע בו להבא עד שיגביהו טפח:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 3:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:16:1)
+
+
+**התלם**
+ פורכע:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 3:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:17:1)
+
+
+**ואמת המים**
+ שיבשו מימיו:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 3:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:18:1)
+
+
+**שהם עמוקים טפח**
+ ורחבן ששה טפחים. ועמוקים לרבותא נקט. אף על גב דאותו שבאמצע נראה כחבוש דאיכא למ"ד בירושלמי דאסור. ואע"ג דלא קיי"ל כן. אפ"ה קמ"ל רבותא גם אליבי':
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 3:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:19:1)
+
+
+**אחד מיכן ואחד מיכן ואחד באמצע**
+ ובלבד שירחיק המינין שיעור יניקה זמ"ז:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 3:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:20:1)
+
+
+**היה ראש תור ירק**
+ קרן זוית מערוגה מחודדת של ירק. וקמ"ל דבירק שנזרע מעט מעט. שרי בראש תור אפי' בשדה גדולה ושדה קטנה ועי' לעיל פ"ב ס"ו:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 3:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:21:1)
+
+
+**נכנס לתוך שדה ירק אחר מותר מפני שהוא נראה כסוף שדהו**
+ וליכא ערבוב כפ"ב מ"ז:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 3:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:22:1)
+
+
+**היתה שדהו זרוע ירק והוא מבקש ליטע בתוכו שורה של ירק אחר**
+ והרחיקן כדינן כפ"ב סי' ע"ו:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 3:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:23:1)
+
+
+**רבי ישמעאל אומר עד שיהא התלם מפולש מראש השדה ועד ראשו**
+ פתוח מב' צדדיו:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 3:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:24:1)
+
+
+**רבי עקיבא אומר**
+ צריך שיהי' התלם הזרוע אורך וכו'. ור' ישמעאל נמי מצריך הכי. רק לר"ע א"צ מפולש. וי"א דבהרחקה פליגי. דלר' ישמעאל צריך שיהיה התלם המפסיקן מפולש. ולרע"ק סגי בשיהיה המרחק במקום א' וע"ו טפחים. ולר"י סגי באורך ו' על רוחב טפח. ואע"ג דלעיל [פ"ב מ"י] כבר תני לה כרע"ק. באמת הו"ל סתם ואח"כ מחלוקת. א"נ התם בשדה גדולה והכא רק בשורה א' שבאמצע שדה ירק פליגי:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 3:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:25:1)
+
+
+**אורך ששה טפחים ורוחב מלואו**
+ רחבו כארכו:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 3:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:26:1)
+
+
+**רבי יהודה אומר רוחב כמלא רוחב הפרסה**
+ ר"ל טפח:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 3:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:27:1)
+
+
+**אסור**
+ אף דהרחיק כדינן. דמדעליה' רחבים נראה כאילו נזרעו במפולת יד. משא"כ ב' שורות וכו' נראה כל א' כשדה שלימה:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 3:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:28:1)
+
+
+**רבי אליעזר מתיר**
+ דס"ל דהב' שורות קשואין אע"ג שאינן סמוכות מצטרפות ומחשבו כשדה קשואין. והרי בכה"ג מותר ליטע באמצע השדה שורה דלועין ושורה פול המצרי. וכלעיל [מ"ג] במרחיקן כדינן [כלעיל פ"ב ע"ו]:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 3:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:29:1)
+
+
+**וחכמים אוסרין**
+ מדאין ב' השורות סמוכים. מיהו בסמוכות שרי לזרוע בצדן. א' של קשואין וא' של דלועין בהרחיקן כדינן לעיל אע"ג דסתר בהא דיוקי דרישא וסיפא אהדדי. דברישא מדויק דבכה"ג אסור. ובסיפא מדויק איפכא והול"ל נעשה דיוק דרישא כמפורש בסיפא ואסור. וכדאמרינן בכל דוכתא. הכא בדרבנן אמרי' דיוקא דרישא לאו דוקא ודיוקא דסיפא דוקא:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 3:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:30:1)
+
+
+**נוטע אדם קישות ודלעת**
+ דעליהן מתפשטי'. וקישות ודלעת לא זו אף זו קתני ועי' ספ"ב. ומכ"ש שאר מינין:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 3:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:31:1)
+
+
+**לתוך גומא אחת**
+ וא"צ הרחק:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 3:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:32:1)
+
+
+**ובלבד שתהא זו נוטה לצד זה וזו נוטה לצד זה ונוטה שער**
+ ענפים:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 3:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:33:1)
+
+
+**שכל מה שאסרו חכמים לא גזרו אלא מפני מראית העין**
+ שיחשוב הרואה שזרען יחד במפולת יד. דהו"ל איסור דאורייתא. אבל בשהטה שער זו לכאן ושער חבירתה לצד אחר. הרי נראה שהקפיד שלא יתערבו בסיפן. ודאי כן הקפיד שלא יתערבו בזריעה. ולכאורה היה נ"ל דוקא בגומא קטנה שזורע בה ב' מינים מועטים. אבל גומא ארוכה כתלם ואמת המים [לעיל מ"ב] כיון שהגדולים שם הרבה לא מהני בה הפיכת שער. דמדרבו חיישינן לעירוב. אולם בש"ע [רצ"ז סל"א] לא חילק בכך. מיהו בירושלמי משמע כדברינו:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 3:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:34:1)
+
+
+**היתה שדהו זרוע בצלים**
+ ה"ה שאר מיני':
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 3:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:35:1)
+
+
+**ומבקש ליטע בתוכה שורות של דלועים**
+ ומדצריך לעקור הבצלי' לנטוע במקומן דלועין. חמיר טפי ממתני' דלעיל. ולא סגי בהיתר של ב' שורו':
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 3:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:36:1)
+
+
+**רבי ישמעאל אומר עוקר שתי שורות**
+ כל שורה הוא ד' אמו':
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 3:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:37:1)
+
+
+**ונוטע שורה אחת**
+ נשתיירו ב' אמות בורות לכל צד:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 3:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:38:1)
+
+
+**ונוטע שתי שורות**
+ ואין צריך רק הפסק תלם כפ"ב סי' ע"ו:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 3:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:39:1)
+
+
+**וחכמים אומרים אם אין בין שורה**
+ של דלועין:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 3:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:40:1)
+
+
+**שתים עשרה אמה לא יקיים את הזרע של בינתיים**
+ זהו ממש דעת ר' ישמעאל. דב' אמות בורות מכאן ומכאן. וח' אמות בצלים באמצע הן י"ב אמות. רק דלחכמים לא בעו בורות רק תלם א' כשאר ירקות. ואעפ"כ מצרכי להרחיק שורה מחברתה י"ב אמה. מדעליהן מתפשטות ביותר ויהיה ערבובי':
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 3:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:41:1)
+
+
+**דלעת בירק כירק**
+ וסגי לי' בו' טפחים לכל צד:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 3:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:42:1)
+
+
+**ובתבואה נותנין לה**
+ לדלעת לכל צד:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 3:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:43:1)
+
+
+**בית רובע**
+ הוא י' אמות וב' טפחים ומחצה אורך על רוחב י' אמות:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 3:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:44:1)
+
+
+**נותנין לה לעבודתה ששה טפחים**
+ דשורה דלא מערבא. קילא מדלעת יחידית. מיהו אורך ההפסק צריך י' אמות ומחצה:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 3:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:45:1)
+
+
+**ואם הגדילה**
+ עלי השורה ונכנסו לתוך הו' טפחים:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 3:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:46:1)
+
+
+**רבי יוסי אומר נותנין לה**
+ לשורה דלעת בתבואה:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 3:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:47:1)
+
+
+**אמרו לו התחמיר זו מן הגפן**
+ דכל שאינו כרם. סגי לה בו' טפחים. והרי כלאי כרם חמור מכלאי זרעים לענין אכילה והנאה:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 3:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:48:1)
+
+
+**ולדלעת יחידית נותנין לה בית רובע**
+ ר"ל הרי מודים אתם לי שכשכבר היה גפן נטוע ובא לזרוע בצדה תבואה סגי במרחיק ו"ט. וכשהיה דלעת יחידית נטוע. צריך להרחיק בית רובע. א"כ ה"נ בהיתה התבואה כבר זרוע. ובא ליטע בצדה גפן או דלעת. חמורה דלעת מגפן:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 3:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:49:1)
+
+
+**כל שלשה דלועין לבית סאה לא יביא זרע לתוך בית סאה**
+ דס"ל דדלעת יחידית צריך שליש בית סאה בתבואה. ולא סגי ברובע:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 3:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/3:50:1)
+
+
+**רבי יוסי בן החוטף אפרתי אמר משום רבי ישמעאל כל שלשה דלועים לבית כור לא יביא זרע לתוך בית כור**
+ דס"ל דדלעת יחידי' צריך שליש בית כור:
+
+
+
+## Chapter 4
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 4:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:1:1)
+
+
+**קרחת הכרם**
+ מפרש ואזיל:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 4:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:2:1)
+
+
+**ואיזו היא קרחת הכרם כרם שחרב**
+ ונקרחו גפניו:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 4:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:3:1)
+
+
+**מאמצעו**
+ ואפי' אין גפנים רק מב' צדדי הקרחה:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 4:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:4:1)
+
+
+**אם אין שם שש עשרה אמה**
+ כבית הלל דד' אמות שסמוך לגפנים מכאן ומכאן ככרם דמו. דהוה ליה עבודת הכרם. מדצריך כשיעור הזה לעגלות ושוורים לחרישה ובאמצע צריך ד' אמות שיעור שדה מצד זה. וד' אמות שיעור שדה מצד האחר ואם נשאר פחות מח' אמות בינתיים. שדינן פלגא להכי ופלגא להכי ובטלי לגבי כרם. ולבית שמאי צריך טז"א באמצע. ח"א לשיעור שדה להכא ולהכא:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 4:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:5:1)
+
+
+**לא יביא זרע לשם**
+ אפי' מעט באמצע לכתחילה אסור. ובדיעבד אינו מקדש כפ"ז מ"ז:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 4:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:6:1)
+
+
+**היו שם שש עשרה אמה נותנין לה עבודתה**
+ ד' אמות לכל צד:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 4:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:7:1)
+
+
+**איזו היא מחול הכרם בין כרם לגדר**
+ מקום פנוי שבין כרם וכו' עשוי למחולות הנשים כשלהי מסכת תענית:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 4:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:8:1)
+
+
+**היו שם שתים עשרה אמה**
+ כבית הלל. ד' אמות סמוך לכרם הו"ל עבודת הכרם. וד' אמות שסמוך לכותל עשוי לדוושא. לחזק יסודות הכותל. וצריך שישאר ד"א שיעור שדה. וא"צ ט"ז אמות מדרק בצד א' יש שם איסור וכל הנך אמות בת ו' טפחים:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 4:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:9:1)
+
+
+**נותנין לו עבודתו**
+ היינו מרחק ד' אמות:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 4:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:10:1)
+
+
+**רבי יהודה אומר אין זה**
+ מחול הכרם שאמרת:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 4:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:11:1)
+
+
+**אלא גדר הכרם**
+ וביש יותר מד"א. זורע המותר:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 4:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:12:1)
+
+
+**ואיזה הוא מחול הכרם**
+ שצריך יב"א:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 4:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:13:1)
+
+
+**בין שני הכרמים**
+ שכרם א' במזרח וכרם א' בדרום. ולת"ק זה נמי כקרחת כרם. אבל מקום שבין ב' כרמים. א' למזרח וא' למערב כעל"פ דהיינו קרחת:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 4:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:14:1)
+
+
+**איזה הוא גדר**
+ מלתא אחריתא קאמרה סתמא דמתני'. איזה גדר שמפסיק. שיכול לסמוך כרם מצד זה וזרעים מצד זה: ול"מ היה נ"ל דה"ק איזהו גדר הכרם דפליגי בה דלת"ק צריך בינו לכרם י"ב אמה. ולר"י סגי בד' אמות. זהו דוקא כשגבוה י"ט אבל בנמוך מזה לכ"ע הו"ל כליתא וסגי בד"א:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 4:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:15:1)
+
+
+**וחריץ שהוא עמוק עשרה ורחב ארבעה**
+ טפחי' דמדאין ההפסק בולט. צריך שיהיה הרוחב טפי. משא"כ עובי גדר סגי בדק כ"ש [וכמ"ד] ובין בחריץ או בגדר כשיש בכל א' שיעור הראיי לו. מותר ליטע כרם סמוך לו מכאן ולזרוע סמוך לההפסק מצד האחר:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 4:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:16:1)
+
+
+**מחיצת הקנים אם אין בין קנה לחבירו שלשה טפחים**
+ דהו"ל כלבוד מהלמ"מ:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 4:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:17:1)
+
+
+**הרי זו כמחיצה**
+ אף בפרוץ מרובה על עומד:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 4:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:18:1)
+
+
+**וגדר שנפרץ**
+ והעומד ד"ט או יותר. משא"כ בקנים מיירי דאין בעומד ג"ט:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 4:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:19:1)
+
+
+**עד עשרה אמות הרי היא כפתח**
+ ואפילו נגד הפתח מותר:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 4:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:20:1)
+
+
+**נפרצו בו פרצות הרבה**
+ פחותות מי' אמות ויתירות מג"ט:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 4:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:21:1)
+
+
+**אם העומד מרובה על הפרוץ**
+ כשנצרף כל העומדים ופרוצים יחד. וה"ה בפרוץ כעומד:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 4:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:22:1)
+
+
+**ואם הפרוץ מרובה על העומד כנגד הפרצה**
+ ובעומד פחות מד"ט ויתר מג"ט. והפרוץ מרובה. אף נגד עומד אסור:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 4:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:23:1)
+
+
+**בש"א כרם**
+ ואסור לזרוע תוך ד"א:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 4:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:24:1)
+
+
+**ובה"א אינו כרם**
+ וא"צ להרחיק רק ו"ט:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 4:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:25:1)
+
+
+**עד שיהו שם שתי שורות**
+ ובכל שורה ג' גפנים או יותר דדוקא באחת יוצאת זנב סגי בה' [כמ"ו]. דאל"כ צריך ב' שורות של ג' ג':
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 4:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:26:1)
+
+
+**לפיכך הזורע ארבע אמות שבכרם**
+ ר"ל תוך לד"א של עבודת הכרם שחוץ לכרם:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 4:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:27:1)
+
+
+**בית שמאי אומרים קידש שורה אחת**
+ ואע"ג דהוה ב"ש לקולא וב"ה לחומרא. כבר נשנה בעדיות [פ"ה מ"ב]:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 4:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:28:1)
+
+
+**ובית הלל אומרים קידש שתי שורות**
+ דמה שאסרה תורה הזרע והכרם. שורה א' מקרי כרם:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 4:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:29:1)
+
+
+**ואחת יוצאה זנב**
+ ג' גפנים נטועים בשורה וב' כנגדן כזה וי"א כזה:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 4:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:30:1)
+
+
+**שתים כנגד שתים ואחת בינתים**
+ כזה* וי"א כזה*:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 4:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:31:1)
+
+
+**ואחת באמצע**
+ כזה* וי"א כזה*. ונ"ל דטעמיה דאי כפרושא קמא שאין האלכסוני' שוין. לא שייך לשון בינתיים. אבל לדינא לא פליגי:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 4:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:32:1)
+
+
+**עד שיהו שתים נגד שתים ואחת יוצאה זנב**
+ הא תו ל"ל. ונ"ל דקמ"ל דאפי' יש ג"כ א' בינתיים או באמצע. עכ"פ מדיש ללקט בה ב' כנגד ב' וא' יוצאה זנב הרי זה כרם. כלקמן ריש פ"ה [וכ"מ אח"כ בתוס' חדשים]:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 4:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:33:1)
+
+
+**ושורה אחת בתוך של חבירו**
+ אע"פ שדרך וכו':
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 4:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:34:1)
+
+
+**ודרך היחיד ודרך הרבים באמצע**
+ דרך הרבים זה היינו שביל הרבים שצריך שלא יהיו השורות מרוחקים ח"א. דאל"כ אינן מצטרפי'. ונ"ל דנקט דרך היחיד לרבותא דסד"א דדוקא דרך הרבים אינו מפסיק משו' דלשניהן רשות להלוך בו. אבל דרך היחיד שאין לו חלק בא' מהשורות הו"א דמפסיק קמ"ל:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 4:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:35:1)
+
+
+**וגדר שהוא נמוך מעשרה טפחים**
+ וזרע תוך ד"א של שורה שלו:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 4:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:36:1)
+
+
+**הרי אלו מצטרפות**
+ דאף דאין אדם אוסר מה שאינו שלו. הכא הזרע וגם קצת מהכרם משלו הוא:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 4:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:37:1)
+
+
+**גבוה מעשרח טפחים**
+ ה"ה גבוה רק י"ט ונקט גבוה מי' לרבותא דר"י בעירסן וכו':
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 4:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:38:1)
+
+
+**רבי יהודה אומר אם ערסן מלמעלה**
+ שהשכיב ועירב ראשי הגפנים ממעל לגדר. ועירס לשון עריסה:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 4:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:39:1)
+
+
+**הרי אלו מצטרפות**
+ אפי' גבוה יותר מי"ט. וה"ה בחריץ לעיל [מ"ג] והכי קיי"ל:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 4:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:40:1)
+
+
+**הנוטע שתי שורות**
+ של ב' ב' גפנים אפי' אין א' יוצא זנב:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 4:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:41:1)
+
+
+**לא יביא זרע לשם**
+ דחמור תוכן מחוצה להן. דסגי במרחיק ו"ט. וביש ביניהן ח"א חוץ ממקום הגפנים. מרחיק אמה בת ו"ט מכאן ומכאן וזורע את המותר:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 4:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:42:1)
+
+
+**היו שלש**
+ ג' שורות של ב' ב':
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 4:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:43:1)
+
+
+**אם אין בין שורה לחברתה**
+ ר"ל בין השורה של ב' זו לשורה של ב' שבצדה. א"נ דר"ל בין שורות החיצונית [כל זה מהר"ש]:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 4:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:44:1)
+
+
+**לא יביא זרע לשם**
+ קמ"ל הכא אף דע"י מרחק השורות זמ"ז. לפי' בתרא הנ"ל קמ"ל הך בבא לאשמעינן דדוקא באיתנהו לכל הג' שורות צריך מרחק בין ב' החיצונות ט"ז אמה. הא בחרבה האמצעית סגי בשמרחיק מכל שורה ו' טפחים. ודלא כראב"י דפליג ובלבד שיהיה שמונה אמות בין ב' השורות הנשארים. ולפי' קמא קמ"ל בהך בבא. אף דלא גרע מב' שורות של ג' ג' [לעיל מ"ה] סד"א התם יש בין כל גפן לגפן שבצדו מרחק שוה. אבל הכא ע"י גודל המרחק שיש בין כל שורה של ב' לשורה ב' שבצדה. ניכר שהן ג' שורות של ב' ב'. ולא ב' שורות של ג' ג' [דבכה"ג היה פשוט דהו"ל כרם כסי' כ"ה. ורווח שביניהן כקרחת] אפ"ה גם בג' שורות. רווח שביניהן כקרחת. מיהו באין שם רק ב' שורות של ב' ב' אז אם יש מרחק בין שורה לחברתה ח' אמות אפילו מתחילה היו ג' (כחנניא) דינן רק כגפן יחידית דסגי בששה טפחים:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 4:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:45:1)
+
+
+**אפילו חרבה האמצעית**
+ ומכל שכן בחרבה א' מחיצונות. שנשתיירו ב' שורות ביחד:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 4:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:46:1)
+
+
+**שאילו מתחלה נטען**
+ ר"ל רק ב' שורות:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 4:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:47:1)
+
+
+**הנוטע את כרמו על שש עשרה אמה שש עשרה אמה**
+ ר"ל כל שורה רחוקה מחברתה טז"א:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 4:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:48:1)
+
+
+**מותר להביא זרע לשם**
+ בריחוק ששה טפחים משורה. מיהו דוקא בנטען מתחילה ב' שורות של ג'. לכולי עלמא סגי במרחק כל שורה מחברתה ט"ז אמות. הא קרחת שבכרם. שיש כרם מכאן ומכאן. וגם מתחלה הי' במקום הקרחת גפני כרם. צריך לבית שמאי מרחק ארבעה ועשרים אמות. כריש פרקן:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 4:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:49:1)
+
+
+**אמר ר' יהודה מעשה בצלמון באחד שנטע את כרמו על שש עשרה שש עשרה אמה והיה הופך שער**
+ ר"ל ראשי הענפים:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 4:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:50:1)
+
+
+**שתי שורות לצד אחת**
+ אלו כלפי אלו:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Kilayim 4:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:51:1)
+
+
+**וזורע את הניר**
+ המקום הפנוי שמצד זה וזה. זרע בריחוק ו"ט מהשורה:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Kilayim 4:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:52:1)
+
+
+**ובשנה אחרת היה הופך את השער למקום אחר וזורע את הבור**
+ ר"ל הקרקע שלא היתה זרועה אשתקד:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Kilayim 4:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/4:53:1)
+
+
+**רבי מאיר ורבי שמעון אומרים אף הנוטע את כרמו על שמונה שמונה אמות מותר**
+ ולא בעינן ט"ז אמות רק בהיה מתחלה כרם וחרב ולא בהיה מתחלה כך:
+
+
+
+## Chapter 5
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 5:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:1:1)
+
+
+**אם יש בו ללקט עשר גפנים לבית סאה**
+ נ' על נ' אמה:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 5:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:2:1)
+
+
+**ונטועות כהלכתן**
+ ב' נגד ב' וא' יוצאת זנב. ואין זמ"ז טז"א ולא פחות מד"א לר"ש במ"ב [כך כ' הר"ש והר"ב. ותמהני שלא הוזכר תנאי זה במשנה. והרי אפשר שלא יהיה כך וגם הרמב"ם [פ"ז מכלאים ה"ח] ובש"ע [רצ"ו סל"ח] לא הזכירו שצריך שיהיה ביניהן מרחק כזה]:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 5:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:3:1)
+
+
+**הרי זה נקרא כרם דל**
+ ודינו ככרם דדוקא כשנטען מתחילה בכוונה ב' כנגד ב' וא' יוצא זנב סגי בה' גפנים שיחשב כרם. אבל הכא שמתחילה לא היו נטועים ב' נגד ב' וא' יוצא זנב. רק היו נטועים בערבוביא אע"ג דגם בכה"ג הוי סגי בתחילה במכוונים בו ה' גפנים ב' נגד ב' וכו' וכדמסיק. עכ"פ השתא שחרב צריך שישאר כשיעור ב' כרמים. דהיינו ב' פעמים. ב' נגד ב' וא' יוצא זנב. וכולן יהיו רק תוך בית סאה ולא יותר דאל"כ נותן לכל א' מגפניו כדי עבודתו ו"ט וזורע את הנותר [כך משמע מלשון המשנה וגם מפי' הר"ש והר"ב דהי' גפנים צריך שיהיו כתואר ב"פ ב' נגד ב' וכו'. אולם מרמב"ם [פ"ז מכלאים ה"ה]. וגם מש"ע [רצ"ו סל"ח] מדהזכירו נמי דסגי בב' שורות של ג' ג' משמע דסגי בשנשארו בחד כרם דהיינו פ"א ב' נגד ב' וא' יוצא זנב מתוך הי' גפנים]:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 5:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:4:1)
+
+
+**כרם שהוא נטוע ערבוביא**
+ שאין הגפנים מכוונים כשורה:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 5:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:5:1)
+
+
+**אם יש בו לכוין שתים נגד שלש**
+ ר"ל שהגזעין מכוונים אף שאין הענפים מכוונים:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 5:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:6:1)
+
+
+**הרי זה כרם**
+ ובעי טז"א ביניהן כקרחת רפ"ד:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 5:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:7:1)
+
+
+**ואם לאו אינו כרם**
+ וסגי במרחיק ששה טפחים:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 5:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:8:1)
+
+
+**רבי מאיר אומר הואיל והוא נראה כתבנית הכרמים**
+ דהיינו שורות שורות אפי' בערבוביא:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 5:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:9:1)
+
+
+**כרם שהוא נטוע**
+ בעל שלש שורות או יותר משל ג' ג':
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 5:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:10:1)
+
+
+**על פחות פחות מארבע אמות**
+ בין שורה לשורה:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 5:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:11:1)
+
+
+**וחכמים אומרים כרם ורואין את האמצעית כאילו אינן**
+ וחצוניות מצטרפות להיות כרם:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 5:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:12:1)
+
+
+**רבי אליעזר בן יעקב אומר אם היה מפולש מראש הכרם ועד סופו הרי זה נראה כבין שני כרמים**
+ של ב' בני אדם. והיינו כרע"ק לעיל [פ"ד מ"ג] ואע"ג דלעיל [פ"ד מ"ג] א"צ מפולש התם רק להחשיבו הפסק ולא שיהא הוא עצמו כמופסק כי הכא:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 5:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:13:1)
+
+
+**ואם לאו**
+ דחסר שיעור עמקו או רחבו או שאינו מפולש:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 5:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:14:1)
+
+
+**שומרה שבכרם**
+ תל גבוה לשומר הכרם:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 5:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:15:1)
+
+
+**זורעין בתוכה**
+ אפי' לרבנן. דמדאין אויר כרם מקיפו. לא דמי לגת:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 5:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:16:1)
+
+
+**ואם היה שער כותש**
+ שנסתבכו הענפים יחד ממעל לשומירה:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 5:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:17:1)
+
+
+**אסור**
+ ק' פשיטא והרי אפילו בזרע כבר קידש [כפ"ז מ"ג] מכ"ש שאסור לכתחילה לזרוע תחת הענפים המסובכים. ול"מ היה נ"ל דכותש אינו כעריס. דלא כהר"ש ורתוי"ט. דעריס היינו שמונחים הענפים כסכך ממעל לשום דבר. אבל כותש היינו שמסובך הירק עם הענפי גפנים. ואסור משום דכל עיקר ההיתר ברישא היינו רק מדאין אויר הכרם מקיפו. משא"כ במסובכים יחד. אח"כ מצאתי שגם הרמב"ם [פ"ז מכלאים הכ"ב] פי' כותש שנוגעים הענפים בירק. וכן העתיק בש"ע [רצ"ז סנ"ב]. וכן כדברינו יש לפרש נמי בפאה [פ"ב מ"ג]:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 5:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:18:1)
+
+
+**גפן שהיא נטועה בגת או בנקע**
+ גומא:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 5:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:19:1)
+
+
+**נותנין לה עבודתה**
+ ו' טפחים:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 5:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:20:1)
+
+
+**וזורע את המותר**
+ בהגומא. ול"א דגומא מצרף לגפן ולהזרע:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 5:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:21:1)
+
+
+**רבי יוסי אומר אם אין שם ארבע אמות**
+ ר"ל כל רווח הגת:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 5:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:22:1)
+
+
+**לא יביא זרע לשם**
+ וביש ד"א סגי במרחיק ששה טפחים [אב"י ועי' רכ"מ פ"ז דכלאים הל"ה דפירש דצריך הרחקה ד"א]:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 5:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:23:1)
+
+
+**והבית שבכרם זורעין בתוכו**
+ אף דגפנים סביב מבחוץ. דכיון דמקורה אין כאן תערובות כלל. ואפילו סוככים הגפנים על גג הבית שרי מה"ט:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 5:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:24:1)
+
+
+**או מקיים**
+ או אפילו נטע הירק ואח"כ הגפן. והוסיף הירק חלק ר' ממה שגדל בהיתר והענבים כבר היו גדולים כפול הלבן:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 5:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:25:1)
+
+
+**הרי זה מקדש**
+ נאסר בהנאה:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 5:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:26:1)
+
+
+**ארבעים וחמשה גפנים**
+ ר"ל אפשר שיאסרו מ"ה גפנים ולא יותר. דבנטועים ט' על ט' שורות. וכל גפן רחוק מחבירו ד"א לכל צד כזה * והירק נטוע אצל הגפן האמצעי. הנה ירק זה אוסר כל גפן שבטז"א שלו סביב. ואם תעשה עיגול סביב להמרכז מקום הירק. שיהיה ממקום הירק ט"ז אמה לכל רוח. לא יהיה תוך העיגול כ"א מ"ה גפנים. דהרי ד' שורות החיצונות היו חוץ להעיגול. נשארו ז' על ז' שורות האמצעיות. שהן מ"ט גפנים. ומהן לא יאסרו רק מ"ה גפנים. וד' גפנים שבזוית חוץ לט"ז אמה מהירק. דהרי כלל בידינו. כל אמה בריבוע. אמה וב' חומשין באלכסון. ומדיש מגפן לחבירו ד' אמות. נמצא אלכסון שמגפן לחבירו. ה' אמות וג' חומשין וא"כ מהירק שבמרכז עד הגפן שבזוית. שיש ג' אלכסונים. והוא ג' פעמים. ה' אמות וג' חומשין שהן יחד ט"ז אמות וד' חומשין. לכן באמת נראה בהציור הזה. שד' גפנים שבזוית נפלו חוץ לעגול. מדהן ממקום הירק יותר מט"ז אמה. ולא יאסרו. נשארו מ"ה גפנים שבתוך העגול שנאסרו. ואילה"ק עכ"פ הו"ל למיסר עוד ד' גפנים בשורה ט' במקום שנוגע שם העיגול האמצע בהגפן המסומן בהציור כתמונה זו *. דהרי ד' גפנים הללו עומדים בקצה הט"ז אמה מהכרם. י"ל כיון שגזע הגפן עומד חוץ להט"ז אמות. אע"ג שנוגע בקצה הט"ז אמה אינו נאסר. ואילה"ק עוד הרי כבר תנינן [פ"ד מ"ה]. דאינו אוסר [אכ"י מקדש] הירק בכרם רק ב' שורות. דהיינו ח' אמות והכא אמרי' דאוסר עד ט"ז אמות. י"ל התם היינו בנטע הירק חוץ מהשורות. משא"כ הכא דהירק מוקף מהשורות לכל צד. הו"ל כקרחת הכרם לעיל רפ"ד דצריך שיהיה ט"ז אמות רווח בין הירק לכרם:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 5:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:27:1)
+
+
+**או על חמש חמש**
+ אף דכשנטועין על ה' ה' אמות. לא יאסרו מן ז' שורות הפנימיות רק ל"ז גפנים. דהרי לא נאסרו רק אותן גפנים שתוך ט"ז אמה מהירק. והרי כשנטועין על ה' ה' אמות יפול מהז' שורות הפנימיות. ג' לכל קרן חוץ לעיגול. כאשר תראה בציור ב' כזה * דמדהשתא כל גפן רחוק מחבירו ה' אמות. א"כ לפי הכלל שאמרנו לעיל. יהיה כאן אלכסון שמגפן לחבירו ה' אמות וי' חומשין. נמצא ב' האלכסונים שמהירק עד הגפן שעל נקודת ג. הוא ב"פ ה' אמות וי' חומשין. שהם יחד י"ד אמות. ומפני שהירק אוסר עד ט"ז אמות סביב. לפיכך אוסר עוד ב"א מאלכסון שבין הגפן שעל נקודת ג להגפן שעל נקודה א. ולפ"ז אמצעית האלכסון שבין גפן ג לגפן א. הוא חוץ לט"ז אמות שנאסרו. דהרי אמצעית האלכסון הזה הוא יותר מב' אמות ומחצה לגפן א וכ"כ יותר מב' אמות ומחצה לגפן ג. והרי לא נאסר מאותו אלכסון רק ב' אמות. נמצא אמצעית האלכסון הזה. הוא חוץ לט"ז שנאסרו. ומכ"ש שב' הגפנים ב ד עומדים חוץ לט"ז שנאסרו. שהרי ב' גפנים אלו עומדים ממש מכוונים מול אמצעית האלכסון שבין גפן ג וא ורחוקים יותר מהירק שבאמצע. לפיכך יפול חוץ לעיגול הנאסר ג' לכל קרן וקרן. ולא היה ראוי לאסור רק ל"ז גפנים. עכ"פ בין ד' אמות לה' אמות טעו אינשי. ויחשוב הרואה שבכרם הנטוע על ד' ד' אינו אוסר רק ל"ז גפנים. מש"ה משום לא פלוג. אסרו גם בכה"ג מ"ה גפנים. ומה"ט צריך תנא למנקט ברישא מנין הגפנים שנאסרו. ולא אסתגי ליה למימר על כל אופני נטיעות שנזכרו במשנה דמקדש ט"ז אמה לכל רוח. וכמו דקאמר באמת בסיפא. אלא רק משום נטיעה על ה' ה' צריך למינקט ברישא שנאסרו מנין מ"ה גפנים. להודיענו דגם בנטועים על ה' ה' נאסרו מ"ה גפנים. אף שח' גפנים מהן חוץ להט"ז אמה. והיינו משום גזירה ה' אטו ד'. שאין ניכר ההבדל שבין זה לזה:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 5:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:28:1)
+
+
+**היו נטועות על שש שש**
+ דבין ו' לד' לא טעו אינשי. כדתניא (ר"ה דכ"ד) ע"א אומר גבוה ב' וא' אומר ג' אמרינן חד מנייהו טעי. א' אומר גבוה ג' וא' אומר ה' עדותן בטילה. כך נ"ל:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 5:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:29:1)
+
+
+**או על שבע שבע**
+ ובנטועות על ח' ח' אמות אף לחכמים ספ"ד דאסרו לזרוע. עכ"פ אינו מקדש:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 5:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:30:1)
+
+
+**הרואה ירק בכרם ואמר כשאגיע לו אלקטנו מותר**
+ אפילו הוסיף ר' קודם שהגיע לשם מדלא התעצל ללקטו ותורה הקפידה רק בדניחא ליה. דכתיב שדך לא תזרע. דומיא דזריעה:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 5:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:31:1)
+
+
+**אם הוסיף במאתים אסור**
+ מדהתעצל ללקטו. ושיעור לידע אם הוסיף חלק ר'. משערין בכמה זמן יתיבש כל ליחות שבו משנקצר. ואם למשל יתיבש בק' שעה לגמרי. יתיבש בחצי שעה חלק ר' מלחותו. וכ"כ מוסיף בחצי שעה חלק ר'. ואסור:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 5:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:32:1)
+
+
+**היה עובר בכרם ונפלו ממנו זרעים או שיצאו**
+ הזרעים:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 5:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:33:1)
+
+
+**או עם המים**
+ כשמזבל או משקה השדה:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 5:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:34:1)
+
+
+**הזורע וסיערתו הרוח**
+ להזרעי' לתוך הכרם:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 5:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:35:1)
+
+
+**לאחריו**
+ ועי"ז לא נודע לו עד שהוסיף ר':
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 5:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:36:1)
+
+
+**מותר**
+ ועכ"פ חייב לעקרו כשיראה. דאל"כ יאסר:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 5:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:37:1)
+
+
+**סיערתו הרוח לפניו**
+ שנודע לו:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 5:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:38:1)
+
+
+**ר' עקיבא אומר אם עשבים**
+ אם המתין מלעקרו עד שצמח:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 5:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:39:1)
+
+
+**יופך**
+ יחרוש להפוך השרשים:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 5:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:40:1)
+
+
+**ואם אביב**
+ שכבר גדל הזרע קצת:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 5:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:41:1)
+
+
+**ינפץ**
+ הזרע מהשבלים. והקשין לא חשיבי אז שיאסרו. כך כ' הרמב"ם בפירושו. אבל בחיבורו [פ"ה מכלאים] פסק דגם הכא הקשין אסורים. רק התנא נקט הכא ינפץ. מדעדיין רכין ולחין. אין נוחין לשרפן רק נוח טפי לנפצן ולקברן:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 5:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:42:1)
+
+
+**ואם הביאה דגן**
+ שהביא שליש:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 5:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:43:1)
+
+
+**תדלק**
+ ונאסר הכל. ונקט בכל חד השחתה כי אורחיה. ועצי הגפנים עם הענבים. אם כבר נעשו כפול הלבן בין כך וכך ישרפו כל שהן תוך טז"א רק נקט הנך חלוקים בהתבואה משום דרק בהתבואה יש חילוק זה ( ועי' ספ"ז). [אב"י כלומר שכבר משעה שמכיר אותם הזרעים באיזהו מקום הם מונחים כגון שעשו עשבים. והוא מקיימן עד שיעשה הגפן כפול הלבן אזי מיד מקדש. וא"צ להיות הזרעים אביב או דגן. אלא משום דלענין אופן איבוד וביעור הזרעים יש חילוק בין עשבים לאביב ודגן. להכי נקטה המשנה חילוקים אלו]:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 5:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:44:1)
+
+
+**המקיים קוצים בכרם רבי אליעזר אומר קדש**
+ מדמקיימין אותן בערביא למאכל גמלים:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 5:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:45:1)
+
+
+**וחכ"א לא קדש אלא דבר שכמוהו מקיימין**
+ באותו מקום. ובאמת בערביא מודו:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 5:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:46:1)
+
+
+**הארוס**
+ אינגווער וי"א קרויזעמינצע:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 5:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:47:1)
+
+
+**והקיסום**
+ עפאקרויט:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 5:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:48:1)
+
+
+**ושושנת המלך**
+ איננה ראזע שלנו הגדילה באילן. וזאת מין זרעים היא ונ"ל שהיא הנקראת אצלינו פויסטראזע. ואין לה ריח:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 5:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:49:1)
+
+
+**וכל מיני זרעים**
+ כקטניות ופולין וכדומה מיני זרעים:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 5:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:50:1)
+
+
+**אינן כלאים בכרם**
+ מדאורייתא. דדוקא תבואה וירקות אסור מדאורייתא בכרם. וכ"כ קנבוס ולוף מדכתיב כרמך כלאים. זרעים הדומים לכרם. ואלו יש להן אשכולות כגפנים [כמנחות דט"ו ב' ] אבל שאר ירקות רק מדרבנן אסור. ועמ"ש בספרי בתי כלאים סי' ל"ח ול"ט. אבל כל מיני זרעים. דהיינו שרק הפרי נאכל ולא העלין. מותר לכתחילה לזרעו בכרם [י"ד רצ"ו ס"ב]:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Kilayim 5:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:51:1)
+
+
+**הקנבס**
+ האנף:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Kilayim 5:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:52:1)
+
+
+**וחכמים אומרים כלאים**
+ מדדומה לענבים:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Kilayim 5:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/5:53:1)
+
+
+**והקינרס**
+ דיסטעלן. והוא דרדר שנזכר בתורה:
+
+
+
+## Chapter 6
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 6:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:1:1)
+
+
+**איזהו עריס**
+ עריס. הן גפנים מודלין ושוכבים ע"ג גדר או ע"ג כותל וחריץ. כע"ג מטה ועריסה. ופליגי ב"ש וב"ה לקמן בהרחקתו. ולהכי בעי איזהו עריס דפליגי בה:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 6:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:2:1)
+
+
+**נותנין לו עבודתו ד' אמות**
+ אפילו לב"ה פ"ד מ"ה. דצריך ב' שורות. התם דוקא באינן מודלין:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 6:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:3:1)
+
+
+**ובית הלל אומרים מן הגדר לשדה**
+ דצריך להרחיק ד"א גם מהגדר שמודלות עליו. ואפילו לאחורי הגדר:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 6:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:4:1)
+
+
+**אמר רבי יוחנן בן נורי טועים כל האומרים כן**
+ ר"ל טעו בשמועתן. שמעו דב"ה מצרכי ד"א בין גדר לשדה וסברו משום דלב"ה עריס חמור וסגי בשורה א'. ולא היא. אלא ה"ק ב"ה אם יש וכו':
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 6:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:5:1)
+
+
+**אלא אם יש שם ד' אמות מעיקר גפנים ולגדר**
+ ר"ל סגי בשמרחיק מהגפנים ו"ט. מדאין דינן כעריס. והר"ב פי' שבמרוחקת השורה ד"א מהכותל מותר לזרוע בין השורה להגדר. ע"כ צ"ל דכוונת רבינו שמותר לזרוע שם נגד הרווח שבין גפן לגפן. במקום שאין הגפן מסכך על הזרע שתחתיו. דאל"כ הרי נאסר [כפ"ז מ"ד]. א"נ נ"ל דהר"ב ס"ל דלריב"נ לא מיירי שמודלין הגפנים על הגדר. דא"כ אף ביש ד"א בין גפנים לגדר אסור לזרוע ביניהם תחת הגפנים כפ"ז מ"ג:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 6:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:6:1)
+
+
+**נותנין לו את עבודתו וזורע את המותר**
+ דבאין ד"א בין גדר לגפנים אסור לזרוע שם. דמדהמקום צר ה"ל כגת ונקע פ"ה מ"ג. [כ"כ הר"ב ולשיטתיה אזיל דס"ל דריב"נ לא ס"ל חומרא בעריס טפי מבשאר שורה של גפנים. מיהו לדברינו לעיל דריב"נ נמי מודה בחומרא בעריס. י"ל פשוט דכשמקורבין תוך ד"א לכותל אז מחשבו לעריס דהו"ל ככם דצריך להרחיק ממנו הזרע ד"א]:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 6:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:7:1)
+
+
+**ובמה היא עבודת הגפן ששה טפחים לכל רוח**
+ לאו דברי ריב"נ היא. דא"כ הרי קיי"ל כרע"ק מחבירו. אלא ד"ה היא. ולהכי הכי קיי"ל:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 6:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:8:1)
+
+
+**עריס שהוא יוצא מן המדרגה**
+ מדריגה הוא תל גבוה שגפנים נטועים עליו ומונחים על עריס של קנים שבולט מראש התל ומסכך ע"ג שדה שלמטה. ונ"ל דה"ה בהיו הגפנים עומדים בארץ במישור וראשן מונח על עריס. אם יכול ללקט הענבים כשעומד בארץ צריך להרחיק מקצה העריס ד"א. רק נקט שעומדין במדריגה משום סיפא שאינו יכול ללוקטן כשעומד בארץ. וזה שייך רק בעומדים במדריגה דרק בכה"ג נוכל לומר שגובה התל מצטרף לההרחק:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 6:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:9:1)
+
+
+**רבי אליעזר בן יעקב אומר אם עומד בארץ ובוצר את כולו הרי זה אוסר ארבע אמות בשדה**
+ דבכה"ג רואין כאילו העריס הסוכך. נטוע למטה ומרחיק מכנגדו ד"א. מיהו בדיעבד אינו אוסר רק ו"ט. כך כ' הר"ב אבל לרמב"ם אסור בדיעבד:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 6:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:10:1)
+
+
+**ואם לאו אינו אוסר אלא כנגדו**
+ למטה. אבל חוצה לה מותר אפילו תוך ד"א מעיקר הגפנים. דגובה התל מצטרף לההרחק:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 6:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:11:1)
+
+
+**רבי אליעזר אומר אף הנוטע אחת**
+ שורה א' גפנים:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 6:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:12:1)
+
+
+**אם גבוה**
+ המדריגה:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 6:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:13:1)
+
+
+**מן הארץ עשרה טפחים אינה מצטרפת עמה ואם לאו הרי זו מצטרפת עמה**
+ וצריך ד"א ככרם. ואילה"ק הרי בכה"ג אפילו נדון ב' השורות כאילו עומד על קרקע שוה. הרי אין מרוחקים זה מזה רק י"ט והרי כל שאין בין גפן לגפן ד"א לא מיחשבה השורה ככרם [כפ"ה מ"ב]. י"ל ה"ק דהי"ט של גובה הגדר מצטרפין להד' אמות שצריך להמרחק שבין ב' השורות:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 6:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:14:1)
+
+
+**המדלה את הגפן על מקצת אפיפירות**
+ קנים ארוגים שתי וערב קודם שהשכיב הגפנים עליהן נקרא אפיפירות ואח"כ נקרא עריס:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 6:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:15:1)
+
+
+**לא יביא זרע אל תחת המותר**
+ אף שאין שם הזמורות:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 6:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:16:1)
+
+
+**ואם הלך החדש**
+ שגדלו השריגים ומלאו האפיפירות:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 6:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:17:1)
+
+
+**אסור**
+ מה שנזרע תחת המותר. אף שלא הוסיף חלק ר' אחר שהלך החדש קנסוהו. והר"ב כתב דדוקא כשהוסיף חלק ר' נאסר. וק' א"כ פשיטא. ותו א"כ תחת עץ מאכל בסיפא נמי:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 6:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:18:1)
+
+
+**וכן המדלה על מקצת אילן סרק**
+ דינו כאפיפירות לאסור תחת המותר:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 6:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:19:1)
+
+
+**המדלה את הגפן על מקצת אילן מאכל מותר להביא זרע אל תחת המותר**
+ דלא בטל לגבי גפן:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 6:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:20:1)
+
+
+**ואם הלך החדש יחזירנו**
+ יחזיר הענפים לצד אחר קודם שיוסיף חלק ר' והזרע מותר. אבל באילן סרק אף שלא הוסיף חלק ר' אסור ואינו מועיל שיחזיר:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 6:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:21:1)
+
+
+**והעלהו משם לבית המגנייה והראהו גפן שהוא מודלה על מקצת הקורה וסדן של שקמה**
+ שתאנים מדבריות גדלין בו. ולא חשיב כאילן מאכל. וסדן של שקמה היינו קודם שנכרת ממחובר. אבל אחר שנכרת ממחובר נקרא קורה. וכאן מיירי שהיו כמה קורות כרותות מונחות על הסדן שהוא מחובר עדיין. והגפן מודלה על מקצת הסדן ועל מקצת א' מהקורות [כך פי' רבא"ו]:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 6:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:22:1)
+
+
+**ובו קורות הרבה**
+ שנגעו באלה. אבל אין גפן מודלה עליהן:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 6:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:23:1)
+
+
+**אמר לו תחת הקורה זו אסור**
+ אף שהגפן מודלה רק על מקצתה. אפ"ה גם תחת המותר אסור:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 6:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:24:1)
+
+
+**והשאר מותר**
+ ר"ל תחת הקורות שאין הגפן מודלה עליהן מותר אף שנגעו כולן אהדדי דעכ"פ כל ענף הו"ל כאילן בפ"ע:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 6:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:25:1)
+
+
+**רבי מאיר אומר הכל אילן סרק חוץ מן הזית והתאנה**
+ דחשובים ולא בטלי:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 6:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:26:1)
+
+
+**פסקי עריס**
+ מפרש ואזיל:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 6:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:27:1)
+
+
+**שמנה אמות ועוד**
+ ר"ל ועוד מעט. והוא טפח של ד' גודלים:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 6:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:28:1)
+
+
+**וכל מדות שאמרו חכמים**
+ באמות. אבל במדות אשכחינן ועוד. בפ"ז דמנחות מ"ב ופ"ד דתרומות מ"ז וכירושלמי הכא [וצ"ע לפע"ד תוס' פסחים דף מ"ח ב' דמדלא מקשי ירושלמי נמי מהא ש"מ דל"ג התם ועוד]:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 6:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:29:1)
+
+
+**בכרם**
+ ל"ג ליה לפי ירושלמי הנ"ל:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 6:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:30:1)
+
+
+**עריס שחרב מאמצעו ונשתיירו בו חמש גפנים מכאן וה' גפנים מכאן**
+ שהיה תחילה שורה של י"א גפנים. וניטל הגפן האמצעי. ונעשו ב' עריסין דאין עריס פחות מה' גפנים:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 6:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:31:1)
+
+
+**אם יש שם**
+ בין ב' העריסין:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 6:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:32:1)
+
+
+**ח' אמות לא יביא זרע לשם**
+ כלעיל פ"ד מ"ח:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 6:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:33:1)
+
+
+**נותנין לו כדי עבודתו**
+ לר"י בן נורי במ"א. סגי להרחיק ו"ט. ולת"ק שם רשאי לזרוע רק הועוד. דאף דלדידי' עריס ככרם. לאו לגמרי ככרם הוה. דקרחת הכרם צריך טז"א. ופסקי עריס סגי בח"א. וכמו כן הזורע ד"א בכרם מקדש. ובמותר פסקי עריס מו' טפחים ואילך לא מקדש:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 6:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:34:1)
+
+
+**עריס שהוא יוצא מן הכותל מתוך הקרן וכלה**
+ ר"ל ב' כתלים סמוכין זל"ז כמין גאם. וה' גפנים נטועים בזוית כזה * ור"ש פי' שהכותל ישר. וג' גפנים עומדים בקצה זה של כותל וב' בקצה השני. מיהו לשון "וכלה". משמע טפי כרמב"ם. דהיינו שבזוית מתאחדים וכלים ב' השורות. ואפשר עוד דמלת וכלה לא קאי אקצה כל שורה שכנגד הזוית. אלא אב' קצוות האחרות. שכל א' מהן כלה באמצע הכותל. וקמ"ל כרמב"ם [עי' סי' ל"ו] שאעפ"כ מותר לזרוע רווח הנשאר סמוך לכותל דהיינו בין ב' הכתלים:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 6:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:35:1)
+
+
+**נותנין לו עבודתו**
+ ו"ט:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 6:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:36:1)
+
+
+**וזורע את המותר**
+ לרמב"ם אפי' בין ב' הכתלים. ולהר"ש אפילו אין אורך הכותל המפסיק בין הגפנים ד"א:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 6:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:37:1)
+
+
+**ר' יוסי אומר אם אין שם ארבע אמות לא יביא זרע לשם**
+ לטעמיה פ"ה מ"ד דאף שנדונם כגפן יחידית הכותל מצרפן להחשב ככרם. כמו דהתם הגומא מצרפן עם הירק:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 6:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:38:1)
+
+
+**הקנים היוצאים מן העריס וחס עליהם לפסקן**
+ ולא כדי שיהלך עליהן החדש:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 6:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:39:1)
+
+
+**כנגדן**
+ מתחת:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 6:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:40:1)
+
+
+**מותר**
+ דלא דמי לאפיפירות. דהתם עשאן שיהלך עליהן החדש. ואפ"ה קמ"ל הכא. דאף שאין העריס גדל מהקרקע כאילן תאנה וסדן שקמ' [במ"ד] אפ"ה בעשאו שיהלך עליו החדש אסור לכתחילה:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 6:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:41:1)
+
+
+**הפרח היוצא מן העריס**
+ שגדל הגפן ופרח מהלאה לעריס:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 6:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:42:1)
+
+
+**רואין אותו כאילו מטוטלת**
+ זענקבלייא של הבונים שמורידים בחבל לראות אם החומה ישרה:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 6:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:43:1)
+
+
+**אסור**
+ ואפי' ביצא הפרח חוץ לעבודת הגזע. דתוך ד"א מן הגזע. הרי אפי' אין שם פרח אסור:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 6:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:44:1)
+
+
+**וכן בדלית**
+ גפן יחידית המודלית ע"ג כותל. ופרחה חוץ לעבודתה. אף שפרח רק מיחידי ולא מעריס שהוא ככרם:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 6:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:45:1)
+
+
+**המותח זמורה מאילן לאילן תחתיה אסור**
+ ובהוסיף ר' גם בדיעבד אסור [כפ"ז מ"ז]:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 6:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:46:1)
+
+
+**ספקה בחבל**
+ שלא היה הזמורה מגיע לאילן וקשר זמורה בחבל:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 6:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:47:1)
+
+
+**או בגמי**
+ באסט:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 6:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/6:48:1)
+
+
+**עשאה כדי שיהלך עליו החדש אסור**
+ דהו"ל כאפיפירות [לעיל מ"ג]:
+
+
+
+## Chapter 7
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 7:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:1:1)
+
+
+**המבריך את הגפן בארץ**
+ השכיב ראש ענף הגפן בארץ ועברה הענף תחת הארץ חוץ לו"ט מהגזע. דתוך ו' טפחים הרי נאסר מה שנזרע ע"ג. מהגפן:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 7:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:2:1)
+
+
+**אם אין עפר על גבה**
+ ע"ג הענף:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 7:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:3:1)
+
+
+**שלשה טפחים לא יביא זרע עליה**
+ שלא יכנסו שרשי הזרעים בגפן. והו"ל כמרכיבה. אבל מהצד לא משתרשי ומותר לזרוע. מיהו דוקא גפן שעצו רך ושפיר איכא למיחש להרכבה מירק שע"ג. אבל בהבריך ענף של שאר אילן. דאע"ג דאין דין כלאים בירק סמוך לאילן אפ"ה הרי אסור להרכיבו (כפ"א מ"ח) אפ"ה מותר לזרוע ירק ממעל להשרשים. דמדעצו קשה לא ינקבוהו שרשי הירק:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 7:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:4:1)
+
+
+**אפילו הבריכה**
+ תחב ראש הגפן כלעיל:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 7:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:5:1)
+
+
+**בדלעת**
+ בהדלעת שמונחת תוך הקרקע והדלעת יבשה. דבלחה בל"ז נאסר גפן מדלעת:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 7:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:6:1)
+
+
+**או בסילון**
+ רעננע של חרס. אפילו הכי אסור לזרוע ע"ג:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 7:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:7:1)
+
+
+**בסלע**
+ קשה. דאם רך שרשי הזרעים מנקבים ויורדים:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 7:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:8:1)
+
+
+**הארכובה שבגפן**
+ גפן שעקמוה וכפפוה לתוך הקרקע. וחוזרת ויוצאת:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 7:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:9:1)
+
+
+**אין מודדין לה**
+ ו' טפחים:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 7:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:10:1)
+
+
+**אלא מן העיקר השני**
+ וה"מ כשלא ניכר איה מקום השורש של גפן וכגון שכפף כל גזע הגפן וטמנו בקרקע. וראש הגזע בצבץ ויצא במקום אחר. אבל בניכר גם הגזע. צריך להרחיק הזרע גם מהגזע ו' טפחים:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 7:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:11:1)
+
+
+**המבריך שלש גפנים ועיקריהם נראים**
+ שהיה ג' גפנים בשורה א'. וכפף שלשתן. וכסה אמצען של הגפנים בעפר. והניח עקריהן מגולה ונראה. ועי"ז ג' הגפנים נראים כב' שורות של ג' ג' גפנים. דדינן ככרם כפ"ד משנה ה':
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 7:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:12:1)
+
+
+**רבי אליעזר בר צדוק אומר אם יש ביניהם**
+ בין גפן לגפן ומכל גפן להזמורה שעלה ממנה:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 7:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:13:1)
+
+
+**מארבע אמות ועד שמונה**
+ לא פחות מד' אמות ולא יותר על ח' אמות:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 7:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:14:1)
+
+
+**הרי אלו מצטרפות**
+ להיות ככרם להרחיק ד"א:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 7:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:15:1)
+
+
+**ואם לאו אינן מצטרפות**
+ וסגי בו"ט:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 7:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:16:1)
+
+
+**גפן שיבשה אסורה**
+ לזרוע תוך ו"ט ואפי' בקיץ דכל הגפנים רטובים וניכר עי"ז שזו יבישה היא אפ"ה אסור מפני מראית עין מדיש גפנים שנשרו עליהן גם בקיץ:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 7:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:17:1)
+
+
+**ואינה מקדשת**
+ בדיעבד מותר הנזרע:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 7:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:18:1)
+
+
+**רבי מאיר אומר אף צמר גפן**
+ אילן שגדל בו בוימוואללע אם זרעו בכרם. ואינו אילן ממש. רק קלח עשב גבוה כאילן:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 7:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:19:1)
+
+
+**אסור ואינו מקדש**
+ דאינו מין ירק כך פי' הרמב"ם. ול"מ היה נראה דה"ק דכמו בגפן שיבשה חיישי' למראה עין ואסור ואינו מקדש. כ"כ אסור לזרוע ירק אצל קלח צמר גפן דמדדמי לגפן חיישי' למראית עין. ואסור ואינו מקדש:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 7:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:20:1)
+
+
+**רבי אלעזר בר צדוק אומר משמו אף על גבי הגפן**
+ בזרע ע"ג גפן המוברכת בקרקע. ואין ע"ג ג"ט:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 7:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:21:1)
+
+
+**מותר חרבן הכרם**
+ קרחת הכרם שצריך טז"א [כפ"ד מ"א]. ולא היה כ"כ. והרחיק ד"א מהגפנים לכל צד. וזרע באמצע:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 7:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:22:1)
+
+
+**מותר מחול הכרם**
+ דצריך יב"א [כפ"ד מ"ב] ולא היה כ"כ. וזרע בריחוק ד"א מהכרם:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 7:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:23:1)
+
+
+**מותר פסקי ערים**
+ דצריך ח"א וטפח [כפ"ו מ"ו] ולא היה כ"כ. וזרע בריחוק ו"ט מכל צד:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 7:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:24:1)
+
+
+**מותר אפיפירות**
+ דאסור לזרוע תחתיו [כפ"ו מ"ג]:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 7:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:25:1)
+
+
+**אבל תחת הגפן**
+ כזמורה שנמשכה חוץ לעבודת הגפן וזרע תחתיו:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 7:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:26:1)
+
+
+**ועבודת הגפן**
+ תוך ו"ט:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 7:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:27:1)
+
+
+**המסכך את גפנו על גבי תבואתו של חבירו הרי זה קדש**
+ כמו בשלו כסי' כ"ה. וה"ה בזורע תחת הגפן וכבסיפא:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 7:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:28:1)
+
+
+**וחייב באחריותו**
+ לשלם לו הזיקו. ואפי' למ"ד דפטור בגרמי. הכא קעביד מעשה:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 7:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:29:1)
+
+
+**רבי יוסי ורבי שמעון אומרים אין אדם מקדש דבר שאינו שלו**
+ ולא דמי לנותן חלב ודם בקדירת חבירו שאני כלאים. דכרמך כתיב. ולא של חבירך. ולתוס' [יבמות דפ"ג ב] כלאים שאני דאסורו תלוי במחשבה. כלעיל פ"ה סי' ל"א:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 7:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:30:1)
+
+
+שהכל הפקר:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 7:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:31:1)
+
+
+**ואמר אין אדם מקדש דבר שאינו שלו**
+ ודוקא הפירות אבל זמורות גופייהו שאינן הפקר נאסרו. וכ"כ בגפן שסככו דרישא. נאסר הגפן. וכירושלמי:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 7:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:32:1)
+
+
+**האנס שזרע את הכרם**
+ שגזל כרם וזרעו:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 7:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:33:1)
+
+
+**ויצא מלפניו**
+ שהוחזר לבעליו:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 7:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:34:1)
+
+
+**קוצרו אפילו במועד**
+ אע"ג דחה"מ אסור כל מלאכה שאינו דבר האבד. והרי האנס א"א שיאסרו. שאינו שלו. ואף שיוסיף ר' אצל בעה"ב. לא יהא נאסר. דהרי לא ניחא לי' כפ"ה סי' ל"א. ולא דמי לכשאחזור אלקטנו פ"ה מ"ו. דהתם מחמת עצלותו ניחא ליה שיתקיים עד שיחזור. משא"כ הכא מחמת איסור מלאכת מועד הוכרח להניחו ואינו נאסר. וכמוצא חמץ בביתו ביו"ט שאינו עובר בב"י [כפסחים ד"ו א] מדלא ניחא ליה בעכובו [כתוס' שם דכ"ט ב]. י"ל דעכ"פ מראית עין איכא דיסברו דניחא ליה:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 7:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:35:1)
+
+
+**עד כמה הוא נותן לפועלים עד שליש**
+ י"א שליש יותר מהראוי ליתן. וי"א שליש שויי כרמו:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 7:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:36:1)
+
+
+**קוצר כדרכו והולך אפילו לאחר המועד**
+ ואע"ג דביני ביני יוסיף ר' אפ"ה כיון דאנוס הוא מותר וכלעיל פ"ה מ"ו וז':
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 7:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:37:1)
+
+
+**מאימתי הוא נקרא אנס**
+ ר"ל אימתי יהיה חשוב כאילו השדה שלו שיאסרו:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 7:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:38:1)
+
+
+**משישקע**
+ שנשכח שם בעליה. אז נאסר מדאורייתא. אבל ביאוש לחוד. אסור רק מד"ס:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 7:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:39:1)
+
+
+**הרוח שעלעלה את הגפנים על גבי תבואה**
+ ר"ל שהרוח כפף הגפנים ע"ג תבואה. כצלע שהיא כפופה בטבע. דתרגום של צלע עלעא. וי"א דר"ל שהרוח סיער קומת הגפנים ע"ג תבואה. דתרגום של רוח סערה. הוא רוח עלעלה:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 7:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:40:1)
+
+
+**יגדור מיד**
+ נ"ל דר"ל יסירם. ויחזקם בגדר. דמדכבר נכפפו ע"י הרוח. לא יועיל הסרה עד שיחזיקם בגדר. ולרמב"ם שפי' שעלעלה ששברה. ר"ל לא שנשתברו לגמרי. דא"כ לא מקדשי. רק ר"ל שנפשחו ועודן תלויין באילן. ומדאין בהן עוד תועלת משנפשחו. ואעפ"כ יאסרו התבואה. קאמר מתני' שיגדד [וגרס בדלי"ת] ר"ל יחתוך הגפנים משרשם:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 7:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:41:1)
+
+
+**אם ארעו אונס מותר**
+ כפ"ה סי' ל"א:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 7:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:42:1)
+
+
+**וכן בירק**
+ שנטה תחת גפן:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 7:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:43:1)
+
+
+**מחזיר ואינו מקדש**
+ אם לא החזירו. ואילה"ק ממסכך גפנו במ"ד דנאסר. התם מיירי כששורש התבואה תחת הגפן. משא"כ הכא מיירי בנטו רק ראשי השבולת. אבל אי"ל דהתם בידים והכא ממילא דעכ"פ כיון דלא החזירו לא גרע מסערו הרוח פ"ה מ"ז דמקדש. כך נראה לפענ"ד:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 7:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:44:1)
+
+
+**מאימתי תבואה מתקדשת**
+ בהוספת ר':
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 7:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:45:1)
+
+
+**משתשריש**
+ כשהושרשה. וי"ג משתשליש. ור"ל דבלקטה קודם שהביאה שליש. לא נאסר. דעדיין אינה תבואת הכרם:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 7:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:46:1)
+
+
+**וענבים משיעשו כפול הלבן**
+ ווייסע באהנע. ובעקר התבואה והירק מקודם. הכל מותר דאין זה וזה נאסרים מדאורייתא עד שיהיה תרתי לריעותא. שהתבואה כבר הושרשה. והגפנים כבר עשו ענבים כפול הלבן. ובנזרעו סמוכים ועמדו יחד עד שיעורן הנ"ל. אז נאסרו כרגע. וא"צ שיוסיף חלק ר' רק בהיה בא' או בשניהן תחלה גידול היתר. אז אין הגידול היתר נאסר רק בשהוסיף גידול איסור חלק ר' דאם לא כן בטל בר"א. אבל מדרבנן בהשריש התבואה סמוך לסמדר. התבואה אסורה והסמדר מותר. ובהיו בהגפן ענבים כפול. והתבואה לא השריש. שניהן מותרים:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 7:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:47:1)
+
+
+**וענבים שבשלו כל צרכן אין מתקדשות**
+ דשוב אינו נקרא מלאת זרע ותבואת הכרם. רק ענבים ודגן מקרו. מיהו לכתחילה אם בישל אחד מהן כל צרכו אסור ליטע או לזרוע בצדו המין השני [רמב"ם פ"ה מכלאיפ הי"ג. ונשמע בי"ד סרצ"ו. וממשנתינו משמע דאפי' בבשלו שניהן כל צרכן. אסור לקיימן לכתחילה. רק דאין מקדשין זל"ז]:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 7:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:48:1)
+
+
+**עציץ נקוב**
+ שניקב כפי שיצא שורש קטן. ותבואה או ירק מושרשים בו:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 7:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:49:1)
+
+
+**מקדש בכרם**
+ בהניחו תוך עבודת הכרם והוסיף העציץ ר':
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 7:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:50:1)
+
+
+**ור"ש אומר זה וזה אוסרין**
+ לכתחילה:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Kilayim 7:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:51:1)
+
+
+**ולא מקדשין**
+ בדיעבד:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Kilayim 7:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:52:1)
+
+
+**בכרם**
+ שנשאו תחת הגפנים:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Kilayim 7:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:53:1)
+
+
+**אם הוסיף במאתים**
+ בשעה שהעבירו הוסיף חלק ר':
+
+
+
+### Seif 54
+
+###### Yachin on Mishnah Kilayim 7:54:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/7:54:1)
+
+
+**אסור**
+ העציץ. אבל הגפנים לא נאסרו מדלא הניחו בארץ. ולרמב"ם [ספ"ה מכלאים] בלא הושיבו בארץ לא נאסר כלל רק אסור להעבירו:
+
+
+
+## Chapter 8
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 8:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:1:1)
+
+
+**כלאי הכרם**
+ ר"ל אפי' גרעין אחד של מין אחר בכרם. אפי' בח"ל: ונ"ל דבח"ל אפי' ב' מינים של ירק או תבואה עם גפן. מותר לקיים. דהרי אפי' לכתחילה מותר לזרען ע"י נכרי קטן [כססרצ"ו] מכ"ש דמותר לקיימן כשאינו יודע איך ומי זרען. וכ"כ גרעין א' של תבואה או ירק בכרם או עם חרצן אפי' במפולת יד אף על גב דאסור בא"י לזרען. אפ"ה כיון דבא"י אינו לוקה רק על ב' גרעיני תבואה או ירק עם חרצן במפולת יד. להכי כל שאין ג' גרעיני כאלו במפולת יד. מותר בעצמו לזרען בח"ל. וכן משמע מהרמב"ם ומש"ע [י"ד ססרצ"ו]:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 8:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:2:1)
+
+
+**אסורין מלזרוע ומלקיים**
+ בראה אותם ונתייאש מלעקרם נאסרו:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 8:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:3:1)
+
+
+**ואסורין בהנאה**
+ אבל אינו לוקה. עד שיזרע חרצן במפולת יד עם ב' מיני תבואה שהן כלאים זב"ז. או עם ב' מיני ירק שהן כלאים זב"ז. או עם קנבוס ולוף. וכ"ש גרעין תבואה וירק וחרצן במפולת יד וזה דוקא בא"י ולוקה ב' משום כלאי זרעים ומשום כלאי כרם:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 8:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:4:1)
+
+
+**כלאי זרעים**
+ כל ב' מיני זרעים שרוצה בקיומן אפי' אינו מאכל אדם:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 8:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:5:1)
+
+
+**אסורים מלזרוע**
+ דוקא בא"י:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 8:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:6:1)
+
+
+**וכל שכן בהנאה**
+ וה"ה במרכיב אילן באילן וכ"ש ירק באילן או אילן בירק מותרים הפירות [י"ד רצ"ה]:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 8:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:7:1)
+
+
+**בלאי בגדים מותרין בכל דבר**
+ ר"ל לארגם ולקיימם:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 8:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:8:1)
+
+
+**ואינן אסורין אלא מללבוש**
+ ה"ה העלאה דרך מלבוש:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 8:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:9:1)
+
+
+**כלאי בהמה**
+ בהמה הנולד מב' מינים:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 8:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:10:1)
+
+
+**מותרים לגדל**
+ לגדלם בביתו:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 8:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:11:1)
+
+
+**ולקיים**
+ למלאכתו:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 8:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:12:1)
+
+
+**ואינם אסורים אלא מלהרביע**
+ אבל מותר להכניס לדיר א' זכר ונקיבה מב' מינים וא"צ להפרישם כשירבעו זע"ז:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 8:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:13:1)
+
+
+**כלאי בהמה**
+ ר"ל שא' אביו סוס ואמו חמור. וא' איפכא. וניכר ע"י אזנים וזנב וקול. באין דומין זה לזה באלו ג'. וכ"ש סוס עם חמור:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 8:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:14:1)
+
+
+**אסורים**
+ להרבעה או למלאכה יחד:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 8:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:15:1)
+
+
+**זה בזה**
+ ולוקה:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 8:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:16:1)
+
+
+**וחיה עם חיה**
+ ה"ה עוף:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 8:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:17:1)
+
+
+**וטהורה עם טהורה**
+ מיהו כל ששניהם טהורין או טמאים הו"ל לרמב"ם מד"ס. וחלק עליו רא"ש:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 8:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:18:1)
+
+
+**וטהורה עם טמאה**
+ ר"ל שאפי' שהטהורה אסורה בהקרון והטמאה טפילה במשיכת המשא או שהוא איפכא. וכן צריך לפרש כל הנך עם שבמשנתינו:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 8:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:19:1)
+
+
+**אסורין לחרוש ולמשוך**
+ משא ועגלה:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 8:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:20:1)
+
+
+**ולהנהיג**
+ מלקשרם יחד ולהנהיגם כשקשורים יחד אפי' בלי משא:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 8:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:21:1)
+
+
+**המנהיג סופג את הארבעי'**
+ אפילו אינו יושב בקרון:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 8:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:22:1)
+
+
+**והיושב בקרון סופג את הארבעים**
+ דישיבתו גורמת שתלך:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 8:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:23:1)
+
+
+**רבי מאיר פוטר**
+ להיושב דלאו מידי עביד. והלכה כחכמים:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 8:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:24:1)
+
+
+**והשלישית שהיא קשורה לרצועות**
+ בב' סוסים קשורים בקרון. וקשר חמור ברצועות הסוסים ולא בקרון:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 8:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:25:1)
+
+
+**אסורה**
+ אילה"ק דכבר תנא לה רישא אחד המנהיג נראה לי דקמשמע לן דאחת מושכת ואחת מונהגה מצטרף למלקות. ומשום הכי נקט נמי שלישית ולא שנייה דקמשמע לן דאפי' עם אותו שקשר ברצועה ולא בקרון. הי' השלישית. דאז אינו קשור נגד המשא כלל. אפילו הכי מצטרף ולוקה. ואע"ג דבמשנה לא קאמר רק אסור ע"כ אסור ולוקה קאמר. דארישא קאי והאי גרע מאילו שניהן קשורים יחד בחבל ומנהיגם דלוקה [כרמב"ם פ"ט מכלאים ה"ז וכן מוכח נמי מסוף משנה ה' ודו"ק]:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 8:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:26:1)
+
+
+**אין קושרין את הסוס לא לצדדי הקרון**
+ שקשורים בו בקר. מפני שהסוס דוחף לפעמים העגלה:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 8:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:27:1)
+
+
+**ולא את הלובדקים**
+ חמור לוד הוא עריץ וחזק ודוחף גם הוא לעגלה. וגמלים לרבותא נקט. אע"ג דגמלים חזקים טפי מלובדקים אפ"ה חיישינן שיסייע וכ"ש לסוס ובקר:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 8:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:28:1)
+
+
+**רבי יהודה אומר כל הנולדים מן הסוס אע"פ שאביהן חמור מותרין זע"ז**
+ ולא אמרי' דאתי צד סוס ומשתמש בצד חמור. דאין חוששין לזרע אב. דאף דלמ"ד חוששי' אף לזרע אב. אפ"ה כל פרידות שאבותיהן שוות. וגם אמותיהן שוות מותרות זב"ז מדיש ב' צדדים שווין בכ"א. ועכ"פ בא' אביו ואמו סוס. וא' אביו חמור ואמו סוס אסור. מדאין בכ"א ב' צדדים. והלכה כר"י:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 8:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:29:1)
+
+
+**הפרוטיות**
+ הן פרדות בעודן בילדותן. דג' סימנים יש בפרדות שאמן סוס. אזניו קצרות. וגם זנבו קצר. וקולו דק. וכשאמו חמור כולן להיפך. אולם בעודן בילדותן א"א לעמוד על סימניה אם אמה סוס או חמור:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 8:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:30:1)
+
+
+**אסורות**
+ זה עם זה:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 8:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:31:1)
+
+
+**והרמך**
+ הן מין סוסים קטנים קלי מרוץ. וקמ"ל דאף שדומין לחמור אפ"ה מותרים עם סוסים אחרים ולא חיישינן לאחלופי:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 8:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:32:1)
+
+
+**ואדני השדה**
+ בר נש דטור. נ"ל דר"ל וואלדמענש הנקרא אוראנגאוטאנג והוא מין קוף גדול בקומת וצורת אדם ממש. רק שזרעותיו ארוכים ומגיעין עד ברכיו ומלמדין אותו לחטוב עצים ולשאוב מים וגם ללבוש בגדים כבן אדם ממש. ולהסב על השולחן ולאכול בכף ובסכין ובמזלג ובזמנינו אינו מצוי רק ביערות גדולות שבאמצעי' אפריקא. אולם כפי הנראה היה מצוי גם בסביבות א"י בהרי לבנון ששם גם בזמנינו יש שם יערות גדולות מארזי לבנון המפורסמים להכי נקרא בר נש דטור. מיהו ת"ק ס"ל דאע"ג דדומה לאדם בפרצופו ואבריו. אפ"ה כשמת דינו רק כשאר נבילות. ואמ"ט באהל. והא דנקט' הכא היינו מדאיירי הכא בכולה פרקן מב' מינים שדומין זל"ז לענין כלאים נקט נמי הא נ"מ לענין טומאה:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 8:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:33:1)
+
+
+**חיה**
+ ואינו מטמא באוהל:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 8:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:34:1)
+
+
+**הקופד**
+ שטאכעלשוויין:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 8:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:35:1)
+
+
+**וחולדת הסניים**
+ אילטיז שגדילה בסנה. ולי נראה שהוא אייכהערנכען שדומה לעכבר גדול:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 8:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:36:1)
+
+
+**רבי יוסי אומר בית שמאי אומרים מטמא כזית במשא וכעדשה במגע**
+ מספקא ליה אם מין חי' הוא. ומטמאה במשא בכזית או שרץ הוא ויהיה נכלל בשם חולד שאמרה תורה ומטמא רק במגע אבל אפי' בכעדשה:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 8:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:37:1)
+
+
+**שור בר**
+ ווילדער אקס:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 8:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:38:1)
+
+
+**ורבי יוסי אומר מין חיה**
+ וחלבו מותר. וטעון כסוי דם. והו"ל כלאים עם שור בייתי:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 8:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:39:1)
+
+
+**כלב מין חיה**
+ נ"מ למוכר כל חיה שברשותו. והלכתא כת"ק:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 8:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:40:1)
+
+
+**ערוד**
+ ווילדער עזעל:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 8:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:41:1)
+
+
+**מין חיה**
+ לפיכך אסור עם חמור בייתי. דאע"ג דממין א' הן ורק מב' סוגין. אפ"ה מדזה בהמה וזה חיה אסור כלעיל משנה ב':
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 8:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:42:1)
+
+
+**הפיל**
+ עלעפאנט:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 8:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:43:1)
+
+
+**והקוף**
+ אפפע:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 8:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:44:1)
+
+
+**מין חיה**
+ ול"מ היה נ"ל דכל המינים דנקט הכא במשנה וקאמר גבייהו אי שהן מין חי' או בהמה. היינו מדיש בהן בייתות ומדבריות והמדבריות ודאי חיה הן. ופליגי בהבייתות אם הן מין בהמה והו"ל כלאים עם המדבריות:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 8:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/8:45:1)
+
+
+**ולחרוש ולהנהיג**
+ למשוך היינו שהאדם הולך לפני הבהמה ומושכה אחריו במתג. ולחרוש היינו שהולך בצד הבהמה ומדריכה במרדע. ומנהיג היינו שהולך אחרי הבהמה. וקמ"ל דבכל ענין מותר [תה"ד]. והיינו מדכתיב לא תחרוש בשור וחמור לאפוקי עם אחד מהן:
+
+
+
+## Chapter 9
+
+
+### Seif 1
+
+###### Yachin on Mishnah Kilayim 9:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:1:1)
+
+
+**אין אסור משום כלאים אלא צמר**
+ הוא צמר רחלים ואילים לבד:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Kilayim 9:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:2:1)
+
+
+**ופשתים**
+ הוא הצומח מארץ מכל גרעין בד א':
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Kilayim 9:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:3:1)
+
+
+**אין הכהנים לובשין לשמש בבית המקדש אלא צמר ופשתים**
+ יש מבגדיהן שהוא צמר לבד. ויש פשתן לבד. ויש שניהן יחד:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Kilayim 9:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:4:1)
+
+
+**צמר גמלים וצמר רחלים שטרפן**
+ שערבן דבלא ערבן אפי' כל הבגד מצמר גמלים וחוט צמר מצד א' וחוט פשתן מצד א'. אסור ללובשו:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Kilayim 9:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:5:1)
+
+
+**אם רוב מן הגמלים מותר**
+ לערבן בפשתן. דנתבטל צמר רחלים ברוב. דהרי יבש ביבש היכא דליכא חשש שכשיבשלם יתן טעם כמין במינו. אפי' מד"ס סגי ברוב. א"כ הכא דלא שייך בישול וטעם. נמי סגי ברוב. מיהו צמר בפשתן. מדתערובתן עושה האיסור. לא מבטלי זל"ז [כי"ד רצ"ט]. ולא דמי לבו"ח דמבטלי זל"ז. דהתם ע"י טעם לבד נאסר ומדנתבטל ליכא טעם משא"כ כלאים ממשתן נאסר ולא שייך ביטול כ"כ ע"ר רבינו הגאון אאמ"ו זצוק"ל [וכ"כ תוס' ע"ז דס"ה ב ד"ה בגד וכ"כ פסקי תוס' סוף תמורה]:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Kilayim 9:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:6:1)
+
+
+**וכן הפשתן והקנבוס**
+ האנף פלאכס בל"א:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Kilayim 9:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:7:1)
+
+
+**שטרפן זה בזה**
+ אזלינן בתר רובא:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Kilayim 9:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:8:1)
+
+
+**השיריים**
+ משי שדומה לפשתן:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Kilayim 9:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:9:1)
+
+
+**והכלך**
+ משי שדומה לצמר:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Kilayim 9:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:10:1)
+
+
+**אין בהם משום כלאים**
+ עם צמו"פ:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Kilayim 9:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:11:1)
+
+
+**אבל אסורים מפני מראית העין**
+ היינו שיריים עם צמר וכלך עם פשתן. או אפשר דגם שיריים עם כלך נמי אסור. אבל שיריים עם פשתן. כלך עם צמר. הרי ליכא למיחש מידי. ורב"א פי' דשיריים הוא מין שדומה לפשתן. וכלך הוא מין דומה לצמר ואסור משום מראית עין לתפרם יחד וכן משמע מהרמב"ם [רפ"י מכלאים] ולדידן שמשי מצוי מותרים [י"ד רצ"ח]. ואילה"ק מחלב של נכרי וסתם יינם. דאף דבזה"ז נתבטל הטעם דבשבילו נאסרו. ואפילו הכי אסורים גם השתא. מדנאסר במניין. נ"ל דכיון דבמשי מלתא דל"ש למטעי בה. ל"ג בה רבנן [כתי' רט"ז א"ח של"ט סק"ג] וה"ה כשטעם האיסור ידוע לא הוי כנאסר במניין [רמג"א ס"ט סק"ז]:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Kilayim 9:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:12:1)
+
+
+**הכרים**
+ מאטראטץ שמציע תחתיו:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Kilayim 9:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:13:1)
+
+
+**והבסתות**
+ שמניח תחת מראשותיו:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Kilayim 9:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:14:1)
+
+
+**אין בהם משום כלאים**
+ בארוגים מכלאים מותרים. דלא אסרה תורה רק דרך לבישה. ואף מדרבנן אסור אפילו תחתיו. ה"מ ברכים. והכא מיירי בקשים וגם אין תחתיהם דבר רך [דגם רך מצד ד"א אסור] וגם אין בשרו נוגע בהן. ובכה"ג אפילו לכתחילה מותר. מיהו דוקא באריג קשה. דברכים הו"ל דאורייתא. כשהן על הגוף. ולהכי תחתיו אסורים מדרבנן. ולפיכך כשהן אריג קשה מותר רק תחתיו ולא עליו. וגם צריך שלא יהא בשרו נוגע בהן. ודוקא בשניכר בהן הכלאים דאל"כ אסור כלקמן סי' כ"ה. משא"כ לבדין דאפילו ברכין הו"ל רק מד"ס. בקשין מותר לגמרי ואפי' בשרו נוגע בהן. ואפי' בלבישה שרי [י"ד ש"א]:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Kilayim 9:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:15:1)
+
+
+**אין עראי לכלאים**
+ בלובשו דרך ארעי:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Kilayim 9:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:16:1)
+
+
+**ולא ילבש כלאים אפי' ע"ג עשרה אפי' לגנוב את המכס**
+ ממוכס גזלן. ולטור [י"ד ש"א] לדידן שרי. דקיי"ל כר"ש דבר שאינו מתכוון שרי. וה"ה בלובשו להראות מדתו להקונה כמ"ה דשרי:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Kilayim 9:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:17:1)
+
+
+**מטפחות הידים**
+ לנגבן:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Kilayim 9:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:18:1)
+
+
+**מטפחות הספרים**
+ מענטלכער של ס"ת ומפות שלה [רט"ז סקי"א] וה"ה מפות לפרוס על השולחן שבבה"כ. או על שולחן שאוכל עליו [שם]:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Kilayim 9:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:19:1)
+
+
+**מטפחות הספג**
+ לנגב כל הגוף אחר רחיצה. או לנגב הכלים:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Kilayim 9:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:20:1)
+
+
+**רבי אלעזר אוסר**
+ מדנכרך על היד ומתחמם בה. והכי קיי"ל [י"ד ש"א ס"ט]:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Kilayim 9:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:21:1)
+
+
+**ומטפחות הספרים**
+ בגד רך שמניח ע"ע המתגלח:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Kilayim 9:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:22:1)
+
+
+**אסורות משום כלאים**
+ ודוקא ביש לו בית ראש דהו"ל בגד רך דרך מלבוש. ובאין לו בית ראש מותר. מדאינו מתכוון להנאת הגוף כלל. רק להציל בגדיו מלכלוך [שם רט"ז סק"י]:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Kilayim 9:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:23:1)
+
+
+**תכריכי המת**
+ וא"ת הרי הוי ליה לועג לרש דאסור [כברכות י"ח א'] ואי"ל דזה דוקא במצות ציצית ששקולה כנגד כל המצות. ליתא דהרי גם ללמוד או להתפלל אצלו. כל שלא לצורך זיכוי נשמתו אסור [י"ד שד"ם סט"ז וי"ז]. גם אי"ל דהכא בכלאים גם בחי דומיא דמת שאינו נהנה מהליבוש. כגון מוכרי כסות שלבשו להראות מדתו להקונה שרי [כסי' ט"ז]. א"כ הכא נמי במת שאינו נהנה מהליבוש שרי [ועי' תוס' נדה ס"א ב']. ליתא. דהכא שמלביש המת לכבודו. הרי בחי כה"ג אסור. אלא נ"ל דכל לועג לרש אינו בדבר שאין המת מחוייב דא"כ כ"ש דהו"ל לחוש לכבוד חי בכה"ג שלא לעשות מצוה בפניו כשהוא פטור בהא. וכגון ללבוש תפילין וציצית בפני אשה. והרי כבוד חי עדיף מכבוד מת. דהרי מעבירין מת מפני הכלה [כתובות י"ז א']. אע"כ דרק בשאין החי או המת יכול לעשות המעשה שעושה החי איכא לועג לרש. ומה"ט גם מעשה חול שאינו לצורך המת. כגון לאכול או לשתות בפניו אסור [י"ד שד"ם סקט"ו]. א"כ במלבישו כלאים דליכא ה"ט. וגם עוד אין הוכחא מזה שהחי אסור בו. שרי. וכן בכל ל"ת. משא"כ עשה אסור:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Kilayim 9:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:24:1)
+
+
+**ומרדעת של חמור**
+ זאטטעל. והוא קשה:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Kilayim 9:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:25:1)
+
+
+**אין בהם משום כלאים**
+ מותר לישב עליהן כשאין בשרו נוגע בהן [כלעיל סי' י"ד]. ואין צריך תנא לפרש כן מדאין רגיל לישב ערום על החמור. משא"כ בכרים הנ"ל שישן עליהם צריך להתנות כן. ודוקא בניכר הכלאים בהן. דאל"כ גם לחמור לחוד אסור. שמא יקח ממנו טלאי לבגד [שם ס"ח]:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Kilayim 9:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:26:1)
+
+
+**לא יתן המרדעת על כתיפו אפי' להוציא עליה זבל**
+ דלא שרינן בקשין רק בהצעה. דהו"ל תרי דרבנן. ולא בהעלאה דאסור ברכים מדאורייתא:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Kilayim 9:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:27:1)
+
+
+**מוכרי כסות מוכרין כדרכן**
+ ולובש להראות מדתו להקונה:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Kilayim 9:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:28:1)
+
+
+**מפני הגשמים**
+ ואף דגם דבר שאינו מתכוון אם הוא פסיק רישא אסור [שבת ק"ג א'] זהו במלאכה ולא בהנאה [כר"ן חולין דרצ"א א'] מיהו כל שלבשו דרך מלבוש אפי' אינו להתחמם רק לשאר הנאת הגוף אסור כלעיל סי' כ"ב [ע"ז שם סק"ח]: ומה"ט במוכס [לעיל מ"ב] אסור שיש לו הנאה מהלבישה בשעה שלבשו שיחשבו המוכס שהוא בגד שעל גופו. שלא יתן מכס בעדו. משא"כ הכא אין לו הנאה מהלבישה עצמה בשעת ליבושו:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Kilayim 9:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:29:1)
+
+
+**מפשילין במקל**
+ מחמירין ע"ע להתרחק מכלאים ונותנין הכלאים במקל שבכתף רחוק מהגוף:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Kilayim 9:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:30:1)
+
+
+**תופרי כסות תופרין כדרכן**
+ אף שמונח על ברכיהם:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Kilayim 9:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:31:1)
+
+
+**מפני החמה**
+ מכאן מוכח כרבי אבינא בירושלמי דאסור ליקח ביצה או קדרה רותחת במפה כלאים אפילו לא דרך מלבוש. דמ"ש חמימות חמה מחמימות אש:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Kilayim 9:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:32:1)
+
+
+**תופרים בארץ**
+ שמניחים הכלאים על הארץ ותופרים. והיינו כשיושב החייט על הארץ ותופר. וה"ה במניחו על השולחן ותופר. ולא דמי למטפחות לעיל דקיימא לן דאסור מדיש שם משמוש ידים מכלאים. התם שוהין ידיו במקום אחד בהכלאים. אבל הכא בכל תחיבה ותחיבה ידיו זזין משם ולהלן ואין שוהין במקום א':
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Kilayim 9:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:33:1)
+
+
+**הברסין והברדסין**
+ שניהן מצמר לכסות בהן המטה. אלא שאלו דקים ואלו עבים:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Kilayim 9:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:34:1)
+
+
+**והדלמטיקיון**
+ ביינקליידער של צמר:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Kilayim 9:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:35:1)
+
+
+**ומנעלות הפינון**
+ מנעלים מפסולת הצמר:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Kilayim 9:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:36:1)
+
+
+**לא ילבש בהן עד שיבדוק**
+ שמא פשתן מעורב בהן. וה"ה כל בגדים שקונה מעובד כוכבים. וה"ה בחייט עובד כוכבים. מיהו בנתן להחייט חוטי קנבוס. לא חיישינן לאחלופי'. דאומן לא מרע אומנתיה. מדאפשר לעמוד על הדבר. דפשתן כבה מהר. משא"כ חוט קנבוס הולך ושורף. ועוד דחוט קנבוס כשנתנתק. שערותיו ארוכין משל פשתן [י"ד ססי' ש"ב] מיהו באינו נותן לו קנבוס אסור. דלא מרע אומנתו כשימצא אח"כ שהוא פשתן. דמצ"ל הייתי סבור שהוא קנבוס [ט"ז שם]:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Kilayim 9:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:37:1)
+
+
+**מפני שחזקתן בקנבוס**
+ דהפשתן שם ביוקר יותר מקנבוס והכי קיי"ל [שם ס"ב]:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Kilayim 9:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:38:1)
+
+
+**ומנעל של זרד**
+ פאנטאפפעל. שמניח על זאהלע שלו בגד צמר שיהא נוח לדרוס עלי':
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Kilayim 9:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:39:1)
+
+
+**אין בו משום כלאים**
+ דעור שתחת הרגל קשה ואינו נהנה כשאר עור הגוף. והכי קיי"ל [שם ש"א סי"ג]:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Kilayim 9:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:40:1)
+
+
+**אין אסור משום כלאים**
+ מדאורייתא:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Kilayim 9:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:41:1)
+
+
+**דבר שהוא שוע**
+ סרוק במסרק. ולא נקטיה ברישא. מדאין עושין אפילו לבדין עד שיסרקו הפשתן. ורק בסיפא נקטיה. כדי לפרש הנוטריקן דקרא:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Kilayim 9:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:42:1)
+
+
+**טווי ונוז**
+ רבו הפירושים והדעות במשנה זו. לרש"י [נדה ד"ס א'] אינו כלאים דאורייתא עד שיהא הצו"פ מעורב. וסרק וטוה וארג. הכל ביחד. ולדידי' נוז ר"ל ארוג. [ובויקרא יט יט] כ' רש"י נוז שזור. ולר"ת שם אפילו סרק וטוה ושזר [ר"ל ב' חוטין ממין א' צווערנען בל"א] כ"א לבדו. ואח"כ חברם יחד ע"י אריגה או קשירה או תפירה. הוה דאורייתא. ולדידי' נוז היינו שזור. ויחדיו דקרא ר"ל החיבור שע"י אריגה קשירה תפירה שאח"כ. ומסתבר כר"ת מדאיצטרך רחמנא להתיר תכלת בציצית. שהוא צמר. בבגד של פשתן. ולרמב"ם אפילו לבדין שאין בהם רק שוע לחוד הוה דאורייתא כשמעורב שם פשתן. וגם ברמב"ם יש גרסות הפוכות. והר"ב בשם רבותיו הביא פי' דסרק וטוה צריך להיות כ"א לבדו. ונוז היינו שארגן אח"כ יחד. ויחדיו דקרא אצטריך לקשירה ותפירה דנמי אסור. והיינו דלא כר"ת הנ"ל דס"ל עכ"פ דגם בשוע וטוה יחד אסור מדאורייתא. ומה שהקשה רתוי"ט לר"ב א"כ נוז לארוג ל"ל. מיחדיו נפקא. נ"ל דאצטריך נמי למסמך נוז ליחדיו. דרק האריג צריך שיהיה מב' המינים יחדיו. משא"כ השוע והטוה וכנ"ל ולישנא דמתניתין משמע כר"ב מדפתח בטוי ואריג. וסיים גם בשוע אע"כ דברישא נקט טוה דעד הטווייה צריך שיהיה כ"א לבדו. ואריג נקט. דאריג צריך שיהיה מב' המינין יחד. ונקט אריג וה"ה שאר חבורים ואמנם סיפא מפרש המקרא. כל מה שצריך אצל שעטנז. שיהיה שוע טוה ונוז כך נ"ל. ואנן קיי"ל [סי' ש'] כיון שנתחברו צמו"פ יחד בין ע"י טווייה או אריגה. או גדלם או תפרם יחד. ואפילו בנתפרו יחד ע"י משי וקנבוס הו"ל שעטנז דאורייתא. מיהו בנתחברו יחד ע"י שוע לבד. הו"ל לבדין וס"ל לרוב פוסקים דלאו דאורייתא [ש"ך רס"י ש']. ומותר למלאות צמר בכר פשתן [שם ס"ג] וכן מותר לכרוך חוט פשתן סביב בגד צמר או אפכא. ולקשור ראשי החוט יחד מדאפשר להוציא הבגד בלא התרת הקשר [שם]:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Kilayim 9:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:43:1)
+
+
+**רשב"א אומר נלוז ומליז**
+ ר"ל עקום הוא ומעקם הוא וכו'. ור"ל ר"ש דורש ג"כ נוטריקן במלת שעטנז. שעט [ולובש] נוז ועקום. שחוטא בלי שום הנאה. ועל ידי זה חטאו גדול שמעקם רחמי הקב"ה מעליו ח"ו:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Kilayim 9:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:44:1)
+
+
+**לבדים**
+ פליש:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Kilayim 9:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:45:1)
+
+
+**אסורים**
+ מדברי סופרים:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Kilayim 9:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:46:1)
+
+
+**פיו של צמר בשל פשתן**
+ ר"ל שפה של צמר בבגד של פשתן. אע"ג שאינן ארוגים או מחוברים. רק מדובקים יחד ע"י דבק כדומה. ובירושלמי גרסי' פיף של צמר. ול"מ הי' נ"ל פי' דמתניתין דר"ל בגד פשתן שעשה נקבים סביב כמו שעושין לכיסין. ומכניס בהנקבים חבל של צמר. כדי שיכול למתחו ולסגרו סביב גופו. והרי אח"כ קושר ב' ראשי החבל יחד. לפיכך לא גרעי נקבים ההם מב' תחיבות מחט דבקשר ראשי החוט יחד לכ"ע אסור כלקמן סי' ס' [ועי' י"ד סי' ש' ס"ד]:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Kilayim 9:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:47:1)
+
+
+**מפני שהם חוזרין כאריג**
+ ר"ל דומים כארוגים יחד:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Kilayim 9:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:48:1)
+
+
+**רבי יוסי אומר משיחות**
+ חבלים:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Kilayim 9:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:49:1)
+
+
+**של ארגמן אסורות**
+ לחגור בהם בחוזק על חלוק פשתן:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Kilayim 9:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:50:1)
+
+
+**מפני שהוא מולל עד שלא קושר**
+ ר"ל קודם שקושרו במתניו. רגיל לתפור החבל בחלוק בתפירת ארעי [כמו קורע מתוך המלל] שלא ינתק החבל מהחלוק:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Kilayim 9:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:51:1)
+
+
+**לא יקשור סרט**
+ חגור:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Kilayim 9:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:52:1)
+
+
+**אע"פ שהרצועה**
+ של עור:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Kilayim 9:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:53:1)
+
+
+**באמצע**
+ מדפוגשי' ב' הראשים יחד כשיקשרם לפניו. מיהו בא"א שיגעו יחדיו בקשר. מותר. ומה"ט מותר לתפור עורות התפורים בפשתן תחת בגד צמר [שם סי' ש' ס"ה]:
+
+
+
+### Seif 54
+
+###### Yachin on Mishnah Kilayim 9:54:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:54:1)
+
+
+**אותות הגרדין**
+ אורגי' שרושמין בתפירת חוט בצמר שם הבעלים בבגד פשתן:
+
+
+
+### Seif 55
+
+###### Yachin on Mishnah Kilayim 9:55:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:55:1)
+
+
+**התוכף תכיפה אחת**
+ תחיבה א' במחט עם חוט:
+
+
+
+### Seif 56
+
+###### Yachin on Mishnah Kilayim 9:56:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:56:1)
+
+
+**אינה חבור**
+ לטומאה ולהזי':
+
+
+
+### Seif 57
+
+###### Yachin on Mishnah Kilayim 9:57:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:57:1)
+
+
+**ואין בה משום כלאים**
+ בא' צמר וא' פשתן:
+
+
+
+### Seif 58
+
+###### Yachin on Mishnah Kilayim 9:58:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:58:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:58:1)
+
+
+**והשומטה בשבת פטור**
+ אפי' ע"מ לתפור. והא דלא נקט והעושה אותה בשבת פטור. רבותא קמ"ל דלא מבעיא בעושה בשבת דפטור דהרי לא עשה מלאכה שלימה בת קיום. אלא אפי' השומטה. שהבטול היה ביטול שלם. דהרי נתפרדו החלקים זמ"ז לגמרי. אפ"ה פטור. א"נ עושה אותה פטור. כבר נשמע מרישא דקאמר אינה חיבור:
+
+
+
+### Seif 59
+
+###### Yachin on Mishnah Kilayim 9:59:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:59:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:59:1)
+
+
+**עשה שני ראשיה לצד אחד**
+ שהעביר המחט פ"א וחזר ותחבו. ונמצאו ב' ראשי החוט לצ"א:
+
+
+
+### Seif 60
+
+###### Yachin on Mishnah Kilayim 9:60:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:60:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:60:1)
+
+
+**ויש בה משום כלאים**
+ אפי' אין ב' הראשים קשורים יחד ובקשר ב' הראשים יחד אפי' בתחב פ"א אסור. וי"א אפי' ב' תכיפות צריך שיקשור. אבל בתכיפה א' אפי' קשר ב' ראשי החוט מותר. ואילה"ק א"כ למה הצריכה תורה להתיר כלאים בציצית. שג"כ אינו רק תכיפה א' דהתם מדהן חוטין הרבה לא במהרה ינתק [ט"ז שם סק"ד] ולפענד"נ דבל"ז ל"ק דהא דהתירה תורה כלאים בציצית. לא משום הבגד רק משום החוטין. דהתכלת עמרא ושאר החוטין פשתן. וקשרן יחד בב' קשרים דוודאי הוו חיבור והארכנו בזה בס"ד בקונטרס בתי כלאים שלנו:
+
+
+
+### Seif 61
+
+###### Yachin on Mishnah Kilayim 9:61:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:61:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:61:1)
+
+
+**והשומטה בשבת חייב**
+ מיהו דוקא בקשר הראשים. דמלאכה חשובה בעי' [ט"ז שם]:
+
+
+
+### Seif 62
+
+###### Yachin on Mishnah Kilayim 9:62:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:62:1)
+
+
+**רבי יהודה אומר עד שישלש**
+ שיכניס ויוציא המחט עם החוט ג"פ:
+
+
+
+### Seif 63
+
+###### Yachin on Mishnah Kilayim 9:63:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:63:1)
+
+
+**השק והקופה**
+ סל של נצרים:
+
+
+
+### Seif 64
+
+###### Yachin on Mishnah Kilayim 9:64:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:64:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kilayim/r/9:64:1)
+
+
+**מצטרפין לכלאים**
+ דאם חתיכת בגד צמר מחובר לשק. ובגד פשתן לקופה. ותפרן יחד בב' תפירות. ל"א דכ"א בטל לגבי כלי. וה"ה שאר כלים ואפילו בנ"א שתפורים במלבושיהם יחד אסור [כססי' ש']:
+
+
+
+---
+
 # Yachin on Mishnah Sheviit
 
 יכין שביעית
@@ -4081,8 +10435,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 569, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sheviit/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sheviit/r/7:2:1)
 
 
-****
- או או:
+או או:
 
 
 
@@ -6862,5867 +13215,6 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 569, License: Public Doma
 
 **רוח חכמים נוחה ממנו**
  דתניא הין צדק יהיה לך שיהיה הן שלך צדק ולאו שלך צדק:
-
-
-
----
-
-# Yachin on Mishnah Terumot
-
-יכין תרומות
-
-Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
-
-Sections: Chapter-Seif-Comment
-
-Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Zeraim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 484, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 1:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:1:1)
-
-
-**החרש**
- שאינו שומע ולא מדבר:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 1:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:2:1)
-
-
-**והשוטה**
- המאבד מה שנתנו לו או לן בבה"ק. או יוצא יחידי בלילה או מקרע כסותו. ורגיל בחד מהנך דרך שטות. ולרמב"ם ה"ה ברגיל בדבר אחר דרך שטות:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 1:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:3:1)
-
-
-**והקטן**
- אפי' בן י"ג ויום א' או בת י"ב ויום א'. רק שלא הביא ב' שערות לא יתרום. אבל בדיעבד תרומתו תרומה. ואפי' בן י"ב לזכר ובת י"א ויום א' בלי ב' שערות ויודעין לשם מי תרמו ג"כ בדיעבד תרומתן תרומה [כמ"ג]. רק הכא מיירי שאינן בן י"ב ויום א' או בת י"א ויום א'. דאז אפי' הביאו ב' שערות וגם יודעין לשם מי נדרו לא מהני [ועי' י"ד רל"ג ושל"א]:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 1:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:4:1)
-
-
-**והתורם את שאינו שלו**
- שלא ברשות בעלים. ואפ"ה בתרם משלו הר"ז תרומה:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 1:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:5:1)
-
-
-**עוכד כוכבים שתרם את של ישראל אפילו ברשות**
- שעשאו שליח. ואין שליחות לעובד כוכבים:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 1:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:6:1)
-
-
-**אין תרומתו תרומה**
- עיין קדושין [דמ"א] דילפינן כולהו מקראי:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 1:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:7:1)
-
-
-**חרש המדבר ואינו שומע לא יתרום**
- מדאינו שומע הברכה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 1:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:8:1)
-
-
-**ואם תרם תרומתו תדומה**
- דברכות אינן מעכבות:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 1:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:9:1)
-
-
-**חרש שדברו בו חכמים בכל מקום**
- ברוב המקומות והכא ר"ל חרש שדברו במשנה א' דלא מהני בדיעבד היינו שאינו וכו':
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 1:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:10:1)
-
-
-**שאינו לא שומע ולא מדבר**
- אפי' פקח ונתחרש דינו כשוטה [כאה"ע קכ"א ודלא כר"ב כאן]:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 1:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:11:1)
-
-
-**רבי יהודה אומר תרומתו תרומה**
- בדיעבד ודוקא כשהגיע לחנוך:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 1:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:12:1)
-
-
-**רבי יוסי אומר אם עד שלא בא לעונת נדדים**
- עונת נדרי' הוא בן י"ג שנה ויום א' ובת י"ב ויום אחד [כרמב"ם פי"א מנדרי']. ושנה מקודם בודקין ביודעין לשם מי נדרו נדריהן קיימין:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 1:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:13:1)
-
-
-**אין תורמין זיתים על השמן**
- אפילו יש בהזיתים כל כך שמן כפי שיעור שחייב. על כל פנים כתיב כדגן מהגורן צריכין שיהיו שניהן גמורי':
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 1:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:14:1)
-
-
-**ואם תרמו בש"א תרומת עצמן בהם**
- כפי התרומה שחייב ליתן מהזתים ודינן ככל דמוע תרומה בחולין דבאין ק"א ימכרו לכהן:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 1:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:15:1)
-
-
-**ובה"א אין תרומתן תרומה**
- מדהתכוון גם על השמן:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 1:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:16:1)
-
-
-**אין תורמין מן הלקט ומן השכחה ומן הפאה**
- אפילו העני שהן שלו על כל פנים הוה ליה מפטור על החיוב. וכ"כ הפקר פטור מתומ"ע והיינו בהפקיר קודם שנגמר מלאכתן למעשר [ועי' מ"ש פאה פ"ד סי' ל"ח]:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 1:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:17:1)
-
-
-**ולא ממעשר ראשון שנטלה תרומתו**
- דייקא שנטל תרומה שלו דהיינו תמ"ע אפי' לא ת"ג. ומשכח"ל בהקדימו לוי לכהן ונטל המעשר בשבלי' *) דפטור מת"ג. אבל בלא ניטל גם תמ"ע רשאי לעשות מה שיש בו מהחיוב בת"ג. שיהי' ת"ג על שאר תבואה שחייבת ת"ג [כך כ' הראב"ד פ"ה מתרומות הי"ג] אולם בספרי שהביא הר"ש משמע דרביי' קרא שמותר לעשות כולו ת"ג ובניטלו שניהן פשיטא דלא דהו"ל מפטור אחיוב:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 1:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:18:1)
-
-
-**ולא ממעשר שני**
- ר"ל אפי' נפד'. אפ"ה מע"ש ממון גבוה הוא ואפי' הקדים המע"ש בשבלי' דפטור מת"ג. ומכ"ש בהפריש כבר ת"ג ממנו:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 1:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:19:1)
-
-
-**והקדש**
- בנתמרח ביד גזבר דפטור מתומ"ע. ומכ"ש בהפרישן מקודם שנפדו:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 1:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:20:1)
-
-
-**ולא מן החייב על הפטור**
- שלא הביא שליש [דהיינו כל שזורע' ואינה מצמחת. וסימן לזה בנותן פרי למים ושוקעת רובה. אז הביאה שליש כירושלמי פ"א דמעשר מ"ג]:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 1:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:21:1)
-
-
-**ולא מן התלוש על המחובר ולא מן המחובר על התלוש**
- וה"ה ממחובר על מחובר דלא. אבל באמר ממחובר לכשיתלש דבריו קיימי' [כקדושין דס"ב]:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 1:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:22:1)
-
-
-**ולא מן החדש על הישן**
- ר"ל מפירות שנה זו על של אשתקד. ושדה שעשתה ב' גרנות בשנה א' מעשרים מזע"ז:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 1:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:23:1)
-
-
-**ולא מפירות הארץ על פירות חוצה לארץ**
- ר"ל אפי' ח"ל שבגבולי א"י שחייבי' בתומ"ע מתקנת נביאים או החכמים כסוף מסכת ידי'. וה"ה משל סורי' אשל א"י או איפכא:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 1:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:24:1)
-
-
-**האלם**
- שומע ואינו מדבר:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 1:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:25:1)
-
-
-**והשכור**
- שאינו יכול לדבר לפני המלך:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 1:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:26:1)
-
-
-**והערום והסומא ובעל קרי לא יתרומו**
- אלם וערום ובעל קרי [עפ"ג דברכות מ"ד] לא יוכלו לברך ושכור וסומא שמא יתרמו מרע איפה:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 1:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:27:1)
-
-
-**ואם תרמו תרומתן תרומה**
- דברכות אינן מעכבות. וכן בתרם מהרע על היפה. בדיעבד תרומתו תרומה [כפ"ב מ"ו]. ומה שכופל שלא יתרומו. כדי לחזק הדברים שלא יתרומו לכתחילה בשום פני' כ"כ הר"מ ומה"ט נ"ל דלא כייל הכא חרש שבמ"ב שמדבר ואינו שומע ולתני ו' משום דאיהו עדיף מהנך ה'. דעכ"פ יכול לברך ולברור היפה:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 1:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:28:1)
-
-
-**אין תורמין לא במדה ולא במשקל ולא במנין**
- אף דיש שיעור לת"ג מד"ס כפ"ד מ"ג. מ"מ יפריש שיעור ההוא באומד. ואם יפחת או יוסיף אין בכך כלום:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 1:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:29:1)
-
-
-**אין תורמין בסל ובקופה שהם של מדה**
- אפי' לא מדד הכרי. עכ"פ הרואה אומר שתורם במדה:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 1:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:30:1)
-
-
-**אבל תורם הוא בהן חציין ושלישן**
- ר"ל לפי אומד חצי' וכו':
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 1:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:31:1)
-
-
-**לא יתרום בסאה חציה שחציה מדה**
- ר"ל מדיש סא' שיש בה סי' איזה מקום חצי'. אף שבזו אין בה סי'. איכא למיחש לרואי':
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 1:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:32:1)
-
-
-**אין תורמין שמן על זיתים הנכתשין**
- ר"ל שנכתשו ועומדי' להוציא מהן שמן. ולא נגמ"ל. ועסי' י"ג:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 1:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:33:1)
-
-
-**ואם תרם תרומתו תרומה**
- ולא דמי לדלעיל מ"ד דהתם איכא גזל השבט שמטריח לכהן:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 1:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:34:1)
-
-
-**ויחזור ויתרום**
- ר"ל לאחר שידרוך הזיתים והענבים. מיהו מדהוא מד"ס והרי לאחר שהפריש התרומה הראשונה. הזיתים והענבים הללו טבולין הן למעשרות ולתמ"ע להכי לא יאכל הכהן לתרומה השנייה. עד שיוציא עליה תמ"ע ומעשרות. ויאכל הכל בקדושת תרומה:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 1:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:35:1)
-
-
-**הדאשונה**
- שהיא התרומה הגמורה מדאו':
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 1:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:36:1)
-
-
-**מדמעת בפני עצמה**
- בנפלה לפחות מק' נעשה הכל דמוע ואסור לזרי'. וימכור המדומע לכהן חוץ מדמי תרומה שבו:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 1:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:37:1)
-
-
-**וחייבין עליה חומש**
- באכלה זר בשוגג חייב קרן וחומש:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 1:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:38:1)
-
-
-**אבל לא שניה**
- דבנתערבה בחולין לאחר שהפריש עליה תמ"ע ומעשרות בטיל' ברוב. וגם בנתערבה בחולין קודם שהפריש עליה תמ"ע ומעשרות הרי יכול להפרישן עליה גם השתא:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 1:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:39:1)
-
-
-**ותורמין שמן על זיתים הנכבשים**
- בחומץ או במים לאכלן כך. דהו"ל נגמרה מלאכתן:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Terumot 1:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:40:1)
-
-
-**ונמלך לדורכן אינו צריך לתרום**
- דבשעה שתרם שפיר תרם:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Terumot 1:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:41:1)
-
-
-תבואה שנתמרח בכרי:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Terumot 1:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/1:42:1)
-
-
-**ואם תרמו תרומתן תרומה**
- והא דבמ"ד אמרי' דאינה תרומה. תי' בירושלמי דהתם איכא משום גזל השבט. אי משום טרחא דכהן דצריך לעצור הענבי' והזיתים. ואי משום דצריך אומד רב לתרום מהזיתים וענבים כפי שיעור שחייב מהיין והשמן ושמא לא יפריש כפי שיעור זה. משא"כ הכא מיירי במרוח כרי וכדומה שא"צ לכהן להטריח הרבה לגומרן. גם א"א שיטעה להפריש פחות משיעור חיובו. עי"ל דהתם בתרומת תירש ויצהר [ודגן וכדומה שהן דאו'] משא"כ הכא בתרומה דרבנן. והא דאמרי' במ"ח תרומה ויחזור ויתרום תי' בירושלמי. דמ"ח מיירי בנאבד' תרומה ראשונה ומשום גדר מי חטאת נגעו בה שלא יתבטלו. אבל כשיקבל הכהן תרומה אחרת יצטרך לטהר אם הסיח דעתו משמירת גופו מטומאת מת דצריך הזאה [כזבחים דצ"ט]:
-
-
-
-## Chapter 2
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 2:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:1:1)
-
-
-**אין תורמין מטהור על הטמא**
- דמדירא שלא יגע הטהור בטמא יפריש שלא מהמוקף. חף דבאמת סגי אפי' בהפסק כלי [כרתוי"ט פ"ד דטב"י] או הפסק פחות מכביצה [כספ"ב דחלה] וכקו' אאמ"ו הגזצוק"ל גזירה שמא ירחיק יותר מזה. מיהו רק ת"ג וחלה מדאו' צריך מוקף משא"כ תמ"ע רק מד"ס צריך מוקף [כתו' גיטין ד"ל ע"ב ד"ה וכי. ודלא כרתוי"ט כאן]:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 2:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:2:1)
-
-
-**באמת אמרו**
- ברוב דוכתא דתני הכי הלממ"ס הוא:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 2:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:3:1)
-
-
-**העגול של דבילה**
- תאני' דרוסים יחד בעגול:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 2:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:4:1)
-
-
-**שנטמא מקצתו**
- ולא חשיבי חבור וגוף א' לעניין טומאה. דמיירי במחוברים במי פירות דאינן חבור [כפ"ג דטבו"י]:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 2:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:5:1)
-
-
-**תורם מן הטהור שיש בו על הטמא שיש בו וכן אגודה של ירק**
- אע"ג דאינה גוף א' כדביל':
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 2:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:6:1)
-
-
-**וכן ערימה**
- כרי תבואה. אע"ג דאינה תפוסה א' כאגודת ירק. ומה"ט שרי דבהנך ג' ליכא גזיר' דמוקף דמוקף ועומד הוא:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 2:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:7:1)
-
-
-**אין תורמין מן הטמא על הטהור**
- משום פסידא דכהן ובתוספת' מפ' משום רע איפה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 2:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:8:1)
-
-
-**ואם תרם שוגג תרומתו תרומה**
- דוקא בהי' לו שעת הכושר שהגיע לעונת המעשרות קודם שנטמא. אבל בנטמא מקודם אפילו בשוגג אינה תרומה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 2:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:9:1)
-
-
-**ומזיד לא עשה כלום**
- שאין השירים מתוקנים. אבל תרומה הוה:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 2:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:10:1)
-
-
-**וכן בן לוי שהיה לו מעשר טבל**
- מע"ר הטבול לתמ"ע שהי' טמא:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 2:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:11:1)
-
-
-**היה מפריש עליו והולך**
- שעשה למעשר זה תמ"ע אמעשר אחר. או שעשאו ת"ג אטבל אחר. רק דבכה"ג צריך לנכות התמ"ע שבו שחייב לכהן [כך כ' רתוי"ט. אבל א"א לומר כן דהרי בל"ז ק' ל"ל דנקט וכן בן לוי וכו'. הו"ל למנקט וכן ישראל שהי' לו טבל והי' מפריש עליו והולך ת"ג אלא ע"כ דבת"ג א"א להפריש עליו והולך מדצריך מוקף. וכן כ' הגאון רב"א זצוק"ל. ור"ל דבבא דרישא דבתרומה גדולה מיירי שבאמת הקיפו. אבל סיפא דמפריש עליו והולך היינו וודאי בריחוק מקום וזה א"א בת"ג] וקמ"ל הך בבא. דאע"ג דשהה זמן מרובה לא אמרי' וודאי נודע לו שנטמא הכרי ומשקר לומר על המזיד שהוא שוגג:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 2:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:12:1)
-
-
-**רבי יהודה אומר אם היה יודע בו בתחלה**
- שהמעשר טמא. ואח"כ שכח:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 2:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:13:1)
-
-
-**אע"פ שהוא שוגג לא עשה כלום**
- דלר"י שכחה כפשיעה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 2:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:14:1)
-
-
-**המטביל כלים**
- טמאי':
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 2:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:15:1)
-
-
-**בשבת**
- דאסור בשבת דהו"ל כמתקן מנא:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 2:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:16:1)
-
-
-**שוגג ישתמש בהם מזיד לא ישתמש בהם**
- עד מוצאי שבת מיד:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 2:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:17:1)
-
-
-**והמבשל בשבת שוגג יאכל**
- המעשר בשוגג מותר לאכלו מיד. אבל המבשל בשוגג אסור לאכלו עד מוצאי שבת [רמב"ם פ"ו ופכ"ג משבת. ודלא *) כהר"ב הכא]. וא"צ להמתין במוצ"ש בכדי שיעשה רק בעשה נכרי מלאכה בשבת בשביל ישראל דחיישי' שיאמר לו ישראל שיעשה בשבת כדי שיהנה מיד במוצ"ש. אבל ישראל שעשה מלאכה אפילו במזיד בשבת. מותר עכ"פ לאחרים מיד במוצאי שבת. דאין חוששין שיאמר ישראל לחבירו שיחלל שבת [א"ח רסי' שי"ח]. ונקט מעשר ומבשל מדאמרי' [גיטין דנ"ג ב'] דר"מ בדרבנן קניס שוגג אטו מזיד. ובדאו' לא ור"י קניס בדאו' ובדרבנן לא. להכי סתם הכא רבי ל"ש מעשר דהו"ל דרבנן ול"ש מבשל דהוא דאו' לא קנסינן שוגג אטו מזיד. [שנות אליהו]. ול"ג דנקט דרבנן לרבותא דמזיד. ונקט דאוריי' לרבותא דשוגג ודו"ק. והא דכייל תנא מעשר ומבשל בחד בבא. והרי בין בשוגג ובין במזיד לא דמו כלל [כסי' י"ז וסי' י"ח]. טפי הו"ל למכלל מטביל ומעשר בחד בבא דדמו ממש לגמרי בין בשוגג ובין במזיד י"ל דה"ט משום דבמעשר ומבשל שייך שפיר לומר בתרווייהו יאכל ולא יאכל. משא"כ במטביל הרי צ"ל ישתמש ולא ישתמש בדינו:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 2:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:18:1)
-
-
-**מזיד לא יאכל**
- מעשר במזיד לא יאכל בשבת רק במוצ"ש. ומבשל במזיד הוא לא יאכל עולמית אבל אחרים אוכלים במוצ"ש:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 2:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:19:1)
-
-
-**הנוטע בשבת שוגג יקיים מזיד יעקור**
- משא"כ בישול א"א לעקור. ואע"ג דיכול להטיל המבושל לים לא רצו חכמים להפסיד גוף המותר רק לבטל מעשה האיסור. היכא דאפשר. וקמ"ל דאע"ג דכל נטיעה אינו קולטת עדיין עד אחר י"ד יום. ואז יהיה זמן היתר [כר"ה ד"ט ב'] אפ"ה כיון דאפשר צריך לבטל מעשה הנטיעה שהוא האיסור:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 2:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:20:1)
-
-
-**ובשביעית בין שוגג בין מזיד יעקור**
- דנחשדו ישראל אשביעית טפי מאשבת לומר אמזיד שהי' שוגג:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 2:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:21:1)
-
-
-**כל מין חטים אחד**
- אפילו שחמתי' ולבנה:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 2:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:22:1)
-
-
-**כל מין תאנים**
- נמי איכא שחורים ולבנים:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 2:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:23:1)
-
-
-**וגרוגרות ודבלה**
- תאנה יבישה נקרא גרוגרת וכשנדרסו בעיגול נקרא דבילה. ותורמין ג"כ מכל א' אחבירו:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 2:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:24:1)
-
-
-**ותורם מזה על זה**
- ר"ל מותר לתרום ג"כ מגרוגרת אתאני' ודבילה:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 2:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:25:1)
-
-
-**רבי יהודה אומר לעולם הוא תורם מן היפה**
- דכתיב בהרימכם חלבו ממנו. להכי היפה עדיף ול"ח לפסידא דכהן וקיי"ל כת"ק:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 2:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:26:1)
-
-
-**תורמין בצל קטן שלם ולא חצי בצל גדול**
- דשלם מתקיים טפי ובאין שם כהן מיירי. וי"א אפי' ביש שם כהן שלם עדיף:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 2:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:27:1)
-
-
-**ר' יהודה אומר לא כי אלא חצי בצל גדול**
- לטעמי' אזיל:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 2:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:28:1)
-
-
-**וכן היה רבי יהודה אומר תורמין בצלים מבני המדינה על הכופרים**
- אף דבני כופרים מתקיים טפי. דבני מדינה עדיפי טפי:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 2:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:29:1)
-
-
-**אבל לא מן הכופרים על בני המדינה מפני שהוא**
- דבני מדינה:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 2:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:30:1)
-
-
-**מאכל פוליטיקין**
- עדעללייטע. מזה מוכח דהם חשובים טפי מכופרי':
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 2:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:31:1)
-
-
-**ותורמין זיתי שמן**
- זתים מלאים שמן העומדים לאכילה [ודלא כמשמע מר"מ ור"ב שכתבו שעומדים לעצור שמן. דא"כ הו"ל שלא נגמר מלאכתן כפ"א מ"י]:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 2:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:32:1)
-
-
-**על זיתי כבש**
- שאינן שמנים כ"כ ואינן נאכלים כ"א ע"י כבישה במי מלח וחומץ. וטעמא מדה"ל מהיפה אמתקיים משא"כ איפכא לא:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 2:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:33:1)
-
-
-**ויין שאינו מבושל על המבושל**
- דאינו מבושל עדיף טפי לשתיי' ומבושל מתקיים טפי [כלקמן פי"א מ"א]:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 2:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:34:1)
-
-
-**זה הכלל כל שהוא כלאים בחברו לא יתרום מזה על זה אפילו מן היפה על הרע**
- ואפילו בדיעבד אינו תרומה מדהו"ל ממין אשאינו מינו:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 2:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:35:1)
-
-
-**ואם תרם מן הרע על היפה תרומתו תרומה**
- דוקא במזיד אבל בשוגג לא דתרומה בטעות הוא. ודינה הפוך מתורם מטהור אטמא. כך כ' הגאון בעל לחם שמים. ותמהני מאד דמ"ש מקישות ונמצא מרה אבטיח ונמצא סרוח ר"פ דלקמן. דאפילו שוגג אמרי' דתרומה ויחזור ויתרום ורק ביין וחומץ אמרי' שם דאינה תרומה כלל. היינו משום דהן ב' שמות לא נתכוון זה אלא ליין ולא לחומץ והו"ל טעות גמור. משא"כ מרה ומתוקה שניהן קישו' מקרו והרי לקישו' נתכוון וכך כתבו תוס' חלוק זה [יבמות דפ"ט א' ד"ה קישות] ועי' מ"ש בס"ד לקמן [פ"ג סי' ו']. ואע"ג דקיי"ל דהקדש טעות אינו הקדש [כנזיר רפ"ה] תרומה שאני דרביי' קרא אפי' במזיד וכ"ש בשוגג [כיבמות דפ"ט ב']:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 2:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:36:1)
-
-
-**חוץ מן הזונין**
- וויקען אף שהוא מין חטין אינו מאכל אדם:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 2:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:37:1)
-
-
-**והקישות**
- גורקע:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 2:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:38:1)
-
-
-**והמלפפון**
- ציטראנען קירביס:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 2:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/2:39:1)
-
-
-**ר' יהודה אומר שני מינין**
- דאזל לטעמיה [כלאים פ"א מ"ב]:
-
-
-
-## Chapter 3
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 3:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:1:1)
-
-
-**התורם קישות**
- גורקע:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 3:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:2:1)
-
-
-**אבטיח**
- מעלאנע:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 3:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:3:1)
-
-
-**תרומה ויחזור ויתרום**
- אפילו בתרם בשוגג ול"ד לתורם מטמא אטהור [פ"ב מ"ב] דהכא פשע דהו"ל למטעמיה מקודם [כיבמות דפ"ט א'] ואף דטבל אסור בטעימה אפי' לכהן וטועם ופולט לא הותר רק בתעני' [כברכות די"ד א' וריב"ש רפ"ח] נ"ל כיון דתרומת ירק לכ"ע מדרבנן [כרמב"ם פ"ב דתרומות ה"ו] א"כ אוכל והולך ואח"כ מפריש כתרומת ח"ל [כבכורות דכ"ז א'] ואת"ל דזהו דוקא בתרומת ח"ל ולא בתרומת דרבנן בא"י [כחולין ד"ג א'] עכ"פ כל ספק איסור שרי למטעמי' [כרט"ז י"ד צ"ח סק"ב] והרי הכא מדהו"ל ספק אם ראוי לאכילת אדם הו"ל ס' טבל. ואפי' לדעת האוסרים בכה"ג [כש"ך י"ד סמ"ב ושאר אחרונים] עכ"פ איסור דרבנן שרי למטעמיה [כתשו' צ"צ סמ"ז] ובהא מתורץ קו' תו' יבמות דפ"ט א':
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 3:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:4:1)
-
-
-**התורם חבית של יין ונמצאת של חומץ**
- והו"ל ב' מינים:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 3:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:5:1)
-
-
-**אם ידוע**
- השתא:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 3:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:6:1)
-
-
-**שהיתה של חומץ עד שלא תרמה אינה תרומה**
- והא דלא קאמר ברישא נמי בכה"ג דבידע אינה תרומה ובפרט קישות מרה הרי וודאי מברייתה היתה מרה ונימא דלא להוי תרומה. תי' בירושלמי דקישות מרה ואבטיח סרוח ספק אוכל נינהו דאפשר דחזי לאדם ואז הו"ל כתורם מרע איפה [פ"ב מ"ו] דאפילו במזיד תרומתו תרומה ומספק חוזר ותורם:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 3:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:7:1)
-
-
-**תרומה ויחזור ויתרום**
- ונותן שניהן לכהן והכהן ישלם הראשונה שהיא הגדולה דמדהו"ל ספק המע"ה. ונ"ל דהכהן צריך להפריש מתרומה הראשונה תומ"ע מינה ובה דשמא חומץ היתה והו"ל ס' טבל:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 3:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:8:1)
-
-
-**הראשונה אינה מדמעת בפני עצמה**
- אתורם קישות נמי קאי בנפלה לפחות מק' נותן לכהן שיעור מה שנפל בלבד והשאר מותר דדמוע מד"ס דמדאו' ברובא בטל וספק דרבנן לקולא [כתוספת נדה דמ"ז א']. כ"כ אאמ"ו רבינו הגאון זצוק"ל:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 3:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:9:1)
-
-
-**ואין חייבין עליה חומש**
- באכלה זר:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 3:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:10:1)
-
-
-**נפלו שתיהן למקום אחד מדמעות בקטנה שבשתיהן**
- דביש ק' נגד התרומה השנייה שהיא היא הקטנה שבשניהן נוטל מהמדומע כשיעור ב' התרומות ונותנן לכהן והשאר מותר:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 3:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:11:1)
-
-
-**השותפין שתרמו זה אחר זה**
- דלמשל שהיה הכרי נ' סאה והפריש זה סאה וזה סאה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 3:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:12:1)
-
-
-**ר' עקיבא אומר תרומת שניהם תרומה**
- דמדלא הרשו זל"ז לא היה לכ"א רשות להפריש כ"א מחלקו והו"ל סאה שתרם כ"א חצי' תרומה וחצי' חולין [הטבולים למעשרות] והו"ל מדומע לכן יתנו שניהן לכהן והכהן ישלם לכ"א החצי. והכהן יפריש מעשרות על החציין השניים מינה ובה:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 3:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:13:1)
-
-
-**רבי יוסי אומר**
- מפרש דברי חכמים:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 3:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:14:1)
-
-
-**אם תרם הראשון כשעור**
- ר"ל כבינוני א' מנ' וי"א כשיעור שתרם חבירו דאז הרי גלי בתרא דעתי' דניחא לי' בהך שעורא:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 3:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:15:1)
-
-
-**אין תרומת השני תרומה ואם לא תרם הראשון כשעור**
- שתרם בעין רעה או יפה שלא כתרומת השני:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 3:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:16:1)
-
-
-**תרומת השני תרומה**
- המשנה תמוה דמאי עדיף שני מראשון. ונ"ל דר"ל אף תרומת השני תרומה [אח"כ מצאתי שגם רכ"מ פ"ד מתרומות כ"כ. ת"ל]. אמנם ק"ל אמאי בלא תרם כשיעור תרומת השני תרומת שניהן תרומה ממ"נ אם תרם הראשון בעין רעה. א"כ הול"ל דרק חציו תרומה דהיינו התרומה שמגיע מחצי חלקו בהכרי וחצי השני מתרומתו יהיה חולין. וכ"כ תרומה שהפריש השני יהיה כך. ומשום שב' התרומות מדומעין הול"ל שינתנו שניהן לכהן. והכהן ישלם לכל א' חצי התרומה שקבל ממנו. ואת"ל אין ה"נ עכ"פ ק' בהפריש ראשון בעין רעה נהי דלא דמי לשליח שהוסיף או פיחת מדעת בעה"ב בשוגג דתרומתו תרומה [כלקמן מ"ד]. דהתם עשאו שליח בפירוש. ומדלא פירש לו באיזה שיעור יפריש גלי אדעת' שמרוצה בכל שיעור שיפריש. משא"כ הכא עכ"פ הול"ל הכא בהפריש הראשון בעין רעה הו"ל להשני רק להוסיף על תרומה שהפריש הראשון. כפי שירצה הוא להפריש וכלקמן רפ"ד. ואת"ל התם מיירי דבשעה שתרם המקצת היה בדעתו להפריש אח"כ מה שהחסיר בתחלה. אבל הכא כשתרם הראשון היה בדעתו לבלי להפריש עוד והו"ל תרומה בטעות. עכ"פ ק' וכי גרע זה מתורם בטעות מטמא על טהור דתרומתו תרומה [כפ"ב מ"ב]. ואת"ל התם היינו רק באדם בשלו משא"כ הכא שתרם בשל חבירו. כיון דתרם השני שלא כשיעור תרומת הראשון גלי אדעתי' דלא הוה ניח"ל שיהיה הראשון שלוחו כלל. לפיכך אין התרומה שתרם בעד חלקו תרומה כלל. עכ"פ ק' בהפריש הראשון בעין יפה אמאי צריך השני להפריש שוב תרומה שלימה על חלקו נימא דחצי תרומה הראשונה שהפריש הראשון בעד חלקו של שני יהיה תרומה כפי שיעור עין רעה. והשאר יהיה חולין וימכר לכהן והכהן יחזיר כפי השיעור הזה דמים להשני. וי"ל כיון שאותו מותר שהוסיף הראשון בחלקו של שני נעשה דמוע הרי הפסיד הראשון להשני דדמי דמוע הוא בזול יותר מדמי חולין מתוקנים לפיכך לכה"ג שיפסיד לו וודאי לא עשאו שליח. ולא דמי לשליח שהוסיף עשרה בשוגג דתרומתו תרומה [כפ"ד מ"ד] דהתם עשאו שליח בפירוש ומדלא אמר לו באיזה אופן יפריש הו"ל כאילו אמר לו שיפריש כפי שיאמדנו וכמש"ל:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 3:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:17:1)
-
-
-**במה דברים אמורים**
- דגם תרומת השני תרומה:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 3:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:18:1)
-
-
-**כשלא דבר**
- שלא הרשהו ב' לראשון:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 3:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:19:1)
-
-
-**אבל הרשה את בן ביתו או את עבדו או את שפחתו לתרום**
- ר"ל אפי' בן ביתו שאין לו חלק בכרי ואפילו עבד מחשב בן ברית. ומכ"ש שותף:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 3:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:20:1)
-
-
-**תרומתו תרומה**
- בין שהוסיף או פיחת בשוגג מדעת משלחו [כלקמן פ"ד מ"ד]:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 3:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:21:1)
-
-
-**בטל**
- שאמר בפירוש שמבטל השליחות הזה:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 3:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:22:1)
-
-
-**הפועלים אין להן רשות לתרום חוץ מן הדרוכות**
- ר"ל פועלים חבירים שעושין בגורן אצל בעה"ב ע"ה אין להם רשות לתרום רק פירות הדרוכות כענבים וזיתים. דבכה"ג ודאי ניחא לבעלים ע"ה שיפרישו הפועלים בטהרה קודם שיתטמא הגת מנגיעת בעלים ע"ה. ואע"ג דענבים דרוכות הו"ל שלא נגמ"ל ואסור לתרום עליהן לא מן הדרוכות ולא מן היין [כלעיל פ"א מ"ח] אפ"ה כיון דהכ' שעת הדחק הוא דיש לחוש שיטמאן הע"ה כל שעת הדחק כדיעבד דמי [רטו"ז י"ד סצ"א ב']. והרי בדיעבד תרומתו תרומה כמבואר במשנה שם:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 3:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:23:1)
-
-
-**שהן מטמאים את הגת מיד**
- ר"ל מיד כשיבא בעה"ב אינו נזהר מליגע ומלטמא הגת לכן ימהרו פועלים להפריש קודם שיבא אף שלא הרשם:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 3:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:24:1)
-
-
-****
- אי או:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 3:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:25:1)
-
-
-**רבי שמעון אומר קרא שם**
- ואינו רשאי להפרישן כ"א מכרי זה ואף דהרי לא קבע מקום. והרי בעינן שירי' נכרים בשעת קריאת שם עכ"פ מדאמר בתוכו הרי שירי' נכרי' סביב אמצעיותו:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 3:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:26:1)
-
-
-**וחכמים אומרים עד שיאמר בצפונו או בדרומו**
- דבעי' מקום מסויי'. א"נ נ"ל דס"ל דלא דרשינן מראשית ששיריה ניכרין [כעירובין ל"ז ב'] אלא דרשינן ממלת ראשית שתהי' התרומה ניכרת. ולהכי דוקא באמר בצפונה או בדרומה אבל בתוכה הרי אין התרומה ניכרת בשום גבול:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 3:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:27:1)
-
-
-**ר' אלעזר חסמא אומר האומר תרומת הכרי ממנו עליו קרא שם**
- דלא בעי שירי' נכרים:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 3:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:28:1)
-
-
-**קרא שם**
- אר"ש פליג דסבירא ליה באמר תרומת מעשר בכרי קרא שם אף שלא הפריש עדיין המעשר. וקאמר איהו דוקא באמר כן אמעשר שכבר הופרש קרא שם:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 3:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:29:1)
-
-
-**המקדים**
- להפריש:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 3:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:30:1)
-
-
-**תרומה לבכורים**
- ומשכח"ל דאמר שיהיה תרומה לכשיתלשו ודו"ק:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 3:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:31:1)
-
-
-**אע"פ שהוא עובר בלא תעשה**
- המפורש לקמן במשנה:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 3:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:32:1)
-
-
-**מה שעשה עשוי**
- אף לרבא [תמורה ד"ד ב'] דכל דאמר רחמנא לא תעביד אי עביד לא מהני הכא שאני דאפקי קרא דלהני. אבל אי"ל דלהכי מהני מדאין המעשה אסור מצ"ע רק מצד הזמן כשוחט בשבת דשחיטתו כשיר' [כפ"ק דחולין וערטו"ז ח"מ סר"ח]. ליתא דהכא אינו אסור מצד הזמן עצמו רק מדהקדימו והו"ל שפיר כאסור המעשה מצ"ע:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 3:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:33:1)
-
-
-**מלאתך**
- היינו הבכורים שנתנין רק ביבש משהתחיל הפרי והשבלים להתמלאות בביכור:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 3:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:34:1)
-
-
-**ודמעך**
- זהו תרומה ומעשרות [כתו' תמור' ד"ד א'] שניתן גם בלח כשמן ויין:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 3:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:35:1)
-
-
-**לא תאחר**
- להקדים האחרונים ואפילו לא הקדים ממש רק בקריאת שם אסור. ולתר"ב הך שנאמר דקאמר תנא אעובר בל"ת קאי. מיהו בהקדים מעשר שני לראשון כגון שהיה לו ק' סאה טבל הטבול למעש"ר והיה לו להפריש תחילה י' למעש"ר. ואח"כ ט' למעש"ש והוא הקדים והפריש תחלה י' למעשר שני ואח"כ ט' למעש"ר אפילו עשה כן בעוד התבואה בשבלי' אפ"ה חייב להפריש מהי' מעש"ש א' למעשר ראשון קודם שיאכל המעש"ש [ואפשר נמי דאסור כמדומע מחמת תרומת מעשר שבו רק שנתבטל בכל הי']. אבל בהקדים מעשר ראשון לת"ג יש חילוק דאם הקדימו בשבלים פטור מת"ג ואם הקדימו בכרי חייב להפריש מהמעשר ת"ג [כביצה י"ג ב']:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 3:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:36:1)
-
-
-**שהן בכורים לכל**
- ר"ל לשון בכורים תחלה משמע א"נ מדכתיב בתור' קודם לשאר מתנות:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 3:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:37:1)
-
-
-**ותרומה לראשון שהיא ראשית**
- ר"ל דכתב בה ראשית:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 3:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:38:1)
-
-
-**ומעשר ראשון לשני שיש בו ראשית**
- דבמע"ר יש תמ"ע שדינה כתרומה:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 3:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:39:1)
-
-
-**לא אמר כלום עד שיהיו פיו ולבו שוין**
- נקט כאן ג' עניינים תרומה קודש וחולין לאשמעינן דבכולן הדין שוה דלא אמרי' דברי' שבלב אינן דברים רק כשיודע מה שדיבר ולא בטועה בדבורו [כר"ן שבועות דרצ"ז א']. מיהו בדברים שבלב בלי דבור רק בתרומה וקדשים דבריו קיימים [שבועות דכ"ו ב']. ובאין הדיבור סותר למחשבתו דנתכוון לומר פת חטין יאסר עלי ואמר פת סתם. בכל דבר דבריו קיימים:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Terumot 3:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:40:1)
-
-
-**העובד כוכבים והכותי תרומתן תרומה**
- בהפרישו על שלהן דקיימא לן אין קנין לעובד כוכבים בא"י להפקיע מתרומות ומעשרות [כרמב"ם פ"א מתרומות] ואף דקיי"ל מירוח עובד כוכבים פוטר מדאו' גזרו חכמים שלא יתלו ישראל נכסיהן בעובדי כוכבים כדי לפטור ממעשרות להכי מירוח עובד כוכבים אינו פוטר. מיהו בהפריש עובד כוכבים אשל ישראל אפילו בשליחותו הרי אין שליחות לעובד כוכבים:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Terumot 3:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:41:1)
-
-
-**ר' יהודה אומר אין לעובד כוכבים כרם רבעי**
- לאסור פירות נטיעותיו בשנת ד' קודם פדיון. אבל ערלה יש להן:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Terumot 3:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:42:1)
-
-
-**תרומת העובד כוכבים מדמעת**
- בנפלה לפחות מק' נאסר לזרים:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Terumot 3:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/3:43:1)
-
-
-**ור' שמעון פוטר**
- מחומש אבל מודה דמדמעת:
-
-
-
-## Chapter 4
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 4:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:1:1)
-
-
-**המפריש מקצת תרומה ומעשרות**
- שלא הפריש מהכרי כל התרומה שחייב עליו אבל הי' בדעתו להפריש אח"כ השאר שחייב מזה הכרי עליו:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 4:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:2:1)
-
-
-**מוציא ממנו תרומה עליו**
- ר"ל מותר להוציא השאר ג"כ מהכרי דטבל הוא שמעלה ולא מה שכבר מתוקן:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 4:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:3:1)
-
-
-**אבל לא למקום אחר**
- דאסור לעשות לזה הטבל המתוקן במקצת לתרומה על טבל אחר אבל מכרי אחר שכולו טבל על כרי זה שמקצתו טבל רשאי. ולרמב"ם [פ"ג מתרומה] גם זה אסור. אבל מאותו מקצת שהפריש לשם תרומה יפריש ממנו התרומה שחייב לאותו מקצת:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 4:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:4:1)
-
-
-**מי שהיו פירותיו במגורה**
- ר"ל באוצר:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 4:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:5:1)
-
-
-**וסאה לעני**
- שיהיו ב' הסאין מע"ר ומעשר עני על ח' סאין שיאכל אח"כ מהאוצר. ואע"ג דלא היה צריך ליתן להעני רק 9/10 סאה לא הקפיד עמו ונתן לו סאה שלימה:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 4:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:6:1)
-
-
-**מפריש עד שמונה סאין ואוכלן דברי ר"מ**
- נ"ל דר"מ לטעמי' דאית ליה ברירה בכה"ג [כתוס' סוכה דכ"ג ב'] ולולי שהפריש לבן לוי ולעני כל המחויב ליתן מהמגורה זה פשיטא שהכל שבמגורה הותר' לזרים. אבל זה לא הפריש רק מה שראוי ליתן מי' סאין. והרי יש באוצר כמה סאין יותר ולהכי ס"ל ברירה וכשיאכל הח' סאין הוברר למפרע שההפרשה של ב' סאין עליהן הי' והו"ל מאז ככל חולין שהופרש ממנו המעשר שא"צ שיהיה המעשר קיים בשעת אכילת החולין:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 4:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:7:1)
-
-
-**וחכ"א אינו מפריש אלא לפי חשבון**
- נ"ל דס"ל כדקיי"ל [ביצה דל"ח א'] בדאו' אין ברירה. א"כ רק אז כשנוטל הח' סאין מהאוצר לאכלן מתקיים ההפרשה ולהכי צריכין הב' סאין שיהיו קיימין אז להיות למעשר על ח' סאין שנוטל ומש"ה אינו מפריש לאכול מהאוצר רק לפי חשבון מה שלא נאכל עדיין מהב' סאין שנתן ובלא נשאר מהן רק חציין אינו אוכל רק ד' סאין:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 4:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:8:1)
-
-
-**שיעור תרומה עין יפה**
- נדיב לב:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 4:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:9:1)
-
-
-**בש"א משלשים**
- ומזה תלמד כמה שיעור עין רעה ובינוני לדבריהם:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 4:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:10:1)
-
-
-**תרם**
- בינוני או נדיב:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 4:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:11:1)
-
-
-**ועלה בידו אחד מששים**
- מדחייב לתרום מאומד טעה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 4:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:12:1)
-
-
-**תרומה ואינו צריך לתרום חזר והוסיף חייב**
- ההוספה:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 4:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:13:1)
-
-
-**במעשרות**
- דאין שם תרומה חל אהוספה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 4:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:14:1)
-
-
-**ויחזור ויתרום כמות שהוא למוד**
- ר"ל רגיל דמוסיף על מה שהפריש מקודם עד שיהיה יחד כשיעור עין יפה או רעה. כפי מה שרגיל ליתן:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 4:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:15:1)
-
-
-**במדה ובמשקל ובמנין**
- אותה ההוספה רשאי ליתן במדידה:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 4:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:16:1)
-
-
-**ר' יהודה אומר אף שלא מן המוקף**
- דבהוספה אין צריך מוקף. ולשון מוקף ר"ל שיהיה תוך היקף מקום א' וסמוך:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 4:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:17:1)
-
-
-**תורם כדעתו של בעל הבית**
- בעין יפה או רעה:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 4:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:18:1)
-
-
-**פיחת עשרה**
- שהיה בעה"ב בינוני והוא נתן מא' ממ' שחשב שהבע"ב עינו יפה:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 4:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:19:1)
-
-
-**או הוסיף עשרה**
- א' מס' שחשב שבעה"ב עינו רעה כך כתב הר"ב ול"מ היה נ"ל דאסיפא נמי קאי דקאמר דשליח שאינו יודע דעת בעה"ב תורם בבינוני. ועלה קאמר אם פיחת עשרה כגון שאח"כ נודע שהבעה"ב עינו יפה. או הוסיף עשרה שנודע אח"כ שהבעה"ב עינו רעה:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 4:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:20:1)
-
-
-**אין תרומתו תרומה**
- מדידע דעת בעה"ב והוסיף במזיד נתבטל כל השליחות:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 4:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:21:1)
-
-
-**רבי אליעזר אומר אחד מעשרה**
- יוכל ליתן וכל תרומתו פטור ממעשרות:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 4:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:22:1)
-
-
-**יתר מכאן יעשנה**
- לאותו מותר:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 4:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:23:1)
-
-
-**תרומת מעשר**
- דהרי אותו מותר טבול למעשר והלוי אינו רשאי לאכלו דהרי מדומע עם התרומה. לכן יעשנו הישראל לאותו מותר תמ"ע על המעשר שחייב ליתן דגם הישראל רשאי ליתן תמ"ע. [והר"ב סתר דברי עצמו. שכתב שהישראל יעשנו תמ"ע ואחרי כך כתב שיתן לו הלוי תחתיו חולין]:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 4:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:24:1)
-
-
-**למקום אחר**
- המשנה תמוה למה לא יעשהו תמ"ע על מעשר שחייב מכרי זה ונ"ל ע"פ מ"ש רש"י [מנחות דל"א א'] בנתערב חיוב מועט בפטור מרובה א"א לתקנו מטבל דהו"ל כמפריש מחיוב על הפטור מדנתבטל מדאורייתא ברוב במינו רק יתקנו מדמאי דרבנן. א"כ הכא א"א שיעשה לאותו מותר לתמ"ע על מעשר שחייב מהנשאר בידו דממ"נ אם אותו מותר הוא פחות מהתרומה. א"כ נתבטל המותר ברוב מדאו' ואיך יפטור בו המעשר דאו' שחייב וא"א שיעשהו להמותר לתמ"ע כ"א על דמאי. דג"כ חיובו מד"ס. ואי המותר יותר מהת"ג. א"כ כיון שהת"ג היה עשירי' הכרי יהיה המותר נמי יותר מהתמ"ע שחייב מכרי זה. ומ"ש הר"מ והר"ב דלהכי לא יעשה להמותר לת"ג על מקום אחר. משום דת"ג צריך מוקף ג"כ קשה הרי יוכל להסמיכו לכרי טבל ואפילו נגיעה א"צ רק שיהיו סמוכין וכלעיל רפ"ב. אלא נ"ל דלהכי א"א דהרי מדאו' אין ברירה איזהו תרומה ואיזהו מותר א"כ אף שיסמיכם התרומה שהוא הפטור מפסיק ביניהם וגרע טפי מאלו היו מרוחקים בלי הפסק. דאפשר שיתקרבו וכל הראוי לבילה אין בילה מעכב בו:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 4:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:25:1)
-
-
-**רבי ישמעאל אומר מחצה חולין ומחצה תרומה**
- יכול לעשות דלפטר ממעשרות:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 4:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:26:1)
-
-
-**רבי טרפון ורבי עקיבא אומרים עד שישייר שם חולין**
- דגם בנשתייר רק קצת חולין סגי:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 4:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:27:1)
-
-
-**בשלשה פרקים משערים את הכלכלה**
- הסל שמודדים בו לעשר ישערו כמה פירות מחזיק. ונקט לשון משערין לא מדקאי רק אתרומה שניתן רק באומד אלא משום דשייך אכולהו ג' מדה משקל מניין נ"ל:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 4:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:28:1)
-
-
-**בבכורות**
- כשהפירות בכירות הן מלאי' וגסין:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 4:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:29:1)
-
-
-**ובסיפות**
- בסוף הקיץ כבר נתיבשו וצמקו:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 4:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:30:1)
-
-
-**ובאמצע הקיץ**
- ונ"ל כרלח"ש דכולהו לעניין ת"ג איירי שנטלת באומד ובתאנים מיירי שרגילין להצטמק. ולפיכך מדהיו רגילים לתרום תאנים בכלכלה והוא סל לפיכך כשרצה לתרום כרי תאנים היה צריך לשער המניין או המדות או המשקל שיש בתאנים שבכרי וכמה מהם תחזיק הכלכלה באופן שבתחלת הקיץ שהתאנים גסי' ורטובים יהיה מניין התאנים שבכרי או מדתן מועט ופחות ממה שיהיה מהן שם בסוף הקיץ. אבל כשיתרום במשקל יהיה משקלם בתחילת הקיץ יותר ממה שיהיה ממנו בהכרי ובהכלכלה בסוף הקיץ. דלמשל בתחלת הקיץ שהתאנים גמורים וגסי' וישער שצבור התאנים הוא ק' סאה וישער שהכלכלה מחזקת סאה א'. א"כ לפי אומד זה צריך להפריש מצבור התאנים ב' כלכלות דהיינו א' מנ'. ובסוף הקיץ שנתיבשו התאנים ויחזיק הסל ב' סאין. אם ישער שיש בהצבור ק' סאה א"צ להפריש רק סל א'. וה"ה במשער במניין הפירות יחזיק הסל בתחלת הקיץ פחות מהמניין שיחזיק בסוף הקיץ. ולהכי כך קצבו חכמים ג"פ לשער הכלכלה ג' פעמים בקיץ. ואע"ג דגם ביני ביני מצטמקין הפירות. כל שיעורי חכמים כך הוא ולא ניתנה תורה למלאכי השרת ובפרט משום דכל השיעורים הללו מדרבנן דמדאו' חטה א' פוטרת כל הכרי בהרמ' תרומה:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 4:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:31:1)
-
-
-**המונה משובח**
- מן המפריש באומד אף דגם במונה יש גדולים וקטנים. עכ"פ א"א שיטעה רק במשהו ומדשעורו רק מדרבנן דמדאו' חטה א' פוטרת כל הכרי לא גזרו בה כ"כ:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 4:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:32:1)
-
-
-**והשוקל משובח משלשתן**
- מיהו ת"ג ניתן רק באומד כמה במדות או כמה במניין או כמה במשקל יש בכרי שרוצה לתרום. וכן צריך לאמוד ג"כ באומד זה התרומה עצמה שיתרום. והא דקאמר בירושלמי דמונה משובח מן התורם מאומד. ר"ל שהוא משובח מן התורם מאומד שתהי' התרומה חלק נ' מהכרי בלי אומד מניין או מדות או משקל של הכרי והתרומה. אלא צריך שיאמיד כמה במניין או כמה במשקל או כמה מדות יש כאן. והיינו דקאמר הכא המונה וכו' לא שבאמת מונה רק ישער המניין. א"נ מה דקאמר המונה קאי רק אהסל דאותו לבד רשאי למדוד או וכו' ולא הכרי שמפריש ממנו התרומה:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 4:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:33:1)
-
-
-**רבי אליעזר אומר תרומה עולה באחד ומאה**
- בנפלה סאה תרומה לק' חולין דהוה ליה יחד ק"א נותן סאה לכהן והשאר מותר. ואפילו כשהתרומה עדיין ביד ישראל. ולא אכל עדיין מהחולין דמצי למתשיל עלה [דבאכל מהחולין א"א למתשיל. דא"כ אכל טבל למפרע]. אפילו הכי אינו כדשיל"מ דלא בטל אפי' באלף דמדלאו מצוה לאתשולי עלה אינו רגיל למתשיל:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 4:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:34:1)
-
-
-**רבי יהושע אומר במאה ועוד**
- דבנפלה בצ"ט ומשהו סגי:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 4:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:35:1)
-
-
-**רבי יוסי בן משולם אומר ועוד קב למאה סאה**
- דצריך שיהיו החולין צ"ט סאה וקב:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 4:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:36:1)
-
-
-**שתות למדמע**
- ר"ל שהוא שתות של סאה שנפלה. וממילא בנפל יותר או פחות משער לעולם בשתות:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 4:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:37:1)
-
-
-**רבי יהושע אומר תאנים שחורות מעלות את הלבנות**
- בנפלה תאנה לבנה של תרומה בק' תאנים חצין לבנים וחצין שחורים מצטרפין לבטלה:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 4:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:38:1)
-
-
-**עגולי דבלה**
- תאנים הנדרסי' יחד בעיגול:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 4:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:39:1)
-
-
-**הגדולים מעלים את הקטנים**
- דבנפל עגול קטן של תרומה בין עגולי חולין גדולים וקטנים מצטרפים לבטלה דביש בעגולין יחד כדי ק' נגד התרומה בטלה:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Terumot 4:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:40:1)
-
-
-**העגולים מעלין את המלבנים**
- תאנים הנדרסי' יחד ברבוע כלבינה:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Terumot 4:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:41:1)
-
-
-**רבי אליעזר אוסר**
- נ"ל דס"ל אפי' אינו ידוע איזה נפלה כיון דבין שהיתה שחורה או לבנה לא נתבטלה אין מצטרפים:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Terumot 4:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:42:1)
-
-
-**כיצד**
- דברי ר"ע הן:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Terumot 4:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:43:1)
-
-
-**בדורס ליטרא קציעות**
- תאנים יבשים של תרומה וליטרא חצי לוג [כירושלמי פ"י מ"ח וע"ש]:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Terumot 4:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:44:1)
-
-
-**ע"פ הכד**
- של חולין:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Terumot 4:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:45:1)
-
-
-**ואינו יודע איזוהי**
- באיזה כד ובכל כד יש ק' ליטרין:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Terumot 4:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:46:1)
-
-
-**והתחתונות מעלות את העליונות**
- אף שאין התחתונות בכלל הספק אפילו הכי כיון דתרומת פירות מדרבנן ומדאורי' גם תרומה דאו' בטלה ברוב הו"ל תרי דרבנן. ואין צריך שיהיה עם התחתונות ק'. רק משום היכיר' שלא נקל גם בתרומה דאו' להתיר' בביטל ברוב [כך נ"ל]. וכן כתבו תוס' [ב"מ דפ"ח א' ד"ה הכא] דתרומת תאנה דרבנן. ולפ"ז מה דאמרינן בתאנה [ביצה ד"ג ב'] כ"ש הכא דאו' ע"כ צ"ל דר"ל דתרומה עיקרו דאו':
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Terumot 4:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:47:1)
-
-
-**עד שיהיו שם מאה כדים**
- וטעם שלר' אליעזר דשחורות אינן ראויין להיות בספק דמוע בלבנות לעולם דניכרות הן. מה שאין כן תחתונות ועליונות ממין א' הן וראוייות להתערב ולר"י אדרבה שחורות ולבנות מעורבות הן. מה שאין כן תחתונות ועליונות חילוק מקומות אין שם תערובות עליו כ"כ ע"ר אאמ"ו הגזצוק"ל:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Terumot 4:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:48:1)
-
-
-**סאה תרומה שנפלה על פי מגורה**
- אוצר:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Terumot 4:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:49:1)
-
-
-**וקפאה**
- הסיר מה שלמעלה באוצר:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Terumot 4:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:50:1)
-
-
-**רבי אליעזר אומר אם יש בקפוי**
- שניהן במשמע האוצר שנקפה והתבואה שקפא'. ור"ל ששתיהן מצטרפין כך נ"ל:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Terumot 4:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:51:1)
-
-
-**מאה סאה תעלה באחד ומאה**
- לטעמי' במ"י ואף דהכא אינן מעורבות דהא קפא' והסיר התרומה. אפ"ה מצטרפי מדהיו תחלה מעורבין הרי איכא הכירא שפיר [כלעיל סי' מ"ו]:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Terumot 4:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:52:1)
-
-
-**יקפיאנה**
- ר"י קא' לה וה"ק כיצד יעשה יקפיאנה עד שידע שלא נשאר מהתרומה כלל. ואז תחתית האוצר מותר:
-
-
-
-### Seif 53
-
-###### Yachin on Mishnah Terumot 4:53:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:53:1)
-
-
-**ואם כן**
- דמהני קפוי:
-
-
-
-### Seif 54
-
-###### Yachin on Mishnah Terumot 4:54:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:54:1)
-
-
-**או**
- שאינו ידוע:
-
-
-
-### Seif 55
-
-###### Yachin on Mishnah Terumot 4:55:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:55:1)
-
-
-**שתי קופות ושתי מגורות**
- ובכל א' נ' סאה:
-
-
-
-### Seif 56
-
-###### Yachin on Mishnah Terumot 4:56:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:56:1)
-
-
-**מעלות זו את זו**
- ואותה סאה שמעלה מעלה מזו או מזו או חצי' מכ"א מיהו דוקא קופות מצטרפות מדמתטלטלות פעמים שמתערבות יחד אבל ב' מגורות דוקא בבית א' מצטרפות:
-
-
-
-### Seif 57
-
-###### Yachin on Mishnah Terumot 4:57:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:57:1)
-
-
-**אמר רבי יוסי מעשה בא לפני רבי עקיבא בחמשים אגודות של ירק שנפלה אחת מהם**
- אגודה א' כיוצא בהן:
-
-
-
-### Seif 58
-
-###### Yachin on Mishnah Terumot 4:58:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:58:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:58:1)
-
-
-**לתוכן חציה תרומה**
- מצי איירי בין שהיה ידוע איזה חצי' תרומה. או שידע וחזרו ונתערבו. או שאמר חצי אגודה זו תרומה ולא בירר עדיין איזה. דעכ"פ אין המדומע מדמע אלא לפי חשבון [כפ"ה מ"ה]:
-
-
-
-### Seif 59
-
-###### Yachin on Mishnah Terumot 4:59:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:59:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/4:59:1)
-
-
-**אלא שהיו שם מאה ושני חציים**
- דאין התרומה מדמעת אלא לפי חשבון תרומה שבה. והרי יש כאן ק"א חציין נגד החצי תרומה והרי גם אם היה רק ק' חצאין כבר היתה התרומה בטילה:
-
-
-
-## Chapter 5
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 5:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:1:1)
-
-
-**סאה תרומה טמאה**
- אף דאסורה גם לכהן עולה בק"א:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 5:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:2:1)
-
-
-**ירקבו**
- דהרי אסורה באכילה גם לכהן ולא אמרינן ידלקו כפ"ח מ"י. דהתם מיירי ברמי לשמן בכלי מאוס דלא אתי בה כהן לידי תקלה מה שאין כן הכא בדבר יבש וחיישי' אדמדליק לי' כהן אתא למיכל מיני' דמדמוע מד"ס קיל להו לאנשי:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 5:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:3:1)
-
-
-**אם טהורה היתה אותה הסאה**
- וגם החולין טהורים [ועי' מ"ש בס"ד לקמן סי' ח']:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 5:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:4:1)
-
-
-**ימכרו לכהנים בדמי תרומה**
- שדמיו פחותי' מחולין:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 5:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:5:1)
-
-
-**ואם למעשר ראשון נפלה**
- שנפלה התרומה למעשר הטבול לתמ"ע:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 5:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:6:1)
-
-
-**יקרא שם לתרומת מעשר**
- יעשה להמעשר שנתערב. תמ"ע על מעשר אחר:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 5:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:7:1)
-
-
-**הרי אלו יפדו**
- כדי שיהא ראוי לכהן יפדם ויאכל דמי המעשר בירושלים. וימכר התערובות אח"כ לכהן חוץ מדמי הסאה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 5:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:8:1)
-
-
-**ואם טמאים היו אותן החולין**
- שנתערב בהן:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 5:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:9:1)
-
-
-**יאכלו**
- הכהנים את התערובות:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 5:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:10:1)
-
-
-**נקודים**
- ככרות קטנות פחות מכביצה כדי שלא יהיה אפשר להיות כביצה מהחולין הטמאים יחד בשעה שילוש עיסה מהתערובת ותוכשר התרומה. דכך השיעור לטמא אחרים:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 5:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:11:1)
-
-
-**או קליות**
- צלוי באש ביובש שלא תיכשר התרומה ותתטמא מהחולין שבה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 5:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:12:1)
-
-
-**או ילושו במי פירות**
- שאינן מכשירין:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 5:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:13:1)
-
-
-**או יתחלקו לעיסות**
- ניתן פחות מכביצה בעיסות אחרות משא"כ ברישא בתרומה טמא שנתערבה אי אפשר בכה"ג דעל כל פנים אוכל תרומה טמאה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 5:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:14:1)
-
-
-**סאה תרומה טמאה שנפלה לתוך מאה חולין טהורין**
- שלא הוכשרו [ועי' לעיל סי' ח']:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 5:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:15:1)
-
-
-**רבי אליעזר אומר תרום ותשרף**
- דאע"ג דהרמ' רק משום גזל השבט לא פלוג רבנן והא דלעיל תרקב כסי' ב' היינו משום תקלה. והכא דנתבטלה לא חייש לתקלה ותשרף ועכ"פ לא יהנה בשרפתה:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 5:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:16:1)
-
-
-**וחכמים אומרים תעלה**
- תתבטל ואף דמי' מצי יהיב לכהן. וי"א אלא מלת תעלה ר"ל צריך להרים ממש. מיהו לכ"ע דוקא אותה סאה שהעלה צריך לאכל נקודים ולא הנשאר מהתערובות. ואפשר לדעה הראשונה דמלת תעלה היינו שתתבטל. א"כ מה דקאמר תנא תאכל נקודים היינו כל התערובות דהרי גם בדמי מצי מסלק להכהן:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 5:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:17:1)
-
-
-**או תתחלק לעיסות כדי שלא יהא במקום אחד כביצה**
- ול"א דנתבטל הטומאה לגמרי מהתערובו' גזירה שמא יחזור ויבטל עם זה התערובות חולין טמאים אחרים ברוב והרי אז תהיה טומאה עוררת טומאה [כבכורות דכ"ג א]:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 5:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:18:1)
-
-
-**או תתחלק לעיסות כדי שלא יהא במקום אחד כביצה**
- בנפלה טהורה מודה ר"א דחוזרת לשמה הראשון. ואפ"ה תאכל נקודים דא"א סאה שנפלה עלתה רק לחומרא:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 5:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:19:1)
-
-
-**אם העלו החולין הקלין המותרין לזרים**
- שהן קלין והתירן היתר הרבה:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 5:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:20:1)
-
-
-**לאחר שהודו**
- דהקשו ב"ה מה טהורה שבמיתה לזרים עולה. טמאה שרק בעשה לכהן לכ"ש והודו ב"ש ולא מצינו בשום דוכתא שהודו ב"ש לב"ה רק בדבר זה (ירוש'). זה הכלל כהן טהור שאכל תרומה טהורה מצוה. כהן טהור שאוכל תרומה טמאה עובר בעשה. כהן טמא שאכל תרומה טמאה בלאו. כהן טמא שאכל תרומה טהורה במיתה בי"ש. ובישראל בכל אופנים הנ"ל חייב מיתה בי"ש:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 5:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:21:1)
-
-
-**וחכמים אומרים אבדה במעוטה**
- מדהכל תרומה א"צ הרמה. וא"צ לאכול בלי הכשר כביטול חולין דהכא ליכא למגזר כסי' י"ז. דתרומה טמאה אסור לבטלה בתערובת זה דאין מבטלין איסור לכתחילה דתרומה טמא אסור לכהן בעשה וחולין טמאים מהכ"ת יערב' באלו שכולן תרומה דהרי נאסרו לזר וחולין טמאים שרו לזר. כ"כ אאמ"ו הגזצוק"ל:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 5:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:22:1)
-
-
-**סאה תרומה שנפלה למאה**
- חולין:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 5:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:23:1)
-
-
-**הגביהה ונפלה למקום אחר רבי אליעזר אומר מדמעת כתרומה ודאי**
- לטעמי' במ"ב דאמרינן סאה שנפלה עלתה:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 5:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:24:1)
-
-
-**וחכמים אומרים אינה מדמעת אלא לפי חשבון**
- שאין בסאה שעלתה רק א' מק' תרומה ולא שיהא במקום שנפל לשם ק' נגד חלק הק' מהסאה שנפל לשם דהרי בל"ז בהסא' שנפלה עצמה יש ק' נגד התרומה שמעורב בה. אלא רבנן ס"ל דצריך להרים מתערובות הב' רק חלק ק' מהסאה:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 5:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:25:1)
-
-
-**וחכ"א אין המדומע מדמע אלא לפי חשבון**
- דא"צ השתא רק ק' נגד שיעור התרומה שיש בסאה זו לפי חשבון תערובות הראשון. דא"א ביבש חנ"נ. ונקט משנה ה' לרבותא דר"א. דאע"ג דנתבטלה בק' אפ"ה מתדמעת כתרומה וודאי. ונקט משנה ו' לרבותא דרבנן דאע"ג שלא נתבטלה לא אמרי' חנ"נ:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 5:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:26:1)
-
-
-**ואין המחומץ מחמיץ אלא לפי חשבון**
- דבחימץ עיסת חולין בשאור תרומה ונאסרה לזרים וחזר וחימץ מעיסה זו עיסה אחרת של חולין. לא נאסרה רק בנפל שיעור גדול כ"כ שיהיה בחלק התרומה שבה לבד כח להחמיץ עיסה זו:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 5:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:27:1)
-
-
-**ואין המים שאובים פוסלים את המקוה אלא לפי חשבון**
- בנפלו ג' לוגין שאובין למקוה חסירה. לא פסלוה רק לפי חשבון הכלים דבנפלו מג' כלים או פחות פסלוה. משא"כ מד' כלים לא נפסלה. א"נ מקוה כ' סאין ומשהו מים כשרים מותר למלאותה עד מ"ס משאובים דרך המשכה ואף דג"ל פוסלין החסירה הכא שאני דלפי חשבון איכא רוב כשרים. אבל בנפלו ג"ל שאובים לפחות ממ' סאה מים כשרים בלי המשכה נעשו כולן שאובים [י"ד ר"א סכ"א] ואין להם שום תקנה רק כשימשוך לתוכן מי מעין [שם סי"א]:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 5:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:28:1)
-
-
-**הגביהה**
- כדינה שעולה בק"א ומותר התערובות אחר שירום:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 5:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:29:1)
-
-
-**עד שתרבה תרומה על החולין**
- שיפלו לשם ק' ומשהו של תרומה:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 5:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:30:1)
-
-
-**הרי זו אסורה ורבי שמעון מתיר**
- והיינו משום דאיסורו רק מדרבנן דמדאוריי' כבר נתבטל ברוב כיבש ביבש. ודוקא היכא דנודע בינתיים נפילה ראשונה. דר"ש לטעמיה דס"ל [ב"ק דע"ו] דכל העומד לתרום כתרום דמי. ואילה"ק לרבנן דקיי"ל כוותי'. הרי קיי"ל נמי דיבש ביבש שנתבטל אינו חו"נ [כי"ד צ"ט ש"ך סק"א]. י"ל תרומה שאני דלא הרים עדיין התרומה שצריך להרים:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 5:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:31:1)
-
-
-**וטחנן**
- בבת א':
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 5:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:32:1)
-
-
-**אם ידוע שהחטים של חולין יפות משל תרומה מותר**
- ואפי' לכתחלה מותר לטחנן. וברישא לא תני אם חטין של תרומה יפות אסור. דהתם אע"ג דסובין של חולין מרובה משל תרומה עד שעי"ז קמח החולין מועט משל תרומה מצטרף סובין של חולין עם החולין לבטל התרומה. משא"כ הכא סובין של תרומה אמ"צ עם התרומה לאיסור:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 5:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:33:1)
-
-
-**אם שוגג מותר**
- לאחר שהוציא התרומה:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 5:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/5:34:1)
-
-
-**ואם מזיד אסור**
- דקנסוהו ככל מבטל איסור לכתחילה:
-
-
-
-## Chapter 6
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 6:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:1:1)
-
-
-**האוכל תרומה שוגג**
- אפי' ידע שאסורה רק לא ידע שהאוכלה במיתה:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 6:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:2:1)
-
-
-**משלם קרן וחומש**
- כל חומשין שבתורה הן חומש מלבר שהוא רביע מלגב דבאכל ד' משל' ה':
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 6:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:3:1)
-
-
-**ואחד הסך**
- דשתי' בכלל אכילה. וסיכה אתרבי מקרא:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 6:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:4:1)
-
-
-**משלם חומשה וחומש חומשה**
- דבאכל החומש ששילם חייב ג"כ בחמישי' החומש:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 6:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:5:1)
-
-
-**אלא חולין מתוקנים**
- דכ' ונתן לכהן את הקודש דבר הראוי להיות קודש. ולא מה שהוא כבר קדוש. ודייק כן מדלא כתיב ונתן לכהן קדש. ואפי' ירש תרומה מאבי אמו שיכול למוכרה והדמי' שלו אפ"ה אינו יכול לשלם ממנו. ולפי מ"ש פ"ז דמאי ל"ה. דחולין מתוקנים היינו מע"ר שניטל ממנו תמ"ע. נ"ל דהכא קמ"ל סתם מתני'. דאפי' לר"מ דס"ל [יבמות דפ"ה ב'] דמעשר יש בו קדושה דאסור לזרים. אפ"ה כיון דמותר ללוי לא מקרי קודש ומותר לשלם מהן. ומכ"ש דיוכל לשלם מחולין גמורים שניטל מהן כבר כל התרומות ומעשרות. ואפי' החומש צריך לשלם מחולין שמותר לזרים:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 6:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:6:1)
-
-
-**והם**
- החולין שמשלם:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 6:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:7:1)
-
-
-**והתשלומין תרומה**
- ר"ל בחזר ואכל החולין ששילם. מה שחוזר שוב ומשלם ג"כ נעשה תרומה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 6:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:8:1)
-
-
-**בת ישראל שאכלה תרומה**
- שהפרישה תרומה ואכלת':
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 6:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:9:1)
-
-
-**משלמת קרן וחומש לעצמה**
- לאכלן בתורת תרומה. דאפי' הי' התרומה בעין זכתה בהן משנשאת. ואילה"ק מב"ק [פ"ט מ"ט] דהגוזל אביו ונשבע לו ומת אביו. דמשלם קרן וחומש לבניו של גזלן התם במזיד בגזילה. וכ"כ אמרי' בירושלמי [פ"ו מתרומה] בגזל תרומה מאבי אמו כהן ואכלה ומת אבי אמו משלם ליורש אחר:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 6:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:10:1)
-
-
-**הוא משלם את הקרן**
- ככל גזלן. דמזיק אינו משלם חומש:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 6:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:11:1)
-
-
-**וחכמים אומרים הם משלמין קרן וחומש והוא משלם להם דמי סעודתן**
- ונ"מ דלר"מ משלם דמי תרומה ולרבנן דמי חולין. ולא סגי שישיב להן דמי תרומה ששילמו דמדאסור מדאו' נפשם קצה במה שאכלו תרומה. והכי קיי"ל בקצב שמכר טריפה דאו' פטורים מלשלם [ח"מ רל"ד]:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 6:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:12:1)
-
-
-**אכלה משלם שני קרנים וחומש קרן וחומש מן החולין וקרן דמי תרומה**
- ר"ל דמי' כשיווי התרומה. משא"כ הקרן והחומש שמשלם מן חולין. אף דג"כ משלם רק כפי שיווי התרומה דקיי"ל לפי דמי' משלם. עכ"פ חייב ליתן פירות. דבר הראוי להיות קודש:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 6:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:13:1)
-
-
-**גנב תרומת הקדש**
- שהקדיש הכהן התרומה לבדק הבית:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 6:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:14:1)
-
-
-**משלם שני חומשים**
- א' לתרומה וא' להקדש דאיסור הקדש חל על איסור תרומה. דכשהוקדשה נאסרה גם לכהנים עד שיפדנה:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 6:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:15:1)
-
-
-**אין משלמין מן הלקט ומן השכחה ומן הפאה ומן ההפקר**
- דכל אלו מעולם לא היו ראויין להיות תרומה. אע"ג דהשתא כבר זכה בהן זה ואינן תו הפקר. עכ"פ מצ"ע לא היו ראויין לתרומה מעולם. ומיירי שהופקר קודם שהגיע לעונת תרומה ומעשרות דומי' דלקט שכחה ופאה:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 6:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:16:1)
-
-
-**ולא ממעשר ראשון שנטלה תרומתו**
- ר"ל תמ"ע שלו כדינו [כך כ' הר"ש ולפמ"ש לעיל סי' ה'. מיירי הכא בהקדימו לוי להכהן בשבלים דאף דפטור מת"ג. עכ"פ זיקת תרומה יש בו והזיק להשבט. וכך כ' הרמב"ם]:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 6:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:17:1)
-
-
-**ולא ממעשר שני והקדש שנפדו**
- שנפדו כדינן. ואע"ג דהשתא חולין גמורים הם עכ"פ מתחלה קודש היו שאין וכו':
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 6:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:18:1)
-
-
-**וחכמים מתירין באלו**
- גם אמעשר פליגי כדמסיק בירוש' והא דקאמר "באלו" למעוטי לקט שכחה פאה והפקר. דבאלו מודו לר"מ מדלא היה בהן זיקת תרומה מעולם. ואנן קיי"ל כר' יוחנן בירושלמי דס"ל דגם בלקט שכחה ופאה ס"ל לרבנן דמותר לשלם. וע"כ הא דקאמר באלו אינו רק למעוטי תרומה [כמ"א] ומין בשאינו מינו [כמ"ו]:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 6:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:19:1)
-
-
-**בלבד שישלם מן היפה על הרע**
- שיהיה המין שמשלם יפה ממין שאכל:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 6:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/6:20:1)
-
-
-**לפיכך אם אכל קשואין של ערב שביעית**
- וכבר נתקשו קשואים של ששית ומשל שביעית אסור לשלם חובו דדמי לסחורה. ועוד הרי ספיחי שביעית אסורים. וכ"כ מפירות חו"ל אסור לשלם מדדמי ללקט שו"פ שמעולם לא היו ראויין להיות תרומה. ואפי' נימא כר' יוחנן בירושלמי דלחכמים [במשנה ה'] גם מלקט שכחה ופאה מותר לשלם. אם כן מותר לשלם גם מפירות ח"ל. מתני' מיירי קודם שהתיר רבי להביא ירק מחו"ל [ועי' רמב"ם תרומות פ"י הי"ח ורכ"מ שם]. מלבד שאם כבר הוכשרו הרי נטמאו מטומאת ארץ עובדי כוכבים איך יעשום תרומה להכי לא ישלם מין אחר רק ימתין וכו':
-
-
-
-## Chapter 7
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 7:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:1:1)
-
-
-**האוכל תרומה מזיד**
- בלא התראה דחייב מיתה בידי שמים. ולא מפטר מתשלומים דאי בהתרו בו מדלוקה אינו משלם:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 7:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:2:1)
-
-
-**משלם את הקרן**
- הכא כ"ע מודו דאינו משלם רק דמי תרומה:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 7:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:3:1)
-
-
-**התשלומין חולין**
- לפיכך אם וכו':
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 7:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:4:1)
-
-
-**משלמת את הקרן**
- כשאר גזלן וכסי' ב':
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 7:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:5:1)
-
-
-**ואינה משלמת את החומש**
- דאינה זרה מדאפשר שתחזור לבית אביה. וכיון שאינה משלמת החומש אין התשלומין נעשות תרומה ומותרת נמי לשלם בדמי'. וכיון שאין צריכה לשלם רק משום גזל א"כ אם היא תרומה שאין צריכה ליתנו לכהן כגון שירשתו מאביה כהן אין צריכה לשלם כלל:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 7:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:6:1)
-
-
-**ומיתתה בשרפה**
- בזנתה תחת בעלה ישראל:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 7:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:7:1)
-
-
-**נשאת לאחד מכל הפסולין**
- שמשנבעלה לחלל נתין ממזר ושאר פסולים. נאסרה בתרומה לעולם:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 7:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:8:1)
-
-
-**וחכמים אומרים זו וזו משלמות את הקרן ואינן משלמות את החומש**
- מדהיתה פ"א ראוי' לחזור:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 7:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:9:1)
-
-
-**המאכיל את בניו קטנים**
- שפטורים מתשלומים:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 7:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:10:1)
-
-
-****
- או או:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 7:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:11:1)
-
-
-**האוכל תרומת חוצה לארץ**
- היינו מבבל שהוא תקנת נביאים או ממצרים עמון ומואב שהוא תקנת חכמים [כידים פ"ד מ"ג] וכולן רק מדרבנן. ואפ"ה אוסרת תערובתה:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 7:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:12:1)
-
-
-**והאוכל פחות מכזית תרומה**
- דג' חלוקים יש. באכל כזית אף שאינו שוה פרוטה חייב קרן וחומש אם יש בחומש ש"פ. ובאין כזי' ושוה פרוטה חייב קרן ולא חומש והיינו בבא דהכא. ובאין כזי' ולא שוה פרוטה פטור מכלום:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 7:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:13:1)
-
-
-**אם רצה הכהן למחול אינו מוחל**
- דהתשלומין קודש ודין תרומה יש לו. אבל פשוט דרשאי הכהן לאחר שהפרישו לתתו לו במתנה שימכרנה לכל כהן שירצה בדמי תרומה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 7:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:14:1)
-
-
-**שתי קופות**
- פאססער מלאות תבואה:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 7:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:15:1)
-
-
-**הרי אני אומר לתוך של תרומה נפלה**
- אע"ג שאין בחולין רוב נגד הסאה דתרומה בזה"ז מד"ס. אבל בתרומה דאו' צריך עכ"פ רוב בחולין דאז ג"כ אסור התערובות רק מדרבנן. מיהו כ"ז ביש לתלות שנפלה לתרומה שאינה מתקלקלת ע"י הנפילה. וכ"כ א' טמא וא' טהור או א' דמוע וא' אינו דמוע תמיד תלינן בהמקולקל כבר. אבל בא' חולין וא' טבל או מעשר. לא תלינן שנפלה לטבל ולמעשר דמדהם מתקלקלים ג"כ ע"י נפילה זו. מה חזית לאסור הטבל טפי מהחולין:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 7:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:16:1)
-
-
-**ואיזו היא של חולין**
- הרי וודאי שניהן אסורין דבאיז' מהן נתלה שהיא של תרומ' ולא תתקלקל חבירתה:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 7:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:17:1)
-
-
-**אכל אחת מהן פטור והשניה נוהג בה כתרומה וחייבת בחלה**
- מספק:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 7:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:18:1)
-
-
-**ר' יוסי פוטרה**
- דהו"ל כדמוע דפטור מחלה:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 7:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:19:1)
-
-
-**אכל אחר את השניה פטור**
- דוקא בבאו לשאל זא"ז כ"א על עצמו:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 7:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:20:1)
-
-
-**ור' יוסי פוטר**
- נקט פלוגתי' במשנה ה' לרבותא דר' יוסי. דאע"ג שהתרומה בעין פוטר והדר נקט משנה ו' לרבותא דר"מ. דאף בתערובות מחייב. ותו נקט משנה ז' דאע"ג דאין ממשו' התרומה כאן כלל מחייב ר"מ. וגם אצטריך למנקטה לאשמעי' החילוק בין זרע כלה או לא:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 7:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:21:1)
-
-
-**מדמעות כקטנה שבשתיהן**
- כלעיל פ"ב מ"ב:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 7:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:22:1)
-
-
-**זרע את אחת מהן פטור**
- ר"ל הגדולין חולין. דכל זורע תרומה בשוגג יופך [כרפ"ט] ובלא הפך הגדולין תרומה:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 7:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:23:1)
-
-
-**בדבר שזרעו כלה**
- כחטין ושעורים:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 7:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:24:1)
-
-
-**ובדבר שאין זרעו כלה**
- כשום ובצלים:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 7:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/7:25:1)
-
-
-**אסור**
- והוא שזרע שניי' עד שלא קצר ראשונה:
-
-
-
-## Chapter 8
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 8:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:1:1)
-
-
-**האשה**
- בת ישראל נשואה לכהן:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 8:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:2:1)
-
-
-**שהיתה אוכלת בתרומה באו ואמרו לה מת בעליך או גרשך**
- אע"ג דאינה מתגרשת עד שיגיע גט לידה ואי בשעשתה שליח לקבלה. הרי מיד נאסרה בתרומה. דאפילו באמרה לשליח תקבלו במקום פלוני אמרי' שאינה מקפדת רק מראה מקום היא לו. ושמא מיד חוץ לעיר ימצא שליח לבעל ויתנו לה [כגיטין פ"ו מ"ז] י"ל דהכא מיירי באמרה לשליח לא תקבל גיטי רק במקום פלוני. ואז מותרת לאכל תרומה עד שיעור שיגיע שליח לאותו מקום ואמרו לה שקידם לשם ברכב וסוסים:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 8:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:3:1)
-
-
-**וכן העבד שהיה אוכל בתרומה ובאו ואמרו לו מת רבך**
- וירשו קרובו הזר:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 8:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:4:1)
-
-
-**רבי אליעזר מחייב קרן וחומש ורבי יהושע פוטר**
- מיירי באכלה חמץ בע"פ דזמנה בהול לבערה והו"ל אנוס [יבמות ל"ד א' ועי' מ"ש בס"ד לע"ל פ"ו סי' א']:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 8:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:5:1)
-
-
-**ור' יהושע מכשיר**
- דכתיב ברך ה' חילו לשון חלל. אעפ"כ פועל ידיו תרצה:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 8:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:6:1)
-
-
-**וכולם שהיתה תרומה בתוך פיהם רבי אליעזר אומר יבלעו**
- וישלם קרן וחומש. ודוקא עבד ואשה דמתחלה בהיתר אכלו. משא"כ בן גרושה וחלוצה דמעולם לא הותר בה מודה ר"א דיפלוט:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 8:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:7:1)
-
-
-**אמרו לו נטמאת**
- או:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 8:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:8:1)
-
-
-**ונטמאת תרומה**
- והטומאה אירע אחר שהכניסה לפיו דוגמא דאשה ועבד לעיל:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 8:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:9:1)
-
-
-**טמא היית**
- מכבר דלא הותר בה מתחלה:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 8:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:10:1)
-
-
-**או שטעם טעם פשפש**
- וואנצע. וה"ה שאר דבר מאוס מותר לפלטה דבכה"ג לא חיישי' להפסד הקדש ותרומה:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 8:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:11:1)
-
-
-**היה אוכל באשכול**
- אכילת עראי קודם שעישר:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 8:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:12:1)
-
-
-**ונכנס מן הגנה לחצר**
- וחצר קובע למעשר לאסור אפילו אכילת עראי:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 8:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:13:1)
-
-
-**רבי אליעזר אומר יגמור**
- ר"ל יחזור לגינה ויגמור מדהתחיל בהיתר:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 8:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:14:1)
-
-
-**ורבי יהושע אומר לא יגמור**
- אפילו בגנה:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 8:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:15:1)
-
-
-**חשיכה לילי שבת**
- שאכל עראי בע"ש וחשכה לו. והרי שבת ג"כ קובע למעשר כחצר:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 8:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:16:1)
-
-
-**רבי יהושע אומר יגמור**
- למ"ש:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 8:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:17:1)
-
-
-**יין של תרומה שנתגלה ישפך**
- דאסור לכל תשמיש. ואפילו לשתיית בהמה טהורה דלאכילה עומדת דשמא שתתן נחש:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 8:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:18:1)
-
-
-**ואין צריך לומר של חולין**
- ולדידן מותר [כי"ד קט"ז]:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 8:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:19:1)
-
-
-**ושאר כל המשקין מותרים**
- דאין נחש שותה מהן:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 8:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:20:1)
-
-
-**כמה ישהו**
- מגולין:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 8:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:21:1)
-
-
-**כדי שיצא הרחש**
- הנחש:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 8:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:22:1)
-
-
-**ממקום קרוב**
- מחורו שתחת אוזן הכלי. ואע"ג שאין נראה שם חור יש נחש דק כשערה [חולין ד"י]:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 8:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:23:1)
-
-
-**וישתה**
- וא"ת כיון דצריך שיהיה הארס ניכר [וכמשנה ה'] א"כ אף כששהה כשיעור זה או כשלא שהה שיעור זה לבדק אם ניכר ארס במשקה או לא. ואם לא ניכר בו ארס אף כששהה נשתרי. י"ל דנ"מ ברוצה לשתות בליל' אסור לשתות כששהה. א"נ דהא קמ"ל דבששהה צריך לבדוק אם ניכר ארס במשקין. וגם אילה"ק אם הארס ניכר למה לא מהני סינון [כמ"ז] נבדק אחר הסינון אם ניכר עוד שם ארס. י"ל דבהיה שם ארס חיישינן לאחר הסינון אולי נשארו שם צחצוחי ארס. [אולם שהארס צריך שיהיה ניכר כך הוא ל' הרמב"ם [פי"א משמירת הנפש]. ולכאורה יש לתמוה. הרי מים רבים לא יכלו לכבות הכרת הארס. ול"מ נ"ל דעד שתאבד המרה היינו שתאבד טעמיה וכחה. ואפשר דביטול ס' מהני. ואפשר דזה נמי כוונת הרמב"ם במלת היכר. דהיינו הכרת כח הארס ע"י ביטול רבוי המשקה]:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 8:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:24:1)
-
-
-**שיעור המים המגולין**
- שיהיו מותרים:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 8:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:25:1)
-
-
-**כדי שתאבד בהם המרה**
- שלא יהיה הארס ניכר בהן:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 8:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:26:1)
-
-
-**רבי יוסי אומר בכלים כל שהן**
- אפי' מרובין אסורים:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 8:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:27:1)
-
-
-**ובקרקעות ארבעים סאה**
- וביותר ממ' סאה אין לחוש לגלוי. דס"ל דהקרקע מבטלת כח הארס כשהמים הם מ' סאה. ולת"ק בין בתלושין ובין במחוברין סגי בכדי שתאבד בהם המרה:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 8:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:28:1)
-
-
-**נקורי**
- אויסגעפיקט:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 8:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:29:1)
-
-
-**תאנים וענבים וקשואין**
- גורקען:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 8:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:30:1)
-
-
-**והדלועין**
- קירביסע:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 8:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:31:1)
-
-
-**והאבטיחים**
- מעלאנען:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 8:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:32:1)
-
-
-**והמלפפונות**
- ציטראנען קירביס:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 8:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:33:1)
-
-
-**אפי' הם ככר**
- ככר הוא ס' מנה [כפ"א דשביעית מ"ב] ורצונו לומר אע"ג שהאילן מרובה בפירות וכולן נקורי' לא אמרינן א"א לנחש לנקר כולם:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 8:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:34:1)
-
-
-**אחד גדול ואחד קטן**
- ר"ל בין שהפרי גדול או קטן. וי"א דככר ר"ל שהפרי גדול וא' גדול וא' קטן ר"ל שהנקב גדול או קטן:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 8:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:35:1)
-
-
-**אחד תלוש ואחד מחובר**
- לר' יוסי במשנה ה' איצטריך דבאילן לא אמרי' דארץ מבטל כח הארס:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 8:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:36:1)
-
-
-**כל שיש בו**
- בהפרי:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 8:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:37:1)
-
-
-**ליחה**
- זאפט:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 8:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:38:1)
-
-
-**אסור**
- דמתערב ע"י הזאפט בכל הפרי:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 8:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:39:1)
-
-
-**ונשוכת הנחש**
- בהמה שנשכה נחש:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Terumot 8:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:40:1)
-
-
-**אסורה מפני סכנת נפשות**
- ולא משום טריפה ונ"מ דאפילו ס"ס אסור. ועוד דאע"ג דכל מאכל מסוכן בטל בס' כשאר איסור. עכ"פ נ"ל דלא בטל ברוב:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Terumot 8:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:41:1)
-
-
-**המשמרת של יין**
- באטטיג לסנן היין:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Terumot 8:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:42:1)
-
-
-**אסורה משום גלוי**
- אפי' הכלי התחתון שהוא מכוסה דהארס עובר במסננת:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Terumot 8:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:43:1)
-
-
-**רבי נחמיה מתיר**
- דאין הארס עובר. ונ"ל דלא פליגי במציאות. דא"כ נבדקה אם נשאר צף או לא. ודוחק לומר דלר"נ נשאר צף אף שאינו נראה. אלא לכ"ע נשאר צף אלא דלת"ק אעפ"כ הדק שבארס עובר בהמשמרת והוא אפשר שיזיק ואע"ג שהרבה שתו ולא מתו אינה ראי' דאעפ"כ אפשר שיזיק לאדם שאין טבעו חזק [כש"ס ע"ז ד"ל ע"ב]:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Terumot 8:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:44:1)
-
-
-**חבית של תרומה שנולד בה ספק טומאה**
- ברה"י הרי וודאי טמא וברה"ר הרי וודאי טהור. רק הכא מיירי בב' חביות ברה"י וא"י איזה נטמא. דבכה"ג שוודאי א' טהורה שתיהן תלויות מספק:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Terumot 8:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:45:1)
-
-
-**רבי אליעזר אומר אם היתה מונחת במקום תורפה**
- מקום הפקר ושבקל תטמא שם:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Terumot 8:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:46:1)
-
-
-**יניחנה במקום המוצנע**
- דמחוייב לשמרה שלא תטמא טומאת וודאי:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Terumot 8:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:47:1)
-
-
-**ואם היתה מגולה יכסנה**
- שלא תאסר ע"י נחש:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Terumot 8:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:48:1)
-
-
-**ורבי יהושע אומר אם היתה מונחת במקום מוצנע יניחנה במקום תורפה**
- דעכשו לאכילה אינה ראויה שמא טמאה היא ולזילוף ג"כ לא שמא טהורה היא ואסור לאבדה הלכך יניחנה בהפקר אולי תטמא ותהא ראויה לזילוף:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Terumot 8:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:49:1)
-
-
-**ואם היתה מכוסה יגלנה**
- מרש"י [פסחים ט"ו א'] משמע דתרוויי' לענין גרמת טומאה ורשאי קאמר דמותר לו להניחה במקום הפקר וגם רשאי לגלותה. אע"ג שע"י זה או זה מצוי טפי שתתטמא מאילו היתה מכוסה ומונחת במקום המוצנע. ול"מ הי' נ"ל דהנחתה במקום התורפה היינו גרם שתטמא. והגלוי מכסוייה היינו כדי שיהא בו חשש שתיית נחש כדי שיהא רשאי לשפכה [כמ"ד]. ור' יהושע לאו היתירא רק חיובא קאמר דס"ל דכיון דתלויה היא. ואינו רשאי לשתותה או לאכלה וגם לא לאבדה בידים להכי חיישי' שיבא בה לידי תקלה [פסחים ד"ל ע"ב]. לפיכך אם הוא משקה שאפשר בה חשש שתיית נחש יגלנה וכשיתעלם ממנה רגע יהיה מותר לו לשפכה. ואם הוא מאכל או משקה שא"א חשש זה [כמ"ד] אז עכ"פ יניחנה במקום הפקר. אולי תטמא וודאי ויהיה רשאי לשרפה. מיהו כשהיא בת חששת שתיית נחש לא סגי לי' שיניחנה במקום הפקר דחשש רחוק הוא דמי יודע מתי תתטמא עי"ז וודאי. אבל כשיגלנה בשעה מועטת יהיה יכול לשרפה ולא יבא לידי תקלה ביני ביני:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Terumot 8:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:50:1)
-
-
-**רבן גמליאל אומר אל יחדש בה דבר**
- לא יגרום לה טומאה וגם א"צ לשמרה:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Terumot 8:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:51:1)
-
-
-**חבית**
- של תרומה טהורה:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Terumot 8:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:52:1)
-
-
-**שנשברה בגת העליונה**
- מקום עצירת ענבים:
-
-
-
-### Seif 53
-
-###### Yachin on Mishnah Terumot 8:53:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:53:1)
-
-
-**והתחתונה**
- הבור שהיין יורד לתוכו מהגת:
-
-
-
-### Seif 54
-
-###### Yachin on Mishnah Terumot 8:54:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:54:1)
-
-
-**טמאה**
- שהיו שם חולין טמאים פחות מק' נגד החבית:
-
-
-
-### Seif 55
-
-###### Yachin on Mishnah Terumot 8:55:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:55:1)
-
-
-**מודה ר' אליעזר ור' יהושע שאם יכולים להציל ממנה**
- מחבית התרומה:
-
-
-
-### Seif 56
-
-###### Yachin on Mishnah Terumot 8:56:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:56:1)
-
-
-**רביעית בטהרה יציל**
- ר"ל צריך לחזור אחר כלים טהורים להציל ואף שבתוך כך ירד מהתרומה להחולין ויתטמא ויאסר כל שבבור אפילו לכהן:
-
-
-
-### Seif 57
-
-###### Yachin on Mishnah Terumot 8:57:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:57:1)
-
-
-**ואם לאו**
- שאין כלים טהורים בנמצא:
-
-
-
-### Seif 58
-
-###### Yachin on Mishnah Terumot 8:58:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:58:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:58:1)
-
-
-**ר' אליעזר אומר תרד ותטמא ואל יטמאנה בידיו**
- לקבלה בכלים טמאים כדי להציל החולין שבבור:
-
-
-
-### Seif 59
-
-###### Yachin on Mishnah Terumot 8:59:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:59:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:59:1)
-
-
-**שנשפכה**
- שנשבר החבית והשמן הולך לאבוד ולא נקט כביין שנשברה בבית הבד וכו' דהכא גבי שמן בכה"ג כ"ע מודו שלא יטמא ביד דאף שיתטמא כשירד לתחתון הפסד מועט הוא דחזי להדלקה כשיתנו לכלי מאוס דלא ליתי בי' ידי תקלה משא"כ ביין הפ"מ הוא כשיתטמא דלא חזי לזילוף כשיתנו לכלי מאוס:
-
-
-
-### Seif 60
-
-###### Yachin on Mishnah Terumot 8:60:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:60:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:60:1)
-
-
-**ר' אליעזר אומר תרד ותבלע**
- ר"ל תשקע בארץ:
-
-
-
-### Seif 61
-
-###### Yachin on Mishnah Terumot 8:61:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:61:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:61:1)
-
-
-**ואל יבלענה בידיו**
- ר"ל לא יצל לקלטו להדלקה בידים שהן שניות לטומאה:
-
-
-
-### Seif 62
-
-###### Yachin on Mishnah Terumot 8:62:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:62:1)
-
-
-**ועל זו ועל זו**
- על הנולד בה ס' טומאה ועל ההולכת לאבוד:
-
-
-
-### Seif 63
-
-###### Yachin on Mishnah Terumot 8:63:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:63:1)
-
-
-**רבי יהושע אומר יניח לפניו אחת מהן על הסלע**
- ולא יתנה לו בידים:
-
-
-
-### Seif 64
-
-###### Yachin on Mishnah Terumot 8:64:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:64:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:64:1)
-
-
-**וכן נשים שאמרו להם עובדי כוכבים תנו אחת מכם ונטמא**
- בבעילת אונס:
-
-
-
-### Seif 65
-
-###### Yachin on Mishnah Terumot 8:65:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:65:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/8:65:1)
-
-
-**ואם לאו הרי אנו מטמאים את כולכם יטמאו את כולן ואל ימסרו להם נפש אחת מישראל**
- דאין דוחין נפש מפני נפש וה"ה באומרי' תנו לנו א' מכם ונהרגנו. מיהו ביחדו ואמרו תנו לנו פלונ' או פלונ'. באשה לכ"ע שרו למסרה כדי להציל האחרות מלהתטמא. אבל באיש להרגו י"א שאע"ג שיחדוהו אסור למסרו אא"כ חייב מיתה מדינא מדפשע בנפשו. וי"א דגם באין חייב מיתה מותר למסרו כשיחדוהו והכי קיי"ל [י"ד קנ"ז מ"א]:
-
-
-
-## Chapter 9
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 9:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:1:1)
-
-
-**הזורע תרומה שוגג יופך**
- מותר לו להפוך במחרישה לעקור השרשים כדי לזרוע במקומו חולין:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 9:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:2:1)
-
-
-**ומזיד יקיים**
- משום קנסא והגדולין תרומה [וט"ס יש בירושלמי וכ"מ בה' שנות אלי']:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 9:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:3:1)
-
-
-**ובפשתן מזיד יופך**
- אפי' הביא שליש חייב להפכן דמדעיקר זריעתן לקסמין חיישי' שמא יכשל להנות מקסמין דסבור דהזרע לבד תרומה ואע"ג דבכל טבל הקשין מותרים הכא שאני דהזרע תרומה היה. מיהו לרמב"ם [פי"א מתרומה ה"כ] גם זה קנס' שלא יתכוון ויזרע להנות מהקשין:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 9:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:4:1)
-
-
-**אמר לו ר' עקיבא אם כן לא ילקטו אלא טהורים**
- דלמא אכלי לה בטה"ג ולר"ט כהן זהיר בטומאה. מיהו לנגיעה כ"ע לא חיישינן דהרי לא הוכשרו דהרי הטל הוא א' מז' משקין המכשירין. והרי לא מעצר כרפ"ק דתענית ואי ס"ד דיש הכשר במחובר למה כתב רחמנא וכי יותן מים על זרע והרי הכל מוכשר. ורק שיחמץ דבר משכח"ל במחובר [כפסחים ל"ג א'] ואפ"ה יאכלו ישראל מצה בפסח דכל אגב מדלייהו לא מחמצו והטל נוזל ויורד [כפסחים ד"מ ע"א]:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 9:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:5:1)
-
-
-**וחייבת במעשרות**
- שם מעשרות כולל בכל מקום תרומה ותמ"ע כמו כלל אמרו במעשרות מאימתי פירות חייבים במעשרות. וכן בכולהו תלמודא עד שיפרטו לך:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 9:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:6:1)
-
-
-**ועניי ישראל מוכרין את שלהם לכהנים בדמי תרומה**
- והוא הדין הלוי מוכר המעשר לכהן. ולא חיישי' שישכחו ויתנו לפיהן וכלעיל מ"ב מדאין להם שום התעסקות בשעה שיקבלו המעשר:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 9:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:7:1)
-
-
-**החובט**
- מכה במקלות על שבלי תרומה:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 9:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:8:1)
-
-
-**משובח**
- שלא יצטרך לחסום הבהמה כשתדוש מדאסורה בתרומה אם אינה של כהן:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 9:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:9:1)
-
-
-**תולה כפיפות**
- סל:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 9:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:10:1)
-
-
-**בצוארי בהמה ונותן לתוכן מאותו המין**
- שדש:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 9:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:11:1)
-
-
-**גדולי תרומה תרומה**
- מד"ס שלא ישהה תרומה טמאה אצלו כדי לזרעה וביני ביני יטעה ויאכלנה ומדתקנו שתשאר תרומה אף שנטהרה בזריעה על כל פנים מדדמי תרומה בזול אינו מטריח לזרע' [כתו' שבת די"ז ב]. ואפי' בדבר שזרעו כלה גידולי תרומה תרומה [רש"י פסחים דל"ד א] וכן מוכח מדקא' אבל הטבל וכו' דע"כ מיירי בזרעו כלה כמ"ו:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 9:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:12:1)
-
-
-**וגדולי גדולין**
- בחזר וזרע הגדולי':
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 9:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:13:1)
-
-
-**חולין**
- ודוקא בזרעו כלה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 9:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:14:1)
-
-
-**אבל הטבל**
- דרובן חולין:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 9:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:15:1)
-
-
-**וספיחי שביעית**
- דלא שכיחי:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 9:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:16:1)
-
-
-**והבכורים**
- דמדאינן בכל המינין ג"כ הו"ל כאינן מצויין. ומיירי בזרען חוץ לירושלי' וכן מיירי מע"ש דלקמן במשנ':
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 9:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:17:1)
-
-
-**גדוליהן חולין**
- ודוקא בדבר שזרעו כלה וכמשנה ו:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 9:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:18:1)
-
-
-**גדולי הקדש ומעשר שני**
- אפי' אין זרען כלה:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 9:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:19:1)
-
-
-**ופודה אותם בזמן זרעם**
- ר"ל פודה כל התבוא' לתת רק דמים ששוה בזמן שזרעה דהיינו דמי הסאה שזרע:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 9:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:20:1)
-
-
-**מאה לגנה**
- ערוגות:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 9:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:21:1)
-
-
-**ואחת של חולין**
- ונתערבו:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 9:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:22:1)
-
-
-**כולן מותרין בדבר שזרעו כלה**
- אף דאין ביטול במחובר וכדמסיק בגדולי תרומה הקילו:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 9:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:23:1)
-
-
-**ואחת של תרומה כולן אסורין**
- דאין ביטול במחובר. מדהו"ל קבוע דכמחצה על מחצה דמי [ועי' רש"י גיטין נ"ד ב' ד"ה הר"ז לא ילקט]:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 9:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:24:1)
-
-
-**הטבל**
- שנתמרח בכרי והוקבע למעשר וזרעו. והשתא מפרש לטבל שבמשנה ד' דמותר בשזרעו:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 9:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:25:1)
-
-
-**גדוליו מותרין**
- לאכלן עראי אף קודם שיחזור ויוקבע למעשר כיון שכבר הוקבע קודם שזרעו:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 9:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:26:1)
-
-
-**כגון הלוף**
- מין בצל:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 9:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:27:1)
-
-
-**והשום**
- קנאבלויך:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 9:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:28:1)
-
-
-**ר' יהודה אומר השום כשעורים**
- דזרען כלה מהר מאד. וי"א דר"ל דוקא בזרע שום גדול כשעורה אין זרעו כלה משא"כ בפחות מזה. ולפי' קמא ק"ל וכי פליגי במציאות נבדקיני' אם זרעו כלה או לא וצ"ע:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 9:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:29:1)
-
-
-**המנכש**
- יאֶטען שתולש עשבים רעי' מבין הצמחים:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 9:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:30:1)
-
-
-**עם העובד כוכבים בחסיות**
- צוויבעל פריכטע שאין זרען כלה:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 9:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:31:1)
-
-
-**אף על פי שפירותיו טבל**
- דהרי קיי"ל אין קנין לעובד כוכבים בא"י להפקיע ממעשר ואף דעכ"פ מרוחו פוטר מדאורייתא. עכ"פ מדרבנן אינו פוטר [כראב"ד ספי"א ממעשרות] והרי לפ"ז זרע העובד כוכבים טבל. ולהרמב"ם [פ"א מתרומ' ה"י] דס"ל דמרוח עובד כוכבים גם מדרבנן פטור ממעשרות צ"ל דהא דנקט הכא דפירותיו טבל היינו בשזרע העובד כוכבים החסיות קודם שמרחן:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 9:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:32:1)
-
-
-**אוכל מהם עראי**
- דאע"ג דגדולי טבל בדבר שאין זרעו כלה אסור. והרי חסיות כך הן. אפ"ה כיון דמרוח עובד כוכבים רק מדרבנן אינו פוטר. לא גזרו באכילת עראי בהן. ולהרמב"ם הנ"ל דהכא בלא מרחו עובד כוכבים מיירי. וא"כ הרי הוא טבל דאו'. א"כ לכאורה ק' הרי בטבל דאו' כשאין זרעו כלה גדוליו אסורים אלא די"ל דהא דבשאין זרעו כלה גידוליו אסורים היינו רק מדרבנן. והכא בזרע עובד כוכבים ואכילת עראי לא גזרו:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 9:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:33:1)
-
-
-**שתילי**
- קרייטער פפלאנצען:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 9:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:34:1)
-
-
-**תרומה שנטמאו שתלן טהרו מלטמא ואסורין מלאכול**
- אפי' לכהן מצד מעלה:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 9:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:35:1)
-
-
-**עד שיגום את האוכל**
- ר"ל עד שיחתוך מהצמח כל הראוי לאכילה. ומה שגדל אח"כ מותר דהשורש אינו מקט"ו:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 9:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/9:36:1)
-
-
-**רבי יהודה אומר עד שיגום וישנה**
- שיחתוך גם הגדל אחר שחתך פעם א':
-
-
-
-## Chapter 10
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 10:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:1:1)
-
-
-**בצל שנתנו בתוך עדשים**
- בצל תרומה. בעדשי' חולין והעדשי' כבר נתבשלו. וכשהיו חמים ויבשים נתן לתוכו הבצל:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 10:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:2:1)
-
-
-**אם שלם מותר**
- העדשי' ואף דבכל חם בחם בלא רוטב צריך כדי נטילה [כסוף פרק יא דזבחים] הכא עדשים מבושלין טבען לצפד ולצמצם את הבצל ואינו בולע ופולט [ותמהני אר"ש דמוקי למתני' בעדשים צוננות. והרי בירושלמי מוקי לה ביבש ותו אם כן קשה לי בצונן יבש אפי' בשאר תבשיל מהכ"ת שיאסר]:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 10:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:3:1)
-
-
-**ואם חתכו בנותן טעם**
- דטועם הכהן להחולין דביש בהם טעם התרומה אסור:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 10:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:4:1)
-
-
-**ושאר כל התבשיל**
- שנתן לתוכן בצל וא' מהן תרומה:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 10:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:5:1)
-
-
-**בין שלם בין מחותך כנותן טעם**
- ר"ל בלח בששים ובחם בחם בלא רוטב סגי בכדי נטילה. או בזה ובזה יטעמנו הכהן אם יש בו טעם הבצל:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 10:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:6:1)
-
-
-**רבי יהודה מתיר בצחנה**
- דגי' כבושין בציר שנתן לתוכן בצל תרומה נוטל הבצל והצחנה מותר:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 10:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:7:1)
-
-
-**שאינו אלא ליטול את הזוהמא**
- שהבצל שואב פסולת הצחנה ואינו נ"ט לתוכה כשהוא שלם:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 10:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:8:1)
-
-
-**תפוח**
- תרומה:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 10:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:9:1)
-
-
-**שרסקו**
- צערריעבען:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 10:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:10:1)
-
-
-**ונתנו לתוך עיסה**
- של חולין:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 10:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:11:1)
-
-
-**אף על פי שהבאישו מימיו**
- ע"י השעורים:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 10:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:12:1)
-
-
-**מותרין**
- דנטל"פ מותר. אף דבכה"ג משביח ולבסוף פוגם כמבואר בירושל'. ולא קיי"ל כן [י"ד קיג]:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 10:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:13:1)
-
-
-**הרודה**
- הוציא מהתנור:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 10:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:14:1)
-
-
-**ורבי יהודה מתיר**
- פליגי אי ריחא מלתא היא:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 10:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:15:1)
-
-
-**מפני שהשעורים שואבות**
- ממשות היין וקיי"ל דבפת חטין דוקא בב' לריעות' נאסר דהיינו בפת חמה וחבית פתוחה והפת מונח נגד פתח המגופה. אבל בשעורין אפי' בחדא לריעותא נאסר [י"ד ק"ח ס"ד]:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 10:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:16:1)
-
-
-**תנור שהסיקו בכמון**
- קיממעל:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 10:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:17:1)
-
-
-**שאין טעם כמון אלא ריח כמון**
- דריחא לאו מלתא בדיעבד [י"ד ק"ח] ואף דהכא שהסיקו בתרומה וכל הנאה של כלוי אסור בתרומה לזר [כתו' פסחים דל"ד א'] היינו לכתחלה אבל בדיעבד מותר:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 10:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:18:1)
-
-
-**תלתן**
- פענכעל:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 10:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:19:1)
-
-
-**במעשר שני**
- אם היה תלתן תרומה ומע"ש משערין אם וכו':
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 10:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:20:1)
-
-
-**אם יש בזרע כדי ליתן טעם אבל לא בעץ**
- אף שגם העץ נ"ט אינו מצטרף לאסור היין דעץ אינו קדוש בתרומה ואף דבהקדישו בפירוש הו"ל תרומה חומרא בעלמא הוא:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 10:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:21:1)
-
-
-**והקדש**
- אם הי' התלתן א' מג' אלו:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 10:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:22:1)
-
-
-**כדי ליתן טעם**
- דגם עצן אסור ואף דבשביעית אין קדושה בעצים דהסקה הכא שאני דטעם עצו ופריו שוה:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 10:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:23:1)
-
-
-**מי שהיו לו חבילי תלתן בכלאי הכרם ידלקו**
- שאף העץ אסור בהנאה וטעון שריפה:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 10:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:24:1)
-
-
-**כותש**
- אבשטאסען. ור"ל דרשאי לכתוש הזרע מהשרביטין כדי להפריש מהזרע לבד:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 10:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:25:1)
-
-
-**ומחשב כמה זרע יש בהם**
- דת"ג נתנה באומד:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 10:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:26:1)
-
-
-**אם הפריש**
- קודם כתישה:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 10:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:27:1)
-
-
-**אלא נותן העץ עם הזרע**
- מדקרא עליו שם תרומה וטעם עצו ופריו שוה. ומ"מ אינו קדוש בתרומה כלעיל סי' כ':
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 10:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:28:1)
-
-
-**זיתי חולין שכבשן**
- במי מלח:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 10:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:29:1)
-
-
-**פצועי**
- כתושי' ור"ל בין שהיו הזיתים פצועי וכו':
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 10:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:30:1)
-
-
-**או במי תרומה**
- משקין מפירות תרומה. שכבש בהן זיתי חולין פצועים:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 10:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:31:1)
-
-
-**אבל שלימי חולין עם פצועי תרומה מותר**
- דשלמים אינן בולעין אבל פולטין:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 10:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:32:1)
-
-
-**כל גרב**
- חבית:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 10:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:33:1)
-
-
-**שהוא מחזיק סאתים אם יש בו**
- ר"ל אם נתערב בהחבית:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 10:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:34:1)
-
-
-**משקל עשרה זוז ביהודה שהן חמש סלעים בגליל**
- דמשקל יהודה הוא כפל מגליל נמצא שהן כ' של גליל וזוז הוא דינר וד' דינרין הוא סלע. נמצא הן ה' סלעים גליל:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 10:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:35:1)
-
-
-**דג טמא**
- והשאר ציר דג טהור דהו"ל א' מתתק"ס דסאה כ"ד לוגין ולוג ב' ליטרות[ודלא כרש"י עירובין דכ"ט א' דלוג הוא ליטרא] וליט' ק' זוז נמצא סאתים צ"ו מאות זוז וי' זוז הוא חלק תתק"ס בצ"ו מאות:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 10:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:36:1)
-
-
-**צירו אסור**
- דאף דכל האיסורים בטלין בס' בציר שהוא חריף ונרגש מאד אחמרו בה רבנן [כרל"מ פט"ו ממ"א]:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 10:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:37:1)
-
-
-**ר' יהודה אומר רביעית**
- רביעית הלוג:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 10:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:38:1)
-
-
-**בסאתים**
- הוא אחד מקצ"ב. ואף דלר"י מין במינו לא בטיל ציר שהוא מד"ס קילא. ואנן קיי"ל דבטל בס' [כי"ד פ"ג]:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 10:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:39:1)
-
-
-**חגבים טמאי' שנכבשו עם חגבים טהורי' לא פסלו את צירם**
- דאינו רק לחלוחית בעלמא:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Terumot 10:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:40:1)
-
-
-**העיד רבי צדוק על ציד חגבים טמאים שהוא טהור**
- פי' בלי תערובות מותר והכי קיי"ל [רמב"ם פ"ג ממ"א]:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Terumot 10:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:41:1)
-
-
-**כל הנכבשים זה עם זה**
- ירק תרומה עם חולין:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Terumot 10:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:42:1)
-
-
-**מותרים**
- אף דקיי"ל כבוש כמבושל [כי"ד ק"ה] וכ"כ תנינן ספ"ז דשביעית וורד חדש שכבשו ביין ישן וכו' נאסר בכבישה וכ"כ תנינן שם פ"ט מ"ה הכובש ג' כבשים וכו' כבישה אוסרת וכ"כ תנינן בפרקן מ"ז דבכבש פצועי חולין עם תרומה נאסרו הכא שאני דהו"ל תרי דרבנן דתרומת ירק דרבנן ודמוע נמי דרבנן מדאיכא רוב וקילא הך תרי דרבנן דלית בה דררא דאיסור דאוריית' כלל כך נ"ל [ולאאמ"ו הגזצוק"ל דוקא במב"מ מקילינן הכא בכבש תדע מדאסרו טעם כמון בפת במ"ד]. וי"א דהכא בכל אסורים מיירי רק שלא כבשו שיעור כבישה דבמשקה חריף צריך כדי שיתננו על האור וירתיח [והוא י"ח מינוטען] ובאינו חריף צריך מעל"ע [כי"ד ק"ה] ולר"ת באינו חריף צריך ג"י מעל"ע ולא קיי"ל כיותי':
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Terumot 10:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:43:1)
-
-
-**אלא עם החסית**
- מיני בצלים דחריפי וכדמפרש ואזיל:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Terumot 10:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:44:1)
-
-
-**רבי יוסי אומר כל הנשלקים**
- הוא יותר מבישול [כתוי"ט מ"י] וכן מוכח לע"ד ממשנה עוקצין [פ"ב מ"ו]:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Terumot 10:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:45:1)
-
-
-**עם התרדים**
- ווייסקאהל:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Terumot 10:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:46:1)
-
-
-**אסורים**
- ופליג את"ק וס"ל דאפי' שלוק אינו אוסר בשאר ירקות רק בתרדין תרומה:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Terumot 10:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:47:1)
-
-
-**רבי שמעון אומר כרוב של שקיא**
- ר"ל קאהל הגדל בארץ יבישה שצריך להשקותה והוא חולין:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Terumot 10:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:48:1)
-
-
-**עם כרוב של בעל**
- ששלקו עם כרוב הגדל בארץ לחה שדי לה בגשמים [דהמטר נקרא בעל של הארץ שעל ידו יולדת גדולי קרקע]:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Terumot 10:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:49:1)
-
-
-**מפני שהוא בולע**
- ר"ל של שקיא נוח לבלוע:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Terumot 10:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:50:1)
-
-
-**רבי יהודה אומר כל המתבשלין זה עם זה**
- כל גידולי איסור והיתר שנתבשלו זע"ז:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Terumot 10:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:51:1)
-
-
-**מותרים**
- דאינן בולעין זמ"ז:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Terumot 10:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:52:1)
-
-
-**אלא עם הבשר**
- שבטבעו לפלוט ולבלוע. ולא קיי"ל כחד מהנך תנאי:
-
-
-
-### Seif 53
-
-###### Yachin on Mishnah Terumot 10:53:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:53:1)
-
-
-**ר' יוחנן בן נורי אומר הכבד אוסרת ואינה נאסרת**
- כבד טריפה שבשלה עם היתר אוסרתו. ואם בישל כבד כשירה עם איסור אינה נאסרת:
-
-
-
-### Seif 54
-
-###### Yachin on Mishnah Terumot 10:54:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:54:1)
-
-
-**מפני שהיא פולטת ואינה בולעת**
- דמטרוד' לפלוט דם לא בלעה והכי קיי"ל. ואנן נוהגין להחמיר אפי' כשירה שבשלה לבדה אם לא צלא' תחילה [י"ד סע"ג] דהרי אף שבבישול אינה נאסרת. עכ"פ בשליקה נאסרת ולא בקיאינן בין שליקה לבישול. מיהו לפ"ז בנכבשה במים מעל"ע ויש במים ס' נגדה מותרת כשיצלאנה דהרי כבוש גרע טפי אפי' מבישול וגם הכלי שנכבשו בתוכו מותר. דהרי יש ס' נגדה [פ"מ שם ובצ"צ ובמ"י ובתו"י סי' כ"ז מחמרי]:
-
-
-
-### Seif 55
-
-###### Yachin on Mishnah Terumot 10:55:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:55:1)
-
-
-**ביצה שנתבשלה בתבלין אסורין**
- כתרומה וערלה וכ"כ:
-
-
-
-### Seif 56
-
-###### Yachin on Mishnah Terumot 10:56:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:56:1)
-
-
-**אפילו חלמון**
- דאטטער וכ"ש החלבון שהוא בחוץ:
-
-
-
-### Seif 57
-
-###### Yachin on Mishnah Terumot 10:57:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/10:57:1)
-
-
-**ומי כבשים**
- מים שכבשו או שלקו בהן ירקות תרומה:
-
-
-
-## Chapter 11
-
-
-### Seif 1
-
-###### Yachin on Mishnah Terumot 11:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:1:1)
-
-
-**אין נותנים דבילה וגרוגרות**
- של תרומה:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Terumot 11:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:2:1)
-
-
-**לתוך המורייס**
- שומן דגים:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Terumot 11:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:3:1)
-
-
-**מפני שהוא מאבדן**
- כשסחטן למורייס ומשליכן משא"כ כשאכלן שרי:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Terumot 11:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:4:1)
-
-
-**למורייס**
- דלא לעבורי זוהמא לבד עביד כ"א גם לטעמ':
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Terumot 11:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:5:1)
-
-
-**ואין מפטמין**
- ווירצען:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Terumot 11:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:6:1)
-
-
-**את השמן**
- של תרומה בבשמים חולין דבלעי לשמן ולבסוף ישליכם. א"נ דשמן מפוטם לא חזי לאכילה כ"א לסיכה ונמצא מאבד לתרומה:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Terumot 11:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:7:1)
-
-
-**יינומלים**
- האניג וויין שמשים בו דבש ופלפלין ושותה הכל ביחד:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Terumot 11:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:8:1)
-
-
-**אין מבשלים יין של תרומה מפני שהוא ממעיטו**
- מתחסר בבשולו א"נ שאין רוב בנ"א רגילין לשתותו מבושל:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Terumot 11:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:9:1)
-
-
-**מפני שהוא משביחו**
- ר"ל מתקיים טפי. אף דחי עדיף טפי כספ"ב מ"ד ה' ו' ודו"ק:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Terumot 11:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:10:1)
-
-
-**דבש תמרים**
- בעבר ועשה מהן דבש:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Terumot 11:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:11:1)
-
-
-**וחומץ סתוניות**
- ווינטער טרויבען. שאין מתבשלים עד החורף ולכן עושים מהן חומץ:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Terumot 11:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:12:1)
-
-
-**ושאר כל מי פירות של תרומה**
- חוץ מיין ושמן:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Terumot 11:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:13:1)
-
-
-**רבי אליעזר מחייב קרן וחומש**
- לזר האוכלן דחשוב משקה:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Terumot 11:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:14:1)
-
-
-**ורבי יהושע פוטר**
- מחומש אבל קרן משלם ולכתחילה מודה דאסור. וטעמי דפוטר משום דלא חשיב משקה רק זיעה בעלמא הוא. מיהו באכל הפירות בעצמן. אע"ג שתרומתן מדרבנן לכ"ע חייב בקרן וחומש דכל דתיקון רבנן כעין דאו' תיקון [יומא דל"א א']:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Terumot 11:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:15:1)
-
-
-**ורבי אליעזר מטמא**
- לאלו:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Terumot 11:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:16:1)
-
-
-**משום משקה**
- דמכשרי ומק"ט ומטמאי לאחרים ככל ז' משקין:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Terumot 11:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:17:1)
-
-
-**אמר רבי יהושע לא מנו חכמים שבעה משקים כמוני פטמים**
- געווירץ קראֵמער. שמונה בשמים שלו שלא בדקדוק:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Terumot 11:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:18:1)
-
-
-**אלא אמרו שבעה משקין טמאים**
- מכשירי ומק"ט ומטמאין:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Terumot 11:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:19:1)
-
-
-**ושאר כל המשקין טהורין**
- אמקט"ו כלל [ועי' רמב"ם וראב"ד פ"א מאוכלין ה"ד]:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Terumot 11:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:20:1)
-
-
-****
- וכ"כ שאר וכו':
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Terumot 11:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:21:1)
-
-
-**אין סופגין ארבעים משום ערלה**
- בסחט לפרי ושתה מה שסחט:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Terumot 11:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:22:1)
-
-
-**אלא על היוצא מן הזיתים ומן הענבים**
- ומה שהקשו בתו' [פסחים דכ"ד ב' ד"ה אלא] הרי טעם כעיקר דאו' והניחו בתימה נ"ל דהיינו רק לאסור אבל לא לחייבו מלקות:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Terumot 11:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:23:1)
-
-
-**ואינו מטמא משום משקה**
- שיצא מפרי:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Terumot 11:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:24:1)
-
-
-**עוקצי**
- שטיעל:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Terumot 11:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:25:1)
-
-
-**תאנים וגרוגרות והכליסים**
- ציסער ערבזען. וי"א מין תאנה:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Terumot 11:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:26:1)
-
-
-**והחרובין**
- באקסהאָרן:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Terumot 11:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:27:1)
-
-
-**גרעיני תרומה**
- קערן. שבתוך הפרי שראויין לאכילה:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Terumot 11:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:28:1)
-
-
-**בזמן שהוא מכנסן**
- שלא הפקירן הכהן:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Terumot 11:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:29:1)
-
-
-**וכן עצמות הקדשים**
- הראויין לאכילה:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Terumot 11:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:30:1)
-
-
-**המורסן**
- גראָבע קלייע של תרומה:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Terumot 11:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:31:1)
-
-
-**מותר**
- לזרים:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Terumot 11:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:32:1)
-
-
-**סובין**
- פיינע קלייע:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Terumot 11:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:33:1)
-
-
-**של חדשות**
- בנטחן תוך ל' יום משנקצר הו"ל חדשות:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Terumot 11:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:34:1)
-
-
-**אסורות**
- דנשאר הרבה קמח דבוק בסובין:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Terumot 11:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:35:1)
-
-
-**ונוהג בתרומה כדרך שהוא נוהג בחולין**
- דלא הו"ל כמאבד תרומה כשמשליך מה שאינו ראוי לאכילה:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Terumot 11:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:36:1)
-
-
-**המסלת**
- שלוקט הסולת הנקי מהקמח:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Terumot 11:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:37:1)
-
-
-**אלא יניחנו במקום המוצנע**
- מדראוי קצת לאכילה:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Terumot 11:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:38:1)
-
-
-**מגורה**
- שפייכער:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Terumot 11:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:39:1)
-
-
-**אלא מכבד כדרכו**
- כמו שרגיל בחולין:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Terumot 11:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:40:1)
-
-
-**ונותן לתובה חולין**
- דמדלא חשיבי אין מתכוון לבטלן:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Terumot 11:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:41:1)
-
-
-**שנשפכה אין מחייבין אותו להיות יושב ומטפח**
- עם טפח שלו. אויפווישען. ובירושלמי אמרי' מדס"ל תרומה בזה"ז דרבנן לכן הקילו בכל הנך דמשנה ו' ז' ח':
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Terumot 11:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:42:1)
-
-
-**המערה**
- מריק משקה תרומה:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Terumot 11:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:43:1)
-
-
-**מכד לכד ונוטף שלש טפים**
- טפה אחר טפה כדרך הכלי כשהורק:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Terumot 11:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:44:1)
-
-
-**נותן לתוכה חולין**
- וא"צ לקנחה:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Terumot 11:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:45:1)
-
-
-**הרכינה**
- ר"ל ואם הטה החבית אח"כ:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Terumot 11:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:46:1)
-
-
-**ומיצה**
- ומיצה וכינס מה שנשאר בו אחר הטפת ג' טפים הנ"ל:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Terumot 11:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:47:1)
-
-
-**וכמה תהא בתרומת מעשר של דמאי**
- שהפרשתה בספק וטמאה מטומא' ע"ה:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Terumot 11:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:48:1)
-
-
-**ויוליכנה לכהן**
- אפי' תרומה דאוריי' והיא טהורה א"צ להטריח א"ע להביאה להכהן אלא הכהן יבוא ויטלנה. אלא ר"ל שיסבב שתבוא ליד כהן ולא תאבד:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Terumot 11:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:49:1)
-
-
-**אחד משמנה לשמינית**
- הוא ס"ד שבלוג או שפ"ד שבביצה [והוא קורטוב שנזכר בכ"מ] אז אינו רשאי להפקירו רק שא"צ להטריח ולהביאו הוא לכהן. אבל בפחות מזה מאבדו בידים מיהו בטהור או בוודאי טבול לתמ"ע אפי' טמא. אז אפי' הוא מעט אינו רשאי לאבדו. וזכר זה כאן מדאיירי נמי לעיל בשאר דברים שא"צ לחוש לפסידו דכהן במעוטן:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Terumot 11:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:50:1)
-
-
-**כרשיני**
- וויקקען. דחייבים בתרומה מדחזו עכ"פ ע"י הדחק למאכל אדם דאל"כ פטור מתרומה:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Terumot 11:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:51:1)
-
-
-**ולתרנגולים**
- אבל מאכל תרומה שעיקרו לאדם אסור לבהמה:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Terumot 11:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:52:1)
-
-
-**ישראל ששכר פרה מכהן מאכילה כרשיני תרומה**
- אף דמזונותי' על ישראל אנן סהדי מדיכול הישראל ליתן הכרשיני' לכהן אחר ניחא לי' לבעל הפרה שיהי' כאילו כבר זכה בתרומה ושיאכילנה מאלו כדי שיאכילנה ברווח:
-
-
-
-### Seif 53
-
-###### Yachin on Mishnah Terumot 11:53:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:53:1)
-
-
-**לא יאכילנה כרשיני תרומה**
- דאין אומרים שכירות ליומא ממכר הוא רק גבי אונאה בשכירות מדכתיב גבי' ממכר יתירה [כתו' ב"מ דנ"ו ב' וע"ז דט"ו א']:
-
-
-
-### Seif 54
-
-###### Yachin on Mishnah Terumot 11:54:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:54:1)
-
-
-**ישראל ששם פרה מכהן**
- ששמה כמה שוה עתה בכחישותה ומפטמ' ישראל וחולקין אח"כ השבח:
-
-
-
-### Seif 55
-
-###### Yachin on Mishnah Terumot 11:55:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:55:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:55:1)
-
-
-**לא יאכילנה כרשיני תרומה**
- דהו"ל כבהמת ישראל:
-
-
-
-### Seif 56
-
-###### Yachin on Mishnah Terumot 11:56:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:56:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:56:1)
-
-
-**וכהן ששם פרה מישראל מאכילה כרשיני תרומה**
- דמדשמה נעשת כשלו:
-
-
-
-### Seif 57
-
-###### Yachin on Mishnah Terumot 11:57:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:57:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:57:1)
-
-
-**מדליקין שמן שרפה**
- תרומה טמאה שעומד לשריפה:
-
-
-
-### Seif 58
-
-###### Yachin on Mishnah Terumot 11:58:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:58:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:58:1)
-
-
-**בבתי כנסיות ובבתי מדרשות ובמבואות**
- גאססען:
-
-
-
-### Seif 59
-
-###### Yachin on Mishnah Terumot 11:59:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:59:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:59:1)
-
-
-**ועל גבי החולין ברשות כהן**
- כשהכהן שם והתרצה. ואחולין לחוד קאי אבל קמייתא אפי' שלא ברשות כהן:
-
-
-
-### Seif 60
-
-###### Yachin on Mishnah Terumot 11:60:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:60:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:60:1)
-
-
-**בת ישראל שנשאת לכהן והיא למודה**
- רגילה:
-
-
-
-### Seif 61
-
-###### Yachin on Mishnah Terumot 11:61:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:61:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:61:1)
-
-
-**מדליקין בבית המשתה**
- של ישראל שכהנים אוכלים שם:
-
-
-
-### Seif 62
-
-###### Yachin on Mishnah Terumot 11:62:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:62:1)
-
-
-**אבל לא בבית המשתה**
- לת"ק במשתה שלובשין בנקיות לא חיישי' שיטלטלו הנר למקום שאין שם כהן מיראתם שיתלכלכו. מה שאין כן בבית אבל. ולר' יוסי אדרבה בבית אבל רגילים לישב בדד דומם ולא יוציאו הנר. משא"כ בשמחה רגילים להוציא הנרות ולטלטלן:
-
-
-
-### Seif 63
-
-###### Yachin on Mishnah Terumot 11:63:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:63:1)
-
-
-**רבי מאיר אוסר כאן וכאן**
- ס"ל כחומרות שתיהן:
-
-
-
-### Seif 64
-
-###### Yachin on Mishnah Terumot 11:64:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:64:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Terumot/r/11:64:1)
-
-
-**רבי שמעון מתיר כאן וכאן**
- ס"ל כקולות שתיהן. והכי קיי"ל דמדהוא מדרבנן אזלינן לקולא [רכ"מ פי"א מתרומות]:
 
 
 
@@ -52258,8 +52750,7 @@ AND HE HID THE BOOK OF REMEDIES. For they had a Book of Remedies, in which were 
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Pesachim/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Pesachim/r/7:20:1)
 
 
-****
- שמקריבין בט"ז בניסן:
+שמקריבין בט"ז בניסן:
 
 
 
@@ -59028,8 +59519,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 353, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:42:1)
 
 
-****
- הכבש ארכו ל"ב אמה ורחבו ט"ז אמה, לאחר שנתחו התמיד, מעלין הכהנים הנתחים, ומניחין אותן בכבש, בחציו שלמטה, בחצי רחבו שלצד מערבה, והולכין לקרות שמע בלשכת הגזית, ויוצאין ומקטירין הקטורת ומטיבין הנרות, ואח"כ כהנים אחרים מעלין הנתחים מהכבש למזבח. מיהו להכי הניחום תחלה במערב, כדי להניח פנוי דרך הכהנים למערכה שעל המזבח שהיה במזרח, וי"ל דלהכי הניחום במערב, לצד השכינה. מיהו ביש מוסף, מדחביבי וקדישי מוספים טפי, מניחים המוספים במערב, ואברי תמיד במזרח. ויש גורסים ברישא דמתני' במזרח, ונ"ל טעמם, שיניחום מכוון נגד המערכה שלמעלה, ולפיכך אף שיש מוסף אין אברי תמיד משתני' ממקומן, דתדיר קודם, רק הניחו אברי מוסף בצד שכנגדו. ולהכי מניחין אברי התמיד בחצי כבש שלמטה, כדי שלא יהו קרובים למזבח ויהיה ניכר הולכתן לשם, ויהיה ניכר ג"כ אח"כ לאין יוליכום למזבח:
+הכבש ארכו ל"ב אמה ורחבו ט"ז אמה, לאחר שנתחו התמיד, מעלין הכהנים הנתחים, ומניחין אותן בכבש, בחציו שלמטה, בחצי רחבו שלצד מערבה, והולכין לקרות שמע בלשכת הגזית, ויוצאין ומקטירין הקטורת ומטיבין הנרות, ואח"כ כהנים אחרים מעלין הנתחים מהכבש למזבח. מיהו להכי הניחום תחלה במערב, כדי להניח פנוי דרך הכהנים למערכה שעל המזבח שהיה במזרח, וי"ל דלהכי הניחום במערב, לצד השכינה. מיהו ביש מוסף, מדחביבי וקדישי מוספים טפי, מניחים המוספים במערב, ואברי תמיד במזרח. ויש גורסים ברישא דמתני' במזרח, ונ"ל טעמם, שיניחום מכוון נגד המערכה שלמעלה, ולפיכך אף שיש מוסף אין אברי תמיד משתני' ממקומן, דתדיר קודם, רק הניחו אברי מוסף בצד שכנגדו. ולהכי מניחין אברי התמיד בחצי כבש שלמטה, כדי שלא יהו קרובים למזבח ויהיה ניכר הולכתן לשם, ויהיה ניכר ג"כ אח"כ לאין יוליכום למזבח:
 
 
 
@@ -59064,8 +59554,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 353, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Shekalim/r/8:45:1)
 
 
-****
- ר"ל שמקום הנחתן בסובב, משום ששם היה למעלה מחצי ארכו של כבש, והטעם כדי לפרסם לעם שהיום ר"ח:
+ר"ל שמקום הנחתן בסובב, משום ששם היה למעלה מחצי ארכו של כבש, והטעם כדי לפרסם לעם שהיום ר"ח:
 
 
 
@@ -99071,8 +99560,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 599, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Ketubot/r/13:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Ketubot/r/13:43:1)
 
 
-****
- דאפילו לעבד עברי יוכל להכריח לעלות, ואפילו לעבד כנעני לא יוכל להכריח שיצא:
+דאפילו לעבד עברי יוכל להכריח לעלות, ואפילו לעבד כנעני לא יוכל להכריח שיצא:
 
 
 
@@ -99287,8 +99775,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/1:13:1)
 
 
-****
- השתא מפרש כנויי נדרים מה הן:
+השתא מפרש כנויי נדרים מה הן:
 
 
 
@@ -105077,8 +105564,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 526, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/11:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Nedarim/r/11:31:1)
 
 
-****
- וקיי"ל כחכמים, ואפילו לא ידע שזה נדר של ענוי נפש, יפר ביום שנודע לו. מיהו בלא ידע שצריך להפר ביום שמעו, מודו לר"מ [שם כ"ד]:
+וקיי"ל כחכמים, ואפילו לא ידע שזה נדר של ענוי נפש, יפר ביום שנודע לו. מיהו בלא ידע שצריך להפר ביום שמעו, מודו לר"מ [שם כ"ד]:
 
 
 
@@ -132679,8 +133165,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 687, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bava%20Metzia/r/2:93:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bava%20Metzia/r/2:93:1)
 
 
-****
- ודוקא ברבו מובהק, שרוב חכמתו ממנו. מיהו בשילם אביו או אחר שכר לימודו, הן קודמין לרבו [י"ד רמ"ב]:
+ודוקא ברבו מובהק, שרוב חכמתו ממנו. מיהו בשילם אביו או אחר שכר לימודו, הן קודמין לרבו [י"ד רמ"ב]:
 
 
 
@@ -151910,8 +152395,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 582, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sanhedrin/r/7:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Sanhedrin/r/7:43:1)
 
 
-****
- [ביינאמען], ואפילו בתחלת הגדתן, דשמא יצת זכאי והזכירו ברכת השם בחנם:
+[ביינאמען], ואפילו בתחלת הגדתן, דשמא יצת זכאי והזכירו ברכת השם בחנם:
 
 
 
@@ -169050,6 +169534,3669 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 543, License: Public Doma
 
 **הנני שולח לכם את אליהו הנביא וגומר והשיב לב אבות על בנים ולב בנים על אבותם**
  דלת"ק, אבות ובנים לעניין יוחסין קאמר, שישגיחו האבות על הבנים שלא יתערבו בפסולין בשוגג, והבנים ישגיחו על כבוד אבותיהן, ולא יתערבו בפסולין במזיד. ולר"ש, אבות היינו חכמים, ובנים הם התלמידים, שלא יהיה ביניהן מחלוקת. ולחכמים, אבות היינו המושלים ורודים על חבריהם, ובנים היינו הנכבשים והנעלבים, דלפעמים זה גרם ולפעמים האחר גרם המחלוקת שביניהן. ולעתיד ישיב הקב"ה לב האבות הנ"ל, דהיינו המנהיגים הרודים בעם, על הבנים לנהלן ברחמים, ולב בנים הנ"ל, דהיינו העם הנכבשים, על אבותם לכבד למנהיגיהם, ויתיחדו רבבות לבבות, בלהבות הבהבות, ובאהבות נשגבות, נפש הבנים והאבות, לאחדותו ית' נצבות נקרבות, כי מאור אחד משולבות מחוצבות, אמן.
+
+
+
+---
+
+# Yachin on Mishnah Tevul Yom
+
+יכין טבול יום
+
+Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
+
+Sections: Chapter-Seif-Comment
+
+Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 160, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Seif 1
+
+###### Yachin on Mishnah Tevul Yom 1:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:1:1)
+
+
+**המכנס חלות**
+ כהן המכנס חלות מהרבה בתים:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Tevul Yom 1:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:2:1)
+
+
+**על מנת להפריש**
+ שדעתו להפרידן זמ"ז בביתו:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Tevul Yom 1:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:3:1)
+
+
+**ונשכו**
+ נדבקו כל כך. עד שכשיפרידם ישאר קצת מזו בזו:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Tevul Yom 1:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:4:1)
+
+
+**בית שמאי אומרים חבור בטבול יום**
+ בנגע טבול יום באחד. נפסלו כולן. דחלה דינה כתרומה. שנפסלת מטבול יום. דהוא שני שעושה שלישי בתרומה:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Tevul Yom 1:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:5:1)
+
+
+**ובית הלל אומרים אינו חבור**
+ מדדעתו להפרידן:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Tevul Yom 1:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:6:1)
+
+
+**מקרצות**
+ חתיכות בצק. ובתרומה קמיירי. וכן כל הנך דמייתי בפרקין. כולה בתרומה מיירי:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Tevul Yom 1:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:7:1)
+
+
+**נושכות זו בזו**
+ או או:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Tevul Yom 1:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:8:1)
+
+
+**האופה חמיטה**
+ עוגה קטנה של תרומה:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Tevul Yom 1:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:9:1)
+
+
+**עד שלא קרמו בתנור**
+ עד שלא נאפה קרום סביב לחמיטת התחתון אפה זו עליה. דמדאין אש שולט ביניהן. אינו נאפה יפה ועתיד להפרידן:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Tevul Yom 1:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:10:1)
+
+
+**וקולית**
+ קצף בל"א שוים:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Tevul Yom 1:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:11:1)
+
+
+**של מים המחולחלת**
+ שהקצף גבוה וחלול. ואע"ג דבמים לא שייך תרומה ואי משום דנעשו על טהרת תרומה. הרי טבול יום אינו פוסל חולין שעל טהרות תרומה כתוספתא פ"ח. נ"ל כיון דלתרומה ממש בעי לה דינן כתרומה. כנדה פ"י מ"ו [והר"ש גריס קולית שלמים. והקשה הרא"ש על זה מחולין קכ"ה ע"ב. דבאמת מוח שבו אינו חבור ועיין שם]:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Tevul Yom 1:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:12:1)
+
+
+**ורתיחת גריסין של פול ראשונה**
+ שאז עדיין המים שברתיחות. צלולים הן. משא"כ ברתיחה שנייה. כבר נמוחו הגריסין. והמרק עב וחשיב חבור לגריסין:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Tevul Yom 1:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:13:1)
+
+
+**ר' יהודה אומר אף של אורז**
+ בכולהו פליגי ב"ש וב"ה וכדמסיק. ותמהו רבותינו. למה לא כייל הכל. בפלוגתא דגבי חלות ברישא. ורב"א רצה לתרץ דפלוגתא דסיפא איירי אפילו אין דעתו להפרידם. וק"ל א"כ מ"ט דב"ה. ולפעד"נ למאי דאמרינן [נדה דמ"ז] דאף דתרומה בזה"ז דאורייתא. חלה בזה"ז דרבנן. דבביאת כולכם תלוי. משום הכי פלגינהו לרישא מסיפא. דרישא איירי בדרבנן וסיפא בדאורייתא. ורישא קמ"ל רבותא אליבא דב"ש. וסיפא דמיירי בתרומה קמ"ל רבותא אליבייהו דב"ה. דאף דכייל נמי בסיפא כמה דברים שתרומתן מד"ס. עכ"פ שם תרומה. דררא דאורייתא נינהו:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Tevul Yom 1:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:14:1)
+
+
+**ומודים בשאר כל הטומאות**
+ שנגעו בהנך דלעיל. דהוה חבור. דרק טבו"י קליש טומאה דידי' מדטבל:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Tevul Yom 1:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:15:1)
+
+
+**בין קלות בין חמורות**
+ קלות ר"ל ולד הטומאה. וחמורות אה"ט:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Tevul Yom 1:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:16:1)
+
+
+**משקדמו בתנור**
+ דמדנקרם כבר כח האש שולט ביניהן שתאפה יפה. וא"צ להפרידן:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Tevul Yom 1:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:17:1)
+
+
+**וקולית של מים שאינה מחולחלת**
+ שאין הקצף גבוה. רק נמוך:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Tevul Yom 1:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:18:1)
+
+
+**ורתיחת יין ישן ושל שמן לעולם**
+ אפילו חדש:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Tevul Yom 1:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:19:1)
+
+
+**רבי יהודה אומר אף של טופח**
+ מין קטנית:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Tevul Yom 1:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:20:1)
+
+
+**טמאים**
+ ר"ל הו"ל חבור:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Tevul Yom 1:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:21:1)
+
+
+**מסמר שאחר הככר**
+ ר"ל בצק הבולט מהככר לסימן. ולרמב"ם הוא הבקוע שבלחם מאפי':
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Tevul Yom 1:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:22:1)
+
+
+**וגרגר מלח קטן**
+ הדבוק בככר:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Tevul Yom 1:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:23:1)
+
+
+**וחרחור**
+ מקום השרוף בלחם:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Tevul Yom 1:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:24:1)
+
+
+**פחות מכאצבע**
+ מעובי אצבע:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Tevul Yom 1:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:25:1)
+
+
+**רבי יוסי אומר כל שהוא נאכל עליו**
+ י"ג עליו ור"ל עמו:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Tevul Yom 1:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:26:1)
+
+
+**הצרור שבככר**
+ אבן שבו. לסימן:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Tevul Yom 1:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:27:1)
+
+
+**וגרגר מלח גדול והתורמוס**
+ מין באהנע שמדבקין בככר לסי':
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Tevul Yom 1:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:28:1)
+
+
+**והחרחור יתר מכאצבע**
+ והוא הדין בעובי אצבע. דא"א לצמצם דאף למאי דקיי"ל בידי אדם אפשר לצמצם עכ"פ לחם ספוגיי הו"ל ככלי חרס דאית ביה גומות וא"א לצמצם [כבכורות די"ז ע"ב] כך נ"ל:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Tevul Yom 1:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:29:1)
+
+
+**ר' יוסי אומר כל שאינו נאכל עמו טהורים באב הטומאה**
+ אינן חבור אפילו הן פחות מאצבע. ודלא כת"ק דמחלק בכהאי גוונא
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Tevul Yom 1:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:30:1)
+
+
+**בזמן שאינן קלופים**
+ דמדלא חזי קליפתן לאדם. אינו חבור. ואף דמכל זרע זרוע דרשינן. כמו שמוציא לזריעה בקליפתו. הכא קליפה חיצונה לא חזי כלל:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Tevul Yom 1:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:31:1)
+
+
+**והאלום**
+ מיני זרעים הן. ואשאינן קלופים קאי:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Tevul Yom 1:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:32:1)
+
+
+**רבי יהודה אומר אף אפונים שחורים**
+ באהנען שחורים ג"כ לא חזי בקליפתן דנראו כזבובים בקערה [כשבת דע"ו ע"ב] נ"ל:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Tevul Yom 1:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:33:1)
+
+
+**טהורים באב הטומאה**
+ ר"ל אינן חבור. וכתוספתא:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Tevul Yom 1:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:34:1)
+
+
+**הקצח**
+ קיממעל:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Tevul Yom 1:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:35:1)
+
+
+**והשמשום**
+ ליינזאאמען:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Tevul Yom 1:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/1:36:1)
+
+
+**והפלפל**
+ פפעפפער אלו התבלין אם שם אותן בקדרה:
+
+
+
+## Chapter 2
+
+
+### Seif 1
+
+###### Yachin on Mishnah Tevul Yom 2:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:1:1)
+
+
+**משקה טבול יום**
+ ר"ל רוקו. מי רגליו. דמעתו. דם פצעו. וחלב אשה:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Tevul Yom 2:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:2:1)
+
+
+**כמשקין שהוא נוגע בהן**
+ כמשקין של תרומה שנגע. שנעשו שלישי:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Tevul Yom 2:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:3:1)
+
+
+**אלו ואלו**
+ שמגופו ושנגע בהן:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Tevul Yom 2:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:4:1)
+
+
+**אינן מטמאין**
+ דאינן מטמאין רק פוסלין לקודש:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Tevul Yom 2:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:5:1)
+
+
+**ושאר כל הטמאין בין קלין**
+ שרץ:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Tevul Yom 2:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:6:1)
+
+
+**בין חמורין**
+ זב:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Tevul Yom 2:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:7:1)
+
+
+**שהוא אב הטומאה**
+ ר"ל חוץ ממעיינות הזב. אבל במת לא גזרו רק על דמו ולא על שאר מעיינותיו מדבדילי מיניה [כחולין דפ"ח]. (עיין פתיחה סי' כ"ו):
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Tevul Yom 2:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:8:1)
+
+
+**ונגע בה טבול יום**
+ במשקין שבה:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Tevul Yom 2:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:9:1)
+
+
+**המשקין פסולין**
+ דטבו"י שני. ומשקה שלישי. דכל הפוסל תרומה עושה למשקין תחלה חוץ מטבול יום:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Tevul Yom 2:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:10:1)
+
+
+**והקדרה טהורה**
+ דמשקין שנגע טבול יום אפי' לאוכלי תרומה אמ"ט. וכ"ש כלי:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Tevul Yom 2:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:11:1)
+
+
+**ואם היו ידיו מסואבות הכל טמא**
+ דמשקה שנטמא מידים מטמא לכלי. ולרמב"ם דס"ל דמשקה שמידים נמי אמ"ט כלי. קאי מלת הכל אחולין ותרומה:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Tevul Yom 2:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:12:1)
+
+
+**שספק ט"י פוסל את התרומה**
+ בס' נגע בתרומה או לא. כפ"ב דידים מ"ד:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Tevul Yom 2:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:13:1)
+
+
+**המקפה**
+ תבשיל עב כדייסא:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Tevul Yom 2:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:14:1)
+
+
+**והשום והשמן של חולין**
+ נתונים בו:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Tevul Yom 2:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:15:1)
+
+
+**פסל את כולם**
+ אפילו לא נגע רק במקצת השום והשמן שבה. אפ"ה נפסל הכל. דשום ושמן בטל לגבי מקפה. והוה כאילו כולו תרומה:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Tevul Yom 2:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:16:1)
+
+
+**לא פסל אלא מקום מגעו**
+ דאין העיקר נגרר אחר הטפל. שתהיה המקפה כשום ושמן. ולהכי לא פסל אלא מקום מגע. דמקפה חולין מפסקת. ואף דמקפה ע"כ נעשה על טהרת תרומה. טבול יום אמ"ט לחולין על טהרת תרומה. כתוספתא רב"א:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Tevul Yom 2:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:17:1)
+
+
+**ואם היה השום מרובה**
+ יותר ממקפה:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Tevul Yom 2:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:18:1)
+
+
+**הולכין אחר הרוב**
+ בין ברישא בין בסיפא:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Tevul Yom 2:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:19:1)
+
+
+**א"ר יהודה אימתי**
+ אזלינן בתר רוב דשום:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Tevul Yom 2:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:20:1)
+
+
+**בזמן שהן גוש בקערה**
+ שמונח בתבשיל שלם. שלא נידך עדיין:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Tevul Yom 2:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:21:1)
+
+
+**אבל אם היה מפוזר במדוכה**
+ ר"ל שנידך השום במדוכה. עם המרק:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Tevul Yom 2:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:22:1)
+
+
+**טהור**
+ ר"ל אע"ג דהשום רובא לא פסל אלא מקום מגע בלבד. דלא הוי חבור. אע"ג שעדיין יש שם גוש. עכ"פ הוא רוצה בפזורו. וכפי' ר"ב ספ"ט דטהרות דמשתקע יתד לפזר. כמפוזר דמי. כ"כ א"מ הגאון זצוק"ל:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Tevul Yom 2:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:23:1)
+
+
+**ושאר כל הנדוכין שדכן במשקין**
+ נמי כך דינן דבנגע טבו"י בשעה שנדוך. לא פסל רק מקום מגעו. ובגוש וקערה ורובא נפסל הכל:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Tevul Yom 2:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:24:1)
+
+
+**ודכן שלא במשקין והן גוש בקערה**
+ ר"ל אע"ג שהן גוש בקערה:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Tevul Yom 2:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:25:1)
+
+
+**הדי אלו כעגול של דבלה**
+ דאינו חבור ולא פסל רק מקום מגעו:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Tevul Yom 2:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:26:1)
+
+
+**המקפה והחמיטה**
+ מיקראנע שתוך המקפה:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Tevul Yom 2:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:27:1)
+
+
+**ואם חיבץ**
+ שטרפן יחד:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Tevul Yom 2:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:28:1)
+
+
+**בשר הקדש שקרם עליו הקיפה**
+ המרק נקרש סביבו [עיין טהרות פ"א מ"ד]:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Tevul Yom 2:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:29:1)
+
+
+**חתיכות מותרות**
+ דאינן חבור:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Tevul Yom 2:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:30:1)
+
+
+**ר"י בן נורי אומר שניהם חבור זה לזה**
+ אפילו נגע בקיפה:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Tevul Yom 2:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:31:1)
+
+
+**וכן בקטניות שקרמו ע"ג פרוסות**
+ של לחם. נמי דינן כך:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Tevul Yom 2:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:32:1)
+
+
+**מעשה קדרה בקטניות**
+ ר"ל קטניות שנתמעכו ע"י בשול:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Tevul Yom 2:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:33:1)
+
+
+**הרי אלו ימנו**
+ דאותו שנוגע בשרץ הו"ל ראשון. והסמוך לו ב' וכו':
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Tevul Yom 2:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:34:1)
+
+
+**חבית**
+ של יין תרומה פתוח:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Tevul Yom 2:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:35:1)
+
+
+**ששקעה לתוך בור של יין**
+ של חולין. וצף יין החולין ע"פ החבית:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Tevul Yom 2:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:36:1)
+
+
+**מן השפה ולפנים**
+ שהושיט הטבול יום ידו לחלל החבית:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Tevul Yom 2:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:37:1)
+
+
+**חבור**
+ ונפסל היין שבחבית. אף דמתחלה לא היתה החבית מלאה לגמרי. והושיט עתה ידו רק כגד היין שנתמלא לחבית בבור. אפ"ה כולהו חבור. וק"ל אף דיין שבחבית לא מחשב דמוע. דחולין שנתערב בחבית מעט הוא. עכ"פ מדצף היין שבבור ע"פ החבית. הרי נתערב הכל ודמוע אמק"ט מטבו"י כלקמן פ"ג מ"ד. ונ"ל דאע"ג דצף למעלה. כיון דדופני החבית מפסיק לא מחשב דמוע [וכמכות ד"ד ע"א]. מיהו יותר מסתבר כרב"א דבחבית ריקן שנפל לבור מיירי ונתמלא מתרומה:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Tevul Yom 2:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:38:1)
+
+
+**אינו חבור**
+ והיין שבחבית טהור:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Tevul Yom 2:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:39:1)
+
+
+**ר"י בן נורי אומר אפילו על גבה רום קומה**
+ מיין שבבור:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Tevul Yom 2:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:40:1)
+
+
+**ונגע בו טבול יום**
+ כנגד הנקב:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Tevul Yom 2:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:41:1)
+
+
+**טמאה**
+ תמה רתוי"ט דהול"ל פסולה. ולפעד"נ דר"ל כולה חבור כפ"א מ"ב:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Tevul Yom 2:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:42:1)
+
+
+**רבי יהודה אומר מפיה ומשוליה טמאה**
+ משום דבנגע בנקב שנגד פיה. הכל בסיס למה שלמעלה. וכ"כ בנגע נגד נקב שבשוליה הכל נמשך דרך שם:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Tevul Yom 2:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:43:1)
+
+
+**מן הצדדין מכאן ומכאן טהורה**
+ לא פסל רק מקום מגעו. והוא בטל בק"א:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Tevul Yom 2:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:44:1)
+
+
+**ונגע טבול יום בקלוח**
+ ובטבו"י ניצק אינו חבור אף למה שלמטה. ולא נפסל רק מה שבקלוח:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Tevul Yom 2:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:45:1)
+
+
+**יעלה באחת ומאה**
+ ודוקא במגע טבו"י דקליש טומאתו. ניצק אינו חבור אף למה שלמטה. אבל שאר משקין טמאין שנגעו בטהורים. דוקא למעלה אין נצוק חבור. אבל למטה. אם הטהורים בני קבול טומאה נינהו לא נתבטלו וכפ"ד דמכשירין. ונטמא הכל:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Tevul Yom 2:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:46:1)
+
+
+**בעבוע שבחבית**
+ חבית חרס שכשנשרף בכבשן העלה בעבוע חלול באמצע דפנו:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Tevul Yom 2:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:47:1)
+
+
+**בין מבפנים בין מבחוץ**
+ ר"ל שנתנקב דופן הבעבוע שלצד פנים ודופנו שלצד חוץ. והמשקה שמילא את הבעבוע מבצבץ ויוצא דרך נקב החיצון. ומיירי שאין בנקב כשיעור לטהר החבית:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Tevul Yom 2:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:48:1)
+
+
+**ובין מלמעלן בין מלמטן זה כנגד זה טמא באב הטומאה**
+ בנגע נגד נקב חיצון. נטמא כל המשקין שבחבית. ולרבותא דסיפא נקט אב. וה"ה טבו"י:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Tevul Yom 2:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:49:1)
+
+
+**וטמא באהל המת**
+ אם מונחת שם. אף דמוקף צמ"פ למעלה. אינו מציל:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Tevul Yom 2:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:50:1)
+
+
+**הפנימי**
+ אם נקב פנימי:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Tevul Yom 2:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/2:51:1)
+
+
+**וטמא באוהל המת**
+ דטומאה נכנסת דרך הנקבים משא"כ בנגע אב הטומאה בנקב החיצון. כיון דנקב פנימי. למעלה. מלמטה לצד מעלה בכל טומאה לא אמרינן נצוק חבור:
+
+
+
+## Chapter 3
+
+
+### Seif 1
+
+###### Yachin on Mishnah Tevul Yom 3:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:1:1)
+
+
+**כל ידות האוכלים**
+ עוקץ הפרי:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Tevul Yom 3:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:2:1)
+
+
+**חבור בטבול יום**
+ דבנגע בא' נטמא חבירו:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Tevul Yom 3:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:3:1)
+
+
+**אוכל שנפרס**
+ לשון פרוסה:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Tevul Yom 3:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:4:1)
+
+
+**ומעורה**
+ מחובר:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Tevul Yom 3:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:5:1)
+
+
+**ר' מאיד אומר אם אוחז בגדול**
+ בחלק הפרוסה הגדול:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Tevul Yom 3:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:6:1)
+
+
+**והקטן עולה עמו**
+ ואינו נפסק מכל וכל ממנו:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Tevul Yom 3:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:7:1)
+
+
+**הרי הוא כמוהו**
+ והו"ל חבור:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Tevul Yom 3:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:8:1)
+
+
+**הרי הוא כמוהו ר' נחמיה אומר בטהור**
+ באותו שלא נגע הטבו"י משערים אם אוחז בו. אם הטמא עולה עמו בין שהוא גדול או קטן:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Tevul Yom 3:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:9:1)
+
+
+**ושאר כל האוכלים**
+ כירקות:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Tevul Yom 3:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:10:1)
+
+
+**את שדרכו ליאחז בעלה**
+ כשמטלטלו:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Tevul Yom 3:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:11:1)
+
+
+**אוחז אותו בעלה**
+ וכשלא נפסק הוה חבור לקלח:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Tevul Yom 3:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:12:1)
+
+
+**ירק של תרומה וביצה טרופה**
+ שנטרף החלבון והחלמון בכף. דאל"כ אינו חבור. דנשמטת מעל הירק:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Tevul Yom 3:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:13:1)
+
+
+**ונגע טבול יום בביצה**
+ דאמק"ט מטבו"י שהיא חולין. ונ"ל דל"ק מפ"א סי' י"א דהתם מערבו בתרומה:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Tevul Yom 3:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:14:1)
+
+
+**לא פסל אלא הקלח שכנגדו**
+ שנגע בו:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Tevul Yom 3:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:15:1)
+
+
+**ר' יוסי אומר כל הסדר העליון**
+ הקלחים העליונים שהביצה מחברן:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Tevul Yom 3:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:16:1)
+
+
+**אם היה כמין כובע**
+ שנתנפחה הביצה ע"י בישול על הקלחים:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Tevul Yom 3:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:17:1)
+
+
+**אינה חבור**
+ נ"ל דסתמא כב"ה רפ"א בקולית המים:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Tevul Yom 3:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:18:1)
+
+
+**שקרם על דפנות של לפס**
+ אלפס שיש בו תבשיל תרומה:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Tevul Yom 3:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:19:1)
+
+
+**מן השפה**
+ של אלפס:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Tevul Yom 3:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:20:1)
+
+
+**חבור**
+ ונטמא התבשיל:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Tevul Yom 3:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:21:1)
+
+
+**ר' יוסי אומר חוט וכל שנקלף עמו**
+ שכשיקלף החוט רק מה שיעלה עמו מתבשיל הוה חבור. וטפי לא. אפילו אם החוט לפנים:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Tevul Yom 3:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:22:1)
+
+
+**וכן בקטניות שקרמו על שפתה של קדרה**
+ דינו כביצה:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Tevul Yom 3:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:23:1)
+
+
+**עסה שנדמעה**
+ נתערב תרומה בחולין:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Tevul Yom 3:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:24:1)
+
+
+**אינה נפסלת בטבול יום**
+ דדמוע מדרבנן דמדאורייתא חד בתרי בטל:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Tevul Yom 3:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:25:1)
+
+
+**ונילושה במי פירות**
+ שאינן מז' משקין המכשירין:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Tevul Yom 3:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:26:1)
+
+
+**לא פסל אלא מקום מגעו**
+ דמדאינו מכשיר אינו חבור:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Tevul Yom 3:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:27:1)
+
+
+**לא פסל אלא מקום מגעו**
+ דמי פירות אף המכשירין אינן חבור:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Tevul Yom 3:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:28:1)
+
+
+**טהור שנגס**
+ שלעס:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Tevul Yom 3:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:29:1)
+
+
+**ונפל**
+ המאכל עם לחלוחית הרוק:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Tevul Yom 3:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:30:1)
+
+
+**ועל ככר של תרומה טהור**
+ לא הוכשר הככר מדלא ניחא ליה שיפול על בגדיו. ותמיהני אם כן למה נקט תרומה. ותו בגדים ל"ל. גם בלא ירא שיטניף בגדיו. אינו רוצה לפלוט משקה שבפיו. והו"ל שלא לרצון דאינו מכשיר. והר"ש מוקי למתני' לענין טומאה. ומיירי הכא בידים מסואבות. ונטמא הרוק מחמת ידיו. ולפי דבריו יש ליישב קצת. לפי מאי דס"ל סוף זבים דמשקין שמחמת ידים מטמאין לכלים א"כ י"ל דבגדים וככר דנקט. או או קתני. אמנם עכ"פ ק' דידים לא נזכרו במשנה כלל. ותו דבסיפא מוכח דמתני' לענין הכשר מיירי. מדמסיים מכשירין לרצונו וכו'. ול"מ מרבותי נ"ל ממ"ד בפ"ח דכלים מ"י דרוק במחובר אמק"ט ואינו מכשיר. רק כשנתלש בפיו ע"ג מטבע וכמקואות פ"ח מ"ה. והכא דלא נתלש לרצונו. אף שנפל אח"כ אבגדו והרי בגד אוכלי חולין בטהרה. מדרס לתרומה. כפ"ב דחגיגה מ"ו. אעפ"כ לא נטמא הככר מהרוק שנגע בבגד. מדלא הוכשר הככר מרוק הזה שנתלש שלא לרצון. ולא הוה כמשקין טמאין דמכשירין ומטמאין כאחת לרצון ושלא לרצון. כריש מכשירין. דעכ"פ כיון דטומאת הבגד לתרומה אינו רק מעלה בעלמא. לא גזרי בה רבנן:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Tevul Yom 3:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:31:1)
+
+
+**היה אוכל זיתים פצועים ותמרים רטובות**
+ דהיינו כל שהוא וכו':
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Tevul Yom 3:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:32:1)
+
+
+**כל שהוא רוצה למוץ את גרעינתו**
+ דעי"ז מחשבו כתלוש כפ"ח דכלים מ"י בפונדין. להכי מכשירו ומק"ט מבגדיו כך נ"ל:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Tevul Yom 3:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:33:1)
+
+
+**כאלו**
+ דינן שוה:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Tevul Yom 3:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/3:34:1)
+
+
+**וחכ"א אין טבול יום טמא**
+ וליכא למימר גביה שיטמא אף שלא לרצון:
+
+
+
+## Chapter 4
+
+
+### Seif 1
+
+###### Yachin on Mishnah Tevul Yom 4:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:1:1)
+
+
+**או ידים מסואבות**
+ דשניהן שניות הן:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Tevul Yom 4:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:2:1)
+
+
+**מפני שהוא**
+ המאכל מעשר שנגע בו:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Tevul Yom 4:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:3:1)
+
+
+**והשלישי טהור לחולין**
+ ומעשר אף בטבול לתרומת מעשר דינו כחולין:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Tevul Yom 4:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:4:1)
+
+
+**לשה**
+ מותרת ללוש:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Tevul Yom 4:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:5:1)
+
+
+**וקוצה לה חלה**
+ אבל אינה קוראה שם:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Tevul Yom 4:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:6:1)
+
+
+**או בנחותא**
+ כלים שאין להן בית קבול ואמק"ט. וה"ט כדי שעי"ז תזכר שלא תגע בחלה אחר קריאת שם:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Tevul Yom 4:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:7:1)
+
+
+**ומקפת**
+ מקרב החלה שבכלי להעיסה. כדי לתרום ממוקף:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Tevul Yom 4:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:8:1)
+
+
+**מפני שהיא שלישי**
+ העיסה שנגעה:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Tevul Yom 4:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:9:1)
+
+
+**עריבה שהיה טבולת יום**
+ ואע"ג דכבר שמעינן במ"ב דטבו"י מותר להפריש חלה. סד"א דוקא בטומאת גופה תזכר שלא תגע אחר קריאת שם. ולא בטומאת כלי. קמ"ל:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Tevul Yom 4:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:10:1)
+
+
+**לגין**
+ כד עץ:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Tevul Yom 4:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:11:1)
+
+
+**ומלאהו מן החבית מעשר טבל**
+ חבית שיש בו מעשר הטבול לתרומת מעשר:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Tevul Yom 4:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:12:1)
+
+
+**אם אמר הרי זו תרומת מעשר משתחשך**
+ ר"ל לאחר שיהיה ללגין הערב שמש. דאי מקודם. הרי תפסל התרומה מהלגין טבו"י:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Tevul Yom 4:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:13:1)
+
+
+**אם אמר**
+ מבעוד יום:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Tevul Yom 4:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:14:1)
+
+
+**לא אמר כלום**
+ דאע"ג דמערבין בתרומה. כפ"ג דעירובין מ"א. עכ"פ הערוב צריך שיקנה מבעוד יום. ואז עדיין טבל הוא:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Tevul Yom 4:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:15:1)
+
+
+**נשברה החבית הלגין בטבלו**
+ דבעת שיחול שם תרומה אין החבית בעולם:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Tevul Yom 4:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:16:1)
+
+
+**מחללין**
+ מעשר שני:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Tevul Yom 4:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:17:1)
+
+
+**על פירות ע"ה**
+ פי' א"מ הגאון זצוק"ל דר"ל בראשונה התירו לקנות בדמי מע"ש פירות מע"ה בירושלים דגם לשון חילול שייך במכר. כפ"א דמע"ש. ואין חוששין שמא הוכשרו ונטמאו. מדאיכא ס"ס כהר"ב פ"ב דדמאי מ"ג:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Tevul Yom 4:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:18:1)
+
+
+**חזרו לומר אף על מעותיו**
+ ושוב הקילו גם לחלל חוץ לירושלים פירות חבר על מעות ע"ה. שנתן הע"ה לחבר בעד מה שנתחייב לו. ואין חוששין שמא המעות עצמן דמי מעשר שני הן:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Tevul Yom 4:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:19:1)
+
+
+**בראשונה היו אומרים היוצא בקולר**
+ שהושם בסד רגלו ויוצא ליהרג:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Tevul Yom 4:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:20:1)
+
+
+**הרי אלו יכתבו ויתנו**
+ דאגב מורא שכח לומר תנו:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Tevul Yom 4:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:21:1)
+
+
+**אף המפרש**
+ לים:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Tevul Yom 4:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:22:1)
+
+
+**והיוצא בשיירא**
+ אפילו יוצא בחברותא למדבר דליכא מורא כל כך:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Tevul Yom 4:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:23:1)
+
+
+**ר"ש שזורי אומר אף המסוכן**
+ בחולי:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Tevul Yom 4:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:24:1)
+
+
+**הכדומן**
+ מוט ובו ווין הרבה. להעלות על ידו כלי מבור. ונקט לה הכא. משום דר' יהושע פליג עלה. כדפליג אמשנה ב' באשה טבול יום וכו':
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Tevul Yom 4:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:25:1)
+
+
+**האשקלונים**
+ שנעשין באשקלון:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Tevul Yom 4:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:26:1)
+
+
+**המעבר**
+ מזלג להעביר הקשין ממקום למקום:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Tevul Yom 4:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:27:1)
+
+
+**והמזרה**
+ כלי לזרות תבואה:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Tevul Yom 4:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:28:1)
+
+
+**והמגוב**
+ הוא ג"כ כמזלג לנקות התבואה אחר שזרה אותה:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Tevul Yom 4:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:29:1)
+
+
+**הרי אלו טמאין**
+ ר"ל דינן עתה ככלי מתכות:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Tevul Yom 4:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:30:1)
+
+
+**ואין לי מה להשיב**
+ דמסתבר דפשוטי כלי עץ נינהו. ומשום שן א' ממתכות. לא יהא דינן ככלי מתכת:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Tevul Yom 4:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:31:1)
+
+
+**התורם את הבור**
+ של יין. והשתא הדר למילתא דדמי למשנה ה' דאמדינן דעתי':
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Tevul Yom 4:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:32:1)
+
+
+**שלום מן השבר ומן השפיכה**
+ דאמרינן מסתמא כך כוונתו:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Tevul Yom 4:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:33:1)
+
+
+**אבל לא מן הטומאה**
+ להכי אף בנטמא. תרומתו תרומה:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Tevul Yom 4:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:34:1)
+
+
+**נשברה**
+ ונשפך הכן לבור:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Tevul Yom 4:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:35:1)
+
+
+**אינה מדמעת**
+ דלא חל עליה שם תרומה:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Tevul Yom 4:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:36:1)
+
+
+**עד היכן תשבר**
+ כל זמן שלא נתרחקה מהבור כ"כ שאם תתגלגל תשוב לבור. לא עלתה קרינן בי' משא"כ בנשברה רחוק מהבור:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Tevul Yom 4:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:37:1)
+
+
+**ר' יוסי אומר אף מי שהיה בו דעת להתנות**
+ שהוא חכם ויודע שראוי להתנות כך:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Tevul Yom 4:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:38:1)
+
+
+**ולא התנה**
+ ששכח:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Tevul Yom 4:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Tevul%20Yom/r/4:39:1)
+
+
+**מפני שהוא תנאי בית דין**
+ על כל היודע שראוי להתנות. שיהיה כאלו התנה:
+
+
+
+---
+
+# Yachin on Mishnah Horayot
+
+יכין הוריות
+
+Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
+
+Sections: Chapter-Seif-Comment
+
+Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Nezikin
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 140, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Seif 1
+
+###### Yachin on Mishnah Horayot 1:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:1:1)
+
+
+**הורו בית דין**
+ ר"ל סנהדרין של כ"ג שהיו בכל עיר שטעו והתירו איסור כרת. דמתני' ר' יהודה היא, דס"ל הכי. אבל אנן קיי"ל כרבנן סוף פרקן, דאין כל ב"ד חייבין קרבן בהוראתן, רק סנהדרין גדולה של ע"א. ודוקא כשהיה ראש ישיבה עמהן. והיו כולן ראויין לסנהדרין [כלקמן סי' ל"א], וטעו כולן או רובן. מיהו בטעו רובן. דוקא בשתקו המועטים. אבל באמרו המיעוט או אחד מהן להרוב. טועים אתם, ורבו עליו והתירו. ב"ד פטורים. והעושה חייב חטאת [כמ"ד]. וכמו כן דוקא שאמרו לעם בפירוש, מותרים אתם לעשות. אבל בנשאו ונתנו בדבר בפני עצמן, ונמנו וגמרו כשיארע כן יהיה דבר זה מותר, ושמעו הצבור ועשאו כן. ב"ד פטורים, והעושה חייב חטאת [רמב"ם פי"ב וי"ג משגגות]:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Horayot 1:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:2:1)
+
+
+**לעבור על אחת מכל מצות האמורות בתורה**
+ שהתירו דבר שאם עשאה יחיד בשוגג, היה חייב חטאת קבוע [לאפוקי חטאת של עולה ויורד, כלקמן]:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Horayot 1:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:3:1)
+
+
+**והלך היחיד**
+ מתני' ר' יהודה היא כלעיל וס"ל נמי דביחיד סגי. אבל אנן קיי"ל כרבנן, דדוקא כשעשו ע"פ ב"ד, רוב ישראל שיושבים בא"י, אעפ"י שאינן רק שבט אחד או רובו, או שעשו רוב השבטים שיושבין בא"י אעפ"י שאינן רוב הקהל שבא"י [ומנשה ואפרים, כשבט אחד נחשבין לדבר זה]. בכל אלו העושין פטורים, וב"ד חייבים פר העלם דבר של צבור. אבל יחיד שעשה ע"פ הוראת ב"ד, חיוב חטאת [שם]:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Horayot 1:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:4:1)
+
+
+**ועשה שוגג על פיהם**
+ לאפוקי היכא שלא תלה על פי הוראת ב"ד. כיון שהורו ב"ד שחלב מותר, ונתחלף לו חלב בשומן ואכלו, חייב, שהרי לא ע"פ ב"ד אכל:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Horayot 1:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:5:1)
+
+
+**בין שעשו**
+ הסנהדרין:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Horayot 1:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:6:1)
+
+
+**ועשה עמהן**
+ א' מהצבור:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Horayot 1:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:7:1)
+
+
+**בין שלא עשו**
+ רק הורו כך:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Horayot 1:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:8:1)
+
+
+**פטור**
+ ולהכי לא מקרי שוגג:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Horayot 1:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:9:1)
+
+
+**הורו בית דין וידע אחד מהן שטעו או תלמיד והוא ראוי להוראה**
+ ר"ל אחד מהצבור שהיה ראוי להוראה, וידע שטעו ב"ד. לאפוקי ע"ה שאין ידיעתו ידיעה וודאית [שם]:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Horayot 1:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:10:1)
+
+
+**והלך**
+ רוחו התלמיד:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Horayot 1:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:11:1)
+
+
+**מפני שלא תלה בבית דין**
+ אף דזה מזיד הוא, ומזיד פטור מקרבן [ועי' מ"ד]. י"ל דמיירי שסבר דמצוה לשמוע לסנהדרין, אף כשיודע שטועין:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Horayot 1:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:12:1)
+
+
+**זה הכלל**
+ לאתויי מי שדרכו לבעט בהוראת סנהדרין, ורק בזה סבר שכדין הורו, ועשה על פיהן. אפ"ה חייב, מדלא תלה בב"ד, רק בדעתו:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Horayot 1:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:13:1)
+
+
+**הורו בית דין**
+ ועשו רוב הצבור על פיהן:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Horayot 1:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:14:1)
+
+
+**וידעו שטעו**
+ נודע להן אח"כ שטעו בהוראתן:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Horayot 1:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:15:1)
+
+
+**והלך ועשה על פיהן**
+ שלא ידע שחזרו בהן הב"ד:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Horayot 1:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:16:1)
+
+
+**רבי שמעון פוטר**
+ מדנתפשטה כבר הוראתן ברוב ישראל, לא פשע:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Horayot 1:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:17:1)
+
+
+**ורבי אליעזר אומר ספק**
+ דהו"ל לשאל כל עת אם נתחדש דבר בב"ד, ומדלא שאל, הר"ז כמי שמסופק אם חטא. ולפיכך מביא אשם תלוי:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Horayot 1:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:18:1)
+
+
+**איזהו ספק**
+ כלומר באיזה ספק אמר ר"א:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Horayot 1:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:19:1)
+
+
+**ישב לו בתוך ביתו**
+ שאפשר לו לשאל:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Horayot 1:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:20:1)
+
+
+**הלך לו למדינת הים פטור**
+ מדאי אפשר לו לשאל. ולאו דוקא הלך, אלא אפילו רק החזיק לילך בדרך, משום טרדתו א"א לו לשאל ופטור:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Horayot 1:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:21:1)
+
+
+**אמר רבי עקיבא מודה אני בזה שהוא קרוב לפטור מן החובה**
+ ר"ל המחזיק לילך בדרך, דומה יותר למי שכבר הלך, דשניהן אינן יכולין לשאל. משא"כ היושב בביתו שיוכל לשאל, חייב. ואפשר עוד דמה דקאמר ר"ע מודה אני בזה וכו' ר"ל מודה אני גם במי שקרוב לפטור א"ע מהחובה, ר"ל שהמחזיק בדרך כבר התקרב לפטור א"ע מהחובה שהיה מוטל עליו בשבתו בביתו, גם זה פטור, [ומסתבר כפירוש זה, דאל"כ הרי ר"ע בוודאי בהחזיק בדרך וכדמסיק בש"ס, וא"כ מה בזה דקאמר, הרי ר"א לא הזכיר עדיין כלל מהחזיק בדרך. אלא ע"כ דהאי בזה כמו במי הוא]:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Horayot 1:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:22:1)
+
+
+**אמר לו בן עזאי מה שנה זה**
+ מי שהלך ממש בדרך:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Horayot 1:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:23:1)
+
+
+**מן היושב בביתו**
+ ולא החזיק בדרך:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Horayot 1:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:24:1)
+
+
+**וזה לא היה אפשר לו שישמע**
+ א"כ המחזיק ללכת, אף דטרוד, עכ"כ מדאפשר לו שישמע בלי שאלה, ג"כ חייב. ורתוי"ט כ' בשם רש"י דהאי היושב דברי ר"ע היא שהשיב כן לבן עזאי, ולפע"ד פי' רש"י כן רק לפי הס"ד דש"ס, דלא ידע עדיין מפלוגתתן בהחזיק בדרך, אבל למסקנא דבהחזיק בדרך פליגי, א"כ כולה מלתא דברי בן עזאי היא. תדע דאל"כ מה זו תשובה שהשיב לו ר"ע שהיושב בביתו וכו' והרי גם המחזיק בדרך אפשר שישמע מבלי שיחקור. אלא דר"ע ס"ל דהחילוק בין היושב בביתו למי שהוא בדרך, שהיושב בביתו יש לו פנאי לחקור, משא"כ מי שהוא בדרך אין דעתו מיושבת לחקור, א"כ ה"ה המחזיק לצאת לדרך ג"כ טרידא דעתו, והשיב לו בן עזאי שהיושב בביתו אפשר שישמע אף שלא יחקור, א"כ ה"נ מחזיק בדרך:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Horayot 1:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:25:1)
+
+
+**הורו בית דין לעקור את כל הגוף**
+ כל עיקר המצוה, וכדמפרש ואזיל.
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Horayot 1:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:26:1)
+
+
+**אין שבת בתורה אין עבודה זרה בתורה**
+ נקט הנך ג', נדה, שבת, ע"ז, משום דבכולן יש בהן הסתעפות רב, ושייך גבייהו הסיפא דהתירו מקצתו ואסרו מקצת. ותו דקמ"ל דאף דכולן ידועין לכל, דכל איש יש לו אשה, ובכל שבוע יש שבת, וע"ז הוא העיקר היותר גדול לכל ישראל, ובלעדם אין מקום לתורה, אפ"ה מחשבו ב"ד כשטעו בהנך, ולא מחשבו מזידין:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Horayot 1:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:27:1)
+
+
+**הרי אלו פטורין**
+ והעושין חייבים כל א' וא' חטאת:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Horayot 1:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:28:1)
+
+
+**אבל הכא על שומרת יום כנגד יום פטור**
+ כשראתה דם בא' מי"א ימי זיבה, טמאה לבעלה עד שתספור יום אחד בטהרה כנגדו [ועי' ביבקש דעת אות ע]. ואמרו הן שא"צ לספור:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Horayot 1:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:29:1)
+
+
+**ונעלם דבר דבר ולא כל הגוף**
+ בגמ' פריך הרי כולהו כתיבי בפירוש בקרא, ואם הורו ב"ד להיפך, הו"ל כעוקר הגוף, וב"ד כטירי. ומשני, דשומרת יום איירי, דאמרי ב"ד, דדוקא כשרואה ביום חייבת לספור כנגדו, ולא ברואה בלילה. וכ"כ בשבת, מיירי באמרו דוקא הוצאה מרשות לרשות אסור, ולא מושיט וזורק בשבת. ובע"ז מיירי, באמרו דדוקא השתחואה בפישוט ידים ורגלים אסור, אבל שאר השתחואה או כריעה, מותרת. וה"ה בכל דבר שאין מפורש בתורה, שאין הצדוקים מודין בה, בהורו ב"ד בטעות להתירו, הן חייבים והעושין פטורים. אבל בהורו בהיפך ממה שמפורש בתורה, שהצדוקין מודים בה, ב"ד פטורים והעושין חייבים, דזה לא מחשב הוראה, מיהו אפילו באינו מפורש, דוקא באמרו בפירוש מותרים אתם לעשות. אבל באמרו דעכ"פ לכתחילה אסור רק שאין חייבים עליו חטאת בדיעבד, הב"ד פטורים, וכל יחיד ויחיד שעשה חייב [רמ"ל פי"ב משגגות. ואין לתמוה האיך אפשר שיטעו ב"ד בדברים פשוטים כאלה. וי"ל דבבית שני שהיו צדוקים שפיר היה אפשר והרי ג"כ שרפו בת כהן שזנתה בחבלי זמורות מדלא היו בקיאין [כסנהדרין פ"ז. מ"ב] משם מוכח דבבית שני נתמנו ע"פ המלכות. ולהכי לא בדקום מקודם אם בקיאין בדיני התורה]:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Horayot 1:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:30:1)
+
+
+**ואמר להן טועין אתם**
+ ואפ"ה לא חזרו בהן, וכיון דאמר להן כך לא הסכים בהוראתן, ולא היו כולן בהוראה זו משא"כ בשתק, אף דידע שטעו מדשתק הרי הסכים:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Horayot 1:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:31:1)
+
+
+**או שלא היה מופלא של בית דין שם**
+ שלא היה ראש הישיבה שם, אף שהיה כל המניין של ע"א סנהדרין שלם:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Horayot 1:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:32:1)
+
+
+**או זקן**
+ מופלג בזקנה. דג"כ פסול מלהתמנות בסנהדרין [כסנהדרין ל"ו ב']:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Horayot 1:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:33:1)
+
+
+**שלא ראה לו בנים**
+ לרמב"ם [שם], גרס או שלא ראה בנים, דג"כ פסול מלהתמנות בסנהדרין [כסנהדרין שם]. ולפי גי' הספר לא מיירי רישא במופלג בזקנה, רק כל אחד ואחד מסנהדרין נקרא זקן. כמו מפי שבעים ושנים זקן [זבחים פ"א מ"ג]. וכ"כ זקן יושב [יומא דכ"ה א']. וחדא מלתא קאמר תנא:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Horayot 1:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:34:1)
+
+
+**ונאמר להלן עדה**
+ בדיני נפשות כתיב ושפטו העדה:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Horayot 1:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:35:1)
+
+
+**ועשו שוגגין**
+ שידעו ב"ד שאסור, ואפ"ה הורו להיתר, אעפ"י שהקהל עשו בשוגג שסמכו על הוראתן, אפ"ה ב"ד פטירי, דמזיד לאו בר קרבן הוא:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Horayot 1:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:36:1)
+
+
+**מביאין כשבה ושעירה**
+ ר"ל כל יחיד ויחיד שעשה מביא כשבה או שעירה לחטאת:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Horayot 1:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:37:1)
+
+
+**ועשו מזידין**
+ שידעו שטעו הב"ד, וידעו ג"כ שאסור לשמוע בקולם בכה"ג, ואפ"ה עשו:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Horayot 1:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:38:1)
+
+
+**הרי אלו פטורין**
+ הב"ד משום דלא תלו הקהל בהוראתן, דהרי ידעו שטועין הב"ד ואפ"ה עשו. וכל יחיד ויחיד פטור, דמזיד לאו בר קרבן הוא ומיירי בידע שבכה"ג אין מצוה לשמוע לב"ד ועיין בזה לעיל סי' י"א:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Horayot 1:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:39:1)
+
+
+**מביאין פר**
+ הב"ד מביאין משלהן פר העלם דבר של צבור, האמור בפרשת ויקרא:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Horayot 1:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:40:1)
+
+
+**ובעבודה זרה**
+ ואם הורו להיתר באיסור עבודת ע"ז:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Horayot 1:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:41:1)
+
+
+**מביאין פר ושעיר**
+ ב"ד מביאין פר לעולה ושעיר לחטאת. האמורים בפרשת שלח לך:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Horayot 1:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:42:1)
+
+
+**מביאין שנים עשר פרים**
+ דס"ל כל שבט ושבט אקרי קהל, וס"ל נמי דצבור מביאין הפר, והפר והשעיר בע"ז ולא הב"ד:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Horayot 1:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:43:1)
+
+
+**ובעבודה זרה שלשה עשר פרים**
+ דס"ל דאין ב"ד מתכפרים בפרים שהביאו הקהל:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Horayot 1:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:44:1)
+
+
+**הורו בית דין ועשו שבעה שבטים**
+ דהיינו רוב מנין השבטים. אף שהן מיעוט מספר ישראל:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Horayot 1:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:45:1)
+
+
+**או רובן**
+ ר"ל רוב כל שבט ושבט. וה"ה רוב ישראל אף שאינן רק משבט אחד:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Horayot 1:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:46:1)
+
+
+**על פיהם**
+ שעשו על פי הוראת הב"ד:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Horayot 1:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:47:1)
+
+
+**מביאים פר**
+ ר"ל מביאין הב"ד פר:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Horayot 1:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:48:1)
+
+
+**מביאין על ידיהן פר**
+ ר"ל כל שבט ושבט אף שלא חטא מביא פר לעצמו [ה"ק בש"ס, וכך פסק הרמב"ם (פי"ב משגגות). ותמיהני שלא ביארו כן הר"ב ורתוי"ט]:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Horayot 1:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:49:1)
+
+
+**ופר ושעיר לבית דין**
+ ובהנך ב' בבי קיי"ל כר"י [רמב"ם פי"ב משגגות]:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Horayot 1:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:50:1)
+
+
+**אותו השבט הוא חייב**
+ אף שאותו השבט לא היה רוב מניין ישראל:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Horayot 1:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:51:1)
+
+
+**וחכמים אומרים אין חייבים אלא על הוריית בית דין הגדול בלבד**
+ וצריך נמי רוב מניין ישראל, או רוב מניין השבטים:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Horayot 1:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:52:1)
+
+
+**ואם כל עדת ישראל ישגו ולא עדת אותו השבט**
+ וקיי"ל בהא כחכמים [שם]:
+
+
+
+## Chapter 2
+
+
+### Seif 1
+
+###### Yachin on Mishnah Horayot 2:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:1:1)
+
+
+**הורה כהן משיח לעצמו**
+ ר"ל כה"ג המשוח בשמן המשחה, שהיה ראוי להוראה, והורה היתר לעצמו בדבר שחייבין עליו כרת, ועשה כהוראתו.
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Horayot 2:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:2:1)
+
+
+**שוגג ועשה שוגג**
+ ר"ל ששגג בהוראה ועל סמך אותו שוגג שהיה לו בההוראה עשה המעשה, אף דבשעת המעשה שכח מאיזה הטעם התיר, עכ"פ מדקאמר הריני עושה על דעת הוראתי, אינו מזיד, ולהכי מביא פר:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Horayot 2:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:3:1)
+
+
+**שוגג ועשה מזיד**
+ ר"ל שבתחלה שגג בהוראה. ואח"כ שכח שהורה בה היתר, ועשה במזיד, ולאו דוקא במזיד, רק ר"ל שלא עשה על סמך אותו שוגג שהיה לו בהוראה. כגון שהורה שחלב הכליות מותר, ואח"כ לא זכר הוראתו, ונתחלף לו חלב זה בשומן ואכלו, וכ"ש בעשה מזיד ממש:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Horayot 2:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:4:1)
+
+
+**מזיד ועשה שוגג**
+ ר"ל שהתיר אף שידע שאסור, רק דבשעת מעשה היה שוגג, כגון שנתחלף לו חלב בשומן דכל שנתחלף לו חלב בשומן ואכלו בין שהורה או לא הורה בטעות פטור לגמרי מקרבן. וה"ה בשגג בהוראה, ואח"כ שגג בחילוף חלב בשומן פטור לגמרי, וכמ"ש לעיל סי' ג':
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Horayot 2:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:5:1)
+
+
+**פטור**
+ לגמרי מכל קרבן [כמ"ג]:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Horayot 2:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:6:1)
+
+
+**כהוראת בית דין לצבור**
+ ר"ל שגם בכה"ג צריך שיהיה ההוראה והמעשה שניהן בשוגג, כהוראת ב"ד לצבור [פ"א מ"א]:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Horayot 2:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:7:1)
+
+
+**הורה בפני עצמו ועשה בפני עצמו מתכפר לו בפני עצמו**
+ אפילו אם באותו שעה גם הב"ד טעו בהוראתן באיסור אחר, כגון שטעו ב"ד בחלב והוא בדם, או איפכא כיון דאסורים חלוקין, מביאין כל אחד קרבן לעצמו:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Horayot 2:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:8:1)
+
+
+**הורה עם הצבור**
+ ר"ל עם הסנהדרין:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Horayot 2:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:9:1)
+
+
+**ועשה עם הצבור**
+ שטעה הוא והן בהוראה באיסור אחד, ועשה הוא וכל ישראל כהוראתן:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Horayot 2:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:10:1)
+
+
+**מתכפר לו עם הצבור**
+ וא"צ להביא פר בפ"ע. ומ"ט. מפני שאין וכו':
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Horayot 2:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:11:1)
+
+
+**שאין בית דין חייבים עד שיורו לבטל מקצת ולקיים מקצת**
+ כלעיל [פ"א מ"ג]:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Horayot 2:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:12:1)
+
+
+**וכן המשיח**
+ גם המשיח כך דינו:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Horayot 2:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:13:1)
+
+
+**ולא בעבורה זרה**
+ אין חייבין ב"ד או כה"ג:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Horayot 2:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:14:1)
+
+
+**עד שיורו לבטל מקצת ולקיים מקצת**
+ אלמא הושוו משיח וב"ד בכל עניינים. א"כ ה"ה בהורה עם הב"ד, נמי הדין כך שיהיה שוה לב"ד, שאין מביאין קרבן לעצמן אף כשעשו עם הצבור. [ונ"ל*) דאפשר מה דקאמר תנא שאין ב"ד וכו' הוא כמו שאפר כירה מוכן ריש ביצה, ור"ל כמו ואין ב"ד וכו']:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Horayot 2:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:15:1)
+
+
+**אין חייבין**
+ אין ב"ד חייבים פר העלם דבר:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Horayot 2:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:16:1)
+
+
+**אלא על העלם דבר עם שגגת המעשה**
+ ר"ל צריך שיהיה נעלם הדין מהב"ד, והורו שלא כדין, ועשו הקהל בשוגג על סמך אותה הוראה [כפ"א סי' ד']:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Horayot 2:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:17:1)
+
+
+**וכן המשיח**
+ דאינו חייב פר, רק בטעה בדין, ועשה ג"כ מעשה על פי הוראתו. אבל בעשה בשוגג, מבלי שסמך על הוראתו, פטור לגמרי [רמב"ם פט"ו משגגות ה"ג]:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Horayot 2:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:18:1)
+
+
+**ולא בעבודה זרה אין חייבין**
+ ר"ל גם כשהורו היתר בע"ז אין חייבים לא הב"ד ולא הכה"ג, אלא וכו':
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Horayot 2:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:19:1)
+
+
+**אלא על העלם דבר עם שגגת המעשה**
+ דע"י דינו כשאר איסור כרת:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Horayot 2:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:20:1)
+
+
+**אין בית דין חייבין עד שיורו בדבר שזדונו כרת ושגגתו חטאת**
+ חטאת קבועה. דל"ו חייבי כריתות הן [כריש כריתות], ועל כולן חייבים חטאת, חוץ מה', פסח ומילה מדהן עשה, ובחטאת כתיב אשר לא תעשינה. וחוץ ממגדף, מדאין בו מעשה. וחוץ מטומאת מקדש וקדשיו, מדחייבין רק חטאת שאינה קבועה, דהיינו קרבן עולה ויורד האמור בפרשת ויקרא, כלקמן. נמצא שאין ב"ד או כה"ג מביאין קרבן רק על ל"א מצות:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Horayot 2:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:21:1)
+
+
+**ולא בעבורה זרה**
+ אין חייבים ב"ד או משיח בקרבנותיהן כשטעו בדיניה בהוראתן:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Horayot 2:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:22:1)
+
+
+**ושגגתו חטאת**
+ לאפוקי חבוק ונשוק שאין חייבים עליהן חטאת, לפיכך בהורו שמותרין בע"ז, פטורים:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Horayot 2:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:23:1)
+
+
+**אין חייבין**
+ מדקתני סתמא, משמע דהכא נמי בב"ד או משיח שטעו מיירי, ככל הנך אין חייבין דלעיל ומתני' דלא כר"ע, רק כר"ש דס"ל הכי בסוף פרקן:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Horayot 2:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:24:1)
+
+
+**על עשה ועל לא תעשה שבמקדש**
+ היינו טומאת מקדש וקדשיו [ועי' לקמן בפרקן מ"ז]. לא תעשה שבמקדש, היינו בנטמא כבר, דאסור לו לכנס למקדש. ועשה שבמקדש, כגון בנטמא במקדש דמצוה לו לצאת בקצרה ולא בארוכה. וכמו כן לענין אכילת קודש. בנטמא קודם אכילה, היינו ל"ת שבקודש. ובנטמא בשעת אכילה, שצריך לפרוש מהאכילה היינו עשה שבקודש. ובהורו ב"ד באלו להתיר האסור, אף דיחיד מביא עליהן חטאת, אפ"ה אין מביאין קרבן, מדאין יחיד מביא על חטא כזה חטאת קבועה, רק קרבן עולה ויורד.
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Horayot 2:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:25:1)
+
+
+**ואין מביאין אשם תלוי על עשה ועל לא תעשה שבמקדש**
+ מי שמסופק לו אם חטא באלו, אינו מביא אשם תלוי, מדאין חייבין על וודאן חטאת קבועה.
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Horayot 2:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:26:1)
+
+
+**אבל חייבין על עשה ועל לא תעשה שבנדה**
+ מפרש ואזיל:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Horayot 2:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:27:1)
+
+
+**ומביאין אשם תלוי על עשה ועל לא תעשה שבנדה**
+ במסופק לו אם חטא בעשה או ל"ת שבנדה, מביא אשם תלוי, דהרי בוודאה מביא חטאת קבועה. וה"ה בכל חייבי חטאת קבועה, רק נקט נדה, מדאין בכל חייבי חטאת עשה דפרוש, דהיינו שבתחלה מותר היה, ובאמצע המעשה יהיה חיובו לפרוש עם מעשה, זהו רק בנדה. ואילה"ק הרי שפיר משכח"ל בנותר וחמץ שעד אותה הזמן היו מותרים ואח"כ נאסרו. י"ל התם לא שייך לומר פרוש, דהאכילה או הבליעה כשכבר הוא בפיו תחלת המעשה הוא:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Horayot 2:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:28:1)
+
+
+**איזו היא מצות עשה שבנדה פרוש מן הנדה**
+ כגון שהיה משמש עם הטהורה, ובשעת תשמיש הרגישה, פליטת דם מרחמה ואמרה לו נטמאתי השתא, נמצא דאם יפרוש ממנה מיד חייב כרת, דיציאתו הנאה היא לו כביאתו, אלא סומך על ידיו ורגליו שלא יהנה מגופה, וממתין כך עד שימות האבר, ואז פורש א"ע ממנה בלי קשוי. ואם שגגו ב"ד או משיח והורו שמותר לפרוש מיד, הרי טעו בעשה שבנדה, שמצות עשה היא, שיעשה מעשה כשיפרוש, באופן הנ"ל, כלעיל:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Horayot 2:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:29:1)
+
+
+**ומצות לא תעשה לא תבא אל הנדה**
+ דהיינו בהורו ב"ד או משיח שמותר לבוא על אשתו סמוך לוסתה. ואחר שבעל כך, נמצא דם על עד שלו שקנח בו אחר תשמיש, דעי"ז נודע שפירסה נדה בשעת תשמיש, הרי טעו גם בלא תעשה שבנדה, שמצות ל"ת היא מלבוא על אשתו סמוך לוסתה. ואם פירש ממנה אז בקשוי אבר חייב הבועל ב' חטאות, אחת על כניסתו ואחת על יציאתו. ודוקא בבא עליה בשעת וסתה, אבל שלא בשעת וסתה, אפילו נמצא דם על עד שלו פטור לגמרי, דאנוס הוא. אבל באמרה לו בשעת תשמיש נטמאתי, ופירש ממנה בשוגג בקשוי אבר, אפילו היה שלא בשעת וסתה, חייב חטאת א' דעכ"פ פרישתו לא הוה באונס [עי' שבועות די"ח א']. ובכל גוונא היא פטורה, דקרקע עולם היא*). [ונ"ל דר"ל למה שנהנית בהוצאת האבר היא קרקע עולם. מדלא עשתה מעשה. דאל"כ הרי שוין אשה ואיש לעונש ולחטאת [ככריתות פ"ב מ"ד]. ולא הוזכר קרקע עולם רק שא"צ ליהרג כשיבעלוה באונס [כתוס' ע"ז דנ"ד א' ד"ה מתקיף]. ובכל מקום שחייב חטאת, לדידן צריך כפרה להתענות מ' יום, ואפילו אינן רצופין] [י"ד קפ"ה]:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Horayot 2:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:30:1)
+
+
+**על שמיעת הקול**
+ כשהורו שכהשביעו חבירו שכשיודע לו העדות שיגיד לו, ואמרו שאע"ג שיודע א"צ להגיד:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Horayot 2:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:31:1)
+
+
+**ועל בטוי שפתים**
+ שכשנשבע שלא אוכל ואכל, חייב קרבן. ואפילו בנשבע שאוכל ולא אכל, אע"ג דבכה"ג במזיד לא לקי, מדהו"ל לאו שאין בו מעשה, אפ"ה בשוג חייב קרבן. וכ"ש בשאכלתי ולא אכלתי, דהרי אפילו מלקות חייב, וכ"ש קרבן, דבשעה שיצאה שבועה מפיו יצאה לשקר [כשבועות דכ"א]. ובכולן בהורו ב"ד שמותר לעבור על שבועתו, ועשו רוב הקהל כן, פטורים הב"ד מקרבן:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Horayot 2:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:32:1)
+
+
+**ועל טומאת מקדש וקדשיו**
+ בהורו ב"ד שאם נטמא אדם, מותר לכנס למקדש, או שהורו שהנטמא מותר לאכל קודש [וה"ה בעשה כלעיל סי' כ"ד] ועשו רוב הצבור על פיהן:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Horayot 2:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:33:1)
+
+
+**והנשיא כיוצא בהם**
+ דמלך ששגג בכל חיובי כרת, מביא שעיר לחטאת, אפילו הוא ממלכי ישראל, שאינו מזרע בית דוד [מיהו מלך, א"צ שיהיה עשייתו על סמך הוראתו. שאין שגגתו תלוי בהוראתו כמשיח]. ואם שגג המלך באלו הנ"ל, פטור מכל קרבן, משום דכל הנ"ל בני קרבן עולה ויורד הם, ולא שיוך במלך עולה ויורד. וכמו כן משיח פטור באלו בהורה ועשה כהוראתו, מדאינו בקרבן עולה ויורד, דהרי הכה"ג צריך שיהיה עשיר [כהוריות ד"ט].
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Horayot 2:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:34:1)
+
+
+**רבי עקיבא אומר הנשיא חייב בכולן**
+ דרבייה קרא:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Horayot 2:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:35:1)
+
+
+**לא מעיד ולא מעידין אותו**
+ ואע"ג דדוקא מלכי ישראל אין מעידין, אבל מלכי בית דוד מעידין [כרמב"ם פי"ב מעדות]. היינו בדיני נפשות אבל בממון אף מלכי ב"ד אין מעידין, וכיון שאינו בר עדות, לא חלה עליו שבועה:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Horayot 2:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:36:1)
+
+
+**היחיד מביא כשבה ושעירה**
+ דכששגג בהן מביא כשבה או שעירה לחטאת:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Horayot 2:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:37:1)
+
+
+**והנשיא שעיר**
+ דכששגג בחיוב כרת מביא שעיר לחטאת. וא"נ גביה שגגת הוראה:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Horayot 2:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:38:1)
+
+
+**ומשיח ובית דין**
+ משיח כששגג בהוראה ועשה כהוראתו, וב"ד כששגגו בהוראה ועשו הצבור כהוראתן:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Horayot 2:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:39:1)
+
+
+**מביאין פר**
+ הם הנקראים בכל מקום פר כהן המשיח, ופר העלם דבר של צבור :
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Horayot 2:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:40:1)
+
+
+**והמשיח**
+ כששגגו בה.
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Horayot 2:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:41:1)
+
+
+**מביאין שעירה**
+ לחטאת. דדין כולן שיה בה:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Horayot 2:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:42:1)
+
+
+**ובית דין**
+ כשהורו בה היתר לצבור, ועשו הצבור על פיהן. מביאין כל שבט פר וכו':
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Horayot 2:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:43:1)
+
+
+**אשם תלוי**
+ כל חטא שחייבין על שגגתן חטאת קבוע, אם מסופק היחיד אם חטא או לא, והיה שם איסור וודאי קבוע. מביא אשם תלוי [ככריתות י"ח א'].
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Horayot 2:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:44:1)
+
+
+**והנשיא**
+ כשמסופקין אם חטאו בה:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Horayot 2:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:45:1)
+
+
+**אשם ודאי**
+ ה' אשמות הן, שבאין על חטא וודאי, אשם גזילות, אשם מעילות. אשם שפחה חרופה, אשם נזיר, אשם מצורע:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Horayot 2:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:46:1)
+
+
+**ובית דין פטורין**
+ כשהורו היתר בגזילה, מעילה, שפחה חרופה, נזיר, ומצורע, ועשו הצבור כהוראתן, ב"ד פטורים, והעושין חייבים, דאין ב"ד חייבין רק בהורו בכרת:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Horayot 2:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:47:1)
+
+
+**חייבין**
+ דב"ד אין חייבין רק בהתירו איסור כרת, ולא בהתירו איסור אשם, משא"כ יחיד נשיא משיח בכלל נפש אחת הן. ונ"ל דלהכי בבבא זו נקט נשיא יחיד ומשיח אחר ב"ד, בהיפוך מבבא דלעיל. ה"ט מדרצה לסיים אלא שאין כה"ג וכו':
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Horayot 2:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:48:1)
+
+
+**דברי רבי שמעון**
+ מדכתיב גבי טומאת מקדש ונכרת מתוך הקהל, ודרשינן מי שבחטאיו שוה לקהל, מביא קרבן על טומאת מקדש וקדשיו. יצא כה"ג שאינו שוה לקהל, דהרי כל יחיד שחטא בשוגג מביא חטאת, אבל כה"ג צריך שישגג בהוראה ויעשה מעשה [כלעיל מ"ג] וה"ה חוץ מנשיא דפטור משמיעת קול לר"ש, ולא אצטריך ר"ש למתנייא, מדכבר תנא ליה ר"ע לעיל [במ"ה] ולרמב"ם [פ"י משגגות] הלכה כת"ק דמלך וכה"ג חייבין כהדיוט בשמיעת קול, ובבטוי ובטומאת מקדש וקדשיו. ולראב"ד הלכה כר"ש:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Horayot 2:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:49:1)
+
+
+**ומה הן מביאין**
+ נ"ל דסתם מתני' היא, ואנשיא ומשיח קאי, דלת"ק חייבין בשמיעת קול ובטוי שפתים וטומאה, כשאר יחיד, ולר"ש נשיא חייב בכולן חוץ משמיעת קול, ומשיח רק בשמיעת קול ובטוי שפתים. וקאמר הכא סתמא דמתני', אע"ג דבשאר חטאים אינן חייבין אותו קרבן שחייב שאר יחיד, עכ"פ בהנך ג' כשחייבים, דינן כשאר יחיד, לכל מר כדאית ליה, ומביאין קרבן וכו':
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Horayot 2:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:50:1)
+
+
+**רבי אליעזר אומר הנשיא מביא שעיר**
+ רק על טומאת מקדש וקדשיו קאי, דמדחיוב כרת, ס"ל שהנשיא מביא עליו שעיר, כמו שמביא על שאר חיוב כרת, אבל באחרינהו דינו כשאר יחיד. דאי"ל דר"א אשמיעת קול ובטוי נמי קאי, דא"כ לר"א שעיר נשיא במקים חטאת יחיד קאי בכל דוכתא, א"כ ה"ה דהול"ל דמשיח מביא פר בשמיעת קול ובטוי, דהרי פר נמי לדידיה במקום חטאת יחיד קאי. אע"כ דאטומאת מקדש וקדשיו לחודה קאי, ולהכי לא קאמר דמשיח מביא פר אטומאת מקדש וקדשיו ה"ט מדס"ל כר"ש דמשיח פטור אטומאת מקדש וקדשיו לגמרי. והלכה כת"ק:
+
+
+
+## Chapter 3
+
+
+### Seif 1
+
+###### Yachin on Mishnah Horayot 3:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:1:1)
+
+
+**כהן משיח שחטא**
+ בדבר הוראה שחייב עליו פר:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Horayot 3:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:2:1)
+
+
+**ואחר כך עבר ממשיחותו**
+ שנטמא ולא יוכל לעבוד ביו"כ, והעבירוהו ומינו אחר תחתיו קודם שהביא הפר. [ולפע"ד דאפילו בנולד בו מום קבוע נמי חייב בפר אפילו על חטא שחטא אח"כ [כרמב"ם פט"ו משגגות]. דהרי כל מצות כהונה גדולה עליו. שאסור לישא אלמנה [כבש"ס די"ב ב'] ודלא כרלח"מ שם שהניח דברי הרמב"ם בצ"ע]. ודוחק לחלק דדוקא באיסור אלמנה וכדומה שנוהגות גם במשוח מלחמה, משא"כ בפר שאינו רק בכה"ג אחד וכיון שנתהוה בו מום קבוע, דחייב האחר שמינוהו תחתיו בפר, פטור הוא]:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Horayot 3:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:3:1)
+
+
+**וכן נשיא שחטא**
+ שחטא בדבר שחייב עליו שעיר:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Horayot 3:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:4:1)
+
+
+**ואחר כך עבר מגדולתו**
+ שהעבירוהו מלהיות מלך קודם שהביא השעיר. וכגון שנצטרע שאז עובר ממילא ממלכותו [כש"ס ד"י ע"א]. [ונ"ל דה"ה במרדו בו רוב ישראל והעבירוהו. דהרי אפילו דהמע"ה בשעת מרידת אבשלום היה דינו כהדיוט כלקמן סי' ז'. ודלא כרבינו בלחם שמים]:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Horayot 3:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:5:1)
+
+
+**כהן משיח מביא פר**
+ דהרי אפילו חטא אחר שהעבירוהו, מביא פר [כמ"ב]. רק איידי נשיא נקט נמי הכה"ג הכא:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Horayot 3:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:6:1)
+
+
+**כהן משיח מביא פר**
+ ואע"ג דכשהעבירוהו אסור לעשות שום עבודה בביהמ"ק, בין בבגדי כהן הגדול או בבגדי כהן הדיוט, ורק בדיעבד כשר כשעבד בבגדי כה"ג [כמגילה ד"ט ב', ורמב"ם פ"א מיו"כ]. אפ"ה לענין חטא, בקדושתו הוא עומד:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Horayot 3:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:7:1)
+
+
+**והנשיא כהדיוט**
+ ואפילו דוד המלך ע"ה שנתמנה על פי ה', ובאותן ו' חדשים של מרידת אבשלום, עדיין לא מחל המלכות, וחזרה לו, עכ"פ מדמרדו בו רוב ישראל, אם חטא בזמן המרידה, היה מביא כשבה או שעירה כהדיוט [ירושלמי ר"ה ד"א ב']:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Horayot 3:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:8:1)
+
+
+**הרי אלו כהדיוט**
+ דבנשיא כתיב, אשר נשיא יחטא, דמשמע שחטא כשהוא נשיא. וכמו כן בכה"ג כתיב, אם כהן המשיח יחטא:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Horayot 3:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:9:1)
+
+
+**רבי שמעון אומר אם נודע להם עד שלא נתמנו חייבין**
+ כהדיוט:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Horayot 3:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:10:1)
+
+
+**ומשנתמנו פטורין**
+ לגמרי, דלר"ש בכל קרבן אזלינן בתר חטא וידיעה. וה"ה דפליג ר"ש במ"א בחטאו והעבירום, דכשנודע להנשיא אחר כהעבירוהו, פטור לגמרי, דחטא וידיעה צריך שיהיו בזמן חיוב הקרבן:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Horayot 3:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:11:1)
+
+
+**נשיא שאין על גביו אלא ה' אלהיו**
+ ואפילו אינו מזרע בית דוד, ואפילו יש ב' מלכים בישראל, אם אין אחד מושל על חבירו, שניהן מביאין כל א' כשחטא שעיר:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Horayot 3:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:12:1)
+
+
+**לא המרובה בבגדים**
+ דכשגנז יאשיהו הארון ושמן המשחה שעשה משרע"ה, שוב היה אסור לעשות שמן המשחה אחר. לפיכך מאז היה הכה"ג מתחנך לכהונה גדולה רק בלבישת ח' בגדים, ונקרא מרובה בגדים, ולא כהן משיח. ולפיכך כשחטא אינו מביא פר על שגגתו:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Horayot 3:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:13:1)
+
+
+**אלא פר הבא על כל המצות**
+ דמרובה בגדים שטעה באיסור כרת ועשה כהוראתו מביא כשבה או שעירה כהדיוט [רש"י]:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Horayot 3:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:14:1)
+
+
+**לכהן שעבר**
+ דבאירע פסול לכה"ג שנטמא או ראה קרי, והגיע יו"כ שנצרכים לכה"ג לעבוד עבודה, ומינו אחר תחתיו, כשחזר ראשון אח"כ והוכשר, חוזר לעבודתו, והשני אינו ראוי לעבוד לא ככה"ג ולא ככהן הדיוט. וכל מצות כהונה גדולה עליו, וכשימות הראשון, מתמנה הוא תחתיו. וכה"ג הראשון כשחזר, נקרא כהן משמש, והשני נקרא כהן שעבר:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Horayot 3:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:15:1)
+
+
+**אלא פר יום הכפורים**
+ שמביא הכה"ג ביו"כ:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Horayot 3:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:16:1)
+
+
+**ועשירית האיפה**
+ הן הי"ב חלות שנקראין חביתין. שמקריבין בכל יום משל כה"ג. ובמת הכה"ג ולא מינו אחר תחתיו, קרבין משל יורשים [כסוף פ"ד דמנחות]. ושניהן אינן בכהן שעבר:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Horayot 3:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:17:1)
+
+
+**זה וזה שוין בעבודת יום הכפורים**
+ דעבודת יו"כ כשר בזה או בזה, רק הפר בא מהמשמש, אעפ"י שאינו משמש [ירושלמי, ותוספות מגילה ד"ט ב']:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Horayot 3:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:18:1)
+
+
+**ומצווין על הבתולה**
+ דהוא אשה בבתוליה יקח מצות עשה היא שלא ישאר פנוי בלא אשה:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Horayot 3:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:19:1)
+
+
+**ואינן מטמאין בקרוביהן**
+ בז' מתי מצוה שמותר לכהן הדיוט לטמא להן, ואלו הן, אב ואם, אח ואחות, בן ובת, ואשתו, אבל אלו אסורים לטמא להן, ומותרים ג"כ להקריב בשעה שהן אוננים, כדכתיב ומן המקדש לא יצא:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Horayot 3:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:20:1)
+
+
+**ולא פורעין ולא פורמין**
+ דבכה"ג כתיב ראשו לא יפרע, ולפיכך אסור לגדל שער, אלא בכל ע"ש בין שהוא אבל או לא, היה מגלח ראשו, באופן שיהיו כל השערות אחר הגלוח, שוין בגובה, שיהיה ראש שער התחתון בשפוע של ראש, נגד עיקר של שער העליון [כנדרים דנ"א א']. וכן אסור לקרוע בגדיו כשאר כל אדם אפילו על מתו, שנאמר בגדיו לא יפרום:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Horayot 3:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:21:1)
+
+
+**ומחזירין את הרוצח**
+ אם מת אחד מהן, כל רוצח בשוגג חוזר ע"י מיתת א' מהן מעיר מקלטו:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Horayot 3:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:22:1)
+
+
+**וההדיוט מלמעלה**
+ דכשמת לו אחד מז' מתים הנ"ל שחייב לקרוע, כהן הדיוט מותר לקרוע שפה העליונה של בגדיו, שסביב לצוארו, סמוך לכתף. אבל כה"ג קורע רק שפה התחתונה של בגדו, סמוך לרגליו. דהא דכתיב בגדיו לא יפרום, היינו שאינו פורם כשאר כל אדם:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Horayot 3:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:23:1)
+
+
+**כהן גדול מקריב אונן**
+ ביום המיתה אפילו לאחר קבורה, הוא אונן דאורייתא. אבל אנינות לילה שלאחר יום מיתה, וכ"כ הימים שנשתהה בין מיתה לקבורה, הו"ל אונן מדרבנן, אבל לילה שאחר יום קבורה שאינו יום מיתה, שרי לגמרי [רמב"ם פ"ב מביאת מקדש]:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Horayot 3:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:24:1)
+
+
+**קודם את חבירו**
+ כעולת הבוקר שמקריבו קודם לשאר קרבנות צבור, מדהוא תדיר בכל יום:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Horayot 3:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:25:1)
+
+
+**קודם את חבירו**
+ כדאשכחן בכהן דקדם בכל דבר של כבוד או של רווח, לכל שאר ישראל, משום דמקודש ממנו:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Horayot 3:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:26:1)
+
+
+**פר המשיח קודם לפר העדה בכל מעשיו**
+ דכיון דמשיח מכפר על העדה, עדיף שיתכפר תחלה המכפר, ואח"כ יכפר המתכפר ע"י אחרים. וכן ביו"כ כתיב, וכפר בעדו ובעד ביתו, ואח"כ בעד כל ישראל:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Horayot 3:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:27:1)
+
+
+**להחיות**
+ כששניהן עומדין להציל ממות, מציל תחלה האיש. אבל להאכיל, אשה קודמת [י"ד רנ"א ס"ח]:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Horayot 3:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:28:1)
+
+
+**ולהשיב אבדה**
+ וטעמא, משום דאיש מקודש טפי, מדחייב גם במצות עשה שהזמן גרמא:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Horayot 3:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:29:1)
+
+
+**לכסות**
+ דאשה בשתה מרובה כשתלך ערום. וכמו כן כשצריכה לאכול, בשתה מרובה כשתחזור על הפתחים, ואפילו כשמחזרת השתא על הפתחים, היא קדמה לאיש, דבשתה מרובה כשתמתין עד אחר שיתנו לאיש [ש"ך שם]:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Horayot 3:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:30:1)
+
+
+**ולהוציאה מבית השבי**
+ שלא יאנסוה לזנות:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Horayot 3:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:31:1)
+
+
+**בזמן ששניהם עומדים לקלקלה**
+ לזנות, כגון איש למשכב זכור:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Horayot 3:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:32:1)
+
+
+**האיש קודם לאשה**
+ דאשה שדרכה בכך, אין לה כל כך בושת עי"ז כאיש:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Horayot 3:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:33:1)
+
+
+**כהן קודם ללוי**
+ לכל דבר של רווח או של כבוד:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Horayot 3:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:34:1)
+
+
+**ישראל לממזר**
+ לאו דוקא לממזר, אלא אפילו לחלל, ישראל קדים. דישראל מיוחס טפי, דהרי בת חלל פסולה לכהונה [וכן כ' הרמב"ם פ"ח ממתנת עניים, וסיים דחלל קודם לשתוקי, ושתוקי לאסופי, ואסופי לממזר, שהממזר ודאי פסול, והאחריס ספק]:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Horayot 3:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:35:1)
+
+
+**וממזר לנתין**
+ הן הגבעונים שהטעו את יהושע. שנקראו נתינים, ע"ש שנתנן יהושע לחוטבי עצים ושואבי מים. וזרעם פסול לקהל, לרמב"ם [פי"ב מא"ב] מדרבנן, ולרמב"ן ורשב"א ותוס' ריש אלו נערות, אפילו כשנתגיירו אסורים בחיתון מדאורייתא, ורק בנים שנולדו להן אחר שנתגיירו, אסורים מדרבנן [עי' אה"ע סי' ד']. ולהכי ממזר קדים להם, דאפילו ממזרת שילדה בן מנכרי ועבד, עכ"פ יש בהבן קצת מזרע ישראל משא"כ גר [אבל ישראלית אפילו נשואה שנבעלה מנכרי, אין הולד ממזר, רק פגום לכהונה [כאה"ע ד' סי"ט]:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Horayot 3:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:36:1)
+
+
+**ונתין לגר**
+ דנתין היה הורתו ולידתו בקדושה, משא"כ גר:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Horayot 3:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:37:1)
+
+
+**וגר לעבד משוחרר**
+ דעבד הוא מזרע כנען, דכתיב גביה ארור כנען, משא"כ גר.
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Horayot 3:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:38:1)
+
+
+**וכהן גדול עם הארץ**
+ בבית שני היו ממנין לפעמים כה"ג עם הארץ, ע"י ממון שנתן למלכות, ונתמנו בעל כרחן של צבור [כיבמות דס"א א'. ועי' תוס' ב"ב דכ"א א']. ולכה"ג כזה ממזר תלמיד חכם קודם, דכתיב יקרה היא מפנינים, ר"ל יקרה היא התורה מכה"ג שאין לו חשיבות אחר רק שנכנס לפני ולפנים. ועכשו נוהגין שאפילו כהן ע"ה קדים לת"ח, לענין לקרותו לתורה תחלה [א"ח קל"ה ס"ד]. וג"ל עוד מדנקט רק ממזר, משמע דהא נתין גר ועבד אף שהן (לבד) ת"ח, כה"ג קדים להו, מדהוא (לבד) זרע ישראל:
 
 
 

@@ -2845,7 +2845,7 @@ From where the two creations? Rebbi Ze‘ira in the name of Rebbi Huna: “He cr
 footnotes:
 ⁶⁸ Gen. 2:7. In the creation of Man, it is written וייצר, in that of the animals, 2:19, only ויצר. The two letters י symbolize the two creations. A more detailed exposition of this sermon is in Gen. rabba 14(2).
 ⁶⁹ Some Greek speakers.
-⁷⁰ “It lives at seven, it lives at seven”. In all other sources, Gen. rabba14(2), 20(13), Tanḥuma Bemidbar 18, Tanḥuma Buber Bemidbar 21, Bemidbar rabba 4(3), the reading seems to be זיטא אפטא איטא אוכטא for the interpretation of which S. Lieberman (יוונית ויוונות בארץ ישׂראל, Jerusalem 1962, p. 209) prefers the reading of A. Crusius: ζῇ τὰ ἑπτὰ μᾶλλον ἤ τὰ ὀκτώ “the life-expectancy of that of seven [is better than] that of eight,” a medical maxim. The formulation is a pun on the Hellenistic numeral values of letters, zetaζʼ = 7, eta η’ = 8.
+⁷⁰ “It lives at seven, it lives at seven”. In all other sources, Gen. rabba14(2), 20(13), Tanḥuma Bemidbar 18, Tanḥuma Buber Bemidbar 21, Bemidbar rabba 4(3), the reading seems to be זיטא אפטא איטא אוכטא for the interpretation of which S. Lieberman (יוונית ויוונות בארץ ישׂראל, Jerusalem 1962, p. 209) prefers the reading of A. Crusius: ζῇ τὰ ἑπτὰ (μᾶλλον) ἤ τὰ ὀκτώ “the life-expectancy of that of seven [is better than] that of eight,” a medical maxim. The formulation is a pun on the Hellenistic numeral values of letters, zetaζʼ = 7, eta η’ = 8.
 
 
 ###### Jerusalem Talmud Yevamot 4:2:6

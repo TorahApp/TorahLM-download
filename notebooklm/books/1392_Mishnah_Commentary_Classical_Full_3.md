@@ -4448,8 +4448,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:4:1)
 
 
-****
- ר"ל אף דלפעמים הקטנים אמרו לי דבר חדש דרך שיחה נאה בעלמא, אני בהבטה היתירה שחנני ה', הרחבתי החריץ הקטן שפתחו לי הקטנים האלו, עד כפתח האולם, וראיתי כי אמת אתם:
+ר"ל אף דלפעמים הקטנים אמרו לי דבר חדש דרך שיחה נאה בעלמא, אני בהבטה היתירה שחנני ה', הרחבתי החריץ הקטן שפתחו לי הקטנים האלו, עד כפתח האולם, וראיתי כי אמת אתם:
 
 
 
@@ -4676,7 +4675,6 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/4:23:1)
 
 
-****
 וי"ג בפני כל אדם אפילו לפני אותן שתדמה שהן יותר שפלים ממך. ואפילו בפני אותן שירצו להשפילך ביותר. ואמר מאד מאד, דהיינו הענוה המאדיי שלך לא תסתפק בה לחשוב לימר הנני שפל רוח די, אלא תהיה שפל רוח מלחשוב שאתה שפל רוח. א"נ להכי קאמר מאד מאד, היינו לא לבד בדיבור, שזהו גאותך כאומר הנה יש בי כל המעלות ולא חסר לי רק הענוה, אקבע גם האבן טוב הזה בכתרי אלא מאד מאד הוי שפל רוח גם בפנים במחשבותיך:
 
 
@@ -8186,7 +8184,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:1:1)
 
 
-**שנו חכמים בלשון המשנה**
+**שנו חכמים בלשון המשנה** 
  ר"ל מנו רבנן ברייתא בלשון המשנה:
 
 
@@ -8198,7 +8196,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:2:1)
 
 
-**ברוך**
+**ברוך** 
 הקב"ה:
 
 
@@ -8222,7 +8220,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:4:1)
 
 
-**ובמשנתם**
+**ובמשנתם** 
  שגם בלמודם בחר ה', מדאין מתכוונין בלמודם כדי להתפאר. לכן השמר לך מלהרהר אחריהם, שתחשוב דמשום שהתורה היא עסקם לכן יהללו לימודה בפרק זה:
 
 
@@ -9485,8 +9483,7 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 [https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:109:1](https://torahapp.org/share/book/Yachin%20on%20Pirkei%20Avot/r/6:109:1)
 
 
-****
- כי רק ע"י שאלות ותשובות יתחקקו הדברים בלב השומע. ושואל כענין ולא יפליג בדברים אחרים ובהצעות רחבות כדי להראות עוצם חכמתו. וכ"כ משיב כהלכה. כי זהו מה שרוצה. אבל לא יתכוון להטעות חבירו, כדי להראותו אח"כ חריפותו שיש בידו כת להטעותו. וי"ג שואל כענין ומשיב כהלכה וא"א לומר כן דא"כ יהיו מ"ט:
+כי רק ע"י שאלות ותשובות יתחקקו הדברים בלב השומע. ושואל כענין ולא יפליג בדברים אחרים ובהצעות רחבות כדי להראות עוצם חכמתו. וכ"כ משיב כהלכה. כי זהו מה שרוצה. אבל לא יתכוון להטעות חבירו, כדי להראותו אח"כ חריפותו שיש בידו כת להטעותו. וי"ג שואל כענין ומשיב כהלכה וא"א לומר כן דא"כ יהיו מ"ט:
 
 
 
@@ -10279,1716 +10276,6 @@ Do not be evil before yourself. For this is also a major obstacle to focusing in
 
 **ה' חפץ למען צדקו יגדיל תורה ויאדיר**
  עי' פירושו לעיל סוף מסכת מכות. ונקט לה הכא בסוף אבות, מדרובה מדברת מחיובי אדם לחבירו, וקמ"ל שגם הן נצטוינו לזכותינו בעוה"ז ועוה"ב, והיינו דנקט תורה ומצות, תורה היינו חיובינו בין אדם לחבירו שגם שכלנו אומר כי כן יפה לנו, ורק הקב"ה יורה לנו כ"י באצבע זה הדרך לכו בו. ומצות היינו חיובינו להקב"ה שנשמרם כי מצות המלך היא:
-
-
-
----
-
-# Yachin on Mishnah Horayot
-
-יכין הוריות
-
-Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot)
-
-חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
-
-First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
-
-Sections: Chapter-Seif-Comment
-
-Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Nezikin
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 140, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Seif 1
-
-###### Yachin on Mishnah Horayot 1:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:1:1)
-
-
-**הורו בית דין**
- ר"ל סנהדרין של כ"ג שהיו בכל עיר שטעו והתירו איסור כרת. דמתני' ר' יהודה היא, דס"ל הכי. אבל אנן קיי"ל כרבנן סוף פרקן, דאין כל ב"ד חייבין קרבן בהוראתן, רק סנהדרין גדולה של ע"א. ודוקא כשהיה ראש ישיבה עמהן. והיו כולן ראויין לסנהדרין [כלקמן סי' ל"א], וטעו כולן או רובן. מיהו בטעו רובן. דוקא בשתקו המועטים. אבל באמרו המיעוט או אחד מהן להרוב. טועים אתם, ורבו עליו והתירו. ב"ד פטורים. והעושה חייב חטאת [כמ"ד]. וכמו כן דוקא שאמרו לעם בפירוש, מותרים אתם לעשות. אבל בנשאו ונתנו בדבר בפני עצמן, ונמנו וגמרו כשיארע כן יהיה דבר זה מותר, ושמעו הצבור ועשאו כן. ב"ד פטורים, והעושה חייב חטאת [רמב"ם פי"ב וי"ג משגגות]:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Horayot 1:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:2:1)
-
-
-**לעבור על אחת מכל מצות האמורות בתורה**
- שהתירו דבר שאם עשאה יחיד בשוגג, היה חייב חטאת קבוע [לאפוקי חטאת של עולה ויורד, כלקמן]:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Horayot 1:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:3:1)
-
-
-**והלך היחיד**
- מתני' ר' יהודה היא כלעיל וס"ל נמי דביחיד סגי. אבל אנן קיי"ל כרבנן, דדוקא כשעשו ע"פ ב"ד, רוב ישראל שיושבים בא"י, אעפ"י שאינן רק שבט אחד או רובו, או שעשו רוב השבטים שיושבין בא"י אעפ"י שאינן רוב הקהל שבא"י [ומנשה ואפרים, כשבט אחד נחשבין לדבר זה]. בכל אלו העושין פטורים, וב"ד חייבים פר העלם דבר של צבור. אבל יחיד שעשה ע"פ הוראת ב"ד, חיוב חטאת [שם]:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Horayot 1:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:4:1)
-
-
-**ועשה שוגג על פיהם**
- לאפוקי היכא שלא תלה על פי הוראת ב"ד. כיון שהורו ב"ד שחלב מותר, ונתחלף לו חלב בשומן ואכלו, חייב, שהרי לא ע"פ ב"ד אכל:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Horayot 1:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:5:1)
-
-
-**בין שעשו**
- הסנהדרין:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Horayot 1:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:6:1)
-
-
-**ועשה עמהן**
- א' מהצבור:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Horayot 1:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:7:1)
-
-
-**בין שלא עשו**
- רק הורו כך:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Horayot 1:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:8:1)
-
-
-**פטור**
- ולהכי לא מקרי שוגג:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Horayot 1:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:9:1)
-
-
-**הורו בית דין וידע אחד מהן שטעו או תלמיד והוא ראוי להוראה**
- ר"ל אחד מהצבור שהיה ראוי להוראה, וידע שטעו ב"ד. לאפוקי ע"ה שאין ידיעתו ידיעה וודאית [שם]:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Horayot 1:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:10:1)
-
-
-**והלך**
- רוחו התלמיד:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Horayot 1:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:11:1)
-
-
-**מפני שלא תלה בבית דין**
- אף דזה מזיד הוא, ומזיד פטור מקרבן [ועי' מ"ד]. י"ל דמיירי שסבר דמצוה לשמוע לסנהדרין, אף כשיודע שטועין:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Horayot 1:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:12:1)
-
-
-**זה הכלל**
- לאתויי מי שדרכו לבעט בהוראת סנהדרין, ורק בזה סבר שכדין הורו, ועשה על פיהן. אפ"ה חייב, מדלא תלה בב"ד, רק בדעתו:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Horayot 1:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:13:1)
-
-
-**הורו בית דין**
- ועשו רוב הצבור על פיהן:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Horayot 1:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:14:1)
-
-
-**וידעו שטעו**
- נודע להן אח"כ שטעו בהוראתן:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Horayot 1:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:15:1)
-
-
-**והלך ועשה על פיהן**
- שלא ידע שחזרו בהן הב"ד:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Horayot 1:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:16:1)
-
-
-**רבי שמעון פוטר**
- מדנתפשטה כבר הוראתן ברוב ישראל, לא פשע:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Horayot 1:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:17:1)
-
-
-**ורבי אליעזר אומר ספק**
- דהו"ל לשאל כל עת אם נתחדש דבר בב"ד, ומדלא שאל, הר"ז כמי שמסופק אם חטא. ולפיכך מביא אשם תלוי:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Horayot 1:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:18:1)
-
-
-**איזהו ספק**
- כלומר באיזה ספק אמר ר"א:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Horayot 1:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:19:1)
-
-
-**ישב לו בתוך ביתו**
- שאפשר לו לשאל:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Horayot 1:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:20:1)
-
-
-**הלך לו למדינת הים פטור**
- מדאי אפשר לו לשאל. ולאו דוקא הלך, אלא אפילו רק החזיק לילך בדרך, משום טרדתו א"א לו לשאל ופטור:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Horayot 1:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:21:1)
-
-
-**אמר רבי עקיבא מודה אני בזה שהוא קרוב לפטור מן החובה**
- ר"ל המחזיק לילך בדרך, דומה יותר למי שכבר הלך, דשניהן אינן יכולין לשאל. משא"כ היושב בביתו שיוכל לשאל, חייב. ואפשר עוד דמה דקאמר ר"ע מודה אני בזה וכו' ר"ל מודה אני גם במי שקרוב לפטור א"ע מהחובה, ר"ל שהמחזיק בדרך כבר התקרב לפטור א"ע מהחובה שהיה מוטל עליו בשבתו בביתו, גם זה פטור, [ומסתבר כפירוש זה, דאל"כ הרי ר"ע בוודאי בהחזיק בדרך וכדמסיק בש"ס, וא"כ מה בזה דקאמר, הרי ר"א לא הזכיר עדיין כלל מהחזיק בדרך. אלא ע"כ דהאי בזה כמו במי הוא]:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Horayot 1:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:22:1)
-
-
-**אמר לו בן עזאי מה שנה זה**
- מי שהלך ממש בדרך:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Horayot 1:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:23:1)
-
-
-**מן היושב בביתו**
- ולא החזיק בדרך:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Horayot 1:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:24:1)
-
-
-**וזה לא היה אפשר לו שישמע**
- א"כ המחזיק ללכת, אף דטרוד, עכ"כ מדאפשר לו שישמע בלי שאלה, ג"כ חייב. ורתוי"ט כ' בשם רש"י דהאי היושב דברי ר"ע היא שהשיב כן לבן עזאי, ולפע"ד פי' רש"י כן רק לפי הס"ד דש"ס, דלא ידע עדיין מפלוגתתן בהחזיק בדרך, אבל למסקנא דבהחזיק בדרך פליגי, א"כ כולה מלתא דברי בן עזאי היא. תדע דאל"כ מה זו תשובה שהשיב לו ר"ע שהיושב בביתו וכו' והרי גם המחזיק בדרך אפשר שישמע מבלי שיחקור. אלא דר"ע ס"ל דהחילוק בין היושב בביתו למי שהוא בדרך, שהיושב בביתו יש לו פנאי לחקור, משא"כ מי שהוא בדרך אין דעתו מיושבת לחקור, א"כ ה"ה המחזיק לצאת לדרך ג"כ טרידא דעתו, והשיב לו בן עזאי שהיושב בביתו אפשר שישמע אף שלא יחקור, א"כ ה"נ מחזיק בדרך:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Horayot 1:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:25:1)
-
-
-**הורו בית דין לעקור את כל הגוף**
- כל עיקר המצוה, וכדמפרש ואזיל.
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Horayot 1:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:26:1)
-
-
-**אין שבת בתורה אין עבודה זרה בתורה**
- נקט הנך ג', נדה, שבת, ע"ז, משום דבכולן יש בהן הסתעפות רב, ושייך גבייהו הסיפא דהתירו מקצתו ואסרו מקצת. ותו דקמ"ל דאף דכולן ידועין לכל, דכל איש יש לו אשה, ובכל שבוע יש שבת, וע"ז הוא העיקר היותר גדול לכל ישראל, ובלעדם אין מקום לתורה, אפ"ה מחשבו ב"ד כשטעו בהנך, ולא מחשבו מזידין:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Horayot 1:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:27:1)
-
-
-**הרי אלו פטורין**
- והעושין חייבים כל א' וא' חטאת:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Horayot 1:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:28:1)
-
-
-**אבל הכא על שומרת יום כנגד יום פטור**
- כשראתה דם בא' מי"א ימי זיבה, טמאה לבעלה עד שתספור יום אחד בטהרה כנגדו [ועי' ביבקש דעת אות ע]. ואמרו הן שא"צ לספור:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Horayot 1:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:29:1)
-
-
-**ונעלם דבר דבר ולא כל הגוף**
- בגמ' פריך הרי כולהו כתיבי בפירוש בקרא, ואם הורו ב"ד להיפך, הו"ל כעוקר הגוף, וב"ד כטירי. ומשני, דשומרת יום איירי, דאמרי ב"ד, דדוקא כשרואה ביום חייבת לספור כנגדו, ולא ברואה בלילה. וכ"כ בשבת, מיירי באמרו דוקא הוצאה מרשות לרשות אסור, ולא מושיט וזורק בשבת. ובע"ז מיירי, באמרו דדוקא השתחואה בפישוט ידים ורגלים אסור, אבל שאר השתחואה או כריעה, מותרת. וה"ה בכל דבר שאין מפורש בתורה, שאין הצדוקים מודין בה, בהורו ב"ד בטעות להתירו, הן חייבים והעושין פטורים. אבל בהורו בהיפך ממה שמפורש בתורה, שהצדוקין מודים בה, ב"ד פטורים והעושין חייבים, דזה לא מחשב הוראה, מיהו אפילו באינו מפורש, דוקא באמרו בפירוש מותרים אתם לעשות. אבל באמרו דעכ"פ לכתחילה אסור רק שאין חייבים עליו חטאת בדיעבד, הב"ד פטורים, וכל יחיד ויחיד שעשה חייב [רמ"ל פי"ב משגגות. ואין לתמוה האיך אפשר שיטעו ב"ד בדברים פשוטים כאלה. וי"ל דבבית שני שהיו צדוקים שפיר היה אפשר והרי ג"כ שרפו בת כהן שזנתה בחבלי זמורות מדלא היו בקיאין [כסנהדרין פ"ז. מ"ב] משם מוכח דבבית שני נתמנו ע"פ המלכות. ולהכי לא בדקום מקודם אם בקיאין בדיני התורה]:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Horayot 1:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:30:1)
-
-
-**ואמר להן טועין אתם**
- ואפ"ה לא חזרו בהן, וכיון דאמר להן כך לא הסכים בהוראתן, ולא היו כולן בהוראה זו משא"כ בשתק, אף דידע שטעו מדשתק הרי הסכים:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Horayot 1:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:31:1)
-
-
-**או שלא היה מופלא של בית דין שם**
- שלא היה ראש הישיבה שם, אף שהיה כל המניין של ע"א סנהדרין שלם:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Horayot 1:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:32:1)
-
-
-**או זקן**
- מופלג בזקנה. דג"כ פסול מלהתמנות בסנהדרין [כסנהדרין ל"ו ב']:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Horayot 1:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:33:1)
-
-
-**שלא ראה לו בנים**
- לרמב"ם [שם], גרס או שלא ראה בנים, דג"כ פסול מלהתמנות בסנהדרין [כסנהדרין שם]. ולפי גי' הספר לא מיירי רישא במופלג בזקנה, רק כל אחד ואחד מסנהדרין נקרא זקן. כמו מפי שבעים ושנים זקן [זבחים פ"א מ"ג]. וכ"כ זקן יושב [יומא דכ"ה א']. וחדא מלתא קאמר תנא:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Horayot 1:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:34:1)
-
-
-**ונאמר להלן עדה**
- בדיני נפשות כתיב ושפטו העדה:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Horayot 1:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:35:1)
-
-
-**ועשו שוגגין**
- שידעו ב"ד שאסור, ואפ"ה הורו להיתר, אעפ"י שהקהל עשו בשוגג שסמכו על הוראתן, אפ"ה ב"ד פטירי, דמזיד לאו בר קרבן הוא:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Horayot 1:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:36:1)
-
-
-**מביאין כשבה ושעירה**
- ר"ל כל יחיד ויחיד שעשה מביא כשבה או שעירה לחטאת:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Horayot 1:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:37:1)
-
-
-**ועשו מזידין**
- שידעו שטעו הב"ד, וידעו ג"כ שאסור לשמוע בקולם בכה"ג, ואפ"ה עשו:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Horayot 1:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:38:1)
-
-
-**הרי אלו פטורין**
- הב"ד משום דלא תלו הקהל בהוראתן, דהרי ידעו שטועין הב"ד ואפ"ה עשו. וכל יחיד ויחיד פטור, דמזיד לאו בר קרבן הוא ומיירי בידע שבכה"ג אין מצוה לשמוע לב"ד ועיין בזה לעיל סי' י"א:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Horayot 1:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:39:1)
-
-
-**מביאין פר**
- הב"ד מביאין משלהן פר העלם דבר של צבור, האמור בפרשת ויקרא:
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Horayot 1:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:40:1)
-
-
-**ובעבודה זרה**
- ואם הורו להיתר באיסור עבודת ע"ז:
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Horayot 1:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:41:1)
-
-
-**מביאין פר ושעיר**
- ב"ד מביאין פר לעולה ושעיר לחטאת. האמורים בפרשת שלח לך:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Horayot 1:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:42:1)
-
-
-**מביאין שנים עשר פרים**
- דס"ל כל שבט ושבט אקרי קהל, וס"ל נמי דצבור מביאין הפר, והפר והשעיר בע"ז ולא הב"ד:
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Horayot 1:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:43:1)
-
-
-**ובעבודה זרה שלשה עשר פרים**
- דס"ל דאין ב"ד מתכפרים בפרים שהביאו הקהל:
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Horayot 1:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:44:1)
-
-
-**הורו בית דין ועשו שבעה שבטים**
- דהיינו רוב מנין השבטים. אף שהן מיעוט מספר ישראל:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Horayot 1:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:45:1)
-
-
-**או רובן**
- ר"ל רוב כל שבט ושבט. וה"ה רוב ישראל אף שאינן רק משבט אחד:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Horayot 1:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:46:1)
-
-
-**על פיהם**
- שעשו על פי הוראת הב"ד:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Horayot 1:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:47:1)
-
-
-**מביאים פר**
- ר"ל מביאין הב"ד פר:
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Horayot 1:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:48:1)
-
-
-**מביאין על ידיהן פר**
- ר"ל כל שבט ושבט אף שלא חטא מביא פר לעצמו [ה"ק בש"ס, וכך פסק הרמב"ם (פי"ב משגגות). ותמיהני שלא ביארו כן הר"ב ורתוי"ט]:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Horayot 1:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:49:1)
-
-
-**ופר ושעיר לבית דין**
- ובהנך ב' בבי קיי"ל כר"י [רמב"ם פי"ב משגגות]:
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Horayot 1:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:50:1)
-
-
-**אותו השבט הוא חייב**
- אף שאותו השבט לא היה רוב מניין ישראל:
-
-
-
-### Seif 51
-
-###### Yachin on Mishnah Horayot 1:51:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:51:1)
-
-
-**וחכמים אומרים אין חייבים אלא על הוריית בית דין הגדול בלבד**
- וצריך נמי רוב מניין ישראל, או רוב מניין השבטים:
-
-
-
-### Seif 52
-
-###### Yachin on Mishnah Horayot 1:52:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/1:52:1)
-
-
-**ואם כל עדת ישראל ישגו ולא עדת אותו השבט**
- וקיי"ל בהא כחכמים [שם]:
-
-
-
-## Chapter 2
-
-
-### Seif 1
-
-###### Yachin on Mishnah Horayot 2:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:1:1)
-
-
-**הורה כהן משיח לעצמו**
- ר"ל כה"ג המשוח בשמן המשחה, שהיה ראוי להוראה, והורה היתר לעצמו בדבר שחייבין עליו כרת, ועשה כהוראתו.
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Horayot 2:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:2:1)
-
-
-**שוגג ועשה שוגג**
- ר"ל ששגג בהוראה ועל סמך אותו שוגג שהיה לו בההוראה עשה המעשה, אף דבשעת המעשה שכח מאיזה הטעם התיר, עכ"פ מדקאמר הריני עושה על דעת הוראתי, אינו מזיד, ולהכי מביא פר:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Horayot 2:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:3:1)
-
-
-**שוגג ועשה מזיד**
- ר"ל שבתחלה שגג בהוראה. ואח"כ שכח שהורה בה היתר, ועשה במזיד, ולאו דוקא במזיד, רק ר"ל שלא עשה על סמך אותו שוגג שהיה לו בהוראה. כגון שהורה שחלב הכליות מותר, ואח"כ לא זכר הוראתו, ונתחלף לו חלב זה בשומן ואכלו, וכ"ש בעשה מזיד ממש:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Horayot 2:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:4:1)
-
-
-**מזיד ועשה שוגג**
- ר"ל שהתיר אף שידע שאסור, רק דבשעת מעשה היה שוגג, כגון שנתחלף לו חלב בשומן דכל שנתחלף לו חלב בשומן ואכלו בין שהורה או לא הורה בטעות פטור לגמרי מקרבן. וה"ה בשגג בהוראה, ואח"כ שגג בחילוף חלב בשומן פטור לגמרי, וכמ"ש לעיל סי' ג':
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Horayot 2:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:5:1)
-
-
-**פטור**
- לגמרי מכל קרבן [כמ"ג]:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Horayot 2:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:6:1)
-
-
-**כהוראת בית דין לצבור**
- ר"ל שגם בכה"ג צריך שיהיה ההוראה והמעשה שניהן בשוגג, כהוראת ב"ד לצבור [פ"א מ"א]:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Horayot 2:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:7:1)
-
-
-**הורה בפני עצמו ועשה בפני עצמו מתכפר לו בפני עצמו**
- אפילו אם באותו שעה גם הב"ד טעו בהוראתן באיסור אחר, כגון שטעו ב"ד בחלב והוא בדם, או איפכא כיון דאסורים חלוקין, מביאין כל אחד קרבן לעצמו:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Horayot 2:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:8:1)
-
-
-**הורה עם הצבור**
- ר"ל עם הסנהדרין:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Horayot 2:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:9:1)
-
-
-**ועשה עם הצבור**
- שטעה הוא והן בהוראה באיסור אחד, ועשה הוא וכל ישראל כהוראתן:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Horayot 2:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:10:1)
-
-
-**מתכפר לו עם הצבור**
- וא"צ להביא פר בפ"ע. ומ"ט. מפני שאין וכו':
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Horayot 2:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:11:1)
-
-
-**שאין בית דין חייבים עד שיורו לבטל מקצת ולקיים מקצת**
- כלעיל [פ"א מ"ג]:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Horayot 2:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:12:1)
-
-
-**וכן המשיח**
- גם המשיח כך דינו:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Horayot 2:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:13:1)
-
-
-**ולא בעבורה זרה**
- אין חייבין ב"ד או כה"ג:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Horayot 2:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:14:1)
-
-
-**עד שיורו לבטל מקצת ולקיים מקצת**
- אלמא הושוו משיח וב"ד בכל עניינים. א"כ ה"ה בהורה עם הב"ד, נמי הדין כך שיהיה שוה לב"ד, שאין מביאין קרבן לעצמן אף כשעשו עם הצבור. [ונ"ל*) דאפשר מה דקאמר תנא שאין ב"ד וכו' הוא כמו שאפר כירה מוכן ריש ביצה, ור"ל כמו ואין ב"ד וכו']:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Horayot 2:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:15:1)
-
-
-**אין חייבין**
- אין ב"ד חייבים פר העלם דבר:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Horayot 2:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:16:1)
-
-
-**אלא על העלם דבר עם שגגת המעשה**
- ר"ל צריך שיהיה נעלם הדין מהב"ד, והורו שלא כדין, ועשו הקהל בשוגג על סמך אותה הוראה [כפ"א סי' ד']:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Horayot 2:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:17:1)
-
-
-**וכן המשיח**
- דאינו חייב פר, רק בטעה בדין, ועשה ג"כ מעשה על פי הוראתו. אבל בעשה בשוגג, מבלי שסמך על הוראתו, פטור לגמרי [רמב"ם פט"ו משגגות ה"ג]:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Horayot 2:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:18:1)
-
-
-**ולא בעבודה זרה אין חייבין**
- ר"ל גם כשהורו היתר בע"ז אין חייבים לא הב"ד ולא הכה"ג, אלא וכו':
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Horayot 2:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:19:1)
-
-
-**אלא על העלם דבר עם שגגת המעשה**
- דע"י דינו כשאר איסור כרת:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Horayot 2:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:20:1)
-
-
-**אין בית דין חייבין עד שיורו בדבר שזדונו כרת ושגגתו חטאת**
- חטאת קבועה. דל"ו חייבי כריתות הן [כריש כריתות], ועל כולן חייבים חטאת, חוץ מה', פסח ומילה מדהן עשה, ובחטאת כתיב אשר לא תעשינה. וחוץ ממגדף, מדאין בו מעשה. וחוץ מטומאת מקדש וקדשיו, מדחייבין רק חטאת שאינה קבועה, דהיינו קרבן עולה ויורד האמור בפרשת ויקרא, כלקמן. נמצא שאין ב"ד או כה"ג מביאין קרבן רק על ל"א מצות:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Horayot 2:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:21:1)
-
-
-**ולא בעבורה זרה**
- אין חייבים ב"ד או משיח בקרבנותיהן כשטעו בדיניה בהוראתן:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Horayot 2:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:22:1)
-
-
-**ושגגתו חטאת**
- לאפוקי חבוק ונשוק שאין חייבים עליהן חטאת, לפיכך בהורו שמותרין בע"ז, פטורים:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Horayot 2:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:23:1)
-
-
-**אין חייבין**
- מדקתני סתמא, משמע דהכא נמי בב"ד או משיח שטעו מיירי, ככל הנך אין חייבין דלעיל ומתני' דלא כר"ע, רק כר"ש דס"ל הכי בסוף פרקן:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Horayot 2:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:24:1)
-
-
-**על עשה ועל לא תעשה שבמקדש**
- היינו טומאת מקדש וקדשיו [ועי' לקמן בפרקן מ"ז]. לא תעשה שבמקדש, היינו בנטמא כבר, דאסור לו לכנס למקדש. ועשה שבמקדש, כגון בנטמא במקדש דמצוה לו לצאת בקצרה ולא בארוכה. וכמו כן לענין אכילת קודש. בנטמא קודם אכילה, היינו ל"ת שבקודש. ובנטמא בשעת אכילה, שצריך לפרוש מהאכילה היינו עשה שבקודש. ובהורו ב"ד באלו להתיר האסור, אף דיחיד מביא עליהן חטאת, אפ"ה אין מביאין קרבן, מדאין יחיד מביא על חטא כזה חטאת קבועה, רק קרבן עולה ויורד.
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Horayot 2:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:25:1)
-
-
-**ואין מביאין אשם תלוי על עשה ועל לא תעשה שבמקדש**
- מי שמסופק לו אם חטא באלו, אינו מביא אשם תלוי, מדאין חייבין על וודאן חטאת קבועה.
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Horayot 2:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:26:1)
-
-
-**אבל חייבין על עשה ועל לא תעשה שבנדה**
- מפרש ואזיל:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Horayot 2:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:27:1)
-
-
-**ומביאין אשם תלוי על עשה ועל לא תעשה שבנדה**
- במסופק לו אם חטא בעשה או ל"ת שבנדה, מביא אשם תלוי, דהרי בוודאה מביא חטאת קבועה. וה"ה בכל חייבי חטאת קבועה, רק נקט נדה, מדאין בכל חייבי חטאת עשה דפרוש, דהיינו שבתחלה מותר היה, ובאמצע המעשה יהיה חיובו לפרוש עם מעשה, זהו רק בנדה. ואילה"ק הרי שפיר משכח"ל בנותר וחמץ שעד אותה הזמן היו מותרים ואח"כ נאסרו. י"ל התם לא שייך לומר פרוש, דהאכילה או הבליעה כשכבר הוא בפיו תחלת המעשה הוא:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Horayot 2:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:28:1)
-
-
-**איזו היא מצות עשה שבנדה פרוש מן הנדה**
- כגון שהיה משמש עם הטהורה, ובשעת תשמיש הרגישה, פליטת דם מרחמה ואמרה לו נטמאתי השתא, נמצא דאם יפרוש ממנה מיד חייב כרת, דיציאתו הנאה היא לו כביאתו, אלא סומך על ידיו ורגליו שלא יהנה מגופה, וממתין כך עד שימות האבר, ואז פורש א"ע ממנה בלי קשוי. ואם שגגו ב"ד או משיח והורו שמותר לפרוש מיד, הרי טעו בעשה שבנדה, שמצות עשה היא, שיעשה מעשה כשיפרוש, באופן הנ"ל, כלעיל:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Horayot 2:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:29:1)
-
-
-**ומצות לא תעשה לא תבא אל הנדה**
- דהיינו בהורו ב"ד או משיח שמותר לבוא על אשתו סמוך לוסתה. ואחר שבעל כך, נמצא דם על עד שלו שקנח בו אחר תשמיש, דעי"ז נודע שפירסה נדה בשעת תשמיש, הרי טעו גם בלא תעשה שבנדה, שמצות ל"ת היא מלבוא על אשתו סמוך לוסתה. ואם פירש ממנה אז בקשוי אבר חייב הבועל ב' חטאות, אחת על כניסתו ואחת על יציאתו. ודוקא בבא עליה בשעת וסתה, אבל שלא בשעת וסתה, אפילו נמצא דם על עד שלו פטור לגמרי, דאנוס הוא. אבל באמרה לו בשעת תשמיש נטמאתי, ופירש ממנה בשוגג בקשוי אבר, אפילו היה שלא בשעת וסתה, חייב חטאת א' דעכ"פ פרישתו לא הוה באונס [עי' שבועות די"ח א']. ובכל גוונא היא פטורה, דקרקע עולם היא*). [ונ"ל דר"ל למה שנהנית בהוצאת האבר היא קרקע עולם. מדלא עשתה מעשה. דאל"כ הרי שוין אשה ואיש לעונש ולחטאת [ככריתות פ"ב מ"ד]. ולא הוזכר קרקע עולם רק שא"צ ליהרג כשיבעלוה באונס [כתוס' ע"ז דנ"ד א' ד"ה מתקיף]. ובכל מקום שחייב חטאת, לדידן צריך כפרה להתענות מ' יום, ואפילו אינן רצופין] [י"ד קפ"ה]:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Horayot 2:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:30:1)
-
-
-**על שמיעת הקול**
- כשהורו שכהשביעו חבירו שכשיודע לו העדות שיגיד לו, ואמרו שאע"ג שיודע א"צ להגיד:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Horayot 2:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:31:1)
-
-
-**ועל בטוי שפתים**
- שכשנשבע שלא אוכל ואכל, חייב קרבן. ואפילו בנשבע שאוכל ולא אכל, אע"ג דבכה"ג במזיד לא לקי, מדהו"ל לאו שאין בו מעשה, אפ"ה בשוג חייב קרבן. וכ"ש בשאכלתי ולא אכלתי, דהרי אפילו מלקות חייב, וכ"ש קרבן, דבשעה שיצאה שבועה מפיו יצאה לשקר [כשבועות דכ"א]. ובכולן בהורו ב"ד שמותר לעבור על שבועתו, ועשו רוב הקהל כן, פטורים הב"ד מקרבן:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Horayot 2:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:32:1)
-
-
-**ועל טומאת מקדש וקדשיו**
- בהורו ב"ד שאם נטמא אדם, מותר לכנס למקדש, או שהורו שהנטמא מותר לאכל קודש [וה"ה בעשה כלעיל סי' כ"ד] ועשו רוב הצבור על פיהן:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Horayot 2:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:33:1)
-
-
-**והנשיא כיוצא בהם**
- דמלך ששגג בכל חיובי כרת, מביא שעיר לחטאת, אפילו הוא ממלכי ישראל, שאינו מזרע בית דוד [מיהו מלך, א"צ שיהיה עשייתו על סמך הוראתו. שאין שגגתו תלוי בהוראתו כמשיח]. ואם שגג המלך באלו הנ"ל, פטור מכל קרבן, משום דכל הנ"ל בני קרבן עולה ויורד הם, ולא שיוך במלך עולה ויורד. וכמו כן משיח פטור באלו בהורה ועשה כהוראתו, מדאינו בקרבן עולה ויורד, דהרי הכה"ג צריך שיהיה עשיר [כהוריות ד"ט].
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Horayot 2:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:34:1)
-
-
-**רבי עקיבא אומר הנשיא חייב בכולן**
- דרבייה קרא:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Horayot 2:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:35:1)
-
-
-**לא מעיד ולא מעידין אותו**
- ואע"ג דדוקא מלכי ישראל אין מעידין, אבל מלכי בית דוד מעידין [כרמב"ם פי"ב מעדות]. היינו בדיני נפשות אבל בממון אף מלכי ב"ד אין מעידין, וכיון שאינו בר עדות, לא חלה עליו שבועה:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Horayot 2:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:36:1)
-
-
-**היחיד מביא כשבה ושעירה**
- דכששגג בהן מביא כשבה או שעירה לחטאת:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Horayot 2:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:37:1)
-
-
-**והנשיא שעיר**
- דכששגג בחיוב כרת מביא שעיר לחטאת. וא"נ גביה שגגת הוראה:
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Horayot 2:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:38:1)
-
-
-**ומשיח ובית דין**
- משיח כששגג בהוראה ועשה כהוראתו, וב"ד כששגגו בהוראה ועשו הצבור כהוראתן:
-
-
-
-### Seif 39
-
-###### Yachin on Mishnah Horayot 2:39:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:39:1)
-
-
-**מביאין פר**
- הם הנקראים בכל מקום פר כהן המשיח, ופר העלם דבר של צבור :
-
-
-
-### Seif 40
-
-###### Yachin on Mishnah Horayot 2:40:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:40:1)
-
-
-**והמשיח**
- כששגגו בה.
-
-
-
-### Seif 41
-
-###### Yachin on Mishnah Horayot 2:41:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:41:1)
-
-
-**מביאין שעירה**
- לחטאת. דדין כולן שיה בה:
-
-
-
-### Seif 42
-
-###### Yachin on Mishnah Horayot 2:42:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:42:1)
-
-
-**ובית דין**
- כשהורו בה היתר לצבור, ועשו הצבור על פיהן. מביאין כל שבט פר וכו':
-
-
-
-### Seif 43
-
-###### Yachin on Mishnah Horayot 2:43:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:43:1)
-
-
-**אשם תלוי**
- כל חטא שחייבין על שגגתן חטאת קבוע, אם מסופק היחיד אם חטא או לא, והיה שם איסור וודאי קבוע. מביא אשם תלוי [ככריתות י"ח א'].
-
-
-
-### Seif 44
-
-###### Yachin on Mishnah Horayot 2:44:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:44:1)
-
-
-**והנשיא**
- כשמסופקין אם חטאו בה:
-
-
-
-### Seif 45
-
-###### Yachin on Mishnah Horayot 2:45:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:45:1)
-
-
-**אשם ודאי**
- ה' אשמות הן, שבאין על חטא וודאי, אשם גזילות, אשם מעילות. אשם שפחה חרופה, אשם נזיר, אשם מצורע:
-
-
-
-### Seif 46
-
-###### Yachin on Mishnah Horayot 2:46:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:46:1)
-
-
-**ובית דין פטורין**
- כשהורו היתר בגזילה, מעילה, שפחה חרופה, נזיר, ומצורע, ועשו הצבור כהוראתן, ב"ד פטורים, והעושין חייבים, דאין ב"ד חייבין רק בהורו בכרת:
-
-
-
-### Seif 47
-
-###### Yachin on Mishnah Horayot 2:47:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:47:1)
-
-
-**חייבין**
- דב"ד אין חייבין רק בהתירו איסור כרת, ולא בהתירו איסור אשם, משא"כ יחיד נשיא משיח בכלל נפש אחת הן. ונ"ל דלהכי בבבא זו נקט נשיא יחיד ומשיח אחר ב"ד, בהיפוך מבבא דלעיל. ה"ט מדרצה לסיים אלא שאין כה"ג וכו':
-
-
-
-### Seif 48
-
-###### Yachin on Mishnah Horayot 2:48:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:48:1)
-
-
-**דברי רבי שמעון**
- מדכתיב גבי טומאת מקדש ונכרת מתוך הקהל, ודרשינן מי שבחטאיו שוה לקהל, מביא קרבן על טומאת מקדש וקדשיו. יצא כה"ג שאינו שוה לקהל, דהרי כל יחיד שחטא בשוגג מביא חטאת, אבל כה"ג צריך שישגג בהוראה ויעשה מעשה [כלעיל מ"ג] וה"ה חוץ מנשיא דפטור משמיעת קול לר"ש, ולא אצטריך ר"ש למתנייא, מדכבר תנא ליה ר"ע לעיל [במ"ה] ולרמב"ם [פ"י משגגות] הלכה כת"ק דמלך וכה"ג חייבין כהדיוט בשמיעת קול, ובבטוי ובטומאת מקדש וקדשיו. ולראב"ד הלכה כר"ש:
-
-
-
-### Seif 49
-
-###### Yachin on Mishnah Horayot 2:49:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:49:1)
-
-
-**ומה הן מביאין**
- נ"ל דסתם מתני' היא, ואנשיא ומשיח קאי, דלת"ק חייבין בשמיעת קול ובטוי שפתים וטומאה, כשאר יחיד, ולר"ש נשיא חייב בכולן חוץ משמיעת קול, ומשיח רק בשמיעת קול ובטוי שפתים. וקאמר הכא סתמא דמתני', אע"ג דבשאר חטאים אינן חייבין אותו קרבן שחייב שאר יחיד, עכ"פ בהנך ג' כשחייבים, דינן כשאר יחיד, לכל מר כדאית ליה, ומביאין קרבן וכו':
-
-
-
-### Seif 50
-
-###### Yachin on Mishnah Horayot 2:50:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/2:50:1)
-
-
-**רבי אליעזר אומר הנשיא מביא שעיר**
- רק על טומאת מקדש וקדשיו קאי, דמדחיוב כרת, ס"ל שהנשיא מביא עליו שעיר, כמו שמביא על שאר חיוב כרת, אבל באחרינהו דינו כשאר יחיד. דאי"ל דר"א אשמיעת קול ובטוי נמי קאי, דא"כ לר"א שעיר נשיא במקים חטאת יחיד קאי בכל דוכתא, א"כ ה"ה דהול"ל דמשיח מביא פר בשמיעת קול ובטוי, דהרי פר נמי לדידיה במקום חטאת יחיד קאי. אע"כ דאטומאת מקדש וקדשיו לחודה קאי, ולהכי לא קאמר דמשיח מביא פר אטומאת מקדש וקדשיו ה"ט מדס"ל כר"ש דמשיח פטור אטומאת מקדש וקדשיו לגמרי. והלכה כת"ק:
-
-
-
-## Chapter 3
-
-
-### Seif 1
-
-###### Yachin on Mishnah Horayot 3:1:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:1:1)
-
-
-**כהן משיח שחטא**
- בדבר הוראה שחייב עליו פר:
-
-
-
-### Seif 2
-
-###### Yachin on Mishnah Horayot 3:2:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:2:1)
-
-
-**ואחר כך עבר ממשיחותו**
- שנטמא ולא יוכל לעבוד ביו"כ, והעבירוהו ומינו אחר תחתיו קודם שהביא הפר. [ולפע"ד דאפילו בנולד בו מום קבוע נמי חייב בפר אפילו על חטא שחטא אח"כ [כרמב"ם פט"ו משגגות]. דהרי כל מצות כהונה גדולה עליו. שאסור לישא אלמנה [כבש"ס די"ב ב'] ודלא כרלח"מ שם שהניח דברי הרמב"ם בצ"ע]. ודוחק לחלק דדוקא באיסור אלמנה וכדומה שנוהגות גם במשוח מלחמה, משא"כ בפר שאינו רק בכה"ג אחד וכיון שנתהוה בו מום קבוע, דחייב האחר שמינוהו תחתיו בפר, פטור הוא]:
-
-
-
-### Seif 3
-
-###### Yachin on Mishnah Horayot 3:3:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:3:1)
-
-
-**וכן נשיא שחטא**
- שחטא בדבר שחייב עליו שעיר:
-
-
-
-### Seif 4
-
-###### Yachin on Mishnah Horayot 3:4:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:4:1)
-
-
-**ואחר כך עבר מגדולתו**
- שהעבירוהו מלהיות מלך קודם שהביא השעיר. וכגון שנצטרע שאז עובר ממילא ממלכותו [כש"ס ד"י ע"א]. [ונ"ל דה"ה במרדו בו רוב ישראל והעבירוהו. דהרי אפילו דהמע"ה בשעת מרידת אבשלום היה דינו כהדיוט כלקמן סי' ז'. ודלא כרבינו בלחם שמים]:
-
-
-
-### Seif 5
-
-###### Yachin on Mishnah Horayot 3:5:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:5:1)
-
-
-**כהן משיח מביא פר**
- דהרי אפילו חטא אחר שהעבירוהו, מביא פר [כמ"ב]. רק איידי נשיא נקט נמי הכה"ג הכא:
-
-
-
-### Seif 6
-
-###### Yachin on Mishnah Horayot 3:6:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:6:1)
-
-
-**כהן משיח מביא פר**
- ואע"ג דכשהעבירוהו אסור לעשות שום עבודה בביהמ"ק, בין בבגדי כהן הגדול או בבגדי כהן הדיוט, ורק בדיעבד כשר כשעבד בבגדי כה"ג [כמגילה ד"ט ב', ורמב"ם פ"א מיו"כ]. אפ"ה לענין חטא, בקדושתו הוא עומד:
-
-
-
-### Seif 7
-
-###### Yachin on Mishnah Horayot 3:7:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:7:1)
-
-
-**והנשיא כהדיוט**
- ואפילו דוד המלך ע"ה שנתמנה על פי ה', ובאותן ו' חדשים של מרידת אבשלום, עדיין לא מחל המלכות, וחזרה לו, עכ"פ מדמרדו בו רוב ישראל, אם חטא בזמן המרידה, היה מביא כשבה או שעירה כהדיוט [ירושלמי ר"ה ד"א ב']:
-
-
-
-### Seif 8
-
-###### Yachin on Mishnah Horayot 3:8:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:8:1)
-
-
-**הרי אלו כהדיוט**
- דבנשיא כתיב, אשר נשיא יחטא, דמשמע שחטא כשהוא נשיא. וכמו כן בכה"ג כתיב, אם כהן המשיח יחטא:
-
-
-
-### Seif 9
-
-###### Yachin on Mishnah Horayot 3:9:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:9:1)
-
-
-**רבי שמעון אומר אם נודע להם עד שלא נתמנו חייבין**
- כהדיוט:
-
-
-
-### Seif 10
-
-###### Yachin on Mishnah Horayot 3:10:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:10:1)
-
-
-**ומשנתמנו פטורין**
- לגמרי, דלר"ש בכל קרבן אזלינן בתר חטא וידיעה. וה"ה דפליג ר"ש במ"א בחטאו והעבירום, דכשנודע להנשיא אחר כהעבירוהו, פטור לגמרי, דחטא וידיעה צריך שיהיו בזמן חיוב הקרבן:
-
-
-
-### Seif 11
-
-###### Yachin on Mishnah Horayot 3:11:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:11:1)
-
-
-**נשיא שאין על גביו אלא ה' אלהיו**
- ואפילו אינו מזרע בית דוד, ואפילו יש ב' מלכים בישראל, אם אין אחד מושל על חבירו, שניהן מביאין כל א' כשחטא שעיר:
-
-
-
-### Seif 12
-
-###### Yachin on Mishnah Horayot 3:12:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:12:1)
-
-
-**לא המרובה בבגדים**
- דכשגנז יאשיהו הארון ושמן המשחה שעשה משרע"ה, שוב היה אסור לעשות שמן המשחה אחר. לפיכך מאז היה הכה"ג מתחנך לכהונה גדולה רק בלבישת ח' בגדים, ונקרא מרובה בגדים, ולא כהן משיח. ולפיכך כשחטא אינו מביא פר על שגגתו:
-
-
-
-### Seif 13
-
-###### Yachin on Mishnah Horayot 3:13:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:13:1)
-
-
-**אלא פר הבא על כל המצות**
- דמרובה בגדים שטעה באיסור כרת ועשה כהוראתו מביא כשבה או שעירה כהדיוט [רש"י]:
-
-
-
-### Seif 14
-
-###### Yachin on Mishnah Horayot 3:14:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:14:1)
-
-
-**לכהן שעבר**
- דבאירע פסול לכה"ג שנטמא או ראה קרי, והגיע יו"כ שנצרכים לכה"ג לעבוד עבודה, ומינו אחר תחתיו, כשחזר ראשון אח"כ והוכשר, חוזר לעבודתו, והשני אינו ראוי לעבוד לא ככה"ג ולא ככהן הדיוט. וכל מצות כהונה גדולה עליו, וכשימות הראשון, מתמנה הוא תחתיו. וכה"ג הראשון כשחזר, נקרא כהן משמש, והשני נקרא כהן שעבר:
-
-
-
-### Seif 15
-
-###### Yachin on Mishnah Horayot 3:15:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:15:1)
-
-
-**אלא פר יום הכפורים**
- שמביא הכה"ג ביו"כ:
-
-
-
-### Seif 16
-
-###### Yachin on Mishnah Horayot 3:16:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:16:1)
-
-
-**ועשירית האיפה**
- הן הי"ב חלות שנקראין חביתין. שמקריבין בכל יום משל כה"ג. ובמת הכה"ג ולא מינו אחר תחתיו, קרבין משל יורשים [כסוף פ"ד דמנחות]. ושניהן אינן בכהן שעבר:
-
-
-
-### Seif 17
-
-###### Yachin on Mishnah Horayot 3:17:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:17:1)
-
-
-**זה וזה שוין בעבודת יום הכפורים**
- דעבודת יו"כ כשר בזה או בזה, רק הפר בא מהמשמש, אעפ"י שאינו משמש [ירושלמי, ותוספות מגילה ד"ט ב']:
-
-
-
-### Seif 18
-
-###### Yachin on Mishnah Horayot 3:18:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:18:1)
-
-
-**ומצווין על הבתולה**
- דהוא אשה בבתוליה יקח מצות עשה היא שלא ישאר פנוי בלא אשה:
-
-
-
-### Seif 19
-
-###### Yachin on Mishnah Horayot 3:19:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:19:1)
-
-
-**ואינן מטמאין בקרוביהן**
- בז' מתי מצוה שמותר לכהן הדיוט לטמא להן, ואלו הן, אב ואם, אח ואחות, בן ובת, ואשתו, אבל אלו אסורים לטמא להן, ומותרים ג"כ להקריב בשעה שהן אוננים, כדכתיב ומן המקדש לא יצא:
-
-
-
-### Seif 20
-
-###### Yachin on Mishnah Horayot 3:20:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:20:1)
-
-
-**ולא פורעין ולא פורמין**
- דבכה"ג כתיב ראשו לא יפרע, ולפיכך אסור לגדל שער, אלא בכל ע"ש בין שהוא אבל או לא, היה מגלח ראשו, באופן שיהיו כל השערות אחר הגלוח, שוין בגובה, שיהיה ראש שער התחתון בשפוע של ראש, נגד עיקר של שער העליון [כנדרים דנ"א א']. וכן אסור לקרוע בגדיו כשאר כל אדם אפילו על מתו, שנאמר בגדיו לא יפרום:
-
-
-
-### Seif 21
-
-###### Yachin on Mishnah Horayot 3:21:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:21:1)
-
-
-**ומחזירין את הרוצח**
- אם מת אחד מהן, כל רוצח בשוגג חוזר ע"י מיתת א' מהן מעיר מקלטו:
-
-
-
-### Seif 22
-
-###### Yachin on Mishnah Horayot 3:22:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:22:1)
-
-
-**וההדיוט מלמעלה**
- דכשמת לו אחד מז' מתים הנ"ל שחייב לקרוע, כהן הדיוט מותר לקרוע שפה העליונה של בגדיו, שסביב לצוארו, סמוך לכתף. אבל כה"ג קורע רק שפה התחתונה של בגדו, סמוך לרגליו. דהא דכתיב בגדיו לא יפרום, היינו שאינו פורם כשאר כל אדם:
-
-
-
-### Seif 23
-
-###### Yachin on Mishnah Horayot 3:23:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:23:1)
-
-
-**כהן גדול מקריב אונן**
- ביום המיתה אפילו לאחר קבורה, הוא אונן דאורייתא. אבל אנינות לילה שלאחר יום מיתה, וכ"כ הימים שנשתהה בין מיתה לקבורה, הו"ל אונן מדרבנן, אבל לילה שאחר יום קבורה שאינו יום מיתה, שרי לגמרי [רמב"ם פ"ב מביאת מקדש]:
-
-
-
-### Seif 24
-
-###### Yachin on Mishnah Horayot 3:24:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:24:1)
-
-
-**קודם את חבירו**
- כעולת הבוקר שמקריבו קודם לשאר קרבנות צבור, מדהוא תדיר בכל יום:
-
-
-
-### Seif 25
-
-###### Yachin on Mishnah Horayot 3:25:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:25:1)
-
-
-**קודם את חבירו**
- כדאשכחן בכהן דקדם בכל דבר של כבוד או של רווח, לכל שאר ישראל, משום דמקודש ממנו:
-
-
-
-### Seif 26
-
-###### Yachin on Mishnah Horayot 3:26:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:26:1)
-
-
-**פר המשיח קודם לפר העדה בכל מעשיו**
- דכיון דמשיח מכפר על העדה, עדיף שיתכפר תחלה המכפר, ואח"כ יכפר המתכפר ע"י אחרים. וכן ביו"כ כתיב, וכפר בעדו ובעד ביתו, ואח"כ בעד כל ישראל:
-
-
-
-### Seif 27
-
-###### Yachin on Mishnah Horayot 3:27:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:27:1)
-
-
-**להחיות**
- כששניהן עומדין להציל ממות, מציל תחלה האיש. אבל להאכיל, אשה קודמת [י"ד רנ"א ס"ח]:
-
-
-
-### Seif 28
-
-###### Yachin on Mishnah Horayot 3:28:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:28:1)
-
-
-**ולהשיב אבדה**
- וטעמא, משום דאיש מקודש טפי, מדחייב גם במצות עשה שהזמן גרמא:
-
-
-
-### Seif 29
-
-###### Yachin on Mishnah Horayot 3:29:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:29:1)
-
-
-**לכסות**
- דאשה בשתה מרובה כשתלך ערום. וכמו כן כשצריכה לאכול, בשתה מרובה כשתחזור על הפתחים, ואפילו כשמחזרת השתא על הפתחים, היא קדמה לאיש, דבשתה מרובה כשתמתין עד אחר שיתנו לאיש [ש"ך שם]:
-
-
-
-### Seif 30
-
-###### Yachin on Mishnah Horayot 3:30:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:30:1)
-
-
-**ולהוציאה מבית השבי**
- שלא יאנסוה לזנות:
-
-
-
-### Seif 31
-
-###### Yachin on Mishnah Horayot 3:31:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:31:1)
-
-
-**בזמן ששניהם עומדים לקלקלה**
- לזנות, כגון איש למשכב זכור:
-
-
-
-### Seif 32
-
-###### Yachin on Mishnah Horayot 3:32:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:32:1)
-
-
-**האיש קודם לאשה**
- דאשה שדרכה בכך, אין לה כל כך בושת עי"ז כאיש:
-
-
-
-### Seif 33
-
-###### Yachin on Mishnah Horayot 3:33:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:33:1)
-
-
-**כהן קודם ללוי**
- לכל דבר של רווח או של כבוד:
-
-
-
-### Seif 34
-
-###### Yachin on Mishnah Horayot 3:34:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:34:1)
-
-
-**ישראל לממזר**
- לאו דוקא לממזר, אלא אפילו לחלל, ישראל קדים. דישראל מיוחס טפי, דהרי בת חלל פסולה לכהונה [וכן כ' הרמב"ם פ"ח ממתנת עניים, וסיים דחלל קודם לשתוקי, ושתוקי לאסופי, ואסופי לממזר, שהממזר ודאי פסול, והאחריס ספק]:
-
-
-
-### Seif 35
-
-###### Yachin on Mishnah Horayot 3:35:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:35:1)
-
-
-**וממזר לנתין**
- הן הגבעונים שהטעו את יהושע. שנקראו נתינים, ע"ש שנתנן יהושע לחוטבי עצים ושואבי מים. וזרעם פסול לקהל, לרמב"ם [פי"ב מא"ב] מדרבנן, ולרמב"ן ורשב"א ותוס' ריש אלו נערות, אפילו כשנתגיירו אסורים בחיתון מדאורייתא, ורק בנים שנולדו להן אחר שנתגיירו, אסורים מדרבנן [עי' אה"ע סי' ד']. ולהכי ממזר קדים להם, דאפילו ממזרת שילדה בן מנכרי ועבד, עכ"פ יש בהבן קצת מזרע ישראל משא"כ גר [אבל ישראלית אפילו נשואה שנבעלה מנכרי, אין הולד ממזר, רק פגום לכהונה [כאה"ע ד' סי"ט]:
-
-
-
-### Seif 36
-
-###### Yachin on Mishnah Horayot 3:36:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:36:1)
-
-
-**ונתין לגר**
- דנתין היה הורתו ולידתו בקדושה, משא"כ גר:
-
-
-
-### Seif 37
-
-###### Yachin on Mishnah Horayot 3:37:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:37:1)
-
-
-**וגר לעבד משוחרר**
- דעבד הוא מזרע כנען, דכתיב גביה ארור כנען, משא"כ גר.
-
-
-
-### Seif 38
-
-###### Yachin on Mishnah Horayot 3:38:1
-
-[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Horayot/r/3:38:1)
-
-
-**וכהן גדול עם הארץ**
- בבית שני היו ממנין לפעמים כה"ג עם הארץ, ע"י ממון שנתן למלכות, ונתמנו בעל כרחן של צבור [כיבמות דס"א א'. ועי' תוס' ב"ב דכ"א א']. ולכה"ג כזה ממזר תלמיד חכם קודם, דכתיב יקרה היא מפנינים, ר"ל יקרה היא התורה מכה"ג שאין לו חשיבות אחר רק שנכנס לפני ולפנים. ועכשו נוהגין שאפילו כהן ע"ה קדים לת"ח, לענין לקרותו לתורה תחלה [א"ח קל"ה ס"ד]. וג"ל עוד מדנקט רק ממזר, משמע דהא נתין גר ועבד אף שהן (לבד) ת"ח, כה"ג קדים להו, מדהוא (לבד) זרע ישראל:
 
 
 
@@ -35912,8 +34199,7 @@ Version (He): Wikisource (Segments: 650, License: CC-BY-SA)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Chullin/r/9:67:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Chullin/r/9:67:1)
 
 
-****
- דבסתומה אי אפשר ליגע באפרוח שבפנים:
+דבסתומה אי אפשר ליגע באפרוח שבפנים:
 
 
 
@@ -42974,8 +41260,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 564, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bekhorot/r/8:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bekhorot/r/8:63:1)
 
 
-****
- ר"ל עד שיאמרו לו להבן שצוה אביו בשעת מיתתו לומר להבן שלא נפדה. וא"צ עדות גמורה על זה:
+ר"ל עד שיאמרו לו להבן שצוה אביו בשעת מיתתו לומר להבן שלא נפדה. וא"צ עדות גמורה על זה:
 
 
 
@@ -55967,8 +54252,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 278, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Meilah/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Meilah/r/2:29:1)
 
 
-****
- כשהוקרבו הבזיכין:
+כשהוקרבו הבזיכין:
 
 
 
@@ -69448,8 +67732,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:14:1)
 
 
-****
- ר"ל דנבילה ומי חטאת חמורים מהנך דלעיל בב' דברים. א) דמטמאין לאדם שנשא אותן אפי' לא נגע בהן [וכמש"ל]. ב) דבגדים או כלים שנגע בשעה שנשא הטומאה נטמאו גם הן. חוץ מאדם וכ"ח שנגע בהן אז שנשארו בטהרתן. משא"כ אחרי שפירש האדם מהטומאה. אינו רק ראשון לטומאה. ולפיכך אינו מטמא בגדים וכלים עוד [כב"ק דף ב' א']:
+ר"ל דנבילה ומי חטאת חמורים מהנך דלעיל בב' דברים. א) דמטמאין לאדם שנשא אותן אפי' לא נגע בהן [וכמש"ל]. ב) דבגדים או כלים שנגע בשעה שנשא הטומאה נטמאו גם הן. חוץ מאדם וכ"ח שנגע בהן אז שנשארו בטהרתן. משא"כ אחרי שפירש האדם מהטומאה. אינו רק ראשון לטומאה. ולפיכך אינו מטמא בגדים וכלים עוד [כב"ק דף ב' א']:
 
 
 
@@ -69900,8 +68183,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:51:1)
 
 
-****
- ר"ל מותר לסבב המת בהעיר שמת בה. ממקום למקום כדי להרבות הספד לכבודו קודם שיוציאוהו להקברות שרחוק מהעיר [כב"ב פ"ב מ"ט]:
+ר"ל מותר לסבב המת בהעיר שמת בה. ממקום למקום כדי להרבות הספד לכבודו קודם שיוציאוהו להקברות שרחוק מהעיר [כב"ב פ"ב מ"ט]:
 
 
 
@@ -72732,8 +71014,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/5:21:1)
 
 
-****
- ואבן ארוך כמה טפחים מחברן:
+ואבן ארוך כמה טפחים מחברן:
 
 
 
@@ -84117,8 +82398,7 @@ The Arabs, who are desert dwellers, dig a pit in the ground, plaster its walls w
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/16:82:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/16:82:1)
 
 
-****
- או של וכו':
+או של וכו':
 
 
 
@@ -92612,8 +90892,7 @@ The Arabs, who are desert dwellers, dig a pit in the ground, plaster its walls w
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/25:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/25:36:1)
 
 
-****
- ל"ג לכל המוקף. וסירכא דלישנא מפרק י"ז מ"ד נשלל להכא. אבל לא שייכי הכא כלל:
+ל"ג לכל המוקף. וסירכא דלישנא מפרק י"ז מ"ד נשלל להכא. אבל לא שייכי הכא כלל:
 
 
 
@@ -98282,8 +96561,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/2:7:1)
 
 
-****
- או או קתני. ואפילו אין בשר עליהן. וגם כל א' אינו מחזיק רובע:
+או או קתני. ואפילו אין בשר עליהן. וגם כל א' אינו מחזיק רובע:
 
 
 
@@ -103085,8 +101363,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/8:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/8:37:1)
 
 
-****
- או או קתני:
+או או קתני:
 
 
 
@@ -105367,8 +103644,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/10:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Oholot/r/10:53:1)
 
 
-****
- רק שישוער שאם תעלה לא תהיה נוגעת רק פחות מטפח:
+רק שישוער שאם תעלה לא תהיה נוגעת רק פחות מטפח:
 
 
 
@@ -111437,6 +109713,5276 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1165, License: Public Dom
 
 **ומקום הלגיונות**
  הוא מקום שלנין שם חיל המלך בדרך. וכל הנך מצויין בהן הרבה בני אדם יחד. והו"ל כשאר מקומות פרהסיא הנ"ל שאין קוברין שם. והא דלא כלל בהדי הנך גם אצטוונית ועיר שחרבה ולהוי י"א לת"ק וי"ב לרשב"ג. י"ל דהנך כולהו טעמא חדא אית בהו דלא היה שם טומאה מעולם. דאין קוברין שם. משא"כ אינך ב'. א"ג הנך כולה י' מדור נינהו. ואפ"ה אין חוששין שם לטומאה. אבל אינך תרתי. אינן מדור כלל. דאפי' אצטבא הוא רק מושב לפני הבית. ואמר מהו' משה טארנער נ"י. דכמו מסכת כלים נכנס בטומאה ויצא בטהרה. כ"כ אהלות שמדברת מטומאת מת ומאהליו הטמאים פתח בטומאה ומסיימת בטהרה. דהיינו באהלים הטהורים ובח"י פרקים. ע"ש חי חי הוא יודוך:
+
+
+
+---
+
+# Boaz on Mishnah Challah
+
+בועז על משנה חלה
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1, License: Public Domain)
+
+
+## Chapter 4
+
+###### Boaz on Mishnah Challah 4:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Challah/r/4:1)
+
+
+הרמב"ם [פ"ז מבכורים] פי' דה"ק עושה אדם עיסה בטהרה ולא יפריש חלתה רק יסמוך עליה שתהי' כולה חלה על עיסות אחרות דמאי דהיינו של ע"ה שיש בהן ספק אם הורם חלתן או לא ואע"ג דע"כ העיסות ע"ה טמאות אפ"ה מדמסופק בהן אם חייבות בחלה מותר להפריש מטהור על הטמא. ותמוה הרי הע"ה לא נחשד על החלה כמו שלא נחשד על ת"ג. ואת"ל כרבינו קרבן אהרן דרק באכילתה אינו חשוד אחלה אבל חשוד למכור הטבול לחלה. ק' דמלבד דלא אשכחן כן [וע' דמאי רפ"ה] ק' נמי בלא זה הרי העיסה הטהורה וודאי חייבת בחלה. ואם כן היאך יפריש מהחיוב על הספק פטור ואת"ל דמיירי דגם העיסה הטהורה יש בה ספק אם הופרש חלתה קשה מי ימדוד ב' ספיקות הללו זה מול זה דלמא א' מהן וודאי וא"כ יפריש מפטור על החיוב או אפכ'. והר"ש ונושא כליו הר"ב ז"ל פי' דה"ק דחבר שקנה תבואה מע"ה ועשה אותה החבר עיסה והרי פירות ע"ה טמאה נמצא שעיסה זו טמא וגם וודאי חייבת בחלה. והא דקרי לה חלת דמאי לא כמו שהבין הרמב"ם שמסופק אם חייב' בחלה רק ר"ל שהיא חלה מתבוא' ע"ה ולא נקט דמאי רק לאשמעינן שטמאה היא ואפ"ה מפריש עליה חלתה מעיסה טהורה. ותמוה גם פי' זה דכיון דעיסה זו וודאי טמאה טומאת ע"ה ששורפין עליה תרומה [כטהרות פ"ד מ"ה] וגם וודאי חייבת בחלה. דהרי החבר עשה העיסה. א"כ מה הקילו גבה להפריש מטהור על הטמא. ובתו' חדשים פי' דחלת דמאי דמשנתינו היינו תרומת מעשר של דמאי שמסופק בו שמא לא הפריש הע"ה מתבואה זו תרומ"ע ונמצא שהתרומ"ע שהפריש החבר פטור מחלה או שמא כבר הפריש הע"ה תרומ"ע ונמצא שתרומ"ע זה שיפריש החבר מספק חולין גמורים הוא וחייב בחלה ומדמפריש החבר חלה זו מספק מותר להפריש מטהור על הטמא. ואלו דבריו תמוהים ביותר. דהרי העיסה טהורה שיפריש ממנה החלה וודאי חייבת בחלה והיאך יפריש מחיוב על ס' הפטור. ואת"ל דמיירי דבעיסה הטהורה נמי יש בה ספק חיוב חלה ק' קושי' הנ"ל להרמב"ם דמאן מפיס שיהיו ב' הספקות שקולים בשוה ודלמא א' מהן וודאי חייב והב' וודאי פטור. והן אמת דבמהדורא קמא אני בתומי תמכתי על הגאון תוס' חדשים זצוק"ל והתיגעתי לישב דבריו דמיירי דהעיס' הטהורה והטמאה שניהן מתרומת מעשר א' הן ושניהן של אותו הדמאי אלא שזה נעשה בטהרה וזה בטומאה ונמצא שספק שניהן שוה. אולם השתא דקשישנא לדרדקי האיר ד' עיני וראיתי כי בדותא היא ובמחכ"ר הגאון הנ"ל כד ניים ושכיב אמר להא מלתא דכיון דאוקמה למשנתינו דכל העיסה הטמאה היא תרומת מעשר א"כ אסורה לכהן לאכלה א"כ תמוה למה יפריש עליה חלה כלל הרי הבצק שיפריש עליה החלה אסורה לאכילה:
+
+
+
+---
+
+# Boaz on Mishnah Maaser Sheni
+
+בועז על משנה מעשר שני
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 9, License: Public Domain)
+
+
+## Chapter 1
+
+###### Boaz on Mishnah Maaser Sheni 1:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/1:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/1:1)
+
+
+כ"כ הר"ב וכ' עלה רבינו הגאון מהו' עקיבא שליט"א [באות א'] וז"ל משמע דס"ל כו' וצ"ע עכלה"ט. ואנא מרתתא כולה גופאי להשיב על ד"ק. וכי התם אמרי' לכ"ע ממון גבוה רק לכ"ע פטור מחלה קאמרי' והטעם משום דהעיסה לא חזי ליה ולא מקרי עריסותיכם. אבל לענין למכרה ק"ו הוא מתרומה וכמ"ש ירושלמי הכא וכ"כ תו' [בכורות ד"ט ב'] ד"ה תנן ותו' [קדושין דנ"ג ב'] ד"ה איהי. הוכיחו ובררו כשמלה חדשה דבסנהדרין רק לענין חלה מיירי. השבני רבינו הגנ"י וז"ל גם רש"י במקומו כ' ב' הפירושים אם מטעם ממון גבוה אם מטעם היתר אכילה. אמנם תוי"ט סוכה פ"ג מ"ג הוכיח ממאי דמותיב בסנהדרין שם אהך דלעיל ממעשר שני וכתבי קודש יגנוזו א"כ מוכח דהטעם דחוץ לירושלים פטור מחלה הוא משום דממון גבוה דאל"כ אין שייכות למפרך עלה ממע"ש בעיר הנדחת עכלה"ט. והתינוק שנמצא בצד העיס' עלובה עריסה אי בעית אימא להך גיסא עדיין בן זומא מבחוץ דלפע"ד שפיר יש ליישב קו' הש"ס התם דהכי מקשי דאי נימא דלענין חלה לא מקרי מע"ש בגבולין עריסותיכם ה"נ לענין עיר הנדחת לא מקרי שללה ולא גרע ממחובר דקאמר התם [ע"א] שאיע בדין עיר הנדחת מדכ' תקבוץ ואספת שאינו מחוסר רק קביצה ושריפה יצא זה שמחוסר תלישה קביצה ושריפה ה"נ מע"ש מחוסר פדייה קביצה ושריפה אח"כ מצאתי שגם תוס' בכורות הנ"ל כתבו קצת מזה:
+
+
+
+## Chapter 2
+
+###### Boaz on Mishnah Maaser Sheni 2:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:1)
+
+
+כתב הר"ב דלהכי סיכה מותר במע"ש דהו"ל כשתיה מדכתיב ותבא כמים בקרבו וכשמן בעצמותיו. וכ' עלה רבינו הגאון מהו' עקיבא שליט"א [באות ז'] וז"ל לפמ"ש תוי"ט רפ"ו דתרומות דהאי קרא אסמכתא בעלמא ק' איך הקילו כו'. וצ"ע עכלה"ט. ולא זכיתי להבין דלפע"ד ירושלמי ובבלי לא פליגי דכיון דממלת ממנו דקאי אטמא שמעינן דטמא מותר בסיכה מכ"ש טהור והא דנקט הבבלי טמא כבר כתבו רש"י ותו' התם דמש"ה נקט טמא דסד"א דאסור דהו"ל כמבערו בטומאה. וגם על רש"י התם הו"ל לרבינו לאקשויי שכ' אע"ג דקיי"ל בשבת סיכה כשתייה וכו'. הרי התם בשבת מבואר שאינו רק אסמכתא. אמנם לפעד"נ כיון דגם לאבד מע"ש בידים אינו רק מד"ס מדפליגי בה בירושלמי ריש דמאי דלר' בון אפי' מע"ש וודאי ואפי' הרבה מותר לאבדו להכי הם אמרו הם אמרו דאע"ג דהא דסיכה כשתיי' אינו רק מד"ס ורק ביו"כ ותרומה ואסורי הנאה כתוס' (יומא דע"ז א') במע"ש דגם לאבדו אינו רק מד"ס הקילו בו בסיכה דלהוי כשתיי':
+
+
+###### Boaz on Mishnah Maaser Sheni 2:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/2:2)
+
+
+הקשה רבינו הגאון אאמ"ו זצוק"ל וז"ל לי"א [בי"ד צ"ט] דלבטל איסור לכתחילה אינה רק מדרבנן. א"כ ק"ל לר"ש לבטל ברוב. ותו למה כ' כי ירחק ממך המקום כי לא תוכל שאתו לאכילה דכשנטמא יפדנו כפ"ג מ"ט [וב"מ דנ"ג א'] יבטל טומאתו ברוב. ואת"ל דקרא רבותא קמ"ל דגם פדיון מהני עכ"פ לקוח בכסף מעשר שנטמא למה יקבר כפ"ג מ"י נהי דלקוח בכסף מעשר שלא נפדה טהור בריחוק מקום. אינו נפדה טמא בקירוב מקום עכ"פ יבטלו ברוב. ואת"ל דאם נתבטל טומאתו כ"כ נתבטל קדושת מע"ש עכ"פ הרי אפשר לבטלו במע"ש קודש שלא הוכשר לק"ט. ולפע"ד בו"ת נראה ממ"ש תו' [בכורות דכ"ב ב'] ד"ה ובלבד דדוקא חולין טמאים בטלי בטהורי' ברוב. ולא חיישי שמא יחזור וירצה לבטל עם התערובות הזה חולין טמאים אחרים. ויהיה טומאה עוררת טומא' משום דהתערובות לא הועיל להתיר איסורו משא"כ בתרומה כפ"ה דתרומות סי' י"ז. א"כ במעשר דהועיל נמי התערובות להתירו באכילה אפי' בדיעבד לא מהני ודו"ק ותו שמא יוכשר אח"כ ויגרום טומאה לשאר המעשר. ועמ"ש בס"ד לקמן סי' ל"ג:
+
+
+
+## Chapter 3
+
+###### Boaz on Mishnah Maaser Sheni 3:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:1)
+
+
+אמר האזוב אשר בקיר מי"ג המשנה החמורה. הרבה יגיעה ועמל היה לי להבין דעת רבותי נ"ע בפירושה אמרתי אחכמה והיא רחוקה ממני בעוונותי. ומאן יהיב לן נגרא דפרזלא להבין ד"ק. דלר"ב דפלוגת' דב"ש וב"ה ברישא מיירי לענין לתרום ממוקף וכמדומה זה דעת ר' בא בירוש' דקאמר על השניי' קאי יע"ש. אבל לפי הנמסר לנו חלוקי המשניות לפי דעת זה סכינא חריפא פסקי לבבי דתרומה מהדדי טפי הו"ל להתחיל מי"ג עם בד"א וכו'. ב' ק' תו דהרי כל הבבות סתמא קתני ואיך נימא דרישא מיירי בתרומה ובד"א מיירי בפודה מעשר. ואבל אם רצה וכו' מיירי בקונה מע"ש בירושלים אתמהה. ג' הדין דלא יצא קנקן לחולין קאי אקונה במעות מע"ש בירושלים. ועיקר דינא דאנן קיימין ביה דלא קנה מעשר חסר לגמרי מהספר כקו' רתוי"ט. ד' לר"ב וראב"ד ז"ל היכן מצינו לשון להחמיר דלהוי משמע לשון קמצנות וכילות כדפרשו רבותי הנ"ל באבל אם רצה להחמיר וכו'. ה' היותר תמוה שבכולם פי' הר"ב בדברי ר"ש שכל עיקר העניין חסר מהספר וגם חבית למה לי כלל והר"ב הוצרך להגיה במשנה ולא הועיל לעני בדעת כמוני. והרמב"ם מפרש כולה מתניתי' במוכר יין בירושלים למע"ש גם זה תמוה דהא מאן דכר שמי' מלבד הקו' שהקשה רתוי"ט עליו יע"ש. ומרוב שיחי וצערי אמינא אפתח אנא פתח' לנפשי העלוב' וד' אלדי' יעזור לי בו בטח לבי ונאזרתי ונעזרתי. ימלא פי תהלתו:
+
+
+###### Boaz on Mishnah Maaser Sheni 3:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/3:2)
+
+
+ונלפע"ד דמהא מוכיח הירושלמי שפיר דכמו דבהא אף דע"כ היה צריך למלאות המעשר בקנקן. עכ"פ כיון שהיתה נמי כוונתו משום תנאו שאם בא חבירו ליקח מדת קנקן א' לא נעשה קנקן בסיס למעשר ה"ה וכ"ש בהי' בקנקן מעשר גם רביעית יין חולין. ג"כ לא נעשה הקנקן בסיס להמעשר:
+
+
+
+## Chapter 4
+
+###### Boaz on Mishnah Maaser Sheni 4:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:1)
+
+
+אמר הצעיר עלה נדף המשנה חמורה הזאת מרפסי איגרי ראיתי ההרים והנם רועשים רבותינו שבגולה נ"ע מקהי אקהייתא מרי פלוגתא זה פונה לכרמו סבסטי וזה פונה לזיתו הנטופי. רבינו הרא"ש ז"ל עומד בקרן זוית ומתפלל עלינו שיאיר ד' עינינו להבין המשנה הזאת ולא פירשה לנו. רבינו כ"מ מבטיח לנו שאלי' עתיד לפרשה לנו. ואני בעיני הטרוטות אנה אני בא. שבתי וראה שפי' הר"מ דנקטה הר"ב מלבד מלחמות תנופה שנתקשה בה הרא"ש ותוי"ט כל המשנה היא מלתא בלא טעמא גם היא מקולי ב"ש ומחומרי ב"ה ולא נשנה בעדיות גם הלחץ והדחק דנימא דאוכל עליו אחד עשר באיסר ר"ל עד אחד עשר ודנימא די"א באיסר מיירי בוודאי וא' מק' מיירי בדמאי ושיהיה י"א דב"ה דלא כי"א דת"ק ועוד הרבה דקדוקים מלבד הקושיא הגדולה דאם רבינו הגדול בידו החזקה כחו במתניו לפרש המשנה הקדושה דלא כפי' הירושלמי. אבל אנן יתמי דיתמי טוב לנו לאכול פת חריבה ושלוה בה בפי' הירושלמי המקובל שהיו סמוכים ונראי' למלאכי שרת האתנים בעלי המשנה והרי בירושלמי אמרי' להדיא דפלוגתייהו דב"ש וב"ה תלי' בפלוגתא דר"א וחכמים פ"ד מ"ג דדמאי אי נאמן לראשון נאמן לשני ובירושלמי שם. ולכן פניתי לפי' הר"ש והנה כסו פני פרושו שבושי הדפוס עד מאד וכפי הנראה דבריו הקדושים מסכימים לפי' הירושלמי. אולם גם עליו יורו המורים מעל החומה הרא"ש ז"ל נטה בכידון דמה דמאי וודאי שייך בע"ה ומה הרוויח הע"ה בתיקון אם חזר ועירב המתוקן בטבל. ורתוי"ט משך בקשת דאף לפי שיטת הר"ש דגרסי' בירוש' י"א איסר וא' מק' באיסר עכ"פ ק' הרי הר"ש מפרש א' מק' ר"ל א' מק' מי"א איסרין ואיך אמרה המשנה א' מק' באיסר. הן אמת דלפע"ד אפשר לומר דלפי שיטת הר"ש האי באיסר דנקט תנא ר"ל כמו אוכל בכסף תשברני ה"נ ה"פ אוכל י"א איסרין וא' מק' מי"א איסרין בשביל איסר א' שהניח. ואע"ג דכבר תני ליה שהניח אוסר א' הדר תו תני לי' לאשמעי' הרבות' דבשביל איסר א' אוכל יותר מי"א איסרין ועם כל זה לא נח' דעתי העלובה. דמלבד קושיות הרא"ש ק' נמי ב"ה היינו ת"ק. ותו למה לא נקטו ב"ה ג"כ האי א' מק' דנקט ת"ק ועוד בה. ומרוב צערי ואנחותי שמתי בעפר פי ועיני לשמים נטלית להיות עמי במסילה נעלה. באתרין דזקוקין דנור יעייל לבר נפחי לתמן ויושיט לו שרביט זהב חסדו ואמתו. ברוך המאיר עיני הכבויים:
+
+
+###### Boaz on Mishnah Maaser Sheni 4:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/4:2)
+
+
+והשתא נפתח לן שערי אורה להבין הירושלמי. אשר ידוע שכל דברי הירושלמי סתומים וחתומים דרך חידה כמ"ש הירושלמי בעצמו סוף דמאי ה"ז דקאמר התם נוטל ב' תשועין ותשוע תשוע. ופריך התם ונימא תשע עשרה אר"ז דברי חכמים וחידותם להורות נתן שכל דברי הש"ס ההוא לישנא קלילא ודרך חידה וכ"כ הר"ש ריש מע"ש דאנשי ירושלים היו חכמים גדולים להבין ברמז רצון המדבר [וכב"ק ד"ו ב'] וז"ל הירוש' הכא אר"ש לא מצי תניי אין יסוב חדא מיו"ד צריך למיסב חדא לק' אין יסוב חדא לק' צריך למיסב חדא לאלף אין יסוב חדא לאלף צריך למיסב חדא לי' אלפים עכ"ל. ונתקשו בה רבותינו הר"ש וכ"מ ותוי"ט והניחוהו בהפלא פלא בלי פירוש. ובפרטות רכ"מ שכ' שיהיה פירושו מונח עד שיבא אליהו ז"ל. ולפי דברינו הדברים מבוארים לפע"ד. דלכאורה ק' למה נקט מתניתין במניח איסר לפדיון כמה אוכל עליו. טפי הו"ל לתנא למנקט במניח מע"ש גופא כמה יאכל עליו מהטבל. אהא קא' הירושלמי דא"א לתקן טבל זה שקנה מע"ה. אם לא שיפדה מע"ש שלו. אליבא דב"ש וב"ה דהנאמן לראשון א"נ לשני. והיינו דקאמר לא מצי תני אם יסוב א' מי' למע"ש כמה יאכל עליו. זה א"א. דהרי צריך למיסב א' מק' לתמ"ע מתבואה זו שקנה מהע"ה. ואם יסוב א' מק' לתמ"ע מכל התבואה שקנה. הרי צריך למיסב מן התמ"ע א' מאלף שבכל התבואה שהוא שיעור מע"ש שבתמ"ע שנותן לכהן והרי הכהן אינו מחוייב להעלותו [כתרומות פ"ה מ"א] ועליה דידי' רמי' להעלות מע"ש שלו [כר"ב רפ"ג מ"א] ובמה יתקן אותו עשירית של א' מק' שקבל הכהן לתמ"ע מתבואה פטורה ומעושרת כבר א"א להפריש עליו ואם יסוב הוא לאלף מתבואה החייבת לתקן המע"ש שבתמ"ע שביד כהן. הרי צריך לחזור ולתקן אותה ההפרשה בא' מי' אלפים דשמא התמ"ע שקבל הכהן אינו זקוק כלל למע"ש והא' מאלף שהפריש טבל גמור הוא וצריך לחזור ולתקנו וכן לעולם שא"א לתקן התמ"ע שביד כהן כ"א על ידי פדיון ודו"ק ברוך אתה ד' יוצר המאורות:
+
+
+
+## Chapter 5
+
+###### Boaz on Mishnah Maaser Sheni 5:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:1)
+
+
+כתב רבינו הגאון מהו' עקיבא שליט"א [באות כ"א] ק' לי מהכא אמהרי"ט בתשו' ח"מ סי' פ"ג כו' וצ"ע עכ"ל. ולפעד"נ לתרץ קושי' הגאון נ"י דהכא שאני דהרי ר"ג היה יכול להפריש התמ"ע כגיטין דל"א והרי ר"ג הקרקע שלו היה וכיון דר"ג נתנו לר"י אדעתא דהכי ר"י שליחותי' דר"ג עבד:
+
+
+###### Boaz on Mishnah Maaser Sheni 5:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maaser%20Sheni/r/5:2)
+
+
+וא"ת עכ"פ מדאו' אין ברירה. ומה הועיל באמירה זו. ומ"ש תוס' [קדושין כ"ו א'] שכבר מופרשין היו המעשרות רק שלא ניתנו לבעליהן. במחכ"ר עישור שאני עתיד למוד לא משמע כן. וכ"כ ק' לעיל [תרומות פ"ג מ"ה וע"ש ועיין עוד מ"ש בס"ד פ"ז דדמאי סי' י"ח] ובשלמא להרמב"ם [ספ"א דתרומות] דתרומת מעשר בזמן בית שני הוא דרבנן שפיר יתישב אלא להראב"ד שם דהוא דאור' ק'. וי"ל דהראב"ד ס"ל כתוס' תמורה [ד"ל ע"א] דהיכא דלא היה האיסור מבורר מעיקרא אף בדאו' יש ברירה. ולפ"ז גם להראב"ד יתיישב שפיר. וא"ת עכ"פ ק' להרמב"ם הנ"ל ממנחות [דל"א א'] בר"ש שנתערב לו טבל בחולין ושאל לו וא"ל דמדאו' בטל ולהכי רשאי להפריש על התערובות מדמאי. וק' ול"ל כולי האי. הרי בל"ז תרומה בזה"ז דרבנן. י"ל א"כ יש בהדמאי ב' דרבנן תרומה בזה"ז דרבנן וגם רוב ע"ה מעשרין דרבנן. להכי אי לאו שיש בהתערובות לומר מדאו' בטל ברוב ליכא אלא חד דרבנן והו"ל כמפריש מפטור על החיוב ודו"ק:
+
+
+
+---
+
+# Boaz on Mishnah Maasrot
+
+בועז על משנה מעשרות
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Zeraim
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 3, License: Public Domain)
+
+
+## Chapter 2
+
+###### Boaz on Mishnah Maasrot 2:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/2:1)
+
+
+ומכאן משמע דאף תרומ' תאנה מד"ס ודלא כרכ"מ פ"ב דתרומה וכן מוכח נמי מביצה (ד"ג ב') דמביא ראי' מליטרא קציעות דדבר שבמנין אפי' בדרבנן לא בטיל. ועתוס' ב"מ דפ"ח א' ד"ה הכא:
+
+
+
+## Chapter 3
+
+###### Boaz on Mishnah Maasrot 3:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:1)
+
+
+כך פירשתי לדעת רבותי. אמנם תמיהני דכיון דניכר דלא נגמ"ל כסי' ל' א"כ בלא נגמ"ל גם קבע שרי דהרי קיי"ל דקבע דבהמה כעראי דאדם דמי כפ"א דפאה מ"ו ואת"ל רמב"ם לשטתי' דס"ל (פ"ג דמעשר ה"כ) דאכילת קבע בבהמה אסור. (וכבר תמה רכ"מ עליו שם ה"ו) עכ"פ לר"ש ור"ב לשטתיי' ספ"א דפאה ק'. ואת"ל שאני הכא כיון דגם עראי לאדם אסור להכי חות חד דרג' דרק עראי דבהמה שרי עכ"פ הר"מ סתר א"ע דפ' כסתם משנה דהכא ולקמן פ"ד מ"ג פ' דלא כר"א ודוחק לחלק דדוקא בבהמה מועיל סברת שמחזיר את המותר ולא לגבי אדם. ולפע"ד אין פירוש שהוא מחזיר המותר דהכא שוה להך דפ"ד מ"ג דהכא ר"ל מפני שלא נתיבש כ"צ דהרי אם הי' נותר הי' מחזירן לגג להתיבש היטב להכי מותר להאכיל לבהמה אפי' קבע. אבל עדיין אף שהוא יודע שלא נתייבש כ"צ אין לן הוכחה על זה להרואין אם לא שהחרובין אינן מאכל בהמה עי"ז הכל יודעין שלא נתייבשו כל צרכן ויחזיר את המותר. אבל בנגמרו כ"צ שאין מחזיר המותר להתייבש בגג אסור קבע דבהמה:
+
+
+###### Boaz on Mishnah Maasrot 3:2
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:2](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Maasrot/r/3:2)
+
+
+ורתוי"ט הביא כאן דעת רש"י שם דבעיקרו בפנים ונופו בחוץ אסור לאכלו בעיקרו. אא"כ פדאו קודם שנכנס וכ' עלה רבינו הגאון מהו' עקיבא שליט"א [באות ז] וז"ל ק"ל מנ"ל לרש"י הא דלמא הא דאמרי' דלא מצי אכיל בלא פדיי' כו'. וצ"ע עכלה"ט. ואני איני כדאי להשיב על ד"ק מיהו לולא דמסתאפינא מנזהי דאריא זה זה הי' נ"ל דלזה נתכוון רתוי"ט והטעים והוסיף בדברי רש"י במ"ש אסור להביאו לשם ולאכלו ור"ל דכוונת רש"י דבאם כבר נכנס המעשר לירושלים ממש אסור להחזירו לשם ולאכלו אא"כ פדאו קודם שנכנס ואת"ל גם הבא' לחוד לתסר י"ל כיון דמחיצות לאכול דאו' ולקלוט דרבנן (כב"מ דנ"ג ב') בכה"ג ל"ג. וכן משמע מלשון הש"ס הכי (מכות די"ב ב') וז"ל כי היכא דבנוף לא מצי אכיל ליה בלא פדייה ה"נ בעיקר משמע דרק לאכילה דמי עיקר לנוף ולא להבאה. ולפי פי' זה תו לא הו"ל תרי חומרי דסתרי אהדדי ואדרבה זו החומר' מוכרחת אפילו נימא דש"ס איירי בשלא הגיע עדיין לירושלים וכדעת מרן. דהרי אי בשלא נכנס עדיין לירושלים והגיע תחת העיקר שבפנים אסור לאכלו בלי פדיי' ממילא בשכבר נכנס לירושלים אסור להביאו ולאכלו שם. ומ"מ בחר רש"י לפרש בכה"ג לאשמעינן דהבאה לחודה בלא אכילה שרי דאי הוה נקט רש"י דבשלא נכנס עדיין מותר לפדותו ולאכלו שם. אכתי לא הוה ידעינן דמותר להביאו לשם בשכבר נכנס והרי מלשון הש"ס משמע דהבא' לחודא שרי וכמבואר לעיל ותו דאי הש"ס מיירי בשלא נכנס עדיין טפי הול"ל כי היכא דבנוף פריק ואכיל ליה ה"נ בעיקר ושמעת מינה תרתי הקולא דמותר לפדותו שם והחומרא דאסור לאכלו שם בלי פדיי' מדל"ק הכי רק קא' לא מצי אכיל ליה בלא פדיי' ש"מ דבכבר נכנס מיירי וכבר פדאו קודם שנכנס:
+
+
+
+---
+
+# Yachin on Mishnah Niddah
+
+יכין נדה
+
+Link: [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+First part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, containing brief explanations of the Mishnah’s simple meaning.
+
+Sections: Chapter-Seif-Comment
+
+Location: Mishnah/Acharonim on Mishnah/Yachin/Seder Tahorot
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 419, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 1:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:1:1)
+
+
+**שמאי אומר כל הנשים**
+ אפי' אינה מד' נשים דלקמן במ"ג:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 1:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:2:1)
+
+
+**דיין שעתן**
+ דבראתה דם. א"א דנתעכב ברחם. והרי מטמא בבית החיצון. ותטמא לתרומה שנגעה למפרע. דא"כ יחוש גם הבעל לפרוש מאשתו שמא תראה אח"כ:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 1:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:3:1)
+
+
+**הלל אומר מפקידה לפקידה**
+ כל תרומות שנגעה למפרע משעת בדיקה האחרונה שמצאה א"ע טהורה עד שעת ראיי' דם כולן טמאים. אבל לבעלה אמ"ט למפרע:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 1:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:4:1)
+
+
+**ואפילו לימים הרבה**
+ בין בדיקה לראיי':
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 1:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:5:1)
+
+
+**אלא מעת לעת ממעט על יד**
+ ר"ל אחר:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 1:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:6:1)
+
+
+**מפקידה לפקידה**
+ אם בין בדיקה לראיי' טפי ממעל"ע. טמאה מעל"ע למפרע מדאינו אלא קנסא. על שעברה אתקנת חכמים לבדוק בבוקר ובערב:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 1:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:7:1)
+
+
+**ומפקידה לפקידה ממעטת על יד מעת לעת**
+ דאם מעל"ע טפי. טמאה רק עד הבדיקה למפרע:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 1:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:8:1)
+
+
+**כל אשה שיש לה וסת**
+ זמן קבוע לראיית דם ג"פ:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 1:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:9:1)
+
+
+**דיה שעתה**
+ דחזקה לאורח בזמנו בא ולא חיישי' כלל למפרע:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 1:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:10:1)
+
+
+**והמשמשת בעדים**
+ ה"ק ומשמשת בעדים. ור"ל אע"ג דביש לה וסת דיה שעתה. מצוה לה לבדוק במטלית קודם תשמיש ואחר תשמיש בעסוק' בטהרות:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 1:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:11:1)
+
+
+**הרי זו כפקידה**
+ ר"ל בדיקה שאחר תשמיש הר"ז כפקידה. ולא תחוש ממנו ולמפרע. ולא אמרי' ראתה טפת דם כחרדל וחפהו ש"ז שלאחר תשמיש. אבל בדיקה שקודם תשמיש לא. מדמהירה לתשמיש לא תבדק יפה:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 1:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:12:1)
+
+
+**וממעטת על יד מעת לעת ועל יד מפקידה לפקידה**
+ אותה בדיקה שאחר תשמיש ממעטת זמן טומאה למפרע:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 1:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:13:1)
+
+
+**כיצד דיה שעתה**
+ אותה שיש לה וסת:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 1:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:14:1)
+
+
+**היתה יושבת במטה**
+ קמ"ל מטה לדיוקא דבאין לה וסת. אף מטה הו"ל למפרע אה"ט כמשכב נדה ומטמא או"כ.
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 1:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:15:1)
+
+
+**אע"פ שאמרו מטמאה מעת לעת**
+ באין לה וסת:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 1:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:16:1)
+
+
+**אינה מונה**
+ ז"י נדה וכו' דסד"א תהוי מקולקלת למפרע כרואה כתם פ"ו מי"ג קמ"ל:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 1:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:17:1)
+
+
+**רבי אליעזר אומר ארבע נשים דיין שעתן**
+ מדאין רגילות לראות דם:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 1:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:18:1)
+
+
+**אבל הלכה כרבי אליעזר**
+ סתם מתני' קא' הכי. רב"א:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 1:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:19:1)
+
+
+**משיודע עוברה**
+ בסוף ג' חדשים שא' מהן חסר:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 1:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:20:1)
+
+
+**מניקה עד שתגמול את בנה**
+ לסוף עשרים וארבעה חדש מלידה. ובלא גמלה אח"כ. אפילו הכי מטמאה:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 1:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:21:1)
+
+
+**נתנה בנה למניקה**
+ תוך זמן זה:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 1:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:22:1)
+
+
+**רבי מאיר אומר מטמאה מעת לעת**
+ סבירא ליה דמשום הכי מסולקת דם דדם נעכר ונעשה חלב. משא"כ באינה מניקה:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 1:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:23:1)
+
+
+**וחכמים אומרים דיה שעתה**
+ סבירא ליה דמשום הכי מסולקת דם דאיבריה מתפרקין בלידה. וא"כ אפי' אינה מניקה:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 1:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:24:1)
+
+
+**כל שעברו עליה שלש עונות**
+ ר"ל צ' יום בלי ראיית דם:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 1:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:25:1)
+
+
+**סמוך לזקנתה**
+ כל שראויי' לקרותה אימא ע"י זקנתה ושותקת:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 1:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:26:1)
+
+
+**רבי אליעזר אומר כל אשה**
+ אפי' דלאו זקינה:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 1:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:27:1)
+
+
+**שעברו עליהן שלש עונות**
+ ולא כת"ק דס"ל מעוברת אחר פ"ט יום ומיניקה מיד אחר לידה:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 1:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:28:1)
+
+
+**ובמה אמרו דיה שעתה**
+ בד' נשים:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 1:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:29:1)
+
+
+**ואם ראתה הראשונה מאונס**
+ ע"י פעולה או אכילה המגיר דם:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 1:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:30:1)
+
+
+**אף השניה דיה שעתה**
+ ונ"ל דאיפכא לא. מדהורעה בראיי' ראשונה לא תלינן ראייה בדבר אחר:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 1:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:31:1)
+
+
+**צריכה להיות בודקת**
+ ערב ובוקר בעוסקת בטהרות:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 1:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:32:1)
+
+
+**חוץ מן הנדה**
+ דגם בלא תראה טמאה ז"י מדראתה יום א'. וגם אינה קובעת לוסת ע"י ראיי' שבהן:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 1:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:33:1)
+
+
+**והיושבת על דם טוהר**
+ דג"כ אינה קובעת וסת בהן:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 1:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:34:1)
+
+
+**ומשמשת בעדים**
+ אפי' יש לה וסת. ודוקא בעוסקת בטהרות. דאל"כ אפי' אין לה וסת א"צ לבדק לבעלה:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 1:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:35:1)
+
+
+**ובתולה**
+ בבעילות ראשונות:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 1:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:36:1)
+
+
+**שדמיה טהורים**
+ דתולים בבתולים לב"ש עד ד' לילות. ולב"ה עד שתחי' המכה. ואפי' משונה מראיתו מדם בעילה. תלינן השנוי בתשמיש. ובלא שמשה בזמן הנ"ל. צריכה בדיקה בקר וערב פן ישתנה הראיי':
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 1:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:37:1)
+
+
+**ופעמים צריכה להיות בודקת**
+ כל המחוייבת לבדוק:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 1:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:38:1)
+
+
+**ובשעה שהיא עוברת לשמש את ביתה**
+ ל"מ נ"ל דר"ל דבשעת תשמיש נמי צריכה לבדוק פעמים. קודם ולאחר תשמיש. ולהכי לא קא' ד' פעמים. דתשמיש לא פסיקא לי'. ולרמב"ם הכא רק אבדיקה דלפני תשמיש. דאינו חיוב רק בעסוקה בטהרות. משא"כ בדיקה שאחר תשמיש שהוא מדינא לכל הנשים. לא נקט לה מתני' דהכא. ולדידיה נראה לי דבדיקה שחרית וערבית. בחדא חשיב להו:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 1:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/1:39:1)
+
+
+**רבי יהודה אומר אף בשעת עברתן מלאכול בתרומה**
+ לטהר מה ששיירה כשתראה דם אח"כ:
+
+
+
+## Chapter 2
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 2:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:1:1)
+
+
+**ובאנשים תקצץ**
+ לטותא שלא יגע כלל. מחשש חימום והוצאות ש"ז לבטלה. מיהו זב שבודק למנות ראיותיו ב' לטומאה וג' לקרבן ולמנות ז"נ ג"כ משובח:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 2:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:2:1)
+
+
+**החרשת**
+ שאינה שומעת ואינה מדברת:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 2:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:3:1)
+
+
+**והסומא**
+ אינה משנה דקיי"ל בודקת בעצמה ומראת לחברותיה:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 2:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:4:1)
+
+
+**מתקנות אותן**
+ לבדקן ולהטבילן:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 2:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:5:1)
+
+
+**דרך בנות ישראל משמשות בשני עדים אחד לו**
+ אחר תשמיש. ולרמב"ם הכא נקט חיובא אפי' אינה עסוק' בטהרות. ולרש"י ור"ב דוקא בעסוקה בטהרות:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 2:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:6:1)
+
+
+**הצנועות מתקנות להן שלישי**
+ לרמב"ם דמתני' בלא עסוקה בטהרות. א"כ בכה"ג שפיר רק צנועות בודקות לפני תשמיש. ולרש"י דבעסוקה בטהרות מיירי. א"כ בכה"ג כל הנשים אפי' לפני תשמיש חייבין. רק קמ"ל דצנועות בודקות בעד נקי שלא בדקה בו עוד. אפי' קודם התשמיש ומכ"ש אחר תשמיש שיש רבוי שכבת זרע. כולן חייבות לבדוק בעד נקי:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 2:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:7:1)
+
+
+**לתקן את הבית**
+ ר"ל קודם תשמיש:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 2:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:8:1)
+
+
+**נמצא**
+ דם:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 2:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:9:1)
+
+
+**על שלו**
+ אפי' שהה מלקנח:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 2:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:10:1)
+
+
+**טמאין**
+ טומאת ז':
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 2:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:11:1)
+
+
+**וחייבין קרבן**
+ חטאת כבועל נדה:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 2:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:12:1)
+
+
+**נמצא על שלה אותיום**
+ מיד אחר תשמיש:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 2:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:13:1)
+
+
+**טמאים מספק**
+ לתלות תרומה שנגעו ולא לשרפה:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 2:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:14:1)
+
+
+**ופטורים מן הקרבן**
+ מחטאת אבל חייבים באשם תלוי:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 2:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:15:1)
+
+
+**איזהו אחר זמן כדי שתרד מן המטה ותדיח פניה**
+ ר"ל בכדי שתושיט ידה תחת הכר ליטל העד ותבדק בו:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 2:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:16:1)
+
+
+**ואחר כך**
+ בראתה אחר שיעור זה:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 2:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:17:1)
+
+
+**מטמאה**
+ רק לטהרות:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 2:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:18:1)
+
+
+**מעת לעת**
+ למפרע:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 2:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:19:1)
+
+
+**ואינה מטמאה את בועלה**
+ טומ' ז' כבועל נדה. רק טומאת ערב מד"ס. כנוגע בה:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 2:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:20:1)
+
+
+**ומודים חכמים לר' עקיבא ברואה כתם שמטמאה את בועלה**
+ להבא אף דכתם נמי מד"ס. עכ"פ מסתבר טפי דדם נדה הוא. מדלא נתעסקה בדם אחר:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 2:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:21:1)
+
+
+**כל הנשים בחזקת טהרה לבעליהן**
+ בנודע לו שטהורה היתה א"צ לשאלה אח"כ. אפי' הגיע וסתה. אם שהה כשיעור שתטבול כיון דוסתות מד"ס. ס' טבילה מוציא מידי ס' ראיי':
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 2:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:22:1)
+
+
+**הבאין מן הדרך**
+ קמ"ל אף דאין בעלה אצלה. רמיא אנפשה לטבול:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 2:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:23:1)
+
+
+**בית שמאי אומרים צריכה שני עדים על כל תשמיש ותשמיש**
+ לפניו ולאחריו. ומחר תעיין בכולם. ולא תבדק בעד א'. דשמא תחפם ש"ז שמבעילות אחרונות טפת הדם שראתה בבדיקות ראשונות:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 2:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:24:1)
+
+
+**או תשמש**
+ ר"ל תבדק העד בכל תשמיש:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 2:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:25:1)
+
+
+**בית הלל אומרים דיה בשני עדים כל הלילה**
+ א' תחילת הלילה וא' בסוף הכל:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 2:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:26:1)
+
+
+**משל משלו חכמים באשה**
+ בית רחם שלה נחלק לג' מקומות:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 2:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:27:1)
+
+
+**החדר**
+ הוא בפנים לצד אחוריה והוא המקור:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 2:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:28:1)
+
+
+**והפרוזרור**
+ סמוך לחדר לצד פניה:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 2:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:29:1)
+
+
+**והעלייה**
+ ע"ג שתיהן ומנוקב לפרוזדור:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 2:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:30:1)
+
+
+**טמא**
+ ודם עליי' טהור:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 2:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:31:1)
+
+
+**נמצא בפרוזדור ספקו טמא**
+ מספק טמאה טומאה וודאי'. ורק בנמצא מלול העלי' ולפני'. דאל"כ הוה ליה ס' טומאה דשמא מעליה:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 2:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:32:1)
+
+
+**וכקרן**
+ כמו כי קרן עור:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 2:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:33:1)
+
+
+**וכמזוג**
+ כיין אדום מזוג במים:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 2:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:34:1)
+
+
+**בית שמאי אומרים אף כמימי תלתן**
+ שנשרו במים:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 2:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:35:1)
+
+
+**וכמימי בשר צלי**
+ מוחל היוצא ממנו:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 2:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:36:1)
+
+
+**ובית הלל מטהרין**
+ ולת"ק תולין:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 2:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:37:1)
+
+
+**הירוק**
+ כאתרוג ככל סתם ירוק אם לא סיים ככרתי [כתוס' נדה די"ט]:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 2:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:38:1)
+
+
+**אמר רבי מאיר אם אינו מטמא משום כתם**
+ לטמא האשה:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 2:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:39:1)
+
+
+**מטמא משום משקה**
+ עכ"פ הו"ל דם להכשיר זרעים לק"ט:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Niddah 2:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:40:1)
+
+
+**רבי יוסי אומר לא כך ולא כך**
+ דהרי להכשיר בעינן דם שהנפש יוצא בו:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Niddah 2:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:41:1)
+
+
+**כדם המכה**
+ של תחילת שחיטה. וי"א דהקזה:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Niddah 2:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:42:1)
+
+
+**שחור כחרת**
+ מין צבע שחור:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Niddah 2:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:43:1)
+
+
+**עמוק מכן**
+ שחור ביותר מזה:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Niddah 2:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:44:1)
+
+
+**טמא**
+ וה"ה בכל הדמים. רק כמזוג אפי' עמוק טהור. בלא האדי' יותר ממזוג:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Niddah 2:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:45:1)
+
+
+**דיהה מכן**
+ חלש בשחרות:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Niddah 2:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:46:1)
+
+
+**וכקרן כרכום כברור שבו**
+ כעלה הברור והמזהיר באדמימות שבו:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Niddah 2:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:47:1)
+
+
+**מבקעת בית כרם**
+ שם מקום:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Niddah 2:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:48:1)
+
+
+**ומציף מים**
+ נותן כ"כ מים עד שיהיו צפין ע"ג העפר וחוזר ומעכירן:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Niddah 2:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/2:49:1)
+
+
+**וכמזוג**
+ מזוג שאמרנו כיצד:
+
+
+
+## Chapter 3
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 3:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:1:1)
+
+
+**אם יש עמה דם טמאה**
+ נדה:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 3:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:2:1)
+
+
+**טהורה**
+ ואפי' דם בחתיכה. דם חתיכה הוא ולא ממקור:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 3:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:3:1)
+
+
+**טמאה**
+ ס"ל א"א לפתיחת קבר בלא דם מעט ונאבד:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 3:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:4:1)
+
+
+**כמין שערה**
+ שער:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 3:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:5:1)
+
+
+**כמין יבחושים**
+ יתושים:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 3:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:6:1)
+
+
+**תטיל למים**
+ וישהו כ"ד שעות בפושרין:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 3:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:7:1)
+
+
+**טהורה**
+ דמדמעוטין נינהו אפי' ר"י מודה דאפשר לפתיחת הקבר בלא דם:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 3:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:8:1)
+
+
+**שקצים ורמשים**
+ שקצים היינו מה שפרה ורבה. ורמש אינו פרה ורבה. רב"א:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 3:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:9:1)
+
+
+**ואם אין ידוע תשב לזכר ולנקבה**
+ ר"ל שניהן לחומרא. דיולדת זכר יש לה ז' ימי טומ' ול"ג ימי טוהר. ולנקיבה י"ד ימי טומאה וס"ו ימי טוהר וזו מספק יש לה י"ד ימי טומאה ורק ל"ג ימי טוהר:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 3:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:10:1)
+
+
+**אינו ולד**
+ צורת פנים כשל אדם כ"ע לא פליגי דבעינן. כי פליגי בשעורא. לר"מ כולה פנים בעינן לכל הפחות. ולרבנן בעין א' כאדם סגי:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 3:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:11:1)
+
+
+**המפלת שפיר**
+ חתיכה וי"א שפופרת של ביצה:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 3:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:12:1)
+
+
+**מלא גנונים**
+ כתולעים:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 3:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:13:1)
+
+
+**אינה חוששת לולד**
+ דבאין דם טהורה לגמרי:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 3:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:14:1)
+
+
+**ואם היה מרוקם**
+ כצורת ולד גופו כעדש' ב' עיניו כב' טיפי זבוב מרוחקות זמ"ז. ב' נחיריו כב' טיפי זבוב מקורבי'. ופיו כשערה. וידים ורגלים אין לו:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 3:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:15:1)
+
+
+**המפלת סנדל**
+ חתיכה כסנדל. והוא ולד שנתקלקל:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 3:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:16:1)
+
+
+**או שליא**
+ קרום שהולד מונח בו:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 3:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:17:1)
+
+
+**רבי שמעון אומר נימוק הולד עד שלא יצא**
+ ובטל ברוב בדם לידה:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 3:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:18:1)
+
+
+**תשב לנקבה בלבד**
+ כיון דנקיבה וודאי הכא. הרי ימי טהרה וטומאה דזכר מובלעים בהנך דנקיבה:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 3:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:19:1)
+
+
+**יצא**
+ ולד דעלמא:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 3:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:20:1)
+
+
+**מחותך או מסורס**
+ שיצא שלם אבל דרך רגליו:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 3:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:21:1)
+
+
+**עד שיצא רוב ראשו**
+ דאז ראשו כרובו ואפי' מחותך:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 3:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:22:1)
+
+
+**משיצא פדחתו**
+ מצח:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 3:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:23:1)
+
+
+**המפלת ואין ידוע מה הוא**
+ אם זכר או נקיבה:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 3:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:24:1)
+
+
+**ולנדה**
+ דאין לה ימי טוהר כנדה וטמאה י"ד יום אפי' נקיים ואסורה למקדש ולקודש עד סוף פ' כיולדת נקיבה. וצריכה טבילה לסוף מ' כזכר ולסוף פ' כנקיבה. למ"ד טבילה בזמנה מצוה. ודוקא בלא הוחזקה מעוברת דאל"כ רוב נשים ולד מעליא ילדן:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 3:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:25:1)
+
+
+**המפלת ליום ארבעים**
+ לטבילתה:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 3:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:26:1)
+
+
+**תשב לזכר**
+ שבעה ימי טומאה אפי' היא לידה יבשתא:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 3:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:27:1)
+
+
+**ולנדה**
+ דאין לה ימי טוהר:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 3:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/3:28:1)
+
+
+**זה וזה לארבעים ואחד**
+ חכמים כת"ק. רק תנא קמשמע לן אף על גב דמסתברא כר"י מדימי טהרה וטומאה כפול בנקיבה. הכי נמי יצירתו כפול. אפילו הכי קיימא לן כת"ק. להכי חזר ושנאה בלשון רבים:
+
+
+
+## Chapter 4
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 4:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:1:1)
+
+
+**נדות מעריסתן**
+ ר"ל מקטנותן. דכותיס לא דרשי וי"ו דואשה לרבות קטנה שראתה דם שתטמא ומתני' ר"מ היא דחייש למיעוט קטנות הרואות:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 4:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:2:1)
+
+
+**והכותים מטמאים משכב תחתון כעליון**
+ ר"ל משכבן טמא כעליונו של זב דאמ"ט אדם וכלים דדינו ככל בועל נדה:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 4:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:3:1)
+
+
+**מפני שהן בועלי נדות**
+ דאף דגדולות שלהן נזהרות בדיני נדה. עכ"פ מדמונין יום שפוסקות בו זיבה לז"נ נמצא יבעלה נדה. רב"א:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 4:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:4:1)
+
+
+**והן**
+ ר"ל ועוד שהן וכו':
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 4:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:5:1)
+
+
+**יושבות על כל דם ודם**
+ אפי' על דם ירוק דטהור לדידן מטמאין אותו וזה קלקולם. שעי"ז לא תחוש למנות ז' ימי נדה. מראיית דם אדום שתראה תוך ז"י מראיית הירוק. וכשתטבול תוך ז"י מראיית האדום יבעל נדה:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 4:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:6:1)
+
+
+**ואין חייבין עליה על ביאת מקדש**
+ בגמרא מוכח דאמשכבות דלעיל קאי. דבהכניסן למקדש פטור:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 4:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:7:1)
+
+
+**ואין שורפין עליהם את התרומה**
+ דבנגע המשכב בתרומה תולין. ואילה"ק הרי כותי כע"ה דבגדיו אה"ט שמא ישבה עליהן אשתו נדה. ואת"ל דמיירי דהמשכב הי' של חבר. עכ"פ הרי הכותי שדרס עליו. הי' לבוש בגדיו. והו"ל כנושא מדרס דמטמא למשכב במגע בעודו בחבורין למדרס. והו"ל לשרוף לתרומה שנגעה במשכב כפ"ד דטהרות מ"ה. י"ל דמיירי כשטבל הכותי הוא ובגדיו. ודרס אח"כ אמשככ של חבר. או שדרס עליו ערום אחר שטבל דאזלי מני' טומאת נושא בגדי ע"ה דהרי טבל. וליכא רק חשש שמא תוך ז"י קודם טבילה. בעל נדה. ולא הועילה לו טבילה. ועכ"פ הו"ל ס"ס ס' לא בעל תוך ז"י. וס' לא צירף דם ירוק. ולהכי אין שורפין לתרומה שנגעה במשכב:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 4:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:8:1)
+
+
+**בזמן שנהגו ללכת בדרכי אבותיהן**
+ ה"ה בסתמא:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 4:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:9:1)
+
+
+**עד שיפרשו ללכת בדרכי אבותיהן**
+ ובסתמא כישראלית:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 4:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:10:1)
+
+
+**דם עובדת כוכבים**
+ דמה כדם בהמה. רק מעיינותיה טמאים מד"ס. דכזבים הם. רק דם שאינו מעין. דאינו מתעגל ומתאסף תחלה קודם שיצא כרוק ומי רגלים. רק נוטף ויוצא ראשון ראשון. להכי לב"ש טהור לגמרי דעבדו בה רבנן היכר' דמד"ס הוא. ולא נשרוף על שאר מעיינותיה תרומה וקדשים:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 4:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:11:1)
+
+
+**ודם טהרה**
+ דם טוהר דמצ"ע טהור הוא:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 4:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:12:1)
+
+
+**של מצורעת**
+ אע"ג דמעינותיה טמאין. דם לאו מעין הוא:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 4:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:13:1)
+
+
+**וכמימי רגליה**
+ דטמאים ואפ"ה יש היכר בדם עובדת כוכבים דמד"ס הוא. מדמטמא לח ולא יבש. דלא כשאר דם נדה דמטמא לח ויבש. ודם טוהר דמצורע' ס"ל טמא מדאירייתא דרבי' קרא דלהוי כשאר מעין לטמא לח ולא יבש:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 4:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:14:1)
+
+
+**דם יולדת שלא טבלה**
+ אחר שעברו ימי טומאת לידה ז' לזכר וי"ד לנקיבה:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 4:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:15:1)
+
+
+**וכמימי רגליה**
+ אף דמשום דם טומאת לידה א"א לטמאו דהדי דם טוהר הוא. דביומי תלא רחמנא. וגם משום דלא טבלה עדיין אי אפשר לטמאו כשאר מעיינותיה. דדם לאו מעין הוא. אפילו הכי טמא מדברי סופרים. גזירה אטו קודם ז'. ולהיכר דמדברי סופרים הוא טמאוהו כרוק לח ולא יבש:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 4:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:16:1)
+
+
+**ובית הלל אומרים מטמא לח ויבש**
+ ס"ל דביומי וטבילה תלי רחמנא. וכל זמן שלא טבל' טמא מצ"ע כדם טומאת לידה:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 4:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:17:1)
+
+
+**ומודים ביולדת בזוב**
+ שהיתה זבה כשילדה דאז צריכה אחר טומאת לידה ז"נ:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 4:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:18:1)
+
+
+**שהיא מטמאה לח ויבש**
+ אף אחר עבור ימי טומאת לידה. בלא ספרה ז"נ. הו"ל כדם זבה דטמא מצ"ע מדאו'. ובספרה ולא טבלה פליגי כלעיל:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 4:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:19:1)
+
+
+**המקשה נדה**
+ ה"ק המקשה לילד בימי נדה נדה. ור"ל אף דדם קושי דלידה תוך י"א ימי זיבה טהו'. על כל פנים בראתה ע"י קושי תוך ז"י נדה טמאה:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 4:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:20:1)
+
+
+**קשתה שלשה ימים**
+ ר"ל שראתה ג"י רצופים מחמת קשוי לידה:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 4:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:21:1)
+
+
+**בתוך אחד עשר יום**
+ של זיבה:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 4:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:22:1)
+
+
+**ושפתה מעת לעת**
+ ר"ל ונחה מעת לעת מחבלי לידה:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 4:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:23:1)
+
+
+**הרי זו יולדת בזוב**
+ דמדשפתה בין ראיי' ללידה אתגלאי דלאו דם קושי הוה:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 4:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:24:1)
+
+
+**ר' יהושע אומר לילה ויום כלילי שבת ויומו**
+ ר"ל אף דשפתה מעת לעת טהורה עד שתשפות לילה שלימה ואח"כ יום שלם כשבת:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 4:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:25:1)
+
+
+**ולא מן הדם**
+ ר"ל ושפתה שאמרנו אף ששפתה רק מצער. ג"כ טמאה:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 4:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:26:1)
+
+
+**כמה הוא קשויה**
+ שלא תטמא ע"י כל דם שתראה בימי זיבה:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 4:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:27:1)
+
+
+**ר' מאיר אומר אפילו ארבעים**
+ לבריאה:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 4:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:28:1)
+
+
+**וחמשים**
+ לחולה:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 4:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:29:1)
+
+
+**ר' יהודה אומר דיה חדשה**
+ רק בחודש ט'. טהור דם קושי בימי זיבה:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 4:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:30:1)
+
+
+**ר' יוסי ור' שמעון אומרים אין קישוי יותר משתי שבתות**
+ שסמוך ללידה. ובראתה ג"י קודם לכן בי"א ימי זיבה. אפי' מקשה והולכת עד לידה. הו"ל יולדת בזוב:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 4:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:31:1)
+
+
+**המקשה בתוך שמונים של נקבה**
+ שנתעברה אחר י"ד ימי טומאה והפילה:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 4:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:32:1)
+
+
+**כל דמים שהיא רואה טהורים**
+ דכל דם שתוך ימי טוהר דם טוהר הוא:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 4:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:33:1)
+
+
+**עד שיצא הולד**
+ דאז טמאה לידה אפי' בלא ראיית דם:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 4:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:34:1)
+
+
+**ור' אליעזר מטמא**
+ בראתה תוך מלאת בימי נדה טמאה דמדבא בקושי. לאו דם טוהר הוא:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 4:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:35:1)
+
+
+**אמרו לו לר' אליעזר ומה במקום שהחמיר בדם השופי**
+ ר"ל בשאר יולדת דבראתה ג"י בימי זוב בלי קשוי דטמאה זיבה:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 4:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:36:1)
+
+
+**הקל בדם הקושי**
+ בראתה ג"י בקשוי טהורה:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 4:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:37:1)
+
+
+**מקום שהקל בדם השופי**
+ כימי טוהר דבראתה בהן. אפי' בימי נדה בלי קשוי טהורה:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 4:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:38:1)
+
+
+**אינו דין שנקל בדם הקושי**
+ אף בילדה בנדה:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 4:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:39:1)
+
+
+**אמר להן דיו לבא מן הדין**
+ דהיינו קושי דתוך מלאת:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Niddah 4:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:40:1)
+
+
+**להיות כנדון**
+ ר"ל כקושי דעלמא:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Niddah 4:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:41:1)
+
+
+**כל אחד עשר יום**
+ שאחר ז"י נדה:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Niddah 4:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:42:1)
+
+
+**בחזקת טהרה**
+ וא"צ לבדוק:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Niddah 4:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:43:1)
+
+
+**ישבה לה ולא בדקה**
+ אף בימי נדה שצריכה לבדוק בהן:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Niddah 4:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:44:1)
+
+
+**הגיע שעת וסתה ולא בדקה**
+ אף שבדקה אח"כ:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Niddah 4:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:45:1)
+
+
+**הרי זו טמאה**
+ דחזקה אורח בזמנו בא ובבדקה תוך שיעור וסת אח"כ טהורה [ש"ך קפ"ד סקכ"ג]:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Niddah 4:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:46:1)
+
+
+**אבל ימי הזב**
+ שצריך ז"נ:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Niddah 4:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:47:1)
+
+
+**ושומרת יום כנגד יום**
+ בראתה יום א' או ב' בי"א ימי זיבה שומרת יום מחרתו בטהרה. ואף שמותרת לטבול משתנץ החמה טמאה לבעלה כל היום. שמא תראה ותסתר:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Niddah 4:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/4:48:1)
+
+
+**הרי אלו בחזקת טומאה**
+ בלא בדקה שחרית וערבית מדהוחזקה לראות:
+
+
+
+## Chapter 5
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 5:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:1:1)
+
+
+**יוצא דופן**
+ ולד שיצא על ידי חתך שבדופן האשה ונתרפאה:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 5:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:2:1)
+
+
+**אין יושבין עליו ימי טומאה**
+ שבעה לזכר וארבעה עשר לנקיבה:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 5:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:3:1)
+
+
+**וימי טהרה**
+ דם טוהר שלשה ושלשים לזכר ששה ושמונים לנקיבה:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 5:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:4:1)
+
+
+**ואין חייבין עליו קרבן**
+ קרבן לידה:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 5:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:5:1)
+
+
+**כל הנשים מטמאות בבית החיצון**
+ משיצא הדם מהמקור. אף שנתעכב מכותלי פרוזדר:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 5:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:6:1)
+
+
+**שנאמר דם יהיה זובה בבשרה**
+ אף שעדיין הדם בבשרה:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 5:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:7:1)
+
+
+**היה אוכל בתרומה והרגיש שנזדעזעו אבריו**
+ ונעקר ש"ז מגופו:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 5:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:8:1)
+
+
+**אוחז באמה**
+ כדי שלא יצא הש"ז לחוץ עד שיבלע התרומה. ואף דבאנשים תקצץ כרפ"ב הכא כבר נעקר. ואינו חוזר ומתחמם מיד:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 5:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:9:1)
+
+
+**ומטמאים**
+ זוב וש"ז:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 5:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:10:1)
+
+
+**ובפחות מכן**
+ היינו לאדם שיצאו ממנו ולנוגע צריך כעדשה:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 5:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:11:1)
+
+
+**תנוקת בת יום אחד**
+ שראתה דם:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 5:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:12:1)
+
+
+**מיטמאה בנדה**
+ ז"י ראשונים שלה:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 5:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:13:1)
+
+
+**בת עשרה ימים מיטמאה בזיבה**
+ ר"ל בראתה ג"י רצופים אחר ז"י משנולדה. ודוקא בראתה כבר ראיי' ראשונה ביום הראשון שמימי נדה. דאל"כ זיבה בלא נדה תחילה לא משכח"ל. ולרמב"ם מיירי אפי' לא ראתה תחלה. ועיי' פתיחה סי' ע':
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 5:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:14:1)
+
+
+**ומיטמא בטמא מת**
+ בנגע במת. נ"ל דנקט במת מדמצוי טפי שיטמא בטומאת אהל עם המת. משא"כ שיטמא במגע או במשא של שאר טומאות אינו מצוי:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 5:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:15:1)
+
+
+**וזוקק ליבום**
+ בנולד קודם מיתת אחיו:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 5:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:16:1)
+
+
+**ופוטר מן היבום**
+ בנולד אחר מיתת אביו ומת ומותרת להנשא. לאפוקי בעודה מעוברת:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 5:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:17:1)
+
+
+**ומאכיל בתרומה**
+ לישראלי' אלמנת כהן. ואף דבל"ז אסורה בתרומה מצד טומאת לידה. תי' א"מ הגזצוק"ל דנ"מ שיאכלו עבדי נ"מ שלה. ולבנו ותלמידו נ' לעניין לפטר' מקרן וחומש. דמצד איסור תרומה מותרת אפי' לכתחילה:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 5:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:18:1)
+
+
+**ופוסל מן התרומה**
+ לא מיירי בכהנת אלמנת ישראל. דא"כ גם משנתעברה נפסלה כבר. רק מיירי בכהן שמת והניח בנים כשרים וחלל אחד. נפסלו העבדים שירשו מחמת חלקו של חלל זה שהוא בן יום א'. משא"כ עובר אין לו זכיי'. גם בל"ז לאחיו יש וודאי זכיי' ועובר ס' נקיבה אין ספק מוציא מידי וודאי. כ"כ ע"ר הגזצוק"ל:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 5:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:19:1)
+
+
+**ונוחל ומנחיל**
+ חדא קתני נוחל מאמו להנחיל לאחין מאב כשמת הולד משא"כ מעוברת שמתה עם עוברה מחמת חולי [ודו"ק] ולד מיית ברישא:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 5:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:20:1)
+
+
+**וההורגו חייב**
+ משא"כ עובר עד שיצא ראשו דאז הו"ל כנולד. [וע"כ רק בכלו לו חדשיו וכדמסיק וזה אינו מצוי. דאע"ג דיש עדים על הביאה מאן יימר שנתעברה מאותה ביאה ולא מאח"כ אין אפוטרופס לעריות]:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 5:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:21:1)
+
+
+**כחתן שלם**
+ שדרך להתאבל עליו ביותר כשמת. כן חייב גם עליו רב"א. ודוקא בוודאי כלו חדשיו. שבעל ופירש ובמסופק. דוקא במת אחר ל' יום חייב [שע"ד ס"ח]:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 5:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:22:1)
+
+
+**בת שלש שנים ויום אחד מתקדשת בביאה**
+ במסרה אביה לכך:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 5:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:23:1)
+
+
+**ואם בא עליה יבם קנאה**
+ להיות כאשתו לכל דבר ולקנות נכסי אחיו:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 5:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:24:1)
+
+
+**וחייבין עליה משום אשת איש**
+ בקבל אביה קדושיה ובא עליה אחר נהרג:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 5:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:25:1)
+
+
+**ומטמאה את בועלה**
+ מי שבועלה נדה טמא ז' לטמא משכב וכו':
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 5:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:26:1)
+
+
+**לטמא משכב תחתון כעליון**
+ כעליון של זב דאינו מטמא אדם וכלי' משא"כ בפחותה מבת ג"ש. אינו רק כנוגע כנדה וטמא רק טומאה ערב. ואמ"ט אדם וכלים כלל:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 5:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:27:1)
+
+
+**נשאת לכהן תאכל בתרומה**
+ בהשיאה אביה מותרת אפי' בתרומה דאו'. ובאמה ואחיה מותרת על כל פנים בתרומה דרבנן:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 5:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:28:1)
+
+
+**בא עליה אחד מן הפסולים**
+ לכהונה כעבד נתין ממזר עובד כוכבים חלל וכדומה:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 5:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:29:1)
+
+
+**פסלה מן הכהונה**
+ מלהנשא לכהן ומתרומת אביה אם היא כהנת:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 5:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:30:1)
+
+
+**פחות מכן כנותן אצבע בעין**
+ שבתוליה חוזרים:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 5:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:31:1)
+
+
+**בן תשע שנים ויום אחד שבא על יבמתו קנאה**
+ כלעיל סי' כ"ג ואף דאין קניין לקטן הכא משמיא אקנוהו:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 5:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:32:1)
+
+
+**ואינו נותן גט עד שיגדיל**
+ דאין כח בגט של קטן להפקיע קדושי אחיו דאורייתא. אם לא בא עליה אחר שהגדיל צריכה גט וחליצה:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 5:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:33:1)
+
+
+**ומטמא בנדה**
+ נטמא טומאה ז' כשבעל נדה משא"כ בפחות מט' שנים אינו רק כנוגע בה:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 5:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:34:1)
+
+
+**ופוסל**
+ אם מפסולי כהונה הוא ובעל אשה נפסלה מתרומת אביה ומלהנשא לכהן:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 5:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:35:1)
+
+
+**ואינו מאכיל בתרומה**
+ אם הוא כהן ובעל יבמתו. וכ"ש בנשא אשה דעלמא דנשואין לית ליה:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 5:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:36:1)
+
+
+**ופוסל את הבהמה מעל גבי המזבח**
+ ברבעה ע"פ ע"א או בעלים:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 5:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:37:1)
+
+
+**ונסקלת על ידו**
+ ביש עדים והא דלא נקט הכי גם בתנוקת. ה"ט מדלא שכיחא. וכוונתי ת"ל לרכ"מ פ"ד מאיסורי מזבח. ורב"א תי' דוקא בתנוק נסקלת:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 5:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:38:1)
+
+
+**בת אחת עשרה שנה ויום אחד נדריה נבדקין**
+ בידעה לשם מי נדרה והקדישה:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 5:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:39:1)
+
+
+**בת שתים עשרה שנה ויום אחד נדריה קיימין**
+ בהביאה ב' שערות:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Niddah 5:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:40:1)
+
+
+**כל שתים עשרה**
+ בבדקוה מקודם ולא ידעה הדר בדקינן. ולא אמרינן בכה"ג יום א' בשנה חשיב שנה. דזה רק בתלוי רק בזמן כפרקן סי' נ"ב. משא"כ הכא דתלוי בחיזוק שכלי. וה"ה בתלוי בחיזוק הגוף כגון יום ל' לולד אדם וח' לבהמה ודו"ק:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Niddah 5:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:41:1)
+
+
+**נדרן נדר והקדשן הקדש**
+ ולא אמרינן שוטה היא מדאין בה סי' שוטה [כחגיגה ד"ג]. גם בל"ז הרי אתא לכלל דעת:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Niddah 5:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:42:1)
+
+
+**פגה**
+ תאנה שלא נתבשלה ור"ל שאין לה עדיין סי' בדדי' ושערות. דעדיין היא קטנה וכ' רב"א דאשה בבית אביה נמשלת לתאנה. כמ"ש נוצר תאנה יאכל פרי' דפירותיה אין נלקטין כאחת [כריש פאה] ה"נ אביה אוכל שבח נעורים אחת אחת דזוכה במציאתה ובמעשה ידיה. וכשנשאת נמשלה לגפן כמ"ש אשתך כגפן פורי'. דאשה שדמיה מרובים בניה מרובים. וכיון שהיא בירכתי ביתך גלמודה. בניך כשתילי זיתים מרובים. כך נראה לי. וענ"ל דלהכי השרוי בלא אשה שרוי בלא שמחה כיבמות פ' הבא על יבמתו כיין ישמח לבב אדם:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Niddah 5:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:43:1)
+
+
+**בוחל**
+ תאנה הקרוב להתבשל. הכי נמי מדיש לה סי' קצת בדדי'. ידוע דכבר סי' התחתון מיהר לבוא. ואז היא נערה:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Niddah 5:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:44:1)
+
+
+**וצמל**
+ נוטריקון יצאת מלאה שסי' מובהק שבדדי' מעיד שכבר בגרה:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Niddah 5:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:45:1)
+
+
+**פגה עודה תנוקת**
+ דינה כקטנה:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Niddah 5:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:46:1)
+
+
+**איזהו סימניה**
+ של צמל:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Niddah 5:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:47:1)
+
+
+**ר' יוסי הגלילי אומר משיעלה הקמט תחת הדד**
+ כשיגדיל כ"כ עד שיכפיל על החזה:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Niddah 5:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:48:1)
+
+
+**ר' עקיבא אומר משיטו הדדים**
+ גדול יותר מקמט:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Niddah 5:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:49:1)
+
+
+**בן עזאי אומר משישחיר הפיטומת**
+ ראש הדד:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Niddah 5:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:50:1)
+
+
+**ר' יוסי אומר כדי שיהא נותן ידו על העוקץ**
+ הכפתר שהתינוק יונק בו. ופיטום סביב לו:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Niddah 5:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:51:1)
+
+
+**ושוהא לחזור**
+ ובא' מסי' הללו הו"ל גדולה לחומרא ולא לקולא. עד שיהיו בה כל הסימנים הללו:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Niddah 5:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:52:1)
+
+
+**בת עשרים שנה**
+ ר"ל בר י"ט שנה ול' יום. דמקמי הכא אפילו הביאו סימני אייילוני' וסריס לאו כלום הוא:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Niddah 5:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:53:1)
+
+
+**תביא ראיה שהיא בת עשרים שנה**
+ לפטרה מחליצה וייבום:
+
+
+
+### Seif 54
+
+###### Yachin on Mishnah Niddah 5:54:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/5:54:1)
+
+
+**והיא אילונית**
+ ר"ל וצריכה נמי סימני איילונית. והן [דק שק סי'] אין לה דדים. מתקשה בשעת תשמיש. אין לה שפולי מעים כנשים. קולה עב כאשה וסימני סריס שלא נתמלא זקנו. ושערו לקוי [ר"ל קצר ודק] ובשרו מחליק. ואינו עושה כפה במר"ג. ושכבת זרעו דיהה. ומי רגלים שלו אין מחמיצין. ואין בשרו מעלה הבל כשרוחץ ביה"ג וקולו דק כאשה. ובאיילונית צריך כל הסימנים. [וי"א דבחד סגי. מיהו בסריס לא בקיאין בזה"ז דשמא נשרו לו ב' שערות כאה"ע קע"ב] ובאין סימני איילוני' וסריס. הו"ל כקטנה עד שיעברו רוב שנותיה. דהיינו ל"ה שנים ויום א' בלי ב' שערות [כאה"ע קנ"ה נזי"ב]:
+
+
+
+## Chapter 6
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 6:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:1:1)
+
+
+**בא סימן התחתון**
+ ב' שערות:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 6:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:2:1)
+
+
+**עד שלא בא העליון**
+ סי' בוחל שבדדים פ"ה מ"ז:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 6:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:3:1)
+
+
+**בא העליון עד שלא בא התחתון אף על פי שאי אפשר**
+ לרבנן דפליגי אר"מ:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 6:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:4:1)
+
+
+**ר' מאיר אומר לא חולצת ולא מתיבמת**
+ ס"ל אף דמסתמא סמכינן דכבר בא התחתון עכ"פ היכא דהובדקה ולא נמצא התחתון. עדיין קטנה היא. ור"מ חייש למיעוט קטנים שהן סריסים:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 6:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:5:1)
+
+
+**וחכמים אומרים או חולצת**
+ דתלינן שנשרו השערות:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 6:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:6:1)
+
+
+**או מתיבמת**
+ דיבום יש אפי' בוודאי קטנה. דלא חיישי' למיעוט איילונית:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 6:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:7:1)
+
+
+**אפשר לתחתון לבא עד שלא בא העליון**
+ אילה"ק מה אפשר הרי ודאי כך הוא י"ל דאפשר נמי שיבואו כאחת:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 6:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:8:1)
+
+
+**ואינו מכניס**
+ דקיי"ל כ"ח שלם שניקב נקב גדול. שכשמניחו על המים. המים נכנסים בו. פסול למי חטאת. ובהי' מיוחד למשקין אמק"ט כרפ"ג דכלים. משא"כ בניקב רק בכמוציא משקה עדיין שם כלי עליו. דמשתמש בו ע"י גיסטרא שמעמיד תחת הנקב לקבל מה שיזוב מהנקב. משא"כ גיסטרא ור"ל שבר כ"ח שיש לו תוך אף דמק"ט. עכ"פ בניקב אפי' רק במוציא משקה. נתבטל מתורת כלי. דאין אומרים הבא גיסטרא להעמידה תחת גיסטרא. וה"פ דמתני' כל כ"ח שניקב בכונס משקה כ"ש שמוציא משקה. ופסול נמי כשנעשה גיסטרא. אבל בניקב רק במוציא משקה. אינו מכניס משקה. ולא נתבטל מתור' כלי רק כשנעשה גיסטרא ולא בעודו שלם:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 6:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:9:1)
+
+
+**יש בו עצם**
+ ומחשב אבר לטמא באהל אפילו אין בו כזי' בשר:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 6:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:10:1)
+
+
+**ואין בו צפורן**
+ ואין מטמ' באהל באין בו כזי' בשר ודוקא כשהוא יתרת אצבע. דאל"כ אפי' באין בו צפורן ולא כזית בשר מטמ' באהל כשיש בו בשר גיד ועצם:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 6:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:11:1)
+
+
+**כל המיטמא מדרס**
+ כל שראוי לק"ט ממדרס הזב שאין א"ל לזב עמוד ונעשה מלאכתנו כפתיחה סי' כ"ג:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 6:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:12:1)
+
+
+**מיטמא טמא מת**
+ נעשה ג"כ אה"ט בנגע בטמא מת:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 6:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:13:1)
+
+
+**ואינו מיטמא מדרס**
+ באינו מיוחד למשכב ומושב שא"ל לזב עמוד ונמ"ל. לפיכך בנעשה מדרס הזב אינו רק ראשון לטומאה:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 6:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:14:1)
+
+
+**ואינו ראוי לדון דיני נפשות**
+ כגון ממזר:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 6:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:15:1)
+
+
+**ואינו כשר לדון**
+ כגון סומא בא' מעיניו ור"מ היא דס"ל דמקשינן ריבים לנגעים. דפסול משום לכל מראה עיני הכהן. ולרבנן לא מקשינן מדכשר גמר דין בלילה. משא"כ בנגעים:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 6:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:16:1)
+
+
+**ואינו חייב במעשרות**
+ כגון כל אוכל שאינו גדולי קרקע ואף דחייב במעשר בהמה אין בו טבל כהר"ב פ"ג דשקלים מ"א. ובכורות פ"ט מ"ה ומ"ו:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 6:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:17:1)
+
+
+**כל שחייב בפאה**
+ כל שהוא אוכל. ונשמר שאינו הפקר וגדולו מהארץ למעוטי כמהין ופטריות. ולקיטתו כאחת למעוטי תאנים. ומכניסו לקיום למעוטי ירק:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 6:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:18:1)
+
+
+**ואינו חייב בפאה**
+ דבמעשר לא בעי תרתי בתרייתא:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 6:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:19:1)
+
+
+**כל שחייב בראשית הגז**
+ כבשים ואילים:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 6:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:20:1)
+
+
+**חייב במתנות**
+ זרוע לחיים וקיבה:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 6:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:21:1)
+
+
+**ואינו חייב בראשית הגז**
+ כבקר ועזים:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 6:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:22:1)
+
+
+**כל שיש לו ביעור**
+ שחייב לבערו מהבית מפירות שביעית. כשכלה לחיה מהשדה:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 6:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:23:1)
+
+
+**יש לו שביעית**
+ נוהג בו גם קודם זמן ביעור קדושת שביעית. שחייב להפקירו בעודו במחובר ואסור לסחורה ולמלוגמה ולאפיקטויזין:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 6:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:24:1)
+
+
+**ואין לו ביעור**
+ כגון מין שאינו כלה לחיה בשדה:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 6:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:25:1)
+
+
+**כל שיש לו קשקשת**
+ שופפען:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 6:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:26:1)
+
+
+**יש לו סנפיר**
+ פלאסספעדערן. ואין צריך לבדוק אחריהן:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 6:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:27:1)
+
+
+**ויש שיש לו סנפיר ואין לו קשקשת**
+ ככל דג טמא:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 6:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:28:1)
+
+
+**יש לו טלפים**
+ פרסותיו סדוקות. וטהור בלי בדיקה:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 6:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:29:1)
+
+
+**ואין לו קרנים**
+ חזיר:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 6:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:30:1)
+
+
+**ואין טעון ברכה לאחריו**
+ ככל ברכת מצות. דמברך עובר לעשייתן:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 6:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:31:1)
+
+
+**תנוקת שהביאה שתי שערות**
+ אחר שנים עשר שנה ויום אחד. דמקמי הכי שומא הוא:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 6:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:32:1)
+
+
+**וכן תנוק שהביא שתי שערות**
+ לאחר י"ג שנה ויום א':
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 6:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:33:1)
+
+
+**וראוי להיות בן סורר ומורה משיביא שתי שערות**
+ דמקמי הכי קטן הוא:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 6:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:34:1)
+
+
+**עד שיקיף זקן התחתון**
+ דבתר הכי הו"ל איש ולא בן. וכתיב בן סורר:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 6:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:35:1)
+
+
+**ולא העליון אלא שדברו חכמים בלשון נקייה**
+ ומש"ה אמרו זקן סתם:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 6:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:36:1)
+
+
+**אינה יכולה למאן**
+ אפי' לא בא עליה אחר שהגדילה:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 6:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:37:1)
+
+
+**רבי יהודה אומר עד שירבה השחור**
+ ברבוי שערות ובבא עליה אחר שהביאה ב' שערות אפי' ר"י מודה דאינה ממאנת:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 6:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:38:1)
+
+
+**שתי שערות**
+ שחורות
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 6:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:39:1)
+
+
+**האמורות בפרה ובנגעים**
+ ב' שערות לבנות, הוא סי' טומאה בנגע:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Niddah 6:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:40:1)
+
+
+**והאמורות בכל מקום**
+ לסי' גדנות בבן ובת:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Niddah 6:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:41:1)
+
+
+**ר"א אומר כדי לקרוץ**
+ לאחוז:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Niddah 6:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:42:1)
+
+
+**בציפורן**
+ הוא שיעור הפחות:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Niddah 6:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:43:1)
+
+
+**ר"ע אומר כדי שיהו ניטלות בזוג**
+ הוא שיעור רבה. וי"א איפכא:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Niddah 6:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:44:1)
+
+
+**הרואה כתם**
+ שמצאה כתם אדום בחלוקה:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Niddah 6:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:45:1)
+
+
+**הרי זו מקולקלת**
+ דלא ידעה מתי ראתה ומאימתי יתחילו י"א ימי זיבה:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Niddah 6:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:46:1)
+
+
+**וחוששת משום זוב**
+ דבעברו עליה ג"י זיבה משלבשתו, והכתם הוא כשיעור ג' גריסין ועוד. אמרינן ג' ראיות היו בג' ימים, כ"א כגריס ועוד, והו"ל זבה גדולה וצריכה ז"נ:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Niddah 6:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:47:1)
+
+
+**וחכ"א אין בכתמים משום זוב**
+ אפילו במצאה ג' כתמים. ודוקא בחלוק א', אבל בלבשה ג' חלוקים בג' ימים ומצאה כתם בכ"א. ומכ"ש בראתה דם ב' ימים, ובג' מצאה כתם. מודו דחוששת:
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Niddah 6:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:48:1)
+
+
+**הרואה יום אחד עשר**
+ שהוא סוף ימי זיבה ולמחר התחלת ימי נדה:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Niddah 6:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:49:1)
+
+
+**בין השמשות**
+ דהו"ל ספק יום ספק לילה:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Niddah 6:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:50:1)
+
+
+**תחלת נדה וסוף נדה**
+ ה"ק בין השמשות זה הוא בין סוף זיבה לתחלת נדה. או שראתה בבין השמשות שבין סוף ז' ימי נדה לתחלת י"א זיבה. ומדראתה בבי"הש הו"ל ס' נדה ס' זיבה, ובכ"א חומר וקולא, דנדה שראתה יום א', טמאה עוד ששה ימים. ואפי' הם נקיים. וטבילתה אינה קודם ליל ששייך לח'. משא"כ בראתה א' מי"א ימי זיבה. א"צ רק שמירת יום א' טהור. וטבילתה ביום שתספר. משתנץ החמה. וקולא דבראתה ג"י רצופים בימי נדה סגי בספירת עוד ד' ימים ואפי' כולן אינן נקיים. בפסקה לראות קודם ליל ח' טובלת בלילה, משא"כ בזיבה בכה"ג צריכה ז"נ ועיין פתיחה סי' ע'. והכא נמי אם ראתה ב' ימים רצופים קודם אותה ראייה שביה"ש. או ב' ימים אחר אותה ראייה. לא ידעינן לאיזה מהן נצרף אותה ראייה אם לזיבה והו"ל זבה גדולה. או לנדה:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Niddah 6:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:51:1)
+
+
+**יום ארבעים לזכר**
+ ר"ל דראתה אז בבי"הש. דהו"ל ס' דם טוהר ספק דם טמא:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Niddah 6:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:52:1)
+
+
+**הרי אלו טועות**
+ וכל מקום שהיא ס' זבה גדולה. מביאה קרבן ואינו נאכל. ומפורש יותר בפ"ב דערכין:
+
+
+
+### Seif 53
+
+###### Yachin on Mishnah Niddah 6:53:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:53:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:53:1)
+
+
+**אמר רבי יהושע עד שאתם מתקנים את השוטות**
+ ר"ל הטועות:
+
+
+
+### Seif 54
+
+###### Yachin on Mishnah Niddah 6:54:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:54:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/6:54:1)
+
+
+**תקנו את הפקחות**
+ ר"ל דברואה כל ימיה. יום א' טהור וא' טמא, ותמיד ראייתה ביום. הו"ל בראייה ראשונה נדה וטמא' ז"י. ובליל ח' טובלת ומותרת עד יום ט' שהוא יום ב' מי"א ימי זיבה. וכשתראה בו, תמנה יום י' כנגדו. ומשמשת לערב. ושוב תראה בי"א ותמנה י"ב כנגדו וכו'. נמצא שבכלות י"ח יום. שהוא יום י"א שמימי זיבה. שמשה ד' לילות בסירוגין. אחר שהתחילה לראות זיבה, ואח"כ חוזרת לימי נדות. וחוזרת חלילה:
+
+
+
+## Chapter 7
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 7:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:1:1)
+
+
+**אבל הזוב והניע**
+ ריר היוצא ע"י שיעול. וי"א ליחת החוטם:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 7:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:2:1)
+
+
+**והשרץ**
+ כל זמן ששדרתו קיימת והעצמות מחוברות בה נקרא לח:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 7:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:3:1)
+
+
+**כפושרין מעת לעת**
+ אם חוזרים תז"ז להיות לחים, טמאים:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 7:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:4:1)
+
+
+**ואינו יכול להשרות ולחזור לכמות שהיה טהור**
+ מלטמא בכזית. אבל מטמא כרקב. במלא תרווד:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 7:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:5:1)
+
+
+**השרץ שנמצא במבוי**
+ וספק נגע בו. דהו"ל ס"ט ברה"י:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 7:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:6:1)
+
+
+**או עד שעת כבוד**
+ שאז בסתמא בדקוהו. ולא היה עדיין וכ"ה גם בשעת כבוס:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 7:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:7:1)
+
+
+**מטמא למפרע**
+ כל טהרות שנגעה האשה:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 7:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:8:1)
+
+
+**ר' שמעון אומר היבש מטמא למפרע**
+ דמדהואיבשאפשר דמיד אחר כיבוד נפל:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 7:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:9:1)
+
+
+**והלח אינו מטמא אלא עד שעה שהוא יכול לחזור ולהיות לח**
+ ולא משעה שא"א שיהיה לח עדיין. ודוקא שרץ, דאי"ל דנפל מזמן מרובה. והשתא נפלו עליו מים ונתלחלח. דא"כ אמרטוטי אמרוט. אבל כתם אפי' נמצא לח. מטמא למפרע. דדלמא מזמן מרובה הוא והשתא נתלחלח:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 7:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:10:1)
+
+
+**טהורין**
+ דאי"ל שהן מישראל. שהרי מצניעים כתמיהן. ועכו"ם אף שהן כזבים מד"ס. אכתמיהן לא גזר:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 7:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:11:1)
+
+
+**וטועין**
+ ר"ל מדיש שם גרי אמת שחזרו לטעותן. ואלו לא צניעי בכתמיהן:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 7:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:12:1)
+
+
+**הבאין מבין העכו"ם**
+ נ"ל דר"ל כתמים לחים שנמצאו במדורות הגוים. דביבשים אפי' ודאי מאשה נדה. טהור אפי' לב"ה. כפ"ד מ"ג:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 7:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:13:1)
+
+
+**טהורין**
+ דלא גזרו אכתמיהן:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 7:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:14:1)
+
+
+**מבין ישראל ומבין הכותים**
+ ר"ל כתמיהן הנמצאים בגלוי בעיר שישראל וכותים דרין בתוכה. אבל לא נכרים:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 7:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:15:1)
+
+
+**ר"מ מטמא**
+ דס"ל כותים לא מצנעי כתמים. ומדגרי אמת הן להכי טמא:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 7:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:16:1)
+
+
+**מפני שלא נחשדו על כתמיהן**
+ לזרק בגלוי, ותלינן בדם בהמה:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 7:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:17:1)
+
+
+**כל הכתמים הנמצאים בכ"מ**
+ בערי ישראל דמצנעי כתמיהן:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 7:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:18:1)
+
+
+**ובסביבות בית הטומאות**
+ שמשתמשין שם בנדותן:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 7:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:19:1)
+
+
+**מפני שהם קוברין שם את הנפלים**
+ לפי שעה. ושמא לא פנוהו אח"כ:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 7:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:20:1)
+
+
+**לא היו קוברין**
+ לנפלים כלל. דבדיניהם א"צ קבורה:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 7:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:21:1)
+
+
+**נאמנים**
+ כותים:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 7:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:22:1)
+
+
+**לומר קברנו שם את הנפלים**
+ נ"ל דקמ"ל דשורפין תרומה על פיהן:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 7:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:23:1)
+
+
+**או לא קברנו**
+ אף דלא חיישו אלפני עור לא תתן מכשול. י"ל דמיירי בראינו כהן כותי עומד שם ואוכל תרומה. דגם כהנים נתערבו ביניהן:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 7:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:24:1)
+
+
+**אם בכרה**
+ שבכרה כבר ואין זה ולד בכור. והוא שגזזו לולד או עבד בו בפנינו:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 7:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:25:1)
+
+
+**אם לא בכרה**
+ נ"ל דקמ"ל דנאמן לחייב לישראל ליתן לכהן לכשתלד מדאיכא נמי חזקה דמעיקרא:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 7:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:26:1)
+
+
+**נאמנים על ציון קברות**
+ לציין הקברות. דאף דמד"ס הוא. כיון דרמיזא בקרא זהירי בי':
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 7:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:27:1)
+
+
+**ואין נאמנין לא על הסככות**
+ אילן המיסך על הארץ. וידוע קבר תחת אחד מענפיו אינו נאמן הכותי. תחת איזה מהן נקבר:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 7:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:28:1)
+
+
+**ולא על הפרעות**
+ ר"ל וכ"כ באבנים היוצאות מהגדר. וידוע קבר תחת א' מהן:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 7:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:29:1)
+
+
+**ולא על הבית הפרס**
+ שדה שיש בו קבר והתחיל לחרוש מהקבר ק' אמה למזרח או למערב או לשאר צד, כל עפר ההוא מטמא במגע ומשא, שמא נתגלגל עצם כשעורה לשם. ואינו נאמן כותי שלא נחרש:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 7:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/7:30:1)
+
+
+**זה הכלל**
+ לאתויי תחומין ויי"נ דג"כ א"נ:
+
+
+
+## Chapter 8
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 8:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:1:1)
+
+
+**כנגד בית התורפה**
+ ערוה. ולשון בזיון הוא:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 8:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:2:1)
+
+
+**על עקבה**
+ אפילו מה שנוגע מכף בקרקע. דכשישיבתה כישמעאלים. אפשר לדם לנטף שם [כפרישה י"ד ק"צ]:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 8:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:3:1)
+
+
+**ועל ראש גודלה**
+ דבהלוכה מתרמי נגד ערוה. ודם נוטף לשם. וכ"ש שאר פיסת הרגל:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 8:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:4:1)
+
+
+**על שוקה ועל פרסותיה מבפנים**
+ כל שאפשר להדביקם יחד נקרא מבפנים:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 8:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:5:1)
+
+
+**ועל הצדדין מכאן ומכאן**
+ ר"ל אחורי שוק ולפניו:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 8:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:6:1)
+
+
+**מן החגור ולמטה**
+ אפי' דצדדים. דכתונת שאני דמתהפך:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 8:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:7:1)
+
+
+**ואם לאו**
+ דנמצא סמוך לכתף:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 8:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:8:1)
+
+
+**וכן כפליום**
+ מטפחת שכסתה בו ראשה, ודוקא בלא קשרתו. דאפשר שיתגלגל נגד הערוה:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 8:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:9:1)
+
+
+**ותולה**
+ הכתם:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 8:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:10:1)
+
+
+**הרגה מאכולת**
+ כינה:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 8:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:11:1)
+
+
+**עד כמה היא תולה**
+ בכינה:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 8:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:12:1)
+
+
+**ר' חנינא בן אנטיגנוס אומר עד כגריס של פול**
+ שיעורו רפ"ו דנגעים:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 8:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:13:1)
+
+
+**ואף ע"פ שלא הרגה**
+ פליג בהא את"ק והלכה כמותו:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 8:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:14:1)
+
+
+**ותולה בבנה או בבעלה**
+ בשכבו אצלה ויש בהן מכה:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 8:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:15:1)
+
+
+**אם יש בה מכה והיא יכולה להגלע**
+ ר"ל שאפשר שסר הקרום מהמכה:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 8:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:16:1)
+
+
+**אמרה לו הן וחייתה**
+ נתרפא קצת:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 8:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:17:1)
+
+
+**דם ולא כתם**
+ ורק מד"ס הוא ותלינן להקל:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 8:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:18:1)
+
+
+**עד**
+ מטלית בדוק שבדקה בו בלילה אחר תשמיש:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 8:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:19:1)
+
+
+**עגול טהור**
+ עד כגריס תלינן במאכולת:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 8:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/8:20:1)
+
+
+**משוך טמא**
+ אפילו פחות מכגריס ועוד. מדבדקה בו ודאי. ושאר כתם שמצאה. אפי' משוך צריך כגריס ועוד. והלכה כראב"צ [י"ד ק"צ סל"ד]:
+
+
+
+## Chapter 9
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 9:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:1:1)
+
+
+**האשה שהיא עושה צרכיה**
+ השתינה בספל וכן באו"א כו':
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 9:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:2:1)
+
+
+**וראתה דם**
+ בספל:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 9:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:3:1)
+
+
+**רבי מאיר אומר אם עומדת טמאה ואם יושבת טהורה**
+ דבעומדת א"א לה להטיל מים בכח. ועי"ז המי רגלים נדחקים למקור, ואפשר דהדר אייתי דם בהדייהו, משא"כ ביושבת טהורה, דמיירי דמטלת מים בכח, דאין המי רגלים נדחקים למקור. ואיל"הק אף דבשעת הטלת מי רגלי' א"א שירד דם ממקור. דכיון דמטלת בכח. נסתם אז מעין הדם. עכ"פ דלמא אחר הטלת מי רגלים ירד הדם לספל. י"ל דמיירי ביושבת על שפת הספל ופי המקור אחורי ספל, וכיון דדם אינו מקלח בחוזק כמ"רג. אחורי ספל אבעיי לה לאשכוחי לדם. ומדמצאתו בספל. ש"מ עם מ"רג בא הדם, וממכה שבכיס השתן. והכי קיי"ל [י"ד קנ"ב]:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 9:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:4:1)
+
+
+**ר' יוסי מטהר**
+ אף דהכא כ"ש מרישא מדאיכא הכא ס"ס. קמ"ל דאפילו לכתחילה מטהר ר"י שתתעסק בטהרות. והכי קיי"ל [שם]:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 9:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:5:1)
+
+
+**השאילה חלוקה לנכרית**
+ גדולה. שראוייה לראות:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 9:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:6:1)
+
+
+**או לנדה**
+ ואח"כ לבשתו זאת ולא בדקה החלוק מקודם:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 9:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:7:1)
+
+
+**הרי זה תולה בה**
+ דנדה או עכו"ם לא תתקלקל ע"י שתתלה בה:
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 9:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:8:1)
+
+
+**או שישבו על ספסל אחד**
+ זו אחר זו:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 9:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:9:1)
+
+
+**כולן טמאות**
+ דהי מנייהו נקלקל. ק' נימא כאן נמצא כאן היה ?:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 9:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:10:1)
+
+
+**ישבו על ספסל של אבן**
+ דאמק"ט וה"ה כ"ח מגבו ומטלית שאין בו גע"ג אצבעות. וקיי"ל כוותי' [י"ד ק"צ ס"י]:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 9:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:11:1)
+
+
+**שלש נשים שהיו ישנות במטה אחת**
+ דבוקות יחד ורגליהן משולבות:
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 9:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:12:1)
+
+
+**ושתיהן טהורות**
+ ודוקא בלא שהתה בין מציאת הכתם לבדיקתה כשיעור בדיקה לחורין וסדקים. וה"ה בבדקה בכה"ג ומצאה טהורה היא טהורה וכולן טמאות [שם ס"נ ונ"א]:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 9:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:13:1)
+
+
+**ותולות זו בזו**
+ בהיתה א' מהן. מד' נשים שמסולקות דם, תולה בחברותיה. אפילו מצאו א"ע כולן טהורות. ומכ"ש בלא בדקו כלל:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 9:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:14:1)
+
+
+**ואם לא היו ראויות לראות**
+ שכולן מסולקות דם:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 9:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:15:1)
+
+
+**רואין אותן כאילו הן ראויות**
+ וכולן טמאות [שם סנ"ב]:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 9:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:16:1)
+
+
+**שלש נשים שהיו ישנות במטה אחת**
+ ואינן משולבות. יחד:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 9:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:17:1)
+
+
+**תחת הפנימית**
+ ר"ל אותה ששכבה סמוך לקיר:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 9:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:18:1)
+
+
+**א"ר יהודה אימתי**
+ רק ב' החיצונות טמאות:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 9:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:19:1)
+
+
+**בזמן שעברו דרך מרגלות המטה**
+ ולא עברה פנימית על מקום הדם:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 9:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:20:1)
+
+
+**אבל אם עברו שלשתן דרך עליה**
+ שכולן עברו על מקום הדם שתחת החצונה:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 9:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:21:1)
+
+
+**כולן טמאות**
+ וקיי"ל כר"י [שם ס"נ] מיהו בנמצא בסדין שמתכסי' בו. בין כך וכך כולן טמאות מיהו תולות ז"בז כסי' י"ג:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 9:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:22:1)
+
+
+**כולן טמאות**
+ ולא מחלקינן בין באו לשאול בב"א או בזה אחר זה כטהרות פ"ה מ"ה? עי' ש"ך י"ד קי"א ס"ק טו וע' מ"שכ י"ד ש"ך ק"צ סקנ"ח:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 9:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:23:1)
+
+
+**לגל טמא**
+ שיש שם כזית ממת:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 9:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:24:1)
+
+
+**או לבתולה**
+ קרקע שניכר שלא חפרוה עדיין ובלא מצא תלינן בעורב שנטלו, משא"כ בג' נשים מודו דטמאות, דהאי דם מהיכא:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 9:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:25:1)
+
+
+**שבעה סמנין מעבירין על הכתם**
+ להכיר אם דם נדה הוא, ודוקא ע"י כולן. מיהו ע"י כבוס טוב נמי. בעמד בעינו. צבע הוא ומותרת לבעלה ולטהרות:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 9:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:26:1)
+
+
+**ונתר**
+ מין קרקע:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 9:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:27:1)
+
+
+**ובורית**
+ בורית קמוניא ואשלג כולן מין עשב:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 9:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:28:1)
+
+
+**הטבילו**
+ להבגד שיש בו הכתם קודם שהעביר הסמני' עליו:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 9:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:29:1)
+
+
+**עבר או שדיהה**
+ שחסר מאדמימותו:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 9:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:30:1)
+
+
+**וצריך להטביל**
+ להבגד. דטבילה א' לא הועילה שהרי הקפיד עליו וחוצץ:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 9:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:31:1)
+
+
+**כל שלא טעם כלום**
+ שלא אכל כל הלילה. וישן כל חצי ליל אחרון. ולא דיבר כלום משקם. ורק עד ג' שעות בבקר. וסי' אגיד:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 9:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:32:1)
+
+
+**לעיסת גריסין של פול חלוקת נפש**
+ שנחלק האוכל מהקליפה שע"ג מנפשה. ר"ל מעצמה. ולא בידי אדם. ולועסו ומעבירו. רב"א:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 9:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:33:1)
+
+
+**מי רגלים שהחמיצו**
+ ששהו ג' ימים והסריחו:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 9:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:34:1)
+
+
+**וצריך לכסכס**
+ לשפשף הבגד עם הסם. בין ידיו. כדרך כבוס:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 9:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:35:1)
+
+
+**העבירן שלא כסדרן**
+ שלא כסדר שנמנו במ"ו:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 9:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:36:1)
+
+
+**לא עשה ולא כלום**
+ לא לבדיקה כנ"ל ולא לבטלו קודם טבילה היכא דודאי דם נדה הוא דלא יעבור עי"ז:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 9:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:37:1)
+
+
+**כל אשה שיש לה וסת**
+ ברפ"ק מיירי בוסת שתלוי בזמן. והכא בוסת הגוף:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 9:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:38:1)
+
+
+**מפהקת**
+ געהנען וי"א רענגען:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 9:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:39:1)
+
+
+**ומעטשת**
+ למעלה או למטה [ש"ך סי' קפ"ט סקנ"ג]:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Niddah 9:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:40:1)
+
+
+**וחוששת בפי כריסה**
+ שכואב נגד טבורה:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Niddah 9:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:41:1)
+
+
+**ובשפולי מעיה**
+ נגד פי רחם:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Niddah 9:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:42:1)
+
+
+**ושופעת**
+ ששופעת ליחה מאותו מקום, קודם ראיית דם:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Niddah 9:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:43:1)
+
+
+**וכמין צמרמורת**
+ שוידער:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Niddah 9:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:44:1)
+
+
+**וכן כיוצא בהן**
+ שראשה כבד או אוחזת רתת או כאב לב:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Niddah 9:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:45:1)
+
+
+**היתה למודה להיות רואה בתחלת הוסתות**
+ בתחלת העטושין:
+
+
+
+### Seif 46
+
+###### Yachin on Mishnah Niddah 9:46:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:46:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:46:1)
+
+
+**טמאות**
+ כשראתה דם אח"כ. דמדהוחזקה אמרינן כותלי בית הרחם העמידוהו:
+
+
+
+### Seif 47
+
+###### Yachin on Mishnah Niddah 9:47:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:47:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:47:1)
+
+
+**וסתות**
+ דברגילה לראות בשעה ידוע ביום. מותרת לשמש באותו יום עד אותה שעה. ובעברה השעה ולא ראתה מותרת מיד. כיצד ? היתה וכו':
+
+
+
+### Seif 48
+
+###### Yachin on Mishnah Niddah 9:48:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:48:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:48:1)
+
+
+**ר' יהודה אומר כל היום שלה**
+ דאחר נץ החמה מותרת ולא ליל שמקודם. ואנן קיי"ל דבוסת הגוף שאינו תלוי בזמן. אינה אסורה רק בשעת הוסת, ובוסת הגוף שקבוע ליום. לפניו מותר. ולאחריו אסורה עונה. דהיינו או יום או לילה [י"ד קפ"ט סקל"ט]. ובוסת הקבוע ליום לחודא. אסורה כל אותו יום או לילה שרגילה לראות אז [שם קפ"ב ס"ב]:
+
+
+
+### Seif 49
+
+###### Yachin on Mishnah Niddah 9:49:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:49:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:49:1)
+
+
+**ואינה מטהרת הוסת**
+ שקבעתה ג"פ:
+
+
+
+### Seif 50
+
+###### Yachin on Mishnah Niddah 9:50:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:50:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:50:1)
+
+
+**עד שתעקר ממנה ג"פ**
+ אבל וסת שקבעה רק פ"א נעקר בפ"א:
+
+
+
+### Seif 51
+
+###### Yachin on Mishnah Niddah 9:51:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:51:1)
+
+
+**נשים בבתוליהם**
+ לענין טענת בתולים:
+
+
+
+### Seif 52
+
+###### Yachin on Mishnah Niddah 9:52:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:52:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/9:52:1)
+
+
+**ושאין בה יין הרי זה דורקטי**
+ דור קטוע מלהוליד:
+
+
+
+## Chapter 10
+
+
+### Seif 1
+
+###### Yachin on Mishnah Niddah 10:1:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:1:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:1:1)
+
+
+**תינוקת שלא הגיע זמנה לראות**
+ זמנה הוא בי"ב שנה ויום א' והביאה ב' שערות:
+
+
+
+### Seif 2
+
+###### Yachin on Mishnah Niddah 10:2:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:2:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:2:1)
+
+
+**בש"א נותנין לה ד' לילות**
+ כל ד' לילות ראשונות שתבעל לחתן. ואפי' מפוזרות, תולה דם שרואה אז, בדם בתולים:
+
+
+
+### Seif 3
+
+###### Yachin on Mishnah Niddah 10:3:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:3:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:3:1)
+
+
+**ובה"א עד שתחיה המכה**
+ שתתרפא מכת הבעילה. וזה ניכר באם שותת דמה כשעומדת ולא ביושבת. או בשותת כשיושבת על דבר קשה. משא"כ בשותת כך וכך. דם נדה הוא:
+
+
+
+### Seif 4
+
+###### Yachin on Mishnah Niddah 10:4:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:4:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:4:1)
+
+
+**הגיע זמנה לראות**
+ ולא ראתה עדיין:
+
+
+
+### Seif 5
+
+###### Yachin on Mishnah Niddah 10:5:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:5:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:5:1)
+
+
+**ובה"א עד מוצאי שבת ד' לילות**
+ דהרי בתולה נשאת ביום ד'. ונבעלה תחלה ליל ה'. וה"ה מפוזרות כלעיל:
+
+
+
+### Seif 6
+
+###### Yachin on Mishnah Niddah 10:6:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:6:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:6:1)
+
+
+**ובה"א כל הלילה כולה**
+ ואפי' בעילות הרבה מותרת. ובז"הז בועל בעילת מצוה ופורש ואפי' באבר חי:
+
+
+
+### Seif 7
+
+###### Yachin on Mishnah Niddah 10:7:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:7:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:7:1)
+
+
+**ובין השמשות לא הפרישה**
+ לא בדקה א"ע להפריש בטהרה. וטבלה ליל ח':
+
+
+
+### Seif 8
+
+###### Yachin on Mishnah Niddah 10:8:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:8:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:8:1)
+
+
+**הרי היא בחזקת טהרה**
+ בימים שבין טבילה לראייה:
+
+
+
+### Seif 9
+
+###### Yachin on Mishnah Niddah 10:9:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:9:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:9:1)
+
+
+**ומטמאה מעת לעת**
+ ארישא קאי דעכ"פ מטמאה מע"לע למפרע:
+
+
+
+### Seif 10
+
+###### Yachin on Mishnah Niddah 10:10:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:10:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:10:1)
+
+
+**ומפקידה**
+ או:
+
+
+
+### Seif 11
+
+###### Yachin on Mishnah Niddah 10:11:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:11:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:11:1)
+
+
+**ובין השמשות**
+ של ליל ח':
+
+
+
+### Seif 12
+
+###### Yachin on Mishnah Niddah 10:12:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:12:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:12:1)
+
+
+**לא הפרישה ולאחר זמן בדקה ומצאה טמאה הרי זו בחזקת טהרה**
+ ודוקא בב' לנדתה, אבל בדקה בא' לנדתה ולא הפרישה ב"הש לא מטהרי רבנן. דמדהוחזק מעין פתוח. בדיקה זו לאו מלתא היא. דודאי תראה עוד באותו יום:
+
+
+
+### Seif 13
+
+###### Yachin on Mishnah Niddah 10:13:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:13:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:13:1)
+
+
+**הזב והזבה**
+ שצריכים ז"נ:
+
+
+
+### Seif 14
+
+###### Yachin on Mishnah Niddah 10:14:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:14:1)
+
+
+**שבדקו עצמן**
+ אחר שהפסיקו בטהרה אתמול:
+
+
+
+### Seif 15
+
+###### Yachin on Mishnah Niddah 10:15:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:15:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:15:1)
+
+
+**ביום ראשון**
+ מז"נ:
+
+
+
+### Seif 16
+
+###### Yachin on Mishnah Niddah 10:16:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:16:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:16:1)
+
+
+**רבי יהושע אומר אין להם אלא יום א' ויום ז' בלבד**
+ ומונה עוד ה' נקיים, וקי"ל כר"א [י"ד קצ"ז ס"ד]:
+
+
+
+### Seif 17
+
+###### Yachin on Mishnah Niddah 10:17:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:17:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:17:1)
+
+
+**מטמאין במשא**
+ בש"ס מקשה אטו כל מת מי לא מטמא במשא. אלא מאי במשא במסמא. ונ"ל דלא הוה מצי לתרץ דמיירי בהיה הטומאה למטה וטהרה למעלה. דבכה"ג רק זב מטמא כפתיחת סי' כ"א. ליתא. דסתם משא היינו בנשא הטהור לטומאה. ובכה"ג זב ומת שוין. גם לא מצי לתרץ דמיירי בהיה התחתון כלי הראוי למשכב ומושב. דבכה"ג ג"כ אין המת מטמא אותו. כשלא נגע בו ולא האהיל עליו כר"ב פ"ה דזבי' מ"ג. ג"כ ליתא. דמדלא נקט משכב ומושב. ונקט משא משמע שהי' תחתיו אדם. שראוי לקבל טומאת משא. וע"ז מקשי הש"ס. הרי בכה"ג מת וזב שוין. ומשני מאי משא אבן מסמא. ור"ל דמיירי שתחב אדם טהור אצבעו תחת האבן שמת מונח עליו. נטמא. משא"כ מת אחר לא נטמא בכה"ג. אבל ודאי מדדינו כזב חי. מטמא גם משכב ומושב. אבל תמוהין דברי רש"י שם. שכ' דמיירי שהי' האבן ע"ג כלים והמת ע"ג האבן ואין זה משא הואיל ואין ראוי האבן להטלטל עמו. וכן העתיק כאן הר"ב בלשונו. ומשמע דבהי' ראוי האבן להטלטל נטמא גם ממת. וזה תמוה. דהרי אין כלי נטמא כשנשא למת כמ"ש רש"י גופי' (שבת דפ"ג ע"ב) וכ"כ ג"כ הר"ב גופי' כלים פ"א מ"ב. ותו אי בהי' התחתון כלי מיירי. א"צ לאוקמא שהי' אבן מסמא ביניהן. דגם בהופסק בדבר אחר אין המת מטמא אותו. וצ"ע. אמנם גזרו בהנך ד' שמתו דלטמאו כאילו הן חיים. גזירה שמא יטהרו גם מתעלף הדומה למת וכ"ה ברש"י שם בד"ה גזירה. אבל אין לומר שמא יטעו ויסברו שמת. ליתא דהרי גם בפקוח נפש אין בודק רק עד חוטמו (כיומא פ"ה ע"א) ומכאן תשובה לקושית הרופא מהו' הירץ שלעזינגער זצ"ל בספר שאלת חכם בענין הלנת מתי'. כך נ"ל:
+
+
+
+### Seif 18
+
+###### Yachin on Mishnah Niddah 10:18:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:18:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:18:1)
+
+
+**עד שימוק הבשר**
+ דאז לא אתו תו לאחלופי עם זב מתעלף:
+
+
+
+### Seif 19
+
+###### Yachin on Mishnah Niddah 10:19:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:19:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:19:1)
+
+
+**עכו"ם שמת טהור מלטמא במשא**
+ ר"ל מסמא. אף דמחיים מטמא באבן מסמא כזב. מד"ס הוא:
+
+
+
+### Seif 20
+
+###### Yachin on Mishnah Niddah 10:20:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:20:1)
+
+
+**ב"ש אומרים כל הנשים מתות נדות**
+ ר"ל דינן כאילו מתו כשהיו נדות. לטמא בגדים שפשטו סמוך למיתתן. דכשיטבלו רק אמתות נדות יתביישו נדות חיות:
+
+
+
+### Seif 21
+
+###### Yachin on Mishnah Niddah 10:21:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:21:1)
+
+
+**האשה שמתה ויצא ממנה רביעית דם**
+ לאחר מיתה:
+
+
+
+### Seif 22
+
+###### Yachin on Mishnah Niddah 10:22:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:22:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:22:1)
+
+
+**מטמאה משום כתם**
+ ר"ל במשהו כנדה, וא"צ רביעית כמת. דכבר טמא הי' במקור בחייה. משום דם נדה, דמקור מקומו טמא:
+
+
+
+### Seif 23
+
+###### Yachin on Mishnah Niddah 10:23:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:23:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:23:1)
+
+
+**ומטמאה באוהל**
+ אם הי' רביעית. מדנעקר ממקור לאחר מיתה:
+
+
+
+### Seif 24
+
+###### Yachin on Mishnah Niddah 10:24:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:24:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:24:1)
+
+
+**שהיא מטמאה משום כתם**
+ מדנעקר מחיים:
+
+
+
+### Seif 25
+
+###### Yachin on Mishnah Niddah 10:25:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:25:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:25:1)
+
+
+**בראשונה היו אומרים היושבת על דם טוהר**
+ דהיינו משטבלה אחר ז' לזכר וי"ד לנקבה. דהו"ל טבו"י ארוך ל"ג יום לזכר וס"ו לנקבה. דדינה כשני לטומאה:
+
+
+
+### Seif 26
+
+###### Yachin on Mishnah Niddah 10:26:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:26:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:26:1)
+
+
+**היתה מערה מים לפסח**
+ ר"ל לרחוץ הפסח. דמדאינה נוגעת רק בכלי. שני א"מט כלי. ובמים לא תגע. דחולין שעל טהרת קודש כקודש דמי. ואף דיש משקה טופח ע"ג כלי. שנעשה בנגיעתה ראשון. אינו חוזר ומטמא לכלי. דדוקא שאר משקה ראשון מטמא כלי מגזירת משקה זב וזבה שהוא אב. משא"כ משקה שנפסל מטבו"י א"מט כלי. רב"א:
+
+
+
+### Seif 27
+
+###### Yachin on Mishnah Niddah 10:27:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:27:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:27:1)
+
+
+**חזרו לומר הרי היא כמגע טמא מת לקדשים**
+ ר"ל החמירו בחדא שיהיה דינה כנוגע בטמא מת דהו"ל ראשון. והקילו בחדא דרק לקדשים מטמאה. אבל לחולין שעל טהרת קודש לאו כקודש דמו. והיינו דמקשה בש"ס רישא לסיפא. דכיון דבסיפא החמירו איך הקילו בהא. כך נ"ל ודלא כרב"א שמחק גי' הספרים. והק' בתוי"ט אמאי דנקט מתני' ט"מ. ולא נקט כמגע נדה. ונ"ל מדמגע נדה אב הטומאה אפי' באוכלין, קודם שפי' מטומאה כזבי' פ"ה מ"ב. להכי לא פסיקא לי'. משא"כ מגע ט"מ לעולם ולד כלשם מ"י:
+
+
+
+### Seif 28
+
+###### Yachin on Mishnah Niddah 10:28:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:28:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:28:1)
+
+
+**בש"א אף כטמא מת**
+ שהוא א"הט ומטמאה לכלי שמערת בו לפסח:
+
+
+
+### Seif 29
+
+###### Yachin on Mishnah Niddah 10:29:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:29:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:29:1)
+
+
+**ומודים שהיא אוכלת במעשר**
+ ככל טבו"י טבל ועלה אוכל במעשר:
+
+
+
+### Seif 30
+
+###### Yachin on Mishnah Niddah 10:30:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:30:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:30:1)
+
+
+**וקוצה לה חלה**
+ ואינה קורא שם עד שהניחתה לכלי. דטבו"י א"מט חולין הטבולים לחלה:
+
+
+
+### Seif 31
+
+###### Yachin on Mishnah Niddah 10:31:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:31:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:31:1)
+
+
+**ומקפת**
+ ר"ל מקרבת הכלי שהחלה בה להעיסה לתרום מהמוקף:
+
+
+
+### Seif 32
+
+###### Yachin on Mishnah Niddah 10:32:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:32:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:32:1)
+
+
+**שהוא טהור**
+ דמשקין של טבו"י טהורים:
+
+
+
+### Seif 33
+
+###### Yachin on Mishnah Niddah 10:33:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:33:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:33:1)
+
+
+**בש"א צריכה טבילה באחרונה**
+ בליל שמנים. ככל יולדת שטבילתן בלילה. ולמחר יהי' לה הע"ש לאכול בתרומה ליל פ"א ולכנס למקדש. וטעם טבילה זו מדהסיחה דעתה בין טבילה ראשונה להע"ש שלאחר ימי טוהר:
+
+
+
+### Seif 34
+
+###### Yachin on Mishnah Niddah 10:34:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:34:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:34:1)
+
+
+**ובה"א אינה צריכה טבילה באחרונה**
+ מיהו מודו. דצריכה טבילה למגע קודש. ככל מחוסר כפורים. דקודם הבאת קרבנותיו אסור ליגע בקודש עד שיטבול ואח"כ עכ"פ אסור לאכל עד שיטבול:
+
+
+
+### Seif 35
+
+###### Yachin on Mishnah Niddah 10:35:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:35:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:35:1)
+
+
+**ושמשה**
+ שראתה ביום י"א של ימי זיבה. והוא סוף ימי זיבה. והרי אף ע"ג דראיות שבימים שאח"כ שהן ימי נדות. א"מצ לראייה זו שתהי' זבה גדולה ע"י צרופן. עכ"פ ע"י ראייה זו אסורה לבעלה עד שתשמור מחר בטהרה. והיא לא שמרה וטבלה היום ושמשה:
+
+
+
+### Seif 36
+
+###### Yachin on Mishnah Niddah 10:36:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:36:1)
+
+
+**בש"א מטמאין משכב ומושב**
+ אפי' הבועל. דהו"ל כבועל שומרת יום. דס"ל גם יום י"א בעי שימור. מיהו משכב בועל קיל ממשכב נבעלת. כפתיחה סי' כ"ז:
+
+
+
+### Seif 37
+
+###### Yachin on Mishnah Niddah 10:37:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:37:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:37:1)
+
+
+**וחייבין בקרבן**
+ דהו"ל כבועל זבה:
+
+
+
+### Seif 38
+
+###### Yachin on Mishnah Niddah 10:38:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:38:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:38:1)
+
+
+**בה"א פטורין מן הקרבן**
+ דס"ל יום י"א לא בעי שימור. מיהו מד"ס טמאים משום גזירה תוך י"א. אבל קרבן לא. דהו"ל חולין בעזרה:
+
+
+
+### Seif 39
+
+###### Yachin on Mishnah Niddah 10:39:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:39:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:39:1)
+
+
+**טבלה ביום שלאחריו ושמשה את ביתה**
+ דמדהו"ל שימור קצת שרי. ותוך י"א אסור בכה"ג שמא תראה ותסתור. משא"כ הכא אינו מצטרף נדה לזיבה:
+
+
+
+### Seif 40
+
+###### Yachin on Mishnah Niddah 10:40:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:40:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:40:1)
+
+
+**בש"א מטמאין משכב ומושב**
+ מד"ס:
+
+
+
+### Seif 41
+
+###### Yachin on Mishnah Niddah 10:41:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:41:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:41:1)
+
+
+**ובה"א הרי זה גרגרן**
+ להוט לחטוא. ויבוא לבעול גם תוך י"א. ועכ"פ טהורים:
+
+
+
+### Seif 42
+
+###### Yachin on Mishnah Niddah 10:42:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:42:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:42:1)
+
+
+**ומודים ברואה בתוך י"א יום**
+ ואפי' ביום י' דא"א לבוא לידי זיבה גדולה על ידה:
+
+
+
+### Seif 43
+
+###### Yachin on Mishnah Niddah 10:43:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:43:1)
+
+
+**הרי זו תרבות רעה**
+ שמא תראה אח"כ ותסתור:
+
+
+
+### Seif 44
+
+###### Yachin on Mishnah Niddah 10:44:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:44:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:44:1)
+
+
+**ומגען**
+ לטהרות:
+
+
+
+### Seif 45
+
+###### Yachin on Mishnah Niddah 10:45:1
+
+[https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:45:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Niddah/r/10:45:1)
+
+
+**ובעילתן**
+ לקרבן:
 
 
 

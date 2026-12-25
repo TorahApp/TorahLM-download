@@ -136,7 +136,7 @@ For they are entangled with thorns, drunken as with their drink; they are devour
 [https://torahapp.org/share/book/Nahum/r/1:11](https://torahapp.org/share/book/Nahum/r/1:11)
 
 
-מִמֵּ֣ךְ יָצָ֔א חֹשֵׁ֥ב עַל־יְהֹוָ֖ה רָעָ֑ה יֹעֵ֖ץ בְּלִיָּֽעַל׃{ס}
+מִמֵּ֣ךְ יָצָ֔א חֹשֵׁ֥ב עַל־יְהֹוָ֖ה רָעָ֑ה יֹעֵ֖ץ בְּלִיָּֽעַל׃ {ס}
 
 
 There is one come out of thee, that contrives evil against the Lord, a wicked counsellor.
@@ -147,7 +147,7 @@ There is one come out of thee, that contrives evil against the Lord, a wicked co
 [https://torahapp.org/share/book/Nahum/r/1:12](https://torahapp.org/share/book/Nahum/r/1:12)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אִם־שְׁלֵמִים֙ וְכֵ֣ן רַבִּ֔ים וְכֵ֥ן נָג֖וֹזּוּ וְעָבָ֑ר וְעִ֨נִּתִ֔ךְ לֹ֥א אֲעַנֵּ֖ךְ עֽוֹד׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אִם־שְׁלֵמִים֙ וְכֵ֣ן רַבִּ֔ים וְכֵ֥ן נָג֖וֹזּוּ וְעָבָ֑ר וְעִ֨נִּתִ֔ךְ לֹ֥א אֲעַנֵּ֖ךְ עֽוֹד׃
 
 
 Thus says the Lord; Though they are at peace, and likewise many, even so they shall be cut down, and it shall pass away. Though I have afflicted thee, I will afflict thee no more.
@@ -169,7 +169,7 @@ For now will I break his yoke from off thee, and will burst thy bonds asunder.
 [https://torahapp.org/share/book/Nahum/r/1:14](https://torahapp.org/share/book/Nahum/r/1:14)
 
 
-וְצִוָּ֤ה עָלֶ֙יךָ֙ יְהֹוָ֔ה לֹא־יִזָּרַ֥ע מִשִּׁמְךָ֖ ע֑וֹד מִבֵּ֨ית אֱלֹהֶ֜יךָ אַכְרִ֨ית פֶּ֧סֶל וּמַסֵּכָ֛ה אָשִׂ֥ים קִבְרֶ֖ךָ כִּ֥י קַלּֽוֹתָ׃{פ}
+וְצִוָּ֤ה עָלֶ֙יךָ֙ יְהֹוָ֔ה לֹא־יִזָּרַ֥ע מִשִּׁמְךָ֖ ע֑וֹד מִבֵּ֨ית אֱלֹהֶ֜יךָ אַכְרִ֨ית פֶּ֧סֶל וּמַסֵּכָ֛ה אָשִׂ֥ים קִבְרֶ֖ךָ כִּ֥י קַלּֽוֹתָ׃ {פ}
 
 
 And the Lord has given a commandment concerning thee, that no more of thy name be sown: out of the house of thy gods will I cut off the carved idol and the molten image: I will make thy grave; for thou art vile.
@@ -326,7 +326,7 @@ The lion did tear in pieces enough for his whelps, and strangled for his lioness
 [https://torahapp.org/share/book/Nahum/r/2:14](https://torahapp.org/share/book/Nahum/r/2:14)
 
 
-הִנְנִ֣י אֵלַ֗יִךְ נְאֻם֙ יְהֹוָ֣ה צְבָא֔וֹת וְהִבְעַרְתִּ֤י בֶעָשָׁן֙ רִכְבָּ֔הּ וּכְפִירַ֖יִךְ תֹּ֣אכַל חָ֑רֶב וְהִכְרַתִּ֤י מֵאֶ֙רֶץ֙ טַרְפֵּ֔ךְ וְלֹא־יִשָּׁמַ֥ע ע֖וֹד ק֥וֹל מַלְאָכֵֽכֵה׃{פ}
+הִנְנִ֣י אֵלַ֗יִךְ נְאֻם֙ יְהֹוָ֣ה צְבָא֔וֹת וְהִבְעַרְתִּ֤י בֶעָשָׁן֙ רִכְבָּ֔הּ וּכְפִירַ֖יִךְ תֹּ֣אכַל חָ֑רֶב וְהִכְרַתִּ֤י מֵאֶ֙רֶץ֙ טַרְפֵּ֔ךְ וְלֹא־יִשָּׁמַ֥ע ע֖וֹד ק֥וֹל מַלְאָכֵֽכֵה׃ {פ}
 
 
 Behold, I am against thee, says the Lord of hosts, and I will burn her chariots in the smoke, and the sword shall devour thy young lions: and I will cut off thy prey from the earth, and the voice of thy messengers shall no more be heard.
@@ -538,7 +538,7 @@ Thy shepherds slumber, O king of Ashshur: thy nobles are at rest: thy people are
 [https://torahapp.org/share/book/Nahum/r/3:19](https://torahapp.org/share/book/Nahum/r/3:19)
 
 
-אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַכָּתֶ֑ךָ כֹּ֣ל**׀** שֹׁמְעֵ֣י שִׁמְעֲךָ֗ תָּ֤קְעוּ כַף֙ עָלֶ֔יךָ כִּ֗י עַל־מִ֛י לֹא־עָבְרָ֥ה רָעָתְךָ֖ תָּמִֽיד׃
+אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַכָּתֶ֑ךָ כֹּ֣ל **׀** שֹׁמְעֵ֣י שִׁמְעֲךָ֗ תָּ֤קְעוּ כַף֙ עָלֶ֔יךָ כִּ֗י עַל־מִ֛י לֹא־עָבְרָ֥ה רָעָתְךָ֖ תָּמִֽיד׃
 
 
 There is no healing for thy breach; thy wound is grievous: all that hear the report of thee clap the hands over thee: for upon whom has not thy wickedness passed continually?

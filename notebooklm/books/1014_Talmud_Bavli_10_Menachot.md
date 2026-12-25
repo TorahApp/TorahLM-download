@@ -1835,7 +1835,7 @@ The Gemara continues: **And if the Merciful One had written** only: **“Whateve
 **מַתְנִי׳** אֶחָד מִנְחַת חוֹטֵא וְאֶחָד כׇּל הַמְּנָחוֹת, שֶׁקְּמָצָן זָר, אוֹנֵן, טְבוּל יוֹם, מְחוּסַּר בְּגָדִים, מְחוּסַּר כִּיפּוּרִים, שֶׁלֹּא רָחַץ יָדָיו וְרַגְלָיו, עָרֵל, טָמֵא, יוֹשֵׁב, עוֹמֵד עַל גַּבֵּי כֵלִים, עַל גַּבֵּי בְהֵמָה, עַל גַּבֵּי רַגְלֵי חֲבֵירוֹ – פָּסוּל.
 
 
-**MISHNA:** **Both the meal offering of a sinner and all** other **meal offerings** with regard to **which** the one who **removed their handful** was **a non-priest,** or a priest who was **an acute mourner,** i.e., whose relative died and was not yet buried, or a priest who was ritually impure **who immersed that day** and was waiting for nightfall for the purification process to be completed, or a priest **lacking** the requisite priestly **vestments,** or a priest **who had not yet** brought **an atonement** offering to complete the purification process, or a priest **who did not wash his hands and feet** from the water in the Basin prior to performing the Temple service, or **an uncircumcised** priest, or **a ritually impure** priest, or a priest who removed the handful while **sitting,** or while **standing** not on the floor of the Temple but **upon vessels,** or **upon an animal,** or **upon the feet of another** person; in all these cases the meal offerings are **unfit** for sacrifice.
+**MISHNA: Both the meal offering of a sinner and all** other **meal offerings** with regard to **which** the one who **removed their handful** was **a non-priest,** or a priest who was **an acute mourner,** i.e., whose relative died and was not yet buried, or a priest who was ritually impure **who immersed that day** and was waiting for nightfall for the purification process to be completed, or a priest **lacking** the requisite priestly **vestments,** or a priest **who had not yet** brought **an atonement** offering to complete the purification process, or a priest **who did not wash his hands and feet** from the water in the Basin prior to performing the Temple service, or **an uncircumcised** priest, or **a ritually impure** priest, or a priest who removed the handful while **sitting,** or while **standing** not on the floor of the Temple but **upon vessels,** or **upon an animal,** or **upon the feet of another** person; in all these cases the meal offerings are **unfit** for sacrifice.
 
 
 ###### Menachot 6a:20
@@ -3856,7 +3856,7 @@ Similarly, if the priest took a handful **from the sides,** by passing the back 
 **מַתְנִי׳** כֵּיצַד הוּא עוֹשֶׂה? פּוֹשֵׁט אֶת אֶצְבְּעוֹתָיו עַל פַּס יָדוֹ. רִיבָּה שַׁמְנָהּ, חִסֵּר שַׁמְנָהּ, חִיסֵּר לְבוֹנָתָהּ – פְּסוּלָה.
 
 
-**MISHNA:** **How does** the priest **perform** the removal of a handful? **He extends his fingers onto the palm of his hand.** If **one increased its oil, decreased its oil,** or **decreased its frankincense,** beyond the appropriate measures, the meal offering is **unfit.**
+**MISHNA: How does** the priest **perform** the removal of a handful? **He extends his fingers onto the palm of his hand.** If **one increased its oil, decreased its oil,** or **decreased its frankincense,** beyond the appropriate measures, the meal offering is **unfit.**
 
 
 ###### Menachot 11a:19
@@ -3867,7 +3867,7 @@ Similarly, if the priest took a handful **from the sides,** by passing the back 
 **גְּמָ׳** הֵיכִי דָמֵי רִיבָּה שַׁמְנָהּ? אָמַר רַבִּי אֱלִיעֶזֶר: כְּגוֹן שֶׁהִפְרִישׁ לָהּ שְׁנֵי לוּגִּין. וְלוֹקְמַהּ כְּגוֹן דְּעָרֵיב בָּהּ שֶׁמֶן דְּחוּלִּין וָשֶׁמֶן דַּחֲבֶירְתַּהּ!
 
 
-**GEMARA:** **What are the circumstances** of a case where the meal offering is disqualified due to the fact that one **increased its oil? Rabbi Eliezer says:** The circumstances are a case **where he separated two *log*** of oil **for** the meal offering instead of one *log*, and mixed them into a tenth of an ephah of flour. The Gemara raises a difficulty: **And let** Rabbi Eliezer **interpret** the mishna as referring to a case **where he mixed non-sacred oil or the oil of another** meal offering **into** the meal offering.
+**GEMARA: What are the circumstances** of a case where the meal offering is disqualified due to the fact that one **increased its oil? Rabbi Eliezer says:** The circumstances are a case **where he separated two *log*** of oil **for** the meal offering instead of one *log*, and mixed them into a tenth of an ephah of flour. The Gemara raises a difficulty: **And let** Rabbi Eliezer **interpret** the mishna as referring to a case **where he mixed non-sacred oil or the oil of another** meal offering **into** the meal offering.
 
 
 ###### Menachot 11a:20
@@ -4159,7 +4159,7 @@ If one performed one of these rites with the intent **to partake of an olive-bul
 **גְּמָ׳** אִיבַּעְיָא לְהוּ, לְדִבְרֵי הָאוֹמֵר: שִׁירַיִם שֶׁחָסְרוּ בֵּין קְמִיצָה לְהַקְטָרָה מַקְטִיר קוֹמֶץ עֲלֵיהֶן, וְקַיְימָא לַן דְּאוֹתָן שִׁירַיִם אֲסוּרִים בַּאֲכִילָה, מַהוּ דְּתִיהַנֵּי לְהוּ הַקְטָרָה לְמִיקְבְּעִינְהוּ בְּפִיגּוּל?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **According to the statement of the one who says** that if the **remainder** of a meal offering became **lacking between the removal of the handful and the burning** of the handful on the altar the priest nevertheless **burns the handful on** account of such a meal offering, **and** as **we maintain that** despite the fact that the handful is burned on account of it **that remainder is prohibited for consumption, what is** the *halakha* with regard to *piggul*? **Should** the **burning** of the handful **be effective in establishing** such a remainder **as *piggul*** when the handful was burned with the intent to partake of the remainder the next day?
+**GEMARA: A dilemma was raised before** the Sages: **According to the statement of the one who says** that if the **remainder** of a meal offering became **lacking between the removal of the handful and the burning** of the handful on the altar the priest nevertheless **burns the handful on** account of such a meal offering, **and** as **we maintain that** despite the fact that the handful is burned on account of it **that remainder is prohibited for consumption, what is** the *halakha* with regard to *piggul*? **Should** the **burning** of the handful **be effective in establishing** such a remainder **as *piggul*** when the handful was burned with the intent to partake of the remainder the next day?
 
 
 ###### Menachot 12a:9
@@ -4726,7 +4726,7 @@ The Gemara explains: **Now** consider, **both of them,** i.e., the collection of
 **גְּמָ׳** אָמַר רַב הוּנָא: אוֹמֵר הָיָה רַבִּי יוֹסֵי, פִּיגֵּל בַּיָּרֵךְ שֶׁל יָמִין – לֹא נִתְפַּגֵּל הַיָּרֵךְ שֶׁל שְׂמֹאל. מַאי טַעְמָא? אִיבָּעֵית אֵימָא סְבָרָא, וְאִיבָּעֵית אֵימָא קְרָא.
 
 
-**GEMARA:** **Rav Huna says: Rabbi Yosei would say,** in accordance with his opinion that intent of *piggul* with regard to one loaf or one arrangement does not render the second loaf or arrangement *piggul*, that if one **had intent of *piggul* with regard to the right thigh,** i.e., he slaughtered an offering with the intent to partake of the right thigh the next day, then **the left thigh has not become *piggul*** and one is not liable to receive *karet* for its consumption. **What is the reason** for this? **If you wish, propose a logical argument, and if you wish, cite a verse.**
+**GEMARA: Rav Huna says: Rabbi Yosei would say,** in accordance with his opinion that intent of *piggul* with regard to one loaf or one arrangement does not render the second loaf or arrangement *piggul*, that if one **had intent of *piggul* with regard to the right thigh,** i.e., he slaughtered an offering with the intent to partake of the right thigh the next day, then **the left thigh has not become *piggul*** and one is not liable to receive *karet* for its consumption. **What is the reason** for this? **If you wish, propose a logical argument, and if you wish, cite a verse.**
 
 
 ###### Menachot 13b:17
@@ -5161,7 +5161,7 @@ The Gemara explains this proof: **Why do I** need the mishna **to teach** this l
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר: מַחְלוֹקֶת לִפְנֵי זְרִיקָה, אֲבָל לְאַחַר זְרִיקָה – דִּבְרֵי הַכֹּל הַטָּמֵא בְּטוּמְאָתוֹ וְהַטָּהוֹר יֵאָכֵל.
 
 
-**GEMARA:** **Rabbi Elazar says:** The **dispute** between Rabbi Yehuda and the Rabbis applies only to a case where one loaf became ritually impure **before** the **sprinkling** of the blood of the lambs, as this is the act that renders the loaves permitted for consumption. Accordingly, they disagree whether the sprinkling is effective in permitting the remaining pure loaf for consumption. **But** in a case where one loaf was rendered impure **after the sprinkling,** meaning that both loaves were initially permitted for consumption, **everyone agrees** that **the impure one** remains **in its** state of **impurity and the pure one shall be eaten.**
+**GEMARA: Rabbi Elazar says:** The **dispute** between Rabbi Yehuda and the Rabbis applies only to a case where one loaf became ritually impure **before** the **sprinkling** of the blood of the lambs, as this is the act that renders the loaves permitted for consumption. Accordingly, they disagree whether the sprinkling is effective in permitting the remaining pure loaf for consumption. **But** in a case where one loaf was rendered impure **after the sprinkling,** meaning that both loaves were initially permitted for consumption, **everyone agrees** that **the impure one** remains **in its** state of **impurity and the pure one shall be eaten.**
 
 
 ###### Menachot 14b:22
@@ -5252,7 +5252,7 @@ The Gemara explains the difficulty: **And if it is so,** i.e., that the dispute 
 **מַתְנִי׳** הַתּוֹדָה מְפַגֶּלֶת אֶת הַלֶּחֶם, וְהַלֶּחֶם אֵינוֹ מְפַגֵּל אֶת הַתּוֹדָה. כֵּיצַד? שָׁחַט אֶת הַתּוֹדָה לֶאֱכוֹל מִמֶּנָּה לְמָחָר – הִיא וְהַלֶּחֶם מְפוּגָּלִין, לֶאֱכוֹל מִן הַלֶּחֶם לְמָחָר – הַלֶּחֶם מְפוּגָּל וְהַתּוֹדָה אֵינָהּ מְפוּגֶּלֶת.
 
 
-**MISHNA:** **The thanks offering renders the** accompanying **loaves *piggul* but the loaves do not render the thanks offering *piggul*. How so?** If **one slaughtered the thanks offering,** which may be consumed only during the day it is slaughtered and the night thereafter, with the intent **to partake of it the next day,** the offering **and the** accompanying **loaves are rendered *piggul*.** If he slaughtered it with the intent **to partake of the loaves the next day, the loaves are rendered *piggul* and the thanks offering is not *piggul*.**
+**MISHNA: The thanks offering renders the** accompanying **loaves *piggul* but the loaves do not render the thanks offering *piggul*. How so?** If **one slaughtered the thanks offering,** which may be consumed only during the day it is slaughtered and the night thereafter, with the intent **to partake of it the next day,** the offering **and the** accompanying **loaves are rendered *piggul*.** If he slaughtered it with the intent **to partake of the loaves the next day, the loaves are rendered *piggul* and the thanks offering is not *piggul*.**
 
 
 ###### Menachot 15a:8
@@ -5475,7 +5475,7 @@ Rav **said to** Rabbi Elazar: **You learned** in a mishna (16a): If **one slaugh
 **מַתְנִי׳** הַזֶּבַח מְפַגֵּל אֶת הַנְּסָכִים, מִשֶּׁקָּדְשׁוּ בִּכְלִי, דִּבְרֵי רַבִּי מֵאִיר. הַנְּסָכִים אֵינָן מְפַגְּלִים אֶת הַזֶּבַח. כֵּיצַד? הַשּׁוֹחֵט אֶת הַזֶּבַח לֶאֱכוֹל מִמֶּנּוּ לְמָחָר – הוּא וּנְסָכָיו מְפוּגָּלִין, לְהַקְרִיב נְסָכָיו לְמָחָר – הַנְּסָכִים מְפוּגָּלִין, הַזֶּבַח אֵינוֹ מְפוּגָּל.
 
 
-**MISHNA:** **The** animal **offering renders the** accompanying **libations** and meal offerings ***piggul* from** the moment **that they were consecrated in the vessel,** but not before; this is **the statement of Rabbi Meir. The libations do not render the** animal **offering *piggul*. How so?** In the case of **one who slaughters the offering** with the intent **to partake of it the next day,** the offering **and its libations are rendered *piggul*.** But if one slaughters the offering with the intent **to sacrifice its libations the next day, the libations are rendered *piggul*,** while **the offering is not *piggul*.**
+**MISHNA: The** animal **offering renders the** accompanying **libations** and meal offerings ***piggul* from** the moment **that they were consecrated in the vessel,** but not before; this is **the statement of Rabbi Meir. The libations do not render the** animal **offering *piggul*. How so?** In the case of **one who slaughters the offering** with the intent **to partake of it the next day,** the offering **and its libations are rendered *piggul*.** But if one slaughters the offering with the intent **to sacrifice its libations the next day, the libations are rendered *piggul*,** while **the offering is not *piggul*.**
 
 
 ###### Menachot 15b:12
@@ -5486,7 +5486,7 @@ Rav **said to** Rabbi Elazar: **You learned** in a mishna (16a): If **one slaugh
 **גְּמָ׳** תָּנוּ רַבָּנַן: נִסְכֵי בְּהֵמָה חַיָּיבִין עֲלֵיהֶן מִשּׁוּם פִּיגּוּל, מִפְּנֵי שֶׁדַּם הַזֶּבַח מַתִּירָן לִקְרַב, דִּבְרֵי רַבִּי מֵאִיר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to the **libations of an animal** offering, **one is liable for** eating **them due to** violation of the prohibition of ***piggul*, as the blood of the offering permits them to be offered** on the altar, and any item that becomes permitted for consumption or for sacrifice through a permitting factor can be rendered *piggul*, and one who partakes of such an item after its permitting factors were sacrificed is liable to receive *karet*. This is **the statement of Rabbi Meir.**
+**GEMARA: The Sages taught** in a *baraita*: With regard to the **libations of an animal** offering, **one is liable for** eating **them due to** violation of the prohibition of ***piggul*, as the blood of the offering permits them to be offered** on the altar, and any item that becomes permitted for consumption or for sacrifice through a permitting factor can be rendered *piggul*, and one who partakes of such an item after its permitting factors were sacrificed is liable to receive *karet*. This is **the statement of Rabbi Meir.**
 
 
 ###### Menachot 15b:13
@@ -5588,7 +5588,7 @@ If **one slaughtered one of the lambs** with the intent **to partake of it the n
 **גְּמָ׳** אָמַר רַב: מַחְלוֹקֶת שֶׁנָּתַן אֶת הַקּוֹמֶץ בִּשְׁתִיקָה, וְאֶת הַלְּבוֹנָה בְּמַחְשָׁבָה.
 
 
-**GEMARA:** **Rav says:** The **dispute** between Rabbi Meir and the Rabbis with regard to a case where one has intent of *piggul* by either the handful or the frankincense applies only, for instance, **when he placed the handful** upon the altar **in silence,** i.e., without specific intent, **and** thereafter placed **the frankincense with intent** to partake of the remainder the next day. In such a case, it is evident that his intent relates only to the frankincense.
+**GEMARA: Rav says:** The **dispute** between Rabbi Meir and the Rabbis with regard to a case where one has intent of *piggul* by either the handful or the frankincense applies only, for instance, **when he placed the handful** upon the altar **in silence,** i.e., without specific intent, **and** thereafter placed **the frankincense with intent** to partake of the remainder the next day. In such a case, it is evident that his intent relates only to the frankincense.
 
 
 ###### Menachot 16a:6
@@ -6251,7 +6251,7 @@ In the case of one who removes a handful from the meal offering with the intent 
 **גְּמָ׳** אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? אָמַר קְרָא ״וְאִם הֵאָכֹל יֵאָכֵל מִבְּשַׂר זֶבַח שְׁלָמָיו״ – בִּשְׁתֵּי אֲכִילוֹת הַכָּתוּב מְדַבֵּר, אֶחָד אֲכִילַת אָדָם וְאֶחָד אֲכִילַת מִזְבֵּחַ, לוֹמַר לָךְ: כְּשֵׁם שֶׁמְּחַשְּׁבִין בַּאֲכִילַת אָדָם, כָּךְ מְחַשְּׁבִין בַּאֲכִילַת מִזְבֵּחַ.
 
 
-**GEMARA:** **Rabbi Asi says** that **Rabbi Yoḥanan says: What is the reason** for the ruling **of Rabbi Eliezer** that the intention to consume, beyond its designated time, an item that is not usually consumed renders the meal offering unfit? **The verse states** with regard to consuming an offering after its designated time: **“And if any of the flesh of the sacrifice of his peace offerings is at all consumed [*he’akhol ye’akhel*]”** (Leviticus 7:18), repeating for emphasis the term for consumption. He derives from the repeated term that **the verse is speaking of two** types of **consumption: One** is **the consumption** of the offering **by a person,** e.g., by the priests or the owner of the offering, **and** the other **one is the consumption** of the sacrificial portions **by** their being burned on the **altar.** This serves **to tell you** that **just as** one’s improper **intention with regard to the consumption of a person** renders the offering unfit, **so too,** one’s improper **intention with regard to the consumption of** the **altar** renders the offering unfit.
+**GEMARA: Rabbi Asi says** that **Rabbi Yoḥanan says: What is the reason** for the ruling **of Rabbi Eliezer** that the intention to consume, beyond its designated time, an item that is not usually consumed renders the meal offering unfit? **The verse states** with regard to consuming an offering after its designated time: **“And if any of the flesh of the sacrifice of his peace offerings is at all consumed [*he’akhol ye’akhel*]”** (Leviticus 7:18), repeating for emphasis the term for consumption. He derives from the repeated term that **the verse is speaking of two** types of **consumption: One** is **the consumption** of the offering **by a person,** e.g., by the priests or the owner of the offering, **and** the other **one is the consumption** of the sacrificial portions **by** their being burned on the **altar.** This serves **to tell you** that **just as** one’s improper **intention with regard to the consumption of a person** renders the offering unfit, **so too,** one’s improper **intention with regard to the consumption of** the **altar** renders the offering unfit.
 
 
 ###### Menachot 17a:19
@@ -7920,7 +7920,7 @@ Tangentially, the Gemara asks: **What** is the meaning of the term ***morigim***
 **גְּמָ׳** תְּנַן הָתָם: דָּם שֶׁנִּתְעָרֵב בְּמַיִם, אִם יֵשׁ בּוֹ מַרְאִית דָּם – כָּשֵׁר. נִתְעָרֵב בְּיַיִן – רוֹאִין אוֹתוֹ כְּאִילּוּ הוּא מַיִם. נִתְעָרֵב בְּדַם בְּהֵמָה אוֹ בְּדַם חַיָּה – רוֹאִין אוֹתוֹ כְּאִילּוּ הוּא מַיִם. רַבִּי יְהוּדָה אוֹמֵר: אֵין דָּם מְבַטֵּל דָּם.
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Zevaḥim* 77b): In the case of **blood** of an offering fit for sacrifice **that was mixed with water, if** the mixture **has the appearance of blood,** it is **fit** for presenting on the altar, even though the majority of the mixture is water. If the blood **was mixed with** red **wine, one views** the wine **as though it were water.** If that amount of water would leave the mixture with the appearance of blood, it is fit for presentation. Likewise, if the blood **was mixed with the blood of** a non-sacred **domesticated animal or the blood of** a non-sacred **undomesticated animal, one considers** the blood **as though it were water. Rabbi Yehuda says: Blood does not nullify blood.** Therefore, the priest presents the blood of the mixture on the altar regardless of the ratio of sacred to non-sacred blood.
+**GEMARA: We learned** in a mishna **there** (*Zevaḥim* 77b): In the case of **blood** of an offering fit for sacrifice **that was mixed with water, if** the mixture **has the appearance of blood,** it is **fit** for presenting on the altar, even though the majority of the mixture is water. If the blood **was mixed with** red **wine, one views** the wine **as though it were water.** If that amount of water would leave the mixture with the appearance of blood, it is fit for presentation. Likewise, if the blood **was mixed with the blood of** a non-sacred **domesticated animal or the blood of** a non-sacred **undomesticated animal, one considers** the blood **as though it were water. Rabbi Yehuda says: Blood does not nullify blood.** Therefore, the priest presents the blood of the mixture on the altar regardless of the ratio of sacred to non-sacred blood.
 
 
 ###### Menachot 22a:9
@@ -8190,7 +8190,7 @@ If, after it was removed, **its handful was intermingled with its remainder or w
 **גְּמָ׳** אָמַר רַב חִסְדָּא: נְבֵילָה בְּטֵילָה בִּשְׁחוּטָה, שֶׁאִי אֶפְשָׁר לִשְׁחוּטָה שֶׁתֵּעָשֶׂה נְבֵילָה.
 
 
-**GEMARA:** **Rav Ḥisda says:** The meat of an unslaughtered **animal carcass** is **nullified in** a larger quantity of meat of **a slaughtered** animal. Although meat from a carcass generally imparts impurity, if one touches the mixture of the two meats he does not become ritually impure, as the carcass meat is considered a different type of substance from the slaughtered animal and is therefore nullified. This is not considered a mixture that comprises a substance in contact with the same type of substance, **because** meat from **a slaughtered** animal **cannot attain the status of a carcass,** and it is therefore viewed as a different type of substance.
+**GEMARA: Rav Ḥisda says:** The meat of an unslaughtered **animal carcass** is **nullified in** a larger quantity of meat of **a slaughtered** animal. Although meat from a carcass generally imparts impurity, if one touches the mixture of the two meats he does not become ritually impure, as the carcass meat is considered a different type of substance from the slaughtered animal and is therefore nullified. This is not considered a mixture that comprises a substance in contact with the same type of substance, **because** meat from **a slaughtered** animal **cannot attain the status of a carcass,** and it is therefore viewed as a different type of substance.
 
 
 ###### Menachot 23a:16
@@ -8884,7 +8884,7 @@ If one **removed the handful from** the **first** half-tenth, then **both** the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְנָשָׂא אַהֲרֹן אֶת עֲוֹן הַקֳּדָשִׁים״ – וְכִי אֵיזֶה עָוֹן הוּא נוֹשֵׂא? אִם תֹּאמַר עֲוֹן פִּיגּוּל – הֲרֵי כְּבָר נֶאֱמַר ״לֹא יֵחָשֵׁב״! אִם תֹּאמַר עֲוֹן נוֹתָר – הֲרֵי כְּבָר נֶאֱמַר ״לֹא יֵרָצֶה״!
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: It is written with regard to the frontplate: “And it shall be upon Aaron’s forehead, **and Aaron shall bear the sin committed with the sacred items,** which the children of Israel shall hallow, even all their sacred gifts; and it shall be always upon his forehead, that they may be accepted before the Lord” (Exodus 28:38). The Sages expounded: **But which sin does he bear? If you say** he atones for **the sin of *piggul*,** it **is already stated: “It shall not be credited** to him” (Leviticus 7:18). **If you say** he atones for **the sin of *notar*,** it **is already stated** in the same verse: **“It shall not be accepted.”**
+**GEMARA: The Sages taught** in a *baraita*: It is written with regard to the frontplate: “And it shall be upon Aaron’s forehead, **and Aaron shall bear the sin committed with the sacred items,** which the children of Israel shall hallow, even all their sacred gifts; and it shall be always upon his forehead, that they may be accepted before the Lord” (Exodus 28:38). The Sages expounded: **But which sin does he bear? If you say** he atones for **the sin of *piggul*,** it **is already stated: “It shall not be credited** to him” (Leviticus 7:18). **If you say** he atones for **the sin of *notar*,** it **is already stated** in the same verse: **“It shall not be accepted.”**
 
 
 ###### Menachot 25a:3
@@ -9385,7 +9385,7 @@ The Gemara notes: **And** it **was necessary to write “fat”** in that verse,
 **גְּמָ׳** אָמַר רַבִּי יְהוּדָה בְּרֵיהּ דְּרַבִּי חִיָּיא: מַאי טַעְמָא דְּרַבִּי שִׁמְעוֹן? אָמַר קְרָא ״קֹדֶשׁ קָדָשִׁים הִיא כַּחַטָּאת וְכָאָשָׁם״. בָּא לְעוֹבְדָהּ בַּיָּד כְּחַטָּאת – עוֹבְדָהּ בְּיָמִין, כְּחַטָּאת. בִּכְלִי – עוֹבְדָהּ בִּשְׂמֹאל, כְּאָשָׁם.
 
 
-**GEMARA:** **Rabbi Yehuda, son of Rabbi Ḥiyya, says: What is the reasoning of Rabbi Shimon? The verse states** with regard to a meal offering: **“It is most holy, as the sin offering, and as the guilt offering”** (Leviticus 6:10). Rabbi Shimon derives from here that the handful of the meal offering may be placed on the altar in the manner of the blood of either a sin offering or a guilt offering. If a priest **comes to perform the** sacrificial **rites of** a meal offering **with** his **hand, as** one performs the sprinkling of the blood of **a sin offering,** which is performed with the priest’s right index finger, **he must perform its rites with** his **right** hand, **like the sin offering.** If he performs the sacrificial rites **with a vessel,** as one performs the sprinkling of the blood of a guilt offering, whose blood is sprinkled from a vessel on the altar and whose sprinkling may be performed with the priest’s left hand, **he may perform its rites with** his **left** hand, **like the guilt offering.**
+**GEMARA: Rabbi Yehuda, son of Rabbi Ḥiyya, says: What is the reasoning of Rabbi Shimon? The verse states** with regard to a meal offering: **“It is most holy, as the sin offering, and as the guilt offering”** (Leviticus 6:10). Rabbi Shimon derives from here that the handful of the meal offering may be placed on the altar in the manner of the blood of either a sin offering or a guilt offering. If a priest **comes to perform the** sacrificial **rites of** a meal offering **with** his **hand, as** one performs the sprinkling of the blood of **a sin offering,** which is performed with the priest’s right index finger, **he must perform its rites with** his **right** hand, **like the sin offering.** If he performs the sacrificial rites **with a vessel,** as one performs the sprinkling of the blood of a guilt offering, whose blood is sprinkled from a vessel on the altar and whose sprinkling may be performed with the priest’s left hand, **he may perform its rites with** his **left** hand, **like the guilt offering.**
 
 
 ###### Menachot 26a:15
@@ -9754,7 +9754,7 @@ With regard to **the fine flour and the oil,** failure to bring **each prevents 
 **גְּמָ׳** מַאי טַעְמָא? אָמַר קְרָא ״מְלֹא קֻמְצוֹ״ תְּרֵי זִימְנֵי.
 
 
-**GEMARA:** **What is the reason** that the failure to sacrifice the minority of the handful disqualifies the entire offering? This is derived from the fact that **the verse states “his handful” twice,** once with regard to the voluntary meal offering (Leviticus 2:2) and once with regard to the meal offering of a sinner (Leviticus 5:12), and any *halakha* repeated in the verses is deemed indispensable.
+**GEMARA: What is the reason** that the failure to sacrifice the minority of the handful disqualifies the entire offering? This is derived from the fact that **the verse states “his handful” twice,** once with regard to the voluntary meal offering (Leviticus 2:2) and once with regard to the meal offering of a sinner (Leviticus 5:12), and any *halakha* repeated in the verses is deemed indispensable.
 
 
 ###### Menachot 27a:6
@@ -10343,7 +10343,7 @@ With regard to the **four passages that are in the phylacteries,** which are the
 **גְּמָ׳** מַאי טַעְמָא? הֲוָיָה כְּתִיב בְּהוּ.
 
 
-**GEMARA:** **What is the reason** that the absence of any of the seven branches of the Candelabrum prevents fulfillment of the mitzva with the others? The Gemara answers: **It is written concerning them** a term of **being:** “Their knobs and their branches shall be of one piece with it” (Exodus 25:36), and a term of being indicates an indispensable requirement.
+**GEMARA: What is the reason** that the absence of any of the seven branches of the Candelabrum prevents fulfillment of the mitzva with the others? The Gemara answers: **It is written concerning them** a term of **being:** “Their knobs and their branches shall be of one piece with it” (Exodus 25:36), and a term of being indicates an indispensable requirement.
 
 
 ###### Menachot 28a:9
@@ -15686,7 +15686,7 @@ Later on, the students **said to him:** Do **you** still **say** that? Rav Ḥis
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וּמִנְחָתָם וְנִסְכֵּיהֶם״ – הָבֵא מִנְחָה, וְאַחַר כָּךְ הָבֵא נְסָכִים. רַבִּי אוֹמֵר: ״זֶבַח וּנְסָכִים״ – הָבֵא זֶבַח, וְאַחַר כָּךְ הָבֵא נְסָכִים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse concerning the additional offerings sacrificed on *Sukkot* and the Eighth Day of Assembly states: **“And their meal offering and their libations** for the bulls, for the rams and for the lambs” (Numbers 29:18). This indicates that after the animal is sacrificed, one must **bring** the **meal offering and then bring** the **libations. Rabbi** Yehuda HaNasi **says** that since the verse states: “To bring an offering made by fire to the Lord, a burnt offering, and a meal offering, **an animal offering, and libations,** each on its own day” (Leviticus 23:37), one must **bring** the **animal offering and then bring** the **libations,** and only then bring the meal offering.
+**GEMARA: The Sages taught** in a *baraita*: The verse concerning the additional offerings sacrificed on *Sukkot* and the Eighth Day of Assembly states: **“And their meal offering and their libations** for the bulls, for the rams and for the lambs” (Numbers 29:18). This indicates that after the animal is sacrificed, one must **bring** the **meal offering and then bring** the **libations. Rabbi** Yehuda HaNasi **says** that since the verse states: “To bring an offering made by fire to the Lord, a burnt offering, and a meal offering, **an animal offering, and libations,** each on its own day” (Leviticus 23:37), one must **bring** the **animal offering and then bring** the **libations,** and only then bring the meal offering.
 
 
 ###### Menachot 44b:4
@@ -18786,7 +18786,7 @@ with regard to the griddle-cake offering of the High Priest, which is **a meal o
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֹּהֵן גָּדוֹל שֶׁמֵּת וְלֹא מִינּוּ כֹּהֵן אַחֵר תַּחְתָּיו, מִנַּיִן שֶׁתְּהֵא מִנְחָתוֹ קְרֵיבָה מִשֶּׁל יוֹרְשִׁין? תַּלְמוּד לוֹמַר: ״וְהַכֹּהֵן הַמָּשִׁיחַ תַּחְתָּיו מִבָּנָיו יַעֲשֶׂה אֹתָהּ״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: In a case where the **High Priest died and they did not appoint another** High **Priest in his stead, from where** is it derived **that his** griddle-cake **meal offering should be sacrificed from** the property **of the heirs** of the High Priest? **The verse states** in reference to the griddle-cake offering: **“And the anointed priest that shall be in his stead from among his sons shall offer it”** (Leviticus 6:15).
+**GEMARA: The Sages taught** in a *baraita*: In a case where the **High Priest died and they did not appoint another** High **Priest in his stead, from where** is it derived **that his** griddle-cake **meal offering should be sacrificed from** the property **of the heirs** of the High Priest? **The verse states** in reference to the griddle-cake offering: **“And the anointed priest that shall be in his stead from among his sons shall offer it”** (Leviticus 6:15).
 
 
 ###### Menachot 51b:4
@@ -19372,7 +19372,7 @@ The Gemara answers: **They are** different ***amora’im*, and** they disagree *
 מַתְנִי׳ **כׇּל הַמְּנָחוֹת** בָּאוֹת מַצָּה, חוּץ מֵחָמֵץ שֶׁבַּתּוֹדָה וּשְׁתֵּי הַלֶּחֶם שֶׁהֵן בָּאוֹת חָמֵץ.
 
 
-**MISHNA:** **All the meal offerings come** to be offered as ***matza*,** with care taken to prevent leavening, **except for** ten loaves of **leavened bread** among the forty loaves **that** accompany **the thanks offering, and** the meal offering of **the two loaves** that are brought on the festival of *Shavuot*, **as they come** to be offered as **leavened bread.**
+**MISHNA: All the meal offerings come** to be offered as ***matza*,** with care taken to prevent leavening, **except for** ten loaves of **leavened bread** among the forty loaves **that** accompany **the thanks offering, and** the meal offering of **the two loaves** that are brought on the festival of *Shavuot*, **as they come** to be offered as **leavened bread.**
 
 
 ###### Menachot 52b:13
@@ -19405,7 +19405,7 @@ The Sages disagree as to the manner in which those meal offerings are leavened. 
 **גְּמָ׳** בְּעָא מִינֵּיהּ רַבִּי פְּרִידָא מֵרַבִּי אַמֵּי: מִנַּיִן לְכׇל הַמְּנָחוֹת שֶׁהֵן בָּאוֹת מַצָּה? מְנָלַן? דִּכְתִיב בַּהּ – כְּתִיב בַּהּ, דְּלָא כְּתִיב בַּהּ – כְּתִיב בַּהּ
 
 
-**GEMARA:** **Rabbi Perida raised a dilemma before Rabbi Ami: From where** is it derived with regard **to all the meal offerings that they come** to be offered as ***matza*?** Rabbi Ami was puzzled by this question, and replied: What do you mean when you say: **From where do we** derive this? Concerning every meal offering **with regard to which it is written** explicitly in the Torah that it comes as *matza*, **it is written with regard to it,** and therefore the dilemma does not arise. And concerning any meal offering where **it is not written** explicitly **with regard to it** that it must be *matza*, nevertheless **it is written with regard to it:**
+**GEMARA: Rabbi Perida raised a dilemma before Rabbi Ami: From where** is it derived with regard **to all the meal offerings that they come** to be offered as ***matza*?** Rabbi Ami was puzzled by this question, and replied: What do you mean when you say: **From where do we** derive this? Concerning every meal offering **with regard to which it is written** explicitly in the Torah that it comes as *matza*, **it is written with regard to it,** and therefore the dilemma does not arise. And concerning any meal offering where **it is not written** explicitly **with regard to it** that it must be *matza*, nevertheless **it is written with regard to it:**
 
 
 
@@ -20245,7 +20245,7 @@ The Gemara challenges: If so, **the first clause** of the *baraita* addresses a 
 **מַתְנִי׳** כׇּל הַמְּנָחוֹת נִילּוֹשׁוֹת בְּפוֹשְׁרִין, וּמְשַׁמְּרָן שֶׁלֹּא יַחְמִיצוּ, וְאִם הֶחְמִיצוּ שְׁיָרֶיהָ – עוֹבֵר בְּלֹא תַעֲשֶׂה, שֶׁנֶּאֱמַר ״כׇּל הַמִּנְחָה אֲשֶׁר תַּקְרִיבוּ לַה׳ לֹא תֵעָשֶׂה חָמֵץ״, וְחַיָּיב עַל לִישָׁתָהּ, וְעַל עֲרִיכָתָהּ, וְעַל אֲפִיָּיתָהּ.
 
 
-**MISHNA:** **All the meal-offerings** that come as *matza* **are** to be **kneaded with lukewarm** water so that the dough will bake well, as only a small amount of oil is added. **And one must watch over them** to ensure **that they do not** become **leaven** while kneading and shaping them, **and if** a meal offering or even only **its remainder becomes leaven, one violates a prohibition, as it is stated: “No meal offering that you shall bring to the Lord shall be made with leaven;** as you shall burn no leaven nor any honey as an offering made by fire to the Lord” (Leviticus 2:11). **And one is liable** to be flogged **for kneading** the meal offering, **and for shaping** it, **and for baking** it, if the meal offering becomes leaven.
+**MISHNA: All the meal-offerings** that come as *matza* **are** to be **kneaded with lukewarm** water so that the dough will bake well, as only a small amount of oil is added. **And one must watch over them** to ensure **that they do not** become **leaven** while kneading and shaping them, **and if** a meal offering or even only **its remainder becomes leaven, one violates a prohibition, as it is stated: “No meal offering that you shall bring to the Lord shall be made with leaven;** as you shall burn no leaven nor any honey as an offering made by fire to the Lord” (Leviticus 2:11). **And one is liable** to be flogged **for kneading** the meal offering, **and for shaping** it, **and for baking** it, if the meal offering becomes leaven.
 
 
 ###### Menachot 55a:11
@@ -21490,7 +21490,7 @@ The Gemara cites a dispute between the Sages with regard to the opinion of Abaye
 **מַתְנִי׳** יֵשׁ טְעוּנוֹת שֶׁמֶן וּלְבוֹנָה, שֶׁמֶן וְלֹא לְבוֹנָה, לְבוֹנָה וְלֹא שֶׁמֶן, לֹא לְבוֹנָה וְלֹא שֶׁמֶן.
 
 
-**MISHNA:** **There are** four types of meal offerings: Those **that require** both **oil and frankincense,** those that require **oil but not frankincense,** those that require **frankincense but not oil,** and those that require **neither frankincense nor oil.**
+**MISHNA: There are** four types of meal offerings: Those **that require** both **oil and frankincense,** those that require **oil but not frankincense,** those that require **frankincense but not oil,** and those that require **neither frankincense nor oil.**
 
 
 ###### Menachot 59a:2
@@ -21545,7 +21545,7 @@ Additional meal offerings that require both oil and frankincense are **the meal 
 **גְּמָ׳** אָמַר רַב פָּפָּא: כֹּל הֵיכָא דִּתְנַן עֶשֶׂר – תְּנַן, לְאַפּוֹקֵי מִדְּרַבִּי שִׁמְעוֹן דְּאָמַר: מֶחֱצָה חַלּוֹת וּמֶחֱצָה רְקִיקִין יָבִיא, קָא מַשְׁמַע לַן דְּלָא.
 
 
-**GEMARA:** **Rav Pappa stated** a principle with regard to all the *mishnayot* in tractate *Menaḥot*: **Anywhere that we learned** in a mishna that one brings a meal offering, **we learned** that one must bring **ten** items of the same type, either loaves or wafers. The Gemara explains: This statement of Rav Pappa serves **to exclude** the opinion **of Rabbi Shimon, who says:** One who takes a vow to bring a meal offering baked in an oven must bring ten items. If he wishes, he may bring ten loaves or ten wafers, and if he wishes **he may bring half** of them as **loaves and** the other **half** as **wafers.** Rav Pappa **teaches us** that the *tanna* of the mishna maintains **that** one may **not** do so; all ten must be of the same type.
+**GEMARA: Rav Pappa stated** a principle with regard to all the *mishnayot* in tractate *Menaḥot*: **Anywhere that we learned** in a mishna that one brings a meal offering, **we learned** that one must bring **ten** items of the same type, either loaves or wafers. The Gemara explains: This statement of Rav Pappa serves **to exclude** the opinion **of Rabbi Shimon, who says:** One who takes a vow to bring a meal offering baked in an oven must bring ten items. If he wishes, he may bring ten loaves or ten wafers, and if he wishes **he may bring half** of them as **loaves and** the other **half** as **wafers.** Rav Pappa **teaches us** that the *tanna* of the mishna maintains **that** one may **not** do so; all ten must be of the same type.
 
 
 ###### Menachot 59a:7
@@ -21856,7 +21856,7 @@ The Gemara answers: Nevertheless, **it stands to reason** that one should includ
 **מַתְנִי׳** וְחַיָּיב עַל הַשֶּׁמֶן בִּפְנֵי עַצְמוֹ, וְחַיָּיב עַל לְבוֹנָה בִּפְנֵי עַצְמָהּ. נָתַן עָלֶיהָ שֶׁמֶן – פְּסָלָהּ, לְבוֹנָה – יִלְקְטֶנָּה.
 
 
-**MISHNA:** **And** if one places oil or frankincense on the meal offering of a sinner or on the meal offering of jealousy brought by a *sota*, he is **liable** to be flogged **for** violating the prohibition against placing **the oil by itself, and** he is **liable** to be flogged **for** violating the prohibition against placing **the frankincense by itself,** as these are two separate prohibitions. If **one placed oil upon** the meal offering **he has disqualified it,** but if one placed **frankincense** upon the meal offering **he should gather** the frankincense and remove **it.** In this manner, the meal offering can be salvaged.
+**MISHNA: And** if one places oil or frankincense on the meal offering of a sinner or on the meal offering of jealousy brought by a *sota*, he is **liable** to be flogged **for** violating the prohibition against placing **the oil by itself, and** he is **liable** to be flogged **for** violating the prohibition against placing **the frankincense by itself,** as these are two separate prohibitions. If **one placed oil upon** the meal offering **he has disqualified it,** but if one placed **frankincense** upon the meal offering **he should gather** the frankincense and remove **it.** In this manner, the meal offering can be salvaged.
 
 
 ###### Menachot 59b:6
@@ -22123,7 +22123,7 @@ Furthermore, one **might** have thought this verse means **one may not** even **
 **מַתְנִי׳** יֵשׁ טְעוּנוֹת הַגָּשָׁה, וְאֵין טְעוּנוֹת תְּנוּפָה. הַגָּשָׁה וּתְנוּפָה. תְּנוּפָה וְלֹא הַגָּשָׁה. לֹא תְּנוּפָה וְלֹא הַגָּשָׁה.
 
 
-**MISHNA:** **There are** four categories of meal offerings: Those that **require bringing near,** a rite that requires the priests to carry the offering in their hands and bring it near the southwest corner of the altar, **but do not require waving;** those that require both **bringing near and waving;** those that require **waving but not bringing near;** and those that require **neither waving nor bringing near.**
+**MISHNA: There are** four categories of meal offerings: Those that **require bringing near,** a rite that requires the priests to carry the offering in their hands and bring it near the southwest corner of the altar, **but do not require waving;** those that require both **bringing near and waving;** those that require **waving but not bringing near;** and those that require **neither waving nor bringing near.**
 
 
 ###### Menachot 60a:7
@@ -22156,7 +22156,7 @@ The mishna elaborates: **And these** are the meal offerings that **require bring
 **גְּמָ׳** אָמַר רַב פָּפָּא: כֹּל הֵיכָא דִּתְנַן עֶשֶׂר – תְּנַן. מַאי קָא מַשְׁמַע לַן?
 
 
-**GEMARA:** **Rav Pappa stated** a principle with regard to all the *mishnayot* in tractate *Menaḥot*: **Anywhere that we learned** in a mishna that one brings a meal offering, **we learned** that one must bring **ten** items of the same type, either loaves or wafers. The Gemara asks: **What is** Rav Pappa **teaching us?**
+**GEMARA: Rav Pappa stated** a principle with regard to all the *mishnayot* in tractate *Menaḥot*: **Anywhere that we learned** in a mishna that one brings a meal offering, **we learned** that one must bring **ten** items of the same type, either loaves or wafers. The Gemara asks: **What is** Rav Pappa **teaching us?**
 
 
 ###### Menachot 60a:10
@@ -22514,7 +22514,7 @@ The *baraita* continues: The verse states: “And the priest shall take off from
 **מַתְנִי׳** אֵלּוּ טְעוּנוֹת תְּנוּפָה וְאֵין טְעוּנוֹת הַגָּשָׁה: לוֹג שֶׁמֶן שֶׁל מְצוֹרָע, וַאֲשָׁמוֹ, וְהַבִּכּוּרִים כְּדִבְרֵי רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב, וְאֵימוּרֵי שַׁלְמֵי יָחִיד, וְחָזֶה וָשׁוֹק שֶׁלָּהֶן.
 
 
-**MISHNA:** **These** are the items that **require waving and do not require bringing near** to the altar: **The *log* of oil** that accompanies the guilt offering **of** a recovered **leper and his guilt offering** itself, as it is written: “And the priest shall take one of the lambs and sacrifice it for a guilt offering, and the *log* of oil, and wave them for a wave offering before the Lord” (Leviticus 14:12); **and the first fruits, in accordance with the statement of Rabbi Eliezer ben Ya’akov; and the sacrificial portions of the peace offerings of an individual and their breast and thigh,** as it is written: “The thigh of heaving and the breast of waving shall they bring with the offerings of the portions consumed by fire, to wave it for a wave offering before the Lord” (Leviticus 10:15).
+**MISHNA: These** are the items that **require waving and do not require bringing near** to the altar: **The *log* of oil** that accompanies the guilt offering **of** a recovered **leper and his guilt offering** itself, as it is written: “And the priest shall take one of the lambs and sacrifice it for a guilt offering, and the *log* of oil, and wave them for a wave offering before the Lord” (Leviticus 14:12); **and the first fruits, in accordance with the statement of Rabbi Eliezer ben Ya’akov; and the sacrificial portions of the peace offerings of an individual and their breast and thigh,** as it is written: “The thigh of heaving and the breast of waving shall they bring with the offerings of the portions consumed by fire, to wave it for a wave offering before the Lord” (Leviticus 10:15).
 
 
 ###### Menachot 61a:6
@@ -23131,7 +23131,7 @@ The Gemara answers: **The Merciful One excluded** the guilt offering of a leper,
 **מַתְנִי׳** הָאוֹמֵר ״הֲרֵי עָלַי בְּמַחֲבַת״ – לֹא יָבִיא בְּמַרְחֶשֶׁת, ״בְּמַרְחֶשֶׁת״ – לֹא יָבִיא בְּמַחֲבַת. מָה בֵּין מַחֲבַת לְמַרְחֶשֶׁת? מַרְחֶשֶׁת יֵשׁ לָהּ כִּיסּוּי, מַחֲבַת אֵין לָהּ כִּיסּוּי, דִּבְרֵי רַבִּי יוֹסֵי הַגְּלִילִי. רַבִּי חֲנִינָא בֶּן גַּמְלִיאֵל אוֹמֵר: מַרְחֶשֶׁת עֲמוּקָּה וּמַעֲשֶׂיהָ רוֹחֲשִׁין (רַכִּין), מַחֲבַת צָפָה וּמַעֲשֶׂיהָ קָשִׁין.
 
 
-**MISHNA:** **One who** takes a vow to bring a meal offering to the Temple and **says: It is** incumbent **upon me** to bring a meal offering prepared **in a *maḥavat*, may not bring** one prepared **in a *marḥeshet*.** Similarly, if he says: It is incumbent upon me to bring a meal offering prepared **in a *marḥeshet*, he may not bring** one prepared **in a *maḥavat*.** The mishna clarifies: **What is** the difference **between a *maḥavat* and a *marḥeshet*? A *marḥeshet* has a cover,** whereas **a *maḥavat* does not have a cover;** this is **the statement of Rabbi Yosei HaGelili. Rabbi Ḥanina ben Gamliel says: A *marḥeshet* is deep, and** due to the large amount of oil, **its product** is soft because it **moves about [*roḥashin*]** in the oil. **A *maḥavat*** is flat, as the sides of the pan are **level** with the pan, **and** due to the small amount of oil, **its product is hard.**
+**MISHNA: One who** takes a vow to bring a meal offering to the Temple and **says: It is** incumbent **upon me** to bring a meal offering prepared **in a *maḥavat*, may not bring** one prepared **in a *marḥeshet*.** Similarly, if he says: It is incumbent upon me to bring a meal offering prepared **in a *marḥeshet*, he may not bring** one prepared **in a *maḥavat*.** The mishna clarifies: **What is** the difference **between a *maḥavat* and a *marḥeshet*? A *marḥeshet* has a cover,** whereas **a *maḥavat* does not have a cover;** this is **the statement of Rabbi Yosei HaGelili. Rabbi Ḥanina ben Gamliel says: A *marḥeshet* is deep, and** due to the large amount of oil, **its product** is soft because it **moves about [*roḥashin*]** in the oil. **A *maḥavat*** is flat, as the sides of the pan are **level** with the pan, **and** due to the small amount of oil, **its product is hard.**
 
 
 ###### Menachot 63a:2
@@ -23241,7 +23241,7 @@ If one says: **It** is incumbent **upon me** to bring **a baked meal offering,**
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״מַאֲפֵה תַנּוּר״, וְלֹא מַאֲפֵה כוּפָּח, וְלֹא מַאֲפֵה רְעָפִים, וְלֹא מַאֲפֵה יוֹרוֹת הָעַרְבִיִּים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: When the verse states: “And when you bring a meal offering **baked in an oven”** (Leviticus 2:4), this emphasizes that it must be prepared in an oven, **and not baked** on **a *kupaḥ*, nor baked** on roofing **tiles, nor baked** in the baking **pits** of **the Arabs,** in accordance with the opinion of the first *tanna* in the mishna.
+**GEMARA: The Sages taught** in a *baraita*: When the verse states: “And when you bring a meal offering **baked in an oven”** (Leviticus 2:4), this emphasizes that it must be prepared in an oven, **and not baked** on **a *kupaḥ*, nor baked** on roofing **tiles, nor baked** in the baking **pits** of **the Arabs,** in accordance with the opinion of the first *tanna* in the mishna.
 
 
 ###### Menachot 63a:12
@@ -23406,7 +23406,7 @@ The Gemara further inquires: The *baraita* states that Rabbi Yosei, son of Rabbi
 מַתְנִי׳ **רַבִּי יִשְׁמָעֵאל** אוֹמֵר: עוֹמֶר הָיָה בָּא בַּשַּׁבָּת מִשָּׁלֹשׁ סְאִין, וּבַחוֹל מֵחָמֵשׁ, וַחֲכָמִים אוֹמְרִים: אֶחָד שַׁבָּת וְאֶחָד חוֹל מִשָּׁלֹשׁ הָיָה בָּא.
 
 
-**MISHNA:** **Rabbi Yishmael says:** When the day of the sacrifice of the ***omer*** meal offering **would** occur **on Shabbat,** the labors performed that would otherwise be prohibited were kept to a minimum, and the one-tenth of an ephah of flour that was **brought** as an offering was processed **from three *se’a*** of reaped barley. **And** if it occurred **during the week,** the flour was processed **from five** *se’a* of reaped barley. **And the Rabbis say: Both on Shabbat and** during the **week,** the *omer* offering **would come from three** *se’a* of reaped barley.
+**MISHNA: Rabbi Yishmael says:** When the day of the sacrifice of the ***omer*** meal offering **would** occur **on Shabbat,** the labors performed that would otherwise be prohibited were kept to a minimum, and the one-tenth of an ephah of flour that was **brought** as an offering was processed **from three *se’a*** of reaped barley. **And** if it occurred **during the week,** the flour was processed **from five** *se’a* of reaped barley. **And the Rabbis say: Both on Shabbat and** during the **week,** the *omer* offering **would come from three** *se’a* of reaped barley.
 
 
 ###### Menachot 63b:10
@@ -23731,7 +23731,7 @@ The Gemara answers: It is **obvious** that **we bring** the **three** figs,
 **מַתְנִי׳** מִצְוַת הָעוֹמֶר לְהָבִיא מִן הַקָּרוֹב, לֹא בִּיכֵּר הַקָּרוֹב לִירוּשָׁלַיִם – מְבִיאִין אוֹתוֹ מִכׇּל מָקוֹם. מַעֲשֶׂה שֶׁבָּא הָעוֹמֶר מִגַּגּוֹת צְרִיפִין, וּשְׁתֵּי הַלֶּחֶם מִבִּקְעַת עֵין סוֹכֵר.
 
 
-**MISHNA:** **The mitzva of the *omer* is to bring** the barley reaped for the meal offering **from** fields **proximate** to Jerusalem. If the barley **did not ripen** in **the** fields **proximate to Jerusalem, one brings it from any place** in Eretz Yisrael. There was **an incident where the *omer* came from Gaggot Tzerifin and** the wheat for **the two loaves** on *Shavuot* came **from the valley of Ein Sokher.**
+**MISHNA: The mitzva of the *omer* is to bring** the barley reaped for the meal offering **from** fields **proximate** to Jerusalem. If the barley **did not ripen** in **the** fields **proximate to Jerusalem, one brings it from any place** in Eretz Yisrael. There was **an incident where the *omer* came from Gaggot Tzerifin and** the wheat for **the two loaves** on *Shavuot* came **from the valley of Ein Sokher.**
 
 
 ###### Menachot 64b:3
@@ -23888,7 +23888,7 @@ The Gemara answers: **Rather,** Petaḥya was unique **as** he not only knew all
 **מַתְנִי׳** כֵּיצַד הֵן עוֹשִׂין שְׁלוּחֵי בֵּית דִּין יוֹצְאִין מֵעֶרֶב יוֹם טוֹב, וְעוֹשִׂין אוֹתָן כְּרִיכוֹת בִּמְחוּבָּר לְקַרְקַע, כְּדֵי שֶׁיְּהֵא נוֹחַ לִקְצוֹר. כׇּל הָעֲיָירוֹת הַסְּמוּכוֹת לְשָׁם מִתְכַּנְּסוֹת לְשָׁם, כְּדֵי שֶׁיְּהֵא נִקְצָר בְּעֵסֶק גָּדוֹל.
 
 
-**MISHNA:** **How would they perform** the rite of the harvest of the *omer*? **Emissaries of the court** would **emerge on the eve of the festival** of Passover **and fashion** the stalks of barley into **sheaves while** the stalks were still **attached to the ground, so that it would be convenient to reap** them. The residents of **all the towns adjacent to** the site of the harvest **would assemble there, so that it would be harvested with great fanfare.**
+**MISHNA: How would they perform** the rite of the harvest of the *omer*? **Emissaries of the court** would **emerge on the eve of the festival** of Passover **and fashion** the stalks of barley into **sheaves while** the stalks were still **attached to the ground, so that it would be convenient to reap** them. The residents of **all the towns adjacent to** the site of the harvest **would assemble there, so that it would be harvested with great fanfare.**
 
 
 ###### Menachot 65a:5
@@ -23932,7 +23932,7 @@ The emissary asks **three times with regard to each and every matter, and** the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: אִלֵּין יוֹמַיָּא דְּלָא לְהִתְעַנָּאָה בְּהוֹן, וּמִקְצָתְהוֹן דְּלָא לְמִסְפַּד בְּהוֹן. מֵרֵישׁ יַרְחָא דְּנִיסָן עַד תְּמָנְיָא בֵּיהּ – אִיתּוֹקַם תְּמִידָא דְּלָא לְמִסְפַּד, וּמִתְּמָנְיָא בֵּיהּ וְעַד סוֹף מוֹעֲדָא – אִיתּוֹתַב חַגָּא דְשָׁבוּעַיָּא דְּלָא לְמִסְפַּד.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **These are the days on which fasting is prohibited, and on some of them eulogizing is prohibited** as well: **From the New Moon of Nisan until the eighth of** the month, the proper sacrifice of **the daily offering was established,** and therefore it was decreed **not to eulogize** on these dates. **And** furthermore, **from the eighth of** Nisan **until the end of the festival** of Passover, the correct date for the **festival of *Shavuot* was restored,** and it was similarly decreed **not to eulogize** during this period.
+**GEMARA: The Sages taught** in a *baraita*: **These are the days on which fasting is prohibited, and on some of them eulogizing is prohibited** as well: **From the New Moon of Nisan until the eighth of** the month, the proper sacrifice of **the daily offering was established,** and therefore it was decreed **not to eulogize** on these dates. **And** furthermore, **from the eighth of** Nisan **until the end of the festival** of Passover, the correct date for the **festival of *Shavuot* was restored,** and it was similarly decreed **not to eulogize** during this period.
 
 
 ###### Menachot 65a:9
@@ -24863,7 +24863,7 @@ The Gemara rejects this interpretation: **And this** statement **of Rav Ashi is 
 **מַתְנִי׳** מִשֶּׁקָּרַב הָעוֹמֶר הוּתַּר חָדָשׁ מִיָּד, הָרְחוֹקִים מוּתָּרִין מֵחֲצוֹת הַיּוֹם וּלְהַלָּן. מִשֶּׁחָרַב בֵּית הַמִּקְדָּשׁ, הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי שֶׁיְּהֵא יוֹם הֶנֶף כּוּלּוֹ אָסוּר.
 
 
-**MISHNA:** **From** the moment **that the *omer*** offering **was sacrificed,** the produce of the **new** crop **was permitted immediately.** For those **distant** from Jerusalem, the new crop **is permitted from midday and beyond. From** the time **that the Temple was destroyed, Rabban Yoḥanan ben Zakkai instituted that the day of waving** the *omer*, the sixteenth of Nisan, **is entirely prohibited,** i.e., one may partake of the new crop only the next day.
+**MISHNA: From** the moment **that the *omer*** offering **was sacrificed,** the produce of the **new** crop **was permitted immediately.** For those **distant** from Jerusalem, the new crop **is permitted from midday and beyond. From** the time **that the Temple was destroyed, Rabban Yoḥanan ben Zakkai instituted that the day of waving** the *omer*, the sixteenth of Nisan, **is entirely prohibited,** i.e., one may partake of the new crop only the next day.
 
 
 ###### Menachot 68a:12
@@ -25711,7 +25711,7 @@ Is he teaching **that** planting in a non-perforated flowerpot **is** considered
 **מַתְנִי׳** הַחִיטִּין, וְהַשְּׂעוֹרִין, וְהַכּוּסְּמִין, וְהַשִּׁיבּוֹלֶת שׁוּעָל, וְהַשִּׁיפוֹן – הֲרֵי אֵלּוּ חַיָּיבִין בַּחַלָּה, וּמִצְטָרְפִין זֶה עִם זֶה, וַאֲסוּרִים בֶּחָדָשׁ מִלִּפְנֵי הַפֶּסַח, וּמִלִּקְצוֹר מִלִּפְנֵי הָעוֹמֶר. אִם הִשְׁרִישׁוּ קוֹדֶם לָעוֹמֶר – הָעוֹמֶר מַתִּירָן, וְאִם לָאו – אֲסוּרִין עַד שֶׁיָּבֹא הָעוֹמֶר הַבָּא.
 
 
-**MISHNA:** **Wheat, barley, spelt, oats, and rye; these are obligated in** the separation of ***ḥalla*, and** each **one** of them **joins together with the others** to constitute the measure that obligates one to separate *ḥalla*. **And they are prohibited** due to the prohibition of partaking **of** the **new** crop **prior to the Passover** Festival, **and** likewise it is prohibited **to reap** them **prior to the *omer*** offering. **If** these grains **took root prior to the *omer*** offering, **the *omer* permits their** consumption; **and if not, they are prohibited until the next *omer* is brought** and sacrificed the following year.
+**MISHNA: Wheat, barley, spelt, oats, and rye; these are obligated in** the separation of ***ḥalla*, and** each **one** of them **joins together with the others** to constitute the measure that obligates one to separate *ḥalla*. **And they are prohibited** due to the prohibition of partaking **of** the **new** crop **prior to the Passover** Festival, **and** likewise it is prohibited **to reap** them **prior to the *omer*** offering. **If** these grains **took root prior to the *omer*** offering, **the *omer* permits their** consumption; **and if not, they are prohibited until the next *omer* is brought** and sacrificed the following year.
 
 
 ###### Menachot 70a:17
@@ -26625,7 +26625,7 @@ The *baraita* continues: But if **one slaughtered them not for their** own **sak
 מַתְנִי׳ **וְאֵלּוּ מְנָחוֹת נִקְמָצוֹת**, וּשְׁיָרֵיהֶן לַכֹּהֲנִים: מִנְחַת הַסֹּלֶת, וְהַמַּחֲבַת, וְהַמַּרְחֶשֶׁת, וְהַחַלּוֹת, וְהָרְקִיקִין, מִנְחַת גּוֹיִם, וּמִנְחַת נָשִׁים, וּמִנְחַת הָעוֹמֶר, וּמִנְחַת חוֹטֵא, וּמִנְחַת קְנָאוֹת.
 
 
-**MISHNA:** **And these are the meal offerings** from which **a handful is removed and** the **remainder** of the offering is eaten **by the priests: The meal offering of fine flour; and the** meal offering prepared in a **pan; and the** meal offering prepared in a **deep pan;** and **the** meal offering baked in an oven that is brought entirely of **loaves; and the** meal offering baked in an oven that is brought entirely of **wafers;** the **meal offering of gentiles; and** the **meal offering of women; and the *omer* meal offering,** i.e., the measure of barley brought as a communal offering on the sixteenth of Nisan; **and the meal offering of a sinner; and** the **meal offering of jealousy,** brought by a *sota*.
+**MISHNA: And these are the meal offerings** from which **a handful is removed and** the **remainder** of the offering is eaten **by the priests: The meal offering of fine flour; and the** meal offering prepared in a **pan; and the** meal offering prepared in a **deep pan;** and **the** meal offering baked in an oven that is brought entirely of **loaves; and the** meal offering baked in an oven that is brought entirely of **wafers;** the **meal offering of gentiles; and** the **meal offering of women; and the *omer* meal offering,** i.e., the measure of barley brought as a communal offering on the sixteenth of Nisan; **and the meal offering of a sinner; and** the **meal offering of jealousy,** brought by a *sota*.
 
 
 ###### Menachot 72b:20
@@ -26647,7 +26647,7 @@ The *baraita* continues: But if **one slaughtered them not for their** own **sak
 **גְּמָ׳** אָמַר רַב פָּפָּא: כֹּל הֵיכָא דִּתְנַן – עֶשֶׂר תְּנַן, מַאי קָא מַשְׁמַע לַן?
 
 
-**GEMARA:** **Rav Pappa stated** a principle with regard to all the *mishnayot* in tractate *Menaḥot*: **Anywhere that we learned** in a mishna that one brings a meal offering, **we learned** that one must bring **ten** items of the same type, either loaves or wafers. The Gemara asks: **What is** Rav Pappa **teaching us,** as this is already stated by Rabbi Yehuda in the mishna (76a)?
+**GEMARA: Rav Pappa stated** a principle with regard to all the *mishnayot* in tractate *Menaḥot*: **Anywhere that we learned** in a mishna that one brings a meal offering, **we learned** that one must bring **ten** items of the same type, either loaves or wafers. The Gemara asks: **What is** Rav Pappa **teaching us,** as this is already stated by Rabbi Yehuda in the mishna (76a)?
 
 
 ###### Menachot 72b:22
@@ -27407,7 +27407,7 @@ The Gemara answers: **They require it for that which is taught** in a *baraita*:
 **מַתְנִי׳** מִנְחַת כֹּהֲנִים, וּמִנְחַת כֹּהֵן מָשִׁיחַ, וּמִנְחַת נְסָכִים – לַמִּזְבֵּחַ, וְאֵין בָּהֶן לַכֹּהֲנִים. וּבָזֶה יִפָּה כֹּחַ מִזְבֵּחַ מִכֹּחַ הַכֹּהֲנִים. שְׁתֵּי הַלֶּחֶם וְלֶחֶם הַפָּנִים – נֶאֱכָלִין לַכֹּהֲנִים, וְאֵין בָּהֶם לַמִּזְבֵּחַ. וּבָזֶה יִפָּה כֹּחַ הַכֹּהֲנִים מִכֹּחַ הַמִּזְבֵּחַ.
 
 
-**MISHNA:** **The meal offering of priests, the meal offering of the anointed priest,** i.e., the High Priest, **and the meal offering** brought with **libations** that accompany burnt offerings and peace offerings are burned in their entirety **on the altar, and there is no** part **of them for the priests. And in** the case of those offerings, **the power of the altar is greater than the power of the priests. The two loaves,** i.e., the public offering on Shavuot of two loaves baked from new wheat, **and the shewbread,** i.e., the twelve loaves that were placed on the sacred Table in the Sanctuary each Shabbat, **are eaten by the priests, and there is no part of them** burned **on the altar. And in** the case of those offerings, **the power of the priests is greater than the power of the altar.**
+**MISHNA: The meal offering of priests, the meal offering of the anointed priest,** i.e., the High Priest, **and the meal offering** brought with **libations** that accompany burnt offerings and peace offerings are burned in their entirety **on the altar, and there is no** part **of them for the priests. And in** the case of those offerings, **the power of the altar is greater than the power of the priests. The two loaves,** i.e., the public offering on Shavuot of two loaves baked from new wheat, **and the shewbread,** i.e., the twelve loaves that were placed on the sacred Table in the Sanctuary each Shabbat, **are eaten by the priests, and there is no part of them** burned **on the altar. And in** the case of those offerings, **the power of the priests is greater than the power of the altar.**
 
 
 ###### Menachot 74b:4
@@ -27484,7 +27484,7 @@ The Gemara asks: **And what** is meant when the mishna emphasizes: **And in** th
 **מַתְנִי׳** כׇּל הַמְּנָחוֹת הַנַּעֲשׂוֹת בִּכְלִי, טְעוּנוֹת שְׁלֹשָׁה מַתָּנוֹת שֶׁמֶן: יְצִיקָה, וּבְלִילָה, וּמַתַּן שֶׁמֶן בִּכְלִי קוֹדֵם לַעֲשִׂיָּיתָן.
 
 
-**MISHNA:** **All the meal offerings that are prepared in a vessel,** e.g., the offerings prepared in a pan or deep pan, **require three placements of oil,** listed here in the reverse order of their placement: **Pouring** oil on the cakes after they have been cooked, **and mixing** oil into the flour, **and placement of oil into the vessel prior to preparation** of the meal offerings.
+**MISHNA: All the meal offerings that are prepared in a vessel,** e.g., the offerings prepared in a pan or deep pan, **require three placements of oil,** listed here in the reverse order of their placement: **Pouring** oil on the cakes after they have been cooked, **and mixing** oil into the flour, **and placement of oil into the vessel prior to preparation** of the meal offerings.
 
 
 ###### Menachot 74b:11
@@ -27674,7 +27674,7 @@ As for **the loaves,** he **mixes them** with the oil, **and** as for **the wafe
 **מַתְנִי׳** כׇּל הַמְּנָחוֹת הַנַּעֲשׂוֹת בִּכְלִי טְעוּנוֹת פְּתִיתָה.
 
 
-**MISHNA:** **All the meal offerings that are prepared in a vessel require breaking** into pieces.
+**MISHNA: All the meal offerings that are prepared in a vessel require breaking** into pieces.
 
 
 ###### Menachot 75a:15
@@ -27856,7 +27856,7 @@ The Gemara asks: With regard to the blessing recited on the cooked dish with pie
 **מַתְנִי׳** כׇּל הַמְּנָחוֹת טְעוּנוֹת שְׁלֹשׁ מֵאוֹת שִׁיפָה וַחֲמֵשׁ מֵאוֹת בְּעִיטָה, שִׁיפָה וּבְעִיטָה בַּחִיטִּין. וְרַבִּי יוֹסֵי אוֹמֵר: בַּבָּצֵק. כׇּל הַמְּנָחוֹת בָּאוֹת עֶשֶׂר עֶשֶׂר, חוּץ מִלֶּחֶם הַפָּנִים וַחֲבִיתֵּי כֹּהֵן גָּדוֹל שֶׁהֵם בָּאוֹת שְׁתֵּים עֶשְׂרֵה, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: כּוּלָּם בָּאוֹת שְׁתֵּים עֶשְׂרֵה, חוּץ מֵחַלּוֹת תּוֹדָה וּנְזִירוּת שֶׁהֵן בָּאוֹת עֶשֶׂר עֶשֶׂר.
 
 
-**MISHNA:** **All the meal offerings require rubbing three hundred** times **and striking five hundred** times with one’s fist or palm. **Rubbing and striking** are performed **on the wheat** kernels to remove their husks prior to grinding them into flour. **And Rabbi Yosei says:** They are performed **on the dough** to ensure a smooth product. **All of the meal offerings come** as **ten** loaves or **ten** wafers from each one tenth of an ephah of flour, **except for the shewbread and the griddle-cake** offering **of the High Priest, which come** as **twelve** loaves or wafers; this is **the statement of Rabbi Yehuda. Rabbi Meir says: They all come** as **twelve** loaves **except for** the four types of **loaves** that accompany **the thanks offering and** the two types of loaves that accompany the peace offering of **naziriteship, which come** as **ten each.**
+**MISHNA: All the meal offerings require rubbing three hundred** times **and striking five hundred** times with one’s fist or palm. **Rubbing and striking** are performed **on the wheat** kernels to remove their husks prior to grinding them into flour. **And Rabbi Yosei says:** They are performed **on the dough** to ensure a smooth product. **All of the meal offerings come** as **ten** loaves or **ten** wafers from each one tenth of an ephah of flour, **except for the shewbread and the griddle-cake** offering **of the High Priest, which come** as **twelve** loaves or wafers; this is **the statement of Rabbi Yehuda. Rabbi Meir says: They all come** as **twelve** loaves **except for** the four types of **loaves** that accompany **the thanks offering and** the two types of loaves that accompany the peace offering of **naziriteship, which come** as **ten each.**
 
 
 ###### Menachot 76a:2
@@ -28134,7 +28134,7 @@ The Gemara **raises an objection** to the opinion of Shmuel from a *baraita*: **
 **מַתְנִי׳** הָעוֹמֶר הָיָה בָּא עִשָּׂרוֹן מִשָּׁלֹשׁ סְאִין, שְׁתֵּי הַלֶּחֶם שְׁתֵּי עֶשְׂרוֹנִים מִשָּׁלֹשׁ סְאִין, לֶחֶם הַפָּנִים עֶשְׂרִים וְאַרְבַּע עֶשְׂרוֹנִים מֵעֶשְׂרִים וְאַרְבַּע סְאִין.
 
 
-**MISHNA:** **The *omer* offering,** i.e., the measure of barley brought as a communal offering on the sixteenth of Nisan, **would come** from **a tenth** of an ephah of flour sifted **from three *se’a*** of barley. **The two loaves** would come from **two-tenths** of an ephah of flour sifted **from three *se’a*** of wheat. **The shewbread** would come from **twenty-four tenths** of an ephah of flour sifted **from twenty-four *se’a*** of wheat.
+**MISHNA: The *omer* offering,** i.e., the measure of barley brought as a communal offering on the sixteenth of Nisan, **would come** from **a tenth** of an ephah of flour sifted **from three *se’a*** of barley. **The two loaves** would come from **two-tenths** of an ephah of flour sifted **from three *se’a*** of wheat. **The shewbread** would come from **twenty-four tenths** of an ephah of flour sifted **from twenty-four *se’a*** of wheat.
 
 
 ###### Menachot 76b:5
@@ -28401,7 +28401,7 @@ The Gemara analyzes these statements. When Shmuel said: They may not increase th
 **מַתְנִי׳** מִכּוּלָּם הָיָה נוֹטֵל אֶחָד מֵעֲשָׂרָה תְּרוּמָה, שֶׁנֶּאֱמַר: ״וְהִקְרִיב מִמֶּנּוּ אֶחָד מִכׇּל קׇרְבָּן תְּרוּמָה לַה׳״, ״אֶחָד״ – שֶׁלֹּא יִטּוֹל פָּרוּס, ״מִכׇּל קׇרְבָּן״ – שֶׁיְּהוּ כׇּל הַקָּרְבָּנוֹת שָׁוִין, שֶׁלֹּא יִטּוֹל מִקׇּרְבָּן עַל חֲבֵירוֹ. ״לַכֹּהֵן הַזֹּרֵק אֶת דַּם הַשְּׁלָמִים לוֹ יִהְיֶה״, וְהַשְּׁאָר נֶאֱכָל לַבְּעָלִים.
 
 
-**MISHNA:** **From all** of the four types of loaves accompanying the thanks offering, **one takes one** loaf **from** each set of **ten as *teruma*,** to be given to a priest, **as it is stated: “And he shall present from it one of each offering as a *teruma* unto the Lord;** to the priest that sprinkles the blood of the peace offerings against the altar it shall be given” (Leviticus 7:14). The verse is analyzed: **“One”** indicates **that one should not take a sliced** loaf; **“of each offering”** indicates **that all the offerings should be equal,** i.e., **that one should not take** a loaf **from** one type of **offering for another** type; **“to the priest that sprinkles the blood of the peace offerings against the altar it shall be given,” and the rest** of the loaves are **eaten by the owner.**
+**MISHNA: From all** of the four types of loaves accompanying the thanks offering, **one takes one** loaf **from** each set of **ten as *teruma*,** to be given to a priest, **as it is stated: “And he shall present from it one of each offering as a *teruma* unto the Lord;** to the priest that sprinkles the blood of the peace offerings against the altar it shall be given” (Leviticus 7:14). The verse is analyzed: **“One”** indicates **that one should not take a sliced** loaf; **“of each offering”** indicates **that all the offerings should be equal,** i.e., **that one should not take** a loaf **from** one type of **offering for another** type; **“to the priest that sprinkles the blood of the peace offerings against the altar it shall be given,” and the rest** of the loaves are **eaten by the owner.**
 
 
 ###### Menachot 77b:2
@@ -29469,7 +29469,7 @@ The Gemara responds: In general, Rabbi Shimon holds that the court stipulates co
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַהוּ אוֹמֵר ״תּוֹדָה יַקְרִיב״? ״אִם עַל תּוֹדָה יַקְרִיב״ – מִנַּיִן לְמַפְרִישׁ תּוֹדָתוֹ וְאָבְדָה, וְהִפְרִישׁ אַחֶרֶת תַּחְתֶּיהָ, וְנִמְצֵאת הָרִאשׁוֹנָה, וַהֲרֵי שְׁתֵּיהֶן עוֹמְדוֹת – מִנַּיִן שֶׁאֵיזֶה מֵהֶן שֶׁיִּרְצֶה יַקְרִיב וְלַחְמָהּ עִמָּהּ? תַּלְמוּד לוֹמַר ״הַתּוֹדָה יַקְרִיב״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **What is it** that the verse teaches when it **states: He sacrifices for a thanks offering?** The verse states: **If he sacrifices for a thanks offering. From where** is it derived that **with regard to one** who **separated** an animal as **his thanks offering and it was lost and he separated another in its stead, and the first animal was** then **found, and** now **they both stand** fit to be sacrificed, **from where** is it derived **that he may sacrifice whichever** one **of them he wishes, and its loaves** are brought along **with it? The verse states** that **he shall sacrifice the thanks offering,** i.e., as long as he sacrifices some thanks offering.
+**GEMARA: The Sages taught** in a *baraita*: **What is it** that the verse teaches when it **states: He sacrifices for a thanks offering?** The verse states: **If he sacrifices for a thanks offering. From where** is it derived that **with regard to one** who **separated** an animal as **his thanks offering and it was lost and he separated another in its stead, and the first animal was** then **found, and** now **they both stand** fit to be sacrificed, **from where** is it derived **that he may sacrifice whichever** one **of them he wishes, and its loaves** are brought along **with it? The verse states** that **he shall sacrifice the thanks offering,** i.e., as long as he sacrifices some thanks offering.
 
 
 ###### Menachot 79b:14
@@ -29951,7 +29951,7 @@ Ravina **said to him: The Torah said: “Better is it that you should not vow, t
 **מַתְנִי׳** הָאוֹמֵר ״הֲרֵי עָלַי תּוֹדָה״ – יָבִיא הִיא וְלַחְמָהּ מִן הַחוּלִּין.
 
 
-**MISHNA:** **One who says: It** is incumbent **upon me** to bring **a thanks offering, must bring it and its loaves from non-sacred** money in his possession and not second-tithe money. Since he said: It is incumbent upon me, bringing the offering is an obligation, and one may not fulfill an obligation with second-tithe money.
+**MISHNA: One who says: It** is incumbent **upon me** to bring **a thanks offering, must bring it and its loaves from non-sacred** money in his possession and not second-tithe money. Since he said: It is incumbent upon me, bringing the offering is an obligation, and one may not fulfill an obligation with second-tithe money.
 
 
 
@@ -30265,7 +30265,7 @@ The Gemara responds: **Do you maintain** that this *baraita* **is agreed** upon 
 **מַתְנִי׳** מִנַּיִן לָאוֹמֵר ״הֲרֵי עָלַי תּוֹדָה״, שֶׁלֹּא יָבִיא אֶלָּא מִן הַחוּלִּין? תַּלְמוּד לוֹמַר ״וְזָבַחְתָּ פֶּסַח לַה׳ אֱלֹהֶיךָ צֹאן וּבָקָר״. וַהֲלֹא פֶּסַח אֵין בָּא אֶלָּא מִן הַכְּבָשִׂים וּמִן הָעִזִּים, אִם כֵּן מָה תַּלְמוּד לוֹמַר ״צֹאן וּבָקָר״? לְהַקִּישׁ כׇּל הַבָּא מִן הַצֹּאן וּמִן הַבָּקָר לְפֶסַח: מָה פֶּסַח דָּבָר שֶׁבְּחוֹבָה וְאֵין בָּא אֶלָּא מִן הַחוּלִּין, אַף כׇּל דָּבָר שֶׁבְּחוֹבָה אֵין בָּא אֶלָּא מִן הַחוּלִּין.
 
 
-**MISHNA:** **From where** is it derived with regard to **one who says: It** is incumbent **upon me** to bring **a thanks offering, that he may bring** it **only from non-sacred** money? It is derived from a verse, as **the verse states: “And you shall sacrifice the Paschal offering to the Lord your God, of the flock and the herd”** (Deuteronomy 16:2). The verse is difficult: **Doesn’t the Paschal offering come only from lambs and goats? If so, why does the verse state: “The flock and the herd”?** It is **to juxtapose all** offerings **that come from the flock and from the herd to** the **Paschal offering,** teaching that **just as** the **Paschal offering** is **a matter of obligation and comes only from non-sacred** money, **so too any matter of obligation comes only from non-sacred** money.
+**MISHNA: From where** is it derived with regard to **one who says: It** is incumbent **upon me** to bring **a thanks offering, that he may bring** it **only from non-sacred** money? It is derived from a verse, as **the verse states: “And you shall sacrifice the Paschal offering to the Lord your God, of the flock and the herd”** (Deuteronomy 16:2). The verse is difficult: **Doesn’t the Paschal offering come only from lambs and goats? If so, why does the verse state: “The flock and the herd”?** It is **to juxtapose all** offerings **that come from the flock and from the herd to** the **Paschal offering,** teaching that **just as** the **Paschal offering** is **a matter of obligation and comes only from non-sacred** money, **so too any matter of obligation comes only from non-sacred** money.
 
 
 ###### Menachot 82a:11
@@ -30744,7 +30744,7 @@ The *baraita* continues: **When** the verse **states: “If** he brings **a lamb
 מַתְנִי׳ **כׇּל קׇרְבְּנוֹת הַצִּיבּוּר** וְהַיָּחִיד בָּאִין מִן הָאָרֶץ וּמֵחוּצָה לָאָרֶץ, מִן הֶחָדָשׁ וּמִן הַיָּשָׁן, חוּץ מִן הָעוֹמֶר וּשְׁתֵּי הַלֶּחֶם, שֶׁאֵינָן בָּאִין אֶלָּא מִן הֶחָדָשׁ וּמִן הָאָרֶץ.
 
 
-**MISHNA:** **All communal and individual** meal **offerings** may **come from** produce grown in **Eretz** Yisrael **and from outside Eretz** Yisrael, **from the new** crop, i.e., the current year’s crop, **and from the old** crop from previous years. This is the *halakha* of all meal offerings **except for the *omer*,** i.e., the measure of barley brought as a communal offering on the sixteenth of Nisan, **and the two loaves,** i.e., the communal offering brought on the festival of *Shavuot*, **as they come only from the new** crop **and from Eretz** Yisrael.
+**MISHNA: All communal and individual** meal **offerings** may **come from** produce grown in **Eretz** Yisrael **and from outside Eretz** Yisrael, **from the new** crop, i.e., the current year’s crop, **and from the old** crop from previous years. This is the *halakha* of all meal offerings **except for the *omer*,** i.e., the measure of barley brought as a communal offering on the sixteenth of Nisan, **and the two loaves,** i.e., the communal offering brought on the festival of *Shavuot*, **as they come only from the new** crop **and from Eretz** Yisrael.
 
 
 ###### Menachot 83b:11
@@ -31683,7 +31683,7 @@ The Gemara notes: **This** explanation of Rav Yirmeya bar Abba **is also taught*
 **מַתְנִי׳** שְׁלֹשָׁה זֵיתִים הֵן, וּבָהֶן שְׁלֹשָׁה שְׁלֹשָׁה שְׁמָנִים.
 
 
-**MISHNA:** **There are three** harvests of **olives** each year, **and in each** of **them, three** different grades of **oils** are produced.
+**MISHNA: There are three** harvests of **olives** each year, **and in each** of **them, three** different grades of **oils** are produced.
 
 
 ###### Menachot 86a:8
@@ -31826,7 +31826,7 @@ How is the **third** olive harvest processed? This harvest consists of all the o
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: מְגַרְגְּרוֹ תְּנַן, אוֹ מְגַלְגְּלוֹ תְּנַן?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: What is the correct text of the mishna? Do **we learn** that **one picks** the olives at the top **[*megargero*],** i.e., one selects those that are ripe, **or** do **we learn** that **one allows** all the olives **to ripen [*megalgelo*],** and then picks them all?
+**GEMARA: A dilemma was raised before** the Sages: What is the correct text of the mishna? Do **we learn** that **one picks** the olives at the top **[*megargero*],** i.e., one selects those that are ripe, **or** do **we learn** that **one allows** all the olives **to ripen [*megalgelo*],** and then picks them all?
 
 
 ###### Menachot 86a:21
@@ -32049,7 +32049,7 @@ God instructed Aaron to kindle the Candelabrum: **“Outside the Curtain of the 
 **מַתְנִי׳** מֵאַיִן הָיוּ מְבִיאִין אֶת הַיַּיִן? קְדוֹחַיִם וַעֲטוּלַיִן – אַלְפָּא לַיַּיִן, שְׁנִיָּה לָהֶן – בֵּית רִימָּה וּבֵית לָבָן בָּהָר, וּכְפַר סִיגְנָא בַּבִּקְעָה. כׇּל אֲרָצוֹת הָיוּ כְּשֵׁרוֹת, אֶלָּא מִיכָּן הָיוּ מְבִיאִין.
 
 
-**MISHNA:** **From where would they bring the wine** for libations? **Keduḥim and Attulin** are the **primary** sources **for wine. Secondary to them** is **Beit Rima and Beit Lavan,** located **in the mountain, and** the **village of Signa,** located **in the valley. All the regions were valid** sources for wine; **but** it was **from here,** i.e., the aforementioned locations, that **they would bring** the wine.
+**MISHNA: From where would they bring the wine** for libations? **Keduḥim and Attulin** are the **primary** sources **for wine. Secondary to them** is **Beit Rima and Beit Lavan,** located **in the mountain, and** the **village of Signa,** located **in the valley. All the regions were valid** sources for wine; **but** it was **from here,** i.e., the aforementioned locations, that **they would bring** the wine.
 
 
 ###### Menachot 86b:12
@@ -32313,7 +32313,7 @@ The chapter concludes by quoting an additional prophecy of Isaiah concerning the
 מַתְנִי׳ **שְׁתֵּי מִדּוֹת** שֶׁל יָבֵשׁ הָיוּ בְּמִקְדָּשׁ, עִשָּׂרוֹן וַחֲצִי עִשָּׂרוֹן. רַבִּי מֵאִיר אוֹמֵר: עִשָּׂרוֹן, עִשָּׂרוֹן, וַחֲצִי עִשָּׂרוֹן.
 
 
-**MISHNA:** **Two** sizes of **measuring vessels for dry** substances **were** used **in the Temple** for measuring flour for the meal offerings. One held **a tenth** of an ephah **and** the other held **one-half of a tenth** of an ephah. **Rabbi Meir says:** There were three measuring vessels; one that held **a tenth** of an ephah, another one that also held **a tenth** of an ephah, **and** a third one that held **one**-**half of a tenth** of an ephah.
+**MISHNA: Two** sizes of **measuring vessels for dry** substances **were** used **in the Temple** for measuring flour for the meal offerings. One held **a tenth** of an ephah **and** the other held **one-half of a tenth** of an ephah. **Rabbi Meir says:** There were three measuring vessels; one that held **a tenth** of an ephah, another one that also held **a tenth** of an ephah, **and** a third one that held **one**-**half of a tenth** of an ephah.
 
 
 ###### Menachot 87a:22
@@ -32569,7 +32569,7 @@ Rav Ḥisda **said to him:** When I said that the Table does not consecrate the 
 **מַתְנִי׳** שֶׁבַע מִדּוֹת שֶׁל לַח הָיוּ בְּמִקְדָּשׁ, הִין, וַחֲצִי הִין, וּשְׁלִישִׁית הַהִין, וּרְבִיעִית הַהִין.
 
 
-**MISHNA:** **There were seven measuring vessels for liquids in the Temple.** There was a vessel of one ***hin*,** i.e., twelve *log*. Three vessels were used to measure the oil and wine for the meal offerings and libations that accompanied the sacrifice of an animal. For a bull there was a vessel of **one**-**half of a *hin*,** i.e., six *log*; **and** for a ram there was one of **one-third of a *hin*,** i.e., four *log*; **and** for a lamb there was one of **one-quarter of a *hin*,** i.e., three *log*.
+**MISHNA: There were seven measuring vessels for liquids in the Temple.** There was a vessel of one ***hin*,** i.e., twelve *log*. Three vessels were used to measure the oil and wine for the meal offerings and libations that accompanied the sacrifice of an animal. For a bull there was a vessel of **one**-**half of a *hin*,** i.e., six *log*; **and** for a ram there was one of **one-third of a *hin*,** i.e., four *log*; **and** for a lamb there was one of **one-quarter of a *hin*,** i.e., three *log*.
 
 
 ###### Menachot 87b:20
@@ -32613,7 +32613,7 @@ In addition, there was a vessel that held one ***log*** to measure the oil for a
 **גְּמָ׳** תָּנוּ רַבָּנַן: שֶׁבַע מִדּוֹת שֶׁל לַח הָיוּ בַּמִּקְדָּשׁ – רְבִיעִית לוֹג, וַחֲצִי לוֹג, וְלוֹג, וּרְבִיעִית הַהִין, וּשְׁלִישִׁית הַהִין, וַחֲצִי הִין, וְהִין, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: הִין, וַחֲצִי הִין, וּשְׁלִישִׁית הַהִין, וּרְבִיעִית הַהִין, וְלוֹג, וַחֲצִי לוֹג, וּרְבִיעִית לוֹג. רַבִּי שִׁמְעוֹן אוֹמֵר: לֹא הָיָה שָׁם הִין, וְכִי מָה הָיָה הִין מְשַׁמֵּשׁ?
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **There were seven measuring vessels for liquids in the Temple.** Listed in ascending order of size, they held: **One-quarter of a *log*; one-half of a *log*;** one ***log*; one-quarter of a *hin*; one-third of a *hin*; one-half of a *hin*; and** one ***hin*.** This is **the statement of Rabbi Yehuda. Rabbi Meir says** that there were these seven vessels but he lists them in descending order: One ***hin*; one-half of a *hin*; one-third of a *hin*; one-quarter of a *hin*;** one ***log*; one-half of a *log*; and one-quarter of a *log*. Rabbi Shimon says: There was no** vessel **there** in the Temple that held one ***hin*, as what** purpose **could** a one**-hin** vessel **serve?** That volume of liquid was never used in an offering.
+**GEMARA: The Sages taught** in a *baraita*: **There were seven measuring vessels for liquids in the Temple.** Listed in ascending order of size, they held: **One-quarter of a *log*; one-half of a *log*;** one ***log*; one-quarter of a *hin*; one-third of a *hin*; one-half of a *hin*; and** one ***hin*.** This is **the statement of Rabbi Yehuda. Rabbi Meir says** that there were these seven vessels but he lists them in descending order: One ***hin*; one-half of a *hin*; one-third of a *hin*; one-quarter of a *hin*;** one ***log*; one-half of a *log*; and one-quarter of a *log*. Rabbi Shimon says: There was no** vessel **there** in the Temple that held one ***hin*, as what** purpose **could** a one**-hin** vessel **serve?** That volume of liquid was never used in an offering.
 
 
 
@@ -32781,7 +32781,7 @@ The mishna teaches: **Rabbi Elazar, son of Rabbi Tzadok, says:** It was not nece
 **מַתְנִי׳** רְבִיעִית מָה הָיְתָה מְשַׁמֶּשֶׁת? רְבִיעִית מַיִם לִמְצוֹרָע, וּרְבִיעִית שֶׁמֶן לְנָזִיר.
 
 
-**MISHNA:** **What** purpose **did** the **quarter-***log* measuring vessel **serve?** It was used to measure **a quarter-***log* **of water for** the purification of **the leper, and a quarter-***log* **of oil for** the wafers and loaves that **the nazirite** brings on the day that his term of naziriteship ends.
+**MISHNA: What** purpose **did** the **quarter-***log* measuring vessel **serve?** It was used to measure **a quarter-***log* **of water for** the purification of **the leper, and a quarter-***log* **of oil for** the wafers and loaves that **the nazirite** brings on the day that his term of naziriteship ends.
 
 
 ###### Menachot 88a:16
@@ -32847,7 +32847,7 @@ In addition, **three and a half** *log* of oil were required **for the Candelabr
 **גְּמָ׳** יְתֵיב רַבִּי וְקָא קַשְׁיָא לֵיהּ: רְבִיעִית לָמָּה נִמְשְׁחָה? אִי מְצוֹרָע –
 
 
-**GEMARA:** **Rabbi** Yehuda HaNasi **was sitting** in study **and posed a difficulty: For what** purpose **was** the **quarter-***log* measuring vessel **anointed** with the anointing oil, thereby consecrating it a service vessel? **If** you suggest it was necessary in order to measure the water used in the purification of **a leper,**
+**GEMARA: Rabbi** Yehuda HaNasi **was sitting** in study **and posed a difficulty: For what** purpose **was** the **quarter-***log* measuring vessel **anointed** with the anointing oil, thereby consecrating it a service vessel? **If** you suggest it was necessary in order to measure the water used in the purification of **a leper,**
 
 
 
@@ -33373,7 +33373,7 @@ The direct object of the term: **“And they shall burn,”** i.e., the pronoun 
 אִי הָכִי, וְאֵין מְעָרְבִין נִסְכֵי כְבָשִׂים בְּנִסְכֵי פָרִים וְאֵילִים, וַאֲפִילּוּ נִתְעָרְבוּ נָמֵי לָא? וְהָא מִדְּקָתָנֵי סֵיפָא: בְּלָלָן אֵלּוּ בִּפְנֵי עַצְמָן וְאֵלּוּ בִּפְנֵי עַצְמָן וְנִתְעָרְבוּ כְּשֵׁרִין, מִכְּלָל דְּרֵישָׁא לְכַתְּחִלָּה קָא אָמַר!
 
 
-The Gemara infers: **If that is so,** then when the mishna states in its first clause: **And one may not mix together the libations of lambs with the libations of bulls or** the libations of **rams,** the intention is that **even** after the fact, if **they were mixed together,** they are **also not** valid. The Gemara challenges: **But from** the fact **that the latter clause teaches:** If **one intermingled** the flour and oil of **these** lamb offerings **by themselves and** the flour and oil of **these** bull or ram offerings **by themselves and** only then **were they mixed together** then they remain **fit** to be sacrificed, which is explicitly referring to the *halakha* after the fact, **it may be inferred that the first clause stated** the *halakha **ab initio*****.**
+The Gemara infers: **If that is so,** then when the mishna states in its first clause: **And one may not mix together the libations of lambs with the libations of bulls or** the libations of **rams,** the intention is that **even** after the fact, if **they were mixed together,** they are **also not** valid. The Gemara challenges: **But from** the fact **that the latter clause teaches:** If **one intermingled** the flour and oil of **these** lamb offerings **by themselves and** the flour and oil of **these** bull or ram offerings **by themselves and** only then **were they mixed together** then they remain **fit** to be sacrificed, which is explicitly referring to the *halakha* after the fact, **it may be inferred that the first clause stated** the *halakha **ab initio***.
 
 
 ###### Menachot 89b:8
@@ -33541,7 +33541,7 @@ The Gemara notes that it **is taught** in a *baraita* **in accordance with** the
 **מַתְנִי׳** כׇּל מִדּוֹת שֶׁבַּמִּקְדָּשׁ הָיוּ נִגְדָּשׁוֹת, חוּץ מִשֶּׁל כֹּהֵן גָּדוֹל, שֶׁהָיָה גּוֹדְשָׁהּ לְתוֹכָהּ.
 
 
-**MISHNA:** **All measuring vessels that were in the Temple were** such that they held the volume that they measured when their contents were **heaped** above the rim, **except for** the measuring vessel used to measure the flour for the griddle-cake offering **of the High Priest, as its heaped** measure, i.e., the quantity of flour held by a tenth of an ephah measuring vessel when heaped, **was contained within its** walls when the flour was leveled with the rim. This was due to the fact that the measuring vessel for the griddle-cake offering was slightly larger than the tenth of an ephah measuring vessel.
+**MISHNA: All measuring vessels that were in the Temple were** such that they held the volume that they measured when their contents were **heaped** above the rim, **except for** the measuring vessel used to measure the flour for the griddle-cake offering **of the High Priest, as its heaped** measure, i.e., the quantity of flour held by a tenth of an ephah measuring vessel when heaped, **was contained within its** walls when the flour was leveled with the rim. This was due to the fact that the measuring vessel for the griddle-cake offering was slightly larger than the tenth of an ephah measuring vessel.
 
 
 ###### Menachot 90a:4
@@ -33775,7 +33775,7 @@ It **is taught** in a *baraita* **in accordance with** the opinion **of Rabbi Yo
 **מַתְנִי׳** כׇּל קׇרְבְּנוֹת הַצִּיבּוּר וְהַיָּחִיד טְעוּנִין נְסָכִים, חוּץ מִן הַבְּכוֹר, וְהַמַּעֲשֵׂר, וְהַפֶּסַח, וְהַחַטָּאת, וְהָאָשָׁם. אֶלָּא שֶׁחַטָּאתוֹ שֶׁל מְצוֹרָע וַאֲשָׁמוֹ טְעוּנִין נְסָכִים.
 
 
-**MISHNA:** **All offerings,** whether **communal or individual, require libations,** i.e., a meal offering and a wine libation, **except for the firstborn** offering, **the** animal **tithe** offering, **the Paschal offering, the sin offering, and the guilt offering,** with which libations are not brought. **But** the exception to this exception is **that** the **sin offering of a leper and his guilt offering** do **require libations.**
+**MISHNA: All offerings,** whether **communal or individual, require libations,** i.e., a meal offering and a wine libation, **except for the firstborn** offering, **the** animal **tithe** offering, **the Paschal offering, the sin offering, and the guilt offering,** with which libations are not brought. **But** the exception to this exception is **that** the **sin offering of a leper and his guilt offering** do **require libations.**
 
 
 ###### Menachot 90b:6
@@ -33786,7 +33786,7 @@ It **is taught** in a *baraita* **in accordance with** the opinion **of Rabbi Yo
 **גְּמָ׳** תָּנוּ רַבָּנַן:
 
 
-**GEMARA:** **The Sages taught** a *baraita* that derives each of the rulings of the mishna from the verses that state the requirement to accompany animal offerings with the sacrifice of libations. The Torah states: “And you will make a fire offering to the Lord, a burnt offering, or a sacrifice, in fulfillment of a vow clearly uttered, or as a gift, or on your Festivals, to make a pleasing aroma to the Lord, of the herd or of the flock. And he who brings his offering to the Lord shall sacrifice a meal offering of a tenth of an ephah of fine flour mixed with a quarter-*hin* of oil; and wine for a libation, a quarter-*hin*, you shall make it with the burnt offering or for the sacrifice, for the one lamb” (Numbers 15:2–5). The Torah then proceeds to detail the quantities of flour, oil, and wine for a ram and a bull.
+**GEMARA: The Sages taught** a *baraita* that derives each of the rulings of the mishna from the verses that state the requirement to accompany animal offerings with the sacrifice of libations. The Torah states: “And you will make a fire offering to the Lord, a burnt offering, or a sacrifice, in fulfillment of a vow clearly uttered, or as a gift, or on your Festivals, to make a pleasing aroma to the Lord, of the herd or of the flock. And he who brings his offering to the Lord shall sacrifice a meal offering of a tenth of an ephah of fine flour mixed with a quarter-*hin* of oil; and wine for a libation, a quarter-*hin*, you shall make it with the burnt offering or for the sacrifice, for the one lamb” (Numbers 15:2–5). The Torah then proceeds to detail the quantities of flour, oil, and wine for a ram and a bull.
 
 
 ###### Menachot 90b:7
@@ -34521,7 +34521,7 @@ The mitzva of placing hands is performed by the owner of the offering. The mishn
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל קׇרְבְּנוֹת הַצִּבּוּר אֵין בָּהֶן סְמִיכָה, חוּץ מִפַּר הַבָּא עַל כׇּל הַמִּצְוֹת וּשְׂעִירֵי עֲבוֹדָה זָרָה, דִּבְרֵי רַבִּי שִׁמְעוֹן. רַבִּי יְהוּדָה אוֹמֵר: שְׂעִירֵי עֲבוֹדָה זָרָה אֵין בָּהֶן סְמִיכָה, וְאֶת מִי אָבִיא תַּחְתֵּיהֶם – שָׂעִיר הַמִּשְׁתַּלֵּחַ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: For **all communal offerings there is no** mitzva of **placing hands, except for the bull that comes** to atone **for** a community-wide violation of **any** one **of the mitzvot, and** the **goats** that come to atone **for** a community-wide violation of the prohibition **of idol worship;** this is **the statement of Rabbi Shimon. Rabbi Yehuda says: There is no** mitzva of **placing hands** with regard to the **goats** that come to atone **for idol worship. But** if this is the *halakha*, **which** offering **shall I bring in their place? The scapegoat.**
+**GEMARA: The Sages taught** in a *baraita*: For **all communal offerings there is no** mitzva of **placing hands, except for the bull that comes** to atone **for** a community-wide violation of **any** one **of the mitzvot, and** the **goats** that come to atone **for** a community-wide violation of the prohibition **of idol worship;** this is **the statement of Rabbi Shimon. Rabbi Yehuda says: There is no** mitzva of **placing hands** with regard to the **goats** that come to atone **for idol worship. But** if this is the *halakha*, **which** offering **shall I bring in their place? The scapegoat.**
 
 
 ###### Menachot 92a:6
@@ -35022,7 +35022,7 @@ The Gemara asks: **And** as for **Rabbi Yehuda, what does he do** with the use o
 **מַתְנִי׳** הַכֹּל סוֹמְכִין, חוּץ מֵחֵרֵשׁ, שׁוֹטֶה, וְקָטָן, וְסוֹמֵא, וְגוֹי, וְהָעֶבֶד, וְהַשָּׁלִיחַ, וְהָאִשָּׁה.
 
 
-**MISHNA:** **Everyone** who brings an animal offering **places hands** upon its head, **except for a deaf-mute, an imbecile, a minor, a blind person, a gentile,** a Canaanite **slave, the agent** of the owner of the offering who brings the offering on the owner’s behalf, **and a woman.**
+**MISHNA: Everyone** who brings an animal offering **places hands** upon its head, **except for a deaf-mute, an imbecile, a minor, a blind person, a gentile,** a Canaanite **slave, the agent** of the owner of the offering who brings the offering on the owner’s behalf, **and a woman.**
 
 
 ###### Menachot 93a:12
@@ -35336,7 +35336,7 @@ and it is practiced both **in** the cases of offerings when they are **alive,** 
 **גְּמָ׳** תָּנוּ רַבָּנַן: קׇרְבָּנוֹ – לְרַבּוֹת כׇּל בַּעֲלֵי קׇרְבָּן לִסְמִיכָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states with regard to placing hands: “And he shall place his hand on the head of his offering” (Leviticus 3:2). The term **“his offering”** serves **to include all** of the **owners of an offering** in the requirement **of placing hands,** i.e., each one must perform it.
+**GEMARA: The Sages taught** in a *baraita*: The verse states with regard to placing hands: “And he shall place his hand on the head of his offering” (Leviticus 3:2). The term **“his offering”** serves **to include all** of the **owners of an offering** in the requirement **of placing hands,** i.e., each one must perform it.
 
 
 ###### Menachot 94a:3
@@ -35432,7 +35432,7 @@ This mishna apparently demonstrates an instance of placing hands performed upon 
 מַתְנִי׳ **שְׁתֵּי הַלֶּחֶם** נִילּוֹשׁוֹת אַחַת אַחַת, וְנֶאֱפוֹת אַחַת אַחַת. לֶחֶם הַפָּנִים נִילּוֹשׁוֹת אַחַת אַחַת, וְנֶאֱפוֹת שְׁתַּיִם שְׁתַּיִם. וּבִדְפוּס הָיָה עוֹשֶׂה אוֹתָן; כְּשֶׁהוּא רוֹדָן, נוֹתְנָן לִדְפוּס כְּדֵי שֶׁלֹּא יִתְקַלְקְלוּ.
 
 
-**MISHNA:** **The two loaves** that are brought on the festival of *Shavuot* from the new wheat are each made from a tenth of an ephah of fine flour. They **are kneaded one** by **one and they are baked one** by **one,** i.e., each loaf is placed separately in the oven. **The** loaves of the **shewbread are kneaded one** by **one and baked two** by **two,** i.e., two loaves are placed in the oven at the same time. **And** the baker **would prepare** the shewbread **in a mold [*defus*]** when he made the dough. **When he removes** the shewbread from the oven **he** again **places** the loaves **in a mold so that their** shape **will not be ruined.**
+**MISHNA: The two loaves** that are brought on the festival of *Shavuot* from the new wheat are each made from a tenth of an ephah of fine flour. They **are kneaded one** by **one and they are baked one** by **one,** i.e., each loaf is placed separately in the oven. **The** loaves of the **shewbread are kneaded one** by **one and baked two** by **two,** i.e., two loaves are placed in the oven at the same time. **And** the baker **would prepare** the shewbread **in a mold [*defus*]** when he made the dough. **When he removes** the shewbread from the oven **he** again **places** the loaves **in a mold so that their** shape **will not be ruined.**
 
 
 ###### Menachot 94a:12
@@ -37423,7 +37423,7 @@ The Gemara qualifies this statement: One **might** have thought this applies **e
 **מַתְנִי׳** שְׁנֵי שׁוּלְחָנוֹת הָיוּ בָּאוּלָם מִבִּפְנִים, עַל פֶּתַח הַבַּיִת, אֶחָד שֶׁל שַׁיִישׁ וְאֶחָד שֶׁל זָהָב. עַל שֶׁל שַׁיִישׁ נוֹתְנִים לֶחֶם הַפָּנִים בִּכְנִיסָתוֹ, וְעַל שֶׁל זָהָב בִּיצִיאָתוֹ.
 
 
-**MISHNA:** **There were two tables in the Entrance Hall, on the inside** of the Entrance Hall, next **to the entrance to the Temple,** i.e., next to the entrance to the Sanctuary. **One** was **of marble and one** was **of gold. On** the table **of marble,** the priests **place the** new **shewbread** that has been baked, **before its entrance** into the Sanctuary, so that the loaves may cool a little from the heat of the oven and not spoil. **And** when the old shewbread is removed from the shewbread Table it is placed **on** the table **of gold upon its exit** from the Sanctuary, where it remains until the frankincense is burned on the altar.
+**MISHNA: There were two tables in the Entrance Hall, on the inside** of the Entrance Hall, next **to the entrance to the Temple,** i.e., next to the entrance to the Sanctuary. **One** was **of marble and one** was **of gold. On** the table **of marble,** the priests **place the** new **shewbread** that has been baked, **before its entrance** into the Sanctuary, so that the loaves may cool a little from the heat of the oven and not spoil. **And** when the old shewbread is removed from the shewbread Table it is placed **on** the table **of gold upon its exit** from the Sanctuary, where it remains until the frankincense is burned on the altar.
 
 
 ###### Menachot 99b:9
@@ -37657,7 +37657,7 @@ If **one arranged the bread and the bowls** of frankincense **after Shabbat and 
 **גְּמָ׳** תְּנַן הָתָם: אָמַר לָהֶם הַמְמוּנֶּה: ״צְאוּ וּרְאוּ אִם הִגִּיעַ זְמַן שְׁחִיטָה״. אִם הִגִּיעַ, הָרוֹאֶה אוֹמֵר: ״בַּרְקַאי״. מַתִּתְיָא בֶּן שְׁמוּאֵל אוֹמֵר: ״הֵאִיר פְּנֵי כׇּל הַמִּזְרָח עַד שֶׁבְּחֶבְרוֹן״, וְהוּא אוֹמֵר: ״הֵן״.
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Yoma* 28a) with regard to the Yom Kippur service in the Temple: **The appointed** priest **said to** the other priests: **Go out** and stand on a high point in the Temple **and see if** it is day and **the time for slaughtering** the daily offering **has arrived,** as one may not slaughter offerings at night. **If** the time **has arrived, the observer says: There is light [*barkai*]. Mattitya ben Shmuel** maintained that one should wait until greater light is observed. Therefore, when he was the appointed priest, he **would say: Is the entire eastern** sky **illuminated,** even **to Hebron? And** the observer **would say: Yes.**
+**GEMARA: We learned** in a mishna **there** (*Yoma* 28a) with regard to the Yom Kippur service in the Temple: **The appointed** priest **said to** the other priests: **Go out** and stand on a high point in the Temple **and see if** it is day and **the time for slaughtering** the daily offering **has arrived,** as one may not slaughter offerings at night. **If** the time **has arrived, the observer says: There is light [*barkai*]. Mattitya ben Shmuel** maintained that one should wait until greater light is observed. Therefore, when he was the appointed priest, he **would say: Is the entire eastern** sky **illuminated,** even **to Hebron? And** the observer **would say: Yes.**
 
 
 ###### Menachot 100a:9
@@ -37814,7 +37814,7 @@ if a rite performed during the night preceding its appointed time is not conside
 **מַתְנִי׳** שְׁתֵּי הַלֶּחֶם נֶאֱכָלוֹת אֵין פָּחוֹת מִשְּׁנַיִם, וְלֹא יוֹתֵר עַל שְׁלֹשָׁה. כֵּיצַד? נֶאֱפוֹת מֵעֶרֶב יוֹם טוֹב – נֶאֱכָלוֹת בְּיוֹם טוֹב לִשְׁנַיִם. חָל יוֹם טוֹב לִהְיוֹת אַחַר הַשַּׁבָּת – נֶאֱכָלוֹת לִשְׁלֹשָׁה.
 
 
-**MISHNA:** **The two loaves** that are brought on *Shavuot* **are eaten** by the priests **no less than two** days **and no more than three** days after they were baked. **How so? They are** generally **baked on the eve of the festival** of *Shavuot* and **they are eaten on the** day of the **Festival,** which is **on the second** day. If **the Festival occurs after Shabbat,** on Sunday, the loaves are baked on Friday, in which case **they are eaten on the third** day.
+**MISHNA: The two loaves** that are brought on *Shavuot* **are eaten** by the priests **no less than two** days **and no more than three** days after they were baked. **How so? They are** generally **baked on the eve of the festival** of *Shavuot* and **they are eaten on the** day of the **Festival,** which is **on the second** day. If **the Festival occurs after Shabbat,** on Sunday, the loaves are baked on Friday, in which case **they are eaten on the third** day.
 
 
 ###### Menachot 100b:4
@@ -37847,7 +37847,7 @@ If the **two festival days of Rosh HaShana** occur on Thursday and Friday, the s
 **גְּמָ׳** אָמַר רָבִינָא: לְדִבְרֵי הָאוֹמֵר נְדָרִים וּנְדָבוֹת אֵין קְרֵיבִין בְּיוֹם טוֹב, לָא תֵּימָא מִדְּאוֹרָיְיתָא מִיחְזָא חֲזוּ, וְרַבָּנַן הוּא דִּגְזַרוּ שֶׁלֹּא יְשַׁהֶא, אֶלָּא מִדְּאוֹרָיְיתָא נָמֵי לָא חֲזוּ.
 
 
-**GEMARA:** **Ravina said: According to the statement of the one who says vow offerings and voluntary offerings may not be sacrificed on a Festival, do not say they are fit** to be sacrificed on a Festival **by Torah law and it is the Sages who decreed** they may not be sacrificed. The Sages might have issued such a decree so **that** one **would not delay** sacrificing his offerings until he ascends to Jerusalem for the Festival. **Rather,** vow offerings and voluntary offerings **are unfit** to be sacrificed on a Festival **also by Torah law.**
+**GEMARA: Ravina said: According to the statement of the one who says vow offerings and voluntary offerings may not be sacrificed on a Festival, do not say they are fit** to be sacrificed on a Festival **by Torah law and it is the Sages who decreed** they may not be sacrificed. The Sages might have issued such a decree so **that** one **would not delay** sacrificing his offerings until he ascends to Jerusalem for the Festival. **Rather,** vow offerings and voluntary offerings **are unfit** to be sacrificed on a Festival **also by Torah law.**
 
 
 ###### Menachot 100b:7
@@ -38860,7 +38860,7 @@ It **was also stated** that **Rabbi Aḥa bar Ḥanina says** that **Rabbi Asi s
 **מַתְנִי׳** הָאוֹמֵר ״הֲרֵי עָלַי מִנְחָה מִן הַשְּׂעוֹרִים״ – יָבִיא מִן הַחִטִּים. ״קֶמַח״ – יָבִיא סוֹלֶת. ״בְּלֹא שֶׁמֶן וּבְלֹא לְבוֹנָה״ – יָבִיא שֶׁמֶן וּלְבוֹנָה.
 
 
-**MISHNA:** **One who says:** It is incumbent **upon me** to bring **a meal offering from barley, should bring** the meal offering **from wheat,** as voluntary meal offerings are brought exclusively from wheat. One who says: It is incumbent upon me to bring a meal offering from **flour, should bring** the meal offering from **fine flour,** as it is written: “His offering shall be of fine flour” (Leviticus 2:1). If one vows to bring a meal offering **without oil and without frankincense, he should bring** it with **oil and frankincense,** as voluntary meal offerings require oil and frankincense.
+**MISHNA: One who says:** It is incumbent **upon me** to bring **a meal offering from barley, should bring** the meal offering **from wheat,** as voluntary meal offerings are brought exclusively from wheat. One who says: It is incumbent upon me to bring a meal offering from **flour, should bring** the meal offering from **fine flour,** as it is written: “His offering shall be of fine flour” (Leviticus 2:1). If one vows to bring a meal offering **without oil and without frankincense, he should bring** it with **oil and frankincense,** as voluntary meal offerings require oil and frankincense.
 
 
 ###### Menachot 103a:5
@@ -39072,7 +39072,7 @@ Rava asks: **If so,** then when the mishna continues: **Rabbi Shimon deems** one
 **מַתְנִי׳** מִתְנַדֵּב אָדָם מִנְחָה שֶׁל שִׁשִּׁים עִשָּׂרוֹן, וּמֵבִיא בִּכְלִי אֶחָד. (אִם אָמַר ״הֲרֵי עָלַי שִׁשִּׁים עִשָּׂרוֹן״ – מֵבִיא בִּכְלִי אֶחָד). אִם אָמַר ״הֲרֵי עָלַי שִׁשִּׁים וְאֶחָד״ – מֵבִיא שִׁשִּׁים בִּכְלִי אֶחָד, וְאֶחָד בִּכְלִי אֶחָד, שֶׁכֵּן הַצִּיבּוּר מֵבִיא בְּיוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג שֶׁחָל לִהְיוֹת בַּשַּׁבָּת שִׁשִּׁים וְאֶחָד.
 
 
-**MISHNA:** **A person** may **pledge a meal offering of sixty tenths** of an ephah of fine flour, **and bring** all sixty tenths **in one vessel. If he says: It** is incumbent **upon me** to bring **sixty tenths** of an ephah, **he brings it in one vessel. If he says: It** is incumbent **upon me** to bring **sixty-one** tenths of an ephah, **he brings sixty** tenths **in one vessel and one** tenth **in another vessel, as** the greatest number of tenths of an ephah that **the community brings** as meal offerings in one day is **on the first festival day of *Sukkot* when** it **occurs on Shabbat,** when **sixty-one** tenths of an ephah of fine flour are brought.
+**MISHNA: A person** may **pledge a meal offering of sixty tenths** of an ephah of fine flour, **and bring** all sixty tenths **in one vessel. If he says: It** is incumbent **upon me** to bring **sixty tenths** of an ephah, **he brings it in one vessel. If he says: It** is incumbent **upon me** to bring **sixty-one** tenths of an ephah, **he brings sixty** tenths **in one vessel and one** tenth **in another vessel, as** the greatest number of tenths of an ephah that **the community brings** as meal offerings in one day is **on the first festival day of *Sukkot* when** it **occurs on Shabbat,** when **sixty-one** tenths of an ephah of fine flour are brought.
 
 
 ###### Menachot 103b:9
@@ -39273,7 +39273,7 @@ The Gemara asks: **What** conclusion **was** reached **about** this question? **
 **מַתְנִי׳** אֵין מִתְנַדְּבִין לוֹג, שְׁנַיִם, וַחֲמִשָּׁה, אֲבָל מִתְנַדְּבִין שְׁלֹשָׁה, וְאַרְבָּעָה, וְשִׁשָּׁה, וּמִשִּׁשָּׁה וּלְמַעְלָה.
 
 
-**MISHNA:** **One does not pledge** a libation of one ***log*, two** *log*, **or five** *log* of wine, because there are no existing libations with those measures of wine. **But one pledges** a libation of **three** *log*, which is the measure of wine brought with a lamb, **or four** *log*, which is the measure of wine brought with a ram, **or six** *log*, which is the measure of wine brought with a bull. **And** one may pledge a libation of **six** *log* **and beyond,** as any greater amount can be composed of combinations of these three.
+**MISHNA: One does not pledge** a libation of one ***log*, two** *log*, **or five** *log* of wine, because there are no existing libations with those measures of wine. **But one pledges** a libation of **three** *log*, which is the measure of wine brought with a lamb, **or four** *log*, which is the measure of wine brought with a ram, **or six** *log*, which is the measure of wine brought with a bull. **And** one may pledge a libation of **six** *log* **and beyond,** as any greater amount can be composed of combinations of these three.
 
 
 ###### Menachot 104a:5
@@ -39284,7 +39284,7 @@ The Gemara asks: **What** conclusion **was** reached **about** this question? **
 **גְּמָ׳** אִיבַּעְיָא לְהוּ – יֵשׁ קֶבַע לִנְסָכִים, אוֹ אֵין קֶבַע לִנְסָכִים?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **Is there a fixed** amount **for libations,** in that when one vows to bring a certain number of *log* of wine they are not offered separately, **or is there no fixed** amount **for libations,** and it is permitted to divide them and offer them in smaller amounts?
+**GEMARA: A dilemma was raised before** the Sages: **Is there a fixed** amount **for libations,** in that when one vows to bring a certain number of *log* of wine they are not offered separately, **or is there no fixed** amount **for libations,** and it is permitted to divide them and offer them in smaller amounts?
 
 
 ###### Menachot 104a:6
@@ -39419,7 +39419,7 @@ The Gemara responds: **Are the cases comparable? This,** two *log*, is **as it i
 **מַתְנִי׳** מִתְנַדְּבִין יַיִן, וְאֵין מִתְנַדְּבִין שֶׁמֶן, דִּבְרֵי רַבִּי עֲקִיבָא. רַבִּי טַרְפוֹן אוֹמֵר: מִתְנַדְּבִין שֶׁמֶן.
 
 
-**MISHNA:** **One may pledge** to bring independent libations of **wine, but one may not pledge oil** alone; this is **the statement of Rabbi Akiva. Rabbi Tarfon says: One may pledge oil** as well.
+**MISHNA: One may pledge** to bring independent libations of **wine, but one may not pledge oil** alone; this is **the statement of Rabbi Akiva. Rabbi Tarfon says: One may pledge oil** as well.
 
 
 ###### Menachot 104b:3
@@ -41632,7 +41632,7 @@ This is the explanation of the latter clause of the mishna **as well:** If one s
 **מַתְנִי׳** הַכֹּהֲנִים שֶׁשִּׁמְּשׁוּ בְּבֵית חוֹנְיוֹ – לֹא יְשַׁמְּשׁוּ בַּמִּקְדָּשׁ שֶׁבִּירוּשָׁלַיִם, וְאֵין צָרִיךְ לוֹמַר לְדָבָר אַחֵר, שֶׁנֶּאֱמַר: ״אַךְ לֹא יַעֲלוּ כֹּהֲנֵי הַבָּמוֹת אֶל מִזְבַּח ה׳ בִּירוּשָׁלִָם כִּי אִם אָכְלוּ מַצּוֹת בְּקֶרֶב אֲחֵיהֶם״. הֲרֵי אֵלּוּ כְּבַעֲלֵי מוּמִין – חוֹלְקִין וְאוֹכְלִין וְלֹא מַקְרִיבִין.
 
 
-**MISHNA:** **The priests who served in the temple of Onias may not serve in the Temple in Jerusalem; and needless to say,** if they served **for something else,** a euphemism for idolatry, they are disqualified from service in the Temple. **As it is stated: “Nevertheless the priests of the private altars did not come up to the altar of the Lord in Jerusalem, but they did eat *matza* among their brethren”** (II Kings 23:9). The halakhic status of **these** priests is **like** that of **blemished** priests in that **they receive a share** in the distribution of the meat of the offerings **and partake** of that meat, **but they do not sacrifice** offerings or perform any of the sacrificial rites.
+**MISHNA: The priests who served in the temple of Onias may not serve in the Temple in Jerusalem; and needless to say,** if they served **for something else,** a euphemism for idolatry, they are disqualified from service in the Temple. **As it is stated: “Nevertheless the priests of the private altars did not come up to the altar of the Lord in Jerusalem, but they did eat *matza* among their brethren”** (II Kings 23:9). The halakhic status of **these** priests is **like** that of **blemished** priests in that **they receive a share** in the distribution of the meat of the offerings **and partake** of that meat, **but they do not sacrifice** offerings or perform any of the sacrificial rites.
 
 
 ###### Menachot 109a:15
@@ -41643,7 +41643,7 @@ This is the explanation of the latter clause of the mishna **as well:** If one s
 **גְּמָ׳** אָמַר רַב יְהוּדָה: כֹּהֵן שֶׁשָּׁחַט לַעֲבוֹדָה זָרָה, קׇרְבָּנוֹ רֵיחַ נִיחוֹחַ.
 
 
-**GEMARA:** **Rav Yehuda says:** With regard to **a priest who slaughtered** an offering **for idol worship** and who subsequently repented and came to the Temple in Jerusalem to serve, **his offering is** acceptable and considered to be **an aroma pleasing** to the Lord.
+**GEMARA: Rav Yehuda says:** With regard to **a priest who slaughtered** an offering **for idol worship** and who subsequently repented and came to the Temple in Jerusalem to serve, **his offering is** acceptable and considered to be **an aroma pleasing** to the Lord.
 
 
 ###### Menachot 109a:16
@@ -42133,7 +42133,7 @@ The Gemara cites another verse that praises Torah scholars. **“A Song of Ascen
 **מַתְנִי׳** נֶאֱמַר בְּעוֹלַת בְּהֵמָה ״אִשֶּׁה רֵיחַ נִיחוֹחַ״, וּבְעוֹלַת עוֹף ״אִשֶּׁה רֵיחַ נִיחוֹחַ״, וּבְמִנְחָה ״אִשֶּׁה רֵיחַ נִיחוֹחַ״, לוֹמַר לְךָ: אֶחָד הַמַּרְבֶּה וְאֶחָד הַמַּמְעִיט, וּבִלְבַד שֶׁיְּכַוֵּין לִבּוֹ לַשָּׁמַיִם.
 
 
-**MISHNA:** **It is stated with regard to an animal burnt offering: “A fire offering, an aroma pleasing** to the Lord” (Leviticus 1:9), **and with regard to a bird burnt offering: “A fire offering, an aroma pleasing** to the Lord” (Leviticus 1:17), **and with regard to a meal offering: “A fire offering, an aroma pleasing** to the Lord” (Leviticus 2:2). The repetitive language employed concerning all of these different offerings is **to say to you** that **one who brings a substantial** offering **and one who brings a meager** offering have equal merit, **provided that he directs his heart toward Heaven.**
+**MISHNA: It is stated with regard to an animal burnt offering: “A fire offering, an aroma pleasing** to the Lord” (Leviticus 1:9), **and with regard to a bird burnt offering: “A fire offering, an aroma pleasing** to the Lord” (Leviticus 1:17), **and with regard to a meal offering: “A fire offering, an aroma pleasing** to the Lord” (Leviticus 2:2). The repetitive language employed concerning all of these different offerings is **to say to you** that **one who brings a substantial** offering **and one who brings a meager** offering have equal merit, **provided that he directs his heart toward Heaven.**
 
 
 ###### Menachot 110a:15
@@ -42144,7 +42144,7 @@ The Gemara cites another verse that praises Torah scholars. **“A Song of Ascen
 **גְּמָ׳** אָמַר רַבִּי זֵירָא: מַאי קְרָאָה? ״מְתוּקָה שְׁנַת הָעֹבֵד אִם מְעַט וְאִם הַרְבֵּה יֹאכֵל״.
 
 
-**GEMARA:** **Rabbi Zeira said: What is the verse** from which this principle is derived? **“Sweet is the sleep of a laboring man, whether he consumes little or much”**(Ecclesiastes 5:11). The verse is interpreted as referring to one who brings an offering, and teaches that one who brings a substantial offering and one who brings a meager offering can be equally assured that their offering will be accepted.
+**GEMARA: Rabbi Zeira said: What is the verse** from which this principle is derived? **“Sweet is the sleep of a laboring man, whether he consumes little or much”**(Ecclesiastes 5:11). The verse is interpreted as referring to one who brings an offering, and teaches that one who brings a substantial offering and one who brings a meager offering can be equally assured that their offering will be accepted.
 
 
 ###### Menachot 110a:16

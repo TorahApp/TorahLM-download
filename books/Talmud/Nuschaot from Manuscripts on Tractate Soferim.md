@@ -1139,7 +1139,7 @@ Version (He): Talmud Bavli, Vilna 1883 ed. (Segments: 115, License: Public Domai
 [https://torahapp.org/share/book/Nuschaot%20from%20Manuscripts%20on%20Tractate%20Soferim/r/18:6:2](https://torahapp.org/share/book/Nuschaot%20from%20Manuscripts%20on%20Tractate%20Soferim/r/18:6:2)
 
 
-**** (הל"ז) והקורא בט' באב אומר:
+(הל"ז) והקורא בט' באב אומר:
 
 
 

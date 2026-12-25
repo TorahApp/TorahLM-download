@@ -2268,7 +2268,7 @@ Reciting Grace after Meals brings the country’s government relief from dispute
 ה. מִי שֶׁלִּמּוּדוֹ בַּתּוֹרָה בְּמחִין זַכִּים, שֶׁאֲכִילָתוֹ כָּל־כָּךְ בִּקְדֻשָּׁה, שֶׁנִּזּוֹן מִמָּזוֹן שֶׁהַמַּלְאָכִים נִזּוֹנִין מִמֶּנּוּ, עַל־יְדֵי זֶה שֹוֹנְאָיו נִדּוֹנִין בְּחֶנֶק. וְסִימָן לַדָּבָר: "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבּקֶר", "וּבַבּקֶר הָיְתָה שִׁכְבַת הַטָּל", "וַיְהִי בְּאַשְׁמרֶת הַבּקֶר". ·. (פֵּרוּשׁ סִימָן זֶה שָׁמַעְתִּי מִפִּיו הַקָּדוֹשׁ, כִּי "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבּקֶר" נֶאֱמַר בְּמַתַּן־תּוֹרָה, שֶׁזֶּהוּ בְּחִינַת מַה שֶּׁמְבאָר לְעֵיל, מִי שֶׁלִּמּוּדוֹ בְּמחִין זַכִּים. "וּבַבּקֶר הָיְתָה שִׁכְבַת הַטָּל" נֶאֱמַר בַּמָּן, שֶׁהוּא מָזוֹן שֶׁהַמַּלְאָכִים נִזּוֹנִין מִמֶּנּוּ, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה. "וַיְהִי בְּאַשְׁמרֶת הַבּקֶר" נֶאֱמַר בִּקְרִיעַת יַם־סוּף, שֶׁנִּטְבְּעוּ הַמִּצְרִים בַּיָּם, שֶׁזֶּהוּ בְּחִינַת חֶנֶק כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה. וְלָמַד בּקֶר מִבּקֶר, עַל־יְדֵי זֶה מָצָא [הַשָׂגָה] הַנַּ"ל בְּתוֹךְ הַתּוֹרָה).
 
 
-When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (ibid. 16:13); “And it was at the morning watch...” (ibid. 14:24). (I heard this explanation from the Rebbe’s holy mouth: ‘“And it was on the third day, in the morning’ was said during the Giving of the Torah and refers to a person who studies Torah with pure thoughts. ‘Then in the morning there was a layer of dew’ was said about the manna, the food from which the angels draw sustenance, as our Sages taught (see *Yoma* 75b). ‘And it was at the morning watch’ was said at the splitting of the Red Sea, when the Egyptians were drowned, which is an aspect of strangulation, as our Sages taught (see *Ketuvot*30b).” Rebbe Nachman learned from one “morning” and applied it to the other, thereby deriving the above {insight} from the Torah.)
+When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (ibid. 16:13); “And it was at the morning watch...” (ibid. 14:24). (I heard this explanation from the Rebbe’s holy mouth: ‘“And it was on the third day, in the morning’ was said during the Giving of the Torah and refers to a person who studies Torah with pure thoughts. ‘Then in the morning there was a layer of dew’ was said about the manna, the food from which the angels draw sustenance, as our Sages taught (see *Yoma* 75b). ‘And it was at the morning watch’ was said at the splitting of the Red Sea, when the Egyptians were drowned, which is an aspect of strangulation, as our Sages taught (see *Ketuvot* 30b).” Rebbe Nachman learned from one “morning” and applied it to the other, thereby deriving the above {insight} from the Torah.)
 
 
 ###### Sefer HaMiddot, Eating, Part II 6
@@ -2356,7 +2356,7 @@ A person’s lust for food causes him to favor one child over the others.
 יג. לְ'כוּ לַ'חֲמוּ בְ'לַחְמִי וּ'שְׁתוּ רָאשֵׁי־תֵבוֹת לוּלָב; "בְּיֵין" עִם הָאוֹתִיּוֹת גִּימַטְרִיָּא רָאשֵׁי־תֵבוֹת שֶׁל אֶ'תְרוֹג הֲ'דַס עֲ'רָבָה "מָסָכְתִּי" בְּחִינַת סֻכּוֹת. עַל־יְדֵי מִצְוַת נְטִילַת אַרְבָּעָה מִינִים וְעַל־יְדֵי סֻכָּה אָדָם זוֹכֶה לַאֲכִילָה וּשְׁתִיָּה וּמַלְבּוּשִׁים, וְגַם לְחִיּוּת הַנְּשָׁמָה; עַל־יְדֵי סֻכָּה זוֹכֶה לְמַלְבּוּשִׁים, בְּחִינַת "בְּשֹוּמִי עָנָן לְבוּשׁוֹ". עַל־יְדֵי עַרְבֵי נַחַל זוֹכֶה לִשְׁתִיָּה, עַל־יְדֵי הֲדַס זוֹכֶה לְחִיּוּת הַנְּשָׁמָה וְעַל־יְדֵי לוּלָב וְאֶתְרוֹג זוֹכֶה לַאֲכִילָה, כִּי יֵשׁ בָּהֶם פְּרִי, שֶׁהֵם מִינֵי מַאֲכָל.
 
 
-*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi*is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah*he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
+*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi* is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah* he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
 
 
 ###### Sefer HaMiddot, Eating, Part II 14
@@ -3139,7 +3139,7 @@ A person who shows love for the Sages will have sons who are sages. By honoring 
 נו. בַּעֲווֹן נְדָרִים גַּם בַּעֲווֹן בִּטּוּל תּוֹרָה גַּם בַּעֲווֹן מְזוּזָה גַּם בַּעֲווֹן צִיצִית גַּם בַּעֲווֹן שִׂנְאַת חִנָּם בָּנִים מֵתִים כְּשֶׁהֵם קְטַנִּים.
 
 
-One’s children die in youth for his sins of not fulfilling his oaths, neglecting to study Torah, failing to keep the *mitzvot*of *mezuzah* and *tzitzit,* and for the sin of unwarranted hatred.
+One’s children die in youth for his sins of not fulfilling his oaths, neglecting to study Torah, failing to keep the *mitzvot* of *mezuzah* and *tzitzit,* and for the sin of unwarranted hatred.
 
 
 ###### Sefer HaMiddot, Children, Part I 57
@@ -4978,7 +4978,7 @@ When a person wears his father’s clothing, it is easier for him to follow in h
 ז לְ'כוּ לַ'חֲמוּ בְ'לַחְמִי וּ'שְׁתוּ – רָאשֵׁי־תֵבוֹת לוּלָב; "בְּיֵין" עִם הָאוֹתִיּוֹת – גִּימַטְרִיָּא רָאשֵׁי־תֵבוֹת שֶׁל אֶ'תְרוֹג הֲ'דַס עֲ'רָבָה; "מָסַכְתִּי" זוּ בְּחִינַת סֻכּוֹת עַל־יְדֵי מִצְוַת נְטִילַת אַרְבָּעָה מִינִים וְעַל־יְדֵי סֻכָּה – אָדָם זוֹכֶה לַאֲכִילָה וּשְׁתִיָּה וּמַלְבּוּשִׁים וְגַם לְחִיּוּת הַנְּשָׁמָה; עַל־יְדֵי סֻכָּה זוֹכֶה לְמַלְבּוּשִׁים, בְּחִינַת "בְּשֹוּמִי עָנָן לְבוּשׁוֹ" עַל־יְדֵי עַרְבֵי נַחַל זוֹכֶה לִשְׁתִיָּה, עַל־יְדֵי הֲדַס זוֹכֶה לְחִיּוּת הַנְּשָׁמָה וְעַל־יְדֵי לוּלָב וְאֶתְרוֹג זוֹכֶה לַאֲכִילָה, כִּי יֵשׁ בָּהֶם פְּרִי, שֶׁהֵם מִינֵי מַאֲכָל
 
 
-*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi*is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah*he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
+*“L’chu lachmu v’lachmi u’shetu b’yayin masakhti* (Come eat of my bread and drink of the wine that I have mixed)” (Proverbs 9:5). The first letters of *L’chu Lachmu V’Lachmi U’shetu* spell *LULaV* (לולב). *B’yayin* (ביין), with its four letters, has a numerical value (76) equivalent to that of the first letters of *etrog* (אתרוג), *hadas* (הדס) and *aravah* (ערבה); and *maSaKhTi* is similar to SuKkoT. By fulfilling the *mitzvot* of the Four Species and *sukkah,* a person is rewarded with food, drink, clothing and a revived spirit. Through the *mitzvah* of *sukkah* he merits clothing, as in “When I made a cloud its garment” (Job 38:9). By virtue of the willow branch he merits sufficient drink; through the myrtle branch he brings vitality to the soul; and through the palm tree and the citron tree, both of which bear edible fruit, he merits having enough to eat.
 
 
 
@@ -5354,7 +5354,7 @@ Crying nullifies immoral thoughts.
 ג. סְגֻלָּה לְחוֹלֵי הַצַּוָּאר, שֶׁיִּבְכֶּה עַל חֻרְבַּן הַבֵּית־הַמִּקְדָּשׁ.
 
 
-Crying over the destruction of the Holy Temple is a *segulah*for healing a neck ailment.
+Crying over the destruction of the Holy Temple is a *segulah* for healing a neck ailment.
 
 
 
@@ -7945,7 +7945,7 @@ To mitigate harsh judgments, recite the Torah sections about the eleven curtains
 פז. וּפָרָשַׁת נְדָרִים (בְּמִדְבַּר ל') וּמִשְׁנָיוֹת שֶׁל מַסֶּכֶת שְׁבוּעוֹת.
 
 
-Also, recite the Torah section on vows (Numbers 30), and the *Mishnayot*of the tractate *Shavuot.*
+Also, recite the Torah section on vows (Numbers 30), and the *Mishnayot* of the tractate *Shavuot.*
 
 
 ###### Sefer HaMiddot, Mitigating Judgment, Part I 88
@@ -9845,7 +9845,7 @@ When a person’s mind is confused, it ruins his fear of Heaven. It also causes 
 ד. עַל־יְדֵי זְרִיזוּת זוֹכֶה לִהְיוֹת רוֹעֶה נֶאֱמָן. וְסִימָן לַדָּבָר: לֵךְ אֶל נְ'מָ'לָ'ה' עָצֵל וּכְתִיב: מִשָּׁם רוֹעֶה אֶבֶן יִשְׂרָאֵל.
 
 
-When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH*(ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
+When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH* (ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
 
 
 ###### Sefer HaMiddot, Prestige and Importance, Part II 5
@@ -10707,7 +10707,7 @@ The prestige of elders who lack wisdom comes mainly from young women.
 א. עַל־יְדֵי זְרִיזוּת זוֹכֶה לִהְיוֹת רוֹעֶה נֶאֱמָן, וְסִימָן לַדָּבָר: לֵךְ אֶל נְ'מָ'לָ'ה' עָצֵל, וּכְתִיב: מִשָׁ'ם רוֹעֶ'ה אֶבֶ'ן יִשְׂרָאֵ'ל.
 
 
-When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH*(ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
+When a person is zealous, he merits becoming a faithful leader. This is alluded to in the verse, “Go to the *NeMaLaH* (ant) you lazy one” (Proverbs 6:6). *NeMaLaH* is written with the last letters of *“mi’shaM ro’eH eveNyisraeL* (from then on he became a shepherd, a builder in Israel)” (Genesis 49:24).
 
 
 
@@ -12246,7 +12246,7 @@ Immersing in a *mikvah* 310 times is a *segulah* for achieving the fear of God.
 לח. הַחֵשֶׁק שֶׁחוֹשֵׁק הָאָדָם לַעֲשֹוֹת מִצְוָה הוּא סִימָן שֶׁיֵּשׁ לוֹ יִרְאָה.
 
 
-The desire that a person shows for performing a *mitzvah*indicates that he is God-fearing.
+The desire that a person shows for performing a *mitzvah* indicates that he is God-fearing.
 
 
 
@@ -12315,7 +12315,7 @@ An individual has the ability to throw off the yoke of Heaven; a community does 
 ו. הַקּוֹל הַיּוֹצֵא מִבַּר־דַּעַת שֶׁבִּקְדֻשָּׁה מְסֻגָּל לְיִרְאָה.
 
 
-Hearing the voice of one who is wise in holiness is a *segulah*for acquiring the fear of God.
+Hearing the voice of one who is wise in holiness is a *segulah* for acquiring the fear of God.
 
 
 ###### Sefer HaMiddot, Fear of God, Part II 7
@@ -14322,7 +14322,7 @@ Studying the *Shulchan Arukh* brings one to fear God.
 ד. מִי שֶׁלִּמּוּדוֹ בַּתּוֹרָה בְּמחִין זַכִּים, שֶׁאֲכִילָתוֹ כָּל־כָּךְ בִּקְדֻשָּׁה, שֶׁנִּזּוֹן מִמָּזוֹן, שֶׁהַמַּלְאָכִים נִזּוֹנִין מִמֶּנּוּ, עַל־יְדֵי זֶה שֹוֹנְאָיו נִדּוֹנִין בְּחֶנֶק. וְסִימָן לַדָּבָר: "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבּקֶר"; "וּבַבּקֶר הָיְתָה שִׁכְבַת הַטָּל"; "וַיְהִי בְּאַשְׁמרֶת הַבּקֶר".
 
 
-When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (Exodus 16:13); “And it was at the morning watch...” (Exodus 14:24; see above, *Eating*B:5).
+When a person studies Torah with pure thoughts, so that he eats with such holiness that he is nourished by the sustenance of the angels, his enemies are sentenced to strangulation. This is alluded to [by the verses], “And it was on the third day, in the morning...” (Exodus 19:16); “then in the morning there was a layer of dew” (Exodus 16:13); “And it was at the morning watch...” (Exodus 14:24; see above, *Eating* B:5).
 
 
 ###### Sefer HaMiddot, Torah Study, Part II 5
@@ -15561,7 +15561,7 @@ Satan is found wherever there is conflict and dispute.
 סז. מִי שֶׁמְּקַיֵּם קְרִיאַת־שְׁמַע שַׁחֲרִית וְעַרְבִית, אֵינוֹ נִמְסָר בְּיַד שֹוֹנְאָיו.
 
 
-A person who fulfills the obligation to recite *Shema Yisrael*morning and evening will not be handed over to his enemies.
+A person who fulfills the obligation to recite *Shema Yisrael* morning and evening will not be handed over to his enemies.
 
 
 ###### Sefer HaMiddot, Conflict and Strife, Part I 68
@@ -18573,7 +18573,7 @@ The way to make amends for wasting seed is by striving to bring people back to G
 מב. מִי שֶׁהוּא נוֹטֵר בְּרִית, אַף־עַל־פִּי שֶׁאֵין לוֹ זְכוּת אָבוֹת, הַקָּדוֹשׁ־בָּרוּךְ־הוּא עוֹשֶׂה לוֹ זְכוּת.
 
 
-The Holy One grants merit to a person who guards the *brit,*even if he has no ancestral merit.
+The Holy One grants merit to a person who guards the *brit,* even if he has no ancestral merit.
 
 
 ###### Sefer HaMiddot, Immoral Behavior, Part I 43
@@ -18967,7 +18967,7 @@ Whoever refrains from staring at women is rewarded with offspring who will autho
 א. אִשָּׁה שֶׁהִיא מְרֻבָּה בְּדָמִים, הִיא דַּבְּרָנִית; וְאַל תִּתְיַפֶּה בְּעֵינֵי בְּנֵי אָדָם, גַּם תִּרְחַץ אֶת עַצְמָהּ בְּמֵי מַעֲיָנוֹת, גַּם אַל תְּיַגַע אֶת עַצְמָהּ הַרְבֵּה, גַּם בַּעֲלָהּ יִזָּהֵר בִּנְטִילַת־יָדַיִם, גַּם אַל תִּכְעַס, גַּם אַחַר הַטְּבִילָה תִּתֵּן צְדָקָה. גַּם בַּעְלָהּ יִלְמַד מַסֶּכֶת נִדָּה וְאַחַר־כָּךְ יאמַר שִׁיר שֶׁל יוֹם. גַּם תִּרְחַץ אֶת עַצְמוֹ בִּדְבָרִים, הָעוֹלִים מִתּוֹךְ הַמְּצוּדָה מִן הַנָּהָר, גַּם תִּשְׁתֶּה חֲלֵב עֵז, גַּם תִּרְחַץ בְּנוֹצַת עִזִּים, גַּם תְּעַשֵּׁן אֶת עַצְמָהּ בִּלְבוֹנָה.
 
 
-A woman with an abnormally heavy menstrual flow will talk a lot. [To lessen the flow], she should refrain from appearing beautiful in public, bathe in spring water, and not overly exert herself—and her husband should perform the *mitzvah*of hand-washing meticulously. She should also avoid getting angry, and give charity after her ritual immersion—and her husband should study the tractate *Nidah* and afterwards recite the daily psalm [sung in the Holy Temple]. And she should wash herself with things brought up from the river’s depth, drink goat’s milk, scrub herself with [a brush of] goat’s hair when bathing, and perfume herself with frankincense.
+A woman with an abnormally heavy menstrual flow will talk a lot. [To lessen the flow], she should refrain from appearing beautiful in public, bathe in spring water, and not overly exert herself—and her husband should perform the *mitzvah* of hand-washing meticulously. She should also avoid getting angry, and give charity after her ritual immersion—and her husband should study the tractate *Nidah* and afterwards recite the daily psalm [sung in the Holy Temple]. And she should wash herself with things brought up from the river’s depth, drink goat’s milk, scrub herself with [a brush of] goat’s hair when bathing, and perfume herself with frankincense.
 
 
 ###### Sefer HaMiddot, Menstruation, Part I 2
@@ -18978,7 +18978,7 @@ A woman with an abnormally heavy menstrual flow will talk a lot. [To lessen the 
 ב. אִשָּׁה שֶׁשּׁוֹפַעַת דָּם, תִּכְתּב אוֹתִיּוֹת "לא אֶחָד" וְתִשָּׂא עָלֶיהָ.
 
 
-A woman whose menstrual flow is heavy should write down the words *10)* לא אחד*echod),* [from the verse (Job 14:4), “Who can bring the pure from the impure? *Lo echod* (not one)”] and carry it around with her.
+A woman whose menstrual flow is heavy should write down the words *10)* לא אחד *echod),* [from the verse (Job 14:4), “Who can bring the pure from the impure? *Lo echod* (not one)”] and carry it around with her.
 
 
 ###### Sefer HaMiddot, Menstruation, Part I 3
@@ -19130,7 +19130,7 @@ When a person stumbles and falls, it is because he feels secure in his sinful be
 ח. כְּשֶׁאַתָּה מַתְחִיל לַעֲשֹוֹת אֵיזֶה מִצְוָה וְהַהַתְחָלָה הִיא בְּכָל לֵבָב, תַּצְלִיחַ בְּזוֹ הַמִּצְוָה וְלא יֶאֱרַע לְךָ שׁוּם הֶזֵּק.
 
 
-When you wholeheartedly begin performing some *mitzvah,*you will complete it unharmed.
+When you wholeheartedly begin performing some *mitzvah,* you will complete it unharmed.
 
 
 ###### Sefer HaMiddot, A Fall, Part I 9
@@ -19782,7 +19782,7 @@ Hospitality is a *segulah* for restoring a woman’s menses.
 ו. מִי שֶׁשַּׂעֲרוֹתָיו מְרֻבִּים שֶׁלּא עַל־פִּי הַטֶּבַע, זֶה עָלוּל לִנְזָקִים הַרְבֵּה וְלִפְגָעִים רָעִים מֵהַסִּטְרָא־אַחַרָא, סְגֻלָּתוֹ שֶׁיִּקְרָא הַפָּרָשָׁה שֶׁקּוֹרִין בְּיוֹם־כִּפּוּרִים.
 
 
-An abnormally hairy person is susceptible to much harm and misfortune at the hand of the Other Side. A *segulah*is for him to recite the Torah section read on Yom Kippur (Leviticus 16).
+An abnormally hairy person is susceptible to much harm and misfortune at the hand of the Other Side. A *segulah* is for him to recite the Torah section read on Yom Kippur (Leviticus 16).
 
 
 ###### Sefer HaMiddot, A Divine Remedy 7
@@ -19815,7 +19815,7 @@ A *segulah* for eliminating the difficulty a woman has in childbirth is to hang 
 ט. סְגֻלָּה לָחֳלִי הַצַּוָּאר, שֶׁיִּבְכֶּה עַל חֻרְבַּן בֵּית־הַמִּקְדָּשׁ.
 
 
-Crying over the destruction of the Holy Temple is a *segulah*for healing a neck ailment.
+Crying over the destruction of the Holy Temple is a *segulah* for healing a neck ailment.
 
 
 ###### Sefer HaMiddot, A Divine Remedy 10
@@ -26266,7 +26266,7 @@ There are people who, despite being filled with heresy and atheism, are able to 
 ה. הָרְשָׁעִים אֵינָם מְבַלְבְּלִים אוֹתָנוּ מֵעֲבוֹדָתֵנוּ בַּעֲבֵרוֹת שֶׁעוֹבְרִים, כְּמוֹ שֶׁמְּבַלְבְּלִים אוֹתָנוּ בְּמִצְווֹת שֶׁהֵם עוֹשִׂים, בִּשְׁבִיל זֶה: גּוֹי שֶׁשָּׁבַת חַיָּב מִיתָה.
 
 
-The wicked disrupt our serving God more by the *mitzvot*they do than by the sins they commit. This is the reason a gentile who observes Shabbat deserves death.
+The wicked disrupt our serving God more by the *mitzvot* they do than by the sins they commit. This is the reason a gentile who observes Shabbat deserves death.
 
 
 
@@ -28031,7 +28031,7 @@ Sin saps a person’s strength.
 כא. כְּשֶׁבָּאִין שְׁנֵי מִצְווֹת לְיָדְךָ, תַּעֲשֶׂה זאת הַמִּצְוָה שֶׁיֵּשׁ בָּהּ כְּפִיַּת. הַיֵּצֶר יוֹתֵר.
 
 
-Given the possibility of performing one of two *mitzvot,*choose the one that involves overcoming your evil inclination.
+Given the possibility of performing one of two *mitzvot,* choose the one that involves overcoming your evil inclination.
 
 
 ###### Sefer HaMiddot, Repentance, Part I 22
@@ -28636,7 +28636,7 @@ We often see that a person is beset by suffering when he begins serving God. The
 עו. הַמַּתְחִיל לַעֲבד אֶת ה', הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר לוֹ: יוֹדֵעַ אֲנִי, שֶׁחֶפְצְךָ וּרְצוֹנְךָ לַעֲבד אוֹתִי, אֲבָל מַה הוּא הַבְּטוּחוֹת שֶׁמָּא לְמָחָר תַּעֲזב אוֹתִי, אִם כֵּן אֵיךְ אֲקָרֵב אוֹתְךָ בִּשְׁבִיל הָרָצוֹן שֶׁרָצִיתָ, וְאֵיךְ אֲגַלֶּה לְךָ תֵּכֶף דְּבָרִים נִסְתָּרִים, אֶלָּא כֵּן תַּעֲשֶׂה: בִּתְחִלָּה אֱהַב אוֹתִי כָּךְ וְתַעֲשֶׂה מִצְווֹתַי, אַף עַל פִּי שֶׁאֵין אַתָּה יוֹדֵעַ הַשֵּׂכֶל שֶׁל הַמִּצְוָה, וַעֲבד אוֹתִי פָּשׁוּט. בְּלא חָכְמוֹת, וּכְשֶׁתַּעֲבד אוֹתִי כַּמָּה זְמַנִּים, אֲזַי אַאֲמִין לְךָ וַאֲגַּלֶּה לְךָ טַעַם וְשֵׂכֶל שֶׁל כָּל דָּבָר וְדָבָר וַאֲקָרֵב אוֹתְךָ בְּכָל מִינֵי הִתְקָרְבוּת, כִּי הַזְּמַן הָרַב שֶׁעָבַדְתָּ אוֹתִי מִקּדֶם הוּא בְּטוּחוֹת, שֶׁלּא תַּעֲזב אוֹתִי [הֵן אֱמֶת].
 
 
-When a person begins serving God, the Holy One says to him: “I know that your desire and will is to serve Me, but what assurances do I have that tomorrow you won’t leave Me? If so, how can I draw you closer by virtue of your will alone? And how can I immediately reveal hidden things to you? Rather, you must do as follows: Start by showing your love for Me in the present situation, and perform My *mitzvot*even though you do not comprehend them. And serve Me with simplicity, without sophistication. After you’ve done this for some time, I will then believe you and reveal to you the reason and wisdom behind each and every thing. I will also draw you closer in all kinds of ways. For the extended time you served Me previously will guarantee that you won’t leave Me.”
+When a person begins serving God, the Holy One says to him: “I know that your desire and will is to serve Me, but what assurances do I have that tomorrow you won’t leave Me? If so, how can I draw you closer by virtue of your will alone? And how can I immediately reveal hidden things to you? Rather, you must do as follows: Start by showing your love for Me in the present situation, and perform My *mitzvot* even though you do not comprehend them. And serve Me with simplicity, without sophistication. After you’ve done this for some time, I will then believe you and reveal to you the reason and wisdom behind each and every thing. I will also draw you closer in all kinds of ways. For the extended time you served Me previously will guarantee that you won’t leave Me.”
 
 
 ###### Sefer HaMiddot, Repentance, Part I 77
@@ -28757,7 +28757,7 @@ It is a *mitzvah* to warn people about any transgression. Should you fear that t
 פז.. כָּל הָאוֹמֵר "וַיְכֻלוּ" בְּכַוָּנָה וּמִתְפַּלֵּל בְּכַוָּנָה, מַלְאֲכֵי הַשָּׁרֵת מְבַקְשִׁין מֵהַשֵּׁם יִתְבָּרַךְ שֶׁיְּכַפֵּר לוֹ.
 
 
-When anyone attentively recites the verses of *Va’yechulu*(Genesis 2:1-3) and prays with concentration, the ministering angels ask God to pardon his sins.
+When anyone attentively recites the verses of *Va’yechulu* (Genesis 2:1-3) and prays with concentration, the ministering angels ask God to pardon his sins.
 
 
 ###### Sefer HaMiddot, Repentance, Part I 88

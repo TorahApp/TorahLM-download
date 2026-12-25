@@ -818,8 +818,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/22a:4](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/22a:4)
 
 
-**
-אין** מעמידין פרק שני :
+**אין** מעמידין פרק שני :
 
 
 
@@ -1550,8 +1549,7 @@ Tosafot, beginning with “משום נשג”ז וכו’”: Indeed, it is diff
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/40a:2](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/40a:2)
 
 
-**
-כל** הצלמים פרק שלישי :
+**כל** הצלמים פרק שלישי :
 
 
 
@@ -2243,8 +2241,7 @@ The Gemara says: 'If that is so, then the image of a human face alone should be 
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/49b:6](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/49b:6)
 
 
-**
-רבי** ישמעאל פרק רביעי :
+**רבי** ישמעאל פרק רביעי :
 
 
 
@@ -2881,8 +2878,7 @@ The Gemara says: 'If that is so, then the image of a human face alone should be 
 [https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/61b:2](https://torahapp.org/share/book/Maharam%20on%20Avodah%20Zarah/r/61b:2)
 
 
-**
-השוכר** פרק חמישי :
+**השוכר** פרק חמישי :
 
 
 

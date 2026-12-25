@@ -3759,7 +3759,7 @@ And anyone who has it, etc., etc. Name (page 8) Mimra Daral:
 [https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Prayer%20and%20the%20Priestly%20Blessing/r/13:1:1](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Prayer%20and%20the%20Priestly%20Blessing/r/13:1:1)
 
 
-****עניני ההפטרות כתב רבינו בסוף ספר זה אצל נוסח התפלות והברכות:
+עניני ההפטרות כתב רבינו בסוף ספר זה אצל נוסח התפלות והברכות:
 
 
 

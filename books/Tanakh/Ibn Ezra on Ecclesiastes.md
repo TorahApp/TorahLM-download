@@ -1142,7 +1142,7 @@ Abraham the author said: behold, I have started to speak! Since the honor of the
 וכלל אומר יש בפיוטי רבי אליעזר הקליר, מנוחתו כבוד, ארבעה דברים קשים. הדבר האחד, כי רובי פיוטיו חידות ומשלים. ואזכיר מפיוטיו אחד, והוא "ליראי יקפיל, וחדשים יכפיל, ליום זה פור הפיל, ומציון ימלוך". יש מפרשים כי "ליראי" הוא ביו"ד, וענינו הוא המשיח יקפיל הארץ לפניו וחדשים יכפיל, שיכפול חדשי השנים וימהר ביאתו. ויש אומרים כי הוא בלא יו"ד, וענינו יעביר, כמלת "ראי דרכך בגי" (ירמיהו ב, כג). "וחדשים יכפיל", יסתיר. והם העצבים החדשים מקרוב באו.
 
 
-And a general rule I will state — there are in the poems of Rabbi Eliezer haKalir, may he rest in glory, four difficulties. The first thing is that most of his poems are riddles and allegories. And I will use one of his poems¹ as an example — and it is: לראי יקפיל, וחדשים יכפיל, ליום זה פור הפיל, ומציון ימלוך Some interpret that the first word has a yod (ליראי) which would refer to the Messiah — before whom He will fold (יקפיל) the earth. וחדשים יכפיל would mean that He would halve the months of the year and speed his coming. But some say that it is without a yod (לראי), which means it is about taking away — as in "*See*(ראי)*your way in the valley*" (Jeremiah 2:23). וחדשים יכפיל — to remove. These are the new (חדשים) images that recently came.
+And a general rule I will state — there are in the poems of Rabbi Eliezer haKalir, may he rest in glory, four difficulties. The first thing is that most of his poems are riddles and allegories. And I will use one of his poems¹ as an example — and it is: לראי יקפיל, וחדשים יכפיל, ליום זה פור הפיל, ומציון ימלוך Some interpret that the first word has a yod (ליראי) which would refer to the Messiah — before whom He will fold (יקפיל) the earth. וחדשים יכפיל would mean that He would halve the months of the year and speed his coming. But some say that it is without a yod (לראי), which means it is about taking away — as in "*See* (ראי) *your way in the valley*" (Jeremiah 2:23). וחדשים יכפיל — to remove. These are the new (חדשים) images that recently came.
 
 footnotes:
 ¹ In this case, Ansikha Malki, recited as part of the Malkhuyot service on Rosh haShanah.
@@ -1220,7 +1220,7 @@ footnotes:
 ואנחנו חייבים לדעת דקדוק הלשון היטב שלא נטעה, כמו המברכים ברכת המזון, שיאמרו "זְננו", ולא ידעו כי "זננו" היא מן "זנה" כמו "עננו" מן "ענה"; ולא יאמר מן "זן" כי אם "זוּננו", כמו "שובנו אלהי ישענו".
 
 
-And we are required to know the grammar of the language well, so as not to err, like blessing in the grace after meals with זְנֵנוּ, because they didn't know that זְנֵנוּ comes from the root of זנה (whore after) — just as עֲנֵנו is from ענה — and not from זן, Rather, that would be זוּנֵנוּ, just as in *Return us*(שׁוּבֵנוּ), God of our salvation (Psalm 85:5).
+And we are required to know the grammar of the language well, so as not to err, like blessing in the grace after meals with זְנֵנוּ, because they didn't know that זְנֵנוּ comes from the root of זנה (whore after) — just as עֲנֵנו is from ענה — and not from זן, Rather, that would be זוּנֵנוּ, just as in *Return us* (שׁוּבֵנוּ), God of our salvation (Psalm 85:5).
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:10
@@ -1231,7 +1231,7 @@ And we are required to know the grammar of the language well, so as not to err, 
 ופעם יאמר "צו" לשון עבר, והוא לשון ציווי, כאשר יאמרו רבים בתענית: "שֶחָל עניו פניך". וידוע שהשי"ן במקום "אשר", כמו "מה שהיה הוא שיהיה"; ו"חל" הוא לשון ציווי לעתיד, כמו: "חל נא את פני ה'". והנכון לומר "שֶחִלָּה", כמו "ובהכנעו חלה את פני ה'".
 
 
-And there are times where he uses צו as a past-tense, though it is an imperative, as many say on fast-days: "that the humble one entreated שֶחָל Your face." Now it is known that the שֶ is equivalent to the relativizer, as is written *that which was is that which will be* (Eccl. 1:9). But חל is a future-tense imperative, as in *Entreat*(חל)*, please the face of the LORD*(I Kings 13:6). More correct would be to say שֶׁחִלָּה, as in "he entreated the face of the LORD" (II Chronicles 33:12).
+And there are times where he uses צו as a past-tense, though it is an imperative, as many say on fast-days: "that the humble one entreated שֶחָל Your face." Now it is known that the שֶ is equivalent to the relativizer, as is written *that which was is that which will be* (Eccl. 1:9). But חל is a future-tense imperative, as in *Entreat* (חל)*, please the face of the LORD*(I Kings 13:6). More correct would be to say שֶׁחִלָּה, as in "he entreated the face of the LORD" (II Chronicles 33:12).
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:11
@@ -1293,7 +1293,7 @@ And the fourth thing: all of his poems are full of midrash and aggadah, and our 
 והנה מצאנו במקרא האומרים: "מה משא ה'", וידעו כי יש משא כמו נבואה, והמדברים לירמיה הנביא "מה משא ה'" לא ידע הנביא סודם, שלא היו אומרים כי אם מעניין "איש איש על משאו". ואמר היודע הנסתרות לנביא שיאמר להם, כי המשא יהיה לאיש דברו, והפכתם את דברי וגו', "אכן תאמרו מה דבר ה' ומה ענה ה'", שאין במלה ספק בעניין. וכן "לא תקראו לי עוד בעלי", והלא הוא "בעל נעורים" כמו "אישי". לכן בעבור היות שם בעל ספק עם הבעל, שהוא צלם, אמר הנביא: אפילו מלה שיש בה ספק כעניין צלם לא תאמרי לי, כי אם "אישי".
 
 
-Behold we have found in Scripture that people said, *What is the*משא*of the LORD?*(Jeremiah 23:33). We know that the word משא can mean prophecy, so when they said *What is the משא of the LORD?* to Jeremiah the prophet the prophet didn't know what they meant — they were referring to the usage of *each man his burden*(משא) (Numbers 4:49). The Knower of hidden things told the prophet to say to them: *each man's word will be his*משא*, and would you pervert the words of [the living God?]* Thus, say "what is the word of the LORD, or what is the answer of the LORD" (see Jeremiah 23:35-36), for in such words is no doubt of the matter. And similarly, *you will no longer call me בעלי [= my Master, but rather אישי = my Man]* (Hosea 2:18) — But isn't בעל נעורים referring to a man? Thus, since there's doubt as to whether the noun בעל might refer to the Baal, i.e. an idol, the prophet said, even the word which has doubt as to the matter of an idol you will no longer call me, but rather אישי.
+Behold we have found in Scripture that people said, *What is the* משא *of the LORD?*(Jeremiah 23:33). We know that the word משא can mean prophecy, so when they said *What is the משא of the LORD?* to Jeremiah the prophet the prophet didn't know what they meant — they were referring to the usage of *each man his burden* (משא) (Numbers 4:49). The Knower of hidden things told the prophet to say to them: *each man's word will be his* משא*, and would you pervert the words of [the living God?]* Thus, say "what is the word of the LORD, or what is the answer of the LORD" (see Jeremiah 23:35-36), for in such words is no doubt of the matter. And similarly, *you will no longer call me בעלי [= my Master, but rather אישי = my Man]* (Hosea 2:18) — But isn't בעל נעורים referring to a man? Thus, since there's doubt as to whether the noun בעל might refer to the Baal, i.e. an idol, the prophet said, even the word which has doubt as to the matter of an idol you will no longer call me, but rather אישי.
 
 
 ###### Ibn Ezra on Ecclesiastes 5:1:16

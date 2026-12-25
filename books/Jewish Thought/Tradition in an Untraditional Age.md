@@ -3539,8 +3539,8 @@ One of the most serious contemporary threats to Judaism as a living tradition is
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/59](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/59)
 
 
-***TIKKUN OLAM*****AND RELIGIOUS ZIONISM*****
-*Arising immediately out of this is what Maimonides listed as one of the aims of the halakhic system, *tikkun olam*, “the perfection of the world,” or as we might more modestly translate it, “the establishment of society.”³¹ In both biblical and rabbinic thought, Judaism is actively concerned with society as well as self. This is implicit in the very concepts of mitzvah and halakhah – of religious truth as expressed not only or even primarily in terms of personal experience, but also in terms of *law*. Law governs communities. It creates societies. And it is this fact that has become intensely problematic in the modern world.
+***TIKKUN OLAM* AND RELIGIOUS ZIONISM**
+Arising immediately out of this is what Maimonides listed as one of the aims of the halakhic system, *tikkun olam*, “the perfection of the world,” or as we might more modestly translate it, “the establishment of society.”³¹ In both biblical and rabbinic thought, Judaism is actively concerned with society as well as self. This is implicit in the very concepts of mitzvah and halakhah – of religious truth as expressed not only or even primarily in terms of personal experience, but also in terms of *law*. Law governs communities. It creates societies. And it is this fact that has become intensely problematic in the modern world.
 
 footnotes:
 ³¹ M.T. Mamrim 1:2.
@@ -3615,8 +3615,8 @@ Yet again these questions have no immediate and definitive answer, for between t
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/67](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/67)
 
 
-***TIKKUN OLAM*****AND JUDAISM IN THE DIASPORA*****
-*A similar though more complex set of concerns arises out of the place of Judaism in a pluralist diaspora. Here we face an issue whose existential impact is recent even if it arose theoretically more than a century ago. Emancipating societies were in theory secular; in practice their public cultures remained residually Christian. Jews saw their interests best advanced by a more universalistic order. They became passionate advocates of liberalism, socialism and secularism. Many – devotees, observers and critics alike – came to see these causes as in some way essentially “Jewish” without any clear sense of why or how this was so, other than that they were promoted by Jews and were sometimes buttressed by vague references to “the prophetic tradition.”
+***TIKKUN OLAM* AND JUDAISM IN THE DIASPORA**
+A similar though more complex set of concerns arises out of the place of Judaism in a pluralist diaspora. Here we face an issue whose existential impact is recent even if it arose theoretically more than a century ago. Emancipating societies were in theory secular; in practice their public cultures remained residually Christian. Jews saw their interests best advanced by a more universalistic order. They became passionate advocates of liberalism, socialism and secularism. Many – devotees, observers and critics alike – came to see these causes as in some way essentially “Jewish” without any clear sense of why or how this was so, other than that they were promoted by Jews and were sometimes buttressed by vague references to “the prophetic tradition.”
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 68
@@ -4648,8 +4648,8 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/19](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/19)
 
 
-**THE PLACE OF ETHICS IN CONTEMPORARY 
-RELIGIOUS LIFE**
+**THE PLACE OF ETHICS IN CONTEMPORARY** 
+**RELIGIOUS LIFE**
 Which brings us to the third point: With whom, as ministers of religion, *do* we share moral problems? Do we share them with society as a whole, or just with other religious people, or just with people of our own religion, or just with people of our own specific denomination, or just with a minority even of our own congregations: with that small minority which is prepared to give religion the deciding vote in a moral dilemma?
 
 
@@ -5172,8 +5172,8 @@ I am not sure how to answer that question, or even who is best qualified to do s
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/6)
 
 
-*Deriving practical policies from values – 
-the cutting edge of rabbinic thought*
+*Deriving practical policies from values –* 
+*the cutting edge of rabbinic thought*
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 7
@@ -5821,8 +5821,8 @@ His role, once the question has been posed, is to analyse it into its component 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/74](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/74)
 
 
-*And impartiality means no bias to the poor; the rabbinic 
-tradition is for all and is not partisan*
+*And impartiality means no bias to the poor; the rabbinic* 
+*tradition is for all and is not partisan*
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 75
@@ -8619,8 +8619,8 @@ But that is not to deny the enduring value of the book. A sober analyst of the h
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/1](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/1)
 
 
-**Rabbi Joseph 
-B. Soloveitchik’s Early Epistemology**
+**Rabbi Joseph** 
+**B. Soloveitchik’s Early Epistemology**
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 2

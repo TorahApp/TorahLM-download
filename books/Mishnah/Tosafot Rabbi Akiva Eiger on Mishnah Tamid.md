@@ -27,7 +27,7 @@ Version (He): Vilna, 1908-1909 (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:1:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:1:1)
 
 
-[אות א] **תוי"ט ד"ה בבית הניצוץ. לא שמעתי בו טעם.**והראב"ד כתב בשם התוס' דעל שם האור נקראת ניצוץ שהיה עשוי כמין אכסדרא כדאיתא במתני' (פ"א מ"ה) דמסכת מדות:
+[אות א] **תוי"ט ד"ה בבית הניצוץ. לא שמעתי בו טעם.** והראב"ד כתב בשם התוס' דעל שם האור נקראת ניצוץ שהיה עשוי כמין אכסדרא כדאיתא במתני' (פ"א מ"ה) דמסכת מדות:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Tamid 1:1:2
@@ -35,7 +35,7 @@ Version (He): Vilna, 1908-1909 (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:1:2](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:1:2)
 
 
-[אות ב] **תוי"ט ד"ה והרובין. כגון פחותים מי"ג.**ובבאר שבע השיג לנכון דהא מבואר בחולין (דף כ"ד ע"ב) דדוקא בדיעבד עבודתו כשרה משהביא ב' שערות. אבל לכתחלה לא עד שהוא בן עשרים:
+[אות ב] **תוי"ט ד"ה והרובין. כגון פחותים מי"ג.** ובבאר שבע השיג לנכון דהא מבואר בחולין (דף כ"ד ע"ב) דדוקא בדיעבד עבודתו כשרה משהביא ב' שערות. אבל לכתחלה לא עד שהוא בן עשרים:
 
 
 ###### Tosafot Rabbi Akiva Eiger on Mishnah Tamid 1:1:3
@@ -43,7 +43,7 @@ Version (He): Vilna, 1908-1909 (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:1:3](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:1:3)
 
 
-[אות ג] **במשנה ובית כסא של כבוד.**כתב בב"ש די"ל דמש"ה היה שם בה"כ כדי שיטיל מים קודם טבילה מטעמא דתנן (בפ"ח מ"ד) דמקואות דבע"ק שטבל ולא הטיל מים כשיטיל מים טמא. ע"ש:
+[אות ג] **במשנה ובית כסא של כבוד.** כתב בב"ש די"ל דמש"ה היה שם בה"כ כדי שיטיל מים קודם טבילה מטעמא דתנן (בפ"ח מ"ד) דמקואות דבע"ק שטבל ולא הטיל מים כשיטיל מים טמא. ע"ש:
 
 
 
@@ -54,7 +54,7 @@ Version (He): Vilna, 1908-1909 (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/1:3:1)
 
 
-[אות ד] **במשנה לעשות חביתים.**בירוש' (ספ"ק דר"ה) פסיק דאפי' בשבת דמחללים שבת בלילה לדבר שהוא צורך היום:
+[אות ד] **במשנה לעשות חביתים.** בירוש' (ספ"ק דר"ה) פסיק דאפי' בשבת דמחללים שבת בלילה לדבר שהוא צורך היום:
 
 
 
@@ -68,7 +68,7 @@ Version (He): Vilna, 1908-1909 (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/2:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/2:3:1)
 
 
-[אות ה] **תוי"ט ד"ה החלו מעלים. וז"ל בבוקר עורכים עצים.**בספ"ב דיומא מבואר דסידור מערכה כשר בלילה. ובתוספות שם ד"ה איכא דאמרי כתבו דזמנו רק בלילה אבל סידור ב' גזרי עצים זמנו ביום:
+[אות ה] **תוי"ט ד"ה החלו מעלים. וז"ל בבוקר עורכים עצים.** בספ"ב דיומא מבואר דסידור מערכה כשר בלילה. ובתוספות שם ד"ה איכא דאמרי כתבו דזמנו רק בלילה אבל סידור ב' גזרי עצים זמנו ביום:
 
 
 
@@ -82,5 +82,5 @@ Version (He): Vilna, 1908-1909 (Segments: 6, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/3:7:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Tamid/r/3:7:1)
 
 
-[אות ו] **תוי"ט ד"ה לא היה שוחט. מצאתי כתוב.**וכן כתב להדיא בתוספת יומא (דף כט ע"א).
+[אות ו] **תוי"ט ד"ה לא היה שוחט. מצאתי כתוב.** וכן כתב להדיא בתוספת יומא (דף כט ע"א).
 

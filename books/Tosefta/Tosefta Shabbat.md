@@ -127,7 +127,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Shabbat/r/1:9](https://torahapp.org/share/book/Tosefta%20Shabbat/r/1:9)
 
 
-אמרו ב"ש לב"ה אי אתם מודים שאין צולין בשר וביצה בע"ש עם חשיכה אלא כדי שיצולו אף דיו סמנין וכרשינין וכיוצא בהן אמרו להם ב"ה אי אתם מודים שטוענים קורות בית הבד ותולין עיגולי הגת ע"ש עם חשיכה אף דיו סמנין וכרשינין וכיוצא בהן אלו עמדו בתשובתן ואלו עמדו בתשובתן אלא שב"ש אומרים (שמות כ׳:ט׳) ששת ימים תעבוד ועשית כל מלאכתך שתהא כל מלאכתך גמורה מע"ש ובה"א (שמות כ״ג:י״ב) ששת ימים תעשה מלאכה [עושה] אתה כל ששה.
+אמרו ב"ש לב"ה אי אתם מודים שאין צולין בשר וביצה בע"ש עם חשיכה אלא כדי שיצולו אף דיו סמנין וכרשינין וכיוצא בהן אמרו להם ב"ה אי אתם מודים שטוענים קורות בית הבד ותולין עיגולי הגת ע"ש עם חשיכה אף דיו סמנין וכרשינין וכיוצא בהן אלו עמדו בתשובתן ואלו עמדו בתשובתן אלא שב"ש אומרים (שמות כ׳:ט׳) ששת ימים תעבוד ועשית כל מלאכתך שתהא כל מלאכתך גמורה מע"ש ובה"א (שמות כ״ג:י״ב) ששת ימים תעשה (מלאכה) [עושה] אתה כל ששה.
 
 
 Said Beit Shammai to Beit Hillel, "Do you not concede that meat and eggs may not be roasted on Erev Shabbat at dusk unless there is enough [time] for them to be [completely] roasted [by nightfall]? [Thus,] even ink, herbs, and vetch, and the like [must be fully soaked in water before nightfall (see Shab. 1:5)]." Beit Hillel said to them, "Do you not concede that beams may be laid down in an olive press and rollers suspended in a wine press on Erev Shabbat at dusk? [Thus,] even ink, herbs, and vetch, and the like." These stood behind their response and those stood behind their response, except that Beit Shammai say (Ex. 20:9), "Six days you shall labor and do all your work" -- that all your work be completed from [before] Erev Shabbat. And Beit Hillel say (Ex. 23:12), "Six days shall you do your work" -- that *you* shall do it all six days (but once a process has begun, it may continue on its own during the Sabbath).
@@ -1808,7 +1808,7 @@ R. Aha said in the name of R. Akiva. Behold, it says: “If a thief is found tun
 [https://torahapp.org/share/book/Tosefta%20Shabbat/r/17:8](https://torahapp.org/share/book/Tosefta%20Shabbat/r/17:8)
 
 
-אין מטבילין את המים ביו"ט ואין משיקין את המים בכלי אבן לטהרן בשבת דברי ר' וחכ"א מטבילין את המים ביו"ט ואין ומשיקין את המים בכלי אבן לטהרן אבל לא להטבילן כלים שנטמאו באב הטומאה אין מטבילין אותן ביו"ט ואצ"ל בשבת אבל ממלא הוא כוס [או] דלי או קיתון לשתות ומחשב עליהן ומטבילן טובל כדרכו מטומאה חמורה ואצ"ל מטומאה קלה.
+אין מטבילין את המים ביו"ט ואין משיקין את המים בכלי אבן לטהרן בשבת דברי ר' וחכ"א מטבילין את המים ביו"ט (ואין) ומשיקין את המים בכלי אבן לטהרן אבל לא להטבילן כלים שנטמאו באב הטומאה אין מטבילין אותן ביו"ט ואצ"ל בשבת אבל ממלא הוא כוס [או] דלי או קיתון לשתות ומחשב עליהן ומטבילן טובל כדרכו מטומאה חמורה ואצ"ל מטומאה קלה.
 
 
 ###### Tosefta Shabbat 17:9

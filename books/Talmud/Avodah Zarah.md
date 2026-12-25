@@ -40,7 +40,7 @@ Version (En): William Davidson Edition - English (Segments: 2126, License: CC-BY
 **גְּמָ׳** רַב וּשְׁמוּאֵל, חַד תָּנֵי ״אֵידֵיהֶן״, וְחַד תָּנֵי ״עֵידֵיהֶן״. מַאן דְּתָנֵי ״אֵידֵיהֶן״ לָא מִשְׁתַּבַּשׁ, וּמַאן דְּתָנֵי ״עֵידֵיהֶן״ לָא מִשְׁתַּבַּשׁ.
 
 
-**GEMARA:** **Rav and Shmuel** disagree with regard to the correct version of the text of the mishna. **One teaches** the term meaning: Their festivals, as ***eideihen*,** spelled with an *alef* as the first letter, **and one teaches *eideihen*** with an *ayin* as the first letter. The Gemara comments: **The one who teaches *eideihen*** with an *alef* **is not mistaken, and the one who teaches *eideihen*** with an *ayin* **is not mistaken,** as there is support for each version of the term.
+**GEMARA: Rav and Shmuel** disagree with regard to the correct version of the text of the mishna. **One teaches** the term meaning: Their festivals, as ***eideihen*,** spelled with an *alef* as the first letter, **and one teaches *eideihen*** with an *ayin* as the first letter. The Gemara comments: **The one who teaches *eideihen*** with an *alef* **is not mistaken, and the one who teaches *eideihen*** with an *ayin* **is not mistaken,** as there is support for each version of the term.
 
 
 ###### Avodah Zarah 2a:3
@@ -1976,7 +1976,7 @@ But if they performed their sins **in public,** society **does not accept them. 
 **מַתְנִי׳** רַבִּי יִשְׁמָעֵאל אוֹמֵר: שְׁלֹשָׁה לִפְנֵיהֶם וּשְׁלֹשָׁה לְאַחֲרֵיהֶם — אָסוּר, וַחֲכָמִים אוֹמְרִים: לִפְנֵי אֵידֵיהֶן — אָסוּר, לְאַחַר אֵידֵיהֶן — מוּתָּר.
 
 
-**MISHNA:** **Rabbi Yishmael says:** On **the three** days **before** the festivals of gentiles **and** on **the three** days **after them,** it is **prohibited** to engage in business with those gentiles. **And the Rabbis say:** It is **prohibited** to engage in business with them **before their festivals,** but it is **permitted** to engage in business with them **after their festivals.**
+**MISHNA: Rabbi Yishmael says:** On **the three** days **before** the festivals of gentiles **and** on **the three** days **after them,** it is **prohibited** to engage in business with those gentiles. **And the Rabbis say:** It is **prohibited** to engage in business with them **before their festivals,** but it is **permitted** to engage in business with them **after their festivals.**
 
 
 ###### Avodah Zarah 7b:3
@@ -1987,7 +1987,7 @@ But if they performed their sins **in public,** society **does not accept them. 
 **גְּמָ׳** אָמַר רַב תַּחְלִיפָא בַּר אַבְדִּימִי אָמַר שְׁמוּאֵל: נוֹצְרִי, לְדִבְרֵי רַבִּי יִשְׁמָעֵאל לְעוֹלָם אָסוּר.
 
 
-**GEMARA:** **Rav Taḥlifa bar Avdimi says** that **Shmuel says:** With regard to **a Christian, according to the statement of Rabbi Yishmael it is always prohibited** for a Jew to engage in business with him. Since his festival takes place every Sunday and the three days before and after Sunday constitute the entire week, one cannot engage in business with a Christian on any day of the week.
+**GEMARA: Rav Taḥlifa bar Avdimi says** that **Shmuel says:** With regard to **a Christian, according to the statement of Rabbi Yishmael it is always prohibited** for a Jew to engage in business with him. Since his festival takes place every Sunday and the three days before and after Sunday constitute the entire week, one cannot engage in business with a Christian on any day of the week.
 
 
 ###### Avodah Zarah 7b:4
@@ -2210,7 +2210,7 @@ Similarly, **Rav Ḥiyya bar Ashi says** that **Rav says: Although** the Sages *
 **מַתְנִי׳** וְאֵלּוּ אֵידֵיהֶן שֶׁל גּוֹיִם — קָלֶנְדָּא, וּסְטַרְנוּרָא, וְקַרְטֵיסִים, וְיוֹם גְּנוּסְיָא שֶׁל מַלְכֵיהֶם, וְיוֹם הַלֵּידָה, וְיוֹם הַמִּיתָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: כׇּל מִיתָה שֶׁיֵּשׁ בָּהּ שְׂרֵיפָה — יֵשׁ בָּהּ עֲבוֹדָה זָרָה, וְשֶׁאֵין בָּהּ שְׂרֵיפָה — אֵין בָּהּ עֲבוֹדָה זָרָה. אֲבָל יוֹם תִּגְלַחַת זְקָנוֹ וּבְלוֹרִיתוֹ, וְיוֹם שֶׁעָלָה בּוֹ מִן הַיָּם, וְיוֹם שֶׁיָּצָא מִבֵּית הָאֲסוּרִין, וְגוֹי שֶׁעָשָׂה מִשְׁתֶּה לִבְנוֹ — אֵינוֹ אָסוּר אֶלָּא אוֹתוֹ הַיּוֹם וְאוֹתוֹ הָאִישׁ בִּלְבַד.
 
 
-**MISHNA:** **And these are the festivals of gentiles: Kalenda, Saturnalia, and Kratesis, and the day of the festival of their kings, and the birthday** of the king, **and** the anniversary of **the day of the death** of the king. This is **the statement of Rabbi Meir. And the Rabbis say: Every death that includes** public **burning** is a festival that **includes idol worship, and** any death **that does not include** public **burning** is **not** a festival that **includes idol worship. But** in the case of **the day of shaving his,** i.e., a gentile’s, **beard and his locks, and the day of** his **ascent from the sea, and the day that he left prison, and** also in the case of **a gentile who prepared** a wedding **feast for his son** and celebrates on that day, engaging in business **is prohibited only** on **that day and** with **that man.**
+**MISHNA: And these are the festivals of gentiles: Kalenda, Saturnalia, and Kratesis, and the day of the festival of their kings, and the birthday** of the king, **and** the anniversary of **the day of the death** of the king. This is **the statement of Rabbi Meir. And the Rabbis say: Every death that includes** public **burning** is a festival that **includes idol worship, and** any death **that does not include** public **burning** is **not** a festival that **includes idol worship. But** in the case of **the day of shaving his,** i.e., a gentile’s, **beard and his locks, and the day of** his **ascent from the sea, and the day that he left prison, and** also in the case of **a gentile who prepared** a wedding **feast for his son** and celebrates on that day, engaging in business **is prohibited only** on **that day and** with **that man.**
 
 
 ###### Avodah Zarah 8a:6
@@ -2221,7 +2221,7 @@ Similarly, **Rav Ḥiyya bar Ashi says** that **Rav says: Although** the Sages *
 **גְּמָ׳** אָמַר רַב חָנָן בַּר רָבָא: קָלֶנְדָּא — שְׁמוֹנָה יָמִים אַחַר תְּקוּפָה, סְטַרְנוּרָא — שְׁמוֹנָה יָמִים לִפְנֵי תְּקוּפָה, וְסִימָנָךְ — ״אָחוֹר וָקֶדֶם צַרְתָּנִי וְגוֹ׳״.
 
 
-**GEMARA:** **Rav Ḥanan bar Rava says:** When are these festivals celebrated? **Kalenda** is celebrated during the **eight days after** the winter **solstice,** and **Saturnalia** is celebrated during the **eight days before** the winter **solstice. And your mnemonic** to remember which festival is that the one that occurs after the solstice is mentioned first in the mishna, and the festival that takes place before the solstice is mentioned after, as in the verse: **“You have hemmed me in behind and before,** and laid Your Hand upon me” (Psalms 139:5), where the word “before” appears after the term “behind.”
+**GEMARA: Rav Ḥanan bar Rava says:** When are these festivals celebrated? **Kalenda** is celebrated during the **eight days after** the winter **solstice,** and **Saturnalia** is celebrated during the **eight days before** the winter **solstice. And your mnemonic** to remember which festival is that the one that occurs after the solstice is mentioned first in the mishna, and the festival that takes place before the solstice is mentioned after, as in the verse: **“You have hemmed me in behind and before,** and laid Your Hand upon me” (Psalms 139:5), where the word “before” appears after the term “behind.”
 
 
 ###### Avodah Zarah 8a:7
@@ -3466,7 +3466,7 @@ The *baraita* continues: If **a thorn became imbedded** in one’s foot while he
 מַעְיָין הַמּוֹשֵׁךְ לִפְנֵי עֲבוֹדָה זָרָה — לֹא יִשְׁחֶה וְיִשְׁתֶּה, מִפְּנֵי שֶׁנִּרְאֶה כְּמִשְׁתַּחֲוֶה לַעֲבוֹדָה זָרָה, וְאִם אֵינוֹ נִרְאֶה — מוּתָּר. פַּרְצוּפוֹת הַמְקַלְּחִין מַיִם לִכְרַכִּין — לֹא יַנִּיחַ פִּיו עַל פִּיהֶם וְיִשְׁתֶּה, מִפְּנֵי שֶׁנִּרְאֶה כִּמְנַשֵּׁק לַעֲבוֹדָה זָרָה. כַּיּוֹצֵא בּוֹ — לֹא יַנִּיחַ פִּיו עַל סִילוֹן וְיִשְׁתֶּה, מִפְּנֵי הַסַּכָּנָה.
 
 
-Likewise, if there is **a spring that runs before** an object of **idol worship,** one **may not bend down and drink** from it, **because he appears to be bowing down to** the object of **idol worship; but if he is not seen,** it is **permitted.** With regard to figures of human **faces [*partzufot*] that spray water in the cities,** i.e., fountains, **one may not place his mouth on the mouths of** the figures **and drink, because he appears to be kissing** the object of **idol worship. Similarly, one may not place his mouth on a pipe [*sillon*] and drink,**here **due to the danger** that this practice poses.
+Likewise, if there is **a spring that runs before** an object of **idol worship,** one **may not bend down and drink** from it, **because he appears to be bowing down to** the object of **idol worship; but if he is not seen,** it is **permitted.** With regard to figures of human **faces [*partzufot*] that spray water in the cities,** i.e., fountains, **one may not place his mouth on the mouths of** the figures **and drink, because he appears to be kissing** the object of **idol worship. Similarly, one may not place his mouth on a pipe [*sillon*] and drink,** here **due to the danger** that this practice poses.
 
 
 ###### Avodah Zarah 12a:10
@@ -3579,7 +3579,7 @@ This **supports** the opinion of **Rabbi Ḥanina, as Rabbi Ḥanina says:** In 
 **גְּמָ׳** אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: לֹא שָׁנוּ אֶלָּא מְעוּטָּרוֹת בְּוֶורֶד וַהֲדַס, דְּקָא מִתְהֲנֵי מֵרֵיחָא, אֲבָל מְעוּטָּרוֹת בְּפֵירוֹת — מוּתָּרוֹת. מַאי טַעְמָא? דְּאָמַר קְרָא: ״לֹא יִדְבַּק בְּיָדְךָ מְאוּמָה מִן הַחֵרֶם״, נֶהֱנֶה הוּא דְּאָסוּר,
 
 
-**GEMARA:** **Rabbi Shimon ben Lakish says: They taught** that buying is prohibited **only** in the case of stores that are **adorned with roses and myrtle, as one derives benefit from** their **smell** and they serve as offerings to objects of idol worship. **But** with regard to stores that are **adorned with fruit,** it is **permitted** to buy from them. **What is the reason** that they are permitted? **As the verse states: “And there shall cleave nothing dedicated to your hand”** (Deuteronomy 13:18), i.e., the items dedicated to idol worship. From here it is derived that **it is prohibited** to **derive benefit** from idol worship,
+**GEMARA: Rabbi Shimon ben Lakish says: They taught** that buying is prohibited **only** in the case of stores that are **adorned with roses and myrtle, as one derives benefit from** their **smell** and they serve as offerings to objects of idol worship. **But** with regard to stores that are **adorned with fruit,** it is **permitted** to buy from them. **What is the reason** that they are permitted? **As the verse states: “And there shall cleave nothing dedicated to your hand”** (Deuteronomy 13:18), i.e., the items dedicated to idol worship. From here it is derived that **it is prohibited** to **derive benefit** from idol worship,
 
 
 
@@ -3882,7 +3882,7 @@ The Gemara relates: **Rabbi Ya’akov bought sandals** and **Rabbi Yirmeya bough
 **מַתְנִי׳** אֵלּוּ דְּבָרִים אֲסוּרִים לִמְכּוֹר לְגוֹי: אִצְטְרוֹבְלִין, וּבְנוֹת שׁוּחַ, וּפְטוֹטָרוֹת, וּלְבוֹנָה, וְתַרְנְגוֹל הַלָּבָן. רַבִּי יְהוּדָה אוֹמֵר: מוּתָּר לִמְכּוֹר לוֹ תַּרְנְגוֹל לָבָן בֵּין הַתַּרְנְגוֹלִין, וּבִזְמַן שֶׁהוּא בִּפְנֵי עַצְמוֹ — קוֹטֵעַ אֶת אֶצְבָּעוֹ וּמוֹכְרוֹ לוֹ, לְפִי שֶׁאֵין מַקְרִיבִים חָסֵר לַעֲבוֹדָה זָרָה.
 
 
-**MISHNA:** **These are the items that** it is **prohibited to sell to a gentile** at any time of year, as they are used specifically for idol worship: ***Itzterubalin*, *benot shuaḥ*, *petotarot*, frankincense, and a white rooster. Rabbi Yehuda says:** It is **permitted to sell a white rooster to** a gentile provided that it is sold **along with** other types of **roosters. But when it is** sold **by itself, one** should **cut off its toe and sell it to** the gentile, **because** they **do not sacrifice a defective** animal **to** their object of **idol worship.**
+**MISHNA: These are the items that** it is **prohibited to sell to a gentile** at any time of year, as they are used specifically for idol worship: ***Itzterubalin*, *benot shuaḥ*, *petotarot*, frankincense, and a white rooster. Rabbi Yehuda says:** It is **permitted to sell a white rooster to** a gentile provided that it is sold **along with** other types of **roosters. But when it is** sold **by itself, one** should **cut off its toe and sell it to** the gentile, **because** they **do not sacrifice a defective** animal **to** their object of **idol worship.**
 
 
 ###### Avodah Zarah 13b:12
@@ -4590,7 +4590,7 @@ It was stated that if a fattened ox is kept for a sufficient amount of time with
 **מַתְנִי׳** אֵין מוֹכְרִין לָהֶם דּוּבִּין וַאֲרָיוֹת וְכׇל דָּבָר שֶׁיֵּשׁ בּוֹ נֶזֶק לָרַבִּים. אֵין בּוֹנִין עִמָּהֶם בָּסִילְקֵי, גַּרְדּוֹם, אִיצְטַדְיָיא, וּבִימָה, אֲבָל בּוֹנִין עִמָּהֶם בִּימוֹסְיָאוֹת וּבֵית מֶרְחֲצָאוֹת. הִגִּיעַ לְכִיפָּה שֶׁמַּעֲמִידִין בָּהּ עֲבוֹדָה זָרָה — אָסוּר לִבְנוֹת.
 
 
-**MISHNA:** **One may not sell bears, or lions, or any item that can cause injury to the public, to** gentiles. **One may not build with them a basilica [*basileki*], a tribunal [*gardom*], a stadium [*itztadeyya*], or a platform. But one may build with them small platforms [*bimmusiot*] and bathhouses.** Even in this case, once **he reaches the arched chamber** in the bath **where** the gentiles **put up** objects of **idol worship, it is prohibited to build** it.
+**MISHNA: One may not sell bears, or lions, or any item that can cause injury to the public, to** gentiles. **One may not build with them a basilica [*basileki*], a tribunal [*gardom*], a stadium [*itztadeyya*], or a platform. But one may build with them small platforms [*bimmusiot*] and bathhouses.** Even in this case, once **he reaches the arched chamber** in the bath **where** the gentiles **put up** objects of **idol worship, it is prohibited to build** it.
 
 
 ###### Avodah Zarah 16a:14
@@ -4601,7 +4601,7 @@ It was stated that if a fattened ox is kept for a sufficient amount of time with
 **גְּמָ׳** אָמַר רַב חָנִין בַּר רַב חִסְדָּא, וְאָמְרִי לַהּ אָמַר רַב חָנָן בַּר רָבָא אָמַר רַב: חַיָּה גַּסָּה הֲרֵי הִיא כִּבְהֵמָה דַּקָּה לְפִירְכּוּס, אֲבָל לֹא לִמְכִירָה.
 
 
-**GEMARA:** **Rav Ḥanin bar Rav Ḥisda says, and some say Rav Ḥanan bar Rava says** that **Rav says:** The status of **a large beast is like** that of **small livestock with regard to a spasm [*lefirkus*],** i.e., the symptoms of vitality required at the time of slaughtering. If an animal in danger of dying was slaughtered but did not display any spasmodic movement when it was slaughtered, it is not kosher. If it did spasm after being slaughtered, its meat is kosher **But** its status is **not** the same as that of small livestock **with regard to** its **sale.** Rather it is considered like large livestock, and therefore its sale to gentiles is always prohibited.
+**GEMARA: Rav Ḥanin bar Rav Ḥisda says, and some say Rav Ḥanan bar Rava says** that **Rav says:** The status of **a large beast is like** that of **small livestock with regard to a spasm [*lefirkus*],** i.e., the symptoms of vitality required at the time of slaughtering. If an animal in danger of dying was slaughtered but did not display any spasmodic movement when it was slaughtered, it is not kosher. If it did spasm after being slaughtered, its meat is kosher **But** its status is **not** the same as that of small livestock **with regard to** its **sale.** Rather it is considered like large livestock, and therefore its sale to gentiles is always prohibited.
 
 
 ###### Avodah Zarah 16a:15
@@ -5920,7 +5920,7 @@ The psalm continues: **“Depart from evil, and do good;** seek peace and pursue
 **מַתְנִי׳** וְאֵין עוֹשִׂין תַּכְשִׁיטִין לַעֲבוֹדָה זָרָה, קַטְלָאוֹת וּנְזָמִים וְטַבָּעוֹת. רַבִּי אֱלִיעֶזֶר אוֹמֵר: בְּשָׂכָר מוּתָּר. אֵין מוֹכְרִין לָהֶם בִּמְחוּבָּר לַקַּרְקַע, אֲבָל מוֹכֵר הוּא מִשֶּׁיִּקָּצֵץ. רַבִּי יְהוּדָה אוֹמֵר: מוֹכֵר הוּא עַל מְנָת לָקוֹץ.
 
 
-**MISHNA:** **And one may not fashion jewelry for** an object of **idol worship,** and this applies to jewelry such as **necklaces [*katla’ot*], nose rings, and rings. Rabbi Eliezer says:** If one fashions them in exchange **for payment,** it is **permitted.** The mishna returns to the issue of selling items to gentiles: **One may not sell to** a gentile any item **that is attached to the ground, but one may sell** such an item **once it is severed** from the ground. **Rabbi Yehuda says:** It is not necessary to sever the item from the ground; rather, **one may sell it on the condition that it be severed.**
+**MISHNA: And one may not fashion jewelry for** an object of **idol worship,** and this applies to jewelry such as **necklaces [*katla’ot*], nose rings, and rings. Rabbi Eliezer says:** If one fashions them in exchange **for payment,** it is **permitted.** The mishna returns to the issue of selling items to gentiles: **One may not sell to** a gentile any item **that is attached to the ground, but one may sell** such an item **once it is severed** from the ground. **Rabbi Yehuda says:** It is not necessary to sever the item from the ground; rather, **one may sell it on the condition that it be severed.**
 
 
 ###### Avodah Zarah 19b:16
@@ -6278,7 +6278,7 @@ The Gemara suggests a resolution: **Come** and **hear, as it is taught** in a *b
 **מַתְנִי׳** אֵין מַשְׂכִּירִין לָהֶם בָּתִּים בְּאֶרֶץ יִשְׂרָאֵל, וְאֵין צָרִיךְ לוֹמַר שָׂדוֹת, וּבְסוּרְיָא
 
 
-**MISHNA:** **One may not rent a house to** a gentile **in Eretz Yisrael, and needless to say** one may not rent **fields** to them, as explained in the Gemara. **And in Syria**
+**MISHNA: One may not rent a house to** a gentile **in Eretz Yisrael, and needless to say** one may not rent **fields** to them, as explained in the Gemara. **And in Syria**
 
 
 
@@ -6314,7 +6314,7 @@ The Gemara suggests a resolution: **Come** and **hear, as it is taught** in a *b
 **גְּמָ׳** מַאי ״אֵין צָרִיךְ לוֹמַר שָׂדוֹת״? אִילֵּימָא מִשּׁוּם דְּאִית בַּהּ תַּרְתֵּי: חֲדָא, חֲנָיַית קַרְקַע; וַחֲדָא, דְּקָא מַפְקַע לַהּ מִמַּעֲשֵׂר.
 
 
-**GEMARA:** **What** is the meaning of the mishna’s statement: **Needless to say** one may not allow gentiles to rent **fields?** Why is the *halakha* with regard to fields more obvious than the *halakha* of houses? **If we say** that it is **because** allowing a gentile to rent a field **entails two** problems, **one** of which is aiding gentiles in **encamping** in the **land, and** the other **one** is **that** doing so **releases** the land **from** the mitzva of separating **tithe,** this cannot be correct.
+**GEMARA: What** is the meaning of the mishna’s statement: **Needless to say** one may not allow gentiles to rent **fields?** Why is the *halakha* with regard to fields more obvious than the *halakha* of houses? **If we say** that it is **because** allowing a gentile to rent a field **entails two** problems, **one** of which is aiding gentiles in **encamping** in the **land, and** the other **one** is **that** doing so **releases** the land **from** the mitzva of separating **tithe,** this cannot be correct.
 
 
 ###### Avodah Zarah 21a:4
@@ -6614,7 +6614,7 @@ The Gemara rejects this proof: **Say the last clause: If** they **came to calcul
 מַתְנִי׳ **אֵין מַעֲמִידִין** בְּהֵמָה בְּפוּנְדְּקָאוֹת שֶׁל גּוֹיִם, מִפְּנֵי שֶׁחֲשׁוּדִין עַל הָרְבִיעָה, וְלֹא תִּתְיַיחֵד אִשָּׁה עִמָּהֶן, מִפְּנֵי שֶׁחֲשׁוּדִין עַל הָעֲרָיוֹת, וְלֹא יִתְיַיחֵד אָדָם עִמָּהֶן, מִפְּנֵי שֶׁחֲשׁוּדִין עַל שְׁפִיכוּת דָּמִים.
 
 
-**MISHNA:** **One may not keep an animal in the inns [*befundekaot*] of gentiles because they are suspected of bestiality.** Since even gentiles are prohibited from engaging in bestiality, a Jew who places his animal there is guilty of violating the prohibition: “You shall not put a stumbling block before the blind” (Leviticus 19:14). **And a woman may not seclude herself with** gentiles **because they are suspected of** engaging in **forbidden sexual relations. And** any **person may not seclude himself with** gentiles **because they are suspected of bloodshed.**
+**MISHNA: One may not keep an animal in the inns [*befundekaot*] of gentiles because they are suspected of bestiality.** Since even gentiles are prohibited from engaging in bestiality, a Jew who places his animal there is guilty of violating the prohibition: “You shall not put a stumbling block before the blind” (Leviticus 19:14). **And a woman may not seclude herself with** gentiles **because they are suspected of** engaging in **forbidden sexual relations. And** any **person may not seclude himself with** gentiles **because they are suspected of bloodshed.**
 
 
 
@@ -6763,7 +6763,7 @@ The Gemara asks: With regard to **female** animals **with females, what is the r
 רָבִינָא אָמַר: לָא קַשְׁיָא — הָא לְכַתְּחִלָּה, הָא דִּיעֲבַד.
 
 
-§ The Gemara cites another resolution of the apparent contradiction between the mishna, which rules that gentiles are suspected of bestiality, and the *baraita*, which permits an animal purchased from gentiles to be sacrificed as an offering. **Ravina said** that it **is not difficult; this** mishna issues its ruling with regard to the *halakha **ab initio*****,** while **that** *baraita* is referring to the *halakha* **after the fact.**
+§ The Gemara cites another resolution of the apparent contradiction between the mishna, which rules that gentiles are suspected of bestiality, and the *baraita*, which permits an animal purchased from gentiles to be sacrificed as an offering. **Ravina said** that it **is not difficult; this** mishna issues its ruling with regard to the *halakha **ab initio***, while **that** *baraita* is referring to the *halakha* **after the fact.**
 
 
 ###### Avodah Zarah 23a:2
@@ -7804,7 +7804,7 @@ With regard to these two anecdotes, the Gemara comments: **Come** and **see what
 **מַתְנִי׳** בַּת יִשְׂרָאֵל לֹא תְּיַילֵּד אֶת הַנׇּכְרִית, מִפְּנֵי שֶׁמְּיַלֶּדֶת בֵּן לַעֲבוֹדָה זָרָה, אֲבָל נׇכְרִית מְיַלֶּדֶת בַּת יִשְׂרָאֵל. בַּת יִשְׂרָאֵל לֹא תָּנִיק בְּנָהּ שֶׁל נׇכְרִית, אֲבָל נׇכְרִית מְנִיקָה בְּנָהּ שֶׁל יִשְׂרָאֵל בִּרְשׁוּתָהּ.
 
 
-**MISHNA:** **A Jewish woman may not deliver** the child of **a gentile woman, because** in doing so **she is delivering a child** who will engage in **idol worship. But** one **may** allow **a gentile woman** to **deliver** the child of **a Jewish woman.** Similarly, **a Jewish woman may not nurse the child of a gentile woman, but** one **may** allow **a gentile woman** to **nurse the child of a Jewish woman** while the gentile woman is **on** the Jewish woman’s **property.**
+**MISHNA: A Jewish woman may not deliver** the child of **a gentile woman, because** in doing so **she is delivering a child** who will engage in **idol worship. But** one **may** allow **a gentile woman** to **deliver** the child of **a Jewish woman.** Similarly, **a Jewish woman may not nurse the child of a gentile woman, but** one **may** allow **a gentile woman** to **nurse the child of a Jewish woman** while the gentile woman is **on** the Jewish woman’s **property.**
 
 
 ###### Avodah Zarah 26a:5
@@ -8272,7 +8272,7 @@ The Gemara raises a difficulty against this explanation: **And is there anyone w
 **גְּמָ׳** מַאי ״רִיפּוּי מָמוֹן״, וּמַאי ״רִיפּוּי נְפָשׁוֹת״? אִילֵּימָא ״רִיפּוּי מָמוֹן״ בְּשָׂכָר, ״רִיפּוּי נְפָשׁוֹת״ בְּחִנָּם — לִיתְנֵי: מִתְרַפְּאִין מֵהֶן בְּשָׂכָר אֲבָל לֹא בְּחִנָּם!
 
 
-**GEMARA:** **What** is **monetary treatment, and what** is **personal treatment? If we say** that **monetary treatment** is medical attention provided in exchange **for payment,** whereas **personal treatment** is medical attention provided **for free,** then **let** the mishna **teach: One may be treated by** gentiles in exchange **for payment, but not for free.**
+**GEMARA: What** is **monetary treatment, and what** is **personal treatment? If we say** that **monetary treatment** is medical attention provided in exchange **for payment,** whereas **personal treatment** is medical attention provided **for free,** then **let** the mishna **teach: One may be treated by** gentiles in exchange **for payment, but not for free.**
 
 
 ###### Avodah Zarah 27a:17
@@ -9046,7 +9046,7 @@ Rabbi Yishmael **said to him** that it should be read in the feminine: **For you
 **גְּמָ׳** יַיִן מְנָלַן? אָמַר רַבָּה בַּר אֲבוּהּ, אָמַר קְרָא: ״אֲשֶׁר חֵלֶב זְבָחֵימוֹ יֹאכֵלוּ יִשְׁתּוּ יֵין נְסִיכָם״, מָה זֶבַח אָסוּר בַּהֲנָאָה, אַף יַיִן נָמֵי אָסוּר בַּהֲנָאָה.
 
 
-**GEMARA:** **From where do we** derive that **wine** belonging to gentiles is prohibited? **Rabba bar Avuh says** that **the verse states: “Who did eat the fat of their offerings, and drank the wine of their drink-offering”** (Deuteronomy 32:38). This verse juxtaposes the fat of gentile sacrifices to their wine: **Just as** deriving **benefit from** their **offering is prohibited, so too,** deriving **benefit from** their **wine** is **prohibited.**
+**GEMARA: From where do we** derive that **wine** belonging to gentiles is prohibited? **Rabba bar Avuh says** that **the verse states: “Who did eat the fat of their offerings, and drank the wine of their drink-offering”** (Deuteronomy 32:38). This verse juxtaposes the fat of gentile sacrifices to their wine: **Just as** deriving **benefit from** their **offering is prohibited, so too,** deriving **benefit from** their **wine** is **prohibited.**
 
 
 ###### Avodah Zarah 29b:11
@@ -12307,7 +12307,7 @@ The Gemara cites an explanation of this dispute. **Rabba bar bar Ḥana says** t
 **מַתְנִי׳** וְאֵלּוּ מוּתָּרִין בַּאֲכִילָה — חָלָב שֶׁחֲלָבוֹ גּוֹי וְיִשְׂרָאֵל רוֹאֵהוּ, וְהַדְּבַשׁ, וְהַדֻּבְדְּבָנִיּוֹת, אַף עַל פִּי שֶׁמְּנַטְּפִין — אֵין בָּהֶן מִשּׁוּם הֶכְשֵׁר מַשְׁקֶה, וּכְבָשִׁין שֶׁאֵין דַּרְכָּן לָתֵת לְתוֹכָן יַיִן וָחוֹמֶץ, וְטָרִית שֶׁאֵינָהּ טְרוּפָה, וְצִיר שֶׁיֵּשׁ בָּהּ דָּגָה, וְעָלֶה שֶׁל חִילְתִּית, וְזֵיתֵי גְלוּסְקָאוֹת הַמְגוּלְגָּלִין.
 
 
-**MISHNA:** **And these are permitted for consumption: Milk that was milked by a gentile and a Jew watched him** doing so; **and honey; and grape clusters [*davdevaniyyot*]** which, **despite the fact that they are dripping** juice, **are not subject to** the *halakhot* of **susceptibility** to ritual impurity caused by contact with that **liquid; and pickled** vegetables **whose** usual **manner** of preparation **does not** involve **adding wine and vinegar to them; and *tarit*** fish **that is not minced; and brine that has fish in it; and the leaf of a *ḥiltit*** plant; **and rolled olive cakes [*geluskaot*].**
+**MISHNA: And these are permitted for consumption: Milk that was milked by a gentile and a Jew watched him** doing so; **and honey; and grape clusters [*davdevaniyyot*]** which, **despite the fact that they are dripping** juice, **are not subject to** the *halakhot* of **susceptibility** to ritual impurity caused by contact with that **liquid; and pickled** vegetables **whose** usual **manner** of preparation **does not** involve **adding wine and vinegar to them; and *tarit*** fish **that is not minced; and brine that has fish in it; and the leaf of a *ḥiltit*** plant; **and rolled olive cakes [*geluskaot*].**
 
 
 ###### Avodah Zarah 39b:13
@@ -12329,7 +12329,7 @@ The Gemara cites an explanation of this dispute. **Rabba bar bar Ḥana says** t
 **גְּמָ׳** תְּנֵינָא לְהָא דְּתָנוּ רַבָּנַן: יוֹשֵׁב יִשְׂרָאֵל בְּצַד עֶדְרוֹ שֶׁל גּוֹי, וְגוֹי חוֹלֵב וּמֵבִיא לוֹ, וְאֵינוֹ חוֹשֵׁשׁ. הֵיכִי דָמֵי? אִי דְּלֵיכָּא דָּבָר טָמֵא בְּעֶדְרוֹ — פְּשִׁיטָא, וְאִי דְּאִיכָּא דָּבָר טָמֵא בְּעֶדְרוֹ — אַמַּאי?
 
 
-**GEMARA:** **We learn** from the mishna **that which the Sages taught** explicitly in a *baraita*: **A Jew may sit beside a gentile’s flock and** wait while **the gentile milks** his animals **and brings** the milk **to** the Jew, **and he** need **not be concerned,** even if he cannot see the milking process from his seated position. The Gemara asks: **What are the circumstances** of this case? **If** it is known **that there is no non-kosher** animal **in** the gentile’s **flock,** isn’t it **obvious** that the milk is permitted? Why would the *baraita* teach an obvious *halakha*? **And if there is a non-kosher** animal **in his flock,** then **why** is the milk permitted, considering the fact that the Jew could not see the gentile from where he sat?
+**GEMARA: We learn** from the mishna **that which the Sages taught** explicitly in a *baraita*: **A Jew may sit beside a gentile’s flock and** wait while **the gentile milks** his animals **and brings** the milk **to** the Jew, **and he** need **not be concerned,** even if he cannot see the milking process from his seated position. The Gemara asks: **What are the circumstances** of this case? **If** it is known **that there is no non-kosher** animal **in** the gentile’s **flock,** isn’t it **obvious** that the milk is permitted? Why would the *baraita* teach an obvious *halakha*? **And if there is a non-kosher** animal **in his flock,** then **why** is the milk permitted, considering the fact that the Jew could not see the gentile from where he sat?
 
 
 ###### Avodah Zarah 39b:15
@@ -12673,7 +12673,7 @@ The Gemara cites a relevant incident: **The Sages taught: Once Rabbi** Yehuda Ha
 מַתְנִי׳ **כׇּל הַצְּלָמִים** אֲסוּרִין, מִפְּנֵי שֶׁהֵן נֶעֱבָדִין פַּעַם אַחַת בְּשָׁנָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: אֵינוֹ אָסוּר אֶלָּא כֹּל שֶׁיֵּשׁ בְּיָדוֹ מַקֵּל אוֹ צִפּוֹר אוֹ כַדּוּר. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: אַף כֹּל שֶׁיֵּשׁ בְּיָדוֹ כׇּל דָּבָר.
 
 
-**MISHNA:** **All statues are forbidden,** i.e., it is prohibited to derive benefit from them, **because they are worshipped** at least **once a year;** this is **the statement of Rabbi Meir. And the Rabbis say:** The **only** type of statue that is **forbidden** is **any** statue **that has in its hand a staff, or a bird, or an orb,** as these are indications that this statue is designated for idolatry. If the statue is holding a different item, it may be assumed that the statue was fashioned for ornamental purposes and not for worship. **Rabban Shimon ben Gamliel says:** It is prohibited to derive benefit **even** from **any** statue **that has any item** whatsoever **in its hand.**
+**MISHNA: All statues are forbidden,** i.e., it is prohibited to derive benefit from them, **because they are worshipped** at least **once a year;** this is **the statement of Rabbi Meir. And the Rabbis say:** The **only** type of statue that is **forbidden** is **any** statue **that has in its hand a staff, or a bird, or an orb,** as these are indications that this statue is designated for idolatry. If the statue is holding a different item, it may be assumed that the statue was fashioned for ornamental purposes and not for worship. **Rabban Shimon ben Gamliel says:** It is prohibited to derive benefit **even** from **any** statue **that has any item** whatsoever **in its hand.**
 
 
 ###### Avodah Zarah 40b:13
@@ -12684,7 +12684,7 @@ The Gemara cites a relevant incident: **The Sages taught: Once Rabbi** Yehuda Ha
 **גְּמָ׳** אִי דְּנֶעֱבָדִין פַּעַם אַחַת בַּשָּׁנָה, מַאי טַעְמָא דְּרַבָּנַן? אָמַר רַבִּי יִצְחָק בַּר יוֹסֵף אָמַר רַבִּי יוֹחָנָן: בִּמְקוֹמוֹ שֶׁל רַבִּי מֵאִיר הָיוּ עוֹבְדִין אוֹתָהּ פַּעַם אַחַת בַּשָּׁנָה, וְרַבִּי מֵאִיר דְּחָיֵישׁ לְמִיעוּטָא — גָּזַר שְׁאָר מְקוֹמוֹת אַטּוּ אוֹתוֹ מָקוֹם, וְרַבָּנַן דְּלָא חָיְישִׁי לְמִיעוּטָא — לָא גָּזְרוּ שְׁאָר מְקוֹמוֹת אַטּוּ אוֹתוֹ מָקוֹם.
 
 
-**GEMARA:** **If** it is true **that** the statues to which Rabbi Meir is referring **are worshipped** at least **once a year, what is the reason** for the opinion **of the Rabbis,** who permit deriving benefit from them? The Gemara answers: **Rabbi Yitzḥak bar Yosef says** that **Rabbi Yoḥanan says: In Rabbi Meir’s locale,** people **would worship** statues **once a year. And** therefore, **Rabbi Meir, who** maintains that one must be **concerned for a minority** occurrence (see *Yevamot* 61b), **issued a decree** that statues are forbidden even in **other places, due to that locale** where people would worship statues. **And the Rabbis,** by contrast, **who** do **not** maintain that one must be **concerned for a minority** occurrence, **did not issue a decree** that statues are forbidden even in **other places due to that locale.**
+**GEMARA: If** it is true **that** the statues to which Rabbi Meir is referring **are worshipped** at least **once a year, what is the reason** for the opinion **of the Rabbis,** who permit deriving benefit from them? The Gemara answers: **Rabbi Yitzḥak bar Yosef says** that **Rabbi Yoḥanan says: In Rabbi Meir’s locale,** people **would worship** statues **once a year. And** therefore, **Rabbi Meir, who** maintains that one must be **concerned for a minority** occurrence (see *Yevamot* 61b), **issued a decree** that statues are forbidden even in **other places, due to that locale** where people would worship statues. **And the Rabbis,** by contrast, **who** do **not** maintain that one must be **concerned for a minority** occurrence, **did not issue a decree** that statues are forbidden even in **other places due to that locale.**
 
 
 ###### Avodah Zarah 40b:14
@@ -12819,7 +12819,7 @@ With regard to **a crown,** the Sages **initially thought** that it is **merely 
 **גְּמָ׳** אָמַר שְׁמוּאֵל: אֲפִילּוּ שִׁבְרֵי עֲבוֹדָה זָרָה. וְהָאֲנַן תְּנַן: שִׁבְרֵי צְלָמִים!
 
 
-**GEMARA:** **Shmuel says:** It is permitted to derive benefit **even** from **fragments of** objects that have been seen used in **idol worship.** The Gemara asks: **But didn’t we learn** in the mishna that **fragments of** nondescript **statues** are permitted? This indicates that it is prohibited to derive benefit from fragments of idols that were known to be worshipped.
+**GEMARA: Shmuel says:** It is permitted to derive benefit **even** from **fragments of** objects that have been seen used in **idol worship.** The Gemara asks: **But didn’t we learn** in the mishna that **fragments of** nondescript **statues** are permitted? This indicates that it is prohibited to derive benefit from fragments of idols that were known to be worshipped.
 
 
 ###### Avodah Zarah 41a:12
@@ -13879,7 +13879,7 @@ The Gemara comments: **It is taught** in a *baraita* **in accordance with** the 
 **מַתְנִי׳** רַבִּי יוֹסֵי אוֹמֵר: שׁוֹחֵק וְזוֹרֶה לָרוּחַ, אוֹ מֵטִיל לַיָּם. אָמְרוּ לוֹ: אַף הוּא נַעֲשֶׂה זֶבֶל, שֶׁנֶּאֱמַר: ״לֹא יִדְבַּק בְּיָדְךָ מְאוּמָה מִן הַחֵרֶם״.
 
 
-**MISHNA:** **Rabbi Yosei says:** When one encounters an idol, he should **grind** the idol **and throw** the dust **to the wind or cast** it **into the sea.** The Rabbis **said to him:** What is the good of that? **That also** gives a Jew benefit from the idol, as it **becomes fertilizer** for his crops, **and** deriving any kind of benefit is prohibited, as **it is stated:** “And **nothing of the proscribed items shall cleave to your hand”** (Deuteronomy 13:18).
+**MISHNA: Rabbi Yosei says:** When one encounters an idol, he should **grind** the idol **and throw** the dust **to the wind or cast** it **into the sea.** The Rabbis **said to him:** What is the good of that? **That also** gives a Jew benefit from the idol, as it **becomes fertilizer** for his crops, **and** deriving any kind of benefit is prohibited, as **it is stated:** “And **nothing of the proscribed items shall cleave to your hand”** (Deuteronomy 13:18).
 
 
 ###### Avodah Zarah 43b:20
@@ -13890,7 +13890,7 @@ The Gemara comments: **It is taught** in a *baraita* **in accordance with** the 
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶם רַבִּי יוֹסֵי, וַהֲלֹא כְּבָר נֶאֱמַר: ״וְאֶת חַטַּאתְכֶם
 
 
-**GEMARA:** **It is taught** in a *baraita* (*Tosefta* 3:16): **Rabbi Yosei said to them: But isn’t it already stated: “And your sin,**
+**GEMARA: It is taught** in a *baraita* (*Tosefta* 3:16): **Rabbi Yosei said to them: But isn’t it already stated: “And your sin,**
 
 
 
@@ -15245,7 +15245,7 @@ The Gemara suggests a different answer to the problem of enlarging the space use
 **גְּמָ׳** אָמַר רַב: הַמִּשְׁתַּחֲוֶה לְבַיִת — אֲסָרוֹ. אַלְמָא קָסָבַר תָּלוּשׁ וּלְבַסּוֹף חִבְּרוֹ כְּתָלוּשׁ דָּמֵי, וְהָאֲנַן ״בְּנָאוֹ״ תְּנַן!
 
 
-**GEMARA:** **Rav says: One who bows to a house has rendered it forbidden.** The Gemara infers: **Evidently,** Rav **holds** that an item that was **detached and** that **one subsequently attached is considered as** if it were still **detached.** Consequently, a house, which is attached to the ground but was built with materials that were detached from the ground, can become forbidden through worship. The Gemara asks: **But didn’t we learn** in the mishna that if a house was initially **built** for the purpose of idol worship, it is forbidden? This indicates that the house becomes forbidden only when it is initially constructed for idolatrous purposes.
+**GEMARA: Rav says: One who bows to a house has rendered it forbidden.** The Gemara infers: **Evidently,** Rav **holds** that an item that was **detached and** that **one subsequently attached is considered as** if it were still **detached.** Consequently, a house, which is attached to the ground but was built with materials that were detached from the ground, can become forbidden through worship. The Gemara asks: **But didn’t we learn** in the mishna that if a house was initially **built** for the purpose of idol worship, it is forbidden? This indicates that the house becomes forbidden only when it is initially constructed for idolatrous purposes.
 
 
 ###### Avodah Zarah 47b:11
@@ -15347,7 +15347,7 @@ The Gemara explains Rabbi Ami’s ruling: **Lest you say** that **since one plas
 **מַתְנִי׳** שָׁלֹשׁ אֲשֵׁרוֹת הֵן — אִילָן שֶׁנְּטָעוֹ מִתְּחִלָּה לְשֵׁם עֲבוֹדָה זָרָה, הֲרֵי זוֹ אֲסוּרָה. גִּידְּעוֹ וּפִיסְּלוֹ לְשֵׁם עֲבוֹדָה זָרָה וְהֶחְלִיף — נוֹטֵל מַה שֶׁהֶחְלִיף. הֶעֱמִיד תַּחְתֶּיהָ עֲבוֹדָה זָרָה וּנְטָלָהּ — הֲרֵי זוֹ מוּתֶּרֶת.
 
 
-**MISHNA:** **There are three** types of **trees** that were used as part of idolatrous rites **[*ashera*]: A tree that one initially planted for the sake of idol worship is forbidden,** and one may not derive benefit from any part of the tree. If one **lopped** off part of the trunk of a tree **or trimmed** its branches **for the sake of idol worship,** i.e., to worship that which would regrow there, **and** the tree’s trunk or limbs **regrew, one removes that which has regrown** and burns it. The remainder of the tree is then permitted. If one **erected** an object of **idol worship beneath** a tree **and** subsequently **removed it, it is permitted** to derive benefit from the tree.
+**MISHNA: There are three** types of **trees** that were used as part of idolatrous rites **[*ashera*]: A tree that one initially planted for the sake of idol worship is forbidden,** and one may not derive benefit from any part of the tree. If one **lopped** off part of the trunk of a tree **or trimmed** its branches **for the sake of idol worship,** i.e., to worship that which would regrow there, **and** the tree’s trunk or limbs **regrew, one removes that which has regrown** and burns it. The remainder of the tree is then permitted. If one **erected** an object of **idol worship beneath** a tree **and** subsequently **removed it, it is permitted** to derive benefit from the tree.
 
 
 ###### Avodah Zarah 48a:2
@@ -15479,7 +15479,7 @@ The Gemara explains the other possibility. **If you wish, say** that **the Rabbi
 **מַתְנִי׳** אֵיזוֹ אֲשֵׁרָה? כֹּל שֶׁיֵּשׁ תַּחְתֶּיהָ עֲבוֹדָה זָרָה. רַבִּי שִׁמְעוֹן אוֹמֵר: כֹּל שֶׁעוֹבְדִין אוֹתָהּ. וּמַעֲשֶׂה בְּצַיְדָּן בְּאִילָן שֶׁהָיוּ עוֹבְדִין אוֹתוֹ, וּמָצְאוּ תַּחְתָּיו גַּל. אָמַר לָהֶן רַבִּי שִׁמְעוֹן: בִּדְקוּ אֶת הַגַּל הַזֶּה, וּבְדָקוּהוּ וּמָצְאוּ בּוֹ צוּרָה. אָמַר לָהֶן: הוֹאִיל וְלַצּוּרָה הֵן עוֹבְדִין, נַתִּיר לָהֶן אֶת הָאִילָן.
 
 
-**MISHNA:** **Which** tree **is** deemed forbidden as **an *ashera*? Any** tree **that has** an object of **idol worship beneath it. Rabbi Shimon says: Any** tree **that** people **worship. And** there was **an incident in Tzaidan involving a tree that** people **would worship, and** Jews **found beneath it a heap** of stones. **Rabbi Shimon said to them: Examine this heap** of stones. **And they examined it and found in it** an idolatrous **image.** Rabbi Shimon **said to them: Since** it is **the image** that **they worship, we can permit** use of **the tree to** those who wish to derive benefit from it.
+**MISHNA: Which** tree **is** deemed forbidden as **an *ashera*? Any** tree **that has** an object of **idol worship beneath it. Rabbi Shimon says: Any** tree **that** people **worship. And** there was **an incident in Tzaidan involving a tree that** people **would worship, and** Jews **found beneath it a heap** of stones. **Rabbi Shimon said to them: Examine this heap** of stones. **And they examined it and found in it** an idolatrous **image.** Rabbi Shimon **said to them: Since** it is **the image** that **they worship, we can permit** use of **the tree to** those who wish to derive benefit from it.
 
 
 ###### Avodah Zarah 48a:14
@@ -15625,7 +15625,7 @@ The Gemara answers: **Actually,** it was a case **where there was no other way**
 **מַתְנִי׳** זוֹרְעִין תַּחְתֶּיהָ יְרָקוֹת בִּימוֹת הַגְּשָׁמִים, אֲבָל לֹא בִּימוֹת הַחַמָּה, וְהַחֲזֵירִין לֹא בִּימוֹת הַחַמָּה וְלֹא בִּימוֹת הַגְּשָׁמִים. רַבִּי יוֹסֵי אוֹמֵר: אַף לֹא יְרָקוֹת בִּימוֹת הַגְּשָׁמִים, מִפְּנֵי שֶׁהַנְּבִיָּה נוֹשֶׁרֶת עֲלֵיהֶן וְהֹוָה לָהֶן לְזֶבֶל.
 
 
-**MISHNA:** **One may plant vegetables underneath** an *ashera* **during the rainy season,** as the vegetables do not benefit from its shade; on the contrary, the tree’s foliage prevents the vegetables from being properly irrigated by the rain. **But** one may **not** plant vegetables under an *ashera* **during the summer,** as the shade benefits them. **And lettuce** may not be planted there at all, **neither in the summer nor in the rainy season,** because shade is always beneficial to lettuce. **Rabbi Yosei says:** One may **not** plant **vegetables** under an *ashera* **even during the rainy season, because the** tree’s **foliage [*shehaneviyya*] falls upon them and serves as fertilizer for them.**
+**MISHNA: One may plant vegetables underneath** an *ashera* **during the rainy season,** as the vegetables do not benefit from its shade; on the contrary, the tree’s foliage prevents the vegetables from being properly irrigated by the rain. **But** one may **not** plant vegetables under an *ashera* **during the summer,** as the shade benefits them. **And lettuce** may not be planted there at all, **neither in the summer nor in the rainy season,** because shade is always beneficial to lettuce. **Rabbi Yosei says:** One may **not** plant **vegetables** under an *ashera* **even during the rainy season, because the** tree’s **foliage [*shehaneviyya*] falls upon them and serves as fertilizer for them.**
 
 
 ###### Avodah Zarah 48b:12
@@ -16038,7 +16038,7 @@ The Gemara relates: There was **a certain man,** and it happened **that a barrel
 **מַתְנִי׳** כֵּיצַד מְבַטְּלָהּ? קִירְסֵם וְזֵירֵד, נָטַל מִמֶּנָּה מַקֵּל אוֹ שַׁרְבִיט, אֲפִילּוּ עָלֶה — הֲרֵי זֹה בְּטֵלָה. שִׁיפָּהּ לְצׇרְכָּהּ — אֲסוּרָה, שֶׁלֹּא לְצׇרְכָּהּ — מוּתֶּרֶת.
 
 
-**MISHNA:** **How does one revoke** the idolatrous status of an *ashera*? If a gentile **trimmed** dry wood **or pruned** green wood from the tree for his own benefit, or if he **removed from it a stick, or a rod,** or **even a leaf, he has** thereby **revoked** its idolatrous status, as he has proven that he no longer worships it. If a gentile **shaved down** the tree **for its** own **sake,** to improve its appearance, it remains **prohibited** to derive benefit from it. If he shaved it down **not for its** own **sake,** it is **permitted.**
+**MISHNA: How does one revoke** the idolatrous status of an *ashera*? If a gentile **trimmed** dry wood **or pruned** green wood from the tree for his own benefit, or if he **removed from it a stick, or a rod,** or **even a leaf, he has** thereby **revoked** its idolatrous status, as he has proven that he no longer worships it. If a gentile **shaved down** the tree **for its** own **sake,** to improve its appearance, it remains **prohibited** to derive benefit from it. If he shaved it down **not for its** own **sake,** it is **permitted.**
 
 
 ###### Avodah Zarah 49b:10
@@ -16134,7 +16134,7 @@ The Gemara rejects this suggestion: **No, everyone** agrees that people **worshi
 מַתְנִי׳ **רַבִּי יִשְׁמָעֵאל** אוֹמֵר: שָׁלֹשׁ אֲבָנִים זוֹ בְּצַד זוֹ בְּצַד מַרְקוּלִיס — אֲסוּרוֹת, וּשְׁתַּיִם — מוּתָּרוֹת. וַחֲכָמִים אוֹמְרִים: שֶׁנִּרְאוֹת עִמּוֹ — אֲסוּרוֹת, וְשֶׁאֵין נִרְאוֹת עִמּוֹ — מוּתָּרוֹת.
 
 
-**MISHNA:** **Rabbi Yishmael says: Three stones** that are **adjacent to each other at** the **side of Mercury [*Markulis*] are prohibited,** as that idol was worshipped by tossing stones toward it, which then became part of the idol. **But** if there are only **two** stones, then they **are permitted. And the Rabbis say:** Those stones **that are adjacent to** Mercury and appear to have fallen from it **are prohibited. But** those stones **that are not adjacent to it are permitted.**
+**MISHNA: Rabbi Yishmael says: Three stones** that are **adjacent to each other at** the **side of Mercury [*Markulis*] are prohibited,** as that idol was worshipped by tossing stones toward it, which then became part of the idol. **But** if there are only **two** stones, then they **are permitted. And the Rabbis say:** Those stones **that are adjacent to** Mercury and appear to have fallen from it **are prohibited. But** those stones **that are not adjacent to it are permitted.**
 
 
 ###### Avodah Zarah 49b:19
@@ -16905,7 +16905,7 @@ The Gemara asks: **With regard to what** *halakha* is this stated? **If we say**
 **גְּמָ׳** אָמַר אַבָּיֵי: בְּטוֹבָה — בְּטוֹבַת כּוֹמָרִין, שֶׁלֹּא בְּטוֹבָה — שֶׁלֹּא בְּטוֹבַת כּוֹמָרִין, לְאַפּוֹקֵי טוֹבַת עוֹבְדֶיהָ דִּשְׁרֵי.
 
 
-**GEMARA:** **Abaye says:** The case where use of the garden or bathhouse is **to** the financial **advantage** of the idol worship is referring to a case where it is **to** the financial **advantage of** the **priests [*komarin*],** who receive payment for the use of the garden or bathhouse. The case **where** it is **not to** their financial **advantage** is referring to a case **where** it is **not to** the financial **advantage of** the **priests.** This is **to the exclusion of** a situation where using the facility is only to the financial **advantage of** the idol’s **worshippers,** in **which** case one is **permitted** to derive benefit from them.
+**GEMARA: Abaye says:** The case where use of the garden or bathhouse is **to** the financial **advantage** of the idol worship is referring to a case where it is **to** the financial **advantage of** the **priests [*komarin*],** who receive payment for the use of the garden or bathhouse. The case **where** it is **not to** their financial **advantage** is referring to a case **where** it is **not to** the financial **advantage of** the **priests.** This is **to the exclusion of** a situation where using the facility is only to the financial **advantage of** the idol’s **worshippers,** in **which** case one is **permitted** to derive benefit from them.
 
 
 ###### Avodah Zarah 51b:19
@@ -17406,7 +17406,7 @@ The Gemara answers: The two cases are not comparable. **There,** the coins of Je
 **מַתְנִי׳** נׇכְרִי מְבַטֵּל עֲבוֹדָה זָרָה שֶׁלּוֹ, וְשֶׁל חֲבֵירוֹ, וְיִשְׂרָאֵל אֵין מְבַטֵּל עֲבוֹדָה זָרָה שֶׁל נׇכְרִי. הַמְבַטֵּל עֲבוֹדָה זָרָה — מְבַטֵּל מְשַׁמְּשֶׁיהָ, בִּיטֵּל מְשַׁמְּשֶׁיהָ — מְשַׁמְּשִׁין מוּתָּרִין, וְהִיא אֲסוּרָה.
 
 
-**MISHNA:** **A gentile can revoke** the status of **his** object of **idol worship and** the status of the idol **of another** gentile, **but a Jew cannot revoke** the status of the object of **idol worship of a gentile. One who revokes** the status of an object of **idol worship** thereby **revokes** the status of **its accessories.** But if he **revokes** the status of **its accessories,** its **accessories** alone are rendered **permitted, but** the object of idol worship **itself** remains **prohibited.**
+**MISHNA: A gentile can revoke** the status of **his** object of **idol worship and** the status of the idol **of another** gentile, **but a Jew cannot revoke** the status of the object of **idol worship of a gentile. One who revokes** the status of an object of **idol worship** thereby **revokes** the status of **its accessories.** But if he **revokes** the status of **its accessories,** its **accessories** alone are rendered **permitted, but** the object of idol worship **itself** remains **prohibited.**
 
 
 ###### Avodah Zarah 52b:15
@@ -17417,7 +17417,7 @@ The Gemara answers: The two cases are not comparable. **There,** the coins of Je
 **גְּמָ׳** מַתְנֵי לֵיהּ רַבִּי לְרַבִּי שִׁמְעוֹן בְּרַבִּי: נׇכְרִי מְבַטֵּל עֲבוֹדָה זָרָה שֶׁלּוֹ וְשֶׁל חֲבֵירוֹ. אָמַר לוֹ: רַבִּי, שָׁנִיתָ לָנוּ בְּיַלְדוּתֶךָ נׇכְרִי מְבַטֵּל עֲבוֹדָה זָרָה שֶׁלּוֹ וְשֶׁל יִשְׂרָאֵל. דְּיִשְׂרָאֵל מִי קָא מְבַטְּלָהּ? וְהָא ״וְשָׂם בַּסָּתֶר״ כְּתִיב! אָמַר רַבִּי הִילֵּל בְּרֵיהּ דְּרַבִּי וָולֶס: לֹא נִצְרְכָה שֶׁיֵּשׁ לוֹ בָּהּ שׁוּתָּפוּת.
 
 
-**GEMARA:** **Rabbi** Yehuda HaNasi **taught Rabbi Shimon, son of Rabbi** Yehuda HaNasi, the following version of the mishna: **A gentile can revoke** the status of **his** object of **idol worship and** the status of the idol **of another** gentile. Rabbi Shimon **said to him: My teacher, in your youth,** i.e., when you were younger, **you taught us** a different version of the mishna: **A gentile can revoke** the status of **his** object of **idol worship and** the status of the object of idol worship **of a Jew.** The Gemara asks: **Can** the status of **a Jew’s** idol **be revoked? But isn’t it written: “And shall set it up in a hidden place”** (Deuteronomy 27:15), from which the Sages derived that a Jew’s idol requires interment? **Rabbi Hillel, son of Rabbi Volas, said: No,** this *halakha* is **necessary** in a case **where** the gentile **has partnership in** the idol, and therefore it is possible to say that its status can be revoked.
+**GEMARA: Rabbi** Yehuda HaNasi **taught Rabbi Shimon, son of Rabbi** Yehuda HaNasi, the following version of the mishna: **A gentile can revoke** the status of **his** object of **idol worship and** the status of the idol **of another** gentile. Rabbi Shimon **said to him: My teacher, in your youth,** i.e., when you were younger, **you taught us** a different version of the mishna: **A gentile can revoke** the status of **his** object of **idol worship and** the status of the object of idol worship **of a Jew.** The Gemara asks: **Can** the status of **a Jew’s** idol **be revoked? But isn’t it written: “And shall set it up in a hidden place”** (Deuteronomy 27:15), from which the Sages derived that a Jew’s idol requires interment? **Rabbi Hillel, son of Rabbi Volas, said: No,** this *halakha* is **necessary** in a case **where** the gentile **has partnership in** the idol, and therefore it is possible to say that its status can be revoked.
 
 
 ###### Avodah Zarah 52b:16
@@ -17475,7 +17475,7 @@ The Gemara asks: **What did** Rabbi Yehuda HaNasi **hold in his youth, and what 
 **מַתְנִי׳** כֵּיצַד מְבַטְּלָהּ? קָטַע רֹאשׁ אׇזְנָהּ, רֹאשׁ חוֹטְמָהּ, רֹאשׁ אֶצְבָּעָהּ, פְּחָסָהּ — אַף עַל פִּי שֶׁלֹּא חִיסְּרָהּ — בִּיטְּלָהּ; רָק בְּפָנֶיהָ, הִשְׁתִּין בְּפָנֶיהָ, גֵּרְרָהּ, זָרַק בָּהּ אֶת הַצּוֹאָה — הֲרֵי זוֹ אֵינָהּ בְּטֵילָה; מְכָרָהּ אוֹ מִשְׁכְּנָהּ — רַבִּי אוֹמֵר: בִּיטֵּל, וַחֲכָמִים אוֹמְרִים: לֹא בִּיטֵּל.
 
 
-**MISHNA:** **How does** a gentile **revoke** the status of an object of idol worship? If **he cut off the tip of its ear,** or **the tip of its nose,** or **its fingertip;** or if **he crushed it, even though he did not remove** any **part of it,** in all these cases he thereby **revoked** its status as an object of idol worship. If he **spat before** the idol, **urinated before it, dragged it** on the ground, or **threw excrement at it,** the status of **this** idol **is not revoked,** as this is only a temporary display of scorn, and afterward the gentile might continue to worship the idol. If the gentile **sold it or mortgaged it, Rabbi** Yehuda HaNasi **says:** He thereby **revoked** its status. **And the Rabbis say** that he **did not revoke** its status.
+**MISHNA: How does** a gentile **revoke** the status of an object of idol worship? If **he cut off the tip of its ear,** or **the tip of its nose,** or **its fingertip;** or if **he crushed it, even though he did not remove** any **part of it,** in all these cases he thereby **revoked** its status as an object of idol worship. If he **spat before** the idol, **urinated before it, dragged it** on the ground, or **threw excrement at it,** the status of **this** idol **is not revoked,** as this is only a temporary display of scorn, and afterward the gentile might continue to worship the idol. If the gentile **sold it or mortgaged it, Rabbi** Yehuda HaNasi **says:** He thereby **revoked** its status. **And the Rabbis say** that he **did not revoke** its status.
 
 
 ###### Avodah Zarah 53a:4
@@ -17764,7 +17764,7 @@ The Gemara suggests: **Say** that **whatever** *asherim* **were** worshipped by 
 **גְּמָ׳** אָמַר רַבִּי יִרְמְיָה בַּר אַבָּא אָמַר רַב: בֵּית נִמְרוֹד הֲרֵי הִיא כַּעֲבוֹדָה זָרָה שֶׁהִנִּיחוּהָ עוֹבְדֶיהָ בִּשְׁעַת שָׁלוֹם, וּמוּתָּר. אַף עַל גַּב דְּכִי בַּדְּרִינְהוּ רַחֲמָנָא כִּשְׁעַת מִלְחָמָה דָּמֵי, אִי (בָּעֲיָא) [בְּעוֹ] לְמִיהְדָּר הֲדוּר, מִדְּלָא הֲדוּר בַּטּוֹלֵי בַּטְּלֻהָ.
 
 
-**GEMARA:** **Rabbi Yirmeya bar Abba says** that **Rav says: The temple of Nimrod,** i.e., the remnants of the tower of Babel (see Genesis 11:1–9), **is considered** a place of **idol worship whose worshippers abandoned it in peacetime, and** it is therefore **permitted.** This is **despite** the fact **that when the Merciful One scattered** the builders of the tower, the situation **resembled wartime,** as they were compelled to leave. Nevertheless, **if they had desired to return, they** could have **returned. Since they did not return,** they evidently chose to abandon the place of idol worship and thereby **revoked** its status.
+**GEMARA: Rabbi Yirmeya bar Abba says** that **Rav says: The temple of Nimrod,** i.e., the remnants of the tower of Babel (see Genesis 11:1–9), **is considered** a place of **idol worship whose worshippers abandoned it in peacetime, and** it is therefore **permitted.** This is **despite** the fact **that when the Merciful One scattered** the builders of the tower, the situation **resembled wartime,** as they were compelled to leave. Nevertheless, **if they had desired to return, they** could have **returned. Since they did not return,** they evidently chose to abandon the place of idol worship and thereby **revoked** its status.
 
 
 ###### Avodah Zarah 53b:14
@@ -18111,7 +18111,7 @@ The gentiles **said to** the Sages: **If so, let Him destroy** those **objects**
 **גְּמָ׳** תָּנוּ רַבָּנַן: שָׁאֲלוּ פִלוֹסוֹפִין אֶת הַזְּקֵנִים בְּרוֹמִי: אִם אֱלֹהֵיכֶם אֵין רְצוֹנוֹ בַּעֲבוֹדָה זָרָה, מִפְּנֵי מָה אֵינוֹ מְבַטְּלָהּ? אָמְרוּ לָהֶם: אִילּוּ לְדָבָר שֶׁאֵין הָעוֹלָם צוֹרֶךְ לוֹ הָיוּ עוֹבְדִין, הֲרֵי הוּא מְבַטְּלָהּ. הֲרֵי הֵן עוֹבְדִין לַחַמָּה וְלַלְּבָנָה וְלַכּוֹכָבִים וְלַמַּזָּלוֹת, יְאַבֵּד עוֹלָם מִפְּנֵי הַשּׁוֹטִים? אֶלָּא עוֹלָם כְּמִנְהָגוֹ נוֹהֵג, וְשׁוֹטִים שֶׁקִּלְקְלוּ עֲתִידִין לִיתֵּן אֶת הַדִּין.
 
 
-**GEMARA:** **The Sages taught:** Certain **philosophers [*filosofin*] asked the** Jewish **Sages** who were **in Rome: If it is not your God’s will** that people should engage **in idol worship, for what** reason **does He not eliminate it?** The Sages **said to them: Were** people **worshipping** only **objects for which the world has no need, He would eliminate it.** But **they worship the sun and the moon** and **the stars and the constellations. Should He destroy** the **world because of the fools? Rather, the world follows its course, and** the **fools who sinned will be held to judgment in the future** for their transgressions.
+**GEMARA: The Sages taught:** Certain **philosophers [*filosofin*] asked the** Jewish **Sages** who were **in Rome: If it is not your God’s will** that people should engage **in idol worship, for what** reason **does He not eliminate it?** The Sages **said to them: Were** people **worshipping** only **objects for which the world has no need, He would eliminate it.** But **they worship the sun and the moon** and **the stars and the constellations. Should He destroy** the **world because of the fools? Rather, the world follows its course, and** the **fools who sinned will be held to judgment in the future** for their transgressions.
 
 
 ###### Avodah Zarah 54b:15
@@ -18370,7 +18370,7 @@ Similarly, in the case of **a baker who makes** his bread **in** a state of **ri
 **גְּמָ׳** אָמַר רַב הוּנָא: יַיִן, כֵּיוָן שֶׁהִתְחִיל לְהִמָּשֵׁךְ, עוֹשֶׂה יֵין נֶסֶךְ. תְּנַן: לוֹקְחִים גַּת בְּעוּטָה מִן הַנׇּכְרִי, וְאַף עַל פִּי שֶׁנָּטַל בְּיָדוֹ וְנָתַן לַתַּפּוּחַ! אָמַר רַב הוּנָא: בְּגַת פְּקוּקָה וּמְלֵאָה.
 
 
-**GEMARA:** **Rav Huna says:** With regard to **wine, once it begins to flow** toward the exit from the winepress it can **become wine** used for **a libation** in idol worship if touched by a gentile. The Gemara asks: But **we learned** in the mishna: One **may purchase from a gentile a winepress** in which the grapes have **been trodden** on, **despite** the fact **that** the gentile **took** grapes **in his hand and placed** them **on the pile** of grapes that remained to be trodden on? Presumably the wine began to flow once the grapes were pressed, and yet the mishna states that the wine is not forbidden. **Rav Huna said:** The mishna is referring **to a winepress** that is **stoppered and full,** and therefore the wine does not flow.
+**GEMARA: Rav Huna says:** With regard to **wine, once it begins to flow** toward the exit from the winepress it can **become wine** used for **a libation** in idol worship if touched by a gentile. The Gemara asks: But **we learned** in the mishna: One **may purchase from a gentile a winepress** in which the grapes have **been trodden** on, **despite** the fact **that** the gentile **took** grapes **in his hand and placed** them **on the pile** of grapes that remained to be trodden on? Presumably the wine began to flow once the grapes were pressed, and yet the mishna states that the wine is not forbidden. **Rav Huna said:** The mishna is referring **to a winepress** that is **stoppered and full,** and therefore the wine does not flow.
 
 
 ###### Avodah Zarah 55b:4
@@ -21660,7 +21660,7 @@ If a Jew **was eating with** a gentile **at the table, and left jugs [*laginin*]
 **גְּמָ׳** הֵיכִי דָמֵי ״בְּחֶזְקַת הַמִּשְׁתַּמֵּר״? כִּדְתַנְיָא: הֲרֵי שֶׁהָיוּ חֲמָרָיו וּפוֹעֲלָיו טְעוּנִין טְהָרוֹת, אֲפִילּוּ הִפְלִיג מֵהֶן יוֹתֵר מִמִּיל — טׇהֳרוֹתָיו טְהוֹרוֹת, וְאִם אָמַר לָהֶן: ״לְכוּ וַאֲנִי בָּא אַחֲרֵיכֶם״, כֵּיוָן שֶׁנִּתְעַלְּמָה עֵינוֹ מֵהֶם — טׇהֳרוֹתָיו טְמֵאוֹת.
 
 
-**GEMARA:** **What are the circumstances** described by the phrase: **Under the presumption of being supervised?** The Gemara explains: It is **as it is taught** in a *baraita*: If one’s **donkey drivers and laborers were** unreliable with regard to ritual impurity [*amei ha’aretz*], and they were **laden with** wine or produce that was **ritually pure,** and he had instructed them not to tamper with it but he does not know whether or not they heeded him, **even** if **he went away from them** to a distance of **more than a *mil*, his pure items are** still **pure,** as it may be presumed that they heeded his instructions. **But if he said to them: Go and I will come after you,** so that they knew he would not be going with them, then **once they are out of his sight his pure items are impure.**
+**GEMARA: What are the circumstances** described by the phrase: **Under the presumption of being supervised?** The Gemara explains: It is **as it is taught** in a *baraita*: If one’s **donkey drivers and laborers were** unreliable with regard to ritual impurity [*amei ha’aretz*], and they were **laden with** wine or produce that was **ritually pure,** and he had instructed them not to tamper with it but he does not know whether or not they heeded him, **even** if **he went away from them** to a distance of **more than a *mil*, his pure items are** still **pure,** as it may be presumed that they heeded his instructions. **But if he said to them: Go and I will come after you,** so that they knew he would not be going with them, then **once they are out of his sight his pure items are impure.**
 
 
 ###### Avodah Zarah 69a:11
@@ -22123,7 +22123,7 @@ The Gemara answers that **Rabbi Yoḥanan** could have **said to you:** It **is 
 **גְּמָ׳** וּרְמִינְהִי: עִיר שֶׁכְּבָשׁוּהָ כַּרְקוֹם — כׇּל כֹּהֲנוֹת שֶׁבְּתוֹכָהּ פְּסוּלוֹת! אָמַר רַב מָרִי: לְנַסֵּךְ אֵין פְּנַאי, לִבְעוֹל יֵשׁ פְּנַאי.
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** to the assumption that soldiers during wartime do not have time to commit transgressions from that which is taught in another mishna (*Ketubot* 27a): With regard to **a city that was conquered by** an army laying **siege, all the women** married to **priests** located **in** the city **are unfit** and forbidden to their husbands, due to the concern that they were raped. **Rav Mari** resolved the contradiction and **said: They do not have time to pour** wine for **libations,** as their passion for idolatry is not pressing at that time, but **they have time to engage in intercourse,** because their lust is great even during wartime.
+**GEMARA: And** the Gemara **raises a contradiction** to the assumption that soldiers during wartime do not have time to commit transgressions from that which is taught in another mishna (*Ketubot* 27a): With regard to **a city that was conquered by** an army laying **siege, all the women** married to **priests** located **in** the city **are unfit** and forbidden to their husbands, due to the concern that they were raped. **Rav Mari** resolved the contradiction and **said: They do not have time to pour** wine for **libations,** as their passion for idolatry is not pressing at that time, but **they have time to engage in intercourse,** because their lust is great even during wartime.
 
 
 ###### Avodah Zarah 71a:2
@@ -22145,7 +22145,7 @@ The Gemara answers that **Rabbi Yoḥanan** could have **said to you:** It **is 
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: מוּתָּר לָאָדָם לוֹמַר לְגוֹי: ״צֵא וְהָפֵס עָלַי מְנָת הַמֶּלֶךְ״.
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says:** It is **permitted for a person to say to a gentile: Go and placate** the collectors of **the governmental tax** on wine **for me,** and I will reimburse you subsequently, even if he pays the tax with wine used for a libation.
+**GEMARA: Rav Yehuda says** that **Rav says:** It is **permitted for a person to say to a gentile: Go and placate** the collectors of **the governmental tax** on wine **for me,** and I will reimburse you subsequently, even if he pays the tax with wine used for a libation.
 
 
 ###### Avodah Zarah 71a:4
@@ -22178,7 +22178,7 @@ One of the Sages **raised an objection** from a *baraita*: **A person may not sa
 **גְּמָ׳** אָמַר אַמֵּימָר: מְשִׁיכָה בְּגוֹי קוֹנָה, תִּדַּע, דְּהָנֵי פָּרְסָאֵי מְשַׁדְּרִי פַּרְדָּשְׁנֵי לַהֲדָדֵי וְלָא הָדְרִי בְּהוּ. רַב אָשֵׁי אָמַר: לְעוֹלָם אֵימָא לָךְ, מְשִׁיכָה בְּגוֹי אֵינָהּ קוֹנָה, וְהַאי דְּלָא הָדְרִי בְּהוּ — דְּרָמוּת רוּחָא הוּא דִּנְקִיטָא לְהוּ.
 
 
-**GEMARA:** **Ameimar says:** The legal act of **acquiring** an object **by pulling** it applies **to a gentile. Know** that it is so, **as those Persians send gifts [*pardashnei*] to one another and do not retract them,** which shows that they acquire one from another by pulling the object alone, even without paying for it. **Rav Ashi says: Actually, I will say to you** that **pulling** an object **does not acquire** it **in** a transaction involving **a gentile, and** the fact **that they do not retract their** gifts is not due to the *halakhot* of acquisition but **because they are taken over by haughtiness,** and they consider it shameful to retract a gift.
+**GEMARA: Ameimar says:** The legal act of **acquiring** an object **by pulling** it applies **to a gentile. Know** that it is so, **as those Persians send gifts [*pardashnei*] to one another and do not retract them,** which shows that they acquire one from another by pulling the object alone, even without paying for it. **Rav Ashi says: Actually, I will say to you** that **pulling** an object **does not acquire** it **in** a transaction involving **a gentile, and** the fact **that they do not retract their** gifts is not due to the *halakhot* of acquisition but **because they are taken over by haughtiness,** and they consider it shameful to retract a gift.
 
 
 ###### Avodah Zarah 71a:7
@@ -22525,7 +22525,7 @@ If the seller **said to** the buyer: I will sell you this merchandise **as it is
 **גְּמָ׳** תְּנַן הָתָם: הַנִּצּוֹק, וְהַקָּטַפְרֵס, וּמַשְׁקֶה טוֹפֵחַ — אֵינוֹ חִיבּוּר, לֹא לְטוּמְאָה וְלֹא לְטׇהֳרָה. הָאַשְׁבּוֹרֶן — חִיבּוּר לְטוּמְאָה וּלְטׇהֳרָה.
 
 
-**GEMARA:** **We learned** in a mishna **elsewhere** (*Teharot* 8:9): **A stream** of water, **and** water descending **an incline [*vehakatafres*], and liquid** that rendered an item **moist** do **not** constitute **a connection** between liquids, **neither with regard to ritual impurity nor with regard to purity.** These liquids do not constitute a connection that transmits impurity, e.g., if impure water is in one place and becomes attached to water above it, the water above is not considered attached to the impure water and is not rendered impure. They also do not constitute a connection for purification, e.g., if two collections of water are attached via the pouring of a stream, they do not join together to form the amount of water necessary to form a valid ritual bath, through which people and items can become ritually pure. **A pond** constitutes **a connection** between liquids **with regard to impurity and with regard to purity.**
+**GEMARA: We learned** in a mishna **elsewhere** (*Teharot* 8:9): **A stream** of water, **and** water descending **an incline [*vehakatafres*], and liquid** that rendered an item **moist** do **not** constitute **a connection** between liquids, **neither with regard to ritual impurity nor with regard to purity.** These liquids do not constitute a connection that transmits impurity, e.g., if impure water is in one place and becomes attached to water above it, the water above is not considered attached to the impure water and is not rendered impure. They also do not constitute a connection for purification, e.g., if two collections of water are attached via the pouring of a stream, they do not join together to form the amount of water necessary to form a valid ritual bath, through which people and items can become ritually pure. **A pond** constitutes **a connection** between liquids **with regard to impurity and with regard to purity.**
 
 
 ###### Avodah Zarah 72a:14
@@ -22707,7 +22707,7 @@ The Gemara relates: There was an incident involving **a certain man who siphoned
 **מַתְנִי׳** יֵין נֶסֶךְ אָסוּר וְאוֹסֵר בְּכׇל שֶׁהוּא, יַיִן בְּיַיִן וּמַיִם בְּמַיִם בְּכׇל שֶׁהוּא, יַיִן בְּמַיִם וּמַיִם בְּיַיִן בְּנוֹתֵן טַעַם.
 
 
-**MISHNA:** **Wine** used for **a libation** is **forbidden, and any amount** of it **renders** other wine **forbidden** if they are mixed together. **Wine** used for a libation that became mixed **with wine, or water** that was used for an idolatrous libation that became mixed **with** ordinary **water,** renders the mixture forbidden **with any amount** of the forbidden wine or water; but **wine** used for a libation that became mixed **with water, or water** used for a libation that became mixed **with wine** renders the mixture forbidden only if the forbidden liquid is sufficient **to impart flavor** to the mixture, i.e., for the wine to flavor the water or for the water to dilute the wine to an extent that can be tasted.
+**MISHNA: Wine** used for **a libation** is **forbidden, and any amount** of it **renders** other wine **forbidden** if they are mixed together. **Wine** used for a libation that became mixed **with wine, or water** that was used for an idolatrous libation that became mixed **with** ordinary **water,** renders the mixture forbidden **with any amount** of the forbidden wine or water; but **wine** used for a libation that became mixed **with water, or water** used for a libation that became mixed **with wine** renders the mixture forbidden only if the forbidden liquid is sufficient **to impart flavor** to the mixture, i.e., for the wine to flavor the water or for the water to dilute the wine to an extent that can be tasted.
 
 
 ###### Avodah Zarah 73a:3
@@ -22729,7 +22729,7 @@ The Gemara relates: There was an incident involving **a certain man who siphoned
 **גְּמָ׳** כִּי אֲתָא רַב דִּימִי אָמַר רַבִּי יוֹחָנָן: הַמְעָרֶה יֵין נֶסֶךְ מֵחָבִית לַבּוֹר, אֲפִילּוּ כׇּל הַיּוֹם כּוּלּוֹ — רִאשׁוֹן רִאשׁוֹן בָּטֵל.
 
 
-**GEMARA:** **When Rav Dimi came** from Eretz Yisrael to Babylonia, he reported that **Rabbi Yoḥanan says:** In the case of **one who pours wine** used for **a libation from a barrel into** a wine **cistern, even** if he does this **all day long,** the forbidden wine is **nullified little by little** upon contact with the wine in the cistern, and the wine is consequently permitted.
+**GEMARA: When Rav Dimi came** from Eretz Yisrael to Babylonia, he reported that **Rabbi Yoḥanan says:** In the case of **one who pours wine** used for **a libation from a barrel into** a wine **cistern, even** if he does this **all day long,** the forbidden wine is **nullified little by little** upon contact with the wine in the cistern, and the wine is consequently permitted.
 
 
 ###### Avodah Zarah 73a:5
@@ -23043,7 +23043,7 @@ The Gemara answers: Just **as** it assumes **its permitted** status, **so** it a
 **מַתְנִי׳** אֵלּוּ אֲסוּרִין, וְאוֹסְרִין בְּכׇל שֶׁהוּ: יֵין נֶסֶךְ, וַעֲבוֹדָה זָרָה, וְעוֹרוֹת לְבוּבִין,
 
 
-**MISHNA:** **These** following items are themselves **forbidden, and any amount** of them **renders** other items with which they become mixed **forbidden: Wine** used for **a libation; and** objects of **idol worship; and hides** with a tear opposite the **heart,** indicating the idolatrous practice of sacrificing hearts of live animals.
+**MISHNA: These** following items are themselves **forbidden, and any amount** of them **renders** other items with which they become mixed **forbidden: Wine** used for **a libation; and** objects of **idol worship; and hides** with a tear opposite the **heart,** indicating the idolatrous practice of sacrificing hearts of live animals.
 
 
 ###### Avodah Zarah 74a:2
@@ -23142,7 +23142,7 @@ At the end of the mishna here, the *tanna* reiterates the *halakha* stated at it
 **גְּמָ׳** אָמַר רַב: הֲלָכָה כְּרַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל חָבִית בְּחָבִיּוֹת, אֲבָל לֹא יַיִן בְּיַיִן. וּשְׁמוּאֵל אָמַר: אֲפִילּוּ יַיִן בְּיַיִן. וְכֵן אָמַר רַבָּה בַּר בַּר חָנָה אָמַר רַבִּי יוֹחָנָן: אֲפִילּוּ יַיִן בְּיַיִן. וְכֵן אָמַר רַבִּי שְׁמוּאֵל בַּר נַחְמָנִי אָמַר רַבִּי חֲנִינָא: אֲפִילּוּ יַיִן בְּיַיִן. וְכֵן אָמַר רַב נַחְמָן אָמַר רַבָּה בַּר אֲבוּהּ: אֲפִילּוּ יַיִן בְּיַיִן.
 
 
-**GEMARA:** **Rav says:** The ***halakha*** is **in accordance with** the opinion of **Rabban Shimon ben Gamliel** in a case where **a barrel** of wine used for a libation became intermingled **with barrels** of permitted wine, **but not** when the **wine** itself became mixed **with** permitted **wine. And Shmuel says: Even** when the **wine** itself became mixed **with** permitted **wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel. **And likewise, Rabba bar bar Ḥana says** that **Rabbi Yoḥanan says: Even** when **wine** became mixed **with wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel. **And likewise, Rabbi Shmuel bar Naḥmani says** that **Rabbi Ḥanina says: Even** when **wine** became mixed **with wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel. **And likewise, Rav Naḥman says** that **Rabba bar Avuh says: Even** when **wine** became mixed **with wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel.
+**GEMARA: Rav says:** The ***halakha*** is **in accordance with** the opinion of **Rabban Shimon ben Gamliel** in a case where **a barrel** of wine used for a libation became intermingled **with barrels** of permitted wine, **but not** when the **wine** itself became mixed **with** permitted **wine. And Shmuel says: Even** when the **wine** itself became mixed **with** permitted **wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel. **And likewise, Rabba bar bar Ḥana says** that **Rabbi Yoḥanan says: Even** when **wine** became mixed **with wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel. **And likewise, Rabbi Shmuel bar Naḥmani says** that **Rabbi Ḥanina says: Even** when **wine** became mixed **with wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel. **And likewise, Rav Naḥman says** that **Rabba bar Avuh says: Even** when **wine** became mixed **with wine,** the *halakha* is in accordance with the opinion of Rabban Shimon ben Gamliel.
 
 
 ###### Avodah Zarah 74a:11
@@ -23178,7 +23178,7 @@ At the end of the mishna here, the *tanna* reiterates the *halakha* stated at it
 **גְּמָ׳** אָמַר רָבָא: דַּוְקָא זְפָתָהּ, אֲבָל דָּרַךְ בָּהּ — לֹא. פְּשִׁיטָא, ״זְפָתָהּ״ תְּנַן! מַהוּ דְּתֵימָא: הוּא הַדִּין אֲפִילּוּ דָּרַךְ בָּהּ, וְהַאי דְּקָתָנֵי ״זְפָתָהּ״ — אוֹרְחָא דְּמִלְּתָא קָתָנֵי, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Rava says:** The requirement to cleanse the winepress applies **specifically** if the gentile **lined it with pitch. But** if he only **trod** on his grapes **in it** without lining it with pitch, this is **not** required. The Gemara asks: Isn’t this **obvious? We learned** in the mishna that cleansing the winepress is necessary if the gentile **lined it with pitch.** The Gemara responds: **Lest you say** that **the same is true** that it requires cleansing **even** if he **trod** on his grapes **in it, and** the fact **that** the mishna **teaches** a case where he **lined it with pitch** is because the mishna **is teaching the manner** in **which the matter** typically occurs, therefore Rava **teaches us** that this is not the case.
+**GEMARA: Rava says:** The requirement to cleanse the winepress applies **specifically** if the gentile **lined it with pitch. But** if he only **trod** on his grapes **in it** without lining it with pitch, this is **not** required. The Gemara asks: Isn’t this **obvious? We learned** in the mishna that cleansing the winepress is necessary if the gentile **lined it with pitch.** The Gemara responds: **Lest you say** that **the same is true** that it requires cleansing **even** if he **trod** on his grapes **in it, and** the fact **that** the mishna **teaches** a case where he **lined it with pitch** is because the mishna **is teaching the manner** in **which the matter** typically occurs, therefore Rava **teaches us** that this is not the case.
 
 
 ###### Avodah Zarah 74b:3
@@ -23470,7 +23470,7 @@ The Gemara answers: **There,** in the case of the oil press, **there is nothing 
 **מַתְנִי׳** הַלּוֹקֵחַ כְּלֵי תַּשְׁמִישׁ מִן הַגּוֹיִם, אֶת שֶׁדַּרְכּוֹ לְהַטְבִּיל — יַטְבִּיל, לְהַגְעִיל — יַגְעִיל, לְלַבֵּן בָּאוּר — יְלַבֵּן בָּאוּר. הַשַּׁפּוּד וְהָאַסְכָּלָא — מְלַבְּנָן בָּאוּר, הַסַּכִּין — שָׁפָהּ וְהִיא טְהוֹרָה.
 
 
-**MISHNA:** **One who purchases** cooking **utensils from the gentiles** must prepare them for use by Jews in the following manner: With regard to **those** utensils **whose manner** of preparation **is to immerse** them in a ritual bath, as they require no further preparation, **he must immerse** them accordingly. With regard to those utensils whose manner of preparation is **to purge** them with boiling water, as those utensils are used with boiling water, e.g., pots, **he must purge** them accordingly. With regard to those whose manner of preparation is **to heat until white-hot in the fire,** as they are used for grilling, **he must heat** them **until white-hot in the fire.** Therefore, with regard to **the spit [*hashappud*] and the grill [*veha’askela*], he must heat them until white-hot in the fire.** With regard to **the knife, he must polish it and it is** rendered **pure.**
+**MISHNA: One who purchases** cooking **utensils from the gentiles** must prepare them for use by Jews in the following manner: With regard to **those** utensils **whose manner** of preparation **is to immerse** them in a ritual bath, as they require no further preparation, **he must immerse** them accordingly. With regard to those utensils whose manner of preparation is **to purge** them with boiling water, as those utensils are used with boiling water, e.g., pots, **he must purge** them accordingly. With regard to those whose manner of preparation is **to heat until white-hot in the fire,** as they are used for grilling, **he must heat** them **until white-hot in the fire.** Therefore, with regard to **the spit [*hashappud*] and the grill [*veha’askela*], he must heat them until white-hot in the fire.** With regard to **the knife, he must polish it and it is** rendered **pure.**
 
 
 ###### Avodah Zarah 75b:7

@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 509)
 **קׇדְשֵׁי קָדָשִׁים** שֶׁשְּׁחָטָן בַּדָּרוֹם – מוֹעֲלִין בָּהֶן. שְׁחָטָן בַּדָּרוֹם וְקִיבֵּל דָּמָן בַּצָּפוֹן, בַּצָּפוֹן וְקִיבֵּל דָּמָן בַּדָּרוֹם,
 
 
-**MISHNA:** **Offerings of the most sacred order that** were disqualified before their blood was sprinkled on the altar, e.g., if **one slaughtered them in the south** of the Temple courtyard, and not in the north as required, are subject to the following *halakha*: One is liable for **misusing them,** i.e., one who derives benefit from them must bring a guilt offering and pay the principal and an additional one-fifth of their value. If he improperly **slaughtered them in the south** of the courtyard **and** properly **collected their blood in the north, or** even if he properly slaughtered them **in the north** of the courtyard **but** improperly **collected their blood in the south,** although the more significant rite was performed improperly, one is liable for misuse if he derives benefit from the animals.
+**MISHNA: Offerings of the most sacred order that** were disqualified before their blood was sprinkled on the altar, e.g., if **one slaughtered them in the south** of the Temple courtyard, and not in the north as required, are subject to the following *halakha*: One is liable for **misusing them,** i.e., one who derives benefit from them must bring a guilt offering and pay the principal and an additional one-fifth of their value. If he improperly **slaughtered them in the south** of the courtyard **and** properly **collected their blood in the north, or** even if he properly slaughtered them **in the north** of the courtyard **but** improperly **collected their blood in the south,** although the more significant rite was performed improperly, one is liable for misuse if he derives benefit from the animals.
 
 
 ###### Meilah 2a:2
@@ -1921,7 +1921,7 @@ Rabbi Ḥanina continues: The *tanna* here is teaching that **when Rabbi Akiva s
 **חַטַּאת הָעוֹף** מוֹעֲלִין בָּהּ מִשֶּׁהוּקְדְּשָׁה, נִמְלְקָה – הוּכְשְׁרָה לְהִפָּסֵל בִּטְבוּל יוֹם וּבִמְחוּסַּר כִּפּוּרִים וּבְלִינָה.
 
 
-**MISHNA:** **One** who derives benefit **from a bird sin offering is** liable for **misuse** of consecrated property **from** the moment **that it was consecrated.** Once the nape of its neck **was pinched, it was rendered susceptible to disqualification** for sacrifice **through** contact with **one** who was ritually impure **who immersed** in a ritual bath **that day** and is waiting for nightfall for the purification process to be completed, **and through** contact with **one who has not yet** brought **an atonement** offering to complete his purification process, e.g., a *zav* and a leper, who are not yet permitted to partake of sacrificial meat; **and through** its blood being **left overnight,** i.e., if its blood was not sprinkled before sunset.
+**MISHNA: One** who derives benefit **from a bird sin offering is** liable for **misuse** of consecrated property **from** the moment **that it was consecrated.** Once the nape of its neck **was pinched, it was rendered susceptible to disqualification** for sacrifice **through** contact with **one** who was ritually impure **who immersed** in a ritual bath **that day** and is waiting for nightfall for the purification process to be completed, **and through** contact with **one who has not yet** brought **an atonement** offering to complete his purification process, e.g., a *zav* and a leper, who are not yet permitted to partake of sacrificial meat; **and through** its blood being **left overnight,** i.e., if its blood was not sprinkled before sunset.
 
 
 ###### Meilah 8a:4
@@ -2158,7 +2158,7 @@ The Gemara asks: **But the school of Rabbi Yishmael taught there,** on *Zevaḥi
 **מַתְנִי׳** עוֹלַת הָעוֹף – מוֹעֲלִין בָּהּ מִשֶּׁהוּקְדְּשָׁה. נִמְלְקָה – הוּכְשְׁרָה לִיפָּסֵל בִּטְבוּל יוֹם, וּבִמְחוּסַּר כִּפּוּרִים, וּבְלִינָה. מִיצָה דָּמָהּ – חַיָּיבִין עָלָיו מִשּׁוּם פִּיגּוּל, נוֹתָר, וְטָמֵא. וּמוֹעֲלִין בָּהּ עַד שֶׁתֵּצֵא לְבֵית הַדֶּשֶׁן.
 
 
-**MISHNA:** **One is** liable for **misusing a bird burnt offering from** the moment **that it was consecrated.** When the nape of its neck **was pinched, it was rendered susceptible to disqualification** for sacrifice **through** contact with **one who immersed** in a ritual bath **that day, and through** contact with **one who has not yet** brought **an atonement** offering, **and through** its blood being **left overnight.** Once **its blood was squeezed out, one is liable** to receive *karet* **for** eating **it, due to** violation of the prohibition of ***piggul*,** and the prohibition of ***notar*, and** the prohibition of partaking of sacrificial meat while **ritually impure. And** as it may not be eaten, **one is** liable for **its misuse until it leaves to the place of the ashes,** where it is burned.
+**MISHNA: One is** liable for **misusing a bird burnt offering from** the moment **that it was consecrated.** When the nape of its neck **was pinched, it was rendered susceptible to disqualification** for sacrifice **through** contact with **one who immersed** in a ritual bath **that day, and through** contact with **one who has not yet** brought **an atonement** offering, **and through** its blood being **left overnight.** Once **its blood was squeezed out, one is liable** to receive *karet* **for** eating **it, due to** violation of the prohibition of ***piggul*,** and the prohibition of ***notar*, and** the prohibition of partaking of sacrificial meat while **ritually impure. And** as it may not be eaten, **one is** liable for **its misuse until it leaves to the place of the ashes,** where it is burned.
 
 
 ###### Meilah 9a:8
@@ -2719,7 +2719,7 @@ Reish Lakish elaborates: Here too, the *tanna* could have stated that one **may 
 **מַתְנִי׳** רַבִּי שִׁמְעוֹן אוֹמֵר: הַדָּם – קַל בַּתְּחִלָּה וְחָמוּר בְּסוֹפוֹ. נְסָכִין – חוֹמֶר בִּתְחִלָּתָן וְקַל בְּסוֹפָן.
 
 
-**MISHNA:** **Rabbi Shimon says:** With regard to misuse of **the blood** of offerings that is to be sprinkled on the altar, the *halakha* is **lenient** with regard to the status of the blood **at the outset and stringent at its conclusion.** With regard to misuse of the wine of the **libations** that accompany the offerings, the *halakha* is **stringent** with regard to the status of the wine **at their outset and lenient at their conclusion.**
+**MISHNA: Rabbi Shimon says:** With regard to misuse of **the blood** of offerings that is to be sprinkled on the altar, the *halakha* is **lenient** with regard to the status of the blood **at the outset and stringent at its conclusion.** With regard to misuse of the wine of the **libations** that accompany the offerings, the *halakha* is **stringent** with regard to the status of the wine **at their outset and lenient at their conclusion.**
 
 
 ###### Meilah 11a:12
@@ -3482,7 +3482,7 @@ With regard to the **willow** branches that are placed on the sides of the altar
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: אֵין מוֹעֲלִין בְּכוּלָּן, אֲבָל מוֹעֲלִין בְּשָׁלֹשׁ לוּגִּין.
 
 
-**GEMARA:** **Reish Lakish says:** When the mishna teaches that one is **not** liable for **misusing** the water in the golden jug awaiting use as a libation, it means that one is not liable for misuse of **all of** the water in the jug, if it contained more than three *log*. **But** one is liable for **misusing** the **three *log*** required for the libation.
+**GEMARA: Reish Lakish says:** When the mishna teaches that one is **not** liable for **misusing** the water in the golden jug awaiting use as a libation, it means that one is not liable for misuse of **all of** the water in the jug, if it contained more than three *log*. **But** one is liable for **misusing** the **three *log*** required for the libation.
 
 
 ###### Meilah 13b:5
@@ -3672,7 +3672,7 @@ The Gemara adds: **This, too, stands to reason,** that the mishna is referring t
 **גְּמָ׳** אָמַר שְׁמוּאֵל: בּוֹנִין בַּחוֹל וְאַחַר כָּךְ מַקְדִּישִׁין.
 
 
-**GEMARA:** **Shmuel says** that the method of construction in the Temple, for repairs or improvements, is as follows: One **builds** the structures in the Temple **with non-sacred** materials, **and afterward consecrates** those materials upon completion of the work.
+**GEMARA: Shmuel says** that the method of construction in the Temple, for repairs or improvements, is as follows: One **builds** the structures in the Temple **with non-sacred** materials, **and afterward consecrates** those materials upon completion of the work.
 
 
 ###### Meilah 14a:12
@@ -3964,7 +3964,7 @@ The Gemara raises a difficulty: **But didn’t Ulla say** that **Rabbi Yoḥanan
 **מַתְנִי׳** חֲמִשָּׁה דְּבָרִים בָּעוֹלָה מִצְטָרְפִין זֶה עִם זֶה: הַבָּשָׂר, וְהַחֵלֶב, וְהַסּוֹלֶת, וְהַיַּיִן, וְהַשֶּׁמֶן. וְשִׁשָּׁה בַּתּוֹדָה: הַבָּשָׂר, וְהַחֵלֶב, וְהַסּוֹלֶת, וְהַיַּיִן, וְהַשֶּׁמֶן וְהַלֶּחֶם.
 
 
-**MISHNA:** **Five items in the burnt offering** and the accompanying meal offering and libation **join together** to constitute the one *peruta* measure with regard to liability for misuse, and the olive-bulk measure with regard to liability for *piggul*, *notar*, and partaking of sacrificial foods while ritually impure. They are: **The flesh; the fat** of the burnt offering that is sacrificed on the altar; **the fine flour** of the accompanying meal offering; **the wine** of the accompanying libation; **and the oil** of the accompanying meal offering. **And there are six** items **in the thanks offering** that join together: **The flesh, the fat, the fine flour, the wine, the oil, and the loaves** accompanying the thanks offering.
+**MISHNA: Five items in the burnt offering** and the accompanying meal offering and libation **join together** to constitute the one *peruta* measure with regard to liability for misuse, and the olive-bulk measure with regard to liability for *piggul*, *notar*, and partaking of sacrificial foods while ritually impure. They are: **The flesh; the fat** of the burnt offering that is sacrificed on the altar; **the fine flour** of the accompanying meal offering; **the wine** of the accompanying libation; **and the oil** of the accompanying meal offering. **And there are six** items **in the thanks offering** that join together: **The flesh, the fat, the fine flour, the wine, the oil, and the loaves** accompanying the thanks offering.
 
 
 ###### Meilah 15b:2
@@ -4107,7 +4107,7 @@ With regard to the last statement, the Gemara asks: **What is the relevance of a
 **מַתְנִי׳** כׇּל הַנְּבֵילוֹת – מִצְטָרְפִין זוֹ עִם זוֹ. וְכׇל הַשְּׁקָצִים – מִצְטָרְפִין זֶה עִם זֶה.
 
 
-**MISHNA:** **All animal carcasses,** whose consumption is prohibited and which transmit impurity through contact with them and through carrying, **join together with one another** to constitute the requisite olive-bulk measure. **And all repugnant creatures join together with one another** to constitute the requisite olive-bulk measure to render one who consumes it liable to receive lashes. The eight creeping animals enumerated in the Torah join together to constitute the measure of a lentil-bulk, which transmits impurity through contact, and to render one who consumes it liable to receive lashes.
+**MISHNA: All animal carcasses,** whose consumption is prohibited and which transmit impurity through contact with them and through carrying, **join together with one another** to constitute the requisite olive-bulk measure. **And all repugnant creatures join together with one another** to constitute the requisite olive-bulk measure to render one who consumes it liable to receive lashes. The eight creeping animals enumerated in the Torah join together to constitute the measure of a lentil-bulk, which transmits impurity through contact, and to render one who consumes it liable to receive lashes.
 
 
 ###### Meilah 15b:15
@@ -4314,7 +4314,7 @@ Rava **said to** Rav Adda bar Ahava: **When the Merciful One juxtaposes** kosher
 **מַתְנִי׳** דַּם הַשֶּׁרֶץ וְהַבָּשָׂר – מִצְטָרְפִין זֶה עִם זֶה. כְּלָל אָמַר רַבִּי יְהוֹשֻׁעַ: כֹּל שֶׁטּוּמְאָתוֹ וְשִׁיעוּרוֹ שָׁוִין – מִצְטָרְפִין.
 
 
-**MISHNA:** **The blood of** one of **the** eight **creeping animals** listed in the Torah **and** their **flesh join together** to constitute the lentil-bulk measure to impart impurity. **Rabbi Yehoshua stated a principle:** With regard to **any** items **whose impurity,** in terms of degree and duration, **and measure** to impart impurity, **are equal,** e.g., two halves of an olive-bulk from two corpses or two animal carcasses or two halves of a lentil-bulk from two creeping animals, **they join together** to constitute the requisite measure.
+**MISHNA: The blood of** one of **the** eight **creeping animals** listed in the Torah **and** their **flesh join together** to constitute the lentil-bulk measure to impart impurity. **Rabbi Yehoshua stated a principle:** With regard to **any** items **whose impurity,** in terms of degree and duration, **and measure** to impart impurity, **are equal,** e.g., two halves of an olive-bulk from two corpses or two animal carcasses or two halves of a lentil-bulk from two creeping animals, **they join together** to constitute the requisite measure.
 
 
 ###### Meilah 17a:3
@@ -4559,7 +4559,7 @@ The Gemara adds: **And this is** the background for that **which Rabbi Elazar ba
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: לֹא שָׁנוּ אֶלָּא לְטוּמְאַת הַיָּדַיִם, דְּמִדְּרַבָּנַן הִיא. אֲבָל לְעִנְיַן אֲכִילָה – מִצְטָרְפִין. דְּתַנְיָא, רַבִּי אֱלִיעֶזֶר אוֹמֵר: ״לֹא יֵאָכֵל כִּי קֹדֶשׁ הוּא״ – כֹּל שֶׁבַּקֹּדֶשׁ פָּסוּל, בָּא הַכָּתוּב לִיתֵּן לֹא תַעֲשֶׂה עַל אֲכִילָתוֹ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says:** The mishna **taught** that *piggul* and *notar* do not join together **only with regard to** the ritual **impurity of the hands** if one touched them, which **is by rabbinic law. But with regard to** the **matter of eating, they do join together. As it is taught** in a *baraita* that **Rabbi Eliezer says:** The verse states with regard to leftover sacrificial food from meat and bread: **“It shall not be eaten because it is sacred”** (Exodus 29:34). This teaches with regard to **anything sacred** that has been **disqualified** for whatever reason, that **the verse comes to apply a prohibition with regard to its consumption.**
+**GEMARA: Rav Yehuda says** that **Shmuel says:** The mishna **taught** that *piggul* and *notar* do not join together **only with regard to** the ritual **impurity of the hands** if one touched them, which **is by rabbinic law. But with regard to** the **matter of eating, they do join together. As it is taught** in a *baraita* that **Rabbi Eliezer says:** The verse states with regard to leftover sacrificial food from meat and bread: **“It shall not be eaten because it is sacred”** (Exodus 29:34). This teaches with regard to **anything sacred** that has been **disqualified** for whatever reason, that **the verse comes to apply a prohibition with regard to its consumption.**
 
 
 ###### Meilah 17b:10
@@ -4570,7 +4570,7 @@ The Gemara adds: **And this is** the background for that **which Rabbi Elazar ba
 **מַתְנִי׳** הָאוֹכֶל שֶׁנִּטְמָא בְּאַב הַטּוּמְאָה, וְשֶׁנִּטְמָא בִּוְלַד הַטּוּמְאָה – מִצְטָרְפִין זֶה עִם זֶה לְטַמֵּא בַּקַּל שֶׁבִּשְׁנֵיהֶם. כׇּל הָאוֹכָלִים מִצְטָרְפִין זֶה עִם זֶה לִפְסוֹל הַגְּוִיָּיה כְּבַחֲצִי פְרָס.
 
 
-**MISHNA:** **The food that became ritually impure** through contact **with a primary source of ritual impurity,** thereby assuming first-degree ritual impurity, **and** the food **that became ritually impure** through contact **with a secondary source of ritual impurity,** thereby assuming second-degree ritual impurity, **join together** to constitute the requisite measure of an egg-bulk **to transmit impurity in accordance with the** more **lenient of the two,** i.e., second-degree ritual impurity. **All the** ritually impure **foods join together** to constitute the requisite measure **to disqualify the body [*hageviyya*]** of one who eats **half of a half-loaf-bulk [*peras*]** of the impure foods from partaking of *teruma*.
+**MISHNA: The food that became ritually impure** through contact **with a primary source of ritual impurity,** thereby assuming first-degree ritual impurity, **and** the food **that became ritually impure** through contact **with a secondary source of ritual impurity,** thereby assuming second-degree ritual impurity, **join together** to constitute the requisite measure of an egg-bulk **to transmit impurity in accordance with the** more **lenient of the two,** i.e., second-degree ritual impurity. **All the** ritually impure **foods join together** to constitute the requisite measure **to disqualify the body [*hageviyya*]** of one who eats **half of a half-loaf-bulk [*peras*]** of the impure foods from partaking of *teruma*.
 
 
 ###### Meilah 17b:11
@@ -4617,7 +4617,7 @@ Likewise, all foods join together to constitute the requisite measure **of food*
 **מַתְנִי׳** הָעׇרְלָה וְכִלְאֵי הַכֶּרֶם – מִצְטָרְפִין זֶה עִם זֶה. רַבִּי שִׁמְעוֹן אוֹמֵר: אֵין מִצְטָרְפִין.
 
 
-**MISHNA:** **The fruit of a tree during the first three years after its planting [*orla*]** (see Leviticus 19:23), **and diverse kinds,**i.e., grain sown **in a vineyard** (see Deuteronomy 22:9) **join together** to constitute the requisite measure to prohibit a mixture that they are mixed into. This applies when the volume of the permitted produce is less than two hundred times the prohibited produce. **Rabbi Shimon says: They do not join together.**
+**MISHNA: The fruit of a tree during the first three years after its planting [*orla*]** (see Leviticus 19:23), **and diverse kinds,**i.e., grain sown **in a vineyard** (see Deuteronomy 22:9) **join together** to constitute the requisite measure to prohibit a mixture that they are mixed into. This applies when the volume of the permitted produce is less than two hundred times the prohibited produce. **Rabbi Shimon says: They do not join together.**
 
 
 ###### Meilah 18a:2
@@ -4691,7 +4691,7 @@ The Gemara asks: **What** is the reason for the *halakha* in the case where one 
 **הַנֶּהֱנֶה מִן הַהֶקְדֵּשׁ** שָׁוֶה פְּרוּטָה, אַף עַל פִּי שֶׁלֹּא פָּגַם – מָעַל, דִּבְרֵי רַבִּי עֲקִיבָא. וַחֲכָמִים אוֹמְרִים: כׇּל דָּבָר שֶׁיֵּשׁ בּוֹ פְּגָם – לֹא מָעַל, עַד שֶׁיִּפְגּוֹם. וְשֶׁאֵין בּוֹ פְּגָם, כֵּיוָן שֶׁנֶּהֱנָה – מָעַל.
 
 
-**MISHNA:** **One who derives benefit equal to** the value of **one *peruta* from a consecrated item, even though he did not damage** it, is **liable for** its **misuse;** this is **the statement of Rabbi Akiva. And the Rabbis say:** With regard to **any** consecrated **item that has** the potential to be **damaged,** one is **not liable for misuse until he** causes it one *peruta* of **damage; and** with regard to an item **that does not have** the potential to be **damaged, once he derives benefit** from it he is **liable for misuse.**
+**MISHNA: One who derives benefit equal to** the value of **one *peruta* from a consecrated item, even though he did not damage** it, is **liable for** its **misuse;** this is **the statement of Rabbi Akiva. And the Rabbis say:** With regard to **any** consecrated **item that has** the potential to be **damaged,** one is **not liable for misuse until he** causes it one *peruta* of **damage; and** with regard to an item **that does not have** the potential to be **damaged, once he derives benefit** from it he is **liable for misuse.**
 
 
 ###### Meilah 18a:9

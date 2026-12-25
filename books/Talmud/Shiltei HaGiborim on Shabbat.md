@@ -2648,7 +2648,7 @@ Version (He): Vilna Edition (Segments: 316, License: Public Domain)
 [https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/58b:1](https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/58b:1)
 
 
-להשלים
+(להשלים)
 
 
 ###### Shiltei HaGiborim on Shabbat 58b:2
@@ -2656,7 +2656,7 @@ Version (He): Vilna Edition (Segments: 316, License: Public Domain)
 [https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/58b:2](https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/58b:2)
 
 
-להשלים
+(להשלים)
 
 
 ###### Shiltei HaGiborim on Shabbat 58b:3
@@ -2664,7 +2664,7 @@ Version (He): Vilna Edition (Segments: 316, License: Public Domain)
 [https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/58b:3](https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/58b:3)
 
 
-להשלים
+(להשלים)
 
 
 
@@ -2675,7 +2675,7 @@ Version (He): Vilna Edition (Segments: 316, License: Public Domain)
 [https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/59a:1](https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/59a:1)
 
 
-להשלים
+(להשלים)
 
 
 ###### Shiltei HaGiborim on Shabbat 59a:2
@@ -2683,7 +2683,7 @@ Version (He): Vilna Edition (Segments: 316, License: Public Domain)
 [https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/59a:2](https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/59a:2)
 
 
-להשלים
+(להשלים)
 
 
 ###### Shiltei HaGiborim on Shabbat 59a:3
@@ -2691,7 +2691,7 @@ Version (He): Vilna Edition (Segments: 316, License: Public Domain)
 [https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/59a:3](https://torahapp.org/share/book/Shiltei%20HaGiborim%20on%20Shabbat/r/59a:3)
 
 
-להשלים
+(להשלים)
 
 
 

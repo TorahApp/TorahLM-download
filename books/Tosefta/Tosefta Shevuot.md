@@ -37,7 +37,7 @@ If he had no knowledge at the beginning—whether there is knowledge at the begi
 [https://torahapp.org/share/book/Tosefta%20Shevuot/r/1:2](https://torahapp.org/share/book/Tosefta%20Shevuot/r/1:2)
 
 
-היה ר"ש אומר קשה טומאת מקדש וקדשיו מכל עבירות שבתורה שכל עבירות שבתורה מתכפרות בשעיר אחת וטומאת מקדש וקדשיו מתכפרת בל"ב שעירין כל עבירות שבתורה מתוכו מתכפרות פעם אחת בשנה וטומאת מקדש וקדשיו מתכפרת בכל חדש וחדש שנאמר (יחזקאל ה׳:י״א) לכן חי אני נאום ה' אלהים אם לא יען את מקדשי טמאת וגו' קשין הן שקוצין ותועבות שעשית וטומאת מקדש וקדשיו קשה מכולן.
+היה ר"ש אומר קשה טומאת מקדש וקדשיו מכל עבירות שבתורה שכל עבירות שבתורה מתכפרות בשעיר אחת וטומאת מקדש וקדשיו מתכפרת בל"ב שעירין כל עבירות שבתורה (מתוכו) מתכפרות פעם אחת בשנה וטומאת מקדש וקדשיו מתכפרת בכל חדש וחדש שנאמר (יחזקאל ה׳:י״א) לכן חי אני נאום ה' אלהים אם לא יען את מקדשי טמאת וגו' קשין הן שקוצין ותועבות שעשית וטומאת מקדש וקדשיו קשה מכולן.
 
 
 Rabbi Shimon would say: Impurity of the Temple and its sacrificial foods is more serious than all the aveirot that are in the Torah, because all the aveirot that are in the Torah are atoned for by one goat but impurity of the Temple and its sacrificial foods is atoned for by 32 goats. All the aveirot that are in the Torah are atoned for once a year but impurity of the Temple and its sacrificial foods is atoned for every single month, as it says, “Assuredly, as I live—said the Lord God—because you defiled my sanctuary [with all of your detestable things and all of your abominations, I in turn will shear you away and show no pity” (Ezek 5:11). Serious were your detestable things and the abominations you did, but the impurity of the Temple and its sacrificial food is more serious than all of them.

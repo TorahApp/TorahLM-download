@@ -754,5 +754,5 @@ Version (He): Torat Emet 363 (Segments: 75, License: Public Domain)
 [https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Leavened%20and%20Unleavened%20Bread/r/8:4:1](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Leavened%20and%20Unleavened%20Bread/r/8:4:1)
 
 
-****כתב הר' מנוח ומגביה המרור. רבינו כתב כסדר המשנה אבל בהגדה מצה זו קאמר תחלה, וטעם המשנה שתחלה מררו חייהם ואח"כ נגאלו:
+כתב הר' מנוח ומגביה המרור. רבינו כתב כסדר המשנה אבל בהגדה מצה זו קאמר תחלה, וטעם המשנה שתחלה מררו חייהם ואח"כ נגאלו:
 

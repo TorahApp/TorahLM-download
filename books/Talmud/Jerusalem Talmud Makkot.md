@@ -134,7 +134,7 @@ footnotes:
 בַּר פְּדָיָיה אָמַר. הוּא יָנוּס לֹא זוּמְמָיו.
 
 
-Bar Pedaia said, *he* *shall flee*²², not his plotters.
+Bar Pedaia said, *he shall flee*²², not his plotters.
 
 footnotes:
 ²² Deut. 19:5, speaking of the homicide. Cf. Notes 4,5.

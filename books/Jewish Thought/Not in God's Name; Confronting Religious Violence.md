@@ -1544,7 +1544,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/6](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/6)
 
 
-חלק מאחד הקודקסים הוברח ממצרים והוצע למכירה. הוא צד את עינו של המלומד ההולנדי חילֶס קוויספֶּל. הלה חיבר בין המקטעים הנפרדים, פענח אחד מהכתבים, והבין שמדובר במהדורה של טקסט שהיה נסתר לאורך מאות שנים, **הבשורה על פי תומס**. במצטבר, כתבי היד של נגע חמאדי הם גרסאות קופטיות לחמישים ושניים כתבים נוצריים מוקדמים, שרבים מהם לא היו ידועים עד אז, ובהם **בשורת האמת**,**בשורה למצרים**,**האפוקריפון על פי יעקב**,**האפוקליפסה של פאולוס** ו**האפוקליפסה של פטרוס**.
+חלק מאחד הקודקסים הוברח ממצרים והוצע למכירה. הוא צד את עינו של המלומד ההולנדי חילֶס קוויספֶּל. הלה חיבר בין המקטעים הנפרדים, פענח אחד מהכתבים, והבין שמדובר במהדורה של טקסט שהיה נסתר לאורך מאות שנים, **הבשורה על פי תומס**. במצטבר, כתבי היד של נגע חמאדי הם גרסאות קופטיות לחמישים ושניים כתבים נוצריים מוקדמים, שרבים מהם לא היו ידועים עד אז, ובהם **בשורת האמת**, **בשורה למצרים**, **האפוקריפון על פי יעקב**, **האפוקליפסה של פאולוס** ו**האפוקליפסה של פטרוס**.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 7
@@ -5347,7 +5347,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_9%3B%20The%20Rejection%20of%20Rejection/r/30](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_9%3B%20The%20Rejection%20of%20Rejection/r/30)
 
 
-וְיִשְׂרָאֵל **אָהַב** אֶת יוֹסֵף מִכָּל בָּנָיו... וַיִּרְאוּ אֶחָיו כִּי אֹתוֹ אָהַב אֲבִיהֶם מִכָּל אֶחָיו,**וַיִּשְׂנְאוּ** אֹתוֹ וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלֹם. (בראשית ל״ז, ג–ד)
+וְיִשְׂרָאֵל **אָהַב** אֶת יוֹסֵף מִכָּל בָּנָיו... וַיִּרְאוּ אֶחָיו כִּי אֹתוֹ אָהַב אֲבִיהֶם מִכָּל אֶחָיו, **וַיִּשְׂנְאוּ** אֹתוֹ וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלֹם. (בראשית ל״ז, ג–ד)
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 9; The Rejection of Rejection 31
@@ -5987,7 +5987,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/16](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/16)
 
 
-רמז דק לכך מצוי גם בהקבלה הלשונית בין דבריהם של בוני מגדל בבל — בני דור הפלגה, כפי שהם מכונים במסורת הרבנית — לבין דברי פרעה ששעבד את בני־ישראל. אנשי בבל אמרו איש אל רעהו: ״**הָבָה** נִבְנֶה לָּנוּ עִיר וּמִגְדָּל וְרֹאשׁוֹ בַשָּׁמַיִם וְנַעֲשֶׂה לָּנוּ שֵׁם**פֶּן** נָפוּץ עַל פְּנֵי כָל הָאָרֶץ״ (בראשית י״א, ד). פרעה אמר לעמו על בני־ישראל: ״**הָבָה** נִתְחַכְּמָה לוֹ**פֶּן** יִרְבֶּה״ (שמות א׳, י). בכל המקרא אין עוד פסוק הכתוב במבנה ״הבה... פן...״. הזיקה בין הפרשיות מודגשת מכדי שתהיה מקרית. בבל ומצרים, שתיהן אימפריות המשעבדות אוכלוסיות שלמות וגוזלות מהן את זהותן ואת חירויותיהן. **בדור המבול היה חופש בלי משטר; בדור הפּלגה ובמצרים הפרעונית היה משטר בלי חופש**.
+רמז דק לכך מצוי גם בהקבלה הלשונית בין דבריהם של בוני מגדל בבל — בני דור הפלגה, כפי שהם מכונים במסורת הרבנית — לבין דברי פרעה ששעבד את בני־ישראל. אנשי בבל אמרו איש אל רעהו: ״**הָבָה** נִבְנֶה לָּנוּ עִיר וּמִגְדָּל וְרֹאשׁוֹ בַשָּׁמַיִם וְנַעֲשֶׂה לָּנוּ שֵׁם **פֶּן** נָפוּץ עַל פְּנֵי כָל הָאָרֶץ״ (בראשית י״א, ד). פרעה אמר לעמו על בני־ישראל: ״**הָבָה** נִתְחַכְּמָה לוֹ **פֶּן** יִרְבֶּה״ (שמות א׳, י). בכל המקרא אין עוד פסוק הכתוב במבנה ״הבה... פן...״. הזיקה בין הפרשיות מודגשת מכדי שתהיה מקרית. בבל ומצרים, שתיהן אימפריות המשעבדות אוכלוסיות שלמות וגוזלות מהן את זהותן ואת חירויותיהן. **בדור המבול היה חופש בלי משטר; בדור הפּלגה ובמצרים הפרעונית היה משטר בלי חופש**.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 11; The Universality of Justice, the Particularity of Love 17
@@ -7925,7 +7925,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/10](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/10)
 
 
-קניתי מצטרף לאותם פעלים מהסיפורים שניתחנו קודם, שמשמעותם מתגלה רק במבט לאחור: רק משלמדנו את התנ״ך כולו וחזרנו לקרוא את הסיפור לאור התמונה המלאה. שלא במתכוון סיפק את הפירוש המעמיק ביותר דווקא ז׳אן־ז׳אק רוסו. ב<b>מסה על מקורו ועל יסודותיו של האי־שוויון בין בני־האדם הוא כתב:
+קניתי מצטרף לאותם פעלים מהסיפורים שניתחנו קודם, שמשמעותם מתגלה רק במבט לאחור: רק משלמדנו את התנ״ך כולו וחזרנו לקרוא את הסיפור לאור התמונה המלאה. שלא במתכוון סיפק את הפירוש המעמיק ביותר דווקא ז׳אן־ז׳אק רוסו. במסה על מקורו ועל יסודותיו של האי־שוויון בין בני־האדם הוא כתב:
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 15; The Will to Power or the Will to Life 11
@@ -8403,7 +8403,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/12](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/12)
 
 
-**Juergensmeyer, Mark,** *Terror in the Mind of God: The Global Rise of Religious Violence,***Berkeley, University of California Press, 2000.**
+**Juergensmeyer, Mark,** *Terror in the Mind of God: The Global Rise of Religious Violence,* **Berkeley, University of California Press, 2000.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 13
@@ -8795,7 +8795,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/61](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/61)
 
 
-**King, Karen L.,** *What is Gnosticism?***Harvard University Press, 2003.**
+**King, Karen L.,** *What is Gnosticism?* **Harvard University Press, 2003.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 62
@@ -9147,7 +9147,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/105](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/105)
 
 
-**Isaac, Jules,** *Has Anti-Semitism Roots in Christianity?***trans. Dorothy and James Parkes, New York, National Conference of Christians and Jews, 1961.**
+**Isaac, Jules,** *Has Anti-Semitism Roots in Christianity?* **trans. Dorothy and James Parkes, New York, National Conference of Christians and Jews, 1961.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 106
@@ -9331,7 +9331,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/128](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/128)
 
 
-פרויד, זיגמונד,**כתבי זיגמונד פרויד**, תל אביב: דביר, תשכ״ט–תשל״א.
+פרויד, זיגמונד, **כתבי זיגמונד פרויד**, תל אביב: דביר, תשכ״ט–תשל״א.
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 129
@@ -9355,7 +9355,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/131](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/131)
 
 
-**Buren, Paul M. van,** *A Theology of the Jewish-Christian Reality,***Lanham, University Press of America, 1995.**
+**Buren, Paul M. van,** *A Theology of the Jewish-Christian Reality,* **Lanham, University Press of America, 1995.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 132
@@ -9387,7 +9387,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/135](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/135)
 
 
-**Freud, Sigmund,** *Femininity***(1933),** *The Standard Edition of the Complete Psychological Works of Sigmund Freud***, London, Hogarth, vol. XXII, 1933.**
+**Freud, Sigmund,** *Femininity* **(1933),** *The Standard Edition of the Complete Psychological Works of Sigmund Freud***, London, Hogarth, vol. XXII, 1933.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 136
@@ -9475,7 +9475,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/146](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/146)
 
 
-**Soulen, R. Kendall,** *The God of Israel and Christian Theology,***Minneapolis, Fortress Press, 1996.**
+**Soulen, R. Kendall,** *The God of Israel and Christian Theology,* **Minneapolis, Fortress Press, 1996.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 147
@@ -9955,7 +9955,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/206](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/206)
 
 
-**Cook, David,** *Understanding Jihad,***Berkeley, University of California Press, 2005.**
+**Cook, David,** *Understanding Jihad,* **Berkeley, University of California Press, 2005.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 207
@@ -9987,7 +9987,7 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/210](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/Bibliography/r/210)
 
 
-**Esposito, John L.,** *The Islamic Threat: Myth or Reality?***3rd ed., New York, Oxford University Press, 1999.**
+**Esposito, John L.,** *The Islamic Threat: Myth or Reality?* **3rd ed., New York, Oxford University Press, 1999.**
 
 
 ###### Not in God's Name; Confronting Religious Violence, Bibliography 211

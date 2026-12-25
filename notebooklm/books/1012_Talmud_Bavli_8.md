@@ -3003,7 +3003,7 @@ The Gemara concludes: **And the *halakha*** is that the buyer can acquire vessel
 **גְּמָ׳** תְּנַן הָתָם: מִי שֶׁלִּיקֵּט אֶת הַפֵּאָה, וְאָמַר: ״הֲרֵי זוֹ לִפְלוֹנִי עָנִי״, רַבִּי אֱלִיעֶזֶר אוֹמֵר: זָכָה לוֹ. וַחֲכָמִים אוֹמְרִים: יִתְּנֶנָּה לֶעָנִי הַנִּמְצָא רִאשׁוֹן.
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Pe’a* 4:9): With regard to **one who gleaned the produce in the corner of the field, which is given to the poor [*pe’a*], and said: This** produce **is for so-and-so, a poor person, Rabbi Eliezer says: He** thereby **acquired** it **on** the poor person’s **behalf. And the Rabbis say:** He did not acquire it for the poor person; rather, **he should give it to the first poor person that he encounters.**
+**GEMARA: We learned** in a mishna **there** (*Pe’a* 4:9): With regard to **one who gleaned the produce in the corner of the field, which is given to the poor [*pe’a*], and said: This** produce **is for so-and-so, a poor person, Rabbi Eliezer says: He** thereby **acquired** it **on** the poor person’s **behalf. And the Rabbis say:** He did not acquire it for the poor person; rather, **he should give it to the first poor person that he encounters.**
 
 
 ###### Bava Metzia 9b:11
@@ -3215,7 +3215,7 @@ Contrary to the opinion of Rav Naḥman and Rav Ḥisda, **Rabbi Ḥiyya bar Abb
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ מִשּׁוּם אַבָּא כֹּהֵן בַּרְדְּלָא: אַרְבַּע אַמּוֹת שֶׁל אָדָם קוֹנוֹת לוֹ בְּכׇל מָקוֹם. [מַאי טַעְמָא] תַּקִּינוּ רַבָּנַן, דְּלָא (אָתֵי) [לֵיתוֹ] לְאִנְּצוֹיֵי. אָמַר אַבָּיֵי: מוֹתֵיב רַבִּי חִיָּיא בַּר יוֹסֵף פֵּיאָה. אָמַר רָבָא: מוֹתֵיב רַבִּי יַעֲקֹב בַּר אִידִי נְזִיקִין.
 
 
-**GEMARA:** **Reish Lakish says in the name of Abba Kohen Bardela:** The area of **four** square **cubits** surrounding **a person** has the legal status of his courtyard, and it **effects acquisition** of every ownerless item located there **for him, everywhere. What is the reason** for this? **The Sages instituted** this ordinance **so that** people **would not come to quarrel** over an item. **Abaye said** that **Rabbi Ḥiyya bar Yosef raises an objection** to this from a mishna in tractate ***Pe’a*. Rava said** that **Rabbi Ya’akov bar Idi raises an objection** to this from a mishna in ***Nezikin*.**
+**GEMARA: Reish Lakish says in the name of Abba Kohen Bardela:** The area of **four** square **cubits** surrounding **a person** has the legal status of his courtyard, and it **effects acquisition** of every ownerless item located there **for him, everywhere. What is the reason** for this? **The Sages instituted** this ordinance **so that** people **would not come to quarrel** over an item. **Abaye said** that **Rabbi Ḥiyya bar Yosef raises an objection** to this from a mishna in tractate ***Pe’a*. Rava said** that **Rabbi Ya’akov bar Idi raises an objection** to this from a mishna in ***Nezikin*.**
 
 
 ###### Bava Metzia 10a:15
@@ -3540,7 +3540,7 @@ One **Sage,** Rabbi Yannai, **holds** that **we derive** the *halakha* with rega
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: וְהוּא שֶׁעוֹמֵד בְּצַד שָׂדֵהוּ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says: And this** acquisition mentioned in the mishna is effective specifically in a case **where** the owner is **standing next to his field** at the time of the acquisition, so that it has the halakhic status of a secured courtyard.
+**GEMARA: Rav Yehuda says** that **Shmuel says: And this** acquisition mentioned in the mishna is effective specifically in a case **where** the owner is **standing next to his field** at the time of the acquisition, so that it has the halakhic status of a secured courtyard.
 
 
 ###### Bava Metzia 11a:7
@@ -3920,7 +3920,7 @@ Rava **said to him: Are you saying** that a purse flying through the air is comp
 **גְּמָ׳** אָמַר שְׁמוּאֵל: מִפְּנֵי מָה אָמְרוּ מְצִיאַת קָטָן לְאָבִיו – שֶׁבְּשָׁעָה שֶׁמּוֹצְאָהּ מְרִיצָהּ אֵצֶל אָבִיו, וְאֵינוֹ מְאַחֵר בְּיָדוֹ.
 
 
-**GEMARA:** **Shmuel says: For what** reason **did** the Sages **say** that **the found item of** one’s **minor** son or daughter belongs **to his father?** It is because the minor does not intend to acquire it for himself, **as when he finds it, he runs with it to his father and does not retain** it **in his possession.**
+**GEMARA: Shmuel says: For what** reason **did** the Sages **say** that **the found item of** one’s **minor** son or daughter belongs **to his father?** It is because the minor does not intend to acquire it for himself, **as when he finds it, he runs with it to his father and does not retain** it **in his possession.**
 
 
 ###### Bava Metzia 12a:8
@@ -4209,7 +4209,7 @@ But this is not the *halakha*, as **what is the reason** that **the Sages said**
 **גְּמָ׳** בְּמַאי עָסְקִינַן? אִילֵימָא כְּשֶׁחַיָּיב מוֹדֶה, כִּי יֵשׁ בָּהֶן אַחְרָיוּת נְכָסִים אַמַּאי לֹא יַחְזִיר? הָא מוֹדֶה! וְאִי כְּשֶׁאֵין חַיָּיב מוֹדֶה, כִּי אֵין בָּהֶן אַחְרָיוּת נְכָסִים אַמַּאי יַחְזִיר? נְהִי דְּלָא גָּבֵי מִמְּשַׁעְבְּדֵי – מִבְּנֵי חָרֵי מִגְבָּא גָּבֵי!
 
 
-**GEMARA:** **With what** case **are we dealing? If we say** it is a case **when** the **liable party,** i.e., the debtor, **admits** that he wrote the promissory notes and that the debts have not yet been repaid, then **when** the promissory notes **include a property guarantee, why should** the finder **not return** them to the creditor? **Doesn’t** the debtor **admit** to the debts? **And if** it is in a case **when** the **debtor does not admit** to the debts, claiming that he dropped the promissory notes after he repaid his debts, then even **when** the promissory notes **do not include a property guarantee, why should** the finder **return** them to the creditor? **Granted,** the creditor **cannot collect** these debts **from liened** property that has been sold, but **he can collect from unsold** property. The returning of the promissory note would be disadvantageous to the borrower, who claims that he repaid the loan.
+**GEMARA: With what** case **are we dealing? If we say** it is a case **when** the **liable party,** i.e., the debtor, **admits** that he wrote the promissory notes and that the debts have not yet been repaid, then **when** the promissory notes **include a property guarantee, why should** the finder **not return** them to the creditor? **Doesn’t** the debtor **admit** to the debts? **And if** it is in a case **when** the **debtor does not admit** to the debts, claiming that he dropped the promissory notes after he repaid his debts, then even **when** the promissory notes **do not include a property guarantee, why should** the finder **return** them to the creditor? **Granted,** the creditor **cannot collect** these debts **from liened** property that has been sold, but **he can collect from unsold** property. The returning of the promissory note would be disadvantageous to the borrower, who claims that he repaid the loan.
 
 
 ###### Bava Metzia 12b:19
@@ -7048,7 +7048,7 @@ If one **found a document among his documents** that were given to him by other 
 **גְּמָ׳** מַאי ״שְׁטָרֵי בֵירוּרִין״? הָכָא תַּרְגִּמוּ שְׁטָרֵי טַעֲנָתָא. רַבִּי יִרְמְיָה אָמַר: זֶה בּוֹרֵר לוֹ אֶחָד וְזֶה בּוֹרֵר לוֹ אֶחָד.
 
 
-**GEMARA:** **What** is meant by **documents of *beirurin*? Here,** in Babylonia, the Sages **interpret** it to mean **documents** recording each litigant’s clarification [*beirur*] **of** his **claims** in a court case. **Rabbi Yirmeya,** who lived in Eretz Yisrael, **said:** It is referring to cases where **this** litigant **chooses [*borer*] one** judge, **and that** litigant **chooses one** judge, and they choose the third judge for the case. The two litigants sign a document in which they declare which judges they choose.
+**GEMARA: What** is meant by **documents of *beirurin*? Here,** in Babylonia, the Sages **interpret** it to mean **documents** recording each litigant’s clarification [*beirur*] **of** his **claims** in a court case. **Rabbi Yirmeya,** who lived in Eretz Yisrael, **said:** It is referring to cases where **this** litigant **chooses [*borer*] one** judge, **and that** litigant **chooses one** judge, and they choose the third judge for the case. The two litigants sign a document in which they declare which judges they choose.
 
 
 ###### Bava Metzia 20a:8
@@ -7414,7 +7414,7 @@ The Gemara explains: The reason that it is valid if it **emerges from the posses
 [https://torahapp.org/share/book/Bava%20Metzia/r/21a:6](https://torahapp.org/share/book/Bava%20Metzia/r/21a:6)
 
 
-**הֲדַרַן עֲלָךְ שְׁנַיִם אוֹחֲזִין **
+**הֲדַרַן עֲלָךְ שְׁנַיִם אוֹחֲזִין**
 
 
 ###### Bava Metzia 21a:7
@@ -8678,7 +8678,7 @@ The Gemara relates: **Rabbi Ami found slaughtered fledglings between Tiberias an
 **מַתְנִי׳** וְאֵלּוּ חַיָּיב לְהַכְרִיז: מָצָא פֵּירוֹת בִּכְלִי, אוֹ כְּלִי כְּמוֹת שֶׁהוּא. מָעוֹת בְּכִיס, אוֹ כִּיס כְּמוֹת שֶׁהוּא. צִבּוּרֵי פֵירוֹת, צִבּוּרֵי מָעוֹת,
 
 
-**MISHNA:** **And** for **these** found items, one is **obligated to proclaim** his find: If **one found produce inside a vessel, or a vessel by itself; coins inside a pouch, or a pouch by itself; piles of produce; piles of coins,**
+**MISHNA: And** for **these** found items, one is **obligated to proclaim** his find: If **one found produce inside a vessel, or a vessel by itself; coins inside a pouch, or a pouch by itself; piles of produce; piles of coins,**
 
 
 
@@ -8915,7 +8915,7 @@ The Gemara suggests: **Come** and **hear** a resolution of the dilemma. **As it 
 **גְּמָ׳** מַאי טַעְמָא? דְּאָמְרִינַן: הָנֵי, אִינָשׁ אַצְנְעִינְהוּ, וְאִי שָׁקֵיל לְהוּ – לֵית לְהוּ לְמָרַיְיהוּ סִימָנָא בְּגַוַּויְיהוּ, הִלְכָּךְ לִשְׁבְּקִינְהוּ עַד דְּאָתֵי מָרַיְיהוּ וְשָׁקֵיל לְהוּ.
 
 
-**GEMARA:** **What is the reason** that one may not touch the fledglings? The Gemara answers: The reason is **that we say** with regard to **these** birds: **A person concealed them, and if one takes them, their owner has no distinguishing mark on them** that would enable him to reclaim them. **Therefore, let** the finder **leave** the birds in place **until their owner comes and takes them.**
+**GEMARA: What is the reason** that one may not touch the fledglings? The Gemara answers: The reason is **that we say** with regard to **these** birds: **A person concealed them, and if one takes them, their owner has no distinguishing mark on them** that would enable him to reclaim them. **Therefore, let** the finder **leave** the birds in place **until their owner comes and takes them.**
 
 
 ###### Bava Metzia 25b:6
@@ -9964,7 +9964,7 @@ In a case where the husband claims that the bill of divorce was not given to the
 **מַתְנִי׳** וְעַד מָתַי חַיָּיב לְהַכְרִיז? עַד כְּדֵי שֶׁיֵּדְעוּ בּוֹ שְׁכֵנָיו, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: שָׁלֹשׁ רְגָלִים, וְאַחַר הָרֶגֶל הָאַחֲרוֹן שִׁבְעָה יָמִים, כְּדֵי שֶׁיֵּלֵךְ לְבֵיתוֹ שְׁלֹשָׁה, וְיַחְזוֹר שְׁלֹשָׁה, וְיַכְרִיז יוֹם אֶחָד.
 
 
-**MISHNA:** **And until when** is one who finds a lost item **obligated to proclaim** his find? He is obligated to do so **until** the moment **that the neighbors will know of its** existence; this is **the statement of Rabbi Meir. Rabbi Yehuda says:** He is obligated to proclaim his find for **three pilgrimage Festivals and** for **seven days after the last** of the three **pilgrimage Festivals, so that** its owner **will** have time to **go to his home,** a trip lasting up to **three** days, and ascertain that he in fact lost the item, **and** he **will return** to Jerusalem, a trip lasting up to **three** days, **and proclaim** his loss for **one day.**
+**MISHNA: And until when** is one who finds a lost item **obligated to proclaim** his find? He is obligated to do so **until** the moment **that the neighbors will know of its** existence; this is **the statement of Rabbi Meir. Rabbi Yehuda says:** He is obligated to proclaim his find for **three pilgrimage Festivals and** for **seven days after the last** of the three **pilgrimage Festivals, so that** its owner **will** have time to **go to his home,** a trip lasting up to **three** days, and ascertain that he in fact lost the item, **and** he **will return** to Jerusalem, a trip lasting up to **three** days, **and proclaim** his loss for **one day.**
 
 
 ###### Bava Metzia 28a:13
@@ -10165,7 +10165,7 @@ The Gemara asks: **What** is the meaning of: **From** the time **that the oppres
 **גְּמָ׳** אִתְּמַר, רַב יְהוּדָה אָמַר: ״אֲבֵידְתָּא״ מַכְרֵיז, וְרַב נַחְמָן אָמַר: ״גְּלִימָא״ מַכְרֵיז.
 
 
-**GEMARA:** **It was stated** that **Rav Yehuda said:** One who finds an item **proclaims** that he found **a lost item** without specifying its nature. **And Rav Naḥman said:** He specifies the nature of the item, e.g., **he proclaims** that he found **a cloak.**
+**GEMARA: It was stated** that **Rav Yehuda said:** One who finds an item **proclaims** that he found **a lost item** without specifying its nature. **And Rav Naḥman said:** He specifies the nature of the item, e.g., **he proclaims** that he found **a cloak.**
 
 
 ###### Bava Metzia 28b:7
@@ -10523,7 +10523,7 @@ If a person **found a sack or a basket or any** other **item that** it **is not 
 **גְּמָ׳** אָמַר שְׁמוּאֵל: הַמּוֹצֵא תְּפִילִּין בַּשּׁוּק – שָׁם דְּמֵיהֶן וּמַנִּיחָן לְאַלְתַּר.
 
 
-**GEMARA:** **Shmuel says: One who finds phylacteries in the marketplace** and is in need of phylacteries **assesses their value and immediately places** the money aside for the owner.
+**GEMARA: Shmuel says: One who finds phylacteries in the marketplace** and is in need of phylacteries **assesses their value and immediately places** the money aside for the owner.
 
 
 ###### Bava Metzia 29b:9
@@ -11057,7 +11057,7 @@ It was taught in the *baraita*: **“That they must perform”; that** is referr
 **מַתְנִי׳** אֵי זוֹ הִיא אֲבֵידָה? מָצָא חֲמוֹר אוֹ פָּרָה רוֹעִין בַּדֶּרֶךְ – אֵין זוֹ אֲבֵידָה. חֲמוֹר וְכֵלָיו הֲפוּכִין, פָּרָה רָצָה בֵּין הַכְּרָמִים – הֲרֵי זוֹ אֲבֵידָה. הֶחְזִירָהּ וּבָרְחָה, הֶחְזִירָהּ וּבָרְחָה, אֲפִילּוּ אַרְבָּעָה וַחֲמִישָׁה פְּעָמִים – חַיָּיב לְהַחְזִירָהּ, שֶׁנֶּאֱמַר: ״הָשֵׁב תְּשִׁיבֵם״.
 
 
-**MISHNA:** **Which is** the item that is considered **lost property?** If **one found a donkey or a cow grazing on the path, that is not lost property,** as presumably the owners are nearby and are aware of the animals’ whereabouts. If one found **a donkey with its accoutrements overturned, or a cow** that **ran through the vineyards, that is lost property.** In a case where **one returned** the lost animal **and it fled,** and he again **returned it and it fled, even** if this scenario repeats itself **four or five times,** he is **obligated to return it** each time, as it **is stated:** “You shall not see your brother’s ox or his sheep wandering and disregard them; **you shall return them** to your brother” (Deuteronomy 22:1).
+**MISHNA: Which is** the item that is considered **lost property?** If **one found a donkey or a cow grazing on the path, that is not lost property,** as presumably the owners are nearby and are aware of the animals’ whereabouts. If one found **a donkey with its accoutrements overturned, or a cow** that **ran through the vineyards, that is lost property.** In a case where **one returned** the lost animal **and it fled,** and he again **returned it and it fled, even** if this scenario repeats itself **four or five times,** he is **obligated to return it** each time, as it **is stated:** “You shall not see your brother’s ox or his sheep wandering and disregard them; **you shall return them** to your brother” (Deuteronomy 22:1).
 
 
 ###### Bava Metzia 30b:16
@@ -11492,7 +11492,7 @@ With regard to the release of a Hebrew slave it is written: **“You shall furni
 וּלְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה, דְּאָמַר: נִתְבָּרֵךְ הַבַּיִת בִּגְלָלוֹ – מַעֲנִיקִין לוֹ, לֹא נִתְבָּרֵךְ הַבַּיִת בִּגְלָלוֹ – אֵין מַעֲנִיקִין, ״תַּעֲנִיק״ לְמָה לִי? דִּבְּרָה תוֹרָה כִּלְשׁוֹן בְּנֵי אָדָם.
 
 
-The Gemara asks: **And according to Rabbi Elazar ben Azarya, who says:** If **the house is blessed because of him, one furnishes him** with gifts, and if **the house is not blessed because of him,** one need **not furnish** him with gifts, **why do I** need a compound verb, “*ha’aneik **ta’anik*****”?** The Gemara answers: **The Torah speaks in the language of people.** The compound verb is a common conversational style, and the Torah employs the same style. Rabbi Elazar ben Azarya holds there is nothing extraordinary about it and therefore, nothing may be derived from it.
+The Gemara asks: **And according to Rabbi Elazar ben Azarya, who says:** If **the house is blessed because of him, one furnishes him** with gifts, and if **the house is not blessed because of him,** one need **not furnish** him with gifts, **why do I** need a compound verb, “*ha’aneik **ta’anik***”? The Gemara answers: **The Torah speaks in the language of people.** The compound verb is a common conversational style, and the Torah employs the same style. Rabbi Elazar ben Azarya holds there is nothing extraordinary about it and therefore, nothing may be derived from it.
 
 
 ###### Bava Metzia 31b:11
@@ -11514,7 +11514,7 @@ With regard to the mitzva of lending money to the poor it is written: “But you
 וּלְרַבִּי שִׁמְעוֹן דְּאָמַר: יֵשׁ לוֹ וְאֵינוֹ רוֹצֶה לְהִתְפַּרְנֵס אֵין נִזְקָקִין לוֹ, ״תַּעֲבִיטֶנּוּ״ לְמָה לִי? דִּבְּרָה תוֹרָה כִּלְשׁוֹן בְּנֵי אָדָם.
 
 
-The Gemara asks: **And according to Rabbi Shimon, who says** that in a case where **he has** resources **and does not want to support himself** with his resources **one is not obligated to attend to his** needs, **why do I** need a doubled verb: “*Ha’avet **ta’avitennu*****”?** The Gemara answers: **The Torah speaks in the language of people** and nothing may be derived from it.
+The Gemara asks: **And according to Rabbi Shimon, who says** that in a case where **he has** resources **and does not want to support himself** with his resources **one is not obligated to attend to his** needs, **why do I** need a doubled verb: “*Ha’avet **ta’avitennu***”? The Gemara answers: **The Torah speaks in the language of people** and nothing may be derived from it.
 
 
 ###### Bava Metzia 31b:13
@@ -12282,7 +12282,7 @@ In the phrase **“declare to My people their transgression,” these** people *
 [https://torahapp.org/share/book/Bava%20Metzia/r/33b:6](https://torahapp.org/share/book/Bava%20Metzia/r/33b:6)
 
 
-**הֲדַרַן עֲלָךְ אֵלּוּ מְצִיאוֹת **
+**הֲדַרַן עֲלָךְ אֵלּוּ מְצִיאוֹת**
 
 
 ###### Bava Metzia 33b:7
@@ -12965,7 +12965,7 @@ The Gemara clarifies the *halakhot* of repossession: **And** when a creditor rep
 **גְּמָ׳** אֲמַר לֵיהּ רַב אִידִי בַּר אָבִין לְאַבָּיֵי: מִכְּדֵי, שׂוֹכֵר בְּמַאי קָנֵי לְהַאי פָּרָה? בִּשְׁבוּעָה.
 
 
-**GEMARA:** **Rav Idi bar Avin said to Abaye: After all,** with regard to **the renter, with what does he acquire this cow** to the extent that one who borrows the cow from him is liable to compensate him if it dies? He acquires it **with an oath** that he took to the owner of the cow that the cow died of natural causes.
+**GEMARA: Rav Idi bar Avin said to Abaye: After all,** with regard to **the renter, with what does he acquire this cow** to the extent that one who borrows the cow from him is liable to compensate him if it dies? He acquires it **with an oath** that he took to the owner of the cow that the cow died of natural causes.
 
 
 ###### Bava Metzia 35b:7
@@ -13706,7 +13706,7 @@ The Gemara asks: **But isn’t the reason** for the opinion **of Rabbi Yosei** a
 **גְּמָ׳** מַאי טַעְמָא? אָמַר רַב כָּהֲנָא: אָדָם רוֹצֶה בְּקַב שֶׁלּוֹ מִתִּשְׁעָה קַבִּים שֶׁל חֲבֵירוֹ. וְרַב נַחְמָן בַּר יִצְחָק אָמַר: חָיְישִׁינַן שֶׁמָּא עֲשָׂאָן הַמַּפְקִיד תְּרוּמָה וּמַעֲשֵׂר עַל מָקוֹם אַחֵר.
 
 
-**GEMARA:** **What is the reason** that the first *tanna* said that the bailee should not touch the produce? **Rav Kahana says** that it is based on the principle: **A person prefers a *kav*** of **his** own produce **to nine *kav* of another’s** produce. Consequently, despite the spoilage, the owner prefers that the bailee not touch the produce. **Rav Naḥman bar Yitzḥak says: We are concerned** that **perhaps the one who deposited** the produce **rendered it *teruma* and tithe for** produce in **another place,** resulting in the buyer consuming produce that is *teruma* and tithe inappropriately.
+**GEMARA: What is the reason** that the first *tanna* said that the bailee should not touch the produce? **Rav Kahana says** that it is based on the principle: **A person prefers a *kav*** of **his** own produce **to nine *kav* of another’s** produce. Consequently, despite the spoilage, the owner prefers that the bailee not touch the produce. **Rav Naḥman bar Yitzḥak says: We are concerned** that **perhaps the one who deposited** the produce **rendered it *teruma* and tithe for** produce in **another place,** resulting in the buyer consuming produce that is *teruma* and tithe inappropriately.
 
 
 ###### Bava Metzia 38a:4
@@ -15028,7 +15028,7 @@ The Gemara asks: **And according to the one who says: Misappropriation requires 
 **גְּמָ׳** בִּשְׁלָמָא כּוּלְּהוּ שֶׁלֹּא שִׁימֵּר כְּדֶרֶךְ הַשּׁוֹמְרִים. אֶלָּא צְרָרָן וְהִפְשִׁילָן לַאֲחוֹרָיו, מַאי הֲוָה לֵיהּ לְמִיעְבַּד? אָמַר רָבָא אָמַר רַבִּי יִצְחָק אָמַר קְרָא: ״וְצַרְתָּ הַכֶּסֶף בְּיָדְךָ״, אַף עַל פִּי שֶׁצְּרוּרִין – יִהְיוּ בְּיָדְךָ.
 
 
-**GEMARA:** **Granted,** for **all** the other cases, the bailee is liable to pay, **as he did not safeguard** the money **in the manner** that **bailees** safeguard items. **But** if the bailee **bound it** in a cloth **and slung it behind him, what** more **was he to do? Rava says** that **Rabbi Yitzḥak said: The verse states: “And you shall bind up the money in your hand”** (Deuteronomy 14:25), from which it is derived: **Although it is bound,** in order to safeguard the money, **it** must **be in your hand.**
+**GEMARA: Granted,** for **all** the other cases, the bailee is liable to pay, **as he did not safeguard** the money **in the manner** that **bailees** safeguard items. **But** if the bailee **bound it** in a cloth **and slung it behind him, what** more **was he to do? Rava says** that **Rabbi Yitzḥak said: The verse states: “And you shall bind up the money in your hand”** (Deuteronomy 14:25), from which it is derived: **Although it is bound,** in order to safeguard the money, **it** must **be in your hand.**
 
 
 ###### Bava Metzia 42a:3
@@ -15419,7 +15419,7 @@ Rav Huna **said to him: The same is true even if he did not spend** the money, a
 **גְּמָ׳** אָמַר רַבָּה: הַאי מַאן דִּגְזַל חָבִיתָא דְחַמְרָא מֵחַבְרֵיהּ, מֵעִיקָּרָא שָׁוְיָא זוּזָא, הַשְׁתָּא שָׁוְיָא אַרְבְּעָה. תַּבְרַהּ אוֹ שַׁתְיַיהּ – מְשַׁלֵּם אַרְבְּעָה, אִיתְּבַר מִמֵּילָא – מְשַׁלֵּם זוּזָא.
 
 
-**GEMARA:** **Rabba says:** In a case of **this one who robbed another of a barrel of wine,** where **initially it was worth** one **dinar** and **now it is worth four** dinars; if the robber **broke** the barrel **or drank** the wine, **he pays four** dinars. If **it broke by itself, he pays** one **dinar.**
+**GEMARA: Rabba says:** In a case of **this one who robbed another of a barrel of wine,** where **initially it was worth** one **dinar** and **now it is worth four** dinars; if the robber **broke** the barrel **or drank** the wine, **he pays four** dinars. If **it broke by itself, he pays** one **dinar.**
 
 
 ###### Bava Metzia 43a:11
@@ -15612,7 +15612,7 @@ The Gemara asks: **What is** the meaning of **always? Rav Ashi said:** Rabbi Yo�
 **גמ׳** מְנָהָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״עַל כׇּל דְּבַר פֶּשַׁע״, בֵּית שַׁמַּאי אוֹמְרִים: מְלַמֵּד שֶׁחַיָּיב עַל הַמַּחְשָׁבָה כְּמַעֲשֶׂה. וּבֵית הִלֵּל אוֹמְרִים: אֵינוֹ חַיָּיב עַד שֶׁיִּשְׁלַח בּוֹ יָד, שֶׁנֶּאֱמַר: ״אִם לֹא שָׁלַח יָדוֹ בִּמְלֶאכֶת רֵעֵהוּ״. אָמְרוּ לָהֶן בֵּית שַׁמַּאי לְבֵית הִלֵּל: וַהֲלֹא כְּבָר נֶאֱמַר ״עַל כׇּל דְּבַר פֶּשַׁע״! אָמְרוּ לָהֶן בֵּית הִלֵּל לְבֵית שַׁמַּאי: וַהֲלֹא כְּבָר נֶאֱמַר ״אִם לֹא שָׁלַח יָדוֹ בִּמְלֶאכֶת רֵעֵהוּ״!
 
 
-**GEMARA:** **From where are these matters** derived, that one is liable to pay for intent to misappropriate a deposit? It is **as the Sages taught:** It is written with regard to misappropriation: **“For every matter of [*devar*] trespass”** (Exodus 22:8). **Beit Shammai say:** The term *devar*, literally, word, **teaches** that **one is liable** to pay **for a thought** of misappropriation just **as** he is for **an action.** One pays for a matter of trespass even if there is no actual trespass. **And Beit Hillel say: He is liable** to pay **only** if **he** actually **misappropriates** the deposit, **as it is stated: “Whether he has misappropriated his neighbor’s goods”** (Exodus 22:7). **Beit Shammai said to Beit Hillel: But isn’t it already stated: “For every matter of trespass”? Beit Hillel said to Beit Shammai: But isn’t it already stated: “Whether he has misappropriated his neighbor’s goods”?**
+**GEMARA: From where are these matters** derived, that one is liable to pay for intent to misappropriate a deposit? It is **as the Sages taught:** It is written with regard to misappropriation: **“For every matter of [*devar*] trespass”** (Exodus 22:8). **Beit Shammai say:** The term *devar*, literally, word, **teaches** that **one is liable** to pay **for a thought** of misappropriation just **as** he is for **an action.** One pays for a matter of trespass even if there is no actual trespass. **And Beit Hillel say: He is liable** to pay **only** if **he** actually **misappropriates** the deposit, **as it is stated: “Whether he has misappropriated his neighbor’s goods”** (Exodus 22:7). **Beit Shammai said to Beit Hillel: But isn’t it already stated: “For every matter of trespass”? Beit Hillel said to Beit Shammai: But isn’t it already stated: “Whether he has misappropriated his neighbor’s goods”?**
 
 
 ###### Bava Metzia 44a:2
@@ -15675,7 +15675,7 @@ The Gemara asks: **Shall we say** that **Shmuel holds** that **misappropriation 
 [https://torahapp.org/share/book/Bava%20Metzia/r/44a:7](https://torahapp.org/share/book/Bava%20Metzia/r/44a:7)
 
 
-**הֲדַרַן עֲלָךְ הַמַּפְקִיד **
+**הֲדַרַן עֲלָךְ הַמַּפְקִיד**
 
 
 ###### Bava Metzia 44a:8
@@ -15752,7 +15752,7 @@ In an exchange of an unminted coin for a minted coin, when one party takes posse
 **גְּמָ׳** מַתְנֵי לֵיהּ רַבִּי לְרַבִּי שִׁמְעוֹן בְּרֵיהּ: הַזָּהָב קוֹנֶה אֶת הַכֶּסֶף. אָמַר לוֹ: רַבִּי, שָׁנִיתָ לָנוּ בְּיַלְדוּתֶיךָ: הַכֶּסֶף קוֹנֶה אֶת הַזָּהָב, וְתַחֲזוֹר וְתִשְׁנֶה לָנוּ בְּזִקְנוּתֶיךָ: הַזָּהָב קוֹנֶה אֶת הַכֶּסֶף!
 
 
-**GEMARA:** **Rabbi** Yehuda HaNasi would **teach Rabbi Shimon, his son:** When one party takes possession of **the gold** coins, the other party **acquires the silver** coins, consistent with the mishna. Rabbi Shimon **said to him: My teacher, you taught us in your youth,** in the first version of the mishna: When one party takes possession of **the silver** coins, the other party **acquires the gold** coins, **and do you then teach us in your old age:** When one party takes possession of **the gold** coins, the other party **acquires the silver** coins?
+**GEMARA: Rabbi** Yehuda HaNasi would **teach Rabbi Shimon, his son:** When one party takes possession of **the gold** coins, the other party **acquires the silver** coins, consistent with the mishna. Rabbi Shimon **said to him: My teacher, you taught us in your youth,** in the first version of the mishna: When one party takes possession of **the silver** coins, the other party **acquires the gold** coins, **and do you then teach us in your old age:** When one party takes possession of **the gold** coins, the other party **acquires the silver** coins?
 
 
 ###### Bava Metzia 44a:15
@@ -17358,7 +17358,7 @@ The Gemara relates: There was **a certain man who gave money** in exchange **for
 **מַתְנִי׳** הָאוֹנָאָה, אַרְבָּעָה כֶּסֶף מֵעֶשְׂרִים וְאַרְבָּעָה כֶּסֶף לַסֶּלַע, שְׁתוּת לְמִקָּח. עַד מָתַי מוּתָּר לְהַחְזִיר? עַד כְּדֵי שֶׁיַּרְאֶה לַתַּגָּר אוֹ לִקְרוֹבוֹ.
 
 
-**MISHNA:** **The** measure of **exploitation** for which one can claim that he was exploited is **four silver** *ma’a* **from** the **twenty-four silver** *ma’a* **in a *sela*,** or **one-sixth of the transaction. Until when** is it **permitted** for the buyer **to return** the item? He may return it only **until a period** of time has passed **that** would allow him to **show** the merchandise **to a merchant or to his relative** who is more familiar with the market price of merchandise. If more time has elapsed he can no longer return the item, as the assumption is that he waived his right to receive the sum of the disparity.
+**MISHNA: The** measure of **exploitation** for which one can claim that he was exploited is **four silver** *ma’a* **from** the **twenty-four silver** *ma’a* **in a *sela*,** or **one-sixth of the transaction. Until when** is it **permitted** for the buyer **to return** the item? He may return it only **until a period** of time has passed **that** would allow him to **show** the merchandise **to a merchant or to his relative** who is more familiar with the market price of merchandise. If more time has elapsed he can no longer return the item, as the assumption is that he waived his right to receive the sum of the disparity.
 
 
 ###### Bava Metzia 49b:6
@@ -17380,7 +17380,7 @@ The mishna continues: **Rabbi Tarfon ruled in Lod: Exploitation** is a measure o
 **גְּמָ׳** אִתְּמַר: רַב אָמַר: שְׁתוּת מִקָּח שָׁנִינוּ. וּשְׁמוּאֵל אָמַר: שְׁתוּת מָעוֹת נָמֵי שָׁנִינוּ. שָׁוֵי שִׁיתָּא בְּחַמְשָׁא, שָׁוֵי שִׁיתָּא בְּשִׁבְעָה – כּוּלֵּי עָלְמָא לָא פְּלִיגִי דְּבָתַר מִקָּח אָזְלִינַן וְאוֹנָאָה הָוְיָא. כִּי פְּלִיגִי שָׁוֵי חַמְשָׁא בְּשִׁיתָּא וְשָׁוֵי שִׁבְעָה בְּשִׁיתָּא.
 
 
-**GEMARA:** **It was stated** that there is an amoraic dispute with regard to exploitation. **Rav says: We learned** that exploitation is determined by **one-sixth of** the **transaction,** i.e., one-sixth of the purchase item, not one-sixth of the money paid. **And Shmuel says: We learned** that exploitation is **also** determined by **one-sixth of** the **money** paid. The Gemara elaborates: With regard to an item **worth six** *ma’a* that was sold **for five** *ma’a*, or an item **worth six** *ma’a* that was sold **for seven** *ma’a*, **everyone agrees** that **we follow** the **transaction,** i.e., the fraction of the variation in price is determined relative to the market value of the item sold, **and it is exploitation. Where** Rav and Shmuel **disagree** is in the case of an item **worth five** *ma’a* sold **for six** *ma’a*, **or** an item **worth seven** *ma’a* sold **for six** *ma’a*.
+**GEMARA: It was stated** that there is an amoraic dispute with regard to exploitation. **Rav says: We learned** that exploitation is determined by **one-sixth of** the **transaction,** i.e., one-sixth of the purchase item, not one-sixth of the money paid. **And Shmuel says: We learned** that exploitation is **also** determined by **one-sixth of** the **money** paid. The Gemara elaborates: With regard to an item **worth six** *ma’a* that was sold **for five** *ma’a*, or an item **worth six** *ma’a* that was sold **for seven** *ma’a*, **everyone agrees** that **we follow** the **transaction,** i.e., the fraction of the variation in price is determined relative to the market value of the item sold, **and it is exploitation. Where** Rav and Shmuel **disagree** is in the case of an item **worth five** *ma’a* sold **for six** *ma’a*, **or** an item **worth seven** *ma’a* sold **for six** *ma’a*.
 
 
 ###### Bava Metzia 49b:8
@@ -17730,7 +17730,7 @@ The Gemara relates a similar incident: There was **a certain man who was holding
 **מַתְנִי׳** אֶחָד הַלּוֹקֵחַ וְאֶחָד הַמּוֹכֵר יֵשׁ לָהֶן אוֹנָאָה. כְּשֵׁם שֶׁאוֹנָאָה לַהֶדְיוֹט כָּךְ אוֹנָאָה לַתַּגָּר. רַבִּי יְהוּדָה אוֹמֵר: אֵין אוֹנָאָה לַתַּגָּר. מִי שֶׁהוּטַּל עָלָיו – יָדוֹ עַל הָעֶלְיוֹנָה, רָצָה אוֹמֵר לוֹ: תֵּן לִי מְעוֹתַי, אוֹ תֵּן לִי מַה שֶּׁאֹנֵיתַנִי.
 
 
-**MISHNA:** **Both the buyer and the seller are** subject to the *halakhot* of **exploitation. Just as** the *halakhot* of **exploitation** apply **to a layman, so** do the *halakhot* of **exploitation** apply **to a merchant. Rabbi Yehuda says: There is no exploitation for a merchant,** as he is an expert in the market price of merchandise. **The one upon whom** the exploitation **was imposed has the advantage.** If he **wishes,** he can **say to** the other: **Give me** back **my money** and nullify the transaction, **or** he can say: **Give me** back the sum **that you** gained by **exploiting me.**
+**MISHNA: Both the buyer and the seller are** subject to the *halakhot* of **exploitation. Just as** the *halakhot* of **exploitation** apply **to a layman, so** do the *halakhot* of **exploitation** apply **to a merchant. Rabbi Yehuda says: There is no exploitation for a merchant,** as he is an expert in the market price of merchandise. **The one upon whom** the exploitation **was imposed has the advantage.** If he **wishes,** he can **say to** the other: **Give me** back **my money** and nullify the transaction, **or** he can say: **Give me** back the sum **that you** gained by **exploiting me.**
 
 
 ###### Bava Metzia 51a:10
@@ -17997,7 +17997,7 @@ The Gemara asks: With regard to **his wages in full, from where did he give** th
 **מַתְנִי׳** כַּמָּה תְּהֵא הַסֶּלַע חֲסֵירָה וְלֹא יְהֵא בָּהּ אוֹנָאָה? רַבִּי מֵאִיר אוֹמֵר: אַרְבַּע אִיסָּרוֹת, אִיסָּר לְדִינָר. וְרַבִּי יְהוּדָה אוֹמֵר: אַרְבַּע פּוּנְדְּיוֹנוֹת, פּוּנְדְּיוֹן לְדִינָר. וְרַבִּי שִׁמְעוֹן אוֹמֵר:
 
 
-**MISHNA:** **How much can the *sela*** coin **be eroded** through usage, **and** its use in a transaction at its original value **will** still **not constitute exploitation? Rabbi Meir says:** The accepted depreciation is **four *issar*,** which is a rate of one ***issar* per dinar,** or one twenty-fourth of a dinar. **And Rabbi Yehuda says:** The accepted depreciation is **four *pundeyon*,** which is a rate of one ***pundeyon* per dinar,** or one-twelfth of a dinar. **And Rabbi Shimon says:**
+**MISHNA: How much can the *sela*** coin **be eroded** through usage, **and** its use in a transaction at its original value **will** still **not constitute exploitation? Rabbi Meir says:** The accepted depreciation is **four *issar*,** which is a rate of one ***issar* per dinar,** or one twenty-fourth of a dinar. **And Rabbi Yehuda says:** The accepted depreciation is **four *pundeyon*,** which is a rate of one ***pundeyon* per dinar,** or one-twelfth of a dinar. **And Rabbi Shimon says:**
 
 
 
@@ -18044,7 +18044,7 @@ The mishna continues: **Until when** is it **permitted** for one **to return** a
 **גְּמָ׳** וּרְמִינְהִי: עַד כַּמָּה תְּהֵא הַסֶּלַע חֲסֵירָה וְיִהְיֶה בָּהּ אוֹנָאָה?
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** to the mishna from a *baraita* in which the same measures of depreciation are enumerated, as in that *baraita* those measures are introduced with the question: **How much** must **the *sela*** coin **be eroded so** that its use in a transaction at its original value **will constitute exploitation?** That is diametrically opposed to the mishna.
+**GEMARA: And** the Gemara **raises a contradiction** to the mishna from a *baraita* in which the same measures of depreciation are enumerated, as in that *baraita* those measures are introduced with the question: **How much** must **the *sela*** coin **be eroded so** that its use in a transaction at its original value **will constitute exploitation?** That is diametrically opposed to the mishna.
 
 
 ###### Bava Metzia 52a:5
@@ -19008,7 +19008,7 @@ If he said: **This cow** valued **at five *sela* is in place of this cow,** whic
 **מַתְנִי׳** הָאוֹנָאָה – אַרְבָּעָה כֶּסֶף, וְהַטַּעֲנָה – שְׁתֵּי כֶּסֶף, וְהַהוֹדָאָה – שָׁוֶה פְּרוּטָה.
 
 
-**MISHNA:** **The** measure of **exploitation** is **four silver** *ma’a* from the twenty-four silver *ma’a* of a *sela*. **And the** smallest monetary **claim** in court for which a plaintiff can obligate a respondent to take an oath is **two silver** *ma’a*. **And the** smallest monetary **admission** for which that respondent takes the oath is an admission that one owes at least **the value of one *peruta*.**
+**MISHNA: The** measure of **exploitation** is **four silver** *ma’a* from the twenty-four silver *ma’a* of a *sela*. **And the** smallest monetary **claim** in court for which a plaintiff can obligate a respondent to take an oath is **two silver** *ma’a*. **And the** smallest monetary **admission** for which that respondent takes the oath is an admission that one owes at least **the value of one *peruta*.**
 
 
 ###### Bava Metzia 55a:8
@@ -19187,7 +19187,7 @@ This serves **to include** misuse of consecrated property **less than the value 
 **גְּמָ׳** אָמַר רָבָא: קַשְׁיָא לֵיהּ לְרַבִּי אֶלְעָזָר תְּרוּמַת מַעֲשֵׂר שֶׁל דְּמַאי, וְכִי עָשׂוּ חֲכָמִים חִיזּוּק לְדִבְרֵיהֶם כְּשֶׁל תּוֹרָה?
 
 
-**GEMARA:** **Rava says: Rabbi Elazar** found the *halakha* in the mishna with regard to ***teruma* of the tithe of *demai*** to be **difficult.** He asked: **And** since the obligation to tithe *demai* is by rabbinic law, **did the Sages reinforce their pronouncements** and render them **parallel to Torah** law by requiring the addition of one-fifth when paying restitution?
+**GEMARA: Rava says: Rabbi Elazar** found the *halakha* in the mishna with regard to ***teruma* of the tithe of *demai*** to be **difficult.** He asked: **And** since the obligation to tithe *demai* is by rabbinic law, **did the Sages reinforce their pronouncements** and render them **parallel to Torah** law by requiring the addition of one-fifth when paying restitution?
 
 
 ###### Bava Metzia 55b:5
@@ -19366,7 +19366,7 @@ Abaye continued: **And Rav Sheshet does not legitimately raise an objection, as*
 **מַתְנִי׳** אֵלּוּ דְּבָרִים שֶׁאֵין לָהֶם אוֹנָאָה: הָעֲבָדִים, וְהַשְּׁטָרוֹת, וְהַקַּרְקָעוֹת, וְהַהֶקְדֵּשׁוֹת. אֵין לָהֶן תַּשְׁלוּמֵי כֶפֶל, וְלֹא תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה. שׁוֹמֵר חִנָּם אֵינוֹ נִשְׁבָּע, וְנוֹשֵׂא שָׂכָר אֵינוֹ מְשַׁלֵּם. רַבִּי שִׁמְעוֹן אוֹמֵר:
 
 
-**MISHNA:** **These are matters that are not** subject to the *halakhot* of **exploitation** even if the disparity between the value and the payment is one-sixth or greater: **Slaves, and documents, and land, and consecrated** property. In addition, if they are stolen, these items are subject **neither** to **payment of double** the principal for theft **nor** to **payment of four or five** times the principal, if the thief slaughtered or sold a stolen sheep or cow, respectively. **An unpaid bailee does not take an oath and a paid bailee does not pay** if these items were stolen or lost. **Rabbi Shimon says:**
+**MISHNA: These are matters that are not** subject to the *halakhot* of **exploitation** even if the disparity between the value and the payment is one-sixth or greater: **Slaves, and documents, and land, and consecrated** property. In addition, if they are stolen, these items are subject **neither** to **payment of double** the principal for theft **nor** to **payment of four or five** times the principal, if the thief slaughtered or sold a stolen sheep or cow, respectively. **An unpaid bailee does not take an oath and a paid bailee does not pay** if these items were stolen or lost. **Rabbi Shimon says:**
 
 
 
@@ -20063,7 +20063,7 @@ The *baraita* continues: The Rabbis **said to him: But isn’t** it the case tha
 **מַתְנִי׳** כְּשֵׁם שֶׁאוֹנָאָה בְּמִקָּח וּמִמְכָּר, כָּךְ אוֹנָאָה בִּדְבָרִים. לֹא יֹאמַר לוֹ: בְּכַמָּה חֵפֶץ זֶה? וְהוּא אֵינוֹ רוֹצֶה לִיקַּח. אִם הָיָה בַּעַל תְּשׁוּבָה, לֹא יֹאמַר לוֹ: זְכוֹר מַעֲשֶׂיךָ הָרִאשׁוֹנִים. אִם הוּא בֶּן גֵּרִים, לֹא יֹאמַר לוֹ: זְכוֹר מַעֲשֵׂה אֲבוֹתֶיךָ, שֶׁנֶּאֱמַר: ״וְגֵר לֹא תוֹנֶה וְלֹא תִלְחָצֶנּוּ״.
 
 
-**MISHNA:** **Just as** there is a prohibition against **exploitation [*ona’a*] in buying and selling, so is there *ona’a* in statements,** i.e., verbal mistreatment. The mishna proceeds to cite examples of verbal mistreatment. **One may not say to** a seller: **For how much** are you selling **this item, if he does not wish to purchase** it. He thereby upsets the seller when the deal fails to materialize. The mishna lists other examples: **If one is a penitent,** another **may not say to him: Remember your earlier deeds. If one is the child of converts,** another **may not say to him: Remember the deeds of your ancestors, as it is stated: “And a convert shall you neither mistreat, nor shall you oppress him”** (Exodus 22:20).
+**MISHNA: Just as** there is a prohibition against **exploitation [*ona’a*] in buying and selling, so is there *ona’a* in statements,** i.e., verbal mistreatment. The mishna proceeds to cite examples of verbal mistreatment. **One may not say to** a seller: **For how much** are you selling **this item, if he does not wish to purchase** it. He thereby upsets the seller when the deal fails to materialize. The mishna lists other examples: **If one is a penitent,** another **may not say to him: Remember your earlier deeds. If one is the child of converts,** another **may not say to him: Remember the deeds of your ancestors, as it is stated: “And a convert shall you neither mistreat, nor shall you oppress him”** (Exodus 22:20).
 
 
 ###### Bava Metzia 58b:7
@@ -20074,7 +20074,7 @@ The *baraita* continues: The Rabbis **said to him: But isn’t** it the case tha
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״לֹא תוֹנוּ אִישׁ אֶת עֲמִיתוֹ״ – בְּאוֹנָאַת דְּבָרִים הַכָּתוּב מְדַבֵּר. אַתָּה אוֹמֵר בְּאוֹנָאַת דְּבָרִים, אוֹ אֵינוֹ אֶלָּא בְּאוֹנָאַת מָמוֹן? כְּשֶׁהוּא אוֹמֵר ״וְכִי תִמְכְּרוּ מִמְכָּר לַעֲמִיתֶךָ אוֹ קָנֹה מִיַּד עֲמִיתֶךָ״, הֲרֵי אוֹנָאַת מָמוֹן אָמוּר! הָא מָה אֲנִי מְקַיֵּים ״לֹא תוֹנוּ אִישׁ אֶת עֲמִיתוֹ״? בְּאוֹנָאַת דְּבָרִים.
 
 
-**GEMARA:** **The Sages taught:** It is written: **“And you shall not mistreat [*tonu*] one man his colleague;** and you shall fear your God, for I am the Lord your God” (Leviticus 25:17). The *tanna* explains: **The verse is speaking with regard to verbal mistreatment.** The *baraita* proceeds: Do **you say** that it is speaking of **verbal mistreatment [*be’ona’at devarim*], or** perhaps **it is** speaking **only with regard to monetary exploitation [*be’ona’at mammon*]? When it says** in a previous verse: **“And if you sell to your colleague an item that is sold, or acquire from your colleague’s hand,** you shall not exploit [*tonu*] his brother” (Leviticus 25:14), **monetary exploitation is** explicitly **stated. How** then **do I realize** the meaning of the verse: **“And you shall not mistreat one man his colleague”?** It is **with regard to verbal mistreatment.**
+**GEMARA: The Sages taught:** It is written: **“And you shall not mistreat [*tonu*] one man his colleague;** and you shall fear your God, for I am the Lord your God” (Leviticus 25:17). The *tanna* explains: **The verse is speaking with regard to verbal mistreatment.** The *baraita* proceeds: Do **you say** that it is speaking of **verbal mistreatment [*be’ona’at devarim*], or** perhaps **it is** speaking **only with regard to monetary exploitation [*be’ona’at mammon*]? When it says** in a previous verse: **“And if you sell to your colleague an item that is sold, or acquire from your colleague’s hand,** you shall not exploit [*tonu*] his brother” (Leviticus 25:14), **monetary exploitation is** explicitly **stated. How** then **do I realize** the meaning of the verse: **“And you shall not mistreat one man his colleague”?** It is **with regard to verbal mistreatment.**
 
 
 ###### Bava Metzia 58b:8
@@ -20465,7 +20465,7 @@ The Gemara asks: **What is different** with regard to verbal **mistreatment, tha
 **מַתְנִי׳** אֵין מְעָרְבִין פֵּירוֹת בְּפֵירוֹת, אֲפִילּוּ חֲדָשִׁים בַּחֲדָשִׁים.
 
 
-**MISHNA:** **One may not intermingle produce** bought from one supplier **with** other **produce, even** if he intermingles **new** produce **with** other **new** produce and ostensibly the buyer suffers no loss from his doing so.
+**MISHNA: One may not intermingle produce** bought from one supplier **with** other **produce, even** if he intermingles **new** produce **with** other **new** produce and ostensibly the buyer suffers no loss from his doing so.
 
 
 
@@ -20523,7 +20523,7 @@ The prohibition against mixing different types of produce applies only to an ind
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵין צָרִיךְ לוֹמַר חֲדָשׁוֹת מֵאַרְבַּע וִישָׁנוֹת מִשָּׁלֹשׁ דְּאֵין מְעָרְבִין, אֶלָּא אֲפִילּוּ חֲדָשׁוֹת מִשָּׁלֹשׁ וִישָׁנוֹת מֵאַרְבַּע – אֵין מְעָרְבִין, מִפְּנֵי שֶׁאָדָם רוֹצֶה לְיַשְּׁנָן.
 
 
-**GEMARA:** **The Sages taught: Needless to say,** if the price of the **new** produce is **four** *se’a* for a *sela* **and** the price of the **old** produce is **three** *se’a* for a *sela*, **one may not intermingle** them together. That is full-fledged deceit, as one is selling inexpensive produce at the price of expensive produce. **Rather, even** if the price of the **new** produce is **three** *se’a* for a *sela* **and** the price of the **old** produce is **four** *se’a* for a *sela*, **one may not intermingle** them. This is **because** in this case the price of the new produce is higher, as **people want to age** the produce, i.e., new produce is more valuable to those who seek to place it in storage for a lengthy period, although it may be of inferior quality compared to old produce.
+**GEMARA: The Sages taught: Needless to say,** if the price of the **new** produce is **four** *se’a* for a *sela* **and** the price of the **old** produce is **three** *se’a* for a *sela*, **one may not intermingle** them together. That is full-fledged deceit, as one is selling inexpensive produce at the price of expensive produce. **Rather, even** if the price of the **new** produce is **three** *se’a* for a *sela* **and** the price of the **old** produce is **four** *se’a* for a *sela*, **one may not intermingle** them. This is **because** in this case the price of the new produce is higher, as **people want to age** the produce, i.e., new produce is more valuable to those who seek to place it in storage for a lengthy period, although it may be of inferior quality compared to old produce.
 
 
 ###### Bava Metzia 60a:6
@@ -20611,7 +20611,7 @@ The mishna teaches: In **a place where they are accustomed to place water into t
 **מַתְנִי׳** רַבִּי יְהוּדָה אוֹמֵר: לֹא יְחַלֵּק הַחֶנְוָנִי קְלָיוֹת וֶאֱגוֹזִין לַתִּינוֹקוֹת, מִפְּנֵי שֶׁהוּא מַרְגִּילָן לָבֹא אֶצְלוֹ. וַחֲכָמִים מַתִּירִין. וְלֹא יִפְחוֹת אֶת הַשַּׁעַר, וַחֲכָמִים אוֹמְרִים: זָכוּר לַטּוֹב.
 
 
-**MISHNA:** **Rabbi Yehuda says: A storekeeper may not hand out toasted grain and nuts to children** who patronize his store, **due to** the fact **that he** thereby **accustoms them to come to him** at the expense of competing storekeepers. **And the Rabbis permit** doing so. **And one may not reduce** the price of sale items below **the** market **rate. And the Rabbis say:** If he wishes to do so, he should be **remembered positively.**
+**MISHNA: Rabbi Yehuda says: A storekeeper may not hand out toasted grain and nuts to children** who patronize his store, **due to** the fact **that he** thereby **accustoms them to come to him** at the expense of competing storekeepers. **And the Rabbis permit** doing so. **And one may not reduce** the price of sale items below **the** market **rate. And the Rabbis say:** If he wishes to do so, he should be **remembered positively.**
 
 
 ###### Bava Metzia 60a:14
@@ -20721,7 +20721,7 @@ The slave **came before Rav Pappa bar Shmuel,** who **purchased him. One day** R
 [https://torahapp.org/share/book/Bava%20Metzia/r/60b:7](https://torahapp.org/share/book/Bava%20Metzia/r/60b:7)
 
 
-**הֲדַרַן עֲלָךְ הַזָּהָב **
+**הֲדַרַן עֲלָךְ הַזָּהָב**
 
 
 ###### Bava Metzia 60b:8
@@ -21999,7 +21999,7 @@ The Gemara answers that there is a difference between the two cases: **There,** 
 **מַתְנִי׳**: הַמַּלְוֶה אֶת חֲבֵירוֹ לֹא יָדוּר בַּחֲצֵרוֹ חִנָּם, וְלֹא יִשְׂכּוֹר מִמֶּנּוּ בְּפָחוֹת – מִפְּנֵי שֶׁהוּא רִבִּית.
 
 
-**MISHNA:** **One who lends another** money **may not reside in** the borrower’s **courtyard free** of charge, **nor may he rent** living quarters **from him at less** than the going rate, **because this is interest.** The benefit he receives from living on the borrower’s property constitutes the equivalent of an additional payment as interest on the loan.
+**MISHNA: One who lends another** money **may not reside in** the borrower’s **courtyard free** of charge, **nor may he rent** living quarters **from him at less** than the going rate, **because this is interest.** The benefit he receives from living on the borrower’s property constitutes the equivalent of an additional payment as interest on the loan.
 
 
 ###### Bava Metzia 64b:3
@@ -22010,7 +22010,7 @@ The Gemara answers that there is a difference between the two cases: **There,** 
 **גְּמָ׳** אָמַר רַב יוֹסֵף בַּר מִנְיוֹמֵי אָמַר רַב נַחְמָן: אַף עַל פִּי שֶׁאָמְרוּ הַדָּר בַּחֲצַר חֲבֵירוֹ שֶׁלֹּא מִדַּעְתּוֹ – אֵינוֹ צָרִיךְ לְהַעֲלוֹת לוֹ שָׂכָר. הִלְוָהוּ וְדָר בַּחֲצֵירוֹ – צָרִיךְ לְהַעֲלוֹת לוֹ שָׂכָר. מַאי קָא מַשְׁמַע לַן? תְּנֵינָא: הַמַּלְוֶה אֶת חֲבֵירוֹ לֹא יָדוּר בַּחֲצֵירוֹ חִנָּם, וְלֹא יִשְׂכּוֹר מִמֶּנּוּ בְּפָחוֹת, מִפְּנֵי שֶׁהוּא רִבִּית!
 
 
-**GEMARA:** **Rav Yosef bar Minyumi says** that **Rav Naḥman says: Even though** the Sages **said** that **one who resides in another’s courtyard without his knowledge does not have to pay him rent** if the owner of the courtyard does not suffer any loss from the arrangement, nevertheless, if **he lent** money to the owner of a courtyard **and** then **resides in his courtyard,** the lender **must pay him rent.** The Gemara poses a question: **What** is Rav Naḥman **teaching us** by this statement? **We learn this** explicitly in the mishna: **One who lends** money to **another may not reside in** the borrower’s **courtyard free** of charge, **nor may he rent** living quarters **from him at less** than the going rate, **because this is interest.**
+**GEMARA: Rav Yosef bar Minyumi says** that **Rav Naḥman says: Even though** the Sages **said** that **one who resides in another’s courtyard without his knowledge does not have to pay him rent** if the owner of the courtyard does not suffer any loss from the arrangement, nevertheless, if **he lent** money to the owner of a courtyard **and** then **resides in his courtyard,** the lender **must pay him rent.** The Gemara poses a question: **What** is Rav Naḥman **teaching us** by this statement? **We learn this** explicitly in the mishna: **One who lends** money to **another may not reside in** the borrower’s **courtyard free** of charge, **nor may he rent** living quarters **from him at less** than the going rate, **because this is interest.**
 
 
 ###### Bava Metzia 64b:4
@@ -22145,7 +22145,7 @@ Rava **said to him: This statement** of Rav Daniel applies **when** the one who 
 **מַתְנִי׳** מַרְבִּין עַל הַשָּׂכָר וְאֵין מַרְבִּין עַל הַמֶּכֶר. כֵּיצַד? הִשְׂכִּיר לוֹ אֶת חֲצֵרוֹ, וְאָמַר לוֹ: ״אִם מֵעַכְשָׁיו אַתָּה נוֹתֵן לִי – הֲרֵי הוּא לְךָ בְּעֶשֶׂר סְלָעִים לַשָּׁנָה, וְאִם שֶׁל חוֹדֶשׁ בַּחוֹדֶשׁ – סֶלַע לַחוֹדֶשׁ״, מוּתָּר. מָכַר לוֹ אֶת שָׂדֵהוּ, וְאָמַר לוֹ: ״אִם מֵעַכְשָׁיו אַתָּה נוֹתֵן לִי – הֲרֵי הִיא שֶׁלְּךָ בְּאֶלֶף זוּז, אִם לַגּוֹרֶן – בִּשְׁנֵים עָשָׂר מָנֶה״, אָסוּר.
 
 
-**MISHNA:** **One may increase** the price of **rent** to be received at a later date instead of at an earlier one, **but one may not** similarly **increase** the price of **a sale. How so?** If a courtyard owner **rented his courtyard to** a renter, **and** the owner **said to** the renter: **If you give me** the payment **now,** the rental **is yours for ten *sela* a year, but if** you pay **on a monthly** basis it will cost **a *sela* for** each **month,** equaling twelve *sela* a year. Such a practice is **permitted,** despite the fact that he charges more for a monthly payment. If a field owner **sold his field to** a buyer **and said to him: If you give me** the payment **now, it is yours for one thousand dinars,** but **if** you wait and pay me **at** the time of **the harvest,** it is yours **for twelve hundred** dinars, this transaction is **prohibited** as interest.
+**MISHNA: One may increase** the price of **rent** to be received at a later date instead of at an earlier one, **but one may not** similarly **increase** the price of **a sale. How so?** If a courtyard owner **rented his courtyard to** a renter, **and** the owner **said to** the renter: **If you give me** the payment **now,** the rental **is yours for ten *sela* a year, but if** you pay **on a monthly** basis it will cost **a *sela* for** each **month,** equaling twelve *sela* a year. Such a practice is **permitted,** despite the fact that he charges more for a monthly payment. If a field owner **sold his field to** a buyer **and said to him: If you give me** the payment **now, it is yours for one thousand dinars,** but **if** you wait and pay me **at** the time of **the harvest,** it is yours **for twelve hundred** dinars, this transaction is **prohibited** as interest.
 
 
 ###### Bava Metzia 65a:8
@@ -23186,7 +23186,7 @@ The Gemara comments: **And nowadays, when we write** a document **in this** mann
 **מַתְנִי׳** אֵין מוֹשִׁיבִין חֶנְוָנִי לְמַחֲצִית שָׂכָר, וְלֹא יִתֵּן מָעוֹת לִיקַּח בָּהֶן פֵּירוֹת לְמַחֲצִית שָׂכָר, אֶלָּא אִם כֵּן נוֹתֵן לוֹ שְׂכָרוֹ כְּפוֹעֵל.
 
 
-**MISHNA:** **One may not establish** a deal with **a storekeeper for half the profits.** It is prohibited for one to provide a storekeeper with produce for him to sell in his store, with half the profits going to the lender. In such an arrangement, the storekeeper himself is responsible for half of any loss from the venture, effectively rendering half of the produce as a loan to the storekeeper. The lender remains responsible for the other half of any loss, and the storekeeper provides a service by selling his produce for him. This service, if provided free of charge, is viewed as interest paid for the loan, and is prohibited. **And** similarly, **one may not give** a storekeeper **money with which to acquire produce** for the storekeeper to sell **for half the profits.** These activities are both prohibited **unless** the owner **gives** the storekeeper **his wages as** a salaried **laborer** hired to sell the produce, after which they can divide the remaining profits.
+**MISHNA: One may not establish** a deal with **a storekeeper for half the profits.** It is prohibited for one to provide a storekeeper with produce for him to sell in his store, with half the profits going to the lender. In such an arrangement, the storekeeper himself is responsible for half of any loss from the venture, effectively rendering half of the produce as a loan to the storekeeper. The lender remains responsible for the other half of any loss, and the storekeeper provides a service by selling his produce for him. This service, if provided free of charge, is viewed as interest paid for the loan, and is prohibited. **And** similarly, **one may not give** a storekeeper **money with which to acquire produce** for the storekeeper to sell **for half the profits.** These activities are both prohibited **unless** the owner **gives** the storekeeper **his wages as** a salaried **laborer** hired to sell the produce, after which they can divide the remaining profits.
 
 
 ###### Bava Metzia 68a:12
@@ -23624,7 +23624,7 @@ This is **similar to this** situation where **Abba Mar, son of Rav Pappa, would 
 **מַתְנִי׳** שָׁמִין פָּרָה וַחֲמוֹר וְכׇל דָּבָר שֶׁהוּא עוֹשֶׂה וְאוֹכֵל לְמֶחֱצָה. מָקוֹם שֶׁנָּהֲגוּ לַחְלוֹק אֶת הַוְּלָדוֹת מִיָּד – חוֹלְקִין. מָקוֹם שֶׁנָּהֲגוּ לְגַדֵּל – יְגַדֵּילוּ.
 
 
-**MISHNA:** **One may appraise a cow or a donkey or any item that generates** revenue **while it eats** and give it to another to feed it and take care of it in exchange **for one-half** the profits, with the one who cares for the animal benefiting from the profits it generates during the period in which he raises it. Afterward, they divide the profit that accrues due to appreciation in the value of the animal and due to the offspring it produces. In **a place where it is customary to divide the offspring immediately** upon their birth, **they divide** them, and in **a place where it is customary** for the one who cared for the mother **to raise** the offspring for an additional period of time before dividing them, he shall **raise** them.
+**MISHNA: One may appraise a cow or a donkey or any item that generates** revenue **while it eats** and give it to another to feed it and take care of it in exchange **for one-half** the profits, with the one who cares for the animal benefiting from the profits it generates during the period in which he raises it. Afterward, they divide the profit that accrues due to appreciation in the value of the animal and due to the offspring it produces. In **a place where it is customary to divide the offspring immediately** upon their birth, **they divide** them, and in **a place where it is customary** for the one who cared for the mother **to raise** the offspring for an additional period of time before dividing them, he shall **raise** them.
 
 
 ###### Bava Metzia 69b:8
@@ -23646,7 +23646,7 @@ This is **similar to this** situation where **Abba Mar, son of Rav Pappa, would 
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַפְרִיז עַל שָׂדֵהוּ וְאֵינוֹ חוֹשֵׁשׁ מִשּׁוּם רִבִּית, כֵּיצַד? הַשּׂוֹכֵר אֶת הַשָּׂדֶה מֵחֲבֵירוֹ בַּעֲשָׂרָה כּוֹרִים חִטִּין לְשָׁנָה, וְאוֹמֵר לוֹ: תֵּן לִי מָאתַיִם זוּז וַאֲפַרְנְסֶנָּה, וַאֲנִי אַעֲלֶה לְךָ שְׁנֵים עָשָׂר כּוֹרִין לְשָׁנָה – מוּתָּר.
 
 
-**GEMARA:** **The Sages taught: One may inflate** the rental fee paid **for his field, and he need not be concerned with regard to** the prohibition of **interest. How so?** In the case of **one who rents a field from another for** the price of **ten *kor*** of **wheat per year, and** the renter **says to** the owner: **Give me two hundred dinars** as a loan **and I will** use it to cultivate the field and **equip it** by fertilizing it and hiring people to work in it, **and** then **I will pay you twelve *kor* per year** in addition to returning your two hundred dinars, this is **permitted,** as the two hundred dinars are viewed as a joint investment in improving the field, with the owner providing the capital and the renter providing the labor. The higher rental fee is therefore paid for a higher-quality field, and not as interest on the loan.
+**GEMARA: The Sages taught: One may inflate** the rental fee paid **for his field, and he need not be concerned with regard to** the prohibition of **interest. How so?** In the case of **one who rents a field from another for** the price of **ten *kor*** of **wheat per year, and** the renter **says to** the owner: **Give me two hundred dinars** as a loan **and I will** use it to cultivate the field and **equip it** by fertilizing it and hiring people to work in it, **and** then **I will pay you twelve *kor* per year** in addition to returning your two hundred dinars, this is **permitted,** as the two hundred dinars are viewed as a joint investment in improving the field, with the owner providing the capital and the renter providing the labor. The higher rental fee is therefore paid for a higher-quality field, and not as interest on the loan.
 
 
 ###### Bava Metzia 69b:10
@@ -23828,7 +23828,7 @@ Rav Yosef **said to him: What does the Master do** in such a case? Rabba **said 
 **מַתְנִי׳** אֵין מְקַבְּלִין צֹאן בַּרְזֶל מִיִּשְׂרָאֵל – מִפְּנֵי שֶׁהוּא רִבִּית. אֲבָל מְקַבְּלִין צֹאן בַּרְזֶל מִן הַגּוֹיִם,
 
 
-**MISHNA:** **One may not accept from a Jew** sheep to raise or other items to care for as **a guaranteed investment,** in which the terms of the transaction dictate that the one accepting the item takes upon himself complete responsibility to repay its value in the event of depreciation or loss, but receives only part of the profit. This is **because it** is a loan, as the principal is fixed and always returned to the owner, and any additional sum the owner receives **is interest. But one may accept a guaranteed investment from gentiles,** as there is no prohibition of interest in transactions with them.
+**MISHNA: One may not accept from a Jew** sheep to raise or other items to care for as **a guaranteed investment,** in which the terms of the transaction dictate that the one accepting the item takes upon himself complete responsibility to repay its value in the event of depreciation or loss, but receives only part of the profit. This is **because it** is a loan, as the principal is fixed and always returned to the owner, and any additional sum the owner receives **is interest. But one may accept a guaranteed investment from gentiles,** as there is no prohibition of interest in transactions with them.
 
 
 ###### Bava Metzia 70b:2
@@ -24533,7 +24533,7 @@ The Gemara refutes this suggestion: **How can** these cases **be compared? There
 **מַתְנִי׳** אֵין פּוֹסְקִין עַל הַפֵּירוֹת עַד שֶׁיֵּצֵא הַשַּׁעַר. יָצָא הַשַּׁעַר – פּוֹסְקִין, וְאַף עַל פִּי שֶׁאֵין לָזֶה יֵשׁ לָזֶה.
 
 
-**MISHNA:** **One may not set** a price with a buyer **for** the future delivery of **produce until the** market **rate is publicized,** as, if he is paid for supplying produce at a later date in advance of the publication of the market rate for that type of produce, he may set a price that is too low. The money paid in advance is deemed a loan, and if the initial payment was lower than the later market value, delivery of the produce will constitute interest on the loan. Once **the** market **rate is publicized,** the seller **may set** a price, even if the produce is not yet in his possession. The reason for this is that **even though this one,** i.e., the seller, **does not have** any of the produce, **that one,** someone else, **has** it, and the seller could theoretically acquire the produce now at the price he set.
+**MISHNA: One may not set** a price with a buyer **for** the future delivery of **produce until the** market **rate is publicized,** as, if he is paid for supplying produce at a later date in advance of the publication of the market rate for that type of produce, he may set a price that is too low. The money paid in advance is deemed a loan, and if the initial payment was lower than the later market value, delivery of the produce will constitute interest on the loan. Once **the** market **rate is publicized,** the seller **may set** a price, even if the produce is not yet in his possession. The reason for this is that **even though this one,** i.e., the seller, **does not have** any of the produce, **that one,** someone else, **has** it, and the seller could theoretically acquire the produce now at the price he set.
 
 
 ###### Bava Metzia 72b:7
@@ -24577,7 +24577,7 @@ The mishna continues: **And he may set** a price **with** a buyer **for manure**
 **גְּמָ׳** אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: אֵין פּוֹסְקִין עַל הַשַּׁעַר שֶׁבַּשּׁוּק. אֲמַר לֵיהּ רַבִּי זֵירָא לְרַבִּי אַסִּי: אָמַר רַבִּי יוֹחָנָן אֲפִילּוּ כַּדּוֹרְמוּס הַזֶּה? אֲמַר לֵיהּ: לָא אָמַר רַבִּי יוֹחָנָן אֶלָּא בַּשּׁוּק שֶׁל עֲיָירוֹת, דְּלָא קְבִיעִי תַּרְעַיְיהוּ.
 
 
-**GEMARA:** **Rabbi Asi says** that **Rabbi Yoḥanan says: One may not set** a price for the future delivery of produce **at the** current **market rate** because the market is not sufficiently stable. **Rabbi Zeira said to Rabbi Asi:** Does **Rabbi Yoḥanan state** this ruling **even with regard to** the rate of **this** large **central market [*dormus*]?** Rabbi Asi **said to him: Rabbi Yoḥanan stated** this ruling **only with regard to the** small-**town markets, since their rates are not fixed,** as smaller markets have greater sensitivity to fluctuations in price.
+**GEMARA: Rabbi Asi says** that **Rabbi Yoḥanan says: One may not set** a price for the future delivery of produce **at the** current **market rate** because the market is not sufficiently stable. **Rabbi Zeira said to Rabbi Asi:** Does **Rabbi Yoḥanan state** this ruling **even with regard to** the rate of **this** large **central market [*dormus*]?** Rabbi Asi **said to him: Rabbi Yoḥanan stated** this ruling **only with regard to the** small-**town markets, since their rates are not fixed,** as smaller markets have greater sensitivity to fluctuations in price.
 
 
 ###### Bava Metzia 72b:11
@@ -25227,7 +25227,7 @@ Rav Pappa clarifies: **What** is the meaning of: **In any case?** Does it **not*
 **מַתְנִי׳** מַלְוֶה אָדָם אֶת אֲרִיסָיו חִטִּין בְּחִטִּין לְזֶרַע, אֲבָל לֹא לֶאֱכוֹל. שֶׁהָיָה רַבָּן גַּמְלִיאֵל מַלְוֶה אֶת אֲרִיסָיו חִטִּין בְּחִטִּין לְזֶרַע, בְּיוֹקֶר וְהוּזְלוּ, אוֹ בְּזוֹל וְהוּקְרוּ – נוֹטֵל מֵהֶן כְּשַׁעַר הַזּוֹל. וְלֹא מִפְּנֵי שֶׁהֲלָכָה כֵּן, אֶלָּא שֶׁרָצָה לְהַחְמִיר עַל עַצְמוֹ.
 
 
-**MISHNA:** **A person may lend wheat to his sharecroppers** in exchange **for wheat,** for the purpose **of seeding,** meaning that he may lend them a quantity of wheat with which to seed the field, and at harvest time the sharecropper will add the amount of grain that he borrowed to the landowner’s portion of the yield. **But he may not** lend wheat for the sharecroppers **to eat** and be paid back with an equivalent quantity because this creates a concern about interest, as the price of wheat may rise. **As Rabban Gamliel would lend wheat to his sharecroppers** in exchange **for wheat,** for purposes **of seeding,** and if he lent it **at a high price and the price** then **fell, or** if he lent it **at an inexpensive price and the price** subsequently **rose,** in all cases **he would take** it back **from them at the inexpensive price. But** this was **not because this is** the ***halakha*; rather, he wanted to be stringent with himself.**
+**MISHNA: A person may lend wheat to his sharecroppers** in exchange **for wheat,** for the purpose **of seeding,** meaning that he may lend them a quantity of wheat with which to seed the field, and at harvest time the sharecropper will add the amount of grain that he borrowed to the landowner’s portion of the yield. **But he may not** lend wheat for the sharecroppers **to eat** and be paid back with an equivalent quantity because this creates a concern about interest, as the price of wheat may rise. **As Rabban Gamliel would lend wheat to his sharecroppers** in exchange **for wheat,** for purposes **of seeding,** and if he lent it **at a high price and the price** then **fell, or** if he lent it **at an inexpensive price and the price** subsequently **rose,** in all cases **he would take** it back **from them at the inexpensive price. But** this was **not because this is** the ***halakha*; rather, he wanted to be stringent with himself.**
 
 
 ###### Bava Metzia 74b:12
@@ -25238,7 +25238,7 @@ Rav Pappa clarifies: **What** is the meaning of: **In any case?** Does it **not*
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַלְוֶה אָדָם אֶת אֲרִיסָיו חִטִּים בְּחִטִּים לְזֶרַע. בַּמֶּה דְּבָרִים אֲמוּרִים – שֶׁלֹּא יָרַד, אֲבָל יָרַד אָסוּר. מַאי שְׁנָא תַּנָּא דִּידַן דְּלָא קָא מְפַלֵּיג בֵּין יָרַד וּבֵין לֹא יָרַד, וּמַאי שְׁנָא תַּנָּא בָּרָא דְּקָא מְפַלֵּיג בֵּין יָרַד וּבֵין לֹא יָרַד?
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **A person may lend wheat to his sharecroppers** in exchange **for wheat,** for the purpose **of seeding. In what** case **is this statement said?** It is said **when** the sharecropper **has not** yet **gone down** into the field to begin to work, **but** if he had already **gone down** into the field to begin to work, lending him wheat under these terms is **prohibited.** The Gemara asks: **What is different** about **the *tanna* of our** mishna, **who does not differentiate between** whether the sharecropper **went down or did not go down, and what is different** about **the *tanna* of the *baraita*, who does differentiate between** whether **he went down or he did not go down?**
+**GEMARA: The Sages taught** in a *baraita*: **A person may lend wheat to his sharecroppers** in exchange **for wheat,** for the purpose **of seeding. In what** case **is this statement said?** It is said **when** the sharecropper **has not** yet **gone down** into the field to begin to work, **but** if he had already **gone down** into the field to begin to work, lending him wheat under these terms is **prohibited.** The Gemara asks: **What is different** about **the *tanna* of our** mishna, **who does not differentiate between** whether the sharecropper **went down or did not go down, and what is different** about **the *tanna* of the *baraita*, who does differentiate between** whether **he went down or he did not go down?**
 
 
 ###### Bava Metzia 74b:13
@@ -25307,7 +25307,7 @@ The Gemara questions this ruling: If the price of wheat depreciates, why should 
 **מַתְנִי׳** לֹא יֹאמַר אָדָם לַחֲבֵירוֹ: הַלְוֵינִי כּוֹר חִטִּין וַאֲנִי אֶתֵּן לָךְ לַגּוֹרֶן. אֲבָל אוֹמֵר לוֹ: הַלְוֵינִי עַד שֶׁיָּבֹא בְּנִי אוֹ עַד שֶׁאֶמְצָא מַפְתֵּחַ. וְהִלֵּל אוֹסֵר. וְכֵן הָיָה הִלֵּל אוֹמֵר: לֹא תַּלְוֶה אִשָּׁה כִּכָּר לַחֲבֶרְתָּהּ עַד שֶׁתַּעֲשֶׂיהָ דָּמִים, שֶׁמָּא יוּקְרוּ חִטִּין, וְנִמְצְאוּ בָּאוֹת לִידֵי רִבִּית.
 
 
-**MISHNA:** **A person may not say to another: Lend me a *kor* of wheat and I will give** it back **to you at** the time the wheat is brought to **the granary,** as the wheat may increase in value, which would mean that when he gives him back a *kor* of wheat at the time the wheat is brought to the granary it is worth more than the value of the loan, and he therefore will have paid interest. **But he may say to him: Lend me** a *kor* of wheat for a short period of time, e.g., **until my son comes or until I find** the **key,** as there is no concern about a change in price during such a short interval of time. **And Hillel prohibits** the practice even in this case. **And Hillel would similarly say: A woman may not lend a loaf** of bread **to another unless she establishes its monetary** value, **lest the wheat appreciate** in value before she returns it, **and they will** therefore **have come to** transgress the prohibition of **interest.**
+**MISHNA: A person may not say to another: Lend me a *kor* of wheat and I will give** it back **to you at** the time the wheat is brought to **the granary,** as the wheat may increase in value, which would mean that when he gives him back a *kor* of wheat at the time the wheat is brought to the granary it is worth more than the value of the loan, and he therefore will have paid interest. **But he may say to him: Lend me** a *kor* of wheat for a short period of time, e.g., **until my son comes or until I find** the **key,** as there is no concern about a change in price during such a short interval of time. **And Hillel prohibits** the practice even in this case. **And Hillel would similarly say: A woman may not lend a loaf** of bread **to another unless she establishes its monetary** value, **lest the wheat appreciate** in value before she returns it, **and they will** therefore **have come to** transgress the prohibition of **interest.**
 
 
 ###### Bava Metzia 75a:4
@@ -25318,7 +25318,7 @@ The Gemara questions this ruling: If the price of wheat depreciates, why should 
 **גְּמָ׳** אָמַר רַב הוּנָא: יֵשׁ לוֹ סְאָה – לֹוֶה סְאָה. סָאתַיִם – לֹוֶה סָאתַיִם. רַבִּי יִצְחָק אוֹמֵר: אֲפִילּוּ יֵשׁ לוֹ סְאָה – לֹוֶה עָלֶיהָ כַּמָּה כּוֹרִין.
 
 
-**GEMARA:** **Rav Huna said:** One who **has a *se’a*** of an item in his house **may borrow a *se’a*** of that item. Since he has available a *se’a* that he could give back right away, he may borrow one *se’a*, and similarly, if he has **two *se’a*** available he **may borrow two *se’a*. Rabbi Yitzḥak says: Even if he has** only one ***se’a*,** he **may borrow several *kor*** in reliance **upon it.** Since he can repay part of the loan immediately, and as the market value has yet to change there is only a concern about future interest, this concern is mitigated when it does not apply to the entire loan.
+**GEMARA: Rav Huna said:** One who **has a *se’a*** of an item in his house **may borrow a *se’a*** of that item. Since he has available a *se’a* that he could give back right away, he may borrow one *se’a*, and similarly, if he has **two *se’a*** available he **may borrow two *se’a*. Rabbi Yitzḥak says: Even if he has** only one ***se’a*,** he **may borrow several *kor*** in reliance **upon it.** Since he can repay part of the loan immediately, and as the market value has yet to change there is only a concern about future interest, this concern is mitigated when it does not apply to the entire loan.
 
 
 ###### Bava Metzia 75a:5
@@ -25395,7 +25395,7 @@ Similarly, **Rav Yehuda says** that **Rav says: It is permitted for a person to 
 **מַתְנִי׳** אוֹמֵר אָדָם לַחֲבֵירוֹ: נַכֵּשׁ עִמִּי וַאֲנַכֵּשׁ עִמָּךְ, עֲדוֹר עִמִּי וְאֶעֱדוֹר עִמָּךְ. וְלֹא יֹאמַר לוֹ: נַכֵּשׁ עִמִּי וְאֶעֱדוֹר עִמָּךְ, עֲדוֹר עִמִּי וַאֲנַכֵּשׁ עִמָּךְ.
 
 
-**MISHNA:** **A person may say to another: Weed** the wild growths from my field **with me** now, **and I will weed** your field **with you** at a later stage, or: **Till** my field **with me** today **and I will till with you** on a different day. **But he may not say to him: Weed with me** today **and I will till with you** a different day, or: **Till with me** today **and I will weed with you,** as due to the different nature of the tasks it is possible that one of them will have to work harder than the other did, which is a type of interest, since he repaid him with additional labor.
+**MISHNA: A person may say to another: Weed** the wild growths from my field **with me** now, **and I will weed** your field **with you** at a later stage, or: **Till** my field **with me** today **and I will till with you** on a different day. **But he may not say to him: Weed with me** today **and I will till with you** a different day, or: **Till with me** today **and I will weed with you,** as due to the different nature of the tasks it is possible that one of them will have to work harder than the other did, which is a type of interest, since he repaid him with additional labor.
 
 
 
@@ -25453,7 +25453,7 @@ Similarly, **Rav Yehuda says** that **Rav says: It is permitted for a person to 
 **גְּמָ׳** תַּנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: מִנַּיִן לַנּוֹשֶׁה בַּחֲבֵירוֹ מָנֶה, וְאֵינוֹ רָגִיל לְהַקְדִּים לוֹ שָׁלוֹם, שֶׁאָסוּר לְהַקְדִּים לוֹ שָׁלוֹם – תַּלְמוּד לוֹמַר: ״נֶשֶׁךְ כׇּל דָּבָר אֲשֶׁר יִשָּׁךְ״ – אֲפִילּוּ דִּיבּוּר אָסוּר.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Shimon ben Yoḥai says: From where** is it derived **with regard to one who is owed one hundred dinars by another, and** the borrower **is not accustomed to greeting** that lender, **that it is prohibited to** start **greeting him** after being granted the loan? **The verse states: “Interest of any matter [*davar*] that is lent with interest”** (Deuteronomy 23:20), which can also be read as indicating that **even speech [*dibbur*]** can be **prohibited** as interest.
+**GEMARA: It is taught** in a *baraita* that **Rabbi Shimon ben Yoḥai says: From where** is it derived **with regard to one who is owed one hundred dinars by another, and** the borrower **is not accustomed to greeting** that lender, **that it is prohibited to** start **greeting him** after being granted the loan? **The verse states: “Interest of any matter [*davar*] that is lent with interest”** (Deuteronomy 23:20), which can also be read as indicating that **even speech [*dibbur*]** can be **prohibited** as interest.
 
 
 ###### Bava Metzia 75b:6
@@ -25549,7 +25549,7 @@ The Gemara clarifies: One who **acquires a master for himself, what is it? There
 [https://torahapp.org/share/book/Bava%20Metzia/r/75b:14](https://torahapp.org/share/book/Bava%20Metzia/r/75b:14)
 
 
-**הֲדַרַן עֲלָךְ אֵיזֶהוּ נֶשֶׁךְ **
+**הֲדַרַן עֲלָךְ אֵיזֶהוּ נֶשֶׁךְ**
 
 
 ###### Bava Metzia 75b:15
@@ -26951,7 +26951,7 @@ The Gemara notes that **this is also taught** in a *baraita* (*Tosefta*, *Bava B
 **גְּמָ׳** אִיתְּמַר. אַבָּיֵי אָמַר: ״קָשֶׁה כְּמַשּׂאוֹי״ תְּנַן. רָבָא אָמַר: ״קָשֶׁה לְמַשּׂאוֹי״ תְּנַן. אַבָּיֵי אָמַר: ״קָשֶׁה כְּמַשּׂאוֹי״ תְּנַן, נִפְחָא כִּי תִקְלָא, וְאִי מוֹסִיף שְׁלֹשָׁה קַבִּין – חַיָּיב. רָבָא אָמַר: ״קָשֶׁה לְמַשּׂאוֹי״ תְּנַן, תִּקְלָא כִּי תִקְלָא וְנִפְחָא הָוֵי תּוֹסֶפֶת.
 
 
-**GEMARA:** **It was stated** that *amora’im* disagreed about the precise text of this mishna. **Abaye said** that **we learned** in the mishna: **Difficult as the load. Rava said** that **we learned: Difficult for the load.** The Gemara explains: **Abaye said** that **we learned: Difficult as the load,** with the meaning that **volume is like weight, and** therefore when the volume of the two substances is equal, **if one adds three *kav* he is liable. Rava said** that **we learned: Difficult for the load,** with the meaning that if one **weight is like** the other **weight,** then the difference in **volume is** considered **an addition.** In other words, one is liable if the weight of the barley is the same as that of the wheat, in which case the additional volume is considered to cause damage. Rava holds that if the volume of the two is equal, one is not liable for the additional three *kav* of weight.
+**GEMARA: It was stated** that *amora’im* disagreed about the precise text of this mishna. **Abaye said** that **we learned** in the mishna: **Difficult as the load. Rava said** that **we learned: Difficult for the load.** The Gemara explains: **Abaye said** that **we learned: Difficult as the load,** with the meaning that **volume is like weight, and** therefore when the volume of the two substances is equal, **if one adds three *kav* he is liable. Rava said** that **we learned: Difficult for the load,** with the meaning that if one **weight is like** the other **weight,** then the difference in **volume is** considered **an addition.** In other words, one is liable if the weight of the barley is the same as that of the wheat, in which case the additional volume is considered to cause damage. Rava holds that if the volume of the two is equal, one is not liable for the additional three *kav* of weight.
 
 
 ###### Bava Metzia 80a:8
@@ -27042,7 +27042,7 @@ The Gemara further suggests: **Come** and **hear** a proof from a *baraita*: If 
 **מַתְנִי׳** כׇּל הָאוּמָּנִין – שׁוֹמְרֵי שָׂכָר הֵן. וְכוּלָּן שֶׁאָמְרוּ: טוֹל אֶת שֶׁלְּךָ וְהָבֵא מָעוֹת – שׁוֹמֵר חִנָּם. שְׁמוֹר לִי וְאֶשְׁמוֹר לָךְ – שׁוֹמֵר שָׂכָר. שְׁמוֹר לִי, וְאָמַר לוֹ: הַנַּח לְפָנַי – שׁוֹמֵר חִנָּם.
 
 
-**MISHNA:** **All artisans** and laborers who take raw materials to their homes **are** considered **paid bailees** for those items until they return them to the owner. **And** with regard to **all those who said** to the owner: I finished the work, and therefore **take** what is **yours,** i.e., this item, **and bring money** in its stead, from that point on each of them is considered **an unpaid bailee.** If one person says to another: **Safeguard** my property **for me and I will safeguard** your property **for you,** each of them is a **paid bailee,** as each receives the services of the other as payment for his safeguarding. If one says: **Safeguard for me, and** the other **says to him: Place it before me,** the second individual is **an unpaid bailee.**
+**MISHNA: All artisans** and laborers who take raw materials to their homes **are** considered **paid bailees** for those items until they return them to the owner. **And** with regard to **all those who said** to the owner: I finished the work, and therefore **take** what is **yours,** i.e., this item, **and bring money** in its stead, from that point on each of them is considered **an unpaid bailee.** If one person says to another: **Safeguard** my property **for me and I will safeguard** your property **for you,** each of them is a **paid bailee,** as each receives the services of the other as payment for his safeguarding. If one says: **Safeguard for me, and** the other **says to him: Place it before me,** the second individual is **an unpaid bailee.**
 
 
 ###### Bava Metzia 80b:6
@@ -27626,7 +27626,7 @@ The Gemara suggests: **Let us say** that the opinion **of Rav Yosef is** the sub
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמַּעֲבִיר חָבִית לַחֲבֵירוֹ מִמָּקוֹם לְמָקוֹם וּשְׁבָרָהּ, בֵּין שׁוֹמֵר חִנָּם בֵּין שׁוֹמֵר שָׂכָר – יִשָּׁבַע, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: שׁוֹמֵר חִנָּם – יִשָּׁבַע, נוֹשֵׂא שָׂכָר – יְשַׁלֵּם. רַבִּי אֱלִיעֶזֶר אוֹמֵר: זֶה וְזֶה יִשָּׁבַע, וְתָמֵיהַּ אֲנִי אִם יְכוֹלִין זֶה וָזֶה לִישָּׁבַע.
 
 
-**GEMARA:** **The Sages taught:** With regard to **one who was transporting a barrel for another** person **from one place to another and he broke it, whether** he was **an unpaid bailee or a paid bailee,** if **he takes an oath** that he was not negligent, he is exempt from payment. This is **the statement of Rabbi Meir. Rabbi Yehuda says: An unpaid bailee takes an oath** and does not pay, but **a paid bailee pays. Rabbi Eliezer says: This** one **and that** one **take an oath, and I wonder whether** both **this one and that one can take an oath.**
+**GEMARA: The Sages taught:** With regard to **one who was transporting a barrel for another** person **from one place to another and he broke it, whether** he was **an unpaid bailee or a paid bailee,** if **he takes an oath** that he was not negligent, he is exempt from payment. This is **the statement of Rabbi Meir. Rabbi Yehuda says: An unpaid bailee takes an oath** and does not pay, but **a paid bailee pays. Rabbi Eliezer says: This** one **and that** one **take an oath, and I wonder whether** both **this one and that one can take an oath.**
 
 
 ###### Bava Metzia 82b:5
@@ -27780,7 +27780,7 @@ The Gemara relates an incident involving **Rabba bar bar Ḥanan: Certain porter
 [https://torahapp.org/share/book/Bava%20Metzia/r/83a:11](https://torahapp.org/share/book/Bava%20Metzia/r/83a:11)
 
 
-**הֲדַרַן עֲלָךְ הַשּׂוֹכֵר אֶת הָאוּמָּנִין **
+**הֲדַרַן עֲלָךְ הַשּׂוֹכֵר אֶת הָאוּמָּנִין**
 
 
 ###### Bava Metzia 83a:12
@@ -30845,7 +30845,7 @@ The mishna teaches that **Rabbi Yosei, son of Rabbi Yehuda, says:** A laborer ma
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: עוֹשֶׂה בְּגֶפֶן זֶה, מַהוּ שֶׁיֹּאכַל בְּגֶפֶן אַחֵר? מִמִּין שֶׁאַתָּה נוֹתֵן לְכֵלָיו שֶׁל בַּעַל הַבַּיִת בָּעֵינַן – וְהָא אִיכָּא, אוֹ דִלְמָא מִמַּה שֶׁאַתָּה נוֹתֵן לְכֵלָיו שֶׁל בַּעַל הַבַּיִת בָּעֵינַן – וְהָא לֵיכָּא?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages with regard to the ruling of the mishna: If a laborer was **performing** labor **on this vine, what is** the *halakha* concerning the possibility **that he may eat from another vine?** Do **we require** only that the food must be **from the type that you are placing into the homeowner’s vessels, and** this condition **is** fulfilled **here, or perhaps we require** that it must be **from that** very food **which you are placing into the homeowner’s vessels, and** this is **not** the case **here?**
+**GEMARA: A dilemma was raised before** the Sages with regard to the ruling of the mishna: If a laborer was **performing** labor **on this vine, what is** the *halakha* concerning the possibility **that he may eat from another vine?** Do **we require** only that the food must be **from the type that you are placing into the homeowner’s vessels, and** this condition **is** fulfilled **here, or perhaps we require** that it must be **from that** very food **which you are placing into the homeowner’s vessels, and** this is **not** the case **here?**
 
 
 ###### Bava Metzia 91b:12
@@ -30969,7 +30969,7 @@ The Gemara rejects this claim: **No;** this is not a proof, as **actually I** co
 **מַתְנִי׳** אוֹכֵל פּוֹעֵל קִישּׁוּת אֲפִילּוּ בְּדִינָר, כּוֹתֶבֶת וַאֲפִילּוּ בְּדִינָר. רַבִּי אֶלְעָזָר חַסָּמָא אוֹמֵר: לֹא יֹאכַל פּוֹעֵל יָתֵר עַל שְׂכָרוֹ, וַחֲכָמִים מַתִּירִין. אֲבָל מְלַמְּדִין אֶת הָאָדָם שֶׁלֹּא יְהֵא רַעַבְתָן וִיהֵא סוֹתֵם אֶת הַפֶּתַח בְּפָנָיו.
 
 
-**MISHNA:** **A laborer may eat cucumbers** while he works, and this is the *halakha* **even** if the amount he eats is equal in value **to a dinar;** or he may eat **dates, and** this is the *halakha* **even** if the amount he eats is equal in value **to a dinar. Rabbi Elazar Ḥisma says: A laborer may not eat more than** the value of **his wages, but the Rabbis permit** it, according to the strict letter of the law. **But one teaches a person not to be a glutton and thereby close the opening** to other job offers **in his face.** When people hear of his greed they will be reluctant to hire him.
+**MISHNA: A laborer may eat cucumbers** while he works, and this is the *halakha* **even** if the amount he eats is equal in value **to a dinar;** or he may eat **dates, and** this is the *halakha* **even** if the amount he eats is equal in value **to a dinar. Rabbi Elazar Ḥisma says: A laborer may not eat more than** the value of **his wages, but the Rabbis permit** it, according to the strict letter of the law. **But one teaches a person not to be a glutton and thereby close the opening** to other job offers **in his face.** When people hear of his greed they will be reluctant to hire him.
 
 
 ###### Bava Metzia 92a:4
@@ -31415,7 +31415,7 @@ The Gemara raises a difficulty: If so, **in the corresponding** situation, **wit
 **מַתְנִי׳** קוֹצֵץ אָדָם עַל יְדֵי עַצְמוֹ, עַל יְדֵי בְּנוֹ וּבִתּוֹ הַגְּדוֹלִים, עַל יְדֵי עַבְדּוֹ וְשִׁפְחָתוֹ הַגְּדוֹלִים, עַל יְדֵי אִשְׁתּוֹ, מִפְּנֵי שֶׁיֵּשׁ בָּהֶן דַּעַת. אֲבָל אֵינוֹ קוֹצֵץ עַל יְדֵי בְּנוֹ וּבִתּוֹ הַקְּטַנִּים, וְלֹא עַל יְדֵי עַבְדּוֹ וְשִׁפְחָתוֹ הַקְּטַנִּים, וְלֹא עַל יְדֵי בְּהֶמְתּוֹ, מִפְּנֵי שֶׁאֵין בָּהֶן דַּעַת.
 
 
-**MISHNA:** **A man can stipulate on his own behalf** that he receive a certain increase in his wages instead of eating the produce with which he works, and similarly, he can stipulate this **on behalf of his adult son or daughter, on behalf of his adult** Canaanite **slave or** Canaanite **maidservant, or on behalf of his wife,** with their agreement, **because they have** the basic level of mental **competence,** i.e., they are legally competent and can therefore waive their rights. **But he cannot stipulate** this **on behalf of his minor son or daughter, nor on behalf of his minor** Canaanite **slave or** Canaanite **maidservant, nor on behalf of his animal, as they do not** have the basic level of mental **competence.**
+**MISHNA: A man can stipulate on his own behalf** that he receive a certain increase in his wages instead of eating the produce with which he works, and similarly, he can stipulate this **on behalf of his adult son or daughter, on behalf of his adult** Canaanite **slave or** Canaanite **maidservant, or on behalf of his wife,** with their agreement, **because they have** the basic level of mental **competence,** i.e., they are legally competent and can therefore waive their rights. **But he cannot stipulate** this **on behalf of his minor son or daughter, nor on behalf of his minor** Canaanite **slave or** Canaanite **maidservant, nor on behalf of his animal, as they do not** have the basic level of mental **competence.**
 
 
 ###### Bava Metzia 93a:6
@@ -31525,7 +31525,7 @@ The Gemara continues its proof: Now, **say the latter clause** of that mishna: *
 **מַתְנִי׳** אַרְבָּעָה שׁוֹמְרִים הֵן: שׁוֹמֵר חִנָּם וְהַשּׁוֹאֵל, נוֹשֵׂא שָׂכָר וְהַשּׂוֹכֵר. שׁוֹמֵר חִנָּם נִשְׁבָּע עַל הַכֹּל, וְהַשּׁוֹאֵל מְשַׁלֵּם אֶת הַכֹּל.
 
 
-**MISHNA:** **There are four** types of **bailees,** to whom different *halakhot* apply. They are as follows: **An unpaid bailee,** who receives no compensation for safeguarding the item; **and the borrower** of an item for his own use; **a paid bailee,** who is provided with a salary for watching over an item; **and a renter,** i.e., a bailee who pays a fee for the use of a vessel or animal. If the item was stolen, lost, or broken, or if the animal died in any manner, their *halakhot* are as follows: **An unpaid bailee takes an oath over every** outcome; whether the item was lost, stolen, or broken, or if the animal died, the unpaid bailee must take an oath that it happened as he described, and he is then exempt from payment. **The borrower** does not take an oath, but **pays** for **every** outcome, even in a circumstance beyond his control.
+**MISHNA: There are four** types of **bailees,** to whom different *halakhot* apply. They are as follows: **An unpaid bailee,** who receives no compensation for safeguarding the item; **and the borrower** of an item for his own use; **a paid bailee,** who is provided with a salary for watching over an item; **and a renter,** i.e., a bailee who pays a fee for the use of a vessel or animal. If the item was stolen, lost, or broken, or if the animal died in any manner, their *halakhot* are as follows: **An unpaid bailee takes an oath over every** outcome; whether the item was lost, stolen, or broken, or if the animal died, the unpaid bailee must take an oath that it happened as he described, and he is then exempt from payment. **The borrower** does not take an oath, but **pays** for **every** outcome, even in a circumstance beyond his control.
 
 
 ###### Bava Metzia 93a:16
@@ -31748,7 +31748,7 @@ The Gemara explains: **As Rav Huna bar Avin sent** this ruling: In a case where 
 **מַתְנִי׳** זְאֵב אֶחָד – אֵינוֹ אוֹנֶס. שְׁנֵי זְאֵבִים – אוֹנֶס. רַבִּי יְהוּדָה אוֹמֵר: בִּשְׁעַת מִשְׁלַחַת זְאֵבִים, אַף זְאֵב אֶחָד אוֹנֶס.
 
 
-**MISHNA:** **One wolf** that approaches a flock and attacks **is not** considered **a circumstance beyond one’s control,** as the shepherd can drive it away, but an attack by **two wolves** is considered **a circumstance beyond one’s control. Rabbi Yehuda says: At a time of wolf attacks,** when many wolves come out of hiding and pounce on animals at every corner, **even** an attack by **one wolf is** considered **a circumstance beyond one’s control.**
+**MISHNA: One wolf** that approaches a flock and attacks **is not** considered **a circumstance beyond one’s control,** as the shepherd can drive it away, but an attack by **two wolves** is considered **a circumstance beyond one’s control. Rabbi Yehuda says: At a time of wolf attacks,** when many wolves come out of hiding and pounce on animals at every corner, **even** an attack by **one wolf is** considered **a circumstance beyond one’s control.**
 
 
 ###### Bava Metzia 93b:16
@@ -32015,7 +32015,7 @@ A Sage **taught** in a *baraita*: Just as a bailee can issue a condition that he
 **גְּמָ׳** מִדְּקָתָנֵי סֵיפָא: וְאַחַר כָּךְ שָׁאַל אֶת הַפָּרָה, מִכְּלָל דְּרֵישָׁא דְּקָתָנֵי ״עִמָּהּ״ – עִמָּהּ מַמָּשׁ. עִמָּהּ מַמָּשׁ, מִי מַשְׁכַּחַתְּ לַהּ פָּרָה בִּמְשִׁיכָה, וּבְעָלִים בַּאֲמִירָה?
 
 
-**GEMARA:** **From** the fact **that the latter clause teaches: And afterward borrowed the cow, it may be inferred that** when **the first clause teaches:** Borrowed its owner **with it,** the intention is: **Literally with it,** i.e., at the same moment. The Gemara asks: **Can you find** such a case where the owner obligates himself to serve the borrower **literally with it?** Given that one borrows the **cow through pulling** the cow **and** contracts the services of the **owner through** their **verbal** agreement, it emerges that if they agree to both matters at the same time, one borrows the services of the owner before he borrows the cow, which is the case mentioned in the latter clause of the mishna. What, then, is the case mentioned in the first clause?
+**GEMARA: From** the fact **that the latter clause teaches: And afterward borrowed the cow, it may be inferred that** when **the first clause teaches:** Borrowed its owner **with it,** the intention is: **Literally with it,** i.e., at the same moment. The Gemara asks: **Can you find** such a case where the owner obligates himself to serve the borrower **literally with it?** Given that one borrows the **cow through pulling** the cow **and** contracts the services of the **owner through** their **verbal** agreement, it emerges that if they agree to both matters at the same time, one borrows the services of the owner before he borrows the cow, which is the case mentioned in the latter clause of the mishna. What, then, is the case mentioned in the first clause?
 
 
 ###### Bava Metzia 94b:3
@@ -33452,7 +33452,7 @@ If **this** one **says: I do not know** what happened, **and that** one **says: 
 **גְּמָ׳** שָׁמְעַתְּ מִינַּהּ: מָנֶה לִי בְּיָדְךָ, וְהַלָּה אוֹמֵר: אֵינִי יוֹדֵעַ – חַיָּיב.
 
 
-**GEMARA:** **Conclude from** the mishna that in a comparable situation, where one says to another: **I** have **one hundred dinars in your possession, and the other one says: I do not know** whether or not I have your money, that the defendant is **liable** to pay.
+**GEMARA: Conclude from** the mishna that in a comparable situation, where one says to another: **I** have **one hundred dinars in your possession, and the other one says: I do not know** whether or not I have your money, that the defendant is **liable** to pay.
 
 
 ###### Bava Metzia 97b:6
@@ -35104,7 +35104,7 @@ The Gemara explains Rav Huna’s ruling: It is **not necessary** to state that t
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמַּשְׂכִּיר בַּיִת לַחֲבֵירוֹ, מַשְׂכִּיר חַיָּיב לְהַעֲמִיד לוֹ דְּלָתוֹת, לִפְתּוֹחַ לוֹ חַלּוֹנוֹת, לְחַזֵּק לוֹ תִּקְרָה, לִסְמוֹךְ לוֹ קוֹרָה. וְשׂוֹכֵר חַיָּיב לַעֲשׂוֹת לוֹ סוּלָּם, לַעֲשׂוֹת לוֹ מַעֲקֶה, לַעֲשׂוֹת לוֹ מַרְזֵב וּלְהָטִיחַ אֶת גַּגּוֹ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: If **one rents out a house to another,** the **landlord bears the responsibility to install doors for it, to open windows** in its walls to provide light **for it, to strengthen its ceiling,** and **to support its** cross **beam. And the renter bears the responsibility to make a ladder for it** to provide access to the roof, **to erect a parapet for its** roof (see Deuteronomy 22:8), **to construct a gutter for it** to carry away rain which falls on the roof, **and to plaster its roof** so that rain does not leak through it.
+**GEMARA: The Sages taught** in a *baraita*: If **one rents out a house to another,** the **landlord bears the responsibility to install doors for it, to open windows** in its walls to provide light **for it, to strengthen its ceiling,** and **to support its** cross **beam. And the renter bears the responsibility to make a ladder for it** to provide access to the roof, **to erect a parapet for its** roof (see Deuteronomy 22:8), **to construct a gutter for it** to carry away rain which falls on the roof, **and to plaster its roof** so that rain does not leak through it.
 
 
 ###### Bava Metzia 101b:19
@@ -35707,7 +35707,7 @@ Ravina **said to him: How can** these cases **be compared? There,** in the case 
 **גְּמָ׳** הֵיכִי דָּמֵי? אִי דַּאֲמַר לֵיהּ: ״בַּיִת זֶה״, נְפַל אֲזַל לֵיהּ. אִי דַּאֲמַר לֵיהּ: ״בַּיִת סְתָם״, אֶחָד אַמַּאי לֹא יַעֲשֶׂנּוּ שְׁנַיִם, קָטָן אַמַּאי לֹא יַעֲשֶׂנּוּ גָּדוֹל!
 
 
-**GEMARA:** **What are the circumstances** of the mishna’s case? **If** it is a case **where** the landlord **said to** the renter: I am renting **this house** to you, once **it has fallen, it has gone** and the rental agreement does not obligate the landlord to provide another one. **If** it is a case **where** the landlord **said to him:** I am renting **a house** to you, **without specification,** then even if the original house had **one** room, **why may** the landlord **not construct** its replacement with **two** rooms, and if the original was **small, why may** the landlord **not construct a large** house as a replacement?
+**GEMARA: What are the circumstances** of the mishna’s case? **If** it is a case **where** the landlord **said to** the renter: I am renting **this house** to you, once **it has fallen, it has gone** and the rental agreement does not obligate the landlord to provide another one. **If** it is a case **where** the landlord **said to him:** I am renting **a house** to you, **without specification,** then even if the original house had **one** room, **why may** the landlord **not construct** its replacement with **two** rooms, and if the original was **small, why may** the landlord **not construct a large** house as a replacement?
 
 
 ###### Bava Metzia 103a:12
@@ -35748,7 +35748,7 @@ The Gemara asks: **If that is so, what** is the purpose **of stating** this ruli
 [https://torahapp.org/share/book/Bava%20Metzia/r/103a:15](https://torahapp.org/share/book/Bava%20Metzia/r/103a:15)
 
 
-**הֲדַרַן עֲלָךְ הַשּׁוֹאֵל **
+**הֲדַרַן עֲלָךְ הַשּׁוֹאֵל**
 
 
 ###### Bava Metzia 103a:16
@@ -35784,7 +35784,7 @@ The Gemara asks: **If that is so, what** is the purpose **of stating** this ruli
 **גְּמָ׳** תָּנָא: מְקוֹם שֶׁנָּהֲגוּ לִקְצוֹר – אֵינוֹ רַשַּׁאי לַעֲקוֹר, לַעֲקוֹר – אֵינוֹ רַשַּׁאי לִקְצוֹר, וּשְׁנֵיהֶם מְעַכְּבִין זֶה עַל זֶה.
 
 
-**GEMARA:** **It was taught** in a *baraita*: In **a location where** those cultivating the land **were accustomed to cut** the produce, the one cultivating this field **is not permitted to uproot** it, and in a location where they were accustomed **to uproot** the produce, **he is not permitted to cut** it. **And the two of them,** i.e., the owner and the one cultivating the field, can each **prevent the other** from deviating from the custom.
+**GEMARA: It was taught** in a *baraita*: In **a location where** those cultivating the land **were accustomed to cut** the produce, the one cultivating this field **is not permitted to uproot** it, and in a location where they were accustomed **to uproot** the produce, **he is not permitted to cut** it. **And the two of them,** i.e., the owner and the one cultivating the field, can each **prevent the other** from deviating from the custom.
 
 
 ###### Bava Metzia 103b:3
@@ -36007,7 +36007,7 @@ The *baraita* continues: Similarly, if he said: **I am selling you a vineyard,**
 **גְּמָ׳** רַבִּי מֵאִיר הָיָה דּוֹרֵשׁ לְשׁוֹן הֶדְיוֹט. דְּתַנְיָא, רַבִּי מֵאִיר אוֹמֵר: ״אִם אוֹבִיר וְלָא אֶעֱבֵיד אֲשַׁלֵּם בְּמֵיטְבָא״.
 
 
-**GEMARA:** **Rabbi Meir would expound common language** used in legal documents written by ordinary Jews to deduce halakhic conclusions. Although these formulations were not prescribed by the Sages, one can nevertheless infer *halakhot* from them if they are used in legal documents. **As it is taught** in a *baraita* that presents a similar case to the mishna: **Rabbi Meir says** he is liable to pay, as the document states: **If I let** the field **lie fallow and do not cultivate** it, **I will pay with best**-quality produce.
+**GEMARA: Rabbi Meir would expound common language** used in legal documents written by ordinary Jews to deduce halakhic conclusions. Although these formulations were not prescribed by the Sages, one can nevertheless infer *halakhot* from them if they are used in legal documents. **As it is taught** in a *baraita* that presents a similar case to the mishna: **Rabbi Meir says** he is liable to pay, as the document states: **If I let** the field **lie fallow and do not cultivate** it, **I will pay with best**-quality produce.
 
 
 ###### Bava Metzia 104a:9
@@ -36321,7 +36321,7 @@ Rava continues: **And if** one **says to** the other: **Give me half the profits
 **גְּמָ׳** אִי אָמַר לֵיהּ: לְבָתַר הָכִי כָּרֵיבְנָא לַהּ – אָמַר לֵיהּ: חִטֵּי מְעַלְּיָיתָא בָּעֵינָא. וְאִי אָמַר לֵיהּ: זָבֵינְנָא לָךְ חִטֵּי מִשּׁוּקָא – אָמַר לֵיהּ: חִטֵּי דְּאַרְעַאי בָּעֵינָא. וְאִי אָמַר לֵיהּ מְנַכֵּישְׁנָא לָךְ שִׁיעוּר מְנָתָיךְ – אָמַר לֵיהּ: קָא מַנְסְבַתְּ שֵׁם רַע לְאַרְעַאי.
 
 
-**GEMARA:** **If** the cultivator **said to** the owner: **Afterward,** when I have reaped the field, **I will plow** it and remove the weeds, the owner can **say to him: I want superior wheat,** not wheat that sprouted among weeds. **And if he says to** the owner: **I will buy** good **wheat for you from the market,** the owner can **say to him: I want wheat from my land. And if he says to** the owner: **I will weed for you** according to the **measure of your portion,** but no more, the owner can **say to him: You are giving a bad name to my land,** as everyone will see that it is full of weeds.
+**GEMARA: If** the cultivator **said to** the owner: **Afterward,** when I have reaped the field, **I will plow** it and remove the weeds, the owner can **say to him: I want superior wheat,** not wheat that sprouted among weeds. **And if he says to** the owner: **I will buy** good **wheat for you from the market,** the owner can **say to him: I want wheat from my land. And if he says to** the owner: **I will weed for you** according to the **measure of your portion,** but no more, the owner can **say to him: You are giving a bad name to my land,** as everyone will see that it is full of weeds.
 
 
 ###### Bava Metzia 105a:7
@@ -36354,7 +36354,7 @@ The Gemara asks: **But didn’t we learn** in the mishna that the reason they do
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמְקַבֵּל שָׂדֶה מֵחֲבֵירוֹ וְלֹא עָשְׂתָה, אִם יֵשׁ בָּהּ כְּדֵי לְהַעֲמִיד כְּרִי – חַיָּיב לִטַּפֵּל בָּהּ. שֶׁכָּךְ כּוֹתֵב לוֹ: אֲנָא אֵוקֹים וְאֵנוּר וְאֶזְרַע וְאֶחְצוֹד וַאֲעַמַּר וְאֵדוּשׁ וְאֶידְרֵי וְאוֹקֵים כַּרְיָא קׇדָמָךְ, וְתֵיתֵי אַנְתְּ וְתִיטּוֹל פַּלְגָא, וַאֲנָא בְּעַמְלִי וּבְנַפְקוּת יְדַי פַּלְגָא.
 
 
-**GEMARA:** **The Sages taught:** With regard to **one who receives a field from another** to cultivate **and it did not produce** a sufficient crop, **if it has** enough produce **to form a pile** he is **obligated to take care of it** and provide the owner with his share. This is **because this** is what **he writes to him** in the cultivator’s contract: **I will stand and plow and plant and reap and bind and thresh and winnow and establish a pile before you, and you will come and take half, and I, for my work and expenses,** will take the other **half.** Based on this contract, if there is sufficient produce to form a pile, the cultivator must fulfill the terms of the agreement.
+**GEMARA: The Sages taught:** With regard to **one who receives a field from another** to cultivate **and it did not produce** a sufficient crop, **if it has** enough produce **to form a pile** he is **obligated to take care of it** and provide the owner with his share. This is **because this** is what **he writes to him** in the cultivator’s contract: **I will stand and plow and plant and reap and bind and thresh and winnow and establish a pile before you, and you will come and take half, and I, for my work and expenses,** will take the other **half.** Based on this contract, if there is sufficient produce to form a pile, the cultivator must fulfill the terms of the agreement.
 
 
 ###### Bava Metzia 105a:10
@@ -36544,7 +36544,7 @@ The Sages **said in the name of the school of Sheila:** It is **forbidden to pla
 אָמַר רַבִּי יְהוּדָה: מַאי קִצְבָה בִּכְרִי? אֶלָּא: אִם יֵשׁ בּוֹ כְּדֵי נְפִילָה. וְכַמָּה כְּדֵי נְפִילָה? רַבִּי אַמֵּי אָמַר רַבִּי יוֹחָנָן: אַרְבַּעה סְאִין לְכוֹר. רַבִּי אַמֵּי דִּילֵיהּ אָמַר: שְׁמוֹנַת סְאִין לְכוֹר. אֲמַר לֵיהּ הָהוּא סָבָא לְרַב חָמָא בְּרֵיהּ דְּרַבָּה בַּר אֲבוּהּ: אַסְבְּרַהּ לָךְ, בִּשְׁנֵי דְּרַבִּי יוֹחָנָן הֲוָה שַׁמִּינָא אַרְעָא, בִּשְׁנֵי דְּרַבִּי אַמֵּי הֲוָה כְּחִישָׁא אַרְעָא.
 
 
-§ The mishna teaches: **Rabbi Yehuda says: What fixed** measure is **a pile? Rather,** the relevant issue is **whether it has** a crop **equivalent to** the measure of seeds for **dropping** in a field in order to sow it. The Gemara asks: **And how much** is **equivalent to**the measure of seeds for **dropping** in a field in order to sow it? **Rabbi Ami says** that **Rabbi Yoḥanan** says: **Four *se’a* for** the amount of land sufficient to grow **a *kor*. Rabbi Ami himself,** though, **says eight *se’a* for** the amount of land sufficient to grow **a *kor*. A certain elder said to Rav Ḥama, son of Rabba bar Avuh: I will explain it to you: In the years of Rabbi Yoḥanan the land was fat,** while **in the years of Rabbi Ami the land was lean,** and it was therefore necessary to double the amount of seed for each unit of land.
+§ The mishna teaches: **Rabbi Yehuda says: What fixed** measure is **a pile? Rather,** the relevant issue is **whether it has** a crop **equivalent to** the measure of seeds for **dropping** in a field in order to sow it. The Gemara asks: **And how much** is **equivalent to** the measure of seeds for **dropping** in a field in order to sow it? **Rabbi Ami says** that **Rabbi Yoḥanan** says: **Four *se’a* for** the amount of land sufficient to grow **a *kor*. Rabbi Ami himself,** though, **says eight *se’a* for** the amount of land sufficient to grow **a *kor*. A certain elder said to Rav Ḥama, son of Rabba bar Avuh: I will explain it to you: In the years of Rabbi Yoḥanan the land was fat,** while **in the years of Rabbi Ami the land was lean,** and it was therefore necessary to double the amount of seed for each unit of land.
 
 
 ###### Bava Metzia 105b:11
@@ -36555,7 +36555,7 @@ The Sages **said in the name of the school of Sheila:** It is **forbidden to pla
 תְּנַן הָתָם: הָרוּחַ שֶׁפִּיזְּרָה אֶת הָעוֹמָרִין, אוֹמְדִים אוֹתָהּ כַּמָּה לֶקֶט רְאוּיָה לַעֲשׂוֹת וְנוֹתֵן לַעֲנִיִּים. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: נוֹתֵן לַעֲנִיִּים כְּדֵי נְפִילָה.
 
 
-**We learned** in a mishna **elsewhere** (*Pe’a* 5:1): If **the wind scattered the** standing **sheaves** so that it is no longer known which gleanings fell from the sheaves during the harvest and belong to the poor, one **evaluates how many gleanings** it was **fit to produce, and** he **gives** these **to the poor. Rabban Shimon ben Gamliel says: He gives to the poor** the amount **equivalent to**the measure of seeds **dropping** in the course of harvesting.
+**We learned** in a mishna **elsewhere** (*Pe’a* 5:1): If **the wind scattered the** standing **sheaves** so that it is no longer known which gleanings fell from the sheaves during the harvest and belong to the poor, one **evaluates how many gleanings** it was **fit to produce, and** he **gives** these **to the poor. Rabban Shimon ben Gamliel says: He gives to the poor** the amount **equivalent to** the measure of seeds **dropping** in the course of harvesting.
 
 
 ###### Bava Metzia 105b:12
@@ -36566,7 +36566,7 @@ The Sages **said in the name of the school of Sheila:** It is **forbidden to pla
 וְכַמָּה כְּדֵי נְפִילָה? כִּי אֲתָא רַב דִּימִי, אָמַר רַבִּי אֶלְעָזָר וְאִיתֵּימָא רַבִּי יוֹחָנָן: אַרְבַּעַת קַבִּין לְכוֹר. בָּעֵי רַבִּי יִרְמְיָה: לְכוֹר זֶרַע, אוֹ לְכוֹר תְּבוּאָה? לְמַפּוֹלֶת יָד, אוֹ לְמַפּוֹלֶת שְׁווֹרִים?
 
 
-The Gemara asks: **And how much** is the amount **equivalent to** the measure of seeds **dropping**in the course of harvesting? **When Rav Dimi came** from Eretz Yisrael **he said** that **Rabbi Elazar** said, **and some say** it was **Rabbi Yoḥanan: Four *kav* for a *kor*. Rabbi Yirmeya raised a dilemma:** Does this mean **for a** field that requires a ***kor* of seed** to plant it, **or for a *kor* of produce?** And if it is the former, does it refer **to sowing** by **hand or to sowing** by **oxen?**
+The Gemara asks: **And how much** is the amount **equivalent to** the measure of seeds **dropping** in the course of harvesting? **When Rav Dimi came** from Eretz Yisrael **he said** that **Rabbi Elazar** said, **and some say** it was **Rabbi Yoḥanan: Four *kav* for a *kor*. Rabbi Yirmeya raised a dilemma:** Does this mean **for a** field that requires a ***kor* of seed** to plant it, **or for a *kor* of produce?** And if it is the former, does it refer **to sowing** by **hand or to sowing** by **oxen?**
 
 
 ###### Bava Metzia 105b:13
@@ -36968,7 +36968,7 @@ The Gemara comments: **And Rav Ashi concedes with regard to grapes that shrunk**
 **גְּמָ׳** אָמַר רַב חִסְדָּא: מַאי טַעְמָא דְּרַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל, דִּכְתִיב: ״שְׁאֵרִית יִשְׂרָאֵל לֹא יַעֲשׂוּ עַוְלָה וְלֹא יְדַבְּרוּ כָזָב וְלֹא יִמָּצֵא בְּפִיהֶם לְשׁוֹן תַּרְמִית״.
 
 
-**GEMARA:** **Rav Ḥisda said: What is the reason of** the ruling of **Rabban Shimon ben Gamliel?** The landowner has apparently suffered no loss from the cultivator’s actions. His reasoning is **as it is written: “The remnant of Israel shall not do iniquity, nor speak lies, neither shall a deceitful tongue be found in their mouth”** (Zephaniah 3:13). In other words, one may not retract from an obligation accepted upon oneself, even if no one suffers as a result.
+**GEMARA: Rav Ḥisda said: What is the reason of** the ruling of **Rabban Shimon ben Gamliel?** The landowner has apparently suffered no loss from the cultivator’s actions. His reasoning is **as it is written: “The remnant of Israel shall not do iniquity, nor speak lies, neither shall a deceitful tongue be found in their mouth”** (Zephaniah 3:13). In other words, one may not retract from an obligation accepted upon oneself, even if no one suffers as a result.
 
 
 ###### Bava Metzia 106b:18
@@ -37687,7 +37687,7 @@ In a case of **those four bordering neighbors** who surround a field that is for
 **גְּמָ׳** אָמַר אַבָּיֵי: בְּקוֹרוֹת שִׁקְמָה – אֵין לוֹ, בִּשְׁבַח שִׁקְמָה – יֵשׁ לוֹ. וְרָבָא אָמַר: אֲפִילּוּ בִּשְׁבַח שִׁקְמָה נָמֵי אֵין לוֹ.
 
 
-**GEMARA:** **Abaye says:** Although **he does not have** rights **to** the **beams** fashioned from the branches of the **sycamore** tree, **he does have** rights **to** the value of **the enhancement of the sycamore** tree, i.e., the value of its growth that occurred while he was cultivating the field. **And Rava says: He does not even have** rights **to** the value of **the enhancement of the sycamore** tree.
+**GEMARA: Abaye says:** Although **he does not have** rights **to** the **beams** fashioned from the branches of the **sycamore** tree, **he does have** rights **to** the value of **the enhancement of the sycamore** tree, i.e., the value of its growth that occurred while he was cultivating the field. **And Rava says: He does not even have** rights **to** the value of **the enhancement of the sycamore** tree.
 
 
 ###### Bava Metzia 109a:3
@@ -38257,7 +38257,7 @@ The *tanna* addresses a different issue, the *halakha* of the payment of workers
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן לִשְׂכִיר יוֹם שֶׁגּוֹבֶה כׇּל הַלַּיְלָה? תַּלְמוּד לוֹמַר: ״לֹא תָלִין פְּעֻלַּת שָׂכִיר אִתְּךָ עַד בֹּקֶר״. וּמִנַּיִן לִשְׂכִיר לַיְלָה שֶׁגּוֹבֶה כׇּל הַיּוֹם – שֶׁנֶּאֱמַר: ״בְּיוֹמוֹ תִתֵּן שְׂכָרוֹ״.
 
 
-**GEMARA:** **The Sages taught: From where** is it derived **concerning a day laborer that** he **collects** his wages **all night? The verse states: “The wages of a hired laborer shall not remain with you all night until the morning”** (Leviticus 19:13). This indicates that he must pay him by the morning, and he has therefore not transgressed the prohibition of delaying the payment of wages until that time. **And from where** is it derived **concerning a night laborer that** he **collects** his wages **all day? As it is stated: “On the same day you shall give him his wages”** (Deuteronomy 24:15).
+**GEMARA: The Sages taught: From where** is it derived **concerning a day laborer that** he **collects** his wages **all night? The verse states: “The wages of a hired laborer shall not remain with you all night until the morning”** (Leviticus 19:13). This indicates that he must pay him by the morning, and he has therefore not transgressed the prohibition of delaying the payment of wages until that time. **And from where** is it derived **concerning a night laborer that** he **collects** his wages **all day? As it is stated: “On the same day you shall give him his wages”** (Deuteronomy 24:15).
 
 
 ###### Bava Metzia 110b:14
@@ -38491,7 +38491,7 @@ The Gemara challenges: **If so,** then **even** with regard to **oppression as w
 **מַתְנִי׳** אֶחָד שְׂכַר אָדָם וְאֶחָד שְׂכַר בְּהֵמָה וְאֶחָד שְׂכַר כֵּלִים – יֵשׁ בּוֹ מִשּׁוּם ״בְּיוֹמוֹ תִּתֵּן שְׂכָרוֹ״, וְיֵשׁ בּוֹ מִשּׁוּם ״לֹא תָלִין פְּעֻלַּת שָׂכִיר אִתְּךָ עַד בֹּקֶר״. אֵימָתַי – בִּזְמַן שֶׁתְּבָעוֹ. לֹא תְּבָעוֹ – אֵינוֹ עוֹבֵר עָלָיו. הִמְחָהוּ אֵצֶל חֶנְוָנִי אוֹ אֵצֶל שׁוּלְחָנִי – אֵינוֹ עוֹבֵר עָלָיו.
 
 
-**MISHNA:** **Whether** referring to **a person’s wages** that he receives **or the renting of an animal or the renting of utensils,** are all **subject to** the prohibition **of: “On the same day you shall give him his wages”** (Deuteronomy 24:15), **and** are **subject to** the prohibition **of: “The wages of a hired laborer shall not remain with you all night until the morning”** (Leviticus 19:13). **When** does he transgress these prohibitions? He transgresses them **when** the one owed the money **claimed** the payment from **him.** If he **did not claim** his payment from **him** the other **does not transgress** the prohibitions. **If** the one who owes the money **transferred his** payment by leaving instructions **with a storekeeper or with a money changer** to pay him, **he does not transgress** the prohibitions.
+**MISHNA: Whether** referring to **a person’s wages** that he receives **or the renting of an animal or the renting of utensils,** are all **subject to** the prohibition **of: “On the same day you shall give him his wages”** (Deuteronomy 24:15), **and** are **subject to** the prohibition **of: “The wages of a hired laborer shall not remain with you all night until the morning”** (Leviticus 19:13). **When** does he transgress these prohibitions? He transgresses them **when** the one owed the money **claimed** the payment from **him.** If he **did not claim** his payment from **him** the other **does not transgress** the prohibitions. **If** the one who owes the money **transferred his** payment by leaving instructions **with a storekeeper or with a money changer** to pay him, **he does not transgress** the prohibitions.
 
 
 ###### Bava Metzia 111a:18
@@ -39064,7 +39064,7 @@ The Gemara continues: **And** is it **always** assumed that the employer **did n
 **גְּמָ׳** אָמַר שְׁמוּאֵל: שְׁלִיחַ בֵּית דִּין מְנַתַּח נַתּוֹחֵי – אִין, אֲבָל מַשְׁכּוֹנֵי – לָא. וְהָתְנַן: הַמַּלְוֶה אֶת חֲבֵירוֹ לֹא יְמַשְׁכְּנֶנּוּ אֶלָּא בְּבֵית דִּין, מִכְּלָל דִּבְבֵית דִּין מְמַשְׁכְּנִין!
 
 
-**GEMARA:** **Shmuel says: An agent** of **the court** who was granted permission to appropriate items from a debtor up to the sum of the loan **may seize** these items from him in the marketplace, **but** is **not** permitted to enter the debtor’s house and **take collateral.** The Gemara asks: **But didn’t we learn** in the mishna that one **who lends** money to **another may take collateral from him only by means of** an agent of **the court,** which proves **by inference that** when it is taken **by means of** an agent of **the court** the agent of the court may enter the debtor’s house and **take collateral?**
+**GEMARA: Shmuel says: An agent** of **the court** who was granted permission to appropriate items from a debtor up to the sum of the loan **may seize** these items from him in the marketplace, **but** is **not** permitted to enter the debtor’s house and **take collateral.** The Gemara asks: **But didn’t we learn** in the mishna that one **who lends** money to **another may take collateral from him only by means of** an agent of **the court,** which proves **by inference that** when it is taken **by means of** an agent of **the court** the agent of the court may enter the debtor’s house and **take collateral?**
 
 
 ###### Bava Metzia 113a:8
@@ -39637,7 +39637,7 @@ The verse “When you lend your neighbor any manner of loan, you shall not go in
 **גְּמָ׳** תָּנוּ רַבָּנַן: אַלְמָנָה, בֵּין שֶׁהִיא עֲנִיָּיה בֵּין שֶׁהִיא עֲשִׁירָה – אֵין מְמַשְׁכְּנִין אוֹתָהּ, דִּבְרֵי רַבִּי יְהוּדָה.
 
 
-**GEMARA:** **The Sages taught:** With regard to **a widow, whether she is poor** or **whether she is wealthy,** one **may not take collateral from her.** This is **the statement of Rabbi Yehuda.**
+**GEMARA: The Sages taught:** With regard to **a widow, whether she is poor** or **whether she is wealthy,** one **may not take collateral from her.** This is **the statement of Rabbi Yehuda.**
 
 
 ###### Bava Metzia 115a:10
@@ -39714,7 +39714,7 @@ The Gemara answers: **Actually, Rabbi Yehuda does not** generally **interpret th
 **גְּמָ׳** אָמַר רַב הוּנָא: חָבַל רֵיחַיִם – לוֹקֶה שְׁתַּיִם: מִשּׁוּם ״רֵיחַיִם״, וּמִשּׁוּם ״כִּי נֶפֶשׁ הוּא חֹבֵל״. רֵיחַיִם וָרֶכֶב – לוֹקֶה שָׁלֹשׁ: מִשּׁוּם ״רֵיחַיִם״, ״וָרֶכֶב״, וּמִשּׁוּם ״כִּי נֶפֶשׁ הוּא חֹבֵל״.
 
 
-**GEMARA:** **Rav Huna says:** One who **took a lower millstone as collateral is flogged** with **two** sets of lashes: One set is **due to** violating the prohibition of taking the **lower millstone** as collateral, **and** the second is **due to: “For he takes a man’s life as collateral,”** since he took an item used in the preparation of food. If he took **the lower and upper millstone,** he **is flogged** with **three** sets of lashes: Two sets are **due to** violating the prohibitions of taking **a lower millstone and an upper millstone** as collateral, **and** the third is **due to** violating the prohibition: **“For he takes a man’s life as collateral.”**
+**GEMARA: Rav Huna says:** One who **took a lower millstone as collateral is flogged** with **two** sets of lashes: One set is **due to** violating the prohibition of taking the **lower millstone** as collateral, **and** the second is **due to: “For he takes a man’s life as collateral,”** since he took an item used in the preparation of food. If he took **the lower and upper millstone,** he **is flogged** with **three** sets of lashes: Two sets are **due to** violating the prohibitions of taking **a lower millstone and an upper millstone** as collateral, **and** the third is **due to** violating the prohibition: **“For he takes a man’s life as collateral.”**
 
 
 ###### Bava Metzia 115a:17
@@ -39904,7 +39904,7 @@ The Gemara asks: **And does Rava not accept this reasoning? But didn’t Rava** 
 [https://torahapp.org/share/book/Bava%20Metzia/r/116a:9](https://torahapp.org/share/book/Bava%20Metzia/r/116a:9)
 
 
-**הֲדַרַן עֲלָךְ הַמְקַבֵּל **
+**הֲדַרַן עֲלָךְ הַמְקַבֵּל**
 
 
 
@@ -39929,7 +39929,7 @@ The Gemara asks: **And does Rava not accept this reasoning? But didn’t Rava** 
 **גְּמָ׳** מִדְּקָתָנֵי רוֹאִין – מִכְּלָל דְּאִיכָּא לְמֵיקַם עֲלַיְיהוּ, אִי בְּחַבְסָא נְפִיל, אִי בְּחַבְטָא נְפִיל.
 
 
-**GEMARA:** **From** the fact **that** the mishna **teaches** that the court **considers** which stones were likely to break, it can be understood **by inference** that the case is one in **which it is possible to establish with regard to** the stones, by looking at the debris, how the accident occurred: **Whether it fell with pressure [*ḥavasa*],** i.e., the lower story collapsed, and the upper story followed, or **whether it fell with a blow,** i.e., the upper story collapsed, and caused the lower story to follow suit. In the first instance, it is the stones of the lower story that were likely to break, in the latter instance, the stones of the upper story.
+**GEMARA: From** the fact **that** the mishna **teaches** that the court **considers** which stones were likely to break, it can be understood **by inference** that the case is one in **which it is possible to establish with regard to** the stones, by looking at the debris, how the accident occurred: **Whether it fell with pressure [*ḥavasa*],** i.e., the lower story collapsed, and the upper story followed, or **whether it fell with a blow,** i.e., the upper story collapsed, and caused the lower story to follow suit. In the first instance, it is the stones of the lower story that were likely to break, in the latter instance, the stones of the upper story.
 
 
 ###### Bava Metzia 116b:3
@@ -40320,7 +40320,7 @@ The Gemara answers: This is a case in **which the water** flow **stops** in one 
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: בִּשְׁלֹשָׁה מְקוֹמוֹת שָׁנָה לָנוּ רַבִּי יְהוּדָה אָסוּר לְאָדָם שֶׁיֵּהָנֶה מִמָּמוֹן חֲבֵירוֹ. חֲדָא – הָא דִּתְנַן.
 
 
-**GEMARA:** **Rabbi Yoḥanan says: In three places Rabbi Yehuda taught us** the principle that it is **forbidden for a person to derive benefit from the property of another** without his full awareness and consent, even if the other does not suffer a loss. **One** of the places where we are taught this principle is **that which we learn** in the mishna, that Rabbi Yehuda does not allow one to reside in another’s property without paying him rent.
+**GEMARA: Rabbi Yoḥanan says: In three places Rabbi Yehuda taught us** the principle that it is **forbidden for a person to derive benefit from the property of another** without his full awareness and consent, even if the other does not suffer a loss. **One** of the places where we are taught this principle is **that which we learn** in the mishna, that Rabbi Yehuda does not allow one to reside in another’s property without paying him rent.
 
 
 ###### Bava Metzia 117b:2
@@ -40463,7 +40463,7 @@ It **is taught** in a different *baraita*: **Rabbi Natan says:** The resident of
 **מַתְנִי׳** וְכֵן בֵּית הַבַּד שֶׁהוּא בָּנוּי בַּסֶּלַע וְגִינָּה אַחַת עַל גַּבָּיו, וְנִפְחַת – הֲרֵי בַּעַל הַגִּינָּה יוֹרֵד וְזוֹרֵעַ לְמַטָּה עַד שֶׁיַּעֲשֶׂה לְבֵית בַּדּוֹ כִּיפִּין.
 
 
-**MISHNA:** **And likewise,** in the case of **an olive press that is built** inside a cave **in a rock, and one garden,** belonging to another person, was planted **on top of it, and** the roof of the olive press **broke,** which caused the garden to collapse inward, in such a case, **the owner of the garden** may **descend and sow below until** the other one **constructs for his olive press** sturdy **arches** to support the roof, so that the owner of the garden can once again sow above him.
+**MISHNA: And likewise,** in the case of **an olive press that is built** inside a cave **in a rock, and one garden,** belonging to another person, was planted **on top of it, and** the roof of the olive press **broke,** which caused the garden to collapse inward, in such a case, **the owner of the garden** may **descend and sow below until** the other one **constructs for his olive press** sturdy **arches** to support the roof, so that the owner of the garden can once again sow above him.
 
 
 ###### Bava Metzia 117b:15
@@ -40876,7 +40876,7 @@ The Gemara asks: **But isn’t it taught** in a *baraita*, that only the **last 
 **גְּמָ׳** אָמַר רָבָא: בְּעִיקָּרוֹ, כּוּלֵּי עָלְמָא לָא פְּלִיגִי דְּעֶלְיוֹן הָוֵי. כִּי פְּלִיגִי בְּנוֹפוֹ. רַבִּי מֵאִיר סָבַר: שְׁדִי נוֹפוֹ בָּתַר עִיקָּרוֹ. וְרַבִּי יְהוּדָה סָבַר: לָא אָמְרִינַן שְׁדִי נוֹפוֹ בָּתַר עִיקָּרוֹ.
 
 
-**GEMARA:** **Rava says: With regard to the root** of the vegetable growing out of the wall of soil, **everyone agrees** that **it is** the property of the owner **of** the **upper** garden, since the ground belongs to him. **When they disagree,** it is **with regard to its leaves,** which grow above the airspace of the lower garden. **Rabbi Meir holds: Cast its leaves after its root,** and consider that they too belong to the owner of the upper garden. **And Rabbi Yehuda holds: We do not say: Cast its leaves after its root.**
+**GEMARA: Rava says: With regard to the root** of the vegetable growing out of the wall of soil, **everyone agrees** that **it is** the property of the owner **of** the **upper** garden, since the ground belongs to him. **When they disagree,** it is **with regard to its leaves,** which grow above the airspace of the lower garden. **Rabbi Meir holds: Cast its leaves after its root,** and consider that they too belong to the owner of the upper garden. **And Rabbi Yehuda holds: We do not say: Cast its leaves after its root.**
 
 
 ###### Bava Metzia 118b:14
@@ -40990,7 +40990,7 @@ Version (En): William Davidson Edition - English (Segments: 200)
 מַתְנִי׳ **בִּשְׁלֹשָׁה** מְקוֹמוֹת הַכֹּהֲנִים שׁוֹמְרִים בְּבֵית הַמִּקְדָּשׁ: בֵּית אַבְטִינָס, בֵּית הַנִּיצוֹץ, בֵּית הַמּוֹקֵד. בְּבֵית אַבְטִינָס וּבְבֵית הַנִּיצוֹץ הָיוּ עֲלִיּוֹת, הָרוֹבִים שׁוֹמְרִים שָׁם.
 
 
-**MISHNA:** **The priests** would **keep watch in three places in the Temple** courtyard, in honor of the Temple, like guards in royal courtyards: **In the Chamber of Avtinas,** which is the Chamber where the incense was prepared, **and** on the two sides of the northern section of the courtyard: **In the Chamber of the Spark,** where there was a small, perpetual fire, from which the fire of the altar would be lit if it went out; **and in the Chamber of the Hearth,** where there was also a fire, by which the priests would warm themselves when it was cold. **In the Chamber of Avtinas and in the Chamber of the Spark there were upper stories,** and **the young** priests, who were not yet eligible to serve in the Temple, would **keep watch there.**
+**MISHNA: The priests** would **keep watch in three places in the Temple** courtyard, in honor of the Temple, like guards in royal courtyards: **In the Chamber of Avtinas,** which is the Chamber where the incense was prepared, **and** on the two sides of the northern section of the courtyard: **In the Chamber of the Spark,** where there was a small, perpetual fire, from which the fire of the altar would be lit if it went out; **and in the Chamber of the Hearth,** where there was also a fire, by which the priests would warm themselves when it was cold. **In the Chamber of Avtinas and in the Chamber of the Spark there were upper stories,** and **the young** priests, who were not yet eligible to serve in the Temple, would **keep watch there.**
 
 
 ###### Tamid 25b:2
@@ -41874,7 +41874,7 @@ The Gemara explains that **this** is what the verse **is saying: You shall not p
 [https://torahapp.org/share/book/Tamid/r/28b:7](https://torahapp.org/share/book/Tamid/r/28b:7)
 
 
-**הֲדַרַן עֲלָךְ בִּשְׁלֹשָׁה מְקוֹמוֹת **
+**הֲדַרַן עֲלָךְ בִּשְׁלֹשָׁה מְקוֹמוֹת**
 
 
 ###### Tamid 28b:8
@@ -42210,7 +42210,7 @@ The Gemara **raises an objection** from the mishna: **There was space between th
 [https://torahapp.org/share/book/Tamid/r/30a:4](https://torahapp.org/share/book/Tamid/r/30a:4)
 
 
-**הֲדַרַן עֲלָךְ רָאוּהוּ אֶחָיו **
+**הֲדַרַן עֲלָךְ רָאוּהוּ אֶחָיו**
 
 
 ###### Tamid 30a:5
@@ -42408,7 +42408,7 @@ The priest **who won** the right **of the removal of ash from the Candelabrum en
 [https://torahapp.org/share/book/Tamid/r/30b:12](https://torahapp.org/share/book/Tamid/r/30b:12)
 
 
-**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה **
+**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה**
 
 
 ###### Tamid 30b:13
@@ -42945,7 +42945,7 @@ The chapter, as well as the talmudic portion of the tractate, concludes with wor
 [https://torahapp.org/share/book/Tamid/r/32b:7](https://torahapp.org/share/book/Tamid/r/32b:7)
 
 
-**הֲדַרַן עֲלָךְ לֹא הָיוּ כּוֹפְתִין **
+**הֲדַרַן עֲלָךְ לֹא הָיוּ כּוֹפְתִין**
 
 
 ###### Tamid 32b:8
@@ -43077,7 +43077,7 @@ MISHNA 5:6 The priest with the spoonful of incense and the priest with the gold 
 [https://torahapp.org/share/book/Tamid/r/33a:7](https://torahapp.org/share/book/Tamid/r/33a:7)
 
 
-**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה **
+**הֲדַרַן עֲלָךְ אָמַר לָהֶם הַמְמוּנֶּה**
 
 
 ###### Tamid 33a:8
@@ -43151,7 +43151,7 @@ It is derived from the verse: “And there shall be no man in the Tent of Meetin
 [https://torahapp.org/share/book/Tamid/r/33a:14](https://torahapp.org/share/book/Tamid/r/33a:14)
 
 
-**הֲדַרַן עֲלָךְ הֵחֵלּוּ עוֹלִים **
+**הֲדַרַן עֲלָךְ הֵחֵלּוּ עוֹלִים**
 
 
 
@@ -43283,5 +43283,5 @@ MISHNA 7:4 The following is a list of each daily **psalm that the Levites would 
 [https://torahapp.org/share/book/Tamid/r/33b:12](https://torahapp.org/share/book/Tamid/r/33b:12)
 
 
-**הֲדַרַן עֲלָךְ בִּזְמַן שֶׁכֹּהֵן גָּדוֹל וּסְלִיקָא לַהּ מַסֶּכֶת תָּמִיד **
+**הֲדַרַן עֲלָךְ בִּזְמַן שֶׁכֹּהֵן גָּדוֹל וּסְלִיקָא לַהּ מַסֶּכֶת תָּמִיד**
 

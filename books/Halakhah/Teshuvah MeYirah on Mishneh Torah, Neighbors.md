@@ -27,5 +27,5 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Neighbors/r/3:4:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Neighbors/r/3:4:1)
 
 
-**אבל** **אם היה הכותל של זה שבנה וכו' יראה לי שאין מגלגלין עליו אלא דבר מועט.** עיי"ש בהשגות ומ"מ.
+**אבל אם היה הכותל של זה שבנה וכו' יראה לי שאין מגלגלין עליו אלא דבר מועט.** עיי"ש בהשגות ומ"מ.
 

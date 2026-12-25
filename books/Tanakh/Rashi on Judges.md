@@ -3991,7 +3991,7 @@ footnotes:
 **עֲיָרִים.** (תרגום:) עוּלִין, סוּסִים בְּחוּרִים:
 
 
-**Thoroughbreds.****עוּלִין**,¹ the choicest horses.
+**Thoroughbreds.עוּלִין**,¹ the choicest horses.
 
 footnotes:
 ¹ This is Targum Yonasan’s translation.

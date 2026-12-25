@@ -550,7 +550,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/18](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/18)
 
 
-**מה נאוו על ההרים רגלי מבשר משמיע שלום**,**מבשר טוב משמיע ישועה אומר לציון מלך אלהיך**.**קול צופיך נשאו קול יחדיו ירננו**,**כי עין בעין יראו בשוב ה' את ציון** (ישעיה נב, ז-ח).
+**מה נאוו על ההרים רגלי מבשר משמיע שלום**, **מבשר טוב משמיע ישועה אומר לציון מלך אלהיך**. **קול צופיך נשאו קול יחדיו ירננו**, **כי עין בעין יראו בשוב ה' את ציון** (ישעיה נב, ז-ח).
 
 
 ###### Mashmia Yeshuah, Introduction 19
@@ -569,7 +569,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/20](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/20)
 
 
-**המבשר** **הראשון** **משמיע ישועה**, הוא **בלעם בן בעור** בנבואה אחרונה מנבואותיו. תחילתה "נאם בלעם בנו בעור" וגו', "נאם שומע אמרי אל ויודע דעת עליון" וגו', עד "וגם הוא עדי אובד" (במדבר כד, ג- כד).
+**המבשר הראשון משמיע ישועה**, הוא **בלעם בן בעור** בנבואה אחרונה מנבואותיו. תחילתה "נאם בלעם בנו בעור" וגו', "נאם שומע אמרי אל ויודע דעת עליון" וגו', עד "וגם הוא עדי אובד" (במדבר כד, ג- כד).
 
 
 ###### Mashmia Yeshuah, Introduction 21
@@ -577,7 +577,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/21](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/21)
 
 
-**המבשר** **השני** **משמיע ישועה** הוא **משה רבינו** עליו השלום. ויש בתורתו ארבע נבואות על זה, וכולם באו בספר אלה הדברים – משנה התורה "אשר דבר משה אל כל ישראל" (דברים א, א), והם אלו:
+**המבשר השני משמיע ישועה** הוא **משה רבינו** עליו השלום. ויש בתורתו ארבע נבואות על זה, וכולם באו בספר אלה הדברים – משנה התורה "אשר דבר משה אל כל ישראל" (דברים א, א), והם אלו:
 
 
 ###### Mashmia Yeshuah, Introduction 22
@@ -617,7 +617,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/26](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/26)
 
 
-**המבשר השלישי** **משמיע ישועה** הוא **ישעיהו בן אמוץ**. ויש בדבריו ט"ו נבואות היותר מוכרחות ומפורשות שבספרו, והם אלו:
+**המבשר השלישי משמיע ישועה** הוא **ישעיהו בן אמוץ**. ויש בדבריו ט"ו נבואות היותר מוכרחות ומפורשות שבספרו, והם אלו:
 
 
 ###### Mashmia Yeshuah, Introduction 27
@@ -745,7 +745,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/42](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/42)
 
 
-**המבשר הד' משמיע ישועה** הוא**ירמיהו בן חלקיהו**. ויש בספרו ו' נבואות היותר מבוארות ומפורשות על זה שראיתי בדבריו והם אלו:
+**המבשר הד' משמיע ישועה** הוא **ירמיהו בן חלקיהו**. ויש בספרו ו' נבואות היותר מבוארות ומפורשות על זה שראיתי בדבריו והם אלו:
 
 
 ###### Mashmia Yeshuah, Introduction 43
@@ -801,7 +801,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/49](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/49)
 
 
-**המבשר הה'** **משמיע ישועה** הוא **יחזקאל בן בוזי**. ויש בספרו י' נבואות היותר מבוארות ומפורשות על זה שראיתי בדבריו, והם אלו:
+**המבשר הה' משמיע ישועה** הוא **יחזקאל בן בוזי**. ויש בספרו י' נבואות היותר מבוארות ומפורשות על זה שראיתי בדבריו, והם אלו:
 
 
 ###### Mashmia Yeshuah, Introduction 50
@@ -897,7 +897,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/61](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/61)
 
 
-**המבשר השביעי** **משמיע ישועה** הוא **יואל בן פתואל** בנבואה האחרונה מספרו. תחילתה "והיה אחרי כן אשפוך את רוחי על כל בשר" וגו' (יואל ג, א), עד סוף הספר.
+**המבשר השביעי משמיע ישועה** הוא **יואל בן פתואל** בנבואה האחרונה מספרו. תחילתה "והיה אחרי כן אשפוך את רוחי על כל בשר" וגו' (יואל ג, א), עד סוף הספר.
 
 
 ###### Mashmia Yeshuah, Introduction 62
@@ -905,7 +905,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/62](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/62)
 
 
-**המבשר השמיני** **משמיע ישועה** הוא **עמוס** בנבואה האחרונה מספרו. תחילתה "הלא כבני כושיים אתם לי בני ישראל" וגו' (עמוס ט, ז), עד סוף הספר.
+**המבשר השמיני משמיע ישועה** הוא **עמוס** בנבואה האחרונה מספרו. תחילתה "הלא כבני כושיים אתם לי בני ישראל" וגו' (עמוס ט, ז), עד סוף הספר.
 
 
 ###### Mashmia Yeshuah, Introduction 63
@@ -913,7 +913,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/63](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/63)
 
 
-**המבשר התשיעי** **משמיע ישועה** הוא **עובדיה** בנבואה כולה שהיא אחד, ומדובקת. ושם פירשתי ענין כל הנבואות שנבאו שאר הנביאים על אדום.
+**המבשר התשיעי משמיע ישועה** הוא **עובדיה** בנבואה כולה שהיא אחד, ומדובקת. ושם פירשתי ענין כל הנבואות שנבאו שאר הנביאים על אדום.
 
 
 ###### Mashmia Yeshuah, Introduction 64
@@ -953,7 +953,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/68](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/68)
 
 
-**המבשר הי"ב** **משמיע ישועה** הוא **צפניה בן כושי** בן גדליה בן מריה בן חלקיה בנבואה האחרונה מספרו. תחילתה "לכן חכו לי נאם יי' ליום קומי לעד" וגו', עד סוף הספר.
+**המבשר הי"ב משמיע ישועה** הוא **צפניה בן כושי** בן גדליה בן מריה בן חלקיה בנבואה האחרונה מספרו. תחילתה "לכן חכו לי נאם יי' ליום קומי לעד" וגו', עד סוף הספר.
 
 
 ###### Mashmia Yeshuah, Introduction 69
@@ -961,7 +961,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/69](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/69)
 
 
-**המבשר הי"ג** **משמיע ישועה** הוא **חגי**. ויש בספרו לעתיד נבואה אחת, תחילתה "בשביעי בעשרים ואחד⁶¹ לחודש היה דבר יי'" וגו' (חגי ב, א), עד "בעשרים וארבעה⁶² לתשיעי" (שם שם, יח).
+**המבשר הי"ג משמיע ישועה** הוא **חגי**. ויש בספרו לעתיד נבואה אחת, תחילתה "בשביעי בעשרים ואחד⁶¹ לחודש היה דבר יי'" וגו' (חגי ב, א), עד "בעשרים וארבעה⁶² לתשיעי" (שם שם, יח).
 
 footnotes:
 ⁶¹ בנדפס: "בז' בכ"א"
@@ -1132,7 +1132,7 @@ footnotes:
 [https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/89](https://torahapp.org/share/book/Mashmia%20Yeshuah/s/Introduction/r/89)
 
 
-**המבשר הי"ז** **משמיע ישועה** יותר מכל המבשרים הוא **דניאל**. וכבר באו בספרו חמש מראות מבארות וגלויות בדבר הזה, והן אלו:
+**המבשר הי"ז משמיע ישועה** יותר מכל המבשרים הוא **דניאל**. וכבר באו בספרו חמש מראות מבארות וגלויות בדבר הזה, והן אלו:
 
 
 ###### Mashmia Yeshuah, Introduction 90

@@ -99277,7 +99277,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/73:22](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/73:22)
 
 
-**יציבא**מילתא דמרן החיד"א כתב כן. אבל לדידי עדין מספקא לי מילתא בדעת התשב"ץ ממה שכתב: כי מחיקת השם היא אסור מן התורה בכל ענין אפילו נכתב בלא שרטוט ואפילו נכתב לבדו ובכל מקום שנכתב. כי מה ענין דברים אלו לענין ואבדתם את שמם וכו' לא תעשון כן, והסתייע מדברי הגמ': גוי שהתנדב קורה לביהכ"נ וכו' ואמרינן התם שהשם טעון גניזה וכו' (ערכין ו.) ומדאמרינן היה שם כתוב על בשרו וכו' אבל משום מחיקה לא משום דהוי גרמא (שבת קכ:) מכאן דמחיקה בידים אסור אפילו אם הוא עומד להמחק (תשב"ץ ח"א סי' ב').
+**יציבא** מילתא דמרן החיד"א כתב כן. אבל לדידי עדין מספקא לי מילתא בדעת התשב"ץ ממה שכתב: כי מחיקת השם היא אסור מן התורה בכל ענין אפילו נכתב בלא שרטוט ואפילו נכתב לבדו ובכל מקום שנכתב. כי מה ענין דברים אלו לענין ואבדתם את שמם וכו' לא תעשון כן, והסתייע מדברי הגמ': גוי שהתנדב קורה לביהכ"נ וכו' ואמרינן התם שהשם טעון גניזה וכו' (ערכין ו.) ומדאמרינן היה שם כתוב על בשרו וכו' אבל משום מחיקה לא משום דהוי גרמא (שבת קכ:) מכאן דמחיקה בידים אסור אפילו אם הוא עומד להמחק (תשב"ץ ח"א סי' ב').
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 73:23
@@ -99413,7 +99413,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/73:39](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/73:39)
 
 
-**וכבר**כתבתי לע"ד דמסוגיא דגיטין הנ"ל אין ראיה כלל להתיר מחיקת שם משמות הקדש אפילו אם נכתב שלא בקדושה, ולמטוניה דמעכ"ת אני שואל צא ופרנס לי סוגיא דמסכת שבת הנ"ל שממנה הוכיח מהרשד"ם דגם בכתב השם שלא לשמה אסור לאבדו בידים.
+**וכבר** כתבתי לע"ד דמסוגיא דגיטין הנ"ל אין ראיה כלל להתיר מחיקת שם משמות הקדש אפילו אם נכתב שלא בקדושה, ולמטוניה דמעכ"ת אני שואל צא ופרנס לי סוגיא דמסכת שבת הנ"ל שממנה הוכיח מהרשד"ם דגם בכתב השם שלא לשמה אסור לאבדו בידים.
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 73:40
@@ -99933,7 +99933,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:6](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:6)
 
 
-כמוהר"ר ר' **רפאל עזריאל**יצ"ו.
+כמוהר"ר ר' **רפאל עזריאל** יצ"ו.
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 74:7
@@ -99981,7 +99981,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:12](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:12)
 
 
-**ואנא**דאמרי שבאמת מרן ז"ל הכריע הלכה כדעת הרא"ש בבית יוסף (יו"ד שם), וכן כתב: בית שיש בו ספר תורה או חומשים עשוים בגלילה אסור לשמש בו עד שיהיה בפניו מחיצה. ואם יש לו בית אחר אסור לשמש בו עד שיוציאנו וכו' (או"ח סי' ר"מ). הרי לך מפורש דבית שיש בו ספר תורה אינו מותר בתשמיש אלא במחיצה מפסקת, ודוקא כשאי אפשר לו להוציאו לחדר אחר.
+**ואנא** דאמרי שבאמת מרן ז"ל הכריע הלכה כדעת הרא"ש בבית יוסף (יו"ד שם), וכן כתב: בית שיש בו ספר תורה או חומשים עשוים בגלילה אסור לשמש בו עד שיהיה בפניו מחיצה. ואם יש לו בית אחר אסור לשמש בו עד שיוציאנו וכו' (או"ח סי' ר"מ). הרי לך מפורש דבית שיש בו ספר תורה אינו מותר בתשמיש אלא במחיצה מפסקת, ודוקא כשאי אפשר לו להוציאו לחדר אחר.
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 74:13
@@ -100021,7 +100021,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:17](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:17)
 
 
-**וכן**פסק הרמב"ם ז"ל שהגגות והעליות לא התקדשו. לפיכך אין שוחטין שם קדשים קלים והנכנס לשם בטומאה פטור וגגותיהן חול לכל דבר (הלכות בית הבחירה פ"ו ה' ז'). דברים אלו ברור מללו שגגותיהן של הלשכות והעזרות אין להם קדושה כלל ומותר להשתמש בהם לכל דבר כמו כל מקום שהוא חולין. אבל עליות ההיכל במקום שהוא מכוון כנגד קדשי הקדשים הוא מקודש ביותר שאין נכנסים שם אלא פעם לשבוע לידע מה הוא צריך בדקו (שם פ"ז הכ"ג).
+**וכן** פסק הרמב"ם ז"ל שהגגות והעליות לא התקדשו. לפיכך אין שוחטין שם קדשים קלים והנכנס לשם בטומאה פטור וגגותיהן חול לכל דבר (הלכות בית הבחירה פ"ו ה' ז'). דברים אלו ברור מללו שגגותיהן של הלשכות והעזרות אין להם קדושה כלל ומותר להשתמש בהם לכל דבר כמו כל מקום שהוא חולין. אבל עליות ההיכל במקום שהוא מכוון כנגד קדשי הקדשים הוא מקודש ביותר שאין נכנסים שם אלא פעם לשבוע לידע מה הוא צריך בדקו (שם פ"ז הכ"ג).
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 74:18
@@ -100037,7 +100037,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:19](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:19)
 
 
-**הלכך**יש לומר שדוקא עליות ההיכל שהן קדושות מצד עצמן אסורות בכניסה או בשמוש של חולין. אבל עליה שעל גבי בית הכנסת שאינה קדושה מצד עצמה, הרי היא כגגין של הלשכות והעזרות שלא נתקדשו והרי הן חולין לכל דבר. וכן כתב במחצית השקל בשם מהרי"ו דאפי' לדעת רבותינו היינו דוקא בית הבנוי מתחלה לכך דדמי להיכל, וכ"כ בשם א"ר: וכיון שלא נבנה מתחלה לכך אינו דומה להיכל ומותר על גבו ואפילו בלא תנאי (מחצית השקל סי' קנ"א ס"ק י"ז).
+**הלכך** יש לומר שדוקא עליות ההיכל שהן קדושות מצד עצמן אסורות בכניסה או בשמוש של חולין. אבל עליה שעל גבי בית הכנסת שאינה קדושה מצד עצמה, הרי היא כגגין של הלשכות והעזרות שלא נתקדשו והרי הן חולין לכל דבר. וכן כתב במחצית השקל בשם מהרי"ו דאפי' לדעת רבותינו היינו דוקא בית הבנוי מתחלה לכך דדמי להיכל, וכ"כ בשם א"ר: וכיון שלא נבנה מתחלה לכך אינו דומה להיכל ומותר על גבו ואפילו בלא תנאי (מחצית השקל סי' קנ"א ס"ק י"ז).
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 74:20
@@ -100045,7 +100045,7 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:20](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/74:20)
 
 
-**ואל**תשיבני מדתנן: בית הכנסת שחרב וכו' ואין שוטחין על גגו פירות (מגילה כ"ח). ומשמע ודאי דהוא הדין בבנינם. שהרי טעמא דהאי דינא הוא מדכתיב: והשימותי את מקדשכם קדושתן אף כשהם שוממים. הא למדת שגגות בית הכנסת קדושין כקדושת בית הכנסת.
+**ואל** תשיבני מדתנן: בית הכנסת שחרב וכו' ואין שוטחין על גגו פירות (מגילה כ"ח). ומשמע ודאי דהוא הדין בבנינם. שהרי טעמא דהאי דינא הוא מדכתיב: והשימותי את מקדשכם קדושתן אף כשהם שוממים. הא למדת שגגות בית הכנסת קדושין כקדושת בית הכנסת.
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 74:21
@@ -110501,8 +110501,8 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/111:2](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/111:2)
 
 
-**א. אשה ששרפה גופת בעלה אם מותר לקבור אפרו.
-ב. מת בער"ש ונקבר במוצאי שבת באיזה יום עושים הפקידה ביום השנה הראשונה**
+**א. אשה ששרפה גופת בעלה אם מותר לקבור אפרו.**
+**ב. מת בער"ש ונקבר במוצאי שבת באיזה יום עושים הפקידה ביום השנה הראשונה**
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 111:3
@@ -114022,8 +114022,8 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/123:2](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VI,_Yoreh%20De%27ah/r/123:2)
 
 
-**א. אם מותר לכהנים להמצא תחת אהל אחד עם שלד אדם
-ב. אם מותר להם לנגוע בו לשם לימוד**
+**א. אם מותר לכהנים להמצא תחת אהל אחד עם שלד אדם**
+**ב. אם מותר להם לנגוע בו לשם לימוד**
 
 
 ###### Mishpetei Uziel, Volume VI, Yoreh De'ah 123:3
@@ -120067,8 +120067,8 @@ On the other hand, however, there is room to forbid aborting a fetus or killing 
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VII,%20Even%20HaEzer/r/6:1](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VII,%20Even%20HaEzer/r/6:1)
 
 
-**אם מותר לסתום לאיש שבילי הזרע שלו לשם רפואה
-ואם מותר – אם יכול להמשיך נשואיו אחרי הסתימה**
+**אם מותר לסתום לאיש שבילי הזרע שלו לשם רפואה**
+**ואם מותר – אם יכול להמשיך נשואיו אחרי הסתימה**
 
 
 ###### Mishpetei Uziel, Volume VII, Even HaEzer 6:2
@@ -154221,8 +154221,8 @@ footnotes:
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20IX,_Orach%20Chayim/r/5:1](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20IX,_Orach%20Chayim/r/5:1)
 
 
-**א. איסור מלאכת שבת בחצי שיעור - בשיטת הרמב"ם 
-ב. האם ערל ראוי להמנות כחבר בוועד הקהילה**
+**א. איסור מלאכת שבת בחצי שיעור - בשיטת הרמב"ם** 
+**ב. האם ערל ראוי להמנות כחבר בוועד הקהילה**
 
 
 ###### Mishpetei Uziel, Volume IX, Orach Chayim 5:2

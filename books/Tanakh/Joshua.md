@@ -114,7 +114,7 @@ This book of the Tora shall not depart out of thy mouth; but thou shalt meditate
 [https://torahapp.org/share/book/Joshua/r/1:9](https://torahapp.org/share/book/Joshua/r/1:9)
 
 
-הֲל֤וֹא צִוִּיתִ֙יךָ֙ חֲזַ֣ק וֶאֱמָ֔ץ אַֽל־תַּעֲרֹ֖ץ וְאַל־תֵּחָ֑ת כִּ֤י עִמְּךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ׃{פ}
+הֲל֤וֹא צִוִּיתִ֙יךָ֙ חֲזַ֣ק וֶאֱמָ֔ץ אַֽל־תַּעֲרֹ֖ץ וְאַל־תֵּחָ֑ת כִּ֤י עִמְּךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ׃ {פ}
 
 
 Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the Lord thy God is with thee wherever thou goest.
@@ -136,7 +136,7 @@ Then Yehoshua commanded the officers of the people, saying,
 [https://torahapp.org/share/book/Joshua/r/1:11](https://torahapp.org/share/book/Joshua/r/1:11)
 
 
-עִבְר֣וּ**׀** בְּקֶ֣רֶב הַֽמַּחֲנֶ֗ה וְצַוּ֤וּ אֶת־הָעָם֙ לֵאמֹ֔ר הָכִ֥ינוּ לָכֶ֖ם צֵידָ֑ה כִּ֞י בְּע֣וֹד**׀** שְׁלֹ֣שֶׁת יָמִ֗ים אַתֶּם֙ עֹֽבְרִים֙ אֶת־הַיַּרְדֵּ֣ן הַזֶּ֔ה לָבוֹא֙ לָרֶ֣שֶׁת אֶת־הָאָ֔רֶץ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם נֹתֵ֥ן לָכֶ֖ם לְרִשְׁתָּֽהּ׃{פ}
+עִבְר֣וּ **׀** בְּקֶ֣רֶב הַֽמַּחֲנֶ֗ה וְצַוּ֤וּ אֶת־הָעָם֙ לֵאמֹ֔ר הָכִ֥ינוּ לָכֶ֖ם צֵידָ֑ה כִּ֞י בְּע֣וֹד **׀** שְׁלֹ֣שֶׁת יָמִ֗ים אַתֶּם֙ עֹֽבְרִים֙ אֶת־הַיַּרְדֵּ֣ן הַזֶּ֔ה לָבוֹא֙ לָרֶ֣שֶׁת אֶת־הָאָ֔רֶץ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם נֹתֵ֥ן לָכֶ֖ם לְרִשְׁתָּֽהּ׃ {פ}
 
 
 Pass through the midst of the camp, and command the people, saying, Prepare your food; for within three days you shall pass over this Yarden, to go in to possess the land, which the Lord your God gives you to possess it.
@@ -180,7 +180,7 @@ Your wives, your little ones, and your cattle, shall remain in the land which Mo
 [https://torahapp.org/share/book/Joshua/r/1:15](https://torahapp.org/share/book/Joshua/r/1:15)
 
 
-עַ֠ד אֲשֶׁר־יָנִ֨יחַ יְהֹוָ֥ה׀לַאֲחֵיכֶם֮ כָּכֶם֒ וְיָרְשׁ֣וּ גַם־הֵ֔מָּה אֶת־הָאָ֕רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֵיכֶ֖ם נֹתֵ֣ן לָהֶ֑ם וְשַׁבְתֶּ֞ם לְאֶ֤רֶץ יְרֻשַּׁתְכֶם֙ וִירִשְׁתֶּ֣ם אוֹתָ֔הּ אֲשֶׁ֣ר**׀** נָתַ֣ן לָכֶ֗ם מֹשֶׁה֙ עֶ֣בֶד יְהֹוָ֔ה בְּעֵ֥בֶר הַיַּרְדֵּ֖ן מִזְרַ֥ח הַשָּֽׁמֶשׁ׃
+עַ֠ד אֲשֶׁר־יָנִ֨יחַ יְהֹוָ֥ה ׀ לַאֲחֵיכֶם֮ כָּכֶם֒ וְיָרְשׁ֣וּ גַם־הֵ֔מָּה אֶת־הָאָ֕רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֵיכֶ֖ם נֹתֵ֣ן לָהֶ֑ם וְשַׁבְתֶּ֞ם לְאֶ֤רֶץ יְרֻשַּׁתְכֶם֙ וִירִשְׁתֶּ֣ם אוֹתָ֔הּ אֲשֶׁ֣ר **׀** נָתַ֣ן לָכֶ֗ם מֹשֶׁה֙ עֶ֣בֶד יְהֹוָ֔ה בְּעֵ֥בֶר הַיַּרְדֵּ֖ן מִזְרַ֥ח הַשָּֽׁמֶשׁ׃
 
 
 until the Lord has given your brethren rest, as he has given you, and they also have possessed the land which the Lord your God gives them: then you shall return to the land of your possession, which Moshe the Lord’s servant gave you on the far side of the Yarden, toward the sunrising, and occupy it.
@@ -213,7 +213,7 @@ As we hearkened to Moshe in all things, so will we hearken to thee: only the Lor
 [https://torahapp.org/share/book/Joshua/r/1:18](https://torahapp.org/share/book/Joshua/r/1:18)
 
 
-כׇּל־אִ֞ישׁ אֲשֶׁר־יַמְרֶ֣ה אֶת־פִּ֗יךָ וְלֹֽא־יִשְׁמַ֧ע אֶת־דְּבָרֶ֛יךָ לְכֹ֥ל אֲשֶׁר־תְּצַוֶּ֖נּוּ יוּמָ֑ת רַ֖ק חֲזַ֥ק וֶאֱמָֽץ׃{פ}
+כׇּל־אִ֞ישׁ אֲשֶׁר־יַמְרֶ֣ה אֶת־פִּ֗יךָ וְלֹֽא־יִשְׁמַ֧ע אֶת־דְּבָרֶ֛יךָ לְכֹ֥ל אֲשֶׁר־תְּצַוֶּ֖נּוּ יוּמָ֑ת רַ֖ק חֲזַ֥ק וֶאֱמָֽץ׃ {פ}
 
 
 Whoever rebels against thy commandment, and will not hearken to thy words in all that thou commandest him, he shall be put to death: only be strong and of a good courage.
@@ -260,7 +260,7 @@ And the king of Yeriĥo sent to Raĥav, saying, Bring forth the men that are com
 [https://torahapp.org/share/book/Joshua/r/2:4](https://torahapp.org/share/book/Joshua/r/2:4)
 
 
-וַתִּקַּ֧ח הָאִשָּׁ֛ה אֶת־שְׁנֵ֥י הָאֲנָשִׁ֖ים וַֽתִּצְפְּנ֑וֹ וַתֹּ֣אמֶר**׀** כֵּ֗ן בָּ֤אוּ אֵלַי֙ הָאֲנָשִׁ֔ים וְלֹ֥א יָדַ֖עְתִּי מֵאַ֥יִן הֵֽמָּה׃
+וַתִּקַּ֧ח הָאִשָּׁ֛ה אֶת־שְׁנֵ֥י הָאֲנָשִׁ֖ים וַֽתִּצְפְּנ֑וֹ וַתֹּ֣אמֶר **׀** כֵּ֗ן בָּ֤אוּ אֵלַי֙ הָאֲנָשִׁ֔ים וְלֹ֥א יָדַ֖עְתִּי מֵאַ֥יִן הֵֽמָּה׃
 
 
 And the woman took the two men, and hid them, and said thus, There came men to me, but I know not from where they were:
@@ -425,7 +425,7 @@ Behold, when we come into the land, thou shalt bind this cord of scarlet thread 
 [https://torahapp.org/share/book/Joshua/r/2:19](https://torahapp.org/share/book/Joshua/r/2:19)
 
 
-וְהָיָ֡ה כֹּ֣ל אֲשֶׁר־יֵצֵא֩ מִדַּלְתֵ֨י בֵיתֵ֧ךְ׀הַח֛וּצָה דָּמ֥וֹ בְרֹאשׁ֖וֹ וַאֲנַ֣חְנוּ נְקִיִּ֑ם וְ֠כֹ֠ל אֲשֶׁ֨ר יִֽהְיֶ֤ה אִתָּךְ֙ בַּבַּ֔יִת דָּמ֣וֹ בְרֹאשֵׁ֔נוּ אִם־יָ֖ד תִּֽהְיֶה־בּֽוֹ׃
+וְהָיָ֡ה כֹּ֣ל אֲשֶׁר־יֵצֵא֩ מִדַּלְתֵ֨י בֵיתֵ֧ךְ ׀ הַח֛וּצָה דָּמ֥וֹ בְרֹאשׁ֖וֹ וַאֲנַ֣חְנוּ נְקִיִּ֑ם וְ֠כֹ֠ל אֲשֶׁ֨ר יִֽהְיֶ֤ה אִתָּךְ֙ בַּבַּ֔יִת דָּמ֣וֹ בְרֹאשֵׁ֔נוּ אִם־יָ֖ד תִּֽהְיֶה־בּֽוֹ׃
 
 
 And it shall be, that whoever shall go out of the doors of thy house into the street, his blood shall be upon his head, and we will be guiltless: and whoever shall be with thee in the house, his blood shall be on our head, if any hand be upon him.
@@ -480,7 +480,7 @@ So the two men returned, and descended from the mountain, and passed over, and c
 [https://torahapp.org/share/book/Joshua/r/2:24](https://torahapp.org/share/book/Joshua/r/2:24)
 
 
-וַיֹּֽאמְרוּ֙ אֶל־יְהוֹשֻׁ֔עַ כִּֽי־נָתַ֧ן יְהֹוָ֛ה בְּיָדֵ֖נוּ אֶת־כׇּל־הָאָ֑רֶץ וְגַם־נָמֹ֛גוּ כׇּל־יֹשְׁבֵ֥י הָאָ֖רֶץ מִפָּנֵֽינוּ׃{ס}
+וַיֹּֽאמְרוּ֙ אֶל־יְהוֹשֻׁ֔עַ כִּֽי־נָתַ֧ן יְהֹוָ֛ה בְּיָדֵ֖נוּ אֶת־כׇּל־הָאָ֑רֶץ וְגַם־נָמֹ֛גוּ כׇּל־יֹשְׁבֵ֥י הָאָ֖רֶץ מִפָּנֵֽינוּ׃ {ס}
 
 
 and they said to Yehoshua, Truly the Lord has delivered all the land into our hands; and moreover all the inhabitants of the country do melt away because of us.
@@ -527,7 +527,7 @@ and they commanded the people, saying, When you see the ark of the covenant of t
 [https://torahapp.org/share/book/Joshua/r/3:4](https://torahapp.org/share/book/Joshua/r/3:4)
 
 
-אַ֣ךְ**׀** רָח֣וֹק יִֽהְיֶ֗ה בֵּֽינֵיכֶם֙ וּבֵנָ֔יו כְּאַלְפַּ֥יִם אַמָּ֖ה בַּמִּדָּ֑ה אַֽל־תִּקְרְב֣וּ אֵלָ֗יו לְמַ֤עַן אֲשֶׁר־תֵּֽדְעוּ֙ אֶת־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר תֵּֽלְכוּ־בָ֔הּ כִּ֣י לֹ֧א עֲבַרְתֶּ֛ם בַּדֶּ֖רֶךְ מִתְּמ֥וֹל שִׁלְשֽׁוֹם׃{פ}
+אַ֣ךְ **׀** רָח֣וֹק יִֽהְיֶ֗ה בֵּֽינֵיכֶם֙ וּבֵנָ֔יו כְּאַלְפַּ֥יִם אַמָּ֖ה בַּמִּדָּ֑ה אַֽל־תִּקְרְב֣וּ אֵלָ֗יו לְמַ֤עַן אֲשֶׁר־תֵּֽדְעוּ֙ אֶת־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר תֵּֽלְכוּ־בָ֔הּ כִּ֣י לֹ֧א עֲבַרְתֶּ֛ם בַּדֶּ֖רֶךְ מִתְּמ֥וֹל שִׁלְשֽׁוֹם׃ {פ}
 
 
 (yet there shall be a space between you and it, about two thousand cubits by measure: come not near to it;) that you may know the way by which you must go: for you have not passed this way heretofore.
@@ -549,7 +549,7 @@ And Yehoshua said to the people, Sanctify yourselves: for to morrow the Lord wil
 [https://torahapp.org/share/book/Joshua/r/3:6](https://torahapp.org/share/book/Joshua/r/3:6)
 
 
-וַיֹּ֤אמֶר יְהוֹשֻׁ֙עַ֙ אֶל־הַכֹּהֲנִ֣ים לֵאמֹ֔ר שְׂאוּ֙ אֶת־אֲר֣וֹן הַבְּרִ֔ית וְעִבְר֖וּ לִפְנֵ֣י הָעָ֑ם וַיִּשְׂאוּ֙ אֶת־אֲר֣וֹן הַבְּרִ֔ית וַיֵּֽלְכ֖וּ לִפְנֵ֥י הָעָֽם׃{ס}
+וַיֹּ֤אמֶר יְהוֹשֻׁ֙עַ֙ אֶל־הַכֹּהֲנִ֣ים לֵאמֹ֔ר שְׂאוּ֙ אֶת־אֲר֣וֹן הַבְּרִ֔ית וְעִבְר֖וּ לִפְנֵ֣י הָעָ֑ם וַיִּשְׂאוּ֙ אֶת־אֲר֣וֹן הַבְּרִ֔ית וַיֵּֽלְכ֖וּ לִפְנֵ֥י הָעָֽם׃ {ס}
 
 
 And Yehoshua spoke to the priests, saying, Take up the ark of the covenant, and pass over before the people. And they took up the ark of the covenant, and went before the people.
@@ -571,7 +571,7 @@ And the Lord said to Yehoshua, This day will I begin to magnify thee in the sigh
 [https://torahapp.org/share/book/Joshua/r/3:8](https://torahapp.org/share/book/Joshua/r/3:8)
 
 
-וְאַתָּ֗ה תְּצַוֶּה֙ אֶת־הַכֹּ֣הֲנִ֔ים נֹֽשְׂאֵ֥י אֲרֽוֹן־הַבְּרִ֖ית לֵאמֹ֑ר כְּבֹאֲכֶ֗ם עַד־קְצֵה֙ מֵ֣י הַיַּרְדֵּ֔ן בַּיַּרְדֵּ֖ן תַּעֲמֹֽדוּ׃{פ}
+וְאַתָּ֗ה תְּצַוֶּה֙ אֶת־הַכֹּ֣הֲנִ֔ים נֹֽשְׂאֵ֥י אֲרֽוֹן־הַבְּרִ֖ית לֵאמֹ֑ר כְּבֹאֲכֶ֗ם עַד־קְצֵה֙ מֵ֣י הַיַּרְדֵּ֔ן בַּיַּרְדֵּ֖ן תַּעֲמֹֽדוּ׃ {פ}
 
 
 And thou shalt command the priests that bear the ark of the covenant, saying, When you are come to the brink of the water of the Yarden, you shall stand still in the Yarden.
@@ -684,7 +684,7 @@ And the priests that bore the ark of the covenant of the Lord stood firm on dry 
 [https://torahapp.org/share/book/Joshua/r/4:1](https://torahapp.org/share/book/Joshua/r/4:1)
 
 
-וַֽיְהִי֙ כַּאֲשֶׁר־תַּ֣מּוּ כׇל־הַגּ֔וֹי לַעֲב֖וֹר אֶת־הַיַּרְדֵּ֑ן{פ}
+וַֽיְהִי֙ כַּאֲשֶׁר־תַּ֣מּוּ כׇל־הַגּ֔וֹי לַעֲב֖וֹר אֶת־הַיַּרְדֵּ֑ן {פ}
 וַיֹּ֣אמֶר יְהֹוָ֔ה אֶל־יְהוֹשֻׁ֖עַ לֵאמֹֽר׃
 
 
@@ -707,7 +707,7 @@ Take you twelve men out of the people, out of every tribe a man,
 [https://torahapp.org/share/book/Joshua/r/4:3](https://torahapp.org/share/book/Joshua/r/4:3)
 
 
-וְצַוּ֣וּ אוֹתָם֮ לֵאמֹר֒ שְׂאֽוּ־לָכֶ֨ם מִזֶּ֜ה מִתּ֣וֹךְ הַיַּרְדֵּ֗ן מִמַּצַּב֙ רַגְלֵ֣י הַכֹּהֲנִ֔ים הָכִ֖ין שְׁתֵּים־עֶשְׂרֵ֣ה אֲבָנִ֑ים וְהַעֲבַרְתֶּ֤ם אוֹתָם֙ עִמָּכֶ֔ם וְהִנַּחְתֶּ֣ם אוֹתָ֔ם בַּמָּל֕וֹן אֲשֶׁר־תָּלִ֥ינוּ ב֖וֹ הַלָּֽיְלָה׃{ס}
+וְצַוּ֣וּ אוֹתָם֮ לֵאמֹר֒ שְׂאֽוּ־לָכֶ֨ם מִזֶּ֜ה מִתּ֣וֹךְ הַיַּרְדֵּ֗ן מִמַּצַּב֙ רַגְלֵ֣י הַכֹּהֲנִ֔ים הָכִ֖ין שְׁתֵּים־עֶשְׂרֵ֣ה אֲבָנִ֑ים וְהַעֲבַרְתֶּ֤ם אוֹתָם֙ עִמָּכֶ֔ם וְהִנַּחְתֶּ֣ם אוֹתָ֔ם בַּמָּל֕וֹן אֲשֶׁר־תָּלִ֥ינוּ ב֖וֹ הַלָּֽיְלָה׃ {ס}
 
 
 and command them, saying, Take you hence out of the midst of the Yarden, out of the place where the priests’ feet stood firm, twelve stones, and you shall carry them over with you, and leave them in the lodging place, where you shall lodge this night.
@@ -817,7 +817,7 @@ And the children of Re᾽uven, and the children of Gad, and half the tribe of Me
 [https://torahapp.org/share/book/Joshua/r/4:13](https://torahapp.org/share/book/Joshua/r/4:13)
 
 
-כְּאַרְבָּעִ֥ים אֶ֖לֶף חֲלוּצֵ֣י הַצָּבָ֑א עָבְר֞וּ לִפְנֵ֤י יְהֹוָה֙ לַמִּלְחָמָ֔ה אֶ֖ל עַֽרְב֥וֹת יְרִיחֽוֹ׃{ס}
+כְּאַרְבָּעִ֥ים אֶ֖לֶף חֲלוּצֵ֣י הַצָּבָ֑א עָבְר֞וּ לִפְנֵ֤י יְהֹוָה֙ לַמִּלְחָמָ֔ה אֶ֖ל עַֽרְב֥וֹת יְרִיחֽוֹ׃ {ס}
 
 
 about forty thousand prepared for war passed over before the Lord to battle, to the plains of Yeriĥo.
@@ -828,7 +828,7 @@ about forty thousand prepared for war passed over before the Lord to battle, to 
 [https://torahapp.org/share/book/Joshua/r/4:14](https://torahapp.org/share/book/Joshua/r/4:14)
 
 
-בַּיּ֣וֹם הַה֗וּא גִּדַּ֤ל יְהֹוָה֙ אֶת־יְהוֹשֻׁ֔עַ בְּעֵינֵ֖י כׇּל־יִשְׂרָאֵ֑ל וַיִּֽרְא֣וּ אֹת֔וֹ כַּאֲשֶׁ֛ר יָֽרְא֥וּ אֶת־מֹשֶׁ֖ה כׇּל־יְמֵ֥י חַיָּֽיו׃{פ}
+בַּיּ֣וֹם הַה֗וּא גִּדַּ֤ל יְהֹוָה֙ אֶת־יְהוֹשֻׁ֔עַ בְּעֵינֵ֖י כׇּל־יִשְׂרָאֵ֑ל וַיִּֽרְא֣וּ אֹת֔וֹ כַּאֲשֶׁ֛ר יָֽרְא֥וּ אֶת־מֹשֶׁ֖ה כׇּל־יְמֵ֥י חַיָּֽיו׃ {פ}
 
 
 On that day the Lord magnified Yehoshua in the sight of all Yisra᾽el; and they feared him, as they feared Moshe, all the days of his life.
@@ -938,7 +938,7 @@ For the Lord your God dried up the waters of the Yarden from before you, until y
 [https://torahapp.org/share/book/Joshua/r/4:24](https://torahapp.org/share/book/Joshua/r/4:24)
 
 
-לְ֠מַ֠עַן דַּ֜עַת כׇּל־עַמֵּ֤י הָאָ֙רֶץ֙ אֶת־יַ֣ד יְהֹוָ֔ה כִּ֥י חֲזָקָ֖ה הִ֑יא לְמַ֧עַן יְרָאתֶ֛ם אֶת־יְהֹוָ֥ה אֱלֹהֵיכֶ֖ם כׇּל־הַיָּמִֽים׃{פ}
+לְ֠מַ֠עַן דַּ֜עַת כׇּל־עַמֵּ֤י הָאָ֙רֶץ֙ אֶת־יַ֣ד יְהֹוָ֔ה כִּ֥י חֲזָקָ֖ה הִ֑יא לְמַ֧עַן יְרָאתֶ֛ם אֶת־יְהֹוָ֥ה אֱלֹהֵיכֶ֖ם כׇּל־הַיָּמִֽים׃ {פ}
 
 
 that all the people of the earth might know the hand of the Lord, that it is mighty: that you might fear the Lord your God forever.
@@ -952,7 +952,7 @@ that all the people of the earth might know the hand of the Lord, that it is mig
 [https://torahapp.org/share/book/Joshua/r/5:1](https://torahapp.org/share/book/Joshua/r/5:1)
 
 
-וַיְהִ֣י כִשְׁמֹ֣עַ כׇּל־מַלְכֵ֣י הָאֱמֹרִ֡י אֲשֶׁר֩ בְּעֵ֨בֶר הַיַּרְדֵּ֜ן יָ֗מָּה וְכׇל־מַלְכֵ֤י הַֽכְּנַעֲנִי֙ אֲשֶׁ֣ר עַל־הַיָּ֔ם אֵ֠ת אֲשֶׁר־הוֹבִ֨ישׁ יְהֹוָ֜ה אֶת־מֵ֧י הַיַּרְדֵּ֛ן מִפְּנֵ֥י בְנֵי־יִשְׂרָאֵ֖ל עַד־[עׇבְרָ֑ם] (עברנו) וַיִּמַּ֣ס לְבָבָ֗ם וְלֹא־הָ֨יָה בָ֥ם עוֹד֙ ר֔וּחַ מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וַיְהִ֣י כִשְׁמֹ֣עַ כׇּל־מַלְכֵ֣י הָאֱמֹרִ֡י אֲשֶׁר֩ בְּעֵ֨בֶר הַיַּרְדֵּ֜ן יָ֗מָּה וְכׇל־מַלְכֵ֤י הַֽכְּנַעֲנִי֙ אֲשֶׁ֣ר עַל־הַיָּ֔ם אֵ֠ת אֲשֶׁר־הוֹבִ֨ישׁ יְהֹוָ֜ה אֶת־מֵ֧י הַיַּרְדֵּ֛ן מִפְּנֵ֥י בְנֵי־יִשְׂרָאֵ֖ל עַד־[עׇבְרָ֑ם] (עברנו) וַיִּמַּ֣ס לְבָבָ֗ם וְלֹא־הָ֨יָה בָ֥ם עוֹד֙ ר֔וּחַ מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 And it came to pass, when all the kings of the Emori, who were on the side of the Yarden westward, and all the kings of the Kena῾ani, who were by the sea, heard that the Lord had dried up the waters of the Yarden from before the children of Yisra᾽el, until they were passed over, that their heart melted, neither was there spirit in them any more, because of the children of Yisra᾽el.
@@ -985,7 +985,7 @@ And Yehoshua made flint knives, and circumcised the children of Yisra᾽el at th
 [https://torahapp.org/share/book/Joshua/r/5:4](https://torahapp.org/share/book/Joshua/r/5:4)
 
 
-וְזֶ֥ה הַדָּבָ֖ר אֲשֶׁר־מָ֣ל יְהוֹשֻׁ֑עַ כׇּל־הָעָ֣ם הַיֹּצֵא֩ מִמִּצְרַ֨יִם הַזְּכָרִ֜ים כֹּ֣ל**׀** אַנְשֵׁ֣י הַמִּלְחָמָ֗ה מֵ֤תוּ בַמִּדְבָּר֙ בַּדֶּ֔רֶךְ בְּצֵאתָ֖ם מִמִּצְרָֽיִם׃
+וְזֶ֥ה הַדָּבָ֖ר אֲשֶׁר־מָ֣ל יְהוֹשֻׁ֑עַ כׇּל־הָעָ֣ם הַיֹּצֵא֩ מִמִּצְרַ֨יִם הַזְּכָרִ֜ים כֹּ֣ל **׀** אַנְשֵׁ֣י הַמִּלְחָמָ֗ה מֵ֤תוּ בַמִּדְבָּר֙ בַּדֶּ֔רֶךְ בְּצֵאתָ֖ם מִמִּצְרָֽיִם׃
 
 
 And this is the cause why Yehoshua did circumcise: All the people that came out of Miżrayim, that were males, all the men of war, died in the wilderness by the way, after they came out of Miżrayim.
@@ -1007,7 +1007,7 @@ Now all the people that came out were circumcised: but all the people that were 
 [https://torahapp.org/share/book/Joshua/r/5:6](https://torahapp.org/share/book/Joshua/r/5:6)
 
 
-כִּ֣י**׀** אַרְבָּעִ֣ים שָׁנָ֗ה הָלְכ֣וּ בְנֵֽי־יִשְׂרָאֵל֮ בַּמִּדְבָּר֒ עַד־תֹּ֨ם כׇּל־הַגּ֜וֹי אַנְשֵׁ֤י הַמִּלְחָמָה֙ הַיֹּצְאִ֣ים מִמִּצְרַ֔יִם אֲשֶׁ֥ר לֹא־שָׁמְע֖וּ בְּק֣וֹל יְהֹוָ֑ה אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לָהֶ֔ם לְבִלְתִּ֞י הַרְאוֹתָ֣ם אֶת־הָאָ֗רֶץ אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֤ה לַֽאֲבוֹתָם֙ לָ֣תֶת לָ֔נוּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃
+כִּ֣י **׀** אַרְבָּעִ֣ים שָׁנָ֗ה הָלְכ֣וּ בְנֵֽי־יִשְׂרָאֵל֮ בַּמִּדְבָּר֒ עַד־תֹּ֨ם כׇּל־הַגּ֜וֹי אַנְשֵׁ֤י הַמִּלְחָמָה֙ הַיֹּצְאִ֣ים מִמִּצְרַ֔יִם אֲשֶׁ֥ר לֹא־שָׁמְע֖וּ בְּק֣וֹל יְהֹוָ֑ה אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לָהֶ֔ם לְבִלְתִּ֞י הַרְאוֹתָ֣ם אֶת־הָאָ֗רֶץ אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֤ה לַֽאֲבוֹתָם֙ לָ֣תֶת לָ֔נוּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃
 
 
 For the children of Yisra᾽el walked forty years in the wilderness, till all the people that were men of war, who came out of Miżrayim, were consumed, because they obeyed not the voice of the Lord: to whom the Lord swore that he would not show them the land, which the Lord swore to their fathers that he would give us, a land flowing with milk and honey.
@@ -1029,7 +1029,7 @@ And their children, whom he raised up in their stead, them Yehoshua circumcised:
 [https://torahapp.org/share/book/Joshua/r/5:8](https://torahapp.org/share/book/Joshua/r/5:8)
 
 
-וַיְהִ֛י כַּאֲשֶׁר־תַּ֥מּוּ כׇל־הַגּ֖וֹי לְהִמּ֑וֹל וַיֵּשְׁב֥וּ תַחְתָּ֛ם בַּֽמַּחֲנֶ֖ה עַ֥ד חֲיוֹתָֽם׃{פ}
+וַיְהִ֛י כַּאֲשֶׁר־תַּ֥מּוּ כׇל־הַגּ֖וֹי לְהִמּ֑וֹל וַיֵּשְׁב֥וּ תַחְתָּ֛ם בַּֽמַּחֲנֶ֖ה עַ֥ד חֲיוֹתָֽם׃ {פ}
 
 
 And it came to pass, when they had finished circumcising all the people, that they abode in their places in the camp, till they were recovered.
@@ -1073,7 +1073,7 @@ And they did eat of the corn of the land on the morrow after the passover, unlea
 [https://torahapp.org/share/book/Joshua/r/5:12](https://torahapp.org/share/book/Joshua/r/5:12)
 
 
-וַיִּשְׁבֹּ֨ת הַמָּ֜ן מִֽמׇּחֳרָ֗ת בְּאׇכְלָם֙ מֵעֲב֣וּר הָאָ֔רֶץ וְלֹא־הָ֥יָה ע֛וֹד לִבְנֵ֥י יִשְׂרָאֵ֖ל מָ֑ן וַיֹּאכְל֗וּ מִתְּבוּאַת֙ אֶ֣רֶץ כְּנַ֔עַן בַּשָּׁנָ֖ה הַהִֽיא׃{ס}
+וַיִּשְׁבֹּ֨ת הַמָּ֜ן מִֽמׇּחֳרָ֗ת בְּאׇכְלָם֙ מֵעֲב֣וּר הָאָ֔רֶץ וְלֹא־הָ֥יָה ע֛וֹד לִבְנֵ֥י יִשְׂרָאֵ֖ל מָ֑ן וַיֹּאכְל֗וּ מִתְּבוּאַת֙ אֶ֣רֶץ כְּנַ֔עַן בַּשָּׁנָ֖ה הַהִֽיא׃ {ס}
 
 
 And the manna ceased on the morrow when they ate of the corn of the land; neither had the children of Yisra᾽el manna any more; but they did eat of the produce of the land of Kena῾an that year.
@@ -1095,7 +1095,7 @@ And it came to pass, when Yehoshua was by Yeriĥo, that he lifted up his eyes an
 [https://torahapp.org/share/book/Joshua/r/5:14](https://torahapp.org/share/book/Joshua/r/5:14)
 
 
-וַיֹּ֣אמֶר**׀** לֹ֗א כִּ֛י אֲנִ֥י שַׂר־צְבָֽא־יְהֹוָ֖ה עַתָּ֣ה בָ֑אתִי וַיִּפֹּל֩ יְהוֹשֻׁ֨עַ אֶל־פָּנָ֥יו אַ֙רְצָה֙ וַיִּשְׁתָּ֔חוּ וַיֹּ֣אמֶר ל֔וֹ מָ֥ה אֲדֹנִ֖י מְדַבֵּ֥ר אֶל־עַבְדּֽוֹ׃
+וַיֹּ֣אמֶר **׀** לֹ֗א כִּ֛י אֲנִ֥י שַׂר־צְבָֽא־יְהֹוָ֖ה עַתָּ֣ה בָ֑אתִי וַיִּפֹּל֩ יְהוֹשֻׁ֨עַ אֶל־פָּנָ֥יו אַ֙רְצָה֙ וַיִּשְׁתָּ֔חוּ וַיֹּ֣אמֶר ל֔וֹ מָ֥ה אֲדֹנִ֖י מְדַבֵּ֥ר אֶל־עַבְדּֽוֹ׃
 
 
 And he said, No: but I am captain of the host of the Lord, I am now come. And Yehoshua fell on his face to the earth, and bowed down, and said to him, What says my lord to his servant?
@@ -1120,7 +1120,7 @@ And the captain of the Lord’s host said to Yehoshua, Put off thy shoe from off
 [https://torahapp.org/share/book/Joshua/r/6:1](https://torahapp.org/share/book/Joshua/r/6:1)
 
 
-וִֽירִיחוֹ֙ סֹגֶ֣רֶת וּמְסֻגֶּ֔רֶת מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֥ין יוֹצֵ֖א וְאֵ֥ין בָּֽא׃{ס}
+וִֽירִיחוֹ֙ סֹגֶ֣רֶת וּמְסֻגֶּ֔רֶת מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֥ין יוֹצֵ֖א וְאֵ֥ין בָּֽא׃ {ס}
 
 
 Now Yeriĥo was closely shut up because of the children of Yisra᾽el: none went out, and none came in.
@@ -1164,7 +1164,7 @@ And seven priests shall bear before the ark seven shofarot of rams’ horns: and
 [https://torahapp.org/share/book/Joshua/r/6:5](https://torahapp.org/share/book/Joshua/r/6:5)
 
 
-וְהָיָ֞ה בִּמְשֹׁ֣ךְ**׀** בְּקֶ֣רֶן הַיּוֹבֵ֗ל (בשמעכם) [כְּשׇׁמְעֲכֶם֙] אֶת־ק֣וֹל הַשּׁוֹפָ֔ר יָרִ֥יעוּ כׇל־הָעָ֖ם תְּרוּעָ֣ה גְדוֹלָ֑ה וְנָ֨פְלָ֜ה חוֹמַ֤ת הָעִיר֙ תַּחְתֶּ֔יהָ וְעָל֥וּ הָעָ֖ם אִ֥ישׁ נֶגְדּֽוֹ׃
+וְהָיָ֞ה בִּמְשֹׁ֣ךְ **׀** בְּקֶ֣רֶן הַיּוֹבֵ֗ל (בשמעכם) [כְּשׇׁמְעֲכֶם֙] אֶת־ק֣וֹל הַשּׁוֹפָ֔ר יָרִ֥יעוּ כׇל־הָעָ֖ם תְּרוּעָ֣ה גְדוֹלָ֑ה וְנָ֨פְלָ֜ה חוֹמַ֤ת הָעִיר֙ תַּחְתֶּ֔יהָ וְעָל֥וּ הָעָ֖ם אִ֥ישׁ נֶגְדּֽוֹ׃
 
 
 And it shall come to pass, that when they make a long blast with the ram’s horn, when you hear the sound of the shofar, all the people shall shout with a great shout; and the wall of the city shall fall down flat, and the people shall go up every man straight before him.
@@ -1230,7 +1230,7 @@ And Yehoshua had commanded the people, saying, You shall not shout, nor make any
 [https://torahapp.org/share/book/Joshua/r/6:11](https://torahapp.org/share/book/Joshua/r/6:11)
 
 
-וַיַּסֵּ֤ב אֲרוֹן־יְהֹוָה֙ אֶת־הָעִ֔יר הַקֵּ֖ף פַּ֣עַם אֶחָ֑ת וַיָּבֹ֙אוּ֙ הַֽמַּחֲנֶ֔ה וַיָּלִ֖ינוּ בַּֽמַּחֲנֶֽה׃{פ}
+וַיַּסֵּ֤ב אֲרוֹן־יְהֹוָה֙ אֶת־הָעִ֔יר הַקֵּ֖ף פַּ֣עַם אֶחָ֑ת וַיָּבֹ֙אוּ֙ הַֽמַּחֲנֶ֔ה וַיָּלִ֖ינוּ בַּֽמַּחֲנֶֽה׃ {פ}
 
 
 So the ark of the Lord compassed the city, going about it once: and they came to the camp, and spent the night in the camp.
@@ -1274,7 +1274,7 @@ And the second day they went round the city once, and returned to the camp: so t
 [https://torahapp.org/share/book/Joshua/r/6:15](https://torahapp.org/share/book/Joshua/r/6:15)
 
 
-וַיְהִ֣י**׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיַּשְׁכִּ֙מוּ֙ כַּעֲל֣וֹת הַשַּׁ֔חַר וַיָּסֹ֧בּוּ אֶת־הָעִ֛יר כַּמִּשְׁפָּ֥ט הַזֶּ֖ה שֶׁ֣בַע פְּעָמִ֑ים רַ֚ק בַּיּ֣וֹם הַה֔וּא סָבְב֥וּ אֶת־הָעִ֖יר שֶׁ֥בַע פְּעָמִֽים׃
+וַיְהִ֣י **׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיַּשְׁכִּ֙מוּ֙ כַּעֲל֣וֹת הַשַּׁ֔חַר וַיָּסֹ֧בּוּ אֶת־הָעִ֛יר כַּמִּשְׁפָּ֥ט הַזֶּ֖ה שֶׁ֣בַע פְּעָמִ֑ים רַ֚ק בַּיּ֣וֹם הַה֔וּא סָבְב֥וּ אֶת־הָעִ֖יר שֶׁ֥בַע פְּעָמִֽים׃
 
 
 And it came to pass on the seventh day, that they rose early about the dawning of the day, and went round the city after the same manner seven times: only on that day they went round the city seven times.
@@ -1318,7 +1318,7 @@ But as for you, keep away from the devoted things, lest you make yourselves accu
 [https://torahapp.org/share/book/Joshua/r/6:19](https://torahapp.org/share/book/Joshua/r/6:19)
 
 
-וְכֹ֣ל**׀** כֶּ֣סֶף וְזָהָ֗ב וּכְלֵ֤י נְחֹ֙שֶׁת֙ וּבַרְזֶ֔ל קֹ֥דֶשׁ ה֖וּא לַיהֹוָ֑ה אוֹצַ֥ר יְהֹוָ֖ה יָבֽוֹא׃
+וְכֹ֣ל **׀** כֶּ֣סֶף וְזָהָ֗ב וּכְלֵ֤י נְחֹ֙שֶׁת֙ וּבַרְזֶ֔ל קֹ֥דֶשׁ ה֖וּא לַיהֹוָ֑ה אוֹצַ֥ר יְהֹוָ֖ה יָבֽוֹא׃
 
 
 But all the silver, and gold, and vessels of brass and iron, are consecrated to the Lord: they shall come into the treasury of the Lord.
@@ -1373,7 +1373,7 @@ And the young men that were spies went in, and brought out Raĥav, and her fathe
 [https://torahapp.org/share/book/Joshua/r/6:24](https://torahapp.org/share/book/Joshua/r/6:24)
 
 
-וְהָעִ֛יר שָׂרְפ֥וּ בָאֵ֖שׁ וְכׇל־אֲשֶׁר־בָּ֑הּ רַ֣ק**׀** הַכֶּ֣סֶף וְהַזָּהָ֗ב וּכְלֵ֤י הַנְּחֹ֙שֶׁת֙ וְהַבַּרְזֶ֔ל נָתְנ֖וּ אוֹצַ֥ר בֵּית־יְהֹוָֽה׃
+וְהָעִ֛יר שָׂרְפ֥וּ בָאֵ֖שׁ וְכׇל־אֲשֶׁר־בָּ֑הּ רַ֣ק **׀** הַכֶּ֣סֶף וְהַזָּהָ֗ב וּכְלֵ֤י הַנְּחֹ֙שֶׁת֙ וְהַבַּרְזֶ֔ל נָתְנ֖וּ אוֹצַ֥ר בֵּית־יְהֹוָֽה׃
 
 
 And they burnt the city with fire, and all that was in it: only the silver, and the gold, and the vessels of brass and of iron, they put into the treasury of the house of the Lord.
@@ -1384,7 +1384,7 @@ And they burnt the city with fire, and all that was in it: only the silver, and 
 [https://torahapp.org/share/book/Joshua/r/6:25](https://torahapp.org/share/book/Joshua/r/6:25)
 
 
-וְֽאֶת־רָחָ֣ב הַ֠זּוֹנָ֠ה וְאֶת־בֵּ֨ית אָבִ֤יהָ וְאֶת־כׇּל־אֲשֶׁר־לָהּ֙ הֶחֱיָ֣ה יְהוֹשֻׁ֔עַ וַתֵּ֙שֶׁב֙ בְּקֶ֣רֶב יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֤י הֶחְבִּ֙יאָה֙ אֶת־הַמַּלְאָכִ֔ים אֲשֶׁר־שָׁלַ֥ח יְהוֹשֻׁ֖עַ לְרַגֵּ֥ל אֶת־יְרִיחֽוֹ׃{פ}
+וְֽאֶת־רָחָ֣ב הַ֠זּוֹנָ֠ה וְאֶת־בֵּ֨ית אָבִ֤יהָ וְאֶת־כׇּל־אֲשֶׁר־לָהּ֙ הֶחֱיָ֣ה יְהוֹשֻׁ֔עַ וַתֵּ֙שֶׁב֙ בְּקֶ֣רֶב יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֤י הֶחְבִּ֙יאָה֙ אֶת־הַמַּלְאָכִ֔ים אֲשֶׁר־שָׁלַ֥ח יְהוֹשֻׁ֖עַ לְרַגֵּ֥ל אֶת־יְרִיחֽוֹ׃ {פ}
 
 
 And Yehoshua saved Raĥav the harlot alive, and her father’s household, and all that she had; and she dwelt in Yisra᾽el to this very day; because she hid the messengers, whom Yehoshua sent to spy out Yeriĥo.
@@ -1395,7 +1395,7 @@ And Yehoshua saved Raĥav the harlot alive, and her father’s household, and al
 [https://torahapp.org/share/book/Joshua/r/6:26](https://torahapp.org/share/book/Joshua/r/6:26)
 
 
-וַיַּשְׁבַּ֣ע יְהוֹשֻׁ֔עַ בָּעֵ֥ת הַהִ֖יא לֵאמֹ֑ר אָר֨וּר הָאִ֜ישׁ לִפְנֵ֣י יְהֹוָ֗ה אֲשֶׁ֤ר יָקוּם֙ וּבָנָ֞ה אֶת־הָעִ֤יר הַזֹּאת֙ אֶת־יְרִיח֔וֹ בִּבְכֹר֣וֹ יְיַסְּדֶ֔נָּה וּבִצְעִיר֖וֹ יַצִּ֥יב דְּלָתֶֽיהָ׃{ס}
+וַיַּשְׁבַּ֣ע יְהוֹשֻׁ֔עַ בָּעֵ֥ת הַהִ֖יא לֵאמֹ֑ר אָר֨וּר הָאִ֜ישׁ לִפְנֵ֣י יְהֹוָ֗ה אֲשֶׁ֤ר יָקוּם֙ וּבָנָ֞ה אֶת־הָעִ֤יר הַזֹּאת֙ אֶת־יְרִיח֔וֹ בִּבְכֹר֣וֹ יְיַסְּדֶ֔נָּה וּבִצְעִיר֖וֹ יַצִּ֥יב דְּלָתֶֽיהָ׃ {ס}
 
 
 And Yehoshua charged them at that time by oath, saying, Cursed be the man before the Lord, that rises up to build this city Yeriĥo: he shall lay its foundation with his firstborn, and with his youngest son shall he set up the gates of it.
@@ -1420,7 +1420,7 @@ So the Lord was with Yehoshua; and his fame was throughout all the country.
 [https://torahapp.org/share/book/Joshua/r/7:1](https://torahapp.org/share/book/Joshua/r/7:1)
 
 
-וַיִּמְעֲל֧וּ בְנֵי־יִשְׂרָאֵ֛ל מַ֖עַל בַּחֵ֑רֶם וַיִּקַּ֡ח עָכָ֣ן בֶּן־כַּרְמִי֩ בֶן־זַבְדִּ֨י בֶן־זֶ֜רַח לְמַטֵּ֤ה יְהוּדָה֙ מִן־הַחֵ֔רֶם וַיִּֽחַר־אַ֥ף יְהֹוָ֖ה בִּבְנֵ֥י יִשְׂרָאֵֽל׃{ס}
+וַיִּמְעֲל֧וּ בְנֵי־יִשְׂרָאֵ֛ל מַ֖עַל בַּחֵ֑רֶם וַיִּקַּ֡ח עָכָ֣ן בֶּן־כַּרְמִי֩ בֶן־זַבְדִּ֨י בֶן־זֶ֜רַח לְמַטֵּ֤ה יְהוּדָה֙ מִן־הַחֵ֔רֶם וַיִּֽחַר־אַ֥ף יְהֹוָ֖ה בִּבְנֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 But the children of Yisra᾽el committed a trespass in regard to the devoted property: for ῾Akhan, the son of Karmi the son of Zavdi, the son of Zeraĥ, of the tribe of Yehuda, took of the devoted things: and the anger of the Lord burned against the children of Yisra᾽el.
@@ -1486,7 +1486,7 @@ And Yehoshua rent his clothes, and fell to the earth upon his face before the ar
 [https://torahapp.org/share/book/Joshua/r/7:7](https://torahapp.org/share/book/Joshua/r/7:7)
 
 
-וַיֹּ֨אמֶר יְהוֹשֻׁ֜עַ אֲהָ֣הּ**׀** אֲדֹנָ֣י יֱהֹוִ֗ה לָ֠מָה הֵעֲבַ֨רְתָּ הַעֲבִ֜יר אֶת־הָעָ֤ם הַזֶּה֙ אֶת־הַיַּרְדֵּ֔ן לָתֵ֥ת אֹתָ֛נוּ בְּיַ֥ד הָאֱמֹרִ֖י לְהַאֲבִידֵ֑נוּ וְלוּ֙ הוֹאַ֣לְנוּ וַנֵּ֔שֶׁב בְּעֵ֖בֶר הַיַּרְדֵּֽן׃
+וַיֹּ֨אמֶר יְהוֹשֻׁ֜עַ אֲהָ֣הּ **׀** אֲדֹנָ֣י יֱהֹוִ֗ה לָ֠מָה הֵעֲבַ֨רְתָּ הַעֲבִ֜יר אֶת־הָעָ֤ם הַזֶּה֙ אֶת־הַיַּרְדֵּ֔ן לָתֵ֥ת אֹתָ֛נוּ בְּיַ֥ד הָאֱמֹרִ֖י לְהַאֲבִידֵ֑נוּ וְלוּ֙ הוֹאַ֣לְנוּ וַנֵּ֔שֶׁב בְּעֵ֖בֶר הַיַּרְדֵּֽן׃
 
 
 And Yehoshua said, Alas, O Lord God, why didst Thou bring this people over the Yarden, to deliver us into the hand of the Emori, to destroy us? would we had been content, and had remained on the other side of the Yarden!
@@ -1695,7 +1695,7 @@ And Yehoshua said, Why hast thou brought trouble on us? the Lord shall trouble t
 [https://torahapp.org/share/book/Joshua/r/7:26](https://torahapp.org/share/book/Joshua/r/7:26)
 
 
-וַיָּקִ֨ימוּ עָלָ֜יו גַּל־אֲבָנִ֣ים גָּד֗וֹל עַ֚ד הַיּ֣וֹם הַזֶּ֔ה וַיָּ֥שׇׁב יְהֹוָ֖ה מֵחֲר֣וֹן אַפּ֑וֹ עַל־כֵּ֠ן קָרָ֞א שֵׁ֣ם הַמָּק֤וֹם הַהוּא֙ עֵ֣מֶק עָכ֔וֹר עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וַיָּקִ֨ימוּ עָלָ֜יו גַּל־אֲבָנִ֣ים גָּד֗וֹל עַ֚ד הַיּ֣וֹם הַזֶּ֔ה וַיָּ֥שׇׁב יְהֹוָ֖ה מֵחֲר֣וֹן אַפּ֑וֹ עַל־כֵּ֠ן קָרָ֞א שֵׁ֣ם הַמָּק֤וֹם הַהוּא֙ עֵ֣מֶק עָכ֔וֹר עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 And they raised over him a great heap of stones to this day. So the Lord turned from the fierceness of his anger. Therefore the name of that place was called, The valley of ῾Akhor, to this very day.
@@ -1709,7 +1709,7 @@ And they raised over him a great heap of stones to this day. So the Lord turned 
 [https://torahapp.org/share/book/Joshua/r/8:1](https://torahapp.org/share/book/Joshua/r/8:1)
 
 
-וַיֹּ֨אמֶר יְהֹוָ֤ה אֶל־יְהוֹשֻׁ֙עַ֙ אַל־תִּירָ֣א וְאַל־תֵּחָ֔ת קַ֣ח עִמְּךָ֗ אֵ֚ת כׇּל־עַ֣ם הַמִּלְחָמָ֔ה וְק֖וּם עֲלֵ֣ה הָעָ֑י רְאֵ֣ה**׀** נָתַ֣תִּי בְיָדְךָ֗ אֶת־מֶ֤לֶךְ הָעַי֙ וְאֶת־עַמּ֔וֹ וְאֶת־עִיר֖וֹ וְאֶת־אַרְצֽוֹ׃
+וַיֹּ֨אמֶר יְהֹוָ֤ה אֶל־יְהוֹשֻׁ֙עַ֙ אַל־תִּירָ֣א וְאַל־תֵּחָ֔ת קַ֣ח עִמְּךָ֗ אֵ֚ת כׇּל־עַ֣ם הַמִּלְחָמָ֔ה וְק֖וּם עֲלֵ֣ה הָעָ֑י רְאֵ֣ה **׀** נָתַ֣תִּי בְיָדְךָ֗ אֶת־מֶ֤לֶךְ הָעַי֙ וְאֶת־עַמּ֔וֹ וְאֶת־עִיר֖וֹ וְאֶת־אַרְצֽוֹ׃
 
 
 And the Lord said to Yehoshua, Fear not, nor be dismayed: take all the people of war with thee, and arise, go up to ῾Ay: see I have given into thy hand the king of ῾Ay: and his people, and his city, and his land:
@@ -1885,7 +1885,7 @@ And all the people that were in ῾Ay were called out to pursue after them: and 
 [https://torahapp.org/share/book/Joshua/r/8:17](https://torahapp.org/share/book/Joshua/r/8:17)
 
 
-וְלֹא־נִשְׁאַ֣ר אִ֗ישׁ בָּעַי֙ וּבֵ֣ית אֵ֔ל אֲשֶׁ֥ר לֹא־יָצְא֖וּ אַחֲרֵ֣י יִשְׂרָאֵ֑ל וַיַּעַזְב֤וּ אֶת־הָעִיר֙ פְּתוּחָ֔ה וַֽיִּרְדְּפ֖וּ אַחֲרֵ֥י יִשְׂרָאֵֽל׃{פ}
+וְלֹא־נִשְׁאַ֣ר אִ֗ישׁ בָּעַי֙ וּבֵ֣ית אֵ֔ל אֲשֶׁ֥ר לֹא־יָצְא֖וּ אַחֲרֵ֣י יִשְׂרָאֵ֑ל וַיַּעַזְב֤וּ אֶת־הָעִיר֙ פְּתוּחָ֔ה וַֽיִּרְדְּפ֖וּ אַחֲרֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 And there was not a man left in ῾Ay or Bet-el, that went not out after Yisra᾽el: and they left the city unguarded, and pursued after Yisra᾽el.
@@ -2017,7 +2017,7 @@ And Yehoshua burnt ῾Ay, and made it a perpetual mound, a desolation to this da
 [https://torahapp.org/share/book/Joshua/r/8:29](https://torahapp.org/share/book/Joshua/r/8:29)
 
 
-וְאֶת־מֶ֧לֶךְ הָעַ֛י תָּלָ֥ה עַל־הָעֵ֖ץ עַד־עֵ֣ת הָעָ֑רֶב וּכְב֣וֹא הַשֶּׁ֩מֶשׁ֩ צִוָּ֨ה יְהוֹשֻׁ֜עַ וַיֹּרִ֧ידוּ אֶת־נִבְלָת֣וֹ מִן־הָעֵ֗ץ וַיַּשְׁלִ֤יכוּ אוֹתָהּ֙ אֶל־פֶּ֙תַח֙ שַׁ֣עַר הָעִ֔יר וַיָּקִ֤ימוּ עָלָיו֙ גַּל־אֲבָנִ֣ים גָּד֔וֹל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וְאֶת־מֶ֧לֶךְ הָעַ֛י תָּלָ֥ה עַל־הָעֵ֖ץ עַד־עֵ֣ת הָעָ֑רֶב וּכְב֣וֹא הַשֶּׁ֩מֶשׁ֩ צִוָּ֨ה יְהוֹשֻׁ֜עַ וַיֹּרִ֧ידוּ אֶת־נִבְלָת֣וֹ מִן־הָעֵ֗ץ וַיַּשְׁלִ֤יכוּ אוֹתָהּ֙ אֶל־פֶּ֙תַח֙ שַׁ֣עַר הָעִ֔יר וַיָּקִ֤ימוּ עָלָיו֙ גַּל־אֲבָנִ֣ים גָּד֔וֹל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 And the king of ῾Ay he hanged on a tree until evening: and as soon as the sun was down, Yehoshua commanded that they should take his carcass down from the tree, and cast it at the entrance of the gate of the city, and raise over it a great heap of stones, to this day.
@@ -2061,7 +2061,7 @@ And he wrote there upon the stones a copy of the Tora of Moshe, which he wrote i
 [https://torahapp.org/share/book/Joshua/r/8:33](https://torahapp.org/share/book/Joshua/r/8:33)
 
 
-וְכׇל־יִשְׂרָאֵ֡ל וּזְקֵנָ֡יו וְשֹׁטְרִ֣ים׀וְשֹׁפְטָ֡יו עֹמְדִ֣ים מִזֶּ֣ה׀וּמִזֶּ֣ה׀לָאָר֡וֹן נֶ֩גֶד֩ הַכֹּהֲנִ֨ים הַלְוִיִּ֜ם נֹשְׂאֵ֣י**׀** אֲר֣וֹן בְּרִית־יְהֹוָ֗ה כַּגֵּר֙ כָּאֶזְרָ֔ח חֶצְיוֹ֙ אֶל־מ֣וּל הַר־גְּרִזִ֔ים וְהַחֶצְי֖וֹ אֶל־מ֣וּל הַר־עֵיבָ֑ל כַּאֲשֶׁ֨ר צִוָּ֜ה מֹשֶׁ֣ה עֶבֶד־יְהֹוָ֗ה לְבָרֵ֛ךְ אֶת־הָעָ֥ם יִשְׂרָאֵ֖ל בָּרִאשֹׁנָֽה׃
+וְכׇל־יִשְׂרָאֵ֡ל וּזְקֵנָ֡יו וְשֹׁטְרִ֣ים ׀ וְשֹׁפְטָ֡יו עֹמְדִ֣ים מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀ לָאָר֡וֹן נֶ֩גֶד֩ הַכֹּהֲנִ֨ים הַלְוִיִּ֜ם נֹשְׂאֵ֣י **׀** אֲר֣וֹן בְּרִית־יְהֹוָ֗ה כַּגֵּר֙ כָּאֶזְרָ֔ח חֶצְיוֹ֙ אֶל־מ֣וּל הַר־גְּרִזִ֔ים וְהַחֶצְי֖וֹ אֶל־מ֣וּל הַר־עֵיבָ֑ל כַּאֲשֶׁ֨ר צִוָּ֜ה מֹשֶׁ֣ה עֶבֶד־יְהֹוָ֗ה לְבָרֵ֛ךְ אֶת־הָעָ֥ם יִשְׂרָאֵ֖ל בָּרִאשֹׁנָֽה׃
 
 
 And all Yisra᾽el, and their elders, and officers, and their judges, stood on this side the ark and on that side before the priests the Levites who bore the ark of the covenant of the Lord, both stranger, and native born; half of them over against mount Gerizzim, and half of them over against mount ῾Eval; as Moshe the servant of the Lord had commanded that they should first bless the people of Yisra᾽el.
@@ -2108,7 +2108,7 @@ And it came to pass, when all the kings who were on this side of the Yarden, in 
 [https://torahapp.org/share/book/Joshua/r/9:2](https://torahapp.org/share/book/Joshua/r/9:2)
 
 
-וַיִּֽתְקַבְּצ֣וּ יַחְדָּ֔ו לְהִלָּחֵ֥ם עִם־יְהוֹשֻׁ֖עַ וְעִם־יִשְׂרָאֵ֑ל פֶּ֖ה אֶחָֽד׃{פ}
+וַיִּֽתְקַבְּצ֣וּ יַחְדָּ֔ו לְהִלָּחֵ֥ם עִם־יְהוֹשֻׁ֖עַ וְעִם־יִשְׂרָאֵ֑ל פֶּ֖ה אֶחָֽד׃ {פ}
 
 
 that they gathered themselves together, to fight with Yehoshua and with Yisra᾽el with one accord.
@@ -2196,7 +2196,7 @@ And they said to him, From a very far country thy servants are come because of t
 [https://torahapp.org/share/book/Joshua/r/9:10](https://torahapp.org/share/book/Joshua/r/9:10)
 
 
-וְאֵ֣ת**׀** כׇּל־אֲשֶׁ֣ר עָשָׂ֗ה לִשְׁנֵי֙ מַלְכֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן לְסִיחוֹן֙ מֶ֣לֶךְ חֶשְׁבּ֔וֹן וּלְע֥וֹג מֶלֶךְ־הַבָּשָׁ֖ן אֲשֶׁ֥ר בְּעַשְׁתָּרֽוֹת׃
+וְאֵ֣ת **׀** כׇּל־אֲשֶׁ֣ר עָשָׂ֗ה לִשְׁנֵי֙ מַלְכֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן לְסִיחוֹן֙ מֶ֣לֶךְ חֶשְׁבּ֔וֹן וּלְע֥וֹג מֶלֶךְ־הַבָּשָׁ֖ן אֲשֶׁ֥ר בְּעַשְׁתָּרֽוֹת׃
 
 
 and all that he did to the two kings of the Emori, that were beyond the Yarden, to Siĥon king of Ḥeshbon, and to ῾Og king of Bashan, who was at ῾Ashtarot.
@@ -2218,7 +2218,7 @@ Wherefore our elders and all the inhabitants of our country spoke to us, saying,
 [https://torahapp.org/share/book/Joshua/r/9:12](https://torahapp.org/share/book/Joshua/r/9:12)
 
 
-זֶ֣ה**׀** לַחְמֵ֗נוּ חָ֞ם הִצְטַיַּ֤דְנוּ אֹתוֹ֙ מִבָּ֣תֵּ֔ינוּ בְּי֥וֹם צֵאתֵ֖נוּ לָלֶ֣כֶת אֲלֵיכֶ֑ם וְעַתָּה֙ הִנֵּ֣ה יָבֵ֔שׁ וְהָיָ֖ה נִקֻּדִֽים׃
+זֶ֣ה **׀** לַחְמֵ֗נוּ חָ֞ם הִצְטַיַּ֤דְנוּ אֹתוֹ֙ מִבָּ֣תֵּ֔ינוּ בְּי֥וֹם צֵאתֵ֖נוּ לָלֶ֣כֶת אֲלֵיכֶ֑ם וְעַתָּה֙ הִנֵּ֣ה יָבֵ֔שׁ וְהָיָ֖ה נִקֻּדִֽים׃
 
 
 This our bread we took hot for our provision out of our houses on the day we went out to go to you; but now, behold, it is dry, and is become crumbs:
@@ -2383,7 +2383,7 @@ And so he did to them, and delivered them out of the hand of the children of Yis
 [https://torahapp.org/share/book/Joshua/r/9:27](https://torahapp.org/share/book/Joshua/r/9:27)
 
 
-וַיִּתְּנֵ֨ם יְהוֹשֻׁ֜עַ בַּיּ֣וֹם הַה֗וּא חֹטְבֵ֥י עֵצִ֛ים וְשֹׁ֥אֲבֵי מַ֖יִם לָֽעֵדָ֑ה וּלְמִזְבַּ֤ח יְהֹוָה֙ עַד־הַיּ֣וֹם הַזֶּ֔ה אֶל־הַמָּק֖וֹם אֲשֶׁ֥ר יִבְחָֽר׃{פ}
+וַיִּתְּנֵ֨ם יְהוֹשֻׁ֜עַ בַּיּ֣וֹם הַה֗וּא חֹטְבֵ֥י עֵצִ֛ים וְשֹׁ֥אֲבֵי מַ֖יִם לָֽעֵדָ֑ה וּלְמִזְבַּ֤ח יְהֹוָה֙ עַד־הַיּ֣וֹם הַזֶּ֔ה אֶל־הַמָּק֖וֹם אֲשֶׁ֥ר יִבְחָֽר׃ {פ}
 
 
 And Yehoshua made them that day hewers of wood and drawers of water for the congregation, and for the altar of the Lord, to this day, in the place which he should choose.
@@ -2441,7 +2441,7 @@ Come up to me, and help me, that we may smite Giv῾on: for it has made peace wi
 [https://torahapp.org/share/book/Joshua/r/10:5](https://torahapp.org/share/book/Joshua/r/10:5)
 
 
-וַיֵּאָסְפ֨וּ וַֽיַּעֲל֜וּ חֲמֵ֣שֶׁת**׀** מַלְכֵ֣י הָאֱמֹרִ֗י מֶ֣לֶךְ יְרֽוּשָׁלַ֜͏ִם מֶֽלֶךְ־חֶבְר֤וֹן מֶֽלֶךְ־יַרְמוּת֙ מֶלֶךְ־לָכִ֣ישׁ מֶלֶךְ־עֶגְל֔וֹן הֵ֖ם וְכׇל־מַחֲנֵיהֶ֑ם וַֽיַּחֲנוּ֙ עַל־גִּבְע֔וֹן וַיִּֽלָּחֲמ֖וּ עָלֶֽיהָ׃
+וַיֵּאָסְפ֨וּ וַֽיַּעֲל֜וּ חֲמֵ֣שֶׁת **׀** מַלְכֵ֣י הָאֱמֹרִ֗י מֶ֣לֶךְ יְרֽוּשָׁלַ֜͏ִם מֶֽלֶךְ־חֶבְר֤וֹן מֶֽלֶךְ־יַרְמוּת֙ מֶלֶךְ־לָכִ֣ישׁ מֶלֶךְ־עֶגְל֔וֹן הֵ֖ם וְכׇל־מַחֲנֵיהֶ֑ם וַֽיַּחֲנוּ֙ עַל־גִּבְע֔וֹן וַיִּֽלָּחֲמ֖וּ עָלֶֽיהָ׃
 
 
 Therefore the five kings of the Emori, the king of Yerushalayim, the king of Ḥevron, the king of Yarmut, the king of Lakhish, the king of ῾Eglon, gathered themselves together, and went up, they and all their hosts, and encamped before Giv῾on and made war against it.
@@ -2463,7 +2463,7 @@ And the men of Giv῾on sent to Yehoshua to the camp to Gilgal, saying, Do not w
 [https://torahapp.org/share/book/Joshua/r/10:7](https://torahapp.org/share/book/Joshua/r/10:7)
 
 
-וַיַּ֨עַל יְהוֹשֻׁ֜עַ מִן־הַגִּלְגָּ֗ל ה֚וּא וְכׇל־עַ֤ם הַמִּלְחָמָה֙ עִמּ֔וֹ וְכֹ֖ל גִּבּוֹרֵ֥י הֶחָֽיִל׃{פ}
+וַיַּ֨עַל יְהוֹשֻׁ֜עַ מִן־הַגִּלְגָּ֗ל ה֚וּא וְכׇל־עַ֤ם הַמִּלְחָמָה֙ עִמּ֔וֹ וְכֹ֖ל גִּבּוֹרֵ֥י הֶחָֽיִל׃ {פ}
 
 
 So Yehoshua ascended from Gilgal, he, and all the people of war with him, and all the mighty men of valour.
@@ -2507,7 +2507,7 @@ And the Lord struck them with confusion before Yisra᾽el, and slew them with a 
 [https://torahapp.org/share/book/Joshua/r/10:11](https://torahapp.org/share/book/Joshua/r/10:11)
 
 
-וַיְהִ֞י בְּנֻסָ֣ם**׀** מִפְּנֵ֣י יִשְׂרָאֵ֗ל הֵ֞ם בְּמוֹרַ֤ד בֵּית־חוֹרֹן֙ וַיהֹוָ֡ה הִשְׁלִ֣יךְ עֲלֵיהֶם֩ אֲבָנִ֨ים גְּדֹל֧וֹת מִן־הַשָּׁמַ֛יִם עַד־עֲזֵקָ֖ה וַיָּמֻ֑תוּ רַבִּ֗ים אֲשֶׁר־מֵ֙תוּ֙ בְּאַבְנֵ֣י הַבָּרָ֔ד מֵאֲשֶׁ֥ר הָרְג֛וּ בְּנֵ֥י יִשְׂרָאֵ֖ל בֶּחָֽרֶב׃{ס}
+וַיְהִ֞י בְּנֻסָ֣ם **׀** מִפְּנֵ֣י יִשְׂרָאֵ֗ל הֵ֞ם בְּמוֹרַ֤ד בֵּית־חוֹרֹן֙ וַיהֹוָ֡ה הִשְׁלִ֣יךְ עֲלֵיהֶם֩ אֲבָנִ֨ים גְּדֹל֧וֹת מִן־הַשָּׁמַ֛יִם עַד־עֲזֵקָ֖ה וַיָּמֻ֑תוּ רַבִּ֗ים אֲשֶׁר־מֵ֙תוּ֙ בְּאַבְנֵ֣י הַבָּרָ֔ד מֵאֲשֶׁ֥ר הָרְג֛וּ בְּנֵ֥י יִשְׂרָאֵ֖ל בֶּחָֽרֶב׃ {ס}
 
 
 And it came to pass, as they fled from before Yisra᾽el and were on the descent to Bet-ĥoron, that the Lord cast down great stones from heaven upon them as far as ῾Azeqa, and they died: they were more that died with the hailstones than they whom the children of Yisra᾽el slew with the sword.
@@ -2518,7 +2518,7 @@ And it came to pass, as they fled from before Yisra᾽el and were on the descent
 [https://torahapp.org/share/book/Joshua/r/10:12](https://torahapp.org/share/book/Joshua/r/10:12)
 
 
-אָ֣ז יְדַבֵּ֤ר יְהוֹשֻׁעַ֙ לַֽיהֹוָ֔ה בְּי֗וֹם תֵּ֤ת יְהֹוָה֙ אֶת־הָ֣אֱמֹרִ֔י לִפְנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וַיֹּ֣אמֶר**׀** לְעֵינֵ֣י יִשְׂרָאֵ֗ל שֶׁ֚מֶשׁ בְּגִבְע֣וֹן דּ֔וֹם וְיָרֵ֖חַ בְּעֵ֥מֶק אַיָּלֽוֹן׃
+אָ֣ז יְדַבֵּ֤ר יְהוֹשֻׁעַ֙ לַֽיהֹוָ֔ה בְּי֗וֹם תֵּ֤ת יְהֹוָה֙ אֶת־הָ֣אֱמֹרִ֔י לִפְנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וַיֹּ֣אמֶר **׀** לְעֵינֵ֣י יִשְׂרָאֵ֗ל שֶׁ֚מֶשׁ בְּגִבְע֣וֹן דּ֔וֹם וְיָרֵ֖חַ בְּעֵ֥מֶק אַיָּלֽוֹן׃
 
 
 Then spoke Yehoshua to the Lord on the day when the Lord delivered up the Emori before the children of Yisra᾽el, and he said in the sight of Yisra᾽el, Sun, stand still upon Giv῾on; and moon, in the valley of Ayyalon;
@@ -2540,7 +2540,7 @@ And the sun stood still, and the moon stayed, until the people had avenged thems
 [https://torahapp.org/share/book/Joshua/r/10:14](https://torahapp.org/share/book/Joshua/r/10:14)
 
 
-וְלֹ֨א הָיָ֜ה כַּיּ֤וֹם הַהוּא֙ לְפָנָ֣יו וְאַחֲרָ֔יו לִשְׁמֹ֥עַ יְהֹוָ֖ה בְּק֣וֹל אִ֑ישׁ כִּ֣י יְהֹוָ֔ה נִלְחָ֖ם לְיִשְׂרָאֵֽל׃{ס}
+וְלֹ֨א הָיָ֜ה כַּיּ֤וֹם הַהוּא֙ לְפָנָ֣יו וְאַחֲרָ֔יו לִשְׁמֹ֥עַ יְהֹוָ֖ה בְּק֣וֹל אִ֑ישׁ כִּ֣י יְהֹוָ֔ה נִלְחָ֖ם לְיִשְׂרָאֵֽל׃ {ס}
 
 
 And there was no day like that before it or after it, that the Lord hearkened to the voice of a man: for the Lord fought for Yisra᾽el.
@@ -2639,7 +2639,7 @@ Then said Yehoshua, Open the entrance of the cave, and bring out those five king
 [https://torahapp.org/share/book/Joshua/r/10:23](https://torahapp.org/share/book/Joshua/r/10:23)
 
 
-וַיַּ֣עֲשׂוּ כֵ֔ן וַיֹּצִ֣יאוּ אֵלָ֗יו אֶת־חֲמֵ֛שֶׁת הַמְּלָכִ֥ים הָאֵ֖לֶּה מִן־הַמְּעָרָ֑ה אֵ֣ת**׀** מֶ֣לֶךְ יְרוּשָׁלַ֗͏ִם אֶת־מֶ֤לֶךְ חֶבְרוֹן֙ אֶת־מֶ֣לֶךְ יַרְמ֔וּת אֶת־מֶ֥לֶךְ לָכִ֖ישׁ אֶת־מֶ֥לֶךְ עֶגְלֽוֹן׃
+וַיַּ֣עֲשׂוּ כֵ֔ן וַיֹּצִ֣יאוּ אֵלָ֗יו אֶת־חֲמֵ֛שֶׁת הַמְּלָכִ֥ים הָאֵ֖לֶּה מִן־הַמְּעָרָ֑ה אֵ֣ת **׀** מֶ֣לֶךְ יְרוּשָׁלַ֗͏ִם אֶת־מֶ֤לֶךְ חֶבְרוֹן֙ אֶת־מֶ֣לֶךְ יַרְמ֔וּת אֶת־מֶ֥לֶךְ לָכִ֖ישׁ אֶת־מֶ֥לֶךְ עֶגְלֽוֹן׃
 
 
 And they did so, and brought out those five kings to him out of the cave, the king of Yerushalayim, the king of Ḥevron, the king of Yarmut, the king of Lakhish, and the king of ῾Eglon.
@@ -2683,7 +2683,7 @@ And afterwards Yehoshua smote them, and slew them, and hanged them on five trees
 [https://torahapp.org/share/book/Joshua/r/10:27](https://torahapp.org/share/book/Joshua/r/10:27)
 
 
-וַיְהִ֞י לְעֵ֣ת**׀** בּ֣וֹא הַשֶּׁ֗מֶשׁ צִוָּ֤ה יְהוֹשֻׁ֙עַ֙ וַיֹּֽרִידוּם֙ מֵעַ֣ל הָעֵצִ֔ים וַיַּ֨שְׁלִכֻ֔ם אֶל־הַמְּעָרָ֖ה אֲשֶׁ֣ר נֶחְבְּאוּ־שָׁ֑ם וַיָּשִׂ֜מוּ אֲבָנִ֤ים גְּדֹלוֹת֙ עַל־פִּ֣י הַמְּעָרָ֔ה עַד־עֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃{ס}
+וַיְהִ֞י לְעֵ֣ת **׀** בּ֣וֹא הַשֶּׁ֗מֶשׁ צִוָּ֤ה יְהוֹשֻׁ֙עַ֙ וַיֹּֽרִידוּם֙ מֵעַ֣ל הָעֵצִ֔ים וַיַּ֨שְׁלִכֻ֔ם אֶל־הַמְּעָרָ֖ה אֲשֶׁ֣ר נֶחְבְּאוּ־שָׁ֑ם וַיָּשִׂ֜מוּ אֲבָנִ֤ים גְּדֹלוֹת֙ עַל־פִּ֣י הַמְּעָרָ֔ה עַד־עֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃ {ס}
 
 
 And it came to pass at the time of the going down of the sun, that Yehoshua gave command, and they took them down from off the trees, and cast them into the cave in which they had been hid, and laid great stones in the cave’s mouth, until this very day.
@@ -2694,7 +2694,7 @@ And it came to pass at the time of the going down of the sun, that Yehoshua gave
 [https://torahapp.org/share/book/Joshua/r/10:28](https://torahapp.org/share/book/Joshua/r/10:28)
 
 
-וְאֶת־מַקֵּדָה֩ לָכַ֨ד יְהוֹשֻׁ֜עַ בַּיּ֣וֹם הַה֗וּא וַיַּכֶּ֣הָ לְפִי־חֶ֘רֶב֮ וְאֶת־מַלְכָּהּ֒ הֶחֱרִ֣ם אוֹתָ֗ם וְאֶת־כׇּל־הַנֶּ֙פֶשׁ֙ אֲשֶׁר־בָּ֔הּ לֹ֥א הִשְׁאִ֖יר שָׂרִ֑יד וַיַּ֙עַשׂ֙ לְמֶ֣לֶךְ מַקֵּדָ֔ה כַּאֲשֶׁ֥ר עָשָׂ֖ה לְמֶ֥לֶךְ יְרִיחֽוֹ׃{ס}
+וְאֶת־מַקֵּדָה֩ לָכַ֨ד יְהוֹשֻׁ֜עַ בַּיּ֣וֹם הַה֗וּא וַיַּכֶּ֣הָ לְפִי־חֶ֘רֶב֮ וְאֶת־מַלְכָּהּ֒ הֶחֱרִ֣ם אוֹתָ֗ם וְאֶת־כׇּל־הַנֶּ֙פֶשׁ֙ אֲשֶׁר־בָּ֔הּ לֹ֥א הִשְׁאִ֖יר שָׂרִ֑יד וַיַּ֙עַשׂ֙ לְמֶ֣לֶךְ מַקֵּדָ֔ה כַּאֲשֶׁ֥ר עָשָׂ֖ה לְמֶ֥לֶךְ יְרִיחֽוֹ׃ {ס}
 
 
 And that day Yehoshua took Maqqeda, and smote it with the edge of the sword, and its king; he utterly destroyed them, and all the souls that were in it; he let none remain: and he did to the king of Maqqeda as he did to the king of Yeriĥo.
@@ -2716,7 +2716,7 @@ Then Yehoshua passed from Maqqeda, and all Yisra᾽el with him, to Livna, and fo
 [https://torahapp.org/share/book/Joshua/r/10:30](https://torahapp.org/share/book/Joshua/r/10:30)
 
 
-וַיִּתֵּן֩ יְהֹוָ֨ה גַּם־אוֹתָ֜הּ בְּיַ֣ד יִשְׂרָאֵל֮ וְאֶת־מַלְכָּהּ֒ וַיַּכֶּ֣הָ לְפִי־חֶ֗רֶב וְאֶת־כׇּל־הַנֶּ֙פֶשׁ֙ אֲשֶׁר־בָּ֔הּ לֹא־הִשְׁאִ֥יר בָּ֖הּ שָׂרִ֑יד וַיַּ֣עַשׂ לְמַלְכָּ֔הּ כַּאֲשֶׁ֥ר עָשָׂ֖ה לְמֶ֥לֶךְ יְרִיחֽוֹ׃{ס}
+וַיִּתֵּן֩ יְהֹוָ֨ה גַּם־אוֹתָ֜הּ בְּיַ֣ד יִשְׂרָאֵל֮ וְאֶת־מַלְכָּהּ֒ וַיַּכֶּ֣הָ לְפִי־חֶ֗רֶב וְאֶת־כׇּל־הַנֶּ֙פֶשׁ֙ אֲשֶׁר־בָּ֔הּ לֹא־הִשְׁאִ֥יר בָּ֖הּ שָׂרִ֑יד וַיַּ֣עַשׂ לְמַלְכָּ֔הּ כַּאֲשֶׁ֥ר עָשָׂ֖ה לְמֶ֥לֶךְ יְרִיחֽוֹ׃ {ס}
 
 
 and the Lord delivered it also, and its king, into the hand of Yisra᾽el; and he smote it with the edge of the sword, and all the souls that were in it; he let none remain in it; but did to its king as he did to the king of Yeriĥo.
@@ -2738,7 +2738,7 @@ And Yehoshua passed from Livna, and all Yisra᾽el with him, to Lakhish, and enc
 [https://torahapp.org/share/book/Joshua/r/10:32](https://torahapp.org/share/book/Joshua/r/10:32)
 
 
-וַיִּתֵּן֩ יְהֹוָ֨ה אֶת־לָכִ֜ישׁ בְּיַ֣ד יִשְׂרָאֵ֗ל וַֽיִּלְכְּדָהּ֙ בַּיּ֣וֹם הַשֵּׁנִ֔י וַיַּכֶּ֣הָ לְפִי־חֶ֔רֶב וְאֶת־כׇּל־הַנֶּ֖פֶשׁ אֲשֶׁר־בָּ֑הּ כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה לְלִבְנָֽה׃{פ}
+וַיִּתֵּן֩ יְהֹוָ֨ה אֶת־לָכִ֜ישׁ בְּיַ֣ד יִשְׂרָאֵ֗ל וַֽיִּלְכְּדָהּ֙ בַּיּ֣וֹם הַשֵּׁנִ֔י וַיַּכֶּ֣הָ לְפִי־חֶ֔רֶב וְאֶת־כׇּל־הַנֶּ֖פֶשׁ אֲשֶׁר־בָּ֑הּ כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה לְלִבְנָֽה׃ {פ}
 
 
 and the Lord delivered Lakhish into the hand of Yisra᾽el, who took it on the second day, and smote it with the edge of the sword, and all the souls that were in it, according to all that he had done to Livna.
@@ -2771,7 +2771,7 @@ And from Lakhish Yehoshua passed to ῾Eglon, and all Yisra᾽el with him; and t
 [https://torahapp.org/share/book/Joshua/r/10:35](https://torahapp.org/share/book/Joshua/r/10:35)
 
 
-וַֽיִּלְכְּד֜וּהָ בַּיּ֤וֹם הַהוּא֙ וַיַּכּ֣וּהָ לְפִי־חֶ֔רֶב וְאֵת֙ כׇּל־הַנֶּ֣פֶשׁ אֲשֶׁר־בָּ֔הּ בַּיּ֥וֹם הַה֖וּא הֶחֱרִ֑ים כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה לְלָכִֽישׁ׃{פ}
+וַֽיִּלְכְּד֜וּהָ בַּיּ֤וֹם הַהוּא֙ וַיַּכּ֣וּהָ לְפִי־חֶ֔רֶב וְאֵת֙ כׇּל־הַנֶּ֣פֶשׁ אֲשֶׁר־בָּ֔הּ בַּיּ֥וֹם הַה֖וּא הֶחֱרִ֑ים כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה לְלָכִֽישׁ׃ {פ}
 
 
 and they took it on that day, and smote it with the edge of the sword, and all the souls that were in it he utterly destroyed that day, according to all that he had done to Lakhish.
@@ -2793,7 +2793,7 @@ And Yehoshua went up from ῾Eglon, and all Yisra᾽el with him, to Ḥevron; an
 [https://torahapp.org/share/book/Joshua/r/10:37](https://torahapp.org/share/book/Joshua/r/10:37)
 
 
-וַיִּלְכְּד֣וּהָ וַיַּכּֽוּהָ־לְפִי־חֶ֠רֶב וְאֶת־מַלְכָּ֨הּ וְאֶת־כׇּל־עָרֶ֜יהָ וְאֶת־כׇּל־הַנֶּ֤פֶשׁ אֲשֶׁר־בָּהּ֙ לֹא־הִשְׁאִ֣יר שָׂרִ֔יד כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה לְעֶגְל֑וֹן וַיַּחֲרֵ֣ם אוֹתָ֔הּ וְאֶת־כׇּל־הַנֶּ֖פֶשׁ אֲשֶׁר־בָּֽהּ׃{ס}
+וַיִּלְכְּד֣וּהָ וַיַּכּֽוּהָ־לְפִי־חֶ֠רֶב וְאֶת־מַלְכָּ֨הּ וְאֶת־כׇּל־עָרֶ֜יהָ וְאֶת־כׇּל־הַנֶּ֤פֶשׁ אֲשֶׁר־בָּהּ֙ לֹא־הִשְׁאִ֣יר שָׂרִ֔יד כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה לְעֶגְל֑וֹן וַיַּחֲרֵ֣ם אוֹתָ֔הּ וְאֶת־כׇּל־הַנֶּ֖פֶשׁ אֲשֶׁר־בָּֽהּ׃ {ס}
 
 
 and they took it, and smote it with the edge of the sword, and its king, and all its cities, and all the souls that were in it; he left none remaining, according to all that he had done to ῾Eglon; but destroyed it utterly, and all the souls that were in it.
@@ -2859,7 +2859,7 @@ And all these kings and their land did Yehoshua take at one time, because the Lo
 [https://torahapp.org/share/book/Joshua/r/10:43](https://torahapp.org/share/book/Joshua/r/10:43)
 
 
-וַיָּ֤שׇׁב יְהוֹשֻׁ֙עַ֙ וְכׇל־יִשְׂרָאֵ֣ל עִמּ֔וֹ אֶל־הַֽמַּחֲנֶ֖ה הַגִּלְגָּֽלָה׃{פ}
+וַיָּ֤שׇׁב יְהוֹשֻׁ֙עַ֙ וְכׇל־יִשְׂרָאֵ֣ל עִמּ֔וֹ אֶל־הַֽמַּחֲנֶ֖ה הַגִּלְגָּֽלָה׃ {פ}
 
 
 And Yehoshua returned, and all Yisra᾽el with him, to the camp to Gilgal.
@@ -2917,7 +2917,7 @@ And they went out, they and all their hosts with them, a people numerous like th
 [https://torahapp.org/share/book/Joshua/r/11:5](https://torahapp.org/share/book/Joshua/r/11:5)
 
 
-וַיִּוָּ֣עֲד֔וּ כֹּ֖ל הַמְּלָכִ֣ים הָאֵ֑לֶּה וַיָּבֹ֜אוּ וַיַּחֲנ֤וּ יַחְדָּו֙ אֶל־מֵ֣י מֵר֔וֹם לְהִלָּחֵ֖ם עִם־יִשְׂרָאֵֽל׃{פ}
+וַיִּוָּ֣עֲד֔וּ כֹּ֖ל הַמְּלָכִ֣ים הָאֵ֑לֶּה וַיָּבֹ֜אוּ וַיַּחֲנ֤וּ יַחְדָּו֙ אֶל־מֵ֣י מֵר֔וֹם לְהִלָּחֵ֖ם עִם־יִשְׂרָאֵֽל׃ {פ}
 
 
 And when all these kings were met together, they came and pitched together at the waters of Merom, to fight against Yisra᾽el.
@@ -2961,7 +2961,7 @@ And the Lord delivered them into the hand of Yisra᾽el, who smote them, and cha
 [https://torahapp.org/share/book/Joshua/r/11:9](https://torahapp.org/share/book/Joshua/r/11:9)
 
 
-וַיַּ֤עַשׂ לָהֶם֙ יְהוֹשֻׁ֔עַ כַּאֲשֶׁ֥ר אָמַר־ל֖וֹ יְהֹוָ֑ה אֶת־סוּסֵיהֶ֣ם עִקֵּ֔ר וְאֶת־מַרְכְּבֹתֵיהֶ֖ם שָׂרַ֥ף בָּאֵֽשׁ׃{ס}
+וַיַּ֤עַשׂ לָהֶם֙ יְהוֹשֻׁ֔עַ כַּאֲשֶׁ֥ר אָמַר־ל֖וֹ יְהֹוָ֑ה אֶת־סוּסֵיהֶ֣ם עִקֵּ֔ר וְאֶת־מַרְכְּבֹתֵיהֶ֖ם שָׂרַ֥ף בָּאֵֽשׁ׃ {ס}
 
 
 And Yehoshua did to them as the Lord bade him: he lamed their horses, and burnt their chariots with fire.
@@ -3082,7 +3082,7 @@ There was not a city that made peace, with the children of Yisra᾽el, except th
 [https://torahapp.org/share/book/Joshua/r/11:20](https://torahapp.org/share/book/Joshua/r/11:20)
 
 
-כִּ֣י מֵאֵ֣ת יְהֹוָ֣ה׀הָיְתָ֡ה לְחַזֵּ֣ק אֶת־לִבָּם֩ לִקְרַ֨את הַמִּלְחָמָ֤ה אֶת־יִשְׂרָאֵל֙ לְמַ֣עַן הַחֲרִימָ֔ם לְבִלְתִּ֥י הֱיוֹת־לָהֶ֖ם תְּחִנָּ֑ה כִּ֚י לְמַ֣עַן הַשְׁמִידָ֔ם כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃{ס}
+כִּ֣י מֵאֵ֣ת יְהֹוָ֣ה ׀ הָיְתָ֡ה לְחַזֵּ֣ק אֶת־לִבָּם֩ לִקְרַ֨את הַמִּלְחָמָ֤ה אֶת־יִשְׂרָאֵל֙ לְמַ֣עַן הַחֲרִימָ֔ם לְבִלְתִּ֥י הֱיוֹת־לָהֶ֖ם תְּחִנָּ֑ה כִּ֚י לְמַ֣עַן הַשְׁמִידָ֔ם כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃ {ס}
 
 
 For it was of the Lord to harden their hearts, that they should come against Yisra᾽el in battle, that he might destroy them utterly, and that they might obtain no favour, but that he might destroy them, as the Lord commanded Moshe.
@@ -3115,7 +3115,7 @@ There were none of the ῾Anaqim left in the land of the children of Yisra᾽el:
 [https://torahapp.org/share/book/Joshua/r/11:23](https://torahapp.org/share/book/Joshua/r/11:23)
 
 
-וַיִּקַּ֨ח יְהוֹשֻׁ֜עַ אֶת־כׇּל־הָאָ֗רֶץ כְּ֠כֹ֠ל אֲשֶׁ֨ר דִּבֶּ֣ר יְהֹוָה֮ אֶל־מֹשֶׁה֒ וַיִּתְּנָהּ֩ יְהוֹשֻׁ֨עַ לְנַחֲלָ֧ה לְיִשְׂרָאֵ֛ל כְּמַחְלְקֹתָ֖ם לְשִׁבְטֵיהֶ֑ם וְהָאָ֥רֶץ שָׁקְטָ֖ה מִמִּלְחָמָֽה׃{ס}
+וַיִּקַּ֨ח יְהוֹשֻׁ֜עַ אֶת־כׇּל־הָאָ֗רֶץ כְּ֠כֹ֠ל אֲשֶׁ֨ר דִּבֶּ֣ר יְהֹוָה֮ אֶל־מֹשֶׁה֒ וַיִּתְּנָהּ֩ יְהוֹשֻׁ֨עַ לְנַחֲלָ֧ה לְיִשְׂרָאֵ֛ל כְּמַחְלְקֹתָ֖ם לְשִׁבְטֵיהֶ֑ם וְהָאָ֥רֶץ שָׁקְטָ֖ה מִמִּלְחָמָֽה׃ {ס}
 
 
 So Yehoshua took the whole land, according to all that the Lord said to Moshe; and Yehoshua gave it for an inheritance to Yisra᾽el according to their divisions by their tribes. And the land had rest from war.
@@ -3129,7 +3129,7 @@ So Yehoshua took the whole land, according to all that the Lord said to Moshe; a
 [https://torahapp.org/share/book/Joshua/r/12:1](https://torahapp.org/share/book/Joshua/r/12:1)
 
 
-וְאֵ֣לֶּה**׀** מַלְכֵ֣י הָאָ֗רֶץ אֲשֶׁ֨ר הִכּ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ וַיִּֽרְשׁ֣וּ אֶת־אַרְצָ֔ם בְּעֵ֥בֶר הַיַּרְדֵּ֖ן מִזְרְחָ֣ה הַשָּׁ֑מֶשׁ מִנַּ֤חַל אַרְנוֹן֙ עַד־הַ֣ר חֶרְמ֔וֹן וְכׇל־הָעֲרָבָ֖ה מִזְרָֽחָה׃
+וְאֵ֣לֶּה **׀** מַלְכֵ֣י הָאָ֗רֶץ אֲשֶׁ֨ר הִכּ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ וַיִּֽרְשׁ֣וּ אֶת־אַרְצָ֔ם בְּעֵ֥בֶר הַיַּרְדֵּ֖ן מִזְרְחָ֣ה הַשָּׁ֑מֶשׁ מִנַּ֤חַל אַרְנוֹן֙ עַד־הַ֣ר חֶרְמ֔וֹן וְכׇל־הָעֲרָבָ֖ה מִזְרָֽחָה׃
 
 
 Now these are the kings of the land, which the children of Yisra᾽el smote, and possessed their land on the other side of the Yarden towards the rising of the sun, from the wadi of Arnon to mount Ḥermon, and all the ῾Arava on the east:
@@ -3184,7 +3184,7 @@ and reigned in mount Ḥermon, and in Salkha, and in all Bashan, as far as the b
 [https://torahapp.org/share/book/Joshua/r/12:6](https://torahapp.org/share/book/Joshua/r/12:6)
 
 
-מֹשֶׁ֧ה עֶבֶד־יְהֹוָ֛ה וּבְנֵ֥י יִשְׂרָאֵ֖ל הִכּ֑וּם וַֽ֠יִּתְּנָ֠הּ מֹשֶׁ֨ה עֶבֶד־יְהֹוָ֜ה יְרֻשָּׁ֗ה לָרֽאוּבֵנִי֙ וְלַגָּדִ֔י וְלַחֲצִ֖י שֵׁ֥בֶט הַֽמְנַשֶּֽׁה׃{ס}
+מֹשֶׁ֧ה עֶבֶד־יְהֹוָ֛ה וּבְנֵ֥י יִשְׂרָאֵ֖ל הִכּ֑וּם וַֽ֠יִּתְּנָ֠הּ מֹשֶׁ֨ה עֶבֶד־יְהֹוָ֜ה יְרֻשָּׁ֗ה לָרֽאוּבֵנִי֙ וְלַגָּדִ֔י וְלַחֲצִ֖י שֵׁ֥בֶט הַֽמְנַשֶּֽׁה׃ {ס}
 
 
 Them did Moshe the servant of the Lord and the children of Yisra᾽el smite: and Moshe the servant of the Lord gave it for a possession to the Re᾽uveni, and the Gadi, and the half tribe of Menashshe.
@@ -3206,7 +3206,7 @@ And these are the kings of the land whom Yehoshua and the children of Yisra᾽el
 [https://torahapp.org/share/book/Joshua/r/12:8](https://torahapp.org/share/book/Joshua/r/12:8)
 
 
-בָּהָ֣ר וּבַשְּׁפֵלָ֗ה וּבָֽעֲרָבָה֙ וּבָ֣אֲשֵׁד֔וֹת וּבַמִּדְבָּ֖ר וּבַנֶּ֑גֶב הַֽחִתִּי֙ הָאֱמֹרִ֔י וְהַֽכְּנַעֲנִי֙ הַפְּרִזִּ֔י הַחִוִּ֖י וְהַיְבוּסִֽי׃{פ}
+בָּהָ֣ר וּבַשְּׁפֵלָ֗ה וּבָֽעֲרָבָה֙ וּבָ֣אֲשֵׁד֔וֹת וּבַמִּדְבָּ֖ר וּבַנֶּ֑גֶב הַֽחִתִּי֙ הָאֱמֹרִ֔י וְהַֽכְּנַעֲנִי֙ הַפְּרִזִּ֔י הַחִוִּ֖י וְהַיְבוּסִֽי׃ {פ}
 
 
 in the mountains, and in the plain, and in the ῾Arava, and on the slopes, and in the wilderness, and in the Negev; the Ḥitti, the Emori, and the Kena῾ani, the Perizzi, the Ḥivvi, and the Yevusi:
@@ -3217,7 +3217,7 @@ in the mountains, and in the plain, and in the ῾Arava, and on the slopes, and 
 [https://torahapp.org/share/book/Joshua/r/12:9](https://torahapp.org/share/book/Joshua/r/12:9)
 
 
-מֶ֥לֶךְ יְרִיח֖וֹ אֶחָ֑דמֶ֧לֶךְ הָעַ֛י אֲשֶׁר־מִצַּ֥ד בֵּֽית־אֵ֖ל אֶחָֽד׃
+מֶ֥לֶךְ יְרִיח֖וֹ אֶחָ֑ד מֶ֧לֶךְ הָעַ֛י אֲשֶׁר־מִצַּ֥ד בֵּֽית־אֵ֖ל אֶחָֽד׃
 
 
 the king of Yeriĥo, one; 				the king of ῾Ay, which is beside Bet-el, one;
@@ -3228,7 +3228,7 @@ the king of Yeriĥo, one; 				the king of ῾Ay, which is beside Bet-el, one;
 [https://torahapp.org/share/book/Joshua/r/12:10](https://torahapp.org/share/book/Joshua/r/12:10)
 
 
-מֶ֤לֶךְ יְרֽוּשָׁלַ֙͏ִם֙ אֶחָ֔דמֶ֥לֶךְ חֶבְר֖וֹן אֶחָֽד׃
+מֶ֤לֶךְ יְרֽוּשָׁלַ֙͏ִם֙ אֶחָ֔ד מֶ֥לֶךְ חֶבְר֖וֹן אֶחָֽד׃
 
 
 the king of Yerushalayim, one; 				the king of Ḥevron, one;
@@ -3239,7 +3239,7 @@ the king of Yerushalayim, one; 				the king of Ḥevron, one;
 [https://torahapp.org/share/book/Joshua/r/12:11](https://torahapp.org/share/book/Joshua/r/12:11)
 
 
-מֶ֤לֶךְ יַרְמוּת֙ אֶחָ֔דמֶ֥לֶךְ לָכִ֖ישׁ אֶחָֽד׃
+מֶ֤לֶךְ יַרְמוּת֙ אֶחָ֔ד מֶ֥לֶךְ לָכִ֖ישׁ אֶחָֽד׃
 
 
 the king of Yarmut, one; 				the king of Lakhish, one;
@@ -3250,7 +3250,7 @@ the king of Yarmut, one; 				the king of Lakhish, one;
 [https://torahapp.org/share/book/Joshua/r/12:12](https://torahapp.org/share/book/Joshua/r/12:12)
 
 
-מֶ֤לֶךְ עֶגְלוֹן֙ אֶחָ֔דמֶ֥לֶךְ גֶּ֖זֶר אֶחָֽד׃
+מֶ֤לֶךְ עֶגְלוֹן֙ אֶחָ֔ד מֶ֥לֶךְ גֶּ֖זֶר אֶחָֽד׃
 
 
 the king of ῾Eglon, one; 				the king of Gezer, one;
@@ -3261,7 +3261,7 @@ the king of ῾Eglon, one; 				the king of Gezer, one;
 [https://torahapp.org/share/book/Joshua/r/12:13](https://torahapp.org/share/book/Joshua/r/12:13)
 
 
-מֶ֤לֶךְ דְּבִר֙ אֶחָ֔דמֶ֥לֶךְ גֶּ֖דֶר אֶחָֽד׃
+מֶ֤לֶךְ דְּבִר֙ אֶחָ֔ד מֶ֥לֶךְ גֶּ֖דֶר אֶחָֽד׃
 
 
 the king of Devir, one; 				the king of Geder, one;
@@ -3272,7 +3272,7 @@ the king of Devir, one; 				the king of Geder, one;
 [https://torahapp.org/share/book/Joshua/r/12:14](https://torahapp.org/share/book/Joshua/r/12:14)
 
 
-מֶ֤לֶךְ חׇרְמָה֙ אֶחָ֔דמֶ֥לֶךְ עֲרָ֖ד אֶחָֽד׃
+מֶ֤לֶךְ חׇרְמָה֙ אֶחָ֔ד מֶ֥לֶךְ עֲרָ֖ד אֶחָֽד׃
 
 
 the king of Ḥorma, one; 				the king of ῾Arad, one;
@@ -3283,7 +3283,7 @@ the king of Ḥorma, one; 				the king of ῾Arad, one;
 [https://torahapp.org/share/book/Joshua/r/12:15](https://torahapp.org/share/book/Joshua/r/12:15)
 
 
-מֶ֤לֶךְ לִבְנָה֙ אֶחָ֔דמֶ֥לֶךְ עֲדֻלָּ֖ם אֶחָֽד׃
+מֶ֤לֶךְ לִבְנָה֙ אֶחָ֔ד מֶ֥לֶךְ עֲדֻלָּ֖ם אֶחָֽד׃
 
 
 the king of Livna, one; 				the king of ῾Adullam, one;
@@ -3294,7 +3294,7 @@ the king of Livna, one; 				the king of ῾Adullam, one;
 [https://torahapp.org/share/book/Joshua/r/12:16](https://torahapp.org/share/book/Joshua/r/12:16)
 
 
-מֶ֤לֶךְ מַקֵּדָה֙ אֶחָ֔דמֶ֥לֶךְ בֵּֽית־אֵ֖ל אֶחָֽד׃
+מֶ֤לֶךְ מַקֵּדָה֙ אֶחָ֔ד מֶ֥לֶךְ בֵּֽית־אֵ֖ל אֶחָֽד׃
 
 
 the king of Maqqeda, one; 				the king of Bet-el, one;
@@ -3305,7 +3305,7 @@ the king of Maqqeda, one; 				the king of Bet-el, one;
 [https://torahapp.org/share/book/Joshua/r/12:17](https://torahapp.org/share/book/Joshua/r/12:17)
 
 
-מֶ֤לֶךְ תַּפּ֙וּחַ֙ אֶחָ֔דמֶ֥לֶךְ חֵ֖פֶר אֶחָֽד׃
+מֶ֤לֶךְ תַּפּ֙וּחַ֙ אֶחָ֔ד מֶ֥לֶךְ חֵ֖פֶר אֶחָֽד׃
 
 
 the king of Tappuaĥ, one; 				the king of Ḥefer, one;
@@ -3316,7 +3316,7 @@ the king of Tappuaĥ, one; 				the king of Ḥefer, one;
 [https://torahapp.org/share/book/Joshua/r/12:18](https://torahapp.org/share/book/Joshua/r/12:18)
 
 
-מֶ֤לֶךְ אֲפֵק֙ אֶחָ֔דמֶ֥לֶךְ לַשָּׁר֖וֹן אֶחָֽד׃
+מֶ֤לֶךְ אֲפֵק֙ אֶחָ֔ד מֶ֥לֶךְ לַשָּׁר֖וֹן אֶחָֽד׃
 
 
 the king of Afeq, one; 				the king of Lashsharon, one;
@@ -3327,7 +3327,7 @@ the king of Afeq, one; 				the king of Lashsharon, one;
 [https://torahapp.org/share/book/Joshua/r/12:19](https://torahapp.org/share/book/Joshua/r/12:19)
 
 
-מֶ֤לֶךְ מָדוֹן֙ אֶחָ֔דמֶ֥לֶךְ חָצ֖וֹר אֶחָֽד׃
+מֶ֤לֶךְ מָדוֹן֙ אֶחָ֔ד מֶ֥לֶךְ חָצ֖וֹר אֶחָֽד׃
 
 
 the king of Madon, one; 				the king of Ḥażor, one;
@@ -3338,7 +3338,7 @@ the king of Madon, one; 				the king of Ḥażor, one;
 [https://torahapp.org/share/book/Joshua/r/12:20](https://torahapp.org/share/book/Joshua/r/12:20)
 
 
-מֶ֣לֶךְ שִׁמְר֤וֹן מְרֹאון֙ אֶחָ֔דמֶ֥לֶךְ אַכְשָׁ֖ף אֶחָֽד׃
+מֶ֣לֶךְ שִׁמְר֤וֹן מְרֹאון֙ אֶחָ֔ד מֶ֥לֶךְ אַכְשָׁ֖ף אֶחָֽד׃
 
 
 the king of Shimron-meron, one; 				the king of Akhshaf, one;
@@ -3349,7 +3349,7 @@ the king of Shimron-meron, one; 				the king of Akhshaf, one;
 [https://torahapp.org/share/book/Joshua/r/12:21](https://torahapp.org/share/book/Joshua/r/12:21)
 
 
-מֶ֤לֶךְ תַּעְנַךְ֙ אֶחָ֔דמֶ֥לֶךְ מְגִדּ֖וֹ אֶחָֽד׃
+מֶ֤לֶךְ תַּעְנַךְ֙ אֶחָ֔ד מֶ֥לֶךְ מְגִדּ֖וֹ אֶחָֽד׃
 
 
 the king of Ta῾nakh, one; 				the king of Megiddo, one;
@@ -3360,7 +3360,7 @@ the king of Ta῾nakh, one; 				the king of Megiddo, one;
 [https://torahapp.org/share/book/Joshua/r/12:22](https://torahapp.org/share/book/Joshua/r/12:22)
 
 
-מֶ֤לֶךְ קֶ֙דֶשׁ֙ אֶחָ֔דמֶלֶךְ־יׇקְנְעָ֥ם לַכַּרְמֶ֖ל אֶחָֽד׃
+מֶ֤לֶךְ קֶ֙דֶשׁ֙ אֶחָ֔ד מֶלֶךְ־יׇקְנְעָ֥ם לַכַּרְמֶ֖ל אֶחָֽד׃
 
 
 the king of Qedesh, one; 				the king of Yoqne῾am of Karmel, one;
@@ -3371,7 +3371,7 @@ the king of Qedesh, one; 				the king of Yoqne῾am of Karmel, one;
 [https://torahapp.org/share/book/Joshua/r/12:23](https://torahapp.org/share/book/Joshua/r/12:23)
 
 
-מֶ֥לֶךְ דּ֛וֹר לְנָפַ֥ת דּ֖וֹר אֶחָ֑דמֶלֶךְ־גּוֹיִ֥ם לְגִלְגָּ֖ל אֶחָֽד׃
+מֶ֥לֶךְ דּ֛וֹר לְנָפַ֥ת דּ֖וֹר אֶחָ֑ד מֶלֶךְ־גּוֹיִ֥ם לְגִלְגָּ֖ל אֶחָֽד׃
 
 
 the king of Dor in the district of Dor, one; 				the king of Goyim of Gilgal, one;
@@ -3382,7 +3382,7 @@ the king of Dor in the district of Dor, one; 				the king of Goyim of Gilgal, on
 [https://torahapp.org/share/book/Joshua/r/12:24](https://torahapp.org/share/book/Joshua/r/12:24)
 
 
-מֶ֥לֶךְ תִּרְצָ֖ה אֶחָ֑דכׇּל־מְלָכִ֖ים שְׁלֹשִׁ֥ים וְאֶחָֽד׃{פ}
+מֶ֥לֶךְ תִּרְצָ֖ה אֶחָ֑ד כׇּל־מְלָכִ֖ים שְׁלֹשִׁ֥ים וְאֶחָֽד׃ {פ}
 
 
 the king of Tirża, one: 				all the kings being thirty one.
@@ -3418,7 +3418,7 @@ This is the land that yet remains: all the regions of the Pelishtim, and all the
 [https://torahapp.org/share/book/Joshua/r/13:3](https://torahapp.org/share/book/Joshua/r/13:3)
 
 
-מִֽן־הַשִּׁיח֞וֹר אֲשֶׁ֣ר**׀** עַל־פְּנֵ֣י מִצְרַ֗יִם וְעַ֨ד גְּב֤וּל עֶקְרוֹן֙ צָפ֔וֹנָה לַֽכְּנַעֲנִ֖י תֵּחָשֵׁ֑ב חֲמֵ֣שֶׁת**׀** סַרְנֵ֣י פְלִשְׁתִּ֗ים הָֽעַזָּתִ֤י וְהָֽאַשְׁדּוֹדִי֙ הָאֶשְׁקְלוֹנִ֣י הַגִּתִּ֔י וְהָעֶקְרוֹנִ֖י וְהָעַוִּֽים׃
+מִֽן־הַשִּׁיח֞וֹר אֲשֶׁ֣ר **׀** עַל־פְּנֵ֣י מִצְרַ֗יִם וְעַ֨ד גְּב֤וּל עֶקְרוֹן֙ צָפ֔וֹנָה לַֽכְּנַעֲנִ֖י תֵּחָשֵׁ֑ב חֲמֵ֣שֶׁת **׀** סַרְנֵ֣י פְלִשְׁתִּ֗ים הָֽעַזָּתִ֤י וְהָֽאַשְׁדּוֹדִי֙ הָאֶשְׁקְלוֹנִ֣י הַגִּתִּ֔י וְהָעֶקְרוֹנִ֖י וְהָעַוִּֽים׃
 
 
 from Shiĥor, which is before Miżrayim, as far as the borders of ῾Eqron northward, which is counted to the Kena῾ani: five lords of the Pelishtim: the ῾Azzati, and the Ashdodi, the Eshqeloni, the Gitti, and the ῾Eqroni; also the ῾Avvim:
@@ -3539,7 +3539,7 @@ Nevertheless the children of Israel did not expel the Geshuri, nor the Ma῾akha
 [https://torahapp.org/share/book/Joshua/r/13:14](https://torahapp.org/share/book/Joshua/r/13:14)
 
 
-רַ֚ק לְשֵׁ֣בֶט הַלֵּוִ֔י לֹ֥א נָתַ֖ן נַחֲלָ֑ה אִשֵּׁ֨י יְהֹוָ֜ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ ה֣וּא נַחֲלָת֔וֹ כַּאֲשֶׁ֖ר דִּבֶּר־לֽוֹ׃{פ}
+רַ֚ק לְשֵׁ֣בֶט הַלֵּוִ֔י לֹ֥א נָתַ֖ן נַחֲלָ֑ה אִשֵּׁ֨י יְהֹוָ֜ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ ה֣וּא נַחֲלָת֔וֹ כַּאֲשֶׁ֖ר דִּבֶּר־לֽוֹ׃ {פ}
 
 
 Only to the tribe of Levi he gave no inheritance; the fire offerings of the Lord God of Yisra᾽el are their inheritance, as he said to them.
@@ -3616,7 +3616,7 @@ and Bet-pe῾or, and the slopes of Pisga, and Bet-hayeshimot,
 [https://torahapp.org/share/book/Joshua/r/13:21](https://torahapp.org/share/book/Joshua/r/13:21)
 
 
-וְכֹל֙ עָרֵ֣י הַמִּישֹׁ֔ר וְכׇֽל־מַמְלְכ֗וּת סִיחוֹן֙ מֶ֣לֶךְ הָאֱמֹרִ֔י אֲשֶׁ֥ר מָלַ֖ךְ בְּחֶשְׁבּ֑וֹן אֲשֶׁר֩ הִכָּ֨ה מֹשֶׁ֜ה אֹת֣וֹ**׀** וְאֶת־נְשִׂיאֵ֣י מִדְיָ֗ן אֶת־אֱוִ֤י וְאֶת־רֶ֙קֶם֙ וְאֶת־צ֤וּר וְאֶת־חוּר֙ וְאֶת־רֶ֔בַע נְסִיכֵ֣י סִיח֔וֹן יֹשְׁבֵ֖י הָאָֽרֶץ׃
+וְכֹל֙ עָרֵ֣י הַמִּישֹׁ֔ר וְכׇֽל־מַמְלְכ֗וּת סִיחוֹן֙ מֶ֣לֶךְ הָאֱמֹרִ֔י אֲשֶׁ֥ר מָלַ֖ךְ בְּחֶשְׁבּ֑וֹן אֲשֶׁר֩ הִכָּ֨ה מֹשֶׁ֜ה אֹת֣וֹ **׀** וְאֶת־נְשִׂיאֵ֣י מִדְיָ֗ן אֶת־אֱוִ֤י וְאֶת־רֶ֙קֶם֙ וְאֶת־צ֤וּר וְאֶת־חוּר֙ וְאֶת־רֶ֔בַע נְסִיכֵ֣י סִיח֔וֹן יֹשְׁבֵ֖י הָאָֽרֶץ׃
 
 
 and all the cities of the tableland, and all the kingdom of Siĥon king of the Emori, who reigned in Ḥeshbon, whom Moshe smote with the princes of Midyan, Evi, and Reqem, and Żur, and Ḥur, and Reva, princes of Siĥon, dwelling in the country.
@@ -3638,7 +3638,7 @@ Bil῾am also, of the son of Be῾or, the soothsayer, did the children of Yisra�
 [https://torahapp.org/share/book/Joshua/r/13:23](https://torahapp.org/share/book/Joshua/r/13:23)
 
 
-וַיְהִ֗י גְּבוּל֙ בְּנֵ֣י רְאוּבֵ֔ן הַיַּרְדֵּ֖ן וּגְב֑וּל זֹ֣את נַחֲלַ֤ת בְּנֵֽי־רְאוּבֵן֙ לְמִשְׁפְּחוֹתָ֔ם הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃{פ}
+וַיְהִ֗י גְּבוּל֙ בְּנֵ֣י רְאוּבֵ֔ן הַיַּרְדֵּ֖ן וּגְב֑וּל זֹ֣את נַחֲלַ֤ת בְּנֵֽי־רְאוּבֵן֙ לְמִשְׁפְּחוֹתָ֔ם הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃ {פ}
 
 
 And the border of the children of Re᾽uven was the Yarden, and its shore. This was the inheritance of the children of Re᾽uven by their families, the cities and their villages.
@@ -3693,7 +3693,7 @@ and in the valley of Bet-haram and Bet-nimra, and Sukkot, and Żafon, the rest o
 [https://torahapp.org/share/book/Joshua/r/13:28](https://torahapp.org/share/book/Joshua/r/13:28)
 
 
-זֹ֛את נַחֲלַ֥ת בְּנֵי־גָ֖ד לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים וְחַצְרֵיהֶֽם׃{ס}
+זֹ֛את נַחֲלַ֥ת בְּנֵי־גָ֖ד לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים וְחַצְרֵיהֶֽם׃ {ס}
 
 
 This is the inheritance of the children of Gad by their families, the cities, and their villages.
@@ -3715,7 +3715,7 @@ And Moshe gave inheritance to the half tribe of Menashshe: and this was the poss
 [https://torahapp.org/share/book/Joshua/r/13:30](https://torahapp.org/share/book/Joshua/r/13:30)
 
 
-וַיְהִ֣י גְבוּלָ֗ם מִמַּחֲנַ֨יִם כׇּֽל־הַבָּשָׁ֜ן כׇּֽל־מַמְלְכ֣וּת**׀** ע֣וֹג מֶֽלֶךְ־הַבָּשָׁ֗ן וְכׇל־חַוֺּ֥ת יָאִ֛יר אֲשֶׁ֥ר בַּבָּשָׁ֖ן שִׁשִּׁ֥ים עִֽיר׃
+וַיְהִ֣י גְבוּלָ֗ם מִמַּחֲנַ֨יִם כׇּֽל־הַבָּשָׁ֜ן כׇּֽל־מַמְלְכ֣וּת **׀** ע֣וֹג מֶֽלֶךְ־הַבָּשָׁ֗ן וְכׇל־חַוֺּ֥ת יָאִ֛יר אֲשֶׁ֥ר בַּבָּשָׁ֖ן שִׁשִּׁ֥ים עִֽיר׃
 
 
 And their border was from Maĥanayim, all Bashan, all the kingdom of ῾Og king of Bashan, and all the villages of Ya᾽ir, which are in Bashan, sixty cities:
@@ -3737,7 +3737,7 @@ and half Gil῾ad, and ῾Ashtarot, and Edre῾i, cities of the kingdom of ῾Og
 [https://torahapp.org/share/book/Joshua/r/13:32](https://torahapp.org/share/book/Joshua/r/13:32)
 
 
-אֵ֕לֶּה אֲשֶׁר־נִחַ֥ל מֹשֶׁ֖ה בְּעַֽרְב֣וֹת מוֹאָ֑ב מֵעֵ֛בֶר לְיַרְדֵּ֥ן יְרִיח֖וֹ מִזְרָֽחָה׃{פ}
+אֵ֕לֶּה אֲשֶׁר־נִחַ֥ל מֹשֶׁ֖ה בְּעַֽרְב֣וֹת מוֹאָ֑ב מֵעֵ֛בֶר לְיַרְדֵּ֥ן יְרִיח֖וֹ מִזְרָֽחָה׃ {פ}
 
 
 These are what Moshe did distribute for inheritance in the plains of Mo᾽av, on the other side of the Yarden, by Yeriĥo, eastward.
@@ -3748,7 +3748,7 @@ These are what Moshe did distribute for inheritance in the plains of Mo᾽av, on
 [https://torahapp.org/share/book/Joshua/r/13:33](https://torahapp.org/share/book/Joshua/r/13:33)
 
 
-וּלְשֵׁ֙בֶט֙ הַלֵּוִ֔י לֹא־נָתַ֥ן מֹשֶׁ֖ה נַחֲלָ֑ה יְהֹוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ ה֣וּא נַחֲלָתָ֔ם כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָהֶֽם׃{ס}
+וּלְשֵׁ֙בֶט֙ הַלֵּוִ֔י לֹא־נָתַ֥ן מֹשֶׁ֖ה נַחֲלָ֑ה יְהֹוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ ה֣וּא נַחֲלָתָ֔ם כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָהֶֽם׃ {ס}
 
 
 But to the tribe of Levi Moshe gave no inheritance: the Lord God of Yisra᾽el is their inheritance, as he said to them.
@@ -3806,7 +3806,7 @@ For the children of Yosef were two tribes, Menashshe and Efrayim: and they gave 
 [https://torahapp.org/share/book/Joshua/r/14:5](https://torahapp.org/share/book/Joshua/r/14:5)
 
 
-כַּאֲשֶׁ֨ר צִוָּ֤ה יְהֹוָה֙ אֶת־מֹשֶׁ֔ה כֵּ֥ן עָשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַֽיַּחְלְק֖וּ אֶת־הָאָֽרֶץ׃{פ}
+כַּאֲשֶׁ֨ר צִוָּ֤ה יְהֹוָה֙ אֶת־מֹשֶׁ֔ה כֵּ֥ן עָשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַֽיַּחְלְק֖וּ אֶת־הָאָֽרֶץ׃ {פ}
 
 
 As the Lord commanded Moshe, so the children of Yisra᾽el did, and they divided the land.
@@ -3861,7 +3861,7 @@ And Moshe swore on that day, saying, Surely the land on which thy feet have trod
 [https://torahapp.org/share/book/Joshua/r/14:10](https://torahapp.org/share/book/Joshua/r/14:10)
 
 
-וְעַתָּ֗ה הִנֵּה֩ הֶחֱיָ֨ה יְהֹוָ֥ה׀אוֹתִי֮ כַּאֲשֶׁ֣ר דִּבֵּר֒ זֶה֩ אַרְבָּעִ֨ים וְחָמֵ֜שׁ שָׁנָ֗ה מֵ֠אָ֠ז דִּבֶּ֨ר יְהֹוָ֜ה אֶת־הַדָּבָ֤ר הַזֶּה֙ אֶל־מֹשֶׁ֔ה אֲשֶׁר־הָלַ֥ךְ יִשְׂרָאֵ֖ל בַּמִּדְבָּ֑ר וְעַתָּה֙ הִנֵּ֣ה אָנֹכִ֣י הַיּ֔וֹם בֶּן־חָמֵ֥שׁ וּשְׁמֹנִ֖ים שָׁנָֽה׃
+וְעַתָּ֗ה הִנֵּה֩ הֶחֱיָ֨ה יְהֹוָ֥ה ׀ אוֹתִי֮ כַּאֲשֶׁ֣ר דִּבֵּר֒ זֶה֩ אַרְבָּעִ֨ים וְחָמֵ֜שׁ שָׁנָ֗ה מֵ֠אָ֠ז דִּבֶּ֨ר יְהֹוָ֜ה אֶת־הַדָּבָ֤ר הַזֶּה֙ אֶל־מֹשֶׁ֔ה אֲשֶׁר־הָלַ֥ךְ יִשְׂרָאֵ֖ל בַּמִּדְבָּ֑ר וְעַתָּה֙ הִנֵּ֣ה אָנֹכִ֣י הַיּ֔וֹם בֶּן־חָמֵ֥שׁ וּשְׁמֹנִ֖ים שָׁנָֽה׃
 
 
 And now, behold, the Lord has kept me alive, as he said, these forty five years, even since the Lord spoke this word to Moshe, while the children of Yisra᾽el wandered in the wilderness: and now, lo, I am this day eighty five years old.
@@ -3917,7 +3917,7 @@ And Yehoshua blessed him, and gave Ḥevron to Kalev the son of Yefunne for an i
 [https://torahapp.org/share/book/Joshua/r/14:15](https://torahapp.org/share/book/Joshua/r/14:15)
 
 
-וְשֵׁ֨ם חֶבְר֤וֹן לְפָנִים֙ קִרְיַ֣ת אַרְבַּ֔ע הָאָדָ֧ם הַגָּד֛וֹל בָּעֲנָקִ֖ים ה֑וּא וְהָאָ֥רֶץ שָֽׁקְטָ֖ה מִמִּלְחָמָֽה׃{פ}
+וְשֵׁ֨ם חֶבְר֤וֹן לְפָנִים֙ קִרְיַ֣ת אַרְבַּ֔ע הָאָדָ֧ם הַגָּד֛וֹל בָּעֲנָקִ֖ים ה֑וּא וְהָאָ֥רֶץ שָֽׁקְטָ֖ה מִמִּלְחָמָֽה׃ {פ}
 
 
 And the name of Ḥevron before was Qiryat-arba; this Arba was the biggest man among the ῾Anaqim. And the land had rest from war.
@@ -3997,7 +3997,7 @@ And the border went up to Bet-Ḥogla, and passed along by the north of Bet-῾a
 [https://torahapp.org/share/book/Joshua/r/15:7](https://torahapp.org/share/book/Joshua/r/15:7)
 
 
-וְעָלָ֨ה הַגְּב֥וּל׀דְּבִ֘רָה֮ מֵעֵ֣מֶק עָכוֹר֒ וְצָפ֜וֹנָה פֹּנֶ֣ה אֶל־הַגִּלְגָּ֗ל אֲשֶׁר־נֹ֙כַח֙ לְמַעֲלֵ֣ה אֲדֻמִּ֔ים אֲשֶׁ֥ר מִנֶּ֖גֶב לַנָּ֑חַל וְעָבַ֤ר הַגְּבוּל֙ אֶל־מֵי־עֵ֣ין שֶׁ֔מֶשׁ וְהָי֥וּ תֹצְאֹתָ֖יו אֶל־עֵ֥ין רֹגֵֽל׃
+וְעָלָ֨ה הַגְּב֥וּל ׀ דְּבִ֘רָה֮ מֵעֵ֣מֶק עָכוֹר֒ וְצָפ֜וֹנָה פֹּנֶ֣ה אֶל־הַגִּלְגָּ֗ל אֲשֶׁר־נֹ֙כַח֙ לְמַעֲלֵ֣ה אֲדֻמִּ֔ים אֲשֶׁ֥ר מִנֶּ֖גֶב לַנָּ֑חַל וְעָבַ֤ר הַגְּבוּל֙ אֶל־מֵי־עֵ֣ין שֶׁ֔מֶשׁ וְהָי֥וּ תֹצְאֹתָ֖יו אֶל־עֵ֥ין רֹגֵֽל׃
 
 
 and the border went up towards Devir from the valley of ῾Akhor, and so northward, turning towards Gilgal, which is opposite the ascent to Adummim, which is on the south side of the river: and the border passed toward the waters of ῾En-shemesh, and its terminations were at ῾En-rogel:
@@ -4119,7 +4119,7 @@ And ῾Otni᾽el the son of Qenaz, the brother of Kalev, took it: and he gave hi
 [https://torahapp.org/share/book/Joshua/r/15:18](https://torahapp.org/share/book/Joshua/r/15:18)
 
 
-וַיְהִ֣י**׀** בְּבוֹאָ֗הּ וַתְּסִיתֵ֙הוּ֙ לִשְׁא֤וֹל מֵאֵת־אָבִ֙יהָ֙ שָׂדֶ֔ה וַתִּצְנַ֖ח מֵעַ֣ל הַחֲמ֑וֹר וַיֹּֽאמֶר־לָ֥הּ כָּלֵ֖ב מַה־לָּֽךְ׃
+וַיְהִ֣י **׀** בְּבוֹאָ֗הּ וַתְּסִיתֵ֙הוּ֙ לִשְׁא֤וֹל מֵאֵת־אָבִ֙יהָ֙ שָׂדֶ֔ה וַתִּצְנַ֖ח מֵעַ֣ל הַחֲמ֑וֹר וַיֹּֽאמֶר־לָ֥הּ כָּלֵ֖ב מַה־לָּֽךְ׃
 
 
 And it came to pass, when she arrived, that she enticed him to ask of her father a field: and she came down from her ass; and Kalev said to her, What wouldst thou have?
@@ -4130,7 +4130,7 @@ And it came to pass, when she arrived, that she enticed him to ask of her father
 [https://torahapp.org/share/book/Joshua/r/15:19](https://torahapp.org/share/book/Joshua/r/15:19)
 
 
-וַתֹּ֜אמֶר תְּנָה־לִּ֣י בְרָכָ֗ה כִּ֣י אֶ֤רֶץ הַנֶּ֙גֶב֙ נְתַתָּ֔נִי וְנָתַתָּ֥ה לִ֖י גֻּלֹּ֣ת מָ֑יִם וַיִּתֶּן־לָ֗הּ אֵ֚ת גֻּלֹּ֣ת עִלִּיּ֔וֹת וְאֵ֖ת גֻּלֹּ֥ת תַּחְתִּיּֽוֹת׃{פ}
+וַתֹּ֜אמֶר תְּנָה־לִּ֣י בְרָכָ֗ה כִּ֣י אֶ֤רֶץ הַנֶּ֙גֶב֙ נְתַתָּ֔נִי וְנָתַתָּ֥ה לִ֖י גֻּלֹּ֣ת מָ֑יִם וַיִּתֶּן־לָ֗הּ אֵ֚ת גֻּלֹּ֣ת עִלִּיּ֔וֹת וְאֵ֖ת גֻּלֹּ֥ת תַּחְתִּיּֽוֹת׃ {פ}
 
 
 And she answered, give me a blessing; for thou hast given me the land of the Negev: give me also pools of water. And he gave her the upper pools, and the lower pools.
@@ -4196,7 +4196,7 @@ Zif, and Telem, and Be῾alot,
 [https://torahapp.org/share/book/Joshua/r/15:25](https://torahapp.org/share/book/Joshua/r/15:25)
 
 
-וְחָצ֤וֹר׀חֲדַתָּה֙ וּקְרִיּ֔וֹת חֶצְר֖וֹן הִ֥יא חָצֽוֹר׃
+וְחָצ֤וֹר ׀ חֲדַתָּה֙ וּקְרִיּ֔וֹת חֶצְר֖וֹן הִ֥יא חָצֽוֹר׃
 
 
 and Ḥażor, Ḥadatta, and Qeriyot, and Ḥeżron, which is Ḥażor,
@@ -4273,7 +4273,7 @@ and Żiqlag, and Madmanna, and Sansanna,
 [https://torahapp.org/share/book/Joshua/r/15:32](https://torahapp.org/share/book/Joshua/r/15:32)
 
 
-וּלְבָא֥וֹת וְשִׁלְחִ֖ים וְעַ֣יִן וְרִמּ֑וֹן כׇּל־עָרִ֛ים עֶשְׂרִ֥ים וָתֵ֖שַׁע וְחַצְרֵיהֶֽן׃{ס}
+וּלְבָא֥וֹת וְשִׁלְחִ֖ים וְעַ֣יִן וְרִמּ֑וֹן כׇּל־עָרִ֛ים עֶשְׂרִ֥ים וָתֵ֖שַׁע וְחַצְרֵיהֶֽן׃ {ס}
 
 
 and Leva᾽ot, and Shilĥim, and ῾Ayin, and Rimmon: all the cities were twenty nine, with their villages:
@@ -4317,7 +4317,7 @@ Yarmut, and ῾Adullam, Sokho, and ῾Azeqa,
 [https://torahapp.org/share/book/Joshua/r/15:36](https://torahapp.org/share/book/Joshua/r/15:36)
 
 
-וְשַׁעֲרַ֙יִם֙ וַֽעֲדִיתַ֔יִם וְהַגְּדֵרָ֖ה וּגְדֵרֹתָ֑יִם עָרִ֥ים אַרְבַּֽע־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃{ס}
+וְשַׁעֲרַ֙יִם֙ וַֽעֲדִיתַ֔יִם וְהַגְּדֵרָ֖ה וּגְדֵרֹתָ֑יִם עָרִ֥ים אַרְבַּֽע־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃ {ס}
 
 
 and Sha῾arayim, and ῾Aditayim, and Gedera, and Gederotayim; fourteen cities with their villages:
@@ -4372,7 +4372,7 @@ and Kabbon, and Laĥmas, and Kitlish,
 [https://torahapp.org/share/book/Joshua/r/15:41](https://torahapp.org/share/book/Joshua/r/15:41)
 
 
-וּגְדֵר֕וֹת בֵּית־דָּג֥וֹן וְנַעֲמָ֖ה וּמַקֵּדָ֑ה עָרִ֥ים שֵׁשׁ־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃{ס}
+וּגְדֵר֕וֹת בֵּית־דָּג֥וֹן וְנַעֲמָ֖ה וּמַקֵּדָ֑ה עָרִ֥ים שֵׁשׁ־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃ {ס}
 
 
 And Qederot, Bet-dagon, and Na῾ama, and Maqqeda; sixteen cities with their villages:
@@ -4405,7 +4405,7 @@ and Yiftaĥ, and Ashnah, and Neżiv,
 [https://torahapp.org/share/book/Joshua/r/15:44](https://torahapp.org/share/book/Joshua/r/15:44)
 
 
-וּקְעִילָ֥ה וְאַכְזִ֖יב וּמָֽרֵאשָׁ֑ה עָרִ֥ים תֵּ֖שַׁע וְחַצְרֵיהֶֽן׃{ס}
+וּקְעִילָ֥ה וְאַכְזִ֖יב וּמָֽרֵאשָׁ֑ה עָרִ֥ים תֵּ֖שַׁע וְחַצְרֵיהֶֽן׃ {ס}
 
 
 and Qe῾ila, and Akhziv, and Maresha; nine cities with their villages:
@@ -4427,7 +4427,7 @@ and Qe῾ila, and Akhziv, and Maresha; nine cities with their villages:
 [https://torahapp.org/share/book/Joshua/r/15:46](https://torahapp.org/share/book/Joshua/r/15:46)
 
 
-מֵעֶקְר֖וֹן וָיָ֑מָּה כֹּ֛ל אֲשֶׁר־עַל־יַ֥ד אַשְׁדּ֖וֹד וְחַצְרֵיהֶֽן׃{ס}
+מֵעֶקְר֖וֹן וָיָ֑מָּה כֹּ֛ל אֲשֶׁר־עַל־יַ֥ד אַשְׁדּ֖וֹד וְחַצְרֵיהֶֽן׃ {ס}
 
 
 from ῾Eqron to the sea, all that lay near Ashdod, with their villages:
@@ -4438,7 +4438,7 @@ from ῾Eqron to the sea, all that lay near Ashdod, with their villages:
 [https://torahapp.org/share/book/Joshua/r/15:47](https://torahapp.org/share/book/Joshua/r/15:47)
 
 
-אַשְׁדּ֞וֹד בְּנוֹתֶ֣יהָ וַחֲצֵרֶ֗יהָ עַזָּ֛ה בְּנוֹתֶ֥יהָ וַחֲצֵרֶ֖יהָ עַד־נַ֣חַל מִצְרָ֑יִם וְהַיָּ֥ם (הגבול) [הַגָּד֖וֹל] וּגְבֽוּל׃{ס}
+אַשְׁדּ֞וֹד בְּנוֹתֶ֣יהָ וַחֲצֵרֶ֗יהָ עַזָּ֛ה בְּנוֹתֶ֥יהָ וַחֲצֵרֶ֖יהָ עַד־נַ֣חַל מִצְרָ֑יִם וְהַיָּ֥ם (הגבול) [הַגָּד֖וֹל] וּגְבֽוּל׃ {ס}
 
 
 Ashdod with its hamlets and villages, ῾Azza with its hamlets and villages, to the wadi of Miżrayim, and the great sea, being its border;
@@ -4460,7 +4460,7 @@ and in the mountains, Shamir, and Yattir, and Sokho,
 [https://torahapp.org/share/book/Joshua/r/15:49](https://torahapp.org/share/book/Joshua/r/15:49)
 
 
-וְדַנָּ֥ה וְקִרְיַת־סַנָּ֖ה הִ֥יא דְבִֽר׃{ס}
+וְדַנָּ֥ה וְקִרְיַת־סַנָּ֖ה הִ֥יא דְבִֽר׃ {ס}
 
 
 and Danna, and Qiryat-sanna, which is Devir,
@@ -4482,7 +4482,7 @@ and ῾Anav, and Eshtemo, and ῾Anim,
 [https://torahapp.org/share/book/Joshua/r/15:51](https://torahapp.org/share/book/Joshua/r/15:51)
 
 
-וְגֹ֥שֶׁן וְחֹלֹ֖ן וְגִלֹ֑ה עָרִ֥ים אַחַת־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃{ס}
+וְגֹ֥שֶׁן וְחֹלֹ֖ן וְגִלֹ֑ה עָרִ֥ים אַחַת־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃ {ס}
 
 
 and Goshen, and Ḥolon, and Gilo; eleven cities with their villages:
@@ -4515,7 +4515,7 @@ and Yanus, and Bet-tappuaĥ, and Afeqa,
 [https://torahapp.org/share/book/Joshua/r/15:54](https://torahapp.org/share/book/Joshua/r/15:54)
 
 
-וְחֻמְטָ֗ה וְקִרְיַ֥ת אַרְבַּ֛ע הִ֥יא חֶבְר֖וֹן וְצִיעֹ֑ר עָרִ֥ים תֵּ֖שַׁע וְחַצְרֵיהֶֽן׃{ס}
+וְחֻמְטָ֗ה וְקִרְיַ֥ת אַרְבַּ֛ע הִ֥יא חֶבְר֖וֹן וְצִיעֹ֑ר עָרִ֥ים תֵּ֖שַׁע וְחַצְרֵיהֶֽן׃ {ס}
 
 
 and Ḥumta, and Qiryat-arba, which is Ḥevron, and Żi῾or; nine cities with their villages:
@@ -4526,7 +4526,7 @@ and Ḥumta, and Qiryat-arba, which is Ḥevron, and Żi῾or; nine cities with 
 [https://torahapp.org/share/book/Joshua/r/15:55](https://torahapp.org/share/book/Joshua/r/15:55)
 
 
-מָע֥וֹן׀כַּרְמֶ֖ל וָזִ֥יף וְיוּטָּֽה׃
+מָע֥וֹן ׀ כַּרְמֶ֖ל וָזִ֥יף וְיוּטָּֽה׃
 
 
 Ma῾on, Karmel, and Zif and Yuta,
@@ -4548,7 +4548,7 @@ and Yizre᾽el, and Yoqde῾am, and Zanoaĥ,
 [https://torahapp.org/share/book/Joshua/r/15:57](https://torahapp.org/share/book/Joshua/r/15:57)
 
 
-הַקַּ֖יִן גִּבְעָ֣ה וְתִמְנָ֑ה עָרִ֥ים עֶ֖שֶׂר וְחַצְרֵיהֶֽן׃{ס}
+הַקַּ֖יִן גִּבְעָ֣ה וְתִמְנָ֑ה עָרִ֥ים עֶ֖שֶׂר וְחַצְרֵיהֶֽן׃ {ס}
 
 
 Qayin, Giv῾a and Timna; ten cities with their villages:
@@ -4570,7 +4570,7 @@ Qayin, Giv῾a and Timna; ten cities with their villages:
 [https://torahapp.org/share/book/Joshua/r/15:59](https://torahapp.org/share/book/Joshua/r/15:59)
 
 
-וּמַעֲרָ֥ת וּבֵית־עֲנ֖וֹת וְאֶלְתְּקֹ֑ן עָרִ֥ים שֵׁ֖שׁ וְחַצְרֵיהֶֽן׃{פ}
+וּמַעֲרָ֥ת וּבֵית־עֲנ֖וֹת וְאֶלְתְּקֹ֑ן עָרִ֥ים שֵׁ֖שׁ וְחַצְרֵיהֶֽן׃ {פ}
 
 
 and Ma῾arat, and Bet-῾anot, and Elteqon; six cities with their villages:
@@ -4581,7 +4581,7 @@ and Ma῾arat, and Bet-῾anot, and Elteqon; six cities with their villages:
 [https://torahapp.org/share/book/Joshua/r/15:60](https://torahapp.org/share/book/Joshua/r/15:60)
 
 
-קִרְיַת־בַּ֗עַל הִ֛יא קִרְיַ֥ת יְעָרִ֖ים וְהָרַבָּ֑ה עָרִ֥ים שְׁתַּ֖יִם וְחַצְרֵיהֶֽן׃{ס}
+קִרְיַת־בַּ֗עַל הִ֛יא קִרְיַ֥ת יְעָרִ֖ים וְהָרַבָּ֑ה עָרִ֥ים שְׁתַּ֖יִם וְחַצְרֵיהֶֽן׃ {ס}
 
 
 Qiryat-ba῾al, which is Qiryat-ye῾arim and Rabba; two cities with their villages:
@@ -4614,7 +4614,7 @@ and Nivshan, and ῾Ir-hammelaĥ, and ῾En-gedi; six cities with their villages
 [https://torahapp.org/share/book/Joshua/r/15:63](https://torahapp.org/share/book/Joshua/r/15:63)
 
 
-וְאֶת־הַיְבוּסִי֙ יוֹשְׁבֵ֣י יְרוּשָׁלַ֔͏ִם לֹא־[יָכְל֥וּ] (יוכלו) בְנֵי־יְהוּדָ֖ה לְהוֹרִישָׁ֑ם וַיֵּ֨שֶׁב הַיְבוּסִ֜י אֶת־בְּנֵ֤י יְהוּדָה֙ בִּיר֣וּשָׁלַ֔͏ִם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וְאֶת־הַיְבוּסִי֙ יוֹשְׁבֵ֣י יְרוּשָׁלַ֔͏ִם לֹא־[יָכְל֥וּ] (יוכלו) בְנֵי־יְהוּדָ֖ה לְהוֹרִישָׁ֑ם וַיֵּ֨שֶׁב הַיְבוּסִ֜י אֶת־בְּנֵ֤י יְהוּדָה֙ בִּיר֣וּשָׁלַ֔͏ִם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 As for the Yevusi, the inhabitants of Yerushalayim, the children of Yehuda could not drive them out: but the Yevusi dwell with the children of Yehuda at Yerushalayim to this day.
@@ -4727,7 +4727,7 @@ together with the separate cities for the children of Efrayim among the inherita
 [https://torahapp.org/share/book/Joshua/r/16:10](https://torahapp.org/share/book/Joshua/r/16:10)
 
 
-וְלֹ֣א הוֹרִ֔ישׁוּ אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר וַיֵּ֨שֶׁב הַֽכְּנַעֲנִ֜י בְּקֶ֤רֶב אֶפְרַ֙יִם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וַיְהִ֖י לְמַס־עֹבֵֽד׃{פ}
+וְלֹ֣א הוֹרִ֔ישׁוּ אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר וַיֵּ֨שֶׁב הַֽכְּנַעֲנִ֜י בְּקֶ֤רֶב אֶפְרַ֙יִם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וַיְהִ֖י לְמַס־עֹבֵֽד׃ {פ}
 
 
 And they did not drive out the Kena῾ani that dwelt in Gezer; but the Kena῾ani dwell amongst Efrayim to this day, and became tax-paying servants.
@@ -4774,7 +4774,7 @@ But Żelofĥad, the son of Ḥefer, the son of Gil῾ad, the son of Makhir, the 
 [https://torahapp.org/share/book/Joshua/r/17:4](https://torahapp.org/share/book/Joshua/r/17:4)
 
 
-וַתִּקְרַ֡בְנָה לִפְנֵי֩ אֶלְעָזָ֨ר הַכֹּהֵ֜ן וְלִפְנֵ֣י**׀** יְהוֹשֻׁ֣עַ בִּן־נ֗וּן וְלִפְנֵ֤י הַנְּשִׂיאִים֙ לֵאמֹ֔ר יְהֹוָה֙ צִוָּ֣ה אֶת־מֹשֶׁ֔ה לָתֶת־לָ֥נוּ נַחֲלָ֖ה בְּת֣וֹךְ אַחֵ֑ינוּ וַיִּתֵּ֨ן לָהֶ֜ם אֶל־פִּ֤י יְהֹוָה֙ נַחֲלָ֔ה בְּת֖וֹךְ אֲחֵ֥י אֲבִיהֶֽן׃
+וַתִּקְרַ֡בְנָה לִפְנֵי֩ אֶלְעָזָ֨ר הַכֹּהֵ֜ן וְלִפְנֵ֣י **׀** יְהוֹשֻׁ֣עַ בִּן־נ֗וּן וְלִפְנֵ֤י הַנְּשִׂיאִים֙ לֵאמֹ֔ר יְהֹוָה֙ צִוָּ֣ה אֶת־מֹשֶׁ֔ה לָתֶת־לָ֥נוּ נַחֲלָ֖ה בְּת֣וֹךְ אַחֵ֑ינוּ וַיִּתֵּ֨ן לָהֶ֜ם אֶל־פִּ֤י יְהֹוָה֙ נַחֲלָ֔ה בְּת֖וֹךְ אֲחֵ֥י אֲבִיהֶֽן׃
 
 
 And they came near before El῾azar the priest, and before Yehoshua the son of Nun, and before the princes, saying, The Lord commanded Moshe to give us an inheritance among our brethren. Therefore according to the commandment of the Lord he gave them an inheritance among the brethren of their father.
@@ -4873,7 +4873,7 @@ Yet the children of Menashshe could not drive out the inhabitants of those citie
 [https://torahapp.org/share/book/Joshua/r/17:13](https://torahapp.org/share/book/Joshua/r/17:13)
 
 
-וַיְהִ֗י כִּ֤י חָֽזְקוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיִּתְּנ֥וּ אֶת־הַֽכְּנַעֲנִ֖י לָמַ֑ס וְהוֹרֵ֖שׁ לֹ֥א הֽוֹרִישֽׁוֹ׃{ס}
+וַיְהִ֗י כִּ֤י חָֽזְקוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיִּתְּנ֥וּ אֶת־הַֽכְּנַעֲנִ֖י לָמַ֑ס וְהוֹרֵ֖שׁ לֹ֥א הֽוֹרִישֽׁוֹ׃ {ס}
 
 
 Yet it came to pass, when the children of Yisra᾽el became strong, that they put the Kena῾ani to tribute; but did not utterly drive them out.
@@ -4928,7 +4928,7 @@ And Yehoshua spoke to the house of Yosef, to Efrayim and to Menashshe, saying, T
 [https://torahapp.org/share/book/Joshua/r/17:18](https://torahapp.org/share/book/Joshua/r/17:18)
 
 
-כִּ֣י הַ֤ר יִֽהְיֶה־לָּךְ֙ כִּֽי־יַ֣עַר ה֔וּא וּבֵ֣רֵאת֔וֹ וְהָיָ֥ה לְךָ֖ תֹּצְאֹתָ֑יו כִּֽי־תוֹרִ֣ישׁ אֶת־הַֽכְּנַעֲנִ֗י כִּ֣י רֶ֤כֶב בַּרְזֶל֙ ל֔וֹ כִּ֥י חָזָ֖ק הֽוּא׃{פ}
+כִּ֣י הַ֤ר יִֽהְיֶה־לָּךְ֙ כִּֽי־יַ֣עַר ה֔וּא וּבֵ֣רֵאת֔וֹ וְהָיָ֥ה לְךָ֖ תֹּצְאֹתָ֑יו כִּֽי־תוֹרִ֣ישׁ אֶת־הַֽכְּנַעֲנִ֗י כִּ֣י רֶ֤כֶב בַּרְזֶל֙ ל֔וֹ כִּ֥י חָזָ֖ק הֽוּא׃ {פ}
 
 
 but the mountain shall be thine; for it is a forest, and thou shalt cut it down: and its terminations shall be thine: for thou shalt drive out the Kena῾ani, though they have iron chariots, and though they are so strong.
@@ -5041,7 +5041,7 @@ And the men went and passed through the land, and wrote it down by cities into s
 [https://torahapp.org/share/book/Joshua/r/18:10](https://torahapp.org/share/book/Joshua/r/18:10)
 
 
-וַיַּשְׁלֵךְ֩ לָהֶ֨ם יְהוֹשֻׁ֧עַ גּוֹרָ֛ל בְּשִׁלֹ֖ה לִפְנֵ֣י יְהֹוָ֑ה וַיְחַלֶּק־שָׁ֨ם יְהוֹשֻׁ֧עַ אֶת־הָאָ֛רֶץ לִבְנֵ֥י יִשְׂרָאֵ֖ל כְּמַחְלְקֹתָֽם׃{פ}
+וַיַּשְׁלֵךְ֩ לָהֶ֨ם יְהוֹשֻׁ֧עַ גּוֹרָ֛ל בְּשִׁלֹ֖ה לִפְנֵ֣י יְהֹוָ֑ה וַיְחַלֶּק־שָׁ֨ם יְהוֹשֻׁ֧עַ אֶת־הָאָ֛רֶץ לִבְנֵ֥י יִשְׂרָאֵ֖ל כְּמַחְלְקֹתָֽם׃ {פ}
 
 
 And Yehoshua cast lots for them in Shilo before the Lord: and there Yehoshua divided the land to the children of Yisra᾽el according to their divisions.
@@ -5140,7 +5140,7 @@ and passed along toward the slope over against the ῾Arava northward, and went 
 [https://torahapp.org/share/book/Joshua/r/18:19](https://torahapp.org/share/book/Joshua/r/18:19)
 
 
-וְעָבַ֨ר הַגְּב֜וּל אֶל־כֶּ֣תֶף בֵּית־חׇגְלָה֮ צָפ֒וֹנָה֒ (והיה) [וְהָי֣וּ**׀**] (תצאותיו) [תֹּצְא֣וֹת] הַגְּב֗וּל אֶל־לְשׁ֤וֹן יָם־הַמֶּ֙לַח֙ צָפ֔וֹנָה אֶל־קְצֵ֥ה הַיַּרְדֵּ֖ן נֶ֑גְבָּה זֶ֖ה גְּב֥וּל נֶֽגֶב׃
+וְעָבַ֨ר הַגְּב֜וּל אֶל־כֶּ֣תֶף בֵּית־חׇגְלָה֮ צָפ֒וֹנָה֒ (והיה) [וְהָי֣וּ **׀**] (תצאותיו) [תֹּצְא֣וֹת] הַגְּב֗וּל אֶל־לְשׁ֤וֹן יָם־הַמֶּ֙לַח֙ צָפ֔וֹנָה אֶל־קְצֵ֥ה הַיַּרְדֵּ֖ן נֶ֑גְבָּה זֶ֖ה גְּב֥וּל נֶֽגֶב׃
 
 
 and the border passed along the slope of Bet-ĥogla northward: and the terminations of the border were at the north bay of the salt sea at the southern extremity of the Yarden: this was the south boundary.
@@ -5151,7 +5151,7 @@ and the border passed along the slope of Bet-ĥogla northward: and the terminati
 [https://torahapp.org/share/book/Joshua/r/18:20](https://torahapp.org/share/book/Joshua/r/18:20)
 
 
-וְהַיַּרְדֵּ֥ן יִגְבֹּל־אֹת֖וֹ לִפְאַת־קֵ֑דְמָה זֹ֡את נַחֲלַת֩ בְּנֵ֨י בִנְיָמִ֧ן לִגְבֽוּלֹתֶ֛יהָ סָבִ֖יב לְמִשְׁפְּחֹתָֽם׃{פ}
+וְהַיַּרְדֵּ֥ן יִגְבֹּל־אֹת֖וֹ לִפְאַת־קֵ֑דְמָה זֹ֡את נַחֲלַת֩ בְּנֵ֨י בִנְיָמִ֧ן לִגְבֽוּלֹתֶ֛יהָ סָבִ֖יב לְמִשְׁפְּחֹתָֽם׃ {פ}
 
 
 And the Yarden was the border of it on the east side. This was the inheritance of the children of Binyamin by its border round about, according to their families.
@@ -5239,7 +5239,7 @@ and Reqem, and Yirpe᾽el, and Tar᾽ala,
 [https://torahapp.org/share/book/Joshua/r/18:28](https://torahapp.org/share/book/Joshua/r/18:28)
 
 
-וְצֵלַ֡ע הָאֶ֜לֶף וְהַיְבוּסִ֨י הִ֤יא יְרוּשָׁלַ֙͏ִם֙ גִּבְעַ֣ת קִרְיַ֔ת עָרִ֥ים אַרְבַּֽע־עֶשְׂרֵ֖ה וְחַצְרֵיהֶ֑ן זֹ֛את נַחֲלַ֥ת בְּנֵֽי־בִנְיָמִ֖ן לְמִשְׁפְּחֹתָֽם׃{פ}
+וְצֵלַ֡ע הָאֶ֜לֶף וְהַיְבוּסִ֨י הִ֤יא יְרוּשָׁלַ֙͏ִם֙ גִּבְעַ֣ת קִרְיַ֔ת עָרִ֥ים אַרְבַּֽע־עֶשְׂרֵ֖ה וְחַצְרֵיהֶ֑ן זֹ֛את נַחֲלַ֥ת בְּנֵֽי־בִנְיָמִ֖ן לְמִשְׁפְּחֹתָֽם׃ {פ}
 
 
 and Żela, Elef, and Yevusi (which is Yerushalayim) Giv῾at and Qiryat; fourteen cities with their villages. This is the inheritance of the children of Binyamin according to their families.
@@ -5319,7 +5319,7 @@ and Bet-leva᾽ot, and Sharuĥen; thirteen cities and their villages:
 [https://torahapp.org/share/book/Joshua/r/19:7](https://torahapp.org/share/book/Joshua/r/19:7)
 
 
-עַ֥יִן׀רִמּ֖וֹן וָעֶ֣תֶר וְעָשָׁ֑ן עָרִ֥ים אַרְבַּ֖ע וְחַצְרֵיהֶֽן׃
+עַ֥יִן ׀ רִמּ֖וֹן וָעֶ֣תֶר וְעָשָׁ֑ן עָרִ֥ים אַרְבַּ֖ע וְחַצְרֵיהֶֽן׃
 
 
 ῾Ayin, Rimmon, and ῾Eter, and ῾Ashan; four cities and their villages:
@@ -5341,7 +5341,7 @@ and all the villages that were round about these cities to Ba῾alat-be᾽er, Ra
 [https://torahapp.org/share/book/Joshua/r/19:9](https://torahapp.org/share/book/Joshua/r/19:9)
 
 
-מֵחֶ֙בֶל֙ בְּנֵ֣י יְהוּדָ֔ה נַחֲלַ֖ת בְּנֵ֣י שִׁמְע֑וֹן כִּֽי־הָיָ֞ה חֵ֤לֶק בְּנֵֽי־יְהוּדָה֙ רַ֣ב מֵהֶ֔ם וַיִּנְחֲל֥וּ בְנֵֽי־שִׁמְע֖וֹן בְּת֥וֹךְ נַחֲלָתָֽם׃{פ}
+מֵחֶ֙בֶל֙ בְּנֵ֣י יְהוּדָ֔ה נַחֲלַ֖ת בְּנֵ֣י שִׁמְע֑וֹן כִּֽי־הָיָ֞ה חֵ֤לֶק בְּנֵֽי־יְהוּדָה֙ רַ֣ב מֵהֶ֔ם וַיִּנְחֲל֥וּ בְנֵֽי־שִׁמְע֖וֹן בְּת֥וֹךְ נַחֲלָתָֽם׃ {פ}
 
 
 Out of the portion of the children of Yehuda was the inheritance of the children of Shim῾on: for the part of the children of Yehuda was too much for them: therefore the children of Shim῾on had their inheritance within the inheritance of Yehuda.
@@ -5363,7 +5363,7 @@ And the third lot came out in favour of the children of Zevulun according to the
 [https://torahapp.org/share/book/Joshua/r/19:11](https://torahapp.org/share/book/Joshua/r/19:11)
 
 
-וְעָלָ֨ה גְבוּלָ֧ם׀לַיָּ֛מָּה וּמַרְעֲלָ֖ה וּפָגַ֣ע בְּדַבָּ֑שֶׁת וּפָגַע֙ אֶל־הַנַּ֔חַל אֲשֶׁ֖ר עַל־פְּנֵ֥י יׇקְנְעָֽם׃
+וְעָלָ֨ה גְבוּלָ֧ם ׀ לַיָּ֛מָּה וּמַרְעֲלָ֖ה וּפָגַ֣ע בְּדַבָּ֑שֶׁת וּפָגַע֙ אֶל־הַנַּ֔חַל אֲשֶׁ֖ר עַל־פְּנֵ֥י יׇקְנְעָֽם׃
 
 
 and their border went up on its western side by Mar῾ala, and reached to Dabbeshet, and reached the wadi that is before Yoqne῾am;
@@ -5418,7 +5418,7 @@ and Qattat, and Nahalal, and Shimron, and Yid᾽ala and Bet-leĥem: twelve citie
 [https://torahapp.org/share/book/Joshua/r/19:16](https://torahapp.org/share/book/Joshua/r/19:16)
 
 
-זֹ֛את נַֽחֲלַ֥ת בְּנֵי־זְבוּלֻ֖ן לְמִשְׁפְּחוֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃{פ}
+זֹ֛את נַֽחֲלַ֥ת בְּנֵי־זְבוּלֻ֖ן לְמִשְׁפְּחוֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃ {פ}
 
 
 This is the inheritance of the children of Zevulun according to their families, these cities with their villages.
@@ -5495,7 +5495,7 @@ and the border reached as far as Tavor, and Shaĥażma, and Bet-shemesh; and the
 [https://torahapp.org/share/book/Joshua/r/19:23](https://torahapp.org/share/book/Joshua/r/19:23)
 
 
-זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־יִשָּׂשכָ֖ר לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃{פ}
+זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־יִשָּׂשכָ֖ר לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃ {פ}
 
 
 This is the inheritance of the tribe of the children of Yissakhar according to their families, the cities and their villages.
@@ -5583,7 +5583,7 @@ and then the border turned to Rama, and to the fortress city of Żor; and the bo
 [https://torahapp.org/share/book/Joshua/r/19:31](https://torahapp.org/share/book/Joshua/r/19:31)
 
 
-זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־אָשֵׁ֖ר לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃{פ}
+זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־אָשֵׁ֖ר לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃ {פ}
 
 
 This is the inheritance of the tribe of the children of Asher according to their families, these cities with their villages.
@@ -5671,7 +5671,7 @@ and Yir᾽on, and Migdal-el, Ḥorem, and Bet-῾anat, and Bet-shemesh; nineteen
 [https://torahapp.org/share/book/Joshua/r/19:39](https://torahapp.org/share/book/Joshua/r/19:39)
 
 
-זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־נַפְתָּלִ֖י לְמִשְׁפְּחֹתָ֑ם הֶֽעָרִ֖ים וְחַצְרֵיהֶֽן׃{פ}
+זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־נַפְתָּלִ֖י לְמִשְׁפְּחֹתָ֑ם הֶֽעָרִ֖ים וְחַצְרֵיהֶֽן׃ {פ}
 
 
 This is the inheritance of the tribe of the children of Naftali according to their families, the cities and their villages.
@@ -5759,7 +5759,7 @@ and Me-yarqon, and Raqqon, with the border before Yafo.
 [https://torahapp.org/share/book/Joshua/r/19:47](https://torahapp.org/share/book/Joshua/r/19:47)
 
 
-וַיֵּצֵ֥א גְבוּל־בְּנֵי־דָ֖ן מֵהֶ֑ם וַיַּעֲל֣וּ בְנֵי־דָ֠ן וַיִּלָּחֲמ֨וּ עִם־לֶ֜שֶׁם וַיִּלְכְּד֥וּ אוֹתָ֣הּ**׀** וַיַּכּ֧וּ אוֹתָ֣הּ לְפִי־חֶ֗רֶב וַיִּֽרְשׁ֤וּ אוֹתָהּ֙ וַיֵּ֣שְׁבוּ בָ֔הּ וַיִּקְרְא֤וּ לְלֶ֙שֶׁם֙ דָּ֔ן כְּשֵׁ֖ם דָּ֥ן אֲבִיהֶֽם׃
+וַיֵּצֵ֥א גְבוּל־בְּנֵי־דָ֖ן מֵהֶ֑ם וַיַּעֲל֣וּ בְנֵי־דָ֠ן וַיִּלָּחֲמ֨וּ עִם־לֶ֜שֶׁם וַיִּלְכְּד֥וּ אוֹתָ֣הּ **׀** וַיַּכּ֧וּ אוֹתָ֣הּ לְפִי־חֶ֗רֶב וַיִּֽרְשׁ֤וּ אוֹתָהּ֙ וַיֵּ֣שְׁבוּ בָ֔הּ וַיִּקְרְא֤וּ לְלֶ֙שֶׁם֙ דָּ֔ן כְּשֵׁ֖ם דָּ֥ן אֲבִיהֶֽם׃
 
 
 And the border of the children of Dan came out too little for them: therefore the children of Dan went up to fight against Leshem, and took it, and smote it with the edge of the sword, and possessed it, and dwelt in it, and called Leshem, Dan, after the name of Dan their father.
@@ -5770,7 +5770,7 @@ And the border of the children of Dan came out too little for them: therefore th
 [https://torahapp.org/share/book/Joshua/r/19:48](https://torahapp.org/share/book/Joshua/r/19:48)
 
 
-זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־דָ֖ן לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃{ס}
+זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־דָ֖ן לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃ {ס}
 
 
 This is the inheritance of the tribe of the children of Dan according to their families, these cities with their villages.
@@ -5803,7 +5803,7 @@ according to the word of the Lord they gave him the city which he asked, Timnat-
 [https://torahapp.org/share/book/Joshua/r/19:51](https://torahapp.org/share/book/Joshua/r/19:51)
 
 
-אֵ֣לֶּה הַנְּחָלֹ֡ת אֲשֶׁ֣ר נִחֲל֣וּ אֶלְעָזָ֣ר הַכֹּהֵ֣ן׀וִיהוֹשֻׁ֪עַ בִּן־נ֟וּן וְרָאשֵׁ֣י הָאָב֣וֹת לְמַטּוֹת֩ בְּנֵי־יִשְׂרָאֵ֨ל׀בְּגוֹרָ֤ל׀בְּשִׁלֹה֙ לִפְנֵ֣י יְהֹוָ֔ה פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וַיְכַלּ֕וּ מֵחַלֵּ֖ק אֶת־הָאָֽרֶץ׃{פ}
+אֵ֣לֶּה הַנְּחָלֹ֡ת אֲשֶׁ֣ר נִחֲל֣וּ אֶלְעָזָ֣ר הַכֹּהֵ֣ן ׀ וִיהוֹשֻׁ֪עַ בִּן־נ֟וּן וְרָאשֵׁ֣י הָאָב֣וֹת לְמַטּוֹת֩ בְּנֵי־יִשְׂרָאֵ֨ל ׀ בְּגוֹרָ֤ל ׀ בְּשִׁלֹה֙ לִפְנֵ֣י יְהֹוָ֔ה פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וַיְכַלּ֕וּ מֵחַלֵּ֖ק אֶת־הָאָֽרֶץ׃ {פ}
 
 
 These are the territories which El῾azar the priest, and Yehoshua the son of Nun, and the heads of the fathers of the tribes of the children of Yisra᾽el divided for an inheritance by lot in Shilo before the Lord, at the door of the Tent of Meeting. So they made an end of dividing the country.
@@ -5850,7 +5850,7 @@ that the slayer that kills any person through error and unawares may flee there:
 [https://torahapp.org/share/book/Joshua/r/20:4](https://torahapp.org/share/book/Joshua/r/20:4)
 
 
-וְנָ֞ס אֶל־אַחַ֣ת**׀** מֵהֶעָרִ֣ים הָאֵ֗לֶּה וְעָמַד֙ פֶּ֚תַח שַׁ֣עַר הָעִ֔יר וְדִבֶּ֛ר בְּאׇזְנֵ֛י זִקְנֵֽי־הָעִ֥יר הַהִ֖יא אֶת־דְּבָרָ֑יו וְאָֽסְפ֨וּ אֹת֤וֹ הָעִ֙ירָה֙ אֲלֵיהֶ֔ם וְנָתְנוּ־ל֥וֹ מָק֖וֹם וְיָשַׁ֥ב עִמָּֽם׃
+וְנָ֞ס אֶל־אַחַ֣ת **׀** מֵהֶעָרִ֣ים הָאֵ֗לֶּה וְעָמַד֙ פֶּ֚תַח שַׁ֣עַר הָעִ֔יר וְדִבֶּ֛ר בְּאׇזְנֵ֛י זִקְנֵֽי־הָעִ֥יר הַהִ֖יא אֶת־דְּבָרָ֑יו וְאָֽסְפ֨וּ אֹת֤וֹ הָעִ֙ירָה֙ אֲלֵיהֶ֔ם וְנָתְנוּ־ל֥וֹ מָק֖וֹם וְיָשַׁ֥ב עִמָּֽם׃
 
 
 And when he that flees to one of those cities shall stand at the entrance of the gate of the city, and shall declare his cause in the ears of the elders of that city, then they shall admit him into the city to join them, and give him a place, that he may dwell among them.
@@ -5872,7 +5872,7 @@ And if the avenger of blood pursue after him, then they shall not deliver the sl
 [https://torahapp.org/share/book/Joshua/r/20:6](https://torahapp.org/share/book/Joshua/r/20:6)
 
 
-וְיָשַׁ֣ב**׀** בָּעִ֣יר הַהִ֗יא עַד־עׇמְד֞וֹ לִפְנֵ֤י הָעֵדָה֙ לַמִּשְׁפָּ֔ט עַד־מוֹת֙ הַכֹּהֵ֣ן הַגָּד֔וֹל אֲשֶׁ֥ר יִֽהְיֶ֖ה בַּיָּמִ֣ים הָהֵ֑ם אָ֣ז**׀** יָשׁ֣וּב הָרוֹצֵ֗חַ וּבָ֤א אֶל־עִירוֹ֙ וְאֶל־בֵּית֔וֹ אֶל־הָעִ֖יר אֲשֶׁר־נָ֥ס מִשָּֽׁם׃
+וְיָשַׁ֣ב **׀** בָּעִ֣יר הַהִ֗יא עַד־עׇמְד֞וֹ לִפְנֵ֤י הָעֵדָה֙ לַמִּשְׁפָּ֔ט עַד־מוֹת֙ הַכֹּהֵ֣ן הַגָּד֔וֹל אֲשֶׁ֥ר יִֽהְיֶ֖ה בַּיָּמִ֣ים הָהֵ֑ם אָ֣ז **׀** יָשׁ֣וּב הָרוֹצֵ֗חַ וּבָ֤א אֶל־עִירוֹ֙ וְאֶל־בֵּית֔וֹ אֶל־הָעִ֖יר אֲשֶׁר־נָ֥ס מִשָּֽׁם׃
 
 
 And he shall dwell in that city, until he stand before the congregation for judgment, until the death of the high priest that shall be in those days: then shall the slayer return, and come into his own city, and his own house, into the city from which he fled.
@@ -5905,7 +5905,7 @@ And on the other side of the Yarden by Yeriĥo eastward, they assigned Beżer in
 [https://torahapp.org/share/book/Joshua/r/20:9](https://torahapp.org/share/book/Joshua/r/20:9)
 
 
-אֵ֣לֶּה הָיוּ֩ עָרֵ֨י הַמּוּעָדָ֜ה לְכֹ֣ל**׀** בְּנֵ֣י יִשְׂרָאֵ֗ל וְלַגֵּר֙ הַגָּ֣ר בְּתוֹכָ֔ם לָנ֣וּס שָׁ֔מָּה כׇּל־מַכֵּה־נֶ֖פֶשׁ בִּשְׁגָגָ֑ה וְלֹ֣א יָמ֗וּת בְּיַד֙ גֹּאֵ֣ל הַדָּ֔ם עַד־עׇמְד֖וֹ לִפְנֵ֥י הָעֵדָֽה׃{פ}
+אֵ֣לֶּה הָיוּ֩ עָרֵ֨י הַמּוּעָדָ֜ה לְכֹ֣ל **׀** בְּנֵ֣י יִשְׂרָאֵ֗ל וְלַגֵּר֙ הַגָּ֣ר בְּתוֹכָ֔ם לָנ֣וּס שָׁ֔מָּה כׇּל־מַכֵּה־נֶ֖פֶשׁ בִּשְׁגָגָ֑ה וְלֹ֣א יָמ֗וּת בְּיַד֙ גֹּאֵ֣ל הַדָּ֔ם עַד־עׇמְד֖וֹ לִפְנֵ֥י הָעֵדָֽה׃ {פ}
 
 
 These were the appointed cities for all the children of Yisra᾽el, and for the stranger that sojourned among them, that whoever killed any person in error might flee there, and not die by the hand of the avenger of blood, until he stood before the congregation.
@@ -5930,7 +5930,7 @@ Then came near the heads of the fathers of the Levites to El῾azar the priest, 
 [https://torahapp.org/share/book/Joshua/r/21:2](https://torahapp.org/share/book/Joshua/r/21:2)
 
 
-וַיְדַבְּר֨וּ אֲלֵיהֶ֜ם בְּשִׁלֹ֗ה בְּאֶ֤רֶץ כְּנַ֙עַן֙ לֵאמֹ֔ר יְהֹוָה֙ צִוָּ֣ה בְיַד־מֹשֶׁ֔ה לָתֶת־לָ֥נוּ עָרִ֖ים לָשָׁ֑בֶת וּמִגְרְשֵׁיהֶ֖ן לִבְהֶמְתֵּֽנוּ׃{פ}
+וַיְדַבְּר֨וּ אֲלֵיהֶ֜ם בְּשִׁלֹ֗ה בְּאֶ֤רֶץ כְּנַ֙עַן֙ לֵאמֹ֔ר יְהֹוָה֙ צִוָּ֣ה בְיַד־מֹשֶׁ֔ה לָתֶת־לָ֥נוּ עָרִ֖ים לָשָׁ֑בֶת וּמִגְרְשֵׁיהֶ֖ן לִבְהֶמְתֵּֽנוּ׃ {פ}
 
 
 and they spoke to them at Shilo in the land of Kena῾an, saying, The Lord gave command by the hand of Moshe to give us cities to dwell in, with their pasture lands for our cattle.
@@ -5952,7 +5952,7 @@ And the children of Yisra᾽el gave to the Levites out of their inheritance, at 
 [https://torahapp.org/share/book/Joshua/r/21:4](https://torahapp.org/share/book/Joshua/r/21:4)
 
 
-וַיֵּצֵ֥א הַגּוֹרָ֖ל לְמִשְׁפְּחֹ֣ת הַקְּהָתִ֑י וַיְהִ֡י לִבְנֵי֩ אַהֲרֹ֨ן הַכֹּהֵ֜ן מִן־הַלְוִיִּ֗ם מִמַּטֵּ֣ה יְ֠הוּדָ֠ה וּמִמַּטֵּ֨ה הַשִּׁמְעֹנִ֜י וּמִמַּטֵּ֤ה בִנְיָמִן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃{ס}
+וַיֵּצֵ֥א הַגּוֹרָ֖ל לְמִשְׁפְּחֹ֣ת הַקְּהָתִ֑י וַיְהִ֡י לִבְנֵי֩ אַהֲרֹ֨ן הַכֹּהֵ֜ן מִן־הַלְוִיִּ֗ם מִמַּטֵּ֣ה יְ֠הוּדָ֠ה וּמִמַּטֵּ֨ה הַשִּׁמְעֹנִ֜י וּמִמַּטֵּ֤ה בִנְיָמִן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃ {ס}
 
 
 And the lot came out in favour of the families of the Qehati: and the children of Aharon the priest, who were of the Levites, had by lot out of the tribe of Yehuda, and out of the tribe of Shim῾on, and out of the tribe of Binyamin, thirteen cities.
@@ -5963,7 +5963,7 @@ And the lot came out in favour of the families of the Qehati: and the children o
 [https://torahapp.org/share/book/Joshua/r/21:5](https://torahapp.org/share/book/Joshua/r/21:5)
 
 
-וְלִבְנֵ֨י קְהָ֜ת הַנּֽוֹתָרִ֗ים מִמִּשְׁפְּחֹ֣ת מַטֵּֽה־אֶ֠פְרַ֠יִם וּֽמִמַּטֵּה־דָ֞ן וּמֵחֲצִ֨י מַטֵּ֧ה מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר׃{ס}
+וְלִבְנֵ֨י קְהָ֜ת הַנּֽוֹתָרִ֗ים מִמִּשְׁפְּחֹ֣ת מַטֵּֽה־אֶ֠פְרַ֠יִם וּֽמִמַּטֵּה־דָ֞ן וּמֵחֲצִ֨י מַטֵּ֧ה מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר׃ {ס}
 
 
 And the rest of the children of Qehat had by lot out of the families of the tribe of Efrayim, and out of the tribe of Dan, and out of the half tribe of Menashshe, ten cities.
@@ -5974,7 +5974,7 @@ And the rest of the children of Qehat had by lot out of the families of the trib
 [https://torahapp.org/share/book/Joshua/r/21:6](https://torahapp.org/share/book/Joshua/r/21:6)
 
 
-וְלִבְנֵ֣י גֵרְשׁ֗וֹן מִמִּשְׁפְּח֣וֹת מַטֵּֽה־יִשָּׂשכָ֣ר וּמִמַּטֵּֽה־אָ֠שֵׁ֠ר וּמִמַּטֵּ֨ה נַפְתָּלִ֜י וּ֠מֵחֲצִ֠י מַטֵּ֨ה מְנַשֶּׁ֤ה בַבָּשָׁן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃{ס}
+וְלִבְנֵ֣י גֵרְשׁ֗וֹן מִמִּשְׁפְּח֣וֹת מַטֵּֽה־יִשָּׂשכָ֣ר וּמִמַּטֵּֽה־אָ֠שֵׁ֠ר וּמִמַּטֵּ֨ה נַפְתָּלִ֜י וּ֠מֵחֲצִ֠י מַטֵּ֨ה מְנַשֶּׁ֤ה בַבָּשָׁן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃ {ס}
 
 
 And the children of Gershon had by lot out of the families of the tribe of Yissakhar, and out of the tribe of Asher, and out of the tribe of Naftali, and out of the half tribe of Menashshe in Bashan, thirteen cities.
@@ -5985,7 +5985,7 @@ And the children of Gershon had by lot out of the families of the tribe of Yissa
 [https://torahapp.org/share/book/Joshua/r/21:7](https://torahapp.org/share/book/Joshua/r/21:7)
 
 
-לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחֹתָ֗ם מִמַּטֵּ֨ה רְאוּבֵ֤ן וּמִמַּטֵּה־גָד֙ וּמִמַּטֵּ֣ה זְבוּלֻ֔ן עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃{ס}
+לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחֹתָ֗ם מִמַּטֵּ֨ה רְאוּבֵ֤ן וּמִמַּטֵּה־גָד֙ וּמִמַּטֵּ֣ה זְבוּלֻ֔ן עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃ {ס}
 
 
 The children of Merari by their families had out of the tribe of Re᾽uven, and out of the tribe of Gad, and out of the tribe of Zevulun, twelve cities.
@@ -5996,7 +5996,7 @@ The children of Merari by their families had out of the tribe of Re᾽uven, and 
 [https://torahapp.org/share/book/Joshua/r/21:8](https://torahapp.org/share/book/Joshua/r/21:8)
 
 
-וַיִּתְּנ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ לַלְוִיִּ֔ם אֶת־הֶעָרִ֥ים הָאֵ֖לֶּה וְאֶת־מִגְרְשֵׁיהֶ֑ן כַּאֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה בְּיַד־מֹשֶׁ֖ה בַּגּוֹרָֽל׃{פ}
+וַיִּתְּנ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ לַלְוִיִּ֔ם אֶת־הֶעָרִ֥ים הָאֵ֖לֶּה וְאֶת־מִגְרְשֵׁיהֶ֑ן כַּאֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה בְּיַד־מֹשֶׁ֖ה בַּגּוֹרָֽל׃ {פ}
 
 
 And the children of Yisra᾽el gave by lot to the Levites these cities with their pasture lands, as the Lord gave command by the hand of Moshe.
@@ -6040,7 +6040,7 @@ And they gave them the city of Arba the father of ῾Anaq, which city is Ḥevro
 [https://torahapp.org/share/book/Joshua/r/21:12](https://torahapp.org/share/book/Joshua/r/21:12)
 
 
-וְאֶת־שְׂדֵ֥ה הָעִ֖יר וְאֶת־חֲצֵרֶ֑יהָ נָ֥תְנ֛וּ לְכָלֵ֥ב בֶּן־יְפֻנֶּ֖ה בַּאֲחֻזָּתֽוֹ׃{ס}
+וְאֶת־שְׂדֵ֥ה הָעִ֖יר וְאֶת־חֲצֵרֶ֑יהָ נָ֥תְנ֛וּ לְכָלֵ֥ב בֶּן־יְפֻנֶּ֖ה בַּאֲחֻזָּתֽוֹ׃ {ס}
 
 
 But the fields of the city, and its villages, they gave to Kalev the son of Yefunne for his possession.
@@ -6051,7 +6051,7 @@ But the fields of the city, and its villages, they gave to Kalev the son of Yefu
 [https://torahapp.org/share/book/Joshua/r/21:13](https://torahapp.org/share/book/Joshua/r/21:13)
 
 
-וְלִבְנֵ֣י**׀** אַֽהֲרֹ֣ן הַכֹּהֵ֗ן נָֽתְנוּ֙ אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־חֶבְר֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ וְאֶת־לִבְנָ֖ה וְאֶת־מִגְרָשֶֽׁהָ׃
+וְלִבְנֵ֣י **׀** אַֽהֲרֹ֣ן הַכֹּהֵ֗ן נָֽתְנוּ֙ אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־חֶבְר֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ וְאֶת־לִבְנָ֖ה וְאֶת־מִגְרָשֶֽׁהָ׃
 
 
 Thus they gave to the children of Aharon the priest Ḥevron with its pasture lands, a city of refuge for the slayer; and Livna with its pasture lands,
@@ -6084,7 +6084,7 @@ and Ḥolon with its pasture lands, and Devir with its pasture lands,
 [https://torahapp.org/share/book/Joshua/r/21:16](https://torahapp.org/share/book/Joshua/r/21:16)
 
 
-וְאֶת־עַ֣יִן וְאֶת־מִגְרָשֶׁ֗הָ וְאֶת־יֻטָּה֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֣ים תֵּ֔שַׁע מֵאֵ֕ת שְׁנֵ֖י הַשְּׁבָטִ֥ים הָאֵֽלֶּה׃{ס}
+וְאֶת־עַ֣יִן וְאֶת־מִגְרָשֶׁ֗הָ וְאֶת־יֻטָּה֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֣ים תֵּ֔שַׁע מֵאֵ֕ת שְׁנֵ֖י הַשְּׁבָטִ֥ים הָאֵֽלֶּה׃ {ס}
 
 
 and ῾Ayin with its pasture lands, and Yutta with its pasture, and Bet-shemesh with its pasture lands; nine cities out of those two tribes.
@@ -6117,7 +6117,7 @@ And out of the tribe of Binyamin, Giv῾on with its pasture lands, and Geva with
 [https://torahapp.org/share/book/Joshua/r/21:19](https://torahapp.org/share/book/Joshua/r/21:19)
 
 
-כׇּל־עָרֵ֥י בְנֵֽי־אַהֲרֹ֖ן הַכֹּהֲנִ֑ים שְׁלֹשׁ־עֶשְׂרֵ֥ה עָרִ֖ים וּמִגְרְשֵׁיהֶֽן׃{ס}
+כׇּל־עָרֵ֥י בְנֵֽי־אַהֲרֹ֖ן הַכֹּהֲנִ֑ים שְׁלֹשׁ־עֶשְׂרֵ֥ה עָרִ֖ים וּמִגְרְשֵׁיהֶֽן׃ {ס}
 
 
 All the cities of the children of Aharon, the priests, thirteen cities with their pasture lands.
@@ -6150,7 +6150,7 @@ For they gave them Shekhem with its pasture lands in mount Efrayim, to be a city
 [https://torahapp.org/share/book/Joshua/r/21:22](https://torahapp.org/share/book/Joshua/r/21:22)
 
 
-וְאֶת־קִבְצַ֙יִם֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־בֵּ֥ית חוֹרֹ֖ן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃{ס}
+וְאֶת־קִבְצַ֙יִם֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־בֵּ֥ית חוֹרֹ֖ן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃ {ס}
 
 
 and Qivżayim with its pasture lands and Bet-ĥoron with its pasture lands; four cities.
@@ -6194,7 +6194,7 @@ And out of the half tribe of Menashshe, Ta῾nakh with its pasture lands and Gat
 [https://torahapp.org/share/book/Joshua/r/21:26](https://torahapp.org/share/book/Joshua/r/21:26)
 
 
-כׇּל־עָרִ֥ים עֶ֖שֶׂר וּמִגְרְשֵׁיהֶ֑ן לְמִשְׁפְּח֥וֹת בְּנֵי־קְהָ֖ת הַנּוֹתָרִֽים׃{ס}
+כׇּל־עָרִ֥ים עֶ֖שֶׂר וּמִגְרְשֵׁיהֶ֑ן לְמִשְׁפְּח֥וֹת בְּנֵי־קְהָ֖ת הַנּוֹתָרִֽים׃ {ס}
 
 
 All the cities were ten with their pasture lands for the families of the children of Qehat that remained.
@@ -6205,7 +6205,7 @@ All the cities were ten with their pasture lands for the families of the childre
 [https://torahapp.org/share/book/Joshua/r/21:27](https://torahapp.org/share/book/Joshua/r/21:27)
 
 
-וְלִבְנֵ֣י גֵֽרְשׁוֹן֮ מִמִּשְׁפְּחֹ֣ת הַלְוִיִּם֒ מֵחֲצִ֞י מַטֵּ֣ה מְנַשֶּׁ֗ה אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־[גּוֹלָ֤ן] (גלון) בַּבָּשָׁן֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־בְּעֶשְׁתְּרָ֖ה וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שְׁתָּֽיִם׃{ס}
+וְלִבְנֵ֣י גֵֽרְשׁוֹן֮ מִמִּשְׁפְּחֹ֣ת הַלְוִיִּם֒ מֵחֲצִ֞י מַטֵּ֣ה מְנַשֶּׁ֗ה אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־[גּוֹלָ֤ן] (גלון) בַּבָּשָׁן֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־בְּעֶשְׁתְּרָ֖ה וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שְׁתָּֽיִם׃ {ס}
 
 
 And to the children of Gershon, of the families of the Levites, out of the other half tribe of Menashshe they gave Golan in the Bashan with its pasture lands, to be a city of refuge for the slayer; and Be῾eshtera with its pasture lands; two cities.
@@ -6227,7 +6227,7 @@ And out of the tribe of Yissakhar, Qishyon with its pasture lands, Daverat with 
 [https://torahapp.org/share/book/Joshua/r/21:29](https://torahapp.org/share/book/Joshua/r/21:29)
 
 
-אֶת־יַרְמוּת֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־עֵ֥ין גַּנִּ֖ים וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃{ס}
+אֶת־יַרְמוּת֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־עֵ֥ין גַּנִּ֖ים וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃ {ס}
 
 
 Yarmut with its pasture lands, ῾En-gannim with its pasture lands; four cities.
@@ -6249,7 +6249,7 @@ And out of the tribe of Asher, Mish᾽al with its pasture lands, ῾Avdon with i
 [https://torahapp.org/share/book/Joshua/r/21:31](https://torahapp.org/share/book/Joshua/r/21:31)
 
 
-אֶת־חֶלְקָת֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־רְחֹ֖ב וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃{ס}
+אֶת־חֶלְקָת֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־רְחֹ֖ב וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃ {ס}
 
 
 Ḥelqat with its pasture lands, and Reĥov with its pastures; four cities.
@@ -6260,7 +6260,7 @@ And out of the tribe of Asher, Mish᾽al with its pasture lands, ῾Avdon with i
 [https://torahapp.org/share/book/Joshua/r/21:32](https://torahapp.org/share/book/Joshua/r/21:32)
 
 
-וּמִמַּטֵּ֨ה נַפְתָּלִ֜י אֶת־עִ֣יר**׀** מִקְלַ֣ט הָרֹצֵ֗חַ אֶת־קֶ֨דֶשׁ בַּגָּלִ֤יל וְאֶת־מִגְרָשֶׁ֙הָ֙ וְאֶת־חַמֹּ֥ת דֹּאר֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־קַרְתָּ֖ן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שָׁלֹֽשׁ׃
+וּמִמַּטֵּ֨ה נַפְתָּלִ֜י אֶת־עִ֣יר **׀** מִקְלַ֣ט הָרֹצֵ֗חַ אֶת־קֶ֨דֶשׁ בַּגָּלִ֤יל וְאֶת־מִגְרָשֶׁ֙הָ֙ וְאֶת־חַמֹּ֥ת דֹּאר֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־קַרְתָּ֖ן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שָׁלֹֽשׁ׃
 
 
 And out of the tribe of Naftali, Qedesh in Galilee with its pasture lands, to be a city of refuge for the slayer; and Ḥammot-dor with its pasture lands, and Qartan with its pasture lands, three cities.
@@ -6271,7 +6271,7 @@ And out of the tribe of Naftali, Qedesh in Galilee with its pasture lands, to be
 [https://torahapp.org/share/book/Joshua/r/21:33](https://torahapp.org/share/book/Joshua/r/21:33)
 
 
-כׇּל־עָרֵ֥י הַגֵּרְשֻׁנִּ֖י לְמִשְׁפְּחֹתָ֑ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר וּמִגְרְשֵׁיהֶֽן׃{ס}
+כׇּל־עָרֵ֥י הַגֵּרְשֻׁנִּ֖י לְמִשְׁפְּחֹתָ֑ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר וּמִגְרְשֵׁיהֶֽן׃ {ס}
 
 
 All the cities of the Gershunni according to their families were thirteen cities with their pasture lands.
@@ -6293,7 +6293,7 @@ And to the families of the children of Merari, the rest of the Levites, out of t
 [https://torahapp.org/share/book/Joshua/r/21:35](https://torahapp.org/share/book/Joshua/r/21:35)
 
 
-אֶת־דִּמְנָה֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶֽת־נַהֲלָ֖ל וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃{ס}
+אֶת־דִּמְנָה֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶֽת־נַהֲלָ֖ל וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃ {ס}
 
 
 Dimna with its pastures, Nahalal with its pasture lands; four cities.
@@ -6364,7 +6364,7 @@ All the cities of the Levites within the domain of the children of Yisra᾽el we
 [https://torahapp.org/share/book/Joshua/r/21:42](https://torahapp.org/share/book/Joshua/r/21:42)
 
 
-תִּֽהְיֶ֙ינָה֙ הֶעָרִ֣ים הָאֵ֔לֶּה עִ֣יר עִ֔יר וּמִגְרָשֶׁ֖יהָ סְבִיבֹתֶ֑יהָ כֵּ֖ן לְכׇל־הֶעָרִ֥ים הָאֵֽלֶּה׃{ס}
+תִּֽהְיֶ֙ינָה֙ הֶעָרִ֣ים הָאֵ֔לֶּה עִ֣יר עִ֔יר וּמִגְרָשֶׁ֖יהָ סְבִיבֹתֶ֑יהָ כֵּ֖ן לְכׇל־הֶעָרִ֥ים הָאֵֽלֶּה׃ {ס}
 
 
 These cities were every one with their pasture lands round about them: thus were all these cities.
@@ -6397,7 +6397,7 @@ And the Lord gave them rest round about, according to all that he swore to their
 [https://torahapp.org/share/book/Joshua/r/21:45](https://torahapp.org/share/book/Joshua/r/21:45)
 
 
-לֹא־נָפַ֣ל דָּבָ֔ר מִכֹּל֙ הַדָּבָ֣ר הַטּ֔וֹב אֲשֶׁר־דִּבֶּ֥ר יְהֹוָ֖ה אֶל־בֵּ֣ית יִשְׂרָאֵ֑ל הַכֹּ֖ל בָּֽא׃{פ}
+לֹא־נָפַ֣ל דָּבָ֔ר מִכֹּל֙ הַדָּבָ֣ר הַטּ֔וֹב אֲשֶׁר־דִּבֶּ֥ר יְהֹוָ֖ה אֶל־בֵּ֣ית יִשְׂרָאֵ֑ל הַכֹּ֖ל בָּֽא׃ {פ}
 
 
 Nothing failed of all the good things which the Lord had spoken to the house of Yisra᾽el; all came to pass.
@@ -6444,7 +6444,7 @@ you have not forsaken your brethren these many days, until this day, but have ke
 [https://torahapp.org/share/book/Joshua/r/22:4](https://torahapp.org/share/book/Joshua/r/22:4)
 
 
-וְעַתָּ֗ה הֵנִ֨יחַ יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ לַאֲחֵיכֶ֔ם כַּֽאֲשֶׁ֖ר דִּבֶּ֣ר לָהֶ֑ם וְעַתָּ֡ה פְּנוּ֩ וּלְכ֨וּ לָכֶ֜ם לְאׇהֳלֵיכֶ֗ם אֶל־אֶ֙רֶץ֙ אֲחֻזַּתְכֶ֔ם אֲשֶׁ֣ר**׀** נָתַ֣ן לָכֶ֗ם מֹשֶׁה֙ עֶ֣בֶד יְהֹוָ֔ה בְּעֵ֖בֶר הַיַּרְדֵּֽן׃
+וְעַתָּ֗ה הֵנִ֨יחַ יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ לַאֲחֵיכֶ֔ם כַּֽאֲשֶׁ֖ר דִּבֶּ֣ר לָהֶ֑ם וְעַתָּ֡ה פְּנוּ֩ וּלְכ֨וּ לָכֶ֜ם לְאׇהֳלֵיכֶ֗ם אֶל־אֶ֙רֶץ֙ אֲחֻזַּתְכֶ֔ם אֲשֶׁ֣ר **׀** נָתַ֣ן לָכֶ֗ם מֹשֶׁה֙ עֶ֣בֶד יְהֹוָ֔ה בְּעֵ֖בֶר הַיַּרְדֵּֽן׃
 
 
 And now the Lord your God has given rest to your brethren, as he promised them: therefore now return, and go to your tents, and to the land of your possession, which Moshe the servant of the Lord gave you on the other side of the Yarden.
@@ -6455,7 +6455,7 @@ And now the Lord your God has given rest to your brethren, as he promised them: 
 [https://torahapp.org/share/book/Joshua/r/22:5](https://torahapp.org/share/book/Joshua/r/22:5)
 
 
-רַ֣ק**׀** שִׁמְר֣וּ מְאֹ֗ד לַעֲשׂ֨וֹת אֶת־הַמִּצְוָ֣ה וְאֶת־הַתּוֹרָה֮ אֲשֶׁ֣ר צִוָּ֣ה אֶתְכֶם֮ מֹשֶׁ֣ה עֶֽבֶד־יְהֹוָה֒ לְ֠אַהֲבָ֠ה אֶת־יְהֹוָ֨ה אֱלֹהֵיכֶ֜ם וְלָלֶ֧כֶת בְּכׇל־דְּרָכָ֛יו וְלִשְׁמֹ֥ר מִצְוֺתָ֖יו וּלְדׇבְקָה־ב֑וֹ וּלְעׇבְד֕וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃
+רַ֣ק **׀** שִׁמְר֣וּ מְאֹ֗ד לַעֲשׂ֨וֹת אֶת־הַמִּצְוָ֣ה וְאֶת־הַתּוֹרָה֮ אֲשֶׁ֣ר צִוָּ֣ה אֶתְכֶם֮ מֹשֶׁ֣ה עֶֽבֶד־יְהֹוָה֒ לְ֠אַהֲבָ֠ה אֶת־יְהֹוָ֨ה אֱלֹהֵיכֶ֜ם וְלָלֶ֧כֶת בְּכׇל־דְּרָכָ֛יו וְלִשְׁמֹ֥ר מִצְוֺתָ֖יו וּלְדׇבְקָה־ב֑וֹ וּלְעׇבְד֕וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃
 
 
 But take great care to do the commandment and the Tora, which Moshe the servant of the Lord commanded you, to love the Lord your God, and to walk in all his ways, and to keep his commandments, and to hold fast to him, and to serve him with all your heart and with all your soul.
@@ -6466,7 +6466,7 @@ But take great care to do the commandment and the Tora, which Moshe the servant 
 [https://torahapp.org/share/book/Joshua/r/22:6](https://torahapp.org/share/book/Joshua/r/22:6)
 
 
-וַֽיְבָרְכֵ֖ם יְהוֹשֻׁ֑עַ וַֽיְשַׁלְּחֵ֔ם וַיֵּלְכ֖וּ אֶל־אׇהֳלֵיהֶֽם׃{פ}
+וַֽיְבָרְכֵ֖ם יְהוֹשֻׁ֑עַ וַֽיְשַׁלְּחֵ֔ם וַיֵּלְכ֖וּ אֶל־אׇהֳלֵיהֶֽם׃ {פ}
 
 
 So Yehoshua blessed them, and sent them away: and they went to their tents.
@@ -6477,7 +6477,7 @@ So Yehoshua blessed them, and sent them away: and they went to their tents.
 [https://torahapp.org/share/book/Joshua/r/22:7](https://torahapp.org/share/book/Joshua/r/22:7)
 
 
-וְלַֽחֲצִ֣י**׀** שֵׁ֣בֶט הַֽמְנַשֶּׁ֗ה נָתַ֣ן מֹשֶׁה֮ בַּבָּשָׁן֒ וּלְחֶצְי֗וֹ נָתַ֤ן יְהוֹשֻׁ֙עַ֙ עִם־אֲחֵיהֶ֔ם (מעבר) [בְּעֵ֥בֶר] הַיַּרְדֵּ֖ן יָ֑מָּה וְ֠גַ֠ם כִּֽי־שִׁלְּחָ֧ם יְהוֹשֻׁ֛עַ אֶל־אׇהֳלֵיהֶ֖ם וַֽיְבָרְכֵֽם׃
+וְלַֽחֲצִ֣י **׀** שֵׁ֣בֶט הַֽמְנַשֶּׁ֗ה נָתַ֣ן מֹשֶׁה֮ בַּבָּשָׁן֒ וּלְחֶצְי֗וֹ נָתַ֤ן יְהוֹשֻׁ֙עַ֙ עִם־אֲחֵיהֶ֔ם (מעבר) [בְּעֵ֥בֶר] הַיַּרְדֵּ֖ן יָ֑מָּה וְ֠גַ֠ם כִּֽי־שִׁלְּחָ֧ם יְהוֹשֻׁ֛עַ אֶל־אׇהֳלֵיהֶ֖ם וַֽיְבָרְכֵֽם׃
 
 
 Now to the one half of the tribe of Menashshe, Moshe had given possession in Bashan: but to the other half of it, Yehoshua had given territory among their brethren on this side of the Yarden westward. Moreover when Yehoshua sent them away to their tents, he blessed them,
@@ -6488,7 +6488,7 @@ Now to the one half of the tribe of Menashshe, Moshe had given possession in Bas
 [https://torahapp.org/share/book/Joshua/r/22:8](https://torahapp.org/share/book/Joshua/r/22:8)
 
 
-וַיֹּ֨אמֶר אֲלֵיהֶ֜ם לֵאמֹ֗ר בִּנְכָסִ֨ים רַבִּ֜ים שׁ֤וּבוּ אֶל־אׇֽהֳלֵיכֶם֙ וּבְמִקְנֶ֣ה רַב־מְאֹ֔ד בְּכֶ֨סֶף וּבְזָהָ֜ב וּבִנְחֹ֧שֶׁת וּבְבַרְזֶ֛ל וּבִשְׂלָמ֖וֹת הַרְבֵּ֣ה מְאֹ֑ד חִלְק֥וּ שְׁלַל־אֹיְבֵיכֶ֖ם עִם־אֲחֵיכֶֽם׃{פ}
+וַיֹּ֨אמֶר אֲלֵיהֶ֜ם לֵאמֹ֗ר בִּנְכָסִ֨ים רַבִּ֜ים שׁ֤וּבוּ אֶל־אׇֽהֳלֵיכֶם֙ וּבְמִקְנֶ֣ה רַב־מְאֹ֔ד בְּכֶ֨סֶף וּבְזָהָ֜ב וּבִנְחֹ֧שֶׁת וּבְבַרְזֶ֛ל וּבִשְׂלָמ֖וֹת הַרְבֵּ֣ה מְאֹ֑ד חִלְק֥וּ שְׁלַל־אֹיְבֵיכֶ֖ם עִם־אֲחֵיכֶֽם׃ {פ}
 
 
 and he spoke to them, saying, Return with much riches to your tents, and with very much cattle, with silver, and with gold, and with copper, and with iron, and with very many garments: divide the spoil of your enemies with your brethren.
@@ -6499,7 +6499,7 @@ and he spoke to them, saying, Return with much riches to your tents, and with ve
 [https://torahapp.org/share/book/Joshua/r/22:9](https://torahapp.org/share/book/Joshua/r/22:9)
 
 
-וַיָּשֻׁ֣בוּ וַיֵּלְכ֡וּ בְּנֵֽי־רְאוּבֵ֨ן וּבְנֵי־גָ֜ד וַחֲצִ֣י**׀** שֵׁ֣בֶט הַֽמְנַשֶּׁ֗ה מֵאֵת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל מִשִּׁלֹ֖ה אֲשֶׁ֣ר בְּאֶֽרֶץ־כְּנָ֑עַן לָלֶ֜כֶת אֶל־אֶ֣רֶץ הַגִּלְעָ֗ד אֶל־אֶ֤רֶץ אֲחֻזָּתָם֙ אֲשֶׁ֣ר נֹֽאחֲזוּ־בָ֔הּ עַל־פִּ֥י יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃
+וַיָּשֻׁ֣בוּ וַיֵּלְכ֡וּ בְּנֵֽי־רְאוּבֵ֨ן וּבְנֵי־גָ֜ד וַחֲצִ֣י **׀** שֵׁ֣בֶט הַֽמְנַשֶּׁ֗ה מֵאֵת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל מִשִּׁלֹ֖ה אֲשֶׁ֣ר בְּאֶֽרֶץ־כְּנָ֑עַן לָלֶ֜כֶת אֶל־אֶ֣רֶץ הַגִּלְעָ֗ד אֶל־אֶ֤רֶץ אֲחֻזָּתָם֙ אֲשֶׁ֣ר נֹֽאחֲזוּ־בָ֔הּ עַל־פִּ֥י יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃
 
 
 And the children of Re᾽uven and the children of Gad and the half tribe of Menashshe returned, and departed from the children of Yisra᾽el out of Shilo, which is in the land of Kena῾an, to go to the country of Gil῾ad, to the land of their possession, of which they were possessed, according to the word of the Lord by the hand of Moshe.
@@ -6532,7 +6532,7 @@ And the children of Yisra᾽el heard say, Behold, the children of Re᾽uven and 
 [https://torahapp.org/share/book/Joshua/r/22:12](https://torahapp.org/share/book/Joshua/r/22:12)
 
 
-וַֽיִּשְׁמְע֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַיִּקָּ֨הֲל֜וּ כׇּל־עֲדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ שִׁלֹ֔ה לַעֲל֥וֹת עֲלֵיהֶ֖ם לַצָּבָֽא׃{פ}
+וַֽיִּשְׁמְע֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַיִּקָּ֨הֲל֜וּ כׇּל־עֲדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ שִׁלֹ֔ה לַעֲל֥וֹת עֲלֵיהֶ֖ם לַצָּבָֽא׃ {פ}
 
 
 And when the children of Yisra᾽el heard of it, the whole congregation of the children of Yisra᾽el gathered themselves together at Shilo, to go up to war against them.
@@ -6576,7 +6576,7 @@ And they came to the children of Re᾽uven, and to the children of Gad, and to t
 [https://torahapp.org/share/book/Joshua/r/22:16](https://torahapp.org/share/book/Joshua/r/22:16)
 
 
-כֹּ֣ה אָמְר֞וּ כֹּ֣ל**׀** עֲדַ֣ת יְהֹוָ֗ה מָֽה־הַמַּ֤עַל הַזֶּה֙ אֲשֶׁ֤ר מְעַלְתֶּם֙ בֵּאלֹהֵ֣י יִשְׂרָאֵ֔ל לָשׁ֣וּב הַיּ֔וֹם מֵאַחֲרֵ֖י יְהֹוָ֑ה בִּבְנוֹתְכֶ֤ם לָכֶם֙ מִזְבֵּ֔חַ לִמְרׇדְכֶ֥ם הַיּ֖וֹם בַּיהֹוָֽה׃
+כֹּ֣ה אָמְר֞וּ כֹּ֣ל **׀** עֲדַ֣ת יְהֹוָ֗ה מָֽה־הַמַּ֤עַל הַזֶּה֙ אֲשֶׁ֤ר מְעַלְתֶּם֙ בֵּאלֹהֵ֣י יִשְׂרָאֵ֔ל לָשׁ֣וּב הַיּ֔וֹם מֵאַחֲרֵ֖י יְהֹוָ֑ה בִּבְנוֹתְכֶ֤ם לָכֶם֙ מִזְבֵּ֔חַ לִמְרׇדְכֶ֥ם הַיּ֖וֹם בַּיהֹוָֽה׃
 
 
 Thus says the whole congregation of the Lord, What trespass is this that you have committed against the God of Yisra᾽el, to turn away this day from following the Lord, by building for yourselves an altar, that you might rebel this day against the Lord?
@@ -6620,7 +6620,7 @@ Howbeit, if the land of your possession be unclean, then pass over to the land o
 [https://torahapp.org/share/book/Joshua/r/22:20](https://torahapp.org/share/book/Joshua/r/22:20)
 
 
-הֲל֣וֹא**׀** עָכָ֣ן בֶּן־זֶ֗רַח מָ֤עַל מַ֙עַל֙ בַּחֵ֔רֶם וְעַֽל־כׇּל־עֲדַ֥ת יִשְׂרָאֵ֖ל הָ֣יָה קָ֑צֶף וְהוּא֙ אִ֣ישׁ אֶחָ֔ד לֹ֥א גָוַ֖ע בַּעֲוֺנֽוֹ׃{ס}
+הֲל֣וֹא **׀** עָכָ֣ן בֶּן־זֶ֗רַח מָ֤עַל מַ֙עַל֙ בַּחֵ֔רֶם וְעַֽל־כׇּל־עֲדַ֥ת יִשְׂרָאֵ֖ל הָ֣יָה קָ֑צֶף וְהוּא֙ אִ֣ישׁ אֶחָ֔ד לֹ֥א גָוַ֖ע בַּעֲוֺנֽוֹ׃ {ס}
 
 
 Did not ῾Akhan the son of Zeraĥ commit a trespass in regard to the devoted property, and wrath fell on all the congregation of Yisra᾽el? and that man perished not alone in his iniquity.
@@ -6642,7 +6642,7 @@ Then the children of Re᾽uven and the children of Gad and the half tribe of Men
 [https://torahapp.org/share/book/Joshua/r/22:22](https://torahapp.org/share/book/Joshua/r/22:22)
 
 
-אֵל֩׀אֱלֹהִ֨ים׀יְהֹוָ֜ה אֵ֣ל׀אֱלֹהִ֤ים׀יְהֹוָה֙ ה֣וּא יֹדֵ֔עַ וְיִשְׂרָאֵ֖ל ה֣וּא יֵדָ֑ע אִם־בְּמֶ֤רֶד וְאִם־בְּמַ֙עַל֙ בַּיהֹוָ֔ה אַל־תּוֹשִׁיעֵ֖נוּ הַיּ֥וֹם הַזֶּֽה׃
+אֵל֩ ׀ אֱלֹהִ֨ים ׀ יְהֹוָ֜ה אֵ֣ל ׀ אֱלֹהִ֤ים ׀ יְהֹוָה֙ ה֣וּא יֹדֵ֔עַ וְיִשְׂרָאֵ֖ל ה֣וּא יֵדָ֑ע אִם־בְּמֶ֤רֶד וְאִם־בְּמַ֙עַל֙ בַּיהֹוָ֔ה אַל־תּוֹשִׁיעֵ֖נוּ הַיּ֥וֹם הַזֶּֽה׃
 
 
 The mighty One, God, the Lord, the mighty One, God, the Lord, he knows and Yisra᾽el shall know; if in rebellion, or if in transgression against the Lord, (save Thou us not this day,)
@@ -6719,7 +6719,7 @@ Therefore we said, that it shall be, when they should so say to us or to our gen
 [https://torahapp.org/share/book/Joshua/r/22:29](https://torahapp.org/share/book/Joshua/r/22:29)
 
 
-חָלִ֩ילָה֩ לָּ֨נוּ מִמֶּ֜נּוּ לִמְרֹ֣ד בַּֽיהֹוָ֗ה וְלָשׁ֤וּב הַיּוֹם֙ מֵאַחֲרֵ֣י יְהֹוָ֔ה לִבְנ֣וֹת מִזְבֵּ֔חַ לְעֹלָ֖ה לְמִנְחָ֣ה וּלְזָ֑בַח מִלְּבַ֗ד מִזְבַּח֙ יְהֹוָ֣ה אֱלֹהֵ֔ינוּ אֲשֶׁ֖ר לִפְנֵ֥י מִשְׁכָּנֽוֹ׃{פ}
+חָלִ֩ילָה֩ לָּ֨נוּ מִמֶּ֜נּוּ לִמְרֹ֣ד בַּֽיהֹוָ֗ה וְלָשׁ֤וּב הַיּוֹם֙ מֵאַחֲרֵ֣י יְהֹוָ֔ה לִבְנ֣וֹת מִזְבֵּ֔חַ לְעֹלָ֖ה לְמִנְחָ֣ה וּלְזָ֑בַח מִלְּבַ֗ד מִזְבַּח֙ יְהֹוָ֣ה אֱלֹהֵ֔ינוּ אֲשֶׁ֖ר לִפְנֵ֥י מִשְׁכָּנֽוֹ׃ {פ}
 
 
 God forbid that we should rebel against the Lord, and turn this day from following the Lord, to build an altar for burnt offerings, for meal offerings, or for sacrifices, besides the altar of the Lord our God that is before his tabernacle.
@@ -6741,7 +6741,7 @@ And when Pineĥas the priest, and the princes of the congregation and heads of t
 [https://torahapp.org/share/book/Joshua/r/22:31](https://torahapp.org/share/book/Joshua/r/22:31)
 
 
-וַיֹּ֣אמֶר פִּֽינְחָ֣ס בֶּן־אֶלְעָזָ֣ר הַכֹּהֵ֡ן אֶל־בְּנֵֽי־רְאוּבֵ֨ן וְאֶל־בְּנֵי־גָ֜ד וְאֶל־בְּנֵ֣י מְנַשֶּׁ֗ה הַיּ֤וֹם׀יָדַ֙עְנוּ֙ כִּֽי־בְתוֹכֵ֣נוּ יְהֹוָ֔ה אֲשֶׁ֛ר לֹא־מְעַלְתֶּ֥ם בַּיהֹוָ֖ה הַמַּ֣עַל הַזֶּ֑ה אָ֗ז הִצַּלְתֶּ֛ם אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל מִיַּ֥ד יְהֹוָֽה׃
+וַיֹּ֣אמֶר פִּֽינְחָ֣ס בֶּן־אֶלְעָזָ֣ר הַכֹּהֵ֡ן אֶל־בְּנֵֽי־רְאוּבֵ֨ן וְאֶל־בְּנֵי־גָ֜ד וְאֶל־בְּנֵ֣י מְנַשֶּׁ֗ה הַיּ֤וֹם ׀ יָדַ֙עְנוּ֙ כִּֽי־בְתוֹכֵ֣נוּ יְהֹוָ֔ה אֲשֶׁ֛ר לֹא־מְעַלְתֶּ֥ם בַּיהֹוָ֖ה הַמַּ֣עַל הַזֶּ֑ה אָ֗ז הִצַּלְתֶּ֛ם אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל מִיַּ֥ד יְהֹוָֽה׃
 
 
 And Pineĥas the son of El῾azar the priest said to the children of Re᾽uven, and to the children of Gad, and to the children of Menashshe, This day we perceive that the Lord is among us, because you have not committed this trespass against the Lord: now you have delivered the children of Yisra᾽el out of the hand of the Lord.
@@ -6752,7 +6752,7 @@ And Pineĥas the son of El῾azar the priest said to the children of Re᾽uven, 
 [https://torahapp.org/share/book/Joshua/r/22:32](https://torahapp.org/share/book/Joshua/r/22:32)
 
 
-וַיָּ֣שׇׁב פִּֽינְחָ֣ס בֶּן־אֶלְעָזָ֣ר הַכֹּהֵ֣ן׀וְהַנְּשִׂיאִ֡ים מֵאֵ֣ת בְּנֵֽי־רְאוּבֵן֩ וּמֵאֵ֨ת בְּנֵי־גָ֜ד מֵאֶ֧רֶץ הַגִּלְעָ֛ד אֶל־אֶ֥רֶץ כְּנַ֖עַן אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַיָּשִׁ֥בוּ אוֹתָ֖ם דָּבָֽר׃
+וַיָּ֣שׇׁב פִּֽינְחָ֣ס בֶּן־אֶלְעָזָ֣ר הַכֹּהֵ֣ן ׀ וְהַנְּשִׂיאִ֡ים מֵאֵ֣ת בְּנֵֽי־רְאוּבֵן֩ וּמֵאֵ֨ת בְּנֵי־גָ֜ד מֵאֶ֧רֶץ הַגִּלְעָ֛ד אֶל־אֶ֥רֶץ כְּנַ֖עַן אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַיָּשִׁ֥בוּ אוֹתָ֖ם דָּבָֽר׃
 
 
 And Pineĥas the son of El῾azar the priest, and the princes, returned from the children of Re᾽uven, and from the children of Gad, out of the land of Gil῾ad, to the land of Kena῾an, to the children of Yisra᾽el, and brought them back word.
@@ -6774,7 +6774,7 @@ And the thing pleased the children of Yisra᾽el; and the children of Yisra᾽el
 [https://torahapp.org/share/book/Joshua/r/22:34](https://torahapp.org/share/book/Joshua/r/22:34)
 
 
-וַֽיִּקְרְא֛וּ בְּנֵי־רְאוּבֵ֥ן וּבְנֵי־גָ֖ד לַמִּזְבֵּ֑חַ כִּ֣י עֵ֥ד הוּא֙ בֵּֽינֹתֵ֔ינוּ כִּ֥י יְהֹוָ֖ה הָאֱלֹהִֽים׃{פ}
+וַֽיִּקְרְא֛וּ בְּנֵי־רְאוּבֵ֥ן וּבְנֵי־גָ֖ד לַמִּזְבֵּ֑חַ כִּ֣י עֵ֥ד הוּא֙ בֵּֽינֹתֵ֔ינוּ כִּ֥י יְהֹוָ֖ה הָאֱלֹהִֽים׃ {פ}
 
 
 And the children of Re᾽uven and the children of Gad called the altar ῾Ed: for it shall be a witness between us that the Lord is God.
@@ -6887,7 +6887,7 @@ For the Lord has driven out from before you great nations and strong: but as for
 [https://torahapp.org/share/book/Joshua/r/23:10](https://torahapp.org/share/book/Joshua/r/23:10)
 
 
-אִישׁ־אֶחָ֥ד מִכֶּ֖ם יִרְדׇּף־אָ֑לֶף כִּ֣י**׀** יְהֹוָ֣ה אֱלֹהֵיכֶ֗ם ה֚וּא הַנִּלְחָ֣ם לָכֶ֔ם כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָכֶֽם׃
+אִישׁ־אֶחָ֥ד מִכֶּ֖ם יִרְדׇּף־אָ֑לֶף כִּ֣י **׀** יְהֹוָ֣ה אֱלֹהֵיכֶ֗ם ה֚וּא הַנִּלְחָ֣ם לָכֶ֔ם כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָכֶֽם׃
 
 
 One man of you would chase a thousand: for the Lord your God, he it is that fights for you, as he has promised you.
@@ -6909,7 +6909,7 @@ Take great care therefore to yourselves, that you love the Lord your God.
 [https://torahapp.org/share/book/Joshua/r/23:12](https://torahapp.org/share/book/Joshua/r/23:12)
 
 
-כִּ֣י**׀** אִם־שׁ֣וֹב תָּשׁ֗וּבוּ וּדְבַקְתֶּם֙ בְּיֶ֙תֶר֙ הַגּוֹיִ֣ם הָאֵ֔לֶּה הַנִּשְׁאָרִ֥ים הָאֵ֖לֶּה אִתְּכֶ֑ם וְהִֽתְחַתַּנְתֶּ֥ם בָּהֶ֛ם וּבָאתֶ֥ם בָּהֶ֖ם וְהֵ֥ם בָּכֶֽם׃
+כִּ֣י **׀** אִם־שׁ֣וֹב תָּשׁ֗וּבוּ וּדְבַקְתֶּם֙ בְּיֶ֙תֶר֙ הַגּוֹיִ֣ם הָאֵ֔לֶּה הַנִּשְׁאָרִ֥ים הָאֵ֖לֶּה אִתְּכֶ֑ם וְהִֽתְחַתַּנְתֶּ֥ם בָּהֶ֛ם וּבָאתֶ֥ם בָּהֶ֖ם וְהֵ֥ם בָּכֶֽם׃
 
 
 For if you should at all turn back to attach yourselves to the remnant of these nations, these that remain among you, and shall make marriages with them, and go in unto them, and they to you:
@@ -6931,7 +6931,7 @@ know for a certainty that the Lord your God will no more drive out any of these 
 [https://torahapp.org/share/book/Joshua/r/23:14](https://torahapp.org/share/book/Joshua/r/23:14)
 
 
-וְהִנֵּ֨ה אָנֹכִ֤י הוֹלֵךְ֙ הַיּ֔וֹם בְּדֶ֖רֶךְ כׇּל־הָאָ֑רֶץ וִידַעְתֶּ֞ם בְּכׇל־לְבַבְכֶ֣ם וּבְכׇל־נַפְשְׁכֶ֗ם כִּ֣י לֹֽא־נָפַל֩ דָּבָ֨ר אֶחָ֜ד מִכֹּ֣ל**׀** הַדְּבָרִ֣ים הַטּוֹבִ֗ים אֲשֶׁ֨ר דִּבֶּ֜ר יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ עֲלֵיכֶ֔ם הַכֹּל֙ בָּ֣אוּ לָכֶ֔ם לֹא־נָפַ֥ל מִמֶּ֖נּוּ דָּבָ֥ר אֶחָֽד׃
+וְהִנֵּ֨ה אָנֹכִ֤י הוֹלֵךְ֙ הַיּ֔וֹם בְּדֶ֖רֶךְ כׇּל־הָאָ֑רֶץ וִידַעְתֶּ֞ם בְּכׇל־לְבַבְכֶ֣ם וּבְכׇל־נַפְשְׁכֶ֗ם כִּ֣י לֹֽא־נָפַל֩ דָּבָ֨ר אֶחָ֜ד מִכֹּ֣ל **׀** הַדְּבָרִ֣ים הַטּוֹבִ֗ים אֲשֶׁ֨ר דִּבֶּ֜ר יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ עֲלֵיכֶ֔ם הַכֹּל֙ בָּ֣אוּ לָכֶ֔ם לֹא־נָפַ֥ל מִמֶּ֖נּוּ דָּבָ֥ר אֶחָֽד׃
 
 
 And, behold, this day I am going the way of all the earth: and you all know in your hearts and in your souls, that not one thing has failed of all the good things which the Lord your God spoke concerning you; all have come to you; not one thing has failed.
@@ -6953,7 +6953,7 @@ Therefore it shall come to pass, that as all good things are come upon you, whic
 [https://torahapp.org/share/book/Joshua/r/23:16](https://torahapp.org/share/book/Joshua/r/23:16)
 
 
-בְּ֠עׇבְרְכֶ֠ם אֶת־בְּרִ֨ית יְהֹוָ֥ה אֱלֹֽהֵיכֶם֮ אֲשֶׁ֣ר צִוָּ֣ה אֶתְכֶם֒ וַהֲלַכְתֶּ֗ם וַֽעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶ֑ם וְחָרָ֤ה אַף־יְהֹוָה֙ בָּכֶ֔ם וַאֲבַדְתֶּ֣ם מְהֵרָ֔ה מֵעַל֙ הָאָ֣רֶץ הַטּוֹבָ֔ה אֲשֶׁ֖ר נָתַ֥ן לָכֶֽם׃{פ}
+בְּ֠עׇבְרְכֶ֠ם אֶת־בְּרִ֨ית יְהֹוָ֥ה אֱלֹֽהֵיכֶם֮ אֲשֶׁ֣ר צִוָּ֣ה אֶתְכֶם֒ וַהֲלַכְתֶּ֗ם וַֽעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶ֑ם וְחָרָ֤ה אַף־יְהֹוָה֙ בָּכֶ֔ם וַאֲבַדְתֶּ֣ם מְהֵרָ֔ה מֵעַל֙ הָאָ֣רֶץ הַטּוֹבָ֔ה אֲשֶׁ֖ר נָתַ֥ן לָכֶֽם׃ {פ}
 
 
 if you should transgress the covenant of the Lord your God, which he commanded you, and you should go and serve other gods, and bow yourselves down to them. Then shall the anger of the Lord burn against you, and you shall perish quickly from off the good land which he has given to you.
@@ -7033,7 +7033,7 @@ And I brought your fathers out of Miżrayim: and you came to the sea; and Miżra
 [https://torahapp.org/share/book/Joshua/r/24:7](https://torahapp.org/share/book/Joshua/r/24:7)
 
 
-וַיִּצְעֲק֣וּ אֶל־יְהֹוָ֗ה וַיָּ֨שֶׂם מַאֲפֵ֜ל בֵּינֵיכֶ֣ם**׀** וּבֵ֣ין הַמִּצְרִ֗ים וַיָּבֵ֨א עָלָ֤יו אֶת־הַיָּם֙ וַיְכַסֵּ֔הוּ וַתִּרְאֶ֙ינָה֙ עֵינֵיכֶ֔ם אֵ֥ת אֲשֶׁר־עָשִׂ֖יתִי בְּמִצְרָ֑יִם וַתֵּשְׁב֥וּ בַמִּדְבָּ֖ר יָמִ֥ים רַבִּֽים׃
+וַיִּצְעֲק֣וּ אֶל־יְהֹוָ֗ה וַיָּ֨שֶׂם מַאֲפֵ֜ל בֵּינֵיכֶ֣ם **׀** וּבֵ֣ין הַמִּצְרִ֗ים וַיָּבֵ֨א עָלָ֤יו אֶת־הַיָּם֙ וַיְכַסֵּ֔הוּ וַתִּרְאֶ֙ינָה֙ עֵינֵיכֶ֔ם אֵ֥ת אֲשֶׁר־עָשִׂ֖יתִי בְּמִצְרָ֑יִם וַתֵּשְׁב֥וּ בַמִּדְבָּ֖ר יָמִ֥ים רַבִּֽים׃
 
 
 And when they cried to the Lord, he put darkness between you and Miżrayim, and brought the sea upon them, and covered them; and your eyes have seen what I have done in Miżrayim: and you dwelt in the wilderness many days:
@@ -7099,7 +7099,7 @@ And I sent the hornet before you, which drove them out from before you, the two 
 [https://torahapp.org/share/book/Joshua/r/24:13](https://torahapp.org/share/book/Joshua/r/24:13)
 
 
-וָאֶתֵּ֨ן לָכֶ֜ם אֶ֣רֶץ**׀** אֲשֶׁ֧ר לֹֽא־יָגַ֣עְתָּ בָּ֗הּ וְעָרִים֙ אֲשֶׁ֣ר לֹֽא־בְנִיתֶ֔ם וַתֵּשְׁב֖וּ בָּהֶ֑ם כְּרָמִ֤ים וְזֵיתִים֙ אֲשֶׁ֣ר לֹֽא־נְטַעְתֶּ֔ם אַתֶּ֖ם אֹכְלִֽים׃
+וָאֶתֵּ֨ן לָכֶ֜ם אֶ֣רֶץ **׀** אֲשֶׁ֧ר לֹֽא־יָגַ֣עְתָּ בָּ֗הּ וְעָרִים֙ אֲשֶׁ֣ר לֹֽא־בְנִיתֶ֔ם וַתֵּשְׁב֖וּ בָּהֶ֑ם כְּרָמִ֤ים וְזֵיתִים֙ אֲשֶׁ֣ר לֹֽא־נְטַעְתֶּ֔ם אַתֶּ֖ם אֹכְלִֽים׃
 
 
 And I have given you a land for which you did not labour, and cities which you did not build, and you dwell in them; of vineyards and oliveyards which you did not plant, do you eat.
@@ -7121,7 +7121,7 @@ Now therefore fear the Lord, and serve him in sincerity and in truth: and put aw
 [https://torahapp.org/share/book/Joshua/r/24:15](https://torahapp.org/share/book/Joshua/r/24:15)
 
 
-וְאִם֩ רַ֨ע בְּֽעֵינֵיכֶ֜ם לַעֲבֹ֣ד אֶת־יְהֹוָ֗ה בַּחֲר֨וּ לָכֶ֣ם הַיּוֹם֮ אֶת־מִ֣י תַעֲבֹדוּן֒ אִ֣ם אֶת־אֱלֹהִ֞ים אֲשֶׁר־עָבְד֣וּ אֲבוֹתֵיכֶ֗ם אֲשֶׁר֙ (בעבר) [מֵעֵ֣בֶר] הַנָּהָ֔ר וְאִם֙ אֶת־אֱלֹהֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֥ר אַתֶּ֖ם יֹשְׁבִ֣ים בְּאַרְצָ֑ם וְאָנֹכִ֣י וּבֵיתִ֔י נַעֲבֹ֖ד אֶת־יְהֹוָֽה׃{פ}
+וְאִם֩ רַ֨ע בְּֽעֵינֵיכֶ֜ם לַעֲבֹ֣ד אֶת־יְהֹוָ֗ה בַּחֲר֨וּ לָכֶ֣ם הַיּוֹם֮ אֶת־מִ֣י תַעֲבֹדוּן֒ אִ֣ם אֶת־אֱלֹהִ֞ים אֲשֶׁר־עָבְד֣וּ אֲבוֹתֵיכֶ֗ם אֲשֶׁר֙ (בעבר) [מֵעֵ֣בֶר] הַנָּהָ֔ר וְאִם֙ אֶת־אֱלֹהֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֥ר אַתֶּ֖ם יֹשְׁבִ֣ים בְּאַרְצָ֑ם וְאָנֹכִ֣י וּבֵיתִ֔י נַעֲבֹ֖ד אֶת־יְהֹוָֽה׃ {פ}
 
 
 And if it seem evil to you to serve the Lord, choose this day whom you will serve; whether the gods which your fathers served that were on the other side of the river, or the gods of the Emori, in whose land you dwell: but as for me and my house, we will serve the Lord.
@@ -7242,7 +7242,7 @@ So Yehoshua made a covenant with the people that day, and set them a statute and
 [https://torahapp.org/share/book/Joshua/r/24:26](https://torahapp.org/share/book/Joshua/r/24:26)
 
 
-וַיִּכְתֹּ֤ב יְהוֹשֻׁ֙עַ֙ אֶת־הַדְּבָרִ֣ים הָאֵ֔לֶּה בְּסֵ֖פֶר תּוֹרַ֣ת אֱלֹהִ֑ים וַיִּקַּח֙ אֶ֣בֶן גְּדוֹלָ֔ה וַיְקִימֶ֣הָ שָּׁ֔ם תַּ֚חַת הָֽאַלָּ֔ה אֲשֶׁ֖ר בְּמִקְדַּ֥שׁ יְהֹוָֽה׃{פ}
+וַיִּכְתֹּ֤ב יְהוֹשֻׁ֙עַ֙ אֶת־הַדְּבָרִ֣ים הָאֵ֔לֶּה בְּסֵ֖פֶר תּוֹרַ֣ת אֱלֹהִ֑ים וַיִּקַּח֙ אֶ֣בֶן גְּדוֹלָ֔ה וַיְקִימֶ֣הָ שָּׁ֔ם תַּ֚חַת הָֽאַלָּ֔ה אֲשֶׁ֖ר בְּמִקְדַּ֥שׁ יְהֹוָֽה׃ {פ}
 
 
 And Yehoshua wrote these words in the book of the Tora of God, and took a great stone, and set it up there under the oak, that was by the sanctuary of the Lord.
@@ -7264,7 +7264,7 @@ And Yehoshua said to all the people, Behold, this stone shall be a witness to us
 [https://torahapp.org/share/book/Joshua/r/24:28](https://torahapp.org/share/book/Joshua/r/24:28)
 
 
-וַיְשַׁלַּ֤ח יְהוֹשֻׁ֙עַ֙ אֶת־הָעָ֔ם אִ֖ישׁ לְנַחֲלָתֽוֹ׃{פ}
+וַיְשַׁלַּ֤ח יְהוֹשֻׁ֙עַ֙ אֶת־הָעָ֔ם אִ֖ישׁ לְנַחֲלָתֽוֹ׃ {פ}
 
 
 So Yehoshua let the people depart, every man to his inheritance.
@@ -7297,7 +7297,7 @@ And they buried him in the border of his inheritance in Timnat-seraĥ, which is 
 [https://torahapp.org/share/book/Joshua/r/24:31](https://torahapp.org/share/book/Joshua/r/24:31)
 
 
-וַיַּעֲבֹ֤ד יִשְׂרָאֵל֙ אֶת־יְהֹוָ֔ה כֹּ֖ל יְמֵ֣י יְהוֹשֻׁ֑עַ וְכֹ֣ל**׀** יְמֵ֣י הַזְּקֵנִ֗ים אֲשֶׁ֨ר הֶאֱרִ֤יכוּ יָמִים֙ אַחֲרֵ֣י יְהוֹשֻׁ֔עַ וַאֲשֶׁ֣ר יָדְע֗וּ אֵ֚ת כׇּל־מַעֲשֵׂ֣ה יְהֹוָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃
+וַיַּעֲבֹ֤ד יִשְׂרָאֵל֙ אֶת־יְהֹוָ֔ה כֹּ֖ל יְמֵ֣י יְהוֹשֻׁ֑עַ וְכֹ֣ל **׀** יְמֵ֣י הַזְּקֵנִ֗ים אֲשֶׁ֨ר הֶאֱרִ֤יכוּ יָמִים֙ אַחֲרֵ֣י יְהוֹשֻׁ֔עַ וַאֲשֶׁ֣ר יָדְע֗וּ אֵ֚ת כׇּל־מַעֲשֵׂ֣ה יְהֹוָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃
 
 
 And Yisra᾽el served the Lord all the days of Yehoshua, and all the days of the elders that outlived Yehoshua, and who had known all the deeds of the Lord, that he had done for Yisra᾽el.
@@ -7308,7 +7308,7 @@ And Yisra᾽el served the Lord all the days of Yehoshua, and all the days of the
 [https://torahapp.org/share/book/Joshua/r/24:32](https://torahapp.org/share/book/Joshua/r/24:32)
 
 
-וְאֶת־עַצְמ֣וֹת י֠וֹסֵ֠ף אֲשֶׁר־הֶעֱל֨וּ בְנֵי־יִשְׂרָאֵ֥ל׀מִמִּצְרַ֘יִם֮ קָבְר֣וּ בִשְׁכֶם֒ בְּחֶלְקַ֣ת הַשָּׂדֶ֗ה אֲשֶׁ֨ר קָנָ֧ה יַעֲקֹ֛ב מֵאֵ֛ת בְּנֵי־חֲמ֥וֹר אֲבִֽי־שְׁכֶ֖ם בְּמֵאָ֣ה קְשִׂיטָ֑ה וַיִּֽהְי֥וּ לִבְנֵֽי־יוֹסֵ֖ף לְנַחֲלָֽה׃
+וְאֶת־עַצְמ֣וֹת י֠וֹסֵ֠ף אֲשֶׁר־הֶעֱל֨וּ בְנֵי־יִשְׂרָאֵ֥ל ׀ מִמִּצְרַ֘יִם֮ קָבְר֣וּ בִשְׁכֶם֒ בְּחֶלְקַ֣ת הַשָּׂדֶ֗ה אֲשֶׁ֨ר קָנָ֧ה יַעֲקֹ֛ב מֵאֵ֛ת בְּנֵי־חֲמ֥וֹר אֲבִֽי־שְׁכֶ֖ם בְּמֵאָ֣ה קְשִׂיטָ֑ה וַיִּֽהְי֥וּ לִבְנֵֽי־יוֹסֵ֖ף לְנַחֲלָֽה׃
 
 
 And the bones of Yosef, which the children of Yisra᾽el brought up out of Miżrayim, they buried in Shekhem, in a section of ground which Ya῾aqov bought from the sons of Ḥamor the father of Shekhem for a hundred qesita: and they became the inheritance of the children of Yosef.

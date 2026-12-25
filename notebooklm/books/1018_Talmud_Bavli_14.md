@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1356, License: CC-BY
 **סוּכָּה** שֶׁהִיא גְּבוֹהָה לְמַעְלָה מֵעֶשְׂרִים אַמָּה — פְּסוּלָה. וְרַבִּי יְהוּדָה מַכְשִׁיר.
 
 
-**MISHNA:** **A *sukka*,** i.e., its roofing, which is the main and most crucial element of the mitzva, **that is more than twenty cubits high is unfit. Rabbi Yehuda deems it fit.**
+**MISHNA: A *sukka*,** i.e., its roofing, which is the main and most crucial element of the mitzva, **that is more than twenty cubits high is unfit. Rabbi Yehuda deems it fit.**
 
 
 ###### Sukkah 2a:2
@@ -51,7 +51,7 @@ Similarly, a *sukka* **that is not** even **ten handbreadths high, and** one **t
 **גְּמָ׳** תְּנַן הָתָם: מָבוֹי שֶׁהוּא גָּבוֹהַּ מֵעֶשְׂרִים אַמָּה — יְמַעֵט. רַבִּי יְהוּדָה אוֹמֵר: אֵינוֹ צָרִיךְ.
 
 
-**GEMARA:** **We learned** a similar *halakha* in a mishna **there,** in tractate *Eiruvin* (2a): In the case of **an alleyway that is higher than twenty cubits,** i.e., the beam that was placed across the end of an alleyway that opens into a public domain in order to permit carrying within the alleyway on Shabbat is higher than twenty cubits, **one** must **diminish** the height of the beam in order to permit carrying within the alleyway. **Rabbi Yehuda says he need not** do so, and although the beam lies higher than twenty cubits, the alleyway is qualified to permit carrying within.
+**GEMARA: We learned** a similar *halakha* in a mishna **there,** in tractate *Eiruvin* (2a): In the case of **an alleyway that is higher than twenty cubits,** i.e., the beam that was placed across the end of an alleyway that opens into a public domain in order to permit carrying within the alleyway on Shabbat is higher than twenty cubits, **one** must **diminish** the height of the beam in order to permit carrying within the alleyway. **Rabbi Yehuda says he need not** do so, and although the beam lies higher than twenty cubits, the alleyway is qualified to permit carrying within.
 
 
 ###### Sukkah 2a:4
@@ -2536,7 +2536,7 @@ The Gemara answers: **There,** with regard to ritual fringes, **another verse is
 **גְּמָ׳** אָמַר רָבָא: לֹא שָׁנוּ אֶלָּא בְּאִילָן שֶׁצִּלָּתוֹ מְרוּבָּה מֵחֲמָתוֹ, אֲבָל חֲמָתוֹ מְרוּבָּה מִצִּלָּתוֹ — כְּשֵׁרָה.
 
 
-**GEMARA:** **Rava said: They taught** this *halakha* that a *sukka* beneath a tree is unfit **only with regard to a tree whose shade is greater than its sunlight,** as the source of the shade in the *sukka* is the tree and not the roofing. **However, if its sunlight is greater than its shade,** the *sukka* **is fit,** as in that case the roofing provides the shade.
+**GEMARA: Rava said: They taught** this *halakha* that a *sukka* beneath a tree is unfit **only with regard to a tree whose shade is greater than its sunlight,** as the source of the shade in the *sukka* is the tree and not the roofing. **However, if its sunlight is greater than its shade,** the *sukka* **is fit,** as in that case the roofing provides the shade.
 
 
 ###### Sukkah 9b:3
@@ -2814,7 +2814,7 @@ The Gemara answers: The first *tanna* agrees that if the roofing of the lower *s
 **גְּמָ׳** אָמַר רַב חִסְדָּא: לֹא שָׁנוּ אֶלָּא מִפְּנֵי הַנֶּשֶׁר. אֲבָל לְנָאוֹתָהּ — כְּשֵׁרָה. פְּשִׁיטָא, מִפְּנֵי הַנֶּשֶׁר תְּנַן! מַהוּ דְּתֵימָא: הוּא הַדִּין דַּאֲפִילּוּ לְנָאוֹתָהּ, וְהַאי דְּקָתָנֵי מִפְּנֵי הַנֶּשֶׁר — אוֹרְחָא דְמִילְּתָא קָתָנֵי, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Rav Ḥisda said:** The Sages **taught** the ruling that the sheet renders the *sukka* unfit **only** when it is placed underneath the roofing **due to the falling leaves; however,** if his intent was to spread the sheet for decorative purposes **to beautify** the *sukka*, it is not in the category of roofing and the *sukka* is **fit.** The Gemara asks: This is **obvious,** as: **Due to the falling leaves,** is what **we learned** in the mishna. The Gemara answers: **Lest you say** that **the same is true,** i.e., the *sukka* is unfit, **even** when the sheet was spread **to beautify** the *sukka*, **and** the reason **that** the mishna **teaches** specifically the case where one spread the sheet **due to the falling leaves** is that the mishna **teaches the matter,** spreading a sheet in the *sukka*, **in the manner in which it** typically occurs. Rav Ḥisda **teaches us** that the formulation of the mishna is precise and the *halakha* applies specifically to the case cited. If one spread the sheet for decorative purposes, it does not render the *sukka* unfit.
+**GEMARA: Rav Ḥisda said:** The Sages **taught** the ruling that the sheet renders the *sukka* unfit **only** when it is placed underneath the roofing **due to the falling leaves; however,** if his intent was to spread the sheet for decorative purposes **to beautify** the *sukka*, it is not in the category of roofing and the *sukka* is **fit.** The Gemara asks: This is **obvious,** as: **Due to the falling leaves,** is what **we learned** in the mishna. The Gemara answers: **Lest you say** that **the same is true,** i.e., the *sukka* is unfit, **even** when the sheet was spread **to beautify** the *sukka*, **and** the reason **that** the mishna **teaches** specifically the case where one spread the sheet **due to the falling leaves** is that the mishna **teaches the matter,** spreading a sheet in the *sukka*, **in the manner in which it** typically occurs. Rav Ḥisda **teaches us** that the formulation of the mishna is precise and the *halakha* applies specifically to the case cited. If one spread the sheet for decorative purposes, it does not render the *sukka* unfit.
 
 
 ###### Sukkah 10a:15
@@ -3106,7 +3106,7 @@ The Gemara answers: **If he said the *halakha* is in accordance with** the opini
 **גְּמָ׳** יָתֵיב רַב יוֹסֵף קַמֵּיהּ דְּרַב הוּנָא, וְיָתֵיב וְקָאָמַר: אוֹ שֶׁקְּצָצָן כְּשֵׁרָה, וְאָמַר רַב: צָרִיךְ לְנַעְנֵעַ.
 
 
-**GEMARA:** **Rav Yosef sat before Rav Huna, and he sat and said,** citing the mishna: **Or if he cut them, it is fit.** He added: **And Rav said** that it is not enough merely to cut the climbing plants; one **is obligated** to **move** the branches, thereby performing an action with the branches in order to render the roofing fit. When he placed the climbing plants atop the *sukka*, they were attached and therefore unfit roofing. When he ultimately cut them, it was as if the *sukka* were roofed by itself. In that case, the *sukka* is unfit due to the principle: Prepare it, and not from that which has already been prepared, derived from the verse: “You shall prepare for you the festival of *Sukkot*” (Deuteronomy 16:13).
+**GEMARA: Rav Yosef sat before Rav Huna, and he sat and said,** citing the mishna: **Or if he cut them, it is fit.** He added: **And Rav said** that it is not enough merely to cut the climbing plants; one **is obligated** to **move** the branches, thereby performing an action with the branches in order to render the roofing fit. When he placed the climbing plants atop the *sukka*, they were attached and therefore unfit roofing. When he ultimately cut them, it was as if the *sukka* were roofed by itself. In that case, the *sukka* is unfit due to the principle: Prepare it, and not from that which has already been prepared, derived from the verse: “You shall prepare for you the festival of *Sukkot*” (Deuteronomy 16:13).
 
 
 ###### Sukkah 11a:12
@@ -3420,7 +3420,7 @@ Apropos this verse, the Gemara asks: **These myrtle** branches **are** the same 
 **מַתְנִי׳** חֲבִילֵי קַשׁ וַחֲבִילֵי עֵצִים וַחֲבִילֵי זְרָדִין — אֵין מְסַכְּכִין בָּהֶן. וְכוּלָּן שֶׁהִתִּירָן — כְּשֵׁרוֹת. וְכוּלָּן כְּשֵׁרוֹת לִדְפָנוֹת.
 
 
-**MISHNA:** **One** may **not roof** a *sukka* **with bundles of straw** tied with rope, **or bundles of wood, or bundles of twigs. And** with regard to **all of** the bundles, **if one untied them,** they are **fit** for use in roofing the *sukka*, as their lack of fitness is due to the fact that the bundles are tied. **And** even when tied, **all of** the bundles are **fit for** use in constructing the **walls** of the *sukka*.
+**MISHNA: One** may **not roof** a *sukka* **with bundles of straw** tied with rope, **or bundles of wood, or bundles of twigs. And** with regard to **all of** the bundles, **if one untied them,** they are **fit** for use in roofing the *sukka*, as their lack of fitness is due to the fact that the bundles are tied. **And** even when tied, **all of** the bundles are **fit for** use in constructing the **walls** of the *sukka*.
 
 
 ###### Sukkah 12a:9
@@ -3431,7 +3431,7 @@ Apropos this verse, the Gemara asks: **These myrtle** branches **are** the same 
 **גְּמָ׳** אָמַר רַבִּי יַעֲקֹב: שְׁמַעִית מִינֵּיהּ דְּרַבִּי יוֹחָנָן תַּרְתֵּי: חֲדָא — הָא, וְאִידַּךְ — הַחוֹטֵט בַּגָּדִישׁ לַעֲשׂוֹת לוֹ סוּכָּה — אֵינָהּ סוּכָּה.
 
 
-**GEMARA:** **Rabbi Ya’akov said: I heard** explanations **from Rabbi Yoḥanan** for **two** similar *halakhot* of *sukka*: **One** with regard to the *halakha* in **this** mishna that bundles may not be used in roofing the *sukka*, **and the other** with regard to the mishna below, pertaining to **one who hollows out** space in **a stack of grain** by removing sheaves from the bottom of the stack **to establish a *sukka* for him.** In that case, the space is surrounded by grain on the sides and above, and therefore it is **not a *sukka*.**
+**GEMARA: Rabbi Ya’akov said: I heard** explanations **from Rabbi Yoḥanan** for **two** similar *halakhot* of *sukka*: **One** with regard to the *halakha* in **this** mishna that bundles may not be used in roofing the *sukka*, **and the other** with regard to the mishna below, pertaining to **one who hollows out** space in **a stack of grain** by removing sheaves from the bottom of the stack **to establish a *sukka* for him.** In that case, the space is surrounded by grain on the sides and above, and therefore it is **not a *sukka*.**
 
 
 ###### Sukkah 12a:10
@@ -3971,7 +3971,7 @@ Apropos a pitchfork, the Gemara cites a related aggadic teaching: **Rabbi Elazar
 **מַתְנִי׳** מְסַכְּכִין בִּנְסָרִים, דִּבְרֵי רַבִּי יְהוּדָה, וְרַבִּי מֵאִיר אוֹסֵר. נָתַן עָלֶיהָ נֶסֶר שֶׁהוּא רָחָב אַרְבָּעָה טְפָחִים — כְּשֵׁרָה, וּבִלְבַד שֶׁלֹּא יִישַׁן תַּחְתָּיו.
 
 
-**MISHNA:** **One** may **roof** the *sukka* **with boards** like those used in the ceiling of a house; this is **the statement of Rabbi Yehuda. Rabbi Meir prohibits** their use. **If one placed a board that is four handbreadths wide atop** the *sukka*, the *sukka* **is fit.** He fulfills his obligation, **provided he does not sleep beneath** the board.
+**MISHNA: One** may **roof** the *sukka* **with boards** like those used in the ceiling of a house; this is **the statement of Rabbi Yehuda. Rabbi Meir prohibits** their use. **If one placed a board that is four handbreadths wide atop** the *sukka*, the *sukka* **is fit.** He fulfills his obligation, **provided he does not sleep beneath** the board.
 
 
 ###### Sukkah 14a:11
@@ -3982,7 +3982,7 @@ Apropos a pitchfork, the Gemara cites a related aggadic teaching: **Rabbi Elazar
 **גְּמָ׳** אָמַר רַב: מַחְלוֹקֶת בִּנְסָרִין שֶׁיֵּשׁ בָּהֶן אַרְבָּעָה, דְּרַבִּי מֵאִיר אִית לֵיהּ גְּזֵרַת תִּקְרָה, וְרַבִּי יְהוּדָה לֵית לֵיהּ גְּזֵרַת תִּקְרָה. אֲבָל בִּנְסָרִין שֶׁאֵין בָּהֶן אַרְבָּעָה — דִּבְרֵי הַכֹּל כְּשֵׁרָה. וּשְׁמוּאֵל אָמַר: בְּשֶׁאֵין בָּהֶן אַרְבָּעָה מַחֲלוֹקֶת, אֲבָל יֵשׁ בָּהֶן אַרְבָּעָה — דִּבְרֵי הַכֹּל פְּסוּלָה.
 
 
-**GEMARA:** **Rav said: The dispute is with regard to boards that have four** handbreadths **in their** width, the standard size for boards used in house ceilings, as **Rabbi Meir is of** the opinion that the Sages issued **the decree of the roof.** In that case, the roofing of the *sukka* with boards that wide could be confused with a ceiling. If it were permitted to roof the *sukka* with a board that size, one might come to sleep beneath the ceiling of his own home during the Festival. **And Rabbi Yehuda is not of** the opinion that the Sages issued **the decree of the roof. However, with regard to boards that do not have four** handbreadths **in their** width, **everyone agrees that** the *sukka* **is fit. And Shmuel said: The dispute is with regard to boards that do not have four** handbreadths **in their** width; **however,** if **they have four** handbreadths **in their** width, **everyone agrees that it is unfit.**
+**GEMARA: Rav said: The dispute is with regard to boards that have four** handbreadths **in their** width, the standard size for boards used in house ceilings, as **Rabbi Meir is of** the opinion that the Sages issued **the decree of the roof.** In that case, the roofing of the *sukka* with boards that wide could be confused with a ceiling. If it were permitted to roof the *sukka* with a board that size, one might come to sleep beneath the ceiling of his own home during the Festival. **And Rabbi Yehuda is not of** the opinion that the Sages issued **the decree of the roof. However, with regard to boards that do not have four** handbreadths **in their** width, **everyone agrees that** the *sukka* **is fit. And Shmuel said: The dispute is with regard to boards that do not have four** handbreadths **in their** width; **however,** if **they have four** handbreadths **in their** width, **everyone agrees that it is unfit.**
 
 
 ###### Sukkah 14a:12
@@ -4362,7 +4362,7 @@ The Gemara answers: One may not use boards of this sort for roofing his *sukka*.
 **גְּמָ׳** לֵימָא תֶּיהְוֵי תְּיוּבְתָּא דְּרַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ. דְּאִתְּמַר: פָּרוּץ כְּעוֹמֵד, רַב פָּפָּא אָמַר: מוּתָּר. וְרַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ אָמַר: אָסוּר!
 
 
-**GEMARA:** **Let us say,** based on the mishna, **that this will be a conclusive refutation of** the opinion of **Rav Huna, son of Rav Yehoshua, as it is stated** that the *amora’im* disagreed concerning the following matter: With regard to the domains of Shabbat, if **the breached** segment **is equal to the standing** segment, is it deemed a partition or not? **Rav Pappa said: It is permitted** to carry within the partition; as long as the breached segment is not greater, it is considered a solid partition. **Rav Huna, son of Rav Yehoshua, said: It is prohibited** to carry within the partition, unless the standing portion is greater. Apparently, from the mishna, even if the fit roofing is equal to the unfit skewers and boards, the *sukka* is fit, contrary to the opinion of Rav Huna, son of Rav Yehoshua.
+**GEMARA: Let us say,** based on the mishna, **that this will be a conclusive refutation of** the opinion of **Rav Huna, son of Rav Yehoshua, as it is stated** that the *amora’im* disagreed concerning the following matter: With regard to the domains of Shabbat, if **the breached** segment **is equal to the standing** segment, is it deemed a partition or not? **Rav Pappa said: It is permitted** to carry within the partition; as long as the breached segment is not greater, it is considered a solid partition. **Rav Huna, son of Rav Yehoshua, said: It is prohibited** to carry within the partition, unless the standing portion is greater. Apparently, from the mishna, even if the fit roofing is equal to the unfit skewers and boards, the *sukka* is fit, contrary to the opinion of Rav Huna, son of Rav Yehoshua.
 
 
 ###### Sukkah 15a:15
@@ -4533,7 +4533,7 @@ The mishna states: In the case of **one who hollows out** and creates a space in
 **מַתְנִי׳** הַמְשַׁלְשֵׁל דְּפָנוֹת מִלְמַעְלָה לְמַטָּה, אִם גָּבוֹהַּ מִן הָאָרֶץ שְׁלֹשָׁה טְפָחִים — פְּסוּלָה. מִלְּמַטָּה לְמַעְלָה, אִם גָּבוֹהַּ עֲשָׂרָה טְפָחִים — כְּשֵׁרָה. רַבִּי יוֹסֵי אוֹמֵר: כְּשֵׁם שֶׁמִּלְּמַטָּה לְמַעְלָה עֲשָׂרָה טְפָחִים, כָּךְ מִלְמַעְלָה לְמַטָּה עֲשָׂרָה טְפָחִים.
 
 
-**MISHNA:** **One who lowers the walls** of the *sukka* **from up downward, if** the lower edge of the wall is **three handbreadths above the ground,** the *sukka* is **unfit.** Since animals can enter through that space, it is not the wall of a fit *sukka*. However, if one constructs the wall from **down upward, if** the wall is **ten handbreadths high,** even if it does not reach the roofing, the *sukka* is **fit. Rabbi Yosei says: Just as** a wall built **from down upward** must be **ten handbreadths, so too,** in a case where one lowers the wall **from up downward,** it must be **ten handbreadths** in length. Regardless of its height off the ground, it is the wall of a fit *sukka*, as the legal status of a ten-handbreadth partition is that of a full-fledged partition in all areas of *halakha*.
+**MISHNA: One who lowers the walls** of the *sukka* **from up downward, if** the lower edge of the wall is **three handbreadths above the ground,** the *sukka* is **unfit.** Since animals can enter through that space, it is not the wall of a fit *sukka*. However, if one constructs the wall from **down upward, if** the wall is **ten handbreadths high,** even if it does not reach the roofing, the *sukka* is **fit. Rabbi Yosei says: Just as** a wall built **from down upward** must be **ten handbreadths, so too,** in a case where one lowers the wall **from up downward,** it must be **ten handbreadths** in length. Regardless of its height off the ground, it is the wall of a fit *sukka*, as the legal status of a ten-handbreadth partition is that of a full-fledged partition in all areas of *halakha*.
 
 
 ###### Sukkah 16a:10
@@ -4905,7 +4905,7 @@ Rabba maintains that since the two requisite measures of unfitness are not equal
 הָתָם כִּדְקָתָנֵי טַעְמָא, אָמַר רַבִּי שִׁמְעוֹן: מָה טַעַם — הוֹאִיל וְרָאוּי לְטַמֵּא מוֹשָׁב. כְּדִתְנַן: הַמְקַצֵּעַ מִכּוּלָּן טֶפַח עַל טֶפַח — טָמֵא.
 
 
-The Gemara rejects this. **There, it is as the reason is taught** that **Rabbi Shimon said: What is the reason** that these different fabrics combine? They combine **since** all the component materials **are fit to become ritually impure** through the ritual impurity imparted to **a seat** upon which a *zav* sits, as they can each be used to patch a saddle or saddlecloth. Since they are all suitable for the same use, they join together with regard to the *halakhot* of ritual impurity.**As we learned** in a mishna: In the case of **one who trims** and processes a piece **of any of** the above-mentioned materials measuring one **handbreadth by** one **handbreadth,** that piece **is** capable of becoming **ritually impure.** There is a certain *halakha* for which each of the different materials has the same measure; they therefore join together in other areas as well.
+The Gemara rejects this. **There, it is as the reason is taught** that **Rabbi Shimon said: What is the reason** that these different fabrics combine? They combine **since** all the component materials **are fit to become ritually impure** through the ritual impurity imparted to **a seat** upon which a *zav* sits, as they can each be used to patch a saddle or saddlecloth. Since they are all suitable for the same use, they join together with regard to the *halakhot* of ritual impurity. **As we learned** in a mishna: In the case of **one who trims** and processes a piece **of any of** the above-mentioned materials measuring one **handbreadth by** one **handbreadth,** that piece **is** capable of becoming **ritually impure.** There is a certain *halakha* for which each of the different materials has the same measure; they therefore join together in other areas as well.
 
 
 ###### Sukkah 17b:8
@@ -5412,7 +5412,7 @@ The case of **mortar that is** liquid and can be **poured proves** that there ar
 **מַתְנִי׳** הָעוֹשֶׂה סוּכָּתוֹ כְּמִין צְרִיף, אוֹ שֶׁסְּמָכָהּ לְכוֹתֶל — רַבִּי אֱלִיעֶזֶר פּוֹסֵל מִפְּנֵי שֶׁאֵין לָהּ גַּג, וַחֲכָמִים מַכְשִׁירִין.
 
 
-**MISHNA:** **One who establishes his *sukka* like a type of circular hut,** with no roof whose walls slope down from the center **or who rested** the *sukka* **against the wall,** by taking long branches and placing one end on the ground and leaning the other end against the wall to establish a structure with no roof, **Rabbi Eliezer deems it unfit because it does not have a roof, and the Rabbis deem it fit;** as, in their opinion, the roof and the walls may be a single entity, indistinguishable from each other.
+**MISHNA: One who establishes his *sukka* like a type of circular hut,** with no roof whose walls slope down from the center **or who rested** the *sukka* **against the wall,** by taking long branches and placing one end on the ground and leaning the other end against the wall to establish a structure with no roof, **Rabbi Eliezer deems it unfit because it does not have a roof, and the Rabbis deem it fit;** as, in their opinion, the roof and the walls may be a single entity, indistinguishable from each other.
 
 
 ###### Sukkah 19b:3
@@ -5423,7 +5423,7 @@ The case of **mortar that is** liquid and can be **poured proves** that there ar
 **גְּמָ׳** תָּנָא: מוֹדֶה רַבִּי אֱלִיעֶזֶר שֶׁאִם הִגְבִּיהָהּ מִן הַקַּרְקַע טֶפַח, אוֹ שֶׁהִפְלִיגָהּ מִן הַכּוֹתֶל טֶפַח — שֶׁהִיא כְּשֵׁרָה.
 
 
-**GEMARA:** **It was taught** in a *baraita*: **Rabbi Eliezer concedes that if one lifted** one of these types of *sukkot* **off the ground at least** one **handbreadth,** thereby creating a vertical wall, **or if one distanced** the *sukka* resting against the wall **one handbreadth from the wall,** the *sukka* is fit. In these cases, the difference between the wall and the roof is conspicuous.
+**GEMARA: It was taught** in a *baraita*: **Rabbi Eliezer concedes that if one lifted** one of these types of *sukkot* **off the ground at least** one **handbreadth,** thereby creating a vertical wall, **or if one distanced** the *sukka* resting against the wall **one handbreadth from the wall,** the *sukka* is fit. In these cases, the difference between the wall and the roof is conspicuous.
 
 
 ###### Sukkah 19b:4
@@ -5778,7 +5778,7 @@ It **is taught** in a *baraita* that **Rabbi Ḥananya said: When I descended to
 **הַיָּשֵׁן תַּחַת הַמִּטָּה** בַּסּוּכָּה — לֹא יָצָא יְדֵי חוֹבָתוֹ. אָמַר רַבִּי יְהוּדָה: נוֹהֲגִין הָיִינוּ שֶׁהָיִינוּ יְשֵׁנִים תַּחַת הַמִּטָּה בִּפְנֵי הַזְּקֵנִים, וְלֹא אָמְרוּ לָנוּ דָּבָר.
 
 
-**MISHNA:** **One who sleeps beneath the bed in the *sukka* did not fulfill his obligation,** because the bed constitutes a tent that serves as a barrier between him and the roofing of the *sukka*. **Rabbi Yehuda said: It was our custom that we would sleep beneath the bed before the Elders and they did not say anything to us** to the effect that we are not fulfilling our obligation. Apparently, the halakhic status of the bed is not like that of a tent and it does not prevent fulfillment of the mitzva.
+**MISHNA: One who sleeps beneath the bed in the *sukka* did not fulfill his obligation,** because the bed constitutes a tent that serves as a barrier between him and the roofing of the *sukka*. **Rabbi Yehuda said: It was our custom that we would sleep beneath the bed before the Elders and they did not say anything to us** to the effect that we are not fulfilling our obligation. Apparently, the halakhic status of the bed is not like that of a tent and it does not prevent fulfillment of the mitzva.
 
 
 ###### Sukkah 20b:11
@@ -6015,7 +6015,7 @@ The Gemara questions the formulation of the *baraita*. **And let** Rabbi Shimon 
 **מַתְנִי׳** הַסּוֹמֵךְ סוּכָּתוֹ בְּכַרְעֵי הַמִּטָּה — כְּשֵׁרָה. רַבִּי יְהוּדָה אוֹמֵר: אִם אֵינָהּ יְכוֹלָה לַעֲמוֹד בִּפְנֵי עַצְמָהּ — פְּסוּלָה.
 
 
-**MISHNA:** **One who supports his *sukka* on the legs of the bed,** i.e., he leans the *sukka* roofing on a bed, the *sukka* **is fit. Rabbi Yehuda says: If** the *sukka* **cannot stand in and of itself** without support of the bed, **it is unfit.**
+**MISHNA: One who supports his *sukka* on the legs of the bed,** i.e., he leans the *sukka* roofing on a bed, the *sukka* **is fit. Rabbi Yehuda says: If** the *sukka* **cannot stand in and of itself** without support of the bed, **it is unfit.**
 
 
 ###### Sukkah 21b:11
@@ -6062,7 +6062,7 @@ The Gemara asks: **What is** the practical difference **between them?** The Gema
 **מַתְנִי׳** סוּכָּה הַמְדוּבְלֶלֶת וְשֶׁצִּילָּתָהּ מְרוּבָּה מֵחַמָּתָהּ — כְּשֵׁרָה. הַמְעוּבָּה כְּמִין בַּיִת, אַף עַל פִּי שֶׁאֵין הַכּוֹכָבִים נִרְאִין מִתּוֹכָהּ — כְּשֵׁרָה.
 
 
-**MISHNA:** **A *sukka* that is *meduvlelet* and whose shade exceeds its sunlight is fit.** A *sukka* whose roofing **is thick like a house of sorts, even though** it is so thick **that the stars cannot be seen from within it, is fit.**
+**MISHNA: A *sukka* that is *meduvlelet* and whose shade exceeds its sunlight is fit.** A *sukka* whose roofing **is thick like a house of sorts, even though** it is so thick **that the stars cannot be seen from within it, is fit.**
 
 
 ###### Sukkah 22a:2
@@ -6084,7 +6084,7 @@ The Gemara asks: **What is** the practical difference **between them?** The Gema
 רַב תָּנֵי חֲדָא, וּשְׁמוּאֵל תָּנֵי תַּרְתֵּי. רַב תָּנֵי חֲדָא: סוּכָּה מְדוּבְלֶלֶת, מַאי מְדוּבְלֶלֶת — מְדוּלְדֶּלֶת, שֶׁצִּילָּתָהּ מְרוּבָּה מֵחַמָּתָהּ — כְּשֵׁרָה. וּשְׁמוּאֵל תָּנֵי תַּרְתֵּי: מַאי מְדוּבְלֶלֶת — מְבוּלְבֶּלֶת, וְתַרְתֵּי קָתָנֵי: סוּכָּה מְבוּלְבֶּלֶת כְּשֵׁרָה, וְצִילָּתָהּ מְרוּבָּה מֵחַמָּתָהּ — כְּשֵׁרָה.
 
 
-The Gemara explains: **Rav taught** the first clause in the mishna as **one** *halakha*, **and Shmuel taught** that clause as **two** *halakhot*. **Rav taught one** *halakha*: The *halakha* of **a *sukka meduvlelet*.** And **what is** a *sukka **meduvlelet*****?** It is a **sparse** *sukka*. Nevertheless, as long **as the shade exceeds the sunlight** the *sukka* **is fit. And Shmuel taught two** *halakhot*. **What is** a *sukka **meduvlelet*****?** It is a **disordered** *sukka*. **And he teaches two** *halakhot*: **A disordered *sukka* is fit, and one whose shade exceeds its sunlight is fit.**
+The Gemara explains: **Rav taught** the first clause in the mishna as **one** *halakha*, **and Shmuel taught** that clause as **two** *halakhot*. **Rav taught one** *halakha*: The *halakha* of **a *sukka meduvlelet*.** And **what is** a *sukka **meduvlelet***? It is a **sparse** *sukka*. Nevertheless, as long **as the shade exceeds the sunlight** the *sukka* **is fit. And Shmuel taught two** *halakhot*. **What is** a *sukka **meduvlelet***? It is a **disordered** *sukka*. **And he teaches two** *halakhot*: **A disordered *sukka* is fit, and one whose shade exceeds its sunlight is fit.**
 
 
 ###### Sukkah 22a:4
@@ -6693,7 +6693,7 @@ The Gemara continues: **And the other** *tanna*, Rabbi Yosei HaGelili, **derives
 **גְּמָ׳** אָמַר רַב אַחָא בַּר יַעֲקֹב: כׇּל מְחִיצָה שֶׁאֵינָהּ יְכוֹלָה לַעֲמוֹד בְּרוּחַ מְצוּיָה — אֵינָהּ מְחִיצָה.
 
 
-**GEMARA:** **Rav Aḥa bar Ya’akov said: Any partition that is not able to stand in a typical wind,** but rather is blown to and fro, **is not a partition.**
+**GEMARA: Rav Aḥa bar Ya’akov said: Any partition that is not able to stand in a typical wind,** but rather is blown to and fro, **is not a partition.**
 
 
 ###### Sukkah 24b:11
@@ -6795,7 +6795,7 @@ The Gemara answers: The reason that it is permitted to carry only if the enclose
 **מַתְנִי׳** שְׁלוּחֵי מִצְוָה — פְּטוּרִין מִן הַסּוּכָּה. חוֹלִין וּמְשַׁמְּשֵׁיהֶן — פְּטוּרִין מִן הַסּוּכָּה. אוֹכְלִין וְשׁוֹתִין עֲרַאי חוּץ לַסּוּכָּה.
 
 
-**MISHNA:** **Those on the path** to perform **a mitzva are exempt from the** mitzva of ***sukka*.** The **ill and their caretakers are exempt from the** mitzva of ***sukka*. One** may **eat and drink** in the framework of a **casual** meal **outside the *sukka*.**
+**MISHNA: Those on the path** to perform **a mitzva are exempt from the** mitzva of ***sukka*.** The **ill and their caretakers are exempt from the** mitzva of ***sukka*. One** may **eat and drink** in the framework of a **casual** meal **outside the *sukka*.**
 
 
 ###### Sukkah 25a:5
@@ -7302,7 +7302,7 @@ In contrast, the mishna relates: **And when they gave Rabbi Tzadok less than an 
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַרְבַּע עֶשְׂרֵה סְעוּדוֹת חַיָּיב אָדָם לֶאֱכוֹל בַּסּוּכָּה, אַחַת בְּיוֹם וְאַחַת בַּלַּיְלָה. וַחֲכָמִים אוֹמְרִים: אֵין לַדָּבָר קִצְבָה, חוּץ מִלֵּילֵי יוֹם טוֹב רִאשׁוֹן שֶׁל חַג בִּלְבַד.
 
 
-**MISHNA:** **Rabbi Eliezer says: A person is obligated to eat fourteen meals in the *sukka*** over the course of the seven days of the festival of *Sukkot*, **one during the day** each day **and one at night** each night. **And the Rabbis say: There is no quota** for the number of meals, and one may choose whether or not to eat any of the meals **except for the** meal on the **evening of the first Festival** day **of *Sukkot*,** which one is required to eat in the *sukka*.
+**MISHNA: Rabbi Eliezer says: A person is obligated to eat fourteen meals in the *sukka*** over the course of the seven days of the festival of *Sukkot*, **one during the day** each day **and one at night** each night. **And the Rabbis say: There is no quota** for the number of meals, and one may choose whether or not to eat any of the meals **except for the** meal on the **evening of the first Festival** day **of *Sukkot*,** which one is required to eat in the *sukka*.
 
 
 ###### Sukkah 27a:4
@@ -7817,7 +7817,7 @@ The mishna relates: There was **an incident where the daughter-in-law of** Shamm
 **מַתְנִי׳** כׇּל שִׁבְעַת הַיָּמִים אָדָם עוֹשֶׂה סוּכָּתוֹ קֶבַע, וּבֵיתוֹ עֲרַאי. יָרְדוּ גְּשָׁמִים, מֵאֵימָתַי מוּתָּר לְפַנּוֹת — מִשֶּׁתִּסְרַח הַמִּקְפָּה. מָשְׁלוּ מָשָׁל לְמָה הַדָּבָר דּוֹמֶה — לְעֶבֶד שֶׁבָּא לִמְזוֹג כּוֹס לְרַבּוֹ, וְשָׁפַךְ לוֹ קִיתוֹן עַל פָּנָיו.
 
 
-**MISHNA:** **All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. If **rain fell, from when is it permitted to vacate** the *sukka*? It is permitted **from** the point that it is raining so hard **that the congealed dish will spoil.** The Sages **told a parable: To what is this matter comparable?** It is comparable **to a servant who comes to pour wine for his master, and he pours a jug [*kiton*] of water in his face** to show him that his presence is not desired. So too, in the *sukka*, rain is an indication that the Holy One, Blessed be He, does not want the person to fulfill the mitzva of *sukka*.
+**MISHNA: All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. If **rain fell, from when is it permitted to vacate** the *sukka*? It is permitted **from** the point that it is raining so hard **that the congealed dish will spoil.** The Sages **told a parable: To what is this matter comparable?** It is comparable **to a servant who comes to pour wine for his master, and he pours a jug [*kiton*] of water in his face** to show him that his presence is not desired. So too, in the *sukka*, rain is an indication that the Holy One, Blessed be He, does not want the person to fulfill the mitzva of *sukka*.
 
 
 ###### Sukkah 28b:9
@@ -7828,7 +7828,7 @@ The mishna relates: There was **an incident where the daughter-in-law of** Shamm
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל שִׁבְעַת הַיָּמִים אָדָם עוֹשֶׂה סוּכָּתוֹ קֶבַע וּבֵיתוֹ עֲרַאי, כֵּיצַד? הָיוּ לוֹ כֵּלִים נָאִים מַעֲלָן לַסּוּכָּה, מַצָּעוֹת נָאוֹת — מַעֲלָן לַסּוּכָּה, אוֹכֵל וְשׁוֹתֶה וּמְטַיֵּיל בַּסּוּכָּה. מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״תֵּשְׁבוּ״ — כְּעֵין תָּדוּרוּ, מִכָּאן אָמְרוּ: כׇּל שִׁבְעַת הַיָּמִים עוֹשֶׂה אָדָם סוּכָּתוֹ קֶבַע וּבֵיתוֹ עֲרַאי. כֵּיצַד? הָיוּ לוֹ כֵּלִים נָאִים — מַעֲלָן לַסּוּכָּה, מַצָּעוֹת נָאוֹת — מַעֲלָן לַסּוּכָּה, אוֹכֵל וְשׁוֹתֶה וּמְטַיֵּיל בַּסּוּכָּה וּמְשַׁנֵּן בַּסּוּכָּה.
 
 
-**GEMARA:** **The Sages taught: All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*,** which was typically built on the roof. **If he has beautiful bedding, he takes it up to the *sukka*. He eats and drinks and relaxes in the *sukka*.** The Gemara asks: **From where are these matters** derived? The Gemara explains that it is **as the Sages taught:** “In *sukkot* **shall you reside” (**Leviticus 23:42), and they interpreted: Reside **as you dwell** in your permanent home. **From here they said: All seven days, a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*;** if he has **beautiful bedding, he takes it up to the *sukka*; he eats and drinks and relaxes in the *sukka* and studies** Torah **in the *sukka*.**
+**GEMARA: The Sages taught: All seven days** of *Sukkot*, **a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*,** which was typically built on the roof. **If he has beautiful bedding, he takes it up to the *sukka*. He eats and drinks and relaxes in the *sukka*.** The Gemara asks: **From where are these matters** derived? The Gemara explains that it is **as the Sages taught:** “In *sukkot* **shall you reside” (**Leviticus 23:42), and they interpreted: Reside **as you dwell** in your permanent home. **From here they said: All seven days, a person renders his *sukka*** his **permanent** residence **and his house** his **temporary** residence. **How so? If he has beautiful vessels, he takes them up to the *sukka*;** if he has **beautiful bedding, he takes it up to the *sukka*; he eats and drinks and relaxes in the *sukka* and studies** Torah **in the *sukka*.**
 
 
 ###### Sukkah 28b:10
@@ -8051,7 +8051,7 @@ The Sages said: **There is no nation that is afflicted whose god is not afflicte
 **לוּלָב הַגָּזוּל** וְהַיָּבֵשׁ — פָּסוּל. שֶׁל אֲשֵׁירָה וְשֶׁל עִיר הַנִּדַּחַת — פָּסוּל. נִקְטַם רֹאשׁוֹ, נִפְרְצוּ עָלָיו — פָּסוּל. נִפְרְדוּ עָלָיו — כָּשֵׁר. רַבִּי יְהוּדָה אוֹמֵר: יַאַגְדֶנּוּ מִלְמַעְלָה. צִינֵי הַר הַבַּרְזֶל — כְּשֵׁירוֹת. לוּלָב שֶׁיֵּשׁ בּוֹ שְׁלֹשָׁה טְפָחִים כְּדֵי לְנַעְנֵעַ בּוֹ — כָּשֵׁר.
 
 
-**MISHNA:** **A *lulav* that was stolen or that is** completely **dry** is **unfit** for use in fulfilling the mitzva of the four species. The *lulav* **of a tree worshipped as idolatry [*asheira*] and** a *lulav* **from a city** whose residents were **incited** to idolatry, which must be burned along with all the city’s property, are **unfit. If the top** of the *lulav* **was severed or if the** palm **leaves were severed** from the spine of the *lulav*, it is **unfit. If its leaves,** although still attached, **were spread** and are no longer completely joined to the spine, it is **fit. Rabbi Yehuda says:** In that case, **one should bind** the *lulav* **from the top,** to join the leaves that spread to the spine. A *lulav* from the **palms of the Iron Mountain** are **fit** for use, although it differs from one taken from a standard palm tree, in that its leaves are shorter and do not cover the entire spine. **A *lulav* that has three handbreadths** in length, **sufficient** to enable one **to wave with it, is fit** for use in fulfilling the mitzva.
+**MISHNA: A *lulav* that was stolen or that is** completely **dry** is **unfit** for use in fulfilling the mitzva of the four species. The *lulav* **of a tree worshipped as idolatry [*asheira*] and** a *lulav* **from a city** whose residents were **incited** to idolatry, which must be burned along with all the city’s property, are **unfit. If the top** of the *lulav* **was severed or if the** palm **leaves were severed** from the spine of the *lulav*, it is **unfit. If its leaves,** although still attached, **were spread** and are no longer completely joined to the spine, it is **fit. Rabbi Yehuda says:** In that case, **one should bind** the *lulav* **from the top,** to join the leaves that spread to the spine. A *lulav* from the **palms of the Iron Mountain** are **fit** for use, although it differs from one taken from a standard palm tree, in that its leaves are shorter and do not cover the entire spine. **A *lulav* that has three handbreadths** in length, **sufficient** to enable one **to wave with it, is fit** for use in fulfilling the mitzva.
 
 
 ###### Sukkah 29b:5
@@ -8905,7 +8905,7 @@ The Gemara asks: **Ultimately,** there remains **a difficulty,** as one statemen
 **מַתְנִי׳** הֲדַס הַגָּזוּל וְהַיָּבֵשׁ — פָּסוּל. שֶׁל אֲשֵׁרָה וְשֶׁל עִיר הַנִּדַּחַת — פָּסוּל. נִקְטַם רֹאשׁוֹ, נִפְרְצוּ עָלָיו, אוֹ שֶׁהָיוּ עֲנָבָיו מְרוּבּוֹת מֵעָלָיו — פָּסוּל. וְאִם מִיעֲטָן — כָּשֵׁר, וְאֵין מְמַעֲטִין בְּיוֹם טוֹב.
 
 
-**MISHNA:** **A myrtle branch that was stolen or that is** completely **dry is unfit. A myrtle branch of a tree worshipped as idolatry [*asheira*] or** a myrtle branch **from a city** whose residents were **incited** to idolatry **is unfit.** If **the top** of the myrtle branch **was severed,** if **the leaves were severed** completely, or if **its berries were more numerous than its leaves, it is unfit. If one diminished their** number by plucking berries so that they no longer outnumbered the leaves, the myrtle branch is **fit. But one may not diminish** the number **on the Festival** itself.
+**MISHNA: A myrtle branch that was stolen or that is** completely **dry is unfit. A myrtle branch of a tree worshipped as idolatry [*asheira*] or** a myrtle branch **from a city** whose residents were **incited** to idolatry **is unfit.** If **the top** of the myrtle branch **was severed,** if **the leaves were severed** completely, or if **its berries were more numerous than its leaves, it is unfit. If one diminished their** number by plucking berries so that they no longer outnumbered the leaves, the myrtle branch is **fit. But one may not diminish** the number **on the Festival** itself.
 
 
 ###### Sukkah 32b:14
@@ -8916,7 +8916,7 @@ The Gemara asks: **Ultimately,** there remains **a difficulty,** as one statemen
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״עֲנַף עֵץ עָבוֹת״ — שֶׁעֲנָפָיו חוֹפִין אֶת עֵצוֹ. וְאֵי זֶה הוּא? הֱוֵי אוֹמֵר זֶה הֲדַס. וְאֵימָא זֵיתָא! בָּעֵינַן ״עָבוֹת״, וְלֵיכָּא.
 
 
-**GEMARA:** **The Sages taught:** It is written: **“Boughs of a dense-leaved tree”** (Leviticus 23:40); this is referring to **a tree whose leaves obscure its tree. And which tree is that? You must say it is the myrtle tree.** The Gemara suggests: **And say** it is **the olive** tree, whose leaves obscure the tree. The Gemara answers: **We require a “dense-leaved”** tree, whose leaves are in a chain-like configuration, **and** that **is not** the case with an olive tree.
+**GEMARA: The Sages taught:** It is written: **“Boughs of a dense-leaved tree”** (Leviticus 23:40); this is referring to **a tree whose leaves obscure its tree. And which tree is that? You must say it is the myrtle tree.** The Gemara suggests: **And say** it is **the olive** tree, whose leaves obscure the tree. The Gemara answers: **We require a “dense-leaved”** tree, whose leaves are in a chain-like configuration, **and** that **is not** the case with an olive tree.
 
 
 ###### Sukkah 32b:15
@@ -9362,7 +9362,7 @@ The Gemara answers: **If** the *baraita* **is** in accordance with the opinion o
 **מַתְנִי׳** עֲרָבָה גְּזוּלָה וִיבֵשָׁה — פְּסוּלָה. שֶׁל אֲשֵׁרָה וְשֶׁל עִיר הַנִּדַּחַת — פְּסוּלָה. נִקְטַם רֹאשָׁהּ, נִפְרְצוּ עָלֶיהָ, וְהַצַּפְצָפָה — פְּסוּלָה. כְּמוּשָׁה, וְשֶׁנָּשְׁרוּ מִקְצָת עָלֶיהָ, וְשֶׁל בַּעַל — כְּשֵׁרָה.
 
 
-**MISHNA:** **A willow branch** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit. If the top was severed, or its leaves were severed, or** if it is **the *tzaftzafa*,** a species similar to, but not actually a willow, it **is unfit.** However, a willow branch that is **slightly dried, and one that a minority of its leaves fell, and** a branch from a willow **that** does not grow by the river, but instead **is from a non-irrigated** field, **is fit.**
+**MISHNA: A willow branch** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit. If the top was severed, or its leaves were severed, or** if it is **the *tzaftzafa*,** a species similar to, but not actually a willow, it **is unfit.** However, a willow branch that is **slightly dried, and one that a minority of its leaves fell, and** a branch from a willow **that** does not grow by the river, but instead **is from a non-irrigated** field, **is fit.**
 
 
 ###### Sukkah 33b:16
@@ -9373,7 +9373,7 @@ The Gemara answers: **If** the *baraita* **is** in accordance with the opinion o
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״עַרְבֵי נַחַל״ — הַגְּדֵילִין עַל הַנַּחַל. דָּבָר אַחֵר: ״עַרְבֵי נַחַל״, שֶׁעָלֶה שֶׁלָּהּ מָשׁוּךְ כְּנַחַל.
 
 
-**GEMARA:** **The Sages taught: “Willows of the brook”** (Leviticus 23:40) means willows **that grow by the brook. Alternatively, “willows of the brook”** is an allusion to the tree in question. It is a tree **whose leaf is elongated like a brook.**
+**GEMARA: The Sages taught: “Willows of the brook”** (Leviticus 23:40) means willows **that grow by the brook. Alternatively, “willows of the brook”** is an allusion to the tree in question. It is a tree **whose leaf is elongated like a brook.**
 
 
 ###### Sukkah 33b:17
@@ -9508,7 +9508,7 @@ In addition, that which was called **trumpet** was called ***shofar*** in later 
 פָּתוּרְתָּא — פָּתוּרָא, פָּתוּרָא — פָּתוּרְתָּא. לְמַאי נָפְקָא מִינַּהּ? לְמִקָּח וּמִמְכָּר.
 
 
-Also, that which was called ***petorata***, originally meaning a small table, was called in later generations ***petora*,** and that which was called ***petora*, originally meaning a large table, was called <b>*petorata*** in later generations.</b> The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: It is with regard **to** the laws of **buying and selling.** One who orders a *petora* should know that he ordered a small table and not a large one.
+Also, that which was called ***petorata***, originally meaning a small table, was called in later generations ***petora*,** and that which was called ***petora*, originally meaning a large table, was called *petorata*** in later generations. The Gemara asks: **What is the** practical halakhic **difference** that emerges from the change of name? The Gemara answers: It is with regard **to** the laws of **buying and selling.** One who orders a *petora* should know that he ordered a small table and not a large one.
 
 
 ###### Sukkah 34a:12
@@ -9566,7 +9566,7 @@ Also, that which was called ***petorata***, originally meaning a small table, wa
 **מַתְנִי׳** רַבִּי יִשְׁמָעֵאל אוֹמֵר: שְׁלֹשָׁה הֲדַסִּים וּשְׁתֵּי עֲרָבוֹת, לוּלָב אֶחָד, וְאֶתְרוֹג אֶחָד. אֲפִילּוּ שְׁנַיִם קְטוּמִים, וְאֶחָד אֵינוֹ קָטוּם. רַבִּי טַרְפוֹן אוֹמֵר: אֲפִילּוּ שְׁלָשְׁתָּן קְטוּמִים. רַבִּי עֲקִיבָא אוֹמֵר: כְּשֵׁם שֶׁלּוּלָב אֶחָד וְאֶתְרוֹג אֶחָד — כָּךְ הֲדַס אֶחָד וַעֲרָבָה אַחַת.
 
 
-**MISHNA:** **Rabbi Yishmael says:** The mitzva of the four species is to take **three myrtle branches, and two willow branches, one *lulav*, and one *etrog*.** With regard to the myrtle branches, **even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says** with regard to the number of each of the species: **Just as** there is **one *lulav* and one *etrog*, so too** there is **one myrtle branch and one willow branch.**
+**MISHNA: Rabbi Yishmael says:** The mitzva of the four species is to take **three myrtle branches, and two willow branches, one *lulav*, and one *etrog*.** With regard to the myrtle branches, **even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says** with regard to the number of each of the species: **Just as** there is **one *lulav* and one *etrog*, so too** there is **one myrtle branch and one willow branch.**
 
 
 ###### Sukkah 34b:3
@@ -9577,7 +9577,7 @@ Also, that which was called ***petorata***, originally meaning a small table, wa
 **גְּמָ׳** תַּנְיָא, רַבִּי יִשְׁמָעֵאל אוֹמֵר: ״פְּרִי עֵץ הָדָר״ — אֶחָד. ״כַּפֹּת תְּמָרִים״ — אֶחָד. ״עֲנַף עֵץ עָבוֹת״ — שְׁלֹשָׁה. ״עַרְבֵי נַחַל״ — שְׁתַּיִם. וַאֲפִילּוּ שְׁנַיִם קְטוּמִים, וְאֶחָד שֶׁאֵינוֹ קָטוּם. רַבִּי טַרְפוֹן אוֹמֵר: שְׁלֹשָׁה, וַאֲפִילּוּ שְׁלָשְׁתָּן קְטוּמִים. רַבִּי עֲקִיבָא אוֹמֵר: כְּשֵׁם שֶׁלּוּלָב אֶחָד וְאֶתְרוֹג אֶחָד, כָּךְ הֲדַס אֶחָד וַעֲרָבָה אַחַת.
 
 
-**GEMARA:** **It was taught** in a *baraita* that **Rabbi Yishmael says: “The fruit of a beautiful tree”** (Leviticus 23:40); that is **one** *etrog*. **“Branches of a date palm”;** that is **one** *lulav*. Based on tradition, *kappot* is written without the letter *vav*. Although the word is vocalized in the plural, the lack of the *vav* indicates that only one is required. **“Boughs of a dense-leaved tree”;** these are **three,** as the verse is referring to a branch with several stems. **“Willows of the brook”;** these are **two,** as it is plural. **Even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says: Just as** there is **one *lulav* and one *etrog*, so too,** there is **one myrtle branch and one willow branch.**
+**GEMARA: It was taught** in a *baraita* that **Rabbi Yishmael says: “The fruit of a beautiful tree”** (Leviticus 23:40); that is **one** *etrog*. **“Branches of a date palm”;** that is **one** *lulav*. Based on tradition, *kappot* is written without the letter *vav*. Although the word is vocalized in the plural, the lack of the *vav* indicates that only one is required. **“Boughs of a dense-leaved tree”;** these are **three,** as the verse is referring to a branch with several stems. **“Willows of the brook”;** these are **two,** as it is plural. **Even if** the tops of **two are severed and** the top of **one is not severed,** it is fit. **Rabbi Tarfon says: Even if** the tops of **all three are severed,** it is fit. **Rabbi Akiva says: Just as** there is **one *lulav* and one *etrog*, so too,** there is **one myrtle branch and one willow branch.**
 
 
 ###### Sukkah 34b:4
@@ -9632,7 +9632,7 @@ The Gemara asks: **What is the reason** that Shmuel said that to them? **If you 
 **מַתְנִי׳** אֶתְרוֹג הַגָּזוּל וְהַיָּבֵשׁ — פָּסוּל. שֶׁל אֲשֵׁרָה וְשֶׁל עִיר הַנִּדַּחַת — פָּסוּל. שֶׁל עׇרְלָה — פָּסוּל. שֶׁל תְּרוּמָה טְמֵאָה — פָּסוּל. שֶׁל תְּרוּמָה טְהוֹרָה לֹא יִטּוֹל, וְאִם נָטַל — כָּשֵׁר. שֶׁל דְּמַאי — בֵּית שַׁמַּאי פּוֹסְלִין, וּבֵית הִלֵּל מַכְשִׁירִין. שֶׁל מַעֲשֵׂר שֵׁנִי בִּירוּשָׁלַיִם — לֹא יִטּוֹל, וְאִם נָטַל — כָּשֵׁר.
 
 
-**MISHNA:** **An *etrog*** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit.** An *etrog* that is **fruit that grew on a tree during the three years after it was planted [*orla*] is unfit,** because it is prohibited to eat and derive benefit from it. An *etrog* **of impure *teruma* is unfit.** With regard to an *etrog* **of pure *teruma*, one may not take it** *ab initio*, **and if one took it, it is fit,** and he fulfilled his obligation after the fact. With regard to an *etrog* of ***demai*,** which is produce acquired from an *am ha’aretz*, who does not reliably tithe his produce, **Beit Shammai deem it unfit, and Beit Hillel deem it fit.** With regard to an *etrog* **of second tithe in Jerusalem, one may not take it** *ab initio*; **and if he took it, it is fit.**
+**MISHNA: An *etrog*** that was **stolen or is** completely **dry is unfit.** One **from a tree worshipped as idolatry [*asheira*] or from a city** whose residents were **incited** to idolatry **is unfit.** An *etrog* that is **fruit that grew on a tree during the three years after it was planted [*orla*] is unfit,** because it is prohibited to eat and derive benefit from it. An *etrog* **of impure *teruma* is unfit.** With regard to an *etrog* **of pure *teruma*, one may not take it** *ab initio*, **and if one took it, it is fit,** and he fulfilled his obligation after the fact. With regard to an *etrog* of ***demai*,** which is produce acquired from an *am ha’aretz*, who does not reliably tithe his produce, **Beit Shammai deem it unfit, and Beit Hillel deem it fit.** With regard to an *etrog* **of second tithe in Jerusalem, one may not take it** *ab initio*; **and if he took it, it is fit.**
 
 
 ###### Sukkah 34b:9
@@ -9657,7 +9657,7 @@ If **boil-like blemishes arose on** the **majority** of the *etrog*; if **its pe
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״פְּרִי עֵץ הָדָר״, עֵץ שֶׁטַּעַם עֵצוֹ וּפִרְיוֹ שָׁוֶה — הֱוֵי אוֹמֵר זֶה אֶתְרוֹג.
 
 
-**GEMARA:** **The Sages taught** that the verse states: **“Fruit of a beautiful tree,”** meaning, **a tree that the taste of its tree** trunk **and** the taste of its **fruit are alike.** What tree is that? **You must say it is** the ***etrog*** tree.
+**GEMARA: The Sages taught** that the verse states: **“Fruit of a beautiful tree,”** meaning, **a tree that the taste of its tree** trunk **and** the taste of its **fruit are alike.** What tree is that? **You must say it is** the ***etrog*** tree.
 
 
 ###### Sukkah 35a:2
@@ -10161,7 +10161,7 @@ The mishna continues: **And in a large** *etrog*, the maximum measure is **so th
 **מַתְנִי׳** אֵין אוֹגְדִין אֶת הַלּוּלָב אֶלָּא בְּמִינוֹ, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: אֲפִילּוּ (בְּחוּט) בִּמְשִׁיחָה. אָמַר רַבִּי מֵאִיר: מַעֲשֶׂה בְּאַנְשֵׁי יְרוּשָׁלַיִם שֶׁהָיוּ אוֹגְדִין אֶת לוּלְבֵיהֶן בְּגִימוֹנִיּוֹת שֶׁל זָהָב. אָמְרוּ לוֹ: בְּמִינוֹ הָיוּ אוֹגְדִין אוֹתוֹ מִלְּמַטָּה.
 
 
-**MISHNA:** **One may bind the *lulav* only with its own species;** i.e., one of the four species taken with the *lulav*. This is **the statement of Rabbi Yehuda. Rabbi Meir says:** One may do so **even with a string** or **with a cord. Rabbi Meir said:** There was **an incident involving the men of Jerusalem who would bind their *lulavim* with gold rings.** The Sages **said to him: They would bind it with its own species beneath** the rings, which serve a merely decorative purpose and not a halakhic one.
+**MISHNA: One may bind the *lulav* only with its own species;** i.e., one of the four species taken with the *lulav*. This is **the statement of Rabbi Yehuda. Rabbi Meir says:** One may do so **even with a string** or **with a cord. Rabbi Meir said:** There was **an incident involving the men of Jerusalem who would bind their *lulavim* with gold rings.** The Sages **said to him: They would bind it with its own species beneath** the rings, which serve a merely decorative purpose and not a halakhic one.
 
 
 ###### Sukkah 36b:9
@@ -10172,7 +10172,7 @@ The mishna continues: **And in a large** *etrog*, the maximum measure is **so th
 **גְּמָ׳** אָמַר רָבָא: אֲפִילּוּ בְּסִיב, אֲפִילּוּ בְּעִיקָּרָא דְּדִיקְלָא. וְאָמַר רָבָא: מַאי טַעְמֵיהּ דְּרַבִּי יְהוּדָה, קָסָבַר: לוּלָב צָרִיךְ אֶגֶד, וְאִי מַיְיתֵי מִינָא אַחֲרִינָא — הָוֵה חַמְשָׁה מִינֵי.
 
 
-**GEMARA:** **Rava said:** One may bind the *lulav* **even with fibers** that grow around the trunk of the date palm, **and even with** a piece of **the trunk of the date palm. And Rava said: What is the rationale** for the opinion **of Rabbi Yehuda? He holds that a *lulav* requires binding, and if one brings another species** to bind the *lulav*, **there will be five species** and he will violate the prohibition against adding to the mitzvot.
+**GEMARA: Rava said:** One may bind the *lulav* **even with fibers** that grow around the trunk of the date palm, **and even with** a piece of **the trunk of the date palm. And Rava said: What is the rationale** for the opinion **of Rabbi Yehuda? He holds that a *lulav* requires binding, and if one brings another species** to bind the *lulav*, **there will be five species** and he will violate the prohibition against adding to the mitzvot.
 
 
 ###### Sukkah 36b:10
@@ -10376,7 +10376,7 @@ By inference, if **he spilled** the ashes intentionally from the tube into the w
 **מַתְנִי׳** וְהֵיכָן הָיוּ מְנַעַנְעִין? בְּ״הוֹדוּ לַה׳״ תְּחִילָּה וָסוֹף, וּבְ״אָנָּא ה׳ הוֹשִׁיעָה נָּא״ — דִּבְרֵי בֵּית הִלֵּל. וּבֵית שַׁמַּאי אוֹמְרִין: אַף בְּ״אָנָּא ה׳ הַצְלִיחָה נָּא״. אָמַר רַבִּי עֲקִיבָא: צוֹפֶה הָיִיתִי בְּרַבָּן גַּמְלִיאֵל וְרַבִּי יְהוֹשֻׁעַ, שֶׁכׇּל הָעָם הָיוּ מְנַעְנְעִין אֶת לוּלְבֵיהֶן, וְהֵם לֹא נַעְנָעוֹ אֶלָּא בְּ״אָנָּא ה׳ הוֹשִׁיעָה נָּא״.
 
 
-**MISHNA:** **And where** in the recitation of *hallel* **would they wave** the *lulav*? They would do so **at** the verse: **“Thank the Lord,** for He is good” (Psalms 118:1, 29) that appears **at** both **the beginning and the end** of the psalm, **and at** the verse: **“Lord, please save us”** (Psalms 118:25); this is **the statement of Beit Hillel. And Beit Shammai say:** They would wave the *lulav* **even at** the verse: **“Lord, please grant us success”** (Psalms 118:25). **Rabbi Akiva said: I was observing Rabban Gamliel and Rabbi Yehoshua** and saw **that all the people were waving their *lulavim*, and** the two of **them waved** their *lulav* **only at: “Lord, please save us,”** indicating that this is the *halakha*.
+**MISHNA: And where** in the recitation of *hallel* **would they wave** the *lulav*? They would do so **at** the verse: **“Thank the Lord,** for He is good” (Psalms 118:1, 29) that appears **at** both **the beginning and the end** of the psalm, **and at** the verse: **“Lord, please save us”** (Psalms 118:25); this is **the statement of Beit Hillel. And Beit Shammai say:** They would wave the *lulav* **even at** the verse: **“Lord, please grant us success”** (Psalms 118:25). **Rabbi Akiva said: I was observing Rabban Gamliel and Rabbi Yehoshua** and saw **that all the people were waving their *lulavim*, and** the two of **them waved** their *lulav* **only at: “Lord, please save us,”** indicating that this is the *halakha*.
 
 
 ###### Sukkah 37b:8
@@ -10511,7 +10511,7 @@ The language of the mishna **is also precise** and indicates that it is dealing 
 **גְּמָ׳** תָּנוּ רַבָּנַן: בֶּאֱמֶת אָמְרוּ בֵּן מְבָרֵךְ לְאָבִיו. וְעֶבֶד מְבָרֵךְ לְרַבּוֹ, וְאִשָּׁה מְבָרֶכֶת לְבַעְלָהּ, אֲבָל אָמְרוּ חֲכָמִים: תָּבֹא מְאֵירָה לְאָדָם שֶׁאִשְׁתּוֹ וּבָנָיו מְבָרְכִין לוֹ.
 
 
-**GEMARA:** **The Sages taught: Actually, they said** that **a son may recite a blessing** on behalf of **his father, and a slave may recite a blessing** on behalf of **his master, and a woman may recite a blessing** on behalf of **her husband, but the Sages said: May a curse come to a man** who, due to his ignorance, requires **his wife and children to recite a blessing on his behalf.**
+**GEMARA: The Sages taught: Actually, they said** that **a son may recite a blessing** on behalf of **his father, and a slave may recite a blessing** on behalf of **his master, and a woman may recite a blessing** on behalf of **her husband, but the Sages said: May a curse come to a man** who, due to his ignorance, requires **his wife and children to recite a blessing on his behalf.**
 
 
 ###### Sukkah 38a:10
@@ -11068,7 +11068,7 @@ And the same must be said with regard to the second tithe mentioned in this *bar
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיָה לוּלָב נִיטָּל בַּמִּקְדָּשׁ שִׁבְעָה, וּבַמְּדִינָה יוֹם אֶחָד. מִשֶּׁחָרַב בֵּית הַמִּקְדָּשׁ, הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי שֶׁיְּהֵא לוּלָב נִיטָּל בַּמְּדִינָה שִׁבְעָה, זֵכֶר לַמִּקְדָּשׁ.
 
 
-**MISHNA:** **Originally,** during the Temple era, the ***lulav* was taken in the Temple** for **seven** days, **and in the** rest of the **country** outside the Temple it was taken for **one day. Once the Temple was destroyed, Rabban Yoḥanan ben Zakkai instituted** an ordinance **that the *lulav*** should **be taken** even **in the** rest of the **country** for **seven** days, in **commemoration of the Temple.**
+**MISHNA: Originally,** during the Temple era, the ***lulav* was taken in the Temple** for **seven** days, **and in the** rest of the **country** outside the Temple it was taken for **one day. Once the Temple was destroyed, Rabban Yoḥanan ben Zakkai instituted** an ordinance **that the *lulav*** should **be taken** even **in the** rest of the **country** for **seven** days, in **commemoration of the Temple.**
 
 
 ###### Sukkah 41a:7
@@ -11181,7 +11181,7 @@ The Gemara answers: **It is Rabbi Yehuda who is mistaken. He thought** that Rabb
 **גְּמָ׳** מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״וּלְקַחְתֶּם״, שֶׁתְּהֵא לְקִיחָה בְּיַד כׇּל אֶחָד וְאֶחָד. ״לָכֶם״, מִשֶּׁלָּכֶם — לְהוֹצִיא אֶת הַשָּׁאוּל וְאֶת הַגָּזוּל. מִכָּאן אָמְרוּ חֲכָמִים: אֵין אָדָם יוֹצֵא יְדֵי חוֹבָתוֹ בְּיוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג בְּלוּלָבוֹ שֶׁל חֲבֵירוֹ אֶלָּא אִם כֵּן נְתָנוֹ לוֹ בְּמַתָּנָה.
 
 
-**GEMARA:** **From where are these matters** derived, that one does not fulfill his obligation with the *lulav* of another on the first day of the Festival? It is **as the Sages taught** that it is written: **“And you shall take** for yourselves on the first day the fruit of a beautiful tree, branches of a date palm, and boughs of a dense-leaved tree, and willows of the brook” (Leviticus 23:40). The use of second person plural in the phrase: “And you shall take,” indicates **that there should be taking in the hand of each and every** person. The word **yourselves** in the phrase “take for yourselves” means: **From your own, to exclude a borrowed or stolen** *lulav*. **From here the Sages stated: A person does not fulfill his obligation on the first day of** the **Festival with the *lulav* of another unless** the other **gave it to him as** a full-fledged **gift,** as in that case it belongs to him.
+**GEMARA: From where are these matters** derived, that one does not fulfill his obligation with the *lulav* of another on the first day of the Festival? It is **as the Sages taught** that it is written: **“And you shall take** for yourselves on the first day the fruit of a beautiful tree, branches of a date palm, and boughs of a dense-leaved tree, and willows of the brook” (Leviticus 23:40). The use of second person plural in the phrase: “And you shall take,” indicates **that there should be taking in the hand of each and every** person. The word **yourselves** in the phrase “take for yourselves” means: **From your own, to exclude a borrowed or stolen** *lulav*. **From here the Sages stated: A person does not fulfill his obligation on the first day of** the **Festival with the *lulav* of another unless** the other **gave it to him as** a full-fledged **gift,** as in that case it belongs to him.
 
 
 ###### Sukkah 41b:6
@@ -11360,7 +11360,7 @@ Rav Huna **said** in response to the objection: Proof may be cited, **except** n
 **מַתְנִי׳** מְקַבֶּלֶת אִשָּׁה מִיָּד בְּנָהּ וּמִיַּד בַּעְלָהּ, וּמַחְזִירָתוֹ לְמַיִם בְּשַׁבָּת. רַבִּי יְהוּדָה אוֹמֵר: בַּשַּׁבָּת מַחְזִירִין, בְּיוֹם טוֹב מוֹסִיפִין, וּבַמּוֹעֵד מַחְלִיפִין.
 
 
-**MISHNA:** **A woman** may **receive** a *lulav* **from her son or from her husband and return it on Shabbat to the water** in which it had been placed. **Rabbi Yehuda says: On Shabbat one may return** the *lulav* to the water; **and on the Festival one may** even **add** fresh water to the vessel so the *lulav* will not wilt; and **during** the intermediate days of **the Festival, one may** even **change** the water.
+**MISHNA: A woman** may **receive** a *lulav* **from her son or from her husband and return it on Shabbat to the water** in which it had been placed. **Rabbi Yehuda says: On Shabbat one may return** the *lulav* to the water; **and on the Festival one may** even **add** fresh water to the vessel so the *lulav* will not wilt; and **during** the intermediate days of **the Festival, one may** even **change** the water.
 
 
 ###### Sukkah 42a:8
@@ -12104,7 +12104,7 @@ An additional *halakha* was transmitted in the same manner. **Aivu said in the n
 **מַתְנִי׳** מִצְוַת עֲרָבָה כֵּיצַד? מָקוֹם הָיָה לְמַטָּה מִירוּשָׁלַיִם וְנִקְרָא ״מוֹצָא״, יוֹרְדִין לְשָׁם וּמְלַקְּטִין מִשָּׁם מוּרְבִּיּוֹת שֶׁל עֲרָבָה, וּבָאִין וְזוֹקְפִין אוֹתָן בְּצִדֵּי הַמִּזְבֵּחַ, וְרָאשֵׁיהֶן כְּפוּפִין עַל גַּבֵּי הַמִּזְבֵּחַ. תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. בְּכׇל יוֹם מַקִּיפִין אֶת הַמִּזְבֵּחַ פַּעַם אַחַת וְאוֹמְרִים: ״אָנָּא ה׳ הוֹשִׁיעָה נָּא, אָנָּא ה׳ הַצְלִיחָה נָּא״. רַבִּי יְהוּדָה אוֹמֵר: ״אֲנִי וָהוּ הוֹשִׁיעָה נָא״. וְאוֹתוֹ הַיּוֹם מַקִּיפִין אֶת הַמִּזְבֵּחַ שֶׁבַע פְּעָמִים. בִּשְׁעַת פְּטִירָתָן מָה הֵן אוֹמְרִים: ״יוֹפִי לְךָ מִזְבֵּחַ, יוֹפִי לְךָ מִזְבֵּחַ!״ רַבִּי אֶלְעָזָר אוֹמֵר: ״לְיָהּ וּלְךָ מִזְבֵּחַ, לְיָהּ וּלְךָ מִזְבֵּחַ״.
 
 
-**MISHNA:** **How is the mitzva of** the **willow branch** fulfilled? **There was a place below Jerusalem, and it was called Motza. They** would **descend there and gather willow branches [*murbiyyot*] from there. And they** would then **come and stand them upright at the sides of the altar, and** the **tops** of the branches would **be inclined over the top of the altar. They** then **sounded a *tekia*,** a simple uninterrupted blast, **sounded a *terua*,** a broken sound and/or a series of short staccato blasts, **and sounded** another ***tekia*. Each day they** would **circle the altar one time and say: “Lord, please save us. Lord, please grant us success”** (Psalms 118:25). **Rabbi Yehuda says** that they would say: ***Ani vaho*, please save us. And on that day,** the seventh day of *Sukkot*, **they** would **circle the altar seven times. At the time of their departure** at the end of the Festival, **what** would **they say?** It is **beautiful for you, altar;** it is **beautiful for you, altar. Rabbi Elazar said** that they would say: **To the Lord and to you, altar; to the Lord and to you, altar.**
+**MISHNA: How is the mitzva of** the **willow branch** fulfilled? **There was a place below Jerusalem, and it was called Motza. They** would **descend there and gather willow branches [*murbiyyot*] from there. And they** would then **come and stand them upright at the sides of the altar, and** the **tops** of the branches would **be inclined over the top of the altar. They** then **sounded a *tekia*,** a simple uninterrupted blast, **sounded a *terua*,** a broken sound and/or a series of short staccato blasts, **and sounded** another ***tekia*. Each day they** would **circle the altar one time and say: “Lord, please save us. Lord, please grant us success”** (Psalms 118:25). **Rabbi Yehuda says** that they would say: ***Ani vaho*, please save us. And on that day,** the seventh day of *Sukkot*, **they** would **circle the altar seven times. At the time of their departure** at the end of the Festival, **what** would **they say?** It is **beautiful for you, altar;** it is **beautiful for you, altar. Rabbi Elazar said** that they would say: **To the Lord and to you, altar; to the Lord and to you, altar.**
 
 
 ###### Sukkah 45a:3
@@ -12126,7 +12126,7 @@ The mishna notes: **As its performance during the week, so is its performance on
 **גְּמָ׳** תָּנָא: מְקוֹם קָלָנְיָא הֲוָה. וְתַנָּא דִּידַן מַאי טַעְמָא קָרֵי לֵיהּ ״מוֹצָא״? אַיְּידֵי דְּמִיפָּק מִכְּרָגָא דְמַלְכָּא — קָרֵי לֵיהּ ״מוֹצָא״.
 
 
-**GEMARA:** **It was taught:** Motza, which was mentioned in the mishna, **was** a Roman **military colony [*kelanya*].** The Gemara asks: **And the *tanna*** of **our** mishna, **what is the reason** that **he called it Motza?** The reason is that **since it is exempted from the king’s tax [*karga*], they call it Motza,** meaning removed.
+**GEMARA: It was taught:** Motza, which was mentioned in the mishna, **was** a Roman **military colony [*kelanya*].** The Gemara asks: **And the *tanna*** of **our** mishna, **what is the reason** that **he called it Motza?** The reason is that **since it is exempted from the king’s tax [*karga*], they call it Motza,** meaning removed.
 
 
 ###### Sukkah 45a:5
@@ -13374,7 +13374,7 @@ The Gemara answers: **Even** if **you say** it is in accordance with the opinion
 **הֶחָלִיל** — חֲמִשָּׁה וְשִׁשָּׁה. זֶהוּ הֶחָלִיל שֶׁל בֵּית הַשּׁוֹאֵבָה, שֶׁאֵינוֹ דּוֹחֶה לֹא אֶת הַשַּׁבָּת וְלֹא אֶת יוֹם טוֹב.
 
 
-**MISHNA:** **The flute** is played on the festival of *Sukkot* for **five** or **six** days. **This is the flute of the Place of the Drawing** of the Water, **whose** playing **overrides neither Shabbat nor** the **Festival.** Therefore, if the first Festival day occurred on Shabbat, they would play the flute for six days that year. However, if Shabbat coincided with one of the intermediate days of the Festival, they would play the flute for only five days.
+**MISHNA: The flute** is played on the festival of *Sukkot* for **five** or **six** days. **This is the flute of the Place of the Drawing** of the Water, **whose** playing **overrides neither Shabbat nor** the **Festival.** Therefore, if the first Festival day occurred on Shabbat, they would play the flute for six days that year. However, if Shabbat coincided with one of the intermediate days of the Festival, they would play the flute for only five days.
 
 
 
@@ -13388,7 +13388,7 @@ The Gemara answers: **Even** if **you say** it is in accordance with the opinion
 **גְּמָ׳** אִיתְּמַר: רַב יְהוּדָה וְרַב עֵינָא, חַד תָּנֵי: שׁוֹאֵבָה, וְחַד תָּנֵי: חֲשׁוּבָה. אָמַר מָר זוּטְרָא: מַאן דְּתָנֵי שׁוֹאֵבָה לָא מִשְׁתַּבַּשׁ, וּמַאן דְּתָנֵי חֲשׁוּבָה לָא מִשְׁתַּבַּשׁ. מַאן דְּתָנֵי שׁוֹאֵבָה לָא מִשְׁתַּבַּשׁ, דִּכְתִיב: ״וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן״. וּמַאן דְּתָנֵי חֲשׁוּבָה לָא מִשְׁתַּבַּשׁ, דְּאָמַר רַב נַחְמָן: מִצְוָה חֲשׁוּבָה הִיא, וּבָאָה מִשֵּׁשֶׁת יְמֵי בְּרֵאשִׁית.
 
 
-**GEMARA:** **It was stated** that **Rav Yehuda and Rav Eina** disagreed: **One** of them **teaches** that the celebration was called the Celebration of **Drawing [*sho’eva*] and one** of them **teaches** that it was called the **significant [*ḥashuva*]** celebration. **Mar Zutra said: The one who taught *sho’eva* is not mistaken, and the one who taught *ḥashuva* is not mistaken. The one who taught *sho’eva* is not mistaken, as it is written: “And you shall draw [*ushavtem*] water with joy** from the wells of salvation” (Isaiah 12:3), and its name reflects the fact that it is a celebration of the water libation. **And the one who taught *ḥashuva* is not mistaken, as Rav Naḥman said: It is a significant mitzva and** it originated **from the six days of Creation.**
+**GEMARA: It was stated** that **Rav Yehuda and Rav Eina** disagreed: **One** of them **teaches** that the celebration was called the Celebration of **Drawing [*sho’eva*] and one** of them **teaches** that it was called the **significant [*ḥashuva*]** celebration. **Mar Zutra said: The one who taught *sho’eva* is not mistaken, and the one who taught *ḥashuva* is not mistaken. The one who taught *sho’eva* is not mistaken, as it is written: “And you shall draw [*ushavtem*] water with joy** from the wells of salvation” (Isaiah 12:3), and its name reflects the fact that it is a celebration of the water libation. **And the one who taught *ḥashuva* is not mistaken, as Rav Naḥman said: It is a significant mitzva and** it originated **from the six days of Creation.**
 
 
 ###### Sukkah 50b:2
@@ -13644,7 +13644,7 @@ The Gemara asks: **And** according to **the other** *tanna* **too,** who holds t
 **מַתְנִי׳** מִי שֶׁלֹּא רָאָה שִׂמְחַת בֵּית הַשּׁוֹאֵבָה, לֹא רָאָה שִׂמְחָה מִיָּמָיו. בְּמוֹצָאֵי יוֹם טוֹב הָרִאשׁוֹן שֶׁל חַג יָרְדוּ לְעֶזְרַת נָשִׁים, וּמְתַקְּנִין שָׁם תִּיקּוּן גָּדוֹל. מְנוֹרוֹת שֶׁל זָהָב הָיוּ שָׁם, וְאַרְבָּעָה סְפָלִים שֶׁל זָהָב בְּרָאשֵׁיהֶם, וְאַרְבָּעָה סוּלָּמוֹת לְכׇל אֶחָד וְאֶחָד, וְאַרְבָּעָה יְלָדִים מִפִּירְחֵי כְהוּנָּה וּבִידֵיהֶם כַּדִּים שֶׁל מֵאָה וְעֶשְׂרִים לוֹג שֶׁהֵן מְטִילִין לְכׇל סֵפֶל וָסֵפֶל. מִבְּלָאֵי מִכְנְסֵי כֹהֲנִים וּמֵהֶמְיָינֵיהֶן, מֵהֶן הָיוּ מַפְקִיעִין, וּבָהֶן הָיוּ מַדְלִיקִין. וְלֹא הָיָה חָצֵר בִּירוּשָׁלַיִם שֶׁאֵינָהּ מְאִירָה מְאוֹר בֵּית הַשּׁוֹאֵבָה.
 
 
-**MISHNA:** **One who did not see the Celebration of the Place of the Drawing** of the Water **never saw celebration in his days.** This was the sequence of events: **At the conclusion of the first Festival** day the priests and the Levites **descended** from the Israelites’ courtyard **to the Women’s Courtyard, where they would introduce a significant repair,** as the Gemara will explain. **There were golden candelabra** atop poles **there** in the courtyard. **And** there were **four basins** made **of gold at the top** of each candelabrum. **And** there were **four ladders for each and every** pole **and** there were **four children from the priesthood trainees, and in their hands** were **pitchers** with a capacity **of 120 *log*** of oil **that they would pour into each and every basin. From the worn trousers of the priests and their belts they would loosen** and tear strips to use as wicks, **and with them they would light** the candelabra. **And** the light from the candelabra was so bright that **there was not a courtyard in Jerusalem that was not illuminated from the light of the Place of the Drawing** of the Water.
+**MISHNA: One who did not see the Celebration of the Place of the Drawing** of the Water **never saw celebration in his days.** This was the sequence of events: **At the conclusion of the first Festival** day the priests and the Levites **descended** from the Israelites’ courtyard **to the Women’s Courtyard, where they would introduce a significant repair,** as the Gemara will explain. **There were golden candelabra** atop poles **there** in the courtyard. **And** there were **four basins** made **of gold at the top** of each candelabrum. **And** there were **four ladders for each and every** pole **and** there were **four children from the priesthood trainees, and in their hands** were **pitchers** with a capacity **of 120 *log*** of oil **that they would pour into each and every basin. From the worn trousers of the priests and their belts they would loosen** and tear strips to use as wicks, **and with them they would light** the candelabra. **And** the light from the candelabra was so bright that **there was not a courtyard in Jerusalem that was not illuminated from the light of the Place of the Drawing** of the Water.
 
 
 ###### Sukkah 51a:17
@@ -13702,7 +13702,7 @@ When **they reached the ground** of the Women’s Courtyard, the trumpeters **so
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִי שֶׁלֹּא רָאָה שִׂמְחַת בֵּית הַשּׁוֹאֵבָה — לֹא רָאָה שִׂמְחָה מִיָּמָיו. מִי שֶׁלֹּא רָאָה יְרוּשָׁלַיִם בְּתִפְאַרְתָּהּ — לֹא רָאָה כְּרַךְ נֶחְמָד מֵעוֹלָם. מִי שֶׁלֹּא רָאָה בֵּית הַמִּקְדָּשׁ בְּבִנְיָנוֹ — לֹא רָאָה בִּנְיָן מְפוֹאָר מֵעוֹלָם. מַאי הִיא? אָמַר אַבָּיֵי וְאִיתֵּימָא רַב חִסְדָּא: זֶה בִּנְיַן הוֹרְדוֹס.
 
 
-**GEMARA:** **The Sages taught: One who did not see the Celebration of the Place of the Drawing** of the Water, **never saw celebration in his life. One who did not see Jerusalem in its glory, never saw a beautiful city. One who did not see the Temple in its constructed** state, **never saw a magnificent structure.** The Gemara asks: **What is** the Temple building to which the Sages refer? **Abaye said, and some say** that it was **Rav Ḥisda** who said: **This** is referring to the magnificent **building of Herod,** who renovated the Second Temple.
+**GEMARA: The Sages taught: One who did not see the Celebration of the Place of the Drawing** of the Water, **never saw celebration in his life. One who did not see Jerusalem in its glory, never saw a beautiful city. One who did not see the Temple in its constructed** state, **never saw a magnificent structure.** The Gemara asks: **What is** the Temple building to which the Sages refer? **Abaye said, and some say** that it was **Rav Ḥisda** who said: **This** is referring to the magnificent **building of Herod,** who renovated the Second Temple.
 
 
 ###### Sukkah 51b:5
@@ -14363,7 +14363,7 @@ The mishna continues: In the Second Temple period they would say: **We are to Go
 **מַתְנִי׳** אֵין פּוֹחֲתִין מֵעֶשְׂרִים וְאַחַת תְּקִיעוֹת בַּמִּקְדָּשׁ, וְאֵין מוֹסִיפִין עַל אַרְבָּעִים וּשְׁמֹנֶה. בְּכׇל יוֹם הָיוּ שָׁם עֶשְׂרִים וְאַחַת תְּקִיעוֹת בַּמִּקְדָּשׁ: שָׁלֹשׁ לִפְתִיחַת שְׁעָרִים, וְתֵשַׁע לְתָמִיד שֶׁל שַׁחַר, וְתֵשַׁע לְתָמִיד שֶׁל בֵּין הָעַרְבַּיִם. וּבַמּוּסָפִין הָיוּ מוֹסִיפִין עוֹד תֵּשַׁע.
 
 
-**MISHNA:** **One** sounds **no fewer than twenty-one** trumpet **blasts in the Temple, and one** sounds **no more than forty-eight.** The mishna elaborates: **Each day there were twenty-one** trumpet **blasts in the Temple: Three** blasts were sounded **for the opening of the gates** in the morning, **nine for the daily morning offering, and nine for the daily afternoon offering,** totaling twenty-one. **And** on a day when the additional offerings were sacrificed, e.g., the New Moon, **with the additional offerings they would add nine additional blasts.**
+**MISHNA: One** sounds **no fewer than twenty-one** trumpet **blasts in the Temple, and one** sounds **no more than forty-eight.** The mishna elaborates: **Each day there were twenty-one** trumpet **blasts in the Temple: Three** blasts were sounded **for the opening of the gates** in the morning, **nine for the daily morning offering, and nine for the daily afternoon offering,** totaling twenty-one. **And** on a day when the additional offerings were sacrificed, e.g., the New Moon, **with the additional offerings they would add nine additional blasts.**
 
 
 ###### Sukkah 53b:8
@@ -14958,7 +14958,7 @@ The Gemara cites **a parable** about **a king of flesh and blood who said to his
 **מַתְנִי׳** בִּשְׁלֹשָׁה פְּרָקִים בַּשָּׁנָה הָיוּ כׇּל מִשְׁמָרוֹת שָׁווֹת: בְּאֵימוּרֵי הָרְגָלִים, וּבְחִילּוּק לֶחֶם הַפָּנִים.
 
 
-**MISHNA:** **At three times during the year, all** twenty-four **priestly watches** have **equal** status, in that all receive a share in the Temple service independent of the standard order of the watches and all receive a share in the accompanying gifts of the priesthood: **In the portions of the offerings of the Festivals** sacrificed on the altar **and in the distribution of the shewbread** on Shabbat during the Festivals.
+**MISHNA: At three times during the year, all** twenty-four **priestly watches** have **equal** status, in that all receive a share in the Temple service independent of the standard order of the watches and all receive a share in the accompanying gifts of the priesthood: **In the portions of the offerings of the Festivals** sacrificed on the altar **and in the distribution of the shewbread** on Shabbat during the Festivals.
 
 
 ###### Sukkah 55b:13
@@ -15350,7 +15350,7 @@ Version (En): William Davidson Edition - English (Segments: 2402, License: CC-BY
 **הָאִשָּׁה נִקְנֵית** בְּשָׁלֹשׁ דְּרָכִים, וְקוֹנָה אֶת עַצְמָהּ בִּשְׁתֵּי דְרָכִים. נִקְנֵית בְּכֶסֶף, בִּשְׁטָר, וּבְבִיאָה. בְּכֶסֶף: בֵּית שַׁמַּאי אוֹמְרִים בְּדִינָר וּבְשָׁוֶה דִּינָר, וּבֵית הִלֵּל אוֹמְרִים: בִּפְרוּטָה וּבְשָׁוֶה פְּרוּטָה. וְכַמָּה הִיא פְּרוּטָה – אֶחָד מִשְּׁמֹנָה בָּאִיסָּר הָאִיטַלְקִי.
 
 
-**MISHNA:** **A woman is acquired** by, i.e., becomes betrothed to, a man to be his wife **in three ways, and she acquires herself,** i.e., she terminates her marriage, **in two ways.** The mishna elaborates: **She is acquired through money, through a document, and through sexual intercourse.** With regard to a betrothal **through money,** there is a dispute between *tanna’im*: **Beit Shammai say** that she can be acquired **with one dinar or with** anything that is **worth one dinar. And Beit Hillel say:** She can be acquired **with one *peruta*,** a small copper coin, **or with** anything that is **worth one *peruta*.** The mishna further clarifies: **And how much is** the value of **one *peruta*,** by the fixed value of silver? The mishna explains that it is **one-eighth of the Italian *issar*,** which is a small silver coin.
+**MISHNA: A woman is acquired** by, i.e., becomes betrothed to, a man to be his wife **in three ways, and she acquires herself,** i.e., she terminates her marriage, **in two ways.** The mishna elaborates: **She is acquired through money, through a document, and through sexual intercourse.** With regard to a betrothal **through money,** there is a dispute between *tanna’im*: **Beit Shammai say** that she can be acquired **with one dinar or with** anything that is **worth one dinar. And Beit Hillel say:** She can be acquired **with one *peruta*,** a small copper coin, **or with** anything that is **worth one *peruta*.** The mishna further clarifies: **And how much is** the value of **one *peruta*,** by the fixed value of silver? The mishna explains that it is **one-eighth of the Italian *issar*,** which is a small silver coin.
 
 
 ###### Kiddushin 2a:2
@@ -19484,7 +19484,7 @@ The Gemara asks: **But this** term **“shoe,” does it come** to teach **this?
 **מַתְנִי׳** עֶבֶד עִבְרִי נִקְנֶה בְּכֶסֶף וּבִשְׁטָר, וְקוֹנֶה עַצְמוֹ בְּשָׁנִים, וּבַיּוֹבֵל, וּבְגִרְעוֹן כֶּסֶף. יְתֵירָה עָלָיו אָמָה הָעִבְרִיָּה שֶׁקּוֹנָה אֶת עַצְמָהּ בְּסִימָנִין. הַנִּרְצָע, נִקְנֶה בִּרְצִיעָה, וְקוֹנֶה אֶת עַצְמוֹ בַּיּוֹבֵל, וּבְמִיתַת הָאָדוֹן.
 
 
-**MISHNA:** **A Hebrew slave** can be **acquired** by his master **through money or through a document, and** he can **acquire himself,** i.e., he is emancipated, **through years,** i.e., when he completes his six years of labor, **or through the** advent of the **Jubilee** Year, **or through the deduction of money.** The slave can redeem himself during the six years by paying for his remaining years of slavery. **A Hebrew maidservant** has one mode of emancipation **more than him, as she acquires herself through signs** indicating puberty. A slave **who is pierced** after serving six years is **acquired** as a slave for a longer period **through piercing** his ear with an awl, **and** he **acquires himself through the** advent of the **Jubilee** Year **or through** the **death of the master.**
+**MISHNA: A Hebrew slave** can be **acquired** by his master **through money or through a document, and** he can **acquire himself,** i.e., he is emancipated, **through years,** i.e., when he completes his six years of labor, **or through the** advent of the **Jubilee** Year, **or through the deduction of money.** The slave can redeem himself during the six years by paying for his remaining years of slavery. **A Hebrew maidservant** has one mode of emancipation **more than him, as she acquires herself through signs** indicating puberty. A slave **who is pierced** after serving six years is **acquired** as a slave for a longer period **through piercing** his ear with an awl, **and** he **acquires himself through the** advent of the **Jubilee** Year **or through** the **death of the master.**
 
 
 ###### Kiddushin 14b:3
@@ -22722,7 +22722,7 @@ The *baraita* adds: Since the verse states **“door,” I** would **derive** th
 **מַתְנִי׳** עֶבֶד כְּנַעֲנִי נִקְנֶה בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה, וְקוֹנֶה אֶת עַצְמוֹ בְּכֶסֶף עַל יְדֵי אֲחֵרִים, וּבִשְׁטָר עַל יְדֵי עַצְמוֹ, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בְּכֶסֶף עַל יְדֵי עַצְמוֹ וּבִשְׁטָר עַל יְדֵי אֲחֵרִים, וּבִלְבַד שֶׁיְּהֵא הַכֶּסֶף מִשֶּׁל אֲחֵרִים.
 
 
-**MISHNA:** **A Canaanite slave is acquired by** means of **money, by** means of **a document, or by** means of the master **taking possession** of him. **And he can acquire himself,** i.e., his freedom, **by** means of **money** given **by others,** i.e., other people can give money to his master, **and by** means of **a bill** of manumission if he accepts it **by himself.** This is **the statement of Rabbi Meir. And the Rabbis say:** The slave can be freed **by** means of **money** given **by himself, and by** means of **a bill** of manumission if it is accepted **by others, provided that the money** he gives **belongs to others,** not to him. This is because the slave cannot possess property, as anything owned by a slave is considered his master’s.
+**MISHNA: A Canaanite slave is acquired by** means of **money, by** means of **a document, or by** means of the master **taking possession** of him. **And he can acquire himself,** i.e., his freedom, **by** means of **money** given **by others,** i.e., other people can give money to his master, **and by** means of **a bill** of manumission if he accepts it **by himself.** This is **the statement of Rabbi Meir. And the Rabbis say:** The slave can be freed **by** means of **money** given **by himself, and by** means of **a bill** of manumission if it is accepted **by others, provided that the money** he gives **belongs to others,** not to him. This is because the slave cannot possess property, as anything owned by a slave is considered his master’s.
 
 
 ###### Kiddushin 22b:7
@@ -23741,7 +23741,7 @@ The Gemara asks: Could Rabbi Yehuda possibly mean that these blemishes apply onl
 **מַתְנִי׳** בְּהֵמָה גַּסָּה נִקְנֵית בִּמְסִירָה, וְהַדַּקָּה בְּהַגְבָּהָה, דִּבְרֵי רַבִּי מֵאִיר וְרַבִּי אֱלִיעֶזֶר. וַחֲכָמִים אוֹמְרִים: בְּהֵמָה דַּקָּה נִקְנֵית בִּמְשִׁיכָה.
 
 
-**MISHNA:** **A large domesticated animal is acquired by passing,** when its current owner transfers it to a buyer by giving him the reins or the bit. **And a small** domesticated animal is acquired **by lifting.** This is **the statement of Rabbi Meir and Rabbi Eliezer. And the Rabbis say: A small domesticated animal can be acquired by pulling** also, and there is no need to lift it.
+**MISHNA: A large domesticated animal is acquired by passing,** when its current owner transfers it to a buyer by giving him the reins or the bit. **And a small** domesticated animal is acquired **by lifting.** This is **the statement of Rabbi Meir and Rabbi Eliezer. And the Rabbis say: A small domesticated animal can be acquired by pulling** also, and there is no need to lift it.
 
 
 ###### Kiddushin 25b:4
@@ -23752,7 +23752,7 @@ The Gemara asks: Could Rabbi Yehuda possibly mean that these blemishes apply onl
 **גְּמָ׳** דָּרֵשׁ רַב בְּקִימְחוֹנְיָא: בְּהֵמָה גַּסָּה נִקְנֵית בִּמְשִׁיכָה. אַשְׁכְּחִינְהוּ שְׁמוּאֵל לְתַלְמִידֵי דְּרַב, אֲמַר לְהוּ: מִי אָמַר רַב בְּהֵמָה גַּסָּה נִקְנֵית בִּמְשִׁיכָה? וְהָאֲנַן בִּמְסִירָה תְּנַן! וְרַב נָמֵי בִּמְסִירָה אָמַר, הֲדַר בֵּיהּ מֵהַהִיא? הוּא דְּאָמַר כִּי הַאי תַּנָּא, דְּתַנְיָא: וַחֲכָמִים אוֹמְרִים: זוֹ וְזוֹ נִקְנֵית בִּמְשִׁיכָה. רַבִּי שִׁמְעוֹן אוֹמֵר: זוֹ וְזוֹ בְּהַגְבָּהָה.
 
 
-**GEMARA:** **Rav taught in** the town of **Kimḥonya: A large domesticated animal is acquired by pulling. Shmuel found Rav’s students** and **said to them: Did Rav** actually **say that a large domesticated animal is acquired by pulling? But didn’t we learn** in the mishna that it is acquired **by passing? And** several times I **also** heard **Rav say** that it is acquired **by passing.** Did **he retract that** ruling? Rav’s students replied: In fact, Rav retracted that ruling and **he states** his opinion **in accordance with** the opinion of **that *tanna*,** i.e., the Rabbis, **as it is taught** in a *baraita*: **And the Rabbis say: Both** small and large domesticated animals **are acquired by pulling. Rabbi Shimon says: Both** are acquired **by lifting.**
+**GEMARA: Rav taught in** the town of **Kimḥonya: A large domesticated animal is acquired by pulling. Shmuel found Rav’s students** and **said to them: Did Rav** actually **say that a large domesticated animal is acquired by pulling? But didn’t we learn** in the mishna that it is acquired **by passing? And** several times I **also** heard **Rav say** that it is acquired **by passing.** Did **he retract that** ruling? Rav’s students replied: In fact, Rav retracted that ruling and **he states** his opinion **in accordance with** the opinion of **that *tanna*,** i.e., the Rabbis, **as it is taught** in a *baraita*: **And the Rabbis say: Both** small and large domesticated animals **are acquired by pulling. Rabbi Shimon says: Both** are acquired **by lifting.**
 
 
 ###### Kiddushin 25b:5
@@ -23799,7 +23799,7 @@ The Gemara asks: Could Rabbi Yehuda possibly mean that these blemishes apply onl
 **מַתְנִי׳** נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת – נִקְנִין בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה. שֶׁאֵין לָהֶם אַחְרָיוּת – אֵין נִקְנִין אֶלָּא בִּמְשִׁיכָה. נְכָסִים שֶׁאֵין לָהֶם אַחְרָיוּת נִקְנִין עִם נְכָסִים שֶׁיֵּשׁ לָהֶם אַחְרָיוּת בְּכֶסֶף וּבִשְׁטָר וּבַחֲזָקָה,
 
 
-**MISHNA:** **Property that serves as a guarantee,** i.e., land or other items that are fixed in the earth, **can be acquired by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of it. Property **that does not serve as a guarantee,** i.e., movable property, **can be acquired only by pulling. Property that does not serve as a guarantee can be acquired** along **with property that serves as a guarantee by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of them. The movable property is transferred to the buyer’s possession when it is purchased together with the land, by means of an act of acquisition performed on the land.
+**MISHNA: Property that serves as a guarantee,** i.e., land or other items that are fixed in the earth, **can be acquired by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of it. Property **that does not serve as a guarantee,** i.e., movable property, **can be acquired only by pulling. Property that does not serve as a guarantee can be acquired** along **with property that serves as a guarantee by** means of giving **money, by** means of giving **a document, or by** means of taking **possession** of them. The movable property is transferred to the buyer’s possession when it is purchased together with the land, by means of an act of acquisition performed on the land.
 
 
 ###### Kiddushin 26a:3
@@ -24540,7 +24540,7 @@ The Gemara asks: **And** how is the mishna explained **according to** the opinio
 **מַתְנִי׳** רְשׁוּת הַגָּבוֹהַּ בְּכֶסֶף, וּרְשׁוּת הַהֶדְיוֹט בַּחֲזָקָה. אֲמִירָתוֹ לְגָבוֹהַּ – כִּמְסִירָתוֹ לְהֶדְיוֹט.
 
 
-**MISHNA:** **The authority of the Temple** treasury effects acquisition **by** means of **money** to the seller. **And the authority,** i.e., the mode of acquisition, **of a commoner** [***hedyot***] **is by possession.** Furthermore, **one’s declaration to the Most High,** i.e., when one consecrates an item through speech, **is equivalent to transferring** an item **to a common person,** and the item is acquired by the Temple treasury through his mere speech.
+**MISHNA: The authority of the Temple** treasury effects acquisition **by** means of **money** to the seller. **And the authority,** i.e., the mode of acquisition, **of a commoner** [***hedyot***] **is by possession.** Furthermore, **one’s declaration to the Most High,** i.e., when one consecrates an item through speech, **is equivalent to transferring** an item **to a common person,** and the item is acquired by the Temple treasury through his mere speech.
 
 
 ###### Kiddushin 28b:10
@@ -24551,7 +24551,7 @@ The Gemara asks: **And** how is the mishna explained **according to** the opinio
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֵּיצַד רְשׁוּת הַגָּבוֹהַּ בְּכֶסֶף? גִּיזְבָּר שֶׁנָּתַן מָעוֹת בִּבְהֵמָה, אֲפִילּוּ בְּהֵמָה בְּסוֹף הָעוֹלָם – קָנָה. וּבַהֶדְיוֹט – לֹא קָנָה עַד שֶׁיִּמְשׁוֹךְ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 1:6): **How does the authority of the Temple** treasury effect acquisition **by** means of **money?** With regard to the Temple **treasurer who gives coins for an animal, even** if the **animal is at the** other **end of the world, he acquires it** immediately. **And with regard to a commoner, he does not acquire** the animal **until he pulls** it.
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 1:6): **How does the authority of the Temple** treasury effect acquisition **by** means of **money?** With regard to the Temple **treasurer who gives coins for an animal, even** if the **animal is at the** other **end of the world, he acquires it** immediately. **And with regard to a commoner, he does not acquire** the animal **until he pulls** it.
 
 
 ###### Kiddushin 28b:11
@@ -27415,7 +27415,7 @@ The Gemara asks: **We found** a source for the meal-offering of **a *sota*; from
 **מַתְנִי׳** כׇּל מִצְוָה שֶׁהִיא תְּלוּיָה בָּאָרֶץ – אֵינָהּ נוֹהֶגֶת אֶלָּא בָּאָרֶץ, וְשֶׁאֵינָהּ תְּלוּיָה בָּאָרֶץ – נוֹהֶגֶת בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ,
 
 
-**MISHNA:** **Any mitzva that is dependent on the land [*aretz*] applies only in Eretz** Yisrael, **and** any mitzva **that is not dependent on the land applies both in Eretz** Yisrael **and outside of Eretz** Yisrael.
+**MISHNA: Any mitzva that is dependent on the land [*aretz*] applies only in Eretz** Yisrael, **and** any mitzva **that is not dependent on the land applies both in Eretz** Yisrael **and outside of Eretz** Yisrael.
 
 
 
@@ -28192,7 +28192,7 @@ and he was careful to plant **four** different species **along the four sides of
 **מַתְנִי׳** כׇּל הָעוֹשֶׂה מִצְוָה אַחַת – מְטִיבִין לוֹ, וּמַאֲרִיכִין לוֹ יָמָיו, וְנוֹחֵל אֶת הָאָרֶץ. וְכֹל שֶׁאֵינוֹ עוֹשֶׂה מִצְוָה אַחַת – אֵין מְטִיבִין לוֹ, וְאֵין מַאֲרִיכִין לוֹ יָמָיו, וְאֵינוֹ נוֹחֵל אֶת הָאָרֶץ.
 
 
-**MISHNA:** **Anyone who performs one mitzva has goodness bestowed upon him, his life is lengthened, and he inherits the land,** i.e., life in the World-to-Come. **And anyone who does not perform one mitzva does not have goodness bestowed upon him, his life is not lengthened, and he does not inherit the land** of the World-to-Come.
+**MISHNA: Anyone who performs one mitzva has goodness bestowed upon him, his life is lengthened, and he inherits the land,** i.e., life in the World-to-Come. **And anyone who does not perform one mitzva does not have goodness bestowed upon him, his life is not lengthened, and he does not inherit the land** of the World-to-Come.
 
 
 ###### Kiddushin 39b:3
@@ -28203,7 +28203,7 @@ and he was careful to plant **four** different species **along the four sides of
 **גְּמָ׳** וּרְמִינְהִי: אֵלּוּ דְּבָרִים שֶׁאָדָם אוֹכֵל פֵּירוֹתֵיהֶן בָּעוֹלָם הַזֶּה וְהַקֶּרֶן קַיֶּימֶת לוֹ לָעוֹלָם הַבָּא, אֵלּוּ הֵן: כִּבּוּד אָב וָאֵם, וּגְמִילוּת חֲסָדִים, וְהַכְנָסַת אוֹרְחִים, וַהֲבָאַת שָׁלוֹם בֵּין אָדָם לַחֲבֵירוֹ, וְתַלְמוּד תּוֹרָה כְּנֶגֶד כּוּלָּם.
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a mishna (*Pe’a* 1:1): **These** are the **matters that a person** engages in and **enjoys their profits in this world, and the principal** reward **remains for him for the World-to-Come,** and **they are: Honoring one’s father and mother, acts of loving kindness, hospitality** toward **guests, and bringing peace between one person and another; and Torah study is equal to all of them.** This indicates that one is rewarded in this world only for fulfilling these mitzvot, but not for fulfilling all mitzvot.
+**GEMARA: And** the Gemara **raises a contradiction** from a mishna (*Pe’a* 1:1): **These** are the **matters that a person** engages in and **enjoys their profits in this world, and the principal** reward **remains for him for the World-to-Come,** and **they are: Honoring one’s father and mother, acts of loving kindness, hospitality** toward **guests, and bringing peace between one person and another; and Torah study is equal to all of them.** This indicates that one is rewarded in this world only for fulfilling these mitzvot, but not for fulfilling all mitzvot.
 
 
 ###### Kiddushin 39b:4
@@ -28638,7 +28638,7 @@ The Gemara asks: **But** an individual who performed mitzvot all of his life and
 **מַתְנִי׳** כֹּל שֶׁיֶּשְׁנוֹ בַּמִּקְרָא וּבַמִּשְׁנָה וּבְדֶרֶךְ אֶרֶץ – לֹא בִּמְהֵרָה הוּא חוֹטֵא, שֶׁנֶּאֱמַר: ״וְהַחוּט הַמְשֻׁלָּשׁ לֹא בִמְהֵרָה יִנָּתֵק״. וְכֹל שֶׁאֵינוֹ לֹא בַּמִּקְרָא וְלֹא בַּמִּשְׁנָה וְלֹא בְּדֶרֶךְ אֶרֶץ – אֵינוֹ מִן הַיִּישּׁוּב.
 
 
-**MISHNA:** **Anyone who is engaged in** the study of **Bible, and in** the study of **Mishna, and in** the **desired mode of behavior,** i.e., he performs labor and generally acts in an appropriate manner, **will not be quick to sin, as it is stated: “And a threefold cord is not quickly broken”** (Ecclesiastes 4:12). One who is involved in all three of these activities will not sin easily. **And anyone who does not engage in** the study of **Bible, nor** the study of **Mishna, nor** the **desired mode of behavior, is not part of society,** i.e., he is not considered a civilized person at all.
+**MISHNA: Anyone who is engaged in** the study of **Bible, and in** the study of **Mishna, and in** the **desired mode of behavior,** i.e., he performs labor and generally acts in an appropriate manner, **will not be quick to sin, as it is stated: “And a threefold cord is not quickly broken”** (Ecclesiastes 4:12). One who is involved in all three of these activities will not sin easily. **And anyone who does not engage in** the study of **Bible, nor** the study of **Mishna, nor** the **desired mode of behavior, is not part of society,** i.e., he is not considered a civilized person at all.
 
 
 ###### Kiddushin 40b:6
@@ -28649,7 +28649,7 @@ The Gemara asks: **But** an individual who performed mitzvot all of his life and
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר בְּרַבִּי צָדוֹק: לְמָה צַדִּיקִים נִמְשָׁלִים בָּעוֹלָם הַזֶּה – לְאִילָן שֶׁכּוּלּוֹ עוֹמֵד בִּמְקוֹם טׇהֳרָה, וְנוֹפוֹ נוֹטֶה לִמְקוֹם טוּמְאָה. נִקְצַץ נוֹפוֹ – כּוּלּוֹ עוֹמֵד בִּמְקוֹם טׇהֳרָה. כָּךְ הַקָּדוֹשׁ בָּרוּךְ הוּא מֵבִיא יִסּוּרִים עַל צַדִּיקִים בָּעוֹלָם הַזֶּה, כְּדֵי שֶׁיִּירְשׁוּ הָעוֹלָם הַבָּא, שֶׁנֶּאֱמַר: ״וְהָיָה רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד״.
 
 
-**GEMARA:** **Rabbi Elazar, son of Rabbi Tzadok, says: To what are the righteous in this world compared? To a tree that is standing entirely in a pure place and its branches hang over an impure place.** If **its branches are cut, it will stand entirely in a pure place. So too, the Holy One, Blessed be He, brings afflictions upon the righteous in this world** to cleanse them of their few sins. He makes them suffer **so that they will inherit the World-to-Come** entirely, **as it is stated: “And your beginning was in pain, your end shall greatly increase”** (Job 8:7).
+**GEMARA: Rabbi Elazar, son of Rabbi Tzadok, says: To what are the righteous in this world compared? To a tree that is standing entirely in a pure place and its branches hang over an impure place.** If **its branches are cut, it will stand entirely in a pure place. So too, the Holy One, Blessed be He, brings afflictions upon the righteous in this world** to cleanse them of their few sins. He makes them suffer **so that they will inherit the World-to-Come** entirely, **as it is stated: “And your beginning was in pain, your end shall greatly increase”** (Job 8:7).
 
 
 ###### Kiddushin 40b:7
@@ -28770,7 +28770,7 @@ Similarly, **bar Kappara taught: An angry person**
 **הָאִישׁ מְקַדֵּשׁ** בּוֹ וּבִשְׁלוּחוֹ. הָאִשָּׁה מִתְקַדֶּשֶׁת בָּהּ וּבִשְׁלוּחָהּ. הָאִישׁ מְקַדֵּשׁ אֶת בִּתּוֹ כְּשֶׁהִיא נַעֲרָה, בּוֹ וּבִשְׁלוּחוֹ.
 
 
-**MISHNA:** **A man can betroth** a woman **by himself or by** means of **his agent.** Similarly, **a woman can become betrothed by herself or by** means of **her agent. A man can betroth his daughter** to a man **when she is a young woman,** either **by himself or by** means of **his agent.**
+**MISHNA: A man can betroth** a woman **by himself or by** means of **his agent.** Similarly, **a woman can become betrothed by herself or by** means of **her agent. A man can betroth his daughter** to a man **when she is a young woman,** either **by himself or by** means of **his agent.**
 
 
 ###### Kiddushin 41a:4
@@ -30230,7 +30230,7 @@ Rather, **the statement of** the **student seems** reasonable. Although Rav Yirm
 **גְּמָ׳** מַאן תְּנָא ״הִתְקַדְּשִׁי״ ״הִתְקַדְּשִׁי״? אָמַר רַבָּה: רַבִּי שִׁמְעוֹן הִיא, דְּאָמַר עַד שֶׁיֹּאמַר שְׁבוּעָה לְכׇל אֶחָד וְאֶחָד.
 
 
-**GEMARA:** **Who** is the *tanna* who **taught** that it is only if he says: **Be betrothed to me, be betrothed to me,** in connection with each date that each act of betrothal is considered distinct? **Rabba says: It is** the opinion of **Rabbi Shimon, who said** in the context of the laws of deposit oaths: He is never liable to bring more than one offering **unless he will state** an expression of **an oath to each and every one.**
+**GEMARA: Who** is the *tanna* who **taught** that it is only if he says: **Be betrothed to me, be betrothed to me,** in connection with each date that each act of betrothal is considered distinct? **Rabba says: It is** the opinion of **Rabbi Shimon, who said** in the context of the laws of deposit oaths: He is never liable to bring more than one offering **unless he will state** an expression of **an oath to each and every one.**
 
 
 ###### Kiddushin 46a:7
@@ -31026,7 +31026,7 @@ The Gemara clarifies the dispute: The difference **between the first *tanna* and
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״הִתְקַדְּשִׁי לִי בְּכוֹס זֶה״, תָּנֵי חֲדָא: בּוֹ וּבַמֶּה שֶׁבְּתוֹכוֹ, וְתַנְיָא אִידַּךְ: בּוֹ וְלֹא בַּמֶּה שֶׁבְּתוֹכוֹ. וְתַנְיָא אִידַּךְ: בַּמֶּה שֶׁבְּתוֹכוֹ וְלֹא בּוֹ. וְלָא קַשְׁיָא: הָא – בְּמַיָּא, הָא – בְּחַמְרָא, הָא – בְּצִיהֲרָא.
 
 
-**GEMARA:** **The Sages taught:** With regard to one who says to a woman: **Be betrothed to me with this cup,** without further specification, it **is taught** in **one** *baraita* (*Tosefta* 2:3) that the betrothal is effected **with** the cup **and** also **with its contents. And** it **is taught** in **another** *baraita* that the betrothal is effected **with** the cup **but not with its contents. And** it **is taught** in yet **another** *baraita* that the betrothal is effected **with its contents but not with it.** The Gemara comments: **And** this is **not difficult:** The *baraitot* do not contradict one another since **this** one is stated **with regard to** a cup of **water, this** one is stated **with regard to** a cup of **wine,** and **this** one is stated **with regard to** a cup of **oil.**
+**GEMARA: The Sages taught:** With regard to one who says to a woman: **Be betrothed to me with this cup,** without further specification, it **is taught** in **one** *baraita* (*Tosefta* 2:3) that the betrothal is effected **with** the cup **and** also **with its contents. And** it **is taught** in **another** *baraita* that the betrothal is effected **with** the cup **but not with its contents. And** it **is taught** in yet **another** *baraita* that the betrothal is effected **with its contents but not with it.** The Gemara comments: **And** this is **not difficult:** The *baraitot* do not contradict one another since **this** one is stated **with regard to** a cup of **water, this** one is stated **with regard to** a cup of **wine,** and **this** one is stated **with regard to** a cup of **oil.**
 
 
 ###### Kiddushin 48b:9
@@ -31621,7 +31621,7 @@ Similarly, if he betrothed her **on the condition that there are no blemishes up
 **גְּמָ׳** וּצְרִיכָא, דְּאִי אַשְׁמְעִינַן שָׁוֶה פְּרוּטָה, אַיְּידֵי דְּקָא נָפֵיק מָמוֹנָא מִינֵּיהּ – טָעֵי, אֲבָל פָּחוֹת מִשָּׁוֶה פְּרוּטָה, אֵימָא יוֹדֵעַ שֶׁאֵין קִידּוּשִׁין תּוֹפְסִין בְּפָחוֹת מִשָּׁוֶה פְּרוּטָה וְכִי קָא מְשַׁדַּר סִבְלוֹנוֹת – אַדַּעְתָּא דְּקִידּוּשִׁין קָא מְשַׁדַּר.
 
 
-**GEMARA:** **And** it is **necessary** for all these cases to be stated in the mishna, despite their apparent similarity. **As, had** the *tanna* **taught us** only the case of one who betroths two women with an item **worth one *peruta*,** we would have said: **Since** enough **of his money** for betrothal **goes out,** i.e., is spent, **he errs** and thinks that he can betroth two women with one *peruta*, and the gifts he later sends are not for the sake of betrothal. **But** if he betrothed a woman with an item **worth less than one *peruta*,** you might **say: He knows that betrothal does not take effect with** an item **worth less than one *peruta*, and when he** later **sends gifts he sends** them **with the intention of betrothal,** and she should consequently become betrothed with them. The mishna therefore teaches us that she is not betrothed even in that case.
+**GEMARA: And** it is **necessary** for all these cases to be stated in the mishna, despite their apparent similarity. **As, had** the *tanna* **taught us** only the case of one who betroths two women with an item **worth one *peruta*,** we would have said: **Since** enough **of his money** for betrothal **goes out,** i.e., is spent, **he errs** and thinks that he can betroth two women with one *peruta*, and the gifts he later sends are not for the sake of betrothal. **But** if he betrothed a woman with an item **worth less than one *peruta*,** you might **say: He knows that betrothal does not take effect with** an item **worth less than one *peruta*, and when he** later **sends gifts he sends** them **with the intention of betrothal,** and she should consequently become betrothed with them. The mishna therefore teaches us that she is not betrothed even in that case.
 
 
 ###### Kiddushin 50b:3
@@ -32494,7 +32494,7 @@ The *baraita* continues: One **might** have thought that they **may not receive 
 ״אִישׁ״ אִישׁ חוֹלֵק, אֲפִילּוּ בַּעַל מוּם, וְאֵין הַקָּטָן חוֹלֵק וַאֲפִילּוּ תָּם. סְתָם סִפְרָא מַנִּי? רַבִּי יְהוּדָה, וְהוּא קָאָמַר דְּלֵית בַּהּ דִּין חֲלוּקָהּ כְּלָל. שְׁמַע מִינַּהּ.
 
 
-The *baraita* expounds this verse further: It states: **“One** as well as another [***ish*** *ke’aḥiv*],” which teaches that with regard to priests, **a man [*ish*]** who is an adult **receives a share even** if he is **blemished, but** a priest who is **a minor may not receive a share even** if he is **unblemished.** This *baraita* is found in the *Sifra*, a collection of halakhic *midrashim* on the book of Leviticus. And **who is** the *tanna* to whom **unattributed** statements in the ***Sifra*** are assigned? It is **Rabbi Yehuda, and** here **he says that no law of receiving a share** applies **to it at all,** which means that priests cannot exchange one portion of any type of offering for another portion, so they cannot use it to betroth a woman. **Conclude from it** that Rabbi Yehuda retracted his opinion and subscribes to the opinion that a priest does not own the portion of the offerings he receives.
+The *baraita* expounds this verse further: It states: **“One** as well as another [***ish** ke’aḥiv*],” which teaches that with regard to priests, **a man [*ish*]** who is an adult **receives a share even** if he is **blemished, but** a priest who is **a minor may not receive a share even** if he is **unblemished.** This *baraita* is found in the *Sifra*, a collection of halakhic *midrashim* on the book of Leviticus. And **who is** the *tanna* to whom **unattributed** statements in the ***Sifra*** are assigned? It is **Rabbi Yehuda, and** here **he says that no law of receiving a share** applies **to it at all,** which means that priests cannot exchange one portion of any type of offering for another portion, so they cannot use it to betroth a woman. **Conclude from it** that Rabbi Yehuda retracted his opinion and subscribes to the opinion that a priest does not own the portion of the offerings he receives.
 
 
 ###### Kiddushin 53a:9
@@ -33373,7 +33373,7 @@ The Gemara asks: **And** according **to those *tanna’im* who expound this** ph
 מֵ״אֶת בְּשָׂרוֹ״, אֶת הַטָּפֵל לִבְשָׂרוֹ. וְאִידַּךְ?
 
 
-The Gemara answers: They derive it **from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro*****].”** The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh,** i.e., the hide. The Gemara asks: **And the other** *tanna*, who derives the prohibition against benefiting from the hide from the verse: “But the owner of the ox shall be clear,” what does he learn from the additional word “*et*”?
+The Gemara answers: They derive it **from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro***].” The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh,** i.e., the hide. The Gemara asks: **And the other** *tanna*, who derives the prohibition against benefiting from the hide from the verse: “But the owner of the ox shall be clear,” what does he learn from the additional word “*et*”?
 
 
 
@@ -33899,7 +33899,7 @@ The Gemara asks: **This works out well according to the one who says** that any 
 **גְּמָ׳** אָמַר עוּלָּא: טוֹבַת הֲנָאָה אֵינָהּ מָמוֹן. אֵיתִיבֵיהּ רַבִּי אַבָּא לְעוּלָּא: הַמְקַדֵּשׁ בִּתְרוּמוֹת, וּבְמַעַשְׂרוֹת, וּבַמַּתָּנוֹת בְּמֵי חַטָּאת, וּבְאֵפֶר פָּרָה – הֲרֵי זוֹ מְקוּדֶּשֶׁת, וַאֲפִילּוּ יִשְׂרָאֵל.
 
 
-**GEMARA:** **Ulla says:** The **benefit of discretion,** i.e., the benefit accrued from the option of giving *teruma* and tithes to whichever priest or Levite one chooses, **does not have monetary** value. **Rabbi Abba raised an objection to Ulla** from the mishna: With regard to **one who betroths** a woman **with *terumot*, or with tithes, or with gifts, with the water of purification, or with the ashes** of the red **heifer, she is betrothed, and** this is so **even if** the man betrothing her is **an Israelite.** This indicates that although an Israelite cannot consume the priestly gifts, he may nevertheless betroth a woman with them, since he possesses the option to give them to the priest or Levite of his choice. That benefit has monetary value, and it is that value that he uses to betroth a woman, who can then give them to whichever priest or Levite she chooses.
+**GEMARA: Ulla says:** The **benefit of discretion,** i.e., the benefit accrued from the option of giving *teruma* and tithes to whichever priest or Levite one chooses, **does not have monetary** value. **Rabbi Abba raised an objection to Ulla** from the mishna: With regard to **one who betroths** a woman **with *terumot*, or with tithes, or with gifts, with the water of purification, or with the ashes** of the red **heifer, she is betrothed, and** this is so **even if** the man betrothing her is **an Israelite.** This indicates that although an Israelite cannot consume the priestly gifts, he may nevertheless betroth a woman with them, since he possesses the option to give them to the priest or Levite of his choice. That benefit has monetary value, and it is that value that he uses to betroth a woman, who can then give them to whichever priest or Levite she chooses.
 
 
 ###### Kiddushin 58a:15
@@ -34645,7 +34645,7 @@ If he said to her that the betrothal is: **On the condition that I have two hund
 **גְּמָ׳** אִיתְּמַר, רַב הוּנָא אָמַר: ״וְהוּא יִתֵּן״. רַב יְהוּדָה אָמַר: ״לִכְשֶׁיִּתֵּן״. רַב הוּנָא אָמַר: ״וְהוּא יִתֵּן״ תְּנָאָה הָוֵי, מְקַיֵּים תְּנָאָה וְאָזֵיל. רַב יְהוּדָה אָמַר: ״לִכְשֶׁיִּתֵּן״ לְכִי יָהֵיב הָווּ קִידּוּשֵׁי, הַשְׁתָּא מִיהָא לָא הָווּ קִידּוּשֵׁי.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagreed with regard to the text of this mishna: **Rav Huna says** that it reads: **And he shall give,** i.e., it is a valid betrothal from the outset, and the man is obligated to give her the promised amount. **Rav Yehuda says** that the correct version of the mishna is: **When he gives,** meaning that the betrothal takes effect only when he actually gives her the money. The Gemara elaborates: **Rav Huna says** that the phrase: **And he shall give,** indicates that this **is a condition** stipulated by the man, which means that the woman is immediately betrothed and he merely **proceeds to fulfill the condition. Rav Yehuda says** that the mishna reads: **When he gives,** which indicates that **when he will give** the money it **will be a betrothal,** but for **now at least** it **is not a betrothal.**
+**GEMARA: It was stated** that the *amora’im* disagreed with regard to the text of this mishna: **Rav Huna says** that it reads: **And he shall give,** i.e., it is a valid betrothal from the outset, and the man is obligated to give her the promised amount. **Rav Yehuda says** that the correct version of the mishna is: **When he gives,** meaning that the betrothal takes effect only when he actually gives her the money. The Gemara elaborates: **Rav Huna says** that the phrase: **And he shall give,** indicates that this **is a condition** stipulated by the man, which means that the woman is immediately betrothed and he merely **proceeds to fulfill the condition. Rav Yehuda says** that the mishna reads: **When he gives,** which indicates that **when he will give** the money it **will be a betrothal,** but for **now at least** it **is not a betrothal.**
 
 
 ###### Kiddushin 60a:15
@@ -35014,7 +35014,7 @@ Having discussed the *halakhot* of a field with regard to consecration and sales
 **מַתְנִי׳** רַבִּי מֵאִיר אוֹמֵר: כׇּל תְּנַאי שֶׁאֵינוֹ כִּתְנַאי בְּנֵי גָּד וּבְנֵי רְאוּבֵן – אֵינוֹ תְּנַאי. שֶׁנֶּאֱמַר: ״וַיֹּאמֶר אֲלֵהֶם אִם יַעַבְרוּ בְנֵי גָד וּבְנֵי רְאוּבֵן״. וּכְתִיב: ״וְאִם לֹא יַעַבְרוּ חֲלוּצִים״.
 
 
-**MISHNA:** **Rabbi Meir says: Any condition that is not** doubled, i.e., which does not specify both the result of fulfilling the condition and the result of the condition remaining unfulfilled, **like the condition** Moses stipulated with **the children of Gad and the children of Reuben** who sought to settle on the eastern side of the Jordan, **is not** a valid **condition** and is not taken into account at all. **As it is stated: “And** Moses **said to them, if the children of Gad and the children of Reuben pass over** the Jordan with you, every man armed for battle before the Lord, and the land shall be subdued before you, then you shall give them the land of Gilead for a possession” (Numbers 32:29). **And it is written** afterward: **“But if they will not pass over armed** with you, they shall receive a possession among you in the land of Canaan” (Numbers 32:30).
+**MISHNA: Rabbi Meir says: Any condition that is not** doubled, i.e., which does not specify both the result of fulfilling the condition and the result of the condition remaining unfulfilled, **like the condition** Moses stipulated with **the children of Gad and the children of Reuben** who sought to settle on the eastern side of the Jordan, **is not** a valid **condition** and is not taken into account at all. **As it is stated: “And** Moses **said to them, if the children of Gad and the children of Reuben pass over** the Jordan with you, every man armed for battle before the Lord, and the land shall be subdued before you, then you shall give them the land of Gilead for a possession” (Numbers 32:29). **And it is written** afterward: **“But if they will not pass over armed** with you, they shall receive a possession among you in the land of Canaan” (Numbers 32:30).
 
 
 ###### Kiddushin 61a:10
@@ -35036,7 +35036,7 @@ Having discussed the *halakhot* of a field with regard to consecration and sales
 **גְּמָ׳** שַׁפִּיר קָאָמַר לֵיהּ רַבִּי חֲנִינָא בֶּן גַּמְלִיאֵל לְרַבִּי מֵאִיר! אָמַר לָךְ רַבִּי מֵאִיר: אִי סָלְקָא דַעְתָּךְ לָאו לִתְנַאי כָּפוּל הוּא דַּאֲתָא, לִכְתּוֹב: ״וְאִם לֹא יַעַבְרוּ וְנֹאחֲזוּ בְתֹכְכֶם״, ״בְּאֶרֶץ כְּנָעַן״
 
 
-**GEMARA:** **Rabbi Ḥanina ben Gamliel is saying well,** i.e., presenting a reasonable objection, **to Rabbi Meir.** He apparently refuted Rabbi Meir’s opinion entirely. How would Rabbi Meir respond? The Gemara answers: **Rabbi Meir** could have **said to you: If it enters your mind** that the verse **does not come** to teach the requirement of **a compound condition** to stipulate both positive and negative outcomes, **let it** merely **write: But if they will not pass over they shall receive a possession among you,** which would indicate that they have a portion in the land. The verse actually proceeds to state: **“In the land of Canaan.”**
+**GEMARA: Rabbi Ḥanina ben Gamliel is saying well,** i.e., presenting a reasonable objection, **to Rabbi Meir.** He apparently refuted Rabbi Meir’s opinion entirely. How would Rabbi Meir respond? The Gemara answers: **Rabbi Meir** could have **said to you: If it enters your mind** that the verse **does not come** to teach the requirement of **a compound condition** to stipulate both positive and negative outcomes, **let it** merely **write: But if they will not pass over they shall receive a possession among you,** which would indicate that they have a portion in the land. The verse actually proceeds to state: **“In the land of Canaan.”**
 
 
 
@@ -35328,7 +35328,7 @@ With regard to **one who says to a woman: You are hereby betrothed to me after I
 **גְּמָ׳** תְּנַן הָתָם: אֵין תּוֹרְמִין מִן הַתָּלוּשׁ עַל הַמְחוּבָּר. וְאִם תָּרַם – אֵין תְּרוּמָתוֹ תְּרוּמָה.
 
 
-**GEMARA:** **We learned** in a mishna **there** (*Terumot* 1:5): **One may not separate *teruma* from** produce that has been **detached** from the ground **for,** i.e., to render permitted, produce that is **attached** to the ground. Produce still attached to the ground is not included in the obligation of *teruma*. **And if he separated *teruma*** in this manner, **his *teruma* is not *teruma*,** even after the produce has been detached from the ground.
+**GEMARA: We learned** in a mishna **there** (*Terumot* 1:5): **One may not separate *teruma* from** produce that has been **detached** from the ground **for,** i.e., to render permitted, produce that is **attached** to the ground. Produce still attached to the ground is not included in the obligation of *teruma*. **And if he separated *teruma*** in this manner, **his *teruma* is not *teruma*,** even after the produce has been detached from the ground.
 
 
 ###### Kiddushin 62a:12
@@ -35576,7 +35576,7 @@ The Gemara asks: **And let us also count Rabbi Akiva, as it is taught** in a mis
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: וְהוּא שֶׁנָּתַן לָהּ שָׁוֶה פְּרוּטָה. וּבְשָׂכָר לָא? וְהָתַנְיָא: בִּשְׂכַר שֶׁהִרְכַּבְתִּיךְ עַל הַחֲמוֹר שֶׁהוֹשַׁבְתִּיךְ בְּקָרוֹן אוֹ בִּסְפִינָה – אֵינָהּ מְקוּדֶּשֶׁת.
 
 
-**GEMARA:** **Reish Lakish says: And this** *halakha* applies only **if he gave her** an item **worth one *peruta*** at the time of the betrothal. She is not betrothed via his recommendation to the authorities or via the work itself, as these are merely conditions appended to the betrothal. The Gemara asks: **And** is she **not** betrothed **by the** monetary **value** of his recommendation or action? **But isn’t it taught** in a *baraita* that if one says to a woman: You are hereby betrothed to me **by** the monetary **value** you received **when I had you ride on a donkey,** or: By the monetary value you received **when I had you sit on a wagon [*karon*], or:** By the monetary value you received when I had you ride **in a boat, she is not betrothed,** as she has already done the action and therefore owes him this debt, and one cannot betroth a woman with a loan.
+**GEMARA: Reish Lakish says: And this** *halakha* applies only **if he gave her** an item **worth one *peruta*** at the time of the betrothal. She is not betrothed via his recommendation to the authorities or via the work itself, as these are merely conditions appended to the betrothal. The Gemara asks: **And** is she **not** betrothed **by the** monetary **value** of his recommendation or action? **But isn’t it taught** in a *baraita* that if one says to a woman: You are hereby betrothed to me **by** the monetary **value** you received **when I had you ride on a donkey,** or: By the monetary value you received **when I had you sit on a wagon [*karon*], or:** By the monetary value you received when I had you ride **in a boat, she is not betrothed,** as she has already done the action and therefore owes him this debt, and one cannot betroth a woman with a loan.
 
 
 ###### Kiddushin 63a:9
@@ -35653,7 +35653,7 @@ The Gemara replies: **Rava said** that **the mishna was difficult for** Reish La
 **גְּמָ׳** מַאי ״עַל מְנָת שֶׁיִּרְצֶה אַבָּא״? אִילֵּימָא עַד דְּאָמַר אַבָּא ״אִין״, אֵימָא מְצִיעֲתָא: מֵת הָאָב – הֲרֵי זוֹ מְקוּדֶּשֶׁת, וְהָא לָא אֲמַר ״אִין״! אֶלָּא:
 
 
-**GEMARA:** **What** is the meaning of: **On the condition that** my **father will want** this betrothal? **If we say** it means they are not married **until** his **father says yes,** indicating his agreement, then **say the middle clause** of the mishna: If **the father dies, she is betrothed. But** how can she be betrothed? After all, **he did not say yes,** and the condition was not fulfilled. **Rather,**
+**GEMARA: What** is the meaning of: **On the condition that** my **father will want** this betrothal? **If we say** it means they are not married **until** his **father says yes,** indicating his agreement, then **say the middle clause** of the mishna: If **the father dies, she is betrothed. But** how can she be betrothed? After all, **he did not say yes,** and the condition was not fulfilled. **Rather,**
 
 
 
@@ -35711,7 +35711,7 @@ The Gemara asks: Wouldn’t this mean that **the first clause** of the mishna de
 **גְּמָ׳** אָמַר רַב: – נֶאֱמָן לִיתֵּן גֵּט, וְאֵין נֶאֱמָן לִכְנוֹס. נֶאֱמָן לִיתֵּן גֵּט, אֵין אָדָם חוֹטֵא וְלֹא לוֹ. וְאֵין נֶאֱמָן לִכְנוֹס? אֵימָא יִצְרוֹ תּוֹקְפוֹ.
 
 
-**GEMARA:** **Rav says:** When the mishna states that the claim of one who says that he betrothed this girl is deemed credible, it means that he is **deemed credible** to the extent that he **may give** her **a bill of divorce, but** he is **not deemed credible to marry** her. He is **deemed credible to give** her **a bill of divorce,** as there is a presumption that **a person sins only for his own** benefit. No one is suspected of sinning when he does not stand to gain from it. Since he is not allowed to marry her himself, we do not say that he lied without purpose. **But he is not deemed credible to marry** her, as we **say** that **his inclination** might have **overcome him,** leading him to falsely claim that he is the one who betrothed her.
+**GEMARA: Rav says:** When the mishna states that the claim of one who says that he betrothed this girl is deemed credible, it means that he is **deemed credible** to the extent that he **may give** her **a bill of divorce, but** he is **not deemed credible to marry** her. He is **deemed credible to give** her **a bill of divorce,** as there is a presumption that **a person sins only for his own** benefit. No one is suspected of sinning when he does not stand to gain from it. Since he is not allowed to marry her himself, we do not say that he lied without purpose. **But he is not deemed credible to marry** her, as we **say** that **his inclination** might have **overcome him,** leading him to falsely claim that he is the one who betrothed her.
 
 
 ###### Kiddushin 63b:6
@@ -35978,7 +35978,7 @@ Rav Ashi explains the ruling of the mishna: **The Merciful One deems the father 
 **גְּמָ׳** אַלְמָא נֶאֱמָן לְהַתִּיר וְאֵין נֶאֱמָן לֶאֱסוֹר. נֵימָא מַתְנִיתִין דְּלָא כְּרַבִּי נָתָן,
 
 
-**GEMARA:** **Apparently,** one can infer from the mishna that a husband **is deemed credible to render** his wife **permitted but he is not deemed credible to render** her **forbidden.** The Gemara suggests: Shall **we say** that **the mishna is not in accordance with** the opinion of **Rabbi Natan?**
+**GEMARA: Apparently,** one can infer from the mishna that a husband **is deemed credible to render** his wife **permitted but he is not deemed credible to render** her **forbidden.** The Gemara suggests: Shall **we say** that **the mishna is not in accordance with** the opinion of **Rabbi Natan?**
 
 
 ###### Kiddushin 64a:15
@@ -37209,7 +37209,7 @@ The Gemara discusses the second clause of Rabbi Yoḥanan’s statement: If **th
 וְאֵימָא: אִידֵּי וְאִידֵּי לְבֵן, הָא – לְכַתְּחִילָּה, וְהָא – דִּיעֲבַד.
 
 
-The Gemara challenges this explanation: **But** one can **say** that both **this** verse **and that** verse are referring **to a son** and yet both are necessary, as **this** verse: “Shall not take,” is referring to the *halakha **ab initio*****.** It does not mean that betrothal is ineffective, but merely that one may not marry his father’s wife. **And that** verse: “And becomes another man’s wife,” teaches that even **after the fact,** if the son attempted to betroth his father’s wife, his act is of no consequence.
+The Gemara challenges this explanation: **But** one can **say** that both **this** verse **and that** verse are referring **to a son** and yet both are necessary, as **this** verse: “Shall not take,” is referring to the *halakha **ab initio***. It does not mean that betrothal is ineffective, but merely that one may not marry his father’s wife. **And that** verse: “And becomes another man’s wife,” teaches that even **after the fact,** if the son attempted to betroth his father’s wife, his act is of no consequence.
 
 
 ###### Kiddushin 67b:11
@@ -37581,7 +37581,7 @@ The Gemara expresses surprise at this ruling: **What is the** biblical **derivat
 **מַתְנִי׳** רַבִּי טַרְפוֹן אוֹמֵר: יְכוֹלִין מַמְזֵרִין לִיטָּהֵר. כֵּיצַד? מַמְזֵר שֶׁנָּשָׂא שִׁפְחָה, הַוָּלָד – עֶבֶד, שִׁיחְרְרוֹ – נִמְצָא הַבֵּן בֶּן חוֹרִין. רַבִּי אֱלִיעֶזֶר אוֹמֵר: הֲרֵי זֶה עֶבֶד מַמְזֵר.
 
 
-**MISHNA:** **Rabbi Tarfon says: *Mamzerim* can be purified,** so that their offspring will not be *mamzerim*. **How so?** With regard to **a *mamzer* who married** a Canaanite **maidservant,** their **offspring is a slave.** If his master subsequently **emancipates him,** that **son is found** to be **a freeman,** rather than a *mamzer*. **Rabbi Eliezer says:** This method is not effective, as **this** son **is a *mamzer* slave.**
+**MISHNA: Rabbi Tarfon says: *Mamzerim* can be purified,** so that their offspring will not be *mamzerim*. **How so?** With regard to **a *mamzer* who married** a Canaanite **maidservant,** their **offspring is a slave.** If his master subsequently **emancipates him,** that **son is found** to be **a freeman,** rather than a *mamzer*. **Rabbi Eliezer says:** This method is not effective, as **this** son **is a *mamzer* slave.**
 
 
 ###### Kiddushin 69a:4
@@ -37592,7 +37592,7 @@ The Gemara expresses surprise at this ruling: **What is the** biblical **derivat
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי טַרְפוֹן לְכַתְּחִילָּה קָאָמַר, אוֹ דִיעֲבַד קָאָמַר? תָּא שְׁמַע: אָמְרוּ לוֹ לְרַבִּי טַרְפוֹן: טִיהַרְתָּ אֶת הַזְּכָרִים, וְלֹא טִיהַרְתָּ אֶת הַנְּקֵיבוֹת.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Did **Rabbi Tarfon state** his *halakha **ab initio*****,** i.e., a *mamzer* is permitted to marry a maidservant, **or** did **he state** it only **after the fact,** but he does not permit a *mamzer* to marry a maidservant *ab initio*? The Gemara answers: **Come** and **hear** proof from a *baraita*: The other Sages **said to Rabbi Tarfon: You have** thereby **purified the male** offspring of a *mamzer*, **but you have not purified the female** children of *mamzerim*, as your solution does not apply to them.
+**GEMARA: A dilemma was raised before** the Sages: Did **Rabbi Tarfon state** his *halakha **ab initio***, i.e., a *mamzer* is permitted to marry a maidservant, **or** did **he state** it only **after the fact,** but he does not permit a *mamzer* to marry a maidservant *ab initio*? The Gemara answers: **Come** and **hear** proof from a *baraita*: The other Sages **said to Rabbi Tarfon: You have** thereby **purified the male** offspring of a *mamzer*, **but you have not purified the female** children of *mamzerim*, as your solution does not apply to them.
 
 
 ###### Kiddushin 69a:5
@@ -39390,7 +39390,7 @@ The Gemara answers: The statement **of Abba Shaul** is **preferable** and is mor
 **מַתְנִי׳** כׇּל הָאֲסוּרִין לָבֹא בַּקָּהָל – מוּתָּרִים לָבֹא זֶה בָּזֶה. רַבִּי יְהוּדָה אוֹסֵר.
 
 
-**MISHNA:** **All those** for **whom it is prohibited to enter into the congregation,** i.e., to marry a Jew of unflawed lineage, **are permitted to marry** into **each other’s** families. **Rabbi Yehuda prohibits** them from marrying anyone other than those who share their specific flaw.
+**MISHNA: All those** for **whom it is prohibited to enter into the congregation,** i.e., to marry a Jew of unflawed lineage, **are permitted to marry** into **each other’s** families. **Rabbi Yehuda prohibits** them from marrying anyone other than those who share their specific flaw.
 
 
 ###### Kiddushin 74a:11
@@ -39412,7 +39412,7 @@ The Gemara answers: The statement **of Abba Shaul** is **preferable** and is mor
 **גְּמָ׳** מַאי כׇּל הָאֲסוּרִין לָבֹא בַּקָּהָל? אִילֵימָא מַמְזֵירֵי וּנְתִינֵי שְׁתוּקֵי וַאֲסוּפֵי – הָא תְּנָא לֵיהּ רֵישָׁא, מַמְזֵירֵי וּנְתִינֵי שְׁתוּקֵי וַאֲסוּפֵי מוּתָּרִים לָבֹא זֶה בָּזֶה!
 
 
-**GEMARA:** **What** is the meaning of: **All those** for **whom it is prohibited to enter into the congregation? If we say *mamzerim* and Gibeonites, *shetukim*, and foundlings, wasn’t it** already **taught in the first clause** of the first mishna of the chapter that with regard to ***mamzerim* and Gibeonites, *shetukim*, and foundlings,** it is **permitted** for men and women in these categories **to marry** into **each other’s** families?
+**GEMARA: What** is the meaning of: **All those** for **whom it is prohibited to enter into the congregation? If we say *mamzerim* and Gibeonites, *shetukim*, and foundlings, wasn’t it** already **taught in the first clause** of the first mishna of the chapter that with regard to ***mamzerim* and Gibeonites, *shetukim*, and foundlings,** it is **permitted** for men and women in these categories **to marry** into **each other’s** families?
 
 
 ###### Kiddushin 74a:13
@@ -40051,7 +40051,7 @@ With regard to these investigations, **one need not investigate from the altar a
 **גְּמָ׳** מַאי שְׁנָא בִּנְשֵׁי בָּדְקִינַן וּמַאי שְׁנָא בְּגַבְרֵי דְּלָא בָּדְקִינַן? נְשֵׁי דְּכִי מִינְּצוּ בַּהֲדֵי הֲדָדֵי – בַּעֲרָיוֹת הוּא דְּמִינְּצוּ, וְאִם אִיתָא דְּאִיכָּא מִילְּתָא – לָא אִית לַיהּ קָלָא, גַּבְרֵי דְּכִי מִינְּצוּ בַּהֲדֵי הֲדָדֵי – בְּיוּחֲסִין הוּא דְּמִינְּצֵי, אִם אִיתָא דְּאִיכָּא מִילְּתָא – אִית לַיהּ קָלָא.
 
 
-**GEMARA:** **What is different about women** that **we investigate** their lineage, **and what is different about men** that **we do not investigate** their lineage? Why shouldn’t we also examine the lineage of a bride’s male ancestors for any possible flaw, as we do her female ancestors? The Gemara answers: **When women quarrel with each other, it is through** accusations of engaging in **forbidden sexual intercourse,** i.e., licentiousness, **that they quarrel. And if it is so that there is a matter** of a flaw with regard to the lineage of the woman in question, **it** would **not** generate **publicity.** By contrast, **when men quarrel with each other, it is through** accusations of flawed **lineage that they quarrel.** Therefore, **if it is so that there is a matter** of a flaw with regard to her father’s lineage, **it** would generate **publicity,** even if no investigation is conducted.
+**GEMARA: What is different about women** that **we investigate** their lineage, **and what is different about men** that **we do not investigate** their lineage? Why shouldn’t we also examine the lineage of a bride’s male ancestors for any possible flaw, as we do her female ancestors? The Gemara answers: **When women quarrel with each other, it is through** accusations of engaging in **forbidden sexual intercourse,** i.e., licentiousness, **that they quarrel. And if it is so that there is a matter** of a flaw with regard to the lineage of the woman in question, **it** would **not** generate **publicity.** By contrast, **when men quarrel with each other, it is through** accusations of flawed **lineage that they quarrel.** Therefore, **if it is so that there is a matter** of a flaw with regard to her father’s lineage, **it** would generate **publicity,** even if no investigation is conducted.
 
 
 ###### Kiddushin 76a:11
@@ -40277,7 +40277,7 @@ The Gemara again questions the statement that all of the soldiers in David’s a
 **מַתְנִי׳** בַּת חָלָל זָכָר – פְּסוּלָה מִן הַכְּהוּנָּה לְעוֹלָם. יִשְׂרָאֵל שֶׁנָּשָׂא חֲלָלָה – בִּתּוֹ כְּשֵׁירָה לַכְּהוּנָּה. חָלָל שֶׁנָּשָׂא בַּת יִשְׂרָאֵל – בִּתּוֹ פְּסוּלָה לַכְּהוּנָּה. רַבִּי יְהוּדָה אוֹמֵר: בַּת גֵּר זָכָר כְּבַת חָלָל זָכָר.
 
 
-**MISHNA:** **The daughter of a male *ḥalal* is unfit to** marry into **the priesthood forever.** In other words, all daughters of male descendants of a *ḥalal* are prohibited from marrying priests, as they have the status of *ḥalalot*. If there was **an Israelite who married a *ḥalala*, his daughter is fit to** marry into **the priesthood,** whereas if there was **a *ḥalal* who married a Jewish woman, his daughter is unfit to** marry into **the priesthood. Rabbi Yehuda says: The daughter of a male convert is like the daughter of a male *ḥalal*,** and she is also prohibited from marrying into the priesthood.
+**MISHNA: The daughter of a male *ḥalal* is unfit to** marry into **the priesthood forever.** In other words, all daughters of male descendants of a *ḥalal* are prohibited from marrying priests, as they have the status of *ḥalalot*. If there was **an Israelite who married a *ḥalala*, his daughter is fit to** marry into **the priesthood,** whereas if there was **a *ḥalal* who married a Jewish woman, his daughter is unfit to** marry into **the priesthood. Rabbi Yehuda says: The daughter of a male convert is like the daughter of a male *ḥalal*,** and she is also prohibited from marrying into the priesthood.
 
 
 ###### Kiddushin 77a:2
@@ -40299,7 +40299,7 @@ The Gemara again questions the statement that all of the soldiers in David’s a
 **גְּמָ׳** מַאי לְעוֹלָם? מַהוּ דְּתֵימָא: מִידֵּי דַּהֲוָה אַמִּצְרִי וַאֲדוֹמִי, מָה לְהַלָּן לְאַחַר שְׁלֹשָׁה דּוֹרוֹת, אַף כָּאן נָמֵי לְאַחַר שְׁלֹשָׁה דּוֹרוֹת, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **What** is the meaning of the statement that the daughter of a *ḥalal* is unfit **forever?** The Gemara explains: It is necessary **lest you say** that the *halakha* should be **just as it is in** the case of **an Egyptian** convert **and an Edomite** convert, and that **just as there,** with regard to an Egyptian and an Edomite, their descendants are permitted to enter into the congregation **after three generations, so too here,** the daughter of a descendant of a *ḥalal* should **also** be allowed to marry into the priesthood **after three generations.** The mishna therefore **teaches us** that this prohibition is permanent.
+**GEMARA: What** is the meaning of the statement that the daughter of a *ḥalal* is unfit **forever?** The Gemara explains: It is necessary **lest you say** that the *halakha* should be **just as it is in** the case of **an Egyptian** convert **and an Edomite** convert, and that **just as there,** with regard to an Egyptian and an Edomite, their descendants are permitted to enter into the congregation **after three generations, so too here,** the daughter of a descendant of a *ḥalal* should **also** be allowed to marry into the priesthood **after three generations.** The mishna therefore **teaches us** that this prohibition is permanent.
 
 
 ###### Kiddushin 77a:4
@@ -41001,7 +41001,7 @@ Since the Gemara quoted the verse in Ezekiel, it proceeds to discuss it further.
 **מַתְנִי׳** הָאוֹמֵר ״בְּנִי זֶה מַמְזֵר״ – אֵינוֹ נֶאֱמָן. וַאֲפִילּוּ שְׁנֵיהֶם מוֹדִים עַל הָעוּבָּר שֶׁבְּמֵעֶיהָ מַמְזֵר הוּא – אֵינָם נֶאֱמָנִים. רַבִּי יְהוּדָה אוֹמֵר: נֶאֱמָנִים.
 
 
-**MISHNA:** **One who says: This son of mine** is **a *mamzer*,** e.g., if he claims that the son was born to one forbidden to him by a prohibition that carries the punishment of *karet*, **he is not deemed credible** to render him a *mamzer*. **And even** if **both of them,** the father and the mother, **admit that a fetus in her womb is a *mamzer*, they are not deemed credible. Rabbi Yehuda says: They are deemed credible.**
+**MISHNA: One who says: This son of mine** is **a *mamzer*,** e.g., if he claims that the son was born to one forbidden to him by a prohibition that carries the punishment of *karet*, **he is not deemed credible** to render him a *mamzer*. **And even** if **both of them,** the father and the mother, **admit that a fetus in her womb is a *mamzer*, they are not deemed credible. Rabbi Yehuda says: They are deemed credible.**
 
 
 ###### Kiddushin 78b:8
@@ -41012,7 +41012,7 @@ Since the Gemara quoted the verse in Ezekiel, it proceeds to discuss it further.
 **גְּמָ׳** מַאי ״וַאֲפִילּוּ שְׁנֵיהֶם״? לָא מִיבַּעְיָא קָאָמַר: לָא מִיבַּעְיָא אִיהוּ, דְּלָא קִים לֵיהּ, אֶלָּא אֲפִילּוּ אִיהִי דְּקִים לַהּ – לָא מְהֵימְנָא. וְלָא מִיבַּעְיָא הֵיכָא דְּאִית לֵיהּ חֲזָקָה דְכַשְׁרוּת, דְּלָא מְהֵימְנִי, אֶלָּא אֲפִילּוּ עוּבָּר נָמֵי, דְּלֵית לֵיהּ חֲזָקָה דְכַשְׁרוּת לָא מְהֵימְנִי.
 
 
-**GEMARA:** **What is** the added novelty indicated by the phrase: **And even** if **both of them?** What is taught there that is not stated in the clause that taught that a father is not deemed credible to state that his son is a *mamzer*? The Gemara answers: The *tanna* **is speaking** utilizing the style of: **It is not necessary. It is not necessary** to state this *halakha* with regard to **his** claim, **when it is not clear to him,** i.e., a father can never be sure that a child is his. **Rather,** the *halakha* is the same **even** with regard to **her, when it is clear** to her who the father is, and yet **she is** nevertheless **not deemed credible. And** additionally, **it is not necessary** to state **when** the child **has a presumption of unflawed** lineage, as he was assumed to be of unflawed lineage before his parents came to testify, **that they are not deemed credible. Rather, even** in the case of **a fetus, who does not have a presumption of unflawed** lineage, as he has no status with regard to lineage until he is born, the parents **are** likewise **not deemed credible.**
+**GEMARA: What is** the added novelty indicated by the phrase: **And even** if **both of them?** What is taught there that is not stated in the clause that taught that a father is not deemed credible to state that his son is a *mamzer*? The Gemara answers: The *tanna* **is speaking** utilizing the style of: **It is not necessary. It is not necessary** to state this *halakha* with regard to **his** claim, **when it is not clear to him,** i.e., a father can never be sure that a child is his. **Rather,** the *halakha* is the same **even** with regard to **her, when it is clear** to her who the father is, and yet **she is** nevertheless **not deemed credible. And** additionally, **it is not necessary** to state **when** the child **has a presumption of unflawed** lineage, as he was assumed to be of unflawed lineage before his parents came to testify, **that they are not deemed credible. Rather, even** in the case of **a fetus, who does not have a presumption of unflawed** lineage, as he has no status with regard to lineage until he is born, the parents **are** likewise **not deemed credible.**
 
 
 ###### Kiddushin 78b:9
@@ -41114,7 +41114,7 @@ The Gemara asks: **And according to Rabbi Meir, who says** that **a person can t
 **גְּמָ׳** וּצְרִיכָא, דְּאִי אַשְׁמְעִינַן גַּבֵּי דִידֵיהּ, מִשּׁוּם דְּגַבְרָא קִים לֵיהּ בְּיוּחֲסִין, אֲבָל אִיתְּתָא דְּלָא קִים לַהּ בְּיוּחֲסִין, אֵימָא לָא נִיהְווֹ קִידּוּשֶׁיהָ קִידּוּשִׁין.
 
 
-**GEMARA:** **And** it is **necessary** to state this *halakha* with regard to one who betroths his daughter as well as with regard to a woman who betroths herself. **As had** the mishna **taught us** this *halakha* only **with regard to** the father **himself,** one might say **that** it is **because a man is expert with regard to lineage,** and his decision to betroth his daughter on his own after having appointed an agent must have been due to the superior lineage of the man that he found willing to marry her. **But** with regard to **a woman, who is not expert with regard to lineage,** one might **say her betrothal should not be** considered a valid **betrothal,** as she still intends for her agent to be able to accept betrothal for her from a man with superior lineage.
+**GEMARA: And** it is **necessary** to state this *halakha* with regard to one who betroths his daughter as well as with regard to a woman who betroths herself. **As had** the mishna **taught us** this *halakha* only **with regard to** the father **himself,** one might say **that** it is **because a man is expert with regard to lineage,** and his decision to betroth his daughter on his own after having appointed an agent must have been due to the superior lineage of the man that he found willing to marry her. **But** with regard to **a woman, who is not expert with regard to lineage,** one might **say her betrothal should not be** considered a valid **betrothal,** as she still intends for her agent to be able to accept betrothal for her from a man with superior lineage.
 
 
 ###### Kiddushin 79a:4
@@ -41425,7 +41425,7 @@ If he left when he was unmarried and said upon his return: **I married a woman o
 **גְּמָ׳** אָמַר רַבָּה בַּר רַב הוּנָא: וְכוּלָּן בִּכְרוּכִים אַחֲרֶיהָ.
 
 
-**GEMARA:** **Rabba bar Rav Huna says: And all of** the statements that he is not required to bring proof with regard to the lineage of the children are said **in** a case where **they cling to her** and treat the woman like their mother.
+**GEMARA: Rabba bar Rav Huna says: And all of** the statements that he is not required to bring proof with regard to the lineage of the children are said **in** a case where **they cling to her** and treat the woman like their mother.
 
 
 ###### Kiddushin 79b:13
@@ -41618,7 +41618,7 @@ The case of **a child** is **that which we said** concerning a child holding som
 **מַתְנִי׳** לֹא יִתְיַיחֵד אָדָם עִם שְׁתֵּי נָשִׁים, אֲבָל אִשָּׁה אַחַת מִתְיַיחֶדֶת עִם שְׁנֵי אֲנָשִׁים. רַבִּי שִׁמְעוֹן אוֹמֵר: אַף אִישׁ אֶחָד מִתְיַיחֵד עִם שְׁתֵּי נָשִׁים בִּזְמַן שֶׁאִשְׁתּוֹ עִמּוֹ, וְיָשֵׁן עִמָּהֶם בְּפוּנְדְּקִי, מִפְּנֵי שֶׁאִשְׁתּוֹ מְשַׁמַּרְתּוֹ. מִתְיַיחֵד אָדָם עִם אִמּוֹ וְעִם בִּתּוֹ וְיָשֵׁן עִמָּהֶם בְּקֵירוּב בָּשָׂר. וְאִם הִגְדִּילוּ – זוֹ יְשֵׁנָה בִּכְסוּתָהּ וְזֶה יָשֵׁן בִּכְסוּתוֹ.
 
 
-**MISHNA:** **A man may not be secluded with two women** lest he sin with them, **but one woman may be secluded with two men. Rabbi Shimon says: Even one man may be secluded with two women when his wife is with him, and** in that situation he may even **sleep in** the same **inn** with two women, **because his wife guards him** from sinning with them. They further said that **a man may be secluded with his mother, and with his daughter, and sleep alongside them with bodily contact** without clothes, since there is no concern that they will engage in sexual intercourse. **And when they,** the son or daughter, **have grown up, this one sleeps in her garment and that one sleeps in his garment,** but they may share a bed.
+**MISHNA: A man may not be secluded with two women** lest he sin with them, **but one woman may be secluded with two men. Rabbi Shimon says: Even one man may be secluded with two women when his wife is with him, and** in that situation he may even **sleep in** the same **inn** with two women, **because his wife guards him** from sinning with them. They further said that **a man may be secluded with his mother, and with his daughter, and sleep alongside them with bodily contact** without clothes, since there is no concern that they will engage in sexual intercourse. **And when they,** the son or daughter, **have grown up, this one sleeps in her garment and that one sleeps in his garment,** but they may share a bed.
 
 
 ###### Kiddushin 80b:5
@@ -41629,7 +41629,7 @@ The case of **a child** is **that which we said** concerning a child holding som
 **גְּמָ׳** מַאי טַעְמָא? תְּנָא דְּבֵי אֵלִיָּהוּ: הוֹאִיל וְנָשִׁים דַּעְתָּן קַלּוֹת עֲלֵיהֶן.
 
 
-**GEMARA:** **What is the reason** that a man may not be secluded with two women, but a woman may be secluded with two men? **The school of Eliyahu taught: Since women are of light mind** they are more easily seduced.
+**GEMARA: What is the reason** that a man may not be secluded with two women, but a woman may be secluded with two men? **The school of Eliyahu taught: Since women are of light mind** they are more easily seduced.
 
 
 ###### Kiddushin 80b:6
@@ -42089,7 +42089,7 @@ The Gemara relates: **Rav Aḥa bar Abba arrived at the house of Rav Ḥisda, hi
 **מַתְנִי׳** לֹא יְלַמֵּד אָדָם רַוּוֹק סוֹפְרִים. וְלֹא תְּלַמֵּד אִשָּׁה סוֹפְרִים. רַבִּי אֶלְעָזָר אוֹמֵר: אַף מִי שֶׁאֵין לוֹ אִשָּׁה לֹא יְלַמֵּד סוֹפְרִים. רַבִּי יְהוּדָה אוֹמֵר: לֹא יִרְעֶה רַוּוֹק בְּהֵמָה, וְלֹא יִישְׁנוּ שְׁנֵי רַוּוֹקִין בְּטַלִּית אַחַת, וַחֲכָמִים מַתִּירִים.
 
 
-**MISHNA:** **A bachelor may not act as a teacher of children, nor may a woman act as a teacher of children. Rabbi Elazar says: Even one who does not have a wife may not act as a teacher of children. Rabbi Yehuda says: A bachelor may not herd cattle, nor may two bachelors sleep with one covering,** lest they transgress the prohibition against homosexual intercourse, **but the Rabbis permit** it.
+**MISHNA: A bachelor may not act as a teacher of children, nor may a woman act as a teacher of children. Rabbi Elazar says: Even one who does not have a wife may not act as a teacher of children. Rabbi Yehuda says: A bachelor may not herd cattle, nor may two bachelors sleep with one covering,** lest they transgress the prohibition against homosexual intercourse, **but the Rabbis permit** it.
 
 
 ###### Kiddushin 82a:3
@@ -42100,7 +42100,7 @@ The Gemara relates: **Rav Aḥa bar Abba arrived at the house of Rav Ḥisda, hi
 **גְּמָ׳** מַאי טַעְמָא? אִילֵּימָא מִשּׁוּם יָנוֹקֵי, וְהָתַנְיָא: אָמְרוּ לוֹ לְרַבִּי יְהוּדָה: לֹא נֶחְשְׁדוּ יִשְׂרָאֵל עַל מִשְׁכַּב זְכוּר וְלֹא עַל הַבְּהֵמָה! אֶלָּא: רַוּוֹק – מִשּׁוּם אִמָּהָתָא דְיָנוֹקֵי. אִשָּׁה – מִשּׁוּם אֲבָהָתָא דְיָנוֹקֵי.
 
 
-**GEMARA:** **What is the reason** that a bachelor may not teach children? **If we say** it is **due to the children** themselves, that it is suspected that he may engage in homosexual intercourse with them, **but isn’t it taught** in a *baraita* (*Tosefta* 5:10): **They said to Rabbi Yehuda: Jews are not suspected of** engaging in **homosexual intercourse nor of** engaging in intercourse with **an animal. Rather,** the reason is as follows: **A bachelor** may not be a teacher of children **due to the mothers of the children,** who come to the school from time to time, with whom he might sin. Similarly, **a woman** may not serve as a teacher to children **because** she may come to be secluded with **the fathers of the children.**
+**GEMARA: What is the reason** that a bachelor may not teach children? **If we say** it is **due to the children** themselves, that it is suspected that he may engage in homosexual intercourse with them, **but isn’t it taught** in a *baraita* (*Tosefta* 5:10): **They said to Rabbi Yehuda: Jews are not suspected of** engaging in **homosexual intercourse nor of** engaging in intercourse with **an animal. Rather,** the reason is as follows: **A bachelor** may not be a teacher of children **due to the mothers of the children,** who come to the school from time to time, with whom he might sin. Similarly, **a woman** may not serve as a teacher to children **because** she may come to be secluded with **the fathers of the children.**
 
 
 ###### Kiddushin 82a:4
@@ -42133,7 +42133,7 @@ The mishna teaches that **Rabbi Yehuda says:** A bachelor **may not herd** cattl
 **מַתְנִי׳** כֹּל שֶׁעֲסָקָיו עִם הַנָּשִׁים לֹא יִתְיַחֵד עִם הַנָּשִׁים, וְלֹא יְלַמֵּד אָדָם אֶת בְּנוֹ אוּמָּנוּת הַנָּשִׁים. רַבִּי מֵאִיר אוֹמֵר: לְעוֹלָם יְלַמֵּד אָדָם אֶת בְּנוֹ אוּמָּנוּת נְקִיָּה וְקַלָּה, וְיִתְפַּלֵּל לְמִי שֶׁהָעוֹשֶׁר וְהַנְּכָסִים שֶׁלּוֹ. שֶׁאֵין אוּמָּנוּת שֶׁאֵין בָּהּ עֲנִיּוּת וַעֲשִׁירוּת, שֶׁלֹּא עֲנִיּוּת מִן הָאוּמָּנוּת, וְלֹא עֲשִׁירוּת מִן הָאוּמָּנוּת, אֶלָּא הַכֹּל לְפִי זְכוּתוֹ.
 
 
-**MISHNA:** **Anyone who has professional dealings** primarily **with women may not be secluded with women.** There is more of a concern that such a man might sin due to his familiarity with the women. **And a person may not teach his son a trade** that necessitates frequent interaction with **women,** for the same reason. With regard to teaching one’s son a trade, **Rabbi Meir says: A person should always teach his son a clean and easy trade and pray** for success **to the One to Whom wealth and property belong, as** ultimately **there is no trade that does not include** both **poverty and wealth,** since a person can become rich from any profession. **Poverty does not** come **from a** particular **trade, nor does wealth** come **from a** particular **trade,** but **rather, all is in accordance with** a person’s **merit.** Therefore, one should choose a clean and easy trade, and pray to God for success.
+**MISHNA: Anyone who has professional dealings** primarily **with women may not be secluded with women.** There is more of a concern that such a man might sin due to his familiarity with the women. **And a person may not teach his son a trade** that necessitates frequent interaction with **women,** for the same reason. With regard to teaching one’s son a trade, **Rabbi Meir says: A person should always teach his son a clean and easy trade and pray** for success **to the One to Whom wealth and property belong, as** ultimately **there is no trade that does not include** both **poverty and wealth,** since a person can become rich from any profession. **Poverty does not** come **from a** particular **trade, nor does wealth** come **from a** particular **trade,** but **rather, all is in accordance with** a person’s **merit.** Therefore, one should choose a clean and easy trade, and pray to God for success.
 
 
 ###### Kiddushin 82a:7
@@ -42188,7 +42188,7 @@ The mishna explains: **With regard to his youth, what does it say** about a Tora
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל שֶׁעֲסָקָיו עִם הַנָּשִׁים – סוֹרוֹ רַע, כְּגוֹן הַצּוֹרְפִים, וְהַסָּרֵיקִים, וְהַנָּקוֹרוֹת, וְהָרוֹכְלִין, וְהַגַּרְדִּיִּים, וְהַסַּפָּרִים וְהַכּוֹבְסִים, וְהַגָּרָע, וְהַבַּלָּן, וְהַבּוּרְסְקִי – אֵין מַעֲמִידִים מֵהֶם לֹא מֶלֶךְ וְלֹא כֹּהֵן גָּדוֹל. מַאי טַעְמָא? לָא מִשּׁוּם דִּפְסִילִי, אֶלָּא מִשּׁוּם דְּזִיל אוּמָּנוּתַיְהוּ.
 
 
-**GEMARA:** **The Sages taught:** With regard to **anyone who has professional dealings** primarily **with women, his practice** and company are **bad,** and it is best to keep away from him. This category includes, **for example, the smiths, and the carders, and the fixers of hand mills** of women, **and the peddlers** of jewelry and perfume to women, **and the weavers [*gardiyyim*], and the barbers, and the launderers, and the bloodletter, and the bathhouse attendant [*ballan*], and the tanner [*burseki*]. One may not appoint from** among those who have these professions **neither a king nor a High Priest. What is the reason** for this? It is **not because they are disqualified,** since there is nothing wrong with these jobs, **but because their trades are demeaning,** and they would not be respected when appointed to a position of authority.
+**GEMARA: The Sages taught:** With regard to **anyone who has professional dealings** primarily **with women, his practice** and company are **bad,** and it is best to keep away from him. This category includes, **for example, the smiths, and the carders, and the fixers of hand mills** of women, **and the peddlers** of jewelry and perfume to women, **and the weavers [*gardiyyim*], and the barbers, and the launderers, and the bloodletter, and the bathhouse attendant [*ballan*], and the tanner [*burseki*]. One may not appoint from** among those who have these professions **neither a king nor a High Priest. What is the reason** for this? It is **not because they are disqualified,** since there is nothing wrong with these jobs, **but because their trades are demeaning,** and they would not be respected when appointed to a position of authority.
 
 
 ###### Kiddushin 82a:12

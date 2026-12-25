@@ -36870,7 +36870,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 6610, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/70:2:1](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/70:2:1)
 
 
-**** הכי גרסינן יצחק אינו אומר כאן:
+הכי גרסינן יצחק אינו אומר כאן:
 
 
 ###### Matnot Kehunah on Bereshit Rabbah 70:2:2
@@ -40926,7 +40926,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 6610, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/78:1:1](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/78:1:1)
 
 
-**** על שאתה גרסינן וכן הוא במדרש איכה:
+על שאתה גרסינן וכן הוא במדרש איכה:
 
 
 ###### Matnot Kehunah on Bereshit Rabbah 78:1:2
@@ -45203,7 +45203,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 6610, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/85:1:1](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/85:1:1)
 
 
-**** ה"ג בילקוט פרשה זו ובספר מלאכי שקרת יהודה כי חלל יהודה יהודה נעשה חולין ובעל בת אל נכר ויהי בעת ההיא וגו' וענין הכפירה והשקר הוא במה שפסל יחוסי אביו המטהרים והמתקדשים מבת אל נכר:
+ה"ג בילקוט פרשה זו ובספר מלאכי שקרת יהודה כי חלל יהודה יהודה נעשה חולין ובעל בת אל נכר ויהי בעת ההיא וגו' וענין הכפירה והשקר הוא במה שפסל יחוסי אביו המטהרים והמתקדשים מבת אל נכר:
 
 
 ###### Matnot Kehunah on Bereshit Rabbah 85:1:2
@@ -46160,7 +46160,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 6610, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/86:1:1](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/86:1:1)
 
 
-**** מטה עליהן גרס בפירוש רש"י ובילקוט:
+מטה עליהן גרס בפירוש רש"י ובילקוט:
 
 
 ###### Matnot Kehunah on Bereshit Rabbah 86:1:2
@@ -50035,7 +50035,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 6610, License: Public Domai
 [https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/93:1:1](https://torahapp.org/share/book/Matnot%20Kehunah%20on%20Bereshit%20Rabbah/r/93:1:1)
 
 
-**** ויגש אליו יהודה:
+ויגש אליו יהודה:
 
 
 ###### Matnot Kehunah on Bereshit Rabbah 93:1:2

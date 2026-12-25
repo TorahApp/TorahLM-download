@@ -775,7 +775,7 @@ The Gemara asks: **But doesn’t Rav Yehuda say it is permitted for a person to 
 **מַתְנִי׳** כֹּהֲנִים וּלְוִיִּם פְּטוּרִין, מִקַּל וָחוֹמֶר: אִם פָּטְרוּ אֶת שֶׁל יִשְׂרָאֵל בַּמִּדְבָּר, דִּין הוּא שֶׁיִּפְטְרוּ אֶת שֶׁל עַצְמָן.
 
 
-**MISHNA:** **Priests and Levites are exempt** from the obligation to redeem a firstborn donkey; this is derived **from an *a fortiori*** inference: In the wilderness the firstborn were redeemed in exchange for the Levites, as it is stated: “Take the Levites in exchange for all the firstborn among the children of Israel and the animal of the Levites in exchange for their animals” (Numbers 3:45). **If** the priests and Levites **rendered exempt** the firstborn children and donkeys **of the Israelites in the wilderness** from being counted firstborns, **it is** only **logical that** the priests and the Levites **should render** the firstborn of **their own** donkeys **exempt** from being counted firstborns.
+**MISHNA: Priests and Levites are exempt** from the obligation to redeem a firstborn donkey; this is derived **from an *a fortiori*** inference: In the wilderness the firstborn were redeemed in exchange for the Levites, as it is stated: “Take the Levites in exchange for all the firstborn among the children of Israel and the animal of the Levites in exchange for their animals” (Numbers 3:45). **If** the priests and Levites **rendered exempt** the firstborn children and donkeys **of the Israelites in the wilderness** from being counted firstborns, **it is** only **logical that** the priests and the Levites **should render** the firstborn of **their own** donkeys **exempt** from being counted firstborns.
 
 
 
@@ -1491,7 +1491,7 @@ The same *tanna’im* also dispute the meaning of another verse discussing that 
 **מַתְנִי׳** פָּרָה שֶׁיָּלְדָה מִין חֲמוֹר, וַחֲמוֹר שֶׁיָּלְדָה כְּמִין סוּס — פְּטוּרָה מִן הַבְּכוֹרָה, שֶׁנֶּאֱמַר: ״פֶּטֶר חֲמוֹר״ ״פֶּטֶר חֲמוֹר״ שְׁנֵי פְּעָמִים, עַד שֶׁיְּהֵא הַיּוֹלֵד חֲמוֹר וְהַנּוֹלָד חֲמוֹר.
 
 
-**MISHNA:** **A cow that gave birth to a donkey of sorts and a donkey that gave birth to a horse of sorts are exempt from** their offspring being counted **a firstborn, as it is stated:** “And every **firstborn of a donkey** you shall redeem with a lamb” (Exodus 13:13); “and the **firstborn of a donkey** you shall redeem with a lamb” (Exodus 34:20). The Torah states this *halakha* **twice,** indicating that one is not obligated **unless** both **the birth mother is a donkey and the** animal **born is a donkey.**
+**MISHNA: A cow that gave birth to a donkey of sorts and a donkey that gave birth to a horse of sorts are exempt from** their offspring being counted **a firstborn, as it is stated:** “And every **firstborn of a donkey** you shall redeem with a lamb” (Exodus 13:13); “and the **firstborn of a donkey** you shall redeem with a lamb” (Exodus 34:20). The Torah states this *halakha* **twice,** indicating that one is not obligated **unless** both **the birth mother is a donkey and the** animal **born is a donkey.**
 
 
 ###### Bekhorot 5b:8
@@ -4489,7 +4489,7 @@ The Gemara responds: It might **enter your mind to say** that **as long as** the
 **מַתְנִי׳** אֵין פּוֹדִין לֹא בְּעֵגֶל וְלֹא בְּחַיָּה, לֹא בִּשְׁחוּטָה וְלֹא בִּטְרֵיפָה, וְלֹא בְּכִלְאַיִם וְלֹא בְּכוֹי. וְרַבִּי אֱלִיעֶזֶר מַתִּיר בַּכִּלְאַיִם מִפְּנֵי שֶׁהוּא שֶׂה, וְאוֹסֵר בַּכּוֹי מִפְּנֵי שֶׁהוּא סָפֵק. נְתָנוֹ לְכֹהֵן — אֵין הַכֹּהֵן רַשַּׁאי לְקַיְּימוֹ עַד שֶׁיַּפְרִישׁ שֶׂה תַּחְתָּיו.
 
 
-**MISHNA:** **One may not redeem** a firstborn donkey, **neither with a calf, nor with an undomesticated animal, nor with a slaughtered** animal, **nor with a *tereifa*, nor with a hybrid** of a sheep and a goat, **nor with a *koy*,** which is an animal with regard to which it is uncertain whether it is domesticated or undomesticated. **And Rabbi Eliezer deems it permitted** to redeem a firstborn donkey **with a hybrid** of a sheep and a goat, **because it is a lamb,** i.e., that hybrid has the status of a lamb, **but prohibits** redeeming it **with a *koy*, because its** status is **uncertain.** If one **gave** the firstborn donkey **to a priest, the priest may not keep it unless** he first **designates a lamb in its stead** for redemption.
+**MISHNA: One may not redeem** a firstborn donkey, **neither with a calf, nor with an undomesticated animal, nor with a slaughtered** animal, **nor with a *tereifa*, nor with a hybrid** of a sheep and a goat, **nor with a *koy*,** which is an animal with regard to which it is uncertain whether it is domesticated or undomesticated. **And Rabbi Eliezer deems it permitted** to redeem a firstborn donkey **with a hybrid** of a sheep and a goat, **because it is a lamb,** i.e., that hybrid has the status of a lamb, **but prohibits** redeeming it **with a *koy*, because its** status is **uncertain.** If one **gave** the firstborn donkey **to a priest, the priest may not keep it unless** he first **designates a lamb in its stead** for redemption.
 
 
 ###### Bekhorot 12a:2
@@ -4500,7 +4500,7 @@ The Gemara responds: It might **enter your mind to say** that **as long as** the
 **גְּמָ׳** מַתְנִיתִין מַנִּי? בֶּן בַּג בַּג הִיא, דְּתַנְיָא: בֶּן בַּג בַּג אוֹמֵר: נֶאֱמַר כָּאן ״שֶׂה״, וְנֶאֱמַר לְהַלָּן ״שֶׂה״, מָה לְּהַלָּן פְּרָט לְכׇל הַשֵּׁמוֹת הַלָּלוּ, אַף כָּאן פְּרָט לְכׇל הַשֵּׁמוֹת הַלָּלוּ.
 
 
-**GEMARA:** **Whose** opinion is expressed in the first clause of **the mishna? It is** the opinion of **ben Bag Bag, as it is taught** in a *baraita* that **ben Bag Bag says: It is stated here,** with regard to the redemption of a firstborn donkey: “And you shall redeem a firstborn donkey with **a lamb”** (Exodus 13:13), **and it is stated there,** with regard to the Paschal offering: “In the tenth day of this month they shall take to them every man **a lamb”** (Exodus 12:3). By inference, **just as there,** with regard to the Paschal offering, the Torah **excludes all of these names,** i.e., all of these types of animals listed in the mishna, from being fit for sacrifice as a Paschal offering, **so too here,** with regard to the redemption of a firstborn donkey, the Torah **excludes all of these names.**
+**GEMARA: Whose** opinion is expressed in the first clause of **the mishna? It is** the opinion of **ben Bag Bag, as it is taught** in a *baraita* that **ben Bag Bag says: It is stated here,** with regard to the redemption of a firstborn donkey: “And you shall redeem a firstborn donkey with **a lamb”** (Exodus 13:13), **and it is stated there,** with regard to the Paschal offering: “In the tenth day of this month they shall take to them every man **a lamb”** (Exodus 12:3). By inference, **just as there,** with regard to the Paschal offering, the Torah **excludes all of these names,** i.e., all of these types of animals listed in the mishna, from being fit for sacrifice as a Paschal offering, **so too here,** with regard to the redemption of a firstborn donkey, the Torah **excludes all of these names.**
 
 
 ###### Bekhorot 12a:3
@@ -4954,7 +4954,7 @@ The Gemara challenges: **And let** Rav Ḥisda **derive from** the *halakha* of 
 **גְּמָ׳** אָמַר רַב יוֹסֵף: מַאי טַעְמָא דְּרַבִּי אֱלִיעֶזֶר? דִּכְתִיב: ״אַךְ פָּדֹה תִפְדֶּה וְגוֹ׳״, מָה בְּכוֹר אָדָם חַיָּיב בְּאַחְרָיוּתוֹ, אַף בְּכוֹר בְּהֵמָה טְמֵאָה חַיָּיב בְּאַחְרָיוּתוֹ.
 
 
-**GEMARA:** **Rav Yosef says: What is the reason** for the opinion **of Rabbi Eliezer,** who holds that the owner bears financial responsibility for the lamb if it is designated and dies before the priest receives it? **As it is written: “Yet you shall redeem** the firstborn of man, and the firstborn of non-kosher animals you shall redeem” (Numbers 18:15). It is derived from the comparison between the two cases that **just as** with regard to redeeming a woman’s **firstborn son,** the father **bears** financial **responsibility** to compensate for the five *sela* in the event of their loss, **so too,** with regard to redeeming **a firstborn non-kosher animal,** the owner **bears** financial **responsibility** to compensate the priest in the event **of their** loss.
+**GEMARA: Rav Yosef says: What is the reason** for the opinion **of Rabbi Eliezer,** who holds that the owner bears financial responsibility for the lamb if it is designated and dies before the priest receives it? **As it is written: “Yet you shall redeem** the firstborn of man, and the firstborn of non-kosher animals you shall redeem” (Numbers 18:15). It is derived from the comparison between the two cases that **just as** with regard to redeeming a woman’s **firstborn son,** the father **bears** financial **responsibility** to compensate for the five *sela* in the event of their loss, **so too,** with regard to redeeming **a firstborn non-kosher animal,** the owner **bears** financial **responsibility** to compensate the priest in the event **of their** loss.
 
 
 ###### Bekhorot 12b:19
@@ -5510,7 +5510,7 @@ The Gemara elaborates: It was necessary for the *tanna* to teach this explicitly
 **מַתְנִי׳** כׇּל הַקֳּדָשִׁים שֶׁקָּדַם מוּם קָבוּעַ לְהֶקְדֵּשָׁן וְנִפְדּוּ — חַיָּיבִין בַּבְּכוֹרָה וּבַמַּתָּנוֹת, וְיוֹצְאִין לְחוּלִּין לִיגָּזֵז וְלֵיעָבֵד, וְלָדָן וַחֲלָבָן מוּתָּר לְאַחַר פִּדְיוֹנָן.
 
 
-**MISHNA:** **All sacrificial** animals in **which a permanent blemish preceded their consecration** do not assume inherent sanctity and only their value is consecrated, **and** once **they were redeemed,** they **are obligated in** the mitzva of **a firstborn,** i.e., their offspring are subject to being counted a firstborn, **and in the** priestly **gifts** of the foreleg, the jaw, and the maw, **and they can emerge** from their sacred status and assume complete **non-sacred** status in order **to be shorn and to be utilized for labor.** And **their offspring and their milk are permitted after their redemption.**
+**MISHNA: All sacrificial** animals in **which a permanent blemish preceded their consecration** do not assume inherent sanctity and only their value is consecrated, **and** once **they were redeemed,** they **are obligated in** the mitzva of **a firstborn,** i.e., their offspring are subject to being counted a firstborn, **and in the** priestly **gifts** of the foreleg, the jaw, and the maw, **and they can emerge** from their sacred status and assume complete **non-sacred** status in order **to be shorn and to be utilized for labor.** And **their offspring and their milk are permitted after their redemption.**
 
 
 ###### Bekhorot 14a:2
@@ -7851,7 +7851,7 @@ The Gemara notes: It **is taught** in a *baraita* **in accordance with** the opi
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: בְּהֵמָה גַּסָּה שֶׁשָּׁפְעָה חֲרָרַת דָּם, הֲרֵי זוֹ תִּקָּבֵר, וּפְטוּרָה מִן הַבְּכוֹרָה.
 
 
-**MISHNA:** **Rabbi Eliezer ben Ya’akov says:** In the case of **a large animal that expelled a mass of** congealed **blood, that** mass **must be buried.** The reason is that perhaps there was a male fetus there which was consecrated as a firstborn when it emerged, **and** the animal **is exempt from** having any future offspring counted **a firstborn.**
+**MISHNA: Rabbi Eliezer ben Ya’akov says:** In the case of **a large animal that expelled a mass of** congealed **blood, that** mass **must be buried.** The reason is that perhaps there was a male fetus there which was consecrated as a firstborn when it emerged, **and** the animal **is exempt from** having any future offspring counted **a firstborn.**
 
 
 ###### Bekhorot 21b:10
@@ -7862,7 +7862,7 @@ The Gemara notes: It **is taught** in a *baraita* **in accordance with** the opi
 **גְּמָ׳** תָּנֵי רַבִּי חִיָּיא: אֵינָהּ מְטַמְּאָה לֹא בְּמַגָּע וְלֹא בְּמַשָּׂא. וּמֵאַחַר דְּאֵינָהּ מְטַמְּאָה לֹא בְּמַגָּע וְלֹא בְּמַשָּׂא, אַמַּאי תִּקָּבֵר?
 
 
-**GEMARA:** **Rabbi Ḥiyya teaches:** That mass of congealed blood **does not impart** ritual **impurity, neither through** physical **contact nor through carrying** it. The Gemara asks: **But since does not impart impurity, neither through contact nor through carrying,** which indicates that it is not considered a fetus, **why** must it be **buried?**
+**GEMARA: Rabbi Ḥiyya teaches:** That mass of congealed blood **does not impart** ritual **impurity, neither through** physical **contact nor through carrying** it. The Gemara asks: **But since does not impart impurity, neither through contact nor through carrying,** which indicates that it is not considered a fetus, **why** must it be **buried?**
 
 
 
@@ -8204,7 +8204,7 @@ The Gemara answers: **Say** instead that an *am ha’aretz* is suspected of mixi
 **מַתְנִי׳** רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: הַלּוֹקֵחַ בְּהֵמָה מְנִיקָה מִן הַגּוֹי — אֵין חוֹשְׁשִׁין שֶׁמָּא בְּנָהּ שֶׁל אַחֶרֶת הָיָה. נִכְנָס לְתוֹךְ עֶדְרוֹ וְרָאָה אֶת הַמַּבְכִּירוֹת מְנִיקוֹת, וְשֶׁאֵינָן מַבְכִּירוֹת מְנִיקוֹת — אֵין חוֹשְׁשִׁין שֶׁמָּא בְּנָהּ שֶׁל זוֹ בָּא לוֹ אֵצֶל זוֹ, אוֹ שֶׁמָּא בְּנָהּ שֶׁל זוֹ בָּא לוֹ אֵצֶל זוֹ.
 
 
-**MISHNA:** **Rabban Shimon ben Gamliel says:** In the case of **one who purchases a nursing** female **animal from a gentile, he** does **not** need **to be concerned,** i.e., take into account the possibility, that **perhaps it was** nursing **the offspring of another** animal. Rather, the buyer may assume it had previously given birth. In the case of one who **enters amid his flock and sees** mother animals **that gave birth for the first time** that were **nursing, and** also sees mother animals **that gave birth not for the first time** that were also **nursing, he** does **not** need **to be concerned** that **perhaps the offspring of this** animal **came to that** animal to be nursed, or that **perhaps the offspring of that** animal **came to this** animal to be nursed.
+**MISHNA: Rabban Shimon ben Gamliel says:** In the case of **one who purchases a nursing** female **animal from a gentile, he** does **not** need **to be concerned,** i.e., take into account the possibility, that **perhaps it was** nursing **the offspring of another** animal. Rather, the buyer may assume it had previously given birth. In the case of one who **enters amid his flock and sees** mother animals **that gave birth for the first time** that were **nursing, and** also sees mother animals **that gave birth not for the first time** that were also **nursing, he** does **not** need **to be concerned** that **perhaps the offspring of this** animal **came to that** animal to be nursed, or that **perhaps the offspring of that** animal **came to this** animal to be nursed.
 
 
 ###### Bekhorot 23b:9
@@ -8215,7 +8215,7 @@ The Gemara answers: **Say** instead that an *am ha’aretz* is suspected of mixi
 **גְּמָ׳** אָמַר רַב נַחְמָן מִשְּׁמֵיהּ דְּרַב: הִלְכְתָא בְּכוּלֵּיהּ פִּירְקִין, בַּר מִפְּלוּגְתָּא. אָמַר רַב שֵׁשֶׁת: אָמֵינָא כִּי נָיֵים וְשָׁכֵיב רַב אָמַר לְהָא שְׁמַעְתָּא! אַהֵיָיא? אִילֵּימָא אַרֵישָׁא — (מפליגי) [מִיפְלָג פְּלִיגִי] רַבִּי יִשְׁמָעֵאל וְרַבִּי עֲקִיבָא!
 
 
-**GEMARA:** **Rav Naḥman said in the name of Rav: The *halakha*** is in accordance with the opinion of the anonymous *tanna* in the *mishnayot* **throughout the whole chapter, except** where there is **a difference** of opinion recorded in that mishna. **Rav Sheshet says: I say Rav was dozing or sleeping when he said this *halakha*.** After all, **to which** mishna is this referring? **If we say** it is referring **to the first** mishna in the chapter (19b) then his ruling does not apply, as **Rabbi Yishmael and Rabbi Akiva disagree** in that mishna.
+**GEMARA: Rav Naḥman said in the name of Rav: The *halakha*** is in accordance with the opinion of the anonymous *tanna* in the *mishnayot* **throughout the whole chapter, except** where there is **a difference** of opinion recorded in that mishna. **Rav Sheshet says: I say Rav was dozing or sleeping when he said this *halakha*.** After all, **to which** mishna is this referring? **If we say** it is referring **to the first** mishna in the chapter (19b) then his ruling does not apply, as **Rabbi Yishmael and Rabbi Akiva disagree** in that mishna.
 
 
 ###### Bekhorot 23b:10
@@ -8529,7 +8529,7 @@ And Aḥai the Distinguished also inquired **with regard to** whether the pig-li
 **מַתְנִי׳** רַבִּי יוֹסֵי בֶּן הַמְשׁוּלָּם אוֹמֵר: הַשּׁוֹחֵט אֶת הַבְּכוֹר, עוֹשֶׂה מָקוֹם בְּקוֹפִיץ מִיכָּן וּמִיכָּן, וְתוֹלֵשׁ אֶת הַשֵּׂעָר, וּבִלְבַד שֶׁלֹּא יְזִיזֶנּוּ מִמְּקוֹמוֹ, וְכֵן תּוֹלֵשׁ אֶת הַשֵּׂעָר לִרְאוֹת מְקוֹם מוּם.
 
 
-**MISHNA:** **Rabbi Yosei ben HaMeshullam says:** Since it is prohibited by Torah law to shear a firstborn, as it states: “And you shall not shear the firstborn of your flock” (Deuteronomy 15:19), **one who is slaughtering a firstborn,** and must clear hair or wool from the area of the neck in order to facilitate proper slaughter, **clears space** by uprooting the hair **with a cleaver [*bekofitz*] from here and from there,** on either side of the neck, although he thereby **plucks** out **the hair.** He may clear space in this manner **provided that he does not move** the plucked hair **from its place;** it must remain intermingled with the rest of the hair so it will appear that he did not shear the animal. **And likewise, one plucks the hair** to enable one of the Sages **to examine the place of a blemish** and thereby determine whether it is permitted to slaughter the firstborn outside the Temple.
+**MISHNA: Rabbi Yosei ben HaMeshullam says:** Since it is prohibited by Torah law to shear a firstborn, as it states: “And you shall not shear the firstborn of your flock” (Deuteronomy 15:19), **one who is slaughtering a firstborn,** and must clear hair or wool from the area of the neck in order to facilitate proper slaughter, **clears space** by uprooting the hair **with a cleaver [*bekofitz*] from here and from there,** on either side of the neck, although he thereby **plucks** out **the hair.** He may clear space in this manner **provided that he does not move** the plucked hair **from its place;** it must remain intermingled with the rest of the hair so it will appear that he did not shear the animal. **And likewise, one plucks the hair** to enable one of the Sages **to examine the place of a blemish** and thereby determine whether it is permitted to slaughter the firstborn outside the Temple.
 
 
 ###### Bekhorot 24b:6
@@ -8540,7 +8540,7 @@ And Aḥai the Distinguished also inquired **with regard to** whether the pig-li
 **גְּמָ׳** אָמַר רַב: הֲלָכָה כְּרַבִּי יוֹסֵי בֶּן הַמְשׁוּלָּם. בְּעוֹ מִינֵּיהּ מֵרַב הוּנָא: כְּנֶגְדּוֹ בְּיוֹם טוֹב מַהוּ? טַעְמָא דְּרַבִּי יוֹסֵי בֶּן הַמְשׁוּלָּם מִשּׁוּם דְּקָסָבַר תּוֹלֵשׁ לָאו הַיְינוּ גּוֹזֵז, וּבְיוֹם טוֹב אָסוּר, דְּהָוֵה לֵיהּ עוֹקֵר דָּבָר מִגִּידּוּלוֹ.
 
 
-**GEMARA:** **Rav says:** The ***halakha*** is **in accordance with** the opinion of **Rabbi Yosei ben HaMeshullam.** The Sages **raised a dilemma before Rav Huna: What is** the *halakha* in **the parallel** case of one who wishes to slaughter a non-sacred animal **on a Festival?** The resolution depends on **the reason** for the ruling **of Rabbi Yosei ben HaMeshullam:** Does he permit clearing hair with a cleaver **because he holds** that **plucking is not** the same as **shearing, and** as opposed to plucking the hair of a firstborn, **it is prohibited** to pluck hair **on the Festival, as this is** considered **uprooting an item from its** place of **growth?**
+**GEMARA: Rav says:** The ***halakha*** is **in accordance with** the opinion of **Rabbi Yosei ben HaMeshullam.** The Sages **raised a dilemma before Rav Huna: What is** the *halakha* in **the parallel** case of one who wishes to slaughter a non-sacred animal **on a Festival?** The resolution depends on **the reason** for the ruling **of Rabbi Yosei ben HaMeshullam:** Does he permit clearing hair with a cleaver **because he holds** that **plucking is not** the same as **shearing, and** as opposed to plucking the hair of a firstborn, **it is prohibited** to pluck hair **on the Festival, as this is** considered **uprooting an item from its** place of **growth?**
 
 
 ###### Bekhorot 24b:7
@@ -9209,7 +9209,7 @@ The Gemara asks: **But didn’t we learn** in the mishna that the hair **was she
 מַתְנִי׳ **עַד כַּמָּה** יִשְׂרָאֵל חַיָּיבִין לִיטַּפֵּל בִּבְכוֹר? בַּדַּקָּה — שְׁלֹשִׁים יוֹם, וּבַגַּסָּה — חֲמִשִּׁים יוֹם. רַבִּי יוֹסֵי אוֹמֵר: בַּדַּקָּה — שְׁלֹשָׁה חֳדָשִׁים. אָמַר לוֹ הַכֹּהֵן בְּתוֹךְ הַזְּמַן: ״תְּנֵהוּ לִי״ — הֲרֵי זֶה לֹא יִתְּנֶנּוּ לוֹ. וְאִם בַּעַל מוּם הוּא, וְאָמַר לוֹ: ״תְּנֵהוּ לִי שֶׁאוֹכְלֶנּוּ״ — מוּתָּר. וּבִשְׁעַת הַמִּקְדָּשׁ, אִם הָיָה תָּמִים, אָמַר לוֹ: ״תֵּן [לִי] וְאַקְרִיבֶנּוּ״ — מוּתָּר.
 
 
-**MISHNA:** **Until when must an Israelite tend to** and raise **a firstborn** animal before giving it to the priest? **With regard to a small animal,** e.g., a sheep or goat, it is **thirty days, and with regard to a large animal,** e.g., cattle, it is **fifty days. Rabbi Yosei says: With regard to a small animal,** it is **three months.** If **the priest said to** the owner **within that period: Give it to me, that** owner **may not give it to him. And if it is a blemished** firstborn **and** the priest **said to him: Give it to me so I may eat it,** it is **permitted** for the owner to give it to him. **And at the time** that **the Temple** is standing, **if it is unblemished** and the priest **said to him: Give it to me and I will sacrifice it,** it is **permitted** for the owner to give it to him.
+**MISHNA: Until when must an Israelite tend to** and raise **a firstborn** animal before giving it to the priest? **With regard to a small animal,** e.g., a sheep or goat, it is **thirty days, and with regard to a large animal,** e.g., cattle, it is **fifty days. Rabbi Yosei says: With regard to a small animal,** it is **three months.** If **the priest said to** the owner **within that period: Give it to me, that** owner **may not give it to him. And if it is a blemished** firstborn **and** the priest **said to him: Give it to me so I may eat it,** it is **permitted** for the owner to give it to him. **And at the time** that **the Temple** is standing, **if it is unblemished** and the priest **said to him: Give it to me and I will sacrifice it,** it is **permitted** for the owner to give it to him.
 
 
 ###### Bekhorot 26b:9
@@ -9702,7 +9702,7 @@ According to this version of the discussion, the Gemara **raises an objection:**
 **גְּמָ׳** אָמַר רַבָּה בַּר בַּר חָנָה: בְּדוּקִּין שֶׁבָּעַיִן — דְּכוּלֵּי עָלְמָא לָא פְּלִיגִי דְּאָסוּר, מִפְּנֵי שֶׁהֵן מִשְׁתַּנִּין. לֹא נֶחְלְקוּ אֶלָּא בְּמוּמִין שֶׁבַּגּוּף, דְּרַבִּי מֵאִיר סָבַר: גָּזְרִינַן מוּמִין שֶׁבַּגּוּף אַטּוּ דּוּקִּין שֶׁבָּעַיִן, וְרַבִּי יְהוּדָה סָבַר: לָא גָּזְרִינַן מוּמִין שֶׁבַּגּוּף אַטּוּ דּוּקִּין שֶׁבָּעַיִן.
 
 
-**GEMARA:** **Rabba bar bar Ḥana says:** The dispute in the mishna between Rabbi Meir and Rabbi Yehuda does not apply in the case of a blemish **on the cornea of the eye.** In that situation **everyone agrees that** the animal **is prohibited, because** such blemishes in the eye **change** after the animal’s death, which means that there is no way of determining at that late stage whether it had been a permanent blemish or a temporary one. **They disagree only with regard to blemishes that** are **on the** animal’s **body,** which do not change after death. **As Rabbi Meir holds** that **we issue a decree** prohibiting the animal in the case of **blemishes that** are **on the** animal’s **body due to** the case of blemishes **on the cornea, and Rabbi Yehuda holds** that **we do not issue a decree** with regard to **blemishes that** are **on the** animal’s **body due to** the case of blemishes **on the cornea.**
+**GEMARA: Rabba bar bar Ḥana says:** The dispute in the mishna between Rabbi Meir and Rabbi Yehuda does not apply in the case of a blemish **on the cornea of the eye.** In that situation **everyone agrees that** the animal **is prohibited, because** such blemishes in the eye **change** after the animal’s death, which means that there is no way of determining at that late stage whether it had been a permanent blemish or a temporary one. **They disagree only with regard to blemishes that** are **on the** animal’s **body,** which do not change after death. **As Rabbi Meir holds** that **we issue a decree** prohibiting the animal in the case of **blemishes that** are **on the** animal’s **body due to** the case of blemishes **on the cornea, and Rabbi Yehuda holds** that **we do not issue a decree** with regard to **blemishes that** are **on the** animal’s **body due to** the case of blemishes **on the cornea.**
 
 
 ###### Bekhorot 28a:14
@@ -10264,7 +10264,7 @@ Rava replied: **Actually,** my ruling is in accordance with the opinion of **Rab
 **מַתְנִי׳** הֶחָשׁוּד עַל הַשְּׁבִיעִית — אֵינוֹ חָשׁוּד עַל הַמַּעַשְׂרוֹת, הֶחָשׁוּד עַל הַמַּעַשְׂרוֹת — אֵינוֹ חָשׁוּד עַל הַשְּׁבִיעִית. הֶחָשׁוּד עַל זֶה וְעַל זֶה — חָשׁוּד עַל הַטְּהָרוֹת, וְיֵשׁ שֶׁהוּא חָשׁוּד עַל הַטְּהָרוֹת — וְאֵינוֹ חָשׁוּד לֹא עַל זֶה וְלֹא עַל זֶה. זֶה הַכְּלָל: הֶחָשׁוּד עַל דָּבָר — לֹא דָּנוֹ וְלֹא מְעִידוֹ.
 
 
-**MISHNA:** **One who is suspect with regard to the Sabbatical** Year **is not suspect with regard to tithes;** and likewise, **one who is suspect with regard to tithes is not suspect with regard to the Sabbatical** Year. **One who is suspect with regard to this,** the Sabbatical Year, **or with regard to that,** tithes, is **suspect with regard to** selling ritually impure foods as though they were **ritually pure** items. **But there are those who are suspect with regard to ritually pure** items **who are not suspect with regard to this,** the Sabbatical Year, **nor with regard to that,** tithes. **This is the principle** with regard to these matters: Anyone **who is suspect with regard to** a specific **matter** may **neither adjudicate** cases **nor testify** in cases involving that matter.
+**MISHNA: One who is suspect with regard to the Sabbatical** Year **is not suspect with regard to tithes;** and likewise, **one who is suspect with regard to tithes is not suspect with regard to the Sabbatical** Year. **One who is suspect with regard to this,** the Sabbatical Year, **or with regard to that,** tithes, is **suspect with regard to** selling ritually impure foods as though they were **ritually pure** items. **But there are those who are suspect with regard to ritually pure** items **who are not suspect with regard to this,** the Sabbatical Year, **nor with regard to that,** tithes. **This is the principle** with regard to these matters: Anyone **who is suspect with regard to** a specific **matter** may **neither adjudicate** cases **nor testify** in cases involving that matter.
 
 
 ###### Bekhorot 30a:4
@@ -11354,7 +11354,7 @@ The Gemara raises a difficulty: **But** if so, **let the Merciful One write** ex
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: לֹא יִמָּנֶה יִשְׂרָאֵל עִם הַכֹּהֵן לַבְּכוֹר, וּבֵית הִלֵּל מַתִּירִין, וַאֲפִילּוּ גּוֹי.
 
 
-**MISHNA:** **Beit Shammai say: An Israelite cannot be counted with the priest to** partake of a blemished **firstborn. And Beit Hillel deem** it **permitted** for him to partake of it, **and** they deem it permitted **even** for **a gentile** to partake of a blemished firstborn.
+**MISHNA: Beit Shammai say: An Israelite cannot be counted with the priest to** partake of a blemished **firstborn. And Beit Hillel deem** it **permitted** for him to partake of it, **and** they deem it permitted **even** for **a gentile** to partake of a blemished firstborn.
 
 
 ###### Bekhorot 32b:10
@@ -11635,7 +11635,7 @@ The Gemara cites several resolutions. **Rav Mari, son of Rav Kahana, said** that
 **גְּמָ׳** תָּנוּ רַבָּנַן: בְּכוֹר שֶׁאֲחָזוֹ דָּם — מַקִּיזִין לוֹ אֶת הַדָּם בִּמְקוֹם שֶׁאֵין עוֹשִׂים בּוֹ מוּם, וְאֵין מַקִּיזִין לוֹ אֶת הַדָּם בִּמְקוֹם שֶׁעוֹשִׂין בּוֹ מוּם, דִּבְרֵי רַבִּי מֵאִיר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to **a firstborn** animal **that was congested with** excess **blood,** and which can be healed only through bloodletting, **one may let** the animal’s **blood** by cutting it **in a place where** the incision **does not cause** a permanent **blemish. But one may not let** the animal’s **blood** by cutting it **in a place where** the incision **causes** a permanent **blemish,** as it is prohibited to intentionally cause a blemish in a firstborn animal; this is **the statement of Rabbi Meir.**
+**GEMARA: The Sages taught** in a *baraita*: With regard to **a firstborn** animal **that was congested with** excess **blood,** and which can be healed only through bloodletting, **one may let** the animal’s **blood** by cutting it **in a place where** the incision **does not cause** a permanent **blemish. But one may not let** the animal’s **blood** by cutting it **in a place where** the incision **causes** a permanent **blemish,** as it is prohibited to intentionally cause a blemish in a firstborn animal; this is **the statement of Rabbi Meir.**
 
 
 ###### Bekhorot 33b:7
@@ -12249,7 +12249,7 @@ The Gemara further inquires: What is added by the phrase in the second part of t
 **גְּמָ׳** אָמַר רַב פָּפָּא: לֹא שָׁנוּ אֶלָּא שֶׁבְּעָטוֹ בִּשְׁעַת רְדִיפָה, אֲבָל לְאַחַר רְדִיפָה — לָא. פְּשִׁיטָא!
 
 
-**GEMARA:** **Rav Pappa says: They taught** that the firstborn offering may be slaughtered **only** in an instance **where he kicked it at the time of its pursuit. But** if the individual kicked the animal **after** its **pursuit,** it may **not** be slaughtered, as he intended to cause a blemish in order to render it permitted to be slaughtered. The Gemara raises a difficulty: It is **obvious** that it is not permitted to slaughter the animal in such a case.
+**GEMARA: Rav Pappa says: They taught** that the firstborn offering may be slaughtered **only** in an instance **where he kicked it at the time of its pursuit. But** if the individual kicked the animal **after** its **pursuit,** it may **not** be slaughtered, as he intended to cause a blemish in order to render it permitted to be slaughtered. The Gemara raises a difficulty: It is **obvious** that it is not permitted to slaughter the animal in such a case.
 
 
 ###### Bekhorot 35a:12
@@ -12326,7 +12326,7 @@ The Gemara explains: Rav Pappa’s statement is necessary, **lest you say** that
 **גְּמָ׳** רַבִּי יוֹחָנָן וְרַבִּי אֶלְעָזָר, חַד אָמַר: ״רוֹעֵי יִשְׂרָאֵל״ בֵּי כֹהֲנִים — נֶאֱמָנִין, לִלְגִימָא לָא חָיְישִׁינַן.
 
 
-**GEMARA:** **Rabbi Yoḥanan and Rabbi Elazar** disagree with regard to the meaning of the mishna. **One** of them **says** that the case of **Israelite shepherds** is where the shepherds are in **the house of priests,** i.e., in the employ of a priest. These shepherds are **deemed credible** to testify that the blemishes were not caused intentionally, as **we are not concerned** they are lying **for a swallow [*lilegima*]** of the firstborn that their priest employer might give them in exchange.
+**GEMARA: Rabbi Yoḥanan and Rabbi Elazar** disagree with regard to the meaning of the mishna. **One** of them **says** that the case of **Israelite shepherds** is where the shepherds are in **the house of priests,** i.e., in the employ of a priest. These shepherds are **deemed credible** to testify that the blemishes were not caused intentionally, as **we are not concerned** they are lying **for a swallow [*lilegima*]** of the firstborn that their priest employer might give them in exchange.
 
 
 ###### Bekhorot 35a:19
@@ -12739,7 +12739,7 @@ In the meantime, **Rabban Gamliel was standing and lecturing, and Rabbi Yehoshua
 **מַתְנִי׳** נֶאֱמָן הַכֹּהֵן לוֹמַר: הֶרְאֵיתִי בְּכוֹר זֶה וּבַעַל מוּם הוּא.
 
 
-**MISHNA:** **A priest is deemed credible to say: I showed this firstborn** animal to an expert **and** he ruled that **it is blemished.**
+**MISHNA: A priest is deemed credible to say: I showed this firstborn** animal to an expert **and** he ruled that **it is blemished.**
 
 
 ###### Bekhorot 36a:18
@@ -12750,7 +12750,7 @@ In the meantime, **Rabban Gamliel was standing and lecturing, and Rabbi Yehoshua
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: נֶאֱמָן הַכֹּהֵן לוֹמַר ״בְּכוֹר זֶה נָתַן לִי יִשְׂרָאֵל בְּמוּמוֹ״. מַאי טַעְמָא? כֹּל מִילְּתָא דַּעֲבִידָא לְאִיגַּלּוֹיֵי לָא מְשַׁקְּרִי בַּהּ אִינָשֵׁי. אָמַר רַב אָשֵׁי: אַף אֲנַן נָמֵי תְּנֵינָא, נֶאֱמָן הַכֹּהֵן לוֹמַר ״הֶרְאֵיתִי בְּכוֹר זֶה וּבַעַל מוּם הוּא״. מַאי טַעְמָא? לָאו מִשּׁוּם דְּאָמְרִינַן כֹּל מִילְּתָא דַּעֲבִידָא לְאִיגַּלּוֹיֵי לָא מְשַׁקְּרִי בַּהּ אִינָשֵׁי?
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says: A priest is deemed credible to say: An Israelite gave me this firstborn** animal **with its blemish** already inflicted upon it. **What is the reason?** With regard to **any matter that is likely to be revealed, people do not lie about it.** Since the Israelite can be questioned with regard to the veracity of the priest’s claim, it is assumed that the priest will not risk lying. **Rav Ashi said: We learn** a similar principle in the mishna **as well: A priest is deemed credible to say: I showed this firstborn** animal to an expert **and** he ruled that **it is blemished. What is the reason** the priest’s claim is deemed credible? **Is it not because we say** that with regard to **any matter that is likely to be revealed, people do not lie about it?**
+**GEMARA: Rav Yehuda says** that **Rav says: A priest is deemed credible to say: An Israelite gave me this firstborn** animal **with its blemish** already inflicted upon it. **What is the reason?** With regard to **any matter that is likely to be revealed, people do not lie about it.** Since the Israelite can be questioned with regard to the veracity of the priest’s claim, it is assumed that the priest will not risk lying. **Rav Ashi said: We learn** a similar principle in the mishna **as well: A priest is deemed credible to say: I showed this firstborn** animal to an expert **and** he ruled that **it is blemished. What is the reason** the priest’s claim is deemed credible? **Is it not because we say** that with regard to **any matter that is likely to be revealed, people do not lie about it?**
 
 
 ###### Bekhorot 36a:19
@@ -12929,7 +12929,7 @@ Conversely, **here,** in the case of the animal that had one eye larger than the
 **מַתְנִי׳** הַכֹּל נֶאֱמָנִין עַל מוּמֵי מַעֲשֵׂר.
 
 
-**MISHNA:** **Everyone is deemed credible** to testify **about the blemishes of** an animal **tithe** offering, even the owner who is the beneficiary of a ruling that it is blemished.
+**MISHNA: Everyone is deemed credible** to testify **about the blemishes of** an animal **tithe** offering, even the owner who is the beneficiary of a ruling that it is blemished.
 
 
 ###### Bekhorot 36b:14
@@ -12940,7 +12940,7 @@ Conversely, **here,** in the case of the animal that had one eye larger than the
 **גְּמָ׳** מַאי טַעְמָא? דְּאִי בָּעֵי שָׁדֵי בֵּיהּ מוּמָא מֵעִיקָּרָא! מִי יָדַע הֵי נָפֵיק?
 
 
-**GEMARA:** **What is the reason** that even the owner is deemed credible to testify? The reason is **that had he wanted, he could have caused a blemish in it initially,** in a permitted manner, before tithing his animals. The Gemara raises a difficulty: But when he leads his animals out of the gate in order to tithe them, **does he know which** of them **will emerge** as the tenth, that you say he could have initially blemished that specific animal before it assumed the tithe status?
+**GEMARA: What is the reason** that even the owner is deemed credible to testify? The reason is **that had he wanted, he could have caused a blemish in it initially,** in a permitted manner, before tithing his animals. The Gemara raises a difficulty: But when he leads his animals out of the gate in order to tithe them, **does he know which** of them **will emerge** as the tenth, that you say he could have initially blemished that specific animal before it assumed the tithe status?
 
 
 ###### Bekhorot 36b:15
@@ -13119,7 +13119,7 @@ The Gemara answers: This is insufficient proof, as it is possible that Rav did n
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמּוֹכֵר בָּשָׂר לַחֲבֵירוֹ וְנִמְצָא בְּשַׂר בְּכוֹר, פֵּירוֹת וְנִמְצָא טְבָלִים, יַיִן וְנִמְצָא יֵין נֶסֶךְ — מַה שֶּׁאָכְלוּ אָכְלוּ, וְיַחְזִיר לָהֶם אֶת הַדָּמִים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: In a case where **one sells meat to another and it was discovered** that it is the **meat** of **a firstborn** animal, which was not deemed permitted for consumption by an expert, or if one sells **produce** to another **and it was discovered** that it is **untithed produce,** or if one sells **wine** to another **and it turns out** that it is **wine** that was used for **a libation** in idol worship, the *halakha* is that **what** the purchasers **ate, they ate, and** the seller **reimburses them** all their **money.**
+**GEMARA: The Sages taught** in a *baraita*: In a case where **one sells meat to another and it was discovered** that it is the **meat** of **a firstborn** animal, which was not deemed permitted for consumption by an expert, or if one sells **produce** to another **and it was discovered** that it is **untithed produce,** or if one sells **wine** to another **and it turns out** that it is **wine** that was used for **a libation** in idol worship, the *halakha* is that **what** the purchasers **ate, they ate, and** the seller **reimburses them** all their **money.**
 
 
 ###### Bekhorot 37a:9
@@ -13193,7 +13193,7 @@ The Gemara adds that with regard to **untithed produce,** although one could cla
 מַתְנִי׳ **עַל אֵלּוּ מוּמִין** שׁוֹחֲטִין אֶת הַבְּכוֹר: נִפְגְּמָה אׇזְנוֹ מִן הַחַסְחוּס, אֲבָל לֹא הָעוֹר, נִסְדְּקָה אַף עַל פִּי שֶׁלֹּא חָסְרָה, נִיקְּבָה מְלֹא כַרְשִׁינָה, אוֹ שֶׁיָּבְשָׁה. אֵיזֶהוּ יְבֵשָׁה? כֹּל שֶׁתִּנָּקֵב וְאֵינָהּ מוֹצִיאָה טִיפַּת דָּם. רַבִּי יוֹסֵי בֶּן הַמְשׁוּלָּם אוֹמֵר: יְבֵשָׁה שֶׁתְּהֵא נִפְרֶכֶת.
 
 
-**MISHNA:** **For these blemishes, one may slaughter the firstborn** animal outside the Temple: If the firstborn’s **ear was damaged** and lacking **from the cartilage [*haḥasḥus*], but not** if **the skin** was damaged; and likewise, if the ear **was split, although it is not lacking;** or if the ear **was pierced** with a hole **the size of a bitter vetch,** which is a type of legume; **or** if it was an ear **that** is **desiccated. What is a desiccated** ear that is considered a blemish? It is **any** ear **that** if **it is pierced it does not discharge a drop of blood. Rabbi Yosei ben HaMeshullam says: Desiccated** means that the ear is so dry **that it will crumble** if one touches it.
+**MISHNA: For these blemishes, one may slaughter the firstborn** animal outside the Temple: If the firstborn’s **ear was damaged** and lacking **from the cartilage [*haḥasḥus*], but not** if **the skin** was damaged; and likewise, if the ear **was split, although it is not lacking;** or if the ear **was pierced** with a hole **the size of a bitter vetch,** which is a type of legume; **or** if it was an ear **that** is **desiccated. What is a desiccated** ear that is considered a blemish? It is **any** ear **that** if **it is pierced it does not discharge a drop of blood. Rabbi Yosei ben HaMeshullam says: Desiccated** means that the ear is so dry **that it will crumble** if one touches it.
 
 
 ###### Bekhorot 37a:16
@@ -13829,7 +13829,7 @@ The Gemara asks: How could Rabbi Yoḥanan ben Elazar permit the firstborn in th
 **מַתְנִי׳** חֲוַרְוָור וְהַמַּיִם הַקְּבוּעִין. אֵיזֶהוּ חֲוַרְוָור הַקָּבוּעַ? כֹּל שֶׁשָּׁהָה שְׁמוֹנִים יוֹם. רַבִּי חֲנַנְיָא בֶּן אַנְטִיגְנוֹס אֹמֵר: בּוֹדְקִין אוֹתוֹ שָׁלֹשׁ פְּעָמִים בְּתוֹךְ שְׁמוֹנִים יוֹם.
 
 
-**MISHNA:** **Pale spots** on the eye **and tears** streaming from the eye **that are constant** are blemishes that enable the slaughter of the firstborn. **Which are the pale spots that are constant?** They are **any** spots **that persisted** for **eighty days. Rabbi Ḥananya ben Antigonus said: One examines it three times within eighty days.** Only if the spots are found during all three examinations are they considered constant.
+**MISHNA: Pale spots** on the eye **and tears** streaming from the eye **that are constant** are blemishes that enable the slaughter of the firstborn. **Which are the pale spots that are constant?** They are **any** spots **that persisted** for **eighty days. Rabbi Ḥananya ben Antigonus said: One examines it three times within eighty days.** Only if the spots are found during all three examinations are they considered constant.
 
 
 ###### Bekhorot 38b:11
@@ -14052,7 +14052,7 @@ The Gemara asks: **What is the** practical **difference?** The Gemara answers: I
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַתְּיוֹמֶת, אֵיזֶהוּ תְּיוֹמֶת? מִן הַתְּיוֹמֶת וְלִפְנִים, וּתְיוֹמֶת עַצְמָהּ כְּלִפְנִים. רַבִּי יְהוֹשֻׁעַ בֶּן קַפּוֹצַאי אוֹמֵר: אֵין שׁוֹחֲטִין אֶלָּא עַל הַחִיצוֹנוֹת בִּלְבַד. רַבִּי חֲנִינָא בֶּן אַנְטִיגְנוֹס אוֹמֵר: אֵין מַשְׁגִּיחִין עַל הַתְּיוֹמֶת כׇּל עִיקָּר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: When the mishna is referring to **the double teeth, what are the double teeth?** The area **from the double teeth and inward, and the double teeth themselves, are** considered **like the inward** part, i.e., the location of a concealed blemish, for which one may not slaughter the animal. **Rabbi Yehoshua ben Kefutzai says: One slaughters** the firstborn **only for** a blemish of **the outer** teeth **alone. Rabbi Ḥanina ben Antigonus says: One does not consider the double teeth at all.**
+**GEMARA: The Sages taught** in a *baraita*: When the mishna is referring to **the double teeth, what are the double teeth?** The area **from the double teeth and inward, and the double teeth themselves, are** considered **like the inward** part, i.e., the location of a concealed blemish, for which one may not slaughter the animal. **Rabbi Yehoshua ben Kefutzai says: One slaughters** the firstborn **only for** a blemish of **the outer** teeth **alone. Rabbi Ḥanina ben Antigonus says: One does not consider the double teeth at all.**
 
 
 ###### Bekhorot 39a:12
@@ -14619,7 +14619,7 @@ The mishna teaches: **Or that most of** the segment of **its tongue** correspond
 **מַתְנִי׳** וּמַעֲשֶׂה שֶׁהַלְּחִי הַתַּחְתּוֹן עוֹדֵף עַל הָעֶלְיוֹן, וְשָׁאַל רַבָּן גַּמְלִיאֵל לַחֲכָמִים, וְאָמְרוּ: הֲרֵי זֶה מוּם.
 
 
-**MISHNA:** **And** there was **an incident where the lower jaw** of the firstborn **protruded beyond the upper** jaw, **and Rabban Gamliel asked the Sages** for a ruling, **and they said: That is a blemish** that enables the slaughter of the firstborn.
+**MISHNA: And** there was **an incident where the lower jaw** of the firstborn **protruded beyond the upper** jaw, **and Rabban Gamliel asked the Sages** for a ruling, **and they said: That is a blemish** that enables the slaughter of the firstborn.
 
 
 ###### Bekhorot 40a:24
@@ -14688,7 +14688,7 @@ The Gemara challenges: **But** it is **with regard to** the blemishes of **a per
 **גְּמָ׳** תָּנוּ רַבָּנַן: פִּיו בָּלוּם וְרַגְלָיו מְבוּלָּמוֹת, מֵחֲמַת הָרוּחַ — אֵינוֹ מוּם, מֵחֲמַת הָעֶצֶם — הֲרֵי זֶה מוּם. אׇזְנָיו כְּפוּלוֹת, בְּחַסְחֲסוּת אַחַת — הֲרֵי זֶה מוּם, בִּשְׁתֵּי חַסְחֲסֻיוֹת — אֵינוֹ מוּם.
 
 
-**GEMARA:** **The Sages taught:** In a case where **the mouth** of a firstborn animal is **swollen, and** likewise, if **its legs are swollen,** the following distinction applies: If it is swollen **due to the wind,** i.e., it simply swelled up, **it is not a blemish.** If it is swollen **due to** a particularly large **bone, this is a blemish.** If **its ears are doubled,** in a case **where** it has **one cartilage, this is a blemish;** in a case **where** it has **two cartilages, this is not a blemish.**
+**GEMARA: The Sages taught:** In a case where **the mouth** of a firstborn animal is **swollen, and** likewise, if **its legs are swollen,** the following distinction applies: If it is swollen **due to the wind,** i.e., it simply swelled up, **it is not a blemish.** If it is swollen **due to** a particularly large **bone, this is a blemish.** If **its ears are doubled,** in a case **where** it has **one cartilage, this is a blemish;** in a case **where** it has **two cartilages, this is not a blemish.**
 
 
 ###### Bekhorot 40b:6
@@ -14732,7 +14732,7 @@ The Gemara comments: **And Rav Huna** issued his statement because **the mishna 
 **מַתְנִי׳** רַבִּי חֲנִינָא בֶּן אַנְטִיגְנוֹס אוֹמֵר: אֶת שֶׁיַּבֶּלֶת בְּעֵינָיו, וְשֶׁנִּפְגַּם עֶצֶם יָדוֹ וְרַגְלוֹ, וְשֶׁנִּפְרַק עַצְמוֹ שֶׁל פִּיו, עֵינוֹ אַחַת גְּדוֹלָה וְאַחַת קְטַנָּה, אׇזְנוֹ אַחַת גְּדוֹלָה וְאַחַת קְטַנָּה, בַּמַּרְאֶה אֲבָל לֹא בַּמִּדָּה. רַבִּי יְהוּדָה אוֹמֵר: שְׁתֵּי בֵּיצָיו, אַחַת גְּדוֹלָה כִּשְׁתַּיִם שֶׁבַּחֲבֶירְתָּהּ, וְלֹא הוֹדוּ לוֹ חֲכָמִים.
 
 
-**MISHNA:** **Rabbi Ḥanina ben Antigonus says** that these are blemished animals: One **that has a wart in its eyes; and** one **where the bone of its foreleg or hind leg was damaged; and** one **where the bone of its mouth,** i.e., its jaw, **was dislocated;** and an animal with **one of its eyes large and one small,** or **one of its ears large and one small** where the difference in size is detectable **by sight, but not** if it is detectable only **by being measured. Rabbi Yehuda says:** An animal is blemished if with regard to **its two testicles, one is as large as two of the other, but the Rabbis did not agree with his** opinion.
+**MISHNA: Rabbi Ḥanina ben Antigonus says** that these are blemished animals: One **that has a wart in its eyes; and** one **where the bone of its foreleg or hind leg was damaged; and** one **where the bone of its mouth,** i.e., its jaw, **was dislocated;** and an animal with **one of its eyes large and one small,** or **one of its ears large and one small** where the difference in size is detectable **by sight, but not** if it is detectable only **by being measured. Rabbi Yehuda says:** An animal is blemished if with regard to **its two testicles, one is as large as two of the other, but the Rabbis did not agree with his** opinion.
 
 
 ###### Bekhorot 40b:10
@@ -14856,7 +14856,7 @@ The mishna teaches: Or **one of its ears** is **large** and one is small, which 
 **מַתְנִי׳** עַל אֵלּוּ מוּמִין שׁוֹחֲטִין אֶת הַבְּכוֹר, וּפְסוּלֵי הַמּוּקְדָּשִׁין נִפְדִּין עֲלֵיהֶן.
 
 
-**MISHNA:** **For these blemishes** enumerated in the previous *mishnayot*, **one slaughters the firstborn** outside the Temple **and disqualified consecrated** animals **may be redeemed on their account.**
+**MISHNA: For these blemishes** enumerated in the previous *mishnayot*, **one slaughters the firstborn** outside the Temple **and disqualified consecrated** animals **may be redeemed on their account.**
 
 
 ###### Bekhorot 41a:3
@@ -14889,7 +14889,7 @@ The mishna teaches: Or **one of its ears** is **large** and one is small, which 
 **מַתְנִי׳** וְאֵלּוּ שֶׁאֵין שׁוֹחֲטִין עֲלֵיהֶן, לֹא בַּמִּקְדָּשׁ וְלֹא בַּמְּדִינָה: חֲוַורְוָר, וְהַמַּיִם שֶׁאֵין קְבוּעִין, וְחוּטִין הַפְּנִימִיּוֹת שֶׁנִּפְגְּמוּ — אֲבָל לֹא שֶׁנֶּעֶקְרוּ, וּבַעַל גָּרָב, וּבַעַל יַבֶּלֶת, וּבַעַל חֲזָזִית, זָקֵן, וְחוֹלֶה, וּמְזוֹהָם, וְשֶׁנֶּעֶבְדָה בּוֹ עֲבֵירָה, וְשֶׁהֵמִית אָדָם — עַל פִּי עֵד אֶחָד אוֹ עַל פִּי הַבְּעָלִים.
 
 
-**MISHNA:** **And these** are the blemishes **that one does not slaughter** the firstborn **due to them, neither in the Temple nor in** the rest of **the country: Pale spots** on the eye **and tears** streaming from the eye **that are not constant; and internal gums that were damaged but that were not extracted; and** an animal **with boils** that are moist inside and out **[*garav*]; and** an animal **with warts; and** an animal **with boils [*ḥazazit*];** and **an old or sick** animal, **or** one with **a foul odor; and** one **with which a transgression was performed,** e.g., it copulated with a person or was the object of bestiality; **and** one **that killed a person.** In these latter two cases, the act of bestiality or killing became known **on the basis** of the testimony **of one witness or on the basis of the owner.**
+**MISHNA: And these** are the blemishes **that one does not slaughter** the firstborn **due to them, neither in the Temple nor in** the rest of **the country: Pale spots** on the eye **and tears** streaming from the eye **that are not constant; and internal gums that were damaged but that were not extracted; and** an animal **with boils** that are moist inside and out **[*garav*]; and** an animal **with warts; and** an animal **with boils [*ḥazazit*];** and **an old or sick** animal, **or** one with **a foul odor; and** one **with which a transgression was performed,** e.g., it copulated with a person or was the object of bestiality; **and** one **that killed a person.** In these latter two cases, the act of bestiality or killing became known **on the basis** of the testimony **of one witness or on the basis of the owner.**
 
 
 ###### Bekhorot 41a:6
@@ -15968,7 +15968,7 @@ The Gemara responds: **Rav Shimi bar Ḥiyya already raised this contradiction t
 **מַתְנִי׳** הֶחָרוּם פָּסוּל. אֵיזֶהוּ חָרוּם? הַכּוֹחֵל שְׁתֵּי עֵינָיו כְּאַחַת. שְׁתֵּי עֵינָיו לְמַעְלָה, וּשְׁתֵּי עֵינָיו לְמַטָּה, עֵינוֹ אַחַת לְמַעְלָה וְעֵינוֹ אַחַת לְמַטָּה, רוֹאֶה אֶת הַחֶדֶר וְאֶת הָעֲלִיָּיה כְּאֶחָד, סָכֵי שֶׁמֶשׁ, וְהַזַּגְדָּן, וְהַצַּיְרָן, וְשֶׁנָּשְׁרוּ רִיסֵי עֵינָיו — פָּסוּל מִפְּנֵי מַרְאִית הָעַיִן.
 
 
-**MISHNA:** **The *ḥarum* is disqualified** from performing the Temple service. **What is a *ḥarum*?** It is **one who** can **paint both of his eyes as one,** with one brushstroke, because he has a sunken nose. If **both of one’s eyes** are **above or both of his eyes** are **below;** or if **one of his eyes** is **above and one of his eyes** is **below;** or if both eyes are in the proper place but **he sees** both **the room** on the ground floor **and the upper story as one,** at the same time; and likewise those unable to **look at the sun; and one whose eyes are different; and one whose eyes tear constantly,** these are disqualified from performing the Temple service. **And one whose eyelashes have fallen out** is **disqualified** from performing the Temple service **due to the appearance** of a blemish. Unlike the others listed in this mishna, who are disqualified by Torah law, one with this condition is not disqualified by Torah law. Rather, the Sages issued a decree prohibiting a priest with such a condition to perform the Temple service.
+**MISHNA: The *ḥarum* is disqualified** from performing the Temple service. **What is a *ḥarum*?** It is **one who** can **paint both of his eyes as one,** with one brushstroke, because he has a sunken nose. If **both of one’s eyes** are **above or both of his eyes** are **below;** or if **one of his eyes** is **above and one of his eyes** is **below;** or if both eyes are in the proper place but **he sees** both **the room** on the ground floor **and the upper story as one,** at the same time; and likewise those unable to **look at the sun; and one whose eyes are different; and one whose eyes tear constantly,** these are disqualified from performing the Temple service. **And one whose eyelashes have fallen out** is **disqualified** from performing the Temple service **due to the appearance** of a blemish. Unlike the others listed in this mishna, who are disqualified by Torah law, one with this condition is not disqualified by Torah law. Rather, the Sages issued a decree prohibiting a priest with such a condition to perform the Temple service.
 
 
 ###### Bekhorot 43b:18
@@ -15979,7 +15979,7 @@ The Gemara responds: **Rav Shimi bar Ḥiyya already raised this contradiction t
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״חָרוּם״ — שֶׁחוֹטְמוֹ שָׁקוּעַ, חוֹטְמוֹ סוֹלֵד, חוֹטְמוֹ בּוֹלֵם, חוֹטְמוֹ נוֹטֵף, מִנַּיִן? תַּלְמוּד לוֹמַר: ״אוֹ חָרוּם״. רַבִּי יוֹסֵי אוֹמֵר: אֵין ״חָרוּם״ אֶלָּא הַכּוֹחֵל שְׁתֵּי עֵינָיו כְּאַחַת. אָמְרוּ לוֹ: הִפְלַגְתָּ,
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: When it is stated that **a *ḥarum*** is considered a blemished priest (Leviticus 21:18), this is referring to a priest **whose nose is sunk.** If **his nose retreats,** i.e., it is very short and contracted upward, or if **his nose** is **blocked,** or if **his nose** is so long that it **droops, from where** is it derived that he is considered blemished? **The** same **verse states: “Or a *ḥarum*.”** The term “or” serves to include all blemishes of the nose. **Rabbi Yosei says: A *ḥarum* is only one who** can **paint both of his eyes as one. They said to him: You have gone** too **far** in limiting your definition of a *ḥarum*.
+**GEMARA: The Sages taught** in a *baraita*: When it is stated that **a *ḥarum*** is considered a blemished priest (Leviticus 21:18), this is referring to a priest **whose nose is sunk.** If **his nose retreats,** i.e., it is very short and contracted upward, or if **his nose** is **blocked,** or if **his nose** is so long that it **droops, from where** is it derived that he is considered blemished? **The** same **verse states: “Or a *ḥarum*.”** The term “or” serves to include all blemishes of the nose. **Rabbi Yosei says: A *ḥarum* is only one who** can **paint both of his eyes as one. They said to him: You have gone** too **far** in limiting your definition of a *ḥarum*.
 
 
 
@@ -16147,7 +16147,7 @@ The Sages taught in a *baraita*: **The *zadir*, and the *lupin*, and the *tamir*
 **גְּמָ׳** אָמַר רַב: מֹשֶׁה רַבֵּינוּ עֶשֶׂר אַמּוֹת הָיָה, שֶׁנֶּאֱמַר: ״וַיִּפְרֹשׂ אֶת הָאֹהֶל עַל הַמִּשְׁכָּן״, מִי פְּרָשׂוֹ? מֹשֶׁה רַבֵּינוּ פְּרָשׂוֹ, וּכְתִיב: ״עֶשֶׂר אַמּוֹת אוֹרֶךְ הַקָּרֶשׁ״.
 
 
-**GEMARA:** **Rav says: Moses, our teacher, was ten *ammot*** tall, **as it is stated: “And he spread the tent over the Tabernacle”** (Exodus 40:19). **Who spread** the tent over the Tabernacle? **Moses, our teacher, spread it, and it is written** with regard to the height of the Tabernacle: **“Ten *ammot* shall be the length of a board”** (Exodus 26:16). Moses must have been at least as tall as the Tabernacle itself for him to have spread the tent over it.
+**GEMARA: Rav says: Moses, our teacher, was ten *ammot*** tall, **as it is stated: “And he spread the tent over the Tabernacle”** (Exodus 40:19). **Who spread** the tent over the Tabernacle? **Moses, our teacher, spread it, and it is written** with regard to the height of the Tabernacle: **“Ten *ammot* shall be the length of a board”** (Exodus 26:16). Moses must have been at least as tall as the Tabernacle itself for him to have spread the tent over it.
 
 
 ###### Bekhorot 44a:16
@@ -16483,7 +16483,7 @@ If there was **an extra** appendage **on his hands and on his feet, six on each*
 **גְּמָ׳** תָּנוּ רַבָּנַן: שֶׁבֶר רָגֶל — אֵין לִי אֶלָּא שֶׁבֶר רֶגֶל, מִנַּיִן לְרַבּוֹת הַקִּישָׁן וְהָעִיקֵּל וְהַקִּילְבָּן? תַּלְמוּד לוֹמַר: ״אוֹ שֶׁבֶר רָגֶל״. תָּנָא: בַּעַל הַקִּיפִּין וְהַשּׁוּפְנָר. אָמַר רַבִּי חִיָּיא בַּר אַבָּא אָמַר רַבִּי יוֹחָנָן: בַּעַל הַפִּיקִּין — שֶׁיֵּשׁ לוֹ כְּסָתוֹת הַרְבֵּה, שׁוּפְנָר — שֶׁאֵין לוֹ כְּסָתוֹת כׇּל עִיקָּר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: From the verse that states: **“Broken-footed”** (Leviticus 21:19), **I have** derived **only** that **a broken leg** disqualifies a priest from performing the Temple service. **From where** do I derive **to include** that **the *kishan*,** i.e., one who knocks his ankles or his knees together; **the *ikkel*; and the *kilvan*** are disqualified as well? **The** same **verse states: “Or broken-footed.”** The term “or” serves to include all blemishes of the leg. It was also **taught** in a *baraita*: **A *ba’al hakippin* and the *shufnar*** are blemished. **Rabbi Ḥiyya bar Abba says** that **Rabbi Yoḥanan says: A *ba’al happikin*** is one **who has large protuberances** on his leg, while **a *shufnar*** is one **who has no protuberances at all.**
+**GEMARA: The Sages taught** in a *baraita*: From the verse that states: **“Broken-footed”** (Leviticus 21:19), **I have** derived **only** that **a broken leg** disqualifies a priest from performing the Temple service. **From where** do I derive **to include** that **the *kishan*,** i.e., one who knocks his ankles or his knees together; **the *ikkel*; and the *kilvan*** are disqualified as well? **The** same **verse states: “Or broken-footed.”** The term “or” serves to include all blemishes of the leg. It was also **taught** in a *baraita*: **A *ba’al hakippin* and the *shufnar*** are blemished. **Rabbi Ḥiyya bar Abba says** that **Rabbi Yoḥanan says: A *ba’al happikin*** is one **who has large protuberances** on his leg, while **a *shufnar*** is one **who has no protuberances at all.**
 
 
 ###### Bekhorot 45a:5
@@ -16794,7 +16794,7 @@ The Gemara responds: The mishna is referring to a case where one became drunk **
 **מַתְנִי׳** אֵלּוּ כְּשֵׁרִין בָּאָדָם וּפְסוּלִין בַּבְּהֵמָה: אוֹתוֹ וְאֶת בְּנוֹ, טְרֵיפָה, וְיוֹצֵא דּוֹפֶן, וְשֶׁנֶּעֶבְדָה בָּהֶן עֲבֵירָה, וְשֶׁהֵמִית אֶת הָאָדָם.
 
 
-**MISHNA:** **These** flaws **do not disqualify a person** from performing the Temple service, **but** they do **disqualify an animal** from being sacrificed: An animal whose mother or offspring were slaughtered that day, as slaughtering it would violate the prohibition against slaughtering the animal **itself and its offspring** on the same day; **a *tereifa*;** one **born by caesarean section;** one **with which a transgression** of bestiality **was performed; and one that killed a person.**
+**MISHNA: These** flaws **do not disqualify a person** from performing the Temple service, **but** they do **disqualify an animal** from being sacrificed: An animal whose mother or offspring were slaughtered that day, as slaughtering it would violate the prohibition against slaughtering the animal **itself and its offspring** on the same day; **a *tereifa*;** one **born by caesarean section;** one **with which a transgression** of bestiality **was performed; and one that killed a person.**
 
 
 ###### Bekhorot 45b:12
@@ -16937,7 +16937,7 @@ The Gemara persists: **This works out well according to the one who says** that 
 מַתְנִי׳ **יֵשׁ בְּכוֹר לַנַּחֲלָה**, וְאֵינוֹ בְּכוֹר לַכֹּהֵן; בְּכוֹר לִכְהֵן, וְאֵינוֹ בְּכוֹר לַנַּחֲלָה; בְּכוֹר לַנַּחֲלָה וְלַכֹּהֵן, וְיֵשׁ שֶׁאֵינוֹ בְּכוֹר לֹא לַנַּחֲלָה וְלֹא לַכֹּהֵן.
 
 
-**MISHNA:** **There is** a son who is **a firstborn with regard to inheritance but is not a firstborn with regard to** the requirement of redemption from **a priest.** There is another who is **a firstborn with regard to** redemption from **a priest but is not a firstborn with regard to inheritance.** There is another who is **a firstborn with regard to inheritance and with regard to** redemption from **a priest. And there is** another **who is not a firstborn** at all, **neither with regard to inheritance nor with regard to** redemption from **a priest.**
+**MISHNA: There is** a son who is **a firstborn with regard to inheritance but is not a firstborn with regard to** the requirement of redemption from **a priest.** There is another who is **a firstborn with regard to** redemption from **a priest but is not a firstborn with regard to inheritance.** There is another who is **a firstborn with regard to inheritance and with regard to** redemption from **a priest. And there is** another **who is not a firstborn** at all, **neither with regard to inheritance nor with regard to** redemption from **a priest.**
 
 
 ###### Bekhorot 46a:6
@@ -17017,7 +17017,7 @@ In the case of **one who had sons and married a woman who had not given birth;**
 **גְּמָ׳** אָמַר שְׁמוּאֵל: אֵין הָרֹאשׁ פּוֹטֵר בִּנְפָלִים.
 
 
-**GEMARA:** **Shmuel says:** In a case where **the head** of a fetus emerged and then went back into the womb, the offspring is not considered to have been born and **does not exempt** the next fetus from the obligation of redemption of the firstborn, e.g., if its twin brother was born first. Shmuel says this *halakha* specifically **in** a case of **miscarriage,** i.e., where the fetus whose head emerged was a stillborn and the one that was eventually born first is a viable offspring. But in a case where both are viable offspring, the emergence of the head is considered birth.
+**GEMARA: Shmuel says:** In a case where **the head** of a fetus emerged and then went back into the womb, the offspring is not considered to have been born and **does not exempt** the next fetus from the obligation of redemption of the firstborn, e.g., if its twin brother was born first. Shmuel says this *halakha* specifically **in** a case of **miscarriage,** i.e., where the fetus whose head emerged was a stillborn and the one that was eventually born first is a viable offspring. But in a case where both are viable offspring, the emergence of the head is considered birth.
 
 
 ###### Bekhorot 46b:2
@@ -17540,7 +17540,7 @@ If **they were not** initially **recognized and were ultimately intermingled, ea
 **מַתְנִי׳** אֵי זֶהוּ בְּכוֹר לַנַּחֲלָה וְלַכֹּהֵן? הַמַּפֶּלֶת שַׁפִּיר מָלֵא מַיִם, מָלֵא דָּם, מְלֵא גְּנִינִין, הַמַּפֶּלֶת כְּמִין דָּגִים וַחֲגָבִים שְׁקָצִים וּרְמָשִׂים, וְהַמַּפֶּלֶת לְיוֹם אַרְבָּעִים — הַבָּא אַחֲרֵיהֶם בְּכוֹר לַנַּחֲלָה וּלְכֹהֵן.
 
 
-**MISHNA:** **Which is** the offspring **that is a firstborn** both **with regard to inheritance and with regard to** redemption from **a priest?** In the case of a woman **who miscarried a gestational sac full of water,** or one **full of blood,** or one **full of pieces of flesh;** or one **who miscarries** a mass **resembling a fish, or grasshoppers,** or **repugnant creatures, or creeping animals, or** one **who miscarries on the fortieth day** after conception, **the** son **who follows** any of **them is a firstborn with regard to inheritance and with regard to** redemption from **a priest.**
+**MISHNA: Which is** the offspring **that is a firstborn** both **with regard to inheritance and with regard to** redemption from **a priest?** In the case of a woman **who miscarried a gestational sac full of water,** or one **full of blood,** or one **full of pieces of flesh;** or one **who miscarries** a mass **resembling a fish, or grasshoppers,** or **repugnant creatures, or creeping animals, or** one **who miscarries on the fortieth day** after conception, **the** son **who follows** any of **them is a firstborn with regard to inheritance and with regard to** redemption from **a priest.**
 
 
 ###### Bekhorot 47b:12
@@ -18496,7 +18496,7 @@ Second **tithe** may not be redeemed with items of equivalent value, **as it is 
 **מַתְנִי׳** אֵין פּוֹדִין לֹא בַּעֲבָדִים, וְלֹא בִּשְׁטָרוֹת, וְלֹא בְּקַרְקָעוֹת, וְלֹא בְּהֶקְדֵּשׁוֹת. כָּתַב לְכֹהֵן שֶׁהוּא חַיָּיב לִיתֵּן חֲמִשָּׁה סְלָעִים — חַיָּיב לִיתֵּן לוֹ, וּבְנוֹ אֵינוֹ פָּדוּי. לְפִיכָךְ, אִם רָצָה הַכֹּהֵן לִיתֵּן לוֹ בְּמַתָּנָה — רַשַּׁאי.
 
 
-**MISHNA:** **One may not redeem** his firstborn son, **neither with** Canaanite **slaves, nor with** promissory **notes, nor with land, nor with consecrated items.** If the father **wrote** a promissory note **to the priest that he is obligated to give** him **five *sela*** coins, the father is **obligated to give** them **to him but his son is not redeemed. Therefore, if the priest wished to give** back the five *sela* coins **to him as a gift** he is **permitted** to do so.
+**MISHNA: One may not redeem** his firstborn son, **neither with** Canaanite **slaves, nor with** promissory **notes, nor with land, nor with consecrated items.** If the father **wrote** a promissory note **to the priest that he is obligated to give** him **five *sela*** coins, the father is **obligated to give** them **to him but his son is not redeemed. Therefore, if the priest wished to give** back the five *sela* coins **to him as a gift** he is **permitted** to do so.
 
 
 ###### Bekhorot 51a:8
@@ -18774,7 +18774,7 @@ The Gemara relates that **Rabbi Ḥanina,** a priest, **was accustomed** to **ta
 **מַתְנִי׳** הַבְּכוֹר נוֹטֵל פִּי שְׁנַיִם בְּנִכְסֵי הָאָב, וְאֵינוֹ נוֹטֵל פִּי שְׁנַיִם בְּנִכְסֵי הָאֵם, וְאֵינוֹ נוֹטֵל בַּשֶּׁבַח, וְלֹא בְּרָאוּי כִּבְמוּחְזָק.
 
 
-**MISHNA:** **The firstborn** son **takes a double** portion, i.e., twice the portion taken by the other sons, **when** inheriting **the property of the father, but he does not take twice** the portion **when** inheriting **the property of the mother. And neither does he take** twice the portion **in** any **enhancement** of the value of the property after the death of the father, **nor** does he take twice the portion **in** property **due** the father, **as** he does **in** property the father **possessed.**
+**MISHNA: The firstborn** son **takes a double** portion, i.e., twice the portion taken by the other sons, **when** inheriting **the property of the father, but he does not take twice** the portion **when** inheriting **the property of the mother. And neither does he take** twice the portion **in** any **enhancement** of the value of the property after the death of the father, **nor** does he take twice the portion **in** property **due** the father, **as** he does **in** property the father **possessed.**
 
 
 
@@ -18901,7 +18901,7 @@ With regard to the repetition of the statement: **Nor** does he take twice the p
 **מַתְנִי׳** וְאֵלּוּ שֶׁאֵין חוֹזְרִין בַּיּוֹבֵל — הַבְּכוֹרָה, וְהַיּוֹרֵשׁ אֶת אִשְׁתּוֹ, וְהַמְיַיבֵּם אֶת אֵשֶׁת אָחִיו.
 
 
-**MISHNA:** **And these** are the people **whose** properties, unlike an ancestral field, **do not return** to their original owners **in the Jubilee** Year: The firstborn who inherited his father’s property by the right of **primogeniture** need not return the extra portion for redistribution among the brothers; **and one who inherits his wife’s** property need not return it to her family; **and one who consummates the levirate marriage with the wife of his brother** and gains the right to his brother’s property need not return it for redistribution among the brothers.
+**MISHNA: And these** are the people **whose** properties, unlike an ancestral field, **do not return** to their original owners **in the Jubilee** Year: The firstborn who inherited his father’s property by the right of **primogeniture** need not return the extra portion for redistribution among the brothers; **and one who inherits his wife’s** property need not return it to her family; **and one who consummates the levirate marriage with the wife of his brother** and gains the right to his brother’s property need not return it for redistribution among the brothers.
 
 
 ###### Bekhorot 52b:4
@@ -19950,7 +19950,7 @@ The Gemara notes: **And** this statement **of** Shmuel’s, that the additional 
 **מַתְנִי׳** הַלּוֹקֵחַ, אוֹ שֶׁנִּיתַּן לוֹ בְּמַתָּנָה — פָּטוּר מִמַּעְשַׂר בְּהֵמָה.
 
 
-**MISHNA:** **One who purchases** an animal **or** has an animal **that was given to him as a gift** is **exempt from** separating **animal tithe.**
+**MISHNA: One who purchases** an animal **or** has an animal **that was given to him as a gift** is **exempt from** separating **animal tithe.**
 
 
 ###### Bekhorot 55b:10
@@ -20198,7 +20198,7 @@ The mishna clarifies: If the brothers **acquired** the animals through inheritan
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״יִהְיֶה לְךָ״ — וְלֹא שֶׁל שׁוּתָּפוּת. יָכוֹל אֲפִילּוּ קָנוּ בִּתְפִיסַת הַבַּיִת? תַּלְמוּד לוֹמַר: ״יִהְיֶה״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: The verse states: “That you shall set apart for the Lord all that opens the womb; every firstborn male that emerges from an animal that **shall be yours** belongs to the Lord” (Exodus 13:12). This teaches that the obligation of animal tithe applies only to an animal that belongs to you, i.e., to one owner, **but not** to an animal owned **by partners.** One **might** have thought that the obligation of the tithe does not apply to the animal **even if** brothers **acquired** the animals through inheritance **from** the property in **the possession of** their father’s **house.** Therefore, the **verse states: “Shall be,”** to include animals acquired through inheritance in the obligation of animal tithe.
+**GEMARA: The Sages taught** in a *baraita*: The verse states: “That you shall set apart for the Lord all that opens the womb; every firstborn male that emerges from an animal that **shall be yours** belongs to the Lord” (Exodus 13:12). This teaches that the obligation of animal tithe applies only to an animal that belongs to you, i.e., to one owner, **but not** to an animal owned **by partners.** One **might** have thought that the obligation of the tithe does not apply to the animal **even if** brothers **acquired** the animals through inheritance **from** the property in **the possession of** their father’s **house.** Therefore, the **verse states: “Shall be,”** to include animals acquired through inheritance in the obligation of animal tithe.
 
 
 ###### Bekhorot 56b:10
@@ -20399,7 +20399,7 @@ The Gemara **raises an objection** from a *baraita* against the opinion that the
 **מַתְנִי׳** הַכֹּל נִכְנָסִין לַדִּיר לְהִתְעַשֵּׂר, חוּץ מִן כִּלְאַיִם, וּטְרֵפָה, וְיוֹצֵא דּוֹפֶן, וּמְחוּסַּר זְמַן, וְהַיָּתוֹם. וְאֵיזֶהוּ יָתוֹם? כֹּל שֶׁמֵּתָה אִמָּהּ שֶׁנִּשְׁחֲטָה וְאַחַר כָּךְ יָלְדָה. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: אֲפִילּוּ נִשְׁחֲטָה אִמָּהּ וְהַשֶּׁלַח קַיָּים — אֵין זֶה יָתוֹם.
 
 
-**MISHNA:** **All** cattle, sheep, and goats **enter the pen to be tithed, except for** an animal crossbred **from diverse kinds,** e.g., a hybrid of a goat and a sheep; **a *tereifa*;** an animal **born by caesarean section;** one **whose time has not yet** arrived, i.e., that is younger than eight days old, which is when animals become eligible for sacrifice; **and an orphan. And what is an orphan?** It is **any** animal **whose mother died** or **was slaughtered** while giving birth to it **and thereafter** completed **giving birth** to it. **Rabbi Yehoshua says: Even if its mother was slaughtered but its hide exists** at birth, i.e., if the mother’s hide is present after the birth, **this is not an orphan.**
+**MISHNA: All** cattle, sheep, and goats **enter the pen to be tithed, except for** an animal crossbred **from diverse kinds,** e.g., a hybrid of a goat and a sheep; **a *tereifa*;** an animal **born by caesarean section;** one **whose time has not yet** arrived, i.e., that is younger than eight days old, which is when animals become eligible for sacrifice; **and an orphan. And what is an orphan?** It is **any** animal **whose mother died** or **was slaughtered** while giving birth to it **and thereafter** completed **giving birth** to it. **Rabbi Yehoshua says: Even if its mother was slaughtered but its hide exists** at birth, i.e., if the mother’s hide is present after the birth, **this is not an orphan.**
 
 
 ###### Bekhorot 57a:7
@@ -20936,7 +20936,7 @@ Rava said he takes one of the animals born in Elul as the tithe. The Gemara asks
 **מַתְנִי׳** בְּאֵי זֶה צַד מְעַשְּׂרִין? כּוֹנְסָן לַדִּיר, וְעוֹשֶׂה לָהֶם פֶּתַח קָטָן כְּדֵי שֶׁלֹּא יְהוּ שְׁנַיִם יְכוֹלִין לָצֵאת כְּאֶחָת, וּמוֹנִין: אֶחָד, שְׁנַיִם, שְׁלֹשָׁה, אַרְבָּעָה, חֲמִשָּׁה, שִׁשָּׁה, שִׁבְעָה, שְׁמוֹנָה, תִּשְׁעָה, וְהַיּוֹצֵא עֲשִׂירִי סוֹקֵר בְּסִיקְרָא וְאוֹמֵר: ״הֲרֵי זֶה מַעֲשֵׂר״. לֹא סְקָרוֹ בְּסִיקְרָא, וְלֹא מְנָאָן בַּשֵּׁבֶט, אוֹ שֶׁמְּנָאָן רְבוּצִים אוֹ עוֹמְדִים — הֲרֵי אֵלּוּ מִתְעַשְּׂרִין.
 
 
-**MISHNA:** **In what manner does one tithe** the animals? **He gathers them in a pen and provides them with a small,** i.e., narrow, **opening, so that two** animals **will not be able to emerge together. And he counts** the animals as they emerge: **One, two, three, four, five, six, seven, eight, nine; and he paints** the animal **that emerges tenth with red paint and declares: This is tithe.** Even if **he did not paint it with red paint, or if he did not count** the animals **with a rod** in accordance with the verse: “Whatever passes under the rod, the tenth shall be sacred to the Lord” (Leviticus 27:32), **or if he counted** the animals when they were **prone or standing** in place and did not make them pass through a narrow opening, **these** animals **are tithed** after the fact.
+**MISHNA: In what manner does one tithe** the animals? **He gathers them in a pen and provides them with a small,** i.e., narrow, **opening, so that two** animals **will not be able to emerge together. And he counts** the animals as they emerge: **One, two, three, four, five, six, seven, eight, nine; and he paints** the animal **that emerges tenth with red paint and declares: This is tithe.** Even if **he did not paint it with red paint, or if he did not count** the animals **with a rod** in accordance with the verse: “Whatever passes under the rod, the tenth shall be sacred to the Lord” (Leviticus 27:32), **or if he counted** the animals when they were **prone or standing** in place and did not make them pass through a narrow opening, **these** animals **are tithed** after the fact.
 
 
 ###### Bekhorot 58b:5
@@ -20958,7 +20958,7 @@ But **if he had one hundred** animals **and he took ten** as tithe, or if he had
 **גְּמָ׳** תָּנוּ רַבָּנַן: בְּאֵי זֶה צַד מְעַשֵּׂר? כּוֹנְסָן לַדִּיר, וְעוֹשֶׂה לָהֶם פֶּתַח קָטָן כְּדֵי שֶׁלֹּא יְהוּ שְׁנַיִם יְכוֹלִין לָצֵאת כְּאֶחָד, אִימּוֹתֵיהֶם מִבַּחוּץ וְהֵם מִבִּפְנִים, וְגוֹעוֹת, וְיוֹצְאוֹת לִקְרַאת אִמָּן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **In what manner does** one **tithe** his animals? **He gathers them in a pen and provides them with a small,** i.e., narrow, **opening so that two** animals **will not be able to emerge together. The mothers** of those animals stand **outside, and** the newborn animals to be tithed **are inside** the pen. **And** the mothers **bleat and** the young ones **emerge toward their mothers.**
+**GEMARA: The Sages taught** in a *baraita*: **In what manner does** one **tithe** his animals? **He gathers them in a pen and provides them with a small,** i.e., narrow, **opening so that two** animals **will not be able to emerge together. The mothers** of those animals stand **outside, and** the newborn animals to be tithed **are inside** the pen. **And** the mothers **bleat and** the young ones **emerge toward their mothers.**
 
 
 ###### Bekhorot 58b:7
@@ -21418,7 +21418,7 @@ If he mistakenly **called** the **ninth: Tenth, and** the **tenth: Ninth, and th
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: מְנָאָן זוּגוֹת זוּגוֹת, קִינְטָרִין קִינְטָרִין — עֲשִׂירִי לְמִנְיָנוֹ הוּא קָדוֹשׁ.
 
 
-**GEMARA:** **Rabbi Yoḥanan says:** If one **counted** the animals **pair by pair,** i.e., he called the first pair: One, and the second pair: Two, and so on, or if one counted them **hundred [*kinteran*]** by **hundred,** the **tenth** according **to his number is sanctified.**
+**GEMARA: Rabbi Yoḥanan says:** If one **counted** the animals **pair by pair,** i.e., he called the first pair: One, and the second pair: Two, and so on, or if one counted them **hundred [*kinteran*]** by **hundred,** the **tenth** according **to his number is sanctified.**
 
 
 ###### Bekhorot 60a:11

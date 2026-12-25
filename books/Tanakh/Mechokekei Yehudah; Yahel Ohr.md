@@ -2152,7 +2152,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Introduction/r/267](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Introduction/r/267)
 
 
-23) השלישי מאותיות **אהו״י** הוא **ו״ו**במלואו, והוא כפול בשני ווי״ן.
+23) השלישי מאותיות **אהו״י** הוא **ו״ו** במלואו, והוא כפול בשני ווי״ן.
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Introduction 268
@@ -43170,7 +43170,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/2:202:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/2:202:1)
 
 
-(רב) מלת **אם**חסרה בכל הספרים והדפוסים שראיתי, אך אנכי כן הגהתי, וכן צריך להיות בבירור (רי"ר):
+(רב) מלת **אם** חסרה בכל הספרים והדפוסים שראיתי, אך אנכי כן הגהתי, וכן צריך להיות בבירור (רי"ר):
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 2:203:1
@@ -107304,7 +107304,7 @@ Version (He): Piotrkow, 1907-1911 (Segments: 14298, License: Public Domain)
 [https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/33:147:1](https://torahapp.org/share/book/Mechokekei%20Yehudah%3B%20Yahel%20Ohr/s/Exodus/r/33:147:1)
 
 
-(קמז) חוץ מהשמש והירח פי' כשיתחברו יעלו לכ"ו דרכים, שיש חמש חיבורים בהם, המחברת הראשונה **שצמנך** הרי היא על דרך האחד, ומחברת השנית היא על עשרה דרכים כזה **שצ שמ שנ שך צמ צנ צך מנ מך נך**, הרי עשרה דרכים במחברת השני אותיות, ומחברת ג' היא שלשה אותיות יש להם ג"כ עשרה דרכים **שצמ שצג שצך שמנ שמך שנך צמך צמג צנך מנך** ומחברת הד' מתחברת על חמש דרכים כזה **שצמן שצמך**   **שצנך שמנך צמנך**, הרי חמשה דרכים, בין הכל כ"ו דרכים:
+(קמז) חוץ מהשמש והירח פי' כשיתחברו יעלו לכ"ו דרכים, שיש חמש חיבורים בהם, המחברת הראשונה **שצמנך** הרי היא על דרך האחד, ומחברת השנית היא על עשרה דרכים כזה **שצ שמ שנ שך צמ צנ צך מנ מך נך**, הרי עשרה דרכים במחברת השני אותיות, ומחברת ג' היא שלשה אותיות יש להם ג"כ עשרה דרכים **שצמ שצג שצך שמנ שמך שנך צמך צמג צנך מנך** ומחברת הד' מתחברת על חמש דרכים כזה **שצמן שצמך   שצנך שמנך צמנך**, הרי חמשה דרכים, בין הכל כ"ו דרכים:
 
 
 ###### Mechokekei Yehudah; Yahel Ohr, Exodus 33:148:1

@@ -4117,7 +4117,7 @@ Version (He): Vilna Edition (Segments: 532, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Menachot/r/13a:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Menachot/r/13a:9)
 
 
-**** משמע שאם היו נותנין אודרא של נסיון ביורה פסלה כולה משום כליל תכלת שיהא כל עיקר מראה החלזון בצמר שלא יהא דבר אחר צבוע בה מתחלה:
+משמע שאם היו נותנין אודרא של נסיון ביורה פסלה כולה משום כליל תכלת שיהא כל עיקר מראה החלזון בצמר שלא יהא דבר אחר צבוע בה מתחלה:
 
 
 ###### Nimukei Yosef on Menachot 13a:10

@@ -1391,7 +1391,7 @@ because **he neglected to put in the necessary time and labor for engaging in th
 יט) ובכל, המתבאר עד הנה, הסרתי תלונה גדולה, ממה שתמהים על דברי הרח"ו ז"ל, בהקדמתו על שער הקדמות מהאריז"ל, וכן נדפס בתואר הקדמה על ספר העץ חיים. וזה לשונו:
 
 
-**19. With all that has been explained to this point, I have removed a great complaint that is** frequently **expressed against the words of Rabbi Ḥayyim Vital (of blessed memory) in his introduction to the Arizal’s *Sha’ar Hakdamot*, and which is also published as a preface to the book** ***Etz Ḥayyim* (published in Jerusalem, 1910),** where **he states the following:**
+**19. With all that has been explained to this point, I have removed a great complaint that is** frequently **expressed against the words of Rabbi Ḥayyim Vital (of blessed memory) in his introduction to the Arizal’s *Sha’ar Hakdamot*, and which is also published as a preface to the book *Etz Ḥayyim* (published in Jerusalem, 1910),** where **he states the following:**
 
 
 ###### Talmud Eser HaSefirot, Introduction 70
@@ -1689,7 +1689,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 חלק א' - הוא הנקרא "סתרי תורה", שאסור לגלותם, זולת ברמיזה, מפי חכם מקובל, למקבל מבין מדעתו. ומעשה מרכבה ומעשה בראשית, שייכים ג"כ לחלק הזה. וחכמי הזוהר, מכנים החלק הזה, בשם "ג' ספירות ראשונות. כתר, חכמה, בינה". ומכונה ג"כ בשם "ראש הפרצוף".
 
 
-**The first is called the secrets of the Torah, which it is forbidden to reveal other than by means of allusion, directly from a Kabbala scholar to a recipient who can understand** the topic **of his own accord. The Design of the** Divine **Chariot** [*ma’aseh merkava*] **and the Act of Creation** [*ma’aseh bereshit*] **also belong to the part** of the secrets of the Torah. **The Sages of the *Zohar* call this part the** **first three** ***sefirot*****:** ***Keter*****,** ***Ḥokhma*****,** and ***Bina*****, and it is also called the** **head** **of the** ***partzuf*****.**
+**The first is called the secrets of the Torah, which it is forbidden to reveal other than by means of allusion, directly from a Kabbala scholar to a recipient who can understand** the topic **of his own accord. The Design of the** Divine **Chariot** [*ma’aseh merkava*] **and the Act of Creation** [*ma’aseh bereshit*] **also belong to the part** of the secrets of the Torah. **The Sages of the *Zohar* call this part the first three *sefirot*: *Keter*, *Ḥokhma*,** and ***Bina*, and it is also called the head of the *partzuf*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 97
@@ -1700,7 +1700,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 חלק שני - הוא הנקרא "טעמי תורה", שמותר לגלותם, וגם מצוה גדולה לגלותם. ונקרא בזוהר בשם "ז' ספירות תחתוניות של הפרצוף". ומכונה ג"כ בשם "גוף של הפרצוף". כי בכל פרצוף ופרצוף דקדושה, יש בו עשר ספירות, הנקראות: כתר, חכמה, בינה, חסד, גבורה, תפארת, נצח, הוד, יסוד, מלכות. שג' ספירות הראשונות מהם, מכונות "ראש הפרצוף". וז' ספירות התחתוניות, מכונות בשם "גוף הפרצוף".
 
 
-**The second part is called the reasons of the Torah, which it is permitted to reveal, and it is even a great mitzva to reveal** them. **In the *Zohar* this** part **is called the** **seven lower ones****,** the seven lower ***sefirot*** **of the** ***partzuf*****, and it is also called the** **body** **of the** ***partzuf*****.There are ten** ***sefirot*** **in every holy** ***partzuf*****, which are called** ***Keter*****,** ***Ḥokhma*****,** ***Bina*****,** ***Ḥesed*****,** ***Gevura*****,** ***Tiferet*****,** ***Netzaḥ*****,** ***Hod*****,** ***Yesod*****, and** ***Malkhut*****. The** **first three** **of these** ***sefirot*** **are called the** **head** **of the** ***partzuf*****, while the seven lower** ***sefirot*** **are called the** **body** **of the** ***partzuf*****.**
+**The second part is called the reasons of the Torah, which it is permitted to reveal, and it is even a great mitzva to reveal** them. **In the *Zohar* this** part **is called the seven lower ones,** the seven lower ***sefirot* of the *partzuf*, and it is also called the body of the *partzuf*.There are ten *sefirot* in every holy *partzuf*, which are called *Keter*, *Ḥokhma*, *Bina*, *Ḥesed*, *Gevura*, *Tiferet*, *Netzaḥ*, *Hod*, *Yesod*, and *Malkhut*. The first three of these *sefirot* are called the head of the *partzuf*, while the seven lower *sefirot* are called the body of the *partzuf*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 98
@@ -1711,7 +1711,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 ואפילו בנשמה של האדם התחתון, ישנן ג"כ בחינות עשר הספירות, בשמותיהן הנ"ל. וכן בכל בחינה ובחינה, הן בעליונים והן בתחתונים, כמו שיתבארו הדברים בטעמיהם, בפנים הספר, בע"ה.
 
 
-**Even in the soul of the lower man there are these aspects of ten** ***sefirot*** **with these same names, and likewise in every** **level****, both in the higher and lower** levels. **These topics, and the reasons for them, will be explained on in** this **book, God willing.**
+**Even in the soul of the lower man there are these aspects of ten *sefirot* with these same names, and likewise in every level, both in the higher and lower** levels. **These topics, and the reasons for them, will be explained on in** this **book, God willing.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 99
@@ -1722,7 +1722,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 והטעם, שז' ספירות התחתוניות, שהן גוף הפרצוף, נקראות בשם טעמי תורה, הוא סוד הכתוב "חיך אוכל יטעם". כי האורות, המתגלים מתחת לג' הראשונות, שהם סוד ראש, מכונים "טעמים". והמלכות דראש, מכונה "חיך". ומשום זה, נקראים בשם "טעמי תורה". כלומר, המתגלים מחיך הראש, שהוא בחינת מקור כל הטעמים, שהוא מלכות דראש. אשר משם ולמטה, אין שום איסור לגלותם. ואדרבא, שכר המגלה אותם, גדול לאין קץ ולאין שיעור.
 
 
-**The reason why the seven lower** ***sefirot*****, which are the** **body** **of the** ***partzuf*****, are called the reasons of the Torah** is based **on the mystical meaning of the verse: “The palate tastes food”** (Job 12:11), and the word for "taste," *ta'am*, can also mean "reason." **The lights that are revealed below the** **first three** *sefirot*, **which are the mystical meaning of the** **head****, are called “reasons”** which is the same as the word "tastes" **while the** ***Malkhut*** **of the** **head** **is called “palate.” Because of this, these** lower seven *sefirot* **are called the "reasons"** or “tastes” **of the Torah, i.e., those that are revealed from the palate of the** **head****, and the** ***Malkhut*** **of the** **head** **is the source of all the tastes. There is no prohibition against revealing** the aspects **that are from** that *Malkhut* **and below; on the contrary, the reward of one who reveals them is limitless and immeasurable.**
+**The reason why the seven lower *sefirot*, which are the body of the *partzuf*, are called the reasons of the Torah** is based **on the mystical meaning of the verse: “The palate tastes food”** (Job 12:11), and the word for "taste," *ta'am*, can also mean "reason." **The lights that are revealed below the first three** *sefirot*, **which are the mystical meaning of the head, are called “reasons”** which is the same as the word "tastes" **while the *Malkhut* of the head is called “palate.” Because of this, these** lower seven *sefirot* **are called the "reasons"** or “tastes” **of the Torah, i.e., those that are revealed from the palate of the head, and the *Malkhut* of the head is the source of all the tastes. There is no prohibition against revealing** the aspects **that are from** that *Malkhut* **and below; on the contrary, the reward of one who reveals them is limitless and immeasurable.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 100
@@ -1733,7 +1733,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 אכן, ג' הספירות הראשונות הללו, וז"ס התחתוניות הללו, האמורות כאן, מתפרשות, או בכלל כולו, או בפרטי פרטיות, שאך אפשר לחלק. באופן, שאפילו ג' הספירות הראשונות, מהמלכות שבסוף עולם העשיה, שייכות לחלק "סתרי תורה", שאסור לגלותן, וז' הספירות התחתוניות, שבכתר דראש האצילות, שייכות לחלק "טעמי התורה", אשר מותר לגלותן. והדברים האלה מפורסמים בספרי הקבלה.
 
 
-**Thus, these** two categories, that of the **first three** ***sefirot*** **and** that of the **seven lower** ***sefirot*** **mentioned here, are distinct** from each **either.** This categorical distinction applies both **to the general** structure of reality **or to the smallest details** into which reality **can be divided. Thus, even the** **first three** ***sefirot*** **of the** ***Malkhut*** **at the bottom of the world of** ***Asiya*** **belong to the part** called **the secrets of the Torah which is prohibited to reveal.** Similarly, **the seven lower** ***sefirot*** **in** ***Keter*** **of the** **head** **of** ***Atzilut*** **belong to the part** called **the reasons of the Torah which is permitted to reveal. These ideas are well established in the works of the Kabbala.**
+**Thus, these** two categories, that of the **first three *sefirot* and** that of the **seven lower *sefirot* mentioned here, are distinct** from each **either.** This categorical distinction applies both **to the general** structure of reality **or to the smallest details** into which reality **can be divided. Thus, even the first three *sefirot* of the *Malkhut* at the bottom of the world of *Asiya* belong to the part** called **the secrets of the Torah which is prohibited to reveal.** Similarly, **the seven lower *sefirot* in *Keter* of the head of *Atzilut* belong to the part** called **the reasons of the Torah which is permitted to reveal. These ideas are well established in the works of the Kabbala.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 101
@@ -1744,7 +1744,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 כח) ומקור הדברים הללו, תמצא במסכת פסחים (דף קי"ט), דאמרינן שם, כתיב (ישעיהו כ"ג): "והיה סחרה, ואתננה קודש לה', לא יאצר ולא יחסן, כי אם ליושבים לפני ה', יהיה סחרה, לאכול לשבעה, ולמכסה עתיק וכו'. מאי, למכסה עתיק? זה המכסה דברים, שכיסה עתיק יומין. ומאי נינהו? סתרי תורה. ואיכא דאמרי, זה המגלה דברים, שכיסה עתיק יומין. מאי נינהו? טעמי תורה.
 
 
-**28. The source for these ideas can be found in Tractate *Pesaḥim* (118b–119a), where it is stated: “It is written: ‘Her grain and her hire shall be consecrated to the Lord; it shall not be treasured nor laid up; for her gain shall be for those who dwell before the Lord, to eat their fill, and for stately clothing** [*limekhaseh atik*]’ **(Isaiah 23:18) etc**. **What is** ***limekhaseh atik*? This is one who conceals** [*mekhaseh*] **matters that the Ancient of Days** [*Atik Yomin*] **concealed. And what are these? The secrets of the Torah. And some say: This is one who reveals matters that the Ancient of Days concealed. And what are these? The reasons of** [*ta’amei*, the tastes of] **the Torah.”**
+**28. The source for these ideas can be found in Tractate *Pesaḥim* (118b–119a), where it is stated: “It is written: ‘Her grain and her hire shall be consecrated to the Lord; it shall not be treasured nor laid up; for her gain shall be for those who dwell before the Lord, to eat their fill, and for stately clothing** [*limekhaseh atik*]’ **(Isaiah 23:18) etc**. **What is *limekhaseh atik*? This is one who conceals** [*mekhaseh*] **matters that the Ancient of Days** [*Atik Yomin*] **concealed. And what are these? The secrets of the Torah. And some say: This is one who reveals matters that the Ancient of Days concealed. And what are these? The reasons of** [*ta’amei*, the tastes of] **the Torah.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 102
@@ -1799,7 +1799,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 והאיכא דאמרי דורשין, רישא דקרא "ולאכול לשבעה", שמשמעותו "טעמי תורה", בסו"ה "וחיך אוכל יטעם". כי אורות הטעמים, מכונים "אכילה". וע"כ מפרשים השג השכר הגדול, הנאמר בכתוב, על המגלה את טעמי התורה.
 
 
-**In the second interpretation the exposition focuses on the earlier part of the verse, “to eat their fill,” which relates to the "tastes,"** which is the same as the word for "reasons" **of the Torah, in the mystical meaning of the verse: “The palate tastes food.” The** **lights** of the aspect of *Malkhut* called **tastes** [*ta’amim*] **are called “eating.” Consequently, the attainment of the great reward stated in the verse is explained in reference to one who reveals the reasons** or tastes **of the Torah.**
+**In the second interpretation the exposition focuses on the earlier part of the verse, “to eat their fill,” which relates to the "tastes,"** which is the same as the word for "reasons" **of the Torah, in the mystical meaning of the verse: “The palate tastes food.” The lights** of the aspect of *Malkhut* called **tastes** [*ta’amim*] **are called “eating.” Consequently, the attainment of the great reward stated in the verse is explained in reference to one who reveals the reasons** or tastes **of the Torah.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 107
@@ -1821,7 +1821,7 @@ Further, **it may be that one can be lenient in this** study of practical halakh
 ל) הרי לך, תשובה ברורה, על הקושיות, הרביעית והחמישית, שבתחילת ההקדמה. שמה שתמצא בדברי חז"ל, וגם בספרים הקדושים, ש"אין מוסרים אותה, אלא למי שלבו דואג בקרבו וכו'", היינו את אותו החלק, שנקרא "סתרי תורה", שהוא בחינת, ג' ספירות ראשונות ובחינת ראש, שאין מוסרין אותה, אלא לצנועים, ובתנאים ידועים, שבכל ספרי הקבלה, שבכתב ושבדפוס, לא תמצא אפילו זכר מהם. כי הם הדברים, שכיסה עתיק יומין, כנ"ל בגמרא.
 
 
-**30. You thus have a clear answer to the fourth and fifth difficulties that** were presented **at the beginning of the introduction. When you find in the statements of the Sages, and also in the holy books** about Kabbala**, that** the wisdom of the Kabbala **is handed down only to one whose heart is concerned etc., that** is referring to **that part which is called the secrets of the Torah, which is the aspect of the** **first three** ***sefirot*****, the aspect of the** **head****.** This aspect **may be handed down only to modest** individuals, **and under** certain **known conditions,** such **that in all the books of the Kabbala which have been written down and published you will not find even a trace of them, since these are the things that** God, **the Ancient of Days, concealed, as stated in the Talmud** cited **above.**
+**30. You thus have a clear answer to the fourth and fifth difficulties that** were presented **at the beginning of the introduction. When you find in the statements of the Sages, and also in the holy books** about Kabbala**, that** the wisdom of the Kabbala **is handed down only to one whose heart is concerned etc., that** is referring to **that part which is called the secrets of the Torah, which is the aspect of the first three *sefirot*, the aspect of the head.** This aspect **may be handed down only to modest** individuals, **and under** certain **known conditions,** such **that in all the books of the Kabbala which have been written down and published you will not find even a trace of them, since these are the things that** God, **the Ancient of Days, concealed, as stated in the Talmud** cited **above.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 109
@@ -1854,7 +1854,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 אלא בהכרח, שכל הספרים, הנכתבים והנדפסים, המה בבחינת "טעמי תורה", שעתיק יומין כיסה אותם, מתחילה, ואח"כ גילה אותם, בסוד "חיך אוכל יטעם" כנ"ל, שסודות אלו, לא רק שאין איסור לגלותם, אלא אדרבא, מצוה גדולה לגלותם (כנ"ל בפסחים, קי"ט). ומי שיודע לגלות, ומגלה אותם, שכרו הרבה מאד, כי בגילוי האורות הללו לרבים, ולרבים דוקא, תלוי דבר ביאת גואל צדק, בב"א.
 
 
-**Rather, it must necessarily be the case that all the books written and published are of the aspect of the reasons of the Torah, which the Ancient of Days initially concealed and subsequently revealed, in the mystical meaning of** the verse: **“The palate tastes food.”** This is **as stated above, that** with regard to **these secrets, not only is there no prohibition to reveal them, but on the contrary, it is a great mitzva to reveal them (as stated above in section 28, citing *Pesaḥim* 119a). The reward of one who knows how to reveal** them **and does reveal them is extremely great, for the arrival of the righteous redeemer –** may he come **speedily in our days, Amen – depends on the revelation of these** **lights** **to the public, specifically to the public.**
+**Rather, it must necessarily be the case that all the books written and published are of the aspect of the reasons of the Torah, which the Ancient of Days initially concealed and subsequently revealed, in the mystical meaning of** the verse: **“The palate tastes food.”** This is **as stated above, that** with regard to **these secrets, not only is there no prohibition to reveal them, but on the contrary, it is a great mitzva to reveal them (as stated above in section 28, citing *Pesaḥim* 119a). The reward of one who knows how to reveal** them **and does reveal them is extremely great, for the arrival of the righteous redeemer –** may he come **speedily in our days, Amen – depends on the revelation of these lights to the public, specifically to the public.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 112
@@ -1877,7 +1877,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 וביאור ענין זה, מפורש בתיקוני זוהר (תיקון ל', ד"ה "נתיב תנינא"), וז"ל: "נתיב תנינא [נתיב שני], ורוח אלקים מרחפת על פני המים. מאי ורוח [מה זה "ורוח"?], אלא בודאי בזימנא דשכינתא נחתת בגלותא, האי רוח נשיב על אינון דמתעסקי באורייתא, בגין שכינתא דאשתכחא בינייהו וכו' [אלא בודאי, בזמן שהשכינה יורדת בגלות, הרוח הזה נושב על אלו שמתעסקים בתורה משום שכינה שנמצאת ביניהם].
 
 
-**The meaning of this idea is explained in the** ***Tikkunei Zohar*** **(73b, *tikkun* 30, s.v., “*netiv tanina*”): “The second approach: ‘And the spirit of God hovered over the face of the waters’ (Genesis 1:2). What is ‘and the spirit’? Rather,** it is **certainly** the case **that when the Divine Presence descends into exile, this spirit rests upon those who engage in the Torah, on account of the Divine Presence that is found amongst them etc.**
+**The meaning of this idea is explained in the *Tikkunei Zohar* (73b, *tikkun* 30, s.v., “*netiv tanina*”): “The second approach: ‘And the spirit of God hovered over the face of the waters’ (Genesis 1:2). What is ‘and the spirit’? Rather,** it is **certainly** the case **that when the Divine Presence descends into exile, this spirit rests upon those who engage in the Torah, on account of the Divine Presence that is found amongst them etc.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 114
@@ -1899,7 +1899,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 בההוא זימנא [באותו זמן], ויזכור, כי בשר המה רוח הולך ולא ישוב (תהלים ע"ח) לעלמא [לעולם], ודא איהו רוחא דמשיח [וזה הוא רוח המשיח]. וי לון מאן דגרמין [אוי להם למי שגורם], דיזיל מן עלמא [שילך מן העולם], ולא יתוב לעלמא [ולא ישוב לעולם], דאלין אינון דעבדי לאורייתא יבשה [שאלו הם שעושים את התורה יבשה], ולא בעאן לאשתדלא בחכמת דקבלה [ולא רוצים להתיגע בחכמת הקבלה], דגרמין דאסתלק נביעו דחכמה [שגורמים שיסתלק מעין החכמה], דאיהו י' מינה [שהוא י' ממנה] וכו'. והאי רוח דאסתלק, איהו רוח דמשיח, ואיהו רוח הקודש [וזה הרוח שהסתלק הוא רוח של משיח והוא רוח הקודש], ואיהו [והוא] רוח חכמה ובינה, רוח עצה וגבורה, רוח דעת ויראת ה'.
 
 
-**“At that time, ‘He remembered that they were but flesh, a spirit that passes away and does not come again’ (Psalms 78:39) forever, and this is the spirit of the Messiah. Woe to those who cause him to leave the world and not to return to the world. It is these who make the Torah dry, and who do not wish to toil in the wisdom of the Kabbala, who cause the wellspring of** ***Ḥokhma*** **to depart, of which it is** the letter ***yod*** representing *Ḥokhma* **etc. This spirit that departs is the spirit of the Messiah, and it is the divine spirit, and it is ‘the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the Lord’** (Isaiah 11:2).
+**“At that time, ‘He remembered that they were but flesh, a spirit that passes away and does not come again’ (Psalms 78:39) forever, and this is the spirit of the Messiah. Woe to those who cause him to leave the world and not to return to the world. It is these who make the Torah dry, and who do not wish to toil in the wisdom of the Kabbala, who cause the wellspring of *Ḥokhma* to depart, of which it is** the letter ***yod*** representing *Ḥokhma* **etc. This spirit that departs is the spirit of the Messiah, and it is the divine spirit, and it is ‘the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the Lord’** (Isaiah 11:2).
 
 
 ###### Talmud Eser HaSefirot, Introduction 116
@@ -1921,7 +1921,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 לב) ונתחיל לבאר, את תיקוני הזוהר, מסיפא לרישא. כי אומר, שהיראה והאהבה, שיש לאדם, בעסק התורה והמצות, על מנת לקבל פרס, דהיינו שמקוה, שתצמח לו איזו טובה, מחמת התורה והעבודה, הרי זו בחינת שפחה, שעליה כתיב: "ושפחה, כי תירש גברתה". שלכאורה קשה: הרי קיימא לן "לעולם יעסוק אדם, בתורה ובמצוות, אע"פ שלא לשמה". ולמה רגזה הארץ? ועוד יש להבין, דבר היחס של העסק שלא לשמה, לבחינת שפחה דוקא? גם המליצה "שיורשת את גבירתה" - איזו ירושה ישנה כאן?
 
 
-**32. We shall start to explain** this section of **the** ***Tikkunei Zohar*****, in reverse order.** The *Tikkunei Zohar* **states that** if **the fear and love a person has when engaging in the Torah and the mitzvot** is **on the condition of receiving a reward, that is,** that **he hopes that some good will develop for him on account of the Torah and the service,** this service **is of the aspect of** the service of **a maidservant. Regarding** this kind of service **it is written: “And a handmaid who is heir to her mistress.” T**his is **apparently difficult: Since we maintain that “a person should always engage in Torah** study and the performance of **mitzvot, even if not for** their **own sake” (*Pesaḥim* 50b), why would the “earth quake”** for this kind of service**? Another** thing **that needs to be understood is the issue of the relationship between engaging** in the **Torah not for its own sake and this specific aspect of maidservant** to which it is being related. **The phrase “who inherits her mistress” also** requires clarification: **What inheritance is there here?**
+**32. We shall start to explain** this section of **the *Tikkunei Zohar*, in reverse order.** The *Tikkunei Zohar* **states that** if **the fear and love a person has when engaging in the Torah and the mitzvot** is **on the condition of receiving a reward, that is,** that **he hopes that some good will develop for him on account of the Torah and the service,** this service **is of the aspect of** the service of **a maidservant. Regarding** this kind of service **it is written: “And a handmaid who is heir to her mistress.” T**his is **apparently difficult: Since we maintain that “a person should always engage in Torah** study and the performance of **mitzvot, even if not for** their **own sake” (*Pesaḥim* 50b), why would the “earth quake”** for this kind of service**? Another** thing **that needs to be understood is the issue of the relationship between engaging** in the **Torah not for its own sake and this specific aspect of maidservant** to which it is being related. **The phrase “who inherits her mistress” also** requires clarification: **What inheritance is there here?**
 
 
 ###### Talmud Eser HaSefirot, Introduction 118
@@ -1943,7 +1943,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 ולפיכך, יחשב העסק שלא לשמה, לבחינת שפחה המסייעת, ועובדת את העבודות הנמוכות, בעד גבירתה, שהיא השכינה הקדושה, שהרי סופו לבא לבחינת לשמה, ויזכה להשראת השכינה. ואז, נחשבת גם השפחה, שהיא בחינת העסק שלא לשמה, לבחינת שפחה דקדושה, שהרי היא המסייעת ומכינה את הקדושה. אך נקראת בבחינת עולם עשיה של הקדושה.
 
 
-**Therefore, engaging** in the **Torah not for its own sake is considered** akin to **a maidservant who helps by performing the menial tasks for her mistress, which** in this case **is the holy Divine Presence.** Such a person **will ultimately reach the aspect of “for its own sake,” and** then he will **merit the resting of the Divine Presence** upon himself**. Then the maidservant, which is the aspect of engaging** in the **Torah not for its own sake, will also be considered a maidservant of holiness, for she helps and prepares the holiness. But she is described as** being of **the aspect of the holy** side of **the world of** ***Asiya*****.**
+**Therefore, engaging** in the **Torah not for its own sake is considered** akin to **a maidservant who helps by performing the menial tasks for her mistress, which** in this case **is the holy Divine Presence.** Such a person **will ultimately reach the aspect of “for its own sake,” and** then he will **merit the resting of the Divine Presence** upon himself**. Then the maidservant, which is the aspect of engaging** in the **Torah not for its own sake, will also be considered a maidservant of holiness, for she helps and prepares the holiness. But she is described as** being of **the aspect of the holy** side of **the world of *Asiya*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 120
@@ -1954,7 +1954,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 אמנם, אם אין אמונתו שלימה ח"ו, ואינו עוסק בתורה ובעבודה, אלא רק מטעם, שהשי"ת צוה אותו ללמוד, כבר נתבאר לעיל, שבתורה ועבודה כאלה, לא יתגלה כלל המאור שבה, כי עיניו פגומות, ומהפכות האור לחושך, בדומה לעטלף, כנ"ל. ובחינת עסק כזה, כבר יצאה מרשות שפחה דקדושה, כי לא יזכה ח"ו על ידיה לבוא לשמה. וע"כ באה לרשות השפחה דקליפה, שהיא יורשת את התורה והעבודה האלו, ועושקתן לעצמה.
 
 
-**If, however,** a person's **faith is incomplete, God forbid, and he engages in the Torah and service only because God commanded him to study, it has already been explained above that through such Torah** study **and service the** **light** his service **contains will not be revealed at all, for his eyes are impaired and they transform the** **light** **into darkness, like a bat, as stated above** in section 15. **This kind of engagement** in Torah **has already left the domain of a maidservant of holiness, for it will not merit to come** to a state of engaging in Torah **for its own sake, God forbid, and** his divine service **therefore comes to the domain of the maidservant of the** ***kelippa*****, which inherits this Torah and service and exploits them for itself.**
+**If, however,** a person's **faith is incomplete, God forbid, and he engages in the Torah and service only because God commanded him to study, it has already been explained above that through such Torah** study **and service the light** his service **contains will not be revealed at all, for his eyes are impaired and they transform the light into darkness, like a bat, as stated above** in section 15. **This kind of engagement** in Torah **has already left the domain of a maidservant of holiness, for it will not merit to come** to a state of engaging in Torah **for its own sake, God forbid, and** his divine service **therefore comes to the domain of the maidservant of the *kelippa*, which inherits this Torah and service and exploits them for itself.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 121
@@ -1965,7 +1965,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 ולפיכך רגזה הארץ, דהיינו השכינה הקדושה, שנקראת ארץ, כנודע. כי אותן התורה והעבודה, שהיו צריכות לבא אליה, לרכושה של השכינה הקדושה, עושקת אותן השפחה בישא, ומורידה אותן לרכושן של הקליפות. ונמצאת, השפחה יורשת, ח"ו, את הגבירה.
 
 
-**This is why the earth quakes, that is, the holy Divine Presence, which is called “earth,” as is known (see, for example, *Zohar*, *Behar*, 17), because that Torah and service which should have come into the possession of the holy Divine Presence, are exploited by that evil maidservant which brings them down into the possession of the** ***kelippot*****. Thus, the maidservant “inherits her mistress,” God forbid.**
+**This is why the earth quakes, that is, the holy Divine Presence, which is called “earth,” as is known (see, for example, *Zohar*, *Behar*, 17), because that Torah and service which should have come into the possession of the holy Divine Presence, are exploited by that evil maidservant which brings them down into the possession of the *kelippot*. Thus, the maidservant “inherits her mistress,” God forbid.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 122
@@ -1976,7 +1976,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 לד) ופירשו תיקוני הזוהר, סוד השבועה: דאם תעירו, ואם תעוררו, את האהבה, עד שתחפץ. שההקפדה היא, שישראל ימשיכו אור החסד העליון, שנקרא אהבת חסד, כי זהו הנחפץ. שהוא נמשך, דוקא ע"י העסק בתורה ובמצוות, שלא על מנת לקבל פרס.
 
 
-**34. The** ***Tikkunei Zohar*** also **explains the mystical meaning of the oath “that you do not awaken or stir up love until it pleases.”** The divine **insistence** here **is that Israel draw forth the supernal** ***Ḥesed*** **that is called “love of kindness,” since that is what “pleases.” This is drawn forth specifically by engaging in Torah and mitzvot not on the condition of receiving a reward.**
+**34. The *Tikkunei Zohar*** also **explains the mystical meaning of the oath “that you do not awaken or stir up love until it pleases.”** The divine **insistence** here **is that Israel draw forth the supernal *Ḥesed* that is called “love of kindness,” since that is what “pleases.” This is drawn forth specifically by engaging in Torah and mitzvot not on the condition of receiving a reward.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 123
@@ -1987,7 +1987,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 והטעם, כי על ידי אור החסד הזה, נמשך לישראל אור החכמה העליונה, המתגלה ומתלבש, באור החסד הזה, שהמשיכו ישראל. ואור החכמה הזה, ה"ס הכתוב: "ונחה עליו רוח ה', רוח חכמה ובינה, רוח עצה וגבורה, רוח דעת ויראת ה'" (ישעיה י"א), הנאמר על מלך המשיח. כמו שנאמר שם להלן: "ונשא נס לגוים, ואסף נדחי ישראל, ונפוצות יהודה יקבץ מארבע כנפות הארץ".
 
 
-**The reason is that through the** **light** **of this kindness Israel draws forth the** **light** **of supernal** ***Ḥokhma*** **that is revealed and enclothed in this** **light of *Ḥesed*** **that Israel drew forth. This** **light of *Ḥokhma*** **is the mystical meaning of the verse: “And the spirit of the Lord shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the Lord” (Isaiah 11:2), which is said about the King Messiah, as it is stated in the continuation there: “And He will set up an ensign for the nations, and will assemble the dispersed of Israel, and gather together the scattered of Judah from the four corners of the earth” (Isaiah 11:12).**
+**The reason is that through the light of this kindness Israel draws forth the light of supernal *Ḥokhma* that is revealed and enclothed in this light of *Ḥesed* that Israel drew forth. This light of *Ḥokhma* is the mystical meaning of the verse: “And the spirit of the Lord shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the Lord” (Isaiah 11:2), which is said about the King Messiah, as it is stated in the continuation there: “And He will set up an ensign for the nations, and will assemble the dispersed of Israel, and gather together the scattered of Judah from the four corners of the earth” (Isaiah 11:12).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 124
@@ -1998,8 +1998,8 @@ But **God forbid that one should speculate about these holy and pure** individua
 כי אחר שישראל ממשיכין, על ידי אור החסד, את אור החכמה, בסוד רוח חו"ב וכו', אז מתגלה המשיח, ומקבץ נדחי ישראל וכו'. הרי, שהכל תלוי, בעסק התורה והעבודה לשמה, המסוגל להמשיך, אור החסד הגדול, שבו מתלבש ונמשך, אור החכמה. שז"ס השבועה "אם תעירו ואם תעוררו וכו'", כי הגאולה השלימה וקיבוץ הגלויות, אי אפשר, זולתה, היות סדרי צנורות הקדושה, מסודרים כן.
 
 
-**After Israel draws forth, by means of the** **light of *Ḥesed*****, the** **light of *Ḥokhma*****, in the mystical meaning of “the spirit of wisdom and understanding etc.,” then the Messiah will be revealed and he will gather the dispersed of Israel etc.**
-**Thus, everything depends on engaging in the Torah and service for its own sake, which is designed to draw forth the great** **light of *Ḥesed*** **within which the** **light of *Ḥokhma*** **is** **enclothed** **and drawn forth. This is the mystical meaning of the oath “that you do not awaken or stir up etc.,” for the complete redemption and ingathering of the exiles is impossible without** this process**, because the channels of holiness are arranged in this manner.**
+**After Israel draws forth, by means of the light of *Ḥesed*, the light of *Ḥokhma*, in the mystical meaning of “the spirit of wisdom and understanding etc.,” then the Messiah will be revealed and he will gather the dispersed of Israel etc.**
+**Thus, everything depends on engaging in the Torah and service for its own sake, which is designed to draw forth the great light of *Ḥesed* within which the light of *Ḥokhma* is enclothed and drawn forth. This is the mystical meaning of the oath “that you do not awaken or stir up etc.,” for the complete redemption and ingathering of the exiles is impossible without** this process**, because the channels of holiness are arranged in this manner.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 125
@@ -2076,7 +2076,7 @@ But **God forbid that one should speculate about these holy and pure** individua
 וע"כ מסיק שם: דאלין אינון דעבדין לאורייתא יבשה, ולא בעאן לאשתדלא בחכמת הקבלה [שאלו הם שעושים את התורה יבשה ולא רוצים להשתדל בחכמת הקבלה]. פירוש הדברים: כי אעפ"י, שאינם מצליחים, ע"י העסק בתורה הנגלית, משום שאין בה מאור, והוי יבשה [ונמצאת יבשה], מסיבת קטנות דעתם (כנ"ל אות ט"ז, ד"ה "והנה"), מ"מ הרי יכולים להצליח, על ידי העסק בלימוד הקבלה, משום שהמאור שבה, מלובש בלבושין דהקב"ה, דהיינו השמות הקדושים והספירות, אשר בנקל, היו יכולים לבא, באותה הבחינה של "שלא לשמה המביאתם לשמה".
 
 
-The *Tikkunei Zohar* **therefore infers there: “It is these who make the Torah dry, and who do not wish to toil in the wisdom of the Kabbala.” The meaning is** as follows: **Although they do not succeed through engagement in the revealed Torah – because it contains no light and is dry, on account of the smallness of their minds (as stated in section 15 above) – they can nevertheless succeed through engagement in the study of the Kabbala.** This is **because the light within** the study of Kabbala **is** **enclothed** **in the garments of the Holy One blessed be He, that is, the holy names and the** ***sefirot*****.** Through these, **they could easily come to the aspect of “not for its own sake” that brings them to “for its own sake.”**
+The *Tikkunei Zohar* **therefore infers there: “It is these who make the Torah dry, and who do not wish to toil in the wisdom of the Kabbala.” The meaning is** as follows: **Although they do not succeed through engagement in the revealed Torah – because it contains no light and is dry, on account of the smallness of their minds (as stated in section 15 above) – they can nevertheless succeed through engagement in the study of the Kabbala.** This is **because the light within** the study of Kabbala **is enclothed in the garments of the Holy One blessed be He, that is, the holy names and the *sefirot*.** Through these, **they could easily come to the aspect of “not for its own sake” that brings them to “for its own sake.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 132
@@ -2098,7 +2098,7 @@ The *Tikkunei Zohar* **therefore infers there: “It is these who make the Torah
 לו) המתבאר, מדברי תיקוני הזוהר, הוא, שישנה שבועה, שלא יתעורר אור החסד והאהבה בעולם, עד שמעשיהם של ישראל בתורה ומצוות, יהיו על הכונה שלא לקבל פרס, אלא רק להשפיע נחת רוח ליוצר ב"ה, שז"ס השבועה "השבעתי אתכם, בנות ירושלים, וכו'".
 
 
-**36. The resulting** understanding **from the words of the *Tikkunei Zohar* is that there is an oath that the** **light of giving** **and love in the world will not be awakened until the actions of Israel involving the Torah and mitzvot will be** performed **with the intent not to receive a reward, but only to give satisfaction to the Creator. This is the mystical meaning of the oath: “I adjure you, daughters of Jerusalem, etc.”**
+**36. The resulting** understanding **from the words of the *Tikkunei Zohar* is that there is an oath that the light of giving and love in the world will not be awakened until the actions of Israel involving the Torah and mitzvot will be** performed **with the intent not to receive a reward, but only to give satisfaction to the Creator. This is the mystical meaning of the oath: “I adjure you, daughters of Jerusalem, etc.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 134
@@ -2109,7 +2109,7 @@ The *Tikkunei Zohar* **therefore infers there: “It is these who make the Torah
 באופן, שכל אריכות הגלות, והיסורים שאנו סובלים, תלויים ומחכים לנו, עד שנזכה, לעסק התורה ומצוות לשמה. ואם רק נזכה לזה, תיכף יתעורר אור האהבה והחסד הזה, שסגולתו להמשיך, סוד הכתוב "ונחה עליו רוח חו"ב וכו'". ואז נזכה לגאולה השלימה.
 
 
-**Thus, the whole lengthy exile and the sufferings that we bear are dependent** upon our actions **and wait for us to merit to engage in the Torah and mitzvot for** their **own sake. If we would only merit that, this** **light of giving** **and love would immediately awaken, which is designed to draw forth the mystical meaning of the verse: “And** the spirit of the Lord **shall rest upon him, the spirit of wisdom and understanding etc.,” and then we will merit the complete redemption.**
+**Thus, the whole lengthy exile and the sufferings that we bear are dependent** upon our actions **and wait for us to merit to engage in the Torah and mitzvot for** their **own sake. If we would only merit that, this light of giving and love would immediately awaken, which is designed to draw forth the mystical meaning of the verse: “And** the spirit of the Lord **shall rest upon him, the spirit of wisdom and understanding etc.,” and then we will merit the complete redemption.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 135
@@ -2940,7 +2940,7 @@ The commentaries **answered** by explaining **that since a person fulfills all**
 סח) וכדי להבין זאת, צריכים מקודם להבנה אמיתית, במהותה של אהבת ה' עצמה. ויש לדעת, שכל הנטיות והמדות, הטבועות באדם, לשמש עמהן כלפי חבריו, הנה כל אלו הנטיות והמדות הטבעיות, כולן נחוצות לעבודת השי"ת. ומתחילה, לא נבראו והוטבעו באדם, אלא רק משום תפקידן הסופי, האמור, שהוא תכלית וסוף כל האדם, בסו"ה "ולא ידח ממנו נדח", אשר אז, צריך להם לכולם, כדי להשתלם עמהם, בדרכי קבלת השפע, ולהשלים חפץ ה'.
 
 
-**68. In order to understand this, we must first** arrive **at a true understanding of the essence of the love of God itself. One should know that all the tendencies and attributes that are ingrained within a person for use** in his conduct **towards his friends, all of these tendencies and ingrained attributes are necessary for the service of God. From the outset they were created and ingrained within man only for** the sake of **their ultimate function,** the one we just **stated, which is the purpose and goal of the entirety of man, in the mystical meaning of the verse: “And he who is banished will not be an outcast from Him” (see II Samuel 14:14).** For that goal, these attributes **are all required, in order to perfect oneself through them in the ways of receiving** ***shefa*** **to complete the will of God.**
+**68. In order to understand this, we must first** arrive **at a true understanding of the essence of the love of God itself. One should know that all the tendencies and attributes that are ingrained within a person for use** in his conduct **towards his friends, all of these tendencies and ingrained attributes are necessary for the service of God. From the outset they were created and ingrained within man only for** the sake of **their ultimate function,** the one we just **stated, which is the purpose and goal of the entirety of man, in the mystical meaning of the verse: “And he who is banished will not be an outcast from Him” (see II Samuel 14:14).** For that goal, these attributes **are all required, in order to perfect oneself through them in the ways of receiving *shefa* to complete the will of God.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 210
@@ -3260,7 +3260,7 @@ This is **because he then suffers pain from holding steadfast to his faith in Go
 פג) והנה, מדרגה ראשונה של גילוי הפנים, שהיא "השגת השגחת שכר ועונש בבירור המוחלט" - אין זו באה לו לאדם, אלא על ידי ישועתו ית', שזוכה בפקיחת עינים בתורה הקדושה בהשגה נפלאה, "ונעשה כמעיין המתגבר", כר"מ (אבות פ"ו), ובכל מצוה שבתורה הקדושה, שכבר קיים אותה מתוך היגיעה מבחירתו, זוכה ורואה בה, את שכר המצוה, המיועד לו לעוה"ב. וכן ההפסד הגדול, שבעבירה.
 
 
-83. **Now, the first** **level** **of the revelation of the** divine **countenance, which is the acquisition of understanding of the** divine **providence of reward and punishment with absolute clarity, comes to a person only by means of God’s salvation.** Through this salvation, **a person's eyes are opened in the holy Torah with a wondrous perception and he becomes like an ever-increasing wellspring, like Rabbi Meir (*Avot* 6:1).** Additionally, **in every mitzva in the holy Torah that he has performed with toil out of his free will, he merits to see the reward of the mitzva destined for him in the World to Come, as well as the great loss incurred by a sin.**
+83. **Now, the first level of the revelation of the** divine **countenance, which is the acquisition of understanding of the** divine **providence of reward and punishment with absolute clarity, comes to a person only by means of God’s salvation.** Through this salvation, **a person's eyes are opened in the holy Torah with a wondrous perception and he becomes like an ever-increasing wellspring, like Rabbi Meir (*Avot* 6:1).** Additionally, **in every mitzva in the holy Torah that he has performed with toil out of his free will, he merits to see the reward of the mitzva destined for him in the World to Come, as well as the great loss incurred by a sin.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 239
@@ -3359,7 +3359,7 @@ This is **because he then suffers pain from holding steadfast to his faith in Go
 שאפילו, לזכות ל"יראה" בשלימות, דהיינו, באופן "שיעיד עליו יודע תעלומות, שלא ישוב לכסלו עוד", מחמת רוב יראתו מהעונש וההפסד של העבירה, כנ"ל, הנה זה לא יצוייר לאדם כלל, בטרם שיזכה להשגה שלימה וברורה ומוחלטת, בהשגחת שכר ועונש, דהיינו, הזכיה של מדרגה א' של גילוי פנים, המגיעה לו לאדם, ע"י פקיחת עינים בתורה, כנ"ל.
 
 
-**Even attaining just fear** alone **in its complete form, i.e., in such a way that the One Who Knows Secrets will testify that he will never again return to his foolishness due to his fear of punishment and loss incurred by a sin, as stated above, is impossible** to achieve **before** the person **attains a complete, clear, and absolute understanding of the providence of reward and punishment. As mentioned above,** this understanding of reward and punishment is the stage in which **he will attain the first** **level** **of the revelation of the** divine **countenance, which comes to a person when he opens his eyes in Torah.**
+**Even attaining just fear** alone **in its complete form, i.e., in such a way that the One Who Knows Secrets will testify that he will never again return to his foolishness due to his fear of punishment and loss incurred by a sin, as stated above, is impossible** to achieve **before** the person **attains a complete, clear, and absolute understanding of the providence of reward and punishment. As mentioned above,** this understanding of reward and punishment is the stage in which **he will attain the first level of the revelation of the** divine **countenance, which comes to a person when he opens his eyes in Torah.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 248
@@ -4774,7 +4774,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 קלד) ורצוי לדעת החוק העליון הזה, שאין לך שום גילוי, אלא במקום שהיה ההסתר, כמו בעניני העוה"ז, אשר ההעדר הוא קודם להויה, כי אין צמיחת החיטה נגלית, אלא במקום שנזרעה ונרקבה.
 
 
-**The** **Devolving** **of the Torah of** ***Atzilut*** **to the Torah of this world**
+**The Devolving of the Torah of *Atzilut* to the Torah of this world**
 **134.** One should **know** the following **supernal rule: revelation exists only where there was once concealment. This is the same as occurrences in this world, in which non-being precedes being. The growth of a stalk of wheat is only revealed after** the kernel **has been sown and disintegrated** in the ground**.**
 
 
@@ -4786,7 +4786,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 וכן בדברים העליונים, אשר ההסתר והגילוי יש להם יחס, כפתילה והאור, הנאחז בה. כי כל הסתר, אחר שבא לתיקון, הנה נגלה בסיבתו, האור המיוחס למין ההסתר הזה. והאור שנתגלה, נאחז בו, כמו אור בפתילה. וזכור זה על כל דרכיך.
 
 
-**The same is true in supernal matters, as concealment and revelation have a relationship with each other, like a wick and the flame that grasps it.** When a layer of **concealment is rectified, the** **light** **that is revealed from that** rectification is **related to the type of concealment. This revealed** **light** **is attached to** that concealment **like a flame** grasping **a wick. Remember this.**
+**The same is true in supernal matters, as concealment and revelation have a relationship with each other, like a wick and the flame that grasps it.** When a layer of **concealment is rectified, the light that is revealed from that** rectification is **related to the type of concealment. This revealed light is attached to** that concealment **like a flame** grasping **a wick. Remember this.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 377
@@ -4808,7 +4808,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 קלו) ולהבין זאת צריכים לידע, שלא דרכיו דרכינו. היות שמדרכינו הוא, להגיע מהבלתי מושלם אל השלימות, ומדרכו ית' באים לנו כל הגילויים, מהשלימות אל הבלתי מושלם. כי מתחילה נאצלת ויוצאת מלפניו השלימות הגמורה. והשלימות הזו יורדת מפאת פניו ית', ומשתלשלת בצמצום אחר צמצום, דרך כמה מדרגות, עד שמגיעה לשלב האחרון, המצומצם ביותר, המתאים לעולם החמרי שלנו. ואז מתגלה הדבר לנו, כאן בעוה"ז.
 
 
-**136. In order to understand this, we must know that** God’s **ways are not our ways. It is our way to go from the incomplete to the complete, whereas it is from His way that all revelations flow to us, from** their state of **completeness to a** state of **incompleteness. In the initial** emanation from God, **that which emerges is totally complete, and that completeness descends from before Him and** **devolves** **in** **constriction** **after** **constriction****, through a number of stages until it comes to the final, most constricted stage, which is appropriate for our material world. Then the** devolved creation **is revealed to us here in this world.**
+**136. In order to understand this, we must know that** God’s **ways are not our ways. It is our way to go from the incomplete to the complete, whereas it is from His way that all revelations flow to us, from** their state of **completeness to a** state of **incompleteness. In the initial** emanation from God, **that which emerges is totally complete, and that completeness descends from before Him and devolves in constriction after constriction, through a number of stages until it comes to the final, most constricted stage, which is appropriate for our material world. Then the** devolved creation **is revealed to us here in this world.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 379
@@ -4830,7 +4830,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 ולא עוד, אלא שהעוסק בה שלא לשמה, נעשית תורתו לו סם המות, כנ"ל ד"ה "וז"ש". אלא כנ"ל, שמתחילה כשנאצלה מלפניו ית', הנה נאצלה ויצאה בתכלית השלימות, דהיינו, בבחינת "אורייתא וקב"ה חד הוא" ממש. וזה שנקרא "תורה דאצילות", שאיתא בהקדמת תיקוני זוהר דף ג: "דאיהו וחיוהי וגרמוהי חד בהון".
 
 
-**Furthermore, when** a person **engages in Torah not for its sake, his Torah will be an elixir of death for him, as stated previously (#section 102). Rather, when** the Torah **was initially emanated from before Him, it emanated and emerged in a state of utter completeness, meaning, literally of the aspect of “the Torah and the Holy One, blessed be He are one.” This** level of the Torah **is called the Torah of** ***Atzilut*****, regarding which is written (in the Introduction to *Tikkunei Zohar*, p.** 3b**/10) that “He and His lifeforce and His attributes are all one.”**
+**Furthermore, when** a person **engages in Torah not for its sake, his Torah will be an elixir of death for him, as stated previously (#section 102). Rather, when** the Torah **was initially emanated from before Him, it emanated and emerged in a state of utter completeness, meaning, literally of the aspect of “the Torah and the Holy One, blessed be He are one.” This** level of the Torah **is called the Torah of *Atzilut*, regarding which is written (in the Introduction to *Tikkunei Zohar*, p.** 3b**/10) that “He and His lifeforce and His attributes are all one.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 381
@@ -4841,7 +4841,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 ואחר כך ירדה מפאת פניו ית', ונצטמצמה דרך המדרגה בצמצומים רבים, עד שניתנה מסיני, שנכתבה כמות שהיא לעינינו כאן בעוה"ז, בהתלבשותה בלבושים הגסים שבעולם החומרי.
 
 
-**Afterwards,** the Torah **descended from** before God’s **countenance and it was incrementally constricted in many** **constrictions** **until it was given from Sinai, at which point it was written as it is before our eyes here in this world, clothed in the coarse garments of the material world.**
+**Afterwards,** the Torah **descended from** before God’s **countenance and it was incrementally constricted in many constrictions until it was given from Sinai, at which point it was written as it is before our eyes here in this world, clothed in the coarse garments of the material world.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 382
@@ -4852,7 +4852,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 קלח) אמנם תדע, שאע"פ, שהמרחק שבין לבושי התורה שבעוה"ז, עד הלבושים שבעולם האצילות, הוא לאין ערוך כנ"ל, עם כ"ז, התורה עצמה, כלומר, המאור שבתוך הלבושים, אין בו שום שינוי כל שהוא, בין תורה דאצילות לתורה דעוה"ז, שזסו"ה "אני ה' לא שניתי" (מלאכי ג', ו').
 
 
-**138. However,** one **should know that although the distance between the garments of the Torah that is in this world and the garments** of the Torah **of the world of** ***Atzilut*** **is beyond measure, as mentioned above. However, the Torah itself – that is to say, the** **light** **in the garments – does not change in the slightest from the Torah of** ***Atzilut*** **to the Torah of this world. That is alluded to in the verse, “I the Lord change not…” (*Malachi* 3:6).**
+**138. However,** one **should know that although the distance between the garments of the Torah that is in this world and the garments** of the Torah **of the world of *Atzilut* is beyond measure, as mentioned above. However, the Torah itself – that is to say, the light in the garments – does not change in the slightest from the Torah of *Atzilut* to the Torah of this world. That is alluded to in the verse, “I the Lord change not…” (*Malachi* 3:6).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 383
@@ -4863,7 +4863,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 ולא עוד, אלא הלבושים הגסים הללו, שבתורה דעשיה שלנו, אינם ח"ו שום פחיתות ערך אל המאור המתלבש בה, אלא אדרבה, שחשיבותם עולה בהרבה לאין ערוך, מבחינת גמר תיקונם, על כל הלבושים הזכים שלה, שבעולמות העליונים.
 
 
-**Furthermore, the coarse garments of our Torah of** ***Asiya*** **are not, heaven forbid, lacking in value relative to the** **light** **that they clothe. On the contrary, the importance** of these garments **is infinitely higher, from the aspect of their ultimate rectification, than all of** the Torah’s **pure garments in the supernal worlds.**
+**Furthermore, the coarse garments of our Torah of *Asiya* are not, heaven forbid, lacking in value relative to the light that they clothe. On the contrary, the importance** of these garments **is infinitely higher, from the aspect of their ultimate rectification, than all of** the Torah’s **pure garments in the supernal worlds.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 384
@@ -4885,7 +4885,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 הרי, שכל אלו הלבושים הגסים, שהתורה התלבשה בהם בעוה"ז, אינם כלל שום פחיתות ערך, כלפי המאור המתלבש בה, אלא עוד להיפך, כמבואר.
 
 
-**Thus, all of these coarse garments in which the Torah is clothed in this world are not lacking in value relative to the** **light** **that is clothed in** the Torah**, but indeed the opposite, as explained.**
+**Thus, all of these coarse garments in which the Torah is clothed in this world are not lacking in value relative to the light that is clothed in** the Torah**, but indeed the opposite, as explained.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 386
@@ -4896,7 +4896,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 קלט) ובזה ניצח משה למלאכים, בטענתו: "כלום קנאה יש ביניכם, יצר הרע יש ביניכם?" (שבת פ"ט ע"א), עש"ה. דהיינו כמבואר, שההסתר היותר גדול מגלה את האור היותר גדול. והראה להם, שבלבושים זכים, אשר התורה מתלבשת בהם בעולם המלאכים, אי אפשר שיתגלו על ידיהם האורות היותר גדולים, כמו שאפשר בלבושים דעוה"ז, כמבואר.
 
 
-**139. It is in this regard that Moses vanquished the angels, when he argued, “Is there jealousy among you, is there an evil inclination within you?” (*Shabbat* 89a). The meaning** of this **follows our explanation, that the greatest concealment reveals the greatest light.** Moses **showed** the angels **that the highest** **lights** **cannot be revealed through the pure garments in which the Torah clothes itself in the world of angels as** well as they **can** be revealed **in garments of this world.**
+**139. It is in this regard that Moses vanquished the angels, when he argued, “Is there jealousy among you, is there an evil inclination within you?” (*Shabbat* 89a). The meaning** of this **follows our explanation, that the greatest concealment reveals the greatest light.** Moses **showed** the angels **that the highest lights cannot be revealed through the pure garments in which the Torah clothes itself in the world of angels as** well as they **can** be revealed **in garments of this world.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 387
@@ -4907,7 +4907,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 קמ) הרי נתבאר, שאין שום שינוי ח"ו במשהו, מתורה דאצילות, ש"אורייתא וקב"ה חד הוא", עד התורה שבעוה"ז. אלא, כל ההבחן הוא בלבושים. כי לבושים שבעוה"ז, המה מעלימים להקב"ה ומסתירים אותו, כנ"ל ד"ה "וז"ש".
 
 
-**140. It has thus been explained that there is no difference at all, heaven forbid, between the Torah of** ***Atzilut*****, in which “the Torah and the Holy One, blessed be He, are one,” and the Torah in this world. The entire distinction is in the garments. The garments in this world are what hide and conceal Him, as explained (#section 101#).**
+**140. It has thus been explained that there is no difference at all, heaven forbid, between the Torah of *Atzilut*, in which “the Torah and the Holy One, blessed be He, are one,” and the Torah in this world. The entire distinction is in the garments. The garments in this world are what hide and conceal Him, as explained (#section 101#).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 388
@@ -4918,7 +4918,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 ותדע, שעל שם התלבשותו יתברך בתורה, הוא מכונה בשם "מורה", להודיעך שאפילו בעת הסתר הפנים, ואפילו בבחינת ההסתר הכפול, כנ"ל ד"ה "והסתר", הרי הקדוש ברוך הוא שורה ומלובש בתורה, כי הוא יתברך "מורה", והיא "תורה".
 
 
-**Know that because** God **is** **enclothed** **in the Torah, He is given the name “*Moreh*”** (teacher) **to convey that even at the time of the concealment of** His **countenance and even in a double concealment, as mentioned above (#section 52#), the Holy One, blessed be He, resides and is** **enclothed** **within the Torah. He is the *Moreh*, and it is the Torah,** which comes from the same Hebrew root**.**
+**Know that because** God **is enclothed in the Torah, He is given the name “*Moreh*”** (teacher) **to convey that even at the time of the concealment of** His **countenance and even in a double concealment, as mentioned above (#section 52#), the Holy One, blessed be He, resides and is enclothed within the Torah. He is the *Moreh*, and it is the Torah,** which comes from the same Hebrew root**.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 389
@@ -5007,7 +5007,7 @@ People **would try, get sent away, prepare themselves** again and **come back, o
 ג. והשתלשלות המציאות לדורותיהם - בשם סיבה ומסובב. למשל, כמו ההשתלשלות של ראשי הדורות, מאדם הראשון עד יהושע וכלב באי הארץ, המובאת בתורה, שהאב נבחן ל"סיבה" אל בנו ה"מסובב" על ידו, הנה בחינת ההשתלשלות הזו של פרטי המציאות, בדרך סיבה ומסובב האמורה, מכונה בשם "שנה".
 
 
-There is a **devolving** **of reality in** its **generations of cause and effect, such as, for instance, the** **devolving** **of the heads of the generations, from Adam to Joshua and Caleb, who entered the Land** of Israel**, as recorded in the Torah.** In this devolving, **the father is categorized as the cause of the son, who is the effect brought about through him. This aspect of** reality called the **devolvement** **of the details of existence through cause and effect, is termed “year.”**
+There is a **devolving of reality in** its **generations of cause and effect, such as, for instance, the devolving of the heads of the generations, from Adam to Joshua and Caleb, who entered the Land** of Israel**, as recorded in the Torah.** In this devolving, **the father is categorized as the cause of the son, who is the effect brought about through him. This aspect of** reality called the **devolvement of the details of existence through cause and effect, is termed “year.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 397
@@ -5029,7 +5029,7 @@ There is a **devolving** **of reality in** its **generations of cause and effect
 קמד) ותדע, שד' העולמות הנקראים בחכמת הקבלה: "אצילות", "בריאה", "יצירה", "עשיה", בעת שנשתלשלו ויצאו, הנה יצאו זמ"ז, בבחינת חותם ונחתם, כלומר, כמו שכל מה שנמצא רשום בחותם, מתגלה בהכרח ויוצא בדבר הנחתם ממנו, לא פחות ולא יותר.
 
 
-**144. Know that the four worlds that are called in the wisdom of the Kabbala** ***Atzilut*****,** ***Beria*****,** ***Yetzira*****,** ***Asiya*****, at the time that they devolved and emerged, they emerged one from the other, in the aspect of seal and impression. Meaning, just like everything that is inscribed in the seal necessarily appears and emerges in that which is stamped by it, no less and no more,**
+**144. Know that the four worlds that are called in the wisdom of the Kabbala *Atzilut*, *Beria*, *Yetzira*, *Asiya*, at the time that they devolved and emerged, they emerged one from the other, in the aspect of seal and impression. Meaning, just like everything that is inscribed in the seal necessarily appears and emerges in that which is stamped by it, no less and no more,**
 
 
 ###### Talmud Eser HaSefirot, Introduction 399
@@ -5040,7 +5040,7 @@ There is a **devolving** **of reality in** its **generations of cause and effect
 כן היה בהשתלשלות העולמות, באופן, שכל ד' הבחינות, שהם עש"נ וקיומיהם כנ"ל, שהיו בעולם האצילות, יצאו כולם ונחתמו ונתגלו דוגמתם, גם בעולם הבריאה. וכן מעולם הבריאה לעולם היצירה, עד לעולם העשיה.
 
 
-**so it was in the** **devolvement** **of the worlds. All four levels, which are “world,” “year,” “soul,” and their maintenance, were in the world of** ***Atzilut*****.** They **all emerged and** their imprint **was impressed and revealed in the world of** ***Beria*****, and similarly from the world of** ***Beria*** **to the world of** ***Yetzira*****, until the world of** ***Asiya*****.**
+**so it was in the devolvement of the worlds. All four levels, which are “world,” “year,” “soul,” and their maintenance, were in the world of *Atzilut*.** They **all emerged and** their imprint **was impressed and revealed in the world of *Beria*, and similarly from the world of *Beria* to the world of *Yetzira*, until the world of *Asiya*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 400
@@ -5051,7 +5051,7 @@ There is a **devolving** **of reality in** its **generations of cause and effect
 באופן, שכל ג' הבחינות שבמציאות שלפנינו המכונות עש"נ, עם כל דרכי הקיום שלהם, הערוכים לעינינו כאן בעוה"ז, הנה נמשכו ונתגלו כאן, מעולם היצירה, והיצירה מן שלמעלה ממנו. באופן, שמקור כל הפרטים המרובים הללו שלעינינו, הם בעולם האצילות. ולא עוד, אלא אפילו אותם החידושים, המתחדשים ובאים היום בעולם הזה, הנה מוכרח כל חידוש להתגלות מקודם מלמעלה בעולם האצילות, ומשם בא ומשתלשל ונגלה לנו בעוה"ז.
 
 
-This occurred **in a way that all three levels the in the existence before us, termed “world,” “year,” “soul,” with their maintenance, are arranged before our eyes, here in this world.** They **were drawn forth and revealed here from the world of** ***Yetzira*****, and** ***Yetzira*** **from that which is above it, in such a way that the source of all of these many details before our eyes are in the world of** ***Atzilut*****. Not only that, but even those innovations that are innovated and come** into being **today in this world, every innovation must first be revealed from above in the world of** ***Atzilut*****. From there it comes and** **devolves** **and is revealed to us in this world.**
+This occurred **in a way that all three levels the in the existence before us, termed “world,” “year,” “soul,” with their maintenance, are arranged before our eyes, here in this world.** They **were drawn forth and revealed here from the world of *Yetzira*, and *Yetzira* from that which is above it, in such a way that the source of all of these many details before our eyes are in the world of *Atzilut*. Not only that, but even those innovations that are innovated and come** into being **today in this world, every innovation must first be revealed from above in the world of *Atzilut*. From there it comes and devolves and is revealed to us in this world.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 401
@@ -5073,7 +5073,7 @@ This occurred **in a way that all three levels the in the existence before us, t
 קמה) ותדע, שבחינת התלבשות התורה בג' בחינות המציאות: עולם, שנה, נפש, וקיומיהם שבעוה"ז, החומריים כנ"ל, הנה מכאן נמצאים לנו האיסור והטומאה והפסול, שבאים בתורה הנגלית, אשר נתבאר לעיל, שהקב"ה מלובש בה, בסוד "אורייתא וקב"ה חד הוא". אלא בהעלם והסתר גדול, היות והלבושים החומריים האלו, המה הכנפיים, המכסים ומעלימים אותו ית'. אמנם בחינת התלבשות התורה, בבחינת עש"נ הזכים וקיומיהם שבג' העולמות העליונים, שנקראים אצילות, בריאה, יצירה, המה מכונים בכללם, בשם "חכמת הקבלה".
 
 
-**145. Know that the aspect of** **enclothing** **of the Torah in the three aspects of existence of “world,” “year,” “soul,” and their physical maintenance in this world** is the source of the **restrictions and** concepts of **impurity and prohibited things, which appear in the revealed Torah. As explained above, the Holy One, blessed be He, is** **enclothed** **in** the Torah **in the mystical meaning of “Torah and the Holy One, blessed be He, are one,” but in** a state of **great hiddenness and concealment. These material garments** of this world **are the wings that cover and hide Him. However, the aspects of** **enclothing** **of the Torah of “world,” “year,” “soul,” and their maintenance, in their pure** form as found **in the three upper worlds, which are called** ***Atzilut*****,** ***Beria*****,** ***Yetzira*****, are termed overall by the phrase, “the wisdom of the Kabbala.”**
+**145. Know that the aspect of enclothing of the Torah in the three aspects of existence of “world,” “year,” “soul,” and their physical maintenance in this world** is the source of the **restrictions and** concepts of **impurity and prohibited things, which appear in the revealed Torah. As explained above, the Holy One, blessed be He, is enclothed in** the Torah **in the mystical meaning of “Torah and the Holy One, blessed be He, are one,” but in** a state of **great hiddenness and concealment. These material garments** of this world **are the wings that cover and hide Him. However, the aspects of enclothing of the Torah of “world,” “year,” “soul,” and their maintenance, in their pure** form as found **in the three upper worlds, which are called *Atzilut*, *Beria*, *Yetzira*, are termed overall by the phrase, “the wisdom of the Kabbala.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 403
@@ -5084,7 +5084,7 @@ This occurred **in a way that all three levels the in the existence before us, t
 קמו) באופן, שחכמת הקבלה והתורה הנגלית, הם היינו הך. אלא, בעוד שהאדם מקבל מבחינת השגחה של הסתר פנים, והקב"ה מסתתר בתורה (כנ"ל ד"ה וז"ש), נבחן, שעוסק בתורת הנגלה, כלומר, שאינו מוכשר לקבל שום הארה מתורה דיצירה, ואצ"ל עוד מלמעלה ליצירה.
 
 
-**146. Accordingly, the wisdom of the Kabbala and the revealed Torah are one and the same. But as long as a person receives from the level of providence of the concealment of** God’s **countenance and the Holy One, blessed be He, conceals Himself in the Torah (as above, #section 101#), he is engaging in the revealed Torah. In other words, he is incapable of receiving any illumination from the Torah of** ***Yetzira*****, and it goes without saying** he is incapable of receiving anything **higher than** ***Yetzira*****.**
+**146. Accordingly, the wisdom of the Kabbala and the revealed Torah are one and the same. But as long as a person receives from the level of providence of the concealment of** God’s **countenance and the Holy One, blessed be He, conceals Himself in the Torah (as above, #section 101#), he is engaging in the revealed Torah. In other words, he is incapable of receiving any illumination from the Torah of *Yetzira*, and it goes without saying** he is incapable of receiving anything **higher than *Yetzira*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 404
@@ -5095,7 +5095,7 @@ This occurred **in a way that all three levels the in the existence before us, t
 וכשהאדם זוכה לגילוי פנים, כנ"ל ד"ה "והנה", אז מתחיל לעסוק בחכמת הקבלה. היות, ולבושי התורה הנגלית בעצמם, נזדככו בעדו, ונעשתה תורתו - תורת היצירה, שנקראת "חכמת הקבלה". ואפילו הזוכה לתורה דאצילות, אין הפירוש ח"ו, שנתחלפו לו אותיות התורה, אלא אותם הלבושים עצמם, של התורה הנגלית, נזדככו לו ונעשו ללבושים זכים מאוד, שהם נעשו בסו"ה "ולא יכנף עוד מוריך, והיו עיניך רואות את מוריך", כנ"ל, שאז נעשו בבחינת "איהו וחיוהי וגרמוהי חד בהון", כנ"ל.
 
 
-However**, when a person merits a revelation of** God’s **countenance, as discussed previously, (#section 83#), then he begins to engage in the wisdom of the Kabbala, since the garments of the revealed Torah themselves have been purified for him, and his Torah has become the Torah of** ***Yetzira*****, which is called “the wisdom of the Kabbala.” Even when** a person **merits the Torah of** ***Atzilut*****, that does not mean, heaven forbid, that the letters of the Torah have been changed for him. Rather, those very same garments of the revealed Torah have been purified for him and become very pure garments, made in the mystical meaning of the verse, “Yet shall not your Teacher hide Himself any more, but your eyes shall see your Teacher.” Then they are made** to be **of the aspect of “He, His lifeforce and His attributes are one,” as mentioned above (#section 137#) .**
+However**, when a person merits a revelation of** God’s **countenance, as discussed previously, (#section 83#), then he begins to engage in the wisdom of the Kabbala, since the garments of the revealed Torah themselves have been purified for him, and his Torah has become the Torah of *Yetzira*, which is called “the wisdom of the Kabbala.” Even when** a person **merits the Torah of *Atzilut*, that does not mean, heaven forbid, that the letters of the Torah have been changed for him. Rather, those very same garments of the revealed Torah have been purified for him and become very pure garments, made in the mystical meaning of the verse, “Yet shall not your Teacher hide Himself any more, but your eyes shall see your Teacher.” Then they are made** to be **of the aspect of “He, His lifeforce and His attributes are one,” as mentioned above (#section 137#) .**
 
 
 ###### Talmud Eser HaSefirot, Introduction 405
@@ -5117,7 +5117,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 אמנם, בעת שזוכה להשגחה הגלויה, ולבחינת תשובה מאהבה, שהזדונות נעשו לו כזכויות, הרי כל הזדונות והשגגות, שנכשל בהם מעת היותו תחת הסתר פנים, הנה נתפשטו עתה מלבושיהם הגסים והמרים מאד, ונתלבשו בבחינת לבושי אור ומצוה וזכויות. כי אותם הלבושים הגסים, בעצמם נתהפכו לזכויות, כנ"ל ד"ה "ולפיכך", עש"ה, שהמה עתה בחינת לבושים, הנמשכים מעולם האצילות, או בריאה, שהמה אינם מכניפים ומכסים על ה"מורה" ית', אלא אדרבה "והיו עיניך רואות את מוריך", כנ"ל.
 
 
-**However, when he merits revealed providence and the aspect of repentance out of love, when his intentional sins become like merits for him, the very coarse and bitter garments of all of the intentional sins and errors in which he had stumbled from the time that he had been under the concealment of** God’s **countenance are now removed. They are clothed in the aspect of garments of** **light** **and mitzva and merits, because those coarse garments in themselves have been transformed into merits, as explained previously (#section 107#). They are now of the aspect of garments drawn from the world of** ***Atzilut*** **or** ***Beria*****, which do not cover and conceal the “Teacher,” may He be blessed, but rather, “your eyes shall see your Teacher.”**
+**However, when he merits revealed providence and the aspect of repentance out of love, when his intentional sins become like merits for him, the very coarse and bitter garments of all of the intentional sins and errors in which he had stumbled from the time that he had been under the concealment of** God’s **countenance are now removed. They are clothed in the aspect of garments of light and mitzva and merits, because those coarse garments in themselves have been transformed into merits, as explained previously (#section 107#). They are now of the aspect of garments drawn from the world of *Atzilut* or *Beria*, which do not cover and conceal the “Teacher,” may He be blessed, but rather, “your eyes shall see your Teacher.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 407
@@ -5128,7 +5128,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 הרי, שאין ח"ו שום חילוף של משהו, בין תורה דאצילות לתורה שבעוה"ז, דהיינו בין חכמת הקבלה לתורת הנגלה. אלא, שכל ההבחן הוא, רק בבחינת האדם, העוסק בתורה. ושנים, עוסקים בתורה, בהלכה אחת ובלשון אחת ממש, ועכ"ז, לאחד תהיה התורה ההיא בבחינת חכמת הקבלה ותורה דאצילות, ולשני תהיה תורה דעשיה ונגלה. והבן זה היטב.
 
 
-**Thus, there is not even the slightest change, heaven forbid, between the Torah of** ***Atzilut*** **and the Torah in this world, meaning, between the wisdom of the Kabbala and the revealed Torah. The entire difference is only of the level of the person engaged in** learning **the Torah. Two people** may be **engaged in** learning **Torah about** the same **halakha and literally with the same words, yet for one** person **that Torah will be on the level of the wisdom of the Kabbala and the Torah of** ***Atzilut*****, and for the other it will be the Torah of** ***Asiya*** **and the revealed** Torah**. Understand this well.**
+**Thus, there is not even the slightest change, heaven forbid, between the Torah of *Atzilut* and the Torah in this world, meaning, between the wisdom of the Kabbala and the revealed Torah. The entire difference is only of the level of the person engaged in** learning **the Torah. Two people** may be **engaged in** learning **Torah about** the same **halakha and literally with the same words, yet for one** person **that Torah will be on the level of the wisdom of the Kabbala and the Torah of *Atzilut*, and for the other it will be the Torah of *Asiya* and the revealed** Torah**. Understand this well.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 408
@@ -5139,7 +5139,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 קמח) ובזה תבין צדקת דברי הגר"א מווילנא ז"ל (בסידור, בברכת התורה), שכתב, שמתחילין התורה בסוד, דהיינו, תורת הנגלה דעשיה, שהיא בחינת נסתר, שהשי"ת מסתתר שם לגמרי כנ"ל. ואח"כ, ברמז, כלומר, שנתגלה ביותר בתורה דיצירה. עד שזוכה לפשט, שה"ס תורה דאצילות, שנקראת "פשט", משום שנתפשטה מכל הלבושים, המסתירים להשי"ת, כמבואר.
 
 
-**148. With this, you can understand the accuracy of the words of the Vilna Gaon, may his memory be for a blessing, who wrote (in the siddur, on the blessing on the Torah) that we begin the Torah with** the aspect of ***sod*** (secret), **meaning the revealed Torah of** ***Asiya*****, which is** secret in that it is of **the aspect of concealment, since Hashem, may He be blessed, conceals Himself there entirely, as explained. Afterwards** we proceed to the Torah aspect of ***remez*** (hint), **meaning that He is** then **more revealed in the Torah of** ***Yetzira*****.** This progression continues **until one merits the *peshat*** (simple meaning), **which is the mystical meaning of the Torah of** ***Atzilut*****, which is called *peshat* since it is *nitpashta*** (stripped) **of all the garments that conceal Hashem, may He be blessed, as has been explained.**
+**148. With this, you can understand the accuracy of the words of the Vilna Gaon, may his memory be for a blessing, who wrote (in the siddur, on the blessing on the Torah) that we begin the Torah with** the aspect of ***sod*** (secret), **meaning the revealed Torah of *Asiya*, which is** secret in that it is of **the aspect of concealment, since Hashem, may He be blessed, conceals Himself there entirely, as explained. Afterwards** we proceed to the Torah aspect of ***remez*** (hint), **meaning that He is** then **more revealed in the Torah of *Yetzira*.** This progression continues **until one merits the *peshat*** (simple meaning), **which is the mystical meaning of the Torah of *Atzilut*, which is called *peshat* since it is *nitpashta*** (stripped) **of all the garments that conceal Hashem, may He be blessed, as has been explained.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 409
@@ -5150,8 +5150,8 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 קמט) ואחר שבאנו לכאן, אפשר ליתן איזה מושג והבחן, בד' העולמות, הנודעים בחכמת הקבלה בשמות: אצילות, בריאה, יצירה, עשיה של הקדושה, ובד' העולמות אבי"ע של הקליפות, הערוכים בסוד "זה לעומת זה", לעומת אבי"ע דקדושה הנ"ל. ותבין כל זה מהביאור הנ"ל, בד' הבחינות של השגת השגחתו ית', ומד' המדרגות של האהבה. ונבאר מתחילה את ד' העולמות אבי"ע דקדושה. ונתחיל מלמטה מעולם העשיה.
 
 
-**The four worlds of** ***Atzilut*****,** ***Beria*****,** ***Yetzira*** **and** ***Asiya*** **of holiness and of the** ***kelippa*** **in the path of divine service**
-**149. Now that we have reached this point, it is possible to present some concept and** provide **discerning insight regarding the four worlds known in the wisdom of Kabbala by the names** ***Atzilut*****,** ***Beria*****,** ***Yetzira*****,** ***Asiya*** **of holiness. Similarly, there are the four worlds of** ***Atzilut*****,** ***Beria*****,** ***Yetzira*****,** ***Asiya*** **of the** ***kelippot******.*** The worlds of the *kelippa* **are arranged in the mystical meaning of "one corresponding to the other," corresponding to** ***Atzilut*****,** ***Beria*****,** ***Yetzira*****,** ***Asiya*** **of holiness. You can understand all this from what was explained above regarding the four aspects of attaining His providence, may He be blessed, and from the four aspects of love. We will first explain the four worlds of** ***Atzilut*****,** ***Beria*****,** ***Yetzira*** **and** ***Asiya*** **of holiness, starting from below, from the world of** ***Asiya*****.**
+**The four worlds of *Atzilut*, *Beria*, *Yetzira* and *Asiya* of holiness and of the *kelippa* in the path of divine service**
+**149. Now that we have reached this point, it is possible to present some concept and** provide **discerning insight regarding the four worlds known in the wisdom of Kabbala by the names *Atzilut*, *Beria*, *Yetzira*, *Asiya* of holiness. Similarly, there are the four worlds of *Atzilut*, *Beria*, *Yetzira*, *Asiya* of the *kelippot.*** The worlds of the *kelippa* **are arranged in the mystical meaning of "one corresponding to the other," corresponding to *Atzilut*, *Beria*, *Yetzira*, *Asiya* of holiness. You can understand all this from what was explained above regarding the four aspects of attaining His providence, may He be blessed, and from the four aspects of love. We will first explain the four worlds of *Atzilut*, *Beria*, *Yetzira* and *Asiya* of holiness, starting from below, from the world of *Asiya*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 410
@@ -5162,7 +5162,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 קנ) כי הנה נתבארו לעיל בד"ה "והנה", ב' הבחינות הראשונות של ההשגחה, מבחינת הסתר פנים, עש"ה. ותדע, ששניהם הם בחינת עולם העשיה, כי ע"כ איתא בספר עץ חיים (שער מ"ח פ"ג), אשר עולם העשיה רובו רע. וגם אותו מיעוט טוב, שישנו בו, מעורב ג"כ יחד עם הרע, בלי להכירו, עכ"ל.
 
 
-**150. It was explained previously (#section 51#)** that there are **two first aspects of providence, of the aspect of the concealment of** the divine **countenance. Know that these two** aspects **are** of **the aspect of the world of** ***Asiya*****. Thus, it is** stated **in *Etz Ḥayyim*** of the Arizal's writings **(Gate 48, Chapter 3) that “the world of** ***Asiya*** **is mostly bad, and** even **the small amount of good in it is mixed together with the bad, so that it is unrecognizable.”**
+**150. It was explained previously (#section 51#)** that there are **two first aspects of providence, of the aspect of the concealment of** the divine **countenance. Know that these two** aspects **are** of **the aspect of the world of *Asiya*. Thus, it is** stated **in *Etz Ḥayyim*** of the Arizal's writings **(Gate 48, Chapter 3) that “the world of *Asiya* is mostly bad, and** even **the small amount of good in it is mixed together with the bad, so that it is unrecognizable.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 411
@@ -5184,7 +5184,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 והבחינה הראשונה של גילוי פנים, היא בחינת "עולם היצירה", וע"כ איתא בע"ח (שער מ"ח פ"ג), שעולם היצירה חציו טוב וחציו רע, עכ"ל. דהיינו, כמ"ש לעיל (ד"ה אמנם), שהמשיג הבחינה הראשונה של גילוי פנים, שהיא בחינה א' של האהבה התלויה בדבר, המכונה רק "תשובה מיראה", הוא נקרא "בינוני", והוא חציו חייב וחציו זכאי, כנ"ל.
 
 
-**The first aspect of the revelation of** the divine **countenance is the aspect of the world of** ***Yetzira*****. Therefore, it is** stated **in *Etz Ḥayyim* (Gate 48, Chapter 3) that “the world of** ***Yetzira*** **is half good and half bad.” That means, as stated above (#section 54#), that a person who attains the first level of the revelation of** the divine **countenance, which is** also **the first level of** the type of **love that is dependent on something,** also **termed repentance out of fear, is called a intermediate.** Accordingly, **he is half-liable and half-meritorious (as explained above).**
+**The first aspect of the revelation of** the divine **countenance is the aspect of the world of *Yetzira*. Therefore, it is** stated **in *Etz Ḥayyim* (Gate 48, Chapter 3) that “the world of *Yetzira* is half good and half bad.” That means, as stated above (#section 54#), that a person who attains the first level of the revelation of** the divine **countenance, which is** also **the first level of** the type of **love that is dependent on something,** also **termed repentance out of fear, is called a intermediate.** Accordingly, **he is half-liable and half-meritorious (as explained above).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 413
@@ -5195,7 +5195,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 והבחינה השניה של האהבה (כנ"ל ד"ה הא'), שהיא ג"כ תלויה בדבר, אלא שאין שום זכר ביניהם, מהיזק ורע כל שהוא. וכן בחינה ג' של האהבה, שהיא בחינה א' של "אהבה שאינה תלויה בדבר", הנה הן שתיהן, בחינת "עולם הבריאה". וע"כ איתא בע"ח (שמ"ח פ"ג), שעולם הבריאה הוא "רובו טוב ומיעוטו רע, ומיעוט הרע אינו ניכר", עש"ה.
 
 
-**bThe second aspect of love (as above, #section 74#), which is also** the type that is **dependent on something, but there is no hint of any damage or bad** within this **aspect whatsoever, is similar to the third aspect of love (as above, section #72#), which is the first aspect of** the type of **love that is not dependent anything. Both** of these **are aspects of the world of** ***Beria*****. Therefore, it is** stated **in *Etz Ḥayyim* (Gate 48, Chapter 3) that “the world of** ***Beria*** **is mostly good and** has a **small amount of evil, and the bad minority is not discernible” (see there).**
+**The second aspect of love (as above, #section 74#), which is also** the type that is **dependent on something, but there is no hint of any damage or bad** within this **aspect whatsoever, is similar to the third aspect of love (as above, section #72#), which is the first aspect of** the type of **love that is not dependent anything. Both** of these **are aspects of the world of *Beria*. Therefore, it is** stated **in *Etz Ḥayyim* (Gate 48, Chapter 3) that “the world of *Beria* is mostly good and** has a **small amount of evil, and the bad minority is not discernible” (see there).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 414
@@ -5206,7 +5206,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 דהיינו, כמ"ש לעיל (ד"ה ואומר), בפירוש הברייתא, שמתוך שהבינוני זוכה למצוה אחת, הוא מכריע את עצמו לכף זכות, שנקרא משום זה "רובו טוב", והיינו בחינה ב' של האהבה. ומיעוט הרע, שאינו ניכר, שישנו בבריאה, נמשך מבחינה ג' של האהבה, שהיא "אינה תלויה בדבר". וגם כבר הכריע את עצמו לכף זכות, אמנם עדיין לא הכריע את העולם כולו (כנ"ל ד"ה ונתבאר), שנמצא מזה, שמיעוטו רע, כי עדיין אין האהבה הזו בבחינת נצחיות, כמ"ש שם, עש"ה. אמנם, אין המיעוט הזה ניכר, כי עדיין לא הרגיש שום רע והיזק, אפילו כלפי אחרים (כנ"ל ד"ה הב').
 
 
-**this is="" like="" what="" i="" wrote="" above,="" (#section="" 116#),="" in="" the="" explanation="" of="" the="" b="" Talmud stating <b>that since the intermediate** person **attains a single mitzva, he tilts his balance to the scale of merit, as a result of which he is said to be mostly good, and this is the second aspect of love. The small amount of evil in** ***Beria*** **that is not discernible is drawn from the third level of love, which is** the type of love that is **not dependent anything, and** a person who possess this love has also **already tilted his balance to the scale of merit. However,** such a person **has not yet tilted the balance of the entire world (as above, #section 119#). Thus, he has a small amount of evil within him, since this love is not yet of the aspect of eternal** love, **as explained above. However, this small amount** of evil **is not discernible, because he has not yet felt any evil or damage evem toward others (as explained above, #section 72#).**</b>
+**this is="" like="" what="" i="" wrote="" above,="" (#section="" 116#),="" in="" the="" explanation="" of="" the(="" b="") Talmud stating that since the intermediate** person **attains a single mitzva, he tilts his balance to the scale of merit, as a result of which he is said to be mostly good, and this is the second aspect of love. The small amount of evil in *Beria* that is not discernible is drawn from the third level of love, which is** the type of love that is **not dependent anything, and** a person who possess this love has also **already tilted his balance to the scale of merit. However,** such a person **has not yet tilted the balance of the entire world (as above, #section 119#). Thus, he has a small amount of evil within him, since this love is not yet of the aspect of eternal** love, **as explained above. However, this small amount** of evil **is not discernible, because he has not yet felt any evil or damage evem toward others (as explained above, #section 72#).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 415
@@ -5217,7 +5217,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 ובחי"ד של האהבה, שפירושה "אהבה שאינה תלויה בדבר, וגם היא נצחית" (כנ"ל ד"ה מידה וד"ה ואע"פ), היא בחינת עולם האצילות. וז"ש בע"ח, שבעולם האצילות אין שום רע כל שהוא, ושם סו"ה לא יגורך רע. כי אחר שהכריע גם את העולם כולו לכף זכות, הרי האהבה נצחית ומוחלטת, ולא יצוייר עוד שום כיסוי והסתר לעולם, כי שם מקום גילוי הפנים לגמרי, בסו"ה "ולא יכנף עוד מוריך, והיו עיניך רואות את מוריך". כי כבר יודע כל עסקיו של הקב"ה עם כל הבריות, בבחינת ההשגחה האמיתית, המתגלה משמו ית' "הטוב והמיטיב לרעים ולטובים", כנ"ל.
 
 
-**The fourth level of love, which is love that is not dependent on anything and which is also eternal (as above, #sections 72# and #section 121#), is of the aspect of the world of** ***Atzilut*****. It is thus written in *Etz Ḥayyim* that in the world of** ***Atzilut*** **there is no evil at all.** *Atzilut* **is the mystical meaning of what is written, “evil shall not sojourn with You” (Psalms 5:5).** This is **because after** a person **has also tilted the balance of the entire world to the side of merit, the love is eternal and absolute, and no covering or concealment is conceivable ever again** in that state. **That** state **is the place of the absolute revelation of** the divine **countenance, in the mystical meaning of what is written, “Yet shall not your Teacher hide Himself any more, but your eyes shall see your Teacher.”** That person **already knows all of the activities of the Holy One with the created beings, within the aspect of the true providence that is revealed from His name that is good and does good to the bad and to the good (as explained above.).**
+**The fourth level of love, which is love that is not dependent on anything and which is also eternal (as above, #sections 72# and #section 121#), is of the aspect of the world of *Atzilut*. It is thus written in *Etz Ḥayyim* that in the world of *Atzilut* there is no evil at all.** *Atzilut* **is the mystical meaning of what is written, “evil shall not sojourn with You” (Psalms 5:5).** This is **because after** a person **has also tilted the balance of the entire world to the side of merit, the love is eternal and absolute, and no covering or concealment is conceivable ever again** in that state. **That** state **is the place of the absolute revelation of** the divine **countenance, in the mystical meaning of what is written, “Yet shall not your Teacher hide Himself any more, but your eyes shall see your Teacher.”** That person **already knows all of the activities of the Holy One with the created beings, within the aspect of the true providence that is revealed from His name that is good and does good to the bad and to the good (as explained above.).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 416
@@ -5228,7 +5228,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 קנא) ובזה תבין ג"כ בחינת ד' העולמות אבי"ע דקליפה, הערוכים לעומת אבי"ע דקדושה, בסוד "זה לעומת זה עשה אלקים". כי המרכבה של הקליפות דעשיה, היא מבחינת הסתר הפנים בב' דרגותיה, שמרכבה ההיא שולטת, כדי לגרום לאדם, שיכריע הכל לכף חובה, ח"ו.
 
 
-**151. With this, you can also understand the aspect of the four worlds of** ***Atzilut*****,** ***Beria*****,** ***Yetzira*** **and** ***Asiya*** **of the** ***kelippa*****, which are arranged corresponding to** ***Atzilut*****,** ***Beria*****,** ***Yetzira*** **and** ***Asiya*** **of holiness, in the mystical meaning of “this corresponding to that did God make” (Ecclesiastes 7:14). The chariot of the** ***kelippot*** **of** ***Asiya***** comes **from the aspect of the concealment of** the divine **countenance in its two levels. This chariot governs in order to cause a person to tilt the balance of everything to the scale of liability, heaven forbid.**
+**151. With this, you can also understand the aspect of the four worlds of *Atzilut*, *Beria*, *Yetzira* and *Asiya* of the *kelippa*, which are arranged corresponding to *Atzilut*, *Beria*, *Yetzira* and *Asiya* of holiness, in the mystical meaning of “this corresponding to that did God make” (Ecclesiastes 7:14). The chariot of the *kelippot* of *Asiya*** comes **from the aspect of the concealment of** the divine **countenance in its two levels. This chariot governs in order to cause a person to tilt the balance of everything to the scale of liability, heaven forbid.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 417
@@ -5239,7 +5239,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 ועולם היצירה דקליפה, תופס בידיו את כף החובה, שאינה מתוקנת בעולם היצירה דקדושה (כנ"ל ד"ה ולפיכך). ובזה שולטים על הבינונים, המקבלים מעולם היצירה, כנ"ל, בסוד "זה לעומת זה עשה אלקים".
 
 
-**The world of** ***Yetzira*** **of the** ***kelippa*** **grasps in its hand the scale of liability, which is not rectified in the world of** ***Yetzira*** **of holiness (as explained, #section 115#). With this,** the *kelippot* of this level **rule over intermediate** people**, who receive from the world of** ***Yetzira*****, in the mystical meaning of “this corresponding to that did God make.”**
+**The world of *Yetzira* of the *kelippa* grasps in its hand the scale of liability, which is not rectified in the world of *Yetzira* of holiness (as explained, #section 115#). With this,** the *kelippot* of this level **rule over intermediate** people**, who receive from the world of *Yetzira*, in the mystical meaning of “this corresponding to that did God make.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 418
@@ -5250,7 +5250,7 @@ However**, when a person merits a revelation of** God’s **countenance, as disc
 ועולם הבריאה דקליפה, יש בידיהם אותו הכח, כדי לבטל את "האהבה התלויה בדבר", דהיינו, רק לבטל את הדבר, שבו נתלית האהבה. והיינו, הבלתי שלימות שבאהבה דבחינה ב'.
 
 
-In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **have power in their hands to nullify love that is dependent on something. This means to say,** they **only** have the power **to nullify the thing on which the love depends. This** weakness is **the lack in the love of the second aspect.**
+In **the world of *Beria* of the *kelippa*,** the *kelippot* **have power in their hands to nullify love that is dependent on something. This means to say,** they **only** have the power **to nullify the thing on which the love depends. This** weakness is **the lack in the love of the second aspect.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 419
@@ -5261,7 +5261,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 ועולם האצילות דקליפה, הוא שתופס בידיו, אותו מיעוט הרע שאינו ניכר, שיש בבריאה, מכח בחינה ג' של האהבה, שאע"פ שהיא אהבה אמיתית, מכח "הטוב והמטיב לרעים ולטובים", שהיא בחינת אצילות דקדושה, עכ"ז, כיון שלא זכה להכריע באופן זה גם את העולם כולו לכף זכות, יש כח ביד הקליפה, להכשיל את האהבה, מכח ההשגחה על האחרים (כנ"ל ד"ה הב').
 
 
-**The world of** ***Atzilut*** **of the** ***kelippa*** **grasps in its hands that small amount of evil that is not discernible and that exists in** ***Beria*****,** deriving **from the power of the third aspect of love.** This love **is true love from the power of the One Who is good and does good to the bad and to the good, which is the aspect of** ***Atzilut*** **of holiness. Nevertheless, since** the person of that level **did not merit** to reach the love that would **also tilt the balance of the entire world to the side of merit, there is power in the hand of the** ***kelippa*** **to undermine this love, from the** aspect of **the power of** God's **providence over others** that the person of this level lacks **(as above, #section 72#).**
+**The world of *Atzilut* of the *kelippa* grasps in its hands that small amount of evil that is not discernible and that exists in *Beria*,** deriving **from the power of the third aspect of love.** This love **is true love from the power of the One Who is good and does good to the bad and to the good, which is the aspect of *Atzilut* of holiness. Nevertheless, since** the person of that level **did not merit** to reach the love that would **also tilt the balance of the entire world to the side of merit, there is power in the hand of the *kelippa* to undermine this love, from the** aspect of **the power of** God's **providence over others** that the person of this level lacks **(as above, #section 72#).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 420
@@ -5272,7 +5272,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 קנב) וז"ש בע"ח, אשר עולם האצילות של הקליפות, עומד לעומת עולם הבריאה, ולא לעומת האצילות, ע"ש. דהיינו, כמו שנתבאר, כי עולם אצילות דקדושה, שמשם נמשכת רק בחינה ד' של האהבה, הרי שאין שם שליטה לקליפות כלל, היות שכבר הכריע את כל העולם לכף זכות, ויודע כל עסקיו של השי"ת, גם בהשגחתו על כל הבריות, מהשגחת שמו ית' "הטוב והמיטיב לרעים ולטובים".
 
 
-**152. Thus, it is written in *Etz Ḥayyim* that the world of** ***Atzilut*** **of the** ***kelippot*** **is positioned in correspondence to the world of** ***Beria*** **and not in corresponding to the world of** ***Atzilut*****, see there. This is as was explained, that in the world of** ***Atzilut*** **of holiness, from which only the fourth type of love is drawn, the** ***kelippot*** **have no governance at all.** A person of this level **has already tilted the balance of the entire world to the scale of merit, and knows all of the activities of God, including His providence over all creatures, from the providence of His name** in that He **is good and does good to the bad and to the good.**
+**152. Thus, it is written in *Etz Ḥayyim* that the world of *Atzilut* of the *kelippot* is positioned in correspondence to the world of *Beria* and not in corresponding to the world of *Atzilut*, see there. This is as was explained, that in the world of *Atzilut* of holiness, from which only the fourth type of love is drawn, the *kelippot* have no governance at all.** A person of this level **has already tilted the balance of the entire world to the scale of merit, and knows all of the activities of God, including His providence over all creatures, from the providence of His name** in that He **is good and does good to the bad and to the good.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 421
@@ -5283,7 +5283,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 אלא בעולם הבריאה, שמשם נמשכת הבחינה הג', שעדיין לא הכריעה את העולם כולו, ועל כן יש עוד אחיזה לקליפות. אלא, שקליפות אלו, נבחנות לאצילות דקליפה, להיותם לעומת בחינה ג', שהיא "האהבה שאינה תלויה בדבר", כנ"ל. שאהבה זו היא בחינת אצילות.
 
 
-**But in the world of** ***Beria***** of holiness**, from which the third type** of love **is drawn,** the person **has not yet tilted the balance of the entire world** to the scale of merit**, and so the** ***kelippot*** **still have a purchase** there**. But these** ***kelippot*** **are considered** as being ***Atzilut*** **of the** ***kelippa*****, since** these *kelippot* **correspond to the third type** of love**, which is love that is not dependent on something,** as this **love is** on **the level of** ***Atzilut*****.**
+**But in the world of *Beria*** of holiness**, from which the third type** of love **is drawn,** the person **has not yet tilted the balance of the entire world** to the scale of merit**, and so the *kelippot* still have a purchase** there**. But these *kelippot* are considered** as being ***Atzilut* of the *kelippa*, since** these *kelippot* **correspond to the third type** of love**, which is love that is not dependent on something,** as this **love is** on **the level of *Atzilut*.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 422
@@ -5294,7 +5294,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 קנג) ונתבארו היטב, ד' עולמות אבי"ע דקדושה והקליפות, שהן בחינת הלעומת של כל עולם ועולם, שהם מבחינת החסרון, שיש בעולם שכנגדו בקדושה, והם שמכונים ד' עולמות אבי"ע של הקליפות, כמבואר.
 
 
-**153.** We **have fully explained the four worlds of** ***Atzilut*****,** ***Beria*****,** ***Yetzira*** **and** ***Asiya*** **of holiness.** We have also explained **the** ***kelippot*****, which are the aspect that corresponds** to **each of the worlds of holiness.** Each world of the *kelippa* is **the aspect of lack that corresponds to one of the worlds of holiness. These** latter **are called the four worlds of** ***Atzilut*****,** ***Beria*****,** ***Yetzira*** **and** ***Asiya*** **of the** ***kelippot*****, as explained.**
+**153.** We **have fully explained the four worlds of *Atzilut*, *Beria*, *Yetzira* and *Asiya* of holiness.** We have also explained **the *kelippot*, which are the aspect that corresponds** to **each of the worlds of holiness.** Each world of the *kelippa* is **the aspect of lack that corresponds to one of the worlds of holiness. These** latter **are called the four worlds of *Atzilut*, *Beria*, *Yetzira* and *Asiya* of the *kelippot*, as explained.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 423
@@ -5339,7 +5339,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 כן הענין שלפנינו: אע"פ שהאדם זוכה להשגה, ואפילו להשגה מתורה דאצילות, מ"מ אינו יודע משם, אלא מה שנוגע לנפשו עצמו, ועדיין אמנם צריך לדעת, כל ג' הבחינות: עולם שנה ונפש, הנ"ל, בכל מקריהם והנהגותיהם, בתכלית ההכרה, כדי שיוכל להבין את עניני התורה המיוחסת לאותו עולם. שענינים אלו, בכל פרטיהם ודקדוקיהם, מבוארים בספרי הזוהר ובספרי הקבלה האמיתיים, שכל חכם ומבין מדעתו, מחוייב להגות בהם יומם ולילה.
 
 
-**The same applies to the matter before us. Although a person** may have **merited insight, and even insight from the Torah of** the level of ***Atzilut*****, nevertheless from there he only knows what relates to his own soul. He still must know all three aspects, “world,” year,” and “soul,” in all of their circumstances and conduct, with a full grasp, so that he may be able to understand the matters of the Torah that are related to that world. These matters with all of their details and particulars are explained in the books of the *Zohar* and in the true books of the Kabbala that every wise person and every person who is able to understand on his own is obligated to study day and night.**
+**The same applies to the matter before us. Although a person** may have **merited insight, and even insight from the Torah of** the level of ***Atzilut*, nevertheless from there he only knows what relates to his own soul. He still must know all three aspects, “world,” year,” and “soul,” in all of their circumstances and conduct, with a full grasp, so that he may be able to understand the matters of the Torah that are related to that world. These matters with all of their details and particulars are explained in the books of the *Zohar* and in the true books of the Kabbala that every wise person and every person who is able to understand on his own is obligated to study day and night.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 427
@@ -5361,7 +5361,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 אמנם יש בזה דבר גדול, וראוי לפרסמו: כי יש סגולה נפלאה לאין ערוך, לעוסקים בחכמת הקבלה, ואע"פ שאינם מבינים מה שלומדים, אלא מתוך החשק והרצון החזק, להבין מה שלומדים, מעוררים עליהם את האורות המקיפים את נשמתם.
 
 
-**However, there is an important point here, worthy of being publicized. There is an incredible, incomparable power of those who engage in** study of **the wisdom of the Kabbala, even if they do not understand what they learn,** because **out of** their **strong desire and will to understand what they are learning, they bring upon themselves the** **lights** **that surround their soul.**
+**However, there is an important point here, worthy of being publicized. There is an incredible, incomparable power of those who engage in** study of **the wisdom of the Kabbala, even if they do not understand what they learn,** because **out of** their **strong desire and will to understand what they are learning, they bring upon themselves the lights that surround their soul.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 429
@@ -5383,7 +5383,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 והנה, כל עוד, שלא זכה האדם לשלימותו, נבחנים לו אותם האורות, העתידים להגיע אליו, בבחינת "אורות מקיפים", שמשמעותם היא, שעומדים מוכנים בעדו, אלא שהמה מחכים לאדם, שיזכה את כלי הקבלה שלו, ואז יתלבשו האורות האלו בכלים המוכשרים.
 
 
-**As long as a person is not complete, those** **lights** **that are slated to come to him in the future are in the state of the** **level** **of** **surrounding lights** **relative to him. This means that** these lights **stand ready for this person, but they are waiting for him to attain his** **vessels** **with which to receive, at which time these** **lights** **will be** **enclothed** **in the prepared vessels.**
+**As long as a person is not complete, those lights that are slated to come to him in the future are in the state of the level of surrounding lights relative to him. This means that** these lights **stand ready for this person, but they are waiting for him to attain his vessels with which to receive, at which time these lights will be enclothed in the prepared vessels.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 431
@@ -5394,7 +5394,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 ולפיכך, גם בשעה שחסרו לו הכלים, הנה, בשעה שהאדם עוסק בחכמה הזאת, ומזכיר את השמות של האורות והכלים, שיש להם מבחינת נשמתו שייכות אליו, הנה הם תיכף מאירים עליו, בשיעור מסויים. אלא, שהם מאירים לו בלי התלבשות בפנימיות נשמתו, מטעם שחסרים הכלים המוכשרים לקבלתם, כאמור. אמנם ההארה, שמקבל פעם אחר פעם, בעת העסק, מושכים עליו חן ממרומים, ומשפיעים בו שפע של קדושה וטהרה, שהמה מקרבים את האדם מאד, שיגיע לשלימותו.
 
 
-**Therefore, even while** this person **is** still **lacking** those **vessels****, when he engages in** studying **this wisdom and mentions the names of the** **lights** **and** **vessels** **that have a connection to him through the aspect of his soul, they immediately shine on him, to a certain extent. However, they illuminate him without being** **enclothed** **in the interior of his soul, because the** **vessels** **ready to receive** these lights **are missing, as stated. However, the illumination that he receives time after time as he engages** in that study **draws supernal favor onto him, and transmits** ***shefa*** **of holiness and purity onto him, which brings him very close to** the state of **completion.**
+**Therefore, even while** this person **is** still **lacking** those **vessels, when he engages in** studying **this wisdom and mentions the names of the lights and vessels that have a connection to him through the aspect of his soul, they immediately shine on him, to a certain extent. However, they illuminate him without being enclothed in the interior of his soul, because the vessels ready to receive** these lights **are missing, as stated. However, the illumination that he receives time after time as he engages** in that study **draws supernal favor onto him, and transmits *shefa* of holiness and purity onto him, which brings him very close to** the state of **completion.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 432
@@ -5471,7 +5471,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 לפיכך לקחתי לי עתה דרך אחרת, ע"ד "תפשת מועט תפשת". והוא הספר הזה "תלמוד עשר הספירות להאריז"ל", שבו אני מקבץ מספרי האריז"ל, וביחוד מספר "עץ חיים" שלו, כל המאמרים העיקריים, הנוגעים לביאור עשר הספירות, שהצבתי אותם בראש כל דף. ועליו עשיתי ביאור אחד רחב, הנקרא בשם "אור פנימי", וביאור שני, הנקרא "הסתכלות פנימית", המבארים כל מלה וכל ענין, המובאים בדברי האריז"ל בראש הדף, בפשטות ובלשון קלה, עד כמה שיכולתי.
 
 
-**Therefore, I now have taken a different approach, in the way of “If you grasp few, you grasp something” (*Sukkah* 5b), which is this book, *Talmud Eser HaSefirot LeHaArizal*. In it, I gather all of the principal statements related to explaining the ten** ***sefirot*** **from the books of the Arizal, and in particular from his book *Etz Ḥayyim.* I have placed** these statements **at the top of every page, and on** that collection of statements **I have composed an extensive commentary called *Or Penimi.*** Additionally, I composed **a second commentary called *Histaklut Penimit*, which explains every word and every topic** discussed **in the Arizal’s words at the top of the page, in as simple and easy a language as I could.**
+**Therefore, I now have taken a different approach, in the way of “If you grasp few, you grasp something” (*Sukkah* 5b), which is this book, *Talmud Eser HaSefirot LeHaArizal*. In it, I gather all of the principal statements related to explaining the ten *sefirot* from the books of the Arizal, and in particular from his book *Etz Ḥayyim.* I have placed** these statements **at the top of every page, and on** that collection of statements **I have composed an extensive commentary called *Or Penimi.*** Additionally, I composed **a second commentary called *Histaklut Penimit*, which explains every word and every topic** discussed **in the Arizal’s words at the top of the page, in as simple and easy a language as I could.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 439
@@ -5482,7 +5482,7 @@ In **the world of** ***Beria*** **of the** ***kelippa*****,** the *kelippot* **h
 וחילקתי הספר לששה-עשר חלקים, שכל חלק יהיה שיעור אחד על ענין מיוחד שבעשר הספירות. אשר ה"אור פנימי" מבאר בעיקר את דברי האריז"ל, המובאים באותו השיעור, ו"הסתכלות פנימית" מבארת בעיקר הענין בהקף הכללי. ועליהם סדרתי "לוח השאלות" ו"לוח התשובות" על כל המלות ועל כל הענינים, המובאים באותו החלק.
 
 
-**I have divided the book into sixteen sections. Each section is one lesson on a specific topic of the ten** ***sefirot*****. *Or Penimi* mainly explains the words of the Arizal in that lesson, and *Histaklut Penimit* mainly explains the topic with a general scope. In regard to these** commentaries**, I have arranged a list of questions and a list of answers on all of the words and on all of the topics** discussed **in that section.**
+**I have divided the book into sixteen sections. Each section is one lesson on a specific topic of the ten *sefirot*. *Or Penimi* mainly explains the words of the Arizal in that lesson, and *Histaklut Penimit* mainly explains the topic with a general scope. In regard to these** commentaries**, I have arranged a list of questions and a list of answers on all of the words and on all of the topics** discussed **in that section.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 440
@@ -5611,7 +5611,7 @@ footnotes:
 והנה אחר הצמצום הנ"ל, אשר אז נשאר מקום החלל ואויר פנוי וריקני באמצע אור הא"ס ממש כנ"ל, הנה כבר היה מקום שיוכלו להיות שם הנאצלים והנבראים והיצורים והנעשים. ואז המשיך מן אור א"ס, קו א' ישר מן האור העגול שלו מלמעלה למטה, ומשתלשל, ויורד תוך החלל ההוא.
 
 
-1.**Explaining that the light of the Infinite continued a line of light to the worlds, which emanated and were created in the space that contracted. And within it are five aspects:<b> From the Infinite, a line of light extended into the space. Now, after the mentioned contraction, which left a space with empty air and void in the midst of the light of the Infinite as described above, there was already a place where the emanated and the created could exist. At that point, a straight line extended from the Infinite Light, descending from above to below, and it continued to unfold as it entered that space.**</b>
+1.**Explaining that the light of the Infinite continued a line of light to the worlds, which emanated and were created in the space that contracted. And within it are five aspects: From the Infinite, a line of light extended into the space. Now, after the mentioned contraction, which left a space with empty air and void in the midst of the light of the Infinite as described above, there was already a place where the emanated and the created could exist. At that point, a straight line extended from the Infinite Light, descending from above to below, and it continued to unfold as it entered that space.**
 
 
 ###### Talmud Eser HaSefirot, Section I 2:2

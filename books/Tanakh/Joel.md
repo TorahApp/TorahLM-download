@@ -148,7 +148,7 @@ Be ashamed, O you farmers; wail, O you vinedressers, for the wheat and for the b
 [https://torahapp.org/share/book/Joel/r/1:12](https://torahapp.org/share/book/Joel/r/1:12)
 
 
-הַגֶּ֣פֶן הוֹבִ֔ישָׁה וְהַתְּאֵנָ֖ה אֻמְלָ֑לָה רִמּ֞וֹן גַּם־תָּמָ֣ר וְתַפּ֗וּחַ כׇּל־עֲצֵ֤י הַשָּׂדֶה֙ יָבֵ֔שׁוּ כִּי־הֹבִ֥ישׁ שָׂשׂ֖וֹן מִן־בְּנֵ֥י אָדָֽם׃{ס}
+הַגֶּ֣פֶן הוֹבִ֔ישָׁה וְהַתְּאֵנָ֖ה אֻמְלָ֑לָה רִמּ֞וֹן גַּם־תָּמָ֣ר וְתַפּ֗וּחַ כׇּל־עֲצֵ֤י הַשָּׂדֶה֙ יָבֵ֔שׁוּ כִּי־הֹבִ֥ישׁ שָׂשׂ֖וֹן מִן־בְּנֵ֥י אָדָֽם׃ {ס}
 
 
 The vine is dried up, and the fig tree languishes; the pomegranate tree, the palm tree also, and the apple tree, all the trees of the field, are withered because joy is withered away from the sons of men.
@@ -236,7 +236,7 @@ O Lord, to thee do I cry: for the fire has devoured the pastures of the wilderne
 [https://torahapp.org/share/book/Joel/r/1:20](https://torahapp.org/share/book/Joel/r/1:20)
 
 
-גַּם־בַּהֲמ֥וֹת שָׂדֶ֖ה תַּעֲר֣וֹג אֵלֶ֑יךָ כִּ֤י יָֽבְשׁוּ֙ אֲפִ֣יקֵי מָ֔יִם וְאֵ֕שׁ אָכְלָ֖ה נְא֥וֹת הַמִּדְבָּֽר׃{ס}
+גַּם־בַּהֲמ֥וֹת שָׂדֶ֖ה תַּעֲר֣וֹג אֵלֶ֑יךָ כִּ֤י יָֽבְשׁוּ֙ אֲפִ֣יקֵי מָ֔יִם וְאֵ֕שׁ אָכְלָ֖ה נְא֥וֹת הַמִּדְבָּֽר׃ {ס}
 
 
 Even beasts of the field cry to Thee: for the water courses are dried up, and the fire has devoured the pastures of the wilderness.
@@ -393,7 +393,7 @@ and rend your hearts, and not your garments, and turn to the Lord your God: for 
 [https://torahapp.org/share/book/Joel/r/2:14](https://torahapp.org/share/book/Joel/r/2:14)
 
 
-מִ֥י יוֹדֵ֖עַ יָשׁ֣וּב וְנִחָ֑ם וְהִשְׁאִ֤יר אַחֲרָיו֙ בְּרָכָ֔ה מִנְחָ֣ה וָנֶ֔סֶךְ לַיהֹוָ֖ה אֱלֹהֵיכֶֽם׃{פ}
+מִ֥י יוֹדֵ֖עַ יָשׁ֣וּב וְנִחָ֑ם וְהִשְׁאִ֤יר אַחֲרָיו֙ בְּרָכָ֔ה מִנְחָ֣ה וָנֶ֔סֶךְ לַיהֹוָ֖ה אֱלֹהֵיכֶֽם׃ {פ}
 
 
 Who knows whether he will not turn and relent, and leave a blessing behind him; a meal offering and a drink offering for the Lord your God?
@@ -536,7 +536,7 @@ And you shall eat in plenty, and be satisfied, and praise the name of the Lord y
 [https://torahapp.org/share/book/Joel/r/2:27](https://torahapp.org/share/book/Joel/r/2:27)
 
 
-וִידַעְתֶּ֗ם כִּ֣י בְקֶ֤רֶב יִשְׂרָאֵל֙ אָ֔נִי וַאֲנִ֛י יְהֹוָ֥ה אֱלֹהֵיכֶ֖ם וְאֵ֣ין ע֑וֹד וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם׃{פ}
+וִידַעְתֶּ֗ם כִּ֣י בְקֶ֤רֶב יִשְׂרָאֵל֙ אָ֔נִי וַאֲנִ֛י יְהֹוָ֥ה אֱלֹהֵיכֶ֖ם וְאֵ֣ין ע֑וֹד וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם׃ {פ}
 
 
 And you shall know that I am in the midst of Yisra᾽el, and that I am the Lord your God, and there it is none else: and my people shall never be ashamed.
@@ -685,7 +685,7 @@ Behold, I will raise them out of the place to which you have sold them, and will
 [https://torahapp.org/share/book/Joel/r/4:8](https://torahapp.org/share/book/Joel/r/4:8)
 
 
-וּמָכַרְתִּ֞י אֶת־בְּנֵיכֶ֣ם וְאֶת־בְּנֽוֹתֵיכֶ֗ם בְּיַד֙ בְּנֵ֣י יְהוּדָ֔ה וּמְכָר֥וּם לִשְׁבָאיִ֖ם אֶל־גּ֣וֹי רָח֑וֹק כִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃{פ}
+וּמָכַרְתִּ֞י אֶת־בְּנֵיכֶ֣ם וְאֶת־בְּנֽוֹתֵיכֶ֗ם בְּיַד֙ בְּנֵ֣י יְהוּדָ֔ה וּמְכָר֥וּם לִשְׁבָאיִ֖ם אֶל־גּ֣וֹי רָח֑וֹק כִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}
 
 
 and I will sell your sons and your daughters into the hand of the children of Yehuda, and they shall sell them to the Shevayim, to a people far off: for the Lord has spoken it.
@@ -784,7 +784,7 @@ And the Lord roars out of Żiyyon, and utters his voice from Yerushalayim; and t
 [https://torahapp.org/share/book/Joel/r/4:17](https://torahapp.org/share/book/Joel/r/4:17)
 
 
-וִידַעְתֶּ֗ם כִּ֣י אֲנִ֤י יְהֹוָה֙ אֱלֹ֣הֵיכֶ֔ם שֹׁכֵ֖ן בְּצִיּ֣וֹן הַר־קׇדְשִׁ֑י וְהָיְתָ֤ה יְרוּשָׁלַ֙͏ִם֙ קֹ֔דֶשׁ וְזָרִ֥ים לֹא־יַֽעַבְרוּ־בָ֖הּ עֽוֹד׃{ס}
+וִידַעְתֶּ֗ם כִּ֣י אֲנִ֤י יְהֹוָה֙ אֱלֹ֣הֵיכֶ֔ם שֹׁכֵ֖ן בְּצִיּ֣וֹן הַר־קׇדְשִׁ֑י וְהָיְתָ֤ה יְרוּשָׁלַ֙͏ִם֙ קֹ֔דֶשׁ וְזָרִ֥ים לֹא־יַֽעַבְרוּ־בָ֖הּ עֽוֹד׃ {ס}
 
 
 So shall you know that I am the Lord your God dwelling in Żiyyon, my holy mountain: then shall Yerushalayim be holy, and no strangers shall pass through her any more.

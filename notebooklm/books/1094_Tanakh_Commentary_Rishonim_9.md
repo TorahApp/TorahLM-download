@@ -1532,7 +1532,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **אין שם דשן.** וא"ת מנ"ל דלמא הא דכפליה לעכובא הוא שאם אין שם דשן פסול וי"ל דלא הל"ל אלא על הדשן ישרף מאי על שפך הדשן אלא ודאי על מקום הדשן אף ע"פ שאין שם דשן כלל:
 
 
-**There are no ashes there.** You might ask: How does Rashi know? Perhaps the verse’s repetition is to [make it] an absolute requirement, that if there are no ashes there, it is invalid? (*Re”m*). The answer is: It should only say: “It shall be burnt upon the ashes.” Why [does it say:] “It shall be burned *where*the ashes*are thrown*”? Rather, it must be [that it teaches he burns the bullock] upon the place of the ashes although there are no ashes there at all.
+**There are no ashes there.** You might ask: How does Rashi know? Perhaps the verse’s repetition is to [make it] an absolute requirement, that if there are no ashes there, it is invalid? (*Re”m*). The answer is: It should only say: “It shall be burnt upon the ashes.” Why [does it say:] “It shall be burned *where* the ashes *are thrown*”? Rather, it must be [that it teaches he burns the bullock] upon the place of the ashes although there are no ashes there at all.
 
 
 ###### Siftei Chakhamim, Leviticus 4:13:1
@@ -2192,7 +2192,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **במזרחו.** משום דכתיב אצל המזבח, הכבש שהיא אצל המזבח. ומנא לן שהיה במזרחו של כבש. מוכח משום דכתיב אצל המזבח קדמה בפרשת ויקרא. וגם שם משמע אצל הכבש. וכתיב בהדיא קדמה, א"כ ש"מ שמקום הדשן היה במזרחה דהיינו קדמה:
 
 
-**On the east of it.**This is because it is written “next to the altar,” and the ramp was next to the altar. How do we know that it was the eastern side of the ramp? This is proven from what it is written in Parshas Vayikro (1:16): “Beside the altar, eastward, [to the place of the ashes].” There, too, it implies next to the ramp, and it is clearly written “eastward.” Perforce the place of the ashes was at the eastern side of the ramp, and that is what is meant by “eastward.”
+**On the east of it.** This is because it is written “next to the altar,” and the ramp was next to the altar. How do we know that it was the eastern side of the ramp? This is proven from what it is written in Parshas Vayikro (1:16): “Beside the altar, eastward, [to the place of the ashes].” There, too, it implies next to the ramp, and it is clearly written “eastward.” Perforce the place of the ashes was at the eastern side of the ramp, and that is what is meant by “eastward.”
 
 
 ###### Siftei Chakhamim, Leviticus 6:3:6
@@ -2214,7 +2214,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **בגדים שבישל.** אם היה כתיב ופשט את בגדיו ולבש בגדים אחרים, הייתי אומר שהוא חובה, אם היה לבוש עתה בגדי כהונה ילבש עתה בגדי חול, או להיפך. אבל עתה שכתוב ולבש בגדים אחרים, משמע בגדים כמו ראשונים, כלומר אם יהיו הראשונים חולין ילבש גם עתה בגדי חולין, א"כ מ"ש בין ראשונים לאחרונים, לכך פירש רש"י בגדים אחרים, פחותים מהם, אבל אלו ואלו בגדי קודש הם, א"כ למה ופשט, אלא ע"כ דרך ארץ וכו', ואין זה אלא דרך ארץ:
 
 
-**Clothes in which he cooked.**If Scripture had written: “He shall [then] remove his garments and dress in others,” I would understand that it is an obligation: If he wore [until] now priestly garments, he should now wear non-sacred garments, or vice versa. However, now that it is written, “He shall [then] remove his garments and dress in other *garments*,” this implies garments like the first ones, i.e., if the first ones were non-sacred, he should now wear non-sacred ones as well. If so, what is the difference between the first ones and the second ones? Therefore, Rashi explains that the other garments are of lesser worth than these, but both are sacred garments. If so, why does he need to remove them? Perforce [it is because of] good manners: “This is not [obligatory,] but good manners.”
+**Clothes in which he cooked.** If Scripture had written: “He shall [then] remove his garments and dress in others,” I would understand that it is an obligation: If he wore [until] now priestly garments, he should now wear non-sacred garments, or vice versa. However, now that it is written, “He shall [then] remove his garments and dress in other *garments*,” this implies garments like the first ones, i.e., if the first ones were non-sacred, he should now wear non-sacred ones as well. If so, what is the difference between the first ones and the second ones? Therefore, Rashi explains that the other garments are of lesser worth than these, but both are sacred garments. If so, why does he need to remove them? Perforce [it is because of] good manners: “This is not [obligatory,] but good manners.”
 
 
 ###### Siftei Chakhamim, Leviticus 6:4:2
@@ -2225,7 +2225,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **הצבור.** דק"ל והא לעיל כתיב והרים והכא כתיב והוציא. ועוד, הכא כתיב אל מחוץ למחנה והתם כתיב אצל המזבח. ועל זה פירש הצבור בתפוח, וזה הוא ההפרש שבין והרים ובין והוציא וגו':
 
 
-**Which are gathered.**Rashi is answering the question: Above, it is written, “and he shall separate,” and here it is written, “he shall take out”! Furthermore, here it is written: “beyond the encampment,” and there it is written, “next to the altar.” Upon this Rashi explains: “[He shall take out the ashes] which are gathered in the heap.” This, then, is the difference between [the mitzvah of] “and he shall separate” and [the mitzvah of] “he shall take out” — [the terumoh was obligatory every day and the removal was only when there was a great deal of ash. Also, the terumoh was from the innermost ashes and the removal was from the ashes gathered in the heap] (*Re’m*).
+**Which are gathered.** Rashi is answering the question: Above, it is written, “and he shall separate,” and here it is written, “he shall take out”! Furthermore, here it is written: “beyond the encampment,” and there it is written, “next to the altar.” Upon this Rashi explains: “[He shall take out the ashes] which are gathered in the heap.” This, then, is the difference between [the mitzvah of] “and he shall separate” and [the mitzvah of] “he shall take out” — [the terumoh was obligatory every day and the removal was only when there was a great deal of ash. Also, the terumoh was from the innermost ashes and the removal was from the ashes gathered in the heap] (*Re’m*).
 
 
 ###### Siftei Chakhamim, Leviticus 6:5:1
@@ -2280,7 +2280,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **בב' לאוין.** דכתיב שני פעמים לא תכבה:
 
 
-**Two prohibitions.**Because it is written twice, “It shall not go out.”
+**Two prohibitions.** Because it is written twice, “It shall not go out.”
 
 
 ###### Siftei Chakhamim, Leviticus 6:7:1
@@ -2324,7 +2324,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **שלא יעשה מדה.** פירוש שלא יעשה כלי שמחזיק קומץ וימדוד בו, והוכחתו מדכתיב בקמצו ולא כתיב מלא קמצו:
 
 
-**That he should not take [the fistful] by measure.**Meaning: He should not make a utensil that holds a fistful and use it to measure. Rashi’s proof is because it is written בקמצו and it is not written מלא קמצו (the full fistful) [as in 2:2 above].
+**That he should not take [the fistful] by measure.** Meaning: He should not make a utensil that holds a fistful and use it to measure. Rashi’s proof is because it is written בקמצו and it is not written מלא קמצו (the full fistful) [as in 2:2 above].
 
 
 ###### Siftei Chakhamim, Leviticus 6:8:2
@@ -2346,7 +2346,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **מקטירו.** כדכתיב והרים ממנו בקמצו ואח"כ כתיב ואת כל הלבונה, משמע שאין הלבונה בכלל הקמיצה:
 
 
-**And burns it.**[Rashi knows this] because it is written, “He shall separate from it, when he takes his fistful,” and afterwards it is written: “and all the frankincense.” This implies that the frankincense is not included in the taking of the fistful.
+**And burns it.** [Rashi knows this] because it is written, “He shall separate from it, when he takes his fistful,” and afterwards it is written: “and all the frankincense.” This implies that the frankincense is not included in the taking of the fistful.
 
 
 ###### Siftei Chakhamim, Leviticus 6:9:1
@@ -2401,7 +2401,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ויבלעו.** מדכתיב אשר יגע בהם ל"ל. אלא לומר לך יגע ויכנס בהם שיבלע בתוכו:
 
 
-**And absorb from it.**It is written, “Whatever shall touch,” why then does it say, “*them*”? Rather, [the extra word *them*] teaches that it touches and enters into them, [i.e.,] it is absorbed within.
+**And absorb from it.** It is written, “Whatever shall touch,” why then does it say, “*them*”? Rather, [the extra word *them*] teaches that it touches and enters into them, [i.e.,] it is absorbed within.
 
 
 ###### Siftei Chakhamim, Leviticus 6:11:3
@@ -2412,7 +2412,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **פסולה יפסלו.** דהיינו מקור נגיעתו ולא כולו:
 
 
-**If it is invalid, they become invalid.**I.e., the place where it touches, but not all of it.
+**If it is invalid, they become invalid.** I.e., the place where it touches, but not all of it.
 
 
 ###### Siftei Chakhamim, Leviticus 6:11:4
@@ -2456,7 +2456,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **בתנור וחוזר ומטגנה.** מדכתיב תופני שהוא תיבות תפי נא משמע שהיא חיה למדנו שכשיאפה תהא חיה ולא מטוגנת, לכך פירש רש"י שהיא אפויה מתחילה ואח"כ מטגנה:
 
 
-**In an oven and thereupon fries it.**[Rashi knows this] because it is written תופני which comprises the words תפי נא (baked raw), implying that it is uncooked. This teaches that it should be uncooked when he bakes it and not fried. Therefore, Rashi explains that it is baked originally and afterwards fried.
+**In an oven and thereupon fries it.** [Rashi knows this] because it is written תופני which comprises the words תפי נא (baked raw), implying that it is uncooked. This teaches that it should be uncooked when he bakes it and not fried. Therefore, Rashi explains that it is baked originally and afterwards fried.
 
 
 ###### Siftei Chakhamim, Leviticus 6:14:2
@@ -2489,7 +2489,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **כולה כליל.** לאפוקי שלא תפרוש כליל כל המנחות, ופרושו כל המנחות תקטר הקומץ, ופירש כליל כולה נשרפת, וכן כל מנחת כהן של נדבה, כלומר לא שמנחת כהן מתחלפת ממנחת כהן משיח, לכך הוסיף וכן וכו', שגם היא כליל, והוסיף של נדבה שלולא זה משמע וכן מנחת כהן שהיא חובה דומיא דשל כהן המשיח, אבל נדבה לא, קמ"ל ששתיהן כליל:
 
 
-**All of it is completely [burnt].**This is to exclude that you should not explain “כליל (completely burnt)” refers to all the meal-offerings, and it means that the *fistful* of all the mealofferings should be burnt. [Therefore, Rashi explains that the word כליל refers only to this mealoffering,] and כליל means all of it is completely burnt. So too, every meal-offering of a *kohein*, of a voluntary offering. I.e., not that a *kohein*’s meal offering should be different than an anointed *kohein*’s meal offering — that is why Rashi adds: “so too, etc.” — that it is also completely burnt. Rashi adds, “of a voluntary offering,” because without this it would imply: So too the *kohein*’s obligatory meal offering [is completely burnt], just as the anointed *kohein*’s [meal offering that is obligatory], but not a voluntary one. Therefore, it lets us know that both of them are completely burnt.
+**All of it is completely [burnt].** This is to exclude that you should not explain “כליל (completely burnt)” refers to all the meal-offerings, and it means that the *fistful* of all the mealofferings should be burnt. [Therefore, Rashi explains that the word כליל refers only to this mealoffering,] and כליל means all of it is completely burnt. So too, every meal-offering of a *kohein*, of a voluntary offering. I.e., not that a *kohein*’s meal offering should be different than an anointed *kohein*’s meal offering — that is why Rashi adds: “so too, etc.” — that it is also completely burnt. Rashi adds, “of a voluntary offering,” because without this it would imply: So too the *kohein*’s obligatory meal offering [is completely burnt], just as the anointed *kohein*’s [meal offering that is obligatory], but not a voluntary one. Therefore, it lets us know that both of them are completely burnt.
 
 
 ###### Siftei Chakhamim, Leviticus 6:15:3
@@ -2511,7 +2511,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **שוה לגבוה.** כלומר, מפני שאמר כליל תהיה ולא אמר אם לגבוה אם להדיוט, מש"ה פירש כולה לגבוה, כלומר לשרפה:
 
 
-**Equally, to the Most High.**I.e., since it says “shall be completely,” but it did not say whether for the sake of the Most High [burnt on the altar] or for an ordinary person [completely eaten], for this reason Rashi explains it is entirely for the Most High, i.e., it is burnt.
+**Equally, to the Most High.** I.e., since it says “shall be completely,” but it did not say whether for the sake of the Most High [burnt on the altar] or for an ordinary person [completely eaten], for this reason Rashi explains it is entirely for the Most High, i.e., it is burnt.
 
 
 ###### Siftei Chakhamim, Leviticus 6:19:1
@@ -2544,7 +2544,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **מקום דם.** דמשמעות הקרא דצריך להזות כל הבגד, וזה א"א, לכן פירש ואם, ופי' ואשר יהא מזה כמו שפירש"י בסמוך: [בת"כ] יכול יהא בגד כולו טעון כבוס, ת"ל אשר יזה עליה תכבס, מקום הדם טעון כבוס ואין הבגד כולו טעון כבוס:
 
 
-**Bloodspot on the garment.**The verse implies that one is required to sprinkle on the entire garment, but this cannot be. Therefore, Rashi explains: “If...” And the meaning of “ואשר” is: [If] it will have been sprinkled, as Rashi explains nearby. In Toras Kohanim: You might think that the entire garment requires washing, therefore, the Torah says: “Whatever it is sprinkled upon, you shall wash” — the bloodspot requires washing but the entire garment does not require washing.
+**Bloodspot on the garment.** The verse implies that one is required to sprinkle on the entire garment, but this cannot be. Therefore, Rashi explains: “If...” And the meaning of “ואשר” is: [If] it will have been sprinkled, as Rashi explains nearby. In Toras Kohanim: You might think that the entire garment requires washing, therefore, the Torah says: “Whatever it is sprinkled upon, you shall wash” — the bloodspot requires washing but the entire garment does not require washing.
 
 
 ###### Siftei Chakhamim, Leviticus 6:20:3
@@ -2566,7 +2566,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **נעשה נותר.** לאחר יום ולילה הבא אחריו. וא"ת ולשהייה אחר עמוד השחר דלמחר, דלהוי נותן טעם לפגם, ולא להוי בשבירה וחריקה, וי"ל כיון דבעמוד השחר דלמחר מיד חל עליהם חיוב שבירה ומריקה תו לא פקע, אפילו לאחר מכן, הרא"ם: [ד"ד] על קושית הרא"ם עמדתי מרעיד ומשתומם, מה זה בידו להקשות כן, דדוקא לענין אכילה דבטעם האיסור תליא מלתא, אז יש היתר בנותן טעם לפגם שאינו נהנה, משא"כ בנותר שדינו בשריפה, עיקר מצות שריפה שלו אפילו אחר שנפגם ונשתהה יותר מזמנו, דכל שהוא בעולם חייב לשרפו, ומה יועיל בזה טעם לפגם, וע"כ צותה תורה לשבר כלי חרס ולמרוק ולשטוף כלי נחשת שלא יבא לידי פגם ויהיה נותר בעמוד השחר שאסור להביא לידי נותר, וא"כ מאי קשיא להרא"ם, דלמה הצריך כו', דאדרבה מטעם זה צריך שבירה שלא יבא אח"כ לידי נותר ויטעון שריפה, ומה תועיל פגימת לבטל מצות שריפה ממנו, ולא שאמרה תורה שצריכה שבירה משום שיפליט אח"כ בתבשיל שיתבשלו בו, דודאי אפילו אם רוצה להניחו ולא לבשל בו אח"כ שום דבר אינו מועיל, אלא שעושה איסור במה שעושה נותר ופוגם הקדשים, ולכן צריך כאן שבירה, שכיון שאין שייך בו שריפה בבליעת נותר שבו:
 
 
-**Becomes**נותר****(meat left overnight that is invalid and must be burnt). After the day and the night that follows it. You might ask: Leave it until after daybreak on the morrow when it [the taste absorbed in the vessel’s wall] will give a bad taste (נותן טעם לפגם) and it will not require breaking or scouring! The answer is: Since at daybreak on the morrow the obligation to break or scour is immediate, it does not lapse afterwards (*Re’m*). With regard to Re’m’s question I stood trembling and astonished. Why is he raising such a difficulty? It is only with respect to [the prohibition of] eating, which depends on the taste of the forbidden food, that it is permitted when it gives a bad taste, since [in this case] he does not benefit. This is not so concerning נותר, which has to be burnt — the main mitzvah of burning is even after its taste has gone bad and it was left longer than its time period. As long as it is in the world he is required to burn it. How would the fact that the taste has gone bad help in this case? Therefore, the Torah commands to break the earthenware vessels and scour and rinse copper vessels so that they will not come to the circumstance of having a bad taste and of being נותר at the time of daybreak. This is because it is prohibited to bring something to the condition of becoming נותר so that it will have to be burnt. How would having a bad taste help to nullify the mitzvah of burning the נותר? It was not that the Torah said the earthenware vessel needs to be broken because it will discharge [the taste of נותר] into the food that is cooked in it afterwards, for certainly, even if he wants to leave it and not cook anything in it afterwards it does not help. Rather, he would be transgressing by causing נותר and he blemishes that which is holy. Therefore, he needs to break the earthenware pot since it is not possible to burn the absorptions of נותר in it (*Divrei Dovid*).
+**Becomes** נותר(meat left overnight that is invalid and must be burnt). After the day and the night that follows it. You might ask: Leave it until after daybreak on the morrow when it [the taste absorbed in the vessel’s wall] will give a bad taste (נותן טעם לפגם) and it will not require breaking or scouring! The answer is: Since at daybreak on the morrow the obligation to break or scour is immediate, it does not lapse afterwards (*Re’m*). With regard to Re’m’s question I stood trembling and astonished. Why is he raising such a difficulty? It is only with respect to [the prohibition of] eating, which depends on the taste of the forbidden food, that it is permitted when it gives a bad taste, since [in this case] he does not benefit. This is not so concerning נותר, which has to be burnt — the main mitzvah of burning is even after its taste has gone bad and it was left longer than its time period. As long as it is in the world he is required to burn it. How would the fact that the taste has gone bad help in this case? Therefore, the Torah commands to break the earthenware vessels and scour and rinse copper vessels so that they will not come to the circumstance of having a bad taste and of being נותר at the time of daybreak. This is because it is prohibited to bring something to the condition of becoming נותר so that it will have to be burnt. How would having a bad taste help to nullify the mitzvah of burning the נותר? It was not that the Torah said the earthenware vessel needs to be broken because it will discharge [the taste of נותר] into the food that is cooked in it afterwards, for certainly, even if he wants to leave it and not cook anything in it afterwards it does not help. Rather, he would be transgressing by causing נותר and he blemishes that which is holy. Therefore, he needs to break the earthenware pot since it is not possible to burn the absorptions of נותר in it (*Divrei Dovid*).
 
 
 ###### Siftei Chakhamim, Leviticus 7:1:1
@@ -2632,7 +2632,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **הראוי לכפרה.** פירוש, תורה אחת להם דבוק עם הכהן אשר יכפר וגו' הבא אחריו, שאם להשוות חטאת ואשם הא כבר כתיב כחטאת כאשם שהשוו זה כזה:
 
 
-**The one who is fit to [accomplish] atonement.**Meaning: The phrase “One law applies to them both” is connected to the phrase following, “the *kohein* who will bring about atonement ...” for if it meant to equate the sinoffering and guilt-offering [this cannot be,] since it is already written: “As the sin-offering is, so is the guilt-offering,” in which they are equated.
+**The one who is fit to [accomplish] atonement.** Meaning: The phrase “One law applies to them both” is connected to the phrase following, “the *kohein* who will bring about atonement ...” for if it meant to equate the sinoffering and guilt-offering [this cannot be,] since it is already written: “As the sin-offering is, so is the guilt-offering,” in which they are equated.
 
 
 ###### Siftei Chakhamim, Leviticus 7:7:2
@@ -2709,7 +2709,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **כ' עשרון.** מדכתיב כאן לחם חמץ, וכתיב גבי לחמי עצרת לחם תנופה שתים שני עשרונים, ואם כן גמרינן לחם לחם, מה לחם האמור גבי עצרת התם כל לחם ולחם היה עשרון א', וכאן היה י' ככרות של חמץ דכל מין היה עשר עשרונים, וא"כ שיעור הלחם היה עשר עשרונים, וכל שאר ג' מינים בכללן לא היו כי אם עשר עשרונים, ומנלן, דלמא כל מין היה עשר עשרונים. דא"כ היה לו לכתוב ולחם חמץ וגו', מאי נ"מ דכתיב על חלות לחם וגו', הרי כבר אמור לעיל הג' מיני חלות, אלא לומר לך שיהיו החלות דומות ללחם, כלומר כל החלות לא יהיה אלא י' עשרונים כמו לחם בלבד:
 
 
-**Twenty esronos**(tenths). This is because it is written here (v. 13): “לחם חמץ (leavened *bread*),” and with regard to the loaves of Atzeres (Shavuos) is written: “לחם תנופה שתים שני עשרונים (two *bread* wave-offerings; of two tenths)” (23:17). If so, we derive [from a *gezeiroh* *shovoh*] “לחם לחם” — just as each bread mentioned concerning Atzeres was one ‘tenth,’ [so too, here, each leavened bread was one ‘tenth’]. Here, there were ten loaves of leaven, since each type had ten loaves. If so, the amount of bread was ten ‘tenths.’ The total of the rest of the three types [of matzoh] was only ten ‘tenths,’ [thus, the total of all the four types was twenty ‘tenths’]. [You might ask:] How does Rashi know this? Perhaps each type [even of matzoh] was ten ‘tenths’! [The answer is:] If so, Scripture should have written, “And leavened bread...” why does it say: “*With loaves —*[leavened] bread [he shall bring]...”? It had already specified above the three types of leaves! Rather, it comes to tell you that the loaves should resemble the [leavened] bread, i.e., all the loaves [of matzoh] should only be ten ‘tenths’ as was the [leavened] bread by itself.
+**Twenty esronos** (tenths). This is because it is written here (v. 13): “לחם חמץ (leavened *bread*),” and with regard to the loaves of Atzeres (Shavuos) is written: “לחם תנופה שתים שני עשרונים (two *bread* wave-offerings; of two tenths)” (23:17). If so, we derive [from a *gezeiroh shovoh*] “לחם לחם” — just as each bread mentioned concerning Atzeres was one ‘tenth,’ [so too, here, each leavened bread was one ‘tenth’]. Here, there were ten loaves of leaven, since each type had ten loaves. If so, the amount of bread was ten ‘tenths.’ The total of the rest of the three types [of matzoh] was only ten ‘tenths,’ [thus, the total of all the four types was twenty ‘tenths’]. [You might ask:] How does Rashi know this? Perhaps each type [even of matzoh] was ten ‘tenths’! [The answer is:] If so, Scripture should have written, “And leavened bread...” why does it say: “*With loaves —* [leavened] bread [he shall bring]...”? It had already specified above the three types of leaves! Rather, it comes to tell you that the loaves should resemble the [leavened] bread, i.e., all the loaves [of matzoh] should only be ten ‘tenths’ as was the [leavened] bread by itself.
 
 
 ###### Siftei Chakhamim, Leviticus 7:12:3
@@ -2720,7 +2720,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **חלוט ברותחין כ"צ.** אינו ר"ל שחלוטה ברותחין ואין אופין אותו אח"כ בתנור, אלא צריכים אנו לאפות אחר חליטתה כמו במנחה שכ' בה בהדיא תופיני, וילפינן מורבכת מורבכת לג"ש:
 
 
-**Scalded in boiling water as much as needed**. Rashi does not intend to say that they were scalded in boiling water but not baked afterwards in an oven. Rather, they are required to be baked after the scalding, as it is written clearly regarding the meal-offering (6:14): “תופיני (well-baked).” Then, we derive from the words “מורבכת מורבכת (saturated, saturated)” for a *gezeiroh* *shovoh*.
+**Scalded in boiling water as much as needed**. Rashi does not intend to say that they were scalded in boiling water but not baked afterwards in an oven. Rather, they are required to be baked after the scalding, as it is written clearly regarding the meal-offering (6:14): “תופיני (well-baked).” Then, we derive from the words “מורבכת מורבכת (saturated, saturated)” for a *gezeiroh shovoh*.
 
 
 ###### Siftei Chakhamim, Leviticus 7:13:1
@@ -2841,7 +2841,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ואם חשב פיגול.** פירוש, אם עבר וחשב. הרי שתיקן בזה כמה עניינים, שפי' המקריב אותו בשעת הקרבת הזבח כדלעיל, ולא הכהן המקריב כפי המובן, גם פירוש לא יחשב לו מענין מחשבה לא מענין חשיבות, גם הוסיף מלת זאת להורות שהמחשבה שהוא מוזהר שלא תעלה לו היא זאת המחשבה של האכל יאכל ביום השלישי שהוא מחשבת אכילת חוץ לזמנו, אבל מחשבת חוץ למקומו הוא נדרש מפסוק ואם האכל יאכל ביום הג' שבפרשת קדושים, באם אינו ענין לחוץ לזמנו כדפירש שם, גם הוסיף ואם חשב קודם פיגול יהיה, מפני שבזולת זה יהיה המובן ממנו שכאשר לא יעלה במחשבתו שיאכל חוץ לזמנו פיגול יהיה:
 
 
-**And if he thought of it, “it will be an abomination.”**Meaning: If he transgressed and thought. Rashi rectifies a number of matters in his paraphrase of this verse. He explains “המקריב אותו” as referring to the time of bringing the sacrifice, as aforementioned, and not as referring to the *kohein* who brings it, as implied by the plain understanding. Also, he explains “לא יחשב לו” as a prohibition on thought, and not as a matter of [not] being credited. Additionally, he added the word זאת to teach that the thought about which he is cautioned against having is *this* thought: “it will be eaten ... on the third day,” which is the thought of eating beyond the prescribed time. However, a thought [of eating] outside of the prescribed *place* is derived from the verse, “if it should be eaten ... on the third day” in Parshas Kedoshim (19:7), as Rashi explains there: “If this does not refer to [the prohibition of eating it] beyond its [proper] time, etc.” Also, he adds the words “if he thought” before the words, “it will be an abomination,” because otherwise it would be understood from the verse that when the *kohein* does *not* think that he will eat it beyond its time it will be an abomination.
+**And if he thought of it, “it will be an abomination.”** Meaning: If he transgressed and thought. Rashi rectifies a number of matters in his paraphrase of this verse. He explains “המקריב אותו” as referring to the time of bringing the sacrifice, as aforementioned, and not as referring to the *kohein* who brings it, as implied by the plain understanding. Also, he explains “לא יחשב לו” as a prohibition on thought, and not as a matter of [not] being credited. Additionally, he added the word זאת to teach that the thought about which he is cautioned against having is *this* thought: “it will be eaten ... on the third day,” which is the thought of eating beyond the prescribed time. However, a thought [of eating] outside of the prescribed *place* is derived from the verse, “if it should be eaten ... on the third day” in Parshas Kedoshim (19:7), as Rashi explains there: “If this does not refer to [the prohibition of eating it] beyond its [proper] time, etc.” Also, he adds the words “if he thought” before the words, “it will be an abomination,” because otherwise it would be understood from the verse that when the *kohein* does *not* think that he will eat it beyond its time it will be an abomination.
 
 
 ###### Siftei Chakhamim, Leviticus 7:18:5
@@ -2852,7 +2852,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **בתוך הזמן.** דהרי בתוך הזמן גם כן פיגול הוא, כיון שפוסלו במחשבה בשעת שחיטה או זריקה, לכן מגיה הפי' בתוך הזמן:
 
 
-**During the time limit.**During the [prescribed] time it is also an abomination since its invalidity is in thought at the time of slaughtering or sprinkling. Therefore, Rashi emends: “[even] during the time limit.”
+**During the time limit.** During the [prescribed] time it is also an abomination since its invalidity is in thought at the time of slaughtering or sprinkling. Therefore, Rashi emends: “[even] during the time limit.”
 
 
 ###### Siftei Chakhamim, Leviticus 7:19:1
@@ -2885,7 +2885,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **לכך.** וא"ת ל"ל קרא, תיפוק ליה מדאיצטריך למיכתב גבי פסח דאינו נאכל אלא למנויו דהיינו בעלים, מכלל דשלמים הנאכלים לשני ימים ולילה אחד נאכלים לכל אדם, דאל"כ שאינן נאכלים אלא לבעלים, פסח דכתב רחמנא דאינו נאכל אלא לבעלים ל"ל, השתא נילוף משלמים שהם קלים שנאכלין לב' ימים ובכל מאכל אפ"ה אינן נאכלין אלא לבעלים, פסח החמור שאינו נאכל אלא ליום ולילה ואינו נאכל אלא צלי לא כ"ש. וי"ל, דאי לאו קרא ה"א שאר שלמים אינן נאכלין אלא לבעלים, וקרא דפסח צריכא לגופיה, דאין נקראים בעלים אלא שנמנו עליו קודם שחיטתו, אבל אחר שחיטתו לא, לאפוקי שאר שלמים, אפילו נשתתפו בו אפילו אחר שחיטתו מותרין לאוכלן, אבל בלא שיתוף לא, מש"ה איצטריך קרא, נ"ל. והרא"ם תירץ, דאי לאו קרא דכל טהור וגו' הוי קשה קראי אהדדי, כתיב בפסח תכוסו על השה, מלמד שאין הפסח נאכל אלא לבעלים, הא שלמים נאכלים אף שאינן בעלים, דאי לבעלים דוקא תיתי פסח מק"ו דשלמים כדלעיל, וכתיב ודם זבחיך ישפך והבשר תאכל, דמשמע דשלמים אינן נאכלים אלא לבעלים, מש"ה כתב רחמנא קרא דכל טהור וגו' ללמד דקרא דוהבשר וגו' לאו דוקא בעלים אלא כל טהור אף שאינן בעלים:
 
 
-**Therefore**. [Re’m poses the difficulty:] You might ask: Why does the verse need to teach me this? It can be derived from the fact Scripture needs to write concerning the Pesach offering that it may only be eaten by its “subscribers” (the members of the group that purchased it), who are the owners. This implies that peace-offerings, which are eaten for two days and a night, may be eaten by any person. Because if you were to assume that peace-offerings are eaten only by the owners, why does the Torah single out the Pesach offering, about which the Merciful One wrote that it is eaten only by the owners? According to this assumption, we could learn from peaceofferings, which are lenient, in that they may be eaten for two days and in any [form of] food [preparation], yet even so they may be eaten only by the owners; the Pesach offering, which is more severe, in that it may be eaten only one day and night, and it is eaten only roasted, is it not so much more so [that it may be eaten only by the owners]? The answer is: Were it not for this verse, I might think that the rest of the peace-offerings may be eaten only by the owners, and yet the verse concerning the Pesach offering is needed for itself, [to teach] that they are considered owners only if they “subscribed” to it before it was slaughtered, but after slaughtering they may not subscribe. This is not the case by other peace-offerings — even if some people became partners after slaughtering they are permitted to eat from it. However, if they do not join as partners they may not. For this reason, the verse is needed to teach this, so it appears to me (*Minchas Yehudah*). Re’m answers: Were it not for the verse: “Every pure person [may eat the meat...],” the verses would contradict each other: It is written concerning the Pesach offering (Shemos 12:4): “You shall make your count regarding the lamb,” which teaches that the Pesach offering is eaten only by the owners. This implies that peace-offerings may be eaten even by those who are not the owners, for if only the owners [may eat peace-offerings], Pesach should be derived from a *kal* *vachomer* from peaceofferings, as previously mentioned. [On the other hand,] it is written (Devarim 12:27): “And the blood of your sacrifices shall be poured ... and *you* shall eat the flesh.” This implies that peace-offerings may be eaten only by the owners. For this reason the Merciful One wrote the verse: “Every pure person...” to teach that the verse [in Devarim] “and [you shall eat] the flesh” is not meant to be interpreted precisely as referring only to the owners. Rather, any pure person [may eat] even if he is not an owner.
+**Therefore**. [Re’m poses the difficulty:] You might ask: Why does the verse need to teach me this? It can be derived from the fact Scripture needs to write concerning the Pesach offering that it may only be eaten by its “subscribers” (the members of the group that purchased it), who are the owners. This implies that peace-offerings, which are eaten for two days and a night, may be eaten by any person. Because if you were to assume that peace-offerings are eaten only by the owners, why does the Torah single out the Pesach offering, about which the Merciful One wrote that it is eaten only by the owners? According to this assumption, we could learn from peaceofferings, which are lenient, in that they may be eaten for two days and in any [form of] food [preparation], yet even so they may be eaten only by the owners; the Pesach offering, which is more severe, in that it may be eaten only one day and night, and it is eaten only roasted, is it not so much more so [that it may be eaten only by the owners]? The answer is: Were it not for this verse, I might think that the rest of the peace-offerings may be eaten only by the owners, and yet the verse concerning the Pesach offering is needed for itself, [to teach] that they are considered owners only if they “subscribed” to it before it was slaughtered, but after slaughtering they may not subscribe. This is not the case by other peace-offerings — even if some people became partners after slaughtering they are permitted to eat from it. However, if they do not join as partners they may not. For this reason, the verse is needed to teach this, so it appears to me (*Minchas Yehudah*). Re’m answers: Were it not for the verse: “Every pure person [may eat the meat...],” the verses would contradict each other: It is written concerning the Pesach offering (Shemos 12:4): “You shall make your count regarding the lamb,” which teaches that the Pesach offering is eaten only by the owners. This implies that peace-offerings may be eaten even by those who are not the owners, for if only the owners [may eat peace-offerings], Pesach should be derived from a *kal vachomer* from peaceofferings, as previously mentioned. [On the other hand,] it is written (Devarim 12:27): “And the blood of your sacrifices shall be poured ... and *you* shall eat the flesh.” This implies that peace-offerings may be eaten only by the owners. For this reason the Merciful One wrote the verse: “Every pure person...” to teach that the verse [in Devarim] “and [you shall eat] the flesh” is not meant to be interpreted precisely as referring only to the owners. Rather, any pure person [may eat] even if he is not an owner.
 
 
 ###### Siftei Chakhamim, Leviticus 7:20:1
@@ -2896,7 +2896,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **בטומאת הגוף.** דילפינן טומאתו טומאתו ג"ש, כתיב הכא וטומאתו עליו, וכתיב התם בפ' פרה עוד טומאתו בו, מה להלן טומאת הגוף דבהדי' כתיב ביה וכל נפש אשר יגע בטומאת מת, אף הכא מיירי בטומאת הגוף: [ד"ד] רש"י פי' פסוק זה המאוחר וטומאתו עליו קודם שפירש המוקדם ואזהרת טמא שאכל את הטהור כו', דמתחלה ה"א דקאי האי טומאתו עליו על בשר טמא, וא"כ יש לו אזהרה מכח והבשר אשר יגע וגו' והעונש מכח האי קרא וטומאתו עליו ונכרתה, אבל עכשיו שפירש דטומאתו עליו קאי על טומאת הגוף, א"כ ליכא בטומאת בשר אלא אזהרה ובטומאת הגוף עונש כאן ואזהרה מכח ג"ש, דהיינו כתיב כאן טומאתו עליו ובטמא שנכנס למקדש שיש שם עונש ואזהרה, ה"נ יש כאן גם אזהרה, ואח"כ קשה דא"כ ל"ל עוד כרת בטומאת הגוף. דיש ג' כריתות:
 
 
-**Bodily uncleanness.** We derive a *gezeiroh* *shovoh* from the words טומאתו טומאתו: It is written here: “וטומאתו עליו, (while his uncleanness is yet on him),” and it is written there in Parshas Parah (Bamidbar 19:13): “עוד טומאתו בו (and his uncleanness remains upon him).” Just as there it refers clearly to impurity of the person (ibid.): “Whoever touches a corpse,” so too, here, it refers to impurity of the person. Rashi explains the later phrase: “וטומאתו עליו,” before he explains the preliminary [point]: “The warning for an unclean person who ate clean [sacrificial meat], etc.” because at first I might think that “וטומאתו עליו” refers to impure meat, and if so, it has a warning from the strength of the verse (19): “The flesh [of offerings] that will touch [any unclean thing may not be eaten],” and the punishment from the strength of this verse: “while his uncleanness is yet on him, [that person’s soul] shall be cut off.” [It is a generally accepted rule in regard to prohibitions and punishments in Vayikro that every punishment must be accompanied by a warning in another verse]. However, now that he explains that “וטומאתו עליו” refers to bodily uncleanness, it only speaks here of a warning for the meat’s uncleanness and the punishment for bodily uncleanness. The warning [for bodily uncleanness], though, is from the strength of the *gezeiroh* *shovoh*. That is: here it is written טומאתו, and [it also says טומאתו] by an impure person who enters the Beis HaMikdash, concerning which it states a warning and punishment. Thus, here, too, it has a warning. Afterwards, Rashi raises the difficulty: If so, why does it need to mention כרת again regarding bodily uncleanness? [He answers:] There are three כריתות (*Divrei Dovid*). אתו here has a warning.
+**Bodily uncleanness.** We derive a *gezeiroh shovoh* from the words טומאתו טומאתו: It is written here: “וטומאתו עליו, (while his uncleanness is yet on him),” and it is written there in Parshas Parah (Bamidbar 19:13): “עוד טומאתו בו (and his uncleanness remains upon him).” Just as there it refers clearly to impurity of the person (ibid.): “Whoever touches a corpse,” so too, here, it refers to impurity of the person. Rashi explains the later phrase: “וטומאתו עליו,” before he explains the preliminary [point]: “The warning for an unclean person who ate clean [sacrificial meat], etc.” because at first I might think that “וטומאתו עליו” refers to impure meat, and if so, it has a warning from the strength of the verse (19): “The flesh [of offerings] that will touch [any unclean thing may not be eaten],” and the punishment from the strength of this verse: “while his uncleanness is yet on him, [that person’s soul] shall be cut off.” [It is a generally accepted rule in regard to prohibitions and punishments in Vayikro that every punishment must be accompanied by a warning in another verse]. However, now that he explains that “וטומאתו עליו” refers to bodily uncleanness, it only speaks here of a warning for the meat’s uncleanness and the punishment for bodily uncleanness. The warning [for bodily uncleanness], though, is from the strength of the *gezeiroh shovoh*. That is: here it is written טומאתו, and [it also says טומאתו] by an impure person who enters the Beis HaMikdash, concerning which it states a warning and punishment. Thus, here, too, it has a warning. Afterwards, Rashi raises the difficulty: If so, why does it need to mention כרת again regarding bodily uncleanness? [He answers:] There are three כריתות (*Divrei Dovid*). אתו here has a warning.
 
 
 ###### Siftei Chakhamim, Leviticus 7:20:2
@@ -2918,7 +2918,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **למדוה בג"ש.** ג"ש, כתיב בפ' חקת כו' כדלעיל טומאתו בו וכתיב ביה כרת, ואזהרתו בפ' נשא דכתיב ולא יטמאו את מחניהם אשר אני שוכן בתוכם דהיינו אזהרה, שלא יבא בטומאת הגוף למקדש, וילפינן טומאתו דהכא מטומאתו דהתם, מה טומאתו דהתם יש בו אזהרה, אף טומאתו דהכא יש בו אזהרה:
 
 
-**Derived it with a גזרה שוה<b>.**The גזרה שוה is written in Parshas Chukas (Bamidbar 19:13), טומאתו בו as previously mentioned. And [the punishment of] כרת (ibid.), and its warning is written in Parshas Naso, as it is written (5:3): “And they not defile their camps, in which I dwell among them,” which is a warning not to enter the Beis HaMikdash with bodily uncleanness. We derive [through a *gezeiroh* *shovoh*] טומאתו that is written here from טומאתו written there, just as טומאתו there has a warning, so too טומאתו here has a warning.</b>
+**Derived it with a גזרה שוה.** The גזרה שוה is written in Parshas Chukas (Bamidbar 19:13), טומאתו בו as previously mentioned. And [the punishment of] כרת (ibid.), and its warning is written in Parshas Naso, as it is written (5:3): “And they not defile their camps, in which I dwell among them,” which is a warning not to enter the Beis HaMikdash with bodily uncleanness. We derive [through a *gezeiroh shovoh*] טומאתו that is written here from טומאתו written there, just as טומאתו there has a warning, so too טומאתו here has a warning.
 
 
 ###### Siftei Chakhamim, Leviticus 7:20:4
@@ -2940,7 +2940,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ואחת ללמד על קרבן עולה ויורד.** דכתיב בפ' ויקרא, ונעלם ממנו והוא טמא ואשם, ולא ידענו אמאי ואשם, וכי מפני שהוא טמא יהא באשם להביא קרבן עולה ויורד, לפיכך הופנה כרת זה ללמדך שלכפר על כרת זה הוא בא, שהוא טומאת קודש, ואם אינו עניין לטומאת קודש, דנפקא לן מג"ש, דבקרבן עולה ויורד כתיב או בנבלת בהמה טמאה, ונאמר באוכל קדשים בטומאת הגוף בפ' צו נפש כי תגע וגו' בבהמה טמאה וגומר ואכל מבשר וגו', מה להלן טומאת קודש, אף כאן טומאת קודש, תנהו עניין לטומאת מקדש:
 
 
-**And one to teach regarding a sliding-scale sacrifice.**As it is written in Parshas Vayikro (5:2): “and this [impurity] was concealed from him, he is impure and incurs guilt.” We would not know why he incurs guilt. Could it be that because he was impure he should incur guilt and bring a sliding-scale sacrifice? Therefore, this [third] כרת was made available to teach that [the sliding-scale sacrifice] comes to atone for this כרת, referring to [a person in the state of impurity who ate] sacrificial meat. [However,] if this does not refer to sacrificial meat [eaten by a person] in [the state of] impurity [then it should be used to teach something else]. [It is not needed] because it is [already] derived from a *gezeiroh* *shovoh*: Regarding the sliding-scale sacrifice it is written (ibid.): “or the carcass of an *impure animal* of pasture,” and it says concerning one who eats sacrificial meat in the state of bodily uncleanness in Parshas Tzav (v. 21): A person who touches [anything unclean] ... or an *impure animal* ... and then eats some flesh [of the peace-offering].” Just as later on [in Parshas Tzav] it refers to sacrificial meat in impurity, so too, here, [regarding the sliding-scale sacrifice] it refers to sacrificial meat in impurity. Thus, [since it is not needed for this], it should be used to teach about one who enters the Temple in impurity.
+**And one to teach regarding a sliding-scale sacrifice.** As it is written in Parshas Vayikro (5:2): “and this [impurity] was concealed from him, he is impure and incurs guilt.” We would not know why he incurs guilt. Could it be that because he was impure he should incur guilt and bring a sliding-scale sacrifice? Therefore, this [third] כרת was made available to teach that [the sliding-scale sacrifice] comes to atone for this כרת, referring to [a person in the state of impurity who ate] sacrificial meat. [However,] if this does not refer to sacrificial meat [eaten by a person] in [the state of] impurity [then it should be used to teach something else]. [It is not needed] because it is [already] derived from a *gezeiroh shovoh*: Regarding the sliding-scale sacrifice it is written (ibid.): “or the carcass of an *impure animal* of pasture,” and it says concerning one who eats sacrificial meat in the state of bodily uncleanness in Parshas Tzav (v. 21): A person who touches [anything unclean] ... or an *impure animal* ... and then eats some flesh [of the peace-offering].” Just as later on [in Parshas Tzav] it refers to sacrificial meat in impurity, so too, here, [regarding the sliding-scale sacrifice] it refers to sacrificial meat in impurity. Thus, [since it is not needed for this], it should be used to teach about one who enters the Temple in impurity.
 
 
 ###### Siftei Chakhamim, Leviticus 7:24:1
@@ -2962,7 +2962,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **ויחול על איסור חלב.** וה"ה לאו של טריפה, וצריכי לכתוב תרווייהו חלב נבלה וחלב טרפה, דאי אשמועינן נבלה ה"א נבלה הוא דאיסור חל על איסור משום דמטמא טומאה חמורה, אבל טרפה לא, ואי אשמועינן טריפה הוא דאיסור חל על איסור משום דאיסורה מחיים אבל נבלה לא, מש"ה צריכי תרווייהו:
 
 
-**And fall on the prohibition of**חלב. [Although Rashi writes, “he will be liable for the prohibition of נבלה”] the same applies to the prohibition of טריפה (an animal which died of natural causes, or would have died of such causes had it not been slaughtered). Rashi needs to mention both of these examples: the fat of a נבלה and the fat of a טריפה, for if it let us know only נבלה, I would say that regarding נבלה a prohibition falls on another prohibition because it acquires a severe impurity, but regarding טריפה it does not. And if it let me know only concerning טריפה, [I would say that regarding טריפה] a prohibition falls on another prohibition because it is a prohibited while still alive, but regarding נבלה it is not. For this reason, both are necessary.
+**And fall on the prohibition of** חלב. [Although Rashi writes, “he will be liable for the prohibition of נבלה”] the same applies to the prohibition of טריפה (an animal which died of natural causes, or would have died of such causes had it not been slaughtered). Rashi needs to mention both of these examples: the fat of a נבלה and the fat of a טריפה, for if it let us know only נבלה, I would say that regarding נבלה a prohibition falls on another prohibition because it acquires a severe impurity, but regarding טריפה it does not. And if it let me know only concerning טריפה, [I would say that regarding טריפה] a prohibition falls on another prohibition because it is a prohibited while still alive, but regarding נבלה it is not. For this reason, both are necessary.
 
 
 ###### Siftei Chakhamim, Leviticus 7:26:1
@@ -2984,7 +2984,7 @@ Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Com
 **נוהגת בכל מושבות.** וא"ת למה מהפך רש"י ולא מפרש על סדר הקרא. וי"ל, בלא זאת ה"א דכל מושבותיכם בא לרבות כל מה שבמושבותיכם יהא אסור אפילו דגים וחגבים, אבל השתא דכתיב לעוף ולבהמה דממעט דגים וחגבים אם כן קשה למה לי בכל מושבותיכם, אלא בא ללמדנו שאל בחוץ לארץ יהא נוהג לפי שהוא חובת הגוף: וא"ת פשיטא דחובת הגוף הוא נוהג בין בארץ וכו'. ל"פ רש"י ובמסכת קידושין וכו' והתם מפורש הכי, אי לא כתיב בכל מושבותיכם סד"א הואיל ובענין דקרבנות כתיבי בזמן דאיכא קרבן נאסר חלב ודם, בזמן דליכא קרבן לא קמ"ל: [ד"ד] מתרץ מה שמהפך רש"י לפרש לעוף ולבהמה ואח"כ בכל מושבותיכם בפסוק מוקדם, שהכתוב הוא אומר כל אוכל חלב אשר יקריב ממנה אשה לה' וגו', רצה לומר דוקא מבהמה שראויה להקרבה יש איסור חלב ודם, אבל ממה שאינו ראוי להקרבה אין איסור, ומה שנאמר לעוף ולבהמה היינו עוף תורים ובני יונה, ובהמה היינו טהורה דוקא, ע"ז הייתי מפרש דלהכי אתא בכל מושבותיכם לאסור בכל המינים של דם אפילו אינו ראוי לקרבן, אבל השתא דהך לעוף ולבהמה ממעט דגים וחגבים מכח כלל ופרט וכלל שזכרו, א"כ אין איסור דם בכל המינים, ואם כן קשה ל"ל בכל מושבותיכם, הא בלאו הכי ידענו שאין הדבר תלוי בראוי לקרבן, אלא כל עוף ובהמה אסור בהם, וע"כ מביא רש"י דבמסכת קדושין מתרץ זה:
 
 
-**It applies in all habitations**. You might ask: Why does Rashi reverse the order and not explain according to the order of the verse? The answer is: Without this [that Rashi first explains “be it of fowl or beast”], I might say that “in all your dwelling places” comes to include that everything in your dwelling places would be prohibited, even [the blood of] fish and grasshoppers. Now, however, that it is written, “be it of fowl or beast,” which excludes [the blood of] fish and grasshoppers, if so, it raises a difficulty: Why do I need, “in all your dwelling places”? Rather, it must be coming to teach us that it applies even outside of Eretz Yisroel since it is an obligation of the individual. You might ask: It is obvious that since it is an obligation of the individual that it applies whether in Eretz Yisroel, etc. [so why do we need the inclusionary phrase?] Therefore, Rashi explains: And in Maseches Kiddushin [it is explained why it was necessary to state this]. It is explained there: If Scripture did not write, “in all your dwelling places,” I might assume that since it is included within the general discussion of sacrifices, when the sacrifices are extant [i.e., when the Beis HaMikdash is standing] the fat and blood are prohibited, but when there are no sacrifices, they are not prohibited. Therefore, it teaches us [that these prohibitions apply to all times]. Divrei**Dovid answers why Rashi reverses the order and first explains “be it fowl or beast” and then “in all your dwelling places,” which appears earlier in the verse. This is because Scripture says (v. 25): “Anyone who eats fat [of an animal from] which is offered a fire-offering to Hashem...” Meaning: There is a prohibition of fat and blood specifically from an animal that is fit for sacrifices, however, there is no prohibition from what is not fit for sacrifices. Accordingly, the verse, “be it fowl or beast,” refers to “fowl” such as turtledoves and young pigeons; and “beast” refers to the type that is pure [for sacrifices], in particular. According to this, I would explain that when the verse says, “in all your dwelling places,” it comes to prohibit all types of blood, even [from animals] not fit for sacrifices. But now that the verse, “be it fowl or beast” excludes the blood of fish and grasshoppers, by the strength of a כלל ופרט (that the general rule includes only what is specified in the specific detail), and [thus] the general rule that is mentioned does not prohibit all the types, if so, there is a difficulty: Why do I need “in all your dwelling places”? Even without it, we know that it does not depend on whether or not it is fit for a sacrifice. Rather, the blood of every fowl and beast is prohibited. Therefore, Rashi cites the Gemara in Maseches Kiddushin which answers this.
+**It applies in all habitations**. You might ask: Why does Rashi reverse the order and not explain according to the order of the verse? The answer is: Without this [that Rashi first explains “be it of fowl or beast”], I might say that “in all your dwelling places” comes to include that everything in your dwelling places would be prohibited, even [the blood of] fish and grasshoppers. Now, however, that it is written, “be it of fowl or beast,” which excludes [the blood of] fish and grasshoppers, if so, it raises a difficulty: Why do I need, “in all your dwelling places”? Rather, it must be coming to teach us that it applies even outside of Eretz Yisroel since it is an obligation of the individual. You might ask: It is obvious that since it is an obligation of the individual that it applies whether in Eretz Yisroel, etc. [so why do we need the inclusionary phrase?] Therefore, Rashi explains: And in Maseches Kiddushin [it is explained why it was necessary to state this]. It is explained there: If Scripture did not write, “in all your dwelling places,” I might assume that since it is included within the general discussion of sacrifices, when the sacrifices are extant [i.e., when the Beis HaMikdash is standing] the fat and blood are prohibited, but when there are no sacrifices, they are not prohibited. Therefore, it teaches us [that these prohibitions apply to all times]. Divrei Dovid answers why Rashi reverses the order and first explains “be it fowl or beast” and then “in all your dwelling places,” which appears earlier in the verse. This is because Scripture says (v. 25): “Anyone who eats fat [of an animal from] which is offered a fire-offering to Hashem...” Meaning: There is a prohibition of fat and blood specifically from an animal that is fit for sacrifices, however, there is no prohibition from what is not fit for sacrifices. Accordingly, the verse, “be it fowl or beast,” refers to “fowl” such as turtledoves and young pigeons; and “beast” refers to the type that is pure [for sacrifices], in particular. According to this, I would explain that when the verse says, “in all your dwelling places,” it comes to prohibit all types of blood, even [from animals] not fit for sacrifices. But now that the verse, “be it fowl or beast” excludes the blood of fish and grasshoppers, by the strength of a כלל ופרט (that the general rule includes only what is specified in the specific detail), and [thus] the general rule that is mentioned does not prohibit all the types, if so, there is a difficulty: Why do I need “in all your dwelling places”? Even without it, we know that it does not depend on whether or not it is fit for a sacrifice. Rather, the blood of every fowl and beast is prohibited. Therefore, Rashi cites the Gemara in Maseches Kiddushin which answers this.
 
 
 ###### Siftei Chakhamim, Leviticus 7:30:1
@@ -3149,7 +3149,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **מעתה וכו'.** כאלו אמר ויקדשהו להיות מכפר עליו, שפירושו מכאן ואילך:
 
 
-**From now...**As if it says: He sanctified it so that he could make atonement upon it from now on.
+**From now...** As if it says: He sanctified it so that he could make atonement upon it from now on.
 
 
 ###### Siftei Chakhamim, Leviticus 8:16:1
@@ -3193,7 +3193,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **משה שמש כל ז'.** כתב הרא"ם לא ידעתי למה פי' כאן ולא בויקח משה את הדם וגומר הנמשכים אחריו, שכל השימושים היו על ידי משה, ושמא י"ל שהמתין עד סוף שימושו של משה, עכ"ל. ועי"ל דקשה לרש"י למה הקטירו השוק על המזבח, כי לא מצינו לשום שוק של שלמים שהקטירו, וכמו שכתב רש"י בסמוך, ומתרץ משה היה משמש וכו', וגבי חזה ושוק כתיב לאהרן ובניו יהיו למנה, מ"ה הקטיר המזבחה ולא נתנה לו למנה אלא החזה, כדי לעשות היכר בינו ובין אהרן ובניו, כי הם היו כהנים והוא היה לוי, ולא שמש אל בז' ימי המילואים. והיכר זה עשה הקב"ה בינו ובין הכהנים בני אהרן: [ג"א] הא דלא כתב זה לעיל, מפני דלעיל לא נצטרך לומר כי משה שימש כל ז' ימי מילואים אלא יום ראשון היה משמש, כדי ללמוד אותו ענין העבודה, אבל בשאר הימים אם רצה היה משה מקטיר או אחר מי שהיה יודע להקטיר, אבל מפני שכתב כאן ויקח את החלב ואת האליה ויתן על כפי אהרן ועל כפי בניו וינף וגו' ויקח משה מעל כפיהם ויקטר על המזבח על העולה, א"כ קשה, למה היה משה עושה כל העבודות בלבד, והלא התנופה פרש"י שצריכה ג' כהנים משום ברוב עם הדרת מלך, לפיכך צריך לומר שכאן לא היה אחר שראוי לעבוד רק משה בלבד, ולפיכך צריך לומר כי מרע"ה היה עובד כל ז' ימי מלואים:
 
 
-**Moshe performed [the Temple service] all seven.**Re’m writes: I do not know why Rashi explains this here and not on (v. 15): “and Moshe took the blood...” where it would imply all the services that followed afterward were performed by Moshe. Perhaps the answer is: Rashi waited until the end of Moshe’s service. Additionally, we can say: Rashi is answering the question: Why did they burn the thigh on the altar? We do not find any thigh of a peaceoffering that was burnt, as Rashi writes nearby. And Rashi answers: “Moshe performed...” Regarding the breast and the thigh it is written that it shall be to Aharon and his sons as a portion (7:33, 34). For this reason Moshe burnt the thigh on the altar and it was not given to him as a portion, and only the breast [was given to him] to distinguish between him and Aharon and his sons, for they were the kohanim, and he was a Levi. He served only during the seven days of installation. Hashem made this distinction between Moshe and the kohanim, the sons of Aharon. Rashi did not write this above because there it was not necessary to say that Moshe served the entire seven days of installation. Rather, [one could say that] he served only on the first day to teach Aharon the details of service. The rest of the days, however, if they wished, Moshe could bring [sacrifices] to be burnt, or someone else, as long as he knew how to bring them [upon the altar] to be burnt. However, it is written here (v. 25-28): “He took the fat and the fat tail... He put them all on Aharon’s palms and on the palms of his sons and he waved... Moshe took them from their palms and he burned them on the altar in addition to the burnt-offering,” and this raises a difficulty: Why did Moshe perform all these services alone? Rashi explained (7:30) that waving requires three kohanim because the glory of the king is with a multitude of people! Therefore, perforce, no one else was fit to serve besides Moshe. Thus, one must say that Moshe served the entire seven days of installation (*Gur Aryeh*).
+**Moshe performed [the Temple service] all seven.** Re’m writes: I do not know why Rashi explains this here and not on (v. 15): “and Moshe took the blood...” where it would imply all the services that followed afterward were performed by Moshe. Perhaps the answer is: Rashi waited until the end of Moshe’s service. Additionally, we can say: Rashi is answering the question: Why did they burn the thigh on the altar? We do not find any thigh of a peaceoffering that was burnt, as Rashi writes nearby. And Rashi answers: “Moshe performed...” Regarding the breast and the thigh it is written that it shall be to Aharon and his sons as a portion (7:33, 34). For this reason Moshe burnt the thigh on the altar and it was not given to him as a portion, and only the breast [was given to him] to distinguish between him and Aharon and his sons, for they were the kohanim, and he was a Levi. He served only during the seven days of installation. Hashem made this distinction between Moshe and the kohanim, the sons of Aharon. Rashi did not write this above because there it was not necessary to say that Moshe served the entire seven days of installation. Rather, [one could say that] he served only on the first day to teach Aharon the details of service. The rest of the days, however, if they wished, Moshe could bring [sacrifices] to be burnt, or someone else, as long as he knew how to bring them [upon the altar] to be burnt. However, it is written here (v. 25-28): “He took the fat and the fat tail... He put them all on Aharon’s palms and on the palms of his sons and he waved... Moshe took them from their palms and he burned them on the altar in addition to the burnt-offering,” and this raises a difficulty: Why did Moshe perform all these services alone? Rashi explained (7:30) that waving requires three kohanim because the glory of the king is with a multitude of people! Therefore, perforce, no one else was fit to serve besides Moshe. Thus, one must say that Moshe served the entire seven days of installation (*Gur Aryeh*).
 
 
 ###### Siftei Chakhamim, Leviticus 8:28:2
@@ -3248,7 +3248,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **מיתה.** פירוש, שמכלל לאו אתה שומע הן, ומפני שכוונת המקרא הזה אינו רק להעניש למי שלא יעשה כן, ולא לומר שאם יעשה כן לא ימות, כיון דעיקר הגיזום היא המיתה, הוצרך רש"י לומר כאן שמכלל לאו אתה שומע הן, כאילו אומר שאם לא תעשו כן תמותו:
 
 
-**Death.**Meaning: From the negative statement you can infer the positive one. This is because Scripture here only intends to punish someone who will not do so, and not to say that if he will do so he will not die, since the main “cutting” is the death penalty, Rashi found it necessary to say here that from the negative statement you can infer the positive one, as if it says that if you do not do so you will die.
+**Death.** Meaning: From the negative statement you can infer the positive one. This is because Scripture here only intends to punish someone who will not do so, and not to say that if he will do so he will not die, since the main “cutting” is the death penalty, Rashi found it necessary to say here that from the negative statement you can infer the positive one, as if it says that if you do not do so you will die.
 
 
 ###### Siftei Chakhamim, Leviticus 8:36:1
@@ -3314,7 +3314,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **על מעשה עגל.** ואם תאמר הא אין קטיגור נעשה סניגור, כדפירש רש"י בפרשת חקת. וי"ל דדוקא בעבודת פנים כמו בבגדי כהונה כשהיה כהן גדול נכנס לפני ולפנים לא נכנס בבגדים שהיה בהן זהב משום אין קטיגור וכו', ובעבודת חוץ לא היה הקפדה על זה. ואין להקשות כיון שאהרן היה חוטא בעגל איכא למיחש לאין קטיגור נעשה סניגור כדפירש רש"י בפ' חקת, דשאני התם דפרה הי' מכפר על כל ישראל, ואי הי' אהרן המכפר איכא למיחש לאין קטגור נעשה סניגור, אבל הכא לא היה מכפר אלא על עצמו, אין שייך טעם זה. כתב הרא"ם, אבל מה שאמר להודיע שמכפר לו הקב"ה על ידי עגל זה על מעשה העגל לא ידעתי היאך הודיע זה, אם בעבור שנראה להם כבוד ה' על ידי קרבנות אלו שמורים שמכפר להם הקב"ה על ידי עגל זה על מעשה עגל, אי הכי אפילו בלא עגל נמי ידענו, שמכיון שנראה להם כבוד ה' על ידי הקרבתו שהקריב, ידענו שכבר נתכפר עונו וכו', ול"נ דדיוקא דרש"י הוא מדכתיב קח לך עגל וכו', לך ל"ל, לא הוה ליה למימר אלא קח עגל, כמו גבי העם דכתיב קחו שעיר עזים וגו', אלא ע"כ מדכתיב קח לך עגל בן בקר לחטאת, פירוש הקיחה היא לך, כלומר לטובתך היא, להודיע וכו'. אי נמי דהוכחתו הוא מה שצוה לו עגל לחטאת, והלא חטאת של כהן משוח הוא פר כמ"ש בפרשת ויקרא, ולמה צוה כאן עגל לחטאת, אלא להודיע שמכפר לו הקב"ה על ידי עגל זה על מעשה העגל אשר עשה: [ג"א] בת"כ דאם לא כן למה לקח אהרן עגל וישראל שעיר עזים, אלא אהרן הקריב עגל לפי שחטא בעגל, וישראל שעיר עזים ששחטו שעיר עזים וטבלו הכתונת בדם, וא"ת אם כן גבי עולה נמי קשה, למה היה עולת ישראל עגל ועולת אהרן איל. ויש לומר לפי שאהרן חטא במעשה שעשה העגל לכך הקריב חטאת שבא על המעשה, אבל ישראל שחטאו בהרהור שטעו אחריו הביאו עגל לעולה, שהעולה מכפרת על הרהור, כדכתיב העולה על רוחכם, כי אותם שחטאו במעשה דנם משה בדין שלהם, ואהרן שהביא עולה אע"ג דחטא במעשה, יש לומר דאהרן גם כן חטא במחשבה, שהרי הסכימה דעתו ומחשבתו לעשות עגל:
 
 
-**For the deed of the [Golden] Calf**. You might ask: [There is a rule that] the prosecution cannot serve as the defense, as Rashi explains in Parshas Chukas (Bamidbar 19:22)! The answer is: That [rule] applies specifically regarding to the service performed inside [the Holy of Holies], such as the garments of kehunah û when the *kohein godol* entered the most innermost, he would not wear any garments that had gold, because “the prosecution, etc.” There was no concern about this [rule], though, regarding the service performed outside. [Alternatively:] We need not ask: Since Aharon sinned with regard to the [Golden] Calf, this raises the concern that the prosecution cannot serve as the defense, as Rashi explains in Parshas Chukas. [The answer is:] It is different there, because the Red Heifer was to atone for all of Israel. If Aharon was making the atonement [instead of Elozor his son, see Rashi (ibid.)], there would be reason to be concerned that the prosecution cannot serve as the defense, but here, where he was atoning only for himself, this rule is not applicable. Re’m writes: However, that which Rashi says: “to let know that Hashem forgave him by means of this calf for the deed of the [Golden] Calf,” I do not know how it lets us know this. If it was because the honor of Hashem appeared to them by means of these offerings, which demonstrates that Hashem atoned by means of this calf for the deed of the [Golden] Calf — then even without this calf we would also know that since the honor of Hashem appeared to them by means of Aharon’s bringing the offerings he has already achieved atonement for his sin... It appears to me that Rashi derives this from what it is written: “Take, *for* *yourself*, a young calf...” Why does it say, “for yourself”? It should only say, “Take a young calf...” as it is written regarding the people (v. 3): “Take a he-goat...” Rather, perforce, since it is written, “Take, for yourself, a young calf for a sin-offering,” it means that the taking should be ‘for you,’ i.e., for your good: “To let us know [that Hashem forgave]...” Alternatively: Rashi’s proof is from that which Aharon was commanded about this calf for a sin-offering. Normally, the sin-offering of an anointed *kohein* is a bullock, as it says in Parshas Vayikro (4:3). Why, then, did He command a calf for the sin-offering here? Rather, [it must be:] “To let know that Hashem forgave him by means of this calf for the deed of the [Golden] Calf which he made.” [This is from] Toras Kohanim. [The Sages made this drashah] because otherwise, why did Aharon take a calf whereas Israel [took] a he-goat? Rather, Aharon brought a calf because he sinned with a calf, and Israel [brought] a he-goat because they sinned with a he-goat — in that they dipped the tunic in blood [after selling Yosef]. You might ask: If so, this poses a difficulty with regard to the burnt-offering as well: Why was Israel’s burnt-offering a calf, and Aharon’s burnt-offering a ram? The answer is: Since Aharon sinned with an action, in that he made the Golden Calf, therefore he brought a sin-offering that is appropriate for a sinful deed. Israel, on the other hand, sinned in thought, for they erred by following after the Golden Calf, brought a calf as a burnt-offering, since a burnt-offering atones for [sinful] thought, as it is written (Yechezkel 20:32): “העולה על רוחכם” [the עולה is for what enters your mind]. This is because those who sinned [with the Golden Calf] by deed were [already] judged by Moshe with their appropriate judgment. Aharon, however, brought a burnt-offering, although he sinned with deed, because Aharon also sinned in thought, for in his mind he consented to make the Golden Calf (*Gur* *Aryeh*).
+**For the deed of the [Golden] Calf**. You might ask: [There is a rule that] the prosecution cannot serve as the defense, as Rashi explains in Parshas Chukas (Bamidbar 19:22)! The answer is: That [rule] applies specifically regarding to the service performed inside [the Holy of Holies], such as the garments of kehunah û when the *kohein godol* entered the most innermost, he would not wear any garments that had gold, because “the prosecution, etc.” There was no concern about this [rule], though, regarding the service performed outside. [Alternatively:] We need not ask: Since Aharon sinned with regard to the [Golden] Calf, this raises the concern that the prosecution cannot serve as the defense, as Rashi explains in Parshas Chukas. [The answer is:] It is different there, because the Red Heifer was to atone for all of Israel. If Aharon was making the atonement [instead of Elozor his son, see Rashi (ibid.)], there would be reason to be concerned that the prosecution cannot serve as the defense, but here, where he was atoning only for himself, this rule is not applicable. Re’m writes: However, that which Rashi says: “to let know that Hashem forgave him by means of this calf for the deed of the [Golden] Calf,” I do not know how it lets us know this. If it was because the honor of Hashem appeared to them by means of these offerings, which demonstrates that Hashem atoned by means of this calf for the deed of the [Golden] Calf — then even without this calf we would also know that since the honor of Hashem appeared to them by means of Aharon’s bringing the offerings he has already achieved atonement for his sin... It appears to me that Rashi derives this from what it is written: “Take, *for yourself*, a young calf...” Why does it say, “for yourself”? It should only say, “Take a young calf...” as it is written regarding the people (v. 3): “Take a he-goat...” Rather, perforce, since it is written, “Take, for yourself, a young calf for a sin-offering,” it means that the taking should be ‘for you,’ i.e., for your good: “To let us know [that Hashem forgave]...” Alternatively: Rashi’s proof is from that which Aharon was commanded about this calf for a sin-offering. Normally, the sin-offering of an anointed *kohein* is a bullock, as it says in Parshas Vayikro (4:3). Why, then, did He command a calf for the sin-offering here? Rather, [it must be:] “To let know that Hashem forgave him by means of this calf for the deed of the [Golden] Calf which he made.” [This is from] Toras Kohanim. [The Sages made this drashah] because otherwise, why did Aharon take a calf whereas Israel [took] a he-goat? Rather, Aharon brought a calf because he sinned with a calf, and Israel [brought] a he-goat because they sinned with a he-goat — in that they dipped the tunic in blood [after selling Yosef]. You might ask: If so, this poses a difficulty with regard to the burnt-offering as well: Why was Israel’s burnt-offering a calf, and Aharon’s burnt-offering a ram? The answer is: Since Aharon sinned with an action, in that he made the Golden Calf, therefore he brought a sin-offering that is appropriate for a sinful deed. Israel, on the other hand, sinned in thought, for they erred by following after the Golden Calf, brought a calf as a burnt-offering, since a burnt-offering atones for [sinful] thought, as it is written (Yechezkel 20:32): “העולה על רוחכם” [the עולה is for what enters your mind]. This is because those who sinned [with the Golden Calf] by deed were [already] judged by Moshe with their appropriate judgment. Aharon, however, brought a burnt-offering, although he sinned with deed, because Aharon also sinned in thought, for in his mind he consented to make the Golden Calf (*Gur Aryeh*).
 
 
 ###### Siftei Chakhamim, Leviticus 9:4:1
@@ -3325,7 +3325,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **להשרות שכינתו וכו'.** [נח"י] כדכתיב ותצא אש ותאכל וגו' זהו במעשה ידיכם, לפי שזה הוא חיבה יתירה שנתקבלו הקרבנות, אבל לא במה דכתיב וירא כבוד ה' אל כל העם, דהא כ"פ נראה כבוד ה' ולא נצטוו על הבאות קרבנות, ואפילו לרעה נראה לפעמים כבוד ה':
 
 
-**To rest His Shechinoh...**As it is written (v. 24): “A fire came forth ... and consumed...” This is “on the work of your hands,” because this was [a demonstration of] extra affection in that the offerings were accepted. However, [the resting of His Shechinoh was] not [revealed] in that which it is written (v. 23): “and the glory of Adonoy appeared to the entire people.” This is because a number of times the glory of Hashem appeared when they were not commanded to bring offerings. Furthermore, sometimes the glory of Hashem appeared to them even for disaster (*Nachalas Yaakov*).
+**To rest His Shechinoh...** As it is written (v. 24): “A fire came forth ... and consumed...” This is “on the work of your hands,” because this was [a demonstration of] extra affection in that the offerings were accepted. However, [the resting of His Shechinoh was] not [revealed] in that which it is written (v. 23): “and the glory of Adonoy appeared to the entire people.” This is because a number of times the glory of Hashem appeared when they were not commanded to bring offerings. Furthermore, sometimes the glory of Hashem appeared to them even for disaster (*Nachalas Yaakov*).
 
 
 ###### Siftei Chakhamim, Leviticus 9:7:1
@@ -3347,7 +3347,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **שעיר.** כתב הרא"ם הוצרך לפרש קרבן העם שעיר עזים עגל וכבש לאפוקי מוספי ר"ח שגם הם קרויין קרבן העם, ואגבן פירש חטאתך ועולתך וכו' ע"ש. ואם תאמר מה צריך רש"י לפרש זה דמלתא דפשיטא הוא, דודאי קאי אשלמעלה, ועוד קשה מה שפירש כל מקום וכו' למה לא פירש לעיל בפסוק שכתוב בו עגל, וכמו שהקשה הרא"ם. ועוד קשה דכבש נמי נלמד מכאן, ולמה לא נקט כל מקום שנאמר עגל או כבש. ויש לומר דהייתי אומר מדמשנה הפסוק בלשונו וכתב גבי אהרן חטאתך ועולתך דרך פרט, וגבי העם כתיב קרבן העם דרך כלל, ולא כתיב חטאתם ועולתם, אלא ודאי לא מיירי בקרבנות דלעיל, לכך הוצרך רש"י לפרש דאפ"ה מיירי בקרבנות דלעיל, ומה שמשנה הפסוק בלשונו סבר רש"י דלא קשה מידי, דגבי אהרן אינו יכול לכתוב קרבניך דרך כלל, דהייתי אומר דמיירי בסתם חטאת שמביא כהן גדול שהוא פר כגון פר כהן משיח או פר יום הכיפורים, לכך צריך לפרש חטאתך עגל בן בקר וכו', אבל בעם ליכא טעות דחטאתם היה שעיר עזים, וגם חטאת צבור סתם הוא שעיר עזים:
 
 
-**Kid.**Re’m writes: Rashi needs to explain that the people’s offering is the kid of goats, young calf, and lamb, to exclude the additional offerings of Rosh Chodesh that are also called “the people’s offering.” Because of these, he explains “your sin-offering and your burnt-offering...” as well. You might ask: Why does Rashi need to explain this? Obviously, it definitely refers to the previously mentioned matter. Furthermore, Rashi explains, “wherever it states [עגל (a calf), it refers to a yearling] ...” raises a difficulty: Why did he not explain this previously in verse (3) where it mentions “calf”? Re’m, too, points this out. There is another difficulty: We should also derive כבש (lamb) from here; why did Rashi not say: “wherever it states עגל או כבש (a calf *or a lamb*)”? The answer is: I might have an erroneous assumption from the fact the verse uses a different expression, for with regard to Aharon it is written, “your sin-offering and your burnt-offering,” in a specific fashion, whereas regarding the people it is written, “the people’s offering,” in a general fashion, without specifying “their sin-offerings and their burntofferings.” Thus, it certainly [appears as though it] does not refer to the offerings mentioned previously. For this reason Rashi needs to explain that despite this, it does refer to the offerings mentioned previously. Rashi held the view that different expressions in the verse do not pose a difficulty at all. This is because regarding Aharon Scripture could not write the general term “your offerings,” since I would say it refers to the regular sin-offering brought by the *kohein godol*, which is a bullock, for instance, the bullock of the anointed *kohein* or the bullock of Yom Kippur. Therefore, it needs to specify “your sin-offering” — a young calf, etc. However, regarding the people there is no room for error, for their sin-offering was a kid goat, and also the regular communal sin-offering is a kid goat.
+**Kid.** Re’m writes: Rashi needs to explain that the people’s offering is the kid of goats, young calf, and lamb, to exclude the additional offerings of Rosh Chodesh that are also called “the people’s offering.” Because of these, he explains “your sin-offering and your burnt-offering...” as well. You might ask: Why does Rashi need to explain this? Obviously, it definitely refers to the previously mentioned matter. Furthermore, Rashi explains, “wherever it states [עגל (a calf), it refers to a yearling] ...” raises a difficulty: Why did he not explain this previously in verse (3) where it mentions “calf”? Re’m, too, points this out. There is another difficulty: We should also derive כבש (lamb) from here; why did Rashi not say: “wherever it states עגל או כבש (a calf *or a lamb*)”? The answer is: I might have an erroneous assumption from the fact the verse uses a different expression, for with regard to Aharon it is written, “your sin-offering and your burnt-offering,” in a specific fashion, whereas regarding the people it is written, “the people’s offering,” in a general fashion, without specifying “their sin-offerings and their burntofferings.” Thus, it certainly [appears as though it] does not refer to the offerings mentioned previously. For this reason Rashi needs to explain that despite this, it does refer to the offerings mentioned previously. Rashi held the view that different expressions in the verse do not pose a difficulty at all. This is because regarding Aharon Scripture could not write the general term “your offerings,” since I would say it refers to the regular sin-offering brought by the *kohein godol*, which is a bullock, for instance, the bullock of the anointed *kohein* or the bullock of Yom Kippur. Therefore, it needs to specify “your sin-offering” — a young calf, etc. However, regarding the people there is no room for error, for their sin-offering was a kid goat, and also the regular communal sin-offering is a kid goat.
 
 
 ###### Siftei Chakhamim, Leviticus 9:7:3
@@ -3358,7 +3358,7 @@ The kohein**’s hand beneath**. Since it is written (Devarim 26:4): “And the 
 **כל מקום שנאמר עגל בן שנה.** הוצרך לפרש, שלא תאמר כיון דכתיב גבי אהרן עגל בן בקר ולא סתם עגל, היינו עגל בן בקר היינו פר דעגל בן בקר הוא נמי בן ג' שנה, משום דסתם עגל בתורה הוא בן ב' שנים לבד היכא דמפורש בהדיא בן שנה, וממילא הכא דכתיב עגל בן בקר הוא בן ג' שנה, אם כן הקושיא דלעיל במקומה עומדת, למה שינה גבי אהרן ולא כתב סתם קרבניך. ועל זה פירש כ"מ שנאמר עגל סתם הוא בן שנה, וממילא אתה למד דהיכא דכתיב בן בקר הוא בן שתי שנים, ומשום הכי לא היה יכול לכתוב גבי אהרן קרבניך סתם, שלא לבא לידי טעות לומר היינו עגל בן בקר היינו פר, אלא כל מקום שנאמר פר הוא בן ג' שנים, ועגל בן בקר הוא בן שתי שנים, ועגל סתם הוא בן שנה אף אם אינו מפורש בהדיא בן שנה, ומכאן אתה למד וכו', כלומר, כיון דשני הכתוב גבי אהרן וכו' כדפרישית ודוק, ובזה יתורצו כל קושיות הרא"ם שהקשה למה לא כתב אותו בפסוק ועגל וכבש בני שנה, למה המתין עד לכאן. וכן למה לא אמר כל מקום שנאמר עגל בן בקר הוא בן שתי שנים, דהא תרוייהו דברי ר"ש הם, וגם מה שק' מנ"ל דבניין אב הוא דלמא כל מקום שנאמר סתם הוא בן ב' שנים לבד היכא שמפרש קרא בהדיא ודוק. נ"ל:
 
 
-Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to explain, so that you will not say since it is written regarding Aharon, “עגל בן בקר” and not just עגל, that it means to say an עגל בן בקר is the same as a bullock (פר), i.e., an עגל בן בקר is also three years old. [You might assume this] because the undesignated term עגל in the Torah refers to a two year old, except where it explicitly says “one year old.” Thus, as a matter of course, here, where it is written עגל בן בקר, it is three years old [(עגל = 2 years) + (בן בקר = 1) = 3]. If so, the aforementioned difficulty remains: Why does Scripture change the expression regarding Aharon, and does not write “your offerings” in an unspecified fashion? Because of this, Rashi explains: “Wherever it states עגל it refers to a yearling...” You can learn, as a matter of course, that where it written בן בקר it is two years old. For this reason, Scripture could not write without being specific regarding Aharon, “your offerings,” for one would err and say that עגל בן בקר is the same as a פר [three years old]. Rather, wherever it says פר it is three years old, עגל בן בקר is two years old, and עגל undesignated is one year old, even if it does not specify clearly that it is one year old. “And from here you learn [this rule].” I.e., since Scripture uses a different term regarding Aharon, etc. as I explained. With this, Re’m’s difficulties are resolved, for he posed the difficulty: Why did Rashi not write this on the verse (v. 3): “and a calf and a lamb, both one year old”? Why did he wait until now? Similarly, why did he not say: “Wherever it states עגל בן בקר it refers to a two year old,” for both are true in Rashi’s view? Also, [this answers] that which Re’m asks: How does he know there is a בניין אב (comparison)? Perhaps, wherever it does not specify, it is two years old, except where Scripture clearly states otherwise.
+Wherever it states עגל **(a calf) it refers to a yearling**. Rashi needs to explain, so that you will not say since it is written regarding Aharon, “עגל בן בקר” and not just עגל, that it means to say an עגל בן בקר is the same as a bullock (פר), i.e., an עגל בן בקר is also three years old. [You might assume this] because the undesignated term עגל in the Torah refers to a two year old, except where it explicitly says “one year old.” Thus, as a matter of course, here, where it is written עגל בן בקר, it is three years old [(עגל = 2 years) + (בן בקר = 1) = 3]. If so, the aforementioned difficulty remains: Why does Scripture change the expression regarding Aharon, and does not write “your offerings” in an unspecified fashion? Because of this, Rashi explains: “Wherever it states עגל it refers to a yearling...” You can learn, as a matter of course, that where it written בן בקר it is two years old. For this reason, Scripture could not write without being specific regarding Aharon, “your offerings,” for one would err and say that עגל בן בקר is the same as a פר [three years old]. Rather, wherever it says פר it is three years old, עגל בן בקר is two years old, and עגל undesignated is one year old, even if it does not specify clearly that it is one year old. “And from here you learn [this rule].” I.e., since Scripture uses a different term regarding Aharon, etc. as I explained. With this, Re’m’s difficulties are resolved, for he posed the difficulty: Why did Rashi not write this on the verse (v. 3): “and a calf and a lamb, both one year old”? Why did he wait until now? Similarly, why did he not say: “Wherever it states עגל בן בקר it refers to a two year old,” for both are true in Rashi’s view? Also, [this answers] that which Re’m asks: How does he know there is a בניין אב (comparison)? Perhaps, wherever it does not specify, it is two years old, except where Scripture clearly states otherwise.
 
 
 ###### Siftei Chakhamim, Leviticus 9:11:1
@@ -3380,7 +3380,7 @@ Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to ex
 **כעגל שלו.** דקשה לרש"י, כיון שקאי על חטאת שהיא ל' נקבה הי' לו לכתוב כראשונה. ומתרץ דראשון קאי על עגל שהוא נמי לשון זכר לכך לא נקט רש"י כחטאת שלו. א"נ י"ל דהכי ק"ל דלשון של ראשון משמע שקאי אמה שכתוב לפניו, ולפניו כתיב עולה, ואיך אמר שיעשה דין חטאת כעולה. ל"פ כעגל שלו, ר"ל לא קאי אשלפניו אלא אשלפני פניו דהוא חטאת, דהיינו עגל שלו. הרא"ם:
 
 
-**As his calf.**Rashi is answering the question: Since it refers to the sin-offering (חטאת), which is a feminine noun, it should use [the feminine adjective form] כראשונה (as the first one)! He answers: The expression ראשון refers to the עגל (calf) which is also masculine. Therefore, Rashi did not use the expression כחטאת שלו (as his sin-offering). Alternatively, we can say that Rashi is answering this question: The expression of ראשון (the first one) implies that it refers to what is written previously. However, previously it mentioned a burnt-offering. How then could it say he should treat the law of a sin-offering like a burnt-offering? Therefore he explains: As his calf, i.e., it does not refer to what was mentioned previously; rather, [it refers to] what was mentioned ‘preceding what was mentioned previously,’ which is a sin-offering, that is: his calf (*Re’m*).
+**As his calf.** Rashi is answering the question: Since it refers to the sin-offering (חטאת), which is a feminine noun, it should use [the feminine adjective form] כראשונה (as the first one)! He answers: The expression ראשון refers to the עגל (calf) which is also masculine. Therefore, Rashi did not use the expression כחטאת שלו (as his sin-offering). Alternatively, we can say that Rashi is answering this question: The expression of ראשון (the first one) implies that it refers to what is written previously. However, previously it mentioned a burnt-offering. How then could it say he should treat the law of a sin-offering like a burnt-offering? Therefore he explains: As his calf, i.e., it does not refer to what was mentioned previously; rather, [it refers to] what was mentioned ‘preceding what was mentioned previously,’ which is a sin-offering, that is: his calf (*Re’m*).
 
 
 ###### Siftei Chakhamim, Leviticus 9:16:1
@@ -3402,7 +3402,7 @@ Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to ex
 **קמיצה.** דאל"כ למה נשתנה מנחה זו ממנחת דורות שבפרשת ויקרא יותר מעולה דעולת שעה היא שוה לעולת נדבה שהוא לדורות ומנחת שעה אינה שוה למנחת דורות:
 
 
-**Fistful.**Otherwise, why would this meal-offering be different from the meal-offering of generations in Parshas Vayikro, more so than the burnt-offering? Could it be that the burnt-offering of [the specific] time was the same as the voluntary burnt-offering of generations, and yet the meal-offering of [the specific] time would not be the same as the mealoffering of generations?
+**Fistful.** Otherwise, why would this meal-offering be different from the meal-offering of generations in Parshas Vayikro, more so than the burnt-offering? Could it be that the burnt-offering of [the specific] time was the same as the voluntary burnt-offering of generations, and yet the meal-offering of [the specific] time would not be the same as the mealoffering of generations?
 
 
 ###### Siftei Chakhamim, Leviticus 9:17:2
@@ -3611,7 +3611,7 @@ Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to ex
 **הא אם.** הרא"ם פירש הא דפירש זה כאן אע"פ שפשוט הוא מכלל לאו אתה שומע הן וכל התורה נדרשת כן, להורות שכוונת הכתוב הוא ההן היוצא ממנו, לא הלאו עצמו. שהרי אף בכל שאר דברי הרשות שאין בהם חיוב מיתה נופל בהם לומר שאם לא עשה לא ימות, וכן יש לפרש לא תמותו דיין ושכר, והרב סמך על זה ולא פירשו, ומיתורא דלא תמותו דרש כן, דמכיון שהתיר להם לספר ש"מ שלא ימותו, עכ"ל. ונראה דרש"י דייק מכלל דכ"ע אסורי, דאי כ"ע שרי ולא בא הכתוב אלא לאזהורי שלא יפרעו, א"כ הי' קשיא ל"ל לקרא לאזהורי להו, כיון דלכולי עלמא שרי מהיכא תיתי שיגדלו פרע, ולמה להו להחמיר ולערבב שמחתו של מקום, ועוד ל"ל לומר ולא תמותו, הא אם תעשו כן תמותו למה לי' אזהרה אחר אזהרה כולי האי, הניחא אי דלכולי עלמא אסירי מש"ה צריך אזהרה אחר אזהרה, שמא תאמרו אע"פ שהורשו לגלח שערותיהם מ"מ יחמירו על עצמם ויעשו מדת חסידות, כיון דלכולי עלמא אסירי מש"ה צריך קרא להזהיר אותן ולכתוב ולא תמותו, הא אם תעשו כן תמותו. ובזה נ"ל שנתישבו כל תמיהות הרא"ם כנ"ל ודו"ק:
 
 
-**Therefore, if...**Re’m explains: Rashi explains this here, although it is obvious you can infer the positive statement from the negative statement, and so we infer throughout the entire Torah. [Here, however, it is] to teach that the verse’s intention is the affirmative statement that is inferred from it, and not the prohibition itself. This is because even in the rest of the optional matters that do not have the death penalty it is applicable to say with regard to them that if he will not do them he will not die. In this way we can explain “and you will not die” of (v. 9), “[do not drink] wine or any other intoxicant.” Rashi relies on his explanation here and does not explain similarly over there. It is from the superfluous phrases “you shall not die” that Rashi derives this, [because it did not need to be said] since Aharon’s sons were permitted to take a haircut, perforce they will not die. It seems that Rashi infers that this verse implies that other mourners are forbidden [to cut their hair], for if everyone else was permitted, and the verse only comes to caution that Aharon’s sons should not let their hair grow, if so, it would be difficult: Why does the verse need to caution them, since everyone else is permitted, why would you think that they would let their hair grow? Why should they be stringent and disturb the Omnipresent’s celebration? Furthermore: Why does it need to say, “and you will not die” — “therefore, if you do so, you will die”? Why do I need so much — a warning after a warning? It is understandable if all other mourners are prohibited [to cut their hair], for this reason we need a warning after a warning, so that you will not say that although Aharon’s sons were permitted to cut their hair, nevertheless, they could be stringent with themselves and go beyond the letter of the law since other mourners are prohibited [from taking a haircut]. For this reason Scripture needs to caution them, and write, “and you will not die” — “therefore, if you do so, you will die.” With this it seems to me that all Re’m’s difficulties are resolved.
+**Therefore, if...** Re’m explains: Rashi explains this here, although it is obvious you can infer the positive statement from the negative statement, and so we infer throughout the entire Torah. [Here, however, it is] to teach that the verse’s intention is the affirmative statement that is inferred from it, and not the prohibition itself. This is because even in the rest of the optional matters that do not have the death penalty it is applicable to say with regard to them that if he will not do them he will not die. In this way we can explain “and you will not die” of (v. 9), “[do not drink] wine or any other intoxicant.” Rashi relies on his explanation here and does not explain similarly over there. It is from the superfluous phrases “you shall not die” that Rashi derives this, [because it did not need to be said] since Aharon’s sons were permitted to take a haircut, perforce they will not die. It seems that Rashi infers that this verse implies that other mourners are forbidden [to cut their hair], for if everyone else was permitted, and the verse only comes to caution that Aharon’s sons should not let their hair grow, if so, it would be difficult: Why does the verse need to caution them, since everyone else is permitted, why would you think that they would let their hair grow? Why should they be stringent and disturb the Omnipresent’s celebration? Furthermore: Why does it need to say, “and you will not die” — “therefore, if you do so, you will die”? Why do I need so much — a warning after a warning? It is understandable if all other mourners are prohibited [to cut their hair], for this reason we need a warning after a warning, so that you will not say that although Aharon’s sons were permitted to cut their hair, nevertheless, they could be stringent with themselves and go beyond the letter of the law since other mourners are prohibited [from taking a haircut]. For this reason Scripture needs to caution them, and write, “and you will not die” — “therefore, if you do so, you will die.” With this it seems to me that all Re’m’s difficulties are resolved.
 
 
 ###### Siftei Chakhamim, Leviticus 10:6:4
@@ -3622,7 +3622,7 @@ Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to ex
 **מוטלת על הכל.** ר"ל דהכל מחוייבים להתאבל אם ת"ח מצער עצמו, כגון הכא שאהרן הי' מצער עצמו. אבל אין לומר דילמא מכאן משמע שאם ת"ח מת מוטל על הכל להתאבל עליו מדכתיב וכל בית ישראל יבכו וגו', דא"כ הי' לו לכתוב ואחיהם ר"ל אחיהם של מתים דהיינו כל ישראל יבכו את השריפה, ומדכתיב ואחיכם משמע אחיהם של אהרן ואלעזר ואיתמר אותן שהי' משה מדבר עמהם:
 
 
-**Must [be mourned] by all.**I.e., everyone is obligated to mourn if a Torah scholar is in pain, as the example here, in which Aharon was in pain. We should not say, however, perhaps this implies that if a Torah scholar died he must be mourned by all, as it is written: “And the entire House of Israel shall weep...” For if so, Scripture should have written, “and *their* brothers,” i.e., the brothers of the dead ones, which refer to all of Israel, “shall weep over the conflagration.” However, since it is written: “And *your* brothers,” it implies the brothers of Aharon, Elozor, and Isomor — the ones to whom Moshe was speaking.
+**Must [be mourned] by all.** I.e., everyone is obligated to mourn if a Torah scholar is in pain, as the example here, in which Aharon was in pain. We should not say, however, perhaps this implies that if a Torah scholar died he must be mourned by all, as it is written: “And the entire House of Israel shall weep...” For if so, Scripture should have written, “and *their* brothers,” i.e., the brothers of the dead ones, which refer to all of Israel, “shall weep over the conflagration.” However, since it is written: “And *your* brothers,” it implies the brothers of Aharon, Elozor, and Isomor — the ones to whom Moshe was speaking.
 
 
 ###### Siftei Chakhamim, Leviticus 10:9:1
@@ -3644,7 +3644,7 @@ Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to ex
 **בין.** כלומר, שיהא הבדל בין עבודת הקודש למחוללת, כי כל העבודות שהם בשכרות כולן מחוללות, והיינו דפי' רש"י הא למדת שאם עבד פסל כיון דכתיב בבואכם אל אה"מ ולא תמותו, וילפינן ג"ש מקידוש ידים ורגלים, והתם דוקא כשיעבוד עבודה כדפרישית. וש"מ דעבודה שהיא בשכרות חייב מיתה עליה. א"כ כל עבודות שהם בשכרות הם מחוללות, וא"כ מאי האי דכתיב ולהבדיל, אלא ע"כ צ"ל כדי שיהא הבדל וכו', ואף דגבי ולהבדיל בין הטמא ובין הטהור לא שייך לפרש כן שנאמר שאם תשתו לא יהי' הבדל בין טהורה לטמאה שכולן יהיו טמאות, וכי שתוי שעבד עבודה תהא טמאה הא מחוללת היא, וע"כ צ"ל ולהבדיל בין הטמא וגו', שתדעו להבדיל ולא כדי שתבדילו וכו', אפ"ה הוכרח רש"י לפרש כן גבי עבודה, ויהי' פירושו דמלת ולהבדיל פעם כדי שתבדילו וכו' לגבי עבודה, ופעם שתדעו לגבי טומאה וטהרה. ובזה נ"ל לתרץ קושית הרא"ם שהקשה והא גבי להבדיל בין הטמא ובין הטהור לא שייך לפרש כן, ותירץ מה שתירץ ע"ש באורך:
 
 
-**Between**. I.e., that there should be a distinction between proper service and [one which is] improper, for the services that are done in intoxication are always improper [and then there is no distinction between proper and improper]. This is what Rashi explains: “Thus you learn that if he performed [the Temple service his service is] invalid.” This is because it is written (v. 9): “When you enter the Tent of Meeting and you will not die,” and we derive through a *gezeiroh shovoh* from sanctification of the hands and feet. There, it is specifically written when he performs Divine service, as I explained above. And perforce, if one performed Divine service while being intoxicated, he is liable the death penalty. If so, *all*the services that are performed while being intoxicated are improper, and if so, why does is it written, “to distinguish”? Rather, perforce we must say that it means, “in order that you should distinguish, etc.” Even though regarding [the next phrase], “To distinguish ... between what is impure and what is pure,” this explanation is not applicable — that we would say: If you drink there will be no difference between the pure and the impure, and they will all be impure. Could it be that an intoxicated *kohein* who performed the Divine service would make it impure? It is improper [but not impure]! Perforce, we must say: “To distinguish ... between what is impure...” [means:] You should know how to distinguish, and not that there should be a distinction, etc. Despite this, Rashi had to explain [the aforementioned] way regarding the Divine service. Accordingly, one time the explanation of the word ולהבדיל is: “in order that *you should* *distinguish*...” in reference to [to the first phrase in the verse that teaches about the] Divine service, and another time: “in order that *you know*...” in reference to impurity and purity. With this it seems we can answer the difficulty raised by Re’m: Concerning the phrase: “To distinguish ... between what is impure and what is pure,” this explanation is not applicable! Re’m answered what he answered, see there at length.
+**Between**. I.e., that there should be a distinction between proper service and [one which is] improper, for the services that are done in intoxication are always improper [and then there is no distinction between proper and improper]. This is what Rashi explains: “Thus you learn that if he performed [the Temple service his service is] invalid.” This is because it is written (v. 9): “When you enter the Tent of Meeting and you will not die,” and we derive through a *gezeiroh shovoh* from sanctification of the hands and feet. There, it is specifically written when he performs Divine service, as I explained above. And perforce, if one performed Divine service while being intoxicated, he is liable the death penalty. If so, *all* the services that are performed while being intoxicated are improper, and if so, why does is it written, “to distinguish”? Rather, perforce we must say that it means, “in order that you should distinguish, etc.” Even though regarding [the next phrase], “To distinguish ... between what is impure and what is pure,” this explanation is not applicable — that we would say: If you drink there will be no difference between the pure and the impure, and they will all be impure. Could it be that an intoxicated *kohein* who performed the Divine service would make it impure? It is improper [but not impure]! Perforce, we must say: “To distinguish ... between what is impure...” [means:] You should know how to distinguish, and not that there should be a distinction, etc. Despite this, Rashi had to explain [the aforementioned] way regarding the Divine service. Accordingly, one time the explanation of the word ולהבדיל is: “in order that *you should distinguish*...” in reference to [to the first phrase in the verse that teaches about the] Divine service, and another time: “in order that *you know*...” in reference to impurity and purity. With this it seems we can answer the difficulty raised by Re’m: Concerning the phrase: “To distinguish ... between what is impure and what is pure,” this explanation is not applicable! Re’m answered what he answered, see there at length.
 
 
 ###### Siftei Chakhamim, Leviticus 10:11:1
@@ -3699,7 +3699,7 @@ Wherever it states עגל**(a calf) it refers to a yearling**. Rashi needs to ex
 **וקדשים אסורים לאונן.** דאל"כ למה הוצרך לומר להם זה, הרי כבר נאמר בפ' צו והנותרת ממנה יאכלו אהרן ובניו. רא"ם:
 
 
-And holy things are forbidden to an אונן****(mourner on whom the obligation of burying the deceased still rests). Otherwise, why does it need to say this to them? It already speaks about it in Parshas Tzav (6:9): “Whatever remains from it shall be eaten by Aharon and his sons” (*Re’m*).
+And holy things are forbidden to an אונן (mourner on whom the obligation of burying the deceased still rests). Otherwise, why does it need to say this to them? It already speaks about it in Parshas Tzav (6:9): “Whatever remains from it shall be eaten by Aharon and his sons” (*Re’m*).
 
 
 ###### Siftei Chakhamim, Leviticus 10:12:4
@@ -3721,7 +3721,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **מה ת"ל.** וא"ת לעיל נמי למה לא מפרש קחו את המנחה מה ת"ל, לפי שהוא וכו' ולמה הוצרך לפרש אע"פ שאתם אוננים וקדשים אסורים לאונן. ועוד קשה בסמוך שמפרש כי כן צויתי באנינות יאכלוה, דילמא כי כן צויתי שיאכלו את המנחה מצות. וי"ל כי כן צויתי משמע חידוש, אע"פ שאין הדין כן בשאר מנחות, ואי קאי אמה שאכלו את המנחה מצות, זה פשיטא הוא דכל מנחה אוכלים אותה מצות. לכך הוצרך לפרש באנינות יאכלוה, ולכך הוצרך נמי לפרש לעיל קחו את המנחה, ואע"פ שאתם אוננים וכו', משום דכי כן צויתי קאי עליו, אבל אי הוה מפרש לעיל לפי שהוא מנחת צבור וכו' לא שייך לכתוב כי כן צויתי משום דבצווי לחודיה שצוה להם במנחה שגם בזו המנחה תנהוג בה כמנהג המנחה הי' די, למה חזר ואמר כי כן צויתי, אלא ע"כ בעד אנינות צוה, שהוא סותר מה שקדם, שאונן אסור לאכול קדשים:
 
 
-**What does this verse teach?**You might ask: Above, as well, why did Rashi not explain: “Take the meal offering” — What does this verse teach? Because it is [a communal mealoffering,] etc.? Why did he need to explain: “Even though you are אוננים and holy things are forbidden to an אונן”? Another difficulty: Nearby (v. 13), Rashi explains: “For so have I been commanded” — “That they should eat it while they are אוננים.” Perhaps “for so have I been commanded” [means] they should eat the meal-offering as matzos? The answer is: “For so I have been commanded” implies a novel law — even though the law is otherwise regarding other meal-offerings. If it refers to [the law] that they should eat the meal-offering as matzos, this is obvious, for every meal-offering is eaten as matzos. Therefore, Rashi needs to explain: They should eat it while they are אוננים. Also, this is why he needs to explain above: “Take the meal-offering” — “Even though you are אוננים...” because the verse, “For so have I been commanded” refers back to it. However, if he was to explain above [on “Take the meal-offering”]: Because it is a communal meal-offering, it would no longer be applicable to write: “For so I have been commanded,” because with one command alone, in which He commands them regarding a meal-offering that this meal-offering will be treated like any other meal-offering, it would be sufficient. Why does it say again: “For so I have been commanded”? Rather, perforce, it was because of אנינות He commanded, which is contrary to the precedent that an אונן is prohibited to eat holy sacrifices.
+**What does this verse teach?** You might ask: Above, as well, why did Rashi not explain: “Take the meal offering” — What does this verse teach? Because it is [a communal mealoffering,] etc.? Why did he need to explain: “Even though you are אוננים and holy things are forbidden to an אונן”? Another difficulty: Nearby (v. 13), Rashi explains: “For so have I been commanded” — “That they should eat it while they are אוננים.” Perhaps “for so have I been commanded” [means] they should eat the meal-offering as matzos? The answer is: “For so I have been commanded” implies a novel law — even though the law is otherwise regarding other meal-offerings. If it refers to [the law] that they should eat the meal-offering as matzos, this is obvious, for every meal-offering is eaten as matzos. Therefore, Rashi needs to explain: They should eat it while they are אוננים. Also, this is why he needs to explain above: “Take the meal-offering” — “Even though you are אוננים...” because the verse, “For so have I been commanded” refers back to it. However, if he was to explain above [on “Take the meal-offering”]: Because it is a communal meal-offering, it would no longer be applicable to write: “For so I have been commanded,” because with one command alone, in which He commands them regarding a meal-offering that this meal-offering will be treated like any other meal-offering, it would be sufficient. Why does it say again: “For so I have been commanded”? Rather, perforce, it was because of אנינות He commanded, which is contrary to the precedent that an אונן is prohibited to eat holy sacrifices.
 
 
 ###### Siftei Chakhamim, Leviticus 10:14:1
@@ -3765,7 +3765,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **מפני מה.** ה"ג הרא"ם, מפני מה נשרף זה ומפני מה לא נאכלו אלו, כלומר שלא אכלו ביום מפני אנינות, אלא הניחו לאוכלו עד בין השמשות שאז כלה זמן אנינות כר' יודא ורבי שמעון שאמרו לא הותר אלא בלילה, ואותו שנשרף לא הניחוהו לאכלו משום טומאה שנגעה בו ואליבא דרבי נחמיה משום שהוא קדשי דורות, והאוננים אסורים לאוכלו ביום ובלילה מדאורייתא, מש"ה שרפו מיד. רא"ם. אבל אי גרסינן מפני מה נאכל זה, אז הכל דרישה אחת מפני מה נשרף זה וזה נאכל, היה להם או שניהם לשרוף או שניהם לאכול, וזה דרישה אחת היא, ולכן גרסינן מפני מה לא נאכלו: ג"א גרס מפני מה נאכלו, ופירוש שהם ב' קושיות, למה נשרף זה, אם משום אנינות הלא אנינות מותר לכם, ולפי דבריכם שאין אתם אוכלים באנינות למה אכלתם את אלו שארי חטאת, וזה נקרא ב' שאלות, הא' לפי האמת והשנייה לפי דבריהם:
 
 
-**Why was.**The following is Re’m’s text: “Why was this one burnt and why were these *not* eaten?” I.e., they did not eat it [the goat of the additional sacrifices for Rosh Chodesh] during the day because of אנינות but rather left it to be eaten towards evening, when the time of אנינות would be finished, according to the view of Rabbi Yuda and Rabbi Shimon (Zevachim 101a) who said that the prohibition of אנינות is permitted at night. It was burnt and not eaten because it was touched by something impure [and so it could not be rectified, thus, it was immediately burnt]. But, according to Rabbi Nechemiah [ibid.] the reason was because it was of the sacrifices [ordained] for the generations [which were not permitted to אוננים] and אוננים are prohibited to eat from offerings both during the day and the night by Torah law. Thus, they burnt it immediately (*Re’m*). However, if we have the text: “And why were these eaten?” it is then entirely one inquiry: Why was this one [the goat of the additional sacrifices for Rosh Chodesh] burnt and this one [the he-goat of the installation or the goat offered by Nachshon] eaten? Either both of them should have been burnt or both of them eaten! This, however, is one inquiry, [yet Rashi writes there were two inquires], therefore, we should use the text: “And why were these *not* eaten?” Gur Aryeh uses the text: “Why were these eaten?” He explains, however, that there are two inquires: “Why was this one burnt? If it was because of אנינות — is it not true that אנינות is permitted to you! According to your response that you were not allowed to eat them because of אנינות, why, then, did you eat the other sin-offerings?” This is considered two inquires — the first is according to the truth and the second is according to their response.
+**Why was.** The following is Re’m’s text: “Why was this one burnt and why were these *not* eaten?” I.e., they did not eat it [the goat of the additional sacrifices for Rosh Chodesh] during the day because of אנינות but rather left it to be eaten towards evening, when the time of אנינות would be finished, according to the view of Rabbi Yuda and Rabbi Shimon (Zevachim 101a) who said that the prohibition of אנינות is permitted at night. It was burnt and not eaten because it was touched by something impure [and so it could not be rectified, thus, it was immediately burnt]. But, according to Rabbi Nechemiah [ibid.] the reason was because it was of the sacrifices [ordained] for the generations [which were not permitted to אוננים] and אוננים are prohibited to eat from offerings both during the day and the night by Torah law. Thus, they burnt it immediately (*Re’m*). However, if we have the text: “And why were these eaten?” it is then entirely one inquiry: Why was this one [the goat of the additional sacrifices for Rosh Chodesh] burnt and this one [the he-goat of the installation or the goat offered by Nachshon] eaten? Either both of them should have been burnt or both of them eaten! This, however, is one inquiry, [yet Rashi writes there were two inquires], therefore, we should use the text: “And why were these *not* eaten?” Gur Aryeh uses the text: “Why were these eaten?” He explains, however, that there are two inquires: “Why was this one burnt? If it was because of אנינות — is it not true that אנינות is permitted to you! According to your response that you were not allowed to eat them because of אנינות, why, then, did you eat the other sin-offerings?” This is considered two inquires — the first is according to the truth and the second is according to their response.
 
 
 ###### Siftei Chakhamim, Leviticus 10:16:3
@@ -3787,7 +3787,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **השיבוני.** הוכרח לפרש כן, דכל לאמר שבתורה לאמר לאחרים. א"נ וידבר כלל, לאמר פרט, אבל הכא ליכא לפרש כל הפירושים הנ"ל, וע"כ צ"ל לאמר השיבוני על דברי:
 
 
-**Answer.**Rashi was forced to explain this way, because wherever it says “לאמר” in the Torah [it means] to tell others. Alternatively, “וידבר” is a general rule, and “לאמר” is a detail (כלל ופרט). Here, however, these explanations are not applicable, and therefore Rashi has to explain: “Answer my questions!”
+**Answer.** Rashi was forced to explain this way, because wherever it says “לאמר” in the Torah [it means] to tell others. Alternatively, “וידבר” is a general rule, and “לאמר” is a detail (כלל ופרט). Here, however, these explanations are not applicable, and therefore Rashi has to explain: “Answer my questions!”
 
 
 ###### Siftei Chakhamim, Leviticus 10:17:1
@@ -3798,7 +3798,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **וכי חוץ.** פירוש, דקא סלקא דעתך דשאלת מדוע דבקה עם במקום הקודש כאילו אמר מדוע לא היתה אכילתכם אותה במקום קדוש, ומש"ה ק"ל וכי חוץ לקודש אכלוה. והשיב שמלת מדוע דבקה עם לא אכלתם אותה, ופי' במקום הקודש, מאחר שהיתה במקום הקודש שלא יצאה להפסל, ומפני שא"א לומר זה אם לא שאל קודם אם יצאה והשיבו לו לאו, הוסיף הרב לומר שמא חוץ לקלעים יצאתה, ומאמר כי קדש קדשים הוא טעם על מאמר שמא חוץ לקלעים וכו':
 
 
-**Did [they then eat it] outside?**Meaning: You would assume the question “why” refers to the phrase “in the sacred place,” as if Moshe asked: Why did you not eat it in the sacred place?” For this reason, Rashi is answering the question: Did they then eat it outside the sacred place? Rashi answers: The word “why” refers to “did you not eat it,” and the meaning of “in the sacred place” is: *Since* it was in the sacred place, and did not go out [from its permitted boundaries] to become invalid. However, it would be impossible to make this statement if Moshe did not ask them first whether it went out [from its boundaries] and they answered him that it did not. Therefore, Rashi inserts: “Perhaps it went out ‘beyond the curtains’ and became invalid?” The statement, “for it is holy of holies” is the reason for the statement, “Perhaps it went out beyond the curtains...” (*Re’m*).
+**Did [they then eat it] outside?** Meaning: You would assume the question “why” refers to the phrase “in the sacred place,” as if Moshe asked: Why did you not eat it in the sacred place?” For this reason, Rashi is answering the question: Did they then eat it outside the sacred place? Rashi answers: The word “why” refers to “did you not eat it,” and the meaning of “in the sacred place” is: *Since* it was in the sacred place, and did not go out [from its permitted boundaries] to become invalid. However, it would be impossible to make this statement if Moshe did not ask them first whether it went out [from its boundaries] and they answered him that it did not. Therefore, Rashi inserts: “Perhaps it went out ‘beyond the curtains’ and became invalid?” The statement, “for it is holy of holies” is the reason for the statement, “Perhaps it went out beyond the curtains...” (*Re’m*).
 
 
 ###### Siftei Chakhamim, Leviticus 10:17:2
@@ -3809,7 +3809,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **לא לכפרה.** וא"ת הא בתחילת הפרשה כתיב וכפר בעדך, דהיינו חטאת שמיני, ש"מ שגם אלו באו לכפרה. וי"ל דמה שכתוב וכפר בעדך לאו דוקא שהוא כפרה ממש, אלא לשון קינוח והכשר בעלמא, וכמו זה מצינו גבי מצורע שכתוב וכפר על המטהר מטמאתו, וכי מה חטא שצריך כפרה, אלא ודאי גם התם לשון הכשר הוא:
 
 
-**Did not [come] for atonement.**You might ask: In the beginning of the parshah it is written (9:7): “and atone on your behalf,” which refers to the sin-offering of the eighth day. Perforce, these also came for [the purpose of] atonement. The answer is: When it is written “and atone on your behalf” it does not really mean atonement, but rather it is only an expression of cleansing and preparation. Similarly, we find regarding the person with tzora’as, where it is written (14:19): “and atone (וכפר) for the person undergoing purification from his impurity.” What was his sin for which he needs atonement? Rather, it must be that there as well it is an expression of becoming fit.
+**Did not [come] for atonement.** You might ask: In the beginning of the parshah it is written (9:7): “and atone on your behalf,” which refers to the sin-offering of the eighth day. Perforce, these also came for [the purpose of] atonement. The answer is: When it is written “and atone on your behalf” it does not really mean atonement, but rather it is only an expression of cleansing and preparation. Similarly, we find regarding the person with tzora’as, where it is written (14:19): “and atone (וכפר) for the person undergoing purification from his impurity.” What was his sin for which he needs atonement? Rather, it must be that there as well it is an expression of becoming fit.
 
 
 ###### Siftei Chakhamim, Leviticus 10:18:1
@@ -3820,7 +3820,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **היה לכם.** לא שיאכלו אותה עתה כמובן ממנו שהרי כבר נשרפה:
 
 
-**You should have.**It does not mean they should eat it now, as the expression implies, since it was already burnt.
+**You should have.** It does not mean they should eat it now, as the expression implies, since it was already burnt.
 
 
 ###### Siftei Chakhamim, Leviticus 10:18:2
@@ -3831,7 +3831,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **במנחה.** שהיא קדש קדשים ואכילתה בקודש כמוה, אבל א"ל כאשר צויתי לכם בחזה התנופה ושוק התרומה שאמר להם גם כן שיאכלו אותן. די"ל מפני שהן קדשים קלים ואכילתן במקום טהור, מש"ה אין ללמוד קדשי קדשים מקדשים קלים: [נח"י] ול"נ לתרץ לפי שהקב"ה לא צוה בפירוש על אכילת חזה ושוק, אלא על המנחה לבדה, כמאמר הכתוב קחו את המנחה ואכלוה מצות, אלא משה הוסיף מדעתו לדמות אכילת חזה ושוק לאכילת המנחה:
 
 
-**Regarding the meal-offering.**This is because it [the goat of Rosh Chodesh] is holy of holies and should be eaten in the sacred place like it [the meal-offering]. However, we should not say that “as I have commanded you” refers to the breast that is the wave-offering and the thigh that is the separated portion, regarding which Moshe instructed them to eat as well (v. 14). This is because they are sacrifices of lesser sanctity, and they are eaten in a pure place, thus, we cannot derive [laws pertaining to] sacrifices that are holy of holies [which must be eaten in the sacred place] from those of lesser sanctity. It appears to me that the answer is: [Moshe could not be referring to the breast and the thigh] because Hashem did not command explicitly regarding eating the breast and the thigh, but rather only regarding the meal-offering, as Scripture states (v. 12): “Take the meal-offering ... and eat it [as] matzos.” Moshe, however, added them by his own reasoning by comparing the eating of the breast and thigh to the eating of the meal-offering (*Nachalas Yaakov*).
+**Regarding the meal-offering.** This is because it [the goat of Rosh Chodesh] is holy of holies and should be eaten in the sacred place like it [the meal-offering]. However, we should not say that “as I have commanded you” refers to the breast that is the wave-offering and the thigh that is the separated portion, regarding which Moshe instructed them to eat as well (v. 14). This is because they are sacrifices of lesser sanctity, and they are eaten in a pure place, thus, we cannot derive [laws pertaining to] sacrifices that are holy of holies [which must be eaten in the sacred place] from those of lesser sanctity. It appears to me that the answer is: [Moshe could not be referring to the breast and the thigh] because Hashem did not command explicitly regarding eating the breast and the thigh, but rather only regarding the meal-offering, as Scripture states (v. 12): “Take the meal-offering ... and eat it [as] matzos.” Moshe, however, added them by his own reasoning by comparing the eating of the breast and thigh to the eating of the meal-offering (*Nachalas Yaakov*).
 
 
 ###### Siftei Chakhamim, Leviticus 10:19:1
@@ -3864,7 +3864,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **ואם אכלתי.** [קצ"מ] פירוש, ואכלתי משמע שכבר אכלו, וזה אינו שהרי כבר נשרף:
 
 
-**And if I had eaten**. Meaning: [Rashi adds *if*because the expression] ואכלתי implies he had already eaten it, but this was not so, for it had been burnt (*Kitzur Mizrachi*).
+**And if I had eaten**. Meaning: [Rashi adds *if* because the expression] ואכלתי implies he had already eaten it, but this was not so, for it had been burnt (*Kitzur Mizrachi*).
 
 
 ###### Siftei Chakhamim, Leviticus 10:19:4
@@ -3875,7 +3875,7 @@ And holy things are forbidden to an אונן****(mourner on whom the obligation 
 **מותר שאין אונן.** וא"ת הא תשובה זו אינה אלא למאן דאמר משום טומאה שנגעה בו נשרף, דאי משום אנינות כ"ש קשה למה שרפו אותו, היה להם להמתין עד הלילה, וכמ"ש הרמב"ן ז"ל, א"כ מאי נ"מ שהשיב לו אנינות היום אסור ולא לילה כיון שנשרף משום טומאה שנגעה בה, מה תשובה השיב בזה, וי"ל בדוחק כי משה לא היה חוקר על זה דלמא טומאה נגעה בהו, כי לפי סברתו שהי' להם לאכול מיד א"כ בודאי הי' נשמר מליגע בטומאה בשעה קלה שהיא מזריקת הדם עד שעת אכילה, כי מסתמא מיד יאכלוהו אותם כי זריזים מקדימים למצות, והשיב לו אהרן היום כלומר אנינות היום אסור, והוכרחו להניחו עד הלילה ואפשר נגעה בו טומאה ונשרף:
 
 
-Permitted, for [the laws applying to] an אונן**[relate] only...**You might ask: This answer is only according to the view that it was burnt because it had touched something impure; for if it was because of אנינות (the state of being an אונן), so much more so it would pose a difficulty: Why did they burn it, they should have waited until the night [to eat it], as Ramban writes. If so, what difference does it make that he answered him that it was prohibited due to the אנינות of the day, but not at night, considering that it was burnt because it touched something impure. What kind of answer was this? We can give a forced answer: Moshe was not asking that perhaps it touched something impure, because according to his reasoning they should have eaten it right away. If so, they certainly could have prevented it from touching impurity in the short amount of time from sprinkling the blood until eating. Probably, they would have eaten it right away, as those with alacrity perform mitzvos as soon as possible. Thus, Aharon answered: “Today” — i.e., there is a prohibition for אנינות in the day, and they were forced to leave it [i.e., not to eat it] until the evening. This made created the possibility for it to have been touched by impurity and therefore it was burnt.
+Permitted, for [the laws applying to] an אונן **[relate] only...** You might ask: This answer is only according to the view that it was burnt because it had touched something impure; for if it was because of אנינות (the state of being an אונן), so much more so it would pose a difficulty: Why did they burn it, they should have waited until the night [to eat it], as Ramban writes. If so, what difference does it make that he answered him that it was prohibited due to the אנינות of the day, but not at night, considering that it was burnt because it touched something impure. What kind of answer was this? We can give a forced answer: Moshe was not asking that perhaps it touched something impure, because according to his reasoning they should have eaten it right away. If so, they certainly could have prevented it from touching impurity in the short amount of time from sprinkling the blood until eating. Probably, they would have eaten it right away, as those with alacrity perform mitzvos as soon as possible. Thus, Aharon answered: “Today” — i.e., there is a prohibition for אנינות in the day, and they were forced to leave it [i.e., not to eat it] until the evening. This made created the possibility for it to have been touched by impurity and therefore it was burnt.
 
 
 ###### Siftei Chakhamim, Leviticus 10:20:1
@@ -3941,7 +3941,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **סדיקה.** ר"ל שאינו מגזירת פרסה אלא ל' סדיקה היא, ופרסה היא פלנט"א בלע"ז, ובלשון אשכנז כפו"ט, והוכחת התרגום הוא מדכתיב ואת השפן כי מעלה גרה הוא ופרסה לא יפריס, והלא לכלם יש פרסה שדורסים בה על הארץ, אלא ע"כ מפרסת ל' סדיקה הוא:
 
 
-**“Split.”**I.e., this is not translated as “hoof,” but rather as “split.” And the word פרסה means *plante* in Old French, or *kaput* (hoof) in German. The Targum’s proof is that it is written (v. 5): “The rabbit, for it chews its cud but does not have a cloven hoof (ופרסה לא יפריס),” but in fact, all ruminants have hooves with which they walk upon the earth. Perforce, מפרסת is translated as “split.”
+**“Split.”** I.e., this is not translated as “hoof,” but rather as “split.” And the word פרסה means *plante* in Old French, or *kaput* (hoof) in German. The Targum’s proof is that it is written (v. 5): “The rabbit, for it chews its cud but does not have a cloven hoof (ופרסה לא יפריס),” but in fact, all ruminants have hooves with which they walk upon the earth. Perforce, מפרסת is translated as “split.”
 
 
 ###### Siftei Chakhamim, Leviticus 11:3:2
@@ -4018,7 +4018,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **יבחושין.** פי' דבר שמתגדל במים שבכלים אין בו צד איסור, ואת נבלתם תשקצו בא לרבות מיד שנתפרשו מן המים, כגון שסיננן מן המים, אסורים הם, שפירשו ממקום רביתייהו:
 
 
-**Gnats.**Meaning: A [creeping] thing that originates and develops in the water inside of vessels is not subject to the prohibition. The verse: “And their carcasses shall be repulsive to you” comes to include [in the prohibition] immediately when [the creeping things] are separated from the water, for instance, he filtered them from the water. They are forbidden because they have been separated from the place of their proliferation.
+**Gnats.** Meaning: A [creeping] thing that originates and develops in the water inside of vessels is not subject to the prohibition. The verse: “And their carcasses shall be repulsive to you” comes to include [in the prohibition] immediately when [the creeping things] are separated from the water, for instance, he filtered them from the water. They are forbidden because they have been separated from the place of their proliferation.
 
 
 ###### Siftei Chakhamim, Leviticus 11:12:1
@@ -4029,7 +4029,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **מה תלמוד לומר.** דקרא יתירא הוא שכתוב לעיל וכל אשר אין לו סנפיר וגו':
 
 
-**What does this verse tell [us]?**This is an extra verse, for it is written above (v. 10): “All that do not have fins...”
+**What does this verse tell [us]?** This is an extra verse, for it is written above (v. 10): “All that do not have fins...”
 
 
 ###### Siftei Chakhamim, Leviticus 11:12:2
@@ -4040,7 +4040,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **שיכול אין לי.** כלומר, אילו לא נכתב מקרא זה ה"א אין לי וכו':
 
 
-**I might know only...**I.e., were this verse not written, I would have thought: “I know only...”
+**I might know only...** I.e., were this verse not written, I would have thought: “I know only...”
 
 
 ###### Siftei Chakhamim, Leviticus 11:12:3
@@ -4062,7 +4062,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **באכילה.** מדשני משה רבינו ע"ה במשנה תורה וכתב לא תאכלו, ולא כתב לא יאכלו דמשמע אחד איסור אכילה ואחד איסור הנאה, כמו ששמע הדבור מפי הקב"ה, אלא ודאי כך קיבל מסיני, דהא לא יאכלו דכתיב גבי עופות טמאים לאו לאוסרן בהנאה הוא דאתא, ועל כרחך לחייב על המאכילן לקטנים:
 
 
-**“To be eaten.”**[Rashi knows this] from the fact Moshe Rabbeinu changed the expression in Mishneh Torah (Devarim 14:12) and wrote: לא תאכלו, and did not write לא יאכלו, which implies both the prohibition of eating and obtaining benefit, as he heard the Divine word from Hashem. Rather, it must be that this was how he received it at Sinai: [The phrase] לא יאכלו written regarding impure birds does not come to prohibit one to receive any benefit from them. Perforce, then, it [comes to make] liable one who feeds them to a minor.
+**“To be eaten.”** [Rashi knows this] from the fact Moshe Rabbeinu changed the expression in Mishneh Torah (Devarim 14:12) and wrote: לא תאכלו, and did not write לא יאכלו, which implies both the prohibition of eating and obtaining benefit, as he heard the Divine word from Hashem. Rather, it must be that this was how he received it at Sinai: [The phrase] לא יאכלו written regarding impure birds does not come to prohibit one to receive any benefit from them. Perforce, then, it [comes to make] liable one who feeds them to a minor.
 
 
 ###### Siftei Chakhamim, Leviticus 11:13:2
@@ -4114,7 +4114,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **טומאת משא חמורה מטומאת מגע.** כתב הרא"ם לא שמעתי טעם נכון על זה, מה בא להשמיענו בזה הכלל, הרי בהדיא כתיב פה שבטומאת מגע אינו טעון כיבוס בגדים ובטומאת משא טעון כיבוס בגדים, ואם להודיע שבכל מקום הוא כמו שכתוב פה למאי נפקא מינה. ושמא י"ל שבא להשמיענו בזה שאין טומאת מגע למדה מק"ו מטומאת משא להטעינה כיבוס בגדים, ומה משא שאינה נוהגת בשרצים טעון כיבוס בגדים מגע שנוהג בכל מיני טומאות אינה דין שטעונה כיבוס בגדים, ועל זה פירש"י כ"מ שנאמר טומאת משא חמורה מטומאת מגע, ולא תמצא בשום מקום טומאת מגע שחייב בה הכתוב כיבוס בגדים, ואילו היתה טומאת מגע טעונה כיבוס בגדים מק"ו לא לישתמיט קרא בשום דוכתא דליכתוב בטומאת מגע יכבס בגדיו, וכה"ג איתא בפ"ק דחולין דף כ"ב וכו'. הרא"ם: [נח"י] ולא נהירא, אם לזה נתכוון הרב הל"ל איפכא, כ"מ שנאמר טומאת מגע אינה טעונה כבוס, ויותר עדיף ה"ל לפרש שבא להשמיענו שאין טומאת משא למדה מטומאת מגע לפוטרה מכיבוס בגדים, מה מגע דמרובה אינה מטמא בגדים משא מועט אין דין שלא יטמא ת"ל כו'. ול"נ דבא להשמיענו שלא תאמר מגע ומשא שוין הם, וא"כ בשרצים ובעל קרי דכתיב בהו טומאת מגע ה"ה דמטמאין במשא, לזה אמר הרב דבכ"מ טומאת משא חמורה מטומאת מגע שטעונה כיבוס בגדים, ואי הוה כוונת הכתוב דמטמאין גם במשא לא הוי שתיק מיניה, דהא כבוס בגדים אין ליליף ממגע דדיו לבא מן הדין וכו':
 
 
-**The uncleanness [caused by] carrying is more severe than [that caused by] touch.**Re’m writes: I have not heard a correct explanation as to what Rashi is coming to let us know with this rule. It is explicitly written here that the impurity caused by touch does not require washing of clothing and impurity caused by carrying requires washing of clothing! If it is to inform us that everywhere else it is as it is written here — what practical difference does that make? Perhaps the answer is: Rashi is coming to let us know that the impurity of touch is not derived through a *kal vachomer* from the impurity of carrying and it would thus require washing of clothing, [as follows:] [The impurity acquired by] carrying is *not* applicable to creeping creatures [and the impurity of a seminal discharge], yet it requires washing of clothing, then [the impurity of] touch, which *is* applicable to all types of impurities, is it not logical that it requires washing of clothing? For this reason Rashi explains: “Wherever the uncleanness [caused by] carrying is mentioned, it is more severe than [that caused by] touch,” and you will not find any place where Scripture obligates washing clothing for the impurity of touch. If the impurity of touch required washing of clothes from a *kal vachomer*, then Scripture would not have neglected to write in some place regarding the impurity of touch: “He shall wash his garments.” The same type of argument is found in the first chapter of Chulin (22b) (*Re’m*). This does not seem to be true, because if Rashi means this, he should say the opposite: “Wherever the uncleanness [caused by] touch is mentioned, it does not require washing of clothing.” And a further difficulty: Rashi should explain that Scripture is coming to let us know that the impurity of carrying is not derived from the impurity of touch to be exempt from washing clothing, [as the Sages derived in Toras Kohanim]: [The impurity of] touch is more allencompassing, yet it does not cause impurity to clothing, then [the impurity of] carrying, which encompasses less [types of impurities], is it not logical that it should not cause impurity [to clothing]? Therefore, the Torah teaches, etc. It seems to me that Rashi is coming to inform us not to say [the impurities of] touch and carrying are the same. Because if so, when the Torah writes that creeping creatures and seminal discharge cause impurity through touch, they should also cause impurity by carrying. With regard to this Rashi says in any case the impurity [caused by] carrying is more severe than [that caused by] touch, in that it requires washing of clothing. If Scripture’s intent was that they [creeping creatures and seminal discharge] cause impurity also with carrying, it would not have remained silent, for washing of clothing cannot be derived from [the impurity of] touch, since, “it is sufficient for that which is derived through logical means [such as through comparison or *kal* *vachomer*, to be like that from which is was derived]...” (*Nachalas Yaakov*).
+**The uncleanness [caused by] carrying is more severe than [that caused by] touch.** Re’m writes: I have not heard a correct explanation as to what Rashi is coming to let us know with this rule. It is explicitly written here that the impurity caused by touch does not require washing of clothing and impurity caused by carrying requires washing of clothing! If it is to inform us that everywhere else it is as it is written here — what practical difference does that make? Perhaps the answer is: Rashi is coming to let us know that the impurity of touch is not derived through a *kal vachomer* from the impurity of carrying and it would thus require washing of clothing, [as follows:] [The impurity acquired by] carrying is *not* applicable to creeping creatures [and the impurity of a seminal discharge], yet it requires washing of clothing, then [the impurity of] touch, which *is* applicable to all types of impurities, is it not logical that it requires washing of clothing? For this reason Rashi explains: “Wherever the uncleanness [caused by] carrying is mentioned, it is more severe than [that caused by] touch,” and you will not find any place where Scripture obligates washing clothing for the impurity of touch. If the impurity of touch required washing of clothes from a *kal vachomer*, then Scripture would not have neglected to write in some place regarding the impurity of touch: “He shall wash his garments.” The same type of argument is found in the first chapter of Chulin (22b) (*Re’m*). This does not seem to be true, because if Rashi means this, he should say the opposite: “Wherever the uncleanness [caused by] touch is mentioned, it does not require washing of clothing.” And a further difficulty: Rashi should explain that Scripture is coming to let us know that the impurity of carrying is not derived from the impurity of touch to be exempt from washing clothing, [as the Sages derived in Toras Kohanim]: [The impurity of] touch is more allencompassing, yet it does not cause impurity to clothing, then [the impurity of] carrying, which encompasses less [types of impurities], is it not logical that it should not cause impurity [to clothing]? Therefore, the Torah teaches, etc. It seems to me that Rashi is coming to inform us not to say [the impurities of] touch and carrying are the same. Because if so, when the Torah writes that creeping creatures and seminal discharge cause impurity through touch, they should also cause impurity by carrying. With regard to this Rashi says in any case the impurity [caused by] carrying is more severe than [that caused by] touch, in that it requires washing of clothing. If Scripture’s intent was that they [creeping creatures and seminal discharge] cause impurity also with carrying, it would not have remained silent, for washing of clothing cannot be derived from [the impurity of] touch, since, “it is sufficient for that which is derived through logical means [such as through comparison or *kal vachomer*, to be like that from which is was derived]...” (*Nachalas Yaakov*).
 
 
 ###### Siftei Chakhamim, Leviticus 11:26:1
@@ -4125,7 +4125,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **שבסוף הפרשה פירש על בהמה טהורה.** כלומר, שחילקן הכתוב לשנים, לומר ששחיטת בהמה אם היתה טריפה ושחטה שחיטתה מטהרתה מידי נבילה, ומש"ה כתיב התם וכי ימות וגו', דוקא מתה מטמא טומאת נבילה אבל טריפה אע"פ שסופה למות אם שחטה טהורה מטומאת נבילה, אבל בהמה טמאה בין מתה בין שחוטה אין שחיטתה מטהרתה מידי נבילה, ולכן נכתב בה בנבלתם סתם בין ע"י מיתה בין ע"י שחיטה. הרא"ם:
 
 
-**At the end of the parshah it explains [the rule] regarding a [ritually] clean animal.**I.e., Scripture divides them into two categories to tell us that the [proper] slaughter of a treifah (debilitated animal) renders it pure from the impurity of neveilah (carcass, an animal that died without slaughter). For this reason it is written there (v. 39): “If [any animal] dies...” [which implies] specifically one that dies [without slaughter] causes the impurity of neveilah, but a treifah, although it will eventually die, if it was slaughtered it is pure from the impurity of neveilah. However, an impure animal, whether it died or was slaughtered, is not purified from the impurity of neveilah by means of slaughtering. Therefore, it is written regarding it (v. 27): “[All who touch] their carcasses,” without specifying whether it died or was slaughtered (*Re’m*).
+**At the end of the parshah it explains [the rule] regarding a [ritually] clean animal.** I.e., Scripture divides them into two categories to tell us that the [proper] slaughter of a treifah (debilitated animal) renders it pure from the impurity of neveilah (carcass, an animal that died without slaughter). For this reason it is written there (v. 39): “If [any animal] dies...” [which implies] specifically one that dies [without slaughter] causes the impurity of neveilah, but a treifah, although it will eventually die, if it was slaughtered it is pure from the impurity of neveilah. However, an impure animal, whether it died or was slaughtered, is not purified from the impurity of neveilah by means of slaughtering. Therefore, it is written regarding it (v. 27): “[All who touch] their carcasses,” without specifying whether it died or was slaughtered (*Re’m*).
 
 
 ###### Siftei Chakhamim, Leviticus 11:27:1
@@ -4202,7 +4202,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **ואפי' נגוב.** שהרי לא תלה הכתוב את טומאתו אלא אחר ביאת מים סתם, לא שנא נגוב לא שנא לח:
 
 
-**Even when dry.**This is because Scripture makes its being subject to impurity dependant only on whether water comes on it, without specifying; it does not differentiate whether it is dry or moist.
+**Even when dry.** This is because Scripture makes its being subject to impurity dependant only on whether water comes on it, without specifying; it does not differentiate whether it is dry or moist.
 
 
 ###### Siftei Chakhamim, Leviticus 11:34:3
@@ -4213,7 +4213,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **אוכל ומשקה מיטמא מאויר כ"ח.** כתב הרא"ם נראה לי דהאי ומשקה משבשתא הוא, וצריך לגרוס אוכל מיטמא מאויר כלי חרס, לא אוכל ומשקה, שהרי המשקה דכתיב בקרא כבר כתב רש"י לעיל שהוא בא להכשיר ואליבא דרבי אליעזר, ולא ליטמא כרבי יודא וכרבי יוסי, ואם כן איך יתכן לומר אח"כ ועוד למדו רבותינו וכו', ועוד בת"כ שלפנינו ובפסחים דף כ' אינו כתוב רק אוכלין מיטמאין מאויר כלי חרס ואין כלים מיטמאים מאויר כלי חרס:
 
 
-**Food or liquid become unclean from the interior of an earthenware vessel.**Re’m writes:****It seems to me that the phrase “or liquid” is a misprint, and the correct text is “food becomes unclean from the interior of an earthenware vessel,” and not “food *or* *liquid*.” This is because the word “beverage” that is written in the verse was already explained by Rashi as referring to preparing it for impurity, and according to Rabbi Eliezer, but it does not refer to causing impurity from a beverage, as the view of Rabbi Yuda and Rabbi Yossi (Pesachim 16a). If so, [that “beverage” refers to preparing for impurity], how could Rashi write later: “Furthermore, our Rabbis learned from here [food *or liquid* becomes unclean from the interior of an earthenware vessel, but not vessels]...”? Also, in Toras Kohanim and in Pesachim (20b) it is only written: “Food becomes impure from the interior of an earthenware vessel, but vessels do not become impure from the interior of an earthenware vessel.”
+**Food or liquid become unclean from the interior of an earthenware vessel.** Re’m writes: It seems to me that the phrase “or liquid” is a misprint, and the correct text is “food becomes unclean from the interior of an earthenware vessel,” and not “food *or liquid*.” This is because the word “beverage” that is written in the verse was already explained by Rashi as referring to preparing it for impurity, and according to Rabbi Eliezer, but it does not refer to causing impurity from a beverage, as the view of Rabbi Yuda and Rabbi Yossi (Pesachim 16a). If so, [that “beverage” refers to preparing for impurity], how could Rashi write later: “Furthermore, our Rabbis learned from here [food *or liquid* becomes unclean from the interior of an earthenware vessel, but not vessels]...”? Also, in Toras Kohanim and in Pesachim (20b) it is only written: “Food becomes impure from the interior of an earthenware vessel, but vessels do not become impure from the interior of an earthenware vessel.”
 
 
 ###### Siftei Chakhamim, Leviticus 11:34:4
@@ -4268,7 +4268,7 @@ Permitted, for [the laws applying to] an אונן**[relate] only...**You might a
 **מעין ובור.** כלומר, אם נגע בנבלה והוא בתוך מעיין או בור יטמא, דקרא יתירא הוא למדרש הכי, והכי דרשינן ליה אך מעיין ובור ומקוה מים הטמא הטובל בהן טהור, אבל הטהור העומד בתוכן אם נגע בשרץ הנופל בתוכו טמא:
 
 
-**Well-spring or pit.**I.e., if he touches a carcass and he is inside a well-spring or pit, he becomes impure. This exegesis is based on the extra verse, which is expounded as follows: “However, a well-spring and a pit, a gathering of water” — an impure person that immerses in them — “shall be pure.” But — a pure person that stands in them and touches a creeping creature that falls into it — “shall be unclean.”
+**Well-spring or pit.** I.e., if he touches a carcass and he is inside a well-spring or pit, he becomes impure. This exegesis is based on the extra verse, which is expounded as follows: “However, a well-spring and a pit, a gathering of water” — an impure person that immerses in them — “shall be pure.” But — a pure person that stands in them and touches a creeping creature that falls into it — “shall be unclean.”
 
 
 ###### Siftei Chakhamim, Leviticus 11:36:3
@@ -4290,7 +4290,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **לקרות אוכל.** פירוש, דמדכתיב בתריה וכי יותן מים על זרע ונפל מנבלתם עליו טמא הוא, מכלל דקרא דלעיל מיניה דכתיב טהור הוא כשנפל מנבלתם עליו טרם שיבא עליו המים קמיירי. עיין בהרא"ם מה שהקשה הקושיות שהקשו בת"כ ובתלמוד דל"ל קרא תיפוק מדלעיל, והביא התירוצים שתרצו שם: [ד"ד] קשה, שזה נלמד מן פסוק וכי יותן מים, דמכלל בלא מים אינו טמא, ונ"ל לדקדק בל' הכתוב שאמר תחלה על כל זרע זרוע אשר יזרע ואח"כ אמר וכי יותן מים על זרע, לא הוזכר אלא זרע לחוד אלא, דיש טעות ולחלק בין זרע אשר גדל מאיליו בלי זריעה ויש אשר זורעין אותו, וה"א דכי אמרינן דהוה מוכשר לקבל טומאה דוקא ע"י נתינת מים היינו בגדל מאיליו דלא נעשה בו מעשה, אבל בזרע הנזרע ואחשביה לאוכל א"צ הכשר מים קמ"ל:
 
 
-**To be called “food.”**Meaning: From that which it is written in the next verse: “If water was once placed on seeds and part of their carcasses fall upon them, they are unclean,” it implies that previously where it is written, “it remains [ritually] clean,” is dealing in a case where a part of their carcasses fell upon them before water came upon them. See Re’m where he cites the difficulties raised by Toras Kohanim and the Talmud: Why do we need a verse when it can be derived from that above (v. 34)? He brings the answers the Sages answered there. This raises a difficulty: This can be derived from (v. 38): “If water was once placed,” which implies that without water it cannot become impure! It appears to me that upon analysis of Scripture that first it says: “on any sowing seed that will be planted,” and then afterwards it says, “If water was once placed on seeds” where it mentions only “seeds.” Consequently, one could err and make a distinction between seeds that grow on their own without planting and those that are planted. I might think that when we say seeds are prepared to acquire impurity specifically through water being placed on them — that refers only to seeds that grew on their own without any action, but seeds that were planted and designated as food do not need require that they be prepared with water [in order to become impure]. Therefore, Scripture lets me know [that this is not true] (*Divrei Dovid*).
+**To be called “food.”** Meaning: From that which it is written in the next verse: “If water was once placed on seeds and part of their carcasses fall upon them, they are unclean,” it implies that previously where it is written, “it remains [ritually] clean,” is dealing in a case where a part of their carcasses fell upon them before water came upon them. See Re’m where he cites the difficulties raised by Toras Kohanim and the Talmud: Why do we need a verse when it can be derived from that above (v. 34)? He brings the answers the Sages answered there. This raises a difficulty: This can be derived from (v. 38): “If water was once placed,” which implies that without water it cannot become impure! It appears to me that upon analysis of Scripture that first it says: “on any sowing seed that will be planted,” and then afterwards it says, “If water was once placed on seeds” where it mentions only “seeds.” Consequently, one could err and make a distinction between seeds that grow on their own without planting and those that are planted. I might think that when we say seeds are prepared to acquire impurity specifically through water being placed on them — that refers only to seeds that grew on their own without any action, but seeds that were planted and designated as food do not need require that they be prepared with water [in order to become impure]. Therefore, Scripture lets me know [that this is not true] (*Divrei Dovid*).
 
 
 ###### Siftei Chakhamim, Leviticus 11:38:1
@@ -4334,7 +4334,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **חמורה טומאת משא.** פירשתי לעיל, והא דפירש"י הכא והא כבר פירש זה לעיל, י"ל דמדכתיב הכא והאוכל מנבלתה ליתן שיעור אוכל לנושא ולנוגע, ה"א כיון דהשוה אותן הכתוב לשיעור טומאה ה"ה נמי לענין כיבוס בגדים, מש"ה צריך רש"י לחזור ולפרש פה. וא"ל מנ"ל לרש"י, כבר תירץ הרא"ם כיון דלא מישתמיט קרא בשום דוכתא לכתוב בטומאת מגע יכבס בגדיו:
 
 
-**The uncleanness of carrying is more severe.**I explained this above (v. 25). [You might ask:] Why does Rashi explain this here when he already explained it above? The answer is: Since it is written here: “Whoever eats of its carcass” — To provide a [minimum] measure for one who carries or touches [it] — I might think that since Scripture equates them for the minimum measure of impurity, the same also applies for the washing of clothing. For this reason, Rashi needed to once again explain here. We should not ask: How does Rashi know this? Re’m already answered: Since Scripture would not have neglected to mention in some place regarding impurity [caused by] touch that one must wash his clothing.
+**The uncleanness of carrying is more severe.** I explained this above (v. 25). [You might ask:] Why does Rashi explain this here when he already explained it above? The answer is: Since it is written here: “Whoever eats of its carcass” — To provide a [minimum] measure for one who carries or touches [it] — I might think that since Scripture equates them for the minimum measure of impurity, the same also applies for the washing of clothing. For this reason, Rashi needed to once again explain here. We should not ask: How does Rashi know this? Re’m already answered: Since Scripture would not have neglected to mention in some place regarding impurity [caused by] touch that one must wash his clothing.
 
 
 ###### Siftei Chakhamim, Leviticus 11:40:2
@@ -4345,7 +4345,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **יכול.** מה שפירש אותו אחר והנושא את נבלתה שלא כסדר, כדי שידבק הנושא עם הנוגע, להודיע ההבדל שביניהם, שטומאת משא חמורה מטומאת מגע וכדפירש לעיל, דאל"כ מה בא להשמיענו:
 
 
-**Perhaps.**Rashi explains this out of order, after the phrase “Whoever carries its carcass,” so that he could connect the one who carries with the one who touches — to inform us about the difference between them, that is, that the impurity of carrying is more severe than the impurity of touch, as explained above, for otherwise, what is it coming to let us know?
+**Perhaps.** Rashi explains this out of order, after the phrase “Whoever carries its carcass,” so that he could connect the one who carries with the one who touches — to inform us about the difference between them, that is, that the impurity of carrying is more severe than the impurity of touch, as explained above, for otherwise, what is it coming to let us know?
 
 
 ###### Siftei Chakhamim, Leviticus 11:40:3
@@ -4356,7 +4356,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **כדי אכילה והוא כזית.** דהיינו חצי ביצה, והא דפירש"י לעיל אוכל הנאכל בבת אחת, ושיערו חכמים אין בית הבליעה מחזיק יותר מביצת תרנגולת, דהיינו ביצת שלימה. זה מיירי ע"י הדחק, והכא מיירי שלא ע"י הדחק. [ג"א] תימא דסוף סוף, לא שייך להכתוב שיכתוב שקר, דהא האוכל אין צריך כיבוס רק הנושא בלבד, ונ"ל דודאי קרא כפשטיה אתיא, היינו האוכל מנבלתה שתחבה לו בעצמו בבית הבליעה שאינו טמא בשביל אוכל, וטמא משום משא כשיעור אכילה:
 
 
-**As much as for eating — and that is an olive’s-bulk.**That is, a *half of an egg*. [You might ask:] Rashi explains above (v. 34): “food which is eaten in one [gulp], and the Sages estimated that the gullet cannot hold more than a hen’s egg [at once],” i.e., *an entire egg*! [The answer is:] That is referring to a forced situation and here it is referring to an unforced situation. This raises a strong difficulty: In the end, it is not possible that Scripture should write a falsehood! The one who eats it does not need to wash his clothing, only the one who carries it! It appears to me: Certainly, the verse goes according to its plain meaning, that is, whoever eats of its carcass, in that he stuck it into his gullet by himself, is not impure due to the eating but he is impure due to carrying the [minimal] amount of eating (*Gur Aryeh*).
+**As much as for eating — and that is an olive’s-bulk.** That is, a *half of an egg*. [You might ask:] Rashi explains above (v. 34): “food which is eaten in one [gulp], and the Sages estimated that the gullet cannot hold more than a hen’s egg [at once],” i.e., *an entire egg*! [The answer is:] That is referring to a forced situation and here it is referring to an unforced situation. This raises a strong difficulty: In the end, it is not possible that Scripture should write a falsehood! The one who eats it does not need to wash his clothing, only the one who carries it! It appears to me: Certainly, the verse goes according to its plain meaning, that is, whoever eats of its carcass, in that he stuck it into his gullet by himself, is not impure due to the eating but he is impure due to carrying the [minimal] amount of eating (*Gur Aryeh*).
 
 
 ###### Siftei Chakhamim, Leviticus 11:40:4
@@ -4422,7 +4422,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **קדשו את עצמכם.** דקרא יתירא הוא, שהי' די לומר והתקדשם כי קדוש אני, אלא להכי אייתר למדרש הכי:
 
 
-**Sanctify yourselves.**This is an extra phrase, for it would be sufficient to say: “You shall sanctify yourselves for I am Holy,” [and omit the phrase: “and you shall become holy”]. Rather, it is extra in order to expound in this manner.
+**Sanctify yourselves.** This is an extra phrase, for it would be sufficient to say: “You shall sanctify yourselves for I am Holy,” [and omit the phrase: “and you shall become holy”]. Rather, it is extra in order to expound in this manner.
 
 
 ###### Siftei Chakhamim, Leviticus 11:44:3
@@ -4433,7 +4433,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **בלאוין הרבה.** דאל"כ הא כבר כתיב לעיל ולא תטמאו וגו':
 
 
-**Many negative commandments.**Otherwise, it is already written above (v. 43): “and do not make yourselves unclean...”
+**Many negative commandments.** Otherwise, it is already written above (v. 43): “and do not make yourselves unclean...”
 
 
 ###### Siftei Chakhamim, Leviticus 11:47:1
@@ -4455,7 +4455,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **חמור לפרה.** פירוש, והלא כבר נתפרשו סימניהון איזה טמא ואיזה טהור, א"כ למה נאמר להבדיל:
 
 
-**A donkey and a cow.**Meaning: Their signs were already explained as to which are impure and which are pure. If so, why does it say: “To distinguish”?
+**A donkey and a cow.** Meaning: Their signs were already explained as to which are impure and which are pure. If so, why does it say: “To distinguish”?
 
 
 ###### Siftei Chakhamim, Leviticus 11:47:3
@@ -4488,7 +4488,7 @@ For you should not propose a ק"ו. Re’m writes: However, [the Rabbis] taught 
 **בין שנולדו בה סימני טריפה כשרה.** כגון ניקבה הגרגרת או נפחתה הגלגולת ולא ניקב קרום של מוח וכיוצא בהן שהיא כשרה:
 
 
-**Characteristics [which render the animal] forbidden [but] it is kosher.**For instance, the windpipe had a hole, or the skull was opened but the brain’s membrane was not pierced, and the like, which are kosher.
+**Characteristics [which render the animal] forbidden [but] it is kosher.** For instance, the windpipe had a hole, or the skull was opened but the brain’s membrane was not pierced, and the like, which are kosher.
 
 
 ###### Siftei Chakhamim, Leviticus 11:47:6
@@ -5632,7 +5632,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **אם בפושה.** כלומר שעדיין לא שמענו מזה הפסוק דבעומד בזה ובזה קמיירי, מפני זה אמר במה הכתוב מדבר אם בפושה בראשון ולא חלץ ובסוף כשבא בשני לחלוץ פשה הרי חולץ וקוצה וטח אע"פ שלא פשה בשני, שהרי הוא אומר ושב הכהן ביום השביעי וגו', משמע כיון שפשה חולץ ואף על גב דעמד בתר הכי, ואם פשה בשני ולא חלץ ועמד בשלישי ובסוף שלישי מצאו שהוא עומד בפשיון הראשון כלומר בפשיון שבשבוע שנייה כיון שפשה חולץ וכו', שהרי הוא אומר ובא הכהן וראה והנה פשה, ואוקמינן בפשה בשני ומשמע שחולץ וכו' אע"ג דעמד בשלישי:
 
 
-**If regarding [a case] where [the eruption] spread.** I.e.,**** we have not yet determined from this verse that it refers to [a case] when it is unchanged in this and that [week]. Because of this Rashi says: “In [regard to] what is the verse speaking? If regarding [a case] where [the eruption] spread during the first [week],” and he did not remove the stones, and in the end, when he comes on the second week to remove the stones it spread, behold, [it was already mentioned] he must remove the stones, scrape, and plaster, even though it did not spread in the second [week]. This is because it says (v. 39): “The *kohein* shall return on the seventh day...” implying that since it spread [at the beginning], he must remove the stones even though it remained unchanged afterwards. If it spread in the second [week], and he did not remove the stones and it was unchanged in the third week, and then, at the end of the third week, he found that it remained in the area to which it spread the first time, i.e., the spreading of the second week, [this too, has been mentioned] that since it spread he must remove the stones, etc. This is because it says (v. 44): “The *kohein* shall come and see; and behold! the eruption has spread,” which we established as referring to when it spread in the second [week], which implies he should remove the stones, etc. even though it is unchanged in the third [week].
+**If regarding [a case] where [the eruption] spread.** I.e., we have not yet determined from this verse that it refers to [a case] when it is unchanged in this and that [week]. Because of this Rashi says: “In [regard to] what is the verse speaking? If regarding [a case] where [the eruption] spread during the first [week],” and he did not remove the stones, and in the end, when he comes on the second week to remove the stones it spread, behold, [it was already mentioned] he must remove the stones, scrape, and plaster, even though it did not spread in the second [week]. This is because it says (v. 39): “The *kohein* shall return on the seventh day...” implying that since it spread [at the beginning], he must remove the stones even though it remained unchanged afterwards. If it spread in the second [week], and he did not remove the stones and it was unchanged in the third week, and then, at the end of the third week, he found that it remained in the area to which it spread the first time, i.e., the spreading of the second week, [this too, has been mentioned] that since it spread he must remove the stones, etc. This is because it says (v. 44): “The *kohein* shall come and see; and behold! the eruption has spread,” which we established as referring to when it spread in the second [week], which implies he should remove the stones, etc. even though it is unchanged in the third [week].
 
 
 ###### Siftei Chakhamim, Leviticus 14:44:5
@@ -5643,7 +5643,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **הא אינו אמור ובא ואם בא יבא.** לא גרסינן הכא ובא ואם בא יבא וכו' אלא הכי גרסינן, הא אינו אמור ואם בא יבא כו' אלא שבא בסוף שבוע ראשון אע"פ שלא פשה אינו טהור, הסגירו ובא בסוף שנייה ולא פשה אף שלא פשה חולץ וכו', כמו שמפרש רש"י עצמו בעומד. הרא"ם האריך כאן וקצרתי ע"ש:
 
 
-**Thus, “he shall come,” “and if he shall come,” must deal...** We**** should not have in our text here, “he shall come,” “and if he shall come...” Rather, the correct text is: Thus, “and if he shall come,” must deal with [a case] in which [the *kohein*] came at the end of the first week, even though it did not spread it is not pure. He confines the house and comes at the end of the second [week] and it did not spread. Even though it did not spread he removes the stones, etc. as Rashi explains in [the case where it is] unchanged. Re’m dwelt at length here but I shortened it.
+**Thus, “he shall come,” “and if he shall come,” must deal...** We should not have in our text here, “he shall come,” “and if he shall come...” Rather, the correct text is: Thus, “and if he shall come,” must deal with [a case] in which [the *kohein*] came at the end of the first week, even though it did not spread it is not pure. He confines the house and comes at the end of the second [week] and it did not spread. Even though it did not spread he removes the stones, etc. as Rashi explains in [the case where it is] unchanged. Re’m dwelt at length here but I shortened it.
 
 
 ###### Siftei Chakhamim, Leviticus 14:46:1
@@ -6314,7 +6314,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **אחת.** אינו ר"ל שמלת והזה אחת משמע, דוהזה אינו משמע אם אחת אם יותר, אלא ר"ל והזה באצבעו משמע הזאה אחת מכח ג"ש, דנאמרו דמים למטה בשעיר ונאמרו דמים למטה בפר, מה למטה בפר שבע אף שעיר למטה שבע, וכשם שלמעלה בשעיר אחת מדכתיב והזה אותו ודרז"ל אותו מיעוטא הוא, פעם אחת יזה ולא יותר, למדנו שדם השעיר למעלה על הכפורת אינו אלא אחת, אף הזאת הפר למעלה אחת דדמים דמים לג"ש. הרא"ם:
 
 
-**One.** Rashi does not mean that word “he shall sprinkle” implies once, because “he shall sprinkle” does not indicate once or more. Rather, he means that “he shall sprinkle with his finger” implies one sprinkling because of a *gezeirah shavah.* It says [that] “blood” [is sprinkled] below [=downwards] by the he-goat (verse 15) and it says [that] “blood” [is sprinkled] below [=downwards] by the bullock [in our verse]. Just as [the sprinklings] below by the bullock are seven, so too [the sprinklings below] by the he-goat are seven. And just as [the sprinklings] above [=upwards] by the he-goat are once as it is written, “He shall sprinkle *it*,” and *Chazal*expound “it” as exclusionary, he should sprinkle it once and no more, so we learn that the blood of the he-goat [sprinkled] above [=upwards] on the Ark-cover is only once, so too the sprinkling of the bullock above is [only] once, because “blood, blood” is a *gezeirah shavah. Re’m*
+**One.** Rashi does not mean that word “he shall sprinkle” implies once, because “he shall sprinkle” does not indicate once or more. Rather, he means that “he shall sprinkle with his finger” implies one sprinkling because of a *gezeirah shavah.* It says [that] “blood” [is sprinkled] below [=downwards] by the he-goat (verse 15) and it says [that] “blood” [is sprinkled] below [=downwards] by the bullock [in our verse]. Just as [the sprinklings] below by the bullock are seven, so too [the sprinklings below] by the he-goat are seven. And just as [the sprinklings] above [=upwards] by the he-goat are once as it is written, “He shall sprinkle *it*,” and *Chazal* expound “it” as exclusionary, he should sprinkle it once and no more, so we learn that the blood of the he-goat [sprinkled] above [=upwards] on the Ark-cover is only once, so too the sprinkling of the bullock above is [only] once, because “blood, blood” is a *gezeirah shavah. Re’m*
 
 
 ###### Siftei Chakhamim, Leviticus 16:15:1
@@ -6325,7 +6325,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **מכפר השעיר.** כלומר דהפר מכפר על הכהנים על טומאת מקדש כדפירש"י לעיל בסמוך, כך שעיר צבור מכפר על טומאת מקדש. וה"פ דק"ל מאי צריך לכתוב אשר לעם והא אין שעיר חטאת אחר אלא שעיר חטאת אשר לעם, אלא לומר לך מה מכפר הפר על הכהנים מה שמכפר השעיר על העם, ושעיר אשר לעם ודאי מכפר על טומאת מקדש כדכתיב גביה וכפר על הקדש מטומאות וגו'. כך מכפר פר דכהן על טומאת מקדש:
 
 
-**The goat atones.** I.e., just as the bullock atones for impurity of the Temple and its holy things for the *kohanim* as Rashi just explained above, similarly the he-goat of the public atones for the impurity of the Temple. Rashi is [actually] saying [the reverse]: You might ask: Why does the verse write “that belongs to the people” since there is no he-goat sin-offering that does not belong to the people? This comes to teach you, what does the bullock atone for on behalf of the *kohanim*? That same thing which the he-goat of the people atones for. The he-goat of the people certainly atones for the impurity of the Temple as it is written regarding it, “He will atone for the Sanctuary, from the impurities of Bnei Yisroel,” so the bullock of the *kohanim*atones for the impurity of the Temple. [See *Re’m*]
+**The goat atones.** I.e., just as the bullock atones for impurity of the Temple and its holy things for the *kohanim* as Rashi just explained above, similarly the he-goat of the public atones for the impurity of the Temple. Rashi is [actually] saying [the reverse]: You might ask: Why does the verse write “that belongs to the people” since there is no he-goat sin-offering that does not belong to the people? This comes to teach you, what does the bullock atone for on behalf of the *kohanim*? That same thing which the he-goat of the people atones for. The he-goat of the people certainly atones for the impurity of the Temple as it is written regarding it, “He will atone for the Sanctuary, from the impurities of Bnei Yisroel,” so the bullock of the *kohanim* atones for the impurity of the Temple. [See *Re’m*]
 
 
 ###### Siftei Chakhamim, Leviticus 16:15:2
@@ -6468,7 +6468,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **שאין זה מקומו.** במסכת יומא דף ל"ב. ולמה הפסיק, אמר רב חסדא גמירי חמש טבילות ועשרה קידושין טובל ומקדש בו ביום, ואילו כסדרן לא משכחת אלא שלש, ופירש"י לא משכחת אלא ג' טבילות, אחת לתמיד של שחר, ואחת בינו ובין עבודת היום כולו עם הוצאת כף ומחתה, ואחת בין הוצאת כף ומחתה לאילו ואיל העם ועמהם המוספין ותמיד של בין הערבים, לפיכך צריך להפסיק אילו ואיל העם בין עבודת היום להוצאת כף ומחתה, והוצאת כף ומחתה הפסיק בין אילו ואיל העם לתמיד של בין הערבים, הרי חמש טבילות, תמיד של שחר בבגדי זהב, עבודת היום בבגדי לבן, אילו ואיל העם בבגדי זהב על המזבח החיצון הוצאת כף ומחתה בבגדי לבן, ומוספים ותמיד של בין הערבים בבגדי זהב, עכ"ל רש"י. ובין כל לבישה צריך טבילה הרי ה' טבילות, ובכל טבילה צריך קדוש לפניה ולאחריה כדפרשתי לעיל, הרי עשרה קדושין:
 
 
-**This is not the [proper] place.** [I.e., verse 23 and 24 are written in the wrong order. The *kohein gadol* first burns his ram and the people’s ram as burnt-offerings (verse 24); afterwards he goes into the Sanctuary to remove the spoon and incense-pan (verse 23)]. In *maseches*Yoma 32a [the Gemara asks]: Why does he interrupt, [by burning the rams before removing the spoon and incense-pan]? Said Rav Chisda, we have a tradition that he immerse five times and makes ten sanctifications on that day. [He makes one immersion and two sanctifications every time he changes into the white or the golden garments]. But if the verses are in order we would only find three [immersions]. Rashi explains: “You would only find three immersions, one [when he dons golden garments] for the morning perpetual offering, and one between it and the whole service of the day including taking out the spoon and incense-pan (verse 23) [when he dons white garments], and one between the taking out of the spoon and incensepan, and his ram and the ram of the people (verse 24), and with them the additional sacrifices and the perpetual-offering of the afternoon [when he dons golden garments]. Therefore, his ram and the ram of the people have to interrupt between the service of the day and the taking out of the spoon and incense-pan [in order to require an extra immersion]. And the taking out of the spoon and incense-pan interrupts between his ram and the ram of the people, and [the additional sacrifices] and the perpetual-offering of the afternoon [in order to require yet another immersion]. Thus we [now] have five immersions [prior to donning garments]. The morning daily sacrifice in the golden garments, the service of the day in the white garments, his ram and the people’s ram on the outside altar in the golden garments, taking out the spoon and incense-pan in the white garments, and the additional sacrifices and the perpetual-offering in the golden garments.” Between each donning [of garments] he needs to immerse; therefore there are five immersions. And every immersion requires sanctification before it and after it as I explained above, so that there are ten sanctifications.
+**This is not the [proper] place.** [I.e., verse 23 and 24 are written in the wrong order. The *kohein gadol* first burns his ram and the people’s ram as burnt-offerings (verse 24); afterwards he goes into the Sanctuary to remove the spoon and incense-pan (verse 23)]. In *maseches* Yoma 32a [the Gemara asks]: Why does he interrupt, [by burning the rams before removing the spoon and incense-pan]? Said Rav Chisda, we have a tradition that he immerse five times and makes ten sanctifications on that day. [He makes one immersion and two sanctifications every time he changes into the white or the golden garments]. But if the verses are in order we would only find three [immersions]. Rashi explains: “You would only find three immersions, one [when he dons golden garments] for the morning perpetual offering, and one between it and the whole service of the day including taking out the spoon and incense-pan (verse 23) [when he dons white garments], and one between the taking out of the spoon and incensepan, and his ram and the ram of the people (verse 24), and with them the additional sacrifices and the perpetual-offering of the afternoon [when he dons golden garments]. Therefore, his ram and the ram of the people have to interrupt between the service of the day and the taking out of the spoon and incense-pan [in order to require an extra immersion]. And the taking out of the spoon and incense-pan interrupts between his ram and the ram of the people, and [the additional sacrifices] and the perpetual-offering of the afternoon [in order to require yet another immersion]. Thus we [now] have five immersions [prior to donning garments]. The morning daily sacrifice in the golden garments, the service of the day in the white garments, his ram and the people’s ram on the outside altar in the golden garments, taking out the spoon and incense-pan in the white garments, and the additional sacrifices and the perpetual-offering in the golden garments.” Between each donning [of garments] he needs to immerse; therefore there are five immersions. And every immersion requires sanctification before it and after it as I explained above, so that there are ten sanctifications.
 
 
 ###### Siftei Chakhamim, Leviticus 16:23:2
@@ -7001,7 +7001,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **ק"ו לבתך.** פירוש ק"ו לבתך מן האנוסה, דאלו מן הנשואין מערות אשה ובתה ילפינן:
 
 
-[This could be derived by] a קל וחומר**for your [own] daughter.**. Explanation: By a kal vachomer for your daughter of a raped woman. Because [the prohibition of your daughter] through marriage is [already] derived from “the nakedness of a woman and her daughter” (verse 17).
+[This could be derived by] a קל וחומר **for your [own] daughter.**. Explanation: By a kal vachomer for your daughter of a raped woman. Because [the prohibition of your daughter] through marriage is [already] derived from “the nakedness of a woman and her daughter” (verse 17).
 
 
 ###### Siftei Chakhamim, Leviticus 18:10:4
@@ -7122,7 +7122,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **ואתם נפסלים.** דקשה ליה, והא בתחילת הפרשה כתיב אני ה' אלקיכם. לכן פירש דאני ה' אלקיכם, דכתיב הכא הוא קבלות מלכותי וגזרתי, משום הכי הוצאתי אתכם, וא"כ כשתטמאו את עצמכם ולא תשמרו את גזרותי א"כ נפסלים אתם ממני, וא"כ מה הנאה יהיה לעולם בכם כיון שאין אתם מקיימים גזירות ומשפטים של הקב"ה, וכ"ש שאין אתם מקיימים גזירות ומשפטים של שאר מלכי בשר ודם, וממילא אתם חייבים כלייה כיון שאין צורך בכם, ובפרט שאתם עובדים עבודת אלילים:
 
 
-**And you are cut off from Me.** Rashi is answering the question: At the beginning of the section**(verse 2) it is written, “I am Adonoy, your God” [so why repeat it]? Therefore Rashi explains: “I am Adonoy, your God” here means to accept My kingdom and My statutes because it is for this purpose that I took you out [of Egypt]. Therefore, when you defile yourselves and do not keep My decrees you are cut off from Me. If so, what benefit does the world have from you since you do not keep the decrees and statutes of the Holy One, and certainly you do not keep the decrees and statutes of other mortal kings. Therefore you are liable to destruction since there is no need for you, especially when you worship idols.
+**And you are cut off from Me.** Rashi is answering the question: At the beginning of the section (verse 2) it is written, “I am Adonoy, your God” [so why repeat it]? Therefore Rashi explains: “I am Adonoy, your God” here means to accept My kingdom and My statutes because it is for this purpose that I took you out [of Egypt]. Therefore, when you defile yourselves and do not keep My decrees you are cut off from Me. If so, what benefit does the world have from you since you do not keep the decrees and statutes of the Holy One, and certainly you do not keep the decrees and statutes of other mortal kings. Therefore you are liable to destruction since there is no need for you, especially when you worship idols.
 
 
 ###### Siftei Chakhamim, Leviticus 19:2:1
@@ -7342,7 +7342,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **בנותר גמור.** דק"ל כיון דקרא דואם האכל יאכל וגו' מדבר במחשבת חוץ למקומו, ואין עונש כרת עליו הא כתיב ואוכליו עונו ישא, משמע דיש עליו עונש כרת, ומתרץ דזה מדבר בנותר גמור:
 
 
-**[The verse speaks] of absolute נותר.** Rashi is answering the question: Since verse 7 which states, “And if it should be eaten at all,” is speaking of someone having the thought of outside its place and he does not incur the punishment of *koreis,* how can Scripture write “Whoever eats from it shall bear his iniquity,” which implies that he does have the punishment of *koreis*?**He answers: “This verse speaks of absolute נותר.”
+**[The verse speaks] of absolute נותר.** Rashi is answering the question: Since verse 7 which states, “And if it should be eaten at all,” is speaking of someone having the thought of outside its place and he does not incur the punishment of *koreis,* how can Scripture write “Whoever eats from it shall bear his iniquity,” which implies that he does have the punishment of *koreis*? He answers: “This verse speaks of absolute נותר.”
 
 
 ###### Siftei Chakhamim, Leviticus 19:8:2
@@ -7639,7 +7639,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **השאילני מגלך.** וא"ת ולמה התחיל בתקום במגל ובתטור התחיל בקורדום. וי"ל דגבי נקמה נקט מגל ברישא לרבותא, דאפילו אם לא רצה להשאילך אפילו מגל שהוא בת זוז אחד, והוא מבקש ממך קורדום שהוא בת חמש זוז, אפ"ה לא תקום ותשאילו, ומש"ה גבי נטירה נקט קורדום ברישא כדי לדקדק ולפרש הרבותא דלעיל:
 
 
-**Lend me your scythe.** You might ask, why is a scythe used first in the example of revenge, and an axe is used first in the example of bearing a grudge? The answer is that regarding revenge he mentions a scythe first in order to add that even if he only refused to lend you a scythe which is worth one *zuz,* and then he asked you for an axe which is worth five *zuz,*even so, do not take revenge and lend it. Regarding bearing a grudge he mentions an axe first so that one should take note [of the difference between these two utensils] and explain the added point discussed above.
+**Lend me your scythe.** You might ask, why is a scythe used first in the example of revenge, and an axe is used first in the example of bearing a grudge? The answer is that regarding revenge he mentions a scythe first in order to add that even if he only refused to lend you a scythe which is worth one *zuz,* and then he asked you for an axe which is worth five *zuz,* even so, do not take revenge and lend it. Regarding bearing a grudge he mentions an axe first so that one should take note [of the difference between these two utensils] and explain the added point discussed above.
 
 
 ###### Siftei Chakhamim, Leviticus 19:18:2
@@ -7661,7 +7661,7 @@ Excluding טריפות. Rashi is answering the question: Why does it say חיו�
 **נוז ל' דבר הנמלל.** פי' משוך:
 
 
-Nuz**is an expression of something rubbed.** Meaning: stretched.
+Nuz **is an expression of something rubbed.** Meaning: stretched.
 
 
 ###### Siftei Chakhamim, Leviticus 19:19:2
@@ -9663,7 +9663,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **ביום השבת יערכנו.** כתב הרא"ם מהכא משמע דמעשה המקלל בשנה שנייה היה שהרי לחם הפנים לא הי' אלא לאחר שהוקם המשכן וכן מעשה הדגלים לא היה אלא עד שנה שנייה כדכתיב בפרשת במדבר. וקשה דהא פירש"י ויניחוהו במשמר ולא הניחו המקושש עמו וכו' והמקושש בשנה ראשונה היה כפירש"י וימצאו איש מקושש עצים בגנותן של ישראל הכתוב מדבר שלא שמרו אלא שבת ראשונה ובשניה בא זה וחללה וכו', וא"כ מעשה דמקלל ג"כ בשנה ראשונה היה. ותירץ אע"פ שמעשה לחם הפנים לא היה אלא בשנה שנייה מ"מ אפשר שצווי לחם הפנים היה בשנה ראשונה ובשעת צווי שמע אותו רשע ומיד לגלג וע"ש:
 
 
-“Every Shabbos **he shall arrange them.”** *Re’m* writes: This indicates that the incident of the blasphemer occurred in the second year, because there was no showbread until after the *Mishkon*was erected. Similarly, the arrangement of the tribes under flags [mentioned by Rashi in verse 10] only happened in the second year as it is written in *parshas* Bamidbar. But this is contradicted by *Rashi* who writes, “’They placed him [in the guardhouse],’ (by himself), and they did not place the wood-gatherer with him, etc.” But the wood-gatherer incident occurred in the first year as Rashi (Bamidbar 15:32) explains [on the verse], “(Bnei Yisroel were in the desert) and they found a man gathering wood.” “Scripture speaks disparagingly of the Israelites. They kept only the first Shabbos, and then this person came and desecrated the second, etc.” Thus, the incident of the blasphemer was also in the first year. *Re’m* answers: Even though there was no showbread until the second year, nonetheless, perhaps they had been commanded about it in the first year, and at the time of the command, that wicked person heard and immediately mocked. See there.
+“Every Shabbos **he shall arrange them.”** *Re’m* writes: This indicates that the incident of the blasphemer occurred in the second year, because there was no showbread until after the *Mishkon* was erected. Similarly, the arrangement of the tribes under flags [mentioned by Rashi in verse 10] only happened in the second year as it is written in *parshas* Bamidbar. But this is contradicted by *Rashi* who writes, “’They placed him [in the guardhouse],’ (by himself), and they did not place the wood-gatherer with him, etc.” But the wood-gatherer incident occurred in the first year as Rashi (Bamidbar 15:32) explains [on the verse], “(Bnei Yisroel were in the desert) and they found a man gathering wood.” “Scripture speaks disparagingly of the Israelites. They kept only the first Shabbos, and then this person came and desecrated the second, etc.” Thus, the incident of the blasphemer was also in the first year. *Re’m* answers: Even though there was no showbread until the second year, nonetheless, perhaps they had been commanded about it in the first year, and at the time of the command, that wicked person heard and immediately mocked. See there.
 
 
 ###### Siftei Chakhamim, Leviticus 24:10:3
@@ -9718,7 +9718,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **לבדו.** [נח"י] נתן טעם לפי שהמקושש היה רשע חמור שהרי היו יודעים הכל שהוא במיתה, והמקלל היה רשע קל שהרי לא היו יודעים אם הוא חייב מיתה או לא לכך לא היו חובשין ביחד כדאיתא בגמרא ב' בתי קברות היו לנסקלין ולנשרפים, כך אין חובשין רשע גמור אצל רשע קל:
 
 
-**By himself.**. [Afterwards*Rashi*] explains [that he was imprisoned by himself] because the woodgatherer was more wicked, since everyone knew that he was liable for the death penalty, whereas the blasphemer was less wicked, for they did not know whether or not he was liable for the death penalty. Therefore they were not imprisoned together. As the Gemara says that there were two cemeteries, one for those whom [Beis Din] stoned, and one for those whom they burnt [because stoning is punishment for a more serious sin]. Similarly, we do not imprison someone who is [considered] more wicked together with someone who is [considered] less wicked. (*Nachalas Yaakov*)
+**By himself.**. [Afterwards *Rashi*] explains [that he was imprisoned by himself] because the woodgatherer was more wicked, since everyone knew that he was liable for the death penalty, whereas the blasphemer was less wicked, for they did not know whether or not he was liable for the death penalty. Therefore they were not imprisoned together. As the Gemara says that there were two cemeteries, one for those whom [Beis Din] stoned, and one for those whom they burnt [because stoning is punishment for a more serious sin]. Similarly, we do not imprison someone who is [considered] more wicked together with someone who is [considered] less wicked. (*Nachalas Yaakov*)
 
 
 ###### Siftei Chakhamim, Leviticus 24:12:2
@@ -9894,7 +9894,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **מן השבות.** שבות הוא ל' רשות כלומר מה הוא רשות לכל אחר ליקח ממנו דהיינו הפקר אתה אוכל:
 
 
-**From that which has been “rested.”**שבות is an expression of permission. I.e., you may eat whatever everyone has permission to take from, i.e., [whatever is] ownerless.
+**From that which has been “rested.”** שבות is an expression of permission. I.e., you may eat whatever everyone has permission to take from, i.e., [whatever is] ownerless.
 
 
 ###### Siftei Chakhamim, Leviticus 25:6:3
@@ -9949,7 +9949,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **כלה לבהמתך מן הבית.** כלומר מה שאספת מפירות שביעית לבהמתך צריך אתה לבערם מן הבית כשכלה לחיה מן השדה וצריך להפקיר כל מה שאסף מן הפירות של שביעית לבית:
 
 
-**Put at an end (to that stored) for your domesticated animal [removing it] from the house.**I.e., you must remove whatever fruit you gathered for your domesticated animals from the house when they those [fruits] are gone no longer [growing] infrom the field [and no longer available] for wild beasts. And one has to make ownerless all the Sabbatical fruit that he had gathered into the house.
+**Put at an end (to that stored) for your domesticated animal [removing it] from the house.** I.e., you must remove whatever fruit you gathered for your domesticated animals from the house when they those [fruits] are gone no longer [growing] infrom the field [and no longer available] for wild beasts. And one has to make ownerless all the Sabbatical fruit that he had gathered into the house.
 
 
 ###### Siftei Chakhamim, Leviticus 25:8:1
@@ -10026,7 +10026,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **כמדייר.** ומוביל סחורתא בכל מדינתא. ופי' הערוך כמדייר דיירא פי' שירוץ נושא הסבל הסוחר ומוליך סחורה בכל מקומות. מדייר. לשון ריצה. דיירא. לשון סבל מדוור בשני ווי"ן ורש"י פירש שם כמדייר בי דיירא מי שהוא ברשותו לגור בכל מלון שירצה:
 
 
-**As one [=a free man] who dwells at an inn, etc.** And takes merchandise around the whole country. The *Aruch* explains, “’Like a runner with a load.’ Explanation. The carrier of the load [of] a merchant, who runs and takes merchandise everywhere. מדייר is an expression of running, and דיירא means a load. [It is actually spelled] מדוור with two *vavs*.” But Rashi there explains, “As one who dwells at an inn. Someone who is in his own jurisdiction and can dwell in any inn he pleases.” **
+**As one [=a free man] who dwells at an inn, etc.** And takes merchandise around the whole country. The *Aruch* explains, “’Like a runner with a load.’ Explanation. The carrier of the load [of] a merchant, who runs and takes merchandise everywhere. מדייר is an expression of running, and דיירא means a load. [It is actually spelled] מדוור with two *vavs*.” But Rashi there explains, “As one who dwells at an inn. Someone who is in his own jurisdiction and can dwell in any inn he pleases.”
 
 
 ###### Siftei Chakhamim, Leviticus 25:10:3
@@ -10917,7 +10917,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **וצויתי עליכם.** דק"ל דוהפקדתי משמע לשון פקדון ומה פקדון שייך הכא. ל"פ שהוא לשון צואה:
 
 
-**I will command against you.** Rashi is answering the question: The term והפקדתי**** implies depositing, but “deposit” is not relevant here. Therefore, he explains that it is an expression of commanding.
+**I will command against you.** Rashi is answering the question: The term והפקדתי implies depositing, but “deposit” is not relevant here. Therefore, he explains that it is an expression of commanding.
 
 
 ###### Siftei Chakhamim, Leviticus 26:16:2
@@ -11071,7 +11071,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **שלא נכש שלא כסח.** נוכש שמלקט עשבים מתוך הזרעים. כסח. קציר. עודר. חפר:
 
 
-**Who does not weed, nor harvest.**נוכש is to gather weeds from among the seedlings, כסח is to harvest, and עודר is to dig.
+**Who does not weed, nor harvest.** נוכש is to gather weeds from among the seedlings, כסח is to harvest, and עודר is to dig.
 
 
 ###### Siftei Chakhamim, Leviticus 26:20:2
@@ -12510,7 +12510,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **בתוך המשכן שהוא קדש.** דק"ל דלא הל"ל אלא אשר ישרתו בם, בקדש ל"ל ומתרץ מש"ה כתיב בקדש לומר שלא היו משרתים על המזבח באותן כלים כי אם במשכן, כי אין צריך כלים למזבח הפנימי שלא היו מקטירין עליו אלא קטרת הסמים. [ג"א] לא שיהיה פירושו שישרתו שם בקדושה דא"כ ה"ל לינקד הבי"ת בשו"א, אבל עכשיו שהיא נקודה בפת"ח משמע קודש הידוע והוא המשכן שהוא ידוע ביותר:
 
 
-**Inside the Mishkon which is holy.** Rashi is answering the question: It simply should have stated “with which they serve.” Why did it add “בקדש — in the sanctuary” (lit. in the Holy)? He answers that it is written בקדש to teach that they would not serve on the altar with these utensils, but rather in the Mishkon. For they did not need utensils for the inner altar, since they would only burn incense on it. (*Gur Aryeh*) One is not to explain [the verse to mean] that they served there in holiness, because if this were so, the Torah should have vowelized the *beis* with a *shva*(בְקדש). However, now that it was vowelized with a *pasach* (בַקדש) it is implies a known “holy” (i.e. *the* holy) entity and this is the Mishkon, for it was the most known [holy entity].
+**Inside the Mishkon which is holy.** Rashi is answering the question: It simply should have stated “with which they serve.” Why did it add “בקדש — in the sanctuary” (lit. in the Holy)? He answers that it is written בקדש to teach that they would not serve on the altar with these utensils, but rather in the Mishkon. For they did not need utensils for the inner altar, since they would only burn incense on it. (*Gur Aryeh*) One is not to explain [the verse to mean] that they served there in holiness, because if this were so, the Torah should have vowelized the *beis* with a *shva* (בְקדש). However, now that it was vowelized with a *pasach* (בַקדש) it is implies a known “holy” (i.e. *the* holy) entity and this is the Mishkon, for it was the most known [holy entity].
 
 
 ###### Siftei Chakhamim, Numbers 4:13:1
@@ -12917,7 +12917,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **שבאותו משמר.** ואם תאמר דלמא לאיזה כהן שירצה אע"פ שאינו באותו משמר. ויש לומר מדכתיב אחריו מלבד איל הכפורים וגו' ר"ל דזה יתן לכהן מלבד אותו איל הכפורים ואיל הכפורים ניתן דוקא לכהן שבאותו משמר כדכתיב בפרשת שופטים חלק כחלק יאכלו וגו', א"כ אף קרן וחומש אינו ניתן אלא לכהן שבאותו משמר:
 
 
-**In that watch.**You might ask: Perhaps he gives it to any kohein to whom he wishes, even if they are not in that watch. The answer is that since the Torah afterwards writes “besides the ram of forgiveness…” this implies that this should be given to the kohein aside from the ram of forgiveness. The ram of forgiveness was given specifically to a kohein in that watch, as the Torah writes in Parshas Shoftim “portion by portion they shall eat…” (Devarim 18:9). Therefore the principle and the additional fifth should also only be given to a kohein from that watch.
+**In that watch.** You might ask: Perhaps he gives it to any kohein to whom he wishes, even if they are not in that watch. The answer is that since the Torah afterwards writes “besides the ram of forgiveness…” this implies that this should be given to the kohein aside from the ram of forgiveness. The ram of forgiveness was given specifically to a kohein in that watch, as the Torah writes in Parshas Shoftim “portion by portion they shall eat…” (Devarim 18:9). Therefore the principle and the additional fifth should also only be given to a kohein from that watch.
 
 
 ###### Siftei Chakhamim, Numbers 5:8:6
@@ -13920,7 +13920,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **ביום משחו.** (קצ"מ) נלע"ד שהוא ט"ס וצ"ל ביום המשח אותו, והוא מ"ש לעיל בפרשה ויהי ביום כלות משה וגו' כי לא נמצא מקרא בשום מקום ביום משחו אותם, אך זה מצינו ביום משחו אותם גבי בני אהרן והביאו במ"ר כאן על ענין אחר, ומזה טעו הסופרים וכתבו אותם גם בפירש"י:
 
 
-**On the day [they were] anointed.**(Kitzur Mizrochi) It appears to me that this is a copyist’s error and it should read “on the day אותו (*it*) was anointed,” this refers that which was written above “It came to pass on the day Moshe finished…” (v. 1). For we do not find a verse anywhere referring to the day that he anointed *them*, however we do find written “on the day *they* were anointed” (Vayikra 7:36) regarding the sons of Aharon. This is quoted here in Bamidbar Rabbah in relation to another matter and consequently the copyists erred and also wrote אותם (them) here.
+**On the day [they were] anointed.** (Kitzur Mizrochi) It appears to me that this is a copyist’s error and it should read “on the day אותו (*it*) was anointed,” this refers that which was written above “It came to pass on the day Moshe finished…” (v. 1). For we do not find a verse anywhere referring to the day that he anointed *them*, however we do find written “on the day *they* were anointed” (Vayikra 7:36) regarding the sons of Aharon. This is quoted here in Bamidbar Rabbah in relation to another matter and consequently the copyists erred and also wrote אותם (them) here.
 
 
 ###### Siftei Chakhamim, Numbers 7:84:2
@@ -14324,7 +14324,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **אלו מצות שעל גופו.** ה"ג ככל חקותיו אלו מצות שבגופו שה תמים זכר בן שנה. וככל משפטיו אלו מצות שעל גופו צלי אש ראשו על כרעיו ועל קרבו. ושחוץ לגופו כלומר ממקום אחר כגון שבעת ימים וכו', וכ"כ הרמב"ן והרא"ם. אבל מה שבספרים כתוב ככל משפטיו וכו' לז' ימים למצה ולביעור חמץ טעות סופר הוא, דאם לא כן בפסח שני גם כן כתיב וכמשפטו ואפ"ה פסח שני מצה וחמץ עמו בבית כדפירש"י לקמן. ועיין בקצ"מ וב[נח"י] שמישבין גרסת רש"י שלפנינו:
 
 
-**These are the commandments pertaining to its body.** The text should read “According to all its statutes,” these are the commandments pertaining to its body — a lamb; unblemished; male; a yearling. “And according to all its laws,” these are the commandments that have a bearing on the body of the animal — roasted over fire; its head with its knees and its inner organs. Those laws that pertain to outside its body, meaning originating from elsewhere — for example “seven days…” This is also the version of the *Ramban* and *Re’m*. However, those texts that write “according to all its laws…” the seven days of eating matzoh and of eliminating chometz” are a copyist’s error. For if this were not an error, regarding the Pesach Sheni, the Torah also writes “according to its laws,” but nonetheless regarding the Pesach Sheni one *may have matzoh and chometz* together with him in his house, as Rashi explains later. See *Kitzur Mizrochi* and *Nachalas* *Yaakov* who resolve the text of Rashi that we have.
+**These are the commandments pertaining to its body.** The text should read “According to all its statutes,” these are the commandments pertaining to its body — a lamb; unblemished; male; a yearling. “And according to all its laws,” these are the commandments that have a bearing on the body of the animal — roasted over fire; its head with its knees and its inner organs. Those laws that pertain to outside its body, meaning originating from elsewhere — for example “seven days…” This is also the version of the *Ramban* and *Re’m*. However, those texts that write “according to all its laws…” the seven days of eating matzoh and of eliminating chometz” are a copyist’s error. For if this were not an error, regarding the Pesach Sheni, the Torah also writes “according to its laws,” but nonetheless regarding the Pesach Sheni one *may have matzoh and chometz* together with him in his house, as Rashi explains later. See *Kitzur Mizrochi* and *Nachalas Yaakov* who resolve the text of Rashi that we have.
 
 
 ###### Siftei Chakhamim, Numbers 9:4:1
@@ -14478,7 +14478,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **תר"ת כ"ה נדרש בספרי.** דכתיב ותקעתם תרועה משמע תקיעה ואח"כ תרועה, וכתיב תרועה יתקעו משמע תרועה ואח"כ תקיעה, הא כיצד אלא תקיעה ותרועה ותקיעה. ואין להקשות דלמא ב' תרועות באמצע, דלא מצינו שני תרועות זה אחר זה. דהא דכתיב שני פעמים תרועה אחד צריך לג"ש מיום הכיפורים וכל ג"ש צריך להיות מופנה:
 
 
-***Tekiah, teruah, tekiah* — this is how it is extrapolated by Sifri.** For it is written “if you blow (תקעתם — from the same derivation as the word “tekiah”) a teruah” (v. 6) implying a tekiah followed by a teruah. It then written “a teruah they shall blow (יתקעו)” implying a teruah followed by a tekiah. How is this understood — as a tekiah, teruah, tekiah. We need not ask: Why then do we not have two teruos in the middle? Because we never find two teruahs one after the other. The reason for having written “teruah” twice is that one is needed for a *gezeirah shavah*(Scriptural comparison) to Yom Kippur, and any *gezeirah shavah* is based upon superfluous wording.
+***Tekiah, teruah, tekiah* — this is how it is extrapolated by Sifri.** For it is written “if you blow (תקעתם — from the same derivation as the word “tekiah”) a teruah” (v. 6) implying a tekiah followed by a teruah. It then written “a teruah they shall blow (יתקעו)” implying a teruah followed by a tekiah. How is this understood — as a tekiah, teruah, tekiah. We need not ask: Why then do we not have two teruos in the middle? Because we never find two teruahs one after the other. The reason for having written “teruah” twice is that one is needed for a *gezeirah shavah* (Scriptural comparison) to Yom Kippur, and any *gezeirah shavah* is based upon superfluous wording.
 
 
 ###### Siftei Chakhamim, Numbers 10:7:1
@@ -14533,7 +14533,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **י"ב חדש חסר י' ימים.** כמו שכתב בפרשת וישמע יתרו: [ד"ד] איני יודע מה מלמדנו רש"י בזה. ונראה ליישב דקשה במ"ש לעיל או ימים בהאריך הענן גו' והיינו שנה והיכן מצינו שחנו שנים עשר חדש, דחניי' הארוכה יותר היא כאן בחורב עד מדבר פארן וזה לא היה שנה שלימה דבר"ח סיון של שנה ראשונה התחלת החנייה ובעשרים באייר בשנה השניה נסעו משם, ותירץ דלא חסרה אלא עשרה ימים וכיון דרובו של אייר היתה החניה עדין הוה כאלו היתה כל אותו חדש ונחשב לשנה שלימה:
 
 
-**Twelve months minus ten days.** As is written in Parshas Yisro (Shemos 19:1). (*Divrei* *Dovid*) asks: I do not know what Rashi is teaching us with this! It is apparently to resolve the difficulty with what is written above “or a year (lit. days) that the cloud prolonged its stay…” (9:22) which refers to a year. But where do we find that they camped for twelve months, given that the longest encampment was here at Chorev until [the journey to] the desert of Paran? This was not a complete year because Rosh Chodesh Sivan of the first year was the beginning of the encampment and on the twentieth of Iyar of the second year they traveled from there. He answers that only ten days were missing and since they were camped for most of Iyar it was as if they were there for the whole month, meaning that it was considered a complete year.
+**Twelve months minus ten days.** As is written in Parshas Yisro (Shemos 19:1). (*Divrei Dovid*) asks: I do not know what Rashi is teaching us with this! It is apparently to resolve the difficulty with what is written above “or a year (lit. days) that the cloud prolonged its stay…” (9:22) which refers to a year. But where do we find that they camped for twelve months, given that the longest encampment was here at Chorev until [the journey to] the desert of Paran? This was not a complete year because Rosh Chodesh Sivan of the first year was the beginning of the encampment and on the twentieth of Iyar of the second year they traveled from there. He answers that only ten days were missing and since they were camped for most of Iyar it was as if they were there for the whole month, meaning that it was considered a complete year.
 
 
 ###### Siftei Chakhamim, Numbers 10:12:1
@@ -15393,7 +15393,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **שיהיו נמשכין.** [נח"י] ולפ"ז קשה מאחר שדבר עמהם שלא בפני משה א"כ למה קרא למשה ואמר צאו שלשתכם, וצריך לומר כדי שיתפלל על מרים מיד: (והקצ"מ) מתרץ בשם הרמב"ן כדי שיראה משה בקנאות ה' לכבודו. ובשם בעל העקרים מתרץ מפני שהם לא היו מוכנים אז לנבואה גם היו קצת בנזיפה לא יוכלו לקבל שפע הנבואה כי אם על ידי משה:
 
 
-**So that they would be drawn away.** (*Nachalas Yaakov*) According to this, there is a difficulty: Since He did not speak to them in the presence of Moshe, why then did He call to Moshe and say “come out all three of you”? One must answer that it was in order that he would pray for Miriam immediately. (*Kitzur Mizrochi*) answers in the name of the *Ramban* that it was in order that Moshe would see Hashem’s zealousness on behalf of his honor. In the name of the *Baal* *HaIkarim* he answers that since they were not then ready for prophecy, for they had been somewhat ostracized, they would not have been able to receive the spirit of prophecy without Moshe.
+**So that they would be drawn away.** (*Nachalas Yaakov*) According to this, there is a difficulty: Since He did not speak to them in the presence of Moshe, why then did He call to Moshe and say “come out all three of you”? One must answer that it was in order that he would pray for Miriam immediately. (*Kitzur Mizrochi*) answers in the name of the *Ramban* that it was in order that Moshe would see Hashem’s zealousness on behalf of his honor. In the name of the *Baal HaIkarim* he answers that since they were not then ready for prophecy, for they had been somewhat ostracized, they would not have been able to receive the spirit of prophecy without Moshe.
 
 
 ###### Siftei Chakhamim, Numbers 12:6:1
@@ -15849,7 +15849,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **אפילו בשמים.** דאל"כ הל"ל נעלה וירשנו, עלה ל"ל, אלא עלה נעלה מ"מ אפילו בשמים: [ג"א] ואם תאמר למה דברו בנמנעות והלא אינם בשמים. וי"ל דהכי אמרו להו אפילו יש להם מזל גדול בשמים שלא נוכל לגרשם, אפ"ה נוכל לעלות דאין מזל לישראל והם מושלים על המזל, לכן עלה נעלה על המזל שלהם:
 
 
-**Even to heaven.** For if not so, Scripture should have said “נעלה וירשנו” (we can go up and we shall possess it), why did it need to add the word עלה (using the repetitive phrase “עלה נעלה” lit. we can go up, go up). Rather this means that we can go up to anywhere, even to heaven. (*Gur* *Aryeh*) You might ask: Why did they speak about overcoming them, surely they were not in heaven? The answer is that this is what they were saying: Even if they have in heaven a great celestial power supporting them, such that we would not be able to expel them, we can still go up. Because celestial powers do not affect Israel, for they override the celestial powers. Thus we can surely go up and overcome their celestial powers.
+**Even to heaven.** For if not so, Scripture should have said “נעלה וירשנו” (we can go up and we shall possess it), why did it need to add the word עלה (using the repetitive phrase “עלה נעלה” lit. we can go up, go up). Rather this means that we can go up to anywhere, even to heaven. (*Gur Aryeh*) You might ask: Why did they speak about overcoming them, surely they were not in heaven? The answer is that this is what they were saying: Even if they have in heaven a great celestial power supporting them, such that we would not be able to expel them, we can still go up. Because celestial powers do not affect Israel, for they override the celestial powers. Thus we can surely go up and overcome their celestial powers.
 
 
 ###### Siftei Chakhamim, Numbers 13:31:1
@@ -16388,7 +16388,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **את הפלגס.** ר"ל עד י"ב חדשים נקרא כבש, ומשבא לי"ג חדשים ואילך נקרא איל, אם כן מי"ב חדשים ועד י"ג חדשים ויום א' איני יודע אם איל הוא או כבש לענין הנסכים, כלומר אם צריך נסכים של כבש או נסכים של איל והוא נקרא פלגס לכך דרשו רז"ל מאו לרבות שצריך כנסכי איל. ופלגס הוא כמו שתי מלות פלג גס, כלומר שהוא חלוק מהיות גדול הנקרא איל. [נח"י] כל הפרשה מבוארת בפרק שתי מדות דף כ"ח, וכמדומה לי שמהרא"ם ז"ל נעלם מקומה:
 
 
-**The palgas.** Meaning that until twelve months it is called a sheep, while from thirteen months onward it is called a ram. Thus from twelve months until thirteen months and one day I would not know whether it was considered a ram or a sheep regarding libations — whether it required the libations of a sheep or the libations of a ram. At this stage it is called a palgas. Therefore the Rabbis expound the word או to teach that it requires the libations of a ram. The name “palgas” is derived from two words “plag” (divided) “gas” (large) meaning that it is removed from being fully-grown and being referred to as a ram. (*Nachalas Yaakov*) The entire passage is explained in chapter*Shtei Middos* (Menachos 91b) but it appears to me that *Re’m* overlooked this.
+**The palgas.** Meaning that until twelve months it is called a sheep, while from thirteen months onward it is called a ram. Thus from twelve months until thirteen months and one day I would not know whether it was considered a ram or a sheep regarding libations — whether it required the libations of a sheep or the libations of a ram. At this stage it is called a palgas. Therefore the Rabbis expound the word או to teach that it requires the libations of a ram. The name “palgas” is derived from two words “plag” (divided) “gas” (large) meaning that it is removed from being fully-grown and being referred to as a ram. (*Nachalas Yaakov*) The entire passage is explained in chapter *Shtei Middos* (Menachos 91b) but it appears to me that *Re’m* overlooked this.
 
 
 ###### Siftei Chakhamim, Numbers 15:12:1
@@ -16847,7 +16847,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **אלה קרואי העדה.** יש מקשים ל"ל להביא ראיי' מהתם דכתיב קרואי העדה, והתם גופא מנלן אלא מדכתיב נשיאי מטות והא הכא נמי נשיאי עדה כתיב. וי"ל דאי לאו מקרא דהתם ה"א דלאו ראשי סנהדראות היו מדכתיב קריאי מועד ש"מ שלא היו נקראין לכל דבר שבקדושה אלא לעיתים רחוקים. ולכך מביא מהתם שנקראים בכל פעם לכ"ד שבקדושה דכתיב קרואי העדה, כלומר לכל דבר שצריכין העדה. והא דהוסיף רש"י וכיוצא בהם, משום דהאנשים אשר נקבו בשמות לא היו כ"א י"ב נשיאי השבטים ואלה היו חמשים ומאתים הוכרח לומר וכיוצא בהם שכולם היו ראשי בני ישראל מהם נשיאי שבטים ומהם ראשי סנהדראות. ומהני ג"ש ללמוד שהיו ממדרגה של אליצור וחביריו, ומהני קרא דחמשים ומאתים דלא תימא דוקא הי"ב אשר נקבו בשמות ולא האחרים כיוצא בהן. רא"ם:
 
 
-**Those called from the congregation.** There are those who ask: Why did Rashi bring a proof from there where the Torah writes, “Those called from the congregation”? Surely his source there was only because the Torah writes “*leaders* of [their fathers’] tribes” and here also Scripture writes “*leaders* of the congregation.” The answer is that if not for those words written there, one would have said they were not the heads of the Sanhedrin, since it is written (v. 2), “Those who were called to meetings.” From this, one would understand that they were not called to *every* matter dealing with sanctity, rather only at certain times. Therefore Rashi brings a proof from there that they were called each time to any matter of sanctity, for the Torah writes “those called from the congregation” meaning for any matter that the congregation required. Rashi adds “and the like” because the people who were designated by name were only the twelve leaders of the tribes, while here there were two hundred and fifty men. Thus he was forced to add “and the like” to say that they were all leaders of Bnei Yisroel, and among them were leaders of the tribes and heads of the Sanhedrin. The *gezeirah* *shavah* (scriptural comparison) teaches that they were of the stature of Elitzur and his companions. And the verse that states that they numbered two hundred and fifty teaches that one should not say that it was specifically the twelve who were designated by name [that were of the stature of Elitzur and his companions], but not the others [rather, they were all of the same stature]. *Re’m*
+**Those called from the congregation.** There are those who ask: Why did Rashi bring a proof from there where the Torah writes, “Those called from the congregation”? Surely his source there was only because the Torah writes “*leaders* of [their fathers’] tribes” and here also Scripture writes “*leaders* of the congregation.” The answer is that if not for those words written there, one would have said they were not the heads of the Sanhedrin, since it is written (v. 2), “Those who were called to meetings.” From this, one would understand that they were not called to *every* matter dealing with sanctity, rather only at certain times. Therefore Rashi brings a proof from there that they were called each time to any matter of sanctity, for the Torah writes “those called from the congregation” meaning for any matter that the congregation required. Rashi adds “and the like” because the people who were designated by name were only the twelve leaders of the tribes, while here there were two hundred and fifty men. Thus he was forced to add “and the like” to say that they were all leaders of Bnei Yisroel, and among them were leaders of the tribes and heads of the Sanhedrin. The *gezeirah shavah* (scriptural comparison) teaches that they were of the stature of Elitzur and his companions. And the verse that states that they numbered two hundred and fifty teaches that one should not say that it was specifically the twelve who were designated by name [that were of the stature of Elitzur and his companions], but not the others [rather, they were all of the same stature]. *Re’m*
 
 
 ###### Siftei Chakhamim, Numbers 16:1:11
@@ -17760,7 +17760,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **לפי שהשטן.** דק"ל למה כתיב מלת חקת ומלת התורה שניהם, דודאי חקת או התורה אחד לחוד לא קשה לרש"י, דהא הרבה פעמים כתיב בתורה כמו זאת חקת הפסח, וכמו אם בחקותי וגם מלת התורה, כמו זאת התורה לעולה ולחטאת, וזאת תורה העולה. אבל כאן כתיב זאת חקת התורה קשה למל"ל תרווייהו. ועוד שהסמיך חקת לתורה, ע"כ צ"ל שהאחד הוא פירוש לשני כאלו אמר שהתורה הזאת של פרה הוא חקה, ולא הוה דומיא דחקותי ותורותי דהתם אינו סומך חקים לתורת. ואע"ג דכל התורה כולה הוא גזירת המלך. הכא בא להודיע שאין בזה טעם כלל רק הגזירה וראוי לקבלה אף שאין טעם כלל נודע לישראל, וזה שפירש"י ומתרץ לפי שהשטן כו'. וא"ת גבי כלי מדין נמי כתיב זאת חקת התורה. וי"ל דהתם נמי קאי אאפר פרה דכתיב אך במי נדה יתחטא ולפי מדרש רז"ל דקאי קרא אך במי נדה יתחטא אטבילה שאף להכשירן מן האיסור הטעין טבילה לכלי מתכות, צ"ל דגם הטבילה עצמה היא מאותן שאין בהם טעם למה לא יועיל אלף סאה שלא במקום טבילה כארבעים סאה דמי מקוה. רא"ם:
 
 
-**Because Satan.**Rashi is answering the question: Why are both the words “statute” and “Torah” written [for surely one of them would suffice]? Rashi is not asking why either term is used altogether, for in many instances it is written in the Torah [only] “statute,” for example, “This is the statute of the Pesach offering” (Shemos 12:43) and “If you follow my statutes” (Vayikra 26:3). Also “Torah” appears in, “This is the Torah for the burnt-offering, the meal offering, the sin-offering” (Ibid., 7:37) and, “This is the Torah for the sin-offering” (Vayikra 6:2). But here it is written, “This is the statute of the Torah” so why are both [terms] necessary? Furthermore, “statute” is juxtaposed to “Torah” implying that one term defines the other. It is as if Scripture said that the Torah of the [red] cow is a statute. And it is not similar to, “My statutes and My Torah” (Bereishis 26:5) for there “statutes” is an independent term, not modifying [the word] “Torah.” Now, even though the entire Torah is the King’s edict [and we cannot know the reasons for the mitzvot], nonetheless here it serves to notify that there is no reason at all [for this commandment], rather it is an [absolute] edict and it is worthy of acceptance by Yisroel without any known reason for it. This is what Rashi explains [when he says], “Because Satan, etc.” You might [challenge this and] note that in the episode dealing with Midyan’s utensils it is [also] written, “This is the statute of the Torah” (Bamidbar 31:21). The answer is that there too it is referring to the ashes of the [red] cow for it is written, “However, it must be purified with sprinkling water” (Ibid. v. 23). According to the Midrash (see Rashi there) that the verse, “However, it must be purified with sprinkling water” refers to immersion, for the Torah requires the immersion of metal utensils to purify them from the forbidden [foods absorbed within], one must say that the [act of] immersion itself is among those [statutes] that have no reason. [For one may wonder] why one thousand *seah* of non-mikvah water cannot accomplish [i.e., purify] what forty *seah* of mikvah water accomplishes. *Re”m*
+**Because Satan.** Rashi is answering the question: Why are both the words “statute” and “Torah” written [for surely one of them would suffice]? Rashi is not asking why either term is used altogether, for in many instances it is written in the Torah [only] “statute,” for example, “This is the statute of the Pesach offering” (Shemos 12:43) and “If you follow my statutes” (Vayikra 26:3). Also “Torah” appears in, “This is the Torah for the burnt-offering, the meal offering, the sin-offering” (Ibid., 7:37) and, “This is the Torah for the sin-offering” (Vayikra 6:2). But here it is written, “This is the statute of the Torah” so why are both [terms] necessary? Furthermore, “statute” is juxtaposed to “Torah” implying that one term defines the other. It is as if Scripture said that the Torah of the [red] cow is a statute. And it is not similar to, “My statutes and My Torah” (Bereishis 26:5) for there “statutes” is an independent term, not modifying [the word] “Torah.” Now, even though the entire Torah is the King’s edict [and we cannot know the reasons for the mitzvot], nonetheless here it serves to notify that there is no reason at all [for this commandment], rather it is an [absolute] edict and it is worthy of acceptance by Yisroel without any known reason for it. This is what Rashi explains [when he says], “Because Satan, etc.” You might [challenge this and] note that in the episode dealing with Midyan’s utensils it is [also] written, “This is the statute of the Torah” (Bamidbar 31:21). The answer is that there too it is referring to the ashes of the [red] cow for it is written, “However, it must be purified with sprinkling water” (Ibid. v. 23). According to the Midrash (see Rashi there) that the verse, “However, it must be purified with sprinkling water” refers to immersion, for the Torah requires the immersion of metal utensils to purify them from the forbidden [foods absorbed within], one must say that the [act of] immersion itself is among those [statutes] that have no reason. [For one may wonder] why one thousand *seah* of non-mikvah water cannot accomplish [i.e., purify] what forty *seah* of mikvah water accomplishes. *Re”m*
 
 
 ###### Siftei Chakhamim, Numbers 19:2:2
@@ -17826,7 +17826,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **מצותה בסגן.** פירוש דק"ל לכתוב ונתתם אל הכהן אלא מצותה בסגן ר"ל בסגן של כ"ג דהיינו אלעזר, ונקרא בשם סגן שאם הי' כ"ג טמא הי' זה במקומו לעשות עבודה. ומה שפי' מצותה בסגן ר"ל דוקא פרה זו מצותה בסגן אבל פרות אחרות י"מ (יומא מ"ב), שנעשית על ידי כ"ג עצמו כדפירש"י בסמוך, ולכך כתיב ונתתם אותה, ר"ל אותה יעשה אלעזר דהיינו סגן, אבל אחרות נעשית ע"י כהנים גדולים:
 
 
-**The *mitzvah* was performed by the assistant [*Kohein Gadol*].**Rashi is answering the question: Why does Scripture not write “Give it to the kohein”? Therefore it must be that the commandment is that it must be done by the assistant, meaning the assistant to the Kohein Gadol, i.e., Elozor. He is referred to as “assistant” because if the Kohein Gadol became defiled, this kohein would take his place and do the service. And when Rashi explains “The commandment was performed by the assistant,” that is to say, only pertaining to this cow it is a requirement for the assistant perform it, but regarding other cows there are those of the opinion that only the Kohein Gadol may perform this service (Masches Yoma 42b) as Rashi shortly explains (v. 9). Therefore it is written, “Give*it*” meaning to say, “it” you give to Elozor, the assistant, but as for the others, they are to be prepared by Kohanim Gedolim.
+**The *mitzvah* was performed by the assistant [*Kohein Gadol*].** Rashi is answering the question: Why does Scripture not write “Give it to the kohein”? Therefore it must be that the commandment is that it must be done by the assistant, meaning the assistant to the Kohein Gadol, i.e., Elozor. He is referred to as “assistant” because if the Kohein Gadol became defiled, this kohein would take his place and do the service. And when Rashi explains “The commandment was performed by the assistant,” that is to say, only pertaining to this cow it is a requirement for the assistant perform it, but regarding other cows there are those of the opinion that only the Kohein Gadol may perform this service (Masches Yoma 42b) as Rashi shortly explains (v. 9). Therefore it is written, “Give *it*” meaning to say, “it” you give to Elozor, the assistant, but as for the others, they are to be prepared by Kohanim Gedolim.
 
 
 ###### Siftei Chakhamim, Numbers 19:3:2
@@ -17881,7 +17881,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **סרסהו.** דק"ל דבקרא משמע אחר שכיבס בגדיו מותר לבא למחנה שכינה אבל עדיין הוא טמא עד הערב. וכי שייך זה שיהא מותר לבא למחנה שכינה בשעת שהטומאה עליו, והא אפי' אכילת תרומה אין לו לאכול אם לא העריב שמשו, כ"ש שלא יכנס למחנה שכינה אם לא העריב שמשו, לכן צריך לסרס המקרא וכו':
 
 
-**Rearrange.** [Rashi is answering the following] difficulty: The verse implies that after he washes his garments he may enter the camp of the *Shichinah*, but [this cannot be, for] he is still in a state of impurity until the evening. Is it possible for one to be permitted to enter the camp of the *Shichinah*when he is still in a state of impurity? He is not even allowed to eat *terumah* until nightfall! So certainly he is not permitted to enter the camp of the *Shechinah* until nightfall. Therefore the verse must be rearranged, etc.
+**Rearrange.** [Rashi is answering the following] difficulty: The verse implies that after he washes his garments he may enter the camp of the *Shichinah*, but [this cannot be, for] he is still in a state of impurity until the evening. Is it possible for one to be permitted to enter the camp of the *Shichinah* when he is still in a state of impurity? He is not even allowed to eat *terumah* until nightfall! So certainly he is not permitted to enter the camp of the *Shechinah* until nightfall. Therefore the verse must be rearranged, etc.
 
 
 ###### Siftei Chakhamim, Numbers 19:9:1
@@ -18024,7 +18024,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **למה נאמר משכן.** ר"ל אם נאמר גבי מקדש שאסור ליכנס בטומאה ק"ו במשכן דהוא נמשח בשמן המשחה. ומתרץ אלו נאמר משכן ולא נאמר מקדש הייתי אומר על המשכן הוא חייב שנמשח בשמן המשחה מה שאין כן מקדש שאין נמשח בשמן המשחה. ואם נאמר מקדש ה"א מה למקדש שקדושתו קדושת עולם משא"כ משכן שאין קדושתו קדושת עולם אלא לפי שעה קמ"ל:
 
 
-**Why was Mishkon stated**? Meaning: If the Torah said that one is forbidden to enter the Mikdash while impure, [we would derive using a] *kal vachomer* [*a fortiori*derivation] that [it is also forbidden to enter] the Mishkon (v. 13) which was anointed with the anointing oil [while impure]. The answer is that if it had said "Mishkon" but not "Mikdash", I would have said that one was liable for the Mishkon because it was anointed with the anointing oil, which is not the case for the Mikdash which was not anointed with the anointing oil [and] therefore he is not liable. Conversely, if it had said "Mikdash" I would have said that this law applies [only] for the Mikdash whose sanctity is eternal, which is not the case for the Mishkon whose sanctity was only temporary. Thus the verse informs us [that this is not so].
+**Why was Mishkon stated**? Meaning: If the Torah said that one is forbidden to enter the Mikdash while impure, [we would derive using a] *kal vachomer* [*a fortiori* derivation] that [it is also forbidden to enter] the Mishkon (v. 13) which was anointed with the anointing oil [while impure]. The answer is that if it had said "Mishkon" but not "Mikdash", I would have said that one was liable for the Mishkon because it was anointed with the anointing oil, which is not the case for the Mikdash which was not anointed with the anointing oil [and] therefore he is not liable. Conversely, if it had said "Mikdash" I would have said that this law applies [only] for the Mikdash whose sanctity is eternal, which is not the case for the Mishkon whose sanctity was only temporary. Thus the verse informs us [that this is not so].
 
 
 ###### Siftei Chakhamim, Numbers 19:21:1
@@ -18211,7 +18211,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **מכאן שחס כו' על ממונם.** וא"ת מנ"ל לרש"י דלמא הקב"ה השיב להם על מה שבקשו הם ואמרו למות שם אנחנו ובעירנו והשיב להם הקב"ה והשקית את העדה ואת בעירם: וי"ל דלשון והשקית נופל על בהמה כדכתיב בפרשת חיי שרה, וגם גמליך אשקה, והל"ל וישתו העדה כדכתיב בסמוך ותשת העדה, דל' שתיי' נופל על אדם כדכתיב נמי שם, שתה אדוני. ומדמשנה וכתב והשקית ודאי הקפיד על בעירם מהרא"י: ועי"ל דק"ל ואת בעירם ל"ל, דהא בפרשת בשלח בתשובת הקב"ה למשה על דבר המים לא השיב לו אלא ושתה העם, אע"פ שישראל אמרו להמית אותי ואת בני ואת מקני, וא"כ ואת בעירם ל"ל אלא שחס וכו': (קצ"מ) מדאמר הקב"ה בעירם במ"ם נלמד שחס עליהם במה שהם בעירם של ישראל לא במה שהם בהמות סתם ומשום בעל חיים: דאל"כ והשקית את העדה ואת הבהמה מבעי ליה. וכן משמע ב[ד"ד]:
 
 
-**From here … is solicitous of the [Israelites’] property.** You might ask: From where did Rashi derive this? Perhaps Hashem was answering their request when they asked why they and their livestock should die there, and Hashem answered, “Give drink to the community and their livestock.” The answer is that the term השקית (lit. "you will give water") refers to animals, as it is written in Parshas Chaye Sarah (Bereishis 24:14) “וגם גמליך אשקה” ["And I will also water your camels"]. Thus the Torah should have said “וישתו העדה” ["Let the community drink"] as it writes shortly (v. 11) “ותשת העדה” ["And the community drank"] because the term שתייה ["drinking"] refers to people, as it is also written “שתה אדוני” ["Let my master drink"] (Bereishis 24:18). However, since Scripture modifies its wording and writes והשקית ["And give drink"] it is certainly because “[Hashem] is solicitous of the Israelites’ property.” (*Mahari*) Also one may answer that Rashi is answering the question: Why is it necessary for the Torah to state “And their livestock”? For in Parshas Beshalach (Shemos 17:3) when Hashem answered Moshe’s request for water, He answered only that the *people* would drink, and the answer was despite Yisroel having said “To kill me and my children and my *livestock* [through thirst].” If so, why does it state, “And their livestock”? Rather it was because “[Hashem] is solicitous…” (*Kitzur* *Mizrochi*) Hashem said בעירם ["*their* livestock"] with a *mem*. Thus we learn that He is solicitous of them because they are the Israelites’ livestock, and not merely because they are animals. For if not so, it should have said “Give drink to the community and the animals”! This answer is also apparent from *Divrei Dovid*.
+**From here … is solicitous of the [Israelites’] property.** You might ask: From where did Rashi derive this? Perhaps Hashem was answering their request when they asked why they and their livestock should die there, and Hashem answered, “Give drink to the community and their livestock.” The answer is that the term השקית (lit. "you will give water") refers to animals, as it is written in Parshas Chaye Sarah (Bereishis 24:14) “וגם גמליך אשקה” ["And I will also water your camels"]. Thus the Torah should have said “וישתו העדה” ["Let the community drink"] as it writes shortly (v. 11) “ותשת העדה” ["And the community drank"] because the term שתייה ["drinking"] refers to people, as it is also written “שתה אדוני” ["Let my master drink"] (Bereishis 24:18). However, since Scripture modifies its wording and writes והשקית ["And give drink"] it is certainly because “[Hashem] is solicitous of the Israelites’ property.” (*Mahari*) Also one may answer that Rashi is answering the question: Why is it necessary for the Torah to state “And their livestock”? For in Parshas Beshalach (Shemos 17:3) when Hashem answered Moshe’s request for water, He answered only that the *people* would drink, and the answer was despite Yisroel having said “To kill me and my children and my *livestock* [through thirst].” If so, why does it state, “And their livestock”? Rather it was because “[Hashem] is solicitous…” (*Kitzur Mizrochi*) Hashem said בעירם ["*their* livestock"] with a *mem*. Thus we learn that He is solicitous of them because they are the Israelites’ livestock, and not merely because they are animals. For if not so, it should have said “Give drink to the community and the animals”! This answer is also apparent from *Divrei Dovid*.
 
 
 ###### Siftei Chakhamim, Numbers 20:10:1
@@ -18431,7 +18431,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **בגדי כ"ג.** רצונו לתרץ דאי בגדיו של חולין מה טעם צוה הקב"ה להלביש את אלעזר לפניו בבגדיו. והרא"ם תירץ ע"כ פירושו בגדי כהונה. דאל"כ איך יהיה אות על זכייתו בכהונה גדולה, ואפשר דבכלל דבריו דברי:
 
 
-**In the vestments of the *Kehunah Gedolah.*** Rashi wishes to answer the question: If it was his regular clothes, why did Hashem command Moshe to dress Elozor in [Aharon's] clothes in his presence. *Re’m* answers that one must say that this refers to the vestments of the *Kehunah* [*Gedolah*]. If not so, how would this be a sign that [Elozor] merited the *Kehunah* *Gedolah*? It is possible that [he meant] my answer within his.
+**In the vestments of the *Kehunah Gedolah.*** Rashi wishes to answer the question: If it was his regular clothes, why did Hashem command Moshe to dress Elozor in [Aharon's] clothes in his presence. *Re’m* answers that one must say that this refers to the vestments of the *Kehunah* [*Gedolah*]. If not so, how would this be a sign that [Elozor] merited the *Kehunah Gedolah*? It is possible that [he meant] my answer within his.
 
 
 ###### Siftei Chakhamim, Numbers 20:26:2
@@ -18486,7 +18486,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **לפי שהי' אהרן כו'.** ר"ל למה כתיב במיתת מרע"ה ויבכו כל ישראל והכא גבי אהרן כל בית ישראל. ומפרש דכאן אף הנשים בכו, ולמה, לפי שהי' כו':
 
 
-**Because Aharon…** Rashi wishes to answer the question: Why concerning the death of Moshe is it written “all of Yisroel cried” while here concerning [the death of] Aharon it is written “the entire *house*of Yisroel”? He explains that here even the women cried, because Aharon [pursued peace…].
+**Because Aharon…** Rashi wishes to answer the question: Why concerning the death of Moshe is it written “all of Yisroel cried” while here concerning [the death of] Aharon it is written “the entire *house* of Yisroel”? He explains that here even the women cried, because Aharon [pursued peace…].
 
 
 ###### Siftei Chakhamim, Numbers 21:1:1
@@ -18596,7 +18596,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **ששורפים.** פי' שהשרפים הוא תואר לנחשים דכתיב בקרא, כלו' הנחשים ששורפים, ולא שהם מין נחש, כמו שרף מעופף, וכמו נחש שרף ועקרב, דא"כ והשרפים מבעי ליה. והא דכתיב עשה לך שרף, ש"מ דמין נחש הי' ששמו שרף, י"ל עשה לך נחש שרף קאמר, וכמוהו מאכלו בריא' פירוש שה בריאה:
 
 
-**That consume.** Meaning that השרפים ["the consuming"] is a description of the snakes that are mentioned in the verse, meaning “the snakes that consume.” Not that this was a species of snake such as שרף מעופף ["a flying seraph" (Yeshayahu 14:29)] or נחש שרף ועקרב ["snake, saraph and scorpion" (Devarim 8:15)]. For if this were so the verse should have said והשרפים ["*and*the seraphim"]. [One might ask:] It is written, (v. 8) “Make yourself a שרף ["consuming snake"]” which implies that it was a species of snake called the saraph. The answer is that it means “make for yourself a consuming snake” for we find something similar [that an adjective implies a subject that is not stated explicitly in the verse] where מאכלו בריא ["his food is healthy"] (Chabakuk 1:16), refers to a healthy sheep.
+**That consume.** Meaning that השרפים ["the consuming"] is a description of the snakes that are mentioned in the verse, meaning “the snakes that consume.” Not that this was a species of snake such as שרף מעופף ["a flying seraph" (Yeshayahu 14:29)] or נחש שרף ועקרב ["snake, saraph and scorpion" (Devarim 8:15)]. For if this were so the verse should have said והשרפים ["*and* the seraphim"]. [One might ask:] It is written, (v. 8) “Make yourself a שרף ["consuming snake"]” which implies that it was a species of snake called the saraph. The answer is that it means “make for yourself a consuming snake” for we find something similar [that an adjective implies a subject that is not stated explicitly in the verse] where מאכלו בריא ["his food is healthy"] (Chabakuk 1:16), refers to a healthy sheep.
 
 
 ###### Siftei Chakhamim, Numbers 21:8:1
@@ -18901,7 +18901,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **המרגלים לכדוה.** מדכתיב וילכדו בנותיה, וילכדו לשון רבים, ולא כתיב וילכד ל' יחיד כבסמוך דכתיב ויורש, ל' יחיד אלא המרגלים לכדו את בנותיה:
 
 
-**The spies captured it.** Since it is written “*they* captured its surrounding villages” with וילכדו ["*they*captured"] in the plural form, rather than וילכד ["*he* captured"] in the singular form, as it does shortly where it is written ויורש ["and *he*inherited"] in the singular. Rather [this implies that] the spies captured the surrounding villages.
+**The spies captured it.** Since it is written “*they* captured its surrounding villages” with וילכדו ["*they* captured"] in the plural form, rather than וילכד ["*he* captured"] in the singular form, as it does shortly where it is written ויורש ["and *he* inherited"] in the singular. Rather [this implies that] the spies captured the surrounding villages.
 
 
 ###### Siftei Chakhamim, Numbers 21:34:1
@@ -19819,7 +19819,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **קבלתי ממנו לברך אותם.** הודיענו בזה כי ברך אינו דבק עם ודבר ולא יקימנו הסמוך לו, אלא עם מאמר מה דבר ה'. ואמר קבלתי במקום לקחתי שהרי לא לקח ממנו כפי לקיחה בכל מקום, ולהיות מלת ברך מקור הוסיף למ"ד כי המקור בכל מקום יצטרך לשימוש אותיות בכל"ם, ולהורות ממי קבל הברכות הוסיף מלת ממנו, ולהורות למי יברך הוסיף מלת אותם:
 
 
-**I have received instructions from Him to bless them.** With this Rashi informs us that “to bless” is not a continuation of “or speak and not fulfill it” which comes before (v. 19). Rather, it is associated with the statement “what did Hashem say” (v. 17). Rashi says קבלתי ["I have received"] instead of לקחתי [lit. "I have taken"], for he had not taken [anything] from him in the normal sense. Since the word ברך is a verb root Rashi adds a *lamed* because a verb root normally takes one of the letters *beis,* *kaf,* *lamed* or *mem.* In order to indicate from whom he received the [the instructions to] bless Rashi adds the word “from Him” and to indicate whom he should bless, he added the word “them”.
+**I have received instructions from Him to bless them.** With this Rashi informs us that “to bless” is not a continuation of “or speak and not fulfill it” which comes before (v. 19). Rather, it is associated with the statement “what did Hashem say” (v. 17). Rashi says קבלתי ["I have received"] instead of לקחתי [lit. "I have taken"], for he had not taken [anything] from him in the normal sense. Since the word ברך is a verb root Rashi adds a *lamed* because a verb root normally takes one of the letters *beis, kaf, lamed* or *mem.* In order to indicate from whom he received the [the instructions to] bless Rashi adds the word “from Him” and to indicate whom he should bless, he added the word “them”.
 
 
 ###### Siftei Chakhamim, Numbers 23:20:2
@@ -20105,7 +20105,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **בתוקף ורום שלו יאכל.** ואין כוונת המקרא הזה, האל שהוציאו ממצרים תוקפו כתוקף רום וגובה שלו, ואמר ובאותו תוקף ורום שלו יאכלו ישראל ע"א שהם צריו ועצמותיהם של ע"א יגרם, שלא בא הכתוב להודיע כחו של הקב"ה שהרי כבר אמר למעלה. ועוד שישאר מאמר יאכל גוים צריו בלתי נקשר לא לפניו ולא לאחריו, וא"כ יהי' פירושו של קרא הכי, האל שהוציאו ממצרים תוקפו כתוקף רום וגובה שלו, ועם אותו התוקף ורום שלו יאכל ישראל, והוסיף מלת את וה"א הידיעה על מלת ע"א ואמר את הע"א, כי עם זה יובן שיהיו הע"א נאכלים ולא אוכלים. והוסיף מלת שהם כי עם זה תהי' מלת צריו ביאור למלת גוים. ועוד הוסיף מלת של צרים להורות אותם שהם צריו יגרם ולא כל הע"א בכלל, לכן אמר צריו ולא צרים:
 
 
-**With his power and exaltedness, shall consume.** The intention of this verse is not to say that the God who brought them out of Egypt has power like His [own] exaltedness and loftiness, and that with this power and exaltedness Yisroel will consume the idolaters, who are His enemy, and crush their bones. For the verse does not come to inform of Hashem’s strength; for this was already mentioned above (23:22). Furthermore, it would leave the statement, “He will consume His enemy nations” without any reference, either before or after. Therefore, the explanation of the verse is as follows: Hashem, who took them out of Egypt, has power like His [own] exaltedness and loftiness, and with this power and exaltedness, Yisroel will consume. Rashi adds the word את [which denotes the object] and the *hei* denoting the definite article to the word גוים ["nations"] saying את הגוים ["*the* nations"] because with this it is understood that the nations will be consumed, not that they will consume [Yisroel]. He also adds the word שהם ["who"] because with this the word צריו ["his oppressors"] is an explanation of the word גוים ["nations"]. Furthermore, he adds של צרים ["of the oppressors" to the comment “their bones”] to indicate that those who are their oppressors will be crushed, but not all of the nations. This is why it states צריו ["*his*oppressors"] rather than צרים ["*the* oppressors"].
+**With his power and exaltedness, shall consume.** The intention of this verse is not to say that the God who brought them out of Egypt has power like His [own] exaltedness and loftiness, and that with this power and exaltedness Yisroel will consume the idolaters, who are His enemy, and crush their bones. For the verse does not come to inform of Hashem’s strength; for this was already mentioned above (23:22). Furthermore, it would leave the statement, “He will consume His enemy nations” without any reference, either before or after. Therefore, the explanation of the verse is as follows: Hashem, who took them out of Egypt, has power like His [own] exaltedness and loftiness, and with this power and exaltedness, Yisroel will consume. Rashi adds the word את [which denotes the object] and the *hei* denoting the definite article to the word גוים ["nations"] saying את הגוים ["*the* nations"] because with this it is understood that the nations will be consumed, not that they will consume [Yisroel]. He also adds the word שהם ["who"] because with this the word צריו ["his oppressors"] is an explanation of the word גוים ["nations"]. Furthermore, he adds של צרים ["of the oppressors" to the comment “their bones”] to indicate that those who are their oppressors will be crushed, but not all of the nations. This is why it states צריו ["*his* oppressors"] rather than צרים ["*the* oppressors"].
 
 
 ###### Siftei Chakhamim, Numbers 24:8:2
@@ -20516,7 +20516,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **שתהא לו לברית שלום.** ק"ל למה כתיב בריתי, הל"ל את ברית שלום. ומתרץ בריתי שאני נותן לו תהא לו לברית שלום, ומ"ה לא נכתב בקרא ברית שלום, שלא יהא מלת שלום דבקות אלא הוא כמו מקרא קצר, וכמו שפירש"י ז"ל. והרא"ם פי' הוסיף מלת שתהא לו לברית שלום ולא הספיק במלת הנני נותן לו הכתוב לעיל, מפני שכתוב אחריו והיתה לו ברית כהונת עולם, שלא הספיק לו מלת נותן לו ומלת בריתי הכתובים לעיל, יחוייב שיהא גם לגבי שלום כמותו שפירושו הנני נותן לו את בריתי שתהא לו לברית שלום ולברית כהונת עולם, והוסיף למ"ד במלת שלום להורות על בעבור הצריך לו להורות שהברית הזאת בעבור שלום ובעבור כהנת עולם, ואחר שגלה זה בשלום אין צריך לגלותו בכהנת עולם. עכ"ל:
 
 
-**To be a covenant of peace for him.** Rashi is answering the question: Why it is written “*My* covenant”? Instead it should have written, “A covenant of peace.” He answers that [it was termed] “My covenant” because I am giving it to him to be a covenant of peace for him. Therefore, the verse did not write “a covenant of peace” so that the word “peace” would not be considered the content of the covenant [describing the covenant as one of peace], rather it is as if the verse is abbreviated, as Rashi explains [that “I give him My covenant *to be a covenant* of**peace”]. *Re’m* explains that Rashi added the words, “To be a covenant of peace for him” rather than settling for the words “I give him” which were written in the verse, because afterwards it is written (v. 13), “It shall be for him … a covenant of eternal *kehunah.*” There the words “give him” and “My covenant” from our verse are insufficient [meaning that the “covenant of eternal *kehunah*” was in addition to the covenant already mentioned]. Thus, the same is true regarding the word “peace” and the verse means “I give him My covenant *to be a covenant* of peace for him *and as* a covenant of eternal *kehunah.*” Rashi adds the letter *lamed* to the word שלום [saying לברית שלום, lit. "*as* a covenant of peace"] to show the connotation of being *for* [something], indicating that this covenant was *for* peace and *for* an eternal *kehunah.* However, once Rashi had explained this regarding “peace” there was no need to do so for “eternal *kehunah.*”
+**To be a covenant of peace for him.** Rashi is answering the question: Why it is written “*My* covenant”? Instead it should have written, “A covenant of peace.” He answers that [it was termed] “My covenant” because I am giving it to him to be a covenant of peace for him. Therefore, the verse did not write “a covenant of peace” so that the word “peace” would not be considered the content of the covenant [describing the covenant as one of peace], rather it is as if the verse is abbreviated, as Rashi explains [that “I give him My covenant *to be a covenant* of peace”]. *Re’m* explains that Rashi added the words, “To be a covenant of peace for him” rather than settling for the words “I give him” which were written in the verse, because afterwards it is written (v. 13), “It shall be for him … a covenant of eternal *kehunah.*” There the words “give him” and “My covenant” from our verse are insufficient [meaning that the “covenant of eternal *kehunah*” was in addition to the covenant already mentioned]. Thus, the same is true regarding the word “peace” and the verse means “I give him My covenant *to be a covenant* of peace for him *and as* a covenant of eternal *kehunah.*” Rashi adds the letter *lamed* to the word שלום [saying לברית שלום, lit. "*as* a covenant of peace"] to show the connotation of being *for* [something], indicating that this covenant was *for* peace and *for* an eternal *kehunah.* However, once Rashi had explained this regarding “peace” there was no need to do so for “eternal *kehunah.*”
 
 
 ###### Siftei Chakhamim, Numbers 25:12:2
@@ -21426,7 +21426,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **ד"א שלא תעשה לו כדרך שאתה עושה לי.** דלטעם ראשון קשה לל"ל ואשר יוציאם, מה זכות צריך לגבי הוצאה בשלמא גבי הבאה צריך זכות שלא יפקד מהם, ל"פ ד"א וכו' ולפי' ד"א קשה, דואשר יוציאם וכו' לא יהיה דומה לאשר יצא לפניהם דעיקר תפילתו הוא בשביל העם, ואשר יוציאם פירושו הוא בשביל טובת המנהיג היה תפילתו, ולפי וי"ו העיטוף דואשר יוציאם דמשמע דכל תפילתו ודבריו היה לטובת ישראל, לכן פי' גם טעם ראשון. ודו"ק:
 
 
-**Another interpretation [of “and bring them in”]: That You will not treat him in the way You treat me.** According to the first reason there is the difficulty as to why it states, “And who will lead them out” for what merit is needed for leading out? It is understandable that to bring them in requires merit that they not perish, [but regarding leading them out there is a difficulty]. Therefore Rashi brings the other interpretation. And according to the second interpretation there is the difficulty that, “Who would lead them out” is not the same as, “Who will go forth before them.” There, his main prayer was for the people, while, “Who would lead them out” is explained as his prayer for the benefit of the leader. Since the *vav* conjunctive in ואשר יוציאם ["*and*who would lead them out"] implies that his prayers were [*also*] entirely for the benefit of Yisroel, Rashi also brings the first reason.
+**Another interpretation [of “and bring them in”]: That You will not treat him in the way You treat me.** According to the first reason there is the difficulty as to why it states, “And who will lead them out” for what merit is needed for leading out? It is understandable that to bring them in requires merit that they not perish, [but regarding leading them out there is a difficulty]. Therefore Rashi brings the other interpretation. And according to the second interpretation there is the difficulty that, “Who would lead them out” is not the same as, “Who will go forth before them.” There, his main prayer was for the people, while, “Who would lead them out” is explained as his prayer for the benefit of the leader. Since the *vav* conjunctive in ואשר יוציאם ["*and* who would lead them out"] implies that his prayers were [*also*] entirely for the benefit of Yisroel, Rashi also brings the first reason.
 
 
 ###### Siftei Chakhamim, Numbers 27:18:1
@@ -22358,7 +22358,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **כאילו עומד כו'.** ר"ל למה לא כתיב נקמת ישראל:
 
 
-**It is as if he stands…**Rashi wishes to answer the question: Why is it not written “revenge of Yisroel”?
+**It is as if he stands…** Rashi wishes to answer the question: Why is it not written “revenge of Yisroel”?
 
 
 ###### Siftei Chakhamim, Numbers 31:4:1
@@ -22633,7 +22633,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **מטבילו ודיו.** והא דנקט טבילה בלשון העברה ולא אמר ל' הבאה, כמו במים יובא וטמא עד הערב. י"ל מפני שאמר לעיל דתעבירו באש שאין פירוש מלשון העברה אלא לשון הבאה באש, ה"ה תעבירו דהכא פי' נמי לשון הבאה, והוא טבילה. וכיון שצריך טבילה צריך להסיר ממנו כל דבר הנדבק בו בכלי כדי שלא יהא בו דבר החוצץ בטבילה, כדכתיב אך את הזהב וכו':
 
 
-**Immerse them and it is sufficient.**[One might ask:] Why did the Torah refer to immersion using the term of “passing” instead of “bringing” as in “it shall be *brought* into water and remain contaminated until evening” (Vayikra 11:32)? The answer is that since it said above, “You must pass through fire,” which does not mean that it was passed through fire, rather it was brought on the fire, the same is true for “passing” here, that it too is in the sense of being brought, and refers to immersion. Now that immersion is required, one must remove any substance that adhered to the utensil, so that there will not be any interposition during immersion as it is written, “Only the gold…” (v. 22).
+**Immerse them and it is sufficient.** [One might ask:] Why did the Torah refer to immersion using the term of “passing” instead of “bringing” as in “it shall be *brought* into water and remain contaminated until evening” (Vayikra 11:32)? The answer is that since it said above, “You must pass through fire,” which does not mean that it was passed through fire, rather it was brought on the fire, the same is true for “passing” here, that it too is in the sense of being brought, and refers to immersion. Now that immersion is required, one must remove any substance that adhered to the utensil, so that there will not be any interposition during immersion as it is written, “Only the gold…” (v. 22).
 
 
 ###### Siftei Chakhamim, Numbers 31:26:1
@@ -22842,7 +22842,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **להיות ערי מבצר כו'.** לא כפי מצבו שמורה שכל אלה הערים הנזכרים היו ערי מבצר וגדרות צאן דאם כן מאי ויבנו דקאמר, הא כבר בנויים ועומדים:
 
 
-**To serve as fortified cities…**Not that this was the reality, and the verse indicates that each of the cities mentioned were fortified and having pens for sheep, for if so, what is meant by “[the sons of Gad] built up” (v. 34) — surely they would had already been built.
+**To serve as fortified cities…** Not that this was the reality, and the verse indicates that each of the cities mentioned were fortified and having pens for sheep, for if so, what is meant by “[the sons of Gad] built up” (v. 34) — surely they would had already been built.
 
 
 ###### Siftei Chakhamim, Numbers 32:38:1
@@ -23720,7 +23720,7 @@ Marital tie (זיקת**) with a husband.** זיקת is an expression of tying. T
 **היתה שכינה מתלבטת בשבילכם כו'.** מתלבטת פירוש ממהרת:
 
 
-The Shechina**attempted for your good to hasten, etc.** The term מתלבטת means to hasten.
+The Shechina **attempted for your good to hasten, etc.** The term מתלבטת means to hasten.
 
 
 ###### Siftei Chakhamim, Deuteronomy 1:2:3
@@ -23841,7 +23841,7 @@ The Shechina**attempted for your good to hasten, etc.** The term מתלבטת me
 **התחיל כמו כו'.** עיין בפרשת וירא (בראשית יח לא):
 
 
-[The word הואיל**means] he began, etc.** See Rashi’s commentary in Parshas Vayeira (Bereishis 18:31).
+[The word הואיל **means] he began, etc.** See Rashi’s commentary in Parshas Vayeira (Bereishis 18:31).
 
 
 ###### Siftei Chakhamim, Deuteronomy 1:5:2
@@ -24127,7 +24127,7 @@ Enwrapped in his talis**, etc.** This is the custom of judges.
 **חסר יו"ד למד כו'.** לשון אשמה. ואע"פ שהל"ל ואשמכם בראשיכם, לפי שכל הפרשה היא לנוכח, אע"פ כן אין משיבין על הדרש. [הרא"ם]: והא דמהפך רש"י ומפרש בראשיכם קודם ואשמם, משום דלפי סדר הקרא משמע להיפך מפירוש רש"י, דמשמע אשמת הדיינים הוא על ראשיכם, דהיינו ישראל, דאם לא כן הל"ל ואשמם בראשם. לכן הוכרח רש"י לפרש בתחלה מלת בראשיכם שתהיו נוהגים בהם כבוד, ואחר כך מפרש מלת ואשמם. והוא סיגנון רש"י כמו והשתא אתי שפיר:
 
 
-The word אשמם**lacks the letter yud, etc.** The word אשמם is an expression of אשמה (guilt). Although it should have said, “*Your* guilt (ואשמכם) is placed upon your heads,” since this whole section is in the second person, nevertheless, we do not question an exegesis (*Re”m). The reason why Rashi reverses the order and explains בראשיכם (leaders over you) before ואשמם (and designated them) is because: According to the manner in which the verse is written, it implies the opposite of Rashi’s explanation, that the guilt of the judges is placed on your heads — referring to the people’s heads. Otherwise, the verse should have said ואשמם בראשם (and their guilt is placed upon their heads). Therefore, Rashi first had to explain the word בראשיכם “that you will conduct yourselves with them with respect.” Then afterwards he explains the word ואשמם. It is as if Rashi is saying, “and now this verse is understandable.”*
+The word אשמם **lacks the letter yud, etc.** The word אשמם is an expression of אשמה (guilt). Although it should have said, “*Your* guilt (ואשמכם) is placed upon your heads,” since this whole section is in the second person, nevertheless, we do not question an exegesis (*Re”m). The reason why Rashi reverses the order and explains בראשיכם (leaders over you) before ואשמם (and designated them) is because: According to the manner in which the verse is written, it implies the opposite of Rashi’s explanation, that the guilt of the judges is placed on your heads — referring to the people’s heads. Otherwise, the verse should have said ואשמם בראשם (and their guilt is placed upon their heads). Therefore, Rashi first had to explain the word בראשיכם “that you will conduct yourselves with them with respect.” Then afterwards he explains the word ואשמם. It is as if Rashi is saying, “and now this verse is understandable.”*
 
 
 ###### Siftei Chakhamim, Deuteronomy 1:14:1
@@ -24201,7 +24201,7 @@ The word אשמם**lacks the letter yud, etc.** The word אשמם is an expressi
 [https://torahapp.org/share/book/Siftei%20Chakhamim/s/Deuteronomy/r/1:16:1](https://torahapp.org/share/book/Siftei%20Chakhamim/s/Deuteronomy/r/1:16:1)
 
 
-**הוו מתונים בדין כו'.**מדכתיב ואצוה את שופטיכם, שופטיכם מאן דכר שמייהו, ראשים הל"ל. אלא למדרש אתי, כלומר שצויתים על דבר המשפט להיות מתונים בדין. והרא"ם פירש דמשמוע בין אחיכם מפיק ליה, דבושפטתם צדק בין איש ובין גרו סגי, אלא ללמד הוו מתונים בדין, שתהיו שומעים בין אחיכם להבין דבריהם היטיב, שאם בא דין לפניך וכו':
+**הוו מתונים בדין כו'.** מדכתיב ואצוה את שופטיכם, שופטיכם מאן דכר שמייהו, ראשים הל"ל. אלא למדרש אתי, כלומר שצויתים על דבר המשפט להיות מתונים בדין. והרא"ם פירש דמשמוע בין אחיכם מפיק ליה, דבושפטתם צדק בין איש ובין גרו סגי, אלא ללמד הוו מתונים בדין, שתהיו שומעים בין אחיכם להבין דבריהם היטיב, שאם בא דין לפניך וכו':
 
 
 **Act with patience in judging, etc.** It is written, “I commanded your judges,” but there has not been any previous mention of judges! It should say, “leaders.” Rather, “judges,” is intended for an exegesis. The verse should be interpreted as, “I commanded you regarding matters of judgment to act with patience.” However, *Re”m* explains that this is derived from, “between your brothers.” It would have been sufficient to say, “And you are to judge right between a man and his complainant.” Rather, “between your brothers,” is intended to teach us to act with patience in judging — to listen between your brothers and understand their statements well, so that if certain litigation is brought before you, etc.
@@ -24545,7 +24545,7 @@ The word אשמם**lacks the letter yud, etc.** The word אשמם is an expressi
 **כמו להראותכם כו'.** שפת"ח שתחת הלמ"ד משלים חסרון הה"א:
 
 
-The word לראתכם**is the same as להראתכם, etc.** The *pasach* vowel under the ל is a substitute for the missing ה.
+The word לראתכם **is the same as להראתכם, etc.** The *pasach* vowel under the ל is a substitute for the missing ה.
 
 
 ###### Siftei Chakhamim, Deuteronomy 1:36:1
@@ -24820,7 +24820,7 @@ The word לראתכם**is the same as להראתכם, etc.** The *pasach* vowel 
 **לא נאמר בפרשה וידבר אלא ויאמר.** הכי פירושו, לא נאמר וידבר בלשון חיבה שלא נאמר וידבר אלי כמו שכתוב הכא אלא וידבר סתם שאינו לשון חיבה. [מצאתי בשם מהרי"ץ]: וא"ת והא בפ' בהעלותך (במדבר יב א) פירש"י על פסוק ותדבר מרים, דדיבור הוא לשון עז ואינו לשון חיבה, ואמירה הוי לשון חבה. וי"ל דכל מקום דכתיב וידבר ה', שם הוי', הוא דבור של חיבה. אף על פי שהוא עז הוא חיבה יתירה נודעת לו, ולא ויאמר ה' דמצינו לפרש ויאמר ה' על ידי שליח, כמו ויאמר ה' לה (בראשית כה כג) שפירושו על ידי שליח, וכמו ויאמר אל משה אני חותנך יתרו וגו' (שמות יח ו), וכמו ויאמר ליוסף הנה אביך חולה (בראשית מח א). לאפוקי לשון וידבר, הוא דבר של חיבה, פה אל פה, כדכתיב (במדבר יב ח) פה אל פה אדבר בו. אף על פי שלנביא אחר הוא לשון קשה, לגבי משה היה לשון חיבה, כמו שאמר הקב"ה (שם שם ז) לא כן עבדי משה וגו'. עיין בגמרא דתענית (ל:):
 
 
-The word וידבר**(He spoke) was not mentioned, only ויאמר (He said).** I.e., the term “He spoke” was not used affectionately, for “He spoke *to me*” is not mentioned, as it is here. Instead it only said, “He spoke,” which lacks affection (*Maharitz*). You might ask that, in Parshas Beha’aloscha (Bamidbar 12:1) regarding the verse, “Miriam spoke,” Rashi explains: “Spoke” implies harsh speech — not affection, whereas “said” implies affection. The answer is: Anywhere it is written, “*Adonoy* spoke,” with the Tetragrammaton, it implies affection. Though it is harsh, it implies affection towards Moshe. But not, “Adonoy *said*,” for this can mean, “Adonoy said *through a messenger*.” As in (Bereishis 25:23), “Adonoy said to her,” which was through a messenger. And also as in (Shemos 18:6), “And he said to Moshe, ‘I am your father-in-law Yisro, etc.’” And also as in (Bereishis 48:1), “He said to Yoseif, ‘Behold your father is ill’.” In contrast, “he spoke,” implies affection, for it means, “(to be speaking) face-to-face,” as it says (Bamidbar 12:8), “Face-to-face I speak to him.” Although to any other prophet it would imply harsh speech, regarding Moshe it implies affection, as Hashem said, (ibid. v. 7), “Not so is My servant Moshe, etc.” See Maseches Ta’anis (30b).
+The word וידבר **(He spoke) was not mentioned, only ויאמר (He said).** I.e., the term “He spoke” was not used affectionately, for “He spoke *to me*” is not mentioned, as it is here. Instead it only said, “He spoke,” which lacks affection (*Maharitz*). You might ask that, in Parshas Beha’aloscha (Bamidbar 12:1) regarding the verse, “Miriam spoke,” Rashi explains: “Spoke” implies harsh speech — not affection, whereas “said” implies affection. The answer is: Anywhere it is written, “*Adonoy* spoke,” with the Tetragrammaton, it implies affection. Though it is harsh, it implies affection towards Moshe. But not, “Adonoy *said*,” for this can mean, “Adonoy said *through a messenger*.” As in (Bereishis 25:23), “Adonoy said to her,” which was through a messenger. And also as in (Shemos 18:6), “And he said to Moshe, ‘I am your father-in-law Yisro, etc.’” And also as in (Bereishis 48:1), “He said to Yoseif, ‘Behold your father is ill’.” In contrast, “he spoke,” implies affection, for it means, “(to be speaking) face-to-face,” as it says (Bamidbar 12:8), “Face-to-face I speak to him.” Although to any other prophet it would imply harsh speech, regarding Moshe it implies affection, as Hashem said, (ibid. v. 7), “Not so is My servant Moshe, etc.” See Maseches Ta’anis (30b).
 
 
 ###### Siftei Chakhamim, Deuteronomy 2:23:1
@@ -24842,7 +24842,7 @@ The word וידבר**(He spoke) was not mentioned, only ויאמר (He said).** 
 **למד שעמדה חמה כו'.** דכתיב הכא אחל תת וגו' וכתיב התם גבי יהושע (יהושע י יב) וביום תת ה' וגו', מה התם עמדה חמה אף הכא עמדה חמה:
 
 
-**This teaches that the sun stood still, etc.** For it is written here, “I begin to*place*,” and it says regarding Yehoshua (Yehoshua 10:12), “On the day that Adonoy *placed*, etc.” Just as the sun stood still over there, so too here, the sun stood still.
+**This teaches that the sun stood still, etc.** For it is written here, “I begin to *place*,” and it says regarding Yehoshua (Yehoshua 10:12), “On the day that Adonoy *placed*, etc.” Just as the sun stood still over there, so too here, the sun stood still.
 
 
 ###### Siftei Chakhamim, Deuteronomy 2:26:1
@@ -24974,7 +24974,7 @@ It (בנו**) is written, etc.** Since בנו lacks the letter *yud*, it [means 
 **באמת עוג.** רצ"ל, לפי דאמרינן בגמרא (ברכות נד:) עוג עקר טורא בת תלתא פרסא, משמע דגדול מאוד היה, וכאן כתיב תשע אמות ארכה וארבע אמות רחבה באמת איש, ואי קאי באמת איש אכל אדם, נמצא שלא היה גובהו אלא ח' אמות, דהיינו שתי קומות של כל אדם ואמה יתירה, ואם כן היאך היה יכול לעקור ההר. לכך פירש באמת עוג:
 
 
-The amoh**of Og.** Rashi is answering the question: It says in Maseches Berachos (54b) that Og uprooted a mountain that was three *parsoh*squared, implying that Og was a great giant. Yet in the verse here it is written that his bed was only “nine *amos* long and four *amos* wide in a man’s *amoh.*”**If this refers to the *amoh* of the average man, then Og was only eight *amos* tall — twice as tall as an average person plus another *amoh*. If so, how then was he able to uproot a mountain? Therefore, Rashi explains: “The *amoh* of Og.”
+The amoh **of Og.** Rashi is answering the question: It says in Maseches Berachos (54b) that Og uprooted a mountain that was three *parsoh* squared, implying that Og was a great giant. Yet in the verse here it is written that his bed was only “nine *amos* long and four *amos* wide in a man’s *amoh.*” If this refers to the *amoh* of the average man, then Og was only eight *amos* tall — twice as tall as an average person plus another *amoh*. If so, how then was he able to uproot a mountain? Therefore, Rashi explains: “The *amoh* of Og.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 3:12:1
@@ -25062,7 +25062,7 @@ The amoh**of Og.** Rashi is answering the question: It says in Maseches Berachos
 **אין חנון בכל מקום כו'.** דאם לא כן הוה לי' למימר ואתפלל:
 
 
-The word חנון**everywhere signifies, etc.** Otherwise, it should have said ואתפלל (I prayed).
+The word חנון **everywhere signifies, etc.** Otherwise, it should have said ואתפלל (I prayed).
 
 
 ###### Siftei Chakhamim, Deuteronomy 3:23:2
@@ -25128,7 +25128,7 @@ The word חנון**everywhere signifies, etc.** Otherwise, it should have said �
 **זה אחד מג' מקומות כו'.** כתב הרא"ם צריך עיון, דבספרי חשיב ה' מקומות, ור' אלעזר בן עזרי' אומר בד' מקומות בקש משה וכו', והביא כולם, א"כ דברי רש"י דלא כמאן. ונ"ל הא דכתב רש"י הכא זה אחד מג' מקומות וכו', ר"ל שהתפלל משה עליהם ובקש מהקב"ה שימלא שאלותיו ושיודיענו אם יעשה שאלתו ובקשתו, כמו גבי מרים (במדבר יב יג) שבקש שירפא אותה מצרעתה, וכן גבי יפקוד ה' אלהי הרוחות (שם כז טו) בקש שירשו בניו אחריו גדולתו, וכמו שפירש רש"י שם, והכא התפלל שיעבור הירדן. אבל השנים האחרים שמביא שמה, דהיינו הא' (שמות ו יב) וידבר משה לפני ה' לאמר הודיעני אם אתה גואלם וכו', וכן (שם יז ד) ויצעק משה אל ה' לאמר וגו' מה אעשה לעם הזה וגו', שאמר משה הודיעני אם נופל אני בידם וכו', אותן שני דברים אינן אלא הודעה בעלמא, ולא בקשה ותפלה שימלא את שאלתו. וכן הוא בדברי רש"י אם תדקדק בלשונו הכא:
 
 
-**This is one of the three occasions, etc.** *Re”m* writes that Rashi is difficult to understand. For *Sifrei* lists five places, and Rabbi Elazar ben Azaria mentions four occasions where Moshe said, etc., and they are all listed explicitly. If so, Rashi’s words do not match either opinion. But it seems to me [the answer is]: Rashi’s commentary, “This is one of the three occasions, etc.,” means that Moshe prayed for these things and requested for the Almighty to fulfill his request and to make known to him if his request will be fulfilled. Such as regarding Miriam (Bamidbar 12:13) where Moshe requested she should be healed from *tzara’as*. Also regarding (Ibid. 27:15), “Almighty, appoint etc.,” where Moshe requested that his sons inherit his position of leadership — as Rashi explains there. And also here, Moshe is praying to cross the Yardein. But the other two occasions quoted in *Sifrei*are different. “Moshe spoke before Adonoy saying, etc. (Shmos 6:12),” where Moshe requested to know if You would redeem them, etc. And also, when “Moshe cried out to Adonoy saying ‘What shall I do to this people,’, etc. (Ibid. 17:4),” where Moshe requested to know if he would fall into their hands, etc. These two occasions were only a request to be *informed*, but not a *request and prayer* for the Almighty to fulfill what he is asking for. This answer can be found here in Rashi’s words, if you read the text carefully.
+**This is one of the three occasions, etc.** *Re”m* writes that Rashi is difficult to understand. For *Sifrei* lists five places, and Rabbi Elazar ben Azaria mentions four occasions where Moshe said, etc., and they are all listed explicitly. If so, Rashi’s words do not match either opinion. But it seems to me [the answer is]: Rashi’s commentary, “This is one of the three occasions, etc.,” means that Moshe prayed for these things and requested for the Almighty to fulfill his request and to make known to him if his request will be fulfilled. Such as regarding Miriam (Bamidbar 12:13) where Moshe requested she should be healed from *tzara’as*. Also regarding (Ibid. 27:15), “Almighty, appoint etc.,” where Moshe requested that his sons inherit his position of leadership — as Rashi explains there. And also here, Moshe is praying to cross the Yardein. But the other two occasions quoted in *Sifrei* are different. “Moshe spoke before Adonoy saying, etc. (Shmos 6:12),” where Moshe requested to know if You would redeem them, etc. And also, when “Moshe cried out to Adonoy saying ‘What shall I do to this people,’, etc. (Ibid. 17:4),” where Moshe requested to know if he would fall into their hands, etc. These two occasions were only a request to be *informed*, but not a *request and prayer* for the Almighty to fulfill what he is asking for. This answer can be found here in Rashi’s words, if you read the text carefully.
 
 
 ###### Siftei Chakhamim, Deuteronomy 3:24:1
@@ -25227,7 +25227,7 @@ The word חנון**everywhere signifies, etc.** Otherwise, it should have said �
 **אין נא אלא לשון בקשה.** כלומר נא האמור כאן. אבל שאר נא שבתורה פי' עתה:
 
 
-The word נא**is a term denoting a request.** I.e., pertaining to the word נא appearing here. But [where it appears] elsewhere in the Torah it means, “now.”
+The word נא **is a term denoting a request.** I.e., pertaining to the word נא appearing here. But [where it appears] elsewhere in the Torah it means, “now.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 3:25:2
@@ -25249,7 +25249,7 @@ The word נא**is a term denoting a request.** I.e., pertaining to the word נא
 **זה בית המקדש.** למה נקרא בית המקדש לבנון, משום דמלבן האדם מן העבירות:
 
 
-**A reference to the Bais HaMikdosh.** Why is the *Bais HaMikdosh* called, “Levanon”? Because it whitens (*m’labein*i.e., cleanses) a person of his sins.
+**A reference to the Bais HaMikdosh.** Why is the *Bais HaMikdosh* called, “Levanon”? Because it whitens (*m’labein* i.e., cleanses) a person of his sins.
 
 
 ###### Siftei Chakhamim, Deuteronomy 3:26:1
@@ -25546,7 +25546,7 @@ It [the word קם**] is written [without the vov], etc.** In other words: [The d
 **שמונה מאות וחמשים ושתים שנה כו'.** דכתיב גבי בנין בית ראשון, (מ"א ו א) ויהי בשמונים שנה וארבע מאות שנה וגו', ועמידת בית ראשון היה ת"י שנה, צא מהן ארבעים שנה שהיו במדבר דאף הם היו במנין, דהקרא מונה מיציאת מצרים, ונמצא שלא היו בארץ אלא תת"ן שנה, ולא הגיע למספר ונושנתם וכדפרש"י:
 
 
-**Eight hundred and fifty-two years etc.** It is written regarding the building of the first *Beis Hamikdosh* (Melochim I, 6:1), “And it was in the four hundred and eightieth year, etc,” and the first *Beis Hamikdosh*stood for 410 years [for a total of 890 years until the first exile]. Subtract from them the forty years that the Jewish People were in the wilderness which is included in the total, because the verse counts the time of leaving Egypt. We find that they were in the Land for only 850 years. They did not reach 852 years, the numerical value of ונושנתם, as Rashi explains.
+**Eight hundred and fifty-two years etc.** It is written regarding the building of the first *Beis Hamikdosh* (Melochim I, 6:1), “And it was in the four hundred and eightieth year, etc,” and the first *Beis Hamikdosh* stood for 410 years [for a total of 890 years until the first exile]. Subtract from them the forty years that the Jewish People were in the wilderness which is included in the total, because the verse counts the time of leaving Egypt. We find that they were in the Land for only 850 years. They did not reach 852 years, the numerical value of ונושנתם, as Rashi explains.
 
 
 ###### Siftei Chakhamim, Deuteronomy 4:25:2
@@ -25601,7 +25601,7 @@ It [the word קם**] is written [without the vov], etc.** In other words: [The d
 **שלא ננקד ארפנו כו'.** שו"א תחת האל"ף ופת"ח תחת הרי"ש, דהוי רפואה. אבל השתא דנקוד ארפנו בפת"ח תחת האל"ף ושו"א תחת הרי"ש, לשון רפיון הוא:
 
 
-The word ארפנו**[arpenu] is not vocalized ארפנו [erpenu], etc.** I.e., the word ארפנו should not be vocalized with a *shva*under the *aleph*, and a *patach* under the *reish*, it would be a form of the word, “heal (רפא).” But now that ארפנו is vocalized with a *patach* under the *aleph* and a *shva under the reish, it is a form of the word, “weaken (רפה).”*
+The word ארפנו **[arpenu] is not vocalized ארפנו [erpenu], etc.** I.e., the word ארפנו should not be vocalized with a *shva* under the *aleph*, and a *patach* under the *reish*, it would be a form of the word, “heal (רפא).” But now that ארפנו is vocalized with a *patach* under the *aleph* and a *shva under the reish, it is a form of the word, “weaken (רפה).”*
 
 
 ###### Siftei Chakhamim, Deuteronomy 4:31:3
@@ -25678,7 +25678,7 @@ Regarding the height of Adam **etc.** For it is written, “That Hashem created 
 **כתרגומו איתחזיתא וכו'.** פירוש נראית, שאין פירושו כמו הראית. שאם כן היה תרגומו אחזית, לא איתחזיתא:
 
 
-The word הראת**according to Targum Unkelos means “You were shown”, etc.** I.e., the word הראת means, “you were shown,” rather than, “you showed.” Otherwise, the Targum should say אחזית (you showed) instead of איתחזיתא.
+The word הראת **according to Targum Unkelos means “You were shown”, etc.** I.e., the word הראת means, “you were shown,” rather than, “you showed.” Otherwise, the Targum should say אחזית (you showed) instead of איתחזיתא.
 
 
 ###### Siftei Chakhamim, Deuteronomy 4:37:1
@@ -25744,7 +25744,7 @@ The word הראת**according to Targum Unkelos means “You were shown”, etc.*
 **נקודה רי"ש בחטף.** רצונו לומר בשו"א הנקראת חטף:
 
 
-The letter reish**is vocalized with a chataf.** I.e., it is vocalized with a *sheva*, which is called a *chataf*.
+The letter reish **is vocalized with a chataf.** I.e., it is vocalized with a *sheva*, which is called a *chataf*.
 
 
 ###### Siftei Chakhamim, Deuteronomy 4:45:1
@@ -25788,7 +25788,7 @@ The letter reish**is vocalized with a chataf.** I.e., it is vocalized with a *sh
 **מוסב על דבר ה' כו'.** דאיך יתכן לומר דקאי לאמר אדלפניו, ולא עליתם בהר לאמר, דמה היה להם לאמר בהר. אלא שהפסיק הכתוב בין מתוך האש למלת לאמר, כדי שיודיע שאני הסרסור בין ה' וביניכם, מפני שיראתם מפני האש ולא יכולתם לעלות בהר:
 
 
-[The word לאמר**(saying)] is connected with, “Adonoy spoke etc.”** For how could it be that, “Saying,” is connected to the phrase that immediately precedes it, “and did not go up on the mountain saying”? For what did they have to say on the mountain? Rather, the verse interrupts between [the phrases], “from within the fire,” and, “saying.” This is to emphasize that I [Moshe] was the agent between Hashem and you, because you were afraid of the fire and did not go up on the mountain.
+[The word לאמר **(saying)] is connected with, “Adonoy spoke etc.”** For how could it be that, “Saying,” is connected to the phrase that immediately precedes it, “and did not go up on the mountain saying”? For what did they have to say on the mountain? Rather, the verse interrupts between [the phrases], “from within the fire,” and, “saying.” This is to emphasize that I [Moshe] was the agent between Hashem and you, because you were afraid of the fire and did not go up on the mountain.
 
 
 ###### Siftei Chakhamim, Deuteronomy 5:7:1
@@ -25821,7 +25821,7 @@ The letter reish**is vocalized with a chataf.** I.e., it is vocalized with a *sh
 **קודם מתן תורה במרה.** מדכתיב בפרשה זו (לעיל ד מה) אלה החקים וגו' דמשמע שנאמרו י' דברות כאן כאשר נאמרו שם, וא"כ איך הוסיף משה בדברות כאשר צוך וגו'. וכן פירש"י פרק ד' מיתות (סנהדרין נו:) וזה לשונו, והא ליכא למימר דמשה הוה אמר להו בערבות מואב כאשר צוך בסיני, דמשה לאו מאליו היה שונה להם משנה תורה ומזהירם על מצותיה, אלא כמו שקבלה הוא, היה חוזר ומגיד להם, וכל מה שכתוב בדברות האחרונות הי' כתוב בלוחות, וכן שמע מסיני, עכ"ל. ועיין בתוס' פרק ר' עקיבא (שבת פז:) דהקשו וא"ת ודילמא כאשר צוך וגו' קאי אפרשת המן, דאף התם (שמות טז כג) צוה על השבת. וי"ל לקמן (פסוק טז) גבי כיבוד אב ואם גם כן כתיב כאשר צוך וגו', והתם ע"כ אין לומר כאשר צוך גבי מן, דהא התם לא הזהיר על כיבוד אב ואם, אף כאשר צוך דגבי שבת לא קאי על אזהרת מן. עכ"ל:
 
 
-**Before the giving of the Torah at Marah.** The verse (above 4:45), “These are the statutes, etc.,” implies that the Ten Commandments here were said exactly the same as they were said above. If so, how could Moshe add here, “As Adonoy commanded you, etc.”? [Therefore, it cannot refer to the first Ten Commandments, but it must refer to Marah.]. Rashi explains likewise in Maseches Sanhedrin 56b: Moshe could not have said, “As Adonoy commanded you *at Sinai*” in the plains of Moav. For Moshe did not repeat the *Mishnah Torah*and warn about its commandments of his own accord. Rather, he repeated them just as he had received them. And whatever was written in the repetition of the Ten Commandments was written on the Tablets, and was heard at Sinai. See further in Tosefos (Maseches Shabbos 87b) where a difficulty is raised: Perhaps “As Adonoy commanded, etc.,” refers to the manna (Shmos 16:23) where Hashem also commanded them regarding Shabbos. The answer is: Regarding honoring one’s father and mother it is also written (v.16), “as Adonoy commanded, etc,” which cannot refer to the manna. For regarding the manna, Hashem did not command them about honoring one’s father and mother. Therefore, “as Adonoy commanded” mentioned regarding Shabbos also does not refer to the manna.
+**Before the giving of the Torah at Marah.** The verse (above 4:45), “These are the statutes, etc.,” implies that the Ten Commandments here were said exactly the same as they were said above. If so, how could Moshe add here, “As Adonoy commanded you, etc.”? [Therefore, it cannot refer to the first Ten Commandments, but it must refer to Marah.]. Rashi explains likewise in Maseches Sanhedrin 56b: Moshe could not have said, “As Adonoy commanded you *at Sinai*” in the plains of Moav. For Moshe did not repeat the *Mishnah Torah* and warn about its commandments of his own accord. Rather, he repeated them just as he had received them. And whatever was written in the repetition of the Ten Commandments was written on the Tablets, and was heard at Sinai. See further in Tosefos (Maseches Shabbos 87b) where a difficulty is raised: Perhaps “As Adonoy commanded, etc.,” refers to the manna (Shmos 16:23) where Hashem also commanded them regarding Shabbos. The answer is: Regarding honoring one’s father and mother it is also written (v.16), “as Adonoy commanded, etc,” which cannot refer to the manna. For regarding the manna, Hashem did not command them about honoring one’s father and mother. Therefore, “as Adonoy commanded” mentioned regarding Shabbos also does not refer to the manna.
 
 
 ###### Siftei Chakhamim, Deuteronomy 5:15:1
@@ -25843,7 +25843,7 @@ The letter reish**is vocalized with a chataf.** I.e., it is vocalized with a *sh
 **אין לשון ניאוף כו'.** וא"ת ל"ל לרש"י לפרש זה יותר מכל עשר הדברות. וי"ל דקשה לרש"י וי"ו דולא תנאף ל"ל. ומתרץ אין ניאוף אלא באשת איש. ומוסיף על ענין ראשון על לא תרצח, כלומר הזהר במצוה זו דלא תרצח, ובזה תפרוש מהרבה עבירות. חדא דלא תנאף, כי יעלה על דעתו שמא הבעל לא יתן לו אשתו, ובזה יבא לידי רציחה וכן כולם. ועיין בקיצור מזרחי ישוב אחר על זה:
 
 
-The term נאוף**(adultery), etc.** You might ask: Why does Rashi explain this [commandment] more than the other Ten Commandments? The answer is that Rashi is answering the question: Why is the letter *vov*in ולא תנאף necessary? Rashi answers: The term “adultery” is applicable only in reference to a married woman. Additionally, the *vov* indicates that “do not commit adultery” is a continuation of the preceding matter, “Do not murder.” In other words: Be careful with the commandment, “Do not murder,” and through this you will distance yourself from many other transgressions. One [such transgression] is, “Do not commit adultery.” For one [who wishes to commit adultery] will think, “perhaps the husband will not hand over his wife,” and because of this he may commit murder. So too with all [the commandments] mentioned afterwards. See *Kitzur Mizrachi for a different explanation.*
+The term נאוף **(adultery), etc.** You might ask: Why does Rashi explain this [commandment] more than the other Ten Commandments? The answer is that Rashi is answering the question: Why is the letter *vov* in ולא תנאף necessary? Rashi answers: The term “adultery” is applicable only in reference to a married woman. Additionally, the *vov* indicates that “do not commit adultery” is a continuation of the preceding matter, “Do not murder.” In other words: Be careful with the commandment, “Do not murder,” and through this you will distance yourself from many other transgressions. One [such transgression] is, “Do not commit adultery.” For one [who wishes to commit adultery] will think, “perhaps the husband will not hand over his wife,” and because of this he may commit murder. So too with all [the commandments] mentioned afterwards. See *Kitzur Mizrachi for a different explanation.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 5:18:1
@@ -26052,7 +26052,7 @@ The term נאוף**(adultery), etc.** You might ask: Why does Rashi explain this
 **ועל שם מנין פרשיותיהם נקראו טוטפות כו'.** ר"ל דדומה כאילו כתיב שני פעמים שנים. טט פירוש שנים הוא:
 
 
-It is due to the number of Scriptural sections [contained in them] that they are called totafos,**etc.** I.e., it is as if the word, “two,” is written twice. The word טט means “two.”
+It is due to the number of Scriptural sections [contained in them] that they are called totafos, **etc.** I.e., it is as if the word, “two,” is written twice. The word טט means “two.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 6:8:2
@@ -26063,7 +26063,7 @@ It is due to the number of Scriptural sections [contained in them] that they are
 **טט בכתפי שתים.** דבכתפי כשרוצין לדבר שנים אומרים טט:
 
 
-For טט**in Coptic language means two.** In the Coptic language when they wish to say, “two,” they say טט.
+For טט **in Coptic language means two.** In the Coptic language when they wish to say, “two,” they say טט.
 
 
 ###### Siftei Chakhamim, Deuteronomy 6:8:3
@@ -26074,7 +26074,7 @@ For טט**in Coptic language means two.** In the Coptic language when they wish 
 **פת באפריקי שתים.** דבאפריקי כשרוצין לדבר שנים אומרים פת, דהיינו ארבע, כלומר ארבע פרשיות בכל תפילין. ועיין בתו' סנהדרין ריש פרק קמא (ד:):
 
 
-And פת**in the African language means two.** In the African language when they wish to say, “two,” they say פת. This is [a total of] four. In other words, four Scriptural sections are contained in each of the *tefillin*. See *Tosefos in Sanhedrin (4b) for further elaboration.*
+And פת **in the African language means two.** In the African language when they wish to say, “two,” they say פת. This is [a total of] four. In other words, four Scriptural sections are contained in each of the *tefillin*. See *Tosefos in Sanhedrin (4b) for further elaboration.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 6:9:1
@@ -26107,7 +26107,7 @@ And פת**in the African language means two.** In the African language when they
 **אם יש בך כל המדות הללו כו'.** פי' לא שהוא מצוה לישבע, כמו את ה' אלהיך תירא ואותו תעבוד, שכל אחד מהם מצוה בפני עצמה, אלא אם יש בך כל המדות הללו וכו' ואם לאו לא תשבע, ואם כן וי"ו של ובשמו נוסף, וצריך להיות מלת אם קודם את ה' אלהיך תירא. [רא"ם]:
 
 
-**If you possess all these qualities, etc.** The meaning is not [as inferred by the simple reading of the text] that it is it a *mitzvah*to swear, as in “Fear Adonoy,” and, “serve Him,” where each is a separate *mitzvah*. Rather, if you possess all these qualities, etc. otherwise you should not swear. And if so, then the prefix *vov* of ובשמו is extra, and the word אם (if) should be added before, “[You] fear Adonoy.” (*Re”m).*
+**If you possess all these qualities, etc.** The meaning is not [as inferred by the simple reading of the text] that it is it a *mitzvah* to swear, as in “Fear Adonoy,” and, “serve Him,” where each is a separate *mitzvah*. Rather, if you possess all these qualities, etc. otherwise you should not swear. And if so, then the prefix *vov* of ובשמו is extra, and the word אם (if) should be added before, “[You] fear Adonoy.” (*Re”m).*
 
 
 ###### Siftei Chakhamim, Deuteronomy 7:2:1
@@ -26228,7 +26228,7 @@ But below it states: “For thousands **of generations,” etc.** In other words
 **עשתרות קרנים ל' חוזק כו'.** אעפ"י דלא כתיב הכא קרנים, כיון שמצינו בקרא דלשון עשתרות חוזק הוא, מפרשינן הכי בכל מקום דכתיב עשתרות, אע"פ שלא כתיב קרנים וק"ל:
 
 
-Similar to עשתרת קרנים**which expresses strength, etc.** Even though קרנים is not written here, but since we find elsewhere in Scripture that עשתרת [ — written with קרנים — clearly] is an expression of strength. [Therefore] every instance where it is written עשתרות it is explained as “strength,” even though קרנים is not written.
+Similar to עשתרת קרנים **which expresses strength, etc.** Even though קרנים is not written here, but since we find elsewhere in Scripture that עשתרת [ — written with קרנים — clearly] is an expression of strength. [Therefore] every instance where it is written עשתרות it is explained as “strength,” even though קרנים is not written.
 
 
 ###### Siftei Chakhamim, Deuteronomy 7:13:4
@@ -26382,7 +26382,7 @@ There is also a Midrashic explanation: If you began to fulfill a mitzvah**, comp
 **אין ישיבה אלא ל' עכבה.** פי' ישיבה האמור פה אינו אלא לשון עכבה, דאם לא כן קשה דהא כתיב (להלן י י) ואנכי עמדתי בהר:
 
 
-In this sense, the word ישיבה**means remaining.** I.e., the expression ישיבה stated here means, “remaining.” Otherwise there is a difficulty from a verse written later (10:10), “I stood on the mountain.”
+In this sense, the word ישיבה **means remaining.** I.e., the expression ישיבה stated here means, “remaining.” Otherwise there is a difficulty from a verse written later (10:10), “I stood on the mountain.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 9:18:1
@@ -26646,7 +26646,7 @@ In this sense, the word ישיבה**means remaining.** I.e., the expression יש
 **אם תפרקו עולו.** מפני שמשוא פנים בכל מקום הוא לזכות את החייב או לוותר לו עונשו, וכן המקח שוחד, והשי"ת לא יפול בו לזכות את החייב רק לוותר עונשו, הוכרח לפרש לוותר. ואמר שאם תפרקו עולו לא ישא וכו', כלומר לוותר עונשיכם. גם לא יקח שוחד וכו', שפירושו לוותר עונשיכם כמנהג לוקחי שוחד. והכתוב הזכיר שניהם, מפני שהוויתור יהי' פעם משום משוא פנים פעם מפני שוחד: כתב הרא"ם לא ידעתי מה ממון נופל אצל הקב"ה, ולמה לא פי' ולא יקח שוחד המצוה במקום עבירה שיוותר לו עונש העבירה שעבר בעבור המצוה שעשה, אלא יתן לו שכרו בעבור המצוה ויענוש בעבור העבירה שעבר, וצ"ע. עכ"ל:
 
 
-**If you cast off His yoke.** “Exercising favoritism,” generally means either to acquit one who is guilty, or to forgo his punishment. So too, “accepting a bribe” [is for either of these two reasons]. “Acquitting the guilty,” cannot be attributed to Hashem, but, “forgoing punishment,” can be. Perforce, “exercises favoritism” means, “forgo punishment.” Rashi says that if you cast off His yoke then He will not exercise favoritism, meaning He will not forgo your punishment. Similarly, “Nor accepts bribes, etc.,” means for the sake of forgoing your punishment, as is usual for those who accepts bribes. The verse mentions both because punishment is sometimes forgone because of favoritism, and sometimes because of bribery. *Re”m* writes: I do not know how monetary gifts [i.e., bribes] can be associated to Hashem. Why does Rashi not explain, “Nor accepts a bribe — of a *mitzvah*in exchange for a sin. I.e., He does not forgo punishment for a person’s sin in exchange for a *mitzvah* that he did. Rather He gives reward for the *mitzvah* [that he did] and punishment for his sin.” *Re”m* leaves this question unresolved.
+**If you cast off His yoke.** “Exercising favoritism,” generally means either to acquit one who is guilty, or to forgo his punishment. So too, “accepting a bribe” [is for either of these two reasons]. “Acquitting the guilty,” cannot be attributed to Hashem, but, “forgoing punishment,” can be. Perforce, “exercises favoritism” means, “forgo punishment.” Rashi says that if you cast off His yoke then He will not exercise favoritism, meaning He will not forgo your punishment. Similarly, “Nor accepts bribes, etc.,” means for the sake of forgoing your punishment, as is usual for those who accepts bribes. The verse mentions both because punishment is sometimes forgone because of favoritism, and sometimes because of bribery. *Re”m* writes: I do not know how monetary gifts [i.e., bribes] can be associated to Hashem. Why does Rashi not explain, “Nor accepts a bribe — of a *mitzvah* in exchange for a sin. I.e., He does not forgo punishment for a person’s sin in exchange for a *mitzvah* that he did. Rather He gives reward for the *mitzvah* [that he did] and punishment for his sin.” *Re”m* leaves this question unresolved.
 
 
 ###### Siftei Chakhamim, Deuteronomy 10:18:1
@@ -26723,7 +26723,7 @@ In this sense, the word ישיבה**means remaining.** I.e., the expression יש
 **שנעשית הארץ מדרון כמשפך כו'.** והא דמפרש רש"י הקרא שלא על הסדר, י"ל דקאי ג"כ על הקרא וידעתם (פסוק ב), שראוי לקבל תוכחתי מאחר אשר ראיתם כל האותות אשר עשה במצרים, ואשר עשה לכם במדבר, ואשר עשה לכם בשעת בליעתן של דתן ואבירם, שנבלעו בקרב כל ישראל ונעשה הארץ מדרון כמשפך, ולא נפל אחד מישראל במדרון ההוא אף שהי' עומד אצלו, וזהו נס גדול:
 
 
-**The ground sloped, funnel-like, etc.** Rashi does not explain the verse in the order that it is written. [He explains “Amid all of Israel,” before explaining, “And all the sustenance, etc.”]**** The reason is: “Amid, etc.” also refers to, “You will know (v. 2).” [I.e.,] it is fitting to accept my reprimand since you witnessed all the signs He performed in Egypt, and what He did for you in the wilderness, and what He did for you when Dosson and Avirom were swallowed up amid all of Israel — the ground sloped (funnel-like), and no one from Israel fell in even if he were standing next to him, and this was a great miracle.
+**The ground sloped, funnel-like, etc.** Rashi does not explain the verse in the order that it is written. [He explains “Amid all of Israel,” before explaining, “And all the sustenance, etc.”] The reason is: “Amid, etc.” also refers to, “You will know (v. 2).” [I.e.,] it is fitting to accept my reprimand since you witnessed all the signs He performed in Egypt, and what He did for you in the wilderness, and what He did for you when Dosson and Avirom were swallowed up amid all of Israel — the ground sloped (funnel-like), and no one from Israel fell in even if he were standing next to him, and this was a great miracle.
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:7:1
@@ -26943,7 +26943,7 @@ In this sense, the word ישיבה**means remaining.** I.e., the expression יש
 **שלא תצטרך להוליכה למדברות.** כלומר שלא תצטרך להוליך הבהמות לרעות במדברות ששם עשב למרעה בהמות, אבל יצמח בשדך עשב הבהמה. וזהו אליבא דרבי יהודה בספרי. ד"א שתהא גוזז וכו' אליבא דרשב"י, שמפרש עשב בשדך על עשב השדה, ולא על עשב הבהמות הצומח בתוכו. ופירש לבהמתך, וגם לבהמתך. שמרוב ריבויו גוזז ומאכיל לבהמתו, והנותר יותיר לדגן לבני אדם. משום הכי מביא רש"י שני טעמים אלו:
 
 
-**So that it will not be necessary for you to lead it to the desert.** I.e., to the desert where there is pasture for the animals. Rather, grass for the animals will grow in your field. This is according to Rabbi Yehuda in the Sifrei. Rashi’s second interpretation, “You will reap, etc.” is according to Rabbi Shimon bar Yochai who explains that “Grass in your field,” refers to the grass [i.e., produce] of the field and not to pasture for the animals. And ולבהמתך means, “*and* *also for your animals.” Because of its abundance you will reap it and feed it to your animals, and the remainder will be for human consumption. This is why Rashi offers both explanations.*
+**So that it will not be necessary for you to lead it to the desert.** I.e., to the desert where there is pasture for the animals. Rather, grass for the animals will grow in your field. This is according to Rabbi Yehuda in the Sifrei. Rashi’s second interpretation, “You will reap, etc.” is according to Rabbi Shimon bar Yochai who explains that “Grass in your field,” refers to the grass [i.e., produce] of the field and not to pasture for the animals. And ולבהמתך means, “*and also for your animals.” Because of its abundance you will reap it and feed it to your animals, and the remainder will be for human consumption. This is why Rashi offers both explanations.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:15:2
@@ -27097,7 +27097,7 @@ In this sense, the word ישיבה**means remaining.** I.e., the expression יש
 **ת"ל לא יתיצב מכל מקום כו'.** הכי פירושו, אי הוה כתיב איש לא יתיצב הוה אמינא דוקא איש, אבל השתא דכתיב לא יתיצב תחלה ואח"כ איש, אמרינן לא יתיצב מ"מ, ואיש לדרשא אחרינא אתא, כדפירש רש"י אפילו כעוג מלך הבשן: וכדפירש"י בגיטין (עז:) גבי ונתן בידה וכן בכמה מקומות (חולין פח:). [בשם מהרי"ץ]: ועי"ל דכתיב כאן פחדכם ומוראכם וגו' על פני כל הארץ, כלומר כל העולם יהא מתיירא מפניכם, א"כ ממילא לא יתיצב מ"מ הוא, א"כ מה ת"ל איש, אפי' כעוג מלך הבשן. [רא"ם]: א"נ דקשה למה הוכפל הענין, דהא לעיל (ז כד) כתיב לא יתיצב איש בפניך וגו'. אלא לרבות אפי' כעוג וכו':
 
 
-**The Torah therefore teaches, “there will not stand up” — in any case, etc.** I.e., if Scripture had written “איש לא יתיצב (A man will not stand up),” then we would understand it literally as, “a man.” Now that it is written**** לא יתיצב and afterwards איש, we interpret it as, “will not stand up — in any event.” And then it mentions, “a man,” to expound something different, as Rashi explains, “Even one like Og, king of Bashan.” Rashi explains this in Gittin (77a) regarding “ונתן בידה (and he puts into her hand),” and also in other places [such as] in Chulin (88b) (*Mahari”tz). Furthermore since it is written here, “Fear of you and awe of you… upon the surface of the entire land,” which means that the entire world will be afraid of you. Therefore, it is obvious that “there will not stand up” means “in any case.” If so, what is the meaning of, “a man”? Even one like Og, king of Bashan (Re”m). Alternatively, Rashi is answering the question: Why is this matter repeated? For note that it says above (7:24), “no man will stand up to you, etc.” Rather it teaches us, “Even one like Og etc.*
+**The Torah therefore teaches, “there will not stand up” — in any case, etc.** I.e., if Scripture had written “איש לא יתיצב (A man will not stand up),” then we would understand it literally as, “a man.” Now that it is written לא יתיצב and afterwards איש, we interpret it as, “will not stand up — in any event.” And then it mentions, “a man,” to expound something different, as Rashi explains, “Even one like Og, king of Bashan.” Rashi explains this in Gittin (77a) regarding “ונתן בידה (and he puts into her hand),” and also in other places [such as] in Chulin (88b) (*Mahari”tz). Furthermore since it is written here, “Fear of you and awe of you… upon the surface of the entire land,” which means that the entire world will be afraid of you. Therefore, it is obvious that “there will not stand up” means “in any case.” If so, what is the meaning of, “a man”? Even one like Og, king of Bashan (Re”m). Alternatively, Rashi is answering the question: Why is this matter repeated? For note that it says above (7:24), “no man will stand up to you, etc.” Rather it teaches us, “Even one like Og etc.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:25:2
@@ -27229,7 +27229,7 @@ In this sense, the word ישיבה**means remaining.** I.e., the expression יש
 **וזהו לשון אחרי כל מקום כו'.** פירוש של אחרי ביו"ד פירושו מופלג, כמו שפירש הרבה פעמים דכל מקום שנאמר אחרי הוא מופלג, פעם זמניי כמו גבי אברהם (בראשית כב כ) אחרי הדברים האלה, ופעם מקומיי כמו הכא:
 
 
-As indicated by the word “beyond.” Wherever אחרי**— “beyond” is mentioned, etc.** The word אחרי spelled with a *yud refers to a great distance, as Rashi explains many times: “Wherever אחרי is mentioned is refers to a great distance.” It may refer to a time distance, such as regarding Avraham (Bereishis 22:20), “After these things.” Or it may refer to a geographical distance, such as here.*
+As indicated by the word “beyond.” Wherever אחרי **— “beyond” is mentioned, etc.** The word אחרי spelled with a *yud refers to a great distance, as Rashi explains many times: “Wherever אחרי is mentioned is refers to a great distance.” It may refer to a time distance, such as regarding Avraham (Bereishis 22:20), “After these things.” Or it may refer to a geographical distance, such as here.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:30:4
@@ -27251,7 +27251,7 @@ As indicated by the word “beyond.” Wherever אחרי**— “beyond” is me
 **שננקדו בשני טעמים אחרי נקוד בפשטא.** פשטא הוא אחד מטעמים המבטלים, הנקראים מלכים, ומפסיק התיבה שלאחרי':
 
 
-Since they are punctuated with two cantillation symbols: אחרי**(far beyond) is punctuated with the pashta symbol.***Pashta* is one of the cantillation symbols that are called “kings,” and indicate a pause to separate [between this word and] the word following.
+Since they are punctuated with two cantillation symbols: אחרי **(far beyond) is punctuated with the pashta symbol.** *Pashta* is one of the cantillation symbols that are called “kings,” and indicate a pause to separate [between this word and] the word following.
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:30:6
@@ -27262,7 +27262,7 @@ Since they are punctuated with two cantillation symbols: אחרי**(far beyond) 
 **ודרך נקוד במשפל והוא דגש כו'.** במשפל הוא הנקרא בלשוננו יתיב:
 
 
-While דרך**(the route) is punctuated with the mishpal symbol and is dotted etc.**The *mishpal* is what we call the *yasiv*.
+While דרך **(the route) is punctuated with the mishpal symbol and is dotted etc.** The *mishpal* is what we call the *yasiv*.
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:30:7
@@ -27273,7 +27273,7 @@ While דרך**(the route) is punctuated with the mishpal symbol and is dotted et
 **אחרי במשרת בשופר הפוך.** שופר הפוך הוא הנקרא בלשוננו מהפך, שהוא כמו שופר. ונקרא משרת, פי' שהוא מושך התיבה לתיבה שלאחריו, משום הכי נקרא משרת, כלומר שהוא משרת לתיבה אחרת:
 
 
-Then אחרי**(far beyond) would be punctuated with the meshares symbol — the reverse shofar.**The reverse *shofar* is what we call the *mahpach*, which is like a *shofar*. It is called *meshares* (servant), meaning that it connects the word to the word following. For this reason it is called *meshares —*because this word serves another word.
+Then אחרי **(far beyond) would be punctuated with the meshares symbol — the reverse shofar.** The reverse *shofar* is what we call the *mahpach*, which is like a *shofar*. It is called *meshares* (servant), meaning that it connects the word to the word following. For this reason it is called *meshares —* because this word serves another word.
 
 
 ###### Siftei Chakhamim, Deuteronomy 11:30:8
@@ -27383,7 +27383,7 @@ Then אחרי**(far beyond) would be punctuated with the meshares symbol — the
 **אמר רבי ישמעאל וכי כו' שישראל נותצין את המזבחות כו'.** כתב הרא"ם, נראה לי דרבי ישמעאל מודה שהוא אזהרה למוחק, משום דמצינו למימר שלא כיון למחוק דרך השחתה, רק נכתב השם במקום שאינו לפי כבודו, או שנכתב שלא במקומו משום הכי הוא מוחק אותו משם, וכוונתו הוא לשם שמים, משום הכי צריך להזהיר. אבל הנותץ אבן מן המזבח דאינו חייב אלא כשנותץ אותו דרך השחתה, אין שייך כאן אזהרה, משום וכי תעלה על דעתך וכו'. ור' ישמעאל פליג את"ק בחדא ומודה לו בחדא:
 
 
-**Rebbi Yishmael said, ‘Is it [conceivable] that an Israelite would smash altars? etc.***Re”m* writes: It seems to me that Rebbi Yishmael agrees that, “Do not act this way, etc.” prohibits erasing the sacred Name. For it is conceivable that the Israelite does not intend to erase the sacred Name in a destructive manner, but rather it was written in a non- respectful place or it was written in the wrong place and he therefore erases it; and his intention is for the sake of Heaven. For this reason erasing the Name needs to be prohibited. But regarding the breaking of an altar stone, one is liable only by breaking it in a destructive manner, a prohibition is not relevant because, “Is it conceivable etc.” Rebbi Yishmael disagrees with the first opinion [mentioned in the Sifrei — the previous opinion mentioned in Rashi] on one point, but he agrees with the other.
+**Rebbi Yishmael said, ‘Is it [conceivable] that an Israelite would smash altars? etc.** *Re”m* writes: It seems to me that Rebbi Yishmael agrees that, “Do not act this way, etc.” prohibits erasing the sacred Name. For it is conceivable that the Israelite does not intend to erase the sacred Name in a destructive manner, but rather it was written in a non- respectful place or it was written in the wrong place and he therefore erases it; and his intention is for the sake of Heaven. For this reason erasing the Name needs to be prohibited. But regarding the breaking of an altar stone, one is liable only by breaking it in a destructive manner, a prohibition is not relevant because, “Is it conceivable etc.” Rebbi Yishmael disagrees with the first opinion [mentioned in the Sifrei — the previous opinion mentioned in Rashi] on one point, but he agrees with the other.
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:5:1
@@ -27427,7 +27427,7 @@ Obligatory shelamim**-offerings.** I.e., *even* obligatory *shelamim*-offerings,
 **לתתם לכהן ויקריבם שם.** רצ"ל דבכורות בקרכם משמע שהישראל מוזהר על הבכורים להקריבם, וזה אינו, שהרי הישראל צריך ליתן הבכור לכהן. ומתרץ הישראל מביא לתתם וכו':
 
 
-To give to the kohein**so that he may offer them up there.**Rashi is answering the question: The phrase, “the firstborn of your cattle,” implies that the Israelite is commanded to bring the firstborn as an offering. But this is not so, for the Israelite must *give* the firstborn to a *kohein*. Rashi answers: The Israelite brings them to give to the, etc.
+To give to the kohein **so that he may offer them up there.** Rashi is answering the question: The phrase, “the firstborn of your cattle,” implies that the Israelite is commanded to bring the firstborn as an offering. But this is not so, for the Israelite must *give* the firstborn to a *kohein*. Rashi answers: The Israelite brings them to give to the, etc.
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:7:1
@@ -27471,7 +27471,7 @@ To give to the kohein**so that he may offer them up there.**Rashi is answering t
 **כמו עדיין.** פי' לא עד עכשיו, שא"כ יחוייב שיהיה פירושו עד היום הזה שאנו עומדים פה במדבר, ואי אפשר זה, דאם כן יהיה הפירוש שלא היו מקריבים קרבנות חובה במדבר, ואין זה אמת, שהרי במדבר היו מקריבים כל מיני קרבנות, אבל מלת עדיין נופלת גם על הזמן העתיד, שהם הי"ד שנה של כיבוש וחילוק, כלומר כל אותן י"ד שנה עדיין לא באתם אל המנוחה וגו', לכך לא תקריבו קרבנות חובה:
 
 
-**Like “yet.”** I.e., the term עד עתה does not mean, “until now.” Otherwise it would mean, “Until this very day that we are standing in the desert.” This is impossible, for according to this, it would mean that they did not bring obligatory offerings in the desert. But this is not true, for they brought all types of sacrifices in the desert. Rather, the term*עדיין refers also to the future — the fourteen years of conquering and dividing. In other words: Throughout those fourteen years you have not yet come to the peace... Therefore you will not bring obligatory offerings.*
+**Like “yet.”** I.e., the term עד עתה does not mean, “until now.” Otherwise it would mean, “Until this very day that we are standing in the desert.” This is impossible, for according to this, it would mean that they did not bring obligatory offerings in the desert. But this is not true, for they brought all types of sacrifices in the desert. Rather, the term *עדיין refers also to the future — the fourteen years of conquering and dividing. In other words: Throughout those fourteen years you have not yet come to the peace... Therefore you will not bring obligatory offerings.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:10:1
@@ -27482,7 +27482,7 @@ To give to the kohein**so that he may offer them up there.**Rashi is answering t
 **כל אחד מכיר את חלקו כו'.** שהוא אחר י"ד שנה שכבשו וחלקו, דקודם לכן לא מיקרי ישיבה, כיון שלא הכיר כל אחד מקום ישיבתו שישאר בה להשתקע. והכי אמרינן בפרשת כי תבא (להלן כו א) וירשתה וישבת בה, שלא נתחייבו בביכורים עד אחר שכבשוה וחלקוה. ועוד מדכתיב מנחיל אתכם, ולא כתיב נותן, ש"מ לאחר ירושה מיירי:
 
 
-**And everyone distinguishes his portion, etc.** This is after the fourteen years of conquering and dividing the land. For prior to this is not called ישיבה** (settling) since everyone has not yet distinguished the place upon which he will remain settled. Rashi explains similarly in Parshas Ki Savo (below 26:1), “And you will inherit and *settle* it — you are not obligated to bring the first fruit offering until after you have conquered and divided the land.” Furthermore, since it is written מנחיל אתכם (is *apportioning to you) rather than נותן (is giving), we can infer that the verse is addressing the period after the land has been settled. [I.e., the land cannot be apportioned until after it is settled, but the term “giving” may apply to simply entering the land].*
+**And everyone distinguishes his portion, etc.** This is after the fourteen years of conquering and dividing the land. For prior to this is not called ישיבה (settling) since everyone has not yet distinguished the place upon which he will remain settled. Rashi explains similarly in Parshas Ki Savo (below 26:1), “And you will inherit and *settle* it — you are not obligated to bring the first fruit offering until after you have conquered and divided the land.” Furthermore, since it is written מנחיל אתכם (is *apportioning to you) rather than נותן (is giving), we can infer that the verse is addressing the period after the land has been settled. [I.e., the land cannot be apportioned until after it is settled, but the term “giving” may apply to simply entering the land].*
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:11:1
@@ -27504,7 +27504,7 @@ To give to the kohein**so that he may offer them up there.**Rashi is answering t
 **משחרבה שילה ובאו לנוב וחרבה נוב כו'.** דקודם שבאו לנוב היו הבמות מותרות, משבאו לנוב חזרו לאיסורן לפי שהמשכן הוקם בנוב לכך אסורות:
 
 
-**From the time that Shiloh was laid waste and they arrived at Nov, and Nov was laid waste etc.**But before they arrived at Nov, private altars were permitted. Once they arrived at Nov, private altars were again forbidden because the Mishkon was erected there.
+**From the time that Shiloh was laid waste and they arrived at Nov, and Nov was laid waste etc.** But before they arrived at Nov, private altars were permitted. Once they arrived at Nov, private altars were again forbidden because the Mishkon was erected there.
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:13:1
@@ -27681,7 +27681,7 @@ This prohibition applies to the kohanim. Rashi is answering the question: Why is
 **לפנים מן החומה.** לא בתוך העזרה דומיא דושחט את בן הבקר לפני ה' (ויקרא א ה), שהרי כל הנזכרים לעיל אין שום אחד מהם נאכל בעזרה, דאין נאכלין בתוך העזרה אלא קדשי קדשים ולא קדשים קלים:
 
 
-**Within the walls.** [Referring to the walls of Jerusalem] but not [in reference to] within the Temple courtyard as in, “And slaughter the young bull *before* *Adonoy* (Vayikra 1:5).” [We know this from context], for note that nothing mentioned above is eaten in the Temple courtyard — for only the most holy offerings are eaten there, but not the offerings of lesser holiness.
+**Within the walls.** [Referring to the walls of Jerusalem] but not [in reference to] within the Temple courtyard as in, “And slaughter the young bull *before Adonoy* (Vayikra 1:5).” [We know this from context], for note that nothing mentioned above is eaten in the Temple courtyard — for only the most holy offerings are eaten there, but not the offerings of lesser holiness.
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:19:1
@@ -27769,7 +27769,7 @@ You must exercise strength with mitzvos**, etc.** For a person’s evil inclinat
 **אזהרה לאבר מן החי.** פי' לא תאכל ממנו בעוד שהנפש עם הבשר:
 
 
-**This prohibits the limb of a living animal.** The verse means to say, “Do not eat *from it* *while* the spirit is with the meat.
+**This prohibits the limb of a living animal.** The verse means to say, “Do not eat *from it while* the spirit is with the meat.
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:24:1
@@ -27780,7 +27780,7 @@ You must exercise strength with mitzvos**, etc.** For a person’s evil inclinat
 **אזהרה לדם התמצית.** ופי' דם התמצית הוא דם השותת בשעת שחיטה. וג' גווני דמים יורדין בשעת שחיטה, הראשון שחור, והשני אדום, ואח"כ הוא מתחיל לקלח, ואחר כך כשנתמעט הדם חוזר ושותת, ושלשתן נקראו דם התמצית. ודם האיברים היינו כשפירש ממקום למקום, אפילו שהוא עדיין בלוע בתוך האבר ולא יצא לחוץ הוא אסור, אבל אם לא פירש אינו באזהרה דלא תאכלו. כך מפורש בגמרא פ"ק דחולין (יד. ועיין שם בתוס' ד"ה ונסבין):
 
 
-This prohibits the dripping tamtzis**blood.** The term דם התמצית means the blood that drips at the time of slaughtering. Three types of [*tamtzis*] blood come out at the time of slaughtering: The first is black, the second is red, afterwards it gushes [which is not *tamtzis* blood], and afterwards it drips again. All three [the first two and the last one] are called the dripping *tamtzis blood. The blood of the limbs is blood that has moved from one place to another — even though it is still absorbed and did not come out of the limb, it is forbidden. However, if the blood never left its original place then it is not included by the prohibition, “Do not eat it.” This is explained in Chulin (14a). (See Tosefos there)*
+This prohibits the dripping tamtzis **blood.** The term דם התמצית means the blood that drips at the time of slaughtering. Three types of [*tamtzis*] blood come out at the time of slaughtering: The first is black, the second is red, afterwards it gushes [which is not *tamtzis* blood], and afterwards it drips again. All three [the first two and the last one] are called the dripping *tamtzis blood. The blood of the limbs is blood that has moved from one place to another — even though it is still absorbed and did not come out of the limb, it is forbidden. However, if the blood never left its original place then it is not included by the prohibition, “Do not eat it.” This is explained in Chulin (14a). (See Tosefos there)*
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:25:1
@@ -27791,7 +27791,7 @@ This prohibits the dripping tamtzis**blood.** The term דם התמצית means t
 **אזהרה לדם האיברים.** וקשה דהא בפרק כל הבשר (חולין קטו:) מוקמינן ליה לקרא דלא תאכלנו אזהרה לבשר בחלב, ורש"י בעצמו הביא בפ"ק דכריתות (ד:), וכמו שהקשה הרא"ם על גירסא זו מההיא דכריתות. ונ"ל דרש"י פי' הכא אליבא דשאר תנאים ואמוראים דפרק כל הבשר, דילפי אזהרת אכילה בשר בחלב משאר מקראות, עיי"ש, וחד תנא יליף ליה מדכתיב ג' פעמים לא תבשל גדי בחלב אמו, ואחד מהם לאיסור אכילה אתא, עיין ברש"י לעיל בפרשת משפטים (שמות כג יט). ומה שפי' רש"י בגמרא דכריתות הוא אליבא דרבי, דדרש האי לא תאכלנו לאזהרת אכילה בשר בחלב:
 
 
-**This prohibits the blood absorbed in the limbs.** Rashi’s explanation poses a difficulty, for in chapter “*Kol Habasar*”** (*Chulin* 115b), this verse, “Do not eat it,” is understood to prohibit [the combination of] meat and milk. And [furthermore,] Rashi himself explains likewise in the first chapter of *Krisus* (4b). *Re”m* also raises this difficulty. However, it seems to me: Rashi’s explanation here follows the viewpoint of the other *Tannaim* and *Amoraim* in chapter “*Kol Habasar*.” And they learn out the prohibition not to eat meat and milk from other verses (see there). One *Tanna* learns out [the prohibition not to eat meat and milk] from the verse, ‘Do not cook a kid in its mother’s milk,’ which is written three times, and one of them is intended to prohibit eating [them together].” See Rashi above in Parshas Mishpatim (Shmos 23:19). But Rashi’s explains in *Krisus* follows the viewpoint of Rebbi who explains that, “Do not eat it,” is a prohibition not to eat meat and milk.
+**This prohibits the blood absorbed in the limbs.** Rashi’s explanation poses a difficulty, for in chapter “*Kol Habasar*” (*Chulin* 115b), this verse, “Do not eat it,” is understood to prohibit [the combination of] meat and milk. And [furthermore,] Rashi himself explains likewise in the first chapter of *Krisus* (4b). *Re”m* also raises this difficulty. However, it seems to me: Rashi’s explanation here follows the viewpoint of the other *Tannaim* and *Amoraim* in chapter “*Kol Habasar*.” And they learn out the prohibition not to eat meat and milk from other verses (see there). One *Tanna* learns out [the prohibition not to eat meat and milk] from the verse, ‘Do not cook a kid in its mother’s milk,’ which is written three times, and one of them is intended to prohibit eating [them together].” See Rashi above in Parshas Mishpatim (Shmos 23:19). But Rashi’s explains in *Krisus* follows the viewpoint of Rebbi who explains that, “Do not eat it,” is a prohibition not to eat meat and milk.
 
 
 ###### Siftei Chakhamim, Deuteronomy 12:27:1
@@ -27890,7 +27890,7 @@ This prohibits the dripping tamtzis**blood.** The term דם התמצית means t
 **חמשה טוטפות כו'.** עיין לעיל פרשת ואתחנן (ד ב) ושם פירשתי. והא דפירש ה' מינים בלולב, היינו אם אוגדן באגודה אחת דאז הוא עובר, דאם לא אגדן באגודה אחת אינו עובר, ואפילו למ"ד לולב אין צריך אגד, מכל מקום שמעינן מיניה דאם אגדן אית ביה משום בל תוסיף:
 
 
-Five totafos**within the tefilin, etc.** See my explanation above in Parshas Va’eschanan (4:2). Rashi’s statement, “five species with the *lulav*,” refers to where he *binds* them so that the five species are all bound together — For [only] then does he transgress. But if he did not bind them together, he does not transgress. Even according to the viewpoint that a *lulav* does not need binding, it is nevertheless understood that if he binds them together he transgresses the prohibition of, “Do not add.”
+Five totafos **within the tefilin, etc.** See my explanation above in Parshas Va’eschanan (4:2). Rashi’s statement, “five species with the *lulav*,” refers to where he *binds* them so that the five species are all bound together — For [only] then does he transgress. But if he did not bind them together, he does not transgress. Even according to the viewpoint that a *lulav* does not need binding, it is nevertheless understood that if he binds them together he transgresses the prohibition of, “Do not add.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 13:2:1
@@ -27956,7 +27956,7 @@ Five totafos**within the tefilin, etc.** See my explanation above in Parshas Va�
 **אין הסתה אלא גרוי וכו' שמשיאו כו'.** וא"ת מתחילה פירש אין הסתה אלא לשון גירוי, ואח"כ כתב שהוא משיאו וכו' שלשון זה משמע שהוא ל' הטעאה, כבר תי' הרא"ם בפ' בראשית (ג יג) בפסוק הנחש השיאני, וכתב דאע"פ שסתם הסתה הוא מלשון הטעאה, מ"מ מה שפירש רש"י כאן אין הסתה אלא לשון גירוי שמשיאו וכו', היא מפני שהגירוי עצמו הוא אינו בא אלא מדברים המטעים. ופירוש שמשיאו לעשות כן, מטעהו לעשות כן:
 
 
-The word הסתה**always denotes inciting ... He seduces him, etc.** You might ask: At first Rashi explains, “The expression הסתה always denotes inciting,” but afterwards he writes, “He *seduces*him, etc.,” which denotes to mislead. This question has already been answered by *Re”m in Parshas Bereishis regarding the verse (3:13), “The serpent seduced me.” He writes: Although the term הסתה usually means, “to mislead,” nevertheless Rashi explains here [in Re’ey], “The word הסתה always denotes inciting ... he seduces him, etc.” This is because inciting is only accomplished through words that are misleading. And the meaning of [Rashi’s words], “He seduces him into performing the act,” is, “he misleads him into performing the act.”*
+The word הסתה **always denotes inciting ... He seduces him, etc.** You might ask: At first Rashi explains, “The expression הסתה always denotes inciting,” but afterwards he writes, “He *seduces* him, etc.,” which denotes to mislead. This question has already been answered by *Re”m in Parshas Bereishis regarding the verse (3:13), “The serpent seduced me.” He writes: Although the term הסתה usually means, “to mislead,” nevertheless Rashi explains here [in Re’ey], “The word הסתה always denotes inciting ... he seduces him, etc.” This is because inciting is only accomplished through words that are misleading. And the meaning of [Rashi’s words], “He seduces him into performing the act,” is, “he misleads him into performing the act.”*
 
 
 ###### Siftei Chakhamim, Deuteronomy 13:7:2
@@ -28077,7 +28077,7 @@ The word הסתה**always denotes inciting ... He seduces him, etc.** You might 
 **לא תתנו גדידה ושרט בבשרכם כו'.** פירוש, משום דאזהרה לא תפול אלא על הפועל שבידו לפעול הדבר, ולא על הפעול, כלומר שנעשה בו המעשה. ומפני שמלת לא תתגודדו מורה על הרוב על הפעול, משום הכי פירש לא תתנו גדידה בבשרכם. ונקט גדידה ושרט להודיע שגדידה מעניין שרט, והם שמות נרדפים. וכבר פרשתי בפרשת אמור (ויקרא כא ה), עיין שם כי שם הכל מפורש:
 
 
-**Do not inflict lacerations and gashes on your flesh, etc.** I.e., a prohibition only applies to a person carrying out an action, and not on the one to whom the action is carried out. Since the [*hitpa’el*verb form of] the term לא תתגודדו (do not lacerate yourself) usually emphasizes on whom the action is carried out, therefore Rashi explains, “Do not inflict lacerations on your flesh.” And Rashi says גדידה ושרט (lacerations *and gashes) to let us know that גדידה is a type of gash — the two words are synonymous. See Parshas Emor (Vayikra 21:5), where this verse has been fully explained.*
+**Do not inflict lacerations and gashes on your flesh, etc.** I.e., a prohibition only applies to a person carrying out an action, and not on the one to whom the action is carried out. Since the [*hitpa’el* verb form of] the term לא תתגודדו (do not lacerate yourself) usually emphasizes on whom the action is carried out, therefore Rashi explains, “Do not inflict lacerations on your flesh.” And Rashi says גדידה ושרט (lacerations *and gashes) to let us know that גדידה is a type of gash — the two words are synonymous. See Parshas Emor (Vayikra 21:5), where this verse has been fully explained.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 14:2:1
@@ -28154,7 +28154,7 @@ This prohibits the slaughtered bird [offered by the metzora**].** Apparently it 
 **היא איה היא דיה כו'.** והוכחת רש"י הוא מכדי משנה תורה לאסופי הוא דאתא אמה שכתב למעלה בת"כ, ואם כן למה לא כתיב הכא ואת הדאה ואת הראה, ולהורות דלהוסיף בא, כמו שאמרו (חולין סג:) למה נשנו בבהמות, משום השסועה שלא נאמרה בויקרא, א"כ מאי שנא התם (ויקרא יא יד) דכתיב דאה ומ"ש הכא דכתיב ראה ולא דאה, אלא ש"מ ראה ודאה אחת היא, ומשום הכי לא כתב הכא דאה, דא"כ ה"א ראה ודאה תרתי נינהו, ולאוסופי קא אתי, משום הכי לא נקט קרא כאן אלא ראה, ולהורות שדאה וראה אחת היא. ותו קשה לרש"י, אי הכי הל"ל ואת הראה למינה, כדי לכלול גם הדאה שבויקרא. ועל זה פי' היא דאה היא איה היא דיה שהכל אחד הוא, לכן כתב למינה לבסוף כדי לכלול אותם בכלל אחד, ללמד שהכל אחד הוא. ותו קש"ל א"כ שהכל אחד הוא למה נקט קרא והראה ואת האיה והדיה למינה, ואת דמפסיק בין והראה והאיה למה לי. ותירץ ולמה נקרא שמה ראה וכו', כלומר משום הכי הפסיק קרא, לומר שמשונה שם זה משאר שמות שיש לו, דמשום הכי נקרא בשם ראה שרואה ביותר, כדתני' (חולין שם) עומדת בבבל ורואה נבילה בא"י. ודברי הרא"ם קשה להולמם. עיין בגמרא פרק אלו טריפות (שם):
 
 
-Ayah,**and dayah are one and the same, etc.** Rashi’s proof is: The Mishnah Torah [i.e., the book of Devarim] only intends to add upon what was previously written above in Toras Kohanim [i.e., the book of Vayikra]. And if so, why is it not written here, “The *da’ah* and the *ra’ah*,” to [include what was said in Vayikra and merely] add [the *ra’ah*] to it? This would be similar to what is said in *Chulin* (63b), “Why are the animals repeated? Because of the dromedary, which is not mentioned in Vayikra.” If so, why does the verse (Vayikra 11:14) say, “*da’ah,*” yet here it says, “*ra’ah*,” but not, “*da’ah*”? Rather, this indicates that *ra’ah* and *da’ah* are one and the same. Therefore Scripture here does not write “*da’ah*.” For if it did, I would think that the *ra’ah* and the *da’ah* are different animals, and that the verse is coming to add [the *ra’ah*]. For this reason the verse here only says, “*ra’ah*,” to teach that the *da’ah* and *ra’ah* are one and the same. Furthermore, Rashi is answering the question: If so [that the *da’ah* and *ra’ah* are the same], then the verse should say, “and the *ra’ah* according to its kind,” to include the *da’ah* mentioned in Vayikra. For this reason Rashi explains, “The *ra’ah*, *ayah*, and *dayah* are one and the same.” The indication that they are all the same is because in the verse it is written, “according to its kind,” at the end to group them all together to teach that they are one and the same. Furthermore Rashi is answering the question: If they are all one and the same, why does the verse say, “The *ra’ah* and (ואת) the *ayah*and the *dayah* according to its kind”? Why is the word ואת, which interrupts between the words *ra’ah* and *ayah*, needed? Rashi answers: Why is it entitled “ra’ah”, etc. In other words, the verse interrupts [with the word ואת] to say that this name [that it has] is different from its other names. For it is called “*ra’ah” because its vision is exceedingly powerful, as is taught in Chulin (ibid.), “While standing in Babylon it can see a carcass in the Land of Israel.” Re”m’s explanation is most difficult to understand. See the Gemora (ibid.).*
+Ayah, **and dayah are one and the same, etc.** Rashi’s proof is: The Mishnah Torah [i.e., the book of Devarim] only intends to add upon what was previously written above in Toras Kohanim [i.e., the book of Vayikra]. And if so, why is it not written here, “The *da’ah* and the *ra’ah*,” to [include what was said in Vayikra and merely] add [the *ra’ah*] to it? This would be similar to what is said in *Chulin* (63b), “Why are the animals repeated? Because of the dromedary, which is not mentioned in Vayikra.” If so, why does the verse (Vayikra 11:14) say, “*da’ah,*” yet here it says, “*ra’ah*,” but not, “*da’ah*”? Rather, this indicates that *ra’ah* and *da’ah* are one and the same. Therefore Scripture here does not write “*da’ah*.” For if it did, I would think that the *ra’ah* and the *da’ah* are different animals, and that the verse is coming to add [the *ra’ah*]. For this reason the verse here only says, “*ra’ah*,” to teach that the *da’ah* and *ra’ah* are one and the same. Furthermore, Rashi is answering the question: If so [that the *da’ah* and *ra’ah* are the same], then the verse should say, “and the *ra’ah* according to its kind,” to include the *da’ah* mentioned in Vayikra. For this reason Rashi explains, “The *ra’ah*, *ayah*, and *dayah* are one and the same.” The indication that they are all the same is because in the verse it is written, “according to its kind,” at the end to group them all together to teach that they are one and the same. Furthermore Rashi is answering the question: If they are all one and the same, why does the verse say, “The *ra’ah* and (ואת) the *ayah* and the *dayah* according to its kind”? Why is the word ואת, which interrupts between the words *ra’ah* and *ayah*, needed? Rashi answers: Why is it entitled “ra’ah”, etc. In other words, the verse interrupts [with the word ואת] to say that this name [that it has] is different from its other names. For it is called “*ra’ah” because its vision is exceedingly powerful, as is taught in Chulin (ibid.), “While standing in Babylon it can see a carcass in the Land of Israel.” Re”m’s explanation is most difficult to understand. See the Gemora (ibid.).*
 
 
 ###### Siftei Chakhamim, Deuteronomy 14:13:2
@@ -28473,7 +28473,7 @@ Perhaps this is a mitzvah**? The Torah therefore teaches, “So that he does not
 **ולמדו רבותינו במסכת קידושין בג"ש כו'.** ר"ל נאמר כאן לא תשלחנו ריקם, ולהלן בפ' כי תשא גבי בכור אדם (שמות לד כ) נאמר ולא יראו פני ריקם, מה להלן גבי בכור עשרים כסף אף כאן עשרים כסף. והתם גופיה מנלן, שהרי יוסף בכור רחל נמכר למצרים בעשרים כסף:
 
 
-Also, the Rabbis derive in tractate Kiddushin through the gezeirah-shava**comparison principle etc.** I.e., the verse here says, “Do not send him away *empty-handed*,” and in Parshas Ki Sisa regarding a first-born son it says, “Do not appear before Me *empty-handed* (Shmos 34:20).” Just as regarding a first-born son the amount is twenty silver pieces, here too the amount is twenty silver pieces. From where do we know the amount regarding the first-born? [We know] from Yoseif, the first-born son of Rochel, who was sold to Egypt for twenty silver pieces.
+Also, the Rabbis derive in tractate Kiddushin through the gezeirah-shava **comparison principle etc.** I.e., the verse here says, “Do not send him away *empty-handed*,” and in Parshas Ki Sisa regarding a first-born son it says, “Do not appear before Me *empty-handed* (Shmos 34:20).” Just as regarding a first-born son the amount is twenty silver pieces, here too the amount is twenty silver pieces. From where do we know the amount regarding the first-born? [We know] from Yoseif, the first-born son of Rochel, who was sold to Egypt for twenty silver pieces.
 
 
 ###### Siftei Chakhamim, Deuteronomy 15:17:1
@@ -28484,7 +28484,7 @@ Also, the Rabbis derive in tractate Kiddushin through the gezeirah-shava**compar
 **יכול כמשמעו ת"ל ושבתם כו'.** ולא תימא דלמא האי קרא במכרוהו בית דין קמיירי שתים ושלש שנים קודם היובל שהיובל מוציאו, אבל הנרצע יעבוד לעולם כמשמעו, די"ל דבמכרוהו ב"ד מושב אל משפחתו (ויקרא כה מא) נפקא, הא מה אני מקיים ואיש אל משפחתו וגו' בנרצע שיוצא ביובל. ועיין בפ' משפטים (שמות כא ו) ובפ' בהר (ויקרא שם) :
 
 
-**Perhaps this follows the plain meaning? Etc.** And we should not say: Perhaps this verse refers to a slave sold by the courts two or three years before the *yovel —*He goes free in the *yovel*, but a slave who has been pierced should serve forever, which is the plain meaning of the verse. For the answer is: A slave sold by the courts is set free because the verse says, “And he shall return to his family (Vayikra 25:41).” If so, then what is the verse, “Everyone shall return to his family, etc. (Vayikra 25:10),” referring to? It must mean that a slave who has been pierced is set free in the *yovel*. See Parshas Mishpatim (Shmos 21:6) and Parshas Behar (Vayikra ibid.).
+**Perhaps this follows the plain meaning? Etc.** And we should not say: Perhaps this verse refers to a slave sold by the courts two or three years before the *yovel —* He goes free in the *yovel*, but a slave who has been pierced should serve forever, which is the plain meaning of the verse. For the answer is: A slave sold by the courts is set free because the verse says, “And he shall return to his family (Vayikra 25:41).” If so, then what is the verse, “Everyone shall return to his family, etc. (Vayikra 25:10),” referring to? It must mean that a slave who has been pierced is set free in the *yovel*. See Parshas Mishpatim (Shmos 21:6) and Parshas Behar (Vayikra ibid.).
 
 
 ###### Siftei Chakhamim, Deuteronomy 15:18:1
@@ -28506,7 +28506,7 @@ Also, the Rabbis derive in tractate Kiddushin through the gezeirah-shava**compar
 **שמצוה לומר הרי אתה קדוש לבכורה.** דאל"כ תקדיש ל"ל, הרי קדוש ועומד הוא:
 
 
-It is a mitzvah**to declare ‘You are hereby consecrated as a firstborn.’** Otherwise, why is תקדיש (you must consecrate) necessary? For it is already consecrated.
+It is a mitzvah **to declare ‘You are hereby consecrated as a firstborn.’** Otherwise, why is תקדיש (you must consecrate) necessary? For it is already consecrated.
 
 
 ###### Siftei Chakhamim, Deuteronomy 15:19:2
@@ -28528,7 +28528,7 @@ It is a mitzvah**to declare ‘You are hereby consecrated as a firstborn.’** O
 **ונותן להקדש כפי טובת הנאה.** כתב הרא"ם, פה פירש שנותן להקדש כפי טובת הנאה שבו, ובפרק המקדיש שדהו (ערכין כט.) פירש מקדיש אתה הקדש עילוי, פי' להעלותו בדמים ויתן טובת הנאה לכהן, וצ"ע. עוד ק"ל דבריש פ' כל הפסולים (בכורות לא.) תנן פסולי המוקדשין הנאתן להקדש, נמכרין באיטליז ונשקלין בליטרא, חוץ מן הבכור והמעשר שהנאתן לבעלים כו', והיאך פירש והנאתן להקדש. ומצאתי כתוב, ונראה לי מה שפירש רש"י כאן, ונותן להקדש כפי טובת הנאה שבו, מיירי בבכור שהקדישו, אז ניתן להקדש כפי טובת הנאה שבו, והתם מיירי בבכור שהחרימו, שכל החרמים לכהנים, לכך פירש שיתן טובת הנאה לכהנים בשביל החרם שהוא לכהן. עיי"ש (ערכין כח:, כט.):
 
 
-Then donate, to the sacred hekdesh**domain, the value of its beneficiary payment.** Re”m writes: Here Rashi explains, “Donate to *hekdesh* the value of its beneficiary payment.” But in tractate *Erechin* (29a) Rashi explains, “Donate to a*kohein* the value of its beneficiary payment,” which is difficult to understand. Furthermore: In tractate *Bechoros* (31a) the Mishnah says, “The monetary benefit of sacred animals that have been disqualified is given to *hekdesh*. They may be sold in the market and weighed in the usual manner; except for the firstborn and (animal) tithes, since their monetary benefit is given to their owners [the Kohanim].” Yet how can Rashi say here that the beneficiary payment of the firstborn is given to *hekdesh*? I found [a solution] written, which I think is correct: Rashi’s explanation here, "Then donate, to *hekdesh*, the value of its beneficiary payment,” is referring to a firstborn that was sanctified, for then its beneficiary payment is given to *hekdesh*. But there [in *Erechin* and *Bechoros*] is referring to a firstborn that was pledged, for all pledges are given to the Kohanim. Therefore Rashi explains there, “Give its beneficiary payment to the Kohanim.” See *Erechin 28b, 29a.*
+Then donate, to the sacred hekdesh **domain, the value of its beneficiary payment.** Re”m writes: Here Rashi explains, “Donate to *hekdesh* the value of its beneficiary payment.” But in tractate *Erechin* (29a) Rashi explains, “Donate to a *kohein* the value of its beneficiary payment,” which is difficult to understand. Furthermore: In tractate *Bechoros* (31a) the Mishnah says, “The monetary benefit of sacred animals that have been disqualified is given to *hekdesh*. They may be sold in the market and weighed in the usual manner; except for the firstborn and (animal) tithes, since their monetary benefit is given to their owners [the Kohanim].” Yet how can Rashi say here that the beneficiary payment of the firstborn is given to *hekdesh*? I found [a solution] written, which I think is correct: Rashi’s explanation here, "Then donate, to *hekdesh*, the value of its beneficiary payment,” is referring to a firstborn that was sanctified, for then its beneficiary payment is given to *hekdesh*. But there [in *Erechin* and *Bechoros*] is referring to a firstborn that was pledged, for all pledges are given to the Kohanim. Therefore Rashi explains there, “Give its beneficiary payment to the Kohanim.” See *Erechin 28b, 29a.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 15:20:1
@@ -28583,7 +28583,7 @@ You shall slaughter, as the chagigah**- offering, etc.** For the *pesach*-offeri
 **אזהרה למותיר בפסח דורות כו'.** כי בפסח מצרים כתיב (שמות יב י) ולא תותירו ממנו עד בקר, והוה אמינא דוקא פסח מצרים שהיו אוכלין אותו בחפזון והיו מזומנים לצאת לדרך, משום הכי לא תותירו שלא יהי' סיבה להתעכבותן, אבל פסח דורות לא, קמ"ל. והא דכתיב בפר' כי תשא (שם לד כה) ולא ילין לבקר זבח חג הפסח, ההוא באימורי פסח קא מיירי. והא דכתיב בפ' בהעלותך (במדבר ט יב) לא ישאירו ממנו עד בקר, ההוא בפסח שני קמיירי:
 
 
-This prohibits retaining the flesh of the pesach**offered during future generations, etc.** For regarding the *pesach* brought in Egypt it is written (Shmos 12:10), “Do not let any of it remain until morning.” [Therefore] we might think that this applies only to the *pesach* brought in Egypt, which the Jews ate in haste while preparing to travel. And for this reason it should not be allowed to remain — so there should be no delay. But the *pesach* brought during future generations may remain until morning. So the verse here comes to teach us differently. And the verse in Parshas Ki Sisa (ibid. 34:25), “Do not allow to remain overnight until the morning, etc.,” is speaking about the innards of the *pesach* offering. And the verse in Parshas Beha’aloscha (Bamidbar 9:12), “They shall not leave any of it over until the morning,” is speaking about the Second Pesach [on the fifteenth of Iyar].
+This prohibits retaining the flesh of the pesach **offered during future generations, etc.** For regarding the *pesach* brought in Egypt it is written (Shmos 12:10), “Do not let any of it remain until morning.” [Therefore] we might think that this applies only to the *pesach* brought in Egypt, which the Jews ate in haste while preparing to travel. And for this reason it should not be allowed to remain — so there should be no delay. But the *pesach* brought during future generations may remain until morning. So the verse here comes to teach us differently. And the verse in Parshas Ki Sisa (ibid. 34:25), “Do not allow to remain overnight until the morning, etc.,” is speaking about the innards of the *pesach* offering. And the verse in Parshas Beha’aloscha (Bamidbar 9:12), “They shall not leave any of it over until the morning,” is speaking about the Second Pesach [on the fifteenth of Iyar].
 
 
 ###### Siftei Chakhamim, Deuteronomy 16:4:2
@@ -28660,7 +28660,7 @@ Because Scripture has digressed from matters concerning the pesach**, etc.** I.e
 **ד"א למד על אכילת מצה בשביעי שאינה חובה וכו'.** מבואר בפ' בא (שמות יב טו) עיין שם:
 
 
-Another interpretation. This teaches that eating matzoh**on the seventh day is not obligatory, etc.** This has been explained in Parshas Bo (Shmos 12:15), see there.
+Another interpretation. This teaches that eating matzoh **on the seventh day is not obligatory, etc.** This has been explained in Parshas Bo (Shmos 12:15), see there.
 
 
 ###### Siftei Chakhamim, Deuteronomy 16:9:1
@@ -28671,7 +28671,7 @@ Another interpretation. This teaches that eating matzoh**on the seventh day is n
 **משנקצר העומר כו'.** פי' לא בתחלת הקציר תליא מילתא אלא בקצירת העומר, אך מפני שתחילת הקציר הוא העומר כתב מהחל חרמש בקמה:
 
 
-From the time the omer**is cut, etc.** I.e., it does not depend upon the beginning of the harvest, but rather upon the time the *omer* is cut. But since the harvest begins with the *omer*, Scripture writes, “From the time the sickle begins felling the standing grain."
+From the time the omer **is cut, etc.** I.e., it does not depend upon the beginning of the harvest, but rather upon the time the *omer* is cut. But since the harvest begins with the *omer*, Scripture writes, “From the time the sickle begins felling the standing grain."
 
 
 ###### Siftei Chakhamim, Deuteronomy 16:10:1
@@ -28693,7 +28693,7 @@ From the time the omer**is cut, etc.** I.e., it does not depend upon the beginni
 **ד"א באספך כו' שמסככין את הסוכה בפסולת גורן ויקב.** פסולת גורן הוא התבן, ויקב הם החרצנים, לאפוקי המחובר והמקבל טומאה. והא דקאמר דבר אחר, דלפי פשוטו קשה ל"ל למינקט חג הסוכות וגם באספך, הי' ל"ל חג הסכות בלבד או חג האסיף לבד, משום הכי אמר דבר אחר וכו':
 
 
-Another interpretation ... the sukkah**should be covered with the husks and skins left in the threshing area and wine cellar.** The refuse of the threshing area is the husks, and the refuse of the wine cellar is the skins. [These come] to exclude anything that is attached to the ground or is susceptible to contract ritual impurity. The reason Rashi says, “Another interpretation, etc.” is because the simple meaning of the verse is problematic: Why does it need to say, “The festival of *Sukkos*,” and also, “When you harvest”? One or the other is sufficient. Therefore Rashi says, “Another interpretation, etc.”
+Another interpretation ... the sukkah **should be covered with the husks and skins left in the threshing area and wine cellar.** The refuse of the threshing area is the husks, and the refuse of the wine cellar is the skins. [These come] to exclude anything that is attached to the ground or is susceptible to contract ritual impurity. The reason Rashi says, “Another interpretation, etc.” is because the simple meaning of the verse is problematic: Why does it need to say, “The festival of *Sukkos*,” and also, “When you harvest”? One or the other is sufficient. Therefore Rashi says, “Another interpretation, etc.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 16:13:2
@@ -28808,7 +28808,7 @@ Rather, bring olah**- pilgrimage-offerings, etc.** Although the commandment of, 
 [https://torahapp.org/share/book/Siftei%20Chakhamim/s/Deuteronomy/r/16:19:3](https://torahapp.org/share/book/Siftei%20Chakhamim/s/Deuteronomy/r/16:19:3)
 
 
-**משקבל שוחד ממנו אי אפשר שלא יטה כו':**וא"ת בפרשת משפטים (שמות כג ח) פי' כי יעור פקחים, אפי' חכם בתורה ונוטל שוחד סוף שתטרף דעתו עליו וכו'. וי"ל דהתם דכתיב יעור פקחים ודאי קאי אפקחות שבו, כלומר יעור הפקחות שתטרף דעתו וכו':
+**משקבל שוחד ממנו אי אפשר שלא יטה כו':** וא"ת בפרשת משפטים (שמות כג ח) פי' כי יעור פקחים, אפי' חכם בתורה ונוטל שוחד סוף שתטרף דעתו עליו וכו'. וי"ל דהתם דכתיב יעור פקחים ודאי קאי אפקחות שבו, כלומר יעור הפקחות שתטרף דעתו וכו':
 
 
 **Once he has accepted his bribe, it is impossible for him not to be partial, etc.** You might ask that in *parshas* Mishpatim (Shmos 23:8), Rashi explained [differently], that “For it blinds the clear-sighted,” [means that] even if he is wise in the Torah but he takes a bribe, his mind will ultimately become muddled, etc.” The answer is that there it is written “blinds the clear-sighted,” and that certainly refers to his clear-sightedness, i.e. his clear-sightedness will be blinded because his mind will become muddled, etc.
@@ -28910,7 +28910,7 @@ Rather, bring olah**- pilgrimage-offerings, etc.** Although the commandment of, 
 **כי חק היתה לכנעניים כו'.** וא"ת מטעם זה גם המזבחות יהיו אסורות, דהא מזבחות ג"כ חק כנעניים הוא מדכתיב לעיל בפרשת ראה (יב ג) ונתצתם את מזבחותם. וי"ל דלכך נקט רש"י מאחר שעשאוהו אלו חק לעבודת אלילים, ר"ל דאין לך עבודת אלילים בעולם שלא יעשו לה מצבה, לכך שנא הקב"ה אותן, אבל המזבחות אינן כל כך חק, שאין עושין מזבחות לכל עבודת אלילים, לכך לא שנא אותן הקב"ה. [רא"ם]:
 
 
-**Because it was in the canon of the Canaanites, etc.** You might ask that for this same reason altars too should be forbidden, because altars too are included in the canon of the Canaanites as it is written above in *parshas* Re’ey (12:3), “You are to break apart their altars”!**** The answer is that this is why Rashi writes, “Since they included it in the idolatrous ritual,” meaning that there is no idol in the world for which they would not make a pillar (מצבה) [and] therefore Hashem hates them, but the altars are not such a [strict] canon as they did not make altars for all idols. Therefore the Holy One does not hate them. (*Re”m)*
+**Because it was in the canon of the Canaanites, etc.** You might ask that for this same reason altars too should be forbidden, because altars too are included in the canon of the Canaanites as it is written above in *parshas* Re’ey (12:3), “You are to break apart their altars”! The answer is that this is why Rashi writes, “Since they included it in the idolatrous ritual,” meaning that there is no idol in the world for which they would not make a pillar (מצבה) [and] therefore Hashem hates them, but the altars are not such a [strict] canon as they did not make altars for all idols. Therefore the Holy One does not hate them. (*Re”m)*
 
 
 ###### Siftei Chakhamim, Deuteronomy 17:1:1
@@ -28921,7 +28921,7 @@ Rather, bring olah**- pilgrimage-offerings, etc.** Although the commandment of, 
 **אזהרה למפגל בקדשים ע"י דבור רע כו'.** דאין לומר דבא להזהיר על בעל מום, שהרי בהדיא כתיב אשר יהיה בו מום. ומתרץ אזהרה כו' ע"י דבור רע, ר"ל לעיל בס' ויקרא (ז יח) ובפ' קדושים (ויקרא יט ח) כתיב שפיגול אסור לאכול, אבל אינו מפרש אותו איש שמפגל אם עובר אם לאו, לכן נאמר כאן לא תזבח כל דבר רע, ללמדך אזהרה למפגל בקדשים, פי' בשעת שחיטה היה מחשבתו ע"מ לאכול חוץ לזמנו או חוץ למקומו, דהיינו ע"י דבור רע:
 
 
-This prohibits causing the pigul**disqualification of the sacred offerings through a pernicious statement, etc.** Because you cannot say that [this part of the verse] is coming to prohibit [an offering that has] a blemish, since it is explicitly written, “that has a blemish.” He resolves [this problem by saying], “This prohibits, etc. through a pernicious statement.” I.e. above in *sefer* Vayikra (7:18) and in *parshas* Kedoshim (Vayikra 19:8), it is written that one is forbidden to eat *pigul,* but it does not specify whether the person who made it *pigul* had committed a transgression. Therefore it says here, “Do not sacrifice, etc. any bad thing,” to teach you that it is] prohibited to make offerings *pigul,* i.e. if a person has in mind at the time of slaughtering to eat it beyond its [prescribed] time or outside its [prescribed] place which is accomplished by a pernicious statement.
+This prohibits causing the pigul **disqualification of the sacred offerings through a pernicious statement, etc.** Because you cannot say that [this part of the verse] is coming to prohibit [an offering that has] a blemish, since it is explicitly written, “that has a blemish.” He resolves [this problem by saying], “This prohibits, etc. through a pernicious statement.” I.e. above in *sefer* Vayikra (7:18) and in *parshas* Kedoshim (Vayikra 19:8), it is written that one is forbidden to eat *pigul,* but it does not specify whether the person who made it *pigul* had committed a transgression. Therefore it says here, “Do not sacrifice, etc. any bad thing,” to teach you that it is] prohibited to make offerings *pigul,* i.e. if a person has in mind at the time of slaughtering to eat it beyond its [prescribed] time or outside its [prescribed] place which is accomplished by a pernicious statement.
 
 
 ###### Siftei Chakhamim, Deuteronomy 17:3:1
@@ -29207,7 +29207,7 @@ Targum [Onkelos] renders לקרוך**.** Meaning, “to your city.” [Rashi men
 **עד כף של יד שקורין אשפלדו"ן.** ובלשון אשכנז קורין שויבי"ל:
 
 
-From the carpus to the shoulder blade, espaldon**in Old French.** And *shoivil* in German.
+From the carpus to the shoulder blade, espaldon **in Old French.** And *shoivil* in German.
 
 
 ###### Siftei Chakhamim, Deuteronomy 18:3:4
@@ -29251,7 +29251,7 @@ From the carpus to the shoulder blade, espaldon**in Old French.** And *shoivil* 
 **וששיתם האיפה.** ל' ששית:
 
 
-One sixth of an eiphah**(וששיתם האיפה).** This denotes a sixth.
+One sixth of an eiphah **(וששיתם האיפה).** This denotes a sixth.
 
 
 ###### Siftei Chakhamim, Deuteronomy 18:4:2
@@ -29273,7 +29273,7 @@ One sixth of an eiphah**(וששיתם האיפה).** This denotes a sixth.
 **ששית האיפה חצי סאה כו'.** דהאיפה שלש סאין, וכתיב וששיתם האיפה מחומר השעורים שפירושו שתוציאו שישית האיפה מכור, הרי חצי סאה לשלושים סאין, נמצא שצריך להוציא אחד מששים:
 
 
-Now one sixth of an eiphah**is half a se’ah. etc.** Because an *eiphah* is three *se’ah* and it is written, “Give one sixth of an *eiphah* from a *chomer* of barley,” which means you should separate a sixth of an *eiphah* from a *kur,* which is half a *se’ah* for thirty *se’as.* Thus one has to separate one sixtieth.
+Now one sixth of an eiphah **is half a se’ah. etc.** Because an *eiphah* is three *se’ah* and it is written, “Give one sixth of an *eiphah* from a *chomer* of barley,” which means you should separate a sixth of an *eiphah* from a *kur,* which is half a *se’ah* for thirty *se’as.* Thus one has to separate one sixtieth.
 
 
 ###### Siftei Chakhamim, Deuteronomy 18:4:4
@@ -29482,7 +29482,7 @@ Which were brought because of the festival obligation — for example, the festi
 **עתידים אתם לומר.** פירש, מפני שמלת וכי בכל מקום מורה על העתיד שיהיה, כמו וכי יכה איש (שמות כא כ) שפירושו כשיכה, וכן כי יגח שור (שם שם כח), וכן כל כיוצא בזה:
 
 
-**You are destined to say this.** Because the word וכי always refers to a future [event], [something] that will happen, such as (Shmos 21:20) “וכי יכה איש (if a man strikes)” which means when he will strike. And similarly (Ibid., v. 28) “כי יגח שור (when an ox gores),”**** and the same [holds true] in similar cases.
+**You are destined to say this.** Because the word וכי always refers to a future [event], [something] that will happen, such as (Shmos 21:20) “וכי יכה איש (if a man strikes)” which means when he will strike. And similarly (Ibid., v. 28) “כי יגח שור (when an ox gores),” and the same [holds true] in similar cases.
 
 
 ###### Siftei Chakhamim, Deuteronomy 18:21:2
@@ -29735,7 +29735,7 @@ Which were brought because of the festival obligation — for example, the festi
 **כ"מ שנאמר עד בשנים הכתוב מדבר.** ואע"ג שכבר פי' זה לעיל (פסוק טו) חזר וכתב זה כאן, שלא נטעה לומר שאם הוזם א' מהם יהא הוא נהרג, כסלקא דעתיה דיהודה בן טבאי שהרג עד זומם (מכות ה:) , לכך חזר וכתב זה כאן כל מקום וכו', וא"כ ממילא אין נעשו זוממין עד שיזומו שניהם:
 
 
-**Wherever “witness” is mentioned, Scripture refers to two.** Even though Rashi already explained this above (v. 15), he repeats it here so that one should not err and say that [even] if [only] one of them was found to be a conspirator he is killed, as Yehudah ben Tabai initially thought when he killed a conspiring witness (Makkos 5b). Therefore Rashi repeats it here, “Wherever etc,” so, that people cannot be condemned as conspiring witnesses until both of them are found to be conspirators. ****
+**Wherever “witness” is mentioned, Scripture refers to two.** Even though Rashi already explained this above (v. 15), he repeats it here so that one should not err and say that [even] if [only] one of them was found to be a conspirator he is killed, as Yehudah ben Tabai initially thought when he killed a conspiring witness (Makkos 5b). Therefore Rashi repeats it here, “Wherever etc,” so, that people cannot be condemned as conspiring witnesses until both of them are found to be conspirators.
 
 
 ###### Siftei Chakhamim, Deuteronomy 19:19:1
@@ -29955,7 +29955,7 @@ From the horses’ neighing (צהלת**).** Meaning, the neighing of the horses 
 **שאם לא ישמע לדברי הכהן כו'.** ר"ל דודאי חוזר כדי לכסות וכו', ואי אמר לו כהן שיחזור והוא אינו חוזר נמצא שעובר על דברי כהן, וכדאי הוא שימות במלחמה בשביל עבירה זו, ולעולם אימא לך אין מיתה בלא חטא. ובזה מתורץ למה פירש"י פן ימות במלחמה בסוף, לא כסדר שכ' בקרא, משום דאליבא דר"י הגלילי מפרש. [בשם מהרי"ץ, והוא כעין מה שפירש הרא"ם]:
 
 
-For if he does not follow the instructions of the kohein**etc.** I.e., he certainly returns in order to protect those [who return because of their transgressions], etc. [Therefore] if the *kohein* told him to return and he does not return, he transgresses the words of the *kohein* and deserves to die in battle because of this sin, and this goes according to the opinion [of R’ Yosi Hagalili] that there is no death without sin. This answers why [in some texts] Rashi explains “lest he die in battle” at the end and not according to the order of the text that is written in the verses, because he is explaining according to [the view of] R’ Yosi Hagalili. (In the name of the Maharitz, and this is similar to *Re”m*’s explanation).
+For if he does not follow the instructions of the kohein **etc.** I.e., he certainly returns in order to protect those [who return because of their transgressions], etc. [Therefore] if the *kohein* told him to return and he does not return, he transgresses the words of the *kohein* and deserves to die in battle because of this sin, and this goes according to the opinion [of R’ Yosi Hagalili] that there is no death without sin. This answers why [in some texts] Rashi explains “lest he die in battle” at the end and not according to the order of the text that is written in the verses, because he is explaining according to [the view of] R’ Yosi Hagalili. (In the name of the Maharitz, and this is similar to *Re”m*’s explanation).
 
 
 ###### Siftei Chakhamim, Deuteronomy 20:8:1
@@ -30131,7 +30131,7 @@ For if he does not follow the instructions of the kohein**etc.** I.e., he certai
 **שלא הניחוהו לעשות פירות.** וא"ת לפי זה משמע שאם נהרג זקן או סריס שאינן עושין פירות שאין מביאין עגלה ערופה, וזה אינו, דהא קרא לא מחלק. וי"ל פירות היינו מצות שלא הניחוהו לקיים מצות שגם הם נקראים פירות:
 
 
-**Who was not permitted to bear fruit.** You might ask: This implies that if the murdered victim was an old person or a eunuch who does not bear fruit, a decapitated calf would not be brought; but this is not so, because the verse does not differentiate! The answer is that “fruit” [here] means *mitzvos* [and the verse means]** that he was not permitted to fulfill *mitzvos*, for they too are called “fruit.”
+**Who was not permitted to bear fruit.** You might ask: This implies that if the murdered victim was an old person or a eunuch who does not bear fruit, a decapitated calf would not be brought; but this is not so, because the verse does not differentiate! The answer is that “fruit” [here] means *mitzvos* [and the verse means] that he was not permitted to fulfill *mitzvos*, for they too are called “fruit.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 21:7:1
@@ -30142,7 +30142,7 @@ For if he does not follow the instructions of the kohein**etc.** I.e., he certai
 **והכהנים אומרים כפר לעמך ישראל.** דאל"כ כהנים הכא מאי עבידתייהו, בשלמא הזקנים דכתיב וכל זקני העיר ירחצו וגו', אלא הכהנים מאי בעו הכא. אלא הם אומרים כפר לעמך ישראל:
 
 
-The kohanim**then say, “Forgive your people Yisroel.”** Otherwise, for what purpose are the *kohanim* [coming] here? [The presence of elders] is understandable for it is written, “And all the elders of that town [those near the corpse, etc. will wash their hands.”] But why are the *kohanim*needed? They [are the ones who] recite, “Forgive your people Yisroel.”
+The kohanim **then say, “Forgive your people Yisroel.”** Otherwise, for what purpose are the *kohanim* [coming] here? [The presence of elders] is understandable for it is written, “And all the elders of that town [those near the corpse, etc. will wash their hands.”] But why are the *kohanim* needed? They [are the ones who] recite, “Forgive your people Yisroel.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 21:10:1
@@ -30285,7 +30285,7 @@ The kohanim**then say, “Forgive your people Yisroel.”** Otherwise, for what 
 **ויאכל תרטימר כו'.** דק"ל על מה מתרין בו עדיו, ומפרש בן סורר ומורה אינו חייב וכו'. א"כ מתרין בו שלא יגנוב, ולא יאכל תרטימר בשר:
 
 
-And consumes a tartamor**of meat, etc.** Because you might ask: What do the witnesses warn him about? [Therefore] Rashi explains, “The wayward, rebellious son is not liable, etc.” Therefore they warn him to not steal and to not eat a *tartamor* of meat.
+And consumes a tartamor **of meat, etc.** Because you might ask: What do the witnesses warn him about? [Therefore] Rashi explains, “The wayward, rebellious son is not liable, etc.” Therefore they warn him to not steal and to not eat a *tartamor* of meat.
 
 
 ###### Siftei Chakhamim, Deuteronomy 21:18:3
@@ -30318,7 +30318,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **מכאן שצריך הכרזה כו'.** ואין להקשות מנא ליה לרש"י שאין צריך אלא הכרזה, והרי כאן כתיב וכל ישראל ישמעו, ולמה לא פירש רש"י שממתינים לו עד הרגל, כמו שפירש בפרשת שופטים (לעיל יז יג) על וכל העם ישמעו, האמור בזקן ממרא. ויש לתרץ, דהתם כתיב יד העדים תהיה בו בראשונה להמיתו ויד כל העם באחרונה, וכאן משמע דאנשי עירו יתחילו לרוגמו תחלה, שכתיב ורגמוהו כל אנשי עירו, אלא צריך לפרש הכי במעמד אנשי עירו, כמו שפירש רש"י בסמוך (להלן כב כא) על וסקלוה אנשי עירה, שכתוב במוציא שם רע, במעמד אנשי עירה, ואי אמרת כאן שממתינים לו עד הרגל, למה אמר במעמד כל אנשי עירו, והא הוי במעמד כל ישראל, כיון שכל ישראל היו שם. אלא, ודאי אין ממתינים לו עד הרגל, ומה שכתיב וכל ישראל ישמעו, היינו שצריך הכרזה בבית דין. אי נמי יש לומר, דק"ל למה כתיב ורגמוהו כל אנשי עירו וגו', והא כתיב יד העדים תהיה בו בראשונה וגו'. ואין לומר דהא דכתיב כל אנשי עירו, במעמד כל אנשי עירו, דהא כתיב וכל ישראל ישמעו וגו', משמע שהיה במעמד כל ישראל, היה לו לומר ורגמוהו כל ישראל, אם כן הדרא קושיא לדוכתיה, והא יד עדים כתיב. ומתרץ וכל ישראל להכרזה הוא דאתא, ולעולם ורגמוהו וגו' במעמד כל העיר. ועיין עוד מזה לעיל בפרשת שופטים:
 
 
-**From here [we derive] that there must be a proclamation, etc.** You might ask: How does Rashi know that all that is required is a proclamation? But the verse writes here, “Let all Yisroel hear,” why does Rashi not write “that we wait with him until the festival” as he explains in *parshas*Shoftim (above 17:13) [the verse] “Let all the people hear and fear” [in the section] dealing with זקן ממרא (the rebellious elder)! The answer is that there (17:7) it is written, “Let the hand of the witnesses be against him first to execute him, and the hand of the entire people afterward,” whereas here it implies that the people of his town begin first to stone him as it is written, “And all the men of his city will stone him.” Therefore one must explain [here that the verse means] in the presence of all the people of his city, as Rashi explains below (22:21) regarding, “the people of her city will stone her” written in [the *parsha* of] the defamer, “in the presence of all the people of her city.” But if you say that here [too] we wait with him until the festival, why does it say [to stone him] in the presence of all the people of the city? It would take place in the presence of all Israel since all Israel would be there! Therefore, [this proves that] we certainly do not wait with him until the festival and when Scripture writes “Let all Israel hear,” it means that “there must be a proclamation at the courthouse.” Another answer is: One might ask why it is written [here], “All the men of his city will stone him etc.” when it is written [earlier] (17:7), “Let the hand of the witnesses be against him first etc”? You cannot answer that when it is written “all the men of his city” it means “in the presence of all the men of his city,” because Scripture writes “and let all Israel hear,” which implies that this takes place in the presence of all Israel. So the verse should have said, “All Israel will stone him.” If so, our [original] question returns, that it is written, “Let the hands of the witnesses, etc.” Rashi answers that “all Israel” comes [to teach] that there is a proclamation and [therefore we can answer] as we said originally, “All the men of his city will stone him” [means] “in the presence of all the people of his city.” See more about this subject in *parshas Shoftim.*
+**From here [we derive] that there must be a proclamation, etc.** You might ask: How does Rashi know that all that is required is a proclamation? But the verse writes here, “Let all Yisroel hear,” why does Rashi not write “that we wait with him until the festival” as he explains in *parshas* Shoftim (above 17:13) [the verse] “Let all the people hear and fear” [in the section] dealing with זקן ממרא (the rebellious elder)! The answer is that there (17:7) it is written, “Let the hand of the witnesses be against him first to execute him, and the hand of the entire people afterward,” whereas here it implies that the people of his town begin first to stone him as it is written, “And all the men of his city will stone him.” Therefore one must explain [here that the verse means] in the presence of all the people of his city, as Rashi explains below (22:21) regarding, “the people of her city will stone her” written in [the *parsha* of] the defamer, “in the presence of all the people of her city.” But if you say that here [too] we wait with him until the festival, why does it say [to stone him] in the presence of all the people of the city? It would take place in the presence of all Israel since all Israel would be there! Therefore, [this proves that] we certainly do not wait with him until the festival and when Scripture writes “Let all Israel hear,” it means that “there must be a proclamation at the courthouse.” Another answer is: One might ask why it is written [here], “All the men of his city will stone him etc.” when it is written [earlier] (17:7), “Let the hand of the witnesses be against him first etc”? You cannot answer that when it is written “all the men of his city” it means “in the presence of all the men of his city,” because Scripture writes “and let all Israel hear,” which implies that this takes place in the presence of all Israel. So the verse should have said, “All Israel will stone him.” If so, our [original] question returns, that it is written, “Let the hands of the witnesses, etc.” Rashi answers that “all Israel” comes [to teach] that there is a proclamation and [therefore we can answer] as we said originally, “All the men of his city will stone him” [means] “in the presence of all the people of his city.” See more about this subject in *parshas Shoftim.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 21:22:1
@@ -30538,7 +30538,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **לשון ערוב ורבותינו פירשו כו'.** לאפוקי לבדים שאינן טוי ונוז, אין בהם משום שעטנז. ועיין לעיל בפ' קדושים (ויקרא יט יט) :
 
 
-**The meaning is “a mixture.” The Rabbis interpret, etc.** This excludes felt, which is not spun and woven. Such cloth is not subject to the prohibition of a mixture of threads. See earlier in *parshas*Kedoshim (Vayikra 19:19).
+**The meaning is “a mixture.” The Rabbis interpret, etc.** This excludes felt, which is not spun and woven. Such cloth is not subject to the prohibition of a mixture of threads. See earlier in *parshas* Kedoshim (Vayikra 19:19).
 
 
 ###### Siftei Chakhamim, Deuteronomy 22:13:1
@@ -30736,7 +30736,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **שאין בעריות מיתת ב"ד כו'.** ר"ל שאל תקשי ליה, והלא אין עונשין מן הדין, ל"פ שאין בעריות כו'. והואיל ואיכא ביה כרת, א"כ בלא ק"ו נמי ממזר הוא, כיון שהוא מחייבי כריתות, ושומרת יבם של אביו בכרת, שהיא דודתו:
 
 
-**As no act of incest or adultery subject to judicial execution, etc.** Rashi is saying that you should not ask: There is a rule that we cannot add extra punishments [or extra prohibitions to a transgression] through a *kal vachomer* [and similarly we cannot add the status of a bastard to a child resulting from this transgression through a *kal vachomer*]! He explains that “no act of incest, etc.” Therefore, since this transgression is liable to *kares*, the child will be a bastard even without a *kal vachomer*since he is the result of a *kares* prohibition. And the father’s prospective levirate partner is a *kares*prohibition because she is his aunt.
+**As no act of incest or adultery subject to judicial execution, etc.** Rashi is saying that you should not ask: There is a rule that we cannot add extra punishments [or extra prohibitions to a transgression] through a *kal vachomer* [and similarly we cannot add the status of a bastard to a child resulting from this transgression through a *kal vachomer*]! He explains that “no act of incest, etc.” Therefore, since this transgression is liable to *kares*, the child will be a bastard even without a *kal vachomer* since he is the result of a *kares* prohibition. And the father’s prospective levirate partner is a *kares* prohibition because she is his aunt.
 
 
 ###### Siftei Chakhamim, Deuteronomy 23:2:1
@@ -30868,7 +30868,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **ואסור ליכנס למחנה לויה וכ"ש כו'.** ר"ל מדכתיב שני מחנות בפסוק. וא"ת והא אפקיה לשני מחנות חד למצות עשה וחד למצות לא תעשה. ועוד קשה, למה נקט מכ"ש למחנה שכינה, אלא היה לו לינקוט ואסור ליכנס למחנה לויה ולמחנה שכינה. וי"ל דה"פ, דר"ל בזה מה שכתיב ויצא אל מחוץ למחנה, היינו ע"כ מחנה שכינה, דמהיכא תיתי לרבות שאר מחנות, ואחריו כתיב לא יבא אל תוך המחנה, מרבה קרא אפי' מחנה לויה, וא"כ קשה אם נכנס בטומאת קרי למחנה שכינה שהוא קדושה חמורה, אינו עובר אלא בעשה, כדכתיב ויצא וגו', ואם נכנס למחנה לויה שאין בה קדושה כ"כ עובר בלא תעשה שהוא חמור מעשה, כדכתיב לא יבא וגו'. ומתרץ דאם אסור ליכנס למחנה לויה בלא תעשה כ"ש כו'. וא"ת והרי אין עונשין מן הדין. וי"ל ה"מ היכא דלא רומז כלל בתורה, אבל הכא כתיב שעובר בעשה, אלא לא תעשה בא מן הדין, בדבר זה עונשין. והרא"ם תירץ משום דתרווייהו מחנה שכינה ומחנה לויה, משום קדושתה של שכינה הוא, וכחד מחנה חשיבי להו וכו'. ע"ש כי האריך:
 
 
-**He is not permitted to enter the camp of the Levites, certainly not, etc.** Rashi means, because “camp” is written twice in the verse. You might ask that these two “camps,” are being used, one for a positive command and one for a negative command! Furthermore, why does Rashi learn the camp of the *Shechinah* from a *kol shekein*? He should have [simply] said, “And he is not permitted to enter the camp of the Levites or the *Shechinah*.” The answer is that Rashi is saying as follows. When it is written, “He must go out of the camp,” this must mean the camp of *Shechinah* because why should we include any other camps? Afterwards when it is written, “He may not enter into the midst of the camp,” this includes even the camp of Levites. But this raises a difficulty, since one with the defilement of an emission enters the camp of *Shechinah* which has greater sanctity, transgresses only a positive command as it is written, “He must go out, etc.,” but if one enters the camp of the Levites which has less sanctity, one transgress a negative command, which is more severe than a positive command, as it is written, “He may not enter, etc.” [To resolve this difficulty] Rashi answers that if a negative command forbids one from entering the camp of Levites, then “certainly [too], he may not enter the camp of the *Shechinah.*”** You might ask that one is not permitted to derive [new laws that incur] punishment from a *kol shekein*? The answer is that this rule only applies when the law is not hinted to in the Torah at all, but here it is written that he transgresses a positive command, and only the negative command has to be derived from a *kol shekein,* in this case we would punish [someone who transgresses by using such a derivation]. *Re”m* answers that the camp of the *Shechinah* and the camp of the Levites are both [forbidden] because of the sanctity of the *Shechinah* and are [therefore] regarded as one camp, etc., [and in such a case we can derive punishment from a *kol shekein*]. See there where he discusses this at length.
+**He is not permitted to enter the camp of the Levites, certainly not, etc.** Rashi means, because “camp” is written twice in the verse. You might ask that these two “camps,” are being used, one for a positive command and one for a negative command! Furthermore, why does Rashi learn the camp of the *Shechinah* from a *kol shekein*? He should have [simply] said, “And he is not permitted to enter the camp of the Levites or the *Shechinah*.” The answer is that Rashi is saying as follows. When it is written, “He must go out of the camp,” this must mean the camp of *Shechinah* because why should we include any other camps? Afterwards when it is written, “He may not enter into the midst of the camp,” this includes even the camp of Levites. But this raises a difficulty, since one with the defilement of an emission enters the camp of *Shechinah* which has greater sanctity, transgresses only a positive command as it is written, “He must go out, etc.,” but if one enters the camp of the Levites which has less sanctity, one transgress a negative command, which is more severe than a positive command, as it is written, “He may not enter, etc.” [To resolve this difficulty] Rashi answers that if a negative command forbids one from entering the camp of Levites, then “certainly [too], he may not enter the camp of the *Shechinah.*” You might ask that one is not permitted to derive [new laws that incur] punishment from a *kol shekein*? The answer is that this rule only applies when the law is not hinted to in the Torah at all, but here it is written that he transgresses a positive command, and only the negative command has to be derived from a *kol shekein,* in this case we would punish [someone who transgresses by using such a derivation]. *Re”m* answers that the camp of the *Shechinah* and the camp of the Levites are both [forbidden] because of the sanctity of the *Shechinah* and are [therefore] regarded as one camp, etc., [and in such a case we can derive punishment from a *kol shekein*]. See there where he discusses this at length.
 
 
 ###### Siftei Chakhamim, Deuteronomy 23:12:1
@@ -30967,7 +30967,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **לעבור עליו בשני לאוין ועשה.** לא תשיך לאחיך, ולאחיך לא תשיך. ואין להקשות והא הוי ג' לאוין, דכתיב (ויקרא יט יד) ולפני עור לא תתן מכשול. י"ל דהאי לאו הוא לאו שבכללות, דהא דרשינן ביה מי שהוא עור בדבר, כלומר לא תתן לו עצה שאינה הוגנת, ואין לוקין על לאו שבכללות. א"נ כיון דדרשו על העור בדבר, משום הכי לא רצו למנות אותו בכלל הלאוין. והרא"ם פי' עובר בשני לאוין לאו דלא תשיך ולאו דלפני עור לא תתן וגו'. והאריך שם. ומה שכתבתי כן מצאתי:
 
 
-**So that he transgresses, for this, two negative commandments and one positive commandment.**“You may not pay usury to your brother,” and, “To your brother you may not pay usury.” You might ask: There are three negative commandments, because it is written (Vayikra 19:14), “Before a blind person you shall not place a stumbling block.” The answer is that this negative commandment is a לאו שבכללות (a negative general commandment that includes many different things), because [besides the verse’s simple meaning] we expound from it, “Someone who is blind regarding some matter,” i.e., you should not give someone bad advice, and we do not give lashes for [violating] a לאו שבכללות. Alternatively, because they expound this as [also] meaning someone who was blind regarding some matter, they do not want to count it among the negative commandments [here]. *Re”m explains that he transgresses two negative commandments, the negative command of “You may not pay usury to your brother,” and the negative commandment of “Before a blind person you shall not place, etc.” He discusses this there at length. But what I have written, so I have found.*
+**So that he transgresses, for this, two negative commandments and one positive commandment.** “You may not pay usury to your brother,” and, “To your brother you may not pay usury.” You might ask: There are three negative commandments, because it is written (Vayikra 19:14), “Before a blind person you shall not place a stumbling block.” The answer is that this negative commandment is a לאו שבכללות (a negative general commandment that includes many different things), because [besides the verse’s simple meaning] we expound from it, “Someone who is blind regarding some matter,” i.e., you should not give someone bad advice, and we do not give lashes for [violating] a לאו שבכללות. Alternatively, because they expound this as [also] meaning someone who was blind regarding some matter, they do not want to count it among the negative commandments [here]. *Re”m explains that he transgresses two negative commandments, the negative command of “You may not pay usury to your brother,” and the negative commandment of “Before a blind person you shall not place, etc.” He discusses this there at length. But what I have written, so I have found.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 23:22:1
@@ -31272,7 +31272,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **מכאן אמרו עומר שיש בו סאתיים כו'.** דאם הקפידה תורה על סאתיים, מה לי גדיש מה לי עומר:
 
 
-**From here we derive that a sheaf containing two seahs<b> etc.** Because if the Torah is particular about two *seah,* what difference does it make if it is a heap or a sheaf? </b>
+**From here we derive that a sheaf containing two seahs etc.** Because if the Torah is particular about two *seah,* what difference does it make if it is a heap or a sheaf?
 
 
 ###### Siftei Chakhamim, Deuteronomy 24:19:3
@@ -31368,7 +31368,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **לאו שלא ניתק לעשה.** הא ניתק לעשה אין לוקין. והוא הדין לאו שאין בו מעשה, ושניתן לאזהרת מיתת בית דין, ושניתן לתשלומין, ולאו שבכללות, כדאיתא במסכת מכות (יג.):
 
 
-**A negative commandment unattached to a positive commandment.** But if it is attached to a positive commandment, one is not flogged. The same applies to a negative commandment that involves no physical action, or that is subject to warning of death by court, or that is subject to financial restitution, or a general negative commandment that includes many things, as stated in *maseches*Makos (13a).
+**A negative commandment unattached to a positive commandment.** But if it is attached to a positive commandment, one is not flogged. The same applies to a negative commandment that involves no physical action, or that is subject to warning of death by court, or that is subject to financial restitution, or a general negative commandment that includes many things, as stated in *maseches* Makos (13a).
 
 
 ###### Siftei Chakhamim, Deuteronomy 25:2:1
@@ -31511,7 +31511,7 @@ And consumes a tartamor**of meat, etc.** Because you might ask: What do the witn
 **פרט לאילונית שאינה יולדת.** ושיעור הכתוב כך הוא, ולקחה לו לאשה והיה הבכור, כלומר, המייבם יהיה בכור. אשר תלד, ואותה יבמה תהא ראוייה לילד, פרט לאילונית וכו':
 
 
-This excludes the eilonis,**who cannot bear children.** The verse is read as follows, “Marrying her to be his wife... He shall be the firstborn.” I.e., the one performing the levirate marriage shall be the firstborn. “When she is capable of bearing children,” i.e., that *yevamah* should be capable of bearing children. This excludes the *eilonis* etc.
+This excludes the eilonis, **who cannot bear children.** The verse is read as follows, “Marrying her to be his wife... He shall be the firstborn.” I.e., the one performing the levirate marriage shall be the firstborn. “When she is capable of bearing children,” i.e., that *yevamah* should be capable of bearing children. This excludes the *eilonis* etc.
 
 
 ###### Siftei Chakhamim, Deuteronomy 25:6:3
@@ -31750,7 +31750,7 @@ No peace can result from altercation (מצות**).** Rashi here uses the term מ
 **מגיד שלא נתחייבו בביכורים כו'.** ואם תאמר למה לא מפרש רש"י זה לעיל בפרשת שופטים (יז יד) גבי פר' מלך, דהתם ג"כ כתיב וירשתה וישבתה בה. וי"ל דדעת רש"י לתרץ למה ליה למימר כאן וירשתה וישבת בה, דהא ממלך גמרינן, דילפינן ביאה ביאה מהדדי, מה התם אינן חייבים אלא אחר כיבוש וחילוק, אף הכא כן, והאי גזירה שוה גמירי דהיא הלכה למשה מסיני, כמו שפירש רש"י בפרשת שלח לך (במדבר טו יח) גבי חלה, על בבואכם אל הארץ, משונה ביאה זו מכל ביאות שבתורה וכו', וכיון שפרט לך באחת מהן וכו', ר"ל וכיון שפרט לך במלך שאינו אלא לאחר ירושה וישיבה, אף כולם כן, אלמא דגזירה שוה גמורה הוא, וא"כ לל"ל כאן וירשתה וישבת בה. ומתרץ, מגיד שלא נתחייבו בבכורים וכו', א"כ בענין אכילה מדבר, והוה אמינא דמיד חייבים בביכורים קודם שנהנין מהן, כדאמרינן (ברכות לה.) כל הנהנה מן העה"ז בלא ברכה כאלו מעל, ולא הוי ילפינן גז"ש ממלך, לכן צריך לפרש ביה בהדיא וירשתה וישבת בה. אבל לעיל בפרשת שופטים לא הוה ילפינן לה מביכורים, דה"א מיד כשנכנסין לארץ מחויבים להעמיד מלך, דהא בשביל זה משימין עליהם מלך כדי שיצא לפניהם למלחמה, ואין לך צורך יותר גדול משעת כיבוש וחילוק, דאז היה עיקר מלחמה. ולכן צריך לפרש בה וירשתה וישבתה בה שאינו אלא לאחר כיבוש וחילוק, כדי שיתלו הכיבוש בהקב"ה ולא במלך בשר ודם:
 
 
-**This teaches that they were not obligated to bring the first fruits, etc.** You might ask why did Rashi not explain this earlier in*parshas* Shoftim (17:14) in the section [dealing with the appointing] a king, for there too it is written, “and inherit it and live in it”? The answer is that Rashi wants to explain why here it says, “And you inherit it and settle it.” For the [the law derived from these words] could be derived from the section dealing with [appointing] a king since we derive [from the term] “come” “come” from each other. Just as there they are not obligated [to appoint a king] until after the conquering and apportioning [the Land], so too here. And there is a tradition that this *gezeira shava* is a halacha given to Moshe at Sinai as Rashi explains in *parshas* Shelach Lecha (Bamidbar 15:18) regarding *challah.* [He comments there on the verse], “At your coming to the land,” that, “This [term] 'coming' is different from all the 'comings' in the Torah, etc. because Scripture specified with one of them, etc.” I.e., since it specified regarding [the obligation of appointing] a king, that it does not apply until after inheritance and settling [the Land], so too with all of them. Thus we see that this is an absolute *gezeira shava.* And if so, why does the verse here need to write “and you inherit it and settle it”? Rashi answers, “This teaches that they were not obligated to bring the first fruits, etc.” Apparently this verse is talking about eating [fruits], so one might have thought there is an obligation to bring first fruits immediately [after arriving in the Land] before benefiting from them, as we say (Berachos 35a), “Whoever benefits from this world without a blessing is considered as if he committed sacrilege,” and we would not have applied the *gezeira shava* from [appointing] a king. Therefore Rashi has to explain explicitly, “'And you inherit it and settle it,' [This teaches, etc.”] However, above in *parshas* Shoftim [the verse also has to specify that it is only after settlement, as] we would not learn this from first fruits, because one might think that they are obligated to appoint a king immediately they enter the Land, because the king is appointed to lead them in war, and there is no greater need for this than during the conquest and apportionment, since that is the main time of war. Therefore the verse there has to explain [by saying], “And inherit it and settle in it,” that this [appointing] is only after conquest and apportionment, in order that they give credit for the conquest to the Holy One and not to a mortal king.
+**This teaches that they were not obligated to bring the first fruits, etc.** You might ask why did Rashi not explain this earlier in *parshas* Shoftim (17:14) in the section [dealing with the appointing] a king, for there too it is written, “and inherit it and live in it”? The answer is that Rashi wants to explain why here it says, “And you inherit it and settle it.” For the [the law derived from these words] could be derived from the section dealing with [appointing] a king since we derive [from the term] “come” “come” from each other. Just as there they are not obligated [to appoint a king] until after the conquering and apportioning [the Land], so too here. And there is a tradition that this *gezeira shava* is a halacha given to Moshe at Sinai as Rashi explains in *parshas* Shelach Lecha (Bamidbar 15:18) regarding *challah.* [He comments there on the verse], “At your coming to the land,” that, “This [term] 'coming' is different from all the 'comings' in the Torah, etc. because Scripture specified with one of them, etc.” I.e., since it specified regarding [the obligation of appointing] a king, that it does not apply until after inheritance and settling [the Land], so too with all of them. Thus we see that this is an absolute *gezeira shava.* And if so, why does the verse here need to write “and you inherit it and settle it”? Rashi answers, “This teaches that they were not obligated to bring the first fruits, etc.” Apparently this verse is talking about eating [fruits], so one might have thought there is an obligation to bring first fruits immediately [after arriving in the Land] before benefiting from them, as we say (Berachos 35a), “Whoever benefits from this world without a blessing is considered as if he committed sacrilege,” and we would not have applied the *gezeira shava* from [appointing] a king. Therefore Rashi has to explain explicitly, “'And you inherit it and settle it,' [This teaches, etc.”] However, above in *parshas* Shoftim [the verse also has to specify that it is only after settlement, as] we would not learn this from first fruits, because one might think that they are obligated to appoint a king immediately they enter the Land, because the king is appointed to lead them in war, and there is no greater need for this than during the conquest and apportionment, since that is the main time of war. Therefore the verse there has to explain [by saying], “And inherit it and settle in it,” that this [appointing] is only after conquest and apportionment, in order that they give credit for the conquest to the Holy One and not to a mortal king.
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:2:1
@@ -31761,7 +31761,7 @@ No peace can result from altercation (מצות**).** Rashi here uses the term מ
 **ולא כל ראשית כו'.** כך היא הנוסחא ברוב ספרים שבידינו. והקשה ע"ז הרא"ם, ל"ל מראשית, תיפוק ליה מג"ש דארץ ארץ שאין חייבין בביכורים אלא ז' מינין בלבד. ועוד מ"ש הכא דרשי' מראשית ולא כל ראשית, למעט שלא יהיו ראשית כל האילנות חייבין בביכורים אלא מקצתן בלבד, ומ"ש גבי חלה (במדבר טו כא) דדרשינן מראשית ולא כל ראשית, למעט שלא יעשה כל עיסתו חלה. והאריך בזה. ועיין בנח"י באריכות:
 
 
-**But not all the first, etc.** This is the text in most books that are available to us. *Re”m* asks on this: Why learn this law from “*of* the first”? Derive it from the *gezeira shava* of “land” “land,” that only fruits of the seven species are subject to “first fruits”? Also, why is it different here that we expound “*of* the first” and not all the first to exclude, that not all trees are subject to the first fruit obligation, but only some of them. And why is *challah* (Bamidbar 15:21) different that we expound from “*of* the first” but *not* *all* the first, to exclude, that one may not make the whole dough *challah.*He discusses this at length. See the Nachalas Yaakov at length.
+**But not all the first, etc.** This is the text in most books that are available to us. *Re”m* asks on this: Why learn this law from “*of* the first”? Derive it from the *gezeira shava* of “land” “land,” that only fruits of the seven species are subject to “first fruits”? Also, why is it different here that we expound “*of* the first” and not all the first to exclude, that not all trees are subject to the first fruit obligation, but only some of them. And why is *challah* (Bamidbar 15:21) different that we expound from “*of* the first” but *not all* the first, to exclude, that one may not make the whole dough *challah.* He discusses this at length. See the Nachalas Yaakov at length.
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:2:2
@@ -31772,7 +31772,7 @@ No peace can result from altercation (מצות**).** Rashi here uses the term מ
 **זית אגורי ששמנו אגור בתוכו.** וא"ת והא בפרשת עקב (לעיל ח ח) פי' זית שמן זית העושה שמן, כי יש זיתים שאין עושין שמן, ולמה לא פירש התם כמו שפי' הכא. וי"ל דלעיל מיירי בשבח א"י ועל זה פירש זיתים העושין שמן, כלומר בשאר ארצות יש זיתים שאין עושין שמן, לאפוקי בארץ ישראל כל הזיתים שבה כולם עושין שמן. והכא מיירי קרא בביכורים, שאין מביאין ביכורים אלא מפירות א"י ומשבח פירות א"י, כדילפינן מג"ש דארץ ארץ, והוי כאלו נכתבו נמי בהדיא הפירות בפרשת ביכורים, וזית דהכא מיירי בזיתים דארץ ישראל שכולן עושין שמן, כדפרש"י בפ' עקב, וא"כ אתי שפיר מה שפירש זית שמן ששמנו אגור בתוכו וכו', כי יש זיתים ששמנן זב מהן בעת הגשם ואינן טובים כ"כ, ל"פ זית אגורי וכו'. ובזה יתורץ ג"כ מה שמקשים דברי הרא"ם אהדדי:
 
 
-The aguri**olive, with its oil gathered inside.** You might ask: In *parshas* Eikev (above 8:8), Rashi explains, “' oil, olives,' Its meaning is, olives that produce oil.” Why does Rashi not explain there as he explains here [that “oil, olives” means the *aguri* olive]? The answer is that above he is discussing the praise of the Land of Israel; and regarding that he explains, “Olives that produce oil,” meaning that in other lands there are olives that do not produce oil, whereas in the Land of Israel, all its olives produce oil. But here he is discussing the verse dealing with the first fruits, and we bring only first fruits from the fruits of the Land of Israel by which the Land of Israel is extolled, as we derive from [the *gezeira shava* of] “land,” “land,” and it is as if the verse had explicitly written these fruits in the *parsha* of first fruits here as well. And here [too], “olive” means the olives of the Land of Israel and they all produce oil as Rashi explains in *parshas* Eikev. If so, it is understandable why he explains [the further point that for the mitzvah of first fruits that must be from the very best, one must bring] “the *aguri* olive, whose oil is gathered inside,” because there are olives whose oil oozes out during rainfall and these are not as good. Therefore Rashi explains, “The *aguri* olive, etc.” This also answers the contradiction in *Re”m*'s words [where he seems to be saying that all the olives in the world produce oil].
+The aguri **olive, with its oil gathered inside.** You might ask: In *parshas* Eikev (above 8:8), Rashi explains, “' oil, olives,' Its meaning is, olives that produce oil.” Why does Rashi not explain there as he explains here [that “oil, olives” means the *aguri* olive]? The answer is that above he is discussing the praise of the Land of Israel; and regarding that he explains, “Olives that produce oil,” meaning that in other lands there are olives that do not produce oil, whereas in the Land of Israel, all its olives produce oil. But here he is discussing the verse dealing with the first fruits, and we bring only first fruits from the fruits of the Land of Israel by which the Land of Israel is extolled, as we derive from [the *gezeira shava* of] “land,” “land,” and it is as if the verse had explicitly written these fruits in the *parsha* of first fruits here as well. And here [too], “olive” means the olives of the Land of Israel and they all produce oil as Rashi explains in *parshas* Eikev. If so, it is understandable why he explains [the further point that for the mitzvah of first fruits that must be from the very best, one must bring] “the *aguri* olive, whose oil is gathered inside,” because there are olives whose oil oozes out during rainfall and these are not as good. Therefore Rashi explains, “The *aguri* olive, etc.” This also answers the contradiction in *Re”m*'s words [where he seems to be saying that all the olives in the world produce oil].
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:2:3
@@ -31827,7 +31827,7 @@ The aguri**olive, with its oil gathered inside.** You might ask: In *parshas* Ei
 **מניח ידו תחת יד הבעלים ומניף.** פירשתי בפרשת צו (ויקרא ז ל) ובפ' תצוה (שמות כט כד) ובפ' אמור (ויקרא כג יא). והוכחתו מדה"ל ולקח הכהן הטנא והניחו לפני מזבח ה' וגו', מידך ל"ל, אלא מידך מופנה לג"ש, נאמר כאן יד ונאמר בבעלים דשלמים יד (שם ז ל), מה להלן תנופה כדמפורש שם אף יד דהכא לענין תנופה. והתנופה דהכא פירש"י בפ' לולב וערבה (סוכה מז:) שהבעלים אוחזים בשפת הטנא, וכהן מניח ידיו תחת שוליו של טנא. ואע"פ דגבי שלמים הכהן מניח ידו תחת יד בעלים ממש, משום דגבי שלמים ליכא שפה ושולים, משום הכי ידו של כהן תחת יד הבעלים ממש:
 
 
-**Places his hand below the owner’s hand and waves.** I already explained [how Rashi knows this] in *parshas* Tzav (Vayikra 7:30) and in *parshas* Tetzaveh (Shmos 29:24) and in *parshas* Emor (Vayikra 23:11). His proof is that it should have said, “The *kohein* shall then take the basket and place it before the altar of Adonoy, etc.” Why does it say “from your hand”? Thus “from your hand” is available for a *gezeira shava*. It says “hand” here and it says “hand” by the owner of a peace offering (ibid 7:30). Just as over there, there is waving, as it is specified there, so too, the “hand” over here involves waving. Regarding the waving here, Rashi explains in Chapter*Lulav Ve'arava* (Sukkah 47b) that the owner holds the edge of the basket while the *kohein* places his hands beneath the bottom of the basket. Even though regarding peace offerings, the *kohein* puts his hand directly under the owner’s hand, that is because a peace offering has no edge or bottom, therefore the *kohein’s* hand is directly under the owner’s hand.
+**Places his hand below the owner’s hand and waves.** I already explained [how Rashi knows this] in *parshas* Tzav (Vayikra 7:30) and in *parshas* Tetzaveh (Shmos 29:24) and in *parshas* Emor (Vayikra 23:11). His proof is that it should have said, “The *kohein* shall then take the basket and place it before the altar of Adonoy, etc.” Why does it say “from your hand”? Thus “from your hand” is available for a *gezeira shava*. It says “hand” here and it says “hand” by the owner of a peace offering (ibid 7:30). Just as over there, there is waving, as it is specified there, so too, the “hand” over here involves waving. Regarding the waving here, Rashi explains in Chapter *Lulav Ve'arava* (Sukkah 47b) that the owner holds the edge of the basket while the *kohein* places his hands beneath the bottom of the basket. Even though regarding peace offerings, the *kohein* puts his hand directly under the owner’s hand, that is because a peace offering has no edge or bottom, therefore the *kohein’s* hand is directly under the owner’s hand.
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:5:1
@@ -31915,7 +31915,7 @@ The aguri**olive, with its oil gathered inside.** You might ask: In *parshas* Ei
 **אלא בזמן שמחה כו'.** דאם לא כן מאי שמחה שייך כאן שכתב ושמחת וגו', והלא אינן נאכלים לזרים, דאיתקשו לתרומה, לכ"פ מכאן אמרו וכו'. ולכן נמי גבי הלוי והגר אין לפרש כמו בפרשת ראה (לעיל יב יח) שאתה מחוייב לשמח אותם עמך, כיון שאסורים להם, לכ"פ שגם הם מחוייבים בביכורים [דבק טוב]:
 
 
-**Except during the time of rejoicing, etc.** Otherwise, what rejoicing is there that it is written “you shall rejoice, etc.”? It is not eaten by non-kohanim because its laws are derived from *terumah*[which is forbidden to non-kohanim]? Therefore he explains, “From here they derive, etc.” Therefore, regarding the Levi and the proselyte too, you cannot explain as in *parshas* Re'ei (above 12:18), that you are obligated to have them rejoice with you, since it is forbidden to them. Therefore he explains that they too are obligated in first fruits (Devek Tov).
+**Except during the time of rejoicing, etc.** Otherwise, what rejoicing is there that it is written “you shall rejoice, etc.”? It is not eaten by non-kohanim because its laws are derived from *terumah* [which is forbidden to non-kohanim]? Therefore he explains, “From here they derive, etc.” Therefore, regarding the Levi and the proselyte too, you cannot explain as in *parshas* Re'ei (above 12:18), that you are obligated to have them rejoice with you, since it is forbidden to them. Therefore he explains that they too are obligated in first fruits (Devek Tov).
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:11:2
@@ -32003,7 +32003,7 @@ The aguri**olive, with its oil gathered inside.** You might ask: In *parshas* Ei
 **פחות מחצי קב חטים וכו'.** שהוא י"ב ביצים, אבל שעורים צריך ליתן לו קב. ודוקא בגורן צריך ליתן לו חצי קב חטים, אבל בעיר אין צריך ליתן לו חצי קב, שבעיר יכול לילך גם כן לאחרים, משא"כ בגרנות שהגרנות רחוקים זה מזה:
 
 
-Less than half a kav**of wheat, etc.** Which is [the volume of] twelve eggs. But of barley one has to give him a [whole] *kav.* And one only has to give him a half a *kav* of wheat at the threshing area, because in town one does not have to give him a half *kav,* because in town he can go to others as well. However, this is not the case regarding threshing areas because they are distant from each other.
+Less than half a kav **of wheat, etc.** Which is [the volume of] twelve eggs. But of barley one has to give him a [whole] *kav.* And one only has to give him a half a *kav* of wheat at the threshing area, because in town one does not have to give him a half *kav,* because in town he can go to others as well. However, this is not the case regarding threshing areas because they are distant from each other.
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:13:1
@@ -32058,7 +32058,7 @@ This includes the terumah**-gift, and the first fruits.** [In some texts] Rashi 
 **שהתרומה קרויה ראשית כו'.** רצונו בזה והיכן הקפידה התורה בזה על הסדר:
 
 
-For terumah**is entitled “the first, etc.”** Rashi wants to explain from where we know the Torah is particular about the order.
+For terumah **is entitled “the first, etc.”** Rashi wants to explain from where we know the Torah is particular about the order.
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:13:6
@@ -32179,7 +32179,7 @@ For terumah**is entitled “the first, etc.”** Rashi wants to explain from whe
 **בת קול מברכתו כו'.** דק"ל בודאי להכי נסמכה פרשה זו דהכא לפרשת ביכורים, שיהא נמי הא דכתיב ושמרת וגו' קאי אפרשת ביכורים, ואיך נופל אפרשת ביכורים ושמרת ועשית אותם וגו', כיון שפרשת ביכורים כתיב שכבר עשה המעשה, שכבר הביא הביכורים, כדמשמע מהשקיפה ממעון קדשך וגו'. ל"פ בת קול מברכתו כו'. [הרא"ם]: ולי נראה דק"ל דאם הקרא כפשוטו ל"ל דכתיב היום הזה וכו', הא כבר הזהיר על זה בפרשת והיה אם שמוע (לעיל יא יג) ובפ' ואהבת (שם ו ה), אלא ע"כ צ"ל דכל הענין קאי על הבאת ביכורים, וא"כ מאי דכתיב ושמרת ועשית, על מה קאי, ואיך נתקשר ודבוק עם את ה' האמרת וכו'. אלא ע"כ ברכה, שבת קול מברכת אותו וכו':
 
 
-**A heavenly echo blesses him, etc.** Rashi is answering the question: This *parsha* is certainly juxtaposed to the *parsha* of first fruits. Therefore [the words], “You shall observe, etc.,” refer to the *parsha* of first fruits. But how can “you shall observe and perform them, etc.” refer to the *parsha*of first fruits if in the *parsha* of first fruits it is written that he already completed the entire procedure and has already brought the first fruits, as is indicated by the verse, “View, from Your sacred residence, etc.”? Therefore Rashi explains, “A heavenly echo blesses him, etc.” (*Re”m*). To me it seems that Rashi is answering the question: According to the verse's straightforward meaning, why is it written, “This very day, etc.”? Hashem already commanded this in the *parsha* of** “Should you thoroughly heed My commandments” (above 11:13), and in the *parsha* of “You are to love” (ibid 6:5). Perforce, the whole matter refers to bringing the first fruits, and if so, why is it written, “You shall observe and perform them”? What is it referring to? And how is it connected to, “Adonoy, you have distinguished today, etc.”? Therefore it must be that, “A heavenly echo blesses him, etc.”
+**A heavenly echo blesses him, etc.** Rashi is answering the question: This *parsha* is certainly juxtaposed to the *parsha* of first fruits. Therefore [the words], “You shall observe, etc.,” refer to the *parsha* of first fruits. But how can “you shall observe and perform them, etc.” refer to the *parsha* of first fruits if in the *parsha* of first fruits it is written that he already completed the entire procedure and has already brought the first fruits, as is indicated by the verse, “View, from Your sacred residence, etc.”? Therefore Rashi explains, “A heavenly echo blesses him, etc.” (*Re”m*). To me it seems that Rashi is answering the question: According to the verse's straightforward meaning, why is it written, “This very day, etc.”? Hashem already commanded this in the *parsha* of “Should you thoroughly heed My commandments” (above 11:13), and in the *parsha* of “You are to love” (ibid 6:5). Perforce, the whole matter refers to bringing the first fruits, and if so, why is it written, “You shall observe and perform them”? What is it referring to? And how is it connected to, “Adonoy, you have distinguished today, etc.”? Therefore it must be that, “A heavenly echo blesses him, etc.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 26:17:1
@@ -32223,7 +32223,7 @@ For terumah**is entitled “the first, etc.”** Rashi wants to explain from whe
 **לשון הווה כו'.** פי' היה שומר המצוה הזאת תמיד. לא לשון ציווי, דא"כ היה לינקד השי"ן בשו"א. ואין לפרשו שהוא מקור, דא"כ שמור תשמור מבעיא ליה, כמו פתוח תפתח (לעיל טו ח) נתון תתן (שם שם י). [רא"ם]:
 
 
-**This denotes constancy, etc.** Meaning, you should always keep this commandment. It is not an expression that denotes a command because if so, it would have been punctuated with a *sheva*underneath the שי"ן. You also cannot say that it is an infinitive because then it should have said שמור תשמור, as in פתוח תפתח (above 15:8), נתון תתן (ibid. v. 10). (*Re”m)*
+**This denotes constancy, etc.** Meaning, you should always keep this commandment. It is not an expression that denotes a command because if so, it would have been punctuated with a *sheva* underneath the שי"ן. You also cannot say that it is an infinitive because then it should have said שמור תשמור, as in פתוח תפתח (above 15:8), נתון תתן (ibid. v. 10). (*Re”m)*
 
 
 ###### Siftei Chakhamim, Deuteronomy 27:2:1
@@ -32234,7 +32234,7 @@ For terumah**is entitled “the first, etc.”** Rashi wants to explain from whe
 **ג' מיני אבנים היו כו'.** מן המקראות דהכא לא מוכח מידי, אלא מן המקראות שביהושע מוכח הכל. דביהושע (ד ב) כתיב שנים עשר אבנים הקימו בירדן במקום כפות רגלי הכהנים, ושנים עשר אבנים הקימו בגלגל במלון ראשון של א"י. ועל אותם אבנים כתב מתחלה בהר עיבל כל התורה. ומשום דכתיב ביהושע שני מיני אבנים, דהיינו ירדן וגלגל, משום הכי נקט רש"י תחלה שני מקומות אלו, אע"פ שמתחלה הקימו אותן בהר עיבל, כיון שקלפו אותן ולקחו והקימו אותם בגלגל, משום הכי נקטינהו בהדדי. ועל זה כתב רש"י כדאיתא במסכת סוטה, דהתם מביא הקרא דספר יהושע. וג' מיני אבנים שכתב רש"י, ר"ל ג' מיני מקומות. ובזה יתורצו קושיות הרא"ם שהקשה על רש"י ז"ל ממסכת סוטה פרק אלו נאמרין:
 
 
-**There were three kinds of stones, etc.** Nothing can be proved from the verses here. Rather, everything is proved from the verses in Yehoshua. It is written there (4:2) that they erected twelve stones in the Jordan at the place where the *kohanim's* feet stood, and they erected twelve stones in Gilgal, the first place they sojourned in the Land of Israel. And on those stones [of Gilgal] Yehoshua had previously written the whole Torah at Mount Eival. Because *sefer* Yehoshua mentions these two types of stones, i.e. those of the Jordan and those of the Gilgal, Rashi therefore mentions them first, even though they [i.e. the ones of Gilgal] were first erected at Mount Eival. But because they removed them, and took and erected them in Gilgal, Rashi mentions them [those of the Jordan and the Gilgal] together. Regarding this Rashi writes “As stated in Tractate Sotah,” because that is where the verses of *sefer* Yehoshua are cited. And when Rashi writes “three kinds of stones,” he means [two kinds at] three different sites. This answers the questions raised by *Re”m* against Rashi from Tractate** Sotah Chapter Eilu Ne'emarin.
+**There were three kinds of stones, etc.** Nothing can be proved from the verses here. Rather, everything is proved from the verses in Yehoshua. It is written there (4:2) that they erected twelve stones in the Jordan at the place where the *kohanim's* feet stood, and they erected twelve stones in Gilgal, the first place they sojourned in the Land of Israel. And on those stones [of Gilgal] Yehoshua had previously written the whole Torah at Mount Eival. Because *sefer* Yehoshua mentions these two types of stones, i.e. those of the Jordan and those of the Gilgal, Rashi therefore mentions them first, even though they [i.e. the ones of Gilgal] were first erected at Mount Eival. But because they removed them, and took and erected them in Gilgal, Rashi mentions them [those of the Jordan and the Gilgal] together. Regarding this Rashi writes “As stated in Tractate Sotah,” because that is where the verses of *sefer* Yehoshua are cited. And when Rashi writes “three kinds of stones,” he means [two kinds at] three different sites. This answers the questions raised by *Re”m* against Rashi from Tractate Sotah Chapter Eilu Ne'emarin.
 
 
 ###### Siftei Chakhamim, Deuteronomy 27:8:1
@@ -32278,7 +32278,7 @@ For terumah**is entitled “the first, etc.”** Rashi wants to explain from whe
 **הסומא בדבר ומשיאו עצה רעה.** דגמרינן משגה משגה מפ' קדושים. והתם גופא מנלן עיין בפרשת קדושים (ויקרא יט יד):
 
 
-**Blind concerning a particular matter, and he offers ill advice.** We derive [our case of one who] misleads from misleads [i.e., the case of not putting a stumbling block before the blind] in *parshas*Kedoshim. And from where we derive that case itself? See *parshas* Kedoshim (Vayikra 19:14).
+**Blind concerning a particular matter, and he offers ill advice.** We derive [our case of one who] misleads from misleads [i.e., the case of not putting a stumbling block before the blind] in *parshas* Kedoshim. And from where we derive that case itself? See *parshas* Kedoshim (Vayikra 19:14).
 
 
 ###### Siftei Chakhamim, Deuteronomy 27:24:1
@@ -32399,7 +32399,7 @@ Targum: עד דתיבד**, meaning, etc.** Because according to its straightforw
 **קללות הללו משה מפי עצמו אמרן כו'.** ה"פ משה ביקש מהקב"ה שיתן לו רשות לקללם הכי, ונתן לו הקב"ה רשות, וא"כ הכל אתי שפיר הא דאמרינן (סנהדרין צט.) אפילו אות אחת לא חידש מעצמו, ר"ל בלי רשות הקב"ה. והא דפירש מפי עצמו אמרן, ר"ל שהוא היה מבקש מהקב"ה. והתוספות כתבו בפ' בני העיר (מגילה לא:) משה מפי עצמן אמרן וברוח הקודש. ע"כ:
 
 
-**These curses Moshe articulated himself, etc.** Meaning that Moshe asked the Holy One for permission to curse them this way, and the Holy One granted him permission. This resolves the Gemara's statement (Sanhedrin 99a) that Moshe did not innovate even one letter [in the Torah] on his own i.e., without permission from the Holy One. And when Rashi explains that Moshe “articulated himself,” he means that he first asked the Holy One [for permission]. Tosefos in Chapter*Bnei Ha'ir* (Megilla 31b), [commenting on the Gemora there] write, “Moshe articulated himself, and through Divine Inspiration.”
+**These curses Moshe articulated himself, etc.** Meaning that Moshe asked the Holy One for permission to curse them this way, and the Holy One granted him permission. This resolves the Gemara's statement (Sanhedrin 99a) that Moshe did not innovate even one letter [in the Torah] on his own i.e., without permission from the Holy One. And when Rashi explains that Moshe “articulated himself,” he means that he first asked the Holy One [for permission]. Tosefos in Chapter *Bnei Ha'ir* (Megilla 31b), [commenting on the Gemora there] write, “Moshe articulated himself, and through Divine Inspiration.”
 
 
 ###### Siftei Chakhamim, Deuteronomy 28:23:2
@@ -34082,7 +34082,7 @@ Between one tree and another, between one branch [שוכה**] and the next.** Th
 **ד"א אמון לשון אמונה כו'.** דלטעם הראשון היה קשה למה לא נאמר אומן בוי"ו, ל"פ ד"א כו'. ולד"א קשה היה לו לומר אמון:
 
 
-Another interpretation, אֵמֻן**denotes “faithfulness”, etc.** According to the first reason it is difficult to explain why it did not say אמן with a *vav*. Therefore Rashi gives an alternative explanation. And according to the alternative explanation it is difficult because it should have said אמון.
+Another interpretation, אֵמֻן **denotes “faithfulness”, etc.** According to the first reason it is difficult to explain why it did not say אמן with a *vav*. Therefore Rashi gives an alternative explanation. And according to the alternative explanation it is difficult because it should have said אמון.
 
 
 ###### Siftei Chakhamim, Deuteronomy 32:22:1
@@ -34181,7 +34181,7 @@ Another interpretation of אספה**, “I shall consume, etc.** In other words,
 **והאל"ף התיכונה אינה ראויה בו כלל.** פי' ועוד סתירה אחרת:
 
 
-Also, the middle aleph**is totally inappropriate.** In other words, this is another contradiction.
+Also, the middle aleph **is totally inappropriate.** In other words, this is another contradiction.
 
 
 ###### Siftei Chakhamim, Deuteronomy 32:26:3
@@ -34266,7 +34266,7 @@ Also, the middle aleph**is totally inappropriate.** In other words, this is anot
 **כל צור שבמקרא כו'.** ר"ל והיכן נזכר סלע במקרא:
 
 
-צור**in Scripture always denotes a rock.** Rashi wants to explain also where the word סלע (rock) is mentioned in Scripture.
+צור **in Scripture always denotes a rock.** Rashi wants to explain also where the word סלע (rock) is mentioned in Scripture.
 
 
 ###### Siftei Chakhamim, Deuteronomy 32:32:1
@@ -34343,7 +34343,7 @@ Also, the middle aleph**is totally inappropriate.** In other words, this is anot
 **ויש מפרשים ושלם שם דבר כמו ושלום.** ופירוש לי הנקם והשילום שאנקם מהם ואשלם להם כפעלם:
 
 
-Some interpret ושִׁלֵם**as a noun, like ושִׁלוּם “and retribution.”** And it means: Mine is the vengeance and the retribution that I will avenge against them and I will punish them according to their deeds.
+Some interpret ושִׁלֵם **as a noun, like ושִׁלוּם “and retribution.”** And it means: Mine is the vengeance and the retribution that I will avenge against them and I will punish them according to their deeds.
 
 
 ###### Siftei Chakhamim, Deuteronomy 32:35:4
@@ -34409,7 +34409,7 @@ Some interpret ושִׁלֵם**as a noun, like ושִׁלוּם “and retributi
 **כשיראה כי אזלת יד האויב כו'.** תיקן בזה כמה עניינים, שפירש כי יראה כשיראה, כי מלת כי דהכא כמו כי תבואו וגו' שפירושו כשתבואו. ואזלת, ר"ל הולכת. ומלת יד, שב אל האויב, ואף שלא נזכר פה. והוסיף מלת עליהם, להודיע על מי אזלת היד. ואפס, ר"ל תם, מלשון (בראשית מז טו) אפס כסף. ועצור, ר"ל מכונס על יד המושל. ועזוב, ר"ל מחוזק. והוסיף מלת בהם אחר מלת ואפס, מפני שמלת תם לא יפול רק בהם, כלומר תם בהם היותם עצורים ועזובים. והוסיף מלת הקב"ה אחר מלת ואמר, להודיע שהאומר אי אלהימו הוא הקב"ה. ואמר מלת עליהם, להודיע על מי נאמר אלהימו, שהוא על עבדיו הנזכרים לעיל. ויהיה וי"ו ואמר, כוי"ו ושמר ה' אלהיך (לעיל ז יב) שפירושו ישמור. ויהיה פירוש המקראות כך, שכאשר ייסר השם את עמו בכל אותן היסורים, ויחזור ויתנחם עליהם כשיראה שיד האויב הולכת ומתחזקת עליהם, ותם בהם עצור ועזוב להיותם בלתי שוטר ומושל, יאמר הקב"ה עליהם, איה עבודה זרה שלכם שהייתם בוטחים בהם, יקומו ויעזרכם. לכן ראוי לכם שתבינו מכל הרעות שהבאתי עליכם, ולא היה לכם שום מושיע מכל העבודות אלילים שבטחתם בהם, ולא היה בם כח למחות בידי, מפני שאני הוא שבידי להשפיל ולהרים, ואין מידי מציל. ואחר כך התחיל להזכיר הנקמות שינקים מהאויבים:
 
 
-**When he sees that the power**[lit. hand]**surging, etc.** By this, Rashi corrects several matters. He explains “that He will see” as “when He sees” because the word כי (when) here is like “When (כי) you come to the land, etc.” (Vayikra 25:2) which means “when.” And the word אזלת means “surging.” The word “power” refers back to the enemy, even though it is not mentioned here. He also added the word “against them” to inform who the power is going against. “None (אפס)” means “no more” as in the verse, “for there is no (אפס) money” (Bereishis 47:15). “Structured (עצוב)” means collected under the authority of the ruler. “Fortified” (עזוב) means “strengthened” and he added the term “among them” after “and that there is no one” because “no more” applies only applies to them, i.e. it is finished their being gathered and strengthened. Rashi also adds “The Holy One, Blessed Is He” after “He shall say” to inform that the one who says “Where is their god” is The Holy One, Blessed Is He. He adds “concerning them” to show the subject of “*their* gods” refers to “about His servants” mentioned above. The conjunctive *vav* of ואמר “And He shall say” is like the *vav* of “And the Lord your God will guard (ושמר) for you” (Devarim 7:12) which means “He will guard” [in the future tense]. The meaning of the verses are as follows: When Hashem will inflict suffering on His people with all these afflictions, and He will reconsider and console them when He sees that the power of the enemy becoming greater and greater against them, and they cease to be guarded and held strongly, to be without a protector or a ruler, Hashem will say of them, “Where are your idols in whom you trusted? Let them come and save you.” Therefore it is appropriate for you to understand from all the evils that I have brought on you, and there is no savior from all the idols in whom you trusted. They have no power to stay My hand, because it is I Who has the power to lower or to raise, and “no one can rescue you from My grasp.” Afterwards Scripture mentions the vengeance which He will wreak on the enemies.
+**When he sees that the power** [lit. hand] **surging, etc.** By this, Rashi corrects several matters. He explains “that He will see” as “when He sees” because the word כי (when) here is like “When (כי) you come to the land, etc.” (Vayikra 25:2) which means “when.” And the word אזלת means “surging.” The word “power” refers back to the enemy, even though it is not mentioned here. He also added the word “against them” to inform who the power is going against. “None (אפס)” means “no more” as in the verse, “for there is no (אפס) money” (Bereishis 47:15). “Structured (עצוב)” means collected under the authority of the ruler. “Fortified” (עזוב) means “strengthened” and he added the term “among them” after “and that there is no one” because “no more” applies only applies to them, i.e. it is finished their being gathered and strengthened. Rashi also adds “The Holy One, Blessed Is He” after “He shall say” to inform that the one who says “Where is their god” is The Holy One, Blessed Is He. He adds “concerning them” to show the subject of “*their* gods” refers to “about His servants” mentioned above. The conjunctive *vav* of ואמר “And He shall say” is like the *vav* of “And the Lord your God will guard (ושמר) for you” (Devarim 7:12) which means “He will guard” [in the future tense]. The meaning of the verses are as follows: When Hashem will inflict suffering on His people with all these afflictions, and He will reconsider and console them when He sees that the power of the enemy becoming greater and greater against them, and they cease to be guarded and held strongly, to be without a protector or a ruler, Hashem will say of them, “Where are your idols in whom you trusted? Let them come and save you.” Therefore it is appropriate for you to understand from all the evils that I have brought on you, and there is no savior from all the idols in whom you trusted. They have no power to stay My hand, because it is I Who has the power to lower or to raise, and “no one can rescue you from My grasp.” Afterwards Scripture mentions the vengeance which He will wreak on the enemies.
 
 
 ###### Siftei Chakhamim, Deuteronomy 32:39:1
@@ -34846,7 +34846,7 @@ Some interpret ושִׁלֵם**as a noun, like ושִׁלוּם “and retributi
 **דבר אחר אש דת כתרגומו כו'.** דלטעם ראשון קשה דצריך לסרס המקרא, לכן פי' דבר אחר וכו'. ולפי דבר אחר לחוד קשה, הוה לי' לומר מאש דת, דאז היה פירושו מן אש, כלומר מתוך אש לבן. לכן הוצרך גם לטעם ראשון:
 
 
-Another interpretation, — אש דת**as rendered by Targum [Onkelos], etc.** [Rashi gives two interpretations] because according to the first interpretation one has to rearrange the [words in the] verse; therefore he gives another interpretation, etc. But according to the other interpretation one can ask that it should have said מאש דת, meaning from the fire, i.e., from white fire [as according to this interpretation there is no need to have both black and white fire]. Therefore he also needs the first interpretation.
+Another interpretation, — אש דת **as rendered by Targum [Onkelos], etc.** [Rashi gives two interpretations] because according to the first interpretation one has to rearrange the [words in the] verse; therefore he gives another interpretation, etc. But according to the other interpretation one can ask that it should have said מאש דת, meaning from the fire, i.e., from white fire [as according to this interpretation there is no need to have both black and white fire]. Therefore he also needs the first interpretation.
 
 
 ###### Siftei Chakhamim, Deuteronomy 33:3:1
@@ -34879,7 +34879,7 @@ Another interpretation, — אש דת**as rendered by Targum [Onkelos], etc.** [
 **המ"ם בו קרוב ליסוד כו'.** ר"ל המ"ם למה לי, כיון שפי' תורתך:
 
 
-The מ"ם**here relates to the root, etc.** Rash is answering: Why do we need the “מם if the explanation [of מדברותיך] is Your Torah”?
+The מ"ם **here relates to the root, etc.** Rash is answering: Why do we need the “מם if the explanation [of מדברותיך] is Your Torah”?
 
 
 ###### Siftei Chakhamim, Deuteronomy 33:3:4
@@ -35261,7 +35261,7 @@ The מ"ם**here relates to the root, etc.** Rash is answering: Why do we need th
 **יש בכור שהוא לשון גדולה ומלכות כו'.** ואם כן אף בכור דהכא הוא מלשון גדולה, ופי' מלך היוצא וכו':
 
 
-בכור**sometimes denotes grandeur and regency, etc.** So here too בכור means grandeur; and it means The king descended from him.
+בכור **sometimes denotes grandeur and regency, etc.** So here too בכור means grandeur; and it means The king descended from him.
 
 
 ###### Siftei Chakhamim, Deuteronomy 33:17:2
@@ -35305,7 +35305,7 @@ The מ"ם**here relates to the root, etc.** Rash is answering: Why do we need th
 **נחלת צבי צבאות גוים.** והוא מלשון בצביונם וכו':
 
 
-The territory coveted (צבי**) by hordes of nations.** And this is similar to the expression בצביונם**** (the form *chosen* for them) (Chullin 60a).
+The territory coveted (צבי**) by hordes of nations.** And this is similar to the expression בצביונם (the form *chosen* for them) (Chullin 60a).
 
 
 ###### Siftei Chakhamim, Deuteronomy 33:18:1
@@ -35371,7 +35371,7 @@ The territory coveted (צבי**) by hordes of nations.** And this is similar to 
 **טרית.** טרית מין דג הוא, ושמו טונינו:
 
 
-טרית**(tuna).** טרית is a kind of fish named *tunina.*
+טרית **(tuna).** טרית is a kind of fish named *tunina.*
 
 
 ###### Siftei Chakhamim, Deuteronomy 33:19:5
@@ -35654,7 +35654,7 @@ The territory coveted (צבי**) by hordes of nations.** And this is similar to 
 **שאין כאל בכל אלהי העמים ולא כצורך כו'.** והא דנקט רש"י ולא וכו' ללא צורך. י"ל דקשה לרש"י למה לא נקט אין כאלהי ישורון, כמו שנאמר (תהלים צו ה) כי כל אלהי העמים אלילים, ולמה נקט קרא אין כאל. ועל זה פירוש ולא וכו'. ואל לשון חוזק הוא, כמו שנאמר (יחזקאל יז יג) ואת אילי הארץ לקח. לכך נאמר ג"כ אין כאל, שהוא לשון חוזק:
 
 
-**That none is comparable to Hashem, among all the Gentile deities and not like your Mighty Rock is their rock.**Why does Rashi cite the words and not, etc. [seemingly] for no reason? One might say that he is answering the question: Why the verse does not say, אין כאלהי ישורון (there is none like the God of Yeshurun) as it says (Psalms 96:5), “כל אלהי העמים אלילים (for all the gods of the nations are things of nothingness).” Why does the verse say אין כאל? Regarding this he explains [that the verse means], For not like your [Mighty] Rock is their rock. And אל too is an expression of might as it says (Yechezkel 17:13), And he took away the mighty (אילי) of the land. Therefore it also says אין כאל, which is an expression of might.
+**That none is comparable to Hashem, among all the Gentile deities and not like your Mighty Rock is their rock.** Why does Rashi cite the words and not, etc. [seemingly] for no reason? One might say that he is answering the question: Why the verse does not say, אין כאלהי ישורון (there is none like the God of Yeshurun) as it says (Psalms 96:5), “כל אלהי העמים אלילים (for all the gods of the nations are things of nothingness).” Why does the verse say אין כאל? Regarding this he explains [that the verse means], For not like your [Mighty] Rock is their rock. And אל too is an expression of might as it says (Yechezkel 17:13), And he took away the mighty (אילי) of the land. Therefore it also says אין כאל, which is an expression of might.
 
 
 ###### Siftei Chakhamim, Deuteronomy 33:26:2
@@ -35891,701 +35891,707 @@ The territory coveted (צבי**) by hordes of nations.** And this is similar to 
 
 ---
 
-# Rabbeinu Chananel on Exodus
+# Abarbanel on Malachi
 
-רבינו חננאל על שמות
+אברבנאל על מלאכי
 
-Link: [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus)
+Link: [https://torahapp.org/share/book/Abarbanel%20on%20Malachi](https://torahapp.org/share/book/Abarbanel%20on%20Malachi)
 
-פירוש אבוד מן המאה ה-11 שנלקט מציטוטים שהביאו ממנו פרשנים מאוחרים לו ומקטעי כתבי יד שהתגלו בגניזת קהיר.
+פירוש לתורה ולנביאים מן המאה ה-15; כל קטע חדש בו נפתח ברשימת שאלות על הטקסט המקראי.
 
-11th-century commentary reconstructed from citations in later Torah commentators and fragments of manuscripts discovered in the Cairo Genizah.
+15th-century commentary on the Torah and Prophets, opening each section with a list of questions on the biblical text.
 
 Sections: Chapter-Verse-Comment
 
-Location: Tanakh/Rishonim on Tanakh/Rabbeinu Chananel/Torah
+Location: Tanakh/Rishonim on Tanakh/Abarbanel/Prophets
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Migdal Chananel, Berlin, 1876 (Segments: 46, License: Public Domain)
-
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 41)
+Version (He): Abarbanel, Tel Aviv 1960 (Segments: 69, License: unknown)
 
 
-## Chapter 3
+## Chapter 1
 
 
-### Verse 9
+### Verse 1
 
-###### Rabbeinu Chananel on Exodus 3:9:1
+###### Abarbanel on Malachi 1:1:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:9:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:9:1)
-
-
-**וגם ראיתי את הלחץ אשר מצרים לוחצים אותם.** מפני שנכנסו למצרים בשבעים נפש והושיבם יוסף בארץ גשן ולא היתה הארץ מכילה אותם כי היתה הברכה בהם. והמצרים לא היו מניחים אותם להתרחב בארץ אבל היו לוחצים ודוחקים אותם כמו שאמר הכתוב (שופטים א') וילחצו האמורי את בני דן ההרה כי לא נתנו לרדת בעמק:
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:1)
 
 
-וגם ראיתי את הלחץ אשר מצרים לוחצים אותם. The pressure mentioned resulted from the fact that the family of Yaakov who numbered only seventy souls when they came to Egypt and were settled by Joseph in the region of Goshen, increased and multiplied so that this region became far too small to contain them and to offer them a livelihood. It was G’d’s blessing which led to this eventual problem as the Egyptians were not willing to cede additional parts of their land to the Israelites. This phenomenon of artificially forcing a large population into an inadequate amount of land is also described in Judges 1,34, where the Emorite is described as trying to compress the increasing numbers of the tribe of Dan into a mountainous region, not allowing them to take up residence in the plains below.
+כפי הנראה הספר הזה כולו הוא נבואה אחת מתדבקת ומתקשרת בדבריה. ויש בה שמונה פרשיות. האחת משא דבר ה'. השני ואתם מחללים אותו. הג' וזאת שני תעשו. הרביעי הוגעתם ה' בדבריכם. החמישי חזקו עלי דבריכם. השישי אז נדברו יראי ה'. השביעי כי הנה היום בא בוער כתנור. השמיני זכרו תורת משה עבדי: והנה ראיתי לשאול בדברי הנבואה הזאת שש השאלות:
 
 
+###### Abarbanel on Malachi 1:1:2
 
-### Verse 18
-
-###### Rabbeinu Chananel on Exodus 3:18:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:18:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:18:1)
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:2)
 
 
-**נלכה נא דרך שלשת ימים במדבר.** חס ושלום שיהיה הדבור הזה ערמה כדי לברוח אלא כדי לקבל המצות. כי רצה הקדוש ב"ה להכניסם במצות מעט מעט. שהרי נצטוו תחלה על השבת במרה. וכענין שמצינו באברהם שלא אמר לו מיד קח נא את יצחק אלא קח נא את בנך את יחידך אשר אהבת את יצחק:
+השאלה הראשונה במה שאמר אהבתי אתכם אמר ה' ואמרתם במה אהבתנו הלא אח עשו ליעקב נאם ה' ואהב את יעקב, וזה כי אם הם הכחישו הקדמתו שאמר אהבתי אתכם ונתנו טעם להכחשתם באומרם ואם אתה אומר שאהבת אותנו אמור אלינו מה הפעולות הטובות והמעשים הנאהבים שעשית עמנו שיורו על האהבה מסותרת אשר אהבתנו, מה היתה תשובת הש"י אליהם הלא אח עשו ליעקב נאם ה' ואהב את יעקב כי הנה עשה בזה מערכה על הדרוש לפי שג"כ יאמרו ובמה אהבת ליעקב, כ"ש שאף שיודו שאהב את יעקב לא יתחייב שאהב אותם ומי יודע אם כופר בריתו את מות ולכן היה לו להשיב להם עם זכרון החסדים והטובות שעשה עמהם מאהבתו אותם:
 
 
-נלכה נא דרך שלשת ימים במדבר; there was no intention of misleading Pharaoh and using this subterfuge whereas in effect Moses meant to flee Egypt with the people. The request aired by Moses here was aimed only at allowing the people to receive the commandments of the Torah during their brief vacation. G’d had wanted to introduce them to Torah legislation gradually, such as afterwards when He commanded them about most of the Sabbath legislation at Marah. (Mechilta, beginning of Parshat Beshalach).
+###### Abarbanel on Malachi 1:1:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:3)
 
 
-
-### Verse 22
-
-###### Rabbeinu Chananel on Exodus 3:22:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:22:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:22:1)
+השאלה השנית מה הטענה שעשה הקדוש ברוך הוא להוכיח אהבתו את ישראל ושנאתו לעשו לפי ששם הריו שממה ונחלתו לתנות מדבר, כי ג"כ יאמרו ישראל שנעשה להם כן שהחריב את ארצם והגלה את עמו ויתחייב מזה שגם כן שנא את יעקב לא שאהבו:
 
 
-**ושאלה אשה משכנתה.**חס ושלום שיתיר הקב"ה לגנוב דעת הבריות שישאלו מהם כלי כסף וכלי זהב. ולא ישיבו להם. אבל לשון ושאלה הוא שתתן לה במתנה. שכן מצינו בגדעון (שופטים ח') ויאמר אליהם גדעון אשאלה מכם שאלה ויתן לי איש נזם שללו וגו'. וכן מצינו בבת שבע (מ"א ב') שאלה אחת קטנה אנכי שואלת מאתך יתן את אבישג השונמית וגו'. הרי מתנה שנקראת בלשון שאלה. ומה שאמר **ושאלה אשה משכנתה** היה לו לומר ושאל איש מאת המצרי. אבל זה קל וחומר כי אם לנשים היו נותנים מתנות כל שכן לאנשים. וכמהו (ישעיה ל"ג) מרבה פסחים בזזו בז קל וחומר הרצים:
+###### Abarbanel on Malachi 1:1:4
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:4](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:4)
 
 
-ושאלה אשה משכנתה, there can be no question that G’d would condone deceiving people into thinking that one borrows from them while not intending to return the “borrowed” objects. The meaning of the word ושאלה is not “she shall borrow,” but “she shall request as a gift.” We find the root שאל used in that sense in Judges 8,24 when Gideon asks the people who wanted to appoint him as king for something else instead. I quote: אשאלה מכם שאלה ותנו לי איש נזם שללו, “I request from you only one thing, that each one of you give me one nose-ring of the loot you captured, etc.” We also find the word שאל used as a request for a gift when Bat Shva relates this request to her son King Solomon in the name of Adoniah, Solomon’s half brother in Kings I 2,20-21. She said:שאלה אחת קטנה אנכי שואלת מאתך, יותן את אבישג השונמית וגו', “I have a small request from you; Avishag the Shunamite be given as a wife etc.” [clearly this woman was not going to be “on loan” to Adoniah. Ed.] The reason the Torah phrased it as ושאלה אשה משכנתה, when it could have written in general terms ושאל איש מאת מצרי, “let everyone request from an Egyptian, etc.,” was simply that if even the women would give gifts to the departing Israelites there was no need to mention that the men would do likewise. This sort of reasoning is found in Isaiah 33,23 where the lame are mentioned as helping themselves to loot. Need the prophet add that the healthy people did the same?
+השאלה השלישית באומרו ועתה חלו נא פני אל ויחננו, ויורה שאם יחלו פניו ית' ויתחננו לפניו יחננו ויברכנו ומיד אמר סותר לזה הישא מכם פנים וגו' אין לי חפץ בכם אמר ה' צבאות ומנחה לא ארצה מידכם ואיך באה בשני המאמרים האלה כדמות סתירה:
 
 
+###### Abarbanel on Malachi 1:1:5
 
-## Chapter 4
-
-
-### Verse 10
-
-###### Rabbeinu Chananel on Exodus 4:10:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:10:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:10:1)
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:5](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:5)
 
 
-**כי כבד פה וכבד לשון אנכי.**זה שהזכיר שני דברים כבד פה וכבד לשון יורה כי משה רבינו לא היה צח (הדבר) [הדבור] באותיות זשצר"ס שהן אותיות השינים זהו שאמר **כי כבד פה** גם לא באותיות הלשון שהם אותיות דטלנ"ת. ועל זה אמר **וכבד לשון**:
+השאלה הרביעית באומרו כי ממזרח שמש עד מבואו גדול שמי בגוים ובכל מקום מוקטר מוגש לשמי, וכן אמר אחר זה כי מלך גדול אני אמר ה' צבאות ושמי נורא בגוים, והוא מאמר מתמיה כי הנה הנביא אמר (תהלים עט, ו) שפוך חמתך אל הגוים אשר לא ידעוך ועל ממלכות אשר בשמך לא קראו, וידוע הוא ומבואר שאין האומות הסכלות מכבדים את השם הנכבד ולא עובדים אותו ואינם יראים מלפניו וכמו שאמר פרעה (שמות ה, ב) לא ידעתי את ה' וגם את ישראל לא אשלח, וסנחריב אמר קרוב לזה, ואיך יאמר עתה שבכל הגוים הוא גדול ונורא ובכל מקומותיהם מוקטר מוגש לשמו, וכבר הקשו זה עצמו חז"ל בתנחומא (אחרי י') התורה אמרה (דברים יב, יג) השמר לך פן תעלה עולותיך ובכל מקום אשר תראה ואתה אומר ובכל מקום מוקטר מוגש לשמי (לעיל א, יא):
 
 
-כי כבד פה וכבד לשון אנכי. The very fact that Moses mentioned both these deficiencies of his separately is a clear indication that he had difficulty in formulating certain words which are articulated with the teeth. The consonants he had difficulty with were זשרצס, and when he referred to difficulty as כבד פה, he had in mind the letters דתל'ט.
+###### Abarbanel on Malachi 1:1:6
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:6](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:6)
 
 
-
-### Verse 22
-
-###### Rabbeinu Chananel on Exodus 4:22:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:22:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:22:1)
+השאלה החמישית במה שזכר לומר ואתם מחללים אותו באומרכם שלחן ה' מגואל הוא וניבו נבזה אכלו, כי הנה ענין זה המאמר הוא עצמו מה שאמר למעלה מגישים על מזבחי לחם מגואל ואמרתם במה גאלנוך באמרכם שלחן ה' נבזה ואין הבדל בין שני המאמרים בענינם ומדוע נכפלה אמירה אחת בתוכחתו זאת:
 
 
-**בני בכורי ישראל.**מה שמסרתים בידך לשעבד אותם אל תחשוב שהוא מפני שהם קלים בעיני. לא רציתי אלא ליסרם כענין שכתוב (דברים ח') וידעת עם לבבך כי כאשר ייסר איש את בנו ה' אלהיך מיסריך. ואתה הכבדת עליהם עולך. לפיכך אני עתיד להכות את בנך בכורך היא המכה האחרונה שבעשרת מכות וקראם בני בכורי ישראל דרך חשיבות ומעלה כענין שכתוב (הושע א') בני אל חי. וכן הר סיני שהוא מקודש מכל ההרים נקרא ה' ה'. וכן בית המקדש המקודש מכל בית נקרא בית ה' כענין שכתוב (ישעיה נ"ו) כי ביתי בית תפלה:
+###### Abarbanel on Malachi 1:1:7
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:7](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:7)
 
 
-בני בכורי ישראל. Moses is to tell Pharaoh in G’d’s name that if He had delivered the Israelites under his control in order to discipline them somewhat this was not because He, their G’d, had rejected them. We know this from Moses telling the people in Deuteronomy 8,8 that any discomfort they had ever been subjected to in their journey was due to the discipline administered by a loving father to miscreant children. The father does not enjoy punishing his children but it is necessary in order for them to learn that misconduct carries a price. Pharaoh had greatly exceeded the authority he had to be G’d’s agent in educating the Israelites. As a fitting retribution G’d would kill Pharaoh’s own firstborn during the last of the plagues. When G’d referred to the Israelites as בני בכורי ישראל , this was a complimentary description of them, as for instance the line בני א-ל חי, “Children of the living G’d” in Hoseah 2,1. Similarly, Mount Sinai, a sanctified mountain is also referred to as הר ה', “G’d’s mountain,” in Numbers 10,33. Similarly, the Holy Temple, the holiest of structures, is known as “the House of the Lord” in Isaiah 56,7 The precise wording there is “for My House is called a House of Prayer.”
+השאלה הששית באומרו הנה אנכי שולח מלאכי ופנה דרך לפני ופתאום יבא אל היכלו האדון אשר אתם מבקשים ומלאך הברית אשר אתם חפצים, וזה כי ראוי שנדע מי היה המלאך הזה שאמר שהיה שולח לפנות דרך לפניו כאילו הוא יתברך יבא אחר המלאך, ומי הוא האדון שהיו מבקשים שאין ראוי לפרשו עליו יתברך אחרי שביאר שהוא היה מלאך הברית, ובסוף הנבואה אמר הנה אנכי שולח לכם את אליהו הנביא וגומר וראוי שנדע אם זה הוא המלאך או האדון שזכר כאן: והנני מפרש הפסוקים באופן יותרו השאלות האלה כולם:
 
 
+###### Abarbanel on Malachi 1:1:8
 
-### Verse 24
-
-###### Rabbeinu Chananel on Exodus 4:24:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:24:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:24:1)
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:8](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:8)
 
 
-**ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו.**משה לא היה שם במלון כי כן הזכיר למעלה **ויקח משה את אשתו ואת בניו וירכיבם על החמור**. ובאור הפסוק ששלח אותם לפניו. ואחר כך **וישב מצרימה**. וכיון שכן לא היה משה עתה במלון. ואמר **ויבקש המיתו** כלומר לנער שהיה המלאך נעשה כמין נחש ובולעו מראשו ועד ירכיו וחזר ובולעו מרגליו ועל מקום המילה. ואז **ותקח צפורה צור**. כי הבינה שהיה העונש על שאיחרה זמן המצוה ולא מלה אותו ביום שמיני:
+הכוונה הכוללת בנבואה הזאת היא להוכיח את בני יהודה שהיו בבית שני על מעשיהם הרעים אם בעבודת בית המקדש מפאת הכהנים שהיו מגישים על מזבח ה' לחם מגואל ובעלי מומין ומפאת העם שהיו מביאים קרבנותיהם ונדריהם ונדבותיהם מדברים בעלי מום חסרים ופחותים גנובים וגזולים והיו מקלים בכבודו יתברך ומבזים עבודתו בהיות כל האומות לארצותם לגוייהם מכבדים וזוכרים בעלוי גדול את סבת הסבות יתברך בורא השמים ונוטיהם רוקע הארץ וצאצאיה, והיה האשם והחטאת הזאת בפרט על הכהנים לפי שהם מורי התורה ומלמדיה והם בני אהרן זרע ברך ה' והיה ראוי שהם ישמרו דעת ויכבדו התורה ועבודתה מה שהם עושים בהפך והעם היו עושים כמעשיהם, גם הוכיחם שהיו לוקחים נשים נכריות על נשותיהם מבלי שישמרו בריתם ותורתם כראוי, לפי שרשעי אותו הדור היו משיבים על זה עזב ה' את הארץ ואין משגיח בה לכן האשימם ג"כ על רוע דבריהם והפסד אמונותיהם שהיו יותר רעים מן המעשים, והודיעם שעל כל פנים היו עתידין ליתן את הדין אם בעולם הזה ואם בעולם הבא על כל פשעיהם ועל המעשרות והתרומות שהיו גוזלים מהכהנים והלוים ולא היו נותנים אותם כראוי, והודיע שיש אלהים שופטים בארץ לתת לאיש כדרכיו וכפרי מעלליו ושיהיה זה בפרט בזמן קבוץ הגליות ותחיית המתים ששם כפעל אדם ישלם לו וכמו שיתבאר כל זה בפירוש הפסוקים:
 
 
-ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו; Moses was not present at the inn. The Torah had written prior to this that Moses had taken his wife and his sons and let them ride on the donkey. (verse 20) The meaning of the verse is that he sent his family ahead of him. Immediately afterwards we are told that Moses himself returned to Egypt. If the Torah reports sequentially, Moses could not have been at the inn at the time Tzipporah had this encounter. ויבקש המיתו, the person under threat of death was the boy, seeing that the angel had assumed the form of a serpent about to swallow the little boy. This serpent then spit out the boy and began to devour him from the opposite end, swallowing up to the part where the circumcision was to be performed. At that point, ותקח צפורה צור, Tzipporah understood what the problem was, i.e. that they were being punished for being tardy in performing the boy’s circumcision so that she herself performed it with a sharp flint.
+###### Abarbanel on Malachi 1:1:9
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:9](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:1:9)
+
+
+משא דבר ה' אל ישראל ביד מלאכי עד אהבתי אתכם אמר ה': בפרק קמא דמגילה זכרו דעות מי היה הנביא הזה מלאכי ואמר רב מלאכי זה מרדכי ולמה נקרא שמו מלאכי שהיה משנה למלך, מתיבי ברוך בן נריה ושריה בן מחסיה ודניאל איש חמודות מרדכי בלשן וחגי זכריה ומלאכי כולם נתנבאו בשנת ב' לדריוש קא חשיב מרדכי וקא חשיב מלאכי תיובתא, תניא ר"ש בן קרחה אומר מלאכי זה עזרא וחכמים אומרים מלאכי שמו אמר רב נחמן בר יצחק מסתברא כמאן דאמר מלאכי זה עזרא דכתיב בנבואתיה דמלאכי בגדה יהודה ותועבה נעשה בישראל ומאן מפריש נשים נכריות מישראל זה עזרא דכתיב ויען שכניה בן יחיאל ויאמר לעזרא אנחנו מעלנו בה' ונשב נשים נכריות ע"כ: ואין טענת רב נחמן אצלי מוכרחת כי מי המונע שיהיו חכמים או נביאים רבים מוכיחים על דבר אחד, כל שכן שמצאנו שמלאכי הוכיח על דברים אחרים שלא זכר עזרא כי הנה מלאכי הוכיח את הכהנים בהיותם מבזים את השם ומגישים על מזבחו לחם מגואל והוכיח את ישראל על המעשרות והתרומות שלא היו נותנים כראוי ועל שאר הדברים והכפירות בנבואתו זאת ולא זכר דבר מזה וכל זה ממה שיוכיח שמלאכי אינו עזרא, כל שכן שהכתוב קרא את עזרא סופר אבל לא כינה אותו בשם נביא. ומפני זה אחשוב שלא היה מלאכי עזרא אבל נביא אחר נקרא מלאכי כדעת חכמים שהוא הנכון, כי עזרא היה בתחילת הבית בהבנותו ומלאכי היה בסוף הבנין או אחריו מיד, ומפני זה תראה שחגי וזכריה נכתב זמן נבואתם ולא נכתב זמן בנבואת מלאכי, גם חגי וזכריה דברו בבנין הבית אחד המרבה ואחד הממעיט אמנם מלאכי לא דיבר דבר מהבנין, ולכן נאמר בספר עזרא (עזרא ה, א) והתנבי חגי נביאה וזכריה בר עדוא נביאיא ואמר (שם ו, יד) ושבי יהודאי בנין ומצליחין כנבואת חגי זכריה ולא זכר בזה מלאכי ולכן יראה שלא היו שלשתם בזמן אחד כי חגי היה קודם הבנין ובהתחלתו וזכריה היה בזמן הבנין ובסופו ומלאכי היה אחר הבנין סמוך אליו, ולהיותו אחרון לכל הנביאים ובמותו נפסקה הנבואה מישראל לכן הזהיר ואמר זכרו תורת משה עבדי. והנה אמר משא דבר ה' אל ישראל ביד מלאכי להגיד שבאה נבואה זו בפני עצמה מאת הש"י אל ישראל ביד מלאכי נביאו, ואפשר לפרש משא זו מלשון כמשא כבד יכבדו ממני (תהלים לח, ה) כי בעבור שהיו ישראל קצים בדברי הנביאים ומואסים בתוכחותם לכן אמר שהיה דבר זה משא כבד אל ישראל שהובאה אליהם ביד מלאכי. וחכמים זכרונם לברכה דרשו מזה במכילתא שכל הנביאים עמדו בסיני וכן אמר ישעיה (ישעיה מח, טז) מעת היותה שם אני ועתה ה' אלקים שלחני ורוחו שזהו מה שאמר משא דבר ה' אל ישראל ביד מלאכי דבר נמסר למלאכי לשאת אותו אל בני ישראל וכבר היה מסור בידו זה ימים רבים, ואין רצונם שהיה מלאכי וישעיהו חיים ועומדים במעמד הר סיני אלא שמכח הנבואה שקבל באותו מעמד רבן של כל הנביאים זכו בכל דור ודור להנבא כמה נביאים עד שמלאכי שהיה האחרון שבכולם נבא מכח אותה נבואה עליונה ממעמד הר סיני ועל כן הזהיר על התורה שניתנה בו. ואולי שלהיות דבר ה' יקר בימים ההם כי היתה הנבואה בזמן הסתלקותה נקרא שם הנביא האחרון הזה מלאכי כאלו השם הנכבד מעיד עליו שהוא מלאכו ונביאו שלוח מאתו לישר את עמו וכמו שבארתי בהקדמת הספרים האלה:
 
 
 
-## Chapter 5
+### Verse 2
+
+###### Abarbanel on Malachi 1:2:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:2:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:2:1)
+
+
+אהבתי אתכם אמר ה' ואמרתם במה אהבתנו וגומר עד כי ממזרח שמש. דעתי בפירוש הכתובים האלה הוא שהשם יתברך אמר לישראל אהבתי אתכם כלומר מיום דעתי אתכם אהבתי תמיד אתכם אהבה קיימת, ואף שהייתם חוטאים לפני והייתי מעניש אתכם תמיד אהבתי אתכם כי כאשר ייסר איש את בנו ה' אלהיך מיסרך על דרך ייסורין ומתוך אהבה ואתם הייתם כל כך כפויי טובה שתאמרו במה אהבתנו, ואין הכוונה שהיו מכחישים את האהבה כי זה אי אפשר להיותו דבר מבואר בעצמו אבל היו אומרים במה אהבתנו רוצה לומר בעבור מה אהבתנו כי בי"ת במה היא במקום בעבור. והיה ענין זה המאמר שהקדוש ברוך הוא אהב את ישראל בעבור שאברהם אביהם אהב אליו וכמו שאמר (שם מא, ח) זרע אברהם אוהבי שבעבור שהוא אהב את השם אהב השם את עמו, וכן הוא אומר (דברים ד, לז) ותחת כי אהב את אבותיך ויבחר בזרעו אחריו, ויצא מזה שלא היתה אהבת השם אליהם חסד כי אם תגמול האהבה שאהב אברהם אביהם אליו ראשונה, ולכן היתה תשובת השם על זה הלא אח עשו ליעקב ואוהב את יעקב ר"ל והנה עשו היה אחיו של יעקב שניהם בני יצחק ורבקה אשתו והיה לכל אחד מהם זכות אברהם, ואני אהבתי ליעקב (ג) ואת עשו שנאתי ואין זה א"כ בסבת אהבת אברהם לבוראו כי שניהם עשו ויעקב היו בני יצחק בנו אלא שחשק ה' ביעקב ובזרעו ולא בעשו. והמפרשים כולם פירשו ואוהב את יעקב לתת לו ארץ חמדת צבי ואת עשו שנאתי לדחפו אל ארץ מפני יעקב אחיו. ואם היות הענין כך לא נזכר כן בכתוב אבל אמר בלבד בעשו ואשים את הריו שממה ואת נחלתו לתנות מדבר כלומר שלשנאותו את עשו תמיד יחריב ויחרים את ארצו, וכלל בזה המאמר עוד שהיו עשו ויעקב אחים והיו צוררים זה את זה כמו שגלתה התורה בספור הריונם שאמר (בראשית כה, כב) ויתרוצצו הבנים בקרבה לפי שתמיד יהיו באיבה ושנאה כשזה קם זה נופל, כיון שמלידה ומבטן ומהריון היו שונאים זה לזה עד שבהולדם היה יעקב ידו אוחזת בעקב עשו להעיר שכן יהיו תמיד אדום וישראל מתקוטטים זה בזה כי נולדו שניהם במזגים מתחלפים וסותרים בתכלית החלוף, כי היה עשו אדמוני כולו כאדרת שער מורה על רתיחת הדם ורוב העשניות ויעקב היה איש חלק גם בליחותיו בלתי מעלה עשן, וכן היו דרכיהם ומעשיהם כי עשו היה איש שדה מבקש התנועה בביתו לא ישכנו רגליו ויעקב איש תם יושב אהלים כתפארת אדם לשבת בית והדברים המתנגדים בטבעם כל אחד יקומם כנגד חברו, והיה כמו שכתב ה"ר נסים בזה דבר מתמיה מאד לפי שהתאומים תמיד יתדמו בתארים והתכונות והמדות כפי השתוות בריאתם ברחם ובזמן וברגע האב והאם וגם כפי המערכת, כי אף שנודה שלא נולדו שניהם ברגע אחד אין ספק שלא יהיה ביניהם מרחק רב מהזמן עד שתנגד מערכת האחד למערכת האחר, והתאומים האלה היו הפכיים בטבעיהם וכ"ז ממה שיורה שהיה הריונם ולידתם כפי הרצון האלקי למעלה מהטבע לפי שראה היודע ועד שעשו וזרעו יהיו במורדי אור ולכן הטביעם באופן שישנאו איש את אחיו למען הרחיק את עשו אשר שנא מגבול יעקב אשר אהב סלה, ולהיות אח עשו ליעקב בן כבודה כמוהו תרע עינו בהכרח בראותו ליעקב מעלה וכבוד עליו יען וביען הקנאה לא תפול כי אם בין השוים, והנה השם יתברך אמר כאן שבהיות שני האחים האלה אחים ושוים וצוררים ומתקוממים זה על זה הנה אהב את יעקב לעזרו ואת עשו שנא לפי שהיה שונא ליעקב עד שמפני זה שם פעמים רבות את ארצם של בני עשו שממה כי בהיות יעקב רד עם אל ועם קדושים נאמן היה תמיד במעלה ועשו תמיד בשפלות.
+
+
+###### Abarbanel on Malachi 1:2:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:2:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:2:2)
+
+
+וזה שאמר הכתוב (בראשית לו, לא) ואלה המלכים אשר מלכו בארץ אדום לפני מלוך מלך לבני ישראל רוצה לומר שמצד שבימים ההם לא היה מלך בישראל לכן מלכו אותם המלכים באדום כי לו צלחה המלוכה בישראל לא היה מולך מלך באדום כמו שראינו שמיד שקם דוד מלך בישראל סרה מלכות אדום ושם דוד נציבים בארץ אדום ונמשך זה עד ימי יהורם אשר לחטאו ולכתו בדרכי אחאב כתוב בו בימיו פשע אדום מתחת יד יהודה וימליכו עליהם מלך, וגם בבית שני היה אדום תחת יד הורקנוס עד שהכניסם בברית מילה, וכל זה מוכיח שכל הימים אשר הצמיח השם את קרננו נתן אדום תחתנו לפי שאהב את יעקב ואת עשו שנא כשנאת יעקב אותו וזה שאמר כאן ואשים את הריו שממה וגומר.
+
+
+
+### Verse 4
+
+###### Abarbanel on Malachi 1:4:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:4:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:4:1)
+
+
+ואם תאמר מלכות אדום רוששנו רוצה לומר לא ידו נגעה בנו אבל במקרה העולם באנו פעמים לדלות וריש ולחרבן הארץ ועוד נשוב ונבנה חרבותינו, הנה הש"י משיבם המה יבנו ואני אהרוס כלומר אף על פי שהמה יבנו חרבותם בעצתם אני מפני שנאתי אותם אהרוס את בנינם עד שכל בני עולם יכירו וידעו כי הם מקוללים וארורים ממני וזהו אומרו וקראו להם גבול רשעה והעם אשר זעם השם עד עולם לפי שהכל ידעו שאני שונא אותם וזועם את מלכותם, (ה) אמנם אתם בני ישראל לא תהיו כן כי עיניכם תראינה בחורבנם ותאמרו יגדל ה' מעל לגבול ישראל ופרש"י תראה גדולת ה' מעל לגבול ישראל להודיע כי אנחנו עמו. והראב"ע פירש כי מעל לגבול ישראל הוא דבק עם ואתם יאמר שבני אדום יהיו בחרבן ובזעימה ואתם בהיותכם יושבים מעל לגבול ישראל תאמרו יגדל ה' רוצה לומר שבח והודאה נתן לאלקינו, והייעוד הזה אפשר לפרשו על זמן בית שני שהיתה ארץ אדום חרבה ועמה בשממון והיו בני יהודה יושבים מעל לגבול ישראל ויתנו ע"ז שבח והודאה לש"י לפי שהם יושבים בגבולם ושיקרא גבול ישראל וגבול אדום חרב ויקרא גבול רשעה: ויותר ראוי לפרשו לעתיד לבוא ולכן אמר העם אשר זעם ה' עד עולם שמורה על הנצחיות. ואולי הייעוד הזה נאמר על שני הזמנים יחד. הנה הותרו כפי מה שפירשתי שתי השאלות הראשונות, אם האחד שהם היו מכחישים הקדמת השם שאמר אהבתי אתכם אבל היו אומרים שסבת אותה אהבה היתה אהבת אברהם אותו והיה הוא אם כן מחוייב באותה אהבה ועל כן השיבם הלא אח עשו ליעקב ואת עשו שנאתי כמו שפירשתי. ואם השנית שלא זכר ואשים את הריו שממה להוכיח השנאה בלבד כי אם שאדום בחורבנו לא ישוב עוד וישראל ישוב והוא המורה שאהב את יעקב ואת עשו שנא.
+
+
+
+### Verse 6
+
+###### Abarbanel on Malachi 1:6:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:6:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:6:1)
+
+
+והנה אמר כל זה הקדמה למה שיאמר שבבית שני לא נשארו מכל קדושות בית ה' כי אם הקרבנות, ובמקום שהיה להם לכהנים לחוס עליהם לעשותם כמצוה היו עושים בהפך שהיו מבזים את השם ועבודתו ועל זה אמר בן יכבד אב ועבד אדוניו רוצה לומר ואחרי שהדבר כן שאהבתי אתכם ואת אבותיכם היה ראוי שתאהבוני ושתהיו בעיני אם כבנים לפני אביהם שיאהבוהו בעבור שהוא אהבם, ואם כעבדים לפני אדוניהם שייראו מלפניהם כי הבן מחוייב הוא לכבוד אביו באהבה וברצון שכלי אמנם העבד הוא מוכרח מפני היראה, ואם אב אני בערככם אחר שהמציאות וההויות והטובות כולם ממני היו לכם איה כבודי שאתם מכבדים אותי ואם אדונים אני ואתם עבדי איה מוראי שאתם יראים מלפני, ואמר זה בכלל ואחר זה פרט אותו והוכיח ראשונה הכהנים שהם ראשי העם ומורי התורה והוא אומרו לכם הכהנים בוזי שמי כי הם היו בעבודתם כעבדים לפני אדוניהם ולהיות אלקים קרובים אליהם היו הכהנים לפניו דבקים בו, והאשימם גם כן במה שהיו מבזים את השם במקום שהיה להם לכבדו ושלא היו מודים חטאתם אבל היו אומרים במה בזינו את שמך כאילו אמר גם ברשעתכם תכחשו מעשיכם הרעים והוא על דרך הנני נשפט אותך על אמרך לא חטאתי (ירמיה ב, לה).
+
 
 
 ### Verse 7
 
-###### Rabbeinu Chananel on Exodus 5:7:1
+###### Abarbanel on Malachi 1:7:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/5:7:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/5:7:1)
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:7:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:7:1)
 
 
-**לא תאספון לתת תבן לעם.** יתכן כי הגזרה הזאת לא עמדה כי אם פעם אחד שיעשו הלבנים ולא ינתן להם תבן וזהו תוספות האל"ף:
-
-
-לא תאספון לתת תבן לעם, it is quite possible that this decree was quickly abolished after a single day or so, as it was counterproductive. Possibly the letter א in the word תאספון, which is most unusual, is an allusion to the short-lived nature of this decree.
-
-
-
-### Verse 22
-
-###### Rabbeinu Chananel on Exodus 5:22:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/5:22:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/5:22:1)
-
-
-**למה הרעותה לעם הזה.** אין זה לשון תלונה והטחת דברים אבל הוא לשון שאלה. כי שאל משה לפני הקב"ה המדה הזאת למה צדיק ורע לו רשע וטוב לו. שהיה רואה לישראל בשעבוד גדול ועצום ובצרות רבות. ולמצרים רשעים הכופרים היה רואה הצלחה ושלוה. ולפי שהיסורין באין על כמה חלקים. יש מי שיסורים באין עליו על עונות שעשה כענין שכתוב (ישעיה נ"ז) בעון בצעו קצפתי ואכהו. ויש מי שיסורין באין עליו כדי להטיב באחריתו כענין שכתוב (דברים ח') למען ענותך לנסותך להטיבך באחריתך. והן הן יסורין של אהבה. והוא שכתוב (תהלים צ"ד) אשרי הגבר אשר תיסרנו יה. לפיכך כשראה משה כי מיום באו אל פרעה בדבר השם ית' הכביד עולו עליהם ואמר תכבד העבודה שאל להשם יתברך למה הנחת להרע לעם הזה ובידך כח להצילם והצל לא הצלת, והיא כמו ותחיין את הילדים וכל הבת תחיון (שמות א') כי אין ביד האדם כח להמית ולהחיות. אבל הכונה להניח להם חיים. וכן בכאן למה הרעות למה הנחת להרע. ומתירא אני שמא יוסיף להרע. והנה השאלה הזאת היא שאלת הנביא ירמיה שאמר (ירמיה י"ב ו') מַדּוּעַ דֶּרֶךְ רְשָׁעִים צָלֵחָה שָׁלוּ כָּל בֹּגְדֵי בָגֶד. שאל מאת הקב"ה אם שלות הרשעים הוא גמול לחסד שעשו כבר בעולם הזה. או הוא כדי לכפול עונותם ולהרבות להם יסורים. והקדוש ברוך הוא השיבו שאין שלות הרשעים והצלחתם כי אם להוסיף עונש על עונשם. וכענין שאמר דוד (תהלים ס"ט) תננה עון על עונם ואל יבאו בצדקותיך. וכן בכאן היתה תשובת הקב"ה למשה (ו' א') עתה תראה אשר אעשה לפרעה יאמר היסורים האלה לישראל אינו אלא לכפול שכר על שכרם זהו עתה תראה. וההצלחה והשלוה לפרעה אינו אלא לכפול עונש על ענשו. זהו אשר אעשה לפרעה. כלומר כבר הכנתי לו המכות. ומפני זה היה הסבה מאתי שתכבד עליהם העבודה מיום ששלחתיך. כדי לכפול עונש על ענשם ולהגביר ולהעדיף שכר לישראל כשהם עומדים באותם יסורין וסובלים אותם באהבה:
-
-
-למה הרעותה לעם הזה?, this is not to be understood as a complaint or insolence, but simply as a question. Moses wanted to know the use of the attribute which decrees sometimes afflictions on the Just and all kinds of advantages for the wicked, while the Just are forced to watch this. Moses who had become exposed to these manifestations involving his own people even after G’d had told him that He had taken note of the injustice done to them, did not understand all this. Moses also did not understand which afflictions have what purpose, as sometimes they appear to strike people who clearly are guilty of certain sins, as per Isaiah 57,17 בעון בצעו קצפתי ואכהו הסתר ואקצוף, “For their sinful greed I was angry; I struck them and turned away in My wrath.” On the other hand, Moses also realised that there is an affliction known as יסורים של אהבה, afflictions resulting from G’d’s love, such as the manna being described as ויענך וירעיבך, “He afflicted you by letting you starve,” (Deuteronomy 8,16) where the very affliction was the forerunner of acts of love such as the heavenly bread G’d fed the Israelites for 40 years in the desert. Concerning such afflictions David has said in Psalms 94,12 אשרי הגבר אשר תיסרנו י-ה, “hail the man whom G‘d has seen fit to subject to such afflictions!” When Moses noticed that from the day he had begun his mission and had confronted Pharaoh the workload of his brethren had been increased instead of decreased, he asked G’d why He had permitted Pharaoh to get away with this when it was clearly within His power to save the Israelites altogether? Why had He not immediately saved the people seeing that it was His plan to do this, and he had appointed him to be His instrument in bringing this about? He could not understand that if even the midwives, who are only human beings, not possessing the power to give life or to kill, are being credited with “giving life to the babies whom they refused to murder” (Exodus 1,17) why G’d Who is surely able to grant such life, did not save the same Jews whom He credited the midwives with saving? We must surely understand the line ותחיינה את הילדים, as “they allowed the children to keep living,” not as “they granted life to the children!” Here too, the words למה הרעותה have to be understood as “why did You allow the Egyptians to continue to do evil to the this people instead of Your having saved them?” Moses‘ question expressed concern that Pharaoh would be allowed to continue in this vein and to make the lives of the Israelites still more miserable. Actually, Moses’ question here is echoed by the prophet Jeremiah 12,1 when the prophet asked:מדוע דרך רשעים צלחה שלו כל בוגדי בגד,”why does the way of the wicked prosper? Why are the workers of treachery at ease?” The prophet did not criticise G’d but wanted to know if the prosperity enjoyed by the wicked is in payment of the good deeds which most of them also have performed at one time or other and which G’d cannot repay them in the hereafter seeing they have already forfeited their afterlife so that they have to enjoy their reward while on this earth. Alternatively, did G’d grant these people an enjoyable life on earth in order to increase the punishment they would endure after their bodies had died? G’d answered Moses that the apparent success of Pharaoh was only in order to make him suffer so much more in the end. The matter is similar to that described by David in Psalms 69,28 where he asks G’d concerning the Gentile nations: תנה עון על עונם ואל יבואו בצדקתך, “add that to their guilt; let them have no share of Your beneficence.” In our verse G’d’s answer to Moses was given in Exodus 6,1 עתה תראה אשר אעשה לפרעה, “from now on you will see what I am going to do to Pharaoh.” G’d meant, that the afflictions which Israel had to suffer had as their purpose to double the reward they would reap. This is the meaning of: “now you will see.” You, Moses, will see and realise shortly that the relative peace which Pharaoh has enjoyed up until now was only meant to enable Me to increase the afflictions which I will subject him to. I had already made ready all these plagues. It was necessary for him to impose even harder working conditions on the Israelites in order to trigger carrying out My program, something which I had made ready on the day that I appointed you even though you did not realise this at the time. Not only is the result of My plan increased suffering for Pharaoh, but it is also increased reward for the Jewish people. The fact that they were able to endure it and did not collapse under this burden is proof that these afflictions were motivated by My love for that people.
-
-
-
-## Chapter 10
-
-
-### Verse 14
-
-###### Rabbeinu Chananel on Exodus 10:14:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/10:14:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/10:14:1)
-
-
-**ואחריו לא יהיה כן.** על ידי נביא. וכמהו מה שכתוב בחזקיה (מלכים ב' י"ח) בה' אלהי ישראל בטח ואחריו לא היה כמהו. באור זה בבטחון לא היה כמהו. אבל ביראת חטא ובשאר מדות היה כמהו. וכן מה שכתוב על יהושע (י"ד) לא היה כיום ההוא לפניו ולאחריו לשמוע ה' בקול איש כלומר להעמיד חמה בדבור איש. אבל העמיד הקדוש ברוך הוא ויתעלה שמו הגדול החמה למשה רבינו ולנקדימון בן גוריון מעצמו בלא דבור איש:
-
-
-ואחריו לא יהיה כן. At the command of a prophet. [this answers the question raised in connection with the prophet Yoel describing an unprecedented plague of locust. [That plague had been a natural disaster, had not been predicted by a prophet. Ed.] The expression describing the unique nature and quality of this phenomenon is similar to the Book of Kings II 18,5 describing the unparalleled faith in the Lord by the King Chiskiyah. The meaning there is that whereas Chizkiyah’s faith in the Lord was unparalleled, his fear of the Lord was matched by other people. Similarly, we are told in Joshua 10,14 that G’d’s responses to Joshua’s requests was unparalleled, so that even the sun was made to arrest its orbit as his request. However, G’d had done the same thing for the sake of Moses at his time, as well as for Nakdimon ben Gurion, the difference being that Moses did not even have to ask for it. (compare Taanit 20)
-
-
-
-### Verse 19
-
-###### Rabbeinu Chananel on Exodus 10:19:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/10:19:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/10:19:1)
-
-
-**לא נשאר ארבה אחד בכל גבול מצרים.** מעת עתרת משה רבינו עד עכשיו אין ארבה מפסיד בכל גבול מצרים ואם יפול בארץ ישראל ויבא ומכנס בגבול מצרים אינו אוכל מכל יבול הארץ כלום. עד עכשיו. וזה כבר דבר ידוע הוא לכל (והנה דברי משה בתפלתו נאמנים לשעה ולדורות) בא וראה כי בצפרדע אמר רק ביאור תשארנה ולפיכך נשאר בו (שרץ המים הנקרא) אל תמס"ח עד עכשיו (ושם מתגדל. ואומרים כי לפעמים יוצא מן המים שבנהר נילוס ששם גדולו. ויוצא על שפת הנהר ובולע מה שמוצא שם ב' או ג' בני אדם ביחד. ואין שילטון בגופו חנית וחצים אלא אם יכוונו לתקוע בבטנו. ואמרו הרופאים כי יש לו ארס והנוגע בגופו מזיק לאדם אפי' אחר מיתה והוא מין צפרדע והנה מכח דברי משה נשאר השרץ הזה שם) אבל בארבה כתיב לא נשאר ארבה אחד בכל גבול מצרים. ועל זה אמר (תהלים ק"ה) שיחו בכל נפלאותיו:
-
-
-לא נשאר ארבה אחד בכל גבול מצרים. From the time Moses prayed not a single locust caused damage in Egypt. If, by chance locusts would land in the land of Israel and would cross the border of the land of Egypt, they would not eat anything of the local harvest until now. [the “now” refers to the era of Rabbeinu Chananel. Ed.] It is common knowledge in my time that this is the correct interpretation, as in connection with the crocodiles (or frogs, depending on which interpretation we accept for the meaning of the word צפרדע), the Torah stated that these creatures remained only in the river Nile, not posing a threat to the urban areas, whereas here the Torah speaks of the total disappearance of all the locusts from the entire territory of Egypt. Concerning this latter phenomenon the psalmist writes in Psalms 105,2 שיחו בכל נפלאותיו, “speak of all His wondrous deeds.”
-
-
-
-## Chapter 11
-
-
-### Verse 2
-
-###### Rabbeinu Chananel on Exodus 11:2:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/11:2:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/11:2:1)
-
-
-**וישאלו איש מאת רעהו וגו' כלי כסף וגו'.** אין שאלה זו כשאלה האמורה בכלים (פ' משפטים כ"ב י"ג) שהוא שאלה על מנת להחזיר. אלא צוה שישאלו מהם במתנה. והקדוש ב"ה יתן להם חן בעיני המצרים ויתנו להם. ואין זה גנבת דעת שיצוה בה הקדוש ב"ה חס ושלום. אבל היה הדבר מותר להם שהרי העבודה שעשו להם אין לה ערך ואין לשכר המלאכה ולשוויה סוף ותכלית. והלא דין תורה היא בעבד שעבד את אדוניו שבע שנים שהוא חייב בהענקה שנאמר (דברים ט"ו) וכי תשלחנו חפשי מעמך לא תשלחנו ריקם הענק תענק לו מצאנך מגרנך ומיקבך. על אחת כמה וכמה המצרים שהיתה אצלם עבודת ישראל של רד"ו שנים:
-
-
-וישאלו איש מאת רעהו ואשה מאת רעותה כלי כסף וגו', the meaning of שאלה here is not the same as when women “borrow” kitchen utensils and the like, it being understood that these will be returned to the lender. G’d, i.e. Moses, commanded the people to ask for these trinkets, garments, etc., as outright gifts. G’d would see to it that the Israelites asking for this would be considered by the Egyptians as deserving of this so that they would gladly part with the items in question. This did not involve any misrepresentation on the part of G’d, the Egyptians being perfectly aware that nothing they would give their Israelite neighbours could even remotely compensate them for the wages these people had never received during all these years. In that connection, consider that a Jewish servant (for whose services his master paid six years’ wages in advance to the servant’s creditor) at the end of his 6 years of service must be given an ex gratia payment by his master so that he can establish himself economically. (Deuteronomy 15,13-14). How much more so would the Israelites be entitled at this time to a small installment of all the money owed them for 210 (or 86) years of slave labour!
-
-
-
-## Chapter 12
-
-
-### Verse 2
-
-###### Rabbeinu Chananel on Exodus 12:2:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:1)
-
-
-**החודש הזה לכם ראש חדשים.** קביעות החדשים אינה אלא על פי החשבון לא על פי ראיית הלבנה. והראיה שכל ארבעים שנה שהיו ישראל במדבר היה הענן מכסה אותם יומם ועמוד האש לילה ולא ראו בכלם שמש ביום ולא ירח בלילה וזה שאמר הכתוב ואתה ברחמיך הרבים לא עזבתם במדבר את עמוד הענן לא סר מעליהם להנחותם ואת עמוד האש בלילה להאיר להם (נחמיה ט׳:י״ט) ומהיכן היו קובעים החדשים על פי ראיית הלבנה. אלא ודאי עיקר המצוה בכתוב על פי החשבון.
-
-
-החודש הזה לכם ראש חדשים, the determination of the calendar, i.e. months of the year, is made only on the basis of astronomical calculations and is not based on visual observation. The proof that this is so is the fact that during the forty years the Israelites were wandering in the desert the heavenly cloud which enclosed them by day, shielding them from heat and from the eyes of curious outsiders, as well as the pillar of fire by night, made visual observation an impossibility. This is the meaning of the verse in Nechemyah 9,19 ואתה ברחמיך הרבים לא עזבתם במדבר את עמוד הענן לא סר מעליהם ביומם להנחותם בהדרך ואת העמוד האש בלילה להאיר להם ואת הדרך אשר ילכו בה. “You, in Your abundant compassion, did not abandon them in the wilderness. The pillar of cloud did not depart from them to lead them the way by day, nor the pillar of fire by night to give them light in the way they were to go.” How then were they possibly able to determine the times of the new moon and all the important elements of the calendar depending on this by visual observation? There is no question that the central commandment meant by our verse is to calculate the times of the new moon by astronomical means.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:2
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:2](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:2)
-
-
-והנה מסורת בידינו לעולם כי י"ב חדשי השנה, חמשה חדשים מהם כל אחד שלשים יום. וחמשה חדשים מהם כל אחד כ"ט יום. ושנים מהם פעמים ששניהם ל' יום ופעמים שהם כ"ט. פעמים אחד מהם ל' והשני כ"ט. ושני חדשים הללו הם מרחשון כסליו. ומסורת בידינו כי ר"ח תשרי ר"ח לשנים. וכן לכל חודש הלכה למשה מסיני כ"ט יום ומחצה ותשצ"ג חלקים.
-
-
-We have an ancient tradition that of the 12 months of the year 5 have 30 days each, whereas another five have 29 days each. The remaining two months sometimes have 29 days and other times 30 days. Sometimes, one of the two months in question has 30 days, whereas the other one has 29 days. The two months referred to are always Marcheshvan and Kislev. We also have an ancient tradition that the first day of the month of Tishrey is at the same time the first day of the New year. Every single month, according to tradition handed down since the time of Moses, consists (astronomically speaking) of 29 days 12 hours and 793 parts of the 1080 parts into which I hour (60 minutes) is divided in Jewish law.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:3
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:3](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:3)
-
-
-ומפורש תמצא ככתוב (דה"א י"ב) ומבני יששכר יודעי בינה לעתים לדעת מה יעשה ישראל ראשיהם מאתים. וכל אחיהם על פיהם ואין לך דבר שצריך חכמה ובינה לקבוע עתים ומועדים כי אם החשבון שהוא סוד העבור.
-
-
-This tradition is spelled out in Chronicles I 12,32: ומבני יששכר יודעי בינה לעתים לדעת מה יעשה ישראל ראשיהם מאתים וכל אחיהם על פיהם,”and from the tribe of Issachar, men who knew how to interpret the signs of the times to determine how they should act, their chiefs were 200, and all their kinsmen followed them.” There is no discipline that requires greater wisdom than the calculation of the mysteries connected to when the lunar cycle renews itself.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:4
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:4](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:4)
-
-
-אבל ראית הלבנה דבר ידוע. כי כשהלבנה נראית הכל יודעין שהוא ר"ח וחג המצות בט"ו ור"ה באחד בתשרי ויוה"כ בעשרה בו וסכות בט"ו בו אבל החשבון אינו אלא לחכמים מחשבין ומודעין לישראל והם עושים על פיהם. וזהו שכתב לדעת מה יעשה ישראל ראשיהם מאתים וכל אחיהם על פיהם יצאו ועל פיהם יבאו.
-
-
-Once one has already seen the new moon, it is a well known fact that such a day is observed officially as the new moon and our festivals are calculated on that basis, for instances Passover on the 15th of the month of Nissan, etc. The calculation upon which the real renewal of the lunar cycle is based, known as מולד in our halachic literature, is something which is calculated not visually but astronomically by our sages, something which required special ordination for the people entrusted with that task [before the introduction of a permanent calendar. Ed.] The people would be informed by the result of the sages’ calculations when this still was required. They would accept this ruling without fail. This is the meaning of the words in Chronicles we have quoted: “and all their kinsmen followed them.”
-
-
-###### Rabbeinu Chananel on Exodus 12:2:5
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:5](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:5)
-
-
-וכן תמצא מדברי דוד ליהונתן שאמר (שמואל א' כ') הִנֵּה חֹדֶשׁ מָחָר וְאָנֹכִי יָשֹׁב אֵשֵׁב עִם הַמֶּלֶךְ, לולא שעל פי החשבון היו קובעים ואולי לא תראה הלבנה ולא יקבעו מחר חדש. ולא עוד אלא שהדבר מוכיח שהיו קובעים ב' ימים ר"ח. שנאמר (שם) ויסתר דוד בשדה ויהי החדש וישב המלך על הלחם ולא דבר שאול מאומה ביום ההוא כי אמר מקרה הוא וגו'. וכתיב ויהי ממחרת החדש השני ויפקד מקום דוד ולא יתכן לומר כי ר"ח אחר הוא לפיכך קראו החדש השני. שנאמר ויאמר שאול ליהונתן בנו מדוע לא בא בן ישי גם תמול גם היום אל הלחם. ויקם יהונתן מעל השלחן בחרי אף ולא אכל ביום החדש השני לחם.
-
-
-You will find another reference to this subject in Samuel I 20,5 where David and Yonathan discussed the imminent celebration of the new moon, (2 days on that occasion). If the determination of the date of the new moon had depended on visual observation, how could David have known beforehand that the new moon would be observed both on the 30th of the month and the day following on that occasion, seeing the moon had not yet been sighted as yet? Clearly, the determination was made on the basis of astronomical data, and David was aware that in view of the previous month having been a month of 29 days that according to the astronomical data the new moon following would have to be observed on two days. The text there (verse 24-26) reads as follows: ויסתר דוד בשדה בשדה ויהי החודש וישב המלך על הלחם לאכול.. ולא דבר שאול מאומה ביום ההוא כי אמר מקרה הוא, בלתי טהור הוא....ויהי ממחרת החודש השני ויפקד מקום דוד. “David hid in the field. On the new moon the king sat down to eat and he did not say a word (about David’s absence) saying it is the result of seminal ejaculation, presumably he is ritually impure [and had no chance to immerse himself in a ritual bath. Ed.] so that he could not attend. It came to pass on the second new moon, etc.” [There follows the famous altercation between Yonathan and his father, etc, which I do not bother to repeat here as it is not really necessary for the author’s point to be made. Ed.] From the context of the story, it is quite impossible to understand the last words as applying to the celebration of the new moon on the following month.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:6
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:6](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:6)
-
-
-הלא הדבר מוכיח שהיו באותו החדש שני ימים של ר"ח כמנהגינו עד עכשיו בהיות החדש יוצא וכן היו נוהגין כל ישראל לקבל חדשים על פי החשבון אלף ומאה שנים מימות משה רבינו ועד אנטיגנוס ראש גולה וראש סנהדרין. והיו בכלל תלמידיו שנים והם צדוק וביתוס. וכשדרש להם אל תהיו כעבדים המשמשין את הרב על מנת לקבל פרס נכנס ספק בלבם וחשבו שאין עונש ושכר ויצאו לתרבות רעה והתחילו לעורר בזה בקביעות הירח. ואמרו כי אין עקר המצוה לקבוע חדשים על פי החשבון כי אם בראיית הלבנה. והוא הדבר הצודק והמכוון. והוצרכו חכמי הדור להכחיש דבריהם ולהודיע להם בראיות גמורות. וכן אמרו ז"ל (ר"ה כ"ה א') כך אמר ר' גמליאל - לא תחושו לראיית הירח החשבון הוא העקר - כך מקובלני מבית אבי אבא שאין חדש של לבנה פחותה מכ"ט יום ומחצה ותשצ"ג חלקים. והנה דבריו הללו מוכיחין שלא היה ר"ג סומך על ראיית הלבנה כי אם על פי החשבון.
-
-
-It is clear therefore that even in the days of King Sha-ul arrangements had been made beforehand to observe 2 days of Rosh Chodesh. Such arrangements beforehand were based on the calculations of the Sanhedrin, Supreme Court. What was the custom in the days of King Shaul continued for a period of about 1100 years from the time of Moses until the days of Antignos the head of the Supreme Court during the early days of the Second Temple. When two of the students of this sage by the name of Tzadok and Beyssus heard their mentor say “do not be like the servants who serve their master because of the reward they expect to receive as compensation, but serve the master for altruistic considerations,” they began to question the entire foundations of Judaism, the concept of reward and punishment. They concluded that based on their mentor’s words there was no such concept in Judaism, and they began to live in a style which reflected their new found philosophical freedom. Once they had crossed this threshold they began to question the tradition of calculating the new moon astronomically rather than by visual observation, challenging the established authorities whose ruling was based on the oral Torah rather than on the written text as per our verse above i.e. the word זה, “this,” which implies visual observation. This was the beginning of the schism in Judaism, the heretics being known as צדוקים, based on the name of the originator Tzadok. Their basic argument was to challenge the tradition which did not clearly base itself on the written text of the Torah.
- The Torah sages during that period saw themselves forced to counter the arguments of these people by proving that what they did based on tradition did not contravene the text of the written Torah, but that what had been the accepted manner in which the sages determined these dates was not only accurate but was always in harmony with the Torah.
- Rabban Gamliel in Rosh Hashanah 25 already told his audience not to put too much stock into the need to actually see the new moon before the festival of the new moon could be observed, seeing that the astronomical data outweigh the importance of visual confirmation. He quoted a long family tradition to support his view. The calculation he referred to stated that the length of a lunar month is never shorter than 29 and a half days and 793 portions of the 1080 divisions into which the 13th hour is divided.
- These words of Rabban Gamliel prove that he, who more than anyone else provided elaborate safeguards to prove if witnesses claiming to have sighted the new moon had spoken the truth, did not in fact base his decisions on the testimony of these eye-witnesses at all.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:7
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:7](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:7)
-
-
-ועוד משנה שלימה היא (ר"ה כ"ה ב') ראוהו בית דין וכל ישראל וחקרו העדים ולא הספיקו לומר מקודש עד שחשיכה הרי זה מעובר. זו ראיה גדולה שלא היתה בידם עיקר ראיית הלבנה. שאילו היתה בידם עקר ובראייה היו מקדשין איך אחרי ראייתם מעברים אותו.
-
-
-There is also an entire Mishnah on the same folio in the Talmud which reads: “if the entire supreme Court as well as the people generally had come to testify to the sighting of the new moon, and the examination of the testimony had taken so much time that at the end it was already too late to declare that day as “new moon,” the following day would be declared as new moon. This Mishnah is clear proof that the Court did not have a tradition according to which the actual sighting of the new moon was the decisive factor in determining the calendar. If they did have a tradition that the sighting determines the dates, how could they have bothered to examine more than the necessary number of two witnesses and allow the opportunity to declare that date as new moon to go by without sanctifying it?.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:8
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:8](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:8)
-
-
-ועוד גדול מזו (שם שם א') באו שנים ואמרו ראינוהו בזמנו - והיא אור שלשים - ובליל עבורו - שהיא מוצאי יום שלשים - לא נראה וקבלם ר"ג. ואלו היה ר"ג סומך על ראיית הלבנה ולא על החשבון בודאי שנתברר שכיון שלא נראה בליל עבורו שהם עדי שקר. אלא ודאי ר"ג על החשבון סמך ולא על העדאת עדים.
-
-
-An even more convincing proof is the following: The Talmud states there that if two witnesses arrived at the court and they testified: “we saw the new moon on the evening of what would have been the 30th of the month, and on the following evening we did not see it again,” Rabban Gamliel accepted this testimony as believable. If the court had based their determination on the sighting of the moon rather than on the astronomical calculations, surely the fact that the moon, according to their testimony, had not been visible on the following night must have proved that the witnesses had been lying! Rabban Gamliel’s acceptance then meant that he had calculated that the correct date was the date of the first sighting reported by the witnesses. Seeing that there was then a new month and the court had sanctified it this was the end of the matter. [the balance of their testimony was quite irrelevant. There are numerous other interpretations as to why Rabban Gamliel accepted these witnesses. All agree that Rabban Gamliel was not really interested in sightings when the sightings conflicted with his astronomical data. Ed.]
-
-
-###### Rabbeinu Chananel on Exodus 12:2:9
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:9](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:9)
-
-
-ומה שתמצא לרז"ל (ר"ה כ"ד א') דמות צורות לבנות היו לו לר"ג בטבלא בעליתו בכותל שבהן היה מראה את ההדיוטות. הכונה בזה כי ר"ג עשה צורות הללו לבאר לתלמידי צדוק וביתוס ידיעתו במהלך הלבנה בכל חדש וחדש. וכי הוא יודע בכל חד וחד באיזה צורה תולד. אם ארוכה אם קצרה וכמה תהיה נטויה בגלגל. ולאיזה צד תהיה נוטה. והיה בכל חדש וחדש מבאר לתלמידים ואמר להם הלבנה בזה החדש צורתה כך וכך ונטייתה כך וכך. ובאותה צורה שהיה מראה לתלמידיו בם היו מעידים בכל חדש וחדש. וכיון שראו כך חדש אחר חדש שנה אחר שנה. נתברר להם שאין העיקר אלא החשבון ובטלו דברי החולקים. ואף על פי שהיו מקבלים העדים זכר לדבר. לא היתה סמיכת בית דין כי אם על החשבון.
-
-
-The Talmud reports that in Rabban Gamliel’s study there were maps of the sky depicting different possible or impossible positions of the moon at the time of the new moon, which the Rabbi used to determine if the testimony of the witnesses could be relied on from an astronomical point of view. A major reason why Rabban Gamliel had these maps made was to prove to the followers of Tzadok and Beyssus that he was an expert of the orbit described by the moon at any time during the month. He would predict accordingly when the end of the cycle would occur after 29 days and when it would occur after 30 days. He taught his own students how to become thoroughly familiar with the position of the moon in the sky at any time of the month, allowing also for the variations of the moon’s position in the sky due to the season of the year. When he proved himself invariably correct month after month, year after year, the arguments of the opponents gradually were silenced. He still kept up the regular examinations of witnesses and they were encouraged to come forward as a reminder of the period when the matter had been a clouded issue.
-
-
-###### Rabbeinu Chananel on Exodus 12:2:10
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:10](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:2:10)
-
-
-ודברי הכל דת חק העבור הלכה למשה. שהרשות ביד בית דין הגדול. כשהוא גדול ואין למעלה הימנו בחכמה וביראת חטא ובקי בחדרי תורה וקביעת השנים. הרשות בידו לקבוע ולעבר כפי מה שיראה לו מחוקי סוד העבור. וזהו הדת שצוה הקדוש ב"ה למשה החדש הזה לכם:
-
-
-All our sages agree that the source of investing the Sanhedrin with the authority of determining changes in the calendar goes back to Moses at Sinai, and that this authority has been used by the Sanhedrin. Any changes in rulings made in the past would have to have been authorized by another larger court superior to the original one in numbers and wisdom. The beginning of our chapter is the authority granted to Moses to determine our calendar.
-
-
-
-### Verse 40
-
-###### Rabbeinu Chananel on Exodus 12:40:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:40:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/12:40:1)
-
-
-**ומושב בני ישראל אשר ישבו במצרים.** מצינו בגאלת מצרים ג' קצים, והם ת' שנה ת"ל שנה רד"ו שנה. ת' שנה הם נמנים מתחילת גרות זרע אברהם עם ענים ודלותם ולחצם של בניו שנאמר ועבדום וענו אותם ארבע מאות שנה. ובזה נכלל גרות ועבדות. ת"ל שנה הם נמנים מיצחק משעה שנולד. רד"ו שנה הם שישבו במצרים מנין רד"ו. 
- וכן תמצא בגאלתנו העתידה ג' קצים בספר דניאל אלף ק"ן ואלף ר"צ אלף של"ה הוא שכתוב תחלה ויאמר אחד קדוש לפלמוני המדבר עד מתי החזון התמים והפשע שומם תת וקדש וצבא מרמס ויאמר אלי עד ערב בקר אלפים ושלש מאות ונצדק קדש חשוב ימים ולילות ביחד וכיון שנחלקם בימים הרי אלף ק"ן שנה וכתיב מעת הוסר התמיד ולתת שקוץ שומם ימים אלף ומתאים ותשעים וכתוב אחריו אשרי המחכה ויגיע לימים אלף שלש מאות שלשים וחמשה והיתה הסבה מאת הקדוש ברוך הוא שהיתה גאלת מצרים על ג' קצים כדי לחזק ידינו הרפות בגלותנו זה ושלא נאמר אבדה תקותנו נגזרנו לנו כי מאחר שנתברר לנו כי ג' קצים אלו של גאלת מצרים שלשתן היו אמת כן עלינו להאמין כי ג' קצים המפורשין בדניאל בגאלתנו העתידה כלם אמת אף על פי שיש שם מדות וחשבונות מתחלפות ועל כן נגזרו כאן וכאן ג' קצים שאם יזכו יהיו נגאלים בראשון ואם לא יזכו בראשון יזכו בשני ואם לא יזכו בשני יזכו בשלישי ואי אפשר שתתאחר הגאלה מן הקץ הקצוב האחרון ואילך:
-
-
-ומושב בני ישראל אשר ישבו במצרים, we find in connection with the redemption from Egypt 3 different dates of termination all of which relate or appear to relate to the same event. The numbers are: “400 years,” i.e. the prediction in Genesis chapter 15 to Avraham; we find the number 430 years in our verse here. Finally, we have the number 210 years. In order to reconcile these numbers we must remember that the number 400 refers to the time from the birth of Yitzchok. Seeing G’d’s promise to Avraham concerned “his descendants,” any count could not begin until Avraham had such descendants, i.e. Yitzchok. G’d had told him that his descendants would be known through Yitzchok, (not through Ishmael or the sons of Keturah) The number 430 begins with the date when Avraham had been told about his future by G’d at the covenant between the pieces in chapter 15 in Genesis. The number 210 were the years during which Avraham’s descendants were not free men living in what would become their own country in the future. During the latter 86 years of these 210 years they were cruelly enslaved and abused. During the first 124 years of their stay in Egypt, until the death of the last surviving brother of Joseph they enjoyed freedom in Egypt.
- It is interesting that we find three dates about the redemption in the future mentioned also in the Book of Daniel. There we are told about 1) 1150 years; 2) 1290 years; 3) 1335 years. I am quoting from the first mention of redemption in Daniel 8,13-14: “Then I heard a holy being speaking, and another holy being said to whomever it was he was speaking to: ‘how long will what was seen in the vision last- the regular offering be forsaken because of transgression, the sanctuary be surrendered and the heavenly host be trampled?’ He answered me: “for twenty thee hundred evenings and mornings; then the sanctuary will be cleansed.” Seeing that mornings and evenings were counted as separate, what are meant are half this number i.e.1150 years.
- It is further recorded there in chapter 12,11 that from the time the regular offering had been abolished and an appalling abomination had been set up in its place it will be one thousand two hundred and ninety days. Immediately after this, in verse 12 we read: “happy the one who waits and reaches one thousand three hundred and thirty five days.”
- It had been G’d’s plan that the Exodus from Egypt would be described in terms of 3 separate conclusions, extremities. The reason was that G’d wanted to offer us who are awaiting the final redemption increased hope that it will eventually materialize. Having known that all three dates (prophecies) concerning the date of the redemption had come true, we would be encouraged in our faith that the promise held out in the Book of Daniel will also come true even if we appear to be at a loss to understand these numbers in advance of their becoming history. 
- One thing we can be pretty sure about: G’d allowed Himself fall back positions, as He has always done since the time He created man on earth, so that if we deserve to be redeemed earlier than G’d’s timetable foresaw He would be able to take advantage of that number. In the Torah too, G’d had not irrevocably decided beforehand that the redemption could not occur until the date it did occur, or even earlier.
-
-
-
-## Chapter 13
-
-
-### Verse 10
-
-###### Rabbeinu Chananel on Exodus 13:10:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/13:10:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/13:10:1)
-
-
-**ושמרת את החקה הזאת למועדה מימים ימימה.** כמה פעמים הזהירה תורה שמירה בפסח. אבל הכתוב הזה לא בא אלא להודיע שמזאת השנה תהיו יודעים זמן מועד השנה הבאה. והזהירה לשמור אותה ומכאן ראיה שעל פי החשבון היו קובעים:
-
-
-ושמרת את החקה הזאת למועדה מימים ימימה, the Torah repeatedly warns the people concerning the meticulous observance of the Passover. However, this verse is only meant to inform us that from this year onward they would know that the date of observing the Passover will always occur on the anniversary of the Exodus. This also again proves that the calculation of the new moon does not rely on actual sightings.
-
-
-
-### Verse 17
-
-###### Rabbeinu Chananel on Exodus 13:17:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/13:17:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/13:17:1)
-
-
-**ולא נחם אלהים דרך ארץ פלשתים.** הוליכם דרך המדבר לסבה אחרת [עוד] והוא כדי להרבות להם אותות ומופתים. כי אלו הוליכם דרך ארץ פלשתים הקרוב. ויתן הקדוש ברוך הוא בלבם שיתנו להם רשות לעבור דרך ארצם ושלא יעכבו אותם כלל. היה האות קל. ועל כן חייבה החכמה להסב אותם דרך המדבר. להיות האותות רבים וגדולים בירידת המן ועליית השלו והוצאת מים מן הצור. כי כפי מה שיתרחקו מן הישוב יגדל האות והמופת שיעמוד מין האדם במקומות ההם. וכן דרך השם יתברך בעשותו אותות ומופתים עם הצדיקים. שהוא עושה להם נס בתוך נס להגדיל האות והמופת. כי כן מצינו בחנניה מישאל ועזריה. כשהושלכו לכבשן האש. והיה אפשר באות קל בכבוי האש. ולהגדיל האות והמופת היה האש בתוקף כחה ולא הזיקה אותם כענין שכתוב (דניאל ג') די לא שלט נורא בגשמהון ושער ראשיהן לא התחרך. וריח נור לא עדת בהון. וגם דניאל היה אפשר זה באות קל שימית הקדוש ברוך הוא את האריות. ולהגדיל האות הניחם חיים ולא היזיקוהו. והוא שכתוב (שם ו') אלהי שלח מלאכא וסגר פום אריותא ולא חבלוני. גם גדעון שבא להלחם עם מדין היה מחנה מדין כחול אשר על שפת הים. והיה אפשר לעשות אות שינצח אותם בעשרת אלפים איש או במחציתם. ודי מזה אות גדול. וכדי להגדיל האות נצח אותם בשלש מאות איש כי כן כתוב (שופטים ז') רב העם אשר אתך מתת את מדין בידם פן יתפאר עלי ישראל לאמור ידי הושיעה לי. וכתיב ועתה קרא נא באזני העם לאמור מי ירא וחרד ישוב ויצפור מהר הגלעד. וישב מן העם עשרים ושנים אלף ועשרת אלפים נשארו וכתיב ויאמר ד' אל גדעון עוד העם רב הורד אותם אל המים ואצרפנו לך שם. וכתיב ויאמר ד' אל גדעון בשלש מאות האיש המלקקים אושיע אתכם ונתתי את מדין בידך:
-
-
-ולא נחם אלוקים דרך ארץ פלשתים, He led them through the desert for a different reason, apart from the fact that the route through the land of the Philistines was the most convenient one. Had He led them in that direction, and He would have convinced the Philistines to allow the Israelites free passage, based on the longstanding treaty between Yitzchak and Avimelech, G’d could not have performed even a fraction of the miracles He had in mind to perform in order to strengthen the people’s confidence in Him.
- Therefore, by making the Israelites take a circuitous route, G’d would be able not only to provide the people with manna, meat in the form of the quail, water produced by striking a rock, etc., etc., but the further away the Israelites would be from inhabited areas the greater would be the miracle that G’d could provide for several million people all of their needs. The lesson would also be taught that even in such inhospitable regions of the earth, the human species could survive if G’d wanted it so.
- When G’d saved Chanayah, Mishael, and Azaryah from the fiery furnace, G’d could have saved these people by performing a far lesser miracle. However, He wanted to demonstrate His power at that time. (compare Daniel 3,27) G’d did not simply extinguish the flames in the furnace, for instance, but let it roar at its fiercest in order to show that if He wanted man to survive unharmed inside such a furnace it could be done, if only G’d wanted it. Or, to take the example of Daniel in the lions’ den. All G’d had to do was to kill the lions and Daniel would have been saved. The reason why G’d went to the trouble of preventing these starved lions from making a meal out of Daniel was to demonstrate to the onlookers the extent of His control over nature. (compare Daniel 6,23).
- Another example of the same kind is found in Judges 7,2. If G’d would have allowed Gideon with 10,000 men to defeat the many times larger army of the Midianites, this would have been miracle enough. Why did G’d shrink the number of soldiers at Gideon’s disposal to 300? For no other reason than to make the miracle so much greater.
- G’d wanted to teach the lesson that numbers did not matter at all; what counted was that the soldiers be G’d fearing men who had never bowed their knee to an alien deity. Prowess with a sword was not what was required, but lapping up water by hand and bringing it to one’s mouth is what distinguishes man from the beasts who lower themselves to the water.
-
-
-
-## Chapter 14
-
-
-### Verse 31
-
-###### Rabbeinu Chananel on Exodus 14:31:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/14:31:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/14:31:1)
-
-
-**ויאמינו בד' ובמשה עבדו.** האמונה מתחלקת לארבעה חלקים. **אמונה בהקדוש ברוך** הוא שנאמר (דברי הימים כ"ב) האמינו בד' אלהיכם ותאמנו וזהו שכתוב ויאמינו בד' ובמשה עבדו. **אמונה בנביאים** שנתחייבנו לשמוע דבריהם שנאמר (ישעיה נ"ג) מי האמין לשמועתנו. **אמונה בעולם הבא** שיש להאמין כי יש עולם הבא ויש שכר טוב מעותד לצדיקים, וזהו שאמר דוד ע"ה (תהלים כ"ז) לולא האמנתי לראות בטוב ד' בארץ החיים. **אמונה בביאת הגואל** שזה פנה גדולה בתורה זהו שאמר (ישעיה כ"ח) הנני יסד בציון אבן אבן בוחן פנת יקרת מוסד מוסד המאמין לא יחיש. וכל המאמין יש לו זכיות הרבה שנאמר באברהם שהיה שורש האמונה (בראשית ט״ו:ו׳) והאמין בד' ויחשבה לו צדקה. והנה הוא זוכה לגן עדן שנאמר (ישעיה כ"ו) פתחו שערים ויבא גוי צדיק שומר אמונים. וזכה לחיי העולם הבא שנאמר (חבקוק ב׳:ד׳) וצדיק באמונתו יחיה. ומי שאינו מאמין בכל אלו עליו הכתוב אומר (איוב ט"ו) לא יאמין שוב מני חושך וצפוי הוא אלי חרב. ואינו זוכה לגאולה שנאמר (יחזקאל כ׳:ל״ז-ל״ח) וברותי מכם המורדים והופשעים בי. וכתיב (תהלים ל"א) אמונים נוצר ד' ומשלם על יתר עושי גאוה. פירש ד' יתברך נוצר אמונים ואל אותם שאין בהם אמונה משלם ענשם כי הם עושים בגאוה. ואינו זוכה לחיים שנאמר (חבקוק ב׳:ד׳) הנה עופלה לא ישרה נפשו בו וצדיק באמונתו יחיה:
-
-
-ויאמינו בה' ובמשה עבדו. Belief consists of 4 different parts. 
-There is belief in the Lord, as we know from Chronicles II 20,20 האמינו בה' אלוקיכם ותאמנו, “believe absolutely in the Lord your G’d and you will be able to stand firm!” This is the kind of belief that our verse speaks of when it reports the Israelites as ויאמינו בה' ובמשה עבדו, they believed in the Lord and in Moses His servant.” 
-The second type of belief is the belief in the authenticity of His prophets which implies the duty to accept the prophet’s instructions. We find a direct reference to this in Isaiah 53,1 מי האמין לשמועתנו? “Who does believe in our assurances?” 
-The prophet speaks about the promise of there being an hereafter, demanding that we must believe in this as well as the fact that the reward for performing good deeds in this life will be forthcoming in this afterlife. This is also what David spoke of when he said in Psalms 27,13: לולא האמנתי לראות בטוב ה' בארץ חיים, “Had I not the assurance that I would enjoy the goodness of the Lord in the land of the living, etc.” 
- There is the obligation to believe in the eventual arrival of a redeemer. This is a cornerstone of Judaism. This is also what is meant by Isaiah 28,16 הנני יסד בציון אבן, אבן בוחן פנת יקרת מוסד מוסד המאמין לא יחיש, “Behold I will found in Zion, stone by stone, a tower of precious cornerstones, exceedingly firm; he who believes need not fear.” All those who believe in this assurance will acquire numerous merits.
- We know that G’d Himself cited Avraham’s belief in the promises He made to him for the far distant future as an act of righteousness as documented in Genesis 15,6והאמין בה' ויחשביה לו צדקה, “He believed G’d’s promise, and He accounted it for him as an act of righteousness.”
- People believing in this promise of a rosy future will also wind up in Gan Eden as we know from Isaiah 26,2 פתחו שערים ויבא גוי צדיק שומר אמונים. “Open the gates, and let a righteous nation enter, a nation that keeps faith.” Such a person will experience the life in the world to come as we know from Chabakuk 2,4 וצדיק באמונתו יחיה, “and the Just will live (eternally) due to his faith.”
- Anyone who does not believe in these precepts of Judaism falls into the category of people of whom we read in Job 15,22: לא יאמין שוב מני חושך וצפוי הוא אלי חרב, “he is never sure he will come back from the dark; a sword stares him in the face.” He will not participate in the redemption when it comes. We know this from the prophet Ezekiel 20,38אברותי מכם המורדים והפושעים בי, “I will remove from you those who rebel and transgress against Me.“ It is also written in Psalms 31,24: אמונים נוצר ה' ומשלם על יתר עושה גאוה, “the Lord guards and requites the loyal, and more than requites him who acts arrogantly.” The meaning of the verse is clear: G’d rewards the ones who have displayed faith in Him, whereas the ones who have failed to believe in Him He will punish for having acted so arrogantly. They will not be granted life in the future. This is implied by the first part of the verse from Chabakuk 2,4 we quoted already in which the prophet states הנה עופלה לא ישרה נפשו בו,; “Lo his spirit is puffed up within him not upright; but the righteous man is rewarded with life for his fidelity.”
-
-
-
-## Chapter 15
-
-
-### Verse 22
-
-###### Rabbeinu Chananel on Exodus 15:22:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/15:22:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/15:22:1)
-
-
-**וילכו דרך שלשת ימים ולא מצאו מים.** הדרך היה מהלך ג' ימים. והם הלכו ביום אחד וחסרון המים היה יום אחד שאין טבעו של בשר ודם להתקיים ג' ימים בלא מים. אף כי הטף והנשים מעוברות ומיניקות שהיו בהם:
-
-
-וילכו שלשת ימים במדבר ולא מצאו מים. The distance covered was one which normally requires three days’ travel. They covered this distance in the space of only one day. This means that actually the period that they were without water was a single day. It is not normal for people, and especially such a large body of people, to keep marching for three days without having any water.
-
-
-
-## Chapter 16
-
-
-### Verse 3
-
-###### Rabbeinu Chananel on Exodus 16:3:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:3:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:3:1)
-
-
-**מי יתן מותנו ביד ד'.** כלומר בשלשת ימי החשך שמתו בהם רשעי ישראל בארץ מצרים:
-
-
-'מי יתן מותנו ביד ה, a reference to the three days of intense darkness when all the Jews not deserving redemption had been killed by G’d and been buried by their brethren.
-
-
-
-### Verse 15
-
-###### Rabbeinu Chananel on Exodus 16:15:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:15:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:15:1)
-
-
-**מן הוא.** כלומר מאין הוא. לפי שלא ידעו מה הוא:
-
-
-מן הוא; as if the Torah had written מאין הוא?, “where did it come from?”
-
-
-
-### Verse 16
-
-###### Rabbeinu Chananel on Exodus 16:16:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:16:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:16:1)
-
-
-**איש לאשר באהלו תקחו.**זה אשתו שהיא ראויה להיות נמצאת באהל כענין שכתוב (בראשית י"ח) הנה באהל. וכתיב (תהלים מ"ה) כל כבודה בת מלך פנימה. ולמה הכתוב בדרך אסמכתא שחייב אדם במזונות אשתו ובניו הקטנים וזהו שאמר מספר נפשותיכם:
-
-
-מספר נפשותיכם איש לאשר באהלו תקחו, as if the Torah had written לאשר באהלו, “for those who are (entitled to be) in his tent.” These include: his wife who is his legal spouse according to Jewish law. When the angel asked Avraham about the whereabouts of his wife, (Genesis 18,8) he replied: הנה באהל, “she is in the tent which is her rightful place.” We have learned from Psalms 45,14 כל כבודה בת מלך פנימה, that the entire measure of female dignity (a Jewish wife being equated with a princess) is within her home. Our verse also teaches as a corollary that the father is obliged to look after the needs of his wife and children. The Torah phrases this as מספר נפשותיכם, “the number of persons belonging to you.”
-
-
-
-## Chapter 19
-
-
-### Verse 16
-
-###### Rabbeinu Chananel on Exodus 19:16:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/19:16:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/19:16:1)
-
-
-**ויהי קולות וברקים.** הקולות היו קולות המלאכים שמקלסים להקדוש ברוך הוא בכל בקר ובקר שנאמר (איוב ל"ח) ברן יחד כבבי בקר ויריעו כל בני אלהים. והברקים הן מלאכים גם כן שנאמר (תהלים ק"ד ) עושה מלאכיו רוחות משרתיו אש לוהט וכתיב (יחזקאל א') ונגה כאש ומן האש יוצא ברק.
-
-
-ויהי קולות וברקים. The sounds which resembled thunder were the sounds made by the angels who accompanied G’d and who sang His praises. It is something the angels do every morning. We base this knowledge on Job 38,7 “when the morning stars sang together and all the divine beings shouted for joy?” The beings described as ברקים are also angels seeing that we are told in Psalms 104,4 עושה מלאכיו רוחות משרתיו אש לוהט, “He Who employs His angels as winds which are His messengers, fiery flames His servants.” We also have the following verse in Ezekiel 1,13: ונגה לאש ומן האש יוצא ברק, “there was a brilliance to the fire, and from the fire went forth lightning.”
-
-
-###### Rabbeinu Chananel on Exodus 19:16:2
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/19:16:2](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/19:16:2)
-
-
-**וענן כבד על ההר** כדי להפריש בין ישראל ובין מלאכים. שאם היו ישראל רואים אותם נרעדים בראייתם וכן כתוב (שם) ענן גדול ואש מתלקחת ומתוכה דמות ארבע החיות:
-
-
-וענן כבד על ההר. This cloud was in order to create a physical barrier between the Israelites and the angels. If the Israelites had seen the angels with their eyes they would have been frightened out of their wits. We have a similar verse in Ezekiel 1,4-5.
-
-
-
-## Chapter 21
-
-
-### Verse 20
-
-###### Rabbeinu Chananel on Exodus 21:20:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/21:20:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/21:20:1)
-
-
-**נקם ינקם.** מה שהוציאו בלשון נקמה לפי שהאדון נתכוין להמיתו כשמת תחת ידו. ובא לו בדרך ערמה כאדם הרוצה להנקם מאויביו אבל לא שימיתנו וכיון שהיתה כונתו להמיתו לכך הוציא הכתוב מיתת האדון בלשון נקמה. כלומר אף האדון נקום ינקם:
-
-
-נקם ינקם, the reason the Torah employed the term “revenge” in this context [instead of speaking of judicial execution, Ed.] is that it is clear that the master had intended to kill the slave when hitting him. He had arranged to do it in such a sly way that it would be considered as a blow out of a feeling of revenge but not one intended to be lethal. The Torah characterises the master’s execution as an act of “avenging the servant” so that everyone will be aware that he had intended to kill deliberately and the execution is the avenging of an uncalled for murder. If the killing of the master was not judicial execution, he himself will also be avenged.
-
-
-
-### Verse 24
-
-###### Rabbeinu Chananel on Exodus 21:24:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/21:24:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/21:24:1)
-
-
-**עין תחת עין.** קבלת רז"ל בזה דמי עין ולא עין ממש. והראיה מה שהזכיר למעלה רק שבתו יתן ורפא ירפא. ואם נעשה באיש אשר יכה את רעהו כאשר עשה בו. מה ישלם אחר כן. והוא גם הוא צריך שבת ורפוי. ועוד כי זה שהוציא עין חברו. אלו עשינו לו כן והוצאנו את עינו. לא כל הטבעים שוים. ואולי השני ימות בהוצאת עינו מפני שטבעו רך מן הראשון. והתורה אמרה עין תחת עין ולא עין ונפש תחת עין. ואם כן אין בזה השוואת היושר והמשפט לכל טבעי בני האדם. זולתי בדמים. ועוד הכתוב שאמר ואיש כי יתן מום באדם כאשר עשה כן יעשה לו שבר תחת שבר עין תחת עין שן תחת שן כאשר יתן מום באדם כן ינתן בו (ויקרא כ"ד) אי אפשר שתקיים אלא כפי קבלת רז"ל בדמים ולא נטילת אבר ממש. לפי שאי אפשר לאדם לעשות חבורה כאותה שעשה לו חברו באורך וברוחב ובעומק ולא יתכן לו לצמצם. ואם יעשה פחות או יותר לא קיים כאשר עשה כן יעשה לו. אלא מכאן שאינה ממש אלא דמים כדמי מה שעשה לא פחות ולא יותר. ויש לשאול היאך נקיים כאשר עשה כן יעשה לו, ויש לומר כי פירוש כאשר עשה כן יעשה לו כאשר הרע כן ירעו לו. והראיה מדברי שמשון שאמר (שופטים ט"ו) כאשר עשו לי כן עשיתי להם, והלא הם גזלו את אשתו והוא שרף את תבואתם. והרי מעשה שלהם לא היה כמעשה שלו. אלא ודאי כיון שהרעו זה לזה כאלו השתלמו הגמול. וכן מצינו בדברי הנביא שמתנבא על עשו (עובדיה א' ט"ו) כאשר עשית יעשה לך גמולך ישוב בראשך כי כאשר שתיתם על הר קדשי וגו' והא למדת מן הדעת ומן הכתוב ומדברי חכמים שאין פירושו עין תחת עין עין ממש אלא דמים:
-
-
-עין תחת עין, there is a tradition by our sages (Baba Kamma 84) concerning this that the meaning is: “the value of an eye for the value of an eye.” The Torah does not speak of the person inflicting the loss of someone’s eye paying with his losing an eye of his own. The proof that this could not have been what the Torah meant is verse 19 in our chapter רק שבתו יתן ורפא ירפא, “he must only pay for his loss of income and his medical expenses.”
- If we were to do to a person who has caused the loss of another’s limb exactly as he had done, why would he have to pay something in addition to that? After all, he himself loses pay due to absence from work and he also incurs medical expenses for treatment of his severed limb!?
- Furthermore, even assuming that the Torah’s words here were to be interpreted literally, not all situations are alike so that the literal application would resemble any kind of “tit for tat.” If the eye which a healthy person gouged out belonged to a person who had only one good eye, how would the loss of one of two good eyes by the person who caused the injury even come close to “fair retribution?” Not only that. Some people’s constitution would not be able to survive the loss of an organ whereas others would. If a person had had a kidney ruined beyond repair by someone who only had a single kidney left, taking that person’s kidney would be equivalent to a death sentence!
- Furthermore, in Leviticus 24,19-20 we read כאשר עשה כן יעשה בו, “just as he has done (to another), so shall be done to him.” This verse cannot be applied in any other way than the way our sages have seen fit to understand it. The thrust of the verses is to indemnify the injured party in a manner commensurate to the injury he has sustained, not by depriving him of a limb of his own. It would be physically impossible to cause a person an exact duplicate of the injury he himself has suffered. If he were to cause either a lesser or a greater injury than the one he had sustained, he would be in violation of what the Torah wrote as he would not have complied with the Torah’s demand “as he had done so should be done to him.” In the case of monetary compensation, experts can evaluate the precise amount of the value of the loss sustained. 
- It is possible to understand the line כאשר עשה כן יעשה לו, as meaning: “just as he has caused harm, harm shall be caused to him.” Proof of this being the meaning of the words can be found in Judges 15,11 where Shimshon said: “as they have done to me so I have done to them.” The dispute had begun when the Philistines had taken Shimshon’s wife and in retaliation he burned their crops. Seeing that the retaliation by Shimshon did not match the harm done to him by the Philistines, it is clear that the meaning of the line is merely that harm done will be requited. Any retaliation therefore would be considered as “as he has done so shall be done to him.”
- We also find that the prophet Ovadiah 15-16 prophesies concerning the future of Esau “as you did so shall be done to you. Your conduct shall be requited.” He goes on to spell out what precisely this involves: “the same cup that you drank from on My Holy Mount shall all nations drink evermore; drink till their speech grows thick and they become as though they had never been.” I have provided you with proof based both on logic and on verses from Scripture that it is impossible to translate the line עין תחת עין, as meaning “an eye for an eye.”
-
-
-
-## Chapter 22
-
-
-### Verse 2
-
-###### Rabbeinu Chananel on Exodus 22:2:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/22:2:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/22:2:1)
-
-
-**אם זרחה השמש עליו.**כלומר שנכנס שם ביום או שנתעכב שם עד הבקר:
-
-
-###### Rabbeinu Chananel on Exodus 22:2:2
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/22:2:2](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/22:2:2)
-
-
-**דמים לו.** חיוב מיתה יש לכל מי שימיתנו. לפי שלא נמצא שבא על עסקי נפשות. ובודאי לא יהרוג שכבר הוא יודע שהכל יודעין בו ויתפשוהו להריגה:
-
-
-
-## Chapter 23
-
-
-### Verse 20
-
-###### Rabbeinu Chananel on Exodus 23:20:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/23:20:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/23:20:1)
-
-
-**הנה אנכי שולח מלאך לפניך.** המלאך הזה הוא מיכאל השר הגדול כענין שאמר גבריאל לדניאל (דניאל י"ב) ובעת ההיא יעמוד מיכאל השר הגדול העומד על בני עמך, וכתיב (שם י') אין אחד מתחזק עמי על אלה כי אם מיכאל שרכם והוא שנראה ליהושע והוא שאמר לו (יהושע ה') אני שר צבא ד' עתה באתי. ופירשו רז"ל (סנהדרין ל"ח ב') כי מי שיזכור בו כי שמי בקרבו ביאורו שנקרא שר צבא ד' כענין שכתוב (מלכים א' ח') כי שמך נקרא על הבית הזה. שנקרא בית ד'.
-
-
-הנה אנכי שולח מלאך לפניך, the angel of which the Torah speaks here is Michael, the great prince, the one of whom Gavriel said to Daniel: “at that time Michael the great prince who stands beside the sons of your people will appear.” (Daniel 12,1). It is also written in Daniel 10,21 ואין אחד מתחזק עמי על אלה כי אם מיכאל שרכם, ”No one is helping me against them except your prince Michael.” This is also the angel who said to Joshua “I am the prince of the hosts of the Lord, now I have come.” (Joshua 5,14) 
-Our sages explained in connection with this verse that the words כי שמי בקרבו, are equivalent to G’d saying that the name of the angel mentioned in our verse is “the prince (commander in Chief) of the Lord’s hosts.” We find another reference (oblique) to this when Solomon during his inaugural prayer of the Temple he had just completed, (Kings I 8,43) said: כי שמך נקרא על הבית הזה, “for Your name is attached to this house.”
-
-
-###### Rabbeinu Chananel on Exodus 23:20:2
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/23:20:2](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/23:20:2)
-
-
-ומה שאמר **כי לא ישא לפשעכם** כלומר יש לכם להשמר מפניו שלא תחטאו. שאף על פי שאני שולחו איני שולחו לשאת עון כי אני הנושא והמוחה. כמו שאמר הכתוב (ישעיה מ"ג) אנכי אנכי הוא מוחה פשעיך:
-
-
-כי לא ישא לפשעכם, this is a warning by G’d for the people to be especially careful not to commit any act which is offensive to G’d, as although G’d does send this angel ahead of the people, his task is not to forgive any trespasses, something reserved for G’d personally, exclusively. The prophet Isaiah 43,25 underlines this point when he quotes G’d as saying: אנכי, אנכי, הוא מוחה פשעיך, “It is I, only I, Who wipes out your transgressions.”
-
-
-
-## Chapter 24
-
-
-### Verse 3
-
-###### Rabbeinu Chananel on Exodus 24:3:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/24:3:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/24:3:1)
-
-
-**כל הדברים אשר דבר ד' נעשה.** נעשה הוא כוללת מצות עשה ומצות לא תעשה. כי הנמנע מלעשות דבר שהוזהר עליו שלא לעשותו יקרא שעשה מצוה שהרי קיים האזהרה שהוזהר עליה, ומקרא מלא הוא (תהלים קיט ג) אַף לֹא פָעֲלוּ עַוְלָה בִּדְרָכָיו הָלָכוּ. באר הכתוב כשלא פעלו עולה הרי הוא כאלו בדרכיו הלכו:
-
-
-כל הדברים אשר דבר ה' נעשה. The word נעשה, “we will do,” here includes all the commandments of the Lord, negative commandments as well as positive ones, the ones requiring an exertion, an activity. The reason why this is not a misnomer is that if someone refrains from violating a negative commandment he is considered as having “performed” a commandment, i.e the commandment not to violate G’d’s legislation in that matter. We have a complete verse confirming this in Psalms 119,3 אף לא פעלו עולה, בדרכיו הלכו, “they have done no wrong, but have followed His ways.” In other words, not doing evil is considered equivalent to doing good.
+עוד האשימם בעון שני והוא אומרו עוד מגישים על מזבחי לחם מגואל רוצה לומר שהיו מקריבים על המזבח דברים מגואלים ופגול לא ירצה, וזכר אם כן בזה שהיו עושים שני פשעים הביזוי והגיאול, ולפי שהם היו כופרים ואומרים במה בזינו את שמך במה גאלנוך כאילו הכחישו הכל לכן השיבם על ראשון ראשון, אם על הבזיון באומרם שלחן ה' נבזה הוא והמזבח נקרא שולחן השם כמו שאמר יחזקאל על המזבח (יחזקאל מא, כב) זה השלחן אשר לפני ה' והם היו אומרים שהיה המזבח נבזה מפני שהיו מקריבים עליו חלב ודם שהם היו דברים נבזים בעיניהם הנה אם כן מדבריהם אלה יראה שהיו מבזים את השם.
 
 
 
 ### Verse 8
 
-###### Rabbeinu Chananel on Exodus 24:8:1
+###### Abarbanel on Malachi 1:8:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/24:8:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/24:8:1)
-
-
-**ויקח משה את הדם ויזרוק על העם.** הזה הדם עליהם כדי שיכנסו בברית עם הקדוש ברוך הוא בדם. ואותו כתם הדם שעל בגדיהם קרא הכתוב עדי. לפי שהיה עדי להם וכבוד גדול. והיה להם עדות ואות שנכנסו בבריתו של הקדוש ב"ה ועל כן כשחטאו בעגל ועברו על הברית אמר להם (שמות ל"ג) הורד עדיך מעליך. כלומר שיסורו מעליהם אותם הבגדים שהיו עדי להם. וזהו שאמר (שם) ויתנצלו בני ישראל את עדים. ואותם הבגדים שנזרק עליהם דם הברית שהיה עדות ואות בין הקדוש ברוך הוא וביניהם. ולמה כרת הקדוש ברוך הוא עמהם ברית בדם. רמז להם אם אתה מקיימים התורה מוטב. ואם לאו הריני מתיר דמכם לכרת ולמיתה:
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:8:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:8:1)
 
 
-ויקח משה את הדם ויזרוק על העם, he sprinkled the blood on them as a symbolic act signifying their entering the covenant with G’d, a covenant that requires blood to seal it. In fact, the blood stain on the garments of the Israelites as a result of this sprinkling was afterwards called עדי [from עד “witness.” Ed.] as it was testimony to the fact that the wearer had become a member of this covenant. This is why after the people had sinned with the golden calf the Torah demands that they remove this sign of such a covenant seeing that they had breached the covenant (Exodus 33,5). The Israelites are also reported to have divested themselves of these blood-stained garments in Exodus 33,6. The reason why G’d had chosen blood to be the symbol of this covenant was to warn the people that if they would prove loyal to the covenant everything would be fine, whereas if they would violate it, G’d on His part would also make the Israelites’ blood something anyone could spill without fear of Divine reprisal.
+ואמנם כנגד האשם הב' שאמר מגישים על מזבחי לחם מגואל ואיך תכחשו זה והלא אתם מגישים על המזבח שור או כשב או עז עור ופסח וחולה כל מום, רע וכי אין הדברים אשר כאלה רעים ומגואלים בעיניכם באמת רעים הם שאם לא כן הקריבהו נא לפחתך שהוא השר פחת יהודה שהיה ביניהם הירצה במנחה ההיא ואם ישא פניך לכבדך עליה אין ספק שלא יקבלה אבל ישנאך בעבור היותו כן ואיך אקבל אותו במזבחי כמו שחשבתם שאין רע להגיש על מזבחי לחם מגואל, ועם היות שהאשם הזה ג"כ היה על המביא את הקרבן הנה יחסו לכהנים לפי שהיה להם לאמר כשיבאו להקריב כל דבר רע אשר יהיה בו מום אין זה ראוי לקרבן ה' והם היו עושים בהפך שהיו אומרים לבעלים אין רע כי כפי מעלת המזבח בעיניהם היו מתירים להקריב כן.
 
 
 
-## Chapter 25
+### Verse 9
+
+###### Abarbanel on Malachi 1:9:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:9:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:9:1)
 
 
-### Verse 39
-
-###### Rabbeinu Chananel on Exodus 25:39:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/25:39:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/25:39:1)
-
-
-**ככר זהב טהור יעשה אותה את כל הכלים האלה.** יש רמז בכלים האלה. כי הארון רמז לצדיק החכם שהוא צריך להיות תוכו כברו. כשם שהיה הארון מצופה זהב מבית ומחוץ. וכשם שקרקעית הארון אמתים וחצי על (אמתים) [אמה] וחצי. בתשבורת ארבע אמות פחות רובע אמה כן הצדיק צריך לגרוע מנו מארבעה יסודות שבגוף ויוסיף בצדקו ובמעשים טובים. וכשם שקירות הארון היו י"ב אמות. לפי שקירות הארוכות הן ז' אמות וחצי והקירות שעל הרוחב ד' אמות וחצי. כן הצדיק ראוי לקיים י"ב דברים המפורשים במזמור ד' מי יגור באהלך (תהילים ט״ו:א׳): למעלה מן הצדיקים מעלת הנביאים. וכנגדן הכפרת אשר על הארון רמז לנביאים שהם למעלה מן הצדיקים. והיתה הכפרת זהב כלו. וכן הנביא כלו צדק שנאמר (משלי ה׳:ז׳) ובצדק כל אמרי פי: כרובים שעל הכפרת רמז למלאכים שהם למעלה מן הנביאים. והם פורשים כנפים למעלה רמז לשכינה שהיא למעלה מן המלאכים. כי המלאכים כסא כבוד לקבל כבוד השכינה. וזהו שכתב אל הכפרת יהיו פני הכרובים. שהיה מסתכלין למטה בכפרת ולא היו רשאין להסתכל למעלה. הקדוש ברוך הוא למעלה מהכל. שנאמר (שמואל ב ו׳:ב׳) אשר נקרא שם שם ד' צבאות יושב הכרובים עליו. וכן עשה שלמה במקדש כרובים של עץ. שנאמר (מלכים א ו׳:כ״ג) ויעש בדבר שני כרובים עצי שמן. והשלחן כנגד מלכי ישראל שמסדרין על שלחנם רבי ישראל שנאמר (שם ב') ולבני ברזילי הגלעדי. תעשה חסד והיו באכלי שלחנך. וכתוב (שם ד') ויהי לחם שלמה ליום אחד וגו' והיה מצופה זהב טהור. כענין שמלכות שאינה עשויה אלא לפנים. כגון שאול שאמר לשמואל (שמואל א ט״ו:ל׳) כבדני נא נגד זקני עמי ונגד ישראל. והיה אמתים ארכו כנגד שני דברים שצריכין מן המלך. המשפט והמלחמה שנאמר (שם ח') ושפטנו מלכנו ויצא לפנינו ונלחם את מלחמתנו. שיעור קירותיו תשע אמות כנגד תשע מצות שנצטוה המלך (דברים י״ז:ט״ז) א' לא ירבה לו סוסים. ב' ולא ישיב את העם מצרימה. ג' ולא ירבה לו נשים. ד' ולא יסור לבבו. ה' וכסף וזהב לא ירבה לו. ו' וכתב לו את משנה התורה הזאת. ז' וקרא בו כל ימי חייו. ח' לבלתי רום לבבו מאחיו. ט' ולבלתי סור מן המצוה ימין ושמאל. והיתה משמשת לשמור מה שבשלחן כנגד הכהנים והנביאים ששומרים את המלכות שלא יכשלו. שנאמר (דברי הימים ב כ״ד:ב׳) ויעש יואש הישר בעיני ד' כל ימי יהוידע הכהן. וכתיב בעזיהו (שם כ"ו) ויהיה לדרוש אלהים בימי זכריהו המבין בראות האלהים. וכלל הדברים בכלים האלה. הארון והשלחן והמנורה ומזבח העולה ומזבח הזהב. הארון כנגד הצדיקים תופשי התורה. השלחן נגד מלכי ישראל. המנורה כנגד חכמי ישראל. מזבח הזהב כנגד הכהנים. מזבח העולה כנגד ישראל:
+ואמנם אומרו ועתה חלו נא פני אל ויחננו פי' הראב"ע שיחלו הכהנים פני אל שיסלח לחטאתם ויחון את עמו על המארה אשר הם נארים כמו שיזכור כי בעבורכם באתה זאת הרעה וזהו מידכם היתה זאת, וכן כתב הרד"ק ועתה אם תשובו אליו ותחלו פניו בלב טוב עדיין יחון לרחמכם ואינו נכון בעיני, אבל אמתת הכתוב הוא שהוא יאמר בתמיהה כי בעבור שמשפט כהני ה' בהיותם צדיקים וטובים היה להתפלל בעד ישראל כמ"ש יואל (יואל ב, יז) בין האולם והמזבח יבכו הכהנים וגו' ושם כתוב ויקנא ה' לארצו וגו', לכן אמר הנביא כנגד הכהנים הרשעים האלה ועתה חלו נא פני אל והעתירו בעדנו אל ה' ויחננו בעת צרתנו, ורמז בזה אל ברכת הכהנים שמברכין את העם יברכך יאר ישא, כי באמת לא יקבל ולא ישמע ה' את תפלתכם לפי שמידכם היתה זאת לכם ר"ל שהרעה אשר תבוא עלינו היא בסבתכם ובעבורכם ואיך ישא מכם פנים בשלוחי עמו לבקש עליהם רחמים בהיות אתם הפושעים. ואמר הישא פנים כנגד ישא ה' פניו אליך שהכהנים היו מתפללים בעד העם שישא ה' חטאתם, ובהיות הכהנים רעים וחטאים לה' לא תועיל תפלתם וברכתם. ואל הפי' הזה נ"ל שנוטה רש"י בדבריו והותרה בזה השאלה הג'.
 
 
 
-## Chapter 29
+### Verse 10
+
+###### Abarbanel on Malachi 1:10:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:10:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:10:1)
 
 
-### Verse 40
-
-###### Rabbeinu Chananel on Exodus 29:40:1
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/29:40:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/29:40:1)
-
-
-**ונסך רביעית ההין יין לכבש האחד.** כיון ששחה לנסך הניף הסגן בסודרין והקש בן ארזא בצלצל. ודברו הלוים בשיר. הגיעו לפרק תקעו והשתחוו העם. על כל פרק תקיעה ועל כל תקיעה השתחויה. וזהו שכתוב מפורש (דברי הימים ב' כ"ט) וכל הקהל משתחוים והשיר משורר והחצוצרות מחצצרים הכל עד לכלות העולה. וככלות להעלות כרעו המלך וכל הנמצאים אתו וישתחוו. והיו הלוים משוררים במקדש על הקרבנות בכל יום ויום. השיר שהיו אומרים באחד בשבת (תהלים כ"ד) לד' הארץ ומלאה וזהו כנגד בריאת העולם שכתוב (בראשית א') והארץ היתה תהו ובהו. ויבא מלך הכבוד כנגד ויאמר אלהים יהי אור שכבוד השכינה אור גדול. בשני (תהילים מ״ח:א׳-ב׳) שיר מזמור לבני קרח גדול ד' ומהולל מאוד בעיר אלהינו וגו'. וכתיב אלהים בארמנותיה נודע למשגב. שהבדיל בין המקדש ובין קדש הקדשים בין עזרת הכהנים ובין עזרת ישראל שהם ארמנותיה. כנגד יום שנה שבו הובדלו מים העליונים מן התחתונים. שנאמר (בראשית א') ויהי מבדיל בין מים למים. בשלישי (תהלים פ"ב) מזמור לאסף אלהים נצב בעדת אל. וכתיב שפטו דל ויתום עני ורש הצדיקו. כלומר שיתקבצו השופטים לדון כל אחד ואחד כראוי לו וזה כנגד יקוו המים שכתוב בו (בראשית א') ועץ עושה פרי למינהו אכן כאדם תמותון כלומר בראתי אל האדם גן עדן. וכיון שחטא נטרד משם. ברביעי (תהלים צ"ד) אל נקמות ד' כנגד עובדי חמה ולבנה שנבראו ביום רביעי וכתיב אשיב נקם לצריו. בחמישי (שם פ"א) למנצח על הגתית לאסף הרנינו לאלהים עוזנו וכתיב בו המעלך מארץ מצרים. והיה פרעה דומה לתנין שנאמר (יחזקאל כ״ט:ג׳) התנים הגדול. ובו ביום כתיב (בראשית א') ויברא אלהים את התנינים הגדולים. בששי (תהילים צ״ג:א׳) ד' מלך גאות לבש. כנגד בריאתו. שנאמר (בראשית א') בצלמנו כדמותנו וירדו והוא לבדו יתעלה שמו גאה על כל גאים ורודה על כל הרודים. וכתיב עוד אף תכון תבל בל תמוט. בשביעי (תהילים צ״ב:א׳) מזמור שיר ליום השבת וכתיב בו שתולים בית ד'. ויתכן שיש באלו השירות יותר ממה הזכרנו מן הראיות שהם כנגד ימי בראשית:
-
-
-נסך רביעית ההין יין לכבש האחד. As soon as the priest had bowed down in order to offer the libation, the deputy High Priest would wave the flag cloth to signal to the Levites to begin to chant their hymns. At the time of the Mishnah, a certain ben Arza would then strike the cymbal as a further signal and the Levites would commence reciting their hymns. All the people assembled would bow down, and after each section the tekiah blast of the shofar would be blown and the trumpets would be blown until the end of the offering of the olah, the burnt offering.
- At the end of that procedure the King and all those present with him would prostrate themselves (Chronicles II 29,28-40; compare also Tamid, 7,3.) The Levites would follow this procedure every day, varying the hymn they would sing.
- On Sundays they would recite Psalm 24,1, seeing that this psalm deals with aspects of the creation of the universe. It recalls that everything had been void and empty before that “day.” The psalm concludes with the words ויבא מלך הכבוד, to commemorate the directive: “let there be light.” The attribute כבוד also known as Shechinah, is a great light.
- On Mondays the Levites chanted psalm 48. In verse four of that psalm the separation between different levels of sanctity is alluded to. In the Holy Temple there were different levels of sanctity such as the עזרה, vestibule, the Sanctuary, and the Holy of Holies. On the second day of creation the Torah describes the separation between the “upper” and “lower” waters. (Genesis 1,6). These various levels of sanctity are referred to in verse four of our psalm by the word ארמנותיה, “its various citadels, palaces.”
- On Tuesdays the Levites would chant psalm 82 which features a verse (3) speaking about judging the poor, etc. This corresponds to the directive that all the waters in the terrestrial world were to concentrate in one area so that the dry land could become visible. (Genesis 1,9) This was an allusion for the judges to congregate when they would sit in judgment and to pronounce judgment for each individual supplicant. On that day the Torah also directed that the earth should produce trees, etc., each according to its own kind (Genesis 1,12), an allusion to the individuality, which is to be preserved on earth. When we read in that psalm that alas, man had to die, unlike the angels, the reference is to the sin committed in that garden in which all these beautiful trees had grown. This is why the psalm recited by the Levites on the fourth day, i.e. psalm 94 which commences with the reminder that G’d does take revenge on those who hate Him, is appropriate for Wednesday, the day the sun and the moon were placed in orbit. The psalmist refers to people worshipping sun and moon.
- On Thursdays the Levites used to chant psalm 81, which, amongst other matters, deals with the Exodus from Egypt. Pharaoh was compared to a sea monster, תנין, and on that day the great sea-monsters had been created (Genesis 1,21) 
-; On Fridays the Levites chanted psalm 93 describing how even G’d robed Himself in splendour. It was the day that man, the most accomplished of all the creatures was created, a creature combining within himself some divine attributes (created in the image of G’d). He had been assigned dominion over the animals and even over nature, i.e. he was liable to similarly regard himself as sovereign in his domain on earth. Chanting that psalm then was in keeping with the significance of the day. 
- On the Sabbath the Levites chanted psalm 92, a hymn in which the righteous are described as firmly planted in the House of the Lord, a reference to the Holy Temple. It is entirely possible that there are still more allusions in these various psalms chanted by the Levites on different days of the week.
+ואומר מי גם בכם ויסגור דלתים כאומר הלואי ויקום איש טוב בעיניכם ויסגור דלתים של בית המקדש לבלתי הביא שם קרבן התועבה הזה ולא תאירו מזבחי חנם באישים שאיני מתרצה בם שהרי אין לי חפץ בכם, ואף המנחה שאין בה עור ופסח כמו שיש בבהמות לא ארצה לקחת אותה להיותה מידכם הכהנים הפושעים, ותאירו כמו תבעירו וכן חמותי ראיתי אור (ישעיה מד, טז). ובתו"כ אחז"ל היה ר"ש אומר ב' דברים משמשין את הגוף אין בני אדם נמנעין מעשותם ואין נוטלים עליהם שכר כאדם האומר לחבירו הדלק לי את הנר הזה ודאגף לי אחריך את הדלת, והרי דברים ק"ו אם דברים שאין נוטלין עליהם שכר לא עשיתם עמי שנאמר מי גם בכם ויסגור דלתים ולא תאירו מזבחי חנם עאכו"כ מנחה לא ארצה מידכם שנוטלים עליה שכר הנה עשו תאירו מלשון אור והדלקת הנר והוא מאמר צח:
 
 
 
-## Chapter 32
+### Verse 11
+
+###### Abarbanel on Malachi 1:11:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:1)
+
+
+כי ממזרח שמש עד מבואו וגו' עד ואמרתם הנה מתלאה: חז"ל בתנחומא (אחרי ט) פי' זה הפסוק על תפלת המנחה ופי' ובכל מקום מוקטר מוגש לשמי על כל תפלות ישראל, וג"כ דרשוה על הת"ח העוסקים בתורה בהלכות עבודה בכל מקום מעלה אני עליהם כאלו מקטירים ומגישים לשמי שנ' זאת התורה לעולה למנחה זאת התורה לא עולה ולא מנחה. וכן ת"י ובכל עידן דאתון עבדין רעותי אני מקבל צלותכון ושמי רבא מתקדש על ידיכון וצלותכו כקרבן דכיא קדמי. ורש"י פי' הפסוק הזה ע"פ דרכם ז"ל ולמה אתם מחללים שמי והלא גדול הוא בגוים ואני אהבתי וחייבתי עליכם שבכ"מ שאתם מתפללים לפני אף בגולה מוקטר ומוגש הוא לשמי ומנחה טהורה היא לי כי על ידכם גדול שמי בגוים ואתם מחללים אותי, הנה פי' הפסוק כולו מההקטרה וההגשה והמנחה על ישראל. והראב"ע פי' הפסוק כולו על אומות העולם שממזרח שמש ועד מבואו שהם שתי קצוות הארץ ממזרח למערב שם היישוב כולו, ואינו כן מצפון לדרום איננו מיושב כולו, בכל מקום מהיישוב אלו צויתי אותם כמו שצויתי אתכם היו מקטירים ומגישים לפני קרבנות ומנחה טהורה לא כמו שאתם עושים שמגישים על מזבחי לחם מגואל ולזה הפי' נמשך הרד"ק. והנה לפי' רש"י יחסר הנושא ולפי' הראב"ע יחסר התנאי העצמי, לפי שהכתוב אומר גדול שמי בגוים ובכל מקום מוקטר מוגש ואם זה על ישראל נאמר כדבריהם ז"ל היה ראוי שיזכור שבכל מקום מוקטר מוגש תפלותיהם של ישראל או תורת החכמים העוסקים בדיני עבודה, וכן לפי הראב"ע יחסר התנאי העצמי שהוא ובכל מקום מוקטר מוגש אילו צויתי אותם על כך כמו שצויתי אתכם. ומפני זה שני הפירושים האלה לא יתכנו כפי הפשט.
+
+
+###### Abarbanel on Malachi 1:11:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:2)
+
+
+אבל האמת בפשט הכתוב הזה הוא שבעבור שהיה הקב"ה מוכיח את הכהנים שהיו מבזים שמו ומגישים על מזבחו לחם מגואל, אמר להם היה לכם ללמוד מדרכי הגוים שעם היות שלא ראו אור התורה הנה בראותם עוצם התנועה היומית שמתנועע הגלגל הראשון ממזרח למערב בכל יום הם מפאת עיונם וחקירתם מאמינים שיש סבה ראשונה לכל הסבות הרוכב בשמי שמי קדם מניע הגלגל ההוא בתעצומו ורומו ומגדלים ומרוממים אותו ועושים עבודות והקטרות היותר נקיות וטהרות שאפשר לפי דעתם לפניו, ואין אחד מהם שיכפור במציאות הסבה הראשונה ומעלתו ושלימותו לפי שראו שהשתלשלות הסבות לבלתי תכלית הוא שקר ושכל המתנועע יש לו מניע ואם הוא מתנועע תמיד הנה בהכרח מניעו נבדל ולכן אין אחד שיבזה שמו, ועל זה אמר כאן כי ממזרח שמש עד מבואו גדול שמי בגוים ומ"ם ממזרח הוא אצלי מ"ם הסבה ר"ל כי מסבת מזרח השמש ותנועתו עד מבואו גדול שמי בגוים שיכירו וידעו כולם שאני המניע הראשון באותה תנועה ואני סבה לכל הסבות, וזה שאמרו חז"ל במסכת בבא בתרא (טז, ב) מרגלית אחת היתה תלויה בצוארו של אברהם וכל חולה שהיה רואה אותה מיד נתרפא וכשמת אברהם תלאה הקב"ה בגלגל חמה, ר"ל שהיו בפיו ובגרונו של אברהם אבינו טענות ומופתים להוכיח מציאות הסבה הראשונה ושלימותו ובזה כל חולה באמונותיו ודעותיו בשומעו דבריו ומיד נתרפא וכשמת אברהם תלה הקב"ה אותה המרגלית בגלגל חמה כי הוא המורה על מציאות מניעו הראשון ויכולתו באותה הנעה העצומה ממזרח למערב. ועד"ז אמרו בתנחומא (אחרי ט) משעה שהשמש זורחת במזרח עד ששוקעת בערב אין קלוסו של הקב"ה סר מפיו שנאמר (תהלים קיג, ג) ממזרח שמש עד מבואו מהולל שם השם שתהלות הוא במה שיהיה מתנועע בני אדם. ומפני שכלל הגוים היו משיגים מציאות הסבה הראשונה יתברך משפיע על כל שאר הסבות מפני התנועה היומית לכן אמרו חכמים ז"ל דקרו ליה אלהא דאלהיא ר"ל שכל בני אדם מודים במציאות הסבה ראשונה לכל העלות, ולזה אמר גדול שמי בגוים שהיה שמו וכנויו ורשומו בקרב הגוים הנמשכים אל המשפט השכלי מבלי דת שהוא גדול שהגדולה ההיא תרמוז אל היותו ראשון לכל נמצא גבוה מעל גבוה, וכמו שאמר יתרו רומז לזה (שמות יח, יא) עתה ידעתי כי גדול ה' מכל האלהים ר"ל עתה ידעתי שה' אלהיכם הוא הגדול על כל האלקים שהוא הסבה הראשונה המשפעת כולם. וידוע גם כן שכל אומה ואומה תזבח לאלהי האלקים זבח נקי וטהור בעיניה והקטרה היותר משובחת שתקיף מחשבתה לפי שכל דבריהם ומחשבותיהם הוא לכבד את אדון העולם רבון כל המעשים ואם יש בהם עובדים לשמש ולירח או לכל צבא השמים אין זה כי אם לחשבם שהסבה הראשונה מנה אותם מנהיגים על הדברים ההווים והנפסדים וכמ"ש הרב ז"ל בספר המדע פ"ה מהלכות ע"ז.
+
+
+###### Abarbanel on Malachi 1:11:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:3)
+
+
+הנה אם כן אין שום אדם שלא יודה במציאות הסבה הראשוה ושלא יכבדהו בכל יכולתו ודעתו אבל יפול בהם הטעות אם בהעדרם ממנו ית' הידיעה וההשגחה בשפלים מפני רוממות מעלתו ובחשבם שהנהגת העולם השפל כולו מהסבות האמצעיות השמימיות ושהיו מתרצים לפני האמצעיים ההם כאשר יכבדו ויעבדו את סבתם הראשונה, גם שמהם חשבו שאותה הסבה הראשונה אשר חייב עיונם וחקירתם היה שר משרי מעלה או אדם היה כאחד ממנו בשום זמן מהזמנים, ומהם בכפרם שנתיחדה השגחתו והנהגתו על אומת ישראל, וזה היה ענין פרעה באומרו לא ידעתי את ה' וגם את ישראל לא אשלח שסכל השם ההוא על מה יורה וסכל שהסבה העליונה ישגיח בארץ וכמו שאמר לו על זה למען תדע כי אני ה' בקרב הארץ. והנביא על זה אמר שפוך חמתך על הגוים אשר לא ידעוך ועל ממלכות אשר בשמך לא קראו שהם אשר לא ידעו שאתה פודה ישראל וגואלו ולא ידעו שמך ולא קראוך בו שהוא השם אשר למדנו משה רבינו עליו השלום מפי הגבורה. וכבר ביאר כל זה המשורר באומרו ממזרח שמש עד מבואו מהולל שם ה' (תהלים קיג, ג) שענינו כמו שפירשתי שבסבת זריחת השמש ובואו ושקיעתו שם ה' מהולל בפי כל הבריות שמקלסין אותו מפני מה שיראו מאותה תנועה העצומה, וביאר עוד סלוק השגחתו באומרו רם על כל גוים ה' על השמים כבודו ר"ל שהיה הקדוש ברוך הוא רם ונעלה מהנהיג ומהשגיח בשפלים ושלבד על השמים היה כבודו והשפעתו, אמנם אנחנו לא נאמין כן כי מי כה' אלקינו המגביהי לשבת המשפילי לראות (שם ה), וביאר המגביהי באומרו בשמים כי שם תשוער ישיבתו מפני הנעת הגלגל העליון המקיף, וביאר המשפילי לראות באומרו ובארץ שבשפלים ישגיח ויראה עם כל מעלתו, וזכר מהשגחתו באומרו מקימי מעפר דל וגומר, והביא ראיה לזה מענין האומה בצאת ישראל ממצרים וגומר היתה יהודה לקדשו ישראל ממשלותיו שייחד השגחתו וממשלתו עליהם עד שעשה להם נסים ונפלאות וקרע להם את הים. ואמנם בענין העבודות אנחנו נדע מה נעבוד את ה' לפי שהוא יתברך צונו בדרכי עבודתו אבל הגוים זובחים ומקטירים ומקריבים מנחותיהם כרצונם ודעתם, וכבר אמר החבר למלך הכוזרי שאי אפשר שיתקרב האדם לאל כ"א בדברים שהוא יתברך יצוה בעשייתם כי הם לבד הנרצים אצלו.
+
+
+###### Abarbanel on Malachi 1:11:4
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:4](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:11:4)
+
+
+ועל זה עצמו נאמר כאן כי ממזרח שמש עד מבואו גדול שמי בגוים ר"ל הם אינם יודעים דבר מחפצי ורצוני כי לא הגיעה אליהם הנבואה ודרכי התורה האלהית אבל שם הסבה הראשונה כבר ידעוהו בדעתם ועיונם מפאת תנועת הגלגל העליון ובכל מקום מארצותם לגויהם מוקטר מוגש לשמי, לא אמר מוקטר מוגש לי כמו שאמרה תורה אדם כי יקריב מכם קרבן לה' (ויקרא א, ב) ולא אמר שיקבלהו השם ברצון ולא שהיתה אותה עבודה טובה ורצויה ולא במקום נבחר אליו אלא שלפי דעתם וכוונתם היו מכבדים את השם אשר שמעו או קבלו מחקירתם ומשתחוים לפניו ולא היו מקריבים לשמו כי אם מנחה טהורה לא מגואלת, ויצא מזה התוכחה לכהנים מורי התורה ומלמדיה למה היו בוזי שמו ומגישים על מזבחו לחם מגואל.
+
+
+
+### Verse 12
+
+###### Abarbanel on Malachi 1:12:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:12:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:12:1)
+
+
+ולמה לא היו מכבדים אותו השם הנכבד כמו שהיו עושים הגוים מבלי תורה והוא אומרו אחר זה ואתם מחללים אותו באמרכם שלחן ה' מגואל הוא וניבו נבזה אכלו כלומר ואין אתם הכהנים משרתי השם כגוים אשר לא ידעוהו כי הם מכבדים את שמו אשר שמעו מפי חכמיהם ואתם מחללים אותו באמרכם ששלחן ה' מגואל הוא ושכן ראוי שיהיה לא מכובד וטהור, ושניבו ומאמרו של הקב"ה אשר צוה ודבר להקריב על מזבחו הוא נבזה להקריב לו חלב ודם שהם דברים נבזים ונמאסים. ורש"י פירש וניבו של הכהן השגור בפיו הוא נבזה שמאכלו של הקב"ה נבזה. והראב"ע פירש וניבו מלשון תנובה כמו לחמו ושככה ניב שפתים הוא פרי השפתים כי כל דבר יש לו פרי כפי ענינו. הנה הותרה כפי מה שפירשתי השאלה הרביעית, וגם כן השאלה החמישית מאשר הוכפל מאמר ואתם מחללים אותו וגומר להיותו תולדת הטענה וכאילו בראשונה הונחה למעלה בהדרגת הדרוש וכן במדרגת התולדה גם אפשר לפרש ואתם מחללים אותו מפני שבא בהתחלת פרשה שלמעלה הוכיח את הכהנים והמשיך תוכחתו עד ומנחה טהורה אמר ה' צבאות ועתה יתחיל להוכיח את הבעלים שהיו מביאים קרבנותיהם רעים ומושחתים ובעלי מומין, וכנגדן אמר ואתם מחללים אותו רוצה לומר וגם אתם הבעלים מחללים את השם באמרכם שלחן ה' מגואל הוא וכל דבר אף על פי שיהיה נתעב ונאלח מספיק לשלחנו, ואמרתם וניבו של הכהן נבזה אוכלו שהכהן היה אומר כן, והותרה השאלה החמישית גם בדרך הזה:
+
+
+
+### Verse 13
+
+###### Abarbanel on Malachi 1:13:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:13:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:13:1)
+
+
+ואמרתם הנה מתלאה והפחתם אותו וכו' עד הלא אב אחד: יאמר מרשעת העם שבראותם שבבית שני לא נשאר מכל הקדושות שהיו בבית ראשון כי אם הקרבנות גם אותה שארית טובה שנשאר בתוכם היו משחיתים ומפסידים אותו שהיו מביאים קרבנותיהם מכל דבר רע שלא ירצה לקרבן אשה לה'. ורש"י פירש מתלאה בהמה כחושה שהיו אומרים עניים אנחנו ואין יכולת להשיג למבחר נדרים, והפחתם אותו שהוא מלשון יגון כמו מפח נפש ושזו אחד מי"ח תיבות של תיקון סופרים כי והפחתם אותי נכתב אלא שכינה הכתוב וכתבו אותו, והענין והפחתם והדאבתם אותי את שולחני והראב"ע כתב שחסר ה"א במתלאה כמו מזה בידך (שמות ד, ב) כאילו אמר מה זאת התלאה ירמוז למארה ולרעב שיהיה בארץ שאין לחם לשום בשולחן, והפחתם מלשון פיח הכבשן (שמות ט, י) או שהפחתם כמו ונפש בעליה הפחתי (איוב לא, מב) רמז אל הגזל, וטעם הכתוב לדעתו שהם היו אומרים מה התלאה ומה ההפסד הזה אשר מצאתנו וגם מה יש בזה העצב ומה לחוש במפח נפשו כשתעציבוהו, נראה מדברי החכם שחוזר לפרש והפחתם ע"ד רש"י. ויותר נכון לומר כדברי הרד"ק שהיה מאשים שהיו מפרסמים שהיו קרבנותיהם משובחים ויפים מה שלא היה כן, כי כל אחד בהביאו קרבנו על כתפו היה אומר כמה אני יגע ונלאה מזה השה אשר הבאתי על כתפי לרוב בשרו ושמנינותו וזהו ואמרתם הנה מתלאה. עוד זכר מרשעתם והפחתם אותו והוא מלשון נופח באש פחם (ישעיה נד, טז), וענינו אצלי שהיו ממלאים אותו רוח בנפיחה כדי שיראה שמן והוא היה רזה ודל. ומלבד זה הבאתם הגזול הפסח והחולה שהם בעלי מומין ואסורים בהקרבה, והבאתם את המנחה הארצה אותה מידכם ר"ל והבאתכם עם אותו קרבן את המנחה וכיון שהקרבן אינו ראוי להקריב התחשבו שארצה אף המנחה אשר תביאו עמו זה אי אפשר באמת.
+
+
+
+### Verse 14
+
+###### Abarbanel on Malachi 1:14:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:14:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/1:14:1)
+
+
+ואילו לא היה לכם שה או איל אחר להקריב לא הייתם כל כך אשמים אבל ארור האיש אשר הוא נוכל ומתנכל בדרך מרמה ויש בעדרו זכר איל הגון לעולה ואינו מביא אותו אבל הוא נודר וזובח משחת לה' שהמשחת הוא הבעל מום כמו משחתם בהם (ויקרא כב, כה) והיה פחיתות הזבח ודלותו א"א שיהיה כי אם מפאת המקריב אם הוא עני ואין לו יותר מזה או מפאת האדון שיקריבהו לפניו אם אין ראוי ליותר מזה, והנה הסבה האחת מעוני המקריב ודלותו אין לה מקום לפי שכבר נאמר שיש בעדרו זכר לא נשאר אם כן אלא שיאמר שהאל יתברך אין ראוי להקריב לפניו יותר טוב מזה ואינו כן כי מלך גדול הוא ושמו נורא בגוים סבת הסבות ומניע הגלגל ואיך יאמרו שלא יקרבו לפני מזבחו היותר מובחר שבעדר:
+
+
+
+## Chapter 2
+
+
+### Verse 1
+
+###### Abarbanel on Malachi 2:1:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:1:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:1:1)
+
+
+אבל האשמה הזאת אין ראוי ליחס אותו אל ההמון שהם חסרי החכמה והלמוד כי אליכם המצוה הזאת הכהנים ועליכם היה מוטל להישיר את העם מה יעשו בהבאת קרבנותיהם, כ"א לא היו הכהנים מקבלין קרבן משחת מידי הבעלים היו הם מביאים אותו כראוי, (ב) ולכן הודיעם שאם לא ישמעו לתוכחתו ולא ישימו על לבם לתת כבוד אל השם הנכבד בעבודתם ישלח בהם את המארה והקללה, ואמר זה כנגד הכהנים, וכנגד העם כולו אמר וארותי את ברכותיכם ר"ל אהפוך לכם את הברכה אשר ברכתי אתכם מיום אשר נוסד בית ה' לקללה וגם ארותיה ירצה וגם כבר ארותי וקללתי אותה מעת שהתחלתם לבזות שמי ושראיתי כי אינכם שמים על לב לשמור משמרתי, (ג) ולכן הנה אנכי גוער בכם את הזרע שלא יצמח כי הגערה ענינה השחתה כמו גערת גוים אבדת רשע (תהלים ט, ו), ואומרו וזריתי פרש על פניכם פירשו המפרשים שהוא זבל הבהמות מלשון ואת פרשו (שמות כט, יד), וכן אמר פרש חגיכם שחגים יאמר על הכבשים כמו חגים ינקופו (ישעיה כט, א) חלב חגי עד בקר (שמות כג, יח), כאילו אמר שפרש הבהמות והכבשים שהוא הדבר היותר נבזה שבהם יזרה על פניהם כי כמו שאתם בזיתם את שמי כן אני אבזה אתכם, ושזה אומרו ונשא אתכם אליו רוצה לומר שיהיו נבזים ונמאסים בפרש ההוא. ויותר נכון לפרש שבעבור שדיבר בקרבן ובמנחה שהיו מקריבים מגואלים אמר הנני גוער לכם את הזרע וזהו כנגד המנחה, ואמנם כנגד הקרבן אמר וזריתי פרש על פניכם פרש חגיכם רוצה לומר שאותם החגים והקרבנות שהיו מקריבים לפניו יזרם על פניהם כאדון המואס במתנת עבדו שמזרה אותה על פניו.
+
 
 
 ### Verse 4
 
-###### Rabbeinu Chananel on Exodus 32:4:1
+###### Abarbanel on Malachi 2:4:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:4:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:4:1)
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:4:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:4:1)
 
 
-**ויעשהו עגל מסכה.** יש עובדי ע"ז בגוונין הרבה. יש מי שפסלו צורת אדם. ויש שעשה צורת כרוב או צורת בהמה או חיה או עוף כענין שכתוב (מלכים ב' י"ז) ואנשי בבל עשו את סכות בנות ואנשי כות עשו את נרגל. ואנשי חמת עשו את אשימא. והעוים עשו את נבחז ואת תרתק. והספרוים שורפים את בניהם באש לאדרמלך וענמלך. כולן שמות פסילים הם. סכות בנות. תרנגולות ואפרוחים. נרגל תרנגול הבר הוא השכוי. אשומא הוא חתול. נבחן כלב. תרתק חמור. אדרמלך קוף. ענמלך טווס. וקרוב אני לומר שנקראו הפסילם על שמות הכוכבים כענין שכתוב (עמוס ה') ונשאתם את סכות מלככם ואת כיון צלמכם ואת ככב אלהיכם אשר עשיתם לכם. סכת מלככם הם שמות הככבים. הוא שכתוב (ירמיה מ"ד) אנחנו מקטרים למלאכת השמים. קרא הככבים מלכות השמים. כיון צלמכם הוא הנקרא זחל שהוא שבתאי. ככב אלהיכם הוא משבעה ככבי לכת גם כן ויקרא כוכב חמה:
+וידעתם כי שלחתי אליכם את המצוה הזאת להיות בריתי את לוי ר"ל ואתם דעו לכם שלא שלחתי אליכם המצוה הזאת שתכבדו את שמי כי אם בעבור שהיתה בריתי את לוי שלאותו ברית כרתי ברית לעיני כל ישראל בענין המקלות אשר שמו באהל מועד ולכן ראוי שאתם תקיימו אותו ברית, (ה) וראוי היה לכם ללמוד מראש היחס וראשון הכהנים אהרן קדוש ה' שבריתי היתה אתו ומפני אותו ברית זכה לחיים ולשלום שנתתי לו והוא היה ראוי לקבל שכר כי היה ירא מפני ומפני שמי נחת הוא לא כמו שאתם עושים שמבזים את שמי.
+
+
+
+### Verse 6
+
+###### Abarbanel on Malachi 2:6:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:6:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:6:1)
+
+
+תורת אמת היתה בפיהו ר"ל שאהרן מלבד שהיה ירא אלקים וסר מרע עוד למד דעת את העם בתורת אמת כפי מה שקבלה ממשה ומשה מפי הגבורה, ועולה לא נמצא בשפתיו אפילו בדברי עלמא כי לא היה לו אחד בפה ואחד בלב, וכן דרשו בירושלמי דמסכת פאה (פ"א ה"א) תורת אמת היתה בפיהו אלו דברים ששמע מרבו ועולה לא נמצא בשפתיו אלו דברים שלא שמע מרבו. ובכל מעשיו בשלום במישור הלך אתי שהיה משים שלום בין איש לאשתו בין אדם לחברו ובמישור שהיה מישרם בדרכיהם וכמו שאמר (אבות) שהיה אוהב שלום ורודף שלום אוהב את הבריות ומקרבן לתורה, והוא אומרו ורבים השיב מעון שבמוסריו ותוכחתו היה משיבם מדרך העון לדרך התורה, וכן דרשו חכמים ז"ל בתורת כהנים (שמיני מלואים מו, א אחרי פג, ב) כל זה על אהרן. ויש מחכמים ז"ל שפירשוהו על ענין העגל שהשיב שבט לוי את כל ישראל מעון. וי"מ אותו על פנחס שנאמר עליו (במדבר כה, יב) הנני נותן לו את בריתי שלום וכן נתן לו חיים ארוכים עד שאמרו שהוא אליהו.
+
+
+
+### Verse 7
+
+###### Abarbanel on Malachi 2:7:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:7:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:7:1)
+
+
+ואמר שכל זה שזכר מאהרן או מפנחס הוא עצמו ראוי לכל כהן כי שפתי כהן ישמרו דעת ותורה יבקשו מפיהו כמו שאמר על כל השבט (דברים לג, י) יורו משפטיך ליעקב ותורתך לישראל, אומר כי מלאך ה' צבאות הוא להגיד שהכהן שלוחו של הקב"ה בינו ובין ישראל, ובפרק אין דורשין (מו"ק יז, א) אם מלאך ה' צבאות הוא תורה יבקשו מפיהו ואם לאו לא יבקשו תורה מפיהו.
+
+
+
+### Verse 8
+
+###### Abarbanel on Malachi 2:8:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:8:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:8:1)
+
+
+ואמנם אתם הכהנים בדור הזה לא הייתם בזה התואר כי אתם סרתם מן הדרך ר"ל מן הדרך שזכרתי בכהני השם, הכשלתם רבים בתורה ממה שעשה אהרן שרבים השיב מעון באופן ששחתם ברית הלוי כלומר אותו הברית אשר כרתי את שבט לוי לשרת בשמי ולכבדני אתם שחתם אותו מצדכם, וגם אני מצדי שחתי אותו ברית כי במקום שהייתי נותן לכהן החיים והשלום (ט) עתה כמו שאתם בזיתם שמי ככה גם אני נתתי אתכם נבזים ושפלים לכל העם שאתם בעיניהם כהדיוטים, כי לא יכבדו אתכם אשר אינכם שומרים את דברי הטובים והישרים ונושאים פנים בתורה שאין תורתכם תורת אמת כתורת אהרן הכהן כי אתם נושאים פנים לבעלים בהביאם קרבנותיהם ולכן לא תוכיחו אותם בהביאם אותם מושחתים:
+
+
+
+### Verse 10
+
+###### Abarbanel on Malachi 2:10:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:10:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:10:1)
+
+
+הלא אב אחד לכולנו וכו' עד הוגעתם ה' בדבריכם: אחרי שהוכיח הנביא את הכהנים ואת העם על חלול ה' ובזוי כבוד שמו בענין הקרבנות ראה עוד להוכיחם על שהיו נושאים נשים נכריות, והיו בזה שתים רעות הא' שהיו לוקחים נשים גויות עובדות ע"ז וכמ"ש חז"ל (סנהדרין פב, א) כל הבא על הגויה כאלו נתחתן לע"ז שנאמר ובעל בת אל נכר. והב' שהיו עוזבים את נשותיהם לשפחות ולוקחים את הגויות לגבירות וכמ"ש בפרק המגרש שכשעלו מבבל נתפחמו נשותיהם מפני השמש והניחו אותן ונשאו נשים נכריות והיו בנות ישראל מקיפות את המזבח ובוכות, הוא שמלאכי אומר וזאת שני תעשו שניה לשטים כסות דמעה משגזלת וחמסת ונטלת יפיה ממנה אתה משלחה, רבי אחא בשם ר' חנינא בכל ספר מלאכי כתוב ה' צבאות מ"ש הכא דכתיב אלהי ישראל כביכול לא יחול שמי על הגרושין, ולא האשימם הנביא פה ולא ג"כ בספר עזרא שהיו נותנים בנותיהם לגוים כי אם שהיו לוקחים להם נשים נכריות אולי היו עושים זה בחושבם שהם ימשלו בנשותיהם ולא יתפתו לעבוד ע"ז שלהם, אבל בנות ישראל לא הגיעה רשעת הדור להבעל לגוים כי ידעו שבהכרח תמשך האשה אחר עבודת בעלה, גם שחרפה היה להם לתת את בנותיהם לאיש אשר לו ערלה ולכן לא נזכר דבר מזה בתוכחות הנביא מלאכי ועזרא כ"א דבר הנשים הנכריות. זה כלל ענין הפרשה הזאת. ועליו אמר כי חלל יהודה קדש ה' אשר אהב וחז"ל פי' החלול ההוא בב"ר:
+
+
+###### Abarbanel on Malachi 2:10:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:10:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:10:2)
+
+
+כי חלל יהודה נעשה חולין יהודה וכה"א (פה, א) וירד יהודה מאת אחיו ויט עד איש עדולמי, וכן פרש"י, ושיהודה היה קדש ה' אשר אהב. והראב"ע פי' כי חלל יהודה קדש ה' אשר אהב על הבנים ועל הבנות שהיו הנכריות יולדות להם. והרד"ק פי' לחלל ברית אלהינו וקדש ה' אשר אהב על דבקות האיש ואשתו כמו שאמר ודבק באשתו והיו לבשר אחד, ושהקדושה בישראל היתה הפרישות מעריות והפריצה בניאוף היא הבגידה כי הנה אברהם לא לקח את הגר כי אם מפני ששרה אשתו בקשה זה ממנו וכן יעקב וכל דבריהם בזה דברי אלקים חיים.
+
+
+###### Abarbanel on Malachi 2:10:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:10:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:10:3)
+
+
+אכן ענין הפסוקים וכונתם נ"ל לפרש בהם ששתי קורבות הם היותר גדולות בין האנשים האחת קורבת האחוה והמשפחה בהסתעפם מאב אחד משותף להם כי יותר יאהב האדם את אחיו ואת קרובו משיאהב את הנכרי. והשני היא קורבת האמונה והדת שהאנשים שהם בעלי דת אחת הם מתאחדים ומתקרבים זה לזה יותר ממה שיעשו בהיות דתיהם שונות עד שאחז"ל מפני זה שבני ישראל ערבים זה לזה. וכבר זכרו אחי יוסף שתי הקורבות האלה לחייבו על האהבה והכפרה בעד חטאתם באומרם אנא שא נא פשע אחיך וחטאתם כי רעה גמלוך והיא הסבה הא' מפני קורבת האחוה, ואמרו עוד ועתה שא נא לפשע עבדי אלהי אביך להעיד על הקורבה השניה אשר מצד הדת והאמונה. והנה הקב"ה בחר שיהיו בעמו שתי הקורבות האלה ר"ל שיהיו מתאחדים ביחס ומשפחה א', ולא יהיו עמים שונים מקבלים אמונתו כמו שהיו הנוצרים בדתם והישמעאלים בדתם בהקבץ עמים יחדו וממלכות לקבלה לא כאלה חלק יעקב כי אם מסתעפים מאב אחד היה אברהם וממנו ביצחק שנקרא לו זרע וממנו ביעקב שבחר לו יה והוא ראש והתחלת היחס לאומה בהשתלשלות מוגבל ומסודר, וכבר שבח בלעם האומה בזה באומרו כי מראש צורים אראנו שהם האבות ומגבעות אשורנו שהם האמהות הן עם לבדד ישכון ובגוים לא יתחשב ר"ל שלא נתערב עם הגוים ולא נתחתן בהם כי תמיד שמר יחוסו ומשפחתו ולכן באה עליהם הברכה וזהו מי מנה עפר יעקב וגו'. ולא לבד באומה בכללה חייב הקב"ה התאחדות המשפחה והיחס ושזרים לא יעברו בו אבל גם במשרתיו רצה שיהיה התאחדות היחס והמשפחה ולכן בחר בשבט לוי לשרתו ולברך בשמו, ולא רצה בבכורות ובכהונה יחד מן המיוחד באהרן קדש ה' ובזרעו ולא במשפחה אחרת וגם לא משבט לוי, לפי שכמו שהיה האלוה אחד ומיוחד כך בחר בגוי אחד לא יעבור זר בתוכו ובמשרת אחד לו ולזרעו אחריו, הנה אם כן היה המנהג אחד הוא אלהינו ואין עוד אחר והיה העם המונהג אחד הוא יעקב וזרעו ובגוים לא יתחשב, ועל זאת הכוונה אמר הלא אב אחד לכולנו שהוא יעקב אב וראש יחס ישראל והיא הקורבה הראשונה וההתאחדות האמתי אשר מפאת האחוה, הלא אל אחד בראנו שהוא הקב"ה והיא הקורבה השנית אשר מפאת האמונה שהאל אחד והעם אחד, ובהיות בינינו שתי הקורבות האלה מדוע נבגוד איש באחיו שהוא הבעל באשתו כי זהו כנגד קורבת היחס ואחות המשפחה, לחלל ברית אלהינו כנגד קורבת הדת והאמונה כי בעשותנו זה יתחלל הברית אשר היה בין אלקינו לעמו להיות האל אחד והעם אחד.
+
+
+
+### Verse 11
+
+###### Abarbanel on Malachi 2:11:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:11:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:11:1)
+
+
+וביאר מה היא הבגידה וחלול הברית ההוא באומרו בגדה יהודה ותועבה נעשתה בישראל להתערב בזרע ישראל הטהור בנות הגוים הארורים, וגם בירושלם העיר הקדושה נעשתה התועבה ההיא וזהו כולו כנגד המשפחה והיחס. ואמנם כנגד התאחדות הדת אמר כי חלל יהודה קדש ה' אשר אהב ובעל בת אל נכר כלומר שקדש ה' אשר אהב והוא התאחדות האומה במשפחתה מבלי ערוב עם זר עמה והשתלשלות יחוסה בטהרה ונקיון יהודה חלל אותו במה שנשא נשים נכריות, ובזה חלל ברית אלקינו מהיחוד אשר עשה בעמו וחסידיו וחלל אותו קדש אשר סדר בהשתלשלותו דומה להשתלשלות שרי מעלה.
+
+
+
+### Verse 12
+
+###### Abarbanel on Malachi 2:12:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:12:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:12:1)
+
+
+ולכן יהיה עונש העושה זה שיכרית ה' לו ער ועונה ר"ל שלא ישאר ממנו זרע חי שהחי הוא הער והמת הוא כישן, ואחרי שהאיש החוטא הזה הפסיק שלשלת יחוסו ומשפחתו יכרת ה' ער וחי שישאר בביתו ויהיה עונה לקורא לפתח ביתו והענין שלא ישאיר ממנו בן וזרע כלל וכמו שת"י. ובפרק אלו הנשרפין (סנהדרין פב, א) דרשו אם ת"ח הוא יכרת ה' לו ער בחכמים ועונה בתלמידים אם כהן הוא לא יהיה לו בן מגיש מנחה לה' צבאות, ופרט בזה הכהנים לפי שגם הם נכשלו בנושאם נשים נכריות כמו שמפורש בספר עזרא.
+
+
+
+### Verse 13
+
+###### Abarbanel on Malachi 2:13:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:13:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:13:1)
+
+
+ולפי שמלבד הרעה אשר היו עושים ההורים ליחוסם ומשפחתם ודתם בזה היו עושים עוד עלבון גדול לנשותיהם שהיו מניחין אותן כדי לקחת הנכריות, לכן אמר וזאת שנית תעשו כסות דמעה רוצה לומר ומלבד הפסד המשפחה והאחדות וערוב הע"ז בתוך עם הקדש הנה עוד רעה שנית תעשו שאתם גורמים לכסות דמעה את מזבח ה' בכי ואנקה מהנשים הישראליות הבוכות שמה על עלבונן שמפני זה אין ראוי לפנות אל המנחה הנקרבת שמה ואין לי רצון בה. והראב"ע פירשו וזאת שנית תעשו שהראשונה שעשיתם במזבח היא הקרבת הבעלי מומין והגזול, והשנית כסות דמעה בנות ישראל העלובות.
+
+
+
+### Verse 14
+
+###### Abarbanel on Malachi 2:14:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:14:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:14:1)
+
+
+וזה שהיה מעזותם שהיו אומרים על מה רוצה לומר מה המה בוכות כאלו אינם יודעים למה תבכינה, וביאר שהוא לפי שה' העיד בינך ובין אשת נעוריך, והכוונה בעדות אצלי היא שהאיש הנושא את אשתו בברכת קדושין ונשואין הנה הש"י הוא עד באותה כתובה ובאותם נשואין ולכן האשה כשבעלה יקח אחרת עליה תלך עם אלה עד האדון אשר היה שם להתרעם על זה בעבור שבפניו נכתבו ובפניו נחתמו נשואיה וזהו על כי ה' העיד בינך ובין אשת נעוריך אשר אתה בגדת בה, והיא שמרה מה שהיתה חייבת ומה שהיה מוטל עליה מן הצניעות והכושר כי היא חברתך ואשת בריתך ואתה הוא הבוגד ולכן תתרעם לפניו יתברך, וכן אמרו חכמים ז"ל שהיו בנות ישראל אומרות לפני המזבח מה מצאו אנשינו בנו עול הננו לפני המזבח להצטדק כסוטה.
 
 
 
 ### Verse 15
 
-###### Rabbeinu Chananel on Exodus 32:15:1
+###### Abarbanel on Malachi 2:15:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:15:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:15:1)
-
-
-**ויפן וירד משה מן ההר.** מלמד שהיה משה פניו כלפי הענן. ירד כדרך עליה מה עליתו פניו אל הענן שעל ההר אף בירידתו כן. וכן היה גם כן ביום הכפורים יוצא מבית קדשי הקדשם. דתנן (יומא נ"ב ב') יצא ובא לו דרך כניסתו. וכן דרשו בו ויצא ועשה את עולתו ואל עולתו העם (ויקרא ט"ז) ויצא ועשה כאשר נכנס כן יצא ועשה את עולתו. וכן כתוב בשלמה (דה"י ב' א') ויבא שלמה לבמה אשר בגבעון ירושלים. ואף על פי שיש לומר כי זה שכתוב לבמה מן הבמה הוא כענין שכתוב (במדבר ל"א) הבאים למלחמה ובאורו מן המלחמה. אבל כך היה המעשה שהיה בשעת יצאתו ממנה נותן פניו אליה כמו שבא אליה שנאמר (תהלים ט"ז) שויתי ד' לנגדי תמיד. ומנין שהשכינה היתה בהר בשעת ירידת משה מן ההר. שנאמר (דברים ט') ואפן וארד מן ההר וההר בוער באש ושני לוחות הברית על שתי ידי. וכן התלמוד חייב כשיפטור מרבו שילך לאחוריו פניו כנגד רבו עד שיתכסה ממנו (יומא שם) וכן מנהג כל ישראל עד עכשיו כשמשלימין תפלתם נמשכים לאחוריהם שלש פסיעות:
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:15:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:15:1)
 
 
-ויפן וירד משה מן ההר. We learn from this word ויפן, he turned around, that Moses descended while facing the cloud just as he had done when ascending the mountain. In other words, just as he had ascended facing the cloud, he now descended keeping his face toward the cloud, walking backwards. The High Priest, on the Day of Atonement, emulated this when withdrawing from the Holy of Holies by walking backwards after having offered the incense before the lid of the Holy Ark, the kapporet, as well as some of the blood of the two offerings on behalf of the people as well as sprinkling some on the dividing curtain. We have a similar verse in Chronicles II 1,13 describing Solomon’s approach to the altar that was standing in Givon at that time. Even though one could say that the words ויבא שלמה לבמה אשר בגבעון ירושליםmean: “Solomon returned from the altar in Givon to Jerusalem,” [seeing Givon at that time was certainly not part of Jerusalem Ed.] the correct interpretation is that he withdrew in the same way as he had approached. The point of all this was to conform to the principle of שויתי ה' לנגדי תמיד, “I am keeping Hashem in front of Me at all times.” (Psalms 16,8) One does not turn one’s back on G’d. The Mishnah, Yuma 52 states: “in the manner he had entered he also exited.” This is also the way Leviticus 16,24 describes this, writing: “he exited and completed the ritual of his own burnt offering as well as that of the people.” These words have been interpreted by our sages to mean that the word לבמה “to the altar,” must also be read as מבמה.”from the altar,” when he was headed back to Jerusalem (Yuma 53). There is a precedent for this in Numbers 31,21, where the words הבאים למלחמה, must also mean הבאים מן המלחמה, “the ones who were returning from the war.” How do we know that indeed the Shechinah was on the mountain at the time Moses descended? In Deuteronomy 9,15 where Moses refers to his descent from the mountain, he adds the words: “and the mountain was burning in fire while the two tablets of the covenant were on my hands.” We learn from all of this that the student, when taking leave of his teacher, walks backwards until the face of his teacher is no longer directly visible to him. (Yuma 53) This is also the reason why, at the end of the principal prayer the amidah, we step three steps backwards, as if to take leave of the G’d Whom we had faced and addressed before. (Shulchan Aruch Orach Chayim section 123).
-
-
-###### Rabbeinu Chananel on Exodus 32:15:2
-
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:15:2](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:15:2)
-
-
-**ויפן.** שהיה יוצא לאחריו פנים כנגד פנים כתלמיד הנפטר מרבו וכמו שנהגו בתפלה (דרשות ר"י אבן שועיב):
+ואמנם אומרו ולא אחד עשה פירש רש"י על אדם הראשון שאמר הנביא והלא הקדוש ברוך הוא אחד עשה רוצה לומר זוג אחד אדם וחוה ולא איש אחד בעל שתי נשים, ושאר רוח לו ושאר רוחות בני אדם לו היו רוצה לומר לאדם הראשון כי ממנו יצאו וא"כ מה האחד שבזוג מבקש למצוא עלילות עון לאשתו שהיא זרע אלקים מה הוא תובעה שמבזה אותה. וכתב רש"י שזהו לשון תרגום יונתן אלא שיונתן פירש מה האחד מבקש כי אם זרע אלקים והפירוש נכון אם לא שהאחד נקוד בטעם זקף נתן טעם הזקף אל תיבת מבקש מלהתחבר עם מה האחד וסמכו לזרע אלקים עכ"ל: ואם באנו לפרש הכתובים על אדם הראשון נראה לי שכך יהיה פירושו, שבעבור שהיה הנביא מוכיחם על נשים נכריות היו משיבים שכולנו בני אדם הראשון בני אב אחד אנחנו ואין אם כן אשה נכרית וזהו לא א' עשה וכי לא עשה הקב"ה בתחילה אדם אחד בעולם ושאר רוח לו ר"ל ושאר הרוחות הם יוצאי חלציו מאותו אדם הראשון האחד, וע"ז משיבם הנביא התשוו עניניכם לענין אדם הראשון בהיות אחד בעולם כי הוא לא היה מבקש כי אם זרע אלקים בנים לעבוד השם הנכבד לא לרדוף אחר התאוה כמוכם ולכן ראוי שתשמרו ברוחכם. והרד"ק פירש שבעבור שפריצי הדור היו אומרים הלא אברהם אבינו שהיה אחד בשלמותו כמו שאמר אחד היה אברהם עשה כזה שלקח הגר המצרית על שרה אשתו, השיבם הנביא עליו באומרו ולא אחד עשה רוצה לומר ולא עשה האחד אברהם כמעשיכם ושאר רוח לו כי שאר יתרון ומעלה היה ברוחו לפי שאחד לא היה מבקש כי אם זרע אלקים לפי ששרה היתה עקרה לא לרדיפת התאוה כמוכם ולכן ראוי לכם שתשמרו ברוחכם שהיא נפשכם, ובאשת נעוריכם אל יבגוד ר"ל הרוח שזכר לא יהיה כל כך שטוף בזמתו באופן שהוא לא יבגוד באשת נעוריך. ולפי שהנביא לא זכר אדם הראשון ולא אברהם בשמו, יש לי לפרש הכתוב על פשוטו שיאמר ולא אחד עשה רוצה לומר והרעה הזאת לא עשה אותה איש אחד ביניכם לשתאמרו האיש אחד יחטא ועל כל העדה תקצוף לא עשה זה אחד מכם בלבד, והשאר שבכם רוח לו ר"ל שהוא שומר נפשו ורוחו שתשוב אל האלקים אשר נתנה, וגם שיהיה אחד לבד אשאלהו מה היה מבקש מזה הזווג האם היה מבקש שהילדים שיולדו לו יהיו זרע אלקים זה אי אפשר אחרי שהאם היא בת אל נכר, ואחרי שהדברים שכולכם פשעתם לא אחד מכם ושהפושע בזה ידע באמת שלא יהיה זרעו זרע אלקים ראוי לכם שתשמרו ברוחכם כי אין לאיש נכבד מנפשו ותשמרו הרוח שלכם שלא יפרוץ בתאותיו ואז באשת נעוריך לא יבגוד הרוח ההוא.
 
 
 
-### Verse 35
+### Verse 16
 
-###### Rabbeinu Chananel on Exodus 32:35:1
+###### Abarbanel on Malachi 2:16:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:35:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/32:35:1)
-
-
-**על אשר עשו את העגל.** יש עובדי ע"ז בגוונין הרבה. יש מי שפסלו צורת אדם. ויש שעשה צורת כרוב או צורת בהמה או חיה או עוף כענין שכתוב (מלכים ב' י"ז) ואנשי בבל עשו את סכות בנות ואנשי כות עשו את נרגל. ואנשי חמת עשו את אשימא. והעוים עשו את נבחז ואת תרתק. והספרוים שורפים את בניהם באש לאדרמלך וענמלך. כולן שמות פסילים הם. סכות בנות. תרנגולות ואפרוחים. נרגל תרנגול הבר הוא השכוי. אשומא הוא חתול. נבחן כלב. תרתק חמור. אדרמלך קוף. ענמלך טווס. וקרוב אני לומר שנקראו הפסילם על שמות הכוכבים כענין שכתוב (עמוס ה') ונשאתם את סכות מלככם ואת כיון צלמכם ואת ככב אלהיכם אשר עשיתם לכם. סכת מלככם הם שמות הככבים. הוא שכתוב (ירמיה מ"ד) אנחנו מקטרים למלאכת השמים. קרא הככבים מלכות השמים. כיון צלמכם הוא הנקרא זחל שהוא שבתאי. ככב אלהיכם הוא משבעה ככבי לכת גם כן ויקרא כוכב חמה:
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:16:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:16:1)
 
 
-על אשר עשו את העגל, there are many different forms of idolatrous cults. Some consist of the idol having the likeness of a human being, or at least the face of a human being. Other cults worship a symbol representing the appearance of a cherub, angel-like figure. Still others worship a force symbolised by the image of certain domestic beasts, free-roaming animals, or birds. This is what we read in Kings II 17,30-31. “The Babylonians made Sukoth-benoth, the men of Cuth made Nirgal, and the men of Chamass made Ashima, and the Avvites made Nivchaz and Tartak. The Sepharvides burned their children to Adramelech and Anamelech, the gods of the Sepharvaim.” All of these names are names of different deities. The expression Sukoth-benoth refers to a hen and her chicks; the name Nirgal refers to the rooster. The name Ashima describes a cat, whereas the name Nivchaz describes a dog. The name Tartak refers to a donkey, whereas Adramelech refers to an ape, and Adamelech refers to a peacock. I am pretty certain that the many cast idols represent stars or groups of stars in the celestial regions. This would correspond to Amos 5,26 “Sikkuth and Kiyun your astral deity, the images you have made for yourselves.” The words Sikkuth and Kiyyun are both names of stars and are what Jeremiah 44,19 refers to when he said: “and when we make offerings to the queen of Heaven and pour libations for her.” The people mentioned here referred to the stars as the “queen of Heaven.” The expression “kiyvun tzalmeychem´ in Amos 5,26 refers to Zachal, otherwise know as Shabtai, Saturn. The word kochav eloheychem in the same verse refers to one of the seven fixed stars (planets), i.e. the sun.
+כי שנא שלח אמר ה' אלקי ישראל י"מ הכתוב הזה אם שנאת לאשתך שלח אותה אמר ה' שנאמר (דברים כד, א) וכתב לה ספר כריתות ונתן בידה ושלחה מביתו, אבל היותו מחזיק בה בהיותו עם הנכרית אין זה כ"א שכסה חמס על לבושו שהחמס הוא נגלה ומפורסם לכל ולכן ונשמרתם ברוחכם ולא תבגודו. וכן דרשו בירושלמי דקדושין (פ"א ה"א) כי שנא שלח אמר ה' אלהי ישראל בישראל נתתי גרושין ולא באומות העולם ר' חנינא בש"ר פנחס בכל הפרשה כתוב ה' צבאות וכאן כתוב אלקי ישראל שלא יחד הקב"ה שמו אלא בישראל בלבד. וי"מ כי שנא שלח שהקב"ה שונא את המשלח לאשתו, וא"ר אחא בפר' המגרש בכל ספר מלאכי כתוב ה' צבאות וכאן כתוב אלהי ישראל אלא כביכול לא יחול שמי על הגירושין אלא אלקי ישראל בלבד, ועוד שם כי שנא שלח רבי יהודה אומר אם שנאת שלח רבי יוחנן אומר שנוא המשלח ולא פליגי הא בזווג ראשון הא בזווג שני וכדר' אלעזר דא"ר אלעזר כל המגרש אשתו ראשונה מזבח מוריד עליו דמעות:
 
 
 
-## Chapter 33
+### Verse 17
+
+###### Abarbanel on Malachi 2:17:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:17:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/2:17:1)
+
+
+הוגעתם ה' בדבריכם וגומר עד חזקו עלי דבריכם: אחרי שהוכיחם על רוע מעשיהם כעם ככהן ראה להוכיחם עוד על דבריהם ואמונותיהם שהיו יותר נפסדים מהמעשים, כי הנה רשעי הדור היו משיבים על תוכחות הנביא לית דין ולית דיין ועזב ה' את הארץ ולכן סמך תוכחתו על זה באומרו הוגעתם ה' בדבריכם, וכתב הראב"ע שהאל יתברך לא ייעף ולא ייגע ואיך יאמר הנביא שיגיעוהו מעשיהם אלא שדיבר הכתוב כלשון בני אדם, ואין צורך כי לא אמר הנביא שהיה הקב"ה יגע מפני דבריהם אלא שהם ברשעתם היו מיחסים אליו יתברך הלאות והיגיעה והעדר היכולת וההשגחה וזהו הוגעתם ה' בדבריכם כלומר בדבריכם עשיתם אותו יגע ולואה מהשגיח כי העדר הידיעה וההשגה לאות הוא וחסרון. והיה מרשעתכם עוד שלא תהיו מודים חטאתכם אבל תאמרו במה הוגענו ר"ל ומה הדבר אשר דברנו שייחסנו אליו היגיעה ההיא, ולכן פירש רוע דבריהם שהיו אומרים כל עושה רע טוב בעיני ה' ובהם הוא חפץ או איה אלקי המשפט כלומר הנה ברוע הסדור אשר נראה על דברת בני האדם שהרשע מכתיר את הצדיק לא ימלט הדבר מחלוקה אם שנאמר שהוא יתברך ידע ומשגיח בו ואם הדבר כן יתחייב שכל עושה רע טוב בעיני ה' ובהם הוא חפץ ולכן מצליחים הרשעים במעשיהם, ואם אין זה כן יתחייב שהוא לא ידע הדברים אשר בכאן ואינו משגיח בהם ושעזב ה' את הארץ והוא אומרו או איה אלקי המשפט כלומר וסבה ראשונה יש בעולם אבל אינו עושה משפט וצדקה בארץ כי מלת איה נאמר על מה שאינו כמו ויגוע אדם ואיו (איוב יד, י) לפי שענין המשפט וההשגחה היו משגיחים בלבד:
+
+
+
+## Chapter 3
+
+
+### Verse 1
+
+###### Abarbanel on Malachi 3:1:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:1:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:1:1)
+
+
+ואמנם אומרו הנני שולח מלאכי ושאר הפסוקים שאחריו פירשום המפרשים לעתיד לבוא. וכתב הראב"ע שמלאכי הנז' כאן הוא משיח בן יוסף, והאדון הוא הכבוד והוא עצמו מלאך הברית. והרד"ק פי' האדון על משיח בן דוד ומלאך הברית על אליהו שיבא באחרית הימים כמו שיזכור ולכן אמרו בהגדה שאליהו קנא על ברית המילה שמנעוה מהם מלכות אפרים שנאמר (מלכים א יט, י) קנא קנאתי לה' אלקי ישראל כי עזבו בריתך בני ישראל, ושאמר לו הקב"ה אתה קנאת בשטים על הע"ז וכאן אתה מקנא על ברית מילה חייך שאין ישראל עושים ברית מילה עד שאתה רואה בעיניך מכאן התקינו להניח כסא כבוד לאליהו בשעת הברית ומפני זה נקרא מלאך הברית שנאמר ומלאך אשר אתם חפצים. זה דרכם בפירוש זה הענין. אבל הוקשה לי איך תהיה התשובה ההיא מספקת לקושית רשע וטוב לו שהיו מסתפקים בה רשעי הדור רוצה לומר שיבא מלך המשיח ויעניש את הרשעים כי כאשר יהיה זה לא יהיה כי אם אחרי אלפים מהשנים ואז הרשעים האלה כבר יהיו חולפים מן העולם הזה הם וזרעם כמה דורות ומה תשובה זאת לקושיתם. האמנם רש"י פירש הכתובים האלה לאחר המות על עונשי הרשעים בגיהנם, וענין הכתובים כפי פירושו אם תבקשו משפט הרשעים בא יבא ולא יאחר וגם לא תחפצו בו כי הנה אנכי שולח מלאכי והוא רמז למלאך המות ופנה דרך הרשעים לפני לתת לאיש כדרכיו ופתאום יבא כשלא תחשבו ולא תרצו האדון אשר אתם מבקשים שהוא אלקי המשפט אשר אמרתם ר"ל שתבא המות פתאום על כל חי ואחריה יכירו וידעו כי אלקי משפט ה', ומלאך הברית הוא מלאכי הנזכר והיא נוקם נקם ברית רמז למלאך המות, ואולי שמפני זה אמר הנה בא כי תמיה הוא בא ויבא אבל מי יכלכל ויסבול את יום בואו שעונשי גיהנם גדולים מנשוא. ובסוף הדברים אמר על זה אני ה' לא שניתי ואתם בני יעקב לא כליתם אף על פי שאני מאריך אפי לא שניתי דעתי עלי מבראשונה לאהוב עתה את הרע ולשנא את הטוב, ואתם בני יעקב אף על פי שתמותו ולא גביתי מכם עונותיכם בחיים לא כליתם אינכם כלים מלפני כיון שהנחתי לי הנפשות לגבות מכם דיני בגיהנם וכן ת"י. ודברי הרב בזה טובים ונכוחים כפי אמתת הענין, אבל פשט הכתובים אינם מתישבים עליו כי הנה אומרו ומי יכלכל את יום בואו מורה שעל יום מיוחד ידבר לא על העונש התמידי, גם אומרו וטהר את בני לוי והיו לה' מגישי מנחה בצדקה וערבה לה' מנחת יהודה וירושלם כימי עולם וכשנים קדמוניות הנה זה לא יפול על הנפשות אחר המות. והראב"ע מכח המאמרים האלה פירשם לעתיד. עוד תשוב תראה שענין הפרשה הזאת מתלונת רשע וטוב לו ותשובת השם הוא עצמו ענין פ' חזקו עלי דבריכם ששם זכר אותה תלונה ואותה תשובה עצמה ולא התעוררו המפרשים לתת טעם בהכפלתה, גם תראה שיש בפסוק הזה מאמר בלשון הוה הנני שולח מלאכי ומאמר בלשון עתיד ופתאום יבא אל היכלו האדון אשר אתם מבקשים ומאמר בלשון עבר ומלאך הברית אשר אתם חפצים הנה בא, שבא הוא עבר כמו בא אחיך במרמה (בראשית כז, לה) הנער בא ודוד קם (שמואל א כ, מא) וראוי לתת לו סבה:
+
+
+###### Abarbanel on Malachi 3:1:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:1:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:1:2)
+
+
+ולכן נראה לי לפרש בזה שאנשי בית שני בראותם עצמם משועבדים למלכי פרס, ובראותם שאף גם כן שבנו את הבית לא ירדה בו שכינה חשבו שנסתלקה מהם השגחת השם יתברך כמו שנסתלקה השכינה והכבוד והאש מן השמים ותשובת האורים והתומים, ולכן עשו טענה על הסתלקות ההשגחה מרוע הסדור הנראה בהצלחות הרשעים, וע"ז השיבם הש"י הנני שולח מלאכי כאומר הנה לרוע הסדור אשר הקשיתם ואמרתם איה אלקי המשפט הנני שולח מלאכי והוא הנביא הזה אשר נקרא שמו כן מלאכי, או שהוא היה מלאך השם ונביאו שהיה הש"י שולחו להודיע להם מה שיהיה בעונש הרשעים וצדקת הצדיקים באחרית הימים, רומז למה שיזכור אחר זה בפסוק חזקו עלי דבריכם כי שם זכר הנביא הספק הזה, והשיב עליו והוא אומרו הנני שולח מלאכי שהוא הנביא הזה להודיע איה אלקי המשפט ומתי ישפוט משפט מוחלט וגודל אותו המשפט לכל נוצר, והוא יפנה דרך לפני רוצה לומר שיתיר לכם התלונה הזאת ולכן אמר בלשון הווה הנני שולח. והנה לא זכר כאן מיד הענין ההוא לפי שראה לזוכרו בסוף נבואותיו להיותו אחרית הדברים כולם כדי לחתום בו חזון ונביא ולכן השלים ראשונה עניני התוכחות ובאחרית הדברים יעד על מה שיהיה באחרית הימים. ואמנם לענין הכבוד והשכינה שאמרתם שלא ירדה ביניכם דעו נא וראו כי עתידה היא לרדת בבית העתיד ועז"א ופתאום יבא אל היכלו האדון אשר אתם מבקשים ירמוז לשם הנכבד שיבא אז אל היכלו אשר בבית מקדשו וישכון שם כבודו ושכינתו, וקראו אדון כי הוא אדון כל הארץ ואותו היו מבקשים בתלונתם. ונתן להם ראיה על קיום זה הייעוד מענין מלך פרס שהיה מלאך השם שלוחו ומשיחו להחריב את בבל ולהשיב נדחי יהודה לירושלם כמו שניבא עליו ישעיהו והוא אשר כרת להם ברית שלום, על זה אמר ומלאך הברית אשר אתם חפצים רוצה לומר בכבודו ואהבתו הלא ראיתם שהנה בא כמו שיעדתם כן יבא האדון אשר אתם מבקשים פתאום ובהסח דעת בזמן הגאולה וקבוץ הגליות יבא.
+
+
+
+### Verse 2
+
+###### Abarbanel on Malachi 3:2:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:2:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:2:1)
+
+
+אבל מי יכלכל ויסבול את יום בואו שהוא יום ה' הגדול והנורא אשר תבא בחורבנם. ואמנם כנגד בני ישראל שהוא בזמן ההוא אמר ומי העומד בהראותו של אותו יום כי הוא כאש מצרף וכמו שאמר (זכריה יג, ט) והבאתי את השלישית באש והוא יהיה כבורית של המכבסים שמסיר הכתמים מתוך הבגד כן היום ההוא יבדיל המורדים והפושעים מישראל.
+
+
+
+### Verse 3
+
+###### Abarbanel on Malachi 3:3:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:3:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:3:1)
+
+
+וגם לבני לוי הכהנים הנגשים אל ה' יזקק ויטהר באופן שישארו נקיים וטהורים מכל חטא ויהיו מגישים לה' מנחה באמת ובצדקה לא כאשר הם עושים היום הזה, (ד) ואז תערב לה' מנחת יהודה וירושלם אשר שם יהיה בית המקדש כימי עולם כבית אשר בנה שלמה וכשנים קדמוניות כשעשה משה את המשכן כי לא יאמר אז ומנחה לא ארצה מידכם כמו שהוא אומר עתה מפני רשעת הדור. ובתורת כהנים (שמיני מלואים מה, א) דרשו כימי עולם כימי משה שנאמר ותצא אש מלפני ה' ותאכל על המזבח את העולה, וכשנים קדמוניות כימי שלמה שנאמר וכל בני ישראל רואים ברדת האש, ר' אומר כימי עולם כימי נח וכשנים קדמוניות כימי הבל שלא היתה ע"ז בעולם. הנה העירו שבבית ה' העתיד תרד אש מן השמים שלא ירדה בבית שני.
+
 
 
 ### Verse 5
 
-###### Rabbeinu Chananel on Exodus 33:5:1
+###### Abarbanel on Malachi 3:5:1
 
-[https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/33:5:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/33:5:1)
-
-
-**ועתה הורד עדיך מעליך.** הם המלבושים שלהם שנזרק עליהם דם הברית. והוא דם הקרבנות שהקריבו הבכורות בסיני ונקראו עדי לישראל ותפארת וכבוד גדול. בהיות בהם הדם ההוא אות וסימן לקבלת בריתו של הקדוש ברוך הוא וכבר הזכרתי זה בסדר ואלה המשפטים:
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:5:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:5:1)
 
 
-ועתה הורד עדיך מעליך, these were the garments the Israelites wore when Moses sprinkled the blood of the covenant on them. It was the blood of the sacrifices offered by the firstborn at Mount Sinai. It was known as עדי ישראל, “the jewelry of Israel.” They were called thus as they symbolised glory and great honour, seeing that this blood was the visible sign of the covenant concluded between G’d and the people of Israel. I have already drawn attention to this in my commentary on Exodus 24,8.
+ואמנם אומרו עוד וקרבתי אליכם למשפט הוא כאומר ואל תחשבו שעד אותו זמן שירחק מאד לא יקבלו הרשעים שום עונש ונזק, כי הנה מלבד אותו שכר ועונש שיהיה באחרית הימים כמו שיגיד לכם מלאכי בסוף דבריו הנה עוד עתה אקריב אתכם למשפט כלומר קרוב אליכם הדבר מאד שבכל יום ימותו אנשים ובקרוב יבאו לתת את הדין ביציאתם מן העולם הזה, ובזה השיב על שאלתם מהצלחת הרשעים שיש אלקי המשפט אבל הוא באמת משפט יום המות ועונשי גיהנם, וצדקו דברי רש"י בפירוש הפסוקים האלה בזה בלבד. וזכר שבאותו משפט לא יצטרך לחקור את העדים ולא יהיה בו אריכות אפים ואיחור הדין כי אני אהיה עד רוצה לומר מגלה את נבלות המכשפים והמנאפים והנשבעים לשקר ושאר העונות אשר זכר מאותם שלא יראו ממני, כי אם יראו ועשו תשובה אסלח להם ולא יתאחר משפטי ודיני כי אהיה ממהר בו. והסתכל שזכר כל העונות האלה ולא זכר העבודה זרה לפי שלא נמצאת בזמן בית שני.
+
+
+
+### Verse 6
+
+###### Abarbanel on Malachi 3:6:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:6:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:6:1)
+
+
+ואמר כי אני ה' לא שניתי רוצה לומר שתמיד אהבתי משפט וצדק אבל אם לא יהיה בעולם הזה יהיה בעולם הבא, וזהו ואתם בני יעקב לא כליתם שאף שתמותו הנה נפשותיכם קיימות לקבל גמול מעשיכם.
+
+
+###### Abarbanel on Malachi 3:6:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:6:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:6:2)
+
+
+ואפשר לפרש הנני שולח מלאכי ופתאום יבא וגומר שאינה תשובה לתלונתם וטענתם אבל שהקדים להודיעם מה שיהיה באחרית הימים כדי להוכיחם על פשעיהם, ואחר כך בפרשה חזקו עלי דבריכם זכר אותו ספק ואותה טענה עצמה שעשו כדי להשיב עליה. ושיהיה ענין הכתובים האלה שבאחרית הימים יעשה הקב"ה שתי פליאות עצומות, האחת והיא היותר גדולה תחיית המתים. והשנית קבוץ הגליות. ועל התחייה אמר הנני שולח מלאכי רומז לאליהו הנביא שיבא בתחילת התחייה כמו שיזכור אח"ז שהוא המלאך והשליח המיוחד לפניו יתברך, ועל גאולת העם אמר ופתאום יבא אל היכלו האדון אשר אתם מבקשים שהוא יהיה מלך המשיח והוא יהיה מלאך הברית שישים ברית שלום בארץ, ונתן על כל אחד מהם משפטים אם על מלך המשיח דסמיך ליה אמר ומי יכלכל את יום בואו שהוא יום המלחמה העצומה מחרבן האותות וחבלי המשיח לישראל, ועל אליהו ראשון הקמים בתחייה אמר ומי העומד בהראותו לפי שכאשר יקומו המתים יבהלו בני אדם מפניהם ומי שיעמוד באותו ההראות המבהיל. וזכר שכל אחד מאלה ישוב פעם אחר פעם להיות מצטרף ומטהר הפושעים והמורדים. ובסוף הדברים אמר ואתם בני יעקב לא כליתם כלומר עתידים אתם לקום בתחייה ולתת את הדין, וכיון שהדבר כן למה לא תיראו ולא תפחדו ממני שמימי אבותיכם סרתם מחוקי.
+
+
+###### Abarbanel on Malachi 3:6:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:6:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:6:3)
+
+
+וחז"ל (סוטה ט, א) דרשו אני ה' לא שניתי לא הכיתי לאומה ושניתי לה אבל אתם העמדתי אחרי פורעניות הרבה חצי כלים ואינכם כלים והוא דרך אחר.
+
+
+
+### Verse 7
+
+###### Abarbanel on Malachi 3:7:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:7:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:7:1)
+
+
+והנה אמר סרתם מחוקי על מצות עשה, ולא שמרתם על מצות לא תעשה כמ"ש חז"ל כל מקום שנאמר השמר פן ואל אינו אלא לא תעשה. וכבר זכרו המפרשים שלמ"ד למימי היא נוספת כמו השלישי לאבשלום (דברי הימים א ג, ב), והיה תכלית הדברים שובו אלי ואשובה אליכם אבל מה נעשה שכבר יגיע עזותכם עד שתאמרו במה נשוב כאלו לא תדעו לכם חטא ועון לשוב ממנו, (ח) הלא ידעתם שאין ראוי שיקבע ויגזול אדם את אלקיו ואתם גוזלים אותי וגם תכחישו את הגזל באומרכם במה קבענוך והדבר מבואר שהוא המעשר והתרומה שמה שאתם גוזלים מן הכהנים והלוים אתם גוזלים ממני האם חשבתם לריוח במונעכם מתת המעשר והתרומה כראוי, (ט) אין הדבר כן כי בעבור העון הזה במארה אתם נארים ומקוללים ממני ואעפ"כ אתם קובעים אותי ונמצא הדבר מזיק לכם ומזיק ללוים ולכהנים, ואם תאמרו שמארת התבואות איננה מפני זה ושמקרה הוא היה לכם (י) נעשה איפה עליו נסיון הביאו את כל המעשר אל בית האוצר כלומר תנו המעשר והתרומה בשלמות ובעין טובה והביאוהו אל בית אוצר ה' ויהיה טרף בביתי ר"ל מזון ופרנסה למשרתי ביתי הכהנים והלוים, ובחנוני נא בזאת כי עם היות שצותה תורה לא תנסו את ה' אלקיכם (דברים ו, טז) הנה נא עתה להוראת שעה בחנוני ונסוני אם לא אפתח לכם את ארובות השמים לתת מטר ארצכם בעתו באופן שאריק עליכם ברכה עד בלי די ר"ל לא די לבדו שהוא המספיק אבל יותר ויותר מדאי שהוא התוספת העצום. והרד"ק פירש עד בלי די עד בלי כלי לשום אותו ובזאת תדעון שבעון המעשרות היתה קללת התבואה עד כה.
+
+
+
+### Verse 11
+
+###### Abarbanel on Malachi 3:11:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:11:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:11:1)
+
+
+ולפי שהחסיל והגזם היה יורד עליהם ואוכל פירותיהם בשדות ובכרמים לכן אמר וגערתי לכם באוכל שהוא הארבה האוכל את התבואה באופן שלא ישחית לכם עוד את פרי האדמה והגפן כי ברצות ה' דרכיהם חית השדה ועוף השמים השלימו לך והארץ תתן יבולה בשלימות (יב) עד שמפני רבוי התבואות אשר יהיו לכם יאשרו אתכם כל העמים, ובמקום שהייתם חרפה בגוים בעבור הרעב אשר בא מתוך המארה אשר קללתי אתכם בעונותיכם עתה בהתברך כל התבואות תהיו מאושרים ומצליחים בעיני כל הגוים ויאמרו שארצכם ארץ חפץ חפצתי בה ולכן נתברכו תבואותיה: והותרה עם מש"פ בפרשה הזאת השאלה הו':
+
+
+
+### Verse 13
+
+###### Abarbanel on Malachi 3:13:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:13:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:13:1)
+
+
+חזקו עלי דבריכם וכולי עד סוף הספר. ענין הפרשה הזאת כפי מה שפירשתי ראשונה בפרשה של מעלה הוא שהשם הודיע לאומה שהיה שולח את הנביא מלאכי לפנות דרך לפניו בענין השכר והעונש ולהודיע איה אלהי המשפט, ולכן אחרי שהשלים כל תוכחותיו הביא הנביא מלאכי זכרון קושיתם להשיב עליה עם ביאור השכר והעונש האחרון שיהיה לצדיקים ולרשעים, ומפני זה נזכרה כאן הקושיא שהיא עצמה אותה שנזכרה למעלה מרוע הסדור. וגם שנפרש מלאכי על אליהו הנביא כמו שפירשנו בפירוש השני ראוי היה להכתב כאן הפרשה הזאת לפי שרשעי אותו הדור להיותם בלתי מאמינים בפנות הידיעה וההשגחה האלהית בדברים השפלים היו מלעיגים על תוכחות הנביא שהוכיחם על הנשים הנכריות ועל המעשר והתרומה, ולכן הוצרך הנביא להשיבם על רוע דעתם והפסד אמונתם באומרו בשם האל חזקו עלי דבריכם רוצה לומר דברים חזקים ועצומים דברתם עלי ואתם בדבריכם מכחישים ואומרים מה נדברנו עליך לפי ששב הפועל פעול לרוב התמדת הדבור. ויותר נכון לומר שנדברנו הוא מהנפעל כפשוטו ושהם היו מדברים כדרך בני אדם שכאשר יאשימו על דבר מגונה שדברו בסתר ישיבו ויאמרו לדובר בם מה הרכילות הזה שאמרו לך ממנו, ועל דרך זה אמרו אלה מה נדברנו עליך שהם היו הנדברים והמולשנים מפי הרכלים והמלשינים וגם זה היה מסכלותם כאלו לא היה הקדוש ברוך הוא יודע סתרי דבריהם ומחשבותיהם אם לא יגיד אותם לו המגיד.
+
+
+
+### Verse 14
+
+###### Abarbanel on Malachi 3:14:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:14:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:14:1)
+
+
+ולכן השיבם אמרתם שוא עבוד אלקים כלומר הלא אמרתם שמעשה המצות היה לא לעזר ולא להועיל לא בערך הנעבד יתברך כי בערכו שוא עבוד אלקים ומה איכפת לו בעבודות האלו והוא על דרך אם צדקת מה תתן לו או מה מידך יקח (איוב לה, ז), ולא ג"כ בערך העובד כי מה בצע ומה תועלת יגיע לנו כאשר שמרנו משמרתו מצותיו חקותיו ותורותיו, ולא די בזה שאין לנו בזה תועלת אלא שהלכנו קדורנית קודרים ומצטערים מפני ה' כלומר בעבור ששמרנו מצותיו.
+
+
+
+### Verse 15
+
+###### Abarbanel on Malachi 3:15:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:15:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:15:1)
+
+
+ועתה אנחנו מאשרים זדים רוצה לומר עתה שראינו שאין תועלת כי אם נזק בעבודתו אנחנו גוזרים שהזדים ועושי הרשעה הם מאושרים, והנסיון הורה עליו שגם נבנו עושי רשעה והם קיימים ומצליחים כבנין החדש, ואין לומר שהשם עוד יענישם על רשעתם כי הם גם בחנו אלקים וימלטו שנסוהו הגם עונש יוכל תת ונמצאו נמלטים בידו מבלי כשלון עונש כלל.
+
+
+
+### Verse 16
+
+###### Abarbanel on Malachi 3:16:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:16:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:16:1)
+
+
+ואמנם אומרו אז נדברו יראי ה' איש אל רעהו כתבו המפרשים שהיא תשובת ה' ופרש"י אז בעשות הרשעים רשעם, והטובים הולכים קדורנית מפני נדברו ואמרו יראי ה' איש אל רעהו שלא להדבק במעשי הרשעים ולא נשכחו דברים הטובים מלפני. והרב רבי דוד קמחי פירש כשישמעו יראי ה' דברי הכופרים האלה נדברו איש אל רעהו כנושאים ונותנים בדברים האלה עד שימצא בדעתם כי כל דרכיו משפט אל אמונה ואין עול ויקשב ה' דבריהם ויתן להם שכרם.
+
+
+###### Abarbanel on Malachi 3:16:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:16:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:16:2)
+
+
+והנה לכל אחד מן הפירושים האלה העיקר חסר מן הספר ולכן נראה לי לפרש שאז נדברו יראי ה' הוא גם כן מכלל דברי הכופרים ושנדברו הוא מלשון דבר והריגה כמו אהי דבריך מות (הושע יג, יד) ידבר עמים תחתינו (תהלים מז, ד) ותדבר את כל זרע הממלכה (דברי הימים ב כב, י) וכמו שהביאו בעל ספר השרשים, יאמר הכתוב שנבנו עושי רשעה גם בחנו אלקים בהכנסם בסכנות עצומות וימלטו מהם ובאותו זמן עצמו היו נדברים נשברים ונכרתים יראי ה' איש אל רעהו שענינו איש עם רעהו, או שיראי ה' במקרים רעים נמשכים ביניהם היו משברים והורגים אלו לאלו כאילו יד ה' היתה בם להומם ולאבדם, וזה כלל רוע הסדור שיהיו טובות לרשעים ואמנם לצדיקים ימצאום צרות רבות ורעות, ועל זה משיבם הנביא ויקשב ה' וישמע ויכתב בספר זכרון לפניו רוצה לומר דעו נא וראו שכל זה אשר אמרתם השם יתברך מקשיבו ושומע אותו וצדקת הצדיקים ורשעת הרשעים כולה גלויה לפניו כאלו נכתבה בספר זכרון למען תעמוד ימים רבים עד בוא עת הפרעון והגמול האמתי, והזכרון ההוא יהיה ליראי ה' והם בעלי המצות המעשיות ולחושבי שמו והם בעלי הדעות והאמונות כי הם יודעי סוד השם הגדול והנורא. והנה כתיבת הספר הוא דבר המשליי להורות על גלוי הידיעה הפרטית לפניו יתברך.
+
+
+###### Abarbanel on Malachi 3:16:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:16:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:16:3)
+
+
+ובמדרש רות (ה, יד) אמר רבי יצחק כשאדם עושה מצוה יעשה אותה בלב שמח אלו היה יודע ראובן שהקדוש ברוך הוא מכתיב עליו (בראשית לז, כא) וישמע ראובן ויצילהו מידם בכתפו היה טוענו ומוליכו אצל אביו, אילו היה יודע אהרן שהקדוש ברוך הוא מכתיב עליו (שמות ד, יד) וגם הנה הוא יוצא לקראתך וראך ושמח בלבו בתופים ומחולות היה יוצא, אילו היה יודע בעז שהקדוש ברוך הוא מכתיב עליו ויצבט לה קלי עגלים פטומים היה מאכילה, רבי כהן ורבי יהושע דסכנין בשם רבי יהושע בן לוי לשעבר אדם עושה מצוה נביא כותבה ועכשו כשאחד עושה מצוה מי כותבה אליהו ומלך המשיח והקדוש ברוך הוא חותם על ידם שנאמר אז נדברו יראי ה' איש אל רעהו ויקשב ה' וישמע ויכתב בספר זכרון לפניו. וכן היא ג"כ בויקרא רבה. ולא רצו בזה שספר הזכרון הנכתב לפניו יתברך מלך המשיח ואליהו היו הכותבים עליו אלא שעל ידם יהיה הגמול לכל אחד על פי מעשיו אם לחיים בזמן קבוץ הגליות על ידי מלך המשיח ואם למתים ביום התחייה על יד אליהו ולכן יחסו להם הכתיבה כפי כוונת הענין, ואמר שבזמן ההוא יהיה ליראי ה' וחושבי שמו שכר גדול לפניו יתברך, (יז) והוא אומרו והיו לי אמר ה' צבאות ליום אשר אני עושה סגולה כלומר שבאותו יום וזמן מיוחד יהיו הצדיקים לפניו יתברך כסגולה החביבה על אדם שישמרה מכל פגע רע ויענדה עטרה אליו ואז יחמול עליהם כאשר יחמול איש על בנו אהובו העובד אותו, (יח) ואז תשובו ותראו כמה מההפרש יש בין צדיק לרשע בין עובד אלהים לאשר לא עבדו ובחגיגה פ"ק (ט, ב) א"ל בר הא הא להלל היינו צדיק היינו עובד אלקים היינו רשע היינו לא עבדו, אמר לו עובד ולא עבדו תרויהו צדיקי גמירי נינהו אלא אינו דומה שונה פרקו ק' פעמים לשונה פרקו מאה ואחת, אמר לו ומשום זמנא חדא קארי ליה לא עבדו אמר לו אין צא ולמד משוק של חמרין עשרה פרסי בזוזי וחד עשר פרסי בתרי זוזי. האמנם במדרש שוחר טוב פירשו הכתוב באופן אחר עובד אלקים לצורך אלקים רוצה לומר לשמו לא עובדו שלא לצורך אלקים שלא יעשה האדם דברי תורה קרדום להשתמש בהם ועטרה להתעטר בהם ודבריהם אמת. אבל כפי הפשט יותר נכון לפרש בין צדיק לרשע שהצדיק הוא מקיים מצות עשה והרשע הוא הפושע והעובר על מצות לא תעשה, וגם כן זכר ההפרש שיש בין עובד אלקים לאשר לא עבדו שהוא אשר עבר על מצות עשה ובטלה כי אינו דומה מי שעבר שב ואל תעשה שנקרא לא עובד אל עושה העבירות במצות לא תעשה שהוא הנקרא רשע, הנה א"כ אין הבדל בין צדיק לעובד אלקים אבל יש הבדל גדול בין רשע לאשר לא עבדו ולגודל הגמול ההוא אמר כי הנה היום בא בוער כתנור:
+
+
+
+### Verse 19
+
+###### Abarbanel on Malachi 3:19:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:19:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:19:1)
+
+
+האמנם מהו היום הזה אשר אמר ליום אשר אני עושה כי הנה היום בא בוער כתנור, הנה הרב הגדול המימוני בפירוש המשנה אשר לו ובמקומות אחרים מספריו יראה שפירש הפסוקים האלה כולם על עונש הרשעים בגיהנם אחר המות בעולם הנשמות, כי הוא כתב בפ' חלק ואמנם גיהנם הוא כנוי לעונש הרשעים ולא התבאר בתלמוד איך יהיה זה העונש, אבל מקצתם אומרים כי השמש תקרב אל הרשעים ותשרפם ויביאו ראייה מן הפסוק הנה היום בא בוער כתנור וגומר, ומקצתם אומרים כי הוא חמימות נפלא תבער בגופיהם ותשרפם והראיה ע"ז רוחכם אש תאכלכם, ושם ביאר הרב דעתו הוא שהעונש הגדול הוא שתכרת הנפש ותאבד ולא תשאר ומזה יראה שדעתו היא שעל עונשי גיהנם המגיעים לנפש בהפרדה מן הגוף נאמרה הפרשה הזאת, ושעליו יפרש ג"כ מ"ש בע"ז פר"ק (ג, ב) אמר ר"ל אין גיהנם לעתיד לבוא אלא הקב"ה מוציא חמה מנרתיקה ורשעים נידונין בה שנאמר כי הנה היום בא בוער כתנור וצדיקים מתרפאין בה שנאמר וזרחה לכם יראי שמש צדקה ומרפא, ומה שזכרו גם מזה בב"ר (ו, ו) ששם אמרו רבנין אמרין יש גיהנם לעתיד לבוא שנאמר (ישעיה לא, ט) נאם ה' אשר אור לו בציון ותנור לו בירושלם, ורבי יהודה אומר לא יום ולא גיהנם אלא אש שיוצאה מגופו של רשע ומלהטתו שנאמר (שם לג, יא) תהרו חשש תלדו קש רוחכם אש תאכלם. והרב העיר דבריו אל דברי ריש לקיש ולדברי רבי יהודה ולא זכר דעת רבנין וזה כולו כדי להוכיח שעל עונשי גיהנם דברו השלמים האלה ולדעת הזה נמשכו רבים מהאחרונים ששתו מימיו. וכפי זה הדעת ראוי שיפרשו הפסוקים כן שיהיה פירוש ולהט אותם היום הבא להגיד שאין האש ההיא גשמית כאש היסודית או המורכבת אשר לנו ולכן אין שם אש לוהט אבל הלוהט האמתי ברשעים הוא היום הבא כלומר בזמן ההוא הבא אחר המות ושליפות המשל אמר אשר לא יעזוב להם שורש וענף.
+
+
+
+### Verse 20
+
+###### Abarbanel on Malachi 3:20:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:20:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:20:1)
+
+
+ואמר שלצדיקים יהיה הדבר בהפך שעליהם יזרח ה' שמש צדקה ומרפא בכנפיה שהוא משל ודמוי לשכר הנפשיי שהוא אור בהיר מתוק הנפש ומרפא לעצמותה, וכן ופשתם כעגלי מרבק הוא משל לרוב העונג והשגה עליונה שתגיע לנשמה.
+
+
+
+### Verse 21
+
+###### Abarbanel on Malachi 3:21:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:1)
+
+
+ושאמר ועסותם רשעים להמשיל מעלת מדרגת הצדיקים בשכר ושפלות מדרגת הרשעים בעונשם, ואע"פ שתגמולי העולם הבא אינם נאחזים במקום לא בשכר ולא בעונש וכ"ש לדעת הרב כבר השרישנו שאין דרך להגיד הדברים הרוחניים כי אם בהמשל הדברים הגופיים מפני שהנפש תלויה בגוף וציורה ע"י הכח המדמה הגשמי, אבל כפי מה שיורו פשוטי הכתובים האלה לא כיון הנביא כאן לבאר בזה העונש והשכר הנפשיי הבא אחר המות וגם חכמים ז"ל באותם המאמרים שזכרתי לא כוונו אליו, ויתבאר זה אם מפשט הכתובים שאמר והיו לי אמר ה' צבאות ליום אשר אני עושה סגולה ואמר כי הנה היום בא בוער כתנור ולהט אותם היום הבא ביום אשר אני עושה ומה היום הזה היחיד המיוחד אשר זכר פעמים רבות ושאמר עליו אח"כ לפני בוא יום ה' הגדול והנורא, האם אפשר שיפורש זה על העונש והשכר האמתי והתמידי ממשות הנה זה בלתי אפשר, ועלינו לשבח להראב"ע שמפני זה כתב בביאור שאין ראוי לפרש הפרשה הזאת כי אם לעתיד, אבל לא ידענו אם כיון על קבוץ הגליות והוא היותר נראה מדבריו או על תחיית המתים כמו שפירש הרד"ק, וגם רש"י לעתיד לבוא פירשה אבל לא כתב בביאור קבוץ הגליות ולא התחייה, וגם יקשה לדעת הראב"ע אומרו ושבתם וראיתם כי מה תהיה ענין ההשגחה הזאת ומאין ישובו ואנא. גם אומרו בסוף הנבואה הנה אנכי שולח לכם את אליהו הנביא לפני בא יום ה' הגדול והנורא והשיב לב אבות על בנים האם אפשר שיפורש על יום המות כי הנה שם לא יבא כ"א מלאך המות לא אליהו הנביא.
+
+
+###### Abarbanel on Malachi 3:21:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:2)
+
+
+סוף דבר שפשט הפרשה לא יסבול הדעת הזה בשום פנים. אלא שניבא הנביא במקום הזה על תחיית המתים ויום הדין ששם יהיה הגמול האמתי בשכר ועונש לגוף ולנפש יחד, ואמנם ריש לקיש ושאר הדברים שזכרתי במחלוקת הזה אינם חולקים על דיני גיהנם המצוי תמיד כי אם ליום המועד ההוא אשר יעמיד השם לדין עמים בזמן התחייה בהקבץ הגוף והנפש. וכן פירשו הרב הנחמני בשער הגמול אשר לו, ולכן לא אמר ריש לקיש אין גיהנם בהחלט אבל אמר אין גיהנם לעתיד לבא כאלו אמר שאותו גיהנם שנידונת בה הנפש אחרי צאתה מן הגוף בעולם הנשמות לא יהיה כן לעתיד לבוא ביום ה' הגדול והנורא שהוא באמת יום תחיית המתים. ואחשוב שהביאו לזה לפי שאותו גיהנם המיוחד לנפש בהפרדה מן הגוף יסבור ריש לקיש שיהיה רוחני כדברי הרב המורה ולכן לא יפול ולא יגיע אל הגוף אבל בזמן התחייה שתדבק הנפש אל הגוף סבר שיזמין הקדוש ברוך הוא עונש גשמיי שיהיה מתיחס אל הגוף והוא שיהיה הנפש בחזקה ושישרוף את הרשעים כמו שאמר (ישעיה סו, כד) ואשם לא תכבה, ולצדיקים יהיה שמש צדקה ומרפא לפי שיתרפאו בו ממומיהם ומחולייהם כמו שאמרו חז"ל שיקומו במומיהם ויתרפאו, שהשמש כבר יעשה פעולות הפכיות כפי המקבלים שיתיך את השעוה ויתיך את המלח ולכן בהיות הרשעים בערכו כקש ילהט אותם ובהיות הצדיקים בערכו לחים ורטובים יהיה השמש אליהם צדקה ומרפא, וכבר יורה על שזה דעת ר"ל באמת שאתה תמצא באותו מאמר של ב"ר שזכרו זה הדעת עצמו אף שלא יחסוהו לריש לקיש באומרו שם גלגל חמה יש לו נרתק מה טעם לשמש שם אהל בהם וברכה של מים לפניו ובשעה שהוא יוצא הקדוש ברוך הוא מתיש את כחו במים שלא יבא וישרוף את העולם, אבל לעתיד לבוא הקדוש ברוך הוא מערטלו מנרתקו ומלהט בו את הרשעים מה טעם ולהט אותם היום הבא. הנה ביארו שלא אמרו זה כי אם לעתיד לבוא. ואמנם רבנין אמרין יש גיהנום לעתיד לבא, וכוונתם אצלי בזה שאחרי שיחיו המתים ויתראו הרשעים בחרפות בדראון לעיני כל חי ישובו למות וישוב העפר אל הארץ כשהיה ורוחם ונשמתם תשוב לגיהנם כבראשונה והוא דעת הרב באגרת התחייה. או שהיה דעתם שלא יקומו רשעים במשפט ולא יחיו בתחייה ולכן יהיו אף לעתיד לבוא תמיד בגיהנם. אמנם רבי יהודה אמר שלא יהיה עונשם באש וחום השמש כי הוא דבר טבעי וענין התחייה כולו הוא פליאה עצומה, וגם לא יהיה גיהנם לעתיד לבא מתיחס אל הנפש בלבד בלתי הגוף אלא שמגופו של רשע יצא אש שילהט אותו על דרך נס להיותו אות וסימן שמידו ומעשיו היתה זאת לו זהו הנראה בעיני בדעת השלמים האלה.
+
+
+###### Abarbanel on Malachi 3:21:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:3)
+
+
+וכוונת כללות הפרשה כי הנה בפרשה שלמעלה כבר זכר ענין העונש והשכר הנפשיי הבא לאדם אחר המות כמו שפירשתי ולכן לא בא הנביא פה כי אם להודיע ענין תחיית המתים והדין האחרון אשר יעשה השם, ולכן אמר ליום אשר אני עושה לפי שהענין ההוא לא יהיה מפעל הטבע ולא מסדור המערכות השמימיות כי אם מפעל הרצון האלהי המוחלט בבריאה הכוללת הראשונה ולכן יחסו לעצמו באומרו ליום אשר אני עושה, ולזה אמר ג"כ ושבתם וראיתם כלומר הנה בשכר והעונש הנפשיי לכל אחד עושים לו מדור בפני עצמו ולכן לא יראה שם הצדיק בעונש הרשע אבל בזמן התחייה כדי שהצדיקים יראו בעיניהם הגשמיים גמול הרשעים והרשעים גם הם יראו בחושיהם הגשמיים שכר הצדיקים ותגמולם לכן יקומו בתחייה, והוא אומרו ושבתם וראיתם בין צדיק לרשע רוצה לומר תשובנה הנשמות לגופים ויחיו באופן שיראו בעיניהם יכירו וידעו שכר הצדיק ועונש הרשע ויתפרסם בעולם איזה חייב בדינו ואיזה זכאי. ואמר זה לפי שרוב בני אדם בעולם הזה מספקים בגמול הנפשיי לפי שאינו דבר מושג לחושים לכן אמר עוד בריאה יברא ה' שתראו בחושיכם הגמול הנפשיי בשכר והעונש איך הוא. וכמ"ש ישעיהו (ישעיה סו, כד) ויצאו וראו בפגרי האנשים הפושעים בי. ואמר כי הנה היום בא בוער כתנור כלומר כי ידוע תדעו שבלי ספק בא יבא היום ההוא מהתחייה שיהיה בוער כתנור שורף לכל הרשעים כמו שאמר ואשם לא תכבה והיו כל זדים וכל עושי רשעה כקש ילהט אותם ביום ההוא, וכבר כתב הראב"ע שקרא את השמש יום לפי שעיקר היום הוא השמש וכמו שאמר כחום היום והיום רד והשמש הוא המחמם והוא היורד, כן אמרו כאן היום הבא ענינו השמש הבא אז. ואמרו אשר לא יעזוב להם שורש וענף פירשו המפרשים כפי תרגום יונתם שהשרש הוא הבן והענף הוא בן הבן, ואם היה שיפרשו הפרשה על ענין תחיית המתים איך שייך לומר בעונש הרשעים שמה אשר לא יעזוב להם שרש וענף. ויותר נכון לפרשו על המעשים הטובים שעושים הרשעים שבעבור שיקבלו שכרם בעולם הזה לא יעזוב להם ה' שם שורש וענף ממצוה ומעשה טוב לשיקבלו עליו גמול ביום הדין, וכמו שאמרו חכמים ז"ל רובו עונות ומיעוטו זכיות נותנין לו שכר מיעוט זכיותיו בעולם הזה כדי להענישו משלם לעולם הבא. וכבר נמצא סימן לפירוש הזה ממ"ש בפ' חלק (סנהדרין קי, ב) קטני בני רשעי ישראל אינן באין לע"ה שנאמר כי הנה היום בא בוער כתנור וגו' אשר לא יעזוב להם שרש וענף שרש בעולם הזה וענף לעולם הבא דברי רבן גמליאל, רבי עקיבא אומר באין הם לעולם הבא שנאמר שומר פתאים ה' שכן בכרכי הים קורין לינוקא פתיא ואלא מה אני מקיים אשר לא יעזוב להם שרש וענף שלא יניח להם לא מצוה ולא שיירי מצוה. ד"א שורש זו נשמה וענף זה הגוף אבל קטני בני רשעי אומות העולם דברי הכל אינן באין לע"ה. הנה פירש ר' עקיבא שרש וענף באותו הדרך שפירשתי.
+
+
+###### Abarbanel on Malachi 3:21:4
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:4](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:4)
+
+
+ואמר הנביא שלא יהיה כן ליראי השם כי יזרח להם שמש צדקה ומרפא עד שהם יצאו לאור השמש ההוא ויתענגו וירבו כעגלי מרבק, ובמקום שבעולם הזה היו הצדיקים מרמס לרשעים בזמן ההוא יהיה בהפך שירמסו הצדיקים את הרשעים כמו שרומסים הענבים בגת ברגלים לעשות מהם עסיס והוא אומרו ועסותם רשעים כי יהיו אפר תחת כפות רגליכם ביום אשר אני עושה. וכבר דרשו הפסוק הזה בפרק קמא דר"ה (יז, א) באותה ברייתא של בית שמאי אומר שלש כתות הן ליום הדין ואמרו פושעי ישראל בגופן ופושעי אומות העולם בגופן יורדים לגיהנם ונדונין בה י"ב חדש לאחר י"ב חדש גופן כלה ונשמתן נשרפת ורוח מפזרתן ונעשין אפר תחת כפות רגלי הצדיקים שנאמר ועסותם רשעים כי יהיו אפר תחת כפות רגליכם. וכן הוא גם כן בתנא דבי אליהו (תדא"ר ג, י). וכבר יחשב מזה סיוע לדעת הרב המימוני אשר זכרתי שהנבואה הזאת על עונשי גיהנם הבא לאדם אחר המות נאמרה, אבל הרב הנחמני כבר השיב על זה בשער הגמול אשר לו וכתב שכל הברייתא הזאת היא ליום הדין של יום התחייה ושגם ביום דין התחייה יהיה ענין י"ב חדש בהפלגת עונש לנפש החוטאת יעויין משם.
+
+
+###### Abarbanel on Malachi 3:21:5
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:5](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:5)
+
+
+וכלל ענין הכתובים האלה כפי פשוטן שאם ראינו שדרך רשעים צלחה והצדיקים ילכו קדורנית הנה זה יקרה בזה העולם החשוך אבל כשיזרח שמש ומגן ה' צבאות ביומו האלהי וידין את כל חי יתן לאיש כדרכיו וכפרי מעלליו. ומה נאה מאמרם בילמדנו (במ"ר טז, כג) אמר הקדוש ברוך הוא לישראל בני הוו זהירין במצות ואתם נוטלין שכר שלא תאמרו על חנם אנו יגעים ואנו עובדים והאומות שעובדין לעבודה זרה עתקו גם גברו חיל, יש לכם לראות מה ביניכם לבינם למטרונה שהיתה לה שפחה כושית עמדה בלילה ועשתה מריבה עם מטרונה ואומרת אני לבנה ממך אמרה המטרונה אמרי מה שאת מבקשת שהוא לילה יבוא הבקר ואנו יודעים מי שחור ומי לבן, כך אומות העולם אומרים בנו אלקים חפץ אומרים ישראל יבא הבקר ואנו יודעים במי יחפוץ שנאמר (ישעיה כא, יב) אמר שומר אתא בקר, באותה שעה וזרחה לכם יראי שמי שמש צדקה ומרפא וכתיב ושבתם וראיתם בין צדיק לרשע.
+
+
+###### Abarbanel on Malachi 3:21:6
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:6](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:21:6)
+
+
+ומפני שהעבודה המביאה לאותו שכר האחרון האמתי אשר בתחייה היא עבודת התורה והמצוות והמרי הגדול המביא לאותו עונש אשר זכר היא ביטול התורה, לכן אמר הנביא סמוך לזה זכרו תורת משה עבדי להגיד שבאמצעותה יזכו לשכר ולהצלחה האמתית, וכבר הקשו במכילתא (בשלח שירתא פ"א) זכרו תורת משה עבדי והלא תורת השם יתברך היא שנאמר תורת ה' תמימה אלא לפי שנתן נפשו עליה נקראת על שמו: וכפי הפשט הנה הדבר יוחס אם אל הפועל שפעלו ואם למקבל שקבלו ראשונה ולכן יוחסה התורה למשה לא להיות פועלה להיותו המקבל הראשון בה.
+
+
+
+### Verse 22
+
+###### Abarbanel on Malachi 3:22:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:22:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:22:1)
+
+
+והכתוב הזה ביארו באומרו אשר צויתי אותו בחורב על כל ישראל כלומר הנה קראתיה תורת משה לא בבחינת הפועל כי אני אני הוא אשר צויתיה, אבל בבחינת המקבל לפי שהתורה אני צויתי אותה אליו בחורב על כל ישראל כלומר שבחרתי בו על כל ישראל לתתה על ידו וזה בין החקים שלא נודע להם טעמם ובין המשפטים שטעמם נודע ונגלה.
+
+
+
+### Verse 23
+
+###### Abarbanel on Malachi 3:23:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:23:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:23:1)
+
+
+והודיעם השם שהראשון אשר יקום בתחייה יהיה אליהו הנביא אם שיהיה כמותם אם היה שכלה גופו בהלקחו כדעת קצת מן האחרונים ואם שהוא עומד על דרך הפלא בגוף ונפש קיים בגן עדן אשר בארץ כדעת חכמים ז"ל וישלחהו השם קודם בו יומו הגדול והנורא שהוא יום הדין לכל החי.
+
+
+
+### Verse 24
+
+###### Abarbanel on Malachi 3:24:1
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:1](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:1)
+
+
+והנביא האלהי ההוא ישיב לב אבות על בנים ולב בנים על אבותם, ופירשו המפרשים שישים אהבה ורצוי שלום והסכמה רבה בין בני אדם כולם. ומדברי חכמים ז"ל הוא בסוף מסכת עדיות. ויותר נראה לפרש שאם היה אדם בחיים שמתו בניו יקומו במצות הנביא הזה, וכאשר יראו האבות את בניהם חיים ויפרסמו להם אמתת הגמול הנפשיי שהוא כפי האמונות התוריות יאמינו האבות וישיבו לבבם אל השם, וכן ישיב לב בנים על אבותם אם היו האבות מתים והבנים חיים באופן שעל ידי הקמים בתחייה יתישר המין האנושי בהכרת האל יתברך ואמתת אמונתו כי זהו תכלית התחייה באמת כמו שזכרתי פעמים. ועל זה אמר כאן פן אבוא והכתי את כל הארץ חרם כלומר שאם המין האנושי לא יכיר את בוראו יתחייב כליה ותהיה כל הארץ חרם ולכן תהיה תחיית המתים באלף הששי אשר בסופו יחרב העולם כדי שהמין האנושי יגיע אל התכלית ההוא שבעבורו נברא קודם הפסדו באופן שלא תהיה בריאתו לבטלה. ולמדנו באומרו פן אבא והכתי את כל הארץ חרם שהפסד העולם שזכר פה לא תהיה כי אם בדברים ההווים והנפסדים אשר על הארץ לא בשמים וכל צבאם כמו שהיה ענין המבול שמחה השם את כל היקום ובכלל כל מה שבעולם השפל לבד.
+
+
+###### Abarbanel on Malachi 3:24:2
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:2](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:2)
+
+
+וכבר חשב הראב"ע שאליהו יבא בקבוץ הגליות כשר צבא ה' וכדרך שבא מרע"ה בגאולת מצרים לא לענין התחייה וגם זה מדברי חכמים ז"ל הוא, ואם לא זכרו בשמם כי כל יקר ראתה עינם אמרו במדרש שוחר טוב (פרק מג) אמרו ישראל בגאולה הראשונה כתוב שלח משה עבדו אהרן אשר בחר בו שלח לי אף שנים כנגדם שלח אורך ואמתך המה ינחוני (תהלים מג, ג), אמר הקדוש ברוך הוא אני משלח שנאמר הנה אנכי שולח לכם את אליהו הנביא הרי אחד והשני הן עבדי אתמך בו בחירי רצתה נפשי. וכפי דרכם זה אולי יהיה ייעוד אליהו כייעוד ודוד עבדי נשיא להם (יחזקאל לז, כב) כפי פשוטו. וכתב הראב"ע שאליהו אין ספק שעלה בסערה השמים כמו שהעיד הכתוב ואלישע לא נתפרד ממנו כי אם כשלוקח מאתו, האמנם מצינו אחר כך בימי יהורם בן יהושפט שכתוב ובא אליו מכתב מאליהו הנביא וזה יורה שאז כתבו ושלחו אליו שאילו היה כתוב קודם עלותו היה לו לומר וימצא מכתב מאליהו או ויובא אליו מכתב אשר הניח אליהו, אלא שהאמת הוא שהוא עומד במקום שגזרה חכמתו ומתעסק בעניני בני אדם כפי הצורך ולכן היה נראה לחכמינו הקדושים ויעד הנבא שיבא בזמן קבוץ הגליות. גם מצאתי בפרקי רבי אליעזר (סוף פמ"ג) מאמר מסייע לדעת הזה רבי יהודה אומר אם אין ישראל עושין תשובה אינן נגאלין ואינן עושים תשובה אלא מתוך צער ומתוך טלטול ומתוך שאין להם, ואין ישראל עושין תשובה גדולה עד שיבא אליהו הנביא זכור לטוב שנאמר הנה אנכי שולח לכם את אליהו הנביא מה כתיב אחריו והשיב לב אבות על בנים מה כתיב אחריו ולב בנים על אבותם. הנה יראה מהמאמרים האלה שאליהו יבא בקבוץ הגליות אבל אין מזה סתירה למה שזכרת כי הנה הגאולה העתידה ותחיית המתים שניהם היו כאחד ובזמן קרוב, ולכן תמצא פעמים בכתוב יום ה' על קבוץ הגליות ופעמים יאמר יום ה' על זמן התחייה ואלו ואלו דברי אלקים חיים לפי ששניהם יהיו קרובים בזמן ושניהם יהיו יום ה', אם בערך החיים מן האומות שידין אותם באותה המלחמה החזקה ויחריב את שונאיו וזעם את אויביו וכן שיצרוף את ישראל כצרוף את הכסף, ואם בערך המתים שיקומו בתחייה אלה לחיי עולם ואלה לחרפות לדראון עולם והכל הוא דין ומשפט וכולו יום ה' רוצה לומר זמן פקידתו ומשפטו, האמנם להיות ענין התחייה העצומה שבפליאות קרא אותה הנביא יום ה' הגדול והנורא כי יהיה גדול ועצום בענינו ונורא לבני אדם. הנה אלקינו זה קוינו לו ויושיענו ישים חלקנו בקרב חסידיו ויראיו וחושבי שמו יראנו נפלאותיו יקימנו ונחיה לפניו וכן יהי רצון:
+
+
+###### Abarbanel on Malachi 3:24:3
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:3](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:3)
+
+
+סליק ספר מלאכי:
+
+
+###### Abarbanel on Malachi 3:24:4
+
+[https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:4](https://torahapp.org/share/book/Abarbanel%20on%20Malachi/r/3:24:4)
+
+
+ברוך נותן ליעף כח ולאין אונים עצמה ירבה: בריך רחמנא דסייען מריש ועד.
 

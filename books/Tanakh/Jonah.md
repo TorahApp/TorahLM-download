@@ -48,7 +48,7 @@ Arise, go to Nineve, that great city, and cry against it; for their wickedness i
 [https://torahapp.org/share/book/Jonah/r/1:3](https://torahapp.org/share/book/Jonah/r/1:3)
 
 
-וַיָּ֤קׇם יוֹנָה֙ לִבְרֹ֣חַ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהֹוָ֑ה וַיֵּ֨רֶד יָפ֜וֹ וַיִּמְצָ֥א אֳנִיָּ֣ה**׀** בָּאָ֣ה תַרְשִׁ֗ישׁ וַיִּתֵּ֨ן שְׂכָרָ֜הּ וַיֵּ֤רֶד בָּהּ֙ לָב֤וֹא עִמָּהֶם֙ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהֹוָֽה׃
+וַיָּ֤קׇם יוֹנָה֙ לִבְרֹ֣חַ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהֹוָ֑ה וַיֵּ֨רֶד יָפ֜וֹ וַיִּמְצָ֥א אֳנִיָּ֣ה **׀** בָּאָ֣ה תַרְשִׁ֗ישׁ וַיִּתֵּ֨ן שְׂכָרָ֜הּ וַיֵּ֤רֶד בָּהּ֙ לָב֤וֹא עִמָּהֶם֙ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהֹוָֽה׃
 
 
 But Yona rose up to flee to Tarshish from the presence of the Lord, and went down to Yafo; and he found a ship going to Tarshish: so he paid the fare of it, and went down into it, to go with them to Tarshish from the presence of the Lord.
@@ -304,7 +304,7 @@ They that guard lying vanities forsake their loyalty.
 [https://torahapp.org/share/book/Jonah/r/2:10](https://torahapp.org/share/book/Jonah/r/2:10)
 
 
-וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהֹוָֽה׃{פ}
+וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהֹוָֽה׃ {פ}
 
 
 But I will sacrifice to Thee with the voice of thanksgiving; I will pay that which I have vowed. Salvation belongs to the Lord.
@@ -315,7 +315,7 @@ But I will sacrifice to Thee with the voice of thanksgiving; I will pay that whi
 [https://torahapp.org/share/book/Jonah/r/2:11](https://torahapp.org/share/book/Jonah/r/2:11)
 
 
-וַיֹּ֥אמֶר יְהֹוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה׃{ס}
+וַיֹּ֥אמֶר יְהֹוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה׃ {ס}
 
 
 And the Lord spoke to the fish, and it vomited out Yona upon the dry land.
@@ -464,7 +464,7 @@ And he prayed to the Lord, and said, I pray thee, O Lord, was not this my saying
 [https://torahapp.org/share/book/Jonah/r/4:3](https://torahapp.org/share/book/Jonah/r/4:3)
 
 
-וְעַתָּ֣ה יְהֹוָ֔ה קַח־נָ֥א אֶת־נַפְשִׁ֖י מִמֶּ֑נִּי כִּ֛י ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃{פ}
+וְעַתָּ֣ה יְהֹוָ֔ה קַח־נָ֥א אֶת־נַפְשִׁ֖י מִמֶּ֑נִּי כִּ֛י ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃ {פ}
 
 
 Therefore now, O Lord, take my life from me, I pray thee; for it is better for me to die than to live.
@@ -497,7 +497,7 @@ So Yona went out of the city, and sat on the east side of the city, and there he
 [https://torahapp.org/share/book/Jonah/r/4:6](https://torahapp.org/share/book/Jonah/r/4:6)
 
 
-וַיְמַ֣ן יְהֹוָֽה־אֱ֠לֹהִ֠ים קִיקָי֞וֹן וַיַּ֣עַל**׀** מֵעַ֣ל לְיוֹנָ֗ה לִֽהְי֥וֹת צֵל֙ עַל־רֹאשׁ֔וֹ לְהַצִּ֥יל ל֖וֹ מֵרָֽעָת֑וֹ וַיִּשְׂמַ֥ח יוֹנָ֛ה עַל־הַקִּֽיקָי֖וֹן שִׂמְחָ֥ה גְדוֹלָֽה׃
+וַיְמַ֣ן יְהֹוָֽה־אֱ֠לֹהִ֠ים קִיקָי֞וֹן וַיַּ֣עַל **׀** מֵעַ֣ל לְיוֹנָ֗ה לִֽהְי֥וֹת צֵל֙ עַל־רֹאשׁ֔וֹ לְהַצִּ֥יל ל֖וֹ מֵרָֽעָת֑וֹ וַיִּשְׂמַ֥ח יוֹנָ֛ה עַל־הַקִּֽיקָי֖וֹן שִׂמְחָ֥ה גְדוֹלָֽה׃
 
 
 And the Lord God appointed a castor oil plant, and made it to come up over Yona, that it might be a shade over his head, to deliver him from his distress. And Yona was exceeding glad of the plant.
@@ -519,7 +519,7 @@ But God appointed a worm when the dawn came up the next day, and it attacked the
 [https://torahapp.org/share/book/Jonah/r/4:8](https://torahapp.org/share/book/Jonah/r/4:8)
 
 
-וַיְהִ֣י**׀** כִּזְרֹ֣חַ הַשֶּׁ֗מֶשׁ וַיְמַ֨ן אֱלֹהִ֜ים ר֤וּחַ קָדִים֙ חֲרִישִׁ֔ית וַתַּ֥ךְ הַשֶּׁ֛מֶשׁ עַל־רֹ֥אשׁ יוֹנָ֖ה וַיִּתְעַלָּ֑ף וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֕אמֶר ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃
+וַיְהִ֣י **׀** כִּזְרֹ֣חַ הַשֶּׁ֗מֶשׁ וַיְמַ֨ן אֱלֹהִ֜ים ר֤וּחַ קָדִים֙ חֲרִישִׁ֔ית וַתַּ֥ךְ הַשֶּׁ֛מֶשׁ עַל־רֹ֥אשׁ יוֹנָ֖ה וַיִּתְעַלָּ֑ף וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֕אמֶר ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃
 
 
 And it came to pass, when the sun arose, that God prepared a vehement east wind; and the sun beat down upon the head of Yona, so that he fainted; so he asked that he might die, and he said, It is better for me to die than to live.

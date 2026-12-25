@@ -8713,7 +8713,7 @@ Version (He): Vilna Edition (Segments: 1110, License: Public Domain)
 [https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Bava%20Batra/r/164b:6](https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Bava%20Batra/r/164b:6)
 
 
-**** בד"ה כלך מלשון כו' היה לך לומר אני כתבתיו כצ"ל:
+בד"ה כלך מלשון כו' היה לך לומר אני כתבתיו כצ"ל:
 
 
 ###### Chokhmat Shlomo on Bava Batra 164b:7

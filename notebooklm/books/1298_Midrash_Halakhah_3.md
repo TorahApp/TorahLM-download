@@ -20613,7 +20613,7 @@ footnotes:
 **do not form factions *(‘agudot*].**²¹¹
 **Rather, you should all be a unified faction.**
 **And, similarly, He says:**
-**“He has grounded His faction (*‘agudato*) on the earth”** (Am. 9:6). ****²¹²
+**“He has grounded His faction (*‘agudato*) on the earth”** (Am. 9:6). ²¹²
 
 footnotes:
 ²¹¹ The assonance of words formed from different roots (g-w-d and (‘-g-d) inspires this famous midrashic homily.
@@ -22543,7 +22543,7 @@ footnotes:
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/107:16](https://torahapp.org/share/book/Sifrei%20Devarim/r/107:16)
 
 
-יָכוֹל יִקַּח בְּהֵמָה לְמִשְׁתֵּה בְּנוֹ? – הֲרֵי אַתָּה דָן: נֶאֱמַר כָּאן ״שִׂמְחָה״ וְנֶאֱמַר לְהַלָּן (דברים כז ז) ״שִׂמְחָה״, מַה שִׂמְחָה הָאֲמוּרָה לְהַלָּן – שְׁלָמִים, אַף שִׂמְחָה הָאֲמוּרָה כָּאן – שְׁלָמִים. אוֹ מַה שִׂמְחָה הָאֲמוּרָה לְהַלָּן עוֹלָה וּשְׁלָמִים, אַף שִׂמְחָה הָאֲמוּרָה כָּאן עוֹלָה וּשְׁלָמִים? תַּלְמוּד לוֹמַר: **וְאָכַלְתָּ** **וְשָׂמַחְתָּ**, שִׂמְחָה שֶׁיֵּשׁ עִמָּהּ אֲכִילָה; יָצְאוּ עוֹלוֹת שֶׁאֵין עִמָּהֶן אֲכִילָה.
+יָכוֹל יִקַּח בְּהֵמָה לְמִשְׁתֵּה בְּנוֹ? – הֲרֵי אַתָּה דָן: נֶאֱמַר כָּאן ״שִׂמְחָה״ וְנֶאֱמַר לְהַלָּן (דברים כז ז) ״שִׂמְחָה״, מַה שִׂמְחָה הָאֲמוּרָה לְהַלָּן – שְׁלָמִים, אַף שִׂמְחָה הָאֲמוּרָה כָּאן – שְׁלָמִים. אוֹ מַה שִׂמְחָה הָאֲמוּרָה לְהַלָּן עוֹלָה וּשְׁלָמִים, אַף שִׂמְחָה הָאֲמוּרָה כָּאן עוֹלָה וּשְׁלָמִים? תַּלְמוּד לוֹמַר: **וְאָכַלְתָּ וְשָׂמַחְתָּ**, שִׂמְחָה שֶׁיֵּשׁ עִמָּהּ אֲכִילָה; יָצְאוּ עוֹלוֹת שֶׁאֵין עִמָּהֶן אֲכִילָה.
 
 
 7. [“And you and your household will rejoice” (Dt. 14:26).]
@@ -24200,7 +24200,7 @@ footnotes:
 **and [in exercising the right] to redeem**
 **an ancestral field from its current owners.**
 **[It follows, therefore, that**
-**the Hebrew slave shall serve his deceased owner’s son as well].**
+**the Hebrew slave shall serve his deceased owner’s son as well].** 
 **Similarly, I can exclude the owner’s heir,**
 **for, indeed, he may *not* [as an heir]**
 **exercise the right of concubinage [like a son]**
@@ -24873,7 +24873,7 @@ The Teaching states:
 **Inferring from what is stated:**
 **“*Do not work* the Firstling of your oxen,**
 **and *do not shear* the Firstling of your flocks” (Dt. 15:19)—**
-**this teaches thatit is prohibited to shear or work a Firstling**. ****³⁸⁰
+**this teaches thatit is prohibited to shear or work a Firstling**. ³⁸⁰
 **I might infer only that**
 **[this prohibition] applies to a Firstling**.
 **On what basis do I know**
@@ -25455,7 +25455,7 @@ footnotes:
 **[a change of intention while]**
 **receiving its blood and sprinkling its blood?**⁴⁰⁹
 **The Teaching states:**
-**“To *celebrate*” (*`asita;***⁴¹⁰ ****Dt. 16:1)—**
+**“To *celebrate*” (*`asita;***⁴¹⁰ **Dt. 16:1)—**
 **[to perform the rite with full mindfulness].**
 Is it possible that I should include [as disqualifications]
 roasting it and rinsing its innards [under a different name]?
@@ -25507,7 +25507,7 @@ footnotes:
 **an *appropriate* (*kasher*) month,**
 **neither too hot nor too cold!**
 **And so He says:**
-**“God houses the lonesome in a home, and liberates prisoners at the *right moment*” (*kosharot;***⁴¹⁴ ****Ps. 68:7).**⁴¹⁵
+**“God houses the lonesome in a home, and liberates prisoners at the *right moment*” (*kosharot;***⁴¹⁴ **Ps. 68:7).**⁴¹⁵
 
 footnotes:
 ⁴¹⁴ BDB renders kosharot as “prosperity.” My translation attempts to capture in English the assonance with kasher, which the midrashist surely has intended to exploit.
@@ -25568,7 +25568,7 @@ footnotes:
 **[a change of intention while]**
 **receiving its blood and sprinkling its blood?**⁴¹⁷
 **The Teaching states:**
-**“To *celebrate*” (*`asita;***⁴¹⁸ ****Dt. 16:1)—**
+**“To *celebrate*” (*`asita;***⁴¹⁸ **Dt. 16:1)—**
 **[to perform the rite with full mindfulness].**
 
 footnotes:
@@ -25940,7 +25940,7 @@ I would say: the Paschal lamb!
 **“If his sacrificial offering is a . . . *Voluntary-offering* . . .**
 **on the day of his sacrifice shall he eat it . ..**
 **but what remains of the sacrificial meat *by the third day***
-**shall be burnt in fire” (Lv. 7:16-17).**⁴³⁶**The phrase, *or a Voluntary-offering*,**
+**shall be burnt in fire” (Lv. 7:16-17).**⁴³⁶ **The phrase, *or a Voluntary-offering*,**
 **includes the Festival-offering (*khagigah*) that is brought with the Paschal lamb**
 **in the requirement to be eaten within two days.**
 **Well, then, how do I understand the phrase *till morning* (Dt. 16:4)?**
@@ -26514,7 +26514,7 @@ this teaches that
 **if he wishes to bring the offering**
 **from the Cattle-tithe, he may do so?**
 **The Teaching states:**
-**“As HASHEM your God has *blessed* you”** (Dt. 16:10). ****⁴⁶⁷
+**“As HASHEM your God has *blessed* you”** (Dt. 16:10). ⁴⁶⁷
 
 footnotes:
 ⁴⁶⁷ Cf. M. Men. 7:6, Pisqa’ 129.2 and H:447, Pisqa’ 137, n. 3 for a contrasting interpretation. I follow JN1:330.
@@ -26871,7 +26871,7 @@ footnotes:
 (דברים טז יד) **וְשָׂמַחְתָּ**, בְּכָל מִינֵי שְׂמָחוֹת.
 
 
-**Pisqa’ 141**⁴⁸¹
+**Pisqa’ 141** ⁴⁸¹
 1. “And you shall *rejoice*” (Dt. 16:14)—
 **with every type of**
 **[offering that occasions] joy.**
@@ -27012,7 +27012,7 @@ in the mandate to rejoice.
 
 
 Is it possible to say that
-I can include the *night* of the *last* Feast-day**in the rule of rejoicing?
+I can include the *night* of the *last* Feast-day in the rule of rejoicing?
 The Teaching states:
 “*Only*” (Dt. 16:15)—
 [excluding the night of the last Feast-day from the rule of rejoicing].
@@ -31503,7 +31503,7 @@ On this basis you teach:
 **If they reply: Even so!—**
 **he may accept the honor,**
 **for it is said:**
-**“This rule is applied to the unwitting killer”}**²¹⁴ ****(Dt. 19:4).
+**“This rule is applied to the unwitting killer”}**²¹⁴ (Dt. 19:4).
 
 footnotes:
 ²¹³ H:204-205; JN2:61-62.
@@ -32611,7 +32611,7 @@ But in fact, they stand before the All-Present!
 **And in this connection,**
 **He states:**
 **“Do not wonder why the old days were better than today,**
-**for such a question does not proceed from wisdom”** (Ecc. 7:10). ****²⁷⁵
+**for such a question does not proceed from wisdom”** (Ecc. 7:10). ²⁷⁵
 
 footnotes:
 ²⁷⁵ Cf. T. RH. 2:3. A virtually identical parallel to Pisqa’ 190.3 appears at Pisqa’ 153.2.
@@ -36187,7 +36187,7 @@ footnotes:
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/218:9](https://torahapp.org/share/book/Sifrei%20Devarim/r/218:9)
 
 
-**אֵינֶנּוּ שׁוֹמֵעַ בְּקוֹל אָבִיו וּבְקוֹל אִמּוֹ**, יָכוֹל אֲפִלּוּ אָמְרוּ לוֹ אָבִיו וְאִמּוֹ לְהַדְלִיק אֶת הַנֵּר וְלֹא הִדְלִיק? תַּלְמוּד לוֹמַר: **אֵינֶנּוּ שׁוֹמֵעַ** **אֵינֶנּוּ שׁוֹמֵעַ**, לִגְזֵרָה שָׁוָה: מָה **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר לְהַלָּן – זוֹלֵל וְסוֹבֵא, אַף **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר כָּאן – זוֹלֵל וְסוֹבֵא. וּמָה **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר לְהַלָּן – עַד שֶׁיִּגְנוֹב מִשֶּׁל אָבִיו וּמִשֶּׁל אִמּוֹ, אַף **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר כָּאן – עַד שֶׁיִּגְנוֹב מִשֶּׁל אָבִיו וּמִשֶּׁל אִמּוֹ.
+**אֵינֶנּוּ שׁוֹמֵעַ בְּקוֹל אָבִיו וּבְקוֹל אִמּוֹ**, יָכוֹל אֲפִלּוּ אָמְרוּ לוֹ אָבִיו וְאִמּוֹ לְהַדְלִיק אֶת הַנֵּר וְלֹא הִדְלִיק? תַּלְמוּד לוֹמַר: **אֵינֶנּוּ שׁוֹמֵעַ אֵינֶנּוּ שׁוֹמֵעַ**, לִגְזֵרָה שָׁוָה: מָה **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר לְהַלָּן – זוֹלֵל וְסוֹבֵא, אַף **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר כָּאן – זוֹלֵל וְסוֹבֵא. וּמָה **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר לְהַלָּן – עַד שֶׁיִּגְנוֹב מִשֶּׁל אָבִיו וּמִשֶּׁל אִמּוֹ, אַף **אֵינֶנּוּ שׁוֹמֵעַ** הָאָמוּר כָּאן – עַד שֶׁיִּגְנוֹב מִשֶּׁל אָבִיו וּמִשֶּׁל אִמּוֹ.
 
 
 4. “He *heeds neither* the voice of his father *nor* the voice of his mother” (Dt. 21:18)—
@@ -39840,7 +39840,7 @@ footnotes:
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/244:1](https://torahapp.org/share/book/Sifrei%20Devarim/r/244:1)
 
 
-(דברים כב כח) **כִּי יִמְצָא אִישׁ נַעֲרָה בְּתוּלָה**, נֶאֱמַר כָּאן בְּתוּלָה וְנֶאֱמַר בְּתוּלָה בַּמְפַתֶּה, מָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב אֶלָּא עַל בְּתוּלָה, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב אֶלָּא עַל בְּתוּלָה? אוֹ חִלּוּף, אִם מְפַתֶּה הַקַּל הֲרֵי הוּא חַיָּב עַל בְּתוּלָה וְעַל שֶׁאֵינָהּ בְּתוּלָה, אוֹנֵס חָמוּר אֵינוֹ דִין שֶׁיְּהֵא חַיָּב עַל הַבְּתוּלָה וְעַל שֶׁאֵינָהּ בְּתוּלָה? מַה תַּלְמוּד לוֹמַר בְּתוּלָה בָּאוֹנֵס? שֶׁיָּכוֹל לֹא יְהֵא נוֹתֵן לְאָבִיהָ אֲבָל יְהֵא נוֹתֵן לָהּ, תַּלְמוּד לוֹמַר: **בְּתוּלָה** פְּרָט לִבְעוּלָה. אֵין לִי אֶלָּא בְּעוּלָה, מֻכַּת עֵץ מִנַּיִן? תַּלְמוּד לוֹמַר: **בְּתוּלָה** פְּרָט לְמֻכַּת עֵץ. נֶאֱמַר כָּאן **אֲשֶׁר לֹא אֹרָשָׂה** וְנֶאֱמַר בַּמְפַתֶּה ״אֲשֶׁר לֹא אֹרָשָׂה״, מָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה? אוֹ חִלּוּף, מָה אִם מְפַתֶּה הַקַּל הֲרֵי הוּא חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה, אוֹנֵס חָמוּר אֵינוֹ דִין שֶׁיְּהֵא חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה? מַה תַּלְמוּד לוֹמַר **אֲשֶׁר לֹא אֹרָשָׂה** בָּאוֹנֵס? שֶׁיָּכוֹל לֹא יְהֵא נוֹתֵן לְאָבִיהָ אֲבָל יְהֵא נוֹתֵן לָהּ, תַּלְמוּד לוֹמַר: **אֲשֶׁר לֹא אֹרָשָׂה** **אֲשֶׁר לֹא אֹרָשָׂה** שְׁתֵּי פְעָמִים, שֶׁלֹּא יְהֵא נוֹתֵן לֹא לָהּ וְלֹא לְאָבִיהָ. נֶאֱמַר כָּאן **נַעֲרָה** וְלֹא נֶאֱמַר **נַעֲרָה** בַּמְפַתֶּה, מָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב אֶלָּא עַל הַנַּעֲרָה, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב אֶלָּא עַל הַנַּעֲרָה? אוֹ חִלּוּף, מָה מְפַתֶּה הַקַּל הֲרֵי הוּא חַיָּב עַל נַעֲרָה וְעַל שֶׁאֵינָהּ נַעֲרָה, אוֹנֵס חָמוּר אֵינוֹ דִין שֶׁיְּהֵא חַיָּב עַל נַעֲרָה וְעַל שֶׁאֵינָהּ נַעֲרָה? תַּלְמוּד לוֹמַר: **וְנָתַן לַאֲבִי הַנַּעֲרָה** וְלֹא לַאֲבִי הַבּוֹגֶרֶת. וַהֲלֹא דְבָרִים קַל וָחֹמֶר, וּמָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב עַל הַבּוֹגֶרֶת, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב עַל הַבּוֹגֶרֶת? לְהַחֲלִיף אֶת הַדִּין אִי אַתָּה יָכוֹל שֶׁהֲרֵי כְּבָר נֶאֱמַר **נַעֲרָה נַעֲרָה** שְׁתֵּי פְעָמִים.
+(דברים כב כח) **כִּי יִמְצָא אִישׁ נַעֲרָה בְּתוּלָה**, נֶאֱמַר כָּאן בְּתוּלָה וְנֶאֱמַר בְּתוּלָה בַּמְפַתֶּה, מָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב אֶלָּא עַל בְּתוּלָה, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב אֶלָּא עַל בְּתוּלָה? אוֹ חִלּוּף, אִם מְפַתֶּה הַקַּל הֲרֵי הוּא חַיָּב עַל בְּתוּלָה וְעַל שֶׁאֵינָהּ בְּתוּלָה, אוֹנֵס חָמוּר אֵינוֹ דִין שֶׁיְּהֵא חַיָּב עַל הַבְּתוּלָה וְעַל שֶׁאֵינָהּ בְּתוּלָה? מַה תַּלְמוּד לוֹמַר בְּתוּלָה בָּאוֹנֵס? שֶׁיָּכוֹל לֹא יְהֵא נוֹתֵן לְאָבִיהָ אֲבָל יְהֵא נוֹתֵן לָהּ, תַּלְמוּד לוֹמַר: **בְּתוּלָה** פְּרָט לִבְעוּלָה. אֵין לִי אֶלָּא בְּעוּלָה, מֻכַּת עֵץ מִנַּיִן? תַּלְמוּד לוֹמַר: **בְּתוּלָה** פְּרָט לְמֻכַּת עֵץ. נֶאֱמַר כָּאן **אֲשֶׁר לֹא אֹרָשָׂה** וְנֶאֱמַר בַּמְפַתֶּה ״אֲשֶׁר לֹא אֹרָשָׂה״, מָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה? אוֹ חִלּוּף, מָה אִם מְפַתֶּה הַקַּל הֲרֵי הוּא חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה, אוֹנֵס חָמוּר אֵינוֹ דִין שֶׁיְּהֵא חַיָּב עַל שֶׁנִּתְאָרְסָה וְנִתְגָּרְשָׁה? מַה תַּלְמוּד לוֹמַר **אֲשֶׁר לֹא אֹרָשָׂה** בָּאוֹנֵס? שֶׁיָּכוֹל לֹא יְהֵא נוֹתֵן לְאָבִיהָ אֲבָל יְהֵא נוֹתֵן לָהּ, תַּלְמוּד לוֹמַר: **אֲשֶׁר לֹא אֹרָשָׂה אֲשֶׁר לֹא אֹרָשָׂה** שְׁתֵּי פְעָמִים, שֶׁלֹּא יְהֵא נוֹתֵן לֹא לָהּ וְלֹא לְאָבִיהָ. נֶאֱמַר כָּאן **נַעֲרָה** וְלֹא נֶאֱמַר **נַעֲרָה** בַּמְפַתֶּה, מָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב אֶלָּא עַל הַנַּעֲרָה, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב אֶלָּא עַל הַנַּעֲרָה? אוֹ חִלּוּף, מָה מְפַתֶּה הַקַּל הֲרֵי הוּא חַיָּב עַל נַעֲרָה וְעַל שֶׁאֵינָהּ נַעֲרָה, אוֹנֵס חָמוּר אֵינוֹ דִין שֶׁיְּהֵא חַיָּב עַל נַעֲרָה וְעַל שֶׁאֵינָהּ נַעֲרָה? תַּלְמוּד לוֹמַר: **וְנָתַן לַאֲבִי הַנַּעֲרָה** וְלֹא לַאֲבִי הַבּוֹגֶרֶת. וַהֲלֹא דְבָרִים קַל וָחֹמֶר, וּמָה אוֹנֵס חָמוּר אֵינוֹ חַיָּב עַל הַבּוֹגֶרֶת, מְפַתֶּה הַקַּל אֵינוֹ דִין שֶׁלֹּא יְהֵא חַיָּב עַל הַבּוֹגֶרֶת? לְהַחֲלִיף אֶת הַדִּין אִי אַתָּה יָכוֹל שֶׁהֲרֵי כְּבָר נֶאֱמַר **נַעֲרָה נַעֲרָה** שְׁתֵּי פְעָמִים.
 
 
 **Pisqa’ 244**²¹⁴
@@ -40761,7 +40761,7 @@ footnotes:
 **doesn’t it follow logically that,**
 **in a context such as ours (i.e., Dt. 23:9),**
 **in which males are excluded for only three generations,**
-**we should we grant females immediate entry?**
+**we should we grant females immediate entry?** 
 **They replied to him:**
 **If this rule has been transmitted as tradition,**
 **we must consider it;**
@@ -41082,7 +41082,7 @@ footnotes:
 (דברים כג יד) **וְיָתֵד תִּהְיֶה לְךָ עַל אֲזֵנֶךָ**, אֵין אֲזֵנְךָ אֶלָּא מְקוֹם זֵינֶךָ.
 
 
-**“And you should pack a spike with *your gear*”**²⁷⁶ ****Dt. 23:14)—**
+**“And you should pack a spike with *your gear*”**²⁷⁶ **Dt. 23:14)—**
 **actually, *gear* implies a distinct *place* for *your weapons*.** ²⁷⁷
 
 footnotes:
@@ -42335,7 +42335,7 @@ On this basis:
 **A man should not divorce his wife**
 **unless he finds her lewd,**
 **as it is stated:**
-**“And he found in her a *lewd* thing” (`*ervat davar;*** ³⁴⁶ ****Dt. 24:1).**
+**“And he found in her a *lewd* thing” (`*ervat davar;*** ³⁴⁶ **Dt. 24:1).**
 **But the circle of Hillel say: Even if she burned his dinner,**
 **as it is stated:**
 **“And he found in her a lewd *thing*” (Dt. 24:1).**³⁴⁷
@@ -42351,7 +42351,7 @@ footnotes:
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/269:2](https://torahapp.org/share/book/Sifrei%20Devarim/r/269:2)
 
 
-אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: אִם נֶאֱמַר **דָּבָר** לָמָּה נֶאֱמַר **עֶרְוַת**, וְאִם נֶאֱמַר **עֶרְוַת** לָמָּה נֶאֱמַר **דָּבָר**? שֶׁאִם נֶאֱמַר **דָּבָר** וְלֹא נֶאֱמַר **עֶרְוַת**, הָיִיתִי אוֹמֵר הַיּוֹצְאָה מִפְּנֵי דָבָר תְּהֵא מֻתֶּרֶת לְהִנָּשֵׂא, וְהַיּוֹצֵאָה מִפְּנֵי עֶרְוָה לֹא תְהֵא מֻתֶּרֶת לְהִנָּשֵׂא, וְאַל תִּתְמַהּ, אִם נֶאֶסְרָה מִן הַמֻּתָּר לָהּ לֹא תְהֵא אֲסוּרָה מִן הָאָסוּר לָהּ, תַּלְמוּד לוֹמַר: **עֶרְוַת** **וְיָצְאָה מִבֵּיתוֹ וְהָלְכָה וְהָיְתָה לְאִישׁ אַחֵר**. וְאִם נֶאֱמַר **עֶרְוַת** וְלֹא נֶאֱמַר **דָּבָר**, הָיִיתִי אוֹמֵר מִפְּנֵי עֶרְוָה תֵּצֵא, מִפְּנֵי דָבָר לֹא תֵּצֵא, תַּלְמוּד לוֹמַר: **דָּבָר** **וְיָצְאָה מִבֵּיתוֹ**.
+אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: אִם נֶאֱמַר **דָּבָר** לָמָּה נֶאֱמַר **עֶרְוַת**, וְאִם נֶאֱמַר **עֶרְוַת** לָמָּה נֶאֱמַר **דָּבָר**? שֶׁאִם נֶאֱמַר **דָּבָר** וְלֹא נֶאֱמַר **עֶרְוַת**, הָיִיתִי אוֹמֵר הַיּוֹצְאָה מִפְּנֵי דָבָר תְּהֵא מֻתֶּרֶת לְהִנָּשֵׂא, וְהַיּוֹצֵאָה מִפְּנֵי עֶרְוָה לֹא תְהֵא מֻתֶּרֶת לְהִנָּשֵׂא, וְאַל תִּתְמַהּ, אִם נֶאֶסְרָה מִן הַמֻּתָּר לָהּ לֹא תְהֵא אֲסוּרָה מִן הָאָסוּר לָהּ, תַּלְמוּד לוֹמַר: **עֶרְוַת וְיָצְאָה מִבֵּיתוֹ וְהָלְכָה וְהָיְתָה לְאִישׁ אַחֵר**. וְאִם נֶאֱמַר **עֶרְוַת** וְלֹא נֶאֱמַר **דָּבָר**, הָיִיתִי אוֹמֵר מִפְּנֵי עֶרְוָה תֵּצֵא, מִפְּנֵי דָבָר לֹא תֵּצֵא, תַּלְמוּד לוֹמַר: **דָּבָר וְיָצְאָה מִבֵּיתוֹ**.
 
 
 2. Said the circle of Hillel
@@ -44004,7 +44004,7 @@ and thus bring her name into disrepute.
 (דברים כד יט) **כִּי תִקְצֹר קְצִירְךָ**, פְּרָט לְשֶׁקְּצָרוּהוּ לִיסְטִים וְקִרְסְמוּהוּ נְמָלִים וּשְׁבָרַתּוּ הָרוּחַ אוֹ בְהֵמָה.
 
 
-**Pisqa’ 282**⁴⁰⁰
+**Pisqa’ 282** ⁴⁰⁰
 1. “When you are *reaping your* harvest in *your* field” (Dt. 24:19).
 **[This verse] excludes**
 **crops harvested by field-robbers,**
@@ -45363,7 +45363,7 @@ but not the name of his *father’s* [dead] brother.
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/289:4](https://torahapp.org/share/book/Sifrei%20Devarim/r/289:4)
 
 
-**הַמֵּת**, לְפִי שֶׁאָמַרְנוּ לְהַלָּן אֵשֶׁת אֶחָד מִתְיַבֶּמֶת וְלֹא אֵשֶׁת שְׁנַיִם, מִנַּיִן מֵת רִאשׁוֹן יְיַבֵּם שֵׁנִי, מֵת שֵׁנִי יְיַבֵּם שְׁלִישִׁי, תַּלְמוּד לוֹמַר: **הַמֵּת** **הַמֵּת** רִבָּה.
+**הַמֵּת**, לְפִי שֶׁאָמַרְנוּ לְהַלָּן אֵשֶׁת אֶחָד מִתְיַבֶּמֶת וְלֹא אֵשֶׁת שְׁנַיִם, מִנַּיִן מֵת רִאשׁוֹן יְיַבֵּם שֵׁנִי, מֵת שֵׁנִי יְיַבֵּם שְׁלִישִׁי, תַּלְמוּד לוֹמַר: **הַמֵּת הַמֵּת** רִבָּה.
 
 
 “His dead *brother*” (Dt. 25:6)—
@@ -45439,7 +45439,7 @@ to her [remarriage].
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/289:7](https://torahapp.org/share/book/Sifrei%20Devarim/r/289:7)
 
 
-**לָקַחַת אֶת יְבִמְתּוֹ**, מָה אֲנִי צָרִיךְ? מִפְּנֵי שֶׁנֶּאֱמַר ״וְהָיָה הַבְּכוֹר אֲשֶׁר תֵּלֵד״, יָכוֹל שֶׁאֲנִי מוֹצִיא עֲקָרָה וּזְקֵנָה וּקְטַנָּה שֶׁאֵינָן רְאוּיוֹת לֵילֵד, תַּלְמוּד לוֹמַר: **יְבִמְתּוֹ** **יְבִמְתּוֹ** רִבָּה.
+**לָקַחַת אֶת יְבִמְתּוֹ**, מָה אֲנִי צָרִיךְ? מִפְּנֵי שֶׁנֶּאֱמַר ״וְהָיָה הַבְּכוֹר אֲשֶׁר תֵּלֵד״, יָכוֹל שֶׁאֲנִי מוֹצִיא עֲקָרָה וּזְקֵנָה וּקְטַנָּה שֶׁאֵינָן רְאוּיוֹת לֵילֵד, תַּלְמוּד לוֹמַר: **יְבִמְתּוֹ יְבִמְתּוֹ** רִבָּה.
 
 
 4. “To take his *childless* sister-in-law” (Dt. 25:7).
@@ -45743,7 +45743,7 @@ here, *response* **(**Dt. 25:9) is specified,
 and elsewhere, response (Dt. 27:15) is specified.
 Just as response mentioned elsewhere
 refers to response in the sacral tongue (Dt. 27:15),
-so, too, response ****mentioned here
+so, too, response mentioned here
 **refers to response in the sacral tongue.**⁴⁸¹
 
 footnotes:
@@ -45815,7 +45815,7 @@ excludes a court of proselytes from presiding.
 [https://torahapp.org/share/book/Sifrei%20Devarim/r/291:9](https://torahapp.org/share/book/Sifrei%20Devarim/r/291:9)
 
 
-**בֵּית חֲלוּץ הַנָּעַל**, מִצְוָה בַּדַּיָּנִים וְלֹא מִצְוָה בַּתַּלְמִידִים. רַבִּי יְהוּדָה אוֹמֵר: מִצְוָה עַל כָּל הָעוֹמְדִים שָׁם לוֹמַר: **חֲלוּץ הַנָּעַל** **חֲלוּץ הַנָּעַל**. אָמַר רַבִּי יְהוּדָה: פַּעַם אַחַת הָיִינוּ יוֹשְׁבִים לִפְנֵי רַבִּי טַרְפוֹן, וְאָמַר לָנוּ: עֲנוּ כֻּלְּכֶם וְאִמְרוּ: **חֲלוּץ הַנָּעַל** **חֲלוּץ הַנָּעַל**.
+**בֵּית חֲלוּץ הַנָּעַל**, מִצְוָה בַּדַּיָּנִים וְלֹא מִצְוָה בַּתַּלְמִידִים. רַבִּי יְהוּדָה אוֹמֵר: מִצְוָה עַל כָּל הָעוֹמְדִים שָׁם לוֹמַר: **חֲלוּץ הַנָּעַל חֲלוּץ הַנָּעַל**. אָמַר רַבִּי יְהוּדָה: פַּעַם אַחַת הָיִינוּ יוֹשְׁבִים לִפְנֵי רַבִּי טַרְפוֹן, וְאָמַר לָנוּ: עֲנוּ כֻּלְּכֶם וְאִמְרוּ: **חֲלוּץ הַנָּעַל חֲלוּץ הַנָּעַל**.
 
 
 **“The House-of-Loose-Shoes” (Dt. 25:10)—**
@@ -46659,7 +46659,7 @@ The Teaching states:
 declamation is restricted to
 times of rejoicing [such as harvest-time].
 You might conceivably say:
-**From the Closure-festival**¹² ****[in early summer]**
+**From the Closure-festival**¹² **[in early summer]**
 **until the Festival**¹³ **[of Huts in the autumn]**
 **one brings the First-fruits**
 **and declaims [the Torah’s confession].**
@@ -47913,7 +47913,7 @@ footnotes:
 **so that I can *take my leave***⁴
 **from them in peace!**
 **And, in this vein, He says:**
-**“One who shall *go out***⁵ ****before them [in war],**
+**“One who shall *go out***⁵ **before them [in war],**
 **and who shall come in before them [in war]”**⁶ **(Nu. 27:17).**
 **And He says:**
 **“Then HASHEM said to Moses:**
@@ -48615,7 +48615,7 @@ Neither load-bearing nor long journeys for me today!
 **saying: I will arise and flood the world?**
 **Rather, all is in accord with what has been said:**
 **“When I made the breakers My limit for it**
-**and set up its barriers and inlets”** (Job 38:10). ****¹
+**and set up its barriers and inlets”** (Job 38:10). ¹
 And, moreover:
 “I said: Up to here you may come, but no farther!
 Here your surging waves will stop!” (Job 38:11)
@@ -50315,7 +50315,7 @@ as it is, indeed, stated:
 “From out of them shall come *the cornerstone*, from out of them the tent-peg” (Zekh. 10:4).
 **R. Judah says:**
 **[“He *firmly grounded you*”**⁷⁰ **(Dt. 32:6)—]**
-**this implies that He made you full of *interior conduits****.*⁷¹
+**this implies that He made you full of *interior conduits***.⁷¹
 R. Shimon b. Judah says:
 [“He *firmly* grounded you,”]
 implies that He placed you on a *firm* foundation.
@@ -54303,7 +54303,7 @@ in his *humility* (*qotno*), he remained *David*.
 (דברים לב מו) **וַיֹּאמֶר אֲלֵיהֶם שִׂימוּ לְבַבְכֶם לְכָל הַדְּבָרִים אֲשֶׁר אָנֹכִי מֵעִיד בָּכֶם הַיּוֹם**, צָרִיךְ אָדָם לִהְיוֹת לִבּוֹ וְעֵינָיו וְאָזְנָיו מְכֻוָּנִים לְדִבְרֵי תוֹרָה. וְכֵן הוּא אוֹמֵר (יחזקאל מ ד): ״בֶּן אָדָם רְאֵה בְעֵינֶיךָ וּבְאָזְנֶיךָ שְׁמָע אֶל אֲשֶׁר אֲנִי דֹּבֵר אֵלֶיךָ, וְשִׂים לִבְּךָ אֶל מְבוֹא הַבָּיִת״. קַל וָחֹמֶר, וּמַה בֵּית הַמִּקְדָּשׁ שֶׁנִּרְאֶה בְעֵינַיִם וְנִמְדַּד בְּיָד צָרִיךְ אָדָם שֶׁיְּהוּ לִבּוֹ וְעֵינָיו וְאָזְנָיו מְכֻוָּנִים, דִּבְרֵי תוֹרָה שֶׁהֵם כַּהֲרָרִים הַתְּלוּיִים בִּשְׂעָרָה עַל אַחַת כַּמָּה וְכַמָּה.
 
 
-**Pisqa’ 335**¹⁹⁸
+**Pisqa’ 335** ¹⁹⁸
 1. “Then God said:
 Take to *heart all* of *the matters* with which I have charged you today—
 that you must command your sons to *preserve* and to *observe* all
@@ -58236,7 +58236,7 @@ footnotes:
 **Israel says:**
 **“*Who is like You* among the gods, HASHEM” (Ex. 15:11)?**
 **And the Spirit of the Holy One responds:**
-**“Fortunate are you, Israel! *Who is like you*?” (Dt. 33:29).**
+**“Fortunate are you, Israel! *Who is like you*?” (Dt. 33:29).** 
 **Israel says:**
 **“Listen, Israel! HASHEM is our God, HASHEM is One!” (Dt. 6:4),**
 **and the Spirit of the Holy One responds:**
@@ -59024,7 +59024,7 @@ footnotes:
 **or a field sown with barley**
 **is clearly visible as such—**
 **so did He show him the entire world**
-**in the Valley of Jericho.**¹³⁹****
+**in the Valley of Jericho.**¹³⁹
 
 footnotes:
 ¹³⁹ Cf. ibid.

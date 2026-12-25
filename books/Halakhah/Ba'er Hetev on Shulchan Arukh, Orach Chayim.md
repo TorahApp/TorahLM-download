@@ -168,7 +168,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/2:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/2:4)
 
 
-**בקומה** **זקופה.** אפי' פחות מד' אמות ב"ח ט"ז ומ"א והמחבר יד אהרן כתב דמאחר דמן הגמרא נראה דבתוך ד' אמות מותר איך יחמיר רבינו אפי' בתוך ד"א והט"ז ס"ק ד' כ' דרבינו לא היה גורס בגמ' ד"א ע"ש וליתא שהרי כ' רבינו ברמזים בפ"ק דקידושין אסור לילך ד"א בקומה זקופה ובגילוי הראש. הרי שהי' גורס ד"א. ועיין ברמזים פרק כיצד מברכין דלא כתב שם ארבע אמות ודוק. ועיין מ"ש הפוסקים דגילוי הראש הוא מדת חסידות וליכא איסורא ע"ש וצ"ע דהרי רבינו ברמזים כלל ותני קומה זקופה וגילוי הראש ובכלהו תני אסור. יד אהרן:
+**בקומה זקופה.** אפי' פחות מד' אמות ב"ח ט"ז ומ"א והמחבר יד אהרן כתב דמאחר דמן הגמרא נראה דבתוך ד' אמות מותר איך יחמיר רבינו אפי' בתוך ד"א והט"ז ס"ק ד' כ' דרבינו לא היה גורס בגמ' ד"א ע"ש וליתא שהרי כ' רבינו ברמזים בפ"ק דקידושין אסור לילך ד"א בקומה זקופה ובגילוי הראש. הרי שהי' גורס ד"א. ועיין ברמזים פרק כיצד מברכין דלא כתב שם ארבע אמות ודוק. ועיין מ"ש הפוסקים דגילוי הראש הוא מדת חסידות וליכא איסורא ע"ש וצ"ע דהרי רבינו ברמזים כלל ותני קומה זקופה וגילוי הראש ובכלהו תני אסור. יד אהרן:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 2:5
@@ -323,7 +323,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/3:16](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/3:16)
 
 
-**בל** **תשקצו.** ובקטנים משום בל תשקצו ומשום שלא יהא עקר ויזהר מאד בקינוחו כי צואה בפי הטבעת מעכבת התפלה ויש לרחוץ במים כמ"ש ומצואתו לא רחץ. סידור האר"י ז"ל:
+**בל תשקצו.** ובקטנים משום בל תשקצו ומשום שלא יהא עקר ויזהר מאד בקינוחו כי צואה בפי הטבעת מעכבת התפלה ויש לרחוץ במים כמ"ש ומצואתו לא רחץ. סידור האר"י ז"ל:
 
 
 
@@ -486,7 +486,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/4:20](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/4:20)
 
 
-**מבית** **הכסא.** ירחוץ תיכף כמו בשחרית. סדה"י:
+**מבית הכסא.** ירחוץ תיכף כמו בשחרית. סדה"י:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 4:21
@@ -762,7 +762,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:12](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/8:12)
 
 
-**ואם** **מפסיק ביניהם.** פירוש אם שח ביניהם. ודוקא שלא לצורך לבשה אבל אם אמר תנו לי בגד ללבוש וכה"ג שהוא צורך לבישה אין צריך לחזור ולברך. ע"ת ועמ"א:
+**ואם מפסיק ביניהם.** פירוש אם שח ביניהם. ודוקא שלא לצורך לבשה אבל אם אמר תנו לי בגד ללבוש וכה"ג שהוא צורך לבישה אין צריך לחזור ולברך. ע"ת ועמ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 8:13
@@ -984,7 +984,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:13](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/10:13)
 
 
-**ב'** **לפניהם.** ואיזה אנשים מקפלין חלק אחד מהטלית מאוד עד שנעשה דק ואינו מכסה כלל רק הצואר וכוונתם שיהיו ב' ציצית לאחוריהם אין זה מן המובחר דא"כ אין כאן כיסוי גוף אלא כיסוי ראש ויותר טוב כמנהג התוגרמים שהיד מפסקת בחצי הטלית באופן שמב' הצדדים יהיה אחד מהציצית לפניו וחלק לאחוריו ט"ז. ובתשובת בית יעקב סימן צ"ב לא כ"כ ע"ש:
+**ב' לפניהם.** ואיזה אנשים מקפלין חלק אחד מהטלית מאוד עד שנעשה דק ואינו מכסה כלל רק הצואר וכוונתם שיהיו ב' ציצית לאחוריהם אין זה מן המובחר דא"כ אין כאן כיסוי גוף אלא כיסוי ראש ויותר טוב כמנהג התוגרמים שהיד מפסקת בחצי הטלית באופן שמב' הצדדים יהיה אחד מהציצית לפניו וחלק לאחוריו ט"ז. ובתשובת בית יעקב סימן צ"ב לא כ"כ ע"ש:
 
 
 
@@ -1179,7 +1179,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/11:24](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/11:24)
 
 
-**ובשני** **ט'.** ובכוונות כ' בשני ח' וכ"כ של"ה מ"א ט"ז דז' וח' הוא שם של י"ה ואח"כ י"א הוא בצירוף שם של הוי"ה. ואח"כ י"ג גימטריא אחד וזהו ה' אחד ובציצית של ר' שלמה מלכו היה באויר ראשון י' כריכות ואחר כך ה' וכו' כשם הוי"ה מ"א ועיין בשכנה"ג בהגהת ב"י. (ועיין במ"א ובלבוש בענין הכריכות):
+**ובשני ט'.** ובכוונות כ' בשני ח' וכ"כ של"ה מ"א ט"ז דז' וח' הוא שם של י"ה ואח"כ י"א הוא בצירוף שם של הוי"ה. ואח"כ י"ג גימטריא אחד וזהו ה' אחד ובציצית של ר' שלמה מלכו היה באויר ראשון י' כריכות ואחר כך ה' וכו' כשם הוי"ה מ"א ועיין בשכנה"ג בהגהת ב"י. (ועיין במ"א ובלבוש בענין הכריכות):
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 11:25
@@ -1222,7 +1222,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/12:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/12:3)
 
 
-**שנפסק** **כולו.** כלומר שבשני ראשים לא נשתייר כדי עניבה אפי' ע"י צירוף אז ודאי פסול. ואם נשאר בשניהם כדי עניבה ע"י צירוף יש להסתפק אם פסול מ"א. וכתב ט"ז ע"כ ראוי לכל ירא שמים שיעיין בשעת בדיקה גם בתחלה מוצאם של הציצית מן הנקב ולמטה שאם יש שם קרע ודאי הוי נפסק כולו. שאלה חוט הציצית שנפסק וחזר וקשרו מהו אם מועיל מה שנעשה חוט שלם ע"י קשירה. פסק הט"ז דאם היה כן בשעת עשיית הציצית שהיה קצר באופן שנפסל לא מהני מה שחזר אחר כך וקשרו דהוי תעשה ולמ"ה. אבל אם היה כשר בשעת העשיה ואח"כ נפסק ונפסל כשר אם חזרו וקשרו וה"ה אם קודם שעשה הציצית נפסק חוט אחד וקשרו ואח"כ עשה ממנו ציצית דכשר ע"ש וכ"כ המ"א סי' ט"ו ס"ק א':
+**שנפסק כולו.** כלומר שבשני ראשים לא נשתייר כדי עניבה אפי' ע"י צירוף אז ודאי פסול. ואם נשאר בשניהם כדי עניבה ע"י צירוף יש להסתפק אם פסול מ"א. וכתב ט"ז ע"כ ראוי לכל ירא שמים שיעיין בשעת בדיקה גם בתחלה מוצאם של הציצית מן הנקב ולמטה שאם יש שם קרע ודאי הוי נפסק כולו. שאלה חוט הציצית שנפסק וחזר וקשרו מהו אם מועיל מה שנעשה חוט שלם ע"י קשירה. פסק הט"ז דאם היה כן בשעת עשיית הציצית שהיה קצר באופן שנפסל לא מהני מה שחזר אחר כך וקשרו דהוי תעשה ולמ"ה. אבל אם היה כשר בשעת העשיה ואח"כ נפסק ונפסל כשר אם חזרו וקשרו וה"ה אם קודם שעשה הציצית נפסק חוט אחד וקשרו ואח"כ עשה ממנו ציצית דכשר ע"ש וכ"כ המ"א סי' ט"ו ס"ק א':
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 12:4
@@ -1230,7 +1230,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/12:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/12:4)
 
 
-**שני** **ראשים.** ר"ל ולא נשתייר כדי עניבה ואם נשאר בשניהם כדי עניבה ע"י צירוף כתבתי בס"ק ג' דיש להסתפק אע"ג דיש ס"ס ספק אם הם ב' חוטין או אחד ואת"ל אחד שמא מצטרפין אפ"ה לא מהני. בני חייא ולבוש וע"ת ועיין בתשו' בית יעקב סי' ס"ו:
+**שני ראשים.** ר"ל ולא נשתייר כדי עניבה ואם נשאר בשניהם כדי עניבה ע"י צירוף כתבתי בס"ק ג' דיש להסתפק אע"ג דיש ס"ס ספק אם הם ב' חוטין או אחד ואת"ל אחד שמא מצטרפין אפ"ה לא מהני. בני חייא ולבוש וע"ת ועיין בתשו' בית יעקב סי' ס"ו:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 12:5
@@ -1281,7 +1281,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/13:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/13:4)
 
 
-**על** **כתיפיו.** שלא כדרך לבישתו בחול דאז לא הוי מלבוש אלא משוי. עיין סי' ס"א:
+**על כתיפיו.** שלא כדרך לבישתו בחול דאז לא הוי מלבוש אלא משוי. עיין סי' ס"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 13:5
@@ -1356,7 +1356,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:4)
 
 
-**על** **הרמב"ם שמכשיר.** פי' שהרמב"ם ס"ל אע"ג דבעי טוייה לשמה מ"מ התלייה בבגד לא בעי לשמה ויליף לה מדכתיב בני ישראל לאפוקי נכרים ש"מ דישראל בלא כוונה כשר עיין ב"י מ"ש. והט"ז סק"ב עשה עצמו כאילו לא ידע את יוסף ותירץ מנפשיה מה שתירץ הב"י ע"ש וא"ל יתירם מבגד ויחזור ויתנם בכוונה בבגד די"ל דמיירי בשבת א"נ שנפסק א' מראשיו ואם יתירם יהא אסור ליתנם בבגד כמש"ל סי' י"ב ס"ק ב':
+**על הרמב"ם שמכשיר.** פי' שהרמב"ם ס"ל אע"ג דבעי טוייה לשמה מ"מ התלייה בבגד לא בעי לשמה ויליף לה מדכתיב בני ישראל לאפוקי נכרים ש"מ דישראל בלא כוונה כשר עיין ב"י מ"ש. והט"ז סק"ב עשה עצמו כאילו לא ידע את יוסף ותירץ מנפשיה מה שתירץ הב"י ע"ש וא"ל יתירם מבגד ויחזור ויתנם בכוונה בבגד די"ל דמיירי בשבת א"נ שנפסק א' מראשיו ואם יתירם יהא אסור ליתנם בבגד כמש"ל סי' י"ב ס"ק ב':
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 14:5
@@ -1364,7 +1364,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/14:5)
 
 
-**בה** **ציצית.** ואם הטיל בה ציצית כתבו תוס' והרא"ש דהמברך לא הפסיד כמו נשים המברכות על מ"ע שהז"ג. מ"א:
+**בה ציצית.** ואם הטיל בה ציצית כתבו תוס' והרא"ש דהמברך לא הפסיד כמו נשים המברכות על מ"ע שהז"ג. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 14:6
@@ -1794,7 +1794,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/24:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/24:4)
 
 
-**הזהיר במצות** **ציצית.** ויזהר לעשות טלית נאה משום זה אלי ואנוהו. ועיין בזוהר שלח לך דהקורא ק"ש בלא ציצית מעיד עדות שקר בעצמו. מ"א בתשו' הרדב"ז ח"ד סי' מ"ה אוסר לרקום פסוקים של תורה בטלית. והמחבר לקט הקמח כתב הראיתי פנים להתיר ע"ש:
+**הזהיר במצות ציצית.** ויזהר לעשות טלית נאה משום זה אלי ואנוהו. ועיין בזוהר שלח לך דהקורא ק"ש בלא ציצית מעיד עדות שקר בעצמו. מ"א בתשו' הרדב"ז ח"ד סי' מ"ה אוסר לרקום פסוקים של תורה בטלית. והמחבר לקט הקמח כתב הראיתי פנים להתיר ע"ש:
 
 
 
@@ -1869,7 +1869,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:9](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:9)
 
 
-**על** **מצות.** וצריך למשמש על של יד כשאומר שנית להניח. ט"ז:
+**על מצות.** וצריך למשמש על של יד כשאומר שנית להניח. ט"ז:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 25:10
@@ -1877,7 +1877,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:10](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:10)
 
 
-**לצורך** **תפילין.** ולכתחלה אסור. מיהו אי לא סגי בלא"ה מותר להסיח. מ"א:
+**לצורך תפילין.** ולכתחלה אסור. מיהו אי לא סגי בלא"ה מותר להסיח. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 25:11
@@ -1957,7 +1957,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:20](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:20)
 
 
-**ג'** **קדושות.** ט"ס הוא וצ"ל ג' קדישים וד' קדושות. וארבע קדושות הם. ברכו את ה' חדא. וקדושה שפה ברורה שניה. וקדושת העמידה וקדושת ובא לציון. ובמקומות שאומרים קדיש יתום אחר עלינו המה ג"כ ארבע קדישים עיין במט"מ. ובשל"ה ובע"ת:
+**ג' קדושות.** ט"ס הוא וצ"ל ג' קדישים וד' קדושות. וארבע קדושות הם. ברכו את ה' חדא. וקדושה שפה ברורה שניה. וקדושת העמידה וקדושת ובא לציון. ובמקומות שאומרים קדיש יתום אחר עלינו המה ג"כ ארבע קדישים עיין במט"מ. ובשל"ה ובע"ת:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 25:21
@@ -1981,7 +1981,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:23](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:23)
 
 
-**קדושת** **כתר.** פי' במקום שאנו אומרים נקדש במוסף אומרים בקצת מדינות כתר יתנו לך לכן אין ראוי להיות כתר של תפילין עליו. וכתב ט"ז דהנוהג כן שאינו חולץ במוסף אין לו עליו תלונה מאחר שאין אנו אומרים קדושת כתר יתנו לך. ושמעתי בשם גדול אחד שלא היה חולצם במוסף ע"ש:
+**קדושת כתר.** פי' במקום שאנו אומרים נקדש במוסף אומרים בקצת מדינות כתר יתנו לך לכן אין ראוי להיות כתר של תפילין עליו. וכתב ט"ז דהנוהג כן שאינו חולץ במוסף אין לו עליו תלונה מאחר שאין אנו אומרים קדושת כתר יתנו לך. ושמעתי בשם גדול אחד שלא היה חולצם במוסף ע"ש:
 
 
 
@@ -2418,7 +2418,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:15](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:15)
 
 
-**סימן** **רע"א.** דיכולין לחזור ולתקנו ע"ש ס"ק א' מש"ש:
+**סימן רע"א.** דיכולין לחזור ולתקנו ע"ש ס"ק א' מש"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 32:16
@@ -2490,7 +2490,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:24](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:24)
 
 
-**ונפסק** **בו.** להב"ח שכתבתי בס"ק כ"א אין חילוק בין נפסק בנקב בין נפסק שלא על ידי נקב אלא כשנראה הגויל החלק באמצע האות לא מכשרינן על ידי תינוק אא"כ שנכתב מתחלה כתיקונו ואח"כ נפסק האות אבל אם נכתב כך מתחלה לא מהני תינוק אע"ג דליכא נקב ולהט"ז צריך לומר דכאן איירי דוקא דנפסק ע"י נקב דאז יש חילוק הזה הואיל ואין מוקפת גויל. כי זהו לשון הב"י וא"ת והיכא מכשרינן באיפסק שום אות בנוקבא והא אמרינן בהקומץ כל אות שאין גויל מוקף לה מד' רוחותיה פסול וי"ל דהא דמכשרינן היינו דוקא בשנפסק אחר שנכתב דכיון דכשנכתבה היתה כשרה שהיה מקיפה גויל מד' רוחותיה אבל כשבתחלת הכתיבה היה שם נקב ונפסקה בו אע"פ שיש בו שיעור אות פסולה משום דמעולם לא הוקפה גויל ע"ש ובט"ז ודו"ק כתב בתשו' הר"י הלוי אם יש שריטה דקה בתוך האות ואינו עובר מעבר לגויל כשר כיון שאינו נראה אות חלוקה לב' עיין מטה יוסף ח"א סי' א':
+**ונפסק בו.** להב"ח שכתבתי בס"ק כ"א אין חילוק בין נפסק בנקב בין נפסק שלא על ידי נקב אלא כשנראה הגויל החלק באמצע האות לא מכשרינן על ידי תינוק אא"כ שנכתב מתחלה כתיקונו ואח"כ נפסק האות אבל אם נכתב כך מתחלה לא מהני תינוק אע"ג דליכא נקב ולהט"ז צריך לומר דכאן איירי דוקא דנפסק ע"י נקב דאז יש חילוק הזה הואיל ואין מוקפת גויל. כי זהו לשון הב"י וא"ת והיכא מכשרינן באיפסק שום אות בנוקבא והא אמרינן בהקומץ כל אות שאין גויל מוקף לה מד' רוחותיה פסול וי"ל דהא דמכשרינן היינו דוקא בשנפסק אחר שנכתב דכיון דכשנכתבה היתה כשרה שהיה מקיפה גויל מד' רוחותיה אבל כשבתחלת הכתיבה היה שם נקב ונפסקה בו אע"פ שיש בו שיעור אות פסולה משום דמעולם לא הוקפה גויל ע"ש ובט"ז ודו"ק כתב בתשו' הר"י הלוי אם יש שריטה דקה בתוך האות ואינו עובר מעבר לגויל כשר כיון שאינו נראה אות חלוקה לב' עיין מטה יוסף ח"א סי' א':
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 32:25
@@ -2626,7 +2626,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:41](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:41)
 
 
-**יכול** **להפרידם.** מעשה שהי' רגל הנו"ן פשוטה דבוק לגגה של ה"א המכוונת תחתיה והיתה הה"א מעיקר שם הנכבד והנורא יש להכשיר בשעת הדחק ע"י גרירת קצת רגל הנו"ן ובלבד שלא יגע הסכין באותה נקודה אחרונה המדובקת אות הנו"ן עם הה"א הקדושה. שיורי כנה"ג:
+**יכול להפרידם.** מעשה שהי' רגל הנו"ן פשוטה דבוק לגגה של ה"א המכוונת תחתיה והיתה הה"א מעיקר שם הנכבד והנורא יש להכשיר בשעת הדחק ע"י גרירת קצת רגל הנו"ן ובלבד שלא יגע הסכין באותה נקודה אחרונה המדובקת אות הנו"ן עם הה"א הקדושה. שיורי כנה"ג:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 32:42
@@ -2634,7 +2634,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:42](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/32:42)
 
 
-**שנמחקו** **קצת.** אבל אם בתחילת הכתיבה לא היה הדיו שחור אלא דומה ללבן שהוכהה מראיתו או לאודם וצריך להעביר עליו קולמוס הוי שלא כסדרן. מ"א:
+**שנמחקו קצת.** אבל אם בתחילת הכתיבה לא היה הדיו שחור אלא דומה ללבן שהוכהה מראיתו או לאודם וצריך להעביר עליו קולמוס הוי שלא כסדרן. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 32:43
@@ -3129,7 +3129,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/38:7](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/38:7)
 
 
-**חתן** **ושושביניו.** בתשוב' רמ"א סי' קל"ב כתב דחתן בזמן הזה חייב בתפלה ובתפילין וכן נתפשט המנהג בזמן הזה בארצות אלו דחתן וכל בני חופה קוריו ומתפללין וכ' המ"א ול"נ המקיל לא הפסיד אם החתן מיסב אצלם ע"ש ובכנה"ג:
+**חתן ושושביניו.** בתשוב' רמ"א סי' קל"ב כתב דחתן בזמן הזה חייב בתפלה ובתפילין וכן נתפשט המנהג בזמן הזה בארצות אלו דחתן וכל בני חופה קוריו ומתפללין וכ' המ"א ול"נ המקיל לא הפסיד אם החתן מיסב אצלם ע"ש ובכנה"ג:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 38:8
@@ -4286,7 +4286,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/53:35](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/53:35)
 
 
-**בשירי** **העכו"ם.** ר"ל בניגון שמנגן בו לע"א מ"א בשם ת"ה. וב"ח בתשובה ס"ס קכ"ז כ' דוקא ניגון שמיוחד בבית ע"ז. כ' רש"ל בתשובה סי' כ' ש"ץ שהיה שוחט ונמצא שמכר טרפה בחזקת כשרה בשוגג או שהיה מנקר ונמצא אחריו חלב אע"פ שמעבירין אותו מאומנתו אין מסלקין אותו מש"ץ וע"ל ס"ק ז' מה שכתבתי בשם משפטי צדק ח"ב סי' ע"ה וכתב כנה"ג דמהרש"ל מודה דאין למנותו לכתחלה. מי שהלך בערכאות של גוים אין ראוי להיות ש"ץ בראש השנה ויום כיפור אא"כ עשה תשובה תורת אמת סי' קנ"ז. קהל שחלקו תפלת ר"ה ויה"כ כנהוג. אם חלה אחד מהם ולא יוכל להתפלל אינו רשאי להעמיד איש אחר במקומו וביד הקהל דוקא להעמידו תשובת שער אפרים סי' ל"א ועיין בתשובת כנסת יחזקאל סי' י"ג. ראובן שהיה מוחזק להתפלל תדיר בימים נוראים ואח"כ נתאלמן וקמו עליו קצת מערערים לומר שלא יכול להתפלל מפני שאין לו אשה בתשובת פני משה סי' נ"ד מצדד פנים לכאן ולכאן ולבסוף העלה דאין להעבירו מפני דבר זה שאין בו חטא משפטי הדברים המעכבים ועוד צירף שם לסניף דהאיש ההוא כבר אירס ע"ש ועי' בלקט הקמח דף י"א ע"ב:
+**בשירי העכו"ם.** ר"ל בניגון שמנגן בו לע"א מ"א בשם ת"ה. וב"ח בתשובה ס"ס קכ"ז כ' דוקא ניגון שמיוחד בבית ע"ז. כ' רש"ל בתשובה סי' כ' ש"ץ שהיה שוחט ונמצא שמכר טרפה בחזקת כשרה בשוגג או שהיה מנקר ונמצא אחריו חלב אע"פ שמעבירין אותו מאומנתו אין מסלקין אותו מש"ץ וע"ל ס"ק ז' מה שכתבתי בשם משפטי צדק ח"ב סי' ע"ה וכתב כנה"ג דמהרש"ל מודה דאין למנותו לכתחלה. מי שהלך בערכאות של גוים אין ראוי להיות ש"ץ בראש השנה ויום כיפור אא"כ עשה תשובה תורת אמת סי' קנ"ז. קהל שחלקו תפלת ר"ה ויה"כ כנהוג. אם חלה אחד מהם ולא יוכל להתפלל אינו רשאי להעמיד איש אחר במקומו וביד הקהל דוקא להעמידו תשובת שער אפרים סי' ל"א ועיין בתשובת כנסת יחזקאל סי' י"ג. ראובן שהיה מוחזק להתפלל תדיר בימים נוראים ואח"כ נתאלמן וקמו עליו קצת מערערים לומר שלא יכול להתפלל מפני שאין לו אשה בתשובת פני משה סי' נ"ד מצדד פנים לכאן ולכאן ולבסוף העלה דאין להעבירו מפני דבר זה שאין בו חטא משפטי הדברים המעכבים ועוד צירף שם לסניף דהאיש ההוא כבר אירס ע"ש ועי' בלקט הקמח דף י"א ע"ב:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 53:36
@@ -4774,7 +4774,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/61:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/61:4)
 
 
-**בט"ו** **ווי"ן.** ובערבית יכוין שאמת עולה במקום ג' שמות הנ"ל. י"מ מ"א:
+**בט"ו ווי"ן.** ובערבית יכוין שאמת עולה במקום ג' שמות הנ"ל. י"מ מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 61:5
@@ -4967,7 +4967,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/64:2](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/64:2)
 
 
-**פסוק** **אחד.** לאו דוקא פסוק א' אלא אפי' תיבה אחת נמי חוזר לשם כ"כ הרא"ש:
+**פסוק אחד.** לאו דוקא פסוק א' אלא אפי' תיבה אחת נמי חוזר לשם כ"כ הרא"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 64:3
@@ -6900,7 +6900,7 @@ Version (En): Sefaria Community Translation (Segments: 3)
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/96:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/96:3)
 
 
-**לא** **טריד.** נפל ספר על הארץ ולא יוכל לכוין מפני זה מותר להגביהו כשיסיים הברכה. ס"ח מ"א:
+**לא טריד.** נפל ספר על הארץ ולא יוכל לכוין מפני זה מותר להגביהו כשיסיים הברכה. ס"ח מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 96:4
@@ -7579,7 +7579,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/108:15](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/108:15)
 
 
-**לא** **עלתה לו.** דמבעיא ליה לאקדומי חובת שעתיה ברישיה והוא גילה דעתו שהתפלל הראשונה לתשלומין לכך צריך לחזור ולהתפלל א' לתשלומין בלא הבדלה ודוקא שעשה במזיד אבל אם שכח מלהבדיל בראשונה יצא דהרי לא גילה דעתו כמ"ש בס"ק י"ג מ"א. ובכה"ג איירי הרמ"א במ"ש ואם לא הזכיר יעלה ויבא בראשונה והזכיר בשניה דצריך לחזור וכו' היינו דגילה דעתו שהראשונה יהא לתשלומין ומסתמא במה שלא הזכיר הבדלה או יעלה ויבא בראשונה אמרינן דבזה גילה דעתו אבל אם אמר בפי' שבשניה נתכוין לשם תשלומין רק ששכח בראשונה הבדלה או ר"ח. אף שהזכיר הבדלה או ר"ח בשניה יצא וכ"כ ט"ז ופר"ח ע"ש:
+**לא עלתה לו.** דמבעיא ליה לאקדומי חובת שעתיה ברישיה והוא גילה דעתו שהתפלל הראשונה לתשלומין לכך צריך לחזור ולהתפלל א' לתשלומין בלא הבדלה ודוקא שעשה במזיד אבל אם שכח מלהבדיל בראשונה יצא דהרי לא גילה דעתו כמ"ש בס"ק י"ג מ"א. ובכה"ג איירי הרמ"א במ"ש ואם לא הזכיר יעלה ויבא בראשונה והזכיר בשניה דצריך לחזור וכו' היינו דגילה דעתו שהראשונה יהא לתשלומין ומסתמא במה שלא הזכיר הבדלה או יעלה ויבא בראשונה אמרינן דבזה גילה דעתו אבל אם אמר בפי' שבשניה נתכוין לשם תשלומין רק ששכח בראשונה הבדלה או ר"ח. אף שהזכיר הבדלה או ר"ח בשניה יצא וכ"כ ט"ז ופר"ח ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 108:16
@@ -8258,7 +8258,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/122:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/122:3)
 
 
-**יהיו** **לרצון.** זה הפסוק מסוגל לכמה עניינים תחלתו יו"ד וסופו יו"ד ויש בו אותיות מ"ב וסודו סוד גדול לכך צריך לאומרו בנחת ולכוין ויועיל הרבה לקבל תפלתו עיין ספר הכוונות:
+**יהיו לרצון.** זה הפסוק מסוגל לכמה עניינים תחלתו יו"ד וסופו יו"ד ויש בו אותיות מ"ב וסודו סוד גדול לכך צריך לאומרו בנחת ולכוין ויועיל הרבה לקבל תפלתו עיין ספר הכוונות:
 
 
 
@@ -8649,7 +8649,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/127:7](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/127:7)
 
 
-**שים** **שלום.** ובסידור האר"י ז"ל לעולם שים שלום:
+**שים שלום.** ובסידור האר"י ז"ל לעולם שים שלום:
 
 
 
@@ -8844,7 +8844,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/128:24](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/128:24)
 
 
-**אלא** **בלה"ק.** אפי' בדיעבד לא יצא כנה"ג וכ"כ פר"ח עי"ש עי' יד אהרן ובכנה"ג ובפר"ח ובע"ת:
+**אלא בלה"ק.** אפי' בדיעבד לא יצא כנה"ג וכ"כ פר"ח עי"ש עי' יד אהרן ובכנה"ג ובפר"ח ובע"ת:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 128:25
@@ -8860,7 +8860,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/128:26](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/128:26)
 
 
-**ובקול** **רם.** במעולה שבקולות לא קול גדול ולא קטן אלא בינוני. טור:
+**ובקול רם.** במעולה שבקולות לא קול גדול ולא קטן אלא בינוני. טור:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 128:27
@@ -9477,7 +9477,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/131:12](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/131:12)
 
 
-**המילה** **בבה"כ.** ומשמע דבזמן הקרירות שמלין בבית אומרים תחנון בבה"כ וצ"ע. והכנה"ג כתב שמנהג כל המקומות שאפי' המילה בבית אין נופלין בבה"כ שמתפלל שם בעל הברית. אם נולד מהול ומטיף ממנו דם ברית אין נופלין על פניהם. הלק"ט ח"ב סי' קס"ח:
+**המילה בבה"כ.** ומשמע דבזמן הקרירות שמלין בבית אומרים תחנון בבה"כ וצ"ע. והכנה"ג כתב שמנהג כל המקומות שאפי' המילה בבית אין נופלין בבה"כ שמתפלל שם בעל הברית. אם נולד מהול ומטיף ממנו דם ברית אין נופלין על פניהם. הלק"ט ח"ב סי' קס"ח:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 131:13
@@ -9940,7 +9940,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/137:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/137:3)
 
 
-**פסוק** **א'.** ואפי' קראו כ"א פסוקים לז' גברי בלא פסוק המדולג אפ"ה חוזר וקורא. עיין שכנה"ג פר"ח:
+**פסוק א'.** ואפי' קראו כ"א פסוקים לז' גברי בלא פסוק המדולג אפ"ה חוזר וקורא. עיין שכנה"ג פר"ח:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 137:4
@@ -10611,7 +10611,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/151:8](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/151:8)
 
 
-**מותר** **למי.** צ"ל מצוה למי וכו' מ"א ע"ש ועיין ע"ת:
+**מותר למי.** צ"ל מצוה למי וכו' מ"א ע"ש ועיין ע"ת:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 151:9
@@ -10969,7 +10969,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/153:31](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/153:31)
 
 
-**מאתנן** **זונה.** אם בא עליה ואח"כ נתן לה מותר. נתנה היא לו אתנן מותר. נתן לה ואמר יהי אצלך עד שאבוא עליך כשיבא עליה אסור. ואם קדמה והקדישתו לבה"כ מותר. נתן אתנן לזכר אסור. אמר לזונה הילך טלה והבעלי לפלוני אסור. ואם עשתה שינוי כגון חטים ועשאתן סולת וכן ולדותיהן מותר. ואם פסק טלה אחד ונתן לה הרבה כולם אסורים עיין מ"א ועיין יד אהרן:
+**מאתנן זונה.** אם בא עליה ואח"כ נתן לה מותר. נתנה היא לו אתנן מותר. נתן לה ואמר יהי אצלך עד שאבוא עליך כשיבא עליה אסור. ואם קדמה והקדישתו לבה"כ מותר. נתן אתנן לזכר אסור. אמר לזונה הילך טלה והבעלי לפלוני אסור. ואם עשתה שינוי כגון חטים ועשאתן סולת וכן ולדותיהן מותר. ואם פסק טלה אחד ונתן לה הרבה כולם אסורים עיין מ"א ועיין יד אהרן:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 153:32
@@ -11108,7 +11108,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/154:16](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/154:16)
 
 
-**אסור** **להדליקו.** דדמי לקרבן שאין מקבלין ממנו. אבל מעכו"ם מקבלים כ"כ בי"ד סי' רנ"ד. ובס"ח סי' תרפ"ו כתב ואם נתן המומר מעות לכתוב ס"ת בשמו שרי וכ"כ הש"ך בסי' רנ"ד בשם מבי"ט:
+**אסור להדליקו.** דדמי לקרבן שאין מקבלין ממנו. אבל מעכו"ם מקבלים כ"כ בי"ד סי' רנ"ד. ובס"ח סי' תרפ"ו כתב ואם נתן המומר מעות לכתוב ס"ת בשמו שרי וכ"כ הש"ך בסי' רנ"ד בשם מבי"ט:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 154:17
@@ -12948,7 +12948,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/178:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/178:4)
 
 
-**לבית** **אחר.** והא דכתב רמ"א לעיל והוא שיהא שני המקומות בבית אחד היינו לדיעה שפוסק שם דצריך לברך למפרע אבל להיש חולקים שמביא רמ"א אינו כן. ובספר אבן העוזר מסיק דכשהולך ומשנה המקום באמצע הסעודה ואפי' הסיח דעתו שוב מאכילה כשחוזר לסעודתו אינו צריך לברך הן על פת הן על כל הדברים הבאים מחמת הסעודה אבל דברים שלא באו מחמת הסעודה אף שבירך תחלה עליהם אם הסיח דעתו מהם צריך לחזור ולברך. (ועיין בספר אליהו רבה מה שתירץ על קושית ב"ח על רמ"א וכן בספר זכרון לר' ישמעאל הכהן פסק כדעת רמ"א דלא כב"ח):
+**לבית אחר.** והא דכתב רמ"א לעיל והוא שיהא שני המקומות בבית אחד היינו לדיעה שפוסק שם דצריך לברך למפרע אבל להיש חולקים שמביא רמ"א אינו כן. ובספר אבן העוזר מסיק דכשהולך ומשנה המקום באמצע הסעודה ואפי' הסיח דעתו שוב מאכילה כשחוזר לסעודתו אינו צריך לברך הן על פת הן על כל הדברים הבאים מחמת הסעודה אבל דברים שלא באו מחמת הסעודה אף שבירך תחלה עליהם אם הסיח דעתו מהם צריך לחזור ולברך. (ועיין בספר אליהו רבה מה שתירץ על קושית ב"ח על רמ"א וכן בספר זכרון לר' ישמעאל הכהן פסק כדעת רמ"א דלא כב"ח):
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 178:5
@@ -13039,7 +13039,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/179:5)
 
 
-**משנטל** **הכוס.** ודינו כנט"י. מ"א:
+**משנטל הכוס.** ודינו כנט"י. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 179:6
@@ -13224,7 +13224,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/182:7](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/182:7)
 
 
-**ואין** **להקפיד.** ויש לזהר לכתחלה. כנה"ג מ"א:
+**ואין להקפיד.** ויש לזהר לכתחלה. כנה"ג מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 182:8
@@ -13307,7 +13307,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/183:7](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/183:7)
 
 
-**גלוק** **גלא"ז.** ט"ז ומ"א הקשו דמנ"ל שיתן עיניו ביין דילמא די שיתן עיניו בכוס ע"כ העלה הט"ז דאם אין בקלות כוס אחר יברך ע"ז ואין כאן חשש פיסול ע"ש ועיין בשכנה"ג:
+**גלוק גלא"ז.** ט"ז ומ"א הקשו דמנ"ל שיתן עיניו ביין דילמא די שיתן עיניו בכוס ע"כ העלה הט"ז דאם אין בקלות כוס אחר יברך ע"ז ואין כאן חשש פיסול ע"ש ועיין בשכנה"ג:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 183:8
@@ -14702,7 +14702,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/208:8](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/208:8)
 
 
-**לאכילה** **וללועסו.** משמע דאם אינו ראוי ללועסו אפי' הוא עב מברך שהכל והדר קאמר אם ראוי לשתיה וכו' משמע דאם הוא עב מברך במ"מ וכן עיקר וכ"מ בגמ' בעבה מברך במ"מ מ"א ועי' עוד במ"א סי' ר"ה ס"ק ו':
+**לאכילה וללועסו.** משמע דאם אינו ראוי ללועסו אפי' הוא עב מברך שהכל והדר קאמר אם ראוי לשתיה וכו' משמע דאם הוא עב מברך במ"מ וכן עיקר וכ"מ בגמ' בעבה מברך במ"מ מ"א ועי' עוד במ"א סי' ר"ה ס"ק ו':
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 208:9
@@ -15393,7 +15393,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:3)
 
 
-**לא** **יברך.** ואם כשחוזר מריח בבשמים אחרים צריך לחזור ולברך. מ"א:
+**לא יברך.** ואם כשחוזר מריח בבשמים אחרים צריך לחזור ולברך. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 217:4
@@ -15543,7 +15543,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/219:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/219:4)
 
 
-**בפני** **עשרה.** עם בעל הנס הלק"ט ח"א סי' רע"א. וכ"כ בס' מקראי קדש דף נ"ג. אבל הראנ"ח כתב דבעינן עשרה חוץ מן בעל הנס. יד אהרן:
+**בפני עשרה.** עם בעל הנס הלק"ט ח"א סי' רע"א. וכ"כ בס' מקראי קדש דף נ"ג. אבל הראנ"ח כתב דבעינן עשרה חוץ מן בעל הנס. יד אהרן:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 219:5
@@ -15886,7 +15886,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:9](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:9)
 
 
-**אותו** **דבר.** ודוקא כשראה אותו מלך אבל אם ראה מלך אחר צריך לברך רדב"ז. וה"ה אם ראה קברות אחר וכן כל כיוצא בזה:
+**אותו דבר.** ודוקא כשראה אותו מלך אבל אם ראה מלך אחר צריך לברך רדב"ז. וה"ה אם ראה קברות אחר וכן כל כיוצא בזה:
 
 
 
@@ -16316,7 +16316,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/234:2](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/234:2)
 
 
-**קודם** **אשרי.** ט"ז ומ"א כתבו לאומרה אחר אשרי ע"ש. וכתב האר"י ז"ל לומר פיטום הקטורת אחר פרשת התמיד. מי שמתאחר לבא לבה"כ בשעה שהציבור התחילו מנחה יתפלל י"ח עמהם ואח"כ יאמר אשרי מ"א בסי' ק"ח ס"ק ה' דלא כב"ח ע"ש:
+**קודם אשרי.** ט"ז ומ"א כתבו לאומרה אחר אשרי ע"ש. וכתב האר"י ז"ל לומר פיטום הקטורת אחר פרשת התמיד. מי שמתאחר לבא לבה"כ בשעה שהציבור התחילו מנחה יתפלל י"ח עמהם ואח"כ יאמר אשרי מ"א בסי' ק"ח ס"ק ה' דלא כב"ח ע"ש:
 
 
 
@@ -16839,7 +16839,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/244:6)
 
 
-**נכון** **להחמיר.** וב"ח כתב דבקבלנות יש לסמוך על ר"ת ומותר בדיעבד וה"ה כשתיקן האבנים דמותר לשקעם. מ"א ט"ז: (ובס' אליהו רבה הוכיח כמשמעות הב"ח דנכון להחמיר כדעת ש"ע):
+**נכון להחמיר.** וב"ח כתב דבקבלנות יש לסמוך על ר"ת ומותר בדיעבד וה"ה כשתיקן האבנים דמותר לשקעם. מ"א ט"ז: (ובס' אליהו רבה הוכיח כמשמעות הב"ח דנכון להחמיר כדעת ש"ע):
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 244:7
@@ -16997,7 +16997,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:10](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/246:10)
 
 
-**עם** **העכו"ם וכו'.** ואז מותרין אח"כ לחלוק בשוה כמ"ש סי' רמ"ה ס"ק א' ועיין מ"א:
+**עם העכו"ם וכו'.** ואז מותרין אח"כ לחלוק בשוה כמ"ש סי' רמ"ה ס"ק א' ועיין מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 246:11
@@ -17080,7 +17080,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:8](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/247:8)
 
 
-**ע"ש** **באגרת.** ובד' וה' מותר כיון די"א דזה מיקרי קצץ כמ"ש סי' רמ"ד. מ"א:
+**ע"ש באגרת.** ובד' וה' מותר כיון די"א דזה מיקרי קצץ כמ"ש סי' רמ"ד. מ"א:
 
 
 
@@ -17203,7 +17203,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:15](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/248:15)
 
 
-**פקוח** **נפש.** פן יגזלו ממונו או בהמה או מלבושים בימות הקור מיקרי פקוח נפש. (רמ"ג) [שו"ת הר"מ גאלאנטי סי' ק"י] מ"א:
+**פקוח נפש.** פן יגזלו ממונו או בהמה או מלבושים בימות הקור מיקרי פקוח נפש. (רמ"ג) [שו"ת הר"מ גאלאנטי סי' ק"י] מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 248:16
@@ -17894,7 +17894,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/257:11](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/257:11)
 
 
-**פי** **התנור.** היינו דוקא בפשטיד"א או במיני קטניות שממהרין להתבשל אבל בשר חי אין צריך לטיחה ובמקומות שלא נהגו לטוח בטיט אסור לתת מיני קטניות או מיני בצק אלא כדי שיתבשל כמב"ד. מ"א:
+**פי התנור.** היינו דוקא בפשטיד"א או במיני קטניות שממהרין להתבשל אבל בשר חי אין צריך לטיחה ובמקומות שלא נהגו לטוח בטיט אסור לתת מיני קטניות או מיני בצק אלא כדי שיתבשל כמב"ד. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 257:12
@@ -17980,7 +17980,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/259:7](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/259:7)
 
 
-**בישול.** ואפי' בדיעבד אסור התבשיל וע"י עכו"ם יש לפקפק ולהתיר בדיעבד עיין תשובת רמ"א סי' ק"ך וע"ל סי' רנ"ג ס"ק י"א. וכתב בשל"ה ואם עדיין לא חשכה אע"ג דמדינא מותר לומר לעכו"ם מ"מ יש ליזהר משום לא פלוג ועיין סי' רס"א ס"א: **דיני שהיה והטמנה בקיצור** **כללא** דמילתא בזמן הזה אין לנו שום הטמנה כיון שמגולה למעלה אך להרב"י צריך שלא תהא הקדירה נוגעת בגחלים וא"כ ה"ל שיהוי. ובבשר צריך ליתנו חי סמוך לחשיכה ממש או שנתבשל כמב"ד קודם שחשכה. ובצלי ועוגה ופשטיד"א לא מהני חי ובעינן שיתבשל כמב"ד קודם שבת. ובתנור טוח בטיט הכל שרי ואם יש גחלים לוחשות אין לפותחו כ"א ע"י עכו"ם. ואם הגחלים סביב הקדירה לא יקח הישראל הקדירה כי אם עכו"ם. ואם הקדירה עומדת על הגחלים שרי אם א"א בענין אחר וה"ה בליל שבת ולהניח תבשיל חם אצל התנור שרי אפי' הוסק כבר. ועל התנור נהגו היתר אם לא הוסק עדיין. ואם נתן לבינה או ד"א על התנור ואח"כ נותן הקדירה עליה שרי אפי' הוסק ובתבשיל קר אפי' קודם שהוסק אסור אפי' לסמוך כ"א ע"י עכו"ם קודם שהוסק ולאחר שהוסק אפי' ע"י עכו"ם אסור כ"א לצורך חולה או קטן שאין לו מה לאכול ודבר שאין בו רוטב אפי' קר כחם דמי. ואם לא נצטנן לגמרי אפי' יש בו רוטב נהגו להקל ואם מניחו במקום שאין יכול להתחמם עד שהיס"ב מותר לסמוך אצל תנור אבל לא עליו אא"כ יש דבר המפסיק וה"ה לתוך הקכלי"ן בעינן דבר המפסיק אבל ע"ג לבזבז שסביב התנור ה"ל סמיכה וה"ה במיני משקין ופירות דינא הכי. וע"ג קדירה הקבוע בתנור נמי דינא הכי אבל לתת לתוכן קנקן עם משקין פשיטא דאסור. וישראל אסור ליתן מים לתוך הקדירה ההיא אפי' קודם שהוסק אך אם נותנו עכו"ם קודם שהוסק שרי ליהנות מהם וגם אם נתן ישראל ע"ש סמוך לחשיכה אסור כמ"ש ס"ס רנ"ד. אסור לכרוך בשבת קדירה עם מאכל חם בכרים ובכסתות. אבל אם פינן לקדירה אחרת מותר לכרוך קדירה ההיא:
+**בישול.** ואפי' בדיעבד אסור התבשיל וע"י עכו"ם יש לפקפק ולהתיר בדיעבד עיין תשובת רמ"א סי' ק"ך וע"ל סי' רנ"ג ס"ק י"א. וכתב בשל"ה ואם עדיין לא חשכה אע"ג דמדינא מותר לומר לעכו"ם מ"מ יש ליזהר משום לא פלוג ועיין סי' רס"א ס"א: **דיני שהיה והטמנה בקיצור כללא** דמילתא בזמן הזה אין לנו שום הטמנה כיון שמגולה למעלה אך להרב"י צריך שלא תהא הקדירה נוגעת בגחלים וא"כ ה"ל שיהוי. ובבשר צריך ליתנו חי סמוך לחשיכה ממש או שנתבשל כמב"ד קודם שחשכה. ובצלי ועוגה ופשטיד"א לא מהני חי ובעינן שיתבשל כמב"ד קודם שבת. ובתנור טוח בטיט הכל שרי ואם יש גחלים לוחשות אין לפותחו כ"א ע"י עכו"ם. ואם הגחלים סביב הקדירה לא יקח הישראל הקדירה כי אם עכו"ם. ואם הקדירה עומדת על הגחלים שרי אם א"א בענין אחר וה"ה בליל שבת ולהניח תבשיל חם אצל התנור שרי אפי' הוסק כבר. ועל התנור נהגו היתר אם לא הוסק עדיין. ואם נתן לבינה או ד"א על התנור ואח"כ נותן הקדירה עליה שרי אפי' הוסק ובתבשיל קר אפי' קודם שהוסק אסור אפי' לסמוך כ"א ע"י עכו"ם קודם שהוסק ולאחר שהוסק אפי' ע"י עכו"ם אסור כ"א לצורך חולה או קטן שאין לו מה לאכול ודבר שאין בו רוטב אפי' קר כחם דמי. ואם לא נצטנן לגמרי אפי' יש בו רוטב נהגו להקל ואם מניחו במקום שאין יכול להתחמם עד שהיס"ב מותר לסמוך אצל תנור אבל לא עליו אא"כ יש דבר המפסיק וה"ה לתוך הקכלי"ן בעינן דבר המפסיק אבל ע"ג לבזבז שסביב התנור ה"ל סמיכה וה"ה במיני משקין ופירות דינא הכי. וע"ג קדירה הקבוע בתנור נמי דינא הכי אבל לתת לתוכן קנקן עם משקין פשיטא דאסור. וישראל אסור ליתן מים לתוך הקדירה ההיא אפי' קודם שהוסק אך אם נותנו עכו"ם קודם שהוסק שרי ליהנות מהם וגם אם נתן ישראל ע"ש סמוך לחשיכה אסור כמ"ש ס"ס רנ"ד. אסור לכרוך בשבת קדירה עם מאכל חם בכרים ובכסתות. אבל אם פינן לקדירה אחרת מותר לכרוך קדירה ההיא:
 
 
 
@@ -18216,7 +18216,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/263:11](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/263:11)
 
 
-**ולברך** **עליו.** אבל להדליק צריך שלא יכשל בעץ או באבן ועי' מ"ש ס"ק א'. מ"א:
+**ולברך עליו.** אבל להדליק צריך שלא יכשל בעץ או באבן ועי' מ"ש ס"ק א'. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 263:12
@@ -18655,7 +18655,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/268:13](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/268:13)
 
 
-**ועד סוף** **יצא.** משום דתפלת ערבית רשות. וטוב לאומרה עם הש"ץ ואם כבר אמרה הש"ץ צריך להתפלל ז' ברכות דיחיד אסור לאומרה. ואם אמרה ביחיד יצא וא"צ להתפלל ז'. ל"ח מ"א:
+**ועד סוף יצא.** משום דתפלת ערבית רשות. וטוב לאומרה עם הש"ץ ואם כבר אמרה הש"ץ צריך להתפלל ז' ברכות דיחיד אסור לאומרה. ואם אמרה ביחיד יצא וא"צ להתפלל ז'. ל"ח מ"א:
 
 
 
@@ -18674,7 +18674,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/269:2](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/269:2)
 
 
-**בבי** **כנישתא.** היינו בבית הסמוך לבה"כ דבביה"כ אסור לאכול. תוס' מ"א:
+**בבי כנישתא.** היינו בבית הסמוך לבה"כ דבביה"כ אסור לאכול. תוס' מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 269:3
@@ -18840,7 +18840,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:16](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/271:16)
 
 
-**מהכוס** **הב'.** ומ"מ כתב דטועם מכוס הראשון ואח"כ מוסיף עליו מהכוס השני עי' שם. (ובספר אליהו רבה דחה דברי מ"א בשתי ידים על מה שהקשה על ב"י מתוס' פסחים ע"ש):
+**מהכוס הב'.** ומ"מ כתב דטועם מכוס הראשון ואח"כ מוסיף עליו מהכוס השני עי' שם. (ובספר אליהו רבה דחה דברי מ"א בשתי ידים על מה שהקשה על ב"י מתוס' פסחים ע"ש):
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 271:17
@@ -18990,7 +18990,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/273:3)
 
 
-**ונמלך** **ואכל.** ר"ל שהי' בדעתו לאכול בבית אחר ונמלך ואכל במקומו מיד יצא:
+**ונמלך ואכל.** ר"ל שהי' בדעתו לאכול בבית אחר ונמלך ואכל במקומו מיד יצא:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 273:4
@@ -20291,7 +20291,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/298:10](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/298:10)
 
 
-**אין** **מברכין.** הטעם בשם הרמב"ן שבשבת מותר מכח תוספת היתר דה"ל כאור היוצא מעצים ואבנים אבל ביו"כ אין מברכין אלא על אור ששבת ממש או על אור שהודלק ממנו עכ"ל:
+**אין מברכין.** הטעם בשם הרמב"ן שבשבת מותר מכח תוספת היתר דה"ל כאור היוצא מעצים ואבנים אבל ביו"כ אין מברכין אלא על אור ששבת ממש או על אור שהודלק ממנו עכ"ל:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 298:11
@@ -20382,7 +20382,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/299:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/299:5)
 
 
-**על** **הכוס.** ומותר לשתות מכוס של בה"מ. ואם אינו נוהג בכל השנה לברך על הכוס דס"ל כמ"ד דאין טעון כוס גם עתה אסור לשתות ממנו. מ"א:
+**על הכוס.** ומותר לשתות מכוס של בה"מ. ואם אינו נוהג בכל השנה לברך על הכוס דס"ל כמ"ד דאין טעון כוס גם עתה אסור לשתות ממנו. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 299:6
@@ -20652,7 +20652,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:23](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:23)
 
 
-**רק בהמחאת** **הגברא.** ונ"מ שאם הפסיד הרופא המחאתו כגון שכתב ג' אגרות ולא הועילו אז גם הקמיע אסורה משא"כ כשבאו שניהן ביחד או שבא המחאת קמיע תחלה אז אע"פ שהפסיד הרופא המחאתו המחאת קמיע במקומה עומדת:
+**רק בהמחאת הגברא.** ונ"מ שאם הפסיד הרופא המחאתו כגון שכתב ג' אגרות ולא הועילו אז גם הקמיע אסורה משא"כ כשבאו שניהן ביחד או שבא המחאת קמיע תחלה אז אע"פ שהפסיד הרופא המחאתו המחאת קמיע במקומה עומדת:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 301:24
@@ -20660,7 +20660,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:24](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:24)
 
 
-**של** **כתב.** ואם הוא מכתבי קודש אסור לצאת בה אא"כ מחופה כמ"ש ס"ז. מ"א:
+**של כתב.** ואם הוא מכתבי קודש אסור לצאת בה אא"כ מחופה כמ"ש ס"ז. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 301:25
@@ -20716,7 +20716,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:31](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/301:31)
 
 
-**וראוי** **לחוש.** ועכשיו נהגו להקל כיון שאין לנו ר"ה וטוב להחמיר ב"ח וכתב הט"ז ונ"ל דדוקא בהענטשי"ך יש חשש זה דכשצריך להוציא יד אחת מהם אז נושא את ההענטשי"ך שחלץ בידו השנית ויש חשש שיעביר ד"א אבל בערבי"ל שלנו ששני הידים מתחממים בו ואף אם יצטרך להוציא יד אחת הרי הערבי"ל לבוש לידו השניה שעדיין בתוכה וגם לא חיישינן דלמא נפל דהא אוחזו בידו ואין כאן חשש כלל וכבר נהגו להקל לילך בערבי"ל בכל מקום וחלילה לומר שכולם יעשו שלא כדין אבל ודאי בהענטשי"ך ראוי ליזהר כמ"ש כאן וראוי לחוש וכו'. עיין שם ועיין בספר פני יהושע סי' י"ו שנטה דעתו להתיר אפילו בהענטשי"ך שיהיו כל אחד ביד אחד ע"ש ועיין בשכנה"ג:
+**וראוי לחוש.** ועכשיו נהגו להקל כיון שאין לנו ר"ה וטוב להחמיר ב"ח וכתב הט"ז ונ"ל דדוקא בהענטשי"ך יש חשש זה דכשצריך להוציא יד אחת מהם אז נושא את ההענטשי"ך שחלץ בידו השנית ויש חשש שיעביר ד"א אבל בערבי"ל שלנו ששני הידים מתחממים בו ואף אם יצטרך להוציא יד אחת הרי הערבי"ל לבוש לידו השניה שעדיין בתוכה וגם לא חיישינן דלמא נפל דהא אוחזו בידו ואין כאן חשש כלל וכבר נהגו להקל לילך בערבי"ל בכל מקום וחלילה לומר שכולם יעשו שלא כדין אבל ודאי בהענטשי"ך ראוי ליזהר כמ"ש כאן וראוי לחוש וכו'. עיין שם ועיין בספר פני יהושע סי' י"ו שנטה דעתו להתיר אפילו בהענטשי"ך שיהיו כל אחד ביד אחד ע"ש ועיין בשכנה"ג:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 301:32
@@ -21398,7 +21398,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/307:12](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/307:12)
 
 
-**חוץ** **לתחום.** ה"ה בתוך התחום במוקצה ונקט חוץ לתחום משום דקבעי למתני וכן אסור להחשיך וכו' דשם דוקא חוץ לתחום אסור כמ"ש ס"ט מ"א וט"ז. ופשיטא דאפי' דבר שיש בו היתר בשבת אסור לומר לעכו"ם לעשותו בשבת עי' סי' שכ"ה ס"ח וס"י דאפי' בדיעבד אסור עיין מ"א:
+**חוץ לתחום.** ה"ה בתוך התחום במוקצה ונקט חוץ לתחום משום דקבעי למתני וכן אסור להחשיך וכו' דשם דוקא חוץ לתחום אסור כמ"ש ס"ט מ"א וט"ז. ופשיטא דאפי' דבר שיש בו היתר בשבת אסור לומר לעכו"ם לעשותו בשבת עי' סי' שכ"ה ס"ח וס"י דאפי' בדיעבד אסור עיין מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 307:13
@@ -21422,7 +21422,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/307:15](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/307:15)
 
 
-**תן** **לי.** ומותר ג"כ לסיים ואתן לך. ט"ז:
+**תן לי.** ומותר ג"כ לסיים ואתן לך. ט"ז:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 307:16
@@ -21478,7 +21478,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/307:22](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/307:22)
 
 
-**ויש** **מי שאומר וכו'.** והמיקל לא הפסיד. מ"א:
+**ויש מי שאומר וכו'.** והמיקל לא הפסיד. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 307:23
@@ -22266,7 +22266,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/311:19](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/311:19)
 
 
-**וטלטול** **בגופו.** פי' ולא יגע ביד:
+**וטלטול בגופו.** פי' ולא יגע ביד:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 311:20
@@ -22566,7 +22566,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/315:3)
 
 
-**הספינה** **וכו'.** מה שיש נותנים חשוקים של עץ על עריסת התינוק ונותנים עליה סדין אסור לעשות אא"כ עשויה כמ"ש פה. מ"א:
+**הספינה וכו'.** מה שיש נותנים חשוקים של עץ על עריסת התינוק ונותנים עליה סדין אסור לעשות אא"כ עשויה כמ"ש פה. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 315:4
@@ -23247,7 +23247,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:34](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/318:34)
 
 
-**שהן** **חיין.** פי' אעפ"כ אסור ליתנן סמוך לאש אבל רחוק מהאש אפי' דבר שאין נאכל כמות שהוא חי שרי ולפ"ז אסור ליתן אלונטית או כלי עופרת סמוך לאש לחממו אם הוא קרוב כ"כ שיוכל להתיך שם או לשרוף עמ"ש המ"א ס"ק יו"ד בשם הרמב"ם ויש לדחות דכאן לא ניחא ליה שישרוף או שיתיך והוי דבר שאין מתכוין. מ"א ע"ש:
+**שהן חיין.** פי' אעפ"כ אסור ליתנן סמוך לאש אבל רחוק מהאש אפי' דבר שאין נאכל כמות שהוא חי שרי ולפ"ז אסור ליתן אלונטית או כלי עופרת סמוך לאש לחממו אם הוא קרוב כ"כ שיוכל להתיך שם או לשרוף עמ"ש המ"א ס"ק יו"ד בשם הרמב"ם ויש לדחות דכאן לא ניחא ליה שישרוף או שיתיך והוי דבר שאין מתכוין. מ"א ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 318:35
@@ -23565,7 +23565,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/320:11](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/320:11)
 
 
-**ולר"ח** **וכו'.** ובסי' תק"ה גבי י"ט הכריע דמותר לחלוב לתוך האוכל וא"כ כאן אפי' לכתחלה סוחטין הכבשים והשלקות להוציא מימיהן לתוך האוכל. ט"ז ע"ש:
+**ולר"ח וכו'.** ובסי' תק"ה גבי י"ט הכריע דמותר לחלוב לתוך האוכל וא"כ כאן אפי' לכתחלה סוחטין הכבשים והשלקות להוציא מימיהן לתוך האוכל. ט"ז ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 320:12
@@ -24541,7 +24541,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/328:18](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/328:18)
 
 
-**ע"ג** **כלי.** אבל הסירה במזיד אסור להחזירה. ש"ל:
+**ע"ג כלי.** אבל הסירה במזיד אסור להחזירה. ש"ל:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 328:19
@@ -24819,7 +24819,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/330:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/330:6)
 
 
-**א'** **מאלו.** נ"ל שזהו לענין הדברים אשר אפשר לעשות כאן בלי עיכוב ע"כ אין מחללין שבת בזה כ"א אחר שיהיה א' מאלו אבל לענין קריאת חכמה לא שייכי שיעורים הללו דהם קרובים ללידה יותר משיעור ביאת החכמה אלא משעה שמרגשת קצת אפי' בספק מותר בקריאתה. ט"ז:
+**א' מאלו.** נ"ל שזהו לענין הדברים אשר אפשר לעשות כאן בלי עיכוב ע"כ אין מחללין שבת בזה כ"א אחר שיהיה א' מאלו אבל לענין קריאת חכמה לא שייכי שיעורים הללו דהם קרובים ללידה יותר משיעור ביאת החכמה אלא משעה שמרגשת קצת אפי' בספק מותר בקריאתה. ט"ז:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 330:7
@@ -24902,7 +24902,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:4)
 
 
-**אומר** **לעכו"ם.** עיין סי' רס"ו ס"ו מש"ש מדין הוצאת התינוק ועיין מ"א:
+**אומר לעכו"ם.** עיין סי' רס"ו ס"ו מש"ש מדין הוצאת התינוק ועיין מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 331:5
@@ -24910,7 +24910,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/331:5)
 
 
-**לא** **יערבם.** כתב הב"י דלשאר חולים נמי אסור לערב ע"ש:
+**לא יערבם.** כתב הב"י דלשאר חולים נמי אסור לערב ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 331:6
@@ -25127,7 +25127,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/334:17](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/334:17)
 
 
-**עם** **האזכרות.** כתב ב"ח מכאן יש להזהיר על אותן מטבעות של זהב וכסף שיש עליהם שם בן ד' אותיות שטבעו אותו המינים לשם ע"א שאסורים לתלות על הס"ת ואף אין להחזיק אותם ברשותם אלא יתיכם מיד עכ"ל והרב מוהר"ר יהודה מילר נסתפק בזה כי שמא אינם מינים לע"א והאריך בתשוב' ועשו"ת חות יאיר סימן שט"ז שמתיר להתיך המטבעות דשם בן ד' שעושים במדינת שויד"ן ע"ש הטעם. וכתב הט"ז מה שנוהגין באיזה קהלות כשמברכין חולה וגובין מעות מכל א' ומניחים הכלי עם המעות לתוך ארון הקודש שלא יפה עושים כי יש שם טומאה על המטבעות ואפי' בלא"ה אסור להשים לתוך ארון הקודש דבר של חול ע"כ יש למנוע אותו המנהג:
+**עם האזכרות.** כתב ב"ח מכאן יש להזהיר על אותן מטבעות של זהב וכסף שיש עליהם שם בן ד' אותיות שטבעו אותו המינים לשם ע"א שאסורים לתלות על הס"ת ואף אין להחזיק אותם ברשותם אלא יתיכם מיד עכ"ל והרב מוהר"ר יהודה מילר נסתפק בזה כי שמא אינם מינים לע"א והאריך בתשוב' ועשו"ת חות יאיר סימן שט"ז שמתיר להתיך המטבעות דשם בן ד' שעושים במדינת שויד"ן ע"ש הטעם. וכתב הט"ז מה שנוהגין באיזה קהלות כשמברכין חולה וגובין מעות מכל א' ומניחים הכלי עם המעות לתוך ארון הקודש שלא יפה עושים כי יש שם טומאה על המטבעות ואפי' בלא"ה אסור להשים לתוך ארון הקודש דבר של חול ע"כ יש למנוע אותו המנהג:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 334:18
@@ -25569,7 +25569,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/340:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/340:5)
 
 
-**כמין** **אותיות.** צ"ע דא"כ אפי' כתובים עליו צורות יהא אסור דהא הצר צורה חייב וא"כ המוחקה נמי חייב וצ"ע. וכתב בתשובת רמ"א סי' קי"ט וספר שכתב על הדפין אותיות מותר לפותחו ולנעלו דכיון דעשוי לנעול ולפתוח ליכא משום מוחק ע"ש שהאריך. ובלבוש כתב שהוא קרוב לחיוב חטאת וכנ"ל להחמיר דראיות רמ"א אינן מוכרחות ובכנה"ג כתב שנוהגין להתיר וכ"כ הר"ש הלוי סי' נ"ו וכן העלה הט"ז להתיר ע"ש. וכתב עוד הכנה"ג דדוקא כשכותבין על העוגות אותיות מדבר אחר אבל כשהכתיבה היא מהעוגה עצמה בדפוס או בידים שרי ולכן אוכלים העוגות שיש עליהן ציורים עכ"ל ע"ש וצ"ע. מ"א ועיין בחות יאיר סימן י"ו:
+**כמין אותיות.** צ"ע דא"כ אפי' כתובים עליו צורות יהא אסור דהא הצר צורה חייב וא"כ המוחקה נמי חייב וצ"ע. וכתב בתשובת רמ"א סי' קי"ט וספר שכתב על הדפין אותיות מותר לפותחו ולנעלו דכיון דעשוי לנעול ולפתוח ליכא משום מוחק ע"ש שהאריך. ובלבוש כתב שהוא קרוב לחיוב חטאת וכנ"ל להחמיר דראיות רמ"א אינן מוכרחות ובכנה"ג כתב שנוהגין להתיר וכ"כ הר"ש הלוי סי' נ"ו וכן העלה הט"ז להתיר ע"ש. וכתב עוד הכנה"ג דדוקא כשכותבין על העוגות אותיות מדבר אחר אבל כשהכתיבה היא מהעוגה עצמה בדפוס או בידים שרי ולכן אוכלים העוגות שיש עליהן ציורים עכ"ל ע"ש וצ"ע. מ"א ועיין בחות יאיר סימן י"ו:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 340:6
@@ -25907,7 +25907,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/346:2](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/346:2)
 
 
-**ולכן** **מותר.** פי' דאע"פ שהגינה הוא רה"י מן התורה לא אסרו הטלטול ממנו לכרמלית וזהו ממש הדין הנזכר לפני זה:
+**ולכן מותר.** פי' דאע"פ שהגינה הוא רה"י מן התורה לא אסרו הטלטול ממנו לכרמלית וזהו ממש הדין הנזכר לפני זה:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 346:3
@@ -26098,7 +26098,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/351:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/351:3)
 
 
-**ד'** **על ד'.** דהוי כרמלית:
+**ד' על ד'.** דהוי כרמלית:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 351:4
@@ -27965,7 +27965,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/398:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/398:3)
 
 
-**בית** **דירה.** אע"פ שאין דרין בה:
+**בית דירה.** אע"פ שאין דרין בה:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 398:4
@@ -28453,7 +28453,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/417:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/417:3)
 
 
-**המנהג דמעיקרא הכי** **קבילו עלייהו ב"י.** ודוקא שהתנו בפירוש אבל בסתם אין להקל להם כלל כנה"ג. ואף במקום שנהגו לעשות אין הבעל יכול לכופה ולעבדיו העברים אין יכול לכופן למלאכה כבידה ובעצמו מות' אפי' מלאכ' כבידה ב"ח ע"ש. נהגו קצת להתענות ער"ח ואם חל ר"ח ביום א' מתענין ביום ה'. ב"ח סימן תרפ"ו ומנהגים. ואם חל ר"ח בשבת מתענין ביום ו' וכ"מ סי' ת"ע אבל הרמ"ע כתב בתשובה דלעולם יש להתענות יום הכניסה שלפני המולד. ושמעתי שהמקובל מהר"י סרוק התענה ביום המולד עד שהגיע המולד ואז אכל אפי' חל המולד בחצי היום ועכ"פ מי שיש לו מנהג צריך לנהוג כך ואסו' לשנותו עד שיתירו לו נדרו. ופשוט דאפילו בערב שבת צריך להשלים כמו שכתב ביורה דעה לענין יום שמת בו אביו דאפילו חל פעם ראשון בחול צריך להשלים אפי' אם חל אח"כ בע"ש ה"ה כאן אם השלים בפעם הראשון צריך לנהוג כן לעולם ואם בפעם הראשון לא השלים אפילו בחול א"צ להשלים ומיהו במקום שעושין ממנו ת"צ וקורין ויחל והוא נמנה עמהם צריך להשלים עססי' רמ"ט וסי' תקע"ב ס"ב ונ"ל מנהג טוב לו' הסליחות קודם תפלת המנחה כי מן המנחה ולמעלה חל ר"ח מ"א. וכ' עוד המ"א בסי' תקע"ט סק"ו דבער"ח במקום שאומרים דברי כבושים יאמרו קודם התפלה ע"ש ומ"ע כ' שימהרו בסעודת הלילה שלא ליכנס בה כשהוא מעונה עמ"א ובע"ש אין לו' י"כ קטן כי אם ביום ה' עסי' תק"נ ולענין אם יש שום חשש להתענות ערב חנוכה בעבור ר"ח טבת עיין דבר שמואל סי' של"ט ועסי' תר"ע סק"ב מ"ש שם:
+**המנהג דמעיקרא הכי קבילו עלייהו ב"י.** ודוקא שהתנו בפירוש אבל בסתם אין להקל להם כלל כנה"ג. ואף במקום שנהגו לעשות אין הבעל יכול לכופה ולעבדיו העברים אין יכול לכופן למלאכה כבידה ובעצמו מות' אפי' מלאכ' כבידה ב"ח ע"ש. נהגו קצת להתענות ער"ח ואם חל ר"ח ביום א' מתענין ביום ה'. ב"ח סימן תרפ"ו ומנהגים. ואם חל ר"ח בשבת מתענין ביום ו' וכ"מ סי' ת"ע אבל הרמ"ע כתב בתשובה דלעולם יש להתענות יום הכניסה שלפני המולד. ושמעתי שהמקובל מהר"י סרוק התענה ביום המולד עד שהגיע המולד ואז אכל אפי' חל המולד בחצי היום ועכ"פ מי שיש לו מנהג צריך לנהוג כך ואסו' לשנותו עד שיתירו לו נדרו. ופשוט דאפילו בערב שבת צריך להשלים כמו שכתב ביורה דעה לענין יום שמת בו אביו דאפילו חל פעם ראשון בחול צריך להשלים אפי' אם חל אח"כ בע"ש ה"ה כאן אם השלים בפעם הראשון צריך לנהוג כן לעולם ואם בפעם הראשון לא השלים אפילו בחול א"צ להשלים ומיהו במקום שעושין ממנו ת"צ וקורין ויחל והוא נמנה עמהם צריך להשלים עססי' רמ"ט וסי' תקע"ב ס"ב ונ"ל מנהג טוב לו' הסליחות קודם תפלת המנחה כי מן המנחה ולמעלה חל ר"ח מ"א. וכ' עוד המ"א בסי' תקע"ט סק"ו דבער"ח במקום שאומרים דברי כבושים יאמרו קודם התפלה ע"ש ומ"ע כ' שימהרו בסעודת הלילה שלא ליכנס בה כשהוא מעונה עמ"א ובע"ש אין לו' י"כ קטן כי אם ביום ה' עסי' תק"נ ולענין אם יש שום חשש להתענות ערב חנוכה בעבור ר"ח טבת עיין דבר שמואל סי' של"ט ועסי' תר"ע סק"ב מ"ש שם:
 
 
 
@@ -29304,7 +29304,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/435:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/435:3)
 
 
-**לא** **יברך.** אבל על הבדיקה שבתוך הפסח צריך לברך אעפ"י שביטל. ח"י והט"ז נסתפק בזה דאם ביטלו אם צריך לבער ע"ש. ומדברי המ"א משמע שדעתו שיש לברך אע"פ שביטלו אך היכא שבדק וביטל ומצא חמץ בתוך הפסח הניח בצ"ע אם יברך עליו כיון שביטלו קודם פסח וקיים תקנת חכמים בבדיקה ולענ"ד נראה עיקר שיש לברך בשעת ביעורו וגם המ"א עצמו בר"ס תמ"ו כתב בפשיטות דצריך לברך בשעת הביעור בין אם נתחמץ לו דבר בתוך פסח בין במוצ' חמץ בתוך פסח צריך לברך וכאן הניח הדבר בספק וצ"ע. וכל זה בנמצא חמץ גמור אבל חמץ משהו שנמצא תוך פסח אין לברך עליו עמ"א סימן תמ"ו ס"ק א':
+**לא יברך.** אבל על הבדיקה שבתוך הפסח צריך לברך אעפ"י שביטל. ח"י והט"ז נסתפק בזה דאם ביטלו אם צריך לבער ע"ש. ומדברי המ"א משמע שדעתו שיש לברך אע"פ שביטלו אך היכא שבדק וביטל ומצא חמץ בתוך הפסח הניח בצ"ע אם יברך עליו כיון שביטלו קודם פסח וקיים תקנת חכמים בבדיקה ולענ"ד נראה עיקר שיש לברך בשעת ביעורו וגם המ"א עצמו בר"ס תמ"ו כתב בפשיטות דצריך לברך בשעת הביעור בין אם נתחמץ לו דבר בתוך פסח בין במוצ' חמץ בתוך פסח צריך לברך וכאן הניח הדבר בספק וצ"ע. וכל זה בנמצא חמץ גמור אבל חמץ משהו שנמצא תוך פסח אין לברך עליו עמ"א סימן תמ"ו ס"ק א':
 
 
 
@@ -29331,7 +29331,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/436:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/436:3)
 
 
-**א"צ** **לבדוק.** וכתב ב"ח ומ"א דאם יש שם חמץ ידוע חייב לבערו לעולם קודם שיצא ועיין ח"י:
+**א"צ לבדוק.** וכתב ב"ח ומ"א דאם יש שם חמץ ידוע חייב לבערו לעולם קודם שיצא ועיין ח"י:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 436:4
@@ -29438,7 +29438,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/437:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/437:6)
 
 
-**וי"א** **דצריך להחזיר.** והב"ח פסק כדיע' א' דאין להוציא ממון מיד מוחזק עיין בתש"א סי' ב' וע' בפר"ח ובח"י:
+**וי"א דצריך להחזיר.** והב"ח פסק כדיע' א' דאין להוציא ממון מיד מוחזק עיין בתש"א סי' ב' וע' בפר"ח ובח"י:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 437:7
@@ -29462,7 +29462,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/437:9](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/437:9)
 
 
-**שיש בו** **דעת.** היינו שהגיע לחינוך:
+**שיש בו דעת.** היינו שהגיע לחינוך:
 
 
 
@@ -29497,7 +29497,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/438:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/438:4)
 
 
-**צריך לחזור** **ולבדוק.** ואם יש בו דעת נאמן לומר שאכלו. מ"א:
+**צריך לחזור ולבדוק.** ואם יש בו דעת נאמן לומר שאכלו. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 438:5
@@ -29599,7 +29599,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/440:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/440:6)
 
 
-**אבל אם הוא** **קודם י"ט.** וה"ה בחה"מ יש לעשות מחיצה אע"פ שעתיד ליטלו למחר אבל אם לא הניח אלא לחצי יום יש להקל בכפיות כלי מ"א. וח"י כתב דיבער אותו אם אינו מחויב לשלם לנכרי ואין לטרוח לעשות מחיצה בחה"מ ע"ש:
+**אבל אם הוא קודם י"ט.** וה"ה בחה"מ יש לעשות מחיצה אע"פ שעתיד ליטלו למחר אבל אם לא הניח אלא לחצי יום יש להקל בכפיות כלי מ"א. וח"י כתב דיבער אותו אם אינו מחויב לשלם לנכרי ואין לטרוח לעשות מחיצה בחה"מ ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 440:7
@@ -29749,7 +29749,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:12](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/442:12)
 
 
-**אלא** **מבטל.** ואם אירע שלא ביטל חמץ חייב לבער בכל גוונ'. ט"ז:
+**אלא מבטל.** ואם אירע שלא ביטל חמץ חייב לבער בכל גוונ'. ט"ז:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 442:13
@@ -30204,7 +30204,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:20](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/447:20)
 
 
-**ובכרכשות אינו מועיל** **הדח'.** למוליית' שבפנים וכן בגבינה לא מהני הדחה כמו בכרכשות. ועש"ת ב"ח סי' קכ"ג וכתב הט"ז דאם היה הבשר יבש תוך החדר שמנהלים שם קמח לא מהני' הדח'. יש לזהר שלא לנהל קמחא דפסתא סמוך למאכלי' ומשקים או כלים של פסח מקום שאבק הקמח יכול להגיע וכתב בתשו' חוט השני סימן נ"ה אפילו בשר יבש שנמלח וחתכו תוך המלח שום בסכין אפילו אינו מקונח וחתכו אותם דק דק ושמו אותם על בשר למיהב בה טעמ' וריחא מ"מ יש להתיר הבשר ע"י הדחה כמו שאר בשר יבש:
+**ובכרכשות אינו מועיל הדח'.** למוליית' שבפנים וכן בגבינה לא מהני הדחה כמו בכרכשות. ועש"ת ב"ח סי' קכ"ג וכתב הט"ז דאם היה הבשר יבש תוך החדר שמנהלים שם קמח לא מהני' הדח'. יש לזהר שלא לנהל קמחא דפסתא סמוך למאכלי' ומשקים או כלים של פסח מקום שאבק הקמח יכול להגיע וכתב בתשו' חוט השני סימן נ"ה אפילו בשר יבש שנמלח וחתכו תוך המלח שום בסכין אפילו אינו מקונח וחתכו אותם דק דק ושמו אותם על בשר למיהב בה טעמ' וריחא מ"מ יש להתיר הבשר ע"י הדחה כמו שאר בשר יבש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 447:21
@@ -31687,7 +31687,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/456:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/456:3)
 
 
-**ולא** **ידחק.** ולא יניח ידו על הקמח ד"מ (דלא ילוש יפה ואח"כ בבישולו יתחמץ):
+**ולא ידחק.** ולא יניח ידו על הקמח ד"מ (דלא ילוש יפה ואח"כ בבישולו יתחמץ):
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 456:4
@@ -32166,7 +32166,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/461:8](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/461:8)
 
 
-**שרוי** **במים.** וכתב המ"א ודוקא דעבד או לזקן או חולה אפי' לכתחלה. ואם א"א לו לאכול השרוי במים שרינן ליה אף שרוי ביין ושאר משקים. ובשאר כל אדם אף דעבד אינו יוצא בשרוי ביין או במשקים. וכל זה אין חילוק בין מה שמברכין עליו על אכילת מצה או לאפיקומן וע' ב"ח:
+**שרוי במים.** וכתב המ"א ודוקא דעבד או לזקן או חולה אפי' לכתחלה. ואם א"א לו לאכול השרוי במים שרינן ליה אף שרוי ביין ושאר משקים. ובשאר כל אדם אף דעבד אינו יוצא בשרוי ביין או במשקים. וכל זה אין חילוק בין מה שמברכין עליו על אכילת מצה או לאפיקומן וע' ב"ח:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 461:9
@@ -32273,7 +32273,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/462:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/462:4)
 
 
-**עם** **מים.** וה"ה נילוש תחלה עם מי פירות ואח"כ באו למים קודם שנאפה או להיפך ח"י ע"ש (וכן כשנתייבש המ"פ תוך הקמח ואח"כ בא המים עליהם. ר"ן ופר"ח ע"ש רשב"א מתירו):
+**עם מים.** וה"ה נילוש תחלה עם מי פירות ואח"כ באו למים קודם שנאפה או להיפך ח"י ע"ש (וכן כשנתייבש המ"פ תוך הקמח ואח"כ בא המים עליהם. ר"ן ופר"ח ע"ש רשב"א מתירו):
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 462:5
@@ -33065,7 +33065,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/470:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/470:3)
 
 
-**ביום** **ה'.** ואם חל ער"פ בערב שבת מתענין בערב שבת. וכ' מהרי"ל בתשובה סי' קע"ג דתענית בכורים צריך להשלים דהוי ת"צ וע"ל ס"ס רמ"ט מש"ש ואם קשה להם התענית ביום ה' כיון שאין רשאי לסעוד טרם בדיקת חמץ ויש בכורים שצריכים לבדוק הרבה חדרים (ובש"ג מצוה היא כדי שיבדוק יפה) יטעום טעימה בעלמא או יצוה לאחר לבדוק מהרי"ל וכ' מהר"ש הלוי חא"ח סי' ג' בכורים יכולין לאכול על סעודת ברית מילה והמחמיר תע"ב עכ"ל. וכ' המ"א ובמדינתינו נהגו להחמיר. ובתשובת חוט השני סימן כ"ה כ' דבעל ברית וסנדק ואבי הבן מותרים לאכול על המיל' ויפרעו תענית אחר כמו בעשרת ימי תשובה או המתענים בה"ב או יתיר נדר. ופר"ח כ' דהמיקל בבכורים אף בלא התרה בסעודת מצוה לא הפסיד ע"ש. וא"ז כ' כשמתענה בשביל בנו מותר לאכול על המילה אף אותו שאינו בעל ברית ע"ש וע' ח"י:
+**ביום ה'.** ואם חל ער"פ בערב שבת מתענין בערב שבת. וכ' מהרי"ל בתשובה סי' קע"ג דתענית בכורים צריך להשלים דהוי ת"צ וע"ל ס"ס רמ"ט מש"ש ואם קשה להם התענית ביום ה' כיון שאין רשאי לסעוד טרם בדיקת חמץ ויש בכורים שצריכים לבדוק הרבה חדרים (ובש"ג מצוה היא כדי שיבדוק יפה) יטעום טעימה בעלמא או יצוה לאחר לבדוק מהרי"ל וכ' מהר"ש הלוי חא"ח סי' ג' בכורים יכולין לאכול על סעודת ברית מילה והמחמיר תע"ב עכ"ל. וכ' המ"א ובמדינתינו נהגו להחמיר. ובתשובת חוט השני סימן כ"ה כ' דבעל ברית וסנדק ואבי הבן מותרים לאכול על המיל' ויפרעו תענית אחר כמו בעשרת ימי תשובה או המתענים בה"ב או יתיר נדר. ופר"ח כ' דהמיקל בבכורים אף בלא התרה בסעודת מצוה לא הפסיד ע"ש. וא"ז כ' כשמתענה בשביל בנו מותר לאכול על המילה אף אותו שאינו בעל ברית ע"ש וע' ח"י:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 470:4
@@ -34156,7 +34156,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/489:13](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/489:13)
 
 
-**מבעוד** **יום.** עיין ט"ז ומ"א וח"י. ונ"ל דמותר לספור אחר צאת הכוכבים אפי' לא התפלל עדיין ערבית אפילו במ"ש. מ"א ע"ש:
+**מבעוד יום.** עיין ט"ז ומ"א וח"י. ונ"ל דמותר לספור אחר צאת הכוכבים אפי' לא התפלל עדיין ערבית אפילו במ"ש. מ"א ע"ש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 489:14
@@ -35876,7 +35876,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/513:7](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/513:7)
 
 
-**שלא** **יגע.** דשמא ינענע אותה:
+**שלא יגע.** דשמא ינענע אותה:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 513:8
@@ -38063,7 +38063,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/548:9](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/548:9)
 
 
-**שעה** **א'.** כלומר שעה מועטת. מ"ב:
+**שעה א'.** כלומר שעה מועטת. מ"ב:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 548:10
@@ -39281,7 +39281,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/562:13](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/562:13)
 
 
-**מבעוד** **יום.** משמע אע"פ שקבלו אח"כ בלילה לא מהני והיינו דאין עולה לו תענית יום שלם אבל עולה לו לתענית שעות ומתפלל ענינו כיון שקבלו קודם שהתחיל להתענות לשם חובה. ועיין אחרונים ובסעיף י':
+**מבעוד יום.** משמע אע"פ שקבלו אח"כ בלילה לא מהני והיינו דאין עולה לו תענית יום שלם אבל עולה לו לתענית שעות ומתפלל ענינו כיון שקבלו קודם שהתחיל להתענות לשם חובה. ועיין אחרונים ובסעיף י':
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 562:14
@@ -40239,7 +40239,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/581:6](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/581:6)
 
 
-**בערב** **ר"ה.** וה"ה עיה"כ ודוקא במקום שמרבים בסליחות מ"א. ועיין ב"י וט"ז סי' קל"א דוידוי ותחנונים אין אומרים אצל אבל:
+**בערב ר"ה.** וה"ה עיה"כ ודוקא במקום שמרבים בסליחות מ"א. ועיין ב"י וט"ז סי' קל"א דוידוי ותחנונים אין אומרים אצל אבל:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 581:7
@@ -42116,7 +42116,7 @@ Three steps. Look at the Magen Avraham. And it is obvious that it is talking abo
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/623:5](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/623:5)
 
 
-**ז'** **פעמים.** הטעם ללוות השכינה שמתעלה לעלות למעלה משבעה רקיעים:
+**ז' פעמים.** הטעם ללוות השכינה שמתעלה לעלות למעלה משבעה רקיעים:
 
 
 Seven times. The reason is to accompany the Shechinah that rises upwards through the seven heavenly firmaments.
@@ -42878,7 +42878,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/636:2](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/636:2)
 
 
-**למ"ד** **יום.** ה"ה אפי' תחלת השנ'. ט"ז:
+**למ"ד יום.** ה"ה אפי' תחלת השנ'. ט"ז:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 636:3
@@ -44522,7 +44522,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/668:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/668:4)
 
 
-**ואין** **מברכין.** ולכן אין לאכול בלילה עד שחשיכה הגמ"נ וכ"כ רש"ל בתשובה סי' ס"ח. וב"ח ולבוש. ומ"מ נ"ל דאם אכל לאחר תפלת ערבית מבע"י לא יברך לישב בסוכה דכבר קיבל ש"ע בתפילתו ובקידוש מ"א. וט"ז חולק עליהם ומסיים מאן יהיב לן משופרי שופרי ואכלינן באותה שעה בסוכה רק שאין מברכים לישב בסוכה כנלע"ד ברור עכ"ל עיין שם:
+**ואין מברכין.** ולכן אין לאכול בלילה עד שחשיכה הגמ"נ וכ"כ רש"ל בתשובה סי' ס"ח. וב"ח ולבוש. ומ"מ נ"ל דאם אכל לאחר תפלת ערבית מבע"י לא יברך לישב בסוכה דכבר קיבל ש"ע בתפילתו ובקידוש מ"א. וט"ז חולק עליהם ומסיים מאן יהיב לן משופרי שופרי ואכלינן באותה שעה בסוכה רק שאין מברכים לישב בסוכה כנלע"ד ברור עכ"ל עיין שם:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 668:5
@@ -44726,7 +44726,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/672:4](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/672:4)
 
 
-**כל** **הלילה.** בב"י כתב דהוי ספיקא דדינא וא"כ משמע שאין לברך אבל מדסתם בש"ע משמע דעתו שיברך ורש"ל כ' דוקא עד חצות וא"כ אחר חצות אין לברך ובהגמ"נ כתב כל זמן שבני הבית נעורים אפי' עד עמוד השחר. וכן נ"ל להורות אבל אם ישנים אין לברך עליהם. מ"א:
+**כל הלילה.** בב"י כתב דהוי ספיקא דדינא וא"כ משמע שאין לברך אבל מדסתם בש"ע משמע דעתו שיברך ורש"ל כ' דוקא עד חצות וא"כ אחר חצות אין לברך ובהגמ"נ כתב כל זמן שבני הבית נעורים אפי' עד עמוד השחר. וכן נ"ל להורות אבל אם ישנים אין לברך עליהם. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 672:5
@@ -45000,7 +45000,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/678:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/678:3)
 
 
-**יקנה** **לנ"ח.** היינו נר אחד והמותר ליין קידוש. מ"א:
+**יקנה לנ"ח.** היינו נר אחד והמותר ליין קידוש. מ"א:
 
 
 
@@ -45369,7 +45369,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/690:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/690:3)
 
 
-**לא יקרא** **וכו'.** דשמא יתן השומע לבו לזה הקורא ולא לש"ץ ב"י א"ח משמע דהוא עצמו יכול לשמוע לש"ץ אע"פ שקורא. מ"א:
+**לא יקרא וכו'.** דשמא יתן השומע לבו לזה הקורא ולא לש"ץ ב"י א"ח משמע דהוא עצמו יכול לשמוע לש"ץ אע"פ שקורא. מ"א:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 690:4
@@ -45591,7 +45591,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/692:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/692:3)
 
 
-**לא** **ביום.** שכבר אמרו פיוטים. לבוש:
+**לא ביום.** שכבר אמרו פיוטים. לבוש:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 692:4
@@ -45795,7 +45795,7 @@ Seven times. The reason is to accompany the Shechinah that rises upwards through
 [https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/696:3](https://torahapp.org/share/book/Ba%27er%20Hetev%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/696:3)
 
 
-**אינו** **מנהג.** ובמהרי"ל ואבודרהם משמע דיש לנהוג כן:
+**אינו מנהג.** ובמהרי"ל ואבודרהם משמע דיש לנהוג כן:
 
 
 ###### Ba'er Hetev on Shulchan Arukh, Orach Chayim 696:4

@@ -1294,7 +1294,7 @@ To Avraham the son of Meir may He send courage, [as he] desires to explain the M
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Esther/r/7:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Esther/r/7:7:1)
 
 
-**כי כלתה**כמו כי כלה היא.
+**כי כלתה** כמו כי כלה היא.
 
 
 

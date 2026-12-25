@@ -4576,5 +4576,5 @@ Version (He): Vilna Edition (Segments: 492, License: Public Domain)
 [https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Chullin/r/142a:3](https://torahapp.org/share/book/Chokhmat%20Shlomo%20on%20Chullin/r/142a:3)
 
 
-**** :
+:
 

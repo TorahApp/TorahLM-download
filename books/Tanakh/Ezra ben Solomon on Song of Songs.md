@@ -2784,7 +2784,7 @@ footnotes:
 **פשטתי את כתנתי.** התנצלתי את עדיי המשל על הכבוד שהיה שוכן בקרבי ונסתלק:
 
 
-**** The people Israel says **“I had taken off my robe; was I to don it again?”**: I had stripped myself of my adornments. The parable refers to the Glory which had dwelled within me and had departed.
+The people Israel says **“I had taken off my robe; was I to don it again?”**: I had stripped myself of my adornments. The parable refers to the Glory which had dwelled within me and had departed.
 
 
 ###### Ezra ben Solomon on Song of Songs 5:3:2

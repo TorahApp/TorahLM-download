@@ -374,7 +374,7 @@ Another explanation: Just as a poor person kneads and bakes his own dough becaus
 [https://torahapp.org/share/book/Kimcha%20Davshuna%20on%20Pesach%20Haggadah/s/Magid,_Story%20of%20the%20Five%20Rabbis/r/1:1](https://torahapp.org/share/book/Kimcha%20Davshuna%20on%20Pesach%20Haggadah/s/Magid,_Story%20of%20the%20Five%20Rabbis/r/1:1)
 
 
-**מעשה בר' אליעזר ור' יהושע וכו' שהיו מסובין בבני ברק.**בזאת הבבא מקש' הרבה קושיו' האברבנילו בזבח פסח איך יתכן שנזדמנו כל אלו החכמי' שזה דירתו בלוד וזה בפקיעין ואיך כל אחד נעתק ממקומו ללון בכמו זה המקום בחג הפסח הנכבד הזה אשר ברגילות כל אדם להעביר עצמו לשמוח עם בני ביתו וזה המקו' בלתי רשום ולא נקרא שמו עלי אדמות ומקומות ארץ ישראל ולא בבל רק בכאן. ומתר' שהנכון הוא בעיניו שהיו מסובין בבית על כרים וכסתות מרוקמות זהב והיינו בבני ברק שהיה הזהב והאבנים טובות מבהיקות כברקים להורות על עוצם זריזות בכבוד הלילה הזה להיות יושבים מסובים כבני מלכים אמנם לפי הפשט הוא שם מקום.
+**מעשה בר' אליעזר ור' יהושע וכו' שהיו מסובין בבני ברק.** בזאת הבבא מקש' הרבה קושיו' האברבנילו בזבח פסח איך יתכן שנזדמנו כל אלו החכמי' שזה דירתו בלוד וזה בפקיעין ואיך כל אחד נעתק ממקומו ללון בכמו זה המקום בחג הפסח הנכבד הזה אשר ברגילות כל אדם להעביר עצמו לשמוח עם בני ביתו וזה המקו' בלתי רשום ולא נקרא שמו עלי אדמות ומקומות ארץ ישראל ולא בבל רק בכאן. ומתר' שהנכון הוא בעיניו שהיו מסובין בבית על כרים וכסתות מרוקמות זהב והיינו בבני ברק שהיה הזהב והאבנים טובות מבהיקות כברקים להורות על עוצם זריזות בכבוד הלילה הזה להיות יושבים מסובים כבני מלכים אמנם לפי הפשט הוא שם מקום.
 
 
 **Rabbi Eliezer, Rabbi Joshua, Rabbi Elazar ben Azariah, and Rabbi Akiva were dining together in B'nai Brak:** Abarbanel asks many questions regarding this passage. Why did the sages uproot themselves from their homes to be together on Seder night when people usually go to great trouble to be with their own household on Passover. Why were they in a place called B'nai Brak? It was not a well known location; it is not even mentioned among the towns of the land of Israel or Babylonia. Abarbanel understands b'nai b'rak not as a name but as a description of the items they used on Seder night; he suggests that each of them was in his own home leaning on the finest pillows and couches which were like b'nai b'rak , 'shining items.' Abarbanel suggests that the if the sages were together, they were in the home of Rabbi Elazar ben Azariah, who was a rich man and also the head of the Sanhedrin.
@@ -389,7 +389,7 @@ Literally, however, B'nai B'rak is the name of a place.
 **רבותינו הגיע זמן ק"ש של שחרית.** בא ללמד שאלמלא היות הקרי' שמע מצוה עוברת עדין לא היו נמנעים מלספר ביציאת מצרים.
 
 
-**Our teachers, the time of the morning Sh'ma has arrived:**This comes to teach us that if they hadn’t feared missing out on the time in which the Sh'ma was to be recited they would not have stopped discussing the Exodus from Egypt.
+**Our teachers, the time of the morning Sh'ma has arrived:** This comes to teach us that if they hadn’t feared missing out on the time in which the Sh'ma was to be recited they would not have stopped discussing the Exodus from Egypt.
 
 
 ###### Kimcha Davshuna on Pesach Haggadah, Magid, Story of the Five Rabbis 2:1
@@ -612,7 +612,7 @@ One should explain the meaning of “the Holy One calculates the end.” Since t
 **שלא אחד בלבד עמד עלי' לכלותינו.** כלומ' לא המצריים לבדם עמדו עלינו להרע לנו ולכלותינו אלא שבכל דור ודור עומדים עלינו להרע לנו בכח אותה הגזרה של הגליות שנגזרה בין הבתרים והקדוש ברוך הוא מצילנו מידם כמו שהבטיחנו.
 
 
-**It was not just one who rose up against us:**That is, it was not just the Egyptians who rose up against us to harm and destroy us. Rather there were those in every generation who rose up against us to harm us though the strength of this decree of exile which was made at the time of the “Covenant of the Pieces. The Holy One, however, saved us just as He had promised.
+**It was not just one who rose up against us:** That is, it was not just the Egyptians who rose up against us to harm and destroy us. Rather there were those in every generation who rose up against us to harm us though the strength of this decree of exile which was made at the time of the “Covenant of the Pieces. The Holy One, however, saved us just as He had promised.
 
 
 
@@ -629,7 +629,7 @@ One should explain the meaning of “the Holy One calculates the end.” Since t
 **צא ולמד מה בקש לבן הארמי לעשות ליעקב.** שגם הוא בא מכח אותה הגזירה שפרעה לא גזר אלא על הזכרים ולבן בקש לעקור את הכל שאמר יש לאל ידי לעשות עמכם רע. שאלמלא החלום כמו שמפרש ואלקי אביכם אמש אמר אלי השמר לך מדבר מעשות היה לו לומר אלא שלבן היה מכשף גדול ואפילו בדבריו ובהזכרותיו והשבעותיו השדים היה יכול לבלוע יעקב ולהזיק ולכלות את זרעו. וזהו שנאמר ארמי אובד אבי שבא בהסכמה מוחלטת לאבדו לולא הקדוש ברוך הוא נטל לו כחו והקב"ה מצרף לו מחשבה רעה למעשה לכן נאמר ארמי אובד אבי. ולאחר שנצול מלבן נוסף לו פגע אחר וכו' שנאמר וירד מצרימה אנוס על פי הדבור. וכמו שדרשו בפרק רבי עקיבא ראוי היה יעקב אבינו לרדת בשלשלאות של ברזל אלא שזכותו גרם לו וירד בכבוד גדול. שנאמר בחבלי אדם אמשכם בעבותות אהבה. הדבר הוא רוח הקדש. כמו שכתוב והדבר אין בהם.
 
 
-**Come and see what Laban the Aramean sought to do to Jacob:**(Laban was also among those included in God's promise). Pharaoh made a decree against the males while Laban sought to uproot them all: Laban said, “It is within my power to do with you evil," (Gen. 31:29) if it weren't for the dream as has been explained, “But the God of your father hadn’t said to me yesterday, beware of speaking against Jacob.” It should have said, “Of acting.” However, Laban was a great wizard so that even his words, the things he mentions, and his oaths to demons could have swallowed up Jacob, harming him and his offspring. That Torah literally says, An Aramean destroys my father. Laban came with absolute certainty he could destroy Jacob had God not taken his strength from him. Why does it say that he "destroys?" The Holy One made his thought as serious as an action, therefore, the Torah says, An Aramean destroys my father. After God saved Jacob and his family from Laban another misfortune took place, as it says, He went down to Egypt, compelled by Divine decree. We find this explanation in Talmud Shabbat: It was fitting for our father Jacob to go down into Egypt in iron chains, but his merit saved him, for it is written, "I drew them with the cords of a man, with bands of love; and I was to them as they that take off the yoke on their jaws, and I laid meat before them."
+**Come and see what Laban the Aramean sought to do to Jacob:** (Laban was also among those included in God's promise). Pharaoh made a decree against the males while Laban sought to uproot them all: Laban said, “It is within my power to do with you evil," (Gen. 31:29) if it weren't for the dream as has been explained, “But the God of your father hadn’t said to me yesterday, beware of speaking against Jacob.” It should have said, “Of acting.” However, Laban was a great wizard so that even his words, the things he mentions, and his oaths to demons could have swallowed up Jacob, harming him and his offspring. That Torah literally says, An Aramean destroys my father. Laban came with absolute certainty he could destroy Jacob had God not taken his strength from him. Why does it say that he "destroys?" The Holy One made his thought as serious as an action, therefore, the Torah says, An Aramean destroys my father. After God saved Jacob and his family from Laban another misfortune took place, as it says, He went down to Egypt, compelled by Divine decree. We find this explanation in Talmud Shabbat: It was fitting for our father Jacob to go down into Egypt in iron chains, but his merit saved him, for it is written, "I drew them with the cords of a man, with bands of love; and I was to them as they that take off the yoke on their jaws, and I laid meat before them."
 
 
 ###### Kimcha Davshuna on Pesach Haggadah, Magid, First Fruits Declaration 3:1
@@ -651,7 +651,7 @@ One should explain the meaning of “the Holy One calculates the end.” Since t
 **ויהי שם לגוי גדול מלמד שהיו מצויינים.** מסומנים לגוי גדול ניכרים וידועים ונקבצים במקום אחד ולא נפרדים ופזורים ועם היותם אנשים מעטים היו נחשבים אומה בפני עצמה.
 
 
-**And there he became a great nation, they were distinguishable:**They had the signs of being a great nation, recognizable, and well known, gathered together in one place and not scattered about throughout the land. Even though they were few in numbers, they were recognized as a nation unto themselves.
+**And there he became a great nation, they were distinguishable:** They had the signs of being a great nation, recognizable, and well known, gathered together in one place and not scattered about throughout the land. Even though they were few in numbers, they were recognized as a nation unto themselves.
 
 
 ###### Kimcha Davshuna on Pesach Haggadah, Magid, First Fruits Declaration 6:1
@@ -820,7 +820,7 @@ Another explanation of the division into three groups: the first three plagues w
 **כמה מעלות טובות למקום עלינו.** יש מפרשים לפי שאלו התנאים היו מעלין כל אחד ואחד בחשבון המכות. לפיכך אמר מעלות טובות למקום עלינו. כלומר עדין נוכל לשפר ולהרבות במעלות הטובות והנסים שעשה המקום ברוב חבתו אלינו.
 
 
-**How many favors the Omnipresent has bestowed upon us:**Commentators explain that since the Tanna'im in the previous passages deal with the number of plagues, therefore we now turn our attention to the number of favors which God has bestowed upon us. Just as we can increase the count of curses, we can also increase the number of miracles which God performed out of His great love for us.
+**How many favors the Omnipresent has bestowed upon us:** Commentators explain that since the Tanna'im in the previous passages deal with the number of plagues, therefore we now turn our attention to the number of favors which God has bestowed upon us. Just as we can increase the count of curses, we can also increase the number of miracles which God performed out of His great love for us.
 
 
 ###### Kimcha Davshuna on Pesach Haggadah, Magid, Dayenu 2:1

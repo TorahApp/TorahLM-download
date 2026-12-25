@@ -267,7 +267,7 @@ Version (He): Friedberg Edition (Segments: 35, License: Public Domain)
 [https://torahapp.org/share/book/Kiryat%20Sefer%20on%20Mishneh%20Torah%2C%20One%20Who%20Injures%20a%20Person%20or%20Property/r/4:22:1](https://torahapp.org/share/book/Kiryat%20Sefer%20on%20Mishneh%20Torah%2C%20One%20Who%20Injures%20a%20Person%20or%20Property/r/4:22:1)
 
 
-**הניח** גחלת על לב עבדו של חברו הוי כגופו דהוה ליה לסלקה ופטור ובהמתו כממונו דאין בו דעת לסלקה וחייב כדאיתא שלהי כיצד הרגל:
+**הניח**  גחלת על לב עבדו של חברו הוי כגופו דהוה ליה לסלקה ופטור ובהמתו כממונו דאין בו דעת לסלקה וחייב כדאיתא שלהי כיצד הרגל:
 
 
 

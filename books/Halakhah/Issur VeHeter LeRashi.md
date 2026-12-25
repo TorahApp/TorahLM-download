@@ -1109,7 +1109,7 @@ The Shabbat that is before Passover people are accustomed to call Shabbat haGado
 [https://torahapp.org/share/book/Issur%20VeHeter%20LeRashi/r/77:1](https://torahapp.org/share/book/Issur%20VeHeter%20LeRashi/r/77:1)
 
 
-א.**דין תרנגול.** שוב הובא לפני רבינו תרנגול אחד שנשבר לו עצם הירך ולא ‏סמוך לצומת הגידין והכשירו רבי הואיל ולא היה יוצא העצם חוץ לבשר ואפילו (כ׳ א׳) יצא ‏אם בשר חופה את רוב עוביו כשר אבל אם נשבר סמוך לחיבורו של עצם השוק מקום ‏שצומתין שם הגידין צריך בדיקה שלא יהא מנותק אחר הגידין ויבדקו אם ימצאו כלן ‏הגידין שהם ששה עשר כשרה ואם לאו טרפה.‏
+א. **דין תרנגול.** שוב הובא לפני רבינו תרנגול אחד שנשבר לו עצם הירך ולא ‏סמוך לצומת הגידין והכשירו רבי הואיל ולא היה יוצא העצם חוץ לבשר ואפילו (כ׳ א׳) יצא ‏אם בשר חופה את רוב עוביו כשר אבל אם נשבר סמוך לחיבורו של עצם השוק מקום ‏שצומתין שם הגידין צריך בדיקה שלא יהא מנותק אחר הגידין ויבדקו אם ימצאו כלן ‏הגידין שהם ששה עשר כשרה ואם לאו טרפה.‏
 
 
 ###### Issur VeHeter LeRashi 77:2
@@ -1117,7 +1117,7 @@ The Shabbat that is before Passover people are accustomed to call Shabbat haGado
 [https://torahapp.org/share/book/Issur%20VeHeter%20LeRashi/r/77:2](https://torahapp.org/share/book/Issur%20VeHeter%20LeRashi/r/77:2)
 
 
-ב.**דין חלב מחובר.** חלב מחובר בחתיכה ונמלח עמה אפילו כל שהוא עושה ‏כל החתיכה כולה נבילה לפי שמין במינו הוא ואינו בטל.‏
+ב. **דין חלב מחובר.** חלב מחובר בחתיכה ונמלח עמה אפילו כל שהוא עושה ‏כל החתיכה כולה נבילה לפי שמין במינו הוא ואינו בטל.‏
 
 
 
@@ -1443,7 +1443,7 @@ The Shabbat that is before Passover people are accustomed to call Shabbat haGado
 [https://torahapp.org/share/book/Issur%20VeHeter%20LeRashi/r/103:1](https://torahapp.org/share/book/Issur%20VeHeter%20LeRashi/r/103:1)
 
 
-**שליח צבור.**שליח צבור שטעה ולא הזכיר של ראש חודש בעבודה בתפילת ‏השחר ונזכר בהודאה אומר ר׳ שיחזור לעבודה.‏
+**שליח צבור.** שליח צבור שטעה ולא הזכיר של ראש חודש בעבודה בתפילת ‏השחר ונזכר בהודאה אומר ר׳ שיחזור לעבודה.‏
 
 
 

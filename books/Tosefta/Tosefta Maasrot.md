@@ -104,7 +104,7 @@ One who gathers [produce] in the field -- as soon as he gathered for all his nee
 [https://torahapp.org/share/book/Tosefta%20Maasrot/r/1:7](https://torahapp.org/share/book/Tosefta%20Maasrot/r/1:7)
 
 
-המקדיש את הבור עד שלא שילה וקופה ומששלה וקיפה בא גיזבר ופדאו חייב הקדישו עד שלא שילה וקיפה ובא גזבר ושילה וקיפה ואח"כ פדאו הואיל ובשעת חובתו פטור [היין] משיקפה אע"פ שקיפה קולט מן הגת העליונה ומן הצינור ושותה.
+המקדיש את הבור עד שלא שילה וקופה ומששלה וקיפה (בא גיזבר) ופדאו חייב הקדישו עד שלא שילה וקיפה ובא גזבר ושילה וקיפה ואח"כ פדאו הואיל ובשעת חובתו פטור [היין] משיקפה אע"פ שקיפה קולט מן הגת העליונה ומן הצינור ושותה.
 
 
 One who consecrates his wine vat -- [it is liable for tithes] before the seeds formed lumps and he siphoned off the froth¹ [he is exempt] -- but once the seeds formed lumps and he siphoned off the froth, and the Temple Treasurer came or he redeemed it -- he is liable. [If] he consecrated it before the seeds formed lumps and he siphoned off the froth, and [before] the Temple Treasurer came, or the seeds formed lumps and he siphoned off the froth and and afterwards he redeemed it -- since at the time that [the vat] was subject to being liable (i.e., as the processing had finished) he was exempt, he is exempt. [With respect to] wine whose froth has been siphoned off, even though it has been siphoned off, he may [still] take it from the upper winepress and from the ducts and drink it [without tithing] (Maasr. 1:7).
@@ -242,7 +242,7 @@ One who harvests his vineyard to [sell to] the market, if he does not find a mar
 [https://torahapp.org/share/book/Tosefta%20Maasrot/r/2:6](https://torahapp.org/share/book/Tosefta%20Maasrot/r/2:6)
 
 
-אמר לו צא ולקט לך תאנים מן התאנה אוכל מהן עראי ומעשרן ודאי צא ומלא לך כלכלה זו אוכל מהן עראי ומעשרן דמאי בד"א בעם הארץ אבל בחבר אוכל ואין צריך לעשר דברי רבי רשב"ג אומר בד"א בעם הארץ אבל בחבר לא יאכל עד שיעשר שלא נחשדו חברין תורמין שלא מן המוקף א"ר יהודה [רואה אני את] דברי מדברי [רשב"ג] מוטב יתרמו חבירין שלא מן המוקף ואל יאכילו את עמי הארץ טבלים.
+אמר לו צא ולקט לך תאנים מן התאנה אוכל מהן עראי ומעשרן ודאי צא ומלא לך כלכלה זו אוכל מהן עראי ומעשרן דמאי בד"א בעם הארץ אבל בחבר אוכל ואין צריך לעשר דברי רבי רשב"ג אומר בד"א בעם הארץ אבל בחבר לא יאכל עד שיעשר שלא נחשדו חברין תורמין שלא מן המוקף א"ר (יהודה) [רואה אני את] דברי מדברי [רשב"ג] מוטב יתרמו חבירין שלא מן המוקף ואל יאכילו את עמי הארץ טבלים.
 
 
 [If the owner of a field] said to him, "Go out and gather figs for yourself from the fig tree," he may eat casually from them and tithe them as certainly untithed produce. [If he] said to him, "Go out and fill yourself up this basket," he may eat from them casually and tithe them as Demai. *In what case does this apply?* With [a field belonging to] an *am ha'aretz*, but with [the field of] a *chaver*, he may eat and there is no need to tithe, the words of Rebbi. Rabban Shimon ben Gamaliel says, *In what case does this apply?* With [the field of] an *am ha'aretz*, but with [the field of] a *chaver*, he should not eat until he has tithed, since *chaverim* are not be suspected of taking Terumah [on behalf of other produce] that is not in close by (and thus we can be certain that the *chaver*-owner would not have already tithed these figs (see Ter. 4:3)). Said Rebbi (not "Rabbi Yehuda"), my words are preferable to the words of Rabban Shimon ben Gamaliel. It is better that *chaverim* will take Terumah [from produce] that is not close by and not feed untithed produce to *amei ha'aretz*.

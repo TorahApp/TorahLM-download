@@ -57,7 +57,7 @@ Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 41)
 [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:22:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/3:22:1)
 
 
-**ושאלה אשה משכנתה.**חס ושלום שיתיר הקב"ה לגנוב דעת הבריות שישאלו מהם כלי כסף וכלי זהב. ולא ישיבו להם. אבל לשון ושאלה הוא שתתן לה במתנה. שכן מצינו בגדעון (שופטים ח') ויאמר אליהם גדעון אשאלה מכם שאלה ויתן לי איש נזם שללו וגו'. וכן מצינו בבת שבע (מ"א ב') שאלה אחת קטנה אנכי שואלת מאתך יתן את אבישג השונמית וגו'. הרי מתנה שנקראת בלשון שאלה. ומה שאמר **ושאלה אשה משכנתה** היה לו לומר ושאל איש מאת המצרי. אבל זה קל וחומר כי אם לנשים היו נותנים מתנות כל שכן לאנשים. וכמהו (ישעיה ל"ג) מרבה פסחים בזזו בז קל וחומר הרצים:
+**ושאלה אשה משכנתה.** חס ושלום שיתיר הקב"ה לגנוב דעת הבריות שישאלו מהם כלי כסף וכלי זהב. ולא ישיבו להם. אבל לשון ושאלה הוא שתתן לה במתנה. שכן מצינו בגדעון (שופטים ח') ויאמר אליהם גדעון אשאלה מכם שאלה ויתן לי איש נזם שללו וגו'. וכן מצינו בבת שבע (מ"א ב') שאלה אחת קטנה אנכי שואלת מאתך יתן את אבישג השונמית וגו'. הרי מתנה שנקראת בלשון שאלה. ומה שאמר **ושאלה אשה משכנתה** היה לו לומר ושאל איש מאת המצרי. אבל זה קל וחומר כי אם לנשים היו נותנים מתנות כל שכן לאנשים. וכמהו (ישעיה ל"ג) מרבה פסחים בזזו בז קל וחומר הרצים:
 
 
 ושאלה אשה משכנתה, there can be no question that G’d would condone deceiving people into thinking that one borrows from them while not intending to return the “borrowed” objects. The meaning of the word ושאלה is not “she shall borrow,” but “she shall request as a gift.” We find the root שאל used in that sense in Judges 8,24 when Gideon asks the people who wanted to appoint him as king for something else instead. I quote: אשאלה מכם שאלה ותנו לי איש נזם שללו, “I request from you only one thing, that each one of you give me one nose-ring of the loot you captured, etc.” We also find the word שאל used as a request for a gift when Bat Shva relates this request to her son King Solomon in the name of Adoniah, Solomon’s half brother in Kings I 2,20-21. She said:שאלה אחת קטנה אנכי שואלת מאתך, יותן את אבישג השונמית וגו', “I have a small request from you; Avishag the Shunamite be given as a wife etc.” [clearly this woman was not going to be “on loan” to Adoniah. Ed.] The reason the Torah phrased it as ושאלה אשה משכנתה, when it could have written in general terms ושאל איש מאת מצרי, “let everyone request from an Egyptian, etc.,” was simply that if even the women would give gifts to the departing Israelites there was no need to mention that the men would do likewise. This sort of reasoning is found in Isaiah 33,23 where the lame are mentioned as helping themselves to loot. Need the prophet add that the healthy people did the same?
@@ -74,7 +74,7 @@ Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 41)
 [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:10:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:10:1)
 
 
-**כי כבד פה וכבד לשון אנכי.**זה שהזכיר שני דברים כבד פה וכבד לשון יורה כי משה רבינו לא היה צח (הדבר) [הדבור] באותיות זשצר"ס שהן אותיות השינים זהו שאמר **כי כבד פה** גם לא באותיות הלשון שהם אותיות דטלנ"ת. ועל זה אמר **וכבד לשון**:
+**כי כבד פה וכבד לשון אנכי.** זה שהזכיר שני דברים כבד פה וכבד לשון יורה כי משה רבינו לא היה צח (הדבר) [הדבור] באותיות זשצר"ס שהן אותיות השינים זהו שאמר **כי כבד פה** גם לא באותיות הלשון שהם אותיות דטלנ"ת. ועל זה אמר **וכבד לשון**:
 
 
 כי כבד פה וכבד לשון אנכי. The very fact that Moses mentioned both these deficiencies of his separately is a clear indication that he had difficulty in formulating certain words which are articulated with the teeth. The consonants he had difficulty with were זשרצס, and when he referred to difficulty as כבד פה, he had in mind the letters דתל'ט.
@@ -88,7 +88,7 @@ Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 41)
 [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:22:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:22:1)
 
 
-**בני בכורי ישראל.**מה שמסרתים בידך לשעבד אותם אל תחשוב שהוא מפני שהם קלים בעיני. לא רציתי אלא ליסרם כענין שכתוב (דברים ח') וידעת עם לבבך כי כאשר ייסר איש את בנו ה' אלהיך מיסריך. ואתה הכבדת עליהם עולך. לפיכך אני עתיד להכות את בנך בכורך היא המכה האחרונה שבעשרת מכות וקראם בני בכורי ישראל דרך חשיבות ומעלה כענין שכתוב (הושע א') בני אל חי. וכן הר סיני שהוא מקודש מכל ההרים נקרא ה' ה'. וכן בית המקדש המקודש מכל בית נקרא בית ה' כענין שכתוב (ישעיה נ"ו) כי ביתי בית תפלה:
+**בני בכורי ישראל.** מה שמסרתים בידך לשעבד אותם אל תחשוב שהוא מפני שהם קלים בעיני. לא רציתי אלא ליסרם כענין שכתוב (דברים ח') וידעת עם לבבך כי כאשר ייסר איש את בנו ה' אלהיך מיסריך. ואתה הכבדת עליהם עולך. לפיכך אני עתיד להכות את בנך בכורך היא המכה האחרונה שבעשרת מכות וקראם בני בכורי ישראל דרך חשיבות ומעלה כענין שכתוב (הושע א') בני אל חי. וכן הר סיני שהוא מקודש מכל ההרים נקרא ה' ה'. וכן בית המקדש המקודש מכל בית נקרא בית ה' כענין שכתוב (ישעיה נ"ו) כי ביתי בית תפלה:
 
 
 בני בכורי ישראל. Moses is to tell Pharaoh in G’d’s name that if He had delivered the Israelites under his control in order to discipline them somewhat this was not because He, their G’d, had rejected them. We know this from Moses telling the people in Deuteronomy 8,8 that any discomfort they had ever been subjected to in their journey was due to the discipline administered by a loving father to miscreant children. The father does not enjoy punishing his children but it is necessary in order for them to learn that misconduct carries a price. Pharaoh had greatly exceeded the authority he had to be G’d’s agent in educating the Israelites. As a fitting retribution G’d would kill Pharaoh’s own firstborn during the last of the plagues. When G’d referred to the Israelites as בני בכורי ישראל , this was a complimentary description of them, as for instance the line בני א-ל חי, “Children of the living G’d” in Hoseah 2,1. Similarly, Mount Sinai, a sanctified mountain is also referred to as הר ה', “G’d’s mountain,” in Numbers 10,33. Similarly, the Holy Temple, the holiest of structures, is known as “the House of the Lord” in Isaiah 56,7 The precise wording there is “for My House is called a House of Prayer.”
@@ -102,7 +102,7 @@ Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 41)
 [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:24:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/4:24:1)
 
 
-**ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו.**משה לא היה שם במלון כי כן הזכיר למעלה **ויקח משה את אשתו ואת בניו וירכיבם על החמור**. ובאור הפסוק ששלח אותם לפניו. ואחר כך **וישב מצרימה**. וכיון שכן לא היה משה עתה במלון. ואמר **ויבקש המיתו** כלומר לנער שהיה המלאך נעשה כמין נחש ובולעו מראשו ועד ירכיו וחזר ובולעו מרגליו ועל מקום המילה. ואז **ותקח צפורה צור**. כי הבינה שהיה העונש על שאיחרה זמן המצוה ולא מלה אותו ביום שמיני:
+**ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו.** משה לא היה שם במלון כי כן הזכיר למעלה **ויקח משה את אשתו ואת בניו וירכיבם על החמור**. ובאור הפסוק ששלח אותם לפניו. ואחר כך **וישב מצרימה**. וכיון שכן לא היה משה עתה במלון. ואמר **ויבקש המיתו** כלומר לנער שהיה המלאך נעשה כמין נחש ובולעו מראשו ועד ירכיו וחזר ובולעו מרגליו ועל מקום המילה. ואז **ותקח צפורה צור**. כי הבינה שהיה העונש על שאיחרה זמן המצוה ולא מלה אותו ביום שמיני:
 
 
 ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו; Moses was not present at the inn. The Torah had written prior to this that Moses had taken his wife and his sons and let them ride on the donkey. (verse 20) The meaning of the verse is that he sent his family ahead of him. Immediately afterwards we are told that Moses himself returned to Egypt. If the Torah reports sequentially, Moses could not have been at the inn at the time Tzipporah had this encounter. ויבקש המיתו, the person under threat of death was the boy, seeing that the angel had assumed the form of a serpent about to swallow the little boy. This serpent then spit out the boy and began to devour him from the opposite end, swallowing up to the part where the circumcision was to be performed. At that point, ותקח צפורה צור, Tzipporah understood what the problem was, i.e. that they were being punished for being tardy in performing the boy’s circumcision so that she herself performed it with a sharp flint.
@@ -440,7 +440,7 @@ The prophet speaks about the promise of there being an hereafter, demanding that
 [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:16:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/16:16:1)
 
 
-**איש לאשר באהלו תקחו.**זה אשתו שהיא ראויה להיות נמצאת באהל כענין שכתוב (בראשית י"ח) הנה באהל. וכתיב (תהלים מ"ה) כל כבודה בת מלך פנימה. ולמה הכתוב בדרך אסמכתא שחייב אדם במזונות אשתו ובניו הקטנים וזהו שאמר מספר נפשותיכם:
+**איש לאשר באהלו תקחו.** זה אשתו שהיא ראויה להיות נמצאת באהל כענין שכתוב (בראשית י"ח) הנה באהל. וכתיב (תהלים מ"ה) כל כבודה בת מלך פנימה. ולמה הכתוב בדרך אסמכתא שחייב אדם במזונות אשתו ובניו הקטנים וזהו שאמר מספר נפשותיכם:
 
 
 מספר נפשותיכם איש לאשר באהלו תקחו, as if the Torah had written לאשר באהלו, “for those who are (entitled to be) in his tent.” These include: his wife who is his legal spouse according to Jewish law. When the angel asked Avraham about the whereabouts of his wife, (Genesis 18,8) he replied: הנה באהל, “she is in the tent which is her rightful place.” We have learned from Psalms 45,14 כל כבודה בת מלך פנימה, that the entire measure of female dignity (a Jewish wife being equated with a princess) is within her home. Our verse also teaches as a corollary that the father is obliged to look after the needs of his wife and children. The Torah phrases this as מספר נפשותיכם, “the number of persons belonging to you.”
@@ -521,7 +521,7 @@ The prophet speaks about the promise of there being an hereafter, demanding that
 [https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/22:2:1](https://torahapp.org/share/book/Rabbeinu%20Chananel%20on%20Exodus/r/22:2:1)
 
 
-**אם זרחה השמש עליו.**כלומר שנכנס שם ביום או שנתעכב שם עד הבקר:
+**אם זרחה השמש עליו.** כלומר שנכנס שם ביום או שנתעכב שם עד הבקר:
 
 
 ###### Rabbeinu Chananel on Exodus 22:2:2

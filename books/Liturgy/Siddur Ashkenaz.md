@@ -248,7 +248,7 @@ For the sake of the unification of the Holy One, Blessed be He, and His Divine P
 בשעה שמניח אותו על ראשו להתעטף בו, יאמר:
 
 
-*Cover your head with the*tallis*and say:*
+*Cover your head with the* tallis *and say:*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit 4
@@ -1303,7 +1303,7 @@ footnotes:
 אמרו חכמים (מנחות קי.): מאי דכתיב זאת תורת החטאת וזאת תורת האשם. כל העוסק בתורת חטאת כאילו הקריב חטאת וכל העוסק בתורת אשם כאילו הקריב אשם. ולכן אין די באמירת הפסוקים לבד אלא יתבונן בטעמי הקרבנות ובדיניהם כפי השגתו.
 
 
-*The Talmud (Maseches Menachos 110a) states: Rabbi Isaac asked, “Why does it say (Leviticus 6:18; 7:1) This is the*law*of the sin-offering, this is the*law*of the guilt-offering? To teach us that when one*studies*the*law*of the sin-offering, it is considered as though he had actually brought it on the Altar, and when one*studies*the*law*of the guilt-offering, it is as though he actually brought it on the Altar.” Rather than merely recite the following portions, study them and attempt to learn about the laws and significance of the various sacrifices.*
+*The Talmud (Maseches Menachos 110a) states: Rabbi Isaac asked, “Why does it say (Leviticus 6:18; 7:1) This is the* law *of the sin-offering, this is the* law *of the guilt-offering? To teach us that when one* studies *the* law *of the sin-offering, it is considered as though he had actually brought it on the Altar, and when one* studies *the* law *of the guilt-offering, it is as though he actually brought it on the Altar.” Rather than merely recite the following portions, study them and attempt to learn about the laws and significance of the various sacrifices.*
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Kiyor 2
@@ -1355,7 +1355,7 @@ And Adonoy spoke to Moses to say: Command Aaron and his sons to say, this is the
 אומרים פרשת התמיד. ואם אי אפשר לאומרה בצבור יכול לאומרה בביתו ולחזור לקרותה עם הצבור. ויכוין בפעם השנייה כקורא בתורה (טור). יש מי שמצריך לעמוד בשעת אמירת הקרבנות, דהקרבת קרבן אינו אלא בעמידה (מגן אברהם).
 
 
-*The*Tamid*-offerings, two daily offerings of one lamb at a time, were offered once in the morning and once in the afternoon. The former was the first public-offering brought on the Altar each day. And the latter terminated the day’s offerings. These animals were purchased from the annual half-shekel gifts of the people and were offered on behalf of the entire Jewish People. Before reading this passage we offer a brief prayer.*
+*The* Tamid*-offerings, two daily offerings of one lamb at a time, were offered once in the morning and once in the afternoon. The former was the first public-offering brought on the Altar each day. And the latter terminated the day’s offerings. These animals were purchased from the annual half-shekel gifts of the people and were offered on behalf of the entire Jewish People. Before reading this passage we offer a brief prayer.*
 
 
 
@@ -1637,7 +1637,7 @@ footnotes:
 קבעו לשנות אחר פרשת התמיד פרק איזהו מקומן וברייתא דרבי ישמעאל כדי שיזכה כל אדם ללמוד בכל יום מקרא משנה וגמרא. דברייתא דרבי ישמעאל הוי במקום גמרא, שהמדרש כגמרא (שו"ע או"ח נ, א).
 
 
-*The following sequence of Mishnayos and the selection from*Sifra*“Rabbi Yishmael Says,” were inserted after the Scriptural selections dealing with daily-offerings in order to give every Jew the opportunity to study/recite daily, the minimum of selections from Scripture, Mishnah, and Talmud. Even though*Sifra*is not actually a Talmudic tractate, it is a Tanaitic expansion of Mishnah. (See Shulchan Aruch, Orach Chaim 50:1).*
+*The following sequence of Mishnayos and the selection from* Sifra *“Rabbi Yishmael Says,” were inserted after the Scriptural selections dealing with daily-offerings in order to give every Jew the opportunity to study/recite daily, the minimum of selections from Scripture, Mishnah, and Talmud. Even though* Sifra *is not actually a Talmudic tractate, it is a Tanaitic expansion of Mishnah. (See Shulchan Aruch, Orach Chaim 50:1).*
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Laws of Sacrifices 2
@@ -2200,7 +2200,7 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 ברוך שאמר צריך לאומרו בניגון ובנעימה כי הוא שיר נאה ונחמד. וכתב בספר היכלות שיש בו פ"ז תיבות וסי' ראשו כתם פז (טור או"ח נא)
 
 
-*This blessing introduces the Pesukei Dezimrah* . It was mentioned by Rabbi Isaac Alfasi (Rif) over 800 years ago in his commentary to Maseches Berachos *32. The*Taz*(Orach Chaim 51:1) states that this prayer was instituted by the “Men of the Great Assembly.” The blessing contains eighty-seven words suggesting the numerical value of פָּז poz,* refined gold.
+*This blessing introduces the Pesukei Dezimrah* . It was mentioned by Rabbi Isaac Alfasi (Rif) over 800 years ago in his commentary to Maseches Berachos *32. The* Taz *(Orach Chaim 51:1) states that this prayer was instituted by the “Men of the Great Assembly.” The blessing contains eighty-seven words suggesting the numerical value of פָּז poz,* refined gold.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Barukh She'amar 2
@@ -2313,7 +2313,7 @@ footnotes:
 מזמור לתודה יש לאומרו בנגינה שכל השירות עתידות ליבטל חוץ ממזמור לתודה (ראה ויק"ר ט,ז). ואין אומרים מזמור לתודה בשבת ויו"ט, או בימי פסח שאין תודה קריבה בהם משום חמץ, ולא בערב פסח.
 
 
-*Psalm 100 was recited in the Temple only on those days when thank-offerings were offered on the Altar. It is therefore omitted on Shabbos, on Yom Tov, on the day before Yom Kippur, on the day before Pesach, and also on the intermediate days of Pesach, when only obligatory-offerings were offered. Our Sages declare (*Midrash Rabbah Tzav,*9) “In the future, even though all things on earth will be in such an ideal state that there will be no more cause for prayers and offerings, prayers of gratitude, and offerings of thanksgiving will nevertheless not cease.” Ordinarily, when a person is saved from a fatal illness, is released from captivity, or returns from a risky journey, he pronounces the special blessing*Hagomeil*. Our Sages, instituted psalm 100 in our daily prayers as an expression of thanks for the many unrecognized miracles God performs in our behalf every day.*
+*Psalm 100 was recited in the Temple only on those days when thank-offerings were offered on the Altar. It is therefore omitted on Shabbos, on Yom Tov, on the day before Yom Kippur, on the day before Pesach, and also on the intermediate days of Pesach, when only obligatory-offerings were offered. Our Sages declare (*Midrash Rabbah Tzav, *9) “In the future, even though all things on earth will be in such an ideal state that there will be no more cause for prayers and offerings, prayers of gratitude, and offerings of thanksgiving will nevertheless not cease.” Ordinarily, when a person is saved from a fatal illness, is released from captivity, or returns from a risky journey, he pronounces the special blessing* Hagomeil*. Our Sages, instituted psalm 100 in our daily prayers as an expression of thanks for the many unrecognized miracles God performs in our behalf every day.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Mizmor Letoda 2
@@ -2344,7 +2344,7 @@ footnotes:
 שמונה עשר פסוקי יהי כבוד כנגד שמונה עשרה ברכות דשמונה עשרה. ולפיכך הכניסום בתוך פסוקי דזמרה. (ערוך השולחן, אורח חיים נ, ד)
 
 
-*This prayer, mentioned in*Maseches Sof’rim*17:11 is a collection of 18 verses from Psalms, Chronicles,* and Proverbs,*in which the Divine Name (הויה) is mentioned 18 times. Great care should be taken to pronounce the “Name” with the utmost concentration, keeping in mind that He is the Supreme Master of all that exists.*
+*This prayer, mentioned in* Maseches Sof’rim *17:11 is a collection of 18 verses from Psalms, Chronicles,* and Proverbs, *in which the Divine Name (הויה) is mentioned 18 times. Great care should be taken to pronounce the “Name” with the utmost concentration, keeping in mind that He is the Supreme Master of all that exists.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Yehi Chevod 2
@@ -2388,7 +2388,7 @@ footnotes:
 צריך לכוין בתהלה לדוד דא"ר אלעזר כל האומר תהלה לדוד בכל יום ג"פ מובטח לו שהוא בן העולם הבא. ויותר יכוין בפסוק פותח את ידך, שעיקר מה שקבעוהו לומר בכל יום הוא בשביל אותו פסוק, שמזכיר בו שבחו של הקב"ה שמשגיח על בריותיו ומפרנסן. ונהגו לומר קודם לכן אשרי יושבי ביתך משום דילפינן מיניה שצריך אדם לישב שעה אחת קודם שיתפלל. ואחריו נהגו לומר ואנחנו נברך יה (טור, אורח חיים נ"א)
 
 
-*Rav S.R. Hirsch writes that the six concluding chapters of the Book of Psalms are the most important gift of David’s Divinely-inspired hymns that Israel treasures so greatly. These six psalms, 145-150, are an essential component of our daily prayers. Our Sages attach much significance to Psalm 145 in particular, and stated: “Whoever recites ‘A praise by David’ three times a day is assuredly worthy of a share in the world to come” (*Maseches Berachos*4b). When recited in prayer this psalm is always introduced with two verses from other Psalms (84:5 and 144:15). These verses contain the word fortunate three times, an allusion to this psalm being recited three times a day. These verses are so closely identified with Psalm 145 that it is commonly referred to as*Ashrei*(Fortunate).*
+*Rav S.R. Hirsch writes that the six concluding chapters of the Book of Psalms are the most important gift of David’s Divinely-inspired hymns that Israel treasures so greatly. These six psalms, 145-150, are an essential component of our daily prayers. Our Sages attach much significance to Psalm 145 in particular, and stated: “Whoever recites ‘A praise by David’ three times a day is assuredly worthy of a share in the world to come” (*Maseches Berachos *4b). When recited in prayer this psalm is always introduced with two verses from other Psalms (84:5 and 144:15). These verses contain the word fortunate three times, an allusion to this psalm being recited three times a day. These verses are so closely identified with Psalm 145 that it is commonly referred to as* Ashrei *(Fortunate).*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Ashrei 2
@@ -2535,7 +2535,7 @@ footnotes:
 קבעו פסוקים אלו אחר כל הנשמה משום שאלו הכתובים מצינו אותם כתובים בסוף ספרי תהלים. לכן תקנו לאמרם בהשלמת פסוקי דזמרה (א"ר סי' נ"א)
 
 
-*The following selected verses from*Psalms*mark the close of the individual books of*Psalms. Eitz Yoseif*notes that these verses may constitute a sort of blessing marking the close of the*Pesukei Dezimrah.**
+*The following selected verses from* Psalms *mark the close of the individual books of* Psalms. Eitz Yoseif *notes that these verses may constitute a sort of blessing marking the close of the* Pesukei Dezimrah.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Closing Verses 2
@@ -2566,7 +2566,7 @@ footnotes:
 הטעם שנהגו לומר ויברך דוד ושירת הים לפי שכל אותם חמשה עשר לשונות של שבח הסדורין בברכת ישתבח דורש במכלתין מתוך שירת הים ומתוך פסוקים של ויברך דוד (אבודרהם).
 
 
-*The following selections are additions to the*Pesukei Dezimrah.*The custom of reciting them is mentioned as early as the Gaonic era, specifically by Rav Amram Gaon. The first four verses (1 Chronicles 29:10-13) relate David’s blessing to God, when he presented the gold, silver, and jewels he amassed for the construction of the Holy Temple. It was a day of great rejoicing as, following David’s example, the leaders and princes also presented generous gifts for the construction of the Temple. These verses were incorporated into our daily prayers because they speak so eloquently of God’s majesty, and of the Divine providence which is the source of the power, riches, might, and honor of all human beings.*
+*The following selections are additions to the* Pesukei Dezimrah. *The custom of reciting them is mentioned as early as the Gaonic era, specifically by Rav Amram Gaon. The first four verses (1 Chronicles 29:10-13) relate David’s blessing to God, when he presented the gold, silver, and jewels he amassed for the construction of the Holy Temple. It was a day of great rejoicing as, following David’s example, the leaders and princes also presented generous gifts for the construction of the Temple. These verses were incorporated into our daily prayers because they speak so eloquently of God’s majesty, and of the Divine providence which is the source of the power, riches, might, and honor of all human beings.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Vayevarech David 2
@@ -2646,7 +2646,7 @@ footnotes:
 תקנו לומר וישע ה' ביום ההוא ושירת הים והוא זכר ליציאת מצרים. וכופלין פסוק ה' ימלוך לעולם ועד מפני שהוא סוף השירה (אבודרהם). כל האומר שירת הים בשמחה ובעצמו שיער כאלו הוא ניצול מהים ופרעה וחילו הם נטבעו ואמר שירה מכפרים לו עונותיו (צפורן שמיר)
 
 
-*In Temple times Shiras Hayam, the Song of the Sea, was sung by the Levites when the daily afternoon sacrifice was offered.¹Minchah on Shabbos.* After the destruction, the Jews of the Holy Land continued the tradition, reciting the Shira at the end of the Pesukei Dezimrah.*The custom spread to Italy and from there to other Jewish communities. This daily recital is mentioned by Rav Saadya Gaon but not as an obligatory part of the service. Rambam calls it a “custom.”² Subsequently adopted by all communities, reciting the Shira became an integral part of our daily prayers. Some hold that the Shira should be chanted aloud while standing. It should be sung with joy as at the time of the Exodus.*“Sheloh”*writes that reciting the Shira atones for sin, so that if one wishes to repent a serious sin, he should recite the Shira every day with great fervor. The*Zohar*says, “If one recites this song with elation and joy, he will be worthy to sing it in the next world. He will also be worthy to sing it when he greets the Messiah.”*
+*In Temple times Shiras Hayam, the Song of the Sea, was sung by the Levites when the daily afternoon sacrifice was offered.¹Minchah on Shabbos.* After the destruction, the Jews of the Holy Land continued the tradition, reciting the Shira at the end of the Pesukei Dezimrah. *The custom spread to Italy and from there to other Jewish communities. This daily recital is mentioned by Rav Saadya Gaon but not as an obligatory part of the service. Rambam calls it a “custom.”² Subsequently adopted by all communities, reciting the Shira became an integral part of our daily prayers. Some hold that the Shira should be chanted aloud while standing. It should be sung with joy as at the time of the Exodus.* “Sheloh” *writes that reciting the Shira atones for sin, so that if one wishes to repent a serious sin, he should recite the Shira every day with great fervor. The* Zohar *says, “If one recites this song with elation and joy, he will be worthy to sing it in the next world. He will also be worthy to sing it when he greets the Messiah.”*
 
 footnotes:
 ¹ Maseches Rosh Hashanah 31a, mentions that the Ode was sung at
@@ -2754,7 +2754,7 @@ A Song of Ascents. Out of the depths I have called to You, Adonoy. My Master, he
 ואומר החזן חצי קדיש:
 
 
-*The Half-Kaddish is recited by the Chazzan. Here, as elsewhere in the Liturgy, the Half-Kaddish marks the end of a distinct section of the prayers, in this case, the*Pesukei Dezimrah.*It is called the Half-Kaddish, the final three verses of the complete Kaddish having been omitted.*
+*The Half-Kaddish is recited by the Chazzan. Here, as elsewhere in the Liturgy, the Half-Kaddish marks the end of a distinct section of the prayers, in this case, the* Pesukei Dezimrah. *It is called the Half-Kaddish, the final three verses of the complete Kaddish having been omitted.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Half Kaddish 2
@@ -2840,7 +2840,7 @@ footnotes:
 המנהג הפשוט בכל תפוצות ישראל לומר ברכו לפני פריסת שמע. ואין לאומרו בפחות מעשרה שכל דבר שבקדושה אינו בפחות מעשרה (אבודרהם).
 
 
-*It has become a universally-accepted custom to recite*Barechu*before proceeding to the blessings of*Shema. Barechu,*like*Kaddish*and*Kedushah,*cannot be recited unless a quorum—a*minyan*of ten adult males—is present.*Barechu*is also said by one who is called upon to read from the Torah. The practice of saying*Barechu*is mentioned numerous times in the Talmud. It is even cited in the Mishna (Maseches Berachos 49b) in the names of Rabbi Akiva and Rabbi Yishmael.*
+*It has become a universally-accepted custom to recite* Barechu *before proceeding to the blessings of* Shema. Barechu, *like* Kaddish *and* Kedushah, *cannot be recited unless a quorum—a* minyan *of ten adult males—is present.* Barechu *is also said by one who is called upon to read from the Torah. The practice of saying* Barechu *is mentioned numerous times in the Talmud. It is even cited in the Mishna (Maseches Berachos 49b) in the names of Rabbi Akiva and Rabbi Yishmael.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Barchu 2
@@ -2895,7 +2895,7 @@ Blessed is Adonoy, Who is blessed forever and ever.
 אין להפסיק כלל בין ברכו ליוצר אור אפילו לדבר מצוה (לבוש).
 
 
-*The two blessings יוֹצֵר אוֹר “He Who forms light” and אַהֲבָה רַבָּה “Great love,” are referred to as the blessings preceding Shema (*Maseches Berachos*11a). According to Rambam they were formulated by Ezra and his Court (*Laws of Shema*1:7). You may not interrupt your prayers from this point on until after the*Shemoneh Esrei*. But you may answer “Amein” to the blessings of הָאֵל הַקָּדוֹשׁ “The holy Powerful One” and שׁוֹמֵעַ תְּפִילָּה “He Who heeds prayer;” say the thrice-repeated קָדוֹשׁ “Holy…” and בָּרוּךְ כְּבוֹד “Blessed is the glory…” of*Kedushah*; and answer*Barechu.*You may also answer אָמֵן יְהֵא שְׁמֵהּ רַבָּא “Amein, May His great Name,” when you hear Kaddish.” You may also answer Amein after the blessings of יוֹצֵר הַמְּאוֹרוֹת, “Who forms the luminaries,” and הַבּוֹחֵר בְּעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה, “Who chooses His people Israel with love.” For a more detailed exposition of these laws, see*Metsudah Kitzur Shulchan Aruch,*Vol. I, pp. 172-176.*
+*The two blessings יוֹצֵר אוֹר “He Who forms light” and אַהֲבָה רַבָּה “Great love,” are referred to as the blessings preceding Shema (*Maseches Berachos *11a). According to Rambam they were formulated by Ezra and his Court (*Laws of Shema *1:7). You may not interrupt your prayers from this point on until after the* Shemoneh Esrei*. But you may answer “Amein” to the blessings of הָאֵל הַקָּדוֹשׁ “The holy Powerful One” and שׁוֹמֵעַ תְּפִילָּה “He Who heeds prayer;” say the thrice-repeated קָדוֹשׁ “Holy…” and בָּרוּךְ כְּבוֹד “Blessed is the glory…” of* Kedushah*; and answer* Barechu. *You may also answer אָמֵן יְהֵא שְׁמֵהּ רַבָּא “Amein, May His great Name,” when you hear Kaddish.” You may also answer Amein after the blessings of יוֹצֵר הַמְּאוֹרוֹת, “Who forms the luminaries,” and הַבּוֹחֵר בְּעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה, “Who chooses His people Israel with love.” For a more detailed exposition of these laws, see* Metsudah Kitzur Shulchan Aruch, *Vol. I, pp. 172-176.*
 
 
 
@@ -3235,7 +3235,7 @@ Adonoy, your God, is true.
 כל שלא אמר אמת ויציב שחרית ואמת ואמונה ערבית לא יצא ידי חובתו שנאמר (תהלים צב ג) להגיד בבקר חסדך ואמונתך בלילות (ברכות יא:) ופירש"י שברכת אמת ויציב כלה על חסד שעשה עם אבותינו שהוציאם ממצרים ובקע להם הים והעבירם.
 
 
-*The following prayer, which culminates with גָאַל יִשְׂרָאַל, Who redeemed Israel, constitutes the “Blessing after Shema” mentioned in the Talmud (Maseches Berachos 11a). It is also mentioned in*Maseches Tamid*(32b) as part of the morning service in the Temple.*
+*The following prayer, which culminates with גָאַל יִשְׂרָאַל, Who redeemed Israel, constitutes the “Blessing after Shema” mentioned in the Talmud (Maseches Berachos 11a). It is also mentioned in* Maseches Tamid *(32b) as part of the morning service in the Temple.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Blessing after Shema 2
@@ -3364,14 +3364,14 @@ footnotes:
 המתפלל צריך שיכוין בליבו פירוש המילות שהוא מוציא בשפתיו. ואם אינו יכול לכוין פירוש המילות לכל הפחות צריך שיחשוב בשעת התפילה בדברים המכניעים את הלב ומכוונים את לבו לאביו שבשמים. יכוין רגליו זה אצל זה כאילו אינן אלא אחת. ויזהר להתפלל בלחש. ולא ירמוז בעיניו ולא יקרוץ בשפתיו ולא יראה באצבעותיו ואינו פוסק אפילו לקדיש וקדושה וברכו (קיצשו"ע יח)
 
 
-*Fundamentals of*Kuzari,*(Metsudah Publications, 1979) pages 269, 271, 273.
-When reciting*Shemoneh Esrei,*you must adhere to these rules:
-1. Before beginning the prayer, take three steps backwards and then return to your former position. Upon completing the prayer, take three steps backwards and return.
-2. Keep your feet together.
-3. Concentrate on the meaning of the words you are uttering. Remove all distracting thoughts and worries from your mind.
-4. You may not interrupt*Shemoneh Esrei*by talking, not even by answering Amein. If you should hear*Kedushah, Kaddish,*or*Barechu*while saying the*Shemoneh Esrei,*you should remain silent and listen to the Chazzan’s words.
-5. At the beginning and end of the first blessing, at the beginning and end of the blessing that begins: “We are thankful to You,” (page 133) and ends with “The Beneficent is Your Name,” (page 140) we half-kneel and bow in the following manner: At the word “Blessed,” bend your knees; at the word “You,” bend forward until the vertebrae of your spinal cord are loosened; at “Adonoy,” return to your upright position in keeping with the verse, “Adonoy straightens the bent” (Psalms 146:8).
-6. Each individual recites*Shemoneh Esrei*in silence. Only the prayer leader, the*Chazzan,*ever recites it aloud, and then only after the entire congregation, himself included, has recited it silently.*
+*Fundamentals of* Kuzari, *(Metsudah Publications, 1979) pages 269, 271, 273.*
+*When reciting* Shemoneh Esrei, *you must adhere to these rules:*
+*1. Before beginning the prayer, take three steps backwards and then return to your former position. Upon completing the prayer, take three steps backwards and return.*
+*2. Keep your feet together.*
+*3. Concentrate on the meaning of the words you are uttering. Remove all distracting thoughts and worries from your mind.*
+*4. You may not interrupt* Shemoneh Esrei *by talking, not even by answering Amein. If you should hear* Kedushah, Kaddish, *or* Barechu *while saying the* Shemoneh Esrei, *you should remain silent and listen to the Chazzan’s words.*
+*5. At the beginning and end of the first blessing, at the beginning and end of the blessing that begins: “We are thankful to You,” (page 133) and ends with “The Beneficent is Your Name,” (page 140) we half-kneel and bow in the following manner: At the word “Blessed,” bend your knees; at the word “You,” bend forward until the vertebrae of your spinal cord are loosened; at “Adonoy,” return to your upright position in keeping with the verse, “Adonoy straightens the bent” (Psalms 146:8).*
+*6. Each individual recites* Shemoneh Esrei *in silence. Only the prayer leader, the* Chazzan, *ever recites it aloud, and then only after the entire congregation, himself included, has recited it silently.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Patriarchs 2
@@ -3492,7 +3492,7 @@ He causes the dew to descend.
 בחורף:
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:*
+*From the Musaf of* Shemini Atzeres *until the* Musaf *of the first day of Pesach you should say:*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Divine Might 5
@@ -3517,7 +3517,7 @@ footnotes:
 טעה ולא אמר בחורף משיב הרוח ומוריד הגשם אם נזכר קודם שאמר הברכה מחיה המתים אומרו במקום שנזכר. אבל אם לא נזכר עד לאחר שסיים הברכה מחיה המתים צריך לחזור לראש התפלה. ואם נסתפק לו אם אמר משיב הרוח או לא אמר. אם הוא לאחר שלושים יום חזקתו שגם עתה התפלל כראוי. אבל בתוך שלושים יום צריך לחזור ולהתפלל (קיצור שו"ע יט)
 
 
-*If you neglected to say this, and became aware of your omission before saying the blessing מְחַיֵּה הַמֵּתִים, “the Resurrector of the dead,” you must say it at that time. If you reminded yourself after saying וְנֶאֱמָן אַתָּה “You are faithful,” you must repeat it and then complete the blessing of מְחַיֵּה הַמֵּתִים. If you became aware of your omission after starting the blessing אַתָּה קָדוֹשׁ “You are holy,” even if you only said the word “You,” say the Shemoneh Esrei from the beginning. If during the first thirty days after*Shemini Atzeres*you are in doubt whether you said it, you must assume that you didnot say it. After thirty days, however, since you have become accustomed to saying it, you may assume that you recited the proper phrase and you need not repeat the Shemoneh Esrei.*
+*If you neglected to say this, and became aware of your omission before saying the blessing מְחַיֵּה הַמֵּתִים, “the Resurrector of the dead,” you must say it at that time. If you reminded yourself after saying וְנֶאֱמָן אַתָּה “You are faithful,” you must repeat it and then complete the blessing of מְחַיֵּה הַמֵּתִים. If you became aware of your omission after starting the blessing אַתָּה קָדוֹשׁ “You are holy,” even if you only said the word “You,” say the Shemoneh Esrei from the beginning. If during the first thirty days after* Shemini Atzeres *you are in doubt whether you said it, you must assume that you didnot say it. After thirty days, however, since you have become accustomed to saying it, you may assume that you recited the proper phrase and you need not repeat the Shemoneh Esrei.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Divine Might 7
@@ -4225,7 +4225,7 @@ Our God and God of our fathers, may there ascend, come, and reach, appear, be de
 שכח ולא אמר יעלה ויבא אם נזכר קודם שאמר יהיו לרצון חוזר ומתחיל רצה. ואפלו אם נזכר קודם שהתחיל מודים כיון שסים ברכת המחזיר שכינתו לציון צריך להתחיל רצה. אך אם נזכר קודם ברכת המחזיר שכינתו לציון אומרו שם ומסים ותחזינה עינינו וכו'. ואם לא נזכר עד לאחר יהיו לרצון וגו' חוזר לראש התפלה.
 
 
-*If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, “We are thankful,” you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying “מוֹדִים” “We are thankful,” but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, “Be pleased.” If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the Shemoneh Esrei* of Shacharis*be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.*
+*If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, “We are thankful,” you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying “מוֹדִים” “We are thankful,” but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, “Be pleased.” If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the Shemoneh Esrei* of Shacharis *be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Temple Service 5
@@ -4253,7 +4253,7 @@ footnotes:
 כשאומר מודים כורע ראשו וגופו כאגמון עד שיתפקקו כל חוליות שבשדרה. וכשהוא כורע יכרע במהירות בפעם אחת וכשהוא זוקף זוקף בנחת ראשו תחלה ואחר כך גופו שלא תהא עליו כמשאוי (שו"ע או"ח סי' קיג)
 
 
-*At the words,*We are thankful,*bend forward; at*Adonoy*return to an upright position.*
+*At the words,* We are thankful, *bend forward; at* Adonoy *return to an upright position.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Thanksgiving 2
@@ -4280,7 +4280,7 @@ footnotes:
 כשיגיע שליח צבור למודים וכורע כל העם שוחין ואומרין הודאה קטנה המתחלת כמו כן במודים. שאין דרך העבד להודות לרבו ולומר לו אדוני אתה על ידי שליח אלא כל אדם צריך לקבל בפיו עול מלכות שמים ואם יקבל על ידי שליח אינה קבלה גמורה שיוכל להכחיש ולומר לא שלחתיו. (אבודרהם)
 
 
-*(When the Chazzan repeats the*Shemoneh Esrei*and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹Modim D’Rabanan.*)
+*(When the Chazzan repeats the* Shemoneh Esrei *and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹Modim D’Rabanan.*)
 
 footnotes:
 ⁵¹ This prayer was ordained by Rav and his colleagues. It is an abstract of several prayers recited by various Rabbis [=Rabanan], and for this reason it is called
@@ -4402,7 +4402,7 @@ And all the living shall thank You forever and praise Your Name with sincerity �
 הטעם שתקנו לברך את ישראל בסוף כל תפלה לפי שהתפלות כנגד תמידין תקנום וכמו שבכל פעם בהשלים העבודה היו הכהנים מברכין את ישראל כמו שנאמר וישא אהרן את ידיו אל העם ויברכם וגומ' וכתיב כה תברכו את בני ישראל וגו'. (אבודרהם)
 
 
-*In Leviticus 9:22, we find that after he completed the Divine offering, Aaron lifted up his hands and blessed the people. In a like manner, his descendants, the*Kohanim,*uttered the priestly blessing after performing the Temple Service. In our days, on the occasions when the*kohanim*recite the priestly blessings, they do so immediately after the “We are thankful” prayer which terminates the*Avodah*(Service) section of the*Shemoneh Esrei.*When*Kohanim*do not recite the blessings, the blessings are mentioned by the*Chazzan*in his repetition of the*Shemoneh Esrei*.—Avudraham*
+*In Leviticus 9:22, we find that after he completed the Divine offering, Aaron lifted up his hands and blessed the people. In a like manner, his descendants, the* Kohanim, *uttered the priestly blessing after performing the Temple Service. In our days, on the occasions when the* kohanim *recite the priestly blessings, they do so immediately after the “We are thankful” prayer which terminates the* Avodah *(Service) section of the* Shemoneh Esrei. *When* Kohanim *do not recite the blessings, the blessings are mentioned by the* Chazzan *in his repetition of the* Shemoneh Esrei*.—Avudraham*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Birkat Kohanim 2
@@ -4573,7 +4573,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 בר"ח וחולו של מועד וחנוכה אומרים כאן הלל לאחר חזרת הש"ץ. בת"צ אומרים סליחות. בימים שאין אומרים בהם תחנון יאמר הש"ץ חצי קדיש.
 
 
-*On Rosh Chodesh, Chol HaMoed, and Chanukah, Hallel is recited. On Fast Days (Monday—Thursday—Monday, Tenth of Teves, Fast of Esther, Seventeenth of Tamuz)*Selichos*are recited. On days when*Tachanun*is omitted (see below) the chazzan continues with Half Kaddish. (14 and 15 Adar Rishon in a leap year); the entire month of Nissan; Pesach Sheini (14 Iyar); Lag BaOmer; 1-8 Sivan; 9 and 15 Av; and 29 Elul. When*Tachanun*is omitted on these days, it is also omitted at the preceding Mincha (afternoon service).*Tachanun*is also omitted in the presence of a bridegroom, in the house of a mourner during the week of mourning, and on the occasion of a circumcision if the father, the*sandak*or the*mohel*is present.*
+*On Rosh Chodesh, Chol HaMoed, and Chanukah, Hallel is recited. On Fast Days (Monday—Thursday—Monday, Tenth of Teves, Fast of Esther, Seventeenth of Tamuz)* Selichos *are recited. On days when* Tachanun *is omitted (see below) the chazzan continues with Half Kaddish. (14 and 15 Adar Rishon in a leap year); the entire month of Nissan; Pesach Sheini (14 Iyar); Lag BaOmer; 1-8 Sivan; 9 and 15 Av; and 29 Elul. When* Tachanun *is omitted on these days, it is also omitted at the preceding Mincha (afternoon service).* Tachanun *is also omitted in the presence of a bridegroom, in the house of a mourner during the week of mourning, and on the occasion of a circumcision if the father, the* sandak *or the* mohel *is present.*
 
 
 
@@ -4590,7 +4590,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 טעם נכון למה נתקן הוידוי בלשון רבים כי היה צריך לומר אשמתי בגדתי וכו'. אך העניין הוא שמלבד מה שנענש האדם על חטאיו גם הוא נענש על חברו מטעם הערבות כי כל ישראל הם גוף אחד כלול מאיברים רבים. אם כן לזה ראוי לאדם שיתוודה בלשון רבים כדי שיתוודה גם על חברו. (שער הכונות)
 
 
-*The worshipper recites the*Tachanun*in a sitting position, while resting his brow on his arm. During the morning service, when the hand-*tefillin*is on the left arm, he leans his brow on his right arm, but at the Mincha service he leans his brow on his left arm. This “falling on one’s face” symbolizes complete submission to God and the committing of our destinies into His hands. It is mentioned in the Talmud (Maseches Megillah 22b), and originates with Moses, who “Fell down before God” (Deuteronomy 9:18) and was followed by Joshua, who “Fell on the earth upon his face before the Ark of God” (Joshua 7:6)*
+*The worshipper recites the* Tachanun *in a sitting position, while resting his brow on his arm. During the morning service, when the hand-*tefillin *is on the left arm, he leans his brow on his right arm, but at the Mincha service he leans his brow on his left arm. This “falling on one’s face” symbolizes complete submission to God and the committing of our destinies into His hands. It is mentioned in the Talmud (Maseches Megillah 22b), and originates with Moses, who “Fell down before God” (Deuteronomy 9:18) and was followed by Joshua, who “Fell on the earth upon his face before the Ark of God” (Joshua 7:6)*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Vidui and 13 Middot 2
@@ -4699,7 +4699,7 @@ footnotes:
 בתענית ציבור ובעשי"ת אומרים כאן אבינו מלכנו. גודל מעלת אבינו מלכנו הובא בספרים. ויסדה רבי עקיבא. ונתקן כנגד ברכות אמצעיות דתפלת י"ח דחול. ולפי שיש בו מעין י"ח אין אומרים בשבת.
 
 
-*During the Ten Days of Penitence,*Avinu Malkeinu*is recited here during*Shacharis*—the morning service, and*Mincha*—the afternoon service. It is also said by some congregations on public Fast Days. The number of petitions in this prayer varies with custom, but in our rite,*Avinu Malkeinu*consists of 44 petitions. Since many of them are similar to the petitions of*Shemoneh Esrei, Avinu Malkeinu*is never recited on Shabbos, when the petitions of*Shemoneh Esrei*are also omitted. This unique and moving prayer is recorded as having been recited by Rabbi Akiva. The Talmud (Maseches Taanis 25b) relates that Rabbi Eliezer once stepped down before the Ark and recited the 24 benedictions for fast days and his prayers were not answered. Rabbi Akiva stepped down after him and exclaimed, “Our Father, our King, we have no king except You. Our Father, our King, for Your sake have mercy on us,” and rain fell.*
+*During the Ten Days of Penitence,* Avinu Malkeinu *is recited here during* Shacharis*—the morning service, and* Mincha*—the afternoon service. It is also said by some congregations on public Fast Days. The number of petitions in this prayer varies with custom, but in our rite,* Avinu Malkeinu *consists of 44 petitions. Since many of them are similar to the petitions of* Shemoneh Esrei, Avinu Malkeinu *is never recited on Shabbos, when the petitions of* Shemoneh Esrei *are also omitted. This unique and moving prayer is recorded as having been recited by Rabbi Akiva. The Talmud (Maseches Taanis 25b) relates that Rabbi Eliezer once stepped down before the Ark and recited the 24 benedictions for fast days and his prayers were not answered. Rabbi Akiva stepped down after him and exclaimed, “Our Father, our King, we have no king except You. Our Father, our King, for Your sake have mercy on us,” and rain fell.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Avinu Malkenu 2
@@ -5317,7 +5317,7 @@ Our Father, Our King! favor us and answer us for we have no accomplishments; dea
 נוהגים להרבות בתחנונים בשני וחמישי משום דאמרינן במדרש דמרע"ה עלה בחמישי לקבל לוחות אחרונות וירד בשני. ואומרים והוא רחום. ויש במדרש דג' זקנים תקנוהו. שתפשם מלך אחד ונתנם בג' ספינות בלא מנהיג. ושלחם לים ונתפזרו למרחקים. ולמקום שבאו הציר להם מאד ועמדו בתפלה וכל אחד יסד מקצת. ובכל חלק י"ח שמות כנגד תפלת י"ח. וימת אותו מלך שהציר להם בתחלואים רעים. ושלחו תפלתם בכל תפוצות ישראל לאמרה בשני וחמישי (ע"פ מחזור מכל השנה)
 
 
-*This group of somber plaints, known as the “long*Vehu Rachum*” is recited in the morning service on Mondays and Thursdays, except on days when*Tachanun*is omitted. The origin of these seven prayers is shrouded in legend. It has been suggested that they were composed during the terrible persecutions at the hands of the Goths in seventh-century Spain. It has been said, “Whoever can read this ‘long*Vehu Rachum*’ prayer without emotion has lost all feeling for what is great and noble.” Despite all the repetition in these cries for forgiveness, mercy, help, and protection, the effect is not tiring; because here it is not merely an individual soul, but the soul of an entire people that utters these laments and supplications, that gives voice to this woe of nearly two thousand years. Moses ascended Mount Sinai to receive the Second Tablets on the fifth day of the week, and he returned to the people on the second day of the week, bringing them the new tablets as a security for the Divine covenant and as confirmation of God’s atonement for their transgression. Ever since, the second and fifth day of each week, Monday and Thursday, have been days of summons to the Jewish people to assemble anew before God and to reaffirm their sincere “return” to the Law of God. Our regular service is therefore augmented on these days by these additional supplications.*
+*This group of somber plaints, known as the “long* Vehu Rachum*” is recited in the morning service on Mondays and Thursdays, except on days when* Tachanun *is omitted. The origin of these seven prayers is shrouded in legend. It has been suggested that they were composed during the terrible persecutions at the hands of the Goths in seventh-century Spain. It has been said, “Whoever can read this ‘long* Vehu Rachum*’ prayer without emotion has lost all feeling for what is great and noble.” Despite all the repetition in these cries for forgiveness, mercy, help, and protection, the effect is not tiring; because here it is not merely an individual soul, but the soul of an entire people that utters these laments and supplications, that gives voice to this woe of nearly two thousand years. Moses ascended Mount Sinai to receive the Second Tablets on the fifth day of the week, and he returned to the people on the second day of the week, bringing them the new tablets as a security for the Divine covenant and as confirmation of God’s atonement for their transgression. Ever since, the second and fifth day of each week, Monday and Thursday, have been days of summons to the Jewish people to assemble anew before God and to reaffirm their sincere “return” to the Law of God. Our regular service is therefore augmented on these days by these additional supplications.*
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, For Monday and Thursday 2
@@ -5681,7 +5681,7 @@ footnotes:
 ש"ץ אומר חצי קדיש:
 
 
-*The*Chazzan*recites the Half Kaddish*
+*The* Chazzan *recites the Half Kaddish*
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, Half Kaddish 2
@@ -5845,7 +5845,7 @@ Whenever the Ark traveled, Moses would say: “Rise, Adonoy and let Your enemies
 איתא בזהר (ויקהל דף ר"ו.) אר"ש כד מפקין ס"ת בצבורא למקרי ביה מפתחי תרעי דשמיא דרחמין ומעוררין את האהבה לעילא ואיבעי ליה לבר נש למימר הכי:
 
 
-*The following prayer is taken from the*Zohar*(*Parshas Vayakhail*), the basic text of Kabbalah which was written by the Mishnaic sage Rabbi Shimon bar Yochai. The*Zohar*states, “When the Torah is taken out to be read before the congregation, the heavenly gates of mercy are opened, and the Divine love is aroused; therefore one should say the following prayer.*
+*The following prayer is taken from the* Zohar *(*Parshas Vayakhail*), the basic text of Kabbalah which was written by the Mishnaic sage Rabbi Shimon bar Yochai. The* Zohar *states, “When the Torah is taken out to be read before the congregation, the heavenly gates of mercy are opened, and the Divine love is aroused; therefore one should say the following prayer.*
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Berich Shmei 2
@@ -6437,7 +6437,7 @@ footnotes:
 מה שתקנו סדר קדושה בסוף התפלה בעבור עמי הארץ המאחרים לבא לתפלה שלא יפסידו שמיעת הקדושה. דאמרינן בשלהי סוטה אמאי קאי עלמא אסדרא דקדושה ואיהא שמיה רבה דאגדתא. ולכך תקנו לתרגם סדר קדושה זה כדי שיבינו עמי הארץ שאין מכירים לדבר בלשון הקדש אלא בלשון תרגום שהיו רגילין לדבר בו באותו זמן. (אבודרהם)
 
 
-*This portion, known as*Kedushas d’Sidra,*was introduced at the conclusion of the morning service to accomodate those who came to the synagogue too late to hear the*Kedushah*in*Shemoneh Esrei.*The Talmud (Maseches Sotah 49a) declares that the world is preserved solely by virtue of this*Kedushah,*and by the virtue of our answering, “May His great Name,” which is part of the*Kaddish*recited following the study of the Aggadah. Because of its importance, a vernacular translation in Aramaic was added, so that even those ignorant of Hebrew would understand the sacred words.*
+*This portion, known as* Kedushas d’Sidra, *was introduced at the conclusion of the morning service to accomodate those who came to the synagogue too late to hear the* Kedushah *in* Shemoneh Esrei. *The Talmud (Maseches Sotah 49a) declares that the world is preserved solely by virtue of this* Kedushah, *and by the virtue of our answering, “May His great Name,” which is part of the* Kaddish *recited following the study of the Aggadah. Because of its importance, a vernacular translation in Aramaic was added, so that even those ignorant of Hebrew would understand the sacred words.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Uva Letzion 2
@@ -6836,7 +6836,7 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 נהגו לומר בכל ימי השבוע השיר שהיו הלוים אומרים במקדש. ומקורו במס' סופרים (מס' סופרים י"ח, א) לפיכך נהגו העם לומר מזמורים בעונתן. דתנינן תמן (תמיד פ"ז מ"ד) השיר שהיו הלוים אומרים בביהמ"ק וכו'. שכל המזכיר פסוק בעונתו מעלה עליו כאילו בונה מזבח חדש ומקריב עליו קרבן. ע"כ. (עץ יוסף)
 
 
-*The custom of reciting a different psalm each day of the week originated in the Temple. The*Mishnah*(Maseches Tamid 7:4) describes the psalms which were chanted by the Levites each day during the service.*
+*The custom of reciting a different psalm each day of the week originated in the Temple. The* Mishnah *(Maseches Tamid 7:4) describes the psalms which were chanted by the Levites each day during the service.*
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Song of the Day 2
@@ -8078,14 +8078,14 @@ footnotes:
 המתפלל צריך שיכוין בליבו פירוש המילות שהוא מוציא בשפתיו. ואם אינו יכול לכוין פירוש המילות לכל הפחות צריך שיחשוב בשעת התפילה בדברים המכניעים את הלב ומכוונים את לבו לאביו שבשמים. יכוין רגליו זה אצל זה כאילו אינן אלא אחת. ויזהר להתפלל בלחש. ולא ירמוז בעיניו ולא יקרוץ בשפתיו ולא יראה באצבעותיו ואינו פוסק אפילו לקדיש וקדושה (קיצשו"ע יח)
 
 
-*Fundamentals of*Kuzari,*(Metsudah Publications, 1979) pages 269, 271, 273.
-When reciting*Shemoneh Esrei,*you must adhere to these rules:
-1. Before beginning the prayer, take three steps backwards and then return to your former position. Upon completing the prayer, take three steps backwards and return.
-2. Keep your feet together.
-3. Concentrate on the meaning of the words you are uttering. Remove all distracting thoughts and worries from your mind.
-4. You may not interrupt*Shemoneh Esrei*by talking, not even by answering Amein. If you should hear*Kedushah, Kaddish,*or*Barechu*while saying the*Shemoneh Esrei,*you should remain silent and listen to the Chazzan’s words.
-5. At the beginning and end of the first blessing, at the beginning and end of the blessing that begins: “We are thankful to You,” (page 133) and ends with “The Beneficent is Your Name,” (page 140) we half-kneel and bow in the following manner: At the word “Blessed,” bend your knees; at the word “You,” bend forward until the vertebrae of your spinal cord are loosened; at “Adonoy,” return to your upright position in keeping with the verse, “Adonoy straightens the bent” (Psalms 146:8).
-6. Each individual recites*Shemoneh Esrei*in silence. Only the prayer leader, the*Chazzan,*ever recites it aloud, and then only after the entire congregation, himself included, has recited it silently.*
+*Fundamentals of* Kuzari, *(Metsudah Publications, 1979) pages 269, 271, 273.*
+*When reciting* Shemoneh Esrei, *you must adhere to these rules:*
+*1. Before beginning the prayer, take three steps backwards and then return to your former position. Upon completing the prayer, take three steps backwards and return.*
+*2. Keep your feet together.*
+*3. Concentrate on the meaning of the words you are uttering. Remove all distracting thoughts and worries from your mind.*
+*4. You may not interrupt* Shemoneh Esrei *by talking, not even by answering Amein. If you should hear* Kedushah, Kaddish, *or* Barechu *while saying the* Shemoneh Esrei, *you should remain silent and listen to the Chazzan’s words.*
+*5. At the beginning and end of the first blessing, at the beginning and end of the blessing that begins: “We are thankful to You,” (page 133) and ends with “The Beneficent is Your Name,” (page 140) we half-kneel and bow in the following manner: At the word “Blessed,” bend your knees; at the word “You,” bend forward until the vertebrae of your spinal cord are loosened; at “Adonoy,” return to your upright position in keeping with the verse, “Adonoy straightens the bent” (Psalms 146:8).*
+*6. Each individual recites* Shemoneh Esrei *in silence. Only the prayer leader, the* Chazzan, *ever recites it aloud, and then only after the entire congregation, himself included, has recited it silently.*
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Patriarchs 2
@@ -8217,7 +8217,7 @@ He causes the dew to descend.
 בחורף:
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:*
+*From the Musaf of* Shemini Atzeres *until the* Musaf *of the first day of Pesach you should say:*
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Divine Might 5
@@ -8242,7 +8242,7 @@ footnotes:
 טעה ולא אמר בחורף משיב הרוח ומוריד הגשם אם נזכר קודם שאמר הברכה מחיה המתים אומרו במקום שנזכר. אבל אם לא נזכר עד לאחר שסיים הברכה מחיה המתים צריך לחזור לראש התפלה. ואם נסתפק לו אם אמר משיב הרוח או לא אמר. אם הוא לאחר שלושים יום חזקתו שגם עתה התפלל כראוי. אבל בתוך שלושים יום צריך לחזור ולהתפלל (קיצור שו"ע יט)
 
 
-*If you neglected to say this, and became aware of your omission before saying the blessing מְחַיֵּה הַמֵּתִים, “the Resurrector of the dead,” you must say it at that time. If you reminded yourself after saying וְנֶאֱמָן אַתָּה “You are faithful,” you must repeat it and then complete the blessing of מְחַיֵּה הַמֵּתִים. If you became aware of your omission after starting the blessing אַתָּה קָדוֹשׁ “You are holy,” even if you only said the word “You,” say the Shemoneh Esrei from the beginning. If during the first thirty days after*Shemini Atzeres*you are in doubt whether you said it, you must assume that you didnot say it. After thirty days, however, since you have become accustomed to saying it, you may assume that you recited the proper phrase and you need not repeat the Shemoneh Esrei.*
+*If you neglected to say this, and became aware of your omission before saying the blessing מְחַיֵּה הַמֵּתִים, “the Resurrector of the dead,” you must say it at that time. If you reminded yourself after saying וְנֶאֱמָן אַתָּה “You are faithful,” you must repeat it and then complete the blessing of מְחַיֵּה הַמֵּתִים. If you became aware of your omission after starting the blessing אַתָּה קָדוֹשׁ “You are holy,” even if you only said the word “You,” say the Shemoneh Esrei from the beginning. If during the first thirty days after* Shemini Atzeres *you are in doubt whether you said it, you must assume that you didnot say it. After thirty days, however, since you have become accustomed to saying it, you may assume that you recited the proper phrase and you need not repeat the Shemoneh Esrei.*
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Divine Might 7
@@ -9024,7 +9024,7 @@ Our God and God of our fathers, may there ascend, come, and reach, appear, be de
 שכח ולא אמר יעלה ויבא אם נזכר קודם שאמר יהיו לרצון חוזר ומתחיל רצה. ואפלו אם נזכר קודם שהתחיל מודים כיון שסים ברכת המחזיר שכינתו לציון צריך להתחיל רצה. אך אם נזכר קודם ברכת המחזיר שכינתו לציון אומרו שם ומסים ותחזינה עינינו וכו'. ואם לא נזכר עד לאחר יהיו לרצון וגו' חוזר לראש התפלה.
 
 
-*If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, “We are thankful,” you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying “מוֹדִים” “We are thankful,” but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, “Be pleased.” If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the Shemoneh Esrei* of Shacharis*be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.*
+*If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, “We are thankful,” you should say it at that time and continue with מוֹדִים. If you became aware of your omission after saying “מוֹדִים” “We are thankful,” but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, “Be pleased.” If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning. If you are in doubt, follow the same procedure as above. If you had already said the Musaf prayer and recalled your omission, it is the opinion of some authorities, that the Shemoneh Esrei* of Shacharis *be repeated as a נְדָבָה, a free-will-offering of prayer, rather than an obligatory prayer.*
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Temple Service 5
@@ -9052,7 +9052,7 @@ footnotes:
 כשאומר מודים כורע ראשו וגופו כאגמון עד שיתפקקו כל חוליות שבשדרה. וכשהוא כורע יכרע במהירות בפעם אחת וכשהוא זוקף זוקף בנחת ראשו תחלה ואחר כך גופו שלא תהא עליו כמשאוי (שו"ע או"ח סי' קיג)
 
 
-*At the words,*We are thankful,*bend forward; at*Adonoy*return to an upright position.*
+*At the words,* We are thankful, *bend forward; at* Adonoy *return to an upright position.*
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Thanksgiving 2
@@ -9079,7 +9079,7 @@ footnotes:
 כשיגיע שליח צבור למודים וכורע כל העם שוחין ואומרין הודאה קטנה המתחלת כמו כן במודים. שאין דרך העבד להודות לרבו ולומר לו אדוני אתה על ידי שליח אלא כל אדם צריך לקבל בפיו עול מלכות שמים ואם יקבל על ידי שליח אינה קבלה גמורה שיוכל להכחיש ולומר לא שלחתיו. (אבודרהם)
 
 
-*(When the Chazzan repeats the*Shemoneh Esrei*and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹Modim D’Rabanan.*)
+*(When the Chazzan repeats the* Shemoneh Esrei *and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹Modim D’Rabanan.*)
 
 footnotes:
 ⁵¹ This prayer was ordained by Rav and his colleagues. It is an abstract of several prayers recited by various Rabbis [=Rabanan], and for this reason it is called
@@ -9350,7 +9350,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 בימים שאין אומרים בהם תחנון יאמר הש"ץ חצי קדיש.
 
 
-*On days when*Tachanun*is omitted the chazzan continues with Half Kaddish. When*Tachanun*is omitted on these days, it is also omitted at the preceding Mincha (afternoon service).*Tachanun*is also omitted in the presence of a bridegroom, and in the house of a mourner during the week of mourning.*
+*On days when* Tachanun *is omitted the chazzan continues with Half Kaddish. When* Tachanun *is omitted on these days, it is also omitted at the preceding Mincha (afternoon service).* Tachanun *is also omitted in the presence of a bridegroom, and in the house of a mourner during the week of mourning.*
 
 
 
@@ -9367,7 +9367,7 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 בתענית ציבור ובעשי"ת אומרים כאן אבינו מלכנו. גודל מעלת אבינו מלכנו הובא בספרים. ויסדה רבי עקיבא. ונתקן כנגד ברכות אמצעיות דתפלת י"ח דחול. ולפי שיש בו מעין י"ח אין אומרים בשבת.
 
 
-*During the Ten Days of Penitence,*Avinu Malkeinu*is recited here during*Shacharis*—the morning service, and*Mincha*—the afternoon service. It is also said by some congregations on public Fast Days. The number of petitions in this prayer varies with custom, but in our rite,*Avinu Malkeinu*consists of 44 petitions. Since many of them are similar to the petitions of*Shemoneh Esrei, Avinu Malkeinu*is never recited on Shabbos, when the petitions of*Shemoneh Esrei*are also omitted. This unique and moving prayer is recorded as having been recited by Rabbi Akiva. The Talmud (Maseches Taanis 25b) relates that Rabbi Eliezer once stepped down before the Ark and recited the 24 benedictions for fast days and his prayers were not answered. Rabbi Akiva stepped down after him and exclaimed, “Our Father, our King, we have no king except You. Our Father, our King, for Your sake have mercy on us,” and rain fell.*
+*During the Ten Days of Penitence,* Avinu Malkeinu *is recited here during* Shacharis*—the morning service, and* Mincha*—the afternoon service. It is also said by some congregations on public Fast Days. The number of petitions in this prayer varies with custom, but in our rite,* Avinu Malkeinu *consists of 44 petitions. Since many of them are similar to the petitions of* Shemoneh Esrei, Avinu Malkeinu *is never recited on Shabbos, when the petitions of* Shemoneh Esrei *are also omitted. This unique and moving prayer is recorded as having been recited by Rabbi Akiva. The Talmud (Maseches Taanis 25b) relates that Rabbi Eliezer once stepped down before the Ark and recited the 24 benedictions for fast days and his prayers were not answered. Rabbi Akiva stepped down after him and exclaimed, “Our Father, our King, we have no king except You. Our Father, our King, for Your sake have mercy on us,” and rain fell.*
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu 2
@@ -10310,7 +10310,7 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 כשיגיע הלילה יתפלל תפלת ערבית. ואינה חובה שלא נתקנה אלא כנגד איברים ופדרים של תמיד של בין הערבים שלא נתעכלו ביום שקרבין והולכין כל הלילה. ומ"מ מצוה איכא ואין לבטלה. ורב אלפס כתב דהאידנא קבעוה חובה ואין לבטלה כלל (טור או"ח רל"ה)
 
 
-*Unlike the morning*Shacharis*and afternoon*Mincha*services which correspond to the two daily communal sacrifices (*Tamid*), offered in the Temple, one in the morning and one in the afternoon, the evening*Maariv*service has no counterpart in the Temple service, since sacrifices were never brought at night in the Temple. The*Maariv*service was instituted to correspond to the Temple ritual of keeping on the altar the unconsumed parts of sacrifices that had been offered earlier in the day. These parts were kept on the altar at night so that they could be completely consumed by its fire. This ritual was applicable only if there actually were uncon- sumed parts of offerings. Although the*Maariv*service was instituted to correspond to this ritual, and may therefore seem to be non-obligatory (see*Maseches Berachos*27b), Rabbeinu Yitzchak Alfasi and all the other codifiers have ruled that*Maariv*has been accepted and hallowed by custom, and is therefore an obligatory service. The*Shema*is preceded by two blessings and followed by two other blessings.*
+*Unlike the morning* Shacharis *and afternoon* Mincha *services which correspond to the two daily communal sacrifices (*Tamid*), offered in the Temple, one in the morning and one in the afternoon, the evening* Maariv *service has no counterpart in the Temple service, since sacrifices were never brought at night in the Temple. The* Maariv *service was instituted to correspond to the Temple ritual of keeping on the altar the unconsumed parts of sacrifices that had been offered earlier in the day. These parts were kept on the altar at night so that they could be completely consumed by its fire. This ritual was applicable only if there actually were uncon- sumed parts of offerings. Although the* Maariv *service was instituted to correspond to this ritual, and may therefore seem to be non-obligatory (see* Maseches Berachos *27b), Rabbeinu Yitzchak Alfasi and all the other codifiers have ruled that* Maariv *has been accepted and hallowed by custom, and is therefore an obligatory service. The* Shema *is preceded by two blessings and followed by two other blessings.*
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, Vehu Rachum 2
@@ -10339,7 +10339,7 @@ footnotes:
 ואומר שליח צבור:
 
 
-*The*Chazzan*says:*
+*The* Chazzan *says:*
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, Barchu 2
@@ -10656,7 +10656,7 @@ footnotes:
 מה שנוהגין להפסיק בפסוקים ויראו עינינו וקדיש לפי שבימים ראשונים היו בתי כנסיות שלהם בשדות והיו יראים להתאחר שם עד זמן תפלת ערבית ותיקנו לומר פסוקים אלו שיש בהם י"ח אזכרות כנגד י"ח ברכות שיש בתפלת ערבית ונפטרין בקדיש ועתה שחזרו להתפלל ערבית בבתי כנסיות לא נתבטל מנהג הראשון ומ"מ אין להפסיק בדברים אחרים ויש מן הגדולים שנהגו שלא לאמרם (טור או"ח רלו)
 
 
-*The following prayer was originally a compilation of eighteen verses instituted during the Gaonic era as a substitute for the*Shemoneh Esrei.*According to Avudraham, the*Shemoneh Esrei*was omitted because of decrees issued against the Jews that banned them from participating in the Evening Service. These eighteen verses, adopted in place of the*Shemoneh Esrei,*have remained a part of the*Maariv*service. Some Halachic commentaries maintain that these verses should not be included in*Maariv,*because they constitute an interruption between the final blessing after Shema and the*Shemoneh Esrei.**
+*The following prayer was originally a compilation of eighteen verses instituted during the Gaonic era as a substitute for the* Shemoneh Esrei. *According to Avudraham, the* Shemoneh Esrei *was omitted because of decrees issued against the Jews that banned them from participating in the Evening Service. These eighteen verses, adopted in place of the* Shemoneh Esrei, *have remained a part of the* Maariv *service. Some Halachic commentaries maintain that these verses should not be included in* Maariv, *because they constitute an interruption between the final blessing after Shema and the* Shemoneh Esrei.
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema 2
@@ -10796,14 +10796,14 @@ footnotes:
 המתפלל צריך שיכוין בליבו פירוש המילות שהוא מוציא בשפתיו. ואם אינו יכול לכוין פירוש המילות לכל הפחות צריך שיחשוב בשעת התפילה בדברים המכניעים את הלב ומכוונים את לבו לאביו שבשמים. יכוין רגליו זה אצל זה כאילו אינן אלא אחת. ויזהר להתפלל בלחש. ולא ירמוז בעיניו ולא יקרוץ בשפתיו ולא יראה באצבעותיו ואינו פוסק אפילו לקדיש וקדושה (קיצשו"ע יח)
 
 
-*Fundamentals of*Kuzari,*(Metsudah Publications, 1979) pages 269, 271, 273.
-When reciting*Shemoneh Esrei,*you must adhere to these rules:
-1. Before beginning the prayer, take three steps backwards and then return to your former position. Upon completing the prayer, take three steps backwards and return.
-2. Keep your feet together.
-3. Concentrate on the meaning of the words you are uttering. Remove all distracting thoughts and worries from your mind.
-4. You may not interrupt*Shemoneh Esrei*by talking, not even by answering Amein. If you should hear*Kedushah, Kaddish,*or*Barechu*while saying the*Shemoneh Esrei,*you should remain silent and listen to the Chazzan’s words.
-5. At the beginning and end of the first blessing, at the beginning and end of the blessing that begins: “We are thankful to You,” (page 133) and ends with “The Beneficent is Your Name,” (page 140) we half-kneel and bow in the following manner: At the word “Blessed,” bend your knees; at the word “You,” bend forward until the vertebrae of your spinal cord are loosened; at “Adonoy,” return to your upright position in keeping with the verse, “Adonoy straightens the bent” (Psalms 146:8).
-6. Each individual recites*Shemoneh Esrei*in silence. Only the prayer leader, the*Chazzan,*ever recites it aloud, and then only after the entire congregation, himself included, has recited it silently.*
+*Fundamentals of* Kuzari, *(Metsudah Publications, 1979) pages 269, 271, 273.*
+*When reciting* Shemoneh Esrei, *you must adhere to these rules:*
+*1. Before beginning the prayer, take three steps backwards and then return to your former position. Upon completing the prayer, take three steps backwards and return.*
+*2. Keep your feet together.*
+*3. Concentrate on the meaning of the words you are uttering. Remove all distracting thoughts and worries from your mind.*
+*4. You may not interrupt* Shemoneh Esrei *by talking, not even by answering Amein. If you should hear* Kedushah, Kaddish, *or* Barechu *while saying the* Shemoneh Esrei, *you should remain silent and listen to the Chazzan’s words.*
+*5. At the beginning and end of the first blessing, at the beginning and end of the blessing that begins: “We are thankful to You,” (page 133) and ends with “The Beneficent is Your Name,” (page 140) we half-kneel and bow in the following manner: At the word “Blessed,” bend your knees; at the word “You,” bend forward until the vertebrae of your spinal cord are loosened; at “Adonoy,” return to your upright position in keeping with the verse, “Adonoy straightens the bent” (Psalms 146:8).*
+*6. Each individual recites* Shemoneh Esrei *in silence. Only the prayer leader, the* Chazzan, *ever recites it aloud, and then only after the entire congregation, himself included, has recited it silently.*
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs 2
@@ -10905,7 +10905,7 @@ He causes the dew to descend.
 בחורף:
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:*
+*From the Musaf of* Shemini Atzeres *until the* Musaf *of the first day of Pesach you should say:*
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might 5
@@ -10930,7 +10930,7 @@ footnotes:
 טעה ולא אמר בחורף משיב הרוח ומוריד הגשם אם נזכר קודם שאמר הברכה מחיה המתים אומרו במקום שנזכר. אבל אם לא נזכר עד לאחר שסיים הברכה מחיה המתים צריך לחזור לראש התפלה. ואם נסתפק לו אם אמר משיב הרוח או לא אמר. אם הוא לאחר שלושים יום חזקתו שגם עתה התפלל כראוי. אבל בתוך שלושים יום צריך לחזור ולהתפלל (קיצור שו"ע יט)
 
 
-*If you neglected to say this, and became aware of your omission before saying the blessing מְחַיֵּה הַמֵּתִים, “the Resurrector of the dead,” you must say it at that time. If you reminded yourself after saying וְנֶאֱמָן אַתָּה “You are faithful,” you must repeat it and then complete the blessing of מְחַיֵּה הַמֵּתִים. If you became aware of your omission after starting the blessing אַתָּה קָדוֹשׁ “You are holy,” even if you only said the word “You,” say the Shemoneh Esrei from the beginning. If during the first thirty days after*Shemini Atzeres*you are in doubt whether you said it, you must assume that you didnot say it. After thirty days, however, since you have become accustomed to saying it, you may assume that you recited the proper phrase and you need not repeat the Shemoneh Esrei.*
+*If you neglected to say this, and became aware of your omission before saying the blessing מְחַיֵּה הַמֵּתִים, “the Resurrector of the dead,” you must say it at that time. If you reminded yourself after saying וְנֶאֱמָן אַתָּה “You are faithful,” you must repeat it and then complete the blessing of מְחַיֵּה הַמֵּתִים. If you became aware of your omission after starting the blessing אַתָּה קָדוֹשׁ “You are holy,” even if you only said the word “You,” say the Shemoneh Esrei from the beginning. If during the first thirty days after* Shemini Atzeres *you are in doubt whether you said it, you must assume that you didnot say it. After thirty days, however, since you have become accustomed to saying it, you may assume that you recited the proper phrase and you need not repeat the Shemoneh Esrei.*
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might 7
@@ -11423,7 +11423,7 @@ And may our eyes behold Your merciful return to Zion. Blessed are You, Adonoy, W
 כשאומר מודים כורע ראשו וגופו כאגמון עד שיתפקקו כל חוליות שבשדרה. וכשהוא כורע יכרע במהירות בפעם אחת וכשהוא זוקף זוקף בנחת ראשו תחלה ואחר כך גופו שלא תהא עליו כמשאוי (שו"ע או"ח סי' קיג)
 
 
-*At the words,*We are thankful,*bend forward; at*Adonoy*return to an upright position.*
+*At the words,* We are thankful, *bend forward; at* Adonoy *return to an upright position.*
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving 2
@@ -13783,7 +13783,7 @@ Please, by the force of Your great right hand, release the bound one. Accept the
 לְכָה דוֹדִי לִקְרַאת כַּלָּה. פְּנֵי שַׁבָּת נְקַבְּ֒לָה:
 
 
-*This poem was written by Rabbi Solomon Halevy Alkabetz, whose name שְׁלֹמֹה הַלֵוִי is spelled out by the first letter of each stanza. In this poem, the bridegroom (Israel) calls to his Beloved Friend (God) asking that He join him in welcoming his bride (the Sabbath). The concept of welcoming the Sabbath goes back to Talmudic times. Rabbi Chanina robed himself and stood at sunset on the eve of the Sabbath and exclaimed, “Come! Let us go forth to welcome the Sabbath Queen.” Rabbi Yanai garbed himself in festive attire on Sabbath eve and exclaimed; “Come bride, Come bride” (*Shabbos*119a).*
+*This poem was written by Rabbi Solomon Halevy Alkabetz, whose name שְׁלֹמֹה הַלֵוִי is spelled out by the first letter of each stanza. In this poem, the bridegroom (Israel) calls to his Beloved Friend (God) asking that He join him in welcoming his bride (the Sabbath). The concept of welcoming the Sabbath goes back to Talmudic times. Rabbi Chanina robed himself and stood at sunset on the eve of the Sabbath and exclaimed, “Come! Let us go forth to welcome the Sabbath Queen.” Rabbi Yanai garbed himself in festive attire on Sabbath eve and exclaimed; “Come bride, Come bride” (*Shabbos *119a).*
 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
 
 
@@ -14607,7 +14607,7 @@ You are mighty forever, my Master; You are the Resurrector of the dead the Power
 בחורף: מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם: בקיץ: מוֹרִיד הַטָּל
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.¹⁰
+*From the Musaf of* Shemini Atzeres *until the* Musaf *of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.¹⁰
 *From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres one should say:* He causes the dew to descend.
 
 footnotes:
@@ -20859,7 +20859,7 @@ Moses rejoiced in the gift of his portion, for "trusted servant" You called him.
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Shacharit,_Amidah,_Thanksgiving/r/7](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Shacharit,_Amidah,_Thanksgiving/r/7)
 
 
-*בעשי"ת - וּכְתב לְחַיִּים טובִים כָּל בְּנֵי בְרִיתֶךָ: *
+*בעשי"ת - וּכְתב לְחַיִּים טובִים כָּל בְּנֵי בְרִיתֶךָ:*
 
 
 ####### Siddur Ashkenaz, Shabbat, Shacharit, Amidah, Thanksgiving 8
@@ -20939,14 +20939,14 @@ Moses rejoiced in the gift of his portion, for "trusted servant" You called him.
 
 יִתְגַּדַּל וְיִתְקַדַּשׁ *גרסת הגר"א: יִתְגַּדֵּל וְיִתְקַדֵּשׁ* שְׁמֵהּ רַבָּא. *ועונים:* אמן בְּעָלְמָא דִי בְרָא כִּרְעוּתֵהּ. וְיַמְלִיךְ מַלְכוּתֵהּ, בְּחַיֵיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵי דְּכָל בֵּית יִשְׂרָאֵל, בַּעֲגַלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:
 *הקהל עונה:* אמן. יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא:
-יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:*בְּרִיךְ הוּא
+יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:* בְּרִיךְ הוּא
 לְעֵילָא מִן כָּל *בעשרת ימי תשובה במקום לְעֵילָא מִן כָּל:* לְעֵילָא וּלְעֵילָא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: *ועונים:* אמן
-*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:**
- תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:*אמן
-*קהל:*יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:*אמן
-*קהל:*עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
-עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:*השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:*אמן
+*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:* 
+ *תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:* אמן
+*קהל:* יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:* אמן
+*קהל:* עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
+עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:* השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:* אמן
 
 
 
@@ -21006,9 +21006,9 @@ It happened upon the journeying of the Ark, Moses said, “Rise, Eternal,” and
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Shacharit,_Torah%20Reading,_Removing%20the%20Torah%20from%20the%20Ark,_Vayehi%20Binsoa/r/2](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Shacharit,_Torah%20Reading,_Removing%20the%20Torah%20from%20the%20Ark,_Vayehi%20Binsoa/r/2)
 
 
-*ביו"ט כשחל בחול, ויום כפור, ובהושענא רבה אומרים: 
- ה' ה'. אֵל רַחוּם וְחַנּוּן. אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וֶאֱמֶת: נצֵר חֶסֶד לָאֲלָפִים. נשא עָון וָפֶשַׁע וְחַטָּאָה וְנַקֵּה. 
- ג”פ:*
+*ביו"ט כשחל בחול, ויום כפור, ובהושענא רבה אומרים:* 
+ *ה' ה'. אֵל רַחוּם וְחַנּוּן. אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וֶאֱמֶת: נצֵר חֶסֶד לָאֲלָפִים. נשא עָון וָפֶשַׁע וְחַטָּאָה וְנַקֵּה.* 
+ *ג”פ:*
 
 
 ######## Siddur Ashkenaz, Shabbat, Shacharit, Torah Reading, Removing the Torah from the Ark, Vayehi Binsoa 3
@@ -21179,7 +21179,7 @@ It happened upon the journeying of the Ark, Moses said, “Rise, Eternal,” and
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Shacharit,_Torah%20Reading,_Reading%20from%20Sefer,_Mi%20Sheberach,_For%20an%20Oleh/r/1](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Shabbat,_Shacharit,_Torah%20Reading,_Reading%20from%20Sefer,_Mi%20Sheberach,_For%20an%20Oleh/r/1)
 
 
-מִי שֶׁבֵּרַךְ אֲבותֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקב הוּא יְבָרֵךְ אֶת *פב"פ* בַּעֲבוּר שֶׁעָלָה לַתּורָה לִכְבוד הַמָּקום לִכְבוד הַתּורָה וְלִכְבוד הַשַּׁבָּת *ליו"ט וְלִכְבוד הַרֶגֶל*. *לר"ה ויו"כ וְלִכְבוד יום הַדִּין*, בִשכַר זֶה הַקָּדושׁ בָּרוּךְ הוּא יִשְׁמְרֵהוּ וְיַצִּילֵהוּ מִכָּל צָרָה וְצוּקָה וּמִכָּל נֶגַע וּמַחֲלָה וְיִשְׁלַח בְּרָכָה וְהַצְלָחָה בְּכָל מַעֲשה יָדָיו *ליו"ט וְיִזְכֶּה לַעֲלות לָרֶגֶל* *לר"ה ויו"כ וִיִכְתְּבֵהוּ וְיַחְתְּמֵהוּ לְחַיִּים טובִים בְּיום הַדִּין הַזֶּה* עִם כָּל יִשרָאֵל אֶחָיו וְנאמַר אָמֵן:
+מִי שֶׁבֵּרַךְ אֲבותֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקב הוּא יְבָרֵךְ אֶת *פב"פ* בַּעֲבוּר שֶׁעָלָה לַתּורָה לִכְבוד הַמָּקום לִכְבוד הַתּורָה וְלִכְבוד הַשַּׁבָּת *ליו"ט וְלִכְבוד הַרֶגֶל*. *לר"ה ויו"כ וְלִכְבוד יום הַדִּין*, בִשכַר זֶה הַקָּדושׁ בָּרוּךְ הוּא יִשְׁמְרֵהוּ וְיַצִּילֵהוּ מִכָּל צָרָה וְצוּקָה וּמִכָּל נֶגַע וּמַחֲלָה וְיִשְׁלַח בְּרָכָה וְהַצְלָחָה בְּכָל מַעֲשה יָדָיו *ליו"ט וְיִזְכֶּה לַעֲלות לָרֶגֶל לר"ה ויו"כ וִיִכְתְּבֵהוּ וְיַחְתְּמֵהוּ לְחַיִּים טובִים בְּיום הַדִּין הַזֶּה* עִם כָּל יִשרָאֵל אֶחָיו וְנאמַר אָמֵן:
 
 
 ######## Siddur Ashkenaz, Shabbat, Shacharit, Torah Reading, Reading from Sefer, Mi Sheberach, For Sickness (includes man and woman) 1
@@ -22880,14 +22880,14 @@ The merciful father who dwells upon high will mercifully judge the pious and the
 
 יִתְגַּדַּל וְיִתְקַדַּשׁ *גרסת הגר"א: יִתְגַּדֵּל וְיִתְקַדֵּשׁ* שְׁמֵהּ רַבָּא. *ועונים:* אמן בְּעָלְמָא דִי בְרָא כִּרְעוּתֵהּ. וְיַמְלִיךְ מַלְכוּתֵהּ, בְּחַיֵיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵי דְּכָל בֵּית יִשְׂרָאֵל, בַּעֲגַלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:
 *הקהל עונה:* אמן. יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא:
-יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:*בְּרִיךְ הוּא
+יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:* בְּרִיךְ הוּא
 לְעֵילָא מִן כָּל *בעשרת ימי תשובה במקום לְעֵילָא מִן כָּל:* לְעֵילָא וּלְעֵילָא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: *ועונים:* אמן
-*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:**
- תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:*אמן
-*קהל:*יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:*אמן
-*קהל:*עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
-עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:*השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:*אמן
+*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:* 
+ *תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:* אמן
+*קהל:* יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:* אמן
+*קהל:* עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
+עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:* השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:* אמן
 
 
 
@@ -22900,14 +22900,14 @@ The merciful father who dwells upon high will mercifully judge the pious and the
 
 יִתְגַּדַּל וְיִתְקַדַּשׁ *גרסת הגר"א: יִתְגַּדֵּל וְיִתְקַדֵּשׁ* שְׁמֵהּ רַבָּא. *ועונים:* אמן בְּעָלְמָא דִי בְרָא כִּרְעוּתֵהּ. וְיַמְלִיךְ מַלְכוּתֵהּ, בְּחַיֵיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵי דְּכָל בֵּית יִשְׂרָאֵל, בַּעֲגַלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:
 *הקהל עונה:* אמן. יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא:
-יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:*בְּרִיךְ הוּא
+יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:* בְּרִיךְ הוּא
 לְעֵילָא מִן כָּל *בעשרת ימי תשובה במקום לְעֵילָא מִן כָּל:* לְעֵילָא וּלְעֵילָא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: *ועונים:* אמן
-*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:**
- תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:*אמן
-*קהל:*יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:*אמן
-*קהל:*עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
-עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:*השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:*אמן
+*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:* 
+ *תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:* אמן
+*קהל:* יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:* אמן
+*קהל:* עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
+עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:* השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:* אמן
 
 
 
@@ -25901,14 +25901,14 @@ Author: R. Israel the 12th-century convert.
 
 יִתְגַּדַּל וְיִתְקַדַּשׁ *גרסת הגר"א: יִתְגַּדֵּל וְיִתְקַדֵּשׁ* שְׁמֵהּ רַבָּא. *ועונים:* אמן בְּעָלְמָא דִי בְרָא כִּרְעוּתֵהּ. וְיַמְלִיךְ מַלְכוּתֵהּ, בְּחַיֵיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵי דְּכָל בֵּית יִשְׂרָאֵל, בַּעֲגַלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:
 *הקהל עונה:* אמן. יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא:
-יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:*בְּרִיךְ הוּא
+יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:* בְּרִיךְ הוּא
 לְעֵילָא מִן כָּל *בעשרת ימי תשובה במקום לְעֵילָא מִן כָּל:* לְעֵילָא וּלְעֵילָא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: *ועונים:* אמן
-*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:**
- תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:*אמן
-*קהל:*יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:*אמן
-*קהל:*עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
-עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:*השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:*אמן
+*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:* 
+ *תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:* אמן
+*קהל:* יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:* אמן
+*קהל:* עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
+עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:* השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:* אמן
 
 
 
@@ -28981,8 +28981,8 @@ You have chosen us from all the Nations. You loved us and Desired us. You raised
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Festivals,_Shalosh%20Regalim,_Mussaf,_Birkat%20Kohanim/r/2](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Festivals,_Shalosh%20Regalim,_Mussaf,_Birkat%20Kohanim/r/2)
 
 
-יְהִי רָצון מִלְּפָנֶיךָ ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. שֶׁתְּהֵא הַבְּרָכָה הַזּאת *לכהנים: שֶׁצִּוִּיתָנו 
- לקהל: שֶׁצִּוִּיתָ* לְבָרֵךָ אֶת עַמְּךָ יִשרָאֵל. בְּרָכָה שְׁלֵמָה. וְלא יִהְיֶה בָּהּ שׁוּם מִכְשׁול וְעָון. מֵעַתָּה וְעַד עולָם:
+יְהִי רָצון מִלְּפָנֶיךָ ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. שֶׁתְּהֵא הַבְּרָכָה הַזּאת *לכהנים: שֶׁצִּוִּיתָנו* 
+ *לקהל: שֶׁצִּוִּיתָ* לְבָרֵךָ אֶת עַמְּךָ יִשרָאֵל. בְּרָכָה שְׁלֵמָה. וְלא יִהְיֶה בָּהּ שׁוּם מִכְשׁול וְעָון. מֵעַתָּה וְעַד עולָם:
 
 
 ####### Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Birkat Kohanim 4
@@ -31823,7 +31823,7 @@ Righteous One of salvation -
 קִרְיַֽת *נ"א קרב* תְּשׁוּעֽוֹת.
 
 
-the town (*a different version:* in the midst:) of salvation,
+the town ( *a different version:* in the midst:) of salvation,
 
 
 ####### Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Fourth Day of Sukkot 37
@@ -32277,7 +32277,7 @@ Righteous One of salvation -
 קִרְיַֽת *נ"א קרב* תְּשׁוּעֽוֹת.
 
 
-the town (*a different version:* in the midst:) of salvation,
+the town ( *a different version:* in the midst:) of salvation,
 
 
 ####### Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Fifth Day of Sukkot 23
@@ -34342,7 +34342,7 @@ Push away the Red One in the lowest shadow and establish for us the seven shephe
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Festivals,_Selichot,_Fast%20of%20Gedalia/r/36](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Festivals,_Selichot,_Fast%20of%20Gedalia/r/36)
 
 
-וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב * קֵץ* מְשִׁיחֵהּ. 
+וְיַמְלִיךְ מַלְכוּתֵהּ וְיַצְמַח פּוּרְקָנֵהּ וִיקָרֵב *קֵץ* מְשִׁיחֵהּ. 
 ועונים: אמן
 
 
@@ -37823,7 +37823,7 @@ God, my given portion, sense my need for help. Open up my sackcloth, to dress me
 בחול קודם ברכת המזון אומרים:
 
 
-*Psalm 137 is recited before*Birkas Hamazon*on weekdays in memory of the destruction of the Beis Hamikdash:*
+*Psalm 137 is recited before* Birkas Hamazon *on weekdays in memory of the destruction of the Beis Hamikdash:*
 
 
 ###### Siddur Ashkenaz, Berachot, Birkat HaMazon 2
@@ -38339,7 +38339,7 @@ Remember us Adonoy, our God, on this day for well-being; be mindful of us on thi
 שכח לומר רצה בשבת או יעלה ויבא בראש חודש ויום טוב וחול המועד ונזכר קודם שאמר השם מברכת בונה ירושלים אומרו שם אבל אם אמר השם אם נזכר קודם שהתחיל הטוב והמטיב ראה להלן דיני שכחה:
 
 
-*If you forgot to say רְצֵה or יַעֲלֶה וְיָבֹא and became aware of it*before*starting the fourth blessing (הַטּוֹב וְהַמֵּטִיב), or even if you are in doubt, see below for the appropriate blessing. If you reminded yourself after you had already begun the fourth blessing and have said: בָּרוּךְ אַתָּה ה', then you must repeat the entire Birkas Hamazon. These laws apply only to Shabbos, and the Festival days of Pesach, Shavuos and Sukkos. On Chol Ha-Moed or on Rosh Chodesh days that do not fall on Shabbos, you need not repeat the Birkas Hamazon even though you began the blessing of הַטּוֹב וְהַמֵּטִיב.*
+*If you forgot to say רְצֵה or יַעֲלֶה וְיָבֹא and became aware of it* before *starting the fourth blessing (הַטּוֹב וְהַמֵּטִיב), or even if you are in doubt, see below for the appropriate blessing. If you reminded yourself after you had already begun the fourth blessing and have said: בָּרוּךְ אַתָּה ה', then you must repeat the entire Birkas Hamazon. These laws apply only to Shabbos, and the Festival days of Pesach, Shavuos and Sukkos. On Chol Ha-Moed or on Rosh Chodesh days that do not fall on Shabbos, you need not repeat the Birkas Hamazon even though you began the blessing of הַטּוֹב וְהַמֵּטִיב.*
 
 
 ###### Siddur Ashkenaz, Berachot, Birkat HaMazon 47
@@ -39283,7 +39283,7 @@ And after he affixes it, he should kiss it and say, "This is the gate of the Lor
 [https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Berachot,_Birkhot%20Hamitzvot/r/19](https://torahapp.org/share/book/Siddur%20Ashkenaz/s/Berachot,_Birkhot%20Hamitzvot/r/19)
 
 
-שיעור עיסה שחייבת בחלה הוא תשע"ז דרהם * גרם* קמח, ולפני שתפריש תברך:
+שיעור עיסה שחייבת בחלה הוא תשע"ז דרהם *גרם* קמח, ולפני שתפריש תברך:
 
 
 ###### Siddur Ashkenaz, Berachot, Birkhot Hamitzvot 21
@@ -39680,14 +39680,14 @@ Mourner: Oseh shalom bimromav, hu ya’aseh shalom aleinu v’al kol-yisrael, v�
 
 יִתְגַּדַּל וְיִתְקַדַּשׁ *גרסת הגר"א: יִתְגַּדֵּל וְיִתְקַדֵּשׁ* שְׁמֵהּ רַבָּא. *ועונים:* אמן בְּעָלְמָא דִי בְרָא כִּרְעוּתֵהּ. וְיַמְלִיךְ מַלְכוּתֵהּ, בְּחַיֵיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵי דְּכָל בֵּית יִשְׂרָאֵל, בַּעֲגַלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:
 *הקהל עונה:* אמן. יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא:
-יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:*בְּרִיךְ הוּא
+יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָא: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל , שְׁמֵהּ דְּקוּדְשָׁא בְּרִיךְ הוּא *ועונים:* בְּרִיךְ הוּא
 לְעֵילָא מִן כָּל *בעשרת ימי תשובה במקום לְעֵילָא מִן כָּל:* לְעֵילָא וּלְעֵילָא מִכָּל בִּרְכָתָא וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחָמָתָא, דַאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: *ועונים:* אמן
-*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:**
- תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:*אמן
-*קהל:*יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
-יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:*אמן
-*קהל:*עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
-עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:*השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:*אמן
+*קהל: קַבֵּל בְּרַחֲמִים וּבְרָצון אֶת תְּפִלָּתֵנוּ:* 
+ *תִּתְקַבַּל צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי בִשְׁמַיָּא , וְאִמְרוּ אָמֵן. ועונים:* אמן
+*קהל:* יְהִי שֵׁם יְהוָה מְברָךְ מֵעַתָּה וְעַד עולָם: 
+יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָא וְחַיִּים עָלֵינו וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ אָמֵן: *ועונים:* אמן
+*קהל:* עֶזְרִי מֵעִם יְהוָה עשֵׂה שָׁמַיִם וָאָרֶץ: 
+עוֹשֶׂה שָׁלוֹם *בעשרת ימי תשובה:* השלום בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל, וְאִמְרוּ אָמֵן: *ועונים:* אמן
 
 
 

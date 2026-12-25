@@ -74,7 +74,7 @@ The mishna continues: **And** the defining characteristics of **this** primary c
 **גְּמָ׳** מִדְּקָתָנֵי ״אָבוֹת״ – מִכְּלָל דְּאִיכָּא תּוֹלְדוֹת; תּוֹלְדוֹתֵיהֶן כַּיּוֹצֵא בָּהֶן, אוֹ לָאו כַּיּוֹצֵא בָּהֶן?
 
 
-**GEMARA:** **From** the fact **that** the mishna **teaches** its ruling employing the term: **Primary categories, by inference, there are subcategories** of those primary categories. The Gemara asks: Are **their subcategories similar to them,** i.e., to their respective primary categories, so that the same *halakhot* apply to them, **or** are they **dissimilar to them?**
+**GEMARA: From** the fact **that** the mishna **teaches** its ruling employing the term: **Primary categories, by inference, there are subcategories** of those primary categories. The Gemara asks: Are **their subcategories similar to them,** i.e., to their respective primary categories, so that the same *halakhot* apply to them, **or** are they **dissimilar to them?**
 
 
 ###### Bava Kamma 2a:6
@@ -3276,7 +3276,7 @@ One is liable only with regard to damage caused to **property** for **which,** w
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֹּל שֶׁחַבְתִּי בִּשְׁמִירָתוֹ – הִכְשַׁרְתִּי אֶת נִזְקוֹ. כֵּיצַד? שׁוֹר וּבוֹר שֶׁמְּסָרָן לְחֵרֵשׁ שׁוֹטֶה וְקָטָן, וְהִזִּיקוּ – חַיָּיב לְשַׁלֵּם. מַה שֶּׁאֵין כֵּן בְּאֵשׁ.
 
 
-**GEMARA:** **The Sages taught** a *baraita* that elucidates the mishna’s ruling: With regard to **anything** for **which I became responsible for safeguarding it** to prevent it from causing damage, if it in fact causes damage, it is considered as if **I** actively **facilitated that damage** and accordingly must pay for it. **How so?** In the case of **an ox or a pit that one transferred to** the care of **a deaf-mute, an imbecile, or a minor,** whose presumed limited intellectual capacity means they are deemed incapable of sufficiently safeguarding them from causing damage, **and** the ox or pit **caused damage,** the *halakha* is that since the owner of the ox or pit did not fulfill his duty to safeguard them, he is **liable to pay** for the damage, **which is not so in** a corresponding case where the damage is caused by **a fire.**
+**GEMARA: The Sages taught** a *baraita* that elucidates the mishna’s ruling: With regard to **anything** for **which I became responsible for safeguarding it** to prevent it from causing damage, if it in fact causes damage, it is considered as if **I** actively **facilitated that damage** and accordingly must pay for it. **How so?** In the case of **an ox or a pit that one transferred to** the care of **a deaf-mute, an imbecile, or a minor,** whose presumed limited intellectual capacity means they are deemed incapable of sufficiently safeguarding them from causing damage, **and** the ox or pit **caused damage,** the *halakha* is that since the owner of the ox or pit did not fulfill his duty to safeguard them, he is **liable to pay** for the damage, **which is not so in** a corresponding case where the damage is caused by **a fire.**
 
 
 ###### Bava Kamma 9b:11
@@ -5528,7 +5528,7 @@ There are only **three** distinct **principles,** but they are listed as four ca
 **גְּמָ׳** מַאי ״שׁוּם כֶּסֶף״?
 
 
-**GEMARA:** **What** is the meaning of: The determination of payment of damages is made by **monetary appraisal?**
+**GEMARA: What** is the meaning of: The determination of payment of damages is made by **monetary appraisal?**
 
 
 ###### Bava Kamma 14b:4
@@ -6282,7 +6282,7 @@ The mishna presents the *halakha* for wild animals: **The wolf; the lion; the be
 **גְּמָ׳** מִדְּקָתָנֵי הַשֵּׁן מוּעֶדֶת לֶאֱכוֹל – מִכְּלָל דְּבַחֲצַר הַנִּיזָּק עָסְקִינַן; וְקָתָנֵי בְּהֵמָה אֵינָהּ מוּעֶדֶת לְשַׁלֵּם כּוּלֵּיהּ – אֲבָל חֲצִי נֶזֶק מְשַׁלֶּמֶת,
 
 
-**GEMARA:** **From** the fact **that** the mishna **teaches** in its latter clause: Concerning acts of damage performed with **the tooth,** the animal is considered **forewarned with regard to eating** that which is fitting for it to eat, we learn, **by inference, that we are dealing** throughout the mishna **with** cases of damage done **in the courtyard of the injured** party, as one is exempt from liability for acts of damage classified as Eating if they occur in the public domain. **And** yet the first clause **teaches: An animal is not** considered **forewarned** with regard to Goring. Stating that it is not forewarned indicates that the liability of its owner is limited only **with regard to paying the full** cost **of** the damage, **but** the owner **pays half** the cost of **the damage.**
+**GEMARA: From** the fact **that** the mishna **teaches** in its latter clause: Concerning acts of damage performed with **the tooth,** the animal is considered **forewarned with regard to eating** that which is fitting for it to eat, we learn, **by inference, that we are dealing** throughout the mishna **with** cases of damage done **in the courtyard of the injured** party, as one is exempt from liability for acts of damage classified as Eating if they occur in the public domain. **And** yet the first clause **teaches: An animal is not** considered **forewarned** with regard to Goring. Stating that it is not forewarned indicates that the liability of its owner is limited only **with regard to paying the full** cost **of** the damage, **but** the owner **pays half** the cost of **the damage.**
 
 
 ###### Bava Kamma 15b:24
@@ -6761,7 +6761,7 @@ The Gemara questions further: **If that is so, what** is the reason **that** the
 **מַתְנִי׳** מָה בֵּין תָּם לְמוּעָד?
 
 
-**MISHNA:** **What** is the difference **between** the liability incurred for damage caused by an ox that is considered **innocuous and** the liability incurred for damage caused by an ox that is **forewarned?**
+**MISHNA: What** is the difference **between** the liability incurred for damage caused by an ox that is considered **innocuous and** the liability incurred for damage caused by an ox that is **forewarned?**
 
 
 ###### Bava Kamma 16b:16
@@ -6783,7 +6783,7 @@ The **only** differences are **that** for damage caused by **an innocuous** ox, 
 **גְּמָ׳** מַאי ״עֲלִיָּיה״? אָמַר רַבִּי אֶלְעָזָר: בִּמְעוּלֶּה שֶׁבִּנְכָסָיו.
 
 
-**GEMARA:** **What** does the mishna mean by saying he pays from his **higher [*aliyya*]** property? **Rabbi Elazar says:** It means that he pays **with the superior-quality [*bame’ulla*]** items **of his property.**
+**GEMARA: What** does the mishna mean by saying he pays from his **higher [*aliyya*]** property? **Rabbi Elazar says:** It means that he pays **with the superior-quality [*bame’ulla*]** items **of his property.**
 
 
 ###### Bava Kamma 16b:18
@@ -7003,7 +7003,7 @@ The Gemara explains how this is derived from the verse: **As it is stated: “Ha
 [https://torahapp.org/share/book/Bava%20Kamma/r/17a:12](https://torahapp.org/share/book/Bava%20Kamma/r/17a:12)
 
 
-**הֲדַרַן עֲלָיךְ אַרְבָּעָה אָבוֹת **
+**הֲדַרַן עֲלָיךְ אַרְבָּעָה אָבוֹת**
 
 
 ###### Bava Kamma 17a:13
@@ -8096,7 +8096,7 @@ The Gemara asks: **Due to what** primary category of damage is he **liable? Rav 
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַשֵּׁן מוּעֶדֶת לֶאֱכוֹל אֶת הָרָאוּי לָהּ – כֵּיצַד? בְּהֵמָה שֶׁנִּכְנְסָה לַחֲצַר הַנִּיזָּק, וְאָכְלָה אוֹכָלִין הָרְאוּיִין לָהּ וְשָׁתְתָה מַשְׁקִין הָרְאוּיִין לָהּ – מְשַׁלֵּם נֶזֶק שָׁלֵם. וְכֵן חַיָּה שֶׁנִּכְנְסָה לַחֲצַר הַנִּיזָּק, וְטָרְפָה בְּהֵמָה וְאָכְלָה בָּשָׂר – מְשַׁלֵּם נֶזֶק שָׁלֵם.
 
 
-**GEMARA:** **The Sages taught: Eating is** deemed **forewarned** in that an animal tends **to eat that which is fit for it** to eat. **How** is this applied? In the case of **a domesticated animal that entered the courtyard of the injured** party **and it ate food fit for it** to eat, **or if it drank drinks fit for it** to drink, the owner of the animal must **pay the full** cost of the **damage. And similarly,** in the case of **an undomesticated animal that entered the courtyard of the injured** party **and tore apart a domesticated animal and ate** its **meat** there, the owner must **pay the full** cost of the **damage.**
+**GEMARA: The Sages taught: Eating is** deemed **forewarned** in that an animal tends **to eat that which is fit for it** to eat. **How** is this applied? In the case of **a domesticated animal that entered the courtyard of the injured** party **and it ate food fit for it** to eat, **or if it drank drinks fit for it** to drink, the owner of the animal must **pay the full** cost of the **damage. And similarly,** in the case of **an undomesticated animal that entered the courtyard of the injured** party **and tore apart a domesticated animal and ate** its **meat** there, the owner must **pay the full** cost of the **damage.**
 
 
 ###### Bava Kamma 19b:16
@@ -9473,7 +9473,7 @@ The Gemara comments: **Rav Yosef, and some say** it was **Rabba, would announce:
 **מַתְנִי׳** אֵיזֶהוּ תָּם וְאֵיזֶהוּ מוּעָד? מוּעָד – כֹּל שֶׁהֵעִידוּ בּוֹ שְׁלֹשָׁה יָמִים, וְתָם – מִשֶּׁיַּחְזוֹר בּוֹ שְׁלֹשָׁה יָמִים; דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: מוּעָד – שֶׁהֵעִידוּ בּוֹ שְׁלֹשָׁה פְּעָמִים, וְתָם – כֹּל שֶׁיְּהוּ הַתִּינוֹקוֹת מְמַשְׁמְשִׁין בּוֹ וְאֵינוֹ נוֹגֵחַ.
 
 
-**MISHNA:** **Which** type of ox **is** deemed **innocuous and which** is deemed **forewarned?** An ox is deemed **forewarned** in **any** case **where** witnesses **testified about it** that it gored on **three** different **days. And** it reverts back to its previous **innocuous** status **from when it reverses its** behavior and refrains from goring for **three** consecutive **days;** this is **the statement of Rabbi Yehuda. Rabbi Meir says:** It is deemed **forewarned** in any case **where** witnesses **testified** that **it** gored **three times,** regardless of the number of days on which this behavior occurred. **And** it reverts back to its previous **innocuous** status in **any** case **where children pet it** and play with it **and it does not gore** them.
+**MISHNA: Which** type of ox **is** deemed **innocuous and which** is deemed **forewarned?** An ox is deemed **forewarned** in **any** case **where** witnesses **testified about it** that it gored on **three** different **days. And** it reverts back to its previous **innocuous** status **from when it reverses its** behavior and refrains from goring for **three** consecutive **days;** this is **the statement of Rabbi Yehuda. Rabbi Meir says:** It is deemed **forewarned** in any case **where** witnesses **testified** that **it** gored **three times,** regardless of the number of days on which this behavior occurred. **And** it reverts back to its previous **innocuous** status in **any** case **where children pet it** and play with it **and it does not gore** them.
 
 
 ###### Bava Kamma 23b:17
@@ -9809,7 +9809,7 @@ Rava **said** back **to** Rav Pappa: That is not in accordance with my opinion, 
 **מַתְנִי׳** שׁוֹר הַמַּזִּיק בִּרְשׁוּת הַנִּיזָּק, כֵּיצַד? נָגַח, נָגַף, נָשַׁךְ, רָבַץ, בָּעַט; בִּרְשׁוּת הָרַבִּים – מְשַׁלֵּם חֲצִי נֶזֶק. בִּרְשׁוּת הַנִּיזָּק – רַבִּי טַרְפוֹן אוֹמֵר: נֶזֶק שָׁלֵם, וַחֲכָמִים אוֹמְרִים: חֲצִי נֶזֶק.
 
 
-**MISHNA:** **And what is** the case of the **ox that causes damage** while **on the property of the injured** party, mentioned in an earlier mishna (15b) that listed animals that are forewarned? If the animal **gored, pushed, bit, squatted** upon, or **kicked** another animal **in the public domain,** the owner is liable to **pay half** the cost of **the damage** if the ox was innocuous, but if it acted while **on the property of the injured** party, **Rabbi Tarfon says:** He must pay the **full** cost of **the damage, and the Rabbis say:** He must pay **half** the cost of **the damage,** as in any other case classified as Goring.
+**MISHNA: And what is** the case of the **ox that causes damage** while **on the property of the injured** party, mentioned in an earlier mishna (15b) that listed animals that are forewarned? If the animal **gored, pushed, bit, squatted** upon, or **kicked** another animal **in the public domain,** the owner is liable to **pay half** the cost of **the damage** if the ox was innocuous, but if it acted while **on the property of the injured** party, **Rabbi Tarfon says:** He must pay the **full** cost of **the damage, and the Rabbis say:** He must pay **half** the cost of **the damage,** as in any other case classified as Goring.
 
 
 ###### Bava Kamma 24b:13
@@ -9878,7 +9878,7 @@ The Rabbis **said to him:** Here as well, **it is sufficient for the** conclusio
 **גְּמָ׳** וְרַבִּי טַרְפוֹן לֵית לֵיהּ דַּיּוֹ?! וְהָא דַּיּוֹ דְּאוֹרָיְיתָא הוּא! דְּתַנְיָא: מִדִּין קַל וְחוֹמֶר – כֵּיצַד? ״וַיֹּאמֶר ה׳ אֶל מֹשֶׁה: וְאָבִיהָ יָרֹק יָרַק בְּפָנֶיהָ, הֲלֹא תִכָּלֵם שִׁבְעַת יָמִים?!״ – קַל וְחוֹמֶר לַשְּׁכִינָה, אַרְבָּעָה עָשָׂר יוֹם! אֶלָּא דַּיּוֹ לַבָּא מִן הַדִּין לִהְיוֹת כַּנִּדּוֹן.
 
 
-**GEMARA:** **And** is it true that **Rabbi Tarfon does not accept** the principle of: **It is sufficient** for the conclusion that emerges from an *a fortiori* inference to be like its source? **But** that cannot be, as the principle that begins with: **It is sufficient, is** an aspect **of Torah law, as it is taught** in a *baraita*: The Sages said that one of the ways in which the Torah may be interpreted is **by an *a fortiori* inference. How** is this **so?** It is written (Numbers 12:14): **“And the Lord said to Moses: If her father had but spit in her face, should she not hide in shame seven days?** Let her be shut up seven days outside the camp, and after that she shall be brought in again,” and therefore, using **an *a fortiori*** inference it can be derived **that** if **the Divine Presence** reprimanded her, she should hide in shame for **fourteen days.** Why was Miriam banished for only seven days? **Rather,** it is because **it is sufficient** for the conclusion **that emerged from the** *a fortiori* **inference to be like the source** of the inference. Consequently, this principle is mandated by the Torah itself.
+**GEMARA: And** is it true that **Rabbi Tarfon does not accept** the principle of: **It is sufficient** for the conclusion that emerges from an *a fortiori* inference to be like its source? **But** that cannot be, as the principle that begins with: **It is sufficient, is** an aspect **of Torah law, as it is taught** in a *baraita*: The Sages said that one of the ways in which the Torah may be interpreted is **by an *a fortiori* inference. How** is this **so?** It is written (Numbers 12:14): **“And the Lord said to Moses: If her father had but spit in her face, should she not hide in shame seven days?** Let her be shut up seven days outside the camp, and after that she shall be brought in again,” and therefore, using **an *a fortiori*** inference it can be derived **that** if **the Divine Presence** reprimanded her, she should hide in shame for **fourteen days.** Why was Miriam banished for only seven days? **Rather,** it is because **it is sufficient** for the conclusion **that emerged from the** *a fortiori* **inference to be like the source** of the inference. Consequently, this principle is mandated by the Torah itself.
 
 
 ###### Bava Kamma 25a:4
@@ -10448,7 +10448,7 @@ With regard to the *halakha* that one must pay the full cost of the damage in a 
 הַאי מִבְּעֵי לֵיהּ לִיתֵּן צַעַר בִּמְקוֹם נֶזֶק! אִם כֵּן, לִכְתּוֹב קְרָא: ״פֶּצַע בְּפָצַע״; מַאי ״תַּחַת פָּצַע״ – שְׁמַע מִינַּהּ תַּרְתֵּי.
 
 
-The Gemara asks: But **this** verse **is necessary** in order **to** indicate that one must **pay** compensation for **pain,** even **in a case** where he pays compensation for **damage** caused by the injury. Consequently, it seems that that verse cannot also be the source of the principle derived by the school of Ḥizkiyya. The Gemara answers: **If** it is **so** that the superfluous phrase is intended to teach only that, then **let the verse write: *Petza befatza*,** which carries the same meaning. **What,** then, is meant by the superfluous word *taḥat* in the phrase “*petza **taḥat patza*****”?** It indicates that we must **derive two** conclusions **from it:** That one is liable to pay for pain even in a case where he pays compensation for damage, and that he is liable for unintentional damage as he is for intentional damage, and for damage caused by accident as for damage caused willingly.
+The Gemara asks: But **this** verse **is necessary** in order **to** indicate that one must **pay** compensation for **pain,** even **in a case** where he pays compensation for **damage** caused by the injury. Consequently, it seems that that verse cannot also be the source of the principle derived by the school of Ḥizkiyya. The Gemara answers: **If** it is **so** that the superfluous phrase is intended to teach only that, then **let the verse write: *Petza befatza*,** which carries the same meaning. **What,** then, is meant by the superfluous word *taḥat* in the phrase “*petza **taḥat patza***”? It indicates that we must **derive two** conclusions **from it:** That one is liable to pay for pain even in a case where he pays compensation for damage, and that he is liable for unintentional damage as he is for intentional damage, and for damage caused by accident as for damage caused willingly.
 
 
 ###### Bava Kamma 26b:3
@@ -10679,7 +10679,7 @@ After raising the dilemma Rabba **then resolves it:** The body of **the slave is
 [https://torahapp.org/share/book/Bava%20Kamma/r/27a:12](https://torahapp.org/share/book/Bava%20Kamma/r/27a:12)
 
 
-**הֲדַרַן עֲלָךְ כֵּיצַד הָרֶגֶל **
+**הֲדַרַן עֲלָךְ כֵּיצַד הָרֶגֶל**
 
 
 We learned in the Mishnah:
@@ -11293,7 +11293,7 @@ This is **as it is taught** in a *baraita*: In the case of **one who renounces o
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: לֹא שָׁנוּ אֶלָּא שֶׁטִּינְּפוּ כֵּלָיו בַּמַּיִם,
 
 
-**GEMARA:** **Rav Yehuda says** that **Rav says: They taught** that the owner of the jug is liable **only when the clothes of** the one who slipped **were soiled by the** dirty **water.**
+**GEMARA: Rav Yehuda says** that **Rav says: They taught** that the owner of the jug is liable **only when the clothes of** the one who slipped **were soiled by the** dirty **water.**
 
 
 
@@ -12163,7 +12163,7 @@ In the case of **one who turns over dung in the public domain and another** pers
 **גְּמָ׳** לֵימָא מַתְנִיתִין דְּלָא כְּרַבִּי יְהוּדָה?
 
 
-**GEMARA:** **Let us say** that the ruling in **the mishna** that one is liable to pay for damage caused by straw or hay that he put in the public domain **is not in accordance with** the opinion of **Rabbi Yehuda.**
+**GEMARA: Let us say** that the ruling in **the mishna** that one is liable to pay for damage caused by straw or hay that he put in the public domain **is not in accordance with** the opinion of **Rabbi Yehuda.**
 
 
 ###### Bava Kamma 30a:22
@@ -12521,7 +12521,7 @@ The Gemara answers: **Those** owners of the barley **were forewarned** to remove
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: לָא תֵּימָא מַתְנִיתִין רַבִּי מֵאִיר הִיא, דְּאָמַר: נִתְקָל פּוֹשֵׁעַ הוּא – וְחַיָּיב; אֶלָּא אֲפִילּוּ לְרַבָּנַן, דְאָמְרִי אָנוּס הוּא, וּפָטוּר – הָכָא חַיָּיב; שֶׁהָיָה לוֹ לַעֲמוֹד, וְלֹא עָמַד.
 
 
-**GEMARA:** **Rabbi Yoḥanan said: Do not say that the mishna is** the opinion of **Rabbi Meir, who says** that **one who stumbles is** considered **negligent and** therefore **liable. Rather, even** according **to the Rabbis, who say** that one who stumbles **is** generally **a victim of circumstances beyond his control and is** consequently **exempt, here,** in the case in the mishna, he is **liable, since** after falling **he had** the opportunity **to stand** up, **and he did not stand** up.
+**GEMARA: Rabbi Yoḥanan said: Do not say that the mishna is** the opinion of **Rabbi Meir, who says** that **one who stumbles is** considered **negligent and** therefore **liable. Rather, even** according **to the Rabbis, who say** that one who stumbles **is** generally **a victim of circumstances beyond his control and is** consequently **exempt, here,** in the case in the mishna, he is **liable, since** after falling **he had** the opportunity **to stand** up, **and he did not stand** up.
 
 
 ###### Bava Kamma 31a:6
@@ -12813,7 +12813,7 @@ Conversely, if **the owner of the barrel was** walking **first and the owner of 
 **גְּמָ׳** בְּעָא מִינֵּיהּ רַבָּהּ בַּר נָתָן מֵרַב הוּנָא: הַמַּזִּיק אֶת אִשְׁתּוֹ בְּתַשְׁמִישׁ הַמִּטָּה, מַהוּ? כֵּיוָן דְּבִרְשׁוּת קָעָבֵיד – פָּטוּר, אוֹ דִילְמָא, אִיבְּעִי לֵיהּ לְעַיּוֹנֵי?
 
 
-**GEMARA:** **Rabba bar Natan asked Rav Huna:** With regard to **one who causes injury to his wife during sexual intercourse, what is** the *halakha*? Is he liable to pay damages? Is it reasoned that **since he is acting in a permitted manner** he is **exempt, or perhaps he should pay attention** and be more careful?
+**GEMARA: Rabba bar Natan asked Rav Huna:** With regard to **one who causes injury to his wife during sexual intercourse, what is** the *halakha*? Is he liable to pay damages? Is it reasoned that **since he is acting in a permitted manner** he is **exempt, or perhaps he should pay attention** and be more careful?
 
 
 ###### Bava Kamma 32a:4
@@ -13501,7 +13501,7 @@ The Gemara asks: **And** why do **the Rabbis** not derive this *halakha* from th
 **גְּמָ׳** מַתְנִיתִין מַנִּי – רַבִּי עֲקִיבָא הִיא. דְּתַנְיָא: יוּשַׁם הַשּׁוֹר בְּבֵית דִּין, דִּבְרֵי רַבִּי יִשְׁמָעֵאל. רַבִּי עֲקִיבָא אוֹמֵר: הוּחְלַט הַשּׁוֹר.
 
 
-**GEMARA:** **Whose** opinion is expressed in the **mishna,** which rules that the injured party takes the ox immediately? **It is** the opinion of **Rabbi Akiva, as it is taught** in a *baraita*: After it gores another ox, **the** belligerent **ox shall be appraised in court** before it is taken by the injured party, this is **the statement of Rabbi Yishmael. Rabbi Akiva says: The ox was** already **assigned** to the owner of the dead ox as payment, and if the amount of damages is not contested by the owner of the goring ox, no further legal steps are required.
+**GEMARA: Whose** opinion is expressed in the **mishna,** which rules that the injured party takes the ox immediately? **It is** the opinion of **Rabbi Akiva, as it is taught** in a *baraita*: After it gores another ox, **the** belligerent **ox shall be appraised in court** before it is taken by the injured party, this is **the statement of Rabbi Yishmael. Rabbi Akiva says: The ox was** already **assigned** to the owner of the dead ox as payment, and if the amount of damages is not contested by the owner of the goring ox, no further legal steps are required.
 
 
 ###### Bava Kamma 33a:20
@@ -13980,7 +13980,7 @@ It is stated in the latter clause of the first half of the *baraita* that if the
 **גְּמָ׳** תָּנוּ רַבָּנַן: שׁוֹר שָׁוֶה מָאתַיִם שֶׁנָּגַח שׁוֹר שָׁוֶה מָאתַיִם, וְהַנְּבֵילָה יָפָה חֲמִשִּׁים זוּז – זֶה נוֹטֵל חֲצִי הַחַי וַחֲצִי הַמֵּת, וְזֶה נוֹטֵל חֲצִי הַחַי וַחֲצִי הַמֵּת, וְזֶהוּ שׁוֹר הָאָמוּר בַּתּוֹרָה; דִּבְרֵי רַבִּי יְהוּדָה.
 
 
-**GEMARA:** **The Sages taught:** With regard to **an ox worth two hundred** dinars **that gored an ox worth two hundred** dinars, **and the carcass is worth fifty dinars, this** party **takes half** the value of **the living** ox **and half** the value of **the dead** ox, **and that** party also **takes half** the value of **the living** ox **and half** the value of **the dead** ox, **and this is the** case of the belligerent **ox stated in the Torah.** This is **the statement of Rabbi Yehuda.**
+**GEMARA: The Sages taught:** With regard to **an ox worth two hundred** dinars **that gored an ox worth two hundred** dinars, **and the carcass is worth fifty dinars, this** party **takes half** the value of **the living** ox **and half** the value of **the dead** ox, **and that** party also **takes half** the value of **the living** ox **and half** the value of **the dead** ox, **and this is the** case of the belligerent **ox stated in the Torah.** This is **the statement of Rabbi Yehuda.**
 
 
 ###### Bava Kamma 34a:16
@@ -14181,7 +14181,7 @@ The Gemara answers: **If so,** if that is the only *halakha* indicated by this c
 **מַתְנִי׳** יֵשׁ חַיָּיב עַל מַעֲשֵׂה שׁוֹרוֹ וּפָטוּר עַל מַעֲשֵׂה עַצְמוֹ, פָּטוּר עַל מַעֲשֵׂה שׁוֹרוֹ וְחַיָּיב עַל מַעֲשֵׂה עַצְמוֹ.
 
 
-**MISHNA:** **There** are cases where one is **liable for an act of** damage caused by **his ox, but exempt** from liability **for** the same **action** if he performed it **himself.** Conversely, there are also cases where one is **exempt** from liability **for the action of his ox, but liable for his own action.**
+**MISHNA: There** are cases where one is **liable for an act of** damage caused by **his ox, but exempt** from liability **for** the same **action** if he performed it **himself.** Conversely, there are also cases where one is **exempt** from liability **for the action of his ox, but liable for his own action.**
 
 
 ###### Bava Kamma 34b:15
@@ -14214,7 +14214,7 @@ By contrast, if **his ox injured** the owner’s **father or his mother,** he is
 **גְּמָ׳** תָּנֵי רַבִּי אֲבָהוּ קַמֵּיהּ דְּרַבִּי יוֹחָנָן: כׇּל הַמְקַלְקְלִין פְּטוּרִין, חוּץ מֵחוֹבֵל וּמַבְעִיר. אֲמַר לֵיהּ: פּוֹק תָּנֵי לְבָרָא! חוֹבֵל וּמַבְעִיר אֵינָהּ מִשְׁנָה. וְאִם תִּימְצֵי לוֹמַר מִשְׁנָה; חוֹבֵל – בְּצָרִיךְ לְכַלְבּוֹ, מַבְעִיר – בְּצָרִיךְ לְאֶפְרוֹ.
 
 
-**GEMARA:** **Rabbi Abbahu taught** the following *baraita* **before Rabbi Yoḥanan: Anyone who performs** labor **destructively** on Shabbat **is exempt, except for one who injures** another **or kindles** a fire. Rabbi Yoḥanan **said to him: Go out** and **teach** it **outside;** this *baraita* is not fit for discussion in the study hall. The opinion that deems one liable for **injuring** another **or kindling** a fire on Shabbat **is not a mishna** and should be ignored. **And if you say that it is a mishna, one who injures** another would be liable only in a case **where he requires** the blood to give **to his dog, and one who kindles** a fire would be liable only in a case **where he requires its ashes.** In these cases, the act is not purely destructive but has some constructive purpose.
+**GEMARA: Rabbi Abbahu taught** the following *baraita* **before Rabbi Yoḥanan: Anyone who performs** labor **destructively** on Shabbat **is exempt, except for one who injures** another **or kindles** a fire. Rabbi Yoḥanan **said to him: Go out** and **teach** it **outside;** this *baraita* is not fit for discussion in the study hall. The opinion that deems one liable for **injuring** another **or kindling** a fire on Shabbat **is not a mishna** and should be ignored. **And if you say that it is a mishna, one who injures** another would be liable only in a case **where he requires** the blood to give **to his dog, and one who kindles** a fire would be liable only in a case **where he requires its ashes.** In these cases, the act is not purely destructive but has some constructive purpose.
 
 
 ###### Bava Kamma 34b:18
@@ -14792,7 +14792,7 @@ If the ox, after goring the first two oxen but before compensation had been paid
 **גְּמָ׳** מַתְנִיתִין מַנִּי? דְּלָא כְּרַבִּי יִשְׁמָעֵאל, וּדְלָא כְּרַבִּי עֲקִיבָא!
 
 
-**GEMARA:** **Whose** opinion is expressed in the **mishna?** Apparently the mishna is **neither in accordance with** the opinion of **Rabbi Yishmael, nor in accordance with** the opinion of **Rabbi Akiva** (see 33a).
+**GEMARA: Whose** opinion is expressed in the **mishna?** Apparently the mishna is **neither in accordance with** the opinion of **Rabbi Yishmael, nor in accordance with** the opinion of **Rabbi Akiva** (see 33a).
 
 
 ###### Bava Kamma 36a:14
@@ -15073,7 +15073,7 @@ The Sages **said before Rabbi Yehuda:** What would be the *halakha* if **this** 
 **גְּמָ׳** אִיתְּמַר, רַב זְבִיד אָמַר: ״וְאֵינוֹ מוּעָד״ תְּנַן. רַב פָּפָּא אָמַר: ״אֵינוֹ מוּעָד״ תְּנַן.
 
 
-**GEMARA:** **It was stated** that **Rav Zevid said:** The version of the mishna that **we learned** states: With regard to an ox that is forewarned with regard to its own species **but is not forewarned** with regard to other species, referring to an ox that is proven to be innocuous with regard to other species, if it gores another species, its owner pays only half the cost of the damage. **Rav Pappa said:** The version of the mishna that **we learned** states: An ox that is forewarned with regard to its own species **is not forewarned** with regard to other species. Accordingly, the mishna is teaching that the fact that it is forewarned with regard to goring one species does not render it forewarned with regard to goring other species, until it is proven otherwise.
+**GEMARA: It was stated** that **Rav Zevid said:** The version of the mishna that **we learned** states: With regard to an ox that is forewarned with regard to its own species **but is not forewarned** with regard to other species, referring to an ox that is proven to be innocuous with regard to other species, if it gores another species, its owner pays only half the cost of the damage. **Rav Pappa said:** The version of the mishna that **we learned** states: An ox that is forewarned with regard to its own species **is not forewarned** with regard to other species. Accordingly, the mishna is teaching that the fact that it is forewarned with regard to goring one species does not render it forewarned with regard to goring other species, until it is proven otherwise.
 
 
 ###### Bava Kamma 37a:8
@@ -15439,7 +15439,7 @@ With regard to **an ox of a Jew that gored the ox of a gentile,** the owner of t
 **גּמ׳** מַתְנִיתִין דְּלָא כְּרַבִּי שִׁמְעוֹן בֶּן מְנַסְיָא, דְּתַנְיָא: שׁוֹר שֶׁל הֶדְיוֹט שֶׁנָּגַח שׁוֹר שֶׁל הֶקְדֵּשׁ, וְשֶׁל הֶקְדֵּשׁ שֶׁנָּגַח שׁוֹר שֶׁל הֶדְיוֹט – פָּטוּר, שֶׁנֶּאֱמַר: ״שׁוֹר רֵעֵהוּ״ – וְלֹא שׁוֹר שֶׁל הֶקְדֵּשׁ. רַבִּי שִׁמְעוֹן בֶּן מְנַסְיָא אוֹמֵר: שׁוֹר שֶׁל הֶקְדֵּשׁ שֶׁנָּגַח שׁוֹר שֶׁל הֶדְיוֹט – פָּטוּר; וְשֶׁל הֶדְיוֹט שֶׁנָּגַח שׁוֹר שֶׁל הֶקְדֵּשׁ – בֵּין תָּם בֵּין מוּעָד, מְשַׁלֵּם נֶזֶק שָׁלֵם.
 
 
-**GEMARA:** **The mishna is not in accordance with** the opinion of **Rabbi Shimon ben Menasya, as it is taught** in a *baraita*: With regard to **a non-sacred ox that gored a consecrated ox, or a consecrated** ox **that gored a non-sacred ox,** the owner of the ox is **exempt** from liability, **as it is stated: “The ox of another,”** indicating: **But not a consecrated ox. Rabbi Shimon ben Menasya says:** With regard to **a consecrated ox that gored a non-sacred ox,** the Temple treasury is **exempt** from liability; **but** with regard to **a non-sacred** ox **that gored a consecrated ox, whether** it was **innocuous or forewarned,** the owner **pays the full** cost of the **damage.**
+**GEMARA: The mishna is not in accordance with** the opinion of **Rabbi Shimon ben Menasya, as it is taught** in a *baraita*: With regard to **a non-sacred ox that gored a consecrated ox, or a consecrated** ox **that gored a non-sacred ox,** the owner of the ox is **exempt** from liability, **as it is stated: “The ox of another,”** indicating: **But not a consecrated ox. Rabbi Shimon ben Menasya says:** With regard to **a consecrated ox that gored a non-sacred ox,** the Temple treasury is **exempt** from liability; **but** with regard to **a non-sacred** ox **that gored a consecrated ox, whether** it was **innocuous or forewarned,** the owner **pays the full** cost of the **damage.**
 
 
 ###### Bava Kamma 37b:14
@@ -15877,7 +15877,7 @@ The Gemara suggests: **But** if that is the reason, **let him give** the fine **
 **מַתְנִי׳** שׁוֹר שֶׁל פִּקֵּחַ שֶׁנָּגַח שׁוֹר שֶׁל חֵרֵשׁ שׁוֹטֶה וְקָטָן – חַיָּיב. וְשֶׁל חֵרֵשׁ שׁוֹטֶה וְקָטָן שֶׁנָּגַח שׁוֹר שֶׁל פִּקֵּחַ – פָּטוּר.
 
 
-**MISHNA:** **If an ox of** a halakhically **competent person gored an ox of a deaf-mute, an imbecile, or a minor,** all of whom are not considered halakhically competent, the owner is **liable** for damages. **But if** an ox **of a deaf-mute, an imbecile, or a minor gored an ox of** a halakhically **competent person,** the owner of the ox is **exempt** from liability.
+**MISHNA: If an ox of** a halakhically **competent person gored an ox of a deaf-mute, an imbecile, or a minor,** all of whom are not considered halakhically competent, the owner is **liable** for damages. **But if** an ox **of a deaf-mute, an imbecile, or a minor gored an ox of** a halakhically **competent person,** the owner of the ox is **exempt** from liability.
 
 
 ###### Bava Kamma 39a:4
@@ -17113,7 +17113,7 @@ The Gemara asks: **And according to those *tanna’im* who expound this** verse:
 נָפְקָא לְהוּ מֵ״אֶת בְּשָׂרוֹ״ – אֶת הַטָּפֵל לִבְשָׂרוֹ, מַאי נִיהוּ – עוֹרוֹ.
 
 
-The Gemara answers: **They derive it from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro*****].”** The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh.** And **what is that?** That is **its hide.**
+The Gemara answers: **They derive it from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro***].” The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh.** And **what is that?** That is **its hide.**
 
 
 ###### Bava Kamma 41b:6
@@ -18162,7 +18162,7 @@ Since this *halakha* could not have been derived through logic alone, **the vers
 **גְּמָ׳** אָמַר שְׁמוּאֵל: פָּטוּר מִמִּיתָה, וְחַיָּיב בְּכוֹפֶר. וְרַב אָמַר: פָּטוּר מִזֶּה וּמִזֶּה.
 
 
-**GEMARA:** **Shmuel says:** The ox is **exempt from** being put to **death,** since it did not intend to kill, **but** its owner is **liable to** pay **ransom. And Rav says:** They are **exempt from this** liability **and from that** liability.
+**GEMARA: Shmuel says:** The ox is **exempt from** being put to **death,** since it did not intend to kill, **but** its owner is **liable to** pay **ransom. And Rav says:** They are **exempt from this** liability **and from that** liability.
 
 
 ###### Bava Kamma 44a:11
@@ -18374,7 +18374,7 @@ The Gemara answers: **No,** the verse **is necessary** in a case **where there a
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״שׁוֹר״ ״שׁוֹר״ שִׁבְעָה – לְהָבִיא שׁוֹר הָאִשָּׁה, שׁוֹר הַיְּתוֹמִים, שׁוֹר הָאַפּוֹטְרוֹפּוֹס, שׁוֹר הַמִּדְבָּר, שׁוֹר הַהֶקְדֵּשׁ, שׁוֹר הַגֵּר שֶׁמֵּת וְאֵין לוֹ יוֹרְשִׁין. רַבִּי יְהוּדָה אוֹמֵר: שׁוֹר הַמִּדְבָּר, שׁוֹר הַהֶקְדֵּשׁ, שׁוֹר הַגֵּר שֶׁמֵּת וְאֵין לוֹ יוֹרְשִׁין – פְּטוּרִין מִן הַמִּיתָה, לְפִי שֶׁאֵין לָהֶם בְּעָלִים.
 
 
-**GEMARA:** **The Sages taught:** In the passage discussing an ox that kills a person (Exodus 21:28–32), the Torah states: **“An ox,” “an ox,”** repeating this word **seven** times, **to include** an additional six cases, in addition to the classic case of an ox goring and killing a person. They are: **An ox belonging to a woman, an ox belonging to orphans, an ox** belonging to orphans that is in the custody **of a steward, a desert ox, a consecrated ox,** and **an ox belonging to a convert who died and has no heirs. Rabbi Yehuda says: A desert ox, a consecrated ox,** and **an ox belonging to a convert who died and has no heirs are** all **exempt from** being put to **death, since they have no owners.**
+**GEMARA: The Sages taught:** In the passage discussing an ox that kills a person (Exodus 21:28–32), the Torah states: **“An ox,” “an ox,”** repeating this word **seven** times, **to include** an additional six cases, in addition to the classic case of an ox goring and killing a person. They are: **An ox belonging to a woman, an ox belonging to orphans, an ox** belonging to orphans that is in the custody **of a steward, a desert ox, a consecrated ox,** and **an ox belonging to a convert who died and has no heirs. Rabbi Yehuda says: A desert ox, a consecrated ox,** and **an ox belonging to a convert who died and has no heirs are** all **exempt from** being put to **death, since they have no owners.**
 
 
 ###### Bava Kamma 44b:17
@@ -18451,7 +18451,7 @@ If the owner of an ox **conveyed it to an unpaid bailee, or to a borrower,** or 
 **גְּמָ׳** תָּנוּ רַבָּנַן: שׁוֹר שֶׁהֵמִית; עַד שֶׁלֹּא נִגְמַר דִּינוֹ – מְכָרוֹ
 
 
-**GEMARA:** **The Sages taught:** With regard to **an ox that killed** a person, if its owner **sold it before its verdict,**
+**GEMARA: The Sages taught:** With regard to **an ox that killed** a person, if its owner **sold it before its verdict,**
 
 
 
@@ -18710,7 +18710,7 @@ The Sages **said: What are the circumstances? If** Rabbi Elazar was referring to
 **גְּמָ׳** מַאי טַעְמָא דְּרַבִּי מֵאִיר? קָסָבַר: סְתָם שְׁווֹרִים – לָאו בְּחֶזְקַת שִׁימּוּר קָיְימִי; וְאָמַר רַחֲמָנָא תָּם נִיחַיַּיב – דְּנִיבְעֵי לֵיהּ שְׁמִירָה פְּחוּתָה, הֲדַר אָמַר רַחֲמָנָא ״וְלֹא יִשְׁמְרֶנּוּ״ גַּבֵּי מוּעָד – דְּנִבְעֵי לֵיהּ שְׁמִירָה מְעוּלָּה; וְיָלֵיף נְגִיחָה לְתָם – נְגִיחָה לְמוּעָד.
 
 
-**GEMARA:** **What is the reason** for the opinion **of Rabbi Meir? He holds** that **ordinary oxen are not presumed to be under safeguarding,** as their owners do not ordinarily safeguard them; **and the Merciful One stated** in the Torah that one **will be liable** even for damage caused by **an innocuous** ox inasmuch **as it requires** at least **a reduced** level of **safeguarding,** such as with reins. **The Merciful One then stated with regard to a forewarned** ox: **“And** the owner **has not secured it,”** to indicate that it is not sufficient to provide it with only a reduced level of safeguarding, **as it requires superior safeguarding. And** Rabbi Meir **derives** this requirement with regard to an innocuous ox from a verbal analogy between the term **goring** stated **with regard to an innocuous** ox and the term **goring** stated **with regard to a forewarned** ox. In both cases superior safeguarding is required; otherwise the owner is liable.
+**GEMARA: What is the reason** for the opinion **of Rabbi Meir? He holds** that **ordinary oxen are not presumed to be under safeguarding,** as their owners do not ordinarily safeguard them; **and the Merciful One stated** in the Torah that one **will be liable** even for damage caused by **an innocuous** ox inasmuch **as it requires** at least **a reduced** level of **safeguarding,** such as with reins. **The Merciful One then stated with regard to a forewarned** ox: **“And** the owner **has not secured it,”** to indicate that it is not sufficient to provide it with only a reduced level of safeguarding, **as it requires superior safeguarding. And** Rabbi Meir **derives** this requirement with regard to an innocuous ox from a verbal analogy between the term **goring** stated **with regard to an innocuous** ox and the term **goring** stated **with regard to a forewarned** ox. In both cases superior safeguarding is required; otherwise the owner is liable.
 
 
 ###### Bava Kamma 45b:12
@@ -18908,7 +18908,7 @@ The Sages **said: Actually,** Rav’s statement is **in accordance with** the op
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: זוֹ דִּבְרֵי סוֹמְכוֹס – דְּאָמַר: מָמוֹן הַמּוּטָּל בְּסָפֵק – חוֹלְקִין. אֲבָל חֲכָמִים אוֹמְרִים: זֶה כְּלָל גָּדוֹל בַּדִּין, הַמּוֹצִיא מֵחֲבֵירוֹ – עָלָיו הָרְאָיָה.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says: This** ruling in the mishna is **the statement of Sumakhos, who says: Property of uncertain ownership** is **divided** by the two parties. **But the Rabbis say** that **this is the significant principle of** monetary **law: The burden of proof rests upon the claimant,** and the disputed sum is not divided. According to the Rabbis, in the cases of uncertainty in the mishna, no payment is made for the fetus or from the offspring, respectively.
+**GEMARA: Rav Yehuda says** that **Shmuel says: This** ruling in the mishna is **the statement of Sumakhos, who says: Property of uncertain ownership** is **divided** by the two parties. **But the Rabbis say** that **this is the significant principle of** monetary **law: The burden of proof rests upon the claimant,** and the disputed sum is not divided. According to the Rabbis, in the cases of uncertainty in the mishna, no payment is made for the fetus or from the offspring, respectively.
 
 
 ###### Bava Kamma 46a:10
@@ -20037,7 +20037,7 @@ The Gemara answers that **Rav Adda bar Ahava** could have **said to you: The sam
 כֵּיצַד מְשַׁלֵּם דְּמֵי וְלָדוֹת. ״דְּמֵי וְלָדוֹת״?! ״שְׁבַח וְלָדוֹת״ מִיבְּעֵי לֵיהּ! הָכִי נָמֵי קָאָמַר: כֵּיצַד מְשַׁלֵּם דְּמֵי וְלָדוֹת וּשְׁבַח וְלָדוֹת – שָׁמִין אֶת הָאִשָּׁה כַּמָּה הִיא יָפָה עַד שֶׁלֹּא יָלָדָה, וְכַמָּה הִיא יָפָה מִשֶּׁיָּלָדָה.
 
 
-§ The mishna teaches: **How does he pay compensation for** miscarried **offspring?** The court appraises how much the value of the woman increased due to the offspring. The Gemara asks: Would this be a correct interpretation of the term: **Compensation for** miscarried **offspring?** If this is how the sum is calculated, the mishna **should have** stated: How does he pay **the increase** in value due to **the offspring?** The Gemara answers: **That is also what** the *tanna* **is saying: How does he pay compensation for** miscarried **offspring and the increase** in value due to **the offspring?** In other words, apart from evaluating the compensation for the miscarried offspring, the court also **appraises** the value **of the woman** by calculating **how much she** would be **worth** if sold as a maidservant**before giving birth, and how much she** would be **worth after giving birth.**
+§ The mishna teaches: **How does he pay compensation for** miscarried **offspring?** The court appraises how much the value of the woman increased due to the offspring. The Gemara asks: Would this be a correct interpretation of the term: **Compensation for** miscarried **offspring?** If this is how the sum is calculated, the mishna **should have** stated: How does he pay **the increase** in value due to **the offspring?** The Gemara answers: **That is also what** the *tanna* **is saying: How does he pay compensation for** miscarried **offspring and the increase** in value due to **the offspring?** In other words, apart from evaluating the compensation for the miscarried offspring, the court also **appraises** the value **of the woman** by calculating **how much she** would be **worth** if sold as a maidservant **before giving birth, and how much she** would be **worth after giving birth.**
 
 
 ###### Bava Kamma 49a:7
@@ -20337,7 +20337,7 @@ The Gemara concludes: **And the *halakha*** is **that** where the creditor **is 
 **מַתְנִי׳** הַחוֹפֵר בּוֹר בִּרְשׁוּת הַיָּחִיד וּפְתָחוֹ לִרְשׁוּת הָרַבִּים, אוֹ בִּרְשׁוּת הָרַבִּים וּפְתָחוֹ לִרְשׁוּת הַיָּחִיד, בִּרְשׁוּת הַיָּחִיד וּפְתָחוֹ לִרְשׁוּת הַיָּחִיד אַחֵר – חַיָּיב.
 
 
-**MISHNA:** **One who digs** part of **a pit on private property and opens its** entrance **in the public domain, or** digs a pit **in the public domain and opens its** entrance **on private property,** or digs a pit **on private property and opens its** entrance **on another** person’s **private property,** is **liable** for damage caused by the pit in each case.
+**MISHNA: One who digs** part of **a pit on private property and opens its** entrance **in the public domain, or** digs a pit **in the public domain and opens its** entrance **on private property,** or digs a pit **on private property and opens its** entrance **on another** person’s **private property,** is **liable** for damage caused by the pit in each case.
 
 
 ###### Bava Kamma 49b:16
@@ -20348,7 +20348,7 @@ The Gemara concludes: **And the *halakha*** is **that** where the creditor **is 
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַחוֹפֵר בּוֹר בִּרְשׁוּת הַיָּחִיד וּפְתָחוֹ לִרְשׁוּת הָרַבִּים; בִּרְשׁוּת הָרַבִּים וּפְתָחוֹ לִרְשׁוּת הַיָּחִיד – חַיָּיב, וְזֶהוּ בּוֹר הָאָמוּר בַּתּוֹרָה; דִּבְרֵי רַבִּי יִשְׁמָעֵאל. רַבִּי עֲקִיבָא אוֹמֵר: הִפְקִיר רְשׁוּתוֹ וְלֹא הִפְקִיר בּוֹרוֹ – זֶהוּ בּוֹר הָאָמוּר בַּתּוֹרָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **One who digs a pit on private property and opens its** entrance **in the public domain, or** who digs a pit **in the public domain and opens its** entrance **on private property** is **liable, and this is** the case of **Pit that is stated in the Torah;** this is **the statement of Rabbi Yishmael. Rabbi Akiva says:** With regard to one who **renounced ownership of his property but did not renounce ownership of his pit** located in the property, **this is** the case of **Pit that is stated in the Torah.**
+**GEMARA: The Sages taught** in a *baraita*: **One who digs a pit on private property and opens its** entrance **in the public domain, or** who digs a pit **in the public domain and opens its** entrance **on private property** is **liable, and this is** the case of **Pit that is stated in the Torah;** this is **the statement of Rabbi Yishmael. Rabbi Akiva says:** With regard to one who **renounced ownership of his property but did not renounce ownership of his pit** located in the property, **this is** the case of **Pit that is stated in the Torah.**
 
 
 ###### Bava Kamma 49b:17
@@ -20673,7 +20673,7 @@ in the verse that recounts the thirteen attributes of mercy: **“Long-suffering
 **גְּמָ׳** אָמַר רַב: בּוֹר שֶׁחִיְּיבָה עָלָיו תּוֹרָה – לְהֶבְלוֹ, וְלֹא לַחֲבָטוֹ. אַלְמָא קָסָבַר: חֲבָטָה – קַרְקַע עוֹלָם הוּא דְּמַזְּקָא לֵיהּ.
 
 
-**GEMARA:** **Rav says:** Damage by **Pit for which the Torah obligates one** to pay is referring specifically **to** damage caused by the pit’s lethal **fumes,** i.e., suffocation, **but not to** damage caused by **the impact** of hitting the ground, for which the digger of the pit is exempt from paying compensation. The Gemara continues to explain: **Apparently,** it can be inferred that Rav **maintains** that with regard to the **impact** of hitting the bottom of the pit, **it is merely the ground that injures him.** The digger of the pit does not own the ground, so it is not a case where his property caused damage. Therefore, he does not bear responsibility for the damage.
+**GEMARA: Rav says:** Damage by **Pit for which the Torah obligates one** to pay is referring specifically **to** damage caused by the pit’s lethal **fumes,** i.e., suffocation, **but not to** damage caused by **the impact** of hitting the ground, for which the digger of the pit is exempt from paying compensation. The Gemara continues to explain: **Apparently,** it can be inferred that Rav **maintains** that with regard to the **impact** of hitting the bottom of the pit, **it is merely the ground that injures him.** The digger of the pit does not own the ground, so it is not a case where his property caused damage. Therefore, he does not bear responsibility for the damage.
 
 
 ###### Bava Kamma 50b:6
@@ -24431,7 +24431,7 @@ Rav Huna bar Ḥiyya explains: **Rav judged** a practical *halakha* **in accorda
 **מַתְנִי׳** הַשּׁוֹלֵחַ אֶת הַבְּעֵרָה בְּיַד חֵרֵשׁ שׁוֹטֶה וְקָטָן – פָּטוּר בְּדִינֵי אָדָם, וְחַיָּיב בְּדִינֵי שָׁמַיִם. שִׁלַּח בְּיַד פִּקֵּחַ – הַפִּקֵּחַ חַיָּיב.
 
 
-**MISHNA:** **One who sends a fire,** i.e., places a burning object, **in the hand of a deaf-mute, an imbecile, or a minor** is **exempt** for any damage later caused by the fire **according to human laws but liable according to the laws of Heaven.** If **he sent** it **in the hand of a** halakhically **competent** person, **the** halakhically **competent** person is **liable,** not the one who sent him.
+**MISHNA: One who sends a fire,** i.e., places a burning object, **in the hand of a deaf-mute, an imbecile, or a minor** is **exempt** for any damage later caused by the fire **according to human laws but liable according to the laws of Heaven.** If **he sent** it **in the hand of a** halakhically **competent** person, **the** halakhically **competent** person is **liable,** not the one who sent him.
 
 
 ###### Bava Kamma 59b:12
@@ -24464,7 +24464,7 @@ If **another came and fanned** the flame, and as a result the fire spread and ca
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ מִשְּׁמֵיהּ דְּחִזְקִיָּה: לֹא שָׁנוּ אֶלָּא שֶׁמָּסַר לוֹ גַּחֶלֶת וְלִיבָּהּ, אֲבָל מָסַר לוֹ שַׁלְהֶבֶת – חַיָּיב, מַאי טַעְמָא? מַעֲשָׂיו קָא גָרְמוּ לוֹ.
 
 
-**GEMARA:** **Reish Lakish says in the name of Ḥizkiyya: They taught** that one who sends fire in the hand of a deaf-mute, an imbecile, or a minor is exempt **only when he conveyed to him** a glowing **coal and** one of these people **fanned** it himself and set it alight. **But** if one **conveyed a torch to** a deaf-mute, imbecile, or minor, the one who gave it to him is **liable. What is the reason** for this *halakha*? **The action** of the one who gave it to him directly **caused** the fire to spread.
+**GEMARA: Reish Lakish says in the name of Ḥizkiyya: They taught** that one who sends fire in the hand of a deaf-mute, an imbecile, or a minor is exempt **only when he conveyed to him** a glowing **coal and** one of these people **fanned** it himself and set it alight. **But** if one **conveyed a torch to** a deaf-mute, imbecile, or minor, the one who gave it to him is **liable. What is the reason** for this *halakha*? **The action** of the one who gave it to him directly **caused** the fire to spread.
 
 
 ###### Bava Kamma 59b:15
@@ -25279,7 +25279,7 @@ If **there was a goat tied to** the stack of grain, **and** there was a Canaanit
 **גְּמָ׳** אָמַר רַב כָּהֲנָא: מַחֲלוֹקֶת בְּמַדְלִיק בְּתוֹךְ שֶׁלּוֹ וְהָלְכָה וְאָכְלָה בְּתוֹךְ שֶׁל חֲבֵירוֹ – דְּרַבִּי יְהוּדָה מְחַיַּיב אַנִּזְקֵי טָמוּן בָּאֵשׁ, וְרַבָּנַן פָּטְרִי; אֲבָל בְּמַדְלִיק בְּתוֹךְ שֶׁל חֲבֵירוֹ – דִּבְרֵי הַכֹּל מְשַׁלֵּם כׇּל מַה שֶּׁבְּתוֹכוֹ.
 
 
-**GEMARA:** **Rav Kahana says:** This **dispute** between the Rabbis and Rabbi Yehuda concerning vessels concealed in a stack is referring specifically to a case **where one kindled** a fire **on his own** premises **and** the fire **spread and consumed** the stack **on another’s** property. In that case, **Rabbi Yehuda deems** the one who kindled the fire **liable for damage** to **concealed** articles damaged by **a fire, but the Rabbis exempt** him. **But in** a case of one who **kindles** a fire **on another’s** premises, **all agree** that **he pays** compensation for **everything that is** contained **within it.**
+**GEMARA: Rav Kahana says:** This **dispute** between the Rabbis and Rabbi Yehuda concerning vessels concealed in a stack is referring specifically to a case **where one kindled** a fire **on his own** premises **and** the fire **spread and consumed** the stack **on another’s** property. In that case, **Rabbi Yehuda deems** the one who kindled the fire **liable for damage** to **concealed** articles damaged by **a fire, but the Rabbis exempt** him. **But in** a case of one who **kindles** a fire **on another’s** premises, **all agree** that **he pays** compensation for **everything that is** contained **within it.**
 
 
 ###### Bava Kamma 61b:12
@@ -25494,7 +25494,7 @@ In the case of **a camel that was laden with flax and was passing through the pu
 **גְּמָ׳** אָמַר רָבִינָא מִשְּׁמֵיהּ דְּרָבָא: שְׁמַע מִינַּהּ מִדְּרַבִּי יְהוּדָה, נֵר חֲנוּכָּה – מִצְוָה לְהַנִּיחָהּ בְּתוֹךְ עֲשָׂרָה. דְּאִי סָלְקָא דַּעְתָּךְ לְמַעְלָה מֵעֲשָׂרָה, אַמַּאי אָמַר רַבִּי יְהוּדָה: נֵר חֲנוּכָּה פָּטוּר? לֵימָא לֵיהּ: הֲוָה לֵיהּ לְאַנּוֹחַהּ לְמַעְלָה מִגָּמָל וְרוֹכְבוֹ! אֶלָּא לָאו שְׁמַע מִינַּהּ: מִצְוָה לְהַנִּיחָהּ בְּתוֹךְ עֲשָׂרָה?
 
 
-**GEMARA:** **Ravina said in the name of Rava: Conclude from Rabbi Yehuda’s** statement that **the mitzva is to place the Hanukkah lamp within** a height of **ten** handbreadths from the ground **as, if it enters your mind** to say that the mitzva can also be fulfilled by placing it **above ten handbreadths, why did Rabbi Yehuda say that** in the case of **a Hanukkah lamp** placed outside, the storekeeper is **exempt? Let** the owner of the camel **say to** the storekeeper: **You should have placed** the lamp **above the** height **of a camel and its rider** so that the flax would not catch fire. **Rather,** must one **not conclude from** here that Rabbi Yehuda’s opinion is that **the mitzva is to place it within ten handbreadths** of the ground and not higher?
+**GEMARA: Ravina said in the name of Rava: Conclude from Rabbi Yehuda’s** statement that **the mitzva is to place the Hanukkah lamp within** a height of **ten** handbreadths from the ground **as, if it enters your mind** to say that the mitzva can also be fulfilled by placing it **above ten handbreadths, why did Rabbi Yehuda say that** in the case of **a Hanukkah lamp** placed outside, the storekeeper is **exempt? Let** the owner of the camel **say to** the storekeeper: **You should have placed** the lamp **above the** height **of a camel and its rider** so that the flax would not catch fire. **Rather,** must one **not conclude from** here that Rabbi Yehuda’s opinion is that **the mitzva is to place it within ten handbreadths** of the ground and not higher?
 
 
 ###### Bava Kamma 62b:4
@@ -25524,7 +25524,7 @@ Further on the subject of the height of a Hanukkah lamp, **Rav Kahana says** tha
 [https://torahapp.org/share/book/Bava%20Kamma/r/62b:6](https://torahapp.org/share/book/Bava%20Kamma/r/62b:6)
 
 
-**הֲדַרַן עֲלָךְ הַכּוֹנֵס. **
+**הֲדַרַן עֲלָךְ הַכּוֹנֵס.**
 
 
 ###### Bava Kamma 62b:7
@@ -25535,7 +25535,7 @@ Further on the subject of the height of a Hanukkah lamp, **Rav Kahana says** tha
 מַתְנִי׳ **מְרוּבָּה** מִדַּת תַּשְׁלוּמֵי כֶפֶל מִמִּדַּת תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה. שֶׁמִּדַּת תַּשְׁלוּמֵי כֶפֶל נוֹהֶגֶת בֵּין בְּדָבָר שֶׁיֵּשׁ בּוֹ רוּחַ חַיִּים וּבֵין בְּדָבָר שֶׁאֵין בּוֹ רוּחַ חַיִּים, וּמִדַּת תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה אֵינָהּ נוֹהֶגֶת אֶלָּא בְּשׁוֹר וָשֶׂה בִּלְבַד – שֶׁנֶּאֱמַר: ״כִּי יִגְנֹב אִישׁ שׁוֹר אוֹ שֶׂה וּטְבָחוֹ אוֹ מְכָרוֹ וְגוֹ׳״.
 
 
-**MISHNA:** **The principle of double payment** applies **more broadly than the principle of fourfold or fivefold payment, as the principle of double payment applies both to** the theft of **something that is alive and to** the theft of **something that is not alive, but the principle of fourfold or fivefold payment applies only to** the theft of **an ox or a sheep, as it is stated: “If a man steal an ox or a sheep, and slaughter it or sell it,** he shall pay five oxen for an ox and four sheep for a sheep” (Exodus 21:37).
+**MISHNA: The principle of double payment** applies **more broadly than the principle of fourfold or fivefold payment, as the principle of double payment applies both to** the theft of **something that is alive and to** the theft of **something that is not alive, but the principle of fourfold or fivefold payment applies only to** the theft of **an ox or a sheep, as it is stated: “If a man steal an ox or a sheep, and slaughter it or sell it,** he shall pay five oxen for an ox and four sheep for a sheep” (Exodus 21:37).
 
 
 ###### Bava Kamma 62b:8
@@ -31505,7 +31505,7 @@ Rava elaborates: **What** is the *halakha* in this case? **Do we say** that he *
 **גְּמָ׳** מַאי ״חוּץ מֵאֶחָד מִמֵּאָה שֶׁבּוֹ״? אָמַר רַב: חוּץ מִדָּבָר הַנִּיתָּר עִמּוֹ בִּשְׁחִיטָה. וְלֵוִי אָמַר: חוּץ מִגִּיזּוֹתֶיהָ. וְכֵן תַּנְיָא בְּמַתְנִיתָא: חוּץ מִגִּיזּוֹתֶיהָ.
 
 
-**GEMARA:** **What** does the mishna mean when it states that the thief sold the animal **except for** one **one-hundredth of it?** Which part of the animal must the thief keep for himself for him to be exempt from the fourfold or fivefold payment? **Rav says:** The mishna means that he sold it **except for some** part of the animal **that becomes permitted through** its **slaughter.** This does not apply to horns or a sheep’s fleece, which do not require slaughter in order to be used. **And Levi says:** The mishna’s statement applies even if the thief sold the entire animal **except for its fleece. And it is likewise taught in a *baraita*:** The thief is exempt even if he sells the whole animal **except for its fleece.**
+**GEMARA: What** does the mishna mean when it states that the thief sold the animal **except for** one **one-hundredth of it?** Which part of the animal must the thief keep for himself for him to be exempt from the fourfold or fivefold payment? **Rav says:** The mishna means that he sold it **except for some** part of the animal **that becomes permitted through** its **slaughter.** This does not apply to horns or a sheep’s fleece, which do not require slaughter in order to be used. **And Levi says:** The mishna’s statement applies even if the thief sold the entire animal **except for its fleece. And it is likewise taught in a *baraita*:** The thief is exempt even if he sells the whole animal **except for its fleece.**
 
 
 ###### Bava Kamma 78b:8
@@ -31805,7 +31805,7 @@ If the thief **gave** the animal as payment **for the redemption of his firstbor
 **גְּמָ׳** בָּעֵי אַמֵּימָר: תִּיקְּנוּ מְשִׁיכָה בְּשׁוֹמְרִים, אוֹ לֹא?
 
 
-**GEMARA:** **Ameimar raises a dilemma:** Did the Sages **institute** the requirement of **pulling** or leading an animal **with regard to bailees, or not?** When an animal or other item is purchased, the parties to the sale are not bound by the deal until the purchaser performs an act of acquisition, one of which is pulling the animal or leading it along. Did the Sages institute an ordinance that the same applies to bailees? In other words, does the bailee’s obligation to safeguard the animal or item begin as soon as he consents to watch it, or only after he has taken the animal and moved it even minimally?
+**GEMARA: Ameimar raises a dilemma:** Did the Sages **institute** the requirement of **pulling** or leading an animal **with regard to bailees, or not?** When an animal or other item is purchased, the parties to the sale are not bound by the deal until the purchaser performs an act of acquisition, one of which is pulling the animal or leading it along. Did the Sages institute an ordinance that the same applies to bailees? In other words, does the bailee’s obligation to safeguard the animal or item begin as soon as he consents to watch it, or only after he has taken the animal and moved it even minimally?
 
 
 ###### Bava Kamma 79a:9
@@ -32017,7 +32017,7 @@ The Gemara discusses why there is a fourfold payment for a sheep but a fivefold 
 **מַתְנִי׳** אֵין מְגַדְּלִין בְּהֵמָה דַּקָּה בְּאֶרֶץ יִשְׂרָאֵל; אֲבָל מְגַדְּלִין בְּסוּרְיָא, וּבַמִּדְבָּרוֹת שֶׁל אֶרֶץ יִשְׂרָאֵל.
 
 
-**MISHNA:** **One may not raise small domesticated animals,** i.e., sheep and goats, **in** settled areas of **Eretz Yisrael,** as they graze on people’s crops. **But one may raise** them **in Syria,** despite the fact that with regard to many other *halakhot* Syria is treated like Eretz Yisrael, **and in the wilderness of Eretz Yisrael.**
+**MISHNA: One may not raise small domesticated animals,** i.e., sheep and goats, **in** settled areas of **Eretz Yisrael,** as they graze on people’s crops. **But one may raise** them **in Syria,** despite the fact that with regard to many other *halakhot* Syria is treated like Eretz Yisrael, **and in the wilderness of Eretz Yisrael.**
 
 
 ###### Bava Kamma 79b:13
@@ -32050,7 +32050,7 @@ Furthermore, **one may not raise pigs anywhere,** and **a person may not raise a
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵין מְגַדְּלִין בְּהֵמָה דַּקָּה בְּאֶרֶץ יִשְׂרָאֵל, אֲבָל מְגַדְּלִין בָּחוֹרָשִׁין שֶׁל אֶרֶץ יִשְׂרָאֵל. בְּסוּרְיָא – אֲפִילּוּ בַּיִּשּׁוּב, וְאֵין צָרִיךְ לוֹמַר בְּחוּצָה לָאָרֶץ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **One may not raise small domesticated animals,** i.e., sheep and goats, **in** settled areas of **Eretz Yisrael. But one may raise** them **in the forests of Eretz Yisrael. In Syria,** it is permitted to do so **even in a settled area. And, needless to say,** it is permitted to do so **outside of Eretz** Yisrael.
+**GEMARA: The Sages taught** in a *baraita*: **One may not raise small domesticated animals,** i.e., sheep and goats, **in** settled areas of **Eretz Yisrael. But one may raise** them **in the forests of Eretz Yisrael. In Syria,** it is permitted to do so **even in a settled area. And, needless to say,** it is permitted to do so **outside of Eretz** Yisrael.
 
 
 ###### Bava Kamma 79b:16
@@ -33369,7 +33369,7 @@ The Gemara asks: If there are many dovecotes along the way, **let** the *tanna* 
 מַתְנִי׳ **הַחוֹבֵל** בַּחֲבֵירוֹ, חַיָּיב עָלָיו מִשּׁוּם חֲמִשָּׁה דְּבָרִים: בְּנֶזֶק, בְּצַעַר, בְּרִיפּוּי, בְּשֶׁבֶת וּבוֹשֶׁת.
 
 
-**MISHNA:** **One who injures another is liable** to pay compensation **for that** injury **due to five types** of indemnity: He must pay **for damage, for pain, for medical costs, for loss of livelihood, and** for **humiliation.**
+**MISHNA: One who injures another is liable** to pay compensation **for that** injury **due to five types** of indemnity: He must pay **for damage, for pain, for medical costs, for loss of livelihood, and** for **humiliation.**
 
 
 ###### Bava Kamma 83b:2
@@ -34784,7 +34784,7 @@ say that the *baraita* discusses a case involving a minor **who** has reached a 
 **מַתְנִי׳** הַמְבַיֵּישׁ אֶת הֶעָרוֹם, הַמְבַיֵּישׁ אֶת הַסּוֹמֵא, וְהַמְבַיֵּישׁ אֶת הַיָּשֵׁן – חַיָּיב. וְיָשֵׁן שֶׁבִּיֵּישׁ – פָּטוּר. נָפַל מִן הַגָּג, וְהִזִּיק וּבִיֵּישׁ – חַיָּיב עַל הַנֶּזֶק, וּפָטוּר עַל הַבּוֹשֶׁת עַד שֶׁיְּהֵא מִתְכַּוֵּין.
 
 
-**MISHNA:** **One who humiliates a naked person,** or **one who humiliates a blind person, or one who humiliates a sleeping person** is **liable, but a sleeping person who humiliates** another is **exempt.** If one **fell from the roof** onto another person, **and** thereby **caused** him **damage and humiliated** him, then the one who fell is **liable for the** indemnity of **damage,** since a person is always considered forewarned, **and exempt from the** indemnity of **humiliation,** since a person is not liable for humiliation **unless he intends** to humiliate the other person.
+**MISHNA: One who humiliates a naked person,** or **one who humiliates a blind person, or one who humiliates a sleeping person** is **liable, but a sleeping person who humiliates** another is **exempt.** If one **fell from the roof** onto another person, **and** thereby **caused** him **damage and humiliated** him, then the one who fell is **liable for the** indemnity of **damage,** since a person is always considered forewarned, **and exempt from the** indemnity of **humiliation,** since a person is not liable for humiliation **unless he intends** to humiliate the other person.
 
 
 ###### Bava Kamma 86b:3
@@ -34795,7 +34795,7 @@ say that the *baraita* discusses a case involving a minor **who** has reached a 
 **גְּמָ׳** תָּנוּ רַבָּנַן: בִּיְּישׁוֹ עָרוֹם – חַיָּיב, וְאֵינוֹ דּוֹמֶה בִּיְּישׁוֹ עָרוֹם לְבִיְּישׁוֹ לָבוּשׁ. בִּיְּישׁוֹ בְּבֵית הַמֶּרְחָץ – חַיָּיב, וְאֵינוֹ דּוֹמֶה בִּיְּישׁוֹ בְּבֵית הַמֶּרְחָץ לְבִיְּישׁוֹ בַּשּׁוּק.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 9:12): If one **humiliated** another who was **naked,** he is **liable, but** the magnitude of humiliation felt when he **humiliated him** while **naked is not comparable to** the magnitude of humiliation felt had he **humiliated him** while **clothed,** since one who chooses to be naked is less sensitive to humiliation. Similarly, if one **humiliated** another **in a bathhouse,** he is **liable, but** the magnitude of humiliation felt when he **humiliated him in a bathhouse is not comparable to** the magnitude of humiliation felt had he **humiliated him in the marketplace.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 9:12): If one **humiliated** another who was **naked,** he is **liable, but** the magnitude of humiliation felt when he **humiliated him** while **naked is not comparable to** the magnitude of humiliation felt had he **humiliated him** while **clothed,** since one who chooses to be naked is less sensitive to humiliation. Similarly, if one **humiliated** another **in a bathhouse,** he is **liable, but** the magnitude of humiliation felt when he **humiliated him in a bathhouse is not comparable to** the magnitude of humiliation felt had he **humiliated him in the marketplace.**
 
 
 ###### Bava Kamma 86b:4
@@ -35073,7 +35073,7 @@ Rav Yosef continues. **But now that I heard this** statement **of Rabbi Ḥanina
 **מַתְנִי׳** זֶה חוֹמֶר בָּאָדָם מִבַּשּׁוֹר – שֶׁהָאָדָם מְשַׁלֵּם נֶזֶק, צַעַר, רִיפּוּי, שֶׁבֶת וּבוֹשֶׁת, וּמְשַׁלֵּם דְּמֵי וְלָדוֹת; וְשׁוֹר אֵינוֹ מְשַׁלֵּם אֶלָּא נֶזֶק, וּפָטוּר מִדְּמֵי וְלָדוֹת.
 
 
-**MISHNA:** **This** *halakha* **is a stringency with regard to a person** who caused injury, **compared to** the *halakha* **with regard to an ox** that caused injury: The *halakha* is **that the person pays** compensation for **damage, pain, medical costs, loss of livelihood, and humiliation; and** if he caused a woman to miscarry he also **pays compensation for** miscarried **offspring,** as the verse states (see Exodus 21:22). **But** in the case of **an ox** that caused injury, the owner **pays only** compensation for **damage, and** he is **exempt from** paying **compensation for** miscarried **offspring.**
+**MISHNA: This** *halakha* **is a stringency with regard to a person** who caused injury, **compared to** the *halakha* **with regard to an ox** that caused injury: The *halakha* is **that the person pays** compensation for **damage, pain, medical costs, loss of livelihood, and humiliation; and** if he caused a woman to miscarry he also **pays compensation for** miscarried **offspring,** as the verse states (see Exodus 21:22). **But** in the case of **an ox** that caused injury, the owner **pays only** compensation for **damage, and** he is **exempt from** paying **compensation for** miscarried **offspring.**
 
 
 ###### Bava Kamma 87a:6
@@ -36213,7 +36213,7 @@ He explains: **Didn’t Rabbi Eliezer say** that the term **“his money”** in
 **מַתְנִי׳** הַתּוֹקֵעַ לַחֲבֵירוֹ – נוֹתֵן לוֹ סֶלַע. רַבִּי יְהוּדָה אוֹמֵר מִשּׁוּם רַבִּי יוֹסֵי הַגְּלִילִי: מָנֶה. סְטָרוֹ – נוֹתֵן לוֹ מָאתַיִם זוּז. לְאַחַר יָדוֹ – נוֹתֵן לוֹ אַרְבַּע מֵאוֹת זוּז.
 
 
-**MISHNA:** **One who strikes another** must **give him a *sela*. Rabbi Yehuda says in the name of Rabbi Yosei HaGelili** that he must give him **one hundred dinars.** If he **slapped** another on the cheek, he must **give him two hundred dinars.** If he slapped him on the cheek with **the back of his hand,** which is more degrading than a slap with the palm, he must **give him four hundred dinars.**
+**MISHNA: One who strikes another** must **give him a *sela*. Rabbi Yehuda says in the name of Rabbi Yosei HaGelili** that he must give him **one hundred dinars.** If he **slapped** another on the cheek, he must **give him two hundred dinars.** If he slapped him on the cheek with **the back of his hand,** which is more degrading than a slap with the palm, he must **give him four hundred dinars.**
 
 
 ###### Bava Kamma 90a:14
@@ -37039,7 +37039,7 @@ The Gemara relates a similar incident: **Rav Ḥisda saw date palms** growing **
 **מַתְנִי׳** אַף עַל פִּי שֶׁהוּא נוֹתֵן לוֹ, אֵין נִמְחָל לוֹ עַד שֶׁיְּבַקֵּשׁ מִמֶּנּוּ. שֶׁנֶּאֱמַר: ״וְעַתָּה הָשֵׁב אֵשֶׁת וְגוֹ׳״. וּמִנַּיִן שֶׁאִם לֹא מָחַל לוֹ, שֶׁהוּא אַכְזָרִי? שֶׁנֶּאֱמַר: ״וַיִּתְפַּלֵּל אַבְרָהָם אֶל הָאֱלֹהִים, וַיִּרְפָּא אֱלֹהִים אֶת אֲבִימֶלֶךְ וְגוֹ׳״.
 
 
-**MISHNA:** **Despite** the fact **that** the assailant who caused damage **gives to** the victim all of the required payments for the injury, his transgression is **not forgiven for him** in the heavenly court **until he requests** forgiveness **from** the victim, **as it is stated** that God told Abimelech after he had taken Sarah from Abraham: **“Now therefore restore the wife** of the man; for he is a prophet, and he shall pray for you, and you shall live” (Genesis 20:7). **And from where** is it derived **that if** the victim **does not forgive him that he is cruel? As it is stated: “And Abraham prayed to God; and God healed Abimelech,** and his wife, and his maidservants; and they bore children” (Genesis 20:17).
+**MISHNA: Despite** the fact **that** the assailant who caused damage **gives to** the victim all of the required payments for the injury, his transgression is **not forgiven for him** in the heavenly court **until he requests** forgiveness **from** the victim, **as it is stated** that God told Abimelech after he had taken Sarah from Abraham: **“Now therefore restore the wife** of the man; for he is a prophet, and he shall pray for you, and you shall live” (Genesis 20:7). **And from where** is it derived **that if** the victim **does not forgive him that he is cruel? As it is stated: “And Abraham prayed to God; and God healed Abimelech,** and his wife, and his maidservants; and they bore children” (Genesis 20:17).
 
 
 ###### Bava Kamma 92a:5
@@ -37072,7 +37072,7 @@ With regard to one who says to another: **Tear my garment,** or: **break my jug,
 **גְּמָ׳** תָּנוּ רַבָּנַן: כׇּל אֵלּוּ שֶׁאָמְרוּ – דְּמֵי בוֹשְׁתּוֹ; אֲבָל צַעֲרוֹ – אֲפִילּוּ הֵבִיא כׇּל אֵילֵי נְבָיוֹת שֶׁבָּעוֹלָם, אֵין נִמְחָל לוֹ עַד שֶׁיְּבַקֵּשׁ מִמֶּנּוּ. שֶׁנֶּאֱמַר: ״הָשֵׁב אֵשֶׁת הָאִישׁ כִּי נָבִיא הוּא, וְיִתְפַּלֵּל בַּעַדְךָ״.
 
 
-**GEMARA:** **The Sages taught: All these** sums **that** in the previous mishna **they said** one is liable to pay for humiliating another are the **compensation for his humiliation,** for which there is a set amount. **But** for the victim’s **pain** caused by the assailant, **even if** the assailant **brings** as offerings **all the rams of Nebaioth** (see Isaiah 60:7) **that are in the world,** which are of the best quality, his transgression **is not forgiven for him** in the heavenly court **until he requests** forgiveness **from** the victim, **as it is stated: “Restore the wife of the man; for he is a prophet, and he shall pray for you”** (Genesis 20:7).
+**GEMARA: The Sages taught: All these** sums **that** in the previous mishna **they said** one is liable to pay for humiliating another are the **compensation for his humiliation,** for which there is a set amount. **But** for the victim’s **pain** caused by the assailant, **even if** the assailant **brings** as offerings **all the rams of Nebaioth** (see Isaiah 60:7) **that are in the world,** which are of the best quality, his transgression **is not forgiven for him** in the heavenly court **until he requests** forgiveness **from** the victim, **as it is stated: “Restore the wife of the man; for he is a prophet, and he shall pray for you”** (Genesis 20:7).
 
 
 ###### Bava Kamma 92a:8
@@ -41084,7 +41084,7 @@ Having rejected the previous explanation of Rav’s ruling, the Gemara presents 
 **מַתְנִי׳** הַגּוֹזֵל אֶת חֲבֵירוֹ שָׁוֶה פְּרוּטָה, וְנִשְׁבַּע לוֹ – יוֹלִיכֶנּוּ אַחֲרָיו לְמָדַי. לֹא יִתֵּן לֹא לִבְנוֹ, וְלֹא לִשְׁלוּחוֹ, אֲבָל נוֹתֵן לִשְׁלִיחַ בֵּית דִּין. וְאִם מֵת – יַחֲזִיר לְיוֹרְשָׁיו.
 
 
-**MISHNA:** **One who robs another** of an item having **the value of** at least **one *peruta* and takes** a false **oath to** the robbery victim claiming his innocence, and then later wishes to repent, must **bring** the money, which includes the principal together with an additional one-fifth payment, to the robbery victim, even if this necessitates following **after him to** a distant place like **Media.** The robber **may not give** the payment **to** the robbery victim’s **son** to return it to the robbery victim, **and neither** may he give it **to his agent, but he may give** the payment **to an agent of the court. And if** the robbery victim **dies, he returns it to his heirs.**
+**MISHNA: One who robs another** of an item having **the value of** at least **one *peruta* and takes** a false **oath to** the robbery victim claiming his innocence, and then later wishes to repent, must **bring** the money, which includes the principal together with an additional one-fifth payment, to the robbery victim, even if this necessitates following **after him to** a distant place like **Media.** The robber **may not give** the payment **to** the robbery victim’s **son** to return it to the robbery victim, **and neither** may he give it **to his agent, but he may give** the payment **to an agent of the court. And if** the robbery victim **dies, he returns it to his heirs.**
 
 
 ###### Bava Kamma 103a:9
@@ -43513,7 +43513,7 @@ Although he cannot sacrifice the offering before paying the principal, if **he g
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אָשָׁם״ – זֶה קֶרֶן, ״הַמּוּשָׁב״ – זֶה חוֹמֶשׁ. אוֹ אֵינוֹ אֶלָּא: ״אָשָׁם״ – זֶה אַיִל?
 
 
-**GEMARA:** **The Sages taught** in explanation of the verse cited in the mishna: “But if the man has no kinsman…the restitution for guilt that is made shall be the Lord’s, even the priest’s” (Numbers 5:8): With regard to the word **“guilt,” this** is referring to the **principal,** i.e., the stolen item itself or its equivalent value; **“the restitution…that is made,” this** is referring to the additional **one-fifth** payment. **Or** perhaps this is **not** the proper interpretation of the verse. **Rather,** it should be interpreted: **“Guilt,” this** is referring to the **ram** of the guilt-offering.
+**GEMARA: The Sages taught** in explanation of the verse cited in the mishna: “But if the man has no kinsman…the restitution for guilt that is made shall be the Lord’s, even the priest’s” (Numbers 5:8): With regard to the word **“guilt,” this** is referring to the **principal,** i.e., the stolen item itself or its equivalent value; **“the restitution…that is made,” this** is referring to the additional **one-fifth** payment. **Or** perhaps this is **not** the proper interpretation of the verse. **Rather,** it should be interpreted: **“Guilt,” this** is referring to the **ram** of the guilt-offering.
 
 
 ###### Bava Kamma 110a:13
@@ -44066,7 +44066,7 @@ In what manner? The *halakha* of misuse of **consecrated** property can be learn
 [https://torahapp.org/share/book/Bava%20Kamma/r/111a:21](https://torahapp.org/share/book/Bava%20Kamma/r/111a:21)
 
 
-**הֲדַרַן עֲלָךְ הַגּוֹזֵל עֵצִים. **
+**הֲדַרַן עֲלָךְ הַגּוֹזֵל עֵצִים.**
 
 
 
@@ -44091,7 +44091,7 @@ In what manner? The *halakha* of misuse of **consecrated** property can be learn
 **גְּמָ׳** אָמַר רַב חִסְדָּא: גָּזַל וְלֹא נִתְיָיאֲשׁוּ הַבְּעָלִים, וּבָא אַחֵר וַאֲכָלוֹ מִמֶּנּוּ – רָצָה מִזֶּה גּוֹבֶה, רָצָה מִזֶּה גּוֹבֶה. מַאי טַעְמָא? כֹּל כַּמָּה דְּלֹא נִתְיָיאֲשׁוּ הַבְּעָלִים – בִּרְשׁוּתֵיהּ דְּמָרֵיהּ קָאֵי.
 
 
-**GEMARA:** **Rav Ḥisda says:** If one **robbed** another, **and the owners** of the stolen item **have not** yet **despaired** of retrieving it, **and another** person **came,** took it **from** the robber **and ate it,** if the owner **wishes he may collect from this one,** i.e., the first robber, and if **he wishes he may collect from that one,** i.e., the second robber. **What is the reason** that he may collect from whomever he chooses? It is because **as long as the owners did not despair** of retrieving it, **it remains the possession of its owner,** so that when the second robber stole it from the first, he was in fact stealing from the original owner. Nevertheless, since the first robber was already obligated to return the item, his obligation remains in force and the owner may demand payment from him if he wishes.
+**GEMARA: Rav Ḥisda says:** If one **robbed** another, **and the owners** of the stolen item **have not** yet **despaired** of retrieving it, **and another** person **came,** took it **from** the robber **and ate it,** if the owner **wishes he may collect from this one,** i.e., the first robber, and if **he wishes he may collect from that one,** i.e., the second robber. **What is the reason** that he may collect from whomever he chooses? It is because **as long as the owners did not despair** of retrieving it, **it remains the possession of its owner,** so that when the second robber stole it from the first, he was in fact stealing from the original owner. Nevertheless, since the first robber was already obligated to return the item, his obligation remains in force and the owner may demand payment from him if he wishes.
 
 
 ###### Bava Kamma 111b:3
@@ -44694,7 +44694,7 @@ Continuing the discussion of court dates, **Rav Yehuda says:** The court **does 
 **מַתְנִי׳** אֵין פּוֹרְטִין לֹא מִתֵּיבַת הַמּוֹכְסִין, וְלֹא מִכִּיס שֶׁל גַּבָּאִין, וְאֵין נוֹטְלִין מֵהֶם צְדָקָה. אֲבָל נוֹטֵל הוּא מִתּוֹךְ בֵּיתוֹ אוֹ מִן הַשּׁוּק.
 
 
-**MISHNA:** **One may not exchange** larger coins for smaller ones **from the trunk of customs collectors nor from the purse of tax collectors, and one may not take charity from them,** as they are assumed to have obtained their funds illegally. **But one may take** money **from** the collector’s **house or from** money he has with him in **the market** that he did not take from his collection trunk or purse.
+**MISHNA: One may not exchange** larger coins for smaller ones **from the trunk of customs collectors nor from the purse of tax collectors, and one may not take charity from them,** as they are assumed to have obtained their funds illegally. **But one may take** money **from** the collector’s **house or from** money he has with him in **the market** that he did not take from his collection trunk or purse.
 
 
 ###### Bava Kamma 113a:13
@@ -46128,7 +46128,7 @@ Similarly, if **a river washed away his donkey and the donkey of another,** and 
 **גְּמָ׳** וְאַמַּאי? לֵימָא לֵיהּ: מֵהֶפְקֵירָא קָא זָכֵינָא! מִי לָא תַּנְיָא: הֲרֵי שֶׁהָיָה טָעוּן כַּדֵּי יַיִן וְכַדֵּי שֶׁמֶן, וְרָאָה שֶׁהֵן מִשְׁתַּבְּרוֹת, לֹא יֹאמַר: ״הֲרֵי זֶה תְּרוּמָה וּמַעֲשֵׂר עַל פֵּירוֹת שֶׁיֵּשׁ לִי בְּתוֹךְ בֵּיתִי״, וְאִם אָמַר – לֹא אָמַר כְּלוּם?
 
 
-**GEMARA:** **And why** does one who pours out wine have the right to collect only this wage? **Let him say to** the owner of the honey: **I have acquired** your honey **from ownerless** property. **Isn’t it taught** in a *baraita*: **One who was laden** with **jugs of wine and jugs of oil and saw that they were breaking** and their contents were leaking out should **not say: This is hereby** separated as ***teruma* and tithe for** the **produce that I have in my house. And** even **if he said** this, it is as though **he did not say anything.** The fact that one cannot separate produce that is about to be lost as *teruma* or tithe indicates that such property is considered ownerless.
+**GEMARA: And why** does one who pours out wine have the right to collect only this wage? **Let him say to** the owner of the honey: **I have acquired** your honey **from ownerless** property. **Isn’t it taught** in a *baraita*: **One who was laden** with **jugs of wine and jugs of oil and saw that they were breaking** and their contents were leaking out should **not say: This is hereby** separated as ***teruma* and tithe for** the **produce that I have in my house. And** even **if he said** this, it is as though **he did not say anything.** The fact that one cannot separate produce that is about to be lost as *teruma* or tithe indicates that such property is considered ownerless.
 
 
 ###### Bava Kamma 115b:4
@@ -46629,7 +46629,7 @@ The Gemara explains: **As long as he did not retract** his commitment, he is **c
 **גְּמָ׳** אָמַר רַב נַחְמָן בַּר יִצְחָק: מַאן דְּתָנֵי ״מַסִּיקִין״ – לָא מִשְׁתַּבַּשׁ, וּמַאן דְּתָנֵי ״מַצִּיקִין״ – לָא מִשְׁתַּבַּשׁ. מַאן דְּתָנֵי ״מַצִּיקִין״ לָא מִשְׁתַּבַּשׁ, דִּכְתִיב: ״בְּמָצוֹר וּבְמָצוֹק״.
 
 
-**GEMARA:** **Rav Naḥman bar Yitzḥak said: One who teaches** the mishna using the term ***massikin* does not err, and one who teaches** the mishna using the term ***matzikin*** also **does not err,** as both terms may be used to refer to thugs. **One who teaches** the mishna using the term ***matzikin* does not err, as it is written: “In the siege and in the distress [*matzok*]** with which your enemies shall distress you” (Deuteronomy 28:55). Consequently, *matzikin* are individuals who cause distress to others.
+**GEMARA: Rav Naḥman bar Yitzḥak said: One who teaches** the mishna using the term ***massikin* does not err, and one who teaches** the mishna using the term ***matzikin*** also **does not err,** as both terms may be used to refer to thugs. **One who teaches** the mishna using the term ***matzikin* does not err, as it is written: “In the siege and in the distress [*matzok*]** with which your enemies shall distress you” (Deuteronomy 28:55). Consequently, *matzikin* are individuals who cause distress to others.
 
 
 ###### Bava Kamma 116b:18
@@ -47130,7 +47130,7 @@ The Gemara notes that **Rabba** conforms **to his** standard line of **reasoning
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַגּוֹזֵל שָׂדֶה מֵחֲבֵירוֹ וּשְׁטָפָהּ נָהָר – חַיָּיב לְהַעֲמִיד לוֹ שָׂדֶה אַחֵר, דִּבְרֵי רַבִּי אֶלְעָזָר. וַחֲכָמִים אוֹמְרִים, אוֹמֵר לוֹ: ״הֲרֵי שֶׁלְּךָ לְפָנֶיךָ״.
 
 
-**GEMARA:** **The Sages taught:** In the case of **one who robbed a field from another and a river** then **flooded it,** the robber is **liable to provide** the field’s owner with **a different field.** This is **the statement of Rabbi Elazar. And the Rabbis say:** He is exempt from doing so, as **he** can **say to** the owner: **That which is yours is before you.**
+**GEMARA: The Sages taught:** In the case of **one who robbed a field from another and a river** then **flooded it,** the robber is **liable to provide** the field’s owner with **a different field.** This is **the statement of Rabbi Elazar. And the Rabbis say:** He is exempt from doing so, as **he** can **say to** the owner: **That which is yours is before you.**
 
 
 ###### Bava Kamma 117b:16

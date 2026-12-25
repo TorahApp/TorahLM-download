@@ -879,7 +879,7 @@ footnotes:
 **על הכסלים.** ידוע והוא מגזרת כוכבי השמים וכסיליהם:
 
 
-BY THE LOINS. The meaning of the term *kesalim* (loins) is known. It is related to the word *kesilehem*² (constellations thereof) in *and the constellations thereof* (Is**. 13:10).³
+BY THE LOINS. The meaning of the term *kesalim* (loins) is known. It is related to the word *kesilehem*² (constellations thereof) in *and the constellations thereof* (Is. 13:10).³
 
 footnotes:
 ² According to I.E. the literal meaning of kesilehem is, their flanks.
@@ -6255,7 +6255,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Leviticus/r/13:58:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Leviticus/r/13:58:3)
 
 
-ומלת **וכבס<b> פעל שלא נקרא שם פועלו:**</b>
+ומלת **וכבס פעל שלא נקרא שם פועלו:**
 
 
 *Ve-khubbas* (it shall be washed) is a *pu’al*.⁹³

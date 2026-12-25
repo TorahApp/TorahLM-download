@@ -6976,7 +6976,7 @@ Abraham also wanted to refute any suggestion that he wanted something for nothin
 **וַיַּעֲנוּ וְגוֹ׳ לֵאמֹר לוֹ.** פֵּירוּשׁ: לְצַד כִּי לֹא רַבִּים יְדַבְּרוּ, לָזֶה אָמַר ״לֵאמֹר לוֹ״, כִּי אֶחָד יֹאמַר אֵלָיו בְּעַד כֻּלָּם.
 
 
-**ויענו בני חת…underlineלאמור לו/underline. The Hittites answered, …underlineto say to him./underline** This means they appointed a single spokesman to speak on their behalf.
+**ויענו בני חת…(underline)לאמור לו(/underline). The Hittites answered, …(underline)to say to him.(/underline)** This means they appointed a single spokesman to speak on their behalf.
 
 
 ###### Or HaChaim on Genesis 23:5:2
@@ -8184,7 +8184,7 @@ G'd also wanted to assure Isaac that Ishmael would not share in any of the promi
 
 
 [Dear reader, you will note that the author distances himself from the commentary of the *Bereshit Rabbah* on the following verse, calling it merely homiletical, and proceeds to substitute his own. I leave it to you to decide which approach seems more far-fetched. I have followed my practice of printing this commentary in smaller print than usual in such cases Ed.]
-**ואבימלך הלך אליו מגרר, and Avimelech went to him from Gerar, etc.** Why did the Torah have to tell us where Avimelech came from? We know he lived in Gerar! Aware of this difficulty, *Bereshit Rabbah* 64,9 mentions that the word מגרר is to be understood here as מגורר, that the king experienced strange growths on his body which he attributed to his treatment of Isaac. Of course, this is an homiletical explanation only.. Besides, why did he have to take his general Phichol and Achuza along? If these people were merely part of the Royal entourage, the Torah did not have to bother mentioning it.
+ **ואבימלך הלך אליו מגרר, and Avimelech went to him from Gerar, etc.** Why did the Torah have to tell us where Avimelech came from? We know he lived in Gerar! Aware of this difficulty, *Bereshit Rabbah* 64,9 mentions that the word מגרר is to be understood here as מגורר, that the king experienced strange growths on his body which he attributed to his treatment of Isaac. Of course, this is an homiletical explanation only.. Besides, why did he have to take his general Phichol and Achuza along? If these people were merely part of the Royal entourage, the Torah did not have to bother mentioning it.
 
 
 ###### Or HaChaim on Genesis 26:26:2
@@ -16594,7 +16594,7 @@ Actually Jacob had now reassured himself about something that the brothers could
 **אָבִי וְאַחַי וְגוֹ׳.** פֵּרוּשׁ, כַּאֲשֶׁר צִוִּיתָ עֲלֵיהֶם עֲשׂוֹת. **וְהִנָּם בְּאֶרֶץ גֹּשֶׁן** כְּמוֹ שֶׁאָמַרְתָּ (בראשית מה:יח) ״וְאֶתְּנָה לָכֶם אֶת טוּב אֶרֶץ מִצְרַיִם״, וְאֶרֶץ גֹּשֶׁן בְּעֵרֶךְ מִרְעֵה הַמִּקְנֶה הִיא טוּב אֶרֶץ מִצְרַיִם. אֲבָל הָאַחִים בְּדַבְּרָם לִפְנֵי פַּרְעֹה לֹא בָּאוּ בְּטַעֲנָה כַּאֲשֶׁר אָמַרְתָּ אֶלָּא כְּמִתְחַנֵּן עַל דָּבָר טוֹב, וְאָמְרוּ (בראשית מז:ד) ״לָגוּר וְגוֹ׳ כִּי אֵין מִרְעֶה״ וְגוֹ׳ וְעַיֵּין בְּסָמוּךְ:
 
 
-** אבי ואחי..…באו, "my father, my brothers, etc., have arrived.** Joseph meant: "in accordance with your instructions." **והנם בארץ גשו, "and here they are in the province of Goshen."** "Just as you have said when you said: "I will give you the best part of the country (45,18)." As far as cattle is concerned the province of Goshen was the best part of Egypt. We find, however, that when the brothers enjoyed an audience with Pharaoh that they did not refer to what Joseph had told them about Pharaoh's promise; rather they pleaded that inasmuch as they had a lot of cattle they would appreciate it if they were allowed to settle in Goshen as it provided grazing land for their cattle.
+**אבי ואחי..…באו, "my father, my brothers, etc., have arrived.** Joseph meant: "in accordance with your instructions." **והנם בארץ גשו, "and here they are in the province of Goshen."** "Just as you have said when you said: "I will give you the best part of the country (45,18)." As far as cattle is concerned the province of Goshen was the best part of Egypt. We find, however, that when the brothers enjoyed an audience with Pharaoh that they did not refer to what Joseph had told them about Pharaoh's promise; rather they pleaded that inasmuch as they had a lot of cattle they would appreciate it if they were allowed to settle in Goshen as it provided grazing land for their cattle.
 
 
 

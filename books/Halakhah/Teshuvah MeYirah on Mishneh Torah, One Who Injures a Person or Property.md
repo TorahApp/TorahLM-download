@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20One%20Who%20Injures%20a%20Person%20or%20Property/r/2:8:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20One%20Who%20Injures%20a%20Person%20or%20Property/r/2:8:1)
 
 
-**יראה**
-**לי שהנחבל שאמר נתחרשתי או נסמית עיני וכו'.**
+**יראה** 
+ **לי שהנחבל שאמר נתחרשתי או נסמית עיני וכו'.**
 
 
 
@@ -42,6 +42,6 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20One%20Who%20Injures%20a%20Person%20or%20Property/r/8:11:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20One%20Who%20Injures%20a%20Person%20or%20Property/r/8:11:1)
 
 
-**עשה**
-**המוסר אשר זמם ומסר יראה לי שאסור להורגו וכו'.** ועי' במ"מ.
+**עשה** 
+ **המוסר אשר זמם ומסר יראה לי שאסור להורגו וכו'.** ועי' במ"מ.
 

@@ -243,7 +243,7 @@ footnotes:
 **ועמי לא התבונן.** הטעם כפול כדרך רוב נבואות, ושירת האזינו גם משלי בלעם, והטעם, כי אני גדלתי' והם לא הכירוני:
 
 
-*My people doth not consider.* Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. 32), in the parables of Balaam (Num. 23., 24iMy people doth not consider. Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. xxxii.), in the parables of Balaam (Num. xxiii., xxiv.), etc.¹² The meaning of the whole verse is, I have brought them up, but they do not know me.
+*My people doth not consider.* Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. 32), in the parables of Balaam (Num. 23., 24My people doth not consider. Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. xxxii.), in the parables of Balaam (Num. xxiii., xxiv.), etc.¹² The meaning of the whole verse is, I have brought them up, but they do not know me.
 
 footnotes:
 ¹² In Hebrew the repetition is used in the prophetical but not in the historical style.—I. E. on Ex. 14:19.
@@ -938,7 +938,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:17:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:17:3)
 
 
-**חמוץ**שם התואר, כמו קרוב, מגזרת מעול וחומץ (תהלים ע"א ד'), ורבי' פרשוהו שיחמצו הדין, והטע' שלא ידינו מיד, ויהיה טעם אשרו כמו אשרוני בנות (בראשית ל' י"ג):
+**חמוץ** שם התואר, כמו קרוב, מגזרת מעול וחומץ (תהלים ע"א ד'), ורבי' פרשוהו שיחמצו הדין, והטע' שלא ידינו מיד, ויהיה טעם אשרו כמו אשרוני בנות (בראשית ל' י"ג):
 
 
 חמוץ *Cruel*.³⁹ An adjective, like קרוב ‘ near ;’ comp. חומץ ‘ cruel ’ (Ps. 71:4). Many explain אשרו חמוץ Give due consideration to the cause, do not judge off hand ; the meaning of אשרו would then be, Praise ye (comp. Gen. 30:13).⁴⁰
@@ -1134,7 +1134,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:23:1)
 
 
-**שריך. שלמונים.** מגזרת שלם ישלם (שמות כ"ב ה').****והטעם שהיו מטי משפט, ואומר הדיין תן לי כך, ואני אשלם לך הגמול בהשפטך עם רעך:
+**שריך. שלמונים.** מגזרת שלם ישלם (שמות כ"ב ה'). והטעם שהיו מטי משפט, ואומר הדיין תן לי כך, ואני אשלם לך הגמול בהשפטך עם רעך:
 
 
 שלמנים *Rewards.* (Comp. Exod. 22:5). They perverted judgment; the judge said, Give me such and such a sum, and it shall stand thee in good part in thy lawsuit with thy neighbour.
@@ -1396,7 +1396,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:29:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:29:2)
 
 
-יש אומרים כי יו"ד**יבושו**תחת תי"ו הנוכח, וכמוהו אמרו רבים, ולפי דעתי שהוא דבק עם יכלו, ואחרי כן שב לדבר עם הנוכח, וכמוהו רבים:
+יש אומרים כי יו"ד **יבושו** תחת תי"ו הנוכח, וכמוהו אמרו רבים, ולפי דעתי שהוא דבק עם יכלו, ואחרי כן שב לדבר עם הנוכח, וכמוהו רבים:
 
 
 יבשו *They shall be ashamed.* Some say that the י is here used instead of ת, the third instead of the second person, and explain many other instances in the same way; but I think that the third person of יכלו they shall be consumed of the preceding verse, is continued in יבשל, and in חמדתם ye have desired, passes over to the second person; there are many instances like it.
@@ -1432,7 +1432,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:30:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:30:2)
 
 
-ודקדוק **נובלת עליה**שהי' כן מפאת עליה וכן ותאבדו דרך (תהלים ב' י"ב), וכמהו שנאמר בוידוי קשינו עורף, והנה התברר כי מאילים מגזרת כאלה, והנה אחרי כן **וכגנה**:
+ודקדוק **נובלת עליה** שהי' כן מפאת עליה וכן ותאבדו דרך (תהלים ב' י"ב), וכמהו שנאמר בוידוי קשינו עורף, והנה התברר כי מאילים מגזרת כאלה, והנה אחרי כן **וכגנה**:
 
 
 נובלת עליה *Whose leaf fadeth.* Literally, which is withering with regard to its leaves; comp. ותאבדו דרך, And you shall perish with regard to the way (Ps. 2:12); similarly we say in the Confession, (קשינו ערף (ודוי We are stiff with regard to our neck. ⁵² כאלה *As an oak.* This proves that מאי לים(ver. 29) is the plural of אלה oak, especially since this is likewise followed by and as a garden, etc.⁵³
@@ -1483,7 +1483,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:31:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/1:31:4)
 
 
-וזה טעם**ובערו שניהם.** כמו מדוע לא יבער הסנה (שמות ג' ג'):
+וזה טעם **ובערו שניהם.** כמו מדוע לא יבער הסנה (שמות ג' ג'):
 
 
 this is meant by and they will both burn. (Comp. Exod. 3:3.)
@@ -1528,7 +1528,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/2:2:1)
 
 
-והנה אמר**באחרית הימי'.** והם ימי המשיח שהם אחרית ימי עולם. **והיה וגו'.** והנה לא היו ימים אחרי ישעיהו שלא היו שם מלחמות והנה זה כתוב בספר בן גוריון ובספרי פרס ומדי (נ"א ורומי), כי המלחמה לא שקטה בבית שני ועוד הכתוב העיד ולא ילמדו עוד:
+והנה אמר **באחרית הימי'.** והם ימי המשיח שהם אחרית ימי עולם. **והיה וגו'.** והנה לא היו ימים אחרי ישעיהו שלא היו שם מלחמות והנה זה כתוב בספר בן גוריון ובספרי פרס ומדי (נ"א ורומי), כי המלחמה לא שקטה בבית שני ועוד הכתוב העיד ולא ילמדו עוד:
 
 
 This will take place, as the prophet says, *In the last of the days*. That is, in the days of Messiah, which are the last of the days of the world.² Those days have not yet come; for since the days of Isaiah there has never been a period free from war. We learn from Josephus, and the literature of the Persians and Medes,³ that during the whole time of the second temple in Jerusalem war had never ceased. Moreover,⁴ the prophet distinctly declares, Neither shall they learn war any more.
@@ -1726,7 +1726,7 @@ In the preceding verse Israel is described as wise, in this as rich and mighty; 
 **למעשה ידיו.** של צורף, ישתחוו כולם, וכן אצבעותיו:
 
 
-*They worship the work of his* ¹⁴*hands, that which his fingers have made.* They—all the people—worship the work of his—the smith’s—hands, that which his—the smith’s—fingers have made.¹⁵ ידיו "*his* hands", and ישתחוו "*they* worship" ; the Version evades the difficulty by translating ידיו "*their* hands".
+*They worship the work of his* ¹⁴ *hands, that which his fingers have made.* They—all the people—worship the work of his—the smith’s—hands, that which his—the smith’s—fingers have made.¹⁵ ידיו "*his* hands", and ישתחוו "*they* worship" ; the Version evades the difficulty by translating ידיו "*their* hands".
 
 footnotes:
 ¹⁴ A. V., Their.
@@ -2257,7 +2257,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:7:1)
 
 
-**ישא.**ישבע, כמו לא תשא את שם יי' (שמות כ' ז'):
+**ישא.** ישבע, כמו לא תשא את שם יי' (שמות כ' ז'):
 
 
 יִשא *He will swear* (comp. לא תשא את שם יי thou shalt not swear by the name of the Lord, Exod. 20:7).
@@ -2338,7 +2338,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:9:1)
 
 
-**הכרת.** יש אומרים מגזרת כרת, והישר מגזרת הכירוהו (בראשית מ"ב ח').****והדגש לחסרון הנ"ון, והנה נרא' במלת ינכר שונא (משלי כ"ו כ"ד), והטעם מי שיכיר בפנים לדעת תולדת הגוף, הם יענו ויודו דרך האמת, אין צריך לעדי' על כן:
+**הכרת.** יש אומרים מגזרת כרת, והישר מגזרת הכירוהו (בראשית מ"ב ח'). והדגש לחסרון הנ"ון, והנה נרא' במלת ינכר שונא (משלי כ"ו כ"ד), והטעם מי שיכיר בפנים לדעת תולדת הגוף, הם יענו ויודו דרך האמת, אין צריך לעדי' על כן:
 
 
 הכרת. According to some, the cutting off, derived from כרת to cut off, but more correctly, the knowing of; comp. הכירהו they knew him (Gen. 42:8); the Dagesh in כ indicates the omission of the radical נ which appears in ינכר He is known (Prov. 26:24).¹² He who is able to judge of the constitution of the whole body from the face will find in it the declaration and confession of the truth; no further evidence is wanted.¹³
@@ -2976,7 +2976,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:26:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/3:26:4)
 
 
-**לארץ תשב.**שב אל ציון:
+**לארץ תשב.** שב אל ציון:
 
 
 *She will sit.* The pronoun refers to Zion.
@@ -3646,7 +3646,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/5:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/5:14:1)
 
 
-**לכן.****נפשה.** הוא הרוח היוצא מהפה, וכמוהו נפשו גחלים תלהט (איוב מ"א י"ד):
+**לכן. נפשה.** הוא הרוח היוצא מהפה, וכמוהו נפשו גחלים תלהט (איוב מ"א י"ד):
 
 
 נפשה *Her breath*.²⁵ נפש is the breath that comes out of the mouth; comp. נפשו his breath (Job 41:21).
@@ -4225,7 +4225,7 @@ footnotes:
 footnotes:
 ⁵ The throne כסא הכבוד is, according to I. E., the sphere or force (גלגל) that encompasses and moves all the remaining spheres. The whole Universe is divided into three parts; a. עולם העליון the highest world, described as spiritual, indivisible, and unchangeable; b. עולם התיכון the middle world, or היכל the divine temple, described as being of a mixed nature, containing bodiless forms, and also bodies, but of a pure and unchangeable substance; c. עולם השפלות the lowest world, the earth and the fulness thereof, consisting of bodies of all description. The forms and bodies of the middle world are contained in ten spheres : sun, moon, and five planets in seven spheres, the large body of stars in the eighth, the Zodiac in the ninth, the tenth is the throne.—The angels inhabit the middle world. See I. E. on Ps. 8:4, and on Dan. 10:21.
 ⁶ חיות lit. living beings, signify a certain class of angels, frequently mentioned by Ezekiel (1:5, 13, etc.).
-⁷ The commentary of Ibn Ezra on Ezekiel, promised by underlinehim/underline repeatedly, is not known.
+⁷ The commentary of Ibn Ezra on Ezekiel, promised by (underline)him(/underline) repeatedly, is not known.
 
 
 ###### Ibn Ezra on Isaiah 6:1:3
@@ -4433,7 +4433,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/6:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/6:5:2)
 
 
-טעם**איש טמא שפתים.** לפי דעתי שהנביא גדל עם ישראל שהיו טמאים במעשה ובדיבור, והנה למד מדיבורם, והעד ויסרני מלכת בדרך העם הזה (ישעיהו ח' י"א) על כן אמר ובתוך עם טמא שפתים אנכי יושב:
+טעם **איש טמא שפתים.** לפי דעתי שהנביא גדל עם ישראל שהיו טמאים במעשה ובדיבור, והנה למד מדיבורם, והעד ויסרני מלכת בדרך העם הזה (ישעיהו ח' י"א) על כן אמר ובתוך עם טמא שפתים אנכי יושב:
 
 
 *A man of unclean lips*. The prophet was a man of unclean lips, I think, because he grew up with the Israelities, that were unclean in deeds and words, and he learnt their way of speaking; comp. And he warned me not to go the way of this people (8:11); therefore he says, And in the midst of a people of unclean lips I am dwelling.
@@ -4654,7 +4654,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/6:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/6:13:1)
 
 
-**ועוד** יש אומר כי עשרה מלכים יעמדו עוד על יהודה טרם הגלות וזה טעם **ושבה והיתה לבער**כמו ובערת הרע (דברים כ"א כ"א), ויש אומרים מגזרת לא תבערו אש (שמות ל"ה ג'). ובאמ' שכן היה מספר המלכים עם עזיהו, ואחרי' אמרו כי עשירית תשאר בארץ, ועל דרך הדקדוק [צ"ל דקדוק] הלשו' עשיריה תאר השם ואיננו כמו עשירית והעד יהיה ישראל שלישיה (ישעיהו י"ט כ"ד), והנה התברר כי זה רמז למלכות:
+**ועוד** יש אומר כי עשרה מלכים יעמדו עוד על יהודה טרם הגלות וזה טעם **ושבה והיתה לבער** כמו ובערת הרע (דברים כ"א כ"א), ויש אומרים מגזרת לא תבערו אש (שמות ל"ה ג'). ובאמ' שכן היה מספר המלכים עם עזיהו, ואחרי' אמרו כי עשירית תשאר בארץ, ועל דרך הדקדוק [צ"ל דקדוק] הלשו' עשיריה תאר השם ואיננו כמו עשירית והעד יהיה ישראל שלישיה (ישעיהו י"ט כ"ד), והנה התברר כי זה רמז למלכות:
 
 
 ועוד בה וגו׳ *And yet in it shall be*, etc. According to some: Ten more kings will rule over Judah before the exile, and then ושבה והיתה לבער it¹ shall again be removed¹⁹: comp. ובערת And thou shalt put away (Deuter. 21:21); others compare לבער with תבערו You shall kindle (Exod. 35:3)—and the number of kings from that time, Uzziah included, was really ten. Some explain, the tenth part will be left in the land. Grammatically, עשיריה is an adjective, the tenth; but different from עשירית the tenth part; comp. שלישיה (19:24) the third. It is, therefore, clear that עשיריה refers to the number of kings.²⁰
@@ -5732,7 +5732,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/8:14:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/8:14:4)
 
 
-והנה טעם **לפח**לאפרי', **ולמוקש** ליהודה:
+והנה טעם **לפח** לאפרי', **ולמוקש** ליהודה:
 
 
 *For a gin*, to Ephraim. *And for a stumbling*, to Judah.²⁶
@@ -5896,7 +5896,7 @@ footnotes:
 **לתורה ולתעודה.** הלמ"ד כמו אמרי לי אחי הוא (בראשית כ' י"ג), בעבור תורת הנבואה, כי עוד יאמרו כדבר הזה לא נשמע, כי הוא כלילה שאין לו שחר, והטעם לא תצא זאת התעלומ' לאור. ויש אומרים כי טעם 'לתורה' שבועה, וכדבר הזה לא ראינו במקרא:
 
 
-לתורה ולתעודה *Concerning*³¹³¹ *the law and concerning* *the testimony*. The preposition ל has the same meaning as in לי of me (Gen. 20:13). לתורה ולתעודה Concerning the law and the testimony³² contained in the prophecy.—*They will surely*³³ *speak according to this word*, etc. They will say : We shall not listen to it, for it is like a night that is not followed by a dawn; its secret will never come forth to light. According to some לתורה is an oath, by the law; but we find no analogy to this in Scripture.
+לתורה ולתעודה *Concerning*³¹³¹ *the law and concerning the testimony*. The preposition ל has the same meaning as in לי of me (Gen. 20:13). לתורה ולתעודה Concerning the law and the testimony³² contained in the prophecy.—*They will surely*³³ *speak according to this word*, etc. They will say : We shall not listen to it, for it is like a night that is not followed by a dawn; its secret will never come forth to light. According to some לתורה is an oath, by the law; but we find no analogy to this in Scripture.
 
 footnotes:
 ³¹ A. V., To.
@@ -6912,7 +6912,7 @@ footnotes:
 **יקד.** כמו ויט שמים וירד:
 
 
-יֵקַד *He* *will kindle*. Comp. וַיֵרַד, And he came down (Ps. 18:10.)¹⁵
+יֵקַד *He will kindle*. Comp. וַיֵרַד, And he came down (Ps. 18:10.)¹⁵
 
 footnotes:
 ¹⁵ Verbs פ״י of this class take as a rule a Zeré in the second syllable of the future Kal; e.g., יֵצֵא יֵרֵד, but occasionally Pathah, e.g. וַיׅרֵד יֵקֵד.
@@ -7720,7 +7720,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/11:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/11:8:4)
 
 
-יתכן היות ה"א**הדה**תחת י"וד ידו אליה (ירמיה נ' י"ד), והטעם ישלח ידו, או אין לה אחות:
+יתכן היות ה"א **הדה** תחת י"וד ידו אליה (ירמיה נ' י"ד), והטעם ישלח ידו, או אין לה אחות:
 
 
 הדה He stretches forth; ה perhaps for י. Comp. יְרוּ stretch forth (Jer. 1. 14); or it is hapax legomenon.¹⁰
@@ -7790,7 +7790,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/11:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/11:11:1)
 
 
-**והיה.** שנית, כנגד גאולת מצרים, והנה לאות כי על ימי המשיח ידבר, כי גאולת בית שני לא היתה גאולה שלימה, כי כל השבטים גם כל יהודה לא שבו אל ארצם,****והמפרש על חזקיהו שהתקבצו למלכותו כאשר ראו כי נמלטה ירושלם ומת סנחריב אחרי מות רובי [צ"ל רוב] מחנהו:
+**והיה.** שנית, כנגד גאולת מצרים, והנה לאות כי על ימי המשיח ידבר, כי גאולת בית שני לא היתה גאולה שלימה, כי כל השבטים גם כל יהודה לא שבו אל ארצם, והמפרש על חזקיהו שהתקבצו למלכותו כאשר ראו כי נמלטה ירושלם ומת סנחריב אחרי מות רובי [צ"ל רוב] מחנהו:
 
 
 *The second time*, with regard to the deliverance from Egypt. This verse may be taken as a proof¹² that the prophet in the whole passage refers to the Messianic period; for the restoration during the second temple was not. complete,¹³ since not all the tribes, and not even all the men of Judah, returned to Palestine. He who refers the chapter to Hezekiah finds in this verse the description of the return of the people¹⁴ to Palestine, when they found that Jerusalem had escaped uninjured, and that Sennacherib had died after the loss of the greater part of his army.¹⁵
@@ -8309,7 +8309,7 @@ footnotes:
 *They come from a far country*. They come from the country of Elam.⁷ *From the end of heaven*. As if they came from the extremity of heaven; that is, they come from a great distance.
 
 footnotes:
-⁷ The Elam mentioned by I. E. cannot be the Elam of Dan. 8:2, the Persian province with the capital Susa, which is in the immediate neighbourhood of Babylonia, and by no means more entitled to be called a far country with regard to Babylon than Media, named in this same chapter (ver. 17.) The remark of I. E. is probably based on Is. 21:2, Go up, Elam, c. and he seems to suppose that there was, besides the west Persian province Elymais, including Susiana, Dan. 8:2, another Elam or Elymais, an independent state in the north and east of Media and Persia (comp. Jer. 49:34, Ez. 32:24). The Elamites, warlike Semitic tribes (comp. Gen. 14:1, 10:22), had spread over the whole of the country between the Caspian Sea and the Persian Gulf, and left here and there traces of their conquests. Hence the Elymais, in the west of Persia, and another Elymais, in the north of Media; hence the great uncertainty and discrepancy among the ancient geographers and historians concerning the extent and position of Elymais. (See Smith’s Dict. of Greek and Rom. Geogr. sub voce Elymais; Niebuhr, Assur and Babel, p. 382, ff.)
+⁷ The Elam mentioned by I. E. cannot be the Elam of Dan. 8:2, the Persian province with the capital Susa, which is in the immediate neighbourhood of Babylonia, and by no means more entitled to be called a far country with regard to Babylon than Media, named in this same chapter (ver. 17.) The remark of I. E. is probably based on Is. 21:2, Go up, Elam, &c. and he seems to suppose that there was, besides the west Persian province Elymais, including Susiana, Dan. 8:2, another Elam or Elymais, an independent state in the north and east of Media and Persia (comp. Jer. 49:34, Ez. 32:24). The Elamites, warlike Semitic tribes (comp. Gen. 14:1, 10:22), had spread over the whole of the country between the Caspian Sea and the Persian Gulf, and left here and there traces of their conquests. Hence the Elymais, in the west of Persia, and another Elymais, in the north of Media; hence the great uncertainty and discrepancy among the ancient geographers and historians concerning the extent and position of Elymais. (See Smith’s Dict. of Greek and Rom. Geogr. sub voce Elymais; Niebuhr, Assur and Babel, p. 382, ff.)
 
 
 ###### Ibn Ezra on Isaiah 13:5:2
@@ -8484,7 +8484,7 @@ footnotes:
 **על. שמים ארגיז.** דרך משל שלא ימצא הבורח מנוחה:
 
 
-*Therefore I will shake* *it*, etc. A figurative expression for the fugitive will nowhere find rest.
+*Therefore I will shake it*, etc. A figurative expression for the fugitive will nowhere find rest.
 
 
 
@@ -9109,7 +9109,7 @@ Join this verse to the following : Thou hast said, I will ascend, etc. but thou 
 **אדמה.** מבנין התפעל והתי"ו מבולע, והעד דגשות המ"ם:
 
 
-אדמה *I* *will be like*. It is Hithpael, the characteristic ת being absorbed by ד; the Dagesh in מ proves that it is Hithpael.¹³
+אדמה *I will be like*. It is Hithpael, the characteristic ת being absorbed by ד; the Dagesh in מ proves that it is Hithpael.¹³
 
 footnotes:
 ¹³ The Dagesh in מ distinguishes it from the Niphal; אֶנְדׇּמֶה═אֶדׇּמֶה is the Niphal, אֶתְדַּמֶּה═אֶדַּמֶּה the Hithpael.
@@ -11253,7 +11253,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/18:2:9](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/18:2:9)
 
 
-וטעם **נהרים**מלכים, כמו את מי הנהר (ישעיהו ח' ז'):
+וטעם **נהרים** מלכים, כמו את מי הנהר (ישעיהו ח' ז'):
 
 
 *Rivers*. This is a figure for kings; comp. The water of the river⁹ (8:7)
@@ -12685,7 +12685,7 @@ footnotes:
 **וראה.** הטעם אם ראה רכב צמד פרשים או רכב חמור או רכב גמל יקשיב וירבה להקשיב מה שמועה בפיהם:
 
 
-וראה וגו׳ *When he sees*¹⁵¹⁵A. V., And he saw, And he hearkened. According to I. E., these sentences are not co-¹⁶ordinate, but the former is subordinate, and the latter is the principal sentence. *a chariot with a couple of horsemen, a chariot of asses*, *or* *a chariot of camels*, *he will hearken* *diligently* to learn what news they have to tell.
+וראה וגו׳ *When he sees*¹⁵¹⁵A. V., And he saw, And he hearkened. According to I. E., these sentences are not co-¹⁶ordinate, but the former is subordinate, and the latter is the principal sentence. *a chariot with a couple of horsemen, a chariot of asses*, *or a chariot of camels*, *he will hearken diligently* to learn what news they have to tell.
 
 footnotes:
 ¹⁵ A. V., And he saw, And he hearkened. According to I. E., these sentences are not co-ordinate, but the former is subordinate, and the latter is the principal sentence.
@@ -13598,7 +13598,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/22:18:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/22:18:2)
 
 
-כ"ף**כדור**לדמות, וזאת הלשון ידוע' מדברי קדמונינו ז"ל גם מטעם המקום:
+כ"ף **כדור** לדמות, וזאת הלשון ידוע' מדברי קדמונינו ז"ל גם מטעם המקום:
 
 
 כדור *Like a ball*. The כ is the prefix of comparison; the word is familiar from its use in the Rabbinical literature; its meaning may also be gathered from the context.²⁶
@@ -16168,7 +16168,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/27:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/27:1:3)
 
 
-**לויתן.**הוא התלי ונקרא בריח בעבור שהוא מבריח מן הקצה אל הקצה:
+**לויתן.** הוא התלי ונקרא בריח בעבור שהוא מבריח מן הקצה אל הקצה:
 
 
 *Leviathan*. The Theli ; (תלי)² it has the epithet בריח stretching,³ because it stretches from one end to the other. [I think it is a sea monster].⁴
@@ -16374,7 +16374,7 @@ nor with other nations, for the sake of Israel; this double peace is indicated b
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/27:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/27:5:3)
 
 
-ויאמר רבי משה הכהן כי פירושו כן, זה שאומר לא אומר אותו ב**חמה**שיש לי. **מי יתנני.** כמו מי יתן לי, וכמוהו כי ארץ הנגב נתתני (שופטים א' ט"ו), מי יתן לי השמיר והשית בכרם, והטעם אם לא יסירו ישראל הרשעים מהם אהרג הכל.**או יחזק במעזי.** אז ישרש יעקב:
+ויאמר רבי משה הכהן כי פירושו כן, זה שאומר לא אומר אותו ב**חמה** שיש לי. **מי יתנני.** כמו מי יתן לי, וכמוהו כי ארץ הנגב נתתני (שופטים א' ט"ו), מי יתן לי השמיר והשית בכרם, והטעם אם לא יסירו ישראל הרשעים מהם אהרג הכל. **או יחזק במעזי.** אז ישרש יעקב:
 
 
 R. Moses Hakkohen explains these two verses in the following way: *Fury is not in me*, what I am going to say, I shall not say with fury. מי יתנני וגו׳ *Who would give me*—comp. נתתני thou hast given me (Judges 1:15)—*the briers and thorns* of the vineyard! *I would go through them, etc.*; that is, if they do not remove the wicked men of Israel, I will slay them all; or *let him take hold of my strength*, etc., then *Jacob shall take root.*—
@@ -17111,7 +17111,7 @@ footnotes:
 **קו לקו.** למוד הכתיבה:
 
 
-קו לקו *Line after* *line.* This is just the way how writing is taught.
+קו לקו *Line after line.* This is just the way how writing is taught.
 
 
 ###### Ibn Ezra on Isaiah 28:10:4
@@ -17430,7 +17430,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/28:18:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/28:18:3)
 
 
-וי"ו**והייתם**כפ"א רפה בלשון ישמעאל, וכמוהו ביום השלישי וישא אברהם את עיניו (בראשית כ"ב ד'):
+וי"ו **והייתם** כפ"א רפה בלשון ישמעאל, וכמוהו ביום השלישי וישא אברהם את עיניו (בראשית כ"ב ד'):
 
 
 The ו has the same force as فَ in Arabic;²⁶ comp. וישא ביום השלישי on the third day, then Abraham lifted up (Gen. 22:4)
@@ -21826,7 +21826,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/34:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/34:11:2)
 
 
-ה**קו**והאבן ביד הבונה**:**
+ה**קו** והאבן ביד הבונה**:**
 
 
 *And he shall stretch upon it,* etc. Lime and stones are materials used by the builder.
@@ -24998,7 +24998,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/41:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/41:22:2)
 
 
-והנה טעם**קרבו [ריבכם וגו']**עם ישראל [ידבר]****שלא היו מאמינים, והיו עובדים גם בבבל צלמים וטעם ריבכם עד שנראה אי זה טוב:
+והנה טעם **קרבו [ריבכם וגו']** עם ישראל [ידבר] שלא היו מאמינים, והיו עובדים גם בבבל צלמים וטעם ריבכם עד שנראה אי זה טוב:
 
 
 The imperative produce is addressed to those Israelites, who did not trust in God, but worshipped idols even in Babylon; they are told to produce (ריבכם) their cause, that is, their evidence, to show which is the righteous side. The imperative shew הגידו is addressed to the idols.²⁸
@@ -25234,7 +25234,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/41:29:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/41:29:2)
 
 
-יש אומרים כי וי"ו**און**תחת יו"ד כי אותיות יהו"א מתחלפות, ויתכן היותו כמשמעו, הם הבל ואף כי מעשיהם:
+יש אומרים כי וי"ו **און** תחת יו"ד כי אותיות יהו"א מתחלפות, ויתכן היותו כמשמעו, הם הבל ואף כי מעשיהם:
 
 
 אין ═ און nothing as some explain ; the letters אֹ הֹ וֹ יֹ interchange. It can, however, also be taken literally.³⁶ The meaning of the verse is, they are vanity, much more so their works.³⁷
@@ -25484,7 +25484,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/42:5:7](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/42:5:7)
 
 
-ואמר**עליה** [על האדם] בעבור הליכתו בקומה זקופה:
+ואמר **עליה** [על האדם] בעבור הליכתו בקומה זקופה:
 
 
 Upon it is used in the first instance, because man walks upright.¹²
@@ -26762,7 +26762,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/43:22:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/43:22:3)
 
 
-וטעם **ישראל**קריאה כמו אתה ישראל:
+וטעם **ישראל** קריאה כמו אתה ישראל:
 
 
 ישראל *O Israel.* It is in the Vocative case.
@@ -26793,7 +26793,7 @@ footnotes:
 *Neither hast thou honoured me* (זבחיך) *with thy sacrifices,* with thy peace-offerings.²⁴ *I have not caused,* etc. I have not asked thee to serve me with oblations.
 
 footnotes:
-²⁴ The word זבח is used in connection with שלמים to signify peace-offerings (Lev. 3:1), and as a complement of עולותיך, signifying all animal offerings except the holocaust (ib. 17:8), that is, peace and sin-offerings. The word occurring twice in underlinethis/underline passage, is therefore explained to refer each time to a different kind of sacrifice. I. E. refers it first to peace-offerings, probably because of the expression neither hast thou honoured me; believing that sin-offerings can never be an honour to the Almighty; they can only be the symbol of a compensation or a satisfaction for wrongs done as it were against the Almighty; this is properly expressed by the verb הרויתני thou hast satisfied me, or thou hast filled me.
+²⁴ The word זבח is used in connection with שלמים to signify peace-offerings (Lev. 3:1), and as a complement of עולותיך, signifying all animal offerings except the holocaust (ib. 17:8), that is, peace and sin-offerings. The word occurring twice in (underline)this(/underline) passage, is therefore explained to refer each time to a different kind of sacrifice. I. E. refers it first to peace-offerings, probably because of the expression neither hast thou honoured me; believing that sin-offerings can never be an honour to the Almighty; they can only be the symbol of a compensation or a satisfaction for wrongs done as it were against the Almighty; this is properly expressed by the verb הרויתני thou hast satisfied me, or thou hast filled me.
 
 
 ###### Ibn Ezra on Isaiah 43:23:3
@@ -26832,7 +26832,7 @@ footnotes:
 וחלב זבחיך *And with the fat of thy sacrifices,* of thy sin offerings.²⁴ Supply the preposition ב with before חלב fat; comp. בששת═ששת in six (Ex. 20:11).
 
 footnotes:
-²⁴ The word זבח is used in connection with שלמים to signify peace-offerings (Lev. 3:1), and as a complement of עולותיך, signifying all animal offerings except the holocaust (ib. 17:8), that is, peace and sin-offerings. The word occurring twice in underlinethis/underline passage, is therefore explained to refer each time to a different kind of sacrifice. I. E. refers it first to peace-offerings, probably because of the expression neither hast thou honoured me; believing that sin-offerings can never be an honour to the Almighty; they can only be the symbol of a compensation or a satisfaction for wrongs done as it were against the Almighty; this is properly expressed by the verb הרויתני thou hast satisfied me, or thou hast filled me.
+²⁴ The word זבח is used in connection with שלמים to signify peace-offerings (Lev. 3:1), and as a complement of עולותיך, signifying all animal offerings except the holocaust (ib. 17:8), that is, peace and sin-offerings. The word occurring twice in (underline)this(/underline) passage, is therefore explained to refer each time to a different kind of sacrifice. I. E. refers it first to peace-offerings, probably because of the expression neither hast thou honoured me; believing that sin-offerings can never be an honour to the Almighty; they can only be the symbol of a compensation or a satisfaction for wrongs done as it were against the Almighty; this is properly expressed by the verb הרויתני thou hast satisfied me, or thou hast filled me.
 
 
 ###### Ibn Ezra on Isaiah 43:24:3
@@ -27005,7 +27005,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/44:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/44:3:1)
 
 
-**כי אצק וגו'.** כמו שאצק מים על מקום צמא כן אצק רוח קדשי או רוח ישעי,****ונדגש צד"י אצק לחסרון היו"ד, וכמוהו בטרם אצרך בבטן (ירמיה א' ה'):
+**כי אצק וגו'.** כמו שאצק מים על מקום צמא כן אצק רוח קדשי או רוח ישעי, ונדגש צד"י אצק לחסרון היו"ד, וכמוהו בטרם אצרך בבטן (ירמיה א' ה'):
 
 
 *For I will pour water,* etc. As I pour water over the place that is thirsty, so will I pour out the spirit of my holiness, or of my salvation, etc. אֶצּׁק *I will pour out.* The Dagesh in צ compensates for the י which is omitted;² comp. אצרך I shall form thee (Jer. 1:5)
@@ -27554,7 +27554,7 @@ footnotes:
 **וגשם.** גוף, גם כן תרגום ארמית, גם בלשון קדר, ויש אומרים הוא יטע אורן, והגשם יגדלנו:
 
 
-וגשם *And the stem.*²⁷ Lit., the substance comp. גשמא in Chaldee, and in Arabic ara/ body. According to others: rain ; the meaning of וגשם יגדל is then, and the rain will cause it to grow.
+וגשם *And the stem.*²⁷ Lit., the substance comp. גשמא in Chaldee, and in Arabic (ara/) body. According to others: rain ; the meaning of וגשם יגדל is then, and the rain will cause it to grow.
 
 footnotes:
 ²⁷ A. V., Rain.
@@ -27624,7 +27624,7 @@ footnotes:
 ראיתי *I have seen.* It is to be taken literally. R. Saadiah explains it I enjoyed,²⁸ but he has no parallel instance to support his rendering.
 
 footnotes:
-²⁸ ara/
+²⁸ (ara/)
 
 
 
@@ -27786,7 +27786,7 @@ footnotes:
 **לב.** הטפש:
 
 
-לב הותל הטהו *A foolish* *heart hath turned him aside.*
+לב הותל הטהו *A foolish heart hath turned him aside.*
 
 
 ###### Ibn Ezra on Isaiah 44:20:4
@@ -28246,7 +28246,7 @@ footnotes:
 **ובורא רע.** כמוהו, והנה רע מלחמה הפך שלום או חולי בגוף בן אדם שהוא נלחם עם התולדת, והזכיר זה בפרשה הזאת שהוא יחזק כורש הפך מלך בבל:
 
 
-The same is to be said¹ concerning ובורא רע *And causeth* *evil.* By evil war is meant as the opposite of peace, or the sickness under which man labours, as being at war with his constitution. These antitheses are used to indicate that in the same way God will strengthen Cyrus and weaken the king of Babylon.
+The same is to be said¹ concerning ובורא רע *And causeth evil.* By evil war is meant as the opposite of peace, or the sickness under which man labours, as being at war with his constitution. These antitheses are used to indicate that in the same way God will strengthen Cyrus and weaken the king of Babylon.
 
 footnotes:
 ¹ The evil seems sometimes to be something real, to which the verb to create might well be applied, as e.g. war, illness. But I. E. explains that these evils are but a certain relation of existing beings to each other; and finds the verb to decree or to command to be more applicable to them than the verb to create.
@@ -30112,7 +30112,7 @@ It is a figurative expression; the right hand is used in connection with the hea
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/48:13:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/48:13:4)
 
 
-וטעם **טפחה.**[כמו] אשר טפחתי ורביתי (איכה ב' כ"ב), ויש אומרים שמדד השמים בטפח, ומזה הכתוב למדו המפרשים כי השמים והארץ נבראו יחד לא זה קודם זה ודרך הפשט שאני עשיתים, ובעת שאקרא אליהם למלאות חפצי, יעמדו שניהם לפני כעבדים, וכמוהו למשפטיך עמדו היום (תהלים קי"ט צ"א) כי איך יקרא השם לאשר איננו:
+וטעם **טפחה.** [כמו] אשר טפחתי ורביתי (איכה ב' כ"ב), ויש אומרים שמדד השמים בטפח, ומזה הכתוב למדו המפרשים כי השמים והארץ נבראו יחד לא זה קודם זה ודרך הפשט שאני עשיתים, ובעת שאקרא אליהם למלאות חפצי, יעמדו שניהם לפני כעבדים, וכמוהו למשפטיך עמדו היום (תהלים קי"ט צ"א) כי איך יקרא השם לאשר איננו:
 
 
 טפחה *Hath put round,*¹⁹¹⁹ Comp. טפחתי I have swaddled (Lam. 2:22). Others explain it: Hath measured with the handbreadth יעמדו יחדיו —.(טֶפַח) *They stand up together.* From this phrase some of the commentators derive their opinion, that heaven and earth were created simultaneously, not consecutively.²⁰ The literal meaning, however, is: I have made them, and when I call them to do My will and desire they stand both before Me like servants; comp. למשפטיך עמדו they stand up²¹ according to Thy ordinances (Ps. 119:91). For else²² how should God call them, when not yet existing.
@@ -32797,7 +32797,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/52:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/52:14:3)
 
 
-וטעם **כן.** כאילו אמר היה כן.****כן משחת מאיש. והנה משחת תאר השם:
+וטעם **כן.** כאילו אמר היה כן. כן משחת מאיש. והנה משחת תאר השם:
 
 
 כן משחת מאיש מראהו *His visage is so marred more than any man*. Supply לאמר saying before this sentence.²³ משחת *Marred*. It is an adjective.
@@ -33563,7 +33563,7 @@ footnotes:
 וטעם **אל תחשוכי**, כמו אל תמנעי אותם, שיטו יריעות אהלך:
 
 
-אל תחשכי *Prevent*⁵*not*, the people from stretching forth the curtains of thy tent.
+אל תחשכי *Prevent*⁵ *not*, the people from stretching forth the curtains of thy tent.
 
 footnotes:
 ⁵ A. V., Spare not.
@@ -38016,7 +38016,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/62:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/62:1:1)
 
 
-**למען.**אלה דברי השם, ורבים אמרו שגם אלה דברי ישראל בגלות:
+**למען.** אלה דברי השם, ורבים אמרו שגם אלה דברי ישראל בגלות:
 
 
 *For Zion’s sake will I not*, etc. Thus Israel will speak, when in exile.
@@ -38399,7 +38399,7 @@ footnotes:
 **ואדרכם.** אף על פי שיראה שהוא לעתיד הוא סימן הזמן העומד:
 
 
-ואדרכם *And I trod them*.⁹⁹¹⁰sup9¹ The form of the verb seems to indicate the future, but in fact the imperfect is meant.
+ואדרכם *And I trod them*.⁹⁹(¹⁰sup)9¹ The form of the verb seems to indicate the future, but in fact the imperfect is meant.
 
 footnotes:
 ⁹ A. V., For I will tread them. And shall be sprinkled. And I will stain.
@@ -40880,7 +40880,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/66:24:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Isaiah/r/66:24:2)
 
 
-ומלת**לדראון** כמו גדוף, ויש אומרים שהם שתי מלות, ויפרשו ראון מגזרת הוי מראה ונגאלה [צפניה ג' א'], ומלת לדראון עולם (דניאל י"ב ב') יכחישם:
+ומלת **לדראון** כמו גדוף, ויש אומרים שהם שתי מלות, ויפרשו ראון מגזרת הוי מראה ונגאלה [צפניה ג' א'], ומלת לדראון עולם (דניאל י"ב ב') יכחישם:
 
 
 דראון *Abhorring*. According to some, it is composed of two words, די דאון much abhorring; as to דאון, comp. מוראה filthy (Zeph. 3:1); but this explanation is not admissible because of לדראון (Dan. 12:2).⁴⁶

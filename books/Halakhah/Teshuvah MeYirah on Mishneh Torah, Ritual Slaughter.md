@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/8:22:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/8:22:1)
 
 
-**נשאר**
-**בה כזית במקום מרה וכו' ויראה לי שהיא אסורה.** עיי"ש בכ"מ.
+**נשאר** 
+ **בה כזית במקום מרה וכו' ויראה לי שהיא אסורה.** עיי"ש בכ"מ.
 
 
 
@@ -42,6 +42,6 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/10:6:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Ritual%20Slaughter/r/10:6:1)
 
 
-**וכן**
-**גולגולת שנחבסה וכו' ויראה לי שאוסרין אותה.** עיי"ש בכ"מ.
+**וכן** 
+ **גולגולת שנחבסה וכו' ויראה לי שאוסרין אותה.** עיי"ש בכ"מ.
 

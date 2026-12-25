@@ -265,8 +265,8 @@ KARPAS
 
 *The participants wash their hands but do not say a blessing.*
 *A small quantity of radish, greens, or roots of parsley is dipped in salt water.*
-*Say the following over the karpas,
-with the intent to include the maror in the blessing:*
+*Say the following over the karpas,*
+*with the intent to include the maror in the blessing:*
 
 
 ###### Pesach Haggadah, Karpas 3
@@ -306,8 +306,8 @@ YAHATZ / SPLITTING
 
 
 *The middle matza is broken in two.*
-*The bigger portion is then hidden away to serve as the afikoman
-with which the meal is later concluded.*
+*The bigger portion is then hidden away to serve as the afikoman*
+*with which the meal is later concluded.*
 *The smaller portion is placed between the two whole matzot.*
 
 
@@ -336,9 +336,9 @@ MAGGID / TELLING
 מגלה את המצות, מגביה את הקערה ואומר בקול רם:
 
 
-*During the recital of this paragraph
-the seder plate is held up
-and the middle matza is displayed to the company.*
+*During the recital of this paragraph*
+*the seder plate is held up*
+*and the middle matza is displayed to the company.*
 
 
 ###### Pesach Haggadah, Magid, Ha Lachma Anya 3
@@ -374,8 +374,8 @@ next year we shall be free.
 מסיר את הקערה מעל השולחן. מוזגין כוס שני. הבן שואל:
 
 
-*The seder plate and the matzot are now covered and the second cup of wine is poured.
-The youngest child asks the following questions:*
+*The seder plate and the matzot are now covered and the second cup of wine is poured.*
+*The youngest child asks the following questions:*
 
 
 ###### Pesach Haggadah, Magid, Four Questions 2
@@ -1163,8 +1163,8 @@ and these are they –
 -----
 
 
-*A drop of wine is spilled from the cup as each plague, and each of the acronyms,
-Detzakh, Adash and Be’ahav, is mentioned:*
+*A drop of wine is spilled from the cup as each plague, and each of the acronyms,*
+*Detzakh, Adash and Be’ahav, is mentioned:*
 
 
 ###### Pesach Haggadah, Magid, The Ten Plagues 7
@@ -1904,8 +1904,8 @@ RAḤTZA / WASHING
 נוטלים את הידים ומברכים:
 
 
-*In preparation for the meal,
-all participants wash their hands and recite the blessing:*
+*In preparation for the meal,*
+*all participants wash their hands and recite the blessing:*
 
 
 ###### Pesach Haggadah, Rachtzah 3
@@ -1970,15 +1970,15 @@ who brings forth bread from the earth.
 
 
 *The lowermost matza is replaced.*
-*The leader recites the following blessing while holding
-the uppermost and middle matzot:*
+*The leader recites the following blessing while holding*
+*the uppermost and middle matzot:*
 בָּרוּךְ Blessed are You, LORD our God,
 King of the Universe,
 who has made us holy
 through His commandments,
 and has commanded us to eat matza.
-*A piece of the uppermost matza, together with a piece of the middle matza,
-is given to each member of the company.*
+*A piece of the uppermost matza, together with a piece of the middle matza,*
+*is given to each member of the company.*
 *Eat while reclining to the left.*
 
 
@@ -2043,8 +2043,8 @@ KOREKH / WRAPPING
 כל אחד מהמסבים לוקח כזית מן המצה השְלישית עם כזית מרור, כורכים יחד, אוכלים בהסבה ובלי ברכה. לפני אכלו אומר.
 
 
-*Bitter herbs are sandwiched between two pieces of matza
-taken from the lowermost matza.*
+*Bitter herbs are sandwiched between two pieces of matza*
+*taken from the lowermost matza.*
 
 
 ###### Pesach Haggadah, Korech 3
@@ -2122,9 +2122,9 @@ TZAFUN / HIDDEN
 אחר גמר הסעודה לוקח כל אחד מהמסבים כזית מהמצה שהייתה צפונה לאפיקומן ואוכל ממנה כזית בהסבה. וצריך לאוכלה קודם חצות הלילה.
 
 
-*At the end of the meal, the remaining piece
-of the middle matza which had been hidden earlier (the afikoman),
-is eaten.*
+*At the end of the meal, the remaining piece*
+*of the middle matza which had been hidden earlier (the afikoman),*
+*is eaten.*
 
 
 ###### Pesach Haggadah, Tzafun 3
@@ -2187,10 +2187,10 @@ May those who sowed in tears, reap in joy.
 May one who goes out weeping, carrying a bag of seed,
 come back with songs of joy, carrying his sheaves.
 *Some say:*
-תְּהִלַּת My mouth shall speak the praise of God, and all**
-creatures shall bless His holy name for ever and all time. We**
-will bless God now and for ever. Halleluya! Thank the LORD**
-for He is good: His loving-kindness is for ever. Who can tell**
+תְּהִלַּת My mouth shall speak the praise of God, and all
+creatures shall bless His holy name for ever and all time. We
+will bless God now and for ever. Halleluya! Thank the LORD
+for He is good: His loving-kindness is for ever. Who can tell
 of the LORD’S mighty acts and make all His praise be heard?
 
 
@@ -2553,7 +2553,7 @@ close to hand. Let not the Accuser hold sway over his deeds or ours, and
 may no thought of sin, iniquity or transgression enter him or us from
 now and for evermore.
 הָרַחֲמָן May the Compassionate One bless –
-*When eating at one's own table, say* *(include the words in parentheses that apply):*
+*When eating at one's own table, say (include the words in parentheses that apply):*
 me, (my wife / husband / my father, my teacher / my mother,
 my teacher / my children) and all that is mine,
 *A guest at someone elses table says (include the words in parentheses that apply):*
@@ -2924,7 +2924,7 @@ for from eternity to eternity You are God.
 הוֹדוּ לַייָ כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ. הוֹדוּ לֵאלֹהֵי הָאֱלֹהִים כִּי לְעוֹלָם חַסְדּוֹ. הוֹדוּ לַאֲדֹנֵי הָאֲדֹנִים כִּי לְעוֹלָם חַסְדּוֹ. לְעֹשֵׂה נִפְלָאוֹת גְדֹלוֹת לְבַדּוֹ כִּי לְעוֹלָם חַסְדּוֹ. לְעֹשֵׂה הַשָּׁמַיִם בִּתְבוּנָה כִּי לְעוֹלָם חַסְדּוֹ. לְרוֹקַע הָאָרֶץ עַל־הַמָּיִם כִּי לְעוֹלָם חַסְדּוֹ. לְעֹשֵׂה אוֹרִים גְּדֹלִים כִּי לְעוֹלָם חַסְדּוֹ. אֶת־הַשֶּׁמֶשׁ לְמֶמְשֶׁלֶת בַּיּוֹם כִּי לְעוֹלָם חַסְדּוֹ. אֶת־הַיָּרֵחַ וְכוֹכָבִים לְמֶמְשְׁלוֹת בַּלַּיְלָה כִּי לְעוֹלָם חַסְדּוֹ. לְמַכֵּה מִצְרַיִם בִּבְכוֹרֵיהֶם כִּי לְעוֹלָם חַסְדּוֹ. וַיּוֹצֵא יִשְׂרָאֵל מִתּוֹכָם כִּי לְעוֹלָם חַסְדּוֹ. בְּיָד חֲזָקָה וּבִזְרוֹעַ נְטוּיָה כִּי לְעוֹלָם חַסְדּוֹ. לְגֹזֵר־יַם סוּף לִגְזָרִים כִּי לְעוֹלָם חַסְדּוֹ. וְהֶעֱבִיר יִשְׂרָאֵל בְּתוֹכוֹ כִּי לְעוֹלָם חַסְדּוֹ. וְנִעֵר פַּרְעֹה וְחֵילוֹ בְיַם־סוּף כִּי לְעוֹלָם חַסְדּוֹ. לְמוֹלִיךְ עַמּוֹ בַּמִּדְבָּר כִּי לְעוֹלָם חַסְדּוֹ. לְמַכֵּה מְלָכִים גְּדֹלִים כִּי לְעוֹלָם חַסְדּוֹ. וַיַּהֲרֹג מְלָכִים אַדִּירִים כִּי לְעוֹלָם חַסְדּוֹ. לְסִיחוֹן מֶלֶךְ הָאֱמֹרִי כִּי לְעוֹלָם חַסְדּוֹ. וּלְעוֹג מֶלֶךְ הַבָּשָׁן כִּי לְעוֹלָם חַסְדּוֹ. וָנָתַן אַרְצָם לְנַחֲלָה כִּי לְעוֹלָם חַסְדּוֹ. נַחֲלָה לְיִשְׂרָאֵל עַבְדוֹ כִּי לְעוֹלָם חַסְדּוֹ. שֶׁבְּשִׁפְלֵנוּ זָכַר לָנוּ כִּי לְעוֹלָם חַסְדּוֹ. וַיִפְרְקֵנוּ מִצָּרֵינוּ כִּי לְעוֹלָם חַסְדּוֹ. נֹתֵן לֶחֶם לְכָל־בָּשָׂר כִּי לְעוֹלָם חַסְדּוֹ. הוֹדוּ לְאֵל הַשָּׁמַיִם כִּי לְעוֹלָם חַסְדּוֹ.
 
 
-הוֹדוּ Thank the LORD, for He is good, His loving-kindness is for ever.**
+הוֹדוּ Thank the LORD, for He is good, His loving-kindness is for ever.
 Thank the God of gods, His loving-kindness is for ever.
 Thank the LORD of lords, His loving-kindness is for ever.
 To the One who alone

@@ -26,7 +26,7 @@ Version (En): The Koren Jerusalem Bible (Segments: 105, License: CC-BY-NC)
 [https://torahapp.org/share/book/Micah/r/1:1](https://torahapp.org/share/book/Micah/r/1:1)
 
 
-דְּבַר־יְהֹוָ֣ה**׀** אֲשֶׁ֣ר הָיָ֗ה אֶל־מִיכָה֙ הַמֹּ֣רַשְׁתִּ֔י בִּימֵ֥י יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה אֲשֶׁר־חָזָ֥ה עַל־שֹׁמְר֖וֹן וִירֽוּשָׁלָֽ͏ִם׃
+דְּבַר־יְהֹוָ֣ה **׀** אֲשֶׁ֣ר הָיָ֗ה אֶל־מִיכָה֙ הַמֹּ֣רַשְׁתִּ֔י בִּימֵ֥י יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה אֲשֶׁר־חָזָ֥ה עַל־שֹׁמְר֖וֹן וִירֽוּשָׁלָֽ͏ִם׃
 
 
 The word of the Lord that came to Mikha the Morashtite in the days of Yotam, Aĥaz, Yeĥizqiyya, kings of Yehuda, which he saw concerning Shomeron and Yerushalayim.
@@ -192,7 +192,7 @@ Yet will I bring an impropriator upon thee, O inhabitant of Maresha: the glory o
 [https://torahapp.org/share/book/Micah/r/1:16](https://torahapp.org/share/book/Micah/r/1:16)
 
 
-קׇרְחִ֣י וָגֹ֔זִּי עַל־בְּנֵ֖י תַּעֲנוּגָ֑יִךְ הַרְחִ֤בִי קׇרְחָתֵךְ֙ כַּנֶּ֔שֶׁר כִּ֥י גָל֖וּ מִמֵּֽךְ׃{ס}
+קׇרְחִ֣י וָגֹ֔זִּי עַל־בְּנֵ֖י תַּעֲנוּגָ֑יִךְ הַרְחִ֤בִי קׇרְחָתֵךְ֙ כַּנֶּ֔שֶׁר כִּ֥י גָל֖וּ מִמֵּֽךְ׃ {ס}
 
 
 Make thyself bald, and crop thy hair for the children of thy delight; make a wide baldness on thy head like a vulture; for they are exiled from thee.
@@ -217,7 +217,7 @@ Woe to them that devise iniquity, and work evil upon their beds! when the mornin
 [https://torahapp.org/share/book/Micah/r/2:2](https://torahapp.org/share/book/Micah/r/2:2)
 
 
-וְחָמְד֤וּ שָׂדוֹת֙ וְגָזָ֔לוּ וּבָתִּ֖ים וְנָשָׂ֑אוּ וְעָֽשְׁקוּ֙ גֶּ֣בֶר וּבֵית֔וֹ וְאִ֖ישׁ וְנַחֲלָתֽוֹ׃{ס}
+וְחָמְד֤וּ שָׂדוֹת֙ וְגָזָ֔לוּ וּבָתִּ֖ים וְנָשָׂ֑אוּ וְעָֽשְׁקוּ֙ גֶּ֣בֶר וּבֵית֔וֹ וְאִ֖ישׁ וְנַחֲלָתֽוֹ׃ {ס}
 
 
 And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage.
@@ -338,7 +338,7 @@ I will surely assemble, O Ya῾aqov, all of thee; I will surely gather the remna
 [https://torahapp.org/share/book/Micah/r/2:13](https://torahapp.org/share/book/Micah/r/2:13)
 
 
-עָלָ֤ה הַפֹּרֵץ֙ לִפְנֵיהֶ֔ם פָּֽרְצוּ֙ וַֽיַּעֲבֹ֔רוּ שַׁ֖עַר וַיֵּ֣צְאוּ ב֑וֹ וַיַּעֲבֹ֤ר מַלְכָּם֙ לִפְנֵיהֶ֔ם וַיהֹוָ֖ה בְּרֹאשָֽׁם׃{פ}
+עָלָ֤ה הַפֹּרֵץ֙ לִפְנֵיהֶ֔ם פָּֽרְצוּ֙ וַֽיַּעֲבֹ֔רוּ שַׁ֖עַר וַיֵּ֣צְאוּ ב֑וֹ וַיַּעֲבֹ֤ר מַלְכָּם֙ לִפְנֵיהֶ֔ם וַיהֹוָ֖ה בְּרֹאשָֽׁם׃ {פ}
 
 
 The breaker is come up before them: they have broken in, and have passed through the gate, and are gone out by it: and their king passes on before them, and the Lord at the head of them.
@@ -385,7 +385,7 @@ who also eat the flesh of my people, and flay their skin from off them; and brea
 [https://torahapp.org/share/book/Micah/r/3:4](https://torahapp.org/share/book/Micah/r/3:4)
 
 
-אָ֚ז יִזְעֲק֣וּ אֶל־יְהֹוָ֔ה וְלֹ֥א יַעֲנֶ֖ה אוֹתָ֑ם וְיַסְתֵּ֨ר פָּנָ֤יו מֵהֶם֙ בָּעֵ֣ת הַהִ֔יא כַּאֲשֶׁ֥ר הֵרֵ֖עוּ מַעַלְלֵיהֶֽם׃{פ}
+אָ֚ז יִזְעֲק֣וּ אֶל־יְהֹוָ֔ה וְלֹ֥א יַעֲנֶ֖ה אוֹתָ֑ם וְיַסְתֵּ֨ר פָּנָ֤יו מֵהֶם֙ בָּעֵ֣ת הַהִ֔יא כַּאֲשֶׁ֥ר הֵרֵ֖עוּ מַעַלְלֵיהֶֽם׃ {פ}
 
 
 Then shall they cry to the Lord, but he will not answer them: he will even hide his face from them at that time, because they have behaved themselves ill in their doings.
@@ -429,7 +429,7 @@ Then shall the seers be put to shame, and the magicians confounded: yea, they sh
 [https://torahapp.org/share/book/Micah/r/3:8](https://torahapp.org/share/book/Micah/r/3:8)
 
 
-וְאוּלָ֗ם אָנֹכִ֞י מָלֵ֤אתִי כֹ֙חַ֙ אֶת־ר֣וּחַ יְהֹוָ֔ה וּמִשְׁפָּ֖ט וּגְבוּרָ֑ה לְהַגִּ֤יד לְיַֽעֲקֹב֙ פִּשְׁע֔וֹ וּלְיִשְׂרָאֵ֖ל חַטָּאתֽוֹ׃{פ}
+וְאוּלָ֗ם אָנֹכִ֞י מָלֵ֤אתִי כֹ֙חַ֙ אֶת־ר֣וּחַ יְהֹוָ֔ה וּמִשְׁפָּ֖ט וּגְבוּרָ֑ה לְהַגִּ֤יד לְיַֽעֲקֹב֙ פִּשְׁע֔וֹ וּלְיִשְׂרָאֵ֖ל חַטָּאתֽוֹ׃ {פ}
 
 
 But truly I am full of power by the spirit of the Lord, and of judgment, and of might, to declare to Ya῾aqov his transgression, and to Yisra᾽el his sin.
@@ -462,7 +462,7 @@ that build up Żiyyon with blood, and Yerushalayim with iniquity.
 [https://torahapp.org/share/book/Micah/r/3:11](https://torahapp.org/share/book/Micah/r/3:11)
 
 
-רָאשֶׁ֣יהָ**׀** בְּשֹׁ֣חַד יִשְׁפֹּ֗טוּ וְכֹהֲנֶ֙יהָ֙ בִּמְחִ֣יר יוֹר֔וּ וּנְבִיאֶ֖יהָ בְּכֶ֣סֶף יִקְסֹ֑מוּ וְעַל־יְהֹוָה֙ יִשָּׁעֵ֣נוּ לֵאמֹ֔ר הֲל֤וֹא יְהֹוָה֙ בְּקִרְבֵּ֔נוּ לֹֽא־תָב֥וֹא עָלֵ֖ינוּ רָעָֽה׃
+רָאשֶׁ֣יהָ **׀** בְּשֹׁ֣חַד יִשְׁפֹּ֗טוּ וְכֹהֲנֶ֙יהָ֙ בִּמְחִ֣יר יוֹר֔וּ וּנְבִיאֶ֖יהָ בְּכֶ֣סֶף יִקְסֹ֑מוּ וְעַל־יְהֹוָה֙ יִשָּׁעֵ֣נוּ לֵאמֹ֔ר הֲל֤וֹא יְהֹוָה֙ בְּקִרְבֵּ֔נוּ לֹֽא־תָב֥וֹא עָלֵ֖ינוּ רָעָֽה׃
 
 
 The heads thereof judge for reward, and the priest thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the Lord, and say, Is not the Lord among us? no evil can come upon us.
@@ -473,7 +473,7 @@ The heads thereof judge for reward, and the priest thereof teach for hire, and t
 [https://torahapp.org/share/book/Micah/r/3:12](https://torahapp.org/share/book/Micah/r/3:12)
 
 
-לָכֵן֙ בִּגְלַלְכֶ֔ם צִיּ֖וֹן שָׂדֶ֣ה תֵֽחָרֵ֑שׁ וִירוּשָׁלַ֙͏ִם֙ עִיִּ֣ין תִּֽהְיֶ֔ה וְהַ֥ר הַבַּ֖יִת לְבָמ֥וֹת יָֽעַר׃{פ}
+לָכֵן֙ בִּגְלַלְכֶ֔ם צִיּ֖וֹן שָׂדֶ֣ה תֵֽחָרֵ֑שׁ וִירוּשָׁלַ֙͏ִם֙ עִיִּ֣ין תִּֽהְיֶ֔ה וְהַ֥ר הַבַּ֖יִת לְבָמ֥וֹת יָֽעַר׃ {פ}
 
 
 Therefore shall Żiyyon for your sake be ploughed like a field, and Yerushalayim shall become heaps of rubble, and the mountain of the house like the high places of the forest.
@@ -487,7 +487,7 @@ Therefore shall Żiyyon for your sake be ploughed like a field, and Yerushalayim
 [https://torahapp.org/share/book/Micah/r/4:1](https://torahapp.org/share/book/Micah/r/4:1)
 
 
-וְהָיָ֣ה**׀** בְּאַחֲרִ֣ית הַיָּמִ֗ים יִ֠הְיֶ֠ה הַ֣ר בֵּית־יְהֹוָ֤ה נָכוֹן֙ בְּרֹ֣אשׁ הֶהָרִ֔ים וְנִשָּׂ֥א ה֖וּא מִגְּבָע֑וֹת וְנָהֲר֥וּ עָלָ֖יו עַמִּֽים׃
+וְהָיָ֣ה **׀** בְּאַחֲרִ֣ית הַיָּמִ֗ים יִ֠הְיֶ֠ה הַ֣ר בֵּית־יְהֹוָ֤ה נָכוֹן֙ בְּרֹ֣אשׁ הֶהָרִ֔ים וְנִשָּׂ֥א ה֖וּא מִגְּבָע֑וֹת וְנָהֲר֥וּ עָלָ֖יו עַמִּֽים׃
 
 
 But in the last days it shall come to pass, that the mountain of the house of the Lord shall be established on the top of the mountains, and it shall be exalted above the hills; and peoples shall stream towards it.
@@ -498,7 +498,7 @@ But in the last days it shall come to pass, that the mountain of the house of th
 [https://torahapp.org/share/book/Micah/r/4:2](https://torahapp.org/share/book/Micah/r/4:2)
 
 
-וְֽהָלְכ֞וּ גּוֹיִ֣ם רַבִּ֗ים וְאָֽמְרוּ֙ לְכ֣וּ**׀** וְנַעֲלֶ֣ה אֶל־הַר־יְהֹוָ֗ה וְאֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב וְיוֹרֵ֙נוּ֙ מִדְּרָכָ֔יו וְנֵלְכָ֖ה בְּאֹֽרְחֹתָ֑יו כִּ֤י מִצִּיּוֹן֙ תֵּצֵ֣א תוֹרָ֔ה וּדְבַר־יְהֹוָ֖ה מִירוּשָׁלָֽ͏ִם׃
+וְֽהָלְכ֞וּ גּוֹיִ֣ם רַבִּ֗ים וְאָֽמְרוּ֙ לְכ֣וּ **׀** וְנַעֲלֶ֣ה אֶל־הַר־יְהֹוָ֗ה וְאֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב וְיוֹרֵ֙נוּ֙ מִדְּרָכָ֔יו וְנֵלְכָ֖ה בְּאֹֽרְחֹתָ֑יו כִּ֤י מִצִּיּוֹן֙ תֵּצֵ֣א תוֹרָ֔ה וּדְבַר־יְהֹוָ֖ה מִירוּשָׁלָֽ͏ִם׃
 
 
 And many nations shall come, and say, Come, and let us go up to the mountain of the Lord, and to the house of the God of Ya῾aqov; and he will teach us of his ways, and we will walk in his paths: for Tora shall go forth from Żiyyon, and the word of the Lord from Yerushalayim.
@@ -531,7 +531,7 @@ But they shall sit every man under his vine and under his fig tree; and none sha
 [https://torahapp.org/share/book/Micah/r/4:5](https://torahapp.org/share/book/Micah/r/4:5)
 
 
-כִּ֚י כׇּל־הָ֣עַמִּ֔ים יֵלְכ֕וּ אִ֖ישׁ בְּשֵׁ֣ם אֱלֹהָ֑יו וַאֲנַ֗חְנוּ נֵלֵ֛ךְ בְּשֵׁם־יְהֹוָ֥ה אֱלֹהֵ֖ינוּ לְעוֹלָ֥ם וָעֶֽד׃{פ}
+כִּ֚י כׇּל־הָ֣עַמִּ֔ים יֵלְכ֕וּ אִ֖ישׁ בְּשֵׁ֣ם אֱלֹהָ֑יו וַאֲנַ֗חְנוּ נֵלֵ֛ךְ בְּשֵׁם־יְהֹוָ֥ה אֱלֹהֵ֖ינוּ לְעוֹלָ֥ם וָעֶֽד׃ {פ}
 
 
 For let all people walk everyone in the name of his god, and we will walk in the name of the Lord our God for ever and ever.
@@ -553,7 +553,7 @@ In that day, says the Lord, I will assemble her that limps, and I will gather he
 [https://torahapp.org/share/book/Micah/r/4:7](https://torahapp.org/share/book/Micah/r/4:7)
 
 
-וְשַׂמְתִּ֤י אֶת־הַצֹּֽלֵעָה֙ לִשְׁאֵרִ֔ית וְהַנַּהֲלָאָ֖ה לְג֣וֹי עָצ֑וּם וּמָלַ֨ךְ יְהֹוָ֤ה עֲלֵיהֶם֙ בְּהַ֣ר צִיּ֔וֹן מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃{פ}
+וְשַׂמְתִּ֤י אֶת־הַצֹּֽלֵעָה֙ לִשְׁאֵרִ֔ית וְהַנַּהֲלָאָ֖ה לְג֣וֹי עָצ֑וּם וּמָלַ֨ךְ יְהֹוָ֤ה עֲלֵיהֶם֙ בְּהַ֣ר צִיּ֔וֹן מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃ {פ}
 
 
 and I will make her that limped a remnant, and her that was cast far off a strong nation: and the Lord shall reign over them in mount Żiyyon, from henceforth, and forever.
@@ -630,7 +630,7 @@ Arise and thresh, O daughter of Żiyyon: for I will make thy horn iron, and I wi
 [https://torahapp.org/share/book/Micah/r/4:14](https://torahapp.org/share/book/Micah/r/4:14)
 
 
-עַתָּה֙ תִּתְגֹּדְדִ֣י בַת־גְּד֔וּד מָצ֖וֹר שָׂ֣ם עָלֵ֑ינוּ בַּשֵּׁ֙בֶט֙ יַכּ֣וּ עַֽל־הַלְּחִ֔י אֵ֖ת שֹׁפֵ֥ט יִשְׂרָאֵֽל׃{ס}
+עַתָּה֙ תִּתְגֹּדְדִ֣י בַת־גְּד֔וּד מָצ֖וֹר שָׂ֣ם עָלֵ֑ינוּ בַּשֵּׁ֙בֶט֙ יַכּ֣וּ עַֽל־הַלְּחִ֔י אֵ֖ת שֹׁפֵ֥ט יִשְׂרָאֵֽל׃ {ס}
 
 
 Now gash thyself, O daughter of troops: he has laid siege against us: they shall smite the judge of Yisra᾽el with a rod upon the cheek.
@@ -677,7 +677,7 @@ And he shall stand and feed his flock in the strength of the Lord, in the majest
 [https://torahapp.org/share/book/Micah/r/5:4](https://torahapp.org/share/book/Micah/r/5:4)
 
 
-וְהָיָ֥ה זֶ֖ה שָׁל֑וֹם אַשּׁ֣וּר**׀** כִּֽי־יָב֣וֹא בְאַרְצֵ֗נוּ וְכִ֤י יִדְרֹךְ֙ בְּאַרְמְנוֹתֵ֔ינוּ וַהֲקֵמֹ֤נוּ עָלָיו֙ שִׁבְעָ֣ה רֹעִ֔ים וּשְׁמֹנָ֖ה נְסִיכֵ֥י אָדָֽם׃
+וְהָיָ֥ה זֶ֖ה שָׁל֑וֹם אַשּׁ֣וּר **׀** כִּֽי־יָב֣וֹא בְאַרְצֵ֗נוּ וְכִ֤י יִדְרֹךְ֙ בְּאַרְמְנוֹתֵ֔ינוּ וַהֲקֵמֹ֤נוּ עָלָיו֙ שִׁבְעָ֣ה רֹעִ֔ים וּשְׁמֹנָ֖ה נְסִיכֵ֥י אָדָֽם׃
 
 
 And this shall be peace; when Ashshur shall come into our land, and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight princes of men.
@@ -688,7 +688,7 @@ And this shall be peace; when Ashshur shall come into our land, and when he shal
 [https://torahapp.org/share/book/Micah/r/5:5](https://torahapp.org/share/book/Micah/r/5:5)
 
 
-וְרָע֞וּ אֶת־אֶ֤רֶץ אַשּׁוּר֙ בַּחֶ֔רֶב וְאֶת־אֶ֥רֶץ נִמְרֹ֖ד בִּפְתָחֶ֑יהָ וְהִצִּיל֙ מֵֽאַשּׁ֔וּר כִּֽי־יָב֣וֹא בְאַרְצֵ֔נוּ וְכִ֥י יִדְרֹ֖ךְ בִּגְבוּלֵֽנוּ׃{פ}
+וְרָע֞וּ אֶת־אֶ֤רֶץ אַשּׁוּר֙ בַּחֶ֔רֶב וְאֶת־אֶ֥רֶץ נִמְרֹ֖ד בִּפְתָחֶ֑יהָ וְהִצִּיל֙ מֵֽאַשּׁ֔וּר כִּֽי־יָב֣וֹא בְאַרְצֵ֔נוּ וְכִ֥י יִדְרֹ֖ךְ בִּגְבוּלֵֽנוּ׃ {פ}
 
 
 And they shall graze the land of Ashshur with the sword, and the land of Nimrod with the keen blade: thus shall he deliver us from Ashshur, when he comes to our land, and when he treads within our border.
@@ -699,7 +699,7 @@ And they shall graze the land of Ashshur with the sword, and the land of Nimrod 
 [https://torahapp.org/share/book/Micah/r/5:6](https://torahapp.org/share/book/Micah/r/5:6)
 
 
-וְהָיָ֣ה**׀** שְׁאֵרִ֣ית יַעֲקֹ֗ב בְּקֶ֙רֶב֙ עַמִּ֣ים רַבִּ֔ים כְּטַל֙ מֵאֵ֣ת יְהֹוָ֔ה כִּרְבִיבִ֖ים עֲלֵי־עֵ֑שֶׂב אֲשֶׁ֤ר לֹֽא־יְקַוֶּה֙ לְאִ֔ישׁ וְלֹ֥א יְיַחֵ֖ל לִבְנֵ֥י אָדָֽם׃{פ}
+וְהָיָ֣ה **׀** שְׁאֵרִ֣ית יַעֲקֹ֗ב בְּקֶ֙רֶב֙ עַמִּ֣ים רַבִּ֔ים כְּטַל֙ מֵאֵ֣ת יְהֹוָ֔ה כִּרְבִיבִ֖ים עֲלֵי־עֵ֑שֶׂב אֲשֶׁ֤ר לֹֽא־יְקַוֶּה֙ לְאִ֔ישׁ וְלֹ֥א יְיַחֵ֖ל לִבְנֵ֥י אָדָֽם׃ {פ}
 
 
 And the remnant of Ya῾aqov shall be in the midst of many peoples like dew from the Lord, like the showers upon the grass, that tarries not for man, nor waits for the sons of men.
@@ -787,7 +787,7 @@ And I will pluck up thy Asherim out of the midst of thee: and I will destroy thy
 [https://torahapp.org/share/book/Micah/r/5:14](https://torahapp.org/share/book/Micah/r/5:14)
 
 
-וְעָשִׂ֜יתִי בְּאַ֧ף וּבְחֵמָ֛ה נָקָ֖ם אֶת־הַגּוֹיִ֑ם אֲשֶׁ֖ר לֹ֥א שָׁמֵֽעוּ׃{פ}
+וְעָשִׂ֜יתִי בְּאַ֧ף וּבְחֵמָ֛ה נָקָ֖ם אֶת־הַגּוֹיִ֑ם אֲשֶׁ֖ר לֹ֥א שָׁמֵֽעוּ׃ {פ}
 
 
 And I will execute vengeance in anger and fury upon the nations, such as they have not heard.
@@ -879,7 +879,7 @@ will the Lord be pleased with thousands of rams, or with ten thousands of rivers
 [https://torahapp.org/share/book/Micah/r/6:8](https://torahapp.org/share/book/Micah/r/6:8)
 
 
-הִגִּ֥יד לְךָ֛ אָדָ֖ם מַה־טּ֑וֹב וּמָֽה־יְהֹוָ֞ה דּוֹרֵ֣שׁ מִמְּךָ֗ כִּ֣י אִם־עֲשׂ֤וֹת מִשְׁפָּט֙ וְאַ֣הֲבַת חֶ֔סֶד וְהַצְנֵ֥עַ לֶ֖כֶת עִם־אֱלֹהֶֽיךָ׃{ס}
+הִגִּ֥יד לְךָ֛ אָדָ֖ם מַה־טּ֑וֹב וּמָֽה־יְהֹוָ֞ה דּוֹרֵ֣שׁ מִמְּךָ֗ כִּ֣י אִם־עֲשׂ֤וֹת מִשְׁפָּט֙ וְאַ֣הֲבַת חֶ֔סֶד וְהַצְנֵ֥עַ לֶ֖כֶת עִם־אֱלֹהֶֽיךָ׃ {ס}
 
 
 He has told thee, O man, what is good; and what does the Lord require of thee, but to do justly, and to love true loyalty, and to walk humbly with thy God?
@@ -967,7 +967,7 @@ Thou shalt sow, but thou shalt not reap; thou shalt tread the olives, but thou s
 [https://torahapp.org/share/book/Micah/r/6:16](https://torahapp.org/share/book/Micah/r/6:16)
 
 
-וְיִשְׁתַּמֵּ֞ר חֻקּ֣וֹת עׇמְרִ֗י וְכֹל֙ מַעֲשֵׂ֣ה בֵית־אַחְאָ֔ב וַתֵּלְכ֖וּ בְּמֹעֲצוֹתָ֑ם לְמַ֩עַן֩ תִּתִּ֨י אֹתְךָ֜ לְשַׁמָּ֗ה וְיֹשְׁבֶ֙יהָ֙ לִשְׁרֵקָ֔ה וְחֶרְפַּ֥ת עַמִּ֖י תִּשָּֽׂאוּ׃{פ}
+וְיִשְׁתַּמֵּ֞ר חֻקּ֣וֹת עׇמְרִ֗י וְכֹל֙ מַעֲשֵׂ֣ה בֵית־אַחְאָ֔ב וַתֵּלְכ֖וּ בְּמֹעֲצוֹתָ֑ם לְמַ֩עַן֩ תִּתִּ֨י אֹתְךָ֜ לְשַׁמָּ֗ה וְיֹשְׁבֶ֙יהָ֙ לִשְׁרֵקָ֔ה וְחֶרְפַּ֥ת עַמִּ֖י תִּשָּֽׂאוּ׃ {פ}
 
 
 For the statutes of ῾Omri are kept, and all the deeds of the house of Aĥ᾽av, and you walked in their counsels; that I should make thee a desolation, and the inhabitants thereof a hissing: therefore you shall bear the reproach of my people.
@@ -1058,7 +1058,7 @@ Therefore I will look to the Lord; I will wait for the God of my salvation: my G
 [https://torahapp.org/share/book/Micah/r/7:8](https://torahapp.org/share/book/Micah/r/7:8)
 
 
-אַֽל־תִּשְׂמְחִ֤י אֹיַ֙בְתִּי֙ לִ֔י כִּ֥י נָפַ֖לְתִּי קָ֑מְתִּי כִּֽי־אֵשֵׁ֣ב בַּחֹ֔שֶׁךְ יְהֹוָ֖ה א֥וֹר לִֽי׃{פ}
+אַֽל־תִּשְׂמְחִ֤י אֹיַ֙בְתִּי֙ לִ֔י כִּ֥י נָפַ֖לְתִּי קָ֑מְתִּי כִּֽי־אֵשֵׁ֣ב בַּחֹ֔שֶׁךְ יְהֹוָ֖ה א֥וֹר לִֽי׃ {פ}
 
 
 Rejoice not against me, O my enemy: when I fall, I shall arise; when I sit in darkness, the Lord shall be a light to me.
@@ -1113,7 +1113,7 @@ But there shall be a day when they shall come to thee from Ashshur, and from the
 [https://torahapp.org/share/book/Micah/r/7:13](https://torahapp.org/share/book/Micah/r/7:13)
 
 
-וְהָיְתָ֥ה הָאָ֛רֶץ לִשְׁמָמָ֖ה עַל־יֹשְׁבֶ֑יהָ מִפְּרִ֖י מַעַלְלֵיהֶֽם׃{פ}
+וְהָיְתָ֥ה הָאָ֛רֶץ לִשְׁמָמָ֖ה עַל־יֹשְׁבֶ֑יהָ מִפְּרִ֖י מַעַלְלֵיהֶֽם׃ {פ}
 
 
 And the land shall be desolate because of them that dwell in it, for the fruit of their doings.

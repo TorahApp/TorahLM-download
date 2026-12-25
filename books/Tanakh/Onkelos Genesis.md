@@ -3703,7 +3703,7 @@ Avram lived in the land of Canaan; and Lot lived in the cities of the Plain, set
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/13:13](https://torahapp.org/share/book/Onkelos%20Genesis/r/13:13)
 
 
-וֶאֱנָשִׁין (ס"א וַאֲנָשֵׁי) דִּסְדוֹם בִּישִׁין **בְּמָמוֹנְהוֹן** וְחַיָּבִין **בִּגְוִיָּתְהוֹן** **קֳדָם** יְיָ לַחֲדָא:
+וֶאֱנָשִׁין (ס"א וַאֲנָשֵׁי) דִּסְדוֹם בִּישִׁין **בְּמָמוֹנְהוֹן** וְחַיָּבִין **בִּגְוִיָּתְהוֹן קֳדָם** יְיָ לַחֲדָא:
 
 
 The people of Sedom were wicked [*with their property*] and sinful [*with their bodies*] towards [*before*] Adonoy, exceedingly.
@@ -4405,7 +4405,7 @@ He will be a wild, uncivilized man [*rebel against people*]. His hand [will be] 
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/16:13](https://torahapp.org/share/book/Onkelos%20Genesis/r/16:13)
 
 
-**וְצַלִּיאַת** בִּשְׁמָא דַיְיָ דְּמִתְמַלֵּל עִמַּהּ **אֲמַרַת** אַתְּ הוּא אֱלָהָא דְחָזֵי **כֹלָּא אֲרֵי אֲמַרַת**הַבְרַם הָכָא (נ"י הַאַף אֲנָא) **שָׁרֵתִי חָזְיָא בָּתַר דְּאִתְגְּלִי לִי**:
+**וְצַלִּיאַת** בִּשְׁמָא דַיְיָ דְּמִתְמַלֵּל עִמַּהּ **אֲמַרַת** אַתְּ הוּא אֱלָהָא דְחָזֵי **כֹלָּא אֲרֵי אֲמַרַת** הַבְרַם הָכָא (נ"י הַאַף אֲנָא) **שָׁרֵתִי חָזְיָא בָּתַר דְּאִתְגְּלִי לִי**:
 
 
 She called [*She prayed in*] the Name Adonoy Who had spoken to her: [*She said*] You are Almighty Who sees [*everything*], for she said: Have I also seen here [a vestige] after my having seen? [*Have I also began to see here [a vestige] after it was revealed to me?*]
@@ -6439,7 +6439,7 @@ The sons of Cheis replied to Avraham saying to him,
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/23:6](https://torahapp.org/share/book/Onkelos%20Genesis/r/23:6)
 
 
-**קַבֵּל** מִנָּנָא רִבּוֹנָ**נָא** **רַב קֳדָם יְיָ** אַתְּ בֵּינָנָא בִּשְׁפַר קִבְרָנָא קְבַר יָת מִיתָךְ אֶנַּשׁ מִנָּנָא יָת קִבְרֵיהּ לָא יִמְנַע מִנָּךְ מִלְּמִקְבַּר מִיתָךְ:
+**קַבֵּל** מִנָּנָא רִבּוֹנָ**נָא רַב קֳדָם יְיָ** אַתְּ בֵּינָנָא בִּשְׁפַר קִבְרָנָא קְבַר יָת מִיתָךְ אֶנַּשׁ מִנָּנָא יָת קִבְרֵיהּ לָא יִמְנַע מִנָּךְ מִלְּמִקְבַּר מִיתָךְ:
 
 
 Hear [**Accept**] us my [**our**] master, you are a prince of God [**you are respected before God**] in our midst. Bury your dead in the choicest of our grave sites. No man among us will deny his grave site from you to bury your dead.
@@ -8486,7 +8486,7 @@ When Eisov heard his father’s words, he wailed a most loud and bitter cry, and
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/27:35](https://torahapp.org/share/book/Onkelos%20Genesis/r/27:35)
 
 
-וַאֲמַר עַל אָחוּךְ בְּ**חָכְמְתָא** **וְקַבִּיל** בִּרְכְּתָךְ:
+וַאֲמַר עַל אָחוּךְ בְּ**חָכְמְתָא וְקַבִּיל** בִּרְכְּתָךְ:
 
 
 [Yitzchok] said, Your brother came with cunning [**wisdom**] and he took [**received**] your blessing.
@@ -11370,7 +11370,7 @@ Elohim said to him. Your name is Yaakov. No longer will your name be Yaakov, but
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/35:11](https://torahapp.org/share/book/Onkelos%20Genesis/r/35:11)
 
 
-וַאֲמַר לֵיהּ יְיָ אֲנָא אֵל שַׁדַּי פּוּשׁ וּסְגֵי עַם **וְכִנְשַׁת שִׁבְטִין** יְהֵא מִנָּךְ וּמַלְכִין **דְּשַׁלִּיטִין בְּעַמְמַיָּא** **מִנָּךְ יִפְּקוּן**:
+וַאֲמַר לֵיהּ יְיָ אֲנָא אֵל שַׁדַּי פּוּשׁ וּסְגֵי עַם **וְכִנְשַׁת שִׁבְטִין** יְהֵא מִנָּךְ וּמַלְכִין **דְּשַׁלִּיטִין בְּעַמְמַיָּא מִנָּךְ יִפְּקוּן**:
 
 
 Elohim said to him, I am Almighty Shaddai. Be fruitful and increase, a nation and a community of nations [**an assembly of tribes**] will come from you, and kings [**who rule over nations**] will come out of your loins [**descend from you**].
@@ -11956,7 +11956,7 @@ Yovav died, and he was succeeded as king by Chusham from the land of the Teimani
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/36:35](https://torahapp.org/share/book/Onkelos%20Genesis/r/36:35)
 
 
-וּמִית חֻשָׁם וּמְלַךְ תְּחוֹתוֹהִי הֲדַד בַּר בְּדַד **דִּקְטִיל** **יָת מִדְיָנָאֵי** בְּחַקְלָא דְמוֹאָב וְשׁוּם קַרְתֵּיהּ עֲוִית:
+וּמִית חֻשָׁם וּמְלַךְ תְּחוֹתוֹהִי הֲדַד בַּר בְּדַד **דִּקְטִיל יָת מִדְיָנָאֵי** בְּחַקְלָא דְמוֹאָב וְשׁוּם קַרְתֵּיהּ עֲוִית:
 
 
 Chusham died, and he was succeeded as king by Hadad, son of Bedad, who attacked [**killed**] Midian [**the Midianites**] in the field of Moav, and the name of his city was Avis.
@@ -16370,7 +16370,7 @@ Yisrael said to Yoseif, Behold I am dying. [**The Word of**] Elohim will be with
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/48:22](https://torahapp.org/share/book/Onkelos%20Genesis/r/48:22)
 
 
-וַאֲנָא יְהָבִית לָךְ חוּלַק חַד יַתִּיר עַל אַחָיךְ דִּי נְסֵיבִית מִידָא דֶאֱמוֹרָאָה **בִּצְלוֹתִי** **וּבְבָעוּתִי**:
+וַאֲנָא יְהָבִית לָךְ חוּלַק חַד יַתִּיר עַל אַחָיךְ דִּי נְסֵיבִית מִידָא דֶאֱמוֹרָאָה **בִּצְלוֹתִי וּבְבָעוּתִי**:
 
 
 I have given you one share more than your brothers, which I took from the hand of the Amorite with my sword [**prayer**] and with my bow [**plea**].

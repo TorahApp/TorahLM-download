@@ -845,15 +845,7 @@ Version (He): Friedberg Edition (Segments: 86, License: unknown)
 [https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Hiring/r/13:4:2](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Hiring/r/13:4:2)
 
 
-******בגירסתנו איתא בהדיא:
-
-
-###### Lechem Mishneh on Mishneh Torah, Hiring 13:4:3
-
-[https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Hiring/r/13:4:3](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Hiring/r/13:4:3)
-
-
-****
+**בגירסתנו איתא בהדיא:
 
 
 ###### Lechem Mishneh on Mishneh Torah, Hiring 13:4:4

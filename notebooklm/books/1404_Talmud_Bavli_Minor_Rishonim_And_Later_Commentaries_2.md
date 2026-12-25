@@ -2923,7 +2923,7 @@ Chapter Two focuses on those instances where improper intent with regard to one 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/14](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/14)
 
 
-**פרק שלישי**״הקומץ רבה״ — דן בנושאים שונים, תחילתו באופנים בהם אין מחשבה פסולה פוסלת את המנחה, באופנים שונים בהם מנחה יכולה להיפסל, בעיכוב של חלקי המנחה זה את זה, ואגב כך דנים בדברים שונים, בהלכה שהעדר אחד מחלקיהם הריהו מעכב (פוסל) את הכל. ובהרחבה דנה הגמרא בדיני מזוזה ותפילין.
+**פרק שלישי** ״הקומץ רבה״ — דן בנושאים שונים, תחילתו באופנים בהם אין מחשבה פסולה פוסלת את המנחה, באופנים שונים בהם מנחה יכולה להיפסל, בעיכוב של חלקי המנחה זה את זה, ואגב כך דנים בדברים שונים, בהלכה שהעדר אחד מחלקיהם הריהו מעכב (פוסל) את הכל. ובהרחבה דנה הגמרא בדיני מזוזה ותפילין.
 
 
 Chapter Three deals with multiple topics. The beginning of the chapter mentions those instances where improper intent with regard to a meal offering does not disqualify it. The chapter also discusses the parts of meal offerings that are indispensable to the whole, i.e., their absence or invalidation disqualifies the entire offering. In line with this last topic, the *mishnayot* cite various instances where the individual parts of an item are indispensable. It is in this context that the Gemara expands upon the *halakhot* of *mezuza* and phylacteries.
@@ -2945,7 +2945,7 @@ Chapter Four lists various items whose individual parts are not indispensable to
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/16](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/16)
 
 
-**פרק חמישי**״כל המנחות באות מצה״ — עוסק בכללי עשיית המנחות ופרטיהן.
+**פרק חמישי** ״כל המנחות באות מצה״ — עוסק בכללי עשיית המנחות ופרטיהן.
 
 
 Chapter Five describes the methods of preparation of the various types of meal offerings.
@@ -2956,7 +2956,7 @@ Chapter Five describes the methods of preparation of the various types of meal o
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/17](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/17)
 
 
-**פרק ששי**״רבי ישמעאל״ — עוסק בעיקר בדיני העומר, דרכי קצירתו התקנתו והקרבתו, ובהיתר התבואה החדשה (״חדש״) לאחר הבאת העומר, ובמקצת גם בדיני שתי הלחם הבאים בעצרת. ולצורך הענין בהוכחות שזמן הקרבת העומר הוא כדברי חכמים ביום שלאחר חג ראשון של פסח.
+**פרק ששי** ״רבי ישמעאל״ — עוסק בעיקר בדיני העומר, דרכי קצירתו התקנתו והקרבתו, ובהיתר התבואה החדשה (״חדש״) לאחר הבאת העומר, ובמקצת גם בדיני שתי הלחם הבאים בעצרת. ולצורך הענין בהוכחות שזמן הקרבת העומר הוא כדברי חכמים ביום שלאחר חג ראשון של פסח.
 
 
 Chapter Six extensively analyzes the halakhot pertaining to the omer meal offering. The chapter discusses the proper manner of harvesting and preparing the grain used for the omer as well as the permissibility of consuming the new crop after the sacrifice of the omer meal offering. The Gemara also cites many of the Sages' proofs that the omer must be sacrificed on the sixteenth of Nisan. Some halakhot relating to the two loaves of bread sacrificed from the new crop on Shavuot are examined as well.
@@ -2967,7 +2967,7 @@ Chapter Six extensively analyzes the halakhot pertaining to the omer meal offeri
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/18](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/18)
 
 
-**פרק שביעי**״אלו מנחות נקמצות״ — ממשיך את הדיון בכללי עשיית המנחות שונות.
+**פרק שביעי** ״אלו מנחות נקמצות״ — ממשיך את הדיון בכללי עשיית המנחות שונות.
 
 
 Chapter Seven continues the discussion with regard to the preparation and sacrifice of the various meal offerings.
@@ -2989,7 +2989,7 @@ Chapter Eight addresses the various halakhot of the thanks offering. The topics 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/20](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/20)
 
 
-**פרק תשיעי**״כל קרבנות הצבור״ — עוסק בעיקר במקומות המובחרים שמהם מביאים מנחות, שמן ויין למזבח, ובדרכים שבהם נוטלים מכל מקום רק את המובחר ביותר.
+**פרק תשיעי** ״כל קרבנות הצבור״ — עוסק בעיקר במקומות המובחרים שמהם מביאים מנחות, שמן ויין למזבח, ובדרכים שבהם נוטלים מכל מקום רק את המובחר ביותר.
 
 
 Chapter Nine describes the optimal locations from which grain should be harvested for use in communal meal offerings, as well as the locations producing the best oil and wine. The methods for producing the best crop are also listed here, as well as those instances in which only the very finest produce would be used for an offering.
@@ -3000,7 +3000,7 @@ Chapter Nine describes the optimal locations from which grain should be harveste
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/21](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/21)
 
 
-**פרק עשירי**״שתי מדות״ — דן בנושאים שונים, בכלי המדה ודרכי המדידה, באחריותם של מספקי הזבחים והמנחות, וכן במקצת דיני סמיכת הקרבנות.
+**פרק עשירי** ״שתי מדות״ — דן בנושאים שונים, בכלי המדה ודרכי המדידה, באחריותם של מספקי הזבחים והמנחות, וכן במקצת דיני סמיכת הקרבנות.
 
 
 Chapter Ten addresses many topics, including which vessels were used for measuring and the manner of taking proper measurements, the responsibility of those providing the materials for offerings, and some of the halakhot of the requirement to place one's hands upon an offering before its slaughter.
@@ -3022,7 +3022,7 @@ Chapter Eleven discusses in part the two loaves of bread that were prepared from
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/23](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Menachot,_Introduction%20to%20Menachot/r/23)
 
 
-**פרק שנים עשר**״המנחות והנסכים״ — דן בפדיון קדשים מכל הסוגים, ובעיקר בדיני הקדשת המנחות.
+**פרק שנים עשר** ״המנחות והנסכים״ — דן בפדיון קדשים מכל הסוגים, ובעיקר בדיני הקדשת המנחות.
 
 
 Chapter Twelve presents as its central topic the halakhot pertaining to the redemption of all items of sanctity, and the details of the consecration of meal offerings.
@@ -7656,7 +7656,7 @@ The tractate contains nine chapters in total, each of which deals primarily with
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/19](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/19)
 
 
-**פרק ראשון**״הלוקח עובר חמורו״ — עוסק בדיני ״פטר חמור״, מה הם בכורות החמורים החייבים בפדיון ואלה פטורים מפדיון.
+**פרק ראשון** ״הלוקח עובר חמורו״ — עוסק בדיני ״פטר חמור״, מה הם בכורות החמורים החייבים בפדיון ואלה פטורים מפדיון.
 
 
 Chapter One discusses the halakhot of a firstborn donkey, such as which donkeys are subject to having their offspring counted as a firstborn, and which are not.
@@ -7667,7 +7667,7 @@ Chapter One discusses the halakhot of a firstborn donkey, such as which donkeys 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/20](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/20)
 
 
-**פרק שני**״הלוקח עובר פרתו״ — דן בבירור הלכתי דומה לגבי בכור בהמה טהורה.
+**פרק שני** ״הלוקח עובר פרתו״ — דן בבירור הלכתי דומה לגבי בכור בהמה טהורה.
 
 
 Chapter Two discusses similar issues with regard to the male firstborn of a kosher animal.
@@ -7678,7 +7678,7 @@ Chapter Two discusses similar issues with regard to the male firstborn of a kosh
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/21](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/21)
 
 
-**פרק שלישי**״הלוקח בהמה״ — עוסק בעיקר במקרה שבו נולד ולד לבהמה טהורה ואין ידוע בודאות אם הוא בכור, וכן באיסור הגיזה של הבכור.
+**פרק שלישי** ״הלוקח בהמה״ — עוסק בעיקר במקרה שבו נולד ולד לבהמה טהורה ואין ידוע בודאות אם הוא בכור, וכן באיסור הגיזה של הבכור.
 
 
 Chapter Three primarily discusses the halakha in situations where a kosher animal gives birth but it is not known with certainty whether or not the offspring is a firstborn, as well as the prohibition against shearing a firstborn animal.
@@ -7689,7 +7689,7 @@ Chapter Three primarily discusses the halakha in situations where a kosher anima
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/22](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/22)
 
 
-**פרק רביעי**״עד כמה״ — דן בעיקר בהעברת הבכור מבעליו הישראלים לרשות הכהן, באופנים בהם מתירים לכהן לשחוט את הבכור כשנפל בו מום, ובכלל זה דיני החשודים על דבר איסור.
+**פרק רביעי** ״עד כמה״ — דן בעיקר בהעברת הבכור מבעליו הישראלים לרשות הכהן, באופנים בהם מתירים לכהן לשחוט את הבכור כשנפל בו מום, ובכלל זה דיני החשודים על דבר איסור.
 
 
 Chapter Four discusses the transfer of a firstborn kosher animal from its Israelite owner to the priest, as well as the ways in which it is permitted for the priest to slaughter the animal when a blemish develops. In this chapter, the halakhot of those individuals who are suspected of violating a prohibition are also discussed.
@@ -7700,7 +7700,7 @@ Chapter Four discusses the transfer of a firstborn kosher animal from its Israel
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/23](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/23)
 
 
-**פרק חמישי**״כל פסולי המוקדשין״ — מהווה המשך לפרק הרביעי, ועוסק באופנים בהם יש חשש או ידיעה על הטלת מום במתכוון בבכור, ובמקרים של שחיטת בכור שלא על פי מומחה.
+**פרק חמישי** ״כל פסולי המוקדשין״ — מהווה המשך לפרק הרביעי, ועוסק באופנים בהם יש חשש או ידיעה על הטלת מום במתכוון בבכור, ובמקרים של שחיטת בכור שלא על פי מומחה.
 
 
 Chapter Five is a continuation of Chapter Four, and addresses situations where there is suspicion or knowledge that a blemish was intentionally caused to a firstborn animal, as well as situations where a firstborn animal was slaughtered without supervision by an expert in the halakhot of blemishes.
@@ -7711,7 +7711,7 @@ Chapter Five is a continuation of Chapter Four, and addresses situations where t
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/24](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/24)
 
 
-**פרק ששי**״על אלו מומין״ — מונה את המומים השונים שיש בבהמות הפוסלים אותן מהקרבה, ומתירים את הבכור בשחיטה מחוץ למקדש.
+**פרק ששי** ״על אלו מומין״ — מונה את המומים השונים שיש בבהמות הפוסלים אותן מהקרבה, ומתירים את הבכור בשחיטה מחוץ למקדש.
 
 
 Chapter Six lists the various blemishes that disqualify an animal from being sacrificed upon the altar and permit a firstborn animal to be slaughtered outside the Temple.
@@ -7722,7 +7722,7 @@ Chapter Six lists the various blemishes that disqualify an animal from being sac
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/25](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/25)
 
 
-**פרק שביעי**״מומין אלו״ — עוסק במומים שבבני אדם, הפוסלים את הכהן מלעבוד במקדש.
+**פרק שביעי** ״מומין אלו״ — עוסק במומים שבבני אדם, הפוסלים את הכהן מלעבוד במקדש.
 
 
 Chapter Seven discusses blemishes found in humans that disqualify a priest from performing the Temple service.
@@ -7744,7 +7744,7 @@ Chapter Eight discusses and defines the two types of human firstborns: A firstbo
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/27](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Bekhorot,_Introduction%20to%20Bekhorot/r/27)
 
 
-**פרק תשיעי**״מעשר בהמה״ - מקיף כמעט את כל הדינים של מעשר בהמה.
+**פרק תשיעי** ״מעשר בהמה״ - מקיף כמעט את כל הדינים של מעשר בהמה.
 
 
 Finally, Chapter Nine surveys all of the halakhot related to the mitzva of animal tithe.
@@ -9718,7 +9718,7 @@ Chapter Four details the halakhot of valuations, particularly the issue of deter
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/21](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/21)
 
 
-**פרק חמישי**״האומר משקלי עלי״ — דן בדרכי האומדן והשומה בנדרי ההקדש, ובאופני גבייתם.
+**פרק חמישי** ״האומר משקלי עלי״ — דן בדרכי האומדן והשומה בנדרי ההקדש, ובאופני גבייתם.
 
 
 Chapter Five considers vows of consecration and the method of the collection of these obligations.
@@ -9740,7 +9740,7 @@ Chapter Six explicates the method of evaluating and collecting land as payment o
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/23](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/23)
 
 
-**פרק שביעי**״אין מקדישין״ — דן במקדיש שדה אחוזה ובפדיונה.
+**פרק שביעי** ״אין מקדישין״ — דן במקדיש שדה אחוזה ובפדיונה.
 
 
 Chapter Seven focuses on the consecration of an ancestral field and its redemption.
@@ -9751,7 +9751,7 @@ Chapter Seven focuses on the consecration of an ancestral field and its redempti
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/24](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Arakhin,_Introduction%20to%20Arakhin/r/24)
 
 
-**פרק שמיני**״המקדיש את שדהו״ — דן בפדיון שדה מידי ההקדש שלא בשעת היובל, וכן בדיני חרמים.
+**פרק שמיני** ״המקדיש את שדהו״ — דן בפדיון שדה מידי ההקדש שלא בשעת היובל, וכן בדיני חרמים.
 
 
 Chapter Eight addresses the redemption of a consecrated field during the periods when the Jubilee Year is not in effect. It also discusses the halakhot of dedications.
@@ -13062,7 +13062,7 @@ Tractate Karetot consists of six chapters.
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/29](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/29)
 
 
-**פרק ראשון**״שלשים ושש״ — עוסק בעבירות עליהן מביאים קרבן חטאת קבועה, ובחטאת היולדת.
+**פרק ראשון** ״שלשים ושש״ — עוסק בעבירות עליהן מביאים קרבן חטאת קבועה, ובחטאת היולדת.
 
 
 Chapter One discusses those transgressions for the unwitting violation of which one must bring a fixed sin offering, and the sin offering of a woman after childbirth.
@@ -13073,7 +13073,7 @@ Chapter One discusses those transgressions for the unwitting violation of which 
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/30](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/30)
 
 
-**פרק שני**״ארבעה מחוסרי כפרה״ — עוסק בשאר קרבנות החטאת לסוגיהם, ובענין שפחה חרופה.
+**פרק שני** ״ארבעה מחוסרי כפרה״ — עוסק בשאר קרבנות החטאת לסוגיהם, ובענין שפחה חרופה.
 
 
 Chapter Two discusses other types of sin offerings, and the guilt offering of an espoused Canaanite maidservant.
@@ -13084,7 +13084,7 @@ Chapter Two discusses other types of sin offerings, and the guilt offering of an
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/31](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/31)
 
 
-**פרק שלישי**״אמרו לו״ — עוסק בידיעה המביאה לחיוב חטאת, וכיצד מביא אדם יותר מחטאת אחת.
+**פרק שלישי** ״אמרו לו״ — עוסק בידיעה המביאה לחיוב חטאת, וכיצד מביא אדם יותר מחטאת אחת.
 
 
 Chapter Three analyzes those cases where informing an individual that he has sinned leads to his liability to bring a sin offering, and in what circumstances a person is obligated to bring more than one sin offering.
@@ -13106,7 +13106,7 @@ Chapter Four focuses on the type of uncertainty for which one must bring a provi
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/33](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/33)
 
 
-**פרק חמישי**״דם שחיטה״ — עוסק בעיקרו באיסור דם.
+**פרק חמישי** ״דם שחיטה״ — עוסק בעיקרו באיסור דם.
 
 
 Chapter Five examines the prohibition against consuming blood.
@@ -13117,7 +13117,7 @@ Chapter Five examines the prohibition against consuming blood.
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/34](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Keritot/r/34)
 
 
-**פרק שישי**״המביא אשם״ — חוזר לדון בענייני אשם תלוי, על מה הוא בא, ובדיני קרבן עולה ויורד.
+**פרק שישי** ״המביא אשם״ — חוזר לדון בענייני אשם תלוי, על מה הוא בא, ובדיני קרבן עולה ויורד.
 
 
 Chapter Six returns to the matter of the provisional guilt offering in order to clarify when it is brought, and it also analyzes the halakhot of the sliding-scale offering.
@@ -13156,7 +13156,7 @@ Chapter Six returns to the matter of the provisional guilt offering in order to 
 **וַיְדַבֵּר יְהֹוָה אֶל־מֹשֶׁה לֵּאמֹֽר׃ וְאַתָּה קַח־לְךָ בְּשָׂמִים רֹאשׁ מׇר־דְּרוֹר חֲמֵשׁ מֵאוֹת וְקִנְּמׇן־בֶּשֶׂם מַחֲצִיתוֹ חֲמִשִּׁים וּמָאתָיִם וּקְנֵה־בֹשֶׂם חֲמִשִּׁים וּמָאתָֽיִם׃ וְקִדָּה חֲמֵשׁ מֵאוֹת בְּשֶׁקֶל הַקֹּדֶשׁ וְשֶׁמֶן זַיִת הִֽין׃ וְעָשִׂיתָ אֹתוֹ שֶׁמֶן מִשְׁחַת־קֹדֶשׁ רֹקַח מִרְקַחַת מַעֲשֵׂה רֹקֵחַ שֶׁמֶן מִשְׁחַת־קֹדֶשׁ יִהְיֶֽה׃** (שמות ל, כב-כה)
 
 
-Moreover the Lord spoke to Moshe, saying, Take thou also to thee the best spices, of pure myrrh five hundred shekels, and of sweet cinnamon half so much, two hundred and fifty shekels, and of sweet calamus two hundred and fifty shekels, and of cassia five hundred shekels, after the shekel of the sanctuary, and of olive oil a hin: and thou shalt make it an oil of holy ointment, an ointment compounded after the art of the perfumer: it shall be a holy anointing oil. (Exodus 30:22-25)<i/>
+Moreover the Lord spoke to Moshe, saying, Take thou also to thee the best spices, of pure myrrh five hundred shekels, and of sweet cinnamon half so much, two hundred and fifty shekels, and of sweet calamus two hundred and fifty shekels, and of cassia five hundred shekels, after the shekel of the sanctuary, and of olive oil a hin: and thou shalt make it an oil of holy ointment, an ointment compounded after the art of the perfumer: it shall be a holy anointing oil. (Exodus 30:22-25)
 
 
 ###### Introductions to the Babylonian Talmud, Keritot, Introduction to Perek I 4
@@ -13175,7 +13175,7 @@ Moreover the Lord spoke to Moshe, saying, Take thou also to thee the best spices
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Perek%20I/r/5](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Keritot,_Introduction%20to%20Perek%20I/r/5)
 
 
-**וַיְדַבֵּר יְהֹוָה אֶל־מֹשֶׁה לֵּאמֹֽר׃ דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר וְטָֽמְאָה שִׁבְעַת יָמִים כִּימֵי נִדַּת דְּוֺתָהּ תִּטְמָֽא׃ וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עׇרְלָתֽוֹ׃ וּשְׁלֹשִׁים יוֹם וּשְׁלֹשֶׁת יָמִים תֵּשֵׁב בִּדְמֵי טׇהֳרָהֿ בְּכׇל־קֹדֶשׁ לֹֽא־תִגָּע וְאֶל־הַמִּקְדָּשׁ לֹא תָבֹא עַד־מְלֹאת יְמֵי טׇהֳרָֽהּ׃ וְאִם־נְקֵבָה תֵלֵד וְטָמְאָה שְׁבֻעַיִם כְּנִדָּתָהּ וְשִׁשִּׁים יוֹם וְשֵׁשֶׁת יָמִים תֵּשֵׁב עַל־דְּמֵי טׇהֳרָֽהֿ׃ וּבִמְלֹאת ׀ יְמֵי טׇהֳרָהּ לְבֵן אוֹ לְבַת תָּבִיא כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְעֹלָה וּבֶן־יוֹנָה אוֹ־תֹר לְחַטָּאת אֶל־פֶּתַח אֹֽהֶל־מוֹעֵד אֶל־הַכֹּהֵֽן׃ וְהִקְרִיבוֹ לִפְנֵי יְהֹוָה וְכִפֶּר עָלֶיהָ וְטָהֲרָהֿ מִמְּקֹר דָּמֶיהָ זֹאת תּוֹרַת הַיֹּלֶדֶת לַזָּכָר אוֹ לַנְּקֵבָֽה׃ וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה וְלָקְחָה שְׁתֵּֽי־תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה אֶחָד לְעֹלָה וְאֶחָד לְחַטָּאת וְכִפֶּר עָלֶיהָ הַכֹּהֵן וְטָהֵֽרָה׃** (ויקרא יב, א-ח)
+**וַיְדַבֵּר יְהֹוָה אֶל־מֹשֶׁה לֵּאמֹֽר׃ דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר וְטָֽמְאָה שִׁבְעַת יָמִים כִּימֵי נִדַּת דְּוֺתָהּ תִּטְמָֽא׃ וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עׇרְלָתֽוֹ׃ וּשְׁלֹשִׁים יוֹם וּשְׁלֹשֶׁת יָמִים תֵּשֵׁב בִּדְמֵי טׇהֳרָהֿ בְּכׇל־קֹדֶשׁ לֹֽא־תִגָּע וְאֶל־הַמִּקְדָּשׁ לֹא תָבֹא עַד־מְלֹאת יְמֵי טׇהֳרָֽהּ׃ וְאִם־נְקֵבָה תֵלֵד וְטָמְאָה שְׁבֻעַיִם כְּנִדָּתָהּ וְשִׁשִּׁים יוֹם וְשֵׁשֶׁת יָמִים תֵּשֵׁב עַל־דְּמֵי טׇהֳרָֽהֿ׃ וּבִמְלֹאת ׀ יְמֵי טׇהֳרָהּ לְבֵן אוֹ לְבַת תָּבִיא כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְעֹלָה וּבֶן־יוֹנָה אוֹ־תֹר לְחַטָּאת אֶל־פֶּתַח אֹֽהֶל־מוֹעֵד אֶל־הַכֹּהֵֽן׃ וְהִקְרִיבוֹ לִפְנֵי יְהֹוָה וְכִפֶּר עָלֶיהָ וְטָהֲרָהֿ מִמְּקֹר דָּמֶיהָ זֹאת תּוֹרַת הַיֹּלֶדֶת לַזָּכָר אוֹ לַנְּקֵבָֽה׃ וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה וְלָקְחָה שְׁתֵּֽי־תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה אֶחָד לְעֹלָה וְאֶחָד לְחַטָּאת וְכִפֶּר עָלֶיהָ הַכֹּהֵן וְטָהֵֽרָה׃**  (ויקרא יב, א-ח)
 
 
 *And the Lord spoke to Moshe saying, Speak to the children of Yisra᾽el, saying, If a woman have conceived seed, and born a man child: then she shall be unclean seven days; as in the days of her menstrual sickness shall she be unclean. And on the eighth day the flesh of his foreskin shall be circumcised. And she shall then continue in the blood of her purifying for thirty three days: she shall touch no hallowed thing, nor come in to the sanctuary, until the days of her purifying are fulfilled. But if she bear a female child, then she shall be unclean two weeks, as in her menstruation: and she shall continue in the blood of her purifying for sixty six days. And when the days of her purifying are fulfilled, for a son or for a daughter, she shall bring a lamb of the first year for a burnt offering, and a young pigeon, or a turtledove, for a sin offering, to the door of the Tent of Meeting, to the priest: who shall offer it before the Lord, and make atonement for her; and she shall be cleansed from the issue of her blood. This is the Tora for her that has born a male or a female. And if she be not able to bring a lamb, then she shall bring two turtledoves, or two young pigeons; the one for the burnt offering, and the other for a sin offering: and the priest shall make atonement for her, and she shall be clean.* (Leviticus 12:1-8)
@@ -14419,7 +14419,7 @@ This tractate consists of six chapters, each of which focuses on a specific topi
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/10](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/10)
 
 
-**פרק ראשון**״קדשי קדשים״ — עוסק בדין המעילה בקדשי המזבח, קדשי קדשים וקדשים קלים, מתי מועלים בהם ומתי לא.
+**פרק ראשון** ״קדשי קדשים״ — עוסק בדין המעילה בקדשי המזבח, קדשי קדשים וקדשים קלים, מתי מועלים בהם ומתי לא.
 
 
 Chapter One examines the question of when offerings of the most sacred order and offerings of lesser sanctity are and are not subject to the halakhot of misuse.
@@ -14463,7 +14463,7 @@ Chapter Four deals primarily with the issue of different items combining to form
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/14](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/14)
 
 
-**פרק חמישי**״הנהנה מן ההקדש״ — מברר את עיקרי מעשה המעילה, בהנאה מן ההקדש, בפגם ההקדש, ובהוצאת הדבר מרשות ההקדש לרשות חולין.
+**פרק חמישי** ״הנהנה מן ההקדש״ — מברר את עיקרי מעשה המעילה, בהנאה מן ההקדש, בפגם ההקדש, ובהוצאת הדבר מרשות ההקדש לרשות חולין.
 
 
 Chapter Five discusses the definition of the basic acts of misuse: Deriving benefit from consecrated property, degradation of consecrated property, and removing the property from the domain of the Temple treasury to that of an ordinary person.
@@ -14474,7 +14474,7 @@ Chapter Five discusses the definition of the basic acts of misuse: Deriving bene
 [https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/15](https://torahapp.org/share/book/Introductions%20to%20the%20Babylonian%20Talmud/s/Meilah,_Introduction%20to%20Meilah/r/15)
 
 
-**פרק ששי**״השליח שעשה״ — דן ברובו בחיוב המעילה באופנים שונים הנעשים שלא על ידי הבעלים, אלא על ידי שלוחיו או המחזיקים בפקדונו.
+**פרק ששי** ״השליח שעשה״ — דן ברובו בחיוב המעילה באופנים שונים הנעשים שלא על ידי הבעלים, אלא על ידי שלוחיו או המחזיקים בפקדונו.
 
 
 Chapter Six deals with cases of misuse where the prohibition is not violated directly by the owners, but by their agents or those in possession of the property as a deposit.
@@ -25294,7 +25294,7 @@ Version (He): Perush ha-halachot masekhet berakhot, Jerusalem 2007 (Segments: 70
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/s/Introduction/r/1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/s/Introduction/r/1)
 
 
-**אמר המחבר:**מן הידוע אצל כל מבין עם תלמיד, שתורתנו כלה תסוב על אופן הקבלה, והרי המסורות סביב לה, וכל חכם לב על פי הקבלה ישפוט, סמוכה לעד לעולם יתד היא שלא תמוט, והיא שעמדה לנו כל הימים, ולא מסרנו הכתוב אלא לחכמים, ואדון הנביאים ומבחר הנבראים קבל אותה על פה בסיני, ואמרו ז"ל [גיטין ס, ב] דברים שבעל פה אי אתה רשאי לאמרן בכתב, והיה זה כדי שלא תפול המחלוקת, וכאשר נתמעטו הלבבות וארכו הגליות ונבהלו המחשבות כתב רבנו הקדוש המשנה, להיות הדת נתונה, שילמדו אותה סדורה, ותהיה בפי הכל שגורה, וגם עליה יצאו עסקים, סברות רבות ודקדוקים, נבנה עליה התלמוד הבבלי שהם מים עמוקים, דברים נעלמים וארוכים, עד שקראוהו החכמים מחשכים, ורוב הרוצים להיכנס ימצאו דלתיו נעולות, זולתי ליחידים בדורות סגולות, וכתבו עליו ספרים אין קץ ולהג יגיעת בשר, חומה גבוהה דלתים ובריח ומגדל עוז נבצר, והתלמידים יעפים יצאו דחופים, תחלוש דעתן מרוב המשא והמתן.
+**אמר המחבר:** מן הידוע אצל כל מבין עם תלמיד, שתורתנו כלה תסוב על אופן הקבלה, והרי המסורות סביב לה, וכל חכם לב על פי הקבלה ישפוט, סמוכה לעד לעולם יתד היא שלא תמוט, והיא שעמדה לנו כל הימים, ולא מסרנו הכתוב אלא לחכמים, ואדון הנביאים ומבחר הנבראים קבל אותה על פה בסיני, ואמרו ז"ל [גיטין ס, ב] דברים שבעל פה אי אתה רשאי לאמרן בכתב, והיה זה כדי שלא תפול המחלוקת, וכאשר נתמעטו הלבבות וארכו הגליות ונבהלו המחשבות כתב רבנו הקדוש המשנה, להיות הדת נתונה, שילמדו אותה סדורה, ותהיה בפי הכל שגורה, וגם עליה יצאו עסקים, סברות רבות ודקדוקים, נבנה עליה התלמוד הבבלי שהם מים עמוקים, דברים נעלמים וארוכים, עד שקראוהו החכמים מחשכים, ורוב הרוצים להיכנס ימצאו דלתיו נעולות, זולתי ליחידים בדורות סגולות, וכתבו עליו ספרים אין קץ ולהג יגיעת בשר, חומה גבוהה דלתים ובריח ומגדל עוז נבצר, והתלמידים יעפים יצאו דחופים, תחלוש דעתן מרוב המשא והמתן.
 
 
 ###### Chiddushei HaRa'ah on Berakhot, Introduction 2
@@ -25302,7 +25302,7 @@ Version (He): Perush ha-halachot masekhet berakhot, Jerusalem 2007 (Segments: 70
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/s/Introduction/r/2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/s/Introduction/r/2)
 
 
-ואני בראותי כי היגיעה רבה, והגמרא סוגרת ומסוגרת אין יוצא ואין בא חברתי ספר קראתיו **נזר הקודש**על דרך הגמרא, ובררתי מדברי רבותי שיטה אחת ברורה, בכל הספר הזה לקחתי שיטה אחת מיוחדת, ולא טרחתי לדחות סברא נפסדת.
+ואני בראותי כי היגיעה רבה, והגמרא סוגרת ומסוגרת אין יוצא ואין בא חברתי ספר קראתיו **נזר הקודש** על דרך הגמרא, ובררתי מדברי רבותי שיטה אחת ברורה, בכל הספר הזה לקחתי שיטה אחת מיוחדת, ולא טרחתי לדחות סברא נפסדת.
 
 
 ###### Chiddushei HaRa'ah on Berakhot, Introduction 3
@@ -25760,7 +25760,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/9a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/9a:3)
 
 
-ורבינו ז"ל כתב **הנהו כולהו הילכתא נינהו, מיהו הא דאמר רבן גמליאל וההיא דאמר רבי שמעון בן יוחאי עד שיעלה עמוד השחר בדיעבד הוא, ואפילו עבד הכין במזיד וקרא אחר חצות קודם שיעלה עמוד השחר נפיק ידי חובתיה ואע"פ שאינו רשאי לעשות כן דתניא**[ד, ב]**חכמים עשו חיזוק לדבריהם,** פי' ואמרו עד חצות²⁴, **כדי שלא יהא אדם בא מן השדה בערב ויאמר אלך לביתי אוכל קימעא ואשתה קימעא ואישן קימעא ואחר כך אקרא קרית שמע ואתפלל ואם הטיבתו שינה נמצא ישן כל הלילה אלא אדם בא מן השדה בערב ילך לבית הכנסת אם היה רגיל לקרות קורא לשנות שונה ואחר כך קורא קרית שמע ומתפלל וכל העובר על דברי חכמים** כלומר שלא קרא עד חצות ובמזיד **חייב מיתה, והא דרבי שמעון בן יוחאי דאמר פעמים שאדם קורא קרית שמע של ערבית קודם הנץ החמה דוקא בשעת הדחק כגון מי שהיה שכור או חולה²⁵ אבל אם עשה כן במזיד או בפשיעה לא יצא ידי חובתו דאמרינן כי אתא רב יצחק בר יוסף אמר הא דרבי אחא לאו בפירוש איתמר אלא מכללא איתמר דההוא זוגא דרבנן דאשתכור בהלולא דבריה דרבי יהושע בן לוי ולא קרו קרית שמע אתו לקמיה דרבי יהושע בן לוי אמר להו כדאי רבי שמעון בן יוחאי לסמוך עליו בשעת הדחק, וכן הא דרבי שמעון בן יוחאי דאמר פעמים שאדם קורא קרית שמע של שחרית לאחר שיעלה עמוד השחר בדיעבד הוא או בשעת הדחק כגון מי שהיה משכים לצאת לדרך וכיוצא בו אבל לכתחלה לא²⁶** זה כתב רבינו ז"ל. ואיני מבין דבריו במה שכתב דההיא דרבן גמליאל בדיעבד דודאי רבן גמליאל ורבנן בלכתחלה פליגי ורבן גמליאל אפילו בלכתחלה שרי והלכה כרבן גמליאל דאפילו לכתחלה עד שיעלה עמוד השחר²⁷.
+ורבינו ז"ל כתב **הנהו כולהו הילכתא נינהו, מיהו הא דאמר רבן גמליאל וההיא דאמר רבי שמעון בן יוחאי עד שיעלה עמוד השחר בדיעבד הוא, ואפילו עבד הכין במזיד וקרא אחר חצות קודם שיעלה עמוד השחר נפיק ידי חובתיה ואע"פ שאינו רשאי לעשות כן דתניא** [ד, ב] **חכמים עשו חיזוק לדבריהם,** פי' ואמרו עד חצות²⁴, **כדי שלא יהא אדם בא מן השדה בערב ויאמר אלך לביתי אוכל קימעא ואשתה קימעא ואישן קימעא ואחר כך אקרא קרית שמע ואתפלל ואם הטיבתו שינה נמצא ישן כל הלילה אלא אדם בא מן השדה בערב ילך לבית הכנסת אם היה רגיל לקרות קורא לשנות שונה ואחר כך קורא קרית שמע ומתפלל וכל העובר על דברי חכמים** כלומר שלא קרא עד חצות ובמזיד **חייב מיתה, והא דרבי שמעון בן יוחאי דאמר פעמים שאדם קורא קרית שמע של ערבית קודם הנץ החמה דוקא בשעת הדחק כגון מי שהיה שכור או חולה²⁵ אבל אם עשה כן במזיד או בפשיעה לא יצא ידי חובתו דאמרינן כי אתא רב יצחק בר יוסף אמר הא דרבי אחא לאו בפירוש איתמר אלא מכללא איתמר דההוא זוגא דרבנן דאשתכור בהלולא דבריה דרבי יהושע בן לוי ולא קרו קרית שמע אתו לקמיה דרבי יהושע בן לוי אמר להו כדאי רבי שמעון בן יוחאי לסמוך עליו בשעת הדחק, וכן הא דרבי שמעון בן יוחאי דאמר פעמים שאדם קורא קרית שמע של שחרית לאחר שיעלה עמוד השחר בדיעבד הוא או בשעת הדחק כגון מי שהיה משכים לצאת לדרך וכיוצא בו אבל לכתחלה לא²⁶** זה כתב רבינו ז"ל. ואיני מבין דבריו במה שכתב דההיא דרבן גמליאל בדיעבד דודאי רבן גמליאל ורבנן בלכתחלה פליגי ורבן גמליאל אפילו בלכתחלה שרי והלכה כרבן גמליאל דאפילו לכתחלה עד שיעלה עמוד השחר²⁷.
 
 footnotes:
 ²⁴ מבואר דרבינו מפרש הברייתא לענין לקרות לפני חצות וכ"ה בהמשך דבריו בפי' הברייתא, אכן בשאר ראשונים מבואר דהך ברייתא מילתא בפ"ע היא ואף לר"ג, דיש לו לקרותה בצה"כ ולא לאכול או לישן קודם שיקרא, מלבד במלחמות (ב, א) דמבואר כרבינו דלענין חצות איירי וכ"כ בשיטמ"ק ע"ש, ואמנם גם רבינו מודה דאסור לאכול לפני ק"ש כמבואר בדבריו לעיל ב, ב ולקמן יג, ב ולקמן כו, ב אבל אינו מברייתא זו אלא ממתני' דשבת ט, ב. וצ"ע לפ"ז מאי קאמר דיאמר אלך לביתי ואוכל קימעא וכו' הא אסור לאכול לפני ק"ש וצ"ל דלאו סעודת פת קאמר אלא אכילה קימעא בעלמא, ולפ"ז משמע דלישן קימעא מותר לרבינו לפני ק"ש. והנה רבינו הק' להלן על דברי הרי"ף שכתב דר"ג דיעבד קאמר דאילו לכתחלה הא תניא ד, ב חכמים עשו חיזוק וכו', ותמה רבינו דההיא לחכמים אבל לר"ג אף לכתחלה לית ליה סייג דחצות, וקושייתו לשיטתו דברייתא בחצות איירי ולפ"ז כונת הרי"ף דר"ג דיעבד איירי דלכתחלה קוראה לפני חצות, ושפיר הק' רבינו דזהו רק לחכמים, אבל לשאר ראשונים שפי' דברייתא באיסור אכילה ושינה לפני ק"ש איירי, כונת הרי"ף דלכתחלה צריך לקרותה מיד בצה"כ וכמו שביאר הרשב"א דהרי"ף מפרש דלא נאמר בזה רק איסור אכילה ושינה לפני ק"ש אלא דלכתחלה אסור לו להתעכב וקוראה בתחלת זמנה וכ"כ תר"י בריש פירקין, ולפ"ז כתבו תר"י דחכמים אסרו דיעבד ק"ש לאחר חצות ולא קיי"ל כותייהו אלא חצות לית לן כלל וצריך לקרותה מיד בתחלת זמנה לכתחלה, ובמלחמות מבואר דברייתא אחצות קאי אלא דסובר הרי"ף דאין פלוגתא כלל בין חכמים ור"ג דר"ג עיקר זמנה קאמר וחכמים אמרו סייג שיקרא קודם חצות, ועיין מש"כ בהערה 5, ולפי' המלחמות ורבינו נמצא דגם לענין תפלת ערבית נאמר דין חצות אבל לשאר ראשונים בק"ש בלבד נאמר ולא לענין ערבית (וע' פמ"ג סי' קח במ"ז סק"ג ובמ"ב שם סקט"ו), ועיין אבות דר"נ פ"ב ה"ח דמשמע כפי' רבינו והמלחמות דאחצות קאי, ומשמע שם דגם ר"ג מודה לזה ולא פליגי כלל וכמ"ש המלחמות. ועמ"ש בפ"ג הע' 60.
@@ -25788,7 +25788,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/9b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/9b:2)
 
 
-[גמ']**תניא רבי מאיר אומר כדי שיכיר בין זאב לכלב רבי עקיבא אומר כדי שיכיר בין חמור לערוד אחרים אומרים כדי שיראה את חבירו בריחוק ארבע אמות ויכירהו אמר רב הונא הלכה כאחרים אמר אביי לתפילין כאחרים.** פי' להניח תפלין כאחרים דהיינו משיכיר חבירו בריחוק ארבע אמות⁷⁰. **לקריאת שמע כותיקין דאמר רבי יוחנן ותיקין היו גומרין אותה עם הנץ החמה תניא נמי הכי ותיקין היו גומרין אותה עם הנץ החמה כדי שיסמוך גאולה לתפלה ונמצא מתפלל ביום אמר ר' זירא מאי קראה ייראוך עם שמש** פי' ייראוך דהיינו תפלה⁷¹ תהי עם שמש.**וכן הילכתא.**
+[גמ'] **תניא רבי מאיר אומר כדי שיכיר בין זאב לכלב רבי עקיבא אומר כדי שיכיר בין חמור לערוד אחרים אומרים כדי שיראה את חבירו בריחוק ארבע אמות ויכירהו אמר רב הונא הלכה כאחרים אמר אביי לתפילין כאחרים.** פי' להניח תפלין כאחרים דהיינו משיכיר חבירו בריחוק ארבע אמות⁷⁰. **לקריאת שמע כותיקין דאמר רבי יוחנן ותיקין היו גומרין אותה עם הנץ החמה תניא נמי הכי ותיקין היו גומרין אותה עם הנץ החמה כדי שיסמוך גאולה לתפלה ונמצא מתפלל ביום אמר ר' זירא מאי קראה ייראוך עם שמש** פי' ייראוך דהיינו תפלה⁷¹ תהי עם שמש. **וכן הילכתא.**
 
 footnotes:
 ⁷⁰ ע' הערה 73 הטעם לזה.
@@ -25892,7 +25892,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/11a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/11a:1)
 
 
-**תנו רבנן בית הלל אומרים יושבין וקורין עומדין וקורין מטין וקורין עוסקין במלאכתן וקורין.**כתב רבינו ז"ל **והני מילי בפרק שני אבל בפרק ראשון אינו עוסק במלאכתו כדבעינן למימר לקמן** [טז, א; רי"ף ט, א] עד כאן. פי' ולפנינו יתבאר בעזרת השם.
+**תנו רבנן בית הלל אומרים יושבין וקורין עומדין וקורין מטין וקורין עוסקין במלאכתן וקורין.** כתב רבינו ז"ל **והני מילי בפרק שני אבל בפרק ראשון אינו עוסק במלאכתו כדבעינן למימר לקמן** [טז, א; רי"ף ט, א] עד כאן. פי' ולפנינו יתבאר בעזרת השם.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 11a:2
@@ -26128,7 +26128,7 @@ footnotes:
 
 
 [רי"ף ז, א]
-**היה קורא בתורה,**פי' וקורא בפרשת שמע.**והגיע זמן המקרא,**פי' זמן קרית שמע.**אם כיון לבו יצא,**כלומר לצאת¹, יצא. **ואם לאו לא יצא**.
+**היה קורא בתורה,** פי' וקורא בפרשת שמע. **והגיע זמן המקרא,** פי' זמן קרית שמע. **אם כיון לבו יצא,** כלומר לצאת¹, יצא. **ואם לאו לא יצא**.
 
 footnotes:
 ¹ היינו לפום פשטא דמתניתין אבל בגמ' מסקינן למד"א מאצ"כ מאי אם כיון לבו לקרות.
@@ -26201,7 +26201,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/13a:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/13a:7)
 
 
-[גמ'] **תנו רבנן קרית שמע ככתבה דברי רבי.**פי' מצותה לקרותה בלשון הקודש כמו שהיא נכתבת (דברי רבי). **וחכמים אומרים בכל לשון מאי טעמא דרבי אמר קרא והיו בהוייתן יהו.**כלומר בהוייתן [כמות] שהן דהיינו בלשון הקדש.**ורבנן מאי טעמיהו אמר קרא שמע בכל לשון שאתה שומע אבל והיו לרבנן שלא יקרא למפרע הוא דאתא.**פי' להכי בעינן להו בהוייתן שלא יקרא למפרע, כלומר שלא יקרא תיבה אחרונה ראשונה שבפסוק תחלה ויקרא בענין זה תיבות שבפסוק¹⁴.
+[גמ'] **תנו רבנן קרית שמע ככתבה דברי רבי.** פי' מצותה לקרותה בלשון הקודש כמו שהיא נכתבת (דברי רבי). **וחכמים אומרים בכל לשון מאי טעמא דרבי אמר קרא והיו בהוייתן יהו.** כלומר בהוייתן [כמות] שהן דהיינו בלשון הקדש. **ורבנן מאי טעמיהו אמר קרא שמע בכל לשון שאתה שומע אבל והיו לרבנן שלא יקרא למפרע הוא דאתא.** פי' להכי בעינן להו בהוייתן שלא יקרא למפרע, כלומר שלא יקרא תיבה אחרונה ראשונה שבפסוק תחלה ויקרא בענין זה תיבות שבפסוק¹⁴.
 
 footnotes:
 ¹⁴ וכן פי' רש"י, והביאור מה שצריך פסוק לזה צ"ל דכיון דקורא מסופה לתחלתה יש כאן קריאת הפרשה אלא שאין קוראה מתחלה לסוף כי אם מסוף להתחלה קמ"ל דצריך קריאה כענינה וכסדרה, ועיין לעיל הערה 3 דה"ה פסוקים למפרע דהא קורא למפרע ומהפך הפרשה, ובפר' למפרע נסתפק רבינו לעיל יעו"ש מש"כ בזה. אך בר"מ בפיה"מ ובפ"ב הי"א נראה דתיבות למפרע ל"צ קרא דחוכא וטלולא הוא רק פסוקים למפרע דכל פסוק דבר בפ"ע הוא בזה הו"א דיצא קמ"ל דבעי' קריאה כסדרה שיקרא הפס' כסדרן ואכמ"ל.
@@ -26212,7 +26212,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/13a:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/13a:8)
 
 
-וכתב רבינו ז"ל **וקיימא לן כרבנן חדא דיחיד ורבים הלכה כרבים ועוד דסתם לן תנא דמתניתין כותיהו דתנן**[סוטה לב, א]**ואלו נאמרין בכל לשון פרשת סוטה וודוי מעשר וקרית שמע ותפלה וברכת המזון ושבועת העדות ושבועת הפקדון.**פי' שבועת העדות כגון שאדם השביע לעדים אם יודעים לו עדות והם כפרו בו ואמרו שאין יודעים לו עדות, וכן שבועת הפקדון כגון שתבע לאדם אחד שיש לו פקדון בידו והשביעו על כך וכפר בו וחזר והודה דמחייב קרבן שבועה, ואמרינן דשבועה זו שמשביעין לעדים או לנפקד בכל לשון היא (שאין זה) [שבאיזה] לשון שהשביעו אותם כך דינם כאילו השביעו אותם בלשון הקודש ומחייבי קרבן שבועה. **וקיימא לן דסתם מתניתין ומחלוקת בבריתא הלכה כסתם מתניתין.**
+וכתב רבינו ז"ל **וקיימא לן כרבנן חדא דיחיד ורבים הלכה כרבים ועוד דסתם לן תנא דמתניתין כותיהו דתנן** [סוטה לב, א] **ואלו נאמרין בכל לשון פרשת סוטה וודוי מעשר וקרית שמע ותפלה וברכת המזון ושבועת העדות ושבועת הפקדון.** פי' שבועת העדות כגון שאדם השביע לעדים אם יודעים לו עדות והם כפרו בו ואמרו שאין יודעים לו עדות, וכן שבועת הפקדון כגון שתבע לאדם אחד שיש לו פקדון בידו והשביעו על כך וכפר בו וחזר והודה דמחייב קרבן שבועה, ואמרינן דשבועה זו שמשביעין לעדים או לנפקד בכל לשון היא (שאין זה) [שבאיזה] לשון שהשביעו אותם כך דינם כאילו השביעו אותם בלשון הקודש ומחייבי קרבן שבועה. **וקיימא לן דסתם מתניתין ומחלוקת בבריתא הלכה כסתם מתניתין.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 13a:9
@@ -26234,7 +26234,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/13b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/13b:1)
 
 
-**תנו רבנן שמע ישראל ה' אלהינו ה' אחד עד כאן צריכה כונת הלב דברי רבי מאיר אמר רבא הלכה כרבי מאיר. תניא ספקוס בן יוסף אומר כל המאריך באחד מאריכין לו ימיו ושנותיו אמר רב אחא בר יעקב ובדל"ת אמר רב אשי ובלבד שלא יחטוף בחית. ר' ירמיה הוה יתיב קמיה דרבי חייא בר אבא חזייה**כלומר רבי חייא בר אבא לר' ירמיה**דהוה קא מאריך טובא**כלומר באחד**אמר ליה למה לך כולי האי אמר ליה ואלא עד כמה אמר ליה כדי שתמליכהו על השמים ועל הארץ ועל ארבע רוחות העולם.**פי' בחי"ת ימליכהו על השמים ועל הארץ¹⁶ [ובדל"ת] (ו)על ד' רוחות העולם כלומר כי הוא יתעלה המשגיח ממכון שבתו על כל בריותיו¹⁷.
+**תנו רבנן שמע ישראל ה' אלהינו ה' אחד עד כאן צריכה כונת הלב דברי רבי מאיר אמר רבא הלכה כרבי מאיר. תניא ספקוס בן יוסף אומר כל המאריך באחד מאריכין לו ימיו ושנותיו אמר רב אחא בר יעקב ובדל"ת אמר רב אשי ובלבד שלא יחטוף בחית. ר' ירמיה הוה יתיב קמיה דרבי חייא בר אבא חזייה** כלומר רבי חייא בר אבא לר' ירמיה **דהוה קא מאריך טובא** כלומר באחד **אמר ליה למה לך כולי האי אמר ליה ואלא עד כמה אמר ליה כדי שתמליכהו על השמים ועל הארץ ועל ארבע רוחות העולם.** פי' בחי"ת ימליכהו על השמים ועל הארץ¹⁶ [ובדל"ת] (ו)על ד' רוחות העולם כלומר כי הוא יתעלה המשגיח ממכון שבתו על כל בריותיו¹⁷.
 
 footnotes:
 ¹⁶ וכ"כ באהל מועד בשם גאון ותר"י בשם רבני צרפת דבחי"ת יאריך כשיעור שימליכהו בשמים ובארץ ובדלי"ת כשיעור שימליכהו בארבע רוחות העולם, וזהו שלא יחטוף בחי"ת שגם בה צריך להאריך מעט בכונה זו, ומצד עיקר הכונה סגי במה שה' הוא אחד ואין זולתו, אבל חייבו להאריך בדלי"ת כשיעור שיכוין שה' אחד ומולך בדלי"ת רוחות ולהאריך מעט בחי"ת שה' אחד בשמים ובארץ, ונראה שחי"ת יש לה גג והרי זה כאילו פנים החי"ת וקרקעה זה הארץ וגגה זה השמים ולכן מאריך ומכוין בה שה' אחד ומלך בשמים ובארץ, ועיין בתר"י מש"כ ע"פ הגמ' במנחות כט, אכן דעת רש"י שמאריך בדלי"ת ומכוין בה הכל ולא מצד דלי"ת אלא שבסוף התיבה דמשתמע אחד אז יש מקום להאריך כשיעור שיעשנו בלבו אחד בשמים וארץ וד' רוחות והיינו שימשוך התיבה עד שיחשוב ויכוין שלימות יחודו ית', ובחי"ת כתב דאין טעם לכוין דאכתי לא משתמע מידי, ולא יחטוף בחי"ת הכונה שמחמת אריכות הדלי"ת יכול למהר בחי"ת שלא ישמע קמ"ץ שלה, וכן דעת הר"מ דמאריך בדלי"ת ושלא יחטוף בחי"ת שלא יהא כאומר אי חד, וצ"ע להיגוי שלנו לאות דלי"ת שא"א לנו להאריך בה מה דיננו.
@@ -26376,7 +26376,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/14a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/14a:3)
 
 
-**אמר רבה ימים שהיחיד גומר בהן את ההלל.** פי' והם שמנה ימים של חנוכה ושני ימים טובים של פסח בגולה ושני ימים טובים של עצרת בגולה ושמנה⁴⁶ ימי החג. וטעמא דשמונת ימי החג בכולהו גומרין את ההלל אמרינן בערכין [י, ב] לפי שחלוקין קרבנותיהן וחשיב כל חד וחד כיום חג בפני עצמו מה שאין כן בפסח. **בין פרק לפרק פוסק.**פי' לשאול מפני הכבוד דכי האי גונא קרי פוסק. **באמצע הפרק אינו פוסק.** פי' לשאול מפני הכבוד אבל שואל מפני היראה ומשיב מפני הכבוד כקרית שמע⁴⁷. **וימים שאין היחיד גומר בהן את ההלל.** פי' כגון שאר הימים של פסח. **אפילו באמצע הפרק פוסק.** פי' לשאול מפני הכבוד.
+**אמר רבה ימים שהיחיד גומר בהן את ההלל.** פי' והם שמנה ימים של חנוכה ושני ימים טובים של פסח בגולה ושני ימים טובים של עצרת בגולה ושמנה⁴⁶ ימי החג. וטעמא דשמונת ימי החג בכולהו גומרין את ההלל אמרינן בערכין [י, ב] לפי שחלוקין קרבנותיהן וחשיב כל חד וחד כיום חג בפני עצמו מה שאין כן בפסח. **בין פרק לפרק פוסק.** פי' לשאול מפני הכבוד דכי האי גונא קרי פוסק. **באמצע הפרק אינו פוסק.** פי' לשאול מפני הכבוד אבל שואל מפני היראה ומשיב מפני הכבוד כקרית שמע⁴⁷. **וימים שאין היחיד גומר בהן את ההלל.** פי' כגון שאר הימים של פסח. **אפילו באמצע הפרק פוסק.** פי' לשאול מפני הכבוד.
 
 footnotes:
 ⁴⁶ צ"ל תשעה דהא בגולה איירי.
@@ -26550,7 +26550,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15a:1)
 
 
-**ואמר רבי יוחנן הרוצה לקבל עליו עול מלכות שמים שלימה נוטל ידיו⁷⁹ ומניח תפלין וקורא קרית שמע ומתפלל וזוהי מלכות שמים שלימה וכל הנוטל ידיו ומניח תפלין וקורא קרית שמע ומתפלל מעלה עליו הכתוב כאילו בנה מזבח והקריב עליו קרבן שנאמר ארחץ בנקיון כפי ואסובבה את מזבחך ה' אמר ליה ההוא מדרבנן לרבא חזי מר האי צורבא מרבנן דאתי ממערבא ואמר מי שאין לו מים ליטול ידיו יקנח ידיו בצרור ובעפר ובקיסמית אמר ליה שפיר קאמר מי כתיב במים בנקיון כתיב בכל מידי דמנקי לייט רב חסדא מאן דמהדר אמיא בעידן צלותא והני מילי לקרית שמע,**פי' שזמנה עוברת, **אבל לתפלה,** פי' לתפלת המנחה שיש לה שהות גדול⁸⁰, **בעי לאהדורי ועד כמה עד פרסה והני מילי לקמי אבל לאחורי אינו חוזר אפילו מיל ומינה מיל הוא דאינו חוזר הא פחות ממיל חוזר.** ופי' ומיהא שמעינן דכל היכא דאיתמר בלשון אפילו, דוקא הוא.
+**ואמר רבי יוחנן הרוצה לקבל עליו עול מלכות שמים שלימה נוטל ידיו⁷⁹ ומניח תפלין וקורא קרית שמע ומתפלל וזוהי מלכות שמים שלימה וכל הנוטל ידיו ומניח תפלין וקורא קרית שמע ומתפלל מעלה עליו הכתוב כאילו בנה מזבח והקריב עליו קרבן שנאמר ארחץ בנקיון כפי ואסובבה את מזבחך ה' אמר ליה ההוא מדרבנן לרבא חזי מר האי צורבא מרבנן דאתי ממערבא ואמר מי שאין לו מים ליטול ידיו יקנח ידיו בצרור ובעפר ובקיסמית אמר ליה שפיר קאמר מי כתיב במים בנקיון כתיב בכל מידי דמנקי לייט רב חסדא מאן דמהדר אמיא בעידן צלותא והני מילי לקרית שמע,** פי' שזמנה עוברת, **אבל לתפלה,** פי' לתפלת המנחה שיש לה שהות גדול⁸⁰, **בעי לאהדורי ועד כמה עד פרסה והני מילי לקמי אבל לאחורי אינו חוזר אפילו מיל ומינה מיל הוא דאינו חוזר הא פחות ממיל חוזר.** ופי' ומיהא שמעינן דכל היכא דאיתמר בלשון אפילו, דוקא הוא.
 
 footnotes:
 ⁷⁹ כ"ה ברי"ף דפו"ר אבל לפנינו בגמ' ורי"ף יפנה ויטול ידיו. וכן בסמוך וכל הנוטל ידיו, לפנינו כל הנפנה ונוטל ידיו. והנה ישנם ראשונים הסוברים דכל הנפנה והולך ללמוד או שאר דבר בקדושה נוטל ידיו בברכה יעו' טור סי' ז ונתבאר בפ"ט הערה 69 דמפרשי הכי בסוגיין. והיינו דקתני יפנה דמחמת שנפנה הוא שצריך ליטול ידיו לדבר שבקדושה. אבל דעת שא"ר דהוא דין מיוחד לק"ש ותפלה, להרא"ש בשחרית שידיו מטונפות משינת הלילה או בעשה צרכיו לפני ק"ש דערבית או מנחה וערבית, ולהר”מ בכל ק"ש ותפלה אף שלא עשה צרכיו, וכן נראה דעת רבינו בסמוך דגם למנחה בעי' נט"י ומשמע אף בלא עשה צרכיו, ולכולהו אין מובן מ"ש יפנה דגם להרא"ש בשחרית צריך נט"י בברכה בלא עשיית צרכים, וצ"ל דמילתא בפ"ע הוא שיתפנה בשביל ק"ש ותפלה, אלא דמ"מ צ"ב דילמא מחמת שנפנה הוא שצריך נט"י אך לגי' רבינו א"ש וכן ליתא ברא"ש דפו"ר כמ"ש בדק"ס ע"ש (ואף ברי"ף אין הלשון נוח דהול"ל נפנה ונוטל ידיו ולא יפנה, ונוסף בו ע"פ הגמ'). ועיין בדברי רבינו בהל' נט"י בספ"ח ובהערה 8 שם.
@@ -26578,7 +26578,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15b:1)
 
 
-**אמר רב יוסף מחלוקת בקרית שמע אבל בשאר מצות דברי הכל יצא דתניא לא יברך אדם ברכת המזון בלבו.**פי' לאו במהרהר קאמר אלא מוציא בשפתיו אלא שאינו משמיע לאזנו וכי האי גונא קרי בלבו.**ואם בירך יצא.**פי' ודוקא ודאי כי האי גונא, אבל במהרהר ודאי לא יצא⁸³.
+**אמר רב יוסף מחלוקת בקרית שמע אבל בשאר מצות דברי הכל יצא דתניא לא יברך אדם ברכת המזון בלבו.** פי' לאו במהרהר קאמר אלא מוציא בשפתיו אלא שאינו משמיע לאזנו וכי האי גונא קרי בלבו. **ואם בירך יצא.** פי' ודוקא ודאי כי האי גונא, אבל במהרהר ודאי לא יצא⁸³.
 
 footnotes:
 ⁸³ וכ"כ שא"ר ומשום דהרהור לאו כדיבור כמש"פ רבינו לקמן כ, ב אבל הר"מ אע"פ שנראה בדבריו דלא יצא ק"ש בהרהור, לענין בהמ"ז פסק בפ"א ברכות דיצא בהרהור, ונראה דהוא אינו מטעם הרהור כדיבור אלא דל"צ דיבור כלל משא"כ ק"ש שהיא מעשה קריאה בעי דיבור והרהור לאו כדיבור.
@@ -26589,7 +26589,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15b:2)
 
 
-פיסקא. **קרא ולא דקדק באותיותיה רבי יוסי אומר יצא. אמר רב טבי אמר רבי יאשיה הלכה כדברי שניהם להקל שאם לא השמיע לאזנו יצא ואם לא דקדק באותיותיה [יצא ודוקא בדיעבד אבל לכתחלה לא]. תני רב עובדיה קמיה דרבא ולמדתם שתהא לימודה תמה ליתן ריוח בין הדבקים עני רבא בתריה כגון על לבבך בכל לבבך בכל לבבכם עשב בשדך ואבדתם מהרה על לבבכם הכנף פתיל אותו וזכרתם [תזכרו] ועשיתם אתכם מארץ.**פי' כל היכא דאיכא שתי אותיות [שוות] סמוכות אחת בסוף תיבה והשנית בתחילת תיבה שלאחריה צריך ליתן ריוח בין התיבות בקריאתן שלא תהא נבלעת אות אחת מהן.**ירושלמי רבי לוי רבי איבו דמן חיפא בשם רבי אמי צריך להתיז למען תזכרו.**פי' כדי שתראה כזיי"ן ולא תראה כסמ"ך⁸⁴.**רבי יונא בשם רב חסדא צריך להתיז כי לעולם חסדו.**פי' שתראה כסמ"ך ולא תראה כזיי"ן.
+פיסקא. **קרא ולא דקדק באותיותיה רבי יוסי אומר יצא. אמר רב טבי אמר רבי יאשיה הלכה כדברי שניהם להקל שאם לא השמיע לאזנו יצא ואם לא דקדק באותיותיה [יצא ודוקא בדיעבד אבל לכתחלה לא]. תני רב עובדיה קמיה דרבא ולמדתם שתהא לימודה תמה ליתן ריוח בין הדבקים עני רבא בתריה כגון על לבבך בכל לבבך בכל לבבכם עשב בשדך ואבדתם מהרה על לבבכם הכנף פתיל אותו וזכרתם [תזכרו] ועשיתם אתכם מארץ.** פי' כל היכא דאיכא שתי אותיות [שוות] סמוכות אחת בסוף תיבה והשנית בתחילת תיבה שלאחריה צריך ליתן ריוח בין התיבות בקריאתן שלא תהא נבלעת אות אחת מהן. **ירושלמי רבי לוי רבי איבו דמן חיפא בשם רבי אמי צריך להתיז למען תזכרו.** פי' כדי שתראה כזיי"ן ולא תראה כסמ"ך⁸⁴. **רבי יונא בשם רב חסדא צריך להתיז כי לעולם חסדו.** פי' שתראה כסמ"ך ולא תראה כזיי"ן.
 
 footnotes:
 ⁸⁴ וכ"כ בטור סי' סא בשם הראב"ד וברבינו מנוח פ"ב ק"ש הוסיף דמשמע לשון סכירה כמו ויסכרו מעינות תהום ובתוס' כתבו טעם אחד שלא ישמע כשין מלשון שכר כאילו עובדים ע"מ לקבל פרס, אבל בדברי הראב"ד ורבינו נראה דלאו משום שישמע משמעות לא טובה אלא מצד דקדוק שיפרש יפה האות, וכן לענין לעולם חסדו פי' רבינו שלא יראה זיין ואיזו משמעות לא טובה יש בזיין (ובפ"מ פי' שלא ישמע חשדו) וע"כ משום דקדוק ויראה מזה דיש לדקדק גם בשאר קורא בתורה ולא בק"ש בלבד. ועיין בהל' תפלה פי"ב ה"ו ובכ"מ.
@@ -26600,7 +26600,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/15b:3)
 
 
-**בפרק מקום שנהגו לעשות מלאכה בערבי פסחים**[פסחים נו, א] **גרסינן בענין ששה דברים עשו אנשי יריחו וכורכין את שמע היכי עבדי אמר רב יהודה אמר [שמואל] אומרים שמע ישראל ה' אלהינו ה' אחד ולא היו מפסיקין.** פי' בין אחד וברוך שם כבוד מלכותו⁸⁵. **רב אמר מפסיקין [היו] אלא שהיו אומרים היום על לבבך** כלומר בכריכה בלא הפסקה **דמשמע היום על לבבך ולא למחר על לבבך.** פי' והוו להו למימר אשר אנכי מצוך היום והדר על לבבך דמשמע אשר אנכי מצוך היום יהיו על לבבך. **תנו רבנן כיצד כורכין את שמע אומרים שמע ישראל ה' אלהינו ה' אחד ולא היו מפסיקין דברי רבי מאיר.** פי' ולא היו מפסיקין בין פסוק זה לשאר הפרשה שהיה להם להפסיק בין פסוק ראשון שהוא קבלת מלכות שמים לשאר הפרשה. **רבי יהודה אומר מפסיקין היו אלא שהיו אומרים ברוך שם כבוד מלכותו לעולם ועד.** פי' והיינו כורכין שכורכין ומערבין עמו מה שאינו מן התורה⁸⁶. **ואנן מאי טעמא אמרינן ליה.**כלומר למה מפסיקין בפרשת קריאת שמע.**כדדרש רבי שמעון בן פזי ויקרא יעקב לבניו ויאמר להם האספו ואגידה לכם את אשר יקרא אתכם באחרית הימים ביקש יעקב לגלות את הקץ ונסתלקה ממנו שכינה אמר שמא יש במטתי פסול כאברהם שיצא ממנו ישמעאל וכיצחק אבי שיצא ממנו עשו אמרו לו שמע ישראל ה' אלהינו ה' אחד כשם שאין בלבך אלא אחד כך אין בלבנו אלא אחד באותה שעה פתח ואמר ברוך שם כבוד מלכותו לעולם ועד אמרו רבנן היכי ניעבד נימריה לא אמריה משה רבינו לא נימריה אמריה יעקב התקינו שיהו אומרים אותו בחשאי אמר רבי יצחק אמרי דבית רבי אמי משל לבת מלך שהריחה ציקי קדירה תאמר יש לה גנאי לא תאמר יש לה צער התחילו עבדיה והביאו לה בחשאי.**
+**בפרק מקום שנהגו לעשות מלאכה בערבי פסחים** [פסחים נו, א] **גרסינן בענין ששה דברים עשו אנשי יריחו וכורכין את שמע היכי עבדי אמר רב יהודה אמר [שמואל] אומרים שמע ישראל ה' אלהינו ה' אחד ולא היו מפסיקין.** פי' בין אחד וברוך שם כבוד מלכותו⁸⁵. **רב אמר מפסיקין [היו] אלא שהיו אומרים היום על לבבך** כלומר בכריכה בלא הפסקה **דמשמע היום על לבבך ולא למחר על לבבך.** פי' והוו להו למימר אשר אנכי מצוך היום והדר על לבבך דמשמע אשר אנכי מצוך היום יהיו על לבבך. **תנו רבנן כיצד כורכין את שמע אומרים שמע ישראל ה' אלהינו ה' אחד ולא היו מפסיקין דברי רבי מאיר.** פי' ולא היו מפסיקין בין פסוק זה לשאר הפרשה שהיה להם להפסיק בין פסוק ראשון שהוא קבלת מלכות שמים לשאר הפרשה. **רבי יהודה אומר מפסיקין היו אלא שהיו אומרים ברוך שם כבוד מלכותו לעולם ועד.** פי' והיינו כורכין שכורכין ומערבין עמו מה שאינו מן התורה⁸⁶. **ואנן מאי טעמא אמרינן ליה.** כלומר למה מפסיקין בפרשת קריאת שמע. **כדדרש רבי שמעון בן פזי ויקרא יעקב לבניו ויאמר להם האספו ואגידה לכם את אשר יקרא אתכם באחרית הימים ביקש יעקב לגלות את הקץ ונסתלקה ממנו שכינה אמר שמא יש במטתי פסול כאברהם שיצא ממנו ישמעאל וכיצחק אבי שיצא ממנו עשו אמרו לו שמע ישראל ה' אלהינו ה' אחד כשם שאין בלבך אלא אחד כך אין בלבנו אלא אחד באותה שעה פתח ואמר ברוך שם כבוד מלכותו לעולם ועד אמרו רבנן היכי ניעבד נימריה לא אמריה משה רבינו לא נימריה אמריה יעקב התקינו שיהו אומרים אותו בחשאי אמר רבי יצחק אמרי דבית רבי אמי משל לבת מלך שהריחה ציקי קדירה תאמר יש לה גנאי לא תאמר יש לה צער התחילו עבדיה והביאו לה בחשאי.**
 
 footnotes:
 ⁸⁵ צ"ע אם הכונה מצד הפסק בין קבעומ"ש דפסוק ראשון לשאר הפרשה וכמ"ש לקמן אדברי ר"מ ובשכמל"ו לא חשוב מכלל קבעומ"ש (וכהרוקח בב"י סי' סא דלא כהטור וע"ש בשו"ע סו ס"א) או דלקמן אדברי ר"מ פירש כן מפני שלגי' הרי"ף לא היו אומרים בשכמל"ו לר"מ אבל בדרב יהודה הכונה שלא הפסיקו בין פס' ראשון לבשכמל"ו מצד שזה מה"ת ומצות ק"ש וזה מנהג והוספה ולפ"ז צריך להפסיק בין פס' ראשון לבשכמל"ו ואח"כ בין בשכמל"ו לואהבת.
@@ -26615,7 +26615,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16a:1)
 
 
-פיסקא. **קרא וטעה יחזור למקום שטעה. תני תנא קמיה דרבי יוחנן טעה בין פרק לפרק ואינו יודע באיזה פרק חוזר לפרק ראשון באמצע הפרק חוזר לתחלת הפרק בין כתיבה לכתיבה.**כלומר בין וכתבתם ראשון לשני.**חוזר לכתיבה ראשונה אמר רבי יוחנן לא שנו אלא דלא אמר למען ירבו ימיכם אבל אמר למען ירבו ימיכם רישיה נקט ואתא.**
+פיסקא. **קרא וטעה יחזור למקום שטעה. תני תנא קמיה דרבי יוחנן טעה בין פרק לפרק ואינו יודע באיזה פרק חוזר לפרק ראשון באמצע הפרק חוזר לתחלת הפרק בין כתיבה לכתיבה.** כלומר בין וכתבתם ראשון לשני. **חוזר לכתיבה ראשונה אמר רבי יוחנן לא שנו אלא דלא אמר למען ירבו ימיכם אבל אמר למען ירבו ימיכם רישיה נקט ואתא.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 16a:2
@@ -26624,7 +26624,7 @@ footnotes:
 
 
 [רי"ף ט, א]
-**מתני'. האומנין קורין בראש האילן ובראש הנדבך מה שאין רשאין לעשות כן בתפלה.**פי' דבצלותא בעינן כונה יתירתא ולא מצו מכווני שחוששין לשבירת האילן ולנפילת הנדבך.
+**מתני'. האומנין קורין בראש האילן ובראש הנדבך מה שאין רשאין לעשות כן בתפלה.** פי' דבצלותא בעינן כונה יתירתא ולא מצו מכווני שחוששין לשבירת האילן ולנפילת הנדבך.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 16a:3
@@ -26632,7 +26632,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16a:3)
 
 
-**תנו רבנן האומנין קורין בראש האילן ובראש הנדבך ומתפללין בראש הזית ובראש התאנה.**פי' שהם אילנות חזקים ואין לחוש לשבירתם.**ובשאר כל האילנות יורדין למטה ומתפללין ובעל הבית בין כך ובין כך יורד למטה ומתפלל לפי שאין דעתו מיושבת עליו.**פי' לפי שאינו רגיל בכך⁸⁷. פי' ומינה דאם היה בעל הבית אומן ועושה לעצמו דינו כשאר אומנין דעלמא. **ירושלמי למה לי בראש הזית ובראש התאנה רבי אבא ורבי סימון תרויהו אמרי מפני שטרחותן מרובה.** פי' כובד שלהם מרובה, כלומר הם מרובים בענפים ואף הם חזקים ומתוך כך דעתו של אומן מתישבת.
+**תנו רבנן האומנין קורין בראש האילן ובראש הנדבך ומתפללין בראש הזית ובראש התאנה.** פי' שהם אילנות חזקים ואין לחוש לשבירתם. **ובשאר כל האילנות יורדין למטה ומתפללין ובעל הבית בין כך ובין כך יורד למטה ומתפלל לפי שאין דעתו מיושבת עליו.** פי' לפי שאינו רגיל בכך⁸⁷. פי' ומינה דאם היה בעל הבית אומן ועושה לעצמו דינו כשאר אומנין דעלמא. **ירושלמי למה לי בראש הזית ובראש התאנה רבי אבא ורבי סימון תרויהו אמרי מפני שטרחותן מרובה.** פי' כובד שלהם מרובה, כלומר הם מרובים בענפים ואף הם חזקים ומתוך כך דעתו של אומן מתישבת.
 
 footnotes:
 ⁸⁷ פי' דכונת הברייתא לחלק בין אומנין לבעה"ב שאינו אומן דאומנין דעתן מתיישבת עליהם אבל בעה"ב שאינו אומן אין דעתו מתיישבת עליו, וכן נראה דעת הר"מ פ"ה תפלה ה"ח שכתב דין אומנין ולא כתב דבעה"ב שאני אלא דכיון שאמר אומנין ממילא נשמע דמי שאינו אומן לא (וכ"כ המו"ל), אבל רש"י פי' לפי שהוא ברשות עצמו ואינו משועבד למלאכת אחר ולפ"ז גם בעה"ב אומן יורד. (ותר"י מפרשים שטרחן מרובה שהוא טורח ולפ"ז גם בזית ותאנה אין ישוב הדעת, משא"כ לפי' רבינו שפיר איכא ישוב הדעת).
@@ -26655,7 +26655,7 @@ footnotes:
 
 
 [רי"ף ט, ב]
-כתב רבינו ז"ל **האי פירוקא לדברי רבי יוחנן דסבירא ליה דבעינן כונה בכולי פרק ראשון כדכתבינן לעיל אבל לרבא** פי' דאמר לעיל [יג, ב] פסוק ראשון **לאו משום דבעינן כונה בכולי פרק ראשון הוא דבטלין ממלאכתן אלא משום דלא לישוו לה עראי כדגרסינן ביומא בפרק קמא**[יט, ב] **אמר רב יצחק בר שמואל בר מרתא משמיה דרב הקורא את שמע לא ירמוז בעיניו ולא יקרוץ בשפתותיו ולא יראה באצבעותיו ותניא רבי אלעזר חסמא אומר הקורא את שמע ורומז וקורץ בשפתותיו ומראה באצבעותיו עליו הכתוב אומר ולא אותי קראת יעקב ואוקימנא בפרק ראשון ופרשי לה רבנן משום דמשוי לה עראי הכא נמי אי לא בטיל ליה ממלאכה משוי לה עראי דאי לא תימא הכי קשיא דרבא אדרבא דהתם**פי' בריש פירקין**אמר רבא הלכה כרבי מאיר** פי' דאמר פסוק ראשון **והכא קאמר רבא דבעינן כונה בפרק ראשון אלא ודאי שמע מינה כדאמרן כי היכי דלא תיקשי דרבא אדרבא.** פי' ואיכא מרבוותא ז"ל⁸⁹ דאמרי כיון דאיפסיקא הילכתא דלא בעינן כונה אלא בפסוק ראשון הני דיני נמי כולהו ליתנייהו אלא בפסוק ראשון, ודרבא אדרבא לא קשיא כלל דהא דרבא לרבי יוחנן איתמרא⁹⁰ דאית ליה פרק ראשון, וההיא דיומא לא קשיא דנקיט ליה לרוחא דמילתא ומשום דאיכא דסבירא ליה פרק ראשון⁹¹, והכי אורחא דתלמודא בלאו דוכתא⁹² למינקט לישנא דרויחא ליה.
+כתב רבינו ז"ל **האי פירוקא לדברי רבי יוחנן דסבירא ליה דבעינן כונה בכולי פרק ראשון כדכתבינן לעיל אבל לרבא** פי' דאמר לעיל [יג, ב] פסוק ראשון **לאו משום דבעינן כונה בכולי פרק ראשון הוא דבטלין ממלאכתן אלא משום דלא לישוו לה עראי כדגרסינן ביומא בפרק קמא** [יט, ב] **אמר רב יצחק בר שמואל בר מרתא משמיה דרב הקורא את שמע לא ירמוז בעיניו ולא יקרוץ בשפתותיו ולא יראה באצבעותיו ותניא רבי אלעזר חסמא אומר הקורא את שמע ורומז וקורץ בשפתותיו ומראה באצבעותיו עליו הכתוב אומר ולא אותי קראת יעקב ואוקימנא בפרק ראשון ופרשי לה רבנן משום דמשוי לה עראי הכא נמי אי לא בטיל ליה ממלאכה משוי לה עראי דאי לא תימא הכי קשיא דרבא אדרבא דהתם** פי' בריש פירקין **אמר רבא הלכה כרבי מאיר** פי' דאמר פסוק ראשון **והכא קאמר רבא דבעינן כונה בפרק ראשון אלא ודאי שמע מינה כדאמרן כי היכי דלא תיקשי דרבא אדרבא.** פי' ואיכא מרבוותא ז"ל⁸⁹ דאמרי כיון דאיפסיקא הילכתא דלא בעינן כונה אלא בפסוק ראשון הני דיני נמי כולהו ליתנייהו אלא בפסוק ראשון, ודרבא אדרבא לא קשיא כלל דהא דרבא לרבי יוחנן איתמרא⁹⁰ דאית ליה פרק ראשון, וההיא דיומא לא קשיא דנקיט ליה לרוחא דמילתא ומשום דאיכא דסבירא ליה פרק ראשון⁹¹, והכי אורחא דתלמודא בלאו דוכתא⁹² למינקט לישנא דרויחא ליה.
 
 footnotes:
 ⁸⁹ הרז"ה ועו"ר.
@@ -26669,7 +26669,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16a:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16a:6)
 
 
-**גרסינן ביומא**[יט, ב] **תנו רבנן ודברת בם בם ולא בתפלה.** פי'⁹³ בם יש לך רשות לדבר בין הפרקים או באמצע הפרק כדאיתא לעיל [יג, א] אבל בתפלה אין לו רשות אלא מפני הסכנה. **ודברת בם בם יש לך רשות לדבר ולא בדברים אחרים.** פי' בעוד שמדבר בם אין לו רשות לדבר בדברים אחרים של רשות⁹⁴. **ודברת בם עשה אותם קבע.** פי' שלא יקרא קרית שמע דרך עראי.
+**גרסינן ביומא** [יט, ב] **תנו רבנן ודברת בם בם ולא בתפלה.** פי'⁹³ בם יש לך רשות לדבר בין הפרקים או באמצע הפרק כדאיתא לעיל [יג, א] אבל בתפלה אין לו רשות אלא מפני הסכנה. **ודברת בם בם יש לך רשות לדבר ולא בדברים אחרים.** פי' בעוד שמדבר בם אין לו רשות לדבר בדברים אחרים של רשות⁹⁴. **ודברת בם עשה אותם קבע.** פי' שלא יקרא קרית שמע דרך עראי.
 
 footnotes:
 ⁹³ ורש"י ור"ח פירשו דק"ש יכול לומר בקול אבל תפלה בלחש.
@@ -26721,7 +26721,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16b:1)
 
 
-**מתני'. רחץ בלילה הראשון שמתה אשתו אמרו לו תלמידיו לא למדתנו רבינו שאבל אסור לרחוץ אמר להם אני איני כשאר כל בני אדם אסטניס אני.**פי' ולאו למימרא דאיכא סכנתא במילתא כלל¹⁰² דהא אמרינן לקמן דלא שארי לאיסטניס גופיה אלא בלילה, ומשום דאנינות לילה דרבנן כדפריש עלה, ואי משום סכנה אפילו ביום שארי ליה, [אלא] משום שלא נאסר לאבל אלא תענוג וכל היכא דלאו איכא תענוג מותר. תדע שאפילו בתשעה באב¹⁰³ דחמיר התירו למי שמלוכלך בטיט ובצואה לרחוץ כדרכו [יומא עז, ב] ומי שיש לו חטטין בראשו לסוך למי שמתכוין לרפואה [שם]¹⁰⁴, וכן בכאן באיסטניס שמצטער על הזוהמא שהיא קשה לו הרי זו כעין חטטין בראשו. ובדין היה להתיר אפילו ביום הראשון ממש כפי הטעם שכתבנו, ובודאי לא גרע מעובר לשמור פירות [שם]¹⁰⁵, אלא משום דענין איסטניס אינו דבר נראה לעין ואינו דבר הניכר החמירו עליו ביום גופיה דהיא דאורייתא ולא הקלו עליו עד הלילה דהיא דרבנן.
+**מתני'. רחץ בלילה הראשון שמתה אשתו אמרו לו תלמידיו לא למדתנו רבינו שאבל אסור לרחוץ אמר להם אני איני כשאר כל בני אדם אסטניס אני.** פי' ולאו למימרא דאיכא סכנתא במילתא כלל¹⁰² דהא אמרינן לקמן דלא שארי לאיסטניס גופיה אלא בלילה, ומשום דאנינות לילה דרבנן כדפריש עלה, ואי משום סכנה אפילו ביום שארי ליה, [אלא] משום שלא נאסר לאבל אלא תענוג וכל היכא דלאו איכא תענוג מותר. תדע שאפילו בתשעה באב¹⁰³ דחמיר התירו למי שמלוכלך בטיט ובצואה לרחוץ כדרכו [יומא עז, ב] ומי שיש לו חטטין בראשו לסוך למי שמתכוין לרפואה [שם]¹⁰⁴, וכן בכאן באיסטניס שמצטער על הזוהמא שהיא קשה לו הרי זו כעין חטטין בראשו. ובדין היה להתיר אפילו ביום הראשון ממש כפי הטעם שכתבנו, ובודאי לא גרע מעובר לשמור פירות [שם]¹⁰⁵, אלא משום דענין איסטניס אינו דבר נראה לעין ואינו דבר הניכר החמירו עליו ביום גופיה דהיא דאורייתא ולא הקלו עליו עד הלילה דהיא דרבנן.
 
 footnotes:
 ¹⁰² כן פירשו ר"ח (הובא בתר"י) ורב האי גאון (הובא ברשב"א) וביאר הרשב"א דאין הכונה לסכנה ממש דמותר אף באנינות דאורייתא אלא סכנת חולי שזה לרפואה ולא לנקיות ותענוג ומיושב קו' רבינו. ותוס' ותר"י כתבו כרבינו, וכ"מ ברש"י שכ' איסטניס אדם מעונג ומפונק.
@@ -26746,7 +26746,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16b:3)
 
 
-כתב רבינו ז"ל **חזינן למקצת רבוותא ז"ל דקא כתבי הא דרבן גמליאל דקא סבר אנינות לילה דרבנן היא לא קיימא לן כותיה ואע"ג דכתיב שבעת ימים לילות בכלל ומחזא מילתא דסבירא להו להני רבוואתא ז"ל דשבעת ימי אבילות דאורייתא נינהו וגמרי להא מילתא מדכתיב**[בראשית נ, י] **ויעש לאביו אבל שבעת ימים ולאו הכין היא מילתא דהא בהדיא אמרינן בפרק טבול יום ומחוסר כיפורים** פי' בזבחים [צט, ב] **הן היום הקריבו את חטאתם ואת עולתם ואכלתי חטאת היום אני היום אסור ובלילה מותר ולדורות בין ביום בין בלילה אסור דברי רבי יהודה.** פי' אונן אסור לאכול בקדשים, וקסבר רבי יהודה דאנינות יום ולילה, ומאי דקאמר אני היום אסור ובלילה מותר הוראת שעה היתה שהתיר להם הקדוש ברוך הוא הלילה כדאיתא התם בזבחים בהדיא, בין לקדשי דורות בין לקדשי שעה, כלומר בין בקדשי אותן קרבנות שנתחייבו באותה שעה שנתחנכו תחלה אהרן ובניו, בין בקדשי דורות כלומר בקדשים שנהגו לדורות, בכולן הותר באותה שעה לאכול בהן אהרן ובניו בלילה שכך היתה הוראת שעה על פי הדבור. ומה ששרפו שעיר החטאת מפני טומאה שנטמא באונס כשהיו רוצים לשהותו עד הלילה לאכלו, הילכך כהנים לדורות אסורין בין ביום בין בלילה דהא לא הותרה הלילה אלא לאהרן ובניו ובאותה שעה בלבד, ואלו דברי רבי יהודה. **ורבי שמעון אומר אנינות לילה אינה מדברי תורה אלא מדברי סופרים.** ואפילו לדורות מותרין הן מן התורה לאכול בקדשים בערב. **ואמרינן נמי התם**[ק, ב] **עד מתי מתאוננין עליו כל אותו היום בלא לילו רבי אומר כל זמן שלא נקבר תופס לילו.** פי' תופס לילו של יום קבורה, ואין צריך לומר בין מיתה לקבורה ואע"פ שאינו יום מיתה. **אמרוה רבנן קמיה דרבא מדקאמר יום קבורה תופס לילו מדרבנן.** כלומר יום קבורה אע"ג דלאו יום מיתה, פי' מדקאמר כל זמן שלא נקבר¹⁰⁷. **מכלל דיום מיתה תופס לילו מדאורייתא.** פי' דבאנינות לא אחמירו ביה יום קבורה כיום מיתה¹⁰⁸. **וסבר רבי אנינות לילה דאורייתא והא תניא הן היום הקריבו את חטאתם ואת עולתם אני היום אסור ולילה מותר ולדורות בין ביום בין בלילה אסור דברי רבי יהודה.** פי' כדפרישנא לעיל. **רבי אומר אנינות [לילה] אינו מן התורה אלא מדברי סופרים.** והיכי קאמר דאנינות לילה דאורייתא. **לעולם דרבנן.** פי' לעולם אית ליה לרבי דאנינות לילה אפילו ביום מיתה דרבנן. **וחכמים עשו חיזוק לדבריהם יותר משל תורה.** פי' דעשו יום קבורה בלא יום מיתה תופס לילו, ועיקר היום כיון דלאו יום מיתה אינו אלא מדרבנן, ונמצא חמור מיום מיתה לדין תורה, שאינו תופס לילו מדינא דאורייתא, אע"פ שיום מיתה עצמו (אינו) מן התורה. **וגרסינן נמי בפסחים**[צא, ב]**אונן טובל ואוכל פסחו לערב קסבר אנינות לילה דרבנן וגבי פסח לא העמידו דבריהם במקום כרת.** פי' [אע"ג] דבאכילת פסחים ליכא כרת במי שאינו אוכל, מכל מקום אין שוחטין את הפסח אלא על הראויים לאכול ובעשיית פסח איכא כרת. פי' ומאי דאמרינן שאונן טובל לאו מדאורייתא דכיון דלא נטמא לא בעי טבילה אלא מדרבנן ומעלה [ב]עלמא. **וכיון דאשכחן הני תנאי כולהו דסבירא להו דיום ראשון בלחוד דאורייתא אבל לילו דהוא ליל יום שני למיתה לא תפיס אלא מדרבנן ורבי יהודה לחודיה הוא דסבר דיום מיתה תופס לילו מדאוריתא שמעינן דלית הילכתא כותיה וקימא לן דיחיד ורבים הלכה כרבים הילכך יום ראשון דהוא יום מיתה הוא דאיתיה מדאורייתא אבל מליל שני ואילך דרבנן היא והיינו סברא דרבן גמליאל דקסבר אנינות לילה דרבנן הוא והילכתא כותיה. והני שבעה יומי גופיהו לאו על ויעש לאביו אבל שבעת ימים אסמכינהו.** פי' דילמא יוסף הוא דעבד לאבוה הכי¹⁰⁹. **אלא אהאי קרא דכתיב והפכתי חגיכם לאבל מה חג שבעה אף אבילות שבעה. ואי קשיא לך ההיא דגרסינן בפרק ואלו מגלחין במועד**[יד, ב]**אבל אינו נוהג אבילותו ברגל דכתיב ושמחת בחגך אי אבילות דמעיקרא היא אתי עשה דרבים ודחי עשה דיחיד.** פי' אתי עשה דרבים ושמחת בחגך שהוא כולל עכשיו כל ישראל שהם חייבין בשמחה בזמן זה ודחי עשה דאבילות דהאי יחיד. **דשמעת מינה דחיובא דאוריתא איכא בתר דנפק ליה יומא קמא דהוא יום מיתה.** פי' דאי לא אמאי קרי ליה עשה דיחיד. **ההיא לא קשיא מידי דהכי קאמר אבל אינו נוהג [אבילותו] ברגל לדברי הכל ואפילו למאן דאמר יום ראשון תופס [לילו] מדאורייתא דאי אבילות דמעיקרא הוא אתי עשה דרבים ודחי עשה דיחיד.**כלומר ולרוחא דמילתא נקיט ליה.
+כתב רבינו ז"ל **חזינן למקצת רבוותא ז"ל דקא כתבי הא דרבן גמליאל דקא סבר אנינות לילה דרבנן היא לא קיימא לן כותיה ואע"ג דכתיב שבעת ימים לילות בכלל ומחזא מילתא דסבירא להו להני רבוואתא ז"ל דשבעת ימי אבילות דאורייתא נינהו וגמרי להא מילתא מדכתיב** [בראשית נ, י] **ויעש לאביו אבל שבעת ימים ולאו הכין היא מילתא דהא בהדיא אמרינן בפרק טבול יום ומחוסר כיפורים** פי' בזבחים [צט, ב] **הן היום הקריבו את חטאתם ואת עולתם ואכלתי חטאת היום אני היום אסור ובלילה מותר ולדורות בין ביום בין בלילה אסור דברי רבי יהודה.** פי' אונן אסור לאכול בקדשים, וקסבר רבי יהודה דאנינות יום ולילה, ומאי דקאמר אני היום אסור ובלילה מותר הוראת שעה היתה שהתיר להם הקדוש ברוך הוא הלילה כדאיתא התם בזבחים בהדיא, בין לקדשי דורות בין לקדשי שעה, כלומר בין בקדשי אותן קרבנות שנתחייבו באותה שעה שנתחנכו תחלה אהרן ובניו, בין בקדשי דורות כלומר בקדשים שנהגו לדורות, בכולן הותר באותה שעה לאכול בהן אהרן ובניו בלילה שכך היתה הוראת שעה על פי הדבור. ומה ששרפו שעיר החטאת מפני טומאה שנטמא באונס כשהיו רוצים לשהותו עד הלילה לאכלו, הילכך כהנים לדורות אסורין בין ביום בין בלילה דהא לא הותרה הלילה אלא לאהרן ובניו ובאותה שעה בלבד, ואלו דברי רבי יהודה. **ורבי שמעון אומר אנינות לילה אינה מדברי תורה אלא מדברי סופרים.** ואפילו לדורות מותרין הן מן התורה לאכול בקדשים בערב. **ואמרינן נמי התם** [ק, ב] **עד מתי מתאוננין עליו כל אותו היום בלא לילו רבי אומר כל זמן שלא נקבר תופס לילו.** פי' תופס לילו של יום קבורה, ואין צריך לומר בין מיתה לקבורה ואע"פ שאינו יום מיתה. **אמרוה רבנן קמיה דרבא מדקאמר יום קבורה תופס לילו מדרבנן.** כלומר יום קבורה אע"ג דלאו יום מיתה, פי' מדקאמר כל זמן שלא נקבר¹⁰⁷. **מכלל דיום מיתה תופס לילו מדאורייתא.** פי' דבאנינות לא אחמירו ביה יום קבורה כיום מיתה¹⁰⁸. **וסבר רבי אנינות לילה דאורייתא והא תניא הן היום הקריבו את חטאתם ואת עולתם אני היום אסור ולילה מותר ולדורות בין ביום בין בלילה אסור דברי רבי יהודה.** פי' כדפרישנא לעיל. **רבי אומר אנינות [לילה] אינו מן התורה אלא מדברי סופרים.** והיכי קאמר דאנינות לילה דאורייתא. **לעולם דרבנן.** פי' לעולם אית ליה לרבי דאנינות לילה אפילו ביום מיתה דרבנן. **וחכמים עשו חיזוק לדבריהם יותר משל תורה.** פי' דעשו יום קבורה בלא יום מיתה תופס לילו, ועיקר היום כיון דלאו יום מיתה אינו אלא מדרבנן, ונמצא חמור מיום מיתה לדין תורה, שאינו תופס לילו מדינא דאורייתא, אע"פ שיום מיתה עצמו (אינו) מן התורה. **וגרסינן נמי בפסחים** [צא, ב] **אונן טובל ואוכל פסחו לערב קסבר אנינות לילה דרבנן וגבי פסח לא העמידו דבריהם במקום כרת.** פי' [אע"ג] דבאכילת פסחים ליכא כרת במי שאינו אוכל, מכל מקום אין שוחטין את הפסח אלא על הראויים לאכול ובעשיית פסח איכא כרת. פי' ומאי דאמרינן שאונן טובל לאו מדאורייתא דכיון דלא נטמא לא בעי טבילה אלא מדרבנן ומעלה [ב]עלמא. **וכיון דאשכחן הני תנאי כולהו דסבירא להו דיום ראשון בלחוד דאורייתא אבל לילו דהוא ליל יום שני למיתה לא תפיס אלא מדרבנן ורבי יהודה לחודיה הוא דסבר דיום מיתה תופס לילו מדאוריתא שמעינן דלית הילכתא כותיה וקימא לן דיחיד ורבים הלכה כרבים הילכך יום ראשון דהוא יום מיתה הוא דאיתיה מדאורייתא אבל מליל שני ואילך דרבנן היא והיינו סברא דרבן גמליאל דקסבר אנינות לילה דרבנן הוא והילכתא כותיה. והני שבעה יומי גופיהו לאו על ויעש לאביו אבל שבעת ימים אסמכינהו.** פי' דילמא יוסף הוא דעבד לאבוה הכי¹⁰⁹. **אלא אהאי קרא דכתיב והפכתי חגיכם לאבל מה חג שבעה אף אבילות שבעה. ואי קשיא לך ההיא דגרסינן בפרק ואלו מגלחין במועד** [יד, ב] **אבל אינו נוהג אבילותו ברגל דכתיב ושמחת בחגך אי אבילות דמעיקרא היא אתי עשה דרבים ודחי עשה דיחיד.** פי' אתי עשה דרבים ושמחת בחגך שהוא כולל עכשיו כל ישראל שהם חייבין בשמחה בזמן זה ודחי עשה דאבילות דהאי יחיד. **דשמעת מינה דחיובא דאוריתא איכא בתר דנפק ליה יומא קמא דהוא יום מיתה.** פי' דאי לא אמאי קרי ליה עשה דיחיד. **ההיא לא קשיא מידי דהכי קאמר אבל אינו נוהג [אבילותו] ברגל לדברי הכל ואפילו למאן דאמר יום ראשון תופס [לילו] מדאורייתא דאי אבילות דמעיקרא הוא אתי עשה דרבים ודחי עשה דיחיד.** כלומר ולרוחא דמילתא נקיט ליה.
 
 footnotes:
 ¹⁰⁷ דמשמע אף שעבר זמן מיום המיתה כ"ז שלא נקבר כשנקבר תופס לילו.
@@ -26768,7 +26768,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/16b:5)
 
 
-[גמ'] **תנו רבנן העבדים והשפחות אין עומדין עליהם בשורה.** פי' דרכן היה לעשות שורות לאבל בחזרתו ואין שורה פחותה מעשרה¹¹⁰. **ואין אומרים עליהם ברכת אבלים.** פי' ברכות הן שהיו אומרין ברחבה וסדורן במס' כתובות [ח, ב]. **ומעשה שמתה שפחתו של רבי אליעזר ונכנסו אחריו תלמידיו לנחמו כיון שראה אותם עלה לעלייה ונכנסו אחריו נכנס לו לאפולין ונכנסו אחריו נכנס לטרקלין ונכנסו אחריו אמר להם כמדומה אני שאתם נכוין בפושרין עכשיו אי אתם נכוין אפילו בחמי חמין לא כך שניתי לכם העבדים והשפחות אין עומדין עליהן בשורה ואין אומרים עליהם ברכת אבלים ולא תנחומי אבלים.** פי' סלקא דעתך אמינא¹¹¹ כיון דגופו קנוי לו כגופו דמי קא משמע לן דלא. **אלא כשם שאומרים לו לאדם על שורו וחמורו שמתו המקום ימלא חסרונך כך אומרים לו לאדם על עבדו ושפחתו שמתו המקום ימלא חסרונך והעבדים [והשפחות] אין מספידין אותם ואין קורין אותן לא אבא פלוני ולא אימא פלונית.**פי' שלא יבוא לטעות אחר הקורא ולומר בן עבד הוא ויבא לפסלו¹¹². **ואין קורין אבות אלא לשלשה.** פי' דרך כבוד קאמר דאין קורין אבות דרך כלל לכל ישראל אלא לשלשה אברהם אבינו יצחק אבינו יעקב אבינו¹¹³. **וכן אין קורין אמהות אלא לארבע שרה ורבקה רחל ולאה.**
+[גמ'] **תנו רבנן העבדים והשפחות אין עומדין עליהם בשורה.** פי' דרכן היה לעשות שורות לאבל בחזרתו ואין שורה פחותה מעשרה¹¹⁰. **ואין אומרים עליהם ברכת אבלים.** פי' ברכות הן שהיו אומרין ברחבה וסדורן במס' כתובות [ח, ב]. **ומעשה שמתה שפחתו של רבי אליעזר ונכנסו אחריו תלמידיו לנחמו כיון שראה אותם עלה לעלייה ונכנסו אחריו נכנס לו לאפולין ונכנסו אחריו נכנס לטרקלין ונכנסו אחריו אמר להם כמדומה אני שאתם נכוין בפושרין עכשיו אי אתם נכוין אפילו בחמי חמין לא כך שניתי לכם העבדים והשפחות אין עומדין עליהן בשורה ואין אומרים עליהם ברכת אבלים ולא תנחומי אבלים.** פי' סלקא דעתך אמינא¹¹¹ כיון דגופו קנוי לו כגופו דמי קא משמע לן דלא. **אלא כשם שאומרים לו לאדם על שורו וחמורו שמתו המקום ימלא חסרונך כך אומרים לו לאדם על עבדו ושפחתו שמתו המקום ימלא חסרונך והעבדים [והשפחות] אין מספידין אותם ואין קורין אותן לא אבא פלוני ולא אימא פלונית.** פי' שלא יבוא לטעות אחר הקורא ולומר בן עבד הוא ויבא לפסלו¹¹². **ואין קורין אבות אלא לשלשה.** פי' דרך כבוד קאמר דאין קורין אבות דרך כלל לכל ישראל אלא לשלשה אברהם אבינו יצחק אבינו יעקב אבינו¹¹³. **וכן אין קורין אמהות אלא לארבע שרה ורבקה רחל ולאה.**
 
 footnotes:
 ¹¹⁰ משנה מגילה כג, ב.
@@ -26801,7 +26801,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/17b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/17b:1)
 
 
-**מי שמתו מוטל לפניו פטור מקרית שמע ומן התפלה ומן התפלין ומכל מצות האמורות בתורה¹.**פי' טעמא דפטורא לאו משום אבלות דהא איהו לעולם לא מחייב באבילות עד שיסתם הגולל², ותו דהא קימא לן [לעיל יא, א] אבל חייב בכל המצות האמורות בתורה חוץ מן התפלין שנאמר בהן פאר³. ופטורא נמי לא משום צערא דמשום צערא דרשות דלאו מצוה לא מיפטר כדאיתא לעיל בגמ' [שם]. אלא משום עוסק במצוה שעוסק בקבורתו של מתו, ולאו דוקא בשעוסק אלא אפילו יושב ובטל פטור דזהו כבודו של מת שלא יסיח דעתו ממנו לענינים אחרים כל זמן שלא נקבר⁴. והכי מוכח בירושלמי [כב, א] בחד לישנא דפרישנא התם טעמא משום כבודו של מת⁵, ו[הכי נמי תני] בתוספתא דמסכת שמחות [פ"י]⁶, ובגמ' נמי מוכח הכי דאמרינן התם מתו אף על פי שאינו משמרו כלומר אף על פי שאינו עוסק בו ואפילו הכי פטור⁷ וכדפרישנא. הילכך אפילו בשאין המת מוטל עליו לקברו כלל כגון אחותו נשואה שהיא מוטלת על בעלה אף זה פטור⁸, שזהו כבודו של מת שכל שהוא חייב באבילותו ואפילו מדרבנן⁹ כגון אחותו נשואה שהיא מוטלת על בעלה אף זה לא יסיח דעתו לענין אחר כלל עד שיהא נקבר. מיהו נמסר לאחרים או לכתפים אמרינן בירושלמי [כב, ב] דחייב דנמסר שאני¹⁰.
+**מי שמתו מוטל לפניו פטור מקרית שמע ומן התפלה ומן התפלין ומכל מצות האמורות בתורה¹.** פי' טעמא דפטורא לאו משום אבלות דהא איהו לעולם לא מחייב באבילות עד שיסתם הגולל², ותו דהא קימא לן [לעיל יא, א] אבל חייב בכל המצות האמורות בתורה חוץ מן התפלין שנאמר בהן פאר³. ופטורא נמי לא משום צערא דמשום צערא דרשות דלאו מצוה לא מיפטר כדאיתא לעיל בגמ' [שם]. אלא משום עוסק במצוה שעוסק בקבורתו של מתו, ולאו דוקא בשעוסק אלא אפילו יושב ובטל פטור דזהו כבודו של מת שלא יסיח דעתו ממנו לענינים אחרים כל זמן שלא נקבר⁴. והכי מוכח בירושלמי [כב, א] בחד לישנא דפרישנא התם טעמא משום כבודו של מת⁵, ו[הכי נמי תני] בתוספתא דמסכת שמחות [פ"י]⁶, ובגמ' נמי מוכח הכי דאמרינן התם מתו אף על פי שאינו משמרו כלומר אף על פי שאינו עוסק בו ואפילו הכי פטור⁷ וכדפרישנא. הילכך אפילו בשאין המת מוטל עליו לקברו כלל כגון אחותו נשואה שהיא מוטלת על בעלה אף זה פטור⁸, שזהו כבודו של מת שכל שהוא חייב באבילותו ואפילו מדרבנן⁹ כגון אחותו נשואה שהיא מוטלת על בעלה אף זה לא יסיח דעתו לענין אחר כלל עד שיהא נקבר. מיהו נמסר לאחרים או לכתפים אמרינן בירושלמי [כב, ב] דחייב דנמסר שאני¹⁰.
 
 footnotes:
 ¹ כ"ה במשנה שבגמ' אבל ברי"ף שלפנינו ליתא מכל מצות האמורות בתורה, וכן ליתא בש"ס כת"י וברוב הראשונים כמ"ש בדק"ס, אבל אין בזה מחלוקת לדינא דבברייתא שבגמ' גרסינן לה לכו"ע כמ"ש הראשונים. אכן בתר"י כתב דבספרים המדוייקים ל"ג לה גם בברייתא, ומיהו מסקי בשם רבם דפטור אף משאר מצות יעו"ש, ועיין מאירי.
@@ -26834,7 +26834,7 @@ footnotes:
 
 
 [רי"ף י, ב]
-**נושאי המטה וחילופיהן וחילופי חילופיהן שלפני המטה ושלאחר המטה את שהמטה צורך בהן פטורין את שאין המטה צורך בהן חייבין ואלו ואלו פטורין מן התפלה.**פי' דאף על גב דאין המטה צורך בהם הרי הם עומדין ומזומנין לכך אם שמא יצטרכו, ומשום הכי פטרינהו רבנן מן התפלה מיהת דהיא מדבריהם¹³.
+**נושאי המטה וחילופיהן וחילופי חילופיהן שלפני המטה ושלאחר המטה את שהמטה צורך בהן פטורין את שאין המטה צורך בהן חייבין ואלו ואלו פטורין מן התפלה.** פי' דאף על גב דאין המטה צורך בהם הרי הם עומדין ומזומנין לכך אם שמא יצטרכו, ומשום הכי פטרינהו רבנן מן התפלה מיהת דהיא מדבריהם¹³.
 
 footnotes:
 ¹³ וכן פי' רש"י, אך בפיה"מ פירש הטעם מחמת שלבם טרוד. והנה גי' רש"י את שלאחר המטה צורך בהם חייבין ופי' רש"י דחייבין בק"ש הואיל שכבר יצאו ידי חובתם מן המת, ותמוה דכיון דנשאוהו כבר הרי דאין למטה צורך בהם ואם יש צורך בהם למה יתחייבו וכן תמהו תוס', אך עפ"ד רבינו יש בזה ביאור דגם אלו שלאחר המטה עומדין ומזומנין לכך אם שמא יצטרכו להם ומ"מ אי"ז פוטרם כיון שכבר יצאו יד"ח מן המת וכבר זכו במצות נשיאת המת ועתה אי"ז אלא רשות ולא חובה שמוטלת עליהם, ועיין תוס' הרא"ש בשם רגמ"ה. ולפ"ז הא דקאמר אלו ואלו פטורין מן התפלה היינו אלו שלאחר המטה צורך בהם אבל שאר המלוין חייבין, וזהו ג"כ דעת רבינו דכיון שהם סמוכים למטה ואם שמא יצטרכו להם הם עומדים ומזומנים לכך פטרום מן התפלה, ואע"פ דרבינו לא גרס כרש"י מ"מ בזה סובר כמותו דאל"ה למה יפטרו אותם מתפלה, אבל בפיה"מ מבואר דכל המלוין פטורין מתפלה וכ"ה בפ"ד מהל' ק"ש ולפ"ז קשיא באמת למה יפטרו אותם מתפלה ולהכי פי' מחמת שלבם טרוד ואין יכולים לכוין לבם בתפלה. ועיין בתוה"א שהביא ממס' שמחות דפטורין גם מן התפלין וזה אתיא כטעמא דהר"מ דמשום שלבם טרוד פטורין מתפלין יעו' פ"ד תפלין הי"ג.
@@ -26845,7 +26845,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/17b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/17b:4)
 
 
-[גמ']**מוטל לפניו אין שאין מוטל לפניו לא ורמינהי מי שמתו מוטל לפניו אוכל בבית אחר אין לו בית אחר אוכל בבית חבירו אין לו בית לחבירו עושה מחיצה ואוכל אין לו דבר לעשות מחיצה מחזיר פניו ואוכל ואינו מיסב ואוכל ואינו אוכל בשר ואינו שותה יין ואינו מברך ואינו מזמן ואין מברכין ואין מזמנין עליו.**פי' יש שפירשו¹⁴ אינו מברך המוציא [ואינו מזמן ברכת המזון ואין מברכין עליו המוציא] ואין מזמנין עליו ברכת המזון, ואיכא דקשיא ליה¹⁵ מאי קאמר אין מברכין עליו אחרים המוציא דהא ברכת הנהנין היא ואינו מוציא אלא בשלא יצא¹⁶ וכיון שכן אותן אחרים אמאי אין מברכין לעצמן, ולאו מילתא היא דלא מיתמר לענין עיכובא דאותן אחרים אלא לענין עיכובא דאבל דאין לו לברך לא הוא ולא שישמע מפי אחרים¹⁷, וכן אמרו בירושלמי [כב, ב] אם בירך אין עונין אחריו אמן ואם אחרים בירכו אין (עונין) [עונה] אחריהם אמן דאף על גב דעונין אמן אחר ברכות שאין אדם יוצא בהן¹⁸ הני מילי איניש דעלמא דאיתיה בכלל ברכה מה שאין כן בזה¹⁹.
+[גמ'] **מוטל לפניו אין שאין מוטל לפניו לא ורמינהי מי שמתו מוטל לפניו אוכל בבית אחר אין לו בית אחר אוכל בבית חבירו אין לו בית לחבירו עושה מחיצה ואוכל אין לו דבר לעשות מחיצה מחזיר פניו ואוכל ואינו מיסב ואוכל ואינו אוכל בשר ואינו שותה יין ואינו מברך ואינו מזמן ואין מברכין ואין מזמנין עליו.** פי' יש שפירשו¹⁴ אינו מברך המוציא [ואינו מזמן ברכת המזון ואין מברכין עליו המוציא] ואין מזמנין עליו ברכת המזון, ואיכא דקשיא ליה¹⁵ מאי קאמר אין מברכין עליו אחרים המוציא דהא ברכת הנהנין היא ואינו מוציא אלא בשלא יצא¹⁶ וכיון שכן אותן אחרים אמאי אין מברכין לעצמן, ולאו מילתא היא דלא מיתמר לענין עיכובא דאותן אחרים אלא לענין עיכובא דאבל דאין לו לברך לא הוא ולא שישמע מפי אחרים¹⁷, וכן אמרו בירושלמי [כב, ב] אם בירך אין עונין אחריו אמן ואם אחרים בירכו אין (עונין) [עונה] אחריהם אמן דאף על גב דעונין אמן אחר ברכות שאין אדם יוצא בהן¹⁸ הני מילי איניש דעלמא דאיתיה בכלל ברכה מה שאין כן בזה¹⁹.
 
 footnotes:
 ¹⁴ כן פי' רש"י.
@@ -26878,7 +26878,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/18a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/18a:1)
 
 
-**ופטור מקרית שמע ומן התפלה ומן התפלין ומכל מצות האמורות בתורה. ובשבת מיסב ואוכל.**כלומר אפילו דרך כבוד ותענוג.**ואוכל ושותה יין ומברך ומזמן ומברכין עליו.**פי' כאדם אחר דעלמא, והיכא דהוי בור ואידך סופר מברך האיך ובור יוצא²⁴.**ומזמנין עליו וחייב בכל מצות האמורות בתורה.** פי' מדנקט בשבת דוקא בשבת דאין לו עסק קבורה כלל, אבל ביום טוב אפילו ביום ראשון כיון דאיכא עסק קבורה דאפשר על ידי גוים דינו שיפטר מכולן כחול²⁵.
+**ופטור מקרית שמע ומן התפלה ומן התפלין ומכל מצות האמורות בתורה. ובשבת מיסב ואוכל.** כלומר אפילו דרך כבוד ותענוג. **ואוכל ושותה יין ומברך ומזמן ומברכין עליו.** פי' כאדם אחר דעלמא, והיכא דהוי בור ואידך סופר מברך האיך ובור יוצא²⁴. **ומזמנין עליו וחייב בכל מצות האמורות בתורה.** פי' מדנקט בשבת דוקא בשבת דאין לו עסק קבורה כלל, אבל ביום טוב אפילו ביום ראשון כיון דאיכא עסק קבורה דאפשר על ידי גוים דינו שיפטר מכולן כחול²⁵.
 
 footnotes:
 ²⁴ היינו לפי' רמב"ן דאין מברכין עליו בהמ"ז בלא זימון א"כ צריך לפרש מברכין עליו כשהוא בור, אבל לרש"י דאין מברכין עליו המוציא הרי בהמוציא אין מצוה ליחלק, והיינו להתוס' מה, א ד"ה אם אבל לרש"י גופיה שם בע"ב אף בהמוציא מצוה ליחלק.
@@ -27015,7 +27015,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/18a:12](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/18a:12)
 
 
-**אמר⁵¹ ר' זריקא אמר ר' אמי אמר ר' שמעון בן לקיש אין אומרים בפני המת אלא דבריו של מת.**כלומר הצריכין לו⁵². **אמר רב אבא בר כהנא לא נצרכא אלא לדברי תורה אבל מילי דעלמא לא.** כלומר דדברי תורה אסור אבל מילי דעלמא שרי. **ואיכא דאמרי אמר רב אבא בר כהנא לא נצרכא אלא לדברי תורה וכל שכן מילי דעלמא. וקא כתב רבינו האי גאון ז"ל משמא דקמאי דכלישנא קמא עבדינן ואין אומרים דברי תורה בפני המת אלא דבריו בלבד** כלומר הצריכין לו **אבל מילי דעלמא אמרינן⁵³.**
+**אמר⁵¹ ר' זריקא אמר ר' אמי אמר ר' שמעון בן לקיש אין אומרים בפני המת אלא דבריו של מת.** כלומר הצריכין לו⁵². **אמר רב אבא בר כהנא לא נצרכא אלא לדברי תורה אבל מילי דעלמא לא.** כלומר דדברי תורה אסור אבל מילי דעלמא שרי. **ואיכא דאמרי אמר רב אבא בר כהנא לא נצרכא אלא לדברי תורה וכל שכן מילי דעלמא. וקא כתב רבינו האי גאון ז"ל משמא דקמאי דכלישנא קמא עבדינן ואין אומרים דברי תורה בפני המת אלא דבריו בלבד** כלומר הצריכין לו **אבל מילי דעלמא אמרינן⁵³.**
 
 footnotes:
 ⁵¹ גמ' ג, ב. ועיין לעיל הערה 35 מ"ש לבאר בדין זה.
@@ -27062,7 +27062,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/19a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/19a:2)
 
 
-פיסקא. **נושאי המטה וחילופיהן. תנו רבנן אין מוציאין את המת סמוך לקרית שמע.**פי' מפני ביטול קרית שמע. **ואם התחילו אין מפסיקין.** פי' ומיהו בגמ' אמרינן דאדם חשוב בתורה אפילו אתחולי מתחלינן⁵⁶.
+פיסקא. **נושאי המטה וחילופיהן. תנו רבנן אין מוציאין את המת סמוך לקרית שמע.** פי' מפני ביטול קרית שמע. **ואם התחילו אין מפסיקין.** פי' ומיהו בגמ' אמרינן דאדם חשוב בתורה אפילו אתחולי מתחלינן⁵⁶.
 
 footnotes:
 ⁵⁶ וכן הרא"ש לא הביא דין אדם חשוב וכתב הטור בסי' עב דאינו יודע למה השמיטו וע"ש בב"י בזה.
@@ -27073,7 +27073,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/19a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/19a:3)
 
 
-**תנו רבנן העם העוסקין בהספד בזמן שהמת מוטל לפניהם נשמטין אחד אחד וקורין.** פי' ולא כולן, שלא יניחו את המת יחיד משום כבודו של מת⁵⁷, ואין יכולין לקרות עם המת משום דאסור כדאמרן לעיל⁵⁸.**אין המת לפניהם הם יושבין וקורין והוא יושב ודומם הם עומדין ומתפללין והוא עומד ומצדיק עליו את הדין ואומר⁵⁹ יהי רצון מלפניך ה' אלהינו שתגדור פרצותינו ופרצות עמך ישראל ברחמים.**
+**תנו רבנן העם העוסקין בהספד בזמן שהמת מוטל לפניהם נשמטין אחד אחד וקורין.** פי' ולא כולן, שלא יניחו את המת יחיד משום כבודו של מת⁵⁷, ואין יכולין לקרות עם המת משום דאסור כדאמרן לעיל⁵⁸. **אין המת לפניהם הם יושבין וקורין והוא יושב ודומם הם עומדין ומתפללין והוא עומד ומצדיק עליו את הדין ואומר⁵⁹ יהי רצון מלפניך ה' אלהינו שתגדור פרצותינו ופרצות עמך ישראל ברחמים.**
 
 footnotes:
 ⁵⁷ מבואר דלולי טעמא דכבוד המת היו הכל מפסיקים לקרות ולא אמרי' העוסק במצוה וכו' ולכן באינו לפניהם כולן יושבין וקורין וביאר רבינו הטעם לקמן כיון דאינה מצוה עוברת דאח"כ יכולים לחזור להספיד ויעומ"ש בזה לקמן.
@@ -27086,7 +27086,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/19a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/19a:4)
 
 
-מתני'. קברו את המת וחזרו אם יכולין להתחיל ולגמור, פי' קרית שמע, ויהיה⁶⁰ שהות ביום**עד שלא יגיעו לשורה יתחילו ואם לאו לא יתחילו.**פי' שורה זו היא שורה שעושין לאבלים בחזרתן מבית הקברות ואומרים שם דברים⁶¹, ואף על גב דאמרינן לעיל דאין מוציאין את המת סמוך לקרית שמע הא אתיא בשטעו וכסבורין שיש שהות ביום⁶² אי נמי באדם חשוב.**העומדים [בשורה] הפנימיים פטורין והחיצונים חייבין.**פי' [וטעמא] דמתניתין דאמר דפטירי פנימיים משום עוסק במצוה פטור מן המצוה⁶³, וכיון שכן תמיהא מילתא עד שלא הגיעו לשורה אמאי אין מתחילין קרית שמע וגומרין⁶⁴ וליפטרו ממצות [שורה] משום עוסק במצוה דהא עסקי בקרית שמע, איכא למימר דאתחלתא דהא מצוה משעת קבורה היא דשורה מענין קבורה היא וכבוד מתים⁶⁵ וחיים וכיון דכן אישתכח דהיא קודמת⁶⁶. וכי תימא מאי שנא הא דפטרינן להו לכולהו פנימיים מקרית שמע טפי מיהא דתניא לעיל בגמ' העם העוסקין בהספד בזמן שהמת מוטל לפניהם נשמטין אחד אחד וקורין אין המת לפניהם הם יושבין וקורין, איכא למימר התם אין הקריאה מעכבת בהספד שאפשר לחזור בו⁶⁷ אבל כאן מצות שורה מצוה עוברת היא.
+מתני'. קברו את המת וחזרו אם יכולין להתחיל ולגמור, פי' קרית שמע, ויהיה⁶⁰ שהות ביום **עד שלא יגיעו לשורה יתחילו ואם לאו לא יתחילו.** פי' שורה זו היא שורה שעושין לאבלים בחזרתן מבית הקברות ואומרים שם דברים⁶¹, ואף על גב דאמרינן לעיל דאין מוציאין את המת סמוך לקרית שמע הא אתיא בשטעו וכסבורין שיש שהות ביום⁶² אי נמי באדם חשוב. **העומדים [בשורה] הפנימיים פטורין והחיצונים חייבין.** פי' [וטעמא] דמתניתין דאמר דפטירי פנימיים משום עוסק במצוה פטור מן המצוה⁶³, וכיון שכן תמיהא מילתא עד שלא הגיעו לשורה אמאי אין מתחילין קרית שמע וגומרין⁶⁴ וליפטרו ממצות [שורה] משום עוסק במצוה דהא עסקי בקרית שמע, איכא למימר דאתחלתא דהא מצוה משעת קבורה היא דשורה מענין קבורה היא וכבוד מתים⁶⁵ וחיים וכיון דכן אישתכח דהיא קודמת⁶⁶. וכי תימא מאי שנא הא דפטרינן להו לכולהו פנימיים מקרית שמע טפי מיהא דתניא לעיל בגמ' העם העוסקין בהספד בזמן שהמת מוטל לפניהם נשמטין אחד אחד וקורין אין המת לפניהם הם יושבין וקורין, איכא למימר התם אין הקריאה מעכבת בהספד שאפשר לחזור בו⁶⁷ אבל כאן מצות שורה מצוה עוברת היא.
 
 footnotes:
 ⁶⁰ צ"ל ולא יהיה שהות ביום וכדמוכח בהמשך דברי רבינו שכתב דטעו וסברו דיהיה שהות ביום, ומפורש בדברי רבינו בסמוך דמצות שורה פוטרתו ממצות ק"ש אלמא דגם בלא יהיה שהות ביום מצות שורה קודמת, ועל כרחך צ"ל ולא יהיה, והכי פירושא דאם יש שהות ביום גם אם יוכל להתחיל ולגמור לפני שיגיע לשורה אי"צ להתחיל דהא יכול לקוראה אח"כ בניחותא ובפרט באופן שאין יכול לקרות אלא פס' אחד, ולכן פי' דאין שהות ביום ואפ"ה אם יגיעו לשורה לפני שיגמרו מצות שורה קודמת למצות ק"ש וכפי שביאר בסמוך הטעם בזה. אכן בר"מ ק"ש פ"ד ה"ו כתב ואם לאו לא יתחילו אלא ינחמו את האבלים ולאחר שיפטרו מהן יתחילו לקרות ומבואר דאיירי בדאיכא שהות ביום ומדוייק דאם לא יוכלו לקרות אח"כ יש להם לקרוא ק"ש ואח"כ לנחם וכן דייקו בכ"מ ובקרי"ס (ובסמוך יתבאר פלוגתייהו דרבינו והר"מ בזה) ולהר"מ אע"פ דיש שהות ביום אם יכולין להתחיל ולגמור לפני שיגיעו לשורה יתחילו כיון שהגיע זמן ק"ש דסובר הר"מ דכל שהגיע זמנה צריך לקיימה מיד ולא לדחותה וכ"מ בה"ה שם וכן בפ"ב ה"ה (ובברייתא ד, ב תניא דלא יאכל ויישן אדם לפני ק"ש ותפ"ע שמא ימשך אבל הר"מ הביאה לענין תפלה בלבד בפ"ו תפלה ה"ז אבל לענין ק"ש לא הביאה ונר' דסובר דק"ש אגב תפלה נקט דבק"ש לא בעינן לטעמא דשמא ימשך אלא מעיקר דינה מיד שהגיע זמנה הוטלה עליו המצוה וצריך לעשותה אלא דכל שעשאה עד עה"ש יצא יד"ח). ובמאירי כתב דאם רצו לקרוא ויכולין להתחיל ולגמור לפני שיגיעו לשורה יקראו והיינו דמפרש דיש שהות ביום וסובר דאי"צ לקרותה משהגיע זמנה ולהכי מפרש לה ברצו (וע"ש דהביא מחלוקת באופן שלא יהיה שהות ביום אח"כ אם מצות שורה דוחה למצות ק"ש או לאו ויתב' בסמוך).
@@ -27155,7 +27155,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/20a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/20a:1)
 
 
-**מתני'. נשים ועבדים וקטנים פטורין מקרית שמע ומן התפלין וחייבין בתפלה ומזוזה וברכת המזון.**פי' לית כאן קטנים ואשיגרת לישן הוא⁷³ ואגב נשים ועבדים נקטינהו לכולהו אגב שיטפא איידי דמרגלא תדירא בפומיה, אבל קטנים לא משכחת בהו פטורים (בהן) [בהנך] וחייבין באידך אלא אי בני חינוך נינהו להני מילי הכא והכא חייבין דאביהן חייב להרגילן⁷⁴ ואי לא הכא והכא פטורין⁷⁵.
+**מתני'. נשים ועבדים וקטנים פטורין מקרית שמע ומן התפלין וחייבין בתפלה ומזוזה וברכת המזון.** פי' לית כאן קטנים ואשיגרת לישן הוא⁷³ ואגב נשים ועבדים נקטינהו לכולהו אגב שיטפא איידי דמרגלא תדירא בפומיה, אבל קטנים לא משכחת בהו פטורים (בהן) [בהנך] וחייבין באידך אלא אי בני חינוך נינהו להני מילי הכא והכא חייבין דאביהן חייב להרגילן⁷⁴ ואי לא הכא והכא פטורין⁷⁵.
 
 footnotes:
 ⁷³ תפס לשון הירושלמי מגילה כא, א (בענין אחר) לית כאן חרש באשגרת לשון היא.
@@ -27171,7 +27171,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/20b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/20b:1)
 
 
-גמ'. **קרית שמע ותפלין דהוה ליה מצות עשה שהזמן גרמא וכל מצות עשה שהזמן גרמא נשים פטורות.** פי' דקסבר לילה לאו זמן תפלין⁷⁶ והילכך הזמן גרמא שאינה אלא ביום, וקרית שמע בשכבך ובקומך⁷⁷, אבל חייבין בתפלה דרחמי אינון⁷⁸.**ובמזוזה ובברכת המזון דהוה ליה שלא הזמן גרמא נשים חייבות.** פי' ומיהו בגמרא מספקא לן נשים חייבות בברכת המזון דאוריתא או דרבנן⁷⁹.
+גמ'. **קרית שמע ותפלין דהוה ליה מצות עשה שהזמן גרמא וכל מצות עשה שהזמן גרמא נשים פטורות.** פי' דקסבר לילה לאו זמן תפלין⁷⁶ והילכך הזמן גרמא שאינה אלא ביום, וקרית שמע בשכבך ובקומך⁷⁷, אבל חייבין בתפלה דרחמי אינון⁷⁸. **ובמזוזה ובברכת המזון דהוה ליה שלא הזמן גרמא נשים חייבות.** פי' ומיהו בגמרא מספקא לן נשים חייבות בברכת המזון דאוריתא או דרבנן⁷⁹.
 
 footnotes:
 ⁷⁶ בעירובין צו, א מבואר דגם למד"א לילה זמן תפלין אם שבת וי"ט לאו זמן תפלין חשיב מ"ע שהזמ"ג וצ"ל כונת רבינו אם שוי"ט זמן תפלין.
@@ -27354,7 +27354,7 @@ footnotes:
 
 
 [רי"ף יג, א]
-ו**אמר רב יהודה אמר שמואל התפלל ונכנס לבית הכנסת ומצא ציבור שמתפללין אם יכול לחדש בה דבר בתפלתו כדי שתהא תפלתו תחנונים יתפלל ואם לאו אל יתפלל. אמר רב נחמן כי הוינן בי רבה [בר] אבוה איבעיא לן הני בני בי רב דטעו ומתחלי בתפלת חול בשבת מהו שיגמור אמר להו גומר כל אותו ברכה דבדין הוא דבעי לצלויי שמנה עשרה ומשום כבוד שבת לא אטרחוה רבנן.**פי' ובתפלת מוספין דליכא למימר האי טעמא דאמרינן דבדין הוא דבעי לצלויי שמנה עשרה, פוסק ואפילו באמצע ברכה¹¹⁹, לבד מאתה חונן שאם התחיל בה גומר שאם אין דעה אין תפלה וכדאיתא התם בירושלמי [לא, ב]¹²⁰.
+ו**אמר רב יהודה אמר שמואל התפלל ונכנס לבית הכנסת ומצא ציבור שמתפללין אם יכול לחדש בה דבר בתפלתו כדי שתהא תפלתו תחנונים יתפלל ואם לאו אל יתפלל. אמר רב נחמן כי הוינן בי רבה [בר] אבוה איבעיא לן הני בני בי רב דטעו ומתחלי בתפלת חול בשבת מהו שיגמור אמר להו גומר כל אותו ברכה דבדין הוא דבעי לצלויי שמנה עשרה ומשום כבוד שבת לא אטרחוה רבנן.** פי' ובתפלת מוספין דליכא למימר האי טעמא דאמרינן דבדין הוא דבעי לצלויי שמנה עשרה, פוסק ואפילו באמצע ברכה¹¹⁹, לבד מאתה חונן שאם התחיל בה גומר שאם אין דעה אין תפלה וכדאיתא התם בירושלמי [לא, ב]¹²⁰.
 
 footnotes:
 ¹¹⁹ וכ"ד הר"מ תפלה פ"י ה"ז ותר"י וסמ"ג, אבל הראב"ד הביאו הרשב"א פליג וכן דעת הרא"ש והטור סי' קז.
@@ -27369,7 +27369,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/21b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/21b:1)
 
 
-**אמר רב הונא הנכנס לבית הכנסת ומצא ציבור שמתפללין אם יכול להתחיל ולגמור עד שלא יגיע שליח ציבור למודים יתפלל ואם לאו לא יתפלל רבי יהושע בן לוי אמר אם יכול להתחיל ולגמור עד שלא יגיע שליח ציבור לקדוש יתפלל ואם לאו אל יתפלל במאי קמיפלגי רב הונא סבר יחיד אומר קדוש.** כלומר בתפלתו, הילכך אין לו להמתין בשביל קדושה דשליח ציבור. **ורבי יהושע בן לוי סבר אין היחיד אומר קדוש.** אבל בדרב הונא דאמר דממתין למודים דכולי עלמא מודו¹²¹. **וכן אמר רבי יצחק אין היחיד אומר קדוש¹²² שנאמר ונקדשתי בתוך בני ישראל כל דבר שבקדושה אין פחות מעשרה.**ומפרש בגמרא דאתיא תוך תוך כתיב הכא ונקדשתי בתוך בני ישראל וכתיב [התם] הבדלו מתוך העדה הרעה הזאת, ולהלן הוו עשרה דלא הוו יהושע וכלב.
+**אמר רב הונא הנכנס לבית הכנסת ומצא ציבור שמתפללין אם יכול להתחיל ולגמור עד שלא יגיע שליח ציבור למודים יתפלל ואם לאו לא יתפלל רבי יהושע בן לוי אמר אם יכול להתחיל ולגמור עד שלא יגיע שליח ציבור לקדוש יתפלל ואם לאו אל יתפלל במאי קמיפלגי רב הונא סבר יחיד אומר קדוש.** כלומר בתפלתו, הילכך אין לו להמתין בשביל קדושה דשליח ציבור. **ורבי יהושע בן לוי סבר אין היחיד אומר קדוש.** אבל בדרב הונא דאמר דממתין למודים דכולי עלמא מודו¹²¹. **וכן אמר רבי יצחק אין היחיד אומר קדוש¹²² שנאמר ונקדשתי בתוך בני ישראל כל דבר שבקדושה אין פחות מעשרה.** ומפרש בגמרא דאתיא תוך תוך כתיב הכא ונקדשתי בתוך בני ישראל וכתיב [התם] הבדלו מתוך העדה הרעה הזאת, ולהלן הוו עשרה דלא הוו יהושע וכלב.
 
 footnotes:
 ¹²¹ וכ"נ בתוס' ורא"ש ותר"י ושא"ר וכ"פ בטור ושו"ע סי' קט אבל מדברי הר"מ שלא הזכיר מודים דייק הב"י דלא חייש למודים כלל וכ"כ המאירי ומשמע שם שלא גרס לה בגמ'.
@@ -27394,7 +27394,7 @@ footnotes:
 
 
 [רי"ף יג, ב]
-**גרסינן בפרק כל כתבי הקודש**[שבת קיט, ב] **אמר רבי יהושע בן לוי כל העונה אמן יהא שמו הגדול מבורך בכל כחו קורעין לו גזר דינו שנאמר בפרוע פרעות בישראל מה טעם משום דברכו את ה'.** פי' פרעות מלשון ביטול והכי קאמר בבטל ביטול הגזירות משום דברכו ה'.
+**גרסינן בפרק כל כתבי הקודש** [שבת קיט, ב] **אמר רבי יהושע בן לוי כל העונה אמן יהא שמו הגדול מבורך בכל כחו קורעין לו גזר דינו שנאמר בפרוע פרעות בישראל מה טעם משום דברכו את ה'.** פי' פרעות מלשון ביטול והכי קאמר בבטל ביטול הגזירות משום דברכו ה'.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 21b:4
@@ -27402,7 +27402,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/21b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/21b:4)
 
 
-**גרסינן בגמ' דסוטה**[מ, א] **בזמן ששליח ציבור אומר מודים העם מה הם אומרים מודים אנחנו לך ה' אלהינו על שאנו מודים לך.**פי' על שזכינו להיות עמך וחלקך ונחלתך ולהודות לך¹²⁵.**ושמואל אמר ה' אלהינו אלהי כל בשר על שאנו מודים לך נהרדעי אמרי משום רבי סימאי ברכות והודאות לשמך הגדול על שהחייתנו וחוננתנו וקיימתנו רב אחא בר יעקב מסיים בה הכי כן תחיינו ותחננו ותקיימנו ותקבצנו מארבע כנפות הארץ ותאסוף גלותנו לחצרות קדשך ונשוב לשמור חקיך ולעבדך ולעשות רצונך בלבב שלם ולהודות לך על שאנו מודים לך אמר רב פפא הילכך נימרינהו לכולהו ונימא הכי מודים אנחנו לך ה' אלהינו ואלהי אבותינו אלהי כל בשר יוצרנו יוצר בראשית ברכות והודאות לשמך הגדול על שהחייתנו וחוננתנו וקיימתנו כן תחיינו ותחננו ותקיימנו ותקבצנו מארבע כנפות הארץ ותאסוף גלותנו לחצרות קדשך ונשוב לשמור [חקיך] ולעבדך ולעשות רצונך בלבב שלם ולהודות לך על שאנו מודים לך.**
+**גרסינן בגמ' דסוטה** [מ, א] **בזמן ששליח ציבור אומר מודים העם מה הם אומרים מודים אנחנו לך ה' אלהינו על שאנו מודים לך.** פי' על שזכינו להיות עמך וחלקך ונחלתך ולהודות לך¹²⁵. **ושמואל אמר ה' אלהינו אלהי כל בשר על שאנו מודים לך נהרדעי אמרי משום רבי סימאי ברכות והודאות לשמך הגדול על שהחייתנו וחוננתנו וקיימתנו רב אחא בר יעקב מסיים בה הכי כן תחיינו ותחננו ותקיימנו ותקבצנו מארבע כנפות הארץ ותאסוף גלותנו לחצרות קדשך ונשוב לשמור חקיך ולעבדך ולעשות רצונך בלבב שלם ולהודות לך על שאנו מודים לך אמר רב פפא הילכך נימרינהו לכולהו ונימא הכי מודים אנחנו לך ה' אלהינו ואלהי אבותינו אלהי כל בשר יוצרנו יוצר בראשית ברכות והודאות לשמך הגדול על שהחייתנו וחוננתנו וקיימתנו כן תחיינו ותחננו ותקיימנו ותקבצנו מארבע כנפות הארץ ותאסוף גלותנו לחצרות קדשך ונשוב לשמור [חקיך] ולעבדך ולעשות רצונך בלבב שלם ולהודות לך על שאנו מודים לך.**
 
 footnotes:
 ¹²⁵ כלשון ברכת אהבה רבה וקרבתנו לשמך הגדול להודות לך, וברש"י בסוטה על שנתת בלבנו להיות דבוקים בך ומודים לך, וע"ש בתוס'. ובנוסח הברכה ישנם שינויים שונים ברי"ף לפנינו מאשר בגי' רבינו.
@@ -27427,7 +27427,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:1)
 
 
-פיסקא.**רבי יהודה אומר מברך לפניהם ולאחריהם.**פי' בקרית שמע ובמזון כדאיתא לעיל.**תניא רבי יהודה בן בתירא אומר אין דברי תורה מקבלין טומאה ומעשה בתלמיד אחד שהיה מגמגם וקורא למעלה מרבי יהודה בן בתירא ואמר לו בני פתח פיך ויאירו דבריך שאין דברי תורה מקבלין טומאה שנאמר הלא כה דברי כאש נאם ה' מה אש אינו מקבל טומאה אף דברי תורה אין מקבלין טומאה.**
+פיסקא. **רבי יהודה אומר מברך לפניהם ולאחריהם.** פי' בקרית שמע ובמזון כדאיתא לעיל. **תניא רבי יהודה בן בתירא אומר אין דברי תורה מקבלין טומאה ומעשה בתלמיד אחד שהיה מגמגם וקורא למעלה מרבי יהודה בן בתירא ואמר לו בני פתח פיך ויאירו דבריך שאין דברי תורה מקבלין טומאה שנאמר הלא כה דברי כאש נאם ה' מה אש אינו מקבל טומאה אף דברי תורה אין מקבלין טומאה.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 22a:2
@@ -27435,7 +27435,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:2)
 
 
-אמר רב נחמן נהוג עלמא כתלתא סבי כרבי יהודה בן בתירא בדברי תורה כרבי יאשיה בכלאים. פי' לענין כלאי הכרם, דכלאי זרעים דהיינו כל שני מיני זרעים, [ד]בארץ גופה לא אסירי בהנאה מדאורייתא, בחוצה לארץ שרי, אבל כלאי הכרם דבארץ גופה אסירי [בהנאה] מדאורייתא, בחוצה לארץ אסרינהו רבנן¹²⁷, וקאמרינן השתא דנהוג עלמא אפילו בארץ¹²⁸ בכלאי הכרם כרבי יאשיה דאמר אינו חייב עד שיזרע חטה ושעורה וחרצן במפולת יד. והני מילי דבעינן במפולת יד לענין מלקות, אבל לענין איסור הנאה אף על פי שאינו זורען באחת אלא כל המקיים שני מינין בכרם נאסר הכל בהנאה¹²⁹, בזורען בתחלה בכרם נאסר בהשרשה, ואם צמחו שם מאליהן והוא מקיימן הרי הכל נאסר בתוספת¹³⁰ ודינו כמו שמפורש בכלאים [ה, ו].**וכר' אלעאי בראשית הגז.**פי' דאמר דאין ראשית הגז נוהג בחוצה לארץ.
+אמר רב נחמן נהוג עלמא כתלתא סבי כרבי יהודה בן בתירא בדברי תורה כרבי יאשיה בכלאים. פי' לענין כלאי הכרם, דכלאי זרעים דהיינו כל שני מיני זרעים, [ד]בארץ גופה לא אסירי בהנאה מדאורייתא, בחוצה לארץ שרי, אבל כלאי הכרם דבארץ גופה אסירי [בהנאה] מדאורייתא, בחוצה לארץ אסרינהו רבנן¹²⁷, וקאמרינן השתא דנהוג עלמא אפילו בארץ¹²⁸ בכלאי הכרם כרבי יאשיה דאמר אינו חייב עד שיזרע חטה ושעורה וחרצן במפולת יד. והני מילי דבעינן במפולת יד לענין מלקות, אבל לענין איסור הנאה אף על פי שאינו זורען באחת אלא כל המקיים שני מינין בכרם נאסר הכל בהנאה¹²⁹, בזורען בתחלה בכרם נאסר בהשרשה, ואם צמחו שם מאליהן והוא מקיימן הרי הכל נאסר בתוספת¹³⁰ ודינו כמו שמפורש בכלאים [ה, ו]. **וכר' אלעאי בראשית הגז.** פי' דאמר דאין ראשית הגז נוהג בחוצה לארץ.
 
 footnotes:
 ¹²⁷ כן מבואר בקידושין לט, א. וכונת רבינו דר"נ הרי בחו"ל היה וממילא על כרחך בכלאי הכרם איירי דכלאי זרעים אינם אסורים בחו"ל, (ובכלאי זרעים מודה ר' יאשיה דחייב בשני מיני זרעים וכ"כ כל הראשונים), ואף דגוף מה שנהוג עלמא כרבי יאשיה הוא גם לענין א"י כמ"ש רבינו מ"מ איירי בחו"ל שהוא מקומו של ר"נ.
@@ -27449,7 +27449,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:3)
 
 
-**כי אתא רב זעירי אמר ביטלוה לטבילותא ואמרי לה לנטילותא מאן דאמר לטבילותא כרבי יהודה בן בתירא.**פי' דאמר דאין דברי תורה מקבלין טומאה.**ומאן דאמר לנטילותא.**פי' דהיינו נטילת ידים.**כדרב חסדא דרב חסדא לייט מאן דמהדר אמיא בעידן צלותא.**פי' והא פרישנא לעיל [טו, א] דדוקא לקרית שמע משום דזמנה עוברת כדכתיבנא לעיל¹³¹.
+**כי אתא רב זעירי אמר ביטלוה לטבילותא ואמרי לה לנטילותא מאן דאמר לטבילותא כרבי יהודה בן בתירא.** פי' דאמר דאין דברי תורה מקבלין טומאה. **ומאן דאמר לנטילותא.** פי' דהיינו נטילת ידים. **כדרב חסדא דרב חסדא לייט מאן דמהדר אמיא בעידן צלותא.** פי' והא פרישנא לעיל [טו, א] דדוקא לקרית שמע משום דזמנה עוברת כדכתיבנא לעיל¹³¹.
 
 footnotes:
 ¹³¹ ושם כתב דה"ה לתפלת שחרית ורק מנחה שיש לה שהות גדול צריך לחזר אחר מים.
@@ -27471,7 +27471,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22a:5)
 
 
-כתב רבינו ז"ל **ואיכא מאן דאמר הא דאמרינן ביטלוה לטבילותא בין לתפלה בין לדברי תורה ואיכא מאן דאמר הני מילי לדברי תורה אבל לתפלה צריך טבילה ולאו טבילה דוקא דהיא בארבעים סאה אלא רחיצה בתשעה קבין וכתב רבינו האי גאון ז"ל כיון דבגמרא ליכא בהא מילתא נקוט מנהג כל ישראל שבעלי קריין אף על פי שאין להם מים אין מתפללים עד שירחצו**עד כאן. ועיקרא דהא מילתא דודאי לגמרי ביטלוה, ובגמרא [כב, ב] איתא לענין ברכת המזון דאמרינן רב פפא ורבה בר שמואל ורב הונא בריה דרב יהושע כרוך ריפתא בהדי הדדי אמר להו רב פפא איבריך אנא דנפול עלי תשעה קבין ורבה בר שמואל אמר איבריך אנא דטבלי בארבעים סאה ואמר להו רב הונא איבריך אנא דלא הא ולא הא כלומר שלא טבלתי¹³³ כלומר דלגמרי ביטלוה, אלמא דלגמרי ביטלוה בין לברכות בין לדברי תורה בין לתפלה¹³⁴ והכי נהוג עלמא, ודברי מרנא ורבנא רבינו האיי גאון ז"ל לדורו או במקומו¹³⁵ אבל במקומות אלו לא נהגו בה כלל בין לדברי תורה בין לקרית שמע בין לתפלה וברכות.
+כתב רבינו ז"ל **ואיכא מאן דאמר הא דאמרינן ביטלוה לטבילותא בין לתפלה בין לדברי תורה ואיכא מאן דאמר הני מילי לדברי תורה אבל לתפלה צריך טבילה ולאו טבילה דוקא דהיא בארבעים סאה אלא רחיצה בתשעה קבין וכתב רבינו האי גאון ז"ל כיון דבגמרא ליכא בהא מילתא נקוט מנהג כל ישראל שבעלי קריין אף על פי שאין להם מים אין מתפללים עד שירחצו** עד כאן. ועיקרא דהא מילתא דודאי לגמרי ביטלוה, ובגמרא [כב, ב] איתא לענין ברכת המזון דאמרינן רב פפא ורבה בר שמואל ורב הונא בריה דרב יהושע כרוך ריפתא בהדי הדדי אמר להו רב פפא איבריך אנא דנפול עלי תשעה קבין ורבה בר שמואל אמר איבריך אנא דטבלי בארבעים סאה ואמר להו רב הונא איבריך אנא דלא הא ולא הא כלומר שלא טבלתי¹³³ כלומר דלגמרי ביטלוה, אלמא דלגמרי ביטלוה בין לברכות בין לדברי תורה בין לתפלה¹³⁴ והכי נהוג עלמא, ודברי מרנא ורבנא רבינו האיי גאון ז"ל לדורו או במקומו¹³⁵ אבל במקומות אלו לא נהגו בה כלל בין לדברי תורה בין לקרית שמע בין לתפלה וברכות.
 
 footnotes:
 ¹³³ אכן רש"י פירש שלא הוצרכתי לא לזו ולא לזו שלא ראיתי קרי, ואולי משמע ליה לרבינו פשטא דדברי רב הונא לא כן, ועוד י"ל דסובר דטמא שנטהר עדיף ממי שלא נטמא שהתורה קראתו טהור (כמ"ש הר"מ בפיה"מ פרה ג, ב). מיהו י"ל דרש"י מודה לזה, ועכ"פ דלא עדיף מי שלא נטמא ממי שנטהר, אלא דהכא הא לא סגי בטבילה להטהר לגמרי שהרי צריך הערב שמש ולכן מי שלא נטמא עדיף.
@@ -27500,7 +27500,7 @@ footnotes:
 
 
 [רי"ף יד, א]
-**תנו רבנן היה עומד בתפלה וראה צואה כנגדו מהלך לפניו כדי שיזרקנה לאחוריו ארבע אמות.**פי' וחוזר לראש תפלתו¹³⁸. **והתניא לצדדין לא קשיא הא דאפשר הא דלא אפשר.** פי' דאפשר יזרקנה לאחוריו דלא אפשר לאחוריו יזרקנה לצדדין.
+**תנו רבנן היה עומד בתפלה וראה צואה כנגדו מהלך לפניו כדי שיזרקנה לאחוריו ארבע אמות.** פי' וחוזר לראש תפלתו¹³⁸. **והתניא לצדדין לא קשיא הא דאפשר הא דלא אפשר.** פי' דאפשר יזרקנה לאחוריו דלא אפשר לאחוריו יזרקנה לצדדין.
 
 footnotes:
 ¹³⁸ היינו כמ"ש בסמוך במצא צואה במקומו דכיון שחטא חוזר ומתפלל ה"ה בזה, אבל תר"י כתבו בשם רבני צרפת דלא אמרו חוזר ומתפלל אלא במקום שמצוי שם צואה דחוטא הוא שלא בדק והביאו ראיה לזה מדאמרו בברייתא זו מהלך לפיו ד"א דמשמע דאי"צ להתחיל שוב בתפלה וע"כ דהכא בשלא היה מצוי שם צואה, והרשב"א ג"כ דייק דאי"צ לחזור לראש וכתב הטעם דלא הטריחוהו לבדוק כמלא עיניו משא"כ צואה במקומו היה צריך לבדוק (יעו"ש היטב סברתו) ואח"כ כתב כתר"י דגם במקומו דוקא במצוי שם צואה צריך לחזור, ועיין ב"י סי' פא דגם למסקנתו דבמקומו דוקא במצוי שם צואה מ"מ כנגדו אף במצוי ל"צ דהא דייק לה מדלא קאמר תפלתו תועבה ופליג על תר"י ע"ש ובשו"ע. אך רבינו לית ליה דיוק הרשב"א ותר"י, ומפרש דחוזר לראש תפלתו, ועיין בהערה הבאה דנראה דרבינו סובר דאף באין מצוי שם צואה צריך לחזור.
@@ -27511,7 +27511,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22b:3)
 
 
-**התפלל ומצא צואה במקומו הואיל וחטא.**כלומר דאיבעי ליה לעיוני שפיר¹³⁹. **אין תפלתו תפלה אלא צריך לחזור ולהתפלל במקום טהור.**
+**התפלל ומצא צואה במקומו הואיל וחטא.** כלומר דאיבעי ליה לעיוני שפיר¹³⁹. **אין תפלתו תפלה אלא צריך לחזור ולהתפלל במקום טהור.**
 
 footnotes:
 ¹³⁹ דעת תוס' והרא"ש ותר"י והרשב"א ועו"ר דדוקא במקום שמצוי שם צואה חייב לבדוק וחוטא הוא שלא בדק אבל בבית אי"צ לבדוק כמ"ש בדף כה, א ספק צואה בבית מותרת ואינו חוטא, ודעת השיטמ"ק דגם אם אין מצוי שם צואה וחוטא לאו במזיד קאמר דהא אי"צ לבדוק אלא בשגגה, ורבינו סתם ומשמע דסבר דגם אם אין מצוי שם צואה וכן משמע הלשון דאיבעי ליה לעיוני שפיר דאיירי במקום שאין מצוי שם צואה דמ"מ יש לו לעיין היטב וגם לעיל גבי צואה כנגדו לא כתב כהרשב"א ותר"י דאיירי במקום שאין מצוי צואה אלא כתב דחוזר לראש ומאידך גם אינו סובר כפי' השטמ"ק דהא כתב להדיא דאיבעי ליה לעיוני, והמאירי הביא דברי הראשונים דאיירי במקום שמצוי צואה ודחה דכל במקומו פושע הוא וכונתו דסמוך לו במקומו יש לו לבדוק גם במקום שאי"צ לחוש לצואה, ורבינו נראה דמחמיר טפי דהא גם לעיל גבי צואה כנגדו כתב דחוזר לראש, ואתרוייהו קשיא מההיא דספק צואה ונראה ע"פ המאירי שם בדף כה דפי' ספק צואה בבית כגון שהיה שם צואה ואינו יודע אם הוציאוה דחזקה שהוציאוה או שהריח ריח ולא הוחזקה לו צואה לשם והיינו דאיירי בספק מסויים ולא בסתם כשרוצה להתפלל ולקרות שם אם צריך לבדוק דבכה"ג באמת צריך לבדוק להמאירי במקומו עכ"פ ולרבינו אף כנגדו דכך הוא דין מחניך קדוש שמחייבו לפני שמתפלל לבדוק המקום אם הוא ראוי לתפלה (ועיין עוד בספר הבתים ק"ש פ"ג). ועיין עוד בר"מ תפלה פ"ד ה"ז וה"ח וק"ש פ"ג ה"א (ועיין תוס' עירובין סד, א ורמב"ן בלקוטות לסוגיין).
@@ -27522,7 +27522,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22b:4)
 
 
-היה עומד בתפלה ומים שותתין על ברכיו ממתין עד שיכלו המים וחוזר. פי' ממתין עד שיכלו המים יפה מגופו. ומדקאמר חוזר משמע שלא ירחיק כלל וכן יפה לו לחזור למקום תפלתו, ומיירי ודאי בשנבלעו המים במקומן שאין בהם טופח¹⁴⁰. ובשביל מים שעל בשרו אינו אסור, אפילו למאן דאמר לקמן [כה, א] צואה על בשרו אסור אף על פי שמכוסה בבגדיו, מי רגלים קילי טפי, שלא אסרה תורה אלא כנגד העמוד בלבד אבל על בשרו מותר ואפילו מדרבנן כיון שמכוסה בבגדיו¹⁴¹, ומאותן מים שעל בגדיו אינו אסור שהרי יש בגד עליון שמכסה הכל¹⁴².**להיכן הוא חוזר רב המנונא ורב חסדא חד אמר חוזר לראש וחד אמר חוזר למקום שפסק וכתב רבינו האי גאון ז"ל דהילכתא כמאן דאמר חוזר למקום שפסק ואם שהה כדי לגמור את כולה חוזר לראש.**פי' דוקא בתפלה¹⁴³ ומשום דאסור להפסיק בה¹⁴⁴ אית לה האי דינא, אבל בהלל ובמגילה וקרית שמע ובשאר ברכות באותן שיש לו רשות להפסיק בהן¹⁴⁵ אפילו שהה כדי לגמור את כולה אינו חוזר לראש.
+היה עומד בתפלה ומים שותתין על ברכיו ממתין עד שיכלו המים וחוזר. פי' ממתין עד שיכלו המים יפה מגופו. ומדקאמר חוזר משמע שלא ירחיק כלל וכן יפה לו לחזור למקום תפלתו, ומיירי ודאי בשנבלעו המים במקומן שאין בהם טופח¹⁴⁰. ובשביל מים שעל בשרו אינו אסור, אפילו למאן דאמר לקמן [כה, א] צואה על בשרו אסור אף על פי שמכוסה בבגדיו, מי רגלים קילי טפי, שלא אסרה תורה אלא כנגד העמוד בלבד אבל על בשרו מותר ואפילו מדרבנן כיון שמכוסה בבגדיו¹⁴¹, ומאותן מים שעל בגדיו אינו אסור שהרי יש בגד עליון שמכסה הכל¹⁴². **להיכן הוא חוזר רב המנונא ורב חסדא חד אמר חוזר לראש וחד אמר חוזר למקום שפסק וכתב רבינו האי גאון ז"ל דהילכתא כמאן דאמר חוזר למקום שפסק ואם שהה כדי לגמור את כולה חוזר לראש.** פי' דוקא בתפלה¹⁴³ ומשום דאסור להפסיק בה¹⁴⁴ אית לה האי דינא, אבל בהלל ובמגילה וקרית שמע ובשאר ברכות באותן שיש לו רשות להפסיק בהן¹⁴⁵ אפילו שהה כדי לגמור את כולה אינו חוזר לראש.
 
 footnotes:
 ¹⁴⁰ ע"פ הגמ' כה, א דמ"ר כל זמן שמטפיחין צריך להרחיק מהם וזש"כ שנבלעו בקרקע כ"כ שאין בהם טופח, וכ"כ תוס' בשם הר"ר יוסף, אבל תוס' בעצמם כתבו דאף אם מטפיחין מותר דרבנן הוא דגזור היכא דנפול לארעא ובכה"ג שעומד כבר בתפלתו לא אטרחוהו רבנן וכ"כ תר"י הרשב"א והרא"ש, והא דממתין עד שיכלו המים בפשוטו משום שחשוב כנגד העמוד דאסור מה"ת (ועיין ברא"ש), ומיהו בלבוש בבגדיו והמים נבלעים בהם הרי העמוד מכוסה והתורה חייבה להרחיק מעמוד ולא שזה עצמו שיוצא ממנו עמוד אוסרו (ועיין בתשו' ציץ אליעזר תחלת ח"ח).
@@ -27538,7 +27538,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/22b:5)
 
 
-**גרסינן בפרק בני העיר שמכרו רחובה של עיר**[מגילה כז, ב] **תני תנא קמיה דרב נחמן בר יצחק המתפלל מרחיק ארבע אמות ומשתין והמשתין מרחיק ארבע אמות ומתפלל אמר ליה רב נחמן בשלמא משתין מרחיק ארבע אמות ומתפלל דתנן כמה ירחיק מהן [ו]מן הצואה ארבע אמות אלא המתפלל מרחיק ארבע אמות ומשתין אי הכי קדישתינהו לכולהו שבילי דנהרדעא.**פי' אם תאמר שאסור להשתין בארבע אמות במקום שהתפללו, שהרי העם פעמים מתפללין במקום זה ופעמים במקום זה ונמצא כל נהרדעא מקודשת.**תני ישהה כלומר הא דתני ירחיק ישהה הוא ואמרינן בשלמא משתין ישהה כדי הילוך ארבע אמות ואחר כך יתפלל משום ניצוצות.**פי' שברגליו של אדם וכדי שייבשו¹⁴⁶.**אלא המתפלל ישהה כדי הילוך ארבע אמות ואחר כך ישתין מאי טעמא אמר רב אשי כל כדי הילוך ארבע אמות תפלתו של אדם סדורה לו בפיו ורחושי מרחשן שפוותיה.**
+**גרסינן בפרק בני העיר שמכרו רחובה של עיר** [מגילה כז, ב] **תני תנא קמיה דרב נחמן בר יצחק המתפלל מרחיק ארבע אמות ומשתין והמשתין מרחיק ארבע אמות ומתפלל אמר ליה רב נחמן בשלמא משתין מרחיק ארבע אמות ומתפלל דתנן כמה ירחיק מהן [ו]מן הצואה ארבע אמות אלא המתפלל מרחיק ארבע אמות ומשתין אי הכי קדישתינהו לכולהו שבילי דנהרדעא.** פי' אם תאמר שאסור להשתין בארבע אמות במקום שהתפללו, שהרי העם פעמים מתפללין במקום זה ופעמים במקום זה ונמצא כל נהרדעא מקודשת. **תני ישהה כלומר הא דתני ירחיק ישהה הוא ואמרינן בשלמא משתין ישהה כדי הילוך ארבע אמות ואחר כך יתפלל משום ניצוצות.** פי' שברגליו של אדם וכדי שייבשו¹⁴⁶. **אלא המתפלל ישהה כדי הילוך ארבע אמות ואחר כך ישתין מאי טעמא אמר רב אשי כל כדי הילוך ארבע אמות תפלתו של אדם סדורה לו בפיו ורחושי מרחשן שפוותיה.**
 
 footnotes:
 ¹⁴⁶ רש"י במגילה פי' שלא יטנפו בגדיו בניצוצות שבאמתו אבל רבינו מפרש שיתייבשו בבגד. ולכאורה הול"ל עד שיכלו מאמתו וכדלעיל דבעי עד שיכלו המים אבל שייבשו למה לן הא ליכא איסורא במ"ר על בשרו וכמ"ש רבינו לעיל.
@@ -27560,7 +27560,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23a:2)
 
 
-גרסינן בפרק אלו הן הלוקין [מכות טז, ב] **אמר רב אחאי המשהה את נקביו עובר משום בל תשקצו את נפשותיכם. אמר רב ביבי בר אביי האי מאן דשתי בקרנא דאומנא.**פי' בכלי שמקיזין בו דם.**עובר משום בל תשקצו את נפשותיכם.**
+גרסינן בפרק אלו הן הלוקין [מכות טז, ב] **אמר רב אחאי המשהה את נקביו עובר משום בל תשקצו את נפשותיכם. אמר רב ביבי בר אביי האי מאן דשתי בקרנא דאומנא.** פי' בכלי שמקיזין בו דם. **עובר משום בל תשקצו את נפשותיכם.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 23a:3
@@ -27568,7 +27568,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23a:3)
 
 
-איבעיא להו מהו שיכנס אדם בתפלין לבית הכסא קבוע. כלומר כשהן בראשו¹⁴⁷.**וישתין מים מי חיישינן שמא יפנה בהן¹⁴⁸ או לא.**ופי' בבית הכסא שאין בו צואה דאי לא ודאי חייב לחולצן בריחוק ארבע אמות כדאמרינן בסמוך¹⁴⁹, ופי' בית הכסא קבוע מקום עשוי להיפנות בו אלא שעכשיו אין בו צואה. ואע"פ שאסור ודאי להתפלל בו כיון שכבר נשתמש בו¹⁵⁰ תפלה שאני שהמקום בודאי מאוס, אבל בהנחת תפלין לא מיתסר כל היכא דלית ביה צואה¹⁵¹. אבל להשתין מיבעי לן אי גזרינן שמא יבוא להיפנות בהן.**רבינא שרי ורב אדא בר מתנה אסר אתו ושיילוה לרבא אמר להו אסור שמא יפנה בהן.**
+איבעיא להו מהו שיכנס אדם בתפלין לבית הכסא קבוע. כלומר כשהן בראשו¹⁴⁷. **וישתין מים מי חיישינן שמא יפנה בהן¹⁴⁸ או לא.** ופי' בבית הכסא שאין בו צואה דאי לא ודאי חייב לחולצן בריחוק ארבע אמות כדאמרינן בסמוך¹⁴⁹, ופי' בית הכסא קבוע מקום עשוי להיפנות בו אלא שעכשיו אין בו צואה. ואע"פ שאסור ודאי להתפלל בו כיון שכבר נשתמש בו¹⁵⁰ תפלה שאני שהמקום בודאי מאוס, אבל בהנחת תפלין לא מיתסר כל היכא דלית ביה צואה¹⁵¹. אבל להשתין מיבעי לן אי גזרינן שמא יבוא להיפנות בהן. **רבינא שרי ורב אדא בר מתנה אסר אתו ושיילוה לרבא אמר להו אסור שמא יפנה בהן.**
 
 footnotes:
 ¹⁴⁷ ה"ה בזרועו במקום הנחת תפלין והאי דנקט בראשו לאפוקי אוחזן בידו, כ"כ מג"א מג סק"א, וע"ש בפמ"ג.
@@ -27583,7 +27583,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23a:4)
 
 
-תנו רבנן הנכנס לבית הכסא חולץ תפליו ברחוק ארבע אמות ונכנס וכשהוא יוצא מרחיק ארבע אמות ומניחן דברי בית שמאי בית הלל אומרים אוחזן בידו ונכנס רבי עקיבא אומר אוחזן בבגדו ונכנס בבגדו סלקא דעתך משתלי ושאדי להו אבל אוחזן בידו [ובבגדו] ונכנס. פי' שיאחז ידו בבגדו במקום התפלין כדי שיהו מהודקים יפה בידו ולא יפלו.**ולא יניחם בחורים הסמוכים לרשות הרבים שמא נוטלין אותם עוברי דרכים ובא לידי חשד ומעשה בתלמיד אחד שהניח תפליו בחור הסמוך לרשות הרבים ובאת זונה אחת ונטלתן אמרה ראו מה נתן לי פלוני באתנני כיון ששמע אותו תלמיד כך עלה לגג ונפל ומת באותה שעה התקינו שיהא אוחזן בידו ובבגדו ונכנס.**
+תנו רבנן הנכנס לבית הכסא חולץ תפליו ברחוק ארבע אמות ונכנס וכשהוא יוצא מרחיק ארבע אמות ומניחן דברי בית שמאי בית הלל אומרים אוחזן בידו ונכנס רבי עקיבא אומר אוחזן בבגדו ונכנס בבגדו סלקא דעתך משתלי ושאדי להו אבל אוחזן בידו [ובבגדו] ונכנס. פי' שיאחז ידו בבגדו במקום התפלין כדי שיהו מהודקים יפה בידו ולא יפלו. **ולא יניחם בחורים הסמוכים לרשות הרבים שמא נוטלין אותם עוברי דרכים ובא לידי חשד ומעשה בתלמיד אחד שהניח תפליו בחור הסמוך לרשות הרבים ובאת זונה אחת ונטלתן אמרה ראו מה נתן לי פלוני באתנני כיון ששמע אותו תלמיד כך עלה לגג ונפל ומת באותה שעה התקינו שיהא אוחזן בידו ובבגדו ונכנס.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 23a:5
@@ -27592,7 +27592,7 @@ footnotes:
 
 
 [רי"ף יד, ב]
-**אמר רב מיאשא בריה דרבי יהושע בן לוי הלכה גוללן כמין ספר תורה.** פי' כשנכנס לבית הכסא חולצן בריחוק ארבע אמות וגוללן כמין ספר תורה.**ואוחזן בימינו כנגד לבו.** פי' בימינו משום שמירה יפה, כנגד [לבו] משום כבוד. **אמר רב נחמן בר יצחק ובלבד שלא תהא רצועה יוצאה מתחת ידו טפח.** פי' משום כבודן. פי' ואף על גב דלגבי שינה אמרינן [בסוכה כו, א] איפכא דלא יאחזם בידו אלא בראשו¹⁵², התם הוא משום חשש שלא יפלו מידו כשישן, ובראשו שמירתן יפה. **אמר רב אחא בר יעקב אמר רב זירא ביום גוללן כמין ספר תורה.** פי' לענין בית הכסא כדאמרן. **ואוחזן בימינו כנגד לבו ובלילה עושה להן כיס טפח ומניחן.** פי' ובלילה לאו זמן תפלין להניחן אבל אם היו בראשו אינו חולץ כדאיתא בעירובין [צו, א]¹⁵³ וקאמר הכא דאם צריך לבית הכסא חולצן ועושה להן כיס טפח ומניחן בו ומכניסן עמו¹⁵⁴, והיינו מניחן דקאמר בכיס, ומכניסן אפילו בבית הכסא. **אמר רב הונא לא שנו.** כלומר כי אמרינן ביום גוללן כמין ספר תורה. **אלא בשיש שהות ביום כדי ללבשן אבל אין שהות ביום כדי ללבשן עושה להם כיס טפח ומניחן.** כמו בלילה דמניחן בכיס ומכניסן בבית הכסא.
+**אמר רב מיאשא בריה דרבי יהושע בן לוי הלכה גוללן כמין ספר תורה.** פי' כשנכנס לבית הכסא חולצן בריחוק ארבע אמות וגוללן כמין ספר תורה. **ואוחזן בימינו כנגד לבו.** פי' בימינו משום שמירה יפה, כנגד [לבו] משום כבוד. **אמר רב נחמן בר יצחק ובלבד שלא תהא רצועה יוצאה מתחת ידו טפח.** פי' משום כבודן. פי' ואף על גב דלגבי שינה אמרינן [בסוכה כו, א] איפכא דלא יאחזם בידו אלא בראשו¹⁵², התם הוא משום חשש שלא יפלו מידו כשישן, ובראשו שמירתן יפה. **אמר רב אחא בר יעקב אמר רב זירא ביום גוללן כמין ספר תורה.** פי' לענין בית הכסא כדאמרן. **ואוחזן בימינו כנגד לבו ובלילה עושה להן כיס טפח ומניחן.** פי' ובלילה לאו זמן תפלין להניחן אבל אם היו בראשו אינו חולץ כדאיתא בעירובין [צו, א]¹⁵³ וקאמר הכא דאם צריך לבית הכסא חולצן ועושה להן כיס טפח ומניחן בו ומכניסן עמו¹⁵⁴, והיינו מניחן דקאמר בכיס, ומכניסן אפילו בבית הכסא. **אמר רב הונא לא שנו.** כלומר כי אמרינן ביום גוללן כמין ספר תורה. **אלא בשיש שהות ביום כדי ללבשן אבל אין שהות ביום כדי ללבשן עושה להם כיס טפח ומניחן.** כמו בלילה דמניחן בכיס ומכניסן בבית הכסא.
 
 footnotes:
 ¹⁵² פי' שינת עראי דשינת קבע אסורה אף כשהן בראשו שמא יפיח.
@@ -27622,7 +27622,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23b:1)
 
 
-**תנו רבנן לא יאחז אדם תפילין בידו וספר תורה בזרועו ויתפלל.** פי' דטריד בשמירתן. **ולא ישתין בהם מים ולא יישן בהם לא שינת קבע ולא שינת עראי.**פי' שמא יפלו¹⁵⁹, אבל בתפילין בראשו התירו במונח ראשו (ידיו) בין ברכיו¹⁶⁰ משום דהיא עראי כדאיתא התם בסוכה [כו, א]. **אמר שמואל סכין וקערה ומעות וככר הרי אלו כיוצא בהן.** פי' דבכל הני איכא שמא יפלו מידו ומשום הכי אל יתפלל בהן.
+**תנו רבנן לא יאחז אדם תפילין בידו וספר תורה בזרועו ויתפלל.** פי' דטריד בשמירתן. **ולא ישתין בהם מים ולא יישן בהם לא שינת קבע ולא שינת עראי.** פי' שמא יפלו¹⁵⁹, אבל בתפילין בראשו התירו במונח ראשו (ידיו) בין ברכיו¹⁶⁰ משום דהיא עראי כדאיתא התם בסוכה [כו, א]. **אמר שמואל סכין וקערה ומעות וככר הרי אלו כיוצא בהן.** פי' דבכל הני איכא שמא יפלו מידו ומשום הכי אל יתפלל בהן.
 
 footnotes:
 ¹⁵⁹ דמשום שמא יפיח ליכא דאין איסור בהפחה כיון שאוחזם בידו וכדאמר לא יאחז תפלין בידו כו' ולא יישן בהם כו' אלא דהאיסור משום שמא יפלו, ואדרבה היכא דמניחן כמצותן דליכא שמא יפלו מותר בעראי דליכא חשש של הפחה וכמ"ש רבינו וכמבואר כ"ז בסוכה כו, א לפירש"י שם. ורש"י מפרש ולא יישן בהם כבבא בפ"ע אתפלין ובמונחין על ראשו או זרועו ומשום שמא יפיח וכבר העיר הגרע"א בגהש"ס מגמ' דסוכה דעראי שרי וברייתא בנקיט להו בידיה. ועיין בר"מ פ"ד תפלין הט"ו ובכ"מ.
@@ -27658,7 +27658,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/23b:4)
 
 
-**גרסינן בפרק המקבל**[בבא מציעא קה, ב] **אמר רבי ינאי לתפלה ולתפלין ארבע קבין.**פי' של ארבע קבין אסור ופחות מזה מותר. **לתפלה דתניא הנושא משאוי על כתפו והגיע זמן תפלה פחות מארבע קבין מפשילן לאחוריו ומתפלל ארבע קבין מניחו על גבי קרקע ומתפלל. לתפלין דתניא הנושא משאוי על ראשו ותפלין בראשו אם תפלין רוצצות אסור.**פי' דחוקות. **ואם לאו מותר באיזה משאוי אמרו במשאוי של ארבע קבין. תני רבי חייא המוציא זבל על ראשו הרי זה לא יסלקם לצדדין ולא יקשרם בידו מפני שנוהג בהם מנהג בזיון אבל קושרן על זרועו במקום תפלין משום רבי שילא אמרו אפילו מטפחות שלהן אסור להניח על הראש שיש בו תפלין. וכמה.**פי' תלמודא הוא דבעי לה הילכתא בכמה. **אמר אביי ריבעא דריבעא דפומבדיתא.** פי' וליתנהו להנהו דלעיל דאמרי דשיעורא פחות מארבע קבין¹⁶⁵.
+**גרסינן בפרק המקבל** [בבא מציעא קה, ב] **אמר רבי ינאי לתפלה ולתפלין ארבע קבין.** פי' של ארבע קבין אסור ופחות מזה מותר. **לתפלה דתניא הנושא משאוי על כתפו והגיע זמן תפלה פחות מארבע קבין מפשילן לאחוריו ומתפלל ארבע קבין מניחו על גבי קרקע ומתפלל. לתפלין דתניא הנושא משאוי על ראשו ותפלין בראשו אם תפלין רוצצות אסור.** פי' דחוקות. **ואם לאו מותר באיזה משאוי אמרו במשאוי של ארבע קבין. תני רבי חייא המוציא זבל על ראשו הרי זה לא יסלקם לצדדין ולא יקשרם בידו מפני שנוהג בהם מנהג בזיון אבל קושרן על זרועו במקום תפלין משום רבי שילא אמרו אפילו מטפחות שלהן אסור להניח על הראש שיש בו תפלין. וכמה.** פי' תלמודא הוא דבעי לה הילכתא בכמה. **אמר אביי ריבעא דריבעא דפומבדיתא.** פי' וליתנהו להנהו דלעיל דאמרי דשיעורא פחות מארבע קבין¹⁶⁵.
 
 footnotes:
 ¹⁶⁵ וכן מתבאר ברש"י בב"מ ד"ה וכמה דרבי שילא פליג וכ"ה בר"מ פ"ד תפלין הכ"ג וכ"כ תר"י, ותמהו על הרי"ף שהעתיק ברייתא דנושא משאוי וכו' דהא אינה להלכה, אכן בטור סי' מא הביא הברייתא וכתב גם איסור דמטפחת והוא ע"פ הרי"ף והרא"ש שהעתיקו שניהם וצ"ע איך מתיישבים שני הדברים יחד וע"ש בב"י ושאר נו"כ מה שכתבו בזה.
@@ -27700,7 +27700,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24a:1)
 
 
-**והיכן מניחן אמר רב ירמיה בין כר לכסת שלא כנגד ראשו אמר רב המנונא בריה דרב יוסף יומא חד הוה קאימנא קמיה דרבא ואמר לי זיל אייתי לי תפילאי ואתאי ואשכחתינהו בין כר לכסת שלא כנגד ראשו והוה ידענא דההוא [יומא] יום טבילה הוה.** פי' שטבלה ביתו. **ולאגמורינן הלכה למעשה הוא דבעא.**פי' כי אמר לי אייתי תפילאי. פי' והוא שהן כלי בתוך כלי¹⁶⁷ דאי לא אסור לשמש מטתו בבית שיש בו תפלין אלא אם כן מונחים כלי בתוך כלי, וכן בית שיש בו ספר תורה אלא אם כן עושה מחיצה עשרה, כדאיתא לקמן [כה, ב].
+**והיכן מניחן אמר רב ירמיה בין כר לכסת שלא כנגד ראשו אמר רב המנונא בריה דרב יוסף יומא חד הוה קאימנא קמיה דרבא ואמר לי זיל אייתי לי תפילאי ואתאי ואשכחתינהו בין כר לכסת שלא כנגד ראשו והוה ידענא דההוא [יומא] יום טבילה הוה.** פי' שטבלה ביתו. **ולאגמורינן הלכה למעשה הוא דבעא.** פי' כי אמר לי אייתי תפילאי. פי' והוא שהן כלי בתוך כלי¹⁶⁷ דאי לא אסור לשמש מטתו בבית שיש בו תפלין אלא אם כן מונחים כלי בתוך כלי, וכן בית שיש בו ספר תורה אלא אם כן עושה מחיצה עשרה, כדאיתא לקמן [כה, ב].
 
 footnotes:
 ¹⁶⁷ משמע דהכר לא חשיב כלי אלא מלבד הכר צריכין להיות כלי בתוך כלי וכן מתבאר בל' הר"מ פ"ד תפלין הכ"ד אכן תר"י כתבו דהכר חשיב כלי וכ"פ במג"א סי' מ סק"ד. ואע"פ שגם רבינו מודה דאם פורס סודר ע"ג כלי התפלין חשוב כלי בתוך כלי (וכדפי' בסמוך הא דקאמר ופריס סודרא עלייהו) שאני התם דהסודר מכסה מלמעלה ומן הצדדין והרי התפלין בתוך הסודר אבל כשהם תחת הכר שמכסה מלמעלה אינם בתוך הכר אלא מתחתיו.
@@ -27723,7 +27723,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24a:3)
 
 
-**שנים שהיו ישנים בטלית אחת קיימא לן כרב יוסף דאמר אשתו כיון דכגופו היא מותר להחזיר פניו ולקרות.**פי' שיחזירו שניהם פניהם וערפו של זה כנגד ערפו של זה דאי לא הוה נוגע בערוה ואסור¹⁷⁰ והשתא מותר, ואף על גב דנגעי עגבות בהדי הדדי לית כאן משום נוגע בערוה אלא כנוגע בשאר בשר שבה¹⁷¹. ומיהו באשתו לא קפיד בנגיעתה ולא מהרהר אבל באיניש דעלמא מהרהר משום נגיעת עגבות¹⁷², ולהכי לא שרי אלא דוקא באשתו. **אבל אחר כגון בניו ובני ביתו כיון דלאו כגופיה הוא אסור לקרות קרית שמע עד שתהא טלית מפסקת ביניהן ואם היו בניו ובני ביתו קטנים מותר ועד כמה תינוקת בת אחת עשרה שנה ויום אחד תינוק בן שתים עשרה שנה ויום אחד וזה וזה עד דאיכא שדים נכונו ושערך צמח.** פי' שמתחיל בה סימן זה¹⁷³.
+**שנים שהיו ישנים בטלית אחת קיימא לן כרב יוסף דאמר אשתו כיון דכגופו היא מותר להחזיר פניו ולקרות.** פי' שיחזירו שניהם פניהם וערפו של זה כנגד ערפו של זה דאי לא הוה נוגע בערוה ואסור¹⁷⁰ והשתא מותר, ואף על גב דנגעי עגבות בהדי הדדי לית כאן משום נוגע בערוה אלא כנוגע בשאר בשר שבה¹⁷¹. ומיהו באשתו לא קפיד בנגיעתה ולא מהרהר אבל באיניש דעלמא מהרהר משום נגיעת עגבות¹⁷², ולהכי לא שרי אלא דוקא באשתו. **אבל אחר כגון בניו ובני ביתו כיון דלאו כגופיה הוא אסור לקרות קרית שמע עד שתהא טלית מפסקת ביניהן ואם היו בניו ובני ביתו קטנים מותר ועד כמה תינוקת בת אחת עשרה שנה ויום אחד תינוק בן שתים עשרה שנה ויום אחד וזה וזה עד דאיכא שדים נכונו ושערך צמח.** פי' שמתחיל בה סימן זה¹⁷³.
 
 footnotes:
 ¹⁷⁰ הוא ע"פ הגמ' כה, ב דעקבו נוגע בערותו אסור בק"ש והרי דנוגע בערוה אסור לקרוא (ואע"פ דלרבא אליבא דרב זביד התם מותר י"ל דערות חבירו חמירא טפי ולכו"ע אסור לקרוא), ונראה מבואר דאין האיסור משום הרהור שעל ידי שנוגע בערוה דהא אשתו דכגופו היא לא קפיד בנגיעתה ולא מהרהר, ובגמ' הוכיחו דעגבות אין בהם משום ערוה והרי דאילו היה בהם משום ערוה אסור והרי מציאות ההרהור אינה תלויה בתורת דין ערוה דידהו, וע"כ גוף הנגיעה בערוה אוסרת בקריאת שמע, ונראה דכמו דרואה ערוה אסור בק"ש מה"ת כדכתיב ולא יראה בך ערות דבר הכ"נ אסרו רבנן נוגע בערוה דכמו דזילא וגנאי הוא כשרואה ערוה הכ"נ בנוגע. אבל רש"י כתב ואפילו אשתו עמו והוא שיחזיר פניו דכל זמן שהם פונים פנים כנגד פנים פשיטא ליה דאסור דאיכא הרהור נגיעת ערוה על ידי אברי תשמיש, ומבואר דלכן בעינן החזרת פנים כדי שלא יגעו ערותן זב"ז דאיכא הרהורא בזה (ובקו' הגמ' והאיכא עגבות פירש"י דנגעי אהדדי וצ"ל דלאו דוקא נגיעת אברי תשמיש אלא בכל נגיעת ערוה בערוה אסרו). ולרש"י סגי במה שהוא מחזיר פניו אע"פ שהאשה לא החזירה פניה וכלשונו והוא שיחזיר פניו דהא תו ליכא נגיעת אברי תשמיש זה בזה (ולכאורה גם האשה תוכל לקרוא אף שלא החזירה פניה כיון שהאיש החזיר פניו וקשה דממ"ש זה יחזיר פניו וזה יחזיר פניו מבואר דלא סגי בהחזרת פנים דאחד וצ"ע), משא"כ לרבינו בעינן ששניהם יחזירו פניהם כדי שיוכל האיש לקרוא וכדכתב להדיא שיחזירו שניהם וכו' דאל"ה הרי נוגע בערוה, ומיהו לכאורה סגי במה דהאשה תחזיר פניה שיוכל האיש לקרות דהא אינו נוגע בערוה דידה, ואין לומר דמה שגופה נוגע בערותו אוסר דלמש"כ גדר האיסור הוא דנוגע דומיא דרואה וזה בין בנוגע בערות עצמו בין בערות חבירו אבל במה שאחר נוגע בערותו למה יאסר הוא והך דעקבו נוגע בערותו מצד שהוא נוגע בערוה ולא מצד שנוגעים בערותו וצ"ע (ובענין מי צריך להחזיר פניו ע"ע במג"א ובהגר"א ופמ"ג וברכ"י). ובין לרש"י בין לרבינו אין צריך אלא דלא יגעו זה בזה דכיון דשוכבין בטלית אחת נוגעים זב"ז ממילא אבל אם הם זה מול זה ואין נוגעים זב"ז ליכא איסורא וכ"ה בשו"ע סי' עג ס"א שנים שהיו ישנים בטלית אחת ובשר שניהם נוגעים זה בזה וכו' משמע דאין נוגעים אפי' החזרת פנים ל"צ (ומיהו בפמ"ג חידש דה"ה פנים להדי פנים ואין נוגעין זב"ז דלא פלוג רבנן וצ"ע). אכן בתוס' ריה"ח מבואר דגם אם אין נוגעים זב"ז אסור כיון שאין הפסק בערותן (והובא באו"ז סי' קלג) ונראה דסובר דהכא משום לא יראה דאורייתא בעינן שיחזיר פניו דהרי ערות חבירו כנגדו ואע"פ שמכוסה בהטלית כיון שגם הוא תחת הטלית חשיבא ערוה גלויה כנגדו דאסור משום לא יראה וכ"נ ממש"כ הר"מ בפ"ד ק"ש דאסור לקרות כנגד הערוה עד שיחזיר פניו ומסתבר דמקור הך לישנא דעד שיחזיר פניו מסוגיין הוא אלמא דהחזרת פנים משום ערוה כנגדו הוא (ולדידיה סגי במה שהאיש בלבד מחזיר פניו וכ"ה בלשון הר"מ) וכן מתבאר בחי' הרשב"א גבי והאיכא עגבות בפירושו לדעת רש"י ובלשונו בסוה"ד ע"ש. ויל"ע בזה בראשו בתוך הטלית ובראשו מחוץ לטלית ואכמ"ל.
@@ -27755,7 +27755,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:1)
 
 
-**תנו רבנן היה ישן בטליתו ואינו יכול להוציא ראשו מפני הצינה חוצץ בטליתו עד צוארו וקורא קרית שמע ויש אומרים עד לבו ותנא קמא הרי לבו רואה את הערוה.**פי' דודאי גילוי ערוה לא משום חזיתא בלחוד איתסרא, דהא סומא ערום בודאי אסור לקרות קרית שמע, וכן מי שמעצם עיניו והוא ערום או בלילה ואינו רואה והוא ערום בכולן אסור לקרוא קרית שמע, אלא שאין ראוי שתהא ערותו גלויה כנגד האברים הנכבדים והם העליונים¹⁷⁹, וכיון שכן גם כן יש לחוש כל זמן שהיא גלויה כנגד הלב, ומתרץ **קסבר לבו רואה את הערוה מותר.** פי' לפי שהוא אבר פנימי. **והילכתא לבו רואה את הערוה אסור.**
+**תנו רבנן היה ישן בטליתו ואינו יכול להוציא ראשו מפני הצינה חוצץ בטליתו עד צוארו וקורא קרית שמע ויש אומרים עד לבו ותנא קמא הרי לבו רואה את הערוה.** פי' דודאי גילוי ערוה לא משום חזיתא בלחוד איתסרא, דהא סומא ערום בודאי אסור לקרות קרית שמע, וכן מי שמעצם עיניו והוא ערום או בלילה ואינו רואה והוא ערום בכולן אסור לקרוא קרית שמע, אלא שאין ראוי שתהא ערותו גלויה כנגד האברים הנכבדים והם העליונים¹⁷⁹, וכיון שכן גם כן יש לחוש כל זמן שהיא גלויה כנגד הלב, ומתרץ **קסבר לבו רואה את הערוה מותר.** פי' לפי שהוא אבר פנימי. **והילכתא לבו רואה את הערוה אסור.**
 
 footnotes:
 ¹⁷⁹ לכאורה מבואר מדברי רבינו כדעת החולקים על השו"ע בסי' עה דערוה כנגדו גם בסומא ועוצם עיניו ובלילה אסור ע"ש במג"א וט"ז ובהגר"א וש"א, אכן הרי באמת גם לדעת השו"ע בערום אסור גם אם אין מסתכל בערותו או בלילה וסומא (יעו' פר"ח ומאמר מרדכי), וזהו ג"כ דעת רבינו דרואה ערות חבירו אינו אלא ברואה הערוה בעיניו וכשי' השו"ע, וזהו שכתב דמכל מקום ערות עצמו מגולה לא משום שרואה אותה כמו ערות אחרים שרואה אותה, אלא ערותו מגולה אסורה מצד שגלויה כנגד אבריו הנכבדים העליונים, והוא טעם מיוחד בערות עצמו דליתיה בערות חבירו, ובלא יראה נכלל תרתי, חדא דלא תראה ערותו כנגד אבריו העליונים בשעה שעוסק בדבר שבקדושה ועוד דלא יביט בערות חבירו כשעוסק בדבר שבקדושה, וכן נראה בלשון רבינו לקמן כה, ב שכתב שלא יביט בערות הקטן בשעה שהוא מברך על המילה דערות קטן ערוה גמורה והרי משמע דבלא יביט סגי ולא צריך להחזיר פניו דערות חבירו ליכא איסורא אלא בחזיתא בלבד, אבל גילוי ערוה דידיה אינו מצד שמביט בערות עצמו אלא עצם מה שנראית מגולה לפני אבריו הנכבדים העליונים אינו ראוי וגנאי הוא, וצריכים להיות מסולקים מחלק הערוה שלו שלא תהא גלויה כנגדם. ולפ"ז לבו רואה את הערוה לא נאמר אלא לענין ערות עצמו דלא תהא מגולה כנגד לבו, אבל ערות חבירו מגולה כנגד לבו לית בזה שום איסורא, וזה דלא כתוס' ריה"ח ותוס' הרא"ש כד, א וטור ורמ"א סי' עד דלבו רואה ערות חבירו אסור. (ובעיקר פלוגתייהו דהשו"ע והאחרונים, כבר כתבנו דבדברי רבינו משמע כהשו"ע, וכ"ד רשב"ץ, אכן להרשב"א דצואה כמלא עיניו נמי מלא יראה נפקא הרי דלא יראה לאו ראייה דוקא דהא צואה אף בעוצם עיניו אסור ומה שהוכיח בב"י מהרשב"א דחוהו הט"ז והמ"א, וכן נראה בלשון הר"מ דדין ערוה שוה לצואה, וכ"ה ברוקח ומרדכי כדהביא ב"י גופיה, ולכאורה גוף הדין דלבו רואה ערות חבירו אסור לריה"ח והרא"ש והטור מוכיח כן דהא אין הלב רואה אלא שהערוה כנגדו ובאמת בשו"ע לא כתב דין זה וצ"ע). ומבואר מדברי רבינו דערום דאסור בק"ש אינו מצד עצם מה שערותו מגולה אלא מה שהיא מגולה כנגד אבריו הנכבדים, ואמנם נראה דאם יחוץ בין לבו לערוה וערותו מגולה לעין כל עדיין חשיבא מגולה כנגד אבריו הנכבדים ורק כשהוא תחת הטלית סגי בחציצה בין לבו לערוה, אך מ"מ אין עצם מה שערותו מגולה אוסרו דרחמנא אמר לא יראה דזה כולל שלא יביט בערות חבירו ושלא תהא ערותו גלויה כנגד חלקו הנכבד אבל אין חסרון בעצם מה שהוא ערום וערותו גלויה לעין כל, אבל הרשב"א כד, א בשם הראב"ד חידש דלא יראה משמע לא יראה הרואה בך דמה שהוא ערום לפני חבירו אוסרו בק"ש ועד"ז משמע ברש"י ב"מ קיד, ב אלא דברש"י נראה דלא יראה היינו הקב"ה ולא חבירו (ולכן לא פי' בקו' דעגבות כהרשב"א אלא מצד דנגעי אהדדי וכן הוא הפי' לרבינו) ועיין בהקדמת פמ"ג ומ"ב לסי' עד.
@@ -27778,7 +27778,7 @@ footnotes:
 
 
 [רי"ף טו, ב]
-**המשמיע קולו בתפלתו הרי זה מקטני אמנה.** פי' שנראה שדעתו שהבורא יתברך אינו שומע בחשאי. **והמגביה קולו בתפלתו הרי זה מנביאי השקר.** פי' שכן היה דרכן וכדאמרינן במעשה אליהו זכור לטוב [מלכים א יח, כז] אולי ישן ויקץ. **גיהק.** רוטאר בלע"ז. **ופיהק.**בדלאר בלע"ז. **לרצונו הרי זה מגסי הרוח שלא ברצונו אין בכך כלום והמתעטש מלמטה סימן רע לו ויש אומרים ניכר שהוא עכרן.** כלומר שהוא מכוער. **אבל המתעטש מלמעלה סימן יפה לו כשם שעשו לו נחת רוח מלמטה כך עושין לו נחת רוח מלמעלה והרק בתפלתו כאילו רק בפני המלך אבל אם נזדמן לו רוק כשהוא עומד בתפלתו מבליעו בטליתו ואם היתה טליתו יפה מבליעו באפרקסותו ואי אנינה דעתיה שדי ליה לאחוריה.**פי' ויש אומרים¹⁸¹ שאם יש שם גמי שיתכסה בו הרוק מותר אפילו בלפניו. **ואסור לו להתעטף.** פי' לתקן טליתו¹⁸² בעוד שהוא מתפלל. **ולהניח ידו על סנטרו כשהוא עומד בתפלה.**פי' קרוב לפיו תחת לחיו לפי שהוא ענין גסות, וכן כל כיוצא בזה.
+**המשמיע קולו בתפלתו הרי זה מקטני אמנה.** פי' שנראה שדעתו שהבורא יתברך אינו שומע בחשאי. **והמגביה קולו בתפלתו הרי זה מנביאי השקר.** פי' שכן היה דרכן וכדאמרינן במעשה אליהו זכור לטוב [מלכים א יח, כז] אולי ישן ויקץ. **גיהק.** רוטאר בלע"ז. **ופיהק.** בדלאר בלע"ז. **לרצונו הרי זה מגסי הרוח שלא ברצונו אין בכך כלום והמתעטש מלמטה סימן רע לו ויש אומרים ניכר שהוא עכרן.** כלומר שהוא מכוער. **אבל המתעטש מלמעלה סימן יפה לו כשם שעשו לו נחת רוח מלמטה כך עושין לו נחת רוח מלמעלה והרק בתפלתו כאילו רק בפני המלך אבל אם נזדמן לו רוק כשהוא עומד בתפלתו מבליעו בטליתו ואם היתה טליתו יפה מבליעו באפרקסותו ואי אנינה דעתיה שדי ליה לאחוריה.** פי' ויש אומרים¹⁸¹ שאם יש שם גמי שיתכסה בו הרוק מותר אפילו בלפניו. **ואסור לו להתעטף.** פי' לתקן טליתו¹⁸² בעוד שהוא מתפלל. **ולהניח ידו על סנטרו כשהוא עומד בתפלה.** פי' קרוב לפיו תחת לחיו לפי שהוא ענין גסות, וכן כל כיוצא בזה.
 
 footnotes:
 ¹⁸¹ הראב"ד הובא ברשב"א ונמו"י.
@@ -27790,7 +27790,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:4)
 
 
-**המשמיע קולו בתפלתו הרי זה מקטני אמנה אמר רב הונא לא שנו אלא שיכול לכוין דעתו בלחש אבל אינו יכול לכוין דעתו בלחש מותר והני מילי בינו לבין עצמו אבל בהדי ציבורא לא מאי טעמא דילמא אתי למיטרד בציבורא.** פי' דהוא מטריד לציבור. **תניא היה עומד בתפלה ונתעטש.** פי' למטה. **ממתין עד שתכלה הרוח ויתפלל.** פי' וחוזר למקום שפסק. **ביקש להתעטש.**פי' והיה עומד בתפלה. **מהלך אחריו ארבע אמות ומתעטש וממתין עד שיכלה הרוח וכשיכלה הרוח אומר רבון העולמים יצרתנו נקבים נקבים חלולים חלולים גלוי וידוע לפניך חרפתנו וכלימתנו חרפה וכלימה בחיינו ורמה ותולעה במותנו ומתפלל.** [פי'] וחוזר למקום שפסק, ולפי שחוזר למקום שפסק צריך לומר וידוי זה. וכן הדין למים שותתין לו על ברכיו למאן דאמר דחוזר למקום שפסק דצריך לומר וידוי זה גם כן¹⁸³. אבל כשחוזר לראש כיון שחוזר ואומר כל התפלה בודאי לא תיקנו בו וידוי זה.
+**המשמיע קולו בתפלתו הרי זה מקטני אמנה אמר רב הונא לא שנו אלא שיכול לכוין דעתו בלחש אבל אינו יכול לכוין דעתו בלחש מותר והני מילי בינו לבין עצמו אבל בהדי ציבורא לא מאי טעמא דילמא אתי למיטרד בציבורא.** פי' דהוא מטריד לציבור. **תניא היה עומד בתפלה ונתעטש.** פי' למטה. **ממתין עד שתכלה הרוח ויתפלל.** פי' וחוזר למקום שפסק. **ביקש להתעטש.** פי' והיה עומד בתפלה. **מהלך אחריו ארבע אמות ומתעטש וממתין עד שיכלה הרוח וכשיכלה הרוח אומר רבון העולמים יצרתנו נקבים נקבים חלולים חלולים גלוי וידוע לפניך חרפתנו וכלימתנו חרפה וכלימה בחיינו ורמה ותולעה במותנו ומתפלל.** [פי'] וחוזר למקום שפסק, ולפי שחוזר למקום שפסק צריך לומר וידוי זה. וכן הדין למים שותתין לו על ברכיו למאן דאמר דחוזר למקום שפסק דצריך לומר וידוי זה גם כן¹⁸³. אבל כשחוזר לראש כיון שחוזר ואומר כל התפלה בודאי לא תיקנו בו וידוי זה.
 
 footnotes:
 ¹⁸³ אבל תר"י כאן כתבו דאינו אומר כן גבי מים שותתין לו על ברכיו ע"ש הטעם.
@@ -27801,7 +27801,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:5)
 
 
-**אמר רב חסדא תלמיד חכם אסור לעמוד במקום הטינופת לפי שאי אפשר לו בלא הרהור תורה ואמר רבי יוחנן בכל מקום מותר להרהר חוץ מבית המרחץ ובית הכסא תניא לא יהלך אדם במבואות המטונפות ויניח ידו על פיו ויקרא ולא עוד אלא אם היה קורא ובא פוסק לא פסק מאי אמר ר' מיאשא בר בריה דרבי יהושע בן לוי עליו הכתוב אומר וגם אני נתתי להם חוקים לא טובים.**כלומר דאינם טובים להם כיון שענושים בקיומם כגון זה שענוש כשקורא קרית שמע.**רב אדא בר אהבה אמר (כגון) כי דבר ה' בזה.**פי' והיינו דיבור השם יתברך.**רבא אמר הוי מושכי העון בחבלי השוא.** כלומר מושכו, כאילו אונס אותו שיבוא עליו, בזה שדוחק לקרות במקום שקריאתו עון.**פסק מאי אמר רבי אבהו עליו הכתוב אומר ובדבר הזה תאריכון ימים.**כלומר בדיבור זה דהיינו בקריאה זו, כיון שמקיימה כהוגן, יתקיים בו מקרא שכתוב למען ירבו ימיכם.
+**אמר רב חסדא תלמיד חכם אסור לעמוד במקום הטינופת לפי שאי אפשר לו בלא הרהור תורה ואמר רבי יוחנן בכל מקום מותר להרהר חוץ מבית המרחץ ובית הכסא תניא לא יהלך אדם במבואות המטונפות ויניח ידו על פיו ויקרא ולא עוד אלא אם היה קורא ובא פוסק לא פסק מאי אמר ר' מיאשא בר בריה דרבי יהושע בן לוי עליו הכתוב אומר וגם אני נתתי להם חוקים לא טובים.** כלומר דאינם טובים להם כיון שענושים בקיומם כגון זה שענוש כשקורא קרית שמע. **רב אדא בר אהבה אמר (כגון) כי דבר ה' בזה.** פי' והיינו דיבור השם יתברך. **רבא אמר הוי מושכי העון בחבלי השוא.** כלומר מושכו, כאילו אונס אותו שיבוא עליו, בזה שדוחק לקרות במקום שקריאתו עון. **פסק מאי אמר רבי אבהו עליו הכתוב אומר ובדבר הזה תאריכון ימים.** כלומר בדיבור זה דהיינו בקריאה זו, כיון שמקיימה כהוגן, יתקיים בו מקרא שכתוב למען ירבו ימיכם.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 24b:6
@@ -27809,7 +27809,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/24b:6)
 
 
-כתב רבינו ז"ל**וכשהוא חוזר.**כלומר לקרות את שמע.**חוזר למקום שפסק ואף על פי ששהה כדי לגמור את כולה והכי מסקנא בסוף מסכת ראש השנה**[לד, ב] **וכן בתקיעת שופר וכן בהלל וכן במגילה אבל בתפלה אם שהה כדי לגמור את כולה חוזר לראש.**פי' לא בשוהה כדי לגמור ממקום שפסק ואילך אלא כדי לגמור את כולה¹⁸⁴. פי' ומסתברא כשהן שמין, שמין באדם בינוני¹⁸⁵.
+כתב רבינו ז"ל **וכשהוא חוזר.** כלומר לקרות את שמע. **חוזר למקום שפסק ואף על פי ששהה כדי לגמור את כולה והכי מסקנא בסוף מסכת ראש השנה** [לד, ב] **וכן בתקיעת שופר וכן בהלל וכן במגילה אבל בתפלה אם שהה כדי לגמור את כולה חוזר לראש.** פי' לא בשוהה כדי לגמור ממקום שפסק ואילך אלא כדי לגמור את כולה¹⁸⁴. פי' ומסתברא כשהן שמין, שמין באדם בינוני¹⁸⁵.
 
 footnotes:
 ¹⁸⁴ כן הוא במגילה יח, ב.
@@ -27833,7 +27833,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:1)
 
 
-**אמר רב יהודה שכח ונכנס בתפליו לבית הכסא מניח ידו עליהן עד שיגמור עד שיגמור סלקא דעתך אלא אמר רב נחמן עד שיגמור עמוד ראשון וניקום וניפסוק סבר לה כדתניא רבן שמעון בן גמליאל אומר עמוד.**כלומר צואה. **החוזר מביא את האדם לידי הידרוקן.** פי' לידי חולי של נפח [ש]שמו הידרוקן. **סילון החוזר.** כלומר של שתן. **מביא את האדם לידי ירקון.** ומשום הכי התירו לו.
+**אמר רב יהודה שכח ונכנס בתפליו לבית הכסא מניח ידו עליהן עד שיגמור עד שיגמור סלקא דעתך אלא אמר רב נחמן עד שיגמור עמוד ראשון וניקום וניפסוק סבר לה כדתניא רבן שמעון בן גמליאל אומר עמוד.** כלומר צואה. **החוזר מביא את האדם לידי הידרוקן.** פי' לידי חולי של נפח [ש]שמו הידרוקן. **סילון החוזר.** כלומר של שתן. **מביא את האדם לידי ירקון.** ומשום הכי התירו לו.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 25a:2
@@ -27867,7 +27867,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:4)
 
 
-וכתב רבינו ז"ל **דקיימא לן כרב הונא חדא דהוא רביה דרב חסדא ועוד דמקשינן מינה ביומא בפרק הממונה**[ל, א] **דגרסינן התם אמר רב פפא צואה במקומה אסור לקרות קרית שמע.** פי' צואה בפי טבעת. **היכי דמי אי נראית.** כלומר וחזו לה¹⁹². **פשיטא דאסור אי דלא נראית לא ניתנה תורה למלאכי השרת.** כלומר והא לכולי עלמא שרי, כיון דהיא בפנים כל כך דלעולם לא נראית, דינה כשאר צואה שבתוך הגוף ממש, שלא ניתנה תורה למלאכי השרת שיוכלו לנקות עצמן עד כדי כך. **לא צריכא דיושב ונראית עומד ואינה נראית ומאי שנא מצואה שעל בשרו דאיתמר צואה על בשרו או ידיו בבית הכסא.** נוסחא אחרינא או ידיו מטונפות מבית הכסא, ולהאי נוסחא פי' שמכוסות בבגד¹⁹³ כענין צואה על בשרו דמיירי נמי שמכוסה בבגד. **רב הונא אמר מותר לקרות קרית שמע.**פי' וכיון דעומד ואינה נראית לכי עומד מיהת דינה כמכוסה בבגד ושרי לרב הונא דקיימא לן כותיה. פי' ומתרץ **במקומה נפיש זוהמא שלא במקומה לא נפיש זוהמא.** פי' אפילו הכי דמכוסה ואפילו מכוסה בבגד אסירא דבמקומה נפיש זוהמא דידה, וכיון שהיא במקומה דנפיש זוהמא והיא במקום חיצון כל כך דכי יושב נראית אסור לו לקרות קרית שמע משום דאפשר היה לקנח יפה ולנקות עצמו מה שאין כן בשאר בשר דלא נפיש זוהמא.
+וכתב רבינו ז"ל **דקיימא לן כרב הונא חדא דהוא רביה דרב חסדא ועוד דמקשינן מינה ביומא בפרק הממונה** [ל, א] **דגרסינן התם אמר רב פפא צואה במקומה אסור לקרות קרית שמע.** פי' צואה בפי טבעת. **היכי דמי אי נראית.** כלומר וחזו לה¹⁹². **פשיטא דאסור אי דלא נראית לא ניתנה תורה למלאכי השרת.** כלומר והא לכולי עלמא שרי, כיון דהיא בפנים כל כך דלעולם לא נראית, דינה כשאר צואה שבתוך הגוף ממש, שלא ניתנה תורה למלאכי השרת שיוכלו לנקות עצמן עד כדי כך. **לא צריכא דיושב ונראית עומד ואינה נראית ומאי שנא מצואה שעל בשרו דאיתמר צואה על בשרו או ידיו בבית הכסא.** נוסחא אחרינא או ידיו מטונפות מבית הכסא, ולהאי נוסחא פי' שמכוסות בבגד¹⁹³ כענין צואה על בשרו דמיירי נמי שמכוסה בבגד. **רב הונא אמר מותר לקרות קרית שמע.** פי' וכיון דעומד ואינה נראית לכי עומד מיהת דינה כמכוסה בבגד ושרי לרב הונא דקיימא לן כותיה. פי' ומתרץ **במקומה נפיש זוהמא שלא במקומה לא נפיש זוהמא.** פי' אפילו הכי דמכוסה ואפילו מכוסה בבגד אסירא דבמקומה נפיש זוהמא דידה, וכיון שהיא במקומה דנפיש זוהמא והיא במקום חיצון כל כך דכי יושב נראית אסור לו לקרות קרית שמע משום דאפשר היה לקנח יפה ולנקות עצמו מה שאין כן בשאר בשר דלא נפיש זוהמא.
 
 footnotes:
 ¹⁹² בא ליישב מה שתמהו תר"י למה אם נראית פשיטא הרי תליא בפלוגתא דרב הונא ורב חסדא דלר"ה כיון דהבגדים מכסים מותר, ומסקינן נמי דסבר כר"ה ובמקומה אסור משום דנפיש זוהמא ואי"ז פשיטא ושפיר איכא לאוקמה בנראית אף כשעומד אלא דמכוסה בבגדיו ומזה הוכיחו כפי' רז"ה דר"ה לא אמר אלא במקום מכוסה שבגופו ע"ש, אך רבינו מפרש אי דנראית והוא ערום שרואים אותה פשיטא דאסור ואם דהוא ערום אלא דאינה נראית מחמת שהיא בתוך המקום הרי לא ניתנה תורה למאה"ש ומשני בנראית כשהוא יושב דאין כאן לא ניתנה תורה למאה"ש ומ"מ כשהוא עומד לא חזו לה ואין בה איסור אלא מחמת דנפיש זוהמא ומודה בה רב הונא וה"ה דהומ"ל בגוונא דמכוסה בבגד אלא דאגב אורחא קמ"ל דין נראית כשהוא יושב.
@@ -27879,7 +27879,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:5)
 
 
-**איתמר ריח רע שיש לו עיקר.**פי' כגון צואה מכוסה¹⁹⁴. **רב הונא אמר מרחיק ארבע אמות וקורא קרית שמע.**פי' ובהכי סגי ליה. פי' נוסחא אחרינא מרחיק עד מקום שכלה הריח וקורא¹⁹⁵. **ורב חסדא אמר מרחיק ממקום שכלה הריח וקורא תניא כותיה דרב חסדא לא יקרא אדם קרית שמע לא כנגד צואת אדם ולא כנגד צואת כלבים ולא כנגד צואת חזירים ולא כנגד צואת תרנגולים.** פי' ובנוסחא דילן לית בה תרנגולים. **ולא כנגד אשפה שריחה רע ואם היה שם מקום גבוה עשרה או נמוך עשרה יושב בצדו וקורא.**פי' כשאין רואה אותה¹⁹⁶ וכשאין שם ריח¹⁹⁷. וכיון דאין מגיע לו שם ריח, והוא רשות חלוק לעצמו דאיכא מחיצה עשרה¹⁹⁸, מותר לו לקרות בסמוך לאלתר. הא היכא דליכא רשות חלוק, ואפילו מכוסה¹⁹⁹ ואין שם ריח, צריך להרחיק ארבע אמות דבעינן מחניך קדוש. פי' ומיהו מסתברא דדוקא בחרס שהיא עומדת בעיניה אלא שאינה נראית, אבל עירב בה עפר וכיוצא בזה הרי היא בטלה²⁰⁰, ואם עדיין מרגישין ריח ממנה דינו כריח רע שאין לו עיקר שאסור לענין קרית שמע ומותר לענין דברי תורה²⁰¹ כדאיתא לקמן. **ואם לאו ירחיק מלא עיניו וכן לתפלה.**פי' ואם לאו דליכא מקום חלוק לעצמו²⁰² ירחיק כמלא עיניו. פי' ובהכי שרי אפילו היא כנגדו, אבל אם הצואה לאחוריו סגי בארבע אמות כדאמרינן [כב, ב] יזרקנה לאחריו ארבע אמות, והוא דליכא ריח. **וריח רע שיש לו עיקר.** פי' כגון צואה מכוסה בחרס²⁰³. **מרחיק ארבע אמות ממקום שכלה הריח וקורא קרית שמע.**פי' והיינו כותיה דרב חסדא.
+**איתמר ריח רע שיש לו עיקר.** פי' כגון צואה מכוסה¹⁹⁴. **רב הונא אמר מרחיק ארבע אמות וקורא קרית שמע.** פי' ובהכי סגי ליה. פי' נוסחא אחרינא מרחיק עד מקום שכלה הריח וקורא¹⁹⁵. **ורב חסדא אמר מרחיק ממקום שכלה הריח וקורא תניא כותיה דרב חסדא לא יקרא אדם קרית שמע לא כנגד צואת אדם ולא כנגד צואת כלבים ולא כנגד צואת חזירים ולא כנגד צואת תרנגולים.** פי' ובנוסחא דילן לית בה תרנגולים. **ולא כנגד אשפה שריחה רע ואם היה שם מקום גבוה עשרה או נמוך עשרה יושב בצדו וקורא.** פי' כשאין רואה אותה¹⁹⁶ וכשאין שם ריח¹⁹⁷. וכיון דאין מגיע לו שם ריח, והוא רשות חלוק לעצמו דאיכא מחיצה עשרה¹⁹⁸, מותר לו לקרות בסמוך לאלתר. הא היכא דליכא רשות חלוק, ואפילו מכוסה¹⁹⁹ ואין שם ריח, צריך להרחיק ארבע אמות דבעינן מחניך קדוש. פי' ומיהו מסתברא דדוקא בחרס שהיא עומדת בעיניה אלא שאינה נראית, אבל עירב בה עפר וכיוצא בזה הרי היא בטלה²⁰⁰, ואם עדיין מרגישין ריח ממנה דינו כריח רע שאין לו עיקר שאסור לענין קרית שמע ומותר לענין דברי תורה²⁰¹ כדאיתא לקמן. **ואם לאו ירחיק מלא עיניו וכן לתפלה.** פי' ואם לאו דליכא מקום חלוק לעצמו²⁰² ירחיק כמלא עיניו. פי' ובהכי שרי אפילו היא כנגדו, אבל אם הצואה לאחוריו סגי בארבע אמות כדאמרינן [כב, ב] יזרקנה לאחריו ארבע אמות, והוא דליכא ריח. **וריח רע שיש לו עיקר.** פי' כגון צואה מכוסה בחרס²⁰³. **מרחיק ארבע אמות ממקום שכלה הריח וקורא קרית שמע.** פי' והיינו כותיה דרב חסדא.
 
 footnotes:
 ¹⁹⁴ להכי אוקמה במכוסה דאילו מגולה צריך להרחיק כמלא עיניו משא"כ במכוסה, ורש"י פירשה כגון שהיא לאחוריו דאינו רואה אותה, אבל לרבינו איירי מלפניו אלא דמכוסה, וכן פירשו הרוקח סי' שכד והאשכול ורבינו מנוח ק"ש פ"ג הי"ב, אכן הרשב"א כתב דמכוסה אין לה עיקר חשיבא. והנה דעת רבינו מתבאר להמפורש בדבריו בסמוך דצואה מכוסה ואין ריחה נודף צריך להרחיק ד"א דכלי אינו קבוע וחשיב כצואה מגולה (ומ"מ להרחיק כמלא עיניו אי"צ דהא מכוסה ואין רואה אותה, ואע"פ דאי"צ ראייה ממש דגם בלילה וסומא צריך להרחיק כמ"ש הראשונים בשם הירושלמי מ"מ צריך ראויה להראות, כן נראה פשוט). אכן רבינו מנוח סובר כהר"מ דכפה כלי על הצואה אי"צ להרחיק ואפ"ה סובר דחשיב ר"ר שיש לו עיקר והיינו דאע"פ דחשיבא כקבורה ואינה במחנהו מ"מ יש כאן עיקר של צואה ואין ביטול בעצם הצואה אלא שהיא לא במחנהו וע"י דריחה נודף הרי דהיא שוב במחנהו, משא"כ הרשב"א סובר דמכוסה כקבורה ואינה קיימת דמיא ולכן חשיבא כר"ר שאין לו עיקר. ובדעת הרוקח לענין מכוסה ואין ריחה נודף אין ראיה דדילמא אי"צ להרחיק אלא דמ"מ סובר דריחה ר"ר שיש לו עיקר הוא חשוב וכרבינו מנוח הנ"ל. ובצואה מכוסה בבגדיו דגם רבינו מודה דחשיבא כיסוי צ"ע לדעת רבינו אם צריך להרחיק, דלא דמי לצואה מכוסה בכלי דכמגולה דמי, ותליא בפלוגתת הרשב"א עם האשכול ורבינו מנוח (ועיין בהערה 200). ועיין בשיטמ"ק ובהקדמת המ"ב לסי' עט.
@@ -27912,7 +27912,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:7)
 
 
-**בעו מיניה מרב ששת ריח רע שאין לו עיקר מהו.** פי' כגון הפחה, אי נמי כגון צואה מכוסה בעפר דכיון דנתערבה בעפר ונתכסית כולה בה בטילה וריח רע היוצא ממנה נקרא ריח רע שאין לו עיקר²⁰⁶. **אמר להו תו חזו הני ציפי.** פי' במחצלאות. **דבי רב דהני גאנו והני גרסי.** פי' ואף על פי שהן מפיחין כשהן ישנין. **ולא אמרן אלא לדברי תורה אבל לקרית שמע לא.**פי' דכיון דאיכא ריח רע אסור. פי' והוא הדין בצואת הכלבים וחזירים ותרנגולים וכל כיוצא בהן דאית להו ריח רע אסור לענין קרית שמע דלא גרעי מהפחה דאין לה עיקר בעולם²⁰⁷. **ובדברי תורה נמי.** פי' דאמרן בריח דהפחה דשרי. **לא אמרן אלא בדחבריה אבל בדידיה לא.** פי' ומסתברא דהיינו לאסרו לעצמו בעוד שמפיח, אבל לאחר הפחה מה לי דידיה מה לי דחבריה הא ליתא להפחה בעולם, אלא ודאי כולהו שרו²⁰⁸.
+**בעו מיניה מרב ששת ריח רע שאין לו עיקר מהו.** פי' כגון הפחה, אי נמי כגון צואה מכוסה בעפר דכיון דנתערבה בעפר ונתכסית כולה בה בטילה וריח רע היוצא ממנה נקרא ריח רע שאין לו עיקר²⁰⁶. **אמר להו תו חזו הני ציפי.** פי' במחצלאות. **דבי רב דהני גאנו והני גרסי.** פי' ואף על פי שהן מפיחין כשהן ישנין. **ולא אמרן אלא לדברי תורה אבל לקרית שמע לא.** פי' דכיון דאיכא ריח רע אסור. פי' והוא הדין בצואת הכלבים וחזירים ותרנגולים וכל כיוצא בהן דאית להו ריח רע אסור לענין קרית שמע דלא גרעי מהפחה דאין לה עיקר בעולם²⁰⁷. **ובדברי תורה נמי.** פי' דאמרן בריח דהפחה דשרי. **לא אמרן אלא בדחבריה אבל בדידיה לא.** פי' ומסתברא דהיינו לאסרו לעצמו בעוד שמפיח, אבל לאחר הפחה מה לי דידיה מה לי דחבריה הא ליתא להפחה בעולם, אלא ודאי כולהו שרו²⁰⁸.
 
 footnotes:
 ²⁰⁶ עיין לעיל הערות 194, 200, 201.
@@ -27925,7 +27925,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25a:8)
 
 
-**איתמר צואה עוברת אביי אמר מותר לקרות קרית שמע ורבא אמר אסור והילכתא כרבא.**פי' צואה עוברת כשהיא מכוסה בחרס וכשאין ריחה נודף²⁰⁹, ולכולי עלמא כל שהיא עומדת במקום אחד אסור לקרות תוך ארבע אמות ואף על פי שהיא מכוסה דליכא מחניך קדוש²¹⁰, והילכתא כרבא. **אמר רב פפא ופי חזיר כצואה עוברת דמי.**פי' אמרינן בגמרא דאף על גב דסליק ואתי מנהרא כלומר דהוה ליה כעין צואה מכוסה בחרס²¹¹, והוא גם כן מתנועע ואין לו עמידה במקום אחד, ואפילו הכי אסור.
+**איתמר צואה עוברת אביי אמר מותר לקרות קרית שמע ורבא אמר אסור והילכתא כרבא.** פי' צואה עוברת כשהיא מכוסה בחרס וכשאין ריחה נודף²⁰⁹, ולכולי עלמא כל שהיא עומדת במקום אחד אסור לקרות תוך ארבע אמות ואף על פי שהיא מכוסה דליכא מחניך קדוש²¹⁰, והילכתא כרבא. **אמר רב פפא ופי חזיר כצואה עוברת דמי.** פי' אמרינן בגמרא דאף על גב דסליק ואתי מנהרא כלומר דהוה ליה כעין צואה מכוסה בחרס²¹¹, והוא גם כן מתנועע ואין לו עמידה במקום אחד, ואפילו הכי אסור.
 
 footnotes:
 ²⁰⁹ נראה דלכן הוצרך לפרש כן דסובר רבינו דלא אמר אביי דצואה עוברת מותר לקרות אלא כלפי איסורא דצואה תוך ארבע אמותיו דכיון דאינה קבועה במחנהו אלא עוברת ויוצאת קרינן ביה מחניך קדוש אבל כלפי איסורא דצואה כמלא עיניו לא מהני הא דעוברת דהא מ"מ רואה אותה והיא מול עיניו בזמן שעוברת, וה"ה דהוה מצי למימר דאיירי בצואה לאחוריו אלא דנקט גוונא דמכוסה דאף בעוברת לפניו ליכא איסורא דכמלא עיניו דהא לא חזי לה. ומבואר לפ"ז דדין כמלא עיניו אינו מצד שכל כמלא עיניו חשוב מחנהו אלא דין בפ"ע שלא יהא צואה מול עיניו, וזה כמש"כ בהערה 196 דלהרא"ש כמלא עיניו מחמת שהוא נחשב מחנהו ולרבינו מילתא בפ"ע היא שלא יהא לו השתתפות עם הצואה ע"י שהוא מול עיניו וכל שאין מחיצה ביניהם אף שהיא ברשות אחרת אסור לו לקרות. ומבואר דאיכא דין כמלא עיניו בצואה עוברת ודלא כמהרי"א שהביא ב"י בסי' עו, ומה שהוכיח מהר"מ דחה בט"ז שם ע"ש.
@@ -27953,7 +27953,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:1)
 
 
-פיסקא. **ואם לאו יתכסה במים ויקרא. אוקימנא בגמרא במים עכורין אבל צלולין לא משום דלבו רואה את הערוה.**פי' לבו שתחת המים שוה עם הערוה, ומעיניו לא קאמר דפשיטא ליה דאין משגיח במים בעיניו²¹⁴ אלא מלבו שהוא שוה עם הערוה ובהא איכפת לן, ולהכי נקט בגמרא טעמא דלבו רואה את הערוה ו[משום הכי] בעינן מים עכורין. **והילכתא עקבו רואה את הערוה מותר.** פי' אף על פי שהוא ממש כנגדה²¹⁵ והוא הדין וכל דכן נמי לידיו דרואין מותר. **נוגע אסור.** כלומר אם עקבו נוגע בערוה אסור וכל דכן לידיו²¹⁶ דאסור.
+פיסקא. **ואם לאו יתכסה במים ויקרא. אוקימנא בגמרא במים עכורין אבל צלולין לא משום דלבו רואה את הערוה.** פי' לבו שתחת המים שוה עם הערוה, ומעיניו לא קאמר דפשיטא ליה דאין משגיח במים בעיניו²¹⁴ אלא מלבו שהוא שוה עם הערוה ובהא איכפת לן, ולהכי נקט בגמרא טעמא דלבו רואה את הערוה ו[משום הכי] בעינן מים עכורין. **והילכתא עקבו רואה את הערוה מותר.** פי' אף על פי שהוא ממש כנגדה²¹⁵ והוא הדין וכל דכן נמי לידיו דרואין מותר. **נוגע אסור.** כלומר אם עקבו נוגע בערוה אסור וכל דכן לידיו²¹⁶ דאסור.
 
 footnotes:
 ²¹⁴ והיינו דלבו נמצא במים יחד עם הערוה משא"כ עיניו מחוץ למים ואין הערוה כנגדם והרי זה כישן ערום בטליתו וראשו מחוץ לטליתו, ולהסתכל להדיא במים בערותו הא אינו מסתכל, וכ"כ תר"י והרשב"א בשם הראב"ד ע"ש. ועיין ב"י סוף סי' עה ובט"ז ומג"א שם.
@@ -27989,7 +27989,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:4)
 
 
-**אמר רבא צואה בגומא מניח סנדלו עליה וקורא קרית שמע.**פי' תרתי קא משמע לן שאף על פי שכל גופו עומד על הצואה ורגלו, מותר בקרית שמע כיון דאין נוגע בה כלל לא בגופו ולא ברגלו²¹⁹. וקא משמע לן נמי דאף על פי שהכיסוי אינו עומד קבוע אלא עומד לינטל חשבינן ליה כיסוי מעליא, ועדיף מכיסוי כלי²²⁰ דכיסוי כלי לא חשיב קבע אפילו לההוא שעתא שהוא עשוי לינטל על ידי כל אדם, וכיסוי גופו חשיב קבע לההיא שעתא מיהת לפי שבידו [הוא]²²¹. **בעי מר בריה דרבינא דבוקה בסנדלו מאי.**פי' כיון דדביקא ביה וכי שקיל כרעיה מתחזיא²²² דילמא כי האי גוונא אסירא. **תיקו.**וכתב רבינו ז"ל **ותיקו דאיסורא לחומרא.** פי' דאיסור צואה דאוריתא²²³.
+**אמר רבא צואה בגומא מניח סנדלו עליה וקורא קרית שמע.** פי' תרתי קא משמע לן שאף על פי שכל גופו עומד על הצואה ורגלו, מותר בקרית שמע כיון דאין נוגע בה כלל לא בגופו ולא ברגלו²¹⁹. וקא משמע לן נמי דאף על פי שהכיסוי אינו עומד קבוע אלא עומד לינטל חשבינן ליה כיסוי מעליא, ועדיף מכיסוי כלי²²⁰ דכיסוי כלי לא חשיב קבע אפילו לההוא שעתא שהוא עשוי לינטל על ידי כל אדם, וכיסוי גופו חשיב קבע לההיא שעתא מיהת לפי שבידו [הוא]²²¹. **בעי מר בריה דרבינא דבוקה בסנדלו מאי.** פי' כיון דדביקא ביה וכי שקיל כרעיה מתחזיא²²² דילמא כי האי גוונא אסירא. **תיקו.** וכתב רבינו ז"ל **ותיקו דאיסורא לחומרא.** פי' דאיסור צואה דאוריתא²²³.
 
 footnotes:
 ²¹⁹ פי' דהיתר צואה מכוסה בכיסוי קבוע היינו טעמא דהיא כקבורה וטמונה וכמאן דליתא ונמצא שאין הוא יחד עם צואה שהרי אין כאן צואה, אבל כאן שעל ידי שעומד על הצואה הוא שנתכסית הצואה הו"א דלא שייך לומר שאינו יחד עם צואה דאין כאן צואה דהלא מה שאין כאן הוא מחמת שעומד עליה ולולי זה יש כאן צואה וא"כ אדרבה הרי הוא עם צואה, והגע עצמך אם ישכב אדם על צואה וכי יהא מותר בק"ש. והטעם שמותר בכאן, נראה דאין גופו הכיסוי אלא בעצם הלא הצואה בתוך הגומא היא אלא שהגומא פתוחה וכיון דהוא סותמה ממילא היא כקבורה וטמונה בגומא ואינו אלא היכ"ת לאשוויי להגומא מקום הטמנה לצואה. ודוקא שאינו נוגע בה ברגלו וכמ"ש רבינו והיינו דאם נוגע בה הרי הצואה עמו ממש ומה שהיא תחתיו לא מהני להתיר משא"כ כשאינו נוגע אלא שסמוכה לו בגומא שפיר אמרינן דכיון דסותם הגומא ממילא חשוב כמי שאין כאן צואה לגביה. וכונת רבינו דאין נוגע בה ברגלו ממש אבל נוגע בסנדלו לית לן בה לדעת רבינו וכדמוכח בפירושו לבעיא דדבוקה בסנדלו דמה שנוגעת בו לא איכפ"ל דאין סנדלו חלק מגופו אלא דבר בפ"ע. ומשמע בדברי רבינו דאם יכסנה ברגלו בלא סנדל ולא יגע בה ברגלו חשוב כיסוי, ולא כן נראה ברא"ש שכתב דקמ"ל דסנדליה לא בטיל לגבי גופיה והרי דכיסה בגופו לא חשיב כיסוי. וכדעת רבינו דאפילו סנדלו נוגע בה מותר כ"כ הראב"ד בהשגות להל' ק"ש פ"ג הי"א (ועיין בהשגותיו על הרז"ה טז, א וברז"ה וברשב"א) וכן כתבו תר"י, אבל הר"מ בהל' ק"ש שם והרא"ש מפרשים דמיבע"ל בצואה בגומא ונגע בה בסנדלו אם מותר לו לקרות ע"ש.
@@ -28015,7 +28015,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:6)
 
 
-**ולא יתכסה במים הרעים ולא במי המשרה עד שיטיל לתוכן מים. אוקימנא בגמרא דהכי קאמר ולא יתכסה לא במים הרעים ולא במי המשרה ויקרא קרית שמע כלל וכנגד מי רגלים לא יקרא עד שיטיל לתוכן מים**. פי' דאילו ברישא ליכא למימר דיטיל בהן מים דכמה מים אזיל ושדי אלא אמי רגלים. פי' ומסתברא דמים הרעים ומי משרה דינן כצואה²²⁵ בין לענין הרחקת ארבע אמות אפילו בלא ריח²²⁶ בין לענין הרחקת הריח היכא דאיכא ריח. **תנו רבנן כמה מים יטיל לתוכן.**כלומר למי רגלים.**כל שהו ר' זכאי אומר רביעית.** כלומר ביצה ומחצה דהוא רביעית לוג דהוא שיעור חשוב, דשיעור חשוב בעינן לביטולינהו. **אמר ליה רב לשמעיה עייל לי רביעית כר' זכאי.**פי' הכנס לי רביעית מים להטיל לתוך מי רגלים כדי לבטלן. **וכן הילכתא לא שנא בתחלה ולא שנא בסוף.** פי' לא שנא נתן רביעית מים תחלה ואחר כך נתן מי רגלים עליהן לא שנא היו מי רגלים תחלה ואחר כך נתן עליהם רביעית מים.
+**ולא יתכסה במים הרעים ולא במי המשרה עד שיטיל לתוכן מים. אוקימנא בגמרא דהכי קאמר ולא יתכסה לא במים הרעים ולא במי המשרה ויקרא קרית שמע כלל וכנגד מי רגלים לא יקרא עד שיטיל לתוכן מים**. פי' דאילו ברישא ליכא למימר דיטיל בהן מים דכמה מים אזיל ושדי אלא אמי רגלים. פי' ומסתברא דמים הרעים ומי משרה דינן כצואה²²⁵ בין לענין הרחקת ארבע אמות אפילו בלא ריח²²⁶ בין לענין הרחקת הריח היכא דאיכא ריח. **תנו רבנן כמה מים יטיל לתוכן.** כלומר למי רגלים. **כל שהו ר' זכאי אומר רביעית.** כלומר ביצה ומחצה דהוא רביעית לוג דהוא שיעור חשוב, דשיעור חשוב בעינן לביטולינהו. **אמר ליה רב לשמעיה עייל לי רביעית כר' זכאי.** פי' הכנס לי רביעית מים להטיל לתוך מי רגלים כדי לבטלן. **וכן הילכתא לא שנא בתחלה ולא שנא בסוף.** פי' לא שנא נתן רביעית מים תחלה ואחר כך נתן מי רגלים עליהן לא שנא היו מי רגלים תחלה ואחר כך נתן עליהם רביעית מים.
 
 footnotes:
 ²²⁵ דצואה נמי מצד שדרכה להסריח ממה שנהפך המאכל לצואה וה"ה הני (אבל לולי טעמא דסרחון מה מיאוס יש במי המשרה), ויעו' בזה לעיל הערה 137. ועיין עוד בהערה 204.
@@ -28039,7 +28039,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/25b:8)
 
 
-**בין לפני המטה בין לאחורי המטה.** פי' במטה גבוהה עשרה דלא חשיבא הפסקה לגבי הא דמשום הפסקת מטה לאו קדוש מחנה²²⁹, אלא במחיצה עשרה דמידי אחרינא²³⁰. **רבן שמעון בן גמליאל אומר לאחר המטה קורא מיד.** פי' במטה גבוהה עשרה²³¹ דסבר דשפיר חשיבא הפסקה לכל מילי כיון דגביהה עשרה. **לפני המטה מרחיק ארבע אמות וקורא.**פי' [והוא] שיהו לאחוריו שלא יהו כנגדו. **רבי שמעון בן אלעזר אומר אפילו בית בן מאה אמה לא יקרא עד שיניחם תחת המטה או עד שיוציאם.** כלומר מן הבית. ובגמרא אמרינן²³² דבמטה פחותה משלשה כלבוד דמי ובמניח אותם תחת המטה חשיב כיסוי מעליא, ובעשרה פשיטא להו כיון דגבוהה כולי האי דלענין מה שמונח תחתיה לא חשיב כיסוי כלל, ומשלשה עד עשרה פי' דליכא עשרה שלמים מספקא להו. **מאי טעמא דרבי שמעון בן אלעזר קסבר כל הבית כולו כארבע אמות דמי אמר רבא אין הלכה כרבי שמעון בן אלעזר.** פי' ולענין שמעתין מיהא קיימא לן כתנא קמא, ומטה לא חשיבא מחיצה ולא חשיבא הפסקה כלל בבית, הילכך בין לפני המטה בין לאחר המטה בעי ארבע אמות²³³. ובהרחקה מודה תנא קמא, והוא שיהא לאחוריו שלא יראם. וכן במניח אותם תחת המטה בשאינה גבוהה שלשה חשיבא כיסוי, ואף על גב דלצואה לא מהניא כיסוי כל זמן שהצואה לתוך ארבע אמות כדפרישנא לעיל [כה, א] התם כלי המיטלטל אבל הכא דהוא דבר קבוע מהני, תדע דהא צואה על בשרו מותר משום דמכוסה בבגדיו דהוא כיסוי קבוע, ואפילו רב חסדא לעיל [כה, א] מודה בצואה על בגדו ומכוסה בבגד אחר וכדפרישנא [שם] וטעמא ודאי משום דהוא קבוע.
+**בין לפני המטה בין לאחורי המטה.** פי' במטה גבוהה עשרה דלא חשיבא הפסקה לגבי הא דמשום הפסקת מטה לאו קדוש מחנה²²⁹, אלא במחיצה עשרה דמידי אחרינא²³⁰. **רבן שמעון בן גמליאל אומר לאחר המטה קורא מיד.** פי' במטה גבוהה עשרה²³¹ דסבר דשפיר חשיבא הפסקה לכל מילי כיון דגביהה עשרה. **לפני המטה מרחיק ארבע אמות וקורא.** פי' [והוא] שיהו לאחוריו שלא יהו כנגדו. **רבי שמעון בן אלעזר אומר אפילו בית בן מאה אמה לא יקרא עד שיניחם תחת המטה או עד שיוציאם.** כלומר מן הבית. ובגמרא אמרינן²³² דבמטה פחותה משלשה כלבוד דמי ובמניח אותם תחת המטה חשיב כיסוי מעליא, ובעשרה פשיטא להו כיון דגבוהה כולי האי דלענין מה שמונח תחתיה לא חשיב כיסוי כלל, ומשלשה עד עשרה פי' דליכא עשרה שלמים מספקא להו. **מאי טעמא דרבי שמעון בן אלעזר קסבר כל הבית כולו כארבע אמות דמי אמר רבא אין הלכה כרבי שמעון בן אלעזר.** פי' ולענין שמעתין מיהא קיימא לן כתנא קמא, ומטה לא חשיבא מחיצה ולא חשיבא הפסקה כלל בבית, הילכך בין לפני המטה בין לאחר המטה בעי ארבע אמות²³³. ובהרחקה מודה תנא קמא, והוא שיהא לאחוריו שלא יראם. וכן במניח אותם תחת המטה בשאינה גבוהה שלשה חשיבא כיסוי, ואף על גב דלצואה לא מהניא כיסוי כל זמן שהצואה לתוך ארבע אמות כדפרישנא לעיל [כה, א] התם כלי המיטלטל אבל הכא דהוא דבר קבוע מהני, תדע דהא צואה על בשרו מותר משום דמכוסה בבגדיו דהוא כיסוי קבוע, ואפילו רב חסדא לעיל [כה, א] מודה בצואה על בגדו ומכוסה בבגד אחר וכדפרישנא [שם] וטעמא ודאי משום דהוא קבוע.
 
 footnotes:
 ²²⁹ פי' דבמטה פתוחה איירי דאינה חשובה מחיצה דלא אמרינן גוד אחית כיון דגדיים בוקעים תחתיה, והא דמטה מפסקת ביניהם אינו הפסקה דבעינן הפסק דמחיצה דוקא, ולדעת רשב"ג צריך לומר דאע"פ דלא חשיב מחיצה עצם המטה חשיבא הפסקה דחשובים שני עברי המטה כשני מקומות בפ"ע כיון שיש ביניהם מטה גבוהה עשרה. ויתר על כן מצינו לדעת רה"ג דלפירושו מספקא לן בגמ' דילמא אף בפחות מעשרה מפסקת המטה והיינו די"ל דהמטה בעצמה בתורת מטה מפסקת דשני עבריה חשובים שני מקומות תשמיש בפ"ע. ובתר"י הובא בשם רה"ג דמפרש דבמטה סתומה איירי, ומבואר דלתנא קמא לא מהני אפילו בסתומה וגבוהה עשרה ולא דמי למקום גבוה י"ט דהוא חדר ומחנה בפ"ע משא"כ במקום שוה לא מהני המחיצה ואכתי מיקרי מחנהו, ואף לרשב"ג דפליג מספק"ל אי במחיצה דוקא מתיר, או אף באינה גבוהה עשרה ואין היתרו מצד מחיצה אלא מצד ההפסק של המטה עצמה (ובסתומה דוקא דמפסקת ממש). ומיהו במג"א סי' פז פירש דלהכי לא מהני המטה בתורת מחיצה לת"ק כיון שאינה מפסקת מכותל לכותל, ולדבריו אתי שפיר מה דקשה מאי שנא מעששית דמהני בתורת מחיצה לרה"ג, אך יעו' במ"ב דהאחרונים מפקפקים בדברי המג"א, וגם בתר"י לא משמע כן ע"ש. ויעו' בתר"י דמפרשי לה במטה פתוחה ונראה בדבריהם דאין בזה חידוש כלל דחשיבא הפסק אע"פ דלא אמרינן גוד אחית והחידוש הוא שאע"פ שאפשר לראותה חשוב הפסק, ומשמע בדעתם דלא מתורת מחיצה דחילוק רשויות מהני המטה אלא דמהוה חציצה ומפסיק בינו ובין הצואה (ועיין בהערה 196 דנתבאר לדעת רבינו דמחיצה עדיפא מרשות אחרת דאפילו ברואה שרי כיון שיש מפסיק בינו לבין הצואה המפקיעו מכל שייכות ושותפות עם הצואה) וצ"ע עוד בכ"ז.
@@ -28088,7 +28088,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26a:2)
 
 
-פיסקא. **וכמה ירחיק מהם ומן הצואה ארבע אמות. אמר רבה אמר רב סחורה אמר רב הונא לא שנו אלא לאחריו אבל לפניו כמלא עיניו וכן לתפלה. לא יעמוד אדם כנגד בית הכסא ויקרא קרית שמע ויתפלל ואף על פי שאין בו צואה ודוקא ישן אבל חדש לא.**פי' לא מיתסר כנגדו²³⁶. **אמר רבא הני בית הכסא דפרסאי אף על פי שיש בהן צואה כסתומות דמו.** פי' להתפלל כנגדן²³⁷ לפי שהיו עשויות במדרון ואין הצואה כנגד פיהם.
+פיסקא. **וכמה ירחיק מהם ומן הצואה ארבע אמות. אמר רבה אמר רב סחורה אמר רב הונא לא שנו אלא לאחריו אבל לפניו כמלא עיניו וכן לתפלה. לא יעמוד אדם כנגד בית הכסא ויקרא קרית שמע ויתפלל ואף על פי שאין בו צואה ודוקא ישן אבל חדש לא.** פי' לא מיתסר כנגדו²³⁶. **אמר רבא הני בית הכסא דפרסאי אף על פי שיש בהן צואה כסתומות דמו.** פי' להתפלל כנגדן²³⁷ לפי שהיו עשויות במדרון ואין הצואה כנגד פיהם.
 
 footnotes:
 ²³⁶ היינו דדין זה דלא יעמוד כנגד בהכ"ס ויקרא ליתיה בחדש, אבל בתוכו איבעיא לן בסמוך ולא איפשיט, ואסור מספק לרבינו לקמן. אבל תר"י מפרשים בדברי הרי"ף דבחדש מותר אפי' בתוכו דסד"ר הוא ואזלי' לקולא ע"ש (ד"ה ודוקא וד"ה והזמנה).
@@ -28100,7 +28100,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26a:3)
 
 
-**גרסינן בפרק יציאות [ה]שבת**[י, א] **אמר רב אדא בר אהבה מתפלל אדם תפלתו בבית המרחץ ואוקימנא במרחץ חדש שעדיין לא רחץ בו אדם אבל מרחץ ישן לא ותניא הנכנס לבית המרחץ מקום שבני אדם עומדים שם לבושים קורין שם קרית שמע ותפלה ואין צריך לומר שאילת שלום ומניח תפלין ואין צריך לומר שאינו חולץ נכנס למקום [ש]מקצתן עומדין שם לבושין ומקצתן עומדין שם ערומים יש שם שאילת שלום ואין שם קרית שמע ותפלה ואינו חולץ תפליו ואינו מניח לכתחלה מקום שבני אדם עומדים שם ערומים אין שם שאילת שלום ואין צריך לומר קרית שמע ותפלה אמר רב המנונא משמיה דעולא אסור לו לאדם שיתן שלום לחבירו בבית המרחץ משום שנאמר ויקרא לו ה' שלום כלומר שלום שמו של הקדוש ברוך הוא. אמר רבה בר מחסיא אמר רב חמא בר גוריא אמר רב שרי ליה לאיניש למימר הימנותא בבית הכסא ואע"ג דכתיב הקל הנאמן ההוא כמה דאת אמר אלהא מהימנא אבל שם גופיה לא איקרי נאמן.**
+**גרסינן בפרק יציאות [ה]שבת** [י, א] **אמר רב אדא בר אהבה מתפלל אדם תפלתו בבית המרחץ ואוקימנא במרחץ חדש שעדיין לא רחץ בו אדם אבל מרחץ ישן לא ותניא הנכנס לבית המרחץ מקום שבני אדם עומדים שם לבושים קורין שם קרית שמע ותפלה ואין צריך לומר שאילת שלום ומניח תפלין ואין צריך לומר שאינו חולץ נכנס למקום [ש]מקצתן עומדין שם לבושין ומקצתן עומדין שם ערומים יש שם שאילת שלום ואין שם קרית שמע ותפלה ואינו חולץ תפליו ואינו מניח לכתחלה מקום שבני אדם עומדים שם ערומים אין שם שאילת שלום ואין צריך לומר קרית שמע ותפלה אמר רב המנונא משמיה דעולא אסור לו לאדם שיתן שלום לחבירו בבית המרחץ משום שנאמר ויקרא לו ה' שלום כלומר שלום שמו של הקדוש ברוך הוא. אמר רבה בר מחסיא אמר רב חמא בר גוריא אמר רב שרי ליה לאיניש למימר הימנותא בבית הכסא ואע"ג דכתיב הקל הנאמן ההוא כמה דאת אמר אלהא מהימנא אבל שם גופיה לא איקרי נאמן.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 26a:4
@@ -28221,7 +28221,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26b:1)
 
 
-**תנו רבנן טעה ולא התפלל מנחה בערב שבת מתפלל ערבית שתים של שבת.**פי' דרבנן לא אטרחוה בכולן¹⁴. **טעה ולא התפלל מנחה בשבת מתפלל במוצאי שבת שתים של חול.** פי' דגברא בר חיובא הוא בכל הברכות בשבת ורבנן הוא דלא אטרחוה¹⁵ וכיון דעברה שבת חזר לדינו, ודוקא מנחה הוא דמשלים ולא של מוספין כדפרישנא לעיל. **מבדיל בראשונה ואינו מבדיל בשניה.**פי' דתפלה של אותה שעה קודמת ושל תשלומין מאוחרת לה. **ואם הבדיל בשניה ולא בראשונה שניה עלתה לו ראשונה לא עלתה לו דמיבעי ליה לאקדומי חובת שעתיה ברישא וכיון דלא אבדיל בקמייתא ואבדיל בבתרייתא גלי דעתיה דהא בתרייתא היא חובת שעתיה הילכך בעי למיהדר צלויי אחריתי כדי לאקדומי חובת שעתיה ברישא ואי אבדיל בתרויהון אע"ג דלא מיבעי ליה לאיניש למעבד הכין לא מיחייב לאהדורי ואי נמי לא אבדיל בחדא מינייהו לא מהדרינן ליה דתניא טעה ולא הזכיר גבורות גשמים בתחיית המתים ושאלה בברכת השנים מחזירין אותו הבדלה בחונן הדעת אין מחזירין אותו מפני שיכול לאמרה על הכוס.** פי' ומיהו דוקא היכא דאיכוין בקמייתא לשם חובה, אבל בקמייתא לשם תשלומין לא מהניא ליה טעותיה דטעי בשניה דלא אבדיל דמשום הכי תיסק ליה קמייתא, דהא אי אידכר ואבדיל בשניה לא סלקא ליה קמייתא, והוא הדין השתא, וזה ברור¹⁶. ונמצא מחשבה פוסלת בתפלות לאיזו כונה מתפלל אותה.
+**תנו רבנן טעה ולא התפלל מנחה בערב שבת מתפלל ערבית שתים של שבת.** פי' דרבנן לא אטרחוה בכולן¹⁴. **טעה ולא התפלל מנחה בשבת מתפלל במוצאי שבת שתים של חול.** פי' דגברא בר חיובא הוא בכל הברכות בשבת ורבנן הוא דלא אטרחוה¹⁵ וכיון דעברה שבת חזר לדינו, ודוקא מנחה הוא דמשלים ולא של מוספין כדפרישנא לעיל. **מבדיל בראשונה ואינו מבדיל בשניה.** פי' דתפלה של אותה שעה קודמת ושל תשלומין מאוחרת לה. **ואם הבדיל בשניה ולא בראשונה שניה עלתה לו ראשונה לא עלתה לו דמיבעי ליה לאקדומי חובת שעתיה ברישא וכיון דלא אבדיל בקמייתא ואבדיל בבתרייתא גלי דעתיה דהא בתרייתא היא חובת שעתיה הילכך בעי למיהדר צלויי אחריתי כדי לאקדומי חובת שעתיה ברישא ואי אבדיל בתרויהון אע"ג דלא מיבעי ליה לאיניש למעבד הכין לא מיחייב לאהדורי ואי נמי לא אבדיל בחדא מינייהו לא מהדרינן ליה דתניא טעה ולא הזכיר גבורות גשמים בתחיית המתים ושאלה בברכת השנים מחזירין אותו הבדלה בחונן הדעת אין מחזירין אותו מפני שיכול לאמרה על הכוס.** פי' ומיהו דוקא היכא דאיכוין בקמייתא לשם חובה, אבל בקמייתא לשם תשלומין לא מהניא ליה טעותיה דטעי בשניה דלא אבדיל דמשום הכי תיסק ליה קמייתא, דהא אי אידכר ואבדיל בשניה לא סלקא ליה קמייתא, והוא הדין השתא, וזה ברור¹⁶. ונמצא מחשבה פוסלת בתפלות לאיזו כונה מתפלל אותה.
 
 footnotes:
 ¹⁴ פי' דבעצם יש לו להתפלל מנחה של חול שאותה צריך להשלים, אלא דבאמת בשבת גופא צריך להתפלל תפלת חול ורבנן לא בעו להטריחו ותיקנו נוסח של שבת תחת של חול וכדלעיל כא, א וא"כ השלמה דמנחה נמי יוצא ע"י תפלת שבת מטעם זה גופא דלא נטריחנו. ועיין מ"ב סי' קח סקכ"ה.
@@ -28246,7 +28246,7 @@ footnotes:
 
 
 [רי"ף יח, ב]
-**ומפני מה אמרו תפלת הערב אין לה קבע.** פי' דאינה קבע, כלומר דהיא רשות. **שהרי אברים ופדרים שלא נתעכלו מבעוד יום היו קרבין והולכין כל הלילה.**פי' ופעמים דנתאכלו מבעוד יום וליכא קרבן בלילה כלל¹⁸, ותפלת ערבית שהיא כנגדן היא רשות ואינה קבועה כשם שקרבן זה אינו קבוע. **ומפני מה אמרו של מוספין כל היום שהרי קרבן מוסף היה קרב והולך כל היום כולו רבי יהודה אומר עד שבע שעות שהרי מוספין קרבין עד שבע שעות. איזו היא מנחה גדולה.** פי' זמנה הגדול של מנחה והתחלתו. **משש שעות ומחצה ולמעלה. ואיזו היא מנחה קטנה.**כלומר זמנה הקטן והסמוך, שמכאן ואילך יש לו להיזהר בתפלת המנחה ואין [לו] לעשות שום דבר שראוי לו לימשך אחריו הרבה עד שיתפלל, כדאיתא בשבת [ט, ב]¹⁹. **מתשע שעות ומחצה ולמעלה.** פי' וזמן זה זמן הקרבת התמיד. והראשון, דהיינו משש שעות ומחצה, זמן שחיטתו [בערב פסח שחל להיות בשבת]²⁰ כדאיתא בפסח שני [נח, א].
+**ומפני מה אמרו תפלת הערב אין לה קבע.** פי' דאינה קבע, כלומר דהיא רשות. **שהרי אברים ופדרים שלא נתעכלו מבעוד יום היו קרבין והולכין כל הלילה.** פי' ופעמים דנתאכלו מבעוד יום וליכא קרבן בלילה כלל¹⁸, ותפלת ערבית שהיא כנגדן היא רשות ואינה קבועה כשם שקרבן זה אינו קבוע. **ומפני מה אמרו של מוספין כל היום שהרי קרבן מוסף היה קרב והולך כל היום כולו רבי יהודה אומר עד שבע שעות שהרי מוספין קרבין עד שבע שעות. איזו היא מנחה גדולה.** פי' זמנה הגדול של מנחה והתחלתו. **משש שעות ומחצה ולמעלה. ואיזו היא מנחה קטנה.** כלומר זמנה הקטן והסמוך, שמכאן ואילך יש לו להיזהר בתפלת המנחה ואין [לו] לעשות שום דבר שראוי לו לימשך אחריו הרבה עד שיתפלל, כדאיתא בשבת [ט, ב]¹⁹. **מתשע שעות ומחצה ולמעלה.** פי' וזמן זה זמן הקרבת התמיד. והראשון, דהיינו משש שעות ומחצה, זמן שחיטתו [בערב פסח שחל להיות בשבת]²⁰ כדאיתא בפסח שני [נח, א].
 
 footnotes:
 ¹⁸ וצריך להקטיר מבעו"י דחביבה מצוה בשעתה אלא שאם לא נתעכלו מבעו"י קרבים בלילה, וה"ק שהרי רק באופן שלא נתעכלו מבעו"י הוא שקרבין כל הלילה ונמצא שאינו קבוע וה"ה תפלת הלילה שכנגדן אינה קבועה כלומר שהיא רשות. אכן רש"י מפרש דכיון דקרבין כל הלילה לכן זמנה כל הלילה וכ"כ תר"י דאין לה קבע כולל שני דברים, וכן מבואר ברש"י במתני' דפי' של אין לה קבע היינו דזמנה כל הלילה אלא דנקט הך לישנא ולא נקט תפ"ע כל הלילה לאשמועי' שהיא רשות. ובפיה"מ מפרש דחד מילתא הוא, והא בהא תליא דכיון שהיא רשות לכן אין בה זמן קבוע ואין מדקדקין בתחלת זמנה וסופה וכן מבו' בפ"ג תפלה ה"ז ע"ש. ולפירש"י י"ל דמה שהיא רשות היינו טעמא כיון דההקטרה אינה מעכבת בכפרה דקרבנות לכן ה"ה תפ"ע לא לעיכובא נתקנה אלא רשות היא, והנה שי' רבינו לעיל שהיא רשות גמורה אבל הרי"ף ותוס' סברי שהיא מצוה ואין לבטלה בחנם אלא שאינה חובה ומבטלה מפני מצוה עוברת וכיו"ב, ונראה דלרבינו דהטעם שהיא רשות כיון דהקטרה דלילה אינה קבועה אלא באופן שלא נתעכלו מבעו"י לכן היא רשות גמורה, אבל להרי"ף ותוס' היא רשות מחמת שאין ההקטרה מעכבת בכפרה וכמ"ש ולכן אע"פ דאינה לעיכובא ומבטלה מפני מצוה עוברת וכיו"ב אבל מצוה היא כמו הקטרה דמצוה היא, שו"ר כן ברש"י ותוס' שבת ט, ב.
@@ -28270,7 +28270,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/26b:5)
 
 
-**איבעיא להו לרבי יהודה.**פי' בהא דאמר דתפלת השחר עד ארבע שעות.**עד ועד בכלל או עד ולא עד בכלל.**פי' ונמצא תפלת השחר עד שלש שעות ולא עוד. **ומסקנא דעד ועד בכלל.** פי' ונמצא זמנה כל ארבע שעות. **ודיקא נמי דקתני** פי' בעדויות [ו, א] **העיד רבי יהודא בן בבא על תמיד של שחר שקרב בארבע שעות שמע מינה.** פי' דשעה רביעית עצמה בה היה קרב, ומינה לתפלה. **אמר רב כהנא הלכה כרבי יהודה הואיל ותנן בבחירתא כותיה.**פי' [ב]עדויות.
+**איבעיא להו לרבי יהודה.** פי' בהא דאמר דתפלת השחר עד ארבע שעות. **עד ועד בכלל או עד ולא עד בכלל.** פי' ונמצא תפלת השחר עד שלש שעות ולא עוד. **ומסקנא דעד ועד בכלל.** פי' ונמצא זמנה כל ארבע שעות. **ודיקא נמי דקתני** פי' בעדויות [ו, א] **העיד רבי יהודא בן בבא על תמיד של שחר שקרב בארבע שעות שמע מינה.** פי' דשעה רביעית עצמה בה היה קרב, ומינה לתפלה. **אמר רב כהנא הלכה כרבי יהודה הואיל ותנן בבחירתא כותיה.** פי' [ב]עדויות.
 
 
 
@@ -28281,7 +28281,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/27a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/27a:1)
 
 
-פיסקא. **תפלת המנחה עד הערב רבי יהודה אומר עד פלג המנחה אמר ליה רב חסדא לרבי יצחק התם קאמר רב כהנא** כלומר בתפלת שחרית **הלכה כרבי יהודה הואיל ותנן בבחירתא כותיה.** פי' ולא הויא אלא עד ארבע שעות. **הכא מאי.**כלומר לענין זמן תפלת המנחה, אם הוא עד חשיכה או עד פלג המנחה דהיינו עד אחת עשרה שעות פחות רביע. **אישתיק ולא אמר ליה ולא מידי ואסיקנא השתא דלא איתמר הילכתא לא כמר ולא כמר דעבד כמר עבד ודעבד כמר עבד.** פי' ומיהו בשאינו נוהג בבת אחת כשניהם, אבל כשהוא נוהג בבת אחת כשניהם שהוא מתפלל מנחה לאחר אחת עשרה שעות פחות רביע כרבנן, ומתפלל תפלת ערבית גם כן באותה שעה קודם חשיכה, והיינו כרבי יהודה דאילו לרבנן כל היכא דזמן תפלת המנחה ודאי לאו זמן תפלת ערבית²², בהא ודאי הוה ליה פושע דהני תרתי סתרן אהדדי ולא אפשר לתרוייהו ולא סגיא דליכא טעותא בחדא, והאי דנהיג בתרוייהו לקולא כלומר בבת אחת לא סגיא דלא פשע, והוה ליה כי ההיא דאמרינן בחולין [מג, ב] מקולי בית שמאי ומקולי בית הלל רשע ופרישנא לה התם²³ בתרתי דסתרן אהדדי, ואע"ג דבההיא דחולין אפילו בזה אחר זה אסור בתרתי דסתרן אהדדי התם בדאורייתא, אבל הכא בתפלה דרבנן בזה אחר זה מותר בבת אחת ודאי אסור דלא סגיא דלא פשע בחדא²⁴.
+פיסקא. **תפלת המנחה עד הערב רבי יהודה אומר עד פלג המנחה אמר ליה רב חסדא לרבי יצחק התם קאמר רב כהנא** כלומר בתפלת שחרית **הלכה כרבי יהודה הואיל ותנן בבחירתא כותיה.** פי' ולא הויא אלא עד ארבע שעות. **הכא מאי.** כלומר לענין זמן תפלת המנחה, אם הוא עד חשיכה או עד פלג המנחה דהיינו עד אחת עשרה שעות פחות רביע. **אישתיק ולא אמר ליה ולא מידי ואסיקנא השתא דלא איתמר הילכתא לא כמר ולא כמר דעבד כמר עבד ודעבד כמר עבד.** פי' ומיהו בשאינו נוהג בבת אחת כשניהם, אבל כשהוא נוהג בבת אחת כשניהם שהוא מתפלל מנחה לאחר אחת עשרה שעות פחות רביע כרבנן, ומתפלל תפלת ערבית גם כן באותה שעה קודם חשיכה, והיינו כרבי יהודה דאילו לרבנן כל היכא דזמן תפלת המנחה ודאי לאו זמן תפלת ערבית²², בהא ודאי הוה ליה פושע דהני תרתי סתרן אהדדי ולא אפשר לתרוייהו ולא סגיא דליכא טעותא בחדא, והאי דנהיג בתרוייהו לקולא כלומר בבת אחת לא סגיא דלא פשע, והוה ליה כי ההיא דאמרינן בחולין [מג, ב] מקולי בית שמאי ומקולי בית הלל רשע ופרישנא לה התם²³ בתרתי דסתרן אהדדי, ואע"ג דבההיא דחולין אפילו בזה אחר זה אסור בתרתי דסתרן אהדדי התם בדאורייתא, אבל הכא בתפלה דרבנן בזה אחר זה מותר בבת אחת ודאי אסור דלא סגיא דלא פשע בחדא²⁴.
 
 footnotes:
 ²² וכן נקטו שא"ר דא"א להתפלל ערבית כל שהוא זמן מנחה, מלבד הריטב"א רפ"ד דתענית שכתב דמשקיה"ח זמן מנחה וערבית יחד, והיינו דמשקיה"ח חשוב לילה לענין תפ"ע דל"צ צה"כ אלא בביאת השמש סגי ועדיין הוא זמן מנחה כיון שהוא יום, וכל הנ"מ בין רבנן לר"י לענין ערבית הוא מפלג עד שקיה"ח.
@@ -28305,7 +28305,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/27a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/27a:3)
 
 
-**אמר רב יהודה אמר רב לעולם אל יתפלל תלמיד²⁶ לא כנגד רבו ולא אחורי רבו.**פי' כנגד רבו נראה כמשוה עצמו לו²⁷, ואחורי רבו לפי שמצערו שכשסיים תפלתו אינו יכול להיפטר ולפסוע שלש פסיעות מפני זה שלאחריו²⁸. **ותניא רבי אלעזר חסמא אומר המתפלל כנגד רבו והמתפלל אחורי רבו והנותן שלום לרבו.** פי' כשאר בני אדם²⁹. **והמחזיר שלום לרבו.** פי' כשאר בני אדם. **והחולק על ישיבתו של רבו.**פי' שמפרסם עצמו לחלוק עליו³⁰. **והאומר דבר שלא שמע מרבו גורם לשכינה שתסתלק מישראל.**
+**אמר רב יהודה אמר רב לעולם אל יתפלל תלמיד²⁶ לא כנגד רבו ולא אחורי רבו.** פי' כנגד רבו נראה כמשוה עצמו לו²⁷, ואחורי רבו לפי שמצערו שכשסיים תפלתו אינו יכול להיפטר ולפסוע שלש פסיעות מפני זה שלאחריו²⁸. **ותניא רבי אלעזר חסמא אומר המתפלל כנגד רבו והמתפלל אחורי רבו והנותן שלום לרבו.** פי' כשאר בני אדם²⁹. **והמחזיר שלום לרבו.** פי' כשאר בני אדם. **והחולק על ישיבתו של רבו.** פי' שמפרסם עצמו לחלוק עליו³⁰. **והאומר דבר שלא שמע מרבו גורם לשכינה שתסתלק מישראל.**
 
 footnotes:
 ²⁶ לפנינו ברי"ף נוסף, לא לפני רבו.
@@ -28412,7 +28412,7 @@ footnotes:
 
 
 [רי"ף יט, א]
-פיסקא. **תפלת הערב אין לה קבע. מאי אין לה קבע אינה קבע דסבירא ליה כמאן דאמר תפלת ערבית רשות. אמר רב יהודה אמר שמואל תפלת ערבית רבן גמליאל אומר חובה ורבי יהושע אומר רשות אביי אמר הלכה כדברי האומר חובה ורבא אמר הלכה כדברי האומר רשות וקיימא לן הלכה כרבא.**וכתב רבינו ז"ל**מיהו הני מילי היכי דלא צלי לה כלל אבל היכא דצלי לה לתפלת ערבית כבר שוייה עליה חובה.**כלומר להאי שעתא⁵¹.**ואי טעי הדר לרישא כדאמרינן לקמן אמר רב טעה ולא הזכיר של ראש חדש ערבית אין מחזירין אותו שאין מקדשין אלא ביום דשמעינן מינה שאם טעה בערבית בשבת או בימים טובים שמחזירין אותו ואמרינן נמי טעה ולא התפלל ערבית יתפלל שחרית שתים והא דברי הכל היא וליכא מאן דפליג עלה ואפילו למאן דאמר רשות חובה הוא דליתא אבל מצוה איתא והאידנא נהוג עלמא לשוייה כי חובה**עד כאן דברי רבינו ז"ל.
+פיסקא. **תפלת הערב אין לה קבע. מאי אין לה קבע אינה קבע דסבירא ליה כמאן דאמר תפלת ערבית רשות. אמר רב יהודה אמר שמואל תפלת ערבית רבן גמליאל אומר חובה ורבי יהושע אומר רשות אביי אמר הלכה כדברי האומר חובה ורבא אמר הלכה כדברי האומר רשות וקיימא לן הלכה כרבא.** וכתב רבינו ז"ל **מיהו הני מילי היכי דלא צלי לה כלל אבל היכא דצלי לה לתפלת ערבית כבר שוייה עליה חובה.** כלומר להאי שעתא⁵¹. **ואי טעי הדר לרישא כדאמרינן לקמן אמר רב טעה ולא הזכיר של ראש חדש ערבית אין מחזירין אותו שאין מקדשין אלא ביום דשמעינן מינה שאם טעה בערבית בשבת או בימים טובים שמחזירין אותו ואמרינן נמי טעה ולא התפלל ערבית יתפלל שחרית שתים והא דברי הכל היא וליכא מאן דפליג עלה ואפילו למאן דאמר רשות חובה הוא דליתא אבל מצוה איתא והאידנא נהוג עלמא לשוייה כי חובה** עד כאן דברי רבינו ז"ל.
 
 footnotes:
 ⁵¹ אכן ברשב"א בשם גאון מבואר דכיון דצלי לה חדא זימנא שוייה עליה חובה לעולם, ונראה דגם רבינו מודה ברגיל להתפלל ערבית שחייב בה תמיד לדעת הרי"ף שהרי כתב הרי"ף דהאידנא נהוג עלמא לשוייה כי חובה והיינו דהאידנא חובה היא דנהגו לשוייה כחובה ומפורש דע"י שרגילין בה נעשית חובה, וכן הוכחת הרי"ף מתשלומין מורה כן דהא התם לא צלי לה כלל בלילה זה וע"כ כיון דרגיל בה צריך להשלים (אלא דזה יש לדחות דרבינו יפרש דתרי מילי קאמר הרי"ף ואהא דטעה חוזר כתב דשוייה עליה חובה ואהא דמשלים כתב דמצוה היא ולא רשות), ולא קאמר רבינו אלא דצלי לה חדא זימנא אינה נעשית עליו חובה לעולם כי אם תפלה זו בלבד. וכ"ה בפיר"ח דנהגו בה נעשית חובה ולא אמרו רשות אלא בלא נהגו בה, ומשמע דצלי לה חדא זימנא לא מחייב אלא נהג בה תמיד. ולדעת הגאון שהביא הרשב"א לא אמרו רשות אלא ברוצה להיפטר ממנה לגמרי אבל התפלל פ"א הכניס עצמו בחיוב, ולרבינו בדעת הרי"ף צלי לה חדא זימנא עדיין יכול להיפטר ממנה לענין חובה קבועה אבל תפלה זו נעשית עליו חובה כיון דלא פטר עצמו ממנה. ועיין בתר"י בריש פירקין. ובה"ג כתב דלא אמרו רשות אלא בדלא בעי לצלויי לה אבל בדצלי לה או דקיבלה עליה שוייה עליה כחובה וראיה מטעה בר"ח ומההיא דשבת דאם לא התיר חגורו מתפלל ואח"כ אוכל וכיון דצלי לה גלי אדעתיה דלא בעי למיפטר נפשיה ולהכי חוזר בטעה בה עכ"ד, ולכאורה כונתו דבההיא דשבת איירי ברגילים להתפלל אותה או להרשב"א דצלו לה חדא זימנא מיהא, אך בהג' בן אריה פירש בדעתו דאם בדעתו להתפלל בלילה זה חייב בה בלילה זה ואסור לאכול קודם ואם אין בדעתו להתפלל בלילה זה אינו חייב בה, והוא מדוקדק בלשון בה"ג ע"ש. ועיין ברא"ש סי' ב וסי' ז ובמעיו"ט אות ר. ומש"כ הרי"ף דמצוה היא, מבואר ג"כ ברשב"א בשם גאון, ומייתי לה מההיא דשבת דאם לא התיר חגורו מטרחינן ליה, מיהו נראה ברשב"א דאין הכונה כמש"כ תוס' דאסור לבטלה בחנם דהא א"כ תו ליכא ראיה מטעה חוזר ומתשלומין דבדצלי לה חדא זימנא נעשית חובה אלא הכונה דרשות היינו שאינה חובה ולא יענש כשאינו עושה אותה אבל מצוה היא וזהו שאמרו דמטרחינן ליה אם לא התיר חגורו והיינו דכך הוא תקנת המצוה אבל אם אכל ואח"כ התפלל לא גרע מלא התפלל כלל ואינו נענש על זה (וכעי"ז בשבת כה, ב לענין רחיצה בע"ש), וזהו גם כונת הרי"ף. ונראה דתרי מילי דגאון שייכי להדדי, דכיון דמצוה היא אלא שלא עשאוה חובה ואינו איסור כשפוטר עצמו ממנה לכן בדצלי לה חדא זימנא נעשה מחוייב בה דלא אמרו אלא שאם רוצה יכול שלא להתפלל אותה כלל אבל אם מתפלל שוב נעשית חובה. אך דעת רבינו דהיא רשות גמורה, וליכא מצוה, ולא נעשית עליו חובה בדצלי לה ובמה שנוהג להתפלל אותה, והוכיח כן מההיא דיומא, וכונתו דמשם מוכח שאינה מצוה דאם היתה מצוה הרי קמ"ל רב דבנעילה נפטר ממצוה דערבית, והרשב"א הק' דלוקמה בצלי לה חדא זימנא, ולרבינו דחדא זימנא לא מחייב ליה הקושיא דלוקמה בדרגיל בה תמיד, אך אין כונת רבינו לזה דהו"ל לפרושי, וע"כ הא לא קשיא ליה דבזמנם לא היו נוהגים בה תמיד ולכן לא אמר הכי בכונת רב לאוקמה בדצלי לה תמיד, משא"כ להרשב"א דחדא זימנא מחייב שפיר הקשה מההיא דיומא ע"ש מה שתי'.
@@ -28440,7 +28440,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/28a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/28a:1)
 
 
-**תנו רבנן היו לפניו שתי תפלות אחת של מנחה ואחת של מוספין מתפלל של מנחה ואחר כך של מוספין.**פי' מכיון שהגיע כלל זמן תפלת המנחה אין לו להתפלל של מוסף עד שיתפלל של מנחה, ואם התפלל לא עלתה לו⁵⁶ כדאיתא לעיל [כו, ב] בשל תשלומין.**רבי יהודה אומר מתפלל של מוסף ואחר כך מתפלל של מנחה שזו מצוה עוברת וזו מצוה שאינה עוברת.**פי' דתפלת מוספין לרבי יהודה מצוה עוברת דאינה אלא עד שבע שעות. ובודאי בחצי שעה שביעית מיירי דלא משכחת לה לרבי יהודה שתי תפלות אלא בהאי פלגא דשעתא בלחוד דזמן מנחה גדולה משש שעות ומחצה ולמעלה ומוסף לרבי יהודה עד שבע שעות. נמצא שלא הגיע זמן המנחה עם תפלת המוסף אלא בחצי שעה, ועדיין זמנה של תפלת מוסף גדול לרבנן חמש שעות, ואפילו הכי פליגי רבנן ואמרי להקדים תפלת המנחה, שמע מינה שכיון שהגיע זמן תפלת המנחה ואפילו כמלא נימא אין לו להתפלל תפלה אחרת עד שיתפלל תפלת המנחה⁵⁷. וכל שכן לתפלת תשלומין דלאו שעתיה כלל דהיכא דטעה ולא התפלל כלל שחרית כיון שהגיע משש שעות ומחצה ולמעלה אפילו כמלא נימא אין לו להתפלל של תשלומין עד שיתפלל של מנחה. **ואמר רבי יוחנן הלכה מתפלל של מנחה ואחר כך של מוספין.** פי' פרישנא עלה בגמרא שזו תדירה כלומר של מנחה, וזו כלומר של מוסף אינה תדירה. ומשום דרבי יהודה אמר טעמא למילתיה ורבנן לא אמרי טעמא למילתייהו [פריש טעמייהו]⁵⁸, ואיידי דפריש טעמייהו פסק נמי כותייהו אף על גב דבכל דוכתא הלכה כרבים.
+**תנו רבנן היו לפניו שתי תפלות אחת של מנחה ואחת של מוספין מתפלל של מנחה ואחר כך של מוספין.** פי' מכיון שהגיע כלל זמן תפלת המנחה אין לו להתפלל של מוסף עד שיתפלל של מנחה, ואם התפלל לא עלתה לו⁵⁶ כדאיתא לעיל [כו, ב] בשל תשלומין. **רבי יהודה אומר מתפלל של מוסף ואחר כך מתפלל של מנחה שזו מצוה עוברת וזו מצוה שאינה עוברת.** פי' דתפלת מוספין לרבי יהודה מצוה עוברת דאינה אלא עד שבע שעות. ובודאי בחצי שעה שביעית מיירי דלא משכחת לה לרבי יהודה שתי תפלות אלא בהאי פלגא דשעתא בלחוד דזמן מנחה גדולה משש שעות ומחצה ולמעלה ומוסף לרבי יהודה עד שבע שעות. נמצא שלא הגיע זמן המנחה עם תפלת המוסף אלא בחצי שעה, ועדיין זמנה של תפלת מוסף גדול לרבנן חמש שעות, ואפילו הכי פליגי רבנן ואמרי להקדים תפלת המנחה, שמע מינה שכיון שהגיע זמן תפלת המנחה ואפילו כמלא נימא אין לו להתפלל תפלה אחרת עד שיתפלל תפלת המנחה⁵⁷. וכל שכן לתפלת תשלומין דלאו שעתיה כלל דהיכא דטעה ולא התפלל כלל שחרית כיון שהגיע משש שעות ומחצה ולמעלה אפילו כמלא נימא אין לו להתפלל של תשלומין עד שיתפלל של מנחה. **ואמר רבי יוחנן הלכה מתפלל של מנחה ואחר כך של מוספין.** פי' פרישנא עלה בגמרא שזו תדירה כלומר של מנחה, וזו כלומר של מוסף אינה תדירה. ומשום דרבי יהודה אמר טעמא למילתיה ורבנן לא אמרי טעמא למילתייהו [פריש טעמייהו]⁵⁸, ואיידי דפריש טעמייהו פסק נמי כותייהו אף על גב דבכל דוכתא הלכה כרבים.
 
 footnotes:
 ⁵⁶ סובר רבינו דהא דתשלומין מאוחר לחובת השעה מגדר קדימת תדיר הוא וכיון דאמרינן לגבי תשלומין דלא עלתה לו תשלומין לפני חובת השעה ה"ה במוסף לפני מנחה דמנחה דתדירה קודמת אין עולה לו של מוספין, אך הרשב"א כתב דיצא ולא דמי לתשלומין שאינה זמנה כלל ולהכי אינה באה אלא לאחר חובת השעה שהיא תפלה בזמנה אבל כאן הוא גם זמן מוסף אלא דיש לו לכתחלה להקדים מנחה משום תדיר, ודעת רבינו צ"ב. ונראה דסובר דתדיר אינו דין על הגברא בלבד אלא דאכתי אינו ראוי למוסף כיון דצריך להתפלל מנחה הקודמת למוסף, ודמי לתשלומין דמוטל עליו עתה חובת השעה ורק אח"כ הוא שראוי לתשלומין, משא"כ להרשב"א הוא דין על הגברא שיש לו להקדים לכתחלה להתדיר. והרשב"א שם כתב דאפילו הקדים מוסף לשחרית יצא, והיינו דומיא דקרבנות דהקריב מוסף קודם התמיד כשר כמבואר במנחות מט, ב. אך לרבינו לא דמי קרבנות לתפלה דלענין קרבנות כיון דבעצם זמנו הוא אין חל פסלות בהקרבן אף דנעשית מצותו שלא כראוי אבל לענין תפלה כיון דהסדר הוא מנחה ואח"כ מוסף לא יצא ידי מצותו כשעשה שלא כראוי. ועיין מעיו"ט סי' ב אות ת. ועיין להלן הע' 60 מה שהובא עוד בזה.
@@ -28475,7 +28475,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/28a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/28a:4)
 
 
-**אמר רבי אלעזר כל המתפלל תפלת שחרית אחר ארבע שעות לרבי יהודה.**פי' דקיימא לן כותיה. **עליו הכתוב אומר נוגי ממועד אספתי ממך היו אמר רבי יהושע בן [לוי] כל המתפלל תפלת המוספין אחר שבע שעות לרבי יהודה עליו הכתוב אומר נוגי ממועד אספתי.**פי' נקט לרבי יהודה דפשיטא מילתא, ואפשר דאפילו לרבנן לרבי יוחנן דאמר ונקרא פושע⁶¹. **מאי משמע דהאי נוגי לישנא דאיחורא⁶² הוא.** כלומר ומשתעי בעונש איחור הקרבנות, והוא הדין לתפלה שהיא כנגדן. **כדמתרגם רב יוסף תברא על תברא אייתי על שנאיהון דבית ישראל על דאוחרו זמני מועדיא דירושלים רב נחמן בר יצחק אמר מהכא בתולותיה נוגות והיא מר לה.** כלומר מעוגנות⁶³.
+**אמר רבי אלעזר כל המתפלל תפלת שחרית אחר ארבע שעות לרבי יהודה.** פי' דקיימא לן כותיה. **עליו הכתוב אומר נוגי ממועד אספתי ממך היו אמר רבי יהושע בן [לוי] כל המתפלל תפלת המוספין אחר שבע שעות לרבי יהודה עליו הכתוב אומר נוגי ממועד אספתי.** פי' נקט לרבי יהודה דפשיטא מילתא, ואפשר דאפילו לרבנן לרבי יוחנן דאמר ונקרא פושע⁶¹. **מאי משמע דהאי נוגי לישנא דאיחורא⁶² הוא.** כלומר ומשתעי בעונש איחור הקרבנות, והוא הדין לתפלה שהיא כנגדן. **כדמתרגם רב יוסף תברא על תברא אייתי על שנאיהון דבית ישראל על דאוחרו זמני מועדיא דירושלים רב נחמן בר יצחק אמר מהכא בתולותיה נוגות והיא מר לה.** כלומר מעוגנות⁶³.
 
 footnotes:
 ⁶¹ צ"ע דלרבינו לעיל פושע דריו"ח היינו מאחרה אחר ו' ומחצה ולא אחר שבע. ולכאורה מדהעתיק הרי"ף לדריב"ל שמע מינה דסובר דגם לרבנן נאמרה, ומה"ט לא הביא הא דאריו"ח דנקרא פושע כיון שכבר כתב דנענש. וכן נראה להדיא בבה"ג ע"ש. אבל בתוס' ריה"ח ותוס' הרא"ש כתבו מדנקט לר"י ש"מ דלרבנן אע"פ שפושע הוא מ"מ אינו נענש על זה, ועיין דק"ס דברא"ש דפוס ונציא לא הביא הא דריב"ל (ולפנינו הוא מוסגר וע' מעיו"ט).
@@ -28544,7 +28544,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/28b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/28b:6)
 
 
-[גמ'] **הני תמני סרי תשסרי הויין אמר רבי לוי ברכת המינין ביבנה תיקנוה. תנו רבנן שמעון הפקולי הסדיר שמונה עשרה לפני רבן שמעון בן גמליאל על הסדר ביבנה.** פי' ודאי נוסח שלהם כבר היה מתוקן ועזרא ובית דינו תיקנום עם שאר ברכות, ומסודרות היו גם כן, אלא ששכחו סדר שלהן ושמעון החזירן, וכן פירשו במסכת מגילה [יח, א]. **אמר להן רבן גמליאל לחכמים כלום יש כאן אדם [ש]יודע לתקן ברכה למינין ירד שמואל הקטן ותיקנה לשנה אחרת שכחה השקיף בה שתים ושלש שעות ולא העלוהו אמאי לא העלוהו והא אמר רב יהודה אמר רב טעה בכל הברכות אין מעבירין⁷⁰ אותו.** כלומר להעבירו לעולם, אלא מורידין אחר תחתיו לאותה שעה בלבד וכדאמרינן לקמן בפרק אין עומדין [לד, א] ואחר כך מחזירין אותו⁷¹. **בברכת המינין מעבירין אותו.**כלומר להעבירו לגמרי⁷². **חיישינן שמא מין הוא שאני שמואל הקטן דהוא תיקנה.** פי' ואם תאמר מכל מקום אמאי לא סילקוהו לפי שעה ויעבור אחר תחתיו לאותה שעה, שאף בלא חשש מינות בכל הברכות כולן כך דינו כדכתיבנא לעיל, איכא למימר דכיון דהוא תיקנה ולא ידע לה פשיטא מילתא דליכא אחרינא דידע לה. **ודילמא הדר ביה אלא שאני שמואל הקטן דהוא אתחיל בה.** פי' וכיון דאתחיל בה לאמרה תו ליכא חשש מינות ולא היה יודע לסיימה. **דאמר רב יהודה אמר רב ואיתימא רבי יהושע בן לוי לא שנו אלא שלא התחיל בה אבל התחיל בה גומרה.**פי' דתו ליכא חשדא.
+[גמ'] **הני תמני סרי תשסרי הויין אמר רבי לוי ברכת המינין ביבנה תיקנוה. תנו רבנן שמעון הפקולי הסדיר שמונה עשרה לפני רבן שמעון בן גמליאל על הסדר ביבנה.** פי' ודאי נוסח שלהם כבר היה מתוקן ועזרא ובית דינו תיקנום עם שאר ברכות, ומסודרות היו גם כן, אלא ששכחו סדר שלהן ושמעון החזירן, וכן פירשו במסכת מגילה [יח, א]. **אמר להן רבן גמליאל לחכמים כלום יש כאן אדם [ש]יודע לתקן ברכה למינין ירד שמואל הקטן ותיקנה לשנה אחרת שכחה השקיף בה שתים ושלש שעות ולא העלוהו אמאי לא העלוהו והא אמר רב יהודה אמר רב טעה בכל הברכות אין מעבירין⁷⁰ אותו.** כלומר להעבירו לעולם, אלא מורידין אחר תחתיו לאותה שעה בלבד וכדאמרינן לקמן בפרק אין עומדין [לד, א] ואחר כך מחזירין אותו⁷¹. **בברכת המינין מעבירין אותו.** כלומר להעבירו לגמרי⁷². **חיישינן שמא מין הוא שאני שמואל הקטן דהוא תיקנה.** פי' ואם תאמר מכל מקום אמאי לא סילקוהו לפי שעה ויעבור אחר תחתיו לאותה שעה, שאף בלא חשש מינות בכל הברכות כולן כך דינו כדכתיבנא לעיל, איכא למימר דכיון דהוא תיקנה ולא ידע לה פשיטא מילתא דליכא אחרינא דידע לה. **ודילמא הדר ביה אלא שאני שמואל הקטן דהוא אתחיל בה.** פי' וכיון דאתחיל בה לאמרה תו ליכא חשש מינות ולא היה יודע לסיימה. **דאמר רב יהודה אמר רב ואיתימא רבי יהושע בן לוי לא שנו אלא שלא התחיל בה אבל התחיל בה גומרה.** פי' דתו ליכא חשדא.
 
 footnotes:
 ⁷⁰ לפנינו בגמ' ורי"ף מעלין (והיינו מעבירין).
@@ -28560,7 +28560,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/29a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/29a:1)
 
 
-פיסקא. **רבי יהושע אומר מעין שמונה עשרה. מאי מעין שמונה עשרה רב אמר מעין כל ברכה וברכה.** פי' כגון אתה חונן לאדם דעת⁷³ ברוך אתה ה' חונן הדעת השיבנו אבינו אליך ברוך אתה ה' הרוצה בתשובה וכן כולן. **ושמואל אמר הביננו ה' אלהינו⁷⁴ לדעת את דרכיך ומול את לבבנו ליראתך לסלוח חטא⁷⁵ היה לנו להיות גאולים ורחקנו ממכאוב ודשננו בנאות ארצך והנפוצים מארבע⁷⁶ תקבץ והתועים לדעתך⁷⁷ ישפטו.**פי' התועים, שתעו ממקומם ולפיכך אין יכולין לדון, לדעתך ישפוטו, שישובו למקומם בלשכת הגזית המקום הנבחר ושם שכינה עמהם ומסכמת לדעתם⁷⁸. **ועל הרשעים תניף ידיך וישמחו צדיקים בבנין עירך ובתיקון היכלך ובצמיחת קרן לדוד עבדך ועריכת נר לבן ישי משיחך טרם נקרא ואתה תענה⁷⁹ ברוך אתה ה' שומע תפלה.**
+פיסקא. **רבי יהושע אומר מעין שמונה עשרה. מאי מעין שמונה עשרה רב אמר מעין כל ברכה וברכה.** פי' כגון אתה חונן לאדם דעת⁷³ ברוך אתה ה' חונן הדעת השיבנו אבינו אליך ברוך אתה ה' הרוצה בתשובה וכן כולן. **ושמואל אמר הביננו ה' אלהינו⁷⁴ לדעת את דרכיך ומול את לבבנו ליראתך לסלוח חטא⁷⁵ היה לנו להיות גאולים ורחקנו ממכאוב ודשננו בנאות ארצך והנפוצים מארבע⁷⁶ תקבץ והתועים לדעתך⁷⁷ ישפטו.** פי' התועים, שתעו ממקומם ולפיכך אין יכולין לדון, לדעתך ישפוטו, שישובו למקומם בלשכת הגזית המקום הנבחר ושם שכינה עמהם ומסכמת לדעתם⁷⁸. **ועל הרשעים תניף ידיך וישמחו צדיקים בבנין עירך ובתיקון היכלך ובצמיחת קרן לדוד עבדך ועריכת נר לבן ישי משיחך טרם נקרא ואתה תענה⁷⁹ ברוך אתה ה' שומע תפלה.**
 
 footnotes:
 ⁷³ וכ"ה בפיה"מ וצ"ע דהול"ל חננו מאתך דעה בא"י חונן הדעת (וכ"ה בפיר"ח) דבעינן לשון בקשה ואתה חונן לאדם דעת לאו בקשה הוא אלא שבח וצ"ע. ועמ"ש לקמן מח, ב עמש"כ רבינו דמה"ת כל שמודה יצא ידי תפלה.
@@ -28627,7 +28627,7 @@ footnotes:
 
 
 [רי"ף כ, א]
-**אמר רבי תנחום אמר רבי אסי אמר רבי יהושע בן לוי טעה ולא הזכיר ראש חודש בעבודה חוזר לעבודה, בהודאה.**כלומר אם נזכר בהודאה. **חוזר לעבודה⁸⁶ בשים שלום חוזר לעבודה ואם סיים חוזר לראש אמר רב פפא בריה דרב אחא בר אדא הא דאמרת אם סיים חוזר לראש לא אמרן אלא שעקר את רגליו אבל לא עקר את רגליו חוזר לעבודה אמר רב נחמן בר יצחק הא דאמרן לא עקר את רגליו חוזר לעבודה לא אמרן אלא בשהוא רגיל לומר תחנונים אחר תפלתו אבל בשאינו רגיל לומר תחנונים אחר תפלתו אף על פי שלא עקר את רגליו חוזר לראש.** פי' דתרתי בעינן דלא עקר את רגליו ורגיל לומר תחנונים אחר תפלתו, ולא אמרן אלא שלא סיים אותן וכיון דכן הוה ליה כמי שלא סיים תפלתו. והני תחנונים דאמרינן היינו דכבר אמר יהיו לרצון אמרי פי, ואפילו הכי כיון דרגיל לומר תחנונים אחר כן, כל היכא דלא אמרן חשיב כמי שלא סיים תפלתו, אבל ודאי אפילו אין רגיל לומר תחנונים אחר תפלתו כל היכא דלא אמר יהיו לרצון אמרי פי חוזר לעבודה דודאי יהיו לרצון אמרי פי מכלל התפלה וכל היכא דלא אמרו לא חשיב סיים תפלתו. ומיהו ודאי כל היכא דבעי יכול לומר תחנונים כל כמה דבעי אחר תפלתו ומקמי יהיו לרצון אמרי פי, דהא אמרינן בפרק אין עומדין [לא, א] דאם בא לומר תחנונים אחר תפלתו אפילו כסדר יום הכפורים אומר, ואי בתר יהיו לרצון אמרי פי צריכא למימר פשיטא, אלא ודאי מקמי יהיו לרצון אמרי פי ולא הוי הפסקה, ויכול לאמרו אחר כל מה שרוצה להתפלל, ואף על גב דתיקנוה רבנן אחר שמונה עשרה, תחנונים לא חשיבא ברכה בפני עצמן ובכלל ברכה אחרונה הם וכולהו כתפלה אריכתא דמי⁸⁷. פי' והא דאמרינן ואם סיים חוזר לראש, [לראש] כל התפלה קאמרינן, דכיון דטעה וסיים תפלתו בטעות הוה ליה כמי שלא התפלל, והכי דייק בהדיא לישנא דחוזר לראש.
+**אמר רבי תנחום אמר רבי אסי אמר רבי יהושע בן לוי טעה ולא הזכיר ראש חודש בעבודה חוזר לעבודה, בהודאה.** כלומר אם נזכר בהודאה. **חוזר לעבודה⁸⁶ בשים שלום חוזר לעבודה ואם סיים חוזר לראש אמר רב פפא בריה דרב אחא בר אדא הא דאמרת אם סיים חוזר לראש לא אמרן אלא שעקר את רגליו אבל לא עקר את רגליו חוזר לעבודה אמר רב נחמן בר יצחק הא דאמרן לא עקר את רגליו חוזר לעבודה לא אמרן אלא בשהוא רגיל לומר תחנונים אחר תפלתו אבל בשאינו רגיל לומר תחנונים אחר תפלתו אף על פי שלא עקר את רגליו חוזר לראש.** פי' דתרתי בעינן דלא עקר את רגליו ורגיל לומר תחנונים אחר תפלתו, ולא אמרן אלא שלא סיים אותן וכיון דכן הוה ליה כמי שלא סיים תפלתו. והני תחנונים דאמרינן היינו דכבר אמר יהיו לרצון אמרי פי, ואפילו הכי כיון דרגיל לומר תחנונים אחר כן, כל היכא דלא אמרן חשיב כמי שלא סיים תפלתו, אבל ודאי אפילו אין רגיל לומר תחנונים אחר תפלתו כל היכא דלא אמר יהיו לרצון אמרי פי חוזר לעבודה דודאי יהיו לרצון אמרי פי מכלל התפלה וכל היכא דלא אמרו לא חשיב סיים תפלתו. ומיהו ודאי כל היכא דבעי יכול לומר תחנונים כל כמה דבעי אחר תפלתו ומקמי יהיו לרצון אמרי פי, דהא אמרינן בפרק אין עומדין [לא, א] דאם בא לומר תחנונים אחר תפלתו אפילו כסדר יום הכפורים אומר, ואי בתר יהיו לרצון אמרי פי צריכא למימר פשיטא, אלא ודאי מקמי יהיו לרצון אמרי פי ולא הוי הפסקה, ויכול לאמרו אחר כל מה שרוצה להתפלל, ואף על גב דתיקנוה רבנן אחר שמונה עשרה, תחנונים לא חשיבא ברכה בפני עצמן ובכלל ברכה אחרונה הם וכולהו כתפלה אריכתא דמי⁸⁷. פי' והא דאמרינן ואם סיים חוזר לראש, [לראש] כל התפלה קאמרינן, דכיון דטעה וסיים תפלתו בטעות הוה ליה כמי שלא התפלל, והכי דייק בהדיא לישנא דחוזר לראש.
 
 footnotes:
 ⁸⁶ ברי"ף לפנינו, בשים שלום ובהודאה חוזר לעבודה.
@@ -28705,7 +28705,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/29b:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/29b:8)
 
 
-**אמר ליה אליהו לרב יהודה אחוה דרב סלא חסידא לא תרתח ולא תחטי ולא תירוי דלא תחטי.**פי' שלא תשתכר. **וכשאתה יוצא לדרך המלך בקונך וצא מאי היא אמר רב יעקב אמר רב חסדא זו תפלת הדרך.** פי' והיא לעולם מלבד תפלה קצרה, וכן אפילו התפלל תפלה שלימה דליכא תפלה קצרה, תפלת הדרך לעולם איתא. **אמר רב יעקב אמר רב חסדא כל היוצא לדרך צריך להתפלל תפלת הדרך מאי תפלת הדרך יהי רצון מלפניך ה' אלהינו שתוליכנו⁹⁸ לשלום ותצעידנו לשלום ותסמכנו ותחזירנו לביתנו לשלום ותצילנו מכף אויב ואורב בדרך ותתננו לחן ולחסד ולרחמים בעיניך ובעיני כל רואינו ברוך אתה ה' שומע [תפלה]. אמר אביי לעולם לישתף איניש בהדי ציבורא.** פי' שיאמר בלשון רבים תוליכנו ותצעידנו ותסמכנו ותחזירנו וכן כולם⁹⁹.
+**אמר ליה אליהו לרב יהודה אחוה דרב סלא חסידא לא תרתח ולא תחטי ולא תירוי דלא תחטי.** פי' שלא תשתכר. **וכשאתה יוצא לדרך המלך בקונך וצא מאי היא אמר רב יעקב אמר רב חסדא זו תפלת הדרך.** פי' והיא לעולם מלבד תפלה קצרה, וכן אפילו התפלל תפלה שלימה דליכא תפלה קצרה, תפלת הדרך לעולם איתא. **אמר רב יעקב אמר רב חסדא כל היוצא לדרך צריך להתפלל תפלת הדרך מאי תפלת הדרך יהי רצון מלפניך ה' אלהינו שתוליכנו⁹⁸ לשלום ותצעידנו לשלום ותסמכנו ותחזירנו לביתנו לשלום ותצילנו מכף אויב ואורב בדרך ותתננו לחן ולחסד ולרחמים בעיניך ובעיני כל רואינו ברוך אתה ה' שומע [תפלה]. אמר אביי לעולם לישתף איניש בהדי ציבורא.** פי' שיאמר בלשון רבים תוליכנו ותצעידנו ותסמכנו ותחזירנו וכן כולם⁹⁹.
 
 footnotes:
 ⁹⁸ לפנינו ברי"ף הוא בלשון יחיד, ולגי' רבינו כתבה הרי"ף מעיקרא כמו שאמר אביי דלימא בלשון רבים.
@@ -28720,7 +28720,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:1)
 
 
-**אימת מצלי לה אמר רב יעקב אמר רב חסדא משעה שיאחז בדרך ועד כמה עד פרסה.**פי' שיש לו להתפלל באותה פרסה¹⁰⁰, ואם לא התפלל אותה עד שהלך פרסה עבר זמנה ושוב אין לו להתפלל אותה¹⁰¹, אבל לענין הדרך לא נתנו בו שיעור לכמה דרך מתפלל אותה¹⁰². **היכי מצלי לה רב חסדא אמר מעומד ורב ששת אמר במהלך.**וכתב רבינו ז"ל **ודרב חסדא טפי עדיף דהא רב ששת נמי קאים ומצלי תפלת הדרך אמר מהיות טוב אל תיקרי רע.** פי' והאי עובדא דרב ששת איתיה בגמרא הכי דאמרינן דרב חסדא ורב ששת הוה אזלי בארחא קם רב חסדא קאי ומצלי, פי' תפלת הדרך. אמר ליה רב ששת לשמעיה מאי עביד רב חסדא, פי' דרב ששת הוה סגי נהור. אמר ליה קאי ומצלי אמר ליה אוקמן נמי לדידי מהיות טוב אל תיקרי רע. ומינה דייק רבינו ז"ל דכל היכא דלא טריח ליה מילתא כלל טפי עדיף מעומד, אבל ודאי אפילו לכתחלה אפשר במהלך כדאיתא לקמן¹⁰³.
+**אימת מצלי לה אמר רב יעקב אמר רב חסדא משעה שיאחז בדרך ועד כמה עד פרסה.** פי' שיש לו להתפלל באותה פרסה¹⁰⁰, ואם לא התפלל אותה עד שהלך פרסה עבר זמנה ושוב אין לו להתפלל אותה¹⁰¹, אבל לענין הדרך לא נתנו בו שיעור לכמה דרך מתפלל אותה¹⁰². **היכי מצלי לה רב חסדא אמר מעומד ורב ששת אמר במהלך.** וכתב רבינו ז"ל **ודרב חסדא טפי עדיף דהא רב ששת נמי קאים ומצלי תפלת הדרך אמר מהיות טוב אל תיקרי רע.** פי' והאי עובדא דרב ששת איתיה בגמרא הכי דאמרינן דרב חסדא ורב ששת הוה אזלי בארחא קם רב חסדא קאי ומצלי, פי' תפלת הדרך. אמר ליה רב ששת לשמעיה מאי עביד רב חסדא, פי' דרב ששת הוה סגי נהור. אמר ליה קאי ומצלי אמר ליה אוקמן נמי לדידי מהיות טוב אל תיקרי רע. ומינה דייק רבינו ז"ל דכל היכא דלא טריח ליה מילתא כלל טפי עדיף מעומד, אבל ודאי אפילו לכתחלה אפשר במהלך כדאיתא לקמן¹⁰³.
 
 footnotes:
 ¹⁰⁰ וכן פירש"י וכ"פ הרשב"א ותר"י ועו"ר אבל בה"ג, הביאו רש"י, פירשה על שיעור הדרך שאין אומרה אלא בדרך של פרסה וכ"ד הרא"ש ועו"ר וכ"פ בטור ושו"ע.
@@ -28735,7 +28735,7 @@ footnotes:
 
 
 [רי"ף כ, ב]
-**מאי איכא בין הביננו לתפלה קצרה הביננו בעי תלת קמייתא ותלת בתרייתא וכי מטי לביתיה לא צריך לצלויי תפלה קצרה לא בעי לא תלת קמייתא ולא תלת בתרייתא וכי מטי לביתיה בעי לצלויי הביננו מעומד תפלה קצרה אפילו במהלך.**וכתב רבינו ז"ל **מיהא שמעינן דלא מצלי איניש הביננו אלא בשעת הדחק כגון מי שמהלך בדרך¹⁰⁴ וכיוצא בו¹⁰⁵.**
+**מאי איכא בין הביננו לתפלה קצרה הביננו בעי תלת קמייתא ותלת בתרייתא וכי מטי לביתיה לא צריך לצלויי תפלה קצרה לא בעי לא תלת קמייתא ולא תלת בתרייתא וכי מטי לביתיה בעי לצלויי הביננו מעומד תפלה קצרה אפילו במהלך.** וכתב רבינו ז"ל **מיהא שמעינן דלא מצלי איניש הביננו אלא בשעת הדחק כגון מי שמהלך בדרך¹⁰⁴ וכיוצא בו¹⁰⁵.**
 
 footnotes:
 ¹⁰⁴ לפנינו ברי"ף, במדבר. ולגירסא שלפנינו משמע דסתם דרך אינו שעה"ד.
@@ -28781,7 +28781,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:6)
 
 
-**מתני'. היה רכוב על החמור ירד אם אינו יכול לירד יחזיר את פניו.**כלומר לירושלם.**אם אינו יכול להחזיר יכוין את לבו כנגד בית קדשי הקדשים היה יושב בספינה או באסדא.**פי' בנין קורות מהלכות במים ואדם יושב עליהן.**יכוין את לבו כנגד בית קדשי הקדשים.**
+**מתני'. היה רכוב על החמור ירד אם אינו יכול לירד יחזיר את פניו.** כלומר לירושלם. **אם אינו יכול להחזיר יכוין את לבו כנגד בית קדשי הקדשים היה יושב בספינה או באסדא.** פי' בנין קורות מהלכות במים ואדם יושב עליהן. **יכוין את לבו כנגד בית קדשי הקדשים.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 30a:7
@@ -28789,7 +28789,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:7)
 
 
-[גמ'] **תנו רבנן היה רוכב על החמור והגיע זמן תפלה אם יש לו מי שאוחז חמורו ירד למטה ויתפלל.**פי' לאו משום דבעינן שיתעכב כלל, דהא ליתא דבמהלך יכול להתפלל כדמפרש לקמן, אלא משום דמחזי גסות הרוח כשמתפלל כשהוא רכוב ולהכי קאמר ירד. **ואם לאו.** כלומר שאין לו מי שאוחז את חמורו. **ישב במקומו ויתפלל רבי אומר בין כך ובין כך ישב במקומו ויתפלל לפי שאין דעתו מיושבת עליו.** פי' שהוא בהול על בהמתו שלא תברח¹¹⁰. **אמר רבה בר בר חנה ואיתימא רבי יהושע בן לוי הלכה כרבי.** פי' והא דאמרינן ישב במקומו למיעוטי דאין לו לירד, אבל ודאי אין לו להתעכב אלא דיו במהלך ואפילו בשלש ראשונות ושלש אחרונות, מיהו בראשונה דהיינו אבות כיון דקיימא לן דאם לא כיון בה לא יצא ידי חובתו כדאיתא לקמן [לד, ב] ודאי שפיר למיקם עד דגמר לה כי היכי דתיתיב בה דעתיה שפיר אף על גב דודאי בעיקר דינא לא שנא¹¹¹.
+[גמ'] **תנו רבנן היה רוכב על החמור והגיע זמן תפלה אם יש לו מי שאוחז חמורו ירד למטה ויתפלל.** פי' לאו משום דבעינן שיתעכב כלל, דהא ליתא דבמהלך יכול להתפלל כדמפרש לקמן, אלא משום דמחזי גסות הרוח כשמתפלל כשהוא רכוב ולהכי קאמר ירד. **ואם לאו.** כלומר שאין לו מי שאוחז את חמורו. **ישב במקומו ויתפלל רבי אומר בין כך ובין כך ישב במקומו ויתפלל לפי שאין דעתו מיושבת עליו.** פי' שהוא בהול על בהמתו שלא תברח¹¹⁰. **אמר רבה בר בר חנה ואיתימא רבי יהושע בן לוי הלכה כרבי.** פי' והא דאמרינן ישב במקומו למיעוטי דאין לו לירד, אבל ודאי אין לו להתעכב אלא דיו במהלך ואפילו בשלש ראשונות ושלש אחרונות, מיהו בראשונה דהיינו אבות כיון דקיימא לן דאם לא כיון בה לא יצא ידי חובתו כדאיתא לקמן [לד, ב] ודאי שפיר למיקם עד דגמר לה כי היכי דתיתיב בה דעתיה שפיר אף על גב דודאי בעיקר דינא לא שנא¹¹¹.
 
 footnotes:
 ¹¹⁰ ורש"י פירש מפני עיכוב הדרך. ועיין ב"י סי' צד.
@@ -28801,7 +28801,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30a:8)
 
 
-**תנו רבנן סומא ומי שאינו יכול לכוין את הרוחות יכוין את לבו כנגד אביו שבשמים שנאמר והתפללו אל ה' (אלהיהם) היה עומד בחוצה לארץ יכוין לבו כנגד ארץ ישראל [שנאמר והתפללו אליך דרך ארצם היה עומד בארץ ישראל יכוין את לבו כנגד ירושלים] שנאמר והתפללו אל העיר הזאת היה עומד בירושלים יכוין את לבו כנגד בית המקדש שנאמר והתפללו אל הבית הזה היה עומד בבית המקדש יכוין את לבו כנגד בית קדשי הקדשים שנאמר והתפללו אל המקום הזה היה עומד אחורי הפרוכת יכוין את עצמו כנגד הפרוכת¹¹².** פי' פרוכת היתה פרוסה בין ההיכל לבית קדשי הקדשים ואם היה הוא עומד בהיכל ואחוריו לפרוכת יחזיר פניו לפרוכת. **נמצא עומד בצפון הופך פניו לדרום.**פי' שאם המקום שהוא עומד בו צפון לארץ ישראל או לאחד מן המקומות שהזכרנו נמצא שהמקום דרום לו והופך פניו אליו. **בדרום הופך פניו לצפון במזרח הופך פניו למערב.** שאם המקום שהוא עומד בו מזרח לארץ ישראל או לאחד מן המקומות שהזכרנו נמצא שארץ ישראל או אחד מן המקומות שהזכרנו מערב לו והופך פניו לו וכן **במערב** לו **הופך פניו למזרח נמצאו כל ישראל מכונים לבם למקום אחד אמר רבי אבין ואיתימא רבי אבינא מאי קראה כמגדל דוד צוארך בנוי לתלפיות מאי לתלפיות תל שהכל פונין בו.** פי' והיינו בית המקדש, וממנו בית קדשי הקדשים, שיבנו במהרה בימינו.
+**תנו רבנן סומא ומי שאינו יכול לכוין את הרוחות יכוין את לבו כנגד אביו שבשמים שנאמר והתפללו אל ה' (אלהיהם) היה עומד בחוצה לארץ יכוין לבו כנגד ארץ ישראל [שנאמר והתפללו אליך דרך ארצם היה עומד בארץ ישראל יכוין את לבו כנגד ירושלים] שנאמר והתפללו אל העיר הזאת היה עומד בירושלים יכוין את לבו כנגד בית המקדש שנאמר והתפללו אל הבית הזה היה עומד בבית המקדש יכוין את לבו כנגד בית קדשי הקדשים שנאמר והתפללו אל המקום הזה היה עומד אחורי הפרוכת יכוין את עצמו כנגד הפרוכת¹¹².** פי' פרוכת היתה פרוסה בין ההיכל לבית קדשי הקדשים ואם היה הוא עומד בהיכל ואחוריו לפרוכת יחזיר פניו לפרוכת. **נמצא עומד בצפון הופך פניו לדרום.** פי' שאם המקום שהוא עומד בו צפון לארץ ישראל או לאחד מן המקומות שהזכרנו נמצא שהמקום דרום לו והופך פניו אליו. **בדרום הופך פניו לצפון במזרח הופך פניו למערב.** שאם המקום שהוא עומד בו מזרח לארץ ישראל או לאחד מן המקומות שהזכרנו נמצא שארץ ישראל או אחד מן המקומות שהזכרנו מערב לו והופך פניו לו וכן **במערב** לו **הופך פניו למזרח נמצאו כל ישראל מכונים לבם למקום אחד אמר רבי אבין ואיתימא רבי אבינא מאי קראה כמגדל דוד צוארך בנוי לתלפיות מאי לתלפיות תל שהכל פונין בו.** פי' והיינו בית המקדש, וממנו בית קדשי הקדשים, שיבנו במהרה בימינו.
 
 footnotes:
 ¹¹² ברי"ף לפנינו, היה עומד אחורי הכפורת יראה את עצמו כאילו הוא לפני הכפורת. ולגי' רבינו הכונה דהיה עומד במקדש מכוין לבו כנגד בית קה"ק והיינו דמחזיר פניו כנגד הרוח ששם בית קה"ק ומכוין בלבו לקה"ק ועומד אחורי הפרוכת גופה מחזיר פניו אליה והרי הוא לפני בית קה"ק ממש.
@@ -28901,7 +28901,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:4)
 
 
-**אמר רב ענן אמר רב טעה ולא הזכיר של ראש חדש בערבית אין מחזירין אותו מפני שאין מקדשין החדש אלא ביום.**ופי' וכיון דכן לילה לא חשיבא דראש חדש לאטרוחיה ולאהדוריה¹³⁰ הא ביום מחזירין אותו כדאיתא לעיל [כט, ב]. והיכא דמספקא (לן) [ליה] אמרינן בירושלמי [תענית ב, ב] בין בזו בין לענין גבורות גשמים בתחיית המתים ושאלה בברכת השנים דחזקה כל שלשים יום מה שהוא למוד הוא אומר. וכל היכא דאין מחזירין אותו כיון שסיים אותה ברכה שוב אין מחזירין אותו כלל¹³¹.
+**אמר רב ענן אמר רב טעה ולא הזכיר של ראש חדש בערבית אין מחזירין אותו מפני שאין מקדשין החדש אלא ביום.** ופי' וכיון דכן לילה לא חשיבא דראש חדש לאטרוחיה ולאהדוריה¹³⁰ הא ביום מחזירין אותו כדאיתא לעיל [כט, ב]. והיכא דמספקא (לן) [ליה] אמרינן בירושלמי [תענית ב, ב] בין בזו בין לענין גבורות גשמים בתחיית המתים ושאלה בברכת השנים דחזקה כל שלשים יום מה שהוא למוד הוא אומר. וכל היכא דאין מחזירין אותו כיון שסיים אותה ברכה שוב אין מחזירין אותו כלל¹³¹.
 
 footnotes:
 ¹³⁰ היינו דאין הטעם מחמת שלא נתקדש החדש עדיין בלילה דא"כ בליל שני יש לו לחזור (וכדס"ל באמת להי"מ בתוס') אלא דכיון דאין מקדשין בלילה לכן אין ללילה חשיבות דר"ח לחייבו לטרוח ולחזור.
@@ -28913,7 +28913,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:5)
 
 
-**גרסינן בסנהדרין בפרק היו בודקין אותו בשבע חקירות**[מא, ב] **אמר רבי יוחנן עד מתי מברכין על החדש.**פי' על הלבנה. **עד שתתמלא פגימתו וכמה אמר רבי יעקב בר אידי עד שבעה נהרדעי אמרי עד ששה עשר אמר רבי יוחנן כל המברך על החדש בזמנו כאילו מקבל פני שכינה כתיב הכא החדש הזה לכם וכתיב התם זה קלי ואנוהו תנא דבי [רבי] ישמעאל אלמלא לא זכו ישראל אלא להקביל פני אביהם שבשמים בכל חדש וחדש דיים אמר [אביי] הילכך [נמרינהו] מעומד מאי מברך כדרב יהודה ברוך אתה ה' אלהינו מלך העולם אשר במאמרו ברא שחקים וברוח פיו כל צבאם חק וזמן נתן להם שלא ישנו את תפקידם ששים ושמחים לעשות רצון קונם פועלי¹³² אמת שפעולתם אמת וללבנה אמר שתתחדש עטרת תפארת לעמוסי בטן שהם עתידים להתחדש כמותה ולפאר יוצרם על כבוד מלכותו ברוך אתה ה' מחדש חדשים.**
+**גרסינן בסנהדרין בפרק היו בודקין אותו בשבע חקירות** [מא, ב] **אמר רבי יוחנן עד מתי מברכין על החדש.** פי' על הלבנה. **עד שתתמלא פגימתו וכמה אמר רבי יעקב בר אידי עד שבעה נהרדעי אמרי עד ששה עשר אמר רבי יוחנן כל המברך על החדש בזמנו כאילו מקבל פני שכינה כתיב הכא החדש הזה לכם וכתיב התם זה קלי ואנוהו תנא דבי [רבי] ישמעאל אלמלא לא זכו ישראל אלא להקביל פני אביהם שבשמים בכל חדש וחדש דיים אמר [אביי] הילכך [נמרינהו] מעומד מאי מברך כדרב יהודה ברוך אתה ה' אלהינו מלך העולם אשר במאמרו ברא שחקים וברוח פיו כל צבאם חק וזמן נתן להם שלא ישנו את תפקידם ששים ושמחים לעשות רצון קונם פועלי¹³² אמת שפעולתם אמת וללבנה אמר שתתחדש עטרת תפארת לעמוסי בטן שהם עתידים להתחדש כמותה ולפאר יוצרם על כבוד מלכותו ברוך אתה ה' מחדש חדשים.**
 
 footnotes:
 ¹³² כ"ה בגמ' אבל ברי"ף לפנינו פועל וע"ש ברש"י ובתר"י כאן.
@@ -28997,7 +28997,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:12](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:12)
 
 
-[גמ'] **מנא הני מילי.** פי' דניבעי כובד ראש. **אמר רב נחמן בר יצחק אמר קרא עבדו את ה' (בשמחה) [ביראה] וגילו ברעדה.**פי' מרישיה דקרא דאיק לה מדכתיב עבדו את ה' ביראה וגילו ברעדה, וכל עבודה קאמר, ועבודה גם כן זו תפלה⁵ כדכתיב ולעבדו בכל לבבכם [דברים יא, יג] ודרשינן איזו היא עבודה שבלב היא תפלה [תענית ב, א] ואכולהו מזהר דלהוו ביראה. **מאי וגילו ברעדה אמר רב אדא בר מתנא אמר רב במקום גילה שם תהא רעדה אביי הוה יתיב קמיה דרבא חזייה דהוה בדח טובא אמר ליה וגילו ברעדה כתיב.** פי' שרוב השחוק מגביר יצר הרע וראוי לו לאדם שלא ימשך אחריו. **רבי ירמיה הוה יתיב קמיה דרבי זירא חזייה** פי' רבי ירמיה לרבי זירא⁶ **דהוה קא בדח טובא אמר ליה לא סבר לה מר בכל עצב יהיה מותר.** פי' בכל דבר העצב יהיה מותר⁷**. אמר ליה תפלין מנחנא.** פי' ואדם חייב שלא יסיח דעתו מהן הילכך לא מסתפינא מיצר הרע⁸.
+[גמ'] **מנא הני מילי.** פי' דניבעי כובד ראש. **אמר רב נחמן בר יצחק אמר קרא עבדו את ה' (בשמחה) [ביראה] וגילו ברעדה.** פי' מרישיה דקרא דאיק לה מדכתיב עבדו את ה' ביראה וגילו ברעדה, וכל עבודה קאמר, ועבודה גם כן זו תפלה⁵ כדכתיב ולעבדו בכל לבבכם [דברים יא, יג] ודרשינן איזו היא עבודה שבלב היא תפלה [תענית ב, א] ואכולהו מזהר דלהוו ביראה. **מאי וגילו ברעדה אמר רב אדא בר מתנא אמר רב במקום גילה שם תהא רעדה אביי הוה יתיב קמיה דרבא חזייה דהוה בדח טובא אמר ליה וגילו ברעדה כתיב.** פי' שרוב השחוק מגביר יצר הרע וראוי לו לאדם שלא ימשך אחריו. **רבי ירמיה הוה יתיב קמיה דרבי זירא חזייה** פי' רבי ירמיה לרבי זירא⁶ **דהוה קא בדח טובא אמר ליה לא סבר לה מר בכל עצב יהיה מותר.** פי' בכל דבר העצב יהיה מותר⁷**. אמר ליה תפלין מנחנא.** פי' ואדם חייב שלא יסיח דעתו מהן הילכך לא מסתפינא מיצר הרע⁸.
 
 footnotes:
 ⁵ ר"ל דתפלה גם כן עבודה היא (ועיין בר"מ בפתיחה להל' תפלה מצות עשה אחת לעבוד את ה' בתפלה בכל יום). ורש"י כתב תפלה שהיא לנו במקום עבודה עשו אותה ביראה, מבואר באופן אחר ומצד שתפלה במקום עבודה היא כדכתיב ונשלמה פרים שפתינו, ולפירושו יש לעיין אם הוא דין בתפלה ביחוד או שהוא דין בעבודה דממילא תפלה שבמקום עבודה צריכה להיות ביראה, ובתוס' ד"ה עבדו (ונדפס בטעות בתוך ד"ה במקום) משמע דקרא איירי בתפלה בלבד ואין כל עבודה בכלל ודלא כרבינו. והריטב"א ביומא ד, ב הביאו המו"ל הראשון כתב דילפינן דכל עבודת ה' תהא באימה ויראה ואף תלמוד תורה ע"ש. (ועיין בסהמ"צ עשין ה עבדוהו בתורתו).
@@ -29011,7 +29011,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:13](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:13)
 
 
-**וכל כך למה⁹ דאמר רבי יוחנן משום רבי שמעון בן יוחאי אסור לו לאדם שימלא שחוק פיו בעולם הזה.** פי' משום חששא דיצר הרע. **שנאמר אז ימלא שחוק פינו ולשוננו רנה וגו' אימתי ימלא שחוק [פינו] ולשוננו רנה בזמן שיאמרו בגוים הגדיל ה' לעשות עם אלה.**פי' כשיבנה בית המקדש במהרה בימינו דתו ליכא חששא דיצר הרע כדכתיב כי מלאה הארץ דעה את ה' [ישעיה יא, ט]. **אמרו עליו על רבי שמעון בן לקיש שלא מילא שחוק פיו מכי גמרה להא שמעתא מפומיה דרבי יוחנן רביה.**
+**וכל כך למה⁹ דאמר רבי יוחנן משום רבי שמעון בן יוחאי אסור לו לאדם שימלא שחוק פיו בעולם הזה.** פי' משום חששא דיצר הרע. **שנאמר אז ימלא שחוק פינו ולשוננו רנה וגו' אימתי ימלא שחוק [פינו] ולשוננו רנה בזמן שיאמרו בגוים הגדיל ה' לעשות עם אלה.** פי' כשיבנה בית המקדש במהרה בימינו דתו ליכא חששא דיצר הרע כדכתיב כי מלאה הארץ דעה את ה' [ישעיה יא, ט]. **אמרו עליו על רבי שמעון בן לקיש שלא מילא שחוק פיו מכי גמרה להא שמעתא מפומיה דרבי יוחנן רביה.**
 
 footnotes:
 ⁹ זהו גי' הרי"ף (וכ"ה גי' כת"י ב"נ בדק"ס ופסקי רי"ד) אבל בגירסתנו מילתא בפ"ע היא, וגי' הרי"ף לא א"ש לפירש"י דהא גם לעת"ל נראה כפורק עול בריבוי שחוק יותר מדאי ובע"כ מילתא בפ"ע היא משום חורבן הבית וכ"כ המאירי דאפילו לשמחה של מצוה לא ירבה פיו שחוק משחרב הבית אע"פ דליכא משום חשש קלות ראש ע"ש והרמב"ן בתוה"א כתב בעוה"ז בזמן גלות משמע משום צער גלות ואבל החורבן וכ"ה בטור סי' תקס, אבל לגי' הרי"ף מוכרח כפי' רבינו דריבוי שחוק משום התגברות יצה"ר ולע"ל לא יהא חשש יצה"ר והמשכות אחר תענוגי העולם דתמלא הארץ דעה ולא יהא תאות כל העולם אלא לדעת את השם (עיין בר"מ סוף הל' מלכים וע' ריטב"א נדה סא). ותר"י פי' דאף לע"ל יהא אסור מלבד בזמן הנסים שהוא שמחה של מצוה ע"ש וצ"ע דתיבת בעוה"ז מייתרא לדידהו, ושאר הראשונים סברי דבעוה"ז לאפוקי לע"ל אלא דפליגי אם הוא דין מיוחד משום חורבן או דעיקר ריבוי שחוק לא חיישינן ליה אלא בזה"ז וכש"נ. והפרישה כתב דלתר"י בעוה"ז לאפוקי עולם התחייה ע"ש. (ועיין בסוטה מא, ב דרש ר"י וכו').
@@ -29023,7 +29023,7 @@ footnotes:
 
 
 [רי"ף כא, ב]
-**וגרסינן בגיטין בפירקא קמא**[ז, א] **שלחו ליה למר עוקבא זמרא מנא לן דאסור שרטט וכתב להו.** פי' משום דאסור לכתוב שלש תיבות בלא שרטוט¹⁰. **אל תשמח ישראל אל גיל כעמים.**פי' משום חורבן בית המקדש שיבנה במהרה בימינו. **ולישלח להון בשיר לא ישתו יין אי מההיא הוה אמינא הני מילי זמרא במנא אבל בפומא שרי קא משמע לן דאסור רבינא אשכח(ת)יה למר בר רב אשי דהוה קא גדיל כלילא לברתיה אמר ליה לא סבר מר הסר המצנפת והרם העטרה בזמן שמצנפת בראש כהן גדול תהא עטרה בראש כל אדם נסתלקה מצנפת מראש כהן גדול נסתלקה עטרה מראש כל אדם אמר ליה דומיא דכהן גדול בגברי.**פי' דלא איתסר אלא לגברי.
+**וגרסינן בגיטין בפירקא קמא** [ז, א] **שלחו ליה למר עוקבא זמרא מנא לן דאסור שרטט וכתב להו.** פי' משום דאסור לכתוב שלש תיבות בלא שרטוט¹⁰. **אל תשמח ישראל אל גיל כעמים.** פי' משום חורבן בית המקדש שיבנה במהרה בימינו. **ולישלח להון בשיר לא ישתו יין אי מההיא הוה אמינא הני מילי זמרא במנא אבל בפומא שרי קא משמע לן דאסור רבינא אשכח(ת)יה למר בר רב אשי דהוה קא גדיל כלילא לברתיה אמר ליה לא סבר מר הסר המצנפת והרם העטרה בזמן שמצנפת בראש כהן גדול תהא עטרה בראש כל אדם נסתלקה מצנפת מראש כהן גדול נסתלקה עטרה מראש כל אדם אמר ליה דומיא דכהן גדול בגברי.** פי' דלא איתסר אלא לגברי.
 
 footnotes:
 ¹⁰ כדאי' התם.
@@ -29034,7 +29034,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:15](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/30b:15)
 
 
-**וגרסינן בסוף סוטה**[מח, א] **אמר רב אודנא דשמע זמרא תיעקר אמר רבא זמרא בביתא חורבא בסיפא שנאמר קול ישורר בחלון חרב בסף אמר רב יוסף זמרן גברי וענין נשי פריצותא זמרן נשי וענין גברי כאש בנעורת למאי נפקא מינה.**פי' דהא תרוייהו אסירן. **לביטולי הא מקמי הא. אמר רבי יוחנן כל השותה יין בארבעה מיני זמר מביא חמשה מיני פורעניות לעולם שנאמר הוי משכימי בבקר שכר ירדפו והיה כנור ונבל תוף וחליל ויין משתיהם.** פי' הרי ארבעה מיני זמר. **ומה כתיב בתריה לכן גלה עמי מבלי דעת וכו'.**וחמש כתיבי ביה**.**כתב רבינו ז"ל **פירש גאון ז"ל הא דאמרינן זמרא בפומא אסיר הני מילי כגון נגינות אדם לחבירו¹¹ ולשבח יפה ביפיו כגון שהישמעאלים קורין אשעא"ר אבל שירות ותשבחות וזכרון חסדיו של הקדוש ברוך הוא אין אדם מישראל נמנע ממנהג זה ומנהג כל ישראל לאמרן בבית חתנים ובבית המשתאות בקול נגינות ובקול שמחה ולא ראינו מי שמיחה בזאת.**
+**וגרסינן בסוף סוטה** [מח, א] **אמר רב אודנא דשמע זמרא תיעקר אמר רבא זמרא בביתא חורבא בסיפא שנאמר קול ישורר בחלון חרב בסף אמר רב יוסף זמרן גברי וענין נשי פריצותא זמרן נשי וענין גברי כאש בנעורת למאי נפקא מינה.** פי' דהא תרוייהו אסירן. **לביטולי הא מקמי הא. אמר רבי יוחנן כל השותה יין בארבעה מיני זמר מביא חמשה מיני פורעניות לעולם שנאמר הוי משכימי בבקר שכר ירדפו והיה כנור ונבל תוף וחליל ויין משתיהם.** פי' הרי ארבעה מיני זמר. **ומה כתיב בתריה לכן גלה עמי מבלי דעת וכו'.** וחמש כתיבי ביה**.** כתב רבינו ז"ל **פירש גאון ז"ל הא דאמרינן זמרא בפומא אסיר הני מילי כגון נגינות אדם לחבירו¹¹ ולשבח יפה ביפיו כגון שהישמעאלים קורין אשעא"ר אבל שירות ותשבחות וזכרון חסדיו של הקדוש ברוך הוא אין אדם מישראל נמנע ממנהג זה ומנהג כל ישראל לאמרן בבית חתנים ובבית המשתאות בקול נגינות ובקול שמחה ולא ראינו מי שמיחה בזאת.**
 
 footnotes:
 ¹¹ לפנינו, של אהבת אדם לחבירו.
@@ -29084,7 +29084,7 @@ footnotes:
 
 
 [רי"ף כב, א]
-**רבא אמר כדרב הושעיא דאמר מערים אדם על תבואתו ומכניסה במוץ שלה כדי שתהא בהמתו אוכלת ופטורה מן המעשר.**פי' דין תורה כל תבואה קודם שהוקבעה למעשר מותרת באכילת קבע לאדם וכל שכן לבהמה אבל מדרבנן אסרו אכילת קבע¹⁷ והתירו לו אכילת עראי וכל אכילת בהמה חשבינן עראי¹⁸ ומיהו אסור להערים להאכיל לה הכל ולהפקיעה¹⁹, אבל משהוקבעה למעשר נאסרה לכל אדם כשאר איסורין עד שיעשר ואף לבהמה אסור להאכיל ממנה משום גזל השבט²⁰. ואיזו היא קביעותה למעשר גמר מלאכתה, ואיזו היא גמר מלאכתה מירוח, והיינו מירוח לאחר (שנתקנית) [שנתנקית]²¹ התבואה מחליק פניה ברחת²² וזהו גמר מלאכתה, ואם ניקה אותה ולא עשה בה מירוח הוקבעה בראיית פני הבית²³, ואם הכניסה במוץ שלה לא חשיב ראיית פני הבית ראייה כיון דהויא במוץ, מיהו אם עשה לה מירוח בפנים חייבת דמירוח קובע בכל מקום, אבל אם ניקה אותה בפנים בלא מירוח הרי נפטרה תבואה זו ושוב אי אפשר לה לבוא לידי חיוב לעולם²⁴ דאם מוציאה וחוזר ומכניסה אין בכך כלום לחייבה כיון שכבר היא בבית כשנתנקית²⁵, והיא מותרת לגמרי ואפילו לאכילת אדם בקבע כיון דלא אפשר לה לבוא לכלל חיוב²⁶ והיינו הערמה דרב הושעיא, והאי דנקט בהמה הוא הדין לכל אדם אלא דלצורך אדם מיגניא מילתא²⁷.
+**רבא אמר כדרב הושעיא דאמר מערים אדם על תבואתו ומכניסה במוץ שלה כדי שתהא בהמתו אוכלת ופטורה מן המעשר.** פי' דין תורה כל תבואה קודם שהוקבעה למעשר מותרת באכילת קבע לאדם וכל שכן לבהמה אבל מדרבנן אסרו אכילת קבע¹⁷ והתירו לו אכילת עראי וכל אכילת בהמה חשבינן עראי¹⁸ ומיהו אסור להערים להאכיל לה הכל ולהפקיעה¹⁹, אבל משהוקבעה למעשר נאסרה לכל אדם כשאר איסורין עד שיעשר ואף לבהמה אסור להאכיל ממנה משום גזל השבט²⁰. ואיזו היא קביעותה למעשר גמר מלאכתה, ואיזו היא גמר מלאכתה מירוח, והיינו מירוח לאחר (שנתקנית) [שנתנקית]²¹ התבואה מחליק פניה ברחת²² וזהו גמר מלאכתה, ואם ניקה אותה ולא עשה בה מירוח הוקבעה בראיית פני הבית²³, ואם הכניסה במוץ שלה לא חשיב ראיית פני הבית ראייה כיון דהויא במוץ, מיהו אם עשה לה מירוח בפנים חייבת דמירוח קובע בכל מקום, אבל אם ניקה אותה בפנים בלא מירוח הרי נפטרה תבואה זו ושוב אי אפשר לה לבוא לידי חיוב לעולם²⁴ דאם מוציאה וחוזר ומכניסה אין בכך כלום לחייבה כיון שכבר היא בבית כשנתנקית²⁵, והיא מותרת לגמרי ואפילו לאכילת אדם בקבע כיון דלא אפשר לה לבוא לכלל חיוב²⁶ והיינו הערמה דרב הושעיא, והאי דנקט בהמה הוא הדין לכל אדם אלא דלצורך אדם מיגניא מילתא²⁷.
 
 footnotes:
 ¹⁷ פאה פ"א מ"ו.
@@ -29116,7 +29116,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:5)
 
 
-**רבנן עבדי כמתניתין.**פי' דמצלו מתוך כובד ומתוך יראה שנותנים לעצמם עד שלא יתפללו. **ורב שימי בר אשי עביד כברייתא.** פי' לצלויי מתוך שמחה²⁹ דמתוך שמחה שכלו של אדם גובר³⁰. **דתניא אין עומדין להתפלל לא מתוך שיחה ולא מתוך שחוק ולא מתוך קלות ראש ולא מתוך דברים בטלים אלא מתוך דבר של שמחה³¹ שכן מצינו בנביאים הראשונים שסיימו דבריהם בדברי שבח (ותחנונים) [ותנחומין].** פי' כולן, ואפילו יתק"ק³² סימן דברי שבח ונחמות הן.
+**רבנן עבדי כמתניתין.** פי' דמצלו מתוך כובד ומתוך יראה שנותנים לעצמם עד שלא יתפללו. **ורב שימי בר אשי עביד כברייתא.** פי' לצלויי מתוך שמחה²⁹ דמתוך שמחה שכלו של אדם גובר³⁰. **דתניא אין עומדין להתפלל לא מתוך שיחה ולא מתוך שחוק ולא מתוך קלות ראש ולא מתוך דברים בטלים אלא מתוך דבר של שמחה³¹ שכן מצינו בנביאים הראשונים שסיימו דבריהם בדברי שבח (ותחנונים) [ותנחומין].** פי' כולן, ואפילו יתק"ק³² סימן דברי שבח ונחמות הן.
 
 footnotes:
 ²⁹ היינו לגי' הרי"ף עביד כברייתא דתניא וכו', אבל לפנינו עביד כברייתא ת"ר אין עומדין וכו' ופירש"י דעביד כברייתא לעמוד מתוך הלכה פסוקה, והיינו דלרש"י יש להקדים ולסמוך לתפלתו דבר הלכה כמ"ש תוס' ד"ה רב בשם הירושלמי וברייתא אתיא למימר איזה דבר הלכה יקדים אבל לרבינו לא אמרו אלא שלא יתפלל אחר שעסק בהלכה אבל אין בזה ענין לעמוד לתפלה מתוך ד"ת, ושמחה אינה סתירה לכובד ראש לפירש"י וכן מבואר בתוד"ה ורבנן (ועיין רש"י דשמחה היינו דברי תנחומין) אבל לרבינו שמחה אינה מצב של כובד ראש, ועיין תר"י שהאריכו.
@@ -29139,7 +29139,7 @@ footnotes:
 
 
 [רי"ף כב, ב]
-**תנו רבנן המתפלל צריך שיכוין את לבו³³ אבא שאול אומר סימן לדבר תכין לבם תקשיב אזנך.**[סנהדרין כב, א] **אמר רב חנא בר ביזנא אמר ר' שמעון חסידא המתפלל צריך שיראה עצמו כאילו שכינה שרויה (ביניהם) [כנגדו] שנאמר שויתי ה' לנגדי תמיד.** פי' וכל שכן בתפלה³⁴.
+**תנו רבנן המתפלל צריך שיכוין את לבו³³ אבא שאול אומר סימן לדבר תכין לבם תקשיב אזנך.** [סנהדרין כב, א] **אמר רב חנא בר ביזנא אמר ר' שמעון חסידא המתפלל צריך שיראה עצמו כאילו שכינה שרויה (ביניהם) [כנגדו] שנאמר שויתי ה' לנגדי תמיד.** פי' וכל שכן בתפלה³⁴.
 
 footnotes:
 ³³ זהו גי' הרי"ף ושאר קדמונים (עיין דק"ס) והיינו בפשוטו לכוין הדברים היוצאים מפיו אבל לפנינו לשמים (וע' בתר"י כאן ובריש פירקין).
@@ -29151,7 +29151,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:8)
 
 
-**וגרסינן בפרק מצות חליצה**[יבמות קה, ב] **רבי חייא ורבי שמעון ברבי הוו יתבי נפק מילתא מבינייהו פתח חד מינייהו ואמר המתפלל צריך שיתן עיניו למטה שנאמר והיו עיני ולבי שם כל הימים.** פי' וכיון שכן צריך ליתן עיניו במקום שאמרה שכינה ליתן עיניו וכן לכל מקום שמתפללין בו³⁵. **פתח אידך ואמר המתפלל צריך שיכוין את לבו למעלה שנאמר נשא לבבנו אל כפים אדהכי אתא ר' ישמעאל לגבייהו אמר להו במאי עסקיתו אמרו ליה אמר להו הכי אמר אבא המתפלל צריך שיכוין לבו למעלה ועיניו למטה כדי שיתקיימו שני מקראות הללו.**
+**וגרסינן בפרק מצות חליצה** [יבמות קה, ב] **רבי חייא ורבי שמעון ברבי הוו יתבי נפק מילתא מבינייהו פתח חד מינייהו ואמר המתפלל צריך שיתן עיניו למטה שנאמר והיו עיני ולבי שם כל הימים.** פי' וכיון שכן צריך ליתן עיניו במקום שאמרה שכינה ליתן עיניו וכן לכל מקום שמתפללין בו³⁵. **פתח אידך ואמר המתפלל צריך שיכוין את לבו למעלה שנאמר נשא לבבנו אל כפים אדהכי אתא ר' ישמעאל לגבייהו אמר להו במאי עסקיתו אמרו ליה אמר להו הכי אמר אבא המתפלל צריך שיכוין לבו למעלה ועיניו למטה כדי שיתקיימו שני מקראות הללו.**
 
 footnotes:
 ³⁵ פי' דקודשא ב"ה קאמר והיו עיני ולבי שם כל הימים כמבואר בקרא (מלכים ט, ג) ולכן יש ליתן עיניו במקום שאמר ה' שיתן עיניו וה"ה כל מקום שמתפללין בו דהוא כמקדש מעט ושכינה שרויה שם, ועיין רש"י יבמות שם. ובהך דרע"ק דבסמוך עיין מש"כ רבינו בסוף פירקין בזה.
@@ -29181,7 +29181,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:11](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:11)
 
 
-**אמר רב יהודה אמר שמואל שואל אדם צרכיו בשומע תפלה אמר רב יהודה בריה דרב שמואל בר שילת משמיה דרב אף על פי שאמרו שואל אדם צרכיו בשומע תפלה אם בא לומר בסוף כל ברכה מעין כל ברכה אומר. אמר רב חייא בר אשי אמר רב אף על פי שאמרו שואל אדם צרכיו בשומע תפלה אם יש לו חולה בתוך ביתו אומרה בברכת חולים ואם צריך לפרנסה אומרה בברכת השנים. אמר רבי יהושע בן לוי אף על פי שאמרו שואל אדם צרכיו בשומע תפלה אם בא לומר אחר תפלתו אפילו כסדר יום הכיפורים אומר.**פי' ואפילו מקמי יהיו לרצון אמרי [פי] דבתר הכי לא צריך למימר אלא כדפרישנא לעיל [כט, ב]. **ובהא פירקא לקמן**[לד, א] **אמרינן אמר רב יהודה לעולם אל ישאל אדם צרכיו לא בשלש ראשונות ולא בשלש אחרונות.** פי' כלל כלל. **אלא באמצעיות.** פי' בכולן מעין ברכה ובשומע תפלה במה שירצה.
+**אמר רב יהודה אמר שמואל שואל אדם צרכיו בשומע תפלה אמר רב יהודה בריה דרב שמואל בר שילת משמיה דרב אף על פי שאמרו שואל אדם צרכיו בשומע תפלה אם בא לומר בסוף כל ברכה מעין כל ברכה אומר. אמר רב חייא בר אשי אמר רב אף על פי שאמרו שואל אדם צרכיו בשומע תפלה אם יש לו חולה בתוך ביתו אומרה בברכת חולים ואם צריך לפרנסה אומרה בברכת השנים. אמר רבי יהושע בן לוי אף על פי שאמרו שואל אדם צרכיו בשומע תפלה אם בא לומר אחר תפלתו אפילו כסדר יום הכיפורים אומר.** פי' ואפילו מקמי יהיו לרצון אמרי [פי] דבתר הכי לא צריך למימר אלא כדפרישנא לעיל [כט, ב]. **ובהא פירקא לקמן** [לד, א] **אמרינן אמר רב יהודה לעולם אל ישאל אדם צרכיו לא בשלש ראשונות ולא בשלש אחרונות.** פי' כלל כלל. **אלא באמצעיות.** פי' בכולן מעין ברכה ובשומע תפלה במה שירצה.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 31a:12
@@ -29198,7 +29198,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:13](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:13)
 
 
-**וגרסינן בפירקא קמא**[ד, ב] **אמר רב אלעזר בר אבינא כל האומר תהלה לדוד בכל יום³⁷ מובטח לו שהוא בן העולם הבא. וגרסינן בפרק כל כתבי הקודש**[שבת קיח, ב] **אמר רבי יוסי יהא חלקי עם גומרי הלל בכל יום איני והאמר מר הקורא הלל בכל יום הרי זה מחרף ומגדף.** פי' לפי שהוקבע לומר על כל נס ונס ואומרו שלא (בטענה) [בזמנו] כמכחיש הנסים³⁸. **כי קאמרינן בפסוקי דזמרה ומאי נינהו מתהלה לדוד עד כל הנשמה תהלל קה³⁹ ותקינו רבנן למימר ברכה מקמייהו וברכה מבתרייהו ומאי נינהו ברוך שאמר וישתבח הילכך מיבעי ליה לאיניש דלא לאישתעויי מכי מתחיל ברוך שאמר עד דמסיים שמונה עשרה.** פי' זה כתב רבינו ז"ל למצוה מן המובחר שכיון שאמר תחלה דברי שבח ובירך עליהם אין ראוי להפסיק עד שיגמור תפלתו⁴⁰, אבל ודאי לענין חובה אסור לו מכיון שפתח ברוך שאמר עד שיגמור ישתבח שהרי ישתבח סמוכה היא לברוך שאמר.
+**וגרסינן בפירקא קמא** [ד, ב] **אמר רב אלעזר בר אבינא כל האומר תהלה לדוד בכל יום³⁷ מובטח לו שהוא בן העולם הבא. וגרסינן בפרק כל כתבי הקודש** [שבת קיח, ב] **אמר רבי יוסי יהא חלקי עם גומרי הלל בכל יום איני והאמר מר הקורא הלל בכל יום הרי זה מחרף ומגדף.** פי' לפי שהוקבע לומר על כל נס ונס ואומרו שלא (בטענה) [בזמנו] כמכחיש הנסים³⁸. **כי קאמרינן בפסוקי דזמרה ומאי נינהו מתהלה לדוד עד כל הנשמה תהלל קה³⁹ ותקינו רבנן למימר ברכה מקמייהו וברכה מבתרייהו ומאי נינהו ברוך שאמר וישתבח הילכך מיבעי ליה לאיניש דלא לאישתעויי מכי מתחיל ברוך שאמר עד דמסיים שמונה עשרה.** פי' זה כתב רבינו ז"ל למצוה מן המובחר שכיון שאמר תחלה דברי שבח ובירך עליהם אין ראוי להפסיק עד שיגמור תפלתו⁴⁰, אבל ודאי לענין חובה אסור לו מכיון שפתח ברוך שאמר עד שיגמור ישתבח שהרי ישתבח סמוכה היא לברוך שאמר.
 
 footnotes:
 ³⁷ לפנינו ברי"ף ובגמ' שלש פעמים, וכבר הביא הגרע"א ז"ל בגהש"ס דברא"ש ובטור וברוקח ליתא שלש פעמים וכן היה לפני רבינו ברי"ף. ולכן אין היחיד צ"ל תהלה לדוד אחר תחנון כמבואר לקמן.
@@ -29278,7 +29278,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:19](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:19)
 
 
-**גרסינן בסוף פרק [בתרא] דראש השנה**[לה, א] **אמר ר' אלעזר לעולם יסדיר אדם תפלתו ואחר כך יתפלל.**פי' כדי שתהא שגורה בפיו. **אמר רבא מסתברא דר' [אלעזר] בברכות של ראש השנה ויום הכפורים ושל פרקים אבל שאר ימות השנה לא צריך וכמה הוא של פרקים משלשים יום ולהלן.**
+**גרסינן בסוף פרק [בתרא] דראש השנה** [לה, א] **אמר ר' אלעזר לעולם יסדיר אדם תפלתו ואחר כך יתפלל.** פי' כדי שתהא שגורה בפיו. **אמר רבא מסתברא דר' [אלעזר] בברכות של ראש השנה ויום הכפורים ושל פרקים אבל שאר ימות השנה לא צריך וכמה הוא של פרקים משלשים יום ולהלן.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 31a:20
@@ -29286,7 +29286,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:20](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31a:20)
 
 
-**אמר רב הונא כמה הילכתא גובראתא איכא למישמע מהני קראי דחנה וחנה היא מדברת על לבה אמר ר' אלעזר מכאן למתפלל שצריך לכוין את לבו. רק שפתיה נעות אמר ר' אלעזר מכאן למתפלל שצריך לחתוך בשפתיו.**פי' שאם הרהר בלבו ולא הוציא (בלבו) בשפתיו לא יצא⁵⁹. **וקולה לא ישמע אמר ר' אלעזר מכאן למתפלל שצריך להתפלל בלחש.** פי' לאפוקי שלא ישמיע קולו לאחרים אבל ודאי מצוה מן המובחר להשמיע לאזניו כדמוכח לעיל [טו, ב]⁶⁰. **ויחשבה עלי לשכורה מכאן לשכור שאסור להתפלל. ויאמר אליה עלי עד מתי תשתכרין אמר ר' אלעזר מכאן לרואה דבר בחבירו שאינו הגון שצריך להוכיחו.**
+**אמר רב הונא כמה הילכתא גובראתא איכא למישמע מהני קראי דחנה וחנה היא מדברת על לבה אמר ר' אלעזר מכאן למתפלל שצריך לכוין את לבו. רק שפתיה נעות אמר ר' אלעזר מכאן למתפלל שצריך לחתוך בשפתיו.** פי' שאם הרהר בלבו ולא הוציא (בלבו) בשפתיו לא יצא⁵⁹. **וקולה לא ישמע אמר ר' אלעזר מכאן למתפלל שצריך להתפלל בלחש.** פי' לאפוקי שלא ישמיע קולו לאחרים אבל ודאי מצוה מן המובחר להשמיע לאזניו כדמוכח לעיל [טו, ב]⁶⁰. **ויחשבה עלי לשכורה מכאן לשכור שאסור להתפלל. ויאמר אליה עלי עד מתי תשתכרין אמר ר' אלעזר מכאן לרואה דבר בחבירו שאינו הגון שצריך להוכיחו.**
 
 footnotes:
 ⁵⁹ צ"ע דבשלמא למ"ד הרהור כדיבור בעלמא צריך קרא (ונראה דאינו אלא לכתחלה להך מאן דאמר) אבל למאי דקיי"ל דהרהור לאו כדיבור כמש"פ רבינו לעיל כ, ב למ"ל קרא דמחתך בשפתיו (ועיין מאירי) וי"ל דס"ד דתפלה עבודה שבלב היא וסגי בה במחשבת הלב קמ"ל דבעינן דיבור וכיון שכן אם התפלל בלבו לא יצא דבעינן בה דיבור, ואכן במג"א סי' קא סק"ב נסתפק שמא יצא בהרהור כיון דעבודה שבלב מיקרי ולכתחלה בעא חיתוך שפתיים והכריע דלא יצא ע"ש, והוא מפורש בדברי רבינו, וכן מפורש בתר"י ח, ב בדפי הרי"ף (ועיין מ"ב סי' צד סקכ"א ודבריו צ"ע כיון דלענין ק"ש לא יצא באונס ה"ה תפלה וכ"מ בתר"י שם). ועיין נפה"ח פרקים פ"ה.
@@ -29301,7 +29301,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31b:1)
 
 
-**ותאמר לא אדוני אשה קשת רוח אנוכי ויין ושכר לא שתיתי אמר ר' אלעזר מכאן לחושדין [אותו] בדבר ואין בו שצריך להודיעו.** פי' שצריך אדם לצאת ידי הבריות כדכתיב והייתם נקיים מה' ומישראל [במדבר לב, כב]⁶¹. **ויען עלי ויאמר לכי לשלום אמר ר' אלעזר מכאן לחושד בחבירו בדבר ואין בו שצריך לפייסו ולא עוד אלא שצריך לברכו שנאמר ואלהי ישראל יתן את שלתך אשר שאלת מעמו. אני האשה הנצבת עמכה בזה אמר רבי יהושע בן לוי מכאן שאסור לישב בתוך ארבע אמות של תפלה.**פי' ה"א דעמכה דה"א יתירתא [היא] דאיק וחשבונה חמשה, והיא היתה מתפללת ועלי היה יושב על כסא רחוק ממנה ארבע אמות והיא היתה עומדת באמה חמישית⁶², וטעמא דאיסורא משום דשכינה תופשת ארבע אמות של תפלה⁶³ לכל רוח⁶⁴, ואפילו היה היושב מתפלל לא מיפטר בהכי⁶⁵.
+**ותאמר לא אדוני אשה קשת רוח אנוכי ויין ושכר לא שתיתי אמר ר' אלעזר מכאן לחושדין [אותו] בדבר ואין בו שצריך להודיעו.** פי' שצריך אדם לצאת ידי הבריות כדכתיב והייתם נקיים מה' ומישראל [במדבר לב, כב]⁶¹. **ויען עלי ויאמר לכי לשלום אמר ר' אלעזר מכאן לחושד בחבירו בדבר ואין בו שצריך לפייסו ולא עוד אלא שצריך לברכו שנאמר ואלהי ישראל יתן את שלתך אשר שאלת מעמו. אני האשה הנצבת עמכה בזה אמר רבי יהושע בן לוי מכאן שאסור לישב בתוך ארבע אמות של תפלה.** פי' ה"א דעמכה דה"א יתירתא [היא] דאיק וחשבונה חמשה, והיא היתה מתפללת ועלי היה יושב על כסא רחוק ממנה ארבע אמות והיא היתה עומדת באמה חמישית⁶², וטעמא דאיסורא משום דשכינה תופשת ארבע אמות של תפלה⁶³ לכל רוח⁶⁴, ואפילו היה היושב מתפלל לא מיפטר בהכי⁶⁵.
 
 footnotes:
 ⁶¹ עיין פסחים יג, א דהובא פסוק זה לענין החיוב לצאת ידי הבריות. ועיין שבת כג, א מנא תימרא דחיישינן לחשד וכו' וצ"ע אמאי לא מייתי מהך קרא.
@@ -29316,7 +29316,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/31b:2)
 
 
-**גרסינן בפרק הדר עם הנכרי**[עירובין סד, א] **אמר רבה בר רב הונא שתוי אל יתפלל ואם התפלל תפלתו תפלה שכור אל יתפלל ואם התפלל תפלתו תועבה והיכי דמי שכור והיכי דמי שתוי שתוי כל שיכול לדבר בפני המלך שכור כל שאינו יכול לדבר בפני המלך.** פי' ומיהו לענין ברכת המזון אפילו הוא שתוי מברך לכתחלה שהרי לכך הוא נכנס מתחלה⁶⁶ אבל לענין הוראה אפילו דיעבד לא⁶⁷. והפגת יין [ברביעית או] בפחות מרביעית אמרינן התם [סד, ב] דרך מיל ושינה כל שהוא מפיגה את היין, ביותר מרביעית לא נתנו חכמים שיעור⁶⁸.
+**גרסינן בפרק הדר עם הנכרי** [עירובין סד, א] **אמר רבה בר רב הונא שתוי אל יתפלל ואם התפלל תפלתו תפלה שכור אל יתפלל ואם התפלל תפלתו תועבה והיכי דמי שכור והיכי דמי שתוי שתוי כל שיכול לדבר בפני המלך שכור כל שאינו יכול לדבר בפני המלך.** פי' ומיהו לענין ברכת המזון אפילו הוא שתוי מברך לכתחלה שהרי לכך הוא נכנס מתחלה⁶⁶ אבל לענין הוראה אפילו דיעבד לא⁶⁷. והפגת יין [ברביעית או] בפחות מרביעית אמרינן התם [סד, ב] דרך מיל ושינה כל שהוא מפיגה את היין, ביותר מרביעית לא נתנו חכמים שיעור⁶⁸.
 
 footnotes:
 ⁶⁶ הראשונים הביאו ירושלמי תרומות א, ד דתנן שכור לא יתרום ומפרש דהיינו מחמת שאין יכול לתרום מן המובחר ולא משום ברכה ומבואר דראוי לברכה, ואח"כ מיבע"ל שכור מהו שיברך ופשיט ואכלת ושבעת וברכת ואפילו מדומדם וכו', והרמב"ן בדף כב למד מזה דהוא דין מיוחד בתפלה דבעא כונה יתירה כיון שעומד לפני המלך אבל בברכות אפי' שכור מברך לכתחלה, וכ"כ תוס' דמדומדם היינו שכור כ"כ שאין יכול לדבר כראוי דהכי משמע ושבעת וברכת וכ"כ תר"י ע"ש. אך בתוס' עירובין מבואר דשתוי בלבד מברך כל הברכות ומייתו לדברי הירושלמי הנ"ל (וכ"פ המאירי במגן אבות ענין שלישי דלא התיר הירושלמי אלא בשתוי יעו"ש בארוכה ויכוחו עם תלמידי הרמב"ן), ונסתפקו תוס' שם אם שכור שבירך ברכתו ברכה כיון דחזינן דקילא מתפלה לענין שתוי ה"ה דקילא לענין שכרות דיעבד או דאינו ברכה ונסתפקו כמו"כ בבירך וראה צואה כנגדו אי דמי לתפלה דכיון שחטא תפלתו תועבה, ונראה בדבריהם דספק אחד הוא, והיינו דאין שכרות מפקיעה בעצם תורת תפלה מתפלתו רק כיון דאסור לו להתפלל כך ממילא תפלתו תועבה ואין יוצא בה וכמו צואה דכיון שחטא תפלתו תועבה ומספקא להו להתוס' אי ברכות חמירי כתפלה שעל ידי שמברך בצורה שאינה ראויה ואסורה לא תהא ברכה ויצטרך לחזור ולברך. ובדברי רבינו מבואר דמחמיר יותר מכולהו, וסובר דשוה דין ברכה לתפלה דשתוי לא יברך מלבד בהמ"ז שע"מ כן נכנס לאכול ולשתות. ומשמע בפשוטו דגם לענין דיעבד בשכור דמו ברכות לתפלה דאם בירך אינו ברכה אלא גידופין (לשון הירושלמי שם), אך יש מקום לדחות דשתוי דאינו מתפלל היינו טעמא דאין דעתו צלולה לכוין ולכן מדמינן ברכות לתפלה ולא מחלקינן כרמב"ן דתפלה בעא כונה יתירה, ואף ברכת המזון דשתוי מברך מכל מקום שכור גרע לענין כונה ואינו מברך, אבל הא דשכור חמיר טפי משתוי דאין תפלתו תפלה יש לומר דהוא ענין מיוחד בתפלה כיון שאין יכול לדבר בפני המלך אין יכול לעמוד ולהתפלל לפני המלך אבל בברכות לא, אך פשטן של דברי רבינו נראה דשוה דין ברכות לתפלה לגמרי דבברכות גם כן מברך לה' וכשהוא שכור אין זה ברכה אלא גידופין. ועיין במאירי במגן אבות הנ"ל ולעיל בספ"ג. ועיין ב"י ושו"ע ומג"א סי' קפה וביאור הגר"א סי' צט.
@@ -29332,7 +29332,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/32b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/32b:1)
 
 
-**חסידים הראשונים היו שוהין שעה אחת ומתפללין כדי שיכונו את לבם למקום**. **מנא הני מילי אמר רבי יהושע בן לוי דאמר קרא אשרי יושבי ביתך עוד יהללוך סלה.** פי' תחלה יושבי ביתך והדר יהללוך. **אמר רבי יהושע בן לוי המתפלל צריך שישהה שעה אחת קודם תפלתו ושעה אחת אחר תפלתו קודם תפלתו מנין שנאמר אשרי יושבי ביתך עוד יהללוך סלה אחר תפלתו מנין שנאמר אך צדיקים יודו לשמך ישבו ישרים את פניך.**פי' תחלה יודו ואחר כך ישבו.
+**חסידים הראשונים היו שוהין שעה אחת ומתפללין כדי שיכונו את לבם למקום**. **מנא הני מילי אמר רבי יהושע בן לוי דאמר קרא אשרי יושבי ביתך עוד יהללוך סלה.** פי' תחלה יושבי ביתך והדר יהללוך. **אמר רבי יהושע בן לוי המתפלל צריך שישהה שעה אחת קודם תפלתו ושעה אחת אחר תפלתו קודם תפלתו מנין שנאמר אשרי יושבי ביתך עוד יהללוך סלה אחר תפלתו מנין שנאמר אך צדיקים יודו לשמך ישבו ישרים את פניך.** פי' תחלה יודו ואחר כך ישבו.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 32b:2
@@ -29340,7 +29340,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/32b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/32b:2)
 
 
-**ואפילו המלך שואל בשלומו לא ישיבנו. אמר רב יוסף לא שנו אלא מלכי ישראל אבל מלכי האומות פוסק.**פי' מספק משום חששא דסכנתא דאילו ודאי סכנתא לא צריכא למימר⁶⁹. **מיתיבי ראה [אנס] בא כנגדו לא יהא מפסיק ועולה.** פי' דמסתמא⁷⁰ אין לו להפסיק. **אלא מקצר ועולה.** פי' קורא בחפזה או מקצר ממש בברכות או אומר הביננו אם יודע לאמרה⁷¹. **לא קשיא הא דאפשר הא דלא אפשר אפשר לקצר מקצר ואם לאו פוסק.**
+**ואפילו המלך שואל בשלומו לא ישיבנו. אמר רב יוסף לא שנו אלא מלכי ישראל אבל מלכי האומות פוסק.** פי' מספק משום חששא דסכנתא דאילו ודאי סכנתא לא צריכא למימר⁶⁹. **מיתיבי ראה [אנס] בא כנגדו לא יהא מפסיק ועולה.** פי' דמסתמא⁷⁰ אין לו להפסיק. **אלא מקצר ועולה.** פי' קורא בחפזה או מקצר ממש בברכות או אומר הביננו אם יודע לאמרה⁷¹. **לא קשיא הא דאפשר הא דלא אפשר אפשר לקצר מקצר ואם לאו פוסק.**
 
 footnotes:
 ⁶⁹ היינו דחידש ר"י דספק סכנה מתיר להפסיק ואהא מקשי מדתניא ראה אנס וכו' והיינו דמשום חשש סכנה מקצר אלמא אין מפסיק משום חשש סכנה ומשני בדלא אפשר לקצר. ועיין מש"כ בפ"ב הערה 4, וצ"ע אמאי לא פירש רבינו התם כמו שפירש כאן, ונראה דבק"ש לא צריך לאשמועינן אפילו חשש סכנה אבל בתפלה דמדבר לפני המלך ואפילו המלך שואל בשלומו לא יפסיק צריכא לאשמועינן דבמקום חשש סכנה מפסיק וגם בזה אם יכול לקצר מקצר (והתם פירש שלא יזיקנו אבל הכא משום הפסד ממון אסור לו להפסיק כמו שכתב המג"א בסי' קד).
@@ -29356,7 +29356,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/33a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/33a:1)
 
 
-פיסקא. **ואפילו נחש כרוך על עקבו לא יפסיק. אמר רב ששת לא שנו אלא נחש אבל עקרב פוסק.**פי' והא דאמרינן בברייתא⁷² ראה נחש מרתיע ובא כנגדו פוסק מרתיע שאני משום דכעוס. **אמר רב יצחק ראה שורים פוסק דתני רב הושעיא מרחיקין משור תם חמשים אמה ומשור מועד כמלא עיניו.** פי' דסתמן סכנתא. ומיהו שורים תמים שלנו שהם סריסים אנן בקיאינן בהו ומסתמא לא סכנתא.
+פיסקא. **ואפילו נחש כרוך על עקבו לא יפסיק. אמר רב ששת לא שנו אלא נחש אבל עקרב פוסק.** פי' והא דאמרינן בברייתא⁷² ראה נחש מרתיע ובא כנגדו פוסק מרתיע שאני משום דכעוס. **אמר רב יצחק ראה שורים פוסק דתני רב הושעיא מרחיקין משור תם חמשים אמה ומשור מועד כמלא עיניו.** פי' דסתמן סכנתא. ומיהו שורים תמים שלנו שהם סריסים אנן בקיאינן בהו ומסתמא לא סכנתא.
 
 footnotes:
 ⁷² צ"ל בירושלמי (לח, א) וכגי' תוס' ופירושם אבל לפנינו אי' בירושלמי דמרתיע מסתיר מלפניו ובלבד שלא יפסיק בתפלתו והיינו דליכא סכנה אך מ"מ יכול להתרחק לצד אחר עיין תר"י ובשו"ע סי' קד וט"ז ובהגר"א.
@@ -29412,7 +29412,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/33a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/33a:5)
 
 
-**איתמר נמי אמר ר' בנימין בר יפת שאל רבי אסי את רבי יוחנן בצידון ואנא שמעית המבדיל בתפלה צריך שיבדיל על הכוס [אמר ליה אין המבדיל בתפלה צריך שיבדיל על הכוס] אמר ליה רבינא לרב אשי הילכתא מאי אמר ליה כקידושא מה קידושא אף על גב דמקדש בתפלה מקדש אכסא אף הבדלה אף על גב דאבדיל בתפלה מבדיל על הכוס.**פי' ואם הבדיל על הכוס תחלה צריך שיבדיל בתפלה⁸⁷.
+**איתמר נמי אמר ר' בנימין בר יפת שאל רבי אסי את רבי יוחנן בצידון ואנא שמעית המבדיל בתפלה צריך שיבדיל על הכוס [אמר ליה אין המבדיל בתפלה צריך שיבדיל על הכוס] אמר ליה רבינא לרב אשי הילכתא מאי אמר ליה כקידושא מה קידושא אף על גב דמקדש בתפלה מקדש אכסא אף הבדלה אף על גב דאבדיל בתפלה מבדיל על הכוס.** פי' ואם הבדיל על הכוס תחלה צריך שיבדיל בתפלה⁸⁷.
 
 footnotes:
 ⁸⁷ הכי מסיק בגמ'. ועיין בהערה 84. ויל"ע בקידוש אי ג"כ אמרינן דאע"פ שקידש על הכוס צריך לקדש בתפלה או דיצא ידי חיוב קידוש לגמרי בקידוש שעל הכוס, והנה רבינו לעיל כז, ב כתב חידוש דאע"ג דתפ"ע רשות במוצ"ש חובה היא משום חיוב הבדלה בחונן הדעת ולענין ליל שבת לא כתב כן והרי דמוכח דבהבדלה בלבד נאמר כן כיון דקבעוה בתפלה וזהו עיקר תקנתא ורק מי שיש לו כוס חייב גם להבדיל על הכוס משא"כ קידוש קבעוהו על הכוס בלבד (ומי שאין לו כוס יל"ע אי יוצא בדברים או דצריך לקדש בתפלה ואכמ"ל). ומ"ש בגמ' ראיה מקידוש להבדלה היינו דמקידוש נלמד דאע"פ שכבר קידש יש לקדש שוב על הכוס ולא אמרינן דלאו מידי היא דהא כבר קידש ה"ה הכא אע"פ שכבר הבדיל עדיין יש לו להבדיל על הכוס. ועיין בה"ג ריש הל' קידוש והבדלה וסמ"ג מ"ע כט ושאילתות שאילתא נד ובהעמ"ש שם.
@@ -29558,7 +29558,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/33b:10](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/33b:10)
 
 
-פיסקא. **מודים מודים משתקין אותו. (גמרא) וכל האומר שמע שמע כאילו אומר מודים מודים. והני מילי בדקאמר מילתא מילתא ותנייה.**פי' שקורא התיבות וכופל כל תיבה ותיבה¹¹⁰ עד שלא יגמור לקרות הפסוק. **אבל הקורא פסוק מקרית שמע וכופלו הרי זה מגונה אבל שתוקי לא משתקינן ליה.** פי' ובירושלמי [מ, א] אמרינן דהיינו בציבור אבל ביחיד לית לן בה¹¹¹.
+פיסקא. **מודים מודים משתקין אותו. (גמרא) וכל האומר שמע שמע כאילו אומר מודים מודים. והני מילי בדקאמר מילתא מילתא ותנייה.** פי' שקורא התיבות וכופל כל תיבה ותיבה¹¹⁰ עד שלא יגמור לקרות הפסוק. **אבל הקורא פסוק מקרית שמע וכופלו הרי זה מגונה אבל שתוקי לא משתקינן ליה.** פי' ובירושלמי [מ, א] אמרינן דהיינו בציבור אבל ביחיד לית לן בה¹¹¹.
 
 footnotes:
 ¹¹⁰ משמע דלא שמע בלבד אלא כל תיבה שכופלה בק"ש נראה כשני רשויות וכן משמע לשון הגמ' וכ"ה בר"מ ק"ש ב, יא.
@@ -29573,7 +29573,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34a:1)
 
 
-פיסקא¹¹². **העובר לפני התיבה וטעה הרי זה יעבור אחר תחתיו. תנו רבנן העובר לפני התיבה.**כלומר שליח ציבור. **לא יענה אמן אחר הכהנים מפני הטירוף.** כלומר שמא יתערבב דעתו ולא ידע לחזור למקום שפסק¹¹³. **ואם אין שם כהן אלא הוא לא ישא את כפיו.** כלומר מפני הטירוף. **ואם הבטחתו שהוא נושא את כפיו וחוזר לתפלתו.**כלומר למקום שפסק ולא יתערבב דעתו. **רשאי.** כלומר לשאת את כפיו, ובלבד באותו מקום שהוא מתפלל לא שישנה מקומו שזה ודאי אינו רשאי לעשות בתוך תפלתו¹¹⁴.
+פיסקא¹¹². **העובר לפני התיבה וטעה הרי זה יעבור אחר תחתיו. תנו רבנן העובר לפני התיבה.** כלומר שליח ציבור. **לא יענה אמן אחר הכהנים מפני הטירוף.** כלומר שמא יתערבב דעתו ולא ידע לחזור למקום שפסק¹¹³. **ואם אין שם כהן אלא הוא לא ישא את כפיו.** כלומר מפני הטירוף. **ואם הבטחתו שהוא נושא את כפיו וחוזר לתפלתו.** כלומר למקום שפסק ולא יתערבב דעתו. **רשאי.** כלומר לשאת את כפיו, ובלבד באותו מקום שהוא מתפלל לא שישנה מקומו שזה ודאי אינו רשאי לעשות בתוך תפלתו¹¹⁴.
 
 footnotes:
 ¹¹² לפנינו הוא משנה, וע' הג' הב"ח מה שמחק ברי"ף אך לגי' רבינו ברי"ף ניחא ותיבת מתני' ט"ס.
@@ -29621,7 +29621,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34a:5)
 
 
-וכן פי' רבינו ז"ל ופסק כרב אסי, וזה לשונו. **הא שמעתא פסקו בה קמאי הילכתא כרב אסי ואמרי אף על גב דאקשינן לרב הונא מהא דתנן מהיכן הוא מתחיל מתחלת ברכה שטעה זה ופריק ההוא פירוקא שינוייא בעלמא הוא ולא סמכינן עליה ולא מפקינן מתניתין מפשטה ודאי דהכין הוא מילתא אלא מיהו חזינן לגאון דאמר היכא דטעה באמצעיות כגון דשכח ברכה מן האמצעיות ואדכר לה לאחר שעבר מקומה כיון דאמר רב אסי אין להן סדר אומרה במקום שזוכרה ודיו. ואנן קשי לן האי מימרא דגאון דהא בהדיא גרסינן**[לעיל כח, ב] **שמעון הפקולי הסדיר שמונה עשרה ברכות על הסדר לפני רבן גמליאל וגרסינן במגילה**[יז, א]**בענין הקורא את המגילה למפרע לא יצא תנא וכן בהלל וכן בקרית שמע וכן לתפלה תפלה מנא לן שמעון הפקולי הסדיר שמנה עשרה על הסדר אמר ר' ירמיה ואיתימא ר' חייא בר אבא ואמרי לה במתניתא מאה ועשרים זקנים ומהם כמה נביאים תיקנו שמנה עשרה ברכות על הסדר ושמעינן מינה דהיכא דלא אמרן על הסדר לא יצא ואם כן היכי אמרינן היכא דשכח ברכה במקומה ובירך ברכה שאחריה ואחר כך נזכר שטעה שאומרה במקום שזוכרה ודיו דהא ביטל סדר ברכות ונמצא כמברך למפרע ועוד תניא בהדיא בתוספתא**[מגילה ב, א] **דכתיבא בגמ'¹¹⁹ קרא את המגילה וטעה והשמיט בה פסוק אחד לא יחזור ויקרא הפסוק בפני עצמו אלא מתחיל מאותו הפסוק וגומר עד סוף וכן בהלל וכן בקרית שמע וכן בתפלה ואי אמרת הא דאמר רב אסי אם טעה והשמיט ברכה אחת ואחר כך נזכר שטעה שאומרה במקום שזוכרה ודיו אם כן הוה ליה רב אסי פליג אמתניתא וליכא למימר הכי דאי אמרת רב אסי מיפליג אמתניתא הוה מותבינן ליה תיובתא מינה מדלא מותבינן עליה מינה שמעינן דלא פליג רב אסי על הא מתניתא אלא דרב אסי לחוד ודמתניתא לחוד. והא דאמר רב אסי אין להן סדר לאו למימרא דאין להן סדר כלל אלא דלא למהוי כשלש ראשונות וכשלש אחרונות דאילו בשלש ראשונות היכא דטעה בחדא מינייהו ואפילו בשלישית חוזר לראש וכן בשלש אחרונות אבל באמצעיות היכא דטעה בברכה אחת ונזכר לאחר שעבר את מקומה אינו חוזר לאתה חונן אלא לתחלת אותה ברכה שטעה בה ורב הונא סבר שבאמצעיות חוזר לאתה חונן דסבירא ליה דאמצעיות כולהו כחדא ברכה דמיין ולית הילכתא כותיה.**
+וכן פי' רבינו ז"ל ופסק כרב אסי, וזה לשונו. **הא שמעתא פסקו בה קמאי הילכתא כרב אסי ואמרי אף על גב דאקשינן לרב הונא מהא דתנן מהיכן הוא מתחיל מתחלת ברכה שטעה זה ופריק ההוא פירוקא שינוייא בעלמא הוא ולא סמכינן עליה ולא מפקינן מתניתין מפשטה ודאי דהכין הוא מילתא אלא מיהו חזינן לגאון דאמר היכא דטעה באמצעיות כגון דשכח ברכה מן האמצעיות ואדכר לה לאחר שעבר מקומה כיון דאמר רב אסי אין להן סדר אומרה במקום שזוכרה ודיו. ואנן קשי לן האי מימרא דגאון דהא בהדיא גרסינן** [לעיל כח, ב] **שמעון הפקולי הסדיר שמונה עשרה ברכות על הסדר לפני רבן גמליאל וגרסינן במגילה** [יז, א] **בענין הקורא את המגילה למפרע לא יצא תנא וכן בהלל וכן בקרית שמע וכן לתפלה תפלה מנא לן שמעון הפקולי הסדיר שמנה עשרה על הסדר אמר ר' ירמיה ואיתימא ר' חייא בר אבא ואמרי לה במתניתא מאה ועשרים זקנים ומהם כמה נביאים תיקנו שמנה עשרה ברכות על הסדר ושמעינן מינה דהיכא דלא אמרן על הסדר לא יצא ואם כן היכי אמרינן היכא דשכח ברכה במקומה ובירך ברכה שאחריה ואחר כך נזכר שטעה שאומרה במקום שזוכרה ודיו דהא ביטל סדר ברכות ונמצא כמברך למפרע ועוד תניא בהדיא בתוספתא** [מגילה ב, א] **דכתיבא בגמ'¹¹⁹ קרא את המגילה וטעה והשמיט בה פסוק אחד לא יחזור ויקרא הפסוק בפני עצמו אלא מתחיל מאותו הפסוק וגומר עד סוף וכן בהלל וכן בקרית שמע וכן בתפלה ואי אמרת הא דאמר רב אסי אם טעה והשמיט ברכה אחת ואחר כך נזכר שטעה שאומרה במקום שזוכרה ודיו אם כן הוה ליה רב אסי פליג אמתניתא וליכא למימר הכי דאי אמרת רב אסי מיפליג אמתניתא הוה מותבינן ליה תיובתא מינה מדלא מותבינן עליה מינה שמעינן דלא פליג רב אסי על הא מתניתא אלא דרב אסי לחוד ודמתניתא לחוד. והא דאמר רב אסי אין להן סדר לאו למימרא דאין להן סדר כלל אלא דלא למהוי כשלש ראשונות וכשלש אחרונות דאילו בשלש ראשונות היכא דטעה בחדא מינייהו ואפילו בשלישית חוזר לראש וכן בשלש אחרונות אבל באמצעיות היכא דטעה בברכה אחת ונזכר לאחר שעבר את מקומה אינו חוזר לאתה חונן אלא לתחלת אותה ברכה שטעה בה ורב הונא סבר שבאמצעיות חוזר לאתה חונן דסבירא ליה דאמצעיות כולהו כחדא ברכה דמיין ולית הילכתא כותיה.**
 
 footnotes:
 ¹¹⁹ ר"ל בהמשך אותה ברייתא שהובאה בגמ'. ולפנינו, דכתיבא בה.
@@ -29691,7 +29691,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34b:2)
 
 
-**גרסינן בפרק הוציאו לו את הכף ואת המחתה**[יומא נג, ב] **המתפלל צריך שיפסיע שלש פסיעות לאחוריו ואחר כך יתן שלום ואם לא עשה כן ראוי לו כאילו לא התפלל.**פי' אם לא עשה כן שלא פסע שלש פסיעות לאחוריו. **ומשום ר' שמעיה אמרו נותן שלום לימינו ואחר כך לשמאלו שנאמר מימינו אשדת למו ואומר יפול מצדך אלף ורבבה מימינך.**כלומר רבבה אויבים יפלו מימינו אלמא דימין חשיבא. **רבא חזייה לאביי דהוה יהיב שלמא לימיניה ואחר כך לשמאליה אמר ליה מי סברת לימין דידך.** כלומר ברישא. **לא לשמאל דידך שהוא ימין של הקדוש ברוך הוא.**פי' ומאי דמייתינן מדכתיב ורבבה מימינך למימרא דימין חשיבא.
+**גרסינן בפרק הוציאו לו את הכף ואת המחתה** [יומא נג, ב] **המתפלל צריך שיפסיע שלש פסיעות לאחוריו ואחר כך יתן שלום ואם לא עשה כן ראוי לו כאילו לא התפלל.** פי' אם לא עשה כן שלא פסע שלש פסיעות לאחוריו. **ומשום ר' שמעיה אמרו נותן שלום לימינו ואחר כך לשמאלו שנאמר מימינו אשדת למו ואומר יפול מצדך אלף ורבבה מימינך.** כלומר רבבה אויבים יפלו מימינו אלמא דימין חשיבא. **רבא חזייה לאביי דהוה יהיב שלמא לימיניה ואחר כך לשמאליה אמר ליה מי סברת לימין דידך.** כלומר ברישא. **לא לשמאל דידך שהוא ימין של הקדוש ברוך הוא.** פי' ומאי דמייתינן מדכתיב ורבבה מימינך למימרא דימין חשיבא.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 34b:3
@@ -29719,7 +29719,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/34b:5)
 
 
-[גמ'] **המתפלל וטעה. אהייא אמר רב ספרא משום חד דבי רבי אמי באבות. איכא דמתני לה אברייתא המתפלל צריך שיכוין את לבו בכולן ואם אינו יכול לכוין בכולן צריך שיכוין את לבו¹³⁷ באחת מהן.**פי' ואם לאו לא יצא דאי לכתחלה אפילו בכולן נמי צריך אלא ודאי האי באחת אפילו בדיעבד נמי צריך¹³⁸. **היכא אמר רב ספרא משום חד דבי רבי אמי באבות.**
+[גמ'] **המתפלל וטעה. אהייא אמר רב ספרא משום חד דבי רבי אמי באבות. איכא דמתני לה אברייתא המתפלל צריך שיכוין את לבו בכולן ואם אינו יכול לכוין בכולן צריך שיכוין את לבו¹³⁷ באחת מהן.** פי' ואם לאו לא יצא דאי לכתחלה אפילו בכולן נמי צריך אלא ודאי האי באחת אפילו בדיעבד נמי צריך¹³⁸. **היכא אמר רב ספרא משום חד דבי רבי אמי באבות.**
 
 footnotes:
 ¹³⁷ בגמ', באחת. ולפנינו ברי"ף, אפילו באחת מהן.
@@ -30041,7 +30041,7 @@ footnotes:
 
 
 [רי"ף כו, א]
-**גופא רב ושמואל דאמרי תרויהו כל שיש בו מחמשת המינין מברכין עליו בורא מיני מזונות.**פי' ולבסוף ברכה אחת מעין שלש⁵⁴ דטעמא דרב ושמואל משום דאינהו חשיבי עיקר⁵⁵. **ורב ושמואל דאמרי תרויהו כל שהוא מחמשת המינין מברכין עליו בורא מיני מזונות.** פי' וכיון דאמרינן כל שיש בו דהיינו תערובתו, כל שכן כל שהוא דהוא בעין, אלא דאתא לאפוקי כל שאינו מחמשת המינין דלא מברכינן עליה בורא מיני מזונות.
+**גופא רב ושמואל דאמרי תרויהו כל שיש בו מחמשת המינין מברכין עליו בורא מיני מזונות.** פי' ולבסוף ברכה אחת מעין שלש⁵⁴ דטעמא דרב ושמואל משום דאינהו חשיבי עיקר⁵⁵. **ורב ושמואל דאמרי תרויהו כל שהוא מחמשת המינין מברכין עליו בורא מיני מזונות.** פי' וכיון דאמרינן כל שיש בו דהיינו תערובתו, כל שכן כל שהוא דהוא בעין, אלא דאתא לאפוקי כל שאינו מחמשת המינין דלא מברכינן עליה בורא מיני מזונות.
 
 footnotes:
 ⁵⁴ וכ"ה ברי"ף כו, א בסה"ע ומשמע דגרס כן בגמ' וכ"ה בתוס' מא, ב (ד"ה אלא) דאמרינן לעיל כל שיש בו מחמשת המינים צריך ברכה מעין שלש, וכ"ה בתורי"ח ואו"ז בשם ר"ח וברא"ש וש"ר וכ"נ בר"מ פ"ג הי"א. ועיין ריטב"א פ"א ה"ל ופסקי הרי"ד וריא"ז וב"י סי' רח בשם האשכול ואבודרהם דאם עשאה פת מברך המוציא ובהמ"ז.
@@ -30053,7 +30053,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/36b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/36b:4)
 
 
-**ואותבינן על רב ושמואל דאמרי כל שהוא מחמשת המינין מברכין עליו בורא מיני מזונות מהא דתניא הכוסס את החטה מברך עליו בורא פרי האדמה טחנה אפאה.**פי' ועשאה פת. **ובישלה בזמן שהפרוסות קיימות.**פי' שיש בהם כזית. **בתחלה מברך עליה המוציא ולבסוף שלש ברכות אין הפרוסות קיימות.**פי' שאין בהם כזית, שנמוחו בשביל ריבוי בישול שנתבשלו, וכיון שכן ודאי עברה צורתו של לחם⁵⁶. **לכתחלה מברך עליו בורא מיני מזונות ולבסוף ברכה [אחת] מעין שלש.**פי' אבל בשלא נימוחו מחמת ריבוי בישול, אע"פ שנימוחו, דין לחם גמור עליו לכל דבר בין לענין המוציא בין לענין שלש ברכות כדמוכח לקמן⁵⁷. פי' ומיהו ברישא דהיינו כוסס את החטה לא תני בה ולבסוף ברכה אחת מעין שלש, דליכא לעולם בחמשת המינין מעין שלש אלא בדאיכא מעיקרא בורא מיני מזונות, אבל בכוסס את החטה דבתחלה בורא פרי האדמה ליכא לבסוף מעין שלש, וטעמא דמילתא משום דחמשת המינין מזון ומסתמא למזון קיימי, ובשהזכירן בתורה והטעינן ברכה לאחריהן בשאכלן למזון דמסתמא למזון הזכירן, ולאפוקי הכוסס את החטה, ומכל מקום מידי בורא פרי האדמה לא נפיק דאורחיהו דאינשי זימנין דאכלי הכי, אבל ודאי אינו מזון ולא כדרך מזון⁵⁸ ואין ברכה לאחריו לבסוף אלא כשאר דברים דאינן משבעת המינין⁵⁹. **והכוסס את האורז מברך עליו בורא פרי האדמה טחנו ואפאו.**פי' עשה בו את הפת⁶⁰. **ובישלו אע"פ שהפרוסות קיימות.**[פי'] שיש בהן כזית. **בתחלה מברך עליו בורא מיני מזונות ולבסוף ברכה אחת מעין שלש.**פי' ובגמרא אסיקנא דליתא להא, דכל שאינו משבעת המינין אין ברכה לאחריו מעין שלש, אלא הכי תניא, בתחלה מברך בורא מיני מזונות ולבסוף ולא כלום. **וסלקא להו בתיובתא.**פי' לרב ושמואל דאמרי דכל שהוא מחמשת המינין מברכין עליו בורא מיני מזונות דהא תנא דאמרינן באורז דלכתחלה מברך עליו בורא מיני מזונות. **[הילכך לגבי אורז כד מבשיל ליה בתחלה מברך בורא מיני מזונות] ולבסוף בורא נפשות רבות וכדתריצנא להא מתניתא**פי' בגמרא **תני גבי אורז ולבסוף ולא כלום וקיימא לן דכל דלבסוף ולא כלום מברך בורא נפשות רבות.**
+**ואותבינן על רב ושמואל דאמרי כל שהוא מחמשת המינין מברכין עליו בורא מיני מזונות מהא דתניא הכוסס את החטה מברך עליו בורא פרי האדמה טחנה אפאה.** פי' ועשאה פת. **ובישלה בזמן שהפרוסות קיימות.** פי' שיש בהם כזית. **בתחלה מברך עליה המוציא ולבסוף שלש ברכות אין הפרוסות קיימות.** פי' שאין בהם כזית, שנמוחו בשביל ריבוי בישול שנתבשלו, וכיון שכן ודאי עברה צורתו של לחם⁵⁶. **לכתחלה מברך עליו בורא מיני מזונות ולבסוף ברכה [אחת] מעין שלש.** פי' אבל בשלא נימוחו מחמת ריבוי בישול, אע"פ שנימוחו, דין לחם גמור עליו לכל דבר בין לענין המוציא בין לענין שלש ברכות כדמוכח לקמן⁵⁷. פי' ומיהו ברישא דהיינו כוסס את החטה לא תני בה ולבסוף ברכה אחת מעין שלש, דליכא לעולם בחמשת המינין מעין שלש אלא בדאיכא מעיקרא בורא מיני מזונות, אבל בכוסס את החטה דבתחלה בורא פרי האדמה ליכא לבסוף מעין שלש, וטעמא דמילתא משום דחמשת המינין מזון ומסתמא למזון קיימי, ובשהזכירן בתורה והטעינן ברכה לאחריהן בשאכלן למזון דמסתמא למזון הזכירן, ולאפוקי הכוסס את החטה, ומכל מקום מידי בורא פרי האדמה לא נפיק דאורחיהו דאינשי זימנין דאכלי הכי, אבל ודאי אינו מזון ולא כדרך מזון⁵⁸ ואין ברכה לאחריו לבסוף אלא כשאר דברים דאינן משבעת המינין⁵⁹. **והכוסס את האורז מברך עליו בורא פרי האדמה טחנו ואפאו.** פי' עשה בו את הפת⁶⁰. **ובישלו אע"פ שהפרוסות קיימות.** [פי'] שיש בהן כזית. **בתחלה מברך עליו בורא מיני מזונות ולבסוף ברכה אחת מעין שלש.** פי' ובגמרא אסיקנא דליתא להא, דכל שאינו משבעת המינין אין ברכה לאחריו מעין שלש, אלא הכי תניא, בתחלה מברך בורא מיני מזונות ולבסוף ולא כלום. **וסלקא להו בתיובתא.** פי' לרב ושמואל דאמרי דכל שהוא מחמשת המינין מברכין עליו בורא מיני מזונות דהא תנא דאמרינן באורז דלכתחלה מברך עליו בורא מיני מזונות. **[הילכך לגבי אורז כד מבשיל ליה בתחלה מברך בורא מיני מזונות] ולבסוף בורא נפשות רבות וכדתריצנא להא מתניתא** פי' בגמרא **תני גבי אורז ולבסוף ולא כלום וקיימא לן דכל דלבסוף ולא כלום מברך בורא נפשות רבות.**
 
 footnotes:
 ⁵⁶ רבינו מפרש דפרוסות קיימות ואין קיימות הכונה לגודל הפרוסות, ושיעור קיימות בכזית, ומקורו בירושלמי כמ"ש התוס' לז, ב ושא"ר שם, אמנם לפי' רבינו בע"ב בסוגיא דחביצא עולה למסקנא דפירורים פחותים מכזית שנתבשלו מברך עליהם המוציא כל זמן שיש בהם תואר מראית לחם, ומש"ה הוכרח לפרש כאן דלא עצם מה שאין בהם כזית מוציאן מכלל לחם אלא דמה שאין בהם כזית הר"ז ע"י שנימוחו בשביל ריבוי בישול וכיון שכן ודאי עברה צורת ומראית הלחם, ומשמע דגם בכזית בעי' מראית לחם אלא דכל שלא נימוחו כ"כ דאיכא עדיין כזית גם לא עברה צורת הלחם, משא"כ בע"ב דפיררם לפני הבישול שפיר משכח"ל פירורים פחותים מכזית וצורת לחם עליהם, ועד"ז כתבו תוס' בע"ב לדעת רש"י דבכזית דרך להיות תוריתא דנהמא ובפחות מכזית ליכא תוריתא דנהמא ע"ש, ורש"י פי' דקיימות היינו שלא נימוחו ואין קיימות היינו שנימוחו ולדינא הוא עולה כד' רבינו אבל לרש"י אי"צ לפרש דמדאין בהם כזית ש"מ דנימוחו אלא אין קיימות פירושו שנימוחו, אכן שי' תר"י בע"ב דבבישול כל דאיכא כזית מברך המוציא אף בדליכא תוריתא דנהמא וכל דליכא כזית מברך במ"מ אף דאיכא תוריתא דנהמא דכיון שנתבשל לא תואר לחם לו (ובארח"ח בשם רבינו יונה דלא תואר לחם ולא הדר לו וכ"ה במג"א סי' קסח סקכ"ח דחסר בעצם התואר וצורת לחם ע"י שנתבשל אף דניכר לרואה שהוא לחם וע"ש במאמ"ר) וכ"פ הרא"ש וטושו"ע סי' קסח. ועמ"ש עוד לקמן בע"ב.
@@ -30068,7 +30068,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/36b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/36b:5)
 
 
-והני מילי בדאיתיה לאורז בעיניה אבל על ידי תערובת פי' דחמשת המינין⁶¹ **לא דקיימא לן כרב ושמואל דאמרי תרויהו כל שיש בו מחמשת המינין מברכין עליו בורא מיני מזונות ולבסוף מעין שלש דלא איתותב רב ושמואל אלא לענין כל שהוא מחמשת המינין דאיתיה בעיניה.**פי' דדיקינן מיניה דהא אינו מחמשת המינין אין מברכין עליו בורא מיני מזונות, ובהא הוא דאיתותב דהא אשכחן דתניא דמברכין עליו בורא מיני מזונות. **אבל על ידי תערובת לא איתותב.** כלומר מאידך שמעתא דאמרי דכל שיש בו תערובת מחמשת המינין הוא עיקר ומברכין עליו תחלה בורא מיני מזונות ולבסוף מעין שלש מיהא לא איתותב. **הילכך קיימא לן כותיהו בהא דליכא מאן דפליג עליהו ועוד דסוגיין כותיהו.**
+והני מילי בדאיתיה לאורז בעיניה אבל על ידי תערובת פי' דחמשת המינין⁶¹ **לא דקיימא לן כרב ושמואל דאמרי תרויהו כל שיש בו מחמשת המינין מברכין עליו בורא מיני מזונות ולבסוף מעין שלש דלא איתותב רב ושמואל אלא לענין כל שהוא מחמשת המינין דאיתיה בעיניה.** פי' דדיקינן מיניה דהא אינו מחמשת המינין אין מברכין עליו בורא מיני מזונות, ובהא הוא דאיתותב דהא אשכחן דתניא דמברכין עליו בורא מיני מזונות. **אבל על ידי תערובת לא איתותב.** כלומר מאידך שמעתא דאמרי דכל שיש בו תערובת מחמשת המינין הוא עיקר ומברכין עליו תחלה בורא מיני מזונות ולבסוף מעין שלש מיהא לא איתותב. **הילכך קיימא לן כותיהו בהא דליכא מאן דפליג עליהו ועוד דסוגיין כותיהו.**
 
 footnotes:
 ⁶¹ פירוש רבינו בדברי הרי"ף מחודש, דבפשוטו כונת הרי"ף דדוקא בחמשת המינים אמרי' דכל שמעורבים בתבשיל הם חשובין העיקר אבל אורז שנתערב בתבשיל אינו חשוב עיקר לברך במ"מ וכדאמרי רב ושמואל כל שיש בו מחמשת המינים הא אורז לא, ולא איתותבו אלא באורז דאיתיה בעיניה ולא באורז המעורב בתבשיל (עיין בגמ' לז, א ברה"ע אבל אורז ודוחן לא משום דע"י תערובת), וכ"ה ברשב"א ורא"ש ור"מ פ"ג ברכות ה"י וריטב"א הל' ברכות פ"א הכ"ט ובשא"ר, אך רבינו מפרש דהרי"ף קאי אמש"כ דמברך אאורז בנ"ר ועל זה כתב דדוקא באורז לבדו אבל בעירב בו מחמשת המינים מברך מעין שלש דבההיא דכל שיש בו וכו' לא איתותב רב ושמואל, ולא יתכן פירוש זה אלא לגי' רבינו ברי"ף דקיי"ל כרו"ש כו' ולבסוף מעין שלש, אבל לפנינו ברי"ף ליתא תיבות ולבסוף מעין שלש, (ואין מובן לפי' רבינו הא דנקט הרי"ף הך דינא באורז דוקא). ומדלא פי' רבינו כשאה"ר נראה מבואר דפליג וסובר דאף באורז המעורב בתבשיל הוא עיקר דהא חשיב כחמשת המינין לענין במ"מ, והא דאמרי רב ושמואל מחמשת המינים לשיטתייהו דאף אאורז בעיניה לא מברך במ"מ קאמרי אבל לדידן דאאורז בעיניה מברך במ"מ ה"ה בתערובת הוא חשוב עיקר דומיא דחמשת המינים, וכן דעת הריא"ז. ולפי' שאר הראשונים ברי"ף, יעו' רא"ש שכ' דהיינו באופן דשאר המינים הם רוב אבל כשהאורז הוא רוב אף שמעורב בו דברים אחרים מברך במ"מ, אבל הר"מ פ"ג ה"י כתב שאין מברך על אורז במ"מ אלא כשהוא לבדו ולא כשמעורב עם דבר אחר ודייק ב"י סי' רח דאף באורז עיקר ורוב מברך שהכל כשאינו לבדו וכ"ה במכתם, ועיין מג"א ושעה"צ סקל"ד. ומשמע דעת הר"מ והמכתם דלולא רב ושמואל הו"א דלא תיקנו במ"מ אלא בדבר שכולו מזונות וקמ"ל רב ושמואל דאם אך יש בו מקצת המזין ברכתו במ"מ ולאו משום דחשיב עיקר אלא דדבר שמקצתו מזין ברכתו במ"מ אבל באורז הדרינן לסברא קמייתא דרק בכולו אורז ברכתו במ"מ, אבל דעת שא"ר דרב ושמואל באו לחדש באופן שהדגן הוא מיעוט וטפל וטעמם דלעולם חשיב העיקר וכמ"ש רבינו לו, ב ע"ש בהע'. ועיין ביאור הגר"א סי' רח ס"ז.
@@ -30129,7 +30129,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:1)
 
 
-**אמר רב יוסף האי חביצא אי אית ביה פירורין כזית מברך עליו המוציא ושלש ברכות ואי לית ביה פירורין כזית בתחלה מברך בורא מיני מזונות ולבסוף ברכה אחת מעין שלש.**פי' דסבר רב יוסף דפירורין פחות מכזית לא חשיבי לחם⁶⁹ לענין ברכה⁷⁰. ופי' חביצא פתיתין של פת שנתבשלו בקדרה⁷¹, ועל ידי הבישול נדבקין קצת ולפיכך נקרא חביצא שכל דבר הנדבק נקרא חביצא⁷².
+**אמר רב יוסף האי חביצא אי אית ביה פירורין כזית מברך עליו המוציא ושלש ברכות ואי לית ביה פירורין כזית בתחלה מברך בורא מיני מזונות ולבסוף ברכה אחת מעין שלש.** פי' דסבר רב יוסף דפירורין פחות מכזית לא חשיבי לחם⁶⁹ לענין ברכה⁷⁰. ופי' חביצא פתיתין של פת שנתבשלו בקדרה⁷¹, ועל ידי הבישול נדבקין קצת ולפיכך נקרא חביצא שכל דבר הנדבק נקרא חביצא⁷².
 
 footnotes:
 ⁶⁹ מבואר דאף פירורים בעין פחות מכזית לא חשיבי לחם לרב יוסף, והיינו דאקשי עליה אביי מברייתא דליקט מכולן כזית יצא יד"ח מצה, דהתם איירי בפירורים בעין (וכמ"ש תוס' ותר"י ואף רש"י במנחות עה, ב כתב דברייתא לאו אמנחות קאי), ואף דלרבינו חביצא היינו פירורים שבישלם מ"מ כיון דבכזית אין הבישול מפקיע תורת לחם ה"ה בפחות מכזית וממילא ע"כ הא דבפחות מכזית מברך במ"מ משום דאף פירורים בעין כה"ג מברך במ"מ, ואפילו בפירורים כזית כיון דהיה לחם גדול ופיררו לפירורים איכא למימר דבטל חשיבותו אלא דעל זה הוכיח רב יוסף ממנחות דאע"פ שפיררם לכזיתים מברך המוציא. וכיון דחזינן לרבינו דפי' כן, אף שמפרש דחביצא היינו פירורים שנתבשלו, ממילא גם לרש"י יש לפרש כן, וכן משמעות רש"י בכל הסוגיא (ומובן לפ"ז סברתו בד"ה הב"ע דאם נשאר מן הלחם לא בטל חשיבות לחם מן הפירורים), ולא קשיא לפ"ז קו' תוס' ותר"י על רש"י, (והתוס' ותר"י שהק' על רש"י סברי דיש לחלק בבישול בין פחות מכזית לכזית וכמש"כ תר"י לקושטא דמילתא דבנתבשל תליא בכזית ופחות מכזית), ובאמת מה שתי' תוס' דטיגון כבישול א"א לאמרו לשי' רש"י עצמו גבי לחם העשוי לכותח דבלילה עבה לא הוי לחם בלא אפיה ותוס' לטעמייהו שם דל"צ אפיה וע"כ כמ"ש. והא דנקט חביצא אף דאין תלוי בחביצא כלל י"ל דאגב אורחא אשמעי' דבישול אין מפקיע שם לחם, ועוד דאורחא דמילתא לאכול פירורים באופן זה, וכן צ"ל גם להתוס' ותר"י דע"כ לדידהו נדבק לאו מידי הוא (אלא לענין תואר לחם בלבד) והא דנקט חביצא משום דדרך אכילת פירורים בהכי. ועיין מעיו"ט אות י ובהגר"א קסח ס"י סקל"ג ונשמ"א כלל נד ונחל"ד ותשו' בית אפרים סי' יא. (ונראה דאם היה מתחלה פחות מכזית מודה רב יוסף דחשיב לחם ורק בנתפרר סבר דבטל מינה חשיבות לחם והראיה מדהוצרך להוכיח דבפירורי כזית חשיב לחם ולא מסתבר דכזית בתחלה לא יחשב לחם ול"צ ראיה לזה והא דמייתי אביי מליקט מכולן כזית התם לאו בלחמים פחות מכזית איירי אלא בפירורים שליקט מכל מיני לחמים כמבואר בתוס' ותר"י וכ"ז דלא כחזו"א כו סק"ד והגרי"ז במנחות).
@@ -30143,7 +30143,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:2)
 
 
-**ורב ששת אמר אפילו פירורין שאין בהם כזית אמר רבא והוא דאיכא עליה תוריתא דנהמא.**פי' שלא נתבשל כל כך שתעובר צורתו⁷³. **וכן הילכתא.**פי' והילכך הא דאמרינן לעיל [לז, א] אין הפרוסות קיימות בתחלה מברך בורא מיני מזונות מיירי בשנמוחו על ידי הבישול וכיון דכן מסתמא עברה צורתן ומשום הכי לא מברך עליהו המוציא, אבל בפת גמור אפילו בפירורין פחות מכזית מברך עליהן המוציא ולבסוף שלש ברכות. ומיהו כשלא בא לאכול ממנו אלא פחות מכזית, בתחלה מברך עליו המוציא דלענין ברכה דלפניו לא שני לן בין בא לאכול ממנו הרבה או מועט⁷⁴, ולבסוף ולא כלום שאין ברכה לאחריו כלל כל זמן שלא אכל כזית כדאיתא לקמן [לח, ב]⁷⁵.
+**ורב ששת אמר אפילו פירורין שאין בהם כזית אמר רבא והוא דאיכא עליה תוריתא דנהמא.** פי' שלא נתבשל כל כך שתעובר צורתו⁷³. **וכן הילכתא.** פי' והילכך הא דאמרינן לעיל [לז, א] אין הפרוסות קיימות בתחלה מברך בורא מיני מזונות מיירי בשנמוחו על ידי הבישול וכיון דכן מסתמא עברה צורתן ומשום הכי לא מברך עליהו המוציא, אבל בפת גמור אפילו בפירורין פחות מכזית מברך עליהן המוציא ולבסוף שלש ברכות. ומיהו כשלא בא לאכול ממנו אלא פחות מכזית, בתחלה מברך עליו המוציא דלענין ברכה דלפניו לא שני לן בין בא לאכול ממנו הרבה או מועט⁷⁴, ולבסוף ולא כלום שאין ברכה לאחריו כלל כל זמן שלא אכל כזית כדאיתא לקמן [לח, ב]⁷⁵.
 
 footnotes:
 ⁷³ היינו לפירושו דבבישול איירי הכא, אבל להראשונים דבנדבק איירי מבואר בתר"י דפחות מכזית ונתבשל אפילו קצת מברך במ"מ (ובכזית סברי תר"י דלא בעי' תוריתא דנהמא, אבל לרבינו גם בכזית בעי' תוריתא דנהמא), ועיין בדברי רבינו לז, א גבי אין הפרוסות קיימות דזהו כונת הברייתא וכתב שם דדוקא בנימוחו ע"י בישול אבל שלא ע"י בישול לא יעו"ש בהערות.
@@ -30157,7 +30157,7 @@ footnotes:
 
 
 [רי"ף כו, ב]
-**אמר אביי טריקתא⁷⁶ פטורה מן החלה מאי טריקתא איכא דאמרי מרתח גביל.**פי' היינו כובא דארעא דלקמן⁷⁷, פי' משום דלא חשיב ליה לחם⁷⁸. **ואיכא דאמרי נהמא דהנדקא ואיכא דאמרי לחם העשוי לכותח דתני רבי חייא לחם העשוי לכותח פטור מן החלה.**פי' ואין גלגול מחייב בו כיון שהוא על דעת כן שלא לאכול ממנו⁷⁹ ודרכן היה לשנות צורתו שלא כשאר עוגות. **ואם עשאה כעכין חייבת.**פי' אם עשאה כשאר עוגות בצורתה חייבת, דצורתה מוכח דעל דעת אכילה נמי עשאה מתחלה.
+**אמר אביי טריקתא⁷⁶ פטורה מן החלה מאי טריקתא איכא דאמרי מרתח גביל.** פי' היינו כובא דארעא דלקמן⁷⁷, פי' משום דלא חשיב ליה לחם⁷⁸. **ואיכא דאמרי נהמא דהנדקא ואיכא דאמרי לחם העשוי לכותח דתני רבי חייא לחם העשוי לכותח פטור מן החלה.** פי' ואין גלגול מחייב בו כיון שהוא על דעת כן שלא לאכול ממנו⁷⁹ ודרכן היה לשנות צורתו שלא כשאר עוגות. **ואם עשאה כעכין חייבת.** פי' אם עשאה כשאר עוגות בצורתה חייבת, דצורתה מוכח דעל דעת אכילה נמי עשאה מתחלה.
 
 footnotes:
 ⁷⁶ לפנינו בגמ' ורי"ף טריתא.
@@ -30171,7 +30171,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:4)
 
 
-**והאי טריקתא דארעא.**פי' גובלין קמח במים וליכא גלגול ועושין חלל בכירה ונותנין לתוכו ונאפית לשם⁸⁰, ובגמרא קרינן ליה כובא דארעא להאי נהמא. **מברך עליה בורא מיני מזונות ולבסוף מעין שלש ואי קבע סעודתיה עליה מברך עליה המוציא ושלש ברכות.**וזה כתב רבינו ז"ל, עשאה רבינו ז"ל לזו כפת הבאה בכסנין דאמרינן לקמן [מב, א] דאית ליה האי דינא, והוא פת שנאפו קליות בתוכו⁸¹, ומסתברא דלא דמי דהתם לאו פת דהא אשתני בכסנין (ושנוייא) [ושנייה] שנוייא ולהכי בעינן קובע סעודתו עליו⁸², אבל הכא פת גמור הוא בין קבע סעודתיה בין לא קבע סעודתיה חד דינא אית ליה ודינא דפת אית ליה⁸³, ודאמרינן דמר זוטרא קבע סעודתיה עליה ומברך עליה שלש ברכות, לא לעכובא דבלאו הכי (נמי) לא ליבריך נמי שלש ברכות, אלא אגב ארחיה אמר תלמודא דארחיה דמר זוטרא למעבד הכי, ולמימר דשפיר חשיב, דאורחייהו דאינשי למיקבע סעודתיהו עליה⁸⁴.
+**והאי טריקתא דארעא.** פי' גובלין קמח במים וליכא גלגול ועושין חלל בכירה ונותנין לתוכו ונאפית לשם⁸⁰, ובגמרא קרינן ליה כובא דארעא להאי נהמא. **מברך עליה בורא מיני מזונות ולבסוף מעין שלש ואי קבע סעודתיה עליה מברך עליה המוציא ושלש ברכות.** וזה כתב רבינו ז"ל, עשאה רבינו ז"ל לזו כפת הבאה בכסנין דאמרינן לקמן [מב, א] דאית ליה האי דינא, והוא פת שנאפו קליות בתוכו⁸¹, ומסתברא דלא דמי דהתם לאו פת דהא אשתני בכסנין (ושנוייא) [ושנייה] שנוייא ולהכי בעינן קובע סעודתו עליו⁸², אבל הכא פת גמור הוא בין קבע סעודתיה בין לא קבע סעודתיה חד דינא אית ליה ודינא דפת אית ליה⁸³, ודאמרינן דמר זוטרא קבע סעודתיה עליה ומברך עליה שלש ברכות, לא לעכובא דבלאו הכי (נמי) לא ליבריך נמי שלש ברכות, אלא אגב ארחיה אמר תלמודא דארחיה דמר זוטרא למעבד הכי, ולמימר דשפיר חשיב, דאורחייהו דאינשי למיקבע סעודתיהו עליה⁸⁴.
 
 footnotes:
 ⁸⁰ וכן פרש"י ועו"ר, מיהו ברש"י שלפנינו לא כתוב דגובלין הקמח והמים אבל בתר"י מייתו הכי מפרש"י, וע"ש שהק' דכיון דהוא דרך גיבול למה פטור אכן רבינו פי' דכיון דליכא גלגול ולא נעשה עיסה ממש אלא גובלא בעלמא לא חשיב לחם לריו"ח (ועיין להלן הע' 85). אכן הר"מ פ"ג ברכות ה"ט מפרש שהיא עיסה שנאפית בקרקע ומשמע דמפרשה בעיסה גמורה והא דקאמר גובלא בעלמא הוא ע"ש בר"מ דאין עליה צורת פת והיינו דאינה ערוכה וקטופה כפת אלא ככדור בעלמא, והרשב"א מפרש ג"כ שהיא עיסה דלא כרש"י אלא שהיא עיסה רכה מאד וכמ"ש גובלא בעלמא הוא. ועיין להלן הע' 86.
@@ -30186,7 +30186,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/37b:5)
 
 
-**אמר מר בר רב אשי ואדם יוצא בהן ידי חובתו בפסח מאי טעמא לחם [עוני] אמר רחמנא.**פי' הא לאו הכי הוה אמינא דלמצוה לחם מעליא בעינן⁸⁵. פי' וכיון דכן דלחם הוא, הוא הדין דחייב בחלה דאע"ג דליכא גלגול מכל מקום כל שהוא פת חייב בחלה⁸⁶, וליתיה לההוא לישנא דאמרינן לעיל בדאביי האי טריקאתא איכא דאמרי מרתח גביל והיינו כובא דארעא ופטר ליה מן החלה משום דלא חשיב ליה לחם, והא ליתא דהא אמרינן הכא דלחם גמור הוא לכל דבר⁸⁷.
+**אמר מר בר רב אשי ואדם יוצא בהן ידי חובתו בפסח מאי טעמא לחם [עוני] אמר רחמנא.** פי' הא לאו הכי הוה אמינא דלמצוה לחם מעליא בעינן⁸⁵. פי' וכיון דכן דלחם הוא, הוא הדין דחייב בחלה דאע"ג דליכא גלגול מכל מקום כל שהוא פת חייב בחלה⁸⁶, וליתיה לההוא לישנא דאמרינן לעיל בדאביי האי טריקאתא איכא דאמרי מרתח גביל והיינו כובא דארעא ופטר ליה מן החלה משום דלא חשיב ליה לחם, והא ליתא דהא אמרינן הכא דלחם גמור הוא לכל דבר⁸⁷.
 
 footnotes:
 ⁸⁵ רבינו הוצרך לזה לפ"מ דמפרש דהוי לחם גמור לכל מילי ומש"ה צ"ל דס"ד דבמצה בעינן לחם מעליא למצוה ולזה קאמר דאדרבה לחם עוני בעינן בה, אבל לשא"ר, לא מיבעי להטור דאין תורת לחם עליו אשמועינן דמ"מ אם אוכלו לשם מצה דמחשיבו כפת יצא אף דהוי לחם גרוע, וכן להרי"ף נתבאר דיתכן דחסר בשם לחם לחלה, אלא אף להסוברים דהוי לחם גמור אלא דאין דרך לקבוע על זה ולכן אין מברך המוציא, מ"מ הא נתבאר דאף במצה בעינן לחם הנאכל לסעודה וזה שאוכלה לציד"ח מצה הר"ז כמחשיבה לפת גמורה וכאוכלה לסעודה, והשתא שפיר אשמועינן דאף דלא הוי לחם הנאכל תמיד לסעודה כיון דהשתא אוכלו לסעודה סגי בזה דלחם עוני כתיב בה ודוק. ועיין עוד ב"י סי' קסח מש"כ לבאר החידוש לענין מצה.
@@ -30202,7 +30202,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:1)
 
 
-**ואמר מר בר רב אשי דובשא דתמרי מברכינן עליה שהכל מאי טעמא זיעה בעלמא הוא.**פי' לרבותה נקט דובשא דתמרי⁸⁸, דאפילו האי דנשאר הפרי עדיין קיים לא אמרינן דהאי דפריש מיניה ליהוי כמקצתו של פרי וליבריך בורא פרי העץ⁸⁹, וכל שכן משקה היוצא מן הפרי ונשאר הפרי נפסד דלא חשיב משקה היוצא ממנו כמותו ואין מברכין עליו אלא שהכל, והכי אמרינן בגמרא [דההיא] דאמר מר בר רב אשי אתיא כרבי יהושע דאמר בפירות של תרומה דמשקין היוצאין מהן אינן כמותן⁹⁰, דכל שאין גופו קיים אינו כלום⁹¹, אלא אם כן ריבה אותו הכתוב בפירוש, כשם שריבה תירוש ויצהר בתרומה שהוא משקה⁹² וריבה אותו הכתוב לעשותו כפרי⁹³, ואפילו בממחה את החלב וגמעו איצטריך ריבויא לרבי יהושע לחיובא כדאיתא בהעור והרוטב [חולין קכ, א] דאי לא לא מיחייב⁹⁴.
+**ואמר מר בר רב אשי דובשא דתמרי מברכינן עליה שהכל מאי טעמא זיעה בעלמא הוא.** פי' לרבותה נקט דובשא דתמרי⁸⁸, דאפילו האי דנשאר הפרי עדיין קיים לא אמרינן דהאי דפריש מיניה ליהוי כמקצתו של פרי וליבריך בורא פרי העץ⁸⁹, וכל שכן משקה היוצא מן הפרי ונשאר הפרי נפסד דלא חשיב משקה היוצא ממנו כמותו ואין מברכין עליו אלא שהכל, והכי אמרינן בגמרא [דההיא] דאמר מר בר רב אשי אתיא כרבי יהושע דאמר בפירות של תרומה דמשקין היוצאין מהן אינן כמותן⁹⁰, דכל שאין גופו קיים אינו כלום⁹¹, אלא אם כן ריבה אותו הכתוב בפירוש, כשם שריבה תירוש ויצהר בתרומה שהוא משקה⁹² וריבה אותו הכתוב לעשותו כפרי⁹³, ואפילו בממחה את החלב וגמעו איצטריך ריבויא לרבי יהושע לחיובא כדאיתא בהעור והרוטב [חולין קכ, א] דאי לא לא מיחייב⁹⁴.
 
 footnotes:
 ⁸⁸ דעת הראב"ד (הובא ברשב"א וכ"ה בהשגות הראב"ד טומאת אוכלין פ"א ה"ד) דלא הוי זיעה בעלמא אלא בזב מאליו דאין זה הפרי עצמו אלא זיעה שבפרי, אבל סחטן והוציא מימיהם הו"ל עיקר הפרי ולא גרע ממיא דסילקא, וכ"כ המאירי (ומבואר בדבריו דזיתים וענבים אף בזבו מאליהם מברך בפה"ע), ולדרכם נקט דובשא דתמרי משום שדרכו לזוב מאליו. ואע"ג דבתרומה גם ע"י כתישה אין משלם קו"ח, מבואר בלשון המאירי לקמן דהוו זיעה בעלמא לענין חשיבות תרומה, אבל לענין ברכה לא הוו זיעה אלא בזב מאליו, והא דאין לוקין בערלה אלא איין ושמן כתב המאירי פסחים כד, ב משום שלא כדרך הנאתו וכר"ז שם. וכשיטתם הוא דעת הירושלמי כאן דמייתי ראיה מדתנן חוץ מן היין אע"פ ששחוק דכל ששחוק לא נשתנה ברכתו ומשמע אף כל מ"פ, וא"ש לדרך זו הא דפריך לו, א פשיטא אהא דמברך בפה"ע אשמן, אך רבינו ושאר הראשונים סברי דאף בסחטן ובכל מ"פ הו"ל זיעה בעלמא וכדאמר אביי פסחים כד, ב גבי ערלה ומברך שהכל, וכ"ה בתוספתא פ"ד ברכות ה"ב והובא ברשב"א, ולכן הוצרך רבינו לבאר למה נקט מבר"א דובשא דתמרי דהא בכל מי פירות מלבד זו"ע נמי דינא הכי.
@@ -30235,7 +30235,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:3)
 
 
-**ותמרי ועבדינהו טרימא.**פי' שמפצעין אותן ומדבקין אותן זה עם זה¹⁰¹ כעין עגולי דבלה אלא שהן מרוסקין יותר. **(ו)מברכינן עלייהו בורא פרי העץ מאי טעמא במילתייהו קיימי כדמעיקרא.**פי' ושמעינן מינה דטעמא משום דבמילתייהו קיימי כדמעיקרא, הא נתרסקו לגמרי עד שעברה צורתן לא¹⁰² ואין מברכין עליהן אלא שהכל ולבסוף ולא כלום, וזו בנין אב למשקין היוצאין מן הפירות חוץ מן הזיתים וענבים שאין דינן כמותן ואין מברכין עליהן אלא שהכל וזה מבואר.
+**ותמרי ועבדינהו טרימא.** פי' שמפצעין אותן ומדבקין אותן זה עם זה¹⁰¹ כעין עגולי דבלה אלא שהן מרוסקין יותר. **(ו)מברכינן עלייהו בורא פרי העץ מאי טעמא במילתייהו קיימי כדמעיקרא.** פי' ושמעינן מינה דטעמא משום דבמילתייהו קיימי כדמעיקרא, הא נתרסקו לגמרי עד שעברה צורתן לא¹⁰² ואין מברכין עליהן אלא שהכל ולבסוף ולא כלום, וזו בנין אב למשקין היוצאין מן הפירות חוץ מן הזיתים וענבים שאין דינן כמותן ואין מברכין עליהן אלא שהכל וזה מבואר.
 
 footnotes:
 ¹⁰¹ וכ"כ הר"מ פ"ח ברכות ה"ד התמרים שמיעכן בידו והוציא גרעינין שלהן ועשאן כמו עיסה (וע"ע ר"מ פי"א תרומות ה"ב) וכ"ה בערוך ערך טרימא הובא באו"ז סי' קסו ובס' הנר בשם רה"ג ובריא"ז ורשב"ץ, ועיין רש"י שכ' דטרימא הוא שם לכל דבר הכתוש קצת ואינו מרוסק, אכן הרמב"ן חולין קכ, ב כתב דטרימא היינו תמרים שחוקין וגומעין אותם וכ"ה במאירי, ויתבאר מחלוקתם בהע' הבאה.
@@ -30247,7 +30247,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:4)
 
 
-**שתיתא.**פי' קמח קלי מבושל. **רב אמר שהכל ושמואל אמר בורא מיני מזונות אמר רב חסדא ולא פליגי הא בעבה הא ברכה עבה דלאכילה עבדי לה בורא מיני מזונות רכה דלרפואה עבדי לה שהכל.**פי' שהיא מיוחדת לרפואה שאין דרך לאכלה כלל אלא לרפואה¹⁰³, וכיון דכן לא שייך בה ברכה דידה, דכל לרפואה כלומר מיוחדת לכך, לא מברך עלה¹⁰⁴, ומכל מקום שהכל מיהת מברך עלה דהא נהנה.
+**שתיתא.** פי' קמח קלי מבושל. **רב אמר שהכל ושמואל אמר בורא מיני מזונות אמר רב חסדא ולא פליגי הא בעבה הא ברכה עבה דלאכילה עבדי לה בורא מיני מזונות רכה דלרפואה עבדי לה שהכל.** פי' שהיא מיוחדת לרפואה שאין דרך לאכלה כלל אלא לרפואה¹⁰³, וכיון דכן לא שייך בה ברכה דידה, דכל לרפואה כלומר מיוחדת לכך, לא מברך עלה¹⁰⁴, ומכל מקום שהכל מיהת מברך עלה דהא נהנה.
 
 footnotes:
 ¹⁰³ ר"ל דאין כונת הגמ' משום שנעשית לרפואה אלא משום שאין בנ"א אוכלין אותה אלא לרפואה, אבל נעשית לרפואה ובנ"א אוכלים אותה לפעמים להנאה מברך במ"מ.
@@ -30270,7 +30270,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38a:6)
 
 
-**מתני'**[לה, א]**על פירות הארץ הוא אומר בורא פרי האדמה חוץ מן הפת שעל הפת הוא אומר המוציא לחם מן הארץ ועל הירקות הוא אומר בורא פרי האדמה רבי יהודה אומר בורא מיני דשאים.**פי' הא דאמרינן בפת המוציא ובפירות האילן בורא ואינו אומר הבורא, אפשר דהיינו דעדיף לן המוציא משום דמשמע עבר ומשמע הווה ומשמע עתיד לפי שהן מיני זרעים שיוצאין בכל יום, ובגמרא [לח, א] אמרינן דאפשר ליה לברוכי נמי מוציא אבל המוציא עדיף¹⁰⁶, ובפירות האילן שייך טפי בורא לפי שהן אילנות ואינן צומחין בכל יום כזרעים, ואחר שבפירות האילן תיקנו בורא תיקנו גם כן בפירות האדמה בורא ולא הבורא.
+**מתני'** [לה, א] **על פירות הארץ הוא אומר בורא פרי האדמה חוץ מן הפת שעל הפת הוא אומר המוציא לחם מן הארץ ועל הירקות הוא אומר בורא פרי האדמה רבי יהודה אומר בורא מיני דשאים.** פי' הא דאמרינן בפת המוציא ובפירות האילן בורא ואינו אומר הבורא, אפשר דהיינו דעדיף לן המוציא משום דמשמע עבר ומשמע הווה ומשמע עתיד לפי שהן מיני זרעים שיוצאין בכל יום, ובגמרא [לח, א] אמרינן דאפשר ליה לברוכי נמי מוציא אבל המוציא עדיף¹⁰⁶, ובפירות האילן שייך טפי בורא לפי שהן אילנות ואינן צומחין בכל יום כזרעים, ואחר שבפירות האילן תיקנו בורא תיקנו גם כן בפירות האדמה בורא ולא הבורא.
 
 footnotes:
 ¹⁰⁶ דקאמר בסה"ע בשלמא אי אמר המוציא כו' ומבואר דהמוציא עדיף, ומ"מ אפשר לברך מוציא, והא דקאמר והילכתא המוציא הכונה כמ"ש הרי"ד ועו"ר דאפשר לברך המוציא. ודברי רבינו צ"ע דבגמ' מבואר דבעינן לשון עבר וזהו מחלוקת ר' נחמיה ורבנן אי המוציא עבר משמע או לאו, וצ"ל דרבינו מפרש דר' נחמיה סובר דמשמע רק לשון עתיד כמו שיוציא, עיין פסקי הרי"ד, ורבנן סברי דמשמע גם עבר והווה. ועיין רשב"א ורא"ש.
@@ -30284,7 +30284,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38b:1)
 
 
-**קתני ירקות דומיא דפת מה פת שנשתנית על ידי האור אף ירקות שנשתנו על ידי האור אמר רבנאי משמיה דאביי זאת אומרת שלקות מברכין עליהן בורא פרי האדמה.**פי' ולאו דוקא דומיא דפת, דפת דוקא בנשתנה על ידי האור הוא שמברכין עליו המוציא, ושלקות אפילו בנשתנו על ידי האור וכל שכן שלא נשתנו¹⁰⁷.
+**קתני ירקות דומיא דפת מה פת שנשתנית על ידי האור אף ירקות שנשתנו על ידי האור אמר רבנאי משמיה דאביי זאת אומרת שלקות מברכין עליהן בורא פרי האדמה.** פי' ולאו דוקא דומיא דפת, דפת דוקא בנשתנה על ידי האור הוא שמברכין עליו המוציא, ושלקות אפילו בנשתנו על ידי האור וכל שכן שלא נשתנו¹⁰⁷.
 
 footnotes:
 ¹⁰⁷ היינו כשדרך לאכלן חיים.
@@ -30295,7 +30295,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38b:2)
 
 
-וכתב רבינו ז"ל **וקיימא לן הכי דהא רב ושמואל ורבי יוחנן כולהו סבירא להו שלקות בורא פרי האדמה ותניא נמי הכי יוצאין ברקיק השרוי ובמבושל שלא נמוח דברי רבי מאיר.**פי' אלמא במבושל תורתו עליו בפת והוא הדין לשאר מבושלין. **רבי יוסי אומר יוצאין ברקיק השרוי אבל לא במבושל שלא נמוח¹⁰⁸.**פי' וכל שכן בשנמוח. **ולא פליג רבי יוסי עליה דרבי מאיר אלא במצה דבעינן טעם מצה וליכא אבל בעלמא אפילו רבי יוסי מודי דשלקות במילתייהו קיימי ומברכינן עלייהו בורא פרי האדמה ואפילו תומי וכרתי.** פי' אף על גב דמשובחין יותר כשהן חיין והשלק פוגם בהן קצת¹⁰⁹ מכל מקום כיון דארחייהו בשלק¹¹⁰ במילתייהו קיימי לברוכי עלייהו בורא פרי האדמה. **קרא חייא וסלקא וכרבא מברך עלייהו שהכל וכד בשיל להו מברך עלייהו בורא פרי האדמה וכן כל מידי דלאו אורחייהו דאינשי למיכלינהו בחיותיהו מברך עלייהו שהכל ואי שליק להו מברך עלייהו בורא פרי האדמה.**זה כתב רבינו ז"ל.
+וכתב רבינו ז"ל **וקיימא לן הכי דהא רב ושמואל ורבי יוחנן כולהו סבירא להו שלקות בורא פרי האדמה ותניא נמי הכי יוצאין ברקיק השרוי ובמבושל שלא נמוח דברי רבי מאיר.** פי' אלמא במבושל תורתו עליו בפת והוא הדין לשאר מבושלין. **רבי יוסי אומר יוצאין ברקיק השרוי אבל לא במבושל שלא נמוח¹⁰⁸.** פי' וכל שכן בשנמוח. **ולא פליג רבי יוסי עליה דרבי מאיר אלא במצה דבעינן טעם מצה וליכא אבל בעלמא אפילו רבי יוסי מודי דשלקות במילתייהו קיימי ומברכינן עלייהו בורא פרי האדמה ואפילו תומי וכרתי.** פי' אף על גב דמשובחין יותר כשהן חיין והשלק פוגם בהן קצת¹⁰⁹ מכל מקום כיון דארחייהו בשלק¹¹⁰ במילתייהו קיימי לברוכי עלייהו בורא פרי האדמה. **קרא חייא וסלקא וכרבא מברך עלייהו שהכל וכד בשיל להו מברך עלייהו בורא פרי האדמה וכן כל מידי דלאו אורחייהו דאינשי למיכלינהו בחיותיהו מברך עלייהו שהכל ואי שליק להו מברך עלייהו בורא פרי האדמה.** זה כתב רבינו ז"ל.
 
 footnotes:
 ¹⁰⁸ לפנינו בגמ' ורי"ף אע"פ שלא נמוח, ולגירסא זו ל"צ למה שהוסיף רבינו.
@@ -30322,7 +30322,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/38b:4)
 
 
-**אמר רבי חייא בר אבא אני ראיתי את רבי יוחנן שאכל זית מליח ובירך עליו תחלה וסוף.**פי' אלמא דשלקות במילתייהו קיימי [ד]זית מליח דינו כמבושל וכדקיימא לן [פסחים עו, א] מליח הרי הוא כרותח¹¹⁵. וכתב רבינו ז"ל ו**שמעינן מינה דהיכא דאיכא כזית בעי ברכה תחלה וסוף אבל היכא דליכא כזית בתחלה בעי ברכה דאסור לו לאדם ליהנות מן העולם הזה בלא ברכה אבל בסוף לא בעי ברכה.**פי' ואפילו היכא דהוי בריה כגון פרידה של רמון ושלא כדברי הירושלמי דגמרא דילן עיקר דלא אמרי ליה לההוא דינא דבריה¹¹⁶.
+**אמר רבי חייא בר אבא אני ראיתי את רבי יוחנן שאכל זית מליח ובירך עליו תחלה וסוף.** פי' אלמא דשלקות במילתייהו קיימי [ד]זית מליח דינו כמבושל וכדקיימא לן [פסחים עו, א] מליח הרי הוא כרותח¹¹⁵. וכתב רבינו ז"ל ו**שמעינן מינה דהיכא דאיכא כזית בעי ברכה תחלה וסוף אבל היכא דליכא כזית בתחלה בעי ברכה דאסור לו לאדם ליהנות מן העולם הזה בלא ברכה אבל בסוף לא בעי ברכה.** פי' ואפילו היכא דהוי בריה כגון פרידה של רמון ושלא כדברי הירושלמי דגמרא דילן עיקר דלא אמרי ליה לההוא דינא דבריה¹¹⁶.
 
 footnotes:
 ¹¹⁵ וכ"כ רש"י ותוס' וש"ר, ומבואר דאם מליח לאו כרותח אף דנשתנה טעם הזית במילתיה קיימא לכו"ע. ועיין נובי"ת יו"ד סי' כ.
@@ -30479,7 +30479,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:6)
 
 
-**אמר רב חסדא כי הוינא בי רב כהנא הוה אמרינן¹⁴⁹ האי תבשילא דסילקא בורא פרי האדמה דליפתא דמפשי ביה קימחא¹⁵⁰ בורא מיני מזונות ולא היא אידי ואידי בורא פרי האדמה והאי דשדו ביה קימחא¹⁵¹ לדבוקי בעלמא הוא.**פי' וכיון דלא אתי לתבשילא כלל לא חשיב כלל ומברך [על] העיקר¹⁵², הא כל היכא דאתי לתבשילא אפילו פורתא מברך בורא מיני מזונות, דקיימא לן כרב ושמואל דאמרי [לו, ב] כל שיש [בו] מחמשת המינין בתחלה בורא מיני מזונות ולבסוף ברכה אחת מעין שלש. ומיהו דוקא בדאית ביה כזית בכדי אכילת פרס הא לאו הכי לא, דאפילו אכליה בעיניה בכי האי גונא [לא חשיב לברוכי עליה לבסוף, וכיון דכן על ידי תערובת כי האי גונא¹⁵³] מסתברא דלא חשיב לענין ברכה לא בתחלתו ולא בסופו¹⁵⁴.
+**אמר רב חסדא כי הוינא בי רב כהנא הוה אמרינן¹⁴⁹ האי תבשילא דסילקא בורא פרי האדמה דליפתא דמפשי ביה קימחא¹⁵⁰ בורא מיני מזונות ולא היא אידי ואידי בורא פרי האדמה והאי דשדו ביה קימחא¹⁵¹ לדבוקי בעלמא הוא.** פי' וכיון דלא אתי לתבשילא כלל לא חשיב כלל ומברך [על] העיקר¹⁵², הא כל היכא דאתי לתבשילא אפילו פורתא מברך בורא מיני מזונות, דקיימא לן כרב ושמואל דאמרי [לו, ב] כל שיש [בו] מחמשת המינין בתחלה בורא מיני מזונות ולבסוף ברכה אחת מעין שלש. ומיהו דוקא בדאית ביה כזית בכדי אכילת פרס הא לאו הכי לא, דאפילו אכליה בעיניה בכי האי גונא [לא חשיב לברוכי עליה לבסוף, וכיון דכן על ידי תערובת כי האי גונא¹⁵³] מסתברא דלא חשיב לענין ברכה לא בתחלתו ולא בסופו¹⁵⁴.
 
 footnotes:
 ¹⁴⁹ לפנינו בגמ' ורי"ף אמר רב אשי כי הוינא בי רב כהנא אמר לן כו' והדר אמר וכו'.
@@ -30495,7 +30495,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:7)
 
 
-וכתב רבינו ז"ל **ומיא דסילקא ומיא דליפתא ומיא דשבתא כולהו בורא פרי האדמה דקיימא לן מיא דכלהו שלקי ככלהו שלקי.**ואין דברי רבינו ז"ל נכונים בזה, ובגמרא אמרינן אמר רב פפא פשיטא לי מיא דסילקא כסילקא מיא דליפתא כליפתא מיא דכלהו שלקי ככלהו שלקי, ומאי דמפרש לה אמיא למימרא דמברך אמיא בורא פרי האדמה כפשטה דמילתא ליתה, דהיכי אפשר דפשיטא ליה לרב פפא הא מילתא בהדיא, דהשתא כולהו רבנן איפליגו בגמרא בשלקות גופייהו אי קיימי בעינייהו או לא¹⁵⁵, ובדובשא דתמרי דגופא דתמרי ממש אמרינן לעיל [לח, א] שהכל, ובגרגלידי דליפתא אתינן למימר לעיל דפרמינהו פירמי זוטרי שהכל אי לאו משום טעמא דרב יהודה, מימיהן מיבעיא, ואי אפשר לאפלוגי אהא בשום אנפא¹⁵⁶.
+וכתב רבינו ז"ל **ומיא דסילקא ומיא דליפתא ומיא דשבתא כולהו בורא פרי האדמה דקיימא לן מיא דכלהו שלקי ככלהו שלקי.** ואין דברי רבינו ז"ל נכונים בזה, ובגמרא אמרינן אמר רב פפא פשיטא לי מיא דסילקא כסילקא מיא דליפתא כליפתא מיא דכלהו שלקי ככלהו שלקי, ומאי דמפרש לה אמיא למימרא דמברך אמיא בורא פרי האדמה כפשטה דמילתא ליתה, דהיכי אפשר דפשיטא ליה לרב פפא הא מילתא בהדיא, דהשתא כולהו רבנן איפליגו בגמרא בשלקות גופייהו אי קיימי בעינייהו או לא¹⁵⁵, ובדובשא דתמרי דגופא דתמרי ממש אמרינן לעיל [לח, א] שהכל, ובגרגלידי דליפתא אתינן למימר לעיל דפרמינהו פירמי זוטרי שהכל אי לאו משום טעמא דרב יהודה, מימיהן מיבעיא, ואי אפשר לאפלוגי אהא בשום אנפא¹⁵⁶.
 
 footnotes:
 ¹⁵⁵ דדעת עולא לח, ב בשם ריו"ח דלעולם מברך עלייהו שהכל, וצ"ב דעכ"פ למאי דסבר ר"פ דאף דנשלק קיימא בעיניה שפיר קאמר דמיא דשלקות כשלקות, ובשלמא משה"ק מדבש תמרים ולפת קצוץ מובן דהתם חזינן דשינוי הצורה מבטל שם פרי ובמי שלקות הרי נשתנה ודאי צורת הירק ואין כאן גוף ירק בעין, אבל משלקות מאי קשיא ליה הא אנן קיי"ל דהשליקה אין מבטלת שם פרי, אכן משמע מדברי רבינו דמד"א דשלקות מברך שהכל היינו משום דמחשיב שינוי דשליקה כמו שינוי צורה וז"ש דהרי כל שנשתנה מתבטל הפרי דאיכא מד"א דאפילו שלקות גופייהו תו לא קיימי בעינייהו ושינוי צורה ודאי מבטל שם הפרי וא"כ מי שלקות דנשלק ונשתנה הצורה היכי פשיטא לר"פ דמברך בפה"א, אך יל"ע בזה דהא לענין שינוי צורה כתב רבינו לעיל בגרגלידי דליפתא דהיכא שזהו תיקונו והכשרו לא חשיב העברת צורתו, והרי מד"א דשלקות מברך שהכל סובר כן גם בשלקות שאין ראויין חיים וזהו תיקונם והכשרם, וי"ל דבחיתוך לחתיכות דקות אמרינן דלא חשיב העברת צורתו דאדרבה זהו צורתו השלמה אבל בשליקה ל"ש לומר שאי"ז שינוי שהרי משנהו לדבר אחר ונעשה תבשיל בטעם אחר, אך ילה"ע דבגמ' מבואר דלמד"א שלקות שהכל פת מבושלת ברכתה במ"מ ואילו בשינוי צורת הפת דעת רבינו לז, א דנימוח בלא בישול אכתי לחם הוא וע'. ובעיקר מש"כ בכונת רבינו, יש בדומה לזה בר"מ הל' ברכות פ"ח ה"ה שכתב דסוכר אינו פרי לא יהיה דבש אלו הקנים שנשתנה ע"י האור גדול מדבש תמרים שלא נשתנה ומברכין עליו שהכל, והיינו דסוכר גרע דלא רק שאינו גוף פרי אלא גם נשתנה ע"י האור ואיכא מד"א דכל שנשתנה ע"י האור מברך שהכל ואף לדידן עכ"פ גרע מדבש תמרים וק"ו דמברך שהכל, (ודלא כהבנת הביאה"ל סי' רב ד"ה על הסוקר דנשתנה ע"י האור סברא בפ"ע הוא דהוי דבר אחר לגמרי ואף היכא שאין דומה לדבש תמרים ע"ש, ולדרכנו סוכר בוריקעס יש לברך בפה"א, וה"ה שוקולד יש לברך עליו בפה"ע אף דאין ניכר כלל שהוא פרי ומש"כ בשע"ת רב סקי"ט בשם דברי יוסף דמברך שהכל מבואר שם הטעם משום שהיו נותנים אותו במים דומיא דקפה ותה שכתב בשע"ת שם וכבר העירו בזה כידוע).
@@ -30520,7 +30520,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:9](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:9)
 
 
-**אמר רב חייא בר אשי¹⁶⁰ פת צנומה בקערה מברכין עליה המוציא לחם מן הארץ.**פי' פתיתין של פת בקערה, ובדליכא פתיתין אחריני אלא הני שבקערה לא צריכא למימר¹⁶¹, דאפילו בדליכא פירורין כזית נמי בהני פתיתין, נמי מברך עליהן המוציא לחם כדאיתא לעיל [לז, ב] ואף על גב דנתבשלו במילתייהו [קיימי]¹⁶², אלא הכא הא צריכא למימר בדאיכא פתיתין אחרים גדולין מהם, והיינו דנקט בקערה דמסתמא אינון פתיתין קטנים, ופתיתין גדולים מהן על השולחן, ומיהו שלמים ליכא דהא אמרינן בסמוך [לט, ב] דשלמה מן המובחר¹⁶³, וקאמר דמברך אם רצה על הפתיתין קטנים שבקערה ואף על גב דאיכא פתיתין גדולים מהן על השולחן דכיון דליכא שלמים לא שנא בין פתיתין גדולים לקטנים¹⁶⁴.
+**אמר רב חייא בר אשי¹⁶⁰ פת צנומה בקערה מברכין עליה המוציא לחם מן הארץ.** פי' פתיתין של פת בקערה, ובדליכא פתיתין אחריני אלא הני שבקערה לא צריכא למימר¹⁶¹, דאפילו בדליכא פירורין כזית נמי בהני פתיתין, נמי מברך עליהן המוציא לחם כדאיתא לעיל [לז, ב] ואף על גב דנתבשלו במילתייהו [קיימי]¹⁶², אלא הכא הא צריכא למימר בדאיכא פתיתין אחרים גדולין מהם, והיינו דנקט בקערה דמסתמא אינון פתיתין קטנים, ופתיתין גדולים מהן על השולחן, ומיהו שלמים ליכא דהא אמרינן בסמוך [לט, ב] דשלמה מן המובחר¹⁶³, וקאמר דמברך אם רצה על הפתיתין קטנים שבקערה ואף על גב דאיכא פתיתין גדולים מהן על השולחן דכיון דליכא שלמים לא שנא בין פתיתין גדולים לקטנים¹⁶⁴.
 
 footnotes:
 ¹⁶⁰ כ"ה בגמ' אבל ברי"ף לפנינו אמר רחב"א אמר רב.
@@ -30535,7 +30535,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:10](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39a:10)
 
 
-**ופליגא דר' חייא בר אבא¹⁶⁵ דאמר ר' חייא בר אבא צריך שתכלה ברכה עם הפת.**פי' עם בציעת הפת, הילכך פתיתין גדולים דאפשר בהו למיבצע עדיפי¹⁶⁶. **מתקיף לה רבא מאי שנא צנומה דלא דכי כליא ברכה אפרוסה כליא אי הכי שאינה צנומה¹⁶⁷ נמי כי כליא ברכה אפרוסה כליא.**פי' ובנוסחי דילן כתיב אי הכי שלימה נמי כי כליא ברכה אפרוסה כליא, והכי פירושא, מתקיף לה רבא להאי טעמא דר' חייא בר אבא, דכיון דאית ליה דכליא ברכה עם הבציעה, לאו דינא הוא ל[א]פרושי כלל בין צנומה דפתיתין קטנים דלא אפשר בבציעה, לפתיתין גדולים דאפשר להו למבצע, דמאי שנא צנומה דלא (כליא) דכי כליא ברכה אפרוסה גמרה¹⁶⁸, פתיתין גדולים ואפילו שלמים נמי, כיון דאמרת צריך שתכלה ברכה עם הפת גמר ברכה מיהת אפרוסה אתיא, כלומר דהאי טעמא דר' חייא בר אבא לא טעמא תריצא הוא, דאפילו שלמה נמי מאי מהני לן לפום האי טעמא, כיון דסוף סוף גמר ברכה אפרוסה הוא¹⁶⁹.
+**ופליגא דר' חייא בר אבא¹⁶⁵ דאמר ר' חייא בר אבא צריך שתכלה ברכה עם הפת.** פי' עם בציעת הפת, הילכך פתיתין גדולים דאפשר בהו למיבצע עדיפי¹⁶⁶. **מתקיף לה רבא מאי שנא צנומה דלא דכי כליא ברכה אפרוסה כליא אי הכי שאינה צנומה¹⁶⁷ נמי כי כליא ברכה אפרוסה כליא.** פי' ובנוסחי דילן כתיב אי הכי שלימה נמי כי כליא ברכה אפרוסה כליא, והכי פירושא, מתקיף לה רבא להאי טעמא דר' חייא בר אבא, דכיון דאית ליה דכליא ברכה עם הבציעה, לאו דינא הוא ל[א]פרושי כלל בין צנומה דפתיתין קטנים דלא אפשר בבציעה, לפתיתין גדולים דאפשר להו למבצע, דמאי שנא צנומה דלא (כליא) דכי כליא ברכה אפרוסה גמרה¹⁶⁸, פתיתין גדולים ואפילו שלמים נמי, כיון דאמרת צריך שתכלה ברכה עם הפת גמר ברכה מיהת אפרוסה אתיא, כלומר דהאי טעמא דר' חייא בר אבא לא טעמא תריצא הוא, דאפילו שלמה נמי מאי מהני לן לפום האי טעמא, כיון דסוף סוף גמר ברכה אפרוסה הוא¹⁶⁹.
 
 footnotes:
 ¹⁶⁵ לפנינו בגמ' ורי"ף ר' חייא.
@@ -30625,7 +30625,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/39b:6)
 
 
-**אמר ר' אבא חייב אדם לבצוע על שתי ככרות בשבת.** פי' ולבצוע משתיהן¹⁹¹. **מאי טעמא לחם משנה כתיב אמר רב פפא כי הוינן בי רב כהנא הוה שקיל תרתי ובצע חדא אמר לקטו כתיב¹⁹².**[פי'] כי כתיב לחם משנה בלקיטה כתיב ובבציעה לא כתיב משנה, הילכך בעי למינקט תרתי דוגמא דלקיטה ובצע חדא ובהא סגי.**רב אמי ורב אסי כי מקלע להו ריפתא דעירובא מברכי עלה המוציא אמרי הואיל ואיתעביד ביה מצוה חדא נעביד ביה אחריתי.** פי' אי בפת ערובי חצרות לאו באותה שבת¹⁹³, ואי בפת ערובי תחומין אפילו לאותה שבת, ובנוסחי¹⁹⁴ דרבינו ז"ל כתיב אי מקלע להו ריפתא דעירובא בשבתא.
+**אמר ר' אבא חייב אדם לבצוע על שתי ככרות בשבת.** פי' ולבצוע משתיהן¹⁹¹. **מאי טעמא לחם משנה כתיב אמר רב פפא כי הוינן בי רב כהנא הוה שקיל תרתי ובצע חדא אמר לקטו כתיב¹⁹².** [פי'] כי כתיב לחם משנה בלקיטה כתיב ובבציעה לא כתיב משנה, הילכך בעי למינקט תרתי דוגמא דלקיטה ובצע חדא ובהא סגי. **רב אמי ורב אסי כי מקלע להו ריפתא דעירובא מברכי עלה המוציא אמרי הואיל ואיתעביד ביה מצוה חדא נעביד ביה אחריתי.** פי' אי בפת ערובי חצרות לאו באותה שבת¹⁹³, ואי בפת ערובי תחומין אפילו לאותה שבת, ובנוסחי¹⁹⁴ דרבינו ז"ל כתיב אי מקלע להו ריפתא דעירובא בשבתא.
 
 footnotes:
 ¹⁹¹ וכ"מ באו"ז סי' קנג בשם ר"ח שכתב ואי נקיט תרתי ובצע אחדא או בצע אתרוייהו או אפילו בצע כולי שירותיה מינייהו עבד שפיר ע"כ, והיינו דבין אי עבד כר' אבא דבצע אתרוייהו בין אי עבד כר"כ דבצע אחדא בין אי עבד כר"ז דבצע אכל הככרות שהכין לסעודתו (כפי' הרשב"א בשם רה"ג) עבד שפיר, וע' ברשב"א שגורס לההיא דר' זירא מקמי דרב כהנא ופי' הסוגיא דר' אבא אמר דבצע אתרוייהו ור"ז בצע אכל הככרות שלפניו אבל ר"כ נקיט תרתי ובצע אחדא, אבל ברש"י שבת קיז, ב ובמאירי וטור סי' רעד משמע דר' אבא לא הצריך אלא שתהא ברכתו על שתי הככרות ור"כ מפרש לה דנקיט תרתי ובצע חדא. והנה יעו' בדעת זקנים לבעלי התוס' פר' בשלח שדנו אם צריך לחם משנה בסעודה ג' והדבר תלוי אם היה שלשה לחמים במן של שבת ואכלו לחם אחד בכל סעודה או שהיה ששה ואכלו שנים בכל סעודה יעו"ש (והוא פלוגתא במכילתא פר' ויסע בין סתמא דמכילתא פ"ב לר' יהושע שם פ"ה ופ"ו אם לחם משנה פירושו לחם כפול או לחם משונה ע"ש בנצי"ב וע' בטור סי' רצא ובב"י בשם שבה"ל שסוברים שהיה שלשה לחמים ולכן עיקר הדין דסגי בלחם שלם אחד לסעודה ג'), ומבואר דעתם דלחם משנה זכר לאכילת מן של שבת ולפ"ז להאומרים שהיה שלשה לחמים מוכרח כר"כ דנקט תרתי ובצע חדא שהרי לא אכלו שנים והיינו דקאמר ר"כ לקטו כתיב שלא אכלו שתים ולא משמע דר' אבא פליג שהיה ששה לחמים אלא כפרש"י ומאירי וטור דמברך הברכה על שנים, אמנם ברמ"א סי' רצא מובא דגם אם סועד סעודות נוספות צריך לחם משנה והיינו דתיקנו בציעה על לחם משנה בסעודת שבת זכר לנס דלחם משנה (ע"ש בפרישה) ור' אבא סובר דקיום הזכר במה דבוצע שניהם ור"כ סובר דכיון דלא כתיב אלא לקטו לחם משנה מתקיים הזכר במה שאוחז שתים בשעת ברכה דוגמא דלקיטת המן וכדפי' רבינו וכן פרש"י בשבת, ויראה תוספת ביאור בזה דאי"ז אך זכר לנס של שבת אלא לפמ"ש חז"ל אהא דכתיב ויברך אלהים את יום השביעי ברכו במן והיינו דירידת לחם משנה לצורך שבת מורה על הברכה שבשבת ומש"ה תיקנו לבצוע בסעודת שבת על לחם משנה להורות על הברכה שבשבת, ובזה מבואר דעת ר"ז לפי' רה"ג והרשב"א שבצע כל הככרות שלפניו וצ"ב דא"כ נתבטל הזכר ללחם משנה שהרי בוצע על יותר משתים אך לפ"ז א"ש דהענין להורות על הברכה שבשבת וא"כ אדרבה כל שמרבה יותר לחמים יש כאן תוספת וריבוי ברכה אלא שלכל הפחות צריך שתים.
@@ -30642,7 +30642,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40a:1)
 
 
-**אמר רב טול ברוך טול ברוך¹⁹⁵ לא צריך לברך.**פי' אם כך אמר [לאחר] ברכת המוציא קודם שיטעום אינו צריך לחזור ולברך המוציא דלא הוי הפסק דצורך ברכה [הוא]¹⁹⁶. **הבא מלח הבא ליפתן צריך לברך.** פי' דהא ודאי הוי הפסק. **ור' יוחנן אמר אפילו הבא מלח הבא ליפתן אין צריך לברך.**פי' דצורך אכילה הוא ולא הוי הפסק¹⁹⁷. **גביל לתורי גביל לתורי צריך לברך.**פי' דכי האי ודאי הוי הפסק דשיחה בטילה הוא לאמרה בין ברכת המוציא לאכילה. **ורב ששת אמר אפילו גביל לתורי לא הוי הפסק דאמר רב יהודה אמר שמואל אסור שיטעום קודם שיתן מאכל לבהמתו שנאמר ונתתי עשב בשדך לבהמתך והדר ואכלת ושבעת.**פי' הילכך הא נמי צורך אכילה הוא.
+**אמר רב טול ברוך טול ברוך¹⁹⁵ לא צריך לברך.** פי' אם כך אמר [לאחר] ברכת המוציא קודם שיטעום אינו צריך לחזור ולברך המוציא דלא הוי הפסק דצורך ברכה [הוא]¹⁹⁶. **הבא מלח הבא ליפתן צריך לברך.** פי' דהא ודאי הוי הפסק. **ור' יוחנן אמר אפילו הבא מלח הבא ליפתן אין צריך לברך.** פי' דצורך אכילה הוא ולא הוי הפסק¹⁹⁷. **גביל לתורי גביל לתורי צריך לברך.** פי' דכי האי ודאי הוי הפסק דשיחה בטילה הוא לאמרה בין ברכת המוציא לאכילה. **ורב ששת אמר אפילו גביל לתורי לא הוי הפסק דאמר רב יהודה אמר שמואל אסור שיטעום קודם שיתן מאכל לבהמתו שנאמר ונתתי עשב בשדך לבהמתך והדר ואכלת ושבעת.** פי' הילכך הא נמי צורך אכילה הוא.
 
 footnotes:
 ¹⁹⁵ כ"ה בגמ' אבל ברי"ף לפנינו טול כרוך. והנה רש"י פירש טול מפרוסת הברכה והר"מ פ"א ה"ח פירש טול ככר ותסעוד (ולשונו תנו לפלוני לאכול), וכתב הב"ח סי' קסז דתלוי בשני הגירסאות, ואינו מוכרח דגם לגי' טול ברוך יש לפרש טול ככר וברך עליו וגם לגי' טול כרוך יש לפרש טול ממה שבצעתי ואכול.
@@ -30655,7 +30655,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40a:2)
 
 
-**אמר רבה בר שמואל משום רבי חייא אין הבוצע רשאי לבצוע עד שיביאו מלח או ליפתן לפני כל אחד ואחד.**פי' דמקמי הכי לא חזו למיכל, ועד דחזו למיכל לא חזו לברוכי¹⁹⁸.**רבה בר שמואל איקלע לבי ריש גלותא אפיקו ליה ריפתא בצעה לאלתר אמרו ליה הדר ביה מר משמעתיה אמר להו לית דין צריך בשש.**כלומר אין זה צריך איחור שהפת כל כך יפה שאינה צריכה ליפתן¹⁹⁹.
+**אמר רבה בר שמואל משום רבי חייא אין הבוצע רשאי לבצוע עד שיביאו מלח או ליפתן לפני כל אחד ואחד.** פי' דמקמי הכי לא חזו למיכל, ועד דחזו למיכל לא חזו לברוכי¹⁹⁸. **רבה בר שמואל איקלע לבי ריש גלותא אפיקו ליה ריפתא בצעה לאלתר אמרו ליה הדר ביה מר משמעתיה אמר להו לית דין צריך בשש.** כלומר אין זה צריך איחור שהפת כל כך יפה שאינה צריכה ליפתן¹⁹⁹.
 
 footnotes:
 ¹⁹⁸ לכאורה הכונה שפת חריבה א"א לאכלה כלל וכל שאין אוכל ראוי לאכילה לפניו א"א לברך וכמ"ש הר"מ פ"ד ה"ו דבירך ואח"כ הביאו לו האוכל חוזר ומברך (הובא בהע' 126 ע"ש) ולא סגי במה דהבוצע יש לו מלח או לפתן דכל מי שיוצא בברכה צריך שיהא מוכן לפניו אוכל ראוי לאכילה. והנה מצינו מחלוקת בראשונים במי שהוציא אחרים בברכת הנהנין וטעם ואח"כ שחו השומעים לפני שטעמו אם הוא הפסק, דדעת הרוקח מובא בב"י סי' קסז דאינו הפסק ומדמי לה לקידוש שאחד טועם ויצאו כולם ובד"מ הוכיח כן ממש"כ באו"ז שאין השומעים צריכין לאכול מככר שלפני המברך וכמו בקידוש דסגי בטעימת אחד מהם וכונתו דאם היה הגדר שכל אחד כמברך בעצמו על אכילתו מהיכא תיתי להצריך לכולם לטעום מככר של מברך ובעל כרחך אין כאן אלא ברכת מברך וברכתו חלה על ככר שמברך עליו בלבד אלא שהועילה ברכתו לכולם לאכול מכחה וממילא הו"א דכולם צריכים לאכול מככר של מברך ולזה כתב האו"ז דאינו כן וכיון דאחד מהם אכל מככר שעליו חלה הברכה סגי בזה לכולהו וכמו בקידוש שאחד טועם ויצאו כולם וכיון שכן אף שהסיחו לפני שאכלו מככרם לא איכפת לן שהרי כבר חלה הברכה על ככר שלפני המברך, וכ"כ הריטב"א פ"ג הי"ח שאינו הפסק שכיון ששתה המברך מכוס שבירך עליו כאילו שתו כולם (ודעתו דצריך שיקבעו יחד וכשיטתו בפ"ה ה"ד וכרבינו מב, ב) וכ"כ ראבי"ה סי' קיב וסי' תקיא ומאירי פסחים קא, א ובהג"ה לברכות מהר"ם וכ"פ הרמ"א קסז ס"ו, (וכן מוכרח לכאורה לשי' שבה"ל סי' קסו שהביא ב"י סי' רו דשהה יותר מכד"ד בין ברכה לאכילה חוזר ומברך וכן דעת רבינו בשהה כדי לגמור כל הברכה כמ"ש בהע' 126 ויש לדחות דכיון דמוכרחים להמתין עד שיקבלו אינו הפסק), אבל הב"י שם בסי' קסז השיג דלא עדיף שומע מבירך בעצמו שאסור לו להפסיק לפני אכילתו והיינו דהגדר שכל אחד כמברך בעצמו וחלה הברכה לכל אחד על מה שאוכל ובמג"א הביא שכ"כ תוס' פסחים שם (וע"ש שהביא כן גם מרא"ש ומרדכי שם ובבהגר"א כתב דלא מוכח מידי אך ברא"ש שם ר"ס ג משמע כמג"א), ולכאורה מדברי רבינו מבואר כדעת הב"י דאילו להרמ"א שהברכה חלה על מה שלפני המברך והשאר יכולים לשוח לפני אכילתם הרי כיון שיש מלח או לפתן לפני המברך שפיר חזי לברוכי והשומעים יכולים להביא המלח אח"כ וע"כ כל אחד כמברך בעצמו וצריך שיהא אוכל לפניו, ואין לדחות לפמ"ש רבינו מג, א וריטב"א שם הט"ז דצריך שיהא שומע ראוי לשתות בשעת ברכה, דהתם כיון שאין בית הבליעה פנוי אין ראוי לשתות גם מכוס שלפני מברך, משא"כ הכא דראוי לאכול מככר שלפני מברך ואפ"ה סובר רבינו דלא חזי לברוכי מבואר מזה לכאורה כדרך הב"י, ועיין בדברי רבינו לקמן מז, א ובמש"כ שם. שו"ר לאח"ז בריטב"א פסחים ז, ב שכתב בשם רבינו כהרמ"א וצ"ע. וע"ע בב"י סי' רו בשם הראב"ד דמשמע ג"כ דברכת מברך חלה עבור כולם ולא שכל אחד כמברך בעצמו אלא שבדבריו נראה דהברכה חלה גם על מה שלפני היוצאים וכן נראה דעת מהרי"ל בתשו' סי' צב הובא בב"י סי' רו ובד"מ ורמ"א סי' רט וכן ביאר בפרישה שם בסי' רו ועיין מג"א ס"ס ריג וביאה"ל סי' קסז ס"ו ד"ה אבל. (וע"ש בראבי"ה הנ"ל שכתב דאחר שטעם המברך אין לחוש להפסק שהרי יצאו כולם בטעימתו אע"פ שחיבוב מצוה הוא שיטעמו כולם מפרוסת הברכה שהרי צריך להביא מלח ולפתן לפני כאו"א שיהנו כולם מפרוסת הבציעה, ועיין במג"א הנ"ל. ועיין בה"ג בפ"ז שכתב אין הבוצע רשאי לבצוע עד שיביאו מלח או לפתן לפני כאו"א דלא לישתעי ביני וביני, ומשמע כב"י ומג"א). ועיין ברא"ש חולין פ"ו ססי' ד שכתב דכיסה ושחט וכיסה יוצא בברכה אחת אף שאין כאן דם דשחיטה שניה בשעת כיסוי הראשון כיון דדעתו לשחוט ולכסות דלא גרע מאחד שמברך לכמה בנ"א ע"ש, ומבואר דאין הגדר דכ"א כמברך בעצמו אלא דברכה אחת מהני לכולהו אף דכל אחד עושה מעשה בפ"ע כיון דהברכה נעשית על דעת כולם.
@@ -30679,7 +30679,7 @@ footnotes:
 
 
 [רי"ף כח, ב]
-**מתני'. בירך על פירות האילן בורא פרי האדמה יצא.**פי' פרישנא בגמרא משום דעיקר ארעא²⁰¹ וכלהו פירות האדמה נינהו, ורבי יהודה הוא דסבירא ליה הכי לענין בכורים דארעא הוא עיקר²⁰². **ועל פירות הארץ בורא פרי העץ לא יצא.**דפירות האדמה ודאי לאו בכלל פרי העץ. **ועל כולן אם אמר שהכל יצא.**פי' שהרי הכל נכלל בברכה זו.**ועל דבר שאין גידולו מן הארץ אומר שהכל [על החומץ ועל הנובלות ועל הגובאי אומר שהכל] ורבי יהודה אומר כל שהוא מין קללה אין מברכין עליו.**
+**מתני'. בירך על פירות האילן בורא פרי האדמה יצא.** פי' פרישנא בגמרא משום דעיקר ארעא²⁰¹ וכלהו פירות האדמה נינהו, ורבי יהודה הוא דסבירא ליה הכי לענין בכורים דארעא הוא עיקר²⁰². **ועל פירות הארץ בורא פרי העץ לא יצא.** דפירות האדמה ודאי לאו בכלל פרי העץ. **ועל כולן אם אמר שהכל יצא.** פי' שהרי הכל נכלל בברכה זו. **ועל דבר שאין גידולו מן הארץ אומר שהכל [על החומץ ועל הנובלות ועל הגובאי אומר שהכל] ורבי יהודה אומר כל שהוא מין קללה אין מברכין עליו.**
 
 footnotes:
 ²⁰¹ לפנינו דעיקר אילן ארעא, והמכוון אחד שהקרקע היא המצמיחה ע"י האילן והו"ל פירות האדמה.
@@ -30708,7 +30708,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:1)
 
 
-פיסקא. **ועל כולן אם אמר שהכל יצא. איתמר רב הונא אמר חוץ מן הפת ומן היין ורבי יוחנן [אמר] אפילו פת ויין והילכתא כרבי יוחנן.**פי' וכיון דכן דשמעינן דיוצא הוא במברך על היין ברכה אחרת, (ו)שמעינן מינה דהוא הדין במברך עליו בורא פרי העץ²⁰⁷, ומינה דהוא הדין נמי במברך עליו בורא פרי האדמה, שהרי בברכתו המיוחדת לו מזכיר בה לשון פרי דאמר בורא פרי הגפן, וכיון דכן הוא הדין לבורא פרי האדמה דארעא עיקר והכל בכלל²⁰⁸, אבל לענין פת מסתברא דלא, דלחם כתיב בתורה²⁰⁹, וכן כל שברכתו בורא מיני מזונות מסתברא דלא נפיק בברכה דאית ביה לישנא דפירי²¹⁰.
+פיסקא. **ועל כולן אם אמר שהכל יצא. איתמר רב הונא אמר חוץ מן הפת ומן היין ורבי יוחנן [אמר] אפילו פת ויין והילכתא כרבי יוחנן.** פי' וכיון דכן דשמעינן דיוצא הוא במברך על היין ברכה אחרת, (ו)שמעינן מינה דהוא הדין במברך עליו בורא פרי העץ²⁰⁷, ומינה דהוא הדין נמי במברך עליו בורא פרי האדמה, שהרי בברכתו המיוחדת לו מזכיר בה לשון פרי דאמר בורא פרי הגפן, וכיון דכן הוא הדין לבורא פרי האדמה דארעא עיקר והכל בכלל²⁰⁸, אבל לענין פת מסתברא דלא, דלחם כתיב בתורה²⁰⁹, וכן כל שברכתו בורא מיני מזונות מסתברא דלא נפיק בברכה דאית ביה לישנא דפירי²¹⁰.
 
 footnotes:
 ²⁰⁷ פי' שהרי בעצם יין חשוב פרי מדמברכינן עליה בפה"ג, וביין חי איכא מד"א לקמן נ, ב דמברך בפה"ע, וכ"כ הראשונים לח, א דיין חשוב פרי, וממילא כמו דיוצא בשהכל אף שאין זה ברכתו הפרטית הוא הדין דיוצא בבפה"ע, וכ"כ הריטב"א פ"ב הי"ד, אך בתוס' לעיל יב, א ד"ה לא לאתויי משמע דבירך בפה"ע איין לא יצא, וכ"מ קצת בתה"ד סי' ל הובא בב"י ס"ס רח ע"ש בביאה"ל סי"ח ד"ה מספק. והאחרונים נחלקו בזה יעו' מ"ב רח סק"ע ובשעה"צ שהביא הדעות בזה והביא שם דברי רבינו. ושיטת תוס' צ"ב מאי שנא בפה"ע משהכל, ולכאו' י"ל בדעתם דהא דיוצא במברך בפה"א אפה"ע משום דעכ"פ אמר אמת, ואין זה מועיל אלא בפירות העץ שלא חייבו בהם ברכה מיוחדת מצד דחשיבי טפי מפה"א אלא דרצו לפרט בברכות כל סוג ואין זה לעיכובא אלא כל שבירך ברכה נכונה יצא, אבל ביין שחייבו בו ברכה מיוחדת מפני חשיבותו אינו יוצא במה שעכ"פ בירך אחת מהברכות ואמר אמת דיש לו ברכה מיוחדת, אבל שהכל מהני מדין ברכה כללית שהיא ברכה בכל דבר שנתקנה על הכל ואף בפת ויין, (ועיין טור סי' רח בשם הרא"ש דבירך בפה"ג על ענבים יצא מידי דהוה אמברך בפה"א על פה"ע, ומבואר דאין הטעם משום דבפה"א הוא ברכה כללית ולא תיקנו פרטית דבפה"ע אלא לכתחלה, אלא הטעם דכיון שאין הברכה שקר יוצא בזה, ומדלא הביא משהכל ש"מ דשהכל דין אחר הוא דתיקנו שמועיל לכל דבר, וכן לשון תוס' הרא"ש לז, א ד"ה הכוסס, וע' מג"א רו סק"א ואבה"ע וש"א שם), אכן אכתי צ"ע דלכאו' מסוגיית הגמ' נראה דהא דיוצא בשהכל אפת ויין לאו משום שתיקנוה כברכה לכל דבר אלא דמשנה ממטבע חכמים יצא ואין המטבע בכל זה לעיכובא ולפ"ז הדר צ"ב למה אינו יוצא בבפה"ע, ויש ליישב, ובאופן אחר י"ל בזה דמתוך חשיבות היין קבעוהו חכמים כסוג בפ"ע ויצא משם פה"ע לשם פה"ג והמברך עליו בפה"ע כאילו לא אמר דבר נכון (מעין מש"כ רבינו לגבי לחם), אבל רבינו סובר דמתוך חשיבותו ייחדו לו ברכה מיוחדת כמו שייחדו לפירות העץ מכלל פירות האדמה, וכמו דיוצא בבפה"א אפרי העץ ה"ה דיוצא בבפה"ע ובפה"א איין.
@@ -30722,7 +30722,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:2)
 
 
-**אמר רב כל ברכה שאין בה הזכרת השם אינה ברכה ורבי יוחנן אמר כל ברכה שאין בה מלכות²¹¹ אינה ברכה וקיימא לן כרבי יוחנן דאמר בעינן מלכות והזכרת השם.**פי' דרבי יוחנן מודה הוא לרב אלא שמוסיף²¹².
+**אמר רב כל ברכה שאין בה הזכרת השם אינה ברכה ורבי יוחנן אמר כל ברכה שאין בה מלכות²¹¹ אינה ברכה וקיימא לן כרבי יוחנן דאמר בעינן מלכות והזכרת השם.** פי' דרבי יוחנן מודה הוא לרב אלא שמוסיף²¹².
 
 footnotes:
 ²¹¹ לפנינו ברי"ף והזכרת השם.
@@ -30760,7 +30760,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:5)
 
 
-פיסקא. **ועל דבר שאין גידולו מן הארץ אומר שהכל. תנו רבנן על דבר שאין גידולו מן הארץ כגון בשר בהמה וחיה ועופות ודגים אומר שהכל על הפת שעיפשה ועל היין שהקרים ועל התבשיל שעברה צורתו אומר שהכל על החלב ועל הגבינה ועל הביצים אומר שהכל על החומץ ועל הנובלות ועל הגובאי**פי' חגבים טהורים **אומר שהכל רבי יהודה אומר כל שהוא מין קללה אין מברכין עליו על המלח ועל הזמית ועל כמהין ופטריות**פי' בוליט בלעז **אומר שהכל.**פי' והאי דלא ערבינהו ותננהו משום דכלהו ענינים חלוקים ונקיט לכל חד באפי נפשיה, אי נמי אפשר דהכי שמעינהו תנא חדא חדא ובתר הכי סדרינהו כדשמעינהו. ופרישנא בגמ' מאי נובלות בושלי כומרא, פי' תמרים שרופי חמה²¹⁹.
+פיסקא. **ועל דבר שאין גידולו מן הארץ אומר שהכל. תנו רבנן על דבר שאין גידולו מן הארץ כגון בשר בהמה וחיה ועופות ודגים אומר שהכל על הפת שעיפשה ועל היין שהקרים ועל התבשיל שעברה צורתו אומר שהכל על החלב ועל הגבינה ועל הביצים אומר שהכל על החומץ ועל הנובלות ועל הגובאי** פי' חגבים טהורים **אומר שהכל רבי יהודה אומר כל שהוא מין קללה אין מברכין עליו על המלח ועל הזמית ועל כמהין ופטריות** פי' בוליט בלעז **אומר שהכל.** פי' והאי דלא ערבינהו ותננהו משום דכלהו ענינים חלוקים ונקיט לכל חד באפי נפשיה, אי נמי אפשר דהכי שמעינהו תנא חדא חדא ובתר הכי סדרינהו כדשמעינהו. ופרישנא בגמ' מאי נובלות בושלי כומרא, פי' תמרים שרופי חמה²¹⁹.
 
 footnotes:
 ²¹⁹ פי' שנשרפו ע"י החמה ונתייבשו ונצטמקו שנשתנו לקלקול וכ"פ רש"י (ועיין בר"ש רפ"א דדמאי), ובמג"א רב סקכ"א ביאר דדמו לשלקות שנשתנו בשליקתם לגריעותא, וצ"ע דבשלמא לרש"י לח, ב ד"ה ואני בנשתנו לגריעותא לכו"ע מברך שהכל אבל לרבינו שם איכא מד"א דאף בנשתנו לגריעותא מברך בפה"א, וצ"ל דהתם נפגם קצת משא"כ הכא נתקלקלו בחמה ודמו לפת שעיפשה ויין שהקרים. והר"ח מובא בראשונים מפרש בנובלות שהם תמרים שנופלים מן האילן לפני בישולם ואינם ראויין לאכילה כלל ונותנים אותם בכומר להתבשל, והטור סי' רד כתב שהוא מין תמרים שאין מתבשלים על האילן ובישלום במחצלאות והיינו כיון שהם מין כזה שאין מתבשל על האילן אין להם חשיבות פירות האילן לענין ברכה אלא חשיבי כדבר שאין גידולו מן הארץ. אבל הר"מ בפיה"מ ובפ"ח ה"ח מפרש שהם פירות פגין והיינו דמתני' מיירי לפני שנתנם בכומר שאף ששייך קצת לאכלם כיון שלא נתבשלו אינם פרי וכמ"ש הר"מ בפ"ב מעשר ה"ג שבוסר אינו פרי וכן דעת הגר"א סי' רב ס"ב וכ"ה בתר"י ובשבה"ל סי' קס בשם הגאונים ובהל' ברכות להריטב"א פ"א הי"ד, ואף פרי האדמה לא חשיבי דאכתי אין כאן פרי ודבר הנאכל, אבל תוס' לו, ב והרשב"א והרא"ש והטור סי' רב כתבו דבוסר מברך בפה"ע וכמבואר בגמ' לו, ב דחשיב פרי לגבי ערלה, ולענין מעשר אף דחשיב פרי ילפינן שאין חשוב להתחייב במעשר לפני שנתבשל, ואף קודם שהוא פרי סברי תוס' ודעימייהו דמברך עכ"פ בפה"א, ולשיטתם מפרשים כאן שהם מין תמרים שאין מתבשל על האילן ומש"ה מברך שהכל וכמ"ש, ולדעת הר"מ שאינו פרי עד שיתבשל, אף דאסור בערלה ורבעי כמ"ש בספ"ט ממע"ש, התם לא בעי שם פרי רק שזה הדבר הנאכל לבסוף (למעט סמדר שהוא גוף העץ כמ"ש הר"מ בפ"ה נזירות ה"ב), אבל בברכה ומעשר בעינן פרי, ועיין ש"ך יו"ד סי' רצד. ובפירושי ר"ח כתב הטעם דכיון שאינו פרי גמור מברך שהכל ומשמע כהר"מ דמיירי הכא לפני שנתנם בכומר ואף שכתב שאין ראויים לאכילה כלל צ"ל שאין ראויים לאכילה רגילה או י"ל כונתו כהטור שאינו פרי ממש כיון שאכילתו ובישולו אינו ע"י אילן, ועיין בביאה"ל סי' רב ס"ט, וברש"י ביצה מ, ב. וע' בהע' 110 מש"כ לדון מצד דינא דקרא חייא. (ובערובין כח, ב מבואר דשחת מברך שהכל דלא גמר פרי, וכתב מג"א רד סק"ז דה"ה לכל פה"א שלא נגמר דהיינו שלא הביא שליש, ולדעת תוס' צ"ע, חדא דבפה"ע משיוציא חשיב פרי ומברך בפה"ע ואילו הכא תליא בהבאת שליש, ועוד דפה"ע גם לפני שיוציא מברך בפה"א והרי דלברך בפה"א ל"צ אלא גדל מן האדמה וא"כ למה בפה"א קודם הבאת שליש מברך שהכל וע"ש במג"א ולעיל הע' 40, ונראה לפי המבואר מדברי רבינו לו, א בסוגיא דקורא דפרי העץ הוא דבר חשוב לעצמו משא"כ פה"א הוי דבר הגדל באדמה בעלמא שנאכל, וע"ע בהע' 38 גבי עלי צלף ובהע' 40, ולכן פה"ע משיוציא הו"ל פרי משא"כ פה"א כל זמן שלא הגיע לכלל אכילתו לא חשיב ומברך שהכל, והא דפה"ע לפני שיוציא מברך בפה"א היינו משום דהגיע לכלל אכילתו דאחר שיוציא הו"ל דבר אחר משא"כ פה"א קודם שהביא שליש לא הגיע לכלל אכילתו ומברך שהכל. ועיין נחל"ד לו, ב בעיקר דינא דהמג"א).
@@ -30771,7 +30771,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/40b:6)
 
 
-**מתני'. היו לפניו מינין הרבה רבי יהודה אומר אם יש ביניהן ממין שבעה עליו הוא מברך וחכמים אומרים מברך על איזה מהן שירצה.**פי' כי פליגי רבנן ורבי יהודה דוקא כשדעתו לאכול מכולם, הא לאו הכי אין אומרין לו לאדם לאכול מה שאין בדעתו כדי שיברך²²⁰.
+**מתני'. היו לפניו מינין הרבה רבי יהודה אומר אם יש ביניהן ממין שבעה עליו הוא מברך וחכמים אומרים מברך על איזה מהן שירצה.** פי' כי פליגי רבנן ורבי יהודה דוקא כשדעתו לאכול מכולם, הא לאו הכי אין אומרין לו לאדם לאכול מה שאין בדעתו כדי שיברך²²⁰.
 
 footnotes:
 ²²⁰ וכ"כ רבינו לעיל לט, ב ע"ש בהע'.
@@ -30785,7 +30785,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41a:1)
 
 
-**אמר עולא מחלוקת כשברכותיהן שוות כגון אתרוג וזית דרבי יהודה סבר מין שבעה עדיף ורבנן סברי חביב עדיף.**פי' כיון דחדא ברכה היא חביב עליה עדיף לברוכי עליה וליפטרו אידך. **אבל אין ברכותיהן שוות.**דזה פרי האדמה וזה פרי העץ.**דברי הכל מברך על זה וחוזר ומברך על זה.**פי' אבל לעיל דברכותיהן שוות אינו מברך על זה וחוזר ומברך על זה אלא מברך על האחד וחבירו פטור. כתב רבינו ז"ל **ואיזה שירצה יקדים.**ולא נהיר דהוה ליה למימר הכי בהדיא דברי הכל מברך על איזה מהן שירצה²²¹, אלא הכי פירושה וחשוב בברכות עדיף כגון פרי האדמה ובורא פרי העץ בורא פרי העץ עדיף, בורא פרי האדמה ושהכל בורא פרי האדמה עדיף, דכל שמיוחד בברכתו הוא חשוב יותר²²². ואף על גב דאמרינן במתניתין [מ, א] דאם בירך בפירות האילן בורא פרי האדמה יצא, ואם איתא הוה ליה לאקדומי בורא פרי האדמה כי היכי דליפטרו אידך כדי שלא לרבות בברכות²²³, ואף על גב דבורא פרי העץ עדיף ומשום הכי מקדים ליה, הוה ליה למימר בורא פרי האדמה כדי שלא להרבות בברכות כדקיימא לן דאסור לרבות בברכות בחנם כדמוכח ביומא [ע, א] ובסוטה [מא, א]²²⁴, איכא למימר דכי אמרינן דאם בירך על פירות האילן בורא פרי האדמה יצא הני מילי כשמתכוין לצאת באותה ברכה אבל ודאי עיקר מצותו לצאת בכל אחד בברכתו הראויה לו²²⁵.
+**אמר עולא מחלוקת כשברכותיהן שוות כגון אתרוג וזית דרבי יהודה סבר מין שבעה עדיף ורבנן סברי חביב עדיף.** פי' כיון דחדא ברכה היא חביב עליה עדיף לברוכי עליה וליפטרו אידך. **אבל אין ברכותיהן שוות.** דזה פרי האדמה וזה פרי העץ. **דברי הכל מברך על זה וחוזר ומברך על זה.** פי' אבל לעיל דברכותיהן שוות אינו מברך על זה וחוזר ומברך על זה אלא מברך על האחד וחבירו פטור. כתב רבינו ז"ל **ואיזה שירצה יקדים.** ולא נהיר דהוה ליה למימר הכי בהדיא דברי הכל מברך על איזה מהן שירצה²²¹, אלא הכי פירושה וחשוב בברכות עדיף כגון פרי האדמה ובורא פרי העץ בורא פרי העץ עדיף, בורא פרי האדמה ושהכל בורא פרי האדמה עדיף, דכל שמיוחד בברכתו הוא חשוב יותר²²². ואף על גב דאמרינן במתניתין [מ, א] דאם בירך בפירות האילן בורא פרי האדמה יצא, ואם איתא הוה ליה לאקדומי בורא פרי האדמה כי היכי דליפטרו אידך כדי שלא לרבות בברכות²²³, ואף על גב דבורא פרי העץ עדיף ומשום הכי מקדים ליה, הוה ליה למימר בורא פרי האדמה כדי שלא להרבות בברכות כדקיימא לן דאסור לרבות בברכות בחנם כדמוכח ביומא [ע, א] ובסוטה [מא, א]²²⁴, איכא למימר דכי אמרינן דאם בירך על פירות האילן בורא פרי האדמה יצא הני מילי כשמתכוין לצאת באותה ברכה אבל ודאי עיקר מצותו לצאת בכל אחד בברכתו הראויה לו²²⁵.
 
 footnotes:
 ²²¹ צ"ע דהך לישנא הוה משמע דגם באין ברכותיהן שוות מברך אחד מינייהו בלבד אלא דהכא לכו"ע מברך אחביב, ועיקר כונת עולא לומר שלא נחלקו אלא כשמברך ברכה אחת על מה מברך אותה ברכה אבל בפה"ע ופה"א מברך גם על זה וגם על זה ואין שייך לפלוגתייהו. (וע' ברא"ש).
@@ -30811,7 +30811,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41a:3)
 
 
-**אמר רב יוסף ואיתימא רבי יצחק כל הקודם בפסוק זה הוא קודם לברכה ארץ חטה ושעורה וגפן ותאנה ורמון ארץ זית שמן ודבש.**פי' בדליכא חד מינייהו חביב עליה טפי מאידך דאילו חד מינייהו חביב עליה הא אמרינן לעיל דלעולם בברכותיהן שוות חביב עדיף²²⁷.
+**אמר רב יוסף ואיתימא רבי יצחק כל הקודם בפסוק זה הוא קודם לברכה ארץ חטה ושעורה וגפן ותאנה ורמון ארץ זית שמן ודבש.** פי' בדליכא חד מינייהו חביב עליה טפי מאידך דאילו חד מינייהו חביב עליה הא אמרינן לעיל דלעולם בברכותיהן שוות חביב עדיף²²⁷.
 
 footnotes:
 ²²⁷ לרבינו שפסק כחכמים, וכ"ה בר"מ שם, אבל להפוסקים כר"י מקדים הקודם בפסוק אף כשהשני חביב יותר.
@@ -30825,7 +30825,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:1)
 
 
-**רב חסדא ורב המנונא הוו יתבי בסעודתא אייתו לקמיהו תמרי ורמוני שקל רב המנונא ובירך אתמרי ברישא אמר ליה לא סבר לה מר להא דאמר רב יוסף ואיתימא רבי יצחק כל הקודם בפסוק זה הוא קודם לברכה אמר ליה זה שני לארץ**דכתיב ארץ זית שמן ודבש ודרשינן דבש זה תמרים**וזה חמישי לארץ.**פי' ורב חסדא לאפוקיה מיניה הוא דבעיא אי משום חביבותא או משום טעמא אחרינא²²⁸. **אמר ליה מאן יהיב לן נגרי דפרזלא ונשמעינך.**
+**רב חסדא ורב המנונא הוו יתבי בסעודתא אייתו לקמיהו תמרי ורמוני שקל רב המנונא ובירך אתמרי ברישא אמר ליה לא סבר לה מר להא דאמר רב יוסף ואיתימא רבי יצחק כל הקודם בפסוק זה הוא קודם לברכה אמר ליה זה שני לארץ** דכתיב ארץ זית שמן ודבש ודרשינן דבש זה תמרים **וזה חמישי לארץ.** פי' ורב חסדא לאפוקיה מיניה הוא דבעיא אי משום חביבותא או משום טעמא אחרינא²²⁸. **אמר ליה מאן יהיב לן נגרי דפרזלא ונשמעינך.**
 
 footnotes:
 ²²⁸ פי' לרבינו דפסק כרבנן קשיא מאי קאמר ליה ולא סבר מר וכו' דילמא חביבי ליה תמרי טפי ותי' רבינו דרב חסדא רצה לברר אם זה מחמת שהתמרים חביבים לו יותר או מחמת שאין סובר לדרב יוסף.
@@ -30837,7 +30837,7 @@ footnotes:
 
 
 [רי"ף כט, א]
-**איתמר הביאו לפניהם תאנים וענבים בתוך הסעודה אמר רב הונא טעונין ברכה לפניהם ואין טעונין ברכה לאחריהם.**פי' בשבאו שלא מחמת הסעודה, דאי מחמת הסעודה אפילו לפניהם אין טעונין ברכה²²⁹, ומכל מקום לענין ברכה לאחריהם כיון דבאו בתוך הסעודה הרי הם בכלל הסעודה²³⁰. **וכן אמר רב נחמן.**
+**איתמר הביאו לפניהם תאנים וענבים בתוך הסעודה אמר רב הונא טעונין ברכה לפניהם ואין טעונין ברכה לאחריהם.** פי' בשבאו שלא מחמת הסעודה, דאי מחמת הסעודה אפילו לפניהם אין טעונין ברכה²²⁹, ומכל מקום לענין ברכה לאחריהם כיון דבאו בתוך הסעודה הרי הם בכלל הסעודה²³⁰. **וכן אמר רב נחמן.**
 
 footnotes:
 ²²⁹ וכדאמר רב פפא לקמן ע"ש בדברי רבינו.
@@ -30869,7 +30869,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:4)
 
 
-**ופליגא דרבי חייא דאמר רבי חייא פת פוטרת כל מיני מאכל ויין פוטר כל מיני משקה.**פי' פת פוטרת כל מיני מאכל כשבאין בתוך הסעודה²⁴¹ ואפילו שלא מחמת הסעודה, ויין פוטר כל מיני משקה, אי יין שבתוך הסעודה משקין נמי שבתוך הסעודה²⁴², אי יין שלאחר הסעודה משקין נמי שלאחר הסעודה.
+**ופליגא דרבי חייא דאמר רבי חייא פת פוטרת כל מיני מאכל ויין פוטר כל מיני משקה.** פי' פת פוטרת כל מיני מאכל כשבאין בתוך הסעודה²⁴¹ ואפילו שלא מחמת הסעודה, ויין פוטר כל מיני משקה, אי יין שבתוך הסעודה משקין נמי שבתוך הסעודה²⁴², אי יין שלאחר הסעודה משקין נמי שלאחר הסעודה.
 
 footnotes:
 ²⁴¹ דאילו לאחר הסעודה הא מוכח במתני' מב, א דאין פת פוטרת לפרפרת, וכ"ה בירושלמי פ"ו ה"ה בשם ר' חייא דפהב"ב לאחר הסעודה מברך לפניה ולאחריה, וה"ה הא דיין פוטר כל מיני משקין לפניהם ולאחריהם היינו בתוך שתיית היין, וע' מג"א סי' רח סקכ"ד שמבואר כן, (ואף להשל"ה שהביא שם וכ"פ במ"ב נראה דחשיב חד קביעות של שתיה אף דמהיין שבאותה שתיה הסיח דעתו וכ"ה לשון השל"ה דשתה המשקין תוך סעודת היין כיון דקבע על היין ע"ש, ועמ"ש בהע' 271), וע' מג"א קעד סקי"ד שכתב ואם יש לו כוס וכו' דמשמע דברכה אחרונה דיין פוטרת בנ"ר דמשקין ששתה לפניו והוא תמוה ובמ"ב סקל"ז הוקשה לו ד"ז כנראה וכתב כוס שכר ע"ש אך בסתימת דברי מג"א נראה דמיירי ביין וצ"ע.
@@ -30881,7 +30881,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:5)
 
 
-**אמר רב פפא הלכתא דברים הבאים בתוך הסעודה מחמת סעודה אין טעונין ברכה לא לפניהם ולא לאחריהם, בתוך הסעודה ושלא מחמת הסעודה טעונין ברכה לפניהם ואין טעונין לאחריהם, לאחר הסעודה**כלומר קודם ברכת המזון **טעונין ברכה בין לפניהם בין לאחריהם.**פי' רב פפא לא איירי במידי דאתי ללפת בו את הפת, ומשנה שלימה שנינו [להלן מד, א] דכל שהוא עיקר ועמו טפלה מברך על העיקר ופוטר הטפלה²⁴³. ולא איירי נמי במידי דמזון, כלומר המיוחדים למזון, כגון פת הבאה בכסנין ודיסא וחביץ קדירה וכן בשר גבינה ביצים ודגים וכל כיוצא בהם, [ד]הנהו לא מיבעיא בתוך הסעודה ומחמת הסעודה, אלא אפילו שלא מחמת הסעודה פטורין כשהן באין בתוך סעודה כדמוכח במאי דפרישנא בגמרא²⁴⁴.
+**אמר רב פפא הלכתא דברים הבאים בתוך הסעודה מחמת סעודה אין טעונין ברכה לא לפניהם ולא לאחריהם, בתוך הסעודה ושלא מחמת הסעודה טעונין ברכה לפניהם ואין טעונין לאחריהם, לאחר הסעודה** כלומר קודם ברכת המזון **טעונין ברכה בין לפניהם בין לאחריהם.** פי' רב פפא לא איירי במידי דאתי ללפת בו את הפת, ומשנה שלימה שנינו [להלן מד, א] דכל שהוא עיקר ועמו טפלה מברך על העיקר ופוטר הטפלה²⁴³. ולא איירי נמי במידי דמזון, כלומר המיוחדים למזון, כגון פת הבאה בכסנין ודיסא וחביץ קדירה וכן בשר גבינה ביצים ודגים וכל כיוצא בהם, [ד]הנהו לא מיבעיא בתוך הסעודה ומחמת הסעודה, אלא אפילו שלא מחמת הסעודה פטורין כשהן באין בתוך סעודה כדמוכח במאי דפרישנא בגמרא²⁴⁴.
 
 footnotes:
 ²⁴³ הרבה ראשונים פירשוהו בלפתן, יעו' רש"י ובה"ג ואשכול הל' סעודה בשם רה"ג ואו"ז סי' קנד בשם ר"ח וכ"ה בבעה"מ ורי"ד וריא"ז וראבי"ה ורשב"א והשלמה ותר"י ועו"ר (וע"ש באו"ז ובמהר"ח או"ז סי' סח בארוכה בגדר לפתן), וע' בעה"מ דקמ"ל דפטור אף שלא היו לפניו ולא היתה דעתו עליהם בשעת המוציא כיון דטפלים לא בעו ברכה והיינו דקאמר הבאים בתוך הסעודה שהגיעו לאחר שבירך המוציא (ועיין ב"י סוף סי' קעז ומג"א ריב סק"ב) והרשב"א כתב דקמ"ל דלא בטלה דעתו כשמלפת בפירות (וכדס"ל באמת לקצת מפרשים כמובא ברשב"א ואו"ז ועו"ר) וע"ע בתר"י, אבל תוס' ותורי"ח והרא"ש ועו"ר בשם ר"י כתבו דלפתן מתני' היא ור"פ מיירי בשנאכל מחמת סעודה דהיינו שרגיל לבוא לעיקר סעודה כשאוכלים פת אף כשאין מלפת בו הפת (מיהו הם פי' כן גם בכונת בה"ג ור"ח) וכ"ה בראב"ד בהשגות על בעה"מ ע"ש וכן משמע בר"מ פ"ד ה"ו והי"א (דאל"כ כפל בהי"א מש"כ בה"ו) ובתשובותיו בלאו סי' ריג.
@@ -30931,7 +30931,7 @@ footnotes:
 
 
 [רי"ף כט, ב]
-**שאלו את בן זומא מפני מה אמרו דברים הבאים בתוך סעודה מחמת סעודה אין טעונין ברכה לא לפניהם ולא לאחריהם אמר להם הואיל ופת פוטרתן.**פי' לאו מדין טפלה דלא חשיב ולא מיקרי טפלה כלל אלא בשנאכל עמו, כגון דברים הבאים ללפת הפת, הא כל היכא דלאו הכי לא מיקרי טפלה²⁵², אלא הכי קאמר הואיל ופת פוטרתן, דפת עיקר סעודה, ופת חשיב וכדאי לפטור את כולן בשבאין מחמת סעודה, לפי שהוא עיקר סעודה לכל אדם לכל דברים הבאים אחריו מחמת סעודה²⁵³.
+**שאלו את בן זומא מפני מה אמרו דברים הבאים בתוך סעודה מחמת סעודה אין טעונין ברכה לא לפניהם ולא לאחריהם אמר להם הואיל ופת פוטרתן.** פי' לאו מדין טפלה דלא חשיב ולא מיקרי טפלה כלל אלא בשנאכל עמו, כגון דברים הבאים ללפת הפת, הא כל היכא דלאו הכי לא מיקרי טפלה²⁵², אלא הכי קאמר הואיל ופת פוטרתן, דפת עיקר סעודה, ופת חשיב וכדאי לפטור את כולן בשבאין מחמת סעודה, לפי שהוא עיקר סעודה לכל אדם לכל דברים הבאים אחריו מחמת סעודה²⁵³.
 
 footnotes:
 ²⁵² יעוין ברא"ש סי' כו שהביא פרש"י דדיסא אין נפטרת ע"י הפת והק' בשם הר"ר יוסף מהגמ' מא, א דמברך על הצנון ופוטר הזית דצנון עיקר כ"ש הכא דפת עיקר ומשמע בגמ' דאכל הזית לאחר שאכל הצנון והכא נמי אף דאינו אוכל הדיסא עם הפת תפטר על ידה עכ"ד, (ועיין ב"י סי' ריב בשם תה"ד שדן לפ"ז באכל טפל לפני העיקר), ולכאורה רבינו חולק וסובר דאין טפלה אלא בשנאכל יחד עם העיקר, ועיין רשב"א ד"ה הביאו שנסתפק בזה יעו"ש, אכן באמת נראה דאין הכרח ללמוד מדברי רבינו דלעולם צריך לאכול טפלה עם העיקר לתת לו תורת טפלה, אלא דכאן כל שאינו מלפת אינו טפלה כלל דנאכל להנאת עצמו, וזהו גם דעת רש"י, אבל הרא"ש פשיטא ליה דנטפל דהא בא לעיקר סעודה ואין לך מחמ"ס גדול מזה, אלא שדן אם צריך לאכול טפל עם העיקר להיפטר על ידו, וע"ז הביא ראיה מזית וצנון. (ועיין בחזו"א סי' כז שכתב ללמוד מדברי הרא"ש דגם אם סילק ידו מן הפת כל שלא סילק ידו משאר דברים הסועדים אכתי נטפל הכל לפת דהא בצנון וזית פטור על הזית גם אם סילק ידו מן הצנון, אכן נראה דהתם הזית בא מחמת הצנון ממש ולא עבור עצמו ולכן הוא טפל גם אחר אכילת הצנון אבל כאן הדיסא באה להנאת עצמה אלא דהפת חשיבא עיקר סעודה ושאר הסעודה טפל ומצטרף ונכלל בפת ושפיר י"ל דלאחר שסילק ידו מן הפת שוב אין נטפל כלל לפת אלא הוא אכילה בפנ"ע של דיסא, ועיין לעיל הע' 248, ועיין בתורי"ח לענין ברכה על הפסח). ודע דאי נימא דאין טפלה אלא בשנאכל יחד עם העיקר א"ש קושיית תוס' מד, א ד"ה באוכלי דפירות יחשבו עיקר די"ל דאוכלים המליח לאחר הפירות ולכן צריך לברך על המליח משא"כ הפת אכלו יחד עם המליח כמ"ש הרשב"א כאן דמלפת בו המליח וכ"ה בתורי"ח מד, א ותר"י שם ור"מ פ"ג ה"ז וטור סי' ריב, אכן לשון תוס' שם והפת שלאחריו וכו' משמע דאכלו הפת אחרי המליח ולטעמייהו שפיר הקשו דפירות עיקר, וע"ש בדברי רבינו דמפרש דהפירות עצמם מלוחים ופוטר בברכתם את הפת ולכאורה פירש כן מחמת קושיית תוס' ולפ"ז מוכח בדעתו דל"צ לאכול הטפלה עם העיקר דאל"כ ל"ק קו' התוס' וכמש"כ, ושאני הכא דאם אין מלפת בהם הפת לא הוו טפלה כלל לדעת רבינו וכאמור.
@@ -30943,7 +30943,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:10](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/41b:10)
 
 
-**אי הכי יין נמי.**דודאי יין מחמת סעודה וצורך סעודה הוא בודאי²⁵⁴ וכל שכן שראוי לעשותו כטפלה לפת לענין להיפטר בברכתו. **יין קובע הוא ברכה לעצמו²⁵⁵.**פירש מורי רבינו ז"ל לפי שהוא חלוק לעצמו שזה מאכל וזה משקה זו אכילה וזו שתיה²⁵⁶, ואע"ג דודאי שתיה שבתוך המזון אכילה הוא²⁵⁷, היינו לגבי שתיה דעלמא לפי שזה דהיינו יין שבתוך המזון בא לשרות וצורך אכילה הוא, אבל לגבי אכילה גופה ודאי שתיה הוא ושתיה חשיבא ולפיכך טעון ברכה לעצמו²⁵⁸. ומיהו היינו (הוא) לענין ברכה שלפניו, אבל לענין ברכה שלאחריו לא, אלא כולן ענין אחד הם אכילה ושתיה שכולן משביעין²⁵⁹, ואפילו יין שלאחר המזון²⁶⁰ פטור הוא בברכת שלש משום דזיין כדאיתא לעיל²⁶¹.
+**אי הכי יין נמי.** דודאי יין מחמת סעודה וצורך סעודה הוא בודאי²⁵⁴ וכל שכן שראוי לעשותו כטפלה לפת לענין להיפטר בברכתו. **יין קובע הוא ברכה לעצמו²⁵⁵.** פירש מורי רבינו ז"ל לפי שהוא חלוק לעצמו שזה מאכל וזה משקה זו אכילה וזו שתיה²⁵⁶, ואע"ג דודאי שתיה שבתוך המזון אכילה הוא²⁵⁷, היינו לגבי שתיה דעלמא לפי שזה דהיינו יין שבתוך המזון בא לשרות וצורך אכילה הוא, אבל לגבי אכילה גופה ודאי שתיה הוא ושתיה חשיבא ולפיכך טעון ברכה לעצמו²⁵⁸. ומיהו היינו (הוא) לענין ברכה שלפניו, אבל לענין ברכה שלאחריו לא, אלא כולן ענין אחד הם אכילה ושתיה שכולן משביעין²⁵⁹, ואפילו יין שלאחר המזון²⁶⁰ פטור הוא בברכת שלש משום דזיין כדאיתא לעיל²⁶¹.
 
 footnotes:
 ²⁵⁴ דבא לשרות האוכל כמ"ש מב, ב. ובתוס' כתבו עוד דא"א לאכילה בלא שתיה.
@@ -30964,7 +30964,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:1)
 
 
-**רב הונא אכל מפת הבאה בכיסנין.**פי' פת שבתוכה פירות²⁶². **תריסר ריפתי בני תלתא תלתא לקבא ולא בריך.**פי' לאחריו שלש ברכות²⁶³. **אמר רב נחמן עדיין כפין הוא.**פי' כיון שלא בירך אחריהם שלש ברכות גלי אדעתיה שלא לקביעות אכילה אכלן דאכתי כפין הוא²⁶⁴. **הדר²⁶⁵ אמר רב נחמן כל שאחרים קובעין עליו סעודה צריך לברך²⁶⁶.**כלומר אע"פ שזה אינו קובע סעודתו עליו ואינו אוכל ממנו לקביעות, כל שהוא אוכל מהם כל כך שאחרים בכיוצא בזה קובעין עליו סעודה צריך לברך אחריו שלש ברכות.
+**רב הונא אכל מפת הבאה בכיסנין.** פי' פת שבתוכה פירות²⁶². **תריסר ריפתי בני תלתא תלתא לקבא ולא בריך.** פי' לאחריו שלש ברכות²⁶³. **אמר רב נחמן עדיין כפין הוא.** פי' כיון שלא בירך אחריהם שלש ברכות גלי אדעתיה שלא לקביעות אכילה אכלן דאכתי כפין הוא²⁶⁴. **הדר²⁶⁵ אמר רב נחמן כל שאחרים קובעין עליו סעודה צריך לברך²⁶⁶.** כלומר אע"פ שזה אינו קובע סעודתו עליו ואינו אוכל ממנו לקביעות, כל שהוא אוכל מהם כל כך שאחרים בכיוצא בזה קובעין עליו סעודה צריך לברך אחריו שלש ברכות.
 
 footnotes:
 ²⁶² ר"ל דנאפה כך ולא שאח"כ נתן בה פירות ופשוט וכ"ה בדברי רבינו לח, א שהוא פת שנאפו קליות בתוכו, וכיסנין מלשון כיסין שעשויין ככיסים מלאים פירות ומיני מתיקה וכ"פ בערוך ערך כסן בשם ר"ח, (ולמ"ש רבינו לח, א כיסנין היינו קליות). והר"מ פ"ג ה"ט כתב שנילושה בדבש ושמן וחלב או שעירב בה מיני תבלין ועד"ז ברש"י מא, ב ובמאירי וריא"ז. ובשם רה"ג פירש הערוך שם שהם כעכין יבשים וכוססין אותם ואין אוכלין מהם אלא קימעא לתענוג ולא לרעבון. (וע"ע בריטב"א פ"ב הי"ח). ולכולי עלמא ענינו שאין נאכלת לסעודה אלא לתענוג ומתיקה, אם ע"י שנילושה בדברי מתיקה או בשמן וחלב אם ע"י שמילאה במיני מתיקה אם ע"י שהיא יבשה ופריכה, ונפקא מכלל פת הסועדת ועשויה לקביעות סעודה (עיין לעיל לה, ב גבי יין) וכמ"ש רה"ג הנ"ל ורש"י מא, ב ורבינו לח, ב וריטב"א פ"ב הי"ח וריא"ז וריב"ש ס"ס כח ומאירי וב"י סי' קסח וש"ר. ובפשוטו אין כאן מחלוקת אלא בפשט ולא בדין דהא חד טעמא לכולהו, אכן בב"י סי' קסח כתב שמספק נוהגין בכולם דין פהב"ב, מבואר שהוא רק מספק, ועמ"ש לח, א גבי כובא דארעא בזה, וע"ע להלן הע' 269. וע"ע מש"כ רבינו לח, ב בביאור דינא דפהב"ב ובמש"כ שם. (וע' באבן העוזר שהק' על הר"מ ממנחות דמברך עליהם המוציא כמ"ש לז, ב אע"פ שנילושים בשמן ותי' דרובו מים אך בפי"ג ממעה"ק ה"ה משמע דמנחת סולת לא נילושה במים וי"ל דלא קאי לעיל לז, ב אמנחת סולת ואכתי קשה על הב"י הסובר דמיעוט שמן ג"כ חשוב פהב"ב וי"ל דמנחות היו לחם של מקדש והיו קובעים עליו סעודתם ונידונים שם כלחם גמור, אך בעיקר דברי הב"י צ"ע לומר דבקצת שמן שטעמו ניכר כבר אין קובעים על זה וע"כ דעיקר העיסה נילושה בשמן כפשט לשון הר"מ וכמ"ש הרמ"א בד"מ, עד שכמעט טעם השמן עיקר כמ"ש הרמ"א בשו"ע ומ"ב סקל"ג, ומשום הכי נאכלת לתענוג ולא לסעודה).
@@ -30979,7 +30979,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:2)
 
 
-וכתב רבינו ז"ל **דמסקנא היכא דאכיל להו בתורת כסנין.**כלומר בתורת פירות שאינו קובע סעודתו עליו. **בתחלה מברך בורא מיני מזונות ולבסוף ולא כלום.**פי' וזו ודאי טעות סופר הוא, ורבינו ז"ל ודאי הכי קאמר ולבסוף מעין שלש²⁶⁷. **והיכא דאכיל לה בתורת קביעותא מברך עלייהו המוציא ושלש ברכות דאמר רב יהודה אמר שמואל לחמניות מערבין בהן.**כלומר עירובי חצרות דבעינן פת²⁶⁸. **ומברכין עליהן המוציא.**פי' והיינו פת הבאה בכסנין²⁶⁹. **ואוקימנא בדקבע סעודתיה עלייהו.**
+וכתב רבינו ז"ל **דמסקנא היכא דאכיל להו בתורת כסנין.** כלומר בתורת פירות שאינו קובע סעודתו עליו. **בתחלה מברך בורא מיני מזונות ולבסוף ולא כלום.** פי' וזו ודאי טעות סופר הוא, ורבינו ז"ל ודאי הכי קאמר ולבסוף מעין שלש²⁶⁷. **והיכא דאכיל לה בתורת קביעותא מברך עלייהו המוציא ושלש ברכות דאמר רב יהודה אמר שמואל לחמניות מערבין בהן.** כלומר עירובי חצרות דבעינן פת²⁶⁸. **ומברכין עליהן המוציא.** פי' והיינו פת הבאה בכסנין²⁶⁹. **ואוקימנא בדקבע סעודתיה עלייהו.**
 
 footnotes:
 ²⁶⁷ אכן גם רש"י מא, ב ד"ה פת כתב כן, ומפרש כך הא דקאמר רב ששת דאין לך דבר שמברך לפניו ואין מברך לאחריו ור"ל שאין לך דבר מז' מינים שאין טעון ברכת מעין ג' אלא בנ"ר כשאר מילי אלא פהב"ב, והטעם כתב רש"י כיון שמאכלה מועט לא הטעינוה ברכה מעין ג' והיינו לכאורה דאין לזה החשיבות של מיני דגן הבאים למזון ושביעה כיון שאין קובעין עליה לשבוע ממנה אלא אוכלים ממנה מעט לקינוח והרי היא כשאר דברים שמברך עליהם בנ"ר, וכ"מ בפרדס לרש"י סי' פו, וע' בתר"י כט, א ד"ה שאין כט, ב ד"ה תריסר. אבל לרבינו ושא"ר יש לזה חשיבות מזון ורק חשיבות של פת אין לזה כיון שאין דרך בנ"א לקבוע על פת כזו. גם י"ל בטעמא דרש"י והרי"ף ע"פ הבנת האחרונים לעיל הע' 121 דמה"ת בעינן שביעה וחכמים לא החמירו בכזית בפהב"ב שאינה עשויה לשביעה, וי"ל דאף למעין ג' (בדגן עכ"פ דחשיבותו משום מזון כמ"ש רבינו לו, א) בעינן שביעה מה"ת ורבנן לא חייבוהו בכזית בפהב"ב.
@@ -30993,7 +30993,7 @@ footnotes:
 
 
 [רי"ף ל, א]
-**רב פפא איקלע לבי רב הונא בריה דרב נתן בתר דגמור סעודתייהו שדו להו מידי קמייהו ויתבי ואכלי²⁷⁰.**פי' ודאי הני דאכלי מברכי הוו דהא אמרינן דגמור סעודתייהו והוו להו הני דברים הבאים לאחר הסעודה ושלא מחמת הסעודה דטעונין ברכה כדאיתא לעיל [מא, ב]²⁷¹. **אמר ליה לא סבר ליה מר גמר אסור לאכול.**פי' ואפילו בברכה לפי שהוקבע לברכת המזון וחייב לברך ברכת המזון תחלה²⁷². **אמר ליה סילק איתמר.**כלומר סילק השולחן²⁷³.
+**רב פפא איקלע לבי רב הונא בריה דרב נתן בתר דגמור סעודתייהו שדו להו מידי קמייהו ויתבי ואכלי²⁷⁰.** פי' ודאי הני דאכלי מברכי הוו דהא אמרינן דגמור סעודתייהו והוו להו הני דברים הבאים לאחר הסעודה ושלא מחמת הסעודה דטעונין ברכה כדאיתא לעיל [מא, ב]²⁷¹. **אמר ליה לא סבר ליה מר גמר אסור לאכול.** פי' ואפילו בברכה לפי שהוקבע לברכת המזון וחייב לברך ברכת המזון תחלה²⁷². **אמר ליה סילק איתמר.** כלומר סילק השולחן²⁷³.
 
 footnotes:
 ²⁷⁰ פי' רב הונא בריה דרב נתן ובני ביתו ישבו ואכלו, ואמר לו רב פפא לא סבר לה מר וכו', אבל לגי' שלפנינו בגמ' ורי"ף רב פפא אכל ואמר לו רב הונא בריה דרב נתן לא סבר לה מר וכו'.
@@ -31007,7 +31007,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:4)
 
 
-**ולית הילכתא הכי אלא כל שלא נטל ידיו לברכה מצי אכיל כדאמרינן בגמרא ולית הילכתא ככל הני שמעתתא,**כלומר דגמר וסילק, **אלא כי הא דאמר רב חייא בר אשי אמר רב שלש תכיפות הן תיכף לסמיכה שחיטה,**פי' וסמך ושחט²⁷⁴, **תיכף לגאולה תפלה תיכף לנטילת ידים ברכה.**פי' לאו [ל]חיוביה לברוכי לאלתר, אלא למימרא למיתסר ליה למיכל ולמישתי עד דמברך ברכת המזון, דהא קביל עליה לברוכי ברכת המזון²⁷⁵, הא כל היכא דליכא נטילת ידים²⁷⁶ לא מיתסר ליה למיכל ולמישתי משום ברכת מזונא²⁷⁷, ואי משום דהוה נמלך²⁷⁸, כד הדר אכיל סגי ליה במברך לפניו²⁷⁹, והא דאמרינן בפסחים [קג, ב] דאמר להו רב ייבא סבא לתלמידי דרב משמיה דרב כיון דאמריתו הב וניבריך איתסר לכו למישתי דאתי לעכובינהו משום אמירה בלחוד ולאו משום נטילת ידים ותרוייהו משמיה דרב²⁸⁰, הא פריש לה רבינו ז"ל התם²⁸¹ דבלא ברכת היין קאמר²⁸², וכיון דכן מוטב ליברכו ברכת מזונא ומברכי אכסא ברכת היין והדר שתו אדנפשייהו²⁸³ בלא ברכת היין, ובלבד דלא הוי נמלך²⁸⁴, מכי שתו השתא ומברכי ברכת היין והדר תו בעי לברוכי ברכת היין אכסא דברכת מזונא²⁸⁵.
+**ולית הילכתא הכי אלא כל שלא נטל ידיו לברכה מצי אכיל כדאמרינן בגמרא ולית הילכתא ככל הני שמעתתא,** כלומר דגמר וסילק, **אלא כי הא דאמר רב חייא בר אשי אמר רב שלש תכיפות הן תיכף לסמיכה שחיטה,** פי' וסמך ושחט²⁷⁴, **תיכף לגאולה תפלה תיכף לנטילת ידים ברכה.** פי' לאו [ל]חיוביה לברוכי לאלתר, אלא למימרא למיתסר ליה למיכל ולמישתי עד דמברך ברכת המזון, דהא קביל עליה לברוכי ברכת המזון²⁷⁵, הא כל היכא דליכא נטילת ידים²⁷⁶ לא מיתסר ליה למיכל ולמישתי משום ברכת מזונא²⁷⁷, ואי משום דהוה נמלך²⁷⁸, כד הדר אכיל סגי ליה במברך לפניו²⁷⁹, והא דאמרינן בפסחים [קג, ב] דאמר להו רב ייבא סבא לתלמידי דרב משמיה דרב כיון דאמריתו הב וניבריך איתסר לכו למישתי דאתי לעכובינהו משום אמירה בלחוד ולאו משום נטילת ידים ותרוייהו משמיה דרב²⁸⁰, הא פריש לה רבינו ז"ל התם²⁸¹ דבלא ברכת היין קאמר²⁸², וכיון דכן מוטב ליברכו ברכת מזונא ומברכי אכסא ברכת היין והדר שתו אדנפשייהו²⁸³ בלא ברכת היין, ובלבד דלא הוי נמלך²⁸⁴, מכי שתו השתא ומברכי ברכת היין והדר תו בעי לברוכי ברכת היין אכסא דברכת מזונא²⁸⁵.
 
 footnotes:
 ²⁷⁴ כ"ה בירושלמי ריש מכילתין, והובא בתר"י, תכף לסמיכה שחיטה דכתיב וסמך וסמיך ליה ושחט.
@@ -31029,7 +31029,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42a:5)
 
 
-**מתני'. בירך על היין שלפני המזון פטר היין שלאחר המזון בירך על הפרפרת שלפני המזון פטר הפרפרת שלאחר המזון בירך על הפת פטר (על) הפרפרת.**פי' פת הבאה בכסנין²⁸⁶ וכיוצא בו²⁸⁷ כדפרישנא לעיל [מא, ב]²⁸⁸, וכל שכן מעשה קדרה שהן טפלה לפעמים עם הפת שנאכלין עמו והכי איתא בגמרא [מב, ב]²⁸⁹, והני דהוו מזון פטר פת לכלהו בתוך הסעודה ואפילו שלא מחמת סעודה כדמוכח במאי דפרישנא בגמרא²⁹⁰. **בירך על הפרפרת לא פטר את הפת.**[פי'] אבל מעשה קדרה פטר²⁹¹**,**פי' בבאים בתוך סעודתו של פרפרת ואפילו שלא מחמת סעודה, דמעשה קדרה לגבי פרפרת כפרפרת לגבי פת²⁹², ומעשה קדרה היינו אורז ודיסא וסלקא וטרגיז וטיסני כדאיתא לעיל בגמרא [לז, א] והם מיני מאכל של חטה, והוא הדין פת דוחן ובשר וגבינה וביצים ודגים ותבשיל וכל דברים המיוחדים למזון דכלהו פטר פרפרת ואפילו שלא מחמת סעודה, והכי מוכח במאי דפרישנא בגמרא²⁹³. **[בית שמאי אומרים אף לא מעשה קדרה].**
+**מתני'. בירך על היין שלפני המזון פטר היין שלאחר המזון בירך על הפרפרת שלפני המזון פטר הפרפרת שלאחר המזון בירך על הפת פטר (על) הפרפרת.** פי' פת הבאה בכסנין²⁸⁶ וכיוצא בו²⁸⁷ כדפרישנא לעיל [מא, ב]²⁸⁸, וכל שכן מעשה קדרה שהן טפלה לפעמים עם הפת שנאכלין עמו והכי איתא בגמרא [מב, ב]²⁸⁹, והני דהוו מזון פטר פת לכלהו בתוך הסעודה ואפילו שלא מחמת סעודה כדמוכח במאי דפרישנא בגמרא²⁹⁰. **בירך על הפרפרת לא פטר את הפת.** [פי'] אבל מעשה קדרה פטר²⁹¹**,** פי' בבאים בתוך סעודתו של פרפרת ואפילו שלא מחמת סעודה, דמעשה קדרה לגבי פרפרת כפרפרת לגבי פת²⁹², ומעשה קדרה היינו אורז ודיסא וסלקא וטרגיז וטיסני כדאיתא לעיל בגמרא [לז, א] והם מיני מאכל של חטה, והוא הדין פת דוחן ובשר וגבינה וביצים ודגים ותבשיל וכל דברים המיוחדים למזון דכלהו פטר פרפרת ואפילו שלא מחמת סעודה, והכי מוכח במאי דפרישנא בגמרא²⁹³. **[בית שמאי אומרים אף לא מעשה קדרה].**
 
 footnotes:
 ²⁸⁶ וכ"פ הרשב"א והמאירי, ובשיטמ"ק מא, ב הביא כן מהירושלמי (וכונתו להירושלמי כאן אהן דאכל גריזמי וכו' ע"ש בפי' חרדים ובמאירי סד"ה ברך על הפת). אבל רש"י פי' פרגיות ודגים, ור"ח הובא בתוס' פירשה בפת הצנומה בקערה ולית בה תוריתא דנהמא, והר"מ בפיה"מ ופ"ד ה"ו פירשה בלפתן, ועיין תר"י.
@@ -31050,7 +31050,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:1)
 
 
-**בירך על היין שלפני המזון פטר את היין שלאחר המזון. אמר רבה בר בר חנה אמר רבי יוחנן לא שנו אלא בשבתות וימים טובים הואיל ואדם קובע סעודתו על היין אבל בשאר ימות השנה²⁹⁴ בירך על היין שלפני המזון לא פטר היין שלאחר המזון.** נסחא אחרינא, אבל בשאר ימים מברך על כל כוס וכוס²⁹⁵. פי' משום דלא הוה להו חמרא ועל כל כוס וכוס הוה ליה נמלך, פי' וסברא דרבוותא ז"ל דהתם הוא לדידהו דלא שכיח להו חמרא, ולהכי שני להו דינא בשבתות וימים טובים דההיא שעתא בלחוד הוה להו חמרא, אבל לדידן השתא דשכיח לן חמרא, כלהו יומי לענין זה כשבתות וימים טובים²⁹⁶. וכתב רבינו ז"ל **פירוש היין ששותין לאחר הסעודה ועדיין לא בירכו ברכת המזון הוא הנקרא יין שלאחר המזון אבל אם בירכו ברכת המזון יין שלאחר ברכת המזון מקרי וצריך לברך עליו ואינו נפטר בברכה שבירך על היין שלפני המזון לא שנא חול ולא שנא ימים טובים ושבתות כדגרסינן בערבי פסחים**[קג, ב] **אמימר ומר זוטרא ורב אשי הוו יתבי בסעודתא וקאי עלייהו רב אחא בריה דרב איקא אמימר בריך אכל כסא וכסא מר זוטרא בריך אכסא קמא ואכסא בתרא,** פי' כסא דברכתא, **רב אשי בריך אכסא [קמא] ותו לא בריך אמר רב אחא בריה דרבא אנן כמאן נעביד אמימר אמר נמלך אנא מר זוטרא אמר אנא דעבדי כתלמידי דרב דרב כהנא ורב חננאל תלמידי דרב הוו יתבי בסעודתא והוה קאי עילויהו רב ייבא סבא אמרי ליה הב ונבריך ולבסוף אמרו הב ונשתי אמר להו הכי קאמר רב כיון דאמריתו הב ונבריך איתסר לכו למישתי.**פי' בלא ברכת היין²⁹⁷, משום דברכת המזון קובעת ברכת היין לכוס שלה, ומכי אמר הב וניבריך הוה ליה כמאן דבריך ברכת המזון²⁹⁸. **וכן הלכה.**
+**בירך על היין שלפני המזון פטר את היין שלאחר המזון. אמר רבה בר בר חנה אמר רבי יוחנן לא שנו אלא בשבתות וימים טובים הואיל ואדם קובע סעודתו על היין אבל בשאר ימות השנה²⁹⁴ בירך על היין שלפני המזון לא פטר היין שלאחר המזון.** נסחא אחרינא, אבל בשאר ימים מברך על כל כוס וכוס²⁹⁵. פי' משום דלא הוה להו חמרא ועל כל כוס וכוס הוה ליה נמלך, פי' וסברא דרבוותא ז"ל דהתם הוא לדידהו דלא שכיח להו חמרא, ולהכי שני להו דינא בשבתות וימים טובים דההיא שעתא בלחוד הוה להו חמרא, אבל לדידן השתא דשכיח לן חמרא, כלהו יומי לענין זה כשבתות וימים טובים²⁹⁶. וכתב רבינו ז"ל **פירוש היין ששותין לאחר הסעודה ועדיין לא בירכו ברכת המזון הוא הנקרא יין שלאחר המזון אבל אם בירכו ברכת המזון יין שלאחר ברכת המזון מקרי וצריך לברך עליו ואינו נפטר בברכה שבירך על היין שלפני המזון לא שנא חול ולא שנא ימים טובים ושבתות כדגרסינן בערבי פסחים** [קג, ב] **אמימר ומר זוטרא ורב אשי הוו יתבי בסעודתא וקאי עלייהו רב אחא בריה דרב איקא אמימר בריך אכל כסא וכסא מר זוטרא בריך אכסא קמא ואכסא בתרא,** פי' כסא דברכתא, **רב אשי בריך אכסא [קמא] ותו לא בריך אמר רב אחא בריה דרבא אנן כמאן נעביד אמימר אמר נמלך אנא מר זוטרא אמר אנא דעבדי כתלמידי דרב דרב כהנא ורב חננאל תלמידי דרב הוו יתבי בסעודתא והוה קאי עילויהו רב ייבא סבא אמרי ליה הב ונבריך ולבסוף אמרו הב ונשתי אמר להו הכי קאמר רב כיון דאמריתו הב ונבריך איתסר לכו למישתי.** פי' בלא ברכת היין²⁹⁷, משום דברכת המזון קובעת ברכת היין לכוס שלה, ומכי אמר הב וניבריך הוה ליה כמאן דבריך ברכת המזון²⁹⁸. **וכן הלכה.**
 
 footnotes:
 ²⁹⁴ לפנינו ברי"ף נוסף, הואיל ואדם קובע סעודתו על המים.
@@ -31074,7 +31074,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:3)
 
 
-בא להם יין בתוך המזון אפילו בשבתות וימים טובים אינו פוטר יין שלאחר המזון משום דזה לשרות. פי' דהיינו יין שבתוך המזון. **וזה לשתות.**פי' דהיינו יין שלאחר המזון. פי' דהאי דלשרות הוי כאכילה ואינו בדין לאכילה שיפטור שתיה דתרי עניני נינהו²⁹⁹. פי' ומיהו יין שלפני המזון פוטר יין שבתוך המזון³⁰⁰, דאי משום דדמי לשתיה קצת דמכל מקום משקה הוא, הרי יין שלפני המזון פוטרו, ואי משום דדמי לאכילה, הרי הוא כדברים [ה]באים בתוך סעודה מחמת סעודה שהם פטורים³⁰¹ וזה ברור³⁰².
+בא להם יין בתוך המזון אפילו בשבתות וימים טובים אינו פוטר יין שלאחר המזון משום דזה לשרות. פי' דהיינו יין שבתוך המזון. **וזה לשתות.** פי' דהיינו יין שלאחר המזון. פי' דהאי דלשרות הוי כאכילה ואינו בדין לאכילה שיפטור שתיה דתרי עניני נינהו²⁹⁹. פי' ומיהו יין שלפני המזון פוטר יין שבתוך המזון³⁰⁰, דאי משום דדמי לשתיה קצת דמכל מקום משקה הוא, הרי יין שלפני המזון פוטרו, ואי משום דדמי לאכילה, הרי הוא כדברים [ה]באים בתוך סעודה מחמת סעודה שהם פטורים³⁰¹ וזה ברור³⁰².
 
 footnotes:
 ²⁹⁹ ועד"ז פי' רבינו לעיל מא, ב בהא דאין פת פוטרת ליין הבא מחמת סעודה שאין אכילה פוטרת שתיה, ואע"פ דחשבינן ליה הכא שתיה, לגבי אכילה גופה ודאי חשיב שתיה כדביאר רבינו שם. וכ"כ ריטב"א פ"ג ה"ד. אבל תוס' והרשב"א פירשו משום שלשתות חשוב מלשרות ואינו בדין שגרוע יפטור את החשוב, ולדבריהם אם יתכוין לפטור היין שלאחר המזון פטרו וכמש"כ הרשב"א סו"ד מא, ב שאין בדין שיפטור גרוע לחשוב דרך גררה אלא דרך כונה ע"ש (ומ"מ אין ראיה מכאן למש"כ שם דאינו חביב אין פוטר לחביב וסתם פרי אין פוטר למין שבעה דרך גררה, דהכא לשרות חסר בחשיבותו בעצם דאין בא לצורך עצמו אלא לצורך האכילה משא"כ מעלה דז' מינים וחביב דהוי מעלה בעלמא ועיין לעיל הע' 292 לענין פרפרת ומעש"ק), וכ"כ ריא"ז דבכיון לפטור יצא, משא"כ לרבינו יתכן דלא תועיל כונתו. וע' בגנת ורדים כלל א סי' ד, ה, ו שכתב דשתיה פוטרת אכילה בשניהם שהכל ע"ש, אמנם לרבינו אינה פוטרת.
@@ -31088,7 +31088,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:4)
 
 
-**מתני'. היו יושבין כל אחד ואחד מברך לעצמו הסבו אחד מברך לכלן.**פי' דרכן היה כשמתחברין לאכול בחבורה אחת שכל אחד מיסב על מטתו³⁰³, וכן לפי מנהגנו עכשיו לאכול בשולחן אחד או בלא שולחן במפה אחת³⁰⁴, ואשמעינן מתניתין דקביעותא לא תליא בישיבה³⁰⁵, והדין כן לפי שיש כמה יושבים וכל אחד חלוק לעצמו באכילתו ואין דעת אחד מהם להתחבר עם חבירו ולא להמתינו כלל, אלא הדין [תלוי] בקביעות שיקבעו לאכול בחבורה אחת לאכול יחד ולהמתין זה את זה כדרך חבורה ולעשות לזה הוכח³⁰⁶.
+**מתני'. היו יושבין כל אחד ואחד מברך לעצמו הסבו אחד מברך לכלן.** פי' דרכן היה כשמתחברין לאכול בחבורה אחת שכל אחד מיסב על מטתו³⁰³, וכן לפי מנהגנו עכשיו לאכול בשולחן אחד או בלא שולחן במפה אחת³⁰⁴, ואשמעינן מתניתין דקביעותא לא תליא בישיבה³⁰⁵, והדין כן לפי שיש כמה יושבים וכל אחד חלוק לעצמו באכילתו ואין דעת אחד מהם להתחבר עם חבירו ולא להמתינו כלל, אלא הדין [תלוי] בקביעות שיקבעו לאכול בחבורה אחת לאכול יחד ולהמתין זה את זה כדרך חבורה ולעשות לזה הוכח³⁰⁶.
 
 footnotes:
 ³⁰³ כפי' רש"י, ועיין ברשב"א בשם רה"ג שמפרש הסבו סביב ללחם ע"ש, ועיין באו"ז סי' קנ בשם ר"ח. ועיין להלן הע' 325 והע' 315.
@@ -31132,7 +31132,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:7)
 
 
-**בא להם יין בתוך המזון כל אחד ואחד מברך לעצמו.**פי' בורא פרי הגפן. **לאחר המזון אחד מברך לכלן.**פי' ובגמרא לקמן [מג, א] מפרש טעמא.
+**בא להם יין בתוך המזון כל אחד ואחד מברך לעצמו.** פי' בורא פרי הגפן. **לאחר המזון אחד מברך לכלן.** פי' ובגמרא לקמן [מג, א] מפרש טעמא.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 42b:8
@@ -31140,7 +31140,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:8)
 
 
-**והוא אומר על המוגמר אע"פ שאין מביאין את המוגמר אלא לאחר הסעודה.**פי' ארישא דמתניתין קאי דקתני הסבו אחד מברך לכולן, והכי קאמר זה שבירך על הפת בשביל כולן מברך גם כן על המוגמר³¹⁷, והא דאמרינן שאין מביאין את המוגמר אלא לאחר הסעודה לאו למימרא דלאו אורחייהו להביא מוגמר באמצע סעודה דודאי מביאין היו לפעמים, והכי איתא בירושלמי [מט, ב]³¹⁸, אלא לרבותא קאמר, ולא מיבעיא קאמר, לא מיבעיא מוגמר דבאמצע סעודה דמי שהתחיל לברך בסעודה תחלה מברך עליו, דמי שהתחיל בברכה תחלה הוא שראוי לברך כל ברכות שבסעודה, אבל מוגמר שלאחר סעודה אימא דכיון דאחר סעודה ענין אחר הוא זה, קא משמע לן דאף על זה מברך מי שהתחיל בברכות³¹⁹.
+**והוא אומר על המוגמר אע"פ שאין מביאין את המוגמר אלא לאחר הסעודה.** פי' ארישא דמתניתין קאי דקתני הסבו אחד מברך לכולן, והכי קאמר זה שבירך על הפת בשביל כולן מברך גם כן על המוגמר³¹⁷, והא דאמרינן שאין מביאין את המוגמר אלא לאחר הסעודה לאו למימרא דלאו אורחייהו להביא מוגמר באמצע סעודה דודאי מביאין היו לפעמים, והכי איתא בירושלמי [מט, ב]³¹⁸, אלא לרבותא קאמר, ולא מיבעיא קאמר, לא מיבעיא מוגמר דבאמצע סעודה דמי שהתחיל לברך בסעודה תחלה מברך עליו, דמי שהתחיל בברכה תחלה הוא שראוי לברך כל ברכות שבסעודה, אבל מוגמר שלאחר סעודה אימא דכיון דאחר סעודה ענין אחר הוא זה, קא משמע לן דאף על זה מברך מי שהתחיל בברכות³¹⁹.
 
 footnotes:
 ³¹⁷ כן פירשו הגאונים כמובא בתר"י, וכ"פ הראב"ד בהשגות על בעה"מ ועל הר"מ (פ"ז הי"ג) והובא ברשב"א, אבל רש"י ותוס' מפרשים דקאי אאותו שבירך על היין שלאחר המזון שמברך גם על המוגמר שלאחר בהמ"ז אף שאינו מצרכי סעודה.
@@ -31166,7 +31166,7 @@ footnotes:
 
 
 [רי"ף לא, א]
-**דוקא הסבו הוא דאחד מברך לכלן המוציא.**פי' דאיכא הוכח כדאי וחשוב לענין חבורתן וקביעותן. **אבל לא הסבו לא.**פי' כדאמרן דבעינן הוכח ניכר לענין קביעותן³²². **ואי אמרי נזיל ניכול נהמא בדוכתא פלן אע"ג דלא הסבו אלא כל אחד ואחד אוכל מככרו כמאן דקביעי דמו ואחד מברך לכלן.**פי' דכל שהסכימו לכך בתחלת ישיבתן³²³ בהכי סגי, ובהא לא בעי הוכח אחריתי, דלא בעי הוכח אלא ביושבין תחלה בלא הסכמה³²⁴. **דתניא עשרה שהיו מהלכין בדרך אע"פ שכולן אוכלין מככר אחד כל אחד ואחד מברך לעצמו עלו וישבו,**כלומר אע"ג דלא הסבו ולא הוה בינייהו אלא ישיבה בעלמא³²⁵, **אע"פ שכל אחד ואחד אוכל מככרו אחד מברך לכלן ואוקימנא כגון דאמרי ניזיל ניכול נהמא בדוכתא פלן.**
+**דוקא הסבו הוא דאחד מברך לכלן המוציא.** פי' דאיכא הוכח כדאי וחשוב לענין חבורתן וקביעותן. **אבל לא הסבו לא.** פי' כדאמרן דבעינן הוכח ניכר לענין קביעותן³²². **ואי אמרי נזיל ניכול נהמא בדוכתא פלן אע"ג דלא הסבו אלא כל אחד ואחד אוכל מככרו כמאן דקביעי דמו ואחד מברך לכלן.** פי' דכל שהסכימו לכך בתחלת ישיבתן³²³ בהכי סגי, ובהא לא בעי הוכח אחריתי, דלא בעי הוכח אלא ביושבין תחלה בלא הסכמה³²⁴. **דתניא עשרה שהיו מהלכין בדרך אע"פ שכולן אוכלין מככר אחד כל אחד ואחד מברך לעצמו עלו וישבו,** כלומר אע"ג דלא הסבו ולא הוה בינייהו אלא ישיבה בעלמא³²⁵, **אע"פ שכל אחד ואחד אוכל מככרו אחד מברך לכלן ואוקימנא כגון דאמרי ניזיל ניכול נהמא בדוכתא פלן.**
 
 footnotes:
 ³²² וכמו שביאר רבינו במתני' דאף כשיושבים בכונת קביעות כיון שישנה ישיבה שכל אחד חלוק לעצמו לא חלה ולא חשיבא קביעותם.
@@ -31180,7 +31180,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:11](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:11)
 
 
-וכתב רבינו ז"ל **ויין נמי בעי הסיבה.**פי' לענין ברכה שלפניו³²⁶. **כרבי יוחנן.**פי' דאמר הכי בגמרא. **ואם הסבו אחד מברך לכלן בורא פרי הגפן ואם לא הסבו כל אחד ואחד מברך לעצמו.**פי' ובגמרא [מג, א] אמרינן אמר רב לא שנו אלא פת דבעי הסבה, פי' והוא הדין כל דבר מאכל דבעינן קביעות לפטור אחד אחרים לענין ברכה שלפניו. אבל יין לא בעי הסבה, פי' דיין מתוך שהוא ענין שתיה לא בעי קביעותא כולי האי וכל שהן ביחד סגי³²⁷. ורבי יוחנן אמר אפילו יין בעי הסבה, איכא דאמרי אמר רב לא שנו אלא פת דמהניא ליה הסבה אבל יין לא מהניא ליה הסבה, פי' לא שנו אלא פת דמהניא ליה הסבה וכל דדמי ליה דמידי דבר אכילה, אבל יין דמידי דשתיה לא מהניא ליה הסבה לענין ברכה לפניו דאין קבע לשתיה ולא הויא קביעותא. ורבי יוחנן אמר אפילו יין מהניא ליה הסבה, דאפילו לשתיה לחודה נמי הויא קביעותא, ואפילו רב נמי לא פליג אלא לענין שתיה כ[ש]היא לחודה, אבל היכא דהוי קביעותא לאכילה הוא הדין נמי דהוי קביעותא לענין שתיה ואחד מברך לכלן, והיינו מתני' דקתני בא להם יין לאחר המזון אחד מברך לכלן משום דהא איקבעי לאכילה³²⁸, והוי יודע דלא נחלקו מעולם אלא ביין משום דמידי דשתיה, אבל בכל מידי דבר אכילה דיניה כפת לענין ברכה לפניו דאחד מברך לכלן, וכדאיתא לעיל [לט, א] במעשה דבר קפרא, והזהר בזה לפי שכבר טעו בו שרים רבים ונכבדים³²⁹, והילכתא כרבי יוחנן בתרוייהו דיין בעי הסבה היכא דאחד מברך לכלן ומהניא ליה הסבה, הילכך כולהו מידי שוין נינהו בין מידי דאכילה בין מידי דשתיה ובכלהו מהניא להו הסבה ובעו הסבה לענין ברכה לפניו שיהא אחד מברך לכלן, אבל אין זימון לענין לברך ברכה לאחריו בשום דבר אלא בפת וכדקיימא לן [חולין קו, א] אין זימון לפירות³³⁰.
+וכתב רבינו ז"ל **ויין נמי בעי הסיבה.** פי' לענין ברכה שלפניו³²⁶. **כרבי יוחנן.** פי' דאמר הכי בגמרא. **ואם הסבו אחד מברך לכלן בורא פרי הגפן ואם לא הסבו כל אחד ואחד מברך לעצמו.** פי' ובגמרא [מג, א] אמרינן אמר רב לא שנו אלא פת דבעי הסבה, פי' והוא הדין כל דבר מאכל דבעינן קביעות לפטור אחד אחרים לענין ברכה שלפניו. אבל יין לא בעי הסבה, פי' דיין מתוך שהוא ענין שתיה לא בעי קביעותא כולי האי וכל שהן ביחד סגי³²⁷. ורבי יוחנן אמר אפילו יין בעי הסבה, איכא דאמרי אמר רב לא שנו אלא פת דמהניא ליה הסבה אבל יין לא מהניא ליה הסבה, פי' לא שנו אלא פת דמהניא ליה הסבה וכל דדמי ליה דמידי דבר אכילה, אבל יין דמידי דשתיה לא מהניא ליה הסבה לענין ברכה לפניו דאין קבע לשתיה ולא הויא קביעותא. ורבי יוחנן אמר אפילו יין מהניא ליה הסבה, דאפילו לשתיה לחודה נמי הויא קביעותא, ואפילו רב נמי לא פליג אלא לענין שתיה כ[ש]היא לחודה, אבל היכא דהוי קביעותא לאכילה הוא הדין נמי דהוי קביעותא לענין שתיה ואחד מברך לכלן, והיינו מתני' דקתני בא להם יין לאחר המזון אחד מברך לכלן משום דהא איקבעי לאכילה³²⁸, והוי יודע דלא נחלקו מעולם אלא ביין משום דמידי דשתיה, אבל בכל מידי דבר אכילה דיניה כפת לענין ברכה לפניו דאחד מברך לכלן, וכדאיתא לעיל [לט, א] במעשה דבר קפרא, והזהר בזה לפי שכבר טעו בו שרים רבים ונכבדים³²⁹, והילכתא כרבי יוחנן בתרוייהו דיין בעי הסבה היכא דאחד מברך לכלן ומהניא ליה הסבה, הילכך כולהו מידי שוין נינהו בין מידי דאכילה בין מידי דשתיה ובכלהו מהניא להו הסבה ובעו הסבה לענין ברכה לפניו שיהא אחד מברך לכלן, אבל אין זימון לענין לברך ברכה לאחריו בשום דבר אלא בפת וכדקיימא לן [חולין קו, א] אין זימון לפירות³³⁰.
 
 footnotes:
 ³²⁶ דלגבי ברכה שלאחריו לא מהני הסבה כמ"ש רבינו בסמוך.
@@ -31245,7 +31245,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:16](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:16)
 
 
-פיסקא. **והוא אומר על המוגמר אע"פ שאין מביאין את המוגמר אלא לאחר הסעודה. מדקתני והוא מכלל דאיכא עדיף מיניה.**[פי'] ואפילו הכי כיון שהתחיל בברכות הוא מברך לכולן.**מסייע ליה לרב חייא בר אשי דאמר רב חייא בר אשי אמר רב הנוטל ידיו באחרונה תחלה הוא מזומן לברכה.**פי' דהכא נמי דומיא דהא, דמי שהתחיל במצוה ליטול ידיו גומר גם כן המצוה ומברך. ומיהו הני כללי למימרא דמסתמא הכי דינא, אבל אם זה בא לחלוק לאחר, או שהיה גדול ביניהם ורוצה לשנות הרשות בידו, שהגדול רשאי לחלוק הברכות וליתן קצתן [לאחד] וקצתן לאחר. ומיהו נטילת ידים באחרונה לענין ברכה אינה מעכבת אלא אם כן באוכל דבר מזוהם³⁴¹, ופירשו הגאונים ז"ל דהיינו דבר שאין קרב מינו למזבח³⁴² כדנפרש לקמן באלו דברים בסייעתא דשמיא³⁴³.
+פיסקא. **והוא אומר על המוגמר אע"פ שאין מביאין את המוגמר אלא לאחר הסעודה. מדקתני והוא מכלל דאיכא עדיף מיניה.** [פי'] ואפילו הכי כיון שהתחיל בברכות הוא מברך לכולן. **מסייע ליה לרב חייא בר אשי דאמר רב חייא בר אשי אמר רב הנוטל ידיו באחרונה תחלה הוא מזומן לברכה.** פי' דהכא נמי דומיא דהא, דמי שהתחיל במצוה ליטול ידיו גומר גם כן המצוה ומברך. ומיהו הני כללי למימרא דמסתמא הכי דינא, אבל אם זה בא לחלוק לאחר, או שהיה גדול ביניהם ורוצה לשנות הרשות בידו, שהגדול רשאי לחלוק הברכות וליתן קצתן [לאחד] וקצתן לאחר. ומיהו נטילת ידים באחרונה לענין ברכה אינה מעכבת אלא אם כן באוכל דבר מזוהם³⁴¹, ופירשו הגאונים ז"ל דהיינו דבר שאין קרב מינו למזבח³⁴² כדנפרש לקמן באלו דברים בסייעתא דשמיא³⁴³.
 
 footnotes:
 ³⁴¹ כמ"ש לקמן נג, ב ידים מזוהמות פסולות לברכה, אבל נטילה שמחמת מלח סדומית אינה שייכת לברכה.
@@ -31258,7 +31258,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:17](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:17)
 
 
-**אמר ר' זירא אמר רבה בר רב ירמיה מאימתי מברך על המוגמר משתעלה תמרתו.**פי' כיון שהתחיל לתמר, דהיינו קיטור העשן שמתמר ועולה ביושר כמו הדקל³⁴⁴, חייב לברך בעוד שעיקרו קיים ועד שלא יכלה עיקרו, דאחר שעיקרו כלה ליכא ברכה בריח כיון דאין לו עיקר³⁴⁵, ומכיון שהתחיל לתמר מברך ואע"ג דלא ארח אכתי דומיא דהמוציא דמברך מקמי דאכל³⁴⁶.
+**אמר ר' זירא אמר רבה בר רב ירמיה מאימתי מברך על המוגמר משתעלה תמרתו.** פי' כיון שהתחיל לתמר, דהיינו קיטור העשן שמתמר ועולה ביושר כמו הדקל³⁴⁴, חייב לברך בעוד שעיקרו קיים ועד שלא יכלה עיקרו, דאחר שעיקרו כלה ליכא ברכה בריח כיון דאין לו עיקר³⁴⁵, ומכיון שהתחיל לתמר מברך ואע"ג דלא ארח אכתי דומיא דהמוציא דמברך מקמי דאכל³⁴⁶.
 
 footnotes:
 ³⁴⁴ ותמרתו ע"ש דקל התמרים. וכן לשון הכתוב יואל ג, ג ותימרות עשן ע"ש ברד"ק.
@@ -31272,7 +31272,7 @@ footnotes:
 
 
 [רי"ף לא, ב]
-**אמר רב חייא בריה דרב נחמני אמר רב חסדא אמר רב אמר זעירי על המוגמרות** פי' הקטרות **כולן מברך עליהן בורא עצי בשמים חוץ ממושך שאין מברכין עליו בורא עצי אלא בורא מיני בשמים מפני שהוא מן³⁴⁷ חיה.**פי' ובגמרא אמרינן איתיביה אין מברכין בורא עצי בשמים, פי' במוגמר קאמר. אלא על אפרסמון של בית רבי ואפרסמון של בית קיסר, פי' עץ אפרסמון והיו מגמרין בו שנותנין אותו באש ועולה תמרתו וריחו עד שעיקרו קיים, אבל של אחרים³⁴⁸ כבר כלה עיקרו עד שלא תעלה תמרתו והוא ריח שאין לו עיקר ואין מברכין עליו. ועל הדס בכל מקום, לפי שהדס בכל מקום עולה תמרתו עד שעיקרו קיים³⁴⁹, והיכי אמר זעירי שעל כל המוגמרות מברך עליהן בורא עצי בשמים³⁵⁰. תיובתא, אית ספרים דמסיק בתיובתא ואית ספרים דגרסי ומשנו הדס וכל דדמי ליה³⁵¹, וגאון אמר לא חזינא במתיבתא מאן דמסיק בה תיובתא³⁵².
+**אמר רב חייא בריה דרב נחמני אמר רב חסדא אמר רב אמר זעירי על המוגמרות** פי' הקטרות **כולן מברך עליהן בורא עצי בשמים חוץ ממושך שאין מברכין עליו בורא עצי אלא בורא מיני בשמים מפני שהוא מן³⁴⁷ חיה.** פי' ובגמרא אמרינן איתיביה אין מברכין בורא עצי בשמים, פי' במוגמר קאמר. אלא על אפרסמון של בית רבי ואפרסמון של בית קיסר, פי' עץ אפרסמון והיו מגמרין בו שנותנין אותו באש ועולה תמרתו וריחו עד שעיקרו קיים, אבל של אחרים³⁴⁸ כבר כלה עיקרו עד שלא תעלה תמרתו והוא ריח שאין לו עיקר ואין מברכין עליו. ועל הדס בכל מקום, לפי שהדס בכל מקום עולה תמרתו עד שעיקרו קיים³⁴⁹, והיכי אמר זעירי שעל כל המוגמרות מברך עליהן בורא עצי בשמים³⁵⁰. תיובתא, אית ספרים דמסיק בתיובתא ואית ספרים דגרסי ומשנו הדס וכל דדמי ליה³⁵¹, וגאון אמר לא חזינא במתיבתא מאן דמסיק בה תיובתא³⁵².
 
 footnotes:
 ³⁴⁷ כצ"ל ולא מין, (וכן צ"ל בר"מ רפ"ט ובטור ר"ס רטז והכונה שם לרבות לבונה ומצטכי שבאים מן העץ ואינם עץ עצמו, ע"ש בר"מ ה"ו ובדברי רבינו בסמוך בזה).
@@ -31288,7 +31288,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:19](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:19)
 
 
-**ומשחא דאפרסמא מברכינן עליה בורא שמן ערב.**פי' משחא דאפרסמא הוא שחותכין עץ האפרסמון וקוטמין אותו ונוטף שמן ממנו, והוא הצרי שאומר שאינו אלא שרף מעצי הקטף [כריתות ו, א]. וכבר פירשנו למעלה [לח, א] שאפילו בפירות אין היוצא מהן כמותן, כל שכן בעץ³⁵³, הילכך ליכא לברוכי עליה בורא עצי בשמים אלא בורא שמן ערב³⁵⁴.
+**ומשחא דאפרסמא מברכינן עליה בורא שמן ערב.** פי' משחא דאפרסמא הוא שחותכין עץ האפרסמון וקוטמין אותו ונוטף שמן ממנו, והוא הצרי שאומר שאינו אלא שרף מעצי הקטף [כריתות ו, א]. וכבר פירשנו למעלה [לח, א] שאפילו בפירות אין היוצא מהן כמותן, כל שכן בעץ³⁵³, הילכך ליכא לברוכי עליה בורא עצי בשמים אלא בורא שמן ערב³⁵⁴.
 
 footnotes:
 ³⁵³ שאינו דבר חשוב ומסויים כפרי, ובודאי שאין להיוצא ממנו חשיבותו.
@@ -31311,7 +31311,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:21](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/42b:21)
 
 
-**וכושרתא ומישחא כבישא ומישחא טחינא כלהו מברכינן עלייהו בורא עצי בשמים.**פי' [כושרתא הוא] עץ בשם ונותנין אותו בשמן ולאחר זמן ריחו נודף מברכינן עליה בורא עצי בשמים שעיקרו קיים שהעץ בתוכו³⁵⁶, ומשחא כבישא הוא שחותכין עצי בשמים חתיכות קטנות ועומדות בשמן וריחן נודף מתוכו, ועל שם שהם כבושים לתוכו נקרא משחא כבישא כעין לשון כבשין בחומץ על שם שכבושין לתוכו, ומשחא טחינא הוא שנשחקו עצי בשמים לגמרי והם בתוך השמן ובכולן מברכין בורא עצי בשמים דעיקרו קיים חשבינן ליה³⁵⁷, ושמעינן מינה לכולי עלמא³⁵⁸ דכל היכא שסיננו אותו³⁵⁹ ואין שם כלום מן הבשמים אין מברכין עליו כלומר על ריחו אלא בורא שמן ערב כמשחא דאפרסמא³⁶⁰.
+**וכושרתא ומישחא כבישא ומישחא טחינא כלהו מברכינן עלייהו בורא עצי בשמים.** פי' [כושרתא הוא] עץ בשם ונותנין אותו בשמן ולאחר זמן ריחו נודף מברכינן עליה בורא עצי בשמים שעיקרו קיים שהעץ בתוכו³⁵⁶, ומשחא כבישא הוא שחותכין עצי בשמים חתיכות קטנות ועומדות בשמן וריחן נודף מתוכו, ועל שם שהם כבושים לתוכו נקרא משחא כבישא כעין לשון כבשין בחומץ על שם שכבושין לתוכו, ומשחא טחינא הוא שנשחקו עצי בשמים לגמרי והם בתוך השמן ובכולן מברכין בורא עצי בשמים דעיקרו קיים חשבינן ליה³⁵⁷, ושמעינן מינה לכולי עלמא³⁵⁸ דכל היכא שסיננו אותו³⁵⁹ ואין שם כלום מן הבשמים אין מברכין עליו כלומר על ריחו אלא בורא שמן ערב כמשחא דאפרסמא³⁶⁰.
 
 footnotes:
 ³⁵⁶ עיין בדברי רבינו להלן סע"ב ובריטב"א פ"ד ה"ז החידוש בזה דאף שהשמן הוא הגורם לבשמים להיות ריחם נודף קיימא חשיבותא דבשמים בעינה.
@@ -31329,7 +31329,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:1)
 
 
-**וסמלק וחילפי ימא מברכינן עלייהו בורא עצי בשמים.**פי' סמלק וחילפי ימא הם עשבים בעלי ריח בגופן³⁶¹, ואינן רכים כעשבים אלא גדלים הם על גבי קרקע³⁶², ואילו אית פרי ודאי בורא פרי האדמה מברכינן ביה ולא בורא פרי העץ, דלישנא דעץ בברכה דבורא פרי העץ בעי למימר אילן והני לאו אילן נינהו³⁶³, אבל כל מידי דקשי מיקרי בלישנא דעלמא עץ, וההוא לא בעי למימר אילן אלא דבר קשה, והילכך הני דאית להו ריח טוב בגופן, לענין גופן עץ מיקרו ומברכינן בהו בורא עצי בשמים³⁶⁴, ובגמרא מייתינן עלה ראיה דמידי דלאו אילן משום דקשי מיקרי עץ מדכתיב ותטמנם בפשתי העץ, והא פשתים לאו אילן הוא ואיקרי עץ³⁶⁵.
+**וסמלק וחילפי ימא מברכינן עלייהו בורא עצי בשמים.** פי' סמלק וחילפי ימא הם עשבים בעלי ריח בגופן³⁶¹, ואינן רכים כעשבים אלא גדלים הם על גבי קרקע³⁶², ואילו אית פרי ודאי בורא פרי האדמה מברכינן ביה ולא בורא פרי העץ, דלישנא דעץ בברכה דבורא פרי העץ בעי למימר אילן והני לאו אילן נינהו³⁶³, אבל כל מידי דקשי מיקרי בלישנא דעלמא עץ, וההוא לא בעי למימר אילן אלא דבר קשה, והילכך הני דאית להו ריח טוב בגופן, לענין גופן עץ מיקרו ומברכינן בהו בורא עצי בשמים³⁶⁴, ובגמרא מייתינן עלה ראיה דמידי דלאו אילן משום דקשי מיקרי עץ מדכתיב ותטמנם בפשתי העץ, והא פשתים לאו אילן הוא ואיקרי עץ³⁶⁵.
 
 footnotes:
 ³⁶¹ פי' שמריחין בגופן ולא ע"י מוגמר.
@@ -31344,7 +31344,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:2)
 
 
-**ונרקום דגינונייתא.**עשבים הם בעלי ריח בגופן והן קשין³⁶⁶, **מברכינן עלייהו בורא עצי בשמים. דדברא בורא עשבי בשמים.**שהן רכין. **וסגלי בורא עשבי בשמים.**פי' עשבים הם בעלי ריח בגופן והן רכין.
+**ונרקום דגינונייתא.** עשבים הם בעלי ריח בגופן והן קשין³⁶⁶, **מברכינן עלייהו בורא עצי בשמים. דדברא בורא עשבי בשמים.** שהן רכין. **וסגלי בורא עשבי בשמים.** פי' עשבים הם בעלי ריח בגופן והן רכין.
 
 footnotes:
 ³⁶⁶ רבינו לטעמיה לעיל דתליא בקשה ורך, וכ"כ במאורות בשם הראב"ד ע"ש, אבל להגאונים מיירי באילן והחילוק בין של גנה לשל שדה פי' הרשב"א בח"א סי' שצט הובא בב"י סי' רטז דהגדל בגנה משקין אותו ומתקיים אבל דדברא מתייבש כעשב והולך לו.
@@ -31368,7 +31368,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:4)
 
 
-**אמר רב זוטרא האי מאן דמורח באתרוגא או בחבושא מברך ברוך שנתן ריח טוב בפירות.**פי' ואע"פ שעיקרן לאכילה ולא עבידי לריחא, כיון שמתכוין להריח מברך, הא בשאינו מתכוין להריח אע"פ שמריח ונהנה אינו מברך אלא במידי דעביד לריחא כדאיתא לקמן בפרק אלו דברים [נג, א]³⁷⁰.
+**אמר רב זוטרא האי מאן דמורח באתרוגא או בחבושא מברך ברוך שנתן ריח טוב בפירות.** פי' ואע"פ שעיקרן לאכילה ולא עבידי לריחא, כיון שמתכוין להריח מברך, הא בשאינו מתכוין להריח אע"פ שמריח ונהנה אינו מברך אלא במידי דעביד לריחא כדאיתא לקמן בפרק אלו דברים [נג, א]³⁷⁰.
 
 footnotes:
 ³⁷⁰ בגמ' שם מבואר דכל דלא עביד לריחא כגון בשמים העשויים להעביר ריח רע לא מברכינן עליה, וכיון דחזינן הכא דמברך על פרי המריח בעל כרחך דלא מיירי התם אלא בשלא נתכוין להריח אבל בנתכוין להריח מברך שהרי הוא משתמש בו כעת להריח, וכ"ה בריטב"א פ"ד ה"ג וכן מובא בשיטמ"ק נג, א בשם י"א, ומה שהקשו בגמ' שם מנכנס לחנותו של בשם וכו', ולרבינו לוקמה במכוין להריח, נראה דלשון הברייתא נכנס לחנות והריח ריח משמע דכל שהריח ונהנה מברך, ומשני דעביד לריחא וכיון שכן אף בלא נתכוין להריח מברך וכמבואר בדברי רבינו (והובא בשעה"צ ריז סק"ד וכדעת רוב אחרונים לאפוקי מט"ז שם שסובר דלעולם אין מברך אלא בנתכוין להריח), ואף דמפורש שם במשנה דבמוצ"ש אין מברכים עליהם אף דכונתו להריח, נראה דדוקא בבא ליהנות מברך אף שאין עשוי להנאה דהוא עכשיו מתכוין ליהנות בו משא"כ בבא לקיים המצוה וכן מבואר סברא זו בט"ז רצז סק"ז, ובספר הפרדס שער ז מובא בשם רבינו דאתרוג והדס של מצוה אין מברך עליהם אלא בנתכוין להריח אבל נהנה בלא כונה אינו מברך, ורבינו לטעמיה דבלא עביד לריחא נמי מברך בנתכוין ולכן גם בעביד למצוה מברך בנתכוין להריח. והנה הרא"ש פ"ח סי' ג על הך דינא דלא עביד לריחא כתב דמיירי בנטלו להריח בו או לאכלו ולהריח בו אבל נטלו לאכלו והריח בלא כונה אינו מברך וכ"כ בתוס' כאן ובמרדכי סי' קמז ובברכות מהר"מ וטור סי' רטז, ולכאורה סברי כרבינו דבנתכוין להריח מברך גם בלא עביד לריחא, אכן יעו"ש במרדכי וטור שהביאו לדברי הר"ר שמחה דהריח באתרוג של מצוה אין מברך דלא עביד לריחא והרי דאף באופן שמברך על פרי המריח דהיינו בנטלו להריח אינו מברך באתרוג של מצוה כיון דלא עביד לריח ודלא כרבינו, וכן פשטות יתר הראשונים דבלא עביד לריחא אין מברך כלל, וקשה לפ"ז דבריהם בפרי המריח מאי מהני נטילתו להריח בו הא לא עביד לריחא אלא לאכילה, ובט"ז סי' רטז סקי"ד רצז סק"ז תרנג סק"א וא"ר שם מבואר דפרי עביד גם לריחא, ע"ש בט"ז סי' רצז שכתב דרגילים להריח בו, ומש"כ הרא"ש ודעימיה דלא נתכוין להריח אינו מברך צ"ל עפמ"ש הט"ז ריז סק"א דלא נתכוין להריח אינו מברך אף במידי דעביד לריחא דמה לי לא עביד לריחא מה לי לא נתכוין להריח, ונמצא דעת הרא"ש ודעימיה להיפך מדעת רבינו דלרבינו בעביד לריחא מברך אף שלא נתכוין להריח ובנתכוין להריח מברך אף דלא עביד לריחא ולהרא"ש רק בעביד לריחא ונתכוין להריח מברך, אכן שאר האחרונים נחלקו על הט"ז וכתבו דל"צ נתכוין להריח בעביד לריח, וי"ל באופן אחר דאף דרגילים להריח בו ועביד לריחא מ"מ אם נטלו לאכילה חשיב השתא לא עביד לריחא כיון דיתכלה באכילתו ולא יריח בו עוד, וכ"מ ברש"י נג, א שמפרש בשמן העשוי להעביר הזוהמא דעומד להריח אלא שהביאוהו כעת לסוך בו, אכן משמעות הרא"ש וברכות מהר"מ שמדמים פרי לבשמים של בהכ"ס דאף פרי לא עביד לריחא וכ"כ מג"א רטז סק"ה, ונראה דפרי יש בו גם ריחו ואף זה מכלל תשמישו, אלא שסתמו ועיקרו לאכילה ולכן כל זמן שלא נתכוין להריח בו דמי לבשמים שאין עשויים להריח, אבל אם נתכוין להריח בו חשיב שפיר עומד גם לזה כיון דהשתא משתמש בו לריחו, ואף בתבלין שאדם מחזיק בביתו לאכילה כיון שנברא עם ריח הרי הריח מכלל תשמישו ואף שאין מחזיקו לזה אם בא להריח בו בכונה שפיר מברך, ועיין ראבי"ה סי' קמא שכתב דבושם העשוי לסלק ריח רע אין מברך עליו אבל דבר הבא לאכול וגם להריח מברך וכההיא דמורח באתרוגא, והיינו דכל זמן שלא בא בהדיא להריח חשיב אין עומד לריח כיון שעיקרו לאכילה אבל אם הריח בו בכונה הרי משתמש בו עתה גם בריחו, ולא דמי לבושם העשוי לסלק ריח רע שאף אם מריח בו בכונה אין מברך שאין תשמישו אלא לסלק ריח רע בלבד משא"כ פרי המריח שנברא עם ריח להשתמש גם בריחו, ונחלקו באתרוג של מצוה דדעת ראבי"ה דכיון שמותר להריח בו אין המצוה סתירה לשימוש בריחו משא"כ הר"ר שמחה סובר דכיון שמיוחד למצוה אף דמותר להריח בו מ"מ אין עומד לזה כלל רק למצוה, ויש להמתיק בזה דרבינו לטעמיה שסובר בגדר ברכת הריח דחלה על הדבר המריח וכמש"נ בהע' 352, 354, אם כן הרי עיקרו דבר מאכל ולא דבר המריח וש"מ דלא נתמעט לא עביד לריחא אלא לענין נהנה בריחו שלא בכונה, אבל הרא"ש ודעימיה לטעמייהו דסברי בגדר ברכת הריח דחלה על הריח בעצמו וכמש"נ בע"א, ואם כן אף דהפרי עיקרו דבר מאכל מ"מ ריח שבו אינו אלא לריח, אלא דמ"מ בסתמא אין הריח עומד להשתמש בו אבל אם נתכוין להשתמש בו ולהריח שפיר מברך, משא"כ בשאר לא עביד לריחא אין מברך אף בנתכוין להריח, ונמצא עכ"פ שאין מחלוקת לדינא בין רבינו והרא"ש בפרי המריח דלכ"ע לא נתכוין להריח אין מברך ונתכוין להריח מברך ומחלוקתם בבשמים של בהכ"ס ודדמיא להו שנתכוין להריח בהם דלרבינו מברך ולהרא"ש ודעימיה אין מברך. (ובביאה"ל רטז ס"ב וסי"ד ומ"ב ריז סק"א מבואר דכונה להריח לא מהני בפרי המריח רק נטילה להריח דמשוי ליה עביד לריח ואף בבשמים בחדר שבחנות מהני נטילה להריח ונסתפק בביאה"ל ריז ס"ב אי בבשמים של בהכ"ס מהני נטילה להריח ע"ש, והוא ע"פ המג"א רטז סקכ"א וסי' תרנג דגם באתרוג של מצוה מהני נטילה להריח מידי דהוה אפרי המריח ורק בנטל למצוה ולהריח אין מברך ע"ש בביאה"ל רטז סי"ד שביאר הדברים, והוא דחוק טובא בדברי הר"ר שמחה והמרדכי והטור כאן ובסי' תרנג דנראה מדבריהם דגם נטל להריח אין מברך באתרוג של מצוה, וע"כ דאף שנטלו להריח לא משוי ליה עביד לריחא כיון דעביד למצוה וכן בשמים שלמכירה בחדר שבחנותו עבידי למכירה ולא לריח משא"כ סתם פרי המריח אף שעיקר תשמישו לאכילה מ"מ יש בו גם תשמיש של ריח וכשנוטלו להריח בו משוי ליה עביד לריחא וכדחילק עד"ז הביאה"ל עצמו בסי' ריז ס"ב בין פרי המריח לבשמים של בהכ"ס, ולפ"ז אין צורך לומר דצריך נטילה להריח אלא בכונה להריח סגי וכדרך שנתבאר, והכי דייקא לישנא דתוס' והמרדכי שכתבו דמיירי במריח בו ולא כתבו דמיירי בנטלו להריח בו. ועיין ביאה"ל רטז ס"א דמברך על פרי המחובר וצ"ע לשיטתו דהא ליכא נטילה להריח וי"ל דכל זמן שמחובר עומד לריח טפי מלאכילה עכ"פ כשאין עומד ליתלש. וע"ע בבית מאיר סי' ריז ובביאור הגר"א רטז ס"ב וסי"ד וסי' תרנג ובחזו"א סי' לה).
@@ -31379,7 +31379,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:5)
 
 
-**אמר רב יהודה האי מאן דנפיק ביומי ניסן וחזא אילני דקא מלבלבין אומר ברוך שלא חסר מעולמו כלום וברא בו בריות טובות ואילנות טובות להנות (בו) [בהם] בני אדם.**וקבעו ברכה זו לפי שהוא ענין בא [מזמן] לזמן, והוא ענין מחודש שאדם רואה עצים יבשים שהפריח הקדוש ברוך הוא, ומסתברא דהיא בשם ומלכות³⁷¹. **אמר מר זוטרא בר טוביה אמר רב מנין שמברכין על הריח שנאמר כל הנשמה תהלל קה אי [זהו] דבר שהנשמה נהנית ממנו³⁷² הוי אומר זה הריח.**
+**אמר רב יהודה האי מאן דנפיק ביומי ניסן וחזא אילני דקא מלבלבין אומר ברוך שלא חסר מעולמו כלום וברא בו בריות טובות ואילנות טובות להנות (בו) [בהם] בני אדם.** וקבעו ברכה זו לפי שהוא ענין בא [מזמן] לזמן, והוא ענין מחודש שאדם רואה עצים יבשים שהפריח הקדוש ברוך הוא, ומסתברא דהיא בשם ומלכות³⁷¹. **אמר מר זוטרא בר טוביה אמר רב מנין שמברכין על הריח שנאמר כל הנשמה תהלל קה אי [זהו] דבר שהנשמה נהנית ממנו³⁷² הוי אומר זה הריח.**
 
 footnotes:
 ³⁷¹ יעו' בדברי רבינו להלן נד, א על הברכות שבר"פ הרואה דכולם בשם ומלכות דאל"כ אינו ברכה ע"ש בהע'.
@@ -31391,7 +31391,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:6)
 
 
-תנו רבנן הביאו לפניהם שמן והדס בית שמאי אומרים מברך על השמן ופוטר [את ההדס ובית הלל אומרים מברך על ההדס ופוטר את] השמן. פי' להאי נסחא מדקאמר דכי מברך אחד מינייהו פטר אידך, ודאי במשחא (מיירי) דברכתו בורא עצי בשמים [מיירי], ולאו היינו משחא דאפרסמא דברכתו בורא שמן ערב כדאיתא לעיל [מג, א] אלא כושרתא ומשחא כבישא או משחא טחינא, והשתא הוו להו ברכותיהן שוות, ומיירי דליכא חד מינייהו דחביב ליה טפי וכיון דכן ודאי חשוב בגופו עדיף³⁷³, ובהא פליגי דבית שמאי סברי דמשחא עדיף דהוא חשוב בגופו טפי מהדס, ובית הלל סברי הדס כברייתו וקיים בגופו עדיף³⁷⁴. ואיכא נסחי דכתיב בהו וחוזר ומברך על השמן³⁷⁵, ולפום האי נסחא ודאי מיירי בשאין ברכותיהן שוות, ומיירי במשחא דאפרסמא דברכתו בורא שמן ערב, ובדליכא חד מינייהו דחביב עליה טפי מאידך³⁷⁶, ובהא פליגי בית שמאי סברי ודאי משחא עדיף דהוא ודאי חשוב בגופו טפי מהדס, וחשוב ודאי בברכתו שמזכיר ומיחד שמן, ובית הלל סברי הדס עדיף שהוא כברייתו וקיים בגופו³⁷⁷. **אמר רבן שמעון בן גמליאל אני אכריע שמן זכינו לריחו וזכינו לסיכתו הדס לריחו זכינו לסיכתו לא זכינו.**פי' אע"ג דבסיכה ליכא ברכה מכל מקום חשיבותא היא גבי[ה] דאשתמשי ביה בתרתי. **אמר רבי יוחנן הלכה כדברי המכריע רבא אמר הלכה כבית הלל והלכתא כרבא דבתרא הוא.**
+תנו רבנן הביאו לפניהם שמן והדס בית שמאי אומרים מברך על השמן ופוטר [את ההדס ובית הלל אומרים מברך על ההדס ופוטר את] השמן. פי' להאי נסחא מדקאמר דכי מברך אחד מינייהו פטר אידך, ודאי במשחא (מיירי) דברכתו בורא עצי בשמים [מיירי], ולאו היינו משחא דאפרסמא דברכתו בורא שמן ערב כדאיתא לעיל [מג, א] אלא כושרתא ומשחא כבישא או משחא טחינא, והשתא הוו להו ברכותיהן שוות, ומיירי דליכא חד מינייהו דחביב ליה טפי וכיון דכן ודאי חשוב בגופו עדיף³⁷³, ובהא פליגי דבית שמאי סברי דמשחא עדיף דהוא חשוב בגופו טפי מהדס, ובית הלל סברי הדס כברייתו וקיים בגופו עדיף³⁷⁴. ואיכא נסחי דכתיב בהו וחוזר ומברך על השמן³⁷⁵, ולפום האי נסחא ודאי מיירי בשאין ברכותיהן שוות, ומיירי במשחא דאפרסמא דברכתו בורא שמן ערב, ובדליכא חד מינייהו דחביב עליה טפי מאידך³⁷⁶, ובהא פליגי בית שמאי סברי ודאי משחא עדיף דהוא ודאי חשוב בגופו טפי מהדס, וחשוב ודאי בברכתו שמזכיר ומיחד שמן, ובית הלל סברי הדס עדיף שהוא כברייתו וקיים בגופו³⁷⁷. **אמר רבן שמעון בן גמליאל אני אכריע שמן זכינו לריחו וזכינו לסיכתו הדס לריחו זכינו לסיכתו לא זכינו.** פי' אע"ג דבסיכה ליכא ברכה מכל מקום חשיבותא היא גבי[ה] דאשתמשי ביה בתרתי. **אמר רבי יוחנן הלכה כדברי המכריע רבא אמר הלכה כבית הלל והלכתא כרבא דבתרא הוא.**
 
 footnotes:
 ³⁷³ רבינו לטעמיה לעיל מא, א שפוסק כרבנן דבברכותיהן שוות חביב עדיף מחשוב.
@@ -31406,7 +31406,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:7)
 
 
-תנו רבנן הביאו לפניהם שמן ויין. פי' הני ודאי אין ברכותיהן שוות, והם ענינים חלוקים שזה לריח וזה לאכילה, ואיכא למימר דאתיא בשאין אחד מהם חביב עליו יותר, אי נמי אליבא דהילכתא בהא כיון דאין ברכותיהן שוות אפילו איכא חד מינייהו דחביב עליה טפי בתר חשוב אזלינן³⁷⁸, ובהא פליגי הי חשיב אי ריחא דמקרבא הנאתה לאלתר אי שתייה דהנאתה מרובה, ובית שמאי סברי דשמן חשוב טפי ולהכי נקיט ליה בימינו ובריך עליה ברישא, והיינו דאמרינן **בית שמאי אומרים אוחז את השמן בימינו.**פי' כדי שיברך עליו מתחלה³⁷⁹, **ואת היין בשמאלו מברך על השמן ואחר כך מברך על היין ובית הלל אומרים אוחז את היין בימינו ואת השמן בשמאלו מברך על היין וחוזר ומברך על השמן וטחו בראש השמש.**פי' כדי שיריח הריח. **ואם שמש תלמיד חכם הוא טחו בכותל מפני שגנאי הוא לתלמיד חכם שיצא כשהוא מבושם לשוק.**
+תנו רבנן הביאו לפניהם שמן ויין. פי' הני ודאי אין ברכותיהן שוות, והם ענינים חלוקים שזה לריח וזה לאכילה, ואיכא למימר דאתיא בשאין אחד מהם חביב עליו יותר, אי נמי אליבא דהילכתא בהא כיון דאין ברכותיהן שוות אפילו איכא חד מינייהו דחביב עליה טפי בתר חשוב אזלינן³⁷⁸, ובהא פליגי הי חשיב אי ריחא דמקרבא הנאתה לאלתר אי שתייה דהנאתה מרובה, ובית שמאי סברי דשמן חשוב טפי ולהכי נקיט ליה בימינו ובריך עליה ברישא, והיינו דאמרינן **בית שמאי אומרים אוחז את השמן בימינו.** פי' כדי שיברך עליו מתחלה³⁷⁹, **ואת היין בשמאלו מברך על השמן ואחר כך מברך על היין ובית הלל אומרים אוחז את היין בימינו ואת השמן בשמאלו מברך על היין וחוזר ומברך על השמן וטחו בראש השמש.** פי' כדי שיריח הריח. **ואם שמש תלמיד חכם הוא טחו בכותל מפני שגנאי הוא לתלמיד חכם שיצא כשהוא מבושם לשוק.**
 
 footnotes:
 ³⁷⁸ אין הכונה לחשיבות בגוף הדבר דלענין זה חביב עדיף, אלא חשוב בברכתו כמ"ש רבינו לט, א מא, א ע"ש, וכל שהנאתו יותר חשובה אף הברכה שמברך עליה יותר חשובה, ועד"ז צ"ל להרא"ש שסובר דבאין ברכותיהם שוות ליכא דיני קדימה דחביב וחשוב כלל ומ"מ פליגי הכא ביין ושמן, דלאו משום קדימה בעלמא מיירי הכא אלא איזה הנאה מחייבת טפי בברכה, ולהרי"ף דבאין ברכותיהם שוות אזלינן בתר חביב ג"כ י"ל כן, והרשב"א מא, א כתב דב"ש וב"ה פליגי איזה מהם נחשב חביב יותר ע"ש.
@@ -31432,7 +31432,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:9](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/43b:9)
 
 
-**תנו רבנן ששה דברים גנאי הוא לתלמיד חכם אל יצא כשהוא מבושם לשוק ואל יצא יחידי בלילה ואל יצא במנעלים המטולאים ואל יספר עם אשה בשוק ואל יסב בחבורה של עמי הארץ ואל יכנס באחרונה לבית המדרש ויש אומרים אל יפסיע פסיעה גסה ולא יהלך בקומה זקופה. אל יצא כשהוא מבושם לשוק במקום שחשודין על משכב זכור ולא אמרן אלא בבגדו אבל בגופו זיעה מעברא ליה ואל יצא יחידי בלילה משום חשדא ולא אמרן אלא דלא קביע ליה עידנא אבל קביע ליה עידנא**פי' ללמוד לפני רבו **מידע ידעי דלעידניה קא אזיל ואל יצא במנעלים המטולאים בטלאי על גבי טלאי ובפנתא**פי' עור של מעלה **ובימות החמה אבל בגלדא**פי' עור של מטה **או בימות הגשמים לית לן בה ואל יספר עם אשה בשוק ואפילו היא אשתו או בתו או אחותו לפי שאין הכל בקיאין בקרובותיו ואל (יצא) [יסב] בחבורה של עמי הארץ דילמא אתי לאמשוכי בתרייהו ואל יכנס באחרונה לבית המדרש דילמא חשדי ליה בפושעים ואל יפסיע פסיעה גסה דאמר [מר] פסיעה גסה נוטלת אחד מחמש מאות ממאור עיניו של אדם מאי תקנתיה ליהדריה בקדושא דבי שמשי ואל יהלך בקומה זקופה משום שנאמר מלא כל הארץ כבודו.**פי' שחייב לראות את עצמו כאילו שכינה על ראשו.
+**תנו רבנן ששה דברים גנאי הוא לתלמיד חכם אל יצא כשהוא מבושם לשוק ואל יצא יחידי בלילה ואל יצא במנעלים המטולאים ואל יספר עם אשה בשוק ואל יסב בחבורה של עמי הארץ ואל יכנס באחרונה לבית המדרש ויש אומרים אל יפסיע פסיעה גסה ולא יהלך בקומה זקופה. אל יצא כשהוא מבושם לשוק במקום שחשודין על משכב זכור ולא אמרן אלא בבגדו אבל בגופו זיעה מעברא ליה ואל יצא יחידי בלילה משום חשדא ולא אמרן אלא דלא קביע ליה עידנא אבל קביע ליה עידנא** פי' ללמוד לפני רבו **מידע ידעי דלעידניה קא אזיל ואל יצא במנעלים המטולאים בטלאי על גבי טלאי ובפנתא** פי' עור של מעלה **ובימות החמה אבל בגלדא** פי' עור של מטה **או בימות הגשמים לית לן בה ואל יספר עם אשה בשוק ואפילו היא אשתו או בתו או אחותו לפי שאין הכל בקיאין בקרובותיו ואל (יצא) [יסב] בחבורה של עמי הארץ דילמא אתי לאמשוכי בתרייהו ואל יכנס באחרונה לבית המדרש דילמא חשדי ליה בפושעים ואל יפסיע פסיעה גסה דאמר [מר] פסיעה גסה נוטלת אחד מחמש מאות ממאור עיניו של אדם מאי תקנתיה ליהדריה בקדושא דבי שמשי ואל יהלך בקומה זקופה משום שנאמר מלא כל הארץ כבודו.** פי' שחייב לראות את עצמו כאילו שכינה על ראשו.
 
 
 
@@ -31455,7 +31455,7 @@ footnotes:
 
 
 [רי"ף לב, א]
-**מי הוי מידי דהוי מליח עיקר ופת טפלה אמר רב אחא בריה דרב אדא אמר רב יוסי באוכלי פירות גינוסר שנינו.**פי' שמתוך מתיקותן נותנין בהן מלח הרבה ומתוך המלח צריך למעט פת ומכל מקום הפירות עיקר³⁸⁵. פי' והוא חלקו של נפתלי, ושמעתי מפי מורי החכם הגדול ר' יצחק הלוי בר' שמואל ז"ל שזהו שתרגם אנקלוס [בראשית מט, כא] ואחסנתיה תהא מעבדא פירין יהון מודין ומברכין עליהון, לפי שהן טעונין ברכה לעולם ואין נפטרין בפת כשאר פירות³⁸⁶.
+**מי הוי מידי דהוי מליח עיקר ופת טפלה אמר רב אחא בריה דרב אדא אמר רב יוסי באוכלי פירות גינוסר שנינו.** פי' שמתוך מתיקותן נותנין בהן מלח הרבה ומתוך המלח צריך למעט פת ומכל מקום הפירות עיקר³⁸⁵. פי' והוא חלקו של נפתלי, ושמעתי מפי מורי החכם הגדול ר' יצחק הלוי בר' שמואל ז"ל שזהו שתרגם אנקלוס [בראשית מט, כא] ואחסנתיה תהא מעבדא פירין יהון מודין ומברכין עליהון, לפי שהן טעונין ברכה לעולם ואין נפטרין בפת כשאר פירות³⁸⁶.
 
 footnotes:
 ³⁸⁵ מפרש רבינו דמליח דמתני' היינו פירות גינוסר שהיו מולחים אותם הרבה עד שקראום מתוך כך מליח וכ"כ תר"י וכן משמע ברש"י וכ"מ לשון רי"ו נט"ז ח"ב (קמג, ב), אמנם ברש"י נראה דהם בעצם חשובים יותר מן הפת ומיירי באוכל פת לסעוד הלב וכמו דסברה הגמ' בתחלה דפריך מי איכא מידי וכו' ואפ"ה פירות עיקר, משא"כ לרבינו ותר"י אין זה כלל מצד חשיבותם אלא דמחמת המלח צריך לפת ונמצא שאין אוכל הפת מחמת עצמה אלא בכדי שיוכל לאכול הפירות וכמ"ש רבינו לעיל לז, א ע"ש. ושאר ראשונים מפרשים דאוכלי פירות גינוסר אוכלים גם מליח ומחמת המליח זקוקים לפת, ואף רבינו מודה בכה"ג, דאין טעם לחלק בזה, ובדבריו לעיל לז, א מבואר דאף באוכל מליח בלא פירות ומחמת זה אוכל פת להכשיר את פיו הו"ל פת טפל ע"ש בהע' 62 בזה, אלא דכנראה קשיא לרבינו ותר"י קו' תוס' דפירות יחשבו עיקר והמליח והפת יפטרו על ידם, ולכן פירש דהפירות עצמם מלוחים ומיקרו מליח, ועמ"ש לעיל הע' 252 דמוכח מזה דגם כשאוכל הטפל אחר העיקר פטור מלברך דאל"כ ל"ק קו' תוס' כיון דאוכל המליח אחר הפירות ול"צ לומר דאכלו במעמד אחר או שלא היה דעתו עליו ע"ש בזה, ובתוריה"ח משמע דלכן מליח עיקר כיון שאי אפשר לאכול פירות גינוסר בלא מליח (ומבואר בזה מש"כ בתוס' הרא"ש דאפשר לאכול מליח בלא פת ולכאורה צ"ל דאי אפשר אך לפ"ז אם לא היה אפשר היתה פת עיקר) אך אינו מובן למה יחשב עיקר משום זה ואולי אין כונתו לזה (וע' שעה"צ רב סקל"ה), ובריא"ז משמע דאין המליח בא להעביר מתיקות הפירות אלא שאוהבים לאכול מליח לאחר שאכלו הפירות וא"ש לפ"ז הא דאינם פוטרים למליח. ועמ"ש בגדרי עיקר וטפל לעיל הע' 65, 253. ועיין עוד בהערות 13, 51, 52, 53, 61, 62, 63, 157, 243, 252, 271 כמה פרטים בענין זה.
@@ -31530,7 +31530,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/44a:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/44a:8)
 
 
-**אמר רבי יעקב בר אידי אמר רבי חנינא כל שהוא מחמשת המינין בתחלה מברך עליו בורא מיני מזונות.**פי' והם מבושלים בקדרה⁴⁰⁰. **ולבסוף ברכה אחת מעין שלש.**פי' חמשת המינין הם חטה ושעורה וכוסמין ושבולת שועל ושיפון וכולן בכלל חטה ושעורה דכוסמין מין חטין (ומין שעורים שבולת שועל ושיפון) [ושבולת שועל ושיפון מין שעורים]⁴⁰¹.
+**אמר רבי יעקב בר אידי אמר רבי חנינא כל שהוא מחמשת המינין בתחלה מברך עליו בורא מיני מזונות.** פי' והם מבושלים בקדרה⁴⁰⁰. **ולבסוף ברכה אחת מעין שלש.** פי' חמשת המינין הם חטה ושעורה וכוסמין ושבולת שועל ושיפון וכולן בכלל חטה ושעורה דכוסמין מין חטין (ומין שעורים שבולת שועל ושיפון) [ושבולת שועל ושיפון מין שעורים]⁴⁰¹.
 
 footnotes:
 ⁴⁰⁰ דאילו אפויין מברך המוציא (ואף בבאה בכיסנין בדקבע סעודה עכ"פ) ואינן מבושלין לאו מזון נינהו.
@@ -31542,7 +31542,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/44a:9](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/44a:9)
 
 
-**אמר רבה בר מרי אמר רבי יהושע בן לוי כל שהוא משבעת המינין בתחלה מברך עליו בורא פרי העץ ולבסוף ברכה אחת מעין שלש.**פי' שבעת המינין הן המפורשין בכתוב חטה ושעורה⁴⁰² וגפן ותאנה ורמון וזיתים ודבש היינו תמרים. **אמר ליה אביי לרב דימי ברכה אחת מעין שלש מאי היא אמר ליה דחמשת המינין על המחיה ועל הכלכלה ועל תנובת השדה ועל ארץ חמדה טובה ורחבה שנתת והנחלת את אבותינו רחם ה' אלהינו עלינו ועל ישראל עמך ועל ירושלים עיר קדשך ועל ציון משכן כבודך ובנה ירושלים עירך במהרה בימינו ונאכל מפריה ונשבע מטובה ונברך עליה בקדושה ובטהרה כי קל טוב ומטיב אתה בא"י על הארץ ועל המחיה דפירי על העץ ועל פרי העץ דחמרא על הגפן ועל פרי הגפן מחתם מאי חתים**פי' בשל פירות **רב חסדא אמר על הארץ ועל הפירות ורבי יוחנן [אמר] על הארץ ועל פירותיה אמר רב עמרם ולא פליגי הא לן והא להו⁴⁰³.**פי' הילכך בפירות ארץ ישראל ואפילו הבאים משם לכאן מסתברא דחתמינן על הארץ ועל פירותיה⁴⁰⁴, ובחמשת המינין חתמינן על המחיה ועל הכלכלה⁴⁰⁵ ובהא לא ידעינן לאפרושי בין דידן לדידהו⁴⁰⁶.
+**אמר רבה בר מרי אמר רבי יהושע בן לוי כל שהוא משבעת המינין בתחלה מברך עליו בורא פרי העץ ולבסוף ברכה אחת מעין שלש.** פי' שבעת המינין הן המפורשין בכתוב חטה ושעורה⁴⁰² וגפן ותאנה ורמון וזיתים ודבש היינו תמרים. **אמר ליה אביי לרב דימי ברכה אחת מעין שלש מאי היא אמר ליה דחמשת המינין על המחיה ועל הכלכלה ועל תנובת השדה ועל ארץ חמדה טובה ורחבה שנתת והנחלת את אבותינו רחם ה' אלהינו עלינו ועל ישראל עמך ועל ירושלים עיר קדשך ועל ציון משכן כבודך ובנה ירושלים עירך במהרה בימינו ונאכל מפריה ונשבע מטובה ונברך עליה בקדושה ובטהרה כי קל טוב ומטיב אתה בא"י על הארץ ועל המחיה דפירי על העץ ועל פרי העץ דחמרא על הגפן ועל פרי הגפן מחתם מאי חתים** פי' בשל פירות **רב חסדא אמר על הארץ ועל הפירות ורבי יוחנן [אמר] על הארץ ועל פירותיה אמר רב עמרם ולא פליגי הא לן והא להו⁴⁰³.** פי' הילכך בפירות ארץ ישראל ואפילו הבאים משם לכאן מסתברא דחתמינן על הארץ ועל פירותיה⁴⁰⁴, ובחמשת המינין חתמינן על המחיה ועל הכלכלה⁴⁰⁵ ובהא לא ידעינן לאפרושי בין דידן לדידהו⁴⁰⁶.
 
 footnotes:
 ⁴⁰² בא לפרש מה הן ז' המינים מיהו לא איירי בחטה ושעורה, דחטה ושעורה בכוסס מברך בפה"א וליכא מעין שלש, ובפת או תבשיל מברך המוציא או במ"מ.
@@ -31596,7 +31596,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/44a:13](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/44a:13)
 
 
-**מתני'. השותה מים לצמאו אומר שהכל נהיה בדברו רבי טרפון אומר בורא נפשות רבות.**פי' ולרבי טרפון ליכא בהו ברכה לאחריו כיון דבריך בורא נפשות רבות לפניו דהיא ברכה הבאה לאחריו⁴¹⁶. והאי דנקט לצמאו משום דמיא לא זייני כלל⁴¹⁷ לפי שאינן אלא יסוד אחד ואינן⁴¹⁸ פועלות במורכב אלא כעין משוש, לפיכך אין לברך עליהן אלא כששותה לצמאו דמיתהני לשבר צמאו, ולפיכך אמר בהו רבי טרפון בורא נפשות רבות וחסרונן דאפילו [שהכל]⁴¹⁹ ליכא לברוכי בהו אלא בורא תשלום חסרון הבריות, ומודה רבי טרפון בשאר דברים דמברך בהו שהכל ואחריהן בורא נפשות.
+**מתני'. השותה מים לצמאו אומר שהכל נהיה בדברו רבי טרפון אומר בורא נפשות רבות.** פי' ולרבי טרפון ליכא בהו ברכה לאחריו כיון דבריך בורא נפשות רבות לפניו דהיא ברכה הבאה לאחריו⁴¹⁶. והאי דנקט לצמאו משום דמיא לא זייני כלל⁴¹⁷ לפי שאינן אלא יסוד אחד ואינן⁴¹⁸ פועלות במורכב אלא כעין משוש, לפיכך אין לברך עליהן אלא כששותה לצמאו דמיתהני לשבר צמאו, ולפיכך אמר בהו רבי טרפון בורא נפשות רבות וחסרונן דאפילו [שהכל]⁴¹⁹ ליכא לברוכי בהו אלא בורא תשלום חסרון הבריות, ומודה רבי טרפון בשאר דברים דמברך בהו שהכל ואחריהן בורא נפשות.
 
 footnotes:
 ⁴¹⁶ מפרש רבינו דר"ט אלפניו קאי, וכ"ה בתוס' מה, א ובשא"ר, וע' רש"י עירובין יד, ב. וברשב"א ס"פ כתב דלר"ט מברך בנ"ר בין לפניו בין לאחריו דתרי מילי נינהו דלפניו משום שלא יהא מעילה דאין נוטל ההנאה כשלו אלא כמתנת בוראו ולאחריו משום הודאה על שנהנה אך רבינו סובר דמ"מ כיון שכבר אמר שבח זה דבנ"ר לפניו אין לחזור ולאומרו לאחריו.
@@ -31610,7 +31610,7 @@ footnotes:
 
 
 [רי"ף לב, ב]
-**לאפוקי מאי.**פי' דמיא לא שתי איניש אלא לצמאו⁴²⁰, ואמרינן **למיעוטי דחנקתיה אומצא.**ומיהו דוקא במיא הוא דלא מברך בדחנקתיה אומצא משום דלאו מידי דהנאה הוא אבל ביין ושאר משקין ודאי מברך דמכל מקום הא איתהני⁴²¹.
+**לאפוקי מאי.** פי' דמיא לא שתי איניש אלא לצמאו⁴²⁰, ואמרינן **למיעוטי דחנקתיה אומצא.** ומיהו דוקא במיא הוא דלא מברך בדחנקתיה אומצא משום דלאו מידי דהנאה הוא אבל ביין ושאר משקין ודאי מברך דמכל מקום הא איתהני⁴²¹.
 
 footnotes:
 ⁴²⁰ קשיא ליה לרבינו דהא אתי לאפוקי כששותה סתם ואינו צמא דכל כה"ג אינו מברך, דלית בהו הנאה אלא כשהוא צמא כמ"ש רבינו במתני', ותי' דכונת הגמ' דלמה ישתה אם אינו לצמאו וכל ששותה ודאי הוא לצמאו, ומשני דחנקתיה אומצא. וע' ביאה"ל סי' רד ס"ז דהוכיח מדברי רבינו דכל שאין שותה לצמאו וכגון להצטרף לזימון אינו מברך, והביא שם דכן מוכח בר"מ ושכ"כ באדרת אליהו ע"ש.
@@ -31625,7 +31625,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:1)
 
 
-**רבי טרפון אומר בורא נפשות. אמר ליה רבה בר רב חנא לאביי הלכתא מאי אמר ליה פוק חזי מאן עמא דבר.**זו ראיה לדברינו שלא נחלק רבי טרפון אלא במים דאי בשאר מינין מי מספקא ליה לרבה בר בר חנא הא בכולי פירקין אמרינן להדיא שהכל אלא כדפרישנא, ומשום דמסתבר טעמיה דרבי טרפון אסתפקא ליה, אי נמי דשמיע ליה מאן דאמר דהילכתא כותיה, ואמר ליה פוק חזי מה עמא דבר והיינו שהכל נהיה בדברו.
+**רבי טרפון אומר בורא נפשות. אמר ליה רבה בר רב חנא לאביי הלכתא מאי אמר ליה פוק חזי מאן עמא דבר.** זו ראיה לדברינו שלא נחלק רבי טרפון אלא במים דאי בשאר מינין מי מספקא ליה לרבה בר בר חנא הא בכולי פירקין אמרינן להדיא שהכל אלא כדפרישנא, ומשום דמסתבר טעמיה דרבי טרפון אסתפקא ליה, אי נמי דשמיע ליה מאן דאמר דהילכתא כותיה, ואמר ליה פוק חזי מה עמא דבר והיינו שהכל נהיה בדברו.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 45a:2
@@ -31633,7 +31633,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:2)
 
 
-**תנו רבנן⁴²² אחד שכר תמרים ואחד שכר שעורים ואחד שמרי יין מברכין עליהן שהכל אחרים אומרים שמרים שיש בהן טעם יין מברכין עליהן בורא פרי הגפן רבה ורב יוסף דאמרי תרויהו אין הלכה כאחרים.**כתיבנא פירושא וטעמא דפלוגתייהו בע"ז [ל, א]⁴²³ ובפסחים⁴²⁴ בסייעתא דשמיא.
+**תנו רבנן⁴²² אחד שכר תמרים ואחד שכר שעורים ואחד שמרי יין מברכין עליהן שהכל אחרים אומרים שמרים שיש בהן טעם יין מברכין עליהן בורא פרי הגפן רבה ורב יוסף דאמרי תרויהו אין הלכה כאחרים.** כתיבנא פירושא וטעמא דפלוגתייהו בע"ז [ל, א]⁴²³ ובפסחים⁴²⁴ בסייעתא דשמיא.
 
 footnotes:
 ⁴²² ב"ב צו, ב.
@@ -31654,7 +31654,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:4)
 
 
-**שלשה שאכלו כאחת חייבין לזמן¹ אכל דמאי ומעשר ראשון שניטלה תרומתו ומעשר שני והקדש שנפדו והשמש שאכל כזית.**פי' אע"פ שאינו יושב עמהם².**והכותי מזמנין עליו.**סבר תנא דמתניתין דכותיים גרי צדק הם, ואידך מתניתין מפרשינן לה בגמרא.
+**שלשה שאכלו כאחת חייבין לזמן¹ אכל דמאי ומעשר ראשון שניטלה תרומתו ומעשר שני והקדש שנפדו והשמש שאכל כזית.** פי' אע"פ שאינו יושב עמהם². **והכותי מזמנין עליו.** סבר תנא דמתניתין דכותיים גרי צדק הם, ואידך מתניתין מפרשינן לה בגמרא.
 
 footnotes:
 ¹ עיין בדברי רבינו נ, ב מאימתי חל חיוב זימון. ועיין בדברי רבינו מב, ב ובהע' 315 לענין אופן צירופם וקביעותם, וכן במש"כ שם על איזה מאכל מזמנין.
@@ -31666,7 +31666,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:5)
 
 
-**אכל טבל ומעשר ראשון שלא ניטלה תרומתו ומעשר שני והקדש שלא נפדו והשמש שאכל פחות מכזית והנכרי אין מזמנין עליהם.**פי' טעמא דמתניתין בכל הני, משום דבשום מאכל עבירה ליכא ברכה³, ולא תימא דוקא זימון הוא דקאמר⁴ דהא קתני בהדיא בהדייהו והשמש שאכל פחות מכזית מי איכא למימר דזימון הוא דליכא אבל ברכה מברך בפחות מכזית אלא ודאי דאינו מברך כלל, דאם איתה בהני דלעיל דאכלי איסור דמברכי כלל פירושי הוה מפרשינן לה בגמרא⁵, והדין נותן דאיך יברך אין זה מברך אלא מנאץ ואין זה אלא מזכיר עון⁶, תדע לך הרי שהיה אוכל חזיר ונבלה יברך⁷, ולא עוד [אלא] אפילו אוכל אותן בהיתר כגון חולה שיש בו סכנה וצריך להן אין לברך על אכילתו זאת⁸, וכן כתב הרב ר' משה ז"ל⁹. וכן הדין בודאי באיסורין דרבנן¹⁰ באוכל אותן באיסור, אבל אוכל אותן בהיתר, כגון חולה שיש בו סכנה, או מעשה שבת על ידי גוי בחולה שאין בו סכנה¹¹, נראה ודאי שמברך שכיון שהתירוהו והוא טעון ברכה מן התורה ודאי מברך לפי [ש]היום מותר הוא לאכילה ומאכל זה מותר הוא אלא שנעשה בו מלאכת איסור ומלאכה הותרה לגבי האי¹². ומכאן למי שהוצרך ואכל ביום הכפורים אע"פ שאכל בהיתר אין לו לברך לא לפניו ולא לאחריו, דכיון דיום זה אסור הוא לאכול הוו להו כולהו מאכלות לגבי האי יומא כחזיר ונבלה¹³, ותו דלאו מידי דהנאה הוא אלא דצערא¹⁴, ואע"ג דלא סגיא דלא מתהני, הנאתו על ידי אונס ולא שייך לברוכי בהא¹⁵, וזה כדין אשה שנאנסה ותחלתה באונס וסופה ברצון דחשבינן לה אונס [כתובות נא, ב].
+**אכל טבל ומעשר ראשון שלא ניטלה תרומתו ומעשר שני והקדש שלא נפדו והשמש שאכל פחות מכזית והנכרי אין מזמנין עליהם.** פי' טעמא דמתניתין בכל הני, משום דבשום מאכל עבירה ליכא ברכה³, ולא תימא דוקא זימון הוא דקאמר⁴ דהא קתני בהדיא בהדייהו והשמש שאכל פחות מכזית מי איכא למימר דזימון הוא דליכא אבל ברכה מברך בפחות מכזית אלא ודאי דאינו מברך כלל, דאם איתה בהני דלעיל דאכלי איסור דמברכי כלל פירושי הוה מפרשינן לה בגמרא⁵, והדין נותן דאיך יברך אין זה מברך אלא מנאץ ואין זה אלא מזכיר עון⁶, תדע לך הרי שהיה אוכל חזיר ונבלה יברך⁷, ולא עוד [אלא] אפילו אוכל אותן בהיתר כגון חולה שיש בו סכנה וצריך להן אין לברך על אכילתו זאת⁸, וכן כתב הרב ר' משה ז"ל⁹. וכן הדין בודאי באיסורין דרבנן¹⁰ באוכל אותן באיסור, אבל אוכל אותן בהיתר, כגון חולה שיש בו סכנה, או מעשה שבת על ידי גוי בחולה שאין בו סכנה¹¹, נראה ודאי שמברך שכיון שהתירוהו והוא טעון ברכה מן התורה ודאי מברך לפי [ש]היום מותר הוא לאכילה ומאכל זה מותר הוא אלא שנעשה בו מלאכת איסור ומלאכה הותרה לגבי האי¹². ומכאן למי שהוצרך ואכל ביום הכפורים אע"פ שאכל בהיתר אין לו לברך לא לפניו ולא לאחריו, דכיון דיום זה אסור הוא לאכול הוו להו כולהו מאכלות לגבי האי יומא כחזיר ונבלה¹³, ותו דלאו מידי דהנאה הוא אלא דצערא¹⁴, ואע"ג דלא סגיא דלא מתהני, הנאתו על ידי אונס ולא שייך לברוכי בהא¹⁵, וזה כדין אשה שנאנסה ותחלתה באונס וסופה ברצון דחשבינן לה אונס [כתובות נא, ב].
 
 footnotes:
 ³ יש להסתפק בכונת רבינו, אם כונתו דכיון דהאוכל איסור אינו מברך בהמ"ז ממילא ליכא זימון, או דילמא אף דהאוכל איסור אין מברך בהמ"ז שייך לצרפו לזימון אלא דברכת זימון גופא ליכא במאכל עבירה כמו בהמ"ז, ופשטות לשונו משמע כאופן הראשון, וכן משמע ממה שהוכיח מההיא דשמש שאכל פחות מכזית דלא דוקא זימון קאמר, וצ"ע דאמנם מוכח מהתם דבמה שאמר 'אין מזמנין עליו' אין ללמוד מזה דאין מזמנין אבל מברך בהמ"ז דהא בפחות מכזית אינו מברך, אך אכתי איכא למימר דמתני' לענין זימון גרידא מיתניא ולא מיירי כלל בבהמ"ז, ואף דבפחות מכזית ליכא ברכה מ"מ הו"א דמצטרף לזימון קמ"ל הלכה בהל' זימון דאין מזמנין אלא על האוכל כזית, וממילא לענין מאכל איסור י"ל דאין מזמנין עליו אבל ברכה מברך, וע"כ סובר רבינו דכיון דליכא ברכה ליכא זימון ונמצא דלענין פחות מכזית אינו דינא בהל' זימון כלל אלא בהל' בהמ"ז וממילא אף הא דאין מזמנין אמאכל עבירה מתפרש כן דליכא ברכה וממילא ליכא זימון, ואף דבנשים עבדים וקטנים איכא ברכה רק זימון ליכא, בבא בפ"ע היא, ואדרבה מדלא עירבן בהדי נכרי ופחות מכזית ומאכל עבירה משמע כרבינו דבבא קמייתא בהל' בהמ"ז מיירי ובבא בתרייתא בהל' צירוף לזימון (ויש לדחות דל"ש לומר בהו מזמנין עליו אלא עליהם), ועיין מש"כ להלן מח, א גבי צירוף אוכל ירק לעשרה ולשלשה שנתבאר בדעת רבינו דבעינן שלשה המחוייבים בבהמ"ז, אבל דעת רש"י ורוב הראשונים אינה כן ע"ש בהע' 156, ונמצא פירושא דמתני' לרבינו דבמאכל עבירה ופחות מכזית ליכא בהמ"ז וממילא ליכא זימון, משא"כ לרש"י הל' זימון קמ"ל דבמאכל עבירה ופחות מכזית אין מצטרף לזימון, ואף דרש"י כתב כרבינו דליכא ברכה במאכל עבירה אין כונתו דכיון דאין מברך בהמ"ז אין מצטרף אלא כמבואר ברש"י מז, א ד"ה הא דהויא לה ברכת זימון באה בעבירה, והר"מ כתב בפ"א הי"ט דהאוכל באיסור אינו מברך ולענין זימון לא כתב כלל דין אוכל באיסור ואם סבר כרש"י הו"ל לאשמועינן דאין מצטרף לזימון משום דברכת זימון באה בעבירה וע"כ סובר כרבינו דלא קמ"ל מתני' אלא דליכא ברכה וממילא ליכא זימון (ועמ"ש שם מח, א דגם הר"מ סובר דצריך שלשה אוכלי פת לזימון), והא דלא תני אין מברכין י"ל דקמ"ל הא גופא דאין מצטרף לשלשה אלא המברך בהמ"ז, ונפ"מ בזה בעשירי שאכל מאכל עבירה דלרבינו והר"מ מצטרף דהא ל"צ עשרה המברכים בהמ"ז דאוכל ירק ג"כ מצטרף, משא"כ לרש"י אינו מצטרף, וכ"כ הריטב"א פ"ה הי"ט דאף דהאוכל איסור אין מברך הו"א דנעשה סניף לזמן עליו להכי אשמעינן מתני' דאף סניף לזימון אינו נעשה דאין זימון אמאכל עבירה ואף בעשירי שאכל איסור אין מצטרף וכן לענין שמש הו"א דאף באכל פחות מכזית דליכא ברכה מ"מ נעשה סניף לזימון קמ"ל דגם לזימון בעינן אכילת כזית עכ"ד והוא כדרכו של רש"י וכמש"נ, ועיין ב"י וב"ח וט"ז סי' קצו. ועיין היטב בתוס' ד"ה אכל דמשמע דמש"כ בתירוצם דאין ברכה באכילת איסור וכדאיתא בב"ק צד, א לא נתחדש בתירוצם, אלא דאף דאין ברכה באכילת איסור סברי בקושייתם דמ"מ שנים שאכלו היתר ואחד אכל טבל אפשר לצרפו אף שהוא אינו מברך ורק משום שאינם יכולים לאכול עמו אינו מצטרף עמם, ובתירוצם חידשו דהא דליכא ברכה באכילת איסור אינו משום דהוי ברכה בעבירה אלא משום דאכילת איסור אינה אכילה ואף שלישי שאכל טבל ליכא שלשה שאכלו לזמן יחד, (ולדרך המהרש"ל גם בתירוצם אין הטעם משום דליכא ברכה באכילת איסור אלא דכיון דהם אינם יכולים לאכול עמו וגם הוא אסור באכילה זו אינו מצטרף ולפ"ז ודאי מוכח כמ"ש, ועיין במהרש"א מש"פ בדבריהם וצ"ע דלא כתבו כלל דאין קביעות וחבורה לאיסור וגם משמע דהביאו מב"ק דליכא ברכה אאיסור ולא שהביאו דהוי ניאוץ וממילא אין קביעות וחבורה לדבר ניאוץ, ועיין להלן הע' 6). ועיין מאירי מז, א.
@@ -31705,7 +31705,7 @@ footnotes:
 
 
 [רי"ף לג, א]
-**נשים ועבדים וקטנים אין מזמנין עליהן.**פי' עבדים דלא חזו לאצטרופי בהדן²¹, נשים משום פריצותא²², וקטנים משום דלאו בני חיובא²³, הא כל היכא דלא בעינן להו לצירופא דלא צריכינן לצירופא דידהו כיון דאיכא שלשה בר מינייהו ודאי מזמנין עמהם²⁴, וכן הם מזמנין לעצמן²⁵.**ועד כמה מזמנין עד כזית רבי יהודה אומר עד כביצה²⁶.**
+**נשים ועבדים וקטנים אין מזמנין עליהן.** פי' עבדים דלא חזו לאצטרופי בהדן²¹, נשים משום פריצותא²², וקטנים משום דלאו בני חיובא²³, הא כל היכא דלא בעינן להו לצירופא דלא צריכינן לצירופא דידהו כיון דאיכא שלשה בר מינייהו ודאי מזמנין עמהם²⁴, וכן הם מזמנין לעצמן²⁵. **ועד כמה מזמנין עד כזית רבי יהודה אומר עד כביצה²⁶.**
 
 footnotes:
 ²¹ צ"ע דלא ביאר למה לא חזו, וי"ל משום דעבד אין מחוייב בכל המצוות כאיש אין ראוי להצטרף לחבורתנו (ע"ד הא דאין מזמנים על ע"ה עיין בגמ' מז, ב) ומ"מ בנשים הוצרך לטעמא דפריצותא דבנשים אין זה מצד חסרון בקדושת ישראל משא"כ בעבד דהוא מצד חסרון בקדושת ישראל (וגם זיל טפי עיין מנחות מג, ב ובדברי רבינו לקמן ס, ב) ובנשים ועבדים הוצרכו בגמ' לטעמא דפריצותא אף דעבד גרע בקדושתו מאשה מ"מ כיון דלמעשה שוים בחיובי המצוות ראוי להצטרף עמם אלמלא טעמא דפריצותא. ויותר נראה שהוא ט"ס וצ"ל פי' דלא חזו לאיצטרופי בהדן עבדים ונשים משום פריצותא כו' הא כל היכא דלא בעינן להו לצירופא וכו', והכונה כתר"י כאן דעבדים ואנשים איכא פריצותא משום משכב זכור וכ"כ רש"י בגמ' גבי עבדים וקטנים.
@@ -31721,7 +31721,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:8)
 
 
-[גמ']**מנא הני מילי.**פי' דזימון בשלשה ושלשה חייבין לזמן²⁷.**אמר רב אסי דאמר קרא גדלו לה' אתי.**פי' גדלו לשון רבים, ומסתמא שנים, ואתי הא תלתא, והתם כד הוו שלשה קאמר גדלו להוסיף ברכה, והיינו זימון דמוסיפין ברכת זימון, ומדרבנן הוא ודאי וקרא אסמכתא בעלמא²⁸.
+[גמ'] **מנא הני מילי.** פי' דזימון בשלשה ושלשה חייבין לזמן²⁷. **אמר רב אסי דאמר קרא גדלו לה' אתי.** פי' גדלו לשון רבים, ומסתמא שנים, ואתי הא תלתא, והתם כד הוו שלשה קאמר גדלו להוסיף ברכה, והיינו זימון דמוסיפין ברכת זימון, ומדרבנן הוא ודאי וקרא אסמכתא בעלמא²⁸.
 
 footnotes:
 ²⁷ כרבי להלן מח, ב דעיקר ברכת זימון מגדלו לה' אתי נפקא, ואף דגם לת"ק ילפינן מגדלו דזימון בשלשה משמע לרבינו דאעיקר חיוב זימון קאמר מנא הני מילי, אך בה"ג כתב מנלן דעד דהוו תלתא, ועיין ברש"י.
@@ -31733,7 +31733,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:9](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45a:9)
 
 
-**אמר רב חנן בר אבא מנין לעונה אמן שלא יגביה קולו יותר מן המברך שנאמר גדלו לה' אתי.**פי' וענית אמן היינו גדלו²⁹, וקאמר אתי דהיינו שוה לו, והיינו שוה לקולו.
+**אמר רב חנן בר אבא מנין לעונה אמן שלא יגביה קולו יותר מן המברך שנאמר גדלו לה' אתי.** פי' וענית אמן היינו גדלו²⁹, וקאמר אתי דהיינו שוה לו, והיינו שוה לקולו.
 
 footnotes:
 ²⁹ דגדלו לה' אתי משמע דאחד מברך והשני עונה, דומיא דזימון דאחד אומר נברך והשאר עונים ברוך הוא.
@@ -31747,7 +31747,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45b:1)
 
 
-**אמר אביי נקיטינן שנים שאכלו מצוה ליחלק.**פי' דאין זימון בשנים וכיון דאין בהם זימון הוא הדין דאין אחד מברך והשני יוצא דמצוה על כל אחד לברך³⁰.**תניא נמי הכי שנים שאכלו מצוה ליחלק במה דברים אמורים בשניהם סופרים אבל אחד סופר ואחד בור סופר מברך ובור יוצא.**פי' דעדיפא ליה לצאת בברכת סופר, בעונה אחריו אמן או בשומע דקיימא לן [בסוכה לח, ב] דשומע כעונה³¹, משיצא בברכת עצמו³², ויוצא בברכת חבירו ואע"ג דלאו בזימון³³, דמן הדין ברכת המזון הרי היא כשאר כל הברכות וכל אחד מוציא לחבירו³⁴, אלא דרבנן אסמכוה למילתא לזימון בשלשה משום ברב עם הדרת מלך דליצטרכו לאצטרופי ולברוכי³⁵, והיכא דסופר ובור אוקמוה רבנן אדינא ואפילו בלא זימון סופר מברך ובור יוצא דברכת סופר עדיפא³⁶, ומיהו דוקא בשהסופר אכל, הא לא אכל לא³⁷, דלא אמרו רבנן במילתא כולי האי, ואע"ג דמדינא ודאי אע"ג דלא אכל מפיק, משום דמדינא ברכת המזון לאו ברכת הנהנין הוא דכי לא יצא מוציא ואם יצא אינו מוציא, אלא אע"פ שיצא או שלא אכל בדין הוא שיוציא³⁸, אלא דרבנן הוא דעשאוה כעין ברכת הנהנין שאינו מוציא אלא בשאכל, לפי שהיא באה על הנאה³⁹, ורמיזא בירושלמי [כה, ב] מדכתיב ואכלת ושבעת מי שאכל הוא יברך, ומיהו מדרבנן בעלמא, דאילו מקרא ודאי ליכא למישמע מינה מידי, דודאי חובה על מי שאכל הוא, ואפילו הכי אחרים מוציאין דשומע כמברך⁴⁰, ואילו הוה דאורייתא דוקא לא פטרוה רבנן בזימון, ואע"ג דאסמכוה רבנן לזימון אקראי, קראי לאו בהכי איירו כלל אלא אסמכתא בעלמא נינהו⁴¹.
+**אמר אביי נקיטינן שנים שאכלו מצוה ליחלק.** פי' דאין זימון בשנים וכיון דאין בהם זימון הוא הדין דאין אחד מברך והשני יוצא דמצוה על כל אחד לברך³⁰. **תניא נמי הכי שנים שאכלו מצוה ליחלק במה דברים אמורים בשניהם סופרים אבל אחד סופר ואחד בור סופר מברך ובור יוצא.** פי' דעדיפא ליה לצאת בברכת סופר, בעונה אחריו אמן או בשומע דקיימא לן [בסוכה לח, ב] דשומע כעונה³¹, משיצא בברכת עצמו³², ויוצא בברכת חבירו ואע"ג דלאו בזימון³³, דמן הדין ברכת המזון הרי היא כשאר כל הברכות וכל אחד מוציא לחבירו³⁴, אלא דרבנן אסמכוה למילתא לזימון בשלשה משום ברב עם הדרת מלך דליצטרכו לאצטרופי ולברוכי³⁵, והיכא דסופר ובור אוקמוה רבנן אדינא ואפילו בלא זימון סופר מברך ובור יוצא דברכת סופר עדיפא³⁶, ומיהו דוקא בשהסופר אכל, הא לא אכל לא³⁷, דלא אמרו רבנן במילתא כולי האי, ואע"ג דמדינא ודאי אע"ג דלא אכל מפיק, משום דמדינא ברכת המזון לאו ברכת הנהנין הוא דכי לא יצא מוציא ואם יצא אינו מוציא, אלא אע"פ שיצא או שלא אכל בדין הוא שיוציא³⁸, אלא דרבנן הוא דעשאוה כעין ברכת הנהנין שאינו מוציא אלא בשאכל, לפי שהיא באה על הנאה³⁹, ורמיזא בירושלמי [כה, ב] מדכתיב ואכלת ושבעת מי שאכל הוא יברך, ומיהו מדרבנן בעלמא, דאילו מקרא ודאי ליכא למישמע מינה מידי, דודאי חובה על מי שאכל הוא, ואפילו הכי אחרים מוציאין דשומע כמברך⁴⁰, ואילו הוה דאורייתא דוקא לא פטרוה רבנן בזימון, ואע"ג דאסמכוה רבנן לזימון אקראי, קראי לאו בהכי איירו כלל אלא אסמכתא בעלמא נינהו⁴¹.
 
 footnotes:
 ³⁰ רש"י מפרש דשנים שאכלו מצוה ליחלק אף בברכה ראשונה, והיינו דסובר רש"י דאף אם אין זימון בשנים אין זה טעם להצריכם ליחלק כיון שהסבו, ובעל כרחך דליכא הסבה בשנים דלא חשיבי חבורה ובין בברכה ראשונה בין בברכה אחרונה מצוה על כל אחד לברך כדתנן מב, א ישבו כל אחד מברך לעצמו, ומש"ה ליכא זימון בשנים דאין זימון אלא בחבורה, ולפ"ז בפירות אף דליכא זימון כמ"ש בחולין קו, א אין זימון לפירות, מ"מ אם בברכה ראשונה דפירות אחד מברך לכולם בשלשה שהסבו, ה"ה בברכה אחרונה ג"כ אחד מברך לכולם, והכי פשטא דגמ' ופרש"י בחולין שם וכן שי' הריא"ז וכמ"ש בפ"ו הע' 312, אכן דעת שאר הראשונים דשנים שהסבו אחד מברך ברכה ראשונה לשניהם, אבל בבהמ"ז לעולם כל אחד מברך לעצמו, מלבד היכא דאיכא זימון, והכריע אביי דאין זימון בשנים וממילא כל אחד מברך לעצמו וכמ"ש רבינו, וע"ע בדברי רבינו לעיל מב, ב. והנה בחולין קו, א ש"מ אין זימון לפירות וש"מ שנים שאכלו מצוה ליחלק ופירשו תוס' שם ותר"י לקמן (מא, א) דש"מ דאין חובה לזמן בפירות וש"מ דהיכא דליכא חובה אף רשות ליכא וממילא מצוה ליחלק דאם בשנים שאכלו פת רשות לזמן ה"ה בפירות, אכן זה ניחא אי נימא דהא דאין חובת זימון בפירות משום דאין זימון אלא בבהמ"ז (וכש"נ בשי' תוס' בפ"ו הע' 314) אבל אי נימא הטעם כמ"ש רבינו מב, ב דבטלה הסבתם בפירות כיון שאי"צ לברך במקומן אין לדמות שנים שאכלו פת דאיכא הסבה לאכלו פירות דליכא הסבה, אלא כונת הגמ' כפשטה וכפרש"י וריטב"א שם דאף דליכא זימון כיון דבטלה הסבתם מ"מ יוציא אחד לחבירו משום ברב עם הדרת מלך (עמ"ש בפ"ו הע' 310) ומדלא עשו כן ש"מ דכל דליכא זימון מצוה על כל אחד לברך, והדר קשיא קו' תוס' דמנ"ל דשנים שאכלו פת מצוה ליחלק דילמא יכולים לזמן, ועיין בדברי רבינו להלן ספ"ח דגורס ש"מ שלשה שאכלו מצוה ליחלק ופירשה בפירות ולגירסתו לק"מ דלא למדו מפירות לפת כלל רק מייתי ברייתא דהיכא דליכא זימון מצוה ליחלק, אך לגי' שא"ר קשיא, וצ"ל כונת הגמ' דלמאי דקיי"ל דליכא זימון בשנים שאכלו פת מצוה שיברכו כל אחד לעצמו ולא יצטרפו בבהמ"ז וכ"מ בריטב"א שם. ובעיקר הא דשנים שאכלו פת מצוה ליחלק עמ"ש בסמוך.
@@ -31769,7 +31769,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45b:2)
 
 
-**אמר רב דימי בר יוסף אמר רב שלשה שאכלו ויצא אחד מהן לשוק קוראין לו ומזמנין עליו.**פי' קוראין לו ויבא אצלם⁴² ויושב עמהם ומזמנין עליו, וקא משמע לן דלא פקע זימון מיניה אע"פ שיצא לו לשוק והניחם.**אמר אביי והוא דקרו ליה ועני.**פי' שלא הרחיק מהם כל כך, שאילו יקראו לו ישמע לקולם, שאילו הרחיק מהם כל כך נתבטל צירופן וקביעותן ושוב אינן מזמנין מחמת צירופן הראשון אפילו בא ויושב עמהם⁴³, ומיהו הא דאמרינן בדקרו ליה ועני מזמנין עליו, דוקא בבא אצלם ויושב עמהם, הא לאו הכי לא, דקביעותא בעינן⁴⁴.
+**אמר רב דימי בר יוסף אמר רב שלשה שאכלו ויצא אחד מהן לשוק קוראין לו ומזמנין עליו.** פי' קוראין לו ויבא אצלם⁴² ויושב עמהם ומזמנין עליו, וקא משמע לן דלא פקע זימון מיניה אע"פ שיצא לו לשוק והניחם. **אמר אביי והוא דקרו ליה ועני.** פי' שלא הרחיק מהם כל כך, שאילו יקראו לו ישמע לקולם, שאילו הרחיק מהם כל כך נתבטל צירופן וקביעותן ושוב אינן מזמנין מחמת צירופן הראשון אפילו בא ויושב עמהם⁴³, ומיהו הא דאמרינן בדקרו ליה ועני מזמנין עליו, דוקא בבא אצלם ויושב עמהם, הא לאו הכי לא, דקביעותא בעינן⁴⁴.
 
 footnotes:
 ⁴² וכ"פ הריטב"א פ"ה הכ"ב, אבל רש"י וכל שאר הראשונים פי' דקוראין לו להודיעו שרוצים לזמן ויפנה אליהם במקום מעמדו ומזמנין עליו אע"פ שאינו בא אצלם. ובמאירי הובא פי' רבינו וכתב שאין שיטת הסוגיא מוכחת כן.
@@ -31796,7 +31796,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45b:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/45b:4)
 
 
-**אמר מר זוטרא לא אמרן אלא שלשה דליכא שם שמים⁴⁹ אבל עשרה עד דניתי.**פי' הכי גרסינן במקצת הלכות⁵⁰, ונראה לי דהכי גרסינן עד דאיתיה⁵¹, אבל בגמרא לא גרסינן לה כלל אלא הכי, אבל עשרה דאיכא שם שמים לא, והכי פירושא לא אמרן דלא פקע זימון מיניה כל היכא דלא ארחיק כולי האי דכי קרו ליה עני וכי הדר אתי ויתיב גבייהו מזמנין בהדיה לא אמרינן ליה להאי דינא אלא בשלשה דליכא שם שמים אבל בעשרה דאיכא שם שמים וצירופא לשם שמים מילתא רבא כל היכא דפריש חד מינייהו כלל אזל ליה צירופא עד דאיתיה מעיקרא ועד סופא, וגירסא הכתובה במקצת הלכות עד דניתי אינה נכונה⁵².
+**אמר מר זוטרא לא אמרן אלא שלשה דליכא שם שמים⁴⁹ אבל עשרה עד דניתי.** פי' הכי גרסינן במקצת הלכות⁵⁰, ונראה לי דהכי גרסינן עד דאיתיה⁵¹, אבל בגמרא לא גרסינן לה כלל אלא הכי, אבל עשרה דאיכא שם שמים לא, והכי פירושא לא אמרן דלא פקע זימון מיניה כל היכא דלא ארחיק כולי האי דכי קרו ליה עני וכי הדר אתי ויתיב גבייהו מזמנין בהדיה לא אמרינן ליה להאי דינא אלא בשלשה דליכא שם שמים אבל בעשרה דאיכא שם שמים וצירופא לשם שמים מילתא רבא כל היכא דפריש חד מינייהו כלל אזל ליה צירופא עד דאיתיה מעיקרא ועד סופא, וגירסא הכתובה במקצת הלכות עד דניתי אינה נכונה⁵².
 
 footnotes:
 ⁴⁹ וע"ע בדברי רבינו בסמוך שכתב דבגמ' הגירסא אבל עשרה דאיכא שם שמים לא, אכן לפנינו בגמ' ורי"ף הגירסא אלא בשלשה אבל בעשרה עד דניתי, רק במסקנת הגמ' נזכר הך טעמא דשם שמים, וביראים סי' רנג ואו"ז סי' קפה גרסי בשלשה דליכא ש"ש אבל בעשרה דאיכא ש"ש עד דניתיב וכעי"ז בבה"ג עמ' פ (הובאו בדק"ס).
@@ -31979,7 +31979,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46a:3)
 
 
-**נימא כתנאי שנים או שלשה מברכין ברכת המזון ותניא אידך שלשה או ארבעה.**פי' וכל שכן שנים, ובדין הוא להאי תנא דליתני שנים או שלשה או ארבעה, אלא ודאי מתניתא הכי תניא אלא דגמרא לא מייתי מינה אלא במאי דפליגא ומאי דאתי לטפויי אאידך, ואי תני ארבעה בלחוד⁹² הוה משמע לעיכובא ולהכי הוא [דמייתי] שלשה או ארבעה. והנכון בזה כדברי רבינו ז"ל⁹³ דודאי גברי קאמר, וכן בירושלמי [נא, ב] בפירוש⁹⁴, ולתנא קמא סבירא ליה דברכת המזון שלש ברכות, הילכך כי איכא הכא תלתא גברי ולא ידע לה חד מינייהו כולה, אלא חד מינייהו תרתי ואידך חדא או כל חד מינייהו ידע לחדא מינייהו מברכין אותה, הילכך פעמים שלשה פעמים שנים מברכין אותה, אבל ארבעה (לה) [לא] כיון דברכת המזון אינה אלא שלש ברכות, וכגון שאין יודעין לאחת מהן אלא בשנים אין מברכין אותה⁹⁵ שאין מחלקין ברכה אחת בין שני אנשים ועיכובא נמי הוא⁹⁶, ומשום הכי אמר ארבעה לא, ואידך תנא סבר דברכת המזון ארבע ברכות ומחלקין אותה (לשני אנשים שלש מהן) [לשלשה אנשים] האחד שתים והאחד אחת ואחד אחת או לארבעה אנשים כל אחד אחת, והוא הדין נמי דתני שנים כל אחד שתים או אחד אחת ואחד שלש, אלא דלא מייתינן לה כדפרישנא לעיל דלא מייתי אלא מאי דאתי לטפויי עלה.
+**נימא כתנאי שנים או שלשה מברכין ברכת המזון ותניא אידך שלשה או ארבעה.** פי' וכל שכן שנים, ובדין הוא להאי תנא דליתני שנים או שלשה או ארבעה, אלא ודאי מתניתא הכי תניא אלא דגמרא לא מייתי מינה אלא במאי דפליגא ומאי דאתי לטפויי אאידך, ואי תני ארבעה בלחוד⁹² הוה משמע לעיכובא ולהכי הוא [דמייתי] שלשה או ארבעה. והנכון בזה כדברי רבינו ז"ל⁹³ דודאי גברי קאמר, וכן בירושלמי [נא, ב] בפירוש⁹⁴, ולתנא קמא סבירא ליה דברכת המזון שלש ברכות, הילכך כי איכא הכא תלתא גברי ולא ידע לה חד מינייהו כולה, אלא חד מינייהו תרתי ואידך חדא או כל חד מינייהו ידע לחדא מינייהו מברכין אותה, הילכך פעמים שלשה פעמים שנים מברכין אותה, אבל ארבעה (לה) [לא] כיון דברכת המזון אינה אלא שלש ברכות, וכגון שאין יודעין לאחת מהן אלא בשנים אין מברכין אותה⁹⁵ שאין מחלקין ברכה אחת בין שני אנשים ועיכובא נמי הוא⁹⁶, ומשום הכי אמר ארבעה לא, ואידך תנא סבר דברכת המזון ארבע ברכות ומחלקין אותה (לשני אנשים שלש מהן) [לשלשה אנשים] האחד שתים והאחד אחת ואחד אחת או לארבעה אנשים כל אחד אחת, והוא הדין נמי דתני שנים כל אחד שתים או אחד אחת ואחד שלש, אלא דלא מייתינן לה כדפרישנא לעיל דלא מייתי אלא מאי דאתי לטפויי עלה.
 
 footnotes:
 ⁹² כיון דלא מייתי אלא מאי דאתי לטפויי אאידך לא הי"ל להביא אלא ארבעה.
@@ -31994,7 +31994,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46a:4)
 
 
-**סברוה דכולי עלמא הטוב והמטיב לאו דאורייתא ולא (חד) חשיב לה חד מינייהו⁹⁷.** פי' ומשום הכי סברי דלא חשיב לה חד מינייהו משום דלאו דאורייתא. **מאי לאו בהא קא מיפלגי דמאן דאמר שנים או שלשה,**כלומר ותו לא, **קסבר עד הזן.** פי' קסבר ברכת זימון עד הזן, והילכך הוו להו ברכת המזון שלש ברכות ותו לא, ברכת זימון והזן חדא דחדא ברכתא חשבינן לה, וברכת הארץ הא תרתי, ובונה ירושלים הא תלת, ולהכי מברכין לה שלשה אנשים, אבל ארבעה לא משום דלעולם ברכת זימון (והזן דהיינו נברך) [דהיינו נברך והזן] כולה כחדא חשבינן לה ואין מחלקין אותה בין שנים, ואי ליכא חד דידע לה כולה דהיינו נברך והזן לא נפקי ידי זימון, ולא מברכי נברך כלל, אלא [א]חד מברך הזן ואחד מברך ברכת הארץ ואחד בונה ירושלים, ואין מזמנין עד שידע אחד מהם נברך והזן דכולה חדא ברכה היא ואין מחלקין לה לשנים, ומיהו לאו לעיכובא לברכת הזן דהא ליכא למימר, דברכת הזן ודאי לאו בנברך תליא דהא יחיד מברך אותה, אלא לומר דנברך בברכת הזן תליא דאינה ברכה לעצמה אלא תוספת היא לה ואין לחלוק אותה ממנה כדי לברך אותה לעצמה⁹⁸. **ומאן דאמר שלשה וארבעה קסבר עד נברך.** פי' קסבר דברכת זימון עד נברך ונברך בכלל, וסבר דנברך ברכה בפני עצמה ומחלקין אותה לאדם אחד, וכיון דכן הוו להו ברכת המזון ארבע ברכות ומחלקין אותה לארבעה אנשים, כל אחד מברך אחת.
+**סברוה דכולי עלמא הטוב והמטיב לאו דאורייתא ולא (חד) חשיב לה חד מינייהו⁹⁷.** פי' ומשום הכי סברי דלא חשיב לה חד מינייהו משום דלאו דאורייתא. **מאי לאו בהא קא מיפלגי דמאן דאמר שנים או שלשה,** כלומר ותו לא, **קסבר עד הזן.** פי' קסבר ברכת זימון עד הזן, והילכך הוו להו ברכת המזון שלש ברכות ותו לא, ברכת זימון והזן חדא דחדא ברכתא חשבינן לה, וברכת הארץ הא תרתי, ובונה ירושלים הא תלת, ולהכי מברכין לה שלשה אנשים, אבל ארבעה לא משום דלעולם ברכת זימון (והזן דהיינו נברך) [דהיינו נברך והזן] כולה כחדא חשבינן לה ואין מחלקין אותה בין שנים, ואי ליכא חד דידע לה כולה דהיינו נברך והזן לא נפקי ידי זימון, ולא מברכי נברך כלל, אלא [א]חד מברך הזן ואחד מברך ברכת הארץ ואחד בונה ירושלים, ואין מזמנין עד שידע אחד מהם נברך והזן דכולה חדא ברכה היא ואין מחלקין לה לשנים, ומיהו לאו לעיכובא לברכת הזן דהא ליכא למימר, דברכת הזן ודאי לאו בנברך תליא דהא יחיד מברך אותה, אלא לומר דנברך בברכת הזן תליא דאינה ברכה לעצמה אלא תוספת היא לה ואין לחלוק אותה ממנה כדי לברך אותה לעצמה⁹⁸. **ומאן דאמר שלשה וארבעה קסבר עד נברך.** פי' קסבר דברכת זימון עד נברך ונברך בכלל, וסבר דנברך ברכה בפני עצמה ומחלקין אותה לאדם אחד, וכיון דכן הוו להו ברכת המזון ארבע ברכות ומחלקין אותה לארבעה אנשים, כל אחד מברך אחת.
 
 footnotes:
 ⁹⁷ ולא חשיב וכו' ליתא בגמ' לפנינו וכן בלשון הרי"ף שהעתיק רבינו בסמוך.
@@ -32019,7 +32019,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46a:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46a:6)
 
 
-ורבינו ז"ל כתב וזה לשונו: **עד היכן ברכת זימון רב נחמן אמר עד נברך ורב ששת אמר עד הזן לומר שאם אכלו שלשה כאחת והוצרך אחד מהם לצאת שיושב עד שאומרים נברך שאכלנו משלו**¹⁰²**ויוצא שזו היא ברכת זימון ורב ששת אמר עד הזן ואמרינן נימא כתנאי דתניא שנים ושלשה מברכין ברכת המזון ותניא אידך שלשה וארבעה מאי לאו דכולי עלמא אית להו הטוב והמטיב לאו דאורייתא ובהא קמיפלגי מאן דאמר שנים ושלשה סבר עד הזן,** פי' ברכה אחת, **ומאן דאמר שלשה וארבעה** פי' קסבר **עד נברך,** פי' ברכה אחת. **ודחינן לא רב ששת מתרץ לטעמיה ורב נחמן מתרץ לטעמיה וכו'.**
+ורבינו ז"ל כתב וזה לשונו: **עד היכן ברכת זימון רב נחמן אמר עד נברך ורב ששת אמר עד הזן לומר שאם אכלו שלשה כאחת והוצרך אחד מהם לצאת שיושב עד שאומרים נברך שאכלנו משלו**¹⁰² **ויוצא שזו היא ברכת זימון ורב ששת אמר עד הזן ואמרינן נימא כתנאי דתניא שנים ושלשה מברכין ברכת המזון ותניא אידך שלשה וארבעה מאי לאו דכולי עלמא אית להו הטוב והמטיב לאו דאורייתא ובהא קמיפלגי מאן דאמר שנים ושלשה סבר עד הזן,** פי' ברכה אחת, **ומאן דאמר שלשה וארבעה** פי' קסבר **עד נברך,** פי' ברכה אחת. **ודחינן לא רב ששת מתרץ לטעמיה ורב נחמן מתרץ לטעמיה וכו'.**
 
 footnotes:
 ¹⁰² וכמ"ש ר"נ עד נברך, וכמ"ש רבינו לעיל דבגמר ברכת המברך תליא, אך ברי"ף לפנינו עד שאומרים ברוך שאכלנו משלו ובטובו חיינו, ולשון שאומרים צע"ק לגי' רבינו.
@@ -32133,7 +32133,7 @@ footnotes:
 
 
 [רי"ף לד, ב]
-**תניא מה הוא אומר בבית האבל הטוב והמטיב רבי עקיבא אומר דיין אמת ותנא קמא הטוב והמטיב אין דיין אמת לא אלא אימא אף הטוב והמטיב. מר זוטרא איקלע לבי רב אשי איתרע ביה מילתא פתח ואמר,**פי' בסוף ברכת המזון בברכת הטוב והמטיב אמר,**ברוך המלך החי הטוב והמטיב דיין אמת שופט בצדק ושליט בכל מעשיו שאנחנו עבדיו ועמו ובכל אנו חייבים להודות לו ולברכו וכן הלכתא.**
+**תניא מה הוא אומר בבית האבל הטוב והמטיב רבי עקיבא אומר דיין אמת ותנא קמא הטוב והמטיב אין דיין אמת לא אלא אימא אף הטוב והמטיב. מר זוטרא איקלע לבי רב אשי איתרע ביה מילתא פתח ואמר,** פי' בסוף ברכת המזון בברכת הטוב והמטיב אמר, **ברוך המלך החי הטוב והמטיב דיין אמת שופט בצדק ושליט בכל מעשיו שאנחנו עבדיו ועמו ובכל אנו חייבים להודות לו ולברכו וכן הלכתא.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 46b:3
@@ -32141,7 +32141,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/46b:3)
 
 
-תנו רבנן אין מכבדין לא בדרכים ולא בגשרים ולא בידים מזוהמות. פי' שאין ראוי לשמש הגדול בידים מזוהמות¹²⁵. **אלא בפתח הראוי למזוזה.**פי' ולאפוקי בית הכסא ובית המרחץ¹²⁶. פי' ומיהו כל היכא דמסתפי דילמא חליש דעתיה דאידך אי לא מכבד ליה בעי לפיוסיה¹²⁷, כדאשכחן בשבת בפרק במה בהמה יוצאה [נא, ב] דהוו אזלי באורחא וקדמיה חמריה ואמר ליה לפיוסיה, חמור שעסקיו רעים כגון זה, כלומר שאינו ברשות בעליו לעשות בו כחפצו, לומר דשלא מדעתו קדמו חמורו.
+תנו רבנן אין מכבדין לא בדרכים ולא בגשרים ולא בידים מזוהמות. פי' שאין ראוי לשמש הגדול בידים מזוהמות¹²⁵. **אלא בפתח הראוי למזוזה.** פי' ולאפוקי בית הכסא ובית המרחץ¹²⁶. פי' ומיהו כל היכא דמסתפי דילמא חליש דעתיה דאידך אי לא מכבד ליה בעי לפיוסיה¹²⁷, כדאשכחן בשבת בפרק במה בהמה יוצאה [נא, ב] דהוו אזלי באורחא וקדמיה חמריה ואמר ליה לפיוסיה, חמור שעסקיו רעים כגון זה, כלומר שאינו ברשות בעליו לעשות בו כחפצו, לומר דשלא מדעתו קדמו חמורו.
 
 footnotes:
 ¹²⁵ וכן פי' המכתם בשם הראב"ד, אבל רש"י ושא"ר פירשו שאין מכבדין בנטילת מים אחרונים הבאים לצורך ידים מזוהמות, והא דאמרינן מו, ב דמתחילין מן הגדול לאו משום כבוד גדול אלא משום שהוא מברך ע"ש ברשב"א.
@@ -32157,7 +32157,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/47a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/47a:1)
 
 
-**תנו רבנן שנים ממתינין זה לזה בקערה שלשה אין ממתינין.** פי' דבר זה לפי דרכן שהיו אוכלין שנים ושלשה בקערה. **והבוצע הוא פושט ידיו תחלה ואם בא לחלוק כבוד לרבו או למי שגדול ממנו הרשות בידו. וכד בצע מיבעי ליה למיבצע מהיכא דבשיל שפיר.** פי' בסנהדרין איתא בפרק חלק [קב, ב]. **רבה בר רב הונא איעסק ליה לבריה,**פי' השיא אשה לבנו, **בי דניאל בר רב קטינא, קדים,** פי' קודם סעודה, **וקא מתני לבריה אין המסובין רשאין לטעום עד שיטעום המברך ואין הבוצע רשאי לבצוע¹²⁸ עד שיכלה אמן מפי העונין ורב חסדא אמר מפי רוב העונין שכל העונה אמן יותר מדאי,** פי' באריכות יותר מדאי, **אינו אלא טועה.**פי' הילכך לא בעינן מפי כולן שיש מאריכין בו יותר מדאי והוא טעות בידם.
+**תנו רבנן שנים ממתינין זה לזה בקערה שלשה אין ממתינין.** פי' דבר זה לפי דרכן שהיו אוכלין שנים ושלשה בקערה. **והבוצע הוא פושט ידיו תחלה ואם בא לחלוק כבוד לרבו או למי שגדול ממנו הרשות בידו. וכד בצע מיבעי ליה למיבצע מהיכא דבשיל שפיר.** פי' בסנהדרין איתא בפרק חלק [קב, ב]. **רבה בר רב הונא איעסק ליה לבריה,** פי' השיא אשה לבנו, **בי דניאל בר רב קטינא, קדים,** פי' קודם סעודה, **וקא מתני לבריה אין המסובין רשאין לטעום עד שיטעום המברך ואין הבוצע רשאי לבצוע¹²⁸ עד שיכלה אמן מפי העונין ורב חסדא אמר מפי רוב העונין שכל העונה אמן יותר מדאי,** פי' באריכות יותר מדאי, **אינו אלא טועה.** פי' הילכך לא בעינן מפי כולן שיש מאריכין בו יותר מדאי והוא טעות בידם.
 
 footnotes:
 ¹²⁸ כ"ה לפנינו בגמ', ופרש"י דצריך לברך קודם בציעה ואמן מכלל הברכה, אבל ברי"ף לפנינו לטעום וכ"ה בר"מ פ"ז ה"ה.
@@ -32183,7 +32183,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/47a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/47a:3)
 
 
-**תנו רבנן אין עונין אמן חטופה,** פי' קודם חתימת הברכה¹³⁴, **ולא אמן קצרה,**[פי' שממהר קריאתה],**ולא אמן קטופה,** פי' (שממהר קריאתה) [חצי המלה]¹³⁵, **ולא אמן יתומה,**פי' שלא שמע הברכה ואינו יודע על איזו ברכה [עונה], אבל כל זמן שיודע על איזו ברכה [עונה] לא מקריא אמן יתומה כדאיתא התם בסוכה [נא, ב]¹³⁶. **ולא יזרוק ברכה מפיו.** פי' על המברך הוא אומר שיעשה היכר בחתימת הברכה ולא כזורק אותה מפיו כשאר תיבות שבאמצע הברכה¹³⁷, אי נמי שלא ימהר להתחיל ברכה אחרת אלא בכדי שיש שהות לענות אמן. **בן עזאי אומר כל העונה אמן יתומה יהיו בניו יתומים קטופה יתקטפו שנותיו קצרה יתקצרו חייו וכל המאריך בה מאריכין לו ימיו ושנותיו.** פי' ובלבד שלא יאריך בה יותר מדאי כדאמרן. **ירושלמי איזהו אמן יתומה ההוא דמיחייב למברכה,**פי' שהוא חייב באותה ברכה לברך והוא יוצא מפי אחרים¹³⁸, **והוא עני ולא [ידע] מה דעני,** פי' לפי שאינו שומעה.
+**תנו רבנן אין עונין אמן חטופה,** פי' קודם חתימת הברכה¹³⁴, **ולא אמן קצרה,** [פי' שממהר קריאתה], **ולא אמן קטופה,** פי' (שממהר קריאתה) [חצי המלה]¹³⁵, **ולא אמן יתומה,** פי' שלא שמע הברכה ואינו יודע על איזו ברכה [עונה], אבל כל זמן שיודע על איזו ברכה [עונה] לא מקריא אמן יתומה כדאיתא התם בסוכה [נא, ב]¹³⁶. **ולא יזרוק ברכה מפיו.** פי' על המברך הוא אומר שיעשה היכר בחתימת הברכה ולא כזורק אותה מפיו כשאר תיבות שבאמצע הברכה¹³⁷, אי נמי שלא ימהר להתחיל ברכה אחרת אלא בכדי שיש שהות לענות אמן. **בן עזאי אומר כל העונה אמן יתומה יהיו בניו יתומים קטופה יתקטפו שנותיו קצרה יתקצרו חייו וכל המאריך בה מאריכין לו ימיו ושנותיו.** פי' ובלבד שלא יאריך בה יותר מדאי כדאמרן. **ירושלמי איזהו אמן יתומה ההוא דמיחייב למברכה,** פי' שהוא חייב באותה ברכה לברך והוא יוצא מפי אחרים¹³⁸, **והוא עני ולא [ידע] מה דעני,** פי' לפי שאינו שומעה.
 
 footnotes:
 ¹³⁴ כ"פ הערוך ע' אמן ורש"י פי' שקורא האלף בחטף.
@@ -32268,7 +32268,7 @@ footnotes:
 
 
 [רי"ף לה, ב]
-**אמר רב יהודה בריה דרב שמואל בר שילת משמיה דרב תשעה שאכלו דגן ואחד ירק מצטרפין¹⁵⁴ ואפילו טבל עמהם בציר או ששתה כוס אחד מצטרף.**פי' לענין עשרה. **ואפילו שבעה שאכלו דגן ושלשה ירק מצטרפין לומר נברך לאלהינו אבל ששה לא דבעינן רובא דמינכר והני מילי לענין לאיצטרופי לבי עשרה אבל להוציא את הרבים ידי חובתן עד שיאכל כזית דגן¹⁵⁵ [וקאמרי רבנן דוקא אצטרופי לבי עשרה אבל לבי תלתא אינו מצטרף עד שיאכל כזית דגן].** פי' ומתניתין היא בהדיא לקמן [מט, ב] עד כמה מזמנין עד כזית, ומתניתין להצטרף לשלשה¹⁵⁶.
+**אמר רב יהודה בריה דרב שמואל בר שילת משמיה דרב תשעה שאכלו דגן ואחד ירק מצטרפין¹⁵⁴ ואפילו טבל עמהם בציר או ששתה כוס אחד מצטרף.** פי' לענין עשרה. **ואפילו שבעה שאכלו דגן ושלשה ירק מצטרפין לומר נברך לאלהינו אבל ששה לא דבעינן רובא דמינכר והני מילי לענין לאיצטרופי לבי עשרה אבל להוציא את הרבים ידי חובתן עד שיאכל כזית דגן¹⁵⁵ [וקאמרי רבנן דוקא אצטרופי לבי עשרה אבל לבי תלתא אינו מצטרף עד שיאכל כזית דגן].** פי' ומתניתין היא בהדיא לקמן [מט, ב] עד כמה מזמנין עד כזית, ומתניתין להצטרף לשלשה¹⁵⁶.
 
 footnotes:
 ¹⁵⁴ בשיטמ"ק כתב דבר חדש בשם רבינו וז"ל ומאי דאמרינן דאפילו בלא אכל דגן מצטרפי לעשרה, דוקא בדאכלי מידי דברכת שלש פוטרתו, כגון שאכל פירות שאינן משבעת המינים דברכתו לאחריו בנ"ר וממילא מיפטר בברכת ג', או מידי דשבעת המינין דזיין כגון תמרי וגרוגרות דכיון דזייני מיפטרי בברכת ג', וכיון דכן מצטרפין בהו לעשרה דנהי דלא חשיבי לאזמוני בהו לחודייהו עד דאיכא שבעה דאכלו פת אבל עולין הן עמהם לזמן עמהם ולהיפטר בברכתם כל היכא דאיכא קביעות לבר מדידהו, אבל אכלו דברים שאינן נפטרין בברכת ג' כגון ענבים והן טעונין ברכה לעצמן, בודאי אין מצטרפין להשלים לעשרה שהרי הן טעונין ברכה מצד אחר לעצמן, הרא"ה ז"ל ע"כ, וכ"כ הריטב"א בפ"ז ה"ד. ומש"כ בשיטמ"ק דגרוגרת זיין כתמרי הוכרח לזה דהא מפורש בגמ' דאכל גרוגרת מצטרף, אך בדברי רבינו מא, ב משמע דרק תמרי זייני. ועמ"ש שם הע' 249. וילה"ס אם כונת השיטמ"ק בשם רבינו והריטב"א דמחמת שנתחייב בברכה בפ"ע אינו מצטרף, או דכל צירופו אינו אלא ע"י שמחוייב בברכה ויוצא בבהמ"ז מן המזמן, ואי נימא כצד שני הדבר מתבאר ביותר לפמ"ש להלן בסמוך דלשי' רבינו אין זימון שלשה אלא בשלשה המחוייבים בבהמ"ז וכ"מ דעת הריטב"א, והביאור בזה דזימון ענינו כחלק והכנה לבהמ"ז, ולכן להתחייב בבהמ"ז בזימון צריך ג' מחוייבים בבהמ"ז ולהצטרף לעשרה להוסיף הזכרת השם בזימון צריך שיצטרף לצאת בבהמ"ז, אך לפ"ז יקשה הוכחת רבינו כדעת הרי"ף עיין להלן.
@@ -32339,7 +32339,7 @@ footnotes:
 
 
 [רי"ף לו, א]
-**רבי אבא אומר צריך שיאמר הודאה תחלה וסוף.**פי' בברכת הארץ. **והפוחת לא יפחות מאחת וכל הפוחת מאחת הרי זה מגונה וכל החותם מנחיל ארצות בברכת הארץ ומושיע ישראל בבונה ירושלים הרי זה מגונה וכל שאינו אומר ברית ותורה וחיים¹⁷⁰ בברכת הארץ ומלכות בית דוד בבנין ירושלים לא יצא ידי חובתו.** פי' כל הני לאו לעיכובא מדלא קבעום בברכת מעין שלש¹⁷¹ אלא לכתחלה ולמצוה קאמר¹⁷², ואף על גב דתני לא יצא ידי חובתו לא יצא כראוי קאמר, וכדאמרינן [פסחים קטז, ב] כל מי שלא אמר בפסח שלשה דברים לא יצא ידי חובתו ולאו לגמרי קאמרינן אלא כלומר לא יצא כראוי¹⁷³, ואי לא אמרינהו לא הדר וכדאמרינן לקמן גבי רב חסדא דלא אמר ברית ותורה ומלכות וזקפיה רב [ששת] לחוטמיה עליה כחויא ולא אהדריה.
+**רבי אבא אומר צריך שיאמר הודאה תחלה וסוף.** פי' בברכת הארץ. **והפוחת לא יפחות מאחת וכל הפוחת מאחת הרי זה מגונה וכל החותם מנחיל ארצות בברכת הארץ ומושיע ישראל בבונה ירושלים הרי זה מגונה וכל שאינו אומר ברית ותורה וחיים¹⁷⁰ בברכת הארץ ומלכות בית דוד בבנין ירושלים לא יצא ידי חובתו.** פי' כל הני לאו לעיכובא מדלא קבעום בברכת מעין שלש¹⁷¹ אלא לכתחלה ולמצוה קאמר¹⁷², ואף על גב דתני לא יצא ידי חובתו לא יצא כראוי קאמר, וכדאמרינן [פסחים קטז, ב] כל מי שלא אמר בפסח שלשה דברים לא יצא ידי חובתו ולאו לגמרי קאמרינן אלא כלומר לא יצא כראוי¹⁷³, ואי לא אמרינהו לא הדר וכדאמרינן לקמן גבי רב חסדא דלא אמר ברית ותורה ומלכות וזקפיה רב [ששת] לחוטמיה עליה כחויא ולא אהדריה.
 
 footnotes:
 ¹⁷⁰ בכת"י ישנם נקודות מעל וחיים ואולי הוא למחיקה אך גם לעיל מד, א הביא רבינו ברית ותורה וחיים, וכ"ה בראבי"ה ואו"ז בברכת מעין ג' כמ"ש בהע' הבאה, ולפנינו בגמ' ורי"ף ליתא חיים. ועיין תוד"ה ברית וטור סי' קפז.
@@ -32365,7 +32365,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49a:3)
 
 
-**גופה רבי אומר אין חותמין בשתים איתיביה לוי לרבי על הארץ ועל המזון ארעא דעבדא מזון על הארץ ועל הפירות ארעא דעבדא פירות מקדש ישראל והזמנים ישראל מקדשי לזמנים מקדש ישראל וראשי חדשים ישראל מקדשינהו לחדשים מקדש השבת וישראל [והזמנים] וראשי חדשים.**פי' והכא ודאי גבי שבת ישראל לא מקדשי ליה, והוה ליה תרתי קדושות קדושת שבת וקדושת ישראל. **אמר ליה חוץ מזו.** פי' דהכא ודאי חתמינן בהני אף על גב דהוו כעין תרתי אבל בעלמא לא חתמינן בתרתי. **ומאי שנא.**פי' מאי שנא דלא חתמינן במושיע ישראל ובונה ירושלים משום דחשבינן להו בתרתי, וחתמינן מקדש השבת וישראל והזמנים דלא חשבינן בתרתי. **הנך כל חדא וחדא באפי נפשה כתיבא.**כלומר תשועת ישראל ובנין ירושלים כל אחד ענין חלוק לעצמו. **אבל הכא הא בהא תליא.** פי' דכולהו חדא מילתא וחדא ענינא דכולה קדושה דמקדש (ישראל) רחמנא לשבת וישראל והזמנים חדא מילתא¹⁷⁶, אבל מושיע ישראל ובונה ירושלים תרתי מילי נינהו. **וטעמא מאי אין חותמין בשתים משום דאין עושין מצות חבילות חבילות.**
+**גופה רבי אומר אין חותמין בשתים איתיביה לוי לרבי על הארץ ועל המזון ארעא דעבדא מזון על הארץ ועל הפירות ארעא דעבדא פירות מקדש ישראל והזמנים ישראל מקדשי לזמנים מקדש ישראל וראשי חדשים ישראל מקדשינהו לחדשים מקדש השבת וישראל [והזמנים] וראשי חדשים.** פי' והכא ודאי גבי שבת ישראל לא מקדשי ליה, והוה ליה תרתי קדושות קדושת שבת וקדושת ישראל. **אמר ליה חוץ מזו.** פי' דהכא ודאי חתמינן בהני אף על גב דהוו כעין תרתי אבל בעלמא לא חתמינן בתרתי. **ומאי שנא.** פי' מאי שנא דלא חתמינן במושיע ישראל ובונה ירושלים משום דחשבינן להו בתרתי, וחתמינן מקדש השבת וישראל והזמנים דלא חשבינן בתרתי. **הנך כל חדא וחדא באפי נפשה כתיבא.** כלומר תשועת ישראל ובנין ירושלים כל אחד ענין חלוק לעצמו. **אבל הכא הא בהא תליא.** פי' דכולהו חדא מילתא וחדא ענינא דכולה קדושה דמקדש (ישראל) רחמנא לשבת וישראל והזמנים חדא מילתא¹⁷⁶, אבל מושיע ישראל ובונה ירושלים תרתי מילי נינהו. **וטעמא מאי אין חותמין בשתים משום דאין עושין מצות חבילות חבילות.**
 
 footnotes:
 ¹⁷⁶ דהכל ענין קדושה וכל הקדושות תלויות ומתקשרות זו לזו שהקב"ה קידש ישראל להיות אצלם השבת והזמנים זמני קודש, ועד"ז פי' רש"י והרשב"א, אך תר"י כתבו לגירסת הא בהא תליא דקדושת ישראל תלויה בקדושת השבת וצריך ביאור (ויש לציין דמשומד לחלל שבת כמשומד לכה"ת כדאי' בחולין ה, א).
@@ -32376,7 +32376,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49a:4)
 
 
-אמר רבה בר בר חנא אמר רבי יוחנן הטוב והמטיב צריכה מלכות מאי קא משמע לן דכל ברכה שאין בה מלכות אינה ברכה והא אמרה רבי יוחנן חדא זימנא אמר זעירי לומר שצריכה (לומר) שתי מלכיות חדא דילה וחדא דבונה ירושלים. פי' דלית בה מלכות (בית) שמים דסמוכה לחברתה היא, ואית בה מלכות בית דוד ו[לאו אורח ארעא ד]לא לידכר מלכות שמים¹⁷⁷. ובנוסח ברכה גופה ליכא לאדכורי מלכות שמים, דליכא לשנויי מטבע ברכות דתקון דכל ברכה הסמוכה לחברתה אין בה מלכות, אבל כיון שהוזקקו להזכיר מלכות שמים בהטוב והמטיב לפי שעשאוה פותחת, אמרו גם כן להשלים בו מלכות שמים שהיה ראוי להזכיר בבונה ירושלים כיון דמזכיר בה מלכות בית דוד. והא דאמרינן בבונה ירושלים והקם מלכותך¹⁷⁸, התם לאו מלכות הוא דהא הקם אמרינן משמע דהשתא [ליתיה דהא לא קאמרי וקיים מלכותך עלינו]¹⁷⁹ אלא הקם מלכותך עלינו קאמרי ולא חשבינן האי לישנא הזכרת מלכות שמים, ואע"ג דבמלכות בית דוד נמי הא מדכרינן לה שיחזירנה למקומו, אנן הכי קאמרינן כיון דמדכר כלל מלכות בית דוד לא אורח ארעא דלא מדכר מלכות שמים שלמה, ותו דמלכות בית דוד פעמים שהיה נזכר שלמה בזמן שהיתה קיימת והיו אומרים ומלכות בית דוד לעולם תושיענה¹⁸⁰ וראוי להזכיר מלכות שמים שלמה וקיימת, ולגבי בית דוד אישתני נוסחא משום דליתיה למלכות אבל במלכות שמים שהיא קיימת לעולם צריך להזכירה בנוסח אחד ובמלכות שלמה וקיימת¹⁸¹. **אי הכי ניבעי תלת חדא דידה וחדא דבונה ירושלים וחדא דברכת הארץ (אבל) [אלא] ברכת הארץ מאי טעמא לא בעיא מלכות דהויא לה ברכה הסמוכה לחברתה בונה ירושלים נמי הויא לה ברכה הסמוכה לחברתה בדין הוא דאפילו דבונה ירושלים לא בעיא אלא איידי דאמר מלכות בית דוד לאו אורח ארעא דלא אמרינן מלכות שמים,** פי' וכדפרישנא לעיל. **ורב פפא אמר צריכה שתי מלכיות לבר מדידה.**פי' דאחר שהוזקקו להשלים בה מלכות שמים כנגד בונה ירושלים, אילו לא ישלימו בה מלכות כנגד ברכת הארץ מתחזי כריעותא דההיא ברכה, דלא מגלי טעמא לעלמא, הילכך בעינן שתי מלכות לבר מדידה.
+אמר רבה בר בר חנא אמר רבי יוחנן הטוב והמטיב צריכה מלכות מאי קא משמע לן דכל ברכה שאין בה מלכות אינה ברכה והא אמרה רבי יוחנן חדא זימנא אמר זעירי לומר שצריכה (לומר) שתי מלכיות חדא דילה וחדא דבונה ירושלים. פי' דלית בה מלכות (בית) שמים דסמוכה לחברתה היא, ואית בה מלכות בית דוד ו[לאו אורח ארעא ד]לא לידכר מלכות שמים¹⁷⁷. ובנוסח ברכה גופה ליכא לאדכורי מלכות שמים, דליכא לשנויי מטבע ברכות דתקון דכל ברכה הסמוכה לחברתה אין בה מלכות, אבל כיון שהוזקקו להזכיר מלכות שמים בהטוב והמטיב לפי שעשאוה פותחת, אמרו גם כן להשלים בו מלכות שמים שהיה ראוי להזכיר בבונה ירושלים כיון דמזכיר בה מלכות בית דוד. והא דאמרינן בבונה ירושלים והקם מלכותך¹⁷⁸, התם לאו מלכות הוא דהא הקם אמרינן משמע דהשתא [ליתיה דהא לא קאמרי וקיים מלכותך עלינו]¹⁷⁹ אלא הקם מלכותך עלינו קאמרי ולא חשבינן האי לישנא הזכרת מלכות שמים, ואע"ג דבמלכות בית דוד נמי הא מדכרינן לה שיחזירנה למקומו, אנן הכי קאמרינן כיון דמדכר כלל מלכות בית דוד לא אורח ארעא דלא מדכר מלכות שמים שלמה, ותו דמלכות בית דוד פעמים שהיה נזכר שלמה בזמן שהיתה קיימת והיו אומרים ומלכות בית דוד לעולם תושיענה¹⁸⁰ וראוי להזכיר מלכות שמים שלמה וקיימת, ולגבי בית דוד אישתני נוסחא משום דליתיה למלכות אבל במלכות שמים שהיא קיימת לעולם צריך להזכירה בנוסח אחד ובמלכות שלמה וקיימת¹⁸¹. **אי הכי ניבעי תלת חדא דידה וחדא דבונה ירושלים וחדא דברכת הארץ (אבל) [אלא] ברכת הארץ מאי טעמא לא בעיא מלכות דהויא לה ברכה הסמוכה לחברתה בונה ירושלים נמי הויא לה ברכה הסמוכה לחברתה בדין הוא דאפילו דבונה ירושלים לא בעיא אלא איידי דאמר מלכות בית דוד לאו אורח ארעא דלא אמרינן מלכות שמים,** פי' וכדפרישנא לעיל. **ורב פפא אמר צריכה שתי מלכיות לבר מדידה.** פי' דאחר שהוזקקו להשלים בה מלכות שמים כנגד בונה ירושלים, אילו לא ישלימו בה מלכות כנגד ברכת הארץ מתחזי כריעותא דההיא ברכה, דלא מגלי טעמא לעלמא, הילכך בעינן שתי מלכות לבר מדידה.
 
 footnotes:
 ¹⁷⁷ בגמ' אמרו לטעם זה מכח הקו' מברכת הארץ, אך סובר רבינו דטעם זה מוכרח ממה שאין מזכיר מלכות בה עצמה וע"כ דמעיקר מטבע ברכות אין לומר בה מלכות, ורק מחמת שמזכיר מלכות בית דוד יש להזכיר גם מלכות שמים וזה אינו טעם לשנות ממטבע שקבעו בברכות, ולא אהני הך טעמא אלא דאחר שתיקנו הטוה"מ הוסיפו בה מלכות בעבור בונה ירושלים, והרי הוא אומר מלכות שמים, מיד אחר שמזכיר מלכות בית דוד, בברכה הבאה אחריה. ועוד דאילו היה צריך מלכות מצד עיקר הברכה לא הוה מהני לומר בהטוה"מ בעבורה כיון דבהברכה גופה ליכא מלכות וע"כ משום לאו אורח ארעא וכו' הוא דיש לומר בה מלכות.
@@ -32415,7 +32415,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49a:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49a:7)
 
 
-**והיכא דבריך ברכת המזון בשבת וטעה ולא הזכיר של שבת אומר ברוך אשר נתן שבת לעמו ישראל לאות ולברית ברוך מקדש השבת.**פי' דכתיב ביה בשבת ברית עולם ביני ובין בני ישראל אות היא לעולם [שמות לא, טז יז]. **ואם טעה ולא הזכיר של יום טוב אומר ברוך שנתן ימים טובים לישראל לששון ולשמחה ברוך מקדש ישראל והזמנים.** פי' דכתיב בהו בימים טובים ושמחת בחגך [דברים טז, יד]. **והני מילי היכא דאדכר מקמי דפתח הטוב והמטיב אבל לבתר דפתח בהטוב והמטיב חוזר לראש.**[פי' לראש ברכת המזון דכל היכא] דאיתמר בשום דוכתא סתמא חוזר לגמרי קאמר¹⁸⁶, וטעמא דמילתא לפי שכבר גמר כל ברכות התורה ופתח בהטוב והמטיב דסילק עצמו מברכות של תורה לברכה אחרת והא חשיבא הפסקה לגמרי ובעי חזרה לראש, וליכא לדמוייה כלל לההיא דלעיל [כט, ב] ברגיל לומר תחנונים אחר תפלתו דחוזר לעבודה ונימא דהכא נמי חוזר לנחמה¹⁸⁷, דלא דמו כלל דרגיל לומר תחנונים תחנונים כתפלה אריכתא דמיין אבל כאן קבעו להפסיק ביניהן באמן ועשאוה לנחמה סוף ברכותיו ופתחו בה בברוך עשאוה כברכה בפני עצמה לגמרי¹⁸⁸. פי' ובהני ברכות דלעיל דברוך שנתן בכל חדא מינייהו איכא שם ומלכות¹⁸⁹ דברכה גמורה היא לפתוח ולחתום, ולא עשאוה כדין סמוכה לחברתה, שאינה כלל ממין ברכת המזון אלא ברכה לעצמה ומטבע לעצמו¹⁹⁰. **והיכא דטעה ולא הזכיר של ראש חודש אומר ברוך שנתן ראשי חדשים לעמו ישראל לזכרון ולית בה חתימה.** פי' דהא דראש חודש לא חשיבא כולי האי למחתם בה. **ואי לא אידכר ליה מקמיה דפתח בהטוב והמטיב לא בעי למיהדר לרישא.**פי' ותו לא מדכר לראש חודש כלל דבתר הטוב והמטיב ליכא הזכרה לשום דבר כלל¹⁹¹. **דאמר רב נחמן אמר שמואל טעה ולא הזכיר של ראש חודש בתפלה מחזירין אותו בברכת המזון אין מחזירין אותו מאי טעמא בתפלה דלא מצי פטר נפשיה מהדרינן ליה בברכת המזון דמצי פטר נפשיה דאי בעי אכיל ואי בעי לא אכיל לא מהדרינן ליה**זה כתב רבינו ז"ל.
+**והיכא דבריך ברכת המזון בשבת וטעה ולא הזכיר של שבת אומר ברוך אשר נתן שבת לעמו ישראל לאות ולברית ברוך מקדש השבת.** פי' דכתיב ביה בשבת ברית עולם ביני ובין בני ישראל אות היא לעולם [שמות לא, טז יז]. **ואם טעה ולא הזכיר של יום טוב אומר ברוך שנתן ימים טובים לישראל לששון ולשמחה ברוך מקדש ישראל והזמנים.** פי' דכתיב בהו בימים טובים ושמחת בחגך [דברים טז, יד]. **והני מילי היכא דאדכר מקמי דפתח הטוב והמטיב אבל לבתר דפתח בהטוב והמטיב חוזר לראש.** [פי' לראש ברכת המזון דכל היכא] דאיתמר בשום דוכתא סתמא חוזר לגמרי קאמר¹⁸⁶, וטעמא דמילתא לפי שכבר גמר כל ברכות התורה ופתח בהטוב והמטיב דסילק עצמו מברכות של תורה לברכה אחרת והא חשיבא הפסקה לגמרי ובעי חזרה לראש, וליכא לדמוייה כלל לההיא דלעיל [כט, ב] ברגיל לומר תחנונים אחר תפלתו דחוזר לעבודה ונימא דהכא נמי חוזר לנחמה¹⁸⁷, דלא דמו כלל דרגיל לומר תחנונים תחנונים כתפלה אריכתא דמיין אבל כאן קבעו להפסיק ביניהן באמן ועשאוה לנחמה סוף ברכותיו ופתחו בה בברוך עשאוה כברכה בפני עצמה לגמרי¹⁸⁸. פי' ובהני ברכות דלעיל דברוך שנתן בכל חדא מינייהו איכא שם ומלכות¹⁸⁹ דברכה גמורה היא לפתוח ולחתום, ולא עשאוה כדין סמוכה לחברתה, שאינה כלל ממין ברכת המזון אלא ברכה לעצמה ומטבע לעצמו¹⁹⁰. **והיכא דטעה ולא הזכיר של ראש חודש אומר ברוך שנתן ראשי חדשים לעמו ישראל לזכרון ולית בה חתימה.** פי' דהא דראש חודש לא חשיבא כולי האי למחתם בה. **ואי לא אידכר ליה מקמיה דפתח בהטוב והמטיב לא בעי למיהדר לרישא.** פי' ותו לא מדכר לראש חודש כלל דבתר הטוב והמטיב ליכא הזכרה לשום דבר כלל¹⁹¹. **דאמר רב נחמן אמר שמואל טעה ולא הזכיר של ראש חודש בתפלה מחזירין אותו בברכת המזון אין מחזירין אותו מאי טעמא בתפלה דלא מצי פטר נפשיה מהדרינן ליה בברכת המזון דמצי פטר נפשיה דאי בעי אכיל ואי בעי לא אכיל לא מהדרינן ליה** זה כתב רבינו ז"ל.
 
 footnotes:
 ¹⁸⁶ וכן דעת רש"י והר"מ ורוב הראשונים.
@@ -32499,7 +32499,7 @@ footnotes:
 
 
 [רי"ף לו, ב]
-**עד כמה מזמנין עד כזית רבי יהודה אומר עד כביצה.**פי' שיטתא דמתניתין דלעיל נקט ליה למיתני לה בזימון, ופלוגתייהו ודאי בחיוב ברכת המזון גופיה²⁰⁶. וכתב רבינו ז"ל **והילכתא כתנא קמא.**פי' ובגמרא איפליגו רבי יוחנן ואביי דרבי יוחנן אמר מוחלפת השיטה ומחליף רבי מאיר לדרבי יהודה דתנא קמא ודאי היינו רבי מאיר²⁰⁷, ואביי [אמר] דלא [תיפוך], ובודאי לרבי יוחנן הלכה כרבי יהודה, והכי סוגיין בכל דוכתא דכזית טעון ברכה לאחריו²⁰⁸, ורבי יוחנן גופיה אמר לה לעיל²⁰⁹, ואע"ג דאמר רבי יוחנן בעלמא הלכה כסתם משנה, הכא תנא קמא לא חשיבא סתם משנה כיון דאית בה פלוגתא כדכתיבנא ביבמות [מב, ב] בסייעתא דשמיא²¹⁰, ולאביי הלכה כתנא קמא דודאי אע"ג דבאוקימתא דמתניתין פליגי אביי ורבי יוחנן, בעיקר דינא לא פליגי וכולהו מודו דכזית טעון ברכה לאחריו.
+**עד כמה מזמנין עד כזית רבי יהודה אומר עד כביצה.** פי' שיטתא דמתניתין דלעיל נקט ליה למיתני לה בזימון, ופלוגתייהו ודאי בחיוב ברכת המזון גופיה²⁰⁶. וכתב רבינו ז"ל **והילכתא כתנא קמא.** פי' ובגמרא איפליגו רבי יוחנן ואביי דרבי יוחנן אמר מוחלפת השיטה ומחליף רבי מאיר לדרבי יהודה דתנא קמא ודאי היינו רבי מאיר²⁰⁷, ואביי [אמר] דלא [תיפוך], ובודאי לרבי יוחנן הלכה כרבי יהודה, והכי סוגיין בכל דוכתא דכזית טעון ברכה לאחריו²⁰⁸, ורבי יוחנן גופיה אמר לה לעיל²⁰⁹, ואע"ג דאמר רבי יוחנן בעלמא הלכה כסתם משנה, הכא תנא קמא לא חשיבא סתם משנה כיון דאית בה פלוגתא כדכתיבנא ביבמות [מב, ב] בסייעתא דשמיא²¹⁰, ולאביי הלכה כתנא קמא דודאי אע"ג דבאוקימתא דמתניתין פליגי אביי ורבי יוחנן, בעיקר דינא לא פליגי וכולהו מודו דכזית טעון ברכה לאחריו.
 
 footnotes:
 ²⁰⁶ עמ"ש לעיל הע' 156.
@@ -32522,7 +32522,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/49b:3)
 
 
-[גמ'] **אמר שמואל לעולם אל יוציא עצמו מן הכלל כלומר שאע"פ שיש לו לומר ברכו נברך עדיף שלא יוציא אדם [עצמו] מן הכלל והכי מסקנא דנברך עדיף אלא שאם אמר ברכו אין תופסין אותו על כך ותניא נמי הכי בין שיאמר נברך בין שיאמר ברכו אין תופסין אותו על כך, (ש)[ו]מברכותיו של אדם ניכר אם תלמיד חכם הוא אם עם הארץ הוא כיצד אמר בטובו חיינו הרי זה תלמיד [חכם] אמר ומטובו חיינו הרי זה בור.**פי' בטובו הגדול חיינו משמע שהוא משפיע לנו מברכותיו אבל מטובו חיינו משמע ממקצת טובו והוא ממעט בתגמולו של הקדוש ברוך הוא. **ירושלמי שמואל אמר אני איני מוציא את עצמי מן הכלל התיבון והרי הקורא בתורה אומר ברכו אמר רבי אבין מכיון דהוא אומר המבורך אף [הוא] אינו מוציא עצמו מן הכלל.**
+[גמ'] **אמר שמואל לעולם אל יוציא עצמו מן הכלל כלומר שאע"פ שיש לו לומר ברכו נברך עדיף שלא יוציא אדם [עצמו] מן הכלל והכי מסקנא דנברך עדיף אלא שאם אמר ברכו אין תופסין אותו על כך ותניא נמי הכי בין שיאמר נברך בין שיאמר ברכו אין תופסין אותו על כך, (ש)[ו]מברכותיו של אדם ניכר אם תלמיד חכם הוא אם עם הארץ הוא כיצד אמר בטובו חיינו הרי זה תלמיד [חכם] אמר ומטובו חיינו הרי זה בור.** פי' בטובו הגדול חיינו משמע שהוא משפיע לנו מברכותיו אבל מטובו חיינו משמע ממקצת טובו והוא ממעט בתגמולו של הקדוש ברוך הוא. **ירושלמי שמואל אמר אני איני מוציא את עצמי מן הכלל התיבון והרי הקורא בתורה אומר ברכו אמר רבי אבין מכיון דהוא אומר המבורך אף [הוא] אינו מוציא עצמו מן הכלל.**
 
 
 
@@ -32541,7 +32541,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:2)
 
 
-אחד עשרה ואחד עשר רבוא. כלומר בנוסח שלהם. **אוקימנא כרבי עקיבא דאמר מה מצינו בבית הכנסת אחד מרובין ואחד מועטין.**פי' מה מצינו בבית הכנסת הקורא בתורה פותח ואומר ברכו את ה' בין שקורא במעמד עשרה בין שקורא במעמד עשר רבוא ולא נשתנה נוסח שלהן, אף בברכת המזון אין שינוי נוסח במברך בין שהמסובין מועטין או מרובין דלעולם נוסח שלהן אחד והוא נברך לאלהינו.**וקא פסק רבא הלכה כרבי עקיבא.**פי' דליכא שינויא בנוסחא בין עשרה למרובין מעשרה.
+אחד עשרה ואחד עשר רבוא. כלומר בנוסח שלהם. **אוקימנא כרבי עקיבא דאמר מה מצינו בבית הכנסת אחד מרובין ואחד מועטין.** פי' מה מצינו בבית הכנסת הקורא בתורה פותח ואומר ברכו את ה' בין שקורא במעמד עשרה בין שקורא במעמד עשר רבוא ולא נשתנה נוסח שלהן, אף בברכת המזון אין שינוי נוסח במברך בין שהמסובין מועטין או מרובין דלעולם נוסח שלהן אחד והוא נברך לאלהינו. **וקא פסק רבא הלכה כרבי עקיבא.** פי' דליכא שינויא בנוסחא בין עשרה למרובין מעשרה.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 50a:3
@@ -32549,7 +32549,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:3)
 
 
-**מתני'. אמר רבי עקיבא מה מצינו בבית הכנסת אחד מרובין ואחד מועטין אומר ברכו את ה'.**פי' ולא נשתנה נוסח שלהן. **רבי ישמעאל אומר ברכו את ה' המבורך.** פי' והאי דלא אמר הכי בברכת המזון דלימא המבורך כדאמרינן בספר תורה, דכיון דאמר לאלהינו הרי כולל עצמו קצת, וטעמא דבבית הכנסת לא אמר(ו) ברכו לאלהינו כברכת המזון ואמר(ו) ברכו את ה' משום דהוא שם מיוחד יותר²¹¹ וראוי להזכירו יותר בבית הכנסת וכן ראוי להזכירו יותר על התורה²¹². **ומנהגא כרבי ישמעאל.**
+**מתני'. אמר רבי עקיבא מה מצינו בבית הכנסת אחד מרובין ואחד מועטין אומר ברכו את ה'.** פי' ולא נשתנה נוסח שלהן. **רבי ישמעאל אומר ברכו את ה' המבורך.** פי' והאי דלא אמר הכי בברכת המזון דלימא המבורך כדאמרינן בספר תורה, דכיון דאמר לאלהינו הרי כולל עצמו קצת, וטעמא דבבית הכנסת לא אמר(ו) ברכו לאלהינו כברכת המזון ואמר(ו) ברכו את ה' משום דהוא שם מיוחד יותר²¹¹ וראוי להזכירו יותר בבית הכנסת וכן ראוי להזכירו יותר על התורה²¹². **ומנהגא כרבי ישמעאל.**
 
 footnotes:
 ²¹¹ עיין מו"נ ח"א פס"א דשם הוי"ה הוא שם המורה על עצמו יתעלה הוראה ברורה שאין בה שום שיתוף משא"כ שאר שמות שהם נגזרים מפעולות ימצא לנו כמותם כאדני שנגזר מן האדנות אלא שאדני הוא היותר מיוחד בשמות הידועים לו יתעלה, ועיין בר"מ פ"ב ע"ז ה"ז דקורא לשם אדני שם המיוחד (והרמ"ה באגרותיו פליג והר"א מלוניל בתשובתו רמז לדברי המורה וע"ע חת"ס חו"מ בהשמטות סי' קצב), אי נמי כונת רבינו דשם אדנות הוא קריאה של שם הוי"ה שהוא שם המיוחד כדאי' בסוטה לח, א וכדביאר הר"מ הנ"ל. ועיין בגמ' רב חמא קמהדר אבי מאה ובשיטמ"ק משמע שהיה בגירסתו כי היכי דנימא שם המיוחד ע"ש.
@@ -32561,7 +32561,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:4)
 
 
-מתני'. שלשה שאכלו כאחת אינן רשאין ליחלק וכן ארבעה וחמשה. פי' שהוקבעו ונתחייבו בזימון. **ששה נחלקין עד עשרה.**פי' דהא איכא זימון לכל כת וכת הילכך אלו מזמנין לעצמן [ואלו מזמנין לעצמן]. **עשרה אין נחלקין.**פי' דהא הוקבעו לזמן בשם. **עד שיהיו עשרים.** והתם נחלקין דהא איכא עשרה לכל כת וכת ואיכא לכל חדא מינייהו זימון בשם.
+מתני'. שלשה שאכלו כאחת אינן רשאין ליחלק וכן ארבעה וחמשה. פי' שהוקבעו ונתחייבו בזימון. **ששה נחלקין עד עשרה.** פי' דהא איכא זימון לכל כת וכת הילכך אלו מזמנין לעצמן [ואלו מזמנין לעצמן]. **עשרה אין נחלקין.** פי' דהא הוקבעו לזמן בשם. **עד שיהיו עשרים.** והתם נחלקין דהא איכא עשרה לכל כת וכת ואיכא לכל חדא מינייהו זימון בשם.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 50a:5
@@ -32582,7 +32582,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:6)
 
 
-**אי נמי כדרב הונא דאמר שלשה שבאו משלש חבורות אינן רשאין ליחלק.**פי' ומזמנין ביניהן²¹⁵ דהשתא לא מחסרי צירוף כיון דהא איחייב כל חד מהני בזימון. פי' ושמעינן לה²¹⁶ דמתניתין דשלשה שאכלו כאחת אין רשאין ליחלק אמרה האי דינא דרב הונא ממשנה יתירא, והכי קאמר שלשה שאכלו כאחת כל אחד עם חבורתו ואחר כך פירשו להם חייבים לזמן²¹⁷.
+**אי נמי כדרב הונא דאמר שלשה שבאו משלש חבורות אינן רשאין ליחלק.** פי' ומזמנין ביניהן²¹⁵ דהשתא לא מחסרי צירוף כיון דהא איחייב כל חד מהני בזימון. פי' ושמעינן לה²¹⁶ דמתניתין דשלשה שאכלו כאחת אין רשאין ליחלק אמרה האי דינא דרב הונא ממשנה יתירא, והכי קאמר שלשה שאכלו כאחת כל אחד עם חבורתו ואחר כך פירשו להם חייבים לזמן²¹⁷.
 
 footnotes:
 ²¹⁵ וכן פירשו רוב הראשונים, מלבד רה"ג המובא ברשב"א וה"ר יוסף המובא בתוריה"ח דאין רשאין ליחלק מחבורתם ע"ש והובא בב"י ורמ"א סי' קצג.
@@ -32595,7 +32595,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/50a:7)
 
 
-**אמר רב חסדא והוא שבאו משלש חבורות של שלשה שלשה בני אדם.**פי' שנשארו שלשה שלשה בכל חבורה וחבורה דאכתי אשתייר חיוב זימון בכל חבורה וחבורה, הילכך הני נמי דפרשי איכא בהו חיוב זימון, וחייבין לזמן לעצמן כיון דהוו שלשה, אבל לא נשתיירו אלא שנים שנים, כיון שבפרישתן פרחה ופקעה זימון מהני דמשתיירי, מהני נמי דפרשי מינייהו פקע ופרח חיוב זימון, ולא עוד אלא אפילו שלשה שאכלו ופירשו והלכו להם שוב אינן ראויין לזימון אפילו אותן שלשה עצמן²¹⁸, דפרח זימון מינייהו משעה שפירשו משום דנתבטל צירופן וקביעותן אלא כל חד וחד מברך לנפשיה בלא זימון וכדפרישנא לעיל [מה, ב] בגמרא²¹⁹, והוא הדין דחבורה חדא מהני תלתא שבאו משלש חבורות משתיירא בשנים, דמאן דפריש מינה לא חזי לזימון ופקע²²⁰ דין זימון מיניה ותו לא חזי לזימון.
+**אמר רב חסדא והוא שבאו משלש חבורות של שלשה שלשה בני אדם.** פי' שנשארו שלשה שלשה בכל חבורה וחבורה דאכתי אשתייר חיוב זימון בכל חבורה וחבורה, הילכך הני נמי דפרשי איכא בהו חיוב זימון, וחייבין לזמן לעצמן כיון דהוו שלשה, אבל לא נשתיירו אלא שנים שנים, כיון שבפרישתן פרחה ופקעה זימון מהני דמשתיירי, מהני נמי דפרשי מינייהו פקע ופרח חיוב זימון, ולא עוד אלא אפילו שלשה שאכלו ופירשו והלכו להם שוב אינן ראויין לזימון אפילו אותן שלשה עצמן²¹⁸, דפרח זימון מינייהו משעה שפירשו משום דנתבטל צירופן וקביעותן אלא כל חד וחד מברך לנפשיה בלא זימון וכדפרישנא לעיל [מה, ב] בגמרא²¹⁹, והוא הדין דחבורה חדא מהני תלתא שבאו משלש חבורות משתיירא בשנים, דמאן דפריש מינה לא חזי לזימון ופקע²²⁰ דין זימון מיניה ותו לא חזי לזימון.
 
 footnotes:
 ²¹⁸ צ"ב שהרי כבר כתב דמשפרש האחד פרח זימון מן הנשארים, וי"ל דהו"א דאם יחזור לחבורתו הדר מזמני אלא שכיון שבלעדי הפורש ליכא זימון אף הפורש אינו מצטרף עם אחריני לזימון ולזה כתב דאף חבורה שפרשו וחזרו ונצטרפו אינם יכולים לזמן וה"ה אפילו אחד שפרש וחזר דבטל זימון, אך לכאורה היה לרבינו לומר ולא עוד אלא אף אם חזר לחבורתו ליכא זימון כיון שפרש ובטל צירופם, ועוד דלשונו לעיל דפרחה ופקעה זימון מהני דמשתיירי משמע דשוב אין ראויים לזימון אף לכשיחזור, ונראה כונתו דאף אם השלשה פירשו יחד לשוק ולא נפרדו זמ"ז מ"מ כיון דפרשו ממקום קביעותם בטל צירופם ושוב אינם ראויים לזימון אפילו חזרו, וכ"ה בדברי רבינו לעיל מה, ב בעובדא דיהודה בר מרימר ע"ש בהע' 72 ובהע' הבאה, ואפשר שה"ה שנים שפירשו בטלה חבורה, רק באחד שפרש דרוב החבורה קיימת אמרינן דאפשר לקרוא לו ולזמן עליו כל שלא הרחיק דקרו ליה ועני, וע"ש מה, ב גבי שנים שבירכו ובהע' 69.
@@ -32715,7 +32715,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51a:2)
 
 
-**אמר רבי זירא אמר רבי אבהו ואמרי לה במתניאתא [תנא] עשרה דברים נאמרו בכוס של ברכה טעון הדחה ושטיפה חי ומלא עיטור עיטוף נוטלו בשתי ידיו ואוחזו בימינו ומגביהו מן הקרקע טפח ונותן עיניו בו ומשגרו לאנשי ביתו במתנה.**פי' כל חדא וחדא מפרש לה ואזיל.
+**אמר רבי זירא אמר רבי אבהו ואמרי לה במתניאתא [תנא] עשרה דברים נאמרו בכוס של ברכה טעון הדחה ושטיפה חי ומלא עיטור עיטוף נוטלו בשתי ידיו ואוחזו בימינו ומגביהו מן הקרקע טפח ונותן עיניו בו ומשגרו לאנשי ביתו במתנה.** פי' כל חדא וחדא מפרש לה ואזיל.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 51a:3
@@ -32735,7 +32735,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51a:4)
 
 
-**הדחה מבפנים שטיפה מבחוץ. חי עד ברכת הארץ.**פי' משום עין יפה²³². **ובברכת הארץ נותן לתוכו מים.** פי' שכך הכשרו. **כדתנן מודים חכמים לרבי אליעזר בכוס של ברכה שאין מברכין עד שיתן לתוכו מים.** והא דאמרינן בשבת [עו, ב] דכוס של שבת רובע רביעית כדי שימזגנו ויעמוד על רביעית שיעורא בגמר ברכה דהיינו ברכת הארץ. **ומלא דאמר רבי יוחנן כל המברך על כוס מלא נותנין לו נחלה בלא מצרים שנאמר ומלא ברכת ה' ים ודרום ירשה²³³. עיטור רב יהודה מעטר לה בתלמידים רב חסדא (מהדר) [מעטר] לה בנטלי.**פי' כוסות. **עיטוף רב פפא מעטף ויתיב רב אשי פריס סודרא על רישיה ונוטלו בשתי ידיו דאמר רב חיננא בר פפא אמר קרא שאו ידיכם קודש וברכו את ה' ואוחזו בימין אמר רבי חייא בר אבא אמר רבי יוחנן ראשונים שאלו שמאל מהו שתסייע לימין אמר רב אשי הואיל והראשונים לא איפשיט להו אנן ניעבד לחומרא.**
+**הדחה מבפנים שטיפה מבחוץ. חי עד ברכת הארץ.** פי' משום עין יפה²³². **ובברכת הארץ נותן לתוכו מים.** פי' שכך הכשרו. **כדתנן מודים חכמים לרבי אליעזר בכוס של ברכה שאין מברכין עד שיתן לתוכו מים.** והא דאמרינן בשבת [עו, ב] דכוס של שבת רובע רביעית כדי שימזגנו ויעמוד על רביעית שיעורא בגמר ברכה דהיינו ברכת הארץ. **ומלא דאמר רבי יוחנן כל המברך על כוס מלא נותנין לו נחלה בלא מצרים שנאמר ומלא ברכת ה' ים ודרום ירשה²³³. עיטור רב יהודה מעטר לה בתלמידים רב חסדא (מהדר) [מעטר] לה בנטלי.** פי' כוסות. **עיטוף רב פפא מעטף ויתיב רב אשי פריס סודרא על רישיה ונוטלו בשתי ידיו דאמר רב חיננא בר פפא אמר קרא שאו ידיכם קודש וברכו את ה' ואוחזו בימין אמר רבי חייא בר אבא אמר רבי יוחנן ראשונים שאלו שמאל מהו שתסייע לימין אמר רב אשי הואיל והראשונים לא איפשיט להו אנן ניעבד לחומרא.**
 
 footnotes:
 ²³² אולי כונתו דאיכא עין יפה כשמוזג מים לתוכו בבהמ"ז.
@@ -32750,7 +32750,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:1)
 
 
-**ומגביהו מן הקרקע טפח אמר רב חייא בר חיננא דאמר קרא כוס ישועות אשא ובשם ה' אקרא²³⁴.**פי' וכל הני דאמרן אפילו למאן דאמר [פסחים קיז, ב] ברכה אינה טעונה כוס, דהני מילי לענין לחזר עליו כדרך שמחזרין על כל המצות אבל היכא דאית ליה ודאי מברך עליו ומצוה הוא²³⁵, כדאמרן כוס של ברכה שוה ארבעים זהובים [חולין פז, א]²³⁶ ובכולי תלמודא אמרינן כוס של ברכה.
+**ומגביהו מן הקרקע טפח אמר רב חייא בר חיננא דאמר קרא כוס ישועות אשא ובשם ה' אקרא²³⁴.** פי' וכל הני דאמרן אפילו למאן דאמר [פסחים קיז, ב] ברכה אינה טעונה כוס, דהני מילי לענין לחזר עליו כדרך שמחזרין על כל המצות אבל היכא דאית ליה ודאי מברך עליו ומצוה הוא²³⁵, כדאמרן כוס של ברכה שוה ארבעים זהובים [חולין פז, א]²³⁶ ובכולי תלמודא אמרינן כוס של ברכה.
 
 footnotes:
 ²³⁴ לפנינו ברי"ף נוסף ומשגרו לאנשי ביתו במתנה כי היכי דתתברך דביתהו.
@@ -32763,7 +32763,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:2)
 
 
-**אמר רב אשי אין משיחין בכוס של ברכה.**פי' מכיון שנוטל את הכוס בידו לברך אסור לו²³⁷ לדבר עד שיברך.
+**אמר רב אשי אין משיחין בכוס של ברכה.** פי' מכיון שנוטל את הכוס בידו לברך אסור לו²³⁷ לדבר עד שיברך.
 
 footnotes:
 ²³⁷ משמע דלשאר המסובים מותר וכ"מ ברש"י ותוס' ורא"ש, אבל תר"י כתבו בשם רבני צרפת דכל היוצאים ממנו אסור להם לשוח, וע' ב"י סי' קפג.
@@ -32797,7 +32797,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:5)
 
 
-אלו דברים שבין בית שמאי ובית הלל בסעודה בית שמאי אומרים מברך על היום ואחר כך מברך על היין. פי' אומר קידוש ואחר כך אומר בורא פרי הגפן.**ובית הלל אומרים מברך על היין ואחר כך מברך על היום.**
+אלו דברים שבין בית שמאי ובית הלל בסעודה בית שמאי אומרים מברך על היום ואחר כך מברך על היין. פי' אומר קידוש ואחר כך אומר בורא פרי הגפן. **ובית הלל אומרים מברך על היין ואחר כך מברך על היום.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 51b:6
@@ -32805,7 +32805,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:6](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:6)
 
 
-בית שמאי אומרים נוטלין לידים תחלה ואחר כך מוזגין את הכוס. פי' דידים שניות דגזרו עליהם חכמים להיותן שניות כדאיתא בשבת [יג, ב] ופוסלין את התרומה, ומשום סרך תרומה גזרו חכמים שלא לאכול בלא נטילת ידים [חולין קו, א] וכל הפוסל התרומה מטמא משקין להיות תחלה [פרה ח, ז] ומשקין טמאין מטמאין כלים הנוגעים בהן, ואף על גב דאין כלי מקבל טומאה אלא מאב הטומאה ואוכלין ומשקין לא אפשר להו למיהוי אב דכל שאין לו טהרה במקוה ונטמא מאחרים אינו נעשה אב הטומאה, אפילו הכי גזרו חכמים במשקין לטמא כלים גזירה משום משקה הזב כלומר רוקו ומימי רגליו שהם אבות ומטמאים כלים, לפיכך אמרו בכל משקה טמא שיטמא כלים שלא יבוא לטעות בין משקה למשקה [נדה ז, ב] ולהכי אמרי בית שמאי דנוטלין לידים תחלה שאם מוזגין את הכוס תחלה פעמים משקה טופח לו מאחוריו ויגע בו בידים טמאות ויטמאו המשקין ונטמא הכוס מחמת המשקין ונטמא גם כן (מפני) מה שבתוכו¹.**ובית הלל אומרים מוזגין את הכוס ואחר כך נוטלין לידים.** פי' דלא חיישינן להכי² וטעמיהו מפרש בגמרא³, וטעמא אחרינא לבית הלל כדי שיהא סמוך לנטילה סעודה⁴.
+בית שמאי אומרים נוטלין לידים תחלה ואחר כך מוזגין את הכוס. פי' דידים שניות דגזרו עליהם חכמים להיותן שניות כדאיתא בשבת [יג, ב] ופוסלין את התרומה, ומשום סרך תרומה גזרו חכמים שלא לאכול בלא נטילת ידים [חולין קו, א] וכל הפוסל התרומה מטמא משקין להיות תחלה [פרה ח, ז] ומשקין טמאין מטמאין כלים הנוגעים בהן, ואף על גב דאין כלי מקבל טומאה אלא מאב הטומאה ואוכלין ומשקין לא אפשר להו למיהוי אב דכל שאין לו טהרה במקוה ונטמא מאחרים אינו נעשה אב הטומאה, אפילו הכי גזרו חכמים במשקין לטמא כלים גזירה משום משקה הזב כלומר רוקו ומימי רגליו שהם אבות ומטמאים כלים, לפיכך אמרו בכל משקה טמא שיטמא כלים שלא יבוא לטעות בין משקה למשקה [נדה ז, ב] ולהכי אמרי בית שמאי דנוטלין לידים תחלה שאם מוזגין את הכוס תחלה פעמים משקה טופח לו מאחוריו ויגע בו בידים טמאות ויטמאו המשקין ונטמא הכוס מחמת המשקין ונטמא גם כן (מפני) מה שבתוכו¹. **ובית הלל אומרים מוזגין את הכוס ואחר כך נוטלין לידים.** פי' דלא חיישינן להכי² וטעמיהו מפרש בגמרא³, וטעמא אחרינא לבית הלל כדי שיהא סמוך לנטילה סעודה⁴.
 
 footnotes:
 ¹ כל זה מבואר בגמ', ומש"כ רבינו ונטמא גם כן מה שבתוכו לא שממילא נטמא תוכו דאחוריו טמאין ולא תוכו אלא צ"ל דכונתו למה שאמרו בגמ' דחיישינן לניצוצות ופירש תר"י דחיישינן שיתערבו טיפות מהמשקה שעומד אחורי הכוס עם מה שבתוך הכוס, ולא כפירש"י בהך דניצוצות ע"ש. ואין לפרש דכיון דהמשקה טופח הרי כשנוגע במה שמאחוריו ממילא נטמא מה שבתוכו דאם כן למה לי הא דנטמא הכוס, ועיין שיטמ"ק.
@@ -32819,7 +32819,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:7)
 
 
-[גמ']**תנו רבנן אלו דברים שבין בית שמאי ובית הלל בסעודה בית שמאי אומרים מברך על היום ואחר כך מברך על היין שהיום גורם ליין שיבוא.** כלומר שבשביל הקידוש בא היין. **וכבר קדש היום ועדיין יין לא בא.** הילכך קדושת היום קודמת וברכתו קודמת. **ובית הלל אומרים מברך על היין ואחר כך מברך על היום שהיין גורם לקידושא שתאמר.** פי' שאם אין יין אין קידוש⁵, ואם בא לקדש על הפת הרי פת במקום יין. **דבר אחר ברכת היין תדירה וברכת היום אינה תדירה ותדיר ושאינו תדיר תדיר קודם.** פי' בזבחים [צא, א] ילפינן לה מקראי דכתיב במוספין מלבד עולת הבוקר אשר לעולת התמיד תעשו את אלה, מלבד משמע לאחר שהקרבתם התמיד תעשו המוספין, וקא דרשינן אשר לעולת התמיד קרא יתירא למילף שבשביל שהוא תמיד הקדימו התורה, ומכאן אתה למד לכל התדירין.
+[גמ'] **תנו רבנן אלו דברים שבין בית שמאי ובית הלל בסעודה בית שמאי אומרים מברך על היום ואחר כך מברך על היין שהיום גורם ליין שיבוא.** כלומר שבשביל הקידוש בא היין. **וכבר קדש היום ועדיין יין לא בא.** הילכך קדושת היום קודמת וברכתו קודמת. **ובית הלל אומרים מברך על היין ואחר כך מברך על היום שהיין גורם לקידושא שתאמר.** פי' שאם אין יין אין קידוש⁵, ואם בא לקדש על הפת הרי פת במקום יין. **דבר אחר ברכת היין תדירה וברכת היום אינה תדירה ותדיר ושאינו תדיר תדיר קודם.** פי' בזבחים [צא, א] ילפינן לה מקראי דכתיב במוספין מלבד עולת הבוקר אשר לעולת התמיד תעשו את אלה, מלבד משמע לאחר שהקרבתם התמיד תעשו המוספין, וקא דרשינן אשר לעולת התמיד קרא יתירא למילף שבשביל שהוא תמיד הקדימו התורה, ומכאן אתה למד לכל התדירין.
 
 footnotes:
 ⁵ להני דסברי דיין מד"ס ומה"ת יוצא בדברים פירש המאירי דאין קידוש בא בפ"ע שלא בכלל התפלה כי אם על היין.
@@ -32842,7 +32842,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:9](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/51b:9)
 
 
-**מתני' בית שמאי אומרים מכבדין את הבית ואחר כך נוטלין לידים.**פי' מים אחרונים.**ובית הלל אומרים נוטלין לידים ואחר כך מכבדין את הבית.**
+**מתני' בית שמאי אומרים מכבדין את הבית ואחר כך נוטלין לידים.** פי' מים אחרונים. **ובית הלל אומרים נוטלין לידים ואחר כך מכבדין את הבית.**
 
 
 
@@ -32853,7 +32853,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:1)
 
 
-**מאי טעמייהו דבית שמאי משום פירורין שיש בהם כזית ובית הלל סברי הכא בשמש תלמיד חכם עסקינן שמניח פירורין שאין בהם כזית ונוטל פירורין שיש בהם כזית.** פי' קודם נטילת ידים, ואותן שאין בהם כזית אם נפסלין בנטילת ידים⁷ אין חוששין להן.**מסייעא ליה לר' יוחנן דאמר ר' יוחנן פירורין שאין בהם כזית מותר לאבדן ביד במאי קא מיפלגי בית שמאי סברי מותר להשתמש בשמש עם הארץ ובית הלל סברי אסור להשתמש בשמש עם הארץ.** פי' ובית שמאי מיירי במטבילו דבלאו הכי לא אפשר משום דסתם עמי הארץ טמאין הן משום דלא זהירי בטומאה⁸.**אמר ר' יצחק בר חנינא אמר רב הונא בכולי פרקין הלכה כבית הלל בר מהאי דהלכה כבית שמאי.**
+**מאי טעמייהו דבית שמאי משום פירורין שיש בהם כזית ובית הלל סברי הכא בשמש תלמיד חכם עסקינן שמניח פירורין שאין בהם כזית ונוטל פירורין שיש בהם כזית.** פי' קודם נטילת ידים, ואותן שאין בהם כזית אם נפסלין בנטילת ידים⁷ אין חוששין להן. **מסייעא ליה לר' יוחנן דאמר ר' יוחנן פירורין שאין בהם כזית מותר לאבדן ביד במאי קא מיפלגי בית שמאי סברי מותר להשתמש בשמש עם הארץ ובית הלל סברי אסור להשתמש בשמש עם הארץ.** פי' ובית שמאי מיירי במטבילו דבלאו הכי לא אפשר משום דסתם עמי הארץ טמאין הן משום דלא זהירי בטומאה⁸. **אמר ר' יצחק בר חנינא אמר רב הונא בכולי פרקין הלכה כבית הלל בר מהאי דהלכה כבית שמאי.**
 
 footnotes:
 ⁷ כפירש"י דהמים יפסידו האוכלין, ועיין פירוש אחר ברשב"א ושטמ"ק.
@@ -32865,7 +32865,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:2)
 
 
-מתני' [נא, ב].**בית שמאי אומרים נר ומזון בשמים והבדלה ובית הלל אומרים נר ובשמים מזון והבדלה.** פי' כשמתחיל לאכול בשבת מבעוד יום וגמר משחשיכה⁹ ואין להם אלא כוס אחד, שאילו היה להם שני כוסות כלומר שני שיעורין, לדברי הכל אין אומרים שתי קדושות על כוס אחד, אלא הכא בשאין להם אלא כוס אחד¹⁰, ואילו בחול כי האי גוונא אליבא דבית שמאי¹¹ שותהו קודם שיברך ברכת המזון דסברי בית שמאי מצוה מן המובחר לברך ברכת המזון אחר אכילה ושתיה דאיכא שביעה שלימה דרחמנא אמר ושבעת¹², אבל השתא במוצאי שבת צריך הוא לו מפני הבדלה. ומיהו אף על גב דפליגי בית שמאי ובית הלל לענין קידוש אי יין קודם או קידוש קודם, לענין ברכת המזון בין הכא בין בעלמא מודו בית הלל דיין בסוף¹³, דברכת המזון סילוק אכילה ושתיה, וכיון דכן, ואיכא טעמא אחרינא נמי דמישתא וברוכי בהדי הדדי לא אפשר כדאיתא בחולין [פז, א]¹⁴, לא סגיא דלא הויא הפסק ולא סגיא לברכת היין אלא בסוף¹⁵, וכן הדין דהיאך יברך עכשיו על היין לשתותו והוא עומד ובא לברך ולהודות על מה שאכל ושתה, אלא ודאי לא סגיא אלא בסוף. ובית הלל לית להו האי סברא דאמרינן לעיל לבית שמאי, ומצוה מן המובחר לברך מתוך אכילה ושתיה לא סברי לה בית הלל אלא דעיקר ברכה על אכילה, וכיון דכן בחול מברך ברכת המזון דאפילו תימא אינה טעונה כוס היינו לאהדורי עלה אבל בדאית ליה מצוה היא¹⁶. ולכולי עלמא ודאי בין לבית הלל בין לבית שמאי, אף על גב דאמרי בית שמאי לענין קידוש דקידוש מעיקרא ויין בסוף, גבי הבדלה יין ברישא דהבדלה אפוקי יומא ומאחרינן ליה¹⁷.
+מתני' [נא, ב]. **בית שמאי אומרים נר ומזון בשמים והבדלה ובית הלל אומרים נר ובשמים מזון והבדלה.** פי' כשמתחיל לאכול בשבת מבעוד יום וגמר משחשיכה⁹ ואין להם אלא כוס אחד, שאילו היה להם שני כוסות כלומר שני שיעורין, לדברי הכל אין אומרים שתי קדושות על כוס אחד, אלא הכא בשאין להם אלא כוס אחד¹⁰, ואילו בחול כי האי גוונא אליבא דבית שמאי¹¹ שותהו קודם שיברך ברכת המזון דסברי בית שמאי מצוה מן המובחר לברך ברכת המזון אחר אכילה ושתיה דאיכא שביעה שלימה דרחמנא אמר ושבעת¹², אבל השתא במוצאי שבת צריך הוא לו מפני הבדלה. ומיהו אף על גב דפליגי בית שמאי ובית הלל לענין קידוש אי יין קודם או קידוש קודם, לענין ברכת המזון בין הכא בין בעלמא מודו בית הלל דיין בסוף¹³, דברכת המזון סילוק אכילה ושתיה, וכיון דכן, ואיכא טעמא אחרינא נמי דמישתא וברוכי בהדי הדדי לא אפשר כדאיתא בחולין [פז, א]¹⁴, לא סגיא דלא הויא הפסק ולא סגיא לברכת היין אלא בסוף¹⁵, וכן הדין דהיאך יברך עכשיו על היין לשתותו והוא עומד ובא לברך ולהודות על מה שאכל ושתה, אלא ודאי לא סגיא אלא בסוף. ובית הלל לית להו האי סברא דאמרינן לעיל לבית שמאי, ומצוה מן המובחר לברך מתוך אכילה ושתיה לא סברי לה בית הלל אלא דעיקר ברכה על אכילה, וכיון דכן בחול מברך ברכת המזון דאפילו תימא אינה טעונה כוס היינו לאהדורי עלה אבל בדאית ליה מצוה היא¹⁶. ולכולי עלמא ודאי בין לבית הלל בין לבית שמאי, אף על גב דאמרי בית שמאי לענין קידוש דקידוש מעיקרא ויין בסוף, גבי הבדלה יין ברישא דהבדלה אפוקי יומא ומאחרינן ליה¹⁷.
 
 footnotes:
 ⁹ ר"ל דאין ראיה ממתניתין בנכנס לביתו במוצ"ש ואין לו אלא כוס אחד דמניחו לאחר המזון ומברך ומבדיל עליו וכדתניא בברייתא בגמ' דמתני' איכא לפרושי בהתחיל לאכול מבעוד יום, ומברייתא מוכחינן בגמ' דבהמ"ז טעונה כוס מדצריך להניחו לאחר המזון אע"פ שעדיין לא התחיל לאכול וממה שאוכל לפני הבדלה אבל ממתני' ליכא ראיה כיון דהתחיל מבעוד יום וכבר אכל מסדרן כולן עליו למצוה, יעו' רמב"ן במלחמות לט, ב בדפי הרי"ף וחי' הרשב"א נב, א.
@@ -32884,7 +32884,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:3)
 
 
-כתב רבינו ז"ל **איכא מרבוואתא דאמרי דהאי מזון דקא תני במתני' ברכת המוציא היא ושמיעא ליה מהא מתני' דמבדילין אריפתא ומוקים לה למתני' במוצאי שבת ליום טוב וכיון דבעי למימר קידושא אריפתא.**פי' דהא קיימא לן דמקדשין אריפתא.**משלשל לה להבדלה אבתרה והאי דאיצטריך למימר הכי כלומר לאוקומה ביום טוב שחל במוצאי שבת משום דקשיא ליה ההיא דאמימר דאיקלע לבי רב אשי ולא הוה להו חמרא לאבדולי ובת טות.**פי' ולא אבדיל אריפתא.**ומשום הכי איצטריך לאוקומה להאי מתני' במוצאי שבת ליום טוב.**פי' דאיידי דמקדש אריפתא דמיירי כגון שאין לו כוס משלשל לה נמי להבדלה עליה אבתרא.**ומוקים לה לדאמימר בשאר ימות השנה כי היכי דלא תיקשי לי דאמימר.**פי' דודאי היכא דליכא קידוש לא מבדילין אריפתא.**והא מילתא ליתה דלא אשכחן הבדלה על הפת כל עיקר והא דקתני במתני' נר ומזון בשמים והבדלה לאו אברכת המוציא קאי דשמעת מינה דמבדילין אריפתא.**פי' אפילו במקום קידושא.**אלא אברכת המזון קאי דהיא שלש ברכות ובהדיא קתני בתוספתא אמר ר' יהודה לא נחלקו בית שמאי ובית הלל על ברכת המזון שבתחלה ועל הבדלה שבסוף.**פי' מדקתני ברכת המזון ולא קתני על המזון שמע מינה דהאי מזון ברכת המזון ממש קאמר.**ובגמרא דבני מערבא מפורש וקשיא על בית הלל במוצאי שבת היכא עבידא היה יושב ואוכל והחשיך במוצאי שבת ואין שם אלא אותו הכוס את אמרת יניחנו עד לאחר המזון ומשלשלן כולן עליו מה נפשך בירך על היין.**כלומר אם יברך בורא פרי הגפן קודם ברכת המזון.**המזון קודם.**כלומר אי אפשר שהרי המזון קודם לברכת היין.**בירך על המזון הנר קודם.**כלומר אם תאמר שיברך ברכת המזון תחלה ואחר כך בורא פרי הגפן אי אפשר שהרי הנר קודם למזון כדתנן נר ומזון, ומאחר דנר קודם למזון ודאי היין קודם לנר דתדיר קודם לשאינו תדיר.**בירך על הנר הבדלה קודמת.**כלומר היאך אמרו בית הלל במתני' נר ואחר כך הבדלה שהרי הבדלה היה לו להקדים דהא עיקר, דודאי בין לבית שמאי בין לבית הלל העיקר קודם דהא גבי קידוש היום אמרינן דקודם ליין אי לא טעמא דתדיר קודם, והכא גבי הבדלה ליכא תדיר דאין נר תדיר יותר מהבדלה ותו הבדלה יותר עיקר מנר דהא אין מחזירין על האור כדרך שמחזירין על המצוות¹⁸.**נשמעינה מן הדא תני אמר ר' יהודה לא נחלקו בית שמאי ובית הלל על ברכת המזון שבתחלה ועל הבדלה שבסוף על מה נחלקו על הנר ועל הבשמים שבית שמאי אומרים בשמים ואחר כך מאור ובית הלל אומרים מאור ואחר כך בשמים ר' אבא ור' יהודה בשם רב הלכה כדברי מי שהוא אומר בשמים ואחר כך מאור כיצד יעשה על דברי בית הלל מברך על המזון תחלה ואחר כך על היין ואחר כך על הנר וכו' ועל הא מתני' דתנן נר ומזון בשמים והבדלה גרסינן נמי התם תני אמר ר' יהודה לא נחלקו בית שמאי ובית הלל על ברכת המזון שהיא בתחלה ועל הבדלה שהיא בסוף אלמא בברכת המזון שהיא שלש ברכות עסקינן ולאו בברכת המוציא ולית לה להבדלה על הפת עסק בהא מתני' כלל הילכך אין מבדילין על הפת כלל¹⁹ מהא דאמימר דבת טות, ולא שנא מוצאי שבת לחול ולא שנא מוצאי שבת ליום טוב ומאן דאמר דבמוצאי שבת ליום טוב מבדילין על הפת צריך להביא ראיה ומהא מתני' ליכא ראיה כדברירנא.**
+כתב רבינו ז"ל **איכא מרבוואתא דאמרי דהאי מזון דקא תני במתני' ברכת המוציא היא ושמיעא ליה מהא מתני' דמבדילין אריפתא ומוקים לה למתני' במוצאי שבת ליום טוב וכיון דבעי למימר קידושא אריפתא.** פי' דהא קיימא לן דמקדשין אריפתא. **משלשל לה להבדלה אבתרה והאי דאיצטריך למימר הכי כלומר לאוקומה ביום טוב שחל במוצאי שבת משום דקשיא ליה ההיא דאמימר דאיקלע לבי רב אשי ולא הוה להו חמרא לאבדולי ובת טות.** פי' ולא אבדיל אריפתא. **ומשום הכי איצטריך לאוקומה להאי מתני' במוצאי שבת ליום טוב.** פי' דאיידי דמקדש אריפתא דמיירי כגון שאין לו כוס משלשל לה נמי להבדלה עליה אבתרא. **ומוקים לה לדאמימר בשאר ימות השנה כי היכי דלא תיקשי לי דאמימר.** פי' דודאי היכא דליכא קידוש לא מבדילין אריפתא. **והא מילתא ליתה דלא אשכחן הבדלה על הפת כל עיקר והא דקתני במתני' נר ומזון בשמים והבדלה לאו אברכת המוציא קאי דשמעת מינה דמבדילין אריפתא.** פי' אפילו במקום קידושא. **אלא אברכת המזון קאי דהיא שלש ברכות ובהדיא קתני בתוספתא אמר ר' יהודה לא נחלקו בית שמאי ובית הלל על ברכת המזון שבתחלה ועל הבדלה שבסוף.** פי' מדקתני ברכת המזון ולא קתני על המזון שמע מינה דהאי מזון ברכת המזון ממש קאמר. **ובגמרא דבני מערבא מפורש וקשיא על בית הלל במוצאי שבת היכא עבידא היה יושב ואוכל והחשיך במוצאי שבת ואין שם אלא אותו הכוס את אמרת יניחנו עד לאחר המזון ומשלשלן כולן עליו מה נפשך בירך על היין.** כלומר אם יברך בורא פרי הגפן קודם ברכת המזון. **המזון קודם.** כלומר אי אפשר שהרי המזון קודם לברכת היין. **בירך על המזון הנר קודם.** כלומר אם תאמר שיברך ברכת המזון תחלה ואחר כך בורא פרי הגפן אי אפשר שהרי הנר קודם למזון כדתנן נר ומזון, ומאחר דנר קודם למזון ודאי היין קודם לנר דתדיר קודם לשאינו תדיר. **בירך על הנר הבדלה קודמת.** כלומר היאך אמרו בית הלל במתני' נר ואחר כך הבדלה שהרי הבדלה היה לו להקדים דהא עיקר, דודאי בין לבית שמאי בין לבית הלל העיקר קודם דהא גבי קידוש היום אמרינן דקודם ליין אי לא טעמא דתדיר קודם, והכא גבי הבדלה ליכא תדיר דאין נר תדיר יותר מהבדלה ותו הבדלה יותר עיקר מנר דהא אין מחזירין על האור כדרך שמחזירין על המצוות¹⁸. **נשמעינה מן הדא תני אמר ר' יהודה לא נחלקו בית שמאי ובית הלל על ברכת המזון שבתחלה ועל הבדלה שבסוף על מה נחלקו על הנר ועל הבשמים שבית שמאי אומרים בשמים ואחר כך מאור ובית הלל אומרים מאור ואחר כך בשמים ר' אבא ור' יהודה בשם רב הלכה כדברי מי שהוא אומר בשמים ואחר כך מאור כיצד יעשה על דברי בית הלל מברך על המזון תחלה ואחר כך על היין ואחר כך על הנר וכו' ועל הא מתני' דתנן נר ומזון בשמים והבדלה גרסינן נמי התם תני אמר ר' יהודה לא נחלקו בית שמאי ובית הלל על ברכת המזון שהיא בתחלה ועל הבדלה שהיא בסוף אלמא בברכת המזון שהיא שלש ברכות עסקינן ולאו בברכת המוציא ולית לה להבדלה על הפת עסק בהא מתני' כלל הילכך אין מבדילין על הפת כלל¹⁹ מהא דאמימר דבת טות, ולא שנא מוצאי שבת לחול ולא שנא מוצאי שבת ליום טוב ומאן דאמר דבמוצאי שבת ליום טוב מבדילין על הפת צריך להביא ראיה ומהא מתני' ליכא ראיה כדברירנא.**
 
 footnotes:
 ¹⁸ יעו' תר"י שמפרשים הירושלמי באופן אחר.
@@ -32905,7 +32905,7 @@ footnotes:
 
 
 [רי"ף לט, א]
-**מתני'**[נא, ב]. **בית שמאי אומרים שברא מאור האש ובית הלל אומרים בורא מאורי האש.**
+**מתני'** [נא, ב]. **בית שמאי אומרים שברא מאור האש ובית הלל אומרים בורא מאורי האש.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 52b:6
@@ -32921,7 +32921,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:7](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:7)
 
 
-מתני' [נא, ב].**אין מברכין על הנר ולא על הבשמים של גוים ולא על הנר ולא על הבשמים של מתים.** פי' שהם עשויים לכבוד ולהעביר הזוהמא וריח רע²⁰ וכל שאינו עשוי ליהנות אין מברכין עליו. **ולא על הנר ולא על הבשמים של עבודה זרה.**פי' דאיסור הנאה נינהו, פירושא דרישא הוא²¹ מאי טעמא אין מברכים על בשמים של גוים מפני שסתם הסבת גוים לעבודה זרה. **ואין מברכים על הנר עד שיאותו לאורו.**פי' שיאותו שיתרצו, כלומר שיהנו.
+מתני' [נא, ב]. **אין מברכין על הנר ולא על הבשמים של גוים ולא על הנר ולא על הבשמים של מתים.** פי' שהם עשויים לכבוד ולהעביר הזוהמא וריח רע²⁰ וכל שאינו עשוי ליהנות אין מברכין עליו. **ולא על הנר ולא על הבשמים של עבודה זרה.** פי' דאיסור הנאה נינהו, פירושא דרישא הוא²¹ מאי טעמא אין מברכים על בשמים של גוים מפני שסתם הסבת גוים לעבודה זרה. **ואין מברכים על הנר עד שיאותו לאורו.** פי' שיאותו שיתרצו, כלומר שיהנו.
 
 footnotes:
 ²⁰ נג, א נר לכבוד הוא דעבידא בשמים לעבורי ריחא הוא דעבידי. ולשון רבינו כל שאינו עשוי ליהנות עיין להלן הערה 36 בזה.
@@ -32933,7 +32933,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/52b:8)
 
 
-[גמ']**נר²² של גוים משום דלא שבת ובשמים של גוים משום דסתם מסיבתן לעבודה זרה.**
+[גמ'] **נר²² של גוים משום דלא שבת ובשמים של גוים משום דסתם מסיבתן לעבודה זרה.**
 
 footnotes:
 ²² נב, ב. ולשון הגמ' הכא במסיבת גוים עסקינן ומשמע דחיישינן רק בנר של מסיבת גוים, ובדברי הרי"ף י"ל דממילא מובן כיון שביאר טעם האיסור מחמת שמסיבתן לע"ז הרי שאין אסור אלא בנר של מסיבה, ובנר כתב משום שלא שבת ונראה דה"ה בנר של מסיבה דאסור משום ע"ז כמו בשמים וכ"ה בגמ' מה טעם אין מברכים על הנר ועל הבשמים של גוים מפני שסתם מסיבת וכו' והרי דנר נמי אית ביה משום ע"ז, והר"מ בהל' שבת פכ"ט הכ"ה כתב גם בנר משום שמסיבת גוים לע"ז וכפשטא דגמ' שאמרו למסקנא מה טעם אין מברכים על הנר וכו', אך מודה גם הר"מ לטעמא דשביתה בהודלק בשבת כמ"ש המ"מ שם בהכ"ה ובהכ"ו (ואין לפרש הך דהכ"ו משום ע"ז ולא משום שביתה דבלשון הגמ' גבי גוי מגוי מפורש טעמא דשביתה), וע"ש במ"מ דרק בנר של מסיבה אסור משום ע"ז וכן הוא בהל' ברכות ספ"ט לענין בשמים של מסיבה של גוים וכו' ומש"כ שם היה מהלך וכו' ולכאו' מהיכא תיתי דמסיבה הוא אך הרי ברייתא היא בגמ' ואיך שתתפרש הברייתא יתפרשו דברי הר"מ ומיהו לשון הר"מ בהל' שבת משמע דאסור אף שלא במסיבה ועיין פיה"מ שכתב גבי בשמים של גוים שאסור מחמת שכל מעשיהם לע"ז וכל הקשור בה ולא הזכיר מסיבה כלל אך קשה מההיא דרואה אור בכרך דמבואר בגמ' דמחצה על מחצה ישראל וגוים מברך ולא חיישינן לספק נהנה מע"ז וע"כ במסיבה דוקא אסור וכמ"ש המ"מ, ועיין בזה בתר"י ובב"י וט"ז סי' רצז.
@@ -32958,7 +32958,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53a:1)
 
 
-**תנו רבנן ישראל שהדליק מגוי או גוי מישראל מברכין עליו.**פי' גוי מישראל משום דהיתירא הוא, ישראל מגוי משום דכי מברך אתוספת מברך ולא אעיקרה דאיסורא אלא אתוספת שנוסף ודאי בהדלקה זו²⁴, והויא לה האי תוספת כאור היוצא מן העצים ומן האבנים שמברכין עליה במוצאי שבתות [פסחים נד, א]²⁵ שבו היה תחלת תשמישו לאדם שנברא ביום ששי וליל שבת לא נשתמש באור שלא זכה לו ובמוצאי שבת [זכה] לו וחשיב גביה כתחלת יצירתו כאילו נברא האש באותה שעה ולפיכך מברכין באור היוצא מן העצים ומן האבנים ובתוספת שעיקרו איסור דהויא תוספת כאילו נברא.**גוי מגוי אין מברכין עליו.**פי' אף על גב דאיכא תוספת דאמרינן דהויא כאילו נברא ומן הדין היה ראוי לברך עליו אפילו הכי אין מברכין עליו.**גזירה משום גוי ראשון²⁶.**
+**תנו רבנן ישראל שהדליק מגוי או גוי מישראל מברכין עליו.** פי' גוי מישראל משום דהיתירא הוא, ישראל מגוי משום דכי מברך אתוספת מברך ולא אעיקרה דאיסורא אלא אתוספת שנוסף ודאי בהדלקה זו²⁴, והויא לה האי תוספת כאור היוצא מן העצים ומן האבנים שמברכין עליה במוצאי שבתות [פסחים נד, א]²⁵ שבו היה תחלת תשמישו לאדם שנברא ביום ששי וליל שבת לא נשתמש באור שלא זכה לו ובמוצאי שבת [זכה] לו וחשיב גביה כתחלת יצירתו כאילו נברא האש באותה שעה ולפיכך מברכין באור היוצא מן העצים ומן האבנים ובתוספת שעיקרו איסור דהויא תוספת כאילו נברא. **גוי מגוי אין מברכין עליו.** פי' אף על גב דאיכא תוספת דאמרינן דהויא כאילו נברא ומן הדין היה ראוי לברך עליו אפילו הכי אין מברכין עליו. **גזירה משום גוי ראשון²⁶.**
 
 footnotes:
 ²⁴ כן איתא בגמ' דאיסורא איתיה וכי קא מברך אתוספתא דהיתירא קא מברך.
@@ -32985,7 +32985,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53a:3)
 
 
-**תנו רבנן היה מהלך חוץ לכרך וראה אור אם רוב גוים אינו מברך ואם רוב ישראל מברך.**דאזלינן בתר רובא. ומחצה על מחצה נמי אמרינן בגמרא דמברך, פי' משום דספיקא דרבנן לקולא³¹.
+**תנו רבנן היה מהלך חוץ לכרך וראה אור אם רוב גוים אינו מברך ואם רוב ישראל מברך.** דאזלינן בתר רובא. ומחצה על מחצה נמי אמרינן בגמרא דמברך, פי' משום דספיקא דרבנן לקולא³¹.
 
 footnotes:
 ³¹ היינו דחיוב ברכה על האור מדרבנן הוא ולכן יכול לתלות שהוא של ישראל, ועיין בריטב"א ובמאירי בשם הראב"ד דמבואר דגם כן אמרינן בה ספיקא דרבנן לקולא ע"ש.
@@ -33095,7 +33095,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53a:13](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53a:13)
 
 
-**גרסינן בפרק אין עומדין**[לעיל לג, א] **רב ושמואל דאמרי תרוייהו כל המברך ברכה שאינה צריכה עובר משום לא תשא.**פי' ואיסורא דרבנן הוא כדפרישנא לעיל [כא, א] בסייעתא דשמיא.
+**גרסינן בפרק אין עומדין** [לעיל לג, א] **רב ושמואל דאמרי תרוייהו כל המברך ברכה שאינה צריכה עובר משום לא תשא.** פי' ואיסורא דרבנן הוא כדפרישנא לעיל [כא, א] בסייעתא דשמיא.
 
 
 
@@ -33128,7 +33128,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:3)
 
 
-**גרסינן בפרק מקום שנהגו**[פסחים נד, א] **אמר ר' בנימן בר יפת אמר רבי יוחנן מברכין על האור בין במוצאי שבת בין במוצאי יום הכפורים וכן עמא דבר מיתיבי אין מברכין על האור אלא במוצאי שבתות הואיל ותחלת ברייתו הוא וכשהוא רואה מברך מיד רבי יהודה אומר סודרן על הכוס אמר רבי יוחנן הלכה כרבי יהודה לא קשיא כאן באור ששבת כאן באור היוצא מן העצים ומן האבנים שאין מברכין במוצאי יום הכפורים אלא על אור ששבת אבל אור היוצא מן העצים ומן האבנים לא.**
+**גרסינן בפרק מקום שנהגו** [פסחים נד, א] **אמר ר' בנימן בר יפת אמר רבי יוחנן מברכין על האור בין במוצאי שבת בין במוצאי יום הכפורים וכן עמא דבר מיתיבי אין מברכין על האור אלא במוצאי שבתות הואיל ותחלת ברייתו הוא וכשהוא רואה מברך מיד רבי יהודה אומר סודרן על הכוס אמר רבי יוחנן הלכה כרבי יהודה לא קשיא כאן באור ששבת כאן באור היוצא מן העצים ומן האבנים שאין מברכין במוצאי יום הכפורים אלא על אור ששבת אבל אור היוצא מן העצים ומן האבנים לא.**
 
 
 ###### Chiddushei HaRa'ah on Berakhot 53b:4
@@ -33205,7 +33205,7 @@ footnotes:
 
 
 [רי"ף מ, ב]
-**גרסינן בפרק כל הבשר** [חולין קה, א] **אמר רב אידי בר אבין אמר רב יצחק בר אשיאן מים ראשונים מצוה מים אחרונים חובה**¹**מיתיבי מים ראשונים ואחרונים חובה ואמצעיים רשות מצוה לגבי רשות חובה קרי לה. גופא מים ראשונים ואחרונים חובה ואמצעיים רשות מים ראשונים ניטלין בין בכלי בין על גבי קרקע.** פי' נוטלין ידיהם, בין בכלי מתחתיהן לקבלם, בין שותתין על גבי קרקע. **מים אחרונים אין ניטלין אלא בכלי ואמרי לה אין ניטלין על גבי קרקע.** פי' אין נוטלין ידיהם ויפלו על גבי קרקע מפני שרוח רעה שורה עליהן². **איכא בינייהו קינסא פירוש עצים [דקים].** פי' דלמאן דאמר אין ניטלין על גבי קרקע, בקינסא שיהא על קרקע ויטול ידיו עליה בהכי סגי ליה, ולמאן דאמר בכלי, בעינן כלי ממש שיהו שותתין בו. **מים ראשונים ניטלין בין בחמין בין בצונן אחרונים אין ניטלין אלא בצונן אבל בחמין לא מפני שהחמין מפעפעין את הידים ואין מעבירין את הזוהמא ודוקא חמין שהיד סולדת בהן אבל פושרין לית לן בה.**
+**גרסינן בפרק כל הבשר** [חולין קה, א] **אמר רב אידי בר אבין אמר רב יצחק בר אשיאן מים ראשונים מצוה מים אחרונים חובה**¹ **מיתיבי מים ראשונים ואחרונים חובה ואמצעיים רשות מצוה לגבי רשות חובה קרי לה. גופא מים ראשונים ואחרונים חובה ואמצעיים רשות מים ראשונים ניטלין בין בכלי בין על גבי קרקע.** פי' נוטלין ידיהם, בין בכלי מתחתיהן לקבלם, בין שותתין על גבי קרקע. **מים אחרונים אין ניטלין אלא בכלי ואמרי לה אין ניטלין על גבי קרקע.** פי' אין נוטלין ידיהם ויפלו על גבי קרקע מפני שרוח רעה שורה עליהן². **איכא בינייהו קינסא פירוש עצים [דקים].** פי' דלמאן דאמר אין ניטלין על גבי קרקע, בקינסא שיהא על קרקע ויטול ידיו עליה בהכי סגי ליה, ולמאן דאמר בכלי, בעינן כלי ממש שיהו שותתין בו. **מים ראשונים ניטלין בין בחמין בין בצונן אחרונים אין ניטלין אלא בצונן אבל בחמין לא מפני שהחמין מפעפעין את הידים ואין מעבירין את הזוהמא ודוקא חמין שהיד סולדת בהן אבל פושרין לית לן בה.**
 
 footnotes:
 ¹ בפי' רבינו על הרי"ף חולין כתב, פי' מים ראשונים מצוה מדרבנן מים אחרונים חובה כדמפרש לקמן. ור"ל דמים אחרונים אינם מצוה מדרבנן גרידא אלא חובה משום סכנתא. ועיין תוס' בשם ר"ת וב"י ריש סי' קנח ומג"א ריש סי' קפא ועיין ר"מ שבת פ"ה ה"א.
@@ -33262,7 +33262,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:16](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:16)
 
 
-**אמר רב אידי בר אבין אמר רב יצחק בר אשיאן אין נטילת ידים לחולין.** פי' דידים שניות הן ואין שני עושה שלישי בחולין⁹. **אלא משום סרך תרומה.** [פי'] כדי שיהו אוכלי תרומה רגילין ליטול ידיהם שהידים שניות ופוסלות התרומה¹⁰. **ועוד משום מצוה מאי מצוה אמר אביי מצוה לשמוע דברי חכמים.** כלומר דרבנן הוא בעלמא¹¹. **ורבא אמר מצוה לשמוע דברי רבי אלעזר בן ערך דמייתי לה מדאורייתא דכתיב**[ויקרא טו, יא]**וכל אשר יגע בו הזב וידיו לא שטף במים¹².** [פי'] והתם ודאי טבילה בכל גופו בעי למימר, ומכל מקום כיון דאפקיה רחמנא בהאי לישנא דידיו, מכלל דאיכא טהרה לידים באפי נפשייהו¹³. והא דלא מייתי לה מהאי קרא דאמרינן לעיל [נג, ב] והתקדשתם אלו מים ראשונים והייתם קדושים אלו מים אחרונים, דהתם דרשא דרבנן בעלמא הוא דקרא לא איירי בידים ואסמכתא בעלמא הוא, תדע [דהא] מייתינן מיניה מים אחרונים ואילו לעיל פרישנא טעמא משום מלח סדומית¹⁴.
+**אמר רב אידי בר אבין אמר רב יצחק בר אשיאן אין נטילת ידים לחולין.** פי' דידים שניות הן ואין שני עושה שלישי בחולין⁹. **אלא משום סרך תרומה.** [פי'] כדי שיהו אוכלי תרומה רגילין ליטול ידיהם שהידים שניות ופוסלות התרומה¹⁰. **ועוד משום מצוה מאי מצוה אמר אביי מצוה לשמוע דברי חכמים.** כלומר דרבנן הוא בעלמא¹¹. **ורבא אמר מצוה לשמוע דברי רבי אלעזר בן ערך דמייתי לה מדאורייתא דכתיב** [ויקרא טו, יא] **וכל אשר יגע בו הזב וידיו לא שטף במים¹².** [פי'] והתם ודאי טבילה בכל גופו בעי למימר, ומכל מקום כיון דאפקיה רחמנא בהאי לישנא דידיו, מכלל דאיכא טהרה לידים באפי נפשייהו¹³. והא דלא מייתי לה מהאי קרא דאמרינן לעיל [נג, ב] והתקדשתם אלו מים ראשונים והייתם קדושים אלו מים אחרונים, דהתם דרשא דרבנן בעלמא הוא דקרא לא איירי בידים ואסמכתא בעלמא הוא, תדע [דהא] מייתינן מיניה מים אחרונים ואילו לעיל פרישנא טעמא משום מלח סדומית¹⁴.
 
 footnotes:
 ⁹ לכאורה גם אם שני עושה שלישי בחולין מ"מ אין איסור לאכול חולין בטומאה וצ"ב, ועיין להלן לענין דבר שטיבולו במשקה.
@@ -33290,7 +33290,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:18](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:18)
 
 
-אמר רבה בר בר חנה זימנא חדא הוה קאימנא קמי דרבי אמי ורבי אבין ואייתו לקמייהו כלכלה דפירי אכלו ולא משו ידיהון ולא ספו לי מינייהו ובריך כל חד וחד לחודיה שמע מינה תלת שמע מינה אין נטילת ידים לפירות ושמע מינה אין זימון לפירות. פי' מדלא יהבו לי לאכול כדי לאצטרופי עמהם להיות שלשה שאכלו. **ושמע מינה שלשה¹⁷ שאכלו,** כלומר בפירות, **מצוה ליחלק.**[פי'] ולברך כל אחד ואחד, [והוא הדין בשנים שאכלו פת] דגבי שנים לא שנא פת ולא שנא פירות וכאן וכאן אין זימון, ואמרינן לעיל דבריך כל חד וחד לחודיה. **תניא נמי [הכי] שנים שאכלו מצוה ליחלק במה דברים אמורים בשהיו שניהם סופרים אבל אחד סופר ואחד בור סופר מברך ובור יוצא.**
+אמר רבה בר בר חנה זימנא חדא הוה קאימנא קמי דרבי אמי ורבי אבין ואייתו לקמייהו כלכלה דפירי אכלו ולא משו ידיהון ולא ספו לי מינייהו ובריך כל חד וחד לחודיה שמע מינה תלת שמע מינה אין נטילת ידים לפירות ושמע מינה אין זימון לפירות. פי' מדלא יהבו לי לאכול כדי לאצטרופי עמהם להיות שלשה שאכלו. **ושמע מינה שלשה¹⁷ שאכלו,** כלומר בפירות, **מצוה ליחלק.** [פי'] ולברך כל אחד ואחד, [והוא הדין בשנים שאכלו פת] דגבי שנים לא שנא פת ולא שנא פירות וכאן וכאן אין זימון, ואמרינן לעיל דבריך כל חד וחד לחודיה. **תניא נמי [הכי] שנים שאכלו מצוה ליחלק במה דברים אמורים בשהיו שניהם סופרים אבל אחד סופר ואחד בור סופר מברך ובור יוצא.**
 
 footnotes:
 ¹⁷ לפנינו בגמ' ורי"ף שנים שאכלו, ולגירסא זו קאי גם אפת, משא"כ לרבינו קאי אפירות שאף בשלשה אין בהם קביעות וזימון, ולשני הגירסאות מייתי דהיכא דליכא זימון כל אחד מברך גוף הברכה לעצמו ואין אחד מוציא חבירו מהא דכל חד וחד בריך לחודיה, ותניא נמי הכי שנים שאכלו וכו', (לפנינו ברי"ף לא הובאה הך ברייתא דשנים שאכלו). ועיין תר"י ותוס' וריטב"א ורשב"א. ועיין בדברי רבינו לעיל לט, א מב, ב.
@@ -33343,7 +33343,7 @@ footnotes:
 
 
 [רי"ף מב, א]
-**ואמר רבה כלי שאין בו רביעית אין נוטלין ממנו לידים.** פי' רביעית לוג והיינו ביצה ומחצה.**אמר ליה רב אשי [לאמימר] קפדיתו אמנא.** פי' ליטול מכלי²⁸. **קפדיתו אחזותא.** פי' שיהא בו מראה מים לאפוקי נפלו בו מי פירות ושינו מראיהן²⁹. **קפדיתו אשיעורא.** כלומר שיהא בו שיעור רביעית. **אמר ליה אין איכא דאמרי אמנא ואחזותא קפדינן אשיעורא לא קפדינן דתנן מרביעית נוטלין לידים לאחד ואפילו לשנים ולא היא שאני התם דקא אתו משירי טהרה.** פי' וליכא לפרושה בבת אחת דמאי שירי איכא, אלא בנוטלין בזה אחר זה בלא הפסק כגון שמערה עליהם מצרצור קטן ואין קילוח פוסק ממנו³⁰ והיינו שירי טהרה, דאמרינן בהא ניצוק חיבור, וקולא הוא שהקלו חכמים בנטילה זו, וראיה לדברינו דבזה אחר זה עסקינן הא דקתני התם בסופה דההיא, רבי יוסי אומר ובלבד שלא יפחות לאחרון שבהם מרביעית, אלמא בזה אחר זה עסקינן. ומענין זה שמערה בלא [הפסק] הוא מה שאמרנו גם כן שם, מחצי לוג לשלשה לחמשה ומלוג לעשרה ולמאה³¹. **אתקין רב יעקב מנהר פקוד נטלא בת רביעתא.** פי' שם כלי נטלא³² מחזיק רביעית.
+**ואמר רבה כלי שאין בו רביעית אין נוטלין ממנו לידים.** פי' רביעית לוג והיינו ביצה ומחצה. **אמר ליה רב אשי [לאמימר] קפדיתו אמנא.** פי' ליטול מכלי²⁸. **קפדיתו אחזותא.** פי' שיהא בו מראה מים לאפוקי נפלו בו מי פירות ושינו מראיהן²⁹. **קפדיתו אשיעורא.** כלומר שיהא בו שיעור רביעית. **אמר ליה אין איכא דאמרי אמנא ואחזותא קפדינן אשיעורא לא קפדינן דתנן מרביעית נוטלין לידים לאחד ואפילו לשנים ולא היא שאני התם דקא אתו משירי טהרה.** פי' וליכא לפרושה בבת אחת דמאי שירי איכא, אלא בנוטלין בזה אחר זה בלא הפסק כגון שמערה עליהם מצרצור קטן ואין קילוח פוסק ממנו³⁰ והיינו שירי טהרה, דאמרינן בהא ניצוק חיבור, וקולא הוא שהקלו חכמים בנטילה זו, וראיה לדברינו דבזה אחר זה עסקינן הא דקתני התם בסופה דההיא, רבי יוסי אומר ובלבד שלא יפחות לאחרון שבהם מרביעית, אלמא בזה אחר זה עסקינן. ומענין זה שמערה בלא [הפסק] הוא מה שאמרנו גם כן שם, מחצי לוג לשלשה לחמשה ומלוג לעשרה ולמאה³¹. **אתקין רב יעקב מנהר פקוד נטלא בת רביעתא.** פי' שם כלי נטלא³² מחזיק רביעית.
 
 footnotes:
 ²⁸ אבל רש"י פי' שיהא כלי שלם, והיינו דכלי פשיטא דבעינן כדתנן בידים פ"א מ"ב ולהכי פירש שיהא שלם, ותר"י פירש שיהא מחזיק רביעית. אבל לרבינו צ"ל כמ"ש הראשונים דיש לומר דהתם לתרומה דוקא. או כמ"ש הריטב"א דהכי קאמר אמנא וחזותא קפדיתו ודאי וכדתנן בידים דבעינן כלי ודצבע פוסל, אשיעורא מי קפדיתו.
@@ -33358,7 +33358,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:23](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:23)
 
 
-**ואמר רב מגופת חבית שתיקנה נוטלין ממנה לידים תניא נמי הכי מגופת חבית שתיקנה נוטלין ממנה לידים.** פי' חקקה לקבל רביעית נוטלין הימנה לידים, ואע"ג דמעיקרא לאו לאשתמושי בגוה עבידא³³. **חמת וכפישה שהן של עור שתיקנן נוטלין ממנה לידים שק וקופה³⁴**. [פי'] אף על פי שמקבלין טומאה וחשיבי ככלי לקבל טומאה. **אין נוטלין מהם לידים.**[פי'] דלא חשיבי כלי לענין נטילת ידים מפני שאין דרכן במים.
+**ואמר רב מגופת חבית שתיקנה נוטלין ממנה לידים תניא נמי הכי מגופת חבית שתיקנה נוטלין ממנה לידים.** פי' חקקה לקבל רביעית נוטלין הימנה לידים, ואע"ג דמעיקרא לאו לאשתמושי בגוה עבידא³³. **חמת וכפישה שהן של עור שתיקנן נוטלין ממנה לידים שק וקופה³⁴**. [פי'] אף על פי שמקבלין טומאה וחשיבי ככלי לקבל טומאה. **אין נוטלין מהם לידים.** [פי'] דלא חשיבי כלי לענין נטילת ידים מפני שאין דרכן במים.
 
 footnotes:
 ³³ כן פירש רש"י, ותר"י הק' דפשיטא דכלי גמור הוי ופי' דתיקנה שתעמוד בעצמה בלא סמיכה וכ"פ תוס'.
@@ -33378,7 +33378,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:25](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:25)
 
 
-[חולין קז, ב] **איבעיא להו אוכל מחמת מאכיל צריך נטילת ידים או לא ומסקנא והלכתא אוכל מחמת מאכיל צריך נטילת ידים [מאכיל] אינו צריך נטילת ידים.**פי' דתקנתא דתקינו דרבנן ליטול ידים, על האוכל גזרו ולא על המאכיל, לפי שאינו נחשב אלא נגיעה ובנגיעת חולין לא גזרו רבנן.
+[חולין קז, ב] **איבעיא להו אוכל מחמת מאכיל צריך נטילת ידים או לא ומסקנא והלכתא אוכל מחמת מאכיל צריך נטילת ידים [מאכיל] אינו צריך נטילת ידים.** פי' דתקנתא דתקינו דרבנן ליטול ידים, על האוכל גזרו ולא על המאכיל, לפי שאינו נחשב אלא נגיעה ובנגיעת חולין לא גזרו רבנן.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 53b:26
@@ -33399,7 +33399,7 @@ footnotes:
 
 
 [רי"ף מב, ב]
-**גרסינן בסוטה בפירקא קמא**[ד, ב] **אמר רבי זריקא אמר רבי אלעזר כל המזלזל בנטילת ידים נעקר מן העולם. אמר רב חייא בר אשי אמר רב מים ראשונים צריך שיגביה ידיו למעלה שלא יצאו המים חוץ לפרק ויחזרו ויטמאו את הידים³⁷ אחרונים צריך שישפיל ידיו למטה כדי שתרד הזוהמא ולא תתעכב בו משום דידים מזוהמות פסולות³⁸**. [פי'] דתנן במסכת ידים [ש]צריך לשפוך מים על ידיו שתי פעמים [וחיישינן שמא] נטל את הראשונים חוץ לפרק והוא לא הקפיד על השניים אלא עד הפרק ויחזרו ראשונים ויטמאו את הידים³⁹. פסולות פי' לברכה⁴⁰. **תניא נמי הכי הנוטל ידיו צריך שיגביה ידיו למעלה שלא יצאו המים חוץ לפרק ויחזרו ויטמאו את הידים.**
+**גרסינן בסוטה בפירקא קמא** [ד, ב] **אמר רבי זריקא אמר רבי אלעזר כל המזלזל בנטילת ידים נעקר מן העולם. אמר רב חייא בר אשי אמר רב מים ראשונים צריך שיגביה ידיו למעלה שלא יצאו המים חוץ לפרק ויחזרו ויטמאו את הידים³⁷ אחרונים צריך שישפיל ידיו למטה כדי שתרד הזוהמא ולא תתעכב בו משום דידים מזוהמות פסולות³⁸**. [פי'] דתנן במסכת ידים [ש]צריך לשפוך מים על ידיו שתי פעמים [וחיישינן שמא] נטל את הראשונים חוץ לפרק והוא לא הקפיד על השניים אלא עד הפרק ויחזרו ראשונים ויטמאו את הידים³⁹. פסולות פי' לברכה⁴⁰. **תניא נמי הכי הנוטל ידיו צריך שיגביה ידיו למעלה שלא יצאו המים חוץ לפרק ויחזרו ויטמאו את הידים.**
 
 footnotes:
 ³⁷ לפנינו ברי"ף צריך שיגביה ידיו למעלה ותו לא.
@@ -33424,7 +33424,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:29](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/53b:29)
 
 
-**גרסינן ביומא בפרק אמר להם הממונה**[ל, א] **תנו רבנן הלכה בסעודה אדם יוצא להשתין מים נוטל ידו אחת ונכנס דבר עם חבירו והפליג.** כלומר שנתעכב שם הרבה והסיח דעתו⁴², **נוטל שני ידיו ונכנס וכשהוא נוטל לא יטול מבחוץ אלא מבפנים.** פי' משום חשד. ובתר הכי מפרש כיצד נוטל מבפנים. **נכנס ויושב במקומו ונוטל ומחזיר פניו לאורחים.** פי' לאחר שנטל. **אמר רב חסדא לא אמרו אלא לשתות אבל לאכול נוטל מבחוץ ונכנס דמידע ידעי דאנינא דעתיה.**כלומר שאין אדם מיסב עד שיטול. **אמר רב נחמן בר יצחק אנא אפילו לשתות משום דמידע ידעי דאנינא דעתאי.**
+**גרסינן ביומא בפרק אמר להם הממונה** [ל, א] **תנו רבנן הלכה בסעודה אדם יוצא להשתין מים נוטל ידו אחת ונכנס דבר עם חבירו והפליג.** כלומר שנתעכב שם הרבה והסיח דעתו⁴², **נוטל שני ידיו ונכנס וכשהוא נוטל לא יטול מבחוץ אלא מבפנים.** פי' משום חשד. ובתר הכי מפרש כיצד נוטל מבפנים. **נכנס ויושב במקומו ונוטל ומחזיר פניו לאורחים.** פי' לאחר שנטל. **אמר רב חסדא לא אמרו אלא לשתות אבל לאכול נוטל מבחוץ ונכנס דמידע ידעי דאנינא דעתיה.** כלומר שאין אדם מיסב עד שיטול. **אמר רב נחמן בר יצחק אנא אפילו לשתות משום דמידע ידעי דאנינא דעתאי.**
 
 footnotes:
 ⁴² וכדפירש רש"י ביומא דהפליג היינו שהה וכיון דשהה שעה או שתים הסיח דעתו משמירת ידיו וצריך לחזור וליטול, וכ"ה בתר"י וכ"ה במרדכי פסחים קב, א ע"ש, אכן בתוס' שם סד"ה כשהן מבואר דהוא משום ששינה מקומו ואתיא כר"י דאיכא שינוי מקום בסעודה, וכמו דצריך לחזור ולברך משום שהוא סעודה חדשה ה"ה דצריך ליטול ידיו מהאי טעמא, וכ"ה בתוס' ורא"ש ורשב"א ור"ן חולין פו, ב ע"ש, והא דלא בעי נט"י אלא בהפליג ע"ש בדבריהם שהביאו מתוספתא ספ"ד דברכות דאין שינוי מקום מצריך לחזור ולברך בחזר לסעודתו אלא בהפליג דהרחיק טובא ונתעכב הרבה, וע' בגר"ז קעח ס"ח דאסברה לה דאין הפסק עראי מפסיק לסעודת קבע יעו"ש, אכן הר"מ בפ"ד דברכות מפרש הפליג שיצא מחוץ לביתו וכמ"ש בכ"מ שם וכ"פ בשו"ע קעח ס"א, ולפ"ז מוכח מההיא דיומא דשינוי מקום אינו מצריך לחזור וליטול ידיו והפליג היינו משום היסח הדעת משמירת ידיו וכדפרש"י, וע' ביאה"ל קעח ס"א ד"ה המוציא ופרישה קע סק"ג ומג"א קעט ססק"ב ותהל"ד וערוה"ש סי' קעח.
@@ -33542,7 +33542,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/54b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/54b:1)
 
 
-**אמר רב יהודה אמר רב ארבעה צריכין להודות יורדי הים והולכי מדברות ומי שהיה חולה ונתרפא.**פי' ולאו דוקא חולי סכנה ולא במכה של חלל דוקא אלא כל שעלה למטה וירד צריך להודות מפני שדומה כמי שהעלהו לגרדום לידון וצריך פרקליטין גדולים דרחמיו של הקדוש ברוך הוא נעשו לו פרקליטיו⁶⁵. **ומי שהיה חבוש בבית האסורין ויצא יורדי הים דכתיב יורדי הים באניות עושי מלאכה במים רבים המה ראו מעשי ה' ונפלאותיו במצולה וכתיב ויאמר ויעמוד רוח סערה ותרומם גליו וכתיב יחוגו וינועו כשכור וכל חכמתם תתבלע וכתיב וישמחו כי ישתוקו וינחם אל מחוז חפצם וכתיב יודו לה' חסדו הולכי מדברות דכתיב תעו במדבר בישימון דרך עיר מושב לא מצאו רעבים גם צמאים וכתיב וידריכם בדרך ישרה ללכת אל עיר מושב וכתיב יודו לה' חסדו.**פי' והוא הדין כל הולכי דרכים צריכין להודות, ואע"ג דרב יהודה הולכי מדברות קאמר לישנא דקרא נקט ליה וכל דרך במשמע דסתם דרך סכנה, וכן הוא בירושלמי דגרסינן בירושלמי [לד, ב] גבי תפלת הדרך ר' שמעון בר אבא בשם ר' חנינא כל הדרך בחזקת סכנה ר' חנינא בריה דר' אבהו בשם ר' יהושע בן לוי כל החולים בחזקת סכנה והילכך בכולן צריכין להודות⁶⁶. **מי שהיה חולה ונתרפא דכתיב אוילים מדרך פשעם ומעונותיהם יתענו וכתיב כל אוכל תתעב נפשם ויגיעו עד שערי מות וכתיב ישלח דברו וירפאם וימלט משחיתותם וכתיב יודו לה' חסדו ונפלאותיו לבני אדם.** פי' וכל זה מי שנפל למשכב. **מי שהיה חבוש בבית האסורים ויצא דכתיב יושבי חשך וצלמות אסירי עני וברזל וכתיב יוציאם מחשך וצלמות ומוסרותיהם ינתק וכתיב יודו לה' חסדו ונפלאותיו לבני אדם.**
+**אמר רב יהודה אמר רב ארבעה צריכין להודות יורדי הים והולכי מדברות ומי שהיה חולה ונתרפא.** פי' ולאו דוקא חולי סכנה ולא במכה של חלל דוקא אלא כל שעלה למטה וירד צריך להודות מפני שדומה כמי שהעלהו לגרדום לידון וצריך פרקליטין גדולים דרחמיו של הקדוש ברוך הוא נעשו לו פרקליטיו⁶⁵. **ומי שהיה חבוש בבית האסורין ויצא יורדי הים דכתיב יורדי הים באניות עושי מלאכה במים רבים המה ראו מעשי ה' ונפלאותיו במצולה וכתיב ויאמר ויעמוד רוח סערה ותרומם גליו וכתיב יחוגו וינועו כשכור וכל חכמתם תתבלע וכתיב וישמחו כי ישתוקו וינחם אל מחוז חפצם וכתיב יודו לה' חסדו הולכי מדברות דכתיב תעו במדבר בישימון דרך עיר מושב לא מצאו רעבים גם צמאים וכתיב וידריכם בדרך ישרה ללכת אל עיר מושב וכתיב יודו לה' חסדו.** פי' והוא הדין כל הולכי דרכים צריכין להודות, ואע"ג דרב יהודה הולכי מדברות קאמר לישנא דקרא נקט ליה וכל דרך במשמע דסתם דרך סכנה, וכן הוא בירושלמי דגרסינן בירושלמי [לד, ב] גבי תפלת הדרך ר' שמעון בר אבא בשם ר' חנינא כל הדרך בחזקת סכנה ר' חנינא בריה דר' אבהו בשם ר' יהושע בן לוי כל החולים בחזקת סכנה והילכך בכולן צריכין להודות⁶⁶. **מי שהיה חולה ונתרפא דכתיב אוילים מדרך פשעם ומעונותיהם יתענו וכתיב כל אוכל תתעב נפשם ויגיעו עד שערי מות וכתיב ישלח דברו וירפאם וימלט משחיתותם וכתיב יודו לה' חסדו ונפלאותיו לבני אדם.** פי' וכל זה מי שנפל למשכב. **מי שהיה חבוש בבית האסורים ויצא דכתיב יושבי חשך וצלמות אסירי עני וברזל וכתיב יוציאם מחשך וצלמות ומוסרותיהם ינתק וכתיב יודו לה' חסדו ונפלאותיו לבני אדם.**
 
 footnotes:
 ⁶⁵ הוא לשון הרמב"ן בתורת האדם שער המיחוש ענין הרפואה עפ"י הגמ' בשבת לב, א. וכ"כ הרשב"א בתשו' ח"א סי' פב, אבל דעת הראב"ד הובא ברמב"ן שם דדוקא במכת חלל שיש בה סכנה וכיו"ב, ודעת הערוך ערך ארבעה בשם רה"ג הובא בתוס' הרא"ש ובשטמ"ק דאפילו חש בראשו או בעיניו נמי מברך. והיינו דלרה"ג על מה שהבריא מחוליו בלבד מברך אבל לשאר הראשונים אסכנת חיים בלבד מברך אלא דלהראב"ד בעי' סכנה ממש ולהרמב"ן ורבינו כל נופל למשכב חשוב כעולה לגרדום הנצרך פרקליט להיפטר. וע' בד' רבינו בסמוך שהביא לשון הירושלמי דכל החולים בחזקת סכנה. וע' בטוב"י ושו"ע סי' ריט.
@@ -33569,7 +33569,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/54b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/54b:3)
 
 
-**רב יהודה חלש עלו לגביה רב חנא בגדתאה ורבנן אמרי ליה בריך רחמנא דיהבך לן ולא יהבך לעפרא אמר להו פטרתון מלאודויי והא אמר אביי צריך לאודויי באפי עשרה דהוו עשרה ועני בתריהון אמן.**והוא הדין בלאו הכי דקיימא לן שומע כעונה⁷².
+**רב יהודה חלש עלו לגביה רב חנא בגדתאה ורבנן אמרי ליה בריך רחמנא דיהבך לן ולא יהבך לעפרא אמר להו פטרתון מלאודויי והא אמר אביי צריך לאודויי באפי עשרה דהוו עשרה ועני בתריהון אמן.** והוא הדין בלאו הכי דקיימא לן שומע כעונה⁷².
 
 footnotes:
 ⁷² צ"ב דהא בגמ' אקשינן והא איהו לא מודי ומשני דעני בתרייהו אמן ולרבינו מאי מקשי דכיון דשמע יצא וצ"ל דס"ד דיצא ע"י עצם הודאתם ומקשי והרי הוא לא הודה ותי' דעני אמן ועי"ז יצא בברכתם ועיקר המכוון דיצא על ידם אבל אה"נ דבכדי לצאת על ידם ל"צ אמן אלא בגוף השמיעה יוצא, ויש להוסיף דהנה בטור כתב בשם הרא"ש דהך אמן בדוקא דבשמיעה לא סגי דאינם מחוייבים בדבר ע"ש, וצ"ע דא"כ מאי מהני אמן הא לכאורה עונה אמן נמי משום שומכ"ע הוא ומוכח דעונה אמן אחר ברכה חשיב כמברך דומיא דעונה אמן אחר שבועה כמוציא שבועה מפיו דמי ול"צ מברך מחוייב בדבר (ומ"מ דוקא בששמע כל הברכה כדמוכח לעיל נג, ב) וכן מפו' בירושלמי פ"ג ה"ג דעונה אמן אחר ברכת קטן יצא יד"ח יעו"ש בפי' החרדים ובפ"מ, ולפ"ז מיושב טפי דעת רבינו דבגמ' נקט אנפא דיוצא ע"י אמן דזה אינו משום שומכ"ע אך באמת ה"ה דמצי לצאת ע"י שומכ"ע, אך בר"מ ברכות פ"א הי"א מבואר דגם באמן צריך מחוייב בדבר ע"ש, ועמ"ש בפ"ז הע' 31. והא דפליג רבינו על הרא"ש י"ל דסובר דמחוייבים היו לברך יעו' לעיל הערה 9 והערה 12 או דסובר דכיון דרב יהודה מחוייב לברך הגומל הרי הם ערבים עבורו, דומיא דבהמ"ז דמה"ת חשיב מחוייב בדבר להוציא אחרים משום ערבות אף דלא אכל כיון שאם אכל מחוייב לברך וכמ"ש רבינו מה, ב ע"ש בהע' 38, ואדרבה דעת הרא"ש צ"ב דהא איהו נמי ס"ל הכי לעיל מח, א לענין בהמ"ז, ובערוה"ש ריט ס"ח כתב דחשיב כברה"נ ואינו מובן דהכא חיובא איכא לברך וצ"ע. ורעק"א (על השו"ע) כתב דל"ש בזה שומכ"ע דהרי גם אם יאמר הנוסח דיהבך לן וכו' בעצמו לא יצא יד"ח ולכן בעינן אמן דהוא מתייחס לתוכן הברכה ולא למלותיה, אכן בדעת רבינו והרא"ש מוכח דשומכ"ע ג"כ אינו שמתייחס המלים אלא תוכן הדברים וכיון דשמע ברכת הודאה על הנס חשיב כמי שהוא בירך. ובזה מבואר מש"כ האחרונים בסי' קצג ע"ש בשעה"צ דשומכ"ע אינו יוצא אפי' בלה"ק אא"כ מבין הלשון אבל העונה ל"צ להבין בלה"ק וצ"ב, ולהאמור היינו כיון שאינו כעונה המלים אלא שע"י שמקשיב להברכה חשיב כמי שגם הוא בירך ולכן צריך להבין הדברים דאל"ה צפצוף מלים בעלמא הוא. ואף שלא נתכונו להוציאו הא דעת רבינו ברפ"ב דמאצ"כ דלפ"ז ל"צ לכוין להוציא יעו' ר"ה כט, א ובב"י כאן סי' ריט, ובשיטמ"ק כתב דבהני ברכות ל"צ כונה להוציא יעו"ש בכ"ד.
@@ -33605,7 +33605,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/55b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/55b:1)
 
 
-**האי מאן דחזא חלמא ולא ידע אי טבא הוא אי בישא הוא ליזול ויקום קמי כהני בעידנא דפרשי ידיהון ויאמר רבונו של עולם אני שלך וחלומותי שלך חלום חלמתי ואיני יודע מהו בין שחלמתי אני בעצמי בין שחלמו לי חברי אם טובים הם חזקם ואמצם ויתקיימו כחלומותיו של יוסף ואם צריכין רפואה רפאם כמי מרה על ידי משה וכמי יריחו על ידי אלישע וכצרעת מרים וכצרעת נעמן וכחליו של חזקיהו וכשם שהפכת קללת בלעם הרשע עלינו לטובה כן הפוך לי את חלומותי לטובה ויהיו לי לשלום וניכוין וניפסוק בהדי כהני.**כלומר (וסיים) [יכוין] לסיים תפלה זו בסיים כהנים את תפלתם.**ויימרון כולי עלמא אמן וכי מהדרי כהני אפייהו לימא השוכן בגבורת שלום שים עלינו שלום.**
+**האי מאן דחזא חלמא ולא ידע אי טבא הוא אי בישא הוא ליזול ויקום קמי כהני בעידנא דפרשי ידיהון ויאמר רבונו של עולם אני שלך וחלומותי שלך חלום חלמתי ואיני יודע מהו בין שחלמתי אני בעצמי בין שחלמו לי חברי אם טובים הם חזקם ואמצם ויתקיימו כחלומותיו של יוסף ואם צריכין רפואה רפאם כמי מרה על ידי משה וכמי יריחו על ידי אלישע וכצרעת מרים וכצרעת נעמן וכחליו של חזקיהו וכשם שהפכת קללת בלעם הרשע עלינו לטובה כן הפוך לי את חלומותי לטובה ויהיו לי לשלום וניכוין וניפסוק בהדי כהני.** כלומר (וסיים) [יכוין] לסיים תפלה זו בסיים כהנים את תפלתם. **ויימרון כולי עלמא אמן וכי מהדרי כהני אפייהו לימא השוכן בגבורת שלום שים עלינו שלום.**
 
 
 
@@ -33616,7 +33616,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/57b:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/57b:1)
 
 
-**מקום שנעקרה ממנו ע"ז אומר ברוך שעקר ע"ז מארצנו.**פי' ודוקא דאותו מקום הוא בארץ ישראל⁷⁴.**תנו רבנן הרואה את המרקילוס אומר ברוך שנתן ארך אפים לעוברי רצונו.**פי' לפי שהיא ע"ז מכוערת ומחודשת לזרוק אבנים לאבנים ולקבלן באלוה⁷⁵. **אמר רב המנונא הרואה בבל הרשעה צריך לברך חמש ברכות ראה בבל הרשעה.**כלומר גופה של עיר.**אומר ברוך שהחריב בבל הרשעה ראה ביתו של נבוכדנצר אומר ברוך שהחריב ביתו של נבוכדנצר הרשע ראה את המרקילוס.**פי' ע"ז שהיא בבבל.**אומר ברוך שנתן ארך אפים לעוברי רצונו ראה גוב אריות וכבשן האש אומר ברוך שעשה נס לצדיקים במקום הזה ראה מקום שנוטלין ממנו העפר אומר ברוך אומר ועושה ברוך גוזר ומקיים.**פי' דמקיים מאי דכתיב וטאטאתיה במטאטי השמד.**מר בריה דרבינא כי מטא לבבל הוה מצריר עפרא בסודריה ושדי ליה אבראי אמר וטאטאתיה במטאטי השמד כתיב.**
+**מקום שנעקרה ממנו ע"ז אומר ברוך שעקר ע"ז מארצנו.** פי' ודוקא דאותו מקום הוא בארץ ישראל⁷⁴. **תנו רבנן הרואה את המרקילוס אומר ברוך שנתן ארך אפים לעוברי רצונו.** פי' לפי שהיא ע"ז מכוערת ומחודשת לזרוק אבנים לאבנים ולקבלן באלוה⁷⁵. **אמר רב המנונא הרואה בבל הרשעה צריך לברך חמש ברכות ראה בבל הרשעה.** כלומר גופה של עיר. **אומר ברוך שהחריב בבל הרשעה ראה ביתו של נבוכדנצר אומר ברוך שהחריב ביתו של נבוכדנצר הרשע ראה את המרקילוס.** פי' ע"ז שהיא בבבל. **אומר ברוך שנתן ארך אפים לעוברי רצונו ראה גוב אריות וכבשן האש אומר ברוך שעשה נס לצדיקים במקום הזה ראה מקום שנוטלין ממנו העפר אומר ברוך אומר ועושה ברוך גוזר ומקיים.** פי' דמקיים מאי דכתיב וטאטאתיה במטאטי השמד. **מר בריה דרבינא כי מטא לבבל הוה מצריר עפרא בסודריה ושדי ליה אבראי אמר וטאטאתיה במטאטי השמד כתיב.**
 
 footnotes:
 ⁷⁴ ע' לעיל הערה 3.
@@ -33631,7 +33631,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/58a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/58a:1)
 
 
-**אמר רב המנונא הרואה אוכלוסי ישראל אומר ברוך חכם הרזים אוכלוסי אומות העולם אומר בושה אמכם חפרה יולדתכם אמר עולא נקטינן אין אוכלוסא פחותה מששים רבוא.**פי' דבששים רבוא נכללין בו כל הדעות וכל הפרצופין⁷⁶, ולפיכך ניתנה התורה בששים רבוא שאלמלא חסר אחד מישראל לא ניתנה להם התורה כדאיתא באגדה [מכילתא יתרו פרשה ג, דברים רבה ז, ח] לפי שהיה רצונו של הקדוש ברוך הוא שיסכימו בקבלתה כל הדעות, והיינו דמברכינן על אכלוסא של ששים רבוא ברוך חכם הרזים שהבורא יתברך יודע את רזי העולם ותעלומות סתריהם, וזהו שאמר משה עליו השלום [במדבר טז, כב] אלהי הרוחות לכל בשר האיש אחד יחטא וגו' שאתה מבין כל הדעות, ויהושע היה כללי וכולל כל הדעות וזהו שאמרו [ספרי פינחס פיסקא ט] איש אשר רוח בו שיכול להלך כנגד כל אחד ואחד, והיינו דאמרינן בגמרא [נח, ב] גבי ר' חנינא בריה דר' איקא דאמרי ליה בהדי דחזינך בריכנא עלך שהחיינו ואמר להו אף אנא כיון דחזיתינכו חשיבותו עלאי כששים רבוא ובריכו עליכו ברוך חכם הרזים ואמרו ליה חכימת כולי האי יהבו ביה עיניהו ונח נפשיה, שהיתה לו חכמת של הכרת פנים הנזכרת בתשובת שאלה של רבינו האיי⁷⁷, והכיר בצורת פניהם שהם חכמים כלליים כוללים כל הדעות וגם אין חכם שיכיר בו אם הוא כללי שאין בקי בחכמת הכרת הפנים⁷⁸, ומורי רבינו ז"ל⁷⁹ נתן טעם בשלא כתבה הרב בהלכות משום דכיון דלא סלקא ליה שפיר ונח נפשיה נדחה מלברך על חכמת יחיד ברכה של אכלוסא.
+**אמר רב המנונא הרואה אוכלוסי ישראל אומר ברוך חכם הרזים אוכלוסי אומות העולם אומר בושה אמכם חפרה יולדתכם אמר עולא נקטינן אין אוכלוסא פחותה מששים רבוא.** פי' דבששים רבוא נכללין בו כל הדעות וכל הפרצופין⁷⁶, ולפיכך ניתנה התורה בששים רבוא שאלמלא חסר אחד מישראל לא ניתנה להם התורה כדאיתא באגדה [מכילתא יתרו פרשה ג, דברים רבה ז, ח] לפי שהיה רצונו של הקדוש ברוך הוא שיסכימו בקבלתה כל הדעות, והיינו דמברכינן על אכלוסא של ששים רבוא ברוך חכם הרזים שהבורא יתברך יודע את רזי העולם ותעלומות סתריהם, וזהו שאמר משה עליו השלום [במדבר טז, כב] אלהי הרוחות לכל בשר האיש אחד יחטא וגו' שאתה מבין כל הדעות, ויהושע היה כללי וכולל כל הדעות וזהו שאמרו [ספרי פינחס פיסקא ט] איש אשר רוח בו שיכול להלך כנגד כל אחד ואחד, והיינו דאמרינן בגמרא [נח, ב] גבי ר' חנינא בריה דר' איקא דאמרי ליה בהדי דחזינך בריכנא עלך שהחיינו ואמר להו אף אנא כיון דחזיתינכו חשיבותו עלאי כששים רבוא ובריכו עליכו ברוך חכם הרזים ואמרו ליה חכימת כולי האי יהבו ביה עיניהו ונח נפשיה, שהיתה לו חכמת של הכרת פנים הנזכרת בתשובת שאלה של רבינו האיי⁷⁷, והכיר בצורת פניהם שהם חכמים כלליים כוללים כל הדעות וגם אין חכם שיכיר בו אם הוא כללי שאין בקי בחכמת הכרת הפנים⁷⁸, ומורי רבינו ז"ל⁷⁹ נתן טעם בשלא כתבה הרב בהלכות משום דכיון דלא סלקא ליה שפיר ונח נפשיה נדחה מלברך על חכמת יחיד ברכה של אכלוסא.
 
 footnotes:
 ⁷⁶ פי' שבגמ' אמרו הטעם לברכה זו מחמת שאין דעותיהן דומין זו לזו ואין פרצופיהן דומין זו לזו וזהו שביאר רבינו דהדעת מתגלית בפרצוף וכל הדעות והפרצופים כלולים בששים רבוא. ודברי רבינו בזה יסודם במלחמות כאן מד, א בדפי הרי"ף, וע' עוד בדרשת תורה תמימה להרמב"ן (עמ' קסא בנדמ"ח) שהאריך יותר, וע' עוד רמב"ן בראשית ה, ב.
@@ -33726,7 +33726,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/59a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/59a:2)
 
 
-**על הרוחות. מאי רוחות אמר אביי זעפא. על הברקים ועל הרעמים אומר ברוך שכחו מלא עולם או ברוך עושה בראשית⁹⁰. ירושלמי על הברקים ר' ירמיה ור' זעירא בשם רב חסדא דיו פעם אחת בכל יום ר' יוסי במה אנן קיימין אם בטורדין דיו פעם אחת ואם במפסיקין מברך על כל פעם ופעם אתא ר' אחא בר חנינא בשם ר' חסדא.**פי' ואמר לה בשם רב חסדא כדאמר לה ר' יוסי. **אם בטורדין דיו פעם אחת בכל יום ואם במפסיקין מברך על כל פעם ופעם חיליה דר' יוסי מן הדא היה יושב בחנותו של בשם כל היום אינו מברך אלא פעם אחת היה נכנס ויוצא מברך על כל פעם ופעם.** פי' ומאי טורדין ומאי מפסיקין, מפסיקין היינו שנתפזרו העבים בינתים, אבל בטורדין שלא הפסיק פזור העבים בין זה לזה דיו פעם אחת ביום⁹¹, ולא דמי לרואה הימים וההרים והגבעות שאינו מברך אלא לאחר הפסקה של שלשים יום שלא ראה, דהתם שאני שהם מקומות קבועים בעולם ודיו בברכה אחת משלשים יום לשלשים יום לראייתו, אבל זועות ורעמים שהשניים אינן הראשונים עצמן צריך לברך על חדושן הואיל ומפסיקין בפזור העבים⁹².
+**על הרוחות. מאי רוחות אמר אביי זעפא. על הברקים ועל הרעמים אומר ברוך שכחו מלא עולם או ברוך עושה בראשית⁹⁰. ירושלמי על הברקים ר' ירמיה ור' זעירא בשם רב חסדא דיו פעם אחת בכל יום ר' יוסי במה אנן קיימין אם בטורדין דיו פעם אחת ואם במפסיקין מברך על כל פעם ופעם אתא ר' אחא בר חנינא בשם ר' חסדא.** פי' ואמר לה בשם רב חסדא כדאמר לה ר' יוסי. **אם בטורדין דיו פעם אחת בכל יום ואם במפסיקין מברך על כל פעם ופעם חיליה דר' יוסי מן הדא היה יושב בחנותו של בשם כל היום אינו מברך אלא פעם אחת היה נכנס ויוצא מברך על כל פעם ופעם.** פי' ומאי טורדין ומאי מפסיקין, מפסיקין היינו שנתפזרו העבים בינתים, אבל בטורדין שלא הפסיק פזור העבים בין זה לזה דיו פעם אחת ביום⁹¹, ולא דמי לרואה הימים וההרים והגבעות שאינו מברך אלא לאחר הפסקה של שלשים יום שלא ראה, דהתם שאני שהם מקומות קבועים בעולם ודיו בברכה אחת משלשים יום לשלשים יום לראייתו, אבל זועות ורעמים שהשניים אינן הראשונים עצמן צריך לברך על חדושן הואיל ומפסיקין בפזור העבים⁹².
 
 footnotes:
 ⁹⁰ עיין לעיל הערה 5.
@@ -33776,7 +33776,7 @@ footnotes:
 
 
 [רי"ף מד, א]
-**מתני'. בנה בית חדש וקנה כלים חדשים אומר ברוך שהחיינו.**פי' איכא מאן [דאמר] דלא מברך עלייהו אלא כי מתהני דהיינו כשידור בבית וכשילבש הכלים ולאו משעה דזבין להו, והר"א ז"ל אמר דמשעת המקח מברך עליהו על ההנאה העתידה, תדע דברכת הגשמים לאו לאלתר מיתהני מיניהו ואפילו הכי מברכינן עלייהו משעת ירידתם על סוף הנאתן⁹⁸.
+**מתני'. בנה בית חדש וקנה כלים חדשים אומר ברוך שהחיינו.** פי' איכא מאן [דאמר] דלא מברך עלייהו אלא כי מתהני דהיינו כשידור בבית וכשילבש הכלים ולאו משעה דזבין להו, והר"א ז"ל אמר דמשעת המקח מברך עליהו על ההנאה העתידה, תדע דברכת הגשמים לאו לאלתר מיתהני מיניהו ואפילו הכי מברכינן עלייהו משעת ירידתם על סוף הנאתן⁹⁸.
 
 footnotes:
 ⁹⁸ וכ"כ הרשב"א והרא"ש ושיטמ"ק ודייקי לה מירושלמי, והסבירו דמברך על שמחת הלב שהוא שמח בקנייתן מחמת שעתיד ליהנות בהם ע"ש, וכ"פ בשו"ע סי' רכג.
@@ -33826,7 +33826,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/59b:9](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/59b:9)
 
 
-[גמ'] **גרסינן בפרק המפקיד**[מב, א] **תנו רבנן ההולך למוד את גרנו אומר יהי רצון מלפניך ה' אלהינו שתשלח ברכה במעשה ידינו התחיל למוד אומר ברוך¹⁰² השולח ברכה בכרי זה מדד ואחר כך בירך הרי זו תפלת שוא לפי שאין הברכה מצויה לא בדבר השקול ולא בדבר המנוי אלא בדבר הסמוי מן העין שנא' יצו ה' אתך את הברכה באסמיך.**
+[גמ'] **גרסינן בפרק המפקיד** [מב, א] **תנו רבנן ההולך למוד את גרנו אומר יהי רצון מלפניך ה' אלהינו שתשלח ברכה במעשה ידינו התחיל למוד אומר ברוך¹⁰² השולח ברכה בכרי זה מדד ואחר כך בירך הרי זו תפלת שוא לפי שאין הברכה מצויה לא בדבר השקול ולא בדבר המנוי אלא בדבר הסמוי מן העין שנא' יצו ה' אתך את הברכה באסמיך.**
 
 footnotes:
 ¹⁰² ברש"י תענית ח, ב כתב דמברך בשם ומלכות. וצע"ק במה שרבינו לא כתב לזה כמו לקמן גבי מקיז דם ויוצא ממרחץ שכ' רבינו דמברך בשם ומלכות ע"ש.
@@ -33837,7 +33837,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/59b:10](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/59b:10)
 
 
-פיסקא.**בנה בית חדש. אמר רב הונא לא שנו אלא שאין לו כיוצא בהן.**פי' לא במקח ולא בירושה.**אבל יש לו כיוצא בהן אינו צריך לברך.**פי' אע"ג דלא קנאן אלא שבאו לו בירושה דהא מכל מקום אין אלו חידוש אצלו הואיל ויש לו.**ור' יוחנן אמר אחד זה ואחד זה צריך לברך.**פי' בין אין לו בין יש לו דאע"ג דיש לו בירושה הואיל ולא קנה אותן צריך לברך עכשיו על שמחת המקח דארעא קמיתא היא לו לענין מקח. וכתב רבינו ז"ל¹⁰³**מכלל דאי קנה וחזר וקנה הואיל ועכשיו אין לו כיוצא בהן דברי הכל צריך לברך.**כלומר מדאיפליגו אינהו ביש לו בירושה ולא קנה אלא אלו מכלל דאם אין לו עכשיו אע"ג דכבר קנה כיוצא באלו שהוא קונה עכשיו צריך לברך על אלו הואיל ואין לו.**לישנא אחרינא אמר רב הונא לא שנו אלא שלא קנה כיוצא בהן.**פי' בכי האי גונא צריך לברך אע"ג דיש לו בירושה דמכל מקום חידוש הוא לו לענין קנייה. **אבל קנה כיוצא בהן.**פי' ויש לו.**אינו צריך לברך ור' יוחנן אמר אחד זה ואחד זה צריך לברך.**פי' דאע"ג דקנה כיוצא בהן וגם יש לו צריך לברך על כל קנייה וקנייה. וכתב רבינו ז"ל **וקיימא לן כר' יוחנן וכלישנא בתרא דאמר בין קנה כיוצא בהן בין לא קנה (ב)כיוצא בהן בין אין לו כיוצא בהן בין שיש לו כיוצא בהן צריך לברך וכן הלכתא.**
+פיסקא. **בנה בית חדש. אמר רב הונא לא שנו אלא שאין לו כיוצא בהן.** פי' לא במקח ולא בירושה. **אבל יש לו כיוצא בהן אינו צריך לברך.** פי' אע"ג דלא קנאן אלא שבאו לו בירושה דהא מכל מקום אין אלו חידוש אצלו הואיל ויש לו. **ור' יוחנן אמר אחד זה ואחד זה צריך לברך.** פי' בין אין לו בין יש לו דאע"ג דיש לו בירושה הואיל ולא קנה אותן צריך לברך עכשיו על שמחת המקח דארעא קמיתא היא לו לענין מקח. וכתב רבינו ז"ל¹⁰³ **מכלל דאי קנה וחזר וקנה הואיל ועכשיו אין לו כיוצא בהן דברי הכל צריך לברך.** כלומר מדאיפליגו אינהו ביש לו בירושה ולא קנה אלא אלו מכלל דאם אין לו עכשיו אע"ג דכבר קנה כיוצא באלו שהוא קונה עכשיו צריך לברך על אלו הואיל ואין לו. **לישנא אחרינא אמר רב הונא לא שנו אלא שלא קנה כיוצא בהן.** פי' בכי האי גונא צריך לברך אע"ג דיש לו בירושה דמכל מקום חידוש הוא לו לענין קנייה. **אבל קנה כיוצא בהן.** פי' ויש לו. **אינו צריך לברך ור' יוחנן אמר אחד זה ואחד זה צריך לברך.** פי' דאע"ג דקנה כיוצא בהן וגם יש לו צריך לברך על כל קנייה וקנייה. וכתב רבינו ז"ל **וקיימא לן כר' יוחנן וכלישנא בתרא דאמר בין קנה כיוצא בהן בין לא קנה (ב)כיוצא בהן בין אין לו כיוצא בהן בין שיש לו כיוצא בהן צריך לברך וכן הלכתא.**
 
 footnotes:
 ¹⁰³ לפנינו ברי"ף אי' מכלל דאי קנה וחזר וקנה לכו"ע אי"צ לברך והוא ל' הגמ'. ובדק"ס הובא מגמ' כת"י כלשון שכ' רבינו בשם הרי"ף.
@@ -33851,7 +33851,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60a:1](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60a:1)
 
 
-פיסקא.**הנכנס לכרך מתפלל שתים. תנו רבנן בכניסתו מהו אומר יהי רצון מלפניך ה' אלהי שתכניסני לכרך זה לשלום נכנס לשלום אומר מודה אני לפניך ה' אלהי שהכנסתני לשלום ביקש לצאת אומר יהי רצון מלפניך ה' אלהי שתוציאני מכרך זה לשלום יצא לשלום אומר מודה אני לפניך ה' אלהי שהוצאתני מכרך זה לשלום וכשם שהוצאתני מכרך זה לשלום כך תוליכני לשלום ותסמכני ותצעידני לשלום ותצילני מכף כל אויב ואורב בדרך.**
+פיסקא. **הנכנס לכרך מתפלל שתים. תנו רבנן בכניסתו מהו אומר יהי רצון מלפניך ה' אלהי שתכניסני לכרך זה לשלום נכנס לשלום אומר מודה אני לפניך ה' אלהי שהכנסתני לשלום ביקש לצאת אומר יהי רצון מלפניך ה' אלהי שתוציאני מכרך זה לשלום יצא לשלום אומר מודה אני לפניך ה' אלהי שהוצאתני מכרך זה לשלום וכשם שהוצאתני מכרך זה לשלום כך תוליכני לשלום ותסמכני ותצעידני לשלום ותצילני מכף כל אויב ואורב בדרך.**
 
 
 
@@ -33875,7 +33875,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:2)
 
 
-**הנכנס לבית המרחץ אומר יהי רצון מלפניך ה' אלהי שתכניסני לשלום ותוציאני לשלום ותצילני מזה ומכיוצא בו לעתיד לבא.** פי' ואינו פותח ואינו מסיים בברוך. **וכד נפיק מאי אומר אמר רב אחא ברוך שהצלתני מן האור.**פי' ובהזכרת שם ומלכות¹⁰⁷.
+**הנכנס לבית המרחץ אומר יהי רצון מלפניך ה' אלהי שתכניסני לשלום ותוציאני לשלום ותצילני מזה ומכיוצא בו לעתיד לבא.** פי' ואינו פותח ואינו מסיים בברוך. **וכד נפיק מאי אומר אמר רב אחא ברוך שהצלתני מן האור.** פי' ובהזכרת שם ומלכות¹⁰⁷.
 
 footnotes:
 ¹⁰⁷ לפנינו בגמ' אי' דאומר מודה אני וכו' אבל ד' רבינו לגי' הרי"ף דאומר ברוך וכו' וכ"כ רבינו לקמן גבי מקיז דם דברוך היינו בשם ומלכות, וע' ב"י סי' רל גבי מקיז דם דכתב כן שצ"ל בשם ומלכות וכ"כ הט"ז שם, וע"ש בשעה"צ סק"ט שכ' שאין להב"י ראיה ברורה לזה ואיכא למימר דתפלה בעלמא היא דומיא דבא"י שומע תפלה שבתפלת הדרך והביא דכן מתבאר בכ"מ ברכות י, א אכן בד' רבינו מפורש כהב"י, והיינו דאינו תפלה אלא ברכה (ובס' הפרדס שער ח גבי יוצא ממרחץ הביא גירסא בגמ' דאי' בא"י אמ"ה, ומיהו דעתו כהר"מ וכדלפנינו דאומר מודה דבהודאות עסקי' ולא בברכה).
@@ -33886,7 +33886,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:3)
 
 
-**הנכנס להקיז דם אומר יהי רצון מלפניך ה' אלהי שיהא עסק זה לי לרפואה כי רופא חנם אתה.**פי' ואינה פותח[ת] ואינה מסיימת בברוך.**וכד נפיק מאי אומר אמר רבא ברוך רופא חיים¹⁰⁸**. פי' ובהזכרת שם ומלכות¹⁰⁹.
+**הנכנס להקיז דם אומר יהי רצון מלפניך ה' אלהי שיהא עסק זה לי לרפואה כי רופא חנם אתה.** פי' ואינה פותח[ת] ואינה מסיימת בברוך. **וכד נפיק מאי אומר אמר רבא ברוך רופא חיים¹⁰⁸**. פי' ובהזכרת שם ומלכות¹⁰⁹.
 
 footnotes:
 ¹⁰⁸ כ"ה ברי"ף דפו"ר אבל לפנינו ברי"ף רופא חנם, ובגמ' רופא חולים, וע' דק"ס דהביא גמ' כת"י כגי' רבינו. ואולי להכי לא אמרינן רופא חולים לגי' רבינו דמי הוו כולי עלמא קצירי ואף בריאים מקיזים דם, וכמ"ש בגמ' גבי חתימת אשר יצר.
@@ -33911,7 +33911,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:5](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:5)
 
 
-**כי שמע קל תרנגלא לימא הכי ברוך הנותן לשכוי בינה להבין בין יום ובין לילה כי לביש אומר ברוך מלביש ערומים כי מכסי סדינא אומר ברוך אשר קדשנו במצותיו וצונו להתעטף בציצית כי מנח ידיה על עיניה אומר ברוך פוקח עורים וכי תריץ ויתיב אומר ברוך מתיר אסורים כי נחית לארעא אומר ברוך רוקע הארץ על המים כי קאי אומר ברוך זוקף כפופים כי משי ידיה אומר ברוך אשר קדשנו במצותיו וצונו על נטילת ידים כי משי אפיה אומר ברוך המעביר חבלי שינה מעיני ותנומה מעפעפי יהי רצון מלפניך ה' אלהי שתתן חלקי בתורתך וכוף את יצרי להשתעבד לך ותנני לחן לחסד ולרחמים בעיניך ובעיני כל רואי וגמלני חסדים טובים ברוך גומל חסדים טובים לעמו ישראל.** פי' ולא גרסינן ברוך אתה ה'¹¹³ דלאו חתימה היא דלימא שם. **כי אסר המייניה.**פי' הוא האבנט, שהוא צריך לאזור כדי שלא יהא לבו רואה את הערוה¹¹⁴. **אומר ברוך אוזר ישראל בגבורה כי סיים מסאניה אומר ברוך שעשה לי כל צרכי כי מהלך אמר ברוך המכין מצעדי גבר.**
+**כי שמע קל תרנגלא לימא הכי ברוך הנותן לשכוי בינה להבין בין יום ובין לילה כי לביש אומר ברוך מלביש ערומים כי מכסי סדינא אומר ברוך אשר קדשנו במצותיו וצונו להתעטף בציצית כי מנח ידיה על עיניה אומר ברוך פוקח עורים וכי תריץ ויתיב אומר ברוך מתיר אסורים כי נחית לארעא אומר ברוך רוקע הארץ על המים כי קאי אומר ברוך זוקף כפופים כי משי ידיה אומר ברוך אשר קדשנו במצותיו וצונו על נטילת ידים כי משי אפיה אומר ברוך המעביר חבלי שינה מעיני ותנומה מעפעפי יהי רצון מלפניך ה' אלהי שתתן חלקי בתורתך וכוף את יצרי להשתעבד לך ותנני לחן לחסד ולרחמים בעיניך ובעיני כל רואי וגמלני חסדים טובים ברוך גומל חסדים טובים לעמו ישראל.** פי' ולא גרסינן ברוך אתה ה'¹¹³ דלאו חתימה היא דלימא שם. **כי אסר המייניה.** פי' הוא האבנט, שהוא צריך לאזור כדי שלא יהא לבו רואה את הערוה¹¹⁴. **אומר ברוך אוזר ישראל בגבורה כי סיים מסאניה אומר ברוך שעשה לי כל צרכי כי מהלך אמר ברוך המכין מצעדי גבר.**
 
 footnotes:
 ¹¹³ וברי"ף לפנינו כתוב בא"י, והיינו דלהגי' דלפנינו יהי רצון וכו' סיום ברכה דהמעביר שינה הוא ואילו לרבינו מילתא בפ"ע הוא ול"ה אלא תפלה בעלמא, והובאו ד' רבינו בב"י סי' מו.
@@ -33938,7 +33938,7 @@ footnotes:
 
 
 [רי"ף מד, ב]
-**גרסינן בפרק התכלת במנחות**[מג, ב] **תניא היה ר' מאיר אומר חייב אדם לברך מאה ברכות בכל יום שנאמר ועתה ישראל מה ה' אלהיך שואל מעמך מאה ממש אמר ר' [חייא] בר רב אויא בשבתות וימים טובים דלא נפישי ברכות ממלי בהו באספרמקי ומגדי.**פי' מאה ברכות בכל יום היינו תשע עשרה ברכות דתפלה תלת זימנין ביומא ערבית ושחרית ומנחה שהם נ"ז ברכות, ושלש ברכות דקרית שמע דשחרית וארבע ברכות דקרית שמע דערבית הרי ס"ד ברכות, וברכת השינה ברוך המפיל שינה וברכת המעביר שינה וברכת נטילת ידים ואשר יצר (את) אלהי נשמה הנותן לשכוי בינה שלא עשאני גוי עבד אשה פוקח עורים זוקף כפופים מתיר אסורים מלביש ערומים רוקע הארץ על המים אוזר ישראל בגבורה עוטר ישראל בתפארה¹¹⁹ שעשה לי כל צרכי המכין מצעדי גבר, ברכות התורה שתים אשר קדשנו במצותיו וצונו לעסוק בדברי תורה ואשר בחר בנו דאילו הערב נא ממטבע של ראשונה היא¹²⁰, ושתים דפסוקי דזמרה ברוך שאמר וישתבח, נטילת ידים לסעודה, המוציא ארבע דברכת המזון וכן לסעודה שנייה, ברכת היין שתים אחת לפניה ואחת לאחריה, הרי ל"ו ברכות וס"ד דלעיל הרי מאה ברכות. ובשבת חסרו להו מן התפלה דמעומד שהרי אין מתפללין אלא ז' בכל תפלה ותפלה, והיינו דקאמר רבינו ז"ל דמשלים להו במיני מגדים ומברך עליהו.
+**גרסינן בפרק התכלת במנחות** [מג, ב] **תניא היה ר' מאיר אומר חייב אדם לברך מאה ברכות בכל יום שנאמר ועתה ישראל מה ה' אלהיך שואל מעמך מאה ממש אמר ר' [חייא] בר רב אויא בשבתות וימים טובים דלא נפישי ברכות ממלי בהו באספרמקי ומגדי.** פי' מאה ברכות בכל יום היינו תשע עשרה ברכות דתפלה תלת זימנין ביומא ערבית ושחרית ומנחה שהם נ"ז ברכות, ושלש ברכות דקרית שמע דשחרית וארבע ברכות דקרית שמע דערבית הרי ס"ד ברכות, וברכת השינה ברוך המפיל שינה וברכת המעביר שינה וברכת נטילת ידים ואשר יצר (את) אלהי נשמה הנותן לשכוי בינה שלא עשאני גוי עבד אשה פוקח עורים זוקף כפופים מתיר אסורים מלביש ערומים רוקע הארץ על המים אוזר ישראל בגבורה עוטר ישראל בתפארה¹¹⁹ שעשה לי כל צרכי המכין מצעדי גבר, ברכות התורה שתים אשר קדשנו במצותיו וצונו לעסוק בדברי תורה ואשר בחר בנו דאילו הערב נא ממטבע של ראשונה היא¹²⁰, ושתים דפסוקי דזמרה ברוך שאמר וישתבח, נטילת ידים לסעודה, המוציא ארבע דברכת המזון וכן לסעודה שנייה, ברכת היין שתים אחת לפניה ואחת לאחריה, הרי ל"ו ברכות וס"ד דלעיל הרי מאה ברכות. ובשבת חסרו להו מן התפלה דמעומד שהרי אין מתפללין אלא ז' בכל תפלה ותפלה, והיינו דקאמר רבינו ז"ל דמשלים להו במיני מגדים ומברך עליהו.
 
 footnotes:
 ¹¹⁹ בנוסחת הרי"ף לעיל לא נזכרה כלל ברכה זו, ולפנינו בגמ' אי' כי פריס סודרא על רישיה לימא ברוך עוטר ישראל בתפארה כי מעטף בציצית לימא ברוך אקב"ו וכו' אך ברי"ף מכסי סדינא היינו סדין מצוייץ, ורבינו במנין מאה ברכות הזכיר עוטר ישראל בתפארה ואילו ברכת ציצית לא הזכיר. ואף ברכת תפלין לא הזכיר רבינו.
@@ -33950,7 +33950,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:8](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:8)
 
 
-**תניא היה ר' יהודה אומר חייב אדם לברך שלש ברכות בכל יום שלא עשאני גוי עבד ואשה.**פי' עבד ואשה דפטירי ממקצת מצות.**רב אחא בר יעקב שמעיה לבריה דקא בריך שלא עשאני בור אמר ליה כולי האי נמי ואלא היכי איבריך שלא עשאני עבד היינו אשה עבד זיל טפי.**פי' שאסור בבת חורין מה שאין כן באשה.
+**תניא היה ר' יהודה אומר חייב אדם לברך שלש ברכות בכל יום שלא עשאני גוי עבד ואשה.** פי' עבד ואשה דפטירי ממקצת מצות. **רב אחא בר יעקב שמעיה לבריה דקא בריך שלא עשאני בור אמר ליה כולי האי נמי ואלא היכי איבריך שלא עשאני עבד היינו אשה עבד זיל טפי.** פי' שאסור בבת חורין מה שאין כן באשה.
 
 
 ###### Chiddushei HaRa'ah on Berakhot 60b:9
@@ -33966,7 +33966,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:10](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/60b:10)
 
 
-[גמ'] **חייב לברך על הרעה ברוך דיין האמת ומקבלה עליה בשמחה כענין שהוא מקבל את הטובה דכתיב חסד ומשפט אשירה אם חסד אשירה אם משפט אשירה וכתיב באלהים אהלל [דבר] בה' אהלל דבר.**פי' אלהים מדת הדין ה' מדת רחמים¹²¹.**וכתיב כוס ישועות אשא ובשם ה' אקרא צרה ויגון אמצא ובשם ה' אקרא וכתיב ה' נתן וה' לקח יהי שם ה' מבורך.**פי' מסתברא דטעמא דמילתא¹²² משום דאין איש בארץ אשר יעשה טוב ולא יחטא ובידוע שכל עון נפקד על מי שעשאו או בעולם הזה או לעולם הבא, הילכך כשרואה עצמו באחד מן היסורין יש לו לשמוח ולגמור בדעתו דמירוק עונותיו הוא, ומוטב שישלמוהו בעולם הזה משישלמוהו לו בעולם הבא דיפה שעה אחת של קורת רוח בעולם הבא מכל חיי העולם הזה¹²³.**לעולם יהא אדם רגיל לומר כל דעביד מן שמיא לטב¹²⁴ כל דעביד רחמנא לטב.** פי' היינו הך דאמרן שיתלה יסוריו לחסד הבורא יתברך כי למרק עונותיו ניתנו לו.
+[גמ'] **חייב לברך על הרעה ברוך דיין האמת ומקבלה עליה בשמחה כענין שהוא מקבל את הטובה דכתיב חסד ומשפט אשירה אם חסד אשירה אם משפט אשירה וכתיב באלהים אהלל [דבר] בה' אהלל דבר.** פי' אלהים מדת הדין ה' מדת רחמים¹²¹. **וכתיב כוס ישועות אשא ובשם ה' אקרא צרה ויגון אמצא ובשם ה' אקרא וכתיב ה' נתן וה' לקח יהי שם ה' מבורך.** פי' מסתברא דטעמא דמילתא¹²² משום דאין איש בארץ אשר יעשה טוב ולא יחטא ובידוע שכל עון נפקד על מי שעשאו או בעולם הזה או לעולם הבא, הילכך כשרואה עצמו באחד מן היסורין יש לו לשמוח ולגמור בדעתו דמירוק עונותיו הוא, ומוטב שישלמוהו בעולם הזה משישלמוהו לו בעולם הבא דיפה שעה אחת של קורת רוח בעולם הבא מכל חיי העולם הזה¹²³. **לעולם יהא אדם רגיל לומר כל דעביד מן שמיא לטב¹²⁴ כל דעביד רחמנא לטב.** פי' היינו הך דאמרן שיתלה יסוריו לחסד הבורא יתברך כי למרק עונותיו ניתנו לו.
 
 footnotes:
 ¹²¹ בראשית רבה לג, ג.
@@ -33994,7 +33994,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/61a:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/61a:2)
 
 
-ותניא אל יהלך אדם אחורי אשה בדרך ואפילו היא אשתו נזדמנה לו על הגשר יסלקנה לצדדין והעובר אחורי אשה בנהר לא ינקה מדינה של גהינם. אמר רב נחמן ואמרי לה במתניתא אחורי ארי ולא אחורי אשה אחורי אשה ולא אחורי בית הכנסת בשעה שהציבור מתפללין. מפני שנראה כמי שאינו מאמין כשאינו נכנס לתוכה.**ולא אמרן אלא דליכא פיתחא אחרינא ולא דרי טונא.**פי' שאינו מוליך משוי על כתיפו או בידו.**ולא רכיב חמרא.**פי' מדליכא חד מהני היה לו ליכנס שם.**אבל אי איכא חד מהני לית לן בה.**פי' דהא קא חזו שהמשוי והחמור מעכבו, וכי איכא פיתחא אחרינא תולין שבפתח האחר יכנס¹²⁶.
+ותניא אל יהלך אדם אחורי אשה בדרך ואפילו היא אשתו נזדמנה לו על הגשר יסלקנה לצדדין והעובר אחורי אשה בנהר לא ינקה מדינה של גהינם. אמר רב נחמן ואמרי לה במתניתא אחורי ארי ולא אחורי אשה אחורי אשה ולא אחורי בית הכנסת בשעה שהציבור מתפללין. מפני שנראה כמי שאינו מאמין כשאינו נכנס לתוכה. **ולא אמרן אלא דליכא פיתחא אחרינא ולא דרי טונא.** פי' שאינו מוליך משוי על כתיפו או בידו. **ולא רכיב חמרא.** פי' מדליכא חד מהני היה לו ליכנס שם. **אבל אי איכא חד מהני לית לן בה.** פי' דהא קא חזו שהמשוי והחמור מעכבו, וכי איכא פיתחא אחרינא תולין שבפתח האחר יכנס¹²⁶.
 
 footnotes:
 ¹²⁶ ע' בדברי רבינו לעיל ו, ב.
@@ -34005,7 +34005,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/61a:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/61a:3)
 
 
-**תנו רבנן המרצה מעות לאשה מידו לידה כדי שיסתכל בה אפילו גדול בתורה כמשה רבינו לא ינקה מדינה של גהינם שנאמר יד ליד לא ינקה רע.**פי' משה רבינו שקיבל התורה מידו של הקדוש ברוך הוא לידו¹²⁷.
+**תנו רבנן המרצה מעות לאשה מידו לידה כדי שיסתכל בה אפילו גדול בתורה כמשה רבינו לא ינקה מדינה של גהינם שנאמר יד ליד לא ינקה רע.** פי' משה רבינו שקיבל התורה מידו של הקדוש ברוך הוא לידו¹²⁷.
 
 footnotes:
 ¹²⁷ ודאי פשטא דמילתא דדריש יד ליד על הרצאת המעות מיד ליד, ויתכן שגם רבינו מפרש כן אלא דהוסיף בביאור החי' שאפילו גדול וכו' דר"ל אע"פ שקיבל בידו תורה מידו של קוב"ה מ"מ במעשה זה של מיד ליד לא ינקה רע, וצ"ע היטב ברש"י כאן ובעירובין יח, ב.
@@ -34016,7 +34016,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/61a:4](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/61a:4)
 
 
-**מתני'. לא יקל אדם את ראשו כנגד שער המזרח.**פי' שער מזרחי היה בבית המקדש¹²⁸, וקאמר שלא ינהג אדם שום קלות ראש בכל מקום שהוא כנגד שער המזרחי מפני שהוא מכוון כנגד קדשי הקדשים.**לא יכנס אדם להר הבית.**פי' הוא כל אותו הר שבית המקדש בנוי עליו.**במקלו במנעלו בסנדלו ובאפונדתו.**פי' בכיסו. **ובאבק שעל רגליו.**פי' והכל מפני מורא המקדש שבתוכו דכתיב [ויקרא יט, ל] ומקדשי תיראו¹²⁹.**ולא יעשנו קפנדריא.**פי' שלא יקצר הילוכו שם.**ורקיקה מקל וחומר.**פי' אסורה בו הואיל וכל הני אסורין בו¹³⁰.
+**מתני'. לא יקל אדם את ראשו כנגד שער המזרח.** פי' שער מזרחי היה בבית המקדש¹²⁸, וקאמר שלא ינהג אדם שום קלות ראש בכל מקום שהוא כנגד שער המזרחי מפני שהוא מכוון כנגד קדשי הקדשים. **לא יכנס אדם להר הבית.** פי' הוא כל אותו הר שבית המקדש בנוי עליו. **במקלו במנעלו בסנדלו ובאפונדתו.** פי' בכיסו. **ובאבק שעל רגליו.** פי' והכל מפני מורא המקדש שבתוכו דכתיב [ויקרא יט, ל] ומקדשי תיראו¹²⁹. **ולא יעשנו קפנדריא.** פי' שלא יקצר הילוכו שם. **ורקיקה מקל וחומר.** פי' אסורה בו הואיל וכל הני אסורין בו¹³⁰.
 
 footnotes:
 ¹²⁸ ע' רש"י נד, א ד"ה כנגד ובפיה"מ.
@@ -34093,7 +34093,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/62b:2](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/62b:2)
 
 
-**לא יכנס אדם להר הבית וכו'. אמר רב נחמן אמר רבה בר אבוה הנכנס שלא לעשות קפנדיא מותר לעשות קפנדריא.** כלומר אם לא נתכוין לכך. **מאי קפנדריא כמאן דאמר אדמקיפנא אהדר ואיעול בהא.** פי' דלשון קפנדריא נוטריקון הקף ואהדר.**אמר רב חלבו אמר רב הונא הנכנס להתפלל מותר¹³³ לעשות קפנדריא.**כלומר שמותר לצאת דרך פתח האחר שבבית הכנסת.**שנאמר ובבא עם הארץ לפני ה' במועדים הבא דרך שער נגב וגו'.**
+**לא יכנס אדם להר הבית וכו'. אמר רב נחמן אמר רבה בר אבוה הנכנס שלא לעשות קפנדיא מותר לעשות קפנדריא.** כלומר אם לא נתכוין לכך. **מאי קפנדריא כמאן דאמר אדמקיפנא אהדר ואיעול בהא.** פי' דלשון קפנדריא נוטריקון הקף ואהדר. **אמר רב חלבו אמר רב הונא הנכנס להתפלל מותר¹³³ לעשות קפנדריא.** כלומר שמותר לצאת דרך פתח האחר שבבית הכנסת. **שנאמר ובבא עם הארץ לפני ה' במועדים הבא דרך שער נגב וגו'.**
 
 footnotes:
 ¹³³ כ"ה בגמ' אבל ברי"ף דלפנינו מצוה, ובב"י סי' קנא הביא ל' הרי"ף כגי' רבינו, וע' בר"ן מגילה ט, ב בדפי הרי"ף דגרס מצוה ופי' הטעם שנראה כמחבבה, וע' במג"א שם סק"ז.
@@ -34104,7 +34104,7 @@ footnotes:
 [https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/62b:3](https://torahapp.org/share/book/Chiddushei%20HaRa%27ah%20on%20Berakhot/r/62b:3)
 
 
-אמר ר' יהושע בן לוי כל הרוקק בזמן הזה במקדש¹³⁴ כאילו רקק בעיניו שנאמר והיו עיני ולבי שם כל הימים. כלומר אף אחר חורבן.**אמר רבה ורקיקה בבית הכנסת שרי מאי טעמא ממנעל מה מנעל מותר אף רקיקה מותרת רבא אמר כביתו מה ביתו קפנדריא קפדי אינשי רקיקה ומנעל לא קפדי אינשי אף בית הכנסת קפנדריא אסור רקיקה ומנעל שרי.**
+אמר ר' יהושע בן לוי כל הרוקק בזמן הזה במקדש¹³⁴ כאילו רקק בעיניו שנאמר והיו עיני ולבי שם כל הימים. כלומר אף אחר חורבן. **אמר רבה ורקיקה בבית הכנסת שרי מאי טעמא ממנעל מה מנעל מותר אף רקיקה מותרת רבא אמר כביתו מה ביתו קפנדריא קפדי אינשי רקיקה ומנעל לא קפדי אינשי אף בית הכנסת קפנדריא אסור רקיקה ומנעל שרי.**
 
 footnotes:
 ¹³⁴ לפנינו בהר הבית. וגם לגי' רבינו איסור יריקה בהר הבית הוא גם בזה"ז דמורא מקדש לעולם כדאי' ביבמות ו, ב אבל כאילו רקק בעיניו לא נאמר אלא במקדש דעיני ולבי שם היינו במקדש וקאמר ריב"ל דאף שחרב המקדש אכתי כאילו רקק בעיניו כדאמר כל הימים כלומר אף לאחר שחרב הבית.

@@ -2831,7 +2831,7 @@ Version (He): Derech Chaim, with footnotes and annotations by Rabbi Yehoshua D. 
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Derekh%20Chayim/r/3:2:126](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Derekh%20Chayim/r/3:2:126)
 
 
-(351) "לומר לכם אל תטלוה, איני יכול" [המשך לשון המדרש].
+(351) <>"לומר לכם אל תטלוה, איני יכול" [המשך לשון המדרש].
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Derekh Chayim 3:2:127

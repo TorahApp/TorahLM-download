@@ -889,7 +889,7 @@ And that which it said, **Anyone who mocks the words of the Sages will be senten
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Gittin/r/62a:3](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Gittin/r/62a:3)
 
 
-**האומר פרק ששי**ע"ב
+**האומר פרק ששי** ע"ב
 
 
 ###### Chidushei Agadot on Gittin 62a:4

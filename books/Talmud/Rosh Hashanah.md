@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 1021)
 **אַרְבָּעָה רָאשֵׁי שָׁנִים** הֵם, בְּאֶחָד בְּנִיסָן — רֹאשׁ הַשָּׁנָה לַמְּלָכִים וְלָרְגָלִים.
 
 
-**MISHNA:** **They are four** days in the year that serve as the **New Year,** each for a different purpose: **On the first of Nisan is the New Year for kings;** it is from this date that the years of a king’s rule are counted. **And** the first of Nisan is also the New Year **for** the order of **the Festivals,** as it determines which is considered the first Festival of the year and which the last.
+**MISHNA: They are four** days in the year that serve as the **New Year,** each for a different purpose: **On the first of Nisan is the New Year for kings;** it is from this date that the years of a king’s rule are counted. **And** the first of Nisan is also the New Year **for** the order of **the Festivals,** as it determines which is considered the first Festival of the year and which the last.
 
 
 ###### Rosh Hashanah 2a:2
@@ -1431,7 +1431,7 @@ in a case **where** the offspring **was sick on *Shavuot*,** and therefore it co
 וְאִידַּךְ: כֹּל הֵיכָא דְּתָנֵי פֶּסַח, תָּנֵי עֲצֶרֶת.
 
 
-The Gemara asks: **And** what does **the other** *amora*, Rav Zevid, say to this? He argues that **anywhere that** the *tanna* **teaches** a *halakha* concerning Passover using the term ***Pesaḥ*, he** **teaches** the *halakha* concerning *Shavuot* using the term ***Atzaret***, not the term *Ḥag*. In such a context, the term *Ḥag* is reserved exclusively for *Sukkot*.
+The Gemara asks: **And** what does **the other** *amora*, Rav Zevid, say to this? He argues that **anywhere that** the *tanna* **teaches** a *halakha* concerning Passover using the term ***Pesaḥ*, he teaches** the *halakha* concerning *Shavuot* using the term ***Atzaret***, not the term *Ḥag*. In such a context, the term *Ḥag* is reserved exclusively for *Sukkot*.
 
 
 ###### Rosh Hashanah 6b:3
@@ -4194,7 +4194,7 @@ Rabbi Abba the priest asked further: Rabbi Yoḥanan **should have said to** Rei
 **מַתְנִי׳** בְּאַרְבָּעָה פְּרָקִים הָעוֹלָם נִידּוֹן: בַּפֶּסַח — עַל הַתְּבוּאָה, בַּעֲצֶרֶת — עַל פֵּירוֹת הָאִילָן, בְּרֹאשׁ הַשָּׁנָה — כׇּל בָּאֵי עוֹלָם עוֹבְרִין לְפָנָיו כִּבְנֵי מָרוֹן, שֶׁנֶּאֱמַר: ״הַיּוֹצֵר יַחַד לִבָּם הַמֵּבִין אֶל כׇּל מַעֲשֵׂיהֶם״, וּבֶחָג נִידּוֹנִין עַל הַמַּיִם.
 
 
-**MISHNA:** **At four times** of the year **the world is judged: On Passover** judgment is passed **concerning grain; on *Shavuot* concerning fruits** that grow on **a tree; on Rosh HaShana all creatures pass before Him like sheep [*benei maron*], as it is stated: “He Who fashions their hearts alike, Who considers all their deeds”** (Psalms 33:15); **and on the festival** of *Sukkot* **they are judged concerning water,** i.e., the rainfall of the coming year.
+**MISHNA: At four times** of the year **the world is judged: On Passover** judgment is passed **concerning grain; on *Shavuot* concerning fruits** that grow on **a tree; on Rosh HaShana all creatures pass before Him like sheep [*benei maron*], as it is stated: “He Who fashions their hearts alike, Who considers all their deeds”** (Psalms 33:15); **and on the festival** of *Sukkot* **they are judged concerning water,** i.e., the rainfall of the coming year.
 
 
 ###### Rosh Hashanah 16a:2
@@ -5097,7 +5097,7 @@ The Gemara asks: **But isn’t it written: “Seek the Lord while He may be foun
 **מַתְנִי׳** עַל שִׁשָּׁה חֳדָשִׁים הַשְּׁלוּחִין יוֹצְאִין: עַל נִיסָן מִפְּנֵי הַפֶּסַח, עַל אָב מִפְּנֵי הַתַּעֲנִית, עַל אֱלוּל מִפְּנֵי רֹאשׁ הַשָּׁנָה, עַל תִּשְׁרֵי מִפְּנֵי תַּקָּנַת הַמּוֹעֲדוֹת, עַל כִּסְלֵיו מִפְּנֵי חֲנוּכָּה, וְעַל אֲדָר מִפְּנֵי הַפּוּרִים.
 
 
-**MISHNA:** **In six months** of the year **the messengers go out** from the court in Jerusalem to report throughout Eretz Yisrael and the Diaspora which day was established as the New Moon, the thirtieth or the thirty-first day since the previous New Moon. They go out **in** the month of **Nisan, due to Passover,** so that people will know on which day to celebrate it; **in** the month of **Av, due to the fast** of the Ninth of Av; **in Elul, due to Rosh HaShana,** which begins thirty days after the New Moon of Elul; **in Tishrei, due to the** need to establish the **correct** dates on which to celebrate **the Festivals** of Tishrei, i.e., Yom Kippur and *Sukkot*; **in Kislev, due to Hanukkah; and in Adar, due to Purim.**
+**MISHNA: In six months** of the year **the messengers go out** from the court in Jerusalem to report throughout Eretz Yisrael and the Diaspora which day was established as the New Moon, the thirtieth or the thirty-first day since the previous New Moon. They go out **in** the month of **Nisan, due to Passover,** so that people will know on which day to celebrate it; **in** the month of **Av, due to the fast** of the Ninth of Av; **in Elul, due to Rosh HaShana,** which begins thirty days after the New Moon of Elul; **in Tishrei, due to the** need to establish the **correct** dates on which to celebrate **the Festivals** of Tishrei, i.e., Yom Kippur and *Sukkot*; **in Kislev, due to Hanukkah; and in Adar, due to Purim.**
 
 
 ###### Rosh Hashanah 18a:16
@@ -6163,7 +6163,7 @@ One **might** have thought **that just as** Shabbat **may be desecrated** by the
 **מַתְנִי׳** בֵּין שֶׁנִּרְאָה בַּעֲלִיל, בֵּין שֶׁלֹּא נִרְאָה בַּעֲלִיל — מְחַלְּלִין עָלָיו אֶת הַשַּׁבָּת. רַבִּי יוֹסֵי אוֹמֵר: אִם נִרְאָה בַּעֲלִיל — אֵין מְחַלְּלִין עָלָיו אֶת הַשַּׁבָּת.
 
 
-**MISHNA:** **Whether** the new moon **was seen clearly [*ba’alil*]** by everyone **or whether it was not clearly seen, one may desecrate Shabbat** in order to testify before the court. **Rabbi Yosei says: If** the moon **was clearly seen, they may not desecrate Shabbat for it,** since other witnesses, located nearer to the court, will certainly testify. If these distant witnesses go to court to testify, they will desecrate Shabbat unnecessarily.
+**MISHNA: Whether** the new moon **was seen clearly [*ba’alil*]** by everyone **or whether it was not clearly seen, one may desecrate Shabbat** in order to testify before the court. **Rabbi Yosei says: If** the moon **was clearly seen, they may not desecrate Shabbat for it,** since other witnesses, located nearer to the court, will certainly testify. If these distant witnesses go to court to testify, they will desecrate Shabbat unnecessarily.
 
 
 ###### Rosh Hashanah 21b:9
@@ -6185,7 +6185,7 @@ There was once **an incident where more than forty pairs** of witnesses **were p
 **גְּמָ׳** מַאי מַשְׁמַע דְּהַאי ״עֲלִיל״ לִישָּׁנָא דְּמִיגַּלֵּי הוּא? אָמַר רַבִּי אֲבָהוּ, אָמַר קְרָא: ״אִמְרוֹת ה׳ אֲמָרוֹת טְהוֹרוֹת כֶּסֶף צָרוּף בַּעֲלִיל לָאָרֶץ מְזוּקָּק שִׁבְעָתָיִם״.
 
 
-**GEMARA:** **From where** may it **be inferred** that the term ***alil*** denotes that the new moon is clearly **revealed? Rabbi Abbahu said: The verse states: “The words of the Lord are pure words; silver refined in the clear sight [*ba’alil*] of the earth, purified seven times”** (Psalms 12:7).
+**GEMARA: From where** may it **be inferred** that the term ***alil*** denotes that the new moon is clearly **revealed? Rabbi Abbahu said: The verse states: “The words of the Lord are pure words; silver refined in the clear sight [*ba’alil*] of the earth, purified seven times”** (Psalms 12:7).
 
 
 ###### Rosh Hashanah 21b:11
@@ -6265,7 +6265,7 @@ The aforementioned verse states: “The words of the Lord are pure words…purif
 **גְּמָ׳** אָמַר רַבִּי לֵוִי: מַאי טַעְמָא דְּרַבִּי שִׁמְעוֹן, דִּכְתִיב: ״וַיֹּאמֶר ה׳ אֶל מֹשֶׁה וְאֶל אַהֲרֹן בְּאֶרֶץ מִצְרַיִם לֵאמֹר. הַחֹדֶשׁ הַזֶּה לָכֶם״ — עֵדוּת זוֹ תְּהֵא כְּשֵׁרָה בָּכֶם.
 
 
-**GEMARA:** **Rabbi Levi said: What is the reason** for **Rabbi Shimon’s** opinion permitting relatives to jointly testify about the new moon, despite the fact that relatives are generally disqualified from testifying together? It is **as it is written: “And the Lord spoke to Moses and Aaron in the land of Egypt, saying: This month shall be to you** the beginning of months; it shall be the first month of the year to you” (Exodus 12:1–2). The words “to you” come to teach that **this testimony** concerning the new moon **will be valid** even when it is given **by you** two, i.e., Moses and Aaron, who are brothers and could not ordinarily testify together.
+**GEMARA: Rabbi Levi said: What is the reason** for **Rabbi Shimon’s** opinion permitting relatives to jointly testify about the new moon, despite the fact that relatives are generally disqualified from testifying together? It is **as it is written: “And the Lord spoke to Moses and Aaron in the land of Egypt, saying: This month shall be to you** the beginning of months; it shall be the first month of the year to you” (Exodus 12:1–2). The words “to you” come to teach that **this testimony** concerning the new moon **will be valid** even when it is given **by you** two, i.e., Moses and Aaron, who are brothers and could not ordinarily testify together.
 
 
 ###### Rosh Hashanah 22a:5
@@ -6309,7 +6309,7 @@ Rav Ḥanan bar Rava **said to him: But many times I said before Rav** that **th
 **מַתְנִי׳** אֵלּוּ הֵן הַפְּסוּלִין: הַמְשַׂחֵק בְּקוּבְיָא, וּמַלְוֵי בְּרִבִּית, וּמַפְרִיחֵי יוֹנִים, וְסוֹחֲרֵי שְׁבִיעִית, וַעֲבָדִים. זֶה הַכְּלָל: כׇּל עֵדוּת שֶׁאֵין הָאִשָּׁה כְּשֵׁירָה לָהּ, אַף הֵן אֵינָן כְּשֵׁירִין לָהּ.
 
 
-**MISHNA:** **The following are unfit** to give testimony, as they are considered thieves and robbers: **One who plays with dice [*kubbiyya*]** or other games of chance for money; **and those who lend** money **with interest; and those who race pigeons** and place wagers on the outcome; and **merchants** who deal in produce of **the Sabbatical Year,** which may be eaten, but may not be an object of commerce; **and slaves. This is the principle: Any testimony for which a woman is unfit, these too are unfit.** Although in certain cases a woman’s testimony is accepted, e.g., to testify to the death of someone’s husband, in the majority of cases her testimony is not valid.
+**MISHNA: The following are unfit** to give testimony, as they are considered thieves and robbers: **One who plays with dice [*kubbiyya*]** or other games of chance for money; **and those who lend** money **with interest; and those who race pigeons** and place wagers on the outcome; and **merchants** who deal in produce of **the Sabbatical Year,** which may be eaten, but may not be an object of commerce; **and slaves. This is the principle: Any testimony for which a woman is unfit, these too are unfit.** Although in certain cases a woman’s testimony is accepted, e.g., to testify to the death of someone’s husband, in the majority of cases her testimony is not valid.
 
 
 ###### Rosh Hashanah 22a:9
@@ -6320,7 +6320,7 @@ Rav Ḥanan bar Rava **said to him: But many times I said before Rav** that **th
 **גְּמָ׳** הָא אִשָּׁה כְּשֵׁירָה לָהּ — אַף הֵן כְּשֵׁירִין לָהּ. אָמַר רַב אָשֵׁי: זֹאת אוֹמֶרֶת, גַּזְלָן דְּדִבְרֵיהֶם כְּשֵׁירִין לְעֵדוּת אִשָּׁה.
 
 
-**GEMARA:** **This** implies that any testimony **for which a woman is fit, these too are fit. Rav Ashi said: That is to say,** one who is regarded as **a robber by rabbinic law,** i.e., one who illegally came into possession of money but did not actually steal it from another, is like those mentioned in the mishna. Although they are generally unfit to give testimony, **they are fit** to give **testimony** to enable **a woman** to remarry.
+**GEMARA: This** implies that any testimony **for which a woman is fit, these too are fit. Rav Ashi said: That is to say,** one who is regarded as **a robber by rabbinic law,** i.e., one who illegally came into possession of money but did not actually steal it from another, is like those mentioned in the mishna. Although they are generally unfit to give testimony, **they are fit** to give **testimony** to enable **a woman** to remarry.
 
 
 ###### Rosh Hashanah 22a:10
@@ -6361,7 +6361,7 @@ Rav Ḥanan bar Rava **said to him: But many times I said before Rav** that **th
 **אִם אֵינָן מַכִּירִין** אוֹתוֹ — מְשַׁלְּחִין עִמּוֹ אַחֵר לְהַעִידוֹ. בָּרִאשׁוֹנָה הָיוּ מְקַבְּלִין עֵדוּת הַחֹדֶשׁ מִכׇּל אָדָם. מִשֶּׁקִּלְקְלוּ הַבַּיְיתּוֹסִים, הִתְקִינוּ שֶׁלֹּא יְהוּ מְקַבְּלִין אֶלָּא מִן הַמַּכִּירִין.
 
 
-**MISHNA:** **If** the members of the Great Sanhedrin in Jerusalem **are not familiar with that** one who saw the new moon, i.e., that he is a valid witness, the members of his local court of twenty-three **send another with him to testify** about **him.** The mishna adds: **Initially,** the court **would accept testimony** to determine the start **of the month from any person,** as all are presumed to be qualified witnesses, absent any disqualifying factors. However, **when the Boethusians,** a sect whose members had their own opinions with regard to the establishment of the Festivals, **corrupted** the process by sending false witnesses to testify about the new moon, the Sages **instituted that they would accept** this testimony **only from those** men **familiar** to the Sanhedrin as valid witnesses.
+**MISHNA: If** the members of the Great Sanhedrin in Jerusalem **are not familiar with that** one who saw the new moon, i.e., that he is a valid witness, the members of his local court of twenty-three **send another with him to testify** about **him.** The mishna adds: **Initially,** the court **would accept testimony** to determine the start **of the month from any person,** as all are presumed to be qualified witnesses, absent any disqualifying factors. However, **when the Boethusians,** a sect whose members had their own opinions with regard to the establishment of the Festivals, **corrupted** the process by sending false witnesses to testify about the new moon, the Sages **instituted that they would accept** this testimony **only from those** men **familiar** to the Sanhedrin as valid witnesses.
 
 
 ###### Rosh Hashanah 22a:14
@@ -6496,7 +6496,7 @@ The Sages **said to him: The two hundred dinars** that you received from the Boe
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיוּ מַשִּׂיאִין מַשּׂוּאוֹת. מִשֶּׁקִּלְקְלוּ הַכּוּתִים, הִתְקִינוּ שֶׁיְּהוּ שְׁלוּחִין יוֹצְאִין.
 
 
-**MISHNA:** **Initially,** after the court sanctified the new month **they would light torches** on the mountaintops, from one peak to another, to signal to the community in Babylonia that the month had been sanctified. **After the Samaritans [*Kutim*] corrupted** and ruined this method by lighting torches at the wrong times to confuse the Jews, the Sages **instituted that messengers should go out** to the Diaspora and inform them of the start of the month.
+**MISHNA: Initially,** after the court sanctified the new month **they would light torches** on the mountaintops, from one peak to another, to signal to the community in Babylonia that the month had been sanctified. **After the Samaritans [*Kutim*] corrupted** and ruined this method by lighting torches at the wrong times to confuse the Jews, the Sages **instituted that messengers should go out** to the Diaspora and inform them of the start of the month.
 
 
 ###### Rosh Hashanah 22b:12
@@ -6777,7 +6777,7 @@ The Gemara provides a source for this claim. **As it is written: “Therefore, b
 **מַתְנִי׳** חָצֵר גְּדוֹלָה הָיְתָה בִּירוּשָׁלַיִם וּבֵית יַעְזֵק הָיְתָה נִקְרֵאת, וּלְשָׁם כׇּל הָעֵדִים מִתְכַּנְּסִין. וּבֵית דִּין בּוֹדְקִין אוֹתָם שָׁם. וּסְעוּדוֹת גְּדוֹלוֹת עוֹשִׂין לָהֶם, בִּשְׁבִיל שֶׁיְּהוּ רְגִילִין לָבֹא.
 
 
-**MISHNA:** **There was a large courtyard in Jerusalem, which was called Beit Ya’zek. And there all the witnesses** coming to testify about the new moon would **gather, and the court** of seventy-one judges would **examine them there. And they** would **prepare great feasts for them, so that they would be** willing and **accustomed to coming** and submitting their testimony.
+**MISHNA: There was a large courtyard in Jerusalem, which was called Beit Ya’zek. And there all the witnesses** coming to testify about the new moon would **gather, and the court** of seventy-one judges would **examine them there. And they** would **prepare great feasts for them, so that they would be** willing and **accustomed to coming** and submitting their testimony.
 
 
 ###### Rosh Hashanah 23b:7
@@ -6810,7 +6810,7 @@ The mishna continues: **And not only these** witnesses are granted two thousand 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: ״בֵּית יַעְזֵק״ תְּנַן, אוֹ ״בֵּית יָזֵק״ תְּנַן? ״בֵּית יַעְזֵק״ תְּנַן — לִישָּׁנָא מְעַלְּיָא הוּא, דִּכְתִיב: ״וַיְעַזְּקֵהוּ וַיְסַקְּלֵהוּ״, אוֹ דִלְמָא ״בֵּית יָזֵק״ תְּנַן — לִישָּׁנָא דְצַעֲרָא הוּא, כְּדִכְתִיב: ״וְהוּא אָסוּר בָּאזִיקִּים״?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: What is the correct reading of the mishna? Did **we learn: Beit Ya’zek, or** did **we learn: Beit Yazek?** The Gemara explains the difference between these two versions. **Did we learn: Beit Ya’zek,** which is **an lofty term,** indicating that it was a fine place where the witnesses had a pleasant experience, **as it is written: “And he dug it [*vaye’azzekehu*] and cleared it of stones”** (Isaiah 5:2), which shows that the root *a-z-k* denotes improvement? **Or perhaps we learned: Beit Yazek,** which **is a term of distress,** reflecting the fact that the witnesses who arrived there on Shabbat were not permitted to move from there all day, **as it is written: “And he was bound with chains [*bazikim*]”** (Jeremiah 40:1).
+**GEMARA: A dilemma was raised before** the Sages: What is the correct reading of the mishna? Did **we learn: Beit Ya’zek, or** did **we learn: Beit Yazek?** The Gemara explains the difference between these two versions. **Did we learn: Beit Ya’zek,** which is **an lofty term,** indicating that it was a fine place where the witnesses had a pleasant experience, **as it is written: “And he dug it [*vaye’azzekehu*] and cleared it of stones”** (Isaiah 5:2), which shows that the root *a-z-k* denotes improvement? **Or perhaps we learned: Beit Yazek,** which **is a term of distress,** reflecting the fact that the witnesses who arrived there on Shabbat were not permitted to move from there all day, **as it is written: “And he was bound with chains [*bazikim*]”** (Jeremiah 40:1).
 
 
 ###### Rosh Hashanah 23b:10
@@ -6832,7 +6832,7 @@ The mishna continues: **And not only these** witnesses are granted two thousand 
 **מַתְנִי׳** כֵּיצַד בּוֹדְקִין אֶת הָעֵדִים? זוּג שֶׁבָּא רִאשׁוֹן — בּוֹדְקִין אוֹתוֹ רִאשׁוֹן. וּמַכְנִיסִין אֶת הַגָּדוֹל שֶׁבָּהֶן, וְאוֹמְרִין לוֹ, אֱמוֹר כֵּיצַד רָאִיתָ אֶת הַלְּבָנָה: לִפְנֵי הַחַמָּה, אוֹ לְאַחַר הַחַמָּה? לִצְפוֹנָהּ, אוֹ לִדְרוֹמָהּ? כַּמָּה הָיָה גָּבוֹהַּ, וּלְאַיִן הָיָה נוֹטֶה, וְכַמָּה הָיָה רָחָב. אִם אָמַר לִפְנֵי הַחַמָּה — לֹא אָמַר כְּלוּם.
 
 
-**MISHNA:** **How do they examine the witnesses** who come to testify about the new moon? They deal with them in order, as **the pair** of witnesses **that arrives first they examine first. They bring in the greater of** the two witnesses, **and they say to him: Say how you saw the moon.** Was it **in front of the sun or behind the sun? To its north or to its south? How high was** the moon over the horizon, **and in which direction did it tilt? And how wide was** it? **If,** for example, **he said** that he saw the moon **in front of the sun, he has not said anything** of substance, as this is impossible and therefore he is either mistaken or lying.
+**MISHNA: How do they examine the witnesses** who come to testify about the new moon? They deal with them in order, as **the pair** of witnesses **that arrives first they examine first. They bring in the greater of** the two witnesses, **and they say to him: Say how you saw the moon.** Was it **in front of the sun or behind the sun? To its north or to its south? How high was** the moon over the horizon, **and in which direction did it tilt? And how wide was** it? **If,** for example, **he said** that he saw the moon **in front of the sun, he has not said anything** of substance, as this is impossible and therefore he is either mistaken or lying.
 
 
 ###### Rosh Hashanah 23b:12
@@ -7066,7 +7066,7 @@ The Gemara rejects this argument: There is no proof from here, as **it was neces
 **מַתְנִי׳** דְּמוּת צוּרוֹת לְבָנָה הָיוּ לוֹ לְרַבָּן גַּמְלִיאֵל בְּטַבְלָא וּבְכוֹתֶל בַּעֲלִיָּיתוֹ, שֶׁבָּהֶן מַרְאֶה אֶת הַהֶדְיוֹטוֹת, וְאוֹמֵר: הֲכָזֶה רָאִיתָ אוֹ כָּזֶה.
 
 
-**MISHNA:** **Rabban Gamliel had** a diagram of the different **forms of the moon** drawn **on a tablet** that hung **on the wall of his attic, which he would show to the laymen** who came to testify about the new moon but were unable to describe adequately what they had seen. **And he** would **say** to them: **Did you see** a form **like this or like this?**
+**MISHNA: Rabban Gamliel had** a diagram of the different **forms of the moon** drawn **on a tablet** that hung **on the wall of his attic, which he would show to the laymen** who came to testify about the new moon but were unable to describe adequately what they had seen. **And he** would **say** to them: **Did you see** a form **like this or like this?**
 
 
 ###### Rosh Hashanah 24a:19
@@ -7325,7 +7325,7 @@ When Rabbi Yehoshua heard that even Rabbi Dosa ben Horkinas maintained that they
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶם רַבָּן גַּמְלִיאֵל לַחֲכָמִים: כָּךְ מְקוּבְּלַנִי מִבֵּית אֲבִי אַבָּא — פְּעָמִים שֶׁבָּא בַּאֲרוּכָּה וּפְעָמִים שֶׁבָּא בִּקְצָרָה.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabban Gamliel said to the Sages,** in explanation of his opinion that it is possible for the new moon to be visible so soon after the last sighting of the waning moon: **This is** the tradition that **I received from the house of my father’s father: Sometimes** the moon **comes by a long** path **and sometimes it comes by a short** one.
+**GEMARA: It is taught** in a *baraita* that **Rabban Gamliel said to the Sages,** in explanation of his opinion that it is possible for the new moon to be visible so soon after the last sighting of the waning moon: **This is** the tradition that **I received from the house of my father’s father: Sometimes** the moon **comes by a long** path **and sometimes it comes by a short** one.
 
 
 ###### Rosh Hashanah 25a:8
@@ -7680,7 +7680,7 @@ The Gemara rejects this argument: **You** can **even say** that the mishna was t
 **גְּמָ׳** שַׁפִּיר קָאָמַר רַבִּי יוֹסֵי וְרַבָּנַן: כׇּל הַשּׁוֹפָרוֹת אִקְּרוֹ שׁוֹפָר וְאִקְּרוֹ קֶרֶן. דְּפָרָה — קֶרֶן אִקְּרִי, שׁוֹפָר לָא אִקְּרִי, דִּכְתִיב: ״בְּכוֹר שׁוֹרוֹ הָדָר לוֹ וְקַרְנֵי רְאֵם קַרְנָיו״.
 
 
-**GEMARA:** **Rabbi Yosei is saying well,** i.e., presents a convincing argument. Why do the Rabbis not accept it? The Gemara explains that **the Rabbis** counter Rabbi Yosei’s argument as follows: Indeed, **all** other ***shofarot* are called *shofar* and** they are also **called *keren*,** but that of **a cow is called *keren*,** but **it is not called *shofar*, as it is written: “His firstborn bull, grandeur is his, and his horns [*karnav*] are the horns of [*karnei*] a wild ox”** (Deuteronomy 33:17). It is therefore clear that the horns of a bull are called *keren*, and nowhere are they called *shofar*.
+**GEMARA: Rabbi Yosei is saying well,** i.e., presents a convincing argument. Why do the Rabbis not accept it? The Gemara explains that **the Rabbis** counter Rabbi Yosei’s argument as follows: Indeed, **all** other ***shofarot* are called *shofar* and** they are also **called *keren*,** but that of **a cow is called *keren*,** but **it is not called *shofar*, as it is written: “His firstborn bull, grandeur is his, and his horns [*karnav*] are the horns of [*karnei*] a wild ox”** (Deuteronomy 33:17). It is therefore clear that the horns of a bull are called *keren*, and nowhere are they called *shofar*.
 
 
 ###### Rosh Hashanah 26a:5
@@ -7947,7 +7947,7 @@ It is further related that **the Sages did not know the meaning** of the words i
 **מַתְנִי׳** שׁוֹפָר שֶׁל רֹאשׁ הַשָּׁנָה שֶׁל יָעֵל פָּשׁוּט וּפִיו מְצוּפֶּה זָהָב, וּשְׁתֵּי חֲצוֹצְרוֹת מִן הַצְּדָדִין. שׁוֹפָר מַאֲרִיךְ וַחֲצוֹצְרוֹת מְקַצְּרוֹת, שֶׁמִּצְוַת הַיּוֹם בְּשׁוֹפָר.
 
 
-**MISHNA:** **The *shofar*** that was used **on Rosh HaShana** in the Temple was made from the **straight** horn **of an ibex, and its mouth,** the mouthpiece into which one blows, **was plated with gold. And** there were **two trumpets,** one **on** each of **the** two **sides** of the person sounding the *shofar*. **The *shofar* would sound a long** blast, **whereas the trumpets would sound a short** blast, **because the mitzva of the day is with the *shofar*.**
+**MISHNA: The *shofar*** that was used **on Rosh HaShana** in the Temple was made from the **straight** horn **of an ibex, and its mouth,** the mouthpiece into which one blows, **was plated with gold. And** there were **two trumpets,** one **on** each of **the** two **sides** of the person sounding the *shofar*. **The *shofar* would sound a long** blast, **whereas the trumpets would sound a short** blast, **because the mitzva of the day is with the *shofar*.**
 
 
 ###### Rosh Hashanah 26b:8
@@ -7980,7 +7980,7 @@ Yom Kippur of **the Jubilee Year is the same as Rosh HaShana with regard to** bo
 **גְּמָ׳** אָמַר רַבִּי לֵוִי: מִצְוָה שֶׁל רֹאשׁ הַשָּׁנָה וְשֶׁל יוֹם הַכִּפּוּרִים בִּכְפוּפִין, וְשֶׁל כׇּל הַשָּׁנָה בִּפְשׁוּטִין. וְהָתְנַן: שׁוֹפָר שֶׁל רֹאשׁ הַשָּׁנָה שֶׁל יָעֵל פָּשׁוּט! הוּא דְּאָמַר כִּי הַאי תַּנָּא דְּתַנְיָא, רַבִּי יְהוּדָה אוֹמֵר: בְּרֹאשׁ הַשָּׁנָה הָיוּ תּוֹקְעִין בְּשֶׁל זְכָרִים כְּפוּפִין, וּבַיּוֹבְלוֹת בְּשֶׁל יְעֵלִים.
 
 
-**GEMARA:** **Rabbi Levi said: The mitzva of Rosh HaShana and of Yom Kippur** of the Jubilee Year is to blow **with curved** *shofarot*, **and** that **of the rest of the year,** on fast days, is to blow **with straight** *shofarot*. The Gemara raises a difficulty: **But didn’t we learn** differently in the mishna: **The *shofar*** that was used **on Rosh HaShana** was made from the **straight** horn **of an ibex?** The Gemara answers: Rabbi Levi **said** his statement **in accordance with** the opinion of **that *tanna*,** Rabbi Yehuda, **as it was taught** in a *baraita*: **Rabbi Yehuda says: On Rosh HaShana they would blow with the curved** horns **of rams, and on** the Days of Atonement of **the Jubilee Years with** the horns **of ibexes.**
+**GEMARA: Rabbi Levi said: The mitzva of Rosh HaShana and of Yom Kippur** of the Jubilee Year is to blow **with curved** *shofarot*, **and** that **of the rest of the year,** on fast days, is to blow **with straight** *shofarot*. The Gemara raises a difficulty: **But didn’t we learn** differently in the mishna: **The *shofar*** that was used **on Rosh HaShana** was made from the **straight** horn **of an ibex?** The Gemara answers: Rabbi Levi **said** his statement **in accordance with** the opinion of **that *tanna*,** Rabbi Yehuda, **as it was taught** in a *baraita*: **Rabbi Yehuda says: On Rosh HaShana they would blow with the curved** horns **of rams, and on** the Days of Atonement of **the Jubilee Years with** the horns **of ibexes.**
 
 
 ###### Rosh Hashanah 26b:11
@@ -8203,7 +8203,7 @@ It is related that **Rav Pappa bar Shmuel thought to act in accordance with the 
 **מַתְנִי׳** שׁוֹפָר שֶׁנִּסְדַּק וְדִבְּקוֹ — פָּסוּל. דִּיבֵּק שִׁבְרֵי שׁוֹפָרוֹת — פָּסוּל.
 
 
-**MISHNA:** **A *shofar* that was cracked and** then **glued together,** even though it appears to be whole, is **unfit.** Similarly, if **one glued together broken fragments of *shofarot*** to form a complete *shofar*, the *shofar* is **unfit.**
+**MISHNA: A *shofar* that was cracked and** then **glued together,** even though it appears to be whole, is **unfit.** Similarly, if **one glued together broken fragments of *shofarot*** to form a complete *shofar*, the *shofar* is **unfit.**
 
 
 
@@ -8239,7 +8239,7 @@ If the *shofar* **was punctured and** the puncture **was sealed, if it impedes t
 **גְּמָ׳** תָּנוּ רַבָּנַן: אָרוֹךְ וְקִצְּרוֹ — כָּשֵׁר. גֵּרְדוֹ וְהֶעֱמִידוֹ עַל גִּלְדּוֹ — כָּשֵׁר. צִיפָּהוּ זָהָב בִּמְקוֹם הַנָּחַת פֶּה — פָּסוּל. שֶׁלֹּא בִּמְקוֹם הַנָּחַת פֶּה — כָּשֵׁר. צִיפָּהוּ זָהָב מִבִּפְנִים — פָּסוּל. מִבַּחוּץ, אִם נִשְׁתַּנָּה קוֹלוֹ מִכְּמוֹת שֶׁהָיָה — פָּסוּל, וְאִם לָאו — כָּשֵׁר.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: If a *shofar* was **long and it was shortened,** it **is** still **fit.** If it **was scraped** out, **so that** only **its outer layer remains,** it **is** also **fit.** If the *shofar* **was plated with gold at the place where one puts his mouth,** it is **unfit; if** it was plated **not at the place where he puts his mouth,** it is **fit.** If it **was plated with gold on the inside,** it is **unfit,** as one does not hear the sound of a *shofar* but the sound of a golden instrument. If, however, it was plated with gold **on the outside,** the following distinction applies: **If its sound changed from what it was** before the plating, it is **unfit, but if not,** the gold plating is mere ornamentation and **it is** therefore **fit.**
+**GEMARA: The Sages taught** in a *baraita*: If a *shofar* was **long and it was shortened,** it **is** still **fit.** If it **was scraped** out, **so that** only **its outer layer remains,** it **is** also **fit.** If the *shofar* **was plated with gold at the place where one puts his mouth,** it is **unfit; if** it was plated **not at the place where he puts his mouth,** it is **fit.** If it **was plated with gold on the inside,** it is **unfit,** as one does not hear the sound of a *shofar* but the sound of a golden instrument. If, however, it was plated with gold **on the outside,** the following distinction applies: **If its sound changed from what it was** before the plating, it is **unfit, but if not,** the gold plating is mere ornamentation and **it is** therefore **fit.**
 
 
 ###### Rosh Hashanah 27b:4
@@ -8974,7 +8974,7 @@ Returning to its halakhic discussion, the mishna continues: **A deaf-mute, an im
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַכֹּל חַיָּיבִין בִּתְקִיעַת שׁוֹפָר. כֹּהֲנִים וּלְוִיִּם וְיִשְׂרְאֵלִים. גֵּרִים וַעֲבָדִים מְשׁוּחְרָרִים. וְטוּמְטוּם וְאַנְדְּרוֹגִינוֹס. מִי שֶׁחֶצְיוֹ עֶבֶד וְחֶצְיוֹ בֶּן חוֹרִין.
 
 
-**GEMARA:** **The Sages taught** the following *baraita*: **All are obligated to sound the *shofar*: Priests, Levites, and** ordinary **Israelites; converts; freed slaves; a *tumtum*,** i.e., one whose sexual organs from birth are concealed or are so undeveloped that it is impossible to determine whether the individual is male or female; **a hermaphrodite [*androginos*],** i.e., one with both male and female reproductive organs; and a **half-slave, half-freeman.**
+**GEMARA: The Sages taught** the following *baraita*: **All are obligated to sound the *shofar*: Priests, Levites, and** ordinary **Israelites; converts; freed slaves; a *tumtum*,** i.e., one whose sexual organs from birth are concealed or are so undeveloped that it is impossible to determine whether the individual is male or female; **a hermaphrodite [*androginos*],** i.e., one with both male and female reproductive organs; and a **half-slave, half-freeman.**
 
 
 ###### Rosh Hashanah 29a:10
@@ -9574,7 +9574,7 @@ The Gemara raises a difficulty. **But it is taught** in the mishna: **Instituted
 **מַתְנִי׳** בָּרִאשׁוֹנָה הָיוּ מְקַבְּלִין עֵדוּת הַחֹדֶשׁ כׇּל הַיּוֹם.
 
 
-**MISHNA:** **Initially, they would accept testimony** to determine the start **of the month** throughout **the entire** thirtieth **day** from the beginning of the month of Elul, before Rosh HaShana, and if witnesses arrived from afar and testified that they had sighted the New Moon the previous night, they would declare that day the Festival.
+**MISHNA: Initially, they would accept testimony** to determine the start **of the month** throughout **the entire** thirtieth **day** from the beginning of the month of Elul, before Rosh HaShana, and if witnesses arrived from afar and testified that they had sighted the New Moon the previous night, they would declare that day the Festival.
 
 
 ###### Rosh Hashanah 30b:6
@@ -9932,7 +9932,7 @@ The Gemara cites the sources for each of these stages: **From the Ark cover** th
 **מַתְנִי׳** אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן קׇרְחָה: וְעוֹד זֹאת הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי, שֶׁאֲפִילּוּ רֹאשׁ בֵּית דִּין בְּכׇל מָקוֹם, שֶׁלֹּא יְהוּ הָעֵדִים הוֹלְכִין אֶלָּא לִמְקוֹם הַוַּעַד.
 
 
-**MISHNA:** **Rabbi Yehoshua ben Korḥa said: And this, too, Rabban Yoḥanan ben Zakkai instituted, that even** if **the head of the court** of seventy-one **is in any** other **place,** not where the Great Sanhedrin is in session, **the witnesses should** nevertheless **go only to the place** where the Great Sanhedrin **gathers** to deliver testimony to determine the start of the month. Although the date of the month is dependent on the head of the Great Sanhedrin, as it is he who declares that the month is sanctified (see 24a), nevertheless, Rabban Yoḥanan ben Zakkai instituted that the members of the Great Sanhedrin may sanctify the month in the absence of the head of the court.
+**MISHNA: Rabbi Yehoshua ben Korḥa said: And this, too, Rabban Yoḥanan ben Zakkai instituted, that even** if **the head of the court** of seventy-one **is in any** other **place,** not where the Great Sanhedrin is in session, **the witnesses should** nevertheless **go only to the place** where the Great Sanhedrin **gathers** to deliver testimony to determine the start of the month. Although the date of the month is dependent on the head of the Great Sanhedrin, as it is he who declares that the month is sanctified (see 24a), nevertheless, Rabban Yoḥanan ben Zakkai instituted that the members of the Great Sanhedrin may sanctify the month in the absence of the head of the court.
 
 
 ###### Rosh Hashanah 31b:4
@@ -10111,7 +10111,7 @@ The Gemara asks: **And what is the reason** that **Rav Pappa did not state** his
 **מַתְנִי׳** סֵדֶר בְּרָכוֹת: אוֹמֵר אָבוֹת וּגְבוּרוֹת וּקְדוּשַּׁת הַשֵּׁם, וְכוֹלֵל מַלְכִיּוֹת עִמָּהֶן, וְאֵינוֹ תּוֹקֵעַ.
 
 
-**MISHNA:** **The order of the blessings** of the additional prayer on Rosh HaShana is as follows: **One recites** the blessing of **the Patriarchs,** the blessing of God’s **Mighty Deeds, and** the blessing of **the Sanctification of** God’s **Name,** all of which are recited all year long. **And one includes** the blessing of **Kingship,** containing many biblical verses on that theme, **with them,** i.e., in the blessing of the Sanctification of God’s Name, **and he does not sound** the *shofar* after it.
+**MISHNA: The order of the blessings** of the additional prayer on Rosh HaShana is as follows: **One recites** the blessing of **the Patriarchs,** the blessing of God’s **Mighty Deeds, and** the blessing of **the Sanctification of** God’s **Name,** all of which are recited all year long. **And one includes** the blessing of **Kingship,** containing many biblical verses on that theme, **with them,** i.e., in the blessing of the Sanctification of God’s Name, **and he does not sound** the *shofar* after it.
 
 
 ###### Rosh Hashanah 32a:3
@@ -10342,7 +10342,7 @@ The Gemara clarifies this matter: **Come** and **hear** a proof, **as it is taug
 **מַתְנִי׳** אֵין מַזְכִּירִין זִכָּרוֹן מַלְכוּת וְשׁוֹפָר שֶׁל פּוּרְעָנוּת. מַתְחִיל בַּתּוֹרָה, וּמַשְׁלִים בַּנָּבִיא, רַבִּי יוֹסֵי אוֹמֵר: אִם הִשְׁלִים בַּתּוֹרָה — יָצָא.
 
 
-**MISHNA:** **One does not mention** verses of **Remembrance, Kingship, and *Shofar*** that have a theme **of punishment.** When reciting the ten verses, **one begins with** verses from the **Torah and concludes with** verses from **the Prophets. Rabbi Yosei says: If he concluded with** a verse from **the Torah, he has fulfilled** his obligation.
+**MISHNA: One does not mention** verses of **Remembrance, Kingship, and *Shofar*** that have a theme **of punishment.** When reciting the ten verses, **one begins with** verses from the **Torah and concludes with** verses from **the Prophets. Rabbi Yosei says: If he concluded with** a verse from **the Torah, he has fulfilled** his obligation.
 
 
 
@@ -10598,7 +10598,7 @@ The Gemara asks: **Granted,** it is possible to conclude **Remembrances and *Sho
 **מַתְנִי׳** שׁוֹפָר שֶׁל רֹאשׁ הַשָּׁנָה אֵין מַעֲבִירִין עָלָיו אֶת הַתְּחוּם, וְאֵין מְפַקְּחִין עָלָיו אֶת הַגַּל. לֹא עוֹלִין בָּאִילָן, וְלֹא רוֹכְבִין עַל גַּבֵּי בְהֵמָה, וְלֹא שָׁטִין עַל פְּנֵי הַמַּיִם, וְאֵין חוֹתְכִין אוֹתוֹ — בֵּין בְּדָבָר שֶׁהוּא מִשּׁוּם שְׁבוּת, וּבֵין בְּדָבָר שֶׁהוּא מִשּׁוּם לֹא תַעֲשֶׂה. אֲבָל אִם רָצָה לִיתֵּן לְתוֹכוֹ מַיִם אוֹ יַיִן — יִתֵּן.
 
 
-**MISHNA:** With regard to **the *shofar* of Rosh HaShana, one may not pass** the Shabbat **limit for it,** i.e., to go and hear it, **nor may one clear a pile** of rubble to uncover a buried *shofar*. **One may not climb a tree, nor may one ride on an animal, nor may one swim in water,** in order to find a *shofar* to sound.**And one may not cut** the *shofar* to prepare it for use, **neither with an object that is prohibited due to a rabbinic decree nor with an object that** may not be used **due to a prohibition** by Torah law. **However, if one wishes to place water or wine into** the *shofar* on Rosh HaShana so that it emits a clear sound, **he may place it,** as this does not constitute a prohibited labor.
+**MISHNA:** With regard to **the *shofar* of Rosh HaShana, one may not pass** the Shabbat **limit for it,** i.e., to go and hear it, **nor may one clear a pile** of rubble to uncover a buried *shofar*. **One may not climb a tree, nor may one ride on an animal, nor may one swim in water,** in order to find a *shofar* to sound. **And one may not cut** the *shofar* to prepare it for use, **neither with an object that is prohibited due to a rabbinic decree nor with an object that** may not be used **due to a prohibition** by Torah law. **However, if one wishes to place water or wine into** the *shofar* on Rosh HaShana so that it emits a clear sound, **he may place it,** as this does not constitute a prohibited labor.
 
 
 ###### Rosh Hashanah 32b:24
@@ -10791,7 +10791,7 @@ The Gemara rejects this argument. **Perhaps** one can explain that **since** the
 **מַתְנִי׳** סֵדֶר תְּקִיעוֹת: שָׁלֹשׁ שֶׁל שָׁלֹשׁ שָׁלֹשׁ. שִׁיעוּר תְּקִיעָה כְּשָׁלֹשׁ תְּרוּעוֹת, שִׁיעוּר תְּרוּעָה כְּשָׁלֹשׁ יְבָבוֹת. תָּקַע בָּרִאשׁוֹנָה וּמָשַׁךְ בַּשְּׁנִיָּה כִּשְׁתַּיִם — אֵין בְּיָדוֹ אֶלָּא אַחַת.
 
 
-**MISHNA:** **The order of the blasts** is **three** sets **of three** blasts **each,** which are: *Tekia*, *terua*, and *tekia*. **The length of a *tekia*** is **equal to** the length of **three *teruot*,** and **the length of a *terua*** is **equal to** the length of **three whimpers.** If **one sounded the first** *tekia* of the initial series of *tekia*, *terua*, *tekia*, **and** then **extended the second** *tekia* of that series **to** the length of **two** *tekiot*, so that it should count as both the second *tekia* of the first set and the first *tekia* of the second set, **he has in his hand** the fulfillment of **only one** *tekia*, and he must begin the second set with a new *tekia*.
+**MISHNA: The order of the blasts** is **three** sets **of three** blasts **each,** which are: *Tekia*, *terua*, and *tekia*. **The length of a *tekia*** is **equal to** the length of **three *teruot*,** and **the length of a *terua*** is **equal to** the length of **three whimpers.** If **one sounded the first** *tekia* of the initial series of *tekia*, *terua*, *tekia*, **and** then **extended the second** *tekia* of that series **to** the length of **two** *tekiot*, so that it should count as both the second *tekia* of the first set and the first *tekia* of the second set, **he has in his hand** the fulfillment of **only one** *tekia*, and he must begin the second set with a new *tekia*.
 
 
 ###### Rosh Hashanah 33b:6

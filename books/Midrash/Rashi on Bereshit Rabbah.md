@@ -20438,7 +20438,7 @@ Just as they [the righteous] are faultless (תמימים), so their years are al
 [https://torahapp.org/share/book/Rashi%20on%20Bereshit%20Rabbah/r/75:1:1](https://torahapp.org/share/book/Rashi%20on%20Bereshit%20Rabbah/r/75:1:1)
 
 
-**** קדמה פניו להשחיתו. קדמיה לחייבא עד שלא יקדמך להזיק לבניך:
+קדמה פניו להשחיתו. קדמיה לחייבא עד שלא יקדמך להזיק לבניך:
 
 
 

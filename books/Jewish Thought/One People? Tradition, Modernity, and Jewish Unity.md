@@ -7296,7 +7296,7 @@ Jacobs, Louis, “Comment on the Brichto Proposals,” *Jewish Law Annual*, 8 (1
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Bibliography/r/114](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Bibliography/r/114)
 
 
-——— *A* *Jewish Theology* (London: Darton, Longman and Todd, 1973).
+——— *A Jewish Theology* (London: Darton, Longman and Todd, 1973).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Bibliography 115

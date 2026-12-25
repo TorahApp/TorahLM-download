@@ -55,7 +55,7 @@ First Gate. We named it "Ten and Not Nine", because it explains how there was ag
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/1:2](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/1:2)
 
 
-**פרק ב**בו יתבאר המשנה ההיא על דרך אחרת ועוד מאמרים מהתיקונים והזוהר.
+**פרק ב** בו יתבאר המשנה ההיא על דרך אחרת ועוד מאמרים מהתיקונים והזוהר.
 
 
 Chapter 2 is the explanation of the same Mishna (Sefer Yetzira 1:3) with a different approach, and other sections from the Tikkunei Zohar.
@@ -500,7 +500,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/6:1](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/6:1)
 
 
-**שער ששי** יחסנו אותו בשם**סדר עמידתן** מפני שבו יתבאר סדר עמידת הנאצלים לפי מקומם לא מקום ח"ו שאינם בעל מקום אלא מקום המעלה והקדימה כי רבו הדעות ומנין פרקיו שמנה
+**שער ששי** יחסנו אותו בשם **סדר עמידתן** מפני שבו יתבאר סדר עמידת הנאצלים לפי מקומם לא מקום ח"ו שאינם בעל מקום אלא מקום המעלה והקדימה כי רבו הדעות ומנין פרקיו שמנה
  **פרק א** בביאור סדר עמידתן לכל דעות המפרשים ר"ל צורת האילן והכרח העקרית מהם מתוך דברי הרשב"י
 
 
@@ -1011,8 +1011,8 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/13:1](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/13:1)
 
 
-**שער שלשה עשר** יחסנו אותו בשם**שערים** מפני שבו יתבאר ענין חמשים שערים שבבינה וסיבתם שם ומנין פרקיו ז'**
- פרק א** בגלוי דברי הרשב"י ע"ה בחמשים שערים שהם נגד נ' פעמים שנזכר יציאת מצרים בתורה ומנין הפסוקים ותירוץ יתורם למפרשים
+**שער שלשה עשר** יחסנו אותו בשם **שערים** מפני שבו יתבאר ענין חמשים שערים שבבינה וסיבתם שם ומנין פרקיו ז'
+ **פרק א** בגלוי דברי הרשב"י ע"ה בחמשים שערים שהם נגד נ' פעמים שנזכר יציאת מצרים בתורה ומנין הפסוקים ותירוץ יתורם למפרשים
 
 
 ###### Pardes Rimmonim, Index 13:2
@@ -1240,7 +1240,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/17:4](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/17:4)
 
 
-**פרק ד**לתקן המאמרים המנגדים לכאורה בזה. ושם מתבאר מאמר פר' רומה מתפשט אתפשטות דטוב וכו'.
+**פרק ד** לתקן המאמרים המנגדים לכאורה בזה. ושם מתבאר מאמר פר' רומה מתפשט אתפשטות דטוב וכו'.
 
 
 ###### Pardes Rimmonim, Index 18:1
@@ -1330,7 +1330,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/20:1](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/20:1)
 
 
-**שער עשרים** יחסנו אותו בשם **שער השמות** מפני שבו יתבאר****שאר השמות שאינם נמחקים ומנין פרקיו שלשה עשר
+**שער עשרים** יחסנו אותו בשם **שער השמות** מפני שבו יתבאר שאר השמות שאינם נמחקים ומנין פרקיו שלשה עשר
  **פרק א** חלוף שבין שם בן ד' שבת"ת ושם בן ד' שהוא שם העצם ושם מתבאר ענין שמות בן ד' לכל ספיר' ושם א' לכלם ושמות שאינם נמחקים ושם מתבאר שש' אהיה בכת' ושם בן ד' בת"ת עם שמתעל' כתר על הת"ת ושם העתקנו דברי שערי אורה ובארנו דבריו והשגנו עליו
 
 
@@ -1646,7 +1646,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:7](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:7)
 
 
-**פרק ז** בערך אות זיין****
+**פרק ז** בערך אות זיין
 
 
 ###### Pardes Rimmonim, Index 23:8
@@ -1694,7 +1694,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:13](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/23:13)
 
 
-**פרק יג** בערך אות מם****
+**פרק יג** בערך אות מם
 
 
 ###### Pardes Rimmonim, Index 23:14
@@ -1831,7 +1831,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/24:8](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/24:8)
 
 
-**פרק ח**ביאור ז' מדורין שהן לכאורה שבעה היכלו' כמבואר בדברי הרשב"י ע"ה בפרשת תרומה
+**פרק ח** ביאור ז' מדורין שהן לכאורה שבעה היכלו' כמבואר בדברי הרשב"י ע"ה בפרשת תרומה
 
 
 ###### Pardes Rimmonim, Index 24:9
@@ -1944,7 +1944,7 @@ Chapter Five elucidates the Emanation of the first three qualities, as well as s
 [https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/25:7](https://torahapp.org/share/book/Pardes%20Rimmonim/s/Index/r/25:7)
 
 
-**פרק ז**בביאור ענין הקליפות שמקצת מאמרי הרשב"י ע"ה נראה שהם י' ומקצת מאמרים נראה שהם ג' ויש מקומות שנראה שהם ארבעה
+**פרק ז** בביאור ענין הקליפות שמקצת מאמרי הרשב"י ע"ה נראה שהם י' ומקצת מאמרים נראה שהם ג' ויש מקומות שנראה שהם ארבעה
 
 
 ###### Pardes Rimmonim, Index 26:1
@@ -11015,7 +11015,7 @@ footnotes:
 [https://torahapp.org/share/book/Pardes%20Rimmonim/r/12:6:9](https://torahapp.org/share/book/Pardes%20Rimmonim/r/12:6:9)
 
 
-**נתיב ל'**נקרא שכל תמידי וכו'. הכונה כי תנועת הגלגלים ומרוצתם הוא ע"י הנתיב הזה כי הוא הנותן כח וחיל להמניע אותם. והוא התנה עמהם להיותם משעובדים ליראי ה' ולחושבי שמו. וזהו ויאמר להם אלקים וגו' ורדו בדגת הים וכו', הכונה השליט אותו אפי' במלאכים הנאצלים מן הארץ העליונה כי הם המניעים הגלגלים:
+**נתיב ל'** נקרא שכל תמידי וכו'. הכונה כי תנועת הגלגלים ומרוצתם הוא ע"י הנתיב הזה כי הוא הנותן כח וחיל להמניע אותם. והוא התנה עמהם להיותם משעובדים ליראי ה' ולחושבי שמו. וזהו ויאמר להם אלקים וגו' ורדו בדגת הים וכו', הכונה השליט אותו אפי' במלאכים הנאצלים מן הארץ העליונה כי הם המניעים הגלגלים:
 
 
 ###### Pardes Rimmonim 12:6:10
@@ -13399,7 +13399,7 @@ And from where [is it known] to us that there is a descent with the sin-offering
 בפרק זה נבאר שאין נסירת חוה מאדם ענין המיעוט כי הנסירה היתה לטוב אל הזווג ואל ההולדה משא"כ המיעוט. ואין מקום לשאול כיון שכן, איך היה ההולדה קודם הנסירה או למה נבראו כך כדי שיצטרכו אל הנסירה. כי ענין זה נתבאר בזהר והעתקנוהו בשער מהות והנהגה בפי"ח. ושמא ידמה המעיין לנגד לזה מכח דברי הרשב"י בפ' אחרי (דע"ז ע"ב) וז"ל תאנא, אתעברת ה' עלאה ברחימותא בחביבותא דלא אתפרש מינה יו"ד לעלמין, אתעברת ואפיקת ו', לבתר קאים קמה וינקא ליה, ודא וא"ו כד נפקא בת זוגו נפקת עמיה. אתיא חסד אתער גביה ופריש לון ונפקו גזעין מתחות לעילא ואתפשטו ענפין ואסגיאו ואתעבידת ה"א תתאה. ואתרביאת בענפהא לעילא לעילא עד דאזדווגת באילנא עילאה ואתחברו ו' עם ה', מאן גרים לון, חסד הוא, חסד הוא ודאי דחבר לון כחדא. י' עם ה' עילאה לא תלייא חבורא דלהון בחסד, אלא במזלא תלייא חבורא דילהון וחביבותא דלהון דלא מתפרשין לעלמין. יו"ד אתקשר בה' ה' אתקשר בוא"ו ו' אתקשר בה' וה' אתקשר בכלא וכלא חד קשורא הוא וחד מלה. לא אתפרשו דא מן דא לעלמין עכ"ל.
 
 
-In this chapter we will explain that the sawing of Eve out of Adam is not the [same] subject as the diminution [of the moon], as the sawing was profitable for the coupling [of Adam and Eve] and for the procreation, which is not the case for the diminution. And there is no place [here] to ask when it is be thus: How was the procreation before the sawing? Or why they were created in such a way that they needed the sawing? Because this subject has been explained in the Zohar and we have copied it in the Gate of Whatness and Guidance in Chapter 18. But perhaps the investigator thinks to oppose this by force of the words of the Rashbi in Parashat Achrei [Mot, folio] 77b [= Zohar Achrei Mot 62], and this is what it says: bar“It was taught that the upper He was conceived with love and affection so that Yud was never separated from her [= He], she conceived and brought forth Wav, afterwards he [= Wav] stands before her [= He] and she suckles him, and this Wav, when he came forth, his consort [= He] came forth with him. Kindness/Chesed came, was aroused with him [= Wav] and [Chesed] separated them, and trunks came forth from below upwards, and branches were stretched out and spread out, and lower He was formed. And she [= lower He] grew with her branches further upwards until she was coupled with the upper tree, and Wav was fastened to He. Who caused this? That is Kindness/Chesed; verily it is Chesed who fastens them as one. Yud with upper He, their fastening does not depend on Chesed, but on the Mazzal their fastening and their love depend, [they] who are never separated. Yud is connected to He, He is connected to Wav, Wav is connected to He, and He is connected to everything, and everything is one connection and one word. They never separate from each other.” End of citation.
+In this chapter we will explain that the sawing of Eve out of Adam is not the [same] subject as the diminution [of the moon], as the sawing was profitable for the coupling [of Adam and Eve] and for the procreation, which is not the case for the diminution. And there is no place [here] to ask when it is be thus: How was the procreation before the sawing? Or why they were created in such a way that they needed the sawing? Because this subject has been explained in the Zohar and we have copied it in the Gate of Whatness and Guidance in Chapter 18. But perhaps the investigator thinks to oppose this by force of the words of the Rashbi in Parashat Achrei [Mot, folio] 77b [= Zohar Achrei Mot 62], and this is what it says: (bar)“It was taught that the upper He was conceived with love and affection so that Yud was never separated from her [= He], she conceived and brought forth Wav, afterwards he [= Wav] stands before her [= He] and she suckles him, and this Wav, when he came forth, his consort [= He] came forth with him. Kindness/Chesed came, was aroused with him [= Wav] and [Chesed] separated them, and trunks came forth from below upwards, and branches were stretched out and spread out, and lower He was formed. And she [= lower He] grew with her branches further upwards until she was coupled with the upper tree, and Wav was fastened to He. Who caused this? That is Kindness/Chesed; verily it is Chesed who fastens them as one. Yud with upper He, their fastening does not depend on Chesed, but on the Mazzal their fastening and their love depend, [they] who are never separated. Yud is connected to He, He is connected to Wav, Wav is connected to He, and He is connected to everything, and everything is one connection and one word. They never separate from each other.” End of citation.
 
 
 ###### Pardes Rimmonim 18:4:2
@@ -27871,7 +27871,7 @@ And see, R. Shimon [bar Jochai] started praising the Book of Concealment (ספר
 [https://torahapp.org/share/book/Pardes%20Rimmonim/r/29:3:5](https://torahapp.org/share/book/Pardes%20Rimmonim/r/29:3:5)
 
 
-**זקף קטן**הוא החסד והדין לבד. ועם היות שאין קו המיצוע ביניהם על כל זה גובר החסד על הגבורה. ונקרא קטן בערך שאין תגבורת החסד על הגבורה כערך שהכריע קו החס"ד את קו הדין לצד ימין אלא שהם זה על גב זה כדרך אצילותם חסד על גבורה:
+**זקף קטן** הוא החסד והדין לבד. ועם היות שאין קו המיצוע ביניהם על כל זה גובר החסד על הגבורה. ונקרא קטן בערך שאין תגבורת החסד על הגבורה כערך שהכריע קו החס"ד את קו הדין לצד ימין אלא שהם זה על גב זה כדרך אצילותם חסד על גבורה:
 
 
 ###### Pardes Rimmonim 29:3:6
@@ -27978,7 +27978,7 @@ And see, R. Shimon [bar Jochai] started praising the Book of Concealment (ספר
 [https://torahapp.org/share/book/Pardes%20Rimmonim/r/29:4:11](https://torahapp.org/share/book/Pardes%20Rimmonim/r/29:4:11)
 
 
-**מפיק בהא**בזה הטעם מתגלה סוד ה"י מן אלדים שהיא בבינה והיא בחכמה תתאה מלכות. כי שניהם נקראים אלהים כדפירשנו בשער השמות. והענין נתגלה בשם במלוי יודי"ן יו"ד ה"י וא"ו ה"י הרי שבבינה ושבמלכות באו ההי"ן על יודי"ן נקובי על דכורי והוא דין כמבואר בשער ממטה למעלה. והסוד העיקרי כי במלכות מציאות י' וכן הבינה. אמנם נבנו סוד בנין המכסה על היודין והיינו ה' שהיא סוד ג' ווי"ן שבהם מתלבשת היו"ד כדפירשנו בשער המציאות. ולכן העיקר בההי"ן הוא כזה ולכן כאשר באה הה"א לרמוז על שם הנקבה וכנוייה באה הה"א בסופה במפיק כזה להורות על הדין כמו שם אלהים שבו ה"י ולכן המפיק הוא יותר מן הדגש כדפי':
+**מפיק בהא** בזה הטעם מתגלה סוד ה"י מן אלדים שהיא בבינה והיא בחכמה תתאה מלכות. כי שניהם נקראים אלהים כדפירשנו בשער השמות. והענין נתגלה בשם במלוי יודי"ן יו"ד ה"י וא"ו ה"י הרי שבבינה ושבמלכות באו ההי"ן על יודי"ן נקובי על דכורי והוא דין כמבואר בשער ממטה למעלה. והסוד העיקרי כי במלכות מציאות י' וכן הבינה. אמנם נבנו סוד בנין המכסה על היודין והיינו ה' שהיא סוד ג' ווי"ן שבהם מתלבשת היו"ד כדפירשנו בשער המציאות. ולכן העיקר בההי"ן הוא כזה ולכן כאשר באה הה"א לרמוז על שם הנקבה וכנוייה באה הה"א בסופה במפיק כזה להורות על הדין כמו שם אלהים שבו ה"י ולכן המפיק הוא יותר מן הדגש כדפי':
 
 
 ###### Pardes Rimmonim 29:4:12
@@ -28075,7 +28075,7 @@ And see, R. Shimon [bar Jochai] started praising the Book of Concealment (ספר
 [https://torahapp.org/share/book/Pardes%20Rimmonim/r/30:1:4](https://torahapp.org/share/book/Pardes%20Rimmonim/r/30:1:4)
 
 
-**בצירוף.**תנן נספר יצירה שתי אבנים בונות שתי בתים שלש בונות ששה בתים ארבע בונות עשרים וארבעה בתים חמש בונות ק"ך בתים שש בונות שבע מאות ועשרים בתים שבע בונות חמשת אלפים וארבעים בתים מכאן ואילך צא וחשוב מה שאין הפה יכול לדבר ולא האזן יכולה לשמוע ע"כ. כבר בארנו בשער האותיות כי האותיות הם אבני מחצב הבינה שהם כחות נעלמות רוחניות ואבן אחת לא יבנה בית כלל אמנם שתי אבנים בונות שתי בתים כי בחבור שתי אותיות יתהוו שתי תיבות כל תיבה בית אחת. ופי' כי כאשר יתחברו שתי אותיות יחד יעשו שתי תיבות כזה א"ב ב"א כי יתגלגל התיבה מראשה לסופה ומסופה לראשה. וכאשר יתחברו ג' אבנים יחד יבנו מהם ששה בתים כזה אב"ג אג"ב, הרי שני בתים בראש כל א' אל"ף. בא"ג בג"א, הרי שני בתים בראש כל א' ב'. גא"ב גב"א, הרי שני בתים בראש כל א' ג', וכללם ששה בתים. וארבע בונות עשרים וארבעה בתים כיצד, אב"גד אבד"ג אגב"ד אגד"ב אדב"ג אדג"ב, הרי ששה בתים ותחלתם א'. באג"ד באד"ג בגא"ד בגד"א בדא"ג בדג"א, הרי ששה בתים ותחלתם ב'. גאב"ד גאד"ב גבא"ד גבד"א גדא"ב גדב"א, הרי ששה בתים ותחלתם ג'. דבג"א דג"אב דא"גב דבא"ג דאב"ג דג"בא, הרי ששה בתים ותחלתם ד'. עלו כללם עשרים וארבע. וכאשר נדקדק בצירופים הללו ונביט בהם ונחשוב בהם נמצאים מסודרים כי בכל א' מהד' חלקים יש צרוף הג' אבנים אשר קדמו וסוף העשרים וארבע הפך בכל ענייניו מהא' מהם. ונביט בסדרם ונמצאם כי כאשר יבא לידינו תיבה בת ארבע או חמש או שש צריך קודם שנעלה בדעתנו ששני האבנים האחרונים הם תיבה בלבד ונצרפם לבדם. המשל בזה שלמה. נעלה בדעתנו שהתיבה היא מ"ה בלבד ונצרף ממנו שני בתים מ"ה ה"ם (ואחר כך ה"ל ויעלה ל"ה ה"ל) (ואחר כך מ"ל ויעלה בידינו שנים שהם ל"ם מ"ל) ואח"כ נשים בראש כל א' מאלו התיבות האות השלישית ויהיה ששה תיבות לשלשה אותיות כיצד תיבה של ל"מ או מ"ל נשים בראש ה' ונעשה הל"ם או המ"ל וכן לכל ג' צירופים שעשינו. ועל דרך זה נוכל לצרף בנקל בלי טעות אפי' תיבה בת עשרה אותיות אם נשמור הסדר הזה שסדרנו. ועתה נסדר שלמה בד' אותיות וימצא כי הב' אותיות צירופים יחד והשלשה צירופם יחד. וזה סדרו ערוך בד' מערכות שש המערכת לבונה זכה. שלמה שלהם שמלה שמהל שהלמ שהמל, הרי ששה צרופים וצרופם ג' אותיות כי ש' בראש כלם. ועתה נשים ל' אות שנייה בראש ששה תיבות שניות כזה לשמה לשהם למשה למהש להשם להמש, הרי ששה צרופים וצרופם ג' אותיות כי ל' בראש כלם. ועתה נשים מ' אות שלישית מראש ששה תיבות שלישיות כזה משלה משהל מלשה מלהש מהשל מהלש, הרי ששה צרופים וצרופם ג' אותיות כי מ' בראש כלם. ועתה נשים ה' אות רביעית בראש ששה תיבות רביעיות כזה השלמ השמל הלשם הלמש המשל המלש, הרי ששה צרופים וצרופם ג' אותיות כי ה' בראש כלם. ועתה כאשר נתבונן בראשי תיבות של כל תיבות השניות העומדות בשורה נמצא ראשי תיבותם שלמה שלמה ששה פעמים ואין בהם נפתל ועקש. וכשנעמיק בצירופים האלה נמצאים כי כשהם שתי אבנים אינם בונות כי אם שתים אבל כשיעלה אל הג' יעשה ג' פעמים שתים הקודמים מטעם כי האבן הג' מגלגל השתים ובהתחלף הג' בג' אותיות פעם יגביר זאת ופעם יגביר חברתה ויעלה לראשי התיבות נמצא שני פעמים שלש שהם ששה, ועל דרך זה ארבעה יעשו ד' פעמים ששה שהם עשרים וארבע. וע"ד זה יעלה להיות כשהוא בן חמשה אותיות ה' פעמים כ"ד שמספרם מאה ועשרים בתים וששה אבנים בונים ששה פעמים מאה ועשרים שהם שבע מאות ועשרים, ושבעה אבנים בונים ז' פעמים שבע מאות ועשרים שהם חמשת אלפים וארבעים בתים. ומכאן ואילך ע"ד זה נחשוב עד מקום שאין מספר וחשבון לפי רוב האבנים יכפלו הבתים על אחת כמה וכמה כדפי'. ואחר שפי' בפרק זה צרוף התיבות הפשוטות ר"ל האותיות שאין בהם כפל נבאר צירוף התיבות הכפולות:
+**בצירוף.** תנן נספר יצירה שתי אבנים בונות שתי בתים שלש בונות ששה בתים ארבע בונות עשרים וארבעה בתים חמש בונות ק"ך בתים שש בונות שבע מאות ועשרים בתים שבע בונות חמשת אלפים וארבעים בתים מכאן ואילך צא וחשוב מה שאין הפה יכול לדבר ולא האזן יכולה לשמוע ע"כ. כבר בארנו בשער האותיות כי האותיות הם אבני מחצב הבינה שהם כחות נעלמות רוחניות ואבן אחת לא יבנה בית כלל אמנם שתי אבנים בונות שתי בתים כי בחבור שתי אותיות יתהוו שתי תיבות כל תיבה בית אחת. ופי' כי כאשר יתחברו שתי אותיות יחד יעשו שתי תיבות כזה א"ב ב"א כי יתגלגל התיבה מראשה לסופה ומסופה לראשה. וכאשר יתחברו ג' אבנים יחד יבנו מהם ששה בתים כזה אב"ג אג"ב, הרי שני בתים בראש כל א' אל"ף. בא"ג בג"א, הרי שני בתים בראש כל א' ב'. גא"ב גב"א, הרי שני בתים בראש כל א' ג', וכללם ששה בתים. וארבע בונות עשרים וארבעה בתים כיצד, אב"גד אבד"ג אגב"ד אגד"ב אדב"ג אדג"ב, הרי ששה בתים ותחלתם א'. באג"ד באד"ג בגא"ד בגד"א בדא"ג בדג"א, הרי ששה בתים ותחלתם ב'. גאב"ד גאד"ב גבא"ד גבד"א גדא"ב גדב"א, הרי ששה בתים ותחלתם ג'. דבג"א דג"אב דא"גב דבא"ג דאב"ג דג"בא, הרי ששה בתים ותחלתם ד'. עלו כללם עשרים וארבע. וכאשר נדקדק בצירופים הללו ונביט בהם ונחשוב בהם נמצאים מסודרים כי בכל א' מהד' חלקים יש צרוף הג' אבנים אשר קדמו וסוף העשרים וארבע הפך בכל ענייניו מהא' מהם. ונביט בסדרם ונמצאם כי כאשר יבא לידינו תיבה בת ארבע או חמש או שש צריך קודם שנעלה בדעתנו ששני האבנים האחרונים הם תיבה בלבד ונצרפם לבדם. המשל בזה שלמה. נעלה בדעתנו שהתיבה היא מ"ה בלבד ונצרף ממנו שני בתים מ"ה ה"ם (ואחר כך ה"ל ויעלה ל"ה ה"ל) (ואחר כך מ"ל ויעלה בידינו שנים שהם ל"ם מ"ל) ואח"כ נשים בראש כל א' מאלו התיבות האות השלישית ויהיה ששה תיבות לשלשה אותיות כיצד תיבה של ל"מ או מ"ל נשים בראש ה' ונעשה הל"ם או המ"ל וכן לכל ג' צירופים שעשינו. ועל דרך זה נוכל לצרף בנקל בלי טעות אפי' תיבה בת עשרה אותיות אם נשמור הסדר הזה שסדרנו. ועתה נסדר שלמה בד' אותיות וימצא כי הב' אותיות צירופים יחד והשלשה צירופם יחד. וזה סדרו ערוך בד' מערכות שש המערכת לבונה זכה. שלמה שלהם שמלה שמהל שהלמ שהמל, הרי ששה צרופים וצרופם ג' אותיות כי ש' בראש כלם. ועתה נשים ל' אות שנייה בראש ששה תיבות שניות כזה לשמה לשהם למשה למהש להשם להמש, הרי ששה צרופים וצרופם ג' אותיות כי ל' בראש כלם. ועתה נשים מ' אות שלישית מראש ששה תיבות שלישיות כזה משלה משהל מלשה מלהש מהשל מהלש, הרי ששה צרופים וצרופם ג' אותיות כי מ' בראש כלם. ועתה נשים ה' אות רביעית בראש ששה תיבות רביעיות כזה השלמ השמל הלשם הלמש המשל המלש, הרי ששה צרופים וצרופם ג' אותיות כי ה' בראש כלם. ועתה כאשר נתבונן בראשי תיבות של כל תיבות השניות העומדות בשורה נמצא ראשי תיבותם שלמה שלמה ששה פעמים ואין בהם נפתל ועקש. וכשנעמיק בצירופים האלה נמצאים כי כשהם שתי אבנים אינם בונות כי אם שתים אבל כשיעלה אל הג' יעשה ג' פעמים שתים הקודמים מטעם כי האבן הג' מגלגל השתים ובהתחלף הג' בג' אותיות פעם יגביר זאת ופעם יגביר חברתה ויעלה לראשי התיבות נמצא שני פעמים שלש שהם ששה, ועל דרך זה ארבעה יעשו ד' פעמים ששה שהם עשרים וארבע. וע"ד זה יעלה להיות כשהוא בן חמשה אותיות ה' פעמים כ"ד שמספרם מאה ועשרים בתים וששה אבנים בונים ששה פעמים מאה ועשרים שהם שבע מאות ועשרים, ושבעה אבנים בונים ז' פעמים שבע מאות ועשרים שהם חמשת אלפים וארבעים בתים. ומכאן ואילך ע"ד זה נחשוב עד מקום שאין מספר וחשבון לפי רוב האבנים יכפלו הבתים על אחת כמה וכמה כדפי'. ואחר שפי' בפרק זה צרוף התיבות הפשוטות ר"ל האותיות שאין בהם כפל נבאר צירוף התיבות הכפולות:
 
 
 

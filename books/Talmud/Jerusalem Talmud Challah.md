@@ -766,7 +766,7 @@ footnotes:
 Bismarcks are *tracta*¹⁶². Honey cakes μελίγαλα¹⁶³. Ὲσχαρίτης are bake-meats¹⁶⁴ of the market, pancakes dumplings in water.
 
 footnotes:
-¹⁶² Latin tractum, tracta, Greek τρακτόν, τό, “long piece of dough drawn out in making pastry” (Liddell  Scott). Mentioned in Apicius (De re coquinaria, Ed. M. E. Milham, Leipzig 1969) Bk. IV iii as used in serving fish, Bk. Vil using “three small tracta balls” for pultes tractogalatae.
+¹⁶² Latin tractum, tracta, Greek τρακτόν, τό, “long piece of dough drawn out in making pastry” (Liddell & Scott). Mentioned in Apicius (De re coquinaria, Ed. M. E. Milham, Leipzig 1969) Bk. IV iii as used in serving fish, Bk. Vil using “three small tracta balls” for pultes tractogalatae.
 ¹⁶³ “Honey-milk” baked goods.
 ¹⁶⁴ The root of חליטה seems to be Arabic ח̇לט “to mix”, from which Arabic מַח̇לוּטָא “baked from a mixture of lentils, peas, and farina.” The Babli, Pesaḥim37a, defines חַלַּת מַסְרֵת as “non-commercial חָלוּט”; a better opposite to “commercial חלוּט” of the Yerushalmi. The Babli, Pesaḥim 37b, also defines חלוּט as “dough cooked by pouring boiling water over it” in contrast to מעיסה “dumpling” made by dropping lumps of dough into boiling water but the Yerushalmi (Halakhah 7) switches the meanings of both terms.
 
@@ -850,7 +850,7 @@ The House of Shammai free parboiled dough but the House of Hillel obligate it. T
 
 footnotes:
 ¹⁷⁶ According to Maimonides, only if baked in the sun.
-¹⁷⁷ A word of unknown etymology, cf. Note 182. {Perhaps cf. Latin clibanicius (viz., panis) “bread baked in a clibanus, an earthen or iron vessel for baking bread; oven, furnace” (Lewis  Short) (E. G.).}
+¹⁷⁷ A word of unknown etymology, cf. Note 182. {Perhaps cf. Latin clibanicius (viz., panis) “bread baked in a clibanus, an earthen or iron vessel for baking bread; oven, furnace” (Lewis & Short) (E. G.).}
 ¹⁸⁵ In both cases, the dough will be baked in the end. In the Babli, Pesaḥim 37b, the definition of מעיסה and חליטה are switched; the Babli essentially follows the Yerushalmi here. The disagreement of the Houses of Hillel and Shammai is also quoted in Mishnah Idiut 5:2.
 ¹⁸⁶ Lev. 7:12.
 ¹⁸⁷ Num. 6:15.
@@ -868,7 +868,7 @@ footnotes:
 **HALAKHAH:** A woman asked Rebbi Mana: Since I want to make *iṭry*¹⁷⁸ in my kneading-trough, may I take from it so that it should be free from *ḥallah*¹⁷⁹? He said to her, why not? He went to ask his father¹⁸⁰. He said to him, it is forbidden; maybe she would change her mind to use it¹⁸¹ as bread dough.
 
 footnotes:
-¹⁷⁸ Cf. Greek ἴτριον “a kind of cake;” in later usage, any cake (L.S.). In Modern Hebrew, איטריות are “noodles”; cf. Arabic اطرية “vermicelli”.
+¹⁷⁸ Cf. Greek ἴτριον “a kind of cake;” in later usage, any cake (L.&S.). In Modern Hebrew, איטריות are “noodles”; cf. Arabic اطرية “vermicelli”.
 ¹⁷⁹ While the total dough in the trough is more than the minimum for ḥallah, the dough taken to make bread will be less than the minimum. This should be exempt from ḥallah.
 ¹⁸⁰ R. Jonah.
 ¹⁸¹ More than the minimum for ḥallah.
@@ -2305,7 +2305,7 @@ footnotes:
 What is the same kind? Wheat combines¹⁸ with nothing but spelt. Barley combines with everything except wheat. Rebbi Joḥanan ben Nuri said, the remaining kinds all combine with one another.
 
 footnotes:
-¹ They separately made bread dough and now are baking it together in the same oven. Separately, the doughs are exempt but both together are obligated since 2  5/4.
+¹ They separately made bread dough and now are baking it together in the same oven. Separately, the doughs are exempt but both together are obligated since 2 > 5/4.
 ² If the doughs touch or are on the same baking sheet.
 ³ This is defined in Mishnah 4:2.
 ¹⁸ Cf. Chapter 1, Notes 40 ff.
@@ -2338,7 +2338,7 @@ footnotes:
 יֵשׁ דְּבָרִים שֶׁהֵן חִיבּוּר בַּחַלָּה וְאֵינָן חִיבּוּר בִּטְבוּל יוֹם. חִיבּוּר בִּטְבוּל יוֹם וְאֵינָן חִיבּוּר בְּחַלָּה. חִיבּוּר בְּחַלָּה דְּתַנִּינָן בִּזְמָן שֶׁהֵן שֶׁלְאִשָּׁה אַחַת מִין בְּמִינוֹ חַיָיב וּשְׁלֹא בְמִינוֹ פָּטוּר. וְאֵין חִיבּוּר בִּטְבוּל יוֹם דְּתַנִּינָן תַּמָּן הַמְּכַנִּיס חַלּוֹת עַל מְנָת לְהַפְרִישׁ וְנָשְׁכוּ בֵּית שַׁמַּי אוֹמְרִים חִיבּוּר בִּטְבוּל יוֹם. וּבֵית הִלֵּל אוֹמְרִים אֵינָן חִיבּוּר. בִּטְבוּל יוֹם דְּתַנִּינָן תַּמָּן בָּשָׂר הַקֹּדֶּשׁ שֶׁקָּרַם עָלָיו הַקּוּפָה. הָא שְׁאָר כָּל הַקּוּפָה חִיבּוּר וְאֵין סוֹפוֹ לְחֹתְכוֹ. וְאֵינָן חִיבּוּר בְּחַלָּה דְּאָמַר רִבִּי יוֹחָנָן הָעוֹשֶׂה עִיסָּה עַל מְנָת לְחַלְּקָהּ בָּצֵק פְטוּרָה מִן הַחַלָּה.
 
 
-Certain situations are connections for *ḥallah* but not for a *ṭevul yom*¹², [others] for a *ṭevul* *yom* but not for *ḥallah*. A connection for *ḥallah* as we have stated: “But if they belong to the same woman the same kind are obligated, different kinds are exempt.” They are not obligated for a *ṭevul* *yom* as we have stated there¹³: “If somebody collects pieces of *ḥallah* in order to separate them again, the House of Shammai say it is a connection for a *ṭevul* *yom*, but the House of Hillel say it is no connection for a *ṭevul yom*.” We also stated there¹⁴: “Sanctified meat on which the sediment¹⁵ congealed.” Therefore, in all other cases congealed sediment is a connection¹⁶ even if at the end one will remove it. But one is not obligated for *ḥallah*; as Rebbi Joḥanan said¹⁷, if somebody makes dough in order to distribute it, the dough is exempt from *ḥallah*.
+Certain situations are connections for *ḥallah* but not for a *ṭevul yom*¹², [others] for a *ṭevul yom* but not for *ḥallah*. A connection for *ḥallah* as we have stated: “But if they belong to the same woman the same kind are obligated, different kinds are exempt.” They are not obligated for a *ṭevul yom* as we have stated there¹³: “If somebody collects pieces of *ḥallah* in order to separate them again, the House of Shammai say it is a connection for a *ṭevul yom*, but the House of Hillel say it is no connection for a *ṭevul yom*.” We also stated there¹⁴: “Sanctified meat on which the sediment¹⁵ congealed.” Therefore, in all other cases congealed sediment is a connection¹⁶ even if at the end one will remove it. But one is not obligated for *ḥallah*; as Rebbi Joḥanan said¹⁷, if somebody makes dough in order to distribute it, the dough is exempt from *ḥallah*.
 
 footnotes:
 ¹² The touch of a ṭevul yom makes heave (including ḥallah) unusable and sacrifices impure (Demay 6:6, Notes 138,140). But since the ṭevul yom has been purified, only his immediate touch is damaging, not the touch by an intermediary object. Therefore, if the ṭevul yom touches a loaf of ḥallah, he makes the ḥallah inedible, including everything connected with it. It is now stated that the rules of connection regarding the obligation of ḥallah are not identical with the rules governing an eventual disqualification of the ḥallah taken.
@@ -2589,7 +2589,7 @@ footnotes:
 
 
 **MISHNAH:** Jews were sharecroppers for Gentiles in Syria⁶¹; Rebbi Eliezer obligates their produce for tithes and the Sabbatical but Rabban Gamliel exempts them. Rabban Gamliel says there are two *ḥallot* in Syria⁶² but Rebbi Eliezer says one *ḥallah*⁶³. They took the leniency of Rabban Gamliel and the leniency of Rebbi Eliezer but then returned to follow Rabban Gamliel in both cases.
-Rabban Gamliel says: There are three domains for *ḥallah*⁸⁵. The Land of Israel⁸⁶ up to Akhzib, one *ḥallah*. From Akhzib to the Euphrates or Amanus⁸⁷, two *ḥallot*, one for the fire and one for the Cohen. The one for the fire has a measure⁸⁸, the one for the Cohen has no measure⁸⁹. From Euphrates or Amanus inside⁹⁰, two *ḥallot*, one for the fire and one for the Cohen. The one for the fire has no measure⁹¹, the one for the Cohen has a measure but a *ṭevul* *yom* may eat it⁹². Rebbi Yose says one does not need immersion⁹³.
+Rabban Gamliel says: There are three domains for *ḥallah*⁸⁵. The Land of Israel⁸⁶ up to Akhzib, one *ḥallah*. From Akhzib to the Euphrates or Amanus⁸⁷, two *ḥallot*, one for the fire and one for the Cohen. The one for the fire has a measure⁸⁸, the one for the Cohen has no measure⁸⁹. From Euphrates or Amanus inside⁹⁰, two *ḥallot*, one for the fire and one for the Cohen. The one for the fire has no measure⁹¹, the one for the Cohen has a measure but a *ṭevul yom* may eat it⁹². Rebbi Yose says one does not need immersion⁹³.
 But it⁹⁴ is forbidden to people suffering from genital flux⁹⁵, and to women during menstruation⁹⁶ or after childbirth⁹⁷. It may be eaten at one table with a layman and may be given to any Cohen⁹⁸.
 The following may be given to any Cohen¹²²: *ḥērem*-dedications¹²³, firstlings¹²⁴, the redemption money for a [firstborn] son¹²⁵, the redemption value of a firstling donkey¹²⁶, foreleg, jawbone, and first stomach¹²⁷, the first shearing¹²⁸, oil to burn¹²⁹, Temple sacrifices, and First Fruits¹³⁰. Rebbi Jehudah forbids First Fruits¹³¹. Heave vetch¹³² Rebbi Aqiba permits but the Sages forbid.
 

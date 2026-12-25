@@ -76,7 +76,7 @@ Qenan, Mahalal᾽el, Yered,
 [https://torahapp.org/share/book/I%20Chronicles/r/1:4](https://torahapp.org/share/book/I%20Chronicles/r/1:4)
 
 
-נֹ֥חַ שֵׁ֖ם חָ֥ם וָיָֽפֶת׃{ס}
+נֹ֥חַ שֵׁ֖ם חָ֥ם וָיָֽפֶת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -92,7 +92,7 @@ Noaĥ, Shem, Ḥam, and Yefet.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:5](https://torahapp.org/share/book/I%20Chronicles/r/1:5)
 
 
-בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס׃{ס}
+בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -108,7 +108,7 @@ The sons of Yefet; Gomer, and Magog, and Maday, and Yavan, and Tuval, and Meshek
 [https://torahapp.org/share/book/I%20Chronicles/r/1:6](https://torahapp.org/share/book/I%20Chronicles/r/1:6)
 
 
-וּבְנֵ֖י גֹּ֑מֶר אַשְׁכְּנַ֥ז וְדִיפַ֖ת וְתוֹגַרְמָֽה׃{ס}
+וּבְנֵ֖י גֹּ֑מֶר אַשְׁכְּנַ֥ז וְדִיפַ֖ת וְתוֹגַרְמָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -124,7 +124,7 @@ And the sons of Gomer: Ashkenaz, Difath, and Togarmah.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:7](https://torahapp.org/share/book/I%20Chronicles/r/1:7)
 
 
-וּבְנֵ֥י יָוָ֖ן אֱלִישָׁ֣ה וְתַרְשִׁ֑ישָׁה כִּתִּ֖ים וְרוֹדָנִֽים׃{ס}
+וּבְנֵ֥י יָוָ֖ן אֱלִישָׁ֣ה וְתַרְשִׁ֑ישָׁה כִּתִּ֖ים וְרוֹדָנִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -156,7 +156,7 @@ The sons of Cham: Kush, Mitzrayim, Put, and Canaan.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:9](https://torahapp.org/share/book/I%20Chronicles/r/1:9)
 
 
-וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַֽחֲוִילָ֔ה וְסַבְתָּ֥א וְרַעְמָ֖א וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖א שְׁבָ֥א וּדְדָֽן׃{ס}
+וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַֽחֲוִילָ֔ה וְסַבְתָּ֥א וְרַעְמָ֖א וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖א שְׁבָ֥א וּדְדָֽן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -172,7 +172,7 @@ And the sons of Kush: Seva, Chavilah, Savtah, Ra'amah, and Savtecha. And the son
 [https://torahapp.org/share/book/I%20Chronicles/r/1:10](https://torahapp.org/share/book/I%20Chronicles/r/1:10)
 
 
-וְכ֖וּשׁ יָלַ֣ד אֶת־נִמְר֑וֹד ה֣וּא הֵחֵ֔ל לִֽהְי֥וֹת גִּבּ֖וֹר בָּאָֽרֶץ׃{ס}
+וְכ֖וּשׁ יָלַ֣ד אֶת־נִמְר֑וֹד ה֣וּא הֵחֵ֔ל לִֽהְי֥וֹת גִּבּ֖וֹר בָּאָֽרֶץ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -204,7 +204,7 @@ And Mitzrayim begot Ludim and Anamim and Lehavim and Naftuchim.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:12](https://torahapp.org/share/book/I%20Chronicles/r/1:12)
 
 
-וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃{ס}
+וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -268,7 +268,7 @@ And the Chivi and the Arki and the Sini.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:16](https://torahapp.org/share/book/I%20Chronicles/r/1:16)
 
 
-וְאֶת־הָאַרְוָדִ֥י וְאֶת־הַצְּמָרִ֖י וְאֶת־הַחֲמָתִֽי׃{ס}
+וְאֶת־הָאַרְוָדִ֥י וְאֶת־הַצְּמָרִ֖י וְאֶת־הַחֲמָתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -284,7 +284,7 @@ And the Arvadi and the Tzemari and the Chamathi.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:17](https://torahapp.org/share/book/I%20Chronicles/r/1:17)
 
 
-בְּנֵ֣י שֵׁ֔ם עֵילָ֣ם וְאַשּׁ֔וּר וְאַרְפַּכְשַׁ֖ד וְל֣וּד וַאֲרָ֑ם וְע֥וּץ וְח֖וּל וְגֶ֥תֶר וָמֶֽשֶׁךְ׃{ס}
+בְּנֵ֣י שֵׁ֔ם עֵילָ֣ם וְאַשּׁ֔וּר וְאַרְפַּכְשַׁ֖ד וְל֣וּד וַאֲרָ֑ם וְע֥וּץ וְח֖וּל וְגֶ֥תֶר וָמֶֽשֶׁךְ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -380,7 +380,7 @@ And Eival and Avimael and Sheva.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:23](https://torahapp.org/share/book/I%20Chronicles/r/1:23)
 
 
-וְאֶת־אוֹפִ֥יר וְאֶת־חֲוִילָ֖ה וְאֶת־יוֹבָ֑ב כׇּל־אֵ֖לֶּה בְּנֵ֥י יׇקְטָֽן׃{ס}
+וְאֶת־אוֹפִ֥יר וְאֶת־חֲוִילָ֖ה וְאֶת־יוֹבָ֑ב כׇּל־אֵ֖לֶּה בְּנֵ֥י יׇקְטָֽן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -396,7 +396,7 @@ And Ofir and Chavilah and Yovav — all these are the sons of Yaktan.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:24](https://torahapp.org/share/book/I%20Chronicles/r/1:24)
 
 
-שֵׁ֥ם׀אַרְפַּכְשַׁ֖ד שָֽׁלַח׃
+שֵׁ֥ם ׀ אַרְפַּכְשַׁ֖ד שָֽׁלַח׃
 
 
 **The Koren Jerusalem Bible:**
@@ -444,7 +444,7 @@ Serug, Nachor, Tarach,
 [https://torahapp.org/share/book/I%20Chronicles/r/1:27](https://torahapp.org/share/book/I%20Chronicles/r/1:27)
 
 
-אַבְרָ֖ם ה֥וּא אַבְרָהָֽם׃{ס}
+אַבְרָ֖ם ה֥וּא אַבְרָהָֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -460,7 +460,7 @@ Avram — this is Abraham.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:28](https://torahapp.org/share/book/I%20Chronicles/r/1:28)
 
 
-בְּנֵי֙ אַבְרָהָ֔ם יִצְחָ֖ק וְיִשְׁמָעֵֽאל׃{ס}
+בְּנֵי֙ אַבְרָהָ֔ם יִצְחָ֖ק וְיִשְׁמָעֵֽאל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -508,7 +508,7 @@ Mishma and Duma and Massa, Chadad and Tema,
 [https://torahapp.org/share/book/I%20Chronicles/r/1:31](https://torahapp.org/share/book/I%20Chronicles/r/1:31)
 
 
-יְט֥וּר נָפִ֖ישׁ וָקֵ֑דְמָה אֵ֥לֶּה הֵ֖ם בְּנֵ֥י יִשְׁמָעֵֽאל׃{ס}
+יְט֥וּר נָפִ֖ישׁ וָקֵ֑דְמָה אֵ֥לֶּה הֵ֖ם בְּנֵ֥י יִשְׁמָעֵֽאל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -524,7 +524,7 @@ Yetur, Nafish and Kedman — these are the sons of Ishmael.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:32](https://torahapp.org/share/book/I%20Chronicles/r/1:32)
 
 
-וּבְנֵ֨י קְטוּרָ֜ה פִּילֶ֣גֶשׁ אַבְרָהָ֗ם יָלְדָ֞ה אֶת־זִמְרָ֧ן וְיׇקְשָׁ֛ן וּמְדָ֥ן וּמִדְיָ֖ן וְיִשְׁבָּ֣ק וְשׁ֑וּחַ וּבְנֵ֥י יׇקְשָׁ֖ן שְׁבָ֥א וּדְדָֽן׃{ס}
+וּבְנֵ֨י קְטוּרָ֜ה פִּילֶ֣גֶשׁ אַבְרָהָ֗ם יָלְדָ֞ה אֶת־זִמְרָ֧ן וְיׇקְשָׁ֛ן וּמְדָ֥ן וּמִדְיָ֖ן וְיִשְׁבָּ֣ק וְשׁ֑וּחַ וּבְנֵ֥י יׇקְשָׁ֖ן שְׁבָ֥א וּדְדָֽן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -540,7 +540,7 @@ And the sons of Keturah, the concubine of Abraham: She bore Zimran and Yakshan a
 [https://torahapp.org/share/book/I%20Chronicles/r/1:33](https://torahapp.org/share/book/I%20Chronicles/r/1:33)
 
 
-וּבְנֵ֣י מִדְיָ֗ן עֵיפָ֤ה וָעֵ֙פֶר֙ וַחֲנ֔וֹךְ וַאֲבִידָ֖ע וְאֶלְדָּעָ֑ה כׇּל־אֵ֖לֶּה בְּנֵ֥י קְטוּרָֽה׃{ס}
+וּבְנֵ֣י מִדְיָ֗ן עֵיפָ֤ה וָעֵ֙פֶר֙ וַחֲנ֔וֹךְ וַאֲבִידָ֖ע וְאֶלְדָּעָ֑ה כׇּל־אֵ֖לֶּה בְּנֵ֥י קְטוּרָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -556,7 +556,7 @@ And the sons of Midyan: Eifah and Efer and Chanoch and Avida and Elda'ah — all
 [https://torahapp.org/share/book/I%20Chronicles/r/1:34](https://torahapp.org/share/book/I%20Chronicles/r/1:34)
 
 
-וַיּ֥וֹלֶד אַבְרָהָ֖ם אֶת־יִצְחָ֑ק בְּנֵ֣י יִצְחָ֔ק עֵשָׂ֖ו וְיִשְׂרָאֵֽל׃{ס}
+וַיּ֥וֹלֶד אַבְרָהָ֖ם אֶת־יִצְחָ֑ק בְּנֵ֣י יִצְחָ֔ק עֵשָׂ֖ו וְיִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -572,7 +572,7 @@ And Abraham begot Isaac. The sons of Isaac: Esav and Israel.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:35](https://torahapp.org/share/book/I%20Chronicles/r/1:35)
 
 
-בְּנֵ֖י עֵשָׂ֑ו אֱלִיפַ֛ז רְעוּאֵ֥ל וִיע֖וּשׁ וְיַעְלָ֥ם וְקֹֽרַח׃{ס}
+בְּנֵ֖י עֵשָׂ֑ו אֱלִיפַ֛ז רְעוּאֵ֥ל וִיע֖וּשׁ וְיַעְלָ֥ם וְקֹֽרַח׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -588,7 +588,7 @@ The sons of Esav: Elifaz and Reuel and Yeush and Ya'alam and Orach.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:36](https://torahapp.org/share/book/I%20Chronicles/r/1:36)
 
 
-בְּנֵ֖י אֱלִיפָ֑ז תֵּימָ֤ן וְאוֹמָר֙ צְפִ֣י וְגַעְתָּ֔ם קְנַ֖ז וְתִמְנָ֥ע וַעֲמָלֵֽק׃{ס}
+בְּנֵ֖י אֱלִיפָ֑ז תֵּימָ֤ן וְאוֹמָר֙ צְפִ֣י וְגַעְתָּ֔ם קְנַ֖ז וְתִמְנָ֥ע וַעֲמָלֵֽק׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -604,7 +604,7 @@ The sons of Elifaz: Teman and Omar and Tzefi and Ga'atam, Kenaz, Timna and Amale
 [https://torahapp.org/share/book/I%20Chronicles/r/1:37](https://torahapp.org/share/book/I%20Chronicles/r/1:37)
 
 
-בְּנֵ֖י רְעוּאֵ֑ל נַ֥חַת זֶ֖רַח שַׁמָּ֥ה וּמִזָּֽה׃{ס}
+בְּנֵ֖י רְעוּאֵ֑ל נַ֥חַת זֶ֖רַח שַׁמָּ֥ה וּמִזָּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -620,7 +620,7 @@ The sons of Reuel: Nachath and Zerach, Shammah and Mizzah.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:38](https://torahapp.org/share/book/I%20Chronicles/r/1:38)
 
 
-וּבְנֵ֣י שֵׂעִ֔יר לוֹטָ֥ן וְשׁוֹבָ֖ל וְצִבְע֣וֹן וַעֲנָ֑ה וְדִישֹׁ֥ן וְאֵ֖צֶר וְדִישָֽׁן׃{ס}
+וּבְנֵ֣י שֵׂעִ֔יר לוֹטָ֥ן וְשׁוֹבָ֖ל וְצִבְע֣וֹן וַעֲנָ֑ה וְדִישֹׁ֥ן וְאֵ֖צֶר וְדִישָֽׁן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -636,7 +636,7 @@ And the sons of Seir [see Genesis 36:20]: Lotan and Shoval and Tzivon and Anah a
 [https://torahapp.org/share/book/I%20Chronicles/r/1:39](https://torahapp.org/share/book/I%20Chronicles/r/1:39)
 
 
-וּבְנֵ֥י לוֹטָ֖ן חֹרִ֣י וְהוֹמָ֑ם וַאֲח֥וֹת לוֹטָ֖ן תִּמְנָֽע׃{ס}
+וּבְנֵ֥י לוֹטָ֖ן חֹרִ֣י וְהוֹמָ֑ם וַאֲח֥וֹת לוֹטָ֖ן תִּמְנָֽע׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -652,7 +652,7 @@ And the sons of Lotan: Chori and Homan. And the sister of Lotan [(by his mother,
 [https://torahapp.org/share/book/I%20Chronicles/r/1:40](https://torahapp.org/share/book/I%20Chronicles/r/1:40)
 
 
-בְּנֵ֣י שׁוֹבָ֔ל עַלְיָ֧ן וּמָנַ֛חַת וְעֵיבָ֖ל שְׁפִ֣י וְאוֹנָ֑ם וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה׃{ס}
+בְּנֵ֣י שׁוֹבָ֔ל עַלְיָ֧ן וּמָנַ֛חַת וְעֵיבָ֖ל שְׁפִ֣י וְאוֹנָ֑ם וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -684,7 +684,7 @@ The sons of Anah: Dishon. And the sons of Dishon: Chamran and Eshban and Yithran
 [https://torahapp.org/share/book/I%20Chronicles/r/1:42](https://torahapp.org/share/book/I%20Chronicles/r/1:42)
 
 
-בְּֽנֵי־אֵ֔צֶר בִּלְהָ֥ן וְזַעֲוָ֖ן יַעֲקָ֑ן בְּנֵ֥י דִישׁ֖וֹן ע֥וּץ וַאֲרָֽן׃{פ}
+בְּֽנֵי־אֵ֔צֶר בִּלְהָ֥ן וְזַעֲוָ֖ן יַעֲקָ֑ן בְּנֵ֥י דִישׁ֖וֹן ע֥וּץ וַאֲרָֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -828,7 +828,7 @@ And Bal Chanan died, and there reigned in his stead Haddad. And the name of his 
 [https://torahapp.org/share/book/I%20Chronicles/r/1:51](https://torahapp.org/share/book/I%20Chronicles/r/1:51)
 
 
-וַיָּ֖מׇת הֲדָ֑ד{פ}
+וַיָּ֖מׇת הֲדָ֑ד {פ}
 וַיִּֽהְיוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אַלּ֥וּף תִּמְנָ֛ע אַלּ֥וּף (עליה) [עַֽלְוָ֖ה] אַלּ֥וּף יְתֵֽת׃
 
 
@@ -877,7 +877,7 @@ the chief of Kenaz, the chief of Teman, the chief of Mivtzar.
 [https://torahapp.org/share/book/I%20Chronicles/r/1:54](https://torahapp.org/share/book/I%20Chronicles/r/1:54)
 
 
-אַלּ֥וּף מַגְדִּיאֵ֖ל אַלּ֣וּף עִירָ֑ם אֵ֖לֶּה אַלּוּפֵ֥י אֱדֽוֹם׃{פ}
+אַלּ֥וּף מַגְדִּיאֵ֖ל אַלּ֣וּף עִירָ֑ם אֵ֖לֶּה אַלּוּפֵ֥י אֱדֽוֹם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -912,7 +912,7 @@ These are the sons of Israel: Reuven, Shimon, Levi and Judah, Issachar and Zevul
 [https://torahapp.org/share/book/I%20Chronicles/r/2:2](https://torahapp.org/share/book/I%20Chronicles/r/2:2)
 
 
-דָּ֚ן יוֹסֵ֣ף וּבִנְיָמִ֔ן נַפְתָּלִ֖י גָּ֥ד וְאָשֵֽׁר׃{פ}
+דָּ֚ן יוֹסֵ֣ף וּבִנְיָמִ֔ן נַפְתָּלִ֖י גָּ֥ד וְאָשֵֽׁר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -928,7 +928,7 @@ Dan, Joseph, and Benjamin, Naftali, Gad, and Asher.
 [https://torahapp.org/share/book/I%20Chronicles/r/2:3](https://torahapp.org/share/book/I%20Chronicles/r/2:3)
 
 
-בְּנֵ֣י יְהוּדָ֗ה עֵ֤ר וְאוֹנָן֙ וְשֵׁלָ֔ה שְׁלוֹשָׁה֙ נ֣וֹלַד ל֔וֹ מִבַּת־שׁ֖וּעַ הַֽכְּנַעֲנִ֑ית וַיְהִ֞י עֵ֣ר**׀** בְּכ֣וֹר יְהוּדָ֗ה רַ֛ע בְּעֵינֵ֥י יְהֹוָ֖ה וַיְמִיתֵֽהוּ׃{ס}
+בְּנֵ֣י יְהוּדָ֗ה עֵ֤ר וְאוֹנָן֙ וְשֵׁלָ֔ה שְׁלוֹשָׁה֙ נ֣וֹלַד ל֔וֹ מִבַּת־שׁ֖וּעַ הַֽכְּנַעֲנִ֑ית וַיְהִ֞י עֵ֣ר **׀** בְּכ֣וֹר יְהוּדָ֗ה רַ֛ע בְּעֵינֵ֥י יְהֹוָ֖ה וַיְמִיתֵֽהוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -944,7 +944,7 @@ The sons of Judah: Er and Onan and Shelah. Three were born to him of the daughte
 [https://torahapp.org/share/book/I%20Chronicles/r/2:4](https://torahapp.org/share/book/I%20Chronicles/r/2:4)
 
 
-וְתָמָר֙ כַּלָּת֔וֹ יָ֥לְדָה לּ֖וֹ אֶת־פֶּ֣רֶץ וְאֶת־זָ֑רַח כׇּל־בְּנֵ֥י יְהוּדָ֖ה חֲמִשָּֽׁה׃{ס}
+וְתָמָר֙ כַּלָּת֔וֹ יָ֥לְדָה לּ֖וֹ אֶת־פֶּ֣רֶץ וְאֶת־זָ֑רַח כׇּל־בְּנֵ֥י יְהוּדָ֖ה חֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -960,7 +960,7 @@ And Tamar, his daughter-in-law, bore to him Peretz and Zarach. All the sons of J
 [https://torahapp.org/share/book/I%20Chronicles/r/2:5](https://torahapp.org/share/book/I%20Chronicles/r/2:5)
 
 
-בְּנֵי־פֶ֖רֶץ חֶצְר֥וֹן וְחָמֽוּל׃{ס}
+בְּנֵי־פֶ֖רֶץ חֶצְר֥וֹן וְחָמֽוּל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -976,7 +976,7 @@ The sons of Peretz: Chetzron and Chamul.
 [https://torahapp.org/share/book/I%20Chronicles/r/2:6](https://torahapp.org/share/book/I%20Chronicles/r/2:6)
 
 
-וּבְנֵ֣י זֶ֗רַח זִ֠מְרִ֠י וְאֵיתָ֧ן וְהֵימָ֛ן וְכַלְכֹּ֥ל וָדָ֖רַע כֻּלָּ֥ם חֲמִשָּֽׁה׃{ס}
+וּבְנֵ֣י זֶ֗רַח זִ֠מְרִ֠י וְאֵיתָ֧ן וְהֵימָ֛ן וְכַלְכֹּ֥ל וָדָ֖רַע כֻּלָּ֥ם חֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -992,7 +992,7 @@ And the sons of Zerach: Zimri and Eithan and Heiman and Chalkol and Dara, five i
 [https://torahapp.org/share/book/I%20Chronicles/r/2:7](https://torahapp.org/share/book/I%20Chronicles/r/2:7)
 
 
-וּבְנֵ֖י כַּרְמִ֑י עָכָר֙ עוֹכֵ֣ר יִשְׂרָאֵ֔ל אֲשֶׁ֥ר מָעַ֖ל בַּחֵֽרֶם׃{ס}
+וּבְנֵ֖י כַּרְמִ֑י עָכָר֙ עוֹכֵ֣ר יִשְׂרָאֵ֔ל אֲשֶׁ֥ר מָעַ֖ל בַּחֵֽרֶם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1008,7 +1008,7 @@ And the sons of Karmi [(the son of Zimri)]: Achar, the sullier of Israel, who wa
 [https://torahapp.org/share/book/I%20Chronicles/r/2:8](https://torahapp.org/share/book/I%20Chronicles/r/2:8)
 
 
-וּבְנֵ֥י אֵיתָ֖ן עֲזַרְיָֽה׃{ס}
+וּבְנֵ֥י אֵיתָ֖ן עֲזַרְיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1200,7 +1200,7 @@ And Azuvah died, and Calev took Ephrath for himself, and she bore Chur to him.
 [https://torahapp.org/share/book/I%20Chronicles/r/2:20](https://torahapp.org/share/book/I%20Chronicles/r/2:20)
 
 
-וְחוּר֙ הוֹלִ֣יד אֶת־אוּרִ֔י וְאוּרִ֖י הוֹלִ֥יד אֶת־בְּצַלְאֵֽל׃{ס}
+וְחוּר֙ הוֹלִ֣יד אֶת־אוּרִ֔י וְאוּרִ֖י הוֹלִ֥יד אֶת־בְּצַלְאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1232,7 +1232,7 @@ And afterwards, Chetzron came to the daughter of Machir, the father of Gilead, a
 [https://torahapp.org/share/book/I%20Chronicles/r/2:22](https://torahapp.org/share/book/I%20Chronicles/r/2:22)
 
 
-וּשְׂג֖וּב הוֹלִ֣יד אֶת־יָאִ֑יר וַֽיְהִי־ל֗וֹ עֶשְׂרִ֤ים וְשָׁלוֹשׁ֙ עָרִ֔ים בְּאֶ֖רֶץ הַגִּלְעָֽד׃{ס}
+וּשְׂג֖וּב הוֹלִ֣יד אֶת־יָאִ֑יר וַֽיְהִי־ל֗וֹ עֶשְׂרִ֤ים וְשָׁלוֹשׁ֙ עָרִ֔ים בְּאֶ֖רֶץ הַגִּלְעָֽד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1264,7 +1264,7 @@ And Geshur and Aram took Chavoth Yair from them, Kenath and its villages. All th
 [https://torahapp.org/share/book/I%20Chronicles/r/2:24](https://torahapp.org/share/book/I%20Chronicles/r/2:24)
 
 
-וְאַחַ֥ר מוֹת־חֶצְר֖וֹן בְּכָלֵ֣ב אֶפְרָ֑תָה וְאֵ֤שֶׁת חֶצְרוֹן֙ אֲבִיָּ֔ה וַתֵּ֣לֶד ל֔וֹ אֶת־אַשְׁח֖וּר אֲבִ֥י תְקֽוֹעַ׃{ס}
+וְאַחַ֥ר מוֹת־חֶצְר֖וֹן בְּכָלֵ֣ב אֶפְרָ֑תָה וְאֵ֤שֶׁת חֶצְרוֹן֙ אֲבִיָּ֔ה וַתֵּ֣לֶד ל֔וֹ אֶת־אַשְׁח֖וּר אֲבִ֥י תְקֽוֹעַ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1280,7 +1280,7 @@ And after the death of Chetzron, when Calev [his son took] Efrath, the wife of C
 [https://torahapp.org/share/book/I%20Chronicles/r/2:25](https://torahapp.org/share/book/I%20Chronicles/r/2:25)
 
 
-וַיִּהְי֧וּ בְנֵי־יְרַחְמְאֵ֛ל בְּכ֥וֹר חֶצְר֖וֹן הַבְּכ֣וֹר׀רָ֑ם וּבוּנָ֥ה וָאֹ֛רֶן וָאֹ֖צֶם אֲחִיָּֽה׃
+וַיִּהְי֧וּ בְנֵי־יְרַחְמְאֵ֛ל בְּכ֥וֹר חֶצְר֖וֹן הַבְּכ֣וֹר ׀ רָ֑ם וּבוּנָ֥ה וָאֹ֛רֶן וָאֹ֖צֶם אֲחִיָּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1292,7 +1292,7 @@ And the sons of Yeraĥme᾽el the firstborn of Ḥeżron were, Ram the firstborn
 [https://torahapp.org/share/book/I%20Chronicles/r/2:26](https://torahapp.org/share/book/I%20Chronicles/r/2:26)
 
 
-וַתְּהִ֨י אִשָּׁ֥ה אַחֶ֛רֶת לִֽירַחְמְאֵ֖ל וּשְׁמָ֣הּ עֲטָרָ֑ה הִ֖יא אֵ֥ם אוֹנָֽם׃{ס}
+וַתְּהִ֨י אִשָּׁ֥ה אַחֶ֛רֶת לִֽירַחְמְאֵ֖ל וּשְׁמָ֣הּ עֲטָרָ֑ה הִ֖יא אֵ֥ם אוֹנָֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1388,7 +1388,7 @@ And the sons of Appayim: Yish'i. And the sons of Yish'i: Sheshan. And the sons o
 [https://torahapp.org/share/book/I%20Chronicles/r/2:32](https://torahapp.org/share/book/I%20Chronicles/r/2:32)
 
 
-וּבְנֵ֤י יָדָע֙ אֲחִ֣י שַׁמַּ֔י יֶ֖תֶר וְיוֹנָתָ֑ן וַיָּ֥מׇת יֶ֖תֶר לֹ֥א בָנִֽים׃{ס}
+וּבְנֵ֤י יָדָע֙ אֲחִ֣י שַׁמַּ֔י יֶ֖תֶר וְיוֹנָתָ֑ן וַיָּ֥מׇת יֶ֖תֶר לֹ֥א בָנִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1532,7 +1532,7 @@ And Elassa begot Sismi. And Sismi begot Shalum.
 [https://torahapp.org/share/book/I%20Chronicles/r/2:41](https://torahapp.org/share/book/I%20Chronicles/r/2:41)
 
 
-וְשַׁלּוּם֙ הוֹלִ֣יד אֶת־יְקַמְיָ֔ה וִיקַמְיָ֖ה הֹלִ֥יד אֶת־אֱלִישָׁמָֽע׃{ס}
+וְשַׁלּוּם֙ הוֹלִ֣יד אֶת־יְקַמְיָ֔ה וִיקַמְיָ֖ה הֹלִ֥יד אֶת־אֱלִישָׁמָֽע׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1612,7 +1612,7 @@ And the son of Shammai: Maon. And Maon was the father of Beth-Tzur.
 [https://torahapp.org/share/book/I%20Chronicles/r/2:46](https://torahapp.org/share/book/I%20Chronicles/r/2:46)
 
 
-וְעֵיפָה֙ פִּילֶ֣גֶשׁ כָּלֵ֔ב יָ֥לְדָ֛ה אֶת־חָרָ֥ן וְאֶת־מוֹצָ֖א וְאֶת־גָּזֵ֑ז וְחָרָ֖ן הֹלִ֥יד אֶת־גָּזֵֽז׃{ס}
+וְעֵיפָה֙ פִּילֶ֣גֶשׁ כָּלֵ֔ב יָ֥לְדָ֛ה אֶת־חָרָ֥ן וְאֶת־מוֹצָ֖א וְאֶת־גָּזֵ֑ז וְחָרָ֖ן הֹלִ֥יד אֶת־גָּזֵֽז׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1660,7 +1660,7 @@ Ma῾akha, Kalev’s concubine, bore Shever, and Tirĥana.
 [https://torahapp.org/share/book/I%20Chronicles/r/2:49](https://torahapp.org/share/book/I%20Chronicles/r/2:49)
 
 
-וַתֵּ֗לֶד שַׁ֚עַף אֲבִ֣י מַדְמַנָּ֔ה אֶת־שְׁוָ֛א אֲבִ֥י מַכְבֵּנָ֖ה וַאֲבִ֣י גִבְעָ֑א וּבַת־כָּלֵ֖ב עַכְסָֽה׃{ס}
+וַתֵּ֗לֶד שַׁ֚עַף אֲבִ֣י מַדְמַנָּ֔ה אֶת־שְׁוָ֛א אֲבִ֥י מַכְבֵּנָ֖ה וַאֲבִ֣י גִבְעָ֑א וּבַת־כָּלֵ֖ב עַכְסָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1724,7 +1724,7 @@ And there were sons to Shoval, the father of Kiryath-Yearim, who ruled over half
 [https://torahapp.org/share/book/I%20Chronicles/r/2:53](https://torahapp.org/share/book/I%20Chronicles/r/2:53)
 
 
-וּמִשְׁפְּחוֹת֙ קִרְיַ֣ת יְעָרִ֔ים הַיִּתְרִי֙ וְהַפּוּתִ֔י וְהַשֻּׁמָתִ֖י וְהַמִּשְׁרָעִ֑י מֵאֵ֗לֶּה יָֽצְאוּ֙ הַצָּ֣רְעָתִ֔י וְהָאֶשְׁתָּ֖אֻֽלִֽי׃{ס}
+וּמִשְׁפְּחוֹת֙ קִרְיַ֣ת יְעָרִ֔ים הַיִּתְרִי֙ וְהַפּוּתִ֔י וְהַשֻּׁמָתִ֖י וְהַמִּשְׁרָעִ֑י מֵאֵ֗לֶּה יָֽצְאוּ֙ הַצָּ֣רְעָתִ֔י וְהָאֶשְׁתָּ֖אֻֽלִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1756,7 +1756,7 @@ The sons of Salma [inhabited] Bethlehem and Netofoth (and) half of Atroth-beth-Y
 [https://torahapp.org/share/book/I%20Chronicles/r/2:55](https://torahapp.org/share/book/I%20Chronicles/r/2:55)
 
 
-וּמִשְׁפְּח֤וֹת סֹֽפְרִים֙ (ישבו) [יֹשְׁבֵ֣י] יַעְבֵּ֔ץ תִּרְעָתִ֥ים שִׁמְעָתִ֖ים שׂוּכָתִ֑ים הֵ֚מָּה הַקִּינִ֣ים הַבָּאִ֔ים מֵחַמַּ֖ת אֲבִ֥י בֵית־רֵכָֽב׃{ס}
+וּמִשְׁפְּח֤וֹת סֹֽפְרִים֙ (ישבו) [יֹשְׁבֵ֣י] יַעְבֵּ֔ץ תִּרְעָתִ֥ים שִׁמְעָתִ֖ים שׂוּכָתִ֑ים הֵ֚מָּה הַקִּינִ֣ים הַבָּאִ֔ים מֵחַמַּ֖ת אֲבִ֥י בֵית־רֵכָֽב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1775,7 +1775,7 @@ And the families of scribes, the company of Yabetz [viz. 4:9]: Tirathim, Shimath
 [https://torahapp.org/share/book/I%20Chronicles/r/3:1](https://torahapp.org/share/book/I%20Chronicles/r/3:1)
 
 
-וְאֵ֤לֶּה הָיוּ֙ בְּנֵ֣י דָוִ֔יד אֲשֶׁ֥ר נוֹלַד־ל֖וֹ בְּחֶבְר֑וֹן הַבְּכ֣וֹר**׀** אַמְנֹ֗ן לַאֲחִינֹ֙עַם֙ הַיִּזְרְעֵאלִ֔ית שֵׁנִי֙ דָּנִיֵּ֔אל לַאֲבִיגַ֖יִל הַֽכַּרְמְלִֽית׃
+וְאֵ֤לֶּה הָיוּ֙ בְּנֵ֣י דָוִ֔יד אֲשֶׁ֥ר נוֹלַד־ל֖וֹ בְּחֶבְר֑וֹן הַבְּכ֣וֹר **׀** אַמְנֹ֗ן לַאֲחִינֹ֙עַם֙ הַיִּזְרְעֵאלִ֔ית שֵׁנִי֙ דָּנִיֵּ֔אל לַאֲבִיגַ֖יִל הַֽכַּרְמְלִֽית׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1823,7 +1823,7 @@ the fifth, Shefatyah, to Avital; the sixth, Yithram, to Eglah [i.e., Michal], hi
 [https://torahapp.org/share/book/I%20Chronicles/r/3:4](https://torahapp.org/share/book/I%20Chronicles/r/3:4)
 
 
-שִׁשָּׁה֙ נוֹלַד־ל֣וֹ בְחֶבְר֔וֹן וַיִּ֨מְלׇךְ־שָׁ֔ם שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֣ה חֳדָשִׁ֑ים וּשְׁלֹשִׁ֤ים וְשָׁלוֹשׁ֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלָֽ͏ִם׃{ס}
+שִׁשָּׁה֙ נוֹלַד־ל֣וֹ בְחֶבְר֔וֹן וַיִּ֨מְלׇךְ־שָׁ֔ם שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֣ה חֳדָשִׁ֑ים וּשְׁלֹשִׁ֤ים וְשָׁלוֹשׁ֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1903,7 +1903,7 @@ and Elishama and Elyada and Eliphelet — nine.
 [https://torahapp.org/share/book/I%20Chronicles/r/3:9](https://torahapp.org/share/book/I%20Chronicles/r/3:9)
 
 
-כֹּ֖ל בְּנֵ֣י דָוִ֑יד מִלְּבַ֥ד בְּֽנֵי־פִֽילַגְשִׁ֖ים וְתָמָ֥ר אֲחוֹתָֽם׃{פ}
+כֹּ֖ל בְּנֵ֣י דָוִ֑יד מִלְּבַ֥ד בְּֽנֵי־פִֽילַגְשִׁ֖ים וְתָמָ֥ר אֲחוֹתָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2127,7 +2127,7 @@ And the sons of Shechanyah: Shemayah. And the sons of Shemayah: Chatush and Yiga
 [https://torahapp.org/share/book/I%20Chronicles/r/3:23](https://torahapp.org/share/book/I%20Chronicles/r/3:23)
 
 
-וּבֶן־נְעַרְיָ֗ה אֶלְיוֹעֵינַ֧י וְחִזְקִיָּ֛ה וְעַזְרִיקָ֖ם שְׁלֹשָֽׁה׃{ס}
+וּבֶן־נְעַרְיָ֗ה אֶלְיוֹעֵינַ֧י וְחִזְקִיָּ֛ה וְעַזְרִיקָ֖ם שְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2143,7 +2143,7 @@ And the son(s) of N'aryah: Elyo'einai and Chizkiyah and Azrikam — three.
 [https://torahapp.org/share/book/I%20Chronicles/r/3:24](https://torahapp.org/share/book/I%20Chronicles/r/3:24)
 
 
-וּבְנֵ֣י אֶלְיוֹעֵינַ֗י (הודיוהו) [הוֹדַוְיָ֡הוּ] וְאֶלְיָשִׁ֡יב וּפְלָיָ֡ה וְ֠עַקּ֠וּב וְיוֹחָנָ֧ן וּדְלָיָ֛ה וַעֲנָ֖נִי שִׁבְעָֽה׃{ס}
+וּבְנֵ֣י אֶלְיוֹעֵינַ֗י (הודיוהו) [הוֹדַוְיָ֡הוּ] וְאֶלְיָשִׁ֡יב וּפְלָיָ֡ה וְ֠עַקּ֠וּב וְיוֹחָנָ֧ן וּדְלָיָ֛ה וַעֲנָ֖נִי שִׁבְעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2178,7 +2178,7 @@ The sons of Judah: Peretz, Chetzron [(the son of Peretz)], Karmi [(the son of Zi
 [https://torahapp.org/share/book/I%20Chronicles/r/4:2](https://torahapp.org/share/book/I%20Chronicles/r/4:2)
 
 
-וּרְאָיָ֤ה בֶן־שׁוֹבָל֙ הֹלִ֣יד אֶת־יַ֔חַת וְיַ֣חַת הֹלִ֔יד אֶת־אֲחוּמַ֖י וְאֶת־לָ֑הַד אֵ֖לֶּה מִשְׁפְּח֥וֹת הַצָּֽרְעָתִֽי׃{ס}
+וּרְאָיָ֤ה בֶן־שׁוֹבָל֙ הֹלִ֣יד אֶת־יַ֔חַת וְיַ֣חַת הֹלִ֔יד אֶת־אֲחוּמַ֖י וְאֶת־לָ֑הַד אֵ֖לֶּה מִשְׁפְּח֥וֹת הַצָּֽרְעָתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2306,7 +2306,7 @@ And Yabetz was more esteemed than his brothers. His mother called him "Yabetz," 
 [https://torahapp.org/share/book/I%20Chronicles/r/4:10](https://torahapp.org/share/book/I%20Chronicles/r/4:10)
 
 
-וַיִּקְרָ֣א יַ֠עְבֵּ֠ץ לֵאלֹהֵ֨י יִשְׂרָאֵ֜ל לֵאמֹ֗ר אִם־בָּרֵ֨ךְ תְּבָרְכֵ֜נִי וְהִרְבִּ֤יתָ אֶת־גְּבוּלִי֙ וְהָיְתָ֤ה יָדְךָ֙ עִמִּ֔י וְעָשִׂ֥יתָ מֵּרָעָ֖ה לְבִלְתִּ֣י עׇצְבִּ֑י וַיָּבֵ֥א אֱלֹהִ֖ים אֵ֥ת אֲשֶׁר־שָׁאָֽל׃{ס}
+וַיִּקְרָ֣א יַ֠עְבֵּ֠ץ לֵאלֹהֵ֨י יִשְׂרָאֵ֜ל לֵאמֹ֗ר אִם־בָּרֵ֨ךְ תְּבָרְכֵ֜נִי וְהִרְבִּ֤יתָ אֶת־גְּבוּלִי֙ וְהָיְתָ֤ה יָדְךָ֙ עִמִּ֔י וְעָשִׂ֥יתָ מֵּרָעָ֖ה לְבִלְתִּ֣י עׇצְבִּ֑י וַיָּבֵ֥א אֱלֹהִ֖ים אֵ֥ת אֲשֶׁר־שָׁאָֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2338,7 +2338,7 @@ And Keluv the brother of Shuchah begot Mechir; he is the father of Eshton.
 [https://torahapp.org/share/book/I%20Chronicles/r/4:12](https://torahapp.org/share/book/I%20Chronicles/r/4:12)
 
 
-וְאֶשְׁתּ֗וֹן הוֹלִ֞יד אֶת־בֵּ֤ית רָפָא֙ וְאֶת־פָּסֵ֔חַ וְאֶת־תְּחִנָּ֖ה אֲבִ֣י עִ֣יר נָחָ֑שׁ אֵ֖לֶּה אַנְשֵׁ֥י רֵכָֽה׃{ס}
+וְאֶשְׁתּ֗וֹן הוֹלִ֞יד אֶת־בֵּ֤ית רָפָא֙ וְאֶת־פָּסֵ֔חַ וְאֶת־תְּחִנָּ֖ה אֲבִ֣י עִ֣יר נָחָ֑שׁ אֵ֖לֶּה אַנְשֵׁ֥י רֵכָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2370,7 +2370,7 @@ And the sons of Kenaz: Othniel and Serayah. And the sons of Othniel: Chathath.
 [https://torahapp.org/share/book/I%20Chronicles/r/4:14](https://torahapp.org/share/book/I%20Chronicles/r/4:14)
 
 
-וּמְעוֹנֹתַ֖י הוֹלִ֣יד אֶת־עׇפְרָ֑ה וּשְׂרָיָ֗ה הוֹלִ֤יד אֶת־יוֹאָב֙ אֲבִי֙ גֵּ֣יא חֲרָשִׁ֔ים כִּ֥י חֲרָשִׁ֖ים הָיֽוּ׃{פ}
+וּמְעוֹנֹתַ֖י הוֹלִ֣יד אֶת־עׇפְרָ֑ה וּשְׂרָיָ֗ה הוֹלִ֤יד אֶת־יוֹאָב֙ אֲבִי֙ גֵּ֣יא חֲרָשִׁ֔ים כִּ֥י חֲרָשִׁ֖ים הָיֽוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2434,7 +2434,7 @@ And the son of Ezrah: Yether and Mered and Efer and Yalon. And she [(Mered's wif
 [https://torahapp.org/share/book/I%20Chronicles/r/4:18](https://torahapp.org/share/book/I%20Chronicles/r/4:18)
 
 
-וְאִשְׁתּ֣וֹ הַיְהֻֽדִיָּ֗ה יָלְדָ֞ה אֶת־יֶ֨רֶד אֲבִ֤י גְדוֹר֙ וְאֶת־חֶ֙בֶר֙ אֲבִ֣י שׂוֹכ֔וֹ וְאֶת־יְקוּתִיאֵ֖ל אֲבִ֣י זָנ֑וֹחַ וְאֵ֗לֶּה בְּנֵי֙ בִּתְיָ֣ה בַת־פַּרְעֹ֔ה אֲשֶׁ֥ר לָקַ֖ח מָֽרֶד׃{ס}
+וְאִשְׁתּ֣וֹ הַיְהֻֽדִיָּ֗ה יָלְדָ֞ה אֶת־יֶ֨רֶד אֲבִ֤י גְדוֹר֙ וְאֶת־חֶ֙בֶר֙ אֲבִ֣י שׂוֹכ֔וֹ וְאֶת־יְקוּתִיאֵ֖ל אֲבִ֣י זָנ֑וֹחַ וְאֵ֗לֶּה בְּנֵי֙ בִּתְיָ֣ה בַת־פַּרְעֹ֔ה אֲשֶׁ֥ר לָקַ֖ח מָֽרֶד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2514,7 +2514,7 @@ And Yokim and the men of Cozeva and Yoash and Saraf, who intermarried with Moav,
 [https://torahapp.org/share/book/I%20Chronicles/r/4:23](https://torahapp.org/share/book/I%20Chronicles/r/4:23)
 
 
-הֵ֚מָּה הַיּ֣וֹצְרִ֔ים וְיֹשְׁבֵ֥י נְטָעִ֖ים וּגְדֵרָ֑ה עִם־הַמֶּ֥לֶךְ בִּמְלַאכְתּ֖וֹ יָ֥שְׁבוּ שָֽׁם׃{ס}
+הֵ֚מָּה הַיּ֣וֹצְרִ֔ים וְיֹשְׁבֵ֥י נְטָעִ֖ים וּגְדֵרָ֑ה עִם־הַמֶּ֥לֶךְ בִּמְלַאכְתּ֖וֹ יָ֥שְׁבוּ שָֽׁם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2578,7 +2578,7 @@ And the sons of Mishma: Chamuel, his son; Zakkur, his son; Shim'i, his son.
 [https://torahapp.org/share/book/I%20Chronicles/r/4:27](https://torahapp.org/share/book/I%20Chronicles/r/4:27)
 
 
-וּלְשִׁמְעִ֞י בָּנִ֨ים שִׁשָּׁ֤ה עָשָׂר֙ וּבָנ֣וֹת שֵׁ֔שׁ וּלְאֶחָ֕יו אֵ֖ין בָּנִ֣ים רַבִּ֑ים וְכֹל֙ מִשְׁפַּחְתָּ֔ם לֹ֥א הִרְבּ֖וּ עַד־בְּנֵ֥י יְהוּדָֽה׃{ס}
+וּלְשִׁמְעִ֞י בָּנִ֨ים שִׁשָּׁ֤ה עָשָׂר֙ וּבָנ֣וֹת שֵׁ֔שׁ וּלְאֶחָ֕יו אֵ֖ין בָּנִ֣ים רַבִּ֑ים וְכֹל֙ מִשְׁפַּחְתָּ֔ם לֹ֥א הִרְבּ֖וּ עַד־בְּנֵ֥י יְהוּדָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2674,7 +2674,7 @@ And their villages: Eitam and Ayin, Rimon, Tochen and Ashan — five cities —
 [https://torahapp.org/share/book/I%20Chronicles/r/4:33](https://torahapp.org/share/book/I%20Chronicles/r/4:33)
 
 
-וְכׇל־חַצְרֵיהֶ֗ם אֲשֶׁ֧ר סְבִיב֛וֹת הֶעָרִ֥ים הָאֵ֖לֶּה עַד־בָּ֑עַל{ס}זֹ֚את מֽוֹשְׁבֹתָ֔ם וְהִתְיַחְשָׂ֖ם לָהֶֽם׃
+וְכׇל־חַצְרֵיהֶ֗ם אֲשֶׁ֧ר סְבִיב֛וֹת הֶעָרִ֥ים הָאֵ֖לֶּה עַד־בָּ֑עַל {ס} זֹ֚את מֽוֹשְׁבֹתָ֔ם וְהִתְיַחְשָׂ֖ם לָהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2802,7 +2802,7 @@ And they found pasture, fat and good, and the land, far-reaching, and [its settl
 [https://torahapp.org/share/book/I%20Chronicles/r/4:41](https://torahapp.org/share/book/I%20Chronicles/r/4:41)
 
 
-וַיָּבֹ֡אוּ אֵ֩לֶּה֩ הַכְּתוּבִ֨ים בְּשֵׁמ֜וֹת בִּימֵ֣י**׀** יְחִזְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֗ה וַיַּכּ֨וּ אֶת־אׇהֳלֵיהֶ֜ם וְאֶת־[הַמְּעוּנִ֨ים] (המעינים) אֲשֶׁ֤ר נִמְצְאֽוּ־שָׁ֙מָּה֙ וַיַּֽחֲרִימֻם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וַיֵּשְׁב֖וּ תַּחְתֵּיהֶ֑ם כִּי־מִרְעֶ֥ה לְצֹאנָ֖ם שָֽׁם׃
+וַיָּבֹ֡אוּ אֵ֩לֶּה֩ הַכְּתוּבִ֨ים בְּשֵׁמ֜וֹת בִּימֵ֣י **׀** יְחִזְקִיָּ֣הוּ מֶלֶךְ־יְהוּדָ֗ה וַיַּכּ֨וּ אֶת־אׇהֳלֵיהֶ֜ם וְאֶת־[הַמְּעוּנִ֨ים] (המעינים) אֲשֶׁ֤ר נִמְצְאֽוּ־שָׁ֙מָּה֙ וַיַּֽחֲרִימֻם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וַיֵּשְׁב֖וּ תַּחְתֵּיהֶ֑ם כִּי־מִרְעֶ֥ה לְצֹאנָ֖ם שָֽׁם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2818,7 +2818,7 @@ And these, the aforementioned, came, in the days of Yechizkiyahu, king of Judah,
 [https://torahapp.org/share/book/I%20Chronicles/r/4:42](https://torahapp.org/share/book/I%20Chronicles/r/4:42)
 
 
-וּמֵהֶ֣ם**׀** מִן־בְּנֵ֣י שִׁמְע֗וֹן הָֽלְכוּ֙ לְהַ֣ר שֵׂעִ֔יר אֲנָשִׁ֖ים חֲמֵ֣שׁ מֵא֑וֹת וּפְלַטְיָ֡ה וּ֠נְעַרְיָ֠ה וּרְפָיָ֧ה וְעֻזִּיאֵ֛ל בְּנֵ֥י יִשְׁעִ֖י בְּרֹאשָֽׁם׃
+וּמֵהֶ֣ם **׀** מִן־בְּנֵ֣י שִׁמְע֗וֹן הָֽלְכוּ֙ לְהַ֣ר שֵׂעִ֔יר אֲנָשִׁ֖ים חֲמֵ֣שׁ מֵא֑וֹת וּפְלַטְיָ֡ה וּ֠נְעַרְיָ֠ה וּרְפָיָ֧ה וְעֻזִּיאֵ֛ל בְּנֵ֥י יִשְׁעִ֖י בְּרֹאשָֽׁם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2834,7 +2834,7 @@ And of them, of the sons of Shimon, five hundred men went to the mountain of Sei
 [https://torahapp.org/share/book/I%20Chronicles/r/4:43](https://torahapp.org/share/book/I%20Chronicles/r/4:43)
 
 
-וַיַּכּ֕וּ אֶת־שְׁאֵרִ֥ית הַפְּלֵטָ֖ה לַעֲמָלֵ֑ק וַיֵּ֣שְׁבוּ שָׁ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וַיַּכּ֕וּ אֶת־שְׁאֵרִ֥ית הַפְּלֵטָ֖ה לַעֲמָלֵ֑ק וַיֵּ֣שְׁבוּ שָׁ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2869,7 +2869,7 @@ And the sons of Reuven, the "bechor" of Israel," ([Reuven] being his first-born.
 [https://torahapp.org/share/book/I%20Chronicles/r/5:2](https://torahapp.org/share/book/I%20Chronicles/r/5:2)
 
 
-כִּ֤י יְהוּדָה֙ גָּבַ֣ר בְּאֶחָ֔יו וּלְנָגִ֖יד מִמֶּ֑נּוּ וְהַבְּכֹרָ֖ה לְיוֹסֵֽף׃{ס}
+כִּ֤י יְהוּדָה֙ גָּבַ֣ר בְּאֶחָ֔יו וּלְנָגִ֖יד מִמֶּ֑נּוּ וְהַבְּכֹרָ֖ה לְיוֹסֵֽף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2997,7 +2997,7 @@ and who dwelt in the east until the approach to the desert from the Euphrates Ri
 [https://torahapp.org/share/book/I%20Chronicles/r/5:10](https://torahapp.org/share/book/I%20Chronicles/r/5:10)
 
 
-וּבִימֵ֣י שָׁא֗וּל עָשׂ֤וּ מִלְחָמָה֙ עִם־הַֽהַגְרִאִ֔ים וַֽיִּפְּל֖וּ בְּיָדָ֑ם וַיֵּֽשְׁבוּ֙ בְּאׇ֣הֳלֵיהֶ֔ם עַֽל־כׇּל־פְּנֵ֖י מִזְרָ֥ח לַגִּלְעָֽד׃{ס}
+וּבִימֵ֣י שָׁא֗וּל עָשׂ֤וּ מִלְחָמָה֙ עִם־הַֽהַגְרִאִ֔ים וַֽיִּפְּל֖וּ בְּיָדָ֑ם וַיֵּֽשְׁבוּ֙ בְּאׇ֣הֳלֵיהֶ֔ם עַֽל־כׇּל־פְּנֵ֖י מִזְרָ֥ח לַגִּלְעָֽד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3045,7 +3045,7 @@ Yoel, the head, and Shapham, the second, and Yannai and Shafat in Bashan.
 [https://torahapp.org/share/book/I%20Chronicles/r/5:13](https://torahapp.org/share/book/I%20Chronicles/r/5:13)
 
 
-וַאֲחֵיהֶ֞ם לְבֵ֣ית אֲבוֹתֵיהֶ֗ם מִיכָאֵ֡ל וּמְשֻׁלָּ֡ם וְ֠שֶׁ֠בַע וְיוֹרַ֧י וְיַעְכָּ֛ן וְזִ֥יעַ וָעֵ֖בֶר שִׁבְעָֽה׃{ס}
+וַאֲחֵיהֶ֞ם לְבֵ֣ית אֲבוֹתֵיהֶ֗ם מִיכָאֵ֡ל וּמְשֻׁלָּ֡ם וְ֠שֶׁ֠בַע וְיוֹרַ֧י וְיַעְכָּ֛ן וְזִ֥יעַ וָעֵ֖בֶר שִׁבְעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3061,7 +3061,7 @@ And their fellows by the house of their fathers: Michael and Meshulam and Sheva 
 [https://torahapp.org/share/book/I%20Chronicles/r/5:14](https://torahapp.org/share/book/I%20Chronicles/r/5:14)
 
 
-אֵ֣לֶּה**׀** בְּנֵ֣י אֲבִיחַ֗יִל בֶּן־חוּרִ֡י בֶּן־יָ֠ר֠וֹחַ בֶּן־גִּלְעָ֧ד בֶּן־מִיכָאֵ֛ל בֶּן־יְשִׁישַׁ֥י בֶּן־יַחְדּ֖וֹ בֶּן־בּֽוּז׃
+אֵ֣לֶּה **׀** בְּנֵ֣י אֲבִיחַ֗יִל בֶּן־חוּרִ֡י בֶּן־יָ֠ר֠וֹחַ בֶּן־גִּלְעָ֧ד בֶּן־מִיכָאֵ֛ל בֶּן־יְשִׁישַׁ֥י בֶּן־יַחְדּ֖וֹ בֶּן־בּֽוּז׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3109,7 +3109,7 @@ And they dwelt in Gilead, in Bashan and its villages, and in all the suburbs of 
 [https://torahapp.org/share/book/I%20Chronicles/r/5:17](https://torahapp.org/share/book/I%20Chronicles/r/5:17)
 
 
-כֻּלָּם֙ הִתְיַחְשׂ֔וּ בִּימֵ֖י יוֹתָ֣ם מֶֽלֶךְ־יְהוּדָ֑ה וּבִימֵ֖י יָרׇבְעָ֥ם מֶלֶךְ־יִשְׂרָאֵֽל׃{פ}
+כֻּלָּם֙ הִתְיַחְשׂ֔וּ בִּימֵ֖י יוֹתָ֣ם מֶֽלֶךְ־יְהוּדָ֑ה וּבִימֵ֖י יָרׇבְעָ֥ם מֶלֶךְ־יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3189,7 +3189,7 @@ And they captured their herds: their camels — fifty thousand; their sheep — 
 [https://torahapp.org/share/book/I%20Chronicles/r/5:22](https://torahapp.org/share/book/I%20Chronicles/r/5:22)
 
 
-כִּֽי־חֲלָלִ֤ים רַבִּים֙ נָפָ֔לוּ כִּ֥י מֵהָאֱלֹהִ֖ים הַמִּלְחָמָ֑ה וַיֵּשְׁב֥וּ תַחְתֵּיהֶ֖ם עַד־הַגֹּלָֽה׃{פ}
+כִּֽי־חֲלָלִ֤ים רַבִּים֙ נָפָ֔לוּ כִּ֥י מֵהָאֱלֹהִ֖ים הַמִּלְחָמָ֑ה וַיֵּשְׁב֥וּ תַחְתֵּיהֶ֖ם עַד־הַגֹּלָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3253,7 +3253,7 @@ But they were faithless to the G-d of their fathers, and they strayed after the 
 [https://torahapp.org/share/book/I%20Chronicles/r/5:26](https://torahapp.org/share/book/I%20Chronicles/r/5:26)
 
 
-וַיָּ֩עַר֩ אֱלֹהֵ֨י יִשְׂרָאֵ֜ל אֶת־ר֣וּחַ**׀** פּ֣וּל מֶלֶךְ־אַשּׁ֗וּר וְאֶת־ר֙וּחַ֙ תִּלְּגַ֤ת פִּלְנֶ֙סֶר֙ מֶ֣לֶךְ אַשּׁ֔וּר וַיַּגְלֵם֙ לָראוּבֵנִ֣י וְלַגָּדִ֔י וְלַחֲצִ֖י שֵׁ֣בֶט מְנַשֶּׁ֑ה וַ֠יְבִיאֵ֠ם לַחְלַ֨ח וְחָב֤וֹר וְהָרָא֙ וּנְהַ֣ר גּוֹזָ֔ן עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וַיָּ֩עַר֩ אֱלֹהֵ֨י יִשְׂרָאֵ֜ל אֶת־ר֣וּחַ **׀** פּ֣וּל מֶלֶךְ־אַשּׁ֗וּר וְאֶת־ר֙וּחַ֙ תִּלְּגַ֤ת פִּלְנֶ֙סֶר֙ מֶ֣לֶךְ אַשּׁ֔וּר וַיַּגְלֵם֙ לָראוּבֵנִ֣י וְלַגָּדִ֔י וְלַחֲצִ֖י שֵׁ֣בֶט מְנַשֶּׁ֑ה וַ֠יְבִיאֵ֠ם לַחְלַ֨ח וְחָב֤וֹר וְהָרָא֙ וּנְהַ֣ר גּוֹזָ֔ן עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3285,7 +3285,7 @@ The sons of Levi: Gershon, Kehoth and Merari.
 [https://torahapp.org/share/book/I%20Chronicles/r/5:28](https://torahapp.org/share/book/I%20Chronicles/r/5:28)
 
 
-וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם יִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃{ס}
+וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם יִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3301,7 +3301,7 @@ And the sons of Kehath: Amram, Yitzhar, Chevron and Uziel.
 [https://torahapp.org/share/book/I%20Chronicles/r/5:29](https://torahapp.org/share/book/I%20Chronicles/r/5:29)
 
 
-וּבְנֵ֣י עַמְרָ֔ם אַהֲרֹ֥ן וּמֹשֶׁ֖ה וּמִרְיָ֑ם{ס}וּבְנֵ֣י אַֽהֲרֹ֔ן נָדָב֙ וַאֲבִיה֔וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
+וּבְנֵ֣י עַמְרָ֔ם אַהֲרֹ֥ן וּמֹשֶׁ֖ה וּמִרְיָ֑ם {ס} וּבְנֵ֣י אַֽהֲרֹ֔ן נָדָב֙ וַאֲבִיה֔וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3493,7 +3493,7 @@ And Azaryah begot Serayah, and Serayah begot Yehotzadak.
 [https://torahapp.org/share/book/I%20Chronicles/r/5:41](https://torahapp.org/share/book/I%20Chronicles/r/5:41)
 
 
-וִיהוֹצָדָ֣ק הָלַ֔ךְ בְּהַגְל֣וֹת יְהֹוָ֔ה אֶת־יְהוּדָ֖ה וִירֽוּשָׁלָ֑͏ִם בְּיַ֖ד נְבֻכַדְנֶאצַּֽר׃{פ}
+וִיהוֹצָדָ֣ק הָלַ֔ךְ בְּהַגְל֣וֹת יְהֹוָ֔ה אֶת־יְהוּדָ֖ה וִירֽוּשָׁלָ֑͏ִם בְּיַ֖ד נְבֻכַדְנֶאצַּֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3544,7 +3544,7 @@ And these are the names of the sons of Gershom: Livni and Shim'i.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:3](https://torahapp.org/share/book/I%20Chronicles/r/6:3)
 
 
-וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃{ס}
+וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3704,7 +3704,7 @@ Eliav, his son; Yerocham, his son; Elkanah, his son.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:13](https://torahapp.org/share/book/I%20Chronicles/r/6:13)
 
 
-וּבְנֵ֧י שְׁמוּאֵ֛ל הַבְּכֹ֥ר וַשְׁנִ֖י וַאֲבִיָּֽה׃{ס}
+וּבְנֵ֧י שְׁמוּאֵ֛ל הַבְּכֹ֥ר וַשְׁנִ֖י וַאֲבִיָּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3736,7 +3736,7 @@ The sons of Merari: Machli; Livni, his son; Shim'i, his son; Uzzah, his son.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:15](https://torahapp.org/share/book/I%20Chronicles/r/6:15)
 
 
-שִׁמְעָ֥א בְנ֛וֹ חַגִּיָּ֥ה בְנ֖וֹ עֲשָׂיָ֥ה בְנֽוֹ׃{פ}
+שִׁמְעָ֥א בְנ֛וֹ חַגִּיָּ֥ה בְנ֖וֹ עֲשָׂיָ֥ה בְנֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3864,7 +3864,7 @@ the son of Tachath, the son of Assir, the son of Evyasaph, the son of Korach,
 [https://torahapp.org/share/book/I%20Chronicles/r/6:23](https://torahapp.org/share/book/I%20Chronicles/r/6:23)
 
 
-בֶּן־יִצְהָ֣ר בֶּן־קְהָ֔ת בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵֽל׃{ס}
+בֶּן־יִצְהָ֣ר בֶּן־קְהָ֔ת בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3944,7 +3944,7 @@ the son of Ethan, the son of Zimah, the son of Shim'i,
 [https://torahapp.org/share/book/I%20Chronicles/r/6:28](https://torahapp.org/share/book/I%20Chronicles/r/6:28)
 
 
-בֶּן־יַ֥חַת בֶּן־גֵּרְשֹׁ֖ם בֶּן־לֵוִֽי׃{ס}
+בֶּן־יַ֥חַת בֶּן־גֵּרְשֹׁ֖ם בֶּן־לֵוִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4004,7 +4004,7 @@ the son of Amtzi, the son of Bani, the son of Shamer,
 [https://torahapp.org/share/book/I%20Chronicles/r/6:32](https://torahapp.org/share/book/I%20Chronicles/r/6:32)
 
 
-בֶּן־מַחְלִי֙ בֶּן־מוּשִׁ֔י בֶּן־מְרָרִ֖י בֶּן־לֵוִֽי׃{ס}
+בֶּן־מַחְלִי֙ בֶּן־מוּשִׁ֔י בֶּן־מְרָרִ֖י בֶּן־לֵוִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4036,7 +4036,7 @@ And their brother Levites were relegated to all the [other] work of the tabernac
 [https://torahapp.org/share/book/I%20Chronicles/r/6:34](https://torahapp.org/share/book/I%20Chronicles/r/6:34)
 
 
-וְֽאַהֲרֹ֨ן וּבָנָ֜יו מַקְטִירִ֨ים עַל־מִזְבַּ֤ח הָעוֹלָה֙ וְעַל־מִזְבַּ֣ח הַקְּטֹ֔רֶת לְכֹ֕ל מְלֶ֖אכֶת קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים וּלְכַפֵּר֙ עַל־יִשְׂרָאֵ֔ל כְּכֹל֙ אֲשֶׁ֣ר צִוָּ֔ה מֹשֶׁ֖ה עֶ֥בֶד הָאֱלֹהִֽים׃{פ}
+וְֽאַהֲרֹ֨ן וּבָנָ֜יו מַקְטִירִ֨ים עַל־מִזְבַּ֤ח הָעוֹלָה֙ וְעַל־מִזְבַּ֣ח הַקְּטֹ֔רֶת לְכֹ֕ל מְלֶ֖אכֶת קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים וּלְכַפֵּר֙ עַל־יִשְׂרָאֵ֔ל כְּכֹל֙ אֲשֶׁ֣ר צִוָּ֔ה מֹשֶׁ֖ה עֶ֥בֶד הָאֱלֹהִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4100,7 +4100,7 @@ Merayoth, his son; Amaryah, his son; Achituv, his son;
 [https://torahapp.org/share/book/I%20Chronicles/r/6:38](https://torahapp.org/share/book/I%20Chronicles/r/6:38)
 
 
-צָד֥וֹק בְּנ֖וֹ אֲחִימַ֥עַץ בְּנֽוֹ׃{ס}
+צָד֥וֹק בְּנ֖וֹ אֲחִימַ֥עַץ בְּנֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4148,7 +4148,7 @@ They gave to them Chevron in the land of Judah and its open land roundabout.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:41](https://torahapp.org/share/book/I%20Chronicles/r/6:41)
 
 
-וְאֶת־שְׂדֵ֥ה הָעִ֖יר וְאֶת־חֲצֵרֶ֑יהָ נָתְנ֖וּ לְכָלֵ֥ב בֶּן־יְפֻנֶּֽה׃{ס}
+וְאֶת־שְׂדֵ֥ה הָעִ֖יר וְאֶת־חֲצֵרֶ֑יהָ נָתְנ֖וּ לְכָלֵ֥ב בֶּן־יְפֻנֶּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4196,7 +4196,7 @@ Devir and its open land,
 [https://torahapp.org/share/book/I%20Chronicles/r/6:44](https://torahapp.org/share/book/I%20Chronicles/r/6:44)
 
 
-וְאֶת־עָשָׁן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶֽׁיהָ׃{ס}
+וְאֶת־עָשָׁן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶֽׁיהָ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4212,7 +4212,7 @@ Ashan and its open land, and Beth-shemesh and its open land.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:45](https://torahapp.org/share/book/I%20Chronicles/r/6:45)
 
 
-וּמִמַּטֵּ֣ה בִנְיָמִ֗ן אֶת־גֶּ֤בַע וְאֶת־מִגְרָשֶׁ֙יהָ֙ וְאֶת־עָלֶ֣מֶת וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עֲנָת֖וֹת וְאֶת־מִגְרָשֶׁ֑יהָ כׇּל־עָרֵיהֶ֛ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר בְּמִשְׁפְּחוֹתֵיהֶֽם׃{ס}
+וּמִמַּטֵּ֣ה בִנְיָמִ֗ן אֶת־גֶּ֤בַע וְאֶת־מִגְרָשֶׁ֙יהָ֙ וְאֶת־עָלֶ֣מֶת וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עֲנָת֖וֹת וְאֶת־מִגְרָשֶׁ֑יהָ כׇּל־עָרֵיהֶ֛ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר בְּמִשְׁפְּחוֹתֵיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4228,7 +4228,7 @@ And [they received] from the tribe of Benjamin, [(the aforementioned land having
 [https://torahapp.org/share/book/I%20Chronicles/r/6:46](https://torahapp.org/share/book/I%20Chronicles/r/6:46)
 
 
-וְלִבְנֵ֨י קְהָ֜ת הַנּֽוֹתָרִ֗ים מִמִּשְׁפַּ֣חַת הַמַּטֶּ֡ה מִֽ֠מַּחֲצִ֠ית מַטֵּ֨ה חֲצִ֧י מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר׃{פ}
+וְלִבְנֵ֨י קְהָ֜ת הַנּֽוֹתָרִ֗ים מִמִּשְׁפַּ֣חַת הַמַּטֶּ֡ה מִֽ֠מַּחֲצִ֠ית מַטֵּ֨ה חֲצִ֧י מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4244,7 +4244,7 @@ And for the sons of Kehoth who were left from the family of the tribe, they [wer
 [https://torahapp.org/share/book/I%20Chronicles/r/6:47](https://torahapp.org/share/book/I%20Chronicles/r/6:47)
 
 
-וְלִבְנֵ֨י גֵרְשׁ֜וֹם לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה יִ֠שָּׂשכָ֠ר וּמִמַּטֵּ֨ה אָשֵׁ֜ר וּמִמַּטֵּ֣ה נַפְתָּלִ֗י וּמִמַּטֵּ֤ה מְנַשֶּׁה֙ בַּבָּשָׁ֔ן עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃{ס}
+וְלִבְנֵ֨י גֵרְשׁ֜וֹם לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה יִ֠שָּׂשכָ֠ר וּמִמַּטֵּ֨ה אָשֵׁ֜ר וּמִמַּטֵּ֣ה נַפְתָּלִ֗י וּמִמַּטֵּ֤ה מְנַשֶּׁה֙ בַּבָּשָׁ֔ן עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4260,7 +4260,7 @@ And for the sons of Gershom according to their families: from the tribe of Issac
 [https://torahapp.org/share/book/I%20Chronicles/r/6:48](https://torahapp.org/share/book/I%20Chronicles/r/6:48)
 
 
-לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה רְ֠אוּבֵ֠ן וּֽמִמַּטֵּה־גָ֞ד וּמִמַּטֵּ֤ה זְבֻלוּן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃{ס}
+לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה רְ֠אוּבֵ֠ן וּֽמִמַּטֵּה־גָ֞ד וּמִמַּטֵּ֤ה זְבֻלוּן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4292,7 +4292,7 @@ And the children of Israel gave to the Levites the cities and their open land.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:50](https://torahapp.org/share/book/I%20Chronicles/r/6:50)
 
 
-וַיִּתְּנ֣וּ בַגּוֹרָ֗ל מִמַּטֵּ֤ה בְנֵֽי־יְהוּדָה֙ וּמִמַּטֵּ֣ה בְנֵֽי־שִׁמְע֔וֹן וּמִמַּטֵּ֖ה בְּנֵ֣י בִנְיָמִ֑ן אֵ֚ת הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־יִקְרְא֥וּ אֶתְהֶ֖ם בְּשֵׁמֽוֹת׃{ס}
+וַיִּתְּנ֣וּ בַגּוֹרָ֗ל מִמַּטֵּ֤ה בְנֵֽי־יְהוּדָה֙ וּמִמַּטֵּ֣ה בְנֵֽי־שִׁמְע֔וֹן וּמִמַּטֵּ֖ה בְּנֵ֣י בִנְיָמִ֑ן אֵ֚ת הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־יִקְרְא֥וּ אֶתְהֶ֖ם בְּשֵׁמֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4372,7 +4372,7 @@ And Ayalon and its open land and Gath-rimon and its open land.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:55](https://torahapp.org/share/book/I%20Chronicles/r/6:55)
 
 
-וּמִֽמַּחֲצִית֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־עָנֵר֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בִּלְעָ֖ם וְאֶת־מִגְרָשֶׁ֑יהָ לְמִשְׁפַּ֥חַת לִבְנֵֽי־קְהָ֖ת הַנּוֹתָרִֽים׃{פ}
+וּמִֽמַּחֲצִית֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־עָנֵר֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בִּלְעָ֖ם וְאֶת־מִגְרָשֶׁ֑יהָ לְמִשְׁפַּ֥חַת לִבְנֵֽי־קְהָ֖ת הַנּוֹתָרִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4420,7 +4420,7 @@ And from the tribe of Issacher, Kedesh and its open land and Davrath and its ope
 [https://torahapp.org/share/book/I%20Chronicles/r/6:58](https://torahapp.org/share/book/I%20Chronicles/r/6:58)
 
 
-וְאֶת־רָאמוֹת֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עָנֵ֖ם וְאֶת־מִגְרָשֶֽׁיהָ׃{ס}
+וְאֶת־רָאמוֹת֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עָנֵ֖ם וְאֶת־מִגְרָשֶֽׁיהָ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4452,7 +4452,7 @@ And from the tribe of Asher: Mashal and its open land and Avdon and its open lan
 [https://torahapp.org/share/book/I%20Chronicles/r/6:60](https://torahapp.org/share/book/I%20Chronicles/r/6:60)
 
 
-וְאֶת־חוּקֹק֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־רְחֹ֖ב וְאֶת־מִגְרָשֶֽׁיהָ׃{ס}
+וְאֶת־חוּקֹק֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־רְחֹ֖ב וְאֶת־מִגְרָשֶֽׁיהָ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4468,7 +4468,7 @@ And Chukok and its open land and Rechov and its open land.
 [https://torahapp.org/share/book/I%20Chronicles/r/6:61](https://torahapp.org/share/book/I%20Chronicles/r/6:61)
 
 
-וּמִמַּטֵּ֣ה נַפְתָּלִ֗י אֶת־קֶ֤דֶשׁ בַּגָּלִיל֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־חַמּ֖וֹן וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־קִרְיָתַ֖יִם וְאֶת־מִגְרָשֶֽׁיהָ׃{ס}
+וּמִמַּטֵּ֣ה נַפְתָּלִ֗י אֶת־קֶ֤דֶשׁ בַּגָּלִיל֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־חַמּ֖וֹן וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־קִרְיָתַ֖יִם וְאֶת־מִגְרָשֶֽׁיהָ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4548,7 +4548,7 @@ And from the tribe of Gad: Ra'amoth in the Gilead and its open land and Machanay
 [https://torahapp.org/share/book/I%20Chronicles/r/6:66](https://torahapp.org/share/book/I%20Chronicles/r/6:66)
 
 
-וְאֶת־חֶשְׁבּוֹן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־יַעְזֵ֖יר וְאֶת־מִגְרָשֶֽׁיהָ׃{ס}
+וְאֶת־חֶשְׁבּוֹן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־יַעְזֵ֖יר וְאֶת־מִגְרָשֶֽׁיהָ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4567,7 +4567,7 @@ And Cheshbon and its open land and Yazer and its open land.
 [https://torahapp.org/share/book/I%20Chronicles/r/7:1](https://torahapp.org/share/book/I%20Chronicles/r/7:1)
 
 
-וְלִבְנֵ֣י יִשָּׂשכָ֗ר תּוֹלָ֧ע וּפוּאָ֛ה (ישיב) [יָשׁ֥וּב] וְשִׁמְר֖וֹן אַרְבָּעָֽה׃{ס}
+וְלִבְנֵ֣י יִשָּׂשכָ֗ר תּוֹלָ֧ע וּפוּאָ֛ה (ישיב) [יָשׁ֥וּב] וְשִׁמְר֖וֹן אַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4583,7 +4583,7 @@ The sons of Issachar: Tola and Puah, Yashuv and Shimron — four.
 [https://torahapp.org/share/book/I%20Chronicles/r/7:2](https://torahapp.org/share/book/I%20Chronicles/r/7:2)
 
 
-וּבְנֵ֣י תוֹלָ֗ע עֻזִּ֡י וּרְפָיָ֡ה וִ֠ירִיאֵ֠ל וְיַחְמַ֨י וְיִבְשָׂ֜ם וּשְׁמוּאֵ֗ל רָאשִׁ֤ים לְבֵית־אֲבוֹתָם֙ לְתוֹלָ֔ע גִּבּ֥וֹרֵי חַ֖יִל לְתֹלְדוֹתָ֑ם מִסְפָּרָם֙ בִּימֵ֣י דָוִ֔יד עֶשְׂרִֽים־וּשְׁנַ֥יִם אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃{ס}
+וּבְנֵ֣י תוֹלָ֗ע עֻזִּ֡י וּרְפָיָ֡ה וִ֠ירִיאֵ֠ל וְיַחְמַ֨י וְיִבְשָׂ֜ם וּשְׁמוּאֵ֗ל רָאשִׁ֤ים לְבֵית־אֲבוֹתָם֙ לְתוֹלָ֔ע גִּבּ֥וֹרֵי חַ֖יִל לְתֹלְדוֹתָ֑ם מִסְפָּרָם֙ בִּימֵ֣י דָוִ֔יד עֶשְׂרִֽים־וּשְׁנַ֥יִם אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4631,7 +4631,7 @@ And among them, in their genderings, by the house of their fathers, ranks for wa
 [https://torahapp.org/share/book/I%20Chronicles/r/7:5](https://torahapp.org/share/book/I%20Chronicles/r/7:5)
 
 
-וַאֲחֵיהֶ֗ם לְכֹל֙ מִשְׁפְּח֣וֹת יִשָּׂשכָ֔ר גִּבּוֹרֵ֖י חֲיָלִ֑ים שְׁמוֹנִ֤ים וְשִׁבְעָה֙ אֶ֔לֶף הִתְיַחְשָׂ֖ם לַכֹּֽל׃{ס}
+וַאֲחֵיהֶ֗ם לְכֹל֙ מִשְׁפְּח֣וֹת יִשָּׂשכָ֔ר גִּבּוֹרֵ֖י חֲיָלִ֑ים שְׁמוֹנִ֤ים וְשִׁבְעָה֙ אֶ֔לֶף הִתְיַחְשָׂ֖ם לַכֹּֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4759,7 +4759,7 @@ And Shupim and Chupim, the sons of Ir, (and) Chushim, the sons of Acher.
 [https://torahapp.org/share/book/I%20Chronicles/r/7:13](https://torahapp.org/share/book/I%20Chronicles/r/7:13)
 
 
-בְּנֵ֣י נַפְתָּלִ֗י יַחֲצִיאֵ֧ל וְגוּנִ֛י וְיֵ֥צֶר וְשַׁלּ֖וּם בְּנֵ֥י בִלְהָֽה׃{פ}
+בְּנֵ֣י נַפְתָּלִ֗י יַחֲצִיאֵ֧ל וְגוּנִ֛י וְיֵ֥צֶר וְשַׁלּ֖וּם בְּנֵ֥י בִלְהָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4855,7 +4855,7 @@ And his sister, who reigned [in Gilead], bore Ashihod and Aviezer and Machlah.
 [https://torahapp.org/share/book/I%20Chronicles/r/7:19](https://torahapp.org/share/book/I%20Chronicles/r/7:19)
 
 
-וַיִּהְי֖וּ בְּנֵ֣י שְׁמִידָ֑ע אַחְיָ֣ן וָשֶׁ֔כֶם וְלִקְחִ֖י וַאֲנִיעָֽם׃{פ}
+וַיִּהְי֖וּ בְּנֵ֣י שְׁמִידָ֑ע אַחְיָ֣ן וָשֶׁ֔כֶם וְלִקְחִ֖י וַאֲנִיעָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5015,7 +5015,7 @@ And their holding and dwelling was Beth-el and its villages, and, to the east, N
 [https://torahapp.org/share/book/I%20Chronicles/r/7:29](https://torahapp.org/share/book/I%20Chronicles/r/7:29)
 
 
-וְעַל־יְדֵ֣י בְנֵֽי־מְנַשֶּׁ֗ה בֵּית־שְׁאָ֤ן וּבְנֹתֶ֙יהָ֙ תַּעְנַ֣ךְ וּבְנֹתֶ֔יהָ מְגִדּ֥וֹ וּבְנוֹתֶ֖יהָ דּ֣וֹר וּבְנוֹתֶ֑יהָ בְּאֵ֙לֶּה֙ יָֽשְׁב֔וּ בְּנֵ֥י יוֹסֵ֖ף בֶּן־יִשְׂרָאֵֽל׃{פ}
+וְעַל־יְדֵ֣י בְנֵֽי־מְנַשֶּׁ֗ה בֵּית־שְׁאָ֤ן וּבְנֹתֶ֙יהָ֙ תַּעְנַ֣ךְ וּבְנֹתֶ֔יהָ מְגִדּ֥וֹ וּבְנוֹתֶ֖יהָ דּ֣וֹר וּבְנוֹתֶ֑יהָ בְּאֵ֙לֶּה֙ יָֽשְׁב֔וּ בְּנֵ֥י יוֹסֵ֖ף בֶּן־יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5191,7 +5191,7 @@ And the sons of Ulla: Arach and Chaniel and Ritzya.
 [https://torahapp.org/share/book/I%20Chronicles/r/7:40](https://torahapp.org/share/book/I%20Chronicles/r/7:40)
 
 
-כׇּל־אֵ֣לֶּה בְנֵֽי־אָ֠שֵׁ֠ר רָאשֵׁ֨י בֵית־הָאָב֤וֹת בְּרוּרִים֙ גִּבּוֹרֵ֣י חֲיָלִ֔ים רָאשֵׁ֖י הַנְּשִׂיאִ֑ים וְהִתְיַחְשָׂ֤ם בַּצָּבָא֙ בַּמִּלְחָמָ֔ה מִסְפָּרָ֣ם אֲנָשִׁ֔ים עֶשְׂרִ֥ים וְשִׁשָּׁ֖ה אָֽלֶף׃{ס}
+כׇּל־אֵ֣לֶּה בְנֵֽי־אָ֠שֵׁ֠ר רָאשֵׁ֨י בֵית־הָאָב֤וֹת בְּרוּרִים֙ גִּבּוֹרֵ֣י חֲיָלִ֔ים רָאשֵׁ֖י הַנְּשִׂיאִ֑ים וְהִתְיַחְשָׂ֤ם בַּצָּבָא֙ בַּמִּלְחָמָ֔ה מִסְפָּרָ֣ם אֲנָשִׁ֔ים עֶשְׂרִ֥ים וְשִׁשָּׁ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -5706,7 +5706,7 @@ and Gedor and Achyo and Zacher.
 [https://torahapp.org/share/book/I%20Chronicles/r/8:32](https://torahapp.org/share/book/I%20Chronicles/r/8:32)
 
 
-וּמִקְל֖וֹת הוֹלִ֣יד אֶת־שִׁמְאָ֑ה וְאַף־הֵ֗מָּה נֶ֧גֶד אֲחֵיהֶ֛ם יָשְׁב֥וּ בִירוּשָׁלַ֖͏ִם עִם־אֲחֵיהֶֽם׃{ס}
+וּמִקְל֖וֹת הוֹלִ֣יד אֶת־שִׁמְאָ֑ה וְאַף־הֵ֗מָּה נֶ֧גֶד אֲחֵיהֶ֛ם יָשְׁב֥וּ בִירוּשָׁלַ֖͏ִם עִם־אֲחֵיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -5802,7 +5802,7 @@ And Motza begot Binah; Rafa, his [(Binah's)] son; Elassah, his son; Atzel, his s
 [https://torahapp.org/share/book/I%20Chronicles/r/8:38](https://torahapp.org/share/book/I%20Chronicles/r/8:38)
 
 
-וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם׀בֹּ֙כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן כׇּל־אֵ֖לֶּה בְּנֵ֥י אָצַֽל׃
+וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם ׀ בֹּ֙כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן כׇּל־אֵ֖לֶּה בְּנֵ֥י אָצַֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5834,7 +5834,7 @@ And the sons of Eshek, his brother: Ullam, his first-born; Yeush, the second; an
 [https://torahapp.org/share/book/I%20Chronicles/r/8:40](https://torahapp.org/share/book/I%20Chronicles/r/8:40)
 
 
-וַיִּהְי֣וּ בְנֵֽי־א֠וּלָ֠ם אֲנָשִׁ֨ים גִּבּוֹרֵי־חַ֜יִל דֹּ֣רְכֵי קֶ֗שֶׁת וּמַרְבִּ֤ים בָּנִים֙ וּבְנֵ֣י בָנִ֔ים מֵאָ֖ה וַחֲמִשִּׁ֑ים כׇּל־אֵ֖לֶּה מִבְּנֵ֥י בִנְיָמִֽן׃{פ}
+וַיִּהְי֣וּ בְנֵֽי־א֠וּלָ֠ם אֲנָשִׁ֨ים גִּבּוֹרֵי־חַ֜יִל דֹּ֣רְכֵי קֶ֗שֶׁת וּמַרְבִּ֤ים בָּנִים֙ וּבְנֵ֣י בָנִ֔ים מֵאָ֖ה וַחֲמִשִּׁ֑ים כׇּל־אֵ֖לֶּה מִבְּנֵ֥י בִנְיָמִֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5853,7 +5853,7 @@ And the sons of Ullam were mighty men of valor, drawers of he bow, and multiplyi
 [https://torahapp.org/share/book/I%20Chronicles/r/9:1](https://torahapp.org/share/book/I%20Chronicles/r/9:1)
 
 
-וְכׇל־יִשְׂרָאֵל֙ הִתְיַחְשׂ֔וּ וְהִנָּ֣ם כְּתוּבִ֔ים עַל־סֵ֖פֶר מַלְכֵ֣י יִשְׂרָאֵ֑ל וִיהוּדָ֛ה הׇגְל֥וּ לְבָבֶ֖ל בְּמַעֲלָֽם׃{ס}
+וְכׇל־יִשְׂרָאֵל֙ הִתְיַחְשׂ֔וּ וְהִנָּ֣ם כְּתוּבִ֔ים עַל־סֵ֖פֶר מַלְכֵ֣י יִשְׂרָאֵ֑ל וִיהוּדָ֛ה הׇגְל֥וּ לְבָבֶ֖ל בְּמַעֲלָֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -5901,7 +5901,7 @@ And in Jerusalem there settled [(only those)] from the sons of Judah, from the s
 [https://torahapp.org/share/book/I%20Chronicles/r/9:4](https://torahapp.org/share/book/I%20Chronicles/r/9:4)
 
 
-עוּתַ֨י בֶּן־עַמִּיה֤וּד בֶּן־עׇמְרִי֙ בֶּן־אִמְרִ֣י בֶן־(בנימן)־[בָּנִ֔י מִן־]בְּנֵי־פֶ֖רֶץ בֶּן־יְהוּדָֽה׃{ס}
+עוּתַ֨י בֶּן־עַמִּיה֤וּד בֶּן־עׇמְרִי֙ בֶּן־אִמְרִ֣י בֶן־(בנימן)־[בָּנִ֔י מִן־]בְּנֵי־פֶ֖רֶץ בֶּן־יְהוּדָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -5981,7 +5981,7 @@ and Yivneyah the son of Yerocham and Elah the son of Uzzi the son of Michri and 
 [https://torahapp.org/share/book/I%20Chronicles/r/9:9](https://torahapp.org/share/book/I%20Chronicles/r/9:9)
 
 
-וַֽאֲחֵיהֶם֙ לְתֹ֣לְדוֹתָ֔ם תְּשַׁ֥ע מֵא֖וֹת וַחֲמִשִּׁ֣ים וְשִׁשָּׁ֑ה כׇּל־אֵ֣לֶּה אֲנָשִׁ֔ים רָאשֵׁ֥י אָב֖וֹת לְבֵ֥ית אֲבֹתֵיהֶֽם׃{ס}
+וַֽאֲחֵיהֶם֙ לְתֹ֣לְדוֹתָ֔ם תְּשַׁ֥ע מֵא֖וֹת וַחֲמִשִּׁ֣ים וְשִׁשָּׁ֑ה כׇּל־אֵ֣לֶּה אֲנָשִׁ֔ים רָאשֵׁ֥י אָב֖וֹת לְבֵ֥ית אֲבֹתֵיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6013,7 +6013,7 @@ And from the Cohanim: Yedayah and Yehoyariv and Yachin.
 [https://torahapp.org/share/book/I%20Chronicles/r/9:11](https://torahapp.org/share/book/I%20Chronicles/r/9:11)
 
 
-וַעֲזַרְיָ֨ה בֶן־חִלְקִיָּ֜ה בֶּן־מְשֻׁלָּ֣ם בֶּן־צָד֗וֹק בֶּן־מְרָיוֹת֙ בֶּן־אֲחִיט֔וּב נְגִ֖יד בֵּ֥ית הָאֱלֹהִֽים׃{ס}
+וַעֲזַרְיָ֨ה בֶן־חִלְקִיָּ֜ה בֶּן־מְשֻׁלָּ֣ם בֶּן־צָד֗וֹק בֶּן־מְרָיוֹת֙ בֶּן־אֲחִיט֔וּב נְגִ֖יד בֵּ֥ית הָאֱלֹהִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6157,7 +6157,7 @@ And Shalum the son of Korei the son of Evyasaf the son of Korach and his brother
 [https://torahapp.org/share/book/I%20Chronicles/r/9:20](https://torahapp.org/share/book/I%20Chronicles/r/9:20)
 
 
-וּפִֽינְחָ֣ס בֶּן־אֶלְעָזָ֗ר נָגִ֨יד הָיָ֧ה עֲלֵיהֶ֛ם לְפָנִ֖ים יְהֹוָ֥ה׀עִמּֽוֹ׃
+וּפִֽינְחָ֣ס בֶּן־אֶלְעָזָ֗ר נָגִ֨יד הָיָ֧ה עֲלֵיהֶ֛ם לְפָנִ֖ים יְהֹוָ֥ה ׀ עִמּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6381,7 +6381,7 @@ But these singers [viz. 6:16], the heads of the fathers' [houses] of the Levites
 [https://torahapp.org/share/book/I%20Chronicles/r/9:34](https://torahapp.org/share/book/I%20Chronicles/r/9:34)
 
 
-אֵ֩לֶּה֩ רָאשֵׁ֨י הָאָב֧וֹת לַלְוִיִּ֛ם לְתֹלְדוֹתָ֖ם רָאשִׁ֑ים אֵ֖לֶּה יָשְׁב֥וּ בִירוּשָׁלָֽ͏ִם׃{ס}
+אֵ֩לֶּה֩ רָאשֵׁ֨י הָאָב֧וֹת לַלְוִיִּ֛ם לְתֹלְדוֹתָ֖ם רָאשִׁ֑ים אֵ֖לֶּה יָשְׁב֥וּ בִירוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6445,7 +6445,7 @@ and Gedor and Achyo and Zecharyah and Mikloth.
 [https://torahapp.org/share/book/I%20Chronicles/r/9:38](https://torahapp.org/share/book/I%20Chronicles/r/9:38)
 
 
-וּמִקְל֖וֹת הוֹלִ֣יד אֶת־שִׁמְאָ֑ם וְאַף־הֵ֗ם נֶ֧גֶד אֲחֵיהֶ֛ם יָשְׁב֥וּ בִירוּשָׁלַ֖͏ִם עִם־אֲחֵיהֶֽם׃{ס}
+וּמִקְל֖וֹת הוֹלִ֣יד אֶת־שִׁמְאָ֑ם וְאַף־הֵ֗ם נֶ֧גֶד אֲחֵיהֶ֛ם יָשְׁב֥וּ בִירוּשָׁלַ֖͏ִם עִם־אֲחֵיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6541,7 +6541,7 @@ And Motza begot Binah; Rafa, his [(Binah's)] son; Elassah, his son.
 [https://torahapp.org/share/book/I%20Chronicles/r/9:44](https://torahapp.org/share/book/I%20Chronicles/r/9:44)
 
 
-וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם׀בֹּ֙כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן אֵ֖לֶּה בְּנֵ֥י אָצַֽל׃{פ}
+וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם ׀ בֹּ֙כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן אֵ֖לֶּה בְּנֵ֥י אָצַֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6608,7 +6608,7 @@ And the battle pressed hard on Saul, and he was found by archers, and he was sor
 [https://torahapp.org/share/book/I%20Chronicles/r/10:4](https://torahapp.org/share/book/I%20Chronicles/r/10:4)
 
 
-וַיֹּ֣אמֶר שָׁאוּל֩ אֶל־נֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣**׀** וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָבֹ֜אוּ הָעֲרֵלִ֤ים הָאֵ֙לֶּה֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד{ס}וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃
+וַיֹּ֣אמֶר שָׁאוּל֩ אֶל־נֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣ **׀** וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָבֹ֜אוּ הָעֲרֵלִ֤ים הָאֵ֙לֶּה֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד {ס} וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6624,7 +6624,7 @@ And Saul said to his weapon bearer: Draw your sword and run me through with it, 
 [https://torahapp.org/share/book/I%20Chronicles/r/10:5](https://torahapp.org/share/book/I%20Chronicles/r/10:5)
 
 
-וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־הַחֶ֖רֶב וַיָּמֹֽת׃{ס}
+וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־הַחֶ֖רֶב וַיָּמֹֽת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6656,7 +6656,7 @@ And Saul died, and his three sons, and all his household; together they died.
 [https://torahapp.org/share/book/I%20Chronicles/r/10:7](https://torahapp.org/share/book/I%20Chronicles/r/10:7)
 
 
-וַ֠יִּרְא֠וּ כׇּל־אִ֨ישׁ יִשְׂרָאֵ֤ל אֲשֶׁר־בָּעֵ֙מֶק֙ כִּ֣י נָ֔סוּ וְכִי־מֵ֖תוּ שָׁא֣וּל וּבָנָ֑יו וַיַּעַזְב֤וּ עָֽרֵיהֶם֙ וַיָּנֻ֔סוּ וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים וַיֵּשְׁב֖וּ בָּהֶֽם׃{ס}
+וַ֠יִּרְא֠וּ כׇּל־אִ֨ישׁ יִשְׂרָאֵ֤ל אֲשֶׁר־בָּעֵ֙מֶק֙ כִּ֣י נָ֔סוּ וְכִי־מֵ֖תוּ שָׁא֣וּל וּבָנָ֑יו וַיַּעַזְב֤וּ עָֽרֵיהֶם֙ וַיָּנֻ֔סוּ וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים וַיֵּשְׁב֖וּ בָּהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6704,7 +6704,7 @@ And they stripped him, and they took up his head and his armor, and they sent [t
 [https://torahapp.org/share/book/I%20Chronicles/r/10:10](https://torahapp.org/share/book/I%20Chronicles/r/10:10)
 
 
-וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית אֱלֹהֵיהֶ֑ם וְאֶת־גֻּלְגׇּלְתּ֥וֹ תָקְע֖וּ בֵּ֥ית דָּגֽוֹן׃{ס}
+וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית אֱלֹהֵיהֶ֑ם וְאֶת־גֻּלְגׇּלְתּ֥וֹ תָקְע֖וּ בֵּ֥ית דָּגֽוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6768,7 +6768,7 @@ And Saul died because of his faithlessness, wherein he was faithless to the L-rd
 [https://torahapp.org/share/book/I%20Chronicles/r/10:14](https://torahapp.org/share/book/I%20Chronicles/r/10:14)
 
 
-וְלֹא־דָרַ֥שׁ בַּיהֹוָ֖ה וַיְמִיתֵ֑הוּ וַיַּסֵּב֙ אֶת־הַמְּלוּכָ֔ה לְדָוִ֖יד בֶּן־יִשָֽׁי׃{פ}
+וְלֹא־דָרַ֥שׁ בַּיהֹוָ֖ה וַיְמִיתֵ֑הוּ וַיַּסֵּב֙ אֶת־הַמְּלוּכָ֔ה לְדָוִ֖יד בֶּן־יִשָֽׁי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6819,7 +6819,7 @@ Also of yore, also when Saul was king, it was you who led Israel out and brought
 [https://torahapp.org/share/book/I%20Chronicles/r/11:3](https://torahapp.org/share/book/I%20Chronicles/r/11:3)
 
 
-וַ֠יָּבֹ֠אוּ כׇּל־זִקְנֵ֨י יִשְׂרָאֵ֤ל אֶל־הַמֶּ֙לֶךְ֙ חֶבְר֔וֹנָה וַיִּכְרֹת֩ לָהֶ֨ם דָּוִ֥יד בְּרִ֛ית בְּחֶבְר֖וֹן לִפְנֵ֣י יְהֹוָ֑ה וַיִּמְשְׁח֨וּ אֶת־דָּוִ֤יד לְמֶ֙לֶךְ֙ עַל־יִשְׂרָאֵ֔ל כִּדְבַ֥ר יְהֹוָ֖ה בְּיַד־שְׁמוּאֵֽל׃{ס}
+וַ֠יָּבֹ֠אוּ כׇּל־זִקְנֵ֨י יִשְׂרָאֵ֤ל אֶל־הַמֶּ֙לֶךְ֙ חֶבְר֔וֹנָה וַיִּכְרֹת֩ לָהֶ֨ם דָּוִ֥יד בְּרִ֛ית בְּחֶבְר֖וֹן לִפְנֵ֣י יְהֹוָ֑ה וַיִּמְשְׁח֨וּ אֶת־דָּוִ֤יד לְמֶ֙לֶךְ֙ עַל־יִשְׂרָאֵ֔ל כִּדְבַ֥ר יְהֹוָ֖ה בְּיַד־שְׁמוּאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -6915,7 +6915,7 @@ And he built the city roundabout the milo [(a low-walled enclosure encircling th
 [https://torahapp.org/share/book/I%20Chronicles/r/11:9](https://torahapp.org/share/book/I%20Chronicles/r/11:9)
 
 
-וַיֵּ֥לֶךְ דָּוִ֖יד הָל֣וֹךְ וְגָד֑וֹל וַיהֹוָ֥ה צְבָא֖וֹת עִמּֽוֹ׃{פ}
+וַיֵּ֥לֶךְ דָּוִ֖יד הָל֣וֹךְ וְגָד֑וֹל וַיהֹוָ֥ה צְבָא֖וֹת עִמּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6931,7 +6931,7 @@ And David grew ever greater, and the L-rd of hosts was with him.
 [https://torahapp.org/share/book/I%20Chronicles/r/11:10](https://torahapp.org/share/book/I%20Chronicles/r/11:10)
 
 
-וְאֵ֨לֶּה רָאשֵׁ֤י הַגִּבֹּרִים֙ אֲשֶׁ֣ר לְדָוִ֔יד הַמִּתְחַזְּקִ֨ים עִמּ֧וֹ בְמַלְכוּת֛וֹ עִם־כׇּל־יִשְׂרָאֵ֖ל לְהַמְלִיכ֑וֹ כִּדְבַ֥ר יְהֹוָ֖ה עַל־יִשְׂרָאֵֽל׃{ס}
+וְאֵ֨לֶּה רָאשֵׁ֤י הַגִּבֹּרִים֙ אֲשֶׁ֣ר לְדָוִ֔יד הַמִּתְחַזְּקִ֨ים עִמּ֧וֹ בְמַלְכוּת֛וֹ עִם־כׇּל־יִשְׂרָאֵ֖ל לְהַמְלִיכ֑וֹ כִּדְבַ֥ר יְהֹוָ֖ה עַל־יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7107,7 +7107,7 @@ And Avishai the brother of Yoav was the head of the three. He would brandish his
 [https://torahapp.org/share/book/I%20Chronicles/r/11:21](https://torahapp.org/share/book/I%20Chronicles/r/11:21)
 
 
-מִן־הַשְּׁלוֹשָׁ֤ה בַשְּׁנַ֙יִם֙ נִכְבָּ֔ד וַיְהִ֥י לָהֶ֖ם לְשָׂ֑ר וְעַד־הַשְּׁלוֹשָׁ֖ה לֹא־בָֽא׃{ס}
+מִן־הַשְּׁלוֹשָׁ֤ה בַשְּׁנַ֙יִם֙ נִכְבָּ֔ד וַיְהִ֥י לָהֶ֖ם לְשָׂ֑ר וְעַד־הַשְּׁלוֹשָׁ֖ה לֹא־בָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7139,7 +7139,7 @@ Benaya the son of Yehoyada, the son of a valiant man of Qavże᾽el, who had don
 [https://torahapp.org/share/book/I%20Chronicles/r/11:23](https://torahapp.org/share/book/I%20Chronicles/r/11:23)
 
 
-וְהֽוּא־הִכָּה֩ אֶת־הָאִ֨ישׁ הַמִּצְרִ֜י אִ֥ישׁ מִדָּ֣ה**׀** חָמֵ֣שׁ בָּאַמָּ֗ה וּבְיַ֨ד הַמִּצְרִ֤י חֲנִית֙ כִּמְנ֣וֹר אֹֽרְגִ֔ים וַיֵּ֥רֶד אֵלָ֖יו בַּשָּׁ֑בֶט וַיִּגְזֹ֤ל אֶֽת־הַחֲנִית֙ מִיַּ֣ד הַמִּצְרִ֔י וַיַּהַרְגֵ֖הוּ בַּחֲנִיתֽוֹ׃
+וְהֽוּא־הִכָּה֩ אֶת־הָאִ֨ישׁ הַמִּצְרִ֜י אִ֥ישׁ מִדָּ֣ה **׀** חָמֵ֣שׁ בָּאַמָּ֗ה וּבְיַ֨ד הַמִּצְרִ֤י חֲנִית֙ כִּמְנ֣וֹר אֹֽרְגִ֔ים וַיֵּ֥רֶד אֵלָ֖יו בַּשָּׁ֑בֶט וַיִּגְזֹ֤ל אֶֽת־הַחֲנִית֙ מִיַּ֣ד הַמִּצְרִ֔י וַיַּהַרְגֵ֖הוּ בַּחֲנִיתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7171,7 +7171,7 @@ These (things) were done by Benayahu the son of Yehoyada, and he had a name amon
 [https://torahapp.org/share/book/I%20Chronicles/r/11:25](https://torahapp.org/share/book/I%20Chronicles/r/11:25)
 
 
-מִן־הַשְּׁלוֹשִׁ֗ים הִנּ֤וֹ נִכְבָּד֙ ה֔וּא וְאֶל־הַשְּׁלֹשָׁ֖ה לֹא־בָ֑א וַיְשִׂימֵ֥הוּ דָוִ֖יד עַל־מִשְׁמַעְתּֽוֹ׃{ס}
+מִן־הַשְּׁלוֹשִׁ֗ים הִנּ֤וֹ נִכְבָּד֙ ה֔וּא וְאֶל־הַשְּׁלֹשָׁ֖ה לֹא־בָ֑א וַיְשִׂימֵ֥הוּ דָוִ֖יד עַל־מִשְׁמַעְתּֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7187,7 +7187,7 @@ Of the officers he was most honored, but he did not approach the three. And Davi
 [https://torahapp.org/share/book/I%20Chronicles/r/11:26](https://torahapp.org/share/book/I%20Chronicles/r/11:26)
 
 
-וְגִבּוֹרֵ֖י הַחֲיָלִ֑ים עֲשָׂהאֵל֙ אֲחִ֣י יוֹאָ֔ב{ס}אֶלְחָנָ֥ן בֶּן־דּוֹד֖וֹ מִבֵּ֥ית לָֽחֶם׃{ס}
+וְגִבּוֹרֵ֖י הַחֲיָלִ֑ים עֲשָׂהאֵל֙ אֲחִ֣י יוֹאָ֔ב {ס} אֶלְחָנָ֥ן בֶּן־דּוֹד֖וֹ מִבֵּ֥ית לָֽחֶם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7203,7 +7203,7 @@ The chief of the soldiers: Asahel the brother of Yoav, Elchanan the son of Dodo 
 [https://torahapp.org/share/book/I%20Chronicles/r/11:27](https://torahapp.org/share/book/I%20Chronicles/r/11:27)
 
 
-שַׁמּוֹת֙ הַהֲרוֹרִ֔י{ס}חֶ֖לֶץ הַפְּלוֹנִֽי׃{ס}
+שַׁמּוֹת֙ הַהֲרוֹרִ֔י {ס} חֶ֖לֶץ הַפְּלוֹנִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7219,7 +7219,7 @@ Shamoth the Harorite, Cheletz the Plonite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:28](https://torahapp.org/share/book/I%20Chronicles/r/11:28)
 
 
-עִירָ֤א בֶן־עִקֵּשׁ֙ הַתְּקוֹעִ֔י{ס}אֲבִיעֶ֖זֶר הָעַנְּתוֹתִֽי׃{ס}
+עִירָ֤א בֶן־עִקֵּשׁ֙ הַתְּקוֹעִ֔י {ס} אֲבִיעֶ֖זֶר הָעַנְּתוֹתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7235,7 +7235,7 @@ Ira the son of Ikesh the Teko'ite, Aviezer the Anthothite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:29](https://torahapp.org/share/book/I%20Chronicles/r/11:29)
 
 
-סִבְּכַי֙ הַחֻ֣שָׁתִ֔י{ס}עִילַ֖י הָאֲחוֹחִֽי׃{ס}
+סִבְּכַי֙ הַחֻ֣שָׁתִ֔י {ס} עִילַ֖י הָאֲחוֹחִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7251,7 +7251,7 @@ Sivchai the Chushathite, Illai the Achochite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:30](https://torahapp.org/share/book/I%20Chronicles/r/11:30)
 
 
-מַהְרַי֙ הַנְּטֹ֣פָתִ֔י{ס}חֵ֥לֶד בֶּֽן־בַּעֲנָ֖ה הַנְּטוֹפָתִֽי׃{ס}
+מַהְרַי֙ הַנְּטֹ֣פָתִ֔י {ס} חֵ֥לֶד בֶּֽן־בַּעֲנָ֖ה הַנְּטוֹפָתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7263,7 +7263,7 @@ Maharay the Netofatite, Ḥeled the son of Ba῾ana the Netofatite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:31](https://torahapp.org/share/book/I%20Chronicles/r/11:31)
 
 
-אִיתַ֣י בֶּן־רִיבַ֗י מִגִּבְעַת֙ בְּנֵ֣י בִנְיָמִ֔ן{ס}בְּנָיָ֖ה הַפִּרְעָתֹנִֽי׃{ס}
+אִיתַ֣י בֶּן־רִיבַ֗י מִגִּבְעַת֙ בְּנֵ֣י בִנְיָמִ֔ן {ס} בְּנָיָ֖ה הַפִּרְעָתֹנִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7279,7 +7279,7 @@ Ithai the son of Rivai of Giveah of the sons of Benjamin, Benayah the Pirathonit
 [https://torahapp.org/share/book/I%20Chronicles/r/11:32](https://torahapp.org/share/book/I%20Chronicles/r/11:32)
 
 
-חוּרַי֙ מִנַּ֣חֲלֵי גָ֔עַשׁ{ס}אֲבִיאֵ֖ל הָעַרְבָתִֽי׃{ס}
+חוּרַי֙ מִנַּ֣חֲלֵי גָ֔עַשׁ {ס} אֲבִיאֵ֖ל הָעַרְבָתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7295,7 +7295,7 @@ Churai of Nachalei-ga'ash, Aviel the Arvathite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:33](https://torahapp.org/share/book/I%20Chronicles/r/11:33)
 
 
-עַזְמָ֙וֶת֙ הַבַּ֣חֲרוּמִ֔י{ס}אֶלְיַחְבָּ֖א הַשַּׁעַלְבֹנִֽי׃{ס}
+עַזְמָ֙וֶת֙ הַבַּ֣חֲרוּמִ֔י {ס} אֶלְיַחְבָּ֖א הַשַּׁעַלְבֹנִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7311,7 +7311,7 @@ Azmaveth the Bacharumite, Elyachba the Sha'alvonite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:34](https://torahapp.org/share/book/I%20Chronicles/r/11:34)
 
 
-בְּנֵ֗י הָשֵׁם֙ הַגִּ֣זוֹנִ֔י{ס}יוֹנָתָ֥ן בֶּן־שָׁגֵ֖ה הַהֲרָרִֽי׃{ס}
+בְּנֵ֗י הָשֵׁם֙ הַגִּ֣זוֹנִ֔י {ס} יוֹנָתָ֥ן בֶּן־שָׁגֵ֖ה הַהֲרָרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7327,7 +7327,7 @@ the sons of Hashem the Gizonite, Jonathan the son of Shageh the Hararite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:35](https://torahapp.org/share/book/I%20Chronicles/r/11:35)
 
 
-אֲחִיאָ֧ם בֶּן־שָׂכָ֛ר הַהֲרָרִ֖י{ס}אֱלִיפַ֥ל בֶּן־אֽוּר׃{ס}
+אֲחִיאָ֧ם בֶּן־שָׂכָ֛ר הַהֲרָרִ֖י {ס} אֱלִיפַ֥ל בֶּן־אֽוּר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7343,7 +7343,7 @@ Achiam the son of Sachar the Hararite, Elifal the son of Ur,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:36](https://torahapp.org/share/book/I%20Chronicles/r/11:36)
 
 
-חֵ֚פֶר הַמְּכֵ֣רָתִ֔י אֲחִיָּ֖ה הַפְּלֹנִֽי׃{ס}
+חֵ֚פֶר הַמְּכֵ֣רָתִ֔י אֲחִיָּ֖ה הַפְּלֹנִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7359,7 +7359,7 @@ Chefer the Mecherathite, Achiyah the Plonite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:37](https://torahapp.org/share/book/I%20Chronicles/r/11:37)
 
 
-חֶצְרוֹ֙ הַֽכַּרְמְלִ֔י{ס}נַעֲרַ֖י בֶּן־אֶזְבָּֽי׃{ס}
+חֶצְרוֹ֙ הַֽכַּרְמְלִ֔י {ס} נַעֲרַ֖י בֶּן־אֶזְבָּֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7375,7 +7375,7 @@ Chetzro the Carmelite, Na'arai the son of Ezbi,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:38](https://torahapp.org/share/book/I%20Chronicles/r/11:38)
 
 
-יוֹאֵל֙ אֲחִ֣י נָתָ֔ן{ס}מִבְחָ֖ר בֶּן־הַגְרִֽי׃{ס}
+יוֹאֵל֙ אֲחִ֣י נָתָ֔ן {ס} מִבְחָ֖ר בֶּן־הַגְרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7391,7 +7391,7 @@ Yoel the brother of Nathan, Mivchar the son of Hagri,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:39](https://torahapp.org/share/book/I%20Chronicles/r/11:39)
 
 
-צֶ֖לֶק הָעַמּוֹנִ֑י נַחְרַי֙ הַבֵּ֣רֹתִ֔י נֹשֵׂ֕א כְּלֵ֖י יוֹאָ֥ב בֶּן־צְרוּיָֽה׃{ס}
+צֶ֖לֶק הָעַמּוֹנִ֑י נַחְרַי֙ הַבֵּ֣רֹתִ֔י נֹשֵׂ֕א כְּלֵ֖י יוֹאָ֥ב בֶּן־צְרוּיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7407,7 +7407,7 @@ Tzelek the Ammonite, Nachrai the Berothite, the weapon bearer of Yoav, the son o
 [https://torahapp.org/share/book/I%20Chronicles/r/11:40](https://torahapp.org/share/book/I%20Chronicles/r/11:40)
 
 
-עִירָא֙ הַיִּתְרִ֔י{ס}גָּרֵ֖ב הַיִּתְרִֽי׃{ס}
+עִירָא֙ הַיִּתְרִ֔י {ס} גָּרֵ֖ב הַיִּתְרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7423,7 +7423,7 @@ Ira the Yithrite, Garev the Yithrite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:41](https://torahapp.org/share/book/I%20Chronicles/r/11:41)
 
 
-אֽוּרִיָּה֙ הַחִתִּ֔י{ס}זָבָ֖ד בֶּן־אַחְלָֽי׃{ס}
+אֽוּרִיָּה֙ הַחִתִּ֔י {ס} זָבָ֖ד בֶּן־אַחְלָֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7439,7 +7439,7 @@ Uriah the Hittite, Zavad the son of Achlai,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:42](https://torahapp.org/share/book/I%20Chronicles/r/11:42)
 
 
-עֲדִינָ֨א בֶן־שִׁיזָ֜א הָראוּבֵנִ֗י רֹ֛אשׁ לָראוּבֵנִ֖י וְעָלָ֥יו שְׁלֹשִֽׁים׃{ס}
+עֲדִינָ֨א בֶן־שִׁיזָ֜א הָראוּבֵנִ֗י רֹ֛אשׁ לָראוּבֵנִ֖י וְעָלָ֥יו שְׁלֹשִֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7455,7 +7455,7 @@ Adina the son of Shiza the Reuvenite, the head of the Reuvenites and officers wi
 [https://torahapp.org/share/book/I%20Chronicles/r/11:43](https://torahapp.org/share/book/I%20Chronicles/r/11:43)
 
 
-חָנָן֙ בֶּֽן־מַעֲכָ֔ה וְיוֹשָׁפָ֖ט הַמִּתְנִֽי׃{ס}
+חָנָן֙ בֶּֽן־מַעֲכָ֔ה וְיוֹשָׁפָ֖ט הַמִּתְנִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7471,7 +7471,7 @@ Chanan the son of Ma'achah and Yoshafat the Mithnite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:44](https://torahapp.org/share/book/I%20Chronicles/r/11:44)
 
 
-עֻזִּיָּ֖א הָעַשְׁתְּרָתִ֑י{ס}שָׁמָע֙ (ויעואל) [וִיעִיאֵ֔ל] בְּנֵ֖י חוֹתָ֥ם הָעֲרֹעֵרִֽי׃{ס}
+עֻזִּיָּ֖א הָעַשְׁתְּרָתִ֑י {ס} שָׁמָע֙ (ויעואל) [וִיעִיאֵ֔ל] בְּנֵ֖י חוֹתָ֥ם הָעֲרֹעֵרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7487,7 +7487,7 @@ Uzzia the Ashterathite, Shama and Yeiel the sons of Chotham the Aroerite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:45](https://torahapp.org/share/book/I%20Chronicles/r/11:45)
 
 
-יְדִֽיעֲאֵל֙ בֶּן־שִׁמְרִ֔י וְיֹחָ֥א אָחִ֖יו הַתִּיצִֽי׃{ס}
+יְדִֽיעֲאֵל֙ בֶּן־שִׁמְרִ֔י וְיֹחָ֥א אָחִ֖יו הַתִּיצִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7503,7 +7503,7 @@ Yediel the son of Shimri and Yoav his brother, the Titzite,
 [https://torahapp.org/share/book/I%20Chronicles/r/11:46](https://torahapp.org/share/book/I%20Chronicles/r/11:46)
 
 
-אֱלִיאֵל֙ הַֽמַּחֲוִ֔ים וִירִיבַ֥י וְיוֹשַׁוְיָ֖ה בְּנֵ֣י אֶלְנָ֑עַם{ס}וְיִתְמָ֖ה הַמּוֹאָבִֽי׃
+אֱלִיאֵל֙ הַֽמַּחֲוִ֔ים וִירִיבַ֥י וְיוֹשַׁוְיָ֖ה בְּנֵ֣י אֶלְנָ֑עַם {ס} וְיִתְמָ֖ה הַמּוֹאָבִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7519,7 +7519,7 @@ Eliel the Machavite and Yerivai and Yoshvayah, the sons of Elna'am and Yithma th
 [https://torahapp.org/share/book/I%20Chronicles/r/11:47](https://torahapp.org/share/book/I%20Chronicles/r/11:47)
 
 
-אֱלִיאֵ֣ל וְעוֹבֵ֔ד{ס}וְיַעֲשִׂיאֵ֖ל הַמְּצֹבָיָֽה׃{פ}
+אֱלִיאֵ֣ל וְעוֹבֵ֔ד {ס} וְיַעֲשִׂיאֵ֖ל הַמְּצֹבָיָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7602,7 +7602,7 @@ And Yishmayah the Giveonite, the strongest of the officers and over the officers
 [https://torahapp.org/share/book/I%20Chronicles/r/12:5](https://torahapp.org/share/book/I%20Chronicles/r/12:5)
 
 
-וְיִרְמְיָ֤ה וְיַחֲזִיאֵל֙ וְי֣וֹחָנָ֔ן וְיוֹזָבָ֖ד הַגְּדֵרָתִֽי׃{ס}
+וְיִרְמְיָ֤ה וְיַחֲזִיאֵל֙ וְי֣וֹחָנָ֔ן וְיוֹזָבָ֖ד הַגְּדֵרָתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7746,7 +7746,7 @@ Yochanan, the eighth; Elzavad, the ninth;
 [https://torahapp.org/share/book/I%20Chronicles/r/12:14](https://torahapp.org/share/book/I%20Chronicles/r/12:14)
 
 
-יִרְמְיָ֙הוּ֙ הָעֲשִׂירִ֔י מַכְבַּנַּ֖י עַשְׁתֵּ֥י עָשָֽׂר׃{ס}
+יִרְמְיָ֙הוּ֙ הָעֲשִׂירִ֔י מַכְבַּנַּ֖י עַשְׁתֵּ֥י עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7778,7 +7778,7 @@ These were of the sons of Gad, the heads of the army. The least one (of them cou
 [https://torahapp.org/share/book/I%20Chronicles/r/12:16](https://torahapp.org/share/book/I%20Chronicles/r/12:16)
 
 
-אֵ֣לֶּה הֵ֗ם אֲשֶׁ֨ר עָבְר֤וּ אֶת־הַיַּרְדֵּן֙ בַּחֹ֣דֶשׁ הָרִאשׁ֔וֹן וְה֥וּא מְמַלֵּ֖א עַל־כׇּל־[גְּדוֹתָ֑יו] (גדיתיו) וַיַּבְרִ֙יחוּ֙ אֶת־כׇּל־הָ֣עֲמָקִ֔ים לַמִּזְרָ֖ח וְלַֽמַּעֲרָֽב׃{פ}
+אֵ֣לֶּה הֵ֗ם אֲשֶׁ֨ר עָבְר֤וּ אֶת־הַיַּרְדֵּן֙ בַּחֹ֣דֶשׁ הָרִאשׁ֔וֹן וְה֥וּא מְמַלֵּ֖א עַל־כׇּל־[גְּדוֹתָ֑יו] (גדיתיו) וַיַּבְרִ֙יחוּ֙ אֶת־כׇּל־הָ֣עֲמָקִ֔ים לַמִּזְרָ֖ח וְלַֽמַּעֲרָֽב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7810,7 +7810,7 @@ And there came, of the sons of Benjamin and Judah to the stronghold, to David.
 [https://torahapp.org/share/book/I%20Chronicles/r/12:18](https://torahapp.org/share/book/I%20Chronicles/r/12:18)
 
 
-וַיֵּצֵ֣א דָוִיד֮ לִפְנֵיהֶם֒ וַיַּ֙עַן֙ וַיֹּ֣אמֶר לָהֶ֔ם אִם־לְשָׁל֞וֹם בָּאתֶ֤ם אֵלַי֙ לְעׇזְרֵ֔נִי יִֽהְיֶה־לִּ֧י עֲלֵיכֶ֛ם לֵבָ֖ב לְיָ֑חַד וְאִֽם־לְרַמּוֹתַ֣נִי לְצָרַ֗י בְּלֹ֤א חָמָס֙ בְּכַפַּ֔י יֵ֛רֶא אֱלֹהֵ֥י אֲבוֹתֵ֖ינוּ וְיוֹכַֽח׃{ס}
+וַיֵּצֵ֣א דָוִיד֮ לִפְנֵיהֶם֒ וַיַּ֙עַן֙ וַיֹּ֣אמֶר לָהֶ֔ם אִם־לְשָׁל֞וֹם בָּאתֶ֤ם אֵלַי֙ לְעׇזְרֵ֔נִי יִֽהְיֶה־לִּ֧י עֲלֵיכֶ֛ם לֵבָ֖ב לְיָ֑חַד וְאִֽם־לְרַמּוֹתַ֣נִי לְצָרַ֗י בְּלֹ֤א חָמָס֙ בְּכַפַּ֔י יֵ֛רֶא אֱלֹהֵ֥י אֲבוֹתֵ֖ינוּ וְיוֹכַֽח׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7826,7 +7826,7 @@ And David went out before them and said to them: If for peace you have come to m
 [https://torahapp.org/share/book/I%20Chronicles/r/12:19](https://torahapp.org/share/book/I%20Chronicles/r/12:19)
 
 
-וְר֣וּחַ לָֽבְשָׁ֗ה אֶת־עֲמָשַׂי֮ רֹ֣אשׁ (השלושים) [הַשָּׁלִישִׁים֒] לְךָ֤ דָוִיד֙ וְעִמְּךָ֣ בֶן־יִשַׁ֔י שָׁל֨וֹם׀שָׁל֜וֹם לְךָ֗ וְשָׁלוֹם֙ לְעֹ֣זְרֶ֔ךָ כִּ֥י עֲזָֽרְךָ֖ אֱלֹהֶ֑יךָ וַיְקַבְּלֵ֣ם דָּוִ֔יד וַֽיִּתְּנֵ֖ם בְּרָאשֵׁ֥י הַגְּדֽוּד׃{פ}
+וְר֣וּחַ לָֽבְשָׁ֗ה אֶת־עֲמָשַׂי֮ רֹ֣אשׁ (השלושים) [הַשָּׁלִישִׁים֒] לְךָ֤ דָוִיד֙ וְעִמְּךָ֣ בֶן־יִשַׁ֔י שָׁל֨וֹם ׀ שָׁל֜וֹם לְךָ֗ וְשָׁלוֹם֙ לְעֹ֣זְרֶ֔ךָ כִּ֥י עֲזָֽרְךָ֖ אֱלֹהֶ֑יךָ וַיְקַבְּלֵ֣ם דָּוִ֔יד וַֽיִּתְּנֵ֖ם בְּרָאשֵׁ֥י הַגְּדֽוּד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7858,7 +7858,7 @@ And from Menasheh there went over (men) to David, when he came with the Philisti
 [https://torahapp.org/share/book/I%20Chronicles/r/12:21](https://torahapp.org/share/book/I%20Chronicles/r/12:21)
 
 
-בְּלֶכְתּ֣וֹ אֶל־צִֽיקְלַ֗ג נָפְל֣וּ עָלָ֣יו׀מִֽמְּנַשֶּׁ֡ה עַ֠דְנַ֠ח וְיוֹזָבָ֤ד וִידִֽיעֲאֵל֙ וּמִיכָאֵ֣ל וְיוֹזָבָ֔ד וֶאֱלִיה֖וּא וְצִלְּתָ֑י רָאשֵׁ֥י הָאֲלָפִ֖ים אֲשֶׁ֥ר לִמְנַשֶּֽׁה׃
+בְּלֶכְתּ֣וֹ אֶל־צִֽיקְלַ֗ג נָפְל֣וּ עָלָ֣יו ׀ מִֽמְּנַשֶּׁ֡ה עַ֠דְנַ֠ח וְיוֹזָבָ֤ד וִידִֽיעֲאֵל֙ וּמִיכָאֵ֣ל וְיוֹזָבָ֔ד וֶאֱלִיה֖וּא וְצִלְּתָ֑י רָאשֵׁ֥י הָאֲלָפִ֖ים אֲשֶׁ֥ר לִמְנַשֶּֽׁה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7890,7 +7890,7 @@ And they aided David against the band [of Amalekites (viz. I Samuel 30:17)], for
 [https://torahapp.org/share/book/I%20Chronicles/r/12:23](https://torahapp.org/share/book/I%20Chronicles/r/12:23)
 
 
-כִּ֚י לְעֶת־י֣וֹם בְּי֔וֹם יָבֹ֥אוּ עַל־דָּוִ֖יד לְעׇזְר֑וֹ עַד־לְמַחֲנֶ֥ה גָד֖וֹל כְּמַחֲנֵ֥ה אֱלֹהִֽים׃{פ}
+כִּ֚י לְעֶת־י֣וֹם בְּי֔וֹם יָבֹ֥אוּ עַל־דָּוִ֖יד לְעׇזְר֑וֹ עַד־לְמַחֲנֶ֥ה גָד֖וֹל כְּמַחֲנֵ֥ה אֱלֹהִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -7906,7 +7906,7 @@ And these are the numbers of the heads of the vanguards of the army (who) came t
 [https://torahapp.org/share/book/I%20Chronicles/r/12:24](https://torahapp.org/share/book/I%20Chronicles/r/12:24)
 
 
-וְ֠אֵ֠לֶּה מִסְפְּרֵ֞י רָאשֵׁ֤י הֶחָלוּץ֙ לַצָּבָ֔א בָּ֥אוּ עַל־דָּוִ֖יד חֶבְר֑וֹנָה לְהָסֵ֞ב מַלְכ֥וּת שָׁא֛וּל אֵלָ֖יו כְּפִ֥י יְהֹוָֽה׃{ס}
+וְ֠אֵ֠לֶּה מִסְפְּרֵ֞י רָאשֵׁ֤י הֶחָלוּץ֙ לַצָּבָ֔א בָּ֥אוּ עַל־דָּוִ֖יד חֶבְר֑וֹנָה לְהָסֵ֞ב מַלְכ֥וּת שָׁא֛וּל אֵלָ֖יו כְּפִ֥י יְהֹוָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7922,7 +7922,7 @@ And these are the numbers of the heads of the vanguards of the army (who) came t
 [https://torahapp.org/share/book/I%20Chronicles/r/12:25](https://torahapp.org/share/book/I%20Chronicles/r/12:25)
 
 
-בְּנֵ֣י יְהוּדָ֔ה נֹשְׂאֵ֥י צִנָּ֖ה וָרֹ֑מַח שֵׁ֧שֶׁת אֲלָפִ֛ים וּשְׁמוֹנֶ֥ה מֵא֖וֹת חֲלוּצֵ֥י צָבָֽא׃{ס}
+בְּנֵ֣י יְהוּדָ֔ה נֹשְׂאֵ֥י צִנָּ֖ה וָרֹ֑מַח שֵׁ֧שֶׁת אֲלָפִ֛ים וּשְׁמוֹנֶ֥ה מֵא֖וֹת חֲלוּצֵ֥י צָבָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7938,7 +7938,7 @@ The sons of Judah, bearers of shield and spear, six thousand and eight hundred w
 [https://torahapp.org/share/book/I%20Chronicles/r/12:26](https://torahapp.org/share/book/I%20Chronicles/r/12:26)
 
 
-מִן־בְּנֵ֣י שִׁמְע֗וֹן גִּבּ֤וֹרֵֽי חַ֙יִל֙ לַצָּבָ֔א שִׁבְעַ֥ת אֲלָפִ֖ים וּמֵאָֽה׃{ס}
+מִן־בְּנֵ֣י שִׁמְע֗וֹן גִּבּ֤וֹרֵֽי חַ֙יִל֙ לַצָּבָ֔א שִׁבְעַ֥ת אֲלָפִ֖ים וּמֵאָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7954,7 +7954,7 @@ Of the sons of Shimon, warriors for the host, seven thousand and one hundred.
 [https://torahapp.org/share/book/I%20Chronicles/r/12:27](https://torahapp.org/share/book/I%20Chronicles/r/12:27)
 
 
-מִן־בְּנֵי֙ הַלֵּוִ֔י אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃{ס}
+מִן־בְּנֵי֙ הַלֵּוִ֔י אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7970,7 +7970,7 @@ Of the sons of the Levites, four thousand and six hundred.
 [https://torahapp.org/share/book/I%20Chronicles/r/12:28](https://torahapp.org/share/book/I%20Chronicles/r/12:28)
 
 
-וִיהוֹיָדָ֖ע הַנָּגִ֣יד לְאַהֲרֹ֑ן וְעִמּ֕וֹ שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁבַ֥ע מֵאֽוֹת׃{ס}
+וִיהוֹיָדָ֖ע הַנָּגִ֣יד לְאַהֲרֹ֑ן וְעִמּ֕וֹ שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁבַ֥ע מֵאֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -7986,7 +7986,7 @@ And Yehoyadah [(the father of Benayahu)], the prince of Aaron, and with him, thr
 [https://torahapp.org/share/book/I%20Chronicles/r/12:29](https://torahapp.org/share/book/I%20Chronicles/r/12:29)
 
 
-וְצָד֥וֹק נַ֖עַר גִּבּ֣וֹר חָ֑יִל וּבֵית־אָבִ֥יו שָׂרִ֖ים עֶשְׂרִ֥ים וּשְׁנָֽיִם׃{ס}
+וְצָד֥וֹק נַ֖עַר גִּבּ֣וֹר חָ֑יִל וּבֵית־אָבִ֥יו שָׂרִ֖ים עֶשְׂרִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8002,7 +8002,7 @@ And Tzaddok, a youth, a man of valor, and his father's house, officers, twenty-t
 [https://torahapp.org/share/book/I%20Chronicles/r/12:30](https://torahapp.org/share/book/I%20Chronicles/r/12:30)
 
 
-וּמִן־בְּנֵ֧י בִנְיָמִ֛ן אֲחֵ֥י שָׁא֖וּל שְׁלֹ֣שֶׁת אֲלָפִ֑ים וְעַד־הֵ֙נָּה֙ מַרְבִּיתָ֔ם שֹׁמְרִ֕ים מִשְׁמֶ֖רֶת בֵּ֥ית שָׁאֽוּל׃{ס}
+וּמִן־בְּנֵ֧י בִנְיָמִ֛ן אֲחֵ֥י שָׁא֖וּל שְׁלֹ֣שֶׁת אֲלָפִ֑ים וְעַד־הֵ֙נָּה֙ מַרְבִּיתָ֔ם שֹׁמְרִ֕ים מִשְׁמֶ֖רֶת בֵּ֥ית שָׁאֽוּל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8018,7 +8018,7 @@ And of the sons of Benjamin, the brothers [i.e., the kin] of Saul, three thousan
 [https://torahapp.org/share/book/I%20Chronicles/r/12:31](https://torahapp.org/share/book/I%20Chronicles/r/12:31)
 
 
-וּמִן־בְּנֵ֣י אֶפְרַ֔יִם עֶשְׂרִ֥ים אֶ֖לֶף וּשְׁמוֹנֶ֣ה מֵא֑וֹת גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֥י שֵׁמ֖וֹת לְבֵ֥ית אֲבוֹתָֽם׃{ס}
+וּמִן־בְּנֵ֣י אֶפְרַ֔יִם עֶשְׂרִ֥ים אֶ֖לֶף וּשְׁמוֹנֶ֣ה מֵא֑וֹת גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֥י שֵׁמ֖וֹת לְבֵ֥ית אֲבוֹתָֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8034,7 +8034,7 @@ And of the sons of Ephraim, twenty thousand and eight hundred warriors, men of r
 [https://torahapp.org/share/book/I%20Chronicles/r/12:32](https://torahapp.org/share/book/I%20Chronicles/r/12:32)
 
 
-וּמֵֽחֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה שְׁמוֹנָ֥ה עָשָׂ֖ר אָ֑לֶף אֲשֶׁ֤ר נִקְּבוּ֙ בְּשֵׁמ֔וֹת לָב֖וֹא לְהַמְלִ֥יךְ אֶת־דָּוִֽיד׃{ס}
+וּמֵֽחֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה שְׁמוֹנָ֥ה עָשָׂ֖ר אָ֑לֶף אֲשֶׁ֤ר נִקְּבוּ֙ בְּשֵׁמ֔וֹת לָב֖וֹא לְהַמְלִ֥יךְ אֶת־דָּוִֽיד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8050,7 +8050,7 @@ And of the half-tribe of Menasheh, eighteen thousand, designated by name, to com
 [https://torahapp.org/share/book/I%20Chronicles/r/12:33](https://torahapp.org/share/book/I%20Chronicles/r/12:33)
 
 
-וּמִבְּנֵ֣י יִשָּׂשכָ֗ר יוֹדְעֵ֤י בִינָה֙ לַֽעִתִּ֔ים לָדַ֖עַת מַה־יַּעֲשֶׂ֣ה יִשְׂרָאֵ֑ל רָאשֵׁיהֶ֣ם מָאתַ֔יִם וְכׇל־אֲחֵיהֶ֖ם עַל־פִּיהֶֽם׃{ס}
+וּמִבְּנֵ֣י יִשָּׂשכָ֗ר יוֹדְעֵ֤י בִינָה֙ לַֽעִתִּ֔ים לָדַ֖עַת מַה־יַּעֲשֶׂ֣ה יִשְׂרָאֵ֑ל רָאשֵׁיהֶ֣ם מָאתַ֔יִם וְכׇל־אֲחֵיהֶ֖ם עַל־פִּיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8066,7 +8066,7 @@ And of the sons of Issachar, knowers of understanding for the [intercalation of 
 [https://torahapp.org/share/book/I%20Chronicles/r/12:34](https://torahapp.org/share/book/I%20Chronicles/r/12:34)
 
 
-מִזְּבֻל֞וּן יוֹצְאֵ֣י צָבָ֗א עֹרְכֵ֧י מִלְחָמָ֛ה בְּכׇל־כְּלֵ֥י מִלְחָמָ֖ה חֲמִשִּׁ֣ים אָ֑לֶף וְלַעֲדֹ֖ר בְּלֹא־לֵ֥ב וָלֵֽב׃{ס}
+מִזְּבֻל֞וּן יוֹצְאֵ֣י צָבָ֗א עֹרְכֵ֧י מִלְחָמָ֛ה בְּכׇל־כְּלֵ֥י מִלְחָמָ֖ה חֲמִשִּׁ֣ים אָ֑לֶף וְלַעֲדֹ֖ר בְּלֹא־לֵ֥ב וָלֵֽב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8082,7 +8082,7 @@ From Zevulun, going out in the host, and waging war with all kinds of weapons, f
 [https://torahapp.org/share/book/I%20Chronicles/r/12:35](https://torahapp.org/share/book/I%20Chronicles/r/12:35)
 
 
-וּמִנַּפְתָּלִ֖י שָׂרִ֣ים אָ֑לֶף וְעִמָּהֶם֙ בְּצִנָּ֣ה וַחֲנִ֔ית שְׁלֹשִׁ֥ים וְשִׁבְעָ֖ה אָֽלֶף׃{ס}
+וּמִנַּפְתָּלִ֖י שָׂרִ֣ים אָ֑לֶף וְעִמָּהֶם֙ בְּצִנָּ֣ה וַחֲנִ֔ית שְׁלֹשִׁ֥ים וְשִׁבְעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8098,7 +8098,7 @@ And from Naftali, a thousand officers, and with them, (men of) shield and spear,
 [https://torahapp.org/share/book/I%20Chronicles/r/12:36](https://torahapp.org/share/book/I%20Chronicles/r/12:36)
 
 
-וּמִן־הַדָּנִי֙ עֹרְכֵ֣י מִלְחָמָ֔ה עֶשְׂרִֽים־וּשְׁמוֹנָ֥ה אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃{ס}
+וּמִן־הַדָּנִי֙ עֹרְכֵ֣י מִלְחָמָ֔ה עֶשְׂרִֽים־וּשְׁמוֹנָ֥ה אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8114,7 +8114,7 @@ And from the Danites, wagers of war, twenty-eight thousand and six hundred.
 [https://torahapp.org/share/book/I%20Chronicles/r/12:37](https://torahapp.org/share/book/I%20Chronicles/r/12:37)
 
 
-וּמֵאָשֵׁ֗ר יוֹצְאֵ֥י צָבָ֛א לַעֲרֹ֥ךְ מִלְחָמָ֖ה אַרְבָּעִ֥ים אָֽלֶף׃{ס}
+וּמֵאָשֵׁ֗ר יוֹצְאֵ֥י צָבָ֛א לַעֲרֹ֥ךְ מִלְחָמָ֖ה אַרְבָּעִ֥ים אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8130,7 +8130,7 @@ And from Asher, going out in the host to wage war, forty thousand.
 [https://torahapp.org/share/book/I%20Chronicles/r/12:38](https://torahapp.org/share/book/I%20Chronicles/r/12:38)
 
 
-וּמֵעֵ֣בֶר לַ֠יַּרְדֵּ֠ן מִן־הָראוּבֵנִ֨י וְהַגָּדִ֜י וַחֲצִ֣י**׀** שֵׁ֣בֶט מְנַשֶּׁ֗ה בְּכֹל֙ כְּלֵי֙ צְבָ֣א מִלְחָמָ֔ה מֵאָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף׃{ס}
+וּמֵעֵ֣בֶר לַ֠יַּרְדֵּ֠ן מִן־הָראוּבֵנִ֨י וְהַגָּדִ֜י וַחֲצִ֣י **׀** שֵׁ֣בֶט מְנַשֶּׁ֗ה בְּכֹל֙ כְּלֵי֙ צְבָ֣א מִלְחָמָ֔ה מֵאָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8178,7 +8178,7 @@ And they were there with David for three days, eating and drinking, their kinsme
 [https://torahapp.org/share/book/I%20Chronicles/r/12:41](https://torahapp.org/share/book/I%20Chronicles/r/12:41)
 
 
-וְגַ֣ם הַקְּרֽוֹבִים־אֲ֠לֵיהֶ֠ם עַד־יִשָּׂשכָ֨ר וּזְבֻל֜וּן וְנַפְתָּלִ֗י מְבִיאִ֣ים לֶ֡חֶם בַּחֲמוֹרִ֣ים וּבַגְּמַלִּ֣ים וּבַפְּרָדִ֣ים׀וּֽבַבָּקָ֡ר מַאֲכָ֡ל קֶ֠מַח דְּבֵלִ֨ים וְצִמּוּקִ֧ים וְיַיִן־וְשֶׁ֛מֶן וּבָקָ֥ר וְצֹ֖אן לָרֹ֑ב כִּ֥י שִׂמְחָ֖ה בְּיִשְׂרָאֵֽל׃{פ}
+וְגַ֣ם הַקְּרֽוֹבִים־אֲ֠לֵיהֶ֠ם עַד־יִשָּׂשכָ֨ר וּזְבֻל֜וּן וְנַפְתָּלִ֗י מְבִיאִ֣ים לֶ֡חֶם בַּחֲמוֹרִ֣ים וּבַגְּמַלִּ֣ים וּבַפְּרָדִ֣ים ׀ וּֽבַבָּקָ֡ר מַאֲכָ֡ל קֶ֠מַח דְּבֵלִ֨ים וְצִמּוּקִ֧ים וְיַיִן־וְשֶׁ֛מֶן וּבָקָ֥ר וְצֹ֖אן לָרֹ֑ב כִּ֥י שִׂמְחָ֖ה בְּיִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8213,7 +8213,7 @@ And David took counsel with the officers of the thousands and the hundreds, by a
 [https://torahapp.org/share/book/I%20Chronicles/r/13:2](https://torahapp.org/share/book/I%20Chronicles/r/13:2)
 
 
-וַיֹּ֨אמֶר דָּוִ֜יד לְכֹ֣ל**׀** קְהַ֣ל יִשְׂרָאֵ֗ל אִם־עֲלֵיכֶ֨ם ט֜וֹב וּמִן־יְהֹוָ֣ה אֱלֹהֵ֗ינוּ נִפְרְצָה֙ נִשְׁלְחָ֞ה עַל־אַחֵ֣ינוּ הַנִּשְׁאָרִ֗ים בְּכֹל֙ אַרְצ֣וֹת יִשְׂרָאֵ֔ל וְעִמָּהֶ֛ם הַכֹּהֲנִ֥ים וְהַלְוִיִּ֖ם בְּעָרֵ֣י מִגְרְשֵׁיהֶ֑ם וְיִקָּבְצ֖וּ אֵלֵֽינוּ׃
+וַיֹּ֨אמֶר דָּוִ֜יד לְכֹ֣ל **׀** קְהַ֣ל יִשְׂרָאֵ֗ל אִם־עֲלֵיכֶ֨ם ט֜וֹב וּמִן־יְהֹוָ֣ה אֱלֹהֵ֗ינוּ נִפְרְצָה֙ נִשְׁלְחָ֞ה עַל־אַחֵ֣ינוּ הַנִּשְׁאָרִ֗ים בְּכֹל֙ אַרְצ֣וֹת יִשְׂרָאֵ֔ל וְעִמָּהֶ֛ם הַכֹּהֲנִ֥ים וְהַלְוִיִּ֖ם בְּעָרֵ֣י מִגְרְשֵׁיהֶ֑ם וְיִקָּבְצ֖וּ אֵלֵֽינוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8277,7 +8277,7 @@ And David gathered all of Israel, from Shichor of Egypt until Levo-chamath, to b
 [https://torahapp.org/share/book/I%20Chronicles/r/13:6](https://torahapp.org/share/book/I%20Chronicles/r/13:6)
 
 
-וַיַּ֨עַל דָּוִ֤יד וְכׇל־יִשְׂרָאֵל֙ בַּעֲלָ֔תָה אֶל־קִרְיַ֥ת יְעָרִ֖ים אֲשֶׁ֣ר לִֽיהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵת֩ אֲר֨וֹן הָאֱלֹהִ֧ים׀יְהֹוָ֛ה יוֹשֵׁ֥ב הַכְּרוּבִ֖ים אֲשֶׁר־נִקְרָ֥א שֵֽׁם׃
+וַיַּ֨עַל דָּוִ֤יד וְכׇל־יִשְׂרָאֵל֙ בַּעֲלָ֔תָה אֶל־קִרְיַ֥ת יְעָרִ֖ים אֲשֶׁ֣ר לִֽיהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵת֩ אֲר֨וֹן הָאֱלֹהִ֧ים ׀ יְהֹוָ֛ה יוֹשֵׁ֥ב הַכְּרוּבִ֖ים אֲשֶׁר־נִקְרָ֥א שֵֽׁם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8405,7 +8405,7 @@ And David did not turn the ark to himself to the city of David, and he diverted 
 [https://torahapp.org/share/book/I%20Chronicles/r/13:14](https://torahapp.org/share/book/I%20Chronicles/r/13:14)
 
 
-וַיֵּ֩שֶׁב֩ אֲר֨וֹן הָאֱלֹהִ֜ים עִם־בֵּ֨ית עֹבֵ֥ד אֱדֹ֛ם בְּבֵית֖וֹ שְׁלֹשָׁ֣ה חֳדָשִׁ֑ים וַיְבָ֧רֶךְ יְהֹוָ֛ה אֶת־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם וְאֶת־כׇּל־אֲשֶׁר־לֽוֹ׃{ס}
+וַיֵּ֩שֶׁב֩ אֲר֨וֹן הָאֱלֹהִ֜ים עִם־בֵּ֨ית עֹבֵ֥ד אֱדֹ֛ם בְּבֵית֖וֹ שְׁלֹשָׁ֣ה חֳדָשִׁ֑ים וַיְבָ֧רֶךְ יְהֹוָ֛ה אֶת־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם וְאֶת־כׇּל־אֲשֶׁר־לֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8440,7 +8440,7 @@ And Chiram, the king of Tyre, sent messengers to David, with cedar wood, and [st
 [https://torahapp.org/share/book/I%20Chronicles/r/14:2](https://torahapp.org/share/book/I%20Chronicles/r/14:2)
 
 
-וַיֵּ֣דַע דָּוִ֔יד כִּֽי־הֱכִינ֧וֹ יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל כִּֽי־נִשֵּׂ֤את לְמַ֙עְלָה֙ מַלְכוּת֔וֹ בַּעֲב֖וּר עַמּ֥וֹ יִשְׂרָאֵֽל׃{ס}
+וַיֵּ֣דַע דָּוִ֔יד כִּֽי־הֱכִינ֧וֹ יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל כִּֽי־נִשֵּׂ֤את לְמַ֙עְלָה֙ מַלְכוּת֔וֹ בַּעֲב֖וּר עַמּ֥וֹ יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8520,7 +8520,7 @@ And Nogah and Nefeg and Yafia.
 [https://torahapp.org/share/book/I%20Chronicles/r/14:7](https://torahapp.org/share/book/I%20Chronicles/r/14:7)
 
 
-וֶאֱלִישָׁמָ֥ע וּבְעֶלְיָדָ֖ע וֶאֱלִיפָֽלֶט׃{פ}
+וֶאֱלִישָׁמָ֥ע וּבְעֶלְיָדָ֖ע וֶאֱלִיפָֽלֶט׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8600,7 +8600,7 @@ And they went up in the plain of Peratzim and David smote them there. And David 
 [https://torahapp.org/share/book/I%20Chronicles/r/14:12](https://torahapp.org/share/book/I%20Chronicles/r/14:12)
 
 
-וַיַּ֥עַזְבוּ שָׁ֖ם אֶת־אֱלֹהֵיהֶ֑ם וַיֹּ֣אמֶר דָּוִ֔יד וַיִּשָּׂרְפ֖וּ בָּאֵֽשׁ׃{פ}
+וַיַּ֥עַזְבוּ שָׁ֖ם אֶת־אֱלֹהֵיהֶ֑ם וַיֹּ֣אמֶר דָּוִ֔יד וַיִּשָּׂרְפ֖וּ בָּאֵֽשׁ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8715,7 +8715,7 @@ And he made for himself houses in the city of David, and he prepared a place for
 [https://torahapp.org/share/book/I%20Chronicles/r/15:2](https://torahapp.org/share/book/I%20Chronicles/r/15:2)
 
 
-אָ֚ז אָמַ֣ר דָּוִ֔יד לֹ֤א לָשֵׂאת֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים כִּ֖י אִם־הַלְוִיִּ֑ם כִּֽי־בָ֣ם**׀** בָּחַ֣ר יְהֹוָ֗ה לָשֵׂ֞את אֶת־אֲר֧וֹן יְהֹוָ֛ה וּֽלְשָׁרְת֖וֹ עַד־עוֹלָֽם׃{פ}
+אָ֚ז אָמַ֣ר דָּוִ֔יד לֹ֤א לָשֵׂאת֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים כִּ֖י אִם־הַלְוִיִּ֑ם כִּֽי־בָ֣ם **׀** בָּחַ֣ר יְהֹוָ֗ה לָשֵׂ֞את אֶת־אֲר֧וֹן יְהֹוָ֛ה וּֽלְשָׁרְת֖וֹ עַד־עוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8747,7 +8747,7 @@ And David congregated all of Israel into Jerusalem to bring up the ark of the L-
 [https://torahapp.org/share/book/I%20Chronicles/r/15:4](https://torahapp.org/share/book/I%20Chronicles/r/15:4)
 
 
-וַיֶּאֱסֹ֥ף דָּוִ֛יד אֶת־בְּנֵ֥י אַהֲרֹ֖ן וְאֶת־הַלְוִיִּֽם׃{ס}
+וַיֶּאֱסֹ֥ף דָּוִ֛יד אֶת־בְּנֵ֥י אַהֲרֹ֖ן וְאֶת־הַלְוִיִּֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8763,7 +8763,7 @@ And David gathered the sons of Aaron and the Levites.
 [https://torahapp.org/share/book/I%20Chronicles/r/15:5](https://torahapp.org/share/book/I%20Chronicles/r/15:5)
 
 
-לִבְנֵ֖י קְהָ֑ת אוּרִיאֵ֣ל הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וְעֶשְׂרִֽים׃{ס}
+לִבְנֵ֖י קְהָ֑ת אוּרִיאֵ֣ל הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וְעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8779,7 +8779,7 @@ Of the sons of Kehoth, Uriel, the head, and his brothers, one hundred and twenty
 [https://torahapp.org/share/book/I%20Chronicles/r/15:6](https://torahapp.org/share/book/I%20Chronicles/r/15:6)
 
 
-לִבְנֵ֖י מְרָרִ֑י עֲשָׂיָ֣ה הַשָּׂ֔ר וְאֶחָ֖יו מָאתַ֥יִם וְעֶשְׂרִֽים׃{ס}
+לִבְנֵ֖י מְרָרִ֑י עֲשָׂיָ֣ה הַשָּׂ֔ר וְאֶחָ֖יו מָאתַ֥יִם וְעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8795,7 +8795,7 @@ Of the sons of Merari, Assayah, the head, and his brothers, two hundred and twen
 [https://torahapp.org/share/book/I%20Chronicles/r/15:7](https://torahapp.org/share/book/I%20Chronicles/r/15:7)
 
 
-לִבְנֵ֖י גֵּרְשׁ֑וֹם יוֹאֵ֣ל הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וּשְׁלֹשִֽׁים׃{ס}
+לִבְנֵ֖י גֵּרְשׁ֑וֹם יוֹאֵ֣ל הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וּשְׁלֹשִֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8811,7 +8811,7 @@ Of the sons of Gershom, Yoel, the head, and his brothers, one hundred and thirty
 [https://torahapp.org/share/book/I%20Chronicles/r/15:8](https://torahapp.org/share/book/I%20Chronicles/r/15:8)
 
 
-לִבְנֵ֖י אֱלִיצָפָ֑ן שְׁמַֽעְיָ֥ה הַשָּׂ֖ר וְאֶחָ֥יו מָאתָֽיִם׃{ס}
+לִבְנֵ֖י אֱלִיצָפָ֑ן שְׁמַֽעְיָ֥ה הַשָּׂ֖ר וְאֶחָ֥יו מָאתָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8827,7 +8827,7 @@ Of the sons of Elitzafan, Shemayah, the head, and his brothers, two hundred.
 [https://torahapp.org/share/book/I%20Chronicles/r/15:9](https://torahapp.org/share/book/I%20Chronicles/r/15:9)
 
 
-לִבְנֵ֖י חֶבְר֑וֹן אֱלִיאֵ֥ל הַשָּׂ֖ר וְאֶחָ֥יו שְׁמוֹנִֽים׃{ס}
+לִבְנֵ֖י חֶבְר֑וֹן אֱלִיאֵ֥ל הַשָּׂ֖ר וְאֶחָ֥יו שְׁמוֹנִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8843,7 +8843,7 @@ Of the sons of Chevron, Eliel, the head, and his brothers, eighty.
 [https://torahapp.org/share/book/I%20Chronicles/r/15:10](https://torahapp.org/share/book/I%20Chronicles/r/15:10)
 
 
-לִבְנֵ֖י עֻזִּיאֵ֑ל עַמִּינָדָ֣ב הַשָּׂ֔ר וְאֶחָ֕יו מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר׃{פ}
+לִבְנֵ֖י עֻזִּיאֵ֑ל עַמִּינָדָ֣ב הַשָּׂ֔ר וְאֶחָ֕יו מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8859,7 +8859,7 @@ Of the sons of Uziel, Aminadav, and head, and his brothers, one hundred and twel
 [https://torahapp.org/share/book/I%20Chronicles/r/15:11](https://torahapp.org/share/book/I%20Chronicles/r/15:11)
 
 
-וַיִּקְרָ֣א דָוִ֔יד לְצָד֥וֹק וּלְאֶבְיָתָ֖ר הַכֹּהֲנִ֑ים וְלַלְוִיִּ֗ם לְאוּרִיאֵ֤ל עֲשָׂיָה֙ וְיוֹאֵ֣ל שְׁמַֽעְיָ֔ה וֶאֱלִיאֵ֖ל וְעַמִּינָדָֽב׃{ס}
+וַיִּקְרָ֣א דָוִ֔יד לְצָד֥וֹק וּלְאֶבְיָתָ֖ר הַכֹּהֲנִ֑ים וְלַלְוִיִּ֗ם לְאוּרִיאֵ֤ל עֲשָׂיָה֙ וְיוֹאֵ֣ל שְׁמַֽעְיָ֔ה וֶאֱלִיאֵ֖ל וְעַמִּינָדָֽב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -8923,7 +8923,7 @@ And the Cohanim and the Levites readied themselves to bring up the ark of the L-
 [https://torahapp.org/share/book/I%20Chronicles/r/15:15](https://torahapp.org/share/book/I%20Chronicles/r/15:15)
 
 
-וַיִּשְׂא֣וּ בְנֵֽי־הַלְוִיִּ֗ם אֵ֚ת אֲר֣וֹן הָאֱלֹהִ֔ים כַּאֲשֶׁ֛ר צִוָּ֥ה מֹשֶׁ֖ה כִּדְבַ֣ר יְהֹוָ֑ה בִּכְתֵפָ֥ם בַּמֹּט֖וֹת עֲלֵיהֶֽם׃{פ}
+וַיִּשְׂא֣וּ בְנֵֽי־הַלְוִיִּ֗ם אֵ֚ת אֲר֣וֹן הָאֱלֹהִ֔ים כַּאֲשֶׁ֛ר צִוָּ֥ה מֹשֶׁ֖ה כִּדְבַ֣ר יְהֹוָ֑ה בִּכְתֵפָ֥ם בַּמֹּט֖וֹת עֲלֵיהֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8939,7 +8939,7 @@ And the sons of the Levites bore the ark of G-d as Moses had commanded by word o
 [https://torahapp.org/share/book/I%20Chronicles/r/15:16](https://torahapp.org/share/book/I%20Chronicles/r/15:16)
 
 
-וַיֹּ֣אמֶר דָּוִיד֮ לְשָׂרֵ֣י הַלְוִיִּם֒ לְהַעֲמִ֗יד אֶת־אֲחֵיהֶם֙ הַמְשֹׁ֣רְרִ֔ים בִּכְלֵי־שִׁ֛יר נְבָלִ֥ים וְכִנֹּר֖וֹת וּמְצִלְתָּ֑יִם מַשְׁמִיעִ֥ים לְהָרִֽים־בְּק֖וֹל לְשִׂמְחָֽה׃{פ}
+וַיֹּ֣אמֶר דָּוִיד֮ לְשָׂרֵ֣י הַלְוִיִּם֒ לְהַעֲמִ֗יד אֶת־אֲחֵיהֶם֙ הַמְשֹׁ֣רְרִ֔ים בִּכְלֵי־שִׁ֛יר נְבָלִ֥ים וְכִנֹּר֖וֹת וּמְצִלְתָּ֑יִם מַשְׁמִיעִ֥ים לְהָרִֽים־בְּק֖וֹל לְשִׂמְחָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8955,7 +8955,7 @@ And David charged the heads of the Levites to post their brothers, the singers, 
 [https://torahapp.org/share/book/I%20Chronicles/r/15:17](https://torahapp.org/share/book/I%20Chronicles/r/15:17)
 
 
-וַיַּעֲמִ֣ידוּ הַלְוִיִּ֗ם אֵ֚ת הֵימָ֣ן בֶּן־יוֹאֵ֔ל וּמִ֨ן־אֶחָ֔יו אָסָ֖ף בֶּן־בֶּרֶכְיָ֑הוּ{ס}וּמִן־בְּנֵ֤י מְרָרִי֙ אֲחֵיהֶ֔ם אֵיתָ֖ן בֶּן־קוּשָׁיָֽהוּ׃
+וַיַּעֲמִ֣ידוּ הַלְוִיִּ֗ם אֵ֚ת הֵימָ֣ן בֶּן־יוֹאֵ֔ל וּמִ֨ן־אֶחָ֔יו אָסָ֖ף בֶּן־בֶּרֶכְיָ֑הוּ {ס} וּמִן־בְּנֵ֤י מְרָרִי֙ אֲחֵיהֶ֔ם אֵיתָ֖ן בֶּן־קוּשָׁיָֽהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8971,7 +8971,7 @@ And the Levites posted Heiman the son of Yoel, and, of his brothers, Asaf the so
 [https://torahapp.org/share/book/I%20Chronicles/r/15:18](https://torahapp.org/share/book/I%20Chronicles/r/15:18)
 
 
-וְעִמָּהֶ֖ם אֲחֵיהֶ֣ם הַמִּשְׁנִ֑ים זְכַרְיָ֡הוּ בֵּ֡ן וְיַעֲזִיאֵ֡ל וּשְׁמִירָמ֡וֹת וִיחִיאֵ֣ל׀וְעֻנִּ֡י אֱלִיאָ֡ב וּבְנָיָ֡הוּ וּמַעֲשֵׂיָ֡הוּ וּמַתִּתְיָ֩הוּ֩ וֶאֱלִ֨יפְלֵ֜הוּ וּמִקְנֵיָ֨הוּ וְעֹבֵ֥ד אֱדֹ֛ם וִיעִיאֵ֖ל הַשֹּׁעֲרִֽים׃
+וְעִמָּהֶ֖ם אֲחֵיהֶ֣ם הַמִּשְׁנִ֑ים זְכַרְיָ֡הוּ בֵּ֡ן וְיַעֲזִיאֵ֡ל וּשְׁמִירָמ֡וֹת וִיחִיאֵ֣ל ׀ וְעֻנִּ֡י אֱלִיאָ֡ב וּבְנָיָ֡הוּ וּמַעֲשֵׂיָ֡הוּ וּמַתִּתְיָ֩הוּ֩ וֶאֱלִ֨יפְלֵ֜הוּ וּמִקְנֵיָ֨הוּ וְעֹבֵ֥ד אֱדֹ֛ם וִיעִיאֵ֖ל הַשֹּׁעֲרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9083,7 +9083,7 @@ And Shevanyahu and Yoshafat and Nethanel and Amassai and Zecharyahu and Benayahu
 [https://torahapp.org/share/book/I%20Chronicles/r/15:25](https://torahapp.org/share/book/I%20Chronicles/r/15:25)
 
 
-וַיְהִ֥י דָוִ֛יד וְזִקְנֵ֥י יִשְׂרָאֵ֖ל וְשָׂרֵ֣י הָאֲלָפִ֑ים הַהֹלְכִ֗ים לְֽהַעֲל֞וֹת אֶת־אֲר֧וֹן בְּרִית־יְהֹוָ֛ה מִן־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם בְּשִׂמְחָֽה׃{פ}
+וַיְהִ֥י דָוִ֛יד וְזִקְנֵ֥י יִשְׂרָאֵ֖ל וְשָׂרֵ֣י הָאֲלָפִ֑ים הַהֹלְכִ֗ים לְֽהַעֲל֞וֹת אֶת־אֲר֧וֹן בְּרִית־יְהֹוָ֛ה מִן־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם בְּשִׂמְחָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9115,7 +9115,7 @@ And it was, G-d abetting the Levites, the bearers of the ark of the covenant of 
 [https://torahapp.org/share/book/I%20Chronicles/r/15:27](https://torahapp.org/share/book/I%20Chronicles/r/15:27)
 
 
-וְדָוִ֞יד מְכֻרְבָּ֣ל**׀** בִּמְעִ֣יל בּ֗וּץ וְכׇל־הַלְוִיִּם֙ הַנֹּשְׂאִ֣ים אֶת־הָאָר֔וֹן וְהַמְשֹׁ֣רְרִ֔ים וּכְנַנְיָ֛ה הַשַּׂ֥ר הַמַּשָּׂ֖א הַמְשֹׁרְרִ֑ים וְעַל־דָּוִ֖יד אֵפ֥וֹד בָּֽד׃
+וְדָוִ֞יד מְכֻרְבָּ֣ל **׀** בִּמְעִ֣יל בּ֗וּץ וְכׇל־הַלְוִיִּם֙ הַנֹּשְׂאִ֣ים אֶת־הָאָר֔וֹן וְהַמְשֹׁ֣רְרִ֔ים וּכְנַנְיָ֛ה הַשַּׂ֥ר הַמַּשָּׂ֖א הַמְשֹׁרְרִ֑ים וְעַל־דָּוִ֖יד אֵפ֥וֹד בָּֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9147,7 +9147,7 @@ And all of Israel bringing up the ark of the covenant of the L-rd with shouting 
 [https://torahapp.org/share/book/I%20Chronicles/r/15:29](https://torahapp.org/share/book/I%20Chronicles/r/15:29)
 
 
-וַיְהִ֗י אֲרוֹן֙ בְּרִ֣ית יְהֹוָ֔ה בָּ֖א עַד־עִ֣יר דָּוִ֑יד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה**׀** בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִיד֙ מְרַקֵּ֣ד וּמְשַׂחֵ֔ק וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃{פ}
+וַיְהִ֗י אֲרוֹן֙ בְּרִ֣ית יְהֹוָ֔ה בָּ֖א עַד־עִ֣יר דָּוִ֑יד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה **׀** בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִיד֙ מְרַקֵּ֣ד וּמְשַׂחֵ֔ק וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9214,7 +9214,7 @@ And he distributed to every one of Israel — from man to woman — to each, a l
 [https://torahapp.org/share/book/I%20Chronicles/r/16:4](https://torahapp.org/share/book/I%20Chronicles/r/16:4)
 
 
-וַיִּתֵּ֞ן לִפְנֵ֨י אֲר֧וֹן יְהֹוָ֛ה מִן־הַלְוִיִּ֖ם מְשָֽׁרְתִ֑ים וּלְהַזְכִּיר֙ וּלְהוֹד֣וֹת וּלְהַלֵּ֔ל לַיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{ס}
+וַיִּתֵּ֞ן לִפְנֵ֨י אֲר֧וֹן יְהֹוָ֛ה מִן־הַלְוִיִּ֖ם מְשָֽׁרְתִ֑ים וּלְהַזְכִּיר֙ וּלְהוֹד֣וֹת וּלְהַלֵּ֔ל לַיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -9262,7 +9262,7 @@ And Benayahu and Yachaziel the priests, with trumpets, always, before the ark of
 [https://torahapp.org/share/book/I%20Chronicles/r/16:7](https://torahapp.org/share/book/I%20Chronicles/r/16:7)
 
 
-בַּיּ֣וֹם הַה֗וּא אָ֣ז נָתַ֤ן דָּוִיד֙ בָּרֹ֔אשׁ לְהֹד֖וֹת לַיהֹוָ֑ה בְּיַד־אָסָ֖ף וְאֶחָֽיו׃{פ}
+בַּיּ֣וֹם הַה֗וּא אָ֣ז נָתַ֤ן דָּוִיד֙ בָּרֹ֔אשׁ לְהֹד֖וֹת לַיהֹוָ֑ה בְּיַד־אָסָ֖ף וְאֶחָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9278,7 +9278,7 @@ On that day, then David relegated, in the beginning, to give thanks to the L-rd,
 [https://torahapp.org/share/book/I%20Chronicles/r/16:8](https://torahapp.org/share/book/I%20Chronicles/r/16:8)
 
 
-הוֹד֤וּ לַֽיהֹוָה֙ קִרְא֣וּ בִשְׁמ֔וֹהוֹדִ֥יעוּ בָעַמִּ֖ים עֲלִילֹתָֽיו׃
+הוֹד֤וּ לַֽיהֹוָה֙ קִרְא֣וּ בִשְׁמ֔וֹ הוֹדִ֥יעוּ בָעַמִּ֖ים עֲלִילֹתָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9294,7 +9294,7 @@ Give thanks to the Lord, call upon his name, make known his deeds among the peop
 [https://torahapp.org/share/book/I%20Chronicles/r/16:9](https://torahapp.org/share/book/I%20Chronicles/r/16:9)
 
 
-שִׁ֤ירוּ לוֹ֙ זַמְּרוּ־ל֔וֹשִׂ֖יחוּ בְּכׇל־נִפְלְאֹתָֽיו׃
+שִׁ֤ירוּ לוֹ֙ זַמְּרוּ־ל֔וֹ שִׂ֖יחוּ בְּכׇל־נִפְלְאֹתָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9310,7 +9310,7 @@ Sing to Him; play to Him. Recount all of His wonders.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:10](https://torahapp.org/share/book/I%20Chronicles/r/16:10)
 
 
-הִֽתְהַלְלוּ֙ בְּשֵׁ֣ם קׇדְשׁ֔וֹיִשְׂמַ֕ח לֵ֖ב מְבַקְשֵׁ֥י יְהֹוָֽה׃
+הִֽתְהַלְלוּ֙ בְּשֵׁ֣ם קׇדְשׁ֔וֹ יִשְׂמַ֕ח לֵ֖ב מְבַקְשֵׁ֥י יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9326,7 +9326,7 @@ Glory in [the stronghold of] His holy name; let the heart of the seekers of the 
 [https://torahapp.org/share/book/I%20Chronicles/r/16:11](https://torahapp.org/share/book/I%20Chronicles/r/16:11)
 
 
-דִּרְשׁ֤וּ יְהֹוָה֙ וְעֻזּ֔וֹבַּקְּשׁ֥וּ פָנָ֖יו תָּמִֽיד׃
+דִּרְשׁ֤וּ יְהֹוָה֙ וְעֻזּ֔וֹ בַּקְּשׁ֥וּ פָנָ֖יו תָּמִֽיד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9342,7 +9342,7 @@ Search out the L-rd and His strength; seek His face always.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:12](https://torahapp.org/share/book/I%20Chronicles/r/16:12)
 
 
-זִכְר֗וּ נִפְלְאֹתָיו֙ אֲשֶׁ֣ר עָשָׂ֔המֹפְתָ֖יו וּמִשְׁפְּטֵי־פִֽיהוּ׃
+זִכְר֗וּ נִפְלְאֹתָיו֙ אֲשֶׁ֣ר עָשָׂ֔ה מֹפְתָ֖יו וּמִשְׁפְּטֵי־פִֽיהוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9358,7 +9358,7 @@ Remember the wonders which He wrought, His signs and the judgments of His mouth.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:13](https://torahapp.org/share/book/I%20Chronicles/r/16:13)
 
 
-זֶ֚רַע יִשְׂרָאֵ֣ל עַבְדּ֔וֹבְּנֵ֥י יַעֲקֹ֖ב בְּחִירָֽיו׃
+זֶ֚רַע יִשְׂרָאֵ֣ל עַבְדּ֔וֹ בְּנֵ֥י יַעֲקֹ֖ב בְּחִירָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9374,7 +9374,7 @@ O seed of Israel, His servant; sons of Jacob, His chosen ones —
 [https://torahapp.org/share/book/I%20Chronicles/r/16:14](https://torahapp.org/share/book/I%20Chronicles/r/16:14)
 
 
-ה֚וּא יְהֹוָ֣ה אֱלֹהֵ֔ינוּבְּכׇל־הָאָ֖רֶץ מִשְׁפָּטָֽיו׃
+ה֚וּא יְהֹוָ֣ה אֱלֹהֵ֔ינוּ בְּכׇל־הָאָ֖רֶץ מִשְׁפָּטָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9390,7 +9390,7 @@ He is the L-rd our G-d; His judgments are in all the earth.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:15](https://torahapp.org/share/book/I%20Chronicles/r/16:15)
 
 
-זִכְר֤וּ לְעוֹלָם֙ בְּרִית֔וֹדָּבָ֥ר צִוָּ֖ה לְאֶ֥לֶף דּֽוֹר׃
+זִכְר֤וּ לְעוֹלָם֙ בְּרִית֔וֹ דָּבָ֥ר צִוָּ֖ה לְאֶ֥לֶף דּֽוֹר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9406,7 +9406,7 @@ He remembers His covenant forever, the thing which He commanded [and promised to
 [https://torahapp.org/share/book/I%20Chronicles/r/16:16](https://torahapp.org/share/book/I%20Chronicles/r/16:16)
 
 
-אֲשֶׁ֤ר כָּרַת֙ אֶת־אַבְרָהָ֔םוּשְׁבוּעָת֖וֹ לְיִצְחָֽק׃
+אֲשֶׁ֤ר כָּרַת֙ אֶת־אַבְרָהָ֔ם וּשְׁבוּעָת֖וֹ לְיִצְחָֽק׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9422,7 +9422,7 @@ whereon He made a covenant with Abraham, [and sealed] His oath with Isaac.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:17](https://torahapp.org/share/book/I%20Chronicles/r/16:17)
 
 
-וַיַּעֲמִידֶ֤הָ לְיַֽעֲקֹב֙ לְחֹ֔קלְיִשְׂרָאֵ֖ל בְּרִ֥ית עוֹלָֽם׃
+וַיַּעֲמִידֶ֤הָ לְיַֽעֲקֹב֙ לְחֹ֔ק לְיִשְׂרָאֵ֖ל בְּרִ֥ית עוֹלָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9438,7 +9438,7 @@ And He set it up for Jacob as a statute; for Israel, as an eternal covenant,
 [https://torahapp.org/share/book/I%20Chronicles/r/16:18](https://torahapp.org/share/book/I%20Chronicles/r/16:18)
 
 
-לֵאמֹ֗ר לְךָ֙ אֶתֵּ֣ן אֶֽרֶץ־כְּנָ֔עַןחֶ֖בֶל נַחֲלַתְכֶֽם׃
+לֵאמֹ֗ר לְךָ֙ אֶתֵּ֣ן אֶֽרֶץ־כְּנָ֔עַן חֶ֖בֶל נַחֲלַתְכֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9454,7 +9454,7 @@ saying [(this being the covenant)]: To you shall I give the land of Canaan, the 
 [https://torahapp.org/share/book/I%20Chronicles/r/16:19](https://torahapp.org/share/book/I%20Chronicles/r/16:19)
 
 
-בִּהְיֽוֹתְכֶם֙ מְתֵ֣י מִסְפָּ֔רכִּמְעַ֖ט וְגָרִ֥ים בָּֽהּ׃
+בִּהְיֽוֹתְכֶם֙ מְתֵ֣י מִסְפָּ֔ר כִּמְעַ֖ט וְגָרִ֥ים בָּֽהּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9470,7 +9470,7 @@ When they were yet few in number, sparse, and sojourning in it,
 [https://torahapp.org/share/book/I%20Chronicles/r/16:20](https://torahapp.org/share/book/I%20Chronicles/r/16:20)
 
 
-וַיִּֽתְהַלְּכוּ֙ מִגּ֣וֹי אֶל־גּ֔וֹיוּמִמַּמְלָכָ֖ה אֶל־עַ֥ם אַחֵֽר׃
+וַיִּֽתְהַלְּכוּ֙ מִגּ֣וֹי אֶל־גּ֔וֹי וּמִמַּמְלָכָ֖ה אֶל־עַ֥ם אַחֵֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9486,7 +9486,7 @@ and they [(the patriarchs)] went around from one nation to another; from one kin
 [https://torahapp.org/share/book/I%20Chronicles/r/16:21](https://torahapp.org/share/book/I%20Chronicles/r/16:21)
 
 
-לֹֽא־הִנִּ֤יחַ לְאִישׁ֙ לְעׇשְׁקָ֔םוַיּ֥וֹכַח עֲלֵיהֶ֖ם מְלָכִֽים׃
+לֹֽא־הִנִּ֤יחַ לְאִישׁ֙ לְעׇשְׁקָ֔ם וַיּ֥וֹכַח עֲלֵיהֶ֖ם מְלָכִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9502,7 +9502,7 @@ He allowed no man to despoil them and He chastised kings over them. [viz. Genesi
 [https://torahapp.org/share/book/I%20Chronicles/r/16:22](https://torahapp.org/share/book/I%20Chronicles/r/16:22)
 
 
-אַֽל־תִּגְּעוּ֙ בִּמְשִׁיחָ֔יוּבִנְבִיאַ֖י אַל־תָּרֵֽעוּ׃{פ}
+אַֽל־תִּגְּעוּ֙ בִּמְשִׁיחָ֔י וּבִנְבִיאַ֖י אַל־תָּרֵֽעוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9518,7 +9518,7 @@ Touch not My anointed ones [i.e., My great ones], and harm not My prophets.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:23](https://torahapp.org/share/book/I%20Chronicles/r/16:23)
 
 
-שִׁ֤ירוּ לַֽיהֹוָה֙ כׇּל־הָאָ֔רֶץבַּשְּׂר֥וּ מִיּֽוֹם־אֶל־י֖וֹם יְשׁוּעָתֽוֹ׃
+שִׁ֤ירוּ לַֽיהֹוָה֙ כׇּל־הָאָ֔רֶץ בַּשְּׂר֥וּ מִיּֽוֹם־אֶל־י֖וֹם יְשׁוּעָתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9534,7 +9534,7 @@ Sing to the Lord, all the earth; announce his salvation from day to day.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:24](https://torahapp.org/share/book/I%20Chronicles/r/16:24)
 
 
-סַפְּר֤וּ בַגּוֹיִם֙ אֶת־כְּבוֹד֔וֹבְּכׇל־הָעַמִּ֖ים נִפְלְאֹתָֽיו׃
+סַפְּר֤וּ בַגּוֹיִם֙ אֶת־כְּבוֹד֔וֹ בְּכׇל־הָעַמִּ֖ים נִפְלְאֹתָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9550,7 +9550,7 @@ Tell of His glory among the nations; among all the peoples, (tell) of His wonder
 [https://torahapp.org/share/book/I%20Chronicles/r/16:25](https://torahapp.org/share/book/I%20Chronicles/r/16:25)
 
 
-כִּי֩ גָד֨וֹל יְהֹוָ֤ה וּמְהֻלָּל֙ מְאֹ֔דוְנוֹרָ֥א ה֖וּא עַל־כׇּל־אֱלֹהִֽים׃
+כִּי֩ גָד֨וֹל יְהֹוָ֤ה וּמְהֻלָּל֙ מְאֹ֔ד וְנוֹרָ֥א ה֖וּא עַל־כׇּל־אֱלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9566,7 +9566,7 @@ For great is the L-rd and greatly praised; He is awesome above all in heaven.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:26](https://torahapp.org/share/book/I%20Chronicles/r/16:26)
 
 
-כִּ֠י כׇּל־אֱלֹהֵ֤י הָֽעַמִּים֙ אֱלִילִ֔יםוַיהֹוָ֖ה שָׁמַ֥יִם עָשָֽׂה׃
+כִּ֠י כׇּל־אֱלֹהֵ֤י הָֽעַמִּים֙ אֱלִילִ֔ים וַיהֹוָ֖ה שָׁמַ֥יִם עָשָֽׂה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9582,7 +9582,7 @@ For all the gods of the peoples are vain, and the L-rd created the heavens.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:27](https://torahapp.org/share/book/I%20Chronicles/r/16:27)
 
 
-ה֤וֹד וְהָדָר֙ לְפָנָ֔יועֹ֥ז וְחֶדְוָ֖ה בִּמְקֹמֽוֹ׃
+ה֤וֹד וְהָדָר֙ לְפָנָ֔יו עֹ֥ז וְחֶדְוָ֖ה בִּמְקֹמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9598,7 +9598,7 @@ Majesty and glory [go] before Him; might and joy, in His place.
 [https://torahapp.org/share/book/I%20Chronicles/r/16:28](https://torahapp.org/share/book/I%20Chronicles/r/16:28)
 
 
-הָב֤וּ לַֽיהֹוָה֙ מִשְׁפְּח֣וֹת עַמִּ֔יםהָב֥וּ לַיהֹוָ֖ה כָּב֥וֹד וָעֹֽז׃
+הָב֤וּ לַֽיהֹוָה֙ מִשְׁפְּח֣וֹת עַמִּ֔ים הָב֥וּ לַיהֹוָ֖ה כָּב֥וֹד וָעֹֽז׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9614,7 +9614,7 @@ Accord to the L-rd, you families of the peoples, accord to the L-rd glory and mi
 [https://torahapp.org/share/book/I%20Chronicles/r/16:29](https://torahapp.org/share/book/I%20Chronicles/r/16:29)
 
 
-הָב֥וּ לַֽיהֹוָ֖ה כְּב֣וֹד שְׁמ֑וֹשְׂא֤וּ מִנְחָה֙ וּבֹ֣אוּ לְפָנָ֔יו הִשְׁתַּחֲו֥וּ לַֽיהֹוָ֖ה בְּהַדְרַת־קֹֽדֶשׁ׃
+הָב֥וּ לַֽיהֹוָ֖ה כְּב֣וֹד שְׁמ֑וֹ שְׂא֤וּ מִנְחָה֙ וּבֹ֣אוּ לְפָנָ֔יו הִשְׁתַּחֲו֥וּ לַֽיהֹוָ֖ה בְּהַדְרַת־קֹֽדֶשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9710,7 +9710,7 @@ O give thanks to the Lord; for he is good; for his steadfast love endures foreve
 [https://torahapp.org/share/book/I%20Chronicles/r/16:35](https://torahapp.org/share/book/I%20Chronicles/r/16:35)
 
 
-וְאִמְר֕וּ הוֹשִׁיעֵ֙נוּ֙ אֱלֹהֵ֣י יִשְׁעֵ֔נוּ וְקַבְּצֵ֥נוּ וְהַצִּילֵ֖נוּ מִן־הַגּוֹיִ֑םלְהֹדוֹת֙ לְשֵׁ֣ם קׇדְשֶׁ֔ךָ לְהִשְׁתַּבֵּ֖חַ בִּתְהִלָּתֶֽךָ׃
+וְאִמְר֕וּ הוֹשִׁיעֵ֙נוּ֙ אֱלֹהֵ֣י יִשְׁעֵ֔נוּ וְקַבְּצֵ֥נוּ וְהַצִּילֵ֖נוּ מִן־הַגּוֹיִ֑ם לְהֹדוֹת֙ לְשֵׁ֣ם קׇדְשֶׁ֔ךָ לְהִשְׁתַּבֵּ֖חַ בִּתְהִלָּתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9726,7 +9726,7 @@ And say: Save us, O L-rd our G-d, and gather us and rescue us from the nations, 
 [https://torahapp.org/share/book/I%20Chronicles/r/16:36](https://torahapp.org/share/book/I%20Chronicles/r/16:36)
 
 
-בָּר֤וּךְ יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל מִן־הָעוֹלָ֖ם וְעַ֣ד הָעֹלָ֑ם וַיֹּאמְר֤וּ כׇל־הָעָם֙ אָמֵ֔ןוְהַלֵּ֖ל לַיהֹוָֽה׃{פ}
+בָּר֤וּךְ יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל מִן־הָעוֹלָ֖ם וְעַ֣ד הָעֹלָ֑ם וַיֹּאמְר֤וּ כׇל־הָעָם֙ אָמֵ֔ן וְהַלֵּ֖ל לַיהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9758,7 +9758,7 @@ And he left there, before the ark of the covenant of the L-rd, Asaf and his brot
 [https://torahapp.org/share/book/I%20Chronicles/r/16:38](https://torahapp.org/share/book/I%20Chronicles/r/16:38)
 
 
-וְעֹבֵ֥ד אֱדֹ֛ם וַאֲחֵיהֶ֖ם שִׁשִּׁ֣ים וּשְׁמוֹנָ֑ה{ס}וְעֹבֵ֨ד אֱדֹ֧ם בֶּן־יְדִית֛וּן וְחֹסָ֖ה לְשֹׁעֲרִֽים׃
+וְעֹבֵ֥ד אֱדֹ֛ם וַאֲחֵיהֶ֖ם שִׁשִּׁ֣ים וּשְׁמוֹנָ֑ה {ס} וְעֹבֵ֨ד אֱדֹ֧ם בֶּן־יְדִית֛וּן וְחֹסָ֖ה לְשֹׁעֲרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9774,7 +9774,7 @@ and Oved-Edom and their brethren, sixty-eight; and Oved-edom the son of Yedithun
 [https://torahapp.org/share/book/I%20Chronicles/r/16:39](https://torahapp.org/share/book/I%20Chronicles/r/16:39)
 
 
-וְאֵ֣ת**׀** צָד֣וֹק הַכֹּהֵ֗ן וְאֶחָיו֙ הַכֹּ֣הֲנִ֔ים לִפְנֵ֖י מִשְׁכַּ֣ן יְהֹוָ֑ה בַּבָּמָ֖ה אֲשֶׁ֥ר בְּגִבְעֽוֹן׃
+וְאֵ֣ת **׀** צָד֣וֹק הַכֹּהֵ֗ן וְאֶחָיו֙ הַכֹּ֣הֲנִ֔ים לִפְנֵ֖י מִשְׁכַּ֣ן יְהֹוָ֑ה בַּבָּמָ֖ה אֲשֶׁ֥ר בְּגִבְעֽוֹן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9838,7 +9838,7 @@ And with them, (with) Heiman and Yeduthun, (were) trumpets and cymbals for sound
 [https://torahapp.org/share/book/I%20Chronicles/r/16:43](https://torahapp.org/share/book/I%20Chronicles/r/16:43)
 
 
-וַיֵּלְכ֥וּ כׇל־הָעָ֖ם אִ֣ישׁ לְבֵית֑וֹ וַיִּסֹּ֥ב דָּוִ֖יד לְבָרֵ֥ךְ אֶת־בֵּיתֽוֹ׃{פ}
+וַיֵּלְכ֥וּ כׇל־הָעָ֖ם אִ֣ישׁ לְבֵית֑וֹ וַיִּסֹּ֥ב דָּוִ֖יד לְבָרֵ֥ךְ אֶת־בֵּיתֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9873,7 +9873,7 @@ Now it came to pass, as David sat in his house, that David said to Natan the pro
 [https://torahapp.org/share/book/I%20Chronicles/r/17:2](https://torahapp.org/share/book/I%20Chronicles/r/17:2)
 
 
-וַיֹּ֤אמֶר נָתָן֙ אֶל־דָּוִ֔יד כֹּ֛ל אֲשֶׁ֥ר בִּֽלְבָבְךָ֖ עֲשֵׂ֑ה כִּ֥י הָאֱלֹהִ֖ים עִמָּֽךְ׃{ס}
+וַיֹּ֤אמֶר נָתָן֙ אֶל־דָּוִ֔יד כֹּ֛ל אֲשֶׁ֥ר בִּֽלְבָבְךָ֖ עֲשֵׂ֑ה כִּ֥י הָאֱלֹהִ֖ים עִמָּֽךְ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -9953,7 +9953,7 @@ Wherever I walked with all [the children of] Israel, did I ever speak this thing
 [https://torahapp.org/share/book/I%20Chronicles/r/17:7](https://torahapp.org/share/book/I%20Chronicles/r/17:7)
 
 
-וְ֠עַתָּ֠ה כֹּֽה־תֹאמַ֞ר לְעַבְדִּ֣י לְדָוִ֗יד{ס}כֹּ֤ה אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת אֲנִ֤י לְקַחְתִּ֙יךָ֙ מִן־הַנָּוֶ֔ה מִֽן־אַחֲרֵ֖י הַצֹּ֑אן לִֽהְי֣וֹת נָגִ֔יד עַ֖ל עַמִּ֥י יִשְׂרָאֵֽל׃
+וְ֠עַתָּ֠ה כֹּֽה־תֹאמַ֞ר לְעַבְדִּ֣י לְדָוִ֗יד {ס} כֹּ֤ה אָמַר֙ יְהֹוָ֣ה צְבָא֔וֹת אֲנִ֤י לְקַחְתִּ֙יךָ֙ מִן־הַנָּוֶ֔ה מִֽן־אַחֲרֵ֖י הַצֹּ֑אן לִֽהְי֣וֹת נָגִ֔יד עַ֖ל עַמִּ֥י יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10081,7 +10081,7 @@ And I will plant him in My house and in My kingdom forever, and his throne will 
 [https://torahapp.org/share/book/I%20Chronicles/r/17:15](https://torahapp.org/share/book/I%20Chronicles/r/17:15)
 
 
-כְּכֹל֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וּכְכֹ֖ל הֶחָז֣וֹן הַזֶּ֑ה כֵּ֛ן דִּבֶּ֥ר נָתָ֖ן אֶל־דָּוִֽיד׃{פ}
+כְּכֹל֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וּכְכֹ֖ל הֶחָז֣וֹן הַזֶּ֑ה כֵּ֛ן דִּבֶּ֥ר נָתָ֖ן אֶל־דָּוִֽיד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10193,7 +10193,7 @@ And who is like Your people Israel, one nation in the land, before whom G-d walk
 [https://torahapp.org/share/book/I%20Chronicles/r/17:22](https://torahapp.org/share/book/I%20Chronicles/r/17:22)
 
 
-וַ֠תִּתֵּ֠ן אֶת־עַמְּךָ֨ יִשְׂרָאֵ֧ל׀לְךָ֛ לְעָ֖ם עַד־עוֹלָ֑ם וְאַתָּ֣ה יְהֹוָ֔ה הָיִ֥יתָ לָהֶ֖ם לֵאלֹהִֽים׃
+וַ֠תִּתֵּ֠ן אֶת־עַמְּךָ֨ יִשְׂרָאֵ֧ל ׀ לְךָ֛ לְעָ֖ם עַד־עוֹלָ֑ם וְאַתָּ֣ה יְהֹוָ֔ה הָיִ֥יתָ לָהֶ֖ם לֵאלֹהִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10241,7 +10241,7 @@ And let Your name be established and exalted forever, [(men)] saying: The L-rd o
 [https://torahapp.org/share/book/I%20Chronicles/r/17:25](https://torahapp.org/share/book/I%20Chronicles/r/17:25)
 
 
-כִּ֣י**׀** אַתָּ֣ה אֱלֹהַ֗י גָּלִ֙יתָ֙ אֶת־אֹ֣זֶן עַבְדְּךָ֔ לִבְנ֥וֹת ל֖וֹ בָּ֑יִת עַל־כֵּן֙ מָצָ֣א עַבְדְּךָ֔ לְהִתְפַּלֵּ֖ל לְפָנֶֽיךָ׃
+כִּ֣י **׀** אַתָּ֣ה אֱלֹהַ֗י גָּלִ֙יתָ֙ אֶת־אֹ֣זֶן עַבְדְּךָ֔ לִבְנ֥וֹת ל֖וֹ בָּ֑יִת עַל־כֵּן֙ מָצָ֣א עַבְדְּךָ֔ לְהִתְפַּלֵּ֖ל לְפָנֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10273,7 +10273,7 @@ And now, O L-rd, You are G-d [(the Ruler, and You have the power to fulfill)], a
 [https://torahapp.org/share/book/I%20Chronicles/r/17:27](https://torahapp.org/share/book/I%20Chronicles/r/17:27)
 
 
-וְעַתָּ֗ה הוֹאַ֙לְתָּ֙ לְבָרֵךְ֙ אֶת־בֵּ֣ית עַבְדְּךָ֔ לִֽהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ כִּֽי־אַתָּ֤ה יְהֹוָה֙ בֵּרַ֔כְתָּ וּמְבֹרָ֖ךְ לְעוֹלָֽם׃{פ}
+וְעַתָּ֗ה הוֹאַ֙לְתָּ֙ לְבָרֵךְ֙ אֶת־בֵּ֣ית עַבְדְּךָ֔ לִֽהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ כִּֽי־אַתָּ֤ה יְהֹוָה֙ בֵּרַ֔כְתָּ וּמְבֹרָ֖ךְ לְעוֹלָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10404,7 +10404,7 @@ And David took the golden quivers which were on the servants of Hadadezer and he
 [https://torahapp.org/share/book/I%20Chronicles/r/18:8](https://torahapp.org/share/book/I%20Chronicles/r/18:8)
 
 
-וּמִטִּבְחַ֤ת וּמִכּוּן֙ עָרֵ֣י הֲדַדְעֶ֔זֶר לָקַ֥ח דָּוִ֛יד נְחֹ֖שֶׁת רַבָּ֣ה מְאֹ֑ד בָּ֣הּ**׀** עָשָׂ֣ה שְׁלֹמֹ֗ה אֶת־יָ֤ם הַנְּחֹ֙שֶׁת֙ וְאֶת־הָֽעַמּוּדִ֔ים וְאֵ֖ת כְּלֵ֥י הַנְּחֹֽשֶׁת׃{פ}
+וּמִטִּבְחַ֤ת וּמִכּוּן֙ עָרֵ֣י הֲדַדְעֶ֔זֶר לָקַ֥ח דָּוִ֛יד נְחֹ֖שֶׁת רַבָּ֣ה מְאֹ֑ד בָּ֣הּ **׀** עָשָׂ֣ה שְׁלֹמֹ֗ה אֶת־יָ֤ם הַנְּחֹ֙שֶׁת֙ וְאֶת־הָֽעַמּוּדִ֔ים וְאֵ֖ת כְּלֵ֥י הַנְּחֹֽשֶׁת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10548,7 +10548,7 @@ And Tzaddok the son of Achituv and Avimelech the son of Evyathar were priests [(
 [https://torahapp.org/share/book/I%20Chronicles/r/18:17](https://torahapp.org/share/book/I%20Chronicles/r/18:17)
 
 
-וּבְנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע עַל־הַכְּרֵתִ֖י וְהַפְּלֵתִ֑י וּבְנֵי־דָוִ֥יד הָרִֽאשֹׁנִ֖ים לְיַ֥ד הַמֶּֽלֶךְ׃{פ}
+וּבְנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע עַל־הַכְּרֵתִ֖י וְהַפְּלֵתִ֑י וּבְנֵי־דָוִ֥יד הָרִֽאשֹׁנִ֖ים לְיַ֥ד הַמֶּֽלֶךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10583,7 +10583,7 @@ Now it came to pass after this, that Naĥash the king of the children of ῾Ammo
 [https://torahapp.org/share/book/I%20Chronicles/r/19:2](https://torahapp.org/share/book/I%20Chronicles/r/19:2)
 
 
-וַיֹּ֨אמֶר דָּוִ֜יד אֶעֱשֶׂה־חֶ֣סֶד**׀** עִם־חָנ֣וּן בֶּן־נָחָ֗שׁ כִּֽי־עָשָׂ֨ה אָבִ֤יו עִמִּי֙ חֶ֔סֶד וַיִּשְׁלַ֥ח דָּוִ֛יד מַלְאָכִ֖ים לְנַחֲמ֣וֹ עַל־אָבִ֑יו וַיָּבֹ֩אוּ֩ עַבְדֵ֨י דָוִ֜יד אֶל־אֶ֧רֶץ בְּנֵֽי־עַמּ֛וֹן אֶל־חָנ֖וּן לְנַחֲמֽוֹ׃
+וַיֹּ֨אמֶר דָּוִ֜יד אֶעֱשֶׂה־חֶ֣סֶד **׀** עִם־חָנ֣וּן בֶּן־נָחָ֗שׁ כִּֽי־עָשָׂ֨ה אָבִ֤יו עִמִּי֙ חֶ֔סֶד וַיִּשְׁלַ֥ח דָּוִ֛יד מַלְאָכִ֖ים לְנַחֲמ֣וֹ עַל־אָבִ֑יו וַיָּבֹ֩אוּ֩ עַבְדֵ֨י דָוִ֜יד אֶל־אֶ֧רֶץ בְּנֵֽי־עַמּ֛וֹן אֶל־חָנ֖וּן לְנַחֲמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10631,7 +10631,7 @@ And Chanun took the servants of David and shaved [half of their beards] and cut 
 [https://torahapp.org/share/book/I%20Chronicles/r/19:5](https://torahapp.org/share/book/I%20Chronicles/r/19:5)
 
 
-וַיֵּלְכוּ֩ וַיַּגִּ֨ידוּ לְדָוִ֤יד עַל־הָֽאֲנָשִׁים֙ וַיִּשְׁלַ֣ח לִקְרָאתָ֔ם כִּֽי־הָי֥וּ הָאֲנָשִׁ֖ים נִכְלָמִ֣ים מְאֹ֑ד וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ שְׁב֣וּ בִֽירֵח֔וֹ עַ֛ד אֲשֶׁר־יְצַמַּ֥ח זְקַנְכֶ֖ם וְשַׁבְתֶּֽם׃{ס}
+וַיֵּלְכוּ֩ וַיַּגִּ֨ידוּ לְדָוִ֤יד עַל־הָֽאֲנָשִׁים֙ וַיִּשְׁלַ֣ח לִקְרָאתָ֔ם כִּֽי־הָי֥וּ הָאֲנָשִׁ֖ים נִכְלָמִ֣ים מְאֹ֑ד וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ שְׁב֣וּ בִֽירֵח֔וֹ עַ֛ד אֲשֶׁר־יְצַמַּ֥ח זְקַנְכֶ֖ם וְשַׁבְתֶּֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -10663,7 +10663,7 @@ And the children of Ammon saw that they had become odious to David, and Chanun a
 [https://torahapp.org/share/book/I%20Chronicles/r/19:7](https://torahapp.org/share/book/I%20Chronicles/r/19:7)
 
 
-וַיִּשְׂכְּר֣וּ לָהֶ֡ם שְׁנַ֩יִם֩ וּשְׁלֹשִׁ֨ים אֶ֜לֶף רֶ֗כֶב וְאֶת־מֶ֤לֶךְ מַֽעֲכָה֙ וְאֶת־עַמּ֔וֹ וַיָּבֹ֕אוּ וַֽיַּחֲנ֖וּ לִפְנֵ֣י מֵֽידְבָ֑א{ס}וּבְנֵ֣י עַמּ֗וֹן נֶֽאֶסְפוּ֙ מֵעָ֣רֵיהֶ֔ם וַיָּבֹ֖אוּ לַמִּלְחָמָֽה׃{ס}
+וַיִּשְׂכְּר֣וּ לָהֶ֡ם שְׁנַ֩יִם֩ וּשְׁלֹשִׁ֨ים אֶ֜לֶף רֶ֗כֶב וְאֶת־מֶ֤לֶךְ מַֽעֲכָה֙ וְאֶת־עַמּ֔וֹ וַיָּבֹ֕אוּ וַֽיַּחֲנ֖וּ לִפְנֵ֣י מֵֽידְבָ֑א {ס} וּבְנֵ֣י עַמּ֗וֹן נֶֽאֶסְפוּ֙ מֵעָ֣רֵיהֶ֔ם וַיָּבֹ֖אוּ לַמִּלְחָמָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -10743,7 +10743,7 @@ And the rest of the people he gave to Avishai his brother, and he arrayed (them)
 [https://torahapp.org/share/book/I%20Chronicles/r/19:12](https://torahapp.org/share/book/I%20Chronicles/r/19:12)
 
 
-וַיֹּ֗אמֶר אִם־תֶּחֱזַ֤ק מִמֶּ֙נִּי֙ אֲרָ֔ם וְהָיִ֥יתָ לִּ֖י לִתְשׁוּעָ֑ה{ס}וְאִם־בְּנֵ֥י עַמּ֛וֹן יֶחֶזְק֥וּ מִמְּךָ֖ וְהוֹשַׁעְתִּֽיךָ׃
+וַיֹּ֗אמֶר אִם־תֶּחֱזַ֤ק מִמֶּ֙נִּי֙ אֲרָ֔ם וְהָיִ֥יתָ לִּ֖י לִתְשׁוּעָ֑ה {ס} וְאִם־בְּנֵ֥י עַמּ֛וֹן יֶחֶזְק֥וּ מִמְּךָ֖ וְהוֹשַׁעְתִּֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10791,7 +10791,7 @@ And Yoav and the people who were with him drew forward to battle with Aram, and 
 [https://torahapp.org/share/book/I%20Chronicles/r/19:15](https://torahapp.org/share/book/I%20Chronicles/r/19:15)
 
 
-וּבְנֵ֨י עַמּ֤וֹן רָאוּ֙ כִּֽי־נָ֣ס אֲרָ֔ם וַיָּנ֣וּסוּ גַם־הֵ֗ם מִפְּנֵי֙ אַבְשַׁ֣י אָחִ֔יו וַיָּבֹ֖אוּ הָעִ֑ירָה וַיָּבֹ֥א יוֹאָ֖ב יְרוּשָׁלָֽ͏ִם׃{ס}
+וּבְנֵ֨י עַמּ֤וֹן רָאוּ֙ כִּֽי־נָ֣ס אֲרָ֔ם וַיָּנ֣וּסוּ גַם־הֵ֗ם מִפְּנֵי֙ אַבְשַׁ֣י אָחִ֔יו וַיָּבֹ֖אוּ הָעִ֑ירָה וַיָּבֹ֥א יוֹאָ֖ב יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -10855,7 +10855,7 @@ And Aram fled before Israel. And David slew of Aram [the riders of] seven hundre
 [https://torahapp.org/share/book/I%20Chronicles/r/19:19](https://torahapp.org/share/book/I%20Chronicles/r/19:19)
 
 
-וַיִּרְא֞וּ עַבְדֵ֣י הֲדַדְעֶ֗זֶר כִּ֤י נִגְּפוּ֙ לִפְנֵ֣י יִשְׂרָאֵ֔ל וַיַּשְׁלִ֥ימוּ עִם־דָּוִ֖יד וַיַּעַבְדֻ֑הוּ וְלֹֽא־אָבָ֣ה אֲרָ֔ם לְהוֹשִׁ֥יעַ אֶת־בְּנֵֽי־עַמּ֖וֹן עֽוֹד׃{ס}
+וַיִּרְא֞וּ עַבְדֵ֣י הֲדַדְעֶ֗זֶר כִּ֤י נִגְּפוּ֙ לִפְנֵ֣י יִשְׂרָאֵ֔ל וַיַּשְׁלִ֥ימוּ עִם־דָּוִ֖יד וַיַּעַבְדֻ֑הוּ וְלֹֽא־אָבָ֣ה אֲרָ֔ם לְהוֹשִׁ֥יעַ אֶת־בְּנֵֽי־עַמּ֖וֹן עֽוֹד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -10874,7 +10874,7 @@ And when the servants of Hadarezer saw that they were smitten before Israel, the
 [https://torahapp.org/share/book/I%20Chronicles/r/20:1](https://torahapp.org/share/book/I%20Chronicles/r/20:1)
 
 
-וַיְהִ֡י לְעֵת֩ תְּשׁוּבַ֨ת הַשָּׁנָ֜ה לְעֵ֣ת**׀** צֵ֣את הַמְּלָכִ֗ים וַיִּנְהַ֣ג יוֹאָב֩ אֶת־חֵ֨יל הַצָּבָ֜א וַיַּשְׁחֵ֣ת**׀** אֶת־אֶ֣רֶץ בְּנֵי־עַמּ֗וֹן וַיָּבֹא֙ וַיָּ֣צַר אֶת־רַבָּ֔ה וְדָוִ֖יד יֹשֵׁ֣ב בִּירוּשָׁלָ֑͏ִם וַיַּ֥ךְ יוֹאָ֛ב אֶת־רַבָּ֖ה וַיֶּהֶרְסֶֽהָ׃
+וַיְהִ֡י לְעֵת֩ תְּשׁוּבַ֨ת הַשָּׁנָ֜ה לְעֵ֣ת **׀** צֵ֣את הַמְּלָכִ֗ים וַיִּנְהַ֣ג יוֹאָב֩ אֶת־חֵ֨יל הַצָּבָ֜א וַיַּשְׁחֵ֣ת **׀** אֶת־אֶ֣רֶץ בְּנֵי־עַמּ֗וֹן וַיָּבֹא֙ וַיָּ֣צַר אֶת־רַבָּ֔ה וְדָוִ֖יד יֹשֵׁ֣ב בִּירוּשָׁלָ֑͏ִם וַיַּ֥ךְ יוֹאָ֛ב אֶת־רַבָּ֖ה וַיֶּהֶרְסֶֽהָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10890,7 +10890,7 @@ And it was, at the return of the (day of the) year of the kings' having gone out
 [https://torahapp.org/share/book/I%20Chronicles/r/20:2](https://torahapp.org/share/book/I%20Chronicles/r/20:2)
 
 
-וַיִּקַּ֣ח דָּוִ֣יד אֶת־עֲטֶֽרֶת־מַלְכָּם֩ מֵעַ֨ל רֹאשׁ֜וֹ וַֽיִּמְצָאָ֣הּ**׀** מִשְׁקַ֣ל כִּכַּר־זָהָ֗ב וּבָהּ֙ אֶ֣בֶן יְקָרָ֔ה וַתְּהִ֖י עַל־רֹ֣אשׁ דָּוִ֑יד וּשְׁלַ֥ל הָעִ֛יר הוֹצִ֖יא הַרְבֵּ֥ה מְאֹֽד׃
+וַיִּקַּ֣ח דָּוִ֣יד אֶת־עֲטֶֽרֶת־מַלְכָּם֩ מֵעַ֨ל רֹאשׁ֜וֹ וַֽיִּמְצָאָ֣הּ **׀** מִשְׁקַ֣ל כִּכַּר־זָהָ֗ב וּבָהּ֙ אֶ֣בֶן יְקָרָ֔ה וַתְּהִ֖י עַל־רֹ֣אשׁ דָּוִ֑יד וּשְׁלַ֥ל הָעִ֛יר הוֹצִ֖יא הַרְבֵּ֥ה מְאֹֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10906,7 +10906,7 @@ And David took the crown of Malkam [(Molech, the abomination of Ammon)] off its 
 [https://torahapp.org/share/book/I%20Chronicles/r/20:3](https://torahapp.org/share/book/I%20Chronicles/r/20:3)
 
 
-וְאֶת־הָעָ֨ם אֲשֶׁר־בָּ֜הּ הוֹצִ֗יא וַיָּ֨שַׂר בַּמְּגֵרָ֜ה וּבַחֲרִיצֵ֤י הַבַּרְזֶל֙ וּבַמְּגֵר֔וֹת וְכֵן֙ יַעֲשֶׂ֣ה דָוִ֔יד לְכֹ֖ל עָרֵ֣י בְנֵי־עַמּ֑וֹן וַיָּ֧שׇׁב דָּוִ֛יד וְכׇל־הָעָ֖ם יְרוּשָׁלָֽ͏ִם׃{ס}
+וְאֶת־הָעָ֨ם אֲשֶׁר־בָּ֜הּ הוֹצִ֗יא וַיָּ֨שַׂר בַּמְּגֵרָ֜ה וּבַחֲרִיצֵ֤י הַבַּרְזֶל֙ וּבַמְּגֵר֔וֹת וְכֵן֙ יַעֲשֶׂ֣ה דָוִ֔יד לְכֹ֖ל עָרֵ֣י בְנֵי־עַמּ֑וֹן וַיָּ֧שׇׁב דָּוִ֛יד וְכׇל־הָעָ֖ם יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -10938,7 +10938,7 @@ And it was after this that war broke out in Gezer with the Philistines. Then Siv
 [https://torahapp.org/share/book/I%20Chronicles/r/20:5](https://torahapp.org/share/book/I%20Chronicles/r/20:5)
 
 
-וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה אֶת־פְּלִשְׁתִּ֑ים וַיַּ֞ךְ אֶלְחָנָ֣ן בֶּן־[יָעִ֗יר] (יעור) אֶת־לַחְמִי֙ אֲחִי֙ גׇּלְיָ֣ת הַגִּתִּ֔י וְעֵ֣ץ חֲנִית֔וֹ כִּמְנ֖וֹר אֹרְגִֽים׃{ס}
+וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה אֶת־פְּלִשְׁתִּ֑ים וַיַּ֞ךְ אֶלְחָנָ֣ן בֶּן־[יָעִ֗יר] (יעור) אֶת־לַחְמִי֙ אֲחִי֙ גׇּלְיָ֣ת הַגִּתִּ֔י וְעֵ֣ץ חֲנִית֔וֹ כִּמְנ֖וֹר אֹרְגִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -10954,7 +10954,7 @@ And there was another war with the Philistines, in which Elchanan the son of Yai
 [https://torahapp.org/share/book/I%20Chronicles/r/20:6](https://torahapp.org/share/book/I%20Chronicles/r/20:6)
 
 
-וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה בְּגַ֑ת וַיְהִ֣י**׀** אִ֣ישׁ מִדָּ֗ה וְאֶצְבְּעֹתָ֤יו שֵׁשׁ־וָשֵׁשׁ֙ עֶשְׂרִ֣ים וְאַרְבַּ֔ע וְגַם־ה֖וּא נוֹלַ֥ד לְהָרָפָֽא׃
+וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה בְּגַ֑ת וַיְהִ֣י **׀** אִ֣ישׁ מִדָּ֗ה וְאֶצְבְּעֹתָ֤יו שֵׁשׁ־וָשֵׁשׁ֙ עֶשְׂרִ֣ים וְאַרְבַּ֔ע וְגַם־ה֖וּא נוֹלַ֥ד לְהָרָפָֽא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10986,7 +10986,7 @@ And he taunted Israel. And he was smitten by Jonathan the son of Shima, the brot
 [https://torahapp.org/share/book/I%20Chronicles/r/20:8](https://torahapp.org/share/book/I%20Chronicles/r/20:8)
 
 
-אֵ֛ל נוּלְּד֥וּ לְהָרָפָ֖א בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖יד וּבְיַד־עֲבָדָֽיו׃{פ}
+אֵ֛ל נוּלְּד֥וּ לְהָרָפָ֖א בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖יד וּבְיַד־עֲבָדָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11037,7 +11037,7 @@ And David said to Yoav and to the officers of the people: Go and count Israel fr
 [https://torahapp.org/share/book/I%20Chronicles/r/21:3](https://torahapp.org/share/book/I%20Chronicles/r/21:3)
 
 
-וַיֹּ֣אמֶר יוֹאָ֗ב יוֹסֵף֩ יְהֹוָ֨ה עַל־עַמּ֤וֹ׀כָּהֵם֙ מֵאָ֣ה פְעָמִ֔ים הֲלֹא֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כֻּלָּ֥ם לַאדֹנִ֖י לַעֲבָדִ֑ים לָ֣מָּה יְבַקֵּ֥שׁ זֹאת֙ אֲדֹנִ֔י לָ֛מָּה יִֽהְיֶ֥ה לְאַשְׁמָ֖ה לְיִשְׂרָאֵֽל׃
+וַיֹּ֣אמֶר יוֹאָ֗ב יוֹסֵף֩ יְהֹוָ֨ה עַל־עַמּ֤וֹ ׀ כָּהֵם֙ מֵאָ֣ה פְעָמִ֔ים הֲלֹא֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כֻּלָּ֥ם לַאדֹנִ֖י לַעֲבָדִ֑ים לָ֣מָּה יְבַקֵּ֥שׁ זֹאת֙ אֲדֹנִ֔י לָ֛מָּה יִֽהְיֶ֥ה לְאַשְׁמָ֖ה לְיִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11101,7 +11101,7 @@ And Levi and Benjamin he did not count among them, for the word of the king [(to
 [https://torahapp.org/share/book/I%20Chronicles/r/21:7](https://torahapp.org/share/book/I%20Chronicles/r/21:7)
 
 
-וַיֵּ֙רַע֙ בְּעֵינֵ֣י הָאֱלֹהִ֔ים עַל־הַדָּבָ֖ר הַזֶּ֑ה וַיַּ֖ךְ אֶת־יִשְׂרָאֵֽל׃{ס}
+וַיֵּ֙רַע֙ בְּעֵינֵ֣י הָאֱלֹהִ֔ים עַל־הַדָּבָ֖ר הַזֶּ֑ה וַיַּ֖ךְ אֶת־יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11117,7 +11117,7 @@ And this thing [(the count)] was evil in the eyes of the L-rd, and He smote Isra
 [https://torahapp.org/share/book/I%20Chronicles/r/21:8](https://torahapp.org/share/book/I%20Chronicles/r/21:8)
 
 
-וַיֹּ֤אמֶר דָּוִיד֙ אֶל־הָ֣אֱלֹהִ֔ים חָטָ֣אתִֽי מְאֹ֔ד אֲשֶׁ֥ר עָשִׂ֖יתִי אֶת־הַדָּבָ֣ר הַזֶּ֑ה וְעַתָּ֗ה הַֽעֲבֶר־נָא֙ אֶת־עֲו֣וֹן עַבְדְּךָ֔ כִּ֥י נִסְכַּ֖לְתִּי מְאֹֽד׃{פ}
+וַיֹּ֤אמֶר דָּוִיד֙ אֶל־הָ֣אֱלֹהִ֔ים חָטָ֣אתִֽי מְאֹ֔ד אֲשֶׁ֥ר עָשִׂ֖יתִי אֶת־הַדָּבָ֣ר הַזֶּ֑ה וְעַתָּ֗ה הַֽעֲבֶר־נָא֙ אֶת־עֲו֣וֹן עַבְדְּךָ֔ כִּ֥י נִסְכַּ֖לְתִּי מְאֹֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11181,7 +11181,7 @@ And Gad came to David and said to him: Thus has the L-rd said; take it upon you:
 [https://torahapp.org/share/book/I%20Chronicles/r/21:12](https://torahapp.org/share/book/I%20Chronicles/r/21:12)
 
 
-אִם־שָׁל֨וֹשׁ שָׁנִ֜ים רָעָ֗ב וְאִם־שְׁלֹשָׁ֨ה חֳדָשִׁ֜ים נִסְפֶּ֥ה מִפְּנֵֽי־צָרֶ֘יךָ֮ וְחֶ֣רֶב אוֹיְבֶ֣יךָ׀לְמַשֶּׂ֒גֶת֒ וְאִם־שְׁלֹ֣שֶׁת יָ֠מִ֠ים חֶ֣רֶב יְהֹוָ֤ה וְדֶ֙בֶר֙ בָּאָ֔רֶץ וּמַלְאַ֣ךְ יְהֹוָ֔ה מַשְׁחִ֖ית בְּכׇל־גְּב֣וּל יִשְׂרָאֵ֑ל וְעַתָּ֣ה רְאֵ֔ה מָה־אָשִׁ֥יב אֶת־שֹׁלְחִ֖י דָּבָֽר׃{ס}
+אִם־שָׁל֨וֹשׁ שָׁנִ֜ים רָעָ֗ב וְאִם־שְׁלֹשָׁ֨ה חֳדָשִׁ֜ים נִסְפֶּ֥ה מִפְּנֵֽי־צָרֶ֘יךָ֮ וְחֶ֣רֶב אוֹיְבֶ֣יךָ ׀ לְמַשֶּׂ֒גֶת֒ וְאִם־שְׁלֹ֣שֶׁת יָ֠מִ֠ים חֶ֣רֶב יְהֹוָ֤ה וְדֶ֙בֶר֙ בָּאָ֔רֶץ וּמַלְאַ֣ךְ יְהֹוָ֔ה מַשְׁחִ֖ית בְּכׇל־גְּב֣וּל יִשְׂרָאֵ֑ל וְעַתָּ֣ה רְאֵ֔ה מָה־אָשִׁ֥יב אֶת־שֹׁלְחִ֖י דָּבָֽר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11229,7 +11229,7 @@ And the L-rd sent a pestilence upon Israel. And there died of Israel seventy tho
 [https://torahapp.org/share/book/I%20Chronicles/r/21:15](https://torahapp.org/share/book/I%20Chronicles/r/21:15)
 
 
-וַיִּשְׁלַח֩ הָאֱלֹהִ֨ים׀מַלְאָ֥ךְ׀לִֽירוּשָׁלַ֘͏ִם֮ לְהַשְׁחִיתָהּ֒ וּכְהַשְׁחִ֗ית רָאָ֤ה יְהֹוָה֙ וַיִּנָּ֣חֶם עַל־הָרָעָ֔ה וַיֹּ֨אמֶר לַמַּלְאָ֤ךְ הַמַּשְׁחִית֙ רַ֔ב עַתָּ֖ה הֶ֣רֶף יָדֶ֑ךָ וּמַלְאַ֤ךְ יְהֹוָה֙ עֹמֵ֔ד עִם־גֹּ֖רֶן אׇרְנָ֥ן הַיְבוּסִֽי׃{ס}
+וַיִּשְׁלַח֩ הָאֱלֹהִ֨ים ׀ מַלְאָ֥ךְ ׀ לִֽירוּשָׁלַ֘͏ִם֮ לְהַשְׁחִיתָהּ֒ וּכְהַשְׁחִ֗ית רָאָ֤ה יְהֹוָה֙ וַיִּנָּ֣חֶם עַל־הָרָעָ֔ה וַיֹּ֨אמֶר לַמַּלְאָ֤ךְ הַמַּשְׁחִית֙ רַ֔ב עַתָּ֖ה הֶ֣רֶף יָדֶ֑ךָ וּמַלְאַ֤ךְ יְהֹוָה֙ עֹמֵ֔ד עִם־גֹּ֖רֶן אׇרְנָ֥ן הַיְבוּסִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11261,7 +11261,7 @@ And David lifted his eyes, and he saw the angel of the L-rd standing between ear
 [https://torahapp.org/share/book/I%20Chronicles/r/21:17](https://torahapp.org/share/book/I%20Chronicles/r/21:17)
 
 
-וַיֹּ֣אמֶר דָּוִ֣יד אֶֽל־הָאֱלֹהִ֡ים הֲלֹא֩ אֲנִ֨י אָמַ֜רְתִּי לִמְנ֣וֹת בָּעָ֗ם וַאֲנִי־ה֤וּא אֲשֶׁר־חָטָ֙אתִי֙ וְהָרֵ֣עַ הֲרֵע֔וֹתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ יְהֹוָ֣ה אֱלֹהַ֗י תְּהִ֨י נָ֤א יָֽדְךָ֙ בִּ֚י וּבְבֵ֣ית אָבִ֔י וּֽבְעַמְּךָ֖ לֹ֥א לְמַגֵּפָֽה׃{ס}
+וַיֹּ֣אמֶר דָּוִ֣יד אֶֽל־הָאֱלֹהִ֡ים הֲלֹא֩ אֲנִ֨י אָמַ֜רְתִּי לִמְנ֣וֹת בָּעָ֗ם וַאֲנִי־ה֤וּא אֲשֶׁר־חָטָ֙אתִי֙ וְהָרֵ֣עַ הֲרֵע֔וֹתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ יְהֹוָ֣ה אֱלֹהַ֗י תְּהִ֨י נָ֤א יָֽדְךָ֙ בִּ֚י וּבְבֵ֣ית אָבִ֔י וּֽבְעַמְּךָ֖ לֹ֥א לְמַגֵּפָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11277,7 +11277,7 @@ And David said to G-d: Was it not I who said to count the people? It is I, then,
 [https://torahapp.org/share/book/I%20Chronicles/r/21:18](https://torahapp.org/share/book/I%20Chronicles/r/21:18)
 
 
-וּמַלְאַ֧ךְ יְהֹוָ֛ה אָמַ֥ר אֶל־גָּ֖ד לֵאמֹ֣ר לְדָוִ֑יד כִּ֣י**׀** יַעֲלֶ֣ה דָוִ֗יד לְהָקִ֤ים מִזְבֵּ֙חַ֙ לַֽיהֹוָ֔ה בְּגֹ֖רֶן אׇרְנָ֥ן הַיְבֻסִֽי׃
+וּמַלְאַ֧ךְ יְהֹוָ֛ה אָמַ֥ר אֶל־גָּ֖ד לֵאמֹ֣ר לְדָוִ֑יד כִּ֣י **׀** יַעֲלֶ֣ה דָוִ֗יד לְהָקִ֤ים מִזְבֵּ֙חַ֙ לַֽיהֹוָ֔ה בְּגֹ֖רֶן אׇרְנָ֥ן הַיְבֻסִֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11405,7 +11405,7 @@ And David gave to Arnan for the place shekels of gold, six hundred by weight.
 [https://torahapp.org/share/book/I%20Chronicles/r/21:26](https://torahapp.org/share/book/I%20Chronicles/r/21:26)
 
 
-וַיִּ֩בֶן֩ שָׁ֨ם דָּוִ֤יד מִזְבֵּ֙חַ֙ לַֽיהֹוָ֔ה וַיַּ֥עַל עֹל֖וֹת וּשְׁלָמִ֑ים וַיִּקְרָא֙ אֶל־יְהֹוָ֔ה וַֽיַּעֲנֵ֤הוּ בָאֵשׁ֙ מִן־הַשָּׁמַ֔יִם עַ֖ל מִזְבַּ֥ח הָעֹלָֽה׃{ס}
+וַיִּ֩בֶן֩ שָׁ֨ם דָּוִ֤יד מִזְבֵּ֙חַ֙ לַֽיהֹוָ֔ה וַיַּ֥עַל עֹל֖וֹת וּשְׁלָמִ֑ים וַיִּקְרָא֙ אֶל־יְהֹוָ֔ה וַֽיַּעֲנֵ֤הוּ בָאֵשׁ֙ מִן־הַשָּׁמַ֔יִם עַ֖ל מִזְבַּ֥ח הָעֹלָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11469,7 +11469,7 @@ And the tabernacle of the L-rd, which Moses had made in the desert, and the alta
 [https://torahapp.org/share/book/I%20Chronicles/r/21:30](https://torahapp.org/share/book/I%20Chronicles/r/21:30)
 
 
-וְלֹא־יָכֹ֥ל דָּוִ֛יד לָלֶ֥כֶת לְפָנָ֖יו לִדְרֹ֣שׁ אֱלֹהִ֑ים כִּ֣י נִבְעַ֔ת מִפְּנֵ֕י חֶ֖רֶב מַלְאַ֥ךְ יְהֹוָֽה׃{ס}
+וְלֹא־יָכֹ֥ל דָּוִ֛יד לָלֶ֥כֶת לְפָנָ֖יו לִדְרֹ֣שׁ אֱלֹהִ֑ים כִּ֣י נִבְעַ֔ת מִפְּנֵ֕י חֶ֖רֶב מַלְאַ֥ךְ יְהֹוָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11488,7 +11488,7 @@ But David could not go before it to solicit G-d, for he feared the sword of the 
 [https://torahapp.org/share/book/I%20Chronicles/r/22:1](https://torahapp.org/share/book/I%20Chronicles/r/22:1)
 
 
-וַיֹּ֣אמֶר דָּוִ֔יד זֶ֣ה ה֔וּא בֵּ֖ית יְהֹוָ֣ה הָאֱלֹהִ֑ים וְזֶה־מִּזְבֵּ֥חַ לְעֹלָ֖ה לְיִשְׂרָאֵֽל׃{פ}
+וַיֹּ֣אמֶר דָּוִ֔יד זֶ֣ה ה֔וּא בֵּ֖ית יְהֹוָ֣ה הָאֱלֹהִ֑ים וְזֶה־מִּזְבֵּ֥חַ לְעֹלָ֖ה לְיִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11520,7 +11520,7 @@ And David ordered to gather the strangers who were in Eretz Yisrael, and he set 
 [https://torahapp.org/share/book/I%20Chronicles/r/22:3](https://torahapp.org/share/book/I%20Chronicles/r/22:3)
 
 
-וּבַרְזֶ֣ל׀לָ֠רֹ֠ב לַֽמִּסְמְרִ֞ים לְדַלְת֧וֹת הַשְּׁעָרִ֛ים וְלַֽמְחַבְּר֖וֹת הֵכִ֣ין דָּוִ֑יד וּנְחֹ֥שֶׁת לָרֹ֖ב אֵ֥ין מִשְׁקָֽל׃
+וּבַרְזֶ֣ל ׀ לָ֠רֹ֠ב לַֽמִּסְמְרִ֞ים לְדַלְת֧וֹת הַשְּׁעָרִ֛ים וְלַֽמְחַבְּר֖וֹת הֵכִ֣ין דָּוִ֑יד וּנְחֹ֥שֶׁת לָרֹ֖ב אֵ֥ין מִשְׁקָֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11536,7 +11536,7 @@ And David prepared iron in abundance for the nails for the doors of the gates an
 [https://torahapp.org/share/book/I%20Chronicles/r/22:4](https://torahapp.org/share/book/I%20Chronicles/r/22:4)
 
 
-וַעֲצֵ֥י אֲרָזִ֖ים לְאֵ֣ין מִסְפָּ֑ר כִּֽי־הֵ֠בִ֠יאוּ הַצִּידֹנִ֨ים וְהַצֹּרִ֜ים עֲצֵ֧י אֲרָזִ֛ים לָרֹ֖ב לְדָוִֽיד׃{פ}
+וַעֲצֵ֥י אֲרָזִ֖ים לְאֵ֣ין מִסְפָּ֑ר כִּֽי־הֵ֠בִ֠יאוּ הַצִּידֹנִ֨ים וְהַצֹּרִ֜ים עֲצֵ֧י אֲרָזִ֛ים לָרֹ֖ב לְדָוִֽיד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11552,7 +11552,7 @@ And cedar trees without numbers; for the Tziddonites and the Tzorites brought ce
 [https://torahapp.org/share/book/I%20Chronicles/r/22:5](https://torahapp.org/share/book/I%20Chronicles/r/22:5)
 
 
-וַיֹּ֣אמֶר דָּוִ֗יד שְׁלֹמֹ֣ה בְנִי֮ נַ֣עַר וָרָךְ֒ וְהַבַּ֜יִת לִבְנ֣וֹת לַֽיהֹוָ֗ה לְהַגְדִּ֨יל׀לְמַ֜עְלָה לְשֵׁ֤ם וּלְתִפְאֶ֙רֶת֙ לְכׇל־הָ֣אֲרָצ֔וֹת אָכִ֥ינָה נָּ֖א ל֑וֹ וַיָּ֧כֶן דָּוִ֛יד לָרֹ֖ב לִפְנֵ֥י מוֹתֽוֹ׃
+וַיֹּ֣אמֶר דָּוִ֗יד שְׁלֹמֹ֣ה בְנִי֮ נַ֣עַר וָרָךְ֒ וְהַבַּ֜יִת לִבְנ֣וֹת לַֽיהֹוָ֗ה לְהַגְדִּ֨יל ׀ לְמַ֜עְלָה לְשֵׁ֤ם וּלְתִפְאֶ֙רֶת֙ לְכׇל־הָ֣אֲרָצ֔וֹת אָכִ֥ינָה נָּ֖א ל֑וֹ וַיָּ֧כֶן דָּוִ֛יד לָרֹ֖ב לִפְנֵ֥י מוֹתֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11568,7 +11568,7 @@ And David said: Solomon my son is young and untried and the house must be built 
 [https://torahapp.org/share/book/I%20Chronicles/r/22:6](https://torahapp.org/share/book/I%20Chronicles/r/22:6)
 
 
-וַיִּקְרָ֖א לִשְׁלֹמֹ֣ה בְנ֑וֹ וַיְצַוֵּ֙הוּ֙ לִבְנ֣וֹת בַּ֔יִת לַיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{ס}
+וַיִּקְרָ֖א לִשְׁלֹמֹ֣ה בְנ֑וֹ וַיְצַוֵּ֙הוּ֙ לִבְנ֣וֹת בַּ֔יִת לַיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11744,7 +11744,7 @@ for gold and silver and copper and iron, without number. Arise and do, and may t
 [https://torahapp.org/share/book/I%20Chronicles/r/22:17](https://torahapp.org/share/book/I%20Chronicles/r/22:17)
 
 
-וַיְצַ֤ו דָּוִיד֙ לְכׇל־שָׂרֵ֣י יִשְׂרָאֵ֔ל לַעְזֹ֖ר לִשְׁלֹמֹ֥ה בְנֽוֹ׃{ס}
+וַיְצַ֤ו דָּוִיד֙ לְכׇל־שָׂרֵ֣י יִשְׂרָאֵ֔ל לַעְזֹ֖ר לִשְׁלֹמֹ֥ה בְנֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11760,7 +11760,7 @@ And David charged all the officers of Israel to help Solomon his son,
 [https://torahapp.org/share/book/I%20Chronicles/r/22:18](https://torahapp.org/share/book/I%20Chronicles/r/22:18)
 
 
-הֲלֹ֨א יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ עִמָּכֶ֔ם וְהֵנִ֥יחַ לָכֶ֖ם מִסָּבִ֑יב כִּ֣י**׀** נָתַ֣ן בְּיָדִ֗י אֵ֚ת יֹשְׁבֵ֣י הָאָ֔רֶץ וְנִכְבְּשָׁ֥ה הָאָ֛רֶץ לִפְנֵ֥י יְהֹוָ֖ה וְלִפְנֵ֥י עַמּֽוֹ׃
+הֲלֹ֨א יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ עִמָּכֶ֔ם וְהֵנִ֥יחַ לָכֶ֖ם מִסָּבִ֑יב כִּ֣י **׀** נָתַ֣ן בְּיָדִ֗י אֵ֚ת יֹשְׁבֵ֣י הָאָ֔רֶץ וְנִכְבְּשָׁ֥ה הָאָ֛רֶץ לִפְנֵ֥י יְהֹוָ֖ה וְלִפְנֵ֥י עַמּֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11776,7 +11776,7 @@ Is not the Lord your God with you? and has he not given you rest on every side? 
 [https://torahapp.org/share/book/I%20Chronicles/r/22:19](https://torahapp.org/share/book/I%20Chronicles/r/22:19)
 
 
-עַתָּ֗ה תְּנ֤וּ לְבַבְכֶם֙ וְנַפְשְׁכֶ֔ם לִדְר֖וֹשׁ לַיהֹוָ֣ה אֱלֹהֵיכֶ֑ם וְק֗וּמוּ וּבְנוּ֙ אֶת־מִקְדַּשׁ֙ יְהֹוָ֣ה הָאֱלֹהִ֔ים לְהָבִ֞יא אֶת־אֲר֣וֹן בְּרִית־יְהֹוָ֗ה וּכְלֵי֙ קֹ֣דֶשׁ הָאֱלֹהִ֔ים לַבַּ֖יִת הַנִּבְנֶ֥ה לְשֵׁם־יְהֹוָֽה׃{פ}
+עַתָּ֗ה תְּנ֤וּ לְבַבְכֶם֙ וְנַפְשְׁכֶ֔ם לִדְר֖וֹשׁ לַיהֹוָ֣ה אֱלֹהֵיכֶ֑ם וְק֗וּמוּ וּבְנוּ֙ אֶת־מִקְדַּשׁ֙ יְהֹוָ֣ה הָאֱלֹהִ֔ים לְהָבִ֞יא אֶת־אֲר֣וֹן בְּרִית־יְהֹוָ֗ה וּכְלֵי֙ קֹ֣דֶשׁ הָאֱלֹהִ֔ים לַבַּ֖יִת הַנִּבְנֶ֥ה לְשֵׁם־יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11859,7 +11859,7 @@ Of these [(I, David, appointed)] to officiate at the service of the house of the
 [https://torahapp.org/share/book/I%20Chronicles/r/23:5](https://torahapp.org/share/book/I%20Chronicles/r/23:5)
 
 
-וְאַרְבַּ֥עַת אֲלָפִ֖ים שֹׁעֲרִ֑ים וְאַרְבַּ֤עַת אֲלָפִים֙ מְהַֽלְלִ֣ים לַיהֹוָ֔ה בַּכֵּלִ֕ים אֲשֶׁ֥ר עָשִׂ֖יתִי לְהַלֵּֽל׃{ס}
+וְאַרְבַּ֥עַת אֲלָפִ֖ים שֹׁעֲרִ֑ים וְאַרְבַּ֤עַת אֲלָפִים֙ מְהַֽלְלִ֣ים לַיהֹוָ֔ה בַּכֵּלִ֕ים אֲשֶׁ֥ר עָשִׂ֖יתִי לְהַלֵּֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11875,7 +11875,7 @@ And four thousand gatekeepers and four thousand praising the L-rd with instrumen
 [https://torahapp.org/share/book/I%20Chronicles/r/23:6](https://torahapp.org/share/book/I%20Chronicles/r/23:6)
 
 
-וַיֶּחָלְקֵ֥ם דָּוִ֖יד מַחְלְק֑וֹת{ס}לִבְנֵ֣י לֵוִ֔י לְגֵרְשׁ֖וֹן קְהָ֥ת וּמְרָרִֽי׃{ס}
+וַיֶּחָלְקֵ֥ם דָּוִ֖יד מַחְלְק֑וֹת {ס} לִבְנֵ֣י לֵוִ֔י לְגֵרְשׁ֖וֹן קְהָ֥ת וּמְרָרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11891,7 +11891,7 @@ And David made divisions of the sons of Levi: Gershom, Kehoth and Merari:
 [https://torahapp.org/share/book/I%20Chronicles/r/23:7](https://torahapp.org/share/book/I%20Chronicles/r/23:7)
 
 
-לַגֵּרְשֻׁנִּ֖י לַעְדָּ֥ן וְשִׁמְעִֽי׃{ס}
+לַגֵּרְשֻׁנִּ֖י לַעְדָּ֥ן וְשִׁמְעִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11907,7 +11907,7 @@ Of the Gershunites: La'adan and Shim'i.
 [https://torahapp.org/share/book/I%20Chronicles/r/23:8](https://torahapp.org/share/book/I%20Chronicles/r/23:8)
 
 
-בְּנֵ֣י לַעְדָּ֗ן הָרֹ֧אשׁ יְחִיאֵ֛ל וְזֵתָ֥ם וְיוֹאֵ֖ל שְׁלֹשָֽׁה׃{ס}
+בְּנֵ֣י לַעְדָּ֗ן הָרֹ֧אשׁ יְחִיאֵ֛ל וְזֵתָ֥ם וְיוֹאֵ֖ל שְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11923,7 +11923,7 @@ The sons of La'adan: the head, Yechiel, and Zetham and Yoel, three.
 [https://torahapp.org/share/book/I%20Chronicles/r/23:9](https://torahapp.org/share/book/I%20Chronicles/r/23:9)
 
 
-בְּנֵ֣י שִׁמְעִ֗י (שלמות) [שְׁלֹמִ֧ית] וַחֲזִיאֵ֛ל וְהָרָ֖ן שְׁלֹשָׁ֑ה אֵ֛לֶּה רָאשֵׁ֥י הָאָב֖וֹת לְלַעְדָּֽן׃{ס}
+בְּנֵ֣י שִׁמְעִ֗י (שלמות) [שְׁלֹמִ֧ית] וַחֲזִיאֵ֛ל וְהָרָ֖ן שְׁלֹשָׁ֑ה אֵ֛לֶּה רָאשֵׁ֥י הָאָב֖וֹת לְלַעְדָּֽן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11955,7 +11955,7 @@ And the sons of Shim'i [(the son of Gershon)]: Yachath, Zina, and Yeush and Beri
 [https://torahapp.org/share/book/I%20Chronicles/r/23:11](https://torahapp.org/share/book/I%20Chronicles/r/23:11)
 
 
-וַיְהִי־יַ֣חַת הָרֹ֔אשׁ וְזִיזָ֖ה הַשֵּׁנִ֑י וִיע֤וּשׁ וּבְרִיעָה֙ לֹא־הִרְבּ֣וּ בָנִ֔ים וַיִּֽהְיוּ֙ לְבֵ֣ית אָ֔ב לִפְקֻדָּ֖ה אֶחָֽת׃{ס}
+וַיְהִי־יַ֣חַת הָרֹ֔אשׁ וְזִיזָ֖ה הַשֵּׁנִ֑י וִיע֤וּשׁ וּבְרִיעָה֙ לֹא־הִרְבּ֣וּ בָנִ֔ים וַיִּֽהְיוּ֙ לְבֵ֣ית אָ֔ב לִפְקֻדָּ֖ה אֶחָֽת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -11971,7 +11971,7 @@ And Yachath was the head, and Zizah, the second. And Yeush and Beriah did not ha
 [https://torahapp.org/share/book/I%20Chronicles/r/23:12](https://torahapp.org/share/book/I%20Chronicles/r/23:12)
 
 
-בְּנֵ֣י קְהָ֗ת עַמְרָ֥ם יִצְהָ֛ר חֶבְר֥וֹן וְעֻזִּיאֵ֖ל אַרְבָּעָֽה׃{ס}
+בְּנֵ֣י קְהָ֗ת עַמְרָ֥ם יִצְהָ֛ר חֶבְר֥וֹן וְעֻזִּיאֵ֖ל אַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12003,7 +12003,7 @@ The sons of Amram: Aaron and Moses. And Aaron was set apart to be sanctified as 
 [https://torahapp.org/share/book/I%20Chronicles/r/23:14](https://torahapp.org/share/book/I%20Chronicles/r/23:14)
 
 
-וּמֹשֶׁ֖ה אִ֣ישׁ הָאֱלֹהִ֑ים בָּנָ֕יו יִקָּרְא֖וּ עַל־שֵׁ֥בֶט הַלֵּוִֽי׃{ס}
+וּמֹשֶׁ֖ה אִ֣ישׁ הָאֱלֹהִ֑ים בָּנָ֕יו יִקָּרְא֖וּ עַל־שֵׁ֥בֶט הַלֵּוִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12051,7 +12051,7 @@ The sons of Gershom: Shevuel, the head.
 [https://torahapp.org/share/book/I%20Chronicles/r/23:17](https://torahapp.org/share/book/I%20Chronicles/r/23:17)
 
 
-וַיִּהְי֥וּ בְנֵֽי־אֱלִיעֶ֖זֶר רְחַבְיָ֣ה הָרֹ֑אשׁ וְלֹא־הָיָ֤ה לֶאֱלִיעֶ֙זֶר֙ בָּנִ֣ים אֲחֵרִ֔ים וּבְנֵ֥י רְחַבְיָ֖ה רָב֥וּ לְמָֽעְלָה׃{ס}
+וַיִּהְי֥וּ בְנֵֽי־אֱלִיעֶ֖זֶר רְחַבְיָ֣ה הָרֹ֑אשׁ וְלֹא־הָיָ֤ה לֶאֱלִיעֶ֙זֶר֙ בָּנִ֣ים אֲחֵרִ֔ים וּבְנֵ֥י רְחַבְיָ֖ה רָב֥וּ לְמָֽעְלָה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12147,7 +12147,7 @@ And Elazar died, and he did not have sons, but daughters, and the sons of Kish, 
 [https://torahapp.org/share/book/I%20Chronicles/r/23:23](https://torahapp.org/share/book/I%20Chronicles/r/23:23)
 
 
-בְּנֵ֣י מוּשִׁ֗י מַחְלִ֥י וְעֵ֛דֶר וִירֵמ֖וֹת שְׁלוֹשָֽׁה׃{ס}
+בְּנֵ֣י מוּשִׁ֗י מַחְלִ֥י וְעֵ֛דֶר וִירֵמ֖וֹת שְׁלוֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12291,7 +12291,7 @@ And for all the burnt-offering sacrifices to the L-rd, on Sabbaths, New Moons an
 [https://torahapp.org/share/book/I%20Chronicles/r/23:32](https://torahapp.org/share/book/I%20Chronicles/r/23:32)
 
 
-וְשָׁמְר֞וּ אֶת־מִשְׁמֶ֣רֶת אֹֽהֶל־מוֹעֵ֗ד וְאֵת֙ מִשְׁמֶ֣רֶת הַקֹּ֔דֶשׁ וּמִשְׁמֶ֕רֶת בְּנֵ֥י אַהֲרֹ֖ן אֲחֵיהֶ֑ם לַעֲבֹדַ֖ת בֵּ֥ית יְהֹוָֽה׃{פ}
+וְשָׁמְר֞וּ אֶת־מִשְׁמֶ֣רֶת אֹֽהֶל־מוֹעֵ֗ד וְאֵת֙ מִשְׁמֶ֣רֶת הַקֹּ֔דֶשׁ וּמִשְׁמֶ֕רֶת בְּנֵ֥י אַהֲרֹ֖ן אֲחֵיהֶ֑ם לַעֲבֹדַ֖ת בֵּ֥ית יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12374,7 +12374,7 @@ And the sons of Elazar were found to be more, according to the heads of the men,
 [https://torahapp.org/share/book/I%20Chronicles/r/24:5](https://torahapp.org/share/book/I%20Chronicles/r/24:5)
 
 
-וַיַּחְלְק֥וּם בְּגוֹרָל֖וֹת אֵ֣לֶּה עִם־אֵ֑לֶּה כִּֽי־הָי֤וּ שָׂרֵי־קֹ֙דֶשׁ֙ וְשָׂרֵ֣י הָאֱלֹהִ֔ים מִבְּנֵ֥י אֶלְעָזָ֖ר וּבִבְנֵ֥י אִיתָמָֽר׃{ס}
+וַיַּחְלְק֥וּם בְּגוֹרָל֖וֹת אֵ֣לֶּה עִם־אֵ֑לֶּה כִּֽי־הָי֤וּ שָׂרֵי־קֹ֙דֶשׁ֙ וְשָׂרֵ֣י הָאֱלֹהִ֔ים מִבְּנֵ֥י אֶלְעָזָ֖ר וּבִבְנֵ֥י אִיתָמָֽר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12390,7 +12390,7 @@ And they divided them by lots [(Who would serve first; who next, etc.)], these w
 [https://torahapp.org/share/book/I%20Chronicles/r/24:6](https://torahapp.org/share/book/I%20Chronicles/r/24:6)
 
 
-וַֽיִּכְתְּבֵ֡ם שְֽׁמַעְיָה֩ בֶן־נְתַנְאֵ֨ל הַסּוֹפֵ֜ר מִן־הַלֵּוִ֗י לִפְנֵ֨י הַמֶּ֤לֶךְ וְהַשָּׂרִים֙ וְצָד֣וֹק הַכֹּהֵ֗ן וַאֲחִימֶ֙לֶךְ֙ בֶּן־אֶבְיָתָ֔ר וְרָאשֵׁי֙ הָאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם בֵּֽית־אָ֣ב אֶחָ֗ד אָחֻז֙ לְאֶלְעָזָ֔ר וְאָחֻ֥ז׀אָחֻ֖ז לְאִיתָמָֽר׃{פ}
+וַֽיִּכְתְּבֵ֡ם שְֽׁמַעְיָה֩ בֶן־נְתַנְאֵ֨ל הַסּוֹפֵ֜ר מִן־הַלֵּוִ֗י לִפְנֵ֨י הַמֶּ֤לֶךְ וְהַשָּׂרִים֙ וְצָד֣וֹק הַכֹּהֵ֗ן וַאֲחִימֶ֙לֶךְ֙ בֶּן־אֶבְיָתָ֔ר וְרָאשֵׁי֙ הָאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם בֵּֽית־אָ֣ב אֶחָ֗ד אָחֻז֙ לְאֶלְעָזָ֔ר וְאָחֻ֥ז ׀ אָחֻ֖ז לְאִיתָמָֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12406,7 +12406,7 @@ And Shemayah the son of Nethanel the scribe, of the Levites, wrote them [(the na
 [https://torahapp.org/share/book/I%20Chronicles/r/24:7](https://torahapp.org/share/book/I%20Chronicles/r/24:7)
 
 
-וַיֵּצֵ֞א הַגּוֹרָ֤ל הָֽרִאשׁוֹן֙ לִיה֣וֹיָרִ֔יב{ס}לִידַֽעְיָ֖ה הַשֵּׁנִֽי׃{ס}
+וַיֵּצֵ֞א הַגּוֹרָ֤ל הָֽרִאשׁוֹן֙ לִיה֣וֹיָרִ֔יב {ס} לִידַֽעְיָ֖ה הַשֵּׁנִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12422,7 +12422,7 @@ And the first lot fell out for Yehoyariv. For Yedayah, the second;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:8](https://torahapp.org/share/book/I%20Chronicles/r/24:8)
 
 
-לְחָרִם֙ הַשְּׁלִישִׁ֔י{ס}לִשְׂעֹרִ֖ים הָרְבִעִֽי׃{ס}
+לְחָרִם֙ הַשְּׁלִישִׁ֔י {ס} לִשְׂעֹרִ֖ים הָרְבִעִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12438,7 +12438,7 @@ for Charim, the third; for Se'orin, the fourth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:9](https://torahapp.org/share/book/I%20Chronicles/r/24:9)
 
 
-לְמַלְכִּיָּה֙ הַחֲמִישִׁ֔י{ס}לְמִיָּמִ֖ן הַשִּׁשִּֽׁי׃{ס}
+לְמַלְכִּיָּה֙ הַחֲמִישִׁ֔י {ס} לְמִיָּמִ֖ן הַשִּׁשִּֽׁי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12454,7 +12454,7 @@ for Malkiyah, the fifth; for Miyamin, the sixth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:10](https://torahapp.org/share/book/I%20Chronicles/r/24:10)
 
 
-לְהַקּוֹץ֙ הַשְּׁבִעִ֔י{ס}לַאֲבִיָּ֖ה הַשְּׁמִינִֽי׃{ס}
+לְהַקּוֹץ֙ הַשְּׁבִעִ֔י {ס} לַאֲבִיָּ֖ה הַשְּׁמִינִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12470,7 +12470,7 @@ for Hakhots, the seventh; for Aviyah, the eighth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:11](https://torahapp.org/share/book/I%20Chronicles/r/24:11)
 
 
-לְיֵשׁ֙וּעַ֙ הַתְּשִׁעִ֔י{ס}לִשְׁכַנְיָ֖הוּ הָעֲשִׂרִֽי׃{ס}
+לְיֵשׁ֙וּעַ֙ הַתְּשִׁעִ֔י {ס} לִשְׁכַנְיָ֖הוּ הָעֲשִׂרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12486,7 +12486,7 @@ for Yeshua, the ninth; for Shechanyahu, the tenth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:12](https://torahapp.org/share/book/I%20Chronicles/r/24:12)
 
 
-לְאֶלְיָשִׁיב֙ עַשְׁתֵּ֣י עָשָׂ֔ר{ס}לְיָקִ֖ים שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְאֶלְיָשִׁיב֙ עַשְׁתֵּ֣י עָשָׂ֔ר {ס} לְיָקִ֖ים שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12502,7 +12502,7 @@ for Elyashiv, the eleventh; for Yakim, the twelfth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:13](https://torahapp.org/share/book/I%20Chronicles/r/24:13)
 
 
-לְחֻפָּה֙ שְׁלֹשָׁ֣ה עָשָׂ֔ר{ס}לְיֶשֶׁבְאָ֖ב אַרְבָּעָ֥ה עָשָֽׂר׃{ס}
+לְחֻפָּה֙ שְׁלֹשָׁ֣ה עָשָׂ֔ר {ס} לְיֶשֶׁבְאָ֖ב אַרְבָּעָ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12518,7 +12518,7 @@ for Chuppah, the thirteenth; for Yeshevav, the fourteenth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:14](https://torahapp.org/share/book/I%20Chronicles/r/24:14)
 
 
-לְבִלְגָּה֙ חֲמִשָּׁ֣ה עָשָׂ֔ר{ס}לְאִמֵּ֖ר שִׁשָּׁ֥ה עָשָֽׂר׃{ס}
+לְבִלְגָּה֙ חֲמִשָּׁ֣ה עָשָׂ֔ר {ס} לְאִמֵּ֖ר שִׁשָּׁ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12534,7 +12534,7 @@ for Bilgah, the fifteenth; for Immer, the sixteenth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:15](https://torahapp.org/share/book/I%20Chronicles/r/24:15)
 
 
-לְחֵזִיר֙ שִׁבְעָ֣ה עָשָׂ֔ר{ס}לְהַפִּצֵּ֖ץ שְׁמוֹנָ֥ה עָשָֽׂר׃{ס}
+לְחֵזִיר֙ שִׁבְעָ֣ה עָשָׂ֔ר {ס} לְהַפִּצֵּ֖ץ שְׁמוֹנָ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12550,7 +12550,7 @@ for Chezir, the seventeenth; for Hapitzetz, the eighteenth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:16](https://torahapp.org/share/book/I%20Chronicles/r/24:16)
 
 
-לִֽפְתַחְיָה֙ תִּשְׁעָ֣ה עָשָׂ֔ר{ס}לִֽיחֶזְקֵ֖אל הָעֶשְׂרִֽים׃{ס}
+לִֽפְתַחְיָה֙ תִּשְׁעָ֣ה עָשָׂ֔ר {ס} לִֽיחֶזְקֵ֖אל הָעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12566,7 +12566,7 @@ for Petachyah, the nineteenth; for Yechezkel, the twentieth;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:17](https://torahapp.org/share/book/I%20Chronicles/r/24:17)
 
 
-לְיָכִין֙ אֶחָ֣ד וְעֶשְׂרִ֔ים{ס}לְגָמ֖וּל שְׁנַ֥יִם וְעֶשְׂרִֽים׃{ס}
+לְיָכִין֙ אֶחָ֣ד וְעֶשְׂרִ֔ים {ס} לְגָמ֖וּל שְׁנַ֥יִם וְעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12582,7 +12582,7 @@ for Yachin, the twenty-first; for Gamul, the twenty-second;
 [https://torahapp.org/share/book/I%20Chronicles/r/24:18](https://torahapp.org/share/book/I%20Chronicles/r/24:18)
 
 
-לִדְלָיָ֙הוּ֙ שְׁלֹשָׁ֣ה וְעֶשְׂרִ֔ים{ס}לְמַעַזְיָ֖הוּ אַרְבָּעָ֥ה וְעֶשְׂרִֽים׃{פ}
+לִדְלָיָ֙הוּ֙ שְׁלֹשָׁ֣ה וְעֶשְׂרִ֔ים {ס} לְמַעַזְיָ֖הוּ אַרְבָּעָ֥ה וְעֶשְׂרִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12598,7 +12598,7 @@ for Delayahu, the twenty-third; for Ma'azyahu, the twenty-fourth.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:19](https://torahapp.org/share/book/I%20Chronicles/r/24:19)
 
 
-אֵ֣לֶּה פְקֻדָּתָ֞ם לַעֲבֹדָתָ֗ם לָב֤וֹא לְבֵית־יְהֹוָה֙ כְּמִשְׁפָּטָ֔ם בְּיַ֖ד אַהֲרֹ֣ן אֲבִיהֶ֑ם כַּאֲשֶׁ֣ר צִוָּ֔הוּ יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{פ}
+אֵ֣לֶּה פְקֻדָּתָ֞ם לַעֲבֹדָתָ֗ם לָב֤וֹא לְבֵית־יְהֹוָה֙ כְּמִשְׁפָּטָ֔ם בְּיַ֖ד אַהֲרֹ֣ן אֲבִיהֶ֑ם כַּאֲשֶׁ֣ר צִוָּ֔הוּ יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12614,7 +12614,7 @@ These are their numbers [i.e., the numbers of their watches] for their service, 
 [https://torahapp.org/share/book/I%20Chronicles/r/24:20](https://torahapp.org/share/book/I%20Chronicles/r/24:20)
 
 
-וְלִבְנֵ֥י לֵוִ֖י הַנּוֹתָרִ֑ים לִבְנֵ֤י עַמְרָם֙ שֽׁוּבָאֵ֔ל לִבְנֵ֥י שׁוּבָאֵ֖ל יֶחְדְּיָֽהוּ׃{ס}
+וְלִבְנֵ֥י לֵוִ֖י הַנּוֹתָרִ֑ים לִבְנֵ֤י עַמְרָם֙ שֽׁוּבָאֵ֔ל לִבְנֵ֥י שׁוּבָאֵ֖ל יֶחְדְּיָֽהוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12630,7 +12630,7 @@ And, of the remaining sons of Levi [(aside from the priests and the sons of Gers
 [https://torahapp.org/share/book/I%20Chronicles/r/24:21](https://torahapp.org/share/book/I%20Chronicles/r/24:21)
 
 
-לִרְחַבְיָ֑הוּ לִבְנֵ֣י רְחַבְיָ֔הוּ הָרֹ֖אשׁ יִשִּׁיָּֽה׃{ס}
+לִרְחַבְיָ֑הוּ לִבְנֵ֣י רְחַבְיָ֔הוּ הָרֹ֖אשׁ יִשִּׁיָּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12646,7 +12646,7 @@ Of Rechavyahu, of the sons of Rechavyahu, the head — Yishiyah.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:22](https://torahapp.org/share/book/I%20Chronicles/r/24:22)
 
 
-לַיִּצְהָרִ֣י שְׁלֹמ֔וֹת לִבְנֵ֥י שְׁלֹמ֖וֹת יָֽחַת׃{ס}
+לַיִּצְהָרִ֣י שְׁלֹמ֔וֹת לִבְנֵ֥י שְׁלֹמ֖וֹת יָֽחַת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12662,7 +12662,7 @@ Of the Yitzharites, Shlomoth; of the sons of Shlomoth — Yachath.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:23](https://torahapp.org/share/book/I%20Chronicles/r/24:23)
 
 
-וּבְנָ֖י יְרִיָּ֑הוּ אֲמַרְיָ֙הוּ֙ הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י יְקַמְעָ֖ם הָרְבִיעִֽי׃{ס}
+וּבְנָ֖י יְרִיָּ֑הוּ אֲמַרְיָ֙הוּ֙ הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י יְקַמְעָ֖ם הָרְבִיעִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12694,7 +12694,7 @@ The sons of Uziel, Michah; of the sons of Michah — Shamir.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:25](https://torahapp.org/share/book/I%20Chronicles/r/24:25)
 
 
-אֲחִ֤י מִיכָה֙ יִשִּׁיָּ֔ה{ס}לִבְנֵ֥י יִשִּׁיָּ֖ה זְכַרְיָֽהוּ׃{ס}
+אֲחִ֤י מִיכָה֙ יִשִּׁיָּ֔ה {ס} לִבְנֵ֥י יִשִּׁיָּ֖ה זְכַרְיָֽהוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12710,7 +12710,7 @@ The brother of Michah, Yishiyah; of the sons of Yishiyah — Zecharyahu.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:26](https://torahapp.org/share/book/I%20Chronicles/r/24:26)
 
 
-בְּנֵ֤י מְרָרִי֙ מַחְלִ֣י וּמוּשִׁ֔י{ס}בְּנֵ֖י יַעֲזִיָּ֥הוּ בְנֽוֹ׃{ס}
+בְּנֵ֤י מְרָרִי֙ מַחְלִ֣י וּמוּשִׁ֔י {ס} בְּנֵ֖י יַעֲזִיָּ֥הוּ בְנֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12726,7 +12726,7 @@ The sons of Merari were Maĥli and Mushi: the sons of Ya῾aziyyahu; Beno.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:27](https://torahapp.org/share/book/I%20Chronicles/r/24:27)
 
 
-בְּנֵ֖י מְרָרִ֑י לְיַעֲזִיָּ֣הוּ בְנ֔וֹ וְשֹׁ֥הַם וְזַכּ֖וּר וְעִבְרִֽי׃{ס}
+בְּנֵ֖י מְרָרִ֑י לְיַעֲזִיָּ֣הוּ בְנ֔וֹ וְשֹׁ֥הַם וְזַכּ֖וּר וְעִבְרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12742,7 +12742,7 @@ The sons of Merari by Ya῾aziyyahu; Beno, and Shoham, and Zakkur, and ῾Ivri.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:28](https://torahapp.org/share/book/I%20Chronicles/r/24:28)
 
 
-לְמַחְלִי֙ אֶלְעָזָ֔ר וְלֹא־הָ֥יָה ל֖וֹ בָּנִֽים׃{ס}
+לְמַחְלִי֙ אֶלְעָזָ֔ר וְלֹא־הָ֥יָה ל֖וֹ בָּנִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12758,7 +12758,7 @@ Of Machli, Elazar; and he [(Elazar)] had no sons.
 [https://torahapp.org/share/book/I%20Chronicles/r/24:29](https://torahapp.org/share/book/I%20Chronicles/r/24:29)
 
 
-לְקִ֖ישׁ בְּנֵי־קִ֥ישׁ יְרַחְמְאֵֽל׃{ס}
+לְקִ֖ישׁ בְּנֵי־קִ֥ישׁ יְרַחְמְאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12790,7 +12790,7 @@ And the sons of Mushi: Machli and Eder and Yerimoth [i.e., their fathers' houses
 [https://torahapp.org/share/book/I%20Chronicles/r/24:31](https://torahapp.org/share/book/I%20Chronicles/r/24:31)
 
 
-וַיַּפִּ֩ילוּ֩ גַם־הֵ֨ם גּוֹרָל֜וֹת לְעֻמַּ֣ת**׀** אֲחֵיהֶ֣ם בְּנֵי־אַהֲרֹ֗ן לִפְנֵ֨י דָוִ֤יד הַמֶּ֙לֶךְ֙ וְצָד֣וֹק וַאֲחִימֶ֔לֶךְ וְרָאשֵׁי֙ הָאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם אָב֣וֹת הָרֹ֔אשׁ לְעֻמַּ֖ת אָחִ֥יו הַקָּטָֽן׃{ס}
+וַיַּפִּ֩ילוּ֩ גַם־הֵ֨ם גּוֹרָל֜וֹת לְעֻמַּ֣ת **׀** אֲחֵיהֶ֣ם בְּנֵי־אַהֲרֹ֗ן לִפְנֵ֨י דָוִ֤יד הַמֶּ֙לֶךְ֙ וְצָד֣וֹק וַאֲחִימֶ֔לֶךְ וְרָאשֵׁי֙ הָאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם אָב֣וֹת הָרֹ֔אשׁ לְעֻמַּ֖ת אָחִ֥יו הַקָּטָֽן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12841,7 +12841,7 @@ Of the sons of Asaph: Zakkur and Yosef and Netanyah and Asarela, the sons of Asa
 [https://torahapp.org/share/book/I%20Chronicles/r/25:3](https://torahapp.org/share/book/I%20Chronicles/r/25:3)
 
 
-לִידוּת֑וּן בְּנֵ֣י יְדוּת֡וּן גְּדַלְיָ֡הוּ וּצְרִ֡י וִ֠ישַׁעְיָ֠הוּ חֲשַׁבְיָ֨הוּ וּמַתִּתְיָ֜הוּ שִׁשָּׁ֗ה עַל֩ יְדֵ֨י אֲבִיהֶ֤ם יְדוּתוּן֙ בַּכִּנּ֔וֹר הַנִּבָּ֕א עַל־הֹד֥וֹת וְהַלֵּ֖ל לַיהֹוָֽה׃{ס}
+לִידוּת֑וּן בְּנֵ֣י יְדוּת֡וּן גְּדַלְיָ֡הוּ וּצְרִ֡י וִ֠ישַׁעְיָ֠הוּ חֲשַׁבְיָ֨הוּ וּמַתִּתְיָ֜הוּ שִׁשָּׁ֗ה עַל֩ יְדֵ֨י אֲבִיהֶ֤ם יְדוּתוּן֙ בַּכִּנּ֔וֹר הַנִּבָּ֕א עַל־הֹד֥וֹת וְהַלֵּ֖ל לַיהֹוָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12921,7 +12921,7 @@ And their number was, with their brethren, taught in song to the L-rd, all who k
 [https://torahapp.org/share/book/I%20Chronicles/r/25:8](https://torahapp.org/share/book/I%20Chronicles/r/25:8)
 
 
-וַיַּפִּ֜ילוּ גּוֹרָל֣וֹת מִשְׁמֶ֗רֶת לְעֻמַּת֙ כַּקָּטֹ֣ן כַּגָּד֔וֹל מֵבִ֖ין עִם־תַּלְמִֽיד׃{פ}
+וַיַּפִּ֜ילוּ גּוֹרָל֣וֹת מִשְׁמֶ֗רֶת לְעֻמַּת֙ כַּקָּטֹ֣ן כַּגָּד֔וֹל מֵבִ֖ין עִם־תַּלְמִֽיד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12937,7 +12937,7 @@ And they cast lots [(for priority in order of service)], watch for watch, small 
 [https://torahapp.org/share/book/I%20Chronicles/r/25:9](https://torahapp.org/share/book/I%20Chronicles/r/25:9)
 
 
-וַיֵּצֵ֞א הַגּוֹרָ֧ל הָרִאשׁ֛וֹן לְאָסָ֖ף לְיוֹסֵ֑ף{ס}גְּדַלְיָ֙הוּ֙ הַשֵּׁנִ֔י הֽוּא־וְאֶחָ֥יו וּבָנָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+וַיֵּצֵ֞א הַגּוֹרָ֧ל הָרִאשׁ֛וֹן לְאָסָ֖ף לְיוֹסֵ֑ף {ס} גְּדַלְיָ֙הוּ֙ הַשֵּׁנִ֔י הֽוּא־וְאֶחָ֥יו וּבָנָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12953,7 +12953,7 @@ And the first lot fell out for Asaph, for Yosef [(his son)]. Gedalyahu [(the son
 [https://torahapp.org/share/book/I%20Chronicles/r/25:10](https://torahapp.org/share/book/I%20Chronicles/r/25:10)
 
 
-הַשְּׁלִשִׁ֣י זַכּ֔וּר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַשְּׁלִשִׁ֣י זַכּ֔וּר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12969,7 +12969,7 @@ The third, Zakkur [(the son of Asaph)]; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:11](https://torahapp.org/share/book/I%20Chronicles/r/25:11)
 
 
-הָֽרְבִיעִי֙ לַיִּצְרִ֔י בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הָֽרְבִיעִי֙ לַיִּצְרִ֔י בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -12985,7 +12985,7 @@ The fourth, for Yitzri [(Tz'ri, the son of Yeduthun)]; his sons and his brethren
 [https://torahapp.org/share/book/I%20Chronicles/r/25:12](https://torahapp.org/share/book/I%20Chronicles/r/25:12)
 
 
-הַחֲמִישִׁ֣י נְתַנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַחֲמִישִׁ֣י נְתַנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13001,7 +13001,7 @@ The fifth, Netanyahu; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:13](https://torahapp.org/share/book/I%20Chronicles/r/25:13)
 
 
-הַשִּׁשִּׁ֣י בֻקִּיָּ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַשִּׁשִּׁ֣י בֻקִּיָּ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13017,7 +13017,7 @@ The sixth, Bukiyahu; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:14](https://torahapp.org/share/book/I%20Chronicles/r/25:14)
 
 
-הַשְּׁבִעִ֣י יְשַׂרְאֵ֔לָה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַשְּׁבִעִ֣י יְשַׂרְאֵ֔לָה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13033,7 +13033,7 @@ The seventh, Yesarelah; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:15](https://torahapp.org/share/book/I%20Chronicles/r/25:15)
 
 
-הַשְּׁמִינִ֣י יְשַֽׁעְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַשְּׁמִינִ֣י יְשַֽׁעְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13049,7 +13049,7 @@ The eighth, Yeshayahu; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:16](https://torahapp.org/share/book/I%20Chronicles/r/25:16)
 
 
-הַתְּשִׁיעִ֣י מַתַּנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַתְּשִׁיעִ֣י מַתַּנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13065,7 +13065,7 @@ The ninth, Matanyahu; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:17](https://torahapp.org/share/book/I%20Chronicles/r/25:17)
 
 
-הָעֲשִׂירִ֣י שִׁמְעִ֔י בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הָעֲשִׂירִ֣י שִׁמְעִ֔י בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13081,7 +13081,7 @@ The tenth, Shim'i; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:18](https://torahapp.org/share/book/I%20Chronicles/r/25:18)
 
 
-עַשְׁתֵּי־עָשָׂ֣ר עֲזַרְאֵ֔ל בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+עַשְׁתֵּי־עָשָׂ֣ר עֲזַרְאֵ֔ל בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13097,7 +13097,7 @@ The eleventh, Azarel; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:19](https://torahapp.org/share/book/I%20Chronicles/r/25:19)
 
 
-הַשְּׁנֵ֤ים עָשָׂר֙ לַֽחֲשַׁבְיָ֔ה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+הַשְּׁנֵ֤ים עָשָׂר֙ לַֽחֲשַׁבְיָ֔ה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13113,7 +13113,7 @@ The twelfth, for Chashavyah; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:20](https://torahapp.org/share/book/I%20Chronicles/r/25:20)
 
 
-לִשְׁלֹשָׁ֤ה עָשָׂר֙ שֽׁוּבָאֵ֔ל בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לִשְׁלֹשָׁ֤ה עָשָׂר֙ שֽׁוּבָאֵ֔ל בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13129,7 +13129,7 @@ The thirteenth, Shuvael; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:21](https://torahapp.org/share/book/I%20Chronicles/r/25:21)
 
 
-לְאַרְבָּעָ֤ה עָשָׂר֙ מַתִּתְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְאַרְבָּעָ֤ה עָשָׂר֙ מַתִּתְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13145,7 +13145,7 @@ The fourteenth, Matithyahu; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:22](https://torahapp.org/share/book/I%20Chronicles/r/25:22)
 
 
-לַחֲמִשָּׁ֤ה עָשָׂר֙ לִירֵמ֔וֹת בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לַחֲמִשָּׁ֤ה עָשָׂר֙ לִירֵמ֔וֹת בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13161,7 +13161,7 @@ The fifteenth, Yeremoth; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:23](https://torahapp.org/share/book/I%20Chronicles/r/25:23)
 
 
-לְשִׁשָּׁ֤ה עָשָׂר֙ לַחֲנַנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְשִׁשָּׁ֤ה עָשָׂר֙ לַחֲנַנְיָ֔הוּ בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13177,7 +13177,7 @@ The sixteenth, for Chananyahu; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:24](https://torahapp.org/share/book/I%20Chronicles/r/25:24)
 
 
-לְשִׁבְעָ֤ה עָשָׂר֙ לְיׇשְׁבְּקָ֔שָׁה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְשִׁבְעָ֤ה עָשָׂר֙ לְיׇשְׁבְּקָ֔שָׁה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13193,7 +13193,7 @@ The seventeenth, Yoshbekashah; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:25](https://torahapp.org/share/book/I%20Chronicles/r/25:25)
 
 
-לִשְׁמוֹנָ֤ה עָשָׂר֙ לַחֲנָ֔נִי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לִשְׁמוֹנָ֤ה עָשָׂר֙ לַחֲנָ֔נִי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13209,7 +13209,7 @@ The eighteenth, for Chanani; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:26](https://torahapp.org/share/book/I%20Chronicles/r/25:26)
 
 
-לְתִשְׁעָ֤ה עָשָׂר֙ לְמַלּ֔וֹתִי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְתִשְׁעָ֤ה עָשָׂר֙ לְמַלּ֔וֹתִי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13225,7 +13225,7 @@ The nineteenth, for Malothi; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:27](https://torahapp.org/share/book/I%20Chronicles/r/25:27)
 
 
-לְעֶשְׂרִים֙ לֶאֱלִיָּ֔תָה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְעֶשְׂרִים֙ לֶאֱלִיָּ֔תָה בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13241,7 +13241,7 @@ The twentieth, for Eliathah; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:28](https://torahapp.org/share/book/I%20Chronicles/r/25:28)
 
 
-לְאֶחָ֤ד וְעֶשְׂרִים֙ לְהוֹתִ֔יר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לְאֶחָ֤ד וְעֶשְׂרִים֙ לְהוֹתִ֔יר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13257,7 +13257,7 @@ The twenty-first, for Hothir; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:29](https://torahapp.org/share/book/I%20Chronicles/r/25:29)
 
 
-לִשְׁנַ֤יִם וְעֶשְׂרִים֙ לְגִדַּ֔לְתִּי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לִשְׁנַ֤יִם וְעֶשְׂרִים֙ לְגִדַּ֔לְתִּי בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13273,7 +13273,7 @@ The twenty-second, for Gidalti; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:30](https://torahapp.org/share/book/I%20Chronicles/r/25:30)
 
 
-לִשְׁלֹשָׁ֤ה וְעֶשְׂרִים֙ לְמַ֣חֲזִיא֔וֹת בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{ס}
+לִשְׁלֹשָׁ֤ה וְעֶשְׂרִים֙ לְמַ֣חֲזִיא֔וֹת בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13289,7 +13289,7 @@ The twenty-third, for Machaziyoth; his sons and his brethren, twelve.
 [https://torahapp.org/share/book/I%20Chronicles/r/25:31](https://torahapp.org/share/book/I%20Chronicles/r/25:31)
 
 
-לְאַרְבָּעָ֤ה וְעֶשְׂרִים֙ לְרוֹמַ֣מְתִּי עָ֔זֶר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃{פ}
+לְאַרְבָּעָ֤ה וְעֶשְׂרִים֙ לְרוֹמַ֣מְתִּי עָ֔זֶר בָּנָ֥יו וְאֶחָ֖יו שְׁנֵ֥ים עָשָֽׂר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13372,7 +13372,7 @@ And the sons of Oved-edom: Shemayah, the first-born; Yehozavad, the second; Yoac
 [https://torahapp.org/share/book/I%20Chronicles/r/26:5](https://torahapp.org/share/book/I%20Chronicles/r/26:5)
 
 
-עַמִּיאֵ֤ל הַשִּׁשִּׁי֙ יִשָּׂשכָ֣ר הַשְּׁבִיעִ֔י פְּעֻלְּתַ֖י הַשְּׁמִינִ֑י כִּ֥י בֵרְכ֖וֹ אֱלֹהִֽים׃{ס}
+עַמִּיאֵ֤ל הַשִּׁשִּׁי֙ יִשָּׂשכָ֣ר הַשְּׁבִיעִ֔י פְּעֻלְּתַ֖י הַשְּׁמִינִ֑י כִּ֥י בֵרְכ֖וֹ אֱלֹהִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13420,7 +13420,7 @@ The sons of Shemayah: Othni, Refael, Oved, Elzavad; his brethren, men of valor, 
 [https://torahapp.org/share/book/I%20Chronicles/r/26:8](https://torahapp.org/share/book/I%20Chronicles/r/26:8)
 
 
-כׇּל־אֵ֜לֶּה מִבְּנֵ֣י**׀** עֹבֵ֣ד אֱדֹ֗ם הֵ֤מָּה וּבְנֵיהֶם֙ וַאֲחֵיהֶ֔ם אִֽישׁ־חַ֥יִל בַּכֹּ֖חַ לַעֲבֹדָ֑ה שִׁשִּׁ֥ים וּשְׁנַ֖יִם לְעֹבֵ֥ד אֱדֹֽם׃
+כׇּל־אֵ֜לֶּה מִבְּנֵ֣י **׀** עֹבֵ֣ד אֱדֹ֗ם הֵ֤מָּה וּבְנֵיהֶם֙ וַאֲחֵיהֶ֔ם אִֽישׁ־חַ֥יִל בַּכֹּ֖חַ לַעֲבֹדָ֑ה שִׁשִּׁ֥ים וּשְׁנַ֖יִם לְעֹבֵ֥ד אֱדֹֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13436,7 +13436,7 @@ All of these, of the sons of Oved-edom, they, their sons and their brethren, eac
 [https://torahapp.org/share/book/I%20Chronicles/r/26:9](https://torahapp.org/share/book/I%20Chronicles/r/26:9)
 
 
-וְלִמְשֶׁלֶמְיָ֗הוּ בָּנִ֧ים וְאַחִ֛ים בְּנֵי־חָ֖יִל שְׁמוֹנָ֥ה עָשָֽׂר׃{ס}
+וְלִמְשֶׁלֶמְיָ֗הוּ בָּנִ֧ים וְאַחִ֛ים בְּנֵי־חָ֖יִל שְׁמוֹנָ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13500,7 +13500,7 @@ To these [(as heads)] were the divisions of the gatekeepers, to the heads of the
 [https://torahapp.org/share/book/I%20Chronicles/r/26:13](https://torahapp.org/share/book/I%20Chronicles/r/26:13)
 
 
-וַיַּפִּ֨ילוּ גוֹרָל֜וֹת כַּקָּטֹ֧ן כַּגָּד֛וֹל לְבֵ֥ית אֲבוֹתָ֖ם לְשַׁ֥עַר וָשָֽׁעַר׃{פ}
+וַיַּפִּ֨ילוּ גוֹרָל֜וֹת כַּקָּטֹ֧ן כַּגָּד֛וֹל לְבֵ֥ית אֲבוֹתָ֖ם לְשַׁ֥עַר וָשָֽׁעַר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13516,7 +13516,7 @@ And they cast lots for small and great alike, by the house of their fathers, for
 [https://torahapp.org/share/book/I%20Chronicles/r/26:14](https://torahapp.org/share/book/I%20Chronicles/r/26:14)
 
 
-וַיִּפֹּ֧ל הַגּוֹרָ֛ל מִזְרָ֖חָה לְשֶׁלֶמְיָ֑הוּ וּזְכַרְיָ֨הוּ בְנ֜וֹ יוֹעֵ֣ץ**׀** בְּשֶׂ֗כֶל הִפִּ֙ילוּ֙ גּֽוֹרָל֔וֹת וַיֵּצֵ֥א גוֹרָל֖וֹ צָפֽוֹנָה׃
+וַיִּפֹּ֧ל הַגּוֹרָ֛ל מִזְרָ֖חָה לְשֶׁלֶמְיָ֑הוּ וּזְכַרְיָ֨הוּ בְנ֜וֹ יוֹעֵ֣ץ **׀** בְּשֶׂ֗כֶל הִפִּ֙ילוּ֙ גּֽוֹרָל֔וֹת וַיֵּצֵ֥א גוֹרָל֖וֹ צָפֽוֹנָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13548,7 +13548,7 @@ To ῾Oved-edom southwards; and to his sons the house of Asuppim.
 [https://torahapp.org/share/book/I%20Chronicles/r/26:16](https://torahapp.org/share/book/I%20Chronicles/r/26:16)
 
 
-לְשֻׁפִּ֤ים וּלְחֹסָה֙ לַֽמַּעֲרָ֔ב עִ֚ם שַׁ֣עַר שַׁלֶּ֔כֶת בַּֽמְסִלָּ֖ה הָעוֹלָ֑ה מִשְׁמָ֖ר לְעֻמַּ֥ת מִשְׁמָֽר׃{ס}
+לְשֻׁפִּ֤ים וּלְחֹסָה֙ לַֽמַּעֲרָ֔ב עִ֚ם שַׁ֣עַר שַׁלֶּ֔כֶת בַּֽמְסִלָּ֖ה הָעוֹלָ֑ה מִשְׁמָ֖ר לְעֻמַּ֥ת מִשְׁמָֽר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13564,7 +13564,7 @@ For Shupim and Chosah, for the west, near the Shalecheth gate on the ascending r
 [https://torahapp.org/share/book/I%20Chronicles/r/26:17](https://torahapp.org/share/book/I%20Chronicles/r/26:17)
 
 
-לַמִּזְרָח֮ הַלְוִיִּ֣ם שִׁשָּׁה֒ לַצָּפ֤וֹנָה לַיּוֹם֙ אַרְבָּעָ֔ה לַנֶּ֥גְבָּה לַיּ֖וֹם אַרְבָּעָ֑ה{ס}וְלָאֲסֻפִּ֖ים שְׁנַ֥יִם שְׁנָֽיִם׃
+לַמִּזְרָח֮ הַלְוִיִּ֣ם שִׁשָּׁה֒ לַצָּפ֤וֹנָה לַיּוֹם֙ אַרְבָּעָ֔ה לַנֶּ֥גְבָּה לַיּ֖וֹם אַרְבָּעָ֑ה {ס} וְלָאֲסֻפִּ֖ים שְׁנַ֥יִם שְׁנָֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13612,7 +13612,7 @@ These are the divisions of the gatekeepers for the Korchites and for the sons of
 [https://torahapp.org/share/book/I%20Chronicles/r/26:20](https://torahapp.org/share/book/I%20Chronicles/r/26:20)
 
 
-וְֽהַלְוִיִּ֑ם אֲחִיָּ֗ה עַל־אֽוֹצְרוֹת֙ בֵּ֣ית הָאֱלֹהִ֔ים וּלְאֹצְר֖וֹת הַקֳּדָשִֽׁים׃{ס}
+וְֽהַלְוִיִּ֑ם אֲחִיָּ֗ה עַל־אֽוֹצְרוֹת֙ בֵּ֣ית הָאֱלֹהִ֔ים וּלְאֹצְר֖וֹת הַקֳּדָשִֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13628,7 +13628,7 @@ And (of) the Levites, Achiyah (was appointed) over the treasuries [for the maint
 [https://torahapp.org/share/book/I%20Chronicles/r/26:21](https://torahapp.org/share/book/I%20Chronicles/r/26:21)
 
 
-בְּנֵ֣י לַ֠עְדָּ֠ן בְּנֵ֨י הַגֵּרְשֻׁנִּ֜י לְלַעְדָּ֗ן רָאשֵׁ֧י הָאָב֛וֹת לְלַעְדָּ֥ן הַגֵּרְשֻׁנִּ֖י יְחִיאֵלִֽי׃{ס}
+בְּנֵ֣י לַ֠עְדָּ֠ן בְּנֵ֨י הַגֵּרְשֻׁנִּ֜י לְלַעְדָּ֗ן רָאשֵׁ֧י הָאָב֛וֹת לְלַעְדָּ֥ן הַגֵּרְשֻׁנִּ֖י יְחִיאֵלִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13644,7 +13644,7 @@ The sons of La'adan, the sons of the Gershonites: Of La'adan, the heads of the f
 [https://torahapp.org/share/book/I%20Chronicles/r/26:22](https://torahapp.org/share/book/I%20Chronicles/r/26:22)
 
 
-בְּנֵ֖י יְחִיאֵלִ֑י זֵתָם֙ וְיוֹאֵ֣ל אָחִ֔יו עַל־אֹצְר֖וֹת בֵּ֥ית יְהֹוָֽה׃{ס}
+בְּנֵ֖י יְחִיאֵלִ֑י זֵתָם֙ וְיוֹאֵ֣ל אָחִ֔יו עַל־אֹצְר֖וֹת בֵּ֥ית יְהֹוָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13676,7 +13676,7 @@ Of the ῾Amrami, the Yiżhari, the Ḥevroni, and the ῾Ozzi᾽eli:
 [https://torahapp.org/share/book/I%20Chronicles/r/26:24](https://torahapp.org/share/book/I%20Chronicles/r/26:24)
 
 
-וּשְׁבֻאֵל֙ בֶּן־גֵּרְשׁ֣וֹם בֶּן־מֹשֶׁ֔ה נָגִ֖יד עַל־הָאֹצָרֽוֹת׃{ס}
+וּשְׁבֻאֵל֙ בֶּן־גֵּרְשׁ֣וֹם בֶּן־מֹשֶׁ֔ה נָגִ֖יד עַל־הָאֹצָרֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13740,7 +13740,7 @@ From the wars and from the spoils they consecrated [(these things)] to strengthe
 [https://torahapp.org/share/book/I%20Chronicles/r/26:28](https://torahapp.org/share/book/I%20Chronicles/r/26:28)
 
 
-וְכֹ֨ל הַהִקְדִּ֜ישׁ שְׁמוּאֵ֤ל הָרֹאֶה֙ וְשָׁא֣וּל בֶּן־קִ֔ישׁ וְאַבְנֵ֣ר בֶּן־נֵ֔ר וְיוֹאָ֖ב בֶּן־צְרוּיָ֑ה כֹּ֚ל הַמַּקְדִּ֔ישׁ עַ֥ל יַד־שְׁלֹמִ֖ית וְאֶחָֽיו׃{פ}
+וְכֹ֨ל הַהִקְדִּ֜ישׁ שְׁמוּאֵ֤ל הָרֹאֶה֙ וְשָׁא֣וּל בֶּן־קִ֔ישׁ וְאַבְנֵ֣ר בֶּן־נֵ֔ר וְיוֹאָ֖ב בֶּן־צְרוּיָ֑ה כֹּ֚ל הַמַּקְדִּ֔ישׁ עַ֥ל יַד־שְׁלֹמִ֖ית וְאֶחָֽיו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13804,7 +13804,7 @@ Of the Chevronites, Yeriah the head of the Chevronites, by its genderings, by [f
 [https://torahapp.org/share/book/I%20Chronicles/r/26:32](https://torahapp.org/share/book/I%20Chronicles/r/26:32)
 
 
-וְאֶחָ֣יו בְּנֵי־חַ֗יִל אַלְפַּ֛יִם וּשְׁבַ֥ע מֵא֖וֹת רָאשֵׁ֣י הָאָב֑וֹת וַֽיַּפְקִידֵ֞ם דָּוִ֣יד הַמֶּ֗לֶךְ עַל־הָראוּבֵנִ֤י וְהַגָּדִי֙ וַחֲצִי֙ שֵׁ֣בֶט הַֽמְנַשִּׁ֔י לְכׇל־דְּבַ֥ר הָאֱלֹהִ֖ים וּדְבַ֥ר הַמֶּֽלֶךְ׃{פ}
+וְאֶחָ֣יו בְּנֵי־חַ֗יִל אַלְפַּ֛יִם וּשְׁבַ֥ע מֵא֖וֹת רָאשֵׁ֣י הָאָב֑וֹת וַֽיַּפְקִידֵ֞ם דָּוִ֣יד הַמֶּ֗לֶךְ עַל־הָראוּבֵנִ֤י וְהַגָּדִי֙ וַחֲצִי֙ שֵׁ֣בֶט הַֽמְנַשִּׁ֔י לְכׇל־דְּבַ֥ר הָאֱלֹהִ֖ים וּדְבַ֥ר הַמֶּֽלֶךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13823,7 +13823,7 @@ And his [(Yeriah's)] brethren, valiant men, two thousand and seven hundred, (amo
 [https://torahapp.org/share/book/I%20Chronicles/r/27:1](https://torahapp.org/share/book/I%20Chronicles/r/27:1)
 
 
-וּבְנֵ֣י יִשְׂרָאֵ֣ל׀לְֽמִסְפָּרָ֡ם רָאשֵׁ֣י הָאָב֣וֹת וְשָׂרֵ֣י הָאֲלָפִ֣ים׀וְהַמֵּא֡וֹת וְשֹׁטְרֵיהֶם֩ הַמְשָׁרְתִ֨ים אֶת־הַמֶּ֜לֶךְ לְכֹ֣ל**׀** דְּבַ֣ר הַֽמַּחְלְק֗וֹת הַבָּאָ֤ה וְהַיֹּצֵאת֙ חֹ֣דֶשׁ בְּחֹ֔דֶשׁ לְכֹ֖ל חׇדְשֵׁ֣י הַשָּׁנָ֑ה הַֽמַּחֲלֹ֙קֶת֙ הָאַחַ֔ת עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{פ}
+וּבְנֵ֣י יִשְׂרָאֵ֣ל ׀ לְֽמִסְפָּרָ֡ם רָאשֵׁ֣י הָאָב֣וֹת וְשָׂרֵ֣י הָאֲלָפִ֣ים ׀ וְהַמֵּא֡וֹת וְשֹׁטְרֵיהֶם֩ הַמְשָׁרְתִ֨ים אֶת־הַמֶּ֜לֶךְ לְכֹ֣ל **׀** דְּבַ֣ר הַֽמַּחְלְק֗וֹת הַבָּאָ֤ה וְהַיֹּצֵאת֙ חֹ֣דֶשׁ בְּחֹ֔דֶשׁ לְכֹ֖ל חׇדְשֵׁ֣י הַשָּׁנָ֑ה הַֽמַּחֲלֹ֙קֶת֙ הָאַחַ֔ת עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13839,7 +13839,7 @@ And the children of Israel, by their number, [(among them)] heads of the fathers
 [https://torahapp.org/share/book/I%20Chronicles/r/27:2](https://torahapp.org/share/book/I%20Chronicles/r/27:2)
 
 
-עַ֞ל הַמַּחֲלֹ֤קֶת הָרִֽאשׁוֹנָה֙ לַחֹ֣דֶשׁ הָרִאשׁ֔וֹן יָשׇׁבְעָ֖ם בֶּן־זַבְדִּיאֵ֑ל וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+עַ֞ל הַמַּחֲלֹ֤קֶת הָרִֽאשׁוֹנָה֙ לַחֹ֣דֶשׁ הָרִאשׁ֔וֹן יָשׇׁבְעָ֖ם בֶּן־זַבְדִּיאֵ֑ל וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13855,7 +13855,7 @@ Over the first division, for the first month, Yashavam the son of Zavdiel, and h
 [https://torahapp.org/share/book/I%20Chronicles/r/27:3](https://torahapp.org/share/book/I%20Chronicles/r/27:3)
 
 
-מִן־בְּנֵי־פֶ֗רֶץ הָרֹ֛אשׁ לְכׇל־שָׂרֵ֥י הַצְּבָא֖וֹת לַחֹ֥דֶשׁ הָרִאשֽׁוֹן׃{ס}
+מִן־בְּנֵי־פֶ֗רֶץ הָרֹ֛אשׁ לְכׇל־שָׂרֵ֥י הַצְּבָא֖וֹת לַחֹ֥דֶשׁ הָרִאשֽׁוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13871,7 +13871,7 @@ Of the children of Pereż the chief of all the captains of the host for the firs
 [https://torahapp.org/share/book/I%20Chronicles/r/27:4](https://torahapp.org/share/book/I%20Chronicles/r/27:4)
 
 
-וְעַ֞ל מַחֲלֹ֣קֶת**׀** הַחֹ֣דֶשׁ הַשֵּׁנִ֗י דּוֹדַ֤י הָֽאֲחוֹחִי֙ וּמַ֣חֲלֻקְתּ֔וֹ וּמִקְל֖וֹת הַנָּגִ֑יד וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+וְעַ֞ל מַחֲלֹ֣קֶת **׀** הַחֹ֣דֶשׁ הַשֵּׁנִ֗י דּוֹדַ֤י הָֽאֲחוֹחִי֙ וּמַ֣חֲלֻקְתּ֔וֹ וּמִקְל֖וֹת הַנָּגִ֑יד וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13903,7 +13903,7 @@ The third officer of the host for the third month, Benayahu the son of Yehoyada 
 [https://torahapp.org/share/book/I%20Chronicles/r/27:6](https://torahapp.org/share/book/I%20Chronicles/r/27:6)
 
 
-ה֧וּא בְנָיָ֛הוּ גִּבּ֥וֹר הַשְּׁלֹשִׁ֖ים וְעַל־הַשְּׁלֹשִׁ֑ים וּמַ֣חֲלֻקְתּ֔וֹ עַמִּיזָבָ֖ד בְּנֽוֹ׃{ס}
+ה֧וּא בְנָיָ֛הוּ גִּבּ֥וֹר הַשְּׁלֹשִׁ֖ים וְעַל־הַשְּׁלֹשִׁ֑ים וּמַ֣חֲלֻקְתּ֔וֹ עַמִּיזָבָ֖ד בְּנֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13919,7 +13919,7 @@ He, Benayahu, was the stalwart of the officers. And, over the officers, and his 
 [https://torahapp.org/share/book/I%20Chronicles/r/27:7](https://torahapp.org/share/book/I%20Chronicles/r/27:7)
 
 
-הָרְבִיעִ֞י לַחֹ֣דֶשׁ הָרְבִיעִ֗י עֲשָׂהאֵל֙ אֲחִ֣י יוֹאָ֔ב וּזְבַדְיָ֥ה בְנ֖וֹ אַחֲרָ֑יו וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הָרְבִיעִ֞י לַחֹ֣דֶשׁ הָרְבִיעִ֗י עֲשָׂהאֵל֙ אֲחִ֣י יוֹאָ֔ב וּזְבַדְיָ֥ה בְנ֖וֹ אַחֲרָ֑יו וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13935,7 +13935,7 @@ The fourth, for the fourth month, Asahel, the brother of Yoav, and Zevadyah his 
 [https://torahapp.org/share/book/I%20Chronicles/r/27:8](https://torahapp.org/share/book/I%20Chronicles/r/27:8)
 
 
-הַחֲמִישִׁי֙ לַחֹ֣דֶשׁ הַחֲמִישִׁ֔י הַשַּׂ֖ר שַׁמְה֣וּת הַיִּזְרָ֑ח וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הַחֲמִישִׁי֙ לַחֹ֣דֶשׁ הַחֲמִישִׁ֔י הַשַּׂ֖ר שַׁמְה֣וּת הַיִּזְרָ֑ח וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13951,7 +13951,7 @@ The fifth, for the fifth month, the chief, Shamhuth the Yizrachite; and his divi
 [https://torahapp.org/share/book/I%20Chronicles/r/27:9](https://torahapp.org/share/book/I%20Chronicles/r/27:9)
 
 
-הַשִּׁשִּׁי֙ לַחֹ֣דֶשׁ הַשִּׁשִּׁ֔י עִירָ֥א בֶן־עִקֵּ֖שׁ הַתְּקוֹעִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הַשִּׁשִּׁי֙ לַחֹ֣דֶשׁ הַשִּׁשִּׁ֔י עִירָ֥א בֶן־עִקֵּ֖שׁ הַתְּקוֹעִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13967,7 +13967,7 @@ The sixth, for the sixth month, Ira the son of Ikkesh the Tekoite; and his divis
 [https://torahapp.org/share/book/I%20Chronicles/r/27:10](https://torahapp.org/share/book/I%20Chronicles/r/27:10)
 
 
-הַשְּׁבִיעִי֙ לַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י חֶ֥לֶץ הַפְּלוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הַשְּׁבִיעִי֙ לַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י חֶ֥לֶץ הַפְּלוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13983,7 +13983,7 @@ The seventh, for the seventh month, Cheletz the Plonite of the sons of Ephraim; 
 [https://torahapp.org/share/book/I%20Chronicles/r/27:11](https://torahapp.org/share/book/I%20Chronicles/r/27:11)
 
 
-הַשְּׁמִינִי֙ לַחֹ֣דֶשׁ הַשְּׁמִינִ֔י סִבְּכַ֥י הַחֻשָׁתִ֖י לַזַּרְחִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הַשְּׁמִינִי֙ לַחֹ֣דֶשׁ הַשְּׁמִינִ֔י סִבְּכַ֥י הַחֻשָׁתִ֖י לַזַּרְחִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -13999,7 +13999,7 @@ the eighth, for the eighth month, Sibchai and Chushathite of the Zarchites; and 
 [https://torahapp.org/share/book/I%20Chronicles/r/27:12](https://torahapp.org/share/book/I%20Chronicles/r/27:12)
 
 
-הַתְּשִׁיעִי֙ לַחֹ֣דֶשׁ הַתְּשִׁיעִ֔י אֲבִיעֶ֥זֶר הָעַנְּתוֹתִ֖י (לבנימיני) [לַבֵּ֣ן׀יְמִינִ֑י] וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הַתְּשִׁיעִי֙ לַחֹ֣דֶשׁ הַתְּשִׁיעִ֔י אֲבִיעֶ֥זֶר הָעַנְּתוֹתִ֖י (לבנימיני) [לַבֵּ֣ן ׀ יְמִינִ֑י] וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14015,7 +14015,7 @@ The ninth, for the ninth month, Aviezer the Anthothite of the Benjamites, and hi
 [https://torahapp.org/share/book/I%20Chronicles/r/27:13](https://torahapp.org/share/book/I%20Chronicles/r/27:13)
 
 
-הָעֲשִׂירִי֙ לַחֹ֣דֶשׁ הָעֲשִׂירִ֔י מַהְרַ֥י הַנְּטוֹפָתִ֖י לַזַּרְחִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+הָעֲשִׂירִי֙ לַחֹ֣דֶשׁ הָעֲשִׂירִ֔י מַהְרַ֥י הַנְּטוֹפָתִ֖י לַזַּרְחִ֑י וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14031,7 +14031,7 @@ The tenth, for the tenth month, Maharai the Netofathite of the Zarchites; and hi
 [https://torahapp.org/share/book/I%20Chronicles/r/27:14](https://torahapp.org/share/book/I%20Chronicles/r/27:14)
 
 
-עַשְׁתֵּֽי־עָשָׂר֙ לְעַשְׁתֵּ֣י עָשָׂ֣ר הַחֹ֔דֶשׁ בְּנָיָ֥ה הַפִּרְעָתוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{ס}
+עַשְׁתֵּֽי־עָשָׂר֙ לְעַשְׁתֵּ֣י עָשָׂ֣ר הַחֹ֔דֶשׁ בְּנָיָ֥ה הַפִּרְעָתוֹנִ֖י מִן־בְּנֵ֣י אֶפְרָ֑יִם וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14047,7 +14047,7 @@ The eleventh, for the eleventh month, Benayah the Pirathonite of the sons of Eph
 [https://torahapp.org/share/book/I%20Chronicles/r/27:15](https://torahapp.org/share/book/I%20Chronicles/r/27:15)
 
 
-הַשְּׁנֵ֤ים עָשָׂר֙ לִשְׁנֵ֣ים עָשָׂ֣ר הַחֹ֔דֶשׁ חֶלְדַּ֥י הַנְּטוֹפָתִ֖י לְעׇתְנִיאֵ֑ל וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃{פ}
+הַשְּׁנֵ֤ים עָשָׂר֙ לִשְׁנֵ֣ים עָשָׂ֣ר הַחֹ֔דֶשׁ חֶלְדַּ֥י הַנְּטוֹפָתִ֖י לְעׇתְנִיאֵ֑ל וְעַל֙ מַחֲלֻקְתּ֔וֹ עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָֽלֶף׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14063,7 +14063,7 @@ The twelfth, for the twelfth month, Cheldai the Netofathite of [(the sons of)] O
 [https://torahapp.org/share/book/I%20Chronicles/r/27:16](https://torahapp.org/share/book/I%20Chronicles/r/27:16)
 
 
-וְעַל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל לָראוּבֵנִ֣י נָגִ֔יד אֱלִיעֶ֖זֶר בֶּן־זִכְרִ֑י{ס}לַשִּׁ֨מְעוֹנִ֔י שְׁפַטְיָ֖הוּ בֶּֽן־מַעֲכָֽה׃{ס}
+וְעַל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל לָראוּבֵנִ֣י נָגִ֔יד אֱלִיעֶ֖זֶר בֶּן־זִכְרִ֑י {ס} לַשִּׁ֨מְעוֹנִ֔י שְׁפַטְיָ֖הוּ בֶּֽן־מַעֲכָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14079,7 +14079,7 @@ And over the tribes of Israel: of the Reuvenites, the leader, Eliezer the son of
 [https://torahapp.org/share/book/I%20Chronicles/r/27:17](https://torahapp.org/share/book/I%20Chronicles/r/27:17)
 
 
-לְלֵוִ֛י חֲשַׁבְיָ֥ה בֶן־קְמוּאֵ֖ל לְאַהֲרֹ֥ן צָדֽוֹק׃{ס}
+לְלֵוִ֛י חֲשַׁבְיָ֥ה בֶן־קְמוּאֵ֖ל לְאַהֲרֹ֥ן צָדֽוֹק׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14095,7 +14095,7 @@ of the Levites, Chashavyah the son of Kemuel; of Aaron. Tzaddok;
 [https://torahapp.org/share/book/I%20Chronicles/r/27:18](https://torahapp.org/share/book/I%20Chronicles/r/27:18)
 
 
-לִיהוּדָ֕ה אֱלִיה֖וּ מֵאֲחֵ֣י דָוִ֑יד{ס}לְיִ֨שָּׂשכָ֔ר עׇמְרִ֖י בֶּן־מִיכָאֵֽל׃{ס}
+לִיהוּדָ֕ה אֱלִיה֖וּ מֵאֲחֵ֣י דָוִ֑יד {ס} לְיִ֨שָּׂשכָ֔ר עׇמְרִ֖י בֶּן־מִיכָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14111,7 +14111,7 @@ of Judah, Elihu of the brothers of David; of Issachar, Omri the son of Michael;
 [https://torahapp.org/share/book/I%20Chronicles/r/27:19](https://torahapp.org/share/book/I%20Chronicles/r/27:19)
 
 
-לִזְבוּלֻ֕ן יִֽשְׁמַעְיָ֖הוּ בֶּן־עֹבַדְיָ֑הוּ{ס}לְנַ֨פְתָּלִ֔י יְרִימ֖וֹת בֶּן־עַזְרִיאֵֽל׃{ס}
+לִזְבוּלֻ֕ן יִֽשְׁמַעְיָ֖הוּ בֶּן־עֹבַדְיָ֑הוּ {ס} לְנַ֨פְתָּלִ֔י יְרִימ֖וֹת בֶּן־עַזְרִיאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14127,7 +14127,7 @@ of Zevulun, Yishmayahu the son of Ovadyahu; of Naftali, Yerimoth the son of Azri
 [https://torahapp.org/share/book/I%20Chronicles/r/27:20](https://torahapp.org/share/book/I%20Chronicles/r/27:20)
 
 
-לִבְנֵ֣י אֶפְרַ֔יִם הוֹשֵׁ֖עַ בֶּן־עֲזַזְיָ֑הוּ לַֽחֲצִי֙ שֵׁ֣בֶט מְנַשֶּׁ֔ה יוֹאֵ֖ל בֶּן־פְּדָיָֽהוּ׃{ס}
+לִבְנֵ֣י אֶפְרַ֔יִם הוֹשֵׁ֖עַ בֶּן־עֲזַזְיָ֑הוּ לַֽחֲצִי֙ שֵׁ֣בֶט מְנַשֶּׁ֔ה יוֹאֵ֖ל בֶּן־פְּדָיָֽהוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14143,7 +14143,7 @@ of the sons of Ephraim, Hoshea the son of Azazyahu; of the half-tribe of Menashe
 [https://torahapp.org/share/book/I%20Chronicles/r/27:21](https://torahapp.org/share/book/I%20Chronicles/r/27:21)
 
 
-לַֽחֲצִ֤י הַֽמְנַשֶּׁה֙ גִּלְעָ֔דָה יִדּ֖וֹ בֶּן־זְכַרְיָ֑הוּ{ס}לְבִ֨נְיָמִ֔ן יַעֲשִׂיאֵ֖ל בֶּן־אַבְנֵֽר׃{ס}
+לַֽחֲצִ֤י הַֽמְנַשֶּׁה֙ גִּלְעָ֔דָה יִדּ֖וֹ בֶּן־זְכַרְיָ֑הוּ {ס} לְבִ֨נְיָמִ֔ן יַעֲשִׂיאֵ֖ל בֶּן־אַבְנֵֽר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14191,7 +14191,7 @@ And David did not count their number from twenty years and below, for the L-rd h
 [https://torahapp.org/share/book/I%20Chronicles/r/27:24](https://torahapp.org/share/book/I%20Chronicles/r/27:24)
 
 
-יוֹאָ֨ב בֶּן־צְרוּיָ֜ה הֵחֵ֤ל לִמְנוֹת֙ וְלֹ֣א כִלָּ֔ה וַיְהִ֥י בָזֹ֛את קֶ֖צֶף עַל־יִשְׂרָאֵ֑ל וְלֹ֤א עָלָה֙ הַמִּסְפָּ֔ר בְּמִסְפַּ֥ר דִּבְרֵֽי־הַיָּמִ֖ים לַמֶּ֥לֶךְ דָּוִֽיד׃{ס}
+יוֹאָ֨ב בֶּן־צְרוּיָ֜ה הֵחֵ֤ל לִמְנוֹת֙ וְלֹ֣א כִלָּ֔ה וַיְהִ֥י בָזֹ֛את קֶ֖צֶף עַל־יִשְׂרָאֵ֑ל וְלֹ֤א עָלָה֙ הַמִּסְפָּ֔ר בְּמִסְפַּ֥ר דִּבְרֵֽי־הַיָּמִ֖ים לַמֶּ֥לֶךְ דָּוִֽיד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14207,7 +14207,7 @@ Yoav the son of Tzeruyah began to count, but he did not finish. And there was, b
 [https://torahapp.org/share/book/I%20Chronicles/r/27:25](https://torahapp.org/share/book/I%20Chronicles/r/27:25)
 
 
-וְעַל֙ אֹצְר֣וֹת הַמֶּ֔לֶךְ עַזְמָ֖וֶת בֶּן־עֲדִיאֵ֑ל{ס}וְעַ֣ל הָאֹצָר֡וֹת בַּשָּׂדֶ֞ה בֶּֽעָרִ֤ים וּבַכְּפָרִים֙ וּבַמִּגְדָּל֔וֹת יְהוֹנָתָ֖ן בֶּן־עֻזִּיָּֽהוּ׃{ס}
+וְעַל֙ אֹצְר֣וֹת הַמֶּ֔לֶךְ עַזְמָ֖וֶת בֶּן־עֲדִיאֵ֑ל {ס} וְעַ֣ל הָאֹצָר֡וֹת בַּשָּׂדֶ֞ה בֶּֽעָרִ֤ים וּבַכְּפָרִים֙ וּבַמִּגְדָּל֔וֹת יְהוֹנָתָ֖ן בֶּן־עֻזִּיָּֽהוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14223,7 +14223,7 @@ And over the treasuries of the king, Azmaveth the son of Adiel. And over the sto
 [https://torahapp.org/share/book/I%20Chronicles/r/27:26](https://torahapp.org/share/book/I%20Chronicles/r/27:26)
 
 
-וְעַ֗ל עֹשֵׂי֙ מְלֶ֣אכֶת הַשָּׂדֶ֔ה לַעֲבֹדַ֖ת הָאֲדָמָ֑ה עֶזְרִ֖י בֶּן־כְּלֽוּב׃{ס}
+וְעַ֗ל עֹשֵׂי֙ מְלֶ֣אכֶת הַשָּׂדֶ֔ה לַעֲבֹדַ֖ת הָאֲדָמָ֑ה עֶזְרִ֖י בֶּן־כְּלֽוּב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14239,7 +14239,7 @@ And over the field workers for the work of the soil, Ezri the son of K'luv.
 [https://torahapp.org/share/book/I%20Chronicles/r/27:27](https://torahapp.org/share/book/I%20Chronicles/r/27:27)
 
 
-וְעַ֨ל־הַכְּרָמִ֔ים שִׁמְעִ֖י הָרָמָתִ֑י{ס}וְעַ֤ל שֶׁבַּכְּרָמִים֙ לְאֹצְר֣וֹת הַיַּ֔יִן זַבְדִּ֖י הַשִּׁפְמִֽי׃{ס}
+וְעַ֨ל־הַכְּרָמִ֔ים שִׁמְעִ֖י הָרָמָתִ֑י {ס} וְעַ֤ל שֶׁבַּכְּרָמִים֙ לְאֹצְר֣וֹת הַיַּ֔יִן זַבְדִּ֖י הַשִּׁפְמִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14255,7 +14255,7 @@ And over the vineyards, Shim'i the Ramathite. And over the vineyards for the win
 [https://torahapp.org/share/book/I%20Chronicles/r/27:28](https://torahapp.org/share/book/I%20Chronicles/r/27:28)
 
 
-וְעַל־הַזֵּיתִ֤ים וְהַשִּׁקְמִים֙ אֲשֶׁ֣ר בַּשְּׁפֵלָ֔ה בַּ֥עַל חָנָ֖ן הַגְּדֵרִ֑י{ס}וְעַל־אֹצְר֥וֹת הַשֶּׁ֖מֶן יוֹעָֽשׁ׃{ס}
+וְעַל־הַזֵּיתִ֤ים וְהַשִּׁקְמִים֙ אֲשֶׁ֣ר בַּשְּׁפֵלָ֔ה בַּ֥עַל חָנָ֖ן הַגְּדֵרִ֑י {ס} וְעַל־אֹצְר֥וֹת הַשֶּׁ֖מֶן יוֹעָֽשׁ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14271,7 +14271,7 @@ And over the olive trees and the sycamore trees in the lowland, Ba'al Chagan the
 [https://torahapp.org/share/book/I%20Chronicles/r/27:29](https://torahapp.org/share/book/I%20Chronicles/r/27:29)
 
 
-וְעַל־הַבָּקָר֙ הָרֹעִ֣ים בַּשָּׁר֔וֹן (שטרי) [שִׁרְטַ֖י] הַשָּׁרוֹנִ֑י{ס}וְעַל־הַבָּקָר֙ בָּעֲמָקִ֔ים שָׁפָ֖ט בֶּן־עַדְלָֽי׃{ס}
+וְעַל־הַבָּקָר֙ הָרֹעִ֣ים בַּשָּׁר֔וֹן (שטרי) [שִׁרְטַ֖י] הַשָּׁרוֹנִ֑י {ס} וְעַל־הַבָּקָר֙ בָּעֲמָקִ֔ים שָׁפָ֖ט בֶּן־עַדְלָֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14287,7 +14287,7 @@ And over the cattle grazing in Sharon, Shitrai the Sharonite. And over the cattl
 [https://torahapp.org/share/book/I%20Chronicles/r/27:30](https://torahapp.org/share/book/I%20Chronicles/r/27:30)
 
 
-וְעַ֨ל־הַגְּמַלִּ֔ים אוֹבִ֖יל הַיִּשְׁמְעֵלִ֑י{ס}וְעַל־הָ֣אֲתֹנ֔וֹת יֶחְדְּיָ֖הוּ הַמֵּרֹנֹתִֽי׃{ס}
+וְעַ֨ל־הַגְּמַלִּ֔ים אוֹבִ֖יל הַיִּשְׁמְעֵלִ֑י {ס} וְעַל־הָ֣אֲתֹנ֔וֹת יֶחְדְּיָ֖הוּ הַמֵּרֹנֹתִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14303,7 +14303,7 @@ And over the camels, Ovil the Ishmaelite. And over the she-asses, Yechdahu the M
 [https://torahapp.org/share/book/I%20Chronicles/r/27:31](https://torahapp.org/share/book/I%20Chronicles/r/27:31)
 
 
-וְעַל־הַצֹּ֖אן יָזִ֣יז הַהַגְרִ֑י כׇּל־אֵ֙לֶּה֙ שָׂרֵ֣י הָרְכ֔וּשׁ אֲשֶׁ֖ר לַמֶּ֥לֶךְ דָּוִֽיד׃{ס}
+וְעַל־הַצֹּ֖אן יָזִ֣יז הַהַגְרִ֑י כׇּל־אֵ֙לֶּה֙ שָׂרֵ֣י הָרְכ֔וּשׁ אֲשֶׁ֖ר לַמֶּ֥לֶךְ דָּוִֽיד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14319,7 +14319,7 @@ And over the flocks, Yaziz the Hagarite. All these, the property officers of Kin
 [https://torahapp.org/share/book/I%20Chronicles/r/27:32](https://torahapp.org/share/book/I%20Chronicles/r/27:32)
 
 
-וִיהוֹנָתָ֤ן דּוֹד־דָּוִיד֙ יוֹעֵ֔ץ אִישׁ־מֵבִ֥ין וְסוֹפֵ֖ר ה֑וּא וִיחִיאֵ֥ל בֶּן־חַכְמוֹנִ֖י עִם־בְּנֵ֥י הַמֶּֽלֶךְ׃{ס}
+וִיהוֹנָתָ֤ן דּוֹד־דָּוִיד֙ יוֹעֵ֔ץ אִישׁ־מֵבִ֥ין וְסוֹפֵ֖ר ה֑וּא וִיחִיאֵ֥ל בֶּן־חַכְמוֹנִ֖י עִם־בְּנֵ֥י הַמֶּֽלֶךְ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14335,7 +14335,7 @@ And Jonathan, David's uncle, counselor, a man of understanding and a scribe. And
 [https://torahapp.org/share/book/I%20Chronicles/r/27:33](https://torahapp.org/share/book/I%20Chronicles/r/27:33)
 
 
-וַאֲחִיתֹ֖פֶל יוֹעֵ֣ץ לַמֶּ֑לֶךְ וְחוּשַׁ֥י הָאַרְכִּ֖י רֵ֥עַ הַמֶּֽלֶךְ׃{ס}
+וַאֲחִיתֹ֖פֶל יוֹעֵ֣ץ לַמֶּ֑לֶךְ וְחוּשַׁ֥י הָאַרְכִּ֖י רֵ֥עַ הַמֶּֽלֶךְ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14351,7 +14351,7 @@ And Achitofel, counselor to the king. And Chushai the Arkite, the king's compani
 [https://torahapp.org/share/book/I%20Chronicles/r/27:34](https://torahapp.org/share/book/I%20Chronicles/r/27:34)
 
 
-וְאַחֲרֵ֣י אֲחִיתֹ֗פֶל יְהוֹיָדָ֤ע בֶּן־בְּנָיָ֙הוּ֙ וְאֶבְיָתָ֔ר וְשַׂר־צָבָ֥א לַמֶּ֖לֶךְ יוֹאָֽב׃{פ}
+וְאַחֲרֵ֣י אֲחִיתֹ֗פֶל יְהוֹיָדָ֤ע בֶּן־בְּנָיָ֙הוּ֙ וְאֶבְיָתָ֔ר וְשַׂר־צָבָ֥א לַמֶּ֖לֶךְ יוֹאָֽב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14370,7 +14370,7 @@ And after [(the death of)] Achitofel, Yehoyada the son of Benayahu and Evyathar.
 [https://torahapp.org/share/book/I%20Chronicles/r/28:1](https://torahapp.org/share/book/I%20Chronicles/r/28:1)
 
 
-וַיַּקְהֵ֣ל דָּוִ֣יד אֶת־כׇּל־שָׂרֵ֣י יִשְׂרָאֵ֡ל שָׂרֵ֣י הַשְּׁבָטִ֣ים וְשָׂרֵ֣י הַמַּחְלְק֣וֹת הַמְשָׁרְתִ֪ים אֶת־הַמֶּ֟לֶךְ וְשָׂרֵ֣י הָאֲלָפִ֣ים וְשָׂרֵ֣י הַמֵּא֡וֹת וְשָׂרֵ֣י כׇל־רְכוּשׁ־וּמִקְנֶה֩׀לַמֶּ֨לֶךְ וּלְבָנָ֜יו עִם־הַסָּרִיסִ֧ים וְהַגִּבּוֹרִ֛ים וּֽלְכׇל־גִּבּ֥וֹר חָ֖יִל אֶל־יְרוּשָׁלָֽ͏ִם׃
+וַיַּקְהֵ֣ל דָּוִ֣יד אֶת־כׇּל־שָׂרֵ֣י יִשְׂרָאֵ֡ל שָׂרֵ֣י הַשְּׁבָטִ֣ים וְשָׂרֵ֣י הַמַּחְלְק֣וֹת הַמְשָׁרְתִ֪ים אֶת־הַמֶּ֟לֶךְ וְשָׂרֵ֣י הָאֲלָפִ֣ים וְשָׂרֵ֣י הַמֵּא֡וֹת וְשָׂרֵ֣י כׇל־רְכוּשׁ־וּמִקְנֶה֩ ׀ לַמֶּ֨לֶךְ וּלְבָנָ֜יו עִם־הַסָּרִיסִ֧ים וְהַגִּבּוֹרִ֛ים וּֽלְכׇל־גִּבּ֥וֹר חָ֖יִל אֶל־יְרוּשָׁלָֽ͏ִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14514,7 +14514,7 @@ And you, Solomon, my son, know the G-d of your father and serve Him with a whole
 [https://torahapp.org/share/book/I%20Chronicles/r/28:10](https://torahapp.org/share/book/I%20Chronicles/r/28:10)
 
 
-רְאֵ֣ה**׀** עַתָּ֗ה כִּֽי־יְהֹוָ֛ה בָּ֧חַר בְּךָ֛ לִבְנֽוֹת־בַּ֥יִת לַמִּקְדָּ֖שׁ חֲזַ֥ק וַעֲשֵֽׂה׃{פ}
+רְאֵ֣ה **׀** עַתָּ֗ה כִּֽי־יְהֹוָ֛ה בָּ֧חַר בְּךָ֛ לִבְנֽוֹת־בַּ֥יִת לַמִּקְדָּ֖שׁ חֲזַ֥ק וַעֲשֵֽׂה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14658,7 +14658,7 @@ And for the incense altar, refined gold, by weight. And for the design of the ch
 [https://torahapp.org/share/book/I%20Chronicles/r/28:19](https://torahapp.org/share/book/I%20Chronicles/r/28:19)
 
 
-הַכֹּ֥ל בִּכְתָ֛ב מִיַּ֥ד יְהֹוָ֖ה עָלַ֣י הִשְׂכִּ֑יל כֹּ֖ל מַלְאֲכ֥וֹת הַתַּבְנִֽית׃{פ}
+הַכֹּ֥ל בִּכְתָ֛ב מִיַּ֥ד יְהֹוָ֖ה עָלַ֣י הִשְׂכִּ֑יל כֹּ֖ל מַלְאֲכ֥וֹת הַתַּבְנִֽית׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14690,7 +14690,7 @@ And David said to Solomon his son: Be strong and firm and do. Do not fear and do
 [https://torahapp.org/share/book/I%20Chronicles/r/28:21](https://torahapp.org/share/book/I%20Chronicles/r/28:21)
 
 
-וְהִנֵּ֗ה מַחְלְקוֹת֙ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֔ם לְכׇל־עֲבוֹדַ֖ת בֵּ֣ית הָֽאֱלֹהִ֑ים וְעִמְּךָ֨ בְכׇל־מְלָאכָ֜ה לְכׇל־נָדִ֤יב בַּֽחׇכְמָה֙ לְכׇל־עֲבוֹדָ֔ה וְהַשָּׂרִ֥ים וְכׇל־הָעָ֖ם לְכׇל־דְּבָרֶֽיךָ׃{ס}
+וְהִנֵּ֗ה מַחְלְקוֹת֙ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֔ם לְכׇל־עֲבוֹדַ֖ת בֵּ֣ית הָֽאֱלֹהִ֑ים וְעִמְּךָ֨ בְכׇל־מְלָאכָ֜ה לְכׇל־נָדִ֤יב בַּֽחׇכְמָה֙ לְכׇל־עֲבוֹדָ֔ה וְהַשָּׂרִ֥ים וְכׇל־הָעָ֖ם לְכׇל־דְּבָרֶֽיךָ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -14725,7 +14725,7 @@ And King David said to the entire congregation: Solomon my son is [only] one. G-
 [https://torahapp.org/share/book/I%20Chronicles/r/29:2](https://torahapp.org/share/book/I%20Chronicles/r/29:2)
 
 
-וּֽכְכׇל־כֹּחִ֞י הֲכִינ֣וֹתִי לְבֵית־אֱלֹהַ֗י הַזָּהָ֣ב׀לַ֠זָּהָ֠ב וְהַכֶּ֨סֶף לַכֶּ֜סֶף וְהַנְּחֹ֣שֶׁת לַנְּחֹ֗שֶׁת הַבַּרְזֶל֙ לַבַּרְזֶ֔ל וְהָעֵצִ֖ים לָעֵצִ֑ים אַבְנֵי־שֹׁ֨הַם וּמִלּוּאִ֜ים אַבְנֵי־פ֣וּךְ וְרִקְמָ֗ה וְכֹ֨ל אֶ֧בֶן יְקָרָ֛ה וְאַבְנֵי־שַׁ֖יִשׁ לָרֹֽב׃
+וּֽכְכׇל־כֹּחִ֞י הֲכִינ֣וֹתִי לְבֵית־אֱלֹהַ֗י הַזָּהָ֣ב ׀ לַ֠זָּהָ֠ב וְהַכֶּ֨סֶף לַכֶּ֜סֶף וְהַנְּחֹ֣שֶׁת לַנְּחֹ֗שֶׁת הַבַּרְזֶל֙ לַבַּרְזֶ֔ל וְהָעֵצִ֖ים לָעֵצִ֑ים אַבְנֵי־שֹׁ֨הַם וּמִלּוּאִ֜ים אַבְנֵי־פ֣וּךְ וְרִקְמָ֗ה וְכֹ֨ל אֶ֧בֶן יְקָרָ֛ה וְאַבְנֵי־שַׁ֖יִשׁ לָרֹֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14789,7 +14789,7 @@ The gold for the gold and the silver for the silver and (materials) for all the 
 [https://torahapp.org/share/book/I%20Chronicles/r/29:6](https://torahapp.org/share/book/I%20Chronicles/r/29:6)
 
 
-וַיִּֽתְנַדְּבוּ֩ שָׂרֵ֨י הָאָב֜וֹת וְשָׂרֵ֣י**׀** שִׁבְטֵ֣י יִשְׂרָאֵ֗ל וְשָׂרֵ֤י הָאֲלָפִים֙ וְהַמֵּא֔וֹת וּלְשָׂרֵ֖י מְלֶ֥אכֶת הַמֶּֽלֶךְ׃
+וַיִּֽתְנַדְּבוּ֩ שָׂרֵ֨י הָאָב֜וֹת וְשָׂרֵ֣י **׀** שִׁבְטֵ֣י יִשְׂרָאֵ֗ל וְשָׂרֵ֤י הָאֲלָפִים֙ וְהַמֵּא֔וֹת וּלְשָׂרֵ֖י מְלֶ֥אכֶת הַמֶּֽלֶךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14837,7 +14837,7 @@ And those with whom stones were found gave (them) to the treasury of the house o
 [https://torahapp.org/share/book/I%20Chronicles/r/29:9](https://torahapp.org/share/book/I%20Chronicles/r/29:9)
 
 
-וַיִּשְׂמְח֤וּ הָעָם֙ עַל־הִֽתְנַדְּבָ֔ם כִּ֚י בְּלֵ֣ב שָׁלֵ֔ם הִֽתְנַדְּב֖וּ לַֽיהֹוָ֑ה וְגַם֙ דָּוִ֣יד הַמֶּ֔לֶךְ שָׂמַ֖ח שִׂמְחָ֥ה גְדוֹלָֽה׃{פ}
+וַיִּשְׂמְח֤וּ הָעָם֙ עַל־הִֽתְנַדְּבָ֔ם כִּ֚י בְּלֵ֣ב שָׁלֵ֔ם הִֽתְנַדְּב֖וּ לַֽיהֹוָ֑ה וְגַם֙ דָּוִ֣יד הַמֶּ֔לֶךְ שָׂמַ֖ח שִׂמְחָ֥ה גְדוֹלָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14869,7 +14869,7 @@ And David blessed the L-rd before the eyes of the entire congregation, and David
 [https://torahapp.org/share/book/I%20Chronicles/r/29:11](https://torahapp.org/share/book/I%20Chronicles/r/29:11)
 
 
-לְךָ֣ יְ֠הֹוָ֠ה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהֹוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל׀לְרֹֽאשׁ׃
+לְךָ֣ יְ֠הֹוָ֠ה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהֹוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל ׀ לְרֹֽאשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14933,7 +14933,7 @@ For who am I and who are my people that we summon strength to give like this? Fo
 [https://torahapp.org/share/book/I%20Chronicles/r/29:15](https://torahapp.org/share/book/I%20Chronicles/r/29:15)
 
 
-כִּֽי־גֵרִ֨ים אֲנַ֧חְנוּ לְפָנֶ֛יךָ וְתוֹשָׁבִ֖ים כְּכׇל־אֲבֹתֵ֑ינוּ כַּצֵּ֧ל׀יָמֵ֛ינוּ עַל־הָאָ֖רֶץ וְאֵ֥ין מִקְוֶֽה׃
+כִּֽי־גֵרִ֨ים אֲנַ֧חְנוּ לְפָנֶ֛יךָ וְתוֹשָׁבִ֖ים כְּכׇל־אֲבֹתֵ֑ינוּ כַּצֵּ֧ל ׀ יָמֵ֛ינוּ עַל־הָאָ֖רֶץ וְאֵ֥ין מִקְוֶֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14997,7 +14997,7 @@ O L-rd, G-d of Abraham, Isaac, and Israel, our fathers, preserve this forever, t
 [https://torahapp.org/share/book/I%20Chronicles/r/29:19](https://torahapp.org/share/book/I%20Chronicles/r/29:19)
 
 
-וְלִשְׁלֹמֹ֣ה בְנִ֗י תֵּ֚ן לֵבָ֣ב שָׁלֵ֔ם לִשְׁמוֹר֙ מִצְוֺתֶ֔יךָ עֵדְוֺתֶ֖יךָ וְחֻקֶּ֑יךָ וְלַעֲשׂ֣וֹת הַכֹּ֔ל וְלִבְנ֖וֹת הַבִּירָ֥ה אֲשֶׁר־הֲכִינֽוֹתִי׃{פ}
+וְלִשְׁלֹמֹ֣ה בְנִ֗י תֵּ֚ן לֵבָ֣ב שָׁלֵ֔ם לִשְׁמוֹר֙ מִצְוֺתֶ֔יךָ עֵדְוֺתֶ֖יךָ וְחֻקֶּ֑יךָ וְלַעֲשׂ֣וֹת הַכֹּ֔ל וְלִבְנ֖וֹת הַבִּירָ֥ה אֲשֶׁר־הֲכִינֽוֹתִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15029,7 +15029,7 @@ And David said to all the congregation: Bless the L-rd your G-d. And all the con
 [https://torahapp.org/share/book/I%20Chronicles/r/29:21](https://torahapp.org/share/book/I%20Chronicles/r/29:21)
 
 
-וַיִּזְבְּח֣וּ לַיהֹוָ֣ה׀זְ֠בָחִ֠ים וַיַּעֲל֨וּ עֹל֜וֹת לַיהֹוָ֗ה לְֽמׇחֳרַת֮ הַיּ֣וֹם הַהוּא֒ פָּרִ֨ים אֶ֜לֶף אֵלִ֥ים אֶ֛לֶף כְּבָשִׂ֥ים אֶ֖לֶף וְנִסְכֵּיהֶ֑ם וּזְבָחִ֥ים לָרֹ֖ב לְכׇל־יִשְׂרָאֵֽל׃
+וַיִּזְבְּח֣וּ לַיהֹוָ֣ה ׀ זְ֠בָחִ֠ים וַיַּעֲל֨וּ עֹל֜וֹת לַיהֹוָ֗ה לְֽמׇחֳרַת֮ הַיּ֣וֹם הַהוּא֒ פָּרִ֨ים אֶ֜לֶף אֵלִ֥ים אֶ֛לֶף כְּבָשִׂ֥ים אֶ֖לֶף וְנִסְכֵּיהֶ֑ם וּזְבָחִ֥ים לָרֹ֖ב לְכׇל־יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15061,7 +15061,7 @@ And they ate and they drank before the L-rd on that day with great joy. And they
 [https://torahapp.org/share/book/I%20Chronicles/r/29:23](https://torahapp.org/share/book/I%20Chronicles/r/29:23)
 
 
-וַיֵּ֣שֶׁב שְׁ֠לֹמֹ֠ה עַל־כִּסֵּ֨א יְהֹוָ֧ה׀לְמֶ֛לֶךְ תַּחַת־דָּוִ֥יד אָבִ֖יו וַיַּצְלַ֑ח וַיִּשְׁמְע֥וּ אֵלָ֖יו כׇּל־יִשְׂרָאֵֽל׃
+וַיֵּ֣שֶׁב שְׁ֠לֹמֹ֠ה עַל־כִּסֵּ֨א יְהֹוָ֧ה ׀ לְמֶ֛לֶךְ תַּחַת־דָּוִ֥יד אָבִ֖יו וַיַּצְלַ֑ח וַיִּשְׁמְע֥וּ אֵלָ֖יו כׇּל־יִשְׂרָאֵֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -15093,7 +15093,7 @@ And all the officers and the stalwarts and also all the sons of King David grant
 [https://torahapp.org/share/book/I%20Chronicles/r/29:25](https://torahapp.org/share/book/I%20Chronicles/r/29:25)
 
 
-וַיְגַדֵּ֨ל יְהֹוָ֤ה אֶת־שְׁלֹמֹה֙ לְמַ֔עְלָה לְעֵינֵ֖י כׇּל־יִשְׂרָאֵ֑ל וַיִּתֵּ֤ן עָלָיו֙ ה֣וֹד מַלְכ֔וּת אֲ֠שֶׁ֠ר לֹא־הָיָ֧ה עַל־כׇּל־מֶ֛לֶךְ לְפָנָ֖יו עַל־יִשְׂרָאֵֽל׃{פ}
+וַיְגַדֵּ֨ל יְהֹוָ֤ה אֶת־שְׁלֹמֹה֙ לְמַ֔עְלָה לְעֵינֵ֖י כׇּל־יִשְׂרָאֵ֑ל וַיִּתֵּ֤ן עָלָיו֙ ה֣וֹד מַלְכ֔וּת אֲ֠שֶׁ֠ר לֹא־הָיָ֧ה עַל־כׇּל־מֶ֛לֶךְ לְפָנָ֖יו עַל־יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -15173,7 +15173,7 @@ And the events of (the reign of) King David, the earlier and the later, are reco
 [https://torahapp.org/share/book/I%20Chronicles/r/29:30](https://torahapp.org/share/book/I%20Chronicles/r/29:30)
 
 
-עִ֥ם כׇּל־מַלְכוּת֖וֹ וּגְבוּרָת֑וֹ וְהָעִתִּ֗ים אֲשֶׁ֨ר עָבְר֤וּ עָלָיו֙ וְעַל־יִשְׂרָאֵ֔ל וְעַ֖ל כׇּל־מַמְלְכ֥וֹת הָאֲרָצֽוֹת׃{פ}
+עִ֥ם כׇּל־מַלְכוּת֖וֹ וּגְבוּרָת֑וֹ וְהָעִתִּ֗ים אֲשֶׁ֨ר עָבְר֤וּ עָלָיו֙ וְעַל־יִשְׂרָאֵ֔ל וְעַ֖ל כׇּל־מַמְלְכ֥וֹת הָאֲרָצֽוֹת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**

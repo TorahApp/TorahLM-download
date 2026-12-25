@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 3
@@ -2011,7 +2011,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/249](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/249)
 
 
-אסופות ח 'לישן מתניתא' (לייב מוסקוביץ)
+אסופות ח > 'לישן מתניתא' (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 250
@@ -2019,7 +2019,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/250](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/250)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (לייב מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 251
@@ -2027,7 +2027,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/251](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/251)
 
 
-אסופות - ביטאון לענייני אגדה א אמו של רבי ישמעאל בירושלמי ובבבלי (מנחם כ"ץ)
+אסופות - ביטאון לענייני אגדה א > אמו של רבי ישמעאל בירושלמי ובבבלי (מנחם כ"ץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 252
@@ -2035,7 +2035,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/252](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/252)
 
 
-ארץ ישראל מחורבן בית שני ועד הכיבוש המוסלמי - היסטוריה מדינית, חברתית ותרבותית, כרך א ארץ ישראל במאה השלישית (ישראל ל' לוין)
+ארץ ישראל מחורבן בית שני ועד הכיבוש המוסלמי - היסטוריה מדינית, חברתית ותרבותית, כרך א > ארץ ישראל במאה השלישית (ישראל ל' לוין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 253
@@ -2043,7 +2043,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/253](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/253)
 
 
-גבע: תגליות ארכיאולוגיות המבנה הכלכלי של גבע (זאב ספראי ומיכה לין)
+גבע: תגליות ארכיאולוגיות > המבנה הכלכלי של גבע (זאב ספראי ומיכה לין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 254
@@ -2051,7 +2051,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/254](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/254)
 
 
-דברי הקונגרס העולמי למדעי היהדות ה, כרך ב, חטיבה ב המצב הכלכלי בארץ ישראל במאה השלישית לסה"נ (דניאל שפרבר)
+דברי הקונגרס העולמי למדעי היהדות ה, כרך ב, חטיבה ב > המצב הכלכלי בארץ ישראל במאה השלישית לסה"נ (דניאל שפרבר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 255
@@ -2059,7 +2059,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/255](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/255)
 
 
-דיני ישראל כט תולדות ההלכה והופעת ההלכה (משה הלברטל)
+דיני ישראל כט > תולדות ההלכה והופעת ההלכה (משה הלברטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 256
@@ -2067,7 +2067,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/256](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/256)
 
 
-הגיגי גבעה ה יחסם של חכמים לשפה ולספרות היוונית בתקופת התנאים (אברהם שפיר)
+הגיגי גבעה ה > יחסם של חכמים לשפה ולספרות היוונית בתקופת התנאים (אברהם שפיר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 257
@@ -2075,7 +2075,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/257](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/257)
 
 
-המעין מט,א עוד על 'מחשבה טובה הקב"ה מצרפה' (נחום ברונזניק)
+המעין מט,א > עוד על 'מחשבה טובה הקב"ה מצרפה' (נחום ברונזניק)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 258
@@ -2083,7 +2083,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/258](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/258)
 
 
-חינוך והיסטוריה חינוך קטנים בתקופת התלמוד - מסורת ומציאות (ישעיהו גפני)
+חינוך והיסטוריה > חינוך קטנים בתקופת התלמוד - מסורת ומציאות (ישעיהו גפני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 259
@@ -2091,7 +2091,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/259](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/259)
 
 
-לשוננו כט דברי חכמים וחידותם (שרגא אברמסון)
+לשוננו כט > דברי חכמים וחידותם (שרגא אברמסון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 260
@@ -2099,7 +2099,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/260](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/260)
 
 
-לשוננו מג שתי תיבות מורכבות שלא הוכרו (משה בר-אשר)
+לשוננו מג > שתי תיבות מורכבות שלא הוכרו (משה בר-אשר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 261
@@ -2107,7 +2107,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/261](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/261)
 
 
-לשוננו מה שתי מלים מלשון חכמים (זאב פלק)
+לשוננו מה > שתי מלים מלשון חכמים (זאב פלק)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 262
@@ -2115,7 +2115,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/262](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/262)
 
 
-לשוננו סו הלשון הארמית של היצירה הארץ ישראלית בתלמוד הבבלי (א) (אליקים וייסברג)
+לשוננו סו > הלשון הארמית של היצירה הארץ ישראלית בתלמוד הבבלי (א) (אליקים וייסברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 263
@@ -2123,7 +2123,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/263](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/263)
 
 
-לשוננו סז מהדרין מן המהדרין (שמא יהודה פרידמן)
+לשוננו סז > מהדרין מן המהדרין (שמא יהודה פרידמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 264
@@ -2131,7 +2131,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/264](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/264)
 
 
-לשוננו סט לזיהוי שמותיהם של זני פירות בלשון חכמים (מרדכי א' כסלו, יונית תבק ואורית שמחוני)
+לשוננו סט > לזיהוי שמותיהם של זני פירות בלשון חכמים (מרדכי א' כסלו, יונית תבק ואורית שמחוני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 265
@@ -2139,7 +2139,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/265](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/265)
 
 
-לשוננו עב לקראת הוצאה חדשה של שרידי הירושלמי (בנימין אליצור)
+לשוננו עב > לקראת הוצאה חדשה של שרידי הירושלמי (בנימין אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 266
@@ -2147,7 +2147,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/266](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/266)
 
 
-מגילות י בע"ר ובע"י בעברית ובארמית (חנן אריאל ואליהו יודיצקי)
+מגילות י > בע"ר ובע"י בעברית ובארמית (חנן אריאל ואליהו יודיצקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 267
@@ -2155,7 +2155,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/267](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/267)
 
 
-מחקרי תלמוד ג כרך ב 'אתא ר' פלוני' (לייב מוסקוביץ)
+מחקרי תלמוד ג כרך ב > 'אתא ר' פלוני' (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 268
@@ -2163,7 +2163,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/268](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/268)
 
 
-מחקרי תלמוד ג כרך ב על הקיצור והשלמתו: פרק בעריכת התלמוד הבבלי (דוד רוזנטל)
+מחקרי תלמוד ג כרך ב > על הקיצור והשלמתו: פרק בעריכת התלמוד הבבלי (דוד רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 269
@@ -2171,7 +2171,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/269](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/269)
 
 
-מחקרים בלשון העברית ובספרות התלמודית ללקסיקון התלמודי (דניאל בויארין)
+מחקרים בלשון העברית ובספרות התלמודית > ללקסיקון התלמודי (דניאל בויארין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 270
@@ -2179,7 +2179,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/270](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/270)
 
 
-מלאכת מחשבת חטיבת סוגיות בירושלמי: מגמות עריכה ומשמעותן (מנחם כ"ץ)
+מלאכת מחשבת > חטיבת סוגיות בירושלמי: מגמות עריכה ומשמעותן (מנחם כ"ץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 271
@@ -2187,7 +2187,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/271](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/271)
 
 
-מעשה סיפור - מחקרים בסיפורת היהודית מה בין איסור צלמים לשעת מותם של חכמים? - לשאלת שיקולי העריכה של סוגיה בירושלמי (עפרה מאיר)
+מעשה סיפור - מחקרים בסיפורת היהודית > מה בין איסור צלמים לשעת מותם של חכמים? - לשאלת שיקולי העריכה של סוגיה בירושלמי (עפרה מאיר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 272
@@ -2195,7 +2195,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/272](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/272)
 
 
-מקור ראשון [כ"ד אלול תשע"ג] התנ"ך של התנאים (רפאל זר)
+מקור ראשון [כ"ד אלול תשע"ג] > התנ"ך של התנאים (רפאל זר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 273
@@ -2203,7 +2203,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/273](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/273)
 
 
-סידרא ח 'לישני אחריני' בירושלמי (לייב מוסקוביץ)
+סידרא ח > 'לישני אחריני' בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 274
@@ -2211,7 +2211,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/274](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/274)
 
 
-סיני סו 'עני מצוי ללוות' (דניאל שפרבר)
+סיני סו > 'עני מצוי ללוות' (דניאל שפרבר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 275
@@ -2219,7 +2219,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/275](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/275)
 
 
-סיני עט לעריכת התלמוד הירושלמי (יואל פלורסהיים)
+סיני עט > לעריכת התלמוד הירושלמי (יואל פלורסהיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 276
@@ -2227,7 +2227,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/276](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/276)
 
 
-ספר היובל לכבוד אלכסנדר מארכס משהו על מפרשים קדמונים לירושלמי (שאול ליברמן)
+ספר היובל לכבוד אלכסנדר מארכס > משהו על מפרשים קדמונים לירושלמי (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 277
@@ -2235,7 +2235,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/277](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/277)
 
 
-עטרה לחיים 'ויידא אמרה דא' (לייב מוסקוביץ)
+עטרה לחיים > 'ויידא אמרה דא' (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 278
@@ -2243,7 +2243,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/278](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/278)
 
 
-על אתר טו ביאור 'מגלגלין בטופח' על פי הרמב"ם (דרור פיקסלר)
+על אתר טו > ביאור 'מגלגלין בטופח' על פי הרמב"ם (דרור פיקסלר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 279
@@ -2251,7 +2251,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/279](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/279)
 
 
-ציון נד משיכת עורלה ותקנת הפריעה (ניסן רובין)
+ציון נד > משיכת עורלה ותקנת הפריעה (ניסן רובין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 280
@@ -2259,7 +2259,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/280](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/280)
 
 
-שנתון המשפט העברי ח יחס התלמוד הירושלמי והתלמוד הבבלי לסטיית שופט מן הדין (חנינה בן-מנחם)
+שנתון המשפט העברי ח > יחס התלמוד הירושלמי והתלמוד הבבלי לסטיית שופט מן הדין (חנינה בן-מנחם)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 281
@@ -2267,7 +2267,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/281](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/281)
 
 
-קתדרה 17 כך היה וכך יהיה - יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (שאול ליברמן)
+קתדרה 17 > כך היה וכך יהיה - יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 282
@@ -2275,7 +2275,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/282](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/282)
 
 
-קתדרה 92 מסורות ארץ ישראליות ודרכן לבבל (דוד רוזנטל)
+קתדרה 92 > מסורות ארץ ישראליות ודרכן לבבל (דוד רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 283
@@ -2283,7 +2283,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/283](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/283)
 
 
-תרביץ יב בקורת - שערי תורת ארץ ישראל (גדליהו אלון)
+תרביץ יב > בקורת - שערי תורת ארץ ישראל (גדליהו אלון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 284
@@ -2291,7 +2291,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/284](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/284)
 
 
-תרביץ כו לצורתם המקורית של מאמרי אמוראי ארץ ישראל הראשונים (צבי דור)
+תרביץ כו > לצורתם המקורית של מאמרי אמוראי ארץ ישראל הראשונים (צבי דור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 285
@@ -2299,7 +2299,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/285](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/285)
 
 
-תרביץ כז השפעות הלניסטיות בדייתיקי ומתנה (ראובן ירון)
+תרביץ כז > השפעות הלניסטיות בדייתיקי ומתנה (ראובן ירון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 286
@@ -2307,7 +2307,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/286](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/286)
 
 
-תרביץ כח הערות ל-'השפעות הלניסטיות בדייתיקי ומתנה' (שלום אלבק)
+תרביץ כח > הערות ל-'השפעות הלניסטיות בדייתיקי ומתנה' (שלום אלבק)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 287
@@ -2315,7 +2315,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/287](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/287)
 
 
-תרביץ מא כרם דורון (ירון דן)
+תרביץ מא > כרם דורון (ירון דן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 288
@@ -2323,7 +2323,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/288](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/288)
 
 
-תרביץ נ הגהות בירושלמי כתב יד ליידן על פי כתב יד רומי (עזרא ציון מלמד)
+תרביץ נ > הגהות בירושלמי כתב יד ליידן על פי כתב יד רומי (עזרא ציון מלמד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 289
@@ -2331,7 +2331,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/289](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/289)
 
 
-תרביץ ס סוגיות מוחלפות בירושלמי (לייב מוסקוביץ)
+תרביץ ס > סוגיות מוחלפות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 290
@@ -2339,7 +2339,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/290](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/290)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (לייב מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 291
@@ -2347,7 +2347,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/291](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/291)
 
 
-תרביץ ס 'בני התלמוד הפסיקו וקפצו להקשות בתוך הברייתא': בבלי כתובות עח ע"א-ע"ב (דוד רוזנטל)
+תרביץ ס > 'בני התלמוד הפסיקו וקפצו להקשות בתוך הברייתא': בבלי כתובות עח ע"א-ע"ב (דוד רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 292
@@ -2355,7 +2355,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/292](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/292)
 
 
-תרביץ סד לחקר הגופים הזרים האגדיים בירושלמי (לייב מוסקוביץ)
+תרביץ סד > לחקר הגופים הזרים האגדיים בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 293
@@ -2363,7 +2363,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/293](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/293)
 
 
-תרביץ סד 'ויאהב אומן' - קרובה קלירית לפורים בעיצוב מורחב (שולמית אליצור)
+תרביץ סד > 'ויאהב אומן' - קרובה קלירית לפורים בעיצוב מורחב (שולמית אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 294
@@ -2371,7 +2371,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/294](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/294)
 
 
-תרביץ סו כפלי גרסה בירושלמי (לייב מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 295
@@ -2379,7 +2379,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/295](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/295)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (שלמה נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 296
@@ -2387,7 +2387,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/296](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/296)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (משה עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 297
@@ -2395,7 +2395,7 @@ Roman Palestine 200-400: Money and Prices (דניאל שפרבר)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/297](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/297)
 
 
-HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצוואה בספרות חז"ל (אריה אדרעי)
+HUCA 69 > 'מצווה לקיים דברי המת': על תוקפה של הצוואה בספרות חז"ל (אריה אדרעי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 298
@@ -2435,7 +2435,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/302](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/s/Introduction/r/302)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah, Introduction 303
@@ -3262,7 +3262,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 ומציעים מסורת שמאשרת את הדבר שבא לפני כן: **אתא** – בא **רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי והרביעי) ואמר בשם **רבי שמואל בר נחמן** (אמורא ארץ ישראלי בדור השני והשלישי) שאמר **בשם רבי יונתן: שכופין את הבן לזון את האב** – רבי יעקב בר אחא מאשר את הדבר שאכן חזר בו רבי יונתן (כאן לא נזכר רבי ינאי (לא אמר בשם רבי ינאי), אלא שמנהגם היה לקצר לעיתים בשלשלת המוסרים. ורבי שמואל בר נחמן תפס את האחרון (ששמע ממנו את השמועה), ורבי יעקב בר אחא המסרן מסר בנאמנות מה ששמע ממנו ("אוצר לשונות ירושלמיים", עמוד 638, הערה 152). - הגרסה שלפנינו, עם שי"ן הזיקה לפני 'כופין', מקוימת על ידי כתב יד ליידן, כתב יד רומי והמקבילה, אולם נראה שצריך לומר 'כופין' (הלשון 'שכופין' הוא אשגרה מלהלן), שהרי ברגיל מוצעת אחרי 'אתא רבי פלוני' המסקנה השייכת לעניין ללא שי"ן הזיקה לפניה ("הטרמינולוגיה של הירושלמי", עמוד 99, הערה 511))**.**
 
 
-**אמר רבי יוסי בירבי בון** (מגדולי אמוראי ארץ ישראל בדור החמישי)**: הלואי הוון כל שמועתא ברירין** (צריך לומר כמו במקבילה בקטע גניזה: '**הוין** כל **שמועתי** **בר**(**ו**)[**י**]**רן**') **לי כהדא** – הלוואי היו כל השמועות שלי ברורות (ודאיות) לי כמו [השמועה] הזאת, **שכופין את הבן לזון את האב** ('הוון' - עבר לנסתרים; 'הוין' - עבר לנסתרות. 'ברירין' - לשון רבים; 'ברירן' - לשון רבות)**.**
+**אמר רבי יוסי בירבי בון** (מגדולי אמוראי ארץ ישראל בדור החמישי)**: הלואי הוון כל שמועתא ברירין** (צריך לומר כמו במקבילה בקטע גניזה: '**הוין** כל **שמועתי בר**(**ו**)[**י**]**רן**') **לי כהדא** – הלוואי היו כל השמועות שלי ברורות (ודאיות) לי כמו [השמועה] הזאת, **שכופין את הבן לזון את האב** ('הוון' - עבר לנסתרים; 'הוין' - עבר לנסתרות. 'ברירין' - לשון רבים; 'ברירן' - לשון רבות)**.**
 
 לסוגיה זו מקבילה בפסיקתא לעשרת הדיברות - פסיקתא רבתי פסקה כג.
 
@@ -5872,7 +5872,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 **משנה**
 **הכותב נכסיו** – שכיב מרע, **לעבדו** – הגוי, **- יצא** – העבד, **בן חורין** – לחירות, מפני שהעבד עצמו הוא בכלל כל הנכסים שנתן לו אדונו, וכיוון שהקנה לו את כל הנכסים, הקנה לו אף את עצמו**. שייר** – האדון לעצמו, **קרקע כל שהוא** – מנכסיו, שלא כתב לעבדו, **- לא יצא בן חורין** – הואיל ולא פירש את הקרקע ששייר, אנו אומרים שהתכוון לעבד עצמו, ששיר לעצמו את העבד, שהשווהו הכתוב לשדה אחוזה (ויקרא כה,מה-מו), וכיוון שלא קנה את עצמו, לא קנה גם את הנכסים, שכל מה שקנה העבד - קנה אדונו**.**
 
-**רבי שמעון** (בן יוחאי, תנא בדור הרביעי) **אומר: לעולם** – אפילו שייר האדון לעצמו קרקע כל שהוא, **הוא בן חורין** – מפני שהעבד הוא בכלל הנכסים שנתן לו אדונו**, עד שיאמר** – בנוסח שטר המתנה**:** "**הרי כל נכסיי נתונין לאיש פלוני עבדי חוץ מאחד מריבוא שבהן**" – שכיוון שלא פירש את החלק מהנכסים ששייר לעצמו, אנו אומרים ששייר לו את העבד, וכיוון שלא קנה את עצמו, לא קנה גם את הנכסים ('מריבוא' - בשני כתבי יד של המשנה: 'מרובו', ובכתב יד שלישי: 'מריבו' (=מריבוא). - תופעה ידועה היא בלשון חכמים שעיצור שׂפתי עשוי לדמוֹת אליו תנועות הסמוכות לו, היינו i, e, a עשויות להיהפך u או o בהשפעת בומ"ף. כך מתפרשת הצורה רוּבּוֹ רִבּוֹ ("שתי תיבות מורכבות שלא הוכרו", "לשוננו" מג, עמודים 188-189))**.**
+**רבי שמעון** (בן יוחאי, תנא בדור הרביעי) **אומר: לעולם** – אפילו שייר האדון לעצמו קרקע כל שהוא, **הוא בן חורין** – מפני שהעבד הוא בכלל הנכסים שנתן לו אדונו**, עד שיאמר** – בנוסח שטר המתנה**:** "**הרי כל נכסיי נתונין לאיש פלוני עבדי חוץ מאחד מריבוא שבהן**" – שכיוון שלא פירש את החלק מהנכסים ששייר לעצמו, אנו אומרים ששייר לו את העבד, וכיוון שלא קנה את עצמו, לא קנה גם את הנכסים ('מריבוא' - בשני כתבי יד של המשנה: 'מרובו', ובכתב יד שלישי: 'מריבו' (=מריבוא). - תופעה ידועה היא בלשון חכמים שעיצור שׂפתי עשוי לדמוֹת אליו תנועות הסמוכות לו, היינו i, e, a עשויות להיהפך u או o בהשפעת בומ"ף. כך מתפרשת הצורה רוּבּוֹ < רִבּוֹ ("שתי תיבות מורכבות שלא הוכרו", "לשוננו" מג, עמודים 188-189))**.**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Peah 3:8:2
@@ -7464,7 +7464,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/r/6:2:3](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/r/6:2:3)
 
 
-במשנה במקום אחר (פאה ז,א) שנינו: **כל זית** – עץ זית, **שיש לו שֵׁם** – שהוא מפורסם, **בשדה... ושכחו - אינו שכחה** – מפני שעתיד לזוכרו בסוף**. במה דברים אמורים** – שזית שיש לו שם אינו שכחה**? בשמו ובמעשיו ובמקומו** – שיש לו שם לוואי, או שהוא ידוע במעשיו (תוצרתו, יבולו) שהוא עושה, או שהוא מיוחד במקומו שהוא גדל בו**...** **במקומו -** ש**הוא עומד בצד הגת או בצד** ה**פירצה.**
+במשנה במקום אחר (פאה ז,א) שנינו: **כל זית** – עץ זית, **שיש לו שֵׁם** – שהוא מפורסם, **בשדה... ושכחו - אינו שכחה** – מפני שעתיד לזוכרו בסוף**. במה דברים אמורים** – שזית שיש לו שם אינו שכחה**? בשמו ובמעשיו ובמקומו** – שיש לו שם לוואי, או שהוא ידוע במעשיו (תוצרתו, יבולו) שהוא עושה, או שהוא מיוחד במקומו שהוא גדל בו**... במקומו -** ש**הוא עומד בצד הגת או בצד** ה**פירצה.**
 
 כאן התחלת מקבילה בירושלמי להלן ז,א.
 
@@ -7732,7 +7732,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 **שניים - לעניים, ושלושה - לבעל הבית**
 במשנה שנינו: "שני עמרים - שכחה, ושלשה - אינן שכחה".
 
-**רבי בון בר חייא** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: עשאן כמין גם** (שֵׁם האות היוונית ) – אם הניח בעל השדה שני עומרים זה בניצב לזה, כצורת האות היוונית גמא, ושכחם - אינם שכחה, משום דבר מסוים, שעתיד בעל השדה להיזכר בהם (כך נראה לפרש משפט סתום זה שאין ברור על מה הוא מוסב. - במסירה שלפנינו ובכתב יד רומי בא משפט זה בתחילת הלכה זו. מפרשי הירושלמי חלוקים במקומו של משפט זה, יש מהם שמסבירים שמשפט זה שייך להלכה זו, ויש מהם שמסבירים שמשפט זה שייך להלכה הקודמת. ב"תוספתא כפשוטה", זרעים א, עמוד 165, הערה 40, כתב, שמשפט זה מוסב על הברייתא שבסוף ההלכה הקודמת. על פי זה העבירו מתקיני התלמוד הירושלמי במהדורת האקדמיה ללשון העברית את המשפט הזה מתחילת הלכה זו אל סוף ההלכה הקודמת. ברם לנו אין הדבר נראה)**.**
+**רבי בון בר חייא** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: עשאן כמין גם** (שֵׁם האות היוונית <>) – אם הניח בעל השדה שני עומרים זה בניצב לזה, כצורת האות היוונית גמא, ושכחם - אינם שכחה, משום דבר מסוים, שעתיד בעל השדה להיזכר בהם (כך נראה לפרש משפט סתום זה שאין ברור על מה הוא מוסב. - במסירה שלפנינו ובכתב יד רומי בא משפט זה בתחילת הלכה זו. מפרשי הירושלמי חלוקים במקומו של משפט זה, יש מהם שמסבירים שמשפט זה שייך להלכה זו, ויש מהם שמסבירים שמשפט זה שייך להלכה הקודמת. ב"תוספתא כפשוטה", זרעים א, עמוד 165, הערה 40, כתב, שמשפט זה מוסב על הברייתא שבסוף ההלכה הקודמת. על פי זה העבירו מתקיני התלמוד הירושלמי במהדורת האקדמיה ללשון העברית את המשפט הזה מתחילת הלכה זו אל סוף ההלכה הקודמת. ברם לנו אין הדבר נראה)**.**
 • • •
 
 
@@ -8232,7 +8232,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 **אמר רבי יוסי** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**: לא חִיֵּיב אדם** – חכם מן התנאים, **שכחה לז**י**תים** – שאין לכך מקור מפורש, **אלא רבי עקיבה** (תנא בדור השלישי, מגדולי התנאים) – רק הוא חייב שכחה לזיתים**, דו דרש** – שהוא דורש (את הכתובים בעניין מתנות עניים): **"**כִּי תַחְבֹּט זֵיתְךָ, לֹא תְפַאֵר **אַחֲרֶיךָ"** (דברים כד,כ), **"**כִּי תִבְצֹר כַּרְמְךָ לֹא תְעוֹלֵל **אַחֲרֶיךָ"** (דברים כד,כא) – לאחר שמסקת את הזיתים ובצרת את הכרם, לא תשוב אחריך לקחת את מה שנשאר ונשכח. מכאן שמצוות השכחה חלה על הזיתים ועל הכרם. הרי שיש שכחה בזיתים רק לפי רבי עקיבה שדרש כך את הכתובים, אבל התנאים האחרים לא דרשו כך את הכתובים (לפי התנאים האחרים, שני הכתובים מדברים במצוות פאה)**.**
 
 
-ומציעים קושיה כדי לפרוך דעה שהובאה לפני כן: **מעתה** – אם כן (אם הדברים שלפני כן נכונים, שיש שכחה לזיתים רק לפי רבי עקיבה שהוא דורש "אחריך", מתעורר קושי כמוצע בהמשך)**, אין שכחה לז**י**תים** **כרבי יוסי** – לפי רבי יוסי (התנא) אין להם שכחה כלל**, דלא דרש** – שלא דורש **"אחריך"!** – הרי שיש לפרוך את דעת רבי שמעון בן יקים שאומר שלפי רבי יוסי (התנא) יש שכחה לזיתים עכשיו! (אין מתרצים קושיה זו)
+ומציעים קושיה כדי לפרוך דעה שהובאה לפני כן: **מעתה** – אם כן (אם הדברים שלפני כן נכונים, שיש שכחה לזיתים רק לפי רבי עקיבה שהוא דורש "אחריך", מתעורר קושי כמוצע בהמשך)**, אין שכחה לז**י**תים כרבי יוסי** – לפי רבי יוסי (התנא) אין להם שכחה כלל**, דלא דרש** – שלא דורש **"אחריך"!** – הרי שיש לפרוך את דעת רבי שמעון בן יקים שאומר שלפי רבי יוסי (התנא) יש שכחה לזיתים עכשיו! (אין מתרצים קושיה זו)
 
 
 ומציעים קושיה כדי לפרוך דעה אחרת שהובאה לפני כן: **התיבון:** – השיבו (הקשו): **הרי עומר שכחה! הרי לא כתוב 'אחריך'!** – הרי במקרה של עומר יש לו שכחה, והרי בעומר לא כתוב 'אחריך', שכן בעניין שכחה כתוב: "כִּי תִקְצֹר קְצִירְךָ בְשָׂדֶךָ וְשָׁכַחְתָּ עֹמֶר בַּשָּׂדֶה, לֹא תָשׁוּב לְקַחְתּוֹ"! ואם כן, אין לדרוש "אחריך" לעניין שכחה בזיתים ובכרם. הרי שיש לפרוך את דעת רבי יוסי שאומר שרבי עקיבה דורש "אחריך" לעניין שכחה בזיתים ובכרם!
@@ -8472,7 +8472,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/r/7:3:7](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Peah/r/7:3:7)
 
 
-מציעים מעשה המתקשר לאמור לפני כן: **דלמא:** – מעשה: (כאן המונח 'דלמא' אינו מוסב על השלב הקודם בסוגיה אלא מתייחס למה שמופיע בשלב שלפני פניו: "מעשה ששקלו עוללות שבע ליטריות בציפורי" ("הטרמינולוגיה של הירושלמי", עמוד 138, הערה 116)) **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) **ורבי יוסי בן חנינא** (אמורא ארץ ישראלי בדור השני) **ורבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני) **עברו**ן – עברו **על כרם דורון** (כרם דורון הוא אחוזה, או מטע כחלק מאחוזה, שהוענקה כנראה על ידי השלטון הרומי למישהו שזהותו אינה ידועה לנו ("כרם דורון", "תרביץ" מא, עמוד 342))**. אפיק לון אריסא חדא פרסיקא** – הוציא להם האריס (שמעבד את הכרם) אפרסק אחד**. אכלון אינון וחמריהון ואייתרון** – אכלו (מהאפרסק) הם (החכמים) וחמריהם (הנוהגים בחמורים) והותירו**, ושערונה כהדין לפיסא דכפר חנניה** – ושיערו אותו (את גודלו של האפרסק שהיה גדול מאוד) כאלפס (סיר, קדירה) הזה של כפר חנניה (יישוב בגליל התחתון וסמוך לגליל העליון, שהיה מקום מפורסם בכלי החרס שייצרו בו), **מחזיק** (מכיל) **סאה של עדשים. בתר יומין עברון תמן** – לאחר ימים (כעבור כמה ימים) עברו שם (החכמים שוב)**. אפיק לון תרי** (צריך לומר כמו בכתב יד רומי: 'תר**ת**י', שכן 'פרסיקא' הוא שם ממין נקבה) **תלת לגוא ידיה** – הוציא להם (האריס) שניים שלושה (אפרסקים) בתוך ידו (שהיו קטנים והאריס החזיק את כולם בידו.- בכתב יד רומי: 'תרתי תלת נזירה'. - ביסודו של כתב יד רומי עמד נוסח דומה לזה שבכתב יד ליידן: 'גו ידה', אלא שהתיבות נדבקו וכמעט כל אות בהן נשתבשה: גנ, וז, דר, וכך נוצרה המילה 'נזירה' ("תלמוד ירושלמי במהדורת האקדמיה ללשון העברית", "תרביץ" עא, עמוד 579))**. אמרו**ן **ליה:** – אמרו לו (החכמים לאריס): **מן ההוא אילנא אנן בעיי** – מאותו האילן (שנתת לנו אפרסק בפעם הראשונה) אנחנו רוצים (לאכול)**. אמר לון:** – אמר להם (האריס לחכמים): **מיניה אינון** – ממנו (מאותו האילן) הם (האפרסקים האלה)**. וקרון עלוי:** – וקראו (החכמים) עליו (על העץ את הפסוק): **"אֶרֶץ פְּרִי לִמְלֵחָה מֵרָעַת יֹשְׁבֵי בָהּ"** (תהילים קז,לד) – ביכולתו של ה' להפוך ארץ עושה פירות לארץ מכוסה מלח ושוממה בגלל חטאות יושביה. ואף כאן נתקלקל העץ בגלל חטאי האנשים**.**
+מציעים מעשה המתקשר לאמור לפני כן: **דלמא:** – מעשה: (כאן המונח 'דלמא' אינו מוסב על השלב הקודם בסוגיה אלא מתייחס למה שמופיע בשלב שלפני פניו: "מעשה ששקלו עוללות שבע ליטריות בציפורי" ("הטרמינולוגיה של הירושלמי", עמוד 138, הערה 116)) **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) **ורבי יוסי בן חנינא** (אמורא ארץ ישראלי בדור השני) **ורבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני) **עברו**ן – עברו **על כרם דורון** (כרם דורון הוא אחוזה, או מטע כחלק מאחוזה, שהוענקה כנראה על ידי השלטון הרומי למישהו שזהותו אינה ידועה לנו ("כרם דורון", "תרביץ" מא, עמוד 342))**. אפיק לון אריסא חדא פרסיקא** – הוציא להם האריס (שמעבד את הכרם) אפרסק אחד**. אכלון אינון וחמריהון ואייתרון** – אכלו (מהאפרסק) הם (החכמים) וחמריהם (הנוהגים בחמורים) והותירו**, ושערונה כהדין לפיסא דכפר חנניה** – ושיערו אותו (את גודלו של האפרסק שהיה גדול מאוד) כאלפס (סיר, קדירה) הזה של כפר חנניה (יישוב בגליל התחתון וסמוך לגליל העליון, שהיה מקום מפורסם בכלי החרס שייצרו בו), **מחזיק** (מכיל) **סאה של עדשים. בתר יומין עברון תמן** – לאחר ימים (כעבור כמה ימים) עברו שם (החכמים שוב)**. אפיק לון תרי** (צריך לומר כמו בכתב יד רומי: 'תר**ת**י', שכן 'פרסיקא' הוא שם ממין נקבה) **תלת לגוא ידיה** – הוציא להם (האריס) שניים שלושה (אפרסקים) בתוך ידו (שהיו קטנים והאריס החזיק את כולם בידו.- בכתב יד רומי: 'תרתי תלת נזירה'. - ביסודו של כתב יד רומי עמד נוסח דומה לזה שבכתב יד ליידן: 'גו ידה', אלא שהתיבות נדבקו וכמעט כל אות בהן נשתבשה: ג>נ, ו>ז, ד>ר, וכך נוצרה המילה 'נזירה' ("תלמוד ירושלמי במהדורת האקדמיה ללשון העברית", "תרביץ" עא, עמוד 579))**. אמרו**ן **ליה:** – אמרו לו (החכמים לאריס): **מן ההוא אילנא אנן בעיי** – מאותו האילן (שנתת לנו אפרסק בפעם הראשונה) אנחנו רוצים (לאכול)**. אמר לון:** – אמר להם (האריס לחכמים): **מיניה אינון** – ממנו (מאותו האילן) הם (האפרסקים האלה)**. וקרון עלוי:** – וקראו (החכמים) עליו (על העץ את הפסוק): **"אֶרֶץ פְּרִי לִמְלֵחָה מֵרָעַת יֹשְׁבֵי בָהּ"** (תהילים קז,לד) – ביכולתו של ה' להפוך ארץ עושה פירות לארץ מכוסה מלח ושוממה בגלל חטאות יושביה. ואף כאן נתקלקל העץ בגלל חטאי האנשים**.**
 
 ב**בבלי כתובות** קיב,א אמרו (תרגום): רבי חלבו ורבי עוירא ורבי יוסי בר חנינא נזדמנו למקום אחד (בארץ ישראל), הביאו לפניהם אפרסק שהיה כאילפס כפר הינו. - ואילפס כפר הינו כמה היה? חמש סאים. - אכלו שליש והפקירו שליש ונתנו לפני בהמתם שליש. לשנה נזדמן רבי אלעזר לשם והביאו לפניו (אפרסק), נטלו בידו (שנמצא קטן) ואמר: "ארץ פרי למלחה מרעת יושבי בה" (תהילים קז,לד).
 
@@ -8735,7 +8735,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 
 ומקשים: **ויהא חייב בביעור!** – כיוון שנטע רבעי הוא כביכורים, יהא נטע רבעי חייב בביעור, שכן ביכורים חייבים בביעור (משנה ביכורים ב,ב)!
 
-ומתרצים את הקושיה: **בגין דרבי שמעון** – בשביל [דעתו] של רבי שמעון, (צריך להוסיף כמו לעיל ובמקבילה: '**דרבי שמעון**') **פוטר בביעור** (צריך לומר: '**מן** **ה**ביעור') – לדעתו ביכורים פטורים מן הביעור (משנה ביכורים ב,ב), ובית שמי סוברים בזה כרבי שמעון, ולכן כרם רבעי אין לו ביעור**.**
+ומתרצים את הקושיה: **בגין דרבי שמעון** – בשביל [דעתו] של רבי שמעון, (צריך להוסיף כמו לעיל ובמקבילה: '**דרבי שמעון**') **פוטר בביעור** (צריך לומר: '**מן ה**ביעור') – לדעתו ביכורים פטורים מן הביעור (משנה ביכורים ב,ב), ובית שמי סוברים בזה כרבי שמעון, ולכן כרם רבעי אין לו ביעור**.**
 
 ומקשים: **וי**י**פדה במחובר לקרקע!** – כיוון שלא למדו נטע רבעי ממעשר שני, יהא נטע רבעי נפדה אף בעודו מחובר לקרקע! (בתוספתא מעשר שני ה,יט שנו: "הכול (בית שמי ובית הלל) מודים שאין פודים (כרם רבעי) במחובר לקרקע". - אין מתרצים קושיה זו)
 
@@ -8854,7 +8854,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 
 **אמר ליה:** – אמר לו (רבי זעירא לרבי ירמיה): **כיי דאמר** – כמו [המימרה] ההיא שאומר **רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון) – המימרה של רבי יהושע בן לוי פושטת את השאלה**, דאמר רבי אבין** (צריך לומר: '**רב** אבין' - רבין, אמורא בדור השלישי והרביעי) **בשם רבי יהושע בן לוי: לא סוף דבר הלכה זו** – לא הלכה זו בלבד צא וראה היאך הציבור נוהג ונהוג כמו שהציבור נוהג (הכוונה למעשה הלכתי שבא לפני רבי יהושע בן לוי בירושלמי יבמות ז,ג, ושם הוא מקורה של מימרה זו)**, אלא כל הלכה שהיא רופפת** (רפה, חלושה. בכתב יד רומי: 'רופסת' - חלושה) **בבית דין** – שאין בית דין יודעים איך לפסוק את ההלכה למעשה, **ואין את** (אתה) **יודע מה טיבה** (נראה שאין לגרוס מילים אלו)**, צא וראה מה** (בכתב יד רומי ובמקבילה: 'היאך') **הציבור נוהג** – יש לבחון כיצד הציבור עושה בפועל, **ונהוג** – יש על הדיין לפסוק כמו שהציבור נוהג, שמנהגו של הציבור מגלה על ההלכה למעשה, ומכיוון שנתגלתה ההלכה למעשה, שוב אין היא רופפת עוד (עד כאן המימרה של רבי יהושע בן לוי)**. ואנן חמיי ציבורא דלא מפרשין** – ואנחנו רואים את הציבור שלא מפרישים (מעשרות מנטע רבעי, וכיוון שאין אנו יודעים איך לנהוג בעניין חובת מעשרות בנטע רבעי, יש לפסוק כמו שהציבור נוהג)**.**
 
-המשפט "כל הלכה שהיא רופפת..." מובא על ידי ראשונים רבים. הנוסח אצל רובם הוא "רופפת בידך". רק ב"אור זרוע", ב"מחזור ויטרי", ב"ספר הנייר" וב"ספר המנהיג" הנוסח הוא "רופפת בבית דין" כמו שהוא לפנינו בירושלמי כאן ובמקבילה במעשר שני וביבמות ז,ג. יש ראשונים שלא גרסו את המילים "ואין את יודע מה טיבה", וראשונים שכן גרסו מילים אלו הם בעיקר אלה שגרסו "רופפת בידך". אפשר שהנוסח "רופפת בידך" וכן המילים "ואין את יודע מה טיבה" הם אשגרה בטעות מהמשפט הדומה בירושלמי פאה ב,ו וחגיגה א,ח: "אם באת הלכה תחת ידיך ואין את יודע מה טיבה (מה מקורה וטעמה של הלכה זו), אל תפליגנה לדבר אחר". אם כן, יש לגרוס כאן: "**כל הלכה שהיא רופפת בבית דין, צא וראה מה הציבור נוהג ונהוג**". החילוף "בבית דין" - "בידך" נוצר כך: בבית דין בבי'"ד בידך.
+המשפט "כל הלכה שהיא רופפת..." מובא על ידי ראשונים רבים. הנוסח אצל רובם הוא "רופפת בידך". רק ב"אור זרוע", ב"מחזור ויטרי", ב"ספר הנייר" וב"ספר המנהיג" הנוסח הוא "רופפת בבית דין" כמו שהוא לפנינו בירושלמי כאן ובמקבילה במעשר שני וביבמות ז,ג. יש ראשונים שלא גרסו את המילים "ואין את יודע מה טיבה", וראשונים שכן גרסו מילים אלו הם בעיקר אלה שגרסו "רופפת בידך". אפשר שהנוסח "רופפת בידך" וכן המילים "ואין את יודע מה טיבה" הם אשגרה בטעות מהמשפט הדומה בירושלמי פאה ב,ו וחגיגה א,ח: "אם באת הלכה תחת ידיך ואין את יודע מה טיבה (מה מקורה וטעמה של הלכה זו), אל תפליגנה לדבר אחר". אם כן, יש לגרוס כאן: "**כל הלכה שהיא רופפת בבית דין, צא וראה מה הציבור נוהג ונהוג**". החילוף "בבית דין" - "בידך" נוצר כך: בבית דין > בבי'"ד > בידך.
 
 
 **אמר רבי מנא** (השני, מגדולי אמוראי ארץ ישראל בדור החמישי)**: אִילּוּ נאמר כבית שמי** – אילו במחלוקת בית שמי ובית הלל בעניין כרם רבעי היתה נאמרה הלכה כדברי בית שמי, היה ניתן לפשוט ממנהג הציבור שנטע רבעי פטור ממעשרות, כמו שפשט רבי זעירא את השאלה בדבר זה**. ויש ציבור כבית שמי?!** (בתמיהה) – כלום יש ציבור שנוהג כבית שמי ולא כבית הלל?! ואם כן, כיצד ניתן לפשוט את השאלה ממנהג הציבור? (בית שמי אומרים שדין פרט ועוללות נוהג בכרם רבעי כמו בשאר כל כרם, שנטע רבעי ממון בעלים הוא, ובית הלל אומרים שדין פרט ועוללות אינו נוהג בכרם רבעי, שממון גבוה הוא ולא ממון בעלים, ולכן אין לעניים חלק בו. הציבור שלא מפרישים מעשרות מנטע רבעי נוהגים כבית הלל, שהלכה כדברי בית הלל, ולכן אין לפשוט ממנהג הציבור את השאלה בעניין חובת מעשרות בנטע רבעי שנשאלה לדעת בית שמי. - רבי מנא דוחה את דברי רבי זעירא).
@@ -9362,7 +9362,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 
 ומציעים ברייתא: **תני:** – שונה [התנא]: **מערבין בשמן מזון שתי סעודות** – בשיעור שנצרך ממנו לאכול בו מאכלים שאוכלים בשתי סעודות**.**
 
-**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור השלישי והרביעי) אמר **בשם רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**:** מערבים בחומץ - **כדי לטבול בירק** (צריך לומר כמו במקבילה: '**לטבל** **ירק**') **הנאגד** (במקבילה נוסף 'מזון') **שתי סעודות** – בשיעור שנצרך ממנו לטבל בו ירק שאוכלים בשתי סעודות. כך כוונת הברייתא לעיל לגבי עירוב בחומץ (בספרות חז"ל מצאנו ירקות שונים שנהגו לאוגדם ולמוכרם באגודות)**.**
+**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור השלישי והרביעי) אמר **בשם רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**:** מערבים בחומץ - **כדי לטבול בירק** (צריך לומר כמו במקבילה: '**לטבל ירק**') **הנאגד** (במקבילה נוסף 'מזון') **שתי סעודות** – בשיעור שנצרך ממנו לטבל בו ירק שאוכלים בשתי סעודות. כך כוונת הברייתא לעיל לגבי עירוב בחומץ (בספרות חז"ל מצאנו ירקות שונים שנהגו לאוגדם ולמוכרם באגודות)**.**
 
 ב**תוספתא עירובין** ו,ג שנו: היין - כדי לשתות בו מזון שתי סעודות, והשמן - כדי לוכל בו מזון שתי סעודות, והחומץ - כדי לטבל בו מזון שתי סעודות.
 
@@ -9604,7 +9604,7 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 מציעים מחלוקת אמוראים: **רבי בא בר זבדא** (אמורא ארץ ישראלי בדור השני והשלישי) **אמר: איתפלגון** – נחלקו **רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים) **ורבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**. חד אמר:** – [חכם] אחד אומר: **מדקדקין** (מקפידים) **בכסות** (בגד, לבוש) **ואין מדקדקין בחיי נפשות** (הצרכים הגופניים ההכרחיים לאדם לשמירה על חייו) – כשעני מבקש נדבת בגד מקופת הציבור, גבאי הצדקה מקפידים לבדוק אותו האם הוא נצרך לכך ואינו רמאי, אבל עני המבקש אוכל נותנים לו מיד ואין מקפידים לבדוק אותו, כי יש סכנה להשהות הספקת אוכל**. וחרנה אמר:** – ו[החכם] האחר אומר: **אף בכסות אין מדקדקין, מפני בריתו של אברהם אבינו** – כדי שלא יתגלה סימן ברית המילה של העני המהלך עירום, שיש בכך ביזיון גדול; או שאין כבודו של בן ברית (יהודי המקיים את ברית המילה) ללבוש בגדים קרועים אפילו זמן קצר ביותר (**פירוש אחר:** בבבלי כתובות ח,ב סיפרו, שמתורגמנו של רבי שמעון בן לקיש אמר ברכות אבלים בבית האבל, ובברכה כנגד מנחמי אבלים אמר: "אחינו גומלי חסדים בני גומלי חסדים, המחזיקים בבריתו של אברהם אבינו, אחינו, בעל הגמול ישלם לכם גמולכם, ברוך אתה ה' משלם הגמול". הרי שהגומלים חסדים נחשבים מחזיקים בבריתו של אברהם אבינו שהיה גומל חסדים ומאכיל ומלביש לעניים, ויש לכך סמך בכתוב על אברהם: "כִּי יְדַעְתִּיו לְמַעַן אֲשֶׁר יְצַוֶּה אֶת בָּנָיו וְאֶת בֵּיתוֹ אַחֲרָיו וְשָׁמְרוּ דֶּרֶךְ ה' לַעֲשׂוֹת צְדָקָה וּמִשְׁפָּט" (בראשית יח,יט). לפי זה, "מפני בריתו של אברהם אבינו" פירושו, שמפני גמילות חסדים שעשה אברהם וציווה את בניו לעשות אותה, אין מדקדקים אף בכסות)**.**
 
 
-ומציעים מקור תנאי החולק על דברי חכם שהובאו לפני כן: **מתניתא פליגא על מאן דאמר:** – המשנה (המקור התנאי) חלוקה על מי שאומר: **אף בכסות אין מדקדקין!** (המקור התנאי שממנו מקשים חסר כאן, אך מסתבר שהמקור נשמט מחמת טעות סופרים ("הטרמינולוגיה של הירושלמי", עמוד 476, הערה 716). - בנוסח רש"ס נוסף 'דתני...'. לפי רש"ס הכוונה היא לברייתא המובאת בבבלי שנאמר בה במפורש שבכסות מדקדקים. - ונראה שהברייתא שנשמטה כאן היא הברייתא המובאת בטעות להלן, וכך צריך להוסיף כאן: **[דתני:** – ששונה [התנא]: **אין פוחתין לעני העובר ממקום למקום מכיכר בפונדיון, מארבע סאין בסלע. לן - נותנין לו פרנסת לינה, שמן וקטנית. שבת - נותנין לו מזון שלוש סעודות, שמן וקטנית דג וירק.** **במה דברים אמורים** – שגבאי הצדקה נותנים מזונות לעני המבקש ואין מדקדקים בהם לבדוק אותו**? בזמן שאין מכירין אותו** – את העני. אבל אין נותנים כסות לעני המבקש אלא אם מדקדקים בה לבדוק אותו**, אבל בזמן שמכירין אותו** – את העני, **- אף מכסין אותו** – נותנים לעני גם כסות ואין מדקדקים בה**]** – לפי הברייתא הזו, החובה לספק מזון היא כלפי כל העניים, ואילו לבוש ניתן
+ומציעים מקור תנאי החולק על דברי חכם שהובאו לפני כן: **מתניתא פליגא על מאן דאמר:** – המשנה (המקור התנאי) חלוקה על מי שאומר: **אף בכסות אין מדקדקין!** (המקור התנאי שממנו מקשים חסר כאן, אך מסתבר שהמקור נשמט מחמת טעות סופרים ("הטרמינולוגיה של הירושלמי", עמוד 476, הערה 716). - בנוסח רש"ס נוסף 'דתני...'. לפי רש"ס הכוונה היא לברייתא המובאת בבבלי שנאמר בה במפורש שבכסות מדקדקים. - ונראה שהברייתא שנשמטה כאן היא הברייתא המובאת בטעות להלן, וכך צריך להוסיף כאן: **[דתני:** – ששונה [התנא]: **אין פוחתין לעני העובר ממקום למקום מכיכר בפונדיון, מארבע סאין בסלע. לן - נותנין לו פרנסת לינה, שמן וקטנית. שבת - נותנין לו מזון שלוש סעודות, שמן וקטנית דג וירק. במה דברים אמורים** – שגבאי הצדקה נותנים מזונות לעני המבקש ואין מדקדקים בהם לבדוק אותו**? בזמן שאין מכירין אותו** – את העני. אבל אין נותנים כסות לעני המבקש אלא אם מדקדקים בה לבדוק אותו**, אבל בזמן שמכירין אותו** – את העני, **- אף מכסין אותו** – נותנים לעני גם כסות ואין מדקדקים בה**]** – לפי הברייתא הזו, החובה לספק מזון היא כלפי כל העניים, ואילו לבוש ניתן
 
 רק לעניים מוכרים, שכשמספקים לבוש יש צורך בבדיקה ואין נותנים לכל אחד. הרי שבכסות יש צורך בבדיקה, והדברים קשים על האמורא שטוען שאין לבדוק. - הברייתא הזו שנויה בתוספתא. חלקה הראשון של הברייתא שהוספנו מן התוספתא הוא פסקה מן המשנה כאן, והברייתא הוסיפה בו על המשנה כמה מילים. - הגר"א הגיה כמו שהיגהנו).
 
@@ -9923,8 +9923,8 @@ HUCA 69 'מצווה לקיים דברי המת': על תוקפה של הצווא
 
 ב**בבלי בבא בתרא** ט,ב אמרו: אמר רבי אלעזר: גדול העושה צדקה בסתר יותר ממשה רבנו, שהרי במשה רבנו כתוב: "כי יגורתי מפני האף והחמה" (דברים ט,יט), ואילו בעושה צדקה בסתר כתוב: "מתן (צדקה) בסתר יכפה אף, ושוחד (צדקה) בחיק (בחשאי) [יכפה] חמה עזה" (משלי כא,יד).
 
-ב**מדרש משלי** כא,יד נאמר: "מתן בסתר יכפה אף" - אמר רבי יוחנן: כל מי שנותן צדקה בסתר, הקב"ה יכפה מלאך המוות שנקרא "אף" ממנו ומאנשי ביתו.**
-מצוה - צדקה**
+ב**מדרש משלי** כא,יד נאמר: "מתן בסתר יכפה אף" - אמר רבי יוחנן: כל מי שנותן צדקה בסתר, הקב"ה יכפה מלאך המוות שנקרא "אף" ממנו ומאנשי ביתו.
+**מצוה - צדקה**
 בירושלמי ובמדרשי האגדה המילה "מצווה" (וכן "מצוותה" ו"מצוון" בארמית) משמשת במובן 'צדקה'. מובן זה ל"מצווה" גם ביוונית. המילה "מצווה" באה עם השורש "עשה" בעברית ו"עבד" בארמית במובן 'נתן צדקה' ועם השורש "פלג" בארמית במובן 'חילק צדקה'.
 
 
@@ -14471,7 +14471,7 @@ Version (He): Machon HaYerushalmi, Rabbi Yehoshua Buch, 2025 (Segments: 361, Lic
 
 
 **תלמוד**
-**<b>הליכתו של הכוהן הגדול בהיכל וההקטרה בקודש הקודשים**
+**הליכתו של הכוהן הגדול בהיכל וההקטרה בקודש הקודשים**
 במשנה שנינו: "מהלך בהיכל, עד שהוא מגיע לבין שני הפרכות".
 מציעים ברייתא: **תני:** – שונה [התנא]: **מן המנורה ולדרום היה נכנס** – הכוהן הגדול היה מהלך בהיכל מן המזרח למערב ועובר בין המנורה ובין הכותל הדרומי של ההיכל, כדי להגיע אל הכניסה לקודש הקודשים, שרבי מאיר סובר שהיו שתי פרוכות בין ההיכל ובין קודש הקודשים, והפרוכת החיצונה היה בה פתח בקצה שבצד דרום**; דברי רבי מאיר** (גדול התנאים בדור הרביעי)**. רבי יוסי** (בר חלפתא, תנא בדור הרביעי) **אומר: מן השולחן ולצפון היה נכנס** – הכוהן הגדול היה מהלך בהיכל מן המזרח למערב ועובר בין השולחן ובין הכותל הצפוני של ההיכל, כדי להגיע אל הכניסה לקודש הקודשים, שרבי יוסי סובר שלא היתה אלא פרוכת אחת בין ההיכל ובין קודש הקודשים (משנתנו), והיה בה פתח בקצה שבצד צפון לשיטת רבי יוסי (לפי הבבלי יומא נא,ב; נט,א)**.**
 

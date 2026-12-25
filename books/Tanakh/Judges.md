@@ -93,7 +93,7 @@ Adonibezek fled, but they pursued him. They seized him, and amputated his thumbs
 [https://torahapp.org/share/book/Judges/r/1:7](https://torahapp.org/share/book/Judges/r/1:7)
 
 
-וַיֹּ֣אמֶר אֲדֹֽנִי־בֶ֗זֶק שִׁבְעִ֣ים׀מְלָכִ֡ים בְּֽהֹנוֹת֩ יְדֵיהֶ֨ם וְרַגְלֵיהֶ֜ם מְקֻצָּצִ֗ים הָי֤וּ מְלַקְּטִים֙ תַּ֣חַת שֻׁלְחָנִ֔י כַּאֲשֶׁ֣ר עָשִׂ֔יתִי כֵּ֥ן שִׁלַּם־לִ֖י אֱלֹהִ֑ים וַיְבִיאֻ֥הוּ יְרֽוּשָׁלַ֖͏ִם וַיָּ֥מׇת שָֽׁם׃{פ}
+וַיֹּ֣אמֶר אֲדֹֽנִי־בֶ֗זֶק שִׁבְעִ֣ים ׀ מְלָכִ֡ים בְּֽהֹנוֹת֩ יְדֵיהֶ֨ם וְרַגְלֵיהֶ֜ם מְקֻצָּצִ֗ים הָי֤וּ מְלַקְּטִים֙ תַּ֣חַת שֻׁלְחָנִ֔י כַּאֲשֶׁ֣ר עָשִׂ֔יתִי כֵּ֥ן שִׁלַּם־לִ֖י אֱלֹהִ֑ים וַיְבִיאֻ֥הוּ יְרֽוּשָׁלַ֖͏ִם וַיָּ֥מׇת שָֽׁם׃ {פ}
 
 
 Adonibezek said, "Seventy kings with amputated thumbs and big toes were scavengers under my table. God has punished me according to my actions." They brought him to Yerushalayim, where he died.
@@ -181,7 +181,7 @@ When she came to him [to Osniel] she cajoled him into requesting a field from he
 [https://torahapp.org/share/book/Judges/r/1:15](https://torahapp.org/share/book/Judges/r/1:15)
 
 
-וַתֹּ֨אמֶר ל֜וֹ הָֽבָה־לִּ֣י בְרָכָ֗ה כִּ֣י אֶ֤רֶץ הַנֶּ֙גֶב֙ נְתַתָּ֔נִי וְנָתַתָּ֥ה לִ֖י גֻּלֹּ֣ת מָ֑יִם וַיִּתֶּן־לָ֣הּ כָּלֵ֗ב אֵ֚ת גֻּלֹּ֣ת עִלִּ֔ית וְאֵ֖ת גֻּלֹּ֥ת תַּחְתִּֽית׃{פ}
+וַתֹּ֨אמֶר ל֜וֹ הָֽבָה־לִּ֣י בְרָכָ֗ה כִּ֣י אֶ֤רֶץ הַנֶּ֙גֶב֙ נְתַתָּ֔נִי וְנָתַתָּ֥ה לִ֖י גֻּלֹּ֣ת מָ֑יִם וַיִּתֶּן־לָ֣הּ כָּלֵ֗ב אֵ֚ת גֻּלֹּ֣ת עִלִּ֔ית וְאֵ֖ת גֻּלֹּ֥ת תַּחְתִּֽית׃ {פ}
 
 
 She said to him, "Give me a blessing—for it is arid land that you gave me. Give me streams of water." Caleiv gave her the highland streams and the lowland streams.
@@ -247,7 +247,7 @@ They presented Caleiv with Chevron, as Moshe had declared. He ousted, from there
 [https://torahapp.org/share/book/Judges/r/1:21](https://torahapp.org/share/book/Judges/r/1:21)
 
 
-וְאֶת־הַיְבוּסִי֙ יֹשֵׁ֣ב יְרוּשָׁלַ֔͏ִם לֹ֥א הוֹרִ֖ישׁוּ בְּנֵ֣י בִנְיָמִ֑ן וַיֵּ֨שֶׁב הַיְבוּסִ֜י אֶת־בְּנֵ֤י בִנְיָמִן֙ בִּיר֣וּשָׁלַ֔͏ִם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וְאֶת־הַיְבוּסִי֙ יֹשֵׁ֣ב יְרוּשָׁלַ֔͏ִם לֹ֥א הוֹרִ֖ישׁוּ בְּנֵ֣י בִנְיָמִ֑ן וַיֵּ֨שֶׁב הַיְבוּסִ֜י אֶת־בְּנֵ֤י בִנְיָמִן֙ בִּיר֣וּשָׁלַ֔͏ִם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 But the Yevusi dwellers of Yerushalayim, the Bnei Binyomin did not oust; the Yevusi have dwelt with the Bnei Binyomin in Yerushalayim to this day.
@@ -302,7 +302,7 @@ He showed them the entrance to the city, and they struck down the city by the sw
 [https://torahapp.org/share/book/Judges/r/1:26](https://torahapp.org/share/book/Judges/r/1:26)
 
 
-וַיֵּ֣לֶךְ הָאִ֔ישׁ אֶ֖רֶץ הַחִתִּ֑ים וַיִּ֣בֶן עִ֗יר וַיִּקְרָ֤א שְׁמָהּ֙ ל֔וּז ה֣וּא שְׁמָ֔הּ עַ֖ד הַיּ֥וֹם הַזֶּֽה׃{פ}
+וַיֵּ֣לֶךְ הָאִ֔ישׁ אֶ֖רֶץ הַחִתִּ֑ים וַיִּ֣בֶן עִ֗יר וַיִּקְרָ֤א שְׁמָהּ֙ ל֔וּז ה֣וּא שְׁמָ֔הּ עַ֖ד הַיּ֥וֹם הַזֶּֽה׃ {פ}
 
 
 The man went to the land of the Chitites. He built a city, and called it Luz—it is so entitled to this day.
@@ -324,7 +324,7 @@ Menashe did not oust Beis Sh'an and its suburban townships, Ta'anach and its sub
 [https://torahapp.org/share/book/Judges/r/1:28](https://torahapp.org/share/book/Judges/r/1:28)
 
 
-וַֽיְהִי֙ כִּֽי־חָזַ֣ק יִשְׂרָאֵ֔ל וַיָּ֥שֶׂם אֶת־הַֽכְּנַעֲנִ֖י לָמַ֑ס וְהוֹרֵ֖ישׁ לֹ֥א הוֹרִישֽׁוֹ׃{ס}
+וַֽיְהִי֙ כִּֽי־חָזַ֣ק יִשְׂרָאֵ֔ל וַיָּ֥שֶׂם אֶת־הַֽכְּנַעֲנִ֖י לָמַ֑ס וְהוֹרֵ֖ישׁ לֹ֥א הוֹרִישֽׁוֹ׃ {ס}
 
 
 When it happened that Yisroel become powerful, they levied taxes on the Canaanites; but they never ousted them.
@@ -335,7 +335,7 @@ When it happened that Yisroel become powerful, they levied taxes on the Canaanit
 [https://torahapp.org/share/book/Judges/r/1:29](https://torahapp.org/share/book/Judges/r/1:29)
 
 
-וְאֶפְרַ֙יִם֙ לֹ֣א הוֹרִ֔ישׁ אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר וַיֵּ֧שֶׁב הַֽכְּנַעֲנִ֛י בְּקִרְבּ֖וֹ בְּגָֽזֶר׃{ס}
+וְאֶפְרַ֙יִם֙ לֹ֣א הוֹרִ֔ישׁ אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר וַיֵּ֧שֶׁב הַֽכְּנַעֲנִ֛י בְּקִרְבּ֖וֹ בְּגָֽזֶר׃ {ס}
 
 
 And Ephraim did not oust the Canaanites dwelling at Gezer, so the Canaanites dwelt among them at Gezer.
@@ -346,7 +346,7 @@ And Ephraim did not oust the Canaanites dwelling at Gezer, so the Canaanites dwe
 [https://torahapp.org/share/book/Judges/r/1:30](https://torahapp.org/share/book/Judges/r/1:30)
 
 
-זְבוּלֻ֗ן לֹ֤א הוֹרִישׁ֙ אֶת־יוֹשְׁבֵ֣י קִטְר֔וֹן וְאֶת־יוֹשְׁבֵ֖י נַהֲלֹ֑ל וַיֵּ֤שֶׁב הַֽכְּנַעֲנִי֙ בְּקִרְבּ֔וֹ וַיִּֽהְי֖וּ לָמַֽס׃{ס}
+זְבוּלֻ֗ן לֹ֤א הוֹרִישׁ֙ אֶת־יוֹשְׁבֵ֣י קִטְר֔וֹן וְאֶת־יוֹשְׁבֵ֖י נַהֲלֹ֑ל וַיֵּ֤שֶׁב הַֽכְּנַעֲנִי֙ בְּקִרְבּ֔וֹ וַיִּֽהְי֖וּ לָמַֽס׃ {ס}
 
 
 Zevulun did not oust those who dwelt at Kitron and those who dwelt at Nahalal, so the Canaanites dwelt among them, and were subject to taxes.
@@ -368,7 +368,7 @@ Asher did not oust those who dwelt at Aco or those who dwelt at Tzidon. Or Achla
 [https://torahapp.org/share/book/Judges/r/1:32](https://torahapp.org/share/book/Judges/r/1:32)
 
 
-וַיֵּ֙שֶׁב֙ הָאָ֣שֵׁרִ֔י בְּקֶ֥רֶב הַֽכְּנַעֲנִ֖י יֹשְׁבֵ֣י הָאָ֑רֶץ כִּ֖י לֹ֥א הֽוֹרִישֽׁוֹ׃{ס}
+וַיֵּ֙שֶׁב֙ הָאָ֣שֵׁרִ֔י בְּקֶ֥רֶב הַֽכְּנַעֲנִ֖י יֹשְׁבֵ֣י הָאָ֑רֶץ כִּ֖י לֹ֥א הֽוֹרִישֽׁוֹ׃ {ס}
 
 
 The Asherites dwelt among the Canaanites who lived in the land, as they did not oust [them].
@@ -412,7 +412,7 @@ The Emorites, of their own free will, dwelt at Mount Cheres, Ayalon, and Sha'alv
 [https://torahapp.org/share/book/Judges/r/1:36](https://torahapp.org/share/book/Judges/r/1:36)
 
 
-וּגְבוּל֙ הָאֱמֹרִ֔י מִֽמַּעֲלֵ֖ה עַקְרַבִּ֑ים מֵהַסֶּ֖לַע וָמָֽעְלָה׃{פ}
+וּגְבוּל֙ הָאֱמֹרִ֔י מִֽמַּעֲלֵ֖ה עַקְרַבִּ֑ים מֵהַסֶּ֖לַע וָמָֽעְלָה׃ {פ}
 
 
 Also the Emorite border at Scorpion Pass, above the boulder.
@@ -426,7 +426,7 @@ Also the Emorite border at Scorpion Pass, above the boulder.
 [https://torahapp.org/share/book/Judges/r/2:1](https://torahapp.org/share/book/Judges/r/2:1)
 
 
-וַיַּ֧עַל מַלְאַךְ־יְהֹוָ֛ה מִן־הַגִּלְגָּ֖ל אֶל־הַבֹּכִ֑ים{פ}
+וַיַּ֧עַל מַלְאַךְ־יְהֹוָ֛ה מִן־הַגִּלְגָּ֖ל אֶל־הַבֹּכִ֑ים {פ}
 וַיֹּ֩אמֶר֩ אַעֲלֶ֨ה אֶתְכֶ֜ם מִמִּצְרַ֗יִם וָאָבִ֤יא אֶתְכֶם֙ אֶל־הָאָ֗רֶץ אֲשֶׁ֤ר נִשְׁבַּ֙עְתִּי֙ לַאֲבֹ֣תֵיכֶ֔ם וָאֹמַ֕ר לֹֽא־אָפֵ֧ר בְּרִיתִ֛י אִתְּכֶ֖ם לְעוֹלָֽם׃
 
 
@@ -471,7 +471,7 @@ It happened that, when Adonoy's emissary said these things to all the B'nei Yisr
 [https://torahapp.org/share/book/Judges/r/2:5](https://torahapp.org/share/book/Judges/r/2:5)
 
 
-וַֽיִּקְרְא֛וּ שֵֽׁם־הַמָּק֥וֹם הַה֖וּא בֹּכִ֑ים וַיִּזְבְּחוּ־שָׁ֖ם לַיהֹוָֽה׃{פ}
+וַֽיִּקְרְא֛וּ שֵֽׁם־הַמָּק֥וֹם הַה֖וּא בֹּכִ֑ים וַיִּזְבְּחוּ־שָׁ֖ם לַיהֹוָֽה׃ {פ}
 
 
 They called that place Bochim, and brought sacrifices there to Adonoy.
@@ -493,7 +493,7 @@ Yehoshua dismissed the people. The Bnei Yisroel went, each man to his ancestral 
 [https://torahapp.org/share/book/Judges/r/2:7](https://torahapp.org/share/book/Judges/r/2:7)
 
 
-וַיַּעַבְד֤וּ הָעָם֙ אֶת־יְהֹוָ֔ה כֹּ֖ל יְמֵ֣י יְהוֹשֻׁ֑עַ וְכֹ֣ל**׀** יְמֵ֣י הַזְּקֵנִ֗ים אֲשֶׁ֨ר הֶאֱרִ֤יכוּ יָמִים֙ אַחֲרֵ֣י יְהוֹשׁ֔וּעַ אֲשֶׁ֣ר רָא֗וּ אֵ֣ת כׇּל־מַעֲשֵׂ֤ה יְהֹוָה֙ הַגָּד֔וֹל אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃
+וַיַּעַבְד֤וּ הָעָם֙ אֶת־יְהֹוָ֔ה כֹּ֖ל יְמֵ֣י יְהוֹשֻׁ֑עַ וְכֹ֣ל **׀** יְמֵ֣י הַזְּקֵנִ֗ים אֲשֶׁ֨ר הֶאֱרִ֤יכוּ יָמִים֙ אַחֲרֵ֣י יְהוֹשׁ֔וּעַ אֲשֶׁ֣ר רָא֗וּ אֵ֣ת כׇּל־מַעֲשֵׂ֤ה יְהֹוָה֙ הַגָּד֔וֹל אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃
 
 
 The people served Adonoy throughout Yehoshua's days and throughout the days of the elders whose days extended beyond Yehoshua's—who witnessed all the works of the great Adonoy which He performed for Yisroel.
@@ -526,7 +526,7 @@ They buried him in the confines of his ancestral property at Timnas Cheres, on M
 [https://torahapp.org/share/book/Judges/r/2:10](https://torahapp.org/share/book/Judges/r/2:10)
 
 
-וְגַם֙ כׇּל־הַדּ֣וֹר הַה֔וּא נֶאֶסְפ֖וּ אֶל־אֲבוֹתָ֑יו וַיָּ֩קׇם֩ דּ֨וֹר אַחֵ֜ר אַחֲרֵיהֶ֗ם אֲשֶׁ֤ר לֹא־יָֽדְעוּ֙ אֶת־יְהֹוָ֔ה וְגַם֙ אֶת־הַֽמַּעֲשֶׂ֔ה אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃{פ}
+וְגַם֙ כׇּל־הַדּ֣וֹר הַה֔וּא נֶאֶסְפ֖וּ אֶל־אֲבוֹתָ֑יו וַיָּ֩קׇם֩ דּ֨וֹר אַחֵ֜ר אַחֲרֵיהֶ֗ם אֲשֶׁ֤ר לֹא־יָֽדְעוּ֙ אֶת־יְהֹוָ֔ה וְגַם֙ אֶת־הַֽמַּעֲשֶׂ֔ה אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃ {פ}
 
 
 Also, that entire generation were gathered to their forefathers. A different generation arose after them, ignorant of Adonoy, and also of the works which He performed for Yisroel.
@@ -548,7 +548,7 @@ B'nei Yisroel acted wickedly in the eyes of Adonoy, and they worshipped the Baal
 [https://torahapp.org/share/book/Judges/r/2:12](https://torahapp.org/share/book/Judges/r/2:12)
 
 
-וַיַּעַזְב֞וּ אֶת־יְהֹוָ֣ה**׀** אֱלֹהֵ֣י אֲבוֹתָ֗ם הַמּוֹצִ֣יא אוֹתָם֮ מֵאֶ֣רֶץ מִצְרַ֒יִם֒ וַיֵּלְכ֞וּ אַחֲרֵ֣י**׀** אֱלֹהִ֣ים אֲחֵרִ֗ים מֵאֱלֹהֵ֤י הָֽעַמִּים֙ אֲשֶׁר֙ סְבִיב֣וֹתֵיהֶ֔ם וַיִּֽשְׁתַּחֲו֖וּ לָהֶ֑ם וַיַּכְעִ֖סוּ אֶת־יְהֹוָֽה׃
+וַיַּעַזְב֞וּ אֶת־יְהֹוָ֣ה **׀** אֱלֹהֵ֣י אֲבוֹתָ֗ם הַמּוֹצִ֣יא אוֹתָם֮ מֵאֶ֣רֶץ מִצְרַ֒יִם֒ וַיֵּלְכ֞וּ אַחֲרֵ֣י **׀** אֱלֹהִ֣ים אֲחֵרִ֗ים מֵאֱלֹהֵ֤י הָֽעַמִּים֙ אֲשֶׁר֙ סְבִיב֣וֹתֵיהֶ֔ם וַיִּֽשְׁתַּחֲו֖וּ לָהֶ֑ם וַיַּכְעִ֖סוּ אֶת־יְהֹוָֽה׃
 
 
 They forsook Adonoy, the God of their fathers, who brought them out of the land of Mitzrayim, and followed other gods, among the gods of the peoples surrounding them. They prostrated themselves before them, and infuriated Adonoy.
@@ -581,7 +581,7 @@ Adonoy was infuriated with Yisroel. He placed them in the power of pillagers who
 [https://torahapp.org/share/book/Judges/r/2:15](https://torahapp.org/share/book/Judges/r/2:15)
 
 
-בְּכֹ֣ל**׀** אֲשֶׁ֣ר יָצְא֗וּ יַד־יְהֹוָה֙ הָֽיְתָה־בָּ֣ם לְרָעָ֔ה כַּֽאֲשֶׁר֙ דִּבֶּ֣ר יְהֹוָ֔ה וְכַאֲשֶׁ֛ר נִשְׁבַּ֥ע יְהֹוָ֖ה לָהֶ֑ם וַיֵּ֥צֶר לָהֶ֖ם מְאֹֽד׃
+בְּכֹ֣ל **׀** אֲשֶׁ֣ר יָצְא֗וּ יַד־יְהֹוָה֙ הָֽיְתָה־בָּ֣ם לְרָעָ֔ה כַּֽאֲשֶׁר֙ דִּבֶּ֣ר יְהֹוָ֔ה וְכַאֲשֶׁ֛ר נִשְׁבַּ֥ע יְהֹוָ֖ה לָהֶ֑ם וַיֵּ֥צֶר לָהֶ֖ם מְאֹֽד׃
 
 
 Wherever they went the hand of Adonoy was destructive to them, just as Adonoy had declared, and just as Adonoy had sworn concerning them. They were exceedingly oppressed.
@@ -614,7 +614,7 @@ Yet they did not even pay heed to their judges, but strayed after other gods, an
 [https://torahapp.org/share/book/Judges/r/2:18](https://torahapp.org/share/book/Judges/r/2:18)
 
 
-וְכִי־הֵקִ֨ים יְהֹוָ֥ה׀לָהֶם֮ שֹׁפְטִים֒ וְהָיָ֤ה יְהֹוָה֙ עִם־הַשֹּׁפֵ֔ט וְהֽוֹשִׁיעָם֙ מִיַּ֣ד אֹֽיְבֵיהֶ֔ם כֹּ֖ל יְמֵ֣י הַשּׁוֹפֵ֑ט כִּֽי־יִנָּחֵ֤ם יְהֹוָה֙ מִנַּֽאֲקָתָ֔ם מִפְּנֵ֥י לֹחֲצֵיהֶ֖ם וְדֹחֲקֵיהֶֽם׃
+וְכִי־הֵקִ֨ים יְהֹוָ֥ה ׀ לָהֶם֮ שֹׁפְטִים֒ וְהָיָ֤ה יְהֹוָה֙ עִם־הַשֹּׁפֵ֔ט וְהֽוֹשִׁיעָם֙ מִיַּ֣ד אֹֽיְבֵיהֶ֔ם כֹּ֖ל יְמֵ֣י הַשּׁוֹפֵ֑ט כִּֽי־יִנָּחֵ֤ם יְהֹוָה֙ מִנַּֽאֲקָתָ֔ם מִפְּנֵ֥י לֹחֲצֵיהֶ֖ם וְדֹחֲקֵיהֶֽם׃
 
 
 When Adonoy would establish judges for them, and Adonoy would be with the judge, and save them from the hand of their antagonists throughout the days of the judge—for Adonoy would recant, because of their outcry in the face of their tormentors and oppressors.
@@ -625,7 +625,7 @@ When Adonoy would establish judges for them, and Adonoy would be with the judge,
 [https://torahapp.org/share/book/Judges/r/2:19](https://torahapp.org/share/book/Judges/r/2:19)
 
 
-וְהָיָ֣ה**׀** בְּמ֣וֹת הַשּׁוֹפֵ֗ט יָשֻׁ֙בוּ֙ וְהִשְׁחִ֣יתוּ מֵֽאֲבוֹתָ֔ם לָלֶ֗כֶת אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעׇבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם לֹ֤א הִפִּ֙ילוּ֙ מִמַּ֣עַלְלֵיהֶ֔ם וּמִדַּרְכָּ֖ם הַקָּשָֽׁה׃
+וְהָיָ֣ה **׀** בְּמ֣וֹת הַשּׁוֹפֵ֗ט יָשֻׁ֙בוּ֙ וְהִשְׁחִ֣יתוּ מֵֽאֲבוֹתָ֔ם לָלֶ֗כֶת אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעׇבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם לֹ֤א הִפִּ֙ילוּ֙ מִמַּ֣עַלְלֵיהֶ֔ם וּמִדַּרְכָּ֖ם הַקָּשָֽׁה׃
 
 
 It would happen that, at the death of the judge, they would regress into depravity worse than that of their forefathers, by following other gods, worshiping them, and prostrating themselves before them. they fell nothing short Of their [forefathers'] misdeeds nor from their stubborn ways.
@@ -669,7 +669,7 @@ In order to test Yisroel through them; whether they keep Adonoy's ways and follo
 [https://torahapp.org/share/book/Judges/r/2:23](https://torahapp.org/share/book/Judges/r/2:23)
 
 
-וַיַּנַּ֤ח יְהֹוָה֙ אֶת־הַגּוֹיִ֣ם הָאֵ֔לֶּה לְבִלְתִּ֥י הוֹרִישָׁ֖ם מַהֵ֑ר וְלֹ֥א נְתָנָ֖ם בְּיַד־יְהוֹשֻֽׁעַ׃{פ}
+וַיַּנַּ֤ח יְהֹוָה֙ אֶת־הַגּוֹיִ֣ם הָאֵ֔לֶּה לְבִלְתִּ֥י הוֹרִישָׁ֖ם מַהֵ֑ר וְלֹ֥א נְתָנָ֖ם בְּיַד־יְהוֹשֻֽׁעַ׃ {פ}
 
 
 Adonoy allowed these nations to remain, not ousting them quickly. He did not deliver them into Yehoshua's hand.
@@ -705,7 +705,7 @@ Only so that the generations of the Bnei Yisroel might know about martial traini
 [https://torahapp.org/share/book/Judges/r/3:3](https://torahapp.org/share/book/Judges/r/3:3)
 
 
-חֲמֵ֣שֶׁת**׀** סַרְנֵ֣י פְלִשְׁתִּ֗ים וְכׇל־הַֽכְּנַעֲנִי֙ וְהַצִּ֣ידֹנִ֔י וְהַ֣חִוִּ֔י יֹשֵׁ֖ב הַ֣ר הַלְּבָנ֑וֹן מֵהַר֙ בַּ֣עַל חֶרְמ֔וֹן עַ֖ד לְב֥וֹא חֲמָֽת׃
+חֲמֵ֣שֶׁת **׀** סַרְנֵ֣י פְלִשְׁתִּ֗ים וְכׇל־הַֽכְּנַעֲנִי֙ וְהַצִּ֣ידֹנִ֔י וְהַ֣חִוִּ֔י יֹשֵׁ֖ב הַ֣ר הַלְּבָנ֑וֹן מֵהַר֙ בַּ֣עַל חֶרְמ֔וֹן עַ֖ד לְב֥וֹא חֲמָֽת׃
 
 
 Five P'lishtite sovereignties, and all the Canaanites, Tzidonites, and Chivites who dwelt at Mount Levonon, from Mount Baal Chermon to Chamos pass.
@@ -738,7 +738,7 @@ The Bnei Yisroel dwelt in the midst of the Canaanites, Chitites, Emorites, Periz
 [https://torahapp.org/share/book/Judges/r/3:6](https://torahapp.org/share/book/Judges/r/3:6)
 
 
-וַיִּקְח֨וּ אֶת־בְּנוֹתֵיהֶ֤ם לָהֶם֙ לְנָשִׁ֔ים וְאֶת־בְּנוֹתֵיהֶ֖ם נָתְנ֣וּ לִבְנֵיהֶ֑ם וַיַּעַבְד֖וּ אֶת־אֱלֹהֵיהֶֽם׃{פ}
+וַיִּקְח֨וּ אֶת־בְּנוֹתֵיהֶ֤ם לָהֶם֙ לְנָשִׁ֔ים וְאֶת־בְּנוֹתֵיהֶ֖ם נָתְנ֣וּ לִבְנֵיהֶ֑ם וַיַּעַבְד֖וּ אֶת־אֱלֹהֵיהֶֽם׃ {פ}
 
 
 They took their daughters as wives, and gave their daughters to their sons; and they worshiped their gods.
@@ -793,7 +793,7 @@ Adonoy's spirit was upon him, and he judged Yisroel, and went to war. Adonoy del
 [https://torahapp.org/share/book/Judges/r/3:11](https://torahapp.org/share/book/Judges/r/3:11)
 
 
-וַתִּשְׁקֹ֥ט הָאָ֖רֶץ אַרְבָּעִ֣ים שָׁנָ֑ה וַיָּ֖מׇת עׇתְנִיאֵ֥ל בֶּן־קְנַֽז׃{פ}
+וַתִּשְׁקֹ֥ט הָאָ֖רֶץ אַרְבָּעִ֣ים שָׁנָ֑ה וַיָּ֖מׇת עׇתְנִיאֵ֥ל בֶּן־קְנַֽז׃ {פ}
 
 
 The land was tranquil for forty years; then Osniel ben Kenaz died.
@@ -892,7 +892,7 @@ He then returned from the quarry near Gilgal, and declared: "I have a matter of 
 [https://torahapp.org/share/book/Judges/r/3:20](https://torahapp.org/share/book/Judges/r/3:20)
 
 
-וְאֵה֣וּד**׀** בָּ֣א אֵלָ֗יו וְהֽוּא־יֹ֠שֵׁ֠ב בַּעֲלִיַּ֨ת הַמְּקֵרָ֤ה אֲשֶׁר־לוֹ֙ לְבַדּ֔וֹ וַיֹּ֣אמֶר אֵה֔וּד דְּבַר־אֱלֹהִ֥ים לִ֖י אֵלֶ֑יךָ וַיָּ֖קׇם מֵעַ֥ל הַכִּסֵּֽא׃
+וְאֵה֣וּד **׀** בָּ֣א אֵלָ֗יו וְהֽוּא־יֹ֠שֵׁ֠ב בַּעֲלִיַּ֨ת הַמְּקֵרָ֤ה אֲשֶׁר־לוֹ֙ לְבַדּ֔וֹ וַיֹּ֣אמֶר אֵה֔וּד דְּבַר־אֱלֹהִ֥ים לִ֖י אֵלֶ֑יךָ וַיָּ֖קׇם מֵעַ֥ל הַכִּסֵּֽא׃
 
 
 Ehud came close to him, as he sat in his private penthouse veranda, and Ehud said, "I have a Divine message for you!" He rose from the throne.
@@ -1002,7 +1002,7 @@ They struck down Moav at that time—ten thousand men, all lusty, all valiant me
 [https://torahapp.org/share/book/Judges/r/3:30](https://torahapp.org/share/book/Judges/r/3:30)
 
 
-וַתִּכָּנַ֤ע מוֹאָב֙ בַּיּ֣וֹם הַה֔וּא תַּ֖חַת יַ֣ד יִשְׂרָאֵ֑ל וַתִּשְׁקֹ֥ט הָאָ֖רֶץ שְׁמוֹנִ֥ים שָׁנָֽה׃{פ}
+וַתִּכָּנַ֤ע מוֹאָב֙ בַּיּ֣וֹם הַה֔וּא תַּ֖חַת יַ֣ד יִשְׂרָאֵ֑ל וַתִּשְׁקֹ֥ט הָאָ֖רֶץ שְׁמוֹנִ֥ים שָׁנָֽה׃ {פ}
 
 
 Moav was subjugated, that day, under the hand of Yisroel, and the land was tranquil eighty years.
@@ -1013,7 +1013,7 @@ Moav was subjugated, that day, under the hand of Yisroel, and the land was tranq
 [https://torahapp.org/share/book/Judges/r/3:31](https://torahapp.org/share/book/Judges/r/3:31)
 
 
-וְאַחֲרָ֤יו הָיָה֙ שַׁמְגַּ֣ר בֶּן־עֲנָ֔ת וַיַּ֤ךְ אֶת־פְּלִשְׁתִּים֙ שֵֽׁשׁ־מֵא֣וֹת אִ֔ישׁ בְּמַלְמַ֖ד הַבָּקָ֑ר וַיּ֥וֹשַׁע גַּם־ה֖וּא אֶת־יִשְׂרָאֵֽל׃{פ}
+וְאַחֲרָ֤יו הָיָה֙ שַׁמְגַּ֣ר בֶּן־עֲנָ֔ת וַיַּ֤ךְ אֶת־פְּלִשְׁתִּים֙ שֵֽׁשׁ־מֵא֣וֹת אִ֔ישׁ בְּמַלְמַ֖ד הַבָּקָ֑ר וַיּ֥וֹשַׁע גַּם־ה֖וּא אֶת־יִשְׂרָאֵֽל׃ {פ}
 
 
 After him, there was Shamgar ben Anas, who struck down six hundred P'lishtite men with a cattle goad. He, too, saved Yisroel.
@@ -1049,7 +1049,7 @@ Adonoy delivered them into the hand of Yavin, the Canaanite king, who reigned in
 [https://torahapp.org/share/book/Judges/r/4:3](https://torahapp.org/share/book/Judges/r/4:3)
 
 
-וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָ֑ה כִּ֠י תְּשַׁ֨ע מֵא֤וֹת רֶֽכֶב־בַּרְזֶל֙ ל֔וֹ וְ֠ה֠וּא לָחַ֞ץ אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל בְּחׇזְקָ֖ה עֶשְׂרִ֥ים שָׁנָֽה׃{פ}
+וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָ֑ה כִּ֠י תְּשַׁ֨ע מֵא֤וֹת רֶֽכֶב־בַּרְזֶל֙ ל֔וֹ וְ֠ה֠וּא לָחַ֞ץ אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל בְּחׇזְקָ֖ה עֶשְׂרִ֥ים שָׁנָֽה׃ {פ}
 
 
 The B'nei Yisroel cried out to Adonoy, as he had nine hundred armored chariots, and he oppressed the B'nei Yisroel intensely for twenty years.
@@ -1082,7 +1082,7 @@ She stationed herself under Devorah's date tree, between Romoh and Beis El, on M
 [https://torahapp.org/share/book/Judges/r/4:6](https://torahapp.org/share/book/Judges/r/4:6)
 
 
-וַתִּשְׁלַ֗ח וַתִּקְרָא֙ לְבָרָ֣ק בֶּן־אֲבִינֹ֔עַם מִקֶּ֖דֶשׁ נַפְתָּלִ֑י וַתֹּ֨אמֶר אֵלָ֜יו הֲלֹ֥א צִוָּ֣ה**׀** יְהֹוָ֣ה אֱלֹהֵֽי־יִשְׂרָאֵ֗ל לֵ֤ךְ וּמָֽשַׁכְתָּ֙ בְּהַ֣ר תָּב֔וֹר וְלָקַחְתָּ֣ עִמְּךָ֗ עֲשֶׂ֤רֶת אֲלָפִים֙ אִ֔ישׁ מִבְּנֵ֥י נַפְתָּלִ֖י וּמִבְּנֵ֥י זְבֻלֽוּן׃
+וַתִּשְׁלַ֗ח וַתִּקְרָא֙ לְבָרָ֣ק בֶּן־אֲבִינֹ֔עַם מִקֶּ֖דֶשׁ נַפְתָּלִ֑י וַתֹּ֨אמֶר אֵלָ֜יו הֲלֹ֥א צִוָּ֣ה **׀** יְהֹוָ֣ה אֱלֹהֵֽי־יִשְׂרָאֵ֗ל לֵ֤ךְ וּמָֽשַׁכְתָּ֙ בְּהַ֣ר תָּב֔וֹר וְלָקַחְתָּ֣ עִמְּךָ֗ עֲשֶׂ֤רֶת אֲלָפִים֙ אִ֔ישׁ מִבְּנֵ֥י נַפְתָּלִ֖י וּמִבְּנֵ֥י זְבֻלֽוּן׃
 
 
 She dispatched a call summoning Barak ben Avinoam of Kedesh Naftoli. She said to him, "Has not Adonoy, the Lord of Yisroel commanded? Go, draw near Mount Tavor, and take, with you, ten thousand men of the Bnei Naftoli and Zevulun.
@@ -1280,7 +1280,7 @@ Adonoy subjugated, that day, Yavin, king of Canaan, before the Bnei Yisroel.
 [https://torahapp.org/share/book/Judges/r/4:24](https://torahapp.org/share/book/Judges/r/4:24)
 
 
-וַתֵּ֜לֶךְ יַ֤ד בְּנֵֽי־יִשְׂרָאֵל֙ הָל֣וֹךְ וְקָשָׁ֔ה עַ֖ל יָבִ֣ין מֶלֶךְ־כְּנָ֑עַן עַ֚ד אֲשֶׁ֣ר הִכְרִ֔יתוּ אֵ֖ת יָבִ֥ין מֶלֶךְ־כְּנָֽעַן׃{פ}
+וַתֵּ֜לֶךְ יַ֤ד בְּנֵֽי־יִשְׂרָאֵל֙ הָל֣וֹךְ וְקָשָׁ֔ה עַ֖ל יָבִ֣ין מֶלֶךְ־כְּנָ֑עַן עַ֚ד אֲשֶׁ֣ר הִכְרִ֔יתוּ אֵ֖ת יָבִ֥ין מֶלֶךְ־כְּנָֽעַן׃ {פ}
 
 
 The power of the Bnei Yisroel constantly increased in intensity over Yavin, king of Canaan, until they annihilated Yavin, king of Canaan.
@@ -1294,7 +1294,7 @@ The power of the Bnei Yisroel constantly increased in intensity over Yavin, king
 [https://torahapp.org/share/book/Judges/r/5:1](https://torahapp.org/share/book/Judges/r/5:1)
 
 
-וַתָּ֣שַׁר דְּבוֹרָ֔ה וּבָרָ֖ק בֶּן־אֲבִינֹ֑עַםבַּיּ֥וֹם הַה֖וּא לֵאמֹֽר׃
+וַתָּ֣שַׁר דְּבוֹרָ֔ה וּבָרָ֖ק בֶּן־אֲבִינֹ֑עַם בַּיּ֥וֹם הַה֖וּא לֵאמֹֽר׃
 
 
 Devorah and Barak ben Avinoam sang that day, saying:
@@ -1305,7 +1305,7 @@ Devorah and Barak ben Avinoam sang that day, saying:
 [https://torahapp.org/share/book/Judges/r/5:2](https://torahapp.org/share/book/Judges/r/5:2)
 
 
-בִּפְרֹ֤עַ פְּרָעוֹת֙ בְּיִשְׂרָאֵ֔לבְּהִתְנַדֵּ֖ב עָ֑ם בָּֽרְכ֖וּ יְהֹוָֽה׃
+בִּפְרֹ֤עַ פְּרָעוֹת֙ בְּיִשְׂרָאֵ֔ל בְּהִתְנַדֵּ֖ב עָ֑ם בָּֽרְכ֖וּ יְהֹוָֽה׃
 
 
 Yisroel was torn apart with breaches when the people volunteered, "Bless Adonoy."
@@ -1316,7 +1316,7 @@ Yisroel was torn apart with breaches when the people volunteered, "Bless Adonoy.
 [https://torahapp.org/share/book/Judges/r/5:3](https://torahapp.org/share/book/Judges/r/5:3)
 
 
-שִׁמְע֣וּ מְלָכִ֔ים הַאֲזִ֖ינוּ רֹֽזְנִ֑יםאָנֹכִ֗י לַֽיהֹוָה֙ אָנֹכִ֣י אָשִׁ֔ירָהאֲזַמֵּ֕ר לַֽיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+שִׁמְע֣וּ מְלָכִ֔ים הַאֲזִ֖ינוּ רֹֽזְנִ֑ים אָנֹכִ֗י לַֽיהֹוָה֙ אָנֹכִ֣י אָשִׁ֔ירָה אֲזַמֵּ֕ר לַֽיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
 
 
 Hearken monarchs, rulers lend an ear; I unto Adonoy will I sing, I shall sing to Adonoy, the God of Yisroel.
@@ -1327,7 +1327,7 @@ Hearken monarchs, rulers lend an ear; I unto Adonoy will I sing, I shall sing to
 [https://torahapp.org/share/book/Judges/r/5:4](https://torahapp.org/share/book/Judges/r/5:4)
 
 
-יְהֹוָ֗ה בְּצֵאתְךָ֤ מִשֵּׂעִיר֙בְּצַעְדְּךָ֙ מִשְּׂדֵ֣ה אֱד֔וֹםאֶ֣רֶץ רָעָ֔שָׁה גַּם־שָׁמַ֖יִם נָטָ֑פוּגַּם־עָבִ֖ים נָ֥טְפוּ מָֽיִם׃
+יְהֹוָ֗ה בְּצֵאתְךָ֤ מִשֵּׂעִיר֙ בְּצַעְדְּךָ֙ מִשְּׂדֵ֣ה אֱד֔וֹם אֶ֣רֶץ רָעָ֔שָׁה גַּם־שָׁמַ֖יִם נָטָ֑פוּ גַּם־עָבִ֖ים נָ֥טְפוּ מָֽיִם׃
 
 
 Adonoy, when You went forth from Seir, when You stepped from the Edomite fields, the earth quaked, the very heavens dripped, the very clouds exuded moisture.
@@ -1338,7 +1338,7 @@ Adonoy, when You went forth from Seir, when You stepped from the Edomite fields,
 [https://torahapp.org/share/book/Judges/r/5:5](https://torahapp.org/share/book/Judges/r/5:5)
 
 
-הָרִ֥ים נָזְל֖וּ מִפְּנֵ֣י יְהֹוָ֑הזֶ֣ה סִינַ֔י מִפְּנֵ֕י יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+הָרִ֥ים נָזְל֖וּ מִפְּנֵ֣י יְהֹוָ֑ה זֶ֣ה סִינַ֔י מִפְּנֵ֕י יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
 
 
 Mountains streamed in Adonoy's presence. This Sinai…because of the presence of Adonoy, God of Yisroel.
@@ -1349,7 +1349,7 @@ Mountains streamed in Adonoy's presence. This Sinai…because of the presence of
 [https://torahapp.org/share/book/Judges/r/5:6](https://torahapp.org/share/book/Judges/r/5:6)
 
 
-בִּימֵ֞י שַׁמְגַּ֤ר בֶּן־עֲנָת֙בִּימֵ֣י יָעֵ֔ל חָֽדְל֖וּ אֳרָח֑וֹתוְהֹלְכֵ֣י נְתִיב֔וֹת יֵלְכ֕וּ אֳרָח֖וֹת עֲקַלְקַלּֽוֹת׃
+בִּימֵ֞י שַׁמְגַּ֤ר בֶּן־עֲנָת֙ בִּימֵ֣י יָעֵ֔ל חָֽדְל֖וּ אֳרָח֑וֹת וְהֹלְכֵ֣י נְתִיב֔וֹת יֵלְכ֕וּ אֳרָח֖וֹת עֲקַלְקַלּֽוֹת׃
 
 
 In the days of Shamgar ben Anas, in the days of Yael, the highways were unoccupied, wayfarers travelled on twisting-turning pathways.
@@ -1360,7 +1360,7 @@ In the days of Shamgar ben Anas, in the days of Yael, the highways were unoccupi
 [https://torahapp.org/share/book/Judges/r/5:7](https://torahapp.org/share/book/Judges/r/5:7)
 
 
-חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּעַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃
+חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃
 
 
 Open villages ceased in Yisroel, they ceased. Until I Devorah, arose, I arose, a mother in Yisroel.
@@ -1371,7 +1371,7 @@ Open villages ceased in Yisroel, they ceased. Until I Devorah, arose, I arose, a
 [https://torahapp.org/share/book/Judges/r/5:8](https://torahapp.org/share/book/Judges/r/5:8)
 
 
-יִבְחַר֙ אֱלֹהִ֣ים חֲדָשִׁ֔ים אָ֖ז לָחֶ֣ם שְׁעָרִ֑יםמָגֵ֤ן אִם־יֵֽרָאֶה֙ וָרֹ֔מַחבְּאַרְבָּעִ֥ים אֶ֖לֶף בְּיִשְׂרָאֵֽל׃
+יִבְחַר֙ אֱלֹהִ֣ים חֲדָשִׁ֔ים אָ֖ז לָחֶ֣ם שְׁעָרִ֑ים מָגֵ֤ן אִם־יֵֽרָאֶה֙ וָרֹ֔מַח בְּאַרְבָּעִ֥ים אֶ֖לֶף בְּיִשְׂרָאֵֽל׃
 
 
 When they chose new gods—there was war in their cities. Was a shield in sight, or a spear, against the forty thousand opposing Yisroel?
@@ -1382,7 +1382,7 @@ When they chose new gods—there was war in their cities. Was a shield in sight,
 [https://torahapp.org/share/book/Judges/r/5:9](https://torahapp.org/share/book/Judges/r/5:9)
 
 
-לִבִּי֙ לְחוֹקְקֵ֣י יִשְׂרָאֵ֔להַמִּֽתְנַדְּבִ֖ים בָּעָ֑ם בָּרְכ֖וּ יְהֹוָֽה׃
+לִבִּי֙ לְחוֹקְקֵ֣י יִשְׂרָאֵ֔ל הַמִּֽתְנַדְּבִ֖ים בָּעָ֑ם בָּרְכ֖וּ יְהֹוָֽה׃
 
 
 My heart goes out to the scholars of Yisroel, who volunteered, among the people, "Bless Adonoy."
@@ -1393,7 +1393,7 @@ My heart goes out to the scholars of Yisroel, who volunteered, among the people,
 [https://torahapp.org/share/book/Judges/r/5:10](https://torahapp.org/share/book/Judges/r/5:10)
 
 
-רֹכְבֵי֩ אֲתֹנ֨וֹת צְחֹר֜וֹתיֹשְׁבֵ֧י עַל־מִדִּ֛ין וְהֹלְכֵ֥י עַל־דֶּ֖רֶךְ שִֽׂיחוּ׃
+רֹכְבֵי֩ אֲתֹנ֨וֹת צְחֹר֜וֹת יֹשְׁבֵ֧י עַל־מִדִּ֛ין וְהֹלְכֵ֥י עַל־דֶּ֖רֶךְ שִֽׂיחוּ׃
 
 
 You who ride on white donkeys, jurists and wayfarers, speak up!.
@@ -1404,7 +1404,7 @@ You who ride on white donkeys, jurists and wayfarers, speak up!.
 [https://torahapp.org/share/book/Judges/r/5:11](https://torahapp.org/share/book/Judges/r/5:11)
 
 
-מִקּ֣וֹל מְחַֽצְצִ֗ים בֵּ֚ין מַשְׁאַבִּ֔יםשָׁ֤ם יְתַנּוּ֙ צִדְק֣וֹת יְהֹוָ֔הצִדְקֹ֥ת פִּרְזוֹנ֖וֹ בְּיִשְׂרָאֵ֑לאָ֛ז יָֽרְד֥וּ לַשְּׁעָרִ֖ים עַם־יְהֹוָֽה׃
+מִקּ֣וֹל מְחַֽצְצִ֗ים בֵּ֚ין מַשְׁאַבִּ֔ים שָׁ֤ם יְתַנּוּ֙ צִדְק֣וֹת יְהֹוָ֔ה צִדְקֹ֥ת פִּרְזוֹנ֖וֹ בְּיִשְׂרָאֵ֑ל אָ֛ז יָֽרְד֥וּ לַשְּׁעָרִ֖ים עַם־יְהֹוָֽה׃
 
 
 In place of the clamor of battle formations amidst the watering places, let them retell, there, Adonoy's righteousness, the charity of His restoration of open cities in Yisroel—Adonoy's nation then went down to the cities.
@@ -1415,7 +1415,7 @@ In place of the clamor of battle formations amidst the watering places, let them
 [https://torahapp.org/share/book/Judges/r/5:12](https://torahapp.org/share/book/Judges/r/5:12)
 
 
-עוּרִ֤י עוּרִי֙ דְּבוֹרָ֔הע֥וּרִי ע֖וּרִי דַּבְּרִי־שִׁ֑ירק֥וּם בָּרָ֛ק וּֽשְׁבֵ֥ה שֶׁבְיְךָ֖ בֶּן־אֲבִינֹֽעַם׃
+עוּרִ֤י עוּרִי֙ דְּבוֹרָ֔ה ע֥וּרִי ע֖וּרִי דַּבְּרִי־שִׁ֑יר ק֥וּם בָּרָ֛ק וּֽשְׁבֵ֥ה שֶׁבְיְךָ֖ בֶּן־אֲבִינֹֽעַם׃
 
 
 Awaken, awaken, Devorah, awaken, awaken, speak in song. Rise, Barak, capture your prisoners, son of Avinoam.
@@ -1426,7 +1426,7 @@ Awaken, awaken, Devorah, awaken, awaken, speak in song. Rise, Barak, capture you
 [https://torahapp.org/share/book/Judges/r/5:13](https://torahapp.org/share/book/Judges/r/5:13)
 
 
-אָ֚ז יְרַ֣ד שָׂרִ֔יד לְאַדִּירִ֖ים עָ֑םיְהֹוָ֕ה יְרַד־לִ֖י בַּגִּבּוֹרִֽים׃
+אָ֚ז יְרַ֣ד שָׂרִ֔יד לְאַדִּירִ֖ים עָ֑ם יְהֹוָ֕ה יְרַד־לִ֖י בַּגִּבּוֹרִֽים׃
 
 
 Then, the survivor dominated the powerful of the nations. Adonoy gave me dominion over the mighty.
@@ -1437,7 +1437,7 @@ Then, the survivor dominated the powerful of the nations. Adonoy gave me dominio
 [https://torahapp.org/share/book/Judges/r/5:14](https://torahapp.org/share/book/Judges/r/5:14)
 
 
-מִנִּ֣י אֶפְרַ֗יִם שׇׁרְשָׁם֙ בַּעֲמָלֵ֔קאַחֲרֶ֥יךָ בִנְיָמִ֖ין בַּעֲמָמֶ֑יךָמִנִּ֣י מָכִ֗יר יָֽרְדוּ֙ מְחֹ֣קְקִ֔יםוּמִ֨זְּבוּלֻ֔ן מֹשְׁכִ֖ים בְּשֵׁ֥בֶט סֹפֵֽר׃
+מִנִּ֣י אֶפְרַ֗יִם שׇׁרְשָׁם֙ בַּעֲמָלֵ֔ק אַחֲרֶ֥יךָ בִנְיָמִ֖ין בַּעֲמָמֶ֑יךָ מִנִּ֣י מָכִ֗יר יָֽרְדוּ֙ מְחֹ֣קְקִ֔ים וּמִ֨זְּבוּלֻ֔ן מֹשְׁכִ֖ים בְּשֵׁ֥בֶט סֹפֵֽר׃
 
 
 They are rooted in Ephraim [those who fought] against Amoleik. Your successor, Binyomin, shall extinguish them like flickering embers. From Machir descended warlords, from Zevulun wielders of the staff of the scribe.
@@ -1448,7 +1448,7 @@ They are rooted in Ephraim [those who fought] against Amoleik. Your successor, B
 [https://torahapp.org/share/book/Judges/r/5:15](https://torahapp.org/share/book/Judges/r/5:15)
 
 
-וְשָׂרַ֤י בְּיִשָּׂשכָר֙ עִם־דְּבֹרָ֔הוְיִשָּׂשכָר֙ כֵּ֣ן בָּרָ֔ק בָּעֵ֖מֶק שֻׁלַּ֣ח בְּרַגְלָ֑יובִּפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדֹלִ֖ים חִקְקֵי־לֵֽב׃
+וְשָׂרַ֤י בְּיִשָּׂשכָר֙ עִם־דְּבֹרָ֔ה וְיִשָּׂשכָר֙ כֵּ֣ן בָּרָ֔ק בָּעֵ֖מֶק שֻׁלַּ֣ח בְּרַגְלָ֑יו בִּפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדֹלִ֖ים חִקְקֵי־לֵֽב׃
 
 
 Yesochar's nobles accompany Devorah, likewise, Yesochar was with Barak, dispatched to the valley, at his heels. However, In Reuven's mental reservation was great cunning.
@@ -1459,7 +1459,7 @@ Yesochar's nobles accompany Devorah, likewise, Yesochar was with Barak, dispatch
 [https://torahapp.org/share/book/Judges/r/5:16](https://torahapp.org/share/book/Judges/r/5:16)
 
 
-לָ֣מָּה יָשַׁ֗בְתָּ בֵּ֚ין הַֽמִּשְׁפְּתַ֔יִםלִשְׁמֹ֖עַ שְׁרִק֣וֹת עֲדָרִ֑יםלִפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדוֹלִ֖ים חִקְרֵי־לֵֽב׃
+לָ֣מָּה יָשַׁ֗בְתָּ בֵּ֚ין הַֽמִּשְׁפְּתַ֔יִם לִשְׁמֹ֖עַ שְׁרִק֣וֹת עֲדָרִ֑ים לִפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדוֹלִ֖ים חִקְרֵי־לֵֽב׃
 
 
 Why did you straddle the boundary line, listening to the shrieking companies? In Reuven's equivocation was great cunning.
@@ -1470,7 +1470,7 @@ Why did you straddle the boundary line, listening to the shrieking companies? In
 [https://torahapp.org/share/book/Judges/r/5:17](https://torahapp.org/share/book/Judges/r/5:17)
 
 
-גִּלְעָ֗ד בְּעֵ֤בֶר הַיַּרְדֵּן֙ שָׁכֵ֔ןוְדָ֕ן לָ֥מָּה יָג֖וּר אֳנִיּ֑וֹתאָשֵׁ֗ר יָשַׁב֙ לְח֣וֹף יַמִּ֔יםוְעַ֥ל מִפְרָצָ֖יו יִשְׁכּֽוֹן׃
+גִּלְעָ֗ד בְּעֵ֤בֶר הַיַּרְדֵּן֙ שָׁכֵ֔ן וְדָ֕ן לָ֥מָּה יָג֖וּר אֳנִיּ֑וֹת אָשֵׁ֗ר יָשַׁב֙ לְח֣וֹף יַמִּ֔ים וְעַ֥ל מִפְרָצָ֖יו יִשְׁכּֽוֹן׃
 
 
 Gilod dwelled beyond the Yardein; why does Don hoard into ships? Osher was settled at the sea coast, stationed at his exposures.
@@ -1481,7 +1481,7 @@ Gilod dwelled beyond the Yardein; why does Don hoard into ships? Osher was settl
 [https://torahapp.org/share/book/Judges/r/5:18](https://torahapp.org/share/book/Judges/r/5:18)
 
 
-זְבֻל֗וּן עַ֣ם חֵרֵ֥ף נַפְשׁ֛וֹלָמ֖וּת וְנַפְתָּלִ֑י עַ֖ל מְרוֹמֵ֥י שָׂדֶֽה׃
+זְבֻל֗וּן עַ֣ם חֵרֵ֥ף נַפְשׁ֛וֹ לָמ֖וּת וְנַפְתָּלִ֑י עַ֖ל מְרוֹמֵ֥י שָׂדֶֽה׃
 
 
 Zevulun, a people who disdained life, accepting death. Likewise Naftoli at the high places of the field.
@@ -1492,7 +1492,7 @@ Zevulun, a people who disdained life, accepting death. Likewise Naftoli at the h
 [https://torahapp.org/share/book/Judges/r/5:19](https://torahapp.org/share/book/Judges/r/5:19)
 
 
-בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּאָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַןבְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹבֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃
+בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּ אָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַן בְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹ בֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃
 
 
 Monarchs came to do battle; Canaanite kings fought then, at Ta'anach to the waters of Megiddo, taking no mercenary reward.
@@ -1503,7 +1503,7 @@ Monarchs came to do battle; Canaanite kings fought then, at Ta'anach to the wate
 [https://torahapp.org/share/book/Judges/r/5:20](https://torahapp.org/share/book/Judges/r/5:20)
 
 
-מִן־שָׁמַ֖יִם נִלְחָ֑מוּהַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִֽיסְרָֽא׃
+מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִֽיסְרָֽא׃
 
 
 War was waged from heaven; the stars in their pathways waged war with Sisera.
@@ -1514,7 +1514,7 @@ War was waged from heaven; the stars in their pathways waged war with Sisera.
 [https://torahapp.org/share/book/Judges/r/5:21](https://torahapp.org/share/book/Judges/r/5:21)
 
 
-נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔םנַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹןתִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃
+נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔ם נַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹן תִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃
 
 
 The stream of Kishon swept them away; the stream of antiquity, the stream of Kishon. My soul trampled power.
@@ -1525,7 +1525,7 @@ The stream of Kishon swept them away; the stream of antiquity, the stream of Kis
 [https://torahapp.org/share/book/Judges/r/5:22](https://torahapp.org/share/book/Judges/r/5:22)
 
 
-אָ֥ז הָלְמ֖וּ עִקְּבֵי־ס֑וּסמִֽדַּהֲר֖וֹת דַּהֲר֥וֹת אַבִּירָֽיו׃
+אָ֥ז הָלְמ֖וּ עִקְּבֵי־ס֑וּס מִֽדַּהֲר֖וֹת דַּהֲר֥וֹת אַבִּירָֽיו׃
 
 
 Horses' legs were then battered by the prancing—the prancing of their mighty.
@@ -1536,7 +1536,7 @@ Horses' legs were then battered by the prancing—the prancing of their mighty.
 [https://torahapp.org/share/book/Judges/r/5:23](https://torahapp.org/share/book/Judges/r/5:23)
 
 
-א֣וֹרוּ מֵר֗וֹז אָמַר֙ מַלְאַ֣ךְ יְהֹוָ֔ה אֹ֥רוּ אָר֖וֹר יֹשְׁבֶ֑יהָכִּ֤י לֹֽא־בָ֙אוּ֙ לְעֶזְרַ֣ת יְהֹוָ֔הלְעֶזְרַ֥ת יְהֹוָ֖ה בַּגִּבּוֹרִֽים׃
+א֣וֹרוּ מֵר֗וֹז אָמַר֙ מַלְאַ֣ךְ יְהֹוָ֔ה אֹ֥רוּ אָר֖וֹר יֹשְׁבֶ֑יהָ כִּ֤י לֹֽא־בָ֙אוּ֙ לְעֶזְרַ֣ת יְהֹוָ֔ה לְעֶזְרַ֥ת יְהֹוָ֖ה בַּגִּבּוֹרִֽים׃
 
 
 "Curse Meroz!" declares Adonoy's emissary, "Surely curse those who dwell in it!." For they failed to come to assist Adonoy, to assist Adonoy against the mighty warriors.
@@ -1547,7 +1547,7 @@ Horses' legs were then battered by the prancing—the prancing of their mighty.
 [https://torahapp.org/share/book/Judges/r/5:24](https://torahapp.org/share/book/Judges/r/5:24)
 
 
-תְּבֹרַךְ֙ מִנָּשִׁ֔ים יָעֵ֕ל אֵ֖שֶׁת חֶ֣בֶר הַקֵּינִ֑ימִנָּשִׁ֥ים בָּאֹ֖הֶל תְּבֹרָֽךְ׃
+תְּבֹרַךְ֙ מִנָּשִׁ֔ים יָעֵ֕ל אֵ֖שֶׁת חֶ֣בֶר הַקֵּינִ֑י מִנָּשִׁ֥ים בָּאֹ֖הֶל תְּבֹרָֽךְ׃
 
 
 Blessed by women is Yael, wife of Chever the Kenite, blessed by the women of the tent.
@@ -1558,7 +1558,7 @@ Blessed by women is Yael, wife of Chever the Kenite, blessed by the women of the
 [https://torahapp.org/share/book/Judges/r/5:25](https://torahapp.org/share/book/Judges/r/5:25)
 
 
-מַ֥יִם שָׁאַ֖ל חָלָ֣ב נָתָ֑נָהבְּסֵ֥פֶל אַדִּירִ֖ים הִקְרִ֥יבָה חֶמְאָֽה׃
+מַ֥יִם שָׁאַ֖ל חָלָ֣ב נָתָ֑נָה בְּסֵ֥פֶל אַדִּירִ֖ים הִקְרִ֥יבָה חֶמְאָֽה׃
 
 
 He requested water, but she gave milk; in an ornate cup she brought butter.
@@ -1569,7 +1569,7 @@ He requested water, but she gave milk; in an ornate cup she brought butter.
 [https://torahapp.org/share/book/Judges/r/5:26](https://torahapp.org/share/book/Judges/r/5:26)
 
 
-יָדָהּ֙ לַיָּתֵ֣ד תִּשְׁלַ֔חְנָהוִימִינָ֖הּ לְהַלְמ֣וּת עֲמֵלִ֑יםוְהָלְמָ֤ה סִֽיסְרָא֙ מָחֲקָ֣ה רֹאשׁ֔וֹוּמָחֲצָ֥ה וְחָלְפָ֖ה רַקָּתֽוֹ׃
+יָדָהּ֙ לַיָּתֵ֣ד תִּשְׁלַ֔חְנָה וִימִינָ֖הּ לְהַלְמ֣וּת עֲמֵלִ֑ים וְהָלְמָ֤ה סִֽיסְרָא֙ מָחֲקָ֣ה רֹאשׁ֔וֹ וּמָחֲצָ֥ה וְחָלְפָ֖ה רַקָּתֽוֹ׃
 
 
 She extended her hand to the peg, her right arm to batter the exhausted; she battered Sisera, penetrated his head, inflicted grievous injury, impaled his forehead.
@@ -1580,7 +1580,7 @@ She extended her hand to the peg, her right arm to batter the exhausted; she bat
 [https://torahapp.org/share/book/Judges/r/5:27](https://torahapp.org/share/book/Judges/r/5:27)
 
 
-בֵּ֣ין רַגְלֶ֔יהָ כָּרַ֥ע נָפַ֖ל שָׁכָ֑בבֵּ֤ין רַגְלֶ֙יהָ֙ כָּרַ֣ע נָפָ֔לבַּאֲשֶׁ֣ר כָּרַ֔ע שָׁ֖ם נָפַ֥ל שָׁדֽוּד׃
+בֵּ֣ין רַגְלֶ֔יהָ כָּרַ֥ע נָפַ֖ל שָׁכָ֑ב בֵּ֤ין רַגְלֶ֙יהָ֙ כָּרַ֣ע נָפָ֔ל בַּאֲשֶׁ֣ר כָּרַ֔ע שָׁ֖ם נָפַ֥ל שָׁדֽוּד׃
 
 
 Between her legs he crumpled, toppled prostrate; between her legs he crumpled, toppled where he had crumpled. There he toppled, ensnared.
@@ -1591,7 +1591,7 @@ Between her legs he crumpled, toppled prostrate; between her legs he crumpled, t
 [https://torahapp.org/share/book/Judges/r/5:28](https://torahapp.org/share/book/Judges/r/5:28)
 
 
-בְּעַד֩ הַחַלּ֨וֹן נִשְׁקְפָ֧ה וַתְּיַבֵּ֛ב אֵ֥ם סִֽיסְרָ֖א בְּעַ֣ד הָאֶשְׁנָ֑במַדּ֗וּעַ בֹּשֵׁ֤שׁ רִכְבּוֹ֙ לָב֔וֹאמַדּ֣וּעַ אֶֽחֱר֔וּ פַּעֲמֵ֖י מַרְכְּבוֹתָֽיו׃
+בְּעַד֩ הַחַלּ֨וֹן נִשְׁקְפָ֧ה וַתְּיַבֵּ֛ב אֵ֥ם סִֽיסְרָ֖א בְּעַ֣ד הָאֶשְׁנָ֑ב מַדּ֗וּעַ בֹּשֵׁ֤שׁ רִכְבּוֹ֙ לָב֔וֹא מַדּ֣וּעַ אֶֽחֱר֔וּ פַּעֲמֵ֖י מַרְכְּבוֹתָֽיו׃
 
 
 Through the window, Sisera's mother watched, moaning, through the lattice. "Why is his chariot so long in coming? Why are the wheels of his chariot delayed?"
@@ -1602,7 +1602,7 @@ Through the window, Sisera's mother watched, moaning, through the lattice. "Why 
 [https://torahapp.org/share/book/Judges/r/5:29](https://torahapp.org/share/book/Judges/r/5:29)
 
 
-חַכְמ֥וֹת שָׂרוֹתֶ֖יהָ תַּעֲנֶ֑ינָּהאַף־הִ֕יא תָּשִׁ֥יב אֲמָרֶ֖יהָ לָֽהּ׃
+חַכְמ֥וֹת שָׂרוֹתֶ֖יהָ תַּעֲנֶ֑ינָּה אַף־הִ֕יא תָּשִׁ֥יב אֲמָרֶ֖יהָ לָֽהּ׃
 
 
 The wise among her ladies responded to her; indeed, she stated, in reply to herself:
@@ -1613,7 +1613,7 @@ The wise among her ladies responded to her; indeed, she stated, in reply to hers
 [https://torahapp.org/share/book/Judges/r/5:30](https://torahapp.org/share/book/Judges/r/5:30)
 
 
-הֲלֹ֨א יִמְצְא֜וּ יְחַלְּק֣וּ שָׁלָ֗לרַ֤חַם רַחֲמָתַ֙יִם֙ לְרֹ֣אשׁ גֶּ֔בֶרשְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔אשְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑הצֶ֥בַע רִקְמָתַ֖יִם לְצַוְּארֵ֥י שָׁלָֽל׃
+הֲלֹ֨א יִמְצְא֜וּ יְחַלְּק֣וּ שָׁלָ֗ל רַ֤חַם רַחֲמָתַ֙יִם֙ לְרֹ֣אשׁ גֶּ֔בֶר שְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔א שְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑ה צֶ֥בַע רִקְמָתַ֖יִם לְצַוְּארֵ֥י שָׁלָֽל׃
 
 
 Are they not finding and dividing the pillage? A womb [woman] or two for each man, richly colored pillage for Sisera, richly colored embroidered pillage. Richly colored embroidery for the necks of the pillagers.
@@ -1624,7 +1624,7 @@ Are they not finding and dividing the pillage? A womb [woman] or two for each ma
 [https://torahapp.org/share/book/Judges/r/5:31](https://torahapp.org/share/book/Judges/r/5:31)
 
 
-כֵּ֠ן יֹאבְד֤וּ כׇל־אוֹיְבֶ֙יךָ֙ יְהֹוָ֔ה וְאֹ֣הֲבָ֔יו כְּצֵ֥את הַשֶּׁ֖מֶשׁ בִּגְבֻרָת֑וֹוַתִּשְׁקֹ֥ט הָאָ֖רֶץ אַרְבָּעִ֥ים שָׁנָֽה׃{פ}
+כֵּ֠ן יֹאבְד֤וּ כׇל־אוֹיְבֶ֙יךָ֙ יְהֹוָ֔ה וְאֹ֣הֲבָ֔יו כְּצֵ֥את הַשֶּׁ֖מֶשׁ בִּגְבֻרָת֑וֹ וַתִּשְׁקֹ֥ט הָאָ֖רֶץ אַרְבָּעִ֥ים שָׁנָֽה׃ {פ}
 
 
 So may all your enemies perish, Adonoy; but those who love him—[shall be as radiant] as the sun emerging in its full power. The land was tranquil for forty years.
@@ -1649,7 +1649,7 @@ The Bnei Yisroel acted wickedly in Adonoy's eyes. Adonoy delivered them into the
 [https://torahapp.org/share/book/Judges/r/6:2](https://torahapp.org/share/book/Judges/r/6:2)
 
 
-וַתָּ֥עׇז יַד־מִדְיָ֖ן עַל־יִשְׂרָאֵ֑ל מִפְּנֵ֨י מִדְיָ֜ן עָשׂ֥וּ לָהֶ֣ם**׀** בְּנֵ֣י יִשְׂרָאֵ֗ל אֶת־הַמִּנְהָרוֹת֙ אֲשֶׁ֣ר בֶּהָרִ֔ים וְאֶת־הַמְּעָר֖וֹת וְאֶת־הַמְּצָדֽוֹת׃
+וַתָּ֥עׇז יַד־מִדְיָ֖ן עַל־יִשְׂרָאֵ֑ל מִפְּנֵ֨י מִדְיָ֜ן עָשׂ֥וּ לָהֶ֣ם **׀** בְּנֵ֣י יִשְׂרָאֵ֗ל אֶת־הַמִּנְהָרוֹת֙ אֲשֶׁ֣ר בֶּהָרִ֔ים וְאֶת־הַמְּעָר֖וֹת וְאֶת־הַמְּצָדֽוֹת׃
 
 
 The hand of Midyon overpowered Yisroel. Because of Midyon, the Bnei Yisroel made themselves mountain retreats, caves and stockades.
@@ -1693,7 +1693,7 @@ For they moved up with their cattle and tents, they came as thick as locusts; th
 [https://torahapp.org/share/book/Judges/r/6:6](https://torahapp.org/share/book/Judges/r/6:6)
 
 
-וַיִּדַּ֧ל יִשְׂרָאֵ֛ל מְאֹ֖ד מִפְּנֵ֣י מִדְיָ֑ן וַיִּזְעֲק֥וּ בְנֵי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָֽה׃{פ}
+וַיִּדַּ֧ל יִשְׂרָאֵ֛ל מְאֹ֖ד מִפְּנֵ֣י מִדְיָ֑ן וַיִּזְעֲק֥וּ בְנֵי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָֽה׃ {פ}
 
 
 The Yisroelites were extremely impoverished because of Midyon. The Bnei Yisroel cried out to Adonoy.
@@ -1715,7 +1715,7 @@ It happened that when the Bnei Yisroel cried out to Adonoy concerning Midyon.
 [https://torahapp.org/share/book/Judges/r/6:8](https://torahapp.org/share/book/Judges/r/6:8)
 
 
-וַיִּשְׁלַ֧ח יְהֹוָ֛ה אִ֥ישׁ נָבִ֖יא אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַיֹּ֨אמֶר לָהֶ֜ם כֹּה־אָמַ֥ר יְהֹוָ֣ה**׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אָנֹכִ֞י הֶעֱלֵ֤יתִי אֶתְכֶם֙ מִמִּצְרַ֔יִם וָאֹצִ֥יא אֶתְכֶ֖ם מִבֵּ֥ית עֲבָדִֽים׃
+וַיִּשְׁלַ֧ח יְהֹוָ֛ה אִ֥ישׁ נָבִ֖יא אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַיֹּ֨אמֶר לָהֶ֜ם כֹּה־אָמַ֥ר יְהֹוָ֣ה **׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אָנֹכִ֞י הֶעֱלֵ֤יתִי אֶתְכֶם֙ מִמִּצְרַ֔יִם וָאֹצִ֥יא אֶתְכֶ֖ם מִבֵּ֥ית עֲבָדִֽים׃
 
 
 Adonoy sent a prophet to the Bnei Yisroel who said to them, "The following said Adonoy, God of Yisroel: 'I raised you up from Egypt, and delivered you from the house of bondage.
@@ -1737,7 +1737,7 @@ I rescued you from the hand of Egypt and from the hand of all those who oppresse
 [https://torahapp.org/share/book/Judges/r/6:10](https://torahapp.org/share/book/Judges/r/6:10)
 
 
-וָאֹמְרָ֣ה לָכֶ֗ם אֲנִי֙ יְהֹוָ֣ה אֱלֹהֵיכֶ֔ם לֹ֤א תִֽירְאוּ֙ אֶת־אֱלֹהֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֥ר אַתֶּ֖ם יוֹשְׁבִ֣ים בְּאַרְצָ֑ם וְלֹ֥א שְׁמַעְתֶּ֖ם בְּקוֹלִֽי׃{פ}
+וָאֹמְרָ֣ה לָכֶ֗ם אֲנִי֙ יְהֹוָ֣ה אֱלֹהֵיכֶ֔ם לֹ֤א תִֽירְאוּ֙ אֶת־אֱלֹהֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֥ר אַתֶּ֖ם יוֹשְׁבִ֣ים בְּאַרְצָ֑ם וְלֹ֥א שְׁמַעְתֶּ֖ם בְּקוֹלִֽי׃ {פ}
 
 
 I said to you: I am Adonoy, your God, do not revere the gods of the Emorites in whose land you dwell. But you have not heeded my call.""
@@ -1836,7 +1836,7 @@ Please do not depart from here until I return to you, and bring out my gift and 
 [https://torahapp.org/share/book/Judges/r/6:19](https://torahapp.org/share/book/Judges/r/6:19)
 
 
-וְגִדְע֣וֹן בָּ֗א וַיַּ֤עַשׂ גְּדִֽי־עִזִּים֙ וְאֵיפַת־קֶ֣מַח מַצּ֔וֹת הַבָּשָׂר֙ שָׂ֣ם בַּסַּ֔ל וְהַמָּרַ֖ק שָׂ֣ם בַּפָּר֑וּר וַיּוֹצֵ֥א אֵלָ֛יו אֶל־תַּ֥חַת הָאֵלָ֖ה וַיַּגַּֽשׁ׃{פ}
+וְגִדְע֣וֹן בָּ֗א וַיַּ֤עַשׂ גְּדִֽי־עִזִּים֙ וְאֵיפַת־קֶ֣מַח מַצּ֔וֹת הַבָּשָׂר֙ שָׂ֣ם בַּסַּ֔ל וְהַמָּרַ֖ק שָׂ֣ם בַּפָּר֑וּר וַיּוֹצֵ֥א אֵלָ֛יו אֶל־תַּ֥חַת הָאֵלָ֖ה וַיַּגַּֽשׁ׃ {פ}
 
 
 Gidon came, and prepared a kid, and matzohs containing an *eiphah* of flour. He placed the meat in a basket, and put soup in a pot. He brought them out to him under the terebinth, and presented them.
@@ -1891,7 +1891,7 @@ Adonoy said to him, "Be at peace. Have no fear, you will not die."
 [https://torahapp.org/share/book/Judges/r/6:24](https://torahapp.org/share/book/Judges/r/6:24)
 
 
-וַיִּ֩בֶן֩ שָׁ֨ם גִּדְע֤וֹן מִזְבֵּ֙חַ֙ לַֽיהֹוָ֔ה וַיִּקְרָא־ל֥וֹ יְהֹוָ֖ה שָׁל֑וֹם עַ֚ד הַיּ֣וֹם הַזֶּ֔ה עוֹדֶ֕נּוּ בְּעׇפְרָ֖ת אֲבִ֥י הָעֶזְרִֽי׃{ס}
+וַיִּ֩בֶן֩ שָׁ֨ם גִּדְע֤וֹן מִזְבֵּ֙חַ֙ לַֽיהֹוָ֔ה וַיִּקְרָא־ל֥וֹ יְהֹוָ֖ה שָׁל֑וֹם עַ֚ד הַיּ֣וֹם הַזֶּ֔ה עוֹדֶ֕נּוּ בְּעׇפְרָ֖ת אֲבִ֥י הָעֶזְרִֽי׃ {ס}
 
 
 Gidon built an altar to Adonoy there, and entitled it 'Adonoy is peace'. Until today, it remains in Ophrah of Avi the Ezrite.
@@ -1968,7 +1968,7 @@ The townspeople said to Yoash, "Bring your son out to be executed, because he sm
 [https://torahapp.org/share/book/Judges/r/6:31](https://torahapp.org/share/book/Judges/r/6:31)
 
 
-וַיֹּ֣אמֶר יוֹאָ֡שׁ לְכֹל֩ אֲשֶׁר־עָמְד֨וּ עָלָ֜יו הַאַתֶּ֣ם**׀** תְּרִיב֣וּן לַבַּ֗עַל אִם־אַתֶּם֙ תּוֹשִׁיע֣וּן אוֹת֔וֹ אֲשֶׁ֨ר יָרִ֥יב ל֛וֹ יוּמַ֖ת עַד־הַבֹּ֑קֶר אִם־אֱלֹהִ֥ים הוּא֙ יָ֣רֶב ל֔וֹ כִּ֥י נָתַ֖ץ אֶֽת־מִזְבְּחֽוֹ׃
+וַיֹּ֣אמֶר יוֹאָ֡שׁ לְכֹל֩ אֲשֶׁר־עָמְד֨וּ עָלָ֜יו הַאַתֶּ֣ם **׀** תְּרִיב֣וּן לַבַּ֗עַל אִם־אַתֶּם֙ תּוֹשִׁיע֣וּן אוֹת֔וֹ אֲשֶׁ֨ר יָרִ֥יב ל֛וֹ יוּמַ֖ת עַד־הַבֹּ֑קֶר אִם־אֱלֹהִ֥ים הוּא֙ יָ֣רֶב ל֔וֹ כִּ֥י נָתַ֖ץ אֶֽת־מִזְבְּחֽוֹ׃
 
 
 Yoash retorted to everyone confronting him, "You want to fight for the Baal? You want to avenge him? Whoever fights for him will be executed! Wait until morning. If he is a Adonoy, let him fight for himself, since his altar was smashed."
@@ -1979,7 +1979,7 @@ Yoash retorted to everyone confronting him, "You want to fight for the Baal? You
 [https://torahapp.org/share/book/Judges/r/6:32](https://torahapp.org/share/book/Judges/r/6:32)
 
 
-וַיִּקְרָא־ל֥וֹ בַיּוֹם־הַה֖וּא יְרֻבַּ֣עַל לֵאמֹ֑ר יָ֤רֶב בּוֹ֙ הַבַּ֔עַל כִּ֥י נָתַ֖ץ אֶֽת־מִזְבְּחֽוֹ׃{ס}
+וַיִּקְרָא־ל֥וֹ בַיּוֹם־הַה֖וּא יְרֻבַּ֣עַל לֵאמֹ֑ר יָ֤רֶב בּוֹ֙ הַבַּ֔עַל כִּ֥י נָתַ֖ץ אֶֽת־מִזְבְּחֽוֹ׃ {ס}
 
 
 He called him, that day, 'Yerubaal', as if to say, "Let the Baal fight against him, since he smashed his altar."
@@ -2067,7 +2067,7 @@ Then Gidon said to God, "Do not be angry with me, and permit me to speak just on
 [https://torahapp.org/share/book/Judges/r/6:40](https://torahapp.org/share/book/Judges/r/6:40)
 
 
-וַיַּ֧עַשׂ אֱלֹהִ֛ים כֵּ֖ן בַּלַּ֣יְלָה הַה֑וּא וַֽיְהִי־חֹ֤רֶב אֶל־הַגִּזָּה֙ לְבַדָּ֔הּ וְעַל־כׇּל־הָאָ֖רֶץ הָ֥יָה טָֽל׃{פ}
+וַיַּ֧עַשׂ אֱלֹהִ֛ים כֵּ֖ן בַּלַּ֣יְלָה הַה֑וּא וַֽיְהִי־חֹ֤רֶב אֶל־הַגִּזָּה֙ לְבַדָּ֔הּ וְעַל־כׇּל־הָאָ֖רֶץ הָ֥יָה טָֽל׃ {פ}
 
 
 God did just that on that night; only the fleece was dry, while there was dew all over the ground.
@@ -2081,7 +2081,7 @@ God did just that on that night; only the fleece was dry, while there was dew al
 [https://torahapp.org/share/book/Judges/r/7:1](https://torahapp.org/share/book/Judges/r/7:1)
 
 
-וַיַּשְׁכֵּ֨ם יְרֻבַּ֜עַל ה֣וּא גִדְע֗וֹן וְכׇל־הָעָם֙ אֲשֶׁ֣ר אִתּ֔וֹ וַֽיַּחֲנ֖וּ עַל־עֵ֣ין חֲרֹ֑ד וּמַחֲנֵ֤ה מִדְיָן֙ הָיָה־ל֣וֹ מִצָּפ֔וֹן מִגִּבְעַ֥ת הַמּוֹרֶ֖ה בָּעֵֽמֶק׃{ס}
+וַיַּשְׁכֵּ֨ם יְרֻבַּ֜עַל ה֣וּא גִדְע֗וֹן וְכׇל־הָעָם֙ אֲשֶׁ֣ר אִתּ֔וֹ וַֽיַּחֲנ֖וּ עַל־עֵ֣ין חֲרֹ֑ד וּמַחֲנֵ֤ה מִדְיָן֙ הָיָה־ל֣וֹ מִצָּפ֔וֹן מִגִּבְעַ֥ת הַמּוֹרֶ֖ה בָּעֵֽמֶק׃ {ס}
 
 
 Yerubaal—Gidon, rose early, with all the people who accompanied him, and they camped at Ein Charod. The Midyonite camp was situated north of signal valley ridge.
@@ -2103,7 +2103,7 @@ Adonoy said to Gidon, "There are too many people with you for me to deliver the 
 [https://torahapp.org/share/book/Judges/r/7:3](https://torahapp.org/share/book/Judges/r/7:3)
 
 
-וְעַתָּ֗ה קְרָ֨א נָ֜א בְּאׇזְנֵ֤י הָעָם֙ לֵאמֹ֔ר מִֽי־יָרֵ֣א וְחָרֵ֔ד יָשֹׁ֥ב וְיִצְפֹּ֖ר מֵהַ֣ר הַגִּלְעָ֑ד וַיָּ֣שׇׁב מִן־הָעָ֗ם עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙ אֶ֔לֶף וַעֲשֶׂ֥רֶת אֲלָפִ֖ים נִשְׁאָֽרוּ׃{ס}
+וְעַתָּ֗ה קְרָ֨א נָ֜א בְּאׇזְנֵ֤י הָעָם֙ לֵאמֹ֔ר מִֽי־יָרֵ֣א וְחָרֵ֔ד יָשֹׁ֥ב וְיִצְפֹּ֖ר מֵהַ֣ר הַגִּלְעָ֑ד וַיָּ֣שׇׁב מִן־הָעָ֗ם עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙ אֶ֔לֶף וַעֲשֶׂ֥רֶת אֲלָפִ֖ים נִשְׁאָֽרוּ׃ {ס}
 
 
 Now, please announce in the ears of the people, saying: 'Anyone trembling with fear may return in the morning from Mount Gilod.'" Twenty two thousand of the people returned, ten thousand remained.
@@ -2114,7 +2114,7 @@ Now, please announce in the ears of the people, saying: 'Anyone trembling with f
 [https://torahapp.org/share/book/Judges/r/7:4](https://torahapp.org/share/book/Judges/r/7:4)
 
 
-וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־גִּדְע֗וֹן עוֹד֮ הָעָ֣ם רָב֒ הוֹרֵ֤ד אוֹתָם֙ אֶל־הַמַּ֔יִם וְאֶצְרְפֶ֥נּוּ לְךָ֖ שָׁ֑ם וְהָיָ֡ה אֲשֶׁר֩ אֹמַ֨ר אֵלֶ֜יךָ זֶ֣ה**׀** יֵלֵ֣ךְ אִתָּ֗ךְ ה֚וּא יֵלֵ֣ךְ אִתָּ֔ךְ וְכֹ֨ל אֲשֶׁר־אֹמַ֜ר אֵלֶ֗יךָ זֶ֚ה לֹא־יֵלֵ֣ךְ עִמָּ֔ךְ ה֖וּא לֹ֥א יֵלֵֽךְ׃
+וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־גִּדְע֗וֹן עוֹד֮ הָעָ֣ם רָב֒ הוֹרֵ֤ד אוֹתָם֙ אֶל־הַמַּ֔יִם וְאֶצְרְפֶ֥נּוּ לְךָ֖ שָׁ֑ם וְהָיָ֡ה אֲשֶׁר֩ אֹמַ֨ר אֵלֶ֜יךָ זֶ֣ה **׀** יֵלֵ֣ךְ אִתָּ֗ךְ ה֚וּא יֵלֵ֣ךְ אִתָּ֔ךְ וְכֹ֨ל אֲשֶׁר־אֹמַ֜ר אֵלֶ֗יךָ זֶ֚ה לֹא־יֵלֵ֣ךְ עִמָּ֔ךְ ה֖וּא לֹ֥א יֵלֵֽךְ׃
 
 
 Adonoy then said to Gidon, "There are still too many people. Lead them down to the water, where I shall purge them for you there. And it shall be; when I say to you this one goes with you, he will go with you. And when I say to you this one does not go with you, he will not go."
@@ -2136,7 +2136,7 @@ He led the people down to the water. Adonoy said to Gidon, "Anyone who laps up t
 [https://torahapp.org/share/book/Judges/r/7:6](https://torahapp.org/share/book/Judges/r/7:6)
 
 
-וַיְהִ֗י מִסְפַּ֞ר הַֽמְלַקְקִ֤ים בְּיָדָם֙ אֶל־פִּיהֶ֔ם שְׁלֹ֥שׁ מֵא֖וֹת אִ֑ישׁ וְכֹל֙ יֶ֣תֶר הָעָ֔ם כָּרְע֥וּ עַל־בִּרְכֵיהֶ֖ם לִשְׁתּ֥וֹת מָֽיִם׃{ס}
+וַיְהִ֗י מִסְפַּ֞ר הַֽמְלַקְקִ֤ים בְּיָדָם֙ אֶל־פִּיהֶ֔ם שְׁלֹ֥שׁ מֵא֖וֹת אִ֑ישׁ וְכֹל֙ יֶ֣תֶר הָעָ֔ם כָּרְע֥וּ עַל־בִּרְכֵיהֶ֖ם לִשְׁתּ֥וֹת מָֽיִם׃ {ס}
 
 
 The number of those who lapped from hand to mouth: were three hundred men. All the rest of the people bent forward while on their knees to drink water.
@@ -2158,7 +2158,7 @@ Adonoy said to Gidon, "With the three hundred man who lap up I will save you, an
 [https://torahapp.org/share/book/Judges/r/7:8](https://torahapp.org/share/book/Judges/r/7:8)
 
 
-וַיִּקְח֣וּ אֶת־צֵדָה֩ הָעָ֨ם בְּיָדָ֜ם וְאֵ֣ת שׁוֹפְרֹֽתֵיהֶ֗ם וְאֵ֨ת כׇּל־אִ֤ישׁ יִשְׂרָאֵל֙ שִׁלַּח֙ אִ֣ישׁ לְאֹֽהָלָ֔יו וּבִשְׁלֹשׁ־מֵא֥וֹת הָאִ֖ישׁ הֶחֱזִ֑יק וּמַחֲנֵ֣ה מִדְיָ֔ן הָ֥יָה ל֖וֹ מִתַּ֥חַת בָּעֵֽמֶק׃{פ}
+וַיִּקְח֣וּ אֶת־צֵדָה֩ הָעָ֨ם בְּיָדָ֜ם וְאֵ֣ת שׁוֹפְרֹֽתֵיהֶ֗ם וְאֵ֨ת כׇּל־אִ֤ישׁ יִשְׂרָאֵל֙ שִׁלַּח֙ אִ֣ישׁ לְאֹֽהָלָ֔יו וּבִשְׁלֹשׁ־מֵא֥וֹת הָאִ֖ישׁ הֶחֱזִ֑יק וּמַחֲנֵ֣ה מִדְיָ֔ן הָ֥יָה ל֖וֹ מִתַּ֥חַת בָּעֵֽמֶק׃ {פ}
 
 
 They took the people's provisions in hand, and their *shofars*. He sent all the rest of the men of Yisroel, each of them to his tent, and retained the three hundred men. The Midyonite camp was in the valley below.
@@ -2224,7 +2224,7 @@ Gidon came close, and behold a man was describing a dream to his friend. He said
 [https://torahapp.org/share/book/Judges/r/7:14](https://torahapp.org/share/book/Judges/r/7:14)
 
 
-וַיַּ֨עַן רֵעֵ֤הוּ וַיֹּ֙אמֶר֙ אֵ֣ין זֹ֔את בִּלְתִּ֗י אִם־חֶ֛רֶב גִּדְע֥וֹן בֶּן־יוֹאָ֖שׁ אִ֣ישׁ יִשְׂרָאֵ֑ל נָתַ֤ן הָאֱלֹהִים֙ בְּיָד֔וֹ אֶת־מִדְיָ֖ן וְאֶת־כׇּל־הַֽמַּחֲנֶֽה׃{פ}
+וַיַּ֨עַן רֵעֵ֤הוּ וַיֹּ֙אמֶר֙ אֵ֣ין זֹ֔את בִּלְתִּ֗י אִם־חֶ֛רֶב גִּדְע֥וֹן בֶּן־יוֹאָ֖שׁ אִ֣ישׁ יִשְׂרָאֵ֑ל נָתַ֤ן הָאֱלֹהִים֙ בְּיָד֔וֹ אֶת־מִדְיָ֖ן וְאֶת־כׇּל־הַֽמַּחֲנֶֽה׃ {פ}
 
 
 His friend replied, saying, "This can be nothing but the sword of Gidon ben Yoash, the man of Yisroel. Adonoy has delivered into his hand Midyon and the entire camp."
@@ -2268,7 +2268,7 @@ He told them, "Watch me, and follow suit. See, when I reach the periphery of the
 [https://torahapp.org/share/book/Judges/r/7:18](https://torahapp.org/share/book/Judges/r/7:18)
 
 
-וְתָֽקַעְתִּי֙ בַּשּׁוֹפָ֔ר אָנֹכִ֖י וְכׇל־אֲשֶׁ֣ר אִתִּ֑י וּתְקַעְתֶּ֨ם בַּשּׁוֹפָר֜וֹת גַּם־אַתֶּ֗ם סְבִיבוֹת֙ כׇּל־הַֽמַּחֲנֶ֔ה וַאֲמַרְתֶּ֖ם לַיהֹוָ֥ה וּלְגִדְעֽוֹן׃{פ}
+וְתָֽקַעְתִּי֙ בַּשּׁוֹפָ֔ר אָנֹכִ֖י וְכׇל־אֲשֶׁ֣ר אִתִּ֑י וּתְקַעְתֶּ֨ם בַּשּׁוֹפָר֜וֹת גַּם־אַתֶּ֗ם סְבִיבוֹת֙ כׇּל־הַֽמַּחֲנֶ֔ה וַאֲמַרְתֶּ֖ם לַיהֹוָ֥ה וּלְגִדְעֽוֹן׃ {פ}
 
 
 When I sound the shofar blast—I, and everyone with me—you sound the shofars as well, around the entire perimeter of the camp, and shout, 'For Adonoy, and for Gidon!"
@@ -2447,7 +2447,7 @@ He ascended from there to Penueil, and made a similar appeal to them; the people
 [https://torahapp.org/share/book/Judges/r/8:9](https://torahapp.org/share/book/Judges/r/8:9)
 
 
-וַיֹּ֛אמֶר גַּם־לְאַנְשֵׁ֥י פְנוּאֵ֖ל לֵאמֹ֑ר בְּשׁוּבִ֣י בְשָׁל֔וֹם אֶתֹּ֖ץ אֶת־הַמִּגְדָּ֥ל הַזֶּֽה׃{פ}
+וַיֹּ֛אמֶר גַּם־לְאַנְשֵׁ֥י פְנוּאֵ֖ל לֵאמֹ֑ר בְּשׁוּבִ֣י בְשָׁל֔וֹם אֶתֹּ֖ץ אֶת־הַמִּגְדָּ֥ל הַזֶּֽה׃ {פ}
 
 
 He replied to the people of Penueil as well, saying, "Upon my peaceful return, I shall demolish this tower."
@@ -2480,7 +2480,7 @@ Gidon ascended by way of the tent dwellers east of Novach and Yagbeha. He struck
 [https://torahapp.org/share/book/Judges/r/8:12](https://torahapp.org/share/book/Judges/r/8:12)
 
 
-וַיָּנֻ֗סוּ זֶ֚בַח וְצַלְמֻנָּ֔ע וַיִּרְדֹּ֖ף אַחֲרֵיהֶ֑ם וַיִּלְכֹּ֞ד אֶת־שְׁנֵ֣י**׀** מַלְכֵ֣י מִדְיָ֗ן אֶת־זֶ֙בַח֙ וְאֶת־צַלְמֻנָּ֔ע וְכׇל־הַֽמַּחֲנֶ֖ה הֶחֱרִֽיד׃
+וַיָּנֻ֗סוּ זֶ֚בַח וְצַלְמֻנָּ֔ע וַיִּרְדֹּ֖ף אַחֲרֵיהֶ֑ם וַיִּלְכֹּ֞ד אֶת־שְׁנֵ֣י **׀** מַלְכֵ֣י מִדְיָ֗ן אֶת־זֶ֙בַח֙ וְאֶת־צַלְמֻנָּ֔ע וְכׇל־הַֽמַּחֲנֶ֖ה הֶחֱרִֽיד׃
 
 
 Zevach and Tzalmuna fled, and he pursued them. He captured the two Midyonite kings, Zevach and Tzalmuna, terrorizing the entire camp.
@@ -2579,7 +2579,7 @@ He said to his first born, Yeser, "Get up and kill them!" But the boy would not 
 [https://torahapp.org/share/book/Judges/r/8:21](https://torahapp.org/share/book/Judges/r/8:21)
 
 
-וַיֹּ֜אמֶר זֶ֣בַח וְצַלְמֻנָּ֗ע ק֤וּם אַתָּה֙ וּפְגַע־בָּ֔נוּ כִּ֥י כָאִ֖ישׁ גְּבוּרָת֑וֹ וַיָּ֣קׇם גִּדְע֗וֹן וַֽיַּהֲרֹג֙ אֶת־זֶ֣בַח וְאֶת־צַלְמֻנָּ֔ע וַיִּקַּח֙ אֶת־הַשַּׂ֣הֲרֹנִ֔ים אֲשֶׁ֖ר בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם׃{פ}
+וַיֹּ֜אמֶר זֶ֣בַח וְצַלְמֻנָּ֗ע ק֤וּם אַתָּה֙ וּפְגַע־בָּ֔נוּ כִּ֥י כָאִ֖ישׁ גְּבוּרָת֑וֹ וַיָּ֣קׇם גִּדְע֗וֹן וַֽיַּהֲרֹג֙ אֶת־זֶ֣בַח וְאֶת־צַלְמֻנָּ֔ע וַיִּקַּח֙ אֶת־הַשַּׂ֣הֲרֹנִ֔ים אֲשֶׁ֖ר בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם׃ {פ}
 
 
 Zevach and Tzalmuna declared, "You get up and execute us, for strength is determined by manliness." Gidon rose and executed Zevach and Tzalmona, and confiscated the crescent chains on their camels' necks.
@@ -2656,7 +2656,7 @@ Gidon fashioned this into an apron, and exhibited it in his city, Ophrah. All of
 [https://torahapp.org/share/book/Judges/r/8:28](https://torahapp.org/share/book/Judges/r/8:28)
 
 
-וַיִּכָּנַ֣ע מִדְיָ֗ן לִפְנֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלֹ֥א יָסְפ֖וּ לָשֵׂ֣את רֹאשָׁ֑ם וַתִּשְׁקֹ֥ט הָאָ֛רֶץ אַרְבָּעִ֥ים שָׁנָ֖ה בִּימֵ֥י גִדְעֽוֹן׃{פ}
+וַיִּכָּנַ֣ע מִדְיָ֗ן לִפְנֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלֹ֥א יָסְפ֖וּ לָשֵׂ֣את רֹאשָׁ֑ם וַתִּשְׁקֹ֥ט הָאָ֛רֶץ אַרְבָּעִ֥ים שָׁנָ֖ה בִּימֵ֥י גִדְעֽוֹן׃ {פ}
 
 
 The Midyonites were subjugated to Yisroel, and no longer held their heads high. The land was tranquil forty years, throughout the days of Gidon.
@@ -2700,7 +2700,7 @@ His concubine at Shechem bore him a son as well, and he named him Avimelech.
 [https://torahapp.org/share/book/Judges/r/8:32](https://torahapp.org/share/book/Judges/r/8:32)
 
 
-וַיָּ֛מׇת גִּדְע֥וֹן בֶּן־יוֹאָ֖שׁ בְּשֵׂיבָ֣ה טוֹבָ֑ה וַיִּקָּבֵ֗ר בְּקֶ֙בֶר֙ יוֹאָ֣שׁ אָבִ֔יו בְּעׇפְרָ֖ה אֲבִ֥י הָעֶזְרִֽי׃{פ}
+וַיָּ֛מׇת גִּדְע֥וֹן בֶּן־יוֹאָ֖שׁ בְּשֵׂיבָ֣ה טוֹבָ֑ה וַיִּקָּבֵ֗ר בְּקֶ֙בֶר֙ יוֹאָ֣שׁ אָבִ֔יו בְּעׇפְרָ֖ה אֲבִ֥י הָעֶזְרִֽי׃ {פ}
 
 
 Gidon ben Yoash died in fortunate old age. He was buried in the tomb of his father Yoash, in Ophrah of the Aviezrites.
@@ -2733,7 +2733,7 @@ The Bnei Yisroel did not remember Adonoy their God, Who had rescued them from th
 [https://torahapp.org/share/book/Judges/r/8:35](https://torahapp.org/share/book/Judges/r/8:35)
 
 
-וְלֹא־עָשׂ֣וּ חֶ֔סֶד עִם־בֵּ֥ית יְרֻבַּ֖עַל גִּדְע֑וֹן כְּכׇ֨ל־הַטּוֹבָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה עִם־יִשְׂרָאֵֽל׃{פ}
+וְלֹא־עָשׂ֣וּ חֶ֔סֶד עִם־בֵּ֥ית יְרֻבַּ֖עַל גִּדְע֑וֹן כְּכׇ֨ל־הַטּוֹבָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה עִם־יִשְׂרָאֵֽל׃ {פ}
 
 
 They did not act benevolently toward the house of Yerubaal Gidon, commensurate with all of the benefits he had brought to Yisroel.
@@ -2791,7 +2791,7 @@ They presented him with seventy silver coins from the temple of Baal Beris. Avim
 [https://torahapp.org/share/book/Judges/r/9:5](https://torahapp.org/share/book/Judges/r/9:5)
 
 
-וַיָּבֹ֤א בֵית־אָבִיו֙ עׇפְרָ֔תָה וַֽיַּהֲרֹ֞ג אֶת־אֶחָ֧יו בְּנֵי־יְרֻבַּ֛עַל שִׁבְעִ֥ים אִ֖ישׁ עַל־אֶ֣בֶן אֶחָ֑ת וַיִּוָּתֵ֞ר יוֹתָ֧ם בֶּן־יְרֻבַּ֛עַל הַקָּטֹ֖ן כִּ֥י נֶחְבָּֽא׃{ס}
+וַיָּבֹ֤א בֵית־אָבִיו֙ עׇפְרָ֔תָה וַֽיַּהֲרֹ֞ג אֶת־אֶחָ֧יו בְּנֵי־יְרֻבַּ֛עַל שִׁבְעִ֥ים אִ֖ישׁ עַל־אֶ֣בֶן אֶחָ֑ת וַיִּוָּתֵ֞ר יוֹתָ֧ם בֶּן־יְרֻבַּ֛עַל הַקָּטֹ֖ן כִּ֥י נֶחְבָּֽא׃ {ס}
 
 
 He arrived at his father's house at Ophrah, and murdered his brothers, the sons of Yerubaal—seventy men on a single rock. The youngest, Yosam ben Yerubaal, survived by concealing himself.
@@ -2967,7 +2967,7 @@ But if not, let a flame burst forth from Avimelech and engulf the men of Shechem
 [https://torahapp.org/share/book/Judges/r/9:21](https://torahapp.org/share/book/Judges/r/9:21)
 
 
-וַיָּ֣נׇס יוֹתָ֔ם וַיִּבְרַ֖ח וַיֵּ֣לֶךְ בְּאֵ֑רָה וַיֵּ֣שֶׁב שָׁ֔ם מִפְּנֵ֖י אֲבִימֶ֥לֶךְ אָחִֽיו׃{פ}
+וַיָּ֣נׇס יוֹתָ֔ם וַיִּבְרַ֖ח וַיֵּ֣לֶךְ בְּאֵ֑רָה וַיֵּ֣שֶׁב שָׁ֔ם מִפְּנֵ֖י אֲבִימֶ֥לֶךְ אָחִֽיו׃ {פ}
 
 
 Yosam escaped and fled. He went to B'er, and remained there because of his brother Avimelech.
@@ -3011,7 +3011,7 @@ In retribution for the crime against the seventy sons of Yerubaal, placing the r
 [https://torahapp.org/share/book/Judges/r/9:25](https://torahapp.org/share/book/Judges/r/9:25)
 
 
-וַיָּשִׂ֣ימוּ לוֹ֩ בַעֲלֵ֨י שְׁכֶ֜ם מְאָֽרְבִ֗ים עַ֚ל רָאשֵׁ֣י הֶהָרִ֔ים וַֽיִּגְזְל֔וּ אֵ֛ת כׇּל־אֲשֶׁר־יַעֲבֹ֥ר עֲלֵיהֶ֖ם בַּדָּ֑רֶךְ וַיֻּגַּ֖ד לַאֲבִימֶֽלֶךְ׃{פ}
+וַיָּשִׂ֣ימוּ לוֹ֩ בַעֲלֵ֨י שְׁכֶ֜ם מְאָֽרְבִ֗ים עַ֚ל רָאשֵׁ֣י הֶהָרִ֔ים וַֽיִּגְזְל֔וּ אֵ֛ת כׇּל־אֲשֶׁר־יַעֲבֹ֥ר עֲלֵיהֶ֖ם בַּדָּ֑רֶךְ וַיֻּגַּ֖ד לַאֲבִימֶֽלֶךְ׃ {פ}
 
 
 The men of Shechem stationed guerrillas against him on the mountain tops, and they plundered everyone who passed their way. This was reported to Avimelech.
@@ -3044,7 +3044,7 @@ They went out to the fields, harvested their vineyards, pressed the grapes, and 
 [https://torahapp.org/share/book/Judges/r/9:28](https://torahapp.org/share/book/Judges/r/9:28)
 
 
-וַיֹּ֣אמֶר**׀** גַּ֣עַל בֶּן־עֶ֗בֶד מִֽי־אֲבִימֶ֤לֶךְ וּמִֽי־שְׁכֶם֙ כִּ֣י נַעַבְדֶ֔נּוּ הֲלֹ֥א בֶן־יְרֻבַּ֖עַל וּזְבֻ֣ל פְּקִיד֑וֹ עִבְד֗וּ אֶת־אַנְשֵׁ֤י חֲמוֹר֙ אֲבִ֣י שְׁכֶ֔ם וּמַדּ֖וּעַ נַעַבְדֶ֥נּוּ אֲנָֽחְנוּ׃
+וַיֹּ֣אמֶר **׀** גַּ֣עַל בֶּן־עֶ֗בֶד מִֽי־אֲבִימֶ֤לֶךְ וּמִֽי־שְׁכֶם֙ כִּ֣י נַעַבְדֶ֔נּוּ הֲלֹ֥א בֶן־יְרֻבַּ֖עַל וּזְבֻ֣ל פְּקִיד֑וֹ עִבְד֗וּ אֶת־אַנְשֵׁ֤י חֲמוֹר֙ אֲבִ֣י שְׁכֶ֔ם וּמַדּ֖וּעַ נַעַבְדֶ֥נּוּ אֲנָֽחְנוּ׃
 
 
 Ga'al ben Eved declared, "Who is Avimelech, and who is Shechem, that we must serve him? Is he not Yerubaal's son? And his henchman Zevul? Serve the people of Chamor, the father of Shechem, but why must we serve him?
@@ -3187,7 +3187,7 @@ Avimelech pursued him, and he fled from him. A great many fell dead, up to the g
 [https://torahapp.org/share/book/Judges/r/9:41](https://torahapp.org/share/book/Judges/r/9:41)
 
 
-וַיֵּ֥שֶׁב אֲבִימֶ֖לֶךְ בָּֽארוּמָ֑ה וַיְגָ֧רֶשׁ זְבֻ֛ל אֶת־גַּ֥עַל וְאֶת־אֶחָ֖יו מִשֶּׁ֥בֶת בִּשְׁכֶֽם׃{ס}
+וַיֵּ֥שֶׁב אֲבִימֶ֖לֶךְ בָּֽארוּמָ֑ה וַיְגָ֧רֶשׁ זְבֻ֛ל אֶת־גַּ֥עַל וְאֶת־אֶחָ֖יו מִשֶּׁ֥בֶת בִּשְׁכֶֽם׃ {ס}
 
 
 Avimelech settled in Arumah. Zevul ousted Ga'al and his cohorts from residence in Shechem.
@@ -3231,7 +3231,7 @@ Avimelech and the divisions accompanying him charged, and stationed themselves a
 [https://torahapp.org/share/book/Judges/r/9:45](https://torahapp.org/share/book/Judges/r/9:45)
 
 
-וַאֲבִימֶ֜לֶךְ נִלְחָ֣ם בָּעִ֗יר כֹּ֚ל הַיּ֣וֹם הַה֔וּא וַיִּלְכֹּד֙ אֶת־הָעִ֔יר וְאֶת־הָעָ֥ם אֲשֶׁר־בָּ֖הּ הָרָ֑ג וַיִּתֹּץ֙ אֶת־הָעִ֔יר וַיִּזְרָעֶ֖הָ מֶֽלַח׃{פ}
+וַאֲבִימֶ֜לֶךְ נִלְחָ֣ם בָּעִ֗יר כֹּ֚ל הַיּ֣וֹם הַה֔וּא וַיִּלְכֹּד֙ אֶת־הָעִ֔יר וְאֶת־הָעָ֥ם אֲשֶׁר־בָּ֖הּ הָרָ֑ג וַיִּתֹּץ֙ אֶת־הָעִ֔יר וַיִּזְרָעֶ֖הָ מֶֽלַח׃ {פ}
 
 
 Avimelech battled the city that entire day. He captured the city, and executed all the people in it. Then he demolished the city, and implanted it with salt.
@@ -3275,7 +3275,7 @@ Avimelech ascended Mount Tzalmon—he, and all the people accompanying him. Avim
 [https://torahapp.org/share/book/Judges/r/9:49](https://torahapp.org/share/book/Judges/r/9:49)
 
 
-וַיִּכְרְת֨וּ גַם־כׇּל־הָעָ֜ם אִ֣ישׁ שׂוֹכֹ֗ה וַיֵּ֨לְכ֜וּ אַחֲרֵ֤י אֲבִימֶ֙לֶךְ֙ וַיָּשִׂ֣ימוּ עַֽל־הַצְּרִ֔יחַ וַיַּצִּ֧יתוּ עֲלֵיהֶ֛ם אֶֽת־הַצְּרִ֖יחַ בָּאֵ֑שׁ וַיָּמֻ֜תוּ גַּ֣ם כׇּל־אַנְשֵׁ֧י מִֽגְדַּל־שְׁכֶ֛ם כְּאֶ֖לֶף אִ֥ישׁ וְאִשָּֽׁה׃{פ}
+וַיִּכְרְת֨וּ גַם־כׇּל־הָעָ֜ם אִ֣ישׁ שׂוֹכֹ֗ה וַיֵּ֨לְכ֜וּ אַחֲרֵ֤י אֲבִימֶ֙לֶךְ֙ וַיָּשִׂ֣ימוּ עַֽל־הַצְּרִ֔יחַ וַיַּצִּ֧יתוּ עֲלֵיהֶ֛ם אֶֽת־הַצְּרִ֖יחַ בָּאֵ֑שׁ וַיָּמֻ֜תוּ גַּ֣ם כׇּל־אַנְשֵׁ֧י מִֽגְדַּל־שְׁכֶ֛ם כְּאֶ֖לֶף אִ֥ישׁ וְאִשָּֽׁה׃ {פ}
 
 
 The people, too, cut their overhangings—everyone. They then proceeded behind Avimelech, placed them on the forest stockade, and set the stockade on fire with them. And they perished all the people of Migdal Shechem—as well—about one thousand men and women.
@@ -3330,7 +3330,7 @@ One woman flung a pestle shard on Avimelech's head, and smashed his skull.
 [https://torahapp.org/share/book/Judges/r/9:54](https://torahapp.org/share/book/Judges/r/9:54)
 
 
-וַיִּקְרָ֨א מְהֵרָ֜ה אֶל־הַנַּ֣עַר**׀** נֹשֵׂ֣א כֵלָ֗יו וַיֹּ֤אמֶר לוֹ֙ שְׁלֹ֤ף חַרְבְּךָ֙ וּמ֣וֹתְתֵ֔נִי פֶּן־יֹ֥אמְרוּ לִ֖י אִשָּׁ֣ה הֲרָגָ֑תְהוּ וַיִּדְקְרֵ֥הוּ נַעֲר֖וֹ וַיָּמֹֽת׃
+וַיִּקְרָ֨א מְהֵרָ֜ה אֶל־הַנַּ֣עַר **׀** נֹשֵׂ֣א כֵלָ֗יו וַיֹּ֤אמֶר לוֹ֙ שְׁלֹ֤ף חַרְבְּךָ֙ וּמ֣וֹתְתֵ֔נִי פֶּן־יֹ֥אמְרוּ לִ֖י אִשָּׁ֣ה הֲרָגָ֑תְהוּ וַיִּדְקְרֵ֥הוּ נַעֲר֖וֹ וַיָּמֹֽת׃
 
 
 He called quickly to the youth who served as his adjutant, and said to him, "Draw your sword and kill me, lest it be said of me 'A woman slew him.'" His youth stabbed him, and he expired.
@@ -3363,7 +3363,7 @@ God exacted retribution for Avimelech's evil deeds against his father—the murd
 [https://torahapp.org/share/book/Judges/r/9:57](https://torahapp.org/share/book/Judges/r/9:57)
 
 
-וְאֵ֗ת כׇּל־רָעַת֙ אַנְשֵׁ֣י שְׁכֶ֔ם הֵשִׁ֥יב אֱלֹהִ֖ים בְּרֹאשָׁ֑ם וַתָּבֹ֣א אֲלֵיהֶ֔ם קִֽלְלַ֖ת יוֹתָ֥ם בֶּן־יְרֻבָּֽעַל׃{פ}
+וְאֵ֗ת כׇּל־רָעַת֙ אַנְשֵׁ֣י שְׁכֶ֔ם הֵשִׁ֥יב אֱלֹהִ֖ים בְּרֹאשָׁ֑ם וַתָּבֹ֣א אֲלֵיהֶ֔ם קִֽלְלַ֖ת יוֹתָ֥ם בֶּן־יְרֻבָּֽעַל׃ {פ}
 
 
 And all the evil deeds of the people of Shechem, God brought to bear against them; they were stricken with the curse of Yosam ben Yerubaal.
@@ -3388,7 +3388,7 @@ After Avimelech, there arose, to save Yisroel, Tola ben Pua ben Dodo, a constitu
 [https://torahapp.org/share/book/Judges/r/10:2](https://torahapp.org/share/book/Judges/r/10:2)
 
 
-וַיִּשְׁפֹּט֙ אֶת־יִשְׂרָאֵ֔ל עֶשְׂרִ֥ים וְשָׁלֹ֖שׁ שָׁנָ֑ה וַיָּ֖מׇת וַיִּקָּבֵ֥ר בְּשָׁמִֽיר׃{פ}
+וַיִּשְׁפֹּט֙ אֶת־יִשְׂרָאֵ֔ל עֶשְׂרִ֥ים וְשָׁלֹ֖שׁ שָׁנָ֑ה וַיָּ֖מׇת וַיִּקָּבֵ֥ר בְּשָׁמִֽיר׃ {פ}
 
 
 He judged Yisroel twenty three years. He died, and was buried at Shomir.
@@ -3410,7 +3410,7 @@ After him, there rose Yair the Gilodite. He judged Yisroel twenty two years.
 [https://torahapp.org/share/book/Judges/r/10:4](https://torahapp.org/share/book/Judges/r/10:4)
 
 
-וַֽיְהִי־ל֞וֹ שְׁלֹשִׁ֣ים בָּנִ֗ים רֹֽכְבִים֙ עַל־שְׁלֹשִׁ֣ים עֲיָרִ֔ים וּשְׁלֹשִׁ֥ים עֲיָרִ֖ים לָהֶ֑ם לָהֶ֞ם יִקְרְא֣וּ**׀** חַוֺּ֣ת יָאִ֗יר עַ֚ד הַיּ֣וֹם הַזֶּ֔ה אֲשֶׁ֖ר בְּאֶ֥רֶץ הַגִּלְעָֽד׃
+וַֽיְהִי־ל֞וֹ שְׁלֹשִׁ֣ים בָּנִ֗ים רֹֽכְבִים֙ עַל־שְׁלֹשִׁ֣ים עֲיָרִ֔ים וּשְׁלֹשִׁ֥ים עֲיָרִ֖ים לָהֶ֑ם לָהֶ֞ם יִקְרְא֣וּ **׀** חַוֺּ֣ת יָאִ֗יר עַ֚ד הַיּ֣וֹם הַזֶּ֔ה אֲשֶׁ֖ר בְּאֶ֥רֶץ הַגִּלְעָֽד׃
 
 
 He had thirty sons, who rode thirty thoroughbreds, and owned thirty towns. They are entitled 'The towns of Yair' to this day, and are located in the territory of Gilod.
@@ -3421,7 +3421,7 @@ He had thirty sons, who rode thirty thoroughbreds, and owned thirty towns. They 
 [https://torahapp.org/share/book/Judges/r/10:5](https://torahapp.org/share/book/Judges/r/10:5)
 
 
-וַיָּ֣מׇת יָאִ֔יר וַיִּקָּבֵ֖ר בְּקָמֽוֹן׃{פ}
+וַיָּ֣מׇת יָאִ֔יר וַיִּקָּבֵ֖ר בְּקָמֽוֹן׃ {פ}
 
 
 Yair died, and was buried in Kamon.
@@ -3432,7 +3432,7 @@ Yair died, and was buried in Kamon.
 [https://torahapp.org/share/book/Judges/r/10:6](https://torahapp.org/share/book/Judges/r/10:6)
 
 
-וַיֹּסִ֣יפוּ**׀** בְּנֵ֣י יִשְׂרָאֵ֗ל לַעֲשׂ֣וֹת הָרַע֮ בְּעֵינֵ֣י יְהֹוָה֒ וַיַּעַבְד֣וּ אֶת־הַבְּעָלִ֣ים וְאֶת־הָעַשְׁתָּר֡וֹת וְאֶת־אֱלֹהֵ֣י אֲרָם֩ וְאֶת־אֱלֹהֵ֨י צִיד֜וֹן וְאֵ֣ת**׀** אֱלֹהֵ֣י מוֹאָ֗ב וְאֵת֙ אֱלֹהֵ֣י בְנֵֽי־עַמּ֔וֹן וְאֵ֖ת אֱלֹהֵ֣י פְלִשְׁתִּ֑ים וַיַּעַזְב֥וּ אֶת־יְהֹוָ֖ה וְלֹ֥א עֲבָדֽוּהוּ׃
+וַיֹּסִ֣יפוּ **׀** בְּנֵ֣י יִשְׂרָאֵ֗ל לַעֲשׂ֣וֹת הָרַע֮ בְּעֵינֵ֣י יְהֹוָה֒ וַיַּעַבְד֣וּ אֶת־הַבְּעָלִ֣ים וְאֶת־הָעַשְׁתָּר֡וֹת וְאֶת־אֱלֹהֵ֣י אֲרָם֩ וְאֶת־אֱלֹהֵ֨י צִיד֜וֹן וְאֵ֣ת **׀** אֱלֹהֵ֣י מוֹאָ֗ב וְאֵת֙ אֱלֹהֵ֣י בְנֵֽי־עַמּ֔וֹן וְאֵ֖ת אֱלֹהֵ֣י פְלִשְׁתִּ֑ים וַיַּעַזְב֥וּ אֶת־יְהֹוָ֖ה וְלֹ֥א עֲבָדֽוּהוּ׃
 
 
 The Bnei Yisroel resumed acting wickedly in Adonoy's eyes. They worshipped the Baals and Ashtaros; the deities of Arom, the deities of Tzidon, the deities of Moav, the deities of the Bnei Ammon, and the deities of the P'lishtim. They abandoned Adonoy, and did not worship him.
@@ -3476,7 +3476,7 @@ The Bnei Ammon crossed the Yardein to wage war as well with Yehudah, Binyomin, a
 [https://torahapp.org/share/book/Judges/r/10:10](https://torahapp.org/share/book/Judges/r/10:10)
 
 
-וַֽיִּזְעֲקוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶל־יְהֹוָ֖ה לֵאמֹ֑ר חָטָ֣אנוּ לָ֔ךְ וְכִ֤י עָזַ֙בְנוּ֙ אֶת־אֱלֹהֵ֔ינוּ וַֽנַּעֲבֹ֖ד אֶת־הַבְּעָלִֽים׃{פ}
+וַֽיִּזְעֲקוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶל־יְהֹוָ֖ה לֵאמֹ֑ר חָטָ֣אנוּ לָ֔ךְ וְכִ֤י עָזַ֙בְנוּ֙ אֶת־אֱלֹהֵ֔ינוּ וַֽנַּעֲבֹ֖ד אֶת־הַבְּעָלִֽים׃ {פ}
 
 
 The Bnei Yisroel cried out to Adonoy, saying, "We have sinned against you, we have abandoned our God and worshiped the Baals."
@@ -3542,7 +3542,7 @@ The Bnei Yisroel said to Adonoy, "We have sinned! Do with us as you see fit, but
 [https://torahapp.org/share/book/Judges/r/10:16](https://torahapp.org/share/book/Judges/r/10:16)
 
 
-וַיָּסִ֜ירוּ אֶת־אֱלֹהֵ֤י הַנֵּכָר֙ מִקִּרְבָּ֔ם וַיַּעַבְד֖וּ אֶת־יְהֹוָ֑ה וַתִּקְצַ֥ר נַפְשׁ֖וֹ בַּעֲמַ֥ל יִשְׂרָאֵֽל׃{פ}
+וַיָּסִ֜ירוּ אֶת־אֱלֹהֵ֤י הַנֵּכָר֙ מִקִּרְבָּ֔ם וַיַּעַבְד֖וּ אֶת־יְהֹוָ֑ה וַתִּקְצַ֥ר נַפְשׁ֖וֹ בַּעֲמַ֥ל יִשְׂרָאֵֽל׃ {פ}
 
 
 They purged themselves of their alien idols, and worshiped Adonoy, and His soul was grieved at Yisroel's anguish.
@@ -3564,7 +3564,7 @@ The Bnei Ammon were called together, and camped at Gilod. The Bnei Yisroel mobil
 [https://torahapp.org/share/book/Judges/r/10:18](https://torahapp.org/share/book/Judges/r/10:18)
 
 
-וַיֹּאמְר֨וּ הָעָ֜ם שָׂרֵ֤י גִלְעָד֙ אִ֣ישׁ אֶל־רֵעֵ֔הוּ מִ֣י הָאִ֔ישׁ אֲשֶׁ֣ר יָחֵ֔ל לְהִלָּחֵ֖ם בִּבְנֵ֣י עַמּ֑וֹן יִֽהְיֶ֣ה לְרֹ֔אשׁ לְכֹ֖ל יֹשְׁבֵ֥י גִלְעָֽד׃{פ}
+וַיֹּאמְר֨וּ הָעָ֜ם שָׂרֵ֤י גִלְעָד֙ אִ֣ישׁ אֶל־רֵעֵ֔הוּ מִ֣י הָאִ֔ישׁ אֲשֶׁ֣ר יָחֵ֔ל לְהִלָּחֵ֖ם בִּבְנֵ֣י עַמּ֑וֹן יִֽהְיֶ֣ה לְרֹ֔אשׁ לְכֹ֖ל יֹשְׁבֵ֥י גִלְעָֽד׃ {פ}
 
 
 The people—the leading officials of Gilod—remarked to each other, "Anyone who initiates a war against the Bnei Ammon will become head of all the inhabitants of Gilod."
@@ -3600,7 +3600,7 @@ Gilod's wife bore him sons. When the woman's sons matured, they ejected Yiftoch,
 [https://torahapp.org/share/book/Judges/r/11:3](https://torahapp.org/share/book/Judges/r/11:3)
 
 
-וַיִּבְרַ֤ח יִפְתָּח֙ מִפְּנֵ֣י אֶחָ֔יו וַיֵּ֖שֶׁב בְּאֶ֣רֶץ ט֑וֹב וַיִּֽתְלַקְּט֤וּ אֶל־יִפְתָּח֙ אֲנָשִׁ֣ים רֵיקִ֔ים וַיֵּצְא֖וּ עִמּֽוֹ׃{פ}
+וַיִּבְרַ֤ח יִפְתָּח֙ מִפְּנֵ֣י אֶחָ֔יו וַיֵּ֖שֶׁב בְּאֶ֣רֶץ ט֑וֹב וַיִּֽתְלַקְּט֤וּ אֶל־יִפְתָּח֙ אֲנָשִׁ֣ים רֵיקִ֔ים וַיֵּצְא֖וּ עִמּֽוֹ׃ {פ}
 
 
 Yiftoch fled from his brothers' presence, and settled in the land of Tov. Idlers collected around Yiftoch, and travelled with him.
@@ -3688,7 +3688,7 @@ The elders of Gilod declared to Yiftoch, "May Adonoy take heed of what has passe
 [https://torahapp.org/share/book/Judges/r/11:11](https://torahapp.org/share/book/Judges/r/11:11)
 
 
-וַיֵּ֤לֶךְ יִפְתָּח֙ עִם־זִקְנֵ֣י גִלְעָ֔ד וַיָּשִׂ֨ימוּ הָעָ֥ם אוֹת֛וֹ עֲלֵיהֶ֖ם לְרֹ֣אשׁ וּלְקָצִ֑ין וַיְדַבֵּ֨ר יִפְתָּ֧ח אֶת־כׇּל־דְּבָרָ֛יו לִפְנֵ֥י יְהֹוָ֖ה בַּמִּצְפָּֽה׃{פ}
+וַיֵּ֤לֶךְ יִפְתָּח֙ עִם־זִקְנֵ֣י גִלְעָ֔ד וַיָּשִׂ֨ימוּ הָעָ֥ם אוֹת֛וֹ עֲלֵיהֶ֖ם לְרֹ֣אשׁ וּלְקָצִ֑ין וַיְדַבֵּ֨ר יִפְתָּ֧ח אֶת־כׇּל־דְּבָרָ֛יו לִפְנֵ֥י יְהֹוָ֖ה בַּמִּצְפָּֽה׃ {פ}
 
 
 Yiftoch accompanied the elders of Gilod, and the people designated him as their head and commander. Yiftoch articulated all his stipulations before Adonoy, at Mitzpah.
@@ -3754,7 +3754,7 @@ For, when ascending from Mitzrayim, Yisroel travelled in the wilderness until th
 [https://torahapp.org/share/book/Judges/r/11:17](https://torahapp.org/share/book/Judges/r/11:17)
 
 
-וַיִּשְׁלַ֣ח יִשְׂרָאֵ֣ל מַלְאָכִ֣ים׀אֶל־מֶ֩לֶךְ֩ אֱד֨וֹם׀לֵאמֹ֜ר אֶעְבְּרָה־נָּ֣א בְאַרְצֶ֗ךָ וְלֹ֤א שָׁמַע֙ מֶ֣לֶךְ אֱד֔וֹם וְגַ֨ם אֶל־מֶ֧לֶךְ מוֹאָ֛ב שָׁלַ֖ח וְלֹ֣א אָבָ֑ה וַיֵּ֥שֶׁב יִשְׂרָאֵ֖ל בְּקָדֵֽשׁ׃
+וַיִּשְׁלַ֣ח יִשְׂרָאֵ֣ל מַלְאָכִ֣ים ׀ אֶל־מֶ֩לֶךְ֩ אֱד֨וֹם ׀ לֵאמֹ֜ר אֶעְבְּרָה־נָּ֣א בְאַרְצֶ֗ךָ וְלֹ֤א שָׁמַע֙ מֶ֣לֶךְ אֱד֔וֹם וְגַ֨ם אֶל־מֶ֧לֶךְ מוֹאָ֛ב שָׁלַ֖ח וְלֹ֣א אָבָ֑ה וַיֵּ֥שֶׁב יִשְׂרָאֵ֖ל בְּקָדֵֽשׁ׃
 
 
 Yisroel dispatched emissaries to the king of Edom, saying, 'Please allow me to traverse your country,' but the king of Edom paid no heed. They dispatched to the king of Moav, as well, and he refused. Yisroel remained at Kodeish.
@@ -3820,7 +3820,7 @@ They took possession of everything within the Emorite borders, from Arnon to the
 [https://torahapp.org/share/book/Judges/r/11:23](https://torahapp.org/share/book/Judges/r/11:23)
 
 
-וְעַתָּ֞ה יְהֹוָ֣ה**׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל הוֹרִישׁ֙ אֶת־הָ֣אֱמֹרִ֔י מִפְּנֵ֖י עַמּ֣וֹ יִשְׂרָאֵ֑ל וְאַתָּ֖ה תִּירָשֶֽׁנּוּ׃
+וְעַתָּ֞ה יְהֹוָ֣ה **׀** אֱלֹהֵ֣י יִשְׂרָאֵ֗ל הוֹרִישׁ֙ אֶת־הָ֣אֱמֹרִ֔י מִפְּנֵ֖י עַמּ֣וֹ יִשְׂרָאֵ֑ל וְאַתָּ֖ה תִּירָשֶֽׁנּוּ׃
 
 
 Now Adonoy, God of Yisroel, ejected the Emorites from before His people Yisroel, and you think to take possession of it?
@@ -3875,7 +3875,7 @@ I have not wronged you, yet you act badly towards me by waging war against me. M
 [https://torahapp.org/share/book/Judges/r/11:28](https://torahapp.org/share/book/Judges/r/11:28)
 
 
-וְלֹ֣א שָׁמַ֔ע מֶ֖לֶךְ בְּנֵ֣י עַמּ֑וֹן אֶל־דִּבְרֵ֣י יִפְתָּ֔ח אֲשֶׁ֥ר שָׁלַ֖ח אֵלָֽיו׃{פ}
+וְלֹ֣א שָׁמַ֔ע מֶ֖לֶךְ בְּנֵ֣י עַמּ֑וֹן אֶל־דִּבְרֵ֣י יִפְתָּ֔ח אֲשֶׁ֥ר שָׁלַ֖ח אֵלָֽיו׃ {פ}
 
 
 The king of the Bnei Ammon paid no heed to the message Yiftoch sent him.
@@ -3908,7 +3908,7 @@ Yiftoch articulated a vow to Adonoy, and declared, "If you actually deliver the 
 [https://torahapp.org/share/book/Judges/r/11:31](https://torahapp.org/share/book/Judges/r/11:31)
 
 
-וְהָיָ֣ה הַיּוֹצֵ֗א אֲשֶׁ֨ר יֵצֵ֜א מִדַּלְתֵ֤י בֵיתִי֙ לִקְרָאתִ֔י בְּשׁוּבִ֥י בְשָׁל֖וֹם מִבְּנֵ֣י עַמּ֑וֹן וְהָיָה֙ לַיהֹוָ֔ה וְהַעֲלִיתִ֖יהוּ עֹלָֽה׃{פ}
+וְהָיָ֣ה הַיּוֹצֵ֗א אֲשֶׁ֨ר יֵצֵ֜א מִדַּלְתֵ֤י בֵיתִי֙ לִקְרָאתִ֔י בְּשׁוּבִ֥י בְשָׁל֖וֹם מִבְּנֵ֣י עַמּ֑וֹן וְהָיָה֙ לַיהֹוָ֔ה וְהַעֲלִיתִ֖יהוּ עֹלָֽה׃ {פ}
 
 
 This shall be: Whatsoever steps from the door of my home toward me at my peaceful return from the Bnei Ammon—will belong to Adonoy. and I shall bring it as an *olah* offering."
@@ -3930,7 +3930,7 @@ Yiftoch crossed to the Bnei Ammon to wage war against them. Adonoy delivered the
 [https://torahapp.org/share/book/Judges/r/11:33](https://torahapp.org/share/book/Judges/r/11:33)
 
 
-וַיַּכֵּ֡ם מֵעֲרוֹעֵר֩ וְעַד־בֹּאֲךָ֨ מִנִּ֜ית עֶשְׂרִ֣ים עִ֗יר וְעַד֙ אָבֵ֣ל כְּרָמִ֔ים מַכָּ֖ה גְּדוֹלָ֣ה מְאֹ֑ד וַיִּכָּֽנְעוּ֙ בְּנֵ֣י עַמּ֔וֹן מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וַיַּכֵּ֡ם מֵעֲרוֹעֵר֩ וְעַד־בֹּאֲךָ֨ מִנִּ֜ית עֶשְׂרִ֣ים עִ֗יר וְעַד֙ אָבֵ֣ל כְּרָמִ֔ים מַכָּ֖ה גְּדוֹלָ֣ה מְאֹ֑ד וַיִּכָּֽנְעוּ֙ בְּנֵ֣י עַמּ֔וֹן מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 He struck them down from Aroer until you reach Minnis—twenty cities—until the plain of the vineyards, an exceedingly damaging blow. The Bnei Ammon were then subjugated to the Bnei Yisroel.
@@ -3996,7 +3996,7 @@ He replied, "You may go." He released her for two months. She went with her comp
 [https://torahapp.org/share/book/Judges/r/11:39](https://torahapp.org/share/book/Judges/r/11:39)
 
 
-וַיְהִ֞י מִקֵּ֣ץ**׀** שְׁנַ֣יִם חֳדָשִׁ֗ים וַתָּ֙שׇׁב֙ אֶל־אָבִ֔יהָ וַיַּ֣עַשׂ לָ֔הּ אֶת־נִדְר֖וֹ אֲשֶׁ֣ר נָדָ֑ר וְהִיא֙ לֹא־יָדְעָ֣ה אִ֔ישׁ וַתְּהִי־חֹ֖ק בְּיִשְׂרָאֵֽל׃
+וַיְהִ֞י מִקֵּ֣ץ **׀** שְׁנַ֣יִם חֳדָשִׁ֗ים וַתָּ֙שׇׁב֙ אֶל־אָבִ֔יהָ וַיַּ֣עַשׂ לָ֔הּ אֶת־נִדְר֖וֹ אֲשֶׁ֣ר נָדָ֑ר וְהִיא֙ לֹא־יָדְעָ֣ה אִ֔ישׁ וַתְּהִי־חֹ֖ק בְּיִשְׂרָאֵֽל׃
 
 
 It happened that, at the end of two months, she returned to her father, and he carried into effect, with her, the vow which he had pronounced. She had never been intimate with anyone. She became the subject of a law in Yisroel.
@@ -4007,7 +4007,7 @@ It happened that, at the end of two months, she returned to her father, and he c
 [https://torahapp.org/share/book/Judges/r/11:40](https://torahapp.org/share/book/Judges/r/11:40)
 
 
-מִיָּמִ֣ים**׀** יָמִ֗ימָה תֵּלַ֙כְנָה֙ בְּנ֣וֹת יִשְׂרָאֵ֔ל לְתַנּ֕וֹת לְבַת־יִפְתָּ֖ח הַגִּלְעָדִ֑י אַרְבַּ֥עַת יָמִ֖ים בַּשָּׁנָֽה׃{פ}
+מִיָּמִ֣ים **׀** יָמִ֗ימָה תֵּלַ֙כְנָה֙ בְּנ֣וֹת יִשְׂרָאֵ֔ל לְתַנּ֕וֹת לְבַת־יִפְתָּ֖ח הַגִּלְעָדִ֑י אַרְבַּ֥עַת יָמִ֖ים בַּשָּׁנָֽה׃ {פ}
 
 
 The daughters of Yisroel journeyed annually to grieve for the daughter of Yiftoch, the Gilodite, four days a year.
@@ -4021,7 +4021,7 @@ The daughters of Yisroel journeyed annually to grieve for the daughter of Yiftoc
 [https://torahapp.org/share/book/Judges/r/12:1](https://torahapp.org/share/book/Judges/r/12:1)
 
 
-וַיִּצָּעֵק֙ אִ֣ישׁ אֶפְרַ֔יִם וַֽיַּעֲבֹ֖ר צָפ֑וֹנָה וַיֹּאמְר֨וּ לְיִפְתָּ֜ח מַדּ֣וּעַ**׀** עָבַ֣רְתָּ**׀** לְהִלָּחֵ֣ם בִּבְנֵי־עַמּ֗וֹן וְלָ֙נוּ֙ לֹ֤א קָרָ֙אתָ֙ לָלֶ֣כֶת עִמָּ֔ךְ בֵּיתְךָ֕ נִשְׂרֹ֥ף עָלֶ֖יךָ בָּאֵֽשׁ׃
+וַיִּצָּעֵק֙ אִ֣ישׁ אֶפְרַ֔יִם וַֽיַּעֲבֹ֖ר צָפ֑וֹנָה וַיֹּאמְר֨וּ לְיִפְתָּ֜ח מַדּ֣וּעַ **׀** עָבַ֣רְתָּ **׀** לְהִלָּחֵ֣ם בִּבְנֵי־עַמּ֗וֹן וְלָ֙נוּ֙ לֹ֤א קָרָ֙אתָ֙ לָלֶ֣כֶת עִמָּ֔ךְ בֵּיתְךָ֕ נִשְׂרֹ֥ף עָלֶ֖יךָ בָּאֵֽשׁ׃
 
 
 The men of Ephraim were called together, and crossed northward. They declared to Yiftoch, "Why did you cross to wage war against the Bnei Ammon without calling on us to accompany you? We shall burn down your home over you!"
@@ -4065,7 +4065,7 @@ Yiftoch mobilized all the men in Gilod, and waged war against Ephraim. The men o
 [https://torahapp.org/share/book/Judges/r/12:5](https://torahapp.org/share/book/Judges/r/12:5)
 
 
-וַיִּלְכֹּ֥ד גִּלְעָ֛ד אֶֽת־מַעְבְּר֥וֹת הַיַּרְדֵּ֖ן לְאֶפְרָ֑יִם וְֽ֠הָיָ֠ה כִּ֣י יֹאמְר֞וּ פְּלִיטֵ֤י אֶפְרַ֙יִם֙ אֶֽעֱבֹ֔רָה וַיֹּ֨אמְרוּ ל֧וֹ אַנְשֵֽׁי־גִלְעָ֛ד הַאֶפְרָתִ֥י אַ֖תָּה וַיֹּ֥אמֶֽר׀לֹֽא׃
+וַיִּלְכֹּ֥ד גִּלְעָ֛ד אֶֽת־מַעְבְּר֥וֹת הַיַּרְדֵּ֖ן לְאֶפְרָ֑יִם וְֽ֠הָיָ֠ה כִּ֣י יֹאמְר֞וּ פְּלִיטֵ֤י אֶפְרַ֙יִם֙ אֶֽעֱבֹ֔רָה וַיֹּ֨אמְרוּ ל֧וֹ אַנְשֵֽׁי־גִלְעָ֛ד הַאֶפְרָתִ֥י אַ֖תָּה וַיֹּ֥אמֶֽר ׀ לֹֽא׃
 
 
 The Gilodites captured the Yardein crossings from Ephraim. Then it happened that, when the contemptibles of Ephraim requested passage, the Gilodites would say to them, "Are you an Ephrasite?" and they would reply in the negative.
@@ -4087,7 +4087,7 @@ They would then say to them, "Say Shiboles, please," but they would say, "Sibole
 [https://torahapp.org/share/book/Judges/r/12:7](https://torahapp.org/share/book/Judges/r/12:7)
 
 
-וַיִּשְׁפֹּ֥ט יִפְתָּ֛ח אֶת־יִשְׂרָאֵ֖ל שֵׁ֣שׁ שָׁנִ֑ים וַיָּ֗מׇת יִפְתָּח֙ הַגִּלְעָדִ֔י וַיִּקָּבֵ֖ר בְּעָרֵ֥י גִלְעָֽד׃{פ}
+וַיִּשְׁפֹּ֥ט יִפְתָּ֛ח אֶת־יִשְׂרָאֵ֖ל שֵׁ֣שׁ שָׁנִ֑ים וַיָּ֗מׇת יִפְתָּח֙ הַגִּלְעָדִ֔י וַיִּקָּבֵ֖ר בְּעָרֵ֥י גִלְעָֽד׃ {פ}
 
 
 Yiftoch judged Yisroel six years. Yiftoch the Gilodite died, and was buried in the cities of Gilod.
@@ -4120,7 +4120,7 @@ He had thirty sons. He sent thirty daughters elsewhere, and brought thirty wives
 [https://torahapp.org/share/book/Judges/r/12:10](https://torahapp.org/share/book/Judges/r/12:10)
 
 
-וַיָּ֣מׇת אִבְצָ֔ן וַיִּקָּבֵ֖ר בְּבֵ֥ית לָֽחֶם׃{פ}
+וַיָּ֣מׇת אִבְצָ֔ן וַיִּקָּבֵ֖ר בְּבֵ֥ית לָֽחֶם׃ {פ}
 
 
 Ivtzan died, and was buried in Beis Lechem.
@@ -4142,7 +4142,7 @@ After him, the judge of Yisroel was Eilon the Zevulunite. He judged Yisroel ten 
 [https://torahapp.org/share/book/Judges/r/12:12](https://torahapp.org/share/book/Judges/r/12:12)
 
 
-וַיָּ֖מׇת אֵיל֣וֹן הַזְּבוּלֹנִ֑י וַיִּקָּבֵ֥ר בְּאַיָּל֖וֹן בְּאֶ֥רֶץ זְבוּלֻֽן׃{פ}
+וַיָּ֖מׇת אֵיל֣וֹן הַזְּבוּלֹנִ֑י וַיִּקָּבֵ֥ר בְּאַיָּל֖וֹן בְּאֶ֥רֶץ זְבוּלֻֽן׃ {פ}
 
 
 Eilon the Zevulunite died. He was buried at Ayalon, in Zevulunite territory.
@@ -4175,7 +4175,7 @@ He had forty sons and thirty grandsons, who rode seventy young donkeys. He judge
 [https://torahapp.org/share/book/Judges/r/12:15](https://torahapp.org/share/book/Judges/r/12:15)
 
 
-וַיָּ֛מׇת עַבְדּ֥וֹן בֶּן־הִלֵּ֖ל הַפִּרְעָתוֹנִ֑י וַיִּקָּבֵ֤ר בְּפִרְעָתוֹן֙ בְּאֶ֣רֶץ אֶפְרַ֔יִם בְּהַ֖ר הָעֲמָלֵקִֽי׃{פ}
+וַיָּ֛מׇת עַבְדּ֥וֹן בֶּן־הִלֵּ֖ל הַפִּרְעָתוֹנִ֑י וַיִּקָּבֵ֤ר בְּפִרְעָתוֹן֙ בְּאֶ֣רֶץ אֶפְרַ֔יִם בְּהַ֖ר הָעֲמָלֵקִֽי׃ {פ}
 
 
 Avdon ben Hillel the Perasonite died. He was buried at Perason in Ephraimite territory, on the Amoleikite mountain.
@@ -4189,7 +4189,7 @@ Avdon ben Hillel the Perasonite died. He was buried at Perason in Ephraimite ter
 [https://torahapp.org/share/book/Judges/r/13:1](https://torahapp.org/share/book/Judges/r/13:1)
 
 
-וַיֹּסִ֙יפוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וַיִּתְּנֵ֧ם יְהֹוָ֛ה בְּיַד־פְּלִשְׁתִּ֖ים אַרְבָּעִ֥ים שָׁנָֽה׃{פ}
+וַיֹּסִ֙יפוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וַיִּתְּנֵ֧ם יְהֹוָ֛ה בְּיַד־פְּלִשְׁתִּ֖ים אַרְבָּעִ֥ים שָׁנָֽה׃ {פ}
 
 
 The Bnei Yisroel resumed acting wickedly in Adonoy's eyes. Adonoy delivered them into the hand of the Pelishtim for forty years.
@@ -4255,7 +4255,7 @@ The woman came and told her husband, saying "A man of God has visited me, whose 
 [https://torahapp.org/share/book/Judges/r/13:7](https://torahapp.org/share/book/Judges/r/13:7)
 
 
-וַיֹּ֣אמֶר לִ֔י הִנָּ֥ךְ הָרָ֖ה וְיֹלַ֣דְתְּ בֵּ֑ן וְעַתָּ֞ה אַל־תִּשְׁתִּ֣י**׀** יַ֣יִן וְשֵׁכָ֗ר וְאַל־תֹּֽאכְלִי֙ כׇּל־טֻמְאָ֔ה כִּֽי־נְזִ֤יר אֱלֹהִים֙ יִֽהְיֶ֣ה הַנַּ֔עַר מִן־הַבֶּ֖טֶן עַד־י֥וֹם מוֹתֽוֹ׃{פ}
+וַיֹּ֣אמֶר לִ֔י הִנָּ֥ךְ הָרָ֖ה וְיֹלַ֣דְתְּ בֵּ֑ן וְעַתָּ֞ה אַל־תִּשְׁתִּ֣י **׀** יַ֣יִן וְשֵׁכָ֗ר וְאַל־תֹּֽאכְלִי֙ כׇּל־טֻמְאָ֔ה כִּֽי־נְזִ֤יר אֱלֹהִים֙ יִֽהְיֶ֣ה הַנַּ֔עַר מִן־הַבֶּ֖טֶן עַד־י֥וֹם מוֹתֽוֹ׃ {פ}
 
 
 He said to me, 'You will conceive and bear a son. Do not drink freshly pressed or intoxicating wine, and do not consume anything ritually defiled, for the boy shall be a Nazarite unto God from the womb until the day of his death.'"
@@ -4332,7 +4332,7 @@ The angel of Adonoy replied to Manoach, "of everything I mentioned to the woman,
 [https://torahapp.org/share/book/Judges/r/13:14](https://torahapp.org/share/book/Judges/r/13:14)
 
 
-מִכֹּ֣ל אֲשֶׁר־יֵצֵא֩ מִגֶּ֨פֶן הַיַּ֜יִן לֹ֣א תֹאכַ֗ל וְיַ֤יִן וְשֵׁכָר֙ אַל־תֵּ֔שְׁתְּ וְכׇל־טֻמְאָ֖ה אַל־תֹּאכַ֑ל כֹּ֥ל אֲשֶׁר־צִוִּיתִ֖יהָ תִּשְׁמֹֽר׃{ס}
+מִכֹּ֣ל אֲשֶׁר־יֵצֵא֩ מִגֶּ֨פֶן הַיַּ֜יִן לֹ֣א תֹאכַ֗ל וְיַ֤יִן וְשֵׁכָר֙ אַל־תֵּ֔שְׁתְּ וְכׇל־טֻמְאָ֖ה אַל־תֹּאכַ֑ל כֹּ֥ל אֲשֶׁר־צִוִּיתִ֖יהָ תִּשְׁמֹֽר׃ {ס}
 
 
 Anything manufactured from the wine producing grape she must not consume. and freshly pressed or intoxicating wine She must not drink. She must not consume anything ritually defiled. Everything I commanded her she must carefully keep.
@@ -4376,7 +4376,7 @@ Manoach said to the angel of Adonoy, "What is your name? When your instructions 
 [https://torahapp.org/share/book/Judges/r/13:18](https://torahapp.org/share/book/Judges/r/13:18)
 
 
-וַיֹּ֤אמֶר לוֹ֙ מַלְאַ֣ךְ יְהֹוָ֔ה לָ֥מָּה זֶּ֖ה תִּשְׁאַ֣ל לִשְׁמִ֑י וְהוּא־פֶֽלִאי׃{פ}
+וַיֹּ֤אמֶר לוֹ֙ מַלְאַ֣ךְ יְהֹוָ֔ה לָ֥מָּה זֶּ֖ה תִּשְׁאַ֣ל לִשְׁמִ֑י וְהוּא־פֶֽלִאי׃ {פ}
 
 
 The angel of Adonoy replied to him, "Why ask my name, when it is mystical?"
@@ -4453,7 +4453,7 @@ The woman gave birth to a son, and named him Shimshon. The boy matured, and Adon
 [https://torahapp.org/share/book/Judges/r/13:25](https://torahapp.org/share/book/Judges/r/13:25)
 
 
-וַתָּ֙חֶל֙ ר֣וּחַ יְהֹוָ֔ה לְפַעֲמ֖וֹ בְּמַחֲנֵה־דָ֑ן בֵּ֥ין צׇרְעָ֖ה וּבֵ֥ין אֶשְׁתָּאֹֽל׃{פ}
+וַתָּ֙חֶל֙ ר֣וּחַ יְהֹוָ֔ה לְפַעֲמ֖וֹ בְּמַחֲנֵה־דָ֑ן בֵּ֥ין צׇרְעָ֖ה וּבֵ֥ין אֶשְׁתָּאֹֽל׃ {פ}
 
 
 The spirit of Adonoy began pulsating within him in the camp of Dan, which was between Tzoroh and Eshtaol.
@@ -4621,7 +4621,7 @@ He said to them, "From that which eats came forth that which is eaten; from powe
 [https://torahapp.org/share/book/Judges/r/14:15](https://torahapp.org/share/book/Judges/r/14:15)
 
 
-וַיְהִ֣י**׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיֹּאמְר֤וּ לְאֵֽשֶׁת־שִׁמְשׁוֹן֙ פַּתִּ֣י אֶת־אִישֵׁ֗ךְ וְיַגֶּד־לָ֙נוּ֙ אֶת־הַ֣חִידָ֔ה פֶּן־נִשְׂרֹ֥ף אוֹתָ֛ךְ וְאֶת־בֵּ֥ית אָבִ֖יךְ בָּאֵ֑שׁ הַלְיׇרְשֵׁ֕נוּ קְרָאתֶ֥ם לָ֖נוּ הֲלֹֽא׃
+וַיְהִ֣י **׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיֹּאמְר֤וּ לְאֵֽשֶׁת־שִׁמְשׁוֹן֙ פַּתִּ֣י אֶת־אִישֵׁ֗ךְ וְיַגֶּד־לָ֙נוּ֙ אֶת־הַ֣חִידָ֔ה פֶּן־נִשְׂרֹ֥ף אוֹתָ֛ךְ וְאֶת־בֵּ֥ית אָבִ֖יךְ בָּאֵ֑שׁ הַלְיׇרְשֵׁ֕נוּ קְרָאתֶ֥ם לָ֖נוּ הֲלֹֽא׃
 
 
 It was on the seventh day, that they told Shimshon's wife, "Cajole your husband into solving the riddle for us, lest we burn you and your father's house in flames. Was it to impoverish us that you invited us here?"
@@ -4643,7 +4643,7 @@ Shimshon's wife wept over him, and she said, "You just hate me. You do not love 
 [https://torahapp.org/share/book/Judges/r/14:17](https://torahapp.org/share/book/Judges/r/14:17)
 
 
-וַתֵּ֤בְךְּ עָלָיו֙ שִׁבְעַ֣ת הַיָּמִ֔ים אֲשֶׁר־הָיָ֥ה לָהֶ֖ם הַמִּשְׁתֶּ֑ה וַיְהִ֣י**׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיַּגֶּד־לָהּ֙ כִּ֣י הֱצִיקַ֔תְהוּ וַתַּגֵּ֥ד הַחִידָ֖ה לִבְנֵ֥י עַמָּֽהּ׃
+וַתֵּ֤בְךְּ עָלָיו֙ שִׁבְעַ֣ת הַיָּמִ֔ים אֲשֶׁר־הָיָ֥ה לָהֶ֖ם הַמִּשְׁתֶּ֑ה וַיְהִ֣י **׀** בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיַּגֶּד־לָהּ֙ כִּ֣י הֱצִיקַ֔תְהוּ וַתַּגֵּ֥ד הַחִידָ֖ה לִבְנֵ֥י עַמָּֽהּ׃
 
 
 She wept over him for the seven days of their feasting. It happened on the seventh day, that he revealed the solution to her, for she had tormented him. She disclosed the riddle to her compatriots.
@@ -4665,7 +4665,7 @@ The townspeople said to him on the seventh day, before sunset, "What can be swee
 [https://torahapp.org/share/book/Judges/r/14:19](https://torahapp.org/share/book/Judges/r/14:19)
 
 
-וַתִּצְלַ֨ח עָלָ֜יו ר֣וּחַ יְהֹוָ֗ה וַיֵּ֨רֶד אַשְׁקְל֜וֹן וַיַּ֥ךְ מֵהֶ֣ם**׀** שְׁלֹשִׁ֣ים אִ֗ישׁ וַיִּקַּח֙ אֶת־חֲלִ֣יצוֹתָ֔ם וַיִּתֵּן֙ הַחֲלִיפ֔וֹת לְמַגִּידֵ֖י הַחִידָ֑ה וַיִּ֣חַר אַפּ֔וֹ וַיַּ֖עַל בֵּ֥ית אָבִֽיהוּ׃
+וַתִּצְלַ֨ח עָלָ֜יו ר֣וּחַ יְהֹוָ֗ה וַיֵּ֨רֶד אַשְׁקְל֜וֹן וַיַּ֥ךְ מֵהֶ֣ם **׀** שְׁלֹשִׁ֣ים אִ֗ישׁ וַיִּקַּח֙ אֶת־חֲלִ֣יצוֹתָ֔ם וַיִּתֵּן֙ הַחֲלִיפ֔וֹת לְמַגִּידֵ֖י הַחִידָ֑ה וַיִּ֣חַר אַפּ֔וֹ וַיַּ֖עַל בֵּ֥ית אָבִֽיהוּ׃
 
 
 The spirit of Adonoy visited him, and he descended to Ashkelon. He struck down thirty men among them, took their garments, and gave the suits of clothing to those who had solved the riddle. He was enraged [with his wife], and ascended to his father's house.
@@ -4676,7 +4676,7 @@ The spirit of Adonoy visited him, and he descended to Ashkelon. He struck down t
 [https://torahapp.org/share/book/Judges/r/14:20](https://torahapp.org/share/book/Judges/r/14:20)
 
 
-וַתְּהִ֖י אֵ֣שֶׁת שִׁמְשׁ֑וֹן לְמֵ֣רֵעֵ֔הוּ אֲשֶׁ֥ר רֵעָ֖ה לֽוֹ׃{פ}
+וַתְּהִ֖י אֵ֣שֶׁת שִׁמְשׁ֑וֹן לְמֵ֣רֵעֵ֔הוּ אֲשֶׁ֥ר רֵעָ֖ה לֽוֹ׃ {פ}
 
 
 Shimshon's wife became attached to a friend who had attended him.
@@ -4767,7 +4767,7 @@ Shimshon said to them, "Is this the way you behave? Nothing but vengeance agains
 [https://torahapp.org/share/book/Judges/r/15:8](https://torahapp.org/share/book/Judges/r/15:8)
 
 
-וַיַּ֨ךְ אוֹתָ֥ם שׁ֛וֹק עַל־יָרֵ֖ךְ מַכָּ֣ה גְדוֹלָ֑ה וַיֵּ֣רֶד וַיֵּ֔שֶׁב בִּסְעִ֖יף סֶ֥לַע עֵיטָֽם׃{פ}
+וַיַּ֨ךְ אוֹתָ֥ם שׁ֛וֹק עַל־יָרֵ֖ךְ מַכָּ֣ה גְדוֹלָ֑ה וַיֵּ֣רֶד וַיֵּ֔שֶׁב בִּסְעִ֖יף סֶ֥לַע עֵיטָֽם׃ {פ}
 
 
 He struck them down, cavalry and infantry, with a tremendous blow; then he descended and settled on the promontory of the Eitam cliff.
@@ -4888,7 +4888,7 @@ He was exceedingly thirsty, and called out to Adonoy, saying, "You have delivere
 [https://torahapp.org/share/book/Judges/r/15:19](https://torahapp.org/share/book/Judges/r/15:19)
 
 
-וַיִּבְקַ֨ע אֱלֹהִ֜ים אֶת־הַמַּכְתֵּ֣שׁ אֲשֶׁר־בַּלֶּ֗חִי וַיֵּצְא֨וּ מִמֶּ֤נּוּ מַ֙יִם֙ וַיֵּ֔שְׁתְּ וַתָּ֥שׇׁב רוּח֖וֹ וַיֶּ֑חִי עַל־כֵּ֣ן**׀** קָרָ֣א שְׁמָ֗הּ עֵ֤ין הַקּוֹרֵא֙ אֲשֶׁ֣ר בַּלֶּ֔חִי עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+וַיִּבְקַ֨ע אֱלֹהִ֜ים אֶת־הַמַּכְתֵּ֣שׁ אֲשֶׁר־בַּלֶּ֗חִי וַיֵּצְא֨וּ מִמֶּ֤נּוּ מַ֙יִם֙ וַיֵּ֔שְׁתְּ וַתָּ֥שׇׁב רוּח֖וֹ וַיֶּ֑חִי עַל־כֵּ֣ן **׀** קָרָ֣א שְׁמָ֗הּ עֵ֤ין הַקּוֹרֵא֙ אֲשֶׁ֣ר בַּלֶּ֔חִי עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
 
 
 God broke open the jawbone socket, and water flowed from it. He drank, and his spirits were restored; he was revitalized. For this reason he entitled it 'Ein Hokorei Asher Balechi,' until this day.
@@ -4899,7 +4899,7 @@ God broke open the jawbone socket, and water flowed from it. He drank, and his s
 [https://torahapp.org/share/book/Judges/r/15:20](https://torahapp.org/share/book/Judges/r/15:20)
 
 
-וַיִּשְׁפֹּ֧ט אֶת־יִשְׂרָאֵ֛ל בִּימֵ֥י פְלִשְׁתִּ֖ים עֶשְׂרִ֥ים שָׁנָֽה׃{פ}
+וַיִּשְׁפֹּ֧ט אֶת־יִשְׂרָאֵ֛ל בִּימֵ֥י פְלִשְׁתִּ֖ים עֶשְׂרִ֥ים שָׁנָֽה׃ {פ}
 
 
 He judged Yisroel during the days of the Pelishtim for twenty years.
@@ -4924,7 +4924,7 @@ Shimshon went to Azah. There he saw a woman inkeeper, and visited her.
 [https://torahapp.org/share/book/Judges/r/16:2](https://torahapp.org/share/book/Judges/r/16:2)
 
 
-לַעַזָּתִ֣ים**׀** לֵאמֹ֗ר בָּ֤א שִׁמְשׁוֹן֙ הֵ֔נָּה וַיָּסֹ֛בּוּ וַיֶּאֶרְבוּ־ל֥וֹ כׇל־הַלַּ֖יְלָה בְּשַׁ֣עַר הָעִ֑יר וַיִּתְחָֽרְשׁ֤וּ כׇל־הַלַּ֙יְלָה֙ לֵאמֹ֔ר עַד־א֥וֹר הַבֹּ֖קֶר וַהֲרַגְנֻֽהוּ׃
+לַעַזָּתִ֣ים **׀** לֵאמֹ֗ר בָּ֤א שִׁמְשׁוֹן֙ הֵ֔נָּה וַיָּסֹ֛בּוּ וַיֶּאֶרְבוּ־ל֥וֹ כׇל־הַלַּ֖יְלָה בְּשַׁ֣עַר הָעִ֑יר וַיִּתְחָֽרְשׁ֤וּ כׇל־הַלַּ֙יְלָה֙ לֵאמֹ֔ר עַד־א֥וֹר הַבֹּ֖קֶר וַהֲרַגְנֻֽהוּ׃
 
 
 The Azites were informed: "Shimshon has arrived here." They surrounded [him], then lay in ambush for him throughout the night at the city gate. They were silent all night, as if to say, "…until daylight, and then we shall kill him."
@@ -4935,7 +4935,7 @@ The Azites were informed: "Shimshon has arrived here." They surrounded [him], th
 [https://torahapp.org/share/book/Judges/r/16:3](https://torahapp.org/share/book/Judges/r/16:3)
 
 
-וַיִּשְׁכַּ֣ב שִׁמְשׁוֹן֮ עַד־חֲצִ֣י הַלַּ֒יְלָה֒ וַיָּ֣קׇם**׀** בַּחֲצִ֣י הַלַּ֗יְלָה וַיֶּאֱחֹ֞ז בְּדַלְת֤וֹת שַֽׁעַר־הָעִיר֙ וּבִשְׁתֵּ֣י הַמְּזֻז֔וֹת וַיִּסָּעֵם֙ עִֽם־הַבְּרִ֔יחַ וַיָּ֖שֶׂם עַל־כְּתֵפָ֑יו וַֽיַּעֲלֵם֙ אֶל־רֹ֣אשׁ הָהָ֔ר אֲשֶׁ֖ר עַל־פְּנֵ֥י חֶבְרֽוֹן׃{פ}
+וַיִּשְׁכַּ֣ב שִׁמְשׁוֹן֮ עַד־חֲצִ֣י הַלַּ֒יְלָה֒ וַיָּ֣קׇם **׀** בַּחֲצִ֣י הַלַּ֗יְלָה וַיֶּאֱחֹ֞ז בְּדַלְת֤וֹת שַֽׁעַר־הָעִיר֙ וּבִשְׁתֵּ֣י הַמְּזֻז֔וֹת וַיִּסָּעֵם֙ עִֽם־הַבְּרִ֔יחַ וַיָּ֖שֶׂם עַל־כְּתֵפָ֑יו וַֽיַּעֲלֵם֙ אֶל־רֹ֣אשׁ הָהָ֔ר אֲשֶׁ֖ר עַל־פְּנֵ֥י חֶבְרֽוֹן׃ {פ}
 
 
 Shimshon reclined until midnight. At midnight he arose, grasped the doors of the city gate and the two doorposts, uprooted them, with the bolt, and placed them on his shoulders. He carried them up to the summit of the mountain facing Chevron.
@@ -5144,7 +5144,7 @@ The Pelishtite seized him and gouged out his eyes. They brought him down to Aza 
 [https://torahapp.org/share/book/Judges/r/16:22](https://torahapp.org/share/book/Judges/r/16:22)
 
 
-וַיָּ֧חֶל שְׂעַר־רֹאשׁ֛וֹ לְצַמֵּ֖חַ כַּאֲשֶׁ֥ר גֻּלָּֽח׃{פ}
+וַיָּ֧חֶל שְׂעַר־רֹאשׁ֛וֹ לְצַמֵּ֖חַ כַּאֲשֶׁ֥ר גֻּלָּֽח׃ {פ}
 
 
 The hair on his head began growing after it was shaven.
@@ -5221,7 +5221,7 @@ Shimshon cried out to Adonoy, saying: "my Master, God! Please remember me, pleas
 [https://torahapp.org/share/book/Judges/r/16:29](https://torahapp.org/share/book/Judges/r/16:29)
 
 
-וַיִּלְפֹּ֨ת שִׁמְשׁ֜וֹן אֶת־שְׁנֵ֣י**׀** עַמּוּדֵ֣י הַתָּ֗וֶךְ אֲשֶׁ֤ר הַבַּ֙יִת֙ נָכ֣וֹן עֲלֵיהֶ֔ם וַיִּסָּמֵ֖ךְ עֲלֵיהֶ֑ם אֶחָ֥ד בִּימִינ֖וֹ וְאֶחָ֥ד בִּשְׂמֹאלֽוֹ׃
+וַיִּלְפֹּ֨ת שִׁמְשׁ֜וֹן אֶת־שְׁנֵ֣י **׀** עַמּוּדֵ֣י הַתָּ֗וֶךְ אֲשֶׁ֤ר הַבַּ֙יִת֙ נָכ֣וֹן עֲלֵיהֶ֔ם וַיִּסָּמֵ֖ךְ עֲלֵיהֶ֑ם אֶחָ֥ד בִּימִינ֖וֹ וְאֶחָ֥ד בִּשְׂמֹאלֽוֹ׃
 
 
 Shimshon embraced the two central pillars which supported the building, and leaned on them—one to his right, and one to his left.
@@ -5243,7 +5243,7 @@ Shimshon cried, "Let my soul perish with the Pelishtim!" He heaved mightily, and
 [https://torahapp.org/share/book/Judges/r/16:31](https://torahapp.org/share/book/Judges/r/16:31)
 
 
-וַיֵּרְד֨וּ אֶחָ֜יו וְכׇל־בֵּ֣ית אָבִ֘יהוּ֮ וַיִּשְׂא֣וּ אֹתוֹ֒ וַֽיַּעֲל֣וּ**׀** וַיִּקְבְּר֣וּ אוֹת֗וֹ בֵּ֤ין צׇרְעָה֙ וּבֵ֣ין אֶשְׁתָּאֹ֔ל בְּקֶ֖בֶר מָנ֣וֹחַ אָבִ֑יו וְה֛וּא שָׁפַ֥ט אֶת־יִשְׂרָאֵ֖ל עֶשְׂרִ֥ים שָׁנָֽה׃{פ}
+וַיֵּרְד֨וּ אֶחָ֜יו וְכׇל־בֵּ֣ית אָבִ֘יהוּ֮ וַיִּשְׂא֣וּ אֹתוֹ֒ וַֽיַּעֲל֣וּ **׀** וַיִּקְבְּר֣וּ אוֹת֗וֹ בֵּ֤ין צׇרְעָה֙ וּבֵ֣ין אֶשְׁתָּאֹ֔ל בְּקֶ֖בֶר מָנ֣וֹחַ אָבִ֑יו וְה֛וּא שָׁפַ֥ט אֶת־יִשְׂרָאֵ֖ל עֶשְׂרִ֥ים שָׁנָֽה׃ {פ}
 
 
 His brothers came down—and all his father's house, lifted him up and went up and buried him between Tsar'ah and Eshtaol, in the crypt of his father Manoach. He judged Yisroel twenty years.
@@ -5312,7 +5312,7 @@ Michah was a man who owned an idolatrous temple. He made a tunic and figurines, 
 [https://torahapp.org/share/book/Judges/r/17:6](https://torahapp.org/share/book/Judges/r/17:6)
 
 
-בַּיָּמִ֣ים הָהֵ֔ם אֵ֥ין מֶ֖לֶךְ בְּיִשְׂרָאֵ֑ל אִ֛ישׁ הַיָּשָׁ֥ר בְּעֵינָ֖יו יַעֲשֶֽׂה׃{פ}
+בַּיָּמִ֣ים הָהֵ֔ם אֵ֥ין מֶ֖לֶךְ בְּיִשְׂרָאֵ֑ל אִ֛ישׁ הַיָּשָׁ֥ר בְּעֵינָ֖יו יַעֲשֶֽׂה׃ {פ}
 
 
 In those days there was no king in Yisroel. Every man did what appeared appropriate to him.
@@ -5389,7 +5389,7 @@ Michah inducted the Leivi. The young man became his priest, and he remained at M
 [https://torahapp.org/share/book/Judges/r/17:13](https://torahapp.org/share/book/Judges/r/17:13)
 
 
-וַיֹּ֣אמֶר מִיכָ֔ה עַתָּ֣ה יָדַ֔עְתִּי כִּֽי־יֵיטִ֥יב יְהֹוָ֖ה לִ֑י כִּ֧י הָֽיָה־לִ֛י הַלֵּוִ֖י לְכֹהֵֽן׃{פ}
+וַיֹּ֣אמֶר מִיכָ֔ה עַתָּ֣ה יָדַ֔עְתִּי כִּֽי־יֵיטִ֥יב יְהֹוָ֖ה לִ֑י כִּ֧י הָֽיָה־לִ֛י הַלֵּוִ֖י לְכֹהֵֽן׃ {פ}
 
 
 Michah declared, "Now I know that Adonoy will be benevolent to me, since the Levi has become my priest."
@@ -5403,7 +5403,7 @@ Michah declared, "Now I know that Adonoy will be benevolent to me, since the Lev
 [https://torahapp.org/share/book/Judges/r/18:1](https://torahapp.org/share/book/Judges/r/18:1)
 
 
-בַּיָּמִ֣ים הָהֵ֔ם אֵ֥ין מֶ֖לֶךְ בְּיִשְׂרָאֵ֑ל וּבַיָּמִ֣ים הָהֵ֗ם שֵׁ֣בֶט הַדָּנִ֞י מְבַקֶּשׁ־ל֤וֹ נַֽחֲלָה֙ לָשֶׁ֔בֶת כִּי֩ לֹא־נָ֨פְלָה לּ֜וֹ עַד־הַיּ֥וֹם הַה֛וּא בְּתוֹךְ־שִׁבְטֵ֥י יִשְׂרָאֵ֖ל בְּנַחֲלָֽה׃{פ}
+בַּיָּמִ֣ים הָהֵ֔ם אֵ֥ין מֶ֖לֶךְ בְּיִשְׂרָאֵ֑ל וּבַיָּמִ֣ים הָהֵ֗ם שֵׁ֣בֶט הַדָּנִ֞י מְבַקֶּשׁ־ל֤וֹ נַֽחֲלָה֙ לָשֶׁ֔בֶת כִּי֩ לֹא־נָ֨פְלָה לּ֜וֹ עַד־הַיּ֥וֹם הַה֛וּא בְּתוֹךְ־שִׁבְטֵ֥י יִשְׂרָאֵ֖ל בְּנַחֲלָֽה׃ {פ}
 
 
 In those days, there was no King in Yisroel. In those days, the Danite tribe sought territory in which to settle, as there had not fallen to their lot, until that day, a suitable inheritance, among the tribes of Yisroel.
@@ -5414,7 +5414,7 @@ In those days, there was no King in Yisroel. In those days, the Danite tribe sou
 [https://torahapp.org/share/book/Judges/r/18:2](https://torahapp.org/share/book/Judges/r/18:2)
 
 
-וַיִּשְׁלְח֣וּ בְנֵי־דָ֣ן׀מִֽמִּשְׁפַּחְתָּ֡ם חֲמִשָּׁ֣ה אֲנָשִׁ֣ים מִקְצוֹתָם֩ אֲנָשִׁ֨ים בְּנֵי־חַ֜יִל מִצׇּרְעָ֣ה וּמֵאֶשְׁתָּאֹ֗ל לְרַגֵּ֤ל אֶת־הָאָ֙רֶץ֙ וּלְחׇקְרָ֔הּ וַיֹּאמְר֣וּ אֲלֵהֶ֔ם לְכ֖וּ חִקְר֣וּ אֶת־הָאָ֑רֶץ וַיָּבֹ֤אוּ הַר־אֶפְרַ֙יִם֙ עַד־בֵּ֣ית מִיכָ֔ה וַיָּלִ֖ינוּ שָֽׁם׃
+וַיִּשְׁלְח֣וּ בְנֵי־דָ֣ן ׀ מִֽמִּשְׁפַּחְתָּ֡ם חֲמִשָּׁ֣ה אֲנָשִׁ֣ים מִקְצוֹתָם֩ אֲנָשִׁ֨ים בְּנֵי־חַ֜יִל מִצׇּרְעָ֣ה וּמֵאֶשְׁתָּאֹ֗ל לְרַגֵּ֤ל אֶת־הָאָ֙רֶץ֙ וּלְחׇקְרָ֔הּ וַיֹּאמְר֣וּ אֲלֵהֶ֔ם לְכ֖וּ חִקְר֣וּ אֶת־הָאָ֑רֶץ וַיָּבֹ֤אוּ הַר־אֶפְרַ֙יִם֙ עַד־בֵּ֣ית מִיכָ֔ה וַיָּלִ֖ינוּ שָֽׁם׃
 
 
 The sons of Dan dispatched, from their clan, five distinguished men, powerful warriors, from Tzar'ah and Eshtaol, to reconnoiter the land, and to examine it. They told them, "Go, examine the land." They arrived at Mount Efraim, at Michah's temple, and spent the night there.
@@ -5458,7 +5458,7 @@ They said to him, "Please inquire of God, so that we may know whether we shall s
 [https://torahapp.org/share/book/Judges/r/18:6](https://torahapp.org/share/book/Judges/r/18:6)
 
 
-וַיֹּ֧אמֶר לָהֶ֛ם הַכֹּהֵ֖ן לְכ֣וּ לְשָׁל֑וֹם נֹ֣כַח יְהֹוָ֔ה דַּרְכְּכֶ֖ם אֲשֶׁ֥ר תֵּלְכוּ־בָֽהּ׃{פ}
+וַיֹּ֧אמֶר לָהֶ֛ם הַכֹּהֵ֖ן לְכ֣וּ לְשָׁל֑וֹם נֹ֣כַח יְהֹוָ֔ה דַּרְכְּכֶ֖ם אֲשֶׁ֥ר תֵּלְכוּ־בָֽהּ׃ {פ}
 
 
 The priest replied to them, "Go in peace. The route which you will follow is before Adonoy."
@@ -5469,7 +5469,7 @@ The priest replied to them, "Go in peace. The route which you will follow is bef
 [https://torahapp.org/share/book/Judges/r/18:7](https://torahapp.org/share/book/Judges/r/18:7)
 
 
-וַיֵּֽלְכוּ֙ חֲמֵ֣שֶׁת הָאֲנָשִׁ֔ים וַיָּבֹ֖אוּ לָ֑יְשָׁה וַיִּרְא֣וּ אֶת־הָעָ֣ם אֲשֶׁר־בְּקִרְבָּ֣הּ יוֹשֶֽׁבֶת־לָ֠בֶ֠טַח כְּמִשְׁפַּ֨ט צִדֹנִ֜ים שֹׁקֵ֣ט**׀** וּבֹטֵ֗חַ וְאֵין־מַכְלִ֨ים דָּבָ֤ר בָּאָ֙רֶץ֙ יוֹרֵ֣שׁ עֶ֔צֶר וּרְחוֹקִ֥ים הֵ֙מָּה֙ מִצִּ֣ידֹנִ֔ים וְדָבָ֥ר אֵין־לָהֶ֖ם עִם־אָדָֽם׃
+וַיֵּֽלְכוּ֙ חֲמֵ֣שֶׁת הָאֲנָשִׁ֔ים וַיָּבֹ֖אוּ לָ֑יְשָׁה וַיִּרְא֣וּ אֶת־הָעָ֣ם אֲשֶׁר־בְּקִרְבָּ֣הּ יוֹשֶֽׁבֶת־לָ֠בֶ֠טַח כְּמִשְׁפַּ֨ט צִדֹנִ֜ים שֹׁקֵ֣ט **׀** וּבֹטֵ֗חַ וְאֵין־מַכְלִ֨ים דָּבָ֤ר בָּאָ֙רֶץ֙ יוֹרֵ֣שׁ עֶ֔צֶר וּרְחוֹקִ֥ים הֵ֙מָּה֙ מִצִּ֣ידֹנִ֔ים וְדָבָ֥ר אֵין־לָהֶ֖ם עִם־אָדָֽם׃
 
 
 The five men proceeded, and arrived at Laish. They observed that the people in it were settled securely, after the fashion of the Tzidonians; tranquil, secure, with nothing to put them to shame in the land. There was a dearth of heirs, they were distant from the Tzidonians, and they were not allied with anyone.
@@ -5502,7 +5502,7 @@ They replied, "Come, let us ascend against them, for we observed the land, and i
 [https://torahapp.org/share/book/Judges/r/18:10](https://torahapp.org/share/book/Judges/r/18:10)
 
 
-כְּבֹאֲכֶ֞ם תָּבֹ֣אוּ**׀** אֶל־עַ֣ם בֹּטֵ֗חַ וְהָאָ֙רֶץ֙ רַחֲבַ֣ת יָדַ֔יִם כִּֽי־נְתָנָ֥הּ אֱלֹהִ֖ים בְּיֶדְכֶ֑ם מָקוֹם֙ אֲשֶׁ֣ר אֵֽין־שָׁ֣ם מַחְס֔וֹר כׇּל־דָּבָ֖ר אֲשֶׁ֥ר בָּאָֽרֶץ׃
+כְּבֹאֲכֶ֞ם תָּבֹ֣אוּ **׀** אֶל־עַ֣ם בֹּטֵ֗חַ וְהָאָ֙רֶץ֙ רַחֲבַ֣ת יָדַ֔יִם כִּֽי־נְתָנָ֥הּ אֱלֹהִ֖ים בְּיֶדְכֶ֑ם מָקוֹם֙ אֲשֶׁ֣ר אֵֽין־שָׁ֣ם מַחְס֔וֹר כׇּל־דָּבָ֖ר אֲשֶׁ֥ר בָּאָֽרֶץ׃
 
 
 At your arrival, you will encounter a confident people in a spacious land, for God has delivered it into your hands—a place where nothing is lacking, it has everything that is in the earth."
@@ -5601,7 +5601,7 @@ These entered Michoh's temple, and took the sculpted figure, the tunic, the figu
 [https://torahapp.org/share/book/Judges/r/18:19](https://torahapp.org/share/book/Judges/r/18:19)
 
 
-וַיֹּ֩אמְרוּ֩ ל֨וֹ הַחֲרֵ֜שׁ שִֽׂים־יָדְךָ֤ עַל־פִּ֙יךָ֙ וְלֵ֣ךְ עִמָּ֔נוּ וֶהְיֵה־לָ֖נוּ לְאָ֣ב וּלְכֹהֵ֑ן הֲט֣וֹב**׀** הֱיוֹתְךָ֣ כֹהֵ֗ן לְבֵית֙ אִ֣ישׁ אֶחָ֔ד א֚וֹ הֱיוֹתְךָ֣ כֹהֵ֔ן לְשֵׁ֥בֶט וּלְמִשְׁפָּחָ֖ה בְּיִשְׂרָאֵֽל׃
+וַיֹּ֩אמְרוּ֩ ל֨וֹ הַחֲרֵ֜שׁ שִֽׂים־יָדְךָ֤ עַל־פִּ֙יךָ֙ וְלֵ֣ךְ עִמָּ֔נוּ וֶהְיֵה־לָ֖נוּ לְאָ֣ב וּלְכֹהֵ֑ן הֲט֣וֹב **׀** הֱיוֹתְךָ֣ כֹהֵ֗ן לְבֵית֙ אִ֣ישׁ אֶחָ֔ד א֚וֹ הֱיוֹתְךָ֣ כֹהֵ֔ן לְשֵׁ֥בֶט וּלְמִשְׁפָּחָ֖ה בְּיִשְׂרָאֵֽל׃
 
 
 They said to him, "Quiet! Put your hand over your mouth! Accompany us, and you can serve as our patron and priest. Is it to your advantage to serve as priest of a single man's temple, or to serve as priest of a tribe and a family in Yisroel?"
@@ -5733,7 +5733,7 @@ The sons of Dan established the sculpted figure, with Yehonasan ben Geirshom, be
 [https://torahapp.org/share/book/Judges/r/18:31](https://torahapp.org/share/book/Judges/r/18:31)
 
 
-וַיָּשִׂ֣ימוּ לָהֶ֔ם אֶת־פֶּ֥סֶל מִיכָ֖ה אֲשֶׁ֣ר עָשָׂ֑ה כׇּל־יְמֵ֛י הֱי֥וֹת בֵּית־הָאֱלֹהִ֖ים בְּשִׁלֹֽה׃{פ}
+וַיָּשִׂ֣ימוּ לָהֶ֔ם אֶת־פֶּ֥סֶל מִיכָ֖ה אֲשֶׁ֣ר עָשָׂ֑ה כׇּל־יְמֵ֛י הֱי֥וֹת בֵּית־הָאֱלֹהִ֖ים בְּשִׁלֹֽה׃ {פ}
 
 
 They institutionalized Michah's sculpted figure which he had manufactured, throughout the entire period that the House of God stood at Shiloh.
@@ -5747,7 +5747,7 @@ They institutionalized Michah's sculpted figure which he had manufactured, throu
 [https://torahapp.org/share/book/Judges/r/19:1](https://torahapp.org/share/book/Judges/r/19:1)
 
 
-וַֽיְהִי֙ בַּיָּמִ֣ים הָהֵ֔ם וּמֶ֖לֶךְ אֵ֣ין בְּיִשְׂרָאֵ֑ל וַיְהִ֣י**׀** אִ֣ישׁ לֵוִ֗י גָּ֚ר בְּיַרְכְּתֵ֣י הַר־אֶפְרַ֔יִם וַיִּֽקַּֽח־לוֹ֙ אִשָּׁ֣ה פִילֶ֔גֶשׁ מִבֵּ֥ית לֶ֖חֶם יְהוּדָֽה׃
+וַֽיְהִי֙ בַּיָּמִ֣ים הָהֵ֔ם וּמֶ֖לֶךְ אֵ֣ין בְּיִשְׂרָאֵ֑ל וַיְהִ֣י **׀** אִ֣ישׁ לֵוִ֗י גָּ֚ר בְּיַרְכְּתֵ֣י הַר־אֶפְרַ֔יִם וַיִּֽקַּֽח־לוֹ֙ אִשָּׁ֣ה פִילֶ֔גֶשׁ מִבֵּ֥ית לֶ֖חֶם יְהוּדָֽה׃
 
 
 It happened in those days, when there was no king in Yisroel, that there was a Levite man who dwelt in the foothills of Mount Ephraim. He took a concubine from Beis Lechem, in Yehudah.
@@ -5824,7 +5824,7 @@ The man rose to depart, but his father-in-law insisted, so he returned, and rema
 [https://torahapp.org/share/book/Judges/r/19:8](https://torahapp.org/share/book/Judges/r/19:8)
 
 
-וַיַּשְׁכֵּ֨ם בַּבֹּ֜קֶר בַּיּ֣וֹם הַחֲמִישִׁי֮ לָלֶ֒כֶת֒ וַיֹּ֣אמֶר**׀** אֲבִ֣י הַֽנַּעֲרָ֗ה סְעׇד־נָא֙ לְבָ֣בְךָ֔ וְהִֽתְמַהְמְה֖וּ עַד־נְט֣וֹת הַיּ֑וֹם וַיֹּאכְל֖וּ שְׁנֵיהֶֽם׃
+וַיַּשְׁכֵּ֨ם בַּבֹּ֜קֶר בַּיּ֣וֹם הַחֲמִישִׁי֮ לָלֶ֒כֶת֒ וַיֹּ֣אמֶר **׀** אֲבִ֣י הַֽנַּעֲרָ֗ה סְעׇד־נָא֙ לְבָ֣בְךָ֔ וְהִֽתְמַהְמְה֖וּ עַד־נְט֣וֹת הַיּ֑וֹם וַיֹּאכְל֖וּ שְׁנֵיהֶֽם׃
 
 
 He arose early on the fifth day, to leave. The girl's father said, "Please, nourish yourself." They dallied until the sun's descent, and they both ate.
@@ -5912,7 +5912,7 @@ They turned in there, in order to enter Givoh and spend the night. He proceeded,
 [https://torahapp.org/share/book/Judges/r/19:16](https://torahapp.org/share/book/Judges/r/19:16)
 
 
-וְהִנֵּ֣ה**׀** אִ֣ישׁ זָקֵ֗ן בָּ֣א מִֽן־מַעֲשֵׂ֤הוּ מִן־הַשָּׂדֶה֙ בָּעֶ֔רֶב וְהָאִישׁ֙ מֵהַ֣ר אֶפְרַ֔יִם וְהוּא־גָ֖ר בַּגִּבְעָ֑ה וְאַנְשֵׁ֥י הַמָּק֖וֹם בְּנֵ֥י יְמִינִֽי׃
+וְהִנֵּ֣ה **׀** אִ֣ישׁ זָקֵ֗ן בָּ֣א מִֽן־מַעֲשֵׂ֤הוּ מִן־הַשָּׂדֶה֙ בָּעֶ֔רֶב וְהָאִישׁ֙ מֵהַ֣ר אֶפְרַ֔יִם וְהוּא־גָ֖ר בַּגִּבְעָ֑ה וְאַנְשֵׁ֥י הַמָּק֖וֹם בְּנֵ֥י יְמִינִֽי׃
 
 
 Then an elderly man came from his business in the field during the evening. The man was from Mount Efraim, and lived at Givoh. The townspeople were Binyominites.
@@ -6066,7 +6066,7 @@ He returned to his home. He took a knife, grasped his concubine, and dismembered
 [https://torahapp.org/share/book/Judges/r/19:30](https://torahapp.org/share/book/Judges/r/19:30)
 
 
-וְהָיָ֣ה כׇל־הָרֹאֶ֗ה וְאָמַר֙ לֹֽא־נִהְיְתָ֤ה וְלֹֽא־נִרְאֲתָה֙ כָּזֹ֔את לְמִיּ֞וֹם עֲל֤וֹת בְּנֵֽי־יִשְׂרָאֵל֙ מֵאֶ֣רֶץ מִצְרַ֔יִם עַ֖ד הַיּ֣וֹם הַזֶּ֑ה שִׂימוּ־לָכֶ֥ם עָלֶ֖יהָ עֻ֥צוּ וְדַבֵּֽרוּ׃{פ}
+וְהָיָ֣ה כׇל־הָרֹאֶ֗ה וְאָמַר֙ לֹֽא־נִהְיְתָ֤ה וְלֹֽא־נִרְאֲתָה֙ כָּזֹ֔את לְמִיּ֞וֹם עֲל֤וֹת בְּנֵֽי־יִשְׂרָאֵל֙ מֵאֶ֣רֶץ מִצְרַ֔יִם עַ֖ד הַיּ֣וֹם הַזֶּ֑ה שִׂימוּ־לָכֶ֥ם עָלֶ֖יהָ עֻ֥צוּ וְדַבֵּֽרוּ׃ {פ}
 
 
 It happened then, that everyone who saw declared, "Nothing has happened or been seen to compare with this from the day that the Bnei Yisroel went up from the land of Egypt until this day. Consider this, take counsel and speak!"
@@ -6091,7 +6091,7 @@ All the Bnei Yisroel went out. The community gathered as a single man, from Dan 
 [https://torahapp.org/share/book/Judges/r/20:2](https://torahapp.org/share/book/Judges/r/20:2)
 
 
-וַיִּֽתְיַצְּב֞וּ פִּנּ֣וֹת כׇּל־הָעָ֗ם כֹּ֚ל שִׁבְטֵ֣י יִשְׂרָאֵ֔ל בִּקְהַ֖ל עַ֣ם הָאֱלֹהִ֑ים אַרְבַּ֨ע מֵא֥וֹת אֶ֛לֶף אִ֥ישׁ רַגְלִ֖י שֹׁ֥לֵֽף־חָֽרֶב׃{פ}
+וַיִּֽתְיַצְּב֞וּ פִּנּ֣וֹת כׇּל־הָעָ֗ם כֹּ֚ל שִׁבְטֵ֣י יִשְׂרָאֵ֔ל בִּקְהַ֖ל עַ֣ם הָאֱלֹהִ֑ים אַרְבַּ֨ע מֵא֥וֹת אֶ֛לֶף אִ֥ישׁ רַגְלִ֖י שֹׁ֥לֵֽף־חָֽרֶב׃ {פ}
 
 
 They presented themselves—the leaders of the entire people—all the tribes of Yisroel, in the assembly of the people of God, Four hundred thousand sabre wielding infantrymen.
@@ -6179,7 +6179,7 @@ This is the action we shall now take with Givoh; we shall draw lots against them
 [https://torahapp.org/share/book/Judges/r/20:10](https://torahapp.org/share/book/Judges/r/20:10)
 
 
-וְלָקַ֣חְנוּ עֲשָׂרָה֩ אֲנָשִׁ֨ים לַמֵּאָ֜ה לְכֹ֣ל**׀** שִׁבְטֵ֣י יִשְׂרָאֵ֗ל וּמֵאָ֤ה לָאֶ֙לֶף֙ וְאֶ֣לֶף לָֽרְבָבָ֔ה לָקַ֥חַת צֵדָ֖ה לָעָ֑ם לַעֲשׂ֗וֹת לְבוֹאָם֙ לְגֶ֣בַע בִּנְיָמִ֔ן כְּכׇ֨ל־הַנְּבָלָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה בְּיִשְׂרָאֵֽל׃
+וְלָקַ֣חְנוּ עֲשָׂרָה֩ אֲנָשִׁ֨ים לַמֵּאָ֜ה לְכֹ֣ל **׀** שִׁבְטֵ֣י יִשְׂרָאֵ֗ל וּמֵאָ֤ה לָאֶ֙לֶף֙ וְאֶ֣לֶף לָֽרְבָבָ֔ה לָקַ֥חַת צֵדָ֖ה לָעָ֑ם לַעֲשׂ֗וֹת לְבוֹאָם֙ לְגֶ֣בַע בִּנְיָמִ֔ן כְּכׇ֨ל־הַנְּבָלָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה בְּיִשְׂרָאֵֽל׃
 
 
 We shall select ten men from a hundred, of all the tribes of Yisroel; a hundred from a thousand, and a thousand from ten thousand, to supply the people with provisions when taking action in their engagement with Geva of Binyomin, as befits their entirely loathsome conduct in Yisroel."
@@ -6190,7 +6190,7 @@ We shall select ten men from a hundred, of all the tribes of Yisroel; a hundred 
 [https://torahapp.org/share/book/Judges/r/20:11](https://torahapp.org/share/book/Judges/r/20:11)
 
 
-וַיֵּאָסֵ֞ף כׇּל־אִ֤ישׁ יִשְׂרָאֵל֙ אֶל־הָעִ֔יר כְּאִ֥ישׁ אֶחָ֖ד חֲבֵרִֽים׃{פ}
+וַיֵּאָסֵ֞ף כׇּל־אִ֤ישׁ יִשְׂרָאֵל֙ אֶל־הָעִ֔יר כְּאִ֥ישׁ אֶחָ֖ד חֲבֵרִֽים׃ {פ}
 
 
 All the men in Yisroel mobilized at the city, as one man, as comrades.
@@ -6245,7 +6245,7 @@ The sons of Binyomin were counted that day. From the cities: twenty six thousand
 [https://torahapp.org/share/book/Judges/r/20:16](https://torahapp.org/share/book/Judges/r/20:16)
 
 
-מִכֹּ֣ל**׀** הָעָ֣ם הַזֶּ֗ה שְׁבַ֤ע מֵאוֹת֙ אִ֣ישׁ בָּח֔וּר אִטֵּ֖ר יַד־יְמִינ֑וֹ כׇּל־זֶ֗ה קֹלֵ֧עַ בָּאֶ֛בֶן אֶל־הַֽשַּׂעֲרָ֖ה וְלֹ֥א יַחֲטִֽא׃{פ}
+מִכֹּ֣ל **׀** הָעָ֣ם הַזֶּ֗ה שְׁבַ֤ע מֵאוֹת֙ אִ֣ישׁ בָּח֔וּר אִטֵּ֖ר יַד־יְמִינ֑וֹ כׇּל־זֶ֗ה קֹלֵ֧עַ בָּאֶ֛בֶן אֶל־הַֽשַּׂעֲרָ֖ה וְלֹ֥א יַחֲטִֽא׃ {פ}
 
 
 Of all these people, there were seven hundred elite troops with shriveled right hands. Each of them could hurl a stone at a hair and not miss.
@@ -6322,7 +6322,7 @@ The people—the Yisroelite men—took courage, and again deployed in battle for
 [https://torahapp.org/share/book/Judges/r/20:23](https://torahapp.org/share/book/Judges/r/20:23)
 
 
-וַיַּעֲל֣וּ בְנֵֽי־יִשְׂרָאֵ֗ל וַיִּבְכּ֣וּ לִפְנֵי־יְהֹוָה֮ עַד־הָעֶ֒רֶב֒ וַיִּשְׁאֲל֤וּ בַֽיהֹוָה֙ לֵאמֹ֔ר הַאוֹסִ֗יף לָגֶ֙שֶׁת֙ לַמִּלְחָמָ֔ה עִם־בְּנֵ֥י בִנְיָמִ֖ן אָחִ֑י וַיֹּ֥אמֶר יְהֹוָ֖ה עֲל֥וּ אֵלָֽיו׃{פ}
+וַיַּעֲל֣וּ בְנֵֽי־יִשְׂרָאֵ֗ל וַיִּבְכּ֣וּ לִפְנֵי־יְהֹוָה֮ עַד־הָעֶ֒רֶב֒ וַיִּשְׁאֲל֤וּ בַֽיהֹוָה֙ לֵאמֹ֔ר הַאוֹסִ֗יף לָגֶ֙שֶׁת֙ לַמִּלְחָמָ֔ה עִם־בְּנֵ֥י בִנְיָמִ֖ן אָחִ֑י וַיֹּ֥אמֶר יְהֹוָ֖ה עֲל֥וּ אֵלָֽיו׃ {פ}
 
 
 The Bnei Yisroel ascended, and wept before Adonoy until evening. They inquired of Adonoy, saying, "Shall I further engage in warfare with the sons of my brother Binyomin?" Adonoy replied, "Go up against him."
@@ -6344,7 +6344,7 @@ The Bnei Yisroel advanced toward the sons of Binyomin on the second day.
 [https://torahapp.org/share/book/Judges/r/20:25](https://torahapp.org/share/book/Judges/r/20:25)
 
 
-וַיֵּצֵא֩ בִנְיָמִ֨ן׀לִקְרָאתָ֥ם׀מִֽן־הַגִּבְעָה֮ בַּיּ֣וֹם הַשֵּׁנִי֒ וַיַּשְׁחִ֩יתוּ֩ בִבְנֵ֨י יִשְׂרָאֵ֜ל ע֗וֹד שְׁמֹנַ֨ת עָשָׂ֥ר אֶ֛לֶף אִ֖ישׁ אָ֑רְצָה כׇּל־אֵ֖לֶּה שֹׁ֥לְפֵי חָֽרֶב׃
+וַיֵּצֵא֩ בִנְיָמִ֨ן ׀ לִקְרָאתָ֥ם ׀ מִֽן־הַגִּבְעָה֮ בַּיּ֣וֹם הַשֵּׁנִי֒ וַיַּשְׁחִ֩יתוּ֩ בִבְנֵ֨י יִשְׂרָאֵ֜ל ע֗וֹד שְׁמֹנַ֨ת עָשָׂ֥ר אֶ֛לֶף אִ֖ישׁ אָ֑רְצָה כׇּל־אֵ֖לֶּה שֹׁ֥לְפֵי חָֽרֶב׃
 
 
 Binyomin went forth toward them from Givoh on the second day. They crushed, of the Bnei Yisroel, an additional eighteen thousand men to the ground. All of them were sabre wielders.
@@ -6377,7 +6377,7 @@ The Bnei Yisroel inquired of Adonoy. The ark of God's covenant was there in thos
 [https://torahapp.org/share/book/Judges/r/20:28](https://torahapp.org/share/book/Judges/r/20:28)
 
 
-וּ֠פִֽינְחָ֠ס בֶּן־אֶלְעָזָ֨ר בֶּֽן־אַהֲרֹ֜ן עֹמֵ֣ד**׀** לְפָנָ֗יו בַּיָּמִ֣ים הָהֵם֮ לֵאמֹר֒ הַאוֹסִ֨ף ע֜וֹד לָצֵ֧את לַמִּלְחָמָ֛ה עִם־בְּנֵֽי־בִנְיָמִ֥ן אָחִ֖י אִם־אֶחְדָּ֑ל וַיֹּ֤אמֶר יְהֹוָה֙ עֲל֔וּ כִּ֥י מָחָ֖ר אֶתְּנֶ֥נּוּ בְיָדֶֽךָ׃
+וּ֠פִֽינְחָ֠ס בֶּן־אֶלְעָזָ֨ר בֶּֽן־אַהֲרֹ֜ן עֹמֵ֣ד **׀** לְפָנָ֗יו בַּיָּמִ֣ים הָהֵם֮ לֵאמֹר֒ הַאוֹסִ֨ף ע֜וֹד לָצֵ֧את לַמִּלְחָמָ֛ה עִם־בְּנֵֽי־בִנְיָמִ֥ן אָחִ֖י אִם־אֶחְדָּ֑ל וַיֹּ֤אמֶר יְהֹוָה֙ עֲל֔וּ כִּ֥י מָחָ֖ר אֶתְּנֶ֥נּוּ בְיָדֶֽךָ׃
 
 
 Pinchas ben Elazar ben Aharon stood before it in those days. Saying, "Shall I proceed again to wage war against the sons of my brother Binyomin, or shall I desist?" Adonoy replied, "Ascend, for tomorrow I shall deliver them into your hand."
@@ -6388,7 +6388,7 @@ Pinchas ben Elazar ben Aharon stood before it in those days. Saying, "Shall I pr
 [https://torahapp.org/share/book/Judges/r/20:29](https://torahapp.org/share/book/Judges/r/20:29)
 
 
-וַיָּ֤שֶׂם יִשְׂרָאֵל֙ אֹֽרְבִ֔ים אֶל־הַגִּבְעָ֖ה סָבִֽיב׃{פ}
+וַיָּ֤שֶׂם יִשְׂרָאֵל֙ אֹֽרְבִ֔ים אֶל־הַגִּבְעָ֖ה סָבִֽיב׃ {פ}
 
 
 The Yisroelites positioned ambushers around the periphery of Givoh.
@@ -6410,7 +6410,7 @@ Then the Bnei Yisroel ascended toward the Bnei Binyomin on the third day. They d
 [https://torahapp.org/share/book/Judges/r/20:31](https://torahapp.org/share/book/Judges/r/20:31)
 
 
-וַיֵּצְא֤וּ בְנֵֽי־בִנְיָמִן֙ לִקְרַ֣את הָעָ֔ם הׇנְתְּק֖וּ מִן־הָעִ֑יר וַיָּחֵ֡לּוּ לְהַכּוֹת֩ מֵהָעָ֨ם חֲלָלִ֜ים כְּפַ֣עַם**׀** בְּפַ֗עַם בַּֽמְסִלּוֹת֙ אֲשֶׁ֨ר אַחַ֜ת עֹלָ֣ה בֵֽית־אֵ֗ל וְאַחַ֤ת גִּבְעָ֙תָה֙ בַּשָּׂדֶ֔ה כִּשְׁלֹשִׁ֥ים אִ֖ישׁ בְּיִשְׂרָאֵֽל׃
+וַיֵּצְא֤וּ בְנֵֽי־בִנְיָמִן֙ לִקְרַ֣את הָעָ֔ם הׇנְתְּק֖וּ מִן־הָעִ֑יר וַיָּחֵ֡לּוּ לְהַכּוֹת֩ מֵהָעָ֨ם חֲלָלִ֜ים כְּפַ֣עַם **׀** בְּפַ֗עַם בַּֽמְסִלּוֹת֙ אֲשֶׁ֨ר אַחַ֜ת עֹלָ֣ה בֵֽית־אֵ֗ל וְאַחַ֤ת גִּבְעָ֙תָה֙ בַּשָּׂדֶ֔ה כִּשְׁלֹשִׁ֥ים אִ֖ישׁ בְּיִשְׂרָאֵֽל׃
 
 
 The Bnei Binyomin went forth toward the people, and were drawn from the city. They began inflicting casualties among the people, as always, at the highways where one road ascended to Beis El, and another to Givoh. In that field, [they slew] thirty Yisroelite troops.
@@ -6432,7 +6432,7 @@ The Bnei Binyomin exclaimed, "They are crumbling before us, as before!" But the 
 [https://torahapp.org/share/book/Judges/r/20:33](https://torahapp.org/share/book/Judges/r/20:33)
 
 
-וְכֹ֣ל**׀** אִ֣ישׁ יִשְׂרָאֵ֗ל קָ֚מוּ מִמְּקוֹמ֔וֹ וַיַּעַרְכ֖וּ בְּבַ֣עַל תָּמָ֑ר וְאֹרֵ֧ב יִשְׂרָאֵ֛ל מֵגִ֥יחַ מִמְּקֹמ֖וֹ מִמַּ֥עֲרֵה גָֽבַע׃
+וְכֹ֣ל **׀** אִ֣ישׁ יִשְׂרָאֵ֗ל קָ֚מוּ מִמְּקוֹמ֔וֹ וַיַּעַרְכ֖וּ בְּבַ֣עַל תָּמָ֑ר וְאֹרֵ֧ב יִשְׂרָאֵ֛ל מֵגִ֥יחַ מִמְּקֹמ֖וֹ מִמַּ֥עֲרֵה גָֽבַע׃
 
 
 All the Yisroelite troops rose from their positions, and reorganized at Baal Tomor, while the Yisroel ambushers poured from their positions at Maareh Gov'ah.
@@ -6443,7 +6443,7 @@ All the Yisroelite troops rose from their positions, and reorganized at Baal Tom
 [https://torahapp.org/share/book/Judges/r/20:34](https://torahapp.org/share/book/Judges/r/20:34)
 
 
-וַיָּבֹ֩אוּ֩ מִנֶּ֨גֶד לַגִּבְעָ֜ה עֲשֶׂ֩רֶת֩ אֲלָפִ֨ים אִ֤ישׁ בָּחוּר֙ מִכׇּל־יִשְׂרָאֵ֔ל וְהַמִּלְחָמָ֖ה כָּבֵ֑דָה וְהֵם֙ לֹ֣א יָדְע֔וּ כִּי־נֹגַ֥עַת עֲלֵיהֶ֖ם הָרָעָֽה׃{פ}
+וַיָּבֹ֩אוּ֩ מִנֶּ֨גֶד לַגִּבְעָ֜ה עֲשֶׂ֩רֶת֩ אֲלָפִ֨ים אִ֤ישׁ בָּחוּר֙ מִכׇּל־יִשְׂרָאֵ֔ל וְהַמִּלְחָמָ֖ה כָּבֵ֑דָה וְהֵם֙ לֹ֣א יָדְע֔וּ כִּי־נֹגַ֥עַת עֲלֵיהֶ֖ם הָרָעָֽה׃ {פ}
 
 
 They advanced from across Givoh, ten thousand elite troops from all Yisroel—while the battle raged. They [the Binyomites] were oblivious that disaster loomed against them.
@@ -6454,7 +6454,7 @@ They advanced from across Givoh, ten thousand elite troops from all Yisroel—wh
 [https://torahapp.org/share/book/Judges/r/20:35](https://torahapp.org/share/book/Judges/r/20:35)
 
 
-וַיִּגֹּ֨ף יְהֹוָ֥ה׀אֶֽת־בִּנְיָמִן֮ לִפְנֵ֣י יִשְׂרָאֵל֒ וַיַּשְׁחִ֩יתוּ֩ בְנֵ֨י יִשְׂרָאֵ֤ל בְּבִנְיָמִן֙ בַּיּ֣וֹם הַה֔וּא עֶשְׂרִ֨ים וַחֲמִשָּׁ֥ה אֶ֛לֶף וּמֵאָ֖ה אִ֑ישׁ כׇּל־אֵ֖לֶּה שֹׁ֥לֵֽף־חָֽרֶב׃
+וַיִּגֹּ֨ף יְהֹוָ֥ה ׀ אֶֽת־בִּנְיָמִן֮ לִפְנֵ֣י יִשְׂרָאֵל֒ וַיַּשְׁחִ֩יתוּ֩ בְנֵ֨י יִשְׂרָאֵ֤ל בְּבִנְיָמִן֙ בַּיּ֣וֹם הַה֔וּא עֶשְׂרִ֨ים וַחֲמִשָּׁ֥ה אֶ֛לֶף וּמֵאָ֖ה אִ֑ישׁ כׇּל־אֵ֖לֶּה שֹׁ֥לֵֽף־חָֽרֶב׃
 
 
 Adonoy shattered Binyomin before Yisroel. The Bnei Yisroel annihilated, of Binyomin, on that day, twenty five thousand, one hundred troops, all of them sabre wielders.
@@ -6597,7 +6597,7 @@ They turned and fled toward the wilderness, to the rock of Rimon six hundred tro
 [https://torahapp.org/share/book/Judges/r/20:48](https://torahapp.org/share/book/Judges/r/20:48)
 
 
-וְאִ֨ישׁ יִשְׂרָאֵ֜ל שָׁ֣בוּ אֶל־בְּנֵ֤י בִנְיָמִן֙ וַיַּכּ֣וּם לְפִי־חֶ֔רֶב מֵעִ֤יר מְתֹם֙ עַד־בְּהֵמָ֔ה עַ֖ד כׇּל־הַנִּמְצָ֑א גַּ֛ם כׇּל־הֶעָרִ֥ים הַנִּמְצָא֖וֹת שִׁלְּח֥וּ בָאֵֽשׁ׃{פ}
+וְאִ֨ישׁ יִשְׂרָאֵ֜ל שָׁ֣בוּ אֶל־בְּנֵ֤י בִנְיָמִן֙ וַיַּכּ֣וּם לְפִי־חֶ֔רֶב מֵעִ֤יר מְתֹם֙ עַד־בְּהֵמָ֔ה עַ֖ד כׇּל־הַנִּמְצָ֑א גַּ֛ם כׇּל־הֶעָרִ֥ים הַנִּמְצָא֖וֹת שִׁלְּח֥וּ בָאֵֽשׁ׃ {פ}
 
 
 The Yisroelite troops turned to the Bnei Binyomin and struck them down by the sword, completely annihilating the cities, including the cattle and anything they came upon; also, all the cities they came upon they set ablaze.
@@ -6644,7 +6644,7 @@ The people came to Beis El, and sat there before God until evening, and wailed a
 [https://torahapp.org/share/book/Judges/r/21:4](https://torahapp.org/share/book/Judges/r/21:4)
 
 
-וַֽיְהִי֙ מִֽמׇּחֳרָ֔ת וַיַּשְׁכִּ֣ימוּ הָעָ֔ם וַיִּבְנוּ־שָׁ֖ם מִזְבֵּ֑חַ וַיַּעֲל֥וּ עֹל֖וֹת וּשְׁלָמִֽים׃{פ}
+וַֽיְהִי֙ מִֽמׇּחֳרָ֔ת וַיַּשְׁכִּ֣ימוּ הָעָ֔ם וַיִּבְנוּ־שָׁ֖ם מִזְבֵּ֑חַ וַיַּעֲל֥וּ עֹל֖וֹת וּשְׁלָמִֽים׃ {פ}
 
 
 It happened, the following day, that the people rose early, built an altar there, and brought *olah* and *Shelamim* offerings.
@@ -6732,7 +6732,7 @@ This is what you must do: every male, and every female who had carnal klowledge 
 [https://torahapp.org/share/book/Judges/r/21:12](https://torahapp.org/share/book/Judges/r/21:12)
 
 
-וַֽיִּמְצְא֞וּ מִיּוֹשְׁבֵ֣י**׀** יָבֵ֣ישׁ גִּלְעָ֗ד אַרְבַּ֤ע מֵאוֹת֙ נַעֲרָ֣ה בְתוּלָ֔ה אֲשֶׁ֧ר לֹא־יָדְעָ֛ה אִ֖ישׁ לְמִשְׁכַּ֣ב זָכָ֑ר וַיָּבִ֨אוּ אוֹתָ֤ם אֶל־הַֽמַּחֲנֶה֙ שִׁלֹ֔ה אֲשֶׁ֖ר בְּאֶ֥רֶץ כְּנָֽעַן׃{פ}
+וַֽיִּמְצְא֞וּ מִיּוֹשְׁבֵ֣י **׀** יָבֵ֣ישׁ גִּלְעָ֗ד אַרְבַּ֤ע מֵאוֹת֙ נַעֲרָ֣ה בְתוּלָ֔ה אֲשֶׁ֧ר לֹא־יָדְעָ֛ה אִ֖ישׁ לְמִשְׁכַּ֣ב זָכָ֑ר וַיָּבִ֨אוּ אוֹתָ֤ם אֶל־הַֽמַּחֲנֶה֙ שִׁלֹ֔ה אֲשֶׁ֖ר בְּאֶ֥רֶץ כְּנָֽעַן׃ {פ}
 
 
 They discovered, among the inhabitants of Yoveish Gil'ad, four hundred virgin maids who had never had carnal knowledge of a male. They brought them to the camp at Shiloh in the land of Canaan.
@@ -6798,7 +6798,7 @@ They said, "The survivors must inherit the ancestral property of Binyomin, so th
 [https://torahapp.org/share/book/Judges/r/21:18](https://torahapp.org/share/book/Judges/r/21:18)
 
 
-וַאֲנַ֗חְנוּ לֹ֥א נוּכַ֛ל לָתֵת־לָהֶ֥ם נָשִׁ֖ים מִבְּנוֹתֵ֑ינוּ כִּֽי־נִשְׁבְּע֤וּ בְנֵֽי־יִשְׂרָאֵל֙ לֵאמֹ֔ר אָר֕וּר נֹתֵ֥ן אִשָּׁ֖ה לְבִנְיָמִֽן׃{ס}
+וַאֲנַ֗חְנוּ לֹ֥א נוּכַ֛ל לָתֵת־לָהֶ֥ם נָשִׁ֖ים מִבְּנוֹתֵ֑ינוּ כִּֽי־נִשְׁבְּע֤וּ בְנֵֽי־יִשְׂרָאֵל֙ לֵאמֹ֔ר אָר֕וּר נֹתֵ֥ן אִשָּׁ֖ה לְבִנְיָמִֽן׃ {ס}
 
 
 But we are unable to give them our daughters as wives, since the Bnei Yisroel took an oath, saying, 'A curse upon anyone that gives his daughter to Binyomin!'"
@@ -6809,7 +6809,7 @@ But we are unable to give them our daughters as wives, since the Bnei Yisroel to
 [https://torahapp.org/share/book/Judges/r/21:19](https://torahapp.org/share/book/Judges/r/21:19)
 
 
-וַיֹּאמְר֡וּ הִנֵּה֩ חַג־יְהֹוָ֨ה בְּשִׁל֜וֹ מִיָּמִ֣ים**׀** יָמִ֗ימָה אֲשֶׁ֞ר מִצְּפ֤וֹנָה לְבֵֽית־אֵל֙ מִזְרְחָ֣ה הַשֶּׁ֔מֶשׁ לִ֨מְסִלָּ֔ה הָעֹלָ֥ה מִבֵּֽית־אֵ֖ל שְׁכֶ֑מָה וּמִנֶּ֖גֶב לִלְבוֹנָֽה׃
+וַיֹּאמְר֡וּ הִנֵּה֩ חַג־יְהֹוָ֨ה בְּשִׁל֜וֹ מִיָּמִ֣ים **׀** יָמִ֗ימָה אֲשֶׁ֞ר מִצְּפ֤וֹנָה לְבֵֽית־אֵל֙ מִזְרְחָ֣ה הַשֶּׁ֔מֶשׁ לִ֨מְסִלָּ֔ה הָעֹלָ֥ה מִבֵּֽית־אֵ֖ל שְׁכֶ֑מָה וּמִנֶּ֖גֶב לִלְבוֹנָֽה׃
 
 
 Then they said, "Look, there is a sacrificial celebration before Adonoy at Shiloh annually; this is north of Beis El, east of the road ascending from Beis El to Shechem, and south of Levonah."
@@ -6842,7 +6842,7 @@ Keep watch; then, when the daughters of Shiloh step out to dance, dash out of th
 [https://torahapp.org/share/book/Judges/r/21:22](https://torahapp.org/share/book/Judges/r/21:22)
 
 
-וְהָיָ֡ה כִּֽי־יָבֹ֣אוּ אֲבוֹתָם֩ א֨וֹ אֲחֵיהֶ֜ם (לרוב) [לָרִ֣יב**׀**] אֵלֵ֗ינוּ וְאָמַ֤רְנוּ אֲלֵיהֶם֙ חׇנּ֣וּנוּ אוֹתָ֔ם כִּ֣י לֹ֥א לָקַ֛חְנוּ אִ֥ישׁ אִשְׁתּ֖וֹ בַּמִּלְחָמָ֑ה כִּ֣י לֹ֥א אַתֶּ֛ם נְתַתֶּ֥ם לָהֶ֖ם כָּעֵ֥ת תֶּאְשָֽׁמוּ׃{ס}
+וְהָיָ֡ה כִּֽי־יָבֹ֣אוּ אֲבוֹתָם֩ א֨וֹ אֲחֵיהֶ֜ם (לרוב) [לָרִ֣יב **׀**] אֵלֵ֗ינוּ וְאָמַ֤רְנוּ אֲלֵיהֶם֙ חׇנּ֣וּנוּ אוֹתָ֔ם כִּ֣י לֹ֥א לָקַ֛חְנוּ אִ֥ישׁ אִשְׁתּ֖וֹ בַּמִּלְחָמָ֑ה כִּ֣י לֹ֥א אַתֶּ֛ם נְתַתֶּ֥ם לָהֶ֖ם כָּעֵ֥ת תֶּאְשָֽׁמוּ׃ {ס}
 
 
 When their fathers or brothers come to [protest] argue with us, we shall tell them, 'We were merciful with them, as we could not take a wife for each man at the time of the war; and you were not the ones who provided them, so that you would now be blameworthy."
@@ -6864,7 +6864,7 @@ The Bnei Binyomin did this. They took wives in accordance with their numbers fro
 [https://torahapp.org/share/book/Judges/r/21:24](https://torahapp.org/share/book/Judges/r/21:24)
 
 
-וַיִּתְהַלְּכ֨וּ מִשָּׁ֤ם בְּנֵֽי־יִשְׂרָאֵל֙ בָּעֵ֣ת הַהִ֔יא אִ֥ישׁ לְשִׁבְט֖וֹ וּלְמִשְׁפַּחְתּ֑וֹ וַיֵּצְא֣וּ מִשָּׁ֔ם אִ֖ישׁ לְנַחֲלָתֽוֹ׃{פ}
+וַיִּתְהַלְּכ֨וּ מִשָּׁ֤ם בְּנֵֽי־יִשְׂרָאֵל֙ בָּעֵ֣ת הַהִ֔יא אִ֥ישׁ לְשִׁבְט֖וֹ וּלְמִשְׁפַּחְתּ֑וֹ וַיֵּצְא֣וּ מִשָּׁ֔ם אִ֖ישׁ לְנַחֲלָתֽוֹ׃ {פ}
 
 
 The Bnei Yisroel betook themselves from there, at that time, each to his tribe and his clan. Each departed from there to his ancestral property.

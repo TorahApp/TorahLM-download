@@ -87,7 +87,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/1:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/1:6:2)
 
 
-**.**איני יודע למה מנאו עם ראשי בשמים ובפירוש המשנה כתב רבינו והחלתית עם תיעוב הריח והרי לך הרופאים זוכרים אותם בספרי המזונות ע"כ נראה מדבריו שהוא מועיל למזון:
+**.** איני יודע למה מנאו עם ראשי בשמים ובפירוש המשנה כתב רבינו והחלתית עם תיעוב הריח והרי לך הרופאים זוכרים אותם בספרי המזונות ע"כ נראה מדבריו שהוא מועיל למזון:
 
 
 
@@ -440,7 +440,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/3:6:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/3:6:2)
 
 
-**.**בדפוס מגדל עוז וחיפה אותה בבצק וכן הוא לשון רב חנניה בגמרא:
+**.** בדפוס מגדל עוז וחיפה אותה בבצק וכן הוא לשון רב חנניה בגמרא:
 
 
 
@@ -829,7 +829,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/8:3:3](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/8:3:3)
 
 
-**רקק**בדפוס מג"ע רקיק:
+**רקק** בדפוס מג"ע רקיק:
 
 
 
@@ -1013,7 +1013,7 @@ Version (He): Friedberg Edition (Segments: 147, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/10:1:1](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20of%20Foods/r/10:1:1)
 
 
-**ה"ג**טעות סופר מבואר הוא וצ"ל הם וכן הוא בדפוס מג"ע וכבר ביארם רבינו בפ"א הל' ב':
+**ה"ג** טעות סופר מבואר הוא וצ"ל הם וכן הוא בדפוס מג"ע וכבר ביארם רבינו בפ"א הל' ב':
 
 
 

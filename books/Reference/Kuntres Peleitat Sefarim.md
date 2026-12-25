@@ -5919,7 +5919,7 @@ Version (He): Podgorze, 1905 (Wikisource edition) (Segments: 1046)
 [https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Peh/r/59:1](https://torahapp.org/share/book/Kuntres%20Peleitat%20Sefarim/s/Letter%20Peh/r/59:1)
 
 
-**נט) -**פסק ר"י ליאון בן צור ור"י ישראל בר' רפאל פינצי מריקאנטי**בדברי ריב וגאוני רומי השיגו עליו ובטלוהו (רומא קרא"ו) ועיין ח"א יו"ד של"ג.**
+**נט) -** פסק ר"י ליאון בן צור ור"י ישראל בר' רפאל פינצי מריקאנטי **בדברי ריב וגאוני רומי השיגו עליו ובטלוהו (רומא קרא"ו) ועיין ח"א יו"ד של"ג.**
 
 
 ###### Kuntres Peleitat Sefarim, Letter Peh 60:1

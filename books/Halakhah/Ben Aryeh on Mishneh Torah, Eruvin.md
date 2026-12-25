@@ -52,7 +52,7 @@ Version (He): Friedberg Edition (Segments: 5, License: Public Domain)
 [https://torahapp.org/share/book/Ben%20Aryeh%20on%20Mishneh%20Torah%2C%20Eruvin/r/3:7:1](https://torahapp.org/share/book/Ben%20Aryeh%20on%20Mishneh%20Torah%2C%20Eruvin/r/3:7:1)
 
 
-**בסופו.****אם רצו [מערבין אחד ואם רצו] מערבין שנים.****כצ"ל:**
+**בסופו. אם רצו [מערבין אחד ואם רצו] מערבין שנים. כצ"ל:**
 
 
 

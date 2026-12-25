@@ -37578,7 +37578,7 @@ footnotes:
 **עֲיָרִים.** (תרגום:) עוּלִין, סוּסִים בְּחוּרִים:
 
 
-**Thoroughbreds.****עוּלִין**,¹ the choicest horses.
+**Thoroughbreds.עוּלִין**,¹ the choicest horses.
 
 footnotes:
 ¹ This is Targum Yonasan’s translation.
@@ -43765,7 +43765,7 @@ footnotes:
 **יְרֻבַּעַל.** זֶה גִּדְעוֹן:
 
 
-****יְרֻבַּעַל. This is Gideon.⁶
+יְרֻבַּעַל. This is Gideon.⁶
 
 footnotes:
 ⁶ Shoftim 6:32. See Maseches Rosh Hashanah 25a.
@@ -58799,7 +58799,7 @@ footnotes:
 **גֵּבִים וּשְׂדֵרֹת בָּאֲרָזִים.** שְׁתֵּי תִּקְרָאוֹת, אַחַת עֲשׂוּיָה לְנוֹי מִלְּמַטָּה, וְאַחַת שֶׁל לוּחֵי אֲרָזִים מִלְּמַעְלָה, שֶׁל גֵּבִים הִיא הַתַּחְתּוֹנָה. וְתִרְגֵּם יוֹנָתָן: בְּהַנְתּוּכִין, וְלֹא יָדַעְתִּי מָה הֵן, וְשָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם זַצַ"ל, שֶׁהֵם נְסָרִים אֲרוּגִים נָאִים כְּמִין צוּרָה, וְקוֹרִין לוֹ בִּלְשׁוֹנֵנוּ צילי"ד (תִקְרָה) (וּבִלְשׁוֹן אַשְׁכְּנַז גהימל"ט), וְהִיא לְשׁוֹן 'שָׁמַיִם ', 'שְׁמֵי קוֹרָה'. וַאֲנִי אוֹמֵר, שֶׁהֵם לְבֵנִים חֲלוּלִים, וְהֵם כַּחֲצִי קָנֶה עָגֹל, שֶׁעוֹשִׂין לְכִסּוּי בָּתִּים (בִּלְשׁוֹן אַשְׁכְּנַז דעק ציגל — רְעַפִים).
 
 
-**With decorated boards and connected planks of cedar.** [There were] two ceilings, the one made for beauty was below, and the one of cedar planks was above; that of paneling was the lower one. And [Targum] Yonoson rendered [גבים as] בהנתוכין, but I do not know what they are. I heard in the name of Rabbi Menachem, blessed be the memory of the righteous, that they are boards woven beautifully in the form of a design, and it is called in our language [O.F.] *celed*, and in German, *gehimmelt*, and that is an expression of “heavenly,” [meaning] the highest part of the beam. But I say, they are hollowed bricks, and they are like half a round reed, which are used as coverings for houses. (In German, *dek* *tzigel*.)
+**With decorated boards and connected planks of cedar.** [There were] two ceilings, the one made for beauty was below, and the one of cedar planks was above; that of paneling was the lower one. And [Targum] Yonoson rendered [גבים as] בהנתוכין, but I do not know what they are. I heard in the name of Rabbi Menachem, blessed be the memory of the righteous, that they are boards woven beautifully in the form of a design, and it is called in our language [O.F.] *celed*, and in German, *gehimmelt*, and that is an expression of “heavenly,” [meaning] the highest part of the beam. But I say, they are hollowed bricks, and they are like half a round reed, which are used as coverings for houses. (In German, *dek tzigel*.)
 
 
 ###### Rashi on I Kings 6:9:3
@@ -58821,7 +58821,7 @@ footnotes:
 **וּשְׂדֵרֹת.** לוּחֵי אֲרָזִים סְדוּרִים לְמַעְלָה מִן הַגֵּבִים, לִדְרִיסַת הָרֶגֶל, כְּשֶׁעוֹלִין לִרְאוֹת בְּבֶדֶק הַבַּיִת. וְכֵן תִּרְגֵּם יוֹנָתָן: וּשְׂדֵרוֹת בָּאֲרָזִים: וְעֵילָּא מִנְּהוֹן (רוֹצֶה לוֹמַר, מִן הַגֵּבִים) סִידְרָא דְרִכְפַּת רֵישֵׁי שִׁרְיָתָא אַרְזַיָּא, וְרִכְפַּת לְשׁוֹן תְּכִיפַת, וַחֲבֵרוֹ: עָבֵי שְׁחָקִים, תִּרְגֵּם יוֹנָתָן: מֵרִכְפַּת עֲנָנִין קְלִילִין.
 
 
-**And connected planks.** Planks of cedar arranged above the paneling upon which they walk when they go up to repair the building. And similarly, [Targum] Yonoson rendered ושדרות בארזים as, “above them (i.e., the paneling) was an arrangement of a succession [דרכפת] of cedar wooden planks,” and “רכפת“ is an expression of a succession, comparable to, “clouds of heaven,”²³ which [Targum] Yonoson rendered, “a succession [=מריכפת] of light clouds.”
+**And connected planks.** Planks of cedar arranged above the paneling upon which they walk when they go up to repair the building. And similarly, [Targum] Yonoson rendered ושדרות בארזים as, “above them (i.e., the paneling) was an arrangement of a succession [דרכפת] of cedar wooden planks,” and “&רכפת“ is an expression of a succession, comparable to, “clouds of heaven,”²³ which [Targum] Yonoson rendered, “a succession [=מריכפת] of light clouds.”
 
 footnotes:
 ²³ II Shmuel 22:12.
@@ -60843,7 +60843,7 @@ footnotes:
 [https://torahapp.org/share/book/Rashi%20on%20I%20Kings/r/7:37:2](https://torahapp.org/share/book/Rashi%20on%20I%20Kings/r/7:37:2)
 
 
-פירוש מבעל צורת הבית:**וזה מעשה המכונה.** עשה ארבעה אופני נחושת, שנאמר (פסוק ל): **וארבע אופני נחשת למכונה האחת** כצורת עגלה גדולה, וקומת האופן האחד, אמה וחצי האמה. ומעשה האופנים כמעשה אופן המרכבה, אופן בתוך אופן, למען יוכל להוליכם אל אשר יהיה הרוח והרצון להוליכם, שמה יוליכם מבלי שיצטרך להפכם אנה ואנה, והמרחק שמאופן לאופן ממזרח למערב, ארבע אמות, וכן מצפון לדרום שהיא מרובעת, לא ארוכה כעגלות שלנו, וזהו שאמר (פסוק כז): **ארבע באמה ארך המכונה האחת, וארבע באמה רחבה** ומקל עב וארוך נתחב בשני האופנים שממזרח למערב הצפוניים, וכן בשנים הדרומיים וכן כמו באותן האופנים שבתוך אלו, היה מקל נתון ונתחב בשנים מהם שמצפון לדרום המזרחיים, וכן בשנים המערביים, ואלו המקלות קראם הכתוב 'ידות', זהו שאמר וידותיהם. ופירוש וגביהם, הוא מרכזי האופנים שבתוכה סובבים המקלות הללו, ונקראים 'גב', לפי שהיא הגובה שבאופן, בשכבו על הארץ, וכן כל מרכז העיגול הוא הגובה שממנו, לפי שכל הצדדין נמשכין ממנו ופירוש 'וחשוקיהם', הם העיגולים החיצונים, שמקשר חישוריהם שהם העצים הדקים, כמין זרועות הנתחבים ונתונים מגב לחישוק, והוא מלשון וחשוקיהם כסף (שמות כז י), והוא הגלגל המגלגל על הארץ, ורגילין לעשות סביבו ברזל עגול, ונקרא בלשון המשנה בפרק י"א דכלים (משנה ג): סובב של גלגל. וכאן לא היה צריך לסובב, לפי שהוא כולו מנחושת 'ומסגרות', פירוש: כמין טבלאות עשוי להם על הידות לארבע רוחות בריבוע, וזהו שאמר (פסוק לא): **ומסגרותיהם מרובעות לא עגולות.** והם סוגרים העגלה מארבע רוחותיה, לפיכך נקראו מסגרות ועל המסגרות הללו נסרים מנחושת, קראם הכתוב 'סרני נחשת', והיא מלה מסורסת, ועליהם, כלומר: מבחוץ ולא על גבם, עשויה כמין שליבות סולם, ומבין שליבה לשליבה מסגרות, ועליהם צורת בקר וגו'. והיו הנסרים עולים מעל המסגרות עד כנגד קומת האופנים, ומשופעים והולכים ככובע וכמין כיסוי שבעגלות צבים, עד בואם כנגד קומת האופן, ושם נמשכין זה אל זה עד שמכסין אותו, זולת באמצעו למעלה אינן מכסין, אבל יש בהם נקב עגול, רוחב עיגולו אמה וחצי, והכיסוי הזה נקרא 'כותרת', והנקב שבו 'פי הכותרת', וזהו שאמר (שם) ופיה עגול מעשה כן אמה וחצי האמה וסביב זה הנקב, עולה מחיצה בגובה חצי אמה, וזהו שאמר (פסוק לה): **ובראש המכונה חצי אמה קומה עגול סביב.** ובתוך המחיצה הזאת, נכנס ונתחב הכן, שהוא כלי קבול המקבל הכיור כשהכיור תחוב בכן, והכן בתוך מחיצה זו שעל העגלה, והכן בתחתונה הוא עגול בחצי האמה, כשיעור גובה המחיצה שעל הנקב העגול שבמכונה למעלה, ועולה הכן על המחיצה הזאת אמה, וזה מה שאמר (פסוק לא): **ופיהו מבית לכותרת ומעלה באמה.** ומעתה יש לנו שלש אמות קומת המכונה, שהאופן אמה וחצי, והמחיצה העגולה חצי אמה, ואמה יוצא גובה הכן מעליה, והאמה הזאת היא מרובעת, ולה ארבע כתפות בארבע פינותיה, וזהו שאמר (פסוק לד): **וארבע כתפות אל וגו' המכונה האחת מן המכונה כתפיה.** לפי שהכיור הוא למטה בשפולו משופע שיכנוס לתוך הכן, וכדי שלא יפול אל תוכו יותר משיעור הנרצה, לכך נעשו אלו הכתיפות, שישאו ויסבלהו, עד כאן לשון צורת הבית:
+פירוש מבעל צורת הבית: **וזה מעשה המכונה.** עשה ארבעה אופני נחושת, שנאמר (פסוק ל): **וארבע אופני נחשת למכונה האחת** כצורת עגלה גדולה, וקומת האופן האחד, אמה וחצי האמה. ומעשה האופנים כמעשה אופן המרכבה, אופן בתוך אופן, למען יוכל להוליכם אל אשר יהיה הרוח והרצון להוליכם, שמה יוליכם מבלי שיצטרך להפכם אנה ואנה, והמרחק שמאופן לאופן ממזרח למערב, ארבע אמות, וכן מצפון לדרום שהיא מרובעת, לא ארוכה כעגלות שלנו, וזהו שאמר (פסוק כז): **ארבע באמה ארך המכונה האחת, וארבע באמה רחבה** ומקל עב וארוך נתחב בשני האופנים שממזרח למערב הצפוניים, וכן בשנים הדרומיים וכן כמו באותן האופנים שבתוך אלו, היה מקל נתון ונתחב בשנים מהם שמצפון לדרום המזרחיים, וכן בשנים המערביים, ואלו המקלות קראם הכתוב 'ידות', זהו שאמר וידותיהם. ופירוש וגביהם, הוא מרכזי האופנים שבתוכה סובבים המקלות הללו, ונקראים 'גב', לפי שהיא הגובה שבאופן, בשכבו על הארץ, וכן כל מרכז העיגול הוא הגובה שממנו, לפי שכל הצדדין נמשכין ממנו ופירוש 'וחשוקיהם', הם העיגולים החיצונים, שמקשר חישוריהם שהם העצים הדקים, כמין זרועות הנתחבים ונתונים מגב לחישוק, והוא מלשון וחשוקיהם כסף (שמות כז י), והוא הגלגל המגלגל על הארץ, ורגילין לעשות סביבו ברזל עגול, ונקרא בלשון המשנה בפרק י"א דכלים (משנה ג): סובב של גלגל. וכאן לא היה צריך לסובב, לפי שהוא כולו מנחושת 'ומסגרות', פירוש: כמין טבלאות עשוי להם על הידות לארבע רוחות בריבוע, וזהו שאמר (פסוק לא): **ומסגרותיהם מרובעות לא עגולות.** והם סוגרים העגלה מארבע רוחותיה, לפיכך נקראו מסגרות ועל המסגרות הללו נסרים מנחושת, קראם הכתוב 'סרני נחשת', והיא מלה מסורסת, ועליהם, כלומר: מבחוץ ולא על גבם, עשויה כמין שליבות סולם, ומבין שליבה לשליבה מסגרות, ועליהם צורת בקר וגו'. והיו הנסרים עולים מעל המסגרות עד כנגד קומת האופנים, ומשופעים והולכים ככובע וכמין כיסוי שבעגלות צבים, עד בואם כנגד קומת האופן, ושם נמשכין זה אל זה עד שמכסין אותו, זולת באמצעו למעלה אינן מכסין, אבל יש בהם נקב עגול, רוחב עיגולו אמה וחצי, והכיסוי הזה נקרא 'כותרת', והנקב שבו 'פי הכותרת', וזהו שאמר (שם) ופיה עגול מעשה כן אמה וחצי האמה וסביב זה הנקב, עולה מחיצה בגובה חצי אמה, וזהו שאמר (פסוק לה): **ובראש המכונה חצי אמה קומה עגול סביב.** ובתוך המחיצה הזאת, נכנס ונתחב הכן, שהוא כלי קבול המקבל הכיור כשהכיור תחוב בכן, והכן בתוך מחיצה זו שעל העגלה, והכן בתחתונה הוא עגול בחצי האמה, כשיעור גובה המחיצה שעל הנקב העגול שבמכונה למעלה, ועולה הכן על המחיצה הזאת אמה, וזה מה שאמר (פסוק לא): **ופיהו מבית לכותרת ומעלה באמה.** ומעתה יש לנו שלש אמות קומת המכונה, שהאופן אמה וחצי, והמחיצה העגולה חצי אמה, ואמה יוצא גובה הכן מעליה, והאמה הזאת היא מרובעת, ולה ארבע כתפות בארבע פינותיה, וזהו שאמר (פסוק לד): **וארבע כתפות אל וגו' המכונה האחת מן המכונה כתפיה.** לפי שהכיור הוא למטה בשפולו משופע שיכנוס לתוך הכן, וכדי שלא יפול אל תוכו יותר משיעור הנרצה, לכך נעשו אלו הכתיפות, שישאו ויסבלהו, עד כאן לשון צורת הבית:
 
 
 
@@ -61811,7 +61811,7 @@ footnotes:
 **וּלְיִשְׂרָאֵל עַמּוֹ.** שֶׁמָּחַל לָהֶם עַל עֲוֹן יוֹם הַכִּפּוּרִים, וְיָצְתָה בַּת קוֹל וְאָמְרָה: כֻלְּכֶם מְזֻמָּנִים לְחַיֵּי הָעוֹלָם הַבָּא.
 
 
-**And for Yisroel His people.** That He forgave them the sin of Yom Kippur,⁴⁴ and a *Bas* *Kol* emanated and declared, “All of you are prepared for the life of the World to Come.”⁴⁵
+**And for Yisroel His people.** That He forgave them the sin of Yom Kippur,⁴⁴ and a *Bas Kol* emanated and declared, “All of you are prepared for the life of the World to Come.”⁴⁵
 
 footnotes:
 ⁴⁴ I.e., for having eaten on Yom Kippur.
@@ -65992,7 +65992,7 @@ Version (En): The Metsudah Tanach series, Lakewood, N.J; Sefaria Community Trans
 **בְּעַד הַשְּׂבָכָה.** גראד"ה בְּלַעַ"ז. אוֹמֵר אֲנִי שֶׁרְגִילִים לְאָרְגוֹ שְׁתִי וָעֵרֶב בִּנְסָרִים אֲרֻכִּים וּקְצָרִים שֶׁקּוֹרִין קנטינל"י בְּלַעַ"ז, וְעוֹשִׂין נְקָבִים נְקָבִים כְּעֵין שְׂבָכָה, וְקָרוּי פרדונ"י בְּלַעַ"ז. וַאֲנִי שָׁמַעְתִּי 'שְׂבָכָה' ווי"ץ בְּלַעַ"ז, וּבִלְשׁוֹן אַשְׁכְּנַז שווינדל שטיג כְּמוֹ שֶׁפֵּרַשְׁתִּי וּבְלוּלִּים יַעֲלוּ.
 
 
-**Through the lattice.** *Gradil*, in Latin. I say that they were accustomed to weave it as a warp and a woof with long and short boards, which is called (*lates*) *cantineli*, in Latin, and it was made full of holes like sort of a net, and it is called *prodne*, in O.F. But I heard that שְׂבָכָה is *wiz*, in O.F., and in German, *schwindel* *steg*, as I explained [in], “and by a winding stairway they went up.”¹
+**Through the lattice.** *Gradil*, in Latin. I say that they were accustomed to weave it as a warp and a woof with long and short boards, which is called (*lates*) *cantineli*, in Latin, and it was made full of holes like sort of a net, and it is called *prodne*, in O.F. But I heard that שְׂבָכָה is *wiz*, in O.F., and in German, *schwindel steg*, as I explained [in], “and by a winding stairway they went up.”¹
 
 footnotes:
 ¹ Melochim 2:1
@@ -70141,7 +70141,7 @@ footnotes:
 **לַכֹּהֲנִים יִהְיוּ.** וְהֵם לוֹקְחִים מֵהֶם עוֹלוֹת קַיִץ לַמִּזְבֵּחַ, הַבָּשָׂר לְעוֹלָה, וְהָעוֹרוֹת שֶׁלָּהֶם, כָּךְ שָׁנִינוּ בִּתְמוּרָה: זֶה מִדְרָשׁ דָּרַשׁ יְהוֹיָדָע הַכֹּהֵן, כָּל הַבָּא מִמּוֹתַר חַטָּאת וּמִמּוֹתַר אָשָׁם, יִלָּקַח בָּהֶן עוֹלוֹת.
 
 
-**It was for the*kohanim*.** And they would [use the funds to] buy burnt-offerings, “fruit” for the altar; the flesh was for a burnt-offering and the hides were theirs [the *kohanim’s*]. Thus we learned in [Maseches] Temurah.¹⁴ Yehoyoda the *kohein* expounded on this as follows: Everything that comes from the remainder of a sin-offering and of a guilt-offering should be used to purchase burnt-offerings.¹⁵
+**It was for the *kohanim*.** And they would [use the funds to] buy burnt-offerings, “fruit” for the altar; the flesh was for a burnt-offering and the hides were theirs [the *kohanim’s*]. Thus we learned in [Maseches] Temurah.¹⁴ Yehoyoda the *kohein* expounded on this as follows: Everything that comes from the remainder of a sin-offering and of a guilt-offering should be used to purchase burnt-offerings.¹⁵
 
 footnotes:
 ¹⁴ 23b.
@@ -74410,7 +74410,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וְאֶת הַצְּפוֹנִי.** יֵשׁ לְפוֹתְרוֹ עַל חֵיל הָאַרְבֶּה וְעָלָיו נוֹפֵל לְשׁוֹן הִדַּחְתִּיו אֶל אֶרֶץ צִיָּה וּשְׁמָמָה. דָּבָר אַחֵר הָעָם הַבָּא מִצָּפוֹן מַלְכֵי אַשּׁוּר וְרַבּוֹתֵינוּ אוֹמְרִים זֶה יֵצֶר הָרָע שֶׁצָּפוּן בִּלְבָבוֹ שֶׁל אָדָם:
 
 
-**And the northerner** Heb. הַצְּפוֹנִי. This can be interpreted as referring to the host of locusts, upon which the expression, “and I will drive him to a land barren and desolate,” fits aptly. Another explanation: The people that come from the north, viz., the kings of Assyria. And our Sages (*Sukkah*52a) state: This is the temptation, which is hidden (צָפוּן) in a person’s heart.
+**And the northerner** Heb. הַצְּפוֹנִי. This can be interpreted as referring to the host of locusts, upon which the expression, “and I will drive him to a land barren and desolate,” fits aptly. Another explanation: The people that come from the north, viz., the kings of Assyria. And our Sages (*Sukkah* 52a) state: This is the temptation, which is hidden (צָפוּן) in a person’s heart.
 
 
 ###### Rashi on Joel 2:20:2
@@ -74744,7 +74744,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **שָׁמָּה הִנְחַת ה׳ גִּבּוֹרֶיךָ.** שָׁם בִּקְבוּצַת עֵמֶק יְהוֹשָׁפָט יִשְׁבּוֹר גְּבוּרַתְכֶם כֵּן תִּרְגֵּם יוֹנָתָן. וְאֵינִי יוֹדֵעַ אִם לְשׁוֹן אֲרָמִי הוֹרָדָה אוֹ לְשׁוֹן חֲתַת וְהַנּוּ״ן בּוֹ נוֹפֵל כְּמוֹ (דניאל ב:כה) ״הַנְעֵל לְדָנִיֵּאל קֳדָם מַלְכָּא״, שֶׁאֵין בּוֹ אוֹת שֹׁרֶשׁ אֶלָּא עַל:
 
 
-**there the Lord shall break your mighty men** Heb. הַנְחַת. There in the gathering of the Valley of Jehoshaphat, He will break your might. So did *Jonathan*render it, but I do not know whether it is an Aramaic expression of lowering (נחת) or an expression of breaking (חתת), and the “nun” is defective. Cf. (Dan. 2:25) “brought Daniel in (הנְעַל) before the king,” which has no radical but על.
+**there the Lord shall break your mighty men** Heb. הַנְחַת. There in the gathering of the Valley of Jehoshaphat, He will break your might. So did *Jonathan* render it, but I do not know whether it is an Aramaic expression of lowering (נחת) or an expression of breaking (חתת), and the “nun” is defective. Cf. (Dan. 2:25) “brought Daniel in (הנְעַל) before the king,” which has no radical but על.
 
 
 
@@ -74805,7 +74805,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **בְּעֵמֶק הֶחָרוּץ.** שֶׁשָּׁם חָרוּץ שֶׁהַמִּשְׁפָּט אֱמֶת וְכֵן תִּרְגֵּם יוֹנָתָן ״מֵישַׁר פִּלּוּג דִּינָא״:
 
 
-**in the valley of decision**—For there it is decided that the judgment is true. And so did *Jonathan*render: the valley of judgment.
+**in the valley of decision**—For there it is decided that the judgment is true. And so did *Jonathan* render: the valley of judgment.
 
 
 
@@ -87885,7 +87885,7 @@ We have come אתנו.
 [https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/17:2:2](https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/17:2:2)
 
 
-**וַאֲשֵׁרֵיהֶם.** אֲשֶׁר **עַל עֵץ רַעֲנָן.** **עַל עֵץ** – כְּמוֹ אֵצֶל, וְכֵן תִּרְגֵּם יוֹנָתָן: ״תְּחוֹת כָּל אִילָן עֲבוּף״:
+**וַאֲשֵׁרֵיהֶם.** אֲשֶׁר **עַל עֵץ רַעֲנָן. עַל עֵץ** – כְּמוֹ אֵצֶל, וְכֵן תִּרְגֵּם יוֹנָתָן: ״תְּחוֹת כָּל אִילָן עֲבוּף״:
 
 
 **and their asherim** which are by the green trees. **by...trees** like אֵצֶּל, by. And Jonathan renders in this manner. under every green tree.
@@ -89832,7 +89832,7 @@ We have come אתנו.
 [https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/23:9:1](https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/23:9:1)
 
 
-**לַנְּבִיאִים נִשְׁבַּר לִבִּי בְקִרְבִּי.** לְדִבְרֵי הַנְּבִיאִים, הָאוֹמְרִים **שָׁלוֹם יִהְיֶה לָכֶם**, **נִשְׁבַּר לִבִּי.** **רָחֲפוּ** – הוֹלְכִים וְנָעִים, כְּכַנְפֵי צִפּוֹר הַמְרַחֵף עַל קִנּוֹ; טְרַנְבְּלִיר״ט בְּלַעַז:
+**לַנְּבִיאִים נִשְׁבַּר לִבִּי בְקִרְבִּי.** לְדִבְרֵי הַנְּבִיאִים, הָאוֹמְרִים **שָׁלוֹם יִהְיֶה לָכֶם**, **נִשְׁבַּר לִבִּי. רָחֲפוּ** – הוֹלְכִים וְנָעִים, כְּכַנְפֵי צִפּוֹר הַמְרַחֵף עַל קִנּוֹ; טְרַנְבְּלִיר״ט בְּלַעַז:
 
 
 **Because of the prophets my heart is broken within me** Because of the words of the prophets who say, “You shall have peace,” my heart is broken. **shake** sway like the wings of a bird who hovers over his nest, (trenblent in O.F.) tremble.
@@ -93949,7 +93949,7 @@ We have come אתנו.
 [https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/43:9:1](https://torahapp.org/share/book/Rashi%20on%20Jeremiah/r/43:9:1)
 
 
-**וּטְמַנְתָּם בַּמֶּלֶט.** מ״ם זוֹ יְסוֹד נוֹפֵל הִיא בַּתֵּיבָה, כְּמוֹ מָקוֹם, מַעֲמָד, מַעֲשֶׂה; וִיסוֹדוֹ לָט, כְּמוֹ ״וַיָּלֶט פָּנָיו״ (מלכים א יט:יג): לְאַט אוֹתָהּ בְּתוֹךְ הַטִּיט **בַּמַּלְבֵּן.** **בַּמֶּלֶט** אַנְוְלוֹפְמַנְטוֹ בְּלַעַ״ז:
+**וּטְמַנְתָּם בַּמֶּלֶט.** מ״ם זוֹ יְסוֹד נוֹפֵל הִיא בַּתֵּיבָה, כְּמוֹ מָקוֹם, מַעֲמָד, מַעֲשֶׂה; וִיסוֹדוֹ לָט, כְּמוֹ ״וַיָּלֶט פָּנָיו״ (מלכים א יט:יג): לְאַט אוֹתָהּ בְּתוֹךְ הַטִּיט **בַּמַּלְבֵּן. בַּמֶּלֶט** אַנְוְלוֹפְמַנְטוֹ בְּלַעַ״ז:
 
 
 **and hide them in the mortar** Heb. במלט. This ‘mem’ is a defective radical in the word, like מקום, a place, מעמד, a stand, מעשה, a deed, and its root is לט, cf. “he wrapped (וילט) his face” (I Kings 19:13). Envelop them in the mortar in the framework. **in the mortar** (Envolopemant in O.F)

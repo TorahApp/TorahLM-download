@@ -667,7 +667,7 @@ Version (He): Friedberg Edition (Segments: 81, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Immersion%20Pools/r/7:4:2)
 
 
-**.**מרן ז"ל לא הזכיר מקומו והוא בפ"ג דעירובין דף כ"ט הביאו התוס' יו"ט ז"ל פ"ז א"ר זירא אמר שמואל שכר מערב בו ופוסל את המקוה בג' לוגין ופסקו רבינו פ"א דעירובין הל' י"א. ומ"ש בספרי רבינו
+**.** מרן ז"ל לא הזכיר מקומו והוא בפ"ג דעירובין דף כ"ט הביאו התוס' יו"ט ז"ל פ"ז א"ר זירא אמר שמואל שכר מערב בו ופוסל את המקוה בג' לוגין ופסקו רבינו פ"א דעירובין הל' י"א. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Immersion Pools 7:4:3

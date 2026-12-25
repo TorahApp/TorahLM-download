@@ -2775,8 +2775,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 247, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Zavim/r/5:62:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Zavim/r/5:62:1)
 
 
-****
- דאף דכ"ח נטמא מאוירו. נבלת עוף טהור אמ"ט רק לאדם בבית הבליעה. והבולע גופיה אף דמטמא בגדים אמ"ט לאדם וכ"ח:
+דאף דכ"ח נטמא מאוירו. נבלת עוף טהור אמ"ט רק לאדם בבית הבליעה. והבולע גופיה אף דמטמא בגדים אמ"ט לאדם וכ"ח:
 
 
 

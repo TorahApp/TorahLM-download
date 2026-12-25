@@ -2398,12 +2398,12 @@ Because if a person does not recognize who is the One who gave Torah to that per
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/17a:1](https://torahapp.org/share/book/Tikkunei%20Zohar/r/17a:1)
 
 
-**הקדמה אחרת לתקוני הזהר 
-לר״ח אלול יום א**
+**הקדמה אחרת לתקוני הזהר** 
+**לר״ח אלול יום א**
 
 
-**Another Introduction to *Tiqqunei ha-Zohar 
-*For *Rosh Ḥodesh* Elul, Day 1**
+**Another Introduction to *Tiqqunei ha-Zohar*** 
+**For *Rosh Ḥodesh* Elul, Day 1**
 
 
 ###### Tikkunei Zohar 17a:2
@@ -2570,7 +2570,7 @@ no thought apprehends You at all.
 
 
 You are He that has produced ten ‘constructs’¹ 
-– and we call them ‘the ten *sephirot*’² – 
+– and we call them ‘the ten *sephirot* ’² – 
 with which to direct hidden worlds that are not revealed, 
 and worlds that are revealed. 
 And in them You are concealed [Var. it is concealed], 
@@ -2694,7 +2694,7 @@ it is inner thought.
 Binah is the heart, 
 and with it the heart understands. 
 And upon these two it is written: 
-(Deut. 29:28) *The hidden things are for* *Y”Y* *our God*....
+(Deut. 29:28) *The hidden things are for Y”Y our God*....
 
 
 ###### Tikkunei Zohar 17a:18
@@ -2713,7 +2713,7 @@ And upon these two it is written:
 
 Higher Keter, 
 it is the ‘crown of sovereignty’, 
-and upon it is stated: (Is. 46:10) *He* *tells the end from the beginning*... 
+and upon it is stated: (Is. 46:10) *He tells the end from the beginning*... 
 And it is ‘the skull of phylacteries’ 
 [Var. ‘the skull that does not lay phylacteries’¹ ]. 
 Inside it is YOD QE VAV QE², 
@@ -2898,8 +2898,8 @@ according to the deeds of people.
 ‘Judgement’ is Gevurah, 
 Justice is ‘the Middle Pillar’¹, 
 Righteousness² is ‘the holy kingdom’¹, 
-(Lev. 19:36) *Scales of righteousness...*– ‘two pillars of truth’¹, 
-... *the ‘hin’* *of righteousness...*– ‘sign of the covenant’¹. 
+(Lev. 19:36) *Scales of righteousness...* – ‘two pillars of truth’¹, 
+... *the ‘hin’ of righteousness...* – ‘sign of the covenant’¹. 
 All are to show how the world is governed.
 
 footnotes:
@@ -2961,8 +2961,8 @@ until now.
 
 
 **Arose** Rabbi Shim’on. 
-He opened and said: (1 Chron. 29:11) *To You,* *Y”Y, 
-is the greatness* *and the might*... *etc*.
+He opened and said: (1 Chron. 29:11) *To You, Y”Y,* 
+*is the greatness and the might*... *etc*.
 
 
 ###### Tikkunei Zohar 17b:8
@@ -3055,11 +3055,11 @@ towards Me – with His four letters.’
 לא יוסיף להגלותך.
 
 
-And He shall say through them: ‘... *open-up for Me, 
-My sister, My beloved, 
-My dove, My‘completion’*¹...’ 
-For behold: (Lam. 4:22) *Completed*¹ *is your sin, O daughter of Zion, 
-He will not exile you again*...’
+And He shall say through them: ‘... *open-up for Me,* 
+*My sister, My beloved,* 
+*My dove, My‘completion’*¹...’ 
+For behold: (Lam. 4:22) *Completed*¹ *is your sin, O daughter of Zion,* 
+*He will not exile you again*...’
 
 footnotes:
 ¹ tam
@@ -3194,8 +3194,8 @@ Until here.
 
 **Opened** Rabbi Shim’on and said: 
 (Gen. 1:1) *In the beginning, ELQYM created*... 
-(Ps. 25:14) *The ‘secret’* *of* *Y”Y* *is with those who fear Him, 
-and His covenant is to let them know* *it*.
+(Ps. 25:14) *The ‘secret’ of Y”Y is with those who fear Him,* 
+*and His covenant is to let them know it*.
 
 
 ###### Tikkunei Zohar 17b:20
@@ -3236,8 +3236,8 @@ footnotes:
 ב' ראשית.
 
 
-(Gen. 1:1) *In the beginning*¹ *... 
-*The letter Beiyt²³ and the word *REiShYT*¹.
+(Gen. 1:1) *In the beginning*¹ *...* 
+The letter Beiyt²³ and the word *REiShYT*¹.
 
 footnotes:
 ¹ Be-REiShYT
@@ -3326,8 +3326,8 @@ and the inscription of the eagle, in the middle.
 
 
 And the mystery of the word: 
-(Ez. 1:10) *And the image of their faces is the face of a man, 
-and the face of a lion to the right of the four of them etc*. 
+(Ez. 1:10) *And the image of their faces is the face of a man,* 
+*and the face of a lion to the right of the four of them etc*. 
 [and four faces for the four of them] 
 to each ‘beast’ there are four faces. 
 These are the four letters of the holy Name 
@@ -3449,8 +3449,8 @@ footnotes:
 
 
 And furthermore: 
-*Place me as a seal 
-*– this is the seal of the sign of the holy covenant of circumcision, 
+*Place me as a seal* 
+– this is the seal of the sign of the holy covenant of circumcision, 
 and it is the sign of the covenant of the holy Sabbath and festivals.
 
 
@@ -3504,7 +3504,7 @@ footnotes:
 ובעל חמה.
 
 
-... *it is as hard as hell,* *the jealousy* (ibid.) – of the blessed Holy One, 
+... *it is as hard as hell, the jealousy* (ibid.) – of the blessed Holy One, 
 with which He is jealous over them, when they shall go out of exile, 
 for He will be, at that time: (Naḥ. 1:2) *... zealous and vengeful*, 
 ... *and possessing anger*...
@@ -3535,8 +3535,8 @@ and it will take revenge upon’Amaleq,
 for He has promised by the two letters of the holy Name, 
 which are Y-Q, 
 to take revenge from it. It is this that is written: 
-*And He said: ‘... for a hand is upon the throne of Y-Q...’* (Ex. 17:16) *
-*and this is... *the flashes of fire – the flame of Y-Q*. (Song. 8:6)
+*And He said: ‘... for a hand is upon the throne of Y-Q...’* (Ex. 17:16) 
+and this is... *the flashes of fire – the flame of Y-Q*. (Song. 8:6)
 
 footnotes:
 ¹ shalhavetyah
@@ -3580,7 +3580,7 @@ and the seal of the blessed Holy One is specifically the Shekhinah.
 
 She is the letter ב¹, 
 specifically, with Her, does the Torah open with Beiyt¹, 
-and this is*Be-REiShYT*: 
+and this is *Be-REiShYT*: 
 the letter Beiyt and the word *reishyt*². 
 Beiyt² is surely the treasure store of everything, 
 about it is stated: (Is. 33:6) ... *the fear of Y”Y is His treasure*.
@@ -3810,8 +3810,8 @@ footnotes:
 בקודש בגימ' בית).
 
 
-[and it is: (Ps. 63:3) *Thus ‘in holiness’*¹ *have I beheld You... 
-*– *ba-qodesh*¹² in gematria is ‘a house’¹² ]
+[and it is: (Ps. 63:3) *Thus ‘in holiness’*¹ *have I beheld You...* 
+– *ba-qodesh*¹² in gematria is ‘a house’¹² ]
 
 footnotes:
 ¹ ba-qodesh
@@ -3861,8 +3861,8 @@ And there is no knowledge at all,
 – for any person in the world, 
 until he enters His house and His chamber, 
 which is the letter Beiyt², and about it is stated: 
-(Is. 56:7) ... *for My house*¹ *shall be called a house of prayer, 
-for all the nations*.
+(Is. 56:7) ... *for My house*¹ *shall be called a house of prayer,* 
+*for all the nations*.
 
 footnotes:
 ¹ tiquneih
@@ -3915,8 +3915,8 @@ and there, in *Be-REiShYT*, is a ‘covenant of fire’¹,
 for he guards it from the fire of hell. 
 But one who is occupied in the Torah and guards it, 
 is called ‘man’ in the image of He that is above, 
-It is this that is written: (Is. 44:13) ... *like the glory*¹ *of a man, 
-to dwell in the house*.
+It is this that is written: (Is. 44:13) ... *like the glory*¹ *of a man,* 
+*to dwell in the house*.
 
 footnotes:
 ¹ BRYT EiSh
@@ -3974,9 +3974,9 @@ footnotes:
 פרשי כנפים עפעפי עינא.
 
 
-***Be-REiShYT*****
-**It is written: (Ps. 118:19) *Open for me the gates of righteousness, 
-I shall enter through them, I shall acknowledge Y-Q*. 
+***Be-REiShYT*** 
+It is written: (Ps. 118:19) *Open for me the gates of righteousness,* 
+*I shall enter through them, I shall acknowledge Y-Q*. 
 *Open for me*... – these are the two eyelids, 
 which open and shut, 
 and about them it is stated: 
@@ -4013,9 +4013,9 @@ And furthermore:
 (נ"א והוא בין אחים יפריד.)
 
 
-When they are [Var. that the eyes are] (Ps. 27:11) looking*‘in a straight way’*, 
+When they are [Var. that the eyes are] (Ps. 27:11) looking *‘in a straight way’*, 
 it is stated of them:... *and their faces are one to the other*... 
-And when they are not looking*‘in a straight way’*, 
+And when they are not looking *‘in a straight way’*, 
 then: (Is. 27:1) *the crooked serpent* is there, 
 about which it is stated: (Rut. 1:17) ... *for death shall separate*... etc. 
 [Var. see Hos. 13:15 “and it shall separate between ‘brothers’.”]
@@ -4044,8 +4044,8 @@ The ‘*eye’s daughter*’¹ the pupil
 which is thin and small, 
 – this is the Shekhinah, 
 Who participates with the Patriarchs. 
-And about Her it is stated: (Ps. 17:8) *Guard me, 
-as the ‘pupil of the eye’s daughter’*... 
+And about Her it is stated: (Ps. 17:8) *Guard me,* 
+*as the ‘pupil of the eye’s daughter’*... 
 and all is within the mystery of *Be-REiShYT*: 
 there is *RASheY*¹, there is *BaT*¹.
 
@@ -4215,8 +4215,8 @@ towards those below.
 
 
 And thus, is stated of Her: 
-(Jer. 9:22) *Let not the wise man boast of his wisdom... etc. 
-... except in ‘this’*¹.
+(Jer. 9:22) *Let not the wise man boast of his wisdom... etc.* 
+*... except in ‘this’*¹.
 
 footnotes:
 ¹ zot
@@ -4233,7 +4233,7 @@ footnotes:
 אלא בה.
 
 
-(Lev. 16:3) *In this*¹ * manner* *shall Aaron approach the sacred*... 
+(Lev. 16:3) *In this*¹ *manner shall Aaron approach the sacred*... 
 For no prophet or sage has permission, 
 to know anything knowable above, 
 except through Her.²
@@ -4255,9 +4255,9 @@ footnotes:
 
 
 And because of Her, it is stated: (Ex. 19:3) *And Moses ascended to ELQYM*... 
-And David, because of Her, said: (Ps. 132:4–5) *I shall not give sleep to my eyes, 
-nor slumber to my eyelids. 
-Until I find a place for Y”Y*...
+And David, because of Her, said: (Ps. 132:4–5) *I shall not give sleep to my eyes,* 
+*nor slumber to my eyelids.* 
+*Until I find a place for Y”Y*...
 
 
 ###### Tikkunei Zohar 19a:9
@@ -4298,7 +4298,7 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/19a:11](https://torahapp.org/share/book/Tikkunei%20Zohar/r/19a:11)
 
 
-**בראשיתּ**ב' ראשית. 
+**בראשיתּ** ב' ראשית. 
 נקודה בהיכליה.
 
 
@@ -4351,7 +4351,7 @@ footnotes:
 כד מדיד משיחא. 
 האי נקודה נפיק מינה קו 
 דסתים ניצוצא ההיא מחשבה 
-כגוונא דא**ם**.
+כגוונא דא **ם**.
 
 
 But at the beginning of the ‘will of ascension’ of the King, 
@@ -4411,8 +4411,8 @@ And when it is the blocked ם¹,
 it is the Large Mem¹ of: (Is. 9:6) *To him who increases*² *the authority*... 
 [Var. *le-Marbeh* is the gematria of *’ezer*²³ or *zer’a*²³, 
 in that chamber, he sowed seeds for his ‘correction’², 
-*ha-misrah*² is the gematria of the word *tiqun 
-*when counted together with the letters and the word, 
+*ha-misrah*² is the gematria of the word *tiqun* 
+when counted together with the letters and the word, 
 and this is ‘the large Mem’] 
 and it is made into a ring.
 
@@ -4530,8 +4530,8 @@ And about them it is stated:
 – and this is the right arm¹, and it is the colour white. 
 ... *and gauged the heavens with his span*... 
 – this is the left arm¹, which is the colour red. 
-... *and the dust of the earth all in a large bowl 
-*– this is the body, the Middle Pillar¹, and this is the colour green. 
+... *and the dust of the earth all in a large bowl* 
+– this is the body, the Middle Pillar¹, and this is the colour green. 
 ... *and has weighed mountains with a scale,*
 
 footnotes:
@@ -4614,8 +4614,8 @@ footnotes:
 
 And this is: (Ps. 104:2) ... *He extends the heavens like a curtain*. 
 For surely, when She shines with Her colours, 
-it is stated of Her: (Gen. 9:16) ... *and I shall see it,* *
-to remember the eternal covenant*... 
+it is stated of Her: (Gen. 9:16) ... *and I shall see it,* 
+*to remember the eternal covenant*... 
 ... *and I shall see it*... – in Her jewels, like a bride, 
 who is adorned for Her Husband. 
 And then immediately:... *He extends forth the heavens*... (Ps. 104:2) 
@@ -4672,7 +4672,7 @@ from the aspect of the letter Vav²,
 inclusive of ten cubits. 
 It is this that is written: (Ex. 26:16) *Ten cubits is the length of the board*... 
 and this is the letter Yod¹. 
-*And a cubit...*is the higher Hei. 
+*And a cubit...* is the higher Hei. 
 ... *and half a cubit*... is the lower Hei. 
 *The length of one cubit* – this is Vav. 
 And why is the lower Hei called *half a cubit*? 
@@ -4705,9 +4705,9 @@ And this point
 – when it ascends towards Aleph¹, 
 which is ‘the concealed air’ – 
 is called qametz¹, the closed handful. 
-Because: (see Lev. 5:12) *... and the priest shall take-a-handful*² *from there, 
-a full handful... 
-*and it is Hidden Thought – the blocked ם¹.
+Because: (see Lev. 5:12) *... and the priest shall take-a-handful*² *from there,* 
+*a full handful...* 
+and it is Hidden Thought – the blocked ם¹.
 
 footnotes:
 ¹ א
@@ -4723,7 +4723,7 @@ footnotes:
 
 מפתחא דילה מאי ניהו. *פתח 
 ודא ו'. 
-ואיהו נטוי כגוונא דא **\**(נ"א ֿ ֿ ֿ ) 
+ואיהו נטוי כגוונא דא **\** (נ"א ֿ ֿ ֿ ) 
 כד אתפריש מנקודה 
 איהו רקיע פתוח ודאי. 
 *נטוי על ראשי החיה 
@@ -4734,13 +4734,13 @@ footnotes:
 
 What is its key? the vowel-sign ‘pataḥ’¹! 
 And this is ו¹. 
-And it is stretched forth like this: **\**[Var. ֿ ֿ ֿ ] 
+And it is stretched forth like this: **\** [Var. ֿ ֿ ֿ ] 
 When it is separated from the point, 
 it is most certainly an open firmament, 
-(see Ez. 1:22) *Stretched over the heads of the*ḥ*ayah*, 
+(see Ez. 1:22) *Stretched over the heads of the* ḥ*ayah*, 
 which is the ‘spark’ of the qametz¹. 
-It is this that is written: (Ez. 1:22) *And the image, above the heads of the*ḥ*ayah, 
-a firmament...*
+It is this that is written: (Ez. 1:22) *And the image, above the heads of the* ḥ*ayah,* 
+*a firmament...*
 
 footnotes:
 ¹ ַ
@@ -4781,8 +4781,8 @@ footnotes:
 
 Who is ‘the firmament’? 
 It is the ‘Righteous-One’¹. 
-And She is the *ḥayah*: (Ez. 10:20) *which I saw beneath the God of Israel... 
-*and the heads of the *ḥayah* below are Netzaḥ and Hod.
+And She is the *ḥayah*: (Ez. 10:20) *which I saw beneath the God of Israel...* 
+and the heads of the *ḥayah* below are Netzaḥ and Hod.
 
 footnotes:
 ¹ tzadiq
@@ -4894,8 +4894,8 @@ is of the mystery of the vowel-points.
 And below, this point is ‘female waters’, 
 and above, ‘male waters’.¹ 
 A firmament in the middle like this: א². 
-Upon it is stated: (Gen. 1:6) ... *and let it separate, 
-between waters and waters*.
+Upon it is stated: (Gen. 1:6) ... *and let it separate,* 
+*between waters and waters*.
 
 footnotes:
 ¹ Bereishyt Rabbah 13:13
@@ -4988,8 +4988,8 @@ footnotes:
 And the mystery of the word: 
 (Gen. 1:16) *And ELQYM made, the two great luminaries*... 
 And they are equal. 
-It is this that is written: (Is. 30:26) *And the light of the moon*,*
-shall be as the light of the sun*...
+It is this that is written: (Is. 30:26) *And the light of the moon*, 
+*shall be as the light of the sun*...
 
 
 ###### Tikkunei Zohar 19b:19
@@ -5038,7 +5038,7 @@ footnotes:
 
 
 Five Alephs: אָ אֵ אֹ אִ אֻ 
-which are *aur*¹, *aur*, *aur*, *aur*, *aur*– 5² times. 
+which are *aur*¹, *aur*, *aur*, *aur*, *aur* – 5² times. 
 5 lights of the act of creation 
 – and their vowel points אָ אֵ אֹ אֻ אִ 
 – five which add up to ten.
@@ -5060,9 +5060,9 @@ footnotes:
 וביה אסתלק (נ"א אסתכל) יוסף בחלמא
 
 
-And the mystery of the word: (Gen. 37:7) *And behold, we are sheaving etc... 
-... and behold my sheaf*¹ *rose-up, and it also stood... 
-*this is Aleph with vowel-point ḥolem²¹, 
+And the mystery of the word: (Gen. 37:7) *And behold, we are sheaving etc...* 
+*... and behold my sheaf*¹ *rose-up, and it also stood...* 
+this is Aleph with vowel-point ḥolem²¹, 
 which is above all vowel-points, with an upright stature, 
 and through it, Joseph ascended [Var. gazed] in a dream¹.
 
@@ -5082,14 +5082,14 @@ footnotes:
 הה"ד ויחלם 
 והנה סלם מצב ארצה 
 וראשו מגיע השמימה 
-דא **א**דאיהו ראש.
+דא **א** דאיהו ראש.
 
 
 And so, Jacob. 
-It is this that is written: (Gen. 28:12) *And he dreamt, 
-and behold, a ladder was set in the earth, 
-and its ‘head’ reached to the heavens... 
-*This is א¹ which is the ‘head’.
+It is this that is written: (Gen. 28:12) *And he dreamt,* 
+*and behold, a ladder was set in the earth,* 
+*and its ‘head’ reached to the heavens...* 
+This is א¹ which is the ‘head’.
 
 footnotes:
 ¹ Aleph
@@ -5111,8 +5111,8 @@ footnotes:
 על רישא דעמודא דאמצעיתא.
 
 
-*... and behold angels of ELQYM ascending and descending upon it. 
-*The Masters of the *Mishnah* have said:¹ 
+*... and behold angels of ELQYM ascending and descending upon it.* 
+The Masters of the *Mishnah* have said:¹ 
 *ascending*² – being plural indicates two, 
 *and descending*² being plural indicates two, 
 and they are: אָ אְ אִ אֻ 
@@ -5143,8 +5143,8 @@ footnotes:
 
 
 And when the Shekhinah ascends towards 
-[And because of this: (Gen. 37:7) ... *and behold your sheaves leaned, 
-and bowed down to my sheaf* ] 
+[And because of this: (Gen. 37:7) ... *and behold your sheaves leaned,* 
+*and bowed down to my sheaf* ] 
 this crown, it is stated of it: 
 (Ps. 118:22) *The stone which the builders refused, became the head of the corner.*
 
@@ -5165,9 +5165,9 @@ this crown, it is stated of it:
 
 
 And She is ‘the stone that was hewn without hands’. 
-It is this that is written: (Dan. 2:34) *... until a stone was hewn, 
-without hands etc.* *
-*And because the place from where it is hewn is not found, 
+It is this that is written: (Dan. 2:34) *... until a stone was hewn,* 
+*without hands etc.* 
+And because the place from where it is hewn is not found, 
 the holy angels ask: 
 ‘Where is the place of His glory to praise Him?’ 
 And a place for it is not found, such that they say: 
@@ -5321,7 +5321,7 @@ And the mystery of the word is:
  (Deut. 4:32) *... from the edge of the heavens, to the edge of the heavens.* 
 And this mystery is: (1 Chron. 29:11) *To You Y”Y,* 
 *is the greatness, and the might, and the glory... etc.* 
-... *to You Y”Y is the kingdom... –*this is Malkhut, 
+... *to You Y”Y is the kingdom... –* this is Malkhut, 
 which is in everything.
 
 
@@ -5341,13 +5341,13 @@ which is in everything.
 
 
 And it is the chirping of the sacred birds, 
-of whom it is said: (Ecc. 10:20) *For a bird of the heavens shall carry the voice, 
-*the chirping of all birds, 
+of whom it is said: (Ecc. 10:20) *For a bird of the heavens shall carry the voice,* 
+the chirping of all birds, 
 which are the holy souls, who chirp with many prayers, 
 the speech of the ḥ*ayot*, who are the scholars of Torah. 
 And because of it is stated: 
-(Gen. 24:63) *And Isaac went out to converse*¹ *in the field... etc.* *
-*‘And there is no ‘conversation’¹ but prayer.’²
+(Gen. 24:63) *And Isaac went out to converse*¹ *in the field... etc.* 
+‘And there is no ‘conversation’¹ but prayer.’²
 
 footnotes:
 ¹ su-aḥ
@@ -5386,8 +5386,8 @@ because it is the domain of the night,
 and therefore, it has no fixed time at night, 
 which is likened to exile, 
 [which is ‘a public domain’, 
-in which (Ps. 104:20) *... every beast of the forest moves about 
-*– which are all the light of the world that enters it] 
+in which (Ps. 104:20) *... every beast of the forest moves about* 
+– which are all the light of the world that enters it] 
 but sometimes it is present there, 
 and sometimes it is not present.
 
@@ -5412,9 +5412,9 @@ footnotes:
 
 
 Worthy is he who encounters Her, like Jacob, 
-of whom it is stated: (Gen. 28:11) *And he encountered the place, 
-and he sojourned there because the sun had set... 
-*until Her Master came and watched over Her, 
+of whom it is stated: (Gen. 28:11) *And he encountered the place,* 
+*and he sojourned there because the sun had set...* 
+until Her Master came and watched over Her, 
 and he was there, with Her, 
 from there onwards 
 they established it night-prayer as an obligation.
@@ -5474,7 +5474,7 @@ then it is stated of him: (Gen. 32:32) *... and the sun rose upon him...*
 
 
 From there onwards, he bound Her to him, 
-which is the knot of the*tephilin*¹ of the hand, 
+which is the knot of the *tephilin*¹ of the hand, 
 he binds Her to him, 
 so that She would not move from him forever.
 
@@ -5540,8 +5540,8 @@ And this, on the day when She is bound with
 
 
 Her Master, 
-it is stated of Her: (Prov. 1:28) *they shall seek me early* *
-*and then... *they shall find me*.
+it is stated of Her: (Prov. 1:28) *they shall seek me early* 
+and then... *they shall find me*.
 
 
 ###### Tikkunei Zohar 20b:2
@@ -5565,8 +5565,8 @@ and She is a domain¹ unto Herself,
 it is stated of Her:² 
 ‘Do not become known to the authorities¹’. 
 And therefore, did David say: 
-(Ps. 132:4–5) *I will not give sleep to my eyes... etc... 
-Until I find a place for Y”Y*.
+(Ps. 132:4–5) *I will not give sleep to my eyes... etc...* 
+*Until I find a place for Y”Y*.
 
 footnotes:
 ¹ reshut
@@ -5655,8 +5655,8 @@ A ḥolem above ו¹ makes it a ז¹,
 a ḥireq below is made a tail – Gimel¹. 
 A shureq in the middle, 
 the tip of the letter Dalet¹, a tip in the middle. 
-And all is one: (Is. 44:6) *I am first and I am last, 
-and besides Me there is no god*.
+And all is one: (Is. 44:6) *I am first and I am last,* 
+*and besides Me there is no god*.
 
 footnotes:
 ¹ ו
@@ -5684,10 +5684,10 @@ footnotes:
 
 
 The shva¹ – what is it? 
-(Ez. 1:16) *... as would be ‘a wheel*² *within a wheel’... 
-* And they are: 
-(Gen. 1:16) *... the great luminary...... and the small luminary... 
-*And they are ‘body and covenant’, 
+(Ez. 1:16) *... as would be ‘a wheel*² *within a wheel’...* 
+ And they are: 
+(Gen. 1:16) *... the great luminary...... and the small luminary...* 
+And they are ‘body and covenant’, 
 and corresponding to them are sun and moon, 
 which correspond to Higher and Lower Mother.
 
@@ -5777,7 +5777,7 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/20b:12](https://torahapp.org/share/book/Tikkunei%20Zohar/r/20b:12)
 
 
-**יקוק**(שב"א חל"ם קמ"ץ) 
+**יקוק** (שב"א חל"ם קמ"ץ) 
 שב"א איהו דינא 
 קמ"ץ רחמי. 
 שמאלא וימינא דמתמן אורייתא אתייהיב 
@@ -5811,9 +5811,9 @@ footnotes:
 
 
 And when It the Divine Name is vowelled shva, qametz, ḥolem, 
-It is alluded to by: (Ps. 91:14) *For he has desired*¹ *Me, 
-and I will rescue him...* *
-*and (Deut. 10:15) *Only in your fathers did Y”Y desire*¹ *...*
+It is alluded to by: (Ps. 91:14) *For he has desired*¹ *Me,* 
+*and I will rescue him...* 
+and (Deut. 10:15) *Only in your fathers did Y”Y desire*¹ *...*
 
 footnotes:
 ¹ ḤaShaQ
@@ -5825,7 +5825,7 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/20b:14](https://torahapp.org/share/book/Tikkunei%20Zohar/r/20b:14)
 
 
-מסטרא ד**א**דאיהו יו"י 
+מסטרא ד**א** דאיהו יו"י 
 דסליק יקוק 
 הוה קב"ה הוא ושמיה לחוד בכתרא 
 קדם דאתברי עלמא. 
@@ -5869,8 +5869,8 @@ And through the vowel-points of the letters,
 are made known all the *sephirot*. 
 For there are nine vowel-points, 
 and in them there are 14¹ sparks, 
-and upon them is stated: (Ex. 14:8) *... and the Children of Israel, 
-went out with a high ‘hand’*¹².
+and upon them is stated: (Ex. 14:8) *... and the Children of Israel,* 
+*went out with a high ‘hand’*¹².
 
 footnotes:
 ¹ YaD
@@ -5930,8 +5930,8 @@ The cantillation-notes are from the crown,
 and they are the top of the Middle Pillar. 
 The vowel-points are from the brain, 
 and they are ‘the blessings upon the head of the righteous’, 
-as it says: (Prov. 10:6) *Blessings to the head of the righteous-one... 
-*And they are the 3 drops that are drawn from the brain, 
+as it says: (Prov. 10:6) *Blessings to the head of the righteous-one...* 
+And they are the 3 drops that are drawn from the brain, 
 towards the covenant of circumcision.
 
 
@@ -5999,9 +5999,9 @@ The cantillation-notes are weapons of war.
 
 
 *Rapheh*¹ is above the letters, 
-and upon it is stated: (Ez. 1:22) *And the image upon the heads of the*ḥ*ayah, 
-was of a firmament, like the hue of the awesome ice, 
-extended over their heads from above.*
+and upon it is stated: (Ez. 1:22) *And the image upon the heads of the* ḥ*ayah,* 
+*was of a firmament, like the hue of the awesome ice,* 
+*extended over their heads from above.*
 
 footnotes:
 ¹ ֿ
@@ -6038,8 +6038,8 @@ which are [YQV”Q – 4] letters, surely.
 *Dagesh*¹ is inside the letters, like this: יּקּוּקּ, 
 *Rapheh*¹ is outside, like this: יֿקֿוֿקֿ, 
 and they are like ‘a bridle² and curb’ for the letters, 
-and of them: (Ez. 1:14) *And the ḥayot were running and returning... 
-running*– with *dagesh*, 
+and of them: (Ez. 1:14) *And the ḥayot were running and returning...* 
+*running* – with *dagesh*, 
 *and returning* – with *rapheh*.
 
 footnotes:
@@ -6100,7 +6100,7 @@ She Who has fallen in exile!
 Take permission not to depart from us! 
 For the Shekhinah and Her host are watching out for you, 
 the ministering angels – of whom it is stated: 
-(Is. 33:7) *Behold their mighty-ones* *are shouting outside*, 
+(Is. 33:7) *Behold their mighty-ones are shouting outside*, 
 [screaming] outside their chambers: 
 “There is none to receive the prayers of Israel!”
 
@@ -6165,8 +6165,8 @@ footnotes:
 וקראתם דרור בארץ.
 
 
-(Ps. 84:4) *... and the freedom* *of the nest is hers...* *
-*this is Higher Mother, the ‘jubilee’, of which is stated: 
+(Ps. 84:4) *... and the freedom of the nest is hers...* 
+this is Higher Mother, the ‘jubilee’, of which is stated: 
 (Lev. 25:10) *And you shall proclaim freedom throughout the land...*
 
 
@@ -6193,11 +6193,11 @@ footnotes:
 When the bird has found a home, 
 which is the Temple, 
 and it becomes built and fixed, then immediately, 
-*freedom*– which is the Higher Shekhinah – 
+*freedom* – which is the Higher Shekhinah – 
 finds [Var. there is found] 
 a nest for Herself, above [Var. from above]. 
-And immediately: (Ps. 84:4) *... who has placed*¹ *her chicks... 
-*– these are her six¹ sons, 
+And immediately: (Ps. 84:4) *... who has placed*¹ *her chicks...* 
+– these are her six¹ sons, 
 – six *sephirot* – which are ‘the six days of active work’, 
 all of whom fly up towards Her, 
 on the many Festivals and appointed times and holydays. 
@@ -6271,8 +6271,8 @@ so, She also, abides upon it through happenstance.
 וגופא קן דנשמתא.
 
 
-And this is: *when a bird’s nest happens before you... etc.* (Deut. 22:6) *
-*For surely, the soul [Var. that prayer] is a bird’s nest, 
+And this is: *when a bird’s nest happens before you... etc.* (Deut. 22:6) 
+For surely, the soul [Var. that prayer] is a bird’s nest, 
 [and so, that soul of a person is called ‘a bird’s nest’] 
 and the body is a ‘nest’ for the soul.
 
@@ -6292,8 +6292,8 @@ and the body is a ‘nest’ for the soul.
 
 And thus souls, 
 which are Her ‘maidens’, 
-for they are called (Ps. 45:15) *... the virgins following her, her companions... 
-*dwell in bodies, which are their nest, by way of happenstance, 
+for they are called (Ps. 45:15) *... the virgins following her, her companions...* 
+dwell in bodies, which are their nest, by way of happenstance, 
 when they are not habitually in synagogues and houses of study. 
 And this is: *When a bird’s nest ‘happens’ before you...* (Deut. 22:6)
 
@@ -6314,8 +6314,8 @@ And this is: *When a bird’s nest ‘happens’ before you...* (Deut. 22:6)
 And furthermore: 
 The ‘bird’s nest’ above is the Throne, 
 and Her nest below is Metatron. 
-And regarding it is stated: (Num. 14:18) *... and will surely not acquit*¹ *... 
-*The word *qan*¹ is there, 
+And regarding it is stated: (Num. 14:18) *... and will surely not acquit*¹ *...* 
+The word *qan*¹ is there, 
 and this is: (Naḥ. 1:2) *... jealous*¹ *and revenging*¹ *...*
 
 footnotes:
@@ -6338,10 +6338,10 @@ footnotes:
 
 
 When a nest in which to abide is not found, 
-then (Deut. 22:6) ... *on the way... 
-*This is that of which it is stated: 
-(Josh. 5:4) *... they died in the desert ‘on the way’, 
-in their going out from Egypt*.
+then (Deut. 22:6) ... *on the way...* 
+This is that of which it is stated: 
+(Josh. 5:4) *... they died in the desert ‘on the way’,* 
+*in their going out from Egypt*.
 
 
 ###### Tikkunei Zohar 21a:14
@@ -6360,11 +6360,11 @@ in their going out from Egypt*.
 
 
 And furthermore: 
-... *on the way...*– this is the burial of Rachel, 
+... *on the way...* – this is the burial of Rachel, 
 which is upon a crossroads¹, 
 and upon it is stated: 
-(Jer. 9:1) *Would that I had a guests’*¹ *lodging in the desert... 
-*And they are ‘the 2 messiahs’, 
+(Jer. 9:1) *Would that I had a guests’*¹ *lodging in the desert...* 
+And they are ‘the 2 messiahs’, 
 who shall pass through there, 
 when they come to redeem Israel.
 
@@ -6384,10 +6384,10 @@ footnotes:
 כי האדם עץ השדה
 
 
-(Deut. 22:6) *... in any tree...*– this is ‘the tree of life’, 
-of which it is stated: (Prov. 3:18) *It is a tree of life to them that take hold of it... 
-*And upon it is stated: 
-(Deut. 20:19) *... because the human* *is a tree of the field...*
+(Deut. 22:6) *... in any tree...* – this is ‘the tree of life’, 
+of which it is stated: (Prov. 3:18) *It is a tree of life to them that take hold of it...* 
+And upon it is stated: 
+(Deut. 20:19) *... because the human is a tree of the field...*
 
 
 ###### Tikkunei Zohar 21a:16
@@ -6413,16 +6413,16 @@ of which it is stated: (Prov. 3:18) *It is a tree of life to them that take hold
 
 
 And furthermore: 
-(Deut. 22:6) *... in any tree...*– this is the Righteous-One, 
-Who is: (Gen. 1:11) *... a tree making fruit of its kind... 
-*And this is the Sabbath day, 
+(Deut. 22:6) *... in any tree...* – this is the Righteous-One, 
+Who is: (Gen. 1:11) *... a tree making fruit of its kind...* 
+And this is the Sabbath day, 
 for it is there that is the coupling of the Shekhinah 
 with the blessed Holy One. 
 And there, She has [Var. He has] relief, 
 and upon that is stated: 
-(Ps. 1:3) *And it shall be as a tree planted by rivulets of water, 
-that will give its fruit in its season... 
-*This is ‘the time of the Righteous-One’, 
+(Ps. 1:3) *And it shall be as a tree planted by rivulets of water,* 
+*that will give its fruit in its season...* 
+This is ‘the time of the Righteous-One’, 
 which is Sabbath eve. 
 For from the Righteous-One fly-forth new souls in Israel 
 – on the Sabbath eve – 
@@ -6448,7 +6448,7 @@ which are called [Var. therefore, they are called], ‘new faces’.
 
 *Chicks* – these are the scholars, 
 for whose sake the Shekhinah resides upon Israel, 
-*or* *eggs* – these are the school children, 
+*or eggs* – these are the school children, 
 for whose sake the Shekhinah resides upon Israel, 
 and these are ‘the Masters of Scripture’. 
 And when they are occupied in Torah or in precept¹, 
@@ -6489,8 +6489,8 @@ they are from Her wings
 
 
 of Her wings, and therefore: 
-(Deut. 22:6) *... and the mother is lying upon the chicks, or on the eggs... 
-*She is lying upon them with Her four wings, 
+(Deut. 22:6) *... and the mother is lying upon the chicks, or on the eggs...* 
+She is lying upon them with Her four wings, 
 of which it is stated: (Ez. 1:6) *... and four wings...*
 
 
@@ -6573,8 +6573,8 @@ footnotes:
 דכר ונוקבא.
 
 
-And thus, (Ex. 20:8) *Remember...*and (Deut. 5:12) *Observe... 
-*are the blessed Holy One and His Shekhinah. 
+And thus, (Ex. 20:8) *Remember...* and (Deut. 5:12) *Observe...* 
+are the blessed Holy One and His Shekhinah. 
 Worthy is the one who unifies them on the Sabbath day, 
 which is Yesod, 
 and with the love and fear of Y-H, 
@@ -6642,9 +6642,9 @@ it is stated of them: *You shall surely send away the mother...* (Deut. 22:7)
 When Israel keeps the Sabbath, 
 with *Remember* and *Observe*, 
 in fear and love, 
-it is stated of them: (Deut. 22:6) *Do not take the mother upon the children... 
-*And if not, it is written of them: (Deut. 22:7) *You shall surely send away... etc. 
-*– two dismissals.
+it is stated of them: (Deut. 22:6) *Do not take the mother upon the children...* 
+And if not, it is written of them: (Deut. 22:7) *You shall surely send away... etc.* 
+– two dismissals.
 
 
 ###### Tikkunei Zohar 21b:9
@@ -6704,8 +6704,8 @@ and if not, then *You shall surely send away the mother...* (Deut. 22:7)
 When they are united in their couplings, 
 with the sanctification of marriage and the 7 blessings, 
 which are their unity, in sanctity and in blessing, 
-it is stated of them: *Do not take the mother upon the children...* (Deut. 22:6) *
-*but if not, then *You shall surely send away...* (Deut. 22:7)
+it is stated of them: *Do not take the mother upon the children...* (Deut. 22:6) 
+but if not, then *You shall surely send away...* (Deut. 22:7)
 
 
 ###### Tikkunei Zohar 21b:12
@@ -6748,9 +6748,9 @@ and instead of unity – separation resides upon them.
 And this causes exile for the Shekhinah, 
 who is driven from Her place and from Her nesting, 
 which is Jerusalem. It is this that is written: 
-... (Is. 50:1) *and through your sins was your mother sent away. 
-*Two ‘sendings’ are implied by (Deut. 22:7) *You shall surely send*¹ *... 
-*– one from the First Temple, 
+... (Is. 50:1) *and through your sins was your mother sent away.* 
+Two ‘sendings’ are implied by (Deut. 22:7) *You shall surely send*¹ *...* 
+– one from the First Temple, 
 – and one from the Second Temple.
 
 footnotes:
@@ -6771,9 +6771,9 @@ footnotes:
 
 And should you say, 
 that the blessed Holy One is not driven with them, 
-therefore, Scripture states: (Prov. 27:8) *Like a bird wandering from her nest, 
-so is a man who wanders from his place 
-*– so as to guard Her in exile, from the foreign domain.
+therefore, Scripture states: (Prov. 27:8) *Like a bird wandering from her nest,* 
+*so is a man who wanders from his place* 
+– so as to guard Her in exile, from the foreign domain.
 
 
 ###### Tikkunei Zohar 21b:15
@@ -6787,10 +6787,10 @@ so is a man who wanders from his place
 לפסילים אלין ממנן דעל שבעין אומין.
 
 
-It is this that is written: (Is. 42:8) *I am Y”Y, that is My Name, 
-and My glory I shall not give to another... etc*. 
-... *to another...*– this means another god, this is Samael, 
-... *to idols...*– those appointed over the seventy nations.
+It is this that is written: (Is. 42:8) *I am Y”Y, that is My Name,* 
+*and My glory I shall not give to another... etc*. 
+... *to another...* – this means another god, this is Samael, 
+... *to idols...* – those appointed over the seventy nations.
 
 
 ###### Tikkunei Zohar 21b:16
@@ -6852,8 +6852,8 @@ it is stated¹ of Him:
 And the Shekhinah, She is His prison, 
 because of Her love, He is ‘imprisoned’ in Her. 
 And the mystery of the word is: 
-(Song. 1:13) *A bundle of myrrh is my beloved to me, 
-between my breasts he shall lodge...*
+(Song. 1:13) *A bundle of myrrh is my beloved to me,* 
+*between my breasts he shall lodge...*
 
 footnotes:
 ¹ BT Berakhot 5b
@@ -6897,7 +6897,7 @@ And when Aaron would enter the Holy of Holies,
 on the Day of Atonement, 
 through Her he would enter, as is written: 
 (Lev. 16:3) *In this*¹ *manner shall Aaron come to the sacred*, 
-For She is: (Ps. 119:126) *It is a time to act for*Ha*-Shem...*
+For She is: (Ps. 119:126) *It is a time to act for* Ha*-Shem...*
 
 footnotes:
 ¹ zot
@@ -6920,8 +6920,8 @@ And Moses, because of Her, existed in the world
 [Var. *this* world, after he died]. 
 It is this that is written: (Deut. 33:1) *And this*¹ *is the blessing which... etc*. 
 And through Her, he effected the ten plagues against Pharaoh. 
-It is this that is written: (Ex. 9:16) *And yet, because of ‘zot’*¹ *, 
-I have raised you up...*
+It is this that is written: (Ex. 9:16) *And yet, because of ‘zot’*¹ *,* 
+*I have raised you up...*
 
 footnotes:
 ¹ zot
@@ -6987,10 +6987,10 @@ footnotes:
 And David, 
 because he knew, 
 that all the will and force and might of the King is through Her, 
-said: (Ps. 27:3) *If there will encamp... etc. 
-In ‘this’*¹ *I trust... 
-*Upon which it is stated: (Ps. 103:19) *... and His Kingdom rules over all*. 
-And of one who (Ex. 7:23) *does not place his heart,* *even to ‘this’*, 
+said: (Ps. 27:3) *If there will encamp... etc.* 
+*In ‘this’*¹ *I trust...* 
+Upon which it is stated: (Ps. 103:19) *... and His Kingdom rules over all*. 
+And of one who (Ex. 7:23) *does not place his heart, even to ‘this’*, 
 it is stated: (Ps. 92:7) *... and the fool shall not understand ‘zot’*¹.
 
 footnotes:
@@ -7012,11 +7012,11 @@ footnotes:
 
 
 And therefore, when Israel seeks to petition the King, 
-they say to Her: (Song. 6:1) *Where has your beloved gone? 
-*– of whom it is stated: (Song. 8:14) *Flee my beloved... 
-* (Song. 6:1) *... to where has your beloved turned, 
-that we may seek him with you? 
-*– with many requests of prayers and petitions.
+they say to Her: (Song. 6:1) *Where has your beloved gone?* 
+– of whom it is stated: (Song. 8:14) *Flee my beloved...* 
+ (Song. 6:1) *... to where has your beloved turned,* 
+*that we may seek him with you?* 
+– with many requests of prayers and petitions.
 
 
 ###### Tikkunei Zohar 22a:4
@@ -7061,8 +7061,8 @@ except that we have not behaved respectfully towards You.
 For it is because of You, 
 that He is held captive with us, all six days, 
 it is this that is written: 
-(Ez. 46:1) *... it shall be closed* *for the six days of work, 
-and on the Sabbath day it shall be open*, 
+(Ez. 46:1) *... it shall be closed for the six days of work,* 
+*and on the Sabbath day it shall be open*, 
 *and on the day of New Moon, it shall be open.*
 
 
@@ -7140,10 +7140,10 @@ that the ‘Exodus from Egypt’ is mentioned in the Torah.
 This is the meaning of (Ex. 2:12) *And he turned ‘this way and that’*¹² *...*, 
 with these fifty letters, with which they unify Him, 
 every day, twice: 
-(Deut. 6:4) *Hear*¹ *O Israel...*in which there are: 
+(Deut. 6:4) *Hear*¹ *O Israel...* in which there are: 
 ‘25 and 25’ letters, 
-(Ex. 2:12) *... and he saw that there was no man... 
-*– that was aroused for Her amongst them.
+(Ex. 2:12) *... and he saw that there was no man...* 
+– that was aroused for Her amongst them.
 
 footnotes:
 ¹ koh va-khoh
@@ -7165,11 +7165,11 @@ footnotes:
 וירא כי אין איש.
 
 
-And She is (Song. 2:9) *... watching from the windows*¹ *... 
-*Of which is stated: (Mal. 1:9) *... beseech, please*¹ *, the face of EL, 
-and He will be gracious unto us... 
-*To Her of Whom it is stated: (Num. 12:13) *EL, please heal her, please! 
-*For the cure is in His hands, 
+And She is (Song. 2:9) *... watching from the windows*¹ *...* 
+Of which is stated: (Mal. 1:9) *... beseech, please*¹ *, the face of EL,* 
+*and He will be gracious unto us...* 
+To Her of Whom it is stated: (Num. 12:13) *EL, please heal her, please!* 
+For the cure is in His hands, 
 which is the hand extended to receive penitents, 
 but (Ex. 2:12) *... and he saw that there was no man*.
 
@@ -7191,11 +7191,11 @@ footnotes:
 ודא יום הכפורים.
 
 
-And She (Judg. 5:28) *... was looking out from the window*¹ *, 
-and she was ‘peering’*¹ *
-*– with the shophar sound *te-ru’ah* which is a ‘wailing’¹, 
-of which it is stated: (Gen. 8:6) *... and Noah opened the window, 
-of the ark that he had made*, 
+And She (Judg. 5:28) *... was looking out from the window*¹ *,* 
+*and she was ‘peering’*¹ 
+– with the shophar sound *te-ru’ah* which is a ‘wailing’¹, 
+of which it is stated: (Gen. 8:6) *... and Noah opened the window,* 
+*of the ark that he had made*, 
 – and this is the Day of Atonement.
 
 footnotes:
@@ -7219,8 +7219,8 @@ footnotes:
 For Noah’s ark is Higher Mother¹, 
 its window is the Middle Pillar¹, 
 in which is light, 
-(Prov. 6:23) *... and Torah is light... 
-*and it is the hidden light.
+(Prov. 6:23) *... and Torah is light...* 
+and it is the hidden light.
 
 footnotes:
 ¹ Binah
@@ -7238,9 +7238,9 @@ footnotes:
 וירא כי אין איש.
 
 
-(Ex. 2:12) *And he turned this way and that... 
-* (Song. 2:9) *... peeking from the lattice... 
-*these are ‘the Ten Days of Repentance’, 
+(Ex. 2:12) *And he turned this way and that...* 
+ (Song. 2:9) *... peeking from the lattice...* 
+these are ‘the Ten Days of Repentance’, 
 but... *and he saw that there was no man...* (Ex. 2:12)
 
 
@@ -7259,8 +7259,8 @@ but... *and he saw that there was no man...* (Ex. 2:12)
 
 
 And furthermore: 
-*... watching from the windows...* (Song. 2:9) *
-*– these are the windows of the synagogue, 
+*... watching from the windows...* (Song. 2:9) 
+– these are the windows of the synagogue, 
 for the Father and his sons are in the house [of the synagogue], 
 they are imprisoned, 
 and He, every day, watches over them, 
@@ -7279,11 +7279,11 @@ and gives them sustenance.
 ולאשר בחשך הגלו.
 
 
-*And he turned this way and that...* (Ex. 2:12) *
-*If there is someone who is aroused, in repentance, 
+*And he turned this way and that...* (Ex. 2:12) 
+If there is someone who is aroused, in repentance, 
 to smash [Var. with it] their prison, 
-then it is this that is written: (Is. 49:9) *To say to the prisoners: ‘Go out!’, 
-and to whomever is in darkness ‘Be revealed!’*
+then it is this that is written: (Is. 49:9) *To say to the prisoners: ‘Go out!’,* 
+*and to whomever is in darkness ‘Be revealed!’*
 
 
 ###### Tikkunei Zohar 22a:16
@@ -7301,9 +7301,9 @@ and to whomever is in darkness ‘Be revealed!’*
 לירתא האי עלמ'.
 
 
-(Ex. 2:12) *And he turned this way and that, 
-and he saw that there was no man... 
-*But rather each man had turned to his own way, 
+(Ex. 2:12) *And he turned this way and that,* 
+*and he saw that there was no man...* 
+But rather each man had turned to his own way, 
 with their own occupations, 
 with their own journeys, 
 (Is. 56:11) *... each man to his own profit from his own quarter*, 
@@ -7329,9 +7329,9 @@ in order to inherit this world.
 
 
 And they are not of the aspect of those of whom it is stated: 
-(Ex. 18:21) *... men of valour, those who fear ELQYM, 
-men of truth, haters of illicit gain... 
-*Rather, they are all crying out in prayer on the Day of Atonement, like dogs: 
+(Ex. 18:21) *... men of valour, those who fear ELQYM,* 
+*men of truth, haters of illicit gain...* 
+Rather, they are all crying out in prayer on the Day of Atonement, like dogs: 
 ‘Give! Give us sustenance, 
 and forgiveness and atonement and life 
 – write us for life!’ 
@@ -7370,8 +7370,8 @@ to return Her to Him.
 
 
 And they are likened to dogs, 
-of which it is stated: (Ps. 106:35) *And they mingled with the nations, 
-and they learnt their ways*, 
+of which it is stated: (Ps. 106:35) *And they mingled with the nations,* 
+*and they learnt their ways*, 
 and these are ‘the mixed multitude’, 
 that whatever kindness they do, they do for their own benefit.
 
@@ -7393,8 +7393,8 @@ And furthermore:
 they request sustenance and clothing and sexual fulfilment, 
 which is the sexual fulfilment of their couplings, 
 of which it is stated: 
-(Ex. 21:10) *... her provisions, her covering, and her sexual fulfilment, 
-he shall not diminish...*
+(Ex. 21:10) *... her provisions, her covering, and her sexual fulfilment,* 
+*he shall not diminish...*
 
 
 ###### Tikkunei Zohar 22a:21
@@ -7459,8 +7459,8 @@ footnotes:
 דא ק"ש בעונתה.
 
 
-*... and ‘her sexual fulfilment’*¹ *...* (Ex. 21:10) *
-*– this is the reciting of the *Shm’a* at its appropriate time¹.
+*... and ‘her sexual fulfilment’*¹ *...* (Ex. 21:10) 
+– this is the reciting of the *Shm’a* at its appropriate time¹.
 
 footnotes:
 ¹ ’onatah
@@ -7481,13 +7481,13 @@ footnotes:
 לא יהא ליה כסופא לעלמא דאתי.
 
 
-(Ex. 21:11) *For if these three things he shall not do for her... 
-*– for the Shekhinah, 
-... *then shall she exit free without money*¹ *... 
-*He has no shame¹ in relation to the Shekhinah, 
+(Ex. 21:11) *For if these three things he shall not do for her...* 
+– for the Shekhinah, 
+... *then shall she exit free without money*¹ *...* 
+He has no shame¹ in relation to the Shekhinah, 
 he is impudent. 
-And furthermore:... *without money... 
-*– he shall have no desire¹ in the world to come.
+And furthermore:... *without money...* 
+– he shall have no desire¹ in the world to come.
 
 footnotes:
 ¹ kaseph
@@ -7508,12 +7508,12 @@ footnotes:
 במה ישכב דא גלגולא תליתאה.
 
 
-(Job 33:29) *And behold all these will EL do 
-twice or three times with a man...* *
-*And thus: 
-(Ex. 22:26) *... it alone is his covering...*– this is the first reincarnation, 
-... *it is his garment for his skin...*– this is the second reincarnation, 
-... *with what shall he lie down?*– this is the third reincarnation.
+(Job 33:29) *And behold all these will EL do* 
+*twice or three times with a man...* 
+And thus: 
+(Ex. 22:26) *... it alone is his covering...* – this is the first reincarnation, 
+... *it is his garment for his skin...* – this is the second reincarnation, 
+... *with what shall he lie down?* – this is the third reincarnation.
 
 
 ###### Tikkunei Zohar 22b:5
@@ -7559,15 +7559,15 @@ And of these three it is stated:
 
 And corresponding to these three colours [Var. times] 
 are the three colours of a candle, 
-of which it is stated: (Ex. 3:2) *And an angel of Y”Y appeared to him, 
-in a flame*¹ *of fire, from the midst of the bush... 
-And there appeared...*– this is one colour, 
-*in a flame of the fire, from the midst of the bush... 
-*– this is a second colour, 
-*And he saw, and behold the bush was burning in fire... 
-*– this is three colours. 
+of which it is stated: (Ex. 3:2) *And an angel of Y”Y appeared to him,* 
+*in a flame*¹ *of fire, from the midst of the bush...* 
+*And there appeared...* – this is one colour, 
+*in a flame of the fire, from the midst of the bush...* 
+– this is a second colour, 
+*And he saw, and behold the bush was burning in fire...* 
+– this is three colours. 
 And they correspond to the three colours of the eye. 
-... *in a flame of the fire...*– this is ‘the daughter of the eye’¹.
+... *in a flame of the fire...* – this is ‘the daughter of the eye’¹.
 
 footnotes:
 ¹ labat
@@ -7592,9 +7592,9 @@ At that time,
 when the three colours of the eye are shining, 
 which correspond to the three colours of the bow, 
 then immediately: 
-(Gen. 9:16) *... and I will see it to remember the eternal covenant... 
-*and at that time: (Is. 52:8) *For eye to eye they shall see, 
-when*Ha*-Shem returns to Zion...*
+(Gen. 9:16) *... and I will see it to remember the eternal covenant...* 
+and at that time: (Is. 52:8) *For eye to eye they shall see,* 
+*when* Ha*-Shem returns to Zion...*
 
 
 ###### Tikkunei Zohar 22b:8
@@ -7621,9 +7621,9 @@ when the cloud is cleared from the daughter of the eye,
 of which it is stated: (Lam. 3:44) *You have covered Yourself in a cloud... etc*. 
 which is the cataract of the eye, which is ‘Greater Rome’, 
 the Higher Shekhinah is destined to say to the blessed Holy One: 
-(Gen. 24:31) *... Why should You stand outside, 
-when ‘I’*¹ *have cleared the house? 
-*– (Ex. 20:2) *‘I’*¹ – of ‘the Exodus from Egypt’.
+(Gen. 24:31) *... Why should You stand outside,* 
+*when ‘I’*¹ *have cleared the house?* 
+– (Ex. 20:2) *‘I’*¹ – of ‘the Exodus from Egypt’.
 
 footnotes:
 ¹ anokhi
@@ -7664,10 +7664,10 @@ footnotes:
 ימין עלאה דשכינתא.
 
 
-It is this that is written: (Ruth 3:13) *If your redeemer shall redeem, then good, 
-and if he shall not desire to redeem you, 
-then ANoKhiY*¹² *shall redeem you, 
-as Y”Y lives, lie down until the morning*, 
+It is this that is written: (Ruth 3:13) *If your redeemer shall redeem, then good,* 
+*and if he shall not desire to redeem you,* 
+*then ANoKhiY*¹² *shall redeem you,* 
+*as Y”Y lives, lie down until the morning*, 
 which is ‘the right hand extended to accept penitents’. 
 For this thing depends only upon repentance³ 
 – the higher right-hand of the Shekhinah.
@@ -7695,10 +7695,10 @@ footnotes:
 At that time, 
 the Higher Shekhinah is: (Deut. 32:11) *Like an eagle arousing ‘its nest’*¹ 
 – which is Jerusalem – composed of *qen*¹ and the letter Vav²,, 
-*upon its young it will hover, it will spread its wings, it shall take it, 
-it shall carry it on its limb*. 
-It is this that is written: (Ex. 19:4) *And I carried you upon eagles’ wings, 
-and I brought you to Me*.
+*upon its young it will hover, it will spread its wings, it shall take it,* 
+*it shall carry it on its limb*. 
+It is this that is written: (Ex. 19:4) *And I carried you upon eagles’ wings,* 
+*and I brought you to Me*.
 
 footnotes:
 ¹ qino
@@ -7727,8 +7727,8 @@ except on the Sabbath and Festivals.
 And then, She is united with Her Master, 
 and many extra souls descend with Her to dwell in Israel. 
 It is this that is written: 
-(Ex. 31:16) *And the Children of Israel shall observe the Sabbath, 
-for their generations...*
+(Ex. 31:16) *And the Children of Israel shall observe the Sabbath,* 
+*for their generations...*
 
 
 ###### Tikkunei Zohar 22b:13
@@ -7774,8 +7774,8 @@ upon it the soul.
 
 And the blessed Holy One, 
 (Ex. 31:17) *... He ‘ceased’*¹ – in one, 
-... *and He ‘rested’*¹ **– in one. 
-In relation to the Higher Shekhinah, it is*He ceased* upon them, 
+... *and He ‘rested’*¹ – in one. 
+In relation to the Higher Shekhinah, it is *He ceased* upon them, 
 and in relation to the Lower Shekhinah, it is *He rested* upon them 
 – and gave them extra souls, 
 which are: (Ps. 45:15) *... virgins following her, her companions*, 
@@ -7783,8 +7783,8 @@ which arrive with Her.
 And many appointed angels and their servants, 
 arrive with them, 
 which are 70, which are suspended from: 
-(Ex. 20:8) *Remember 
-*and (Deut. 5:12) *Observe*.
+(Ex. 20:8) *Remember* 
+and (Deut. 5:12) *Observe*.
 
 footnotes:
 ¹ shavat
@@ -7904,7 +7904,7 @@ footnotes:
 At that time: 
 the ‘children’ will be in the domain of the blessed Holy One, 
 and a voice goes out and says: 
-*do not take the mother upon* *the children*. (Deut. 22:6)
+*do not take the mother upon the children*. (Deut. 22:6)
 
 
 ###### Tikkunei Zohar 23a:2
@@ -7939,12 +7939,12 @@ a second voice goes out: (Deut. 22:7) *You shall surely send!*
 
 
 And furthermore: 
-*When a bird’s nest happens before you...* (Deut. 22:6) *
-*– this is the *Sukkah* festival booth, which is Higher Mother, 
-... *in any tree... 
-*– it is this that is written: 
-(Lev. 23:40) *And you shall take for yourselves, on the first day, 
-the fruit of a stately*¹ *tree*...
+*When a bird’s nest happens before you...* (Deut. 22:6) 
+– this is the *Sukkah* festival booth, which is Higher Mother, 
+... *in any tree...* 
+– it is this that is written: 
+(Lev. 23:40) *And you shall take for yourselves, on the first day,* 
+*the fruit of a stately*¹ *tree*...
 
 footnotes:
 ¹ hadar
@@ -7959,8 +7959,8 @@ footnotes:
 או ביצים דבהון עבדין ז' הקפות.
 
 
-*... the chicks...* (Deut. 22:6) **– these are the seven days of Tabernacles 
-... *or eggs...*– in which are performed the 7 perambulations.
+*... the chicks...* (Deut. 22:6) – these are the seven days of Tabernacles 
+... *or eggs...* – in which are performed the 7 perambulations.
 
 
 ###### Tikkunei Zohar 23a:5
@@ -7976,8 +7976,8 @@ footnotes:
 
 And the mystery of the matter: (Jer. 31:22) *... a woman shall encompass a man.* 
 [and this is the mystery of: 
-(Is. 4:1) *And seven women shall take hold of one man... 
-*– this is the blessed Holy One and the Shekhinah.]
+(Is. 4:1) *And seven women shall take hold of one man...* 
+– this is the blessed Holy One and the Shekhinah.]
 
 
 ###### Tikkunei Zohar 23a:6
@@ -7995,8 +7995,8 @@ And the mystery of the matter: (Jer. 31:22) *... a woman shall encompass a man.*
 ותלת נענועין לכל סטרא סלקין ח"י
 
 
-*Fruit of a stately tree...* (Lev. 23:40) **– Lower Mother. 
-*... tree...*this is the *lulav*¹, 
+*Fruit of a stately tree...* (Lev. 23:40) – Lower Mother. 
+*... tree...* this is the *lulav*¹, 
 [*lu*² and *lev*¹² pathways] 
 which is the *etrog*¹. 
 And one needs to shake it the *lulav* towards six sides: 
@@ -8030,9 +8030,9 @@ footnotes:
 
 And four times 18 shakings are required: 
 one with the taking of the *lulav*, 
-and one [Var. and two] at (Ps. 118:25) *Please Y”Y... 
-*two others at (Ps. 118:1) *Give thanks to Y”Y 
-*– beginning and end.
+and one [Var. and two] at (Ps. 118:25) *Please Y”Y...* 
+two others at (Ps. 118:1) *Give thanks to Y”Y* 
+– beginning and end.
 
 
 ###### Tikkunei Zohar 23a:8
@@ -8068,9 +8068,9 @@ And after they are victorious over them, they say:
 *ANY VaHO Hoshi’ah na* – twice, 
 which are the VAV from V-QO, 
 ANY V-QO, from: 
-(Ex. 14:19–21) *And he the angel travelled... 
-And it the cloud came... 
-And he Moses stretched...*
+(Ex. 14:19–21) *And he the angel travelled...* 
+*And it the cloud came...* 
+*And he Moses stretched...*
 
 
 ###### Tikkunei Zohar 23a:10
@@ -8163,8 +8163,8 @@ footnotes:
 דאתתרכת מקינה.
 
 
-And furthermore: (Deut. 22:7) *You shall surely send... 
-*Come and see: 
+And furthermore: (Deut. 22:7) *You shall surely send...* 
+Come and see: 
 There is an angel appointed over birds 
 – which are souls that are called ‘birds’ – 
 and Sandalphon is its name. 
@@ -8173,8 +8173,8 @@ and Mother goes wandering,
 and the children cry out, 
 it the angel instructs merit over its birds, 
 and it says to the blessed Holy One: 
-‘And yet it is written of You: (Ps. 145:9) *... and His mercy is upon all His works 
-*– so why have You decreed of this bird, 
+‘And yet it is written of You: (Ps. 145:9) *... and His mercy is upon all His works* 
+– so why have You decreed of this bird, 
 that it should be driven from its nest?’
 
 
@@ -8296,9 +8296,9 @@ and instructs merit upon them.
 
 
 At that time, the blessed Holy One ‘cries out’, 
-and He says: (Is. 48:11) *For My sake, for My sake, I shall act... 
-* (Ez. 20:14) *... and I shall act for the sake of My Name... 
-*and through this, mercy is aroused upon His Shekhinah, 
+and He says: (Is. 48:11) *For My sake, for My sake, I shall act...* 
+ (Ez. 20:14) *... and I shall act for the sake of My Name...* 
+and through this, mercy is aroused upon His Shekhinah, 
 and upon His children in exile.
 
 
@@ -8468,8 +8468,8 @@ He said to him:
 And so, how can this wife, who is ‘holy of holies’, 
 be a nest [Var. perch ] for one who is not of her ‘type’? 
 For it is written: 
-(Gen. 1:24) *‘Let the earth bring-forth each living soul, of its type...’ 
-*And she should only be ‘grafted’ with her ‘type’.
+(Gen. 1:24) *‘Let the earth bring-forth each living soul, of its type...’* 
+And she should only be ‘grafted’ with her ‘type’.
 
 
 ###### Tikkunei Zohar 23b:6
@@ -8489,8 +8489,8 @@ He said to him: ‘My son,
 reincarnations are of the mystery of ‘grafting’. 
 Like one who grafts a tree with another tree that is not of its type, 
 like those who graft trees one to another. 
-But the principle of (Lev. 27:33) *... and if he shall exchange it at all... 
-*is that it needs to be ‘holy’ for ‘holy’.
+But the principle of (Lev. 27:33) *... and if he shall exchange it at all...* 
+is that it needs to be ‘holy’ for ‘holy’.
 
 
 ###### Tikkunei Zohar 23b:7
@@ -8508,8 +8508,8 @@ But the principle of (Lev. 27:33) *... and if he shall exchange it at all...
 
 For there is a tree which is from the aspect of impurity, 
 which is evil, and because of that it is stated: 
-(Lev. 27:10) *He shall not exchange it, good for bad or bad for good... 
-*For this is the mystery, 
+(Lev. 27:10) *He shall not exchange it, good for bad or bad for good...* 
+For this is the mystery, 
 of:¹ ‘the righteous-one for whom it is evil, 
 and the wicked-one for whom it is good.’
 
@@ -8526,8 +8526,8 @@ footnotes:
 והיה הוא ותמורתו יהי' קדש.
 
 
-But *if he shall surely exchange it,* (Lev. 27:33) *
-then it and its exchange are sacred*.
+But *if he shall surely exchange it,* (Lev. 27:33) 
+*then it and its exchange are sacred*.
 
 
 ###### Tikkunei Zohar 23b:9
@@ -8544,8 +8544,8 @@ then it and its exchange are sacred*.
 
 And thus, do we graft sacred onto sacred, 
 and one receives from the other. 
-And the mystery of the matter is: (Ex. 26:5) *... the loops corresponding... 
-*and ‘each with its own type’ – that is: 
+And the mystery of the matter is: (Ex. 26:5) *... the loops corresponding...* 
+and ‘each with its own type’ – that is: 
 ‘the righteous-one for whom it is good.’
 
 
@@ -8562,8 +8562,8 @@ And the mystery of the matter is: (Ex. 26:5) *... the loops corresponding...
 
 And when that soul which is holy, 
 does not find its ‘type’, 
-it is stated of it: (Gen. 8:9) *And the dove did not find a resting place, 
-for the sole of her foot...*
+it is stated of it: (Gen. 8:9) *And the dove did not find a resting place,* 
+*for the sole of her foot...*
 
 
 ###### Tikkunei Zohar 23b:11
@@ -8584,11 +8584,11 @@ for the sole of her foot...*
 
 
 And so is the mystery of the bird’s nest, 
-of which it is stated: (Deut. 22:7) *You shall surely send away the mother... 
-*and She goes wandering from her nest, 
-(Job 33:29) *And behold, all of these does EL do, 
-twice or three times with a man... 
-*– corresponding to the three ‘missions’ of the dove. 
+of which it is stated: (Deut. 22:7) *You shall surely send away the mother...* 
+and She goes wandering from her nest, 
+(Job 33:29) *And behold, all of these does EL do,* 
+*twice or three times with a man...* 
+– corresponding to the three ‘missions’ of the dove. 
 And, when it finds a place in which to abide, 
 it is stated of it: (Gen. 8:12) *And she did not continue to return to him anymore*, 
 [what is *anymore*?] – to come yet another time, 
@@ -8629,12 +8629,12 @@ footnotes:
 (בגלגולא דילה את מזבחותיך יי' צבאות).
 
 
-And that which is written of them: (Ps. 84:4) *Even a bird has found a home... 
-*– this is the first reincarnation which is ‘animating-soul’¹, 
-... *and the freedom of the nest is hers... 
-*– this is the second reincarnation – of ‘spirit’¹, 
-... *where she has placed her chicks... 
-*– this is the third reincarnation – of soul¹. 
+And that which is written of them: (Ps. 84:4) *Even a bird has found a home...* 
+– this is the first reincarnation which is ‘animating-soul’¹, 
+... *and the freedom of the nest is hers...* 
+– this is the second reincarnation – of ‘spirit’¹, 
+... *where she has placed her chicks...* 
+– this is the third reincarnation – of soul¹. 
 [in its reincarnation:... *Your altars, Y”Y TZVA-OT*].
 
 footnotes:
@@ -8656,12 +8656,12 @@ footnotes:
 את האם. את אתא לרבות גלגולא תליתאה.
 
 
-And therefore, this *You shall ‘surely’ send*¹, (Deut. 22:7) *
-*corresponds to ‘animating-soul’ and ‘spirit’. 
-... *the mother*¹ *...*is to include the level of ‘soul’, 
+And therefore, this *You shall ‘surely’ send*¹, (Deut. 22:7) 
+corresponds to ‘animating-soul’ and ‘spirit’. 
+... *the mother*¹ *...* is to include the level of ‘soul’, 
 of whom it is stated: 
-*And through your sins your mother was sent away...* (Is. 50:1) *
-... et ha-eim*¹ – *et* **comes to include the third reincarnation.
+*And through your sins your mother was sent away...* (Is. 50:1) 
+*... et ha-eim*¹ – *et* comes to include the third reincarnation.
 
 footnotes:
 ¹ shalei-aḥ te-shalaḥ
@@ -8772,8 +8772,8 @@ footnotes:
 At that moment, 
 a voice was aroused in song in the Tree above, 
 where many ‘birds’ of souls reside in its branches, 
-it is this that is written: (Dan. 4:8) *The tree grew and became strong... etc. 
-*– and thus did it the voice say:
+it is this that is written: (Dan. 4:8) *The tree grew and became strong... etc.* 
+– and thus did it the voice say:
 
 
 ###### Tikkunei Zohar 23b:20
@@ -8838,7 +8838,7 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/24a:2](https://torahapp.org/share/book/Tikkunei%20Zohar/r/24a:2)
 
 
-**פּתּח**אליהו ואמר 
+**פּתּח** אליהו ואמר 
 כד נפיק שבתא ויומין טבין. 
 וישראל אינון תחות ממשלה דסמא"ל 
 ושבעין ממנן 
@@ -8953,8 +8953,8 @@ and He showed him,
 and the seventy appointed-ones under his hand, 
 their reward 
 – if they will respect Israel in exile. 
-It is this that is written: (Gen. 39:5) *And Y”Y blessed the House of the Egyptian, 
-because of Joseph*.
+It is this that is written: (Gen. 39:5) *And Y”Y blessed the House of the Egyptian,* 
+*because of Joseph*.
 
 
 ###### Tikkunei Zohar 24a:8
@@ -9085,9 +9085,9 @@ and they destroyed His house,
 אוקידת היכלא.
 
 
-And therefore: (Is. 24:23) *... and the moon shall be humiliated... 
-*– which is the snake, the whoring wife, 
-*... and the sun ashamed...*– which is hell. 
+And therefore: (Is. 24:23) *... and the moon shall be humiliated...* 
+– which is the snake, the whoring wife, 
+*... and the sun ashamed...* – which is hell. 
 For the snake, the whoring wife, 
 destroyed the house of the Shekhinah, 
 and the sun – which is hell, the poison of death 
@@ -9108,8 +9108,8 @@ and the sun – which is hell, the poison of death
 
 
 And when the blessed Holy One shall build them as before 
-– it is this that is written: (Ps. 147:2) *The builder of Jerusalem is Y”Y... 
-*– at that time: 
+– it is this that is written: (Ps. 147:2) *The builder of Jerusalem is Y”Y...* 
+– at that time: 
 *and the moon shall be humiliated, and the sun ashamed...* (Is. 24:23) 
 When? 
 At the time (ibid.) *... when Y”Y of Hosts will have reigned...*
@@ -9130,8 +9130,8 @@ At the time (ibid.) *... when Y”Y of Hosts will have reigned...*
 For the first building Temples, 
 was made [Var. were built] by human hands, 
 and thus, they conquered them, 
-because (Ps. 127:1) *If Y”Y shall not build the house, 
-then its builders have toiled in vain...*
+because (Ps. 127:1) *If Y”Y shall not build the house,* 
+*then its builders have toiled in vain...*
 
 
 ###### Tikkunei Zohar 24a:17
@@ -9151,8 +9151,8 @@ And because the last building,
 shall be by the ‘hand’ of the blessed Holy One, 
 it will endure. 
 And upon this, scripture has stated: (Hag. 2:9) 
-*Greater shall be the glory of this house, 
-of the latter than the former...*
+*Greater shall be the glory of this house,* 
+*of the latter than the former...*
 
 
 ###### Tikkunei Zohar 24a:18
@@ -9194,15 +9194,15 @@ Higher and Lower:
 הוא סמא"ל ובת זוגיה:
 
 
-(Is. 24:23) *And the moon shall be humiliated, and the sun ashamed 
-*– which are the female partners of Samael. 
+(Is. 24:23) *And the moon shall be humiliated, and the sun ashamed* 
+– which are the female partners of Samael. 
 And because Samael did not fear the blessed Holy One, 
 – Who is called ‘the heavens’ – 
 and his partner did not fear His Shekhinah, 
 – Who is His ‘earth’ – 
-it is stated of them: (Is. 51:6) *... for the heavens like smoke shall dissipate, 
-and the earth like a garment shall be worn out... 
-*– this refers to Samael and his partner.
+it is stated of them: (Is. 51:6) *... for the heavens like smoke shall dissipate,* 
+*and the earth like a garment shall be worn out...* 
+– this refers to Samael and his partner.
 
 
 
@@ -9246,11 +9246,11 @@ and the earth like a garment shall be worn out...
 ***Be-REiShYT***¹ is composed of the letters 
 YeRE¹ ShaBaT¹ 
 which is the Shekhinah, about Whom it is stated: 
-(Ex. 31:14) *... its desecrators*¹ *shall surely be put to death... 
-*For the enemies have entered into Her ‘space’¹, 
+(Ex. 31:14) *... its desecrators*¹ *shall surely be put to death...* 
+For the enemies have entered into Her ‘space’¹, 
 which is the Holy of Holies, 
-and it is stated of them: (Num. 19:20) *... he has defiled the sanctuary of Y”Y*,*
-* (Lam. 2:2) *He has profaned*¹ *the kingdom and its princes*, 
+and it is stated of them: (Num. 19:20) *... he has defiled the sanctuary of Y”Y*, 
+ (Lam. 2:2) *He has profaned*¹ *the kingdom and its princes*, 
 and the maidservant has entered the place of the mistress, 
 for she is ‘menstruant, maidservant, heathen, whore’, 
 and she has polluted Her place, 
@@ -9285,8 +9285,8 @@ footnotes:
 
 
 At that time: 
-(Lam. 1:7) *... enemies were gloating over her undoing...* *
-*And the maidservant said: ‘Is this not, 
+(Lam. 1:7) *... enemies were gloating over her undoing...* 
+And the maidservant said: ‘Is this not, 
 just as Sarai did to her maidservant?’ 
 It is this that is written: (Gen. 16:8) *... from Sarai my mistress I am fleeing...*
 
@@ -9380,8 +9380,8 @@ footnotes:
 And when will this ‘song’ be aroused? 
 When they are vanquished – Samael and his wicked agents – 
 from the world. 
-And at that time: [song] (Ex. 15:1) *Then*¹ *Moses sang... 
-*It is not written ‘then he sang¹’ but *he will sing*¹², 
+And at that time: [song] (Ex. 15:1) *Then*¹ *Moses sang...* 
+It is not written ‘then he sang¹’ but *he will sing*¹², 
 and they the sages have established this.
 
 footnotes:
@@ -9407,9 +9407,9 @@ footnotes:
 And this song with *az*¹ ascends in the mouth. 
 [Var. here ascends in the mouth, the ‘song of EL’] 
 But ‘song’¹ is surely ‘the wisdom of Solomon’. 
-At that time: (1 King. 5:10) *And the wisdom of Solomon was greater... 
-*[For at that time: 
-(Is. 11:9) *... and the earth shall be full of knowledge of*Ha*-Shem etc*.]
+At that time: (1 King. 5:10) *And the wisdom of Solomon was greater...* 
+[For at that time: 
+(Is. 11:9) *... and the earth shall be full of knowledge of* Ha*-Shem etc*.]
 
 footnotes:
 ¹ then
@@ -9433,7 +9433,7 @@ And who raises Her to Her place?
 It is Moses. 
 And the mystery of the matter: ‘*Then*’¹ *shall Moses sing...* (Ex. 15:1) 
 With what does he raise Her? 
-With the cantillation note ֠**². 
+With the cantillation note ֠². 
 This ‘crownlet’ of the *te-lisha* is the Yod² of *YaShYR*¹.
 
 footnotes:
@@ -9489,8 +9489,8 @@ When She ascends towards higher Yod,
 She is called ‘*ShYR*’¹ – of the male, 
 but when She descends towards Hei², 
 She is called ‘*ShYRaH*’ which is female. 
-It is thus written: *Then shall Moses and the Children of Israel sing,* (ibid.) *
-this song*¹ *to Ha-Shem... etc*. 
+It is thus written: *Then shall Moses and the Children of Israel sing,* (ibid.) 
+*this song*¹ *to Ha-Shem... etc*. 
 About which it is stated: (Ps. 118:22) *The stone which the builders rejected... etc*.
 
 footnotes:
@@ -9524,8 +9524,8 @@ For She is the stone that smashes the icon of idol worship.
 
 At that time: 
 when the icon of idol worship – the evil image – is smashed, 
-it is stated of it: (Dan. 2:35) *... and the stone which smashed the idol 
-became a huge mountain and filled the earth*. 
+it is stated of it: (Dan. 2:35) *... and the stone which smashed the idol* 
+*became a huge mountain and filled the earth*. 
 It is this that is written: (Is. 6:3) *... the earth is full of His glory*.
 
 
@@ -9579,8 +9579,8 @@ And where how does She ascend?
 Through ‘the Middle Pillar’¹ which is ו², 
 – to become the crown upon its head. 
 When She ascends to be the crown upon its head, 
-it is stated of Her: (Prov. 12:4) *A woman of valour is the crown of her husband... 
-*And when She descends to be below Him, 
+it is stated of Her: (Prov. 12:4) *A woman of valour is the crown of her husband...* 
+And when She descends to be below Him, 
 She is called His coupling and intimate partner.
 
 footnotes:
@@ -9620,7 +9620,7 @@ footnotes:
 ואיהי נקודה דקמץ 
 א' לתתא כגוונא דא . 
 יחודיה. 
-לעילא איהו כגוונא דא ***** 
+לעילא איהו כגוונא דא * 
 תגא על ספר תורה 
 לתתא כגוונא דא 
 נקודה דאוריתא. 
@@ -9656,12 +9656,12 @@ footnotes:
 כלהו חיוון תרפינה כנפיהם.
 
 
-When She is a ḥ*ayah*¹ **between them, they angels say:² 
+When She is a ḥ*ayah*¹ between them, they angels say:² 
 ‘From His place He shall turn in mercy to His people’. 
 When She ascends from them, they ask: 
 ‘Where is the place of His glory to praise Him?’ 
 And at that time, when She ascends, 
-all the ḥ*ayot*¹ ** (Ez. 1:24) *... let down their wings.*
+all the ḥ*ayot*¹ (Ez. 1:24) *... let down their wings.*
 
 footnotes:
 ¹ angelic-beast
@@ -9766,8 +9766,8 @@ Certainly, when She ascends,
 all the ḥ*ayot*¹ are chirping towards Her, 
 with many songs and praises. 
 And She ascends above all of them to the Infinite, 
-it is this that is written: (Prov. 31:29) *Many daughters have done valiantly, 
-but you have risen above them all*.
+it is this that is written: (Prov. 31:29) *Many daughters have done valiantly,* 
+*but you have risen above them all*.
 
 footnotes:
 ¹ angelic-beasts
@@ -9943,14 +9943,14 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/25a:13](https://torahapp.org/share/book/Tikkunei%20Zohar/r/25a:13)
 
 
-אבל יחודא דילה בנקודת *שור"ק **וּ 
-**דאיהו יסוד ח"י עלמין. 
+אבל יחודא דילה בנקודת *שור"ק **וּ** 
+דאיהו יסוד ח"י עלמין. 
 ח"י ברכאן דצלותא.
 
 
 But Her unity is through the vowel point shureq וּ , 
 which is Yesod – the ‘life-force of the worlds’¹, 
-the ‘ḥ*aiy*’¹² blessings of prayer.
+the ‘ḥ*aiy* ’¹² blessings of prayer.
 
 footnotes:
 ¹ ḥaiy’almin
@@ -10026,7 +10026,7 @@ to couple with their partners in silence,
 with humility, with fear, with trembling and with sweat, 
 with shame. 
 As the earlier sages have established:¹ 
-‘like one is forced to do the act by a*shed*²’ 
+‘like one is forced to do the act by a *shed*²’ 
 – which is the SheD from ShaDaY², 
 for at that time, it passes by the gate.
 
@@ -10048,8 +10048,8 @@ footnotes:
 
 
 And this is the mystery of the *mezuzah*, 
-of which it is stated: (Deut. 6:9) *And you shall write them, 
-upon the mezuzot*¹ *of your houses*. 
+of which it is stated: (Deut. 6:9) *And you shall write them,* 
+*upon the mezuzot*¹ *of your houses*. 
 It is written as singular *mezuzat*, comprising *zaz mavet*¹.
 
 footnotes:
@@ -10070,8 +10070,8 @@ footnotes:
 
 
 And if he lets his voice be heard, 
-then immediately: (Gen. 4:7) *... sin crouches at the entrance... 
-*And not only that, but he is of little faith. 
+then immediately: (Gen. 4:7) *... sin crouches at the entrance...* 
+And not only that, but he is of little faith. 
 And not for nought did the earlier sages establish: 
 ‘those who raise their voice in prayer are of little faith’.¹
 
@@ -10198,8 +10198,8 @@ footnotes:
 
 
 At that time, when they are united: 
-(Song. 1:2) *He shall kiss me with the kisses of his mouth... 
-*What are *the kisses of his mouth*? 
+(Song. 1:2) *He shall kiss me with the kisses of his mouth...* 
+What are *the kisses of his mouth*? 
 His two lips and her two lips 
 – these are the ‘four wings’ of the angelic-beasts – 
 of which it is stated: (Ez. 1:6) *... and four wings to each of them*.
@@ -10220,8 +10220,8 @@ of which it is stated: (Ez. 1:6) *... and four wings to each of them*.
 And when they are combined, 
 – his ‘two faces’ with her ‘two faces’, 
 and the four arms of both-of-them – 
-it is stated of them: (ibid.) *And four faces to one, 
-and four wings to each of them...*
+it is stated of them: (ibid.) *And four faces to one,* 
+*and four wings to each of them...*
 
 
 ###### Tikkunei Zohar 25b:4
@@ -10262,7 +10262,7 @@ footnotes:
 
 When the letters are joined, 
 they are called ‘ḥ*ashmal*’¹ 
-– Ḥ*ayot* angelic beings*e**SH** me-**M**a**L**e-lan* fire-speaking.² 
+– Ḥ*ayot* angelic beings *e**SH** me-**M**a**L**e-lan* fire-speaking.² 
 At times they are quiet¹, 
 at times they are speaking¹. 
 And because of them it is stated:³ 
@@ -10328,8 +10328,8 @@ footnotes:
 
 The ox is to the left, corresponding to the heart. 
 Hei¹ is the breath of the heart, 
-there is Hei¹: (Job 37:22) *From the north, the ‘golden’* *shall come... 
-*When Hei¹ is in the heart, 
+there is Hei¹: (Job 37:22) *From the north, the ‘golden’ shall come...* 
+When Hei¹ is in the heart, 
 then ‘one who wants to become wealthy should head north.’²
 
 footnotes:
@@ -10358,12 +10358,12 @@ footnotes:
 Y-Q are fear and love, 
 Father and Mother, 
 the right and left arm, 
-(Ex. 34:6) *And He passed-by*¹ *... 
-*– Ḥesed² and Gevurah² – 
+(Ex. 34:6) *And He passed-by*¹ *...* 
+– Ḥesed² and Gevurah² – 
 which amount to the 72¹ words and 216¹ letters, 
 of ‘the 72 Names’. 
 And this is the mystery of: *va-ya’avor*¹ 
-the letters of *’ibur*¹²,**incorporating both-of-them.
+the letters of *’ibur*¹², incorporating both-of-them.
 
 footnotes:
 ¹ vaya’avor
@@ -10398,9 +10398,9 @@ and with the spirit of the mouth it flies above the ‘eagle’.
 For the ‘eagle’ is the nose, 
 its two wings are the two lips, 
 and upon it is stated: 
-(Ecc. 10:20) *... For the bird of the heavens will carry the voice, 
-and the one who has wings will tell a thing... 
-*– and this is ‘the Middle Pillar’².
+(Ecc. 10:20) *... For the bird of the heavens will carry the voice,* 
+*and the one who has wings will tell a thing...* 
+– and this is ‘the Middle Pillar’².
 
 footnotes:
 ¹ Vav
@@ -10454,7 +10454,7 @@ for it is the *mazal* of all,
 and itself is not dependent upon any *mazal*. 
 And therefore, they established:¹ 
 ‘children, life and sustenance do not depend upon merit, 
-but they do depend upon *mazal*’ 
+but they do depend upon *mazal* ’ 
 – for Ḥesed² is merit.
 
 footnotes:
@@ -10474,8 +10474,8 @@ footnotes:
 דאיהי שריא ברמ"ח אברים
 
 
-The ‘lesser Hei’ is: (Ez. 1:5) *the human image 
-*– with it YQV”Q is perfected, 
+The ‘lesser Hei’ is: (Ez. 1:5) *the human image* 
+– with it YQV”Q is perfected, 
 and She [Hei¹ ] is the holy Malkhut 
 – She is *mitzvah*² – the performance of commandments – 
 for She resides in ‘the 248 limbs’.
@@ -10497,8 +10497,8 @@ footnotes:
 
 
 And regarding Torah and precept, 
-it is stated of them: (Deut. 29:28) *... and the revealed things are for us... 
-*And Torah and precept without fear and love, 
+it is stated of them: (Deut. 29:28) *... and the revealed things are for us...* 
+And Torah and precept without fear and love, 
 cannot ascend to stand before Y-Q.
 
 
@@ -10575,8 +10575,8 @@ And when Israel say the *Shm’a*,
 then surely [Var. the Masters of] the ḥ*ayot* lower their wings. 
 In which place? 
 In the ‘wings’ of precept, of which it is stated: 
-(Deut. 22:12) *... upon the four corners of your garment, 
-with which you cover yourself*, 
+(Deut. 22:12) *... upon the four corners of your garment,* 
+*with which you cover yourself*, 
 – which is like the coat of the *ephod* priestly garment, 
 upon which are bells and pomegranates, 
 corresponding to the knots and ties of *tzitzit*, 
@@ -10725,8 +10725,8 @@ footnotes:
 And they are 7, 
 corresponding to the 7 days of Creation, 
 which allude to ‘the 7 Names of A-V-G-Y-T-Tz’ etc. 
-And upon them it is stated: (Is. 6:2) *Seraphs standing above it, 
-six wings, six wings to each one*, 
+And upon them it is stated: (Is. 6:2) *Seraphs standing above it,* 
+*six wings, six wings to each one*, 
 through which prayer flies upwards.
 
 
@@ -10749,8 +10749,8 @@ corresponding to the 42 mentions of HVYH
 which are in the *tephilin*¹ of the hand, 
 and the *tephilin* of the head. 
 And upon them it is stated:² 
-(Deut. 28:10) *And all the peoples of the land shall see, 
-that the Name of Y”Y... etc*.
+(Deut. 28:10) *And all the peoples of the land shall see,* 
+*that the Name of Y”Y... etc*.
 
 footnotes:
 ¹ phylacteries
@@ -10825,8 +10825,8 @@ footnotes:
 
 
 The ש¹ of the phylacteries – this is Higher Mother. 
-Upon Her it is stated: (Deut. 28:10) *And all the peoples of the land shall see, 
-that the Name of YQV”Q is called upon you, and they shall fear you*.
+Upon Her it is stated: (Deut. 28:10) *And all the peoples of the land shall see,* 
+*that the Name of YQV”Q is called upon you, and they shall fear you*.
 
 footnotes:
 ¹ Shyn
@@ -10850,11 +10850,11 @@ footnotes:
 The letters of the word ShYN¹ add up to 360, 
 with Hei¹² of ‘the weak-hand’ totals 365, 
 and the 248 precepts, 
-which are included in the 248 words of the recitation of the *Shm’a*,*
-*in the 4 portions of the *Shm’a*, 
+which are included in the 248 words of the recitation of the *Shm’a*, 
+in the 4 portions of the *Shm’a*, 
 make 613. 
-Upon them it is stated: (Ex. 3:15) *This is My Name for ever, 
-and this is My remembrance for every generation*.
+Upon them it is stated: (Ex. 3:15) *This is My Name for ever,* 
+*and this is My remembrance for every generation*.
 
 footnotes:
 ¹ ש
@@ -11207,8 +11207,8 @@ so does Lower Mother produce six.
 And what are they? 
 (Gen. 1:1) *... the heavens and the earth*. 
 And they are six vessels of which it is stated: 
-(Ex. 20:11) *For in six days did Y”Y make the heavens and the earth... 
-*And the lower chambers are vessels for the higher chambers.
+(Ex. 20:11) *For in six days did Y”Y make the heavens and the earth...* 
+And the lower chambers are vessels for the higher chambers.
 
 
 ###### Tikkunei Zohar 26b:4
@@ -11245,8 +11245,8 @@ and the Shekhinah is outside Her chamber,
 and the Blessed Holy One is outside His chamber. 
 And the angels appointed over prayer are outside their chambers. 
 It is this that is written: 
-(Is. 33:7) *Behold their mighty-ones are shouting outside... 
-*And there is no place for prayers to enter.
+(Is. 33:7) *Behold their mighty-ones are shouting outside...* 
+And there is no place for prayers to enter.
 
 footnotes:
 ¹ See BT Berakhot 32b
@@ -11279,9 +11279,9 @@ but the gates of tears are not closed.’
 
 And there is none who can open these gates, 
 until the ‘Master of Tears’ shall arrive, 
-of whom it is stated: (Ex. 2:6) *And she opened, and she saw the boy, 
-and behold, it was a crying child... 
-*– and no chamber can be opened except by him.
+of whom it is stated: (Ex. 2:6) *And she opened, and she saw the boy,* 
+*and behold, it was a crying child...* 
+– and no chamber can be opened except by him.
 
 
 ###### Tikkunei Zohar 26b:8
@@ -11299,14 +11299,14 @@ and behold, it was a crying child...
 ומיד ותחמל עליו.
 
 
-And this is the meaning of... *and she opened... 
-... and she opened...*– specifically [Var. for it was opened, this] 
+And this is the meaning of... *and she opened...* 
+*... and she opened...* – specifically [Var. for it was opened, this] 
 a chamber towards him 
 [it is this that is written: *ADNY! Open my lips* (Ps. 51:17) ]. 
 With what did it open for him? 
 With tears. 
-It is this that is written*:... and behold, a crying child... 
-*And immediately: *she took pity upon him*.
+It is this that is written*:... and behold, a crying child...* 
+And immediately: *she took pity upon him*.
 
 
 ###### Tikkunei Zohar 26b:9
@@ -11324,11 +11324,11 @@ It is this that is written*:... and behold, a crying child...
 י' דמעה בת עין י' זעירא)
 
 
-And furthermore: regarding... *and she opened... 
-*When Israel begins repentance in crying, 
-then immediately:... *and she took pity upon him... 
-*And this is: (Jer. 31:8) *With crying they shall come... 
-*– with the merit of his crying [Var. tears], 
+And furthermore: regarding... *and she opened...* 
+When Israel begins repentance in crying, 
+then immediately:... *and she took pity upon him...* 
+And this is: (Jer. 31:8) *With crying they shall come...* 
+– with the merit of his crying [Var. tears], 
 they will be gathered from exile. 
 [BeKhiY¹² is LeV¹², 
 Yod² is ‘tear’, ‘daughter of the eye’ is the small י³ ]
@@ -11422,8 +11422,8 @@ footnotes:
 
 
 And there is a Chamber of Awe, 
-which is called ‘the Chamber of Awe’*,* *
-*which does not open except for one who has ‘fear’.
+which is called ‘the Chamber of Awe’*,* 
+which does not open except for one who has ‘fear’.
 
 
 ###### Tikkunei Zohar 26b:15
@@ -11468,12 +11468,12 @@ footnotes:
 
 And there is a Gate of the Righteous, 
 which opens only for righteous-ones. 
-It is this that is written: (Ps. 118:20) *This is the gate of Y”Y, 
-the righteous shall enter through it*. 
+It is this that is written: (Ps. 118:20) *This is the gate of Y”Y,* 
+*the righteous shall enter through it*. 
 And this is the gate of ‘the Righteous-One’¹ 
 – ‘life-force of the worlds’ – of which it is stated: 
-(Ps. 37:25) *... and I have never seen a righteous-one abandoned, 
-nor his offspring seeking bread*.
+(Ps. 37:25) *... and I have never seen a righteous-one abandoned,* 
+*nor his offspring seeking bread*.
 
 footnotes:
 ¹ Yesod
@@ -11494,12 +11494,12 @@ footnotes:
 
 
 But now, in exile, it is stated of it: 
-(Is. 57:1) *The righteous-one is ‘perishing’... 
-*What does it mean ‘*perishing*’? 
+(Is. 57:1) *The righteous-one is ‘perishing’...* 
+What does it mean ‘*perishing*’? 
 Perished to the Queen. 
-And it is said of it: (Is. 19:5) *... and the river shall be parched and dried up... 
-... parched...*– in the First Temple, 
-... *and dried up...*– in the Second Temple.
+And it is said of it: (Is. 19:5) *... and the river shall be parched and dried up...* 
+*... parched...* – in the First Temple, 
+... *and dried up...* – in the Second Temple.
 
 
 ###### Tikkunei Zohar 26b:18
@@ -11544,9 +11544,9 @@ footnotes:
 ותראה היבשה
 
 
-And the mystery of the matter: (Gen. 1:9) *Let the waters be gathered, 
-beneath the heavens to one place, 
-and the dry land*¹ *shall be visible*.
+And the mystery of the matter: (Gen. 1:9) *Let the waters be gathered,* 
+*beneath the heavens to one place,* 
+*and the dry land*¹ *shall be visible*.
 
 footnotes:
 ¹ yabashah
@@ -11573,8 +11573,8 @@ And what is it?
 The ‘daughter of the eye’¹. 
 For a tear emerges from it, 
 and upon it is stated: (Ps. 17:8) *Guard me as the pupil ‘of the eye’*¹. 
-And through it (Ex. 2:6) *... and behold, a crying child... 
-*towards the blessed Holy One, 
+And through it (Ex. 2:6) *... and behold, a crying child...* 
+towards the blessed Holy One, 
 that He may have compassion upon him in exile. 
 It is this that is written: (Ps. 102:14) *You shall rise and have mercy upon Zion*.
 
@@ -11598,9 +11598,9 @@ footnotes:
 
 Because She is the ‘flame¹ of fire’, 
 which was shown to Moses in the bush, 
-as it is written: (Ex. 3:2) *And an angel of Y”Y appeared to him, 
-in a ‘flame of fire’ from the midst of the bush 
-*– She is BaT¹ from the word Be-REiShYT, 
+as it is written: (Ex. 3:2) *And an angel of Y”Y appeared to him,* 
+*in a ‘flame of fire’ from the midst of the bush* 
+– She is BaT¹ from the word Be-REiShYT, 
 and this is Be-REiShYT...
 
 footnotes:
@@ -11627,8 +11627,8 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/27a:2](https://torahapp.org/share/book/Tikkunei%20Zohar/r/27a:2)
 
 
-**בראשי״ת 
-מאמר** קדמאה דכלא 
+**בראשי״ת** 
+**מאמר** קדמאה דכלא 
 כלילא מעשר אמירן. 
 ואיהי ל"ב אלקים דעובדא דבראשי' 
 (ס"א דברי"ת א"ש) 
@@ -11646,8 +11646,8 @@ And it is the 32¹ ELQYMs of ‘the act of Be-REiShYT’,
 [Var: of BRYT-EiSh¹ ], 
 and from the left side it was given, 
 which is Gevurah –the red fire. 
-And because of this: (Ex. 3:2) *... in the heart*¹ *of the fire... 
-*And Moses was from the side of the Levites, 
+And because of this: (Ex. 3:2) *... in the heart*¹ *of the fire...* 
+And Moses was from the side of the Levites, 
 from its actual side.
 
 footnotes:
@@ -11676,14 +11676,14 @@ footnotes:
 
 And why was It the Shekhinah revealed to him in a bush? 
 To show that She was oppressed among the thorns, 
-and nevertheless,... *and the bush was not consumed... 
-*– because of the ‘roses’ 
+and nevertheless,... *and the bush was not consumed...* 
+– because of the ‘roses’ 
 – which are Her children, who are Israel – 
 who are destined to be in exile amongst the mixed multitude, 
 who are ‘thorns’. 
 And this is the mystery of: (Jer. 46:28) *... when I shall make an end*, 
-*of all the nations to where you have been expelled, 
-but of you I shall not make an ‘end’*¹ *...*
+*of all the nations to where you have been expelled,* 
+*but of you I shall not make an ‘end’*¹ *...*
 
 footnotes:
 ¹ khalah
@@ -11827,13 +11827,13 @@ that the Temple, which is built by humans,
 is destined to be destroyed, 
 and it will be built at another time, 
 by the hand of the blessed Holy One. 
-It is this that is written: [ (Deut. 33:27) *The abode of the God of old, 
-*and it is written: (Ex. 15:17) *... the sanctuary of Ha-Shem, 
-Your hands have established*]*
-* (Hag. 2:9) *Great shall be the glory of this House, 
-the latter more than the first...* *
-*Because it is stated of it: (Zech. 2:9) *And I shall be for it, says Y”Y, 
-a wall of fire round about...*
+It is this that is written: [ (Deut. 33:27) *The abode of the God of old,* 
+and it is written: (Ex. 15:17) *... the sanctuary of Ha-Shem,* 
+*Your hands have established*] 
+ (Hag. 2:9) *Great shall be the glory of this House,* 
+*the latter more than the first...* 
+Because it is stated of it: (Zech. 2:9) *And I shall be for it, says Y”Y,* 
+*a wall of fire round about...*
 
 
 ###### Tikkunei Zohar 27a:11
@@ -11851,8 +11851,8 @@ a wall of fire round about...*
 
 It is stated of the Temple: (Ps. 147:2) *The builder of Jerusalem is Ha-Shem.* 
 And it is stated there, about Adam: 
-(Gen. 2:22) *And Y”Y ELQYM built the rib, 
-which He took, from the man...*– this is Ḥokhmah, 
+(Gen. 2:22) *And Y”Y ELQYM built the rib,* 
+*which He took, from the man...* – this is Ḥokhmah, 
 ... *and He brought her to the man* – this is the Middle Pillar, 
 the level of Moses.
 
@@ -11870,9 +11870,9 @@ the level of Moses.
 
 
 And this rib is most certainly ‘the bride of Moses’, 
-and upon it is stated: (Ex. 3:2) *And there appeared to him, an angel of Y”Y, 
-in the heart*¹ *of the fire 
-*– for She is an only daughter¹, 
+and upon it is stated: (Ex. 3:2) *And there appeared to him, an angel of Y”Y,* 
+*in the heart*¹ *of the fire* 
+– for She is an only daughter¹, 
 from whom emerged the light of the Torah.
 
 footnotes:
@@ -11895,13 +11895,13 @@ footnotes:
 וברחמים גדולים אקבצך
 
 
-Similarly, it is stated: (Ex. 2:6) *... and she opened, and she saw the boy... 
-... and she saw...*– this is the Shekhinah,¹ 
+Similarly, it is stated: (Ex. 2:6) *... and she opened, and she saw the boy...* 
+*... and she saw...* – this is the Shekhinah,¹ 
 for he was crying because of Her. 
-Then immediately:... *and she took pity upon him... 
-*And this is: (Jer. 31:8) *With crying they shall come, 
-and with supplications I shall lead them... 
-*with supplications, most certainly, to fulfil: 
+Then immediately:... *and she took pity upon him...* 
+And this is: (Jer. 31:8) *With crying they shall come,* 
+*and with supplications I shall lead them...* 
+with supplications, most certainly, to fulfil: 
 (Is. 54:7) *... and with great mercies I shall gather you*.
 
 footnotes:
@@ -11949,8 +11949,8 @@ footnotes:
 
 And the ‘rites of sanctification’, 
 they are from the aspect of ‘wisdom’¹, which is Yod², 
-(Jer. 2:3) *Holy is Israel to Y”Y, the reishyt*¹³ *of His produce... 
-*– *the first*¹, specifically.
+(Jer. 2:3) *Holy is Israel to Y”Y, the reishyt*¹³ *of His produce...* 
+– *the first*¹, specifically.
 
 footnotes:
 ¹ ḥokhmah
@@ -12011,7 +12011,7 @@ and in the evening service: 2 before it the Shema, 2 after it.’
 
 And they are seven *sephirot* that are included in the unity 
 of the groom and the bride. 
-And this is: (Deut. 6:4) *Hear O Israel...*etc. 
+And this is: (Deut. 6:4) *Hear O Israel...* etc. 
 Behold, here is holiness, and blessing, and unity.
 
 
@@ -12030,8 +12030,8 @@ Behold, here is holiness, and blessing, and unity.
 At that time, 
 David is aroused by ‘the harp which plays by itself’,¹ 
 with ten types of tunes, 
-the **First** of which, is with ***Ashrei***² *... 
-*and this is Be-REiShYT...
+the **First** of which, is with ***Ashrei***² *...* 
+and this is Be-REiShYT...
 
 footnotes:
 ¹ BT Berakhot 3b
@@ -12063,9 +12063,9 @@ footnotes:
 
 ***(***Gen. 1:1***) Be-REiShYT***¹ 
 – there in these letters is *ASHReY*¹. 
-And this is: (Ps. 1:1) *Fortunate*¹ *is the man... 
-*And it is: (Ex. 3:14) *EHYeH*¹ *that which*¹ *EHYeH... 
-*– the Head of all
+And this is: (Ps. 1:1) *Fortunate*¹ *is the man...* 
+And it is: (Ex. 3:14) *EHYeH*¹ *that which*¹ *EHYeH...* 
+– the Head of all
 
 footnotes:
 ¹ In-the-beginning
@@ -12101,10 +12101,10 @@ heads.
 וביה משבחין לבת בהאי אשרי.
 
 
-And about it is stated: (Song. 7:6) *Your head is upon you like the Carmel 
-*– and this is the ‘phylacteries of the head’, 
-... *and the braid*¹ *of your head is like purple 
-*– this is the ‘phylacteries of the hand’. 
+And about it is stated: (Song. 7:6) *Your head is upon you like the Carmel* 
+– and this is the ‘phylacteries of the head’, 
+... *and the braid*¹ *of your head is like purple* 
+– this is the ‘phylacteries of the hand’. 
 And in them they praise the daughter¹ with this *ashrey*¹.
 
 footnotes:
@@ -12122,8 +12122,8 @@ footnotes:
 כי אשרוני בנות.
 
 
-It is this that is written: (Gen. 30:13) *... in ‘my happiness’*¹ *, 
-because daughters have rendered me happy*¹.
+It is this that is written: (Gen. 30:13) *... in ‘my happiness’*¹ *,* 
+*because daughters have rendered me happy*¹.
 
 footnotes:
 ¹ oshri
@@ -12142,8 +12142,8 @@ footnotes:
 
 
 Who is worthy of raising Her to there? 
-(Ps. 1:1) ... *he that*¹ *has not walked in the counsel of the wicked 
-*– which is evil advice, 
+(Ps. 1:1) ... *he that*¹ *has not walked in the counsel of the wicked* 
+– which is evil advice, 
 from the side of: (Gen. 2:17) *... the tree of knowledge of good and evil...*
 
 footnotes:
@@ -12163,8 +12163,8 @@ footnotes:
 
 (Ps. 1:1) *... and in the way of sins he has not stood*... 
 What is *the way of sins*? 
-That of which it is stated: (Prov. 30:20) *So is the way of an adulterous woman, 
-she eats and wipes her mouth... etc*.
+That of which it is stated: (Prov. 30:20) *So is the way of an adulterous woman,* 
+*she eats and wipes her mouth... etc*.
 
 
 ###### Tikkunei Zohar 27b:6
@@ -12181,8 +12181,8 @@ she eats and wipes her mouth... etc*.
 דיתבין בינייהו כנדה.
 
 
-(Ps. 1:1) *... and who has not sat in the company of mockers... 
-*Who is *the company of mockers*? 
+(Ps. 1:1) *... and who has not sat in the company of mockers...* 
+Who is *the company of mockers*? 
 This is Lylyt – ‘mother of the mixed multitude’,¹ 
 who contaminates in her ‘sitting’² like a menstruant. 
 And so does the mixed multitude, 
@@ -12212,10 +12212,10 @@ footnotes:
 And whoever cleaves to this *ashrei*¹, 
 which is the crown and head of the Torah, 
 it is stated of him: 
-(Ps. 1:3) *And he shall be like a tree planted by rivulets of water... 
-*– and this is the Tree of Life, 
-of which it is stated:... *and its leaves shall not wither 
-*– and this is the first *tiqun*.
+(Ps. 1:3) *And he shall be like a tree planted by rivulets of water...* 
+– and this is the Tree of Life, 
+of which it is stated:... *and its leaves shall not wither* 
+– and this is the first *tiqun*.
 
 footnotes:
 ¹ fortunate
@@ -12264,8 +12264,8 @@ footnotes:
 
 With these three, 
 King David praised the Daughter of the King¹. 
-It is this that is written: (Ps. 121:1) *A song **L**a-Ma’alot*² *... 
-*Lamed³⁴ degrees² there are, specifically, 
+It is this that is written: (Ps. 121:1) *A song **L**a-Ma’alot*² *...* 
+Lamed³⁴ degrees² there are, specifically, 
 – there are thirty levels, 
 through which Daughter ascends towards Father.
 
@@ -12320,8 +12320,8 @@ one is *my help is from Y”Y* (ibid.) ,
 
 And with them does the King say [Var. the King comes], 
 to the bride: 
-(Is. 10:30) *Lift your voice in joy, O daughter of the waves*¹ *
-*– daughter of ten ‘rollings’¹, 
+(Is. 10:30) *Lift your voice in joy, O daughter of the waves*¹ 
+– daughter of ten ‘rollings’¹, 
 through which YOD QE VAV QE ascends in ten forms of music, 
 and with the four angelic-beasts¹ that ascend, 
 [Var. which are] of YQV”Q [Var. YOD QE VaV QE] 
@@ -12391,8 +12391,8 @@ footnotes:
 It is this that is written: (Is. 6:2) *Seraphim standing above it, six wings... etc*. 
 And the one who ascends upon their wings, 
 and flies with them, is Vav¹², 
-comprising the six words of the Unity: (Deut. 6:4) *Hear O Israel... 
-*And because of it, is stated: (Ecc. 10:20) *For the bird of the heavens... etc*.
+comprising the six words of the Unity: (Deut. 6:4) *Hear O Israel...* 
+And because of it, is stated: (Ecc. 10:20) *For the bird of the heavens... etc*.
 
 footnotes:
 ¹ ו
@@ -12416,8 +12416,8 @@ And when Daughter ascends,
 She ascends through the two arms, 
 – which are Ḥesed and Gevurah – 
 in which there are six parts, which are the letter Vav¹². 
-And the mystery of the matter: (Song. 2:6) *His left-hand is beneath my head, 
-and his right-hand embraces me...*
+And the mystery of the matter: (Song. 2:6) *His left-hand is beneath my head,* 
+*and his right-hand embraces me...*
 
 footnotes:
 ¹ ו
@@ -12436,7 +12436,7 @@ footnotes:
 
 
 When this [Var. in this ] song ascends, 
-it ascends in the six words which are *Hear O Israel... etc*.*(*Deut. 6:4*)* 
+it ascends in the six words which are *Hear O Israel... etc*. *(*Deut. 6:4*)* 
 And when it descends, it descends in six, which are: 
 “Blessed is the Name of His Kingdom’s Glory for ever and ever.”¹
 
@@ -12510,9 +12510,9 @@ footnotes:
 
 And it is like a ladder, of which it is stated: 
 (Gen. 28:12) *... and behold a ladder was set in the earth... etc*., 
-... *and behold angels of ELQYM were ascending and descending 
-in it*¹ *...*meaning ‘in ו’² *
-*And all is YQVQ, YOD QE VAV QE 
+... *and behold angels of ELQYM were ascending and descending* 
+*in it*¹ *...* meaning ‘in ו’² 
+And all is YQVQ, YOD QE VAV QE 
 – YaD¹³, 
 (1 Sam. 19:9) *... and David was playing by hand*¹.
 
@@ -12598,8 +12598,8 @@ footnotes:
 ודא איהו ודוד מנגן ביד.
 
 
-And the mystery of the matter: (Zech. 4:2) *... seven and seven pipes... 
-*until they add up to 14¹, 
+And the mystery of the matter: (Zech. 4:2) *... seven and seven pipes...* 
+until they add up to 14¹, 
 which are the 14 letters of YQVQ YOD QE VAV QE 
 – and this is... *and David playing by ‘hand’*¹². (1 Sam. 19:9)
 
@@ -12667,7 +12667,7 @@ footnotes:
 ליה גהינם
 
 
-gehinom**hell for him.’
+gehinom hell for him.’
 
 
 ###### Tikkunei Zohar 28a:2
@@ -12681,9 +12681,9 @@ gehinom**hell for him.’
 ולקבלייהו ששים המה מלכות.
 
 
-And about Solomon, it Scripture says: (Song. 3:7) *Behold the bed of Solomon, 
-sixty warriors surround it... 
-*And they are ‘the guardians [Var. the takers] of his couch’, 
+And about Solomon, it Scripture says: (Song. 3:7) *Behold the bed of Solomon,* 
+*sixty warriors surround it...* 
+And they are ‘the guardians [Var. the takers] of his couch’, 
 and corresponding to them are: (Song. 6:8) *There are sixty queens*...
 
 
@@ -12771,10 +12771,10 @@ the ‘eagle’ takes י¹ in the mouth and upon her head.
 ו¹ in the body, 
 ה־ה¹ with her wings. 
 ADaM²³, YOD QE VAV QE³ rides above everything: 
-(Ez. 1:10) *... and the image of their faces was the face of a man 
-*– this ascends above all, 
-*the face of a lion to the right of the four of them 
-*– this is YQVQ, 
+(Ez. 1:10) *... and the image of their faces was the face of a man* 
+– this ascends above all, 
+*the face of a lion to the right of the four of them* 
+– this is YQVQ, 
 and ‘the face of [Var. and thus with] an ox’, 
 and ‘the face of [Var. and thus with] an eagle’ 
 – they are a chariot² for the Name of YQVQ, 
@@ -12805,9 +12805,9 @@ footnotes:
 
 When She ascends through all these ‘constructs’, 
 He praises Her. 
-It is this that is written: (Song. 4:3) *Like a thread of scarlet are your lips, 
-and your speech is beautiful... 
-*Behold two types of music in which King David offered praise: 
+It is this that is written: (Song. 4:3) *Like a thread of scarlet are your lips,* 
+*and your speech is beautiful...* 
+Behold two types of music in which King David offered praise: 
 with *ashrey*¹, with *shyr*¹.
 
 footnotes:
@@ -12828,8 +12828,8 @@ footnotes:
 
 The **third** type of music is with ‘**blessing**’¹ 
 – and this is Higher Shekhinah. 
-And about Her it is stated: (Ps. 103:1) *Let my soul bless Y”Y... 
-*From this is a person given the ‘soul-breath¹ of life’.
+And about Her it is stated: (Ps. 103:1) *Let my soul bless Y”Y...* 
+From this is a person given the ‘soul-breath¹ of life’.
 
 footnotes:
 ¹ brakhah
@@ -12899,8 +12899,8 @@ so does the soul judge the body.
 And the mystery of the soul being equal to the blessed Holy One: 
 it is Binah also referred to as MiY¹. 
 And about Her it is stated: 
-(Is. 40:25) *And to whom*¹ *will you liken Me, that I may be compared? 
-... to* *MiY*¹², specifically! 
+(Is. 40:25) *And to whom*¹ *will you liken Me, that I may be compared?* 
+*... to MiY*¹², specifically! 
 And behold the Masters of the *Mishnah* established 
 these five things, 
 five specifically, because they are of the aspect of higher Hei³⁴.
@@ -12963,8 +12963,8 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Ez. 1:12) *To wherever the ‘spirit’*¹ *was to go, they would go... 
-*Thus, do the arteries of the heart behave in relation to the spirit [like with those above]. 
+(Ez. 1:12) *To wherever the ‘spirit’*¹ *was to go, they would go...* 
+Thus, do the arteries of the heart behave in relation to the spirit [like with those above]. 
 Behold you have the wind¹ in the heart, 
 which emerges from the left ‘ear’ of the heart, 
 it was ‘the northern wind that strummed upon David’s harp.’² 
@@ -12995,8 +12995,8 @@ And through the windpipe, does voice ascend to the heart.
 And it is a consuming fire from the right ‘ear’ of the heart, 
 which is opposite the liver, 
 and from which emerges speech. 
-It is this that is written: (Jer. 23:29) *Is not My word thus like fire? 
-*And if not for the wings of the lung blowing upon the heart, 
+It is this that is written: (Jer. 23:29) *Is not My word thus like fire?* 
+And if not for the wings of the lung blowing upon the heart, 
 it would burn up the whole body.
 
 
@@ -13047,9 +13047,9 @@ footnotes:
 
 The **fourth** type of music is with ‘**hymn**’¹ 
 – and this is the right arm. 
-It is this that is written: (Ps. 98:1) *A hymn: Sing to Y”Y! A new song! 
-For He has done wonders, His right hand has saved... 
-*And about that is stated: (Ps. 60:7) *... Save with Your right-hand!*
+It is this that is written: (Ps. 98:1) *A hymn: Sing to Y”Y! A new song!* 
+*For He has done wonders, His right hand has saved...* 
+And about that is stated: (Ps. 60:7) *... Save with Your right-hand!*
 
 footnotes:
 ¹ mizmor
@@ -13068,8 +13068,8 @@ footnotes:
 
 And it the right-hand of YQV”Q is in exile with the Shekhinah, 
 and It supports Her. 
-And the mystery of the word is: (Is. 53:1) *And the arm of Y”Y 
-– upon whom*¹ *has it been revealed?*
+And the mystery of the word is: (Is. 53:1) *And the arm of Y”Y* 
+*– upon whom*¹ *has it been revealed?*
 
 footnotes:
 ¹ miy
@@ -13087,9 +13087,9 @@ footnotes:
 
 
 And through It is the promise of redemption. 
-It is this that is written: (Is. 62:8) *Y”Y has sworn by His right-hand, 
-and by His arm of strength... 
-*And furthermore: (Ruth 3:13) *... as Y”Y lives, lie down until the morning.*
+It is this that is written: (Is. 62:8) *Y”Y has sworn by His right-hand,* 
+*and by His arm of strength...* 
+And furthermore: (Ruth 3:13) *... as Y”Y lives, lie down until the morning.*
 
 
 ###### Tikkunei Zohar 28a:19
@@ -13141,8 +13141,8 @@ footnotes:
 
 And of Moses, 
 who is the image of the Middle Pillar, 
-it is stated: (Is. 63:12) *He leads to the right of Moses, the arm of His glory*¹ *... 
-*And He ‘splits’ the waters of the Torah, 
+it is stated: (Is. 63:12) *He leads to the right of Moses, the arm of His glory*¹ *...* 
+And He ‘splits’ the waters of the Torah, 
 towards the seed of Abraham, who is the right-hand side, 
 to be for him... *an eternal Name*¹ *...*
 
@@ -13221,8 +13221,8 @@ footnotes:
 
 
 And from there do thunderclaps¹ emerge. 
-It is this that is written: (Job 26:14) *... and the thunder*¹ *of His mighty deeds*¹ *, 
-*–*who can understand?*
+It is this that is written: (Job 26:14) *... and the thunder*¹ *of His mighty deeds*¹ *,* 
+– *who can understand?*
 
 footnotes:
 ¹ re-’amin
@@ -13246,13 +13246,13 @@ footnotes:
 
 
 And from there: 
-(Is. 24:19) *Utterly broken*¹ *will be the land... 
-*– with the ram’s horn sound *te-ru’ah* – 
+(Is. 24:19) *Utterly broken*¹ *will be the land...* 
+– with the ram’s horn sound *te-ru’ah* – 
 from the side that inclines towards Ḥesed, 
-... *trembling, trembling will be the land... 
-*– with the ram’s horn sound *te-qi’ah*¹ – 
-*crumbled, crumbled will be the land*,*
-*– with the ram’s horn sound *she-varim*¹.
+... *trembling, trembling will be the land...* 
+– with the ram’s horn sound *te-qi’ah*¹ – 
+*crumbled, crumbled will be the land*, 
+– with the ram’s horn sound *she-varim*¹.
 
 footnotes:
 ¹ ro’ah hitro’a’ah
@@ -13297,9 +13297,9 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/28b:6](https://torahapp.org/share/book/Tikkunei%20Zohar/r/28b:6)
 
 
-**שתיתאה 
-הללויה הללוהו****
-**ודא ה"ו. 
+**שתיתאה** 
+**הללויה הללוהו** 
+ודא ה"ו. 
 עליה אתמר ליל שמורי' הוא ליי' 
 ודא איהו עמודא דאמצעיתא.
 
@@ -13329,11 +13329,11 @@ footnotes:
 אראנו נפלאות.
 
 
-And the mystery of the word: (Jer. 31:6) *... Let be heard! Praise! 
-And say: Save O Y”Y, Your people, the remnant of Israel! 
-*To fulfil the scriptural verse: 
-(Mic. 7:15) *Like the days of your exodus from the land of Egypt, 
-I shall show him wonders*.
+And the mystery of the word: (Jer. 31:6) *... Let be heard! Praise!* 
+*And say: Save O Y”Y, Your people, the remnant of Israel!* 
+To fulfil the scriptural verse: 
+(Mic. 7:15) *Like the days of your exodus from the land of Egypt,* 
+*I shall show him wonders*.
 
 
 ###### Tikkunei Zohar 28b:8
@@ -13358,8 +13358,8 @@ And the mystery of the word MoSHeH¹ is an acronym of:
 ***H**u*¹ *that which will be*. 
 And regarding it MoSHeH¹ is an acronym of: 
  (Ps. 33:14) ***M**im-khon*¹ 
-***Sh**ivto*¹ *
-**H**ishgia*ḥ¹ 
+***Sh**ivto*¹ 
+***H**ishgia*ḥ¹ 
 – for he is the image of the Middle Pillar.
 
 footnotes:
@@ -13449,8 +13449,8 @@ footnotes:
 
 Because the mixed multitude separated between ‘six’ and ‘seven’, 
 at the Giving of the Torah, 
-as it says: (Ex. 32:1) *And the People saw that Moses delayed*¹ *... 
-*And they the sages established² that *vo-shesh* means ‘in six’¹ 
+as it says: (Ex. 32:1) *And the People saw that Moses delayed*¹ *...* 
+And they the sages established² that *vo-shesh* means ‘in six’¹ 
 – in these six hours they made the golden calf, 
 and they separated between Vav³⁴ and Qei³⁴, 
 which are between six to seven. 
@@ -13480,8 +13480,8 @@ footnotes:
 
 For because of them, She Shekhinah was 
 as ‘a broken unleavened-bread’, 
-(Deut. 16:3) *... the bread of poverty... 
-*Poverty, specifically!
+(Deut. 16:3) *... the bread of poverty...* 
+Poverty, specifically!
 
 
 ###### Tikkunei Zohar 28b:13
@@ -13573,12 +13573,12 @@ And we talk about the bitter herb¹,
 because of the Vav² that became separated from the Hei². 
 And this caused for them: (Ex. 1:14) *And they embittered*¹ *their lives*. 
 He became *maror*¹ and She became *marah*¹. 
-It is this that is written: (Ruth 1:20) *... call me bitter*¹ *,* *
-because ShaDaY has embittered*¹ *me greatly*. 
-(Ex. 1:14) *... with harsh*¹ *servitude... 
-*– with ‘question’¹, 
-... *with mortar*¹ *... 
-*– with ‘*a fortiori* argument’¹, 
+It is this that is written: (Ruth 1:20) *... call me bitter*¹ *,* 
+*because ShaDaY has embittered*¹ *me greatly*. 
+(Ex. 1:14) *... with harsh*¹ *servitude...* 
+– with ‘question’¹, 
+... *with mortar*¹ *...* 
+– with ‘*a fortiori* argument’¹, 
 when they are among the nations of the world.
 
 footnotes:
@@ -13629,8 +13629,8 @@ footnotes:
 
 Because of this, Moses was lowered from his level. 
 It is this that is written: 
-(Ex. 32:7) *... Go! Descend! For your people have corrupted... 
-Your people* and not “My people.”
+(Ex. 32:7) *... Go! Descend! For your people have corrupted...* 
+*Your people* and not “My people.”
 
 
 ###### Tikkunei Zohar 28b:19
@@ -13685,10 +13685,10 @@ it would have been enough.’
 The **seventh** type of music is with ‘**conducting**’¹, 
 which is The Eternal¹ of Israel. 
 And about it is stated: 
-(1 Sam. 15:29) *And also, the Eternal of Israel does not tell falsehood... 
-*And about it is stated: (Ps. 22:1) *To the conductor*¹ *on ayelet ha-sha*ḥ*ar*... 
-(Ps. 12:1) *To the conductor: Upon the eighth*¹ *... 
-*What is *the eighth*? Hod. 
+(1 Sam. 15:29) *And also, the Eternal of Israel does not tell falsehood...* 
+And about it is stated: (Ps. 22:1) *To the conductor*¹ *on ayelet ha-sha*ḥ*ar*... 
+(Ps. 12:1) *To the conductor: Upon the eighth*¹ *...* 
+What is *the eighth*? Hod. 
 And it is Netzaḥ which is upon it.
 
 footnotes:
@@ -13712,10 +13712,10 @@ footnotes:
 
 
 The **eighth** type of music is with ‘**thanksgiving**’¹. 
-And David praised with it: (Ps. 136:1) *Give thanks*¹ *to Y”Y... 
-*And this is most certainly Hod. 
-*To the conductor:*¹ – *Give thanks*¹ *
-*– with those they allude to Netzaḥ and Hod, 
+And David praised with it: (Ps. 136:1) *Give thanks*¹ *to Y”Y...* 
+And this is most certainly Hod. 
+*To the conductor:*¹ – *Give thanks*¹ 
+– with those they allude to Netzaḥ and Hod, 
 and they are ‘miracles’.
 
 footnotes:
@@ -13737,8 +13737,8 @@ footnotes:
 
 
 And with it Hod Moses praised *‘then*’¹². 
-It is this that is written (Ex. 15:1) *Then*¹ *did Moses sing... 
-*Because it is Hod that He gave to Moses. 
+It is this that is written (Ex. 15:1) *Then*¹ *did Moses sing...* 
+Because it is Hod that He gave to Moses. 
 (Is. 58:9) ‘*‘Az’*¹ *you shall call, and Ha-Shem shall answer...*
 
 footnotes:
@@ -13812,12 +13812,12 @@ after twenty-four days of Kislev, which are the 24 letters of:
 חנ"ו כ"ה.
 
 
-And immediately when (Gen. 8:11) *... it had torn-off an olive leaf in its mouth... 
-*Kh-H¹² resides upon Israel on the 25th of Kislev, 
+And immediately when (Gen. 8:11) *... it had torn-off an olive leaf in its mouth...* 
+Kh-H¹² resides upon Israel on the 25th of Kislev, 
 and these are ‘the 25 letters of unity’, 
 which are (Deut. 6:4) *Hear O Israel... etc*. 
-And this is Ḥ*anukah 
-*– composed of ḥ*anu*³ and *kh-h*³².
+And this is Ḥ*anukah* 
+– composed of ḥ*anu*³ and *kh-h*³².
 
 footnotes:
 ¹ כה
@@ -13838,8 +13838,8 @@ footnotes:
 
 
 But of Netzaḥ it is stated: 
-(Gen. 8:4) *And the ark rested in the seventh month... 
-*because Netzaḥ alludes to Noah, the righteous¹.
+(Gen. 8:4) *And the ark rested in the seventh month...* 
+because Netzaḥ alludes to Noah, the righteous¹.
 
 footnotes:
 ¹ tzadiq
@@ -13861,12 +13861,12 @@ footnotes:
 דאיהו ברית)
 
 
-And through it¹: (Gen. 7:19) *And the waters greatly prevailed... 
-*When Israel does not observe the covenant of circumcision, 
+And through it¹: (Gen. 7:19) *And the waters greatly prevailed...* 
+When Israel does not observe the covenant of circumcision, 
 the nations of the world prevail, [who are ‘the raging waters’ ], 
 but when they observe it, it is stated of them: 
-(Gen. 8:5) *... and the waters were continually decreasing, 
-until the tenth month...*– this is the Yod of circumcision, 
+(Gen. 8:5) *... and the waters were continually decreasing,* 
+*until the tenth month...* – this is the Yod of circumcision, 
 which is Malkhut, tenth of the ten *sephirot*. 
 [and this is: (Gen. 9:13) *My bow I have placed in the cloud*... 
 which is ‘covenant’² ]
@@ -13895,8 +13895,8 @@ And of Ya’AQoV¹
 it is stated of him: (Gen. 32:32) *... and he was limping on his thigh*. 
 For the letter Yod² had flown away from him, 
 and he remained’AQEV¹. 
-And the mystery of the matter: (Gen. 3:15) *... he will bruise your head, 
-and you will bruise his heel*.
+And the mystery of the matter: (Gen. 3:15) *... he will bruise your head,* 
+*and you will bruise his heel*.
 
 footnotes:
 ¹ Jacob
@@ -13920,8 +13920,8 @@ footnotes:
 
 
 When the tabernacle is completed with its ‘thigh’¹, 
-it is stated of Jacob: (Gen. 33:18) *And Jacob arrived complete... 
-*And Jacob, specifically, is the image of the Middle Pillar, 
+it is stated of Jacob: (Gen. 33:18) *And Jacob arrived complete...* 
+And Jacob, specifically, is the image of the Middle Pillar, 
 from the outside aspect. 
 And behold Moses was there, but he was from the inside aspect 
 – this one of the body, this one of the soul. 
@@ -13946,9 +13946,9 @@ footnotes:
 
 And when will the Middle Pillar be complete? 
 When it becomes joined with the Shekhinah. 
-It is this that is written: (Gen. 33:17) *And Jacob travelled to Sukkot, 
-and he built for himself a house... 
-*It is this that is written: (Gen. 2:22) *... and Y”Y ELQYM built the rib...*
+It is this that is written: (Gen. 33:17) *And Jacob travelled to Sukkot,* 
+*and he built for himself a house...* 
+It is this that is written: (Gen. 2:22) *... and Y”Y ELQYM built the rib...*
 
 
 ###### Tikkunei Zohar 29a:9
@@ -13963,8 +13963,8 @@ and he built for himself a house...
 
 
 At that time, when He is joined with Her, 
-(Gen. 33:18) *And Jacob arrived complete... 
-*At that time: the tabernacle¹ will be complete, 
+(Gen. 33:18) *And Jacob arrived complete...* 
+At that time: the tabernacle¹ will be complete, 
 composed of K-U²³ H-S²³: Y-A-Q-D-V-N-Q-Y.
 
 footnotes:
@@ -13990,8 +13990,8 @@ footnotes:
 **Arose** Rabbi El’azar and said: 
 ‘Father! Father! 
 Why is it stated of the first day of the Festival of Tabernacles¹: 
-(Lev. 23:40) *And you shall take for yourselves, on the first day, 
-the fruit of a stately tree... ?*’
+(Lev. 23:40) *And you shall take for yourselves, on the first day,* 
+*the fruit of a stately tree... ?*’
 
 footnotes:
 ¹ Sukkot
@@ -14057,8 +14057,8 @@ footnotes:
 ובגין דא אתרוג דא שכינתא.
 
 
-*And you shall take for yourselves, on the first day, 
-the fruit of a stately tree...*– this is the citron¹, 
+*And you shall take for yourselves, on the first day,* 
+*the fruit of a stately tree...* – this is the citron¹, 
 which is the Shekhinah, the heart,² 
 which is the primary of all the limbs of the body, 
 which are three strands of myrtle¹, 
@@ -14093,8 +14093,8 @@ And thus did the sages of the *Mishnah* establish:¹
 ‘If its peduncle [Var. its nipple ] was removed, 
 and if scarring had risen over most of it, it is unfit’, 
 – because it the *etrog* is like the Shekhinah, 
-of which it is stated: (Song. 4:7) *All of you is beautiful, my beloved, 
-and there is no defect in ‘her’ you*.
+of which it is stated: (Song. 4:7) *All of you is beautiful, my beloved,* 
+*and there is no defect in ‘her’ you*.
 
 footnotes:
 ¹ See Mishnah Sukkah 3:6 and BT Sukkah 35b
@@ -14151,9 +14151,9 @@ footnotes:
 
 
 And the mystery of the *lulav* is: 
-(Ps. 92:13) *The righteous shall flourish like a palm... 
-*And this is: (1 Chron. 29:11) *... for everything*¹² *in the heavens and earth... 
-*And Onqelos translated this as: ‘grasping heaven and earth.’
+(Ps. 92:13) *The righteous shall flourish like a palm...* 
+And this is: (1 Chron. 29:11) *... for everything*¹² *in the heavens and earth...* 
+And Onqelos translated this as: ‘grasping heaven and earth.’
 
 footnotes:
 ¹ khol
@@ -14244,11 +14244,11 @@ and they correspond to the two lips.
 
 And when they are all one bunch, 
 with the *lulav*, which is the spine, 
-what is written? (Song. 7:9) *I said: ‘I shall ascend’*¹ *the palm...*acronym of: 
-**A**leph² is the*Etrog*¹, 
+what is written? (Song. 7:9) *I said: ‘I shall ascend’*¹ *the palm...* acronym of: 
+**A**leph² is the *Etrog*¹, 
 **’A**yin² is the *’Aravah*¹, 
 **L**amed² is the *Lulav*¹, 
-**H**ei² is the*Hadass*¹. 
+**H**ei² is the *Hadass*¹. 
 All are made [to correspond to] the four ‘species’ of the chariot. 
 The One who rides upon them is YQV”Q.
 
@@ -14304,7 +14304,7 @@ footnotes:
 And the mystery of the matter: 
 (Jer. 31:21) *... a female*¹ *shall encompass a man*¹. 
 *Neqevah*¹ is Nun² from *GaN*¹, 
-*Gaver*¹ is Gimmel² from*GaN*. 
+*Gaver*¹ is Gimmel² from *GaN*. 
 GaN³ comprises the fifty-three portions of the Written Torah. 
 And together with, the 7 days of *Sukkot*, behold they are sixty, 
 corresponding to ‘the sixty’ tractates of the Talmud.
@@ -14337,8 +14337,8 @@ The ‘Eighth Day of Assembly’,
 is a festival unto itself,¹ 
 in it is the well-spring of the Torah, 
 which irrigates the Tree which is planted in the garden, 
-and its roots and its branches are like (Is. 40:22) *... the circle*² *of the Earth... 
-*in which all the festivals² **become celebrated.
+and its roots and its branches are like (Is. 40:22) *... the circle*² *of the Earth...* 
+in which all the festivals² become celebrated.
 
 footnotes:
 ¹ BT Sukkah 47a
@@ -14367,8 +14367,8 @@ And this is the level of the Righteous-One²,
 the ḥ*aiy*¹ of the worlds. 
 From there, comes joy – and through it is redemption! 
 It is this that is written: (Jer. 23:5) *... the righteous plant*¹ *...* 
-(Zech. 6:12) *... and from beneath him it will sprout*¹ *... 
-*Beneath him, specifically – that which is ‘the tenth’ of everything².
+(Zech. 6:12) *... and from beneath him it will sprout*¹ *...* 
+Beneath him, specifically – that which is ‘the tenth’ of everything².
 
 footnotes:
 ¹ rinah
@@ -14394,7 +14394,7 @@ footnotes:
 And ‘the Righteous-One’¹ takes from the left, 
 and ‘the Middle Pillar’¹ from the right. 
 It is this that is written: 
-(Deut. 33:2) *... from His right-hand a fiery law* *for them*.
+(Deut. 33:2) *... from His right-hand a fiery law for them*.
 
 footnotes:
 ¹ Yesod
@@ -14486,7 +14486,7 @@ footnotes:
 ולכל דרין דהוו אבתריה.
 
 
-**Opened** ****Rabbi Shim’on a discourse and said: 
+**Opened** Rabbi Shim’on a discourse and said: 
 O higher-ones! 
 Prepare yourselves and make haste, 
 with weapons of war against the snake, 
@@ -14516,8 +14516,8 @@ which nests in the great mountains,
 will be given the daughter of the King’ 
 – which is prayer – 
 for he sits upon a tower, 
-of which it is stated: (Prov. 18:10) *A tower of strength is the Name of Y”Y, 
-the righteous shall run into it and be strengthened*.
+of which it is stated: (Prov. 18:10) *A tower of strength is the Name of Y”Y,* 
+*the righteous shall run into it and be strengthened*.
 
 
 ###### Tikkunei Zohar 29b:11
@@ -14635,7 +14635,7 @@ and because of this, it the snake did not notice them the arrows.
 Until the Faithful Shepherd arrived, 
 and took one arrow and shot towards it, 
 again and again, with his prayer, 
-(Prov. 7:23) *until an arrow splits his liver*– of the snake.
+(Prov. 7:23) *until an arrow splits his liver* – of the snake.
 
 
 ###### Tikkunei Zohar 29b:17
@@ -14810,10 +14810,10 @@ footnotes:
 
 
 whom she protects, 
-it is stated of him: (Ps. 91:5) *You shall not fear the terror of the night, 
-nor the arrow that flies by day*, 
-(Ps. 91:4) *With his limb*¹ *He will cover you... 
-*– this is ‘the limb’¹ of ‘the living’¹, 
+it is stated of him: (Ps. 91:5) *You shall not fear the terror of the night,* 
+*nor the arrow that flies by day*, 
+(Ps. 91:4) *With his limb*¹ *He will cover you...* 
+– this is ‘the limb’¹ of ‘the living’¹, 
 – the Righteous-One².
 
 footnotes:
@@ -14838,10 +14838,10 @@ footnotes:
 ובגין דא ותחת כנפיו תחסה
 
 
-(Ps. 91:4) *... and beneath His wings you will take shelter... 
-*these are Hei-Hei¹, 
-for the letter Zayin¹ is a Vav¹ which is *his limb... 
-*comprised of Yod-Vav¹, 
+(Ps. 91:4) *... and beneath His wings you will take shelter...* 
+these are Hei-Hei¹, 
+for the letter Zayin¹ is a Vav¹ which is *his limb...* 
+comprised of Yod-Vav¹, 
 its body is ו¹, 
 its head is י¹, 
 its wings are ה־ה¹, 
@@ -14926,9 +14926,9 @@ footnotes:
 
 
 (Gen. 1:1) *Be-REiYShYT*¹ 
-Upon it is stated: (Ex. 23:19) *The first*¹ *of the first-fruits of your land, 
-you shall bring to the house of Y”Y ELoQeYKha, 
-you shall not cook a kid in its mother’s milk*.
+Upon it is stated: (Ex. 23:19) *The first*¹ *of the first-fruits of your land,* 
+*you shall bring to the house of Y”Y ELoQeYKha,* 
+*you shall not cook a kid in its mother’s milk*.
 
 footnotes:
 ¹ In-the-beginning
@@ -14951,8 +14951,8 @@ footnotes:
 
 Come and see: 
 It is stated about Higher Ḥokhmah¹: 
-(Ex. 13:2) *Sanctify to Me every firstborn... 
-*For all ‘first-fruits’¹ are called for its sake: 
+(Ex. 13:2) *Sanctify to Me every firstborn...* 
+For all ‘first-fruits’¹ are called for its sake: 
 and from there the Shekhinah is called ‘first born’¹. 
 It is Ḥokhmah, specifically, upon which it is stated: 
 (Ez. 44:30) *... the ‘first’ of all, the first fruits of everything*...
@@ -14981,12 +14981,12 @@ footnotes:
 
 And Her first born son is ‘the first’ of everything, 
 – this is Vav¹, the Middle Pillar. 
-(Ex. 23:19) *The first of the fruits of your land... 
-*– the two pillars of truth². 
+(Ex. 23:19) *The first of the fruits of your land...* 
+– the two pillars of truth². 
 What is “your land”? 
 It is the Lower Shekhinah². 
-And they are... *all, the first fruits of everything* (Ez. 44:30) *... 
-*– from the aspect of the Righteous-One, 
+And they are... *all, the first fruits of everything* (Ez. 44:30) *...* 
+– from the aspect of the Righteous-One, 
 Who is ‘all’³.
 
 footnotes:
@@ -15009,8 +15009,8 @@ footnotes:
 
 And the Shekhinah is the earth, 
 in which trees grow and flourish, 
-about which it is stated: (Jer. 23:5) *... a righteous sprout... 
-*which is: (Gen. 1:11) *a fruit tree*.
+about which it is stated: (Jer. 23:5) *... a righteous sprout...* 
+which is: (Gen. 1:11) *a fruit tree*.
 
 
 ###### Tikkunei Zohar 30a:10
@@ -15051,8 +15051,8 @@ the trees and the herbs and the grasses?
 *the first of everything, the first born of all*. 
 And from where does the well-spring of water emerge? 
 From ‘the house of Y”Y’. 
-It is this that is written: (Joel 4:18) *... and a well-spring shall go forth, 
-from the House of Y”Y...*
+It is this that is written: (Joel 4:18) *... and a well-spring shall go forth,* 
+*from the House of Y”Y...*
 
 
 ###### Tikkunei Zohar 30a:12
@@ -15070,14 +15070,14 @@ from the House of Y”Y...*
 מאי האי לגבי האי.
 
 
-And because of this: (Ex. 23:19) *The ‘first’*¹ *of the fruits of your land, 
-you shall bring to the house of Y”Y ELoQeYKha*. 
+And because of this: (Ex. 23:19) *The ‘first’*¹ *of the fruits of your land,* 
+*you shall bring to the house of Y”Y ELoQeYKha*. 
 And similarly, with ‘the first’ of goats and sheep. 
-It is this that is written: (Deut. 18:4) *... and the first of the fleece of your flock, 
-you shall give to Him*. 
+It is this that is written: (Deut. 18:4) *... and the first of the fleece of your flock,* 
+*you shall give to Him*. 
 And next to:... *the first of the first fruits of your land... etc.*, 
-it is written (Ex. 23:19) *... do not cook a kid in its mother’s milk... 
-*What is one to do with the other?
+it is written (Ex. 23:19) *... do not cook a kid in its mother’s milk...* 
+What is one to do with the other?
 
 footnotes:
 ¹ reishyt
@@ -15096,7 +15096,7 @@ footnotes:
 דלא יתון למיכל בשר בחלב
 
 
-**Arose** ****Rabbi Shim’on****upon his feet. 
+**Arose** Rabbi Shim’on upon his feet. 
 He opened with a loud voice and said: 
 ‘Elijah! Elijah! 
 Descend here with permission of your Master, 
@@ -15152,7 +15152,7 @@ footnotes:
 Said Rabbi Shim’on: ‘Elijah, Elijah! 
 And yet the ox is from the side of purity, 
 and the donkey is from the side of defilement. 
-This is a**‘forbidden-mixture’ of good and evil! 
+This is a ‘forbidden-mixture’ of good and evil! 
 But milk is from the side of purity, 
 and meat is also from the side of purity.’
 
@@ -15177,8 +15177,8 @@ and meat is also from the side of purity.’
 He said to him: ‘Most certainly, that is how it is. 
 But this mystery is made known through this verse: 
 (Gen. 1:24) *... Let the earth bring forth the ‘living soul’*¹ *,* 
-of *each creature to its species... 
-*For even though they are of the side of purity, 
+of *each creature to its species...* 
+For even though they are of the side of purity, 
 they are all male and female, 
 and they are pairs, 
 and one who takes from that which is not of his species type 
@@ -15205,8 +15205,8 @@ footnotes:
 Said the holy lamp: 
 ‘Now surely the matter is in its place, 
 and this is the clarification of the matter. 
-And this is: (Ex. 22:28) *Your ‘fullness’ and your ‘tear’* *offerings do not delay...* *
-*And it is said:¹ 
+And this is: (Ex. 22:28) *Your ‘fullness’ and your ‘tear’ offerings do not delay...* 
+And it is said:¹ 
 ‘Lest another precede him through mercy or prayer.’
 
 footnotes:
@@ -15253,9 +15253,9 @@ And it is ‘measure for measure’.
 
 
 And therefore: 
-(Ex. 23:19) *The first of the fruits of your land, 
-you shall bring to the house of Y”Y ELoQeYKha... 
-*is followed by*... you shall not cook a kid in its mother’s milk*, 
+(Ex. 23:19) *The first of the fruits of your land,* 
+*you shall bring to the house of Y”Y ELoQeYKha...* 
+is followed by*... you shall not cook a kid in its mother’s milk*, 
 because that resulting child is a mixture, 
 which emerges in a state of forbidden-mixing¹ 
 – from a woman that is not of his type. 
@@ -15352,12 +15352,12 @@ for she is the cure, and she is life.
 
 
 It is this that is written: 
-(Prov. 3:18) *It is a tree of life to those who take hold of it... 
-*And his wife is in its the Torah’s image. 
-It is this that is written: (Ecc. 9:9) *See life with the woman you love... 
-*The Torah – it is ‘good’¹. 
-It is this that is written: (Prov. 4:2) *For a good*¹ *lesson have I given you... 
-*His wife is in its image. 
+(Prov. 3:18) *It is a tree of life to those who take hold of it...* 
+And his wife is in its the Torah’s image. 
+It is this that is written: (Ecc. 9:9) *See life with the woman you love...* 
+The Torah – it is ‘good’¹. 
+It is this that is written: (Prov. 4:2) *For a good*¹ *lesson have I given you...* 
+His wife is in its image. 
 It is this that is written: 
 (Prov. 18:22) *He who has found a wife has found good*¹ *...*
 
@@ -15411,8 +15411,8 @@ footnotes:
 
 
 (Gen. 1:1) **In the beginning**¹ – this is Israel, 
-as is written: (Jer. 2:3) *Holy is Israel to Y”Y, 
-the ‘reishyt’*¹ *of His produce...* 
+as is written: (Jer. 2:3) *Holy is Israel to Y”Y,* 
+*the ‘reishyt’*¹ *of His produce...* 
 – ‘first’ without any other admixture. 
 And because he is holy, 
 he has no grafting of any other type.
@@ -15445,12 +15445,12 @@ the fruit the drop requires preservation for his true female partner,
 which is the letter Hei¹. 
 And because of this, the ‘first’ *tevu-at*² and the letter ה¹, 
 it Israel has no defect. 
-It is this that is written: (Gen. 25:27) *And Jacob was a perfect*² *man... 
-*– meaning he had no refuse. 
+It is this that is written: (Gen. 25:27) *And Jacob was a perfect*² *man...* 
+– meaning he had no refuse. 
 [It is required to be preserved for:] 
 This ‘fruit’ is fit for a King, 
-and therefore: (Jer. 2:3) *... all who eat of it will be rendered guilty, 
-evil shall come upon them, says Y”Y*.
+and therefore: (Jer. 2:3) *... all who eat of it will be rendered guilty,* 
+*evil shall come upon them, says Y”Y*.
 
 footnotes:
 ¹ ה
@@ -15484,16 +15484,16 @@ For this is the Tree of Life,
 Whose fruit is the ‘elixir of life’, 
 his coupling partner, 
 preserved for him in this world, and in the world to come. 
-About her it is stated: (Gen. 3:22) *... and he shall also take from the tree of life, 
-and shall eat and live forever*. 
+About her it is stated: (Gen. 3:22) *... and he shall also take from the tree of life,* 
+*and shall eat and live forever*. 
 The word “also” comes to include his coupling partner, 
 his elixir of life 
 – which is preserved for him in this world, 
 and in the world to come. 
 And any other one who wishes to take his partner, 
 Like Uriah who preceded David, 
-it is stated of him: (Jer. 2:3) *... all who eat of it will be rendered guilty, 
-evil shall come upon them, says Y”Y*.
+it is stated of him: (Jer. 2:3) *... all who eat of it will be rendered guilty,* 
+*evil shall come upon them, says Y”Y*.
 
 
 ###### Tikkunei Zohar 30b:11
@@ -15622,9 +15622,9 @@ saved them their descendants from their burning and killing.
 
 
 And of Jacob, because there was no ‘refuse’ in him, 
-it is said of his seed in exile: (Deut. 33:28) *And Israel shall dwell securely alone, 
-the abode* *of Jacob... 
-*It is stated here: *securely alone*¹ *...* 
+it is said of his seed in exile: (Deut. 33:28) *And Israel shall dwell securely alone,* 
+*the abode of Jacob...* 
+It is stated here: *securely alone*¹ *...* 
 and it is stated there, of the redemption from exile: 
 (Deut. 32:12) *Y”Y alone*¹ *will lead him, and there is no foreign god with Him*.
 
@@ -15654,8 +15654,8 @@ of the mixture of conversions,
 and thus: 
 ‘there is no receiving of proselytes in the messianic age’.¹ 
 For upon the seed of Jacob it is stated: 
-(Ps. 80:9) *You brought out a vine from Egypt... 
-*Just as the vine does not accept grafting from any other species, 
+(Ps. 80:9) *You brought out a vine from Egypt...* 
+Just as the vine does not accept grafting from any other species, 
 so have his seed been guarding the sign of the covenant, 
 and they do not accept grafting from any other species.
 
@@ -15743,15 +15743,15 @@ footnotes:
 תרימו תרומה (ליי')
 
 
-***Be-REiShYT***¹ – this is ḥ*allah*, *
-*it is this that is written: (Num. 15:20) *Of the ‘first’*¹ *of your dough, 
-‘a loaf’*¹ *you will offer as an offering... 
-*For behold they the sages have established:² 
+***Be-REiShYT***¹ – this is ḥ*allah*, 
+it is this that is written: (Num. 15:20) *Of the ‘first’*¹ *of your dough,* 
+*‘a loaf’*¹ *you will offer as an offering...* 
+For behold they the sages have established:² 
 ‘Adam was the ḥ*allah*¹ of the world’. 
 And from where do we derive that ḥ*allah* is ‘*reishyt*’¹ ? 
 For scripture proves it – it is this that is written: 
-... *the ‘first’*¹ *of your dough, ‘a loaf’*¹ *... 
-you shall offer as an offering to Y”Y*.
+... *the ‘first’*¹ *of your dough, ‘a loaf’*¹ *...* 
+*you shall offer as an offering to Y”Y*.
 
 footnotes:
 ¹ In-the-beginning
@@ -15778,9 +15778,9 @@ footnotes:
 
 What is ‘ḥ*allah*’? 
 But there are seven species: 
-(Deut. 8:8) *wheat, and barley, and the vine, 
-and the fig, and the pomegranate, a land of olive oil, 
-and honey* – which is date honey.
+(Deut. 8:8) *wheat, and barley, and the vine,* 
+*and the fig, and the pomegranate, a land of olive oil,* 
+*and honey* – which is date honey.
 
 
 ###### Tikkunei Zohar 31a:6
@@ -15896,8 +15896,8 @@ footnotes:
 
 
 She extinguished [Var. extinguished] his candle, 
-of which it is stated: (Prov. 20:27) *The candle of Y”Y is the soul of man... 
-*therefore She is required to light it on Sabbath eve,¹ 
+of which it is stated: (Prov. 20:27) *The candle of Y”Y is the soul of man...* 
+therefore She is required to light it on Sabbath eve,¹ 
 in arousal of the flames of ‘the fire of love’, 
 towards her husband. 
 And the mystery of the matter: 
@@ -15920,8 +15920,8 @@ footnotes:
 
 And the arousal of heat on Sabbath eve, from his wife, 
 needs to be with love and fear, 
-and this is: (Lev. 12:2) *... a woman, when she shall conceive, 
-and give birth to a son...*
+and this is: (Lev. 12:2) *... a woman, when she shall conceive,* 
+*and give birth to a son...*
 
 
 ###### Tikkunei Zohar 31a:12
@@ -16003,7 +16003,7 @@ footnotes:
 
 ***(***Gen. 1:1***) Be-REiShYT***¹: 
 Upon that it is stated: based upon Deut. 18:4 
-*The reishyt*¹ *of the tithing*¹ *of your grain...*[Var. *your produce*] 
+*The reishyt*¹ *of the tithing*¹ *of your grain...* [Var. *your produce*] 
 And this is the *sephirah* of Malkhut, which is *ma’aser*¹, 
 and it is ‘the tenth’ of the ten *sephirot*, 
 and because of Her there is tithing.
@@ -16201,7 +16201,7 @@ footnotes:
 And through Her¹, all the *sephirot* are made into ‘tens’. 
 The three Patriarchs are three ‘tens’, 
 the ‘two prophets of truth’ Moses and Aaron are: 
-(Num. 28:21) *A tenth*²,*a tenth...*
+(Num. 28:21) *A tenth*², *a tenth...*
 
 footnotes:
 ¹ Malkhut
@@ -16237,7 +16237,7 @@ and afterwards the 18th Tiqun.]
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/31b:5](https://torahapp.org/share/book/Tikkunei%20Zohar/r/31b:5)
 
 
-**בראשית**(ברא אלקים) 
+**בראשית** (ברא אלקים) 
 בר"א שי"ת. 
 אינון שית דרגין דנבואה 
 דאתמ' בהון שוקיו עמודי שש.
@@ -16363,7 +16363,7 @@ footnotes:
 Image¹ is that which has been stated: 
 ... *and by the hand of the prophets I shall be imagined*¹. (Hos. 12:11) 
 And upon that it is stated: 
-(Num. 12:8) *... and the depiction* *of Y”Y he will behold*.
+(Num. 12:8) *... and the depiction of Y”Y he will behold*.
 
 footnotes:
 ¹ dimyon
@@ -16422,8 +16422,8 @@ footnotes:
 
 
 With eyes shut, it is called ‘appearance in a dream’. 
-And the mystery of the matter: (Song. 5:2) *I am asleep, but my heart is awake... 
-*And with eyes open it is ‘a waking appearance’.
+And the mystery of the matter: (Song. 5:2) *I am asleep, but my heart is awake...* 
+And with eyes open it is ‘a waking appearance’.
 
 
 ###### Tikkunei Zohar 31b:13
@@ -16459,9 +16459,9 @@ is appointed over these two keys.
 From the aspect of the Middle Pillar¹, 
 the Shekhinah is ‘a waking appearance’. 
 And Moses is of this aspect, 
-since it is written of him: (Num. 12:8) *... mouth to mouth I shall speak with him, 
-and with appearance and not with riddles, 
-and the depiction of Y”Y will he behold*.
+since it is written of him: (Num. 12:8) *... mouth to mouth I shall speak with him,* 
+*and with appearance and not with riddles,* 
+*and the depiction of Y”Y will he behold*.
 
 footnotes:
 ¹ Tipheret
@@ -16565,7 +16565,7 @@ footnotes:
 אלא בשכינתא.
 
 
-(Jer. 9:22–3) *And let not the boaster boast*... *of perceiving*it, 
+(Jer. 9:22–3) *And let not the boaster boast*... *of perceiving* it, 
 but all is seen through His Shekhinah. 
 For no prophet or seer can comprehend it, 
 except through the Shekhinah.
@@ -16629,7 +16629,7 @@ For you are among the prophets, like the sun,¹
 from which the moon and the planets shine. 
 And they have no light from ‘the other side’. 
 And when you were gathered from the world, 
-it is stated of them: (Job 3:9) *May the stars of its twilight* *be darkened...*
+it is stated of them: (Job 3:9) *May the stars of its twilight be darkened...*
 
 footnotes:
 ¹ BT Baba Batra 75a
@@ -16661,8 +16661,8 @@ Arise! Shine lights! [Var. your light!]
 And not only that: 
 but at the time you were gathered from the world, 
 ‘the house of prophecy’ – of which it is stated: 
-(Num. 12:7) *Not so my servant Moses, in all My ‘house’ he is faithful 
-*– it is shut.
+(Num. 12:7) *Not so my servant Moses, in all My ‘house’ he is faithful* 
+– it is shut.
 
 
 ###### Tikkunei Zohar 31b:25
@@ -16783,9 +16783,9 @@ but other prophets would not enter to see the King,
 except at specified hours and certain days, 
 as we find with Aaron, who was higher than all the others, 
 that it is stated of him: 
-(Lev. 16:2) *... and he shall not come at*just *any time to the sacred... 
-*but rather: (Lev. 16:3) *In ‘this’*¹² *shall Aaron come to the sacred... 
-*How much more so, others! 
+(Lev. 16:2) *... and he shall not come at* just *any time to the sacred...* 
+but rather: (Lev. 16:3) *In ‘this’*¹² *shall Aaron come to the sacred...* 
+How much more so, others! 
 And yet you, at any hour and on any day that you wished, 
 would enter to see the King.
 
@@ -16983,8 +16983,8 @@ for no prophets can enter there except by permission.
 Arise faithful shepherd! Arise open the chamber! 
 For many masters of prophecy are knocking, 
 on the gates of the chamber and saying: 
-“*ADNY open my lips...” 
-*And She is shut for them. 
+“*ADNY open my lips...”* 
+And She is shut for them. 
 Until you arrive there, She is not opened.
 
 
@@ -17023,8 +17023,8 @@ Who is My ‘house’, the house of Yod¹
 [Var. BaYiT² is BaT² and Yod¹ ], 
 – My chamber.’ 
 And this is: (Jer. 9:22–23) *Let not the boaster boast*, 
-... *of understanding, knowing me... 
-except through ‘this’*² *...*
+... *of understanding, knowing me...* 
+*except through ‘this’*² *...*
 
 footnotes:
 ¹ י
@@ -17064,8 +17064,8 @@ and he says: *ADNY! Open my lips...*
 עלייהו אתמר פתחו לי שערי צדק.
 
 
-The vowel sign *qametz*¹, and the vowel sign *pata*ḥ¹ *
-*– this one ‘closes’, and this one ‘opens’. 
+The vowel sign *qametz*¹, and the vowel sign *pata*ḥ¹ 
+– this one ‘closes’, and this one ‘opens’. 
 Two gates² [Var. lips] [Var. *shva*¹ ] – the *gates of righteousness*. 
 Upon them it is stated: (Ps. 118:19) *Open for me the gates of righteousness...*
 
@@ -17145,9 +17145,9 @@ footnotes:
 (שור"ק באת ו' קשורא דדכר ונוקבא).
 
 
-(Ps. 118:20) זֵה¹ *...*– this is צֵרי¹, 
+(Ps. 118:20) זֵה¹ *...* – this is צֵרי¹, 
 and they are ‘the two pillars of truth’ 
-... *the righteous shall enter therein*– this is the Righteous-One, 
+... *the righteous shall enter therein* – this is the Righteous-One, 
 which is ‘the sign of the covenant’ in both-of-them. 
 It is the ḥ*ireq*² beneath *tzeirei*², 
 and it is the *shureq*² – the binding¹ of both-of-them. 
@@ -17178,8 +17178,8 @@ footnotes:
 
 
 And because of this: 
-(Ps. 118:21) *I will give thanks to You, for You have answered me, 
-and You have been for me a salvation*, 
+(Ps. 118:21) *I will give thanks to You, for You have answered me,* 
+*and You have been for me a salvation*, 
 – this is uttered by the Shekhinah, 
 Who is from the aspect of the Righteous-One, 
 a *shureq*¹ in relation to Her Husband – His binding.
@@ -17224,10 +17224,10 @@ footnotes:
 ועלה אתמר ראשך עליך ככרמל.
 
 
-And because of this: (Ps. 118:22) *The stone which the builders rejected, 
-has become the head of the corner*. 
-All of them the angels say: (Ps. 118:23) *From Y”Y was ‘this’*¹ *, 
-it is wondrous in our eyes*. 
+And because of this: (Ps. 118:22) *The stone which the builders rejected,* 
+*has become the head of the corner*. 
+All of them the angels say: (Ps. 118:23) *From Y”Y was ‘this’*¹ *,* 
+*it is wondrous in our eyes*. 
 When She is the ‘head of the corner’, She is called ‘head’, 
 and about Her it is stated: (Song. 7:6) *Your head is upon you like the Carmel...*
 
@@ -17320,8 +17320,8 @@ to hear prayers.
 
 And many angels ascend with Her, 
 who are called ‘the face of Y”Y’, 
-of whom it is stated: (Ez. 1:10) *And the image of their faces, 
-the face of a human*¹ *etc*. 
+of whom it is stated: (Ez. 1:10) *And the image of their faces,* 
+*the face of a human*¹ *etc*. 
 – shining with many colours.
 
 footnotes:
@@ -17344,8 +17344,8 @@ footnotes:
 
 And many angels ascend with Her, 
 who are called ‘spirits’¹ and ‘fires’, 
-of whom it is stated: (Ps. 104:4) *He makes winds*¹ *His messengers, 
-His servants are a blazing fire*, 
+of whom it is stated: (Ps. 104:4) *He makes winds*¹ *His messengers,* 
+*His servants are a blazing fire*, 
 [Var. they are] which are appointed 
 over the scent and smoke of sacrifices, 
 and they are the ‘masters of the nose’.
@@ -17370,8 +17370,8 @@ footnotes:
 And many ‘masters of voices and speech’ of the mouth, 
 ascend with Her, 
 of whom it is stated: 
-(Ecc. 10:20) *... for the bird of the heavens shall carry the voice, 
-and those with wings shall tell a word*.
+(Ecc. 10:20) *... for the bird of the heavens shall carry the voice,* 
+*and those with wings shall tell a word*.
 
 
 ###### Tikkunei Zohar 32b:13
@@ -17389,8 +17389,8 @@ and those with wings shall tell a word*.
 And many ‘masters of the neck’ ascend with Her, 
 for it is there that are ‘windpipe and oesophagus’, 
 who are appointed over sacrifices and prayers [Var. of prayers], 
-of which it is stated: (Num. 28:2) *My offering, My bread for My ‘fires’*¹ *... 
-*and these are called ‘fires’¹.
+of which it is stated: (Num. 28:2) *My offering, My bread for My ‘fires’*¹ *...* 
+and these are called ‘fires’¹.
 
 footnotes:
 ¹ ishaiy
@@ -17434,8 +17434,8 @@ of whom it is stated: (Dan. 10:6) *And its body like tarshish*.
 
 
 And many ‘masters of the covenant’ ascend with Her, 
-of whom it is stated: (Ez. 1:28) *Like the appearance of the rainbow... 
-*– and they are the ‘masters of signs’.
+of whom it is stated: (Ez. 1:28) *Like the appearance of the rainbow...* 
+– and they are the ‘masters of signs’.
 
 
 ###### Tikkunei Zohar 32b:17
@@ -17552,8 +17552,8 @@ a hand signs – the Oral Torah, which is to the left.
 
 
 About the written Torah, which is to the right, it is stated: 
-(Ex. 14:8) *... and the Children of Israel came out with a high hand... 
-*– and this is the Middle Pillar, 
+(Ex. 14:8) *... and the Children of Israel came out with a high hand...* 
+– and this is the Middle Pillar, 
 which is the Torah that was given from the right-hand, 
 for Ḥokhmah is there.
 
@@ -17575,7 +17575,7 @@ The Oral Torah,
 – where the Lower Shekhinah is – 
 is called ‘mouth’ from the aspect of the Righteous-One. 
 Because thus does the word *peh*¹², 
-add up to the numeric-value of the word*milah*¹¹², 
+add up to the numeric-value of the word *milah*¹¹², 
 which is ‘every mouth’.
 
 footnotes:
@@ -17601,8 +17601,8 @@ footnotes:
 
 
 And because of this: 
-*And by the hand of every man he seals...* (Job 37:7) *
-*And She¹ is to the left, 
+*And by the hand of every man he seals...* (Job 37:7) 
+And She¹ is to the left, 
 for Higher Mother is there, 
 of whom it is stated: ‘sign us for life!’ 
 And the Righteous-One¹, because of Her, 
@@ -17764,8 +17764,8 @@ It is necessary to grant them their requests.’
 
 At that time, 
 a voice goes out towards the masters of the feet and says: 
-“ (Ez. 2:1) *Son of man! Stand upon your feet and I shall speak with you...” 
-‘*Speak with Me of your request, 
+“ (Ez. 2:1) *Son of man! Stand upon your feet and I shall speak with you...”* 
+*‘*Speak with Me of your request, 
 through the twelve intermediate blessings of prayer, 
 and it shall be granted to you in the last three blessings!’
 
@@ -17822,8 +17822,8 @@ and Sagron closes the door after them.
 
 
 Now, the ‘masters of signs’ are knocking at the entrance, saying: 
-“*ADNY! Open*¹ *my lips!*” (Ps. 51:17) *
-Open* – this is Patḥon.
+“*ADNY! Open*¹ *my lips!*” (Ps. 51:17) 
+*Open* – this is Patḥon.
 
 footnotes:
 ¹ tiphtaḥ
@@ -17867,11 +17867,11 @@ footnotes:
 
 
 Nine vowel points: nine cantillation notes. 
-And about them it is stated: (Gen. 1:17) *And ELQYM placed them, 
-in the firmament of the heavens... 
-*– and this is the Righteous-One in which are all vowel-points, 
-... *to illuminate the earth...* (ibid.) *
-*– this is the Shekhinah – Who is comprised of all letters.
+And about them it is stated: (Gen. 1:17) *And ELQYM placed them,* 
+*in the firmament of the heavens...* 
+– and this is the Righteous-One in which are all vowel-points, 
+... *to illuminate the earth...* (ibid.) 
+– this is the Shekhinah – Who is comprised of all letters.
 
 
 ###### Tikkunei Zohar 33a:16
@@ -17930,8 +17930,8 @@ He instructs to open for them, and to grant its the group’s request.
 
 And these are the ‘masters of the signs’, 
 from the aspect of those of whom it is stated: 
-(Gen. 1:14) *... and they shall be for ‘signs’*¹ *and seasons, 
-and for days and for years*.
+(Gen. 1:14) *... and they shall be for ‘signs’*¹ *and seasons,* 
+*and for days and for years*.
 
 footnotes:
 ¹ otot
@@ -18004,8 +18004,8 @@ footnotes:
 
 One bends the knee in relation to ADNY, 
 through the Righteous-One, 
-of which it is stated: (1 King. 2:45) *And King Solomon is ‘blessed’... 
-*And one stands up straight in relation to YQV”Q, 
+of which it is stated: (1 King. 2:45) *And King Solomon is ‘blessed’...* 
+And one stands up straight in relation to YQV”Q, 
 to join the two-of-them together, 
 like this: Y-A-Q-D-V-N-Q-Y.
 
@@ -18251,8 +18251,8 @@ footnotes:
 
 
 It is this that is written: 
-(Ez. 1:8) *And the hands of a ‘man’*¹ *from beneath their wings... 
-*What is ‘man’? 
+(Ez. 1:8) *And the hands of a ‘man’*¹ *from beneath their wings...* 
+What is ‘man’? 
 He of whom it is stated: (Is. 44:13) *... like the glory*¹ *of a man...*
 
 footnotes:
@@ -18292,8 +18292,8 @@ and they expel their request [Var. for them] to the outside.
 
 
 For there are those for whom the gates do not open, 
-and it is stated of them: (Deut. 24:11) *Outside you shall stand... 
-*And the King speaks with them outside, 
+and it is stated of them: (Deut. 24:11) *Outside you shall stand...* 
+And the King speaks with them outside, 
 and grants them their request outside, 
 and then they go away.
 
@@ -18316,13 +18316,13 @@ and then they go away.
 
 For not everyone enters the house of the King, 
 rather only those who are ‘masters of the house’, 
-of whom it is stated: (Dan. 1:4) *Children in whom there was no blemish... 
-*– not in their prayers, and not in their souls, 
+of whom it is stated: (Dan. 1:4) *Children in whom there was no blemish...* 
+– not in their prayers, and not in their souls, 
 ... *and of handsome appearance* – in all their deeds, 
 ... *and who understand all wisdom* – and are beautiful to behold, 
-for about them it is stated: (Song. 2:14) *... show me your appearance, 
-let me hear your voice, 
-for your voice is sweet and your appearance beautiful*.
+for about them it is stated: (Song. 2:14) *... show me your appearance,* 
+*let me hear your voice,* 
+*for your voice is sweet and your appearance beautiful*.
 
 
 ###### Tikkunei Zohar 33b:6
@@ -18338,8 +18338,8 @@ for your voice is sweet and your appearance beautiful*.
 ויודע בדעת.
 
 
-(Dan. 1:4) *... and*who are*erudite in knowledge, and who understand science*¹ *
-*– who know in wisdom and understanding¹ and knowledge, 
+(Dan. 1:4) *... and* who are *erudite in knowledge, and who understand science*¹ 
+– who know in wisdom and understanding¹ and knowledge, 
 for one does not expound the ‘act of creation’,² 
 unless he is ‘wise in wisdom’¹, 
 and ‘understands with understanding’¹, 
@@ -18364,8 +18364,8 @@ footnotes:
 לעמוד בכלהו בעמידה דצלותא.
 
 
-*... and who have strength*¹² **– this is the Higher Shekhinah, 
-Who is the*ko-a*ḥ¹¹ letters of the act of creation, 
+*... and who have strength*¹² – this is the Higher Shekhinah, 
+Who is the *ko-a*ḥ¹¹ letters of the act of creation, 
 *to stand* through all of them, in the ‘standing’ of prayer.
 
 footnotes:
@@ -18414,8 +18414,8 @@ and they do not enter within.
 
 The wicked are rejected from there, 
 and they are not granted their requests, 
-rather, it is stated of them: (Is. 1:12) *Who asked this of you, 
-trampling my courts?*
+rather, it is stated of them: (Is. 1:12) *Who asked this of you,* 
+*trampling my courts?*
 
 
 ###### Tikkunei Zohar 33b:11
@@ -18474,9 +18474,9 @@ who are ‘masters of the neck’,
 who bless the blessed Holy One, 
 upon the food and drink of sacrifices, 
 of the offerings which they recite every day, 
-reciting: (Num. 28:2) *Command the Children of Israel and say unto them: 
-My offering, My bread, for My fires, My sweet savour... 
-*which they are offering to the blessed Holy One and His Shekhinah, 
+reciting: (Num. 28:2) *Command the Children of Israel and say unto them:* 
+*My offering, My bread, for My fires, My sweet savour...* 
+which they are offering to the blessed Holy One and His Shekhinah, 
 in the many sacrifices of prayer. 
 And these are they who have pleasure, 
 through the ‘delight¹ of the Sabbath’, 
@@ -18519,7 +18519,7 @@ Now the ‘masters of voices and speech’,
 are knocking, 
 and the ‘masters of voices’, 
 who call to the blessed Holy One in the recital of the *Shm’a*: 
-(Deut. 6:4) *Hear O Israel...*– twice: morning and evening.
+(Deut. 6:4) *Hear O Israel...* – twice: morning and evening.
 
 
 ###### Tikkunei Zohar 33b:16
@@ -18537,8 +18537,8 @@ who call to the blessed Holy One in the recital of the *Shm’a*:
 **Meanwhile**, 
 the ‘masters of feet’ are knocking at the entrance 
 – the masters of the ‘standing’¹ of prayer – 
-of whom it is stated: (Dan. 1:4) *... and who have the strength to stand, 
-in the chamber of the King...*
+of whom it is stated: (Dan. 1:4) *... and who have the strength to stand,* 
+*in the chamber of the King...*
 
 footnotes:
 ¹ ’amidah
@@ -18557,12 +18557,12 @@ footnotes:
 הס מפניו כל הארץ
 
 
-*The King...*unspecified – this is the blessed Holy One,¹ 
-... *the chamber of the King*– this is ADNY, 
-of which it is stated: *ADNY! Open my lips...* (Ps. 51:17) *
-*ADNY² amounts to the numeric-value of HeYKHaL³². 
-And it is stated: (Hab. 2:20) *... and Ha-Shem in His holy chamber, 
-let the whole Earth be silent*³² *before Him*.
+*The King...* unspecified – this is the blessed Holy One,¹ 
+... *the chamber of the King* – this is ADNY, 
+of which it is stated: *ADNY! Open my lips...* (Ps. 51:17) 
+ADNY² amounts to the numeric-value of HeYKHaL³². 
+And it is stated: (Hab. 2:20) *... and Ha-Shem in His holy chamber,* 
+*let the whole Earth be silent*³² *before Him*.
 
 footnotes:
 ¹ See Esther Rabbah 3:10
@@ -18603,8 +18603,8 @@ to behold the King and the Queen.
 
 Worthy is the mouth [which is the ‘chamber’ of YQV”Q] 
 in which resides prayer 
-– which is ADNY, to Whom they say: (Ps. 51:17) “*ADNY! Open my lips...” 
-*And worthy are the lips that are gates to the chamber, 
+– which is ADNY, to Whom they say: (Ps. 51:17) “*ADNY! Open my lips...”* 
+And worthy are the lips that are gates to the chamber, 
 like those of whom it is stated: 
 (Ps. 118:19) *Open for me the gates of righteousness...*
 
@@ -18626,9 +18626,9 @@ like those of whom it is stated:
 For when his mouth opens in prayer with the Shekhinah, 
 then Y”Y answers immediately. 
 It is this that is written: 
-(Is. 58:9) *Then*¹ *shall you call, and Y”Y will answer... 
-AZ*¹² – eight letters: YQV”Q EQY”Q. 
-... *and Y”Y will answer...*– He and His court of judgement, 
+(Is. 58:9) *Then*¹ *shall you call, and Y”Y will answer...* 
+*AZ*¹² – eight letters: YQV”Q EQY”Q. 
+... *and Y”Y will answer...* – He and His court of judgement, 
 and this is: YQV”Q ADNY: Y-A-Q-D-V-N-Q-Y.
 
 footnotes:
@@ -18757,8 +18757,8 @@ and even by means of an agent.
 
 
 And he is not worthy of entering the chamber of the King, 
-and about him it is stated: (Deut. 24:11) *Outside shall you stand... 
-*And from outside, they grant him his request, 
+and about him it is stated: (Deut. 24:11) *Outside shall you stand...* 
+And from outside, they grant him his request, 
 by means of an emissary or appointee.
 
 
@@ -18777,8 +18777,8 @@ by means of an emissary or appointee.
 And if his prayer does not ascend appropriately, 
 they expel him to the outside, and they shut the door in his face. 
 And about that is stated: 
-(Prov. 1:28) *Then shall they call me,* *but I shall not answer, 
-they will seek me out early, but they will not find me*.
+(Prov. 1:28) *Then shall they call me, but I shall not answer,* 
+*they will seek me out early, but they will not find me*.
 
 
 ###### Tikkunei Zohar 34a:3
@@ -18815,8 +18815,8 @@ then He does not descend there.
 
 
 It is this that is written: 
-(Ex. 20:24) *... in every place where I cause mention of My Name, 
-I shall come to you, and I shall bless you*. 
+(Ex. 20:24) *... in every place where I cause mention of My Name,* 
+*I shall come to you, and I shall bless you*. 
 And Onqelos translated this to mean: 
 ‘in every place that ‘My Presence’¹ resides, there... etc.’
 
@@ -18842,9 +18842,9 @@ For when a person elevates the Shekhinah,
 through his performance of precepts, 
 towards the blessed Holy One, 
 then the blessed Holy One descends upon him, for Her sake. 
-And because of this, the prophet said: (Jer. 9:22–23) *Let not the boaster... etc. 
-... except in ‘this’*¹² *... 
-*and thus, they have established it.
+And because of this, the prophet said: (Jer. 9:22–23) *Let not the boaster... etc.* 
+*... except in ‘this’*¹² *...* 
+and thus, they have established it.
 
 footnotes:
 ¹ zot
@@ -18878,8 +18878,8 @@ causes the blessed Holy One to descend,
 through his prayer, towards the Shekhinah, 
 then the Shekhinah immediately proceeds] 
 to open for him. It is this that is written: 
-(Gen. 24:15) *And it was, before he had finished speaking, 
-and behold Rebecca emerged...*
+(Gen. 24:15) *And it was, before he had finished speaking,* 
+*and behold Rebecca emerged...*
 
 
 ###### Tikkunei Zohar 34a:7
@@ -18923,8 +18923,8 @@ And because of this: *And it was, before he had finished speaking*
 then immediately, the Shekhinah emerged towards him, 
 [Var. to receive him], 
 and because of him, the Shekhinah descended to his feet. 
-It is this that is written: (Ps. 85:14) *Righteousness shall go* *before him, 
-and shall place his steps*¹ *upon the way*.
+It is this that is written: (Ps. 85:14) *Righteousness shall go before him,* 
+*and shall place his steps* ¹ *upon the way*.
 
 footnotes:
 ¹ pe-’amav
@@ -18944,7 +18944,7 @@ footnotes:
 And when the Shekhinah stands upon Israel 
 – and Israel are the ‘feet’¹ upon which She stands in exile – 
 then the blessed Holy One praises Her through them: 
-(Song. 7:2) *How beautiful are your ‘steps’*¹ *in shoes...*etc.
+(Song. 7:2) *How beautiful are your ‘steps’*¹ *in shoes...* etc.
 
 footnotes:
 ¹ regel
@@ -18962,8 +18962,8 @@ footnotes:
 
 
 And furthermore: 
-*How beautiful are your steps... 
-*when Israel fulfil ritual pilgrimage – three times¹ a year.
+*How beautiful are your steps...* 
+when Israel fulfil ritual pilgrimage – three times¹ a year.
 
 footnotes:
 ¹ pe-’amim
@@ -18981,8 +18981,8 @@ footnotes:
 
 
 And furthermore: 
-*How beautiful are your steps*¹ *in shoes... 
-*refers to when Israel stood at Mount Sinai, 
+*How beautiful are your steps*¹ *in shoes...* 
+refers to when Israel stood at Mount Sinai, 
 about which it is stated: (Zech. 14:4) *And his feet shall stand on that day...*
 
 footnotes:
@@ -19004,8 +19004,8 @@ footnotes:
 
 
 And furthermore: 
-(Song. 7:2) *How beautiful are your steps in shoes... 
-*When they stand on the New Year, 
+(Song. 7:2) *How beautiful are your steps in shoes...* 
+When they stand on the New Year, 
 on the Day of Judgement, in prayer, 
 then the blessed Holy One, because of them, 
 stands-up from the ‘Throne of Judgement’, 
@@ -19030,8 +19030,8 @@ footnotes:
 When they Israel stand with the Shekhinah in exile, 
 and they suffer for its sake 
 so many judgements and so many afflictions, 
-that they say: (Ps. 44:23) *Because for Your sake we are killed all the day, 
-we are considered as sheep for the slaughter*.
+that they say: (Ps. 44:23) *Because for Your sake we are killed all the day,* 
+*we are considered as sheep for the slaughter*.
 
 
 ###### Tikkunei Zohar 34a:14
@@ -19067,9 +19067,9 @@ through the recitation of the *Shm’a*.
 And it is to Him, that we say “*Hear O Israel*” 
 on all Sabbaths and festivals. 
 Because on weekdays, the inner gate of the chamber is shut. 
-It is this that is written: (Ez. 46:1) *Thus said Y”Y ELQYM: 
-the gate of the inner court, facing eastward, 
-shall be closed for the six days of work...*
+It is this that is written: (Ez. 46:1) *Thus said Y”Y ELQYM:* 
+*the gate of the inner court, facing eastward,* 
+*shall be closed for the six days of work...*
 
 
 ###### Tikkunei Zohar 34a:16
@@ -19108,8 +19108,8 @@ And because of this, when a person causes YQV”Q to descend,
 through the recitation of the *Shm’a,* 
 he needs to cause It to descend through ADNY, 
 which is in his mouth. 
-And because of this: (Ps. 51:17) *ADNY! Open my lips, 
-and my mouth shall declare your praise*.
+And because of this: (Ps. 51:17) *ADNY! Open my lips,* 
+*and my mouth shall declare your praise*.
 
 
 ###### Tikkunei Zohar 34a:18
@@ -19156,8 +19156,8 @@ The morning prayer:
 ‘Moses shall rejoice in the giving of his portion...’¹ 
 – and this is the ‘soul of all life’,² 
 which is Higher Mother. 
-About Her it is stated: (Ps. 68:14) *‘If’*³ *you lie down between the ‘borders’...* *
-*Do not read *im*³, but *eim*³, 
+About Her it is stated: (Ps. 68:14) *‘If’*³ *you lie down between the ‘borders’...* 
+Do not read *im*³, but *eim*³, 
 about Whom it is stated (Gen. 28:11) *vayish-KaV*³⁴, 
 – in the place where the 22³ letters of the Torah are, 
 there She lies down.
@@ -19280,7 +19280,7 @@ them the extra souls on the Sabbath.
 כתר יתנו לך יי' אלקינו.
 
 
-The ‘additional service’¹ **– this is the Righteous-One², 
+The ‘additional service’¹ – this is the Righteous-One², 
 that includes all prayers. 
 And it is in the additional prayer that they say: 
 ‘A Crown¹ they give to you Y”Y ELoQeYNU...’³
@@ -19307,7 +19307,7 @@ footnotes:
 
 And the ‘crown’ is Higher Keter, 
 Y”Y ELoQeYNU is Father and Mother, 
-(Is. 6:3) *Holy, holy, holy...*– the three Patriarchs, 
+(Is. 6:3) *Holy, holy, holy...* – the three Patriarchs, 
 *Y”Y of Hosts* – the covenant of circumcision, 
 and the two ‘thighs of truth’¹, 
 *... the Earth is full of His glory* – this is the Shekhinah.
@@ -19347,14 +19347,14 @@ and because of this: (Ps. 51:17) *ADNY! Open my lips...*
 הוא ובית דינו יקו"ק אד'.
 
 
-(Ps. 118:19) *Open for me the gates of righteousness... 
-*For when a person opens his mouth in prayer, 
+(Ps. 118:19) *Open for me the gates of righteousness...* 
+For when a person opens his mouth in prayer, 
 through His Shekhinah, 
-then immediately: (Is. 58:9) *Then*¹ *you shall call and Y”Y will answer... 
-*– ‘He and His court of judgement’. 
+then immediately: (Is. 58:9) *Then*¹ *you shall call and Y”Y will answer...* 
+– ‘He and His court of judgement’. 
 *A-Z*¹² – eight letters which are YQV”Q EQY”Q 
 – Father and Mother, 
-*And Y”Y will answer...*immediately! 
+*And Y”Y will answer...* immediately! 
 – He and His court of judgement: YQV”Q ADNY.
 
 footnotes:
@@ -19450,7 +19450,7 @@ which are branches that separate to right and to left,
 in the Righteous-One they are in complete unity: 
 Y-A-Q-D-V-N-Q-Y. 
 And this is the mystery of ḥ*ashmal* 
-– **ḥ***eyvan*² of*e**sh**a*² *me-**mal**e-lan*².
+– **ḥ***eyvan*² of *e**sh**a*² *me-**mal**e-lan*².
 
 footnotes:
 ¹ Netzaḥ-Hod
@@ -19500,15 +19500,15 @@ footnotes:
 
 And with Them does He praise the Shekhinah in *Song of Songs*, 
 from below to above. 
-It is this that is written: (Song. 7:2–6) *How beautiful are your steps in shoes, 
-O daughter of the noble one, 
-the curves of your thighs are like jewels, 
-the work of the hands of a craftsman. 
-Your navel is a moon-shaped dish... 
-your two breasts... 
-your neck... 
-your head... 
-*Behold, here is from below to above.
+It is this that is written: (Song. 7:2–6) *How beautiful are your steps in shoes,* 
+*O daughter of the noble one,* 
+*the curves of your thighs are like jewels,* 
+*the work of the hands of a craftsman.* 
+*Your navel is a moon-shaped dish...* 
+*your two breasts...* 
+*your neck...* 
+*your head...* 
+Behold, here is from below to above.
 
 
 ###### Tikkunei Zohar 34b:11
@@ -19528,13 +19528,13 @@ your head...
 
 
 And She praises the blessed Holy One from above to below: 
-(Song. 5:11–15) *His head is fine gold... 
-his eyes... 
-his cheeks... 
-his lips... 
-his hands... 
-his thighs... 
-*Worthy is he who elevates prayer in each-and-every place, 
+(Song. 5:11–15) *His head is fine gold...* 
+*his eyes...* 
+*his cheeks...* 
+*his lips...* 
+*his hands...* 
+*his thighs...* 
+Worthy is he who elevates prayer in each-and-every place, 
 [Var. in each-and-every limb] with this ritual.
 
 
@@ -19712,8 +19712,8 @@ He would open for him immediately, and would say to him:
 
 For you have borne the Shekhinah in standing prayer. 
 *Stand upon your feet* of which it is stated: 
-(Ez. 1:7) *And their feet... as the hoof of a calf*¹ *... 
-*Circular¹ – like vowel-points, 
+(Ez. 1:7) *And their feet... as the hoof of a calf*¹ *...* 
+Circular¹ – like vowel-points, 
 which are the ‘conductors of the letters,’ 
 and from the aspect of the letters, they are square. 
 It is this that is written: 
@@ -19734,7 +19734,7 @@ footnotes:
 
 
 And furthermore: 
-*... upon their four sides...*– these are
+*... upon their four sides...* – these are
 
 
 
@@ -19767,8 +19767,8 @@ footnotes:
 
 
 And furthermore: 
-(Ez. 2:1) ... *Stand upon your feet!... 
-*– in the first blessings.
+(Ez. 2:1) ... *Stand upon your feet!...* 
+– in the first blessings.
 
 
 ###### Tikkunei Zohar 35a:3
@@ -19780,8 +19780,8 @@ And furthermore:
 באמצעיות.
 
 
-(Esth. 5:6) *... and what is your request? Up to half the kingdom... 
-*– in the intermediate blessings.
+(Esth. 5:6) *... and what is your request? Up to half the kingdom...* 
+– in the intermediate blessings.
 
 
 ###### Tikkunei Zohar 35a:4
@@ -19875,8 +19875,8 @@ footnotes:
 
 And those who do not erect Her with the Name YQV”Q, 
 in their prayer, or in [Var. their] Torah precepts, 
-She screams about them: (Lam. 1:14) *Y”Y has placed me, 
-in the hands of those against whom I cannot rise-up*.
+She screams about them: (Lam. 1:14) *Y”Y has placed me,* 
+*in the hands of those against whom I cannot rise-up*.
 
 
 ###### Tikkunei Zohar 35a:9
@@ -19949,10 +19949,10 @@ She is made depressed by them.
 
 
 And the mystery of the matter: 
-(Prov. 10:1) *The son of a wise man gladdens a father, 
-and the son of a fool is the despair of his mother*. 
-And because of this: (Gen. 6:6) *... and He was sad at heart... 
-*[and why... *at heart... ?* 
+(Prov. 10:1) *The son of a wise man gladdens a father,* 
+*and the son of a fool is the despair of his mother*. 
+And because of this: (Gen. 6:6) *... and He was sad at heart...* 
+[and why... *at heart... ?* 
 If this is a foolish man, he is *the despair of his mother* ]
 
 
@@ -20003,9 +20003,9 @@ footnotes:
 
 And negative precepts are from the left-hand side, 
 for Higher Mother¹ is there, 
-of them: (Dan. 9:19) *ADNY hear! ADNY forgive! 
-ADNY listen! Act without delay... 
-*– on the Day of Atonement.
+of them: (Dan. 9:19) *ADNY hear! ADNY forgive!* 
+*ADNY listen! Act without delay...* 
+– on the Day of Atonement.
 
 footnotes:
 ¹ Binah
@@ -20031,8 +20031,8 @@ And when they do not return in repentance,
 those who transgress negative precepts, 
 which are from the left-hand side, 
 it is stated of them: 
-(Prov. 10:1) *... and the son of a fool is the despair of his mother... 
-*Because Mother is there, to the left, 
+(Prov. 10:1) *... and the son of a fool is the despair of his mother...* 
+Because Mother is there, to the left, 
 And the heart is to the left, 
 [and the mystery of the matter] and therefore: 
 (Gen. 6:6) *... and he was sad at heart*.
@@ -20074,8 +20074,8 @@ and of it: (Prov. 3:19) *Y”Y in wisdom*² *established the Earth...*
 Father with Daughter, 
 higher Hei¹ with Son, which is Vav¹ 
 – the phylacteries upon his head. 
-It is this that is written: (Is. 62:8) *... and by the arm of His strength... 
-*– these are the phylacteries² of the head,³ 
+It is this that is written: (Is. 62:8) *... and by the arm of His strength...* 
+– these are the phylacteries² of the head,³ 
 for wherever the letter Hei¹ is upon Vav¹, 
 it is Mother.
 
@@ -20113,8 +20113,8 @@ For Hei¹ ascends towards Yod¹,
 and Hei¹ descends towards Vav¹. 
 And if not for this HVYH: Y-Q-Q-V 
 – which is alluded to in this verse: 
-(Jer. 9:23) *... rather in ‘this’*² *should boast the self-praiser, 
-that he understands and knows* *Me...*acronym Y-H-H-V 
+(Jer. 9:23) *... rather in ‘this’*² *should boast the self-praiser,* 
+*that he understands and knows Me...* acronym Y-H-H-V 
 – people would not know about 
 ‘the ascending and descending offering’.
 
@@ -20313,8 +20313,8 @@ and through which those forces descend appropriately.
 For when a person elevates His Shekhinah through his prayer, 
 the blessed Holy One descends upon him. 
 It is this that is written: 
-(Ex. 20:24) *... in every place where I cause mention of My Name, 
-I shall come to you, and I shall bless you*.
+(Ex. 20:24) *... in every place where I cause mention of My Name,* 
+*I shall come to you, and I shall bless you*.
 
 
 ###### Tikkunei Zohar 35a:28
@@ -20366,9 +20366,9 @@ on ‘the Day of Judgement’,
 which is New Year¹, 
 She stands with them for judgement, 
 for they stand Her up with their prayers, 
-for upon them it is written: (Prov. 6:22) *In your walking it will guide you, 
-in your lying-down it will watch over you, 
-and in your waking-up it is your conversation...*
+for upon them it is written: (Prov. 6:22) *In your walking it will guide you,* 
+*in your lying-down it will watch over you,* 
+*and in your waking-up it is your conversation...*
 
 footnotes:
 ¹ Rosh Ha-Shanah
@@ -20402,10 +20402,10 @@ whether on the way,
 whether in settlement, 
 whether on the sea. 
 And this is: *in your walking* – in the desert – *it will guide you*. 
-It is this that is written: (Ps. 85:14) *Righteousness shall go before him 
-and shall place his steps along the way*. 
-*... in your lying-down...*– in settlement – *it will watch over you...* (Prov. 6:22) *
-... and in your waking-up* – to sail [Var. to go] on the sea 
+It is this that is written: (Ps. 85:14) *Righteousness shall go before him* 
+*and shall place his steps along the way*. 
+*... in your lying-down...* – in settlement – *it will watch over you...* (Prov. 6:22) 
+*... and in your waking-up* – to sail [Var. to go] on the sea 
 – *it is your conversation*.
 
 
@@ -20422,9 +20422,9 @@ and shall place his steps along the way*.
 
 
 And furthermore: 
-... *in your walking...*– in this world¹ –... *it will guide you*. 
-... *in your lying-down...*– in the grave –... *it will watch over you... 
-... and in your waking-up...*– at the resurrection of the dead – 
+... *in your walking...* – in this world¹ –... *it will guide you*. 
+... *in your lying-down...* – in the grave –... *it will watch over you...* 
+*... and in your waking-up...* – at the resurrection of the dead – 
 *it is your conversation*.
 
 footnotes:
@@ -20452,10 +20452,10 @@ and behold others are knocking at the entrance.
 And these are the ‘masters of the feet’, 
 from the aspect of the feet of the blessed Holy One, 
 of which it is stated: 
-(Zech. 14:4) *And his feet shall stand on that day... 
-*And about them it is stated: 
-(Ex. 12:37) *... about six hundred thousand pairs of legs, 
-of men, apart from children*.
+(Zech. 14:4) *And his feet shall stand on that day...* 
+And about them it is stated: 
+(Ex. 12:37) *... about six hundred thousand pairs of legs,* 
+*of men, apart from children*.
 
 
 ###### Tikkunei Zohar 35b:5
@@ -20480,14 +20480,14 @@ of men, apart from children*.
 These then exit, 
 and behold others are entering, 
 from the aspect of those of whom it is stated: 
-(Ez. 1:7) *And their legs were a straight leg... 
-*‘Circular’ legs are *a straight leg...* *
-*And there are other legs, which are square, 
+(Ez. 1:7) *And their legs were a straight leg...* 
+‘Circular’ legs are *a straight leg...* 
+And there are other legs, which are square, 
 of the *Ophanim*, of whom it is stated: 
-(Ez. 1:17) *Upon their four sides in their going they went... 
-*For of them: (Ez. 1:14) *And the*ḥ*ayot were rushing forward and back, 
-like the appearance of the flash*¹ *... 
-*And those ‘circular legs’ are like vowel-points – 
+(Ez. 1:17) *Upon their four sides in their going they went...* 
+For of them: (Ez. 1:14) *And the* ḥ*ayot were rushing forward and back,* 
+*like the appearance of the flash*¹ *...* 
+And those ‘circular legs’ are like vowel-points – 
 for the letters, which are ‘square legs’.
 
 footnotes:
@@ -20509,8 +20509,8 @@ footnotes:
 And a prophet who is from their aspect, 
 there his spirit would ascend, 
 and from there he would hear all that he was to hear. 
-It is this that is written: (Ez. 2:1) *And He said to me: ‘Son of man! 
-Stand upon your feet and I shall speak with you*.
+It is this that is written: (Ez. 2:1) *And He said to me: ‘Son of man!* 
+*Stand upon your feet and I shall speak with you*.
 
 
 ###### Tikkunei Zohar 35b:7
@@ -20528,12 +20528,12 @@ Stand upon your feet and I shall speak with you*.
 
 
 And furthermore: 
-(Ez. 2:2) *And there came into me a spirit*¹,*when He spoke to me, 
-and it stood me upon my feet, and I heard it speaking to me... 
-* (Ez. 3:12) *And a wind*¹ *lifted me and I heard behind me... etc*. 
+(Ez. 2:2) *And there came into me a spirit*¹, *when He spoke to me,* 
+*and it stood me upon my feet, and I heard it speaking to me...* 
+ (Ez. 3:12) *And a wind*¹ *lifted me and I heard behind me... etc*. 
 Because these levels are from the aspect of the Shekhinah 
-– of which it is stated: (Ex. 33:23) *... and you shall see My back parts*¹ *... 
-*– he said: (Ez. 3:12) *... and I heard behind me*¹ *...*
+– of which it is stated: (Ex. 33:23) *... and you shall see My back parts*¹ *...* 
+– he said: (Ez. 3:12) *... and I heard behind me*¹ *...*
 
 footnotes:
 ¹ ru-aḥ
@@ -20554,10 +20554,10 @@ footnotes:
 ואית רעש דייתי תמן.
 
 
-What is (Ez. 3:12) *... the sound of a great noise*¹ *...*?*
-*For there is noise, and there is noise. 
-There is a noise of which it is said: (1 King. 19:11) *... Y”Y is not in the noise... 
-*for the blessed Holy One does not come there. 
+What is (Ez. 3:12) *... the sound of a great noise*¹ *...*? 
+For there is noise, and there is noise. 
+There is a noise of which it is said: (1 King. 19:11) *... Y”Y is not in the noise...* 
+for the blessed Holy One does not come there. 
 And there is a noise that in which He does come there.
 
 footnotes:
@@ -20583,11 +20583,11 @@ footnotes:
 
 
 But *ra’ash*¹ switched in letters is *’eres*¹. 
-As it is stated: (Ps. 41:4) *... Y”Y shall sustain him, 
-upon the bed*¹ *of languishing... 
-*And this is: (ibid.) *... his entire laying-down, 
-You have transformed in his sickness... 
-*For *ra’ash* has been transformed to *’eres*. 
+As it is stated: (Ps. 41:4) *... Y”Y shall sustain him,* 
+*upon the bed*¹ *of languishing...* 
+And this is: (ibid.) *... his entire laying-down,* 
+*You have transformed in his sickness...* 
+For *ra’ash* has been transformed to *’eres*. 
 And what is *’eres*? 
 It is *’eser*¹ through the switching of letters. 
 And this is the Shekhinah, Who is ‘the totality of the ten *sephirot*’, 
@@ -20615,10 +20615,10 @@ footnotes:
 
 
 For She resides at the head of a sick person,¹ 
-and because of Her: *Y”Y shall sustain him... 
-*And with what? 
-*... upon the bed*² *of our sickness 
-*– upon His Shekhinah specifically.
+and because of Her: *Y”Y shall sustain him...* 
+And with what? 
+*... upon the bed*² *of our sickness* 
+– upon His Shekhinah specifically.
 
 footnotes:
 ¹ BT Shabbat 12a
@@ -20640,8 +20640,8 @@ footnotes:
 And if the Shekhinah is not there, 
 then a tempest is there, 
 which storms a person’s body, 
-of which it is written: (Jon. 1:4) *... and the ship was about to break up... 
-*– which is ‘the body’ of the ship.
+of which it is written: (Jon. 1:4) *... and the ship was about to break up...* 
+– which is ‘the body’ of the ship.
 
 
 ###### Tikkunei Zohar 35b:12
@@ -20662,8 +20662,8 @@ When the Shekhinah is not supporting it,
 a tempest overturns it and breaks it. 
 And whenever the Shekhinah supports it, 
 then a voice emerges immediately: 
-(Ez. 2:1) *Son of Man! Stand upon your feet... 
-*And he rises from his illness, and goes out from judgement, 
+(Ez. 2:1) *Son of Man! Stand upon your feet...* 
+And he rises from his illness, and goes out from judgement, 
 – complete in his body, complete in his money.
 
 
@@ -20685,13 +20685,13 @@ then a voice emerges immediately:
 
 These then exit, 
 and then others are knocking at the entrance and are saying: 
-“ (Ps. 51:17) *ADNY! Open my lips...” 
-*And these are they that support the Shekhinah, 
+“ (Ps. 51:17) *ADNY! Open my lips...”* 
+And these are they that support the Shekhinah, 
 with many feet of the appointed times of pilgrimage and festivals. 
 And when they enter, 
 the blessed Holy One praises Her through them: 
-(Song. 7:2) *How beautiful are your steps*¹ *in sandals, 
-O daughter of the noble one...*
+(Song. 7:2) *How beautiful are your steps*¹ *in sandals,* 
+*O daughter of the noble one...*
 
 footnotes:
 ¹ phe-’amayikh
@@ -20724,8 +20724,8 @@ footnotes:
 ונעילת חג.
 
 
-[And we expound:¹ *phe’-amayikh*² from*pe’-amim*². 
-And... *shoes*² **– these are the ‘shutting in’² of the Passover, 
+[And we expound:¹ *phe’-amayikh*² from *pe’-amim*². 
+And... *shoes*² – these are the ‘shutting in’² of the Passover, 
 and the ‘shutting in’ of the Festival of Assembly², 
 and ‘the shutting in’ of the Festival of Tabernacles.
 
@@ -20747,8 +20747,8 @@ footnotes:
 אלין אינון)
 
 
-*... the curves of your thighs...* (Song. 7:2) *
-*– these are]
+*... the curves of your thighs...* (Song. 7:2) 
+– these are]
 
 
 ###### Tikkunei Zohar 35b:17
@@ -20764,10 +20764,10 @@ footnotes:
 ונעילת חג.
 
 
-[Var. And we expound... *your shoes...* from... *feet... 
-*The blessed Holy One said: 
-‘How beautiful you are in these*ne-’alayim*¹’, 
-Which are the*ne-’ilah*¹ of Passover, 
+[Var. And we expound... *your shoes...* from... *feet...* 
+The blessed Holy One said: 
+‘How beautiful you are in these *ne-’alayim*¹’, 
+Which are the *ne-’ilah*¹ of Passover, 
 And the closing of the Festival of Assembly, 
 And the closing of the Festival of Tabernacles.
 
@@ -20787,8 +20787,8 @@ footnotes:
 ואינון שית דרגין דנבואה)
 
 
-*... the curves of your thighs... 
-*– these are of the aspect of ‘the two pillars of truth’, 
+*... the curves of your thighs...* 
+– these are of the aspect of ‘the two pillars of truth’, 
 of which it is stated: (Song. 5:15) *His thighs are pillars of ‘shesh’*¹¹. 
 And these are the six levels of prophecy.]
 
@@ -20819,13 +20819,13 @@ footnotes:
 From the aspect of the letter Vav¹², 
 which is the Righteous-One, 
 – it is the pillar that supports them. 
-And it is six, corresponding to: (1 King. 10:19) *Six steps to the throne... 
-*And it amounts through the letter Yod¹² to sixty, 
+And it is six, corresponding to: (1 King. 10:19) *Six steps to the throne...* 
+And it amounts through the letter Yod¹² to sixty, 
 like the sixty-six wheels that surround the throne, 
 and they are S-O¹² of the word YeSOD³², 
 and behold they have established that Y-D¹³² remains. 
-Of it: (Hos. 12:11) *By the hand*³ *of the prophets I will be imagined... 
-*And this is the Shekhinah – the ‘hand’ that signs, 
+Of it: (Hos. 12:11) *By the hand*³ *of the prophets I will be imagined...* 
+And this is the Shekhinah – the ‘hand’ that signs, 
 from the aspect of the Righteous-One, 
 a hand that writes, from the aspect
 
@@ -20887,15 +20887,15 @@ footnotes:
 
 These then exit, 
 and others are knocking at the entrance, 
-and they are saying: (Ps. 51:17) “*ADNY! Open my lips...” 
-*And they are the masters of ‘the sign’ of circumcision, 
+and they are saying: (Ps. 51:17) “*ADNY! Open my lips...”* 
+And they are the masters of ‘the sign’ of circumcision, 
 which is ‘the life-force¹ of worlds’, 
 who pray with ḥ*aiy*¹² blessings of prayer, 
 through which they offer an offering to the blessed Holy One, 
 which is considered as corresponding to: 
-(Num. 23:1) *... seven bulls and seven rams...* *
-*and corresponding to (Lev. 5:7) ... *two turtle-doves or two doves...* *
-*For from the aspect of this sign did he say to Moses: 
+(Num. 23:1) *... seven bulls and seven rams...* 
+and corresponding to (Lev. 5:7) ... *two turtle-doves or two doves...* 
+For from the aspect of this sign did he say to Moses: 
 (Ex. 3:12) *... ‘and this’*¹² *is the sign for you...*
 
 footnotes:
@@ -20927,8 +20927,8 @@ from the side of holiness – which is *Bat-Shev’a*.
 And from the aspect of Vav-Vav²³ 
 – which are higher Vav and lower Vav. 
 And about them it is stated: 
-(Jer. 10:2) *... and from the signs of the heavens do not fear, 
-because the nations fear them*.
+(Jer. 10:2) *... and from the signs of the heavens do not fear,* 
+*because the nations fear them*.
 
 footnotes:
 ¹ BT Berakhot 32b
@@ -21080,8 +21080,8 @@ footnotes:
 
 And it further shows of the righteous, 
 the blood of the covenant of circumcision 
-of which it is stated: (Ez. 16:6) *... and I said to you: ‘In your blood, live!’ 
-And I said to you: ‘In your blood, live!’*
+of which it is stated: (Ez. 16:6) *... and I said to you: ‘In your blood, live!’* 
+*And I said to you: ‘In your blood, live!’*
 
 
 ###### Tikkunei Zohar 36a:10
@@ -21143,12 +21143,12 @@ These then exit,
 and others are knocking at the entrance, 
 from the aspect of ‘the bow’¹, 
 which is also a ‘sign of the covenant’, 
-of which it is stated: (Ez. 1:28) *Like the appearance of the rainbow, 
-that shall be in the cloud on the day of rain, 
-so was the appearance of the ‘glow’*¹ *around, 
-it is the appearance of the image of the glory of Y”Y, 
-and I saw and I fell on my face, 
-and I heard a voice speaking*. 
+of which it is stated: (Ez. 1:28) *Like the appearance of the rainbow,* 
+*that shall be in the cloud on the day of rain,* 
+*so was the appearance of the ‘glow’*¹ *around,* 
+*it is the appearance of the image of the glory of Y”Y,* 
+*and I saw and I fell on my face,* 
+*and I heard a voice speaking*. 
 And why did he fall on his face? 
 Because it is forbidden to gaze at the rainbow.²
 
@@ -21189,8 +21189,8 @@ Rabbi Shim’on said to him:
 ‘Because, my son, there are ‘husks’, 
 that become enclothed in it, and that are in it, 
 which are: (Ez. 1:4) *a tempest wind*... 
-... *a great cloud,* *and a sparking fire, 
-and a ‘glow’*¹ *round about it*. 
+... *a great cloud, and a sparking fire,* 
+*and a ‘glow’*¹ *round about it*. 
 And this is what Ezekiel, peace be upon him, saw.
 
 footnotes:
@@ -21219,15 +21219,15 @@ footnotes:
 
 
 For he said: 
-*And I saw, and behold a tempest wind coming from the north...* (ibid.) *
-*This is the ‘line of chaos’¹, 
+*And I saw, and behold a tempest wind coming from the north...* (ibid.) 
+This is the ‘line of chaos’¹, 
 the green husk of a nut, a ‘green line’.² 
 *The great cloud* is the second, white, husk of a nut, 
 and this is a ‘void’¹. 
 *And the sparking fire* is the third husk of a nut 
 – and this is ‘darkness’. 
-*And a glow round about it... 
-*– this is the fourth husk of the nut, 
+*And a glow round about it...* 
+– this is the fourth husk of the nut, 
 which is united with the ‘fruit’¹. 
 *And from the midst of it like the ‘electrum’*¹ 
 – this is the ‘fruit’¹ of the nut, 
@@ -21259,10 +21259,10 @@ footnotes:
 And, my son, 
 until these husks of the nut are destroyed and broken, 
 with the *Shophar* notes of *te-qi’ah* and *she-varim* and *te-ru’ah*, 
-of which: *she-varim*: (Ex. 23:24) *... you shall surely smash*¹ *their idols... 
-*– which are the husks of the nut, 
-and of *te-ru’ah*: (Ps. 2:9) *... break them*¹ *with a rod of iron... 
-*and of *te-qi’ah*: (Num. 25:4) *and hang them*¹ *before Ha-Shem...*
+of which: *she-varim*: (Ex. 23:24) *... you shall surely smash*¹ *their idols...* 
+– which are the husks of the nut, 
+and of *te-ru’ah*: (Ps. 2:9) *... break them*¹ *with a rod of iron...* 
+and of *te-qi’ah*: (Num. 25:4) *and hang them*¹ *before Ha-Shem...*
 
 footnotes:
 ¹ shaber
@@ -21279,8 +21279,8 @@ footnotes:
 בגיד הנשה דאיהו צדיק.
 
 
-For these caused: (Gen. 32:26) *... and he ‘struck*’¹ *the thigh of Jacob, 
-on the sciatic nerve* – which is the Righteous-One.
+For these caused: (Gen. 32:26) *... and he ‘struck*’¹ *the thigh of Jacob,* 
+*on the sciatic nerve* – which is the Righteous-One.
 
 footnotes:
 ¹ teiq’a
@@ -21317,8 +21317,8 @@ which separates between the Righteous-One and the Shekhinah,
 עד דאתעברת האי קליפה מתמן.
 
 
-*the Children of Israel shall not eat of the sciatic nerve... 
-*until this husk is removed from there.
+*the Children of Israel shall not eat of the sciatic nerve...* 
+until this husk is removed from there.
 
 
 ###### Tikkunei Zohar 36b:2
@@ -21374,8 +21374,8 @@ And then immediately is revealed,
 he of whom it is stated: 
 (Ex. 3:12) *And this is the sign to you that I have sent you* 
 – to fulfil through this: 
-(Mic. 7:15) *Like the days of your going out from the land of Egypt, 
-I shall show him wonders*.
+(Mic. 7:15) *Like the days of your going out from the land of Egypt,* 
+*I shall show him wonders*.
 
 
 ###### Tikkunei Zohar 36b:5
@@ -21414,8 +21414,8 @@ footnotes:
 
 These then exit, 
 others are knocking at the entrance, 
-and are saying: (Ps. 51:17) “*ADNY! Open my lips...” 
-*and they are ‘masters of the stature’.
+and are saying: (Ps. 51:17) “*ADNY! Open my lips...”* 
+and they are ‘masters of the stature’.
 
 
 ###### Tikkunei Zohar 36b:7
@@ -21453,9 +21453,9 @@ footnotes:
 
 
 Her body is the Middle Pillar. 
-Of the abdomen it is written: (Song. 7:3) *... your belly is a pile of wheat... 
-Your navel is a moon-shaped dish, 
-the pouring did not lack... etc.*
+Of the abdomen it is written: (Song. 7:3) *... your belly is a pile of wheat...* 
+*Your navel is a moon-shaped dish,* 
+*the pouring did not lack... etc.*
 
 
 ###### Tikkunei Zohar 36b:9
@@ -21524,7 +21524,7 @@ like the navel –... *a moon-shaped dish*.
 
 
 This is the ‘point’ of the moon, like this: כּ¹ 
-and it is *reishyt*² **– the point in the letter בּ¹.
+and it is *reishyt*² – the point in the letter בּ¹.
 
 footnotes:
 ¹ Khaf
@@ -21582,7 +21582,7 @@ which are the Holy Name of the blessed Holy One.
 
 ואיהי סתימא מסטרא אחרא כלפי רשיעייא 
 דבזמנא דאתיין לאסתכלא בה 
-חזרת אנפין לאחורא מנייהו כגוונא דא**** .
+חזרת אנפין לאחורא מנייהו כגוונא דא .
 
 
 And it is closed from the other side towards the wicked, 
@@ -21605,10 +21605,10 @@ it turns its face to be behind them like this:
 
 And because of Jacob, whose image 
 is engraved there, in the moon, 
-it is stated of him: (Num. 23:21) *He has not beheld iniquity in Jacob, 
-and has not seen perversity in Israel, 
-Y”Y his God is with him, 
-and the King’s trumpet-blast*¹ *is in him*.
+it is stated of him: (Num. 23:21) *He has not beheld iniquity in Jacob,* 
+*and has not seen perversity in Israel,* 
+*Y”Y his God is with him,* 
+*and the King’s trumpet-blast*¹ *is in him*.
 
 footnotes:
 ¹ teru’ah
@@ -21628,11 +21628,11 @@ footnotes:
 
 
 And about those of the seed of Jacob it is stated: 
-(Deut. 33:28) *And Israel dwelt securely, alone is the abode of Jacob... 
-*It is stated here*badad*¹ *, 
-*and it is stated there, in another place: 
-(Deut. 32:12) *Y”Y alone*¹ *shall lead him, 
-and there is no foreign god with him*.
+(Deut. 33:28) *And Israel dwelt securely, alone is the abode of Jacob...* 
+It is stated here *badad*¹ *,* 
+and it is stated there, in another place: 
+(Deut. 32:12) *Y”Y alone*¹ *shall lead him,* 
+*and there is no foreign god with him*.
 
 footnotes:
 ¹ alone
@@ -21695,8 +21695,8 @@ the moon will be divested of those dark husks,
 and will be renewed with beautiful clothes. 
 And this is ‘the renewal of the moon’. 
 It is this that is written: 
-(Gen. 38:14) *And she removed her widow’s garments from upon her... 
-*And it is stated of Her: (Ps. 103:5) *... your youth shall be restored like an eagle*.
+(Gen. 38:14) *And she removed her widow’s garments from upon her...* 
+And it is stated of Her: (Ps. 103:5) *... your youth shall be restored like an eagle*.
 
 
 ###### Tikkunei Zohar 36b:22
@@ -21717,9 +21717,9 @@ And as soon as She is renewed,
 then immediately, 
 the scripture about prophecy in Israel will be fulfilled: 
 (Ez. 36:27) *And My spirit I shall place in your midst... etc*. 
-(Ez. 36:26) *And I shall place in* *you a new heart, 
-and a new spirit I shall place within you... etc. 
-* (Joel 3:1) *... and your sons and daughters will prophesy...*
+(Ez. 36:26) *And I shall place in you a new heart,* 
+*and a new spirit I shall place within you... etc.* 
+ (Joel 3:1) *... and your sons and daughters will prophesy...*
 
 
 ###### Tikkunei Zohar 36b:23
@@ -21782,8 +21782,8 @@ footnotes:
 
 
 And when these are knocking at the entrance, 
-and saying: (Ps. 51:17) “*ADNY! Open my lips...” 
-*– the gate of the chamber is opened to them, 
+and saying: (Ps. 51:17) “*ADNY! Open my lips...”* 
+– the gate of the chamber is opened to them, 
 with many woven lights, 
 lights of all the colours of the world.
 
@@ -21950,8 +21950,8 @@ And therefore, even if a snake is wound about his ankle,
 he should not interrupt, when he bows at ‘Blessed’¹. 
 And that which is stated:⁴ 
 ‘but he should interrupt for a scorpion’, 
-is because they have established:⁵ ‘ (Lev. 18:5) *... and live in them... 
-*and not that he should die in them.’
+is because they have established:⁵ ‘ (Lev. 18:5) *... and live in them...* 
+and not that he should die in them.’
 
 footnotes:
 ¹ ḥaiy’almin
@@ -21985,8 +21985,8 @@ They have indeed established,
 that one should include in it the ten *sephirot*, 
 which are: YOD QE VAV QE, 
 which are: the letter Khaf² from ‘*baruKh*’³ – Keter, 
-the letter Reish² of: (Ps. 111:10) *Reishyt*³ *–*Ḥokhmah,*
-*the letter Beiyt²⁴ are two Heis – Higher and Lower Shekhinah, 
+the letter Reish² of: (Ps. 111:10) *Reishyt*³ *–* Ḥokhmah, 
+the letter Beiyt²⁴ are two Heis – Higher and Lower Shekhinah, 
 the letter Vav²⁴ – six *sephirot*. 
 Behold ten.
 
@@ -22013,8 +22013,8 @@ footnotes:
 
 
 And because of it, it is stated: 
-(Gen. 14:20) *And blessed is the EL Most High... etc...* *
-and he gave him a tenth of everything*.
+(Gen. 14:20) *And blessed is the EL Most High... etc...* 
+*and he gave him a tenth of everything*.
 
 
 ###### Tikkunei Zohar 37a:9
@@ -22130,10 +22130,10 @@ A voice emerges and says:
 – with the binding of the phylacteries¹, 
 – and with ‘the wrapping of precept’, 
 of which it is stated: 
-(Gen. 9:23) *... and they placed it upon the shoulder of both-of-them... 
-*Like Shem and Japheth, of whom it is stated: 
-(ibid) *And Shem and Japeth took the cloak... etc. 
-... and the’ervah*¹ *of their father they did not see...*
+(Gen. 9:23) *... and they placed it upon the shoulder of both-of-them...* 
+Like Shem and Japheth, of whom it is stated: 
+(ibid) *And Shem and Japeth took the cloak... etc.* 
+*... and the’ervah*¹ *of their father they did not see...*
 
 footnotes:
 ¹ tephilin
@@ -22162,8 +22162,8 @@ which ‘heats’ the body towards obscenity
 [Var. transgression¹ ], 
 and reveals obscenities in the world, 
 for it is from the aspect of the primordial snake, 
-of which it is stated: (Gen. 3:14) *... cursed are you of all beasts... 
-*And because he Ḥam is from its the snake’s side, 
+of which it is stated: (Gen. 3:14) *... cursed are you of all beasts...* 
+And because he Ḥam is from its the snake’s side, 
 (Gen. 9:25) he Noah said:*... cursed is Canaan... etc*.
 
 footnotes:
@@ -22193,10 +22193,10 @@ And furthermore:
 these are ‘the masters of gifts’, 
 who perform acts of kindness 
 – towards the Shekhinah, Who is poor – 
-which are: (Deut. 15:11) *... you shall surely open... 
-* (Deut. 15:10) *You shall surely give... 
-* (Deut. 15:14) *... you shall surely bestow... etc. 
-*– there are ten. 
+which are: (Deut. 15:11) *... you shall surely open...* 
+ (Deut. 15:10) *You shall surely give...* 
+ (Deut. 15:14) *... you shall surely bestow... etc.* 
+– there are ten. 
 And the companions have indeed established them, 
 those who are the Masters of the *Mishnah*.¹
 
@@ -22257,8 +22257,8 @@ footnotes:
 מימינו אש דת למו.
 
 
-It is this that is written: (Ps. 42:9) *By day, Y”Y shall command His kindness, 
-and at night His song is with me...* 
+It is this that is written: (Ps. 42:9) *By day, Y”Y shall command His kindness,* 
+*and at night His song is with me...* 
 these are the Written Torah and the Oral Torah, 
 which are granted from both-of-them, 
 it is this that is written: 
@@ -22324,8 +22324,8 @@ footnotes:
 ויהבין ליה למלכא
 
 
-Immediately: (Ez. 1:8) *And the hands of a man... 
-*– which are Ḥesed and Gevurah – 
+Immediately: (Ez. 1:8) *And the hands of a man...* 
+– which are Ḥesed and Gevurah – 
 would emerge from ‘the man’¹ who is ‘the Middle Pillar’², 
 to receive their gift, 
 and they give it to the King.
@@ -22403,8 +22403,8 @@ footnotes:
 At that time, 
 many ḥ*ayot*¹ open their hands, 
 of which is stated: 
-(Ez. 1:8) *And human hands beneath their wings... 
-*They give a gift to the soul of that person, 
+(Ez. 1:8) *And human hands beneath their wings...* 
+They give a gift to the soul of that person, 
 of many good presents, 
 of many levels of prophecy.
 
@@ -22561,7 +22561,7 @@ footnotes:
 
 
 [here is missing and it is found 
-in *Tiqqunim* of *Zohar*Ḥ*adash* 25c]
+in *Tiqqunim* of *Zohar* Ḥ*adash* 25c]
 
 
 ###### Tikkunei Zohar 37b:12
@@ -22575,7 +22575,7 @@ in *Tiqqunim* of *Zohar*Ḥ*adash* 25c]
 ולא ירוק ולא אוכם כלל.
 
 
-**At the** **beginning** of the will¹ of the King, 
+**At the beginning** of the will¹ of the King, 
 ‘a lamp of darkness’, 
 not white and not red, 
 and not green and not black at all.
@@ -22681,9 +22681,9 @@ footnotes:
 ושמים בזרת תכן 
 ודא אִ. 
 וכל בשליש עפר הארץ 
-ודא אְ****(נ"א אׂ ) 
+ודא אְ (נ"א אׂ ) 
 ושקל בפלס הרים 
-ודא****אֵ. 
+ודא אֵ. 
 וגבעות במאזנים 
 ודא אֻ
 
@@ -22691,16 +22691,16 @@ footnotes:
 And the mystery of this point, 
 is that it measures five colours. 
 And about them it is stated: 
-(Is. 40:12) *Who has measured the waters in His step 
-*– and this is אָ¹ 
-*gauged the Heavens with a span* *
-*– and this is אִ¹ 
+(Is. 40:12) *Who has measured the waters in His step* 
+– and this is אָ¹ 
+*gauged the Heavens with a span* 
+– and this is אִ¹ 
 placed *all in a measure the dust of the earth* 
 – this is אְ¹ [Var. אׂ] 
-*and has weighed the mountains with a scale 
-*– and this is אֵ¹ 
-*and hills in a balance 
-*– this is אֻ¹.
+*and has weighed the mountains with a scale* 
+– and this is אֵ¹ 
+*and hills in a balance* 
+– this is אֻ¹.
 
 footnotes:
 ¹ Aleph-qametz
@@ -22729,8 +22729,8 @@ This one ascends into the air,
 and this one goes to the north, 
 and this one to the south, 
 it is this that is written: 
-(Ecc. 1:6) *It goes to the south, and around about to the north... 
-*Two others go round and around towards east and west, 
+(Ecc. 1:6) *It goes to the south, and around about to the north...* 
+Two others go round and around towards east and west, 
 for they are all points like the waves of the sea, 
 this one rising and this one descending.
 
@@ -22874,8 +22874,8 @@ descending [Var. ḥ*ot* ] here to reveal the hidden mystery!
 And I am not doing this to adjure you for my own honour, 
 but for the honour of the Shekhinah, 
 to show the glory of this treasured, hidden point, 
-of which it is stated: (Job 28:21) *And it is unapparent to the eyes of all life... 
-*And upon it is stated: *A path the vulture knows not... etc.* (Job 28:7)
+of which it is stated: (Job 28:21) *And it is unapparent to the eyes of all life...* 
+And upon it is stated: *A path the vulture knows not... etc.* (Job 28:7)
 
 
 ###### Tikkunei Zohar 37b:28
@@ -22907,7 +22907,7 @@ And behold he then descended in a pillar of fire,
 which is the breath of the mouth, 
 in which angelic-beasts¹ run to-and-fro. 
 It is this that is written: 
-(Ez. 1:14) *... and the*ḥ*ayot ‘running and returning’... etc*.
+(Ez. 1:14) *... and the* ḥ*ayot ‘running and returning’... etc*.
 
 footnotes:
 ¹ ḥayot
@@ -22959,8 +22959,8 @@ footnotes:
 ***Be-REiShYT***¹ 
 – the word *BaT*¹ is contained there! 
 And this ‘daughter’ is the point concealed in the ‘air’¹. 
-About her it is stated: (Ps. 17:8) *Guard me as the pupil of the eye*¹ *... 
-*She is most certainly ‘hidden in the light’¹, 
+About her it is stated: (Ps. 17:8) *Guard me as the pupil of the eye*¹ *...* 
+She is most certainly ‘hidden in the light’¹, 
 and through Her is made AVYR¹.
 
 footnotes:
@@ -22991,16 +22991,16 @@ footnotes:
 
 
 And because of Her, it is stated: 
-(Ex. 3:2) *And an angel of Y”Y appeared to him, 
-in a flame of fire from the midst of the bush... 
-*Five times the word ‘bush’¹ is mentioned in that passage, 
+(Ex. 3:2) *And an angel of Y”Y appeared to him,* 
+*in a flame of fire from the midst of the bush...* 
+Five times the word ‘bush’¹ is mentioned in that passage, 
 and five times ‘light’¹ correspond to them, 
 in ‘the act of creation’, 
-and they are: (Gen. 1:3–5) *Let there be light... 
-and there was light... 
-the light for it was good... 
-ELQYM divided between the light... 
-And ELQYM called the light...*
+and they are: (Gen. 1:3–5) *Let there be light...* 
+*and there was light...* 
+*the light for it was good...* 
+*ELQYM divided between the light...* 
+*And ELQYM called the light...*
 
 footnotes:
 ¹ sneh
@@ -23013,7 +23013,7 @@ footnotes:
 
 
 ואינון *חמש תקונין דמדה 
-דאינון לקבליהו****אָ אֵ אֹ אִ אֻ.
+דאינון לקבליהו אָ אֵ אֹ אִ אֻ.
 
 
 And these are the five constructs of ‘the measure’, 
@@ -23040,17 +23040,17 @@ which correspond to 5 Alephs: אָ אֵ אֹ אִ אֻ
 
 
 And about them it is stated: 
-(Is. 40:12) *Who has measured the waters with His step 
-*– this is Ḥesed, 
-... *and the heavens He gauged with a span*¹ *... 
-*What is *zeret*¹ ? 
+(Is. 40:12) *Who has measured the waters with His step* 
+– this is Ḥesed, 
+... *and the heavens He gauged with a span*¹ *...* 
+What is *zeret*¹ ? 
 – this is Gevurah. 
-*... and all in a measure*¹ *...* *
-*– this is the Middle Pillar², which is ‘the third’ *sephirah* of seven, 
-... *and has weighed mountains in a scale... 
-*– this is Netzaḥ. 
-... *and hills in the balance 
-*– this is Hod.
+*... and all in a measure*¹ *...* 
+– this is the Middle Pillar², which is ‘the third’ *sephirah* of seven, 
+... *and has weighed mountains in a scale...* 
+– this is Netzaḥ. 
+... *and hills in the balance* 
+– this is Hod.
 
 footnotes:
 ¹ zeret
@@ -23132,16 +23132,16 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Ex. 26: 26–27) *And you shall make poles of acacia wood, 
-five for the planks of one side of the Tabernacle... 
-... and five poles for the planks of the other side of the Tabernacle... 
-... and five poles for the planks of the side of the Tabernacle 
-for the ‘rear-parts’ to the west. 
-... for the rear-parts* – these are ‘the thighs of truth’¹, 
+(Ex. 26: 26–27) *And you shall make poles of acacia wood,* 
+*five for the planks of one side of the Tabernacle...* 
+*... and five poles for the planks of the other side of the Tabernacle...* 
+*... and five poles for the planks of the side of the Tabernacle* 
+*for the ‘rear-parts’ to the west.* 
+*... for the rear-parts* – these are ‘the thighs of truth’¹, 
 ... *to the west*² – what is ‘to the west?’ – 
 this is the Higher Shekhinah, 
  that of which is stated: 
-(Ez. 1:22) *And the image upon the heads of the*ḥ*ayah, a firmament...*
+(Ez. 1:22) *And the image upon the heads of the* ḥ*ayah, a firmament...*
 
 footnotes:
 ¹ Netzaḥ-Hod
@@ -23199,8 +23199,8 @@ Woe to those who separate the sign of the covenant,
 ‘between waters and waters’, 
 and prevent seed from it, 
 for he returns the world to chaos and void. 
-And the mystery of the matter: (Is. 45:18) *... not for chaos did He create it, 
-for dwelling did He form it...*specifically.
+And the mystery of the matter: (Is. 45:18) *... not for chaos did He create it,* 
+*for dwelling did He form it...* specifically.
 
 
 ###### Tikkunei Zohar 38a:11
@@ -23254,8 +23254,8 @@ and has no other mystery in it.
 
 And they the two Torahs are ‘the two faces’, 
 they are the GaN¹² of weekly scriptural sections, 
-of which it is stated: (Song. 4:12) *A locked garden*¹ *is my sister the bride... 
-A locked garden...*– from the aspect of: ‘the closed letter Mem’³.
+of which it is stated: (Song. 4:12) *A locked garden*¹ *is my sister the bride...* 
+*A locked garden...* – from the aspect of: ‘the closed letter Mem’³.
 
 footnotes:
 ¹ garden
@@ -23277,8 +23277,8 @@ footnotes:
 
 Vav¹² is locked during the six days of the week. 
 It is this that is written: 
-(Ez. 46:1) *... it will be closed for the six days of the working week, 
-and on the Sabbath day it will be opened...*
+(Ez. 46:1) *... it will be closed for the six days of the working week,* 
+*and on the Sabbath day it will be opened...*
 
 footnotes:
 ¹ ו
@@ -23365,8 +23365,8 @@ so blessings are withheld from him
 
 
 And anyone who adds on the Sabbath, then: 
-(Is. 61:11) *... and like a garden, it shall cause its plants to flourish... 
-*So also, his good shall flourish.
+(Is. 61:11) *... and like a garden, it shall cause its plants to flourish...* 
+So also, his good shall flourish.
 
 
 ###### Tikkunei Zohar 38b:3
@@ -23398,9 +23398,9 @@ and Israel below rejoice from the splendour of Her glory.
 
 And when that closed Mem¹ becomes open, 
 it is only opened with appeasement. 
-As it says: (Song. 5:2) *... open for me my sister, 
-my beloved, my dove, my perfect one, 
-for my head is filled with dew...*
+As it says: (Song. 5:2) *... open for me my sister,* 
+*my beloved, my dove, my perfect one,* 
+*for my head is filled with dew...*
 
 footnotes:
 ¹ ם
@@ -23475,8 +23475,8 @@ footnotes:
 ודא נקודה דאת ב'.
 
 
-And because of this: *Open for me... 
-*– on the first day, 
+And because of this: *Open for me...* 
+– on the first day, 
 for the letter Yod¹, which is the vowel-point of the qametz¹, 
 *my sister...* 
 – on the second day, 
@@ -23485,15 +23485,15 @@ for the letter Yod¹, which is the vowel-point of the qametz¹,
 which is the Faithful ‘Shepherd’², 
 *my dove...* 
 – on the fourth day, 
-*my perfect one*² *... 
-*– on the fifth day. 
-(Lam. 4:22) *Completed*² *is your iniquity, O daughter of Zion...* *
-for my head...* (Song. 5:2) *
-*– on the sixth day, 
-for it is stated: (Gen. 47:31) *... and Israel bowed at the head of the bed 
-*– which is the sixth day. 
-*... filled with dew* (Song. 5:2) *
-*– on the seventh day. 
+*my perfect one*² *...* 
+– on the fifth day. 
+(Lam. 4:22) *Completed*² *is your iniquity, O daughter of Zion...* 
+*for my head...* (Song. 5:2) 
+– on the sixth day, 
+for it is stated: (Gen. 47:31) *... and Israel bowed at the head of the bed* 
+– which is the sixth day. 
+*... filled with dew* (Song. 5:2) 
+– on the seventh day. 
 This is surely the drop Yod¹, 
 and this is the dagesh point of the letter Beiyt¹.
 
@@ -23559,16 +23559,16 @@ footnotes:
 וכתי' תפלה למשה איש האלקים וכו'.
 
 
-(Song. 4:12) *... a locked wave*¹ *... 
-Gal*¹ is like *galgal*¹, 
+(Song. 4:12) *... a locked wave*¹ *...* 
+*Gal*¹ is like *galgal*¹, 
 it hints that in it is a sealed wellspring, 
 which is Yod², 
-and immediately: (Gen. 29:7) *... water the flock... 
-*which are the holy limbs, of which it is stated: 
-(Ez. 34:31) *And you are my flock, the flock of my pasture, you are man*¹ *... 
-*They are all shepherds, and Moses is above all of them, 
-for it is written: (Ex. 2:15) *And he sat by a well... 
-*And it is written: (Ps. 90:1) *A prayer for Moses, the man*¹ *of ELQYM... etc*.
+and immediately: (Gen. 29:7) *... water the flock...* 
+which are the holy limbs, of which it is stated: 
+(Ez. 34:31) *And you are my flock, the flock of my pasture, you are man*¹ *...* 
+They are all shepherds, and Moses is above all of them, 
+for it is written: (Ex. 2:15) *And he sat by a well...* 
+And it is written: (Ps. 90:1) *A prayer for Moses, the man*¹ *of ELQYM... etc*.
 
 footnotes:
 ¹ gal
@@ -23671,10 +23671,10 @@ footnotes:
 
 And it is ten. 
 And because of it, it is stated: 
-(Ex. 26:1) *Ten cubits*¹ *is the length of the plank... 
-AMOT*¹ are the same letters as *MEi-OT*¹ in reverse. 
-... *and a cubit and half a cubit, is the breadth of one plank... 
-*This is the mystery of ‘the dimensions of stature’, 
+(Ex. 26:1) *Ten cubits*¹ *is the length of the plank...* 
+*AMOT*¹ are the same letters as *MEi-OT*¹ in reverse. 
+... *and a cubit and half a cubit, is the breadth of one plank...* 
+This is the mystery of ‘the dimensions of stature’, 
 which extends upon the ‘line¹ of the measure’. 
 What is a *qav*¹ ? It is the letter Vav²³, 
 which is the measure of the entire dimension of ‘the body’.
@@ -23702,8 +23702,8 @@ footnotes:
 
 
 It is the measure between eye to eye, 
-and upon it is stated: (Ex. 8:15) *... it is the finger of ELQYM... 
-*It is the dimension of the length of the nose, 
+and upon it is stated: (Ex. 8:15) *... it is the finger of ELQYM...* 
+It is the dimension of the length of the nose, 
 and it is the dimension of each-and-every finger, 
 and the dimension between each finger – Vav¹². [Var. Yod¹² ]
 
@@ -23795,8 +23795,8 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Ex. 16:18) *And they measured with the’omer...* *
-*– this is the Higher Shekhinah, 
+(Ex. 16:18) *And they measured with the’omer...* 
+– this is the Higher Shekhinah, 
 Who is: (Ex. 16:16) *... the’omer for each head*¹, 
 which is ‘the skull¹ of the head’.
 
@@ -23884,7 +23884,7 @@ footnotes:
 
 ואיהו שיעור קומה. 
 דהכי אינון אתוון דמקוה קומה. 
-ואינון **ם**סתימא ברזא דא
+ואינון **ם** סתימא ברזא דא
 
 
 And it is the ‘dimension of stature’. 
@@ -23966,9 +23966,9 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Ex. 13:2) *Sanctify to me every first born, the breach of every womb... 
-*On this ‘joining’ of *Shavu’ot*¹, all the positive precepts merge, 
-(Ecc. 11:5) *... like the embryonic* *in a full belly...*
+(Ex. 13:2) *Sanctify to me every first born, the breach of every womb...* 
+On this ‘joining’ of *Shavu’ot*¹, all the positive precepts merge, 
+(Ecc. 11:5) *... like the embryonic in a full belly...*
 
 footnotes:
 ¹ Festival of Weeks
@@ -24154,9 +24154,9 @@ footnotes:
 בגין דאיהי בתולה ואיש לא ידעה.
 
 
-And about Her is stated: (Song. 4:12) *A locked garden is my sister the bride, 
-a locked wave, a sealed wellspring... 
-*Sealed, certainly! 
+And about Her is stated: (Song. 4:12) *A locked garden is my sister the bride,* 
+*a locked wave, a sealed wellspring...* 
+Sealed, certainly! 
 Because She is: (Gen. 24:16) *... a virgin, and no man had known her...*
 
 
@@ -24177,13 +24177,13 @@ Because She is: (Gen. 24:16) *... a virgin, and no man had known her...*
 
 
 And She is ‘the wisdom of Solomon’, 
-about which it is stated: (1 King. 5:10) *And the wisdom of Solomon increased... 
-*It became increased, from all the irrigation of 
+about which it is stated: (1 King. 5:10) *And the wisdom of Solomon increased...* 
+It became increased, from all the irrigation of 
 each-and-every *sephirah*, 
 by means of that channel, which is Vav¹, 
 until it reaches that higher fountain source, which is higher Yod¹ – 
-... *the wisdom of all the sons of the East... 
-*And at that time, She is made the crownlet² 
+... *the wisdom of all the sons of the East...* 
+And at that time, She is made the crownlet² 
 on the top of the letter Vav¹.
 
 footnotes:
@@ -24264,7 +24264,7 @@ footnotes:
 
 ולזמנין 
 איהי עטרה על רישא דאת ו' 
-כגוונא דא**** . 
+כגוונא דא . 
 ורזא דמלה נוטה שמים כיריעה. 
 ודא רזא דרישא דאת **א**.
 
@@ -24287,7 +24287,7 @@ footnotes:
 
 
 ולזמנין 
-נחית תחותוי כגוונא דא ****קמץ.
+נחית תחותוי כגוונא דא קמץ.
 
 
 And sometimes, 
@@ -24343,8 +24343,8 @@ footnotes:
 
 bread¹, 
 for thus is the word ḥ*olem*¹ – the reverse of the letters of LeHeM¹. 
-And this is: (Ps. 78:25) *The bread of angels has a man*¹ *eaten... 
-*Of which it is stated: (Ex. 15:3) *Y”Y is a ‘man of war’...*
+And this is: (Ps. 78:25) *The bread of angels has a man*¹ *eaten...* 
+Of which it is stated: (Ex. 15:3) *Y”Y is a ‘man of war’...*
 
 footnotes:
 ¹ leḥem
@@ -24367,9 +24367,9 @@ footnotes:
 
 From the aspect of Ḥokhmah, She is called ḥolem¹, 
 and from the aspect of the Middle Pillar, He is called shureq¹. 
-As it is stated: (Jer. 2:21) *And yet I planted you a noble vine*², *
-entirely a seed of truth 
-*– that of which it is stated: (Mic. 7:20) *Give truth to Jacob...*
+As it is stated: (Jer. 2:21) *And yet I planted you a noble vine*², 
+*entirely a seed of truth* 
+– that of which it is stated: (Mic. 7:20) *Give truth to Jacob...*
 
 footnotes:
 ¹ ֹ
@@ -24393,11 +24393,11 @@ footnotes:
 
 From its own aspect, She is called ḥireq¹, 
 – and with the letters reversed: ḥ*eqer*². 
-And because of Her is stated: (Job 11:7) *By searching*² *, will you find God? 
-*And She is (Ez. 1:22) *... the awesome ice*² *... 
-*– which is the third ‘Name’ of prayer, 
-of which it is stated: (Deut. 10:17) *... God, the great, the mighty, the nora*² *... 
-... the awesome*² *...*– this is the Middle Pillar.
+And because of Her is stated: (Job 11:7) *By searching*² *, will you find God?* 
+And She is (Ez. 1:22) *... the awesome ice*² *...* 
+– which is the third ‘Name’ of prayer, 
+of which it is stated: (Deut. 10:17) *... God, the great, the mighty, the nora*² *...* 
+*... the awesome*² *...* – this is the Middle Pillar.
 
 footnotes:
 ¹ ִ
@@ -24444,8 +24444,8 @@ footnotes:
 
 
 As the Masters of the Mishnah have established:¹ 
-(Ps. 97:11) *A light is planted for the righteous... 
-*And this is the ‘light that is hidden for the righteous’.
+(Ps. 97:11) *A light is planted for the righteous...* 
+And this is the ‘light that is hidden for the righteous’.
 
 footnotes:
 ¹ See BT Ta’anit 15a
@@ -24493,8 +24493,8 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Song. 2:5) *Support me among barrels... 
-*And when it descends below tzerei¹, 
+(Song. 2:5) *Support me among barrels...* 
+And when it descends below tzerei¹, 
 it is made into a segol¹, 
 and about it is stated:... *furnish me with apples*.
 
@@ -24610,8 +24610,8 @@ footnotes:
 
 And when She joins with Him, She is made into a segol¹. 
 That which was tzereiy¹, is made into *tziyeyr*². 
-It is this that is written: (Gen. 2:7) *And Y”Y ELQYM formed*² *the human, 
-dust from the ground... etc*.
+It is this that is written: (Gen. 2:7) *And Y”Y ELQYM formed*² *the human,* 
+*dust from the ground... etc*.
 
 footnotes:
 ¹ ֶ
@@ -24635,11 +24635,11 @@ footnotes:
 ובגין דא אמרת כי חולת אהבה אני.
 
 
-(Gen. 2:9) *And Y”Y ELQYM caused to sprout, from the ground, 
-every pleasant-looking tree... etc*. 
+(Gen. 2:9) *And Y”Y ELQYM caused to sprout, from the ground,* 
+*every pleasant-looking tree... etc*. 
 – this is a righteous person, 
-he is (Gen. 1:11) *... a fruit tree making fruit to its kind... 
-*And in this place, 
+he is (Gen. 1:11) *... a fruit tree making fruit to its kind...* 
+And in this place, 
 it is Her love, 
 in the joining and unity with Her Husband, 
 and because of this She says: (Song. 2:5) *... for I am love-sick*.
@@ -24666,8 +24666,8 @@ the flow of the vowel-points is interrupted,
 from the letters which are included in the Lower Shekhinah, 
 and She remains dry [in them]. 
 At that time, what is written of shureq¹ and ḥireq¹ ? 
-(Lam. 2:16) *... they hissed*² *and gnashed*² *teeth, 
-they said ‘we have swallowed...’*
+(Lam. 2:16) *... they hissed*² *and gnashed*² *teeth,* 
+*they said ‘we have swallowed...’*
 
 footnotes:
 ¹ ּ
@@ -24735,7 +24735,7 @@ footnotes:
 
 
 These letters are angelic-beasts¹, 
-of whom it is stated: (Ez. 1:14) *And the*ḥ*ayot were ‘rushing and returning’...* 
+of whom it is stated: (Ez. 1:14) *And the* ḥ*ayot were ‘rushing and returning’...* 
 – rushing with *dagesh*, 
 returning with *rapheh*.
 
@@ -24769,7 +24769,7 @@ letters in action,
 for there, the vowel-points depend upon speech, 
 letters upon deed, 
 7 Zayins are like this ש² ² 
-so it is that the****ז²³, the seventh, 
+so it is that the ז²³, the seventh, 
 do not require crowns, like] 
 the crownlets¹.
 
@@ -24887,8 +24887,8 @@ footnotes:
 Of that of which it is stated: (Ḥab. 3:10) *Rom*¹ *has lifted its hands*. 
 And because of that it is stated:² ‘To whom does one raise hands? 
 To the High-One¹ of the heavens...’ 
-It is this that is written: *Heaven has lifted its ‘hands’... 
-*And what are they? 
+It is this that is written: *Heaven has lifted its ‘hands’...* 
+And what are they? 
 YOD QE VAV QE³ 
 which is Ḥokhmah – the power¹ of ‘what’¹³. 
 And about it is stated:
@@ -24915,8 +24915,8 @@ footnotes:
 ה"גיד לעמו
 
 
-(Ps. 111:6) *The power*¹ *of His deeds, 
-He has related to His people*.
+(Ps. 111:6) *The power*¹ *of His deeds,* 
+*He has related to His people*.
 
 footnotes:
 ¹ ko-aḥ
@@ -24988,8 +24988,8 @@ footnotes:
 
 And because of this: *You are Y”Y my God*. (Is. 25:1) 
 And what is *You*? 
-That of which is stated: (Ps. 93:2) *Established*¹ *is Your throne of then*¹ *, 
-You are eternal...*
+That of which is stated: (Ps. 93:2) *Established*¹ *is Your throne of then*¹ *,* 
+*You are eternal...*
 
 footnotes:
 ¹ nakhon
@@ -25014,7 +25014,7 @@ footnotes:
 דסלקין לחושבן אמ"ן.
 
 
-And what is**NaKhON¹ ? 
+And what is NaKhON¹ ? 
 This first Nun² of *nakhon* is the Faithful-One¹ ‘seated’, 
 and second Nun² of *nakhon* is the Faithful-One ‘standing’. 
 In the middle: Khaf Vav³ – it is this that is written: 
@@ -25082,10 +25082,10 @@ footnotes:
 
 
 And because of that, it is stated: 
-(Ps. 93:2) *Established is Your throne from then, 
-You are eternal... 
-*And of that: (Lam. 5:19) *You Y”Y, You shall dwell forever... 
-You*¹ – that of which it is stated:² 
+(Ps. 93:2) *Established is Your throne from then,* 
+*You are eternal...* 
+And of that: (Lam. 5:19) *You Y”Y, You shall dwell forever...* 
+*You* ¹ – that of which it is stated:² 
 ‘Our Father, our King, our Father are You!’ 
 And what is meant by ‘our Father’? 
 The Merciful Father.
@@ -25136,8 +25136,8 @@ And because of that, it is stated at that time:
 *You Y”Y shall sit forever, Your throne is for every generation*. 
 And what is: *for every generation*? 
 It is that of which it is stated: 
-(Ecc. 1:4) *A generation goes, and a generation comes, 
-and the earth* *stands forever*.
+(Ecc. 1:4) *A generation goes, and a generation comes,* 
+*and the earth stands forever*.
 
 footnotes:
 ¹ ’amidah
@@ -25172,8 +25172,8 @@ footnotes:
 שבדף*)
 
 
-[Var. This teaching belongs at: *She continued to give birth... 
-*which is on p* ]
+[Var. This teaching belongs at: *She continued to give birth...* 
+which is on p* ]
 
 
 ###### Tikkunei Zohar 40a:12
@@ -25205,8 +25205,8 @@ footnotes:
 Come see: 
 No man can ‘produce favour’ from Y”Y except with ‘this’¹², 
 upon which it is stated: 
-(Prov. 18:22) *He who has found a woman has found goodness, 
-and he has produced favour from Y”Y*.
+(Prov. 18:22) *He who has found a woman has found goodness,* 
+*and he has produced favour from Y”Y*.
 
 footnotes:
 ¹ zot
@@ -25226,11 +25226,11 @@ footnotes:
 דאינון כ"ח עת.
 
 
-And this is: (Ps. 119:126) *It is time to act for Y”Y... 
-*And there are many ‘times’. 
+And this is: (Ps. 119:126) *It is time to act for Y”Y...* 
+And there are many ‘times’. 
 And about them it is stated: 
-(Lev. 16:2) *... and he shall not come at just any time... 
-*And Solomon said: (Ecc. 3:4) *... and a time to laugh... etc*. 
+(Lev. 16:2) *... and he shall not come at just any time...* 
+And Solomon said: (Ecc. 3:4) *... and a time to laugh... etc*. 
 which are 28¹¹ r28› occurrences of ‘*time*’¹.
 
 footnotes:
@@ -25250,8 +25250,8 @@ footnotes:
 
 
 And about this, the blessed Holy One said: 
-*And he shall not come at just any time to the sacred...* (Lev. 16:2) *
-*– which is: (Jer. 2:3) *Holy is Israel to Y”Y*.
+*And he shall not come at just any time to the sacred...* (Lev. 16:2) 
+– which is: (Jer. 2:3) *Holy is Israel to Y”Y*.
 
 
 ###### Tikkunei Zohar 40a:16
@@ -25278,15 +25278,15 @@ And about this, the blessed Holy One said:
 And when the Shekhinah, who is called *zot*¹, is with Israel 
 – as it says: (Lev. 26:44) *And also even ‘this’*¹ *, when they are... etc*. – 
 what are they saying to Her? 
-(Song. 6:1) *Whence has your beloved gone, O beautiful among women? 
-To where has your beloved turned, that we may seek Him with You? 
-*– with many supplications and prayers, 
+(Song. 6:1) *Whence has your beloved gone, O beautiful among women?* 
+*To where has your beloved turned, that we may seek Him with You?* 
+– with many supplications and prayers, 
 with *tzitzit* and *tephilin*, 
 with Sabbaths and with festivals, 
 for about them it is stated: 
-(Ex. 31:17) *Between Me and between the Children of Israel, 
-it is an everlasting sign 
-*– the sign of the covenant of circumcision 
+(Ex. 31:17) *Between Me and between the Children of Israel,* 
+*it is an everlasting sign* 
+– the sign of the covenant of circumcision 
 – the sign of Sabbath and festivals 
 – and the sign of the phylacteries¹.
 
@@ -25309,10 +25309,10 @@ footnotes:
 
 
 About Her it is stated: 
-(Ps. 32:6) *Upon ‘this’*¹ *should every pious-one pray to You, 
-at the time of Your finding*, 
-(Prov. 18:22) *And he who has found a woman has found goodness, 
-and has produced favour from Y”Y*.
+(Ps. 32:6) *Upon ‘this’*¹ *should every pious-one pray to You,* 
+*at the time of Your finding*, 
+(Prov. 18:22) *And he who has found a woman has found goodness,* 
+*and has produced favour from Y”Y*.
 
 footnotes:
 ¹ zot
@@ -25350,8 +25350,8 @@ footnotes:
 
 And David, with *zot*, produced favour from Y”Y, 
 when he made war with his enemies. 
-As it says: (Ps. 27:3) *If a camp would encamp against me... etc., 
-... in ‘this’*¹ *will I trust*.
+As it says: (Ps. 27:3) *If a camp would encamp against me... etc.,* 
+*... in ‘this’*¹ *will I trust*.
 
 footnotes:
 ¹ zot
@@ -25370,10 +25370,10 @@ footnotes:
 
 
 And the prophet, when he saw Israel in exile, 
-saw no respite for them except for the sake of*zot*¹. 
+saw no respite for them except for the sake of *zot*¹. 
 [and the redemption of Israel will not come except through ‘this’] 
-It is this that is written: (Lam. 3:21) *‘This’*¹ *I shall return to my heart, 
-therefore, I shall hope*.
+It is this that is written: (Lam. 3:21) *‘This’*¹ *I shall return to my heart,* 
+*therefore, I shall hope*.
 
 footnotes:
 ¹ ‘this’
@@ -25389,7 +25389,7 @@ footnotes:
 הה"ד וזאת ליהודה.
 
 
-And Judah was not blessed except through*zot*. 
+And Judah was not blessed except through *zot*. 
 It is this that is written: (Deut. 33:7) *And ‘this’*¹ *to Judah...*
 
 footnotes:
@@ -25405,7 +25405,7 @@ footnotes:
 וזאת הברכה.
 
 
-And Moses did not bless Israel except with*zot*: 
+And Moses did not bless Israel except with *zot*: 
 (Deut. 33:1) *And ‘this’*¹ *is the blessing...*
 
 footnotes:
@@ -25423,8 +25423,8 @@ footnotes:
 
 
 And whoever does (Ex. 7:23) *not set his heart also to ‘this’,*¹, 
-about him it is written: (Ps. 92:7) *An ignoramus will not know, 
-and a fool will not understand ‘this’*¹.
+about him it is written: (Ps. 92:7) *An ignoramus will not know,* 
+*and a fool will not understand ‘this’*¹.
 
 footnotes:
 ¹ zot
@@ -25447,8 +25447,8 @@ footnotes:
 And since the human produces its will through Her, 
 and comprehends the Name through Her 
 – which is the mystery of: 
-*Upon this should every pious-one pray...* (Ps. 32:6) *
-*– upon ‘this’¹ specifically! – 
+*Upon this should every pious-one pray...* (Ps. 32:6) 
+– upon ‘this’¹ specifically! – 
 for the sake of Ha-Shem Who is upon ‘this’¹.
 
 footnotes:
@@ -25552,8 +25552,8 @@ which is Malkhut towards those below,
 then all the *sephirot* are included with it², 
 and they are called ‘righteous’ after His Name.³ 
 Ha-Shem is called *tzadiq*¹ for its sake, 
-as is stated: (Ps. 145:17) *Righteous*¹ *is Y”Y in all His ways... 
-*and He is merciful towards His creatures in ‘charity’¹.
+as is stated: (Ps. 145:17) *Righteous*¹ *is Y”Y in all His ways...* 
+and He is merciful towards His creatures in ‘charity’¹.
 
 footnotes:
 ¹ tzadiq
@@ -25574,10 +25574,10 @@ footnotes:
 צ' אמנים. 
 ד' קדושות. 
 ק' ברכות 
-**ה**חמשה חומשי תורה
+**ה** חמשה חומשי תורה
 
 
-There is no*tzedaqah*¹ but prayer: 
+There is no *tzedaqah*¹ but prayer: 
 Tzadi²³ amens, 
 Dalet²³ sanctifications, 
 Quph²³ blessings, 
@@ -25607,8 +25607,8 @@ footnotes:
 וילבש צדקה כשריין
 
 
-And this is: (Prov. 14:34) *Righteousness*¹ *shall elevate a nation... 
-*And about it, it was said of Abraham: 
+And this is: (Prov. 14:34) *Righteousness*¹ *shall elevate a nation...* 
+And about it, it was said of Abraham: 
 (Gen. 15:6) *... and He counted it for him as righteousness*. 
 And when He desires it, it is stated of it: 
 (Is. 59:17) *He has dressed in righteousness as armour...*
@@ -25628,7 +25628,7 @@ footnotes:
 היא כובע על ראש צדיק 
 אות ברית 
 עטרה בראש כל צדיק. 
-ומצד **ו**נאמר בה 
+ומצד **ו** נאמר בה 
 ארוכה מארץ מדה. 
 מצד **ה** עליונה 
 ורחבה מני ים.
@@ -25641,8 +25641,8 @@ She is ‘the hat upon the head of the Righteous-One’,
 – the sign of the covenant – 
 ‘the crown upon the head of every righteous person’.⁴ 
 And from the aspect of ו¹ it is said of it: 
-(Job 11:9) *Longer than the earth is its measure... 
-*from the aspect of the upper ה¹, 
+(Job 11:9) *Longer than the earth is its measure...* 
+from the aspect of the upper ה¹, 
 ... *and broader than the sea*.
 
 footnotes:
@@ -25691,8 +25691,8 @@ footnotes:
 
 And Malkhut is the imagination¹ of all of them, 
 as it says: (Hos. 12:11) *... and by the hand of the prophets I shall be imagined*¹. 
-As the prophet has said: (ibid.) *And I spoke upon the prophets... etc., 
-*for it is like the looking-glass, in which all faces are seen, 
+As the prophet has said: (ibid.) *And I spoke upon the prophets... etc.,* 
+for it is like the looking-glass, in which all faces are seen, 
 so do all the *sephirot* show through it, 
 their power, and their image and their form, 
 to each prophet according to his comprehension of what is above.
@@ -25721,7 +25721,7 @@ And similarly, below,
 She is enclothed in the Throne of Glory, 
 and in all the angels, 
 and the *ophanim*, 
-the holy**ḥ*ayot*, 
+the holy ḥ*ayot*, 
 and in all the firmaments, 
 and the thrones that are in them, 
 and the angels suspended therefrom.
@@ -25738,8 +25738,8 @@ and the angels suspended therefrom.
 
 
 For there are angels that are higher than them, 
-as it is said: (Ecc. 5:7) *... for the higher over the high waits, 
-and there are higher-ones over them*.
+as it is said: (Ecc. 5:7) *... for the higher over the high waits,* 
+*and there are higher-ones over them*.
 
 
 ###### Tikkunei Zohar 40b:11
@@ -25843,8 +25843,8 @@ footnotes:
 כי אם בזאת.
 
 
-And about this did the prophet say: (Jer. 19:22–23) *Let not the boaster boast... 
-... except in ‘this’*¹.
+And about this did the prophet say: (Jer. 19:22–23) *Let not the boaster boast...* 
+*... except in ‘this’*¹.
 
 footnotes:
 ¹ zot
@@ -26112,7 +26112,7 @@ footnotes:
 And it includes the first three blessings of prayer, 
 and the three last. 
 And it includes two: Vav-Vav¹², 
-of which it is stated: (Ex. 28) *... upon* *its two edges, and it is joined*, 
+of which it is stated: (Ex. 28) *... upon its two edges, and it is joined*, 
 which are [Var. and they are] the 12 blessings of prayer, 
 that are called ‘the middle-ones’. 
 And all are 18³³ blessings, 
@@ -26146,8 +26146,8 @@ footnotes:
 
 And this is ‘the dimension of stature’, 
 of which it is stated: 
-(Ex. 26:16) *Ten cubits is the length of the plank... 
-*With what does it add up to ten? 
+(Ex. 26:16) *Ten cubits is the length of the plank...* 
+With what does it add up to ten? 
 With the letter Yod¹².
 
 footnotes:
@@ -26163,7 +26163,7 @@ footnotes:
 **קם** סבא חד פתח ואמר 
 ודאי ה' אית בה תלת ווי"ן 
 דאינון ח"י ברכאן: 
-כגוונא דא**** . 
+כגוונא דא . 
 דאתמר בהון 
 וברכות לראש צדיק.
 
@@ -26244,8 +26244,8 @@ The Vav¹ which is between Hei-Hei¹ is the ‘dimension of stature’,
 and it is a cubit² 
 and amounts [Var. which amounts], through the letter Yod¹³, 
 to ten cubits, 
-of which is stated: (Ex. 26:16) *... ten cubits is the length of a plank, 
-and a cubit and half a cubit is the width of one plank*. 
+of which is stated: (Ex. 26:16) *... ten cubits is the length of a plank,* 
+*and a cubit and half a cubit is the width of one plank*. 
 This is Vav¹ and Yod¹, 
 which is in the mystery of the letter Zayin¹, 
 through which all ‘crownlets’² are called.
@@ -26278,9 +26278,9 @@ footnotes:
 (Ex. 28:7) *... two shoulder pieces adjoining*, 
 – this is ‘the higher shoulder’ and ‘the lower shoulder’, 
 which are right and left, and they are Hei-Hei¹, 
-... *to its two edges...*– these are Vav-Vav¹, 
+... *to its two edges...* – these are Vav-Vav¹, 
 and with them Hei-Hei¹ is joined. 
-And because of this:... *to* *its two ends, and it is joined*.
+And because of this:... *to its two ends, and it is joined*.
 
 footnotes:
 ¹ ה־ה
@@ -26397,10 +26397,10 @@ footnotes:
 ה' אצבעאן דיד שמאלא
 
 
-(Ex. 26:26–27) *And five poles to the planks of one side of the Tabernacle 
-*– they are the five fingers of the right hand, 
-*... and five poles to the planks of the other side of the Tabernacle 
-*– the 5 fingers of the left hand.
+(Ex. 26:26–27) *And five poles to the planks of one side of the Tabernacle* 
+– they are the five fingers of the right hand, 
+*... and five poles to the planks of the other side of the Tabernacle* 
+– the 5 fingers of the left hand.
 
 
 ###### Tikkunei Zohar 41a:13
@@ -26505,11 +26505,11 @@ footnotes:
 
 
 An olive from the olives – this is the Righteous-One¹, 
-of which it is stated: (Ex. 27:20) *... pure olive oil, crushed... 
-*For it grinds up with these letters [Var. olives], 
+of which it is stated: (Ex. 27:20) *... pure olive oil, crushed...* 
+For it grinds up with these letters [Var. olives], 
 which are the limbs of the body. 
 And this is the covenant of circumcision, 
-in relation to the Shekhinah which is called**GaD.
+in relation to the Shekhinah which is called GaD.
 
 footnotes:
 ¹ Yesod
@@ -26529,8 +26529,8 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Num. 11:7) *And the manna was as coriander*¹ *seed... 
-*with that Yod² it is made into GYD¹. 
+(Num. 11:7) *And the manna was as coriander*¹ *seed...* 
+with that Yod² it is made into GYD¹. 
 And why is she called *gad*¹ ? 
 Because She is comprised of the 7 *sephirot*, 
 which equal the numeric-value of *gad*³¹.
@@ -26563,12 +26563,12 @@ footnotes:
 
 And why is it called manna¹ ? 
 Because they all: (Ex. 16:15) *... did not know what it is*¹. 
-For the blessed Holy One caused**MaN¹ to descend for them, 
+For the blessed Holy One caused MaN¹ to descend for them, 
 which is like white coriander seed: 
-(Num. 11:7) *... and its colour as the colour of bdellium 
-*– which is white from the right-hand side, 
-(Ex. 16:31) *... and its taste was like wafers made with honey 
-*– from the left-hand side. 
+(Num. 11:7) *... and its colour as the colour of bdellium* 
+– which is white from the right-hand side, 
+(Ex. 16:31) *... and its taste was like wafers made with honey* 
+– from the left-hand side. 
 *Mah-hu*¹ – comprised of ten letters 
 which are:
 
@@ -26595,7 +26595,7 @@ footnotes:
 
 YOD QE VAV QE¹ 
 – and this is the manna of the Torah, 
-which adds up to the numeric-value of*mah*²¹, 
+which adds up to the numeric-value of *mah*²¹, 
 and they did not know ‘*what*’² *it was*.
 
 footnotes:
@@ -26618,8 +26618,8 @@ footnotes:
 
 And the mixed multitude demanded flesh, 
 and He gave it to them – and what is written? 
-(Num. 11:33) *The flesh was still between their teeth, 
-before it had been chewed, and the anger of Y”Y... etc*.
+(Num. 11:33) *The flesh was still between their teeth,* 
+*before it had been chewed, and the anger of Y”Y... etc*.
 
 
 ###### Tikkunei Zohar 41b:3
@@ -26677,7 +26677,7 @@ footnotes:
 
 
 And this mystery has been transmitted to the wise of heart. 
-And this*basar*¹ in reverse is *shever*¹¹, 
+And this *basar*¹ in reverse is *shever*¹¹, 
 and upon it is stated: (Gen. 42:19) *... provision*¹ *for the hunger of your houses*. 
 If they merited, then the meat was holy, for it is stated of it: 
 (Job 19:26) *... and from my flesh I shall perceive God...*
@@ -26761,8 +26761,8 @@ footnotes:
 
 
 Every Name Of ten is of the Lower Shekhinah¹, 
-which is: (Num. 28:5) *And a tenth of an eiphah of fine flour... 
-*and through Her, tithes are taken, 
+which is: (Num. 28:5) *And a tenth of an eiphah of fine flour...* 
+and through Her, tithes are taken, 
 and because She is inclusive of ten, it is stated of Her:² 
 ‘the Divine Presence³ does not reside in less than ten.’
 
@@ -26804,8 +26804,8 @@ this crownlet² is Yod¹,
 and its ‘thread’ is Vav¹. 
 And they the sages have actually established:³ 
 ‘They the men of Jericho would ‘wind around’ the *Shm’a*’, 
-with its following verse: (Deut. 6:5) *And you shall love...* *
-*And they would not interrupt between them, 
+with its following verse: (Deut. 6:5) *And you shall love...* 
+And they would not interrupt between them, 
 because the letter Yod¹ is a pearl stone, 
 holy, precious.
 
@@ -26871,7 +26871,7 @@ footnotes:
 דאינון שמע ישראל יי' אלקינו יי' אחד.
 
 
-The five stones are made*eḥad*¹. 
+The five stones are made *eḥad*¹. 
 The ‘winding’ of all of them is Vav²³, 
 which then comprises the six words of the unity, 
 which are: *Hear Israel Y”Y ELoQeYNU Y”Y One*.
@@ -27080,8 +27080,8 @@ the Highest of all high-ones.
 If you are saying that the thought of Adam ascended to there 
 – surely not! 
 For it is stated of him: 
-(Gen. 3:10) *... and I was afraid, for I was naked, and I hid... 
-*For the word ‘naked’¹ shows that he was stripped of his garment, 
+(Gen. 3:10) *... and I was afraid, for I was naked, and I hid...* 
+For the word ‘naked’¹ shows that he was stripped of his garment, 
 and because of that, it is stated of the Father of humanity: 
 ... *and I hid*, 
 and of the son: (Ex. 3:6) *... and Moses concealed...*’
@@ -27170,8 +27170,8 @@ And if not that ‘Repentance’¹ had stood by him, Adam,
 and had become exiled with him, 
 he would have become lost from everything. 
 And because of this: 
-(Ps. 130:3) *If You preserve sins, YaQ, Y”Y ‘who’ will stand? 
-*‘Who’¹² will stand, surely!
+(Ps. 130:3) *If You preserve sins, YaQ, Y”Y ‘who’ will stand?* 
+‘Who’¹² will stand, surely!
 
 footnotes:
 ¹ te-shuvah
@@ -27195,8 +27195,8 @@ footnotes:
 And because of this: 
 (Is. 50:1) *... and through your sins, your ‘mother’ was sent-away*, 
 – She of whom it is stated: 
-(Deut. 22:7) *You shall surely send-away*–*‘ET’*–*the mother...* 
-the direct-object signifier ‘*et*’**comes to include 
+(Deut. 22:7) *You shall surely send-away* – *‘ET’*– *the mother...* 
+the direct-object signifier ‘*et*’ comes to include 
 the Lower Shekhinah with Her.
 
 
@@ -27240,8 +27240,8 @@ footnotes:
 ואשתאר ה"ה
 
 
-And therefore: (Gen. 4:9) ... *Where*¹ *is Abel, your brother? 
-*And it is the A-Y from ADNY, 
+And therefore: (Gen. 4:9) ... *Where*¹ *is Abel, your brother?* 
+And it is the A-Y from ADNY, 
 and there remained D-N¹ from ADNY. 
 The sin of Adam caused the removal of Y-V from YQV”Q, 
 leaving H-H.’
@@ -27315,8 +27315,8 @@ And here is a mystery which has never been revealed until now.
 יקראני ואענהו.
 
 
-And this is: (Ps. 91:14–15) *... because he has known My Name. 
-He shall call Me, and I will answer him...*
+And this is: (Ps. 91:14–15) *... because he has known My Name.* 
+*He shall call Me, and I will answer him...*
 
 
 ###### Tikkunei Zohar 42a:10
@@ -27439,8 +27439,8 @@ footnotes:
 
 But of *this* א¹, 
 its end is like its beginning, and its beginning is like its end! 
-And of it, the Cause of causes has said: (Is. 44:6) *... I am first and I am last... 
-*And of the middle letter Vav¹:... *and besides Me there is no ELQYM*.*’*
+And of it, the Cause of causes has said: (Is. 44:6) *... I am first and I am last...* 
+And of the middle letter Vav¹:... *and besides Me there is no ELQYM*.*’*
 
 footnotes:
 ¹ Aleph
@@ -27577,8 +27577,8 @@ footnotes:
 
 
 And the final Hei¹ remained alone. 
-It is this that is written: (Lam. 1:1) *How She dwells alone... 
-*For at first: (Ruth 1:19) *And they went, the two of them...* 
+It is this that is written: (Lam. 1:1) *How She dwells alone...* 
+For at first: (Ruth 1:19) *And they went, the two of them...* 
 – Hei¹ and Hei¹.
 
 footnotes:
@@ -27638,8 +27638,8 @@ and yet She watches over them [Var. to watch over them] in exile.
 
 At that time, the blessed Holy One descends, 
 through all His letters that were withdrawn in exile. 
-It is this that is written: (Is. 42:8) *I am Y”Y, that is My Name, 
-and My glory I shall not give to another... etc*.’
+It is this that is written: (Is. 42:8) *I am Y”Y, that is My Name,* 
+*and My glory I shall not give to another... etc*.’
 
 
 
@@ -27681,8 +27681,8 @@ footnotes:
 
 
 ELQYM is the letters of MiY¹ ELeH¹ 
-About that, it is stated: (Is. 40:26) *Lift your eyes up high, 
-and see ‘Who’*¹ *has created ‘these’*¹.
+About that, it is stated: (Is. 40:26) *Lift your eyes up high,* 
+*and see ‘Who’*¹ *has created ‘these’*¹.
 
 footnotes:
 ¹ who-are
@@ -27696,8 +27696,8 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/42b:4](https://torahapp.org/share/book/Tikkunei%20Zohar/r/42b:4)
 
 
-**בראשיתּ. 
-**נחתו תמן תרין סבין. ואמרין 
+**בראשיתּ.** 
+נחתו תמן תרין סבין. ואמרין 
 אתעסקנא במה דהויתון 
 ואנן לא הוינן (נ״א ולא הוינן) 
 ודא ב׳ תרין ראשית
@@ -27766,7 +27766,7 @@ footnotes:
 *Be-REiShYT* – BaRA¹ ShYT¹ 
 – these are six elders. 
 And who are they? 
-(Gen. 1:1) *... the heavens* *and the earth*. 
+(Gen. 1:1) *... the heavens and the earth*. 
 Behold we are seven, 
 and three are hidden above them. 
  With these 7 elders and a daughter, 
@@ -27829,8 +27829,8 @@ And there are camps of angels,
 who are descending speedily to accept prayers, 
 from the aspect of the 50 letters, 
 with which Israel effect Unity in the *Shm’a* every day, 
-of which it is written: (Ex. 13:18) *... and ‘armed’*¹ *did they ascend, 
-the Children of Israel from the land of Egypt*.
+of which it is written: (Ex. 13:18) *... and ‘armed’*¹ *did they ascend,* 
+*the Children of Israel from the land of Egypt*.
 
 footnotes:
 ¹ ḥamushim
@@ -27869,8 +27869,8 @@ armed with the many sins of Israel.
 
 
 And there are ‘Masters of Prayer’, 
-and they gaze in meditation upon the Name **YHVH** **
-**– which is Binah – 
+and they gaze in meditation upon the Name **YHVH** 
+– which is Binah – 
 which descends upon them with the force of Gevurah.
 
 
@@ -27888,8 +27888,8 @@ which descends upon them with the force of Gevurah.
 
 They the enemy all fall from their existence, 
 and it is fulfilled of them: 
-(Ex. 15:1) *... a horse and its rider has He thrown into the sea... 
-*This is ‘the sea’¹² – the 50 gates of Binah, 
+(Ex. 15:1) *... a horse and its rider has He thrown into the sea...* 
+This is ‘the sea’¹² – the 50 gates of Binah, 
 the 50 letters of the recitation of the *Shm’a*.’
 
 footnotes:
@@ -27918,8 +27918,8 @@ after the one that trails after prayers that are weak,
 and which do not have permission to ascend with the others, 
 to fly upwards with them. 
 And because of those weak prayers, it is stated: 
-(Deut. 25:18) *... and all the weak among you trailed behind you... 
-*For: (Is. 11:6) *... a small child is leading them...*
+(Deut. 25:18) *... and all the weak among you trailed behind you...* 
+For: (Is. 11:6) *... a small child is leading them...*
 
 
 ###### Tikkunei Zohar 42b:14
@@ -27962,8 +27962,8 @@ until that prayer of the poor-one ascends.
 
 
 And because of this: 
-(Ps. 102:1) *A prayer of the pauper, when he enwraps... 
-*For all of them become enwrapped because of Her, 
+(Ps. 102:1) *A prayer of the pauper, when he enwraps...* 
+For all of them become enwrapped because of Her, 
 until She ascends with them, 
 for there is no separation in Her from them.
 
@@ -28071,8 +28071,8 @@ footnotes:
 But due to a scorpion it is removed, 
 and he does interrupt, and he flees from it. 
 It is this that is written: 
-(Gen. 39:12) *... and he abandoned* *his garment in her hand, 
-and he escaped and went outside*.
+(Gen. 39:12) *... and he abandoned his garment in her hand,* 
+*and he escaped and went outside*.
 
 
 ###### Tikkunei Zohar 42b:21
@@ -28105,7 +28105,7 @@ He said to them: ‘What is the meaning of:
 
 
 But the word *’aqrav*¹ is composed of: 
-the word *’aqar*¹ **and the letter Beiyt²¹ 
+the word *’aqar*¹ and the letter Beiyt²¹ 
 – for it has uprooted the house of the Shekhinah.
 
 footnotes:
@@ -28129,11 +28129,11 @@ footnotes:
  וינס ויצא החוצה
 
 
-And this is the meaning of *his garment 
-*– of the snake of idol worship. 
+And this is the meaning of *his garment* 
+– of the snake of idol worship. 
 When the snake comes to conjoin with the body 
 of a sleeping person 
-– for she, the brazen whore, said... *lie down with me*– 
+– for she, the brazen whore, said... *lie down with me* – 
 it is stated of the ‘sign of covenant’ of circumcision: 
 *... and he escaped and went outside*.’
 
@@ -28211,7 +28211,7 @@ driving a donkey after cattle.
 They said to him: 
 ‘What is:... *and he left his garment with her etc.*?’ 
 But the word *’aqrav*¹ is composed of: 
-*’aqar*¹ and the letter**Beiyt²¹ 
+*’aqar*¹ and the letter Beiyt²¹ 
 – for it has uprooted the house of the Shekhinah. 
 When it wants to be conjoined with the righteous, 
 one is required to desist from it and not to benefit from it, 
@@ -28247,8 +28247,8 @@ footnotes:
 from its skin. 
 “Go, Go!” we say to the Nazarite: 
 “Take a circuitous route! Do not approach the vineyard!”¹ 
-It is this that is written:... *and he left his garment with her... 
-*– the skin of the evil inclination, 
+It is this that is written:... *and he left his garment with her...* 
+– the skin of the evil inclination, 
 and this is the garment of the snake – idol worship – 
 when it comes to conjoin with the righteous, 
 and it says, “*lie with me*” – the brazen whore – then 
@@ -28452,8 +28452,8 @@ and all generations that came after him.
 And the daughter is upon the tower that hovers in the air, 
 and they announce, every day, in the firmament, 
 that whoever kills the snake, 
-shall be given to him for a wife: (Ps. 45:14) ... *the daughter of the king, inside, 
-her garment is of settings of gold*.
+shall be given to him for a wife: (Ps. 45:14) ... *the daughter of the king, inside,* 
+*her garment is of settings of gold*.
 
 
 ###### Tikkunei Zohar 43a:12
@@ -28473,8 +28473,8 @@ And this ‘gold’¹ is stands for:
 ‘Zayin’²³ 7 days of creation, 
 ‘Hei’²³ 5 mentions of light, 
 ‘Beiyt’² is the Beiyt of *Be-REiShYT*. 
-About that it is stated: (Song. 6:10) *... beautiful like the moon... 
-*‘The Oral Torah’ we call Her, in the Academy on high.
+About that it is stated: (Song. 6:10) *... beautiful like the moon...* 
+‘The Oral Torah’ we call Her, in the Academy on high.
 
 footnotes:
 ¹ ZaHaB
@@ -28533,16 +28533,16 @@ for the sake of the daughter of the King.
 דיליה (נ״א דילה) ודאי.
 
 
-(Ex. 2:12) *And he turned this way and that, 
-and he saw that there was no man 
-*– among them, that would kill the snake, 
+(Ex. 2:12) *And he turned this way and that,* 
+*and he saw that there was no man* 
+– among them, that would kill the snake, 
 until there arrived he Moses of whom it is stated: 
 *And he turned this way and that... and he smote the Egyptian*. (ibid.) 
-And thus is it stated: (Gen. 49:10) *... until Shiloh shall come... 
-*ShiYLoH¹ in numeric value is MoSheH², 
+And thus is it stated: (Gen. 49:10) *... until Shiloh shall come...* 
+ShiYLoH¹ in numeric value is MoSheH², 
 for it is his inheritance. 
 And because of this, it is stated for his sake: 
-...*until Shiloh shall come...* **similar to *she-lo*² 
+... *until Shiloh shall come...* similar to *she-lo*² 
 – ‘his’ [Var. hers] definitely!
 
 footnotes:
@@ -28621,8 +28621,8 @@ and in the firmament.
 
 
 And many masters of battle fight against him upon the sea, 
-as it says: (Ps. 104:26) *... there ships shall go... 
-*in the sea of the Torah, 
+as it says: (Ps. 104:26) *... there ships shall go...* 
+in the sea of the Torah, 
 for those ships are the eyes that look at the Torah, 
 and many of those ships have become wrecked, 
 and have fallen in the sea, 
@@ -28649,8 +28649,8 @@ footnotes:
 
 And he Moses, transfers Israel over it that they do not drown in it. 
 It is this that is written: 
-(Ex. 14:29) *And the Children of Israel walked upon dry land, 
-in-the-midst of the sea...*
+(Ex. 14:29) *And the Children of Israel walked upon dry land,* 
+*in-the-midst of the sea...*
 
 
 ###### Tikkunei Zohar 43a:21
@@ -28725,8 +28725,8 @@ the holy snake rules.
 
 
 And at that time, 
-[ (Ps. 104:25) *... wherein is a swarming without number, 
-small creatures with large*] 
+[ (Ps. 104:25) *... wherein is a swarming without number,* 
+*small creatures with large*] 
 ships shall travel confidently in the sea, 
 for they will not sink, 
 for the dominion of the tempest wind shall be removed, 
@@ -28756,15 +28756,15 @@ And He shall rejoice with them.
  דאיהו כליל שית סטרין.
 
 
-It is this that is written: (Ps. 48:14) *Give heed to its walls*¹ *etc. 
-*– “to joy”¹ it is written.² 
-(Ps. 104:27) *They all look to you with hope, 
-to give their food in its time,* *
-*[which are the ‘times’ of the Torah, 
+It is this that is written: (Ps. 48:14) *Give heed to its walls*¹ *etc.* 
+– “to joy”¹ it is written.² 
+(Ps. 104:27) *They all look to you with hope,* 
+*to give their food in its time,* 
+[which are the ‘times’ of the Torah, 
 as the sages of blessed memory have said:³ 
 ‘Did you establish times for the Torah?’] 
 which is ‘the time’ of the Righteous-One. 
-(Ps. 104:28) *You give them that they may gather*– this is the manna, 
+(Ps. 104:28) *You give them that they may gather* – this is the manna, 
 of which it is stated: (Ex. 16:26) *Six days shall you gather it... etc*. 
 – from the aspect of the Middle Pillar, 
 which is comprised of six sides.
@@ -28820,10 +28820,10 @@ on the shore of the sea.
 תרין קשקשוי תרין סמכי קשוט.
 
 
-The ‘*bariaḥ*¹ **snake’: 
+The ‘*bariaḥ*¹ snake’: 
 this is the one of whom it is stated: 
-(Ex. 26:28) *... the middle pole*¹ *within the planks... 
-*– and this is the Middle Pillar which is called ‘middle’¹, 
+(Ex. 26:28) *... the middle pole*¹ *within the planks...* 
+– and this is the Middle Pillar which is called ‘middle’¹, 
 because it is the Middle Pillar. 
 Its two ‘fins’, right and left, 
 are from where the Torah is given, 
@@ -28848,8 +28848,8 @@ footnotes:
 
 
 Higher Shekhinah is the sea. 
-Lower Shekhinah is: (Prov. 30:19) *The way of a ship, 
-in the heart*¹² *of the sea*, 
+Lower Shekhinah is: (Prov. 30:19) *The way of a ship,* 
+*in the heart* ¹² *of the sea*, 
 which is the 32 mentions of ELQYM in the act of creation.
 
 footnotes:
@@ -28869,11 +28869,11 @@ footnotes:
 דשכינתא.
 
 
-(Ps. 104:25) *... wherein is a swarming without number... 
-*– as it says: (Song. 6:8) *... and maidens without number etc.*, 
+(Ps. 104:25) *... wherein is a swarming without number...* 
+– as it says: (Song. 6:8) *... and maidens without number etc.*, 
 and they are ‘decisions of *halakhah*’, 
-which are: (Ps. 45:15) *... virgins following her, her companions... 
-*of the Shekhinah.
+which are: (Ps. 45:15) *... virgins following her, her companions...* 
+of the Shekhinah.
 
 
 ###### Tikkunei Zohar 43b:5
@@ -28921,8 +28921,8 @@ but he flew away, and they could not see him at all.
 But there are seven seas,¹ 
 and higher sea is above all of them, 
 and it is stated about it: 
-(Deut. 33:19) *... for the bounty of the seas will they suckle... 
-*To whom do they give suckle?’
+(Deut. 33:19) *... for the bounty of the seas will they suckle...* 
+To whom do they give suckle?’
 
 footnotes:
 ¹ See BT Baba Batra 74b
@@ -28951,16 +28951,16 @@ footnotes:
 
 
 He said to him: ‘My son, 
-(Zech. 4:2) *... seven into* *seven...*are*... tubes*. 
+(Zech. 4:2) *... seven into seven...* are*... tubes*. 
 And thus are the firmaments – seven into seven, 
 and thus are the mountains – seven into seven, 
 and so are the lands – seven into seven, 
 the settlements – seven into seven, 
 and their heads are two, 
 and the mystery of the matter: 
-(Gen. 7:9) *Two by two... 
-* (Gen. 7:2) *... seven by seven... 
-*and all are male and female, 
+(Gen. 7:9) *Two by two...* 
+ (Gen. 7:2) *... seven by seven...* 
+and all are male and female, 
 and above, is one that is concealed and hidden, 
 and so are the seven thrones – seven into seven, 
 seven chambers – seven into seven, 
@@ -29141,8 +29141,8 @@ upon whom it is stated
 
 **Arose** Rabbi Shim’on, 
 he opened a discourse, and said: 
-(Mic. 6:2) *Hear, O mountains, the ‘argument’*¹ *of Y”Y... 
-*Who is ‘argument’? 
+(Mic. 6:2) *Hear, O mountains, the ‘argument’*¹ *of Y”Y...* 
+Who is ‘argument’? 
 This is the Shekhinah, Who is *the RYV*¹ *of Y”Y* 
 – which is the same letters as RaBiY¹. 
 *RaV*¹¹: for the sake of Her children, She is ‘argument’, 
@@ -29182,9 +29182,9 @@ with all those Tannaim and Amoraim
 the six orders of the *Mishnah*, 
 for the sake of Her husband – Who is the Middle Pillar, 
 inclusive of six ‘orders’¹. 
-And about them it is stated: (Is. 27:5) *If they shall grasp my stronghold, 
-it shall make peace for me, peace it shall make for me... 
-*– two times peace: 
+And about them it is stated: (Is. 27:5) *If they shall grasp my stronghold,* 
+*it shall make peace for me, peace it shall make for me...* 
+– two times peace: 
 one in the Middle Pillar¹, 
 and one in the Righteous-One¹, 
 about which it is stated: 
@@ -29211,8 +29211,8 @@ footnotes:
 For in exile, it is stated of the Middle Pillar: 
 (Jer. 31:2) *From afar Y”Y appeared to me...* 
 whereas the Righteous-One is close to Her, 
-and it is stated because of it: (Prov. 27:10) *... better a close neighbour, 
-than a distant brother*.
+and it is stated because of it: (Prov. 27:10) *... better a close neighbour,* 
+*than a distant brother*.
 
 
 ###### Tikkunei Zohar 43b:20
@@ -29232,15 +29232,15 @@ than a distant brother*.
 ואלין תנאי״ם איתני״ם בהפוך
 
 
-And thus: *Hear, O mountains...* (Mic. 6:2) *
-*– these are the Patriarchs, 
-*the argument of Y”Y 
-*– this is the Shekhinah, 
+And thus: *Hear, O mountains...* (Mic. 6:2) 
+– these are the Patriarchs, 
+*the argument of Y”Y* 
+– this is the Shekhinah, 
 and She argues with the Patriarchs, 
 because they distance Her from Her husband, 
 for they are called ‘Amoraim’¹ 
-(Mic. 6:2) *And the mighty-ones*¹ *, foundations of the earth 
-*– these are the ‘Tannaim’¹, 
+(Mic. 6:2) *And the mighty-ones*¹ *, foundations of the earth* 
+– these are the ‘Tannaim’¹, 
 and these *TaNaYiM* are *EiTaNYM*¹ with a reversal of
 
 footnotes:
@@ -29272,8 +29272,8 @@ and they are Netzaḥ and Hod [righteous-ones],
 – the mighty-ones¹ of the world. 
 And behold, *EiYTaN*¹ in a switch of letters, is *TaNYA*¹, 
 which assists Him in exile, 
-and upon which it is stated: (Num. 24:21) ... *mighty is your dwelling place, 
-and your nesting*which you have*placed in the rock*.
+and upon which it is stated: (Num. 24:21) ... *mighty is your dwelling place,* 
+*and your nesting* which you have *placed in the rock*.
 
 footnotes:
 ¹ eiytanim
@@ -29360,8 +29360,8 @@ then they would not have toiled
 – Israel and the Tannaim and the Amoraim – 
 in the Oral Torah, which is ‘rock’, 
 but it is stated of it: 
-(Num. 20:8) *... and you shall speak to the rock, 
-and it shall give its waters...*–**without effort, 
+(Num. 20:8) *... and you shall speak to the rock,* 
+*and it shall give its waters...* – without effort, 
 and it would be fulfilled of them: 
 (Jer. 31:33) *And they shall no longer teach... etc*. 
 and water would emerge, 
@@ -29424,8 +29424,8 @@ and since the Shekhinah was there,
 he Moses should not have struck the rock, 
 because that was disrespectful to the Shekhinah, who was there, 
 as though it did not have the power to give water, 
-and this is: (Deut. 32:51) *... because you did not sanctify Me... 
-* (Num. 20:12) *... because you did not believe in Me to sanctify Me...*
+and this is: (Deut. 32:51) *... because you did not sanctify Me...* 
+ (Num. 20:12) *... because you did not believe in Me to sanctify Me...*
 
 
 ###### Tikkunei Zohar 44a:7
@@ -29462,13 +29462,13 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Gen. 1:9) *Let the waters be gathered, 
-from under the heavens to one place... etc*. 
+(Gen. 1:9) *Let the waters be gathered,* 
+*from under the heavens to one place... etc*. 
 ‘One’¹ is Malkhut, 
-...*and let the dry land be seen*– this is *sel’a*¹ 
+... *and let the dry land be seen* – this is *sel’a*¹ 
 – Metatron, for whose sake it is stated: 
-(Gen. 2:21) *... and He took one of his ribs*¹,*
-and He enclosed flesh beneath it...*
+(Gen. 2:21) *... and He took one of his ribs*¹, 
+*and He enclosed flesh beneath it...*
 
 footnotes:
 ¹ eḥad
@@ -29488,8 +29488,8 @@ footnotes:
 
 
 What is *flesh*¹ ? 
-It is that of which it is stated: (Gen. 6:3) ... *in that also he is*¹ *flesh...* *
-*And until he Moses caused Her to descend, 
+It is that of which it is stated: (Gen. 6:3) ... *in that also he is*¹ *flesh...* 
+And until he Moses caused Her to descend, 
 the ‘rock’ did not ascend and did not give its waters.
 
 footnotes:
@@ -29526,8 +29526,8 @@ footnotes:
 והא אוקמוהו.
 
 
-And the mystery of the matter: (Ex. 1:14) *And they embittered* *their lives, 
-with hard*¹ *work... etc*. – this is ‘questioning’¹, 
+And the mystery of the matter: (Ex. 1:14) *And they embittered their lives,* 
+*with hard* ¹ *work... etc*. – this is ‘questioning’¹, 
 *with mortar*¹ – this is ‘*a fortiori* argument’¹, 
 and they have already established this.
 
@@ -29556,11 +29556,11 @@ footnotes:
 
 And thus were Israel, 
 until he showed them the tree¹. 
-It is this that is written: (Ex. 15:25) *And Y”Y showed him a tree, 
-and he threw it into the water, 
-and the waters were sweetened... 
-*And this is: (Gen. 2:9) ... *the tree of life... 
-*– which grows upon that well-spring which is the Shekhinah. 
+It is this that is written: (Ex. 15:25) *And Y”Y showed him a tree,* 
+*and he threw it into the water,* 
+*and the waters were sweetened...* 
+And this is: (Gen. 2:9) ... *the tree of life...* 
+– which grows upon that well-spring which is the Shekhinah. 
 Yod² is the well-spring, 
 which irrigates the ‘tree’¹ that is Vav².
 
@@ -29585,8 +29585,8 @@ footnotes:
 
 And this Tree is as large as a distance of five-hundred years,¹ 
 which are Hei²³, 
-(Ex. 15:25) *... and the waters were sweetened 
-*– this is the latter Hei, 
+(Ex. 15:25) *... and the waters were sweetened* 
+– this is the latter Hei, 
 of which it is stated: (Ruth 1:20) *... call me bitter*⁴ *...*
 
 footnotes:
@@ -29613,8 +29613,8 @@ For the Lower Shekhinah,
 She is a garden spring that never ceases, 
 a drop that is drawn from the brain, 
 and many drops are drawn from it, 
-which are: (Ps. 45:15) *... virgins following her, 
-her companions...*
+which are: (Ps. 45:15) *... virgins following her,* 
+*her companions...*
 
 
 ###### Tikkunei Zohar 44a:15
@@ -29635,13 +29635,13 @@ her companions...*
 
 The skull is a ‘rock’¹, 
 and the well-spring inside it is the brain. 
-About these drops it is stated: (Ps. 127:5) *Happy is the man, 
-who has filled his quiver from them... etc*. 
-...*the enemies at the gate* – 
+About these drops it is stated: (Ps. 127:5) *Happy is the man,* 
+*who has filled his quiver from them... etc*. 
+... *the enemies at the gate* – 
 which is ‘the gate of the righteous’, 
 the holy sign of the covenant, 
-about which it is stated: (Ps. 118:20) *This is the gate of Y”Y, 
-the righteous shall enter through it*.
+about which it is stated: (Ps. 118:20) *This is the gate of Y”Y,* 
+*the righteous shall enter through it*.
 
 footnotes:
 ¹ sel’a
@@ -29664,14 +29664,14 @@ footnotes:
 
 
 And furthermore: 
-(Mic. 6:2) *Hear, O mountains, the argument of Y”Y... 
-*–**these are three Yods, 
-...*and the mighty-ones, the foundations of the earth 
-*– these are three Vavs. 
+(Mic. 6:2) *Hear, O mountains, the argument of Y”Y...* 
+– these are three Yods, 
+... *and the mighty-ones, the foundations of the earth* 
+– these are three Vavs. 
 all of which are alluded to, in: 
-(Ex. 14:19–21) ***V**a-yis’a*¹ *
-**V**a-yavo*¹ *... 
-**V**a-yeit*¹ *.*...
+(Ex. 14:19–21) ***V**a-yis’a*¹ 
+***V**a-yavo*¹ *...* 
+***V**a-yeit*¹ *.*...
 
 footnotes:
 ¹ And-it-travelled
@@ -29698,8 +29698,8 @@ And take the sling, which is the Shekhinah,
 [and surround it with a crownlet], 
 and shoot from it that stone – the holy drop, 
 about which it is stated: 
-(Gen. 2:6) *And a mist*¹ *would ascend from the earth... 
-*[and because of this:]
+(Gen. 2:6) *And a mist*¹ *would ascend from the earth...* 
+[and because of this:]
 
 footnotes:
 ¹ eid
@@ -29718,8 +29718,8 @@ footnotes:
 ומיד והשקה את כל פני האדמה.
 
 
-The ring has ascended from the Aleph¹ of *ZaRQ-**A**, 
-*to receive upon it the precious stone which is the ‘drop’, 
+The ring has ascended from the Aleph¹ of *ZaRQ-**A**,* 
+to receive upon it the precious stone which is the ‘drop’, 
 and immediately: (ibid.) *... and it irrigated all the face of the earth*.
 
 footnotes:
@@ -29820,7 +29820,7 @@ and its tip below.
 
 And when it descends, 
 it descends comprised of three drops. 
-At that time, it is stated of it: the cantillation *holekh* *segolta*¹. 
+At that time, it is stated of it: the cantillation *holekh segolta*¹. 
 And it is called Y-Y-Y¹ – with three Yods.
 
 footnotes:
@@ -30064,8 +30064,8 @@ so it surely is.
 
 And when YQV”Q is without Its Shekhinah, 
 it is stated of it: 
-(Deut. 4:24) ... *for Y”Y ELoQeYKha is a consuming fire... 
-*For It takes from Gevurah to burn the world: 
+(Deut. 4:24) ... *for Y”Y ELoQeYKha is a consuming fire...* 
+For It takes from Gevurah to burn the world: 
 Yod¹ is made into a burning coal, 
 Vav¹ is the flame of the coal, 
 Hei and Hei¹: one is the five colours, 
@@ -30090,8 +30090,8 @@ footnotes:
 
 
 And when higher Hei is withdrawn from lower Hei, 
-She says: (Song. 1:6) *Do not look at me for I am blackened... 
-*But when it shines with Her colours, 
+She says: (Song. 1:6) *Do not look at me for I am blackened...* 
+But when it shines with Her colours, 
 it is stated of Her: 
 (Gen. 9:16) *... And I shall see it to remember the eternal covenant*.
 
@@ -30148,8 +30148,8 @@ He said to them: ‘Patriarchs! O Patriarchs!
 Great mountains! Listen! 
 For of this stone, which was hewn from these your mountains, 
 which is the crown upon the head of all of them, 
-...*and the ‘mighty-ones’...* (ibid.) *
-*which is a crown upon them all, 
+... *and the ‘mighty-ones’...* (ibid.) 
+which is a crown upon them all, 
 She raises ‘an argument’ about you for the sake of Her Husband.
 
 
@@ -30245,8 +30245,8 @@ all avail themselves towards them, to take them.
 
 How much more so if the Shekhinah resides in his prayer, 
 and ascends to the blessed Holy One! 
-And the mystery of the matter: (Ps. 68:14) *If*¹ *you lie down between ‘lips’. 
-*Do not read *im*¹ but, rather, *eim*¹.
+And the mystery of the matter: (Ps. 68:14) *If*¹ *you lie down between ‘lips’.* 
+Do not read *im*¹ but, rather, *eim*¹.
 
 footnotes:
 ¹ im
@@ -30321,8 +30321,8 @@ She ascends with the Name that is called YQV”Q.
 
 
 And the mystery of the matter: 
-(Ps. 50:1) *EL ELQYM Y”Y spoke, 
-and He called the earth*.
+(Ps. 50:1) *EL ELQYM Y”Y spoke,* 
+*and He called the earth*.
 
 
 ###### Tikkunei Zohar 45a:8
@@ -30358,8 +30358,8 @@ footnotes:
 
 And the mystery of the matter, 
 is that he should pause¹ for an hour in his prayer, 
-because it is stated: (Gen. 24:21) *And the man was astonished*¹ *at her, silently... 
-*– He of Whom it is stated: (Ex. 15:3) *Y”Y is a man*¹ *of war...*
+because it is stated: (Gen. 24:21) *And the man was astonished*¹ *at her, silently...* 
+– He of Whom it is stated: (Ex. 15:3) *Y”Y is a man*¹ *of war...*
 
 footnotes:
 ¹ yish-hei
@@ -30398,8 +30398,8 @@ footnotes:
 
 And the mystery of the matter: 
 ‘A man is required to pause or: wait and a woman to precede’,¹ 
-as it says: (Lev. 12:2) *... woman when she conceives, 
-and gives birth to a male...*
+as it says: (Lev. 12:2) *... woman when she conceives,* 
+*and gives birth to a male...*
 
 footnotes:
 ¹ See BT Nidah 31b
@@ -30421,8 +30421,8 @@ footnotes:
 [And the mystery of the matter is: 
 ‘if a woman conceives first before the man, 
 she gives birth to a son’,¹ 
-and furthermore: (Ps. 136:23) *... that in our lowness He remembered us. 
-*And the mystery of the matter, is that in the lowness of a person, 
+and furthermore: (Ps. 136:23) *... that in our lowness He remembered us.* 
+And the mystery of the matter, is that in the lowness of a person, 
 He shall remember him for good.]
 
 footnotes:
@@ -30448,12 +30448,12 @@ footnotes:
 And furthermore: 
 If his prayer is fluent in his mouth, 
 it is the mystery of: 
-(Gen. 24:15) *And it was, before he had finished speaking, 
-and behold Rebeccah emerged... 
-*And the mystery of the matter: (Is. 65:24) 
-*And it shall be, before they shall call, 
-that I shall answer, 
-while they are yet speaking, I shall hear.*
+(Gen. 24:15) *And it was, before he had finished speaking,* 
+*and behold Rebeccah emerged...* 
+And the mystery of the matter: (Is. 65:24) 
+*And it shall be, before they shall call,* 
+*that I shall answer,* 
+*while they are yet speaking, I shall hear.*
 
 
 ###### Tikkunei Zohar 45a:14
@@ -30560,7 +30560,7 @@ which are: Y-A-Q-D-V-N-Q-Y.
 
 For at that time: 
 (Is. 58:9) *Then*¹ *you will call and Y”Y shall answer*. 
-...*and Y”Y* – He and His Court of Judgement, 
+... *and Y”Y* – He and His Court of Judgement, 
 and this is the Shekhinah, 
 [Var. and this is Higher Ḥokhmah and the Shekhinah] 
 [Var. Ḥokhmah] 
@@ -30584,8 +30584,8 @@ footnotes:
 
 
 And this is the mystery of: 
-(Ps. 68:14) *If you shall lie down between the ‘lips’*¹ *, 
-*which is the ‘offering’¹ of the blessed Holy One. 
+(Ps. 68:14) *If you shall lie down between the ‘lips’*¹ *,* 
+which is the ‘offering’¹ of the blessed Holy One. 
 For surely the Shekhinah is His ‘sacrificial-offering’¹, 
 and because of this, 
 they the sages established prayer in lieu of sacrifice.²
@@ -30606,8 +30606,8 @@ footnotes:
 העולה ודאי.
 
 
-‘ (Lev. 6:2) *She’* *is the burnt offering*¹ *
-*– the *‘olah*¹ certainly!
+‘ (Lev. 6:2) *She’ is the burnt offering*¹ 
+– the *‘olah*¹ certainly!
 
 footnotes:
 ¹ ’olah
@@ -30636,11 +30636,11 @@ Worthy is he who elevates Her towards Him appropriately,
 for He enquires of Her: 
 (Song, 3:6) *Who is ‘this’*¹ *rising*¹ *...* 
 – rising, certainly! 
-...*from the desert?...*– from the desert certainly! 
+... *from the desert?...* – from the desert certainly! 
 For his mouth which utters prayer, 
 the blessed Holy One considers as Mount Sinai, 
 and because of this: *Who is this that is rising from the desert? etc*. 
-...*perfumed with myrrh...*– this is the prayer of the morning service, 
+... *perfumed with myrrh...* – this is the prayer of the morning service, 
 established by Abraham, 
 who is myrrh.²
 
@@ -30669,15 +30669,15 @@ footnotes:
 
 
 And furthermore: 
-...*perfumed with myrrh... 
-* (Song. 1:13) *A bundle of myrrh is my beloved to me... 
-*– and this is Netzaḥ, 
+... *perfumed with myrrh...* 
+ (Song. 1:13) *A bundle of myrrh is my beloved to me...* 
+– and this is Netzaḥ, 
 which he elevates for Her on the right-hand side, 
 it is this that is written: 
 (Ps. 16:11) *... pleasantness in your right hand forever*¹. 
-(Song. 3:6) *... and frankincense...*– this is Hod, 
+(Song. 3:6) *... and frankincense...* – this is Hod, 
 which he elevates for Her in Gevurah. 
-*... over all the powder of the perfumer*– this is the Righteous-One, 
+*... over all the powder of the perfumer* – this is the Righteous-One, 
 which he elevates for Her in the Middle Pillar.
 
 footnotes:
@@ -30726,8 +30726,8 @@ and the wheels of the throne,
 are all aroused towards Her in joyous song, 
 and they all open their wings to receive Her, 
 and thus have they established: 
-(Ez. 1:11) *And their faces and their wings, 
-were separated from above...*
+(Ez. 1:11) *And their faces and their wings,* 
+*were separated from above...*
 
 
 ###### Tikkunei Zohar 45a:26
@@ -30762,8 +30762,8 @@ who does not fear any of the birds of the world.
 
 
 And She descends with much sustenance for Her children. 
-It is this that is written: (Deut. 32:11) *Like an eagle arouses its nest, 
-it hovers over its chicks...*
+It is this that is written: (Deut. 32:11) *Like an eagle arouses its nest,* 
+*it hovers over its chicks...*
 
 
 
@@ -30804,7 +30804,7 @@ to another She brings down sustenance of the body
 
 
 ד״א 
-**אֵם**תשכבון 
+**אֵם** תשכבון 
 דא אימא עלאה דאיהי צלותא דשבת. 
 דצריכין שפוון לקבלא לה בע״ש 
 דאיהי נשמת כל חי 
@@ -30813,7 +30813,7 @@ to another She brings down sustenance of the body
 
 
 Another word on the verse: 
-***Eim (Ps. 68:14)***¹ *if* *you will lie down*... 
+***Eim (Ps. 68:14)*** ¹ *if you will lie down*... 
 – this is Higher ‘Mother’¹, which is the Sabbath prayer 
 – whom the ‘lips’ are required to receive on the eve of Sabbath, 
 for She is ‘the soul of all life’¹, 
@@ -31068,7 +31068,7 @@ YQV”Q is in every place to receive Her.
 
 
 ד״א 
-**שׁמעוּ******הרים את ריב יי׳. 
+**שׁמעוּ** הרים את ריב יי׳. 
 מאן ריב יי׳ ומאן הרים 
 ריב ה׳ דא שכינתא. 
 הרים אלין אבהן. 
@@ -31078,11 +31078,11 @@ YQV”Q is in every place to receive Her.
 
 
 Another word: 
-(Mic. 6:2) ***Hear,** O mountains, the argument of Y”Y... 
-*What is ‘*the argument*¹ *of Y”Y*’? And who are *the mountains*? 
+(Mic. 6:2) ***Hear,** O mountains, the argument of Y”Y...* 
+What is ‘*the argument*¹ *of Y”Y*’? And who are *the mountains*? 
 The ‘argument of Ha*-Shem*’ is the Shekhinah, 
 *the mountains* are the Patriarchs, 
-*the argument*–**She is controversy and debate 
+*the argument* – She is controversy and debate 
 for the blessed Holy One, 
 over Her children who are in exile.
 
@@ -31123,8 +31123,8 @@ so that He should have mercy upon them.
 
 And the verse proves it since, 
 it is this that is written: 
-(Is. 27:5) *If he would grasp My stronghold, 
-he will make peace for Me, peace shall he make for Me* 
+(Is. 27:5) *If he would grasp My stronghold,* 
+*he will make peace for Me, peace shall he make for Me* 
 – two of *peace*: 
 one with the Shekhinah, 
 who argues with Him for the sake of the impoverished.
@@ -31204,13 +31204,13 @@ footnotes:
 
 
 And about them the two arguments it is stated: 
-(Deut. 17:8) *... words of arguments in your gates... 
-*And when both-of-them are arguing 
+(Deut. 17:8) *... words of arguments in your gates...* 
+And when both-of-them are arguing 
 for its sake, with the blessed Holy One, 
 then the blessed Holy One shouts towards Israel below: 
-*If he would grasp My stronghold, he will make peace for Me,* (Is. 27:5) *
-peace shall he make for Me 
-*– two of ‘peace’ – corresponding to two arguments.
+*If he would grasp My stronghold, he will make peace for Me,* (Is. 27:5) 
+*peace shall he make for Me* 
+– two of ‘peace’ – corresponding to two arguments.
 
 
 ###### Tikkunei Zohar 45b:20
@@ -31265,8 +31265,8 @@ who is ‘the life-force of the worlds’,
 
 And when the Righteous-One is outside his proper place, 
 it is stated of him: 
-(Ps. 2:12) *Desire ‘outside’*¹ *lest he become angry...* *
-*And when the Shekhinah is outside Her place, 
+(Ps. 2:12) *Desire ‘outside’*¹ *lest he become angry...* 
+And when the Shekhinah is outside Her place, 
 She is called *braiyta*.
 
 footnotes:
@@ -31435,8 +31435,8 @@ footnotes:
 
 And She is ‘a challenge’¹, 
 from the aspect of the right arm of the King. 
-It is this that is written: (Ex. 15:6) *Your right-arm Y”Y is adorned with power 
-*– *with power*¹ in Aramaic translation is ‘with might’¹.
+It is this that is written: (Ex. 15:6) *Your right-arm Y”Y is adorned with power* 
+– *with power*¹ in Aramaic translation is ‘with might’¹.
 
 footnotes:
 ¹ hatqaphah
@@ -31549,8 +31549,8 @@ footnotes:
 
 ‘Inconclusive’¹ 
 – is when the King withdraws from Her. 
-It is this that is written: (Ps. 39:3) *I was struck dumb, 
-I was silent from the good* – and in it is silent prayer. 
+It is this that is written: (Ps. 39:3) *I was struck dumb,* 
+*I was silent from the good* – and in it is silent prayer. 
 And when She is *teyqu*¹, it is stated of Her: 
 (Prov. 1:28) *Then shall they call me, and I will not answer*.
 
@@ -31591,9 +31591,9 @@ footnotes:
 
 She is called ‘perspective’¹, 
 when there is no difficult question or dispute, 
-it is this that is written: (Is. 40:4) *Every valley shall be raised, 
-and every mountain and hill shall be brought low, 
-and the crooked way shall be a straight plane*.
+it is this that is written: (Is. 40:4) *Every valley shall be raised,* 
+*and every mountain and hill shall be brought low,* 
+*and the crooked way shall be a straight plane*.
 
 footnotes:
 ¹ shitah
@@ -31623,8 +31623,8 @@ and they are ‘craftsmen’ in relation to Her.
 There are those who hew¹ stones in Her, 
 like mountains and mighty rocks, 
 and after they hew them, 
-they ‘fix’ them up, with many*pheruqinn*¹¹, 
-and upon them is stated: (Deut. 27:6) *with* *complete stones you shall build it*, 
+they ‘fix’ them up, with many *pheruqinn*¹¹, 
+and upon them is stated: (Deut. 27:6) *with complete stones you shall build it*, 
 and they make many buildings with them, 
 for the King and the Queen, 
 that They may dwell among them.
@@ -31658,8 +31658,8 @@ and they ‘cut’ them to many sides,
 after which they fix them up with many ‘sectional answers’¹, 
 so that the Queen shall appear adorned with them before the King. 
 At that time: 
-(Gen. 9:16) *... and I shall see it to remember the eternal covenant... 
-*And these are the priestly garments, 
+(Gen. 9:16) *... and I shall see it to remember the eternal covenant...* 
+And these are the priestly garments, 
 which are four garments of white, and four garments of gold.
 
 footnotes:
@@ -31722,8 +31722,8 @@ with which they are victorious in war.
 
 Woe to those who enter to wage battle, 
 armed with two Torahs but without ‘the King’, 
-for upon them it is stated: (Ps. 19:4) *None say and there are no words, 
-their voice is not heard*.
+for upon them it is stated: (Ps. 19:4) *None say and there are no words,* 
+*their voice is not heard*.
 
 
 ###### Tikkunei Zohar 46a:21
@@ -31867,8 +31867,8 @@ footnotes:
 
 
 She is ‘an argument’ – above. 
-And because of this: *Hear, O mountains, the argument of Y”Y* (ibid.) *
-*– these are the three Patriarchs. 
+And because of this: *Hear, O mountains, the argument of Y”Y* (ibid.) 
+– these are the three Patriarchs. 
 What is their argument? 
 It is the Shekhinah.
 
@@ -31908,11 +31908,11 @@ footnotes:
 וצדק.
 
 
-*... and the mighty-ones...* (ibid.) *
-*– these are two Tannaim. 
+*... and the mighty-ones...* (ibid.) 
+– these are two Tannaim. 
 *Eiytanim*¹ 
 through a switching of the letters are Tannaim¹, 
-...*the foundations of the earth...*– these are: 
+... *the foundations of the earth...* – these are: 
 ‘Righteous-One’¹² 
 and ‘righteousness’¹².
 
@@ -31938,8 +31938,8 @@ footnotes:
 
 
 Another word: 
-*Hear, O mountains... 
-*– these are the 3 points which are segol¹, 
+*Hear, O mountains...* 
+– these are the 3 points which are segol¹, 
 *... and the mighty-ones...* 
 are the two points which are tzeirei¹.
 
@@ -31962,11 +31962,11 @@ footnotes:
 
 
 And furthermore: 
-*Hear, O mountains... 
-*Who are the mountains? 
+*Hear, O mountains...* 
+Who are the mountains? 
 They are the second set of three points which are qubutz shureq¹. 
-...*and the mighty-ones... 
-*are the second set of two points which are shva¹.
+... *and the mighty-ones...* 
+are the second set of two points which are shva¹.
 
 footnotes:
 ¹ ֻ
@@ -32083,8 +32083,8 @@ footnotes:
 
 
 Because ‘the gate’ is pataḥ¹², 
-of which it is stated: (Ps. 145:16) *You open*² *Your hand... 
-*which is Yod¹ – Ḥokhmah. 
+of which it is stated: (Ps. 145:16) *You open*² *Your hand...* 
+which is Yod¹ – Ḥokhmah. 
 The qametz¹² is closed, about it is stated: 
 *You open*² *Your hand and satisfy all life*...
 
@@ -32206,8 +32206,8 @@ to bring-down sustenance from there,
 its ‘sound’ voice rises over all those rivers and springs. 
 And when its voice descends, 
 it descends over all those rivers and springs of the Torah. 
-It is this that is written: (Ps. 93:3) *The rivers have raised, Y”Y, 
-the rivers have raised their voice...*
+It is this that is written: (Ps. 93:3) *The rivers have raised, Y”Y,* 
+*the rivers have raised their voice...*
 
 
 ###### Tikkunei Zohar 46b:18
@@ -32225,8 +32225,8 @@ the rivers have raised their voice...*
 וביה אתעבידו סגו״ל.
 
 
-*The rivers have raised... 
-*– these are the two points which are tzeirei¹. 
+*The rivers have raised...* 
+– these are the two points which are tzeirei¹. 
 Who is it that rises above them with two arms? 
 It is ḥolem¹, 
 and through it they are made into a *segolta*¹. 
@@ -32261,8 +32261,8 @@ footnotes:
 
 
 At that time, 
-*the rivers have raised their voice... 
-*which is: (Gen. 27:22) *the voice of Jacob*, 
+*the rivers have raised their voice...* 
+which is: (Gen. 27:22) *the voice of Jacob*, 
 the voice of the *shophar.* 
 To where do they raise it? 
 Towards Father and Mother. 
@@ -32296,7 +32296,7 @@ footnotes:
 who is the shureq¹ with one [ḥireq¹ ] point. 
 (Deut. 33:21) *... for there, the portion of the lawgiver is hidden*, 
 the connector of the two thighs of truth, 
-which is*... their depth*² composed of *dokh* *yam*, 
+which is*... their depth*² composed of *dokh yam*, 
 *dokh*²³ which comprises the 24² letters of the second Unity. 
 About it is stated: (Ps. 74:21) *Let not the lowly*² *return ashamed*.
 
@@ -32372,8 +32372,8 @@ it is stated of the Shekhinah:... *and she filled her pitcher and went up*.
 
 “And She lowered her pitcher from upon her shoulder...” 
 ‘Every bending of the knee is at “Blessed”’. 
-*... and she filled her pitcher and went up. 
-*‘Every straightening-up is at the Name’.¹
+*... and she filled her pitcher and went up.* 
+‘Every straightening-up is at the Name’.¹
 
 footnotes:
 ¹ BT Berakhot 12a
@@ -32418,9 +32418,9 @@ At that hour,
 
 
 She says towards the Righteous-One: 
-(Gen. 24:18) *And she said: ‘drink, my lord... 
-* (Gen. 24:46) *... and also your camels*¹ *I shall quench... 
-*which are: (Is. 28:9) *... those weaned*¹ *of milk...*
+(Gen. 24:18) *And she said: ‘drink, my lord...* 
+ (Gen. 24:46) *... and also your camels*¹ *I shall quench...* 
+which are: (Is. 28:9) *... those weaned*¹ *of milk...*
 
 footnotes:
 ¹ ge-malekha
@@ -32599,8 +32599,8 @@ footnotes:
 דשחרית.
 
 
-And because of this: (Ps. 93:3) *... the rivers shall raise their smashing-force*¹ *
-*– composed of *dokh*¹² and *yam*¹². 
+And because of this: (Ps. 93:3) *... the rivers shall raise their smashing-force*¹ 
+– composed of *dokh*¹² and *yam*¹². 
 And He is DaKh through the 24¹ letters, 
 of ‘Blessed is the Name of His Kingdom’s glory forever’³ 
 – of the evening service, 
@@ -32638,8 +32638,8 @@ And it is ‘her pitcher’¹ in both-of-them,
 (Ps. 74:21) *And let not the oppressed-one*¹ *return ashamed*. 
 And the voice of that ‘*dakh*’¹ should not be heard, 
 but the rivers should ‘raise’ it. 
-It is not written *they raised*¹ but, rather, *they shall raise*¹ *
-*because of: (see Num. 7:9) *upon the shoulder they shall carry*¹.
+It is not written *they raised*¹ but, rather, *they shall raise*¹ 
+because of: (see Num. 7:9) *upon the shoulder they shall carry*¹.
 
 footnotes:
 ¹ kodkod
@@ -32662,8 +32662,8 @@ footnotes:
 
 
 At that time: (Gen. 24:16) *... and she filled her pitcher and went up*. 
-(Gen. 24:18) *And she said: ‘Drink, my lord... 
-* (Gen. 24:46) *... and also to your camels I will give drink’...*
+(Gen. 24:18) *And she said: ‘Drink, my lord...* 
+ (Gen. 24:46) *... and also to your camels I will give drink’...*
 
 
 ###### Tikkunei Zohar 47a:11
@@ -32731,8 +32731,8 @@ footnotes:
 
 
 And when *yam*¹ adds up to fifty, 
-this is the meaning of: (Ps. 93:3) *... the rivers shall raise their pounding*¹ *
-*– with a switching of the letters of *DoKh*¹ 
+this is the meaning of: (Ps. 93:3) *... the rivers shall raise their pounding*¹ 
+– with a switching of the letters of *DoKh*¹ 
 – and it is *KhaD*¹.
 
 footnotes:
@@ -32757,8 +32757,8 @@ footnotes:
 And DaKh is the Righteous-One with this pitcher, 
 because it is broken¹ in exile. 
 The Shekhinah, who is the pitcher, 
-upon it is stated: (Ps. 51:19) *... a broken and depressed*¹ *heart, 
-ELQYM do not despise*.
+upon it is stated: (Ps. 51:19) *... a broken and depressed*¹ *heart,* 
+*ELQYM do not despise*.
 
 footnotes:
 ¹ tavira
@@ -32784,8 +32784,8 @@ footnotes:
 שלימו דה׳.
 
 
-The Righteous-One¹ is*pounding*² in the water of the Torah, 
-and He is *crushed*² **in the oil of the Torah. 
+The Righteous-One¹ is *pounding*² in the water of the Torah, 
+and He is *crushed*² in the oil of the Torah. 
 It is this that is written: (Num. 28:5) *crushed oil*. 
 When? 
 When the Vav³ is removed from Hei³, 
@@ -32827,12 +32827,12 @@ footnotes:
 
 
 And upon it¹ is stated: 
-(Ex. 31:17) *Between Me and between the Children of Israel, 
-‘it is a sign’*² *for ever... 
-*– ‘the letter Hei’² specifically! 
+(Ex. 31:17) *Between Me and between the Children of Israel,* 
+*‘it is a sign’* ² *for ever...* 
+– ‘the letter Hei’² specifically! 
 And because of this, She¹ is called Hei³, 
-after His¹ name: (Gen. 1:31) *... the sixth*² *day 
-*– the HEi¹ of ‘the sixth’.
+after His¹ name: (Gen. 1:31) *... the sixth*² *day* 
+– the HEi¹ of ‘the sixth’.
 
 footnotes:
 ¹ Yesod
@@ -32857,8 +32857,8 @@ footnotes:
 בההוא נהר דנפיק מעדן.
 
 
-(Ps. 93:4) *From the voices sounds of many waters 
-*– these are the 7 [voices] Names, 
+(Ps. 93:4) *From the voices sounds of many waters* 
+– these are the 7 [voices] Names, 
 which divide into 7 rivers, 
 and all of them are divided, 
 within that river that goes out from Eden.
@@ -32875,8 +32875,8 @@ within that river that goes out from Eden.
 ואינון ז׳ ספירן.
 
 
-And they are alluded to in: (Ps. 29:1) *Give*¹ *to Y”Y... 
-*There are seven that go according to seven Names, 
+And they are alluded to in: (Ps. 29:1) *Give*¹ *to Y”Y...* 
+There are seven that go according to seven Names, 
 which are A-V-G-Y-T-Tz etc., 
 and they are 7 *sephirot*:
 
@@ -32900,14 +32900,14 @@ footnotes:
 כסאו כשמ״ש נגד״י.
 
 
-*The voice of Y”Y upon the waters* (Ps. 29:3–4) *
-*– this is Ḥesed, 
+*The voice of Y”Y upon the waters* (Ps. 29:3–4) 
+– this is Ḥesed, 
 and it is A-V-G-Y-T-Tz, 
 from where emerges the water of the Torah. 
-*The voice of Y”Y in power 
-*– this is QRA STN and this is Gevurah, 
-*The voice of Y”Y in majesty 
-*– this is NGDYKhSh – and this is Tipheret 
+*The voice of Y”Y in power* 
+– this is QRA STN and this is Gevurah, 
+*The voice of Y”Y in majesty* 
+– this is NGDYKhSh – and this is Tipheret 
 – (Ps. 89:37) *... His throne is like the sun ‘before me’*¹.
 
 footnotes:
@@ -32947,14 +32947,14 @@ footnotes:
 למנצח על אילת השחר
 
 
-(Ps. 29:5–9) *The voice of Y”Y breaks cedars 
-*– this is BTR TzTG – and this is Netzaḥ. 
-*The voice of Y”Y hews flames of fire 
-*– this is ḤQV TN’A – and this is Hod. 
-*The voice of Y”Y will terrify the desert 
-*– this is YGL PZQ – which is Yesod – Mount Sinai. 
-*The voice of Y”Y frightens hinds*¹ *
-*– this is ShQU TzYT – and this is Malkhut, 
+(Ps. 29:5–9) *The voice of Y”Y breaks cedars* 
+– this is BTR TzTG – and this is Netzaḥ. 
+*The voice of Y”Y hews flames of fire* 
+– this is ḤQV TN’A – and this is Hod. 
+*The voice of Y”Y will terrify the desert* 
+– this is YGL PZQ – which is Yesod – Mount Sinai. 
+*The voice of Y”Y frightens hinds*¹ 
+– this is ShQU TzYT – and this is Malkhut, 
 about whom it is stated: 
 (Ps. 22:1) *For the conductor: on the hind of the dawn*.
 
@@ -32979,9 +32979,9 @@ footnotes:
 סגולת״א:
 
 
-And this is: (Ps. 93:4) *From the voices of many waters, 
-mighty, breakers of the sea... 
-*– these are the cantillation-notes of the Torah, 
+And this is: (Ps. 93:4) *From the voices of many waters,* 
+*mighty, breakers of the sea...* 
+– these are the cantillation-notes of the Torah, 
 of which it is stated: 
 (Ps. 42:8) *... all your breakers and your waves have passed over me*. 
 And they are: 
@@ -33023,7 +33023,7 @@ in the sea of the Torah,
 and they are *segol*¹ [Var. *segolta*¹ ], 
 and each wheel adds up to 10 wheels above. 
 (Ez. 1:20) *... and the ‘wheels’*² *rise correspondingly to them*. 
-And when:*the ophanim rise correspondingly to them*, 
+And when: *the ophanim rise correspondingly to them*, 
 then immediately:... *the rivers have risen, Y”Y*... (Ps. 93:4)
 
 footnotes:
@@ -33054,7 +33054,7 @@ Two points which are of the *segolta*¹,
 rise to that one point on its wings, 
 and are made into Y-H. 
 And this is: *the rivers have risen, Y”Y* 
-– they are the 2 points of****א¹: 
+– they are the 2 points of א¹: 
 Yod¹² above and Yod¹² below, 
 they raise Vav¹² upon [its wings] wings.
 
@@ -33110,13 +33110,13 @@ footnotes:
 
 
 And furthermore, 
-Zarqa¹ is: (Ps. 48:3) *... the fairest of sites, the joy of the whole earth... 
-*– it is Zayin¹², the seventh day, 
+Zarqa¹ is: (Ps. 48:3) *... the fairest of sites, the joy of the whole earth...* 
+– it is Zayin¹², the seventh day, 
 and that is the Righteous-One³⁴, 
 and it is a branch of the body of the tree, 
 which is the Middle Pillar: 
-(Ps. 48:3) *... Mount Zion, the sides of the north... 
-*– this is one point, a small [Var. א¹ ] י¹ 
+(Ps. 48:3) *... Mount Zion, the sides of the north...* 
+– this is one point, a small [Var. א¹ ] י¹ 
 – ‘sign of the covenant’.
 
 footnotes:
@@ -33145,8 +33145,8 @@ footnotes:
 
 And upon it is stated: (Ps. 93:3) *The rivers have risen Y”Y*. 
 And what are they? 
-(Ps. 48:3) *... the sides of the north... 
-*– which raise Her, towards YQV”Q, 
+(Ps. 48:3) *... the sides of the north...* 
+– which raise Her, towards YQV”Q, 
 Who is Her Husband. 
 And when they raise Her towards Him, 
 that point is called (ibid.) *... the city of a great king*.
@@ -33187,8 +33187,8 @@ footnotes:
 ותרין תניינין ישאו נהרות.
 
 
-And this is: *the rivers have raised their voice* (Ps. 93:3) *
-*– the two thighs escort Her towards Her husband, 
+And this is: *the rivers have raised their voice* (Ps. 93:3) 
+– the two thighs escort Her towards Her husband, 
 and these two arms receive Her as She ascends 
 towards Her Husband. 
 And therefore, it is stated of the two ‘rivers’: 
@@ -33237,7 +33237,7 @@ footnotes:
 
 And that which was ‘segolated’ above, like this: **֒**, 
 when She descends towards the Righteous-One, 
-She is made into a segol like this: **ֶ**** **.
+She is made into a segol like this: **ֶ** .
 
 
 ###### Tikkunei Zohar 47b:10
@@ -33313,8 +33313,8 @@ footnotes:
 צעקת בני ישראל באה אלי.
 
 
-And of it: (Ps. 39:13) *... to my tear do not be silent... 
-*And about Her it is stated: 
+And of it: (Ps. 39:13) *... to my tear do not be silent...* 
+And about Her it is stated: 
 (Ex. 3:9) *... the cry of the Children of Israel has come to Me...*
 
 
@@ -33366,8 +33366,8 @@ footnotes:
 
 And with what is this ‘straightening up’¹ in relation to Him? 
 With the two rivers – of which it is stated: 
-(Ex. 15:6) *Your right-hand Y”Y is adorned with power, 
-Your right-hand Y”Y crushes the enemy*.
+(Ex. 15:6) *Your right-hand Y”Y is adorned with power,* 
+*Your right-hand Y”Y crushes the enemy*.
 
 footnotes:
 ¹ zaqpha
@@ -33515,7 +33515,7 @@ footnotes:
 And the ‘responding’¹ of the Shekhinah, 
 even though She is of three sides: 
 with *teqi’ah* which is ‘soft judgement’ – *rapheh*¹, 
-and with *she-varim* which is harsh judgement –*dagesh*¹, Gevurah, 
+and with *she-varim* which is harsh judgement – *dagesh*¹, Gevurah, 
 She has no ‘responding’ like the response of to Her husband, 
 which is *te-ru’ah*, *shalshelet*².
 
@@ -33543,12 +33543,12 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Ex. 32:18) *It is not the sound of a cry of strength 
-*– this is *she-varim*, 
-*and nor the sound of a cry of weakness 
-*– this is *te-qi’ah*, 
-rather, *the sound of ‘crying-out’*¹ *... 
-*– this is *te-ru’ah*, 
+(Ex. 32:18) *It is not the sound of a cry of strength* 
+– this is *she-varim*, 
+*and nor the sound of a cry of weakness* 
+– this is *te-qi’ah*, 
+rather, *the sound of ‘crying-out’*¹ *...* 
+– this is *te-ru’ah*, 
 which rises in answering, one after the other, 
 like *te-ru’ah*.
 
@@ -33690,7 +33690,7 @@ footnotes:
 – and this is the Lower Shekhinah, 
 and one in the bow 
 – this is the covenant, the Righteous-One. 
-About it is stated: cantillation-notes *shophar* *holekh*¹, *pazer gadol*¹. 
+About it is stated: cantillation-notes *shophar holekh*¹, *pazer gadol*¹. 
 Its arrows are the righteous of Israel, 
 who have accepted the covenant, 
 and in whose merit they go forth out of exile.²
@@ -33712,8 +33712,8 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Gen. 47:23) ... *behold there is seed for you... 
-–*which are the drops.
+(Gen. 47:23) ... *behold there is seed for you...* 
+*–* which are the drops.
 
 
 ###### Tikkunei Zohar 48a:6
@@ -33750,11 +33750,11 @@ Those Tannaim and Amoraim above rose,
 and they blessed him, and they said: 
 ‘May the shield¹ [Var. crown¹ ] protect you, 
 from arrows in the exile! 
-About you it is stated: (Ps. 91:5) *Do not fear the terror of the night, 
-from the arrow that flies by day*. 
+About you it is stated: (Ps. 91:5) *Do not fear the terror of the night,* 
+*from the arrow that flies by day*. 
 And may the bow and arrow of the side of holiness protect you: 
-(Ps. 91:4) *... and under his wings you shall take refuge, 
-His truth is an encompassing shield*.
+(Ps. 91:4) *... and under his wings you shall take refuge,* 
+*His truth is an encompassing shield*.
 
 footnotes:
 ¹ matarah
@@ -33926,11 +33926,11 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/48a:15](https://torahapp.org/share/book/Tikkunei%20Zohar/r/48a:15)
 
 
-דהא קרני **פרה****֟** לגבך 
+דהא קרני **פרה ֟** לגבך 
 דאנון תרין נביאי קשוט.
 
 
-For the cantillation-note *qarnei **parah*****֟** is with you, 
+For the cantillation-note *qarnei **parah*** **֟** is with you, 
 who are ‘the two prophets of truth’.
 
 
@@ -33943,8 +33943,8 @@ who are ‘the two prophets of truth’.
 ומצמיח קרן ישועה.
 
 
-Upon them it is stated: (Ps. 132:17) *... I will cause to flourish a horn for David... 
-*‘and cause the flourishing of a horn of salvation’.¹
+Upon them it is stated: (Ps. 132:17) *... I will cause to flourish a horn for David...* 
+‘and cause the flourishing of a horn of salvation’.¹
 
 footnotes:
 ¹ Liturgical: The ‘Standing’ Prayer of 18 Blessings
@@ -33962,8 +33962,8 @@ footnotes:
 
 
 From the aspect of the Shekhinah, it is called *qarnei parah*¹², 
-from the aspect of the ox: (Deut. 33:17) *... and the horns of the re-eim are his horn... 
-*and they are the first and second messiah: Yod¹ and Vav¹, 
+from the aspect of the ox: (Deut. 33:17) *... and the horns of the re-eim are his horn...* 
+and they are the first and second messiah: Yod¹ and Vav¹, 
 the First and Second Temples, Hei-Hei¹.
 
 footnotes:
@@ -34000,8 +34000,8 @@ and She is called ‘red’.
 התהלך לפני והיה תמים.
 
 
-(Num. 19:2) *... a perfectly red cow...* *
-Red*, certainly, from the aspect of Gevurah, 
+(Num. 19:2) *... a perfectly red cow...* 
+*Red*, certainly, from the aspect of Gevurah, 
 *perfectly*¹, from the aspect of He of whom it is stated: 
 (Gen. 17:1) *... walk before Me and be perfect*¹.
 
@@ -34025,13 +34025,13 @@ footnotes:
 בגין דאיהי שכינתא עלאה אתקריאת.
 
 
-*... that which has no blemish...* (Num. 19:2) *
-*from the aspect of Jacob, in whom there was no refuse,¹ 
-of whom it is stated: (Gen. 25:27) *... and Jacob was a perfect*² *man... 
-*Jacob above, 
+*... that which has no blemish...* (Num. 19:2) 
+from the aspect of Jacob, in whom there was no refuse,¹ 
+of whom it is stated: (Gen. 25:27) *... and Jacob was a perfect*² *man...* 
+Jacob above, 
 and in his likeness, Jacob below. 
-*... upon which no yoke has been placed...* (Num. 19:2) *
-*of the servitude of the exile, 
+*... upon which no yoke has been placed...* (Num. 19:2) 
+of the servitude of the exile, 
 because She is called Higher Shekhinah.
 
 footnotes:
@@ -34073,8 +34073,8 @@ footnotes:
 
 
 And because of Her, Solomon said: 
-(Ecc. 7:23) *... I said I shall become wise, 
-and it or She is far from me* 
+(Ecc. 7:23) *... I said I shall become wise,* 
+*and it or She is far from me* 
 – because of the red cow, 
 ‘who purifies the defiled, 
 and defiles the pure who is occupied with it.’
@@ -34140,8 +34140,8 @@ over the forces of defilement.
 And a priest who is pure, 
 when he would strive to offer to’Azazel, 
 would purify Israel from all its sins, 
-as it says: (Lev. 16:30) *For upon this day it will atone for you, 
-to purify you etc*.
+as it says: (Lev. 16:30) *For upon this day it will atone for you,* 
+*to purify you etc*.
 
 
 ###### Tikkunei Zohar 48b:3
@@ -34195,8 +34195,8 @@ And furthermore:
 on the idea of ‘it purifies the impure’. 
 When Moses was born, 
 it is stated of him in relation to the daughter of Pharaoh: 
-(Ex. 2:2) *... and she saw him that he was good... 
-*– for she saw the Shekhinah with him, 
+(Ex. 2:2) *... and she saw him that he was good...* 
+– for she saw the Shekhinah with him, 
 and as soon as she touched him, 
 she became purified and healed¹ from her leprosy, 
 and the leprosy then adhered to Moses, 
@@ -34228,8 +34228,8 @@ the Shekhinah flew away from him,
 and because of this, 
 when he wanted to approach Her at the bush, 
 She said to him: 
-(Ex. 3:5) *... ‘Do not approach here, remove your shoes from your feet’ 
-*– until he shall divest himself of that body, 
+(Ex. 3:5) *... ‘Do not approach here, remove your shoes from your feet’* 
+– until he shall divest himself of that body, 
 which the daughter of Pharaoh had touched.
 
 
@@ -34277,8 +34277,8 @@ and this is: (Ex. 4:7) *... and behold it returned as his flesh...*
 
 
 And thus was Moses enclothed in it. 
-And this is... *and behold it returned as his flesh 
-*– like it was ‘at first’ with Adam, of whom it is stated: 
+And this is... *and behold it returned as his flesh* 
+– like it was ‘at first’ with Adam, of whom it is stated: 
 ... (Gen. 2:23) *bone of my bones, and flesh of my flesh*.
 
 
@@ -34297,8 +34297,8 @@ And this is... *and behold it returned as his flesh
 
 
 And because of this, He said to him: 
-...*remove your shoes from your feet* (Ex. 3:5) *
-*– this is the body, which was as a ‘shoe’ for him, 
+... *remove your shoes from your feet* (Ex. 3:5) 
+– this is the body, which was as a ‘shoe’ for him, 
 that which the daughter of Pharaoh had touched, 
 and had become enclothed in another. 
 And at that time, 
@@ -34327,9 +34327,9 @@ through signs that He made
 – through the first sign – 
 and He said to him: (Ex. 4:6) *Put your hand in your bosom etc*. 
 And why *in your bosom*? 
-Here He alluded to: (Mic. 7:5) *... from the one lying in your breast, 
-guard the openings of your mouth*. 
-(Ex. 4:6) *And behold*his hand was*leprous like snow*.
+Here He alluded to: (Mic. 7:5) *... from the one lying in your breast,* 
+*guard the openings of your mouth*. 
+(Ex. 4:6) *And behold* his hand was *leprous like snow*.
 
 
 ###### Tikkunei Zohar 48b:12
@@ -34369,8 +34369,8 @@ it is this that is written of it:
 And furthermore: 
 the Lower Shekhinah is ‘the calf whose neck is broken’, 
 and from the aspect of the cow – it is ‘ox’. 
-And this is: (Ez. 1:10) *... and the face of an ox from the left... 
-*And from the aspect of the calf: 
+And this is: (Ez. 1:10) *... and the face of an ox from the left...* 
+And from the aspect of the calf: 
 (Lev. 9:2) *... a calf of the cattle for a sin offering*. 
 And a ‘cow’¹ specifically is called the Higher Shekhinah, 
 when it takes from Gevurah, 
@@ -34396,9 +34396,9 @@ footnotes:
 
 
 And furthermore: 
-the cantillation-note *qarnei parah*¹ **is Netzaḥ and Hod, 
-(Deut. 33:17) *... with them he shall gore nations together... 
-... the horns of re-eim* – Ḥesed and Gevurah, 
+the cantillation-note *qarnei parah*¹ is Netzaḥ and Hod, 
+(Deut. 33:17) *... with them he shall gore nations together...* 
+*... the horns of re-eim* – Ḥesed and Gevurah, 
 with which He makes war with’Amaleq, 
 and will vanquish him and his seed from the world.
 
@@ -34451,8 +34451,8 @@ footnotes:
 
 Because of this, scholars are ‘goring’ in the Torah, 
 like oxen, one with each other. 
-And because of this: (Is. 42:13) *YQV”Q will go out like a warrior*¹ *
-*– from the aspect of Gevurah, 
+And because of this: (Is. 42:13) *YQV”Q will go out like a warrior*¹ 
+– from the aspect of Gevurah, 
 *He will shout* – in *te-ru’ah*, 
 *He will scream* – in *she-varim*, 
 *over His enemies He will prevail* – in *te-qi’ah*.
@@ -34516,8 +34516,8 @@ He does not sit upon the throne.
 And at the time that He takes revenge upon the sons of Esau, 
 He will come to appease the young deer, 
 and She will wail¹ and cry. 
-It is this that is written: (Jer. 31:14) *... Rachel is crying over her children... 
-*Until the blessed Holy One promises, 
+It is this that is written: (Jer. 31:14) *... Rachel is crying over her children...* 
+Until the blessed Holy One promises, 
 to remove them from the world, 
 and to kill them, 
 until the sea is coloured from their blood. 
@@ -34557,8 +34557,8 @@ footnotes:
 
 
 *Ga’iya* is in *te-ru’ah*, and it gives them ‘stoning’¹. 
-It is this that is written: (Is. 34:11) *... and He stretches over it a line of chaos*¹ *, 
-and stones of void*¹.
+It is this that is written: (Is. 34:11) *... and He stretches over it a line of chaos*¹ *,* 
+*and stones of void*¹.
 
 footnotes:
 ¹ sqilah
@@ -34602,8 +34602,8 @@ footnotes:
 בהרג.
 
 
-*Azla ge-rish*¹ is in *te-qi’ah 
-*– which is like a spear with which to kill them, 
+*Azla ge-rish*¹ is in *te-qi’ah* 
+– which is like a spear with which to kill them, 
 with ‘beheading’².
 
 footnotes:
@@ -34641,8 +34641,8 @@ footnotes:
  קלא דשופרא סלקא בתרועה
 
 
-*Shophar holekh*¹, *paseq maqaph*¹ *
-*– the sound of the ram’s horn² ascends in *te-ru’ah*...
+*Shophar holekh*¹, *paseq maqaph*¹ 
+– the sound of the ram’s horn² ascends in *te-ru’ah*...
 
 footnotes:
 ¹ ֣
@@ -34706,8 +34706,8 @@ footnotes:
 
 
 *Maqaph*¹ is *te-ru’ah* – this is ‘strangling’². 
-And this is: (Ex. 19:19) *... becoming ‘very’ strong... 
-... very*² – this is a death²³ that overpowers them, 
+And this is: (Ex. 19:19) *... becoming ‘very’ strong...* 
+*... very*² – this is a death²³ that overpowers them, 
 like the giving of the Torah.
 
 footnotes:
@@ -34737,11 +34737,11 @@ footnotes:
 And furthermore, 
 on the cantillation-note *azla ge-rish*¹: 
 the Shekhinah said to the blessed Holy One: 
-(Gen. 21:10) *... Send-away*² *this maidservant and her son... 
-*– these are the mixed multitude, 
-who: (1 Samuel 26:19) *have expelled me*² *... 
-... from cleaving to the inheritance of Y”Y...* *
-*Expel them from this world and from the world to come, 
+(Gen. 21:10) *... Send-away*² *this maidservant and her son...* 
+– these are the mixed multitude, 
+who: (1 Samuel 26:19) *have expelled me*² *...* 
+*... from cleaving to the inheritance of Y”Y...* 
+Expel them from this world and from the world to come, 
 that they may have no portion with Israel.
 
 footnotes:
@@ -34781,8 +34781,8 @@ At that time,
 the blessed Holy One takes a spear¹, 
 which are the 248¹ words that are in the recital of the *Shm’a*, 
 and the six words of the Unity, 
-and with it: (Num. 25:8) *... and he skewered both-of-them... 
-*– male and female: 
+and with it: (Num. 25:8) *... and he skewered both-of-them...* 
+– male and female: 
 this is Samael and snake, 
 and the image of the *re-vi’a*² is similar to a spear.
 
@@ -34809,7 +34809,7 @@ The cantillation-note *Shnei grishin*¹²
 the blessed Holy One will expel them from heaven and earth. 
 At that time: (Ps. 33:17) *False is the horse for salvation... etc*. 
 For the blessed Holy One will then pursue them, 
-and will take hold of them with a*shalshelet*²¹ around their necks, 
+and will take hold of them with a *shalshelet*²¹ around their necks, 
 after which He will kill them with the spear which is *re-vi’a*¹.
 
 footnotes:
@@ -34873,11 +34873,11 @@ footnotes:
 
 *She-varim*: (Ex. 23:24) *... you shall surely smash*¹ *their idols*. 
 These are they of whom it is stated: 
-(Job 1:6) *... and the sons of ELQYM came, 
-to stand ‘upon’*¹ **before *Y”Y... 
-*in judgement concerning Israel and the Shekhinah, 
-of which it is stated:... *and the Satan also came among them...* (ibid.) *
-*– this is Samael, who came to accuse the Children of Israel, 
+(Job 1:6) *... and the sons of ELQYM came,* 
+*to stand ‘upon’* ¹ before *Y”Y...* 
+in judgement concerning Israel and the Shekhinah, 
+of which it is stated:... *and the Satan also came among them...* (ibid.) 
+– this is Samael, who came to accuse the Children of Israel, 
 and to judge the Shekhinah. 
 And since he sought judgement, 
 concerning Shekhinah and His children, 
@@ -34916,9 +34916,9 @@ footnotes:
 בתקיעה שברים תרועה.
 
 
-*Te-qi’ah*– 
-(Num. 25:4) *... and hang*¹ *them to Y”Y opposite the sun... 
-*And the *shophar*¹ is the voice¹, 
+*Te-qi’ah* – 
+(Num. 25:4) *... and hang*¹ *them to Y”Y opposite the sun...* 
+And the *shophar*¹ is the voice¹, 
 from which emerges the sound¹, 
 in the horn-blasts of *te-qi’ah*, *she-varim*, *te-ru’ah*.
 
@@ -34947,8 +34947,8 @@ footnotes:
 *Te-qi’ah* is from the brain, 
 *she-varim* is from the heart, 
 as it says: (Ps. 51:19) *... a broken*¹ *and depressed heart... etc*. 
-This is: (ibid) *The sacrifices of ELQYM are: a broken spirit... 
-*The sound in *te-ru’ah* is from the ‘wings’ of the lung. 
+This is: (ibid) *The sacrifices of ELQYM are: a broken spirit...* 
+The sound in *te-ru’ah* is from the ‘wings’ of the lung. 
 And all of them are included in the windpipe and the lung 
 – and are made into voice, 
 and in the mouth – speech.
@@ -35129,8 +35129,8 @@ the liver is ‘another god’,
 the bile is its ‘poison of death’. 
 The spleen is snake, its female partner, impure fat. 
 And the bile is the sword of the Angle of Death, as it says: 
-(Prov. 5:4) *And its end is bitter*¹ *like the wormwood, 
-sharp as the edge of a sword*.
+(Prov. 5:4) *And its end is bitter*¹ *like the wormwood,* 
+*sharp as the edge of a sword*.
 
 footnotes:
 ¹ marah
@@ -35243,8 +35243,8 @@ by which all ‘other gods’ are strengthened.
 And why is it called ‘the extra lobe of the liver’? 
 Because after it performs acts of sexual immorality with everyone, 
 it gives the left-overs to her husband. 
-And upon her it is stated: (Prov. 6:26) *Because for the sake of a whoring woman 
-– until a loaf of bread*, 
+And upon her it is stated: (Prov. 6:26) *Because for the sake of a whoring woman* 
+*– until a loaf of bread*, 
 for she becomes ‘on heat’ from the liver.
 
 
@@ -35277,12 +35277,12 @@ And the spleen
 כבד כועס וקטיל.
 
 
-is: (Ecc. 7:6) *... the laughter of the fool...*¹ *
-*and upon it is stated:² 
+is: (Ecc. 7:6) *... the laughter of the fool...* ¹ 
+and upon it is stated:² 
 ‘If you see a wicked person for whom the hour is smiling, 
 do not provoke him’, 
 because he is destined for the depth of hell, 
-of which it is stated: (Ḥab. 1:13) *... the one more righteous than he,*it swallows, 
+of which it is stated: (Ḥab. 1:13) *... the one more righteous than he,* it swallows, 
 but the ‘completely righteous-person’ it does not swallow. 
 ‘The liver gets angry’³ and kills.
 
@@ -35387,16 +35387,16 @@ of which it is stated: (Ecc. 10:2) *... the heart of the fool is to his left*.
 
 And upon it is stated: 
 (Ecc. 7:26) *And I find woman more bitter than death...* 
-(Ecc. 10:2) *The heart of the wise man is to his right... 
-*– this is: (Prov. 12:4) *A woman of valour is the crown of her husband... 
-*About her it is stated: 
-(Prov. 18:22) *He that has found a woman, has found goodness... 
-*For She is ‘the good inclination’ 
+(Ecc. 10:2) *The heart of the wise man is to his right...* 
+– this is: (Prov. 12:4) *A woman of valour is the crown of her husband...* 
+About her it is stated: 
+(Prov. 18:22) *He that has found a woman, has found goodness...* 
+For She is ‘the good inclination’ 
 – the *mazal* of a person. 
 About her it is stated: 
-(Ez. 44:30) *... to let blessing reside in your house*,¹ *
-* (Prov. 10:22) *The blessing of Y”Y will make wealthy...* *
-*And about her it is stated: 
+(Ez. 44:30) *... to let blessing reside in your house*,¹ 
+ (Prov. 10:22) *The blessing of Y”Y will make wealthy...* 
+And about her it is stated: 
 (Ecc. 9:9) *See life with the woman that you love...*
 
 footnotes:
@@ -35599,8 +35599,8 @@ for: (ibid.) *A candle of Ha-Shem is the soul of a human*.
 
 The colour black, which is the spleen, 
 when the animating-soul becomes enclothed there through sins, 
-it says: (Song. 1:6) *Do not look upon me for I am blackened... 
-*– blackened with the darkness of My children, 
+it says: (Song. 1:6) *Do not look upon me for I am blackened...* 
+– blackened with the darkness of My children, 
 in their oppression, in their poverty.
 
 
@@ -35637,8 +35637,8 @@ And at that time, the spleen laughs.
 And when King Messiah shall arrive, 
 to take vengeance upon the spleen 
 – which is the maidservant – 
-then (Ps. 2:4) *He who sits in the heavens will laugh... 
-He* *will laugh...*at their destruction, as it says: 
+then (Ps. 2:4) *He who sits in the heavens will laugh...* 
+*He will laugh...* at their destruction, as it says: 
 (Prov. 11:10) *... and in the destruction of the wicked there is joy*.
 
 
@@ -35704,10 +35704,10 @@ footnotes:
 And at that time, 
 the spleen which laughs is destroyed. 
 And then will be fulfilled: 
-(Ps. 126:2) *Then will our mouth be filled with laughter, 
-and our tongue with joy*¹ – specifically. 
-And then: (Prov. 31:18) *... her candle will not be extinguished by night, 
-*because: *She advises that her merchandise is good...*
+(Ps. 126:2) *Then will our mouth be filled with laughter,* 
+*and our tongue with joy*¹ – specifically. 
+And then: (Prov. 31:18) *... her candle will not be extinguished by night,* 
+because: *She advises that her merchandise is good...*
 
 footnotes:
 ¹ rinah
@@ -35804,13 +35804,13 @@ gall bladder, spleen, liver
 – they are ‘exile’ for soul, spirit and animating-soul. 
 For She, the Shekhinah, when She is exiled in the liver, 
 it is stated of the limbs, which are the Holy People, Her host: 
-(Ex. 5:9) *Make heavier the labour upon the people... 
-*When She is exiled in the gall bladder¹, 
-it is stated of Her: (Ex. 1:14) *And they embittered*¹ *their lives... 
-*When She is exiled in the spleen, 
+(Ex. 5:9) *Make heavier the labour upon the people...* 
+When She is exiled in the gall bladder¹, 
+it is stated of Her: (Ex. 1:14) *And they embittered*¹ *their lives...* 
+When She is exiled in the spleen, 
 it is stated of Her: 
-(Ex. 6:9) *... and they did not listen to Moses from vexation of spirit... 
-*(for it was *in her belly*, 
+(Ex. 6:9) *... and they did not listen to Moses from vexation of spirit...* 
+(for it was *in her belly*, 
 and from *harsh servitude* which was in the spleen) 
 And they were crying out from it to the blessed Holy One. 
 It is this that is written: 
@@ -35872,8 +35872,8 @@ footnotes:
 Woe to the person, 
 whose soul has descended to beneath his feet, 
 for at that time it is stated of his *mazal*: 
-(Amos 5:2) *She has fallen, she shall no longer rise-up... 
-*And it has no rising or ascent, 
+(Amos 5:2) *She has fallen, she shall no longer rise-up...* 
+And it has no rising or ascent, 
 except by the hand of the blessed Holy One, 
 for the holy Name goes to the right and raises Her up.
 
@@ -35895,12 +35895,12 @@ for the holy Name goes to the right and raises Her up.
 
 
 And the mystery of the matter: 
-(Ruth 3:13) *Stay the night, and it shall be in the morning, 
-if he will redeem you,*then*good*¹ *, he shall redeem*, 
-*... good...*– which is the covenant – shall redeem, 
-*... and if he shall not wish to redeem you, 
-then ‘I’*¹ *shall redeem you, 
-as Y”Y lives, lie down until the morning*, 
+(Ruth 3:13) *Stay the night, and it shall be in the morning,* 
+*if he will redeem you,* then *good*¹ *, he shall redeem*, 
+*... good...* – which is the covenant – shall redeem, 
+*... and if he shall not wish to redeem you,* 
+*then ‘I’*¹ *shall redeem you,* 
+*as Y”Y lives, lie down until the morning*, 
 The *‘I’* which is Higher Mother, 
 the (Ex. 20:2) ‘*I*’¹ of the exodus from Egypt.
 
@@ -36013,8 +36013,8 @@ footnotes:
 
 
 And regarding that time, 
-She says: (Song. 1:6) *Do not look upon me for I am blackened 
-*– do not look upon me from the left-hand side, of Isaac, 
+She says: (Song. 1:6) *Do not look upon me for I am blackened* 
+– do not look upon me from the left-hand side, of Isaac, 
 for I am in blackness through it.
 
 
@@ -36035,12 +36035,12 @@ for I am in blackness through it.
 
 
 It is this that is written: (Gen. 27:1) *... and his eyes were dimmed ‘from seeing’*, 
-...*from seeing*¹ *...*into the redemption specifically, 
+... *from seeing*¹ *...* into the redemption specifically, 
 which is the light of the ‘visions’¹ of prophecy, 
-of which it is stated: (Ez. 1:1) *... the heavens were opened, 
-and I saw ‘visions’ of ELQYM*. 
-And this is the meaning of... *and his eyes were dimmed ‘from seeing’* (Gen. 27:1) *
-*– from the side of ‘the left’, 
+of which it is stated: (Ez. 1:1) *... the heavens were opened,* 
+*and I saw ‘visions’ of ELQYM*. 
+And this is the meaning of... *and his eyes were dimmed ‘from seeing’* (Gen. 27:1) 
+– from the side of ‘the left’, 
 and it is stated at that time of the blessed Holy One: 
 (Is. 50:3) *I shall dress the heavens with blackening...*
 
@@ -36137,8 +36137,8 @@ at the blessed Holy One and His Shekhinah.
 And of the light and candle, 
 which shine [Var. that have darkened] in them, 
 it is stated of them: 
-(Ecc. 12:3) *... and those who look through the windows have darkened... 
-*As *Qohelet* said: 
+(Ecc. 12:3) *... and those who look through the windows have darkened...* 
+As *Qohelet* said: 
 (Ecc. 12:2) *While the sun and the light shall not yet darken... etc*.
 
 
@@ -36156,8 +36156,8 @@ it is stated of them:
 
 
 And of ‘light and candle’ it is stated: 
-(Prov. 6:23) *For a candle is precept, and the Torah is light... 
-*And why do they become darkened in them? 
+(Prov. 6:23) *For a candle is precept, and the Torah is light...* 
+And why do they become darkened in them? 
 It is because they have not been striving in Torah and precept, 
 in love and fear, 
 which are the letters of the Name Y-Q.
@@ -36224,10 +36224,10 @@ And who are these ‘dark-ones’?
 They are Samael and the snake. 
 And what causes them to rule over them? 
 But the mystery of the verse teaches: 
-(Is. 59:2) *Because your sins have separated, between you and your God... 
-*And David said because of them: 
-(Ps. 119:18) *Reveal*¹ **to*my eyes, 
-and I shall behold wonders from Your Torah*.
+(Is. 59:2) *Because your sins have separated, between you and your God...* 
+And David said because of them: 
+(Ps. 119:18) *Reveal*¹ to *my eyes,* 
+*and I shall behold wonders from Your Torah*.
 
 footnotes:
 ¹ gal
@@ -36266,10 +36266,10 @@ the lights are now transformed and rule over the dark-ones.
 
 And the mystery of the matter: 
 Cantillation-notes: *Shophar*¹, *me-hupakh*¹, *qadmah*¹, 
-*zaqeph* *qatan*¹ *
-*– that of which it is stated: (Gen. 32:11 ) *I am made small*² *, 
-from all the kindnesses and from all the truth... 
-*It is straightened-up and called: 
+*zaqeph qatan*¹ 
+– that of which it is stated: (Gen. 32:11 ) *I am made small*² *,* 
+*from all the kindnesses and from all the truth...* 
+It is straightened-up and called: 
 the cantillation-note *zaqeph gadol*¹². 
 And there is no truth but Torah. 
 It is this that is written: (Mal. 2:6) *The teaching*² *of truth was in his mouth...*
@@ -36325,8 +36325,8 @@ footnotes:
 And at that time, 
 it will be considered as though the world had newly been created, 
 and the lights will be arranged as they are meant to be. 
-It is this that is written: (Gen. 1:5) *And ELQYM called the light ‘day’, 
-and the darkness He called ‘night’.*
+It is this that is written: (Gen. 1:5) *And ELQYM called the light ‘day’,* 
+*and the darkness He called ‘night’.*
 
 
 ###### Tikkunei Zohar 50a:23
@@ -36341,8 +36341,8 @@ and the darkness He called ‘night’.*
 ואתמ׳ בימינא
 
 
-*And ELQYM called the light ‘day’... 
-*– this is Israel, whose regime will be at the time of redemption, 
+*And ELQYM called the light ‘day’...* 
+– this is Israel, whose regime will be at the time of redemption, 
 and the wicked shall remain [Var. go] in the darkness 
 – it is this that is written:... *and the darkness He called ‘night’*. 
 And it is stated of the right-hand side
@@ -36363,8 +36363,8 @@ And it is stated of the right-hand side
 
 
 and left-hand side: 
-(Gen. 1:5) *... and it was evening, and it was morning, one day 
-*– which is the evening of Isaac, 
+(Gen. 1:5) *... and it was evening, and it was morning, one day* 
+– which is the evening of Isaac, 
 and the morning of Abraham.
 
 
@@ -36404,12 +36404,12 @@ which is like Jerusalem.
 
 At that time: ‘the heart sees’. 
 It is this that is written: 
-(Is. 30:20) *... and your Teacher shall no longer be obscured*¹ *, 
-and your eyes shall see your Teacher*. 
+(Is. 30:20) *... and your Teacher shall no longer be obscured*¹ *,* 
+*and your eyes shall see your Teacher*. 
 ‘The heart hears’, 
 for the sacrificial service and the cherubs return to the Temple, 
-of which it is stated: (Numbers 7:89) *... and he heard the voice speaking to him, 
-from above the cover*of the Ark*, from between the two cherubs*.
+of which it is stated: (Numbers 7:89) *... and he heard the voice speaking to him,* 
+*from above the cover* of the Ark*, from between the two cherubs*.
 
 footnotes:
 ¹ yikaneph
@@ -36434,9 +36434,9 @@ footnotes:
 And of all clouds 
 [Var. which are greater and lesser Rome] 
 that are covering prayers, 
-it is this that is written: (Lam. 3:44) *You have covered Yourself in cloud, 
-that no prayer should pass* *
-*– they the clouds pass away, 
+it is this that is written: (Lam. 3:44) *You have covered Yourself in cloud,* 
+*that no prayer should pass* 
+– they the clouds pass away, 
 and the eyes shine, 
 which are the First and Second Temples, 
 through which prayers ascend.
@@ -36459,10 +36459,10 @@ through which prayers ascend.
 For when Israel are made filthy, 
 by the defilements of other nations, 
 then the soul, which is the Shekhinah, 
-says: (Song. 1:6) *Do not look upon me for I am blackened 
-*– and prayer falls. 
-It is this that is written: (Amos 5:2) *She has fallen, she shall not rise again, 
-the virgin of Israel*.
+says: (Song. 1:6) *Do not look upon me for I am blackened* 
+– and prayer falls. 
+It is this that is written: (Amos 5:2) *She has fallen, she shall not rise again,* 
+*the virgin of Israel*.
 
 
 ###### Tikkunei Zohar 50b:6
@@ -36484,12 +36484,12 @@ the virgin of Israel*.
 And when she falls, 
 she lies down in the dust between the legs. 
 And behold they have established this, as the meaning of: 
-(Ruth 3:7) *... and she uncovered his feet and she lay down... 
-*And She prays to the blessed Holy One, 
+(Ruth 3:7) *... and she uncovered his feet and she lay down...* 
+And She prays to the blessed Holy One, 
 that He will raise Her up from the dust. 
 It is this that is written: 
-(Ruth 3:9) *And you will spread your wing*¹ *over your maidservant, 
-because you are a redeemer*.
+(Ruth 3:9) *And you will spread your wing*¹ *over your maidservant,* 
+*because you are a redeemer*.
 
 footnotes:
 ¹ khe-naphekha
@@ -36508,9 +36508,9 @@ footnotes:
 
 
 At that time: 
-(Ruth 3:8) *... and the man*¹ *was afraid, and he turned aside*¹ *... 
-*He of whom it is stated: (Ex. 15:3) *Y”Y is a man*¹ *of war... 
-*What is the meaning of *va-yilaphet*¹ ? 
+(Ruth 3:8) *... and the man*¹ *was afraid, and he turned aside*¹ *...* 
+He of whom it is stated: (Ex. 15:3) *Y”Y is a man*¹ *of war...* 
+What is the meaning of *va-yilaphet*¹ ? 
 As it says: (Job 6:18) *The paths of their way were turned aside*¹ *...*
 
 footnotes:
@@ -36538,10 +36538,10 @@ footnotes:
 
 At that time, 
 the blessed Holy One will arrive and say to Her: 
-(Ruth 3:13) *Stay the night, and it shall be in the morning... 
-Stay the night* – which is the left-hand side, 
-*... and it shall be in the morning... 
-*which is mercy, the right-hand side, 
+(Ruth 3:13) *Stay the night, and it shall be in the morning...* 
+*Stay the night* – which is the left-hand side, 
+*... and it shall be in the morning...* 
+which is mercy, the right-hand side, 
 from where light shines. 
 It is this that is written: (Gen. 44:3) *The morning became light...*
 
@@ -36560,8 +36560,8 @@ It is this that is written: (Gen. 44:3) *The morning became light...*
 וגאלתיך אנכי.
 
 
-(Ruth 3:13) *... if he shall redeem you, ‘good’, he shall redeem... 
-*‘If Israel will perform good deeds through You, 
+(Ruth 3:13) *... if he shall redeem you, ‘good’, he shall redeem...* 
+‘If Israel will perform good deeds through You, 
 to raise You from between the legs, then ‘good’. 
 You will be redeemed by the hand of ‘Higher Israel’, 
 Who is Your ‘*good*’¹ husband, specifically, 
@@ -36586,10 +36586,10 @@ footnotes:
 
 
 And behold they have established the meaning of: 
-(ibid.) *As Y”Y lives! Lie down until the morning... 
-*The oath is with ‘*lives!*’¹, 
+(ibid.) *As Y”Y lives! Lie down until the morning...* 
+The oath is with ‘*lives!*’¹, 
 which includes the 18¹ blessings of prayer, 
-*Lie down until the morning...*–**until that streaming-light.
+*Lie down until the morning...* – until that streaming-light.
 
 footnotes:
 ¹ ḥaiy
@@ -36617,8 +36617,8 @@ And because it is upon the 18 blessings of prayer,
 that redemption depends, 
 and through which it is revealed 
 – which is Yesod, the ‘life-force¹ of the worlds’ – 
-it is stated of it: (2 Chron. 7:16) *... and my eyes, and my heart will be, 
-there, all the days*.
+it is stated of it: (2 Chron. 7:16) *... and my eyes, and my heart will be,* 
+*there, all the days*.
 
 footnotes:
 ¹ ḥaiy
@@ -36639,8 +36639,8 @@ footnotes:
 בקב״ה.
 
 
-*... and my eyes and my heart will be... 
-*– he mentions eyes and heart, 
+*... and my eyes and my heart will be...* 
+– he mentions eyes and heart, 
 because a person, in his prayer, 
 his eyes should be downwards, 
 towards the soul, which is the Shekhinah, 
@@ -36668,11 +36668,11 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Ps. 25:15) *My eyes are always towards Y”Y, 
-for He takes my feet out of the net*. 
+(Ps. 25:15) *My eyes are always towards Y”Y,* 
+*for He takes my feet out of the net*. 
 And his heart is upwards, to take revenge upon’Amaleq. 
-It is this that is written: (Is. 63:4) *For a day of vengeance is in My heart... 
-... in My heart...*– specifically. 
+It is this that is written: (Is. 63:4) *For a day of vengeance is in My heart...* 
+*... in My heart...* – specifically. 
 With it He is destined to take revenge, 
 as He took revenge upon Egypt.
 
@@ -36699,11 +36699,11 @@ With the Name A-V-G-Y-T-Tz – He took Israel out of exile,
 with the Name Q-R-’A S-T-N 
 – which is the second Name, of the second day 
 – with it He split the sea, 
-and of this Name it is stated: (Gen. 1:6) *... ‘Let there be a firmament, 
-in the midst of the waters... ’* *
-*N-G-D-Y-Kh-Sh – (Ex. 34:10) *... ‘in front of’*¹ *all your people, 
-I shall do wonders...’ 
-*With each Name, He took revenge upon Egypt.
+and of this Name it is stated: (Gen. 1:6) *... ‘Let there be a firmament,* 
+*in the midst of the waters... ’* 
+N-G-D-Y-Kh-Sh – (Ex. 34:10) *... ‘in front of’*¹ *all your people,* 
+*I shall do wonders...’* 
+With each Name, He took revenge upon Egypt.
 
 footnotes:
 ¹ libiy
@@ -36727,9 +36727,9 @@ footnotes:
 
 And redemption depends upon the heart, 
 of which it is stated:¹ ‘the heart sees’. 
-And because of this: *For a day of vengeance is in My heart...* (Is. 63:4) *
-*Vengeance with what? With *My heart... 
-*– with Y-H, of which it is stated: (Ps. 150:6) *Every soul will praise YaH*. 
+And because of this: *For a day of vengeance is in My heart...* (Is. 63:4) 
+Vengeance with what? With *My heart...* 
+– with Y-H, of which it is stated: (Ps. 150:6) *Every soul will praise YaH*. 
 And about which it is stated: 
 (Ex. 17:16) *... for a hand is upon the throne of YaH...*
 
@@ -36831,8 +36831,8 @@ and from among whom are ‘eyes’.
 
 
 It is this that written: 
-(Num. 15:24) *And it shall be, if from the eyes of the assembly... 
-*and there is from among them a ‘heart’, 
+(Num. 15:24) *And it shall be, if from the eyes of the assembly...* 
+and there is from among them a ‘heart’, 
 to which correspond the seventy of the Sanhedrin, 
 together with Moses and Aaron over them, 
 of whom there is never lacking, in the world, like them.¹ 
@@ -36933,9 +36933,9 @@ And who divided their heart?
 
 And the mystery of the matter: 
 (Gen. 1:6) *... and He separated between the waters and the waters*. 
-about which it is stated: (Ex. 12:15) *... but on the first day, 
-you shall remove leaven from your houses... 
-*‘*... but*¹... – serves to divide.’²
+about which it is stated: (Ex. 12:15) *... but on the first day,* 
+*you shall remove leaven from your houses...* 
+‘*... but*¹... – serves to divide.’²
 
 footnotes:
 ¹ akh
@@ -36959,12 +36959,12 @@ footnotes:
 
 And He swore to eliminate them with His hand¹², 
 which is the fourteenth day of the month of the Paschal sacrifice, 
-to fulfil: (Mic. 7:15) *Like the days of your going out from the land of Egypt, 
-I shall show him wonders*. 
+to fulfil: (Mic. 7:15) *Like the days of your going out from the land of Egypt,* 
+*I shall show him wonders*. 
 [And this is the 7 days of Passover of the first exile, 
 and the 7 days of Passover of the last exile] 
-It is this that is written: (Num. 28:17) *... a festival of seven days, 
-unleavened bread shall be eaten*.
+It is this that is written: (Num. 28:17) *... a festival of seven days,* 
+*unleavened bread shall be eaten*.
 
 footnotes:
 ¹ yad
@@ -37054,13 +37054,13 @@ footnotes:
 
 And the meaning of ‘heart’: 
 this is the heart, through which shines that of which it is stated: 
-(Ex. 2:2) *... and she saw him that he was good...* *
-*and through which the blessed Holy One is destined to reveal 
+(Ex. 2:2) *... and she saw him that he was good...* 
+and through which the blessed Holy One is destined to reveal 
 to Moses, 
 in the Torah in the final exile, 
 just like the first redemption, 
-of which it is stated: (Ex. 3:2) *And an angel of Ha-Shem appeared to him, 
-in the ‘LaBaT*¹¹ *’ of fire...*
+of which it is stated: (Ex. 3:2) *And an angel of Ha-Shem appeared to him,* 
+*in the ‘LaBaT*¹¹ *’ of fire...*
 
 footnotes:
 ¹ flame
@@ -37115,8 +37115,8 @@ footnotes:
 
 The daughter¹ comprised of 10 utterances, 
 is ‘the daughter of the eye’ – the pupil, which is black, 
-of which it is stated: (Song. 1:5) *I am black and beautiful, 
-*and light shines through it.
+of which it is stated: (Song. 1:5) *I am black and beautiful,* 
+and light shines through it.
 
 footnotes:
 ¹ BaT
@@ -37200,8 +37200,8 @@ for their Father Who is in heaven.
 At that time, the throne shall be upon four *ḥayot*¹, 
 and this is: *shophar holekh*², *re-vi’a*²¹, 
 the cantillation note *darga*² is six levels¹, 
-which are: (1 King. 10:19) *Six steps to the throne 
-*– behold then He is the King upon the throne.
+which are: (1 King. 10:19) *Six steps to the throne* 
+– behold then He is the King upon the throne.
 
 footnotes:
 ¹ angelic-beasts
@@ -37225,8 +37225,8 @@ footnotes:
 דבגינייהו אתמר ואת עשו שנאתי.
 
 
-At that time: (Gen. 27:4) *And make delicacies for me as I have loved... 
-*– from the positive precepts, that were given from love, 
+At that time: (Gen. 27:4) *And make delicacies for me as I have loved...* 
+– from the positive precepts, that were given from love, 
 and not from the negative precepts, 
 which he, the appointed one of Esau, offers to me, 
 by which to accuse Israel, 
@@ -37270,9 +37270,9 @@ footnotes:
 
 And should you say that it rules over the Shekhinah, 
 Who is with them in exile,¹ 
-behold the verse states: (Is. 42:8) *I am Y”Y, That is My Name, 
-and My glory I shall not give to another, 
-nor My praise to idols*.
+behold the verse states: (Is. 42:8) *I am Y”Y, That is My Name,* 
+*and My glory I shall not give to another,* 
+*nor My praise to idols*.
 
 footnotes:
 ¹ BT Megillah 29a
@@ -37288,9 +37288,9 @@ footnotes:
 ותהלתי לפסילים דא שכינתא תתאה.
 
 
-*... and My glory...*– the Higher Shekhinah, 
-*... I shall not give to another...*– another god, 
-...*nor My praise to idols* – this is the Lower Shekhinah.
+*... and My glory...* – the Higher Shekhinah, 
+*... I shall not give to another...* – another god, 
+... *nor My praise to idols* – this is the Lower Shekhinah.
 
 
 ###### Tikkunei Zohar 51a:20
@@ -37314,12 +37314,12 @@ And therefore,
 in the six days of the rule of ‘the poison of death’ Samael, 
 – another god – 
 it is stated of the Shekhinah: 
-(Ez. 46:1) *... it will be closed for the six working days... 
-*On the Sabbath and New Moons, 
+(Ez. 46:1) *... it will be closed for the six working days...* 
+On the Sabbath and New Moons, 
 when the evil agents do not rule, 
 it is stated of them [Var. of Her]: 
-...*and on the Sabbath day it will be opened, 
-and on the New Moon it will be opened*.
+... *and on the Sabbath day it will be opened,* 
+*and on the New Moon it will be opened*.
 
 
 ###### Tikkunei Zohar 51a:21
@@ -37343,7 +37343,7 @@ and sometimes like this:
 – the daughter of the King inside, locked in the house. 
 And She is the holy moon, 
 upon which never gazes, the sun of evil, 
-–*gehinom*², the poison of death, the evil female – 
+– *gehinom*², the poison of death, the evil female – 
 how much more so ‘another god’.
 
 footnotes:
@@ -37385,8 +37385,8 @@ footnotes:
 
 
 And because of this, Balaam the wicked said: 
-(Num. 23:21) *He has not seen sin in Jacob, 
-nor has He seen perversity in Israel*, 
+(Num. 23:21) *He has not seen sin in Jacob,* 
+*nor has He seen perversity in Israel*, 
 – ‘perversity and sin’ are Samael and snake.
 
 
@@ -37407,8 +37407,8 @@ nor has He seen perversity in Israel*,
 And when they oppress Her so-as-to look upon Her, 
 She is self-concealed from everything. 
 And when does this happen? In the seventh month. 
-It is this that is written: (Ps. 81:4) *Blow the ram’s horn on the New Moon, 
-on the appointed time for the day of our festival*. 
+It is this that is written: (Ps. 81:4) *Blow the ram’s horn on the New Moon,* 
+*on the appointed time for the day of our festival*. 
 What is... *on the appointed time*¹ ? 
 In the month in which the moon is self-concealed¹.
 
@@ -37451,8 +37451,8 @@ for prayer is equal to all precepts.
 
 
 At that time, the blessed Holy One will say to Israel: 
-(Gen. 27:4) *And make delicacies* *for Me 
-*– with the desire of the Shekhinah – 
+(Gen. 27:4) *And make delicacies for Me* 
+– with the desire of the Shekhinah – 
 *such as I have loved* – from the positive precepts, 
 and the Shekhinah prepares ‘prayer foods’ with Israel, 
 which are sacrificial-offerings.
@@ -37571,8 +37571,8 @@ prayer, which is the Shekhinah, ascends.
 Torah is with music, 
 the Shekhinah is with music, 
 Israel goes up from exile with music. 
-It is this that is written: (Ex. 15:1) *Then*¹ *will sing Moses, 
-and the Children of Israel, this song to Y”Y...*
+It is this that is written: (Ex. 15:1) *Then*¹ *will sing Moses,* 
+*and the Children of Israel, this song to Y”Y...*
 
 footnotes:
 ¹ az
@@ -37622,8 +37622,8 @@ And the musical tunes ascend from them the angels,
 in quadrupled form, 
 from the aspect of the cantillation note *re-vi’a*¹ 
 through the four *ḥayot*¹, 
-and they are: (Ps. 104:25) *... creatures*¹ *small with large... 
-*They are eight, and they are Y-A-Q-D-V-N-Q-Y, 
+and they are: (Ps. 104:25) *... creatures*¹ *small with large...* 
+They are eight, and they are Y-A-Q-D-V-N-Q-Y, 
 and about them it is stated: *Then*¹² *shall Moses sing...* (Ex. 15:1)
 
 footnotes:
@@ -37659,8 +37659,8 @@ which are angelic-beasts of fire
 and all of them clapping their wings in song, 
 and the music is through them [Var. ascending], 
 with four faces to each side being four-fold, 
-it is this that is written: (Ez. 1:6) *And four faces to each one, 
-and four wings to each one of them*. 
+it is this that is written: (Ez. 1:6) *And four faces to each one,* 
+*and four wings to each one of them*. 
 To each *ḥayah*¹ there are eight – between faces and wings – 
 corresponding to the eight with which Moses praised with *az*¹².
 
@@ -37690,8 +37690,8 @@ footnotes:
 And David, because of this, 
 made an instrument of eight strings, 
 and he praised the blessed Holy One with eight. 
-It is this that is written: (Ps. 12:1) *To the conductor: on the eighth... 
-*– and eight letters, to each one there are eight, 
+It is this that is written: (Ps. 12:1) *To the conductor: on the eighth...* 
+– and eight letters, to each one there are eight, 
 all amounting to 72 
 – Y-A-Q-D-V-N-Q-Y – eight, 
 and suspended from them are 64, eight to each one, 
@@ -37713,8 +37713,8 @@ this is the mystery of *ḥashmal*.
 
 And there is music which ascends through ten 
 – and this is: YOD QE VAV QE, 
-and about them it is stated: (Song. 5:14) *His hands are wheels of gold... 
-*And there is music that ascends through six, 
+and about them it is stated: (Song. 5:14) *His hands are wheels of gold...* 
+And there is music that ascends through six, 
 it is this that is written: (Song. 5:15) *His thighs are pillars of ‘shesh’*¹¹.
 
 footnotes:
@@ -37731,8 +37731,8 @@ footnotes:
 י״ק י״ק י״ק אד״ם.
 
 
-(Is. 26:4) *... YaQ YQV”Q the rock of ages 
-*– Y-Q¹, Y-Q, Y-Q – ADaM²¹.
+(Is. 26:4) *... YaQ YQV”Q the rock of ages* 
+– Y-Q¹, Y-Q, Y-Q – ADaM²¹.
 
 footnotes:
 ¹ 15
@@ -37783,16 +37783,16 @@ footnotes:
 
 YQV”Q is above them all: Y”Q YQV”Q – Ḥokhmah-Binah, 
 Keter is (Ex. 3:14) *EQYeQ*¹ *that which EQYeQ*, 
-and about them it is stated: (Is. 6:2) *Seraphim are standing above it, 
-six wings, six wings to each one... 
-*– and this is A-V-G-Y-T-Tz, 
+and about them it is stated: (Is. 6:2) *Seraphim are standing above it,* 
+*six wings, six wings to each one...* 
+– and this is A-V-G-Y-T-Tz, 
 *with two it covers its face* – for Israel, 
 so that their enemies cannot see them, 
-*and with two it covers its feet 
-*– so that ‘the deed of the calf’ be not mentioned,² 
+*and with two it covers its feet* 
+– so that ‘the deed of the calf’ be not mentioned,² 
 *and with two it will fly* – from exile. 
-It is this that is written: (Ex. 19:4) *... and I raised you upon eagles’ wings, 
-and I brought you to Me*.
+It is this that is written: (Ex. 19:4) *... and I raised you upon eagles’ wings,* 
+*and I brought you to Me*.
 
 footnotes:
 ¹ I-will-be
@@ -37934,12 +37934,12 @@ the Bride
 
 At that time, 
 all types of music will be aroused, 
-it is this that is written: (Ps. 150:3–5) *Halelu-hu*¹ *with the shophar blast, 
-Halelu-hu with lyre and harp, 
-Halelu-hu with timbre and dance, 
-Halelu-hu with stringed instruments and flute. 
-Halelu-hu with cymbals, 
-Halelu-hu with resonant cymbals*¹ *.*
+it is this that is written: (Ps. 150:3–5) *Halelu-hu*¹ *with the shophar blast,* 
+*Halelu-hu with lyre and harp,* 
+*Halelu-hu with timbre and dance,* 
+*Halelu-hu with stringed instruments and flute.* 
+*Halelu-hu with cymbals,* 
+*Halelu-hu with resonant cymbals*¹ *.*
 
 footnotes:
 ¹ Praise-Him!
@@ -37961,8 +37961,8 @@ footnotes:
 The *shophar*¹ is Higher Shekhinah 
 – its ‘blast’¹ is the Lower Shekhinah, 
 of which it is stated: 
-(Gen. 32:26) *And the thigh socket of Jacob was dislocated*¹ *
-*– in exile.
+(Gen. 32:26) *And the thigh socket of Jacob was dislocated*¹ 
+– in exile.
 
 footnotes:
 ¹ ram’s horn
@@ -38086,9 +38086,9 @@ footnotes:
 
 
 *The cymbals* – are Ḥesed and Gevurah, (Ps. 150:5) 
-*the resonant cymbals*– are Netzaḥ and Hod. 
-And in all of them: (Ps. 150:6) *Every soul shall praise YaQ 
-*– which is Ḥokhmah and Binah, 
+*the resonant cymbals* – are Netzaḥ and Hod. 
+And in all of them: (Ps. 150:6) *Every soul shall praise YaQ* 
+– which is Ḥokhmah and Binah, 
 through whom will be redemption ‘for him’¹ and ‘for her’¹, 
 who are Son and Daughter.
 
@@ -38127,8 +38127,8 @@ footnotes:
 
 
 Another word: 
-(Gen. 27:4) *And make delicacies for me such as I have loved 
-*– from the performance of positive precepts, 
+(Gen. 27:4) *And make delicacies for me such as I have loved* 
+– from the performance of positive precepts, 
 and not such as I hate, 
 from the transgression of negative precepts.
 
@@ -38175,10 +38175,10 @@ his dominion is in the liver,
 about which it is stated: (Gen. 36:1) *... Esau is Edom*. 
 The veins of the liver are its hosts and camps, 
 and the liver takes all the defilements and sins of the veins. 
-It is this that is written: (Lev. 16:22) *And the goat will carry upon it, 
-all ‘their sins’*¹ *, to an uninhabited land...* 
+It is this that is written: (Lev. 16:22) *And the goat will carry upon it,* 
+*all ‘their sins’*¹ *, to an uninhabited land...* 
 *‘their sins’* is composed of *’avonot tam*¹, 
-of that: (Gen. 25:27) *perfect*¹ *man*Jacob 
+of that: (Gen. 25:27) *perfect*¹ *man* Jacob 
 – *to an uninhabited*¹ *land* (Lev. 16:22) 
 – that place of: (Dan. 4:14) *the decree*¹ *of the watchful-ones*.
 
@@ -38206,11 +38206,11 @@ footnotes:
 
 
 The bile¹ is its sword, 
-about that it is stated: (Gen. 27:40) *And by your sword you will live... 
-*And from whence do we know 
+about that it is stated: (Gen. 27:40) *And by your sword you will live...* 
+And from whence do we know 
 that bile is the sword of the Angel of Death? 
-For it is written: (Prov. 5:4) *And her end is bitter*¹ *as wormwood, 
-sharp as a two-edged sword*. 
+For it is written: (Prov. 5:4) *And her end is bitter*¹ *as wormwood,* 
+*sharp as a two-edged sword*. 
 It is life for the liver,² 
 but poison of death for the heart.
 
@@ -38235,8 +38235,8 @@ footnotes:
 The gall bladder is hell¹, 
 and it has two ‘*piyot*’¹¹ which say: ‘give, give!’ 
 It is this that is written: 
-(Prov. 30:15) *The leech has two daughters: ‘give and give’... 
-*– two daughters who say: ‘give over the wicked to *gehinom*¹’.²
+(Prov. 30:15) *The leech has two daughters: ‘give and give’...* 
+– two daughters who say: ‘give over the wicked to *gehinom*¹’.²
 
 footnotes:
 ¹ gehinom
@@ -38290,8 +38290,8 @@ footnotes:
 And in exile, the hour stands for it, 
 for she is Lylyt – the mother of the mixed multitude, 
 and she is the ‘laughter of the fool’, [Var. the spleen] 
-and because of her it is stated: (Job 7:9) *As the cloud has finished and gone, 
-so one who has descended to she-ol will not rise*. 
+and because of her it is stated: (Job 7:9) *As the cloud has finished and gone,* 
+*so one who has descended to she-ol will not rise*. 
 And this is: ‘the more righteous than he it swallows’.
 
 
@@ -38311,8 +38311,8 @@ And this is: ‘the more righteous than he it swallows’.
 
 
 For of a completely wicked person, who is a fool, it is stated: 
-(Ḥab. 1:13) *Why do you look upon traitors, and are silent, 
-when the wicked-one swallows him who is more righteous than he*? 
+(Ḥab. 1:13) *Why do you look upon traitors, and are silent,* 
+*when the wicked-one swallows him who is more righteous than he*? 
 And the Masters of the *Mishnah* have established:¹ 
 ‘one who is relatively more righteous than him, he swallows, 
 but a completely righteous person he does not swallow’. 
@@ -38340,8 +38340,8 @@ Woe to the soul when the spleen swallows it!
 Woe to Israel when they become swallowed-up 
 by the mixed multitude, 
 for about them it is stated: 
-(Gen. 41:21) *... and it was not known that they had entered them, 
-and their appearance was as bad as at first...*
+(Gen. 41:21) *... and it was not known that they had entered them,* 
+*and their appearance was as bad as at first...*
 
 
 ###### Tikkunei Zohar 52a:20
@@ -38368,10 +38368,10 @@ about the appointed-ones of the nations of the world,
 and of the ‘mixed multitude’¹,, 
 it is stated of them: 
 (Lam. 1:5) *Her adversaries were on top, her enemies were in comfort*, 
-*her adversaries*– surely these are the mixed multitude, 
-about them it is stated: (Is. 1:23) *Your princes are deviants, 
-and a company of thieves, all of them, loving bribery... etc. 
-... Her enemies were in comfort...*– these are Esau and Yishmael, (Lam. 1:5) 
+*her adversaries* – surely these are the mixed multitude, 
+about them it is stated: (Is. 1:23) *Your princes are deviants,* 
+*and a company of thieves, all of them, loving bribery... etc.* 
+*... Her enemies were in comfort...* – these are Esau and Yishmael, (Lam. 1:5) 
 and the seventy appointed-ones, 
 who are all in comfort, in wealth, 
 while Israel is oppressed in poverty.
@@ -38403,8 +38403,8 @@ that they were swallowed-up in their bowels, such that:
 (Gen. 41:21) *and it was not known that they had come into them*? 
 It is because of the evil deeds in their hands, 
 it is this that is written: 
-(Ps. 106:35) *And they became mixed up among the nations, 
-and they learnt their deeds*.
+(Ps. 106:35) *And they became mixed up among the nations,* 
+*and they learnt their deeds*.
 
 
 ###### Tikkunei Zohar 52a:22
@@ -38418,7 +38418,7 @@ and they learnt their deeds*.
 
 
 Similarly, 
-the soul is*Ke-nesset Yisrael*, 
+the soul is *Ke-nesset Yisrael*, 
 when
 
 
@@ -38436,8 +38436,8 @@ when
 
 
 She is complete with positive precepts, 
-it is stated of Her: (Song. 4:7) *All of you is beautiful, my beloved, 
-and there is no blemish in you*.
+it is stated of Her: (Song. 4:7) *All of you is beautiful, my beloved,* 
+*and there is no blemish in you*.
 
 
 ###### Tikkunei Zohar 52b:2
@@ -38454,9 +38454,9 @@ and there is no blemish in you*.
 
 At that time, 
 the Name Y”Y resides upon Her, 
-and it is stated of Her: (Deut. 28:10) *And all the peoples of the land will see, 
-that the Name of Y”Y is called upon you, 
-and they will fear you*.
+and it is stated of Her: (Deut. 28:10) *And all the peoples of the land will see,* 
+*that the Name of Y”Y is called upon you,* 
+*and they will fear you*.
 
 
 ###### Tikkunei Zohar 52b:3
@@ -38511,8 +38511,8 @@ and it is a blemish of the soul,
 – because of it, 
 the blessed Holy One does not reside upon the soul. 
 It is this that is written: 
-(Lev. 21:18) *Anyone in whom there is a blemish shall not approach 
-*– a soul which has a blemish in one of its 248 precepts, 
+(Lev. 21:18) *Anyone in whom there is a blemish shall not approach* 
+– a soul which has a blemish in one of its 248 precepts, 
 does not approach the blessed Holy One because of it.
 
 footnotes:
@@ -38533,8 +38533,8 @@ footnotes:
 
 
 But a soul from the aspect of the Shekhinah has no blemish. 
-It is this that is written: (Song. 4:7) *All of you is beautiful, my beloved, 
-and there is no blemish in you*. 
+It is this that is written: (Song. 4:7) *All of you is beautiful, my beloved,* 
+*and there is no blemish in you*. 
 If the evil inclination wishes to approach that place, 
 then since the Shekhinah – which is the soul – resides there, 
 it is stated of Her: (Num. 1:51) *... and the stranger who approaches will die*.
@@ -38550,9 +38550,9 @@ it is stated of Her: (Num. 1:51) *... and the stranger who approaches will die*.
 דהיינו אל אחר אל זר
 
 
-Because of Her it is stated: (Is. 42:8) *I am Y”Y, that is My Name, 
-and My glory I shall not give to another... 
-*meaning ‘another god’, ‘a foreign god’.
+Because of Her it is stated: (Is. 42:8) *I am Y”Y, that is My Name,* 
+*and My glory I shall not give to another...* 
+meaning ‘another god’, ‘a foreign god’.
 
 
 ###### Tikkunei Zohar 52b:7
@@ -38589,10 +38589,10 @@ with many praises and thanksgivings.
 דאיהו אל אחר.
 
 
-And because of this: *I am Y”Y, that is My Name, 
-and My glory I will not give to another, 
-nor My praise to idols 
-*– these are the seventy appointed-ones, 
+And because of this: *I am Y”Y, that is My Name,* 
+*and My glory I will not give to another,* 
+*nor My praise to idols* 
+– these are the seventy appointed-ones, 
 to whom the blessed Holy One does not give 
 permission to have dominion over Her, 
 those which are the veins of the liver, 
@@ -38716,9 +38716,9 @@ footnotes:
 Because of this, 
 the horn-blasts *te-qi’ah*, *she-varim*, and *te-ru’ah* 
 are the means of their smashing, 
-and of them it is stated: (Ps. 89:16) *Happy is the nation, 
-those who know the te-ru’ah, Y”Y, 
-they shall walk in the light of Your face*. 
+and of them it is stated: (Ps. 89:16) *Happy is the nation,* 
+*those who know the te-ru’ah, Y”Y,* 
+*they shall walk in the light of Your face*. 
 What is *... Your face*? 
 These are *te-qi’ah*, *she-varim*, *te-ru’ah*, which are: 
 *te-qi’ah* – the white of the face, 
@@ -38842,8 +38842,8 @@ footnotes:
 
 
 And your sign for these colours: 
-(Lev. 14:37) *... greenish or reddish stains, 
-and their appearance is lower*¹ *than the wall*. 
+(Lev. 14:37) *... greenish or reddish stains,* 
+*and their appearance is lower*¹ *than the wall*. 
 *Shaphal*¹ is the colour black,
 
 footnotes:
@@ -38865,8 +38865,8 @@ footnotes:
 
 
 of which: 
-(Lev. 13:21) *... and it is not lower than the skin and it is dim, 
-*– and this is the ‘lowness’ of the soul in the body.
+(Lev. 13:21) *... and it is not lower than the skin and it is dim,* 
+– and this is the ‘lowness’ of the soul in the body.
 
 
 ###### Tikkunei Zohar 53a:2
@@ -38971,9 +38971,9 @@ the ‘eagle’ through which it is sustained – is Higher Shekhinah.
 
 If Israel do not strive in the prayers and supplications and services, 
 of the eagle, which is the lung, 
-then immediately: (Jon. 1:4) *And Y”Y threw a great wind*¹ *to the sea 
-*– which is ‘the wind of the storm’. 
-(Is. 63:14) *... the spirit*¹ *of Y”Y will guide him...*– at first 
+then immediately: (Jon. 1:4) *And Y”Y threw a great wind*¹ *to the sea* 
+– which is ‘the wind of the storm’. 
+(Is. 63:14) *... the spirit*¹ *of Y”Y will guide him...* – at first 
 – the wind¹ that blows in the wings of the eagle, 
 which is the Middle Pillar, 
 through which the eagle flies up in by means of these two lips, 
@@ -39009,8 +39009,8 @@ in whichever place it is,
 is where the Higher and Lower Shekhinah are found, 
 it is the Vav¹ that blows in the wings of the lung, 
 and upon the heart. 
-For it is there that: (Prov. 20:27) *A candle of Y”Y... 
-*this is: ‘soul’ in the brain, 
+For it is there that: (Prov. 20:27) *A candle of Y”Y...* 
+this is: ‘soul’ in the brain, 
 ‘spirit’ in the wings of the lung, 
 ‘animating-soul’ in the heart.
 
@@ -39187,8 +39187,8 @@ footnotes:
 
 
 Right then: 
-(Jon. 1:5) *... and Jonah descended to the lower parts of the ship... 
-*– this is the Lower Shekhinah, 
+(Jon. 1:5) *... and Jonah descended to the lower parts of the ship...* 
+– this is the Lower Shekhinah, 
 of which it is stated: (Ruth 3:7) *... and she uncovered his feet and she lay down* 
 – she lay down in the dust. 
 And this is: (Jon. 1:5) *... and he lay down and he slept*. 
@@ -39213,8 +39213,8 @@ footnotes:
 
 
 And at that time, 
-it is stated of Her: (Lam. 1:1) *How She sits alone... 
-*And what has caused Her descent? 
+it is stated of Her: (Lam. 1:1) *How She sits alone...* 
+And what has caused Her descent? 
 It is because Israel have neglected Torah and precept.
 
 
@@ -39252,8 +39252,8 @@ At that time,
 when the body – which is Israel – is in the house of the sick, 
 and the Shekhinah – who is the ‘dove’¹ – is with them, 
 what is written of it? 
-(Jon. 1:6) *And the captain*¹ *approached him... 
-*– he that destroys¹ flesh in the house of the sick.
+(Jon. 1:6) *And the captain*¹ *approached him...* 
+– he that destroys¹ flesh in the house of the sick.
 
 footnotes:
 ¹ yonah
@@ -39279,9 +39279,9 @@ footnotes:
 And furthermore: 
 who is the captain? 
 He of whom it is stated: 
-(Ex. 22:25) *If you surely sequester as security*¹ *
-your friend’s garment... 
-ḥavol*¹ in the First Temple, 
+(Ex. 22:25) *If you surely sequester as security*¹ 
+*your friend’s garment...* 
+*ḥavol*¹ in the First Temple, 
 *taḥbol*¹ – in the Second Temple, 
 and he is the captain of all the directors of the ship.
 
@@ -39311,8 +39311,8 @@ footnotes:
 
 
 And what did he the captain say to him Jonah? 
-‘ (Jon. 1:6) *... Get up! Call to your God!’ 
-*– for judgements are coming upon you, and upon your children. 
+‘ (Jon. 1:6) *... Get up! Call to your God!’* 
+– for judgements are coming upon you, and upon your children. 
 Behold the ‘masters of debts’ are gathering, 
 they are surrounding your boat, 
 they who are the evil winds. 
@@ -39337,10 +39337,10 @@ and She shall protect you.
  ובגינה מברכין בהון
 
 
-For about Her it is stated: (Deut. 32:11) *Like an eagle that arouses its nest, 
-*– this is Jerusalem, 
-*upon its chicks it will hover 
-*– who are Israel, 
+For about Her it is stated: (Deut. 32:11) *Like an eagle that arouses its nest,* 
+– this is Jerusalem, 
+*upon its chicks it will hover* 
+– who are Israel, 
 *it shall spread its wings* – upon them, on Sabbath and festivals, 
 and because of Her they bless on those days:
 
@@ -39438,10 +39438,10 @@ footnotes:
 הולך וסוער עליהם.
 
 
-(Jon. 1:13) *And the men strove to return to the dry land... 
-*– with repentance, 
-*... and they could not, for the sea... 
-*– which is the decree of judgement – 
+(Jon. 1:13) *And the men strove to return to the dry land...* 
+– with repentance, 
+*... and they could not, for the sea...* 
+– which is the decree of judgement – 
 *was becoming stormier upon them*.
 
 
@@ -39462,12 +39462,12 @@ footnotes:
 
 
 At that time, 
-(Jon. 2:1) *And Y”Y appointed a great fish to swallow Jonah 
-*– this is the first exile, 
+(Jon. 2:1) *And Y”Y appointed a great fish to swallow Jonah* 
+– this is the first exile, 
 of which it is stated: 
-(Jon. 1:5) *... and Jonah descended to the lower parts of the ship... 
-*and this is: (Gen. 46:4) *I shall go down with you to Egypt... 
-*As they the sages have established:¹ 
+(Jon. 1:5) *... and Jonah descended to the lower parts of the ship...* 
+and this is: (Gen. 46:4) *I shall go down with you to Egypt...* 
+As they the sages have established:¹ 
 ‘In every place that Israel are exiled, 
 the Shekhinah is with them.’
 
@@ -39492,10 +39492,10 @@ footnotes:
 
 When Israel’s deeds became corrupted, 
 at that very time, it is stated of them: 
-(Ex. 1:8) *And there arose a new king over Egypt 
-*– and this was Pharaoh. About him it is stated: 
-*And Y”Y appointed a great fish to swallow Jonah* (Jon. 2:1) *
-*– for he wanted to annul Israel from the world. 
+(Ex. 1:8) *And there arose a new king over Egypt* 
+– and this was Pharaoh. About him it is stated: 
+*And Y”Y appointed a great fish to swallow Jonah* (Jon. 2:1) 
+– for he wanted to annul Israel from the world. 
 It is this that is written: 
 (Ex. 1:22) *... every born son you shall throw into the river...*
 
@@ -39516,10 +39516,10 @@ It is this that is written:
 
 
 Corresponding to that: 
-*And Y’Y’ appointed a great fish, to swallow Jonah* (Jon. 2:1) *
-*– to kill him. 
+*And Y’Y’ appointed a great fish, to swallow Jonah* (Jon. 2:1) 
+– to kill him. 
 It is not written “*to swallow Jonah*”, 
-but rather, *to swallow*‘*ET*’ *Jonah*. 
+but rather, *to swallow* ‘*ET*’ *Jonah*. 
 The *ET* comes to include the Faithful Shepherd, 
 by whose hand the Torah is destined to be given, 
 which is ‘from Aleph¹ to Tav¹ first and last of the alphabet’.
@@ -39545,9 +39545,9 @@ footnotes:
 
 
 All these cycles of decrees were by his hand, 
-and this is... *the great fish... 
-*of which it is stated: (see Ez. 29:3) *... the great crocodile* *... 
-*This is the ‘fish’¹ of Egypt, 
+and this is... *the great fish...* 
+of which it is stated: (see Ez. 29:3) *... the great crocodile ...* 
+This is the ‘fish’¹ of Egypt, 
 and its female partner is ‘the female fish’¹. 
 (Jon. 2:2) *And Jonah prayed to Y”Y his God from the bowels of the fish*. 
 Who are the ‘bowels of the fish’? 
@@ -39607,10 +39607,10 @@ footnotes:
 וימררו את חייהם.
 
 
-*... to swallow Jonah*– this is the soul¹. (Jon. 2:1) 
-From its the spleen’s aspect: (Ex. 6:9) *And they did not listen to Moses, 
-from shortness of spirit 
-... and from hard servitude* – from the aspect of the liver¹, 
+*... to swallow Jonah* – this is the soul¹. (Jon. 2:1) 
+From its the spleen’s aspect: (Ex. 6:9) *And they did not listen to Moses,* 
+*from shortness of spirit* 
+*... and from hard servitude* – from the aspect of the liver¹, 
 of which it is stated: (Ex. 7:14) *The heart of Pharaoh is heavy*¹, 
 (Ex. 5:9) *Let the work become ‘heavy’*, 
 from the aspect of the gall bladder¹: 
@@ -39646,7 +39646,7 @@ footnotes:
 who are [Var. who is] the ‘captain’¹. 
 Who is a destroyer¹, 
 if not the ‘leader’¹ of all the angels of destruction? 
-He is *ḥovel*¹, and she is female*ḥabalah*¹. 
+He is *ḥovel*¹, and she is female *ḥabalah*¹. 
 The mixed multitude are the children of Lylyt the wicked, 
 through whom Israel sinned, 
 and ‘destroyed’ their flesh with the sign of covenant. 
@@ -39686,10 +39686,10 @@ And when Israel went out of Egypt,
 He killed many of them,¹ 
 and in the final exile, the blessed Holy One is destined, 
 to kill them, 
-and this is: (Ex. 7:18) *And the fish*² *that was in the river died, 
-and the river*² *became putrid...*– this is the Torah², 
-of which it is stated: (Prov. 6:23) *... and Torah is light*² *... 
-*– which became putrid for them.
+and this is: (Ex. 7:18) *And the fish*² *that was in the river died,* 
+*and the river*² *became putrid...* – this is the Torah², 
+of which it is stated: (Prov. 6:23) *... and Torah is light*² *...* 
+– which became putrid for them.
 
 footnotes:
 ¹ See Shemot Rabbah 14:3
@@ -39714,12 +39714,12 @@ footnotes:
 
 
 And it is stated of Israel: 
-(Ex. 1:22) *... every son born you shall throw to the river*¹ *... 
-*Light¹ is the numeric equivalent of ‘mystery’¹², 
-*‘to the river’*¹ **is the female partner, 
+(Ex. 1:22) *... every son born you shall throw to the river*¹ *...* 
+Light¹ is the numeric equivalent of ‘mystery’¹², 
+*‘to the river’*¹ is the female partner, 
 of that light of which it is stated: 
-(Ex. 10:23) *... and for all the Children of Israel, 
-‘there was light’*¹ *in their habitation*.
+(Ex. 10:23) *... and for all the Children of Israel,* 
+*‘there was light’*¹ *in their habitation*.
 
 footnotes:
 ¹ ye-aur
@@ -39750,11 +39750,11 @@ In like manner, in the final exile [to the river],
 the word *ha-zohar*¹, 
 in which are the words *hayah raz*¹, 
 which is the light of the final redemption, 
-to fulfil: (Mic. 7:15) *Like the days of your exodus from the land of Egypt, 
-I shall show him wonders*, 
-and this is:... *every son born you shall throw to the river*¹ *,* (Ex. 1:22) *
-and every daughter you shall let live 
-*– those who strive in the Oral Torah.
+to fulfil: (Mic. 7:15) *Like the days of your exodus from the land of Egypt,* 
+*I shall show him wonders*, 
+and this is:... *every son born you shall throw to the river*¹ *,* (Ex. 1:22) 
+*and every daughter you shall let live* 
+– those who strive in the Oral Torah.
 
 footnotes:
 ¹ the-radiance
@@ -39780,13 +39780,13 @@ footnotes:
 
 
 Another word: 
-(Jon. 2:1) *And Y”Y appointed*¹ *a great fish to swallow Jonah 
-*– this is poverty, 
+(Jon. 2:1) *And Y”Y appointed*¹ *a great fish to swallow Jonah* 
+– this is poverty, 
 which is sadness¹, and its female is depression¹. 
 The masculine is *dag*¹, 
 female is *dagah*. 
-This is: (Jon. 2:2) *And Jonah prayed to Y”Y his God, 
-from the bowels of the fish*¹, 
+This is: (Jon. 2:2) *And Jonah prayed to Y”Y his God,* 
+*from the bowels of the fish*¹, 
 from the hunger of poverty, 
 which reaches to ‘the bowels’ of Israel.
 
@@ -39915,11 +39915,11 @@ Another word:
 
 An Elder arose from behind the shade, 
 he began and said: 
-(Num. 11:7) *And the manna was like seed of coriander*¹ *...* *
-*What is ‘seed of coriander’? 
+(Num. 11:7) *And the manna was like seed of coriander*¹ *...* 
+What is ‘seed of coriander’? 
 But ‘GaD’¹ is right and left, 
-composed of *Ge-mol*¹ and*Dalim*¹.² 
-*... like seed of coriander...*– this is Jonah¹, 
+composed of *Ge-mol*¹ and *Dalim*¹.² 
+*... like seed of coriander...* – this is Jonah¹, 
 commencing with Yod³ specifically – the white drop, 
 through which *gad* is completed, 
 and is made into *gyd*¹⁴.
@@ -40020,8 +40020,8 @@ footnotes:
 And when each one takes its portion, 
 a tenth remains of all those drops, 
 which is taken by that ‘dry land’, 
-which is: (Num. 28:5) *... a tenth of an eiphah of fine flour... 
-*and because of that, we tithe.
+which is: (Num. 28:5) *... a tenth of an eiphah of fine flour...* 
+and because of that, we tithe.
 
 
 ###### Tikkunei Zohar 54a:9
@@ -40093,8 +40093,8 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Gen. 8:4) *And the ark came to rest in the seventh month... 
-*– that which was Hei¹, the dry land, is made into HEi¹ 
+(Gen. 8:4) *And the ark came to rest in the seventh month...* 
+– that which was Hei¹, the dry land, is made into HEi¹ 
 – ‘the’¹² seventh².
 
 footnotes:
@@ -40118,7 +40118,7 @@ footnotes:
 
 
 And this is... *and the ark came to rest in the seventh month*. 
-And it... *came to rest...*– specifically in the seventh month. 
+And it... *came to rest...* – specifically in the seventh month. 
 And this is: *gyd*¹², 
 the Righteous-One, ‘the life-force of the worlds’, 
 because from there emerged seed, for ‘this dry land’.
@@ -40208,10 +40208,10 @@ For if they Israel would emerge from exile in it Tishrei,
 they would emerge in death, 
 and there would not remain except: 
 (Jer. 3:14) *... one from a town, and two from a family*. 
-*... one from a town...*– like Noah, 
-*... and two from a family...*– like Shem and Japheth. 
-And from the others: (Gen. 7:9) *Two, two...* (Gen. 7:2) *... seven, seven... 
-*– from those ‘people of the land’, 
+*... one from a town...* – like Noah, 
+*... and two from a family...* – like Shem and Japheth. 
+And from the others: (Gen. 7:9) *Two, two...* (Gen. 7:2) *... seven, seven...* 
+– from those ‘people of the land’, 
 who are likened to animals and birds and beasts.
 
 
@@ -40235,8 +40235,8 @@ which are *two, two* – the two days:
 one of New Year, 
 and one of the Festival of Weeks, 
 – the two days of Purim,¹ 
-*... seven, seven... 
-*– these are the seven days of Passover, 
+*... seven, seven...* 
+– these are the seven days of Passover, 
 and the seven days of Tabernacles.
 
 footnotes:
@@ -40384,8 +40384,8 @@ But others they do not accept in repentance,
 and if they emerge on the Day of Judgement 
 – those that have not been observant – 
 it is stated of them: 
-(Gen. 7:21) *And all the flesh that crawls on the earth perished... 
-*And they are called ‘the completely wicked’, 
+(Gen. 7:21) *And all the flesh that crawls on the earth perished...* 
+And they are called ‘the completely wicked’, 
 who are judged immediately for death,¹ 
 for it is through them, in six days, 
 that the Shekhinah has wandered.
@@ -40405,8 +40405,8 @@ footnotes:
 
 
 It is this that is written: (Gen. 8:9) 
-*And the dove*¹ *did not find rest for her foot...* *
-*– and these are the weekdays.
+*And the dove*¹ *did not find rest for her foot...* 
+– and these are the weekdays.
 
 footnotes:
 ¹ yonah
@@ -40430,8 +40430,8 @@ footnotes:
 The ‘completely righteous’ 
 – these are they that observe ‘18’, and Sabbaths and festivals – 
 about them it is stated: 
-(Gen. 8:11) *And the dove returned to him towards the evening 
-*– and this is refers to Sabbath and Festival eves, 
+(Gen. 8:11) *And the dove returned to him towards the evening* 
+– and this is refers to Sabbath and Festival eves, 
 for the Shekhinah arrives to reside upon them, 
 because they are holy, 
 as it says: (Jer. 2:3) *Holy is Israel to Y”Y...*
@@ -40450,8 +40450,8 @@ as it says: (Jer. 2:3) *Holy is Israel to Y”Y...*
 כד״א ובספר חיים ברכה כו׳.
 
 
-(Deut. 4:4) *And you who cleave to Y”Y your God, 
-are all of you living*¹ *this day*, 
+(Deut. 4:4) *And you who cleave to Y”Y your God,* 
+*are all of you living*¹ *this day*, 
 and they are ‘the completely righteous’, 
 who are written and sealed immediately for life, 
 and written in the Book of Life, 
@@ -40505,8 +40505,8 @@ footnotes:
 And average people, 
 because there are, in them, precepts and sins, 
 it is stated of them: (Gen. 6:19) *And from every living thing, from all flesh... etc*. 
-...*from every living thing...*– from the aspect of merits, 
-...*from all flesh...*– from the aspect of sins.
+... *from every living thing...* – from the aspect of merits, 
+... *from all flesh...* – from the aspect of sins.
 
 
 ###### Tikkunei Zohar 54b:11
@@ -40560,8 +40560,8 @@ like that which is written: (Gen. 7:9) *Two by two they came to Noah...*
 
 
 And there is the view that says: 
-(Gen. 7:2) *... seven by seven... 
-*– from the aspect of *Bat Sheva*¹. 
+(Gen. 7:2) *... seven by seven...* 
+– from the aspect of *Bat Sheva*¹. 
 And these are:... *one from a town*. (Jer. 3:14) 
 Noah – this is Sabbath, 
 in which is the rest inherited by a righteous-one. 
@@ -40602,14 +40602,14 @@ And because the blessed Holy One revealed all this to Moses,
 he requested mercy for them, 
 and submitted himself for death,¹ 
 it is this that is written: 
-(Ex. 32:32) *... and if not, wipe me out please from Your book... 
-*And through his appeasement, he cleaved to the King, 
+(Ex. 32:32) *... and if not, wipe me out please from Your book...* 
+And through his appeasement, he cleaved to the King, 
 and he took hold of the right arm, 
-and said: (Ex. 32:13) *Remember Abraham! 
-*After which, he took hold of the left-side and said: 
-*Remember Isaac! 
-*After which, he took hold of the body and said: 
-...*and to Israel...*
+and said: (Ex. 32:13) *Remember Abraham!* 
+After which, he took hold of the left-side and said: 
+*Remember Isaac!* 
+After which, he took hold of the body and said: 
+... *and to Israel...*
 
 footnotes:
 ¹ See BT Berakhot 32a and Sotah 14a
@@ -40677,8 +40677,8 @@ it is this that is written:... *and if not, wipe me out please...* (Ex. 32:32)
 
 And because of this, 
 the Faithful Shepherd Moses is destined to be in the final exile,¹ 
-and in him will be fulfilled: (Is. 53:5) *And he was pained*² *by our crimes... 
-*He was made ‘mundane’² because of us, 
+and in him will be fulfilled: (Is. 53:5) *And he was pained*² *by our crimes...* 
+He was made ‘mundane’² because of us, 
 *afflicted in our iniquities* – plagued by the afflictions of poverty, 
 with many oppressions that he suffered because of them. 
 And because of him: (Ex. 32:14) *And Y”Y repented of the evil... etc*. 
@@ -40770,7 +40770,7 @@ Jerusalem is His nest [for the Shekhinah].
 
 
 At that time, the cantillation notes: 
-*shophar* *mehupakh*¹, *qadmah*¹, *zaqeph qatan*¹: 
+*shophar mehupakh*¹, *qadmah*¹, *zaqeph qatan*¹: 
 the regime of the nations of the world is to be overturned, 
 and Israel – who are of the seed of him of whom it is stated: 
 (Gen. 32:11) *I Jacob have become small from all the kindnesses* 
@@ -40796,8 +40796,8 @@ footnotes:
 
 And it is said of it, the cantillation note *zaqeph gadol*¹², 
 with the right-hand they will go up from exile, 
-because: (Is. 63:12) *He led at Moses’ right...* *
-*– whose level is the Middle Pillar, 
+because: (Is. 63:12) *He led at Moses’ right...* 
+– whose level is the Middle Pillar, 
 which is the Festival of Weeks.
 
 footnotes:
@@ -40846,7 +40846,7 @@ And through it, they will go out,
 by the hand of ‘he through whose hand the Torah was given’, 
 on the Festival of Weeks, 
 which goes towards the right-hand – which is Passover. 
-At that time: (Ex. 15:1) *Then*¹ *did or will Moses sing...*²
+At that time: (Ex. 15:1) *Then*¹ *did or will Moses sing...* ²
 
 footnotes:
 ¹ az
@@ -40865,8 +40865,8 @@ footnotes:
 לקיים כימי צאתך מארץ מצרים וגו׳.
 
 
-And of the Festival of Tabernacles: (Gen. 33:18) *And Jacob came complete...* *
-*– complete in his body, complete in his wealth¹ – 
+And of the Festival of Tabernacles: (Gen. 33:18) *And Jacob came complete...* 
+– complete in his body, complete in his wealth¹ – 
 and he is surrounded by seven clouds of glory, 
 like at first, when Israel went out of Egypt, 
 to fulfil: (Mic. 7:15) *Like the days when you went out of Egypt... etc*.
@@ -40925,9 +40925,9 @@ And they are of five types:
 ‘giants’¹, 
 ‘ghosts’¹. 
 For all of them rise up and overpower Israel in the exile. 
-It is this that is written: (Gen. 7:18) *And the waters became mighty, 
-and increased greatly upon the earth... 
-*Four times it is written: *and they became mighty*¹ or, 
+It is this that is written: (Gen. 7:18) *And the waters became mighty,* 
+*and increased greatly upon the earth...* 
+Four times it is written: *and they became mighty*¹ or, 
 and... *they were mighty...* (Gen. 7:19) – corresponding to ‘the four exiles’, 
 and about them it is stated the cantillation note: *soph-pasuq*¹, 
 for the blessed Holy One stops¹ them, at the end¹ of days, 
@@ -40958,9 +40958,9 @@ footnotes:
 
 And at that time: 
 (Is. 60:22) *The small one will be a thousand*¹ – from the left-hand side, 
-...*and the young one for a mighty nation... 
-*– from the right-hand side, 
-...*I am Y”Y, in its time I shall hasten it* – 
+... *and the young one for a mighty nation...* 
+– from the right-hand side, 
+... *I am Y”Y, in its time I shall hasten it* – 
 from the side of the Middle Pillar.
 
 footnotes:
@@ -40979,7 +40979,7 @@ footnotes:
 
 And immediately, the’Amaleqites will be stopped from the world, 
 and the blessed Holy One will sit upon His throne, 
-and this is the cantillation notes: *shophar* *holekh*¹, *atnaḥ*¹, *ye-tiv*¹.
+and this is the cantillation notes: *shophar holekh*¹, *atnaḥ*¹, *ye-tiv*¹.
 
 footnotes:
 ¹ ֣
@@ -41008,10 +41008,10 @@ when the’Amaleqites are wiped-out from the world,
 the blessed Holy One ‘rests’¹ 
 – an ‘easing’¹ for Israel – 
 and He sits upon His throne, 
-as it is stated of Him: (Dan. 7:9) *... and the Ancient of Days* *sitting*¹ *, 
-His garment like white snow... 
-*to fulfil: (Is. 1:18) *... if your sins be as scarlet, 
-like snow they shall be whitened...*
+as it is stated of Him: (Dan. 7:9) *... and the Ancient of Days sitting*¹ *,* 
+*His garment like white snow...* 
+to fulfil: (Is. 1:18) *... if your sins be as scarlet,* 
+*like snow they shall be whitened...*
 
 footnotes:
 ¹ naḥ
@@ -41037,8 +41037,8 @@ footnotes:
 
 
 And regarding Esau and Yishamel, 
-it is written: (Dan. 7:9) *... His throne is sparks* *of fire... 
-*– and by these sparks of His throne, 
+it is written: (Dan. 7:9) *... His throne is sparks of fire...* 
+– and by these sparks of His throne, 
 all their erroneous idols will be burnt up, 
 *... its wheels are burning fire*, 
 from which descend ten wheels from the aspect of the letter Yod¹², 
@@ -41067,8 +41067,8 @@ footnotes:
 
 At that time: 
 Vav¹² rises above to its level, 
-which is (1 King. 10:19) *Six levels to the throne... 
-*– and this is the cantillation notes: *darga*¹; *trei ta’amei*¹. 
+which is (1 King. 10:19) *Six levels to the throne...* 
+– and this is the cantillation notes: *darga*¹; *trei ta’amei*¹. 
 What is *trei ta’amei*¹³ ?
 
 footnotes:
@@ -41098,8 +41098,8 @@ footnotes:
 
 
 But after it ascends to its level, 
-it will say to Israel: (Gen. 27:4) *And make for me ‘delicacies*’¹ *, 
-such as I have loved* – from positive precepts, 
+it will say to Israel: (Gen. 27:4) *And make for me ‘delicacies*’¹ *,* 
+*such as I have loved* – from positive precepts, 
 which are included in the Hei² of AVRaHaM¹³, 
 who incorporates 248 commandments, 
 by which Hei² is brought close towards Vav². 
@@ -41196,9 +41196,9 @@ footnotes:
 [And these did he offer] [Var. introduce] 
 [Var. and with these was brought close] 
 Esau to Isaac, 
-and he said to him: (Gen. 27:31) *... Let my father arise, 
-and eat from the hunt of his son... 
-*And Samael, because of him, introduced [Var. offered] to the left, 
+and he said to him: (Gen. 27:31) *... Let my father arise,* 
+*and eat from the hunt of his son...* 
+And Samael, because of him, introduced [Var. offered] to the left, 
 to give to taste to the blessed Holy One of the sins of his son, 
 which are the ‘bitter foods’, 
 because of which, it is written: (Mal. 1:3) *And Esau I hated...*
@@ -41282,8 +41282,8 @@ What is His incense?
 The Lower Shekhinah, 
 for She ascends in many good odours and perfumes. 
 And when She ascends towards Him, 
-it is stated of Her: (Song. 3:6) *Who* *is this*¹ *, 
-ascending from the desert? etc*. 
+it is stated of Her: (Song. 3:6) *Who is this*¹ *,* 
+*ascending from the desert? etc*. 
 Who is this – that ascends through them – 
 this is the lower Hei², 
 ‘*zot*’¹ ascends in MiY¹.
@@ -41309,13 +41309,13 @@ footnotes:
 וביה סליקת לגבי בעלה:
 
 
-*... perfumed with myrrh and frankincense... 
-*– the two pillars of truth¹, 
-...*of all the powder of the peddler, 
-*– this is the Righteous-One, who includes all, 
+*... perfumed with myrrh and frankincense...* 
+– the two pillars of truth¹, 
+... *of all the powder of the peddler,* 
+– this is the Righteous-One, who includes all, 
 He is ‘the peddler’²¹ and She is His powder. 
-It is this that is written: (Gen. 2:24) *... and he shall cleave to his wife... 
-*and through it She ascends towards Her husband.
+It is this that is written: (Gen. 2:24) *... and he shall cleave to his wife...* 
+and through it She ascends towards Her husband.
 
 footnotes:
 ¹ Netzaḥ-Hod
@@ -41384,12 +41384,12 @@ For there is no offering¹
 on Sabbath and Festival], 
 except through Her. 
 It is this that is written: 
-(Lev. 16:3) *With ‘zot’*¹ *shall Aaron come to the sacred... 
-* (Jer. 9:22–3) *And let not the boaster praise himself, except in ‘this’*¹ *... 
-*She is His ‘residence’¹, 
+(Lev. 16:3) *With ‘zot’*¹ *shall Aaron come to the sacred...* 
+ (Jer. 9:22–3) *And let not the boaster praise himself, except in ‘this’*¹ *...* 
+She is His ‘residence’¹, 
 for Her sake He resides amongst them, 
-it is this that is written: (Ex. 25:8) *And make for Me a ‘sanctuary’*¹ *, 
-and I shall reside*¹ *amongst them etc*.
+it is this that is written: (Ex. 25:8) *And make for Me a ‘sanctuary’*¹ *,* 
+*and I shall reside*¹ *amongst them etc*.
 
 footnotes:
 ¹ musaph
@@ -41524,8 +41524,8 @@ footnotes:
 דקשיר בין א״ח ובין ד׳.
 
 
-And She is called His*kalah*¹, 
-from the aspect of the Righteous-One, who is*kol*¹ 
+And She is called His *kalah*¹, 
+from the aspect of the Righteous-One, who is *kol*¹ 
 – and this is *KaLaH* comprised of *kol* and the letter Hei², 
 because it³ is the covenant that unites both-of-them, 
 and from the aspect of the Righteous-One, He is Her unity, 
@@ -41654,8 +41654,8 @@ footnotes:
 
 She is the prayer-shawl¹ of the blessed Holy One, 
 and, in Her, the blessed Holy One is enwrapped, 
-as it says: (Ps. 104:2) *You enwrap light like a garment... 
-*And She is the *tzitzit* of the Righteous-One, 
+as it says: (Ps. 104:2) *You enwrap light like a garment...* 
+And She is the *tzitzit* of the Righteous-One, 
 Who is ‘the poor-one in exile’, 
 it is this that is written: (Ps. 102:1) *A prayer for a pauper when he enwraps...*
 
@@ -41679,11 +41679,11 @@ footnotes:
 
 A poor-one, certainly, 
 for only in it, is He enwrapped, 
-because She: (Ex. 22:26) *alone is his covering, 
-it is his garment for his ‘skin’*¹ *... 
-*– this is the leather of phylacteries, of which it is stated: 
-(Gen. 3:21) *And Y”Y ELQYM made for Adam, and his wife, 
-tunics of leather*¹ *, and He dressed them*.
+because She: (Ex. 22:26) *alone is his covering,* 
+*it is his garment for his ‘skin’*¹ *...* 
+– this is the leather of phylacteries, of which it is stated: 
+(Gen. 3:21) *And Y”Y ELQYM made for Adam, and his wife,* 
+*tunics of leather*¹ *, and He dressed them*.
 
 footnotes:
 ¹ ’or
@@ -41707,10 +41707,10 @@ footnotes:
 The four ‘housings’ of the head are EQYeQ, 
 four scriptural sections which are: 
 (Ex. 13:2) *Sanctify to Me*... 
-(Ex. 13:11) *And it will be, when He shall bring you... 
-* (Deut. 6:4) *Hear O Israel*... 
-(Deut. 11:13) *And it will be, if you listen... 
-*– this is YQVQ.
+(Ex. 13:11) *And it will be, when He shall bring you...* 
+ (Deut. 6:4) *Hear O Israel*... 
+(Deut. 11:13) *And it will be, if you listen...* 
+– this is YQVQ.
 
 
 ###### Tikkunei Zohar 55b:20
@@ -41731,9 +41731,9 @@ The four ‘housings’ of the hand – this is ADNY,
 the four scriptural sections – this is YQV”Q. 
 And in them are 42 mentions of HVY”H 
 in the eight scriptural sections, 
-of which it is stated: (Num. 12:9) *Y”Y ‘in them’*¹² *...* *
-*This is: (Ex. 22:26) *Because... it is the garment for his skin... 
-*and She is the *tekhelet*¹ of the *tzitzit*.
+of which it is stated: (Num. 12:9) *Y”Y ‘in them’*¹² *...* 
+This is: (Ex. 22:26) *Because... it is the garment for his skin...* 
+and She is the *tekhelet*¹ of the *tzitzit*.
 
 footnotes:
 ¹ bam
@@ -41775,8 +41775,8 @@ footnotes:
 
 Her three ‘reincarnations’¹, 
 are the three Patriarchs, 
-about whom it is stated: (Job 33:29) *Behold all of these will EL enact, 
-twice or three times with a man...*
+about whom it is stated: (Job 33:29) *Behold all of these will EL enact,* 
+*twice or three times with a man...*
 
 footnotes:
 ¹ gilgulin
@@ -41895,7 +41895,7 @@ from the aspect of the Middle Pillar.
 
 And She is ‘I’¹, 
 from the aspect of Higher Mother, which takes hold of the right, 
-because*Anokhi*¹² is equals ‘throne’¹² in numeric-value, 
+because *Anokhi*¹² is equals ‘throne’¹² in numeric-value, 
 and it is stated of it: (Is. 16:5) *and the throne is established in kindness*¹.
 
 footnotes:
@@ -41916,8 +41916,8 @@ footnotes:
 מסטרא דסמא״ל ונחש דאינון אלקים אחרים.
 
 
-And of Her it is stated: (Ex. 20:3) *You will not have any other gods before Me 
-*– from the aspect of Samael and the snake, who are ‘other gods’.
+And of Her it is stated: (Ex. 20:3) *You will not have any other gods before Me* 
+– from the aspect of Samael and the snake, who are ‘other gods’.
 
 
 ###### Tikkunei Zohar 56a:9
@@ -42033,8 +42033,8 @@ footnotes:
 
 
 And of Her it is stated: (Prov. 2:3) 
-*For if*or ‘a mother’ *to understanding*¹ *you will call...* (Prov. 2:3) *
-*Because She is the letter Hei², 
+*For if* or ‘a mother’ *to understanding*¹ *you will call...* (Prov. 2:3) 
+Because She is the letter Hei², 
 and ascends through the letter Yod²³ to fifty – five times ten, 
 and of that it is stated: ‘Fifty years for old age’, 
 of that of which it is stated: 
@@ -42087,8 +42087,8 @@ footnotes:
 
 
 And when Moses ascends to Her, 
-it is stated of him: (Ex. 24:18) *... and Moses was on the mountain, 
-for forty days and forty nights. etc*.
+it is stated of him: (Ex. 24:18) *... and Moses was on the mountain,* 
+*for forty days and forty nights. etc*.
 
 
 ###### Tikkunei Zohar 56a:16
@@ -42125,8 +42125,8 @@ footnotes:
 
 And furthermore: 
 the Festival of Weeks is so named after: 
-(Gen. 29:27) *Fulfill*¹ *this ‘week’, 
-and ‘this’*¹ *shall also be given to you*.
+(Gen. 29:27) *Fulfill*¹ *this ‘week’,* 
+*and ‘this’*¹ *shall also be given to you*.
 
 footnotes:
 ¹ malei
@@ -42145,11 +42145,11 @@ footnotes:
 דא שכינתא תתאה ה׳ זעירא.
 
 
-*Fulfil this week...*– this is the Higher Shekhinah, 
+*Fulfil this week...* – this is the Higher Shekhinah, 
 [*Fulfil this week*, Hei¹, full of Y-Q] 
-of Whom it is stated: (Ex. 17:16) *... for a hand is upon the throne of YaQ... 
-* (Gen. 29:27) *... and ‘this’ shall also be given to you 
-*– this is Lower Shekhinah, the ‘lesser’ Hei.
+of Whom it is stated: (Ex. 17:16) *... for a hand is upon the throne of YaQ...* 
+ (Gen. 29:27) *... and ‘this’ shall also be given to you* 
+– this is Lower Shekhinah, the ‘lesser’ Hei.
 
 footnotes:
 ¹ ה
@@ -42266,11 +42266,11 @@ footnotes:
 At that time – of the Rejoicing of the Torah – 
 they place [Var. there resides] a crown, 
 upon the head of every righteous-one above, 
-as it says: (Song. 3:11) *... with the crown with which his mother crowned him, 
-on the day of his wedding, and on the day of his heart’s rejoicing*. 
-*... on the day of his wedding...*– this is the Lower Shekhinah, 
-*... and on the day of his heart’s rejoicing... 
-*– this is the Higher Shekhinah.
+as it says: (Song. 3:11) *... with the crown with which his mother crowned him,* 
+*on the day of his wedding, and on the day of his heart’s rejoicing*. 
+*... on the day of his wedding...* – this is the Lower Shekhinah, 
+*... and on the day of his heart’s rejoicing...* 
+– this is the Higher Shekhinah.
 
 
 ###### Tikkunei Zohar 56a:23
@@ -42315,8 +42315,8 @@ footnotes:
 דאיהו לשמאלא דאיהו גבורה.
 
 
-(Lev. 23:40) *And you shall take for yourselves, on the first day, 
-the fruit of a ‘hadar’ tree, date palm fronds... etc*. 
+(Lev. 23:40) *And you shall take for yourselves, on the first day,* 
+*the fruit of a ‘hadar’ tree, date palm fronds... etc*. 
 – the ‘citron’¹ is the Lower Shekhinah, 
 and it is like the heart,² 
 which is to the left, which is Gevurah.
@@ -42349,12 +42349,12 @@ a person should take the *etrog*¹ in the left hand.
 And it needs to be an *etrog* that is like the heart, 
 complete, with its ‘*tyomet*’ 
 because of him of whom is stated: 
-(Gen. 25:27) *... and Jacob was a complete*¹ *man 
-*– to be perfect with Him. 
+(Gen. 25:27) *... and Jacob was a complete*¹ *man* 
+– to be perfect with Him. 
 And just as there is no defect in Jacob above, 
 so there must be no defect in the *etrog*, 
-to fulfill the verse: (Song. 4:7) *You are completely beautiful my beloved, 
-there is no blemish in you*.
+to fulfill the verse: (Song. 4:7) *You are completely beautiful my beloved,* 
+*there is no blemish in you*.
 
 footnotes:
 ¹ citron
@@ -42378,8 +42378,8 @@ footnotes:
 
 And if it is ‘yellow’, it is even more praiseworthy, 
 like the image of Esther, who was ‘greenish’,¹ 
-of whom it is stated: (Esth. 5:1) *... and Esther clothed herself regally*² *... 
-*And She is called Hadassah, after the *hadass*². 
+of whom it is stated: (Esth. 5:1) *... and Esther clothed herself regally*² *...* 
+And She is called Hadassah, after the *hadass*². 
 And of the myrtle, it has three ‘myrtle-branches’,³ 
 so as to be perfected through the three Patriarchs. 
 And She is called ‘willow’² from the aspect of the two lips,⁴ 
@@ -42445,10 +42445,10 @@ footnotes:
 And there are 18 shakings, 4 times, 
 which amount to 72, 
 and they are: 18 shakings upon taking the *lulav*, 
-18 and 18– twice in: (Ps. 118:1) *Give thanks to Y”Y 
-*– at the beginning and end of Psalm 118, 
-18 at (Ps. 118:25) *Please Y”Y, please save! 
-*– there are 72.
+18 and 18– twice in: (Ps. 118:1) *Give thanks to Y”Y* 
+– at the beginning and end of Psalm 118, 
+18 at (Ps. 118:25) *Please Y”Y, please save!* 
+– there are 72.
 
 
 ###### Tikkunei Zohar 56b:7
@@ -42472,8 +42472,8 @@ and they are: 18 shakings upon taking the *lulav*,
 And they are suspended from the letter Dalet¹², 
 which is the Shekhinah, 
 and the Righteous-One³⁴ is called, through Her, 
-4 times – *ḥaiy*², *ḥaiy, ḥaiy, ḥaiy 
-*– which amounts to 72, 
+4 times – *ḥaiy*², *ḥaiy, ḥaiy, ḥaiy* 
+– which amounts to 72, 
 from the aspect of the three Patriarchs, 
 and the Shekhinah who partners with them, 
 which are 18³ [parts] of the right arm, 
@@ -42556,10 +42556,10 @@ footnotes:
 
 
 And of the Shekhinah it is stated: 
-(Ps. 103:19) *... and His Kingdom rules over all, 
-*Even though it is stated of Her: 
-(Prov. 3:18) *It is a tree of life to them that grasp it, 
-*– She rules over the Tree of the Knowledge of good and evil, 
+(Ps. 103:19) *... and His Kingdom rules over all,* 
+Even though it is stated of Her: 
+(Prov. 3:18) *It is a tree of life to them that grasp it,* 
+– She rules over the Tree of the Knowledge of good and evil, 
 but from His aspect She is close to King. 
 [Var. and from those aspects, 
 She is at times the female, near to the King]
@@ -42579,8 +42579,8 @@ She is at times the female, near to the King]
 
 
 It is this that is written: 
-(Lev. 16:3) *With ‘this’*¹ *shall Aaron come to the sacred... 
-*– from the right-hand side. 
+(Lev. 16:3) *With ‘this’*¹ *shall Aaron come to the sacred...* 
+– from the right-hand side. 
 And sometimes She is distant from Him 
 – from the left-hand side: 
 (Lev. 16:2) *... and he shall not come at just any time to the holy...*
@@ -42668,8 +42668,8 @@ footnotes:
 
 
 And in exile: 
-(Lam. 2:3) *... He has brought withdrawn back*¹ *His right-hand, 
-from before the enemy*.
+(Lam. 2:3) *... He has brought withdrawn back*¹ *His right-hand,* 
+*from before the enemy*.
 
 footnotes:
 ¹ aḥor
@@ -42798,9 +42798,9 @@ in clothing,¹ and foods,
 which are the ‘delight² of the Sabbath’, 
 for if he is accustomed to eating two meals on a weekday, 
 then on the Sabbath he eats three,³ 
-as it is written: (Ex. 16:25) *And Moses said: ‘eat it today, 
-because today is a Sabbath to Y”Y, 
-today, you will not find it in the field.’*
+as it is written: (Ex. 16:25) *And Moses said: ‘eat it today,* 
+*because today is a Sabbath to Y”Y,* 
+*today, you will not find it in the field.’*
 
 footnotes:
 ¹ BT Shabbat 113a
@@ -42861,8 +42861,8 @@ it is this that is written: (Ex. 20:9) *Six days you shall work... etc*.
 
 Changing name: 
 each day is called a day of ‘action’¹, 
-as it says: (Ez. 46:1) *... six working days... 
-*and the seventh day is called ‘Sabbath’ 
+as it says: (Ez. 46:1) *... six working days...* 
+and the seventh day is called ‘Sabbath’ 
 – which is the cessation of action, the cancellation of work.
 
 footnotes:
@@ -42884,8 +42884,8 @@ footnotes:
 Change of place: 
 if he is accustomed to light a specific candle on weekdays, 
 he should change this and not light it on the Sabbath, 
-it is this that is written: (Ex. 35:3) *Do not burn fire in all your dwellings, 
-on the Sabbath day*.
+it is this that is written: (Ex. 35:3) *Do not burn fire in all your dwellings,* 
+*on the Sabbath day*.
 
 
 ###### Tikkunei Zohar 57a:6
@@ -42911,8 +42911,8 @@ for it needs to change from ‘servant’ to ‘Queen’
 For the Queen¹, She is the place of the blessed Holy One, 
 – it must be changed for the King¹. 
 It is this that is written: 
-(Esth. 2:9) *And he ‘changed her’ and her maidens 
-*– on the Sabbath day, 
+(Esth. 2:9) *And he ‘changed her’ and her maidens* 
+– on the Sabbath day, 
 for the day of Sabbath is different from the day of the mundane¹, 
 over which rules the servant of the King.
 
@@ -43074,9 +43074,9 @@ they should make an addition on the Sabbath,
 of appeasement one to the other, with much love, 
 like it is above, 
 for it is stated in relation to the Shekhinah: 
-(Song. 5:2) *Open for me my sister, 
-my beloved, my dove, my perfect one... 
-*– with additional words of appeasement. 
+(Song. 5:2) *Open for me my sister,* 
+*my beloved, my dove, my perfect one...* 
+– with additional words of appeasement. 
 Similarly, a person needs to appease his wife on the Sabbath, 
 with additional words of appeasement.
 
@@ -43105,9 +43105,9 @@ the differentiation on the Sabbath of everything,
 they have no permission to approach. 
 It is this that is written: 
 (Num. 1:51) *... and the stranger*¹ *who approaches will die*, 
-because: (Ex. 31:14) *It is holy for you, 
-its desecrators*¹ *will surely die... 
-*And because of this, it is stated in scripture: 
+because: (Ex. 31:14) *It is holy for you,* 
+*its desecrators*¹ *will surely die...* 
+And because of this, it is stated in scripture: 
 (Ex. 31:13) *... My Sabbaths you shall keep... etc*.
 
 footnotes:
@@ -43343,8 +43343,8 @@ footnotes:
 
 
 And because of this, it is stated: 
-(Ps. 89:16) *Happy are the people, knowers of te-ru’ah... 
-‘knowers’*¹ – in knowledge, 
+(Ps. 89:16) *Happy are the people, knowers of te-ru’ah...* 
+*‘knowers’*¹ – in knowledge, 
 of which it is stated: 
 (Prov. 3:20) *With his knowledge*¹ *, the depths are split*, 
 (Prov. 24:4) *And with knowledge, rooms are filled...*
@@ -43374,9 +43374,9 @@ She is *shophar*,
 and the blessed Holy One is the ‘sound’¹ of the *shophar*. 
 And when She ascends towards Him, 
 with these three ‘bindings’, 
-it is stated of Him: (Ex. 19:19) *And the sound of the shophar, 
-was continuing very strongly*, 
-continuously going¹ **– in *te-qi’ah*, 
+it is stated of Him: (Ex. 19:19) *And the sound of the shophar,* 
+*was continuing very strongly*, 
+continuously going¹ – in *te-qi’ah*, 
 strongly¹ – in *she-varim*, 
 very¹ – in *te-ru’ah*.
 
@@ -43441,11 +43441,11 @@ from the left-hand side.
 
 At that time, 
 when She is adorned with these ‘garments of atonement’,¹ 
-it is stated of Her: (Esth. 5:1) *... and Esther dressed regally... 
-*And with them She enters the innermost place. 
+it is stated of Her: (Esth. 5:1) *... and Esther dressed regally...* 
+And with them She enters the innermost place. 
 It is this that is written: 
-...*and she stood in the inner courtyard of the house of the King... 
-*And with them, She: (Esth. 5:2) ... *won favour in his eyes...*
+... *and she stood in the inner courtyard of the house of the King...* 
+And with them, She: (Esth. 5:2) ... *won favour in his eyes...*
 
 footnotes:
 ¹ See BT Zevaḥim 88b
@@ -43463,9 +43463,9 @@ footnotes:
 
 
 And the mystery of the matter: 
-(Gen. 9:16) *... and I shall see it to remember the eternal covenant... 
-*And immediately: (Dan. 9:19) *Y”Y’ hear! Y”Y’ forgive! 
-Y”Y’ listen! And act without delay!*
+(Gen. 9:16) *... and I shall see it to remember the eternal covenant...* 
+And immediately: (Dan. 9:19) *Y”Y’ hear! Y”Y’ forgive!* 
+*Y”Y’ listen! And act without delay!*
 
 
 ###### Tikkunei Zohar 57b:10
@@ -43505,8 +43505,8 @@ footnotes:
 
 
 At that time, it is stated of Her: 
-(Song. 7:2) *How beautiful are your steps in shoes, O noble daughter... 
-*And delight and joy and many good things are prepared for Her. 
+(Song. 7:2) *How beautiful are your steps in shoes, O noble daughter...* 
+And delight and joy and many good things are prepared for Her. 
 And this will be at the time of redemption 
 – soon!
 
@@ -43530,12 +43530,12 @@ And this will be at the time of redemption
 
 And who causes affliction to the Shekhinah in exile? 
 But the mystery of the matter: 
-(Esth. 4:16) *... and thus I shall come to the king, 
-not according to the ‘law’*¹ *... 
-*– because She enters without Her husband, 
-of Whom it is stated: (Deut. 33:2) *... from His right hand, 
-a ‘fiery law’*¹ *for them 
-*– for they have neglected in Her the Torah, 
+(Esth. 4:16) *... and thus I shall come to the king,* 
+*not according to the ‘law’*¹ *...* 
+– because She enters without Her husband, 
+of Whom it is stated: (Deut. 33:2) *... from His right hand,* 
+*a ‘fiery law’*¹ *for them* 
+– for they have neglected in Her the Torah, 
 and this caused the destruction of the First and Second Temple. 
 It is this that is written: (Esth. 4:16) *... and if I perish, I perish*.
 
@@ -43576,13 +43576,13 @@ in which she fasted.
 And they are witnesses, 
 that a young maiden has entered the house of the King. 
 It is this that is written: 
-(Esth. 2:13) *And thus would a maiden come to the king... 
-A maiden*¹, specifically, would come to the King, 
+(Esth. 2:13) *And thus would a maiden come to the king...* 
+*A maiden*¹, specifically, would come to the King, 
 whom (Gen. 24:16) *no man had known Her* – except Her husband. 
-And just like: (Esth. 2:14) *In the evening she would arrive... 
-*– a virgin girl, specifically, 
-here also: (ibid) *... in the morning she would return, 
-*– a virgin girl, specifically.
+And just like: (Esth. 2:14) *In the evening she would arrive...* 
+– a virgin girl, specifically, 
+here also: (ibid) *... in the morning she would return,* 
+– a virgin girl, specifically.
 
 footnotes:
 ¹ ‘law’
@@ -43626,15 +43626,15 @@ and they witness of Her that She has not exchanged Him
 
 
 And because of this, the People of Israel say every day: 
-(Deut. 6:4) *Hear O Israel Y”Y ELoQeYNU Y”Y One 
-*–*Shm’a*¹ *Eḥad*¹, 
+(Deut. 6:4) *Hear O Israel Y”Y ELoQeYNU Y”Y One* 
+– *Shm’a*¹ *Eḥad*¹, 
 whose letters form *SheM*¹, *AḤ*¹, *’EiD*¹. 
 ‘Brother’¹ protects Her, 
 because: (Prov. 17:17) *... and a brother is born for adversity*, 
 and about that it is stated: (Ps. 32:7) *You are a ‘concealment’*¹ *for me*, 
 (Deut. 28:6) *Blessed are you in your coming*... 
-(Gen. 49:8) *Judah – you, your brothers will acknowledge... 
-*– because in him Judah – YeHUDaH is YQVQ, 
+(Gen. 49:8) *Judah – you, your brothers will acknowledge...* 
+– because in him Judah – YeHUDaH is YQVQ, 
 and in him is the the letter Dalet², 
 – in Him, She is preserved.
 
@@ -43666,9 +43666,9 @@ footnotes:
 
 
 And about Him it is stated: 
-(Esth. 2:7) *And he was the guardian*¹ *of Hadassah... 
-*He is Her *oman*¹, 
-and She is His*emunah*¹¹. 
+(Esth. 2:7) *And he was the guardian*¹ *of Hadassah...* 
+He is Her *oman*¹, 
+and She is His *emunah*¹¹. 
 And this is that which is stated: 
 (Esth. 2:20) *... as she was in trust*¹ *with him*. 
 And no alien had touched her – by which is meant *Aḥ*-ashverosh, 
@@ -43706,9 +43706,9 @@ With the point which is the tip of the letter Dalet¹
 of the word EḤaD². 
 AḤ² protects Dalet¹, 
 so that ‘another’² does not approach Her. 
-It is this that is written: (Is. 42:8) *I am Y”Y, That is My Name, 
-and My Glory I shall not give to another... 
-*And this point is the sign of the covenant, 
+It is this that is written: (Is. 42:8) *I am Y”Y, That is My Name,* 
+*and My Glory I shall not give to another...* 
+And this point is the sign of the covenant, 
 in which *aḥ*²³ is completed to ten, 
 and with Her is made Yod¹³.
 
@@ -43777,7 +43777,7 @@ footnotes:
 Specifically, the Yod¹ of ShaDaY 
 – it is the tip of the Dalet¹ of *EḤaD*², 
 and if he is false, 
-the tip of the Dalet¹ of *EḤaD*is removed, 
+the tip of the Dalet¹ of *EḤaD* is removed, 
 and there remains *AḤeR*².
 
 footnotes:
@@ -43803,8 +43803,8 @@ footnotes:
 
 
 And because of this, the verse says: 
-(Ex. 34:14) *For you shall not bow down to another god etc... 
-*And at the time when there rules over a person a demon 
+(Ex. 34:14) *For you shall not bow down to another god etc...* 
+And at the time when there rules over a person a demon 
 – who is ‘another god’ – 
 he becomes enslaved to it with all kinds of afflictions. 
 And this sin causes Israel to become enslaved, 
@@ -43859,9 +43859,9 @@ whom He concealed from Aḥashverosh,
 who was uncircumcised and impure. 
 And He put in her stead a ‘double’¹, in her replicated image, 
 – it is this that is written: (Esth. 2:13) *... whatever she would say... etc*. 
-(Esth. 2:14) *In the evening she would come, 
-and in the morning she would return, 
-to the house of women* – *‘the second’*¹ *...*
+(Esth. 2:14) *In the evening she would come,* 
+*and in the morning she would return,* 
+*to the house of women* – *‘the second’*¹ *...*
 
 footnotes:
 ¹ shenit
@@ -43891,8 +43891,8 @@ footnotes:
 
 
 And He protected her from Haman the wicked, 
-it is this that is written: (Ps. 32:7) *... preserve me from trouble... 
-*for he Haman is the adversary and the enemy. 
+it is this that is written: (Ps. 32:7) *... preserve me from trouble...* 
+for he Haman is the adversary and the enemy. 
 And because of this jealousy 
 – that the blessed Holy One protected Esther with His sign, 
 for She is His ‘sanctification’¹, 
@@ -43929,8 +43929,8 @@ footnotes:
 And the blessed Holy One gave them up into her hand, 
 and into the hand of her people, 
 (Esth. 9:25) *... and they hanged him and his sons upon the tree*. 
-And he had made: (Esth. 5:14) *... a tree*gallows*of 50 cubits height... 
-*And the blessed Holy One took revenge upon him and his sons, 
+And he had made: (Esth. 5:14) *... a tree* gallows *of 50 cubits height...* 
+And the blessed Holy One took revenge upon him and his sons, 
 through the Higher Shekhinah 
 – Who had struck the Egyptians with fifty blows.
 
@@ -43996,15 +43996,15 @@ and because of Her it is stated:
 And in which place is He poor and is She poor? 
 In the Righteous-One¹ which is the covenant, 
 and because Israel sinned through it below, 
-it is: (Job 14:11) *... a river dried up and parched 
-*– in the First and Second Temples. 
+it is: (Job 14:11) *... a river dried up and parched* 
+– in the First and Second Temples. 
 And the Shekhinah is dry and parched in it, 
 because they caused to be gathered-up from it¹, 
 the ‘higher waters’, 
 and the Shekhinah was left dry. 
-It is this that is written: (Gen. 1:9) *... Let the waters be gathered, 
-from beneath the heavens to one place, 
-that the dry land may be seen...*
+It is this that is written: (Gen. 1:9) *... Let the waters be gathered,* 
+*from beneath the heavens to one place,* 
+*that the dry land may be seen...*
 
 footnotes:
 ¹ Yesod
@@ -44026,8 +44026,8 @@ footnotes:
 And anyone who performs charity to the impoverished, 
 causes that river which is drawn from Eden, 
 – which is Higher Mother – 
-... (Gen. 2:10) *to irrigate the garden... 
-*which is the letter Dalet¹ meaning poor², impoverished.
+... (Gen. 2:10) *to irrigate the garden...* 
+which is the letter Dalet¹ meaning poor², impoverished.
 
 footnotes:
 ¹ ד
@@ -44113,9 +44113,9 @@ footnotes:
 And at that time, 
 She distributes what they give Her to Her servants and children, 
 and to Her young maidens, 
-as it says: (Prov. 31:15) *... and she gives provision to her household, 
-and a portion to her maidens 
-*– and they receive one from the other, 
+as it says: (Prov. 31:15) *... and she gives provision to her household,* 
+*and a portion to her maidens* 
+– and they receive one from the other, 
 from that which they receive from Her.
 
 
@@ -44238,8 +44238,8 @@ footnotes:
 
 And about that river it is stated:¹ 
 ‘Sunshine on the Sabbath is charity to the poor’. 
-And about that it is stated: (Prov. 14:34) *Charity shall exalt a nation... 
-*And that which was righteous judgement, 
+And about that it is stated: (Prov. 14:34) *Charity shall exalt a nation...* 
+And that which was righteous judgement, 
 is made into mercy.
 
 footnotes:
@@ -44261,9 +44261,9 @@ footnotes:
 
 
 And all *sephirot* are called after Her name: 
-(Lev. 19:36) *Righteous scales, righteous weights, 
-a righteous ephah, and a righteous hin... 
-*when Her Husband, Who is mercy, becomes distant from Her, 
+(Lev. 19:36) *Righteous scales, righteous weights,* 
+*a righteous ephah, and a righteous hin...* 
+when Her Husband, Who is mercy, becomes distant from Her, 
 the *righteous scales* which are the two arms¹, 
 the *righteous stones*, which are the two pillars of truth¹, 
 the righteous *hin* which is the Righteous-One¹.
@@ -44291,9 +44291,9 @@ footnotes:
 
 And when the Middle Pillar is distant from Her, 
 It is ‘justice’¹, 
-and of it is written: (Ps. 75:8) *For ELQYM judges 
-– this one He shall lower, and this one He shall raise*. 
-...*this one He shall lower* 
+and of it is written: (Ps. 75:8) *For ELQYM judges* 
+*– this one He shall lower, and this one He shall raise*. 
+... *this one He shall lower* 
 – one who causes the lowering of the Shekhinah from Her place, 
 *... this one He shall raise* 
 – one who causes Her to ascend from Her place.
@@ -44372,17 +44372,17 @@ footnotes:
 
 
 And this is: 
-(Deut. 22:6) *When a bird’s nest*¹ *happens before you, 
-on the way, in any tree, or upon the ground... 
-... in any tree...*– this is ‘body and covenant’, 
+(Deut. 22:6) *When a bird’s nest*¹ *happens before you,* 
+*on the way, in any tree, or upon the ground...* 
+*... in any tree...* – this is ‘body and covenant’, 
 the Righteous-One is the covenant and it is ‘everything’¹², 
-...*a tree...*– this is ‘the Middle Pillar’², 
-...*or upon the ground*... – this is ‘Lower Mother’², 
-...*the chicks...*– two arms², 
-...*or the eggs...*– two thighs², 
-...*and the mother is lying down...*– this is ‘Higher Mother’². 
+... *a tree...* – this is ‘the Middle Pillar’², 
+... *or upon the ground*... – this is ‘Lower Mother’², 
+... *the chicks...* – two arms², 
+... *or the eggs...* – two thighs², 
+... *and the mother is lying down...* – this is ‘Higher Mother’². 
 *You will surely send away the mother...* (Deut. 22:7) – this is Lower Mother, 
-with direct-object indicator: *ET*– specifically.
+with direct-object indicator: *ET* – specifically.
 
 footnotes:
 ¹ qan
@@ -44416,18 +44416,18 @@ footnotes:
 בלא ו׳.
 
 
-*You will surely send away... 
-*– it is this that is written: 
-(Gen. 8:8) *And he sent the dove away from him... 
-*and it is stated of Jacob: 
-(Gen. 27:30) *... and it was, as he surely went out*¹ *... 
-*– corresponding to: *You will surely send away*¹... (Deut. 22:7) 
+*You will surely send away...* 
+– it is this that is written: 
+(Gen. 8:8) *And he sent the dove away from him...* 
+and it is stated of Jacob: 
+(Gen. 27:30) *... and it was, as he surely went out*¹ *...* 
+– corresponding to: *You will surely send away*¹... (Deut. 22:7) 
  – and they are two arms, 
 two expulsions¹, 
 and they are two wanderings, 
 and this is: *You will surely send away the mother*, 
-*and the children you will take for yourself 
-*– these are the six parts, that are in the two arms – 
+*and the children you will take for yourself* 
+– these are the six parts, that are in the two arms – 
 the Hei² remains Dalet², 
 without Vav²³.
 
@@ -44458,8 +44458,8 @@ Who caused Her the two ‘dismissals’?
 But it is because Her children transgressed, 
 upon the commandments of the Torah, 
 positive and negative commandments. 
-It is this that is written: (Is. 50:1) *... and through your sins, 
-was your mother sent away*.
+It is this that is written: (Is. 50:1) *... and through your sins,* 
+*was your mother sent away*.
 
 
 ###### Tikkunei Zohar 58b:11
@@ -44473,8 +44473,8 @@ was your mother sent away*.
 בגין דישראל עברו על אורייתא.
 
 
-(Gen. 8:10) *... and he again sent the dove*“from him”*...* *
-*– this is the Middle Pillar. 
+(Gen. 8:10) *... and he again sent the dove* “from him”*...* 
+– this is the Middle Pillar. 
 What caused this, that She wanders from Him? 
 It is because Israel have transgressed the Torah.
 
@@ -44492,8 +44492,8 @@ It is because Israel have transgressed the Torah.
 ואות ברית
 
 
-(Gen. 8:12) *And he waited further, another seven days... 
-*[Var. *and he sent the dove, and she did not return further*] 
+(Gen. 8:12) *And he waited further, another seven days...* 
+[Var. *and he sent the dove, and she did not return further*] 
 – this is Zayin¹² – the seventh day that includes seven Sabbaths. 
 And what causes Her to wander away from Him? 
 Because Israel transgressed the sign of the Sabbath and Festivals, 
@@ -44519,9 +44519,9 @@ footnotes:
 
 
 From the aspect of Isaac, 
-which is the Festival of*Rosh haShanah*¹, it is stated of it: 
-(Gen. 8:11) *And the dove came to him at evening time... 
-*– and this is the ‘evening of Isaac’. 
+which is the Festival of *Rosh haShanah*¹, it is stated of it: 
+(Gen. 8:11) *And the dove came to him at evening time...* 
+– and this is the ‘evening of Isaac’. 
 And from the aspect of the Righteous-One, it is stated of Her: 
 *... and behold it had torn-off an olive leaf with its mouth*, 
 *and Noah knew that the waters had subsided from the Earth.*
@@ -44550,8 +44550,8 @@ And in every place, where there is not found – for those below –
 the image of Her Husband in Torah, 
 She does not reside upon it. 
 It is this that is written: 
-(Gen. 8:9) *And the dove did not find rest for her foot... 
-*– in the exile. 
+(Gen. 8:9) *And the dove did not find rest for her foot...* 
+– in the exile. 
 As soon as She has found Her husband, 
 ‘the Faithful Shepherd’, 
 She resides upon Him and does not return to the ark.
@@ -44572,8 +44572,8 @@ She resides upon Him and does not return to the ark.
 
 It is this that is written: 
 (Gen. 8:12) *... and she no longer returned to him, at all*. 
-And about this it is stated: (Gen. 2:24) *Therefore a man should leave, 
-his father and his mother... etc*. 
+And about this it is stated: (Gen. 2:24) *Therefore a man should leave,* 
+*his father and his mother... etc*. 
 – she cleaves to Him, 
 and He to Her.
 
@@ -44591,9 +44591,9 @@ and He to Her.
 
 
 At that time: 
-(Gen. 8:6) *... and Noah opened the window, 
-of the ark which he had made 
-*– and they all emerged, 
+(Gen. 8:6) *... and Noah opened the window,* 
+*of the ark which he had made* 
+– and they all emerged, 
 and went towards ‘the dove’ and Her Husband.
 
 
@@ -44610,11 +44610,11 @@ and went towards ‘the dove’ and Her Husband.
  ומיד ותחמול עליו.
 
 
-And it is stated in relation to Noah... *and Noah opened... 
-*What is... *and Noah opened*? 
-But it alludes to: (Ex. 2:6) *And she opened and saw the boy child... 
-* (Ps. 51:17) *ADNY! Open my lips... 
-*– and this is Israel, who begin repentance with crying, 
+And it is stated in relation to Noah... *and Noah opened...* 
+What is... *and Noah opened*? 
+But it alludes to: (Ex. 2:6) *And she opened and saw the boy child...* 
+ (Ps. 51:17) *ADNY! Open my lips...* 
+– and this is Israel, who begin repentance with crying, 
 and then immediately:... *and she took pity upon him...* (Ex. 2:6)
 
 
@@ -44659,10 +44659,10 @@ footnotes:
 ולא יראה את פני ה׳ ריקם.
 
 
-*pilgrimages you will celebrate for Me in the year... 
-*and because of it (Ex. 23:17) *... all of your males will be seen... 
-*to fulfil: (Ex. 20:8) *Remember* and (Deut. 5:12) *Observe 
-*– *Remember*¹ for a male, 
+*pilgrimages you will celebrate for Me in the year...* 
+and because of it (Ex. 23:17) *... all of your males will be seen...* 
+to fulfil: (Ex. 20:8) *Remember* and (Deut. 5:12) *Observe* 
+– *Remember*¹ for a male, 
 and *Observe*¹ for a female, 
 all those who go to gaze at [Var. to be included in] the Shekhinah, 
 should give Her a present¹ 
@@ -44722,10 +44722,10 @@ footnotes:
 בגין דמתת אלקים היא.
 
 
-(Deut. 16:17) *Each man according to his ability to give*¹ *... 
-*– this is the Higher Shekhinah, upon Whom it is stated: 
-(Prov. 21:14) *A gift*¹ *in secret will subdue anger... 
-*Because She is concealed, 
+(Deut. 16:17) *Each man according to his ability to give*¹ *...* 
+– this is the Higher Shekhinah, upon Whom it is stated: 
+(Prov. 21:14) *A gift*¹ *in secret will subdue anger...* 
+Because She is concealed, 
 the world to come is called ‘a gift’¹, 
 and about that is stated:² 
 ‘Moses will rejoice in the giving¹ of his portion’, 
@@ -44751,8 +44751,8 @@ footnotes:
 וחד מסטרא דשמאלא מתנה.
 
 
-(Deut. 16:17) *... as the blessing of Y”Y your God which He has given you 
-*– this is the Lower Shekhinah, 
+(Deut. 16:17) *... as the blessing of Y”Y your God which He has given you* 
+– this is the Lower Shekhinah, 
 one from the right-hand side – blessing, 
 and one from the left-hand side – gift.
 
@@ -44921,9 +44921,9 @@ and to unite them,
 he knows when Passover will be in the ‘month of *Aviv*’¹, 
 and with this he unites Father and Mother, Son and Daughter. 
 It is this that is written: 
-(Deut. 4:6) *And you will observe and you will do, 
-for it is your ‘wisdom’*¹ *and your ‘understanding’*¹ *... 
-And you will observe, and you will do* – this is V-Q, 
+(Deut. 4:6) *And you will observe and you will do,* 
+*for it is your ‘wisdom’*¹ *and your ‘understanding’*¹ *...* 
+*And you will observe, and you will do* – this is V-Q, 
 *for it is your wisdom and your understanding* – this is Y-Q.
 
 footnotes:
@@ -45025,10 +45025,10 @@ footnotes:
 And if they are offered in prayers to the blessed Holy One, 
 and suffer many afflictions, 
 then it is this that is written: 
-(Ps. 44:23) *For over you we are killed all the day, 
-we are considered as flock for the slaughter*, 
-– they appear as if: (Ex. 20:24) *And you shall slaughter upon it, 
-your burnt offerings and your peace offerings... etc*. 
+(Ps. 44:23) *For over you we are killed all the day,* 
+*we are considered as flock for the slaughter*, 
+– they appear as if: (Ex. 20:24) *And you shall slaughter upon it,* 
+*your burnt offerings and your peace offerings... etc*. 
 For this saves them from the death of the Angel of Death, 
 it is this that is written: (Ps. 36:7) *Man and beast You will save, Y”Y*.
 
@@ -45129,12 +45129,12 @@ and because of this:... *my corpses will arise*.
 And all the lung-adhesions¹ of the poison of death, 
 are her legs, 
 and about them it is stated: 
-(Prov. 5:5) *Her feet descend unto death... 
-*And there are 18¹ lung-adhesions, 
+(Prov. 5:5) *Her feet descend unto death...* 
+And there are 18¹ lung-adhesions, 
 about them it is written: 
 (Gen. 8:21) *... and I will not again strike all life*¹², 
-*as I have done. 
-*This is said to those who pray with the 18 blessings of prayer.
+*as I have done.* 
+This is said to those who pray with the 18 blessings of prayer.
 
 footnotes:
 ¹ sirkh-an
@@ -45209,8 +45209,8 @@ who increase in the sea of Torah,
 about whom it is stated,² 
 that ‘their gathering’ permits them for consumption, 
 it is this that is written: 
-(Num. 11:22) *... will be gathered for them and found for them 
-*– this specifically frees them from slaughter.
+(Num. 11:22) *... will be gathered for them and found for them* 
+– this specifically frees them from slaughter.
 
 footnotes:
 ¹ See BT Ḥullin 27b
@@ -45272,8 +45272,8 @@ the Shekhinah is ‘the examination of the indicators¹’,
 of a beast or bird, 
 of people who are compared to beasts, animals and birds, 
 about whom it is stated: 
-(1 Sam. 14:34) *... and you will slaughter with ‘this’*¹ *
-*– ‘examine like *this*’,² – 
+(1 Sam. 14:34) *... and you will slaughter with ‘this’*¹ 
+– ‘examine like *this*’,² – 
 for they are suffering afflictions, 
 as they have established: (Ps. 44:23) *For Your sake we are killed all the day*, 
 and they never lapse in prayer on any day, 
@@ -45307,8 +45307,8 @@ And they say one to the other in prayer:
 from the judgement of animals and beasts of the land, 
 and enter us into the portion of the angels, 
 who are ‘the holy beings’¹, 
-who call one to another and say: (Is. 6:3) *... Holy, holy, holy...” 
-*– this is [*holy*] 
+who call one to another and say: (Is. 6:3) *... Holy, holy, holy...”* 
+– this is [*holy*] 
 when the Name of the blessed Holy One is sanctified, 
 by his hand, 
 and his portion will be in Him.
@@ -45331,8 +45331,8 @@ footnotes:
 
 
 And furthermore: 
-*... and you will slaughter with ‘this’*¹ *...* (1 Sam. 14:34) *
-*this is: ALePh DaLeT NUN YOD, 
+*... and you will slaughter with ‘this’*¹ *...* (1 Sam. 14:34) 
+this is: ALePh DaLeT NUN YOD, 
 with which the blessed Holy One judges¹ all damages, 
 and judges upon anyone who kills his fellow, 
 and upon all those who steal.
@@ -45480,10 +45480,10 @@ are Hei-Hei²,
 – one surrounds¹ him, and one goes¹, 
 until they strangle him. 
 And because of this, the blessed Holy One stated: 
-(Deut. 32:39) *See now, that I, I am He, 
-I cause death and I cause life, 
-I wound and I heal, 
-and there is none who can save from My hand*.
+(Deut. 32:39) *See now, that I, I am He,* 
+*I cause death and I cause life,* 
+*I wound and I heal,* 
+*and there is none who can save from My hand*.
 
 footnotes:
 ¹ Our-father
@@ -45512,8 +45512,8 @@ footnotes:
 ויסרתי אתכם אף אני וגו׳.
 
 
-Vav¹ is: (Esth. 5:14) *... a tree gallows, fifty cubits high 
-*– this is Hei¹², 
+Vav¹ is: (Esth. 5:14) *... a tree gallows, fifty cubits high* 
+– this is Hei¹², 
 which amounts through Yod¹² to fifty. 
 **Zarqa**¹ is a line that strangles with three letters, 
 for the Lower Shekhinah judges 
@@ -45569,11 +45569,11 @@ whoever observes them.
 
 
 And furthermore: 
-the precept of (Is. 3:14) *... the spoil of the poor is in your houses 
-*– this is the Shekhinah, 
+the precept of (Is. 3:14) *... the spoil of the poor is in your houses* 
+– this is the Shekhinah, 
 for one who ‘steals prayer’, 
 – which is charity for the Righteous-One, 
-‘the*ḥaiy*¹ of the worlds’, comprising 18¹ blessings – 
+‘the *ḥaiy*¹ of the worlds’, comprising 18¹ blessings – 
 is as if he stole His life, 
 which is the Shekhinah, of whom it is stated: 
 (Ecc. 9:9) *See life with the woman you love*.
@@ -45632,9 +45632,9 @@ And ‘repentance’, what is it?
 דאתפרש מינה.
 
 
-*the stolen article which he stole 
-*– he should return the Shekhinah to Her place, 
-...*or the funds which he had withheld* 
+*the stolen article which he stole* 
+– he should return the Shekhinah to Her place, 
+... *or the funds which he had withheld* 
 – this is the blessed Holy One, 
 Who has become separated from Her.
 
@@ -45716,11 +45716,11 @@ and has exiled Her between the nations of the world
 
 It is this that is written: 
 (Is. 50:1) *... and through your sins, your mother was sent away*. 
-And because of this: (Ex. 20:7) *You shall not take 
-the Name of Y”Y ELoQeYKha in vain... 
-*What is *the Name of Y”Y*? 
+And because of this: (Ex. 20:7) *You shall not take* 
+*the Name of Y”Y ELoQeYKha in vain...* 
+What is *the Name of Y”Y*? 
 It is the Shekhinah. 
-...*in vain...*– this is ‘idolatry’, 
+... *in vain...* – this is ‘idolatry’, 
 to where She is exiled.
 
 
@@ -45818,8 +45818,8 @@ footnotes:
 
 
 What is ‘one who conquers’? 
-As it says: (Gen. 1:28) *... and conquer it... 
-*– that it should be conquered under his hand, like a dog, 
+As it says: (Gen. 1:28) *... and conquer it...* 
+– that it should be conquered under his hand, like a dog, 
 which is tamed and bound beneath a person’s hands.
 
 
@@ -45840,8 +45840,8 @@ which is tamed and bound beneath a person’s hands.
 And a person should accept upon himself ‘the five afflictions’¹, 
 because of the affliction that he causes the lesser Hei²³, 
 which is exiled in exile, 
-and She is called: (Is. 54:11) *O poor-one*¹ *, tempested, without comfort... 
-*And Father and Mother descend on the right and the left, 
+and She is called: (Is. 54:11) *O poor-one*¹ *, tempested, without comfort...* 
+And Father and Mother descend on the right and the left, 
 to receive V-H within them, 
 which are Torah and precept.
 
@@ -45885,9 +45885,9 @@ and this is: (Hos. 14:2) *Return O Israel, to Y”Y ELoQeYKha...*
 And furthermore: 
 the precept to be ‘fruitful and multiplying’, 
 this is the Shekhinah, 
-(Is. 45:18) *... not for chaos did He create it, 
-but to inhabit it did He form it... 
-*Any scholar who withholds from Her, 
+(Is. 45:18) *... not for chaos did He create it,* 
+*but to inhabit it did He form it...* 
+Any scholar who withholds from Her, 
 the ‘time’¹ of the recitation of the *Shm’a*, 
 is as if he withheld from Her blessings from above.
 
@@ -45911,8 +45911,8 @@ footnotes:
 
 
 Six directions are included in the letter Vav¹², 
-which is: (Gen. 1:11) *... a fruit tree making fruit... 
-*What is its fruit? The letter Yod¹. 
+which is: (Gen. 1:11) *... a fruit tree making fruit...* 
+What is its fruit? The letter Yod¹. 
 For the letter Vav¹ is a branch of a tree, 
 which separates into six branches, 
 and from six, to branches without number. 
@@ -45933,7 +45933,7 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/60a:13](https://torahapp.org/share/book/Tikkunei%20Zohar/r/60a:13)
 
 
-**קם**סבא ואמר 
+**קם** סבא ואמר 
 ר׳ ר׳ חזור בך. 
 אילנא הוא ו׳. 
 איבא דיליה י׳. 
@@ -45987,8 +45987,8 @@ footnotes:
 And furthermore: 
 it is a precept¹ to be occupied in Torah – day and night. 
 It is this that is written: 
-(Josh. 1:8) *... and you shall meditate upon it day and night... 
-*And can a person be occupied in Torah, 
+(Josh. 1:8) *... and you shall meditate upon it day and night...* 
+And can a person be occupied in Torah, 
 all day and night for all his days? 
 And yet: ‘The blessed Holy One 
 does not come to overburden His creations!’² 
@@ -46027,8 +46027,8 @@ those of them from the branches,
 those of them from the roots, 
 those of them from the tree trunk. 
 And because of this, 
-the Torah is called (Prov. 3:18) *A tree of life...*¹ *
-*– and of anyone who eats of it: 
+the Torah is called (Prov. 3:18) *A tree of life...* ¹ 
+– and of anyone who eats of it: 
 (Gen. 3:22) *... and he shall eat of it and live forever*.
 
 footnotes:
@@ -46058,8 +46058,8 @@ are all ‘the poison of death’
 Whoever transgresses upon the Torah, 
 is watered from that tree and is sustained by it, 
 and about that it is stated: 
-(Gen. 2:17) *... for on the day that you eat of it you will surely die 
-*– and from its aspect, it is a ‘life of anguish’.
+(Gen. 2:17) *... for on the day that you eat of it you will surely die* 
+– and from its aspect, it is a ‘life of anguish’.
 
 
 ###### Tikkunei Zohar 60a:17
@@ -46084,14 +46084,14 @@ and about that it is stated:
 And furthermore: 
 the Shekhinah is the precept of ‘establishing a king’. 
 It is this that is written: 
-(Deut. 17:15) *You will surely appoint for yourself a king... 
-*And, as it were, 
+(Deut. 17:15) *You will surely appoint for yourself a king...* 
+And, as it were, 
 all the while that the Shekhinah is not in Her place, 
 there is no King, 
 and because the Shekhinah is the kingdom¹ over a person, 
 it is stated of it the precept: 
-*You will surely appoint for yourself a king... 
-*so that Israel will be, through Her, 
+*You will surely appoint for yourself a king...* 
+so that Israel will be, through Her, 
 all of them, the ‘children of kings’.
 
 footnotes:
@@ -46128,9 +46128,9 @@ for in exile: (Prov. 30:23) ... *the maidservant shall inherit her mistress*.
 
 
 And at the time when the messiah will come, 
-it is stated: (Esth. 1:19) *... and her kingdom the king will give, 
-to her companion who is better than her... 
-*She is His Kingdom, 
+it is stated: (Esth. 1:19) *... and her kingdom the king will give,* 
+*to her companion who is better than her...* 
+She is His Kingdom, 
 She is the Throne, 
 She is His Crown.
 
@@ -46181,8 +46181,8 @@ footnotes:
 
 But now, when She is distant from the King, 
 it is stated of the King: 
-(Is. 50:3) *I shall clothe* *the heavens with darkness... 
-*and the Shekhinah says: 
+(Is. 50:3) *I shall clothe the heavens with darkness...* 
+and the Shekhinah says: 
 (Song. *1:6) Do not look at me for I am blackened*.
 
 
@@ -46221,9 +46221,9 @@ And when redemption comes,
 He divests Himself of ‘the garments of darkness’, 
 and throws them upon the nations of the world, 
 it is this that is written: 
-(Ex. 10:22–3) *... and it was darkness*¹ *, gloom* *etc... 
-... and for all the Children of Israel, 
-there was light in their habitation*.
+(Ex. 10:22–3) *... and it was darkness*¹ *, gloom etc...* 
+*... and for all the Children of Israel,* 
+*there was light in their habitation*.
 
 footnotes:
 ¹ ḥoshekh
@@ -46262,12 +46262,12 @@ it is stated of Him:
 
 
 After He is divested of them: 
-(Ex. 14:31) *And the people feared* *Y”Y*, 
+(Ex. 14:31) *And the people feared Y”Y*, 
 and all the children show point to Him with a finger, 
 it is this that is written: 
 (Ex. 15:2) *... this is my God and I will make Him a habitation*, 
-and in exile: (Ps. 18:12) *He made darkness his concealment... 
-*and because of this, Daniel said: 
+and in exile: (Ps. 18:12) *He made darkness his concealment...* 
+and because of this, Daniel said: 
 (Dan. 2:22) *... He knows what is in darkness and light resides with Him*.
 
 
@@ -46309,8 +46309,8 @@ footnotes:
 
 
 And after He emerges from them these covers: 
-(Zech. 14:9) *And Y”Y will be for King over all the earth, 
-on that day Y”Y will be one and His Name one*.
+(Zech. 14:9) *And Y”Y will be for King over all the earth,* 
+*on that day Y”Y will be one and His Name one*.
 
 
 ###### Tikkunei Zohar 60b:11
@@ -46332,14 +46332,14 @@ on that day Y”Y will be one and His Name one*.
 
 At that time, 
 all the heavenly beings will be aroused in melody: 
-(Ez. 1:11) *... and their wings are separated from above... 
-*to receive Him with joy, 
+(Ez. 1:11) *... and their wings are separated from above...* 
+to receive Him with joy, 
 and all of them will be running and returning, 
 with melody and mission towards Him. 
 It is this that is written: 
-(Ez. 1:14) *And the angelic-beasts* *run and return, 
-like the appearance of the flash 
-*– to bring tidings to Israel.
+(Ez. 1:14) *And the angelic-beasts run and return,* 
+*like the appearance of the flash* 
+– to bring tidings to Israel.
 
 
 ###### Tikkunei Zohar 60b:12
@@ -46359,14 +46359,14 @@ like the appearance of the flash
 
 
 And at that time: 
-(Ps. 148:7) *Praise Y”Y from the earth, 
-great serpents and all the abysses... etc*. 
+(Ps. 148:7) *Praise Y”Y from the earth,* 
+*great serpents and all the abysses... etc*. 
 All of them, above and below, 
 – whatever has been created – 
 down to the smallest gnat, 
 they all praise Him: 
-(Is. 11:9) *And the earth shall be full of the knowing of Ha-Shem 
-like waters covering the sea*.
+(Is. 11:9) *And the earth shall be full of the knowing of Ha-Shem* 
+*like waters covering the sea*.
 
 
 ###### Tikkunei Zohar 60b:13
@@ -46382,8 +46382,8 @@ like waters covering the sea*.
 
 At that time, 
 the verse will be fulfilled: 
-(Tzeph. 3:9) *For then I shall transform the nations to a pure speech, 
-for all of them to call in the Name of Y”Y etc*.
+(Tzeph. 3:9) *For then I shall transform the nations to a pure speech,* 
+*for all of them to call in the Name of Y”Y etc*.
 
 
 ###### Tikkunei Zohar 60b:14
@@ -46403,8 +46403,8 @@ At that time:
 the house of the Shekhinah will be built 
 – which is ‘the House of Election’ – 
 by the hand of the blessed Holy One, 
-of which it is stated: (Zech. 2:9) *And I will be for it, says Y”Y, 
-a wall of fire round about...*
+of which it is stated: (Zech. 2:9) *And I will be for it, says Y”Y,* 
+*a wall of fire round about...*
 
 
 ###### Tikkunei Zohar 60b:15
@@ -46424,10 +46424,10 @@ a wall of fire round about...*
 “And I shall build” 
 – they are the good stones from which it is built.¹ 
 It is this that is written: 
-(Gen. 30:3) *... and I shall be built, even I, from her 
-*– holy plantings. 
-It is this that is written: (Is. 60:21) *... the branch of My planting, 
-the work of My hands, to be glorified*.
+(Gen. 30:3) *... and I shall be built, even I, from her* 
+– holy plantings. 
+It is this that is written: (Is. 60:21) *... the branch of My planting,* 
+*the work of My hands, to be glorified*.
 
 footnotes:
 ¹ See BT Baba Batra 75a
@@ -46464,8 +46464,8 @@ woven of all the various colours of light.
 
 
 And the mystery of the matter: 
-(Ps. 122:3) *The built Jerusalem, 
-as a city that has been joined together*, 
+(Ps. 122:3) *The built Jerusalem,* 
+*as a city that has been joined together*, 
 which illuminates upon it the lower.
 
 
@@ -46489,8 +46489,8 @@ which illuminates upon it the lower.
 
 At that time, 
 it will be fulfilled of Israel: 
-(Is. 60:20) *Your sun will set no more, 
-and your moon will no longer be gathered... etc*., 
+(Is. 60:20) *Your sun will set no more,* 
+*and your moon will no longer be gathered... etc*., 
 and the ‘Song of Songs’ will be aroused in the world, 
 and He will kindle a light upon olive and candle, 
 for Israel are the wick, 
@@ -46515,8 +46515,8 @@ it is this that is written:
 
 
 At that time, it is stated of the Shekhinah: 
-(Deut. 25:9) *... and she will remove his shoe 
-*– the shoe of the blessed Holy One, 
+(Deut. 25:9) *... and she will remove his shoe* 
+– the shoe of the blessed Holy One, 
 to fulfil with it:... (Ex. 3:5) *remove your shoe*... 
 and He is united with His Shekhinah, 
 Who is called ‘removal’¹, 
@@ -46545,9 +46545,9 @@ footnotes:
 And then they will not need to be joined 
 by way of levirate marriage, for ever, 
 of which it is stated: 
-(Ruth 4:7) *And this used to be the manner in Israel... etc... 
-and a man would remove his shoe and give it to his fellow... 
-*What is: *his shoe*¹ ? 
+(Ruth 4:7) *And this used to be the manner in Israel... etc...* 
+*and a man would remove his shoe and give it to his fellow...* 
+What is: *his shoe*¹ ? 
 It is an appellation¹, 
 that of which it is stated: (Song. 4:12) *A locked*¹ *garden...*
 
@@ -46572,10 +46572,10 @@ footnotes:
 
 
 That lock is opened with a key, 
-because: (Gen. 4:7) *... sin crouches at the opening*¹ *... 
-*That *sin* will be removed, and the gate will be opened. 
-It is this that is written: (Ps. 118:20) *This is the gate of Y”Y... 
-*And they will see Shekhinah there, 
+because: (Gen. 4:7) *... sin crouches at the opening*¹ *...* 
+That *sin* will be removed, and the gate will be opened. 
+It is this that is written: (Ps. 118:20) *This is the gate of Y”Y...* 
+And they will see Shekhinah there, 
 of whom it is stated: *And this*¹², (Ruth 4:7) 
 *used to be*¹ *the manner in Israel...*
 
@@ -46599,9 +46599,9 @@ footnotes:
 
 
 Another word: 
-(ibid.) *And this used to be the manner in Israel, 
-regarding redemption and regarding exchange... 
-regarding redemption* – this is the Higher Shekhinah, higher Hei, 
+(ibid.) *And this used to be the manner in Israel,* 
+*regarding redemption and regarding exchange...* 
+*regarding redemption* – this is the Higher Shekhinah, higher Hei, 
 *and regarding exchange* – this is the Lower Shekhinah,
 
 
@@ -46695,11 +46695,11 @@ It is written YHV”H and is pronounced YHV”H.
 
 
 And furthermore: 
-(Ruth 4:7) *... a man would remove his shoe..., 
-*this is the body, which is a wife – his vessel – 
+(Ruth 4:7) *... a man would remove his shoe...,* 
+this is the body, which is a wife – his vessel – 
 and this is MeTaTRON, 
-... *and shall give it to his fellow... 
-*– for sometimes the Middle Pillar is found in him in Metatron, 
+... *and shall give it to his fellow...* 
+– for sometimes the Middle Pillar is found in him in Metatron, 
 and sometimes the Righteous-One, 
 and sometimes the Higher Shekhinah. 
 She is ‘the testimony’¹ of it, 
@@ -46722,10 +46722,10 @@ footnotes:
 י׳ מן *מיטטרו״ן
 
 
-And this is: (Song. 4:12) *A locked*¹ *garden... 
-*and in it, *a sealed wellspring* – which is the Shekhinah, 
-Yod²³ comprised of ten *sephirot 
-*– the Yod of MeYTaTRON.
+And this is: (Song. 4:12) *A locked*¹ *garden...* 
+and in it, *a sealed wellspring* – which is the Shekhinah, 
+Yod²³ comprised of ten *sephirot* 
+– the Yod of MeYTaTRON.
 
 footnotes:
 ¹ na’ul
@@ -46843,8 +46843,8 @@ footnotes:
 And because of this, 
 the time of conjugality¹ for scholars is on the Sabbath,² 
 for of weekdays, when Metatron rules, it is stated: 
-(Ez. 46:1) *... it will be closed, for the six working days... 
-*– during it the week the gate is closed, 
+(Ez. 46:1) *... it will be closed, for the six working days...* 
+– during it the week the gate is closed, 
 and on the Sabbath day, it is opened. 
 The gate is opened, 
 and the Shekhinah emerges from it, 
@@ -46875,15 +46875,15 @@ footnotes:
 
 And at that time, 
 She is called ‘the full cup¹’. 
-It is this that is written: (Deut. 33:23) *... and full of the blessing of Ha-Shem*,*
-possessing*¹ *the sea and the south*. 
+It is this that is written: (Deut. 33:23) *... and full of the blessing of Ha-Shem*, 
+*possessing*¹ *the sea and the south*. 
 For on the days of the week, 
 She is called ‘dry land’¹, 
 in Metatron. 
-It is this that is written: (Gen. 1:9) *And ELQYM said: 
-‘Let the waters be gathered, 
-from beneath the heavens to one place, 
-and let the dry land be visible...’*
+It is this that is written: (Gen. 1:9) *And ELQYM said:* 
+*‘Let the waters be gathered,* 
+*from beneath the heavens to one place,* 
+*and let the dry land be visible...’*
 
 footnotes:
 ¹ kos
@@ -46908,8 +46908,8 @@ footnotes:
 
 
 And when She is filled, it is stated of Her: 
-(Ps. 116:13) *A cup*¹ *of salvations I shall raise, 
-and in the Name of Y”Y I shall call*. 
+(Ps. 116:13) *A cup*¹ *of salvations I shall raise,* 
+*and in the Name of Y”Y I shall call*. 
 *Kos*¹² is ELQYM² in numeric-value, 
 which also amounts to the word *kinui*¹². 
 With what is She filled? 
@@ -46945,10 +46945,10 @@ footnotes:
 
 
 **Arose** Rabbi Shim’on and said: 
-‘*If a camp should encamp against me,* (Ps. 27:3) *
-my heart will not fear, 
-if war rises-up against me, 
-in ‘this’*¹ *I trust*. 
+‘*If a camp should encamp against me,* (Ps. 27:3) 
+*my heart will not fear,* 
+*if war rises-up against me,* 
+*in ‘this’*¹ *I trust*. 
 *In ‘zot’*¹², specifically, I wish to become strengthened 
 – with this verse of David.
 
@@ -47010,9 +47010,9 @@ footnotes:
 
 Rise O Faithful Shepherd! 
 Rise to protect your ‘*zot*’¹, 
-of which it is stated: (Deut. 4:44) *And ‘this’*¹ *is the Torah, 
-which Moses set... 
-*For many masters of battle warfare, 
+of which it is stated: (Deut. 4:44) *And ‘this’*¹ *is the Torah,* 
+*which Moses set...* 
+For many masters of battle warfare, 
 are coming to fight for Her.
 
 footnotes:
@@ -47040,11 +47040,11 @@ Rise O Prophets of Truth!
 For your ‘*zot*’¹ is with us, 
 of Whom you were prophesying! 
 Of Her it is stated: 
-(Jer. 9:22–3) *Let not the wise one praise himself of his wisdom, 
-and let not the mighty one praise himself of his might etc. 
-... except in ‘this’*¹. 
-*‘* (Lam. 3:21) *This’*¹ *I shall reply to my heart, 
-therefore, I have hope for Him*.
+(Jer. 9:22–3) *Let not the wise one praise himself of his wisdom,* 
+*and let not the mighty one praise himself of his might etc.* 
+*... except in ‘this’*¹. 
+*‘* (Lam. 3:21) *This’*¹ *I shall reply to my heart,* 
+*therefore, I have hope for Him*.
 
 footnotes:
 ¹ ‘this’
@@ -47067,8 +47067,8 @@ footnotes:
 
 Rise O Patriarchs, Masters of the Covenant! 
 For *‘this’*¹ *the covenant* (Jer. 31:32) of yours is still among us, 
-of which it is stated: (Lev. 26:44) *And even with ‘this’*¹ *, 
-when they are in the land of their enemies... etc*. 
+of which it is stated: (Lev. 26:44) *And even with ‘this’*¹ *,* 
+*when they are in the land of their enemies... etc*. 
 And because of Her, the blessed Holy One has said: 
 (Lev. 26:42) *And I shall remember the covenant of Jacob...*
 
@@ -47125,8 +47125,8 @@ Young one¹! Young one!
 You who are the Master of the keys of the treasuries of the King, 
 in which are all the weapons of battle of the King. 
 Rise, open the chamber! 
-(Ps. 51:17) *ADNY! Open my lips, and my mouth shall declare 
-*– the praises of the Higher King. 
+(Ps. 51:17) *ADNY! Open my lips, and my mouth shall declare* 
+– the praises of the Higher King. 
 For it is His [higher] chamber, 
 take permission and open the chamber, 
 for the sake of the glory of the Shekhinah!’
@@ -47140,12 +47140,12 @@ footnotes:
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/61a:22](https://torahapp.org/share/book/Tikkunei%20Zohar/r/61a:22)
 
 
-**פתח**ואמר 
+**פתח** ואמר 
 זרק״א מק״ף שופ״ר הול״ך סגולת״א.
 
 
 **He opened** and said: 
-the cantillation notes *zarqa*¹, *maqaph*¹, *shophar* *holekh*¹, *segolta*¹.
+the cantillation notes *zarqa*¹, *maqaph*¹, *shophar holekh*¹, *segolta*¹.
 
 footnotes:
 ¹ ֘
@@ -47226,8 +47226,8 @@ three precious stones which are the three Patriarchs,
 and You are the most precious stone of all, 
 a ‘crownlet’² on the head upon all of them, 
 of You it is stated: 
-(Ps. 118:22) *The stone which the builders rejected, 
-has become the head of the corner*.
+(Ps. 118:22) *The stone which the builders rejected,* 
+*has become the head of the corner*.
 
 footnotes:
 ¹ ֘
@@ -47252,11 +47252,11 @@ footnotes:
 כאבנא בריש עזקא.
 
 
-(Gen. 28:22) *And this stone which I have placed as a pillar, 
-will be a house of ELQYM*. 
+(Gen. 28:22) *And this stone which I have placed as a pillar,* 
+*will be a house of ELQYM*. 
 You are that of which it is stated: 
-(Dan. 2:35) *... the stone that smashed the idol, 
-became a great mountain and filled the earth*. 
+(Dan. 2:35) *... the stone that smashed the idol,* 
+*became a great mountain and filled the earth*. 
 And it is a crownlet like this ם¹, 
 at the head of the chord of the *zarqa*, 
 a stone that is [inclusive multi-faceted and adorned] 
@@ -47293,9 +47293,9 @@ to that place from which She was hewn,
 because Daughter is made of Father. 
 It is this that is written: 
 (Prov. 3:19) *Y”Y, in wisdom, has established*² *the earth*, 
-...*in wisdom*² – which is ‘Father’³ – 
+... *in wisdom*² – which is ‘Father’³ – 
 He has established ‘Daughter’³, 
-who is: see Is. 66:1**“the earth*,*His footstool”.
+who is: see Is. 66:1 “the earth*,* His footstool”.
 
 footnotes:
 ¹ י
@@ -47416,8 +47416,8 @@ For there is no-one who knows its place,
 when it ascends above, 
 in whichever is the place you have thrown it, 
 so that all of them say: 
-(Ez. 3:12) *Blessed is the glory of Y”Y from His place 
-*– and even though it is small below, 
+(Ez. 3:12) *Blessed is the glory of Y”Y from His place* 
+– and even though it is small below, 
 it has no end above.
 
 footnotes:
@@ -47481,16 +47481,16 @@ and they said:
 ‘And if so much with this small stone, 
 how much more so could one not fight against you, 
 with the sword, of which it is stated: 
-(Ps. 149:6) *The praises of EL in their throat, 
-and a double-edged sword in their hand,* 
-which is the recitation of the *Shm’a 
-*– your sword, 
+(Ps. 149:6) *The praises of EL in their throat,* 
+*and a double-edged sword in their hand,* 
+which is the recitation of the *Shm’a* 
+– your sword, 
 which you prepared for yourself [Var. for Her], 
 and with which you killed the Egyptian, 
 it is this that is written: 
-(Ex. 2:12) *And he turned this way*¹ *and that*¹ *... 
-and he smote the Egyptian... 
-... koh*¹² *and khoh*² add up to fifty letters, 
+(Ex. 2:12) *And he turned this way*¹ *and that*¹ *...* 
+*and he smote the Egyptian...* 
+*... koh*¹² *and khoh*² add up to fifty letters, 
 with which they unite the blessed Holy One twice, 
 with (Deut. 6:4) *Hear O Israel Y”Y ELoQeYNU Y”Y One*, 
 in which there are 25 letters, twice, 
@@ -47549,10 +47549,10 @@ footnotes:
 
 
 And the mystery of the matter: 
-*‘* (Ex. 15:1) *Then’*¹² *Moses did sing 
-*– eight letters in composition above, 
-(Is. 58:9) *az*¹ *you shall call out, and Y”Y will answer 
-*– below.
+*‘* (Ex. 15:1) *Then’*¹² *Moses did sing* 
+– eight letters in composition above, 
+(Is. 58:9) *az*¹ *you shall call out, and Y”Y will answer* 
+– below.
 
 footnotes:
 ¹ az
@@ -47611,7 +47611,7 @@ let us see your might and power!’
 [https://torahapp.org/share/book/Tikkunei%20Zohar/r/61b:14](https://torahapp.org/share/book/Tikkunei%20Zohar/r/61b:14)
 
 
-**קם**רבי שמעון 
+**קם** רבי שמעון 
 פתח ואמר 
 זרק״א מק״ף שופ״ר הול״ך סגולת״א. 
 קם ונטיל תלת אבנין דאינון יי״י. 
@@ -47624,7 +47624,7 @@ let us see your might and power!’
 
 **Arose** Rabbi Shim’on. 
 He began and said: 
-‘the cantillation notes *zarqa*¹, *maqaph*¹, *shophar* *holekh*¹, *segolta*¹.’ 
+‘the cantillation notes *zarqa*¹, *maqaph*¹, *shophar holekh*¹, *segolta*¹.’ 
 He rose and took three stones which are Yod-Yod-Yod¹, 
 and the higher stone which is in the sling 
 – ‘the crown of the chord’ – 
@@ -47737,18 +47737,18 @@ and thus forty-two,
 corresponding to 32² times ELQYM, 
 and the ten utterances, with which were created 
 the heavens and earth and all their hosts. 
-[ (Gen. 1:31) *And ELQYM saw everything that He had made 
-*– which is the mystery of: 
-(Ex. 3:2) *And an angel of Ha-Shem appeared to him in a flame*² *of fire 
-*– in the *labat*²² of the Torah, 
+[ (Gen. 1:31) *And ELQYM saw everything that He had made* 
+– which is the mystery of: 
+(Ex. 3:2) *And an angel of Ha-Shem appeared to him in a flame*² *of fire* 
+– in the *labat*²² of the Torah, 
 and this is: 
 (Is. 63:4) *For a day of vengeance is in ‘My heart’*²³. 
 And through them, act the 42 letters of YQV”Q. 
 And the mystery of the matter: 
-(Ps. 118:19) *Open for me the gates of righteousness, 
-I shall enter ‘into them’*²³ *– I shall give thanks to YaH 
-*– and they are all included in *Be-er Shav’a 
-*– this is A-V-G-Y-T-Tz and its companions.]
+(Ps. 118:19) *Open for me the gates of righteousness,* 
+*I shall enter ‘into them’*²³ *– I shall give thanks to YaH* 
+– and they are all included in *Be-er Shav’a* 
+– this is A-V-G-Y-T-Tz and its companions.]
 
 footnotes:
 ¹ י
@@ -47785,8 +47785,8 @@ and the beasts and cattle and birds all flee,
 some of them falling to the ground, 
 and the glorious throne and angels and *ophanim*, 
 they all tremble from your stones. 
-And these are: (Ex. 39:10) *... four rows of stones 
-*– which are all one.
+And these are: (Ex. 39:10) *... four rows of stones* 
+– which are all one.
 
 
 ###### Tikkunei Zohar 62a:5
@@ -47823,11 +47823,11 @@ footnotes:
 
 
 And there is ‘the stone of the Torah’, 
-of which it is stated: (Gen. 28:22) *And this stone, which I have set as a pillar, 
-will be a house of ELQYM... 
-*which is from the aspect of the Middle Pillar, 
-of which it is stated: (Deut. 4:44) *And this is the Torah which Moses set 
-*– for he is its image.
+of which it is stated: (Gen. 28:22) *And this stone, which I have set as a pillar,* 
+*will be a house of ELQYM...* 
+which is from the aspect of the Middle Pillar, 
+of which it is stated: (Deut. 4:44) *And this is the Torah which Moses set* 
+– for he is its image.
 
 
 ###### Tikkunei Zohar 62a:7
@@ -47847,8 +47847,8 @@ of which it is stated: (Deut. 4:44) *And this is the Torah which Moses set
 And these stones are all one. 
 The holy Malkhut is from the left side, 
 it is stated of it: (Deut. 25:15) *A perfect and just weight you will have*, 
-and this is: (Dan. 2:35) *... the stone which destroyed the idol, 
-which became a great mountain and filled the earth*. 
+and this is: (Dan. 2:35) *... the stone which destroyed the idol,* 
+*which became a great mountain and filled the earth*. 
 What is... *and filled the earth*? 
 But because of it is stated: (Is. 6:3) *... the earth is filled with His glory*.
 
@@ -47868,8 +47868,8 @@ But because of it is stated: (Is. 6:3) *... the earth is filled with His glory*.
 
 
 And of Her¹ it is stated: 
-(Zech. 3:9) *... on one stone seven eyes 
-*– which are ‘the 7 holy shepherds’, 
+(Zech. 3:9) *... on one stone seven eyes* 
+– which are ‘the 7 holy shepherds’, 
 and they are seven male and seven female, 
 all are included in Her. 
 And the mystery of the matter: 
@@ -47899,8 +47899,8 @@ And this stone is ‘the five stones’,
 that David placed in the sling 
 – and they were all made into one. 
 It is this that is written: 
-(1 Samuel 17:40) *And he took*– David – 
-...*five smooth stones from the brook*, 
+(1 Samuel 17:40) *And he took* – David – 
+... *five smooth stones from the brook*, 
 – and they are: Gedulah¹, Gevurah¹, Tipheret, Netzaḥ, Hod, 
 with which David praised the blessed Holy One, and he said: 
 (1 Chron. 29:11) *To You, Y”Y is the greatness, the might, etc*.
@@ -47977,11 +47977,11 @@ footnotes:
 For when the blessed Holy One will be victorious with it, 
 over all the nations of the world, 
 it will be fulfilled of them: 
-(Tzeph. 3:9) *For then I shall transform for the nations, 
-a pure language*¹, 
-*for all of them to call in the Name of Y”Y, 
-to worship Him together 
-*– and this ‘language’ is surely *Shekhinah*², 
+(Tzeph. 3:9) *For then I shall transform for the nations,* 
+*a pure language*¹, 
+*for all of them to call in the Name of Y”Y,* 
+*to worship Him together* 
+– and this ‘language’ is surely *Shekhinah*², 
 for it also adds up to the numeric-value of *saphah*¹²¹.
 
 footnotes:
@@ -48056,10 +48056,10 @@ twice every day.
 And worthy is he with whom She ‘keeps faith’¹ in exile, 
 for he is not afraid of the higher or the lower. 
 Because it is for Her sake that it was said to Adam: 
-(Gen. 2:15) *... and he placed him in the garden of Eden, 
-to work it and to preserve it*. 
-...*to work it...*– with positive precepts, 
-*... and to preserve it*– with negative precepts.
+(Gen. 2:15) *... and he placed him in the garden of Eden,* 
+*to work it and to preserve it*. 
+... *to work it...* – with positive precepts, 
+*... and to preserve it* – with negative precepts.
 
 footnotes:
 ¹ omnah
@@ -48158,8 +48158,8 @@ footnotes:
 
 
 For with Her did the earlier-sages ‘bind the *Shm’a*’,¹ 
-with the words *And you shall love* (Deut. 6:5) *
-*– in the love of *ahavah*²³, 
+with the words *And you shall love* (Deut. 6:5) 
+– in the love of *ahavah*²³, 
 which is (Deut. 6:5) *And you shall love*² *Y”Y ELoHeYKha*, 
 so that She shall be beloved² to Her Husband, 
 and they would not interrupt between these two sentences.
@@ -48196,7 +48196,7 @@ for ever and ever.’¹
 Because She wanted to be: 
 ‘the special-possession’² of Kings. 
 At that time, 
-it is stated: the cantillation notes *shophar* *holekh*³, *segolta*³.
+it is stated: the cantillation notes *shophar holekh*³, *segolta*³.
 
 footnotes:
 ¹ Liturgical: formula for the recitation of the Shm’a
@@ -48227,7 +48227,7 @@ comprising the five books of the Torah,
 and She was made a crownlet upon its head, 
 in every one of its letters, 
 of those known letters of the Scroll of the Torah. 
-like this:**** ¹.²
+like this: ¹.²
 
 footnotes:
 ¹ ֝
@@ -48441,7 +48441,7 @@ and the priest would offer their offering.
 דאיהו מקבל צלותא דשחרית
 
 
-The first**offering**¹: 
+The first **offering**¹: 
 a sacrifice offered to the right-side 
 – this is the prayer of the morning-service, 
 and if they were worthy, 
@@ -48475,8 +48475,8 @@ But if they were not worthy, what is written of the offering?
 And because of this, would the image of a dog descend, 
 to accept that gift and offering, 
 and this is the dog of which David, peace be upon him, said: 
-(Ps. 22:21) *Save my soul from the sword, 
-my unique-one* *from the hand of the dog*.
+(Ps. 22:21) *Save my soul from the sword,* 
+*my unique-one from the hand of the dog*.
 
 footnotes:
 ¹ treiphah
@@ -48526,12 +48526,12 @@ footnotes:
 ועשב לעבודת האדם.
 
 
-The second **offering**corresponds to ox, 
+The second **offering** corresponds to ox, 
 of which it is stated: (Lev. 22:27) *An ox or a sheep or a goat etc*., 
 and corresponding to it is the afternoon-service, 
 about which David said: 
-(Ps. 104:14) *He grows grass for cattle, 
-and herb*¹ *for the service of man*.
+(Ps. 104:14) *He grows grass for cattle,* 
+*and herb*¹ *for the service of man*.
 
 footnotes:
 ¹ ’esev
@@ -48558,8 +48558,8 @@ which are the garments for the 72 Higher Names,
 like herb, which is a garment for wheat. 
 And because of this: 
 (ibid) ... *to bring forth bread from the earth* 
-– and this is (Ps. 78:25) *... the bread of the mighty did man eat... 
-*– and this is ‘the bread of Torah’.
+– and this is (Ps. 78:25) *... the bread of the mighty did man eat...* 
+– and this is ‘the bread of Torah’.
 
 footnotes:
 ¹ herb
@@ -48602,8 +48602,8 @@ and so that he should not need your soul,
 [Var. so that he will not chastise you, your soul] 
 feed him an offering, 
 to fulfil through it: 
-(Prov. 25:21) *If your enemy is hungry, feed him bread, 
-and if thirsty, quench him with water*, 
+(Prov. 25:21) *If your enemy is hungry, feed him bread,* 
+*and if thirsty, quench him with water*, 
 and after he has taken the blood of the offering, 
 he will not take of yours etc.]]
 
@@ -48626,8 +48626,8 @@ For from there is the one who spills blood,
 and who licks that blood of cattle. 
 And thus, one is not required to ‘cover’ of it, 
 to fulfil through it: 
-(Prov. 25:21) *If your enemy is hungry, feed him bread, 
-and if thirsty, quench him with water*. 
+(Prov. 25:21) *If your enemy is hungry, feed him bread,* 
+*and if thirsty, quench him with water*. 
 And after he
 
 
@@ -48672,9 +48672,9 @@ is ‘the braying donkey’.
 If they were worthy, 
 then ‘ox’ would receive the offering, 
 but if not, then it would be the braying donkey. 
-And because of this it is stated: (Deut. 22:10) *You will not plough, 
-with the ox and the donkey together*, 
-–*‘together’* means: 
+And because of this it is stated: (Deut. 22:10) *You will not plough,* 
+*with the ox and the donkey together*, 
+– *‘together’* means: 
 do not cause the donkey to eat the offering of the ox.
 
 
@@ -48754,10 +48754,10 @@ footnotes:
 And because of this, they established of prayer, 
 that the Scroll of the Torah should be heard in it, 
 to become a perfect offering¹ in ‘man’, 
-of whom it is stated: (Num. 19:14) *This is the Torah, a man... 
-*And because of this: 
-(Prov. 28:9) *He removes his ear from hearing instruction*¹ *, 
-his prayer is also an abomination*.
+of whom it is stated: (Num. 19:14) *This is the Torah, a man...* 
+And because of this: 
+(Prov. 28:9) *He removes his ear from hearing instruction*¹ *,* 
+*his prayer is also an abomination*.
 
 footnotes:
 ¹ qorban
@@ -48809,7 +48809,7 @@ and there is ‘evil thought’ of the evil beasts,
 and good thought is ‘the good man’, 
 and bad thought is ‘the evil man’ 
 – that good-for-nothing¹. 
-(Ps. 144:4) *Man* *to hevel*¹¹ *is likened...*
+(Ps. 144:4) *Man to hevel*¹¹ *is likened...*
 
 footnotes:
 ¹ adam
@@ -48838,11 +48838,11 @@ footnotes:
 
 Corresponding to the brain is the lion, 
 which descends to eat the sacrifice, 
-and upon it is stated: (Ez. 1:10) *... and the face of a lion, 
-to the right of the four of them... 
-*The heart is to the left, 
-and upon it is stated: (ibid.) *and the face of an ox, 
-to the left of the four of them*. 
+and upon it is stated: (Ez. 1:10) *... and the face of a lion,* 
+*to the right of the four of them...* 
+The heart is to the left, 
+and upon it is stated: (ibid.) *and the face of an ox,* 
+*to the left of the four of them*. 
 The lung is the eagle, 
 which has wings with which it flies, 
 and upon it is stated: 
@@ -48883,8 +48883,8 @@ The forces of the lung and the heart,
 are the ‘veins’, 
 their connection and joining and movement, 
 is the wind¹ of the wings of the lung, 
-and it is: (Gen. 1:2) *... the spirit*¹ *of ELQYM, was hovering, 
-upon the face of the water*[Var. which is the brain] 
+and it is: (Gen. 1:2) *... the spirit*¹ *of ELQYM, was hovering,* 
+*upon the face of the water* [Var. which is the brain] 
 because the lung [Var. the head] is comprised of both-of-them, 
 like a bird composed of water and land, 
 and they are comprised of both-of-them.
@@ -48920,17 +48920,17 @@ Upon the brain resides blessing,
 upon the heart resides holiness, 
 upon the lung resides unity. 
 ‘Thought’ is comprised of all of them, 
-and they are: (Num. 6:24–26) *Y”Y will bless you... 
-Y”Y will shine... 
-Y”Y will lift... 
-... will bless you...*– in the brain, 
-...*will shine...*– in the heart, 
+and they are: (Num. 6:24–26) *Y”Y will bless you...* 
+*Y”Y will shine...* 
+*Y”Y will lift...* 
+*... will bless you...* – in the brain, 
+... *will shine...* – in the heart, 
 for the light of the eyes is there, 
 as they have established:¹ ‘the heart sees’, 
-...*will lift* – in the lung, 
+... *will lift* – in the lung, 
 which is peace. 
 It is this that is written: 
-...*and He will grant you peace*.
+... *and He will grant you peace*.
 
 footnotes:
 ¹ Qohelet Rabbah 1:36
@@ -48964,7 +48964,7 @@ And they are ‘hearing’, ‘seeing’, ‘smelling’.
 מים יסודית.
 
 
-‘Hearing’ is in the*mo-aḥ*¹, 
+‘Hearing’ is in the *mo-aḥ*¹, 
 and in reverse, it is *ḥom*¹, 
 which resides in the moisture and coolness of the brain, 
 to warm it from the aspect of Gevurah, 
@@ -49018,8 +49018,8 @@ footnotes:
 
 ‘Smelling’ is in the lung, 
 which emerges to the nose, 
-of it is stated: (Gen. 2:7) *... and He blew into his nose, 
-the breath of*¹ *life*.
+of it is stated: (Gen. 2:7) *... and He blew into his nose,* 
+*the breath of*¹ *life*.
 
 footnotes:
 ¹ nishmat
@@ -52550,7 +52550,7 @@ In the beginning [*Bereishit*], that is the covenant [*brit*], about which the T
 וְאִית קְלִיפִין דְּאִיבָּא דְּאִינוּן תֹּהוּ וָבֹהוּ וְחֹשֶׁךְ וּתְהוֹם, דִּקְלִיפִין אִלֵּין אִינוּן רָע, מוֹחָא מִלְּגָאו טוֹב, אִילָנָא דְחַיֵּי קְלִיפִין דִּילֵיהּ שַׁפִּירִין וּמוֹחָא דִילֵיהּ שַׁפִּיר, וְדָא אִיהוּ עָפְיֵיהּ שַׁפִּיר וְאִנְבֵּיהּ שַׂגִּיא (דניאל ד ט), וְאִית אִילָנָא דְכוּלֵיהּ בִּישׁ, מוֹחָא וּקְלִיפָה כֻלְּהוּ מְרִירָן, וּמַיִּין דִּלְהוֹן מְרִירָן, הֲדָא הוּא דִכְתִיב (שמות טו כג) וַיָּבֹאוּ מָרָתָה וְלֹא יָכְלוּ לִשְׁתּוֹת מַיִם מִמָּרָה כִּי מָרִים הֵם וְגוֹמֵר, וַיּוֹרֵהוּ יהו"ה עִץ וְגוֹמֵר, וּבֵיהּ וַיִּמְתְּקוּ הַמָּיִם, עִץ מָתוֹק דְּמִנֵּיהּ נָפְקִין עַנְפִין וְשָׁרָשִׁין, דְּאִתְּמַר בְּהוֹן (תהלים יט יא) וּמְתוּקִים מִדְּבַשׁ וְנֹפֶת
 
 
-And there are husks of fruit that are void and chaos, darkness, and the depths, [such] that these husks are evil, but the mind inside is good. [With] the Tree of Life, its husks are beautiful and its mind is beautiful, and that is [the subject in] *Its foliage was beautiful and its fruit plentiful* (Daniel 4:9). And there are [also] trees that are completely evil, their minds and their husks are all bitter, and their waters are bitter. That is [the meaning of] what is written: *They came to Marah, but they could not drink the water of Marah because it was bitter, etc. and the Lord showed him a tree, etc.*; and with it, *the waters were sweetened*(Exodus 15:23-25). That is a sweet tree from which come forth branches and roots about which it is said: *sweeter than honey, than drippings of the comb* (Psalms 19:11).
+And there are husks of fruit that are void and chaos, darkness, and the depths, [such] that these husks are evil, but the mind inside is good. [With] the Tree of Life, its husks are beautiful and its mind is beautiful, and that is [the subject in] *Its foliage was beautiful and its fruit plentiful* (Daniel 4:9). And there are [also] trees that are completely evil, their minds and their husks are all bitter, and their waters are bitter. That is [the meaning of] what is written: *They came to Marah, but they could not drink the water of Marah because it was bitter, etc. and the Lord showed him a tree, etc.*; and with it, *the waters were sweetened* (Exodus 15:23-25). That is a sweet tree from which come forth branches and roots about which it is said: *sweeter than honey, than drippings of the comb* (Psalms 19:11).
 
 
 
@@ -58558,7 +58558,7 @@ This is how I shall arrange you: Rabbi Aba shall write, Rabbi Elazar my son shal
 אִתְעֲטָּף רִבִּי שִׁמְעוֹן, וְיָתִיב. פָּתַח וְאָמַר, (תהילים קט״ו:י״ז) לֹא הַמֵּתִים יְהַלְלוּ יָהּ וְלֹא כָּל יוֹרְדֵי דוּמָה. לֹא הַמֵּתִים יְהַלְלוּ יָהּ, הָכִי הוּא וַדַּאי, אִינּוּן דְּאִקְרוּן מֵתִים, דְּהָא קוּדְשָׁא בְּרִיךְ הוּא חַי אִקְרֵי, וְהוּא שָׁארֵי בֵּין אִינּוּן דְּאִקְרוּן חַיִּים, וְלָא עִם אִינּוּן דְּאִקְרוּן מֵתִים. וְסוֹפֵיהּ דִּקְרָא כְּתִיב, וְלֹא כָּל יוֹרְדֵי דוּמָה, וְכָל אִינּוּן דְּנַחְתִּין לְדוּמָה, בַּגֵיהִנָּם יִשְׁתַּאֲרוּן. שָׁאנֵי אִינּוּן דְּאִקְרוּן חַיִּים, דְּהָא קוּדְשָׁא בְּרִיךְ הוּא בָּעֵי בִּיקָרֵיהוֹן.
 
 
-Rabbi Shimon wrapped himself *with his garment* and sat down. He opened and said, “The dead cannot praise Yah, nor can any who go down into silence” (Tehillim 115:17). “The dead cannot praise Yah,” surely refers to those who are called dead; for the Holy One, blessed be He, is called life and dwells among those that are called living – *that is, the righteous –* not among those who are called dead – *that is, the evil*. The ending of the verse*is the proof*. It reads, “nor can any who go down into silence (*Dumah*),” that is, all those who descend to *the angel Dumah*, *for* they will remain in hell, unlike those who are called living. *They are the righteous*, whom the Holy One, blessed be He, delights to honor.
+Rabbi Shimon wrapped himself *with his garment* and sat down. He opened and said, “The dead cannot praise Yah, nor can any who go down into silence” (Tehillim 115:17). “The dead cannot praise Yah,” surely refers to those who are called dead; for the Holy One, blessed be He, is called life and dwells among those that are called living – *that is, the righteous –* not among those who are called dead – *that is, the evil*. The ending of the verse *is the proof*. It reads, “nor can any who go down into silence (*Dumah*),” that is, all those who descend to *the angel Dumah*, *for* they will remain in hell, unlike those who are called living. *They are the righteous*, whom the Holy One, blessed be He, delights to honor.
 
 
 
@@ -58572,7 +58572,7 @@ Rabbi Shimon wrapped himself *with his garment* and sat down. He opened and said
 אָמַר רִבִּי שִׁמְעוֹן, כַּמָה שַׁנְיָא שַׁעֲתָא דָּא מֵאִדָּרָא. דִּבְאִדָּרָא אִזְדְּמַן קוּדְשָׁא בְּרִיךְ הוּא וּרְתִיכוֹי. וְהַשְׁתָּא, הָא קוּדְשָׁא בְּרִיךְ הוּא הֵיכִי (הכא), וְאָתֵי עִם אִינּוּן צַדִּיקַיָּיא דִּבְגִּנְתָּא דְּעֵדֶן, מַה דְּלָא אִעְרָעוּ בְּאִדָּרָא. וְקוּדְשָׁא בְּרִיךְ הוּא בָּעֵי בִּיקָרֵיהוֹן דְּצַדִּיקַיָּיא יַתִּיר מִיקָרָא דִּילֵיהּ, כְּמָה דִּכְתִּיב בִּירָבְעָם, דְּהֲוָה מְקַטֵר וּמַפְלַח לְעֲבוֹדָה זָרָה, וְקוּדְשָׁא בְּרִיךְ הוּא אוֹרִיךְ לֵיהּ. וְכֵיוָן דְּאוֹשִׁיט יְדֵיהּ לָקֳבְלֵי דְּעִדּוֹ נְבִיאָה, אִתְיְיבַּשׁ יְדֵיהּ, דִּכְתִּיב, (מלכים א י״ג:ד׳) וַתִּיבַשׁ יָדוֹ וְגוֹ'. וְעַל דְּפָלַח לְעֲבוֹדָה זָרָה לָא כְּתִיב, אֶלָּא עַל דְּאוֹשִׁיט יְדֵיהּ לְעִדּוֹ נְבִיאָה. וְהַשְׁתָּא קוּדְשָׁא בְּרִיךְ הוּא בָּעֵי בִּיקָרָא דִּילָן, וְכֻלְּהוּ אָתָאן עִמֵּיהּ.
 
 
-Rabbi Shimon said, how different is this time from the *Greater Gathering* *in Portion Naso*. During that gathering, the Holy One, blessed be He, appeared along with his chariots. Now the Holy One, blessed be He, appears with the righteous that are in the Garden of Eden. This did not occur at the gathering. And the Holy One, blessed be He, delights in the honor of the righteous more than in his own, as written about Jeroboam who offered incense and worshipped idols but the Holy One, blessed be He, was longsuffering with him *and did not punish him*. But once he put out his hand against Ido the prophet, his hand dried up, as written, “And his hand, which he put out against him, dried up” (I Melachim 13:4). It does say that for his idol worship, but for putting out his hand against Ido the prophet. And now the Holy One, blessed be He, delights in our honor, seeing that all*the righteous in the Garden of Eden* accompanied him.
+Rabbi Shimon said, how different is this time from the *Greater Gathering in Portion Naso*. During that gathering, the Holy One, blessed be He, appeared along with his chariots. Now the Holy One, blessed be He, appears with the righteous that are in the Garden of Eden. This did not occur at the gathering. And the Holy One, blessed be He, delights in the honor of the righteous more than in his own, as written about Jeroboam who offered incense and worshipped idols but the Holy One, blessed be He, was longsuffering with him *and did not punish him*. But once he put out his hand against Ido the prophet, his hand dried up, as written, “And his hand, which he put out against him, dried up” (I Melachim 13:4). It does say that for his idol worship, but for putting out his hand against Ido the prophet. And now the Holy One, blessed be He, delights in our honor, seeing that all *the righteous in the Garden of Eden* accompanied him.
 
 
 
@@ -58643,7 +58643,7 @@ As it became established, it produced nine lights that shone from it, from what 
 וּמַה דְּאַמְרֵי חַבְרָנָא בְּסִפְרֵי קַדְמָאֵי, דְּאִינּוּן דַּרְגִּין דְּאִתְבְּרִיאוּ, וְעַתִּיקָא קַדִּישָׁא אִתְגְּלֵי בְּהוּ, בְּכָל חַד וְחַד. מִשּׁוּם דְּאִינּוּן תִּקּוּנִין דְּעַתִּיקָא קַדִּישָׁא. לָאו הַשְׁתָּא עִידָנָא לְהָנֵי מִלִּין דְּהָא אֲמֵינָא לוֹן בְּאִדָּרָא קַדִּישָׁא. וַחֲמֵינָא מַה דְּלָא יְדַעְנָא הָכִי, וְעַד הַשְׁתָּא אַסְתִּים בְּלִבָּאִי מִלָּה. וְהַשְּׁתָּא אֲנָא בִּלְחוֹדָאי אַסְהִידְנָא קַמֵּי מַלְכָּא קַדִּישָׁא, וְכָל הָנֵי זַכָּאֵי קְשׁוֹט דְּאָתוּ לְמִשְׁמַע מִלִּין אִלֵּין.
 
 
-The companions have said in earlier volumes that *the changes spreading from the blessed One* are created levels, *that is, they are formed by created formations* and Atika Kadisha appears in each and every one, because they are formations of Atika Kadisha.*That is, they are kinds of covers over the illumination of blessed Infinity. People can comprehend it through them. Hence it is created in relation to man, but there is no change in the light itself, Heaven forbid. It is like a man who dresses himself before his friends. He is unaffected by the garments, but the others are.* This is not the time for these matters, because I have spoken about them at the holy Gathering. *Now* I see that which I have not known thus. Up until now the matter has been hidden in my heart. Now I alone give testimony before the holy King, and *before me* are all the truly righteous who came to hear these words.
+The companions have said in earlier volumes that *the changes spreading from the blessed One* are created levels, *that is, they are formed by created formations* and Atika Kadisha appears in each and every one, because they are formations of Atika Kadisha. *That is, they are kinds of covers over the illumination of blessed Infinity. People can comprehend it through them. Hence it is created in relation to man, but there is no change in the light itself, Heaven forbid. It is like a man who dresses himself before his friends. He is unaffected by the garments, but the others are.* This is not the time for these matters, because I have spoken about them at the holy Gathering. *Now* I see that which I have not known thus. Up until now the matter has been hidden in my heart. Now I alone give testimony before the holy King, and *before me* are all the truly righteous who came to hear these words.
 
 
 
@@ -58701,7 +58701,7 @@ Three heads were engraved within each other, *that is, the concealed Chochmah wi
 וּבְגִין כַּךְ עַתִּיקָא קַדִּישָׁא אִקְרֵי אַיִן. דְּבֵיהּ תַּלְיָיא אַיִן. וְכָל אִינּוּן שַׂעְרֵי, וְכָל אִינּוּן נִימִין, מִמּוֹחָא סְתִימָאָה נָפְקִין. (תליין) וְכֻלְּהוּ שְׁעִיעִין, (ס"א יתבין) בְּשִׁקּוּלָא. וְלָא אִתְחֲזֵי קְדָלָא.
 
 
-Atika Kadisha, *which is the skull of Arich Anpin*, is called nothingness (*ayin*) because nothingness derives from *the unknowable head*. *Meaning that this top of the skull is close to the unknowable head, which is utterly incomprehensible; it is therefore incomprehensible as well.* *It is called nothingness,* *indicating that it cannot be conceived. For that reason,* all the hairs and eyebrows *over the skull are not from it, because Judgments cannot have a hold on it.* They emerge from the concealed brain. *They are therefore* all smooth*, that is, soft without Judgment. They are all the same* of equal weight, *since here everything is the one light of Mercy*. The back of the head is not visible because*it alludes to Judgments and the back, as meant in, “for they have turned their back (lit. nape) to me, and not their face” (Yirmiyahu 2:27).*
+Atika Kadisha, *which is the skull of Arich Anpin*, is called nothingness (*ayin*) because nothingness derives from *the unknowable head*. *Meaning that this top of the skull is close to the unknowable head, which is utterly incomprehensible; it is therefore incomprehensible as well. It is called nothingness, indicating that it cannot be conceived. For that reason,* all the hairs and eyebrows *over the skull are not from it, because Judgments cannot have a hold on it.* They emerge from the concealed brain. *They are therefore* all smooth*, that is, soft without Judgment. They are all the same* of equal weight, *since here everything is the one light of Mercy*. The back of the head is not visible because *it alludes to Judgments and the back, as meant in, “for they have turned their back (lit. nape) to me, and not their face” (Yirmiyahu 2:27).*
 
 
 
@@ -58744,7 +58744,7 @@ A path shines in the center at the parting of the hairs that come out of the *co
 הַאי עַתִּיקָא סָבָא דְּסָבִין, כִּתְרָא עִלָּאָה, לְעֵילָּא. דְּמִתְעַטְּרִין בֵּיהּ כָּל עִטְרִין, וְכִתְרִין, מִתְנַהֲרִין. וְכָל שְׁאַר בּוֹצִינִין מִנֵּיהּ מִתְלַהֲטִין (ומתנהרן). וְהוּא, הוּא בּוּצִינָא עִלָּאָה, טְמִירָא דְּלָא אִתְיְדַע. (וכל שאר בוצינין מניה מתלהטין ומתנהרין) (רצ"ב ע"ב)
 
 
-This Atika, *Arich Anpin*, the most primordial – *Supernal Aba and Ima that are called old stem from it –* is the supernal Keter on high, *that is, Keter of Arich Anpin*. Every crown is crowned with it,*that is, every brain. All brain lobes are called crowns, being the seven perfections of the head that shall be explained soon and the thirteen features of the beard.* Crowns – *Aba and Ima* – shine *from it*, and all the other candles, *the seven lower Sefirot that contain Judgments* are alight with it and shine. *Nevertheless*, it *itself* is a supernal concealed and unknown candle.
+This Atika, *Arich Anpin*, the most primordial – *Supernal Aba and Ima that are called old stem from it –* is the supernal Keter on high, *that is, Keter of Arich Anpin*. Every crown is crowned with it, *that is, every brain. All brain lobes are called crowns, being the seven perfections of the head that shall be explained soon and the thirteen features of the beard.* Crowns – *Aba and Ima* – shine *from it*, and all the other candles, *the seven lower Sefirot that contain Judgments* are alight with it and shine. *Nevertheless*, it *itself* is a supernal concealed and unknown candle.
 
 
 
@@ -58758,7 +58758,7 @@ This Atika, *Arich Anpin*, the most primordial – *Supernal Aba and Ima that ar
 הַאי עַתִּיקָא אִשְׁתְּכַח בִּתְלַת רֵישִׁין, וּכְלִילָן בְּחַד רֵישָׁא. וְהַהוּא (נ"א והוא) רֵישָׁא עִלָּאָה, לְעֵילָּא לְעֵילָּא. וּבְגִין דְּעַתִּיקָא קַדִּישָׁא אִתְרְשִׁים בִּתְלַת, אוּף הָכִי כָּל שְׁאַר בּוּצִינִין דְּנַהֲרִין מִנֵּיהּ, כְּלִילָן בִּתְלַת. עוֹד, עַתִּיקָא אִתְרְשִׁים בִּתְרֵין. כְּלָלָא דְּעַתִּיקָא בִּתְרֵין. הוּא כִּתְרָא עִלָּאָה דְּכָל עִלָּאִין, רֵישָׁא דְּכָל רֵישֵׁי. וְהַהוּא דַּהֲוֵי לְעֵילָּא מִן דָּא, דְּלָא אִתְיְדַע. כַּךְ כָּל שְׁאַר בּוּצִינִין, סְתִימִין בִּתְרֵין. עוֹד עַתִּיקָא קַדִּישָׁא אִתְרְשִׁים וְאַסְתִּים בְּחַד, וְהוּא חַד, וְכֹלָּא הוּא חַד. כַּךְ כָּל שְׁאַר בּוּצִינִין, מִתְקַדְּשִׁין, מִתְקַשְּׁרִין, וּמִתְהַדְּרִין בְּחַד, וְאִינּוּן חַד.
 
 
-**Atika is present in three, in two and is one**
+**Atika is present in three, in two and is one** 
 This Atika, *Arich Anpin*, is present in three heads. *They are the skull, the air, and concealed Chochmah (as said in the Great Gathering, commentary to section 23).* They are incorporated in a single head, *being altogether one head of Arich Anpin.* That uppermost head, *the unknowable head that is the head of Atika,* is the highest, *that is, above the three heads of Arich Anpin.* Atika Kadisha is imprinted with three *heads that represent the three columns – Keter is the right one, the hidden brain is the left, and the air is the central column.* In the same way, all other candles that shine from it, *namely, the Sfirot*, are imprinted with three. *There are three columns at the top, called Chochmah, Binah and Da’at; three columns in the middle, called Chesed, Gvurah and Tiferet; and three columns at the bottom, called Netzach, Hod and Yesod.* Moreover, Atika Kadisha is imprinted on two, as the whole of Atika is in two: one is the supreme Keter of everything supernal, the head of all heads. *It is the skull of Arich Anpin that includes within it the concealed Chochmah. The second is* that *head* above it, *that is, the head* that is unknowable. Similarly, all the other candles are concealed within two. *This is the central column that incorporates Chesed and Gvurah, which are not united, to reconcile between right and left, as explained regarding supernal Aba and Ima above (in the Great Gathering, section 181) that they stem from the two heads – the unknowable head and the skull of Arich Anpin.* Moreover, Atika Kadisha is engraved on and concealed within one, *that is, all the lights within it are included in the influence of the light of Chassadim alone.* It is one and everything is one. Similarly, all the other candles are hallowed and connected and revert to one, and they are one.
 
 
@@ -58834,7 +58834,7 @@ One must enjoy three meals on Shabbat; for the whole faith, the entirety of fait
 אָמַר רִבִּי שִׁמְעוֹן, אַסְהַדְנָא עָלַי לְכָל אִלֵּין דְּהָכָא, דְּהָא מִן יוֹמָאי לָא בָּטִילְנָא אִלֵּין ג' סְעוּדָתֵי, וּבְגִינֵיהוֹן לָא אִצְטְרִיכְנָא לְתַעֲנִיתָא בְּשַׁבְּתָא. וַאֲפִילּוּ בְּיוֹמֵי אַחֲרִינֵי לָא אִצְטְרִיכְנָא, כָּל שֶׁכֵּן בְּשַׁבְּתָא. דְּמַאן דְּזָכֵי בְּהוּ, זָכֵי לִמְהֵימְנוּתָא שְׁלֵימָתָא. חַד, סְעוּדָתָא דְּמַטְרוֹנִיתָא. וְחַד, סְעוּדָתָא דְּמַלְכָּא קַדִּישָׁא. וְחַד, סְעוּדָתָא דְּעַתִּיקָא קַדִּישָׁא, סְתִימָא דְּכָל סְתִימִין. וּבְהַהוּא עָלְמָא יִזְכֵּי בְּהוּ לְאִלֵּין. הַאי רָצוֹן כַּד אִתְגַלְיָיא, כָּל דִּינִין אִתְכַּפְיָין מִשּׁוּלְשְׁלֵיהוֹן.
 
 
-Rabbi Shimon said, I am my own witness before all that are present here that I have never eschewed these three meals. For their sake I never had to fast on Shabbat. Even on other weekdays, I did not have to*fast*, not to mention on Shabbat. Whoever attains them is worthy of the whole faith. *They are*, one the Queen’s meal, *that is, on Shabbat eve, as Malchut reigns at night*; one is the meal of the holy King, *Zeir Anpin, that is the Mincha meal when Zeir Anpin ascends to Atika Kadisha*; and one is the meal of the most concealed Atika Kadisha, *at the morning meal, when Atika Kadisha shines through the highest Aba and Ima, and Zeir Anpin receives the illumination of Atika Kadisha from the highest Aba and Ima. But during Mincha on Shabbat, Zeir Anpin himself ascends to Atika Kadisha and receives its illumination. Hence the meal is named after Zeir Anpin, while breakfast after Atika Kadisha*. In that world, one will attain these *levels*. When this will *that is in the forehead* appears, all judgments in their chains are subdued.**
+Rabbi Shimon said, I am my own witness before all that are present here that I have never eschewed these three meals. For their sake I never had to fast on Shabbat. Even on other weekdays, I did not have to *fast*, not to mention on Shabbat. Whoever attains them is worthy of the whole faith. *They are*, one the Queen’s meal, *that is, on Shabbat eve, as Malchut reigns at night*; one is the meal of the holy King, *Zeir Anpin, that is the Mincha meal when Zeir Anpin ascends to Atika Kadisha*; and one is the meal of the most concealed Atika Kadisha, *at the morning meal, when Atika Kadisha shines through the highest Aba and Ima, and Zeir Anpin receives the illumination of Atika Kadisha from the highest Aba and Ima. But during Mincha on Shabbat, Zeir Anpin himself ascends to Atika Kadisha and receives its illumination. Hence the meal is named after Zeir Anpin, while breakfast after Atika Kadisha*. In that world, one will attain these *levels*. When this will *that is in the forehead* appears, all judgments in their chains are subdued.
 
 
 
@@ -58893,7 +58893,7 @@ The eyes in the head of Atika Kadisha, *Arich Anpin* – both *eyes* are conside
 הַהוּא מוֹחָא אִתְגְּלִיף וְנָהִר בִּתְלַת חִוָּורִין דְּעֵילָא (נ"א דעינא), בְּחִוָּורָא חֲדָא מִסְתַּחְיָין עַיְנִין דִּזְעֵיר אַנְפִּין, דִּכְתִּיב, (שיר השירים ה) רוֹחֲצוֹת בֶּחָלָב. דְּהוּא (נ"א בההוא) חִוָּורָא קַדְמָאָה. וּשְׁאַר חִוָּורִין אִסְתַּחְיָין וְנַהֲרִין לִשְׁאַר בּוֹצִינִין.
 
 
-That brain, *that is, concealed Chochmah of Arich Anpin,* is engraved *at a time of immaturity*, and shines *during maturity* with the three white hues of the eye *(as said in the Greater Gathering of Naso, section 42; study there). They are the three types of Chesed in their three columns*. With one type of white, they wash the eyes of Zeir Anpin, as written, “washed with milk” (Shir Hashirim 5:12), *which is Chesed that is called milk*, the first white*of the three types of white in the eyes of Arich Anpin, that is, their right column*. The other types of white wash and shine with the other luminaries, *that is, the other levels*.
+That brain, *that is, concealed Chochmah of Arich Anpin,* is engraved *at a time of immaturity*, and shines *during maturity* with the three white hues of the eye *(as said in the Greater Gathering of Naso, section 42; study there). They are the three types of Chesed in their three columns*. With one type of white, they wash the eyes of Zeir Anpin, as written, “washed with milk” (Shir Hashirim 5:12), *which is Chesed that is called milk*, the first white *of the three types of white in the eyes of Arich Anpin, that is, their right column*. The other types of white wash and shine with the other luminaries, *that is, the other levels*.
 
 
 
@@ -58935,7 +58935,7 @@ We learned in the Book of Mysteries that there is an upper Yud and a lower Yud, 
 וּבְגִין כַּךְ, שְׁמָא קַדִּישָׁא סָתִים וְגַלְיָיא. הַהוּא דְּסָתִים לָקֳבְלֵיהּ דְּעַתִּיקָא קַדִּישָׁא, סְתִימָא דְּכֹלָּא. וְהַהוּא (אתגלייא בגיניה דתלייא) (ס"א דאתגלי בגיניה דההוא דאתגלייא) (דתלייא) בִּזְעֵיר אַפִּין. וּבְגִין כַּךְ, כָּל בִּרְכָאן בַּעְיָין סָתִים וְגַלְיָיא. אִלֵּין אַתְוָון סְתִימָן דְּתַלְיָין (בעתיקא קדישא. תליין, אמאי תליין (תליא) י' לקיימא י' דלתתא (ס"א ודאי בגולגלתא במצחא בעיינין תליא י' (ס"א אמאי) אמא תליא לקיימא לי' דלתתא))
 
 
-The Holy Name, therefore, is hidden and revealed. It is hidden, corresponding to the most hidden Atika Kadisha. It emerges in Zeir Anpin. All blessings therefore must be both hidden and revealed. *Meaning, they must be recited using the second pronoun, as in “Blessed are you,” then using the third (hidden) person, “who has hallowed and commanded us.” It is hidden, corresponding to* these hidden letters that derive from Atika Kadisha; *and it is visible,* corresponding*to the letters in Zeir Anpin.*
+The Holy Name, therefore, is hidden and revealed. It is hidden, corresponding to the most hidden Atika Kadisha. It emerges in Zeir Anpin. All blessings therefore must be both hidden and revealed. *Meaning, they must be recited using the second pronoun, as in “Blessed are you,” then using the third (hidden) person, “who has hallowed and commanded us.” It is hidden, corresponding to* these hidden letters that derive from Atika Kadisha; *and it is visible,* corresponding *to the letters in Zeir Anpin.*
 
 
 
@@ -58964,7 +58964,7 @@ The breath (or spirit) of life blows on Zeir Anpin through the nose *of Arich An
 וּבְסִפְרָא דְּאַגַּדְתָּא, דְּבֵי רַב יֵיבָא סָבָא, אוֹקִים, ה' בְּפוּמָא, וְהָכָא לָא מִתְקַיְּימָא הָכִי, וְלָא אִצְטָרְפָא (ס"א אצטריכנא), אַף עַל גַּב דִּבְחַד סַלְּקָא, אֶלָּא בְּהֵ' דִּינָא תַּלְיָא, וְדִינָא בְּחוֹטָמָא תַּלְיָא, דִּכְתִּיב עָלָה עָשָׁן בְּאַפּוֹ. וְאִי תֵּימָא, הָא כְּתִיב וְאֵשׁ מִפִּיו תֹּאכֵל. עִקָּרָא דְּרוּגְזָא בְּחוֹטָמָא תַּלְיָא.
 
 
-According to the Book of Aggadah from the academy of Rav Yeva Saba, Hei, *which is Malchut,* is established *by receiving* from the mouth*of Arich Anpin*. But here, *with regards to this discussion*, this is not so relevant, and *Malchut* is not connected *to the mouth of Arich Anpin but to the left nostril in the nose*. Even though it amounts to the same thing, judgment derives from Hei, *since it is the aspect of lower Chochmah that shines with judgments (as in the Greater Gathering, section 219)*; judgment also derives from the nose, *that is, from Chochmah that is bestowed by the nose*, as written, “there went up a smoke out of his nostrils”. You may argue that “fire out of his mouth devoured” (II Shmuel 22:9), *meaning that there are judgments in the mouth as well. He answers,* anger derives mostly from the nose, *since Chochmah flows from there.*
+According to the Book of Aggadah from the academy of Rav Yeva Saba, Hei, *which is Malchut,* is established *by receiving* from the mouth *of Arich Anpin*. But here, *with regards to this discussion*, this is not so relevant, and *Malchut* is not connected *to the mouth of Arich Anpin but to the left nostril in the nose*. Even though it amounts to the same thing, judgment derives from Hei, *since it is the aspect of lower Chochmah that shines with judgments (as in the Greater Gathering, section 219)*; judgment also derives from the nose, *that is, from Chochmah that is bestowed by the nose*, as written, “there went up a smoke out of his nostrils”. You may argue that “fire out of his mouth devoured” (II Shmuel 22:9), *meaning that there are judgments in the mouth as well. He answers,* anger derives mostly from the nose, *since Chochmah flows from there.*
 
 
 
@@ -58979,7 +58979,7 @@ According to the Book of Aggadah from the academy of Rav Yeva Saba, Hei, *which 
 
 
 **Two kinds of Chochmah, concealed and revealed**
-All the implements of Atika Kadisha were installed in the silent and concealed brain, *that is, concealed Chochmah*; whereas all the implements of Zeir Anpin were installed in the lower Chochmah, *that is, in Binah that reverted to Chochmah upon returning to the head of Arich Anpin, though not in actual Chochmah*, as said, “in wisdom have you made them all” (Tehillim 104:24). And Hei,*Malchut*, surely includes all, *since Malchut is where Chochmah is revealed*. What is the difference between Hei, *lower Malchut*, and Hei here*in the left nostril of the nose of Atika*? Judgments awaken from the Hei here *in lower Malchut*; but the Hei here *in the nose* is mercy within mercy *like the left eye of Arich Anpin, which is white within white (as said in the Greater Gathering, section 42; study there). Similarly, even though the hair of Arich Anpin originates in concealed Chochmah, it is white because concealed Chochmah is establish as one within the other (as said in section 37).*
+All the implements of Atika Kadisha were installed in the silent and concealed brain, *that is, concealed Chochmah*; whereas all the implements of Zeir Anpin were installed in the lower Chochmah, *that is, in Binah that reverted to Chochmah upon returning to the head of Arich Anpin, though not in actual Chochmah*, as said, “in wisdom have you made them all” (Tehillim 104:24). And Hei, *Malchut*, surely includes all, *since Malchut is where Chochmah is revealed*. What is the difference between Hei, *lower Malchut*, and Hei here *in the left nostril of the nose of Atika*? Judgments awaken from the Hei here *in lower Malchut*; but the Hei here *in the nose* is mercy within mercy *like the left eye of Arich Anpin, which is white within white (as said in the Greater Gathering, section 42; study there). Similarly, even though the hair of Arich Anpin originates in concealed Chochmah, it is white because concealed Chochmah is establish as one within the other (as said in section 37).*
 
 
 
@@ -59179,7 +59179,7 @@ This Chochmah *of the thirty-two paths* is called Eden. This Eden flows from the
 בְּאַגַּדְתָּא דְּבֵי רַב יֵיבָא סָבָא, כְּלָלָא דְּכֹלָּא, זְעֵיר אַנְפִּין אִקְרֵי אַתָּה. עַתִּיקָא קַדִּישָׁא דְּאִתְכַּסְיָיא, אִקְרֵי הוּא. וְשַׁפִּיר. וְהַשְׁתָּא קָרֵינָן בַּאֲתָר דָּא דְּשֵׁירוּתָא אִשְׁתְּכַח, אַתָּה. אַף עַל גַּב דְּאִתְכַּסְיָיא, מִנֵּיהּ הֲוֵי שֵׁירוּתָא, וְאִקְרֵי אָב. וְהוּא אָב לַאֲבָהָן. וְהַאי אָב נָפִיק מֵעַתִּיקָא קַדִּישָׁא, דִּכְתִּיב (איוב כ״ח:י״ב) וְהַחָכְמָה מֵאַיִן תִּמָּצֵא. וּבְגִין כָּךְ לָא אִשְׁתְּמוֹדַע.
 
 
-In the Aggadah of Rav Yeva Saba *he says*, the rule is that Zeir Anpin is called ‘you’, *because it is revealed*, and Atika Kadisha that is hidden is called ‘he.’ Now we address that place where beginning lies, *which is the brain of thirty-two paths* by the name ‘you.’ Even though it is hidden, *still* the beginning *of manifestation* lies with** it, *which is why it is called ‘you’ as well.* It is also called father, and is the father of fathers, *which are Chesed, Gvurah and Tiferet of Zeir Anpin.* This father emerges from Atika Kadisha, as written, “But where (ayin) shall wisdom be found?” (Iyov 28:12)², *that is, from Atika Kadisha that is called nothingness (ayin)*. Therefore, Chochmah is unknown.
+In the Aggadah of Rav Yeva Saba *he says*, the rule is that Zeir Anpin is called ‘you’, *because it is revealed*, and Atika Kadisha that is hidden is called ‘he.’ Now we address that place where beginning lies, *which is the brain of thirty-two paths* by the name ‘you.’ Even though it is hidden, *still* the beginning *of manifestation* lies with it, *which is why it is called ‘you’ as well.* It is also called father, and is the father of fathers, *which are Chesed, Gvurah and Tiferet of Zeir Anpin.* This father emerges from Atika Kadisha, as written, “But where (ayin) shall wisdom be found?” (Iyov 28:12)², *that is, from Atika Kadisha that is called nothingness (ayin)*. Therefore, Chochmah is unknown.
 
 footnotes:
 ² 2 Can be also read “Chochmah is found from nothingness” (translator)
@@ -59327,7 +59327,7 @@ In the Aggadah of Rav Yeva Saba we have learnt why Vav-Dalet are included in Yud
 וּבְגִין כַּךְ, אִקְרֵי אָב לְכֹלָּא. אָב לַאֲבָהָן. שֵׁירוּתָא דְּכֹלָּא, (אקרי) בֵּיתָא דְּכֹלָּא, דִּכְתִּיב, (משלי כ״ד:ג׳) בְּחָכְמָה יִבָּנֶה בָּיִת. (מהאי י' שירותא וסיומא דכלא) וּכְתִיב, (תהילים ק״ד:כ״ד) כֻּלָּם בְּחָכְמָה עָשִׂיתָ. בְּאַתְרֵיהּ, לָא אִתְגַּלְיָיא, וְלָא אִתְיְדַע. מִדְּאִתְחַבָּר בְּאִימָּא אִתְרְמִיז בְּאִימָּא וּבְגִין כָּךְ אִימָּא כְּלָלָא דְּכֹלָּא, בָּהּ אִתְיְדַע וּבָהּ אִתְרְמִיז, שִׁירוּתָא וְסִיּוּמָא דְּכֹלָּא. (חכמה אקרי) דְּבָהּ סָתִים כֹּלָּא.
 
 
-And since*everything is included in Yud, which is Chochmah;* Chochmah is called a father to all, father to fathers, *who are Chesed, Gvurah and Tiferet of Zeir Anpin*. It is the beginning of all, a home for all, as written, “Through wisdom a house is built” (Mishlei 24:3) and “in wisdom have you made them all” (Tehillim 104:24). *Chochmah* in its own place is unmanifested and unknown. Once it joined Ima, *which is Binah*, it is alluded to in Ima and thus Ima *becomes* all inclusive, since the beginning and ending of everything is known and alluded to in her*. This is the highest Chochmah and the lower Chochmah, which is Malchut*, because everything is concealed in it.
+And since *everything is included in Yud, which is Chochmah;* Chochmah is called a father to all, father to fathers, *who are Chesed, Gvurah and Tiferet of Zeir Anpin*. It is the beginning of all, a home for all, as written, “Through wisdom a house is built” (Mishlei 24:3) and “in wisdom have you made them all” (Tehillim 104:24). *Chochmah* in its own place is unmanifested and unknown. Once it joined Ima, *which is Binah*, it is alluded to in Ima and thus Ima *becomes* all inclusive, since the beginning and ending of everything is known and alluded to in her*. This is the highest Chochmah and the lower Chochmah, which is Malchut*, because everything is concealed in it.
 
 
 
@@ -59426,7 +59426,7 @@ It is written, “if you cry after knowledge (Binah), and lift up your voice for
 
 
 **Da’at is Zeir Anpin that unites Chochmah and Binah that are Aba and Ima**
-These father, mother and son are called Chochmah, Binah and Da’at; for when the son, *Zeir Anpin*, takes the signs of his father and mother – *that is, when he receives and incorporates Chochmah and Binah of Aba and Ima into himself* - he is called Da’at, *which is derived from edut (testimony)*, which is the testimony of both, *as he includes within himself the brains of Aba and of Ima; Da’at reconciles and incorporates Chochmah and Binah*. This son, *who is Da’at*, is called a firstborn *son*, as written, “Israel is my son, my firstborn” (Shemot 4:22). *Zeir Anpin, who is Da’at, is called Israel; it is said of him, “Israel is my son, my firstborn.”* And since he is called the firstborn, he receives two portions – *a portion from Aba, who is Chochmah, and a portion from Ima, who is Binah*. When he grows with his crowns, he receives three portions; *they are Chochmah, Binah and Da’at, based on the meaning of, “three coming out of one, one is present in three.”* In any case, two portions and three portions are the same; *Da’at has no more than the inclusion of Chochmah and Binah in such a way that even Chochmah, Binah and Da’at are no more than two – Chochmah and Binah.* Both are the same,*since Da’at* receives the inheritance of his father and mother *and so has but Chochmah and Binah like his father and mother, no more.*
+These father, mother and son are called Chochmah, Binah and Da’at; for when the son, *Zeir Anpin*, takes the signs of his father and mother – *that is, when he receives and incorporates Chochmah and Binah of Aba and Ima into himself* - he is called Da’at, *which is derived from edut (testimony)*, which is the testimony of both, *as he includes within himself the brains of Aba and of Ima; Da’at reconciles and incorporates Chochmah and Binah*. This son, *who is Da’at*, is called a firstborn *son*, as written, “Israel is my son, my firstborn” (Shemot 4:22). *Zeir Anpin, who is Da’at, is called Israel; it is said of him, “Israel is my son, my firstborn.”* And since he is called the firstborn, he receives two portions – *a portion from Aba, who is Chochmah, and a portion from Ima, who is Binah*. When he grows with his crowns, he receives three portions; *they are Chochmah, Binah and Da’at, based on the meaning of, “three coming out of one, one is present in three.”* In any case, two portions and three portions are the same; *Da’at has no more than the inclusion of Chochmah and Binah in such a way that even Chochmah, Binah and Da’at are no more than two – Chochmah and Binah.* Both are the same, *since Da’at* receives the inheritance of his father and mother *and so has but Chochmah and Binah like his father and mother, no more.*
 
 
 
@@ -59441,7 +59441,7 @@ These father, mother and son are called Chochmah, Binah and Da’at; for when th
 
 
 **The inheritance and two crowns in Chochmah, Binah and Da’at of Zeir Anpin**
-*He asks*, what is this inheritance*that Zeir Anpin receives from Aba and Ima? He answers*, it is the bequeathal of his father and mother, *which is their Chochmah and Binah*. They bequeathed the two crowns concealed within them to this son. *They are the two portions of Da’at that unites Aba and Ima. Zeir Anpin receives all three portions of Chochmah, Binah and Da’at from Aba and Ima, as in “one is present in three.”* A crown called Chesed was hidden within *Da’at* from his father’s side; a crown called Gvurah from his mother’s side. They are all placed as crowns on the head *of Zeir Anpin* and he holds on to them, *as they became his Chochmah, Binah and Da’at*. When these Aba and Ima shine on him *in the form of his inheritance of Chochmah and Binah and the two crowns of Da’at*, they are all called the head phylacteries. *They are their four passages. The inheritance, which is Chochmah and Binah, consists of “Sanctify to me…” (Shemot 13:1-10) and “And it shall come to pass…” (Ibid. 11-16). The two crowns of Da’at are “Hear, O Israel” (Devarim 6:4-9) and “And it shall come to pass, if you hearken…” (Ibid 11:13-21)*. The son receives everything, he inherits it all and it spreads within him *from Chochmah, Binah and Da’at in the head* throughout the body. The son, *who is Zeir Anpin*, gives to the daughter, *who is Malchut,* and she is sustained by him. In any case *we surmise* from here that the son inherits rather than the daughter. The son, not the daughter, inherits from his father and mother; and she is sustained by him as said *about the tree that alludes to Zeir Anpin*, “and on it was food for all” (Daniel 4:9).
+*He asks*, what is this inheritance *that Zeir Anpin receives from Aba and Ima? He answers*, it is the bequeathal of his father and mother, *which is their Chochmah and Binah*. They bequeathed the two crowns concealed within them to this son. *They are the two portions of Da’at that unites Aba and Ima. Zeir Anpin receives all three portions of Chochmah, Binah and Da’at from Aba and Ima, as in “one is present in three.”* A crown called Chesed was hidden within *Da’at* from his father’s side; a crown called Gvurah from his mother’s side. They are all placed as crowns on the head *of Zeir Anpin* and he holds on to them, *as they became his Chochmah, Binah and Da’at*. When these Aba and Ima shine on him *in the form of his inheritance of Chochmah and Binah and the two crowns of Da’at*, they are all called the head phylacteries. *They are their four passages. The inheritance, which is Chochmah and Binah, consists of “Sanctify to me…” (Shemot 13:1-10) and “And it shall come to pass…” (Ibid. 11-16). The two crowns of Da’at are “Hear, O Israel” (Devarim 6:4-9) and “And it shall come to pass, if you hearken…” (Ibid 11:13-21)*. The son receives everything, he inherits it all and it spreads within him *from Chochmah, Binah and Da’at in the head* throughout the body. The son, *who is Zeir Anpin*, gives to the daughter, *who is Malchut,* and she is sustained by him. In any case *we surmise* from here that the son inherits rather than the daughter. The son, not the daughter, inherits from his father and mother; and she is sustained by him as said *about the tree that alludes to Zeir Anpin*, “and on it was food for all” (Daniel 4:9).
 
 
 
@@ -59498,7 +59498,7 @@ It is written, “for Hashem is an El of knowledge” (I Shmuel 2:3). *The word*
 בְּסִפְרָא דְּאַגַּדְתָּא תָּנֵינָן, כִּי אֵל דֵּעוֹת יְיָ', אַל תִּקְרֵי דֵּעוֹת, אֶלָּא עֵדוּת. דְּהוּא סַהֲדוּתָא דְּכֹלָּא, סַהֲדוּתָא דִּתְרֵין חוּלָקִין, כְּמָה דְאַתְּ אָמֵר (תהילים ע״ח:ה׳) וַיָּקֶם עֵדוּת בְּיַעֲקֹב. וְאַף עַל גַּב דְּהַאי מִלָּה, אוֹקְמוּהָ בְּסִפְרָא דִּצְנִיעוּתָא בְּגַוְונָא אַחֲרָא. הָתָם בְּאַתְרֵיהּ שְׁלִים, הָכָא כֹּלָּא שַׁפִּיר, וְכֹלָּא הֲוֵי, כַּד אַסְתִּים מִלָּה.
 
 
-We have learned in the book of Aggadah “for Hashem is an El of knowledge (*de’ot*).” Do not pronounce it as *de’ot* but *edut* (testimony); for he is the testimony concerning everything, the testimony of the two portions. *Meaning, he includes within it Chochmah and Binah, which are two portions (as said in section 88)*. It is said, “For he established a testimony in Yaakov” (Tehillim 78:5). *Zeir Anpin that is called Yaakov signifies Da’at that incorporates Chochmah and Binah*. And even though it has been explained differently in the Book of Mysteries *that the word is called testimony (as in Emor section 57), this is not included in the Book of Mysteries in our possession. They had Kabbalah books, which they called Books of Mysteries. The interpretation* there is complete*and even* here it is all well. *The verse should be interpreted* entirely as hidden*by an allegory*.**
+We have learned in the book of Aggadah “for Hashem is an El of knowledge (*de’ot*).” Do not pronounce it as *de’ot* but *edut* (testimony); for he is the testimony concerning everything, the testimony of the two portions. *Meaning, he includes within it Chochmah and Binah, which are two portions (as said in section 88)*. It is said, “For he established a testimony in Yaakov” (Tehillim 78:5). *Zeir Anpin that is called Yaakov signifies Da’at that incorporates Chochmah and Binah*. And even though it has been explained differently in the Book of Mysteries *that the word is called testimony (as in Emor section 57), this is not included in the Book of Mysteries in our possession. They had Kabbalah books, which they called Books of Mysteries. The interpretation* there is complete *and even* here it is all well. *The verse should be interpreted* entirely as hidden *by an allegory*.
 
 
 
@@ -59540,7 +59540,7 @@ All the words in the *Greater* Gathering are beautiful, and they are all holy wo
 אָמַר רִבִּי אַבָּא, כַּד סִיֵּים מִלָּה דָּא בּוּצִינָא קַדִּישָׁא, בּוּצִינָא עִלָּאָה, אָרִים יְדוֹי, וּבָכָה וְחַיִיךְ. בָּעָא לְגַלָּאָה מִלָּה חֲדָא. אָמַר, בְּמִלָּה דָּא אִצְטָעַרְנָא כָּל יוֹמָאי, וְהַשְׁתָּא לָא יָהֲבִין לִי רְשׁוּתָא. אִתְתָּקַּף, וְיָתִיב, וְרָחִישׁ בְּשִׂפְוָותֵיהּ, וְסָגִיד תְּלַת זִמְנִין, וְלָא הֲוָה יָכִיל בַּר נָשׁ לְאִסְתַּכְּלָא בַּאֲתְרֵיהּ, כָּל שֶׁכֵּן בֵּיהּ. אָמַר, פּוּמָא פּוּמָא, דְּזָכִית לְכָל הַאי, לָא אַנְגִּיבוּ מַבּוּעָךְ. מַבּוּעָךְ נָפִיק וְלָא פָּסַק. עֲלָךְ קָרֵינָן (בראשית ב׳:י׳) וְנָהָר יוֹצֵא מֵעֵדֶן. וּכְתִיב (ישעיהו נ״ח:י״א) וּכְמוֹצָא מַיִם אֲשֶׁר לֹא יְכַזְּבוּ מֵימָיו.
 
 
-Rabbi Aba said, when the holy luminary concluded this matter, the highest luminary raised his hands, wept and laughed. He said, my whole life I was anxious for this matter*to reveal it*; but now they do not give me permission. He grew stronger and sat up, his lips murmuring; and he bowed three time. No one could look in his direction, even more so at him. He said, Mouth, mouth, who is worthy of all this; may your fount flow and never stop. We read regarding you, “And a river went out of Eden,” and, “like a spring of water, whose waters fail not” (Yeshayahu 58:11).
+Rabbi Aba said, when the holy luminary concluded this matter, the highest luminary raised his hands, wept and laughed. He said, my whole life I was anxious for this matter *to reveal it*; but now they do not give me permission. He grew stronger and sat up, his lips murmuring; and he bowed three time. No one could look in his direction, even more so at him. He said, Mouth, mouth, who is worthy of all this; may your fount flow and never stop. We read regarding you, “And a river went out of Eden,” and, “like a spring of water, whose waters fail not” (Yeshayahu 58:11).
 
 
 
@@ -59568,8 +59568,8 @@ Now I testify about myself that throughout the days I existed *in the world* I y
 כְּתִיב, (תהילים פ״ט:ט״ו) צֶדֶק וּמִשְׁפָּט מְכוֹן כִּסְאֶךָ חֶסֶד וְאֱמֶת יְקַדְּמוּ פָּנֶיךָ. מַאן חַכִּימָא, יִסְתָּכַּל בְּהַאי, לְמֵחֱמֵי אוֹרְחוֹי (ס"א דינוי) דְּקַדִּישָׁא עִלָּאָה, דִּינִין דִּקְשׁוֹט, דִּינִין דְּמִתְעַטְּרִין בְּכִתְרִי עִלָּאִין. דְּהָא חֲמֵינָא דְּכֻלְּהוּ בּוּצִינִין נַהֲרִין מִבּוּצִינָא עִלָּאָה, טְמִירָא דְּכָל טְמִירִין, כֻּלְּהוּ דַּרְגִּין לְאִתְנַהֲרָא. (נ"א וכלהו אינון דרגין לאתנהרא) וּבְהַהוּא נְהוֹרָא דִּבְכָל דַּרְגָּא וְדַרְגָּא, אִתְגַלְיָיא מַה דְּאִתְגַּלְיָיא, וְכֻלְּהוּ נְהוֹרִין אֲחִידָן, נְהוֹרָא דָּא בִּנְהוֹרָא דָּא, וּנְהוֹרָא דָּא, בִּנְהוֹרָא דָּא, וְנַהֲרִין דָּא בְּדָא, וְלָא מִתְפָּרְשָׁן דָּא מִן דָּא.
 
 
-**The union of the male and female that are called righteousness and justice**
-It is written, “Righteousness and justice are the foundation of your throne; love and truth shall go before you” (Tehillim 89:15). The wise shall observe that to behold the supreme Holy One’s ways that are true judgements, judgments that are crowned with the highest Sfirot. I see that all luminaries are alight from the most hidden highest luminary, *Atika*. All*grades* are grades with which to shine, *as each has a unique illumination.* Something is seen in the light within each grade, *meaning that each has a unique manifestation*. All the lights are attached to each other and shine on each other, inseparable from each other.
+**The union of the male and female that are called righteousness and justice** 
+It is written, “Righteousness and justice are the foundation of your throne; love and truth shall go before you” (Tehillim 89:15). The wise shall observe that to behold the supreme Holy One’s ways that are true judgements, judgments that are crowned with the highest Sfirot. I see that all luminaries are alight from the most hidden highest luminary, *Atika*. All *grades* are grades with which to shine, *as each has a unique illumination.* Something is seen in the light within each grade, *meaning that each has a unique manifestation*. All the lights are attached to each other and shine on each other, inseparable from each other.
 
 
 
@@ -59794,7 +59794,7 @@ In the book of Aggadah of Rav Hamnuna Saba we have learned that “Hadar reigned
 עַד לָא אִבְרֵי עָלְמָא, לָא הֲווֹ מַשְׁגִּיחִין אַנְפִּין בְּאַנְפִּין, וּבְגִין כַּךְ, עָלְמִין קַדְמָאֵי אִתְחֲרָבוּ, וְעָלְמִין קַדְמָאֵי בְּלָא תִּקּוּנָא אִתְעָבִידוּ. וְהַהוּא דְּלָא הֲוָה בְּתִקּוּנָא, אִקְרֵי זִיקִין נִצוֹצִין, כְּהַאי אוּמָנָא, מַרְצֵפָא (ס"א מרזפתא), כַּד אַכְתִּשׁ בְּמָנָא (בראשית קנ"ו ע"א) דְּפַרְזְלָא, אַפִּיק זִיקִין לְכָל עִיבָר, וְאִינּוּן זִיקִין דְּנָפְקִין, נָפְקִין לְהִיטִין וּנְהִירִין, וְדַעֲכִין לְאַלְתָּר. וְאִלֵּין אִקְרוּן עָלְמִין קַדְמָאֵי. וּבְגִין כַּךְ אִתְחֲרָבוּ וְלָא אִתְקְיָימוּ. עַד דְּאִתְתָּקַן עַתִּיקָא קַדִּישָׁא, וְנָפִיק אוּמָנָא (ד"א מאנא) לְאוּמָנוּתֵיהּ.
 
 
-Before the world was created, they were not beholding each other face to face *(as explained above in the Book of Mysteries in Terumah, section 3; study there well)*. Hence the earlier worlds, *that is, the seven kings of dots*, were destroyed, *shattered and* *died*. The earlier worlds were imperfectly formed, and that *king* that was not balanced was called sparks and flashes, *meaning that his reign and rule resembled the light of a spark that is soon extinguished and is gone.* It is like a craftsman who strikes an iron tool with a hammer. It emits sparks in every direction. The sparks come out blazing and shining but are soon extinguished. These are called the earlier worlds, and for that reason they were destroyed and did not endure until Atika Kadisha had been perfected and the craftsman went about his craft *as explained in the Book of Mysteries section 4; study there).*
+Before the world was created, they were not beholding each other face to face *(as explained above in the Book of Mysteries in Terumah, section 3; study there well)*. Hence the earlier worlds, *that is, the seven kings of dots*, were destroyed, *shattered and died*. The earlier worlds were imperfectly formed, and that *king* that was not balanced was called sparks and flashes, *meaning that his reign and rule resembled the light of a spark that is soon extinguished and is gone.* It is like a craftsman who strikes an iron tool with a hammer. It emits sparks in every direction. The sparks come out blazing and shining but are soon extinguished. These are called the earlier worlds, and for that reason they were destroyed and did not endure until Atika Kadisha had been perfected and the craftsman went about his craft *as explained in the Book of Mysteries section 4; study there).*
 
 
 
@@ -59823,7 +59823,7 @@ We have learned in our Mishnah that the luminary emitted sparks and flashes of l
 כַּד אִתְחַבָּר אַבָּ"א וְאִימָּ"א, וְהַהוּא אָב הוּא, מֵרוּחָא דְּגָנִיז בְּעַתִּיק יוֹמִין, בֵּיהּ אִתְגְּנִיז הַאי אֲוֵירָא, וְאַכְלִיל לְנִיצוֹצָא, דְּנָפִק מִבּוּצִינָא דְּקַרְדִּינוּתָא דְּגָנִיז בְּמֵעוֹי דְּאִימָּא. וְכַד אִתְחַבָּרוּ תַּרְוַויְיהוּ, וְאִתְכְּלִילוּ דָּא בְּדָא. נָפִיק גּוּלְגַלְתָּא חַד תַּקִּיפָא, וְאִתְפָשַּׁט בְּסִטְרוֹי, דָּא בְּסִטְרָא דָּא, וְדָא בְּסִטְרָא דָּא. כְּמָה דְּעַתִּיקָא קַדִּישָׁא תְּלַת רֵישִׁין אִשְׁתְּכָחוּ בְּחַד, כַּךְ כֹּלָּא אִזְדְּמַן בִּתְלַת רֵישִׁין, כְּמָה (רפ"ח ע"ב) דַּאֲמֵינָא.
 
 
-*He goes on to explain Zeir Anpin’s departure from Aba and Ima, saying:* when Aba unites with Ima, *that is, Male with Female;* that *pure* air, *which is Chassadim*, was hidden in that Aba that is from the hidden spirit within the Ancient of Days. It then incorporated the spark that was emitted from the harsh luminary hidden within Ima’s belly, *referring to the judgments of Chochmah of the left within Ima*. When the two united and were comprised within each other, *Chochmah of Ima was included in Chassadim of Aba and vice versa*,** a powerful skull emerged, *referring to the head of Zeir Anpin*, and it spreads to its sides, each to its own side. This resembles Atika Kadisha, wherein three heads were present as one; *they are the unknowable head, Keter and concealed Chochmah.* Thus, everything was joined in the three heads, as I said *(in section 42)*.**
+*He goes on to explain Zeir Anpin’s departure from Aba and Ima, saying:* when Aba unites with Ima, *that is, Male with Female;* that *pure* air, *which is Chassadim*, was hidden in that Aba that is from the hidden spirit within the Ancient of Days. It then incorporated the spark that was emitted from the harsh luminary hidden within Ima’s belly, *referring to the judgments of Chochmah of the left within Ima*. When the two united and were comprised within each other, *Chochmah of Ima was included in Chassadim of Aba and vice versa*, a powerful skull emerged, *referring to the head of Zeir Anpin*, and it spreads to its sides, each to its own side. This resembles Atika Kadisha, wherein three heads were present as one; *they are the unknowable head, Keter and concealed Chochmah.* Thus, everything was joined in the three heads, as I said *(in section 42)*.
 
 
 
@@ -59838,7 +59838,7 @@ We have learned in our Mishnah that the luminary emitted sparks and flashes of l
 
 
 **The skull of Zeir Anpin**
-Dew flows from the white head, *which is the skull of Arich* Anpin, through the skull of Zeir Anpin. The dew appears in two colors. *Even though it is Chassadim that are considered* white*in color, it still has a* reddish*hue, which alludes to the inclusion of Chochmah, like the color of bdellium.* The field of sacred apple trees, *which is Malchut*, is sustained by *Zeir Anpin*; manna is ground from the skull’s dew for the righteous in the world to come, and the dead will be resurrected with it. An occasion for the dew to settle occurred only during the time when the children of Israel traversed the desert and the most ancient sustained them from that place *of dew above the skull*. This has not occurred since. This is the meaning of, “Behold, I will rain bread from heaven for you” (Shemot 16:4), as said, “therefore Elohim give you of the dew of heaven…” (Bereshit 27:28); *for the dew of the skull of Arich Anpin flows over the skull of Zeir Anpin called heaven*. That was then when*they were sustained by the dew of heaven*. At another time, we learned, “The providential support of man is as difficult…” (Tractate Pesachim 118b) before the Holy One, blessed be He; since sustenance depends on luck (Mazala) *at this time*. It comes from fate, *which contains judgments, rather than from the dew of the skull of Arich Anpin, which is wholly in a state of mercy*. This is why children, longevity and sustenance depend on luck rather than merit, as we explained. Everything derives from Mazala, as we explained *that it is the beard of Arich Anpin that is called Mazala (see section 36).*
+Dew flows from the white head, *which is the skull of Arich* Anpin, through the skull of Zeir Anpin. The dew appears in two colors. *Even though it is Chassadim that are considered* white *in color, it still has a* reddish *hue, which alludes to the inclusion of Chochmah, like the color of bdellium.* The field of sacred apple trees, *which is Malchut*, is sustained by *Zeir Anpin*; manna is ground from the skull’s dew for the righteous in the world to come, and the dead will be resurrected with it. An occasion for the dew to settle occurred only during the time when the children of Israel traversed the desert and the most ancient sustained them from that place *of dew above the skull*. This has not occurred since. This is the meaning of, “Behold, I will rain bread from heaven for you” (Shemot 16:4), as said, “therefore Elohim give you of the dew of heaven…” (Bereshit 27:28); *for the dew of the skull of Arich Anpin flows over the skull of Zeir Anpin called heaven*. That was then when *they were sustained by the dew of heaven*. At another time, we learned, “The providential support of man is as difficult…” (Tractate Pesachim 118b) before the Holy One, blessed be He; since sustenance depends on luck (Mazala) *at this time*. It comes from fate, *which contains judgments, rather than from the dew of the skull of Arich Anpin, which is wholly in a state of mercy*. This is why children, longevity and sustenance depend on luck rather than merit, as we explained. Everything derives from Mazala, as we explained *that it is the beard of Arich Anpin that is called Mazala (see section 36).*
 
 
 
@@ -59867,7 +59867,7 @@ Nine thousand myriad realms move and support this skull. The pure air *of Aba (a
 
 
 **Chochmah, Binah and Da’at of Zeir Anpin**
-Three lights shine within the cranial cavity – *Chochmah, Binah and Da’at*. You may argue, *you speak of* three, yet there are four as I said that they are the bequest of his father and mother *(Chochmah and Binah, which pertain to the aspect of Aba and Ima that he inherited)*,** and the two*parts of Da’at* hidden in them. They all become crowns on the head *of Zeir Anpin*; they are the head Tefillin. *He answers, they are four lights at first*, merging afterwards at his sides. *The two parts of Da’at merge into one to reconcile Chochmah and Binah and unite them with each other. They thus turn into three lights* and shine and penetrate the three cavities in the skull, each to emerge from its own side, *one to the right, one to the left and one in the center*, and they spread throughout the body.
+Three lights shine within the cranial cavity – *Chochmah, Binah and Da’at*. You may argue, *you speak of* three, yet there are four as I said that they are the bequest of his father and mother *(Chochmah and Binah, which pertain to the aspect of Aba and Ima that he inherited)*, and the two *parts of Da’at* hidden in them. They all become crowns on the head *of Zeir Anpin*; they are the head Tefillin. *He answers, they are four lights at first*, merging afterwards at his sides. *The two parts of Da’at merge into one to reconcile Chochmah and Binah and unite them with each other. They thus turn into three lights* and shine and penetrate the three cavities in the skull, each to emerge from its own side, *one to the right, one to the left and one in the center*, and they spread throughout the body.
 
 
 
@@ -59881,7 +59881,7 @@ Three lights shine within the cranial cavity – *Chochmah, Binah and Da’at*. 
 וְאִלֵּין מִתְחַבְּרִין בִּתְרֵי מוֹחֵי. וּמוֹחָא תְּלִיתָאָה כָּלִיל לוֹן, וְאָחִיד (ואינון תפלין דרישא. ואלין מתחברין בתרי מוחי. ומוחא תליתאה כליל לון, ונהרין ועאלין בתלת חללי דגולגלתא. לבתר נפקין כל חד בסטרוי, ומתפשטין בכל גופא. והאי מוחא תליתאה אחיד) בְּהַאי סִטְרָא וּבְהַאי סִטְרָא, וּמִתְפָּשַּׁט בְּכָל גּוּפָא, וְאִתְעָבִיד מִנֵּיהּ תְּרֵי גְּוָונֵי כְּלִילָן כַּחֲדָא. וּמֵהַאי נָהִיר אַנְפּוֹי, וְאַסְהִיד בְּאַבָּא וְאִימָּא גְּוָונֵי דְּאַנְפּוֹי. וְהוּא אִקְרֵי דַּעַת, בְּדַעַת (ס"א בדא) כְּתִיב, (שמואל א ב׳:ג׳) כִּי אֵל דֵּעוֹת ה' וְגוֹ', בְּגִין דְּאִיהוּ בִּתְרֵי גְּוָונֵי לוֹ נִתְכְּנוּ עֲלִילוֹת. אֲבָל לְעַתִּיקָא קַדִּישָׁא סְתִימָאָה, לָא נִתְכְּנוּ. מַאי טַעְמָא נִתְכְּנוּ לְהַאי. בְּגִין דְּיָרִית תְּרֵין חוּלְקֵי, וּכְתִיב (שמואל ב כ״ב:כ״ו) עִם חָסִיד תִּתְחַסָּד וְגוֹ'.
 
 
-These *four lights* join the two brain lobes, *which are Chochmah and Binah* and the third brain that comprise *the two lobes*, attached to both sides, *that is, to the right, which is Chochmah and the left, which is Binah.* It spreads throughout the body and becomes two colors that are blended into one. *They are the right that contains Chassadim and the left that comprises Chochmah*. That lights up his face, the colors of which attest to Aba and Ima, *that is, they shine with the color of Aba, which is Chassadim, and the color of Ima, which is Chochmah*. It is called Da’at, of which it says, “for Hashem is an El of knowledge (*de’ot*)” (I Shmuel 2:3), *de’ot being the plural of Da’at*. The reason is that it has the two colors *of Chassadim and Chochmah; and therefore,* “and by him (*lo*) actions are weighed” (Ibid.) *to illuminate with both Chochmah and Chassadim*. But they were not (*lo*) weighed for the hidden Atika Kadisha. The reason they were weighed** for the former, *Zeir Anpin*, is that he inherits the two portions*of Chochmah and Chassadim from Aba and Ima*. It is therefore written, “With the merciful (*chasid*) you will show yourself merciful” (II Shmuel 22:26), *by shining Chassadim on him*, “and with the upright man (*gibor*) you will show yourself upright” (Ibid.), *by shining Gvurot on him,* *namely, the illumination of Chochmah in the left, which is wholeness. Upright means whole, as shall be explained in section 100*.
+These *four lights* join the two brain lobes, *which are Chochmah and Binah* and the third brain that comprise *the two lobes*, attached to both sides, *that is, to the right, which is Chochmah and the left, which is Binah.* It spreads throughout the body and becomes two colors that are blended into one. *They are the right that contains Chassadim and the left that comprises Chochmah*. That lights up his face, the colors of which attest to Aba and Ima, *that is, they shine with the color of Aba, which is Chassadim, and the color of Ima, which is Chochmah*. It is called Da’at, of which it says, “for Hashem is an El of knowledge (*de’ot*)” (I Shmuel 2:3), *de’ot being the plural of Da’at*. The reason is that it has the two colors *of Chassadim and Chochmah; and therefore,* “and by him (*lo*) actions are weighed” (Ibid.) *to illuminate with both Chochmah and Chassadim*. But they were not (*lo*) weighed for the hidden Atika Kadisha. The reason they were weighed for the former, *Zeir Anpin*, is that he inherits the two portions *of Chochmah and Chassadim from Aba and Ima*. It is therefore written, “With the merciful (*chasid*) you will show yourself merciful” (II Shmuel 22:26), *by shining Chassadim on him*, “and with the upright man (*gibor*) you will show yourself upright” (Ibid.), *by shining Gvurot on him, namely, the illumination of Chochmah in the left, which is wholeness. Upright means whole, as shall be explained in section 100*.
 
 
 
@@ -59952,7 +59952,7 @@ Myriads and thousands of locks of hair hang down from the skull, *which is Keter
 וְכֻלְּהוּ מוֹחֵי אֲחִידָן בְּגוּלְגּוּלְתָא, בְּמוֹחָא עִלָּאָה. וְכֻלְּהוּ מְשִׁיכָן (דאתמשכן) אִתְמַשְּׁכָן מִתְּלַת חֲלָלֵי דְּמוֹחָא, (אחידן במוחי) מִתְעָרְבָן דָּא בְּדָא, בְּדַכְיָא בִּמְסָאֲבָא. בְּכָל אִינּוּן טַעֲמִין וְרָזִין, סְתִימִין וּמִתְגַּלְיָין. וּבְגִין כָּךְ כֻּלְּהוּ מוֹחֵי רְמִיזֵי (כך נמצא בס"י) בְּאָנֹכִי יְיָ' אֱלֹהֶיךָ וְכוּ', כְּמָה דִּנְהוֹרִין בְּעִטְרָא דְּרֵישָׁא, וְעָאלִין בַּחֲלָלֵי דְּגוּלְגַּלְתָּא.
 
 
-All the brains *inside the cavities in the head – Chochmah, Binah and Da’at of Israel Saba and Tevunah* are connected to the skull. *They are Chochmah, Binah and Da’at of Aba and Ima, which is* the highest brain. All *the hairs* come down from the three cranial cavities that are connected to the *highest* brains. They are tangled in both purity and defilement, *(that is, they are the reasoning regarding Levitical cleanliness and the reasonings and warnings regarding defilement)*, in all the reasons and secrets, both concealed and apparent. All the brains are therefore alluded to in “I am Hashem your Elohim…” (Shemot 20:2).*This refers to the 248 positive commandments and 365 negative commandments included in the verse. They are sequenced* according to their illumination in the halo of the head, *that is, on the four brains of the skull. Their illumination* penetrates the *three* cranial cavities *inside the head*.
+All the brains *inside the cavities in the head – Chochmah, Binah and Da’at of Israel Saba and Tevunah* are connected to the skull. *They are Chochmah, Binah and Da’at of Aba and Ima, which is* the highest brain. All *the hairs* come down from the three cranial cavities that are connected to the *highest* brains. They are tangled in both purity and defilement, *(that is, they are the reasoning regarding Levitical cleanliness and the reasonings and warnings regarding defilement)*, in all the reasons and secrets, both concealed and apparent. All the brains are therefore alluded to in “I am Hashem your Elohim…” (Shemot 20:2). *This refers to the 248 positive commandments and 365 negative commandments included in the verse. They are sequenced* according to their illumination in the halo of the head, *that is, on the four brains of the skull. Their illumination* penetrates the *three* cranial cavities *inside the head*.
 
 
 
@@ -60010,7 +60010,7 @@ A path in the parting of the hair *of Zeir Anpin* is attached to the path *of th
 מִמּוֹחָא תִּנְיָינָא, בְּאִינּוּן קוֹצִין תַּקִּיפִין, אִתְמַשְּׁכָן וְתַלְיָין מָארֵיהוֹן דִּיבָבָא וִילָלָא דִּכְתִיב בְּהוּ דֶּרֶךְ רְשָׁעִים כָּאֲפֵלָה לֹא יָדְעוּ בַּמֶּה יִכָּשֵׁלוּ. מַאי קָא מַיְירֵי. אֶלָּא לֹא יָדְעוּ, כְּלוֹמַר לָא יַדְעִין, וְלָא בָּעָאן לְמִנְדַּע, בַּמֶּה יִכָּשֵׁלוּ. אַל תִּקְרֵי בַּמֶּה, אֶלָּא בְּאִימָּא יִכָּשֵׁלוּ. בְּאִינּוּן דְּמִתְאַחֲדִין בִּסְטַר דְּאִימָּא. מַאי סִטְרָא דְּאִימָּא. גְּבוּרָה תַּקִּיפָא מִינֵּהּ מִתְאַחֲדָן מָארֵיהוֹן דִּיבָבָא וִילָלָא.
 
 
-Lamenters and wailers come from the second brain, *the left brain that is Binah*, from its coarse locks of hair. It is written of them, “The way of the wicked is like darkness; they know not at what they stumble.” What does this mean? *He explains*, “they know not,” meaning that they do not know nor wish to know, “at what (*bemah*) they *stumble.” Do not pronounce it bemah but be’ima (at Ima).* They are attached** to*the second brain on* the side of Ima. What is the side if Ima** – harsh Gvurah*within the left,* whence *said* lamenters and wailers are attached.**
+Lamenters and wailers come from the second brain, *the left brain that is Binah*, from its coarse locks of hair. It is written of them, “The way of the wicked is like darkness; they know not at what they stumble.” What does this mean? *He explains*, “they know not,” meaning that they do not know nor wish to know, “at what (*bemah*) they *stumble.” Do not pronounce it bemah but be’ima (at Ima).* They are attached to *the second brain on* the side of Ima. What is the side if Ima – harsh Gvurah *within the left,* whence *said* lamenters and wailers are attached.
 
 
 
@@ -60024,7 +60024,7 @@ Lamenters and wailers come from the second brain, *the left brain that is Binah*
 מִמּוֹחָא תְּלִיתָאָה, בְּאִינּוּן קוֹצִין דְּאִינּוּן בְּאֶמְצָעִיתָא, אִתְמַשְּׁכָן וְתַלְיָין מָארֵיהוֹן דְּמִידִין (דמארין). וְאִקְרוּן אַפִּין נְהִירִין וְלָא נְהִירִין. וּבְהָנֵי כְּתִיב (משלי ד׳:כ״ו) פַּלֵּס מַעְגַּל רַגְלֶיךָ. וְכֹלָּא אִשְׁתְּכַח בְּאִינּוּן קוֹצִין דְּשַׂעְרֵי דְּרֵישָׁא.
 
 
-Measurers come and derive from the third brain, through the hair locks in the middle, *since the brains incorporates right, left and center – hairs, fine hairs, and locks of hairs. He therefore refers to the locks in the center. The measurers are seated on the throne of measurements,* *that is, they receive from the Chochmah aspect within Malchut that is sweetened with Chassadim and is called a throne of measurement. Their existence depends on the locks of the brain of Da’at, which is the said curtain of Chirik.* They are called a face that shines and does not shine.*They are the face that does not shine since they are in Malchut; but since they are improved by the central column of Da’at they do shine.* It is written of them, “Make even the path of your foot” (Mishlei 4:26) *meaning that they will be attached to the central column that is a spirit level and the scales. Then will the face shine.* All is present in the locks of hair on the head.
+Measurers come and derive from the third brain, through the hair locks in the middle, *since the brains incorporates right, left and center – hairs, fine hairs, and locks of hairs. He therefore refers to the locks in the center. The measurers are seated on the throne of measurements, that is, they receive from the Chochmah aspect within Malchut that is sweetened with Chassadim and is called a throne of measurement. Their existence depends on the locks of the brain of Da’at, which is the said curtain of Chirik.* They are called a face that shines and does not shine. *They are the face that does not shine since they are in Malchut; but since they are improved by the central column of Da’at they do shine.* It is written of them, “Make even the path of your foot” (Mishlei 4:26) *meaning that they will be attached to the central column that is a spirit level and the scales. Then will the face shine.* All is present in the locks of hair on the head.
 
 
 
@@ -60152,7 +60152,7 @@ Four colors appear in the eyes *of Zeir Anpin – white, red, green and black, c
 מִסּוּמָקָא, נָפְקִין אוֹחֲרָנִין, מָארֵי דְּאַשְׁגָחוּתָא לְדִינָא. וְאִינּוּן אִקְרוּן, (דברי הימים ב ט״ז:ט׳) עֵינֵי יְיָ' מְשׁוֹטְטוֹת בְּכָל הָאָרֶץ. מְשׁוֹטְטוֹת, וְלֹא מְשׁוֹטְטִים. בְּגִין דְּכֻלְּהוּ דִּינָא. מִירוֹקָא, נָפְקִין אוֹחֲרָנִין, דְּקַיְימִין לְגַלָּאָה עוֹבָדִין, בֵּין טַב וּבֵין בִּישׁ. דִּכְתִיב (איוב ל״ד:כ״א) כִּי עֵינָיו עַל דַּרְכֵי אִישׁ. וְאִלֵּין אִקְרוּן, (זכריה ד) עֵינֵי יְיָ' מְשׁוֹטְטִים. מְשׁוֹטְטִים, וְלֹא מְשׁוֹטְטוֹת. בְּגִין דְּאִינּוּן לִתְרֵין סִטְרִין, לְטָב וּלְבִישׁ. מֵחִוָּורָא, נָפְקִין כָּל אִינּוּן רַחֲמֵי, כָּל אִינּוּן טָבָאן, דְּמִשְׁתַּכְחֵי בְּעָלְמָא, לְאוֹטָבָא לְהוּ לְיִשְׂרָאֵל. וּכְדֵין אִסְתַּחְיָין (נ"א אסתחרן) כָּל אִינּוּן תְּלַת גְּוָונֵי, לְרַחֲמָא עָלַיְיהוּ.
 
 
-*Seven* other*eyes derive* from** the red *color*. These are the watchful judgment bearers *(since the red color is the left column that is judgment).* They are called “the eyes of Hashem run to and fro throughout the whole earth” (II Divrei Hayamim 16:9). The word ‘roam’ *has a feminine plural suffix* instead of masculine *suffix. This is because* they all pertain to judgments. *Seven* other*eyes* come out from the green *color in the eye*; prepared to reveal *man’s* actions, whether good or bad, as written, “For his eyes are upon the ways of man” (Iyov 34:21). These are called “the eyes of Hashem, they rove to and fro” (Zechariah 4:10) using a masculine suffix rather than feminine, because they move in two directions, for good and for evil. *The green color is the central column that contains right and left that are Chesed and judgment. Hence it is referred to as masculine – Chesed shines with the male light.* From the white *color in the eye* comes every mercy and every goodness in the world to do good to Israel, when all three colors *of red, green and black* are awash *with the white color, which is mercy* to have mercy on them.
+*Seven* other *eyes derive* from the red *color*. These are the watchful judgment bearers *(since the red color is the left column that is judgment).* They are called “the eyes of Hashem run to and fro throughout the whole earth” (II Divrei Hayamim 16:9). The word ‘roam’ *has a feminine plural suffix* instead of masculine *suffix. This is because* they all pertain to judgments. *Seven* other *eyes* come out from the green *color in the eye*; prepared to reveal *man’s* actions, whether good or bad, as written, “For his eyes are upon the ways of man” (Iyov 34:21). These are called “the eyes of Hashem, they rove to and fro” (Zechariah 4:10) using a masculine suffix rather than feminine, because they move in two directions, for good and for evil. *The green color is the central column that contains right and left that are Chesed and judgment. Hence it is referred to as masculine – Chesed shines with the male light.* From the white *color in the eye* comes every mercy and every goodness in the world to do good to Israel, when all three colors *of red, green and black* are awash *with the white color, which is mercy* to have mercy on them.
 
 
 
@@ -60194,7 +60194,7 @@ The eyelashes do not subside, except when the white colors wish to gaze, for it 
 כְּתִיב (ישעיהו ל״ג:כ׳) עֵינֶיךָ תִּרְאֶינָה יְרוּשָׁלַ ם נָוֶה שַׁאֲנָן, וּכְתִיב (דברים י״א:י״ב) תָּמִיד עֵינֵי יְיָ' אֱלֹהֶיךָ בָּהּ מֵרֵשִׁית הַשָּׁנָה וְגוֹ'. דְּהָא יְרוּשָׁלַם בַּעְיָא כֵּן, דִּכְתִּיב, (ישעיהו א׳:כ״א) צֶדֶק יָלִין בָּהּ. וּבְגִין כָּךְ יְרוּשָׁלַ ם, וְלָא צִיּוֹן. דִּכְתִיב, (ישעיהו א׳:כ״ז) צִיּוֹן בְּמִּשְׁפָּט תִּפָּדֶה וְגוֹ', דְּכֹלָּא רַחֲמֵי.
 
 
-It is written, “your eyes shall see Jerusalem a quiet habitation” (Yeshayahu 33:20) and “the eyes of Hashem your Elohim are always** upon it, from the beginning of the year” (Devarim 11:12). Jerusalem requires this, *that is, Jerusalem that is Malchut needs to have the eyes of Hashem that are Chochmah to be upon it; for the place where Chochmah appears is in Malchut that is called lower Chochmah*. It is written, “righteousness lodged in it” (Yeshayahu 1:21). Therefore, Jerusalem is mentioned rather than Zion. *Zion is the innermost Malchut that relates to the illumination of Chassadim*, as written, “Zion shall be redeemed with judgment (or law)” (Ibid. 27), which is wholly mercy. *Righteousness is the judgment of the left that relates to Jerusalem, and law is the mercy of Zeir Anpin that relates to Zion.*
+It is written, “your eyes shall see Jerusalem a quiet habitation” (Yeshayahu 33:20) and “the eyes of Hashem your Elohim are always upon it, from the beginning of the year” (Devarim 11:12). Jerusalem requires this, *that is, Jerusalem that is Malchut needs to have the eyes of Hashem that are Chochmah to be upon it; for the place where Chochmah appears is in Malchut that is called lower Chochmah*. It is written, “righteousness lodged in it” (Yeshayahu 1:21). Therefore, Jerusalem is mentioned rather than Zion. *Zion is the innermost Malchut that relates to the illumination of Chassadim*, as written, “Zion shall be redeemed with judgment (or law)” (Ibid. 27), which is wholly mercy. *Righteousness is the judgment of the left that relates to Jerusalem, and law is the mercy of Zeir Anpin that relates to Zion.*
 
 
 
@@ -60208,7 +60208,7 @@ It is written, “your eyes shall see Jerusalem a quiet habitation” (Yeshayahu
 עֵינֶיךָ, עֵינָךְ כְּתִיב, עֵינָא דְּעַתִּיקָא קַדִישָׁא, סְתִימָא דְּכֹלָּא. הַשְׁתָּא, עֵינֵי יְיָ' אֱלֹהֶיךָ בָּהּ, לְטָב וּלְבִישׁ, כְּמָה דְּאִתְחֲזֵי. (לסומקא ולירוקא. והכא באשגחותא חדא, כלהו אסחרן ואסתחיין בחוורא. גבינוי לא משתככין, בר כד בעיין גוונין לאשגחא) בְּגִין כָּךְ לָא אִתְקְיָימוּ בְּקִיּוּמָא תָּדִיר. וְהָתָם עֵינֶךָ תִּרְאֶינָה יְרוּשָׁלַ ם, כֹּלָּא לְטָב, כֹּלָּא בְּרַחֲמֵי. דִּכְתִיב, (ישעיהו נ״ד:ז׳) וּבְרַחֲמִים גְּדוֹלִים אֲקַבְּצֵךְ.
 
 
-“Your eyes *shall see Jerusalem*”: it is written “your eye” literally *in the singular, indicating* the eye of the most hidden Atika Kadisha. *Its two eyes revert to one, since they are whiteness within whiteness (as said in the Greater Gathering, section 42). This will happen in the future*, but for now it is written, “the eyes of Hashem your Elohim are always** upon it,” *that is, two eyes* for good and for evil, as it should be. Therefore, they do not exist this way continuously; *but in the future, they will revert to one eye, because* there “your eye shall see Jerusalem,” *one eye*, that is wholly good, wholly mercy, *that is the eye of Atika, as said*,** as it is written, “but with great mercies will I gather you” (Yeshayahu 54:7).
+“Your eyes *shall see Jerusalem*”: it is written “your eye” literally *in the singular, indicating* the eye of the most hidden Atika Kadisha. *Its two eyes revert to one, since they are whiteness within whiteness (as said in the Greater Gathering, section 42). This will happen in the future*, but for now it is written, “the eyes of Hashem your Elohim are always upon it,” *that is, two eyes* for good and for evil, as it should be. Therefore, they do not exist this way continuously; *but in the future, they will revert to one eye, because* there “your eye shall see Jerusalem,” *one eye*, that is wholly good, wholly mercy, *that is the eye of Atika, as said*, as it is written, “but with great mercies will I gather you” (Yeshayahu 54:7).
 
 
 
@@ -60222,7 +60222,7 @@ It is written, “your eyes shall see Jerusalem a quiet habitation” (Yeshayahu
 תָּמִיד עֵינֵי יְיָ' אֱלֹהֶיךָ בָּהּ מֵרֵשִׁית הַשָּׁנָה. מֵרֵשִׁית חָסֵר א' כְּתִיב, וְלָא רֵאשִׁית בְּאָלֶף. מַאן הִיא. הֵ"א דִּלְתַּתָּא. וּלְעֵילָּא כְּתִיב, (איכה ב׳:א׳) הִשְׁלִיךְ מִשָּׁמַיִם אֶרֶץ תִּפְאֶרֶת יִשְׂרָאֵל. מַאי טַעֲמָא הִשְׁלִיךְ מִשָּׁמַיִם אֶרֶץ. מִשּׁוּם דִּכְתִּיב, (ישעיה נ) אַלְבִּישׁ שָׁמַיִם קַדְרוּת, וְעַיְינִין בְּקַדְרוּתָא, בְּגַוְונָא אוּכָמָא אִתְחָפוּ.
 
 
-“the eyes of Hashem your Elohim are always** upon it, from the beginning (*reshit*) of the year.” The word *reshit* is spelled without Aleph instead of customary spelling of reshit with Aleph. Who is *called reshit without Aleph?* It is lower Hei, *namely, Malchut; reshit is derived from rash (poor)*. Of the higher it is written, “cast down from heaven to earth the beauty of Israel” (Eichah 2:1). What is the reason he “cast down from heaven (to) earth”?⁴ *that is, why was Malchut that is called earth cast down from Zeir Anpin that is called heaven? He answers*, the reason lies the verse, “I clothe the heavens with blackness” (Yeshayahu 50:3), *which means* the eyes are black, namely, they were covered with the black color: *when Malchut is separated from Zeir Anpin, having nothing to receive from him.*
+“the eyes of Hashem your Elohim are always upon it, from the beginning (*reshit*) of the year.” The word *reshit* is spelled without Aleph instead of customary spelling of reshit with Aleph. Who is *called reshit without Aleph?* It is lower Hei, *namely, Malchut; reshit is derived from rash (poor)*. Of the higher it is written, “cast down from heaven to earth the beauty of Israel” (Eichah 2:1). What is the reason he “cast down from heaven (to) earth”?⁴ *that is, why was Malchut that is called earth cast down from Zeir Anpin that is called heaven? He answers*, the reason lies the verse, “I clothe the heavens with blackness” (Yeshayahu 50:3), *which means* the eyes are black, namely, they were covered with the black color: *when Malchut is separated from Zeir Anpin, having nothing to receive from him.*
 
 footnotes:
 ⁴ 4 Alternative reading: “he cast the earth from heaven” – translator
@@ -60253,7 +60253,7 @@ footnotes:
 תָּא חֲזֵי, א' בִּלְחוֹדוֹי אִקְרֵי רִאשׁוֹן, דְּכַר. בְּאָלֶף סָתִים וְגָנִיז מַה דְּלָא אִתְיְדַע. כַּד אִתְחַבָּר הַאי אָלֶף בַּאֲתָר אַחֲרָא, אִקְרֵי רֵאשִׁית. וְאִי תֵּימָא דְּאִתְחַבָּרָא. לָא. אֶלָּא אִתְגַּלְיָא בֵּיהּ, וְנָהִיר לֵיהּ, וּכְדֵין אִקְרֵי רֵאשִׁית. וַאֲפִילּוּ בְּהַאי רֵאשִׁית, לָא אַשְׁגַּח בִּיְרוּשָׁלַם, דְּאִלְמָלֵא הֲוַת בְּהַאי, אִתְקַיָּימַת תָּדִירָא. אֲבָל מֵרֵשִׁית כְּתִיב. וּלְעָלְמָא דְּאָתֵי כְּתִיב, (ישעיהו מ״א:כ״ז) רִאשׁוֹן לְצִיּוֹן הֵנָּה הִנָּם וְגוֹ'.
 
 
-Come and see, Aleph on its own is called first, which is male; for the unknown is hidden and concealed in Aleph. When this Aleph is connected to another place, *that place* is called beginning. You might say it is connected – no, it appears in it and shines in it. Then it is called beginning. Even that beginning (spelled with Aleph) does not watch over Jerusalem; had Jerusalem received from this *beginning*, it would be constantly alight, and *its union would not be intermittent.* However, it is spelled *reshit* *without Aleph, and so its union is intermittent*. In the world to come it is written, “A first of Zion will I give” (Yeshayahu 41:27). *Aleph that is called first will shine upon Zion that is Malchut*.
+Come and see, Aleph on its own is called first, which is male; for the unknown is hidden and concealed in Aleph. When this Aleph is connected to another place, *that place* is called beginning. You might say it is connected – no, it appears in it and shines in it. Then it is called beginning. Even that beginning (spelled with Aleph) does not watch over Jerusalem; had Jerusalem received from this *beginning*, it would be constantly alight, and *its union would not be intermittent.* However, it is spelled *reshit without Aleph, and so its union is intermittent*. In the world to come it is written, “A first of Zion will I give” (Yeshayahu 41:27). *Aleph that is called first will shine upon Zion that is Malchut*.
 
 
 
@@ -60296,7 +60296,7 @@ Every aspect is attached to the smoke *in the nose*, and many bearers of harsh j
 וַיָּרַח יְיָ' אֶת רֵיחַ הַנִּיחֹחַ, אֶת רֵיחַ הַקָּרְבָּן לָא כְּתִיב, אֶלָּא אֶת רֵיחַ הַנִּיחֹחַ. דְּכֻלְּהוּ גְּבוּרָאן דַּאֲחִידָן בְּחוֹטָמָא, וְכָל דְּאִתְאַחֲדָן בְּהוּ, כֻּלְּהוּ מִתְבַסְּמָן. וְכַמָּה גְּבוּרָאן מִתְאַחֲדָן כַּחֲדָא, דִּכְתִיב (תהילים ק״ו:ב׳) מִי יְמַלֵּל גְּבוּרוֹת יְיָ' יַשְׁמִיעַ כָּל תְּהִלָּתוֹ. וְהַאי חוֹטָמָא, מֵחָד נוּקְבָּא נָפַק אֶשָּׁא דְּאַכְלָא כָּל שְׁאַר אֶשִּׁין. בְּחַד נוּקְבָּא תְּנָנָא. וְהַאי וְהַאי אִשְׁתְּכַח בְּאֶשָּׁא וּתְנָנָא דְּמַדְבְּחָא. וְאִתְגַּלְיָיא הַאי עַתִּיקָא קַדִישָׁא, וְאִשְׁתְּכַךְ כֹּלָּא. הַיְינוּ דְּאִתְּמַר (ישעיהו מ״ח:ט׳) וּתְהִלָּתִי אֶחטָם לָךְ.
 
 
-“And Hashem smelled the sweet savor (lit. fragrant scent).” It is not written, “the scent of the sacrifice,” but the fragrant scent. The reason is that all Gvurot are attached to the nose, *as said in the previous section.* All the judgments attached *to the nose* are sweetened, and many Gvurot join together, *as said before*, as written, “Who can utter the mighty acts (Gvurot) of Hashem? Who can declare all his praise?” (Tehillim 106:2) A fire-devouring fire emanates from one nostril; *it is the judgments of the Lock within the curtain of Chirik*. Smoke emanates from the other nostril; *it is the judgments of the left without the right to which the judgments within the curtain are attached.* The one and the other are *sweetened* by the altar’s fire and smoke, *as said in the previous section*. Atika Kadisha appears *with its Chassadim*,** and all judgments subside; *after the left is incorporated within the Chassadim, all judgments in it are obliterated*. This is what is meant by, “for my praise will I refrain (lit. nose) for you” (Yeshayahu 48:9), *referring to the nose of Atika (as said in the Greater Gathering, section 70), (also study the Greater Gathering, in the Sulam commentary on section 234)*.
+“And Hashem smelled the sweet savor (lit. fragrant scent).” It is not written, “the scent of the sacrifice,” but the fragrant scent. The reason is that all Gvurot are attached to the nose, *as said in the previous section.* All the judgments attached *to the nose* are sweetened, and many Gvurot join together, *as said before*, as written, “Who can utter the mighty acts (Gvurot) of Hashem? Who can declare all his praise?” (Tehillim 106:2) A fire-devouring fire emanates from one nostril; *it is the judgments of the Lock within the curtain of Chirik*. Smoke emanates from the other nostril; *it is the judgments of the left without the right to which the judgments within the curtain are attached.* The one and the other are *sweetened* by the altar’s fire and smoke, *as said in the previous section*. Atika Kadisha appears *with its Chassadim*, and all judgments subside; *after the left is incorporated within the Chassadim, all judgments in it are obliterated*. This is what is meant by, “for my praise will I refrain (lit. nose) for you” (Yeshayahu 48:9), *referring to the nose of Atika (as said in the Greater Gathering, section 70), (also study the Greater Gathering, in the Sulam commentary on section 234)*.
 
 
 
@@ -60324,7 +60324,7 @@ The nose of Atika Kadisha is long and large, and it is called longsuffering (lit
 וּבְסִפְרָא דְּרַב הַמְנוּנָא סָבָא, אוֹקִים הָנֵי תְּרֵי נוּקְבֵי. מֵחַד תְּנָנָא וְאֶשָּׁא. וּמֵחַד נַיְיחָא וְרוּחָא טָבָא. דְּאִית בֵּיהּ יְמִינָא וּשְׂמָאלָא, וּכְתִיב (ס"א דכתיב) (הושע י״ד:ז׳) וְרֵיחַ לוֹ כַּלְּבָנוֹן. וּבְנוּקְבָּא כְּתִיב, (שיר השירים ז׳:ט׳) וְרֵיחַ אַפֵּךְ כַּתַּפוּחִים. וּמַה בְּנוּקְבָּא הָכִי, כָּל שֶׁכֵּן בֵּיהּ. וְשַׁפִּיר קָאָמַר.
 
 
-In his book, Rav Hamnuna Saba discusses the two nostrils *of the nose*. There is smoke and fire from the one and contentment and satisfaction from the other, because it contains both right and left. *Smoke and fire are from the left, as said; and contentment and satisfaction from the right, which is Chassadim that incorporate Chochmah*. It is also written, “and his fragrance like the Lebanon” (Hoshea 14:7). Of the Female it is written, “and the scent of your countenance like apples” (Shir Hashirim 7:10), *referring to the illumination of Chochmah called smell*. If this applies to the Female, it applies to him, *Zeir to Anpin* even more,*for bestowing it on the Female*. This is well said.
+In his book, Rav Hamnuna Saba discusses the two nostrils *of the nose*. There is smoke and fire from the one and contentment and satisfaction from the other, because it contains both right and left. *Smoke and fire are from the left, as said; and contentment and satisfaction from the right, which is Chassadim that incorporate Chochmah*. It is also written, “and his fragrance like the Lebanon” (Hoshea 14:7). Of the Female it is written, “and the scent of your countenance like apples” (Shir Hashirim 7:10), *referring to the illumination of Chochmah called smell*. If this applies to the Female, it applies to him, *Zeir to Anpin* even more, *for bestowing it on the Female*. This is well said.
 
 
 
@@ -60423,7 +60423,7 @@ Balm drips into the ears from the three cranial cavities, *Chochmah, Binah and D
 בְּהַאי נוּקְבָּא דְּאוּדְנִין, תַּלְיָין נוּקְבִין אוֹחֲרָנִין, נוּקְבָּא דְּעַיְינִין. נוּקְבָּא דְּפוּמָא. נוּקְבָּא דְּחוֹטָמָא. מֵהַהוּא קָלָא דְּעַיִּיל בְּנוּקְבָּא דְּאוּדְנִין, אִי אִצְטְרִיךְ עַיִּיל לְנוּקְבֵי דְּעַיְינִין, וְנַבְעִין דִּמְעִין. מֵהַהוּא קָלָא אִי אִצְטְרִיךְ, עַיִּיל לְנוּקְבָּא דְּחוֹטָמָא דְּפַרְדַּשְׁקָא, וּמַפְּקֵי תְּנָנָא וְאֶשָּׁא מֵהַהוּא קָלָא. הֲדָא הוּא דִכְתִיב, (במדבר י״א:א׳) וְיִּשְׁמַע יְיָ' וַיִּחַר אַפּוֹ וַתִּבְעַר בָּם אֵשׁ יְיָ'. וְאִי אִצְטְרִיךְ, עַיִּיל הַהוּא קָלָא לְנוּקְבָּא דְּפוּמָא, וּמַלִּיל וְגָזַר מִלִּין (נ"א גזרין) מֵהַהוּא קָלָא. כֹּלָּא מֵהַהוּא קָלָא דְּאוּדְנִין. עַיִּיל בְּכָל גּוּפָא וְאִתְרְגִּישׁ מִנֵּיהּ כֹּלָּא. (ס"א כמה תלייא) (וכלא תלייא) בְּהַאי אוּדְנָא. זַכָּאָה מַאן דְּנָטִיר מִלּוֹי. עַל דָּא כְּתִיב, (תהילים ל״ד:י״ד) נְצוֹר לְשׁוֹנְךָ מֵרָע וּשְׂפָתֶיךָ מִדַּבֵּר מִרְמָה.
 
 
-Different orifices derive from the ear’s orifice. They are the orifice of the eye, the orifice of the mouth, the orifice of the nose. The sound that penetrates the orifice of the ear enters, if necessary, the eyes’ orifices *from the ear* and the eyes shed tears *(as said in the Greater Gathering section 222)*. The sound enters the aperture in the nose, if necessary, and they billow smoke and fire from the sound *(as said in section 126)*. This is the meaning of, “and Hashem heard it, and his anger was kindled; and the fire of Hashem burned among them” (Bemidbar 11:1). If needed, the sound enters the oral orifice, which enunciates words out of the sound. It is all from the sound *that* *penetrates* the ears; it enters the whole body, and everything is moved by it. Much depends on this ear. Happy is he who guards his words. It is therefore written, “Keep your tongue from evil, and your lips from speaking guile” (Tehillim 34:14).
+Different orifices derive from the ear’s orifice. They are the orifice of the eye, the orifice of the mouth, the orifice of the nose. The sound that penetrates the orifice of the ear enters, if necessary, the eyes’ orifices *from the ear* and the eyes shed tears *(as said in the Greater Gathering section 222)*. The sound enters the aperture in the nose, if necessary, and they billow smoke and fire from the sound *(as said in section 126)*. This is the meaning of, “and Hashem heard it, and his anger was kindled; and the fire of Hashem burned among them” (Bemidbar 11:1). If needed, the sound enters the oral orifice, which enunciates words out of the sound. It is all from the sound *that penetrates* the ears; it enters the whole body, and everything is moved by it. Much depends on this ear. Happy is he who guards his words. It is therefore written, “Keep your tongue from evil, and your lips from speaking guile” (Tehillim 34:14).
 
 
 
@@ -60437,7 +60437,7 @@ Different orifices derive from the ear’s orifice. They are the orifice of the 
 הַאי אוּדְנָא קָרֵי בֵּיהּ שְׁמִיעָה. וּבִשְׁמִיעָה אִתְכְּלִילָן אִינּוּן מוֹחֵי. חָכְמָה אִתְכְּלִיל בֵּיהּ, דִּכְתִיב, (מלכים א ג׳:ט׳) וְנָתַתָּ לְעַבְדְּךָ לֵב שׁוֹמֵעַ. בִּינָה, כְּמָה דְּאַתְּ אָמֵר (שמואל א ג׳:י׳) דַּבֵּר כִּי שׁוֹמֵעַ עַבְדֶּךָ. (מלכים ב י״ח:כ״ו) כִּי שׁוֹמְעִים אֲנָחְנוּ. (ובהני תליין כלא) דַּעַת, כְּמָה דְאַתְּ אָמֵר, (משלי ד׳:י׳) שְׁמַע בְּנִי וְקַח אֲמָרָי. (משלי ב׳:א׳) וּמִצְוֹתַי תִּצְפּוֹן אִתָּךְ. הָא כֹּלָּא תַּלְיָין בְּאוּדְנִין בְּהַאי אוּדְנָא תַּלְיָין צְלוֹתִין וּבָעוּתִין וּפְקִיחָא דְּעַיְינִין. הֲדָא הוּא דִּכְתִיב, (מלכים ב י״ט:ט״ז) הַטֵּה יְיָ' אָזְנְךָ וּשֲׁמָע פְּקַח עֵינֶיךָ וּרְאֵה. הָא כֹּלָּא בֵּיהּ תַּלְיָיא.
 
 
-Hearing applies to the ear, *that is, it is Binah that is called hearing*. Hearing comprises all brain lobes *of Chochmah, Binah and Da’at; because Chochmah is revealed only starting with Binah (as said in section 130)*. Chochmah is incorporated in it, as written, “Give therefore your servant an understanding (lit. hearing) heart” (I Melachim 3:9). *The heart (spelled Lamed Bet) stands for the Lamed Bet (=32) paths of wisdom.* Binah *is included in it*, as said, “Speak, Hashem; for your servant is listening” (I Shmuel 3:9), *and* “for we understand (lit. hear) it” (II Melachim 18:26). Da’at*is included in it*, as said, “Hear, O my son, and receive my sayings” (Mishlei 4:10), “and treasure up my commandments with you” (Ibid. 2:1), *hear in the sense of know*. Thus, everything depends on the ear. *It has already been explained that the reason is that the ears are the beginning point of the revelation in the outer part of the head, hence everything is included in it (as said in section 134).* *The acceptance of* prayers and entreaties and the opening of eyes depend on the ear. This is what is meant by, “Hashem bend your ears and hear; open, Hashem, your eyes and see” (II Melachim 19:16). *The ear is prepared by bending, which means the ascent of Malchut to Binah, which brings about the opening of the eyes, which are the brain lobes of Chochmah*. Thus, everything derives from the ear.
+Hearing applies to the ear, *that is, it is Binah that is called hearing*. Hearing comprises all brain lobes *of Chochmah, Binah and Da’at; because Chochmah is revealed only starting with Binah (as said in section 130)*. Chochmah is incorporated in it, as written, “Give therefore your servant an understanding (lit. hearing) heart” (I Melachim 3:9). *The heart (spelled Lamed Bet) stands for the Lamed Bet (=32) paths of wisdom.* Binah *is included in it*, as said, “Speak, Hashem; for your servant is listening” (I Shmuel 3:9), *and* “for we understand (lit. hear) it” (II Melachim 18:26). Da’at *is included in it*, as said, “Hear, O my son, and receive my sayings” (Mishlei 4:10), “and treasure up my commandments with you” (Ibid. 2:1), *hear in the sense of know*. Thus, everything depends on the ear. *It has already been explained that the reason is that the ears are the beginning point of the revelation in the outer part of the head, hence everything is included in it (as said in section 134). The acceptance of* prayers and entreaties and the opening of eyes depend on the ear. This is what is meant by, “Hashem bend your ears and hear; open, Hashem, your eyes and see” (II Melachim 19:16). *The ear is prepared by bending, which means the ascent of Malchut to Binah, which brings about the opening of the eyes, which are the brain lobes of Chochmah*. Thus, everything derives from the ear.
 
 
 
@@ -60494,7 +60494,7 @@ Blessed is the portion of the righteous, of whom it is written, “but he that i
 
 
 **The lit-up face of Zeir Anpin**
-*The two fleshy parts of* the face *of Zeir Anpin* are like two offerings of spices *that emit a goodly scent, which represents the upward illumination of Chochmah that is called scent. This is the meaning behind, “a man’s wisdom makes his face to shine” (Kohelet 8:1)*. They bear witness to what I have said*about Aba and Ima (as said in section 98), because the entire* testimony*regarding the identification of a face* depends on it, *on the face*; but the testimony depends on the whole*shape of the face, that is, on the forehead and the nose; as said, “identification can only be established upon seeing the face with the nose on” (Tractate Yevamot 16)*. But the two offerings of spices, which are white and red, bear witness to Aba and Ima; *that is, the brains of Chochmah and Binah in Aba and Ima shine onto the face of Zeir Anpin. They are called testimony (edut) after Eden that is Chochmah*. They bear witness to the inheritance he receives *from Aba and Ima* and holds onto them (*see Mishpatim, section 526). The two brain lobes of Chochmah and Binah are called the inheritance of Aba and Ima (as in section 67, study there).* We have explained in our Mishnah the distances between white and red. *Still*, they are included *in Zeir Anpin* as one on the white side, *that is, under the control of white that is Chesed*.
+*The two fleshy parts of* the face *of Zeir Anpin* are like two offerings of spices *that emit a goodly scent, which represents the upward illumination of Chochmah that is called scent. This is the meaning behind, “a man’s wisdom makes his face to shine” (Kohelet 8:1)*. They bear witness to what I have said *about Aba and Ima (as said in section 98), because the entire* testimony *regarding the identification of a face* depends on it, *on the face*; but the testimony depends on the whole *shape of the face, that is, on the forehead and the nose; as said, “identification can only be established upon seeing the face with the nose on” (Tractate Yevamot 16)*. But the two offerings of spices, which are white and red, bear witness to Aba and Ima; *that is, the brains of Chochmah and Binah in Aba and Ima shine onto the face of Zeir Anpin. They are called testimony (edut) after Eden that is Chochmah*. They bear witness to the inheritance he receives *from Aba and Ima* and holds onto them (*see Mishpatim, section 526). The two brain lobes of Chochmah and Binah are called the inheritance of Aba and Ima (as in section 67, study there).* We have explained in our Mishnah the distances between white and red. *Still*, they are included *in Zeir Anpin* as one on the white side, *that is, under the control of white that is Chesed*.
 
 
 
@@ -60522,7 +60522,7 @@ Blessed is the portion of the righteous, of whom it is written, “but he that i
 כַּמָה וְכַמָּה מָארֵי תְּרִיסִין מְחַכָּאן לְהָנֵי גְּוָונֵי, מְצַפָּאן לְהָנֵי גְּוָונֵי. כַּד נְהִירִין גְּוָונֵי, כָּל עָלְמִין כֻּלְּהוּ בְּחֵדוּ. בְּזִמְנָא דְּנָהִיר חִוָּורָא, כֹּלָּא אִתְחָזוּ בְּהַהוּא גַּוְונָא. וְכַד אִתְחֲזֵי בְּסוּמָקָא כֹּלָּא הָכִי אִתְחָזוּ בְּהַהוּא גַּוְונָא.
 
 
-Numerous shield-bearing *angels* await those *facial* colors, *the white and the red*, and expect those colors. When the colors are shining, all realms are joyous. When the white shines, everything appears wearing that color,*which is Chesed*, and when it appears red, everything appears in that color, *which is judgment*.
+Numerous shield-bearing *angels* await those *facial* colors, *the white and the red*, and expect those colors. When the colors are shining, all realms are joyous. When the white shines, everything appears wearing that color, *which is Chesed*, and when it appears red, everything appears in that color, *which is judgment*.
 
 
 
@@ -60565,7 +60565,7 @@ The beauty of the beard appears in nine features. And when the superior ointment
 שִׁיתָא אִינּוּן, ט' אִקְרוּן. תִּקּוּנָא קַדְמָאָה, נָפַק הַהוּא נִיצוֹצָא בּוּצִינָא דְּקַרְדִינוּתָא, וּבָטַשׁ בִּתְחוֹת שַׂעֲרָא דְּרֵישָׁא, מִתְּחוֹת קוֹצִין דְּעַל אוּדְנִין, וְנָחִית מִקַּמֵּי פִּתְחָא דְּאוּדְנִין עַד רֵישָׁא דְּפוּמָא. הָא תִּקּוּנָא דָּא מֵעַתִּיקָא קַדִישָׁא לָא אִשְׁתְּכַח, אֶלָּא כַּד נָגִיד מַזָּלָא דְּעַתִּיקָא קַדִישָׁא, וְתַלְיָיא מִנֵּיהּ הַהוּא מַבּוּעָא דְּחָכְמְתָא (חסר), כַּד אִימָּא אִתְמַשְּׁכָא וְאִתְכְּלִילַת בַּאֲוִירָא דַּכְיָא, הַהוּא חִוָּורָא נָקִיט אִימָּא (חסר), וְנִיצוֹצָא עָאלַת וְנַפְקַת, וְאִתְאֲחָד דָּא בְּדָא, וְאִתְעָבִידַת חַד תִּקּוּנָא.
 
 
-There are six *features* here that are called nine. The first is the emergence of a spark, a harsh luminary. It strikes underneath the head hair, below the tufts over the ears. It descends before the orifice in the ears down to the top of the mouth. This feature is not from Atika Kadisha. Instead, the fount of Chochmah flows from the stream of Mazala of Atika Kadisha, whence the fount of Chochmah originates. When Ima flows down and becomes included in the pure air, Ima takes the whiteness. The spark, *that is, the dark luminary*, enters *the pure air and becomes part of it. Afterwards*, it comes out and they join each other,*that is, it struck the tips of hair over the ears, as said. The two judgments unite* and become one feature.
+There are six *features* here that are called nine. The first is the emergence of a spark, a harsh luminary. It strikes underneath the head hair, below the tufts over the ears. It descends before the orifice in the ears down to the top of the mouth. This feature is not from Atika Kadisha. Instead, the fount of Chochmah flows from the stream of Mazala of Atika Kadisha, whence the fount of Chochmah originates. When Ima flows down and becomes included in the pure air, Ima takes the whiteness. The spark, *that is, the dark luminary*, enters *the pure air and becomes part of it. Afterwards*, it comes out and they join each other, *that is, it struck the tips of hair over the ears, as said. The two judgments unite* and become one feature.
 
 
 
@@ -60621,7 +60621,7 @@ And since the three – *Da’at, Tiferet and Yesod* – are the most dignified 
 וּבְסִפְרָא דְּאַגַדְתָּא דְּבֵי רַב יֵיבָא סָבָא, הָכִי אָמַר וְאוֹקִים, דְּשֵׁירוּתָא דְּדִיקְנָא מֵחֶסֶד עִלָּאָה, דִּכְתִיב, (דברי הימים א כ״ט:י״א) לְךָ יְיָ' הַגְּדוּלָה וְהַגְבוּרָה וְהַתִּפְאֶרֶת וְגוֹ'. וְכֹלָּא הוּא, וְהָכִי שָׁארֵי, וְתִשְׁעָה אִתְמַשְּׁכָן וְתַלְיָין בְּדִיקְנָא, וּמִקַּמֵּי אוּדְנִין, הָכִי שָׁארֵי, וְקִיּוּמָא לָא מִתְקַיְּימִין אֶלָּא בַּאֲתָר אָחֳרָא, כְּמָה דְּאוֹקִימְנָא.
 
 
-*He inquires further*, in the book of Aggadah of Rav Yeva Saba, he spoke and explained as follows: the beard begins *first* with the highest Chesed, as written, “Yours, Hashem, is the greatness and the power and the glory…” (I Divrei Hayamim 1:29). *Just as the Sfirot start with Chesed that is called greatness, so does the beard begin with Chesed. Yet here we say it starts with Chochmah and that it follows the path of the three columns – Chochmah, Chesed, Netzach; Binah, Gvurah, Hod; Da’at, Tiferet, Yesod. Yet the beard* includes everything, because *the beard* starts *growing* in this manner,*as Rav Yeva Saba said*. The nine features derive and hang down from the beard and in front of the ears, *as said in the Greater Gathering. But* they are only constant in another place, *that is, in the three columns, as said*, as I explained.
+*He inquires further*, in the book of Aggadah of Rav Yeva Saba, he spoke and explained as follows: the beard begins *first* with the highest Chesed, as written, “Yours, Hashem, is the greatness and the power and the glory…” (I Divrei Hayamim 1:29). *Just as the Sfirot start with Chesed that is called greatness, so does the beard begin with Chesed. Yet here we say it starts with Chochmah and that it follows the path of the three columns – Chochmah, Chesed, Netzach; Binah, Gvurah, Hod; Da’at, Tiferet, Yesod. Yet the beard* includes everything, because *the beard* starts *growing* in this manner, *as Rav Yeva Saba said*. The nine features derive and hang down from the beard and in front of the ears, *as said in the Greater Gathering. But* they are only constant in another place, *that is, in the three columns, as said*, as I explained.
 
 
 
@@ -60720,7 +60720,7 @@ The hair *of the beard* does not cover the lips. The lips are both red as a lily
 וּבְאִלֵּין שִׂפְוָון, אִתְחֲזֵי פּוּמָא כַּד אִתְפְּתַח. רוּחָא דְּנָפִיק מִן פּוּמָא, בֵּיהּ מִתְלַבְּשִּׁין כַּמָה אֶלֶף וְרִבְבָן. וְכַד אִתְפְּשַּׁט, מִתְלַבְּשִּׁין בֵּיהּ נְבִיאָן מְהֵימְנֵי. וְכֻלְּהוּ פֶּה יְיָ' אִקְרוּן. כַּד מִלִּין נָפְקִין מִן פּוּמָא, וּמִתְרַחֲשִׁין בְּשִׂפְוָון, מִתְנַהֲרִין לְכֻלְּהוּ תִּמְנֵי סָרֵי אַלְפִין עָלְמִין, עַד דְּמִתְקַטְּרִין כֻּלְּהוּ כַּחֲדָא, בְּתַמְנֵיסָר אוֹרְחִין וּשְׁבִילִין, דְּאִשְׁתְּמוֹדְעָן.
 
 
-When the lips open, the mouth is seen and the breath coming out of the mouth envelopes many thousands and myriads. When*the breath* spreads, the faithful prophets are clad with it, all called the mouth of Hashem. When words come out of the mouth and the lips move, they illuminate all eighteen-thousand realms until they are interconnected through eighteen ways and paths that are made known.
+When the lips open, the mouth is seen and the breath coming out of the mouth envelopes many thousands and myriads. When *the breath* spreads, the faithful prophets are clad with it, all called the mouth of Hashem. When words come out of the mouth and the lips move, they illuminate all eighteen-thousand realms until they are interconnected through eighteen ways and paths that are made known.
 
 
 
@@ -60749,7 +60749,7 @@ Everyone is waiting for this mouth with a tongue speaking great words. *The tong
 
 
 **Aleph, Chet, Hei, Ayin – Gimel, Yud, Caf, Kof**
-“His mouth *is most sweet*” due to the imprinted letters that are engraved on it with their crowns. *The sweetness in the palate comes from letters engraved on it according to the sequence of the three columns and the receiving Malchut. This sequence crowns them. The letters* Aleph, Chet, Hei, Ayin are engraved on the throat, *each with three columns. The three columns in* the Aleph, *its right column*, drives away kings; *the left column* removes kings *from their kingship, the central column* upholds kings. *Of the three columns in* the Chet, *its right column* drives away and descends; *the left column* ascends and crowns; *the central column* vanquishes with fire and engraves with wind. *The three columns in* the Hei*are* receiving from Ima,*that is, out of what the Female receives from Ima. The central column of Ima* strikes the Female; *from the left column of Ima, the Female* extends into a large Female, *that is, she receives from it the maturity of the left column. The central column of Ima lies* in the desire of the holy city *for Chassadim that makes it unite with the central column*. The places *of right and left* are interconnected as said, “the mountain of myrrh and to the hill of frankincense” (Shir Hashirim 4:6). *Of the three columns of* the Ayin, *its right column is* the brightness in the form of the level; *its left column is* the engraving in the form of the level; *the central column* is the stretching branches that join the engraved spirits at their sides.
+“His mouth *is most sweet*” due to the imprinted letters that are engraved on it with their crowns. *The sweetness in the palate comes from letters engraved on it according to the sequence of the three columns and the receiving Malchut. This sequence crowns them. The letters* Aleph, Chet, Hei, Ayin are engraved on the throat, *each with three columns. The three columns in* the Aleph, *its right column*, drives away kings; *the left column* removes kings *from their kingship, the central column* upholds kings. *Of the three columns in* the Chet, *its right column* drives away and descends; *the left column* ascends and crowns; *the central column* vanquishes with fire and engraves with wind. *The three columns in* the Hei *are* receiving from Ima, *that is, out of what the Female receives from Ima. The central column of Ima* strikes the Female; *from the left column of Ima, the Female* extends into a large Female, *that is, she receives from it the maturity of the left column. The central column of Ima lies* in the desire of the holy city *for Chassadim that makes it unite with the central column*. The places *of right and left* are interconnected as said, “the mountain of myrrh and to the hill of frankincense” (Shir Hashirim 4:6). *Of the three columns of* the Ayin, *its right column is* the brightness in the form of the level; *its left column is* the engraving in the form of the level; *the central column* is the stretching branches that join the engraved spirits at their sides.
 
 
 
@@ -60777,7 +60777,7 @@ In the Secrets of Letters of King Shelomo, *he says that* the four letters *Alep
 דָּוִד מַלְכָּא אָמַר, גַּם עַבְדְךָ נִזְהָר בָּהֶם וְגוֹ'. אַסְהַדְנָא עָלַי דְּכָל יוֹמָאי אִזְדְּהַרְנָא בְּהוּ, דְּלָא לְאַטְעָאָה בְּהוּ, בַּר יוֹמָא חַד דְּעָטִירְנָא עִטְרֵי מַלְכָּא, בִּמְעַרְתָּא דְּמֵרוֹנְיָא, וַחֲמֵינָא בּוּצִינָא דְּאֶשָּׁא מִתְלַהֲטָא אַפּוּתְיָא דְּמֵרוֹנְיָא (נ"א דמערתא), וְאִזְדַּעֲזַעְנָא. מֵהַהוּא יוֹמָא אִזְדָּהַרְנָא בְּדַעְתָּאי בְּהוּ, וְלָא שָׁבִיקְנָא לוֹן כָּל יוֹמָאי. זַכָּאָה חוּלָקֵיהּ מַאן דְּאִזְדְּהַר בִּמְתִּיקָא דְּמַלְכָּא, וְטָעִים בְּהוּ כִּדְקַחֲזֵי. עַל דָּא כְּתִיב, (תהילים ל״ד:ט׳) טַעֲמוּ וּרְאוּ כִּי טוֹב יְיָ' וְגוֹ'. וּכְתִיב (משלי ט׳:ה׳) לְכוּ לַחֲמוּ בְּלַחְמִי וְגוֹ'.
 
 
-King David, *following the verse*, *“More to be desired are they than gold, even much fine gold; sweeter” that alludes to the three columns’ outpour of sweetness and preciousness,* concludes*with,* “Moreover by them is your servant warned…” (Ibid.), *that is, he was careful not to receive from the left column without the right. Rabbi Shimon concludes with,* I testify that all my life I have been careful by them, *the three columns*, not to make the mistake*of receiving from the left column on its own*, except on one day. I was making crowns for the king in the cave of Meron,*he did not make sure the left would be incorporated with the right*, and I saw a flame of burning fire across the cave. *That is, he saw the judgments of the left column without the right, which is burning fire*, and I was shaken. Since that day I am consciously careful by them, *to receive only from the three columns together*, and I have not abandoned them all my life. Blessed is the portion of he who is warned by the king’s sweetmeats and properly tastes them. It is written of this, “O taste and see that Hashem is good” (Tehillim 34:9) and “Come, eat of my bread…” (Mishlei 9:5).
+King David, *following the verse*, *“More to be desired are they than gold, even much fine gold; sweeter” that alludes to the three columns’ outpour of sweetness and preciousness,* concludes *with,* “Moreover by them is your servant warned…” (Ibid.), *that is, he was careful not to receive from the left column without the right. Rabbi Shimon concludes with,* I testify that all my life I have been careful by them, *the three columns*, not to make the mistake *of receiving from the left column on its own*, except on one day. I was making crowns for the king in the cave of Meron, *he did not make sure the left would be incorporated with the right*, and I saw a flame of burning fire across the cave. *That is, he saw the judgments of the left column without the right, which is burning fire*, and I was shaken. Since that day I am consciously careful by them, *to receive only from the three columns together*, and I have not abandoned them all my life. Blessed is the portion of he who is warned by the king’s sweetmeats and properly tastes them. It is written of this, “O taste and see that Hashem is good” (Tehillim 34:9) and “Come, eat of my bread…” (Mishlei 9:5).
 
 
 
@@ -60792,7 +60792,7 @@ King David, *following the verse*, *“More to be desired are they than gold, ev
 
 
 **Construction of the back of the Female of Zeir Anpin**
-The Male*that is Zeir Anpin* expanded in his brain of Da’at, and parlors and chambers were filled.*They are Netzach, Hod, Yesod and Chesed, Gvurah and Tiferet. Da’at* begins at the top of the head and expands throughout the body – the chest, arms, and its entirety. A spark of the dark light, *which is the illumination of the left column of Binah*, became attached behind it and was ablaze, producing a single skull that is sealed from every direction; the illumination of the two brain lobes *of Chochmah and Binah* is engraved on it and is attached to the male side *from behind*. It is therefore called, “my dove, my undefiled (*tamati*)” (Shir Hashirim 5:2). Do not read *tamati* but surely *te’omati* (my female twin).
+The Male *that is Zeir Anpin* expanded in his brain of Da’at, and parlors and chambers were filled. *They are Netzach, Hod, Yesod and Chesed, Gvurah and Tiferet. Da’at* begins at the top of the head and expands throughout the body – the chest, arms, and its entirety. A spark of the dark light, *which is the illumination of the left column of Binah*, became attached behind it and was ablaze, producing a single skull that is sealed from every direction; the illumination of the two brain lobes *of Chochmah and Binah* is engraved on it and is attached to the male side *from behind*. It is therefore called, “my dove, my undefiled (*tamati*)” (Shir Hashirim 5:2). Do not read *tamati* but surely *te’omati* (my female twin).
 
 
 
@@ -60949,7 +60949,7 @@ When this queen unites with the king, all realms are blessed and are in complete
 וּבְגִין כָּךְ לֵית רְשׁוּתָא לְמֵיעַל תַּמָּן, בַּר כַּהֲנָא רַבָּא, דְּאָתֵי מִן סִטְרָא דְּחֶסֶד. בְּגִין דְּלָא עַיִּיל לְהַהוּא אֲתָר דִּלְעֵילָּא, אֶלָּא הַהוּא דְּאִקְרֵי חֶסֶד, וְעַיִּיל בַּקֹּדֶשׁ הַקֳּדָשִׁים, וּמִתְבַּסְּמַת נוּקְבָּא. וּמִתְבָּרְכָא הַאי קֹדֶשׁ הַקֳּדָשִׁים בְּגוֹ לְגוֹ, אֲתָר דְּאִקְרֵי צִיּוֹן. צִיּוֹן וִיְרוּשָׁלַם, תְּרֵין דַּרְגִּין אִינּוּן, חַד רַחֲמֵי, וְחַד דִּינָא. צִיּוֹן, דִּכְתִּיב, (ישעיהו א׳:כ״ז) צִיּוֹן בְּמִשְׁפָּט תִּפָּדֶה. יְרוּשְׁלֵים, דִּכְתִּיב, (ישעיהו א׳:כ״ז) צֶדֶק יָלִין בָּהּ כְּמָה דְּאוֹקִימְנָא.
 
 
-*In this world* therefore only the High Priest. who is from the side of Chesed, is allowed to enter the Holy of Holies, because none enters that most high place, *that is, Yesod of Malchut that is called Zion*, except for that which is called Chesed *of Zeir Anpin that is the level of the High Priest* who enters the Holy of Holies. Malchut is then perfumed, and the Holy of Holies is blessed within, *that is*,** the place that is called Zion. Zion and Jerusalem are two levels, one is mercy, and one is judgment. Zion *is mercy*, as written, “Zion shall be redeemed with justice” (Yeshayahu 1:27), *justice being mercy*. Jerusalem *is judgment*, as written, “righteousness lodged in it” (Ibid. 21), *righteousness being judgment*, as we have explained.
+*In this world* therefore only the High Priest. who is from the side of Chesed, is allowed to enter the Holy of Holies, because none enters that most high place, *that is, Yesod of Malchut that is called Zion*, except for that which is called Chesed *of Zeir Anpin that is the level of the High Priest* who enters the Holy of Holies. Malchut is then perfumed, and the Holy of Holies is blessed within, *that is*, the place that is called Zion. Zion and Jerusalem are two levels, one is mercy, and one is judgment. Zion *is mercy*, as written, “Zion shall be redeemed with justice” (Yeshayahu 1:27), *justice being mercy*. Jerusalem *is judgment*, as written, “righteousness lodged in it” (Ibid. 21), *righteousness being judgment*, as we have explained.
 
 
 

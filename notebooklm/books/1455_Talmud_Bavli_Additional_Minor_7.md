@@ -54724,182 +54724,99 @@ footnotes:
 
 ---
 
-# Gilyon HaShas on Horayot
+# Tiferet Shmuel on Yevamot
 
-גליון הש"ס על הוריות
+תפארת שמואל על יבמות
 
-Link: [https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot)
+Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot)
 
 דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
 
-19th-century notes of Rabbi Akiva Eiger on the margins of the Talmud.
+Influential 14th-century code presenting practical legal conclusions of talmudic passages, based on the work of the Rif.
 
-Sections: Daf-Comment
+Sections: Siman
 
-Location: Talmud/Bavli/Acharonim on Talmud/Gilyon HaShas/Seder Nezikin
+Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Nashim
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 17, License: Public Domain)
+Version (He): Vilna Edition (Segments: 7, License: Public Domain)
 
 
-## Daf 3a
+## Siman 1
 
-###### Gilyon HaShas on Horayot 3a:1
+###### Tiferet Shmuel on Yevamot 1
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3a:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3a:1)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/1)
 
 
-**גמ' מיעוט בחלב ומיעוט בדם.** בתוס' יש להן הגירסא וחזרו ב"ד בהן והורו בדם:
+**דלא** שכיח בה זנות לא גזרו בה וכו'. אמת שכך הוא לשון התלמוד והיינו בתחלת הסוגיא קודם שידע דשמואל כר"י ס"ל אבל בתר דמשני הכי שוב לא צריכי להאי טעמא אלא מאחר דזנות אפי' בגדולה אינה אסורה אלא משום גזירה דנשואין דהא אשה מתהפכת א"כ בה לא גזרו רבנן ודו"ק:
 
 
-###### Gilyon HaShas on Horayot 3a:2
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3a:2](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3a:2)
+## Siman 2
 
+###### Tiferet Shmuel on Yevamot 2
 
-**רש"י ד"ה וב"ד משלים וכו' ואי קשיא.** זה שייך לעיל דף ב' ע"ב ברש"י ד"ה אם נפש:
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/2)
 
 
+**עד** שיאמר פלוני ופלוני ירשו שדה וכו'. רבותא היא דאפילו הזכיר תחלה וסוף ירושה רק באמצע מתנה מתנה דוקא:
 
-## Daf 3b
 
-###### Gilyon HaShas on Horayot 3b:1
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3b:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3b:1)
+## Siman 3
 
+###### Tiferet Shmuel on Yevamot 3
 
-**בגמ' דבכל התורה כולה קי"ל רובו ככולו.** לשון דבכה"ת כולה לאו דוקא עי' נזיר דף מ"ב ע"א וכיוצא בזה בשבועות דף ל"ז ע"א ברש"י ד"ה לא אשכחן:
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/3)
 
 
-###### Gilyon HaShas on Horayot 3b:2
+**וגם** זה קשה לפרש"י וכו'. פי' אפי' לפרש"י דס"ל דאין ראיה מכאן דאין כופין אלא אין כותבין אגרת מרד היינו כופין וכן תבע ליבם אין נזקקין לו משום דכופין אפ"ה קשה לפי פירושו דא"כ משמע בסוגיא משום דמצות חליצה קודמת כופין והיינו דלא כפירושו שפירש אין כופין בלא אמתלא ודו"ק:
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3b:2](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3b:2)
 
 
-**שם ואלא מאי כל עדת.** עי' לקמן דף ד' ע"ב תוס' ד"ה או. ובסנהדרין דף ט"ז ע"ב תוס' ד"ה אחד:
+## Siman 4
 
+###### Tiferet Shmuel on Yevamot 4
 
-###### Gilyon HaShas on Horayot 3b:3
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/4)
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3b:3](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/3b:3)
 
+**לא** מקבל אלא לפום מנהגא. נראה בעיני דדוקא היכא שכותבין בשומא כל מה שהכניסה לו אבל האידנא שכותבין סך הנדוניא בשוה פשיטא שאין לשום הבגדים אלא כפי שומן:
 
-**רש"י ד"ה לפי שלא נתנה.** ויחיד שעשה. עי' שבת צ"ג ע"א תד"ה ה"ג:
 
 
+## Siman 5
 
-## Daf 4a
+###### Tiferet Shmuel on Yevamot 5
 
-###### Gilyon HaShas on Horayot 4a:1
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/5)
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:1)
 
+**פירש"י** ע"י רעמים וברד וכו'. ותימה גדולה מנין לרבינו אשר לומר דדוקא על ידי רעמים קאמר אבל לא ע"י חולי דלמא לאו דוקא קאמר ועוד הלא רש"י גופה פי' לעיל מיניה בסוגיא דסריס חמה ס"ד פי' הא סריס חמה בידי שמים הוא ומחמת חולי הוא א"כ מוכח להדיא דע"י חולי הוא בידי שמים ועוד דלעיל פרק כיצד (יבמות דף כ ע"ב) בברייתא דפצוע דכא וכרות שפכה וסריס אדם וכו' פרש"י סריס אדם שסרסו אדם ולא מחמת חולי [נסתרס] מאליו משמע להדיא דע"י חולי לא חשיב בידי אדם:
 
-**גמ' הא כתיב משכבי אשה.** עי' סנהדרין דף ל"ג ע"ב תוס' ד"ה שטעה:
 
 
-###### Gilyon HaShas on Horayot 4a:2
+## Siman 6
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:2](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:2)
+###### Tiferet Shmuel on Yevamot 6
 
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/6)
 
-**רש"י ד"ה ספק משחשיכה וכו' אין בו שום פסול.** עי' עירובין דף ד' ע"א תוס' ד"ה שלמים:
 
+**פשיטא** ליה דעד אחד לא מהימן וכו'. נ"ב ובתוס' לא משמע כן אלא בתרוייהו קמבעי להו ולדברי הרא"ש צ"ע רב אמאי גרע ממת יבמי נהי דליכא מיגו. וצ"ל מאחר דאיכא ריעותא בדבר שהיה לו לומר מת בעלך והא טפי אית לן למימר שבא לקלקלה ומש"ה לא מהימן אבל במת יבמך שהעיד כפשוטא שהוא מהימן טפי ודו"ק א"נ דמש"ה לא מהימן כה"ג משום דהיא בוודאי לא דייקא וסמכא אדברי העד וסברה בודאי קושטא קאמר שהרי אית ליה מיגו ודו"ק:
 
-###### Gilyon HaShas on Horayot 4a:3
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:3](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:3)
 
+## Siman 7
 
-**שם ד"ה השתחואה וכו' כדכתיב וישתחו.** עיין מגילה דף כ"ב ע"ב וצע"ק:
+###### Tiferet Shmuel on Yevamot 7
 
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/7](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yevamot/r/7)
 
-###### Gilyon HaShas on Horayot 4a:4
 
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:4](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4a:4)
-
-
-**תוס' ד"ה דאמרי וכו' כדאמרינן במסכת שבת.** תמוה לי התם דקתני המוציא מרשות לרשות וכן בריש שבת יציאות השבת בזה שייך דגם הכנסה בכלל דבהכנסה מוציא מרה"ר לרה"י אבל הכא דקתני המוציא מרה"י לרה"ר איך אפשר לפרש דקאי על הכנסה שהוא מרה"ר לרה"י ולזה היה נראה להגיה במתני' וברייתא המוציא מרשות לרשות וכדמציין הש"ס אבל המוציא מרשות לרשות פטור:
-
-
-
-## Daf 4b
-
-###### Gilyon HaShas on Horayot 4b:1
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4b:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4b:1)
-
-
-**מתני' או שלא היה מופלא.** עי' סנהדרין דף טז ע"ב תד"ה אחד:
-
-
-###### Gilyon HaShas on Horayot 4b:2
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4b:2](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4b:2)
-
-
-**רש"י ד"ה או זקן וכו'.** וקשיא לי. עי' סנהדרין דף ל"ו ע"ב וברש"י שם:
-
-
-###### Gilyon HaShas on Horayot 4b:3
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4b:3](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/4b:3)
-
-
-**שם מתני' שוגגים ועשו מזידים הרי אלו פטורין.** גם הכא הו"מ למיתני דמביאים כשבה או שעירה שהם מזידים שידעו שהב"ד לא הורו כהוגן וידעו שהוא בלאו אבל לא ידעו מכרת דס"ל לר' יוחנן בשבת (דף ס"ט ע"א) דשגגת (קרבן) [בכרת] שמה שגגה וכן לר"ל משכחת דידע שאסור ושגג גם בלאו:
-
-
-
-## Daf 5b
-
-###### Gilyon HaShas on Horayot 5b:1
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/5b:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/5b:1)
-
-
-**גמ' שחידשו דברים ואמרו טבול יום אל יכנס.** בשו"ת זכרון יוסף בסופו בחידושיו כ' דלפני החצר החדשה גימטריא טבול יום לא יכנס במחנה של לוים:
-
-
-
-## Daf 8b
-
-###### Gilyon HaShas on Horayot 8b:1
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/8b:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/8b:1)
-
-
-**גמ' נאמר ואשם בחטאת.** עי' מנחות דף ד' ע"א תוס' ד"ה ליגמר:
-
-
-###### Gilyon HaShas on Horayot 8b:2
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/8b:2](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/8b:2)
-
-
-**רש"י ד"ה למן היום וכו' בתחלת עשרת הדברות אנכי ולא יהיה לך.** עי' תשובת תשב"ץ ח"א סימן קל"ט:
-
-
-
-## Daf 12a
-
-###### Gilyon HaShas on Horayot 12a:1
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/12a:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/12a:1)
-
-
-**גמ' משום דוימשח.** כה"ג בנזיר דף י"ט ע"א והזיר בזמן והביא:
-
-
-
-## Daf 13b
-
-###### Gilyon HaShas on Horayot 13b:1
-
-[https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/13b:1](https://torahapp.org/share/book/Gilyon%20HaShas%20on%20Horayot/r/13b:1)
-
-
-**גמ' ה' דברים משכחים.** עי' בבאר שבע סנהדרין דף ק"ט ד"ה אויר מגדל משכח:
+**נתייבמו** ומתו היבמין אסורות לינשא. פירוש שהיה להן כאן שני יבמין ונתייבמו שהאשה שאומרת מת בעלי תתייבם ולענין יבום לא הוצרכה זו לעדותו של זו וארישא קאי שאין להם עדים ולא בנים ומתו היבמים אסורים להנשא לשוק מפני בעלה הראשון של זו וכן זו מפני בעלה הראשון של זו שמא עדיין הם חיים אע"פ שכבר נשאו שתיהן ליבם בחזקת שמתו בעליהם אפ"ה חיישינן:
 
 
 
@@ -58434,8 +58351,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/52:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/52:1)
 
 
-**חרס שבין תחומי שבת. הנקודה צ"ל חרס שמחליף הסמך באות צ' כיון שהוא מוצא אחת באותיות זסשרץ: 
-ה"ג** אמר רבא שמנה:
+**חרס שבין תחומי שבת. הנקודה צ"ל חרס שמחליף הסמך באות צ' כיון שהוא מוצא אחת באותיות זסשרץ:** 
+**ה"ג** אמר רבא שמנה:
 
 
 
@@ -59430,8 +59347,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/81:13](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/81:13)
 
 
-**והאי טעמא שייך נמי הכא. והא דקאמר רב אשי טעמא משום דלא שכיח. היינו דעיקר תקנתא דרבנן היא בטלטול מתוכה לכרמלית במקום שאינו שכיח. ומשום דלא פלוג מתירין לטלטל מגנה לכרמלית אפי' במקום שכיח וכן פי' מהרש"א: 
-ה"ג** משאר כרמלית לקרפף יותר מבית סאתים:
+**והאי טעמא שייך נמי הכא. והא דקאמר רב אשי טעמא משום דלא שכיח. היינו דעיקר תקנתא דרבנן היא בטלטול מתוכה לכרמלית במקום שאינו שכיח. ומשום דלא פלוג מתירין לטלטל מגנה לכרמלית אפי' במקום שכיח וכן פי' מהרש"א:** 
+**ה"ג** משאר כרמלית לקרפף יותר מבית סאתים:
 
 
 ###### Korban Netanel on Eruvin 81:14
@@ -59889,7 +59806,7 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/91:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/91:2)
 
 
-**** וכיון דפתוחות זו לזו נעשו כחצר אחת. מלשון הרי"ף משמע דנעשו חצר א' אפי' בלא עירוב כיון דכל השנה משתמשין דרך פתחי של כל החצירות נעשו כחצר אחת. אבל מפרש"י נראה כיון שעירבו נעשו כחצר אחת. וכפי' הרי"ף ע"כ צ"ל להרמב"ם דאלת"ה לא מצא ידיו ורגליו בבה"מ. דהא בפ"ה מהל' עירובין דין ט"ז כשעירבו חצירות עם הבתים אין מטלטלין במבוי אלא בד' אמות דהוי ככרמלית מאחר שעירבו חצירות עם הבתים נעשה המבוי כאילו אינו פתוח לו אלא בתים בלבד בלא חצירות. ושם בדין י"ג מבוי שעירבו כל חצירות שבו כל חצר וחצר בפני עצמה ואח"כ נשתתפו כולן במבוי לא הפסיד כלום. משמע הא עירבו כולן פשיטא דמותרין כאן וכאן ולמה הא כבר עירבו ונעשו כאילו אינו פתוח לו כי אם בתים ולא חצירות. וצ"ל כשנשתתפו שאני כמ"ש תוס' בפרק ר"א דמילה (שבת דף ק"ל) ד"ה ניתקו ע"ש. א"כ קשה בשמעתין דקאמר טעמיה דרב דקסבר אין מבוי ניתר בלחי וקורה עד שיהו בתים וחצירות פתוחים לתוכו הלא בשנשתתפו לא בעינן. אע"כ צ"ל אפילו כשלא עירבו הוי כחצר אחת כסברת הרי"ף. ומ"ש בפי' המשניות כבית אחד ט"ס הוא וצ"ל כחצר אחת וכל הראשונים והאחרונים לא יצאו ידי חובת ביאור בדברי הרמב"ם בזה. מן תיבת גופא עד (כחצר אחת) [לתוכו] אך למותר וצריך למחוק:
+וכיון דפתוחות זו לזו נעשו כחצר אחת. מלשון הרי"ף משמע דנעשו חצר א' אפי' בלא עירוב כיון דכל השנה משתמשין דרך פתחי של כל החצירות נעשו כחצר אחת. אבל מפרש"י נראה כיון שעירבו נעשו כחצר אחת. וכפי' הרי"ף ע"כ צ"ל להרמב"ם דאלת"ה לא מצא ידיו ורגליו בבה"מ. דהא בפ"ה מהל' עירובין דין ט"ז כשעירבו חצירות עם הבתים אין מטלטלין במבוי אלא בד' אמות דהוי ככרמלית מאחר שעירבו חצירות עם הבתים נעשה המבוי כאילו אינו פתוח לו אלא בתים בלבד בלא חצירות. ושם בדין י"ג מבוי שעירבו כל חצירות שבו כל חצר וחצר בפני עצמה ואח"כ נשתתפו כולן במבוי לא הפסיד כלום. משמע הא עירבו כולן פשיטא דמותרין כאן וכאן ולמה הא כבר עירבו ונעשו כאילו אינו פתוח לו כי אם בתים ולא חצירות. וצ"ל כשנשתתפו שאני כמ"ש תוס' בפרק ר"א דמילה (שבת דף ק"ל) ד"ה ניתקו ע"ש. א"כ קשה בשמעתין דקאמר טעמיה דרב דקסבר אין מבוי ניתר בלחי וקורה עד שיהו בתים וחצירות פתוחים לתוכו הלא בשנשתתפו לא בעינן. אע"כ צ"ל אפילו כשלא עירבו הוי כחצר אחת כסברת הרי"ף. ומ"ש בפי' המשניות כבית אחד ט"ס הוא וצ"ל כחצר אחת וכל הראשונים והאחרונים לא יצאו ידי חובת ביאור בדברי הרמב"ם בזה. מן תיבת גופא עד (כחצר אחת) [לתוכו] אך למותר וצריך למחוק:
 
 
 ###### Korban Netanel on Eruvin 91:3
@@ -60049,8 +59966,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/96:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/96:5)
 
 
-**דבפ"ק דיום טוב. דף ט' וע"ש בחידושי: 
-ה"ג** וברה"ר אומר להטיח: 
+**דבפ"ק דיום טוב. דף ט' וע"ש בחידושי:** 
+**ה"ג** וברה"ר אומר להטיח: 
  ח"ג
 
 
@@ -60717,8 +60634,8 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/116:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/116:5)
 
 
-**הזורק לתוכו חייב. ובמבוי שהכשירו בקורה הזורק לתוכו פטור: 
-ה"ג** דהא רבא דהוא: 
+**הזורק לתוכו חייב. ובמבוי שהכשירו בקורה הזורק לתוכו פטור:** 
+**ה"ג** דהא רבא דהוא: 
  ה"ג
 
 
@@ -61244,7 +61161,7 @@ Version (He): Vilna Edition (Segments: 531, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/131:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Eruvin/r/131:2)
 
 
-**** והא דגבי משתין ורק לא חשיב פיו מקום פטור. דאע"ג דאין פיו רחב ד' מ"מ מחשבתו משויא ליה מקום
+והא דגבי משתין ורק לא חשיב פיו מקום פטור. דאע"ג דאין פיו רחב ד' מ"מ מחשבתו משויא ליה מקום
 
 
 ###### Korban Netanel on Eruvin 131:3

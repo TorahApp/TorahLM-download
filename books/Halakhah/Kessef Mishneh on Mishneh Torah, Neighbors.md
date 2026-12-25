@@ -123,14 +123,6 @@ Version (He): Friedberg Edition (Segments: 54, License: unknown)
 **ואפילו במקום שלא נהגו לגדור בגנות.** פירושו שלא נהגו לגדור דהיינו סתם וכמקום שנהגו לגדור דמי ואע"פ שמתוך דברי רבינו בפרק זה נראה שהוא מפרש אוקימתא זו כפשטה אפשר ששני פירושים נאמרו בה ותרווייהו איתנהו: * [עיין בתי"ט פ"א דב"ב משנה ב']:
 
 
-###### Kessef Mishneh on Mishneh Torah, Neighbors 2:17:3
-
-[https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Neighbors/r/2:17:3](https://torahapp.org/share/book/Kessef%20Mishneh%20on%20Mishneh%20Torah%2C%20Neighbors/r/2:17:3)
-
-
-****
-
-
 
 ## Chapter 3
 

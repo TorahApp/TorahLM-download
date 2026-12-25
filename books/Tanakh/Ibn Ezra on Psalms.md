@@ -1992,7 +1992,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:1)
 
 
-**אלהים** – יש אומרים: כי צדיק פועל גם ישפוט אשר יזעום ה' בכל יום, והטעם הוא שופט תמיד. ולפי דעתי: כי **צדיק** תאר לשופט.<b>
+**אלהים** – יש אומרים: כי צדיק פועל גם ישפוט אשר יזעום ה' בכל יום, והטעם הוא שופט תמיד. ולפי דעתי: כי **צדיק** תאר לשופט.
 
 
 ###### Ibn Ezra on Psalms 7:12:2
@@ -2000,7 +2000,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:2)
 
 
-ואל זועם</b> – השם **בכל יום** קשור עם הפסוק שהוא אחריו, **אם לא ישוב**ותחסור מלת אשר, כמו: להתחזק עם לבבם שלם, כאילו הוא **ואם לא ישוב** אשר **חרבו ילטוש.** ויש אומרים: **כי אל** – כמו אלה, על דרך: אל נולדו להרפא.
+ואל זועם – השם **בכל יום** קשור עם הפסוק שהוא אחריו, **אם לא ישוב** ותחסור מלת אשר, כמו: להתחזק עם לבבם שלם, כאילו הוא **ואם לא ישוב** אשר **חרבו ילטוש.** ויש אומרים: **כי אל** – כמו אלה, על דרך: אל נולדו להרפא.
 
 
 ###### Ibn Ezra on Psalms 7:12:3
@@ -2008,7 +2008,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:12:3)
 
 
-ותשוב מלת **אל** למלת **רשעים**שהיא למעלה.
+ותשוב מלת **אל** למלת **רשעים** שהיא למעלה.
 
 
 
@@ -2095,7 +2095,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:17:1)
 
 
-**ישוב** – העמל שחשב שב **בראשו** ובעבור שהזכיר קדקדו, אמר**ירד** כי הגזרות באות מהשמים, בעבור **חמסו.**
+**ישוב** – העמל שחשב שב **בראשו** ובעבור שהזכיר קדקדו, אמר **ירד** כי הגזרות באות מהשמים, בעבור **חמסו.**
 
 
 
@@ -2106,7 +2106,7 @@ And the word Make straight (הַיְשַׁר - *hay'shar*) is [an imperative for
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Psalms/r/7:18:1)
 
 
-**אודה** – שדן דין צדקו והזכיר **עליון**כנגד **ירד.**
+**אודה** – שדן דין צדקו והזכיר **עליון** כנגד **ירד.**
 
 
 

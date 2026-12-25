@@ -4418,8 +4418,7 @@ AND HE HID THE BOOK OF REMEDIES. For they had a Book of Remedies, in which were 
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Pesachim/r/7:20:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Pesachim/r/7:20:1)
 
 
-****
- שמקריבין בט"ז בניסן:
+שמקריבין בט"ז בניסן:
 
 
 

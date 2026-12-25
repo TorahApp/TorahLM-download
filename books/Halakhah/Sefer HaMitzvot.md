@@ -29,7 +29,7 @@ Version (En): Sefaria Edition 2021, Translated by Rabbi Francis Nataf (Segments:
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_Translator%27s%20Introduction/r/1](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_Translator%27s%20Introduction/r/1)
 
 
-**המאמר**הזה הנכבד חברו הרב המובהק המאור הגדול המאיר עיני הגולה מרנא ורבנא **משה** עבד האלהים בן הרב הנכבד ר' **מיימון** ז"ל , ויסדו ליסוד קיים והעמידו לעמוד חזק לבנות עליו הבנין הטוב הבנוי לתלפיות שהכל פונין אליו, הוא חבורו השלם המכונה **משנה תורה**, הכולל משפטי הדת בלשון קצר ובשפה ברורה, וחבר זה בלשון הגרי, למען לא יחובר עם חבורו הגדול אע"פ שהוא כפתיחה אליו, כי לא בחר להזכיר בו התלות פסקי מצותיו ודיניו בסברות חכמי התלמוד, אבל יקח כלו דרך קבלה ופירוש מקובל על כתובי תורה מפי משה רבינו מהר סיני, לא שנבחרו מדעות אנשים וחוברו דדך סברא והקש, או שהיו דברים היה מחלוקת בהם בין החכמים ויצטרך לחזק דבריו בסברא והכרעה, כדי שלא יספק אחד באמתתם, עד שלא יצטרך עם ספרו לדבר מעניני התורה זולת ספר תורת השם, הוא ספר משה רבינו, וכל זמן שיתעסקו אנשי אומתנו בתלמוד ובספרים המחוברים עליו יהיה המאמר הזה לעדות נאמנה על יושר דרכיו ואמתת דבריו:
+**המאמר** הזה הנכבד חברו הרב המובהק המאור הגדול המאיר עיני הגולה מרנא ורבנא **משה** עבד האלהים בן הרב הנכבד ר' **מיימון** ז"ל , ויסדו ליסוד קיים והעמידו לעמוד חזק לבנות עליו הבנין הטוב הבנוי לתלפיות שהכל פונין אליו, הוא חבורו השלם המכונה **משנה תורה**, הכולל משפטי הדת בלשון קצר ובשפה ברורה, וחבר זה בלשון הגרי, למען לא יחובר עם חבורו הגדול אע"פ שהוא כפתיחה אליו, כי לא בחר להזכיר בו התלות פסקי מצותיו ודיניו בסברות חכמי התלמוד, אבל יקח כלו דרך קבלה ופירוש מקובל על כתובי תורה מפי משה רבינו מהר סיני, לא שנבחרו מדעות אנשים וחוברו דדך סברא והקש, או שהיו דברים היה מחלוקת בהם בין החכמים ויצטרך לחזק דבריו בסברא והכרעה, כדי שלא יספק אחד באמתתם, עד שלא יצטרך עם ספרו לדבר מעניני התורה זולת ספר תורת השם, הוא ספר משה רבינו, וכל זמן שיתעסקו אנשי אומתנו בתלמוד ובספרים המחוברים עליו יהיה המאמר הזה לעדות נאמנה על יושר דרכיו ואמתת דבריו:
 
 
 ###### Sefer HaMitzvot, Introductions, Translator's Introduction 2
@@ -45,7 +45,7 @@ Version (En): Sefaria Edition 2021, Translated by Rabbi Francis Nataf (Segments:
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_Translator%27s%20Introduction/r/3](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_Translator%27s%20Introduction/r/3)
 
 
-**ואחרי**אשר העתקתיו קודם שהשלמתי לבדוק אותו ולחפש אחריו, ואשמע מדבר כי העתיקו' הנשיא הנכבד החכם בשתי לשונות בקי ובקי בהם וצח בדבור ובמליצה, השר הגדול רבי אברהם הלוי בן חסדאי נר"ו, אמרתי בלבי להעביר העתקתי מפני רעותה הטובה ממנה, ואין טוב מהיות כל איש מכיר ערכו ומעלתו בחכמה ודעת וידבר כפיהם, וישלח ידו במה שהיא מגעת, והאדם מתקנא בחבירו לא בידוע ומפורסם במעלה גדולה בכל ענין, וגדול ממנו בחכמה ובמנין. ואחר הימים הובאה אלי ההעתקה הצחה ההיא, ושבחתי עצמי בראותי צחות לשונה ונועם מליצתה על טוב עצתי בהעלימי העתקתי, ונחמתי כי נמלכתי לעשותה:
+**ואחרי** אשר העתקתיו קודם שהשלמתי לבדוק אותו ולחפש אחריו, ואשמע מדבר כי העתיקו' הנשיא הנכבד החכם בשתי לשונות בקי ובקי בהם וצח בדבור ובמליצה, השר הגדול רבי אברהם הלוי בן חסדאי נר"ו, אמרתי בלבי להעביר העתקתי מפני רעותה הטובה ממנה, ואין טוב מהיות כל איש מכיר ערכו ומעלתו בחכמה ודעת וידבר כפיהם, וישלח ידו במה שהיא מגעת, והאדם מתקנא בחבירו לא בידוע ומפורסם במעלה גדולה בכל ענין, וגדול ממנו בחכמה ובמנין. ואחר הימים הובאה אלי ההעתקה הצחה ההיא, ושבחתי עצמי בראותי צחות לשונה ונועם מליצתה על טוב עצתי בהעלימי העתקתי, ונחמתי כי נמלכתי לעשותה:
 
 
 ###### Sefer HaMitzvot, Introductions, Translator's Introduction 4
@@ -53,7 +53,7 @@ Version (En): Sefaria Edition 2021, Translated by Rabbi Francis Nataf (Segments:
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_Translator%27s%20Introduction/r/4](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_Translator%27s%20Introduction/r/4)
 
 
-**עוד**עיינתי בדברי המאמר ואבינה בו, כי הועתק מטופס ראשון היו בו סברות רבות חזר בו הרב ושנה בו דברים והחליף בו מאמרים, לפי מה שנמצא בספר שהובא לי משם, שהוא מסכים בכל דבריו והולך בדרך חבורו הגדול ובסדורו, על כן קיימתי העתקתי ואשימה עיני עליה לדקדק אותה ולחזק בדקה כפי השגת יד שכלי, והמתקן אחרי, גבור בארץ יהיה זרעו, ישא ברכה מאת ה' וצדקה מאלהי ישעו:
+**עוד** עיינתי בדברי המאמר ואבינה בו, כי הועתק מטופס ראשון היו בו סברות רבות חזר בו הרב ושנה בו דברים והחליף בו מאמרים, לפי מה שנמצא בספר שהובא לי משם, שהוא מסכים בכל דבריו והולך בדרך חבורו הגדול ובסדורו, על כן קיימתי העתקתי ואשימה עיני עליה לדקדק אותה ולחזק בדקה כפי השגת יד שכלי, והמתקן אחרי, גבור בארץ יהיה זרעו, ישא ברכה מאת ה' וצדקה מאלהי ישעו:
 
 
 
@@ -64,7 +64,7 @@ Version (En): Sefaria Edition 2021, Translated by Rabbi Francis Nataf (Segments:
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/1](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/1)
 
 
-**מפני**שקדם לנו החבור המפורסם אשר קראנו אותו פירוש המשנה, והיתה כוונתנו בחבור ההוא לקצר ביאור ההלכה מן המשנה, ולא היתה בו כוונתנו להשלים דין כל מצוה ולהביא כל מה שיצטרך מאסור ומותר וחיוב ופטור, כמו שיתבאר למי שישתדל באותו החבור. ראיתי ג"כ שאחבר חבור יכלול כל דיני התורה ומשפטיה עד שלא יהיה דבר חסר ממנו, ושאעשה בו דבר שהוא מנהגי לעשותו, לעזוב זכרון המחלוקת והמאמרים הנדחים, ושלא אביא בו כי אם הלכה פסוקה, ושיהיה החבור ההוא כולל כל דיני תורת משה מה שצריך בזמן הגלות ומה שאיננו צריך. והיה הנאות אצלי להפיל ממנו האריכות והסמיכות בזכרון בעל הקבלה, עד שלא אומר דברי ר' פלוני ולא ר' פלוני אומר כך וכך בכל מאמר, אבל אזכיר חכמי המשנה וחכמי התלמוד ע"ה זכרון כולל בתחלת החבור, ואומר כי דיני התורה כלם והיא תורה שבעל פה מקובלים מפלוני ומפלוני עד עזרא עד משה רבינו, ואזכור עם כל אחד ואחד מי שמקבלים ממנו, כל זה לבקשת הקצור. וכן ראיתי שלא אחברהו בלשון ספרי הנבואה לפי שהלשון ההוא קצר בידינו מהשלים עניני הדינים בו. וכן לא אחברהו בלשון התלמוד לפי שלא יבינוהו מאנשי אומתנו כי אם יחידים, ומלות ממנו זרות וקשות אפילו לבקיאים בתלמוד, אבל אחברהו בלשון המשנה כדי שיקל זה לרוב, ואשלים בו כל מה שהתאמת והתברר ממאמרי התורה עד שלא יחסר שום שאלה צריכה שלא אזכרה, או אזכור שרש תצא ממנו השאלה ההיא מהר מבלתי עיון דק, כי כוונתי בו גם כן הקצור עם הכללות, עד שימצא בו כל מה שימצא במשנה ובתלמוד וספרא וספרי ותוספתא, וכל מה שהוציאו הגאונים המתאחרים ובארו ופירשו מאסור ומותר טמא וטהור פסול וכשר חייב ופטור משלם ואינו משלם נשבע ופטור מלישבע, ובכלל שלא יצטרך עמו אחר התורה ספר אחר זולתו לדעת ממנו דבר שיצטרך בכל התורה בין מדאורייתא בין מדרבנן:
+**מפני** שקדם לנו החבור המפורסם אשר קראנו אותו פירוש המשנה, והיתה כוונתנו בחבור ההוא לקצר ביאור ההלכה מן המשנה, ולא היתה בו כוונתנו להשלים דין כל מצוה ולהביא כל מה שיצטרך מאסור ומותר וחיוב ופטור, כמו שיתבאר למי שישתדל באותו החבור. ראיתי ג"כ שאחבר חבור יכלול כל דיני התורה ומשפטיה עד שלא יהיה דבר חסר ממנו, ושאעשה בו דבר שהוא מנהגי לעשותו, לעזוב זכרון המחלוקת והמאמרים הנדחים, ושלא אביא בו כי אם הלכה פסוקה, ושיהיה החבור ההוא כולל כל דיני תורת משה מה שצריך בזמן הגלות ומה שאיננו צריך. והיה הנאות אצלי להפיל ממנו האריכות והסמיכות בזכרון בעל הקבלה, עד שלא אומר דברי ר' פלוני ולא ר' פלוני אומר כך וכך בכל מאמר, אבל אזכיר חכמי המשנה וחכמי התלמוד ע"ה זכרון כולל בתחלת החבור, ואומר כי דיני התורה כלם והיא תורה שבעל פה מקובלים מפלוני ומפלוני עד עזרא עד משה רבינו, ואזכור עם כל אחד ואחד מי שמקבלים ממנו, כל זה לבקשת הקצור. וכן ראיתי שלא אחברהו בלשון ספרי הנבואה לפי שהלשון ההוא קצר בידינו מהשלים עניני הדינים בו. וכן לא אחברהו בלשון התלמוד לפי שלא יבינוהו מאנשי אומתנו כי אם יחידים, ומלות ממנו זרות וקשות אפילו לבקיאים בתלמוד, אבל אחברהו בלשון המשנה כדי שיקל זה לרוב, ואשלים בו כל מה שהתאמת והתברר ממאמרי התורה עד שלא יחסר שום שאלה צריכה שלא אזכרה, או אזכור שרש תצא ממנו השאלה ההיא מהר מבלתי עיון דק, כי כוונתי בו גם כן הקצור עם הכללות, עד שימצא בו כל מה שימצא במשנה ובתלמוד וספרא וספרי ותוספתא, וכל מה שהוציאו הגאונים המתאחרים ובארו ופירשו מאסור ומותר טמא וטהור פסול וכשר חייב ופטור משלם ואינו משלם נשבע ופטור מלישבע, ובכלל שלא יצטרך עמו אחר התורה ספר אחר זולתו לדעת ממנו דבר שיצטרך בכל התורה בין מדאורייתא בין מדרבנן:
 
 
 Since we have already put out the famous composition that we called the Commentary on the Mishnah - and it was our intention in that composition to briefly explain the law from the Mishnah, but our intention was not to be exhaustive in the laws of each commandment, nor to bring all that is necessary about what is forbidden or permissible and obligated or exempt, as is clear to one who carefully studies that composition - I have also seen fit to write a composition that includes all of the laws of the Torah and their regulations, such that nothing be missing from it. And in it, I will follow my custom of leaving out mention of disagreements and rejected statements. Rather, I will only bring the final law. This composition will include all of the laws of Moshe's Torah - those that are necessary during the time of exile and those that are not necessary. I have also found it proper to remove the lengthiness and authority [involved] in mentioning those that possessed traditions, such that I will not say, "these are the words of Rabbi x," or "Rabbi y says this and that" about each statement. Rather I will more generally mention the sages of the Mishnah and the sages of the Talmud, peace be upon them, at the beginning of the composition. I will mention that all of the regulations of the Torah - and that is the oral (orally transmitted) Torah - were passed down from x and from y, up until Ezra and up until our teacher, Moshe. And with each and every one, I will mention those that received it from him. All of this is for the sake of brevity. And I also saw fit not to write it in the parlance of the books of prophecy (Biblical Hebrew), because that parlance is too limited, in order for us to use it in explaining all the content of the laws. And I will also not write it in the parlance of the Talmud, since only a few among the people of our nation would understand it; and since some of its words are foreign or difficult even for those who are experts in Talmud. Rather I will write it in the parlance of the Mishnah, in order to make it simpler for most people. In it, I will include everything that has been certified and clarified about the Torah's words - such that there not be any imperative question missing, which I will not address or not [at least] address the root from which the question stems, [so that it can be seen] quickly without [requiring] in-depth study. For my intention in this is both brevity and completeness; such that everything be found in it that is found in the Mishnah, the Talmud, the Sifra, the Sifrei and the Tosefta - and that which the later Geonim deduced, clarified and explained - about that which is forbidden or permissible, impure or pure, disqualified or fit, obligated or exempt, requiring payment or not requiring payment and requiring an oath or being exempted from an oath. In general, [it will be written so] that in order to know any matter from the Torah that one needs - whether from the Torah [itself] or rabbinic - he not need any other book after the Torah besides it.
@@ -75,7 +75,7 @@ Since we have already put out the famous composition that we called the Commenta
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/2](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/2)
 
 
-**וכאשר**כוונתי בדעתי התכלית הזאת, שמתי מחשבתי באיזה פנים אחלק החבור ושעריו, איך ראוי שיהיה, אם אחלקה כמו חלוק המשנה ויספיק לו דרכו, או אם אחלקהו חלוק אחר ואקדים מה שיחייב העיון שהוא היותר ראוי והיותר נקל ללמוד. ונראה לי שהטוב שתהיה חלוקתו שיושם הלכות הלכות מקום מסכתות המשנה, עד שיאמר בו הלכות סוכה הלכות לולב הלכות תפילין הלכות ציצית הלכות מזוזה, ושאחלק הכלל לפרקים והלכות כמו שתעשה המשנה, עד שיהיה דרך משל בהלכות תפילין פרק ראשון ושני ושלישי , וכל פרק נחלק להלכות כדי שיהיה נקל לדעת אותו על פה למי שירצה או לזכור דבר ממנו, והוא מבואר כי בהיות החלוקה כן, שהמצוה אחת עשה או לא תעשה אין ראוי לחלק דיניה בשני ענינים, אבל כל מה שיצטרך בה מן החלוקה יהיה בפרקים שבאותו הכלל, ופעמים יהיה בכלל האחד מספר כמה מן המצות, אם בעבור שיהיה להם ענין אחד שיכללם, או שיהיו המצות בכוונה אחת, ואומר דרך משל כי כשאדבר בע"א ואזכיר בזה הכלל הלכות ע"א, הנה אחבר בו דיני מצות רבות מסית ומדיח ומעביר למולך ומתנבא בשמה ועובד אותה וזולת אלו ממה שהוא מן המצות בענין ע"א לבד, וכן כשאומר הלכות אסורי מזבח אדבר בכלל ההוא על שאור ודבש ובעלי מומין ואתנן זונה ומחיר כלב והדומה להם, כי אלו המצות כלם יש להם ענין אחד יכללם, והוא שהם דברים שנאסרה הקרבתם:
+**וכאשר** כוונתי בדעתי התכלית הזאת, שמתי מחשבתי באיזה פנים אחלק החבור ושעריו, איך ראוי שיהיה, אם אחלקה כמו חלוק המשנה ויספיק לו דרכו, או אם אחלקהו חלוק אחר ואקדים מה שיחייב העיון שהוא היותר ראוי והיותר נקל ללמוד. ונראה לי שהטוב שתהיה חלוקתו שיושם הלכות הלכות מקום מסכתות המשנה, עד שיאמר בו הלכות סוכה הלכות לולב הלכות תפילין הלכות ציצית הלכות מזוזה, ושאחלק הכלל לפרקים והלכות כמו שתעשה המשנה, עד שיהיה דרך משל בהלכות תפילין פרק ראשון ושני ושלישי , וכל פרק נחלק להלכות כדי שיהיה נקל לדעת אותו על פה למי שירצה או לזכור דבר ממנו, והוא מבואר כי בהיות החלוקה כן, שהמצוה אחת עשה או לא תעשה אין ראוי לחלק דיניה בשני ענינים, אבל כל מה שיצטרך בה מן החלוקה יהיה בפרקים שבאותו הכלל, ופעמים יהיה בכלל האחד מספר כמה מן המצות, אם בעבור שיהיה להם ענין אחד שיכללם, או שיהיו המצות בכוונה אחת, ואומר דרך משל כי כשאדבר בע"א ואזכיר בזה הכלל הלכות ע"א, הנה אחבר בו דיני מצות רבות מסית ומדיח ומעביר למולך ומתנבא בשמה ועובד אותה וזולת אלו ממה שהוא מן המצות בענין ע"א לבד, וכן כשאומר הלכות אסורי מזבח אדבר בכלל ההוא על שאור ודבש ובעלי מומין ואתנן זונה ומחיר כלב והדומה להם, כי אלו המצות כלם יש להם ענין אחד יכללם, והוא שהם דברים שנאסרה הקרבתם:
 
 
 And once I had the intention of this purpose in mind, I gave thought to which way I should divide this composition and its sections. Would it be more fitting if I divided it according to the division of the Mishnah and let its approach suffice? Or should I divide it differently and arrange its sequence according to what is required for its analysis, so it would lend itself more easily to study? And it appears to me that it would be best for its division to be according to the various laws instead of the tractates of the Mishnah - such that one would say, the Laws of the Sukkah; the Laws of Tefillin; the Laws of of Tzitzit; and the Laws of the Mezuzah - and that I divide the topic into chapters and laws, as is done in the Mishnah. So, by way of illustration, there would be a first, second and third chapter in the Laws of Tefillin; and each chapter would be divided into laws. In this way, one who so desires may more easily memorize it or call up an item from memory. And it is clear that since the division is in this way - whether it is a positive or negative commandment, it would not be fitting to divide its laws into two topics. Rather anything that needs to be subdivided will be included in [different] chapters within that category. So sometimes there will be several commandments within one category - whether because one topic unites them or whether because the commandments have the same intent. So, for example, when I speak about idolatry, I will call the category, the Laws of Idolatry and I will attach many laws of many commandments to it: The inciter and the instigator; one who passes another to Molekh; one who prophesies in its name; one who worships it; and other commandments besides this that pertain exclusively to idolatry. And likewise when I discuss the laws of prohibitions of the altar, I will speak about leaven and honey; animals with defects; the wage of a prostitute and the sale revenue of a dog; and that which is similar to them in this category. For all of these commandments have one thing which unifies them, and that is that they are all things that are forbidden as sacrifices.
@@ -86,7 +86,7 @@ And once I had the intention of this purpose in mind, I gave thought to which wa
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/3](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/3)
 
 
-**ומפני**זאת הכוונה באתי וראיתי שהוא ראוי שאשים תחלה בפתיחת הספר מספר המצות כלם עשה ולא תעשה עד שתבוא חלוקת הספר על כללם, ולא תמלט מצוה שלא נשלים הדבור בדיניה, אם בפרט כמו סוכה ולולב וציצית, כי כל אחת מהן סובלת הדבור בפרט, או על כלל מצות מהם כמו שזכרנו אחר שנמנה אותם, ונאמר שהלכות ע"א אלו יש להם כך וכך מצות עשה והם אלו ואלו, וכך וכך מצות לא תעשה והם אלו ואלו, זה כלו להשמר שלא יעדר ממנו דבר שלא אדבר בו, ובזכרי כל המצות במספר הייתי בטוח מזה:
+**ומפני** זאת הכוונה באתי וראיתי שהוא ראוי שאשים תחלה בפתיחת הספר מספר המצות כלם עשה ולא תעשה עד שתבוא חלוקת הספר על כללם, ולא תמלט מצוה שלא נשלים הדבור בדיניה, אם בפרט כמו סוכה ולולב וציצית, כי כל אחת מהן סובלת הדבור בפרט, או על כלל מצות מהם כמו שזכרנו אחר שנמנה אותם, ונאמר שהלכות ע"א אלו יש להם כך וכך מצות עשה והם אלו ואלו, וכך וכך מצות לא תעשה והם אלו ואלו, זה כלו להשמר שלא יעדר ממנו דבר שלא אדבר בו, ובזכרי כל המצות במספר הייתי בטוח מזה:
 
 
 And because of this intention, I came to the conclusion and saw fit that I first write a list of all the commandments - both positive and negative - at the beginning of the book before I divide the book into their categories, so that no commandment escape without completing the discussion of its laws: Whether a specific discussion like that of sukkah or lulav or tzitzit - for each one of these warrant a specific discussion - or whether within a category of commandments like those which we mentioned. In that case - after we have mentioned [the category] - we shall say that these laws of idolatry have x positive commandments and these and those are them; and y negative commandments and these and those are them. All of this is to make sure that no matter is absent from [the composition], such that I not speak about it. And by mentioning all of the commandments by number, I will be sure about this.
@@ -97,7 +97,7 @@ And because of this intention, I came to the conclusion and saw fit that I first
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/4](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/4)
 
 
-**ואחר**שנשלם לי זה הענין והשתדלתי לעשות הספר ולזכור המצות כלם זכרון מוחלט ומספרם בפתיחת הספר, התעוררתי אל השרש שכבר עלה בדעתי זה שנים רבות, והוא במה שמונין מנין המצות הנה נשתבשו בו רבים בענינם לא אוכל ספר גודל גנותם, כי כל מי שהשתדל למנותם או לחבר ספר מדבר מהכוונה הזאת, נמשכו כלם אחר דברי בעל הלכות גדולות ולא נטו מכוונתו במספרם כי אם נטיה קטנה, כאילו הם כולם עמדו אצל מאמר האיש, עד שבעל ספר המצות המפורסם ראיתי שהרגיש על חלק קטן משבושי בעל הלכות גדולות והרחיק שימנה בקור חולים ונחום אבלים כמו שמנה בעל הלכות, ומה שהרחיק הוא רחוק אבל הביא יותר רחוק ממנו ונמשך אחריו במה שהוא יותר מגונה כמו שהתבאר למי שיעיין במאמרנו זה. ויודע האל יתברך ודי בו עדות כי אני כל מה שהשתכלתי בשבושם במה שימנו והיותם מונים מה שנראה בתחלת המחשבה שאין ראוי למנותו, נמשכו קצתם אחר קצתם בזה מבלתי השתכלות גדול, וזה אצלי קשי מזלנו. ונתאמת אצלי חיוב יעוד אשר יעדנו ותהי לכם חזות הכל כדברי הספר החתום אשר יתנו אותו אל יודע ספר לאמר קרא נא זה ואמר לא אוכל כי חתום הוא:
+**ואחר** שנשלם לי זה הענין והשתדלתי לעשות הספר ולזכור המצות כלם זכרון מוחלט ומספרם בפתיחת הספר, התעוררתי אל השרש שכבר עלה בדעתי זה שנים רבות, והוא במה שמונין מנין המצות הנה נשתבשו בו רבים בענינם לא אוכל ספר גודל גנותם, כי כל מי שהשתדל למנותם או לחבר ספר מדבר מהכוונה הזאת, נמשכו כלם אחר דברי בעל הלכות גדולות ולא נטו מכוונתו במספרם כי אם נטיה קטנה, כאילו הם כולם עמדו אצל מאמר האיש, עד שבעל ספר המצות המפורסם ראיתי שהרגיש על חלק קטן משבושי בעל הלכות גדולות והרחיק שימנה בקור חולים ונחום אבלים כמו שמנה בעל הלכות, ומה שהרחיק הוא רחוק אבל הביא יותר רחוק ממנו ונמשך אחריו במה שהוא יותר מגונה כמו שהתבאר למי שיעיין במאמרנו זה. ויודע האל יתברך ודי בו עדות כי אני כל מה שהשתכלתי בשבושם במה שימנו והיותם מונים מה שנראה בתחלת המחשבה שאין ראוי למנותו, נמשכו קצתם אחר קצתם בזה מבלתי השתכלות גדול, וזה אצלי קשי מזלנו. ונתאמת אצלי חיוב יעוד אשר יעדנו ותהי לכם חזות הכל כדברי הספר החתום אשר יתנו אותו אל יודע ספר לאמר קרא נא זה ואמר לא אוכל כי חתום הוא:
 
 
 But after I decided about this matter and began my efforts to write this book and mention all of the commandments plainly at the beginning of the book - according to their count - I was disturbed by a root issue that has been on my mind for many years. And that is that those that have listed the commandments have confused many matters, such that I cannot even recount the greatness of their disgrace. For all who begin to list them or to write a book that speaks about this intent are all drawn after the words of the author of the Halakhot Gedolot (Behag). And they all only differed from his approach a tiny bit in their counts, as if they were all frozen in front of this man's word. This is so much the case that I saw that the author of the famous Sefer HaMitzvot (of Rav Chefetz Gaon) noticed a small part of the confusion of the Behag and pushed away the counting - which the Behag had done - of visiting the sick and comforting the mourners; yet while what he pushed off was indeed off, he himself added things that were even further off. Moreover, he followed him in things that were worse, as will be clear to the one who studies our essay here. And God, may He blessed, knows, and His testimony is enough, that all that I have seen about their confusion - that they count things that one can see are not fit to be counted from the very first observation, and that they have followed each other without much observation - is a terrible misfortune to me. And to me, it has actualized the need for the [prophetic statement] to be fulfilled: "So that all prophecy has been to you like the words of a sealed document; if it is handed to one who can read and he is asked to read it, he will say, 'I can’t, because it is sealed'" (Isaiah 29:11).
@@ -108,7 +108,7 @@ But after I decided about this matter and began my efforts to write this book an
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/5](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/5)
 
 
-**וכן**כל מה ששמעתי האזהרות רבות המספר המחוברות אצלנו בארץ ספרד, נהפכו עלי צירי למה שאראה אותו מפרסום הענין והגלותו, ואם אין להאשימם כי מחבריהם היו משוררים לא רבנים והראוי להם מצד מלאכתם השלימוה מערבות המאמר וימי הסדור, אבל במובן מהדברים נמשכו בו אחר בעל הלכות גדולות וזולתו מהרבנים המתאחרים. וכאשר התבוננתי בזה וידעתי פרסום הענין הזה בידי ההמון, ידעתי כי אם אזכור אני המנין האמתי שראוי שימנה זכרון מוחלט מבלתי ראיה, הנה הקורא הראשון שיקראהו יחייב במחשבתו שזה טעות, ותהיה ראית הטעות אצלו ראותו בחלוף מה שזכר פלוני ופלוני, כי זהו בכל רוב אנשי הסגולה בזמננו זה כי לא יבחנו המאמר בענינו אבל בהסכימו למאמר מי שקדם בלתי בחינת המאמר הקודם , כל שכן ההמון:
+**וכן** כל מה ששמעתי האזהרות רבות המספר המחוברות אצלנו בארץ ספרד, נהפכו עלי צירי למה שאראה אותו מפרסום הענין והגלותו, ואם אין להאשימם כי מחבריהם היו משוררים לא רבנים והראוי להם מצד מלאכתם השלימוה מערבות המאמר וימי הסדור, אבל במובן מהדברים נמשכו בו אחר בעל הלכות גדולות וזולתו מהרבנים המתאחרים. וכאשר התבוננתי בזה וידעתי פרסום הענין הזה בידי ההמון, ידעתי כי אם אזכור אני המנין האמתי שראוי שימנה זכרון מוחלט מבלתי ראיה, הנה הקורא הראשון שיקראהו יחייב במחשבתו שזה טעות, ותהיה ראית הטעות אצלו ראותו בחלוף מה שזכר פלוני ופלוני, כי זהו בכל רוב אנשי הסגולה בזמננו זה כי לא יבחנו המאמר בענינו אבל בהסכימו למאמר מי שקדם בלתי בחינת המאמר הקודם , כל שכן ההמון:
 
 
 And likewise have all of the many *azharot* (liturgical renderings of the commandments) - that are composed here in the land of Spain that I have heard - seized me with pangs, upon seeing the fame of this matter and its spread. And even though they are not to be blamed, for their authors were poets and not rabbis - and from the angle of their craft, they fulfilled that which was appropriate for them, with the sweetness of the lyric and the beauty of the arrangement - yet they were drawn in their meaning after the Behag and the other later rabbis. And when I reflected upon this and realized the fame of the matter among the masses, I knew that if I mentioned the true count that is fitting to count plainly without proof, even the first reader to read it will be certain that it is a mistake. And he will see it as a mistake, since he will see that it is different than that which was mentioned by x and y. For this is what happens in our time among the 'treasured people' - that they do not examine a statement according to its content, but rather by whether the statement agrees with the statement of those who preceded him, without examining that earlier statement. All the more so is this the case with the masses.
@@ -119,7 +119,7 @@ And likewise have all of the many *azharot* (liturgical renderings of the comman
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/6](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/6)
 
 
-**ולכן**ראיתי שאקדים לפני החבור שזכרתי מאמר, והוא הספר הזה, שאבאר בו ענין המצות ואיך ראוי שימנו, ואביא ראיה על זה מכתובי התורה וממאמרי החכמים בפירוש, ואקדים שרשים ראויים לסמוך עליהם. במצות ובמספרם, וכשיתאמת מספרם במאמר הזה בראיה מבוארת אין ספק בה, אז יתבאר למי שיקראהו טעות כל מי שמנה חלוף מה שמנינו אנחנו. ואין אנחנו צריכין להשיב על כל אחד בפרט ולא לבאר טעותו, כי התועלת והתכלית המכוונת בזה המאמר תגיע למבקשיה בזולת זה. וזה כי אני אבאר המצות כלם ומספרם מצוה מצוה, ואביא ראיה על כל מה שיש בו ספק. ואין כוונתי בזה המאמר לבאר דין מצוה מן המצות אבל מספרם לבד, ואם אבאר מהם בעת שאזכרם אבאר אותו על צד באור השם, עד שידע זה הצווי או האזהרה על אי זה דבר הוא נופל, וכשתגיע ידיעת מספרם בראיה מזה המאמר אז אזכרם זכרון מוחלט בתחלת החבור הכולל כמה שזכרנו:
+**ולכן** ראיתי שאקדים לפני החבור שזכרתי מאמר, והוא הספר הזה, שאבאר בו ענין המצות ואיך ראוי שימנו, ואביא ראיה על זה מכתובי התורה וממאמרי החכמים בפירוש, ואקדים שרשים ראויים לסמוך עליהם. במצות ובמספרם, וכשיתאמת מספרם במאמר הזה בראיה מבוארת אין ספק בה, אז יתבאר למי שיקראהו טעות כל מי שמנה חלוף מה שמנינו אנחנו. ואין אנחנו צריכין להשיב על כל אחד בפרט ולא לבאר טעותו, כי התועלת והתכלית המכוונת בזה המאמר תגיע למבקשיה בזולת זה. וזה כי אני אבאר המצות כלם ומספרם מצוה מצוה, ואביא ראיה על כל מה שיש בו ספק. ואין כוונתי בזה המאמר לבאר דין מצוה מן המצות אבל מספרם לבד, ואם אבאר מהם בעת שאזכרם אבאר אותו על צד באור השם, עד שידע זה הצווי או האזהרה על אי זה דבר הוא נופל, וכשתגיע ידיעת מספרם בראיה מזה המאמר אז אזכרם זכרון מוחלט בתחלת החבור הכולל כמה שזכרנו:
 
 
 Hence I saw fit to preface the composition that I mentioned with an essay. And that is this essay that explains the topic of the commandments and how it is fit to count them. And I will bring proofs about this from verses of the Torah and the statements of the Sages as [their] explanation. And I will begin with principles that are appropriate to rely upon concerning the commandments and their count. And when their number is validated in this essay with clear proof - that has no doubt - the mistake of all those who counted differently than our count will become clear. And we do not need to respond to each one specifically to explain his mistake. As, for those that seek it, the intended goal and purpose of this essay will be accomplished without it. And that is because I will explain all of the commandments and count them one one by one, and bring a proof about anything that may be questionable. And my intention in this essay is not to explain the laws of any of the commandments, but rather just their [inclusion in the] count. So if I explain something about them when I mention them, I will be explaining it only in terms of [its] designation, such that it be known what a particular command or prohibition is talking about. And once you arrive at knowing their count with their proofs from this essay, I will mention them plainly at the beginning of the general composition, as we mentioned.
@@ -130,7 +130,7 @@ Hence I saw fit to preface the composition that I mentioned with an essay. And t
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/7](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/7)
 
 
-**ואני**עתה מתחיל בזכרון השרשים שראוי לסמוך עליהם במספר המצות, והם י"ד שרשים. אחר שאקדים:
+**ואני** עתה מתחיל בזכרון השרשים שראוי לסמוך עליהם במספר המצות, והם י"ד שרשים. אחר שאקדים:
 
 
 So I will now begin to mention the principles that are appropriate to rely upon in the count of the commandments, and they are fourteen. But first I will preface:
@@ -141,7 +141,7 @@ So I will now begin to mention the principles that are appropriate to rely upon 
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/8](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/8)
 
 
-**כל**המצות שיכללם ספר התורה אשר נתן לנו האל יתע' הם תרי"ג מצות, מהן מצות עשה רמ"ח מספר איברי האדם, ומהן מצות לא תעשה שס"ה מספר ימי השנה השמשית. וזה המספר נזכר במצות בתלמוד בסוף גמרא מכות (דף כ"ג:) אמרו תרי"ג מצות נאמרו לו למשה בסיני, שס"ה כנגד ימות החמה רמ"ח כנגד איבריו של אדם. ואמרו גם כן (תנחומא פרשת תצא) על דרך הדרש, כי היות מצות עשה מספר כל האיברים, כלומר כל אבר ואבר אומר לו עשה בי מצוה, והיות מצות לא תעשה מספר ימי השנה, כלומר כל יום ויום אומר לו לאדם אל תעשה בי עבירה. וזה מה שלא יסכל בו אחד ממי שמנה המצות, רוצה לומר שזהו מספרם, ואמנם נשתבשו בו שבוש גדול בזכרון הדברים המנויין כמו שיתבאר במאמר הזה, וזה מפני שנעלם מהם עניני אלו השרשים הי"ד:
+**כל** המצות שיכללם ספר התורה אשר נתן לנו האל יתע' הם תרי"ג מצות, מהן מצות עשה רמ"ח מספר איברי האדם, ומהן מצות לא תעשה שס"ה מספר ימי השנה השמשית. וזה המספר נזכר במצות בתלמוד בסוף גמרא מכות (דף כ"ג:) אמרו תרי"ג מצות נאמרו לו למשה בסיני, שס"ה כנגד ימות החמה רמ"ח כנגד איבריו של אדם. ואמרו גם כן (תנחומא פרשת תצא) על דרך הדרש, כי היות מצות עשה מספר כל האיברים, כלומר כל אבר ואבר אומר לו עשה בי מצוה, והיות מצות לא תעשה מספר ימי השנה, כלומר כל יום ויום אומר לו לאדם אל תעשה בי עבירה. וזה מה שלא יסכל בו אחד ממי שמנה המצות, רוצה לומר שזהו מספרם, ואמנם נשתבשו בו שבוש גדול בזכרון הדברים המנויין כמו שיתבאר במאמר הזה, וזה מפני שנעלם מהם עניני אלו השרשים הי"ד:
 
 
 All of the commandments that are included in the book of the Torah that was given to us by God, may He be blessed, are 613. Of that, there are 248 positive commandments, the number of a person's limbs; and 365 negative commandments, the number of days in the solar year. And this number is mentioned about the commandments at the end of the Gemara, Makkot (Makkot 23b). They said, "There were 613 commandments stated to Moshe at Sinai, 365 corresponding to the number of days in the solar year, and 248 corresponding to the number of a person’s limbs." And they also said in homiletical style (see Tanchuma, Ki Tetzeh) that since the positive commandments are the number of the limbs, it is to say that each and every limb is saying to one, "Do a commandment with me"; and since the negative commandments are the number of the days of the year, it is to say that each and every day is saying to a person, "Do not do a sin upon me." And this was not bumbled by anyone who counted the commandments, meaning that this is their number. However they were greatly confused in the mention of the things to be counted, as will be explained in this essay. And that is because they were not aware of the content of [all] these fourteen principles:
@@ -152,7 +152,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/9](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/9)
 
 
-**השרש הראשון**מהם שאין ראוי למנות בכלל הזה המצות שהם מדרבנן:
+**השרש הראשון** מהם שאין ראוי למנות בכלל הזה המצות שהם מדרבנן:
 
 
 **The first of these principles** is that it is inappropriate to count rabbinic commandments in this category.
@@ -163,7 +163,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/10](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/10)
 
 
-**השרש השני**שאין ראוי למנות כל מה שלמדין באחת משלש עשרה מדות שהתורה נדרשת בהן או ברבוי:
+**השרש השני** שאין ראוי למנות כל מה שלמדין באחת משלש עשרה מדות שהתורה נדרשת בהן או ברבוי:
 
 
 **The second principle** is that it is inappropriate to count anything that we learn from the thirteen hermeneutic principles through which the Torah is expounded or from a (formal technical) inclusion.
@@ -174,7 +174,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/11](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/11)
 
 
-**השרש השלישי**שאין ראוי למנות מצות שאין נוהגות לדורות:
+**השרש השלישי** שאין ראוי למנות מצות שאין נוהגות לדורות:
 
 
 **The third principle** is that it is inappropriate to count commandments that are not practiced for [all] generations.
@@ -185,7 +185,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/12](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/12)
 
 
-**השרש הרביעי**שאין ראוי למנות הצוויין הכוללים כל התורה:
+**השרש הרביעי** שאין ראוי למנות הצוויין הכוללים כל התורה:
 
 
 **The fourth principle** is that it is inappropriate to count commands that include the whole Torah.
@@ -196,7 +196,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/13](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/13)
 
 
-**השרש החמישי**שאין ראוי למנות טעם המצוה מצוה בפני עצמה:
+**השרש החמישי** שאין ראוי למנות טעם המצוה מצוה בפני עצמה:
 
 
 **The fifth principle** is that it is inappropriate to count the reason for a commandment as a commandment on its own.
@@ -207,7 +207,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/14](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/14)
 
 
-**השרש הששי**שהמצוה שיהיה בה עשה ולא תעשה, ראוי שימנה עשה שבה עם מצות עשה ולא תעשה שבה עם מצות לא תעשה:
+**השרש הששי** שהמצוה שיהיה בה עשה ולא תעשה, ראוי שימנה עשה שבה עם מצות עשה ולא תעשה שבה עם מצות לא תעשה:
 
 
 **The sixth principle** is that it is appropriate with a commandment that includes [both] a positive commandment and a negative commandment, to count the positive commandment in it with the positive commandments and the negative commandment in it with the negative commandments.
@@ -218,7 +218,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/15](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/15)
 
 
-**השרש השביעי**שאין ראוי למנות דקדוקי משפטי התורה:
+**השרש השביעי** שאין ראוי למנות דקדוקי משפטי התורה:
 
 
 **The seventh principle** is that it is inappropriate to count the details of the laws of the Torah.
@@ -229,7 +229,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/16](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/16)
 
 
-**השרש השמיני**שאין ראוי למנות שלילות החיוב עם האזהרה:
+**השרש השמיני** שאין ראוי למנות שלילות החיוב עם האזהרה:
 
 
 **The eighth principle** is that it is inappropriate to count the negation of a positive commandment with the negative commandments.
@@ -240,7 +240,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/17](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/17)
 
 
-**השרש התשיעי**שאין ראוי למנות הלאוין והעשה, אבל הדברים המוזהר מהן והמצווה בהם:
+**השרש התשיעי** שאין ראוי למנות הלאוין והעשה, אבל הדברים המוזהר מהן והמצווה בהם:
 
 
 **The ninth principle** is that it is inappropriate to count the [statements] of the negative commandments and the positive commandments, but rather the items prohibited by them or commanded by them.
@@ -251,7 +251,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/18](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/18)
 
 
-**השרש העשירי**שאין ראוי למנות ההקדמות שהן לתכלית אחת מן התכליות:
+**השרש העשירי** שאין ראוי למנות ההקדמות שהן לתכלית אחת מן התכליות:
 
 
 **The tenth principle** is that it is inappropriate to count preliminaries that are for one of various purposes.
@@ -262,7 +262,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/19](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/19)
 
 
-**השרש האחד עשר**שאין ראוי למנות חלקי המצוה בפרט חלק חלק בפ"ע כשיהיה המקובץ מהם מצוה אחת:
+**השרש האחד עשר** שאין ראוי למנות חלקי המצוה בפרט חלק חלק בפ"ע כשיהיה המקובץ מהם מצוה אחת:
 
 
 **The eleventh principle** is that it is inappropriate to count each of the parts of a commandment on its own, when their combination is one commandment.
@@ -273,7 +273,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/20](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/20)
 
 
-**השרש השנים עשר**שאין ראוי למנות חלקי מלאכה מן המלאכות שבא הצווי בעשייתם כל חלק וחלק בפני עצמו:
+**השרש השנים עשר** שאין ראוי למנות חלקי מלאכה מן המלאכות שבא הצווי בעשייתם כל חלק וחלק בפני עצמו:
 
 
 **The twelfth principle** is that it is inappropriate to count parts of work, that are required by a command, on their own.
@@ -284,7 +284,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/21](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/21)
 
 
-**השרש השלשה עשר**שהמצות לא ירבה מספרם כמספר הימים שתתחייב בהן המצוה ההיא:
+**השרש השלשה עשר** שהמצות לא ירבה מספרם כמספר הימים שתתחייב בהן המצוה ההיא:
 
 
 **The thirteenth principle** is that the count of commandments not be increased according to the number of days that one is obligated in that commandment.
@@ -295,7 +295,7 @@ All of the commandments that are included in the book of the Torah that was give
 [https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/22](https://torahapp.org/share/book/Sefer%20HaMitzvot/s/Introductions,_The%20Rambam%27s%20Introduction/r/22)
 
 
-**השרש הארבעה עשר**שאין ראוי למנות העמדת הגדרים*[*העונשים] במצות עשה:
+**השרש הארבעה עשר** שאין ראוי למנות העמדת הגדרים*[*העונשים] במצות עשה:
 
 
 **The fourteenth principle** is that it is inappropriate to count the enactment of fences [punishments] among the positive commandments.

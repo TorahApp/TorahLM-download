@@ -595,7 +595,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **יִשְׁתַּקְשְׁקוּן.** תִּרְגֵּם יוֹנָתָן: ״קָל נְקוּשׁ זַיְּנֵיהוֹן מִשְׁתְּמַע״, וְהוּא מִלְּשׁוֹן ״וְהֵשִׁיקוּ הַיְקָבִים״ (יואל ב:כד), ״כְּמַשַּׁק גֵּבִים״ (ישעיהו לג:ד), לְשׁוֹן ׳הַשְׁמָעַת קוֹל׳.
 
 
-**they shall clatter** Heb. יִשְׁתַּקְשְׁקוּן. *Jonathan*renders: The sound of the clattering of their weapons is heard. And that is from the expression (Joel 2:24) “And the vats shall roar (וְהֵשִׁיקוּ),” and (Isa. 33:4) “Like the roaring (כְּמַשַק) of the cisterns.” It is an expression of making a sound heard.
+**they shall clatter** Heb. יִשְׁתַּקְשְׁקוּן. *Jonathan* renders: The sound of the clattering of their weapons is heard. And that is from the expression (Joel 2:24) “And the vats shall roar (וְהֵשִׁיקוּ),” and (Isa. 33:4) “Like the roaring (כְּמַשַק) of the cisterns.” It is an expression of making a sound heard.
 
 
 ###### Rashi on Nahum 2:5:3

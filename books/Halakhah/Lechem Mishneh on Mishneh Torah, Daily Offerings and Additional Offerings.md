@@ -569,14 +569,6 @@ Version (He): Friedberg Edition (Segments: 99, License: unknown)
 **והשלחן ארכו י"ב טפחים וכו'.** פסק רבינו ז"ל כר"מ משום דכיון דהלכה כאבא שאול דהבזיכין היו בצד המערכה ולא עליה וכמו שנתבאר למעלה אם כן ע"כ הלכה כר"מ דאל"כ לא היו הבזיכין בצד המערכה דלר' יהודה כל השלחן מלא בלחם הפנים ולא נשאר מקום פנוי לבזיכין: * [וכן הקשה התוי"ט בפי"א מ"ה דמנחות וע"ש באריכות]:
 
 
-###### Lechem Mishneh on Mishneh Torah, Daily Offerings and Additional Offerings 5:9:4
-
-[https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:9:4](https://torahapp.org/share/book/Lechem%20Mishneh%20on%20Mishneh%20Torah%2C%20Daily%20Offerings%20and%20Additional%20Offerings/r/5:9:4)
-
-
-****
-
-
 
 ### Halakhah 10
 

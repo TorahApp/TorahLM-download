@@ -2031,7 +2031,7 @@ The Gemara challenges this explanation: **Say the latter clause** of the mishna:
 אֲמַר לֵיהּ אַבָּיֵי לְרַב יוֹסֵף: לֵימָא מָר וְרַבָּה בִּדְרַבִּי זֵירָא אָמַר רַב קָא מִפַּלְגִיתוּ, דְּאָמַר רַבִּי זֵירָא אָמַר רַב: הַשּׁוֹחֵט, צָרִיךְ שֶׁיִּתֵּן עָפָר לְמַטָּה וְעָפָר לְמַעְלָה, שֶׁנֶּאֱמַר: ״וְשָׁפַךְ אֶת דָּמוֹ וְכִסָּהוּ בֶּעָפָר״. ״עָפָר״ לֹא נֶאֱמַר, אֶלָּא ״בֶּעָפָר״ — מְלַמֵּד שֶׁהַשּׁוֹחֵט צָרִיךְ שֶׁיִּתֵּן עָפָר לְמַטָּה וְעָפָר לְמַעְלָה.
 
 
-**Abaye said to Rav Yosef: Let us say** that **the Master,** i.e., Rav Yosef, **and Rabba dispute** the following statement **that Rabbi Zeira** said that **Rav said, as Rabbi Zeira said** that **Rav said: One who slaughters** an undomesticated animal or bird is obligated to perform the mitzva of covering the blood, and therefore **he must place earth beneath** the blood **and earth above** it,**as it is stated: “And he shall pour out its blood and cover it in earth”** (Leviticus 17:13). It **is not stated:** Cover it with **earth, but “in earth,”** indicating that the blood must be concealed inside the earth. The verse thereby **teaches that one who slaughters** an animal **must place earth beneath and earth above** the blood.
+**Abaye said to Rav Yosef: Let us say** that **the Master,** i.e., Rav Yosef, **and Rabba dispute** the following statement **that Rabbi Zeira** said that **Rav said, as Rabbi Zeira said** that **Rav said: One who slaughters** an undomesticated animal or bird is obligated to perform the mitzva of covering the blood, and therefore **he must place earth beneath** the blood **and earth above** it, **as it is stated: “And he shall pour out its blood and cover it in earth”** (Leviticus 17:13). It **is not stated:** Cover it with **earth, but “in earth,”** indicating that the blood must be concealed inside the earth. The verse thereby **teaches that one who slaughters** an animal **must place earth beneath and earth above** the blood.
 
 
 ###### Beitzah 7b:22
@@ -2458,7 +2458,7 @@ The Gemara comments: **Let us say that Shmuel disagrees with his father, as Shmu
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: אֵין מוֹלִיכִין אֶת הַסּוּלָּם מִשּׁוֹבָךְ לְשׁוֹבָךְ, אֲבָל מַטֵּהוּ מֵחַלּוֹן לְחַלּוֹן. וּבֵית הִלֵּל מַתִּירִין.
 
 
-**MISHNA:** **Beit Shammai say: One may not carry a ladder,** which was used for reaching doves, **from one dovecote to another. However,** one may move it slightly so that **he tilts it from one window to another** in the same dovecote. **And Beit Hillel permit** even carrying a ladder from one dovecote to another.
+**MISHNA: Beit Shammai say: One may not carry a ladder,** which was used for reaching doves, **from one dovecote to another. However,** one may move it slightly so that **he tilts it from one window to another** in the same dovecote. **And Beit Hillel permit** even carrying a ladder from one dovecote to another.
 
 
 ###### Beitzah 9a:5
@@ -2469,7 +2469,7 @@ The Gemara comments: **Let us say that Shmuel disagrees with his father, as Shmu
 **גְּמָ׳** אָמַר רַב חָנָן בַּר אַמֵּי: מַחְלוֹקֶת בִּרְשׁוּת הָרַבִּים, דְּבֵית שַׁמַּאי סָבְרִי: הָרוֹאֶה אוֹמֵר לְהָטִיחַ גַּגּוֹ הוּא צָרִיךְ, וּבֵית הִלֵּל סָבְרִי: שׁוֹבָכוֹ מוֹכִיחַ עָלָיו. אֲבָל בִּרְשׁוּת הַיָּחִיד — דִּבְרֵי הַכֹּל מוּתָּר.
 
 
-**GEMARA:** **Rav Ḥanan bar Ami said:** This **dispute** applies only in a case where one moves the ladder **in the public domain, as Beit Shammai hold** that **one who sees** someone carrying his ladder will **say** to himself: **He** must **need** the ladder **to plaster his roof,** to prevent rainwater from dripping into his house. In other words, an onlooker will suspect him of performing prohibited labor on the Festival. **And Beit Hillel hold** that **his dovecote proves about him** that he is not moving the ladder for the purpose of a transgression, as it is evident that he is placing the ladder alongside the second dovecote, and everyone will understand his intention. **However, in the private domain,** where one will not be observed by strangers, **everyone agrees** that **it is permitted.**
+**GEMARA: Rav Ḥanan bar Ami said:** This **dispute** applies only in a case where one moves the ladder **in the public domain, as Beit Shammai hold** that **one who sees** someone carrying his ladder will **say** to himself: **He** must **need** the ladder **to plaster his roof,** to prevent rainwater from dripping into his house. In other words, an onlooker will suspect him of performing prohibited labor on the Festival. **And Beit Hillel hold** that **his dovecote proves about him** that he is not moving the ladder for the purpose of a transgression, as it is evident that he is placing the ladder alongside the second dovecote, and everyone will understand his intention. **However, in the private domain,** where one will not be observed by strangers, **everyone agrees** that **it is permitted.**
 
 
 ###### Beitzah 9a:6
@@ -2783,7 +2783,7 @@ It is with regard to this contradiction that **Rabbi Yoḥanan said: The** attri
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: לֹא יִטּוֹל אֶלָּא אִם כֵּן נִעְנַע מִבְּעוֹד יוֹם. וּבֵית הִלֵּל אוֹמְרִים: עוֹמֵד וְאוֹמֵר ״זֶה וָזֶה אֲנִי נוֹטֵל״.
 
 
-**MISHNA:** **Beit Shammai say: One may not take** fledgling doves from a dovecote on a Festival, **unless he shook** the ones he wished to take **while it was still day,** thereby preparing them. **And Beit Hillel say:** It is not necessary to shake; rather, it is sufficient if one **stands** the day before **and says: I** will **take this** fledgling **and that** one.
+**MISHNA: Beit Shammai say: One may not take** fledgling doves from a dovecote on a Festival, **unless he shook** the ones he wished to take **while it was still day,** thereby preparing them. **And Beit Hillel say:** It is not necessary to shake; rather, it is sufficient if one **stands** the day before **and says: I** will **take this** fledgling **and that** one.
 
 
 ###### Beitzah 10a:11
@@ -2794,7 +2794,7 @@ It is with regard to this contradiction that **Rabbi Yoḥanan said: The** attri
 **גְּמָ׳** אָמַר רַב חָנָן בַּר אַמֵּי: מַחְלוֹקֶת בִּבְרִיכָה רִאשׁוֹנָה, דְּבֵית שַׁמַּאי סָבְרִי: גָּזְרִינַן דִּלְמָא אָתֵי לְאִמְּלוֹכֵי.
 
 
-**GEMARA:** **Rav Ḥanan bar Ami said:** The **dispute** between Beit Shammai and Beit Hillel applies **to** the **first brood,** the first pair of fledglings hatched in the first month of the year from a pair of doves. Those fledglings are usually left in the nest and are not used for food. **As Beit Shammai hold: We issue a decree** prohibiting taking them, as **perhaps** on the Festival **he will come to reconsider** after handling them and decide to leave them in their place, in which case he has moved them unnecessarily. However, once he has already shaken them, there is no further concern that he might change his mind on the Festival itself.
+**GEMARA: Rav Ḥanan bar Ami said:** The **dispute** between Beit Shammai and Beit Hillel applies **to** the **first brood,** the first pair of fledglings hatched in the first month of the year from a pair of doves. Those fledglings are usually left in the nest and are not used for food. **As Beit Shammai hold: We issue a decree** prohibiting taking them, as **perhaps** on the Festival **he will come to reconsider** after handling them and decide to leave them in their place, in which case he has moved them unnecessarily. However, once he has already shaken them, there is no further concern that he might change his mind on the Festival itself.
 
 
 ###### Beitzah 10a:12
@@ -3141,7 +3141,7 @@ The Gemara answers: **Actually,** it is referring to a case **where there is** a
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: אֵין נוֹטְלִים אֶת הָעֱלִי לְקַצֵּב עָלָיו בָּשָׂר, וּבֵית הִלֵּל מַתִּירִין. בֵּית שַׁמַּאי אוֹמְרִים: אֵין נוֹתְנִין אֶת הָעוֹר לִפְנֵי הַדּוֹרְסָן. וְלֹא יַגְבִּיהֶנּוּ, אֶלָּא אִם כֵּן יֵשׁ עִמּוֹ כְּזַיִת בָּשָׂר, וּבֵית הִלֵּל מַתִּירִין.
 
 
-**MISHNA:** **Beit Shammai say: One may not take a large pestle** from a mortar, which is normally used for crushing wheat in the preparation of porridge, for any other purpose on a Festival, e.g., **to cut meat on it; and Beit Hillel permit** it. Likewise, **Beit Shammai say: One may not place** an unprocessed **hide before those who** will **tread on it,** as this constitutes the prohibited labor of tanning on a Festival. **And one may not lift** the hide from its place, as it is considered *muktze*, **unless there is an olive-bulk of meat on it,** in which case it may be carried on account of its meat; **and Beit Hillel permit** it in both cases.
+**MISHNA: Beit Shammai say: One may not take a large pestle** from a mortar, which is normally used for crushing wheat in the preparation of porridge, for any other purpose on a Festival, e.g., **to cut meat on it; and Beit Hillel permit** it. Likewise, **Beit Shammai say: One may not place** an unprocessed **hide before those who** will **tread on it,** as this constitutes the prohibited labor of tanning on a Festival. **And one may not lift** the hide from its place, as it is considered *muktze*, **unless there is an olive-bulk of meat on it,** in which case it may be carried on account of its meat; **and Beit Hillel permit** it in both cases.
 
 
 ###### Beitzah 11a:9
@@ -3320,7 +3320,7 @@ The Gemara answers: **There,** in the case of spreading out the hide, **the matt
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: אֵין מְסַלְּקִין אֶת הַתְּרִיסִין בְּיוֹם טוֹב, וּבֵית הִלֵּל מַתִּירִין אַף לְהַחְזִיר.
 
 
-**MISHNA:** **Beit Shammai say: One may not remove** the **shutters [*terisin*]** of a store **on a Festival,** due to the prohibition against building and demolishing. **And Beit Hillel permit** one not only to open the shutters, but **even to replace** them.
+**MISHNA: Beit Shammai say: One may not remove** the **shutters [*terisin*]** of a store **on a Festival,** due to the prohibition against building and demolishing. **And Beit Hillel permit** one not only to open the shutters, but **even to replace** them.
 
 
 ###### Beitzah 11b:4
@@ -3488,7 +3488,7 @@ One **Sage,** Beit Shammai, **holds** that **we issue a decree** and prohibit **
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: אֵין מוֹצִיאִין לֹא אֶת הַקָּטָן, וְלֹא אֶת הַלּוּלָב, וְלֹא אֶת סֵפֶר תּוֹרָה לִרְשׁוּת הָרַבִּים, וּבֵית הִלֵּל מַתִּירִין.
 
 
-**MISHNA:** **Beit Shammai say: One may carry out** on a Festival **neither a minor** child, **nor a *lulav*, nor a Torah Scroll into the public domain,** as none of these are required for the preparation of food; **and Beit Hillel permit** it.
+**MISHNA: Beit Shammai say: One may carry out** on a Festival **neither a minor** child, **nor a *lulav*, nor a Torah Scroll into the public domain,** as none of these are required for the preparation of food; **and Beit Hillel permit** it.
 
 
 ###### Beitzah 12a:3
@@ -3499,7 +3499,7 @@ One **Sage,** Beit Shammai, **holds** that **we issue a decree** and prohibit **
 **גְּמָ׳** תָּנֵי תַּנָּא קַמֵּיהּ דְּרַבִּי יִצְחָק בַּר אַבְדִּימִי: הַשּׁוֹחֵט עוֹלַת נְדָבָה בְּיוֹם טוֹב — לוֹקֶה.
 
 
-**GEMARA:** **The *tanna*** who reviews *mishnayot* **teaches** a *baraita* **before Rav Yitzḥak bar Avdimi: One who slaughters a gift offering on a Festival is flogged** for transgressing the prohibition: “No manner of work shall be done on them” (Exodus 12:16). Since this slaughtering was not performed for the purpose of eating, the action constitutes a prohibited labor on a Festival.
+**GEMARA: The *tanna*** who reviews *mishnayot* **teaches** a *baraita* **before Rav Yitzḥak bar Avdimi: One who slaughters a gift offering on a Festival is flogged** for transgressing the prohibition: “No manner of work shall be done on them” (Exodus 12:16). Since this slaughtering was not performed for the purpose of eating, the action constitutes a prohibited labor on a Festival.
 
 
 ###### Beitzah 12a:4
@@ -3667,7 +3667,7 @@ The Gemara explains why the *baraita* cannot be attributed to Beit Hillel. **If*
 **גְּמָ׳** קָא סָלְקָא דַּעְתָּךְ שֶׁהוּרְמוּ מֵהַיּוֹם וְשֶׁנִּשְׁחֲטוּ מֵהַיּוֹם, וְשֶׁהוּרְמוּ מֵאֶמֶשׁ וְשֶׁנִּשְׁחֲטוּ מֵאֶמֶשׁ. מַנִּי מַתְנִיתִין? לָא רַבִּי יוֹסֵי וְלָא רַבִּי יְהוּדָה, אֶלָּא אֲחֵרִים. דְּתַנְיָא, אָמַר רַבִּי יְהוּדָה: לֹא נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל עַל הַמַּתָּנוֹת שֶׁהוּרְמוּ מֵעֶרֶב יוֹם טוֹב שֶׁמּוֹלִיכִין עִם הַמַּתָּנוֹת שֶׁהוּרְמוּ מֵהַיּוֹם וְשֶׁנִּשְׁחֲטוּ מֵהַיּוֹם. לֹא נֶחְלְקוּ אֶלָּא לְהוֹלִיכָן בִּפְנֵי עַצְמָן, שֶׁבֵּית שַׁמַּאי אוֹמְרִים: אֵין מוֹלִיכִין, וּבֵית הִלֵּל אוֹמְרִים: מוֹלִיכִין.
 
 
-**GEMARA:** **It enters your mind** to explain **that** when the mishna states: **They were separated today,** it means: From animals **slaughtered today. And** the phrase: **They were separated last evening,** is referring to animals **slaughtered last evening.** The Gemara asks: If so, **whose opinion is** expressed in **the mishna?** It is **not Rabbi Yosei nor Rabbi Yehuda, but** the opinion of ***Aḥerim*, as it is taught** in the *Tosefta* that **Rabbi Yehuda said: Beit Shammai and Beit Hillel did not dispute with regard to gifts separated on the eve of a Festival, that one may bring** them to a priest on a Festival day itself along **with gifts separated that day and** from **those** animals **slaughtered that day. They disputed only** the *halakha* **of bringing** gifts separated the day before **by themselves, as Beit Shammai say: One may not bring** these gifts by themselves, **and Beit Hillel say: One may bring** them.
+**GEMARA: It enters your mind** to explain **that** when the mishna states: **They were separated today,** it means: From animals **slaughtered today. And** the phrase: **They were separated last evening,** is referring to animals **slaughtered last evening.** The Gemara asks: If so, **whose opinion is** expressed in **the mishna?** It is **not Rabbi Yosei nor Rabbi Yehuda, but** the opinion of ***Aḥerim*, as it is taught** in the *Tosefta* that **Rabbi Yehuda said: Beit Shammai and Beit Hillel did not dispute with regard to gifts separated on the eve of a Festival, that one may bring** them to a priest on a Festival day itself along **with gifts separated that day and** from **those** animals **slaughtered that day. They disputed only** the *halakha* **of bringing** gifts separated the day before **by themselves, as Beit Shammai say: One may not bring** these gifts by themselves, **and Beit Hillel say: One may bring** them.
 
 
 ###### Beitzah 12b:8
@@ -4171,7 +4171,7 @@ The Gemara further asks: **How** may one **blow** on the grain, to winnow it in 
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: תַּבְלִין נִדּוֹכִין בְּמָדוֹךְ שֶׁל עֵץ, וְהַמֶּלַח בְּפַךְ וּבְעֵץ הַפָּרוּר. וּבֵית הִלֵּל אוֹמְרִים: תַּבְלִין נִדּוֹכִין כְּדַרְכָּן בְּמָדוֹךְ שֶׁל אֶבֶן, וְהַמֶּלַח בְּמָדוֹךְ שֶׁל עֵץ.
 
 
-**MISHNA:** **Beit Shammai say: Spices may be pounded** on a Festival in a slightly unusual manner, **with a wooden pestle, and salt** may be pounded only **with** an earthenware **flask or with a wooden pot ladle,** in a manner very different from that of a weekday. **And Beit Hillel say: Spices may be pounded in their** usual **manner,** even **with a stone pestle, and** as for **salt,** although it must be pounded in an irregular manner, a slight modification such as pounding it **with a wooden pestle** is enough to render the act permitted.
+**MISHNA: Beit Shammai say: Spices may be pounded** on a Festival in a slightly unusual manner, **with a wooden pestle, and salt** may be pounded only **with** an earthenware **flask or with a wooden pot ladle,** in a manner very different from that of a weekday. **And Beit Hillel say: Spices may be pounded in their** usual **manner,** even **with a stone pestle, and** as for **salt,** although it must be pounded in an irregular manner, a slight modification such as pounding it **with a wooden pestle** is enough to render the act permitted.
 
 
 ###### Beitzah 14a:4
@@ -4182,7 +4182,7 @@ The Gemara further asks: **How** may one **blow** on the grain, to winnow it in 
 **גְּמָ׳** דְּכוּלֵּי עָלְמָא מִיהַת מֶלַח בָּעֲיָא שִׁנּוּי. מַאי טַעְמָא? רַב הוּנָא וְרַב חִסְדָּא, חַד אָמַר: כׇּל הַקְּדֵרוֹת כּוּלָּן צְרִיכוֹת מֶלַח, וְאֵין כׇּל הַקְּדֵרוֹת צְרִיכוֹת תַּבְלִין.
 
 
-**GEMARA:** **In any event, everyone,** both Beit Shammai and Beit Hillel, **agrees** that the pounding of **salt requires a change;** it may not be performed in the regular weekday manner. **What is the reason** for this? **Rav Huna and Rav Ḥisda** disputed this issue. **One** of them **said:** Everyone knows that **all dishes require salt,** and therefore one should prepare salt the day before the Festival. Since he failed to do so, this task may be performed on the Festival only in an unusual manner. **But not all dishes require spices,** and therefore it is possible that on the day prior to the Festival, one was not aware that he would require spices on the Festival.
+**GEMARA: In any event, everyone,** both Beit Shammai and Beit Hillel, **agrees** that the pounding of **salt requires a change;** it may not be performed in the regular weekday manner. **What is the reason** for this? **Rav Huna and Rav Ḥisda** disputed this issue. **One** of them **said:** Everyone knows that **all dishes require salt,** and therefore one should prepare salt the day before the Festival. Since he failed to do so, this task may be performed on the Festival only in an unusual manner. **But not all dishes require spices,** and therefore it is possible that on the day prior to the Festival, one was not aware that he would require spices on the Festival.
 
 
 ###### Beitzah 14a:5
@@ -4339,7 +4339,7 @@ The Gemara asks: **And perhaps they prepared it the day before,** on the Festiva
 **גְּמָ׳** תַּנְיָא, אָמַר רַבָּן גַּמְלִיאֵל: בַּמֶּה דְּבָרִים אֲמוּרִים — כְּשֶׁהָאוֹכֶל מְרוּבֶּה עַל הַפְּסוֹלֶת, אֲבָל פְּסוֹלֶת מְרוּבָּה עַל הָאוֹכֶל — דִּבְרֵי הַכֹּל נוֹטֵל אֶת הָאוֹכֵל וּמַנִּיחַ אֶת הַפְּסוֹלֶת.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **Rabban Gamliel said: In what** case **is this statement said?** Under what circumstances did Beit Hillel permit the removal of the refuse in the weekday manner of selecting? In a case **where the** quantity of the **food is greater than the** quantity of the **refuse. However, if** the quantity of **refuse is greater than the** quantity of **food, everyone agrees** that **one must remove the food and leave the refuse.**
+**GEMARA: It is taught** in a *baraita*: **Rabban Gamliel said: In what** case **is this statement said?** Under what circumstances did Beit Hillel permit the removal of the refuse in the weekday manner of selecting? In a case **where the** quantity of the **food is greater than the** quantity of the **refuse. However, if** the quantity of **refuse is greater than the** quantity of **food, everyone agrees** that **one must remove the food and leave the refuse.**
 
 
 ###### Beitzah 14b:6
@@ -4383,7 +4383,7 @@ The Gemara asks: **But isn’t the opposite taught** in another *baraita*, that 
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: אֵין מְשַׁלְּחִין בְּיוֹם טוֹב אֶלָּא מָנוֹת, וּבֵית הִלֵּל אוֹמְרִים: מְשַׁלְּחִין בְּהֵמָה חַיָּה וָעוֹף, בֵּין חַיִּין בֵּין שְׁחוּטִין. מְשַׁלְּחִין יֵינוֹת שְׁמָנִים וּסְלָתוֹת וְקִטְנִיּוֹת, אֲבָל לֹא תְּבוּאָה. וְרַבִּי שִׁמְעוֹן מַתִּיר בִּתְבוּאָה.
 
 
-**MISHNA:** **Beit Shammai say: One may send only portions** of prepared food **on a Festival,** but not any other gifts. **And Beit Hillel say: One may** even **send** gifts of **domesticated animals, undomesticated animals, and fowl, whether alive or slaughtered.** Similarly, **one may send wines, oils, and** vessels of **flour, and** even **legumes, but not grain,** which is unfit for use, as one may not grind it on the Festival. **And Rabbi Shimon permits** sending gifts even in the case **of grain,** as it can be made into porridge without being ground.
+**MISHNA: Beit Shammai say: One may send only portions** of prepared food **on a Festival,** but not any other gifts. **And Beit Hillel say: One may** even **send** gifts of **domesticated animals, undomesticated animals, and fowl, whether alive or slaughtered.** Similarly, **one may send wines, oils, and** vessels of **flour, and** even **legumes, but not grain,** which is unfit for use, as one may not grind it on the Festival. **And Rabbi Shimon permits** sending gifts even in the case **of grain,** as it can be made into porridge without being ground.
 
 
 ###### Beitzah 14b:10
@@ -4394,7 +4394,7 @@ The Gemara asks: **But isn’t the opposite taught** in another *baraita*, that 
 **גְּמָ׳** תָּנֵי רַב יְחִיאֵל: וּבִלְבַד שֶׁלֹּא יַעֲשֶׂנּוּ בְּשׁוּרָה. תָּנָא: אֵין שׁוּרָה פְּחוּתָה מִשְּׁלֹשָׁה בְּנֵי אָדָם. בָּעֵי רַב אָשֵׁי: תְּלָתָא גַּבְרֵי וּתְלָתָא מִינֵי מַאי? תֵּיקוּ.
 
 
-**GEMARA:** **Rav Yeḥiel teaches: And** one may send these items **provided that he does not do it by** means of **a convoy** of people, as they would look as though they were transporting merchandise to the marketplace. It is **taught** in a *baraita*: **A convoy** consists of **no less than three people;** if there are fewer than three, it is not called a convoy and is permitted. **Rav Ashi raised a dilemma:** In a case of **three people and three** different **types** of food, **what is** the *halakha*? Is this considered a convoy, or does the fact that there are three different types of food mean that each of them is considered a separate item? The Gemara answers: The dilemma **shall stand** unresolved, as no answer was found.
+**GEMARA: Rav Yeḥiel teaches: And** one may send these items **provided that he does not do it by** means of **a convoy** of people, as they would look as though they were transporting merchandise to the marketplace. It is **taught** in a *baraita*: **A convoy** consists of **no less than three people;** if there are fewer than three, it is not called a convoy and is permitted. **Rav Ashi raised a dilemma:** In a case of **three people and three** different **types** of food, **what is** the *halakha*? Is this considered a convoy, or does the fact that there are three different types of food mean that each of them is considered a separate item? The Gemara answers: The dilemma **shall stand** unresolved, as no answer was found.
 
 
 ###### Beitzah 14b:11
@@ -4416,7 +4416,7 @@ The mishna taught that **Rabbi Shimon permits** the sending **of grain. It is ta
 **מַתְנִי׳** מְשַׁלְּחִין כֵּלִים בֵּין תְּפוּרִין בֵּין שֶׁאֵינָן תְּפוּרִין, וְאַף עַל פִּי שֶׁיֵּשׁ בָּהֶן כִּלְאַיִם וְהֵן לְצוֹרֶךְ הַמּוֹעֵד. אֲבָל לֹא סַנְדָּל הַמְסוּמָּר וְלֹא מִנְעָל שֶׁאֵינוֹ תָּפוּר. רַבִּי יְהוּדָה אוֹמֵר: אַף לֹא מִנְעָל לָבָן, מִפְּנֵי שֶׁצָּרִיךְ אוּמָּן. זֶה הַכְּלָל: כׇּל שֶׁנֵּאוֹתִין בּוֹ בְּיוֹם טוֹב — מְשַׁלְּחִין אוֹתוֹ.
 
 
-**MISHNA:** **One may send clothes, whether** they are **sewn or whether they are unsewn, and even if they contain diverse kinds,** a prohibited mixture of wool and linen [*sha’atnez*]. **But** one may do so only if **they** serve **the purposes of the Festival. However, one may not** send **a spiked sandal,** which has nails fixed to it, as the Sages decreed that one may not wear a sandal of this kind on a Shabbat or Festival, **nor an unsewn shoe,** which is not suitable for a Festival. **Rabbi Yehuda says: One may not even** send **a white shoe,** which people do not usually wear, **because** it **requires an artisan** to paint it black. **This is the** general **principle:** Anything **that one may use on a Festival, one may send it.**
+**MISHNA: One may send clothes, whether** they are **sewn or whether they are unsewn, and even if they contain diverse kinds,** a prohibited mixture of wool and linen [*sha’atnez*]. **But** one may do so only if **they** serve **the purposes of the Festival. However, one may not** send **a spiked sandal,** which has nails fixed to it, as the Sages decreed that one may not wear a sandal of this kind on a Shabbat or Festival, **nor an unsewn shoe,** which is not suitable for a Festival. **Rabbi Yehuda says: One may not even** send **a white shoe,** which people do not usually wear, **because** it **requires an artisan** to paint it black. **This is the** general **principle:** Anything **that one may use on a Festival, one may send it.**
 
 
 ###### Beitzah 14b:13
@@ -5542,7 +5542,7 @@ The mishna states that if **one ate** the food prepared before the Festival as a
 **גְּמָ׳** דְּכוּלֵּי עָלְמָא מִיהַת — כְּלִי בְּשַׁבָּת לָא. מַאי טַעְמָא? אָמַר רַבָּה: גְּזֵרָה
 
 
-**GEMARA:** **In any event, everyone agrees,** i.e., both Beit Shammai and Beit Hillel agree, that one **may not** immerse **a vessel on Shabbat.** The Gemara asks: **What is the reason** that one may not do so? Which type of prohibited labor does it involve? **Rabba said:** It is **a decree** issued by the Sages as a preventive measure,
+**GEMARA: In any event, everyone agrees,** i.e., both Beit Shammai and Beit Hillel agree, that one **may not** immerse **a vessel on Shabbat.** The Gemara asks: **What is the reason** that one may not do so? Which type of prohibited labor does it involve? **Rabba said:** It is **a decree** issued by the Sages as a preventive measure,
 
 
 
@@ -5969,7 +5969,7 @@ Similarly, **how** does one immerse **from one group to another?** If one **was*
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: מְבִיאִין שְׁלָמִים וְאֵין סוֹמְכִין עֲלֵיהֶן, אֲבָל לֹא עוֹלוֹת. וּבֵית הִלֵּל אוֹמְרִים: מְבִיאִין שְׁלָמִים וְעוֹלוֹת וְסוֹמְכִין עֲלֵיהֶן.
 
 
-**MISHNA:** **Beit Shammai say: One may bring peace-offerings** on a Festival, **but one may not place** his **hands on them,** as this is considered using animals, which is prohibited on a Festival by rabbinic decree. **However, one may not** bring **burnt-offerings,** apart from the obligatory daily and additional offerings of the day, because burnt-offerings are consumed entirely on the altar and not by people, and slaughter is permitted on a Festival only for the purpose of human consumption. **And Beit Hillel say: One may bring** both **peace-offerings and burnt-offerings, and one may** even **place** his **hands on them.**
+**MISHNA: Beit Shammai say: One may bring peace-offerings** on a Festival, **but one may not place** his **hands on them,** as this is considered using animals, which is prohibited on a Festival by rabbinic decree. **However, one may not** bring **burnt-offerings,** apart from the obligatory daily and additional offerings of the day, because burnt-offerings are consumed entirely on the altar and not by people, and slaughter is permitted on a Festival only for the purpose of human consumption. **And Beit Hillel say: One may bring** both **peace-offerings and burnt-offerings, and one may** even **place** his **hands on them.**
 
 
 ###### Beitzah 19a:12
@@ -5980,7 +5980,7 @@ Similarly, **how** does one immerse **from one group to another?** If one **was*
 **גְּמָ׳** אָמַר עוּלָּא: מַחְלוֹקֶת בְּשַׁלְמֵי חֲגִיגָה לִסְמוֹךְ, וְעוֹלַת רְאִיָּיה לִיקְרַב. דְּבֵית שַׁמַּאי סָבְרִי: ״וְחַגֹּתֶם אוֹתוֹ חַג לַה׳״, חֲגִיגָה — אִין, עוֹלַת רְאִיָּיה — לָא. וּבֵית הִלֵּל סָבְרִי: ״לַה׳״, כֹּל דְּלַה׳.
 
 
-**GEMARA:** **Ulla said:** The **dispute** applies only **to Festival peace-offerings,** an obligation of the Festival, **with respect to placing hands** on them, **and to burnt-offerings of appearance,** which must be brought over the course of the Festival, **with respect to sacrificing** them. As **Beit Shammai hold** that the verse **“You shall observe [*vaḥaggotem*] it as a Festival to the Lord** seven days in the year” (Leviticus 23:41) indicates: **Festival peace-offerings [*ḥagiga*], yes,** they may be sacrificed even on a Festival day, but **burnt-offerings of appearance, no,** they may not. **And Beit Hillel hold: “To the Lord”** means that **anything** brought **as** an offering **to the Lord** may be sacrificed throughout the seven days of the holiday, even on the actual Festival day.
+**GEMARA: Ulla said:** The **dispute** applies only **to Festival peace-offerings,** an obligation of the Festival, **with respect to placing hands** on them, **and to burnt-offerings of appearance,** which must be brought over the course of the Festival, **with respect to sacrificing** them. As **Beit Shammai hold** that the verse **“You shall observe [*vaḥaggotem*] it as a Festival to the Lord** seven days in the year” (Leviticus 23:41) indicates: **Festival peace-offerings [*ḥagiga*], yes,** they may be sacrificed even on a Festival day, but **burnt-offerings of appearance, no,** they may not. **And Beit Hillel hold: “To the Lord”** means that **anything** brought **as** an offering **to the Lord** may be sacrificed throughout the seven days of the holiday, even on the actual Festival day.
 
 
 ###### Beitzah 19a:13
@@ -6820,7 +6820,7 @@ In summary of this *halakha*, the Gemara states that **Rava authorized** the Sag
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: לֹא יָחֵם אָדָם חַמִּין לְרַגְלָיו אֶלָּא אִם כֵּן רְאוּיִין לִשְׁתִיָּה. וּבֵית הִלֵּל מַתִּירִין. עוֹשֶׂה אָדָם מְדוּרָה וּמִתְחַמֵּם כְּנֶגְדָּהּ.
 
 
-**MISHNA:** **Beit Shammai say: A person may not heat water** on a Festival in order **to** wash **his feet unless it is** also **fit for drinking,** as they hold that kindling a fire on a Festival is permitted only for the sake of preparing food, but not for washing. **But Beit Hillel permit** one to kindle a fire on a Festival even for washing. **A person may kindle** a large **fire and warm himself at it.**
+**MISHNA: Beit Shammai say: A person may not heat water** on a Festival in order **to** wash **his feet unless it is** also **fit for drinking,** as they hold that kindling a fire on a Festival is permitted only for the sake of preparing food, but not for washing. **But Beit Hillel permit** one to kindle a fire on a Festival even for washing. **A person may kindle** a large **fire and warm himself at it.**
 
 
 ###### Beitzah 21b:13
@@ -6831,7 +6831,7 @@ In summary of this *halakha*, the Gemara states that **Rava authorized** the Sag
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: הַאי מְדוּרָה מַאן קָתָנֵי לַהּ? דִּבְרֵי הַכֹּל הִיא, וְשָׁנֵי לְהוּ לְבֵית שַׁמַּאי בֵּין הֲנָאַת כׇּל גּוּפוֹ לַהֲנָאַת אֵבֶר אֶחָד, אוֹ דִלְמָא בֵּית הִלֵּל קָתָנֵי לַהּ, אֲבָל בֵּית שַׁמַּאי לָא שָׁנֵי לְהוּ?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **This** *halakha* with regard to **a fire, who taught it?** Is **it a statement** accepted by **all,** including Beit Shammai, **and Beit Shammai differentiate between benefit** affecting **one’s entire body and benefit** affecting **a single limb,** so that they agree that kindling a fire to heat one’s entire body is similar to kindling a fire for food and is therefore permitted, while heating water to wash one’s feet remains prohibited? **Or perhaps Beit Hillel taught it, but Beit Shammai do not differentiate** between the two cases, and they permit kindling a fire on a Festival only for the purpose of preparing food.
+**GEMARA: A dilemma was raised before** the Sages: **This** *halakha* with regard to **a fire, who taught it?** Is **it a statement** accepted by **all,** including Beit Shammai, **and Beit Shammai differentiate between benefit** affecting **one’s entire body and benefit** affecting **a single limb,** so that they agree that kindling a fire to heat one’s entire body is similar to kindling a fire for food and is therefore permitted, while heating water to wash one’s feet remains prohibited? **Or perhaps Beit Hillel taught it, but Beit Shammai do not differentiate** between the two cases, and they permit kindling a fire on a Festival only for the purpose of preparing food.
 
 
 ###### Beitzah 21b:14
@@ -6853,7 +6853,7 @@ In summary of this *halakha*, the Gemara states that **Rava authorized** the Sag
 **מַתְנִי׳** שְׁלֹשָׁה דְּבָרִים רַבָּן גַּמְלִיאֵל מַחְמִיר כְּדִבְרֵי בֵּית שַׁמַּאי: אֵין טוֹמְנִין אֶת הַחַמִּין לְכַתְּחִלָּה בְּיוֹם טוֹב, וְאֵין זוֹקְפִין אֶת הַמְּנוֹרָה בְּיוֹם טוֹב, וְאֵין אוֹפִין פִּתִּין גְּרִיצִין אֶלָּא רְקִיקִין. אָמַר רַבָּן גַּמְלִיאֵל: מִימֵיהֶן שֶׁל בֵּית אַבָּא לֹא הָיוּ אוֹפִין פִּתִּין גְּרִיצִין אֶלָּא רְקִיקִין. אָמְרוּ לוֹ: מָה נַעֲשֶׂה לְבֵית אָבִיךְ, שֶׁהָיוּ מַחְמִירִין עַל עַצְמָן וּמְקִילִּין לְכׇל יִשְׂרָאֵל לִהְיוֹת אוֹפִין פִּתִּין גְּרִיצִין וַחֲרָרִין.
 
 
-**MISHNA:** **Rabban Gamliel was stringent** about **three things in accordance with the statement of Beit Shammai: One may not insulate hot food on a Festival** for Shabbat ***ab initio*,** but rather one ought to do so on the eve of the Festival; **and one may not set up** a metal **candelabrum** that fell **on a Festival; and one may not bake thick loaves** on a Festival **but only thin ones,** due to the great effort entailed in preparing the former. **Rabban Gamliel said: From the days of my father’s household they would never bake thick loaves** on a Festival, **but** only **thin ones.** The Sages **said to him: What shall we do for your father’s household, who were stringent with themselves** but **lenient with all of the Jewish people, to** allow them to **bake thick loaves and cakes baked on coals.**
+**MISHNA: Rabban Gamliel was stringent** about **three things in accordance with the statement of Beit Shammai: One may not insulate hot food on a Festival** for Shabbat ***ab initio*,** but rather one ought to do so on the eve of the Festival; **and one may not set up** a metal **candelabrum** that fell **on a Festival; and one may not bake thick loaves** on a Festival **but only thin ones,** due to the great effort entailed in preparing the former. **Rabban Gamliel said: From the days of my father’s household they would never bake thick loaves** on a Festival, **but** only **thin ones.** The Sages **said to him: What shall we do for your father’s household, who were stringent with themselves** but **lenient with all of the Jewish people, to** allow them to **bake thick loaves and cakes baked on coals.**
 
 
 ###### Beitzah 21b:16
@@ -7178,7 +7178,7 @@ The Gemara asks: **Now, since** the prohibition here is **because he exerts hims
 **גְּמָ׳** אָמַר רַב אַסִּי: מַחְלוֹקֶת לְגַמֵּר, אֲבָל לְהָרִיחַ — דִּבְרֵי הַכֹּל מוּתָּר.
 
 
-**GEMARA:** **Rav Asi said:** The **dispute** with regard to incense applies only to a case where one wishes to burn the incense in order **to perfume** his garments. **However,** if he burns the incense in order **to** enjoy the **smell, all agree** that this is like other bodily pleasures, the satisfaction of which has the same status as food preparation, and it is therefore **permitted.**
+**GEMARA: Rav Asi said:** The **dispute** with regard to incense applies only to a case where one wishes to burn the incense in order **to perfume** his garments. **However,** if he burns the incense in order **to** enjoy the **smell, all agree** that this is like other bodily pleasures, the satisfaction of which has the same status as food preparation, and it is therefore **permitted.**
 
 
 ###### Beitzah 22b:11
@@ -7426,7 +7426,7 @@ The Gemara expresses surprise: **Can it enter your mind** that the Sages really 
 **מַתְנִי׳** הָרֵחַיִם שֶׁל פִּלְפְּלִין, טְמֵאָה מִשּׁוּם שְׁלֹשָׁה כֵּלִים: מִשּׁוּם כְּלִי קִבּוּל, וּמִשּׁוּם כְּלִי מַתֶּכֶת, וּמִשּׁוּם כְּלִי כְּבָרָה.
 
 
-**MISHNA:** **The** aforementioned **pepper mill** is a composite vessel, and each of its parts must be considered independently with respect to ritual impurity. It **is susceptible to ritual impurity because of** each of the **three vessels** of which it is comprised: It is susceptible to impurity **because** it is a wooden **receptacle,** it is susceptible to impurity **because** it is **a metal vessel, and** it is susceptible to impurity **because** it is **a sieve.**
+**MISHNA: The** aforementioned **pepper mill** is a composite vessel, and each of its parts must be considered independently with respect to ritual impurity. It **is susceptible to ritual impurity because of** each of the **three vessels** of which it is comprised: It is susceptible to impurity **because** it is a wooden **receptacle,** it is susceptible to impurity **because** it is **a metal vessel, and** it is susceptible to impurity **because** it is **a sieve.**
 
 
 ###### Beitzah 23b:2
@@ -7448,7 +7448,7 @@ The Gemara expresses surprise: **Can it enter your mind** that the Sages really 
 **מַתְנִי׳** עֲגָלָה שֶׁל קָטָן — טְמֵאָה מִדְרָס, וְנִטֶּלֶת בְּשַׁבָּת, וְאֵינָהּ נִגְרֶרֶת אֶלָּא עַל גַּבֵּי כֵלִים.
 
 
-**MISHNA:** **A child’s wagon,** with which he plays and upon which he also sits, **is susceptible to ritual impurity** imparted by **treading.** It is considered a fixed seat of the child, so that if the child is a *zav* and he sits on the wagon, it contracts the ritual impurity imparted by the treading of a *zav*. **And** this wagon **may be handled on Shabbat,** as it is considered a vessel. **And it may be dragged** on the ground on Shabbat **only upon cloth,** a stone pavement, or the like, as otherwise it would create a furrow when dragged, and one would be liable due to the prohibited labor of plowing.
+**MISHNA: A child’s wagon,** with which he plays and upon which he also sits, **is susceptible to ritual impurity** imparted by **treading.** It is considered a fixed seat of the child, so that if the child is a *zav* and he sits on the wagon, it contracts the ritual impurity imparted by the treading of a *zav*. **And** this wagon **may be handled on Shabbat,** as it is considered a vessel. **And it may be dragged** on the ground on Shabbat **only upon cloth,** a stone pavement, or the like, as otherwise it would create a furrow when dragged, and one would be liable due to the prohibited labor of plowing.
 
 
 ###### Beitzah 23b:4
@@ -7533,7 +7533,7 @@ The Gemara answers: It must be explained that this is a dispute between **two *t
 **אֵין צָדִין** דָּגִים מִן הַבִּיבָרִים בְּיוֹם טוֹב, וְאֵין נוֹתְנִין לִפְנֵיהֶם מְזוֹנוֹת.
 
 
-**MISHNA:** **One may not trap fish from** their **ponds on a Festival** even with the intention of eating them, as this falls into the category of hunting, a type of labor that is not permitted on a Festival. **Nor may one place food before them,** as it is not his duty to feed them; rather, they maintain themselves by eating smaller fish or different types of algae that grow in the water.
+**MISHNA: One may not trap fish from** their **ponds on a Festival** even with the intention of eating them, as this falls into the category of hunting, a type of labor that is not permitted on a Festival. **Nor may one place food before them,** as it is not his duty to feed them; rather, they maintain themselves by eating smaller fish or different types of algae that grow in the water.
 
 
 ###### Beitzah 23b:12
@@ -7580,7 +7580,7 @@ inside such an enclosure **whose trapping is inadequate,** meaning that the encl
 **גְּמָ׳** וּרְמִינְהוּ: בֵּיבָרִין שֶׁל חַיָּה וְשֶׁל עוֹפוֹת — אֵין צָדִין מֵהֶם בְּיוֹם טוֹב וְאֵין נוֹתְנִין לִפְנֵיהֶם מְזוֹנוֹת. קַשְׁיָא חַיָּה אַחַיָּה, קַשְׁיָא עוֹפוֹת אַעוֹפוֹת!
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from what is stated in the *Tosefta*: **From enclosures of animals and of birds, one may not trap** animals or birds **on a Festival, nor may one place food before them.** This is **difficult** due to a contradiction between the ruling with regard to **an animal** in the mishna and the ruling with regard to **an animal** in the *Tosefta*. This is similarly **difficult** due to a contradiction between the ruling with regard to **birds** in the mishna and the ruling with regard to **birds** in the *Tosefta*.
+**GEMARA: And** the Gemara **raises a contradiction** from what is stated in the *Tosefta*: **From enclosures of animals and of birds, one may not trap** animals or birds **on a Festival, nor may one place food before them.** This is **difficult** due to a contradiction between the ruling with regard to **an animal** in the mishna and the ruling with regard to **an animal** in the *Tosefta*. This is similarly **difficult** due to a contradiction between the ruling with regard to **birds** in the mishna and the ruling with regard to **birds** in the *Tosefta*.
 
 
 ###### Beitzah 24a:3
@@ -8026,7 +8026,7 @@ If **one slaughtered** an animal on a Festival **in the field, he may not bring 
 **גְּמָ׳** אָמַר רָמֵי בַּר אַבָּא: הֶפְשֵׁט וְנִתּוּחַ בְּעוֹלָה, וְהוּא הַדִּין לְקַצָּבִים. מִכָּאן לִמְּדָה תּוֹרָה דֶּרֶךְ אֶרֶץ: שֶׁלֹּא יֹאכַל אָדָם בָּשָׂר קוֹדֶם הֶפְשֵׁט וְנִתּוּחַ.
 
 
-**GEMARA:** **Rami bar Abba said:** The mitzva of **flaying and cutting** the animal into pieces is mentioned in the Torah with regard **to the burnt-offering, and the same is true for butchers.** That is to say, we learn from the *halakhot* of the burnt offering that a butcher should first remove the hide and cut the animal into pieces. **From here the Torah taught** proper **etiquette, that a person should not eat meat before flaying and cutting** the animal into pieces.
+**GEMARA: Rami bar Abba said:** The mitzva of **flaying and cutting** the animal into pieces is mentioned in the Torah with regard **to the burnt-offering, and the same is true for butchers.** That is to say, we learn from the *halakhot* of the burnt offering that a butcher should first remove the hide and cut the animal into pieces. **From here the Torah taught** proper **etiquette, that a person should not eat meat before flaying and cutting** the animal into pieces.
 
 
 ###### Beitzah 25a:13
@@ -8855,7 +8855,7 @@ The Gemara answers: **With what are we dealing here?** It is **with** a case whe
 **מַתְנִי׳** אֵין נִמְנִין עַל הַבְּהֵמָה לְכַתְּחִלָּה בְּיוֹם טוֹב. אֲבָל נִמְנִין עָלֶיהָ מֵעֶרֶב יוֹם טוֹב, וְשׁוֹחֲטִין וּמְחַלְּקִין בֵּינֵיהֶם.
 
 
-**MISHNA:** **One** may **not register** to have a portion **of an animal on a Festival *ab initio*,** since it is prohibited to divide up an animal into portions for different people, as this is similar to conducting business, a weekday activity, on a Festival. **But one** may **register for** the animal **on the eve of the Festival, and** then those who registered for the animal may **slaughter and divide** it **between them** on the Festival itself in accordance with the agreement reached the day before. The next day, each pays the slaughterer according to his portion of the animal.
+**MISHNA: One** may **not register** to have a portion **of an animal on a Festival *ab initio*,** since it is prohibited to divide up an animal into portions for different people, as this is similar to conducting business, a weekday activity, on a Festival. **But one** may **register for** the animal **on the eve of the Festival, and** then those who registered for the animal may **slaughter and divide** it **between them** on the Festival itself in accordance with the agreement reached the day before. The next day, each pays the slaughterer according to his portion of the animal.
 
 
 ###### Beitzah 27b:12
@@ -8891,7 +8891,7 @@ The Gemara answers: **With what are we dealing here?** It is **with** a case whe
 **מַתְנִי׳** רַבִּי יְהוּדָה אוֹמֵר: שׁוֹקֵל אָדָם בָּשָׂר כְּנֶגֶד הַכְּלִי אוֹ כְּנֶגֶד הַקּוֹפִיץ. וַחֲכָמִים אוֹמְרִים: אֵין מַשְׁגִּיחִין בְּכַף מֹאזְנַיִם כׇּל עִיקָּר.
 
 
-**MISHNA:** **Rabbi Yehuda says: A person** selling meat on a Festival who wishes to know its weight in order to determine its price may not weigh it against regular weights in the ordinary weekday manner, but he may **weigh** the **meat against** a **vessel or against** a **cleaver [*kofitz*]** and then calculate the weight of the meat by weighing the vessel or cleaver later. **And the Rabbis say: One** may **not look at the pans of a** balance **scale at all,** meaning that they may not be used for weighing in any manner or for any other purpose.
+**MISHNA: Rabbi Yehuda says: A person** selling meat on a Festival who wishes to know its weight in order to determine its price may not weigh it against regular weights in the ordinary weekday manner, but he may **weigh** the **meat against** a **vessel or against** a **cleaver [*kofitz*]** and then calculate the weight of the meat by weighing the vessel or cleaver later. **And the Rabbis say: One** may **not look at the pans of a** balance **scale at all,** meaning that they may not be used for weighing in any manner or for any other purpose.
 
 
 ###### Beitzah 28a:2
@@ -9023,7 +9023,7 @@ With regard to the incident involving Rabbi Ḥiyya and Rabbi Shimon, son of Rab
 **מַתְנִי׳** אֵין מַשְׁחִיזִין אֶת הַסַּכִּין בְּיוֹם טוֹב, אֲבָל מַשִּׂיאָהּ עַל גַּבֵּי חֲבֶרְתָּהּ.
 
 
-**MISHNA:** **One** may **not sharpen a knife on a Festival** in the ordinary weekday manner. **However, one** may do so in an unusual fashion, e.g., to **run** one knife **over another,** thereby sharpening the blade.
+**MISHNA: One** may **not sharpen a knife on a Festival** in the ordinary weekday manner. **However, one** may do so in an unusual fashion, e.g., to **run** one knife **over another,** thereby sharpening the blade.
 
 
 ###### Beitzah 28a:14
@@ -9034,7 +9034,7 @@ With regard to the incident involving Rabbi Ḥiyya and Rabbi Shimon, son of Rab
 **גְּמָ׳** אָמַר רַב הוּנָא: לֹא שָׁנוּ אֶלָּא בְּמַשְׁחֶזֶת שֶׁל אֶבֶן, אֲבָל בְּמַשְׁחֶזֶת שֶׁל עֵץ — מוּתָּר. אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: הָא דְּאָמְרַתְּ שֶׁל אֶבֶן אָסוּר, לָא אֲמַרַן אֶלָּא לְחַדְּדָהּ, אֲבָל לְהַעֲבִיר שַׁמְנוּנִיתָהּ — מוּתָּר. מִכְּלָל דִּבְשֶׁל עֵץ — אֲפִילּוּ לְחַדְּדָהּ, נָמֵי מוּתָּר.
 
 
-**GEMARA:** **Rav Huna said: They taught** that one may not sharpen a knife on a Festival **only** if he does so in the typical manner, **with a stone** knife **sharpener, but** if he does so **with a wooden** knife **sharpener, it is permitted,** as this is an unusual way of sharpening knives. **Rav Yehuda said** that **Shmuel said:** With regard to **that which you said,** that **a stone** sharpener **is prohibited, we said** this **only where** one’s intention is **to sharpen** the knife, **but** if he merely means **to remove the** accumulated **fat** by scraping it off with the stone, **it is permitted.** This proves **by inference that with** a sharpener made **of wood, even** if his intention is **to sharpen** the knife, **it is permitted.**
+**GEMARA: Rav Huna said: They taught** that one may not sharpen a knife on a Festival **only** if he does so in the typical manner, **with a stone** knife **sharpener, but** if he does so **with a wooden** knife **sharpener, it is permitted,** as this is an unusual way of sharpening knives. **Rav Yehuda said** that **Shmuel said:** With regard to **that which you said,** that **a stone** sharpener **is prohibited, we said** this **only where** one’s intention is **to sharpen** the knife, **but** if he merely means **to remove the** accumulated **fat** by scraping it off with the stone, **it is permitted.** This proves **by inference that with** a sharpener made **of wood, even** if his intention is **to sharpen** the knife, **it is permitted.**
 
 
 ###### Beitzah 28a:15
@@ -9268,7 +9268,7 @@ However, the *halakha* concerning **a forelock,** that a Jew who cuts the hair o
 **מַתְנִי׳** לֹא יֹאמַר אָדָם לַטַּבָּח: שְׁקוֹל לִי בְּדִינָר בָּשָׂר, אֲבָל שׁוֹחֵט וּמְחַלֵּק בֵּינֵיהֶם.
 
 
-**MISHNA:** **A person** may **not say to a butcher** on a Festival: **Weigh for me a dinar’s worth of meat,** since if he mentions a sum of money, it looks like a commercial transaction. **But** the butcher may **slaughter** an animal **and apportion it** among his customers without stipulating a price.
+**MISHNA: A person** may **not say to a butcher** on a Festival: **Weigh for me a dinar’s worth of meat,** since if he mentions a sum of money, it looks like a commercial transaction. **But** the butcher may **slaughter** an animal **and apportion it** among his customers without stipulating a price.
 
 
 ###### Beitzah 28b:16
@@ -9538,7 +9538,7 @@ The Gemara relates that **Rav Yosef’s wife was** once **sifting flour** in an 
 **מַתְנִי׳** הוֹלֵךְ אָדָם אֵצֶל חֶנְוָנִי הָרָגִיל אֶצְלוֹ וְאוֹמֵר לוֹ: תֵּן לִי בֵּיצִים וֶאֱגוֹזִים בְּמִנְיָן, שֶׁכֵּן דֶּרֶךְ בַּעַל הַבַּיִת לִהְיוֹת מוֹנֶה בְּתוֹךְ בֵּיתוֹ.
 
 
-**MISHNA:** **A person** may **go** on a Festival **to a grocer** from **whom he is accustomed** to buy **and say to him: Give me eggs and nuts of** such-and-such **a number, as it is the manner of a homeowner to count** this way **in his** own **house.** Counting eggs or nuts is not considered a commercial activity, as people regularly mention the number of eggs and nuts that they need.
+**MISHNA: A person** may **go** on a Festival **to a grocer** from **whom he is accustomed** to buy **and say to him: Give me eggs and nuts of** such-and-such **a number, as it is the manner of a homeowner to count** this way **in his** own **house.** Counting eggs or nuts is not considered a commercial activity, as people regularly mention the number of eggs and nuts that they need.
 
 
 ###### Beitzah 29b:7
@@ -9549,7 +9549,7 @@ The Gemara relates that **Rav Yosef’s wife was** once **sifting flour** in an 
 **גְּמָ׳** תָּנוּ רַבָּנַן: הוֹלֵךְ אָדָם אֵצֶל רוֹעֶה הָרָגִיל אֶצְלוֹ וְאוֹמֵר לוֹ: תֵּן לִי גְּדִי אֶחָד אוֹ טָלֶה אֶחָד. אֵצֶל טַבָּח הָרָגִיל אֶצְלוֹ וְאוֹמֵר לוֹ: תֵּן לִי כַּף אַחַת אוֹ יָרֵךְ אַחַת. אֵצֶל פַּטָּם הָרָגִיל אֶצְלוֹ וְאוֹמֵר לוֹ: תֵּן לִי תּוֹר אֶחָד אוֹ גּוֹזָל אֶחָד. אֵצֶל נַחְתּוֹם הָרָגִיל אֶצְלוֹ וְאוֹמֵר לוֹ: תֵּן לִי כִּכָּר אֶחָד אוֹ גְּלוּסְקָא אַחַת.
 
 
-**GEMARA:** **The Sages taught** in the *Tosefta*: **A person** may **go** on a Festival **to a shepherd** with **whom he is accustomed** to deal **and say to him: Give me one kid, or one lamb.** Similarly, one may go on a Festival **to a butcher** from **whom he is accustomed** to buy **and say to him: Give me one foreleg** of an animal, **or one thigh.** Likewise, one may approach **one who deals in fattened** fowl from **whom he is accustomed** to buy **and say to him: Give me one dove or one pigeon.** He may also visit **a baker** from **whom he is accustomed** to buy **and say to him: Give me one loaf or one cake [*geluska*].**
+**GEMARA: The Sages taught** in the *Tosefta*: **A person** may **go** on a Festival **to a shepherd** with **whom he is accustomed** to deal **and say to him: Give me one kid, or one lamb.** Similarly, one may go on a Festival **to a butcher** from **whom he is accustomed** to buy **and say to him: Give me one foreleg** of an animal, **or one thigh.** Likewise, one may approach **one who deals in fattened** fowl from **whom he is accustomed** to buy **and say to him: Give me one dove or one pigeon.** He may also visit **a baker** from **whom he is accustomed** to buy **and say to him: Give me one loaf or one cake [*geluska*].**
 
 
 ###### Beitzah 29b:8
@@ -9579,7 +9579,7 @@ The Gemara relates that **Rav Yosef’s wife was** once **sifting flour** in an 
 **הַמֵּבִיא** כַּדֵּי יַיִן מִמָּקוֹם לְמָקוֹם — לֹא יְבִיאֵם בְּסַל וּבְקוּפָּה, אֲבָל מֵבִיא הוּא עַל כְּתֵפוֹ אוֹ לְפָנָיו. וְכֵן הַמּוֹלִיךְ אֶת הַתֶּבֶן — לֹא יַפְשִׁיל אֶת הַקּוּפָּה לַאֲחוֹרָיו, אֲבָל מְבִיאָהּ הוּא בְּיָדוֹ. וּמַתְחִילִין
 
 
-**MISHNA:** **One who brings wine jugs from** one **place to** another **place may not bring** a large number of **them in a basket or in a tub** in the usual weekday manner on a Festival, as this is disrespectful of the Festival; **but he may bring** one or two barrels **on his shoulder or** carry them **in front of himself. Similarly, one who brings straw** for kindling or for feeding animals **may not place the tub behind him** while carrying it, as this is the usual weekday manner; **but he may transport it** in front of him **in his hand,** in an unusual fashion. **And one may begin** taking straw for kindling
+**MISHNA: One who brings wine jugs from** one **place to** another **place may not bring** a large number of **them in a basket or in a tub** in the usual weekday manner on a Festival, as this is disrespectful of the Festival; **but he may bring** one or two barrels **on his shoulder or** carry them **in front of himself. Similarly, one who brings straw** for kindling or for feeding animals **may not place the tub behind him** while carrying it, as this is the usual weekday manner; **but he may transport it** in front of him **in his hand,** in an unusual fashion. **And one may begin** taking straw for kindling
 
 
 
@@ -9750,7 +9750,7 @@ The Gemara asks: **Isn’t rancid straw fit for clay** in the making of bricks; 
 **מַתְנִי׳** אֵין נוֹטְלִין עֵצִים מִן הַסּוּכָּה, אֶלָּא מִן הַסָּמוּךְ לָהּ.
 
 
-**MISHNA:** **One may not take wood from a *sukka*** on any Festival, not only on the festival of *Sukkot*, because this is considered dismantling, **but** one may take **from near it.**
+**MISHNA: One may not take wood from a *sukka*** on any Festival, not only on the festival of *Sukkot*, because this is considered dismantling, **but** one may take **from near it.**
 
 
 ###### Beitzah 30b:2
@@ -9907,7 +9907,7 @@ The Gemara answers: There is a difference between an *etrog* and a *sukka*. **Th
 **מַתְנִי׳** מְבִיאִין עֵצִים מִן הַשָּׂדֶה — מִן הַמְכוּנָּס, וּמִן הַקַּרְפֵּף — אֲפִילּוּ מִן הַמְפוּזָּר. אֵיזֶהוּ קַרְפֵּף — כׇּל שֶׁסָּמוּךְ לְעִיר, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי יוֹסֵי אוֹמֵר: כׇּל שֶׁנִּכְנָסִין לוֹ בְּפוֹתַחַת, וַאֲפִילּוּ בְּתוֹךְ תְּחוּם שַׁבָּת.
 
 
-**MISHNA:** **One may bring wood** chopped from a tree the previous day **from** an unfenced **field,** but only **from that which has been gathered** into a pile before the Festival for the purpose of using it for kindling. However, scattered wood is *muktze* and may not be handled. **And** if one brings wood **from a *karpef*** used for storage, he may bring **even from the scattered** wood, as it is considered a guarded courtyard rather than a field, and one does not remove even scattered items from his mind if they are stored inside such an enclosure. The mishna explains: **What is a *karpef*?** It is **any** enclosure **that is near a city,** but if it is far from a city, it is considered a field; this is **the statement of Rabbi Yehuda. Rabbi Yosei says: Any** fenced place **into which one** can **enter** only **with a key** is a *karpef*, **even** if it is located at a distance from a city, provided that it is **within the Shabbat limit.**
+**MISHNA: One may bring wood** chopped from a tree the previous day **from** an unfenced **field,** but only **from that which has been gathered** into a pile before the Festival for the purpose of using it for kindling. However, scattered wood is *muktze* and may not be handled. **And** if one brings wood **from a *karpef*** used for storage, he may bring **even from the scattered** wood, as it is considered a guarded courtyard rather than a field, and one does not remove even scattered items from his mind if they are stored inside such an enclosure. The mishna explains: **What is a *karpef*?** It is **any** enclosure **that is near a city,** but if it is far from a city, it is considered a field; this is **the statement of Rabbi Yehuda. Rabbi Yosei says: Any** fenced place **into which one** can **enter** only **with a key** is a *karpef*, **even** if it is located at a distance from a city, provided that it is **within the Shabbat limit.**
 
 
 ###### Beitzah 31a:2
@@ -9918,7 +9918,7 @@ The Gemara answers: There is a difference between an *etrog* and a *sukka*. **Th
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: אֵין מְבִיאִין עֵצִים אֶלָּא מִן הַמְכוּנָּסִין שֶׁבַּקַּרְפֵּף. וְהָא אֲנַן תְּנַן: מִן הַקַּרְפֵּף — וַאֲפִילּוּ מִן הַמְפוּזָּרִים! מַתְנִיתִין יְחִידָאָה הִיא.
 
 
-**GEMARA:** **Rav Yehuda said** that **Shmuel said: One may not bring wood except from** the wood that was **gathered in a *karpef*.** The Gemara challenges: **But didn’t we learn** in the mishna: And **from a *karpef*, even from scattered** wood? The Gemara answers: **The mishna** follows **an individual** opinion.
+**GEMARA: Rav Yehuda said** that **Shmuel said: One may not bring wood except from** the wood that was **gathered in a *karpef*.** The Gemara challenges: **But didn’t we learn** in the mishna: And **from a *karpef*, even from scattered** wood? The Gemara answers: **The mishna** follows **an individual** opinion.
 
 
 ###### Beitzah 31a:3
@@ -9984,7 +9984,7 @@ The Gemara answers: **Come** and **hear from** the fact **that it is taught** in
 **מַתְנִי׳** אֵין מְבַקְּעִין עֵצִים לֹא מִן הַקּוֹרוֹת וְלֹא מִן הַקּוֹרָה שֶׁנִּשְׁבְּרָה בְּיוֹם טוֹב. וְאֵין מְבַקְּעִין לֹא בְּקַרְדּוֹם וְלֹא בִּמְגֵרָה וְלֹא בְּמַגָּל, אֶלָּא בְּקוֹפִיץ.
 
 
-**MISHNA:** **One may not chop wood** on a Festival **neither from beams** intended for construction **nor from a beam that broke on a Festival,** although it no longer serves any purpose. **And one may not chop** wood on a Festival, **neither with an ax, nor with a saw, nor with a sickle,** as these are clearly craftsman’s tools used on weekdays. **Rather, one may** chop only **with a cleaver.** Using this tool differs greatly from the weekday manner in which wood is chopped.
+**MISHNA: One may not chop wood** on a Festival **neither from beams** intended for construction **nor from a beam that broke on a Festival,** although it no longer serves any purpose. **And one may not chop** wood on a Festival, **neither with an ax, nor with a saw, nor with a sickle,** as these are clearly craftsman’s tools used on weekdays. **Rather, one may** chop only **with a cleaver.** Using this tool differs greatly from the weekday manner in which wood is chopped.
 
 
 
@@ -10210,7 +10210,7 @@ The Gemara replies: These are **two *tanna’im*** who both hold **in accordance
 **גְּמָ׳** מַאן תְּנָא דִּפְחִיתַת נֵר מָנָא הוּא? אָמַר רַב יוֹסֵף: רַבִּי מֵאִיר הִיא. דְּתַנְיָא: כְּלִי חֶרֶס, מֵאֵימָתַי מְקַבֵּל טוּמְאָה — מִשֶּׁנִּגְמְרָה מְלַאכְתּוֹ, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: מִשֶּׁיִּצְרְפוֹ בַּכִּבְשָׁן.
 
 
-**GEMARA:** **Who** is the *tanna* who **taught** that **hollowing out a lamp is** considered creating **a vessel,** even if it is not fired in a furnace? **Rav Yosef said: It is Rabbi Meir, as it is taught** in a *baraita* with regard to the *halakhot* of ritual impurity: **From when is an earthenware vessel susceptible to ritual impurity?** It is **from when its work is completed,** i.e., when the clay has been made into the form of a vessel; this is **the statement of Rabbi Meir. Rabbi Yehoshua says:** It is **from when** the vessel **is fired in the furnace.**
+**GEMARA: Who** is the *tanna* who **taught** that **hollowing out a lamp is** considered creating **a vessel,** even if it is not fired in a furnace? **Rav Yosef said: It is Rabbi Meir, as it is taught** in a *baraita* with regard to the *halakhot* of ritual impurity: **From when is an earthenware vessel susceptible to ritual impurity?** It is **from when its work is completed,** i.e., when the clay has been made into the form of a vessel; this is **the statement of Rabbi Meir. Rabbi Yehoshua says:** It is **from when** the vessel **is fired in the furnace.**
 
 
 ###### Beitzah 32a:10
@@ -10378,7 +10378,7 @@ In support of this last claim, the Gemara cites a *baraita* in which **the Sages
 **מַתְנִי׳** אֵין שׁוֹבְרִין אֶת הַחֶרֶס, וְאֵין חוֹתְכִין הַנְּיָיר לִצְלוֹת בּוֹ מָלִיחַ.
 
 
-**MISHNA:** **One may not break earthenware** on a Festival. **And one may not cut paper in order to roast salted** fish **on it.** Earthenware shards or pieces of paper that have been soaked in water were placed on the metal surface or in the oven in which the fish was roasted, so that it would not be burned by the heat.
+**MISHNA: One may not break earthenware** on a Festival. **And one may not cut paper in order to roast salted** fish **on it.** Earthenware shards or pieces of paper that have been soaked in water were placed on the metal surface or in the oven in which the fish was roasted, so that it would not be burned by the heat.
 
 
 ###### Beitzah 32b:8
@@ -10557,7 +10557,7 @@ The Gemara asks: **Is that to say that** in this case **Rava holds in accordance
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר אוֹמֵר: נוֹטֵל אָדָם קֵיסָם מִשֶּׁלְּפָנָיו, לַחְצוֹץ בּוֹ שִׁינָּיו. וּמְגַבֵּב מִן הֶחָצֵר וּמַדְלִיק, שֶׁכׇּל מַה שֶּׁבֶּחָצֵר — מוּכָן הוּא. וַחֲכָמִים אוֹמְרִים: מְגַבֵּב מִשֶּׁלְּפָנָיו וּמַדְלִיק.
 
 
-**MISHNA:** **Rabbi Eliezer says:** On a Festival, **a person may remove a sliver** from a pile of straw or from similar material **that is before him, in order to clean with it** between **his teeth. And he may collect** straw **from a courtyard and kindle** it, **for anything in a courtyard is** considered **prepared** for all purposes. **The Rabbis say: He may collect** these materials only **from** things placed **before him** in his house, as they are certainly prepared for all uses, **and kindle** them. With regard to objects lying in his courtyard, however, as their collection takes great effort, he certainly did not have them in mind the day before, and they are therefore *muktze*.
+**MISHNA: Rabbi Eliezer says:** On a Festival, **a person may remove a sliver** from a pile of straw or from similar material **that is before him, in order to clean with it** between **his teeth. And he may collect** straw **from a courtyard and kindle** it, **for anything in a courtyard is** considered **prepared** for all purposes. **The Rabbis say: He may collect** these materials only **from** things placed **before him** in his house, as they are certainly prepared for all uses, **and kindle** them. With regard to objects lying in his courtyard, however, as their collection takes great effort, he certainly did not have them in mind the day before, and they are therefore *muktze*.
 
 
 ###### Beitzah 33a:9
@@ -10579,7 +10579,7 @@ The mishna states a different *halakha*: **One may not produce fire, neither fro
 **גְּמָ׳** אָמַר רַב יְהוּדָה:
 
 
-**GEMARA:** **Rav Yehuda said:**
+**GEMARA: Rav Yehuda said:**
 
 
 
@@ -10849,7 +10849,7 @@ Similarly, **one may not trim** the top of the leaves connected to **the vegetab
 **מַתְנִי׳** וְעוֹד אָמַר רַבִּי אֱלִיעֶזֶר: עוֹמֵד אָדָם עַל הַמּוּקְצֶה
 
 
-**MISHNA:** **And Rabbi Eliezer further stated** the following leniency: **A person may stand over** objects in **storage,** such as produce that he has for some reason previously set aside from use,
+**MISHNA: And Rabbi Eliezer further stated** the following leniency: **A person may stand over** objects in **storage,** such as produce that he has for some reason previously set aside from use,
 
 
 
@@ -10874,7 +10874,7 @@ Similarly, **one may not trim** the top of the leaves connected to **the vegetab
 **גְּמָ׳** תְּנַן הָתָם: תִּינוֹקוֹת שֶׁטָּמְנוּ תְּאֵנִים מֵעֶרֶב שַׁבָּת וְשָׁכְחוּ וְלֹא עִשְּׂרוּ — לְמוֹצָאֵי שַׁבָּת לֹא יֹאכְלוּ אֶלָּא אִם כֵּן עִשְּׂרוּ. וּתְנַן נָמֵי: הַמַּעֲבִיר תְּאֵנִים בַּחֲצֵרוֹ לְקַצּוֹת — בָּנָיו וּבְנֵי בֵּיתוֹ אוֹכְלִין מֵהֶן עֲרַאי וּפְטוּרִים.
 
 
-**GEMARA:** **We learned** in a mishna **there:** (Ma'asrot 4:2) **Children who hid figs** for themselves in a field **on Shabbat eve** in order to eat them on Shabbat, **and they forgot and did not separate tithes,** not only are they prohibited from eating them on Shabbat, for eating on Shabbat is always considered a fixed meal that obligates the produce in tithes, but even **after the conclusion of Shabbat, they may not eat until they have separated tithes. And we also learned** in a mishna: **One who transfers figs in his courtyard in order to** make them into **dry** figs, **his children and the members of his household may** in the meantime **partake of them** in **a casual** manner, **and they are exempt** from tithes. The fact that the fruit has reached his courtyard, as opposed to his house, is not enough to cause it to be liable for tithing.
+**GEMARA: We learned** in a mishna **there:** (Ma'asrot 4:2) **Children who hid figs** for themselves in a field **on Shabbat eve** in order to eat them on Shabbat, **and they forgot and did not separate tithes,** not only are they prohibited from eating them on Shabbat, for eating on Shabbat is always considered a fixed meal that obligates the produce in tithes, but even **after the conclusion of Shabbat, they may not eat until they have separated tithes. And we also learned** in a mishna: **One who transfers figs in his courtyard in order to** make them into **dry** figs, **his children and the members of his household may** in the meantime **partake of them** in **a casual** manner, **and they are exempt** from tithes. The fact that the fruit has reached his courtyard, as opposed to his house, is not enough to cause it to be liable for tithing.
 
 
 ###### Beitzah 34b:3
@@ -11141,7 +11141,7 @@ Rabbi Yoḥanan rules in accordance with this opinion **to exclude that which we
 **מַשִּׁילִין פֵּירוֹת** דֶּרֶךְ אֲרוּבָּה בְּיוֹם טוֹב, אֲבָל לֹא בְּשַׁבָּת. וּמְכַסִּים פֵּירוֹת בְּכֵלִים מִפְּנֵי הַדֶּלֶף, וְכֵן כַּדֵּי יַיִן וְכַדֵּי שֶׁמֶן. וְנוֹתְנִין כְּלִי תַּחַת הַדֶּלֶף בְּשַׁבָּת.
 
 
-**MISHNA:** **One may lower produce,** which had been laid out on a roof to dry, into the house **through a skylight on a Festival,** in order to prevent it from becoming ruined in the rain. Although it is a strenuous activity, it is permitted do to so on a Festival in order to prevent a financial loss; **however,** one may **not** do so **on Shabbat. And one may cover produce** inside a building **with cloths** to prevent damage **due to a leak** in the ceiling over it, **and similarly** one may cover **jugs of wine and jugs of oil** for the same reason. **And one may place a vessel beneath a leak** in order to catch the water **on Shabbat,** to prevent it from dirtying the house.
+**MISHNA: One may lower produce,** which had been laid out on a roof to dry, into the house **through a skylight on a Festival,** in order to prevent it from becoming ruined in the rain. Although it is a strenuous activity, it is permitted do to so on a Festival in order to prevent a financial loss; **however,** one may **not** do so **on Shabbat. And one may cover produce** inside a building **with cloths** to prevent damage **due to a leak** in the ceiling over it, **and similarly** one may cover **jugs of wine and jugs of oil** for the same reason. **And one may place a vessel beneath a leak** in order to catch the water **on Shabbat,** to prevent it from dirtying the house.
 
 
 ###### Beitzah 35b:8
@@ -11565,7 +11565,7 @@ Some Sages at first **understood from** the wording of Shmuel’s statement that
 **מַתְנִי׳** כׇּל שֶׁחַיָּיבִין עָלָיו מִשּׁוּם שְׁבוּת, מִשּׁוּם רְשׁוּת, מִשּׁוּם מִצְוָה, בְּשַׁבָּת — חַיָּיבִין עָלָיו בְּיוֹם טוֹב.
 
 
-**MISHNA:** **Any act for which one is liable due to a rabbinic decree** made to enhance the character of Shabbat as a day of **rest [*shevut*];** or if it is notable **because it is optional,** i.e., it involves an aspect of a mitzva but is not a complete mitzva; or if it is notable **because it is** a full-fledged **mitzva,** if it is prohibited **on Shabbat, one is liable for it on a Festival** as well.
+**MISHNA: Any act for which one is liable due to a rabbinic decree** made to enhance the character of Shabbat as a day of **rest [*shevut*];** or if it is notable **because it is optional,** i.e., it involves an aspect of a mitzva but is not a complete mitzva; or if it is notable **because it is** a full-fledged **mitzva,** if it is prohibited **on Shabbat, one is liable for it on a Festival** as well.
 
 
 ###### Beitzah 36b:9
@@ -12405,7 +12405,7 @@ The mishna states that according to Rabbi Yehuda water mixed into dough, and pre
 **מַתְנִי׳** הַגַּחֶלֶת כְּרַגְלֵי הַבְּעָלִים, וְשַׁלְהֶבֶת בְּכׇל מָקוֹם. גַּחֶלֶת שֶׁל הֶקְדֵּשׁ — מוֹעֲלִין בָּהּ, וְשַׁלְהֶבֶת — לֹא נֶהֱנִין, וְלֹא מוֹעֲלִין. הַמּוֹצִיא גַּחֶלֶת לִרְשׁוּת הָרַבִּים — חַיָּיב, וְשַׁלְהֶבֶת — פָּטוּר.
 
 
-**MISHNA:** **A coal** that one borrowed from another on the Festival is **as the feet of the owner,** and it may be carried on the Festival to any place where its owner may walk. Since it has substance, it is associated with its owner. **But a flame** that one lit from another’s flame may be taken **anywhere,** as it has no substance. This essential difference between a coal and a flame has additional halakhic ramifications: If one uses **a coal of consecrated property** for a non-consecrated purpose, he is liable for **misuse** of consecrated property, since it has substance. **But** if one uses a consecrated **flame,** although according to rabbinic law **one may not** derive **benefit** from it *ab initio*, if one did benefit from it, **he is not** liable for **misuse,** since it does not have substance. Similarly, **one who takes out a coal** from a private domain **to the public domain** on Shabbat is **liable** for the prohibited labor of carrying, but one who takes out **a flame is exempt.**
+**MISHNA: A coal** that one borrowed from another on the Festival is **as the feet of the owner,** and it may be carried on the Festival to any place where its owner may walk. Since it has substance, it is associated with its owner. **But a flame** that one lit from another’s flame may be taken **anywhere,** as it has no substance. This essential difference between a coal and a flame has additional halakhic ramifications: If one uses **a coal of consecrated property** for a non-consecrated purpose, he is liable for **misuse** of consecrated property, since it has substance. **But** if one uses a consecrated **flame,** although according to rabbinic law **one may not** derive **benefit** from it *ab initio*, if one did benefit from it, **he is not** liable for **misuse,** since it does not have substance. Similarly, **one who takes out a coal** from a private domain **to the public domain** on Shabbat is **liable** for the prohibited labor of carrying, but one who takes out **a flame is exempt.**
 
 
 ###### Beitzah 39a:5
@@ -12416,7 +12416,7 @@ The mishna states that according to Rabbi Yehuda water mixed into dough, and pre
 **גְּמָ׳** תָּנוּ רַבָּנַן: חֲמִשָּׁה דְּבָרִים נֶאֶמְרוּ בַּגַּחֶלֶת: הַגַּחֶלֶת כְּרַגְלֵי הַבְּעָלִים, וְשַׁלְהֶבֶת בְּכׇל מָקוֹם. גַּחֶלֶת שֶׁל הֶקְדֵּשׁ — מוֹעֲלִין בָּהּ, וְשַׁלְהֶבֶת — לֹא נֶהֱנִין וְלֹא מוֹעֲלִין. גַּחֶלֶת שֶׁל עֲבוֹדָה זָרָה — אֲסוּרָה, וְשַׁלְהֶבֶת — מוּתֶּרֶת. הַמּוֹצִיא גַּחֶלֶת לִרְשׁוּת הָרַבִּים — חַיָּיב, וְשַׁלְהֶבֶת — פָּטוּר. הַמּוּדָּר הֲנָאָה מֵחֲבֵירוֹ — אָסוּר בְּגַחַלְתּוֹ, וּמוּתָּר בְּשַׁלְהַבְתּוֹ.
 
 
-**GEMARA:** **The Sages taught** in a *Tosefta* (*Beitza* 4:7): **Five things were stated with regard to a coal,** in relation to the practical halakhic differences between a coal and a flame: **(1) Coal is as the feet of the owner** with regard to its Festival resting place, **whereas a flame** may be carried **anywhere. (2) One** is liable for **misusing** property consecrated to the Temple **with a consecrated coal, whereas** with regard to **a flame,** according to rabbinic law **one may not benefit** from it, **but he is not** liable for **misusing** property consecrated to the Temple. **(3) Coal** used for **idol worship is prohibited** for one to benefit from it, **whereas** from **a flame** of this sort it **is permitted** to benefit. **(4) One who carries out a coal to the public domain is liable, whereas** one who carries out **a flame is exempt. (5) One who is prohibited by a vow** from deriving **benefit from another is prohibited from** using **his coal, but** he is **permitted** to derive benefit **from his flame.**
+**GEMARA: The Sages taught** in a *Tosefta* (*Beitza* 4:7): **Five things were stated with regard to a coal,** in relation to the practical halakhic differences between a coal and a flame: **(1) Coal is as the feet of the owner** with regard to its Festival resting place, **whereas a flame** may be carried **anywhere. (2) One** is liable for **misusing** property consecrated to the Temple **with a consecrated coal, whereas** with regard to **a flame,** according to rabbinic law **one may not benefit** from it, **but he is not** liable for **misusing** property consecrated to the Temple. **(3) Coal** used for **idol worship is prohibited** for one to benefit from it, **whereas** from **a flame** of this sort it **is permitted** to benefit. **(4) One who carries out a coal to the public domain is liable, whereas** one who carries out **a flame is exempt. (5) One who is prohibited by a vow** from deriving **benefit from another is prohibited from** using **his coal, but** he is **permitted** to derive benefit **from his flame.**
 
 
 ###### Beitzah 39a:6
@@ -12504,7 +12504,7 @@ The Gemara asks: **But** if so, if one is liable for carrying it out whenever th
 **גְּמָ׳** רָמֵי לֵיהּ רָבָא לְרַב נַחְמָן, תְּנַן: בּוֹר שֶׁל יָחִיד — כְּרַגְלֵי הַיָּחִיד, וּרְמִינְהוּ: נְהָרוֹת הַמּוֹשְׁכִין וּמַעֲיָנוֹת הַנּוֹבְעִין — הֲרֵי הֵן כְּרַגְלֵי כׇּל אָדָם! אָמַר (רָבָא): הָכָא בְּמַאי עָסְקִינַן — בִּמְכוּנָּסִין. וְאִתְּמַר נָמֵי, אָמַר רַבִּי חִיָּיא בַּר אָבִין אָמַר שְׁמוּאֵל: בִּמְכוּנָּסִין.
 
 
-**GEMARA:** **Rava raised a contradiction to Rav Naḥman: We learned** in the mishna that the water of **a cistern of an individual is as the feet of the individual; and** Rava **raised a contradiction** from the *Tosefta* (*Beitza* 4:8): Water drawn from **flowing rivers and flowing springs are as the feet of all people. Rava said: With what are we dealing here** in the mishna? **With** cisterns that contain **collected** water, not flowing water. **And it was also said** that **Rabbi Ḥiyya bar Avin said** that **Shmuel said:** The mishna applies only **to collected** water.
+**GEMARA: Rava raised a contradiction to Rav Naḥman: We learned** in the mishna that the water of **a cistern of an individual is as the feet of the individual; and** Rava **raised a contradiction** from the *Tosefta* (*Beitza* 4:8): Water drawn from **flowing rivers and flowing springs are as the feet of all people. Rava said: With what are we dealing here** in the mishna? **With** cisterns that contain **collected** water, not flowing water. **And it was also said** that **Rabbi Ḥiyya bar Avin said** that **Shmuel said:** The mishna applies only **to collected** water.
 
 
 ###### Beitzah 39a:14
@@ -12686,7 +12686,7 @@ With regard to **one who invited guests to** visit **him** from a town beyond hi
 **גְּמָ׳** אִתְּמַר: הַמַּפְקִיד פֵּירוֹת אֵצֶל חֲבֵירוֹ — רַב אָמַר: כְּרַגְלֵי מִי שֶׁהִפְקִידוּ לוֹ, וּשְׁמוּאֵל אָמַר: כְּרַגְלֵי הַמַּפְקִיד. לֵימָא רַב וּשְׁמוּאֵל דְּאָזְדוּ לְטַעְמַיְיהוּ, דִּתְנַן: אִם הִכְנִיס בִּרְשׁוּת — בַּעַל הֶחָצֵר חַיָּיב. רַבִּי אוֹמֵר: לְעוֹלָם אֵינוֹ חַיָּיב עַד שֶׁיְּקַבֵּל עָלָיו בַּעַל הַבַּיִת לִשְׁמוֹר.
 
 
-**GEMARA:** **It is stated** that *amora’im* disagreed with regard to **one who deposits produce with another** for safekeeping: In whose possession is the produce with regard to determining its place of rest over the Festival? **Rav said:** They are **as the feet of the one with whom they were deposited. And Shmuel said:** They are **as the feet of the** object’s **owner.** The Gemara suggests: **Let us say** that **Rav and Shmuel follow their** usual line of **reasoning, as we learned** in a mishna: **If** one **brought in** his produce or his ox to another’s courtyard **with** his **permission, the owner of the courtyard is liable** for any damage caused to them. **And Rabbi** Yehuda HaNasi **said:** The homeowner **is never liable** for damages, **unless the homeowner** explicitly **accepts upon himself** the responsibility **to watch** them.
+**GEMARA: It is stated** that *amora’im* disagreed with regard to **one who deposits produce with another** for safekeeping: In whose possession is the produce with regard to determining its place of rest over the Festival? **Rav said:** They are **as the feet of the one with whom they were deposited. And Shmuel said:** They are **as the feet of the** object’s **owner.** The Gemara suggests: **Let us say** that **Rav and Shmuel follow their** usual line of **reasoning, as we learned** in a mishna: **If** one **brought in** his produce or his ox to another’s courtyard **with** his **permission, the owner of the courtyard is liable** for any damage caused to them. **And Rabbi** Yehuda HaNasi **said:** The homeowner **is never liable** for damages, **unless the homeowner** explicitly **accepts upon himself** the responsibility **to watch** them.
 
 
 ###### Beitzah 40a:3

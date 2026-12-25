@@ -46,7 +46,7 @@ Version (He): Friedberg Edition (Segments: 109, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:4:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:4:2)
 
 
-**.**פ"ב דזבים בין משוחררין בין שאינן משוחררין ורבינו כתב עבדים סתמא אולי נמשך אחר לשון התוספתא דקתני עבדים משוחררים אך הר"ש והרא"ש ז"ל פירשו דמשום ריבויא הוא דנקט משוחררים והוא הדין לשאינן משוחררים כדין המשנה עיי"ש ומ"מ רבינו היה לו לבאר:
+**.** פ"ב דזבים בין משוחררין בין שאינן משוחררין ורבינו כתב עבדים סתמא אולי נמשך אחר לשון התוספתא דקתני עבדים משוחררים אך הר"ש והרא"ש ז"ל פירשו דמשום ריבויא הוא דנקט משוחררים והוא הדין לשאינן משוחררים כדין המשנה עיי"ש ומ"מ רבינו היה לו לבאר:
 
 
 
@@ -98,7 +98,7 @@ Version (He): Friedberg Edition (Segments: 109, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:11:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Those%20Who%20Defile%20Bed%20or%20Seat/r/1:11:2)
 
 
-**.**טעות סופר הוא וצ"ל הזיעה וכן הוא בדפוס מגדל עוז:
+**.** טעות סופר הוא וצ"ל הזיעה וכן הוא בדפוס מגדל עוז:
 
 
 

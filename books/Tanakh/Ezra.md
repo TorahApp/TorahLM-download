@@ -108,7 +108,7 @@ And there rose up the heads of the fathers' [houses] of [the tribes of] Judah an
 [https://torahapp.org/share/book/Ezra/r/1:6](https://torahapp.org/share/book/Ezra/r/1:6)
 
 
-וְכׇל־סְבִיבֹֽתֵיהֶם֙ חִזְּק֣וּ בִֽידֵיהֶ֔ם בִּכְלֵי־כֶ֧סֶף בַּזָּהָ֛ב בָּרְכ֥וּשׁ וּבַבְּהֵמָ֖ה וּבַמִּגְדָּנ֑וֹת לְבַ֖ד עַל־כׇּל־הִתְנַדֵּֽב׃{פ}
+וְכׇל־סְבִיבֹֽתֵיהֶם֙ חִזְּק֣וּ בִֽידֵיהֶ֔ם בִּכְלֵי־כֶ֧סֶף בַּזָּהָ֛ב בָּרְכ֥וּשׁ וּבַבְּהֵמָ֖ה וּבַמִּגְדָּנ֑וֹת לְבַ֖ד עַל־כׇּל־הִתְנַדֵּֽב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -140,7 +140,7 @@ And King Koresh brought out all the vessels of the house of the L-rd which Nevuc
 [https://torahapp.org/share/book/Ezra/r/1:8](https://torahapp.org/share/book/Ezra/r/1:8)
 
 
-וַיּֽוֹצִיאֵ֗ם כּ֚וֹרֶשׁ מֶ֣לֶךְ פָּרַ֔ס עַל־יַ֖ד מִתְרְדָ֣ת הַגִּזְבָּ֑ר וַֽיִּסְפְּרֵם֙ לְשֵׁשְׁבַּצַּ֔ר הַנָּשִׂ֖יא לִיהוּדָֽה׃{ס}
+וַיּֽוֹצִיאֵ֗ם כּ֚וֹרֶשׁ מֶ֣לֶךְ פָּרַ֔ס עַל־יַ֖ד מִתְרְדָ֣ת הַגִּזְבָּ֑ר וַֽיִּסְפְּרֵם֙ לְשֵׁשְׁבַּצַּ֔ר הַנָּשִׂ֖יא לִיהוּדָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -156,7 +156,7 @@ And Koresh, king of Paras, had them brought out by Mithradath the treasurer, and
 [https://torahapp.org/share/book/Ezra/r/1:9](https://torahapp.org/share/book/Ezra/r/1:9)
 
 
-וְאֵ֖לֶּה מִסְפָּרָ֑ם אֲגַרְטְלֵ֨י זָהָ֜ב שְׁלֹשִׁ֗ים אֲגַרְטְלֵי־כֶ֙סֶף֙ אָ֔לֶף מַחֲלָפִ֖ים תִּשְׁעָ֥ה וְעֶשְׂרִֽים׃{ס}
+וְאֵ֖לֶּה מִסְפָּרָ֑ם אֲגַרְטְלֵ֨י זָהָ֜ב שְׁלֹשִׁ֗ים אֲגַרְטְלֵי־כֶ֙סֶף֙ אָ֔לֶף מַחֲלָפִ֖ים תִּשְׁעָ֥ה וְעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -188,7 +188,7 @@ golden basins, thirty; silver basins (and) others, four hundred and ten; other v
 [https://torahapp.org/share/book/Ezra/r/1:11](https://torahapp.org/share/book/Ezra/r/1:11)
 
 
-כׇּל־כֵּלִים֙ לַזָּהָ֣ב וְלַכֶּ֔סֶף חֲמֵ֥שֶׁת אֲלָפִ֖ים וְאַרְבַּ֣ע מֵא֑וֹת הַכֹּ֞ל הֶעֱלָ֣ה שֵׁשְׁבַּצַּ֗ר עִ֚ם הֵעָל֣וֹת הַגּוֹלָ֔ה מִבָּבֶ֖ל לִירוּשָׁלָֽ͏ִם׃{פ}
+כׇּל־כֵּלִים֙ לַזָּהָ֣ב וְלַכֶּ֔סֶף חֲמֵ֥שֶׁת אֲלָפִ֖ים וְאַרְבַּ֣ע מֵא֑וֹת הַכֹּ֞ל הֶעֱלָ֣ה שֵׁשְׁבַּצַּ֗ר עִ֚ם הֵעָל֣וֹת הַגּוֹלָ֔ה מִבָּבֶ֖ל לִירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -207,7 +207,7 @@ All the vessels of gold and silver [(all told, counted separately or not)], five
 [https://torahapp.org/share/book/Ezra/r/2:1](https://torahapp.org/share/book/Ezra/r/2:1)
 
 
-וְאֵ֣לֶּה**׀** בְּנֵ֣י הַמְּדִינָ֗ה הָֽעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֥ר הֶגְלָ֛ה (נבוכדנצור) [נְבוּכַדְנֶצַּ֥ר] מֶֽלֶךְ־בָּבֶ֖ל לְבָבֶ֑ל וַיָּשׁ֛וּבוּ לִירוּשָׁלַ֥͏ִם וִֽיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ׃
+וְאֵ֣לֶּה **׀** בְּנֵ֣י הַמְּדִינָ֗ה הָֽעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֥ר הֶגְלָ֛ה (נבוכדנצור) [נְבוּכַדְנֶצַּ֥ר] מֶֽלֶךְ־בָּבֶ֖ל לְבָבֶ֑ל וַיָּשׁ֛וּבוּ לִירוּשָׁלַ֥͏ִם וִֽיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -223,7 +223,7 @@ And these are the men of the land [(Eretz Yisrael)] who went up from the captivi
 [https://torahapp.org/share/book/Ezra/r/2:2](https://torahapp.org/share/book/Ezra/r/2:2)
 
 
-אֲשֶׁר־בָּ֣אוּ עִם־זְרֻבָּבֶ֗ל יֵשׁ֡וּעַ נְ֠חֶמְיָ֠ה שְׂרָיָ֨ה רְֽעֵלָיָ֜ה מׇרְדֳּכַ֥י בִּלְשָׁ֛ן מִסְפָּ֥ר בִּגְוַ֖י רְח֣וּם בַּעֲנָ֑ה מִסְפַּ֕ר אַנְשֵׁ֖י עַ֥ם יִשְׂרָאֵֽל׃{ס}
+אֲשֶׁר־בָּ֣אוּ עִם־זְרֻבָּבֶ֗ל יֵשׁ֡וּעַ נְ֠חֶמְיָ֠ה שְׂרָיָ֨ה רְֽעֵלָיָ֜ה מׇרְדֳּכַ֥י בִּלְשָׁ֛ן מִסְפָּ֥ר בִּגְוַ֖י רְח֣וּם בַּעֲנָ֑ה מִסְפַּ֕ר אַנְשֵׁ֖י עַ֥ם יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -239,7 +239,7 @@ They came with Zerubbavel, Yeshua, Neĥemya, Seraya, Re῾elya, Mordekhay, Bilsh
 [https://torahapp.org/share/book/Ezra/r/2:3](https://torahapp.org/share/book/Ezra/r/2:3)
 
 
-בְּנֵ֣י פַרְעֹ֔שׁ אַלְפַּ֕יִם מֵאָ֖ה שִׁבְעִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י פַרְעֹ֔שׁ אַלְפַּ֕יִם מֵאָ֖ה שִׁבְעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -255,7 +255,7 @@ The men of Parosh, two thousand and one hundred and seventy-two.
 [https://torahapp.org/share/book/Ezra/r/2:4](https://torahapp.org/share/book/Ezra/r/2:4)
 
 
-בְּנֵ֣י שְׁפַטְיָ֔ה שְׁלֹ֥שׁ מֵא֖וֹת שִׁבְעִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י שְׁפַטְיָ֔ה שְׁלֹ֥שׁ מֵא֖וֹת שִׁבְעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -271,7 +271,7 @@ The men of Shefatyah, three hundred and seventy-two.
 [https://torahapp.org/share/book/Ezra/r/2:5](https://torahapp.org/share/book/Ezra/r/2:5)
 
 
-בְּנֵ֣י אָרַ֔ח שְׁבַ֥ע מֵא֖וֹת חֲמִשָּׁ֥ה וְשִׁבְעִֽים׃{ס}
+בְּנֵ֣י אָרַ֔ח שְׁבַ֥ע מֵא֖וֹת חֲמִשָּׁ֥ה וְשִׁבְעִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -287,7 +287,7 @@ The men of Arach, seven hundred and seventy-five.
 [https://torahapp.org/share/book/Ezra/r/2:6](https://torahapp.org/share/book/Ezra/r/2:6)
 
 
-בְּנֵֽי־פַחַ֥ת מוֹאָ֛ב לִבְנֵ֥י יֵשׁ֖וּעַ יוֹאָ֑ב אַלְפַּ֕יִם שְׁמֹנֶ֥ה מֵא֖וֹת וּשְׁנֵ֥ים עָשָֽׂר׃{ס}
+בְּנֵֽי־פַחַ֥ת מוֹאָ֛ב לִבְנֵ֥י יֵשׁ֖וּעַ יוֹאָ֑ב אַלְפַּ֕יִם שְׁמֹנֶ֥ה מֵא֖וֹת וּשְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -303,7 +303,7 @@ The men of the governor of Moav — of the men of Yeshua (and) Yoav — two thou
 [https://torahapp.org/share/book/Ezra/r/2:7](https://torahapp.org/share/book/Ezra/r/2:7)
 
 
-בְּנֵ֣י עֵילָ֔ם אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃{ס}
+בְּנֵ֣י עֵילָ֔ם אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -319,7 +319,7 @@ The men of Eilam, one thousand and two hundred and fifty-four.
 [https://torahapp.org/share/book/Ezra/r/2:8](https://torahapp.org/share/book/Ezra/r/2:8)
 
 
-בְּנֵ֣י זַתּ֔וּא תְּשַׁ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֣י זַתּ֔וּא תְּשַׁ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -335,7 +335,7 @@ The men of Zatu, nine hundred and forty-five.
 [https://torahapp.org/share/book/Ezra/r/2:9](https://torahapp.org/share/book/Ezra/r/2:9)
 
 
-בְּנֵ֣י זַכָּ֔י שְׁבַ֥ע מֵא֖וֹת וְשִׁשִּֽׁים׃{ס}
+בְּנֵ֣י זַכָּ֔י שְׁבַ֥ע מֵא֖וֹת וְשִׁשִּֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -351,7 +351,7 @@ The men of Zakkai, seven hundred and sixty.
 [https://torahapp.org/share/book/Ezra/r/2:10](https://torahapp.org/share/book/Ezra/r/2:10)
 
 
-בְּנֵ֣י בָנִ֔י שֵׁ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י בָנִ֔י שֵׁ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -367,7 +367,7 @@ The men of Bani, six hundred and forty-two.
 [https://torahapp.org/share/book/Ezra/r/2:11](https://torahapp.org/share/book/Ezra/r/2:11)
 
 
-בְּנֵ֣י בֵבָ֔י שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+בְּנֵ֣י בֵבָ֔י שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -383,7 +383,7 @@ The men of Beivai, six hundred and twenty-three.
 [https://torahapp.org/share/book/Ezra/r/2:12](https://torahapp.org/share/book/Ezra/r/2:12)
 
 
-בְּנֵ֣י עַזְגָּ֔ד אֶ֕לֶף מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י עַזְגָּ֔ד אֶ֕לֶף מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -399,7 +399,7 @@ The men of Azgad, one thousand and two hundred and twenty-two.
 [https://torahapp.org/share/book/Ezra/r/2:13](https://torahapp.org/share/book/Ezra/r/2:13)
 
 
-בְּנֵי֙ אֲדֹ֣נִיקָ֔ם שֵׁ֥שׁ מֵא֖וֹת שִׁשִּׁ֥ים וְשִׁשָּֽׁה׃{ס}
+בְּנֵי֙ אֲדֹ֣נִיקָ֔ם שֵׁ֥שׁ מֵא֖וֹת שִׁשִּׁ֥ים וְשִׁשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -415,7 +415,7 @@ The men of Adonikam, six hundred and sixty-six.
 [https://torahapp.org/share/book/Ezra/r/2:14](https://torahapp.org/share/book/Ezra/r/2:14)
 
 
-בְּנֵ֣י בִגְוָ֔י אַלְפַּ֖יִם חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃{ס}
+בְּנֵ֣י בִגְוָ֔י אַלְפַּ֖יִם חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -431,7 +431,7 @@ The men of Bigvai, two thousand and fifty-six.
 [https://torahapp.org/share/book/Ezra/r/2:15](https://torahapp.org/share/book/Ezra/r/2:15)
 
 
-בְּנֵ֣י עָדִ֔ין אַרְבַּ֥ע מֵא֖וֹת חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃{ס}
+בְּנֵ֣י עָדִ֔ין אַרְבַּ֥ע מֵא֖וֹת חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -447,7 +447,7 @@ The men of Adin, four hundred and fifty-four.
 [https://torahapp.org/share/book/Ezra/r/2:16](https://torahapp.org/share/book/Ezra/r/2:16)
 
 
-בְּנֵֽי־אָטֵ֥ר לִֽיחִזְקִיָּ֖ה תִּשְׁעִ֥ים וּשְׁמֹנָֽה׃{ס}
+בְּנֵֽי־אָטֵ֥ר לִֽיחִזְקִיָּ֖ה תִּשְׁעִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -463,7 +463,7 @@ The men of Ater, of Yechizkiyah, ninety-eight.
 [https://torahapp.org/share/book/Ezra/r/2:17](https://torahapp.org/share/book/Ezra/r/2:17)
 
 
-בְּנֵ֣י בֵצָ֔י שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+בְּנֵ֣י בֵצָ֔י שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -479,7 +479,7 @@ The men of Beitzai, three hundred and twenty-three.
 [https://torahapp.org/share/book/Ezra/r/2:18](https://torahapp.org/share/book/Ezra/r/2:18)
 
 
-בְּנֵ֣י יוֹרָ֔ה מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר׃{ס}
+בְּנֵ֣י יוֹרָ֔ה מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -495,7 +495,7 @@ The men of Yorah, one hundred and twelve.
 [https://torahapp.org/share/book/Ezra/r/2:19](https://torahapp.org/share/book/Ezra/r/2:19)
 
 
-בְּנֵ֣י חָשֻׁ֔ם מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+בְּנֵ֣י חָשֻׁ֔ם מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -511,7 +511,7 @@ The men of Chusham, two hundred and twenty-three.
 [https://torahapp.org/share/book/Ezra/r/2:20](https://torahapp.org/share/book/Ezra/r/2:20)
 
 
-בְּנֵ֥י גִבָּ֖ר תִּשְׁעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֥י גִבָּ֖ר תִּשְׁעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -527,7 +527,7 @@ The men of Gibbar, ninety-five.
 [https://torahapp.org/share/book/Ezra/r/2:21](https://torahapp.org/share/book/Ezra/r/2:21)
 
 
-בְּנֵ֣י בֵֽית־לָ֔חֶם מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+בְּנֵ֣י בֵֽית־לָ֔חֶם מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -543,7 +543,7 @@ The men of Beth-lachem, one hundred and twenty-three.
 [https://torahapp.org/share/book/Ezra/r/2:22](https://torahapp.org/share/book/Ezra/r/2:22)
 
 
-אַנְשֵׁ֥י נְטֹפָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃{ס}
+אַנְשֵׁ֥י נְטֹפָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -559,7 +559,7 @@ The men of Netofa, fifty-six.
 [https://torahapp.org/share/book/Ezra/r/2:23](https://torahapp.org/share/book/Ezra/r/2:23)
 
 
-אַנְשֵׁ֣י עֲנָת֔וֹת מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃{ס}
+אַנְשֵׁ֣י עֲנָת֔וֹת מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -575,7 +575,7 @@ The men of Anathoth, one hundred and twenty-eight.
 [https://torahapp.org/share/book/Ezra/r/2:24](https://torahapp.org/share/book/Ezra/r/2:24)
 
 
-בְּנֵ֥י עַזְמָ֖וֶת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֥י עַזְמָ֖וֶת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -591,7 +591,7 @@ The men of Azmaveth, forty-two.
 [https://torahapp.org/share/book/Ezra/r/2:25](https://torahapp.org/share/book/Ezra/r/2:25)
 
 
-בְּנֵ֨י קִרְיַ֤ת עָרִים֙ כְּפִירָ֣ה וּבְאֵר֔וֹת שְׁבַ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+בְּנֵ֨י קִרְיַ֤ת עָרִים֙ כְּפִירָ֣ה וּבְאֵר֔וֹת שְׁבַ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -607,7 +607,7 @@ The men of Kiryath-ye'arim, Kefirah, and Be'eiroth, seven hundred and forty-thre
 [https://torahapp.org/share/book/Ezra/r/2:26](https://torahapp.org/share/book/Ezra/r/2:26)
 
 
-בְּנֵ֤י הָרָמָה֙ וָגָ֔בַע שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאֶחָֽד׃{ס}
+בְּנֵ֤י הָרָמָה֙ וָגָ֔בַע שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאֶחָֽד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -623,7 +623,7 @@ The men of Haramah and Gava, six hundred and twenty-one.
 [https://torahapp.org/share/book/Ezra/r/2:27](https://torahapp.org/share/book/Ezra/r/2:27)
 
 
-אַנְשֵׁ֣י מִכְמָ֔ס מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁנָֽיִם׃{ס}
+אַנְשֵׁ֣י מִכְמָ֔ס מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -639,7 +639,7 @@ The men of Michmas, one hundred and twenty-two.
 [https://torahapp.org/share/book/Ezra/r/2:28](https://torahapp.org/share/book/Ezra/r/2:28)
 
 
-אַנְשֵׁ֤י בֵֽית־אֵל֙ וְהָעָ֔י מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+אַנְשֵׁ֤י בֵֽית־אֵל֙ וְהָעָ֔י מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -655,7 +655,7 @@ The men of Beth-el and Ai, two hundred and twenty-three.
 [https://torahapp.org/share/book/Ezra/r/2:29](https://torahapp.org/share/book/Ezra/r/2:29)
 
 
-בְּנֵ֥י נְב֖וֹ חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֥י נְב֖וֹ חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -671,7 +671,7 @@ The men of Nevo, fifty-two.
 [https://torahapp.org/share/book/Ezra/r/2:30](https://torahapp.org/share/book/Ezra/r/2:30)
 
 
-בְּנֵ֣י מַגְבִּ֔ישׁ מֵאָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃{ס}
+בְּנֵ֣י מַגְבִּ֔ישׁ מֵאָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -687,7 +687,7 @@ The men of Magbish, one hundred and fifty-six.
 [https://torahapp.org/share/book/Ezra/r/2:31](https://torahapp.org/share/book/Ezra/r/2:31)
 
 
-בְּנֵי֙ עֵילָ֣ם אַחֵ֔ר אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃{ס}
+בְּנֵי֙ עֵילָ֣ם אַחֵ֔ר אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -703,7 +703,7 @@ The men of Eilam-acher, one thousand and two hundred and fifty-four.
 [https://torahapp.org/share/book/Ezra/r/2:32](https://torahapp.org/share/book/Ezra/r/2:32)
 
 
-בְּנֵ֣י חָרִ֔ם שְׁלֹ֥שׁ מֵא֖וֹת וְעֶשְׂרִֽים׃{ס}
+בְּנֵ֣י חָרִ֔ם שְׁלֹ֥שׁ מֵא֖וֹת וְעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -719,7 +719,7 @@ The men of Charim, three hundred and twenty.
 [https://torahapp.org/share/book/Ezra/r/2:33](https://torahapp.org/share/book/Ezra/r/2:33)
 
 
-בְּנֵי־לֹד֙ חָדִ֣יד וְאוֹנ֔וֹ שְׁבַ֥ע מֵא֖וֹת עֶשְׂרִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵי־לֹד֙ חָדִ֣יד וְאוֹנ֔וֹ שְׁבַ֥ע מֵא֖וֹת עֶשְׂרִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -735,7 +735,7 @@ The men of Lod, Chadid, and Ono, seven hundred and twenty-five.
 [https://torahapp.org/share/book/Ezra/r/2:34](https://torahapp.org/share/book/Ezra/r/2:34)
 
 
-בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -751,7 +751,7 @@ The men of Yerecho, three hundred and forty-five.
 [https://torahapp.org/share/book/Ezra/r/2:35](https://torahapp.org/share/book/Ezra/r/2:35)
 
 
-בְּנֵ֣י סְנָאָ֔ה שְׁלֹ֣שֶׁת אֲלָפִ֔ים וְשֵׁ֥שׁ מֵא֖וֹת וּשְׁלֹשִֽׁים׃{ס}
+בְּנֵ֣י סְנָאָ֔ה שְׁלֹ֣שֶׁת אֲלָפִ֔ים וְשֵׁ֥שׁ מֵא֖וֹת וּשְׁלֹשִֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -767,8 +767,8 @@ The men of Sena'ah, three thousand and six hundred and thirty.
 [https://torahapp.org/share/book/Ezra/r/2:36](https://torahapp.org/share/book/Ezra/r/2:36)
 
 
-הַֽכֹּהֲנִ֑ים{פ}
-בְּנֵ֤י יְדַֽעְיָה֙ לְבֵ֣ית יֵשׁ֔וּעַ תְּשַׁ֥ע מֵא֖וֹת שִׁבְעִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+הַֽכֹּהֲנִ֑ים {פ}
+בְּנֵ֤י יְדַֽעְיָה֙ לְבֵ֣ית יֵשׁ֔וּעַ תְּשַׁ֥ע מֵא֖וֹת שִׁבְעִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -784,7 +784,7 @@ The priests: the men of Yedayah of the house of Yeshua, nine hundred and seventy
 [https://torahapp.org/share/book/Ezra/r/2:37](https://torahapp.org/share/book/Ezra/r/2:37)
 
 
-בְּנֵ֣י אִמֵּ֔ר אֶ֖לֶף חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י אִמֵּ֔ר אֶ֖לֶף חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -800,7 +800,7 @@ The men of Immer, one thousand and fifty-two.
 [https://torahapp.org/share/book/Ezra/r/2:38](https://torahapp.org/share/book/Ezra/r/2:38)
 
 
-בְּנֵ֣י פַשְׁח֔וּר אֶ֕לֶף מָאתַ֖יִם אַרְבָּעִ֥ים וְשִׁבְעָֽה׃{ס}
+בְּנֵ֣י פַשְׁח֔וּר אֶ֕לֶף מָאתַ֖יִם אַרְבָּעִ֥ים וְשִׁבְעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -816,7 +816,7 @@ The men of Pashchur, one thousand and two hundred and forty-seven.
 [https://torahapp.org/share/book/Ezra/r/2:39](https://torahapp.org/share/book/Ezra/r/2:39)
 
 
-בְּנֵ֣י חָרִ֔ם אֶ֖לֶף וְשִׁבְעָ֥ה עָשָֽׂר׃{ס}
+בְּנֵ֣י חָרִ֔ם אֶ֖לֶף וְשִׁבְעָ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -832,7 +832,7 @@ The men of Charim, one thousand and seventeen.
 [https://torahapp.org/share/book/Ezra/r/2:40](https://torahapp.org/share/book/Ezra/r/2:40)
 
 
-הַלְוִיִּ֑ם בְּנֵי־יֵשׁ֧וּעַ וְקַדְמִיאֵ֛ל לִבְנֵ֥י הוֹדַוְיָ֖ה שִׁבְעִ֥ים וְאַרְבָּעָֽה׃{ס}
+הַלְוִיִּ֑ם בְּנֵי־יֵשׁ֧וּעַ וְקַדְמִיאֵ֛ל לִבְנֵ֥י הוֹדַוְיָ֖ה שִׁבְעִ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -848,7 +848,7 @@ The Levites: the men of Yeshua and Kadmiel, of the sons of Hodavyah, seventy-fou
 [https://torahapp.org/share/book/Ezra/r/2:41](https://torahapp.org/share/book/Ezra/r/2:41)
 
 
-הַֽמְשֹׁרְרִ֑ים בְּנֵ֣י אָסָ֔ף מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃{ס}
+הַֽמְשֹׁרְרִ֑ים בְּנֵ֣י אָסָ֔ף מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -864,7 +864,7 @@ The singers, the men of Asaf, one hundred and twenty-eight.
 [https://torahapp.org/share/book/Ezra/r/2:42](https://torahapp.org/share/book/Ezra/r/2:42)
 
 
-בְּנֵ֣י הַשֹּֽׁעֲרִ֗ים בְּנֵי־שַׁלּ֤וּם בְּנֵֽי־אָטֵר֙ בְּנֵי־טַלְמֹ֣ן בְּנֵי־עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י הַכֹּ֕ל מֵאָ֖ה שְׁלֹשִׁ֥ים וְתִשְׁעָֽה׃{ס}
+בְּנֵ֣י הַשֹּֽׁעֲרִ֗ים בְּנֵי־שַׁלּ֤וּם בְּנֵֽי־אָטֵר֙ בְּנֵי־טַלְמֹ֣ן בְּנֵי־עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י הַכֹּ֕ל מֵאָ֖ה שְׁלֹשִׁ֥ים וְתִשְׁעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -880,7 +880,7 @@ The sons of the gatekeepers: the sons of Shalum, the sons of Ater, the sons of T
 [https://torahapp.org/share/book/Ezra/r/2:43](https://torahapp.org/share/book/Ezra/r/2:43)
 
 
-הַנְּתִינִ֑ים בְּנֵי־צִיחָ֥א בְנֵי־חֲשׂוּפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃{ס}
+הַנְּתִינִ֑ים בְּנֵי־צִיחָ֥א בְנֵי־חֲשׂוּפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -896,7 +896,7 @@ The Nethinim [(hewers of wood and drawers of water)]: the sons of Tzicha, the so
 [https://torahapp.org/share/book/Ezra/r/2:44](https://torahapp.org/share/book/Ezra/r/2:44)
 
 
-בְּנֵי־קֵרֹ֥ס בְּֽנֵי־סִֽיעֲהָ֖א בְּנֵ֥י פָדֽוֹן׃{ס}
+בְּנֵי־קֵרֹ֥ס בְּֽנֵי־סִֽיעֲהָ֖א בְּנֵ֥י פָדֽוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -912,7 +912,7 @@ The sons of Keros, the sons of Siaha, the sons of Padon.
 [https://torahapp.org/share/book/Ezra/r/2:45](https://torahapp.org/share/book/Ezra/r/2:45)
 
 
-בְּנֵי־לְבָנָ֥ה בְנֵי־חֲגָבָ֖ה בְּנֵ֥י עַקּֽוּב׃{ס}
+בְּנֵי־לְבָנָ֥ה בְנֵי־חֲגָבָ֖ה בְּנֵ֥י עַקּֽוּב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -928,7 +928,7 @@ The sons of Levanah, the sons of Chagavah, the sons of Akuv.
 [https://torahapp.org/share/book/Ezra/r/2:46](https://torahapp.org/share/book/Ezra/r/2:46)
 
 
-בְּנֵי־חָגָ֥ב בְּנֵי־[שַׁלְמַ֖י] (שמלי) בְּנֵ֥י חָנָֽן׃{ס}
+בְּנֵי־חָגָ֥ב בְּנֵי־[שַׁלְמַ֖י] (שמלי) בְּנֵ֥י חָנָֽן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -944,7 +944,7 @@ The sons of Chaguv, the sons of Shalmai, the sons of Chanan.
 [https://torahapp.org/share/book/Ezra/r/2:47](https://torahapp.org/share/book/Ezra/r/2:47)
 
 
-בְּנֵי־גִדֵּ֥ל בְּנֵי־גַ֖חַר בְּנֵ֥י רְאָיָֽה׃{ס}
+בְּנֵי־גִדֵּ֥ל בְּנֵי־גַ֖חַר בְּנֵ֥י רְאָיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -960,7 +960,7 @@ The sons of Gidel, the sons of Gachar, the sons of Re'ayah.
 [https://torahapp.org/share/book/Ezra/r/2:48](https://torahapp.org/share/book/Ezra/r/2:48)
 
 
-בְּנֵי־רְצִ֥ין בְּנֵי־נְקוֹדָ֖א בְּנֵ֥י גַזָּֽם׃{ס}
+בְּנֵי־רְצִ֥ין בְּנֵי־נְקוֹדָ֖א בְּנֵ֥י גַזָּֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -976,7 +976,7 @@ The sons of Retzin, the sons of Nekoda, the sons of Gazam.
 [https://torahapp.org/share/book/Ezra/r/2:49](https://torahapp.org/share/book/Ezra/r/2:49)
 
 
-בְּנֵי־עֻזָּ֥א בְנֵי־פָסֵ֖חַ בְּנֵ֥י בֵסָֽי׃{ס}
+בְּנֵי־עֻזָּ֥א בְנֵי־פָסֵ֖חַ בְּנֵ֥י בֵסָֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -992,7 +992,7 @@ The sons of Uzza, the sons of Paseyach, the sons of Bessai.
 [https://torahapp.org/share/book/Ezra/r/2:50](https://torahapp.org/share/book/Ezra/r/2:50)
 
 
-בְּנֵי־אַסְנָ֥ה בְנֵי־מְעוּנִ֖ים בְּנֵ֥י (נפיסים) [נְפוּסִֽים]׃{ס}
+בְּנֵי־אַסְנָ֥ה בְנֵי־מְעוּנִ֖ים בְּנֵ֥י (נפיסים) [נְפוּסִֽים]׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1008,7 +1008,7 @@ The sons of Asnah, the sons of Meunim, the sons of Nefissim.
 [https://torahapp.org/share/book/Ezra/r/2:51](https://torahapp.org/share/book/Ezra/r/2:51)
 
 
-בְּנֵי־בַקְבּ֥וּק בְּנֵי־חֲקוּפָ֖א בְּנֵ֥י חַרְחֽוּר׃{ס}
+בְּנֵי־בַקְבּ֥וּק בְּנֵי־חֲקוּפָ֖א בְּנֵ֥י חַרְחֽוּר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1024,7 +1024,7 @@ The sons of Bakbuk, the sons of Chakufa, the sons of Charchur.
 [https://torahapp.org/share/book/Ezra/r/2:52](https://torahapp.org/share/book/Ezra/r/2:52)
 
 
-בְּנֵי־בַצְל֥וּת בְּנֵי־מְחִידָ֖א בְּנֵ֥י חַרְשָֽׁא׃{ס}
+בְּנֵי־בַצְל֥וּת בְּנֵי־מְחִידָ֖א בְּנֵ֥י חַרְשָֽׁא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1040,7 +1040,7 @@ The sons of Batzluth, the sons of Mechida, the sons of Charsha.
 [https://torahapp.org/share/book/Ezra/r/2:53](https://torahapp.org/share/book/Ezra/r/2:53)
 
 
-בְּנֵי־בַרְק֥וֹס בְּֽנֵי־סִֽיסְרָ֖א בְּנֵי־תָֽמַח׃{ס}
+בְּנֵי־בַרְק֥וֹס בְּֽנֵי־סִֽיסְרָ֖א בְּנֵי־תָֽמַח׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1056,7 +1056,7 @@ The sons of Barkus, the sons of Sisra, the sons of Tamach.
 [https://torahapp.org/share/book/Ezra/r/2:54](https://torahapp.org/share/book/Ezra/r/2:54)
 
 
-בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא׃{ס}
+בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1072,7 +1072,7 @@ The sons of Netziach, the sons of Chatifa.
 [https://torahapp.org/share/book/Ezra/r/2:55](https://torahapp.org/share/book/Ezra/r/2:55)
 
 
-בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סֹטַ֥י בְּנֵי־הַסֹּפֶ֖רֶת בְּנֵ֥י פְרוּדָֽא׃{ס}
+בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סֹטַ֥י בְּנֵי־הַסֹּפֶ֖רֶת בְּנֵ֥י פְרוּדָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1088,7 +1088,7 @@ The sons [i.e., the descendants] of the servants of Solomon: the sons of Sotai, 
 [https://torahapp.org/share/book/Ezra/r/2:56](https://torahapp.org/share/book/Ezra/r/2:56)
 
 
-בְּנֵי־יַעְלָ֥ה בְנֵי־דַרְק֖וֹן בְּנֵ֥י גִדֵּֽל׃{ס}
+בְּנֵי־יַעְלָ֥ה בְנֵי־דַרְק֖וֹן בְּנֵ֥י גִדֵּֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1104,7 +1104,7 @@ The sons of Yalah, the sons of Darkon, the sons of Gidel.
 [https://torahapp.org/share/book/Ezra/r/2:57](https://torahapp.org/share/book/Ezra/r/2:57)
 
 
-בְּנֵ֧י שְׁפַטְיָ֣ה בְנֵֽי־חַטִּ֗יל בְּנֵ֛י פֹּכֶ֥רֶת הַצְּבָיִ֖ים בְּנֵ֥י אָמִֽי׃{ס}
+בְּנֵ֧י שְׁפַטְיָ֣ה בְנֵֽי־חַטִּ֗יל בְּנֵ֛י פֹּכֶ֥רֶת הַצְּבָיִ֖ים בְּנֵ֥י אָמִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1120,7 +1120,7 @@ The sons of Shefatyah, the sons of Chatil, the sons of Pochereth-hatzvayim, the 
 [https://torahapp.org/share/book/Ezra/r/2:58](https://torahapp.org/share/book/Ezra/r/2:58)
 
 
-כׇּ֨ל־הַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה שְׁלֹ֥שׁ מֵא֖וֹת תִּשְׁעִ֥ים וּשְׁנָֽיִם׃{פ}
+כׇּ֨ל־הַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה שְׁלֹ֥שׁ מֵא֖וֹת תִּשְׁעִ֥ים וּשְׁנָֽיִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1136,7 +1136,7 @@ All of the Nethinim and the sons of the servants of Solomon, three hundred and n
 [https://torahapp.org/share/book/Ezra/r/2:59](https://torahapp.org/share/book/Ezra/r/2:59)
 
 
-וְאֵ֗לֶּה הָֽעֹלִים֙ מִתֵּ֥ל מֶ֙לַח֙ תֵּ֣ל חַרְשָׁ֔א כְּר֥וּב אַדָּ֖ן אִמֵּ֑ר וְלֹ֣א יָֽכְל֗וּ לְהַגִּ֤יד בֵּית־אֲבוֹתָם֙ וְזַרְעָ֔ם אִ֥ם מִיִּשְׂרָאֵ֖ל הֵֽם׃{ס}
+וְאֵ֗לֶּה הָֽעֹלִים֙ מִתֵּ֥ל מֶ֙לַח֙ תֵּ֣ל חַרְשָׁ֔א כְּר֥וּב אַדָּ֖ן אִמֵּ֑ר וְלֹ֣א יָֽכְל֗וּ לְהַגִּ֤יד בֵּית־אֲבוֹתָם֙ וְזַרְעָ֔ם אִ֥ם מִיִּשְׂרָאֵ֖ל הֵֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1152,7 +1152,7 @@ And those who went up from Tel-melach, Tel-charshah, Keruv, Addan (and) Immer co
 [https://torahapp.org/share/book/Ezra/r/2:60](https://torahapp.org/share/book/Ezra/r/2:60)
 
 
-בְּנֵי־דְלָיָ֥ה בְנֵי־טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵי־דְלָיָ֥ה בְנֵי־טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1168,7 +1168,7 @@ the children of Delaya, the children of Tovya, the children of Neqoda, six hundr
 [https://torahapp.org/share/book/Ezra/r/2:61](https://torahapp.org/share/book/Ezra/r/2:61)
 
 
-וּמִבְּנֵי֙ הַכֹּ֣הֲנִ֔ים בְּנֵ֥י חֳבַיָּ֖ה בְּנֵ֣י הַקּ֑וֹץ בְּנֵ֣י בַרְזִלַּ֗י אֲשֶׁ֣ר לָ֠קַ֠ח מִבְּנ֞וֹת בַּרְזִלַּ֤י הַגִּלְעָדִי֙ אִשָּׁ֔ה וַיִּקָּרֵ֖א עַל־שְׁמָֽם׃{ס}
+וּמִבְּנֵי֙ הַכֹּ֣הֲנִ֔ים בְּנֵ֥י חֳבַיָּ֖ה בְּנֵ֣י הַקּ֑וֹץ בְּנֵ֣י בַרְזִלַּ֗י אֲשֶׁ֣ר לָ֠קַ֠ח מִבְּנ֞וֹת בַּרְזִלַּ֤י הַגִּלְעָדִי֙ אִשָּׁ֔ה וַיִּקָּרֵ֖א עַל־שְׁמָֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1248,7 +1248,7 @@ Aside from their men-servants and their maid-servants, who numbered seven thousa
 [https://torahapp.org/share/book/Ezra/r/2:66](https://torahapp.org/share/book/Ezra/r/2:66)
 
 
-סוּסֵיהֶ֕ם שְׁבַ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁשָּׁ֑ה פִּרְדֵיהֶ֕ם מָאתַ֖יִם אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+סוּסֵיהֶ֕ם שְׁבַ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁשָּׁ֑ה פִּרְדֵיהֶ֕ם מָאתַ֖יִם אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1264,7 +1264,7 @@ Their horses, seven hundred and thirty-six. Their mules, two hundred and forty-f
 [https://torahapp.org/share/book/Ezra/r/2:67](https://torahapp.org/share/book/Ezra/r/2:67)
 
 
-גְּמַ֨לֵּיהֶ֔ם אַרְבַּ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וַחֲמִשָּׁ֑ה חֲמֹרִ֕ים שֵׁ֣שֶׁת אֲלָפִ֔ים שְׁבַ֥ע מֵא֖וֹת וְעֶשְׂרִֽים׃{פ}
+גְּמַ֨לֵּיהֶ֔ם אַרְבַּ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וַחֲמִשָּׁ֑ה חֲמֹרִ֕ים שֵׁ֣שֶׁת אֲלָפִ֔ים שְׁבַ֥ע מֵא֖וֹת וְעֶשְׂרִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1296,7 +1296,7 @@ And some of the heads of the fathers' [houses], when they came to the [site] of 
 [https://torahapp.org/share/book/Ezra/r/2:69](https://torahapp.org/share/book/Ezra/r/2:69)
 
 
-כְּכֹחָ֗ם נָתְנוּ֮ לְאוֹצַ֣ר הַמְּלָאכָה֒ זָהָ֗ב דַּרְכְּמוֹנִים֙ שֵׁשׁ־רִבֹּ֣אות וָאֶ֔לֶף וְכֶ֕סֶף מָנִ֖ים חֲמֵ֣שֶׁת אֲלָפִ֑ים וְכׇתְנֹ֥ת כֹּהֲנִ֖ים מֵאָֽה׃{ס}
+כְּכֹחָ֗ם נָתְנוּ֮ לְאוֹצַ֣ר הַמְּלָאכָה֒ זָהָ֗ב דַּרְכְּמוֹנִים֙ שֵׁשׁ־רִבֹּ֣אות וָאֶ֔לֶף וְכֶ֕סֶף מָנִ֖ים חֲמֵ֣שֶׁת אֲלָפִ֑ים וְכׇתְנֹ֥ת כֹּהֲנִ֖ים מֵאָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1312,7 +1312,7 @@ According to their means they gave to the building fund: golden darkemonim, sixt
 [https://torahapp.org/share/book/Ezra/r/2:70](https://torahapp.org/share/book/Ezra/r/2:70)
 
 
-וַיֵּשְׁב֣וּ הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּ֠ם וּֽמִן־הָעָ֞ם וְהַמְשֹׁרְרִ֧ים וְהַשּׁוֹעֲרִ֛ים וְהַנְּתִינִ֖ים בְּעָרֵיהֶ֑ם וְכׇל־יִשְׂרָאֵ֖ל בְּעָרֵיהֶֽם׃{ס}
+וַיֵּשְׁב֣וּ הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּ֠ם וּֽמִן־הָעָ֞ם וְהַמְשֹׁרְרִ֧ים וְהַשּׁוֹעֲרִ֛ים וְהַנְּתִינִ֖ים בְּעָרֵיהֶ֑ם וְכׇל־יִשְׂרָאֵ֖ל בְּעָרֵיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1331,7 +1331,7 @@ The priests and the Levites and some of the people [of Judah and Benjamin] and t
 [https://torahapp.org/share/book/Ezra/r/3:1](https://torahapp.org/share/book/Ezra/r/3:1)
 
 
-וַיִּגַּע֙ הַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י וּבְנֵ֥י יִשְׂרָאֵ֖ל בֶּעָרִ֑ים{ס}וַיֵּאָסְפ֥וּ הָעָ֛ם כְּאִ֥ישׁ אֶחָ֖ד אֶל־יְרוּשָׁלָֽ͏ִם׃{ס}
+וַיִּגַּע֙ הַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י וּבְנֵ֥י יִשְׂרָאֵ֖ל בֶּעָרִ֑ים {ס} וַיֵּאָסְפ֥וּ הָעָ֛ם כְּאִ֥ישׁ אֶחָ֖ד אֶל־יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1427,7 +1427,7 @@ From the first day of the seventh month they began to sacrifice burnt-offerings 
 [https://torahapp.org/share/book/Ezra/r/3:7](https://torahapp.org/share/book/Ezra/r/3:7)
 
 
-וַיִּ֨תְּנוּ־כֶ֔סֶף לַחֹצְבִ֖ים וְלֶחָרָשִׁ֑ים וּמַאֲכָ֨ל וּמִשְׁתֶּ֜ה וָשֶׁ֗מֶן לַצִּֽדֹנִים֙ וְלַצֹּרִ֔ים לְהָבִיא֩ עֲצֵ֨י אֲרָזִ֤ים מִן־הַלְּבָנוֹן֙ אֶל־יָ֣ם יָפ֔וֹא כְּרִשְׁי֛וֹן כּ֥וֹרֶשׁ מֶֽלֶךְ־פָּרַ֖ס עֲלֵיהֶֽם׃{פ}
+וַיִּ֨תְּנוּ־כֶ֔סֶף לַחֹצְבִ֖ים וְלֶחָרָשִׁ֑ים וּמַאֲכָ֨ל וּמִשְׁתֶּ֜ה וָשֶׁ֗מֶן לַצִּֽדֹנִים֙ וְלַצֹּרִ֔ים לְהָבִיא֩ עֲצֵ֨י אֲרָזִ֤ים מִן־הַלְּבָנוֹן֙ אֶל־יָ֣ם יָפ֔וֹא כְּרִשְׁי֛וֹן כּ֥וֹרֶשׁ מֶֽלֶךְ־פָּרַ֖ס עֲלֵיהֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1443,7 +1443,7 @@ And they gave money to the hewers and to the craftsmen and food and drink and oi
 [https://torahapp.org/share/book/Ezra/r/3:8](https://torahapp.org/share/book/Ezra/r/3:8)
 
 
-וּבַשָּׁנָ֣ה הַשֵּׁנִ֗ית לְבוֹאָ֞ם אֶל־בֵּ֤ית הָֽאֱלֹהִים֙ לִיר֣וּשָׁלַ֔͏ִם בַּחֹ֖דֶשׁ הַשֵּׁנִ֑י הֵחֵ֡לּוּ זְרֻבָּבֶ֣ל בֶּן־שְׁ֠אַלְתִּיאֵ֠ל וְיֵשׁ֨וּעַ בֶּן־יֽוֹצָדָ֜ק וּשְׁאָ֥ר אֲחֵיהֶ֣ם**׀** הַכֹּהֲנִ֣ים וְהַלְוִיִּ֗ם וְכׇל־הַבָּאִים֙ מֵהַשְּׁבִ֣י יְרֽוּשָׁלַ֔͏ִם וַיַּעֲמִ֣ידוּ אֶת־הַלְוִיִּ֗ם מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה לְנַצֵּ֖חַ עַל־מְלֶ֥אכֶת בֵּית־יְהֹוָֽה׃
+וּבַשָּׁנָ֣ה הַשֵּׁנִ֗ית לְבוֹאָ֞ם אֶל־בֵּ֤ית הָֽאֱלֹהִים֙ לִיר֣וּשָׁלַ֔͏ִם בַּחֹ֖דֶשׁ הַשֵּׁנִ֑י הֵחֵ֡לּוּ זְרֻבָּבֶ֣ל בֶּן־שְׁ֠אַלְתִּיאֵ֠ל וְיֵשׁ֨וּעַ בֶּן־יֽוֹצָדָ֜ק וּשְׁאָ֥ר אֲחֵיהֶ֣ם **׀** הַכֹּהֲנִ֣ים וְהַלְוִיִּ֗ם וְכׇל־הַבָּאִים֙ מֵהַשְּׁבִ֣י יְרֽוּשָׁלַ֔͏ִם וַיַּעֲמִ֣ידוּ אֶת־הַלְוִיִּ֗ם מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה לְנַצֵּ֖חַ עַל־מְלֶ֥אכֶת בֵּית־יְהֹוָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1459,7 +1459,7 @@ And in the second year of their coming to the house of G-d, to Jerusalem, in the
 [https://torahapp.org/share/book/Ezra/r/3:9](https://torahapp.org/share/book/Ezra/r/3:9)
 
 
-וַיַּעֲמֹ֣ד יֵשׁ֡וּעַ בָּנָ֣יו וְ֠אֶחָ֠יו קַדְמִיאֵ֨ל וּבָנָ֤יו בְּנֵֽי־יְהוּדָה֙ כְּאֶחָ֔ד לְנַצֵּ֛חַ עַל־עֹשֵׂ֥ה הַמְּלָאכָ֖ה בְּבֵ֣ית הָאֱלֹהִ֑ים{ס}בְּנֵי֙ חֵֽנָדָ֔ד בְּנֵיהֶ֥ם וַאֲחֵיהֶ֖ם הַלְוִיִּֽם׃
+וַיַּעֲמֹ֣ד יֵשׁ֡וּעַ בָּנָ֣יו וְ֠אֶחָ֠יו קַדְמִיאֵ֨ל וּבָנָ֤יו בְּנֵֽי־יְהוּדָה֙ כְּאֶחָ֔ד לְנַצֵּ֛חַ עַל־עֹשֵׂ֥ה הַמְּלָאכָ֖ה בְּבֵ֣ית הָאֱלֹהִ֑ים {ס} בְּנֵי֙ חֵֽנָדָ֔ד בְּנֵיהֶ֥ם וַאֲחֵיהֶ֖ם הַלְוִיִּֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1523,7 +1523,7 @@ And many of the priests and the Levites and the heads of the fathers' [houses], 
 [https://torahapp.org/share/book/Ezra/r/3:13](https://torahapp.org/share/book/Ezra/r/3:13)
 
 
-וְאֵ֣ין הָעָ֗ם מַכִּירִים֙ ק֚וֹל תְּרוּעַ֣ת הַשִּׂמְחָ֔ה לְק֖וֹל בְּכִ֣י הָעָ֑ם כִּ֣י הָעָ֗ם מְרִיעִים֙ תְּרוּעָ֣ה גְדוֹלָ֔ה וְהַקּ֥וֹל נִשְׁמַ֖ע עַד־לְמֵרָחֽוֹק׃{פ}
+וְאֵ֣ין הָעָ֗ם מַכִּירִים֙ ק֚וֹל תְּרוּעַ֣ת הַשִּׂמְחָ֔ה לְק֖וֹל בְּכִ֣י הָעָ֑ם כִּ֣י הָעָ֗ם מְרִיעִים֙ תְּרוּעָ֣ה גְדוֹלָ֔ה וְהַקּ֥וֹל נִשְׁמַ֖ע עַד־לְמֵרָחֽוֹק׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1558,7 +1558,7 @@ And the oppressors of Judah and Benjamin [(stationed by Sancherev in Eretz Yisra
 [https://torahapp.org/share/book/Ezra/r/4:2](https://torahapp.org/share/book/Ezra/r/4:2)
 
 
-וַיִּגְּשׁ֨וּ אֶל־זְרֻבָּבֶ֜ל וְאֶל־רָאשֵׁ֣י הָֽאָב֗וֹת וַיֹּאמְר֤וּ לָהֶם֙ נִבְנֶ֣ה עִמָּכֶ֔ם כִּ֣י כָכֶ֔ם נִדְר֖וֹשׁ לֵֽאלֹהֵיכֶ֑ם (ולא) [וְל֣וֹ**׀**] אֲנַ֣חְנוּ זֹבְחִ֗ים מִימֵי֙ אֵסַ֤ר חַדֹּן֙ מֶ֣לֶךְ אַשּׁ֔וּר הַמַּעֲלֶ֥ה אֹתָ֖נוּ פֹּֽה׃
+וַיִּגְּשׁ֨וּ אֶל־זְרֻבָּבֶ֜ל וְאֶל־רָאשֵׁ֣י הָֽאָב֗וֹת וַיֹּאמְר֤וּ לָהֶם֙ נִבְנֶ֣ה עִמָּכֶ֔ם כִּ֣י כָכֶ֔ם נִדְר֖וֹשׁ לֵֽאלֹהֵיכֶ֑ם (ולא) [וְל֣וֹ **׀**] אֲנַ֣חְנוּ זֹבְחִ֗ים מִימֵי֙ אֵסַ֤ר חַדֹּן֙ מֶ֣לֶךְ אַשּׁ֔וּר הַמַּעֲלֶ֥ה אֹתָ֖נוּ פֹּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1622,7 +1622,7 @@ And they hired counselors against them to defeat their counsels all the days of 
 [https://torahapp.org/share/book/Ezra/r/4:6](https://torahapp.org/share/book/Ezra/r/4:6)
 
 
-וּבְמַלְכוּת֙ אֲחַשְׁוֵר֔וֹשׁ בִּתְחִלַּ֖ת מַלְכוּת֑וֹ כָּתְב֣וּ שִׂטְנָ֔ה עַל־יֹשְׁבֵ֥י יְהוּדָ֖ה וִירוּשָׁלָֽ͏ִם׃{ס}
+וּבְמַלְכוּת֙ אֲחַשְׁוֵר֔וֹשׁ בִּתְחִלַּ֖ת מַלְכוּת֑וֹ כָּתְב֣וּ שִׂטְנָ֔ה עַל־יֹשְׁבֵ֥י יְהוּדָ֖ה וִירוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1638,7 +1638,7 @@ And during the reign of Achashverosh, [(who followed Darius the Mede, and who to
 [https://torahapp.org/share/book/Ezra/r/4:7](https://torahapp.org/share/book/Ezra/r/4:7)
 
 
-וּבִימֵ֣י אַרְתַּחְשַׁ֗שְׂתָּא כָּתַ֨ב בִּשְׁלָ֜ם מִתְרְדָ֤ת טָֽבְאֵל֙ וּשְׁאָ֣ר כְּנָוֺתָ֔ו עַל־אַרְתַּחְשַׁ֖שְׂתְּא מֶ֣לֶךְ פָּרָ֑ס וּכְתָב֙ הַֽנִּשְׁתְּוָ֔ן כָּת֥וּב אֲרָמִ֖ית וּמְתֻרְגָּ֥ם אֲרָמִֽית׃{פ}
+וּבִימֵ֣י אַרְתַּחְשַׁ֗שְׂתָּא כָּתַ֨ב בִּשְׁלָ֜ם מִתְרְדָ֤ת טָֽבְאֵל֙ וּשְׁאָ֣ר כְּנָוֺתָ֔ו עַל־אַרְתַּחְשַׁ֖שְׂתְּא מֶ֣לֶךְ פָּרָ֑ס וּכְתָב֙ הַֽנִּשְׁתְּוָ֔ן כָּת֥וּב אֲרָמִ֖ית וּמְתֻרְגָּ֥ם אֲרָמִֽית׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1702,7 +1702,7 @@ and the rest of the peoples that the great and esteemed Asnapar [(Sancherev)] ha
 [https://torahapp.org/share/book/Ezra/r/4:11](https://torahapp.org/share/book/Ezra/r/4:11)
 
 
-דְּנָה֙ פַּרְשֶׁ֣גֶן אִגַּרְתָּ֔א דִּ֚י שְׁלַ֣חוּ עֲל֔וֹהִי עַל־אַרְתַּחְשַׁ֖שְׂתְּא מַלְכָּ֑א (עבדיך) [עַבְדָ֛ךְ] אֱנָ֥שׁ עֲבַֽר־נַהֲרָ֖ה וּכְעֶֽנֶת׃{פ}
+דְּנָה֙ פַּרְשֶׁ֣גֶן אִגַּרְתָּ֔א דִּ֚י שְׁלַ֣חוּ עֲל֔וֹהִי עַל־אַרְתַּחְשַׁ֖שְׂתְּא מַלְכָּ֑א (עבדיך) [עַבְדָ֛ךְ] אֱנָ֥שׁ עֲבַֽר־נַהֲרָ֖ה וּכְעֶֽנֶת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1718,7 +1718,7 @@ This is the text of the letter that they sent to him, to Artachshast the king: "
 [https://torahapp.org/share/book/Ezra/r/4:12](https://torahapp.org/share/book/Ezra/r/4:12)
 
 
-יְדִ֙יעַ֙ לֶהֱוֵ֣א לְמַלְכָּ֔א דִּ֣י יְהוּדָיֵ֗א דִּ֤י סְלִ֙קוּ֙ מִן־לְוָתָ֔ךְ עֲלֶ֥ינָא אֲת֖וֹ לִירוּשְׁלֶ֑ם קִרְיְתָ֨א מָֽרָדְתָּ֤א וּבִֽאישְׁתָּא֙ בָּנַ֔יִן (ושורי) [וְשׁוּרַיָּ֣א] (אשכללו) [שַׁכְלִ֔ילוּ] וְאֻשַּׁיָּ֖א יַחִֽיטוּ׃{ס}
+יְדִ֙יעַ֙ לֶהֱוֵ֣א לְמַלְכָּ֔א דִּ֣י יְהוּדָיֵ֗א דִּ֤י סְלִ֙קוּ֙ מִן־לְוָתָ֔ךְ עֲלֶ֥ינָא אֲת֖וֹ לִירוּשְׁלֶ֑ם קִרְיְתָ֨א מָֽרָדְתָּ֤א וּבִֽאישְׁתָּא֙ בָּנַ֔יִן (ושורי) [וְשׁוּרַיָּ֣א] (אשכללו) [שַׁכְלִ֔ילוּ] וְאֻשַּׁיָּ֖א יַחִֽיטוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1734,7 +1734,7 @@ Let it be known to the king that the Jews who have gone up from you to us have c
 [https://torahapp.org/share/book/Ezra/r/4:13](https://torahapp.org/share/book/Ezra/r/4:13)
 
 
-כְּעַ֗ן יְדִ֙יעַ֙ לֶהֱוֵ֣א לְמַלְכָּ֔א דִּ֠י הֵ֣ן קִרְיְתָ֥א דָךְ֙ תִּתְבְּנֵ֔א וְשׁוּרַיָּ֖א יִֽשְׁתַּכְלְל֑וּן מִנְדָּֽה־בְל֤וֹ וַהֲלָךְ֙ לָ֣א יִנְתְּנ֔וּן וְאַפְּתֹ֥ם מַלְכִ֖ים תְּהַנְזִֽק׃{ס}
+כְּעַ֗ן יְדִ֙יעַ֙ לֶהֱוֵ֣א לְמַלְכָּ֔א דִּ֠י הֵ֣ן קִרְיְתָ֥א דָךְ֙ תִּתְבְּנֵ֔א וְשׁוּרַיָּ֖א יִֽשְׁתַּכְלְל֑וּן מִנְדָּֽה־בְל֤וֹ וַהֲלָךְ֙ לָ֣א יִנְתְּנ֔וּן וְאַפְּתֹ֥ם מַלְכִ֖ים תְּהַנְזִֽק׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1782,7 +1782,7 @@ So that he may search in the book of chronicles of your forefathers, so that you
 [https://torahapp.org/share/book/Ezra/r/4:16](https://torahapp.org/share/book/Ezra/r/4:16)
 
 
-מְהוֹדְעִ֤ין אֲנַ֙חְנָה֙ לְמַלְכָּ֔א דִּ֠י הֵ֣ן קִרְיְתָ֥א דָךְ֙ תִּתְבְּנֵ֔א וְשׁוּרַיָּ֖ה יִֽשְׁתַּכְלְל֑וּן לׇקֳבֵ֣ל דְּנָ֔ה חֲלָק֙ בַּעֲבַ֣ר נַהֲרָ֔א לָ֥א אִיתַ֖י לָֽךְ׃{פ}
+מְהוֹדְעִ֤ין אֲנַ֙חְנָה֙ לְמַלְכָּ֔א דִּ֠י הֵ֣ן קִרְיְתָ֥א דָךְ֙ תִּתְבְּנֵ֔א וְשׁוּרַיָּ֖ה יִֽשְׁתַּכְלְל֑וּן לׇקֳבֵ֣ל דְּנָ֔ה חֲלָק֙ בַּעֲבַ֣ר נַהֲרָ֔א לָ֥א אִיתַ֖י לָֽךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1798,7 +1798,7 @@ We [therefore] apprise the king that if this city is rebuilt and its walls found
 [https://torahapp.org/share/book/Ezra/r/4:17](https://torahapp.org/share/book/Ezra/r/4:17)
 
 
-פִּתְגָמָ֞א שְׁלַ֣ח מַלְכָּ֗א עַל־רְח֤וּם בְּעֵל־טְעֵם֙ וְשִׁמְשַׁ֣י סָֽפְרָ֔א וּשְׁאָר֙ כְּנָוָ֣תְה֔וֹן דִּ֥י יָתְבִ֖ין בְּשָֽׁמְרָ֑יִן וּשְׁאָ֧ר עֲבַֽר־נַהֲרָ֛ה שְׁלָ֖ם וּכְעֶֽת׃{פ}
+פִּתְגָמָ֞א שְׁלַ֣ח מַלְכָּ֗א עַל־רְח֤וּם בְּעֵל־טְעֵם֙ וְשִׁמְשַׁ֣י סָֽפְרָ֔א וּשְׁאָר֙ כְּנָוָ֣תְה֔וֹן דִּ֥י יָתְבִ֖ין בְּשָֽׁמְרָ֑יִן וּשְׁאָ֧ר עֲבַֽר־נַהֲרָ֛ה שְׁלָ֖ם וּכְעֶֽת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1878,7 +1878,7 @@ Now proclaim [throughout the land] to have these men desist [from building] and 
 [https://torahapp.org/share/book/Ezra/r/4:22](https://torahapp.org/share/book/Ezra/r/4:22)
 
 
-וּזְהִירִ֥ין הֱו֛וֹ שָׁל֖וּ לְמֶעְבַּ֣ד עַל־דְּנָ֑ה לְמָה֙ יִשְׂגֵּ֣א חֲבָלָ֔א לְהַנְזָקַ֖ת מַלְכִֽין׃{ס}
+וּזְהִירִ֥ין הֱו֛וֹ שָׁל֖וּ לְמֶעְבַּ֣ד עַל־דְּנָ֑ה לְמָה֙ יִשְׂגֵּ֣א חֲבָלָ֔א לְהַנְזָקַ֖ת מַלְכִֽין׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1894,7 +1894,7 @@ And be careful not to err in doing this. Why should spoil increase to the detrim
 [https://torahapp.org/share/book/Ezra/r/4:23](https://torahapp.org/share/book/Ezra/r/4:23)
 
 
-אֱדַ֗יִן מִן־דִּ֞י פַּרְשֶׁ֤גֶן נִשְׁתְּוָנָא֙ דִּ֚י אַרְתַּחְשַׁ֣שְׂתְּא מַלְכָּ֔א קֱרִ֧י קֳדָם־רְח֛וּם וְשִׁמְשַׁ֥י סָפְרָ֖א וּכְנָוָתְה֑וֹן אֲזַ֨לוּ בִבְהִיל֤וּ לִירֽוּשְׁלֶם֙ עַל־יְה֣וּדָיֵ֔א וּבַטִּ֥לוּ הִמּ֖וֹ בְּאֶדְרָ֥ע וְחָֽיִל׃{ס}
+אֱדַ֗יִן מִן־דִּ֞י פַּרְשֶׁ֤גֶן נִשְׁתְּוָנָא֙ דִּ֚י אַרְתַּחְשַׁ֣שְׂתְּא מַלְכָּ֔א קֱרִ֧י קֳדָם־רְח֛וּם וְשִׁמְשַׁ֥י סָפְרָ֖א וּכְנָוָתְה֑וֹן אֲזַ֨לוּ בִבְהִיל֤וּ לִירֽוּשְׁלֶם֙ עַל־יְה֣וּדָיֵ֔א וּבַטִּ֥לוּ הִמּ֖וֹ בְּאֶדְרָ֥ע וְחָֽיִל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1910,7 +1910,7 @@ Then, when the text of the letter of Artachshast was read before Rechum and Shim
 [https://torahapp.org/share/book/Ezra/r/4:24](https://torahapp.org/share/book/Ezra/r/4:24)
 
 
-בֵּאדַ֗יִן בְּטֵלַת֙ עֲבִידַ֣ת בֵּית־אֱלָהָ֔א דִּ֖י בִּירוּשְׁלֶ֑ם וַהֲוָת֙ בָּֽטְלָ֔א עַ֚ד שְׁנַ֣ת תַּרְתֵּ֔ין לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ מֶֽלֶךְ־פָּרָֽס׃{פ}
+בֵּאדַ֗יִן בְּטֵלַת֙ עֲבִידַ֣ת בֵּית־אֱלָהָ֔א דִּ֖י בִּירוּשְׁלֶ֑ם וַהֲוָת֙ בָּֽטְלָ֔א עַ֚ד שְׁנַ֣ת תַּרְתֵּ֔ין לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ מֶֽלֶךְ־פָּרָֽס׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1929,7 +1929,7 @@ At that time, the work of the house of G-d in Jerusalem was halted; and it remai
 [https://torahapp.org/share/book/Ezra/r/5:1](https://torahapp.org/share/book/Ezra/r/5:1)
 
 
-וְהִתְנַבִּ֞י חַגַּ֣י (נביאה) [נְבִיָּ֗א] וּזְכַרְיָ֤ה בַר־עִדּוֹא֙ נְבִיַּאיָּ֔א עַל־יְה֣וּדָיֵ֔א דִּ֥י בִיה֖וּד וּבִירוּשְׁלֶ֑ם בְּשֻׁ֛ם אֱלָ֥הּ יִשְׂרָאֵ֖ל עֲלֵיהֽוֹן׃{ס}
+וְהִתְנַבִּ֞י חַגַּ֣י (נביאה) [נְבִיָּ֗א] וּזְכַרְיָ֤ה בַר־עִדּוֹא֙ נְבִיַּאיָּ֔א עַל־יְה֣וּדָיֵ֔א דִּ֥י בִיה֖וּד וּבִירוּשְׁלֶ֑ם בְּשֻׁ֛ם אֱלָ֥הּ יִשְׂרָאֵ֖ל עֲלֵיהֽוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1945,7 +1945,7 @@ And [(in the second year of Darius)] Chaggai the prophet and Zecharyah the son o
 [https://torahapp.org/share/book/Ezra/r/5:2](https://torahapp.org/share/book/Ezra/r/5:2)
 
 
-בֵּאדַ֡יִן קָ֠מוּ זְרֻבָּבֶ֤ל בַּר־שְׁאַלְתִּיאֵל֙ וְיֵשׁ֣וּעַ בַּר־יֽוֹצָדָ֔ק וְשָׁרִ֣יו לְמִבְנֵ֔א בֵּ֥ית אֱלָהָ֖א דִּ֣י בִירֽוּשְׁלֶ֑ם וְעִמְּה֛וֹן נְבִיַּאיָּ֥א דִֽי־אֱלָהָ֖א מְסָעֲדִ֥ין לְהֽוֹן׃{פ}
+בֵּאדַ֡יִן קָ֠מוּ זְרֻבָּבֶ֤ל בַּר־שְׁאַלְתִּיאֵל֙ וְיֵשׁ֣וּעַ בַּר־יֽוֹצָדָ֔ק וְשָׁרִ֣יו לְמִבְנֵ֔א בֵּ֥ית אֱלָהָ֖א דִּ֣י בִירֽוּשְׁלֶ֑ם וְעִמְּה֛וֹן נְבִיַּאיָּ֥א דִֽי־אֱלָהָ֖א מְסָעֲדִ֥ין לְהֽוֹן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1993,7 +1993,7 @@ Then, thus did they [(Tatnai, etc.)] say to them: "What are the names of the men
 [https://torahapp.org/share/book/Ezra/r/5:5](https://torahapp.org/share/book/Ezra/r/5:5)
 
 
-וְעֵ֣ין אֱלָהֲהֹ֗ם הֲוָת֙ עַל־שָׂבֵ֣י יְהוּדָיֵ֔א וְלָא־בַטִּ֣לוּ הִמּ֔וֹ עַד־טַעְמָ֖א לְדָרְיָ֣וֶשׁ יְהָ֑ךְ וֶאֱדַ֛יִן יְתִיב֥וּן נִשְׁתְּוָנָ֖א עַל־דְּנָֽה׃{פ}
+וְעֵ֣ין אֱלָהֲהֹ֗ם הֲוָת֙ עַל־שָׂבֵ֣י יְהוּדָיֵ֔א וְלָא־בַטִּ֣לוּ הִמּ֔וֹ עַד־טַעְמָ֖א לְדָרְיָ֣וֶשׁ יְהָ֑ךְ וֶאֱדַ֛יִן יְתִיב֥וּן נִשְׁתְּוָנָ֖א עַל־דְּנָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2009,7 +2009,7 @@ And the eye of their G-d was upon the elders of the Jews, and they [granted thei
 [https://torahapp.org/share/book/Ezra/r/5:6](https://torahapp.org/share/book/Ezra/r/5:6)
 
 
-פַּרְשֶׁ֣גֶן אִ֠גַּרְתָּ֠א דִּֽי־שְׁלַ֞ח תַּתְּנַ֣י**׀** פַּחַ֣ת עֲבַֽר־נַהֲרָ֗ה וּשְׁתַ֤ר בּוֹזְנַי֙ וּכְנָ֣וָתֵ֔הּ אֲפַ֨רְסְכָיֵ֔א דִּ֖י בַּעֲבַ֣ר נַהֲרָ֑ה עַל־דָּרְיָ֖וֶשׁ מַלְכָּֽא׃
+פַּרְשֶׁ֣גֶן אִ֠גַּרְתָּ֠א דִּֽי־שְׁלַ֞ח תַּתְּנַ֣י **׀** פַּחַ֣ת עֲבַֽר־נַהֲרָ֗ה וּשְׁתַ֤ר בּוֹזְנַי֙ וּכְנָ֣וָתֵ֔הּ אֲפַ֨רְסְכָיֵ֔א דִּ֖י בַּעֲבַ֣ר נַהֲרָ֑ה עַל־דָּרְיָ֖וֶשׁ מַלְכָּֽא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2025,7 +2025,7 @@ The text of the letter to King Darius which was sent by Tatnai, the governor of 
 [https://torahapp.org/share/book/Ezra/r/5:7](https://torahapp.org/share/book/Ezra/r/5:7)
 
 
-פִּתְגָמָ֖א שְׁלַ֣חוּ עֲל֑וֹהִי וְכִדְנָה֙ כְּתִ֣יב בְּגַוֵּ֔הּ לְדָרְיָ֥וֶשׁ מַלְכָּ֖א שְׁלָמָ֥א כֹֽלָּא׃{ס}
+פִּתְגָמָ֖א שְׁלַ֣חוּ עֲל֑וֹהִי וְכִדְנָה֙ כְּתִ֣יב בְּגַוֵּ֔הּ לְדָרְיָ֥וֶשׁ מַלְכָּ֖א שְׁלָמָ֥א כֹֽלָּא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2041,7 +2041,7 @@ they sent a letter to him, and in it was written thus; To Daryavesh the king, al
 [https://torahapp.org/share/book/Ezra/r/5:8](https://torahapp.org/share/book/Ezra/r/5:8)
 
 
-יְדִ֣יעַ**׀** לֶהֱוֵ֣א לְמַלְכָּ֗א דִּֽי־אֲזַ֜לְנָא לִיה֤וּד מְדִֽינְתָּא֙ לְבֵית֙ אֱלָהָ֣א רַבָּ֔א וְה֤וּא מִתְבְּנֵא֙ אֶ֣בֶן גְּלָ֔ל וְאָ֖ע מִתְּשָׂ֣ם בְּכֻתְלַיָּ֑א וַעֲבִ֥ידְתָּא דָ֛ךְ אׇסְפַּ֥רְנָא מִתְעַבְדָ֖א וּמַצְלַ֥ח בְּיֶדְהֹֽם׃
+יְדִ֣יעַ **׀** לֶהֱוֵ֣א לְמַלְכָּ֗א דִּֽי־אֲזַ֜לְנָא לִיה֤וּד מְדִֽינְתָּא֙ לְבֵית֙ אֱלָהָ֣א רַבָּ֔א וְה֤וּא מִתְבְּנֵא֙ אֶ֣בֶן גְּלָ֔ל וְאָ֖ע מִתְּשָׂ֣ם בְּכֻתְלַיָּ֑א וַעֲבִ֥ידְתָּא דָ֛ךְ אׇסְפַּ֥רְנָא מִתְעַבְדָ֖א וּמַצְלַ֥ח בְּיֶדְהֹֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2073,7 +2073,7 @@ Then [(when we saw the building)], we asked these elders as follows: Who authori
 [https://torahapp.org/share/book/Ezra/r/5:10](https://torahapp.org/share/book/Ezra/r/5:10)
 
 
-וְאַ֧ף שְׁמָהָתְהֹ֛ם שְׁאֵ֥לְנָא לְּהֹ֖ם לְהוֹדָעוּתָ֑ךְ דִּ֛י נִכְתֻּ֥ב שֻׁם־גֻּבְרַיָּ֖א דִּ֥י בְרָאשֵׁיהֹֽם׃{פ}
+וְאַ֧ף שְׁמָהָתְהֹ֛ם שְׁאֵ֥לְנָא לְּהֹ֖ם לְהוֹדָעוּתָ֑ךְ דִּ֛י נִכְתֻּ֥ב שֻׁם־גֻּבְרַיָּ֖א דִּ֥י בְרָאשֵׁיהֹֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2105,7 +2105,7 @@ And they answered us as follows: "We are the servants of the G-d of heaven and e
 [https://torahapp.org/share/book/Ezra/r/5:12](https://torahapp.org/share/book/Ezra/r/5:12)
 
 
-לָהֵ֗ן מִן־דִּ֨י הַרְגִּ֤זוּ אֲבָהָתַ֙נָא֙ לֶאֱלָ֣הּ שְׁמַיָּ֔א יְהַ֣ב הִמּ֔וֹ בְּיַ֛ד נְבוּכַדְנֶצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל (כסדיא) [כַּסְדָּאָ֑ה] וּבַיְתָ֤ה דְנָה֙ סַתְרֵ֔הּ וְעַמָּ֖ה הַגְלִ֥י לְבָבֶֽל׃{פ}
+לָהֵ֗ן מִן־דִּ֨י הַרְגִּ֤זוּ אֲבָהָתַ֙נָא֙ לֶאֱלָ֣הּ שְׁמַיָּ֔א יְהַ֣ב הִמּ֔וֹ בְּיַ֛ד נְבוּכַדְנֶצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל (כסדיא) [כַּסְדָּאָ֑ה] וּבַיְתָ֤ה דְנָה֙ סַתְרֵ֔הּ וְעַמָּ֖ה הַגְלִ֥י לְבָבֶֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2153,7 +2153,7 @@ And also the vessels of the house of G-d, of gold and of silver, which Nevuchadn
 [https://torahapp.org/share/book/Ezra/r/5:15](https://torahapp.org/share/book/Ezra/r/5:15)
 
 
-וַאֲמַר־לֵ֓הּ**׀** (אלה) [אֵ֚ל] מָֽאנַיָּ֔א שֵׂ֚א אֵֽזֶל־אֲחֵ֣ת הִמּ֔וֹ בְּהֵיכְלָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וּבֵ֥ית אֱלָהָ֖א יִתְבְּנֵ֥א עַל־אַתְרֵֽהּ׃{פ}
+וַאֲמַר־לֵ֓הּ **׀** (אלה) [אֵ֚ל] מָֽאנַיָּ֔א שֵׂ֚א אֵֽזֶל־אֲחֵ֣ת הִמּ֔וֹ בְּהֵיכְלָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וּבֵ֥ית אֱלָהָ֖א יִתְבְּנֵ֥א עַל־אַתְרֵֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2185,7 +2185,7 @@ Then, this Sheshbatzar came and laid the foundation of the house of G-d in Jerus
 [https://torahapp.org/share/book/Ezra/r/5:17](https://torahapp.org/share/book/Ezra/r/5:17)
 
 
-וּכְעַ֞ן הֵ֧ן עַל־מַלְכָּ֣א טָ֗ב יִ֠תְבַּקַּ֠ר בְּבֵ֨ית גִּנְזַיָּ֜א דִּי־מַלְכָּ֣א תַמָּה֮ דִּ֣י בְּבָבֶל֒ הֵ֣ן אִיתַ֗י דִּֽי־מִן־כּ֤וֹרֶשׁ מַלְכָּא֙ שִׂ֣ים טְעֵ֔ם לְמִבְנֵ֛א בֵּית־אֱלָהָ֥א דֵ֖ךְ בִּירוּשְׁלֶ֑ם וּרְע֥וּת מַלְכָּ֛א עַל־דְּנָ֖ה יִשְׁלַ֥ח עֲלֶֽינָא׃{פ}
+וּכְעַ֞ן הֵ֧ן עַל־מַלְכָּ֣א טָ֗ב יִ֠תְבַּקַּ֠ר בְּבֵ֨ית גִּנְזַיָּ֜א דִּי־מַלְכָּ֣א תַמָּה֮ דִּ֣י בְּבָבֶל֒ הֵ֣ן אִיתַ֗י דִּֽי־מִן־כּ֤וֹרֶשׁ מַלְכָּא֙ שִׂ֣ים טְעֵ֔ם לְמִבְנֵ֛א בֵּית־אֱלָהָ֥א דֵ֖ךְ בִּירוּשְׁלֶ֑ם וּרְע֥וּת מַלְכָּ֛א עַל־דְּנָ֖ה יִשְׁלַ֥ח עֲלֶֽינָא׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2204,7 +2204,7 @@ And now, if it is good in [the eyes of] the king, let [the thing] be searched ou
 [https://torahapp.org/share/book/Ezra/r/6:1](https://torahapp.org/share/book/Ezra/r/6:1)
 
 
-בֵּאדַ֛יִן דָּרְיָ֥וֶשׁ מַלְכָּ֖א שָׂ֣ם טְעֵ֑ם וּבַקַּ֣רוּ**׀** בְּבֵ֣ית סִפְרַיָּ֗א דִּ֧י גִנְזַיָּ֛א מְהַחֲתִ֥ין תַּמָּ֖ה בְּבָבֶֽל׃
+בֵּאדַ֛יִן דָּרְיָ֥וֶשׁ מַלְכָּ֖א שָׂ֣ם טְעֵ֑ם וּבַקַּ֣רוּ **׀** בְּבֵ֣ית סִפְרַיָּ֗א דִּ֧י גִנְזַיָּ֛א מְהַחֲתִ֥ין תַּמָּ֖ה בְּבָבֶֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2220,7 +2220,7 @@ Then [(when the letter reached Darius)], King Darius gave the order and they sea
 [https://torahapp.org/share/book/Ezra/r/6:2](https://torahapp.org/share/book/Ezra/r/6:2)
 
 
-וְהִשְׁתְּכַ֣ח בְּאַחְמְתָ֗א בְּבִ֥ירְתָ֛א דִּ֛י בְּמָדַ֥י מְדִינְתָּ֖א מְגִלָּ֣ה חֲדָ֑ה וְכֵן־כְּתִ֥יב בְּגַוַּ֖הּ דִּכְרוֹנָֽהֿ׃{פ}
+וְהִשְׁתְּכַ֣ח בְּאַחְמְתָ֗א בְּבִ֥ירְתָ֛א דִּ֛י בְּמָדַ֥י מְדִינְתָּ֖א מְגִלָּ֣ה חֲדָ֑ה וְכֵן־כְּתִ֥יב בְּגַוַּ֖הּ דִּכְרוֹנָֽהֿ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2252,7 +2252,7 @@ In the first year of Koresh the king, the same Koresh the king made a decree, Co
 [https://torahapp.org/share/book/Ezra/r/6:4](https://torahapp.org/share/book/Ezra/r/6:4)
 
 
-נִדְבָּכִ֞ין דִּי־אֶ֤בֶן גְּלָל֙ תְּלָתָ֔א וְנִדְבָּ֖ךְ דִּי־אָ֣ע חֲדַ֑ת וְנִ֨פְקְתָ֔א מִן־בֵּ֥ית מַלְכָּ֖א תִּתְיְהִֽב׃{ס}
+נִדְבָּכִ֞ין דִּי־אֶ֤בֶן גְּלָל֙ תְּלָתָ֔א וְנִדְבָּ֖ךְ דִּי־אָ֣ע חֲדַ֑ת וְנִ֨פְקְתָ֔א מִן־בֵּ֥ית מַלְכָּ֖א תִּתְיְהִֽב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2268,7 +2268,7 @@ Three walls of marble and one wall of new wood [(on the inside, as in Solomon's 
 [https://torahapp.org/share/book/Ezra/r/6:5](https://torahapp.org/share/book/Ezra/r/6:5)
 
 
-וְ֠אַ֠ף מָאנֵ֣י בֵית־אֱלָהָא֮ דִּ֣י דַהֲבָ֣ה וְכַסְפָּא֒ דִּ֣י נְבֽוּכַדְנֶצַּ֗ר הַנְפֵּ֛ק מִן־הֵיכְלָ֥א דִי־בִירוּשְׁלֶ֖ם וְהֵיבֵ֣ל לְבָבֶ֑ל יַהֲתִיב֗וּן וִ֠יהָ֠ךְ לְהֵיכְלָ֤א דִי־בִירֽוּשְׁלֶם֙ לְאַתְרֵ֔הּ וְתַחֵ֖ת בְּבֵ֥ית אֱלָהָֽא׃{ס}
+וְ֠אַ֠ף מָאנֵ֣י בֵית־אֱלָהָא֮ דִּ֣י דַהֲבָ֣ה וְכַסְפָּא֒ דִּ֣י נְבֽוּכַדְנֶצַּ֗ר הַנְפֵּ֛ק מִן־הֵיכְלָ֥א דִי־בִירוּשְׁלֶ֖ם וְהֵיבֵ֣ל לְבָבֶ֑ל יַהֲתִיב֗וּן וִ֠יהָ֠ךְ לְהֵיכְלָ֤א דִי־בִירֽוּשְׁלֶם֙ לְאַתְרֵ֔הּ וְתַחֵ֖ת בְּבֵ֥ית אֱלָהָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2332,7 +2332,7 @@ And a decree is issued by me concerning what you do with these Jewish elders to 
 [https://torahapp.org/share/book/Ezra/r/6:9](https://torahapp.org/share/book/Ezra/r/6:9)
 
 
-וּמָ֣ה חַשְׁחָ֡ן וּבְנֵ֣י תוֹרִ֣ין וְדִכְרִ֣ין וְאִמְּרִ֣ין׀לַעֲלָוָ֣ן׀לֶאֱלָ֪הּ שְׁמַיָּ֟א חִנְטִ֞ין מְלַ֣ח**׀** חֲמַ֣ר וּמְשַׁ֗ח כְּמֵאמַ֨ר כָּהֲנַיָּ֤א דִי־בִירֽוּשְׁלֶם֙ לֶהֱוֵ֨א מִתְיְהֵ֥ב לְהֹ֛ם י֥וֹם׀בְּי֖וֹם דִּי־לָ֥א שָׁלֽוּ׃
+וּמָ֣ה חַשְׁחָ֡ן וּבְנֵ֣י תוֹרִ֣ין וְדִכְרִ֣ין וְאִמְּרִ֣ין ׀ לַעֲלָוָ֣ן ׀ לֶאֱלָ֪הּ שְׁמַיָּ֟א חִנְטִ֞ין מְלַ֣ח **׀** חֲמַ֣ר וּמְשַׁ֗ח כְּמֵאמַ֨ר כָּהֲנַיָּ֤א דִי־בִירֽוּשְׁלֶם֙ לֶהֱוֵ֨א מִתְיְהֵ֥ב לְהֹ֛ם י֥וֹם ׀ בְּי֖וֹם דִּי־לָ֥א שָׁלֽוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2380,7 +2380,7 @@ And decree in my name that any man who deviates from this thing — a beam shall
 [https://torahapp.org/share/book/Ezra/r/6:12](https://torahapp.org/share/book/Ezra/r/6:12)
 
 
-וֵֽאלָהָ֞א דִּ֣י שַׁכִּ֧ן שְׁמֵ֣הּ תַּמָּ֗ה יְמַגַּ֞ר כׇּל־מֶ֤לֶךְ וְעַם֙ דִּ֣י**׀** יִשְׁלַ֣ח יְדֵ֗הּ לְהַשְׁנָיָ֛ה לְחַבָּלָ֛ה בֵּית־אֱלָהָ֥א דֵ֖ךְ דִּ֣י בִירוּשְׁלֶ֑ם אֲנָ֤ה דָרְיָ֙וֶשׁ֙ שָׂ֣מֶת טְעֵ֔ם אׇסְפַּ֖רְנָא יִתְעֲבִֽד׃{פ}
+וֵֽאלָהָ֞א דִּ֣י שַׁכִּ֧ן שְׁמֵ֣הּ תַּמָּ֗ה יְמַגַּ֞ר כׇּל־מֶ֤לֶךְ וְעַם֙ דִּ֣י **׀** יִשְׁלַ֣ח יְדֵ֗הּ לְהַשְׁנָיָ֛ה לְחַבָּלָ֛ה בֵּית־אֱלָהָ֥א דֵ֖ךְ דִּ֣י בִירוּשְׁלֶ֑ם אֲנָ֤ה דָרְיָ֙וֶשׁ֙ שָׂ֣מֶת טְעֵ֔ם אׇסְפַּ֖רְנָא יִתְעֲבִֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2428,7 +2428,7 @@ And the Jewish elders built and prospered, according to the prophecy of Chaggai 
 [https://torahapp.org/share/book/Ezra/r/6:15](https://torahapp.org/share/book/Ezra/r/6:15)
 
 
-וְשֵׁיצִיא֙ בַּיְתָ֣ה דְנָ֔ה עַ֛ד י֥וֹם תְּלָתָ֖ה לִירַ֣ח אֲדָ֑ר דִּי־הִ֣יא שְׁנַת־שֵׁ֔ת לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ מַלְכָּֽא׃{פ}
+וְשֵׁיצִיא֙ בַּיְתָ֣ה דְנָ֔ה עַ֛ד י֥וֹם תְּלָתָ֖ה לִירַ֣ח אֲדָ֑ר דִּי־הִ֣יא שְׁנַת־שֵׁ֔ת לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ מַלְכָּֽא׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2476,7 +2476,7 @@ And they sacrificed for the inauguration of this house of G-d: one hundred bulls
 [https://torahapp.org/share/book/Ezra/r/6:18](https://torahapp.org/share/book/Ezra/r/6:18)
 
 
-וַהֲקִ֨ימוּ כָהֲנַיָּ֜א בִּפְלֻגָּתְה֗וֹן וְלֵוָיֵא֙ בְּמַחְלְקָ֣תְה֔וֹן עַל־עֲבִידַ֥ת אֱלָהָ֖א דִּ֣י בִירוּשְׁלֶ֑ם כִּכְתָ֖ב סְפַ֥ר מֹשֶֽׁה׃{פ}
+וַהֲקִ֨ימוּ כָהֲנַיָּ֜א בִּפְלֻגָּתְה֗וֹן וְלֵוָיֵא֙ בְּמַחְלְקָ֣תְה֔וֹן עַל־עֲבִידַ֥ת אֱלָהָ֖א דִּ֣י בִירוּשְׁלֶ֑ם כִּכְתָ֖ב סְפַ֥ר מֹשֶֽׁה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2540,7 +2540,7 @@ And the children of Israel who returned from the exile, and all [(the proselytes
 [https://torahapp.org/share/book/Ezra/r/6:22](https://torahapp.org/share/book/Ezra/r/6:22)
 
 
-וַיַּֽעֲשׂ֧וּ חַג־מַצּ֛וֹת שִׁבְעַ֥ת יָמִ֖ים בְּשִׂמְחָ֑ה כִּ֣י**׀** שִׂמְּחָ֣ם יְהֹוָ֗ה וְֽהֵסֵ֞ב לֵ֤ב מֶֽלֶךְ־אַשּׁוּר֙ עֲלֵיהֶ֔ם לְחַזֵּ֣ק יְדֵיהֶ֔ם בִּמְלֶ֥אכֶת בֵּית־הָאֱלֹהִ֖ים אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{פ}
+וַיַּֽעֲשׂ֧וּ חַג־מַצּ֛וֹת שִׁבְעַ֥ת יָמִ֖ים בְּשִׂמְחָ֑ה כִּ֣י **׀** שִׂמְּחָ֣ם יְהֹוָ֗ה וְֽהֵסֵ֞ב לֵ֤ב מֶֽלֶךְ־אַשּׁוּר֙ עֲלֵיהֶ֔ם לְחַזֵּ֣ק יְדֵיהֶ֔ם בִּמְלֶ֥אכֶת בֵּית־הָאֱלֹהִ֖ים אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2639,7 +2639,7 @@ the son of Avishua, the son of Pinchas, the son of Elazar, the son of Aaron, the
 [https://torahapp.org/share/book/Ezra/r/7:6](https://torahapp.org/share/book/Ezra/r/7:6)
 
 
-ה֤וּא עֶזְרָא֙ עָלָ֣ה מִבָּבֶ֔ל וְהֽוּא־סֹפֵ֤ר מָהִיר֙ בְּתוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־נָתַ֥ן יְהֹוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וַיִּתֶּן־ל֣וֹ הַמֶּ֗לֶךְ כְּיַד־יְהֹוָ֤ה אֱלֹהָיו֙ עָלָ֔יו כֹּ֖ל בַּקָּשָׁתֽוֹ׃{פ}
+ה֤וּא עֶזְרָא֙ עָלָ֣ה מִבָּבֶ֔ל וְהֽוּא־סֹפֵ֤ר מָהִיר֙ בְּתוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־נָתַ֥ן יְהֹוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וַיִּתֶּן־ל֣וֹ הַמֶּ֗לֶךְ כְּיַד־יְהֹוָ֤ה אֱלֹהָיו֙ עָלָ֔יו כֹּ֖ל בַּקָּשָׁתֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2703,7 +2703,7 @@ For on the first day of the first month [(Nissan)] was the beginning of the asce
 [https://torahapp.org/share/book/Ezra/r/7:10](https://torahapp.org/share/book/Ezra/r/7:10)
 
 
-כִּ֤י עֶזְרָא֙ הֵכִ֣ין לְבָב֔וֹ לִדְרֹ֛שׁ אֶת־תּוֹרַ֥ת יְהֹוָ֖ה וְלַעֲשֹׂ֑ת וּלְלַמֵּ֥ד בְּיִשְׂרָאֵ֖ל חֹ֥ק וּמִשְׁפָּֽט׃{ס}
+כִּ֤י עֶזְרָא֙ הֵכִ֣ין לְבָב֔וֹ לִדְרֹ֛שׁ אֶת־תּוֹרַ֥ת יְהֹוָ֖ה וְלַעֲשֹׂ֑ת וּלְלַמֵּ֥ד בְּיִשְׂרָאֵ֖ל חֹ֥ק וּמִשְׁפָּֽט׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2719,7 +2719,7 @@ For Ezra had readied his heart to expound the Torah of the L-rd and to do [i.e.,
 [https://torahapp.org/share/book/Ezra/r/7:11](https://torahapp.org/share/book/Ezra/r/7:11)
 
 
-וְזֶ֣ה**׀** פַּרְשֶׁ֣גֶן הַֽנִּשְׁתְּוָ֗ן אֲשֶׁ֤ר נָתַן֙ הַמֶּ֣לֶךְ אַרְתַּחְשַׁ֔סְתְּא לְעֶזְרָ֥א הַכֹּהֵ֖ן הַסֹּפֵ֑ר סֹפֵ֞ר דִּבְרֵ֧י מִצְוֺת־יְהֹוָ֛ה וְחֻקָּ֖יו עַל־יִשְׂרָאֵֽל׃{פ}
+וְזֶ֣ה **׀** פַּרְשֶׁ֣גֶן הַֽנִּשְׁתְּוָ֗ן אֲשֶׁ֤ר נָתַן֙ הַמֶּ֣לֶךְ אַרְתַּחְשַׁ֔סְתְּא לְעֶזְרָ֥א הַכֹּהֵ֖ן הַסֹּפֵ֑ר סֹפֵ֞ר דִּבְרֵ֧י מִצְוֺת־יְהֹוָ֛ה וְחֻקָּ֖יו עַל־יִשְׂרָאֵֽל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2815,7 +2815,7 @@ And all the silver and the gold that you find [to have been donated] in the enti
 [https://torahapp.org/share/book/Ezra/r/7:17](https://torahapp.org/share/book/Ezra/r/7:17)
 
 
-כׇּל־קֳבֵ֣ל דְּנָה֩ אׇסְפַּ֨רְנָא תִקְנֵ֜א בְּכַסְפָּ֣א דְנָ֗ה תּוֹרִ֤ין׀דִּכְרִין֙ אִמְּרִ֔ין וּמִנְחָתְה֖וֹן וְנִסְכֵּיה֑וֹן וּתְקָרֵ֣ב הִמּ֔וֹ עַֽל־מַדְבְּחָ֔ה דִּ֛י בֵּ֥ית אֱלָהֲכֹ֖ם דִּ֥י בִירוּשְׁלֶֽם׃
+כׇּל־קֳבֵ֣ל דְּנָה֩ אׇסְפַּ֨רְנָא תִקְנֵ֜א בְּכַסְפָּ֣א דְנָ֗ה תּוֹרִ֤ין ׀ דִּכְרִין֙ אִמְּרִ֔ין וּמִנְחָתְה֖וֹן וְנִסְכֵּיה֑וֹן וּתְקָרֵ֣ב הִמּ֔וֹ עַֽל־מַדְבְּחָ֔ה דִּ֛י בֵּ֥ית אֱלָהֲכֹ֖ם דִּ֥י בִירוּשְׁלֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2927,7 +2927,7 @@ All that is mandated by the G-d of heaven shall be [executed quickly] by the sea
 [https://torahapp.org/share/book/Ezra/r/7:24](https://torahapp.org/share/book/Ezra/r/7:24)
 
 
-וּלְכֹ֣ם מְהוֹדְעִ֗ין דִּ֣י כׇל־כָּהֲנַיָּ֣א וְ֠לֵוָיֵ֠א זַמָּ֨רַיָּ֤א תָרָֽעַיָּא֙ נְתִ֣ינַיָּ֔א וּפָ֣לְחֵ֔י בֵּ֖ית אֱלָהָ֣א דְנָ֑ה מִנְדָּ֤ה בְלוֹ֙ וַהֲלָ֔ךְ לָ֥א שַׁלִּ֖יט לְמִרְמֵ֥א עֲלֵיהֹֽם׃{פ}
+וּלְכֹ֣ם מְהוֹדְעִ֗ין דִּ֣י כׇל־כָּהֲנַיָּ֣א וְ֠לֵוָיֵ֠א זַמָּ֨רַיָּ֤א תָרָֽעַיָּא֙ נְתִ֣ינַיָּ֔א וּפָ֣לְחֵ֔י בֵּ֖ית אֱלָהָ֣א דְנָ֑ה מִנְדָּ֤ה בְלוֹ֙ וַהֲלָ֔ךְ לָ֥א שַׁלִּ֖יט לְמִרְמֵ֥א עֲלֵיהֹֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2959,7 +2959,7 @@ And you, Ezra, according to the wisdom of G-d that you possess, appoint judges a
 [https://torahapp.org/share/book/Ezra/r/7:26](https://torahapp.org/share/book/Ezra/r/7:26)
 
 
-וְכׇל־דִּי־לָא֩ לֶהֱוֵ֨א עָבֵ֜ד דָּתָ֣א דִֽי־אֱלָהָ֗ךְ וְדָתָא֙ דִּ֣י מַלְכָּ֔א אׇסְפַּ֕רְנָא דִּינָ֕ה לֶהֱוֵ֥א מִתְעֲבֵ֖ד מִנֵּ֑הּ הֵ֤ן לְמוֹת֙ הֵ֣ן (לשרשו) [לִשְׁרֹשִׁ֔י] הֵן־לַעֲנָ֥שׁ נִכְסִ֖ין וְלֶאֱסוּרִֽין׃{פ}
+וְכׇל־דִּי־לָא֩ לֶהֱוֵ֨א עָבֵ֜ד דָּתָ֣א דִֽי־אֱלָהָ֗ךְ וְדָתָא֙ דִּ֣י מַלְכָּ֔א אׇסְפַּ֕רְנָא דִּינָ֕ה לֶהֱוֵ֥א מִתְעֲבֵ֖ד מִנֵּ֑הּ הֵ֤ן לְמוֹת֙ הֵ֣ן (לשרשו) [לִשְׁרֹשִׁ֔י] הֵן־לַעֲנָ֥שׁ נִכְסִ֖ין וְלֶאֱסוּרִֽין׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2991,7 +2991,7 @@ Blessed is the L-rd, the G-d of our fathers, who placed it thus in the heart of 
 [https://torahapp.org/share/book/Ezra/r/7:28](https://torahapp.org/share/book/Ezra/r/7:28)
 
 
-וְעָלַ֣י הִטָּה־חֶ֗סֶד לִפְנֵ֤י הַמֶּ֙לֶךְ֙ וְיֽוֹעֲצָ֔יו וּלְכׇל־שָׂרֵ֥י הַמֶּ֖לֶךְ הַגִּבֹּרִ֑ים וַאֲנִ֣י הִתְחַזַּ֗קְתִּי כְּיַד־יְהֹוָ֤ה אֱלֹהַי֙ עָלַ֔י וָאֶקְבְּצָ֧ה מִיִּשְׂרָאֵ֛ל רָאשִׁ֖ים לַעֲל֥וֹת עִמִּֽי׃{פ}
+וְעָלַ֣י הִטָּה־חֶ֗סֶד לִפְנֵ֤י הַמֶּ֙לֶךְ֙ וְיֽוֹעֲצָ֔יו וּלְכׇל־שָׂרֵ֥י הַמֶּ֖לֶךְ הַגִּבֹּרִ֑ים וַאֲנִ֣י הִתְחַזַּ֗קְתִּי כְּיַד־יְהֹוָ֤ה אֱלֹהַי֙ עָלַ֔י וָאֶקְבְּצָ֧ה מִיִּשְׂרָאֵ֛ל רָאשִׁ֖ים לַעֲל֥וֹת עִמִּֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3010,7 +3010,7 @@ Upon me did He incline lovingkindness before the king and his counselors, and be
 [https://torahapp.org/share/book/Ezra/r/8:1](https://torahapp.org/share/book/Ezra/r/8:1)
 
 
-וְאֵ֛לֶּה רָאשֵׁ֥י אֲבֹתֵיהֶ֖ם וְהִתְיַחְשָׂ֑ם הָעֹלִ֣ים עִמִּ֗י בְּמַלְכ֛וּת אַרְתַּחְשַׁ֥סְתְּא הַמֶּ֖לֶךְ מִבָּבֶֽל׃{ס}
+וְאֵ֛לֶּה רָאשֵׁ֥י אֲבֹתֵיהֶ֖ם וְהִתְיַחְשָׂ֑ם הָעֹלִ֣ים עִמִּ֗י בְּמַלְכ֛וּת אַרְתַּחְשַׁ֥סְתְּא הַמֶּ֖לֶךְ מִבָּבֶֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3026,7 +3026,7 @@ And these are the heads of the fathers' [houses] and the genealogies of those wh
 [https://torahapp.org/share/book/Ezra/r/8:2](https://torahapp.org/share/book/Ezra/r/8:2)
 
 
-מִבְּנֵ֤י פִֽינְחָס֙ גֵּֽרְשֹׁ֔ם{ס}מִבְּנֵ֥י אִיתָמָ֖ר דָּנִיֵּ֑אל{ס}מִבְּנֵ֥י דָוִ֖יד חַטּֽוּשׁ׃{ס}
+מִבְּנֵ֤י פִֽינְחָס֙ גֵּֽרְשֹׁ֔ם {ס} מִבְּנֵ֥י אִיתָמָ֖ר דָּנִיֵּ֑אל {ס} מִבְּנֵ֥י דָוִ֖יד חַטּֽוּשׁ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3042,7 +3042,7 @@ Of the sons of Pinchas, Gershom; of the sons of Ithamar, Daniel; of the sons of 
 [https://torahapp.org/share/book/Ezra/r/8:3](https://torahapp.org/share/book/Ezra/r/8:3)
 
 
-מִבְּנֵ֣י שְׁכַנְיָ֔ה{ס}מִבְּנֵ֥י פַרְעֹ֖שׁ זְכַרְיָ֑ה וְעִמּ֛וֹ הִתְיַחֵ֥שׂ לִזְכָרִ֖ים מֵאָ֥ה וַחֲמִשִּֽׁים׃{ס}
+מִבְּנֵ֣י שְׁכַנְיָ֔ה {ס} מִבְּנֵ֥י פַרְעֹ֖שׁ זְכַרְיָ֑ה וְעִמּ֛וֹ הִתְיַחֵ֥שׂ לִזְכָרִ֖ים מֵאָ֥ה וַחֲמִשִּֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3058,7 +3058,7 @@ Of the sons of Shechanyah [(who was)] of the sons of Parosh, Zecharayah [(the he
 [https://torahapp.org/share/book/Ezra/r/8:4](https://torahapp.org/share/book/Ezra/r/8:4)
 
 
-מִבְּנֵי֙ פַּחַ֣ת מוֹאָ֔ב אֶלְיְהֽוֹעֵינַ֖י בֶּן־זְרַֽחְיָ֑ה וְעִמּ֖וֹ מָאתַ֥יִם הַזְּכָרִֽים׃{ס}
+מִבְּנֵי֙ פַּחַ֣ת מוֹאָ֔ב אֶלְיְהֽוֹעֵינַ֖י בֶּן־זְרַֽחְיָ֑ה וְעִמּ֖וֹ מָאתַ֥יִם הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3074,7 +3074,7 @@ Of the sons of the governor of Moav, Elyehoeynai the son of Zerachyah, and with 
 [https://torahapp.org/share/book/Ezra/r/8:5](https://torahapp.org/share/book/Ezra/r/8:5)
 
 
-מִבְּנֵ֥י שְׁכַנְיָ֖ה בֶּן־יַחֲזִיאֵ֑ל וְעִמּ֕וֹ שְׁלֹ֥שׁ מֵא֖וֹת הַזְּכָרִֽים׃{ס}
+מִבְּנֵ֥י שְׁכַנְיָ֖ה בֶּן־יַחֲזִיאֵ֑ל וְעִמּ֕וֹ שְׁלֹ֥שׁ מֵא֖וֹת הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3090,7 +3090,7 @@ Of the sons of Shechanyah, the son of Yachaziel, and with him, three hundred mal
 [https://torahapp.org/share/book/Ezra/r/8:6](https://torahapp.org/share/book/Ezra/r/8:6)
 
 
-וּמִבְּנֵ֣י עָדִ֔ין עֶ֖בֶד בֶּן־יוֹנָתָ֑ן וְעִמּ֖וֹ חֲמִשִּׁ֥ים הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֣י עָדִ֔ין עֶ֖בֶד בֶּן־יוֹנָתָ֑ן וְעִמּ֖וֹ חֲמִשִּׁ֥ים הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3106,7 +3106,7 @@ And of the sons of Adin, Even-ben-Yonathan, and with him, fifty males.
 [https://torahapp.org/share/book/Ezra/r/8:7](https://torahapp.org/share/book/Ezra/r/8:7)
 
 
-וּמִבְּנֵ֣י עֵילָ֔ם יְשַֽׁעְיָ֖ה בֶּן־עֲתַלְיָ֑ה וְעִמּ֖וֹ שִׁבְעִ֥ים הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֣י עֵילָ֔ם יְשַֽׁעְיָ֖ה בֶּן־עֲתַלְיָ֑ה וְעִמּ֖וֹ שִׁבְעִ֥ים הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3122,7 +3122,7 @@ And of the sons of Eilam, Yeshayah the son of Atalyah, and with him, seventy mal
 [https://torahapp.org/share/book/Ezra/r/8:8](https://torahapp.org/share/book/Ezra/r/8:8)
 
 
-וּמִבְּנֵ֣י שְׁפַטְיָ֔ה זְבַדְיָ֖ה בֶּן־מִֽיכָאֵ֑ל וְעִמּ֖וֹ שְׁמֹנִ֥ים הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֣י שְׁפַטְיָ֔ה זְבַדְיָ֖ה בֶּן־מִֽיכָאֵ֑ל וְעִמּ֖וֹ שְׁמֹנִ֥ים הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3138,7 +3138,7 @@ And of the sons of Shefatyah, Zevadyah, the son of Michael, and with him, eighty
 [https://torahapp.org/share/book/Ezra/r/8:9](https://torahapp.org/share/book/Ezra/r/8:9)
 
 
-מִבְּנֵ֣י יוֹאָ֔ב עֹבַדְיָ֖ה בֶּן־יְחִיאֵ֑ל וְעִמּ֕וֹ מָאתַ֛יִם וּשְׁמֹנָ֥ה עָשָׂ֖ר הַזְּכָרִֽים׃{ס}
+מִבְּנֵ֣י יוֹאָ֔ב עֹבַדְיָ֖ה בֶּן־יְחִיאֵ֑ל וְעִמּ֕וֹ מָאתַ֛יִם וּשְׁמֹנָ֥ה עָשָׂ֖ר הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3154,7 +3154,7 @@ Of the sons of Yoav, Ovadyah the son of Yechiel, and with him, two hundred and e
 [https://torahapp.org/share/book/Ezra/r/8:10](https://torahapp.org/share/book/Ezra/r/8:10)
 
 
-וּמִבְּנֵ֥י שְׁלוֹמִ֖ית בֶּן־יוֹסִפְיָ֑ה וְעִמּ֕וֹ מֵאָ֥ה וְשִׁשִּׁ֖ים הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֥י שְׁלוֹמִ֖ית בֶּן־יוֹסִפְיָ֑ה וְעִמּ֕וֹ מֵאָ֥ה וְשִׁשִּׁ֖ים הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3170,7 +3170,7 @@ And of the sons of Shlomith, the son of Yosifyah, and with him, one hundred and 
 [https://torahapp.org/share/book/Ezra/r/8:11](https://torahapp.org/share/book/Ezra/r/8:11)
 
 
-וּמִבְּנֵ֣י בֵבַ֔י זְכַרְיָ֖ה בֶּן־בֵּבָ֑י וְעִמּ֕וֹ עֶשְׂרִ֥ים וּשְׁמֹנָ֖ה הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֣י בֵבַ֔י זְכַרְיָ֖ה בֶּן־בֵּבָ֑י וְעִמּ֕וֹ עֶשְׂרִ֥ים וּשְׁמֹנָ֖ה הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3186,7 +3186,7 @@ And of the sons of Bevai, Zecharyah the son of Bevai, and with him, twenty-eight
 [https://torahapp.org/share/book/Ezra/r/8:12](https://torahapp.org/share/book/Ezra/r/8:12)
 
 
-וּמִבְּנֵ֣י עַזְגָּ֔ד יוֹחָנָ֖ן בֶּן־הַקָּטָ֑ן וְעִמּ֕וֹ מֵאָ֥ה וַעֲשָׂרָ֖ה הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֣י עַזְגָּ֔ד יוֹחָנָ֖ן בֶּן־הַקָּטָ֑ן וְעִמּ֕וֹ מֵאָ֥ה וַעֲשָׂרָ֖ה הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3202,7 +3202,7 @@ And of the sons of Azgad, Yochanan the son of Hakatan, and with him, one hundred
 [https://torahapp.org/share/book/Ezra/r/8:13](https://torahapp.org/share/book/Ezra/r/8:13)
 
 
-וּמִבְּנֵ֣י אֲדֹנִיקָם֮ אַחֲרֹנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֔ם אֱלִיפֶ֖לֶט יְעִיאֵ֣ל וּֽשְׁמַעְיָ֑ה וְעִמָּהֶ֖ם שִׁשִּׁ֥ים הַזְּכָרִֽים׃{ס}
+וּמִבְּנֵ֣י אֲדֹנִיקָם֮ אַחֲרֹנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֔ם אֱלִיפֶ֖לֶט יְעִיאֵ֣ל וּֽשְׁמַעְיָ֑ה וְעִמָּהֶ֖ם שִׁשִּׁ֥ים הַזְּכָרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3218,7 +3218,7 @@ And of the sons of Adonikam, the last [(to follow Ezra)]. And these are their na
 [https://torahapp.org/share/book/Ezra/r/8:14](https://torahapp.org/share/book/Ezra/r/8:14)
 
 
-וּמִבְּנֵ֥י בִגְוַ֖י עוּתַ֣י (וזבוד) [וְזַכּ֑וּר] וְעִמּ֖וֹ שִׁבְעִ֥ים הַזְּכָרִֽים׃{פ}
+וּמִבְּנֵ֥י בִגְוַ֖י עוּתַ֣י (וזבוד) [וְזַכּ֑וּר] וְעִמּ֖וֹ שִׁבְעִ֥ים הַזְּכָרִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3282,7 +3282,7 @@ And I charged them unto Iddo, the head, in the place Kasifya, and I placed in th
 [https://torahapp.org/share/book/Ezra/r/8:18](https://torahapp.org/share/book/Ezra/r/8:18)
 
 
-וַיָּבִ֨יאּוּ לָ֜נוּ כְּיַד־אֱלֹהֵ֨ינוּ הַטּוֹבָ֤ה עָלֵ֙ינוּ֙ אִ֣ישׁ שֶׂ֔כֶל{ס}מִבְּנֵ֣י מַחְלִ֔י בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵ֑ל וְשֵׁרֵ֥בְיָ֛ה וּבָנָ֥יו וְאֶחָ֖יו שְׁמֹנָ֥ה עָשָֽׂר׃
+וַיָּבִ֨יאּוּ לָ֜נוּ כְּיַד־אֱלֹהֵ֨ינוּ הַטּוֹבָ֤ה עָלֵ֙ינוּ֙ אִ֣ישׁ שֶׂ֔כֶל {ס} מִבְּנֵ֣י מַחְלִ֔י בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵ֑ל וְשֵׁרֵ֥בְיָ֛ה וּבָנָ֥יו וְאֶחָ֖יו שְׁמֹנָ֥ה עָשָֽׂר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3298,7 +3298,7 @@ And they brought us, according to the goodness of the hand of G-d upon us, a man
 [https://torahapp.org/share/book/Ezra/r/8:19](https://torahapp.org/share/book/Ezra/r/8:19)
 
 
-וְאֶ֨ת־חֲשַׁבְיָ֔ה וְאִתּ֥וֹ יְשַֽׁעְיָ֖ה מִבְּנֵ֣י מְרָרִ֑י אֶחָ֥יו וּבְנֵיהֶ֖ם עֶשְׂרִֽים׃{ס}
+וְאֶ֨ת־חֲשַׁבְיָ֔ה וְאִתּ֥וֹ יְשַֽׁעְיָ֖ה מִבְּנֵ֣י מְרָרִ֑י אֶחָ֥יו וּבְנֵיהֶ֖ם עֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3474,7 +3474,7 @@ Take care in guarding (them) until you reposit them with the chiefs of the pries
 [https://torahapp.org/share/book/Ezra/r/8:30](https://torahapp.org/share/book/Ezra/r/8:30)
 
 
-וְקִבְּלוּ֙ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֔ם מִשְׁקַ֛ל הַכֶּ֥סֶף וְהַזָּהָ֖ב וְהַכֵּלִ֑ים לְהָבִ֥יא לִירוּשָׁלַ֖͏ִם לְבֵ֥ית אֱלֹהֵֽינוּ׃{פ}
+וְקִבְּלוּ֙ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֔ם מִשְׁקַ֛ל הַכֶּ֥סֶף וְהַזָּהָ֖ב וְהַכֵּלִ֑ים לְהָבִ֥יא לִירוּשָׁלַ֖͏ִם לְבֵ֥ית אֱלֹהֵֽינוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3538,7 +3538,7 @@ And on the fourth day the silver and the gold and the vessels were reposited in 
 [https://torahapp.org/share/book/Ezra/r/8:34](https://torahapp.org/share/book/Ezra/r/8:34)
 
 
-בְּמִסְפָּ֥ר בְּמִשְׁקָ֖ל לַכֹּ֑ל וַיִּכָּתֵ֥ב כׇּֽל־הַמִּשְׁקָ֖ל בָּעֵ֥ת הַהִֽיא׃{פ}
+בְּמִסְפָּ֥ר בְּמִשְׁקָ֖ל לַכֹּ֑ל וַיִּכָּתֵ֥ב כׇּֽל־הַמִּשְׁקָ֖ל בָּעֵ֥ת הַהִֽיא׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3554,7 +3554,7 @@ All [was reposited] in number and weight [(as it had been received)], and the en
 [https://torahapp.org/share/book/Ezra/r/8:35](https://torahapp.org/share/book/Ezra/r/8:35)
 
 
-הַ֠בָּאִ֠ים מֵֽהַשְּׁבִ֨י בְנֵֽי־הַגּוֹלָ֜ה הִקְרִ֥יבוּ עֹל֣וֹת**׀** לֵאלֹהֵ֣י יִשְׂרָאֵ֗ל פָּרִ֨ים שְׁנֵים־עָשָׂ֤ר עַל־כׇּל־יִשְׂרָאֵל֙ אֵילִ֣ים**׀** תִּשְׁעִ֣ים וְשִׁשָּׁ֗ה כְּבָשִׂים֙ שִׁבְעִ֣ים וְשִׁבְעָ֔ה צְפִירֵ֥י חַטָּ֖את שְׁנֵ֣ים עָשָׂ֑ר הַכֹּ֖ל עוֹלָ֥ה לַיהֹוָֽה׃{פ}
+הַ֠בָּאִ֠ים מֵֽהַשְּׁבִ֨י בְנֵֽי־הַגּוֹלָ֜ה הִקְרִ֥יבוּ עֹל֣וֹת **׀** לֵאלֹהֵ֣י יִשְׂרָאֵ֗ל פָּרִ֨ים שְׁנֵים־עָשָׂ֤ר עַל־כׇּל־יִשְׂרָאֵל֙ אֵילִ֣ים **׀** תִּשְׁעִ֣ים וְשִׁשָּׁ֗ה כְּבָשִׂים֙ שִׁבְעִ֣ים וְשִׁבְעָ֔ה צְפִירֵ֥י חַטָּ֖את שְׁנֵ֣ים עָשָׂ֑ר הַכֹּ֖ל עוֹלָ֥ה לַיהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3570,7 +3570,7 @@ The sons of the exile who came from captivity [with Ezra] sacrificed burnt-offer
 [https://torahapp.org/share/book/Ezra/r/8:36](https://torahapp.org/share/book/Ezra/r/8:36)
 
 
-וַֽיִּתְּנ֣וּ**׀** אֶת־דָּתֵ֣י הַמֶּ֗לֶךְ לַאֲחַשְׁדַּרְפְּנֵי֙ הַמֶּ֔לֶךְ וּפַחֲו֖וֹת עֵ֣בֶר הַנָּהָ֑ר וְנִשְּׂא֥וּ אֶת־הָעָ֖ם וְאֶת־בֵּ֥ית הָאֱלֹהִֽים׃{ס}
+וַֽיִּתְּנ֣וּ **׀** אֶת־דָּתֵ֣י הַמֶּ֗לֶךְ לַאֲחַשְׁדַּרְפְּנֵי֙ הַמֶּ֔לֶךְ וּפַחֲו֖וֹת עֵ֣בֶר הַנָּהָ֑ר וְנִשְּׂא֥וּ אֶת־הָעָ֖ם וְאֶת־בֵּ֥ית הָאֱלֹהִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3685,7 +3685,7 @@ And I said: My G-d, I am ashamed and abashed to lift, my G-d, my face to You, fo
 [https://torahapp.org/share/book/Ezra/r/9:7](https://torahapp.org/share/book/Ezra/r/9:7)
 
 
-מִימֵ֣י אֲבֹתֵ֗ינוּ אֲנַ֙חְנוּ֙ בְּאַשְׁמָ֣ה גְדֹלָ֔ה עַ֖ד הַיּ֣וֹם הַזֶּ֑ה וּבַעֲוֺנֹתֵ֡ינוּ נִתַּ֡נּוּ אֲנַ֩חְנוּ֩ מְלָכֵ֨ינוּ כֹהֲנֵ֜ינוּ בְּיַ֣ד**׀** מַלְכֵ֣י הָאֲרָצ֗וֹת בַּחֶ֜רֶב בַּשְּׁבִ֧י וּבַבִּזָּ֛ה וּבְבֹ֥שֶׁת פָּנִ֖ים כְּהַיּ֥וֹם הַזֶּֽה׃
+מִימֵ֣י אֲבֹתֵ֗ינוּ אֲנַ֙חְנוּ֙ בְּאַשְׁמָ֣ה גְדֹלָ֔ה עַ֖ד הַיּ֣וֹם הַזֶּ֑ה וּבַעֲוֺנֹתֵ֡ינוּ נִתַּ֡נּוּ אֲנַ֩חְנוּ֩ מְלָכֵ֨ינוּ כֹהֲנֵ֜ינוּ בְּיַ֣ד **׀** מַלְכֵ֣י הָאֲרָצ֗וֹת בַּחֶ֜רֶב בַּשְּׁבִ֧י וּבַבִּזָּ֛ה וּבְבֹ֥שֶׁת פָּנִ֖ים כְּהַיּ֥וֹם הַזֶּֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3701,7 +3701,7 @@ From the days of our fathers we are in [(a state of)] great guilt, until this [v
 [https://torahapp.org/share/book/Ezra/r/9:8](https://torahapp.org/share/book/Ezra/r/9:8)
 
 
-וְעַתָּ֡ה כִּמְעַט־רֶ֩גַע֩ הָיְתָ֨ה תְחִנָּ֜ה מֵאֵ֣ת**׀** יְהֹוָ֣ה אֱלֹהֵ֗ינוּ לְהַשְׁאִ֥יר לָ֙נוּ֙ פְּלֵיטָ֔ה וְלָתֶת־לָ֥נוּ יָתֵ֖ד בִּמְק֣וֹם קׇדְשׁ֑וֹ לְהָאִ֤יר עֵינֵ֙ינוּ֙ אֱלֹהֵ֔ינוּ וּלְתִתֵּ֛נוּ מִֽחְיָ֥ה מְעַ֖ט בְּעַבְדֻתֵֽנוּ׃
+וְעַתָּ֡ה כִּמְעַט־רֶ֩גַע֩ הָיְתָ֨ה תְחִנָּ֜ה מֵאֵ֣ת **׀** יְהֹוָ֣ה אֱלֹהֵ֗ינוּ לְהַשְׁאִ֥יר לָ֙נוּ֙ פְּלֵיטָ֔ה וְלָתֶת־לָ֥נוּ יָתֵ֖ד בִּמְק֣וֹם קׇדְשׁ֑וֹ לְהָאִ֤יר עֵינֵ֙ינוּ֙ אֱלֹהֵ֔ינוּ וּלְתִתֵּ֛נוּ מִֽחְיָ֥ה מְעַ֖ט בְּעַבְדֻתֵֽנוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3717,7 +3717,7 @@ And, for the moment, we have been granted favor by the L-rd our G-d, to leave us
 [https://torahapp.org/share/book/Ezra/r/9:9](https://torahapp.org/share/book/Ezra/r/9:9)
 
 
-כִּֽי־עֲבָדִ֣ים אֲנַ֔חְנוּ וּ֨בְעַבְדֻתֵ֔נוּ לֹ֥א עֲזָבָ֖נוּ אֱלֹהֵ֑ינוּ וַֽיַּט־עָלֵ֣ינוּ חֶ֡סֶד לִפְנֵי֩ מַלְכֵ֨י פָרַ֜ס לָֽתֶת־לָ֣נוּ מִֽחְיָ֗ה לְרוֹמֵ֞ם אֶת־בֵּ֤ית אֱלֹהֵ֙ינוּ֙ וּלְהַעֲמִ֣יד אֶת־חׇרְבֹתָ֔יו וְלָֽתֶת־לָ֣נוּ גָדֵ֔ר בִּֽיהוּדָ֖ה וּבִירוּשָׁלָֽ͏ִם׃{ס}
+כִּֽי־עֲבָדִ֣ים אֲנַ֔חְנוּ וּ֨בְעַבְדֻתֵ֔נוּ לֹ֥א עֲזָבָ֖נוּ אֱלֹהֵ֑ינוּ וַֽיַּט־עָלֵ֣ינוּ חֶ֡סֶד לִפְנֵי֩ מַלְכֵ֨י פָרַ֜ס לָֽתֶת־לָ֣נוּ מִֽחְיָ֗ה לְרוֹמֵ֞ם אֶת־בֵּ֤ית אֱלֹהֵ֙ינוּ֙ וּלְהַעֲמִ֣יד אֶת־חׇרְבֹתָ֔יו וְלָֽתֶת־לָ֣נוּ גָדֵ֔ר בִּֽיהוּדָ֖ה וּבִירוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3781,7 +3781,7 @@ And now, Your daughters do not give to their sons, and their daughters do not ta
 [https://torahapp.org/share/book/Ezra/r/9:13](https://torahapp.org/share/book/Ezra/r/9:13)
 
 
-וְאַֽחֲרֵי֙ כׇּל־הַבָּ֣א עָלֵ֔ינוּ בְּמַעֲשֵׂ֙ינוּ֙ הָרָעִ֔ים וּבְאַשְׁמָתֵ֖נוּ הַגְּדֹלָ֑ה כִּ֣י**׀** אַתָּ֣ה אֱלֹהֵ֗ינוּ חָשַׂ֤כְתָּֽ לְמַ֙טָּה֙ מֵֽעֲוֺנֵ֔נוּ וְנָתַ֥תָּה לָּ֛נוּ פְּלֵיטָ֖ה כָּזֹֽאת׃
+וְאַֽחֲרֵי֙ כׇּל־הַבָּ֣א עָלֵ֔ינוּ בְּמַעֲשֵׂ֙ינוּ֙ הָרָעִ֔ים וּבְאַשְׁמָתֵ֖נוּ הַגְּדֹלָ֑ה כִּ֣י **׀** אַתָּ֣ה אֱלֹהֵ֗ינוּ חָשַׂ֤כְתָּֽ לְמַ֙טָּה֙ מֵֽעֲוֺנֵ֔נוּ וְנָתַ֥תָּה לָּ֛נוּ פְּלֵיטָ֖ה כָּזֹֽאת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3797,7 +3797,7 @@ And after all [these evils] that have come upon us because of our evil acts and 
 [https://torahapp.org/share/book/Ezra/r/9:14](https://torahapp.org/share/book/Ezra/r/9:14)
 
 
-הֲנָשׁוּב֙ לְהָפֵ֣ר מִצְוֺתֶ֔יךָ וּ֨לְהִתְחַתֵּ֔ן בְּעַמֵּ֥י הַתֹּעֵב֖וֹת הָאֵ֑לֶּה הֲל֤וֹא תֶֽאֱנַף־בָּ֙נוּ֙ עַד־כַּלֵּ֔ה לְאֵ֥ין שְׁאֵרִ֖ית וּפְלֵיטָֽה׃{ס}
+הֲנָשׁוּב֙ לְהָפֵ֣ר מִצְוֺתֶ֔יךָ וּ֨לְהִתְחַתֵּ֔ן בְּעַמֵּ֥י הַתֹּעֵב֖וֹת הָאֵ֑לֶּה הֲל֤וֹא תֶֽאֱנַף־בָּ֙נוּ֙ עַד־כַּלֵּ֔ה לְאֵ֥ין שְׁאֵרִ֖ית וּפְלֵיטָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3813,7 +3813,7 @@ shall we revert to the violation of Your mitzvoth, to intermarry with the people
 [https://torahapp.org/share/book/Ezra/r/9:15](https://torahapp.org/share/book/Ezra/r/9:15)
 
 
-יְהֹוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ צַדִּ֣יק אַ֔תָּה כִּֽי־נִשְׁאַ֥רְנוּ פְלֵיטָ֖ה כְּהַיּ֣וֹם הַזֶּ֑ה הִנְנ֤וּ לְפָנֶ֙יךָ֙ בְּאַשְׁמָתֵ֔ינוּ כִּ֣י אֵ֥ין לַעֲמ֛וֹד לְפָנֶ֖יךָ עַל־זֹֽאת׃{פ}
+יְהֹוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ צַדִּ֣יק אַ֔תָּה כִּֽי־נִשְׁאַ֥רְנוּ פְלֵיטָ֖ה כְּהַיּ֣וֹם הַזֶּ֑ה הִנְנ֤וּ לְפָנֶ֙יךָ֙ בְּאַשְׁמָתֵ֔ינוּ כִּ֣י אֵ֥ין לַעֲמ֛וֹד לְפָנֶ֖יךָ עַל־זֹֽאת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3832,7 +3832,7 @@ O L-rd, G-d of Israel, You are righteous, for we have been left as a remnant as 
 [https://torahapp.org/share/book/Ezra/r/10:1](https://torahapp.org/share/book/Ezra/r/10:1)
 
 
-וּכְהִתְפַּלֵּ֤ל עֶזְרָא֙ וּכְהִתְוַדֹּת֔וֹ בֹּכֶה֙ וּמִתְנַפֵּ֔ל לִפְנֵ֖י בֵּ֣ית הָאֱלֹהִ֑ים נִקְבְּצוּ֩ אֵלָ֨יו מִיִּשְׂרָאֵ֜ל קָהָ֣ל רַב־מְאֹ֗ד אֲנָשִׁ֤ים וְנָשִׁים֙ וִֽילָדִ֔ים כִּֽי־בָכ֥וּ הָעָ֖ם הַרְבֵּה־בֶֽכֶה׃{פ}
+וּכְהִתְפַּלֵּ֤ל עֶזְרָא֙ וּכְהִתְוַדֹּת֔וֹ בֹּכֶה֙ וּמִתְנַפֵּ֔ל לִפְנֵ֖י בֵּ֣ית הָאֱלֹהִ֑ים נִקְבְּצוּ֩ אֵלָ֨יו מִיִּשְׂרָאֵ֜ל קָהָ֣ל רַב־מְאֹ֗ד אֲנָשִׁ֤ים וְנָשִׁים֙ וִֽילָדִ֔ים כִּֽי־בָכ֥וּ הָעָ֖ם הַרְבֵּה־בֶֽכֶה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3864,7 +3864,7 @@ And Shechanyah the son of Yechiel of the sons of Eilam called out and said to Ez
 [https://torahapp.org/share/book/Ezra/r/10:3](https://torahapp.org/share/book/Ezra/r/10:3)
 
 
-וְעַתָּ֣ה נִֽכְרׇת־בְּרִ֣ית לֵ֠אלֹהֵ֠ינוּ לְהוֹצִ֨יא כׇל־נָשִׁ֜ים וְהַנּוֹלָ֤ד מֵהֶם֙ בַּעֲצַ֣ת אֲדֹנָ֔י וְהַחֲרֵדִ֖ים בְּמִצְוַ֣ת אֱלֹהֵ֑ינוּ וְכַתּוֹרָ֖ה יֵעָשֶֽׂה׃{פ}
+וְעַתָּ֣ה נִֽכְרׇת־בְּרִ֣ית לֵ֠אלֹהֵ֠ינוּ לְהוֹצִ֨יא כׇל־נָשִׁ֜ים וְהַנּוֹלָ֤ד מֵהֶם֙ בַּעֲצַ֣ת אֲדֹנָ֔י וְהַחֲרֵדִ֖ים בְּמִצְוַ֣ת אֱלֹהֵ֑ינוּ וְכַתּוֹרָ֖ה יֵעָשֶֽׂה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3880,7 +3880,7 @@ And now, let us make a covenant with our G-d to send out all the [foreign] women
 [https://torahapp.org/share/book/Ezra/r/10:4](https://torahapp.org/share/book/Ezra/r/10:4)
 
 
-ק֛וּם כִּֽי־עָלֶ֥יךָ הַדָּבָ֖ר וַאֲנַ֣חְנוּ עִמָּ֑ךְ חֲזַ֖ק וַעֲשֵֽׂה׃{פ}
+ק֛וּם כִּֽי־עָלֶ֥יךָ הַדָּבָ֖ר וַאֲנַ֣חְנוּ עִמָּ֑ךְ חֲזַ֖ק וַעֲשֵֽׂה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3944,7 +3944,7 @@ And they made proclamation in Judah and in Jerusalem for all the sons of the exi
 [https://torahapp.org/share/book/Ezra/r/10:8](https://torahapp.org/share/book/Ezra/r/10:8)
 
 
-וְכֹל֩ אֲשֶׁ֨ר לֹֽא־יָב֜וֹא לִשְׁלֹ֣שֶׁת הַיָּמִ֗ים כַּעֲצַ֤ת הַשָּׂרִים֙ וְהַזְּקֵנִ֔ים יׇחֳרַ֖ם כׇּל־רְכוּשׁ֑וֹ וְה֥וּא יִבָּדֵ֖ל מִקְּהַ֥ל הַגּוֹלָֽה׃{פ}
+וְכֹל֩ אֲשֶׁ֨ר לֹֽא־יָב֜וֹא לִשְׁלֹ֣שֶׁת הַיָּמִ֗ים כַּעֲצַ֤ת הַשָּׂרִים֙ וְהַזְּקֵנִ֔ים יׇחֳרַ֖ם כׇּל־רְכוּשׁ֑וֹ וְה֥וּא יִבָּדֵ֖ל מִקְּהַ֥ל הַגּוֹלָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3960,7 +3960,7 @@ And (they proclaimed that) anyone who would not come by [the end of] three days,
 [https://torahapp.org/share/book/Ezra/r/10:9](https://torahapp.org/share/book/Ezra/r/10:9)
 
 
-וַיִּקָּבְצ֣וּ כׇל־אַנְשֵֽׁי־יְהוּדָה֩ וּבִנְיָמִ֨ן׀יְרוּשָׁלַ֜͏ִם לִשְׁלֹ֣שֶׁת הַיָּמִ֗ים ה֛וּא חֹ֥דֶשׁ הַתְּשִׁיעִ֖י בְּעֶשְׂרִ֣ים בַּחֹ֑דֶשׁ וַיֵּשְׁב֣וּ כׇל־הָעָ֗ם בִּרְחוֹב֙ בֵּ֣ית הָאֱלֹהִ֔ים מַרְעִידִ֥ים עַל־הַדָּבָ֖ר וּמֵהַגְּשָׁמִֽים׃{פ}
+וַיִּקָּבְצ֣וּ כׇל־אַנְשֵֽׁי־יְהוּדָה֩ וּבִנְיָמִ֨ן ׀ יְרוּשָׁלַ֜͏ִם לִשְׁלֹ֣שֶׁת הַיָּמִ֗ים ה֛וּא חֹ֥דֶשׁ הַתְּשִׁיעִ֖י בְּעֶשְׂרִ֣ים בַּחֹ֑דֶשׁ וַיֵּשְׁב֣וּ כׇל־הָעָ֗ם בִּרְחוֹב֙ בֵּ֣ית הָאֱלֹהִ֔ים מַרְעִידִ֥ים עַל־הַדָּבָ֖ר וּמֵהַגְּשָׁמִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3992,7 +3992,7 @@ And Ezra the priest arose and said: You were faithless and took foreign women in
 [https://torahapp.org/share/book/Ezra/r/10:11](https://torahapp.org/share/book/Ezra/r/10:11)
 
 
-וְעַתָּ֗ה תְּנ֥וּ תוֹדָ֛ה לַיהֹוָ֥ה אֱלֹהֵֽי־אֲבֹתֵיכֶ֖ם וַעֲשׂ֣וּ רְצוֹנ֑וֹ וְהִבָּֽדְלוּ֙ מֵעַמֵּ֣י הָאָ֔רֶץ וּמִן־הַנָּשִׁ֖ים הַנׇּכְרִיּֽוֹת׃{ס}
+וְעַתָּ֗ה תְּנ֥וּ תוֹדָ֛ה לַיהֹוָ֥ה אֱלֹהֵֽי־אֲבֹתֵיכֶ֖ם וַעֲשׂ֣וּ רְצוֹנ֑וֹ וְהִבָּֽדְלוּ֙ מֵעַמֵּ֣י הָאָ֔רֶץ וּמִן־הַנָּשִׁ֖ים הַנׇּכְרִיּֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4040,7 +4040,7 @@ But the people are many, and it is a time of rain, and they have no strength to 
 [https://torahapp.org/share/book/Ezra/r/10:14](https://torahapp.org/share/book/Ezra/r/10:14)
 
 
-יַֽעַמְדוּ־נָ֣א שָׂ֠רֵ֠ינוּ לְֽכׇל־הַקָּהָ֞ל וְכֹ֣ל**׀** אֲשֶׁ֣ר בֶּעָרֵ֗ינוּ הַהֹשִׁ֞יב נָשִׁ֤ים נׇכְרִיּוֹת֙ יָבֹא֙ לְעִתִּ֣ים מְזֻמָּנִ֔ים וְעִמָּהֶ֛ם זִקְנֵי־עִ֥יר וָעִ֖יר וְשֹׁפְטֶ֑יהָ עַ֠ד לְהָשִׁ֞יב חֲר֤וֹן אַף־אֱלֹהֵ֙ינוּ֙ מִמֶּ֔נּוּ עַ֖ד לַדָּבָ֥ר הַזֶּֽה׃{ס}
+יַֽעַמְדוּ־נָ֣א שָׂ֠רֵ֠ינוּ לְֽכׇל־הַקָּהָ֞ל וְכֹ֣ל **׀** אֲשֶׁ֣ר בֶּעָרֵ֗ינוּ הַהֹשִׁ֞יב נָשִׁ֤ים נׇכְרִיּוֹת֙ יָבֹא֙ לְעִתִּ֣ים מְזֻמָּנִ֔ים וְעִמָּהֶ֛ם זִקְנֵי־עִ֥יר וָעִ֖יר וְשֹׁפְטֶ֑יהָ עַ֠ד לְהָשִׁ֞יב חֲר֤וֹן אַף־אֱלֹהֵ֙ינוּ֙ מִמֶּ֔נּוּ עַ֖ד לַדָּבָ֥ר הַזֶּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4088,7 +4088,7 @@ And the sons of the exile did so [(as exhorted to do)], and there were set aside
 [https://torahapp.org/share/book/Ezra/r/10:17](https://torahapp.org/share/book/Ezra/r/10:17)
 
 
-וַיְכַלּ֣וּ בַכֹּ֔ל אֲנָשִׁ֕ים הַהֹשִׁ֖יבוּ נָשִׁ֣ים נׇכְרִיּ֑וֹת עַ֛ד י֥וֹם אֶחָ֖ד לַחֹ֥דֶשׁ הָרִאשֽׁוֹן׃{פ}
+וַיְכַלּ֣וּ בַכֹּ֔ל אֲנָשִׁ֕ים הַהֹשִׁ֖יבוּ נָשִׁ֣ים נׇכְרִיּ֑וֹת עַ֛ד י֥וֹם אֶחָ֖ד לַחֹ֥דֶשׁ הָרִאשֽׁוֹן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4120,7 +4120,7 @@ And there were found of the sons of the priests who had taken foreign women into
 [https://torahapp.org/share/book/Ezra/r/10:19](https://torahapp.org/share/book/Ezra/r/10:19)
 
 
-וַיִּתְּנ֥וּ יָדָ֖ם לְהוֹצִ֣יא נְשֵׁיהֶ֑ם וַאֲשֵׁמִ֥ים אֵֽיל־צֹ֖אן עַל־אַשְׁמָתָֽם׃{ס}
+וַיִּתְּנ֥וּ יָדָ֖ם לְהוֹצִ֣יא נְשֵׁיהֶ֑ם וַאֲשֵׁמִ֥ים אֵֽיל־צֹ֖אן עַל־אַשְׁמָתָֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4136,7 +4136,7 @@ And they took counsel to send away their wives, and they were made to bring (as 
 [https://torahapp.org/share/book/Ezra/r/10:20](https://torahapp.org/share/book/Ezra/r/10:20)
 
 
-וּמִבְּנֵ֣י אִמֵּ֔ר חֲנָ֖נִי וּזְבַדְיָֽה׃{ס}
+וּמִבְּנֵ֣י אִמֵּ֔ר חֲנָ֖נִי וּזְבַדְיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4152,7 +4152,7 @@ And ("there were found of the sons of the priests, etc."), of the sons of Immer:
 [https://torahapp.org/share/book/Ezra/r/10:21](https://torahapp.org/share/book/Ezra/r/10:21)
 
 
-וּמִבְּנֵ֖י חָרִ֑ם מַעֲשֵׂיָ֤ה וְאֵֽלִיָּה֙ וּֽשְׁמַֽעְיָ֔ה וִיחִיאֵ֖ל וְעֻזִּיָּֽה׃{ס}
+וּמִבְּנֵ֖י חָרִ֑ם מַעֲשֵׂיָ֤ה וְאֵֽלִיָּה֙ וּֽשְׁמַֽעְיָ֔ה וִיחִיאֵ֖ל וְעֻזִּיָּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4168,7 +4168,7 @@ And of the sons of Charim: Ma'aseyah and Eliyah and Shemayah and Yechiel and Uzi
 [https://torahapp.org/share/book/Ezra/r/10:22](https://torahapp.org/share/book/Ezra/r/10:22)
 
 
-וּמִבְּנֵ֖י פַּשְׁח֑וּר אֶלְיוֹעֵינַ֤י מַֽעֲשֵׂיָה֙ יִשְׁמָעֵ֣אל נְתַנְאֵ֔ל יוֹזָבָ֖ד וְאֶלְעָשָֽׂה׃{ס}
+וּמִבְּנֵ֖י פַּשְׁח֑וּר אֶלְיוֹעֵינַ֤י מַֽעֲשֵׂיָה֙ יִשְׁמָעֵ֣אל נְתַנְאֵ֔ל יוֹזָבָ֖ד וְאֶלְעָשָֽׂה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4184,7 +4184,7 @@ And of the sons of Pashchur: Elyoeinai, Ma'aseyah, Yishmael, Nethanel, Yozavad, 
 [https://torahapp.org/share/book/Ezra/r/10:23](https://torahapp.org/share/book/Ezra/r/10:23)
 
 
-וּמִֽן־הַלְוִיִּ֑ם יוֹזָבָ֣ד וְשִׁמְעִ֗י וְקֵֽלָיָה֙ ה֣וּא קְלִיטָ֔א פְּתַֽחְיָ֥ה יְהוּדָ֖ה וֶאֱלִיעֶֽזֶר׃{ס}
+וּמִֽן־הַלְוִיִּ֑ם יוֹזָבָ֣ד וְשִׁמְעִ֗י וְקֵֽלָיָה֙ ה֣וּא קְלִיטָ֔א פְּתַֽחְיָ֥ה יְהוּדָ֖ה וֶאֱלִיעֶֽזֶר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4200,7 +4200,7 @@ And of the Levites: Yozavad and Shim'i and Kelayah (the same as "K'lita"), Petha
 [https://torahapp.org/share/book/Ezra/r/10:24](https://torahapp.org/share/book/Ezra/r/10:24)
 
 
-וּמִן־הַמְשֹׁרְרִ֖ים אֶלְיָשִׁ֑יב וּמִן־הַשֹּׁ֣עֲרִ֔ים שַׁלֻּ֥ם וָטֶ֖לֶם וְאוּרִֽי׃{ס}
+וּמִן־הַמְשֹׁרְרִ֖ים אֶלְיָשִׁ֑יב וּמִן־הַשֹּׁ֣עֲרִ֔ים שַׁלֻּ֥ם וָטֶ֖לֶם וְאוּרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4216,7 +4216,7 @@ And of the singers, Elyashiv; and of the gatekeepers, Shalum and Telem and Uri.
 [https://torahapp.org/share/book/Ezra/r/10:25](https://torahapp.org/share/book/Ezra/r/10:25)
 
 
-וּמִֽיִּשְׂרָאֵ֑ל מִבְּנֵ֣י פַרְעֹ֡שׁ רַ֠מְיָ֠ה וְיִזִּיָּ֤ה וּמַלְכִּיָּה֙ וּמִיָּמִ֣ן וְאֶלְעָזָ֔ר וּמַלְכִּיָּ֖ה וּבְנָיָֽה׃{ס}
+וּמִֽיִּשְׂרָאֵ֑ל מִבְּנֵ֣י פַרְעֹ֡שׁ רַ֠מְיָ֠ה וְיִזִּיָּ֤ה וּמַלְכִּיָּה֙ וּמִיָּמִ֣ן וְאֶלְעָזָ֔ר וּמַלְכִּיָּ֖ה וּבְנָיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4232,7 +4232,7 @@ And of Israel: Of the sons of Parosh, Ramyah and Yiziyah and Malkiyah and Miyami
 [https://torahapp.org/share/book/Ezra/r/10:26](https://torahapp.org/share/book/Ezra/r/10:26)
 
 
-וּמִבְּנֵ֖י עֵילָ֑ם מַתַּנְיָ֤ה זְכַרְיָה֙ וִיחִיאֵ֣ל וְעַבְדִּ֔י וִירֵמ֖וֹת וְאֵלִיָּֽה׃{ס}
+וּמִבְּנֵ֖י עֵילָ֑ם מַתַּנְיָ֤ה זְכַרְיָה֙ וִיחִיאֵ֣ל וְעַבְדִּ֔י וִירֵמ֖וֹת וְאֵלִיָּֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4248,7 +4248,7 @@ And of the sons of Eilam: Matanyah, Zecharyah and Yechiel and Avdi and Yeremoth 
 [https://torahapp.org/share/book/Ezra/r/10:27](https://torahapp.org/share/book/Ezra/r/10:27)
 
 
-וּמִבְּנֵ֖י זַתּ֑וּא אֶלְיוֹעֵנַ֤י אֶלְיָשִׁיב֙ מַתַּנְיָ֣ה וִֽירֵמ֔וֹת וְזָבָ֖ד וַעֲזִיזָֽא׃{ס}
+וּמִבְּנֵ֖י זַתּ֑וּא אֶלְיוֹעֵנַ֤י אֶלְיָשִׁיב֙ מַתַּנְיָ֣ה וִֽירֵמ֔וֹת וְזָבָ֖ד וַעֲזִיזָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4264,7 +4264,7 @@ And of the sons of Zatu: Elyoeinai, Elyashiv, Matanyah, and Yeremoth and Zavad a
 [https://torahapp.org/share/book/Ezra/r/10:28](https://torahapp.org/share/book/Ezra/r/10:28)
 
 
-וּמִבְּנֵ֖י בֵּבָ֑י יְהוֹחָנָ֥ן חֲנַנְיָ֖ה זַבַּ֥י עַתְלָֽי׃{ס}
+וּמִבְּנֵ֖י בֵּבָ֑י יְהוֹחָנָ֥ן חֲנַנְיָ֖ה זַבַּ֥י עַתְלָֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4280,7 +4280,7 @@ And of the sons of Bevai: Jonathan, Chananiah, Zabbai, Athlai.
 [https://torahapp.org/share/book/Ezra/r/10:29](https://torahapp.org/share/book/Ezra/r/10:29)
 
 
-וּמִבְּנֵ֖י בָּנִ֑י מְשֻׁלָּ֤ם מַלּוּךְ֙ וַעֲדָיָ֔ה יָשׁ֖וּב וּשְׁאָ֥ל (ירמות) [וְרָמֽוֹת]׃{ס}
+וּמִבְּנֵ֖י בָּנִ֑י מְשֻׁלָּ֤ם מַלּוּךְ֙ וַעֲדָיָ֔ה יָשׁ֖וּב וּשְׁאָ֥ל (ירמות) [וְרָמֽוֹת]׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4296,7 +4296,7 @@ And of the sons of Bani: Meshulam, Maluch, and Adayah, Yashuv, Sha'al, Yeramoth.
 [https://torahapp.org/share/book/Ezra/r/10:30](https://torahapp.org/share/book/Ezra/r/10:30)
 
 
-וּמִבְּנֵ֛י פַּחַ֥ת מוֹאָ֖ב עַדְנָ֣א וּכְלָ֑ל בְּנָיָ֤ה מַעֲשֵׂיָה֙ מַתַּנְיָ֣ה בְצַלְאֵ֔ל וּבִנּ֖וּי וּמְנַשֶּֽׁה׃{ס}
+וּמִבְּנֵ֛י פַּחַ֥ת מוֹאָ֖ב עַדְנָ֣א וּכְלָ֑ל בְּנָיָ֤ה מַעֲשֵׂיָה֙ מַתַּנְיָ֣ה בְצַלְאֵ֔ל וּבִנּ֖וּי וּמְנַשֶּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4312,7 +4312,7 @@ And of the sons of Pachath: Moav, Adna, Chelal, Benayah, Ma'aseyah, Matanyah, Be
 [https://torahapp.org/share/book/Ezra/r/10:31](https://torahapp.org/share/book/Ezra/r/10:31)
 
 
-וּבְנֵ֖י חָרִ֑ם אֱלִיעֶ֧זֶר יִשִּׁיָּ֛ה מַלְכִּיָּ֖ה שְׁמַֽעְיָ֥ה שִׁמְעֽוֹן׃{ס}
+וּבְנֵ֖י חָרִ֑ם אֱלִיעֶ֧זֶר יִשִּׁיָּ֛ה מַלְכִּיָּ֖ה שְׁמַֽעְיָ֥ה שִׁמְעֽוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4328,7 +4328,7 @@ And the sons of Charim: Eliezer, Yeshiyah, Malkiyah, Shemayah, Shimon,
 [https://torahapp.org/share/book/Ezra/r/10:32](https://torahapp.org/share/book/Ezra/r/10:32)
 
 
-בִּנְיָמִ֥ן מַלּ֖וּךְ שְׁמַרְיָֽה׃{ס}
+בִּנְיָמִ֥ן מַלּ֖וּךְ שְׁמַרְיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4344,7 +4344,7 @@ Binyamin, Maluch, Shemaryah.
 [https://torahapp.org/share/book/Ezra/r/10:33](https://torahapp.org/share/book/Ezra/r/10:33)
 
 
-מִבְּנֵ֖י חָשֻׁ֑ם מַתְּנַ֤י מַתַּתָּה֙ זָבָ֣ד אֱלִיפֶ֔לֶט יְרֵמַ֥י מְנַשֶּׁ֖ה שִׁמְעִֽי׃{ס}
+מִבְּנֵ֖י חָשֻׁ֑ם מַתְּנַ֤י מַתַּתָּה֙ זָבָ֣ד אֱלִיפֶ֔לֶט יְרֵמַ֥י מְנַשֶּׁ֖ה שִׁמְעִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4360,7 +4360,7 @@ Of the sons of Chashum: Matnai, Matatah, Zavad, Elifelet, Yereimai, Menasheh, Sh
 [https://torahapp.org/share/book/Ezra/r/10:34](https://torahapp.org/share/book/Ezra/r/10:34)
 
 
-מִבְּנֵ֣י בָנִ֔י מַעֲדַ֥י עַמְרָ֖ם וְאוּאֵֽל׃{ס}
+מִבְּנֵ֣י בָנִ֔י מַעֲדַ֥י עַמְרָ֖ם וְאוּאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4376,7 +4376,7 @@ Of the sons of Bani: Ma'adai, Amram, and Uel,
 [https://torahapp.org/share/book/Ezra/r/10:35](https://torahapp.org/share/book/Ezra/r/10:35)
 
 
-בְּנָיָ֥ה בֵדְיָ֖ה (כלוהי) [כְּלֽוּהוּ]׃{ס}
+בְּנָיָ֥ה בֵדְיָ֖ה (כלוהי) [כְּלֽוּהוּ]׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4392,7 +4392,7 @@ Benayah, Bedyah, Keluhu,
 [https://torahapp.org/share/book/Ezra/r/10:36](https://torahapp.org/share/book/Ezra/r/10:36)
 
 
-וַנְיָ֥ה מְרֵמ֖וֹת אֶלְיָשִֽׁיב׃{ס}
+וַנְיָ֥ה מְרֵמ֖וֹת אֶלְיָשִֽׁיב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4408,7 +4408,7 @@ Vanyah, Meremoth, Elyashiv,
 [https://torahapp.org/share/book/Ezra/r/10:37](https://torahapp.org/share/book/Ezra/r/10:37)
 
 
-מַתַּנְיָ֥ה מַתְּנַ֖י (ויעשו) [וְיַעֲשָֽׂי]׃{ס}
+מַתַּנְיָ֥ה מַתְּנַ֖י (ויעשו) [וְיַעֲשָֽׂי]׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4424,7 +4424,7 @@ Matanyah, Matnai, and Ya'asai,
 [https://torahapp.org/share/book/Ezra/r/10:38](https://torahapp.org/share/book/Ezra/r/10:38)
 
 
-וּבָנִ֥י וּבִנּ֖וּי שִׁמְעִֽי׃{ס}
+וּבָנִ֥י וּבִנּ֖וּי שִׁמְעִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4440,7 +4440,7 @@ and Bani and Binnui, Shim'i,
 [https://torahapp.org/share/book/Ezra/r/10:39](https://torahapp.org/share/book/Ezra/r/10:39)
 
 
-וְשֶֽׁלֶמְיָ֥ה וְנָתָ֖ן וַעֲדָיָֽה׃{ס}
+וְשֶֽׁלֶמְיָ֥ה וְנָתָ֖ן וַעֲדָיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4456,7 +4456,7 @@ and Shelemyah and Nathan and Adayah,
 [https://torahapp.org/share/book/Ezra/r/10:40](https://torahapp.org/share/book/Ezra/r/10:40)
 
 
-מַכְנַדְבַ֥י שָׁשַׁ֖י שָׁרָֽי׃{ס}
+מַכְנַדְבַ֥י שָׁשַׁ֖י שָׁרָֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4472,7 +4472,7 @@ Machnadvai, Shashai, Sarai,
 [https://torahapp.org/share/book/Ezra/r/10:41](https://torahapp.org/share/book/Ezra/r/10:41)
 
 
-עֲזַרְאֵ֥ל וְשֶׁלֶמְיָ֖הוּ שְׁמַרְיָֽה׃{ס}
+עֲזַרְאֵ֥ל וְשֶׁלֶמְיָ֖הוּ שְׁמַרְיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4488,7 +4488,7 @@ Azarel and Shelemyahu, Shemaryah,
 [https://torahapp.org/share/book/Ezra/r/10:42](https://torahapp.org/share/book/Ezra/r/10:42)
 
 
-שַׁלּ֥וּם אֲמַרְיָ֖ה יוֹסֵֽף׃{ס}
+שַׁלּ֥וּם אֲמַרְיָ֖ה יוֹסֵֽף׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4520,7 +4520,7 @@ Of the sons of Nevo: Yeiel, Matithyah, Zavad, Zevina, Yaadai and Yoel, Benayah.
 [https://torahapp.org/share/book/Ezra/r/10:44](https://torahapp.org/share/book/Ezra/r/10:44)
 
 
-כׇּל־אֵ֕לֶּה (נשאי) [נָשְׂא֖וּ] נָשִׁ֣ים נׇכְרִיּ֑וֹת וְיֵ֣שׁ מֵהֶ֣ם נָשִׁ֔ים וַיָּשִׂ֖ימוּ בָּנִֽים׃{פ}
+כׇּל־אֵ֕לֶּה (נשאי) [נָשְׂא֖וּ] נָשִׁ֣ים נׇכְרִיּ֑וֹת וְיֵ֣שׁ מֵהֶ֣ם נָשִׁ֔ים וַיָּשִׂ֖ימוּ בָּנִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**

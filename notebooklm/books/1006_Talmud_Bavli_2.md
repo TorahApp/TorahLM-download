@@ -564,7 +564,7 @@ Rav Ashi **said to them: Are you speaking of artifice? This is artifice** employ
 **מַתְנִי׳** נוֹתְנִין מַיִם עַל גַּבֵּי הַשְּׁמָרִים בִּשְׁבִיל שֶׁיִּצּוֹלּוּ. וּמְסַנְּנִין אֶת הַיַּיִן בְּסוּדָרִין וּבִכְפִיפָה מִצְרִית.
 
 
-**MISHNA:** **One may pour water over sediment** that is in a strainer on Shabbat **so that it will become clear** and clean. **And** similarly, **one may filter wine through cloths and through an Egyptian basket** made from palm leaves. Since these liquids are drinkable even without filtering, doing so does not violate the prohibition of selecting.
+**MISHNA: One may pour water over sediment** that is in a strainer on Shabbat **so that it will become clear** and clean. **And** similarly, **one may filter wine through cloths and through an Egyptian basket** made from palm leaves. Since these liquids are drinkable even without filtering, doing so does not violate the prohibition of selecting.
 
 
 ###### Shabbat 139b:11
@@ -586,7 +586,7 @@ Rav Ashi **said to them: Are you speaking of artifice? This is artifice** employ
 **גְּמָ׳** אָמַר זְעֵירִי: נוֹתֵן אָדָם יַיִן צָלוּל וּמַיִם צְלוּלִין לְתוֹךְ הַמְשַׁמֶּרֶת בְּשַׁבָּת וְאֵינוֹ חוֹשֵׁשׁ, אֲבָל עֲכוּרִין — לָא.
 
 
-**GEMARA:** **Ze’iri said: A person may place clear wine and clear water into a strainer on Shabbat, and he need not be concerned** over the prohibition of selecting, as the wine is drinkable even without this filtering. **However,** doing so with **murky** liquids, **no,** one may not strain them.
+**GEMARA: Ze’iri said: A person may place clear wine and clear water into a strainer on Shabbat, and he need not be concerned** over the prohibition of selecting, as the wine is drinkable even without this filtering. **However,** doing so with **murky** liquids, **no,** one may not strain them.
 
 
 ###### Shabbat 139b:13
@@ -787,7 +787,7 @@ We also learned in the mishna: **One may prepare *anumlin* on Shabbat. The Sages
 **מַתְנִי׳** אֵין שׁוֹרִין אֶת הַחִילְתִּית בְּפוֹשְׁרִין, אֲבָל נוֹתֵן לְתוֹךְ הַחוֹמֶץ. וְאֵין שׁוֹלִין אֶת הַכַּרְשִׁינִין וְלֹא שָׁפִין אוֹתָן, אֲבָל נוֹתֵן לְתוֹךְ הַכְּבָרָה אוֹ לְתוֹךְ הַכַּלְכָּלָה.
 
 
-**MISHNA:** **One may not soak asafoetida in lukewarm water** to prepare a medicinal drink from it; **however, one may place** it **into vinegar** like a standard spice. **And one may not soak vetches** in water in order to separate them from their chaff, **nor rub them** by hand so as to remove their chaff. **However, one may place** them **into a sieve or into a basket,** and if the chaff gets removed, so be it.
+**MISHNA: One may not soak asafoetida in lukewarm water** to prepare a medicinal drink from it; **however, one may place** it **into vinegar** like a standard spice. **And one may not soak vetches** in water in order to separate them from their chaff, **nor rub them** by hand so as to remove their chaff. **However, one may place** them **into a sieve or into a basket,** and if the chaff gets removed, so be it.
 
 
 ###### Shabbat 140a:12
@@ -809,7 +809,7 @@ We also learned in the mishna: **One may prepare *anumlin* on Shabbat. The Sages
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שָׁרָה, מַאי? תַּרְגְּמָא רַב אַדָּא נַרְשָׁאָה קַמֵּיהּ דְּרַב יוֹסֵף: שָׁרָה — חַיָּיב חַטָּאת.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **If one** unwittingly **soaked** asafoetida on Shabbat, **what** is the *halakha*? **Rav Adda from** the city of **Naresh interpreted it before Rav Yosef: If one soaked** it, **he is liable** to bring **a sin-offering.**
+**GEMARA: A dilemma was raised before** the Sages: **If one** unwittingly **soaked** asafoetida on Shabbat, **what** is the *halakha*? **Rav Adda from** the city of **Naresh interpreted it before Rav Yosef: If one soaked** it, **he is liable** to bring **a sin-offering.**
 
 
 ###### Shabbat 140a:14
@@ -1153,7 +1153,7 @@ We learned in the mishna: **One may not soak vetches** in water in order to sepa
 **מַתְנִי׳** גּוֹרְפִין מִלִּפְנֵי הַפַּטָּם וּמְסַלְּקִין לִצְדָדִין מִפְּנֵי הָרְעִי, דִּבְרֵי רַבִּי דּוֹסָא, וַחֲכָמִים אוֹסְרִין. נוֹטְלִין מִלִּפְנֵי בְּהֵמָה זוֹ וְנוֹתְנִין לִפְנֵי בְּהֵמָה זוֹ בְּשַׁבָּת.
 
 
-**MISHNA:** **One may sweep** hay **from before an animal that is being fattened, and one may move** hay **to the sides for an animal that grazes** on its own in the field (Rabbeinu Ḥananel); this is **the statement of Rabbi Dosa. And the Rabbis prohibit** doing so. **One may take** hay **from before this animal and place it before that animal on Shabbat.**
+**MISHNA: One may sweep** hay **from before an animal that is being fattened, and one may move** hay **to the sides for an animal that grazes** on its own in the field (Rabbeinu Ḥananel); this is **the statement of Rabbi Dosa. And the Rabbis prohibit** doing so. **One may take** hay **from before this animal and place it before that animal on Shabbat.**
 
 
 ###### Shabbat 140b:21
@@ -1164,7 +1164,7 @@ We learned in the mishna: **One may not soak vetches** in water in order to sepa
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבָּנַן אַרֵישָׁא פְּלִיגִי, אוֹ אַסֵּיפָא פְּלִיגִי, אוֹ אַתַּרְוַיְיהוּ פְּלִיגִי?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Do **the Rabbis,** who are stringent, **disagree with the first clause** of Rabbi Dosa’s statement, **or** do **they disagree with the latter** clause of the mishna, **or** do **they disagree with both** clauses?
+**GEMARA: A dilemma was raised before** the Sages: Do **the Rabbis,** who are stringent, **disagree with the first clause** of Rabbi Dosa’s statement, **or** do **they disagree with the latter** clause of the mishna, **or** do **they disagree with both** clauses?
 
 
 ###### Shabbat 140b:22
@@ -1640,7 +1640,7 @@ The Gemara answers: **That** *baraita* **is** the opinion of **Rabbi Yehuda in t
 מַתְנִי׳ **נוֹטֵל אָדָם אֶת בְּנוֹ** וְהָאֶבֶן בְּיָדוֹ. וְכַלְכַּלָּה וְהָאֶבֶן בְּתוֹכָהּ. וּמְטַלְטְלִין תְּרוּמָה טְמֵאָה עִם הַטְּהוֹרָה, וְעִם הַחוּלִּין.
 
 
-**MISHNA:** **A person may take his son** in his hands on Shabbat, **and** even though there **is a stone,** which is a set-aside item, **in** the child’s **hand,** it is not prohibited to pick up the child. **And** it is permissible to take **a basket with a stone inside it** on Shabbat. **And one may move ritually impure *teruma*,** which may not be eaten and is set-aside, **with ritually pure** *teruma,* **as well as with non-sacred** produce.
+**MISHNA: A person may take his son** in his hands on Shabbat, **and** even though there **is a stone,** which is a set-aside item, **in** the child’s **hand,** it is not prohibited to pick up the child. **And** it is permissible to take **a basket with a stone inside it** on Shabbat. **And one may move ritually impure *teruma*,** which may not be eaten and is set-aside, **with ritually pure** *teruma,* **as well as with non-sacred** produce.
 
 
 ###### Shabbat 141b:20
@@ -1662,7 +1662,7 @@ The Gemara answers: **That** *baraita* **is** the opinion of **Rabbi Yehuda in t
 **גְּמָ׳** אָמַר רָבָא: הוֹצִיא תִּינוֹק חַי וְכִיס תָּלוּי בְּצַוָּארוֹ — חַיָּיב מִשּׁוּם כִּיס. תִּינוֹק מֵת וְכִיס תָּלוּי לוֹ בְּצַוָּארוֹ — פָּטוּר.
 
 
-**GEMARA:** **Rava said:** If one **carried out a living baby** to the public domain on Shabbat, **and** the baby had **a purse** that **was hanging** around **his neck, he is liable for** carrying out **the purse.** However, one who carried out **a dead baby, with a purse hanging** around **his neck, is exempt.**
+**GEMARA: Rava said:** If one **carried out a living baby** to the public domain on Shabbat, **and** the baby had **a purse** that **was hanging** around **his neck, he is liable for** carrying out **the purse.** However, one who carried out **a dead baby, with a purse hanging** around **his neck, is exempt.**
 
 
 ###### Shabbat 141b:22
@@ -2020,7 +2020,7 @@ With regard to **coins that are on a cushion, he shakes the cushion and** the co
 **גְּמָ׳** אָמַר רַב הוּנָא אָמַר רַב: לֹא שָׁנוּ אֶלָּא בְּשׁוֹכֵחַ, אֲבָל בְּמַנִּיחַ — נַעֲשָׂה בָּסִיס לְדָבָר הָאָסוּר.
 
 
-**GEMARA:** **Rav Huna said** that **Rav said: They only taught** this *halakha* with regard to a stone in a case **where one forgets** the stone on the barrel. **However, if he places** the stone on the barrel, the barrel **becomes a base for a prohibited object,** which itself may not be moved throughout Shabbat.
+**GEMARA: Rav Huna said** that **Rav said: They only taught** this *halakha* with regard to a stone in a case **where one forgets** the stone on the barrel. **However, if he places** the stone on the barrel, the barrel **becomes a base for a prohibited object,** which itself may not be moved throughout Shabbat.
 
 
 ###### Shabbat 142b:6
@@ -2224,7 +2224,7 @@ The Gemara adds: **So too, it is reasonable** to say **that Rava holds in accord
 **מַתְנִי׳** בֵּית שַׁמַּאי אוֹמְרִים: מַעֲבִירִין מֵעַל הַשֻּׁלְחָן עֲצָמוֹת וּקְלִיפִּין. וּבֵית הִלֵּל אוֹמְרִים: מְסַלֵּק אֶת הַטַּבְלָא כּוּלָּהּ וּמְנַעֲרָהּ.
 
 
-**MISHNA:** **Beit Shammai say: One** may **clear bones and shells** left from the Shabbat meal **from the table** with his hand. **And Beit Hillel say: One** may **remove the entire board [*tavla*]** that is the table surface **and shake** the bones and shells off of **it,** but he may not lift them with his hand because they are set-aside and may not be moved.
+**MISHNA: Beit Shammai say: One** may **clear bones and shells** left from the Shabbat meal **from the table** with his hand. **And Beit Hillel say: One** may **remove the entire board [*tavla*]** that is the table surface **and shake** the bones and shells off of **it,** but he may not lift them with his hand because they are set-aside and may not be moved.
 
 
 ###### Shabbat 143a:4
@@ -2257,7 +2257,7 @@ With regard to **a sponge, if it has leather** as **a handle, one may wipe** the
 **גְּמָ׳** אָמַר רַב נַחְמָן: אָנוּ אֵין לָנוּ אֶלָּא: בֵּית שַׁמַּאי כְּרַבִּי יְהוּדָה, וּבֵית הִלֵּל כְּרַבִּי שִׁמְעוֹן.
 
 
-**GEMARA:** **Rav Naḥman said:** Reverse the two opinions, as **we have only Beit Shammai in accordance with** the opinion of **Rabbi Yehuda,** who prohibits moving set-aside items, **and Beit Hillel in accordance with** the opinion of **Rabbi Shimon,** who permits doing so.
+**GEMARA: Rav Naḥman said:** Reverse the two opinions, as **we have only Beit Shammai in accordance with** the opinion of **Rabbi Yehuda,** who prohibits moving set-aside items, **and Beit Hillel in accordance with** the opinion of **Rabbi Shimon,** who permits doing so.
 
 
 ###### Shabbat 143a:7
@@ -2378,7 +2378,7 @@ The Gemara relates that **Shmuel** would **carry them along with bread.** The le
 **גְּמָ׳** תָּנָא: לֹא יִסְפּוֹג בְּיַיִן וְלֹא יְטַפֵּחַ בְּשֶׁמֶן, שֶׁלֹּא יַעֲשֶׂה כְּדֶרֶךְ שֶׁהוּא עוֹשֶׂה בַּחוֹל. תָּנוּ רַבָּנַן: נִתְפַּזְּרוּ לוֹ פֵּירוֹת בֶּחָצֵר — מְלַקֵּט עַל יָד עַל יָד, וְאוֹכֵל, אֲבָל לֹא לְתוֹךְ הַסַּל וְלֹא לְתוֹךְ הַקּוּפָּה, שֶׁלֹּא יַעֲשֶׂה כְּדֶרֶךְ שֶׁהוּא עוֹשֶׂה בַּחוֹל.
 
 
-**GEMARA:** **It was taught** in the *Tosefta*: **One may not soak up wine and** one **may not collect oil** in his hand, so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week. The Sages taught** in a *baraita*: If **one’s fruit was scattered in a courtyard** on Shabbat, **one may collect them from hand to hand,** a little at a time, **and eat** them immediately. **However,** one may **not** collect them **into a basket or into a box,** so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week.**
+**GEMARA: It was taught** in the *Tosefta*: **One may not soak up wine and** one **may not collect oil** in his hand, so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week. The Sages taught** in a *baraita*: If **one’s fruit was scattered in a courtyard** on Shabbat, **one may collect them from hand to hand,** a little at a time, **and eat** them immediately. **However,** one may **not** collect them **into a basket or into a box,** so **that one will not conduct** himself on Shabbat **in the manner that he conducts** himself **during the week.**
 
 
 ###### Shabbat 143b:3
@@ -2896,7 +2896,7 @@ We learned in the mishna that according to Rabbi Eliezer, honey that flows on it
 **מַתְנִי׳** כׇּל שֶׁבָּא בְּחַמִּין מֵעֶרֶב שַׁבָּת — שׁוֹרִין אוֹתוֹ בְּחַמִּין בְּשַׁבָּת. וְכׇל שֶׁלֹּא בָּא בְּחַמִּין מֵעֶרֶב שַׁבָּת — מְדִיחִין אוֹתוֹ בְּחַמִּין בַּשַּׁבָּת, חוּץ מִן הַמָּלִיחַ הַיָּשָׁן וְדָגִים מְלוּחִין קְטַנִּים וְקוֹלְיָיס הָאִיסְפְּנִין, שֶׁהַדָּחָתָן זוֹ הִיא גְּמַר מְלַאכְתָּן.
 
 
-**MISHNA:** **Any** salted food item **that was** already **placed in hot water,** i.e., cooked, **before Shabbat, one may soak it in hot water** even **on Shabbat. And anything that was not placed in hot water before Shabbat, one may rinse it in hot water on Shabbat** but may not soak it, **with the exception of old salted** fish **and small salted fish and** the ***kolyas ha’ispanin*** fish, **for which rinsing** with hot water **itself is completion of the prohibited labor** of cooking.
+**MISHNA: Any** salted food item **that was** already **placed in hot water,** i.e., cooked, **before Shabbat, one may soak it in hot water** even **on Shabbat. And anything that was not placed in hot water before Shabbat, one may rinse it in hot water on Shabbat** but may not soak it, **with the exception of old salted** fish **and small salted fish and** the ***kolyas ha’ispanin*** fish, **for which rinsing** with hot water **itself is completion of the prohibited labor** of cooking.
 
 
 ###### Shabbat 145b:7
@@ -3042,7 +3042,7 @@ The Gemara points out that this opinion **disagrees with Rabbi Abba bar Kahana, 
 **מַתְנִי׳** שׁוֹבֵר אָדָם אֶת הֶחָבִית לֶאֱכוֹל הֵימֶנָּה גְּרוֹגְרוֹת וּבִלְבַד שֶׁלֹּא יִתְכַּוֵּין לַעֲשׂוֹת כְּלִי. וְאֵין נוֹקְבִין מְגוּפָה שֶׁל חָבִית, דִּבְרֵי רַבִּי יְהוּדָה. וַחֲכָמִים מַתִּירִין, וְלֹא יִקְּבֶנָּה מִצִּדָּהּ. וְאִם הָיְתָה נְקוּבָה, לֹא יִתֵּן עָלֶיהָ שַׁעֲוָה, מִפְּנֵי שֶׁהוּא מְמָרֵחַ. אָמַר רַבִּי יְהוּדָה: מַעֲשֶׂה בָּא לִפְנֵי רַבָּן יוֹחָנָן בֶּן זַכַּאי בַּעֲרָב, וְאָמַר: חוֹשְׁשַׁנִי לוֹ מֵחַטָּאת.
 
 
-**MISHNA:** **A person may break a barrel** on Shabbat in order **to eat dried figs from it, provided he does not intend to make a vessel. And one may not perforate the plug of a barrel** to extract wine from it; rather, one must remove the plug entirely to avoid creating a new opening for the barrel. This is **the statement of Rabbi Yehuda. And the Rabbis permit** puncturing the plug, but they too restrict this leniency and say that **one may not perforate** the plug of the barrel **on its side. And if it was** already **perforated, one may not apply wax to it** to seal the hole, **because** in doing so **he spreads** the wax evenly on the barrel and thereby violates the prohibited labor of smoothing. **Rabbi Yehuda said: An incident** of that kind **came before Rabban Yoḥanan ben Zakkai in** the city of **Arav, and he said: I am concerned for him,** because he may be liable **to** bring **a sin-offering** as a result of this.
+**MISHNA: A person may break a barrel** on Shabbat in order **to eat dried figs from it, provided he does not intend to make a vessel. And one may not perforate the plug of a barrel** to extract wine from it; rather, one must remove the plug entirely to avoid creating a new opening for the barrel. This is **the statement of Rabbi Yehuda. And the Rabbis permit** puncturing the plug, but they too restrict this leniency and say that **one may not perforate** the plug of the barrel **on its side. And if it was** already **perforated, one may not apply wax to it** to seal the hole, **because** in doing so **he spreads** the wax evenly on the barrel and thereby violates the prohibited labor of smoothing. **Rabbi Yehuda said: An incident** of that kind **came before Rabban Yoḥanan ben Zakkai in** the city of **Arav, and he said: I am concerned for him,** because he may be liable **to** bring **a sin-offering** as a result of this.
 
 
 ###### Shabbat 146a:4
@@ -3053,7 +3053,7 @@ The Gemara points out that this opinion **disagrees with Rabbi Abba bar Kahana, 
 **גְּמָ׳** אָמַר רַבִּי אוֹשַׁעְיָא: לֹא שָׁנוּ אֶלָּא דְּרוּסוֹת, אֲבָל מְפוֹרָדוֹת — לֹא. וּמְפוֹרָדוֹת לֹא?
 
 
-**GEMARA:** **Rabbi Oshaya said: They only taught** that it is permitted to break open a barrel when the figs were **pressed** together. This is because in that case it is permissible to use a utensil to separate the figs, that utensil may also be utilized to break open the barrel. **However,** if the figs were already **separated,** it is **not** permitted to handle a utensil for the sole purpose of breaking the barrel. The Gemara asks: **And** is it **not** permitted to break the barrel for **separated** figs?
+**GEMARA: Rabbi Oshaya said: They only taught** that it is permitted to break open a barrel when the figs were **pressed** together. This is because in that case it is permissible to use a utensil to separate the figs, that utensil may also be utilized to break open the barrel. **However,** if the figs were already **separated,** it is **not** permitted to handle a utensil for the sole purpose of breaking the barrel. The Gemara asks: **And** is it **not** permitted to break the barrel for **separated** figs?
 
 
 ###### Shabbat 146a:5
@@ -3265,7 +3265,7 @@ The Gemara points out that **this** opinion attributed **to Rav was not stated e
 **מַתְנִי׳** נוֹתְנִין תַּבְשִׁיל לְתוֹךְ הַבּוֹר בִּשְׁבִיל שֶׁיְּהֵא שָׁמוּר, וְאֶת הַמַּיִם הַיָּפִים בָּרָעִים, בִּשְׁבִיל שֶׁיִּצָּנוּ. וְאֶת הַצּוֹנֵן בַּחַמָּה בִּשְׁבִיל שֶׁיֵּחַמּוּ. מִי שֶׁנָּשְׁרוּ כֵּלָיו בַּדֶּרֶךְ בַּמַּיִם — מְהַלֵּךְ בָּהֶן וְאֵינוֹ חוֹשֵׁשׁ. הִגִּיעַ לֶחָצֵר הַחִיצוֹנָה — שׁוֹטְחָן בַּחַמָּה, אֲבָל לֹא כְּנֶגֶד הָעָם.
 
 
-**MISHNA:** **One may place a** cooked **dish into an** empty **pit** on Shabbat **so that it will be protected** from the heat, **and** similarly, one may place **good** potable **water** into a vessel and place the vessel **into bad,** non-potable water **so that** the potable water **will cool off. And** one may also place **cold water** out **in the sun so that** it **will be heated.** They also taught: **Someone whose garments fell into water** while walking **on the road may** replace them and continue to **walk** wearing **them and need not be concerned** about violating the prohibitions against wringing or laundering. When he **reaches the outer courtyard** of a place where he can leave his clothes, **he spreads them in the sun** to dry, **but not opposite the masses,** as they will suspect him of laundering on Shabbat.
+**MISHNA: One may place a** cooked **dish into an** empty **pit** on Shabbat **so that it will be protected** from the heat, **and** similarly, one may place **good** potable **water** into a vessel and place the vessel **into bad,** non-potable water **so that** the potable water **will cool off. And** one may also place **cold water** out **in the sun so that** it **will be heated.** They also taught: **Someone whose garments fell into water** while walking **on the road may** replace them and continue to **walk** wearing **them and need not be concerned** about violating the prohibitions against wringing or laundering. When he **reaches the outer courtyard** of a place where he can leave his clothes, **he spreads them in the sun** to dry, **but not opposite the masses,** as they will suspect him of laundering on Shabbat.
 
 
 ###### Shabbat 146b:12
@@ -3433,7 +3433,7 @@ The Gemara relates that **Rabbi Yirmeya was sitting before Rabbi Zeira** and sho
 **מַתְנִי׳** הָרוֹחֵץ בְּמֵי מְעָרָה וּבְמֵי טְבֶרְיָא וְנִסְתַּפֵּג אֲפִילּוּ בְּעֶשֶׂר אֲלוֹנְטִיאוֹת — לֹא יְבִיאֵם בְּיָדוֹ. אֲבָל עֲשָׂרָה בְּנֵי אָדָם מִסְתַּפְּגִין בַּאֲלוּנְטִית אַחַת, פְּנֵיהֶם יְדֵיהֶם וְרַגְלֵיהֶם, וּמְבִיאִין אוֹתָן בְּיָדָן.
 
 
-**MISHNA:** **One who bathes** on Shabbat **in** a ritual bath formed by **cave water or in the water of Tiberias and dried himself even with ten towels may not carry them in his hand,** lest he forget that it is Shabbat and wring the water from them. **However, ten people may** use **one towel** to **dry their faces, hands, and feet, and may carry them in their hands.** Even though in this case the towel would be quite wet, it is permitted to handle the towel because there are several people present, and they will remind each other that it is prohibited to wring a towel on Shabbat.
+**MISHNA: One who bathes** on Shabbat **in** a ritual bath formed by **cave water or in the water of Tiberias and dried himself even with ten towels may not carry them in his hand,** lest he forget that it is Shabbat and wring the water from them. **However, ten people may** use **one towel** to **dry their faces, hands, and feet, and may carry them in their hands.** Even though in this case the towel would be quite wet, it is permitted to handle the towel because there are several people present, and they will remind each other that it is prohibited to wring a towel on Shabbat.
 
 
 ###### Shabbat 147a:12
@@ -3700,7 +3700,7 @@ Rav Yosef **said to him: What is your dilemma? We learned** in our mishna that *
 מַתְנִי׳ **שׁוֹאֵל** אָדָם מֵחֲבֵירוֹ כַּדֵּי יַיִן וְכַדֵּי שֶׁמֶן, וּבִלְבַד שֶׁלֹּא יֹאמַר לוֹ ״הַלְוֵינִי״. וְכֵן הָאִשָּׁה מֵחֲבֶירְתָּהּ כִּכָּרוֹת. וְאִם אֵינוֹ מַאֲמִינוֹ — מַנִּיחַ טַלִּיתוֹ אֶצְלוֹ, וְעוֹשֶׂה עִמּוֹ חֶשְׁבּוֹן לְאַחַר שַׁבָּת. וְכֵן עֶרֶב פֶּסַח בִּירוּשָׁלַיִם שֶׁחָל לִהְיוֹת בְּשַׁבָּת, מַנִּיחַ טַלִּיתוֹ אֶצְלוֹ, וְנוֹטֵל אֶת פִּסְחוֹ, וְעוֹשֶׂה עִמּוֹ חֶשְׁבּוֹן לְאַחַר יוֹם טוֹב.
 
 
-**MISHNA:** **One may borrow jugs of wine and jugs of oil from another** on Shabbat, **as long as one does not say** the following **to him: Loan me. And similarly, a woman** may borrow **from another loaves** of bread on Shabbat. **And if** the lender **does not trust him** that he will return them, the borrower **may leave his cloak with him** as collateral **and make** the proper **calculation with him after Shabbat. And similarly,** on **the eve of Passover in Jerusalem, when** it **occurs on Shabbat, one** who is procuring a Paschal lamb **may leave his cloak with him,** i.e., the person from whom he is purchasing it, **and take** the lamb to bring as **his Paschal lamb, and** then **make** the proper **calculation with him after the Festival.**
+**MISHNA: One may borrow jugs of wine and jugs of oil from another** on Shabbat, **as long as one does not say** the following **to him: Loan me. And similarly, a woman** may borrow **from another loaves** of bread on Shabbat. **And if** the lender **does not trust him** that he will return them, the borrower **may leave his cloak with him** as collateral **and make** the proper **calculation with him after Shabbat. And similarly,** on **the eve of Passover in Jerusalem, when** it **occurs on Shabbat, one** who is procuring a Paschal lamb **may leave his cloak with him,** i.e., the person from whom he is purchasing it, **and take** the lamb to bring as **his Paschal lamb, and** then **make** the proper **calculation with him after the Festival.**
 
 
 ###### Shabbat 148a:6
@@ -3945,7 +3945,7 @@ The Gemara questions the very basis of this discussion: **Did Rabbi Yoḥanan** 
 **מַתְנִי׳** מוֹנֶה אָדָם אֶת אוֹרְחָיו וְאֶת פַּרְפְּרוֹתָיו מִפִּיו, אֲבָל לֹא מִן הַכְּתָב. מֵפִיס אָדָם עִם בָּנָיו וְעִם בְּנֵי בֵיתוֹ עַל הַשּׁוּלְחָן, וּבִלְבַד שֶׁלֹּא יִתְכַּוֵּין לַעֲשׂוֹת מָנָה גְּדוֹלָה כְּנֶגֶד מָנָה קְטַנָּה. וּמְטִילִין חֲלָשִׁין עַל הַקֳּדָשִׁים בְּיוֹם טוֹב, אֲבָל לֹא עַל הַמָּנוֹת.
 
 
-**MISHNA:** **One may count his guests** who are coming to his meal **and his appetizers,** as long as he does so **from memory; but** one may **not** read them **from a written** list, the reason for which will be explained in the Gemara. **A person may draw lots with his children and family members at the table** on Shabbat, in order to determine who will receive which portion, **as long as he does not intend to set a large portion against a small portion** in such a lottery. Rather, the portions must be of equal size. **And one may cast lots** among the priests **for sanctified foods on a Festival, but not for the** specific **portions.**
+**MISHNA: One may count his guests** who are coming to his meal **and his appetizers,** as long as he does so **from memory; but** one may **not** read them **from a written** list, the reason for which will be explained in the Gemara. **A person may draw lots with his children and family members at the table** on Shabbat, in order to determine who will receive which portion, **as long as he does not intend to set a large portion against a small portion** in such a lottery. Rather, the portions must be of equal size. **And one may cast lots** among the priests **for sanctified foods on a Festival, but not for the** specific **portions.**
 
 
 
@@ -4306,7 +4306,7 @@ The Gemara cites another verse pertaining to Nebuchadnezzar: **“And surpassing
 **מַתְנִי׳** לֹא יִשְׂכּוֹר אָדָם פּוֹעֲלִים בְּשַׁבָּת. וְלֹא יֹאמַר אָדָם לַחֲבֵירוֹ לִשְׂכּוֹר לוֹ פּוֹעֲלִים. אֵין מַחְשִׁיכִין עַל הַתְּחוּם לִשְׂכּוֹר לוֹ פּוֹעֲלִים וּלְהָבִיא פֵּירוֹת, אֲבָל מַחְשִׁיךְ הוּא לִשְׁמוֹר, וּמֵבִיא פֵּירוֹת בְּיָדוֹ. כְּלָל אָמַר אַבָּא שָׁאוּל: כׇּל שֶׁאֲנִי זַכַּאי בַּאֲמִירָתוֹ — רַשַּׁאי אֲנִי לְהַחְשִׁיךְ עָלָיו.
 
 
-**MISHNA:** **A person may not hire workers on Shabbat** to work for him after Shabbat because even speaking about weekday matters is prohibited on Shabbat. Similarly, **a person may not tell another** on Shabbat **to hire workers for him. One may not** even **wait for nightfall at** the edge of **the Shabbat boundary** in order to leave the boundary immediately after Shabbat **to hire workers for himself or to bring produce** from his field. **But he may wait for nightfall** at the edge of the Shabbat boundary in order **to guard** his produce that is outside the Shabbat boundary, **and** he may then **bring produce** back **in his hand,** since he did not initially intend to wait at the edge of the boundary for this purpose. **Abba Shaul stated a** general **principle:** With regard to **anything that I am permitted to discuss** on Shabbat, **I am permitted to wait for nightfall** at the edge of the Shabbat boundary **for its sake.**
+**MISHNA: A person may not hire workers on Shabbat** to work for him after Shabbat because even speaking about weekday matters is prohibited on Shabbat. Similarly, **a person may not tell another** on Shabbat **to hire workers for him. One may not** even **wait for nightfall at** the edge of **the Shabbat boundary** in order to leave the boundary immediately after Shabbat **to hire workers for himself or to bring produce** from his field. **But he may wait for nightfall** at the edge of the Shabbat boundary in order **to guard** his produce that is outside the Shabbat boundary, **and** he may then **bring produce** back **in his hand,** since he did not initially intend to wait at the edge of the boundary for this purpose. **Abba Shaul stated a** general **principle:** With regard to **anything that I am permitted to discuss** on Shabbat, **I am permitted to wait for nightfall** at the edge of the Shabbat boundary **for its sake.**
 
 
 ###### Shabbat 150a:4
@@ -4620,7 +4620,7 @@ The Sages also said: **And** all agree that **one may wait for nightfall to atte
 **מַתְנִי׳** מַחְשִׁיכִין עַל הַתְּחוּם לְפַקֵּחַ עַל עִסְקֵי כַּלָּה, וְעַל עִסְקֵי הַמֵּת לְהָבִיא לוֹ אָרוֹן וְתַכְרִיכִים. גּוֹי שֶׁהֵבִיא חֲלִילִין בְּשַׁבָּת — לֹא יִסְפּוֹד בָּהֶן יִשְׂרָאֵל, אֶלָּא אִם כֵּן בָּאוּ מִמָּקוֹם קָרוֹב. עָשׂוּ לוֹ אָרוֹן וְחָפְרוּ לוֹ קֶבֶר — יִקָּבֵר בּוֹ יִשְׂרָאֵל. וְאִם בִּשְׁבִיל יִשְׂרָאֵל — לֹא יִקָּבֵר בּוֹ עוֹלָמִית.
 
 
-**MISHNA:** **One may wait for nightfall at the Shabbat boundary to attend to the needs of a bride and the needs of a corpse,** such as **to bring him a coffin and shrouds.** If **a gentile brought flutes on Shabbat** in order to play music during the eulogy and funeral procession, **a Jew may not eulogize with them** as accompaniment, **unless they were brought from a nearby location** within the Shabbat boundary and transporting them did not include any violation of *halakha*. If gentiles **made someone a coffin and dug him a grave** on Shabbat, and they then changed their minds and decided to give it to someone else, **a Jew may be buried in it. However, if it was** initially intended **for a Jew,** a Jew **may never be buried in it.**
+**MISHNA: One may wait for nightfall at the Shabbat boundary to attend to the needs of a bride and the needs of a corpse,** such as **to bring him a coffin and shrouds.** If **a gentile brought flutes on Shabbat** in order to play music during the eulogy and funeral procession, **a Jew may not eulogize with them** as accompaniment, **unless they were brought from a nearby location** within the Shabbat boundary and transporting them did not include any violation of *halakha*. If gentiles **made someone a coffin and dug him a grave** on Shabbat, and they then changed their minds and decided to give it to someone else, **a Jew may be buried in it. However, if it was** initially intended **for a Jew,** a Jew **may never be buried in it.**
 
 
 ###### Shabbat 151a:6
@@ -4686,7 +4686,7 @@ The mishna taught that if gentiles **made someone a coffin and dug him a grave**
 **מַתְנִי׳** עוֹשִׂין כׇּל צׇרְכֵי הַמֵּת: סָכִין וּמְדִיחִין אוֹתוֹ, וּבִלְבַד שֶׁלֹּא יָזִיז בּוֹ אֵבֶר. שׁוֹמְטִין אֶת הַכַּר מִתַּחְתָּיו, וּמְטִילִין אוֹתוֹ עַל הַחוֹל בִּשְׁבִיל
 
 
-**MISHNA:** **One may perform all of the needs of the dead** on Shabbat. **One may smear oil** on the body **and rinse it** with water, **and** all of this is permitted **provided that one does not move any of its limbs,** which would constitute a violation of the laws of set-aside objects. When necessary, **one may** also **remove a pillow from beneath it and** thereby **place it on** cold **sand in order**
+**MISHNA: One may perform all of the needs of the dead** on Shabbat. **One may smear oil** on the body **and rinse it** with water, **and** all of this is permitted **provided that one does not move any of its limbs,** which would constitute a violation of the laws of set-aside objects. When necessary, **one may** also **remove a pillow from beneath it and** thereby **place it on** cold **sand in order**
 
 
 
@@ -4755,7 +4755,7 @@ We learned in the mishna that one may attend to all the needs of the dead on Sha
 **מַתְנִי׳** אֵין מְעַצְּמִין אֶת הַמֵּת בַּשַּׁבָּת, וְלֹא בַּחוֹל עִם יְצִיאַת נֶפֶשׁ. וְהַמְעַצֵּים עִם יְצִיאַת הַנֶּפֶשׁ — הֲרֵי זֶה שׁוֹפֵךְ דָּמִים.
 
 
-**MISHNA:** **One may not shut** the eyes **of the dead on Shabbat** because the body is set-aside. **And one may not** shut the eyes even **on a weekday while the soul departs.** One must wait until the person has died. **And one who shuts** the eyes **while the soul departs is a murderer** because he has hastened the person’s death.
+**MISHNA: One may not shut** the eyes **of the dead on Shabbat** because the body is set-aside. **And one may not** shut the eyes even **on a weekday while the soul departs.** One must wait until the person has died. **And one who shuts** the eyes **while the soul departs is a murderer** because he has hastened the person’s death.
 
 
 ###### Shabbat 151b:7
@@ -4766,7 +4766,7 @@ We learned in the mishna that one may attend to all the needs of the dead on Sha
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַמְעַצְּמוֹ עִם יְצִיאַת הַנֶּפֶשׁ — הֲרֵי זֶה שׁוֹפֵךְ דָּמִים. מָשָׁל לְנֵר שֶׁכָּבָה וְהוֹלֶכֶת, אָדָם מַנִּיחַ אֶצְבָּעוֹ עָלֶיהָ — מִיָּד כָּבְתָה. תַּנְיָא, רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: הָרוֹצֶה שֶׁיִּתְעַצְּמוּ עֵינָיו שֶׁל מֵת — נוֹפֵחַ לוֹ יַיִן בְּחוֹטְמוֹ, וְנוֹתֵן שֶׁמֶן בֵּין רִיסֵי עֵינָיו, וְאוֹחֵז בִּשְׁנֵי גּוּדְלֵי רַגְלָיו, וְהֵן מִתְעַצְּמִין מֵאֲלֵיהֶן.
 
 
-**GEMARA:** **The Sages taught: One who shuts** a person’s eyes **while the soul departs is a murderer.** This is **analogous to a lamp that is gradually becoming extinguished** but could continue to burn a little longer. If **a person places his finger on it, it is immediately extinguished. It was taught** in a *baraita* that **Rabban Shimon ben Gamliel says: One who wants the eyes of a corpse to close should blow wine up its nose, and place oil between its eyelids, and grab hold of its two big toes, and** its eyes **will shut by themselves.**
+**GEMARA: The Sages taught: One who shuts** a person’s eyes **while the soul departs is a murderer.** This is **analogous to a lamp that is gradually becoming extinguished** but could continue to burn a little longer. If **a person places his finger on it, it is immediately extinguished. It was taught** in a *baraita* that **Rabban Shimon ben Gamliel says: One who wants the eyes of a corpse to close should blow wine up its nose, and place oil between its eyelids, and grab hold of its two big toes, and** its eyes **will shut by themselves.**
 
 
 ###### Shabbat 151b:8
@@ -5322,7 +5322,7 @@ Similarly, **Rabban Yoḥanan ben Zakkai said** the following story as **a parab
 מַתְנִי׳ **מִי שֶׁהֶחֱשִׁיךְ** בַּדֶּרֶךְ — נוֹתֵן כִּיסוֹ לְגוֹי, וְאִם אֵין עִמּוֹ גּוֹי — מַנִּיחוֹ עַל הַחֲמוֹר. הִגִּיעַ לֶחָצֵר הַחִיצוֹנָה — נוֹטֵל אֶת הַכֵּלִים הַנִּיטָּלִין בַּשַּׁבָּת. וְשֶׁאֵינָן נִיטָּלִין בַּשַּׁבָּת — מַתִּיר הַחֲבָלִים, וְהַשַּׂקִּין נוֹפְלִין (מֵאֲילֵיהֶם).
 
 
-**MISHNA:** **One** who was traveling on Shabbat eve and **night fell,** and Shabbat began while he was still **en route, gives his** money **pouch to a gentile** traveling with him. **And if there is no gentile with him he places it on the donkey.** Once **he reached the outer courtyard** of the city, where belongings can be securely placed, **he takes the vessels that may be moved on Shabbat** off the donkey. With regard to the vessels **that may not be moved on Shabbat, he unties the ropes** that attach his bags to the donkey, **and the bags** of vessels **fall on their own.**
+**MISHNA: One** who was traveling on Shabbat eve and **night fell,** and Shabbat began while he was still **en route, gives his** money **pouch to a gentile** traveling with him. **And if there is no gentile with him he places it on the donkey.** Once **he reached the outer courtyard** of the city, where belongings can be securely placed, **he takes the vessels that may be moved on Shabbat** off the donkey. With regard to the vessels **that may not be moved on Shabbat, he unties the ropes** that attach his bags to the donkey, **and the bags** of vessels **fall on their own.**
 
 
 ###### Shabbat 153a:12
@@ -5884,7 +5884,7 @@ The Gemara examines this statement: **The reason** for this distinction between 
 **מַתְנִי׳** מַתִּירִין פְּקִיעֵי עָמִיר לִפְנֵי בְּהֵמָה, וּמְפַסְפְּסִין אֶת הַכִּיפִין, אֲבָל לֹא אֶת הַזִּירִין. אֵין מְרַסְּקִין לֹא אֶת הַשַּׁחַת וְלֹא אֶת הֶחָרוּבִין לִפְנֵי בְּהֵמָה, בֵּין דַּקָּה וּבֵין גַּסָּה. רַבִּי יְהוּדָה מַתִּיר בֶּחָרוּבִין לַדַּקָּה.
 
 
-**MISHNA:** **One may untie *peki’in* of grain before an animal** on Shabbat, **and one may spread the *kifin* but not the *zirin*.** These terms will be explained in the Gemara. **One may not crush hay or carobs before an animal** on Shabbat in order to facilitate its eating. He may do so **neither** for a **small** animal **[*daka*] nor** for a **large** one. **Rabbi Yehuda permits** to do so **with carobs for a small** animal, because it can swallow the hard carobs only with difficulty.
+**MISHNA: One may untie *peki’in* of grain before an animal** on Shabbat, **and one may spread the *kifin* but not the *zirin*.** These terms will be explained in the Gemara. **One may not crush hay or carobs before an animal** on Shabbat in order to facilitate its eating. He may do so **neither** for a **small** animal **[*daka*] nor** for a **large** one. **Rabbi Yehuda permits** to do so **with carobs for a small** animal, because it can swallow the hard carobs only with difficulty.
 
 
 ###### Shabbat 155a:6
@@ -5895,7 +5895,7 @@ The Gemara examines this statement: **The reason** for this distinction between 
 **גְּמָ׳** אָמַר רַב הוּנָא: הֵן הֵן פְּקִיעִין, הֵן הֵן כִּיפִין. פְּקִיעִין תְּרֵי, כִּיפִין תְּלָתָא, זִירִין — דְּאַרְזֵי. וְהָכִי קָאָמַר: מַתִּירִין פְּקִיעֵי עָמִיר לִפְנֵי בְּהֵמָה, וּמְפַסְפְסִין. וְהוּא הַדִּין לְכִיפִין, אֲבָל לֹא אֶת הַזִּירִין — לֹא לְפַסְפֵס וְלֹא לְהַתִּיר. אָמַר רַב חִסְדָּא: מַאי טַעְמָא דְּרַב הוּנָא קָא סָבַר לְמִטְרַח בְּאוּכְלָא — טָרְחִינַן, לְשַׁוּוֹיֵי אוּכְלָא לָא מְשַׁוֵּינַן.
 
 
-**GEMARA:** **Rav Huna said: They are** called ***peki’in*** and **they are** also called ***kifin*.** The difference between them is that ***peki’in*** are tied with **two** knots, whereas ***kifin*** are tied with **three. *Zirin*,** which may not be moved on Shabbat, are bundles **of cedar** branches eaten by animals when the branches are small and moist. **And this is what** the mishna **is saying: One may untie *peki’in* of grain before an animal and spread** them, **and the same is true for *kifin*, but not** for ***zirin*,** which **one** may **neither spread nor untie. Rav Ḥisda said: What is the reason** for the opinion of **Rav Huna? He holds** that with regard **to exerting** oneself **with food** on Shabbat, **one may exert** himself; however, with regard **to rendering food** edible, **one** may **not render** it so. Bundles of crops which are fit for animal consumption in their present state may be further prepared on Shabbat. Cedar branches cannot be eaten when bound together; therefore, one may not exert himself to untie them and render them edible on Shabbat.
+**GEMARA: Rav Huna said: They are** called ***peki’in*** and **they are** also called ***kifin*.** The difference between them is that ***peki’in*** are tied with **two** knots, whereas ***kifin*** are tied with **three. *Zirin*,** which may not be moved on Shabbat, are bundles **of cedar** branches eaten by animals when the branches are small and moist. **And this is what** the mishna **is saying: One may untie *peki’in* of grain before an animal and spread** them, **and the same is true for *kifin*, but not** for ***zirin*,** which **one** may **neither spread nor untie. Rav Ḥisda said: What is the reason** for the opinion of **Rav Huna? He holds** that with regard **to exerting** oneself **with food** on Shabbat, **one may exert** himself; however, with regard **to rendering food** edible, **one** may **not render** it so. Bundles of crops which are fit for animal consumption in their present state may be further prepared on Shabbat. Cedar branches cannot be eaten when bound together; therefore, one may not exert himself to untie them and render them edible on Shabbat.
 
 
 ###### Shabbat 155a:7
@@ -6008,7 +6008,7 @@ Therefore, **come** and **hear** a proof from that which we learned in another m
 **מַתְנִי׳** אֵין אוֹבְסִין אֶת הַגָּמָל וְלֹא דּוֹרְסִין, אֲבָל מַלְעִיטִין. וְאֵין מַאֲמִירִין אֶת הָעֲגָלִים, אֲבָל מַלְעִיטִין. וּמְהַלְקְטִין לַתַּרְנְגוֹלִין, וְנוֹתְנִין מַיִם לַמּוּרְסָן, אֲבָל לֹא גּוֹבְלִין. וְאֵין נוֹתְנִין מַיִם לִפְנֵי דְּבוֹרִים וְלִפְנֵי יוֹנִים שֶׁבַּשּׁוֹבָךְ, אֲבָל נוֹתְנִין לִפְנֵי אֲווֹזִין וְתַרְנְגוֹלִין, וְלִפְנֵי יוֹנֵי הַרְדִּיסָיוֹת.
 
 
-**MISHNA:** **One may not forcibly overfeed a camel** on Shabbat **and one may not force-feed** it, even if in doing so he does not overfeed the camel. **However, one may place food into its mouth. And** the mishna makes a distinction, which will be explained in the Gemara, between two manners of placing food in the mouths of cattle. **One may not** place food in **the** mouths of **calves** on Shabbat in the manner of ***hamra’a*, but one may** do so in the manner of ***halata*. And one may force-feed chickens. And one may add water to bran** used as animal feed, **but one may not knead** the mixture. **And one may not place water before bees or before doves in a dove-cote,** because they are capable of finding their own food; **however, one may place** water **before geese and chickens and before hardisian [*hardeisiyyot*] doves.**
+**MISHNA: One may not forcibly overfeed a camel** on Shabbat **and one may not force-feed** it, even if in doing so he does not overfeed the camel. **However, one may place food into its mouth. And** the mishna makes a distinction, which will be explained in the Gemara, between two manners of placing food in the mouths of cattle. **One may not** place food in **the** mouths of **calves** on Shabbat in the manner of ***hamra’a*, but one may** do so in the manner of ***halata*. And one may force-feed chickens. And one may add water to bran** used as animal feed, **but one may not knead** the mixture. **And one may not place water before bees or before doves in a dove-cote,** because they are capable of finding their own food; **however, one may place** water **before geese and chickens and before hardisian [*hardeisiyyot*] doves.**
 
 
 ###### Shabbat 155b:4
@@ -6399,7 +6399,7 @@ Is it **because Jupiter is** situated **in the west** that you cannot have child
 **מַתְנִי׳** מְחַתְּכִין אֶת הַדִּלּוּעִין לִפְנֵי הַבְּהֵמָה, וְאֶת הַנְּבֵלָה לִפְנֵי הַכְּלָבִים. רַבִּי יְהוּדָה אוֹמֵר: אִם לֹא הָיְתָה נְבֵלָה מֵעֶרֶב שַׁבָּת, אֲסוּרָה — לְפִי שֶׁאֵינָהּ מִן הַמּוּכָן.
 
 
-**MISHNA:** **One may cut the pumpkins before an animal** on Shabbat, as long as they were picked prior to Shabbat. **And** likewise one may cut **an** animal **carcass before the dogs** on Shabbat. **Rabbi Yehuda says: If it was not** already **a carcass,** i.e., it was not dead, **prior to Shabbat, it is prohibited** to cut it or even move it on Shabbat **because it is not prepared** for use on Shabbat.
+**MISHNA: One may cut the pumpkins before an animal** on Shabbat, as long as they were picked prior to Shabbat. **And** likewise one may cut **an** animal **carcass before the dogs** on Shabbat. **Rabbi Yehuda says: If it was not** already **a carcass,** i.e., it was not dead, **prior to Shabbat, it is prohibited** to cut it or even move it on Shabbat **because it is not prepared** for use on Shabbat.
 
 
 ###### Shabbat 156b:8
@@ -10342,7 +10342,7 @@ The Gemara rejects this suggestion: **No;** it is possible that a minor *yevama*
 **מַתְנִי׳** שֵׁשׁ עֲרָיוֹת חֲמוּרוֹת מֵאֵלּוּ, מִפְּנֵי שֶׁנְּשׂוּאוֹת לַאֲחֵרִים — צָרוֹתֵיהֶן מוּתָּרוֹת:
 
 
-**MISHNA:** **Six** women **with whom relations are forbidden** who were not enumerated in the first mishna **are** forbidden by prohibitions that are **more severe than those** listed in that mishna **because they may be married** only **to others** and may never be married to any of the brothers, due to the closeness of their relationship. However, this stringency entails a corresponding leniency: Since the *halakha* of levirate marriage is entirely inapplicable in these cases, **their rival wives are permitted.** The rival wife of a forbidden relative is forbidden herself only if the mitzva of levirate marriage is applicable, but where it is not in effect she is permitted.
+**MISHNA: Six** women **with whom relations are forbidden** who were not enumerated in the first mishna **are** forbidden by prohibitions that are **more severe than those** listed in that mishna **because they may be married** only **to others** and may never be married to any of the brothers, due to the closeness of their relationship. However, this stringency entails a corresponding leniency: Since the *halakha* of levirate marriage is entirely inapplicable in these cases, **their rival wives are permitted.** The rival wife of a forbidden relative is forbidden herself only if the mitzva of levirate marriage is applicable, but where it is not in effect she is permitted.
 
 
 ###### Yevamot 13a:16
@@ -10400,7 +10400,7 @@ If any of the rival wives of the brother **performed *ḥalitza*, Beit Shammai d
 **גְּמָ׳** אָמַר רַבִּי שִׁמְעוֹן בֶּן פַּזִּי: מַאי טַעְמָא דְּבֵית שַׁמַּאי, דִּכְתִיב: ״לֹא תִהְיֶה אֵשֶׁת הַמֵּת הַחוּצָה לְאִישׁ זָר״. ״חוּצָה״ — מִכְּלָל דְּאִיכָּא פְּנִימִית, וְאָמַר רַחֲמָנָא: ״לֹא תִהְיֶה״.
 
 
-**GEMARA:** **Rabbi Shimon ben Pazi said: What is the reason** for the opinion **of Beit Shammai? As it is written: “The wife of the dead man shall not be married outside of the family to one not of his kin”** (Deuteronomy 25:5). The term **“outside”** indicates **by inference that there is** a woman who is considered **inside,** i.e., a close relative of the *yavam*, who is inside his family. **And the Merciful One states: “Shall not be** married” and also “to one not of his kin.” In other words, even when one of the wives is a forbidden relative, the rival wife who is outside the family of the *yavam* is obligated in levirate marriage.
+**GEMARA: Rabbi Shimon ben Pazi said: What is the reason** for the opinion **of Beit Shammai? As it is written: “The wife of the dead man shall not be married outside of the family to one not of his kin”** (Deuteronomy 25:5). The term **“outside”** indicates **by inference that there is** a woman who is considered **inside,** i.e., a close relative of the *yavam*, who is inside his family. **And the Merciful One states: “Shall not be** married” and also “to one not of his kin.” In other words, even when one of the wives is a forbidden relative, the rival wife who is outside the family of the *yavam* is obligated in levirate marriage.
 
 
 ###### Yevamot 13b:4
@@ -11826,7 +11826,7 @@ The mishna discusses an additional situation: If the second brother had **perfor
 **גְּמָ׳** אָמַר רַב נַחְמָן: מַאן דְּתָנֵי רִאשׁוֹנָה לָא מִשְׁתַּבַּשׁ, מַאן דְּתָנֵי שְׁנִיָּה לָא מִשְׁתַּבַּשׁ. מַאן דְּתָנֵי
 
 
-**GEMARA:** **Rav Naḥman said: He who taught** the version of the mishna which reads: **The first** widow goes out, **is not mistaken** in his version, and **he who taught** a variant version of the mishna which reads: **The second** widow goes out, **is not mistaken** either, since it is possible to understand the mishna both ways. Both versions of the text can refer to the same woman, i.e., the wife of the first brother, by different titles. The Gemara explains that **he who taught:**
+**GEMARA: Rav Naḥman said: He who taught** the version of the mishna which reads: **The first** widow goes out, **is not mistaken** in his version, and **he who taught** a variant version of the mishna which reads: **The second** widow goes out, **is not mistaken** either, since it is possible to understand the mishna both ways. Both versions of the text can refer to the same woman, i.e., the wife of the first brother, by different titles. The Gemara explains that **he who taught:**
 
 
 
@@ -12231,7 +12231,7 @@ The Gemara comments: Both statements by Shmuel on the subject **are necessary** 
 **גְּמָ׳** אָמַר רַב אוֹשַׁעְיָא: חָלוּק הָיָה רַבִּי שִׁמְעוֹן אַף בָּרִאשׁוֹנָה. מִמַּאי — מִדְּקָתָנֵי מִשְׁנָה יַתִּירָה.
 
 
-**GEMARA:** **Rav Oshaya said: Rabbi Shimon’s opinion differed even on the first** mishna. That is, Rabbi Shimon disagreed not only in the case stated explicitly in this mishna, in which the newly born brother came into the world after the widow of his first brother had already married his second brother, but he also disagreed in the case of the first mishna in the chapter, where the third brother was born prior to his second brother entering into levirate marriage with the widow. **From where** is this derived? Rav Oshaya came to this conclusion **from** the fact **that it teaches a superfluous mishna.**
+**GEMARA: Rav Oshaya said: Rabbi Shimon’s opinion differed even on the first** mishna. That is, Rabbi Shimon disagreed not only in the case stated explicitly in this mishna, in which the newly born brother came into the world after the widow of his first brother had already married his second brother, but he also disagreed in the case of the first mishna in the chapter, where the third brother was born prior to his second brother entering into levirate marriage with the widow. **From where** is this derived? Rav Oshaya came to this conclusion **from** the fact **that it teaches a superfluous mishna.**
 
 
 ###### Yevamot 18b:8
@@ -14142,7 +14142,7 @@ If the two brothers **performed *ḥalitza*** with both wives **before** consult
 **גְּמָ׳** שְׁמַע מִינַּהּ: קִדּוּשִׁין שֶׁאֵין מְסוּרִין לְבִיאָה — הָווּ קִדּוּשִׁין!
 
 
-**GEMARA:** **Learn from here** in the mishna that **betrothals that cannot** ultimately **lead to consummation are nevertheless betrothals.** There is a dispute between Abaye and Rava in tractate *Kiddushin* with regard to a case of a betrothal that, due to some halakhic complication, can never be consummated. The cases in this mishna may not be consummated, since each of the two sisters is forbidden due to the uncertainty as to whether she is the woman he betrothed or the sister of the woman he betrothed. Therefore, both are forbidden to him. Nevertheless, the mishna instructs that he must give a bill of divorce to both of them. This implies that such betrothals are valid, in contrast to Rava’s opinion that betrothals that cannot ultimately be consummated are not betrothals at all.
+**GEMARA: Learn from here** in the mishna that **betrothals that cannot** ultimately **lead to consummation are nevertheless betrothals.** There is a dispute between Abaye and Rava in tractate *Kiddushin* with regard to a case of a betrothal that, due to some halakhic complication, can never be consummated. The cases in this mishna may not be consummated, since each of the two sisters is forbidden due to the uncertainty as to whether she is the woman he betrothed or the sister of the woman he betrothed. Therefore, both are forbidden to him. Nevertheless, the mishna instructs that he must give a bill of divorce to both of them. This implies that such betrothals are valid, in contrast to Rava’s opinion that betrothals that cannot ultimately be consummated are not betrothals at all.
 
 
 ###### Yevamot 23b:7
@@ -14288,7 +14288,7 @@ The Gemara asks: **And is** the prohibition against a ***ḥalutza*** marrying a
 **מַתְנִי׳** מִצְוָה בַּגָּדוֹל לְיַיבֵּם, וְאִם קָדַם הַקָּטָן — זָכָה.
 
 
-**MISHNA:** **It is a mitzva for the eldest to consummate the levirate marriage,** i.e., the eldest takes precedence over the other brothers, though they too are obligated. **But if the younger** brother consummated the levirate marriage **first, he acquires** the *yevama* as his wife.
+**MISHNA: It is a mitzva for the eldest to consummate the levirate marriage,** i.e., the eldest takes precedence over the other brothers, though they too are obligated. **But if the younger** brother consummated the levirate marriage **first, he acquires** the *yevama* as his wife.
 
 
 ###### Yevamot 24a:5
@@ -14299,7 +14299,7 @@ The Gemara asks: **And is** the prohibition against a ***ḥalutza*** marrying a
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְהָיָה הַבְּכוֹר״ — מִיכָּן שֶׁמִּצְוָה בַּגָּדוֹל לְיַיבֵּם. ״אֲשֶׁר תֵּלֵד״ — פְּרָט לְאַיְלוֹנִית, שֶׁאֵין יוֹלֶדֶת. ״יָקוּם עַל שֵׁם אָחִיו״ — לְנַחֲלָה.
 
 
-**GEMARA:** **The Sages taught** the following interpretation of the verse: **“And it shall be that the firstborn** that she bears shall be established in the name of his dead brother and his name will not be blotted out of Israel” (Deuteronomy 25:6). **From here** the Sages derive **that the mitzva to consummate the levirate marriage is upon the eldest.** The next phrase: **“That she bears,”** is interpreted **to exclude** levirate marriage in the case of a widow who is **an *aylonit*, who cannot bear children.** From the next phrase: **“Shall be established in the name of his dead brother,”** it is derived that the same brother who performs the mitzva of levirate marriage is established in his brother’s name with regard **to inheritance,** i.e., he inherits his brother’s property.
+**GEMARA: The Sages taught** the following interpretation of the verse: **“And it shall be that the firstborn** that she bears shall be established in the name of his dead brother and his name will not be blotted out of Israel” (Deuteronomy 25:6). **From here** the Sages derive **that the mitzva to consummate the levirate marriage is upon the eldest.** The next phrase: **“That she bears,”** is interpreted **to exclude** levirate marriage in the case of a widow who is **an *aylonit*, who cannot bear children.** From the next phrase: **“Shall be established in the name of his dead brother,”** it is derived that the same brother who performs the mitzva of levirate marriage is established in his brother’s name with regard **to inheritance,** i.e., he inherits his brother’s property.
 
 
 ###### Yevamot 24a:6
@@ -14489,7 +14489,7 @@ The Gemara asks: **But** if there is no difference between the firstborn and the
 **מַתְנִי׳** הַנִּטְעָן עַל הַשִּׁפְחָה וְנִשְׁתַּחְרְרָה, אוֹ עַל הַגּוֹיָה וְנִתְגַּיְּירָה — הֲרֵי זֶה לֹא יִכְנוֹס. וְאִם כָּנַס — אֵין מוֹצִיאִין מִיָּדוֹ. הַנִּטְעָן עַל אֵשֶׁת אִישׁ וְהוֹצִיאוּהָ מִתַּחַת יָדוֹ, אַף עַל פִּי שֶׁכָּנַס — יוֹצִיא.
 
 
-**MISHNA:** **One suspected** by others of engaging in sexual relations **with a** Canaanite **maidservant and she was** later **set free, or** one suspected of relations **with a gentile woman and she** subsequently **converted, may not marry** that woman, since this will strengthen the suspicions against him. **But if he did marry her, they,** the judges of the court, **do not remove** her **from him,** i.e., they do not require him to divorce her. With regard to **one who is suspected of** illicit relations with **a married woman and they,** the judges of the court, **removed her from** her husband, i.e., required them to divorce due to this, **even if** the man suspected of the illicit relations subsequently **married** her, **he must divorce** her.
+**MISHNA: One suspected** by others of engaging in sexual relations **with a** Canaanite **maidservant and she was** later **set free, or** one suspected of relations **with a gentile woman and she** subsequently **converted, may not marry** that woman, since this will strengthen the suspicions against him. **But if he did marry her, they,** the judges of the court, **do not remove** her **from him,** i.e., they do not require him to divorce her. With regard to **one who is suspected of** illicit relations with **a married woman and they,** the judges of the court, **removed her from** her husband, i.e., required them to divorce due to this, **even if** the man suspected of the illicit relations subsequently **married** her, **he must divorce** her.
 
 
 ###### Yevamot 24b:3
@@ -14982,7 +14982,7 @@ If so, in **what** way **is** this case **different from that which we learned**
 **מַתְנִי׳** וְכוּלָּם שֶׁהָיוּ לָהֶם נָשִׁים וּמֵתוּ — מוּתָּרוֹת לִינָּשֵׂא לָהֶם.
 
 
-**MISHNA:** **And** for **all of these** who were involved in permitting the wife to remarry, i.e., the judge, the agent who brought a bill of divorce, and the one who testified for a woman that her husband died, if **they had wives** at the time of the ruling or the testimony **and** their wives **died** thereafter, then those women they had set free **are permitted to be married to them.** There is no concern that while their wives were still alive these individuals set their eyes upon another woman.
+**MISHNA: And** for **all of these** who were involved in permitting the wife to remarry, i.e., the judge, the agent who brought a bill of divorce, and the one who testified for a woman that her husband died, if **they had wives** at the time of the ruling or the testimony **and** their wives **died** thereafter, then those women they had set free **are permitted to be married to them.** There is no concern that while their wives were still alive these individuals set their eyes upon another woman.
 
 
 ###### Yevamot 26a:3
@@ -16039,7 +16039,7 @@ If **one of them was forbidden to him,** the third brother, due to **a prohibiti
 **גְּמָ׳** תַּנְיָא: רַבִּי שִׁמְעוֹן פּוֹטֵר בִּשְׁתֵּיהֶן מִן הַחֲלִיצָה וּמִן הַיִּיבּוּם, שֶׁנֶּאֱמַר: ״וְאִשָּׁה אֶל אֲחוֹתָהּ לֹא תִקָּח לִצְרוֹר״. בְּשָׁעָה שֶׁנַּעֲשׂוּ צָרוֹת זוֹ לָזוֹ — לֹא יְהֵא לְךָ לִיקּוּחִין אֲפִילּוּ בְּאַחַת מֵהֶן.
 
 
-**GEMARA:** **It is taught** in a *baraita*: **Rabbi Shimon exempts both of them from *ḥalitza* and from levirate marriage, as it is stated: “And you shall not take a woman to her sister, to be a rival to her”** (Leviticus 18:18). This indicates that **at the time that** a situation arises wherein **they are to become rival wives to each other,** e.g., two sisters happen before one *yavam* for levirate marriage, **you shall not have** the ability **to take even one of them** in marriage. In his opinion, both women are exempt from both levirate marriage and *ḥalitza* at the moment that they happen before the *yavam*, just as a forbidden relative is exempt from both levirate marriage and *ḥalitza*.
+**GEMARA: It is taught** in a *baraita*: **Rabbi Shimon exempts both of them from *ḥalitza* and from levirate marriage, as it is stated: “And you shall not take a woman to her sister, to be a rival to her”** (Leviticus 18:18). This indicates that **at the time that** a situation arises wherein **they are to become rival wives to each other,** e.g., two sisters happen before one *yavam* for levirate marriage, **you shall not have** the ability **to take even one of them** in marriage. In his opinion, both women are exempt from both levirate marriage and *ḥalitza* at the moment that they happen before the *yavam*, just as a forbidden relative is exempt from both levirate marriage and *ḥalitza*.
 
 
 ###### Yevamot 28b:24
@@ -16466,7 +16466,7 @@ The Gemara answers: This mishna was unnecessary, and this is how the duplication
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: כׇּל יְבָמָה שֶׁאֵין אֲנִי קוֹרֵא בָּהּ בִּשְׁעַת נְפִילָה ״יְבָמָהּ יָבֹא עָלֶיהָ״ — הֲרֵי הִיא כְּאֵשֶׁת אָח שֶׁיֵּשׁ לָהּ בָּנִים, וַאֲסוּרָה. מַאי קָא מַשְׁמַע לַן? תְּנֵינָא: הֲרֵי זוֹ אֲסוּרָה עָלָיו עוֹלָמִית, הוֹאִיל וְנֶאֶסְרָה עָלָיו שָׁעָה אַחַת!
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said** a principle on this matter: **Any *yevama* to whom the verse “Her brother-in-law will have intercourse with her”** (Deuteronomy 25:5) **cannot be applied at the time that she happens** before him for levirate marriage because she was forbidden to him at that moment, **is then** forever considered to be **like the wife of a brother** with whom **she has children, and she is forbidden** to him. The Gemara asks: **What is** Rav **teaching us** with this statement? **We** already **learned** this in the mishna: **She is forbidden to him forever, since she was forbidden to him at one time.**
+**GEMARA: Rav Yehuda said** that **Rav said** a principle on this matter: **Any *yevama* to whom the verse “Her brother-in-law will have intercourse with her”** (Deuteronomy 25:5) **cannot be applied at the time that she happens** before him for levirate marriage because she was forbidden to him at that moment, **is then** forever considered to be **like the wife of a brother** with whom **she has children, and she is forbidden** to him. The Gemara asks: **What is** Rav **teaching us** with this statement? **We** already **learned** this in the mishna: **She is forbidden to him forever, since she was forbidden to him at one time.**
 
 
 ###### Yevamot 30a:9
@@ -16612,7 +16612,7 @@ The Gemara raises a question from a different perspective: **And according to Ra
 **מַתְנִי׳** וְכוּלָּן שֶׁהָיוּ בָּהֶן קִדּוּשִׁין אוֹ גֵרוּשִׁין בְּסָפֵק — הֲרֵי אֵלּוּ הַצָּרוֹת חוֹלְצוֹת וְלֹא מִתְיַיבְּמוֹת. כֵּיצַד סְפֵק קִדּוּשִׁין? זָרַק לָהּ קִדּוּשִׁין, סָפֵק קָרוֹב לוֹ סָפֵק קָרוֹב לָהּ — זֶהוּ סְפֵק קִדּוּשִׁין.
 
 
-**MISHNA:** **And** if **any of these** fifteen women who are prohibited as forbidden relatives **had undergone a betrothal or divorce** whose status **is uncertain** with the deceased brother, **then those** women who were their **rival wives** must **perform *ḥalitza* and may not enter into levirate marriage** since they are possibly the rival wives of forbidden relatives. The mishna elaborates: **How** could there be a situation of **uncertainty** with regard to **betrothal?** If in the public domain **he threw her** an item for the purpose of **betrothal** and there were eight cubits between them, and the item **was possibly closer to him** and did not enter into her domain, and **possibly closer to her,** i.e., within four cubits of her, whereby she could acquire the object, **this is** a case of **uncertainty** with regard to **betrothal.**
+**MISHNA: And** if **any of these** fifteen women who are prohibited as forbidden relatives **had undergone a betrothal or divorce** whose status **is uncertain** with the deceased brother, **then those** women who were their **rival wives** must **perform *ḥalitza* and may not enter into levirate marriage** since they are possibly the rival wives of forbidden relatives. The mishna elaborates: **How** could there be a situation of **uncertainty** with regard to **betrothal?** If in the public domain **he threw her** an item for the purpose of **betrothal** and there were eight cubits between them, and the item **was possibly closer to him** and did not enter into her domain, and **possibly closer to her,** i.e., within four cubits of her, whereby she could acquire the object, **this is** a case of **uncertainty** with regard to **betrothal.**
 
 
 ###### Yevamot 30b:8
@@ -20131,7 +20131,7 @@ The Gemara asks: **But** if boiled flour is invalid as a meal offering, then wit
 **מַתְנִי׳** הַחוֹלֵץ לִיבִמְתּוֹ — הֲרֵי הוּא כְּאֶחָד מִן הָאַחִין לַנַּחֲלָה. וְאִם יֵשׁ שָׁם אָב — נְכָסִים שֶׁל אָב. הַכּוֹנֵס אֶת יְבִמְתּוֹ — זָכָה בִּנְכָסִים שֶׁל אָחִיו. רַבִּי יְהוּדָה אוֹמֵר: בֵּין כָּךְ וּבֵין כָּךְ, אִם יֵשׁ שָׁם אָב — נְכָסִים שֶׁל אָב.
 
 
-**MISHNA:** **One who performs *ḥalitza* with his *yevama* is like** any **one of the** other **brothers with respect to** the **inheritance** of the deceased brother’s estate, i.e., each of the brothers takes an equal share of the inheritance. **And if there is a father** of the deceased, who is still alive, **the property** of the deceased **belongs to the father. One who consummates** levirate marriage with **his *yevama*** thereby **acquires his** deceased **brother’s property** solely for himself. **Rabbi Yehuda says: In either** case, whether he consummated the levirate marriage or performed *ḥalitza*, **if there is a father** who is still alive, **the property belongs to the father.**
+**MISHNA: One who performs *ḥalitza* with his *yevama* is like** any **one of the** other **brothers with respect to** the **inheritance** of the deceased brother’s estate, i.e., each of the brothers takes an equal share of the inheritance. **And if there is a father** of the deceased, who is still alive, **the property** of the deceased **belongs to the father. One who consummates** levirate marriage with **his *yevama*** thereby **acquires his** deceased **brother’s property** solely for himself. **Rabbi Yehuda says: In either** case, whether he consummated the levirate marriage or performed *ḥalitza*, **if there is a father** who is still alive, **the property belongs to the father.**
 
 
 ###### Yevamot 40a:13
@@ -20343,7 +20343,7 @@ The mishna states an additional principle: **A man is permitted** to engage in r
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: גָּזְרוּ שְׁנִיּוֹת בַּחֲלוּצָה, אוֹ לֹא?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: In addition to the Torah prohibition against engaging in relations with one’s wife’s close relatives, the Sages decreed that it is also prohibited to engage in relations with one’s wife’s secondary relatives, i.e., those who are less closely related and so are permitted by Torah law. Since the Sages decreed that a *ḥalutza* is to be regarded as though she had actually been married to the one who performed *ḥalitza*, such that her close relatives are forbidden to him, did **they** also **decree** that the prohibition of **secondary** forbidden **relationships** should also apply **in** the case of **a *ḥalutza*, or not?**
+**GEMARA: A dilemma was raised before** the Sages: In addition to the Torah prohibition against engaging in relations with one’s wife’s close relatives, the Sages decreed that it is also prohibited to engage in relations with one’s wife’s secondary relatives, i.e., those who are less closely related and so are permitted by Torah law. Since the Sages decreed that a *ḥalutza* is to be regarded as though she had actually been married to the one who performed *ḥalitza*, such that her close relatives are forbidden to him, did **they** also **decree** that the prohibition of **secondary** forbidden **relationships** should also apply **in** the case of **a *ḥalutza*, or not?**
 
 
 ###### Yevamot 40b:5
@@ -20853,7 +20853,7 @@ The Gemara rejects this: **You** can **even say** that they hold **in accordance
 **מַתְנִי׳** הַיְּבָמָה לֹא תַּחֲלוֹץ וְלֹא תִּתְיַיבֵּם עַד שֶׁיֵּשׁ לָהּ שְׁלֹשָׁה חֳדָשִׁים. וְכֵן כׇּל שְׁאָר הַנָּשִׁים לֹא יִתְאָרְסוּ וְלֹא יִנָּשְׂאוּ עַד שֶׁיְּהוּ לָהֶן שְׁלֹשָׁה חֳדָשִׁים: אֶחָד בְּתוּלוֹת וְאֶחָד בְּעוּלוֹת, אֶחָד גְּרוּשׁוֹת וְאֶחָד אַלְמָנוֹת, אֶחָד נְשׂוּאוֹת וְאֶחָד אֲרוּסוֹת.
 
 
-**MISHNA:** **A *yevama* may neither perform *ḥalitza* nor enter into levirate marriage until she has** waited **three months** from the time of her husband’s death. **And similarly, all other women may not be betrothed and may not marry until they have** waited **three months** since their previous marriage ended. This waiting period is necessary so that, should a woman give birth shortly after remarrying, it will be obvious who the father of the child is. This applies **both to virgins and non-virgins, both to divorcées and widows,** and **both to women** who were **married** to their previous husbands **and women** who were only **betrothed.** All of these women must wait three months before remarrying even though for some of them the reason for doing so does not apply.
+**MISHNA: A *yevama* may neither perform *ḥalitza* nor enter into levirate marriage until she has** waited **three months** from the time of her husband’s death. **And similarly, all other women may not be betrothed and may not marry until they have** waited **three months** since their previous marriage ended. This waiting period is necessary so that, should a woman give birth shortly after remarrying, it will be obvious who the father of the child is. This applies **both to virgins and non-virgins, both to divorcées and widows,** and **both to women** who were **married** to their previous husbands **and women** who were only **betrothed.** All of these women must wait three months before remarrying even though for some of them the reason for doing so does not apply.
 
 
 ###### Yevamot 41a:19
@@ -23873,7 +23873,7 @@ The Gemara responds: **But** even **according to your reasoning** that Rabbi Aki
 **מַתְנִי׳** אֵיזֶהוּ מַמְזֵר — כׇּל שְׁאֵר בָּשָׂר שֶׁהוּא בְּ״לֹא יָבֹא״, דִּבְרֵי רַבִּי עֲקִיבָא. שִׁמְעוֹן הַתִּימְנִי אוֹמֵר: כֹּל שֶׁחַיָּיבִים עָלָיו כָּרֵת בִּידֵי שָׁמַיִם, וַהֲלָכָה כִּדְבָרָיו. וְרַבִּי יְהוֹשֻׁעַ אוֹמֵר: כֹּל שֶׁחַיָּיבִין עָלָיו מִיתַת בֵּית דִּין.
 
 
-**MISHNA:** **Which** offspring of forbidden relations have the status of **a *mamzer*?** It is the offspring of a union with **any next of kin that is subject to** a Torah prohibition that **he should not engage in sexual relations** with them; this is **the statement of Rabbi Akiva. Shimon HaTimni says:** It is the offspring of a union with **any** forbidden relation **for which one is liable to** receive ***karet* at the hand of Heaven. And the *halakha* is in accordance with his statement. Rabbi Yehoshua says:** It is the offspring of a union with **any** forbidden relation **for which one is liable to** receive **court-**imposed **capital punishment.**
+**MISHNA: Which** offspring of forbidden relations have the status of **a *mamzer*?** It is the offspring of a union with **any next of kin that is subject to** a Torah prohibition that **he should not engage in sexual relations** with them; this is **the statement of Rabbi Akiva. Shimon HaTimni says:** It is the offspring of a union with **any** forbidden relation **for which one is liable to** receive ***karet* at the hand of Heaven. And the *halakha* is in accordance with his statement. Rabbi Yehoshua says:** It is the offspring of a union with **any** forbidden relation **for which one is liable to** receive **court-**imposed **capital punishment.**
 
 
 ###### Yevamot 49a:2
@@ -23906,7 +23906,7 @@ The mishna delineates the circumstances in which it is prohibited to engage in r
 **גְּמָ׳** מַאי טַעְמָא דְּרַבִּי עֲקִיבָא? דִּכְתִיב: ״לֹא יִקַּח אִישׁ אֶת אֵשֶׁת אָבִיו וְלֹא יְגַלֶּה כְּנַף אָבִיו״. כָּנָף שֶׁרָאָה אָבִיו — לֹא יְגַלֶּה.
 
 
-**GEMARA:** **What is Rabbi Akiva’s reasoning? As it is written: “A man shall not take his father’s wife, and he shall not uncover his father’s cloak”** (Deuteronomy 23:1). This teaches that a **cloak that his father saw,** i.e., a woman with whom his father engaged in sexual relations, the son **may not uncover.**
+**GEMARA: What is Rabbi Akiva’s reasoning? As it is written: “A man shall not take his father’s wife, and he shall not uncover his father’s cloak”** (Deuteronomy 23:1). This teaches that a **cloak that his father saw,** i.e., a woman with whom his father engaged in sexual relations, the son **may not uncover.**
 
 
 ###### Yevamot 49a:5
@@ -24184,7 +24184,7 @@ The Rabbis **said to Rabbi Akiva:** How can you claim that one cannot outlive on
 **רַבָּן גַּמְלִיאֵל** אוֹמֵר: אֵין גֵּט אַחַר גֵּט, וְלֹא מַאֲמָר אַחַר מַאֲמָר, וְלֹא בְּעִילָה אַחַר בְּעִילָה, וְלֹא חֲלִיצָה אַחַר חֲלִיצָה. וַחֲכָמִים אוֹמְרִים: יֵשׁ גֵּט אַחַר גֵּט, וְיֵשׁ מַאֲמָר אַחַר מַאֲמָר. אֲבָל לֹא אַחַר בְּעִילָה, וְלֹא אַחַר חֲלִיצָה כְּלוּם.
 
 
-**MISHNA:** **Rabban Gamliel says: A bill of divorce [*get*] is not** effective when given **after a bill of divorce** was previously given to a *yevama*. Once a *yevama* receives a bill of divorce from a *yavam*, no bill of divorce given by that *yavam* to her rival wife or a bill of divorce given to her by a different *yavam* is of any effect. **And levirate betrothal is not** effective **after** a previous **levirate betrothal** was performed, **and intercourse** with a second *yevama* **is not** effective **after intercourse** with the first one, **and *ḥalitza* is not** effective **after *ḥalitza*** was previously performed. **But the Rabbis say: A bill of divorce is** effective when given **after a bill of divorce, and levirate betrothal is** effective **after levirate betrothal, but nothing is** effective **after intercourse or after *ḥalitza*.** If a *yavam* has relations with the *yevama* or performs *ḥalitza* with her, no other action performed afterward is effective, whether performed by that *yavam* toward a different *yevama* or by any *yavam* with the original *yevama*.
+**MISHNA: Rabban Gamliel says: A bill of divorce [*get*] is not** effective when given **after a bill of divorce** was previously given to a *yevama*. Once a *yevama* receives a bill of divorce from a *yavam*, no bill of divorce given by that *yavam* to her rival wife or a bill of divorce given to her by a different *yavam* is of any effect. **And levirate betrothal is not** effective **after** a previous **levirate betrothal** was performed, **and intercourse** with a second *yevama* **is not** effective **after intercourse** with the first one, **and *ḥalitza* is not** effective **after *ḥalitza*** was previously performed. **But the Rabbis say: A bill of divorce is** effective when given **after a bill of divorce, and levirate betrothal is** effective **after levirate betrothal, but nothing is** effective **after intercourse or after *ḥalitza*.** If a *yavam* has relations with the *yevama* or performs *ḥalitza* with her, no other action performed afterward is effective, whether performed by that *yavam* toward a different *yevama* or by any *yavam* with the original *yevama*.
 
 
 ###### Yevamot 50a:7
@@ -25181,7 +25181,7 @@ The Gemara answers: **And according to your reasoning,** that each new case must
 **הַבָּא עַל יְבִמְתּוֹ**, בֵּין בְּשׁוֹגֵג בֵּין בְּמֵזִיד, בֵּין בְּאוֹנֶס בֵּין בְּרָצוֹן, אֲפִילּוּ הוּא שׁוֹגֵג וְהִיא מְזִידָה, הוּא מֵזִיד וְהִיא שׁוֹגֶגֶת, הוּא אָנוּס וְהִיא לֹא אֲנוּסָה, הִיא אֲנוּסָה וְהוּא לֹא אָנוּס. אֶחָד הַמְעָרֶה וְאֶחָד הַגּוֹמֵר — קָנָה. וְלֹא חִילֵּק בֵּין בִּיאָה לְבִיאָה.
 
 
-**MISHNA:** **One who had intercourse with his *yevama*, whether unwittingly,** i.e., he thought he was having intercourse with someone else, **or intentionally,** i.e., he knew she was his *yevama* and nevertheless had intercourse with her without intent to perform levirate marriage; **whether** due to **coercion or willingly; even if he** was **unwitting and her** participation was **intentional, his** participation was **intentional and she** was **unwitting, he was coerced and she was not coerced,** or **she was coerced and he was not coerced; both one who** merely **engages in the initial stage of intercourse and one who completes** the act of intercourse **has** thereby **acquired** his *yevama*. **And** similarly, the Torah **did not distinguish between** an act of **intercourse** in an atypical manner, i.e., anal intercourse, **and intercourse** in a typical manner.
+**MISHNA: One who had intercourse with his *yevama*, whether unwittingly,** i.e., he thought he was having intercourse with someone else, **or intentionally,** i.e., he knew she was his *yevama* and nevertheless had intercourse with her without intent to perform levirate marriage; **whether** due to **coercion or willingly; even if he** was **unwitting and her** participation was **intentional, his** participation was **intentional and she** was **unwitting, he was coerced and she was not coerced,** or **she was coerced and he was not coerced; both one who** merely **engages in the initial stage of intercourse and one who completes** the act of intercourse **has** thereby **acquired** his *yevama*. **And** similarly, the Torah **did not distinguish between** an act of **intercourse** in an atypical manner, i.e., anal intercourse, **and intercourse** in a typical manner.
 
 
 ###### Yevamot 53b:9
@@ -26563,7 +26563,7 @@ The Gemara refutes this proof: **No, what** is the meaning of the phrase: **And 
 **מַתְנִי׳** אַלְמָנָה לְכֹהֵן גָּדוֹל, גְּרוּשָׁה וַחֲלוּצָה לְכֹהֵן הֶדְיוֹט, מִן הָאֵירוּסִין — לֹא יֹאכְלוּ בִּתְרוּמָה. רַבִּי אֶלְעָזָר וְרַבִּי שִׁמְעוֹן מַכְשִׁירִין.
 
 
-**MISHNA:** **A widow to a High Priest, a divorcée, or a *ḥalutza* to a common priest,** even if they had only engaged in **betrothal** and had not yet had intercourse, **may not partake of *teruma*.** Since they are forbidden to the men who betrothed them, the betrothal itself disqualifies them from the privileges of priesthood even if they are the daughters of priests. **Rabbi Elazar and Rabbi Shimon declare them fit** to partake of *teruma*. Since the prohibition is violated through the act of intercourse and not betrothal, the women are disqualified only once they have intercourse.
+**MISHNA: A widow to a High Priest, a divorcée, or a *ḥalutza* to a common priest,** even if they had only engaged in **betrothal** and had not yet had intercourse, **may not partake of *teruma*.** Since they are forbidden to the men who betrothed them, the betrothal itself disqualifies them from the privileges of priesthood even if they are the daughters of priests. **Rabbi Elazar and Rabbi Shimon declare them fit** to partake of *teruma*. Since the prohibition is violated through the act of intercourse and not betrothal, the women are disqualified only once they have intercourse.
 
 
 ###### Yevamot 56b:14
@@ -26585,7 +26585,7 @@ In a case where these women **were widowed or divorced,** if it was **from marri
 **גְּמָ׳** תַּנְיָא, אָמַר רַבִּי מֵאִיר: קַל וָחוֹמֶר, וּמָה קִדּוּשֵׁי רְשׁוּת — אֵין מַאֲכִילִין, קִדּוּשֵׁי עֲבֵירָה — לֹא כׇּל שֶׁכֵּן?!
 
 
-**GEMARA:** **It is taught in a** *baraita* that **Rabbi Meir said:** This is **an *a fortiori* inference: Just as optional betrothal,** e.g., in the case of an Israelite who betroths the daughter of a priest, **does not entitle her to partake** of *teruma*, as her betrothal to a non-priest disqualifies her from partaking of her father’s *teruma*, **is it not all the more so** true in a case of **betrothal** that constitutes **a transgression,** as in the cases in the mishna?
+**GEMARA: It is taught in a** *baraita* that **Rabbi Meir said:** This is **an *a fortiori* inference: Just as optional betrothal,** e.g., in the case of an Israelite who betroths the daughter of a priest, **does not entitle her to partake** of *teruma*, as her betrothal to a non-priest disqualifies her from partaking of her father’s *teruma*, **is it not all the more so** true in a case of **betrothal** that constitutes **a transgression,** as in the cases in the mishna?
 
 
 ###### Yevamot 56b:16
@@ -27249,7 +27249,7 @@ The Gemara asks: **And what did you see** that led you to include the case of a 
 **מַתְנִי׳** כֹּהֵן גָּדוֹל לֹא יִשָּׂא אַלְמָנָה, בֵּין אַלְמָנָה מִן הָאֵירוּסִין, בֵּין אַלְמָנָה מִן הַנִּישּׂוּאִין. וְלֹא יִשָּׂא אֶת הַבּוֹגֶרֶת. רַבִּי אֶלְעָזָר וְרַבִּי שִׁמְעוֹן מַכְשִׁירִין בְּבוֹגֶרֶת [וְלֹא יִשָּׂא אֶת מוּכַּת עֵץ].
 
 
-**MISHNA:** **A High Priest may not marry a widow, whether** she is **a widow from betrothal or a widow from marriage. And he may not marry a grown woman.** He may marry only a minor or a young woman. **Rabbi Elazar and Rabbi Shimon declare a grown woman fit** to marry a High Priest. **And he may not marry a woman whose hymen was torn accidentally.**
+**MISHNA: A High Priest may not marry a widow, whether** she is **a widow from betrothal or a widow from marriage. And he may not marry a grown woman.** He may marry only a minor or a young woman. **Rabbi Elazar and Rabbi Shimon declare a grown woman fit** to marry a High Priest. **And he may not marry a woman whose hymen was torn accidentally.**
 
 
 ###### Yevamot 59a:8
@@ -27260,7 +27260,7 @@ The Gemara asks: **And what did you see** that led you to include the case of a 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אַלְמָנָה ... לֹא יִקַּח״ — בֵּין אַלְמָנָה מִן הָאֵירוּסִין, בֵּין אַלְמָנָה מִן הַנִּישּׂוּאִין. פְּשִׁיטָא! מַהוּ דְּתֵימָא: לֵילַף ״אַלְמָנָה״ ״אַלְמָנָה״ מִתָּמָר, מָה לְהַלָּן מִן הַנִּישּׂוּאִין — אַף כָּאן מִן הַנִּישּׂוּאִין, קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **The Sages taught:** The verse states with regard to a High Priest: **“A widow…he shall not take”** (Leviticus 21:14), which prohibits him from marrying any widow, **whether** she is **a widow from betrothal or a widow from marriage.** The Gemara is surprised by this statement: This is **obvious,** as the verse is referring to a widow without further specification. The Gemara answers: It is necessary; **lest you say that one should derive** a verbal analogy between the words **“widow”** and **“widow,”** based upon the usage of that term in a verse with regard to **Tamar,** Judah’s daughter-in-law (Genesis 38:11), as follows: **Just as there,** Tamar was a widow **from marriage, so too here** the verse is referring only to a widow **from marriage.** The *tanna* therefore **teaches us** that this is not the case.
+**GEMARA: The Sages taught:** The verse states with regard to a High Priest: **“A widow…he shall not take”** (Leviticus 21:14), which prohibits him from marrying any widow, **whether** she is **a widow from betrothal or a widow from marriage.** The Gemara is surprised by this statement: This is **obvious,** as the verse is referring to a widow without further specification. The Gemara answers: It is necessary; **lest you say that one should derive** a verbal analogy between the words **“widow”** and **“widow,”** based upon the usage of that term in a verse with regard to **Tamar,** Judah’s daughter-in-law (Genesis 38:11), as follows: **Just as there,** Tamar was a widow **from marriage, so too here** the verse is referring only to a widow **from marriage.** The *tanna* therefore **teaches us** that this is not the case.
 
 
 ###### Yevamot 59a:9
@@ -27932,7 +27932,7 @@ The Gemara continues to question Rabbi Shimon’s ruling based upon a verse pert
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן שֶׁאִם אֵירַס אֶת הָאַלְמָנָה וְנִתְמַנָּה לִהְיוֹת כֹּהֵן גָּדוֹל שֶׁיִּכְנוֹס — תַּלְמוּד לוֹמַר: ״יִקַּח אִשָּׁה״. אִי הָכִי, שׁוֹמֶרֶת יָבָם נָמֵי! ״אִשָּׁה״, וְלֹא יְבָמָה.
 
 
-**GEMARA:** **The Sages taught: From where** is it derived **that if** a priest **betrothed a widow and was** subsequently **appointed to be High Priest, that he may marry** her? **The verse states: “Shall he take for a wife”** (Leviticus 21:14), an inclusive phrase that indicates that he may marry her in this situation despite the general prohibition for a High Priest to marry a widow. The Gemara asks: **If so, a widow waiting for her *yavam*** should **also** be permitted to a High Priest. The Gemara answers: The word **“wife”** indicates that this does **not** include **a *yevama*,** who was not initially his wife but his brother’s.
+**GEMARA: The Sages taught: From where** is it derived **that if** a priest **betrothed a widow and was** subsequently **appointed to be High Priest, that he may marry** her? **The verse states: “Shall he take for a wife”** (Leviticus 21:14), an inclusive phrase that indicates that he may marry her in this situation despite the general prohibition for a High Priest to marry a widow. The Gemara asks: **If so, a widow waiting for her *yavam*** should **also** be permitted to a High Priest. The Gemara answers: The word **“wife”** indicates that this does **not** include **a *yevama*,** who was not initially his wife but his brother’s.
 
 
 ###### Yevamot 61a:8
@@ -27954,7 +27954,7 @@ The mishna related **an incident with Yehoshua** ben Gamla. The Gemara notes tha
 **מַתְנִי׳** כֹּהֵן גָּדוֹל שֶׁמֵּת אָחִיו — חוֹלֵץ וְלֹא מְיַיבֵּם.
 
 
-**MISHNA:** **A High Priest whose brother died** without children **performs *ḥalitza* and he does not perform levirate marriage,** as he may not marry a widow.
+**MISHNA: A High Priest whose brother died** without children **performs *ḥalitza* and he does not perform levirate marriage,** as he may not marry a widow.
 
 
 ###### Yevamot 61a:10
@@ -27987,7 +27987,7 @@ The Gemara answers: By Torah law, levirate marriage is permitted in this case. H
 **מַתְנִי׳** כֹּהֵן הֶדְיוֹט לֹא יִשָּׂא אַיְלוֹנִית, אֶלָּא אִם כֵּן יֵשׁ לוֹ אִשָּׁה וּבָנִים. רַבִּי יְהוּדָה אוֹמֵר: אַף עַל פִּי שֶׁיֵּשׁ לוֹ אִשָּׁה וּבָנִים לֹא יִשָּׂא אַיְלוֹנִית, שֶׁהִיא זוֹנָה הָאֲמוּרָה בַּתּוֹרָה. וַחֲכָמִים אוֹמְרִים: אֵין זוֹנָה אֶלָּא גִּיּוֹרֶת וּמְשׁוּחְרֶרֶת וְשֶׁנִּבְעֲלָה בְּעִילַת זְנוּת.
 
 
-**MISHNA:** **A common priest may not marry a sexually underdeveloped woman [*aylonit*],** who is incapable of bearing children, **unless he** already **has a wife and children. Rabbi Yehuda says: Even** if **he has a wife and children, he may not marry a sexually underdeveloped woman, as she is the *zona*** about whom it is **stated in the Torah** that a priest may not marry her. Intercourse with her is considered a licentious act because she is incapable of bearing children. **And the Rabbis say: The only** women in the category of ***zona*,** who are therefore forbidden to a priest, are **a female convert, a freed** maidservant, **and** any woman **who engaged in licentious sexual intercourse** with a man she is prohibited from marrying.
+**MISHNA: A common priest may not marry a sexually underdeveloped woman [*aylonit*],** who is incapable of bearing children, **unless he** already **has a wife and children. Rabbi Yehuda says: Even** if **he has a wife and children, he may not marry a sexually underdeveloped woman, as she is the *zona*** about whom it is **stated in the Torah** that a priest may not marry her. Intercourse with her is considered a licentious act because she is incapable of bearing children. **And the Rabbis say: The only** women in the category of ***zona*,** who are therefore forbidden to a priest, are **a female convert, a freed** maidservant, **and** any woman **who engaged in licentious sexual intercourse** with a man she is prohibited from marrying.
 
 
 ###### Yevamot 61a:13
@@ -27998,7 +27998,7 @@ The Gemara answers: By Torah law, levirate marriage is permitted in this case. H
 **גְּמָ׳** אֲמַר לֵיהּ רֵישׁ גָּלוּתָא לְרַב הוּנָא: מַאי טַעְמָא — מִשּׁוּם פְּרִיָּה וּרְבִיָּה, אַפְּרִיָּה וּרְבִיָּה כֹּהֲנִים הוּא דְּמִפַּקְּדִי וְיִשְׂרָאֵל לָא מִפַּקְּדִי?! אֲמַר לֵיהּ: מִשּׁוּם דְּקָא בָּעֵי לְמִיתְנֵי סֵיפָא, רַבִּי יְהוּדָה אוֹמֵר: אַף עַל פִּי שֶׁיֵּשׁ לוֹ אִשָּׁה
 
 
-**GEMARA:** **The Exilarch said to Rav Huna: What is the reason** for the *halakha* that a priest may not marry a sexually underdeveloped woman? It is **because** he is obligated to fulfill the mitzva to **be fruitful and multiply. Is it** only **priests who were commanded to be fruitful and multiply, but Israelites were not commanded?** Why does the mishna specify that a priest may not marry a sexually underdeveloped woman? Rav Huna **said to him:** This *halakha* does in fact apply even to Israelites, and the *tanna* mentions priests **because he wants to teach** it in a way that would parallel **the latter clause** of the mishna, which states that **Rabbi Yehuda says: Even** if **he has a wife**
+**GEMARA: The Exilarch said to Rav Huna: What is the reason** for the *halakha* that a priest may not marry a sexually underdeveloped woman? It is **because** he is obligated to fulfill the mitzva to **be fruitful and multiply. Is it** only **priests who were commanded to be fruitful and multiply, but Israelites were not commanded?** Why does the mishna specify that a priest may not marry a sexually underdeveloped woman? Rav Huna **said to him:** This *halakha* does in fact apply even to Israelites, and the *tanna* mentions priests **because he wants to teach** it in a way that would parallel **the latter clause** of the mishna, which states that **Rabbi Yehuda says: Even** if **he has a wife**
 
 
 
@@ -28166,7 +28166,7 @@ The *baraita* cited above mentioned that **Rabbi Elazar says:** In the case of *
 **מַתְנִי׳** לֹא יִבָּטֵל אָדָם מִפְּרִיָּה וּרְבִיָּה אֶלָּא אִם כֵּן יֵשׁ לוֹ בָּנִים. בֵּית שַׁמַּאי אוֹמְרִים: שְׁנֵי זְכָרִים, וּבֵית הִלֵּל אוֹמְרִים: זָכָר וּנְקֵבָה, שֶׁנֶּאֱמַר: ״זָכָר וּנְקֵבָה בְּרָאָם״.
 
 
-**MISHNA:** **A man may not neglect** the mitzva to **be fruitful and multiply unless he** already **has children. Beit Shammai say:** One fulfills this mitzva with **two males, and Beit Hillel say: A male and a female, as it is stated: “Male and female He created them”** (Genesis 5:2).
+**MISHNA: A man may not neglect** the mitzva to **be fruitful and multiply unless he** already **has children. Beit Shammai say:** One fulfills this mitzva with **two males, and Beit Hillel say: A male and a female, as it is stated: “Male and female He created them”** (Genesis 5:2).
 
 
 ###### Yevamot 61b:16
@@ -29039,7 +29039,7 @@ This **teaches that the Divine Presence does not rest upon less than two thousan
 **גְּמָ׳** תָּנוּ רַבָּנַן: נָשָׂא אִשָּׁה וְשָׁהָה עִמָּהּ עֶשֶׂר שָׁנִים וְלֹא יָלְדָה — יוֹצִיא וְיִתֵּן כְּתוּבָה, שֶׁמָּא לֹא זָכָה לְהִבָּנוֹת מִמֶּנָּה.
 
 
-**GEMARA:** **The Sages taught:** If a man **married a woman and stayed with her** for **ten years and she did not give birth, he should divorce** her **and pay** her **marriage contract,** because **perhaps he did not merit to be built,** i.e., to have children, **from her.** It is not certain that their failure to have children is due to her, as it is possible that they are not a suitable match for bearing children.
+**GEMARA: The Sages taught:** If a man **married a woman and stayed with her** for **ten years and she did not give birth, he should divorce** her **and pay** her **marriage contract,** because **perhaps he did not merit to be built,** i.e., to have children, **from her.** It is not certain that their failure to have children is due to her, as it is possible that they are not a suitable match for bearing children.
 
 
 ###### Yevamot 64a:5
@@ -29466,7 +29466,7 @@ If **she miscarried, and** then **miscarried again, and miscarried again, she ha
 **מַתְנִי׳** הָאִישׁ מְצֻוֶּוה עַל פְּרִיָּה וּרְבִיָּה, אֲבָל לֹא הָאִשָּׁה. רַבִּי יוֹחָנָן בֶּן בְּרוֹקָה אוֹמֵר: עַל שְׁנֵיהֶם הוּא אוֹמֵר: ״וַיְבָרֶךְ אוֹתָם אֱלֹהִים וַיֹּאמֶר לָהֶם [אֱלֹהִים] פְּרוּ וּרְבוּ״.
 
 
-**MISHNA:** **A man is commanded with regard to** the mitzva to be **fruitful and multiply, but not a woman. Rabbi Yoḥanan ben Beroka says** that a woman is also commanded, as the verse **states with regard to both of them: “And God blessed them, and God said to them: Be fruitful and multiply”** (Genesis 1:28).
+**MISHNA: A man is commanded with regard to** the mitzva to be **fruitful and multiply, but not a woman. Rabbi Yoḥanan ben Beroka says** that a woman is also commanded, as the verse **states with regard to both of them: “And God blessed them, and God said to them: Be fruitful and multiply”** (Genesis 1:28).
 
 
 ###### Yevamot 65b:4
@@ -29477,7 +29477,7 @@ If **she miscarried, and** then **miscarried again, and miscarried again, she ha
 **גְּמָ׳** מְנָא הָנֵי מִילֵּי? אָמַר רַבִּי אִילְעָא מִשּׁוּם רַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן: אָמַר קְרָא: ״וּמִלְאוּ אֶת הָאָרֶץ וְכִבְשׁוּהָ״. אִישׁ דַּרְכּוֹ לְכַבֵּשׁ, וְאֵין אִשָּׁה דַּרְכָּהּ לְכַבֵּשׁ.
 
 
-**GEMARA:** **From where are these matters** derived, that a woman is not obligated in the mitzva to be fruitful and multiply? **Rabbi Ile’a said in the name of Rabbi Elazar, son of Rabbi Shimon: The verse states:** “Be fruitful and multiply, **and fill the land and conquer it”** (Genesis 1:28). **It is the manner of a man to conquer and it is not the manner of a woman to conquer.** Consequently, it is evident that the entire command, including the mitzva to be fruitful and multiply, was given only to men and not to women.
+**GEMARA: From where are these matters** derived, that a woman is not obligated in the mitzva to be fruitful and multiply? **Rabbi Ile’a said in the name of Rabbi Elazar, son of Rabbi Shimon: The verse states:** “Be fruitful and multiply, **and fill the land and conquer it”** (Genesis 1:28). **It is the manner of a man to conquer and it is not the manner of a woman to conquer.** Consequently, it is evident that the entire command, including the mitzva to be fruitful and multiply, was given only to men and not to women.
 
 
 ###### Yevamot 65b:5
@@ -29675,7 +29675,7 @@ The Gemara asks: **Are** women **not commanded** to be fruitful and multiply? **
 **אַלְמָנָה לְכֹהֵן גָּדוֹל**, גְּרוּשָׁה וַחֲלוּצָה לְכֹהֵן הֶדְיוֹט, הִכְנִיסָה לוֹ עַבְדֵי מְלוֹג וְעַבְדֵי צֹאן בַּרְזֶל, עַבְדֵי מְלוֹג — לֹא יֹאכְלוּ בִּתְרוּמָה, עַבְדֵי צֹאן בַּרְזֶל — יֹאכֵלוּ.
 
 
-**MISHNA:** **A widow** married **to a High Priest,** and **a divorcée or a *yevama* who performed *ḥalitza* [*ḥalutza*]** married **to a common priest** are all unions prohibited by Torah law. If one of these women **brought** with her **into** the marriage **slaves of usufruct [*melog*]** property **or slaves of guaranteed investment,** then the **slaves of usufruct** property **do not partake of *teruma*** but the **slaves of guaranteed investment do partake** of *teruma*.
+**MISHNA: A widow** married **to a High Priest,** and **a divorcée or a *yevama* who performed *ḥalitza* [*ḥalutza*]** married **to a common priest** are all unions prohibited by Torah law. If one of these women **brought** with her **into** the marriage **slaves of usufruct [*melog*]** property **or slaves of guaranteed investment,** then the **slaves of usufruct** property **do not partake of *teruma*** but the **slaves of guaranteed investment do partake** of *teruma*.
 
 
 ###### Yevamot 66a:5
@@ -30011,7 +30011,7 @@ The Rabbis **said to him: Since you testified before us about** the case of **an
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: טַעְמָא דְּרַבִּי יוֹסֵי מִשּׁוּם דְּקָסָבַר עוּבָּר בִּמְעֵי זָרָה — זָר הוּא, אוֹ דִלְמָא: יָלוּד — מַאֲכִיל, שֶׁאֵינוֹ יָלוּד — אֵינוֹ מַאֲכִיל?
 
 
-**GEMARA:** **A dilemma was raised before** the scholars: Is **the reason for** the ruling of **Rabbi Yosei because he holds that a fetus in the womb of a non-priest is a non-priest,** as it is considered part of its mother’s body and it becomes a priest only upon birth, and therefore the slaves in which it owns a share will be allowed to eat *teruma* only at that stage? **Or,** is Rabbi Yosei **perhaps** of the opinion that only **one who was born enables** others **to partake** of *teruma*, whereas **one who is not** yet **born does not enable** others **to partake,** although it is considered a priest?
+**GEMARA: A dilemma was raised before** the scholars: Is **the reason for** the ruling of **Rabbi Yosei because he holds that a fetus in the womb of a non-priest is a non-priest,** as it is considered part of its mother’s body and it becomes a priest only upon birth, and therefore the slaves in which it owns a share will be allowed to eat *teruma* only at that stage? **Or,** is Rabbi Yosei **perhaps** of the opinion that only **one who was born enables** others **to partake** of *teruma*, whereas **one who is not** yet **born does not enable** others **to partake,** although it is considered a priest?
 
 
 ###### Yevamot 67a:7
@@ -30851,7 +30851,7 @@ Even with regard to **a High Priest, sometimes he disqualifies** his grandmother
 **גְּמָ׳** תְּנֵינָא לְהָא דְּתָנוּ רַבָּנַן: שׁוֹטֶה וְקָטָן שֶׁנָּשְׂאוּ נָשִׁים, וּמֵתוּ נְשׁוֹתֵיהֶן — פְּטוּרוֹת מִן הַחֲלִיצָה וּמִן הַיִּיבּוּם.
 
 
-**GEMARA:** **We** already **learned that** the marriage of an imbecile is invalid, **as the Sages taught** in a *baraita*: With regard to **an imbecile and a minor boy who married women and died, their wives are exempt from *ḥalitza* and from levirate marriage.**
+**GEMARA: We** already **learned that** the marriage of an imbecile is invalid, **as the Sages taught** in a *baraita*: With regard to **an imbecile and a minor boy who married women and died, their wives are exempt from *ḥalitza* and from levirate marriage.**
 
 
 ###### Yevamot 69b:6
@@ -31104,7 +31104,7 @@ The Gemara asks: **But didn’t you** already **derive** from that phrase **that
 **הֶעָרֵל** וְכׇל הַטְּמֵאִים — לֹא יֹאכְלוּ בִּתְרוּמָה. נְשֵׁיהֶן וְעַבְדֵיהֶן יֹאכְלוּ בִּתְרוּמָה.
 
 
-**MISHNA:** **An uncircumcised** priest, e.g., one for whom circumcision was considered too dangerous, **and all** those **who are ritually impure** with any type of impurity, **may not partake of *teruma*,** the portion of produce that must be set aside for the priests. However, **their wives and their slaves may partake of *teruma*.**
+**MISHNA: An uncircumcised** priest, e.g., one for whom circumcision was considered too dangerous, **and all** those **who are ritually impure** with any type of impurity, **may not partake of *teruma*,** the portion of produce that must be set aside for the priests. However, **their wives and their slaves may partake of *teruma*.**
 
 
 ###### Yevamot 70a:13
@@ -31137,7 +31137,7 @@ With regard to both **a man with crushed testicles** or with other wounds to his
 **גְּמָ׳** תַּנְיָא, אָמַר רַבִּי אֶלְעָזָר: מִנַּיִן לֶעָרֵל שֶׁאֵין אוֹכֵל בִּתְרוּמָה? נֶאֱמַר ״תּוֹשָׁב וְשָׂכִיר״ בַּפֶּסַח, וְנֶאֱמַר ״תּוֹשָׁב וְשָׂכִיר״ בַּתְּרוּמָה. מָה ״תּוֹשָׁב וְשָׂכִיר״ הָאָמוּר בַּפֶּסַח — עָרֵל אָסוּר בּוֹ, אַף ״תּוֹשָׁב וְשָׂכִיר״ הָאָמוּר בַּתְּרוּמָה — עָרֵל אָסוּר בּוֹ.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Elazar said: From where** is it derived **that an uncircumcised** priest **may not partake of *teruma*? It is stated: “A sojourner and a hired servant** shall not eat thereof” (Exodus 12:45) **with regard to the Paschal lamb, and it is stated: “A sojourner** of a priest **and a hired servant** shall not eat of the holy thing” (Leviticus 22:10) **with regard to *teruma*. Just as “a sojourner and a hired servant” stated with regard to the Paschal lamb** indicates that **an uncircumcised** man **is prohibited** from eating **it, so too, “a sojourner and a hired servant” stated with regard to *teruma*** teaches that **an uncircumcised** man **is prohibited** from eating **it.**
+**GEMARA: It is taught** in a *baraita* that **Rabbi Elazar said: From where** is it derived **that an uncircumcised** priest **may not partake of *teruma*? It is stated: “A sojourner and a hired servant** shall not eat thereof” (Exodus 12:45) **with regard to the Paschal lamb, and it is stated: “A sojourner** of a priest **and a hired servant** shall not eat of the holy thing” (Leviticus 22:10) **with regard to *teruma*. Just as “a sojourner and a hired servant” stated with regard to the Paschal lamb** indicates that **an uncircumcised** man **is prohibited** from eating **it, so too, “a sojourner and a hired servant” stated with regard to *teruma*** teaches that **an uncircumcised** man **is prohibited** from eating **it.**
 
 
 ###### Yevamot 70a:16
@@ -33428,7 +33428,7 @@ With regard to this issue, **Rav Idi bar Avin sent** the following question **to
 **מַתְנִי׳** פְּצוּעַ דַּכָּא וּכְרוּת שׇׁפְכָה מוּתָּרִין בְּגִיּוֹרֶת וּמְשׁוּחְרֶרֶת, וְאֵינָן אֲסוּרִין אֶלָּא מִלָּבֹא בַּקָּהָל, שֶׁנֶּאֱמַר: ״לֹא יָבֹא פְצוּעַ דַּכָּא וּכְרוּת שׇׁפְכָה בִּקְהַל ה׳״.
 
 
-**MISHNA:** **A man with crushed testicles** or with other wounds to his genitals **and one whose penis has been severed are permitted** to marry a female **convert or an emancipated** maidservant, **and they are prohibited only from entering into the congregation** and marrying a woman who was born Jewish, **as it is stated: “A man wounded with crushed testicles or a severed penis shall not enter into the congregation of the Lord”** (Deuteronomy 23:2).
+**MISHNA: A man with crushed testicles** or with other wounds to his genitals **and one whose penis has been severed are permitted** to marry a female **convert or an emancipated** maidservant, **and they are prohibited only from entering into the congregation** and marrying a woman who was born Jewish, **as it is stated: “A man wounded with crushed testicles or a severed penis shall not enter into the congregation of the Lord”** (Deuteronomy 23:2).
 
 
 ###### Yevamot 76a:11
@@ -33439,7 +33439,7 @@ With regard to this issue, **Rav Idi bar Avin sent** the following question **to
 **גְּמָ׳** בְּעוֹ מִינֵּיהּ מֵרַב שֵׁשֶׁת: פְּצוּעַ דַּכָּא כֹּהֵן מַהוּ, בְּגִיּוֹרֶת וּמְשׁוּחְרֶרֶת? בִּקְדוּשְׁתֵּיהּ קָאֵי וַאֲסִיר, אוֹ דִלְמָא לָאו בִּקְדוּשְׁתֵּיהּ קָאֵי וּשְׁרֵי?
 
 
-**GEMARA:** **They raised a dilemma before Rav Sheshet: What is** the *halakha* governing **a priest with crushed testicles with respect to** a female **convert or an emancipated** maidservant? The Gemara clarifies the two sides of this dilemma: Does **he retain his** state of **sanctity** like any other priest **and is** therefore **prohibited** from marrying either one of these women, **or perhaps he does not retain his** state of **sanctity and** therefore **is permitted** to marry a convert, like an ordinary Israelite with crushed testicles?
+**GEMARA: They raised a dilemma before Rav Sheshet: What is** the *halakha* governing **a priest with crushed testicles with respect to** a female **convert or an emancipated** maidservant? The Gemara clarifies the two sides of this dilemma: Does **he retain his** state of **sanctity** like any other priest **and is** therefore **prohibited** from marrying either one of these women, **or perhaps he does not retain his** state of **sanctity and** therefore **is permitted** to marry a convert, like an ordinary Israelite with crushed testicles?
 
 
 ###### Yevamot 76a:12
@@ -33585,7 +33585,7 @@ Rav Ashi **said to** Ravina: **And according to your** line of **reasoning, say 
 **מַתְנִי׳** עַמּוֹנִי וּמוֹאָבִי — אֲסוּרִים, וְאִיסּוּרָן אִיסּוּר עוֹלָם. אֲבָל נְקֵבוֹתֵיהֶם — מוּתָּרוֹת מִיָּד.
 
 
-**MISHNA:** **Ammonite and Moabite** converts **are prohibited** from entering into the congregation and marrying a woman who was born Jewish, **and their prohibition is eternal,** for all generations. **However, their female** counterparts, even the convert herself, **are permitted immediately.**
+**MISHNA: Ammonite and Moabite** converts **are prohibited** from entering into the congregation and marrying a woman who was born Jewish, **and their prohibition is eternal,** for all generations. **However, their female** counterparts, even the convert herself, **are permitted immediately.**
 
 
 ###### Yevamot 76b:9
@@ -34400,7 +34400,7 @@ It was taught above in the name of Rabbi Yoḥanan that if they married after **
 **מַתְנִי׳** מַמְזֵרִין וּנְתִינִין אֲסוּרִין, וְאִיסּוּרָן אִיסּוּר עוֹלָם. אֶחָד זְכָרִים וְאֶחָד נְקֵבוֹת.
 
 
-**MISHNA:** ***Mamzerim* and** the **Gibeonites** who converted to Judaism in the days of Joshua **are prohibited** from entering into the congregation and marrying a woman who was born Jewish. **Their prohibition is eternal,** for all generations, and it applies to **both males and females.**
+**MISHNA: *Mamzerim* and** the **Gibeonites** who converted to Judaism in the days of Joshua **are prohibited** from entering into the congregation and marrying a woman who was born Jewish. **Their prohibition is eternal,** for all generations, and it applies to **both males and females.**
 
 
 ###### Yevamot 78b:6
@@ -34411,7 +34411,7 @@ It was taught above in the name of Rabbi Yoḥanan that if they married after **
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: מַמְזֶרֶת לְאַחַר עֲשָׂרָה דּוֹרוֹת מוּתֶּרֶת. יָלֵיף ״עֲשִׂירִי״ ״עֲשִׂירִי״ מֵעַמּוֹנִי וּמוֹאָבִי. מָה לְהַלָּן נְקֵבוֹת מוּתָּרוֹת — אַף כָּאן נְקֵבוֹת מוּתָּרוֹת.
 
 
-**GEMARA:** **Reish Lakish said: A *mamzeret*,** a female *mamzer*, **is permitted after ten generations.** Why? He **derived** this *halakha* by way of a verbal analogy between the word **“tenth”** stated in relation **to an Ammonite and a Moabite** in the verse “An Ammonite or a Moabite shall not enter into the congregation of the Lord; even to the tenth generation shall none of them enter into the congregation of the Lord forever” (Deuteronomy 23:4), and the word **“tenth”** stated in relation to a *mamzer* in the verse “A *mamzer* shall not enter into the congregation of the Lord; even to the tenth generation shall none of his enter into the congregation of the Lord” (Deuteronomy 23:3) He explained the analogy as follows: **Just as below,** with regard to an Ammonite and a Moabite, **females are permitted, so too here,** with regard to a *mamzer*, **females are permitted.**
+**GEMARA: Reish Lakish said: A *mamzeret*,** a female *mamzer*, **is permitted after ten generations.** Why? He **derived** this *halakha* by way of a verbal analogy between the word **“tenth”** stated in relation **to an Ammonite and a Moabite** in the verse “An Ammonite or a Moabite shall not enter into the congregation of the Lord; even to the tenth generation shall none of them enter into the congregation of the Lord forever” (Deuteronomy 23:4), and the word **“tenth”** stated in relation to a *mamzer* in the verse “A *mamzer* shall not enter into the congregation of the Lord; even to the tenth generation shall none of his enter into the congregation of the Lord” (Deuteronomy 23:3) He explained the analogy as follows: **Just as below,** with regard to an Ammonite and a Moabite, **females are permitted, so too here,** with regard to a *mamzer*, **females are permitted.**
 
 
 ###### Yevamot 78b:7
@@ -34762,7 +34762,7 @@ The Gemara comments: **And** Rabbi Yehuda HaNasi **disagrees with** the teaching
 **מַתְנִי׳** אָמַר רַבִּי יְהוֹשֻׁעַ: שָׁמַעְתִּי שֶׁהַסָּרִיס חוֹלֵץ וְחוֹלְצִין לְאִשְׁתּוֹ, וְהַסָּרִיס לֹא חוֹלֵץ וְלֹא חוֹלְצִין לְאִשְׁתּוֹ, וְאֵין לִי לְפָרֵשׁ.
 
 
-**MISHNA:** **Rabbi Yehoshua said: I heard** two rulings from my teachers. One ruling is **that a eunuch performs *ḥalitza*** with his *yevama*, **and** his brothers **perform *ḥalitza* with his wife, and** the other ruling is that **a eunuch does not perform *ḥalitza*** with his *yevama*, **and** his brothers **do not perform *ḥalitza* with his wife. And I cannot explain** these two rulings, as I do not remember the circumstances to which each ruling applies.
+**MISHNA: Rabbi Yehoshua said: I heard** two rulings from my teachers. One ruling is **that a eunuch performs *ḥalitza*** with his *yevama*, **and** his brothers **perform *ḥalitza* with his wife, and** the other ruling is that **a eunuch does not perform *ḥalitza*** with his *yevama*, **and** his brothers **do not perform *ḥalitza* with his wife. And I cannot explain** these two rulings, as I do not remember the circumstances to which each ruling applies.
 
 
 ###### Yevamot 79b:4
@@ -34828,7 +34828,7 @@ If **a sexually underdeveloped man performed *ḥalitza* with his *yevama*, he h
 **גְּמָ׳** מִכְּדִי שָׁמְעִינַן לְרַבִּי עֲקִיבָא דְּאָמַר חַיָּיבֵי לָאוִין כְּחַיָּיבֵי כָּרֵיתוֹת דָּמוּ, וְחַיָּיבֵי כָּרֵיתוֹת לָאו בְּנֵי חֲלִיצָה וְיִיבּוּם נִינְהוּ!
 
 
-**GEMARA:** **Now, we learned** that **Rabbi Akiva said: Those liable for** violating **a prohibition are like those liable to** receive ***karet*** with regard to the validity of their marriage and all its ramifications, **and those liable to** receive ***karet* are not eligible** to perform ***ḥalitza* or levirate marriage.** A eunuch caused by man has the status of a man with crushed testicles, and is therefore prohibited by a standard negative mitzva from marrying a Jewish woman. If he violated the prohibition and married her, his marriage is invalid according to Rabbi Akiva, just as if he had married a woman who is forbidden to him by a prohibition punishable by *karet*. Why, then, should his *ḥalitza* be valid?
+**GEMARA: Now, we learned** that **Rabbi Akiva said: Those liable for** violating **a prohibition are like those liable to** receive ***karet*** with regard to the validity of their marriage and all its ramifications, **and those liable to** receive ***karet* are not eligible** to perform ***ḥalitza* or levirate marriage.** A eunuch caused by man has the status of a man with crushed testicles, and is therefore prohibited by a standard negative mitzva from marrying a Jewish woman. If he violated the prohibition and married her, his marriage is invalid according to Rabbi Akiva, just as if he had married a woman who is forbidden to him by a prohibition punishable by *karet*. Why, then, should his *ḥalitza* be valid?
 
 
 ###### Yevamot 79b:10
@@ -36095,7 +36095,7 @@ It is taught in the mishna that **Rabbi Eliezer says:** If one had intercourse w
 **יֵשׁ מוּתָּרוֹת** לְבַעְלֵיהֶן וַאֲסוּרוֹת לְיִבְמֵיהֶן, מוּתָּרוֹת לְיִבְמֵיהֶן וַאֲסוּרוֹת לְבַעְלֵיהֶן. מוּתָּרוֹת לָאֵלּוּ וְלָאֵלּוּ, וַאֲסוּרוֹת לָאֵלּוּ וְלָאֵלּוּ.
 
 
-**MISHNA:** **There are** women **who are permitted to their husbands and forbidden to their *yevamin*,** while others **are permitted to their *yevamin* and forbidden to their husbands.** Certain women **are permitted** both **to these and to those, and** others **are forbidden to** both **these and to those.**
+**MISHNA: There are** women **who are permitted to their husbands and forbidden to their *yevamin*,** while others **are permitted to their *yevamin* and forbidden to their husbands.** Certain women **are permitted** both **to these and to those, and** others **are forbidden to** both **these and to those.**
 
 
 ###### Yevamot 84a:6
@@ -37001,7 +37001,7 @@ The Gemara asks with regard to the penalty imposed on Levites: **And from where 
 **מַתְנִי׳** בַּת יִשְׂרָאֵל שֶׁנִּיסֵּת לְכֹהֵן — תֹּאכַל בִּתְרוּמָה. מֵת וְלָהּ הֵימֶנּוּ בֵּן — תֹּאכַל בִּתְרוּמָה. נִיסֵּת לְלֵוִי — תֹּאכַל בְּמַעֲשֵׂר. מֵת וְלָהּ הֵימֶנּוּ בֵּן — תֹּאכַל בְּמַעֲשֵׂר. נִיסֵּת לְיִשְׂרָאֵל — לֹא תֹּאכַל לֹא בִּתְרוּמָה וְלֹא בְּמַעֲשֵׂר. מֵת וְלָהּ הֵימֶנּוּ בֵּן — לֹא תֹּאכַל לֹא בִּתְרוּמָה וְלֹא בְּמַעֲשֵׂר.
 
 
-**MISHNA:** **An Israelite woman married to a priest may partake of *teruma*.** If the priest **died and she had a child from him, she may** continue to **partake of *teruma*.** If she subsequently **married a Levite,** she may no longer partake of *teruma* but **she may partake of** the first **tithe** on his account. If he, too, **died and she** had **a child from him, she may** continue to **partake of tithe** on account of the child. If she then **married an Israelite, she may partake of neither *teruma* nor tithe.** If her Israelite husband **died and she** had **a child from him, she** still **may partake of neither *teruma* nor tithe.**
+**MISHNA: An Israelite woman married to a priest may partake of *teruma*.** If the priest **died and she had a child from him, she may** continue to **partake of *teruma*.** If she subsequently **married a Levite,** she may no longer partake of *teruma* but **she may partake of** the first **tithe** on his account. If he, too, **died and she** had **a child from him, she may** continue to **partake of tithe** on account of the child. If she then **married an Israelite, she may partake of neither *teruma* nor tithe.** If her Israelite husband **died and she** had **a child from him, she** still **may partake of neither *teruma* nor tithe.**
 
 
 ###### Yevamot 86b:9
@@ -37367,7 +37367,7 @@ If, however, **she did not marry by** permission of **the court, she must leave*
 **גְּמָ׳** מִדְּקָתָנֵי סֵיפָא: נִשֵּׂאת שֶׁלֹּא בִּרְשׁוּת — מוּתֶּרֶת לַחְזוֹר לוֹ, שֶׁלֹּא בִּרְשׁוּת בֵּית דִּין, אֶלָּא בְּעֵדִים. מִכְּלָל דְּרֵישָׁא בִּרְשׁוּת בֵּית דִּין, וּבְעֵד אֶחָד. אַלְמָא עֵד אֶחָד נֶאֱמָן.
 
 
-**GEMARA:** **From** the fact **that the latter clause** of the mishna **teaches:** If **she married without** the **consent** of the court she is **permitted to return to him,** this indicates that she did so **not by** the **consent** of the **court, but** rather **by witnesses,** i.e., as there are two witnesses, she does not require special permission from the court. With this in mind, **it may be inferred that the first clause** of the mishna, which speaks of one who acted **with the consent of** the **court,** is referring to a situation **when** there was **one witness. Apparently, one witness is deemed credible** when he testifies about a husband’s death, i.e., the court will permit a wife to marry on the basis of the testimony of a lone witness.
+**GEMARA: From** the fact **that the latter clause** of the mishna **teaches:** If **she married without** the **consent** of the court she is **permitted to return to him,** this indicates that she did so **not by** the **consent** of the **court, but** rather **by witnesses,** i.e., as there are two witnesses, she does not require special permission from the court. With this in mind, **it may be inferred that the first clause** of the mishna, which speaks of one who acted **with the consent of** the **court,** is referring to a situation **when** there was **one witness. Apparently, one witness is deemed credible** when he testifies about a husband’s death, i.e., the court will permit a wife to marry on the basis of the testimony of a lone witness.
 
 
 ###### Yevamot 87b:17
@@ -40171,7 +40171,7 @@ Rav Huna, son of Rav Yehoshua, elaborates: **According to** the opinion of **Rab
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶם רַבִּי שִׁמְעוֹן לַחֲכָמִים: אִם בִּיאָה רִאשׁוֹנָה בִּיאָה — בִּיאָה שְׁנִיָּיה אֵינָהּ בִּיאָה. וְאִם בִּיאָה רִאשׁוֹנָה אֵינָהּ בִּיאָה — בִּיאָה שְׁנִיָּיה נָמֵי אֵינָהּ בִּיאָה.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi Shimon said to the Rabbis: If** the **first sexual act** of a nine-year-old is considered a proper act of **sexual relations,** then the **second act is not an act** of consequence, just as the intercourse of one adult *yavam* after that of another adult *yavam* is of no effect. **And if** you say that the **first sexual act is not** considered **a sexual act,** the **second act** of himself or his brother **is also not a sexual act.** However, the Rabbis maintain that as the intercourse of a nine-year-old is like a levirate betrothal, one sexual act can take effect after another.
+**GEMARA: It is taught** in a *baraita* that **Rabbi Shimon said to the Rabbis: If** the **first sexual act** of a nine-year-old is considered a proper act of **sexual relations,** then the **second act is not an act** of consequence, just as the intercourse of one adult *yavam* after that of another adult *yavam* is of no effect. **And if** you say that the **first sexual act is not** considered **a sexual act,** the **second act** of himself or his brother **is also not a sexual act.** However, the Rabbis maintain that as the intercourse of a nine-year-old is like a levirate betrothal, one sexual act can take effect after another.
 
 
 ###### Yevamot 96b:3
@@ -40446,7 +40446,7 @@ On the same issue, the Gemara relates: **When they would come before Rava** to i
 **נוֹשְׂאִין עַל הָאֲנוּסָה** וְעַל הַמְפוּתָּה, הָאוֹנֵס וְהַמְפַתֶּה עַל הַנְּשׂוּאָה — חַיָּיב. נוֹשֵׂא אָדָם אֲנוּסַת אָבִיו וּמְפוּתַּת אָבִיו, אֲנוּסַת בְּנוֹ וּמְפוּתַּת בְּנוֹ. רַבִּי יְהוּדָה אוֹסֵר בַּאֲנוּסַת אָבִיו וּמְפוּתַּת אָבִיו.
 
 
-**MISHNA:** **One may marry** a relative, e.g., the sister or the mother, **of the woman he raped and of the woman he seduced.** However, **one who rapes and one who seduces** a relative **of the woman who is married** to him **is liable** to receive capital punishment or *karet* for engaging in prohibited sexual intercourse, depending on the particular family relationship. **A man may marry a woman raped by his father, or a woman seduced by his father,** or **a woman raped by his son, or a woman seduced by his son. Rabbi Yehuda prohibits** marriage **in** the case of **a woman raped by his father or a woman seduced by his father.**
+**MISHNA: One may marry** a relative, e.g., the sister or the mother, **of the woman he raped and of the woman he seduced.** However, **one who rapes and one who seduces** a relative **of the woman who is married** to him **is liable** to receive capital punishment or *karet* for engaging in prohibited sexual intercourse, depending on the particular family relationship. **A man may marry a woman raped by his father, or a woman seduced by his father,** or **a woman raped by his son, or a woman seduced by his son. Rabbi Yehuda prohibits** marriage **in** the case of **a woman raped by his father or a woman seduced by his father.**
 
 
 ###### Yevamot 97a:10
@@ -40457,7 +40457,7 @@ On the same issue, the Gemara relates: **When they would come before Rava** to i
 **גְּמָ׳** תְּנֵינָא לְהָא דְּתָנוּ רַבָּנַן: אָנַס אִשָּׁה — מוּתָּר לִישָּׂא בִּתָּהּ, נָשָׂא אִשָּׁה — אָסוּר לִישָּׂא בִּתָּהּ. וּרְמִינְהוּ: הַנִּטְעָן מִן הָאִשָּׁה — אָסוּר בְּאִמָּהּ וּבְבִתָּהּ וּבַאֲחוֹתָהּ! מִדְּרַבָּנַן.
 
 
-**GEMARA:** **We learned** in the mishna **that which the Sages teach** in a *baraita*: If a man **raped a woman, he is permitted to marry her daughter.** If **he married a woman, it is prohibited** for him **to marry her daughter. However,** the Gemara **raises a contradiction** from another *baraita*: **One who is alleged** to have engaged in intercourse **with** a particular **woman is prohibited** from marriage **with her mother, and with her daughter, and with her sister.** Apparently, as a consequence of non-marital intercourse, there is a prohibition against the man marrying the woman’s relatives. The Gemara answers: This is merely prohibited by **rabbinic** decree, lest the man continue to engage in intercourse with this particular woman after marrying one of her relatives, thereby transgressing a Torah prohibition.
+**GEMARA: We learned** in the mishna **that which the Sages teach** in a *baraita*: If a man **raped a woman, he is permitted to marry her daughter.** If **he married a woman, it is prohibited** for him **to marry her daughter. However,** the Gemara **raises a contradiction** from another *baraita*: **One who is alleged** to have engaged in intercourse **with** a particular **woman is prohibited** from marriage **with her mother, and with her daughter, and with her sister.** Apparently, as a consequence of non-marital intercourse, there is a prohibition against the man marrying the woman’s relatives. The Gemara answers: This is merely prohibited by **rabbinic** decree, lest the man continue to engage in intercourse with this particular woman after marrying one of her relatives, thereby transgressing a Torah prohibition.
 
 
 ###### Yevamot 97a:11
@@ -40691,7 +40691,7 @@ The Gemara cites another riddle: **You and I are cousins; your father and I are 
 **גְּמָ׳** בְּנֵי יוּדָן אַמְתָּא אִשְׁתַּחְרוּר, שְׁרָא לְהוּ רַב אַחָא בַּר יַעֲקֹב לְמִינְסַב נְשֵׁי דַּהֲדָדֵי. אֲמַר לֵיהּ רָבָא: וְהָא רַב שֵׁשֶׁת אָסַר! אֲמַר לֵיהּ: הוּא אָסַר וַאֲנָא שָׁרֵינָא.
 
 
-**GEMARA:** **The sons of Yudan the maidservant were freed. Rav Aḥa bar Ya’akov allowed them to marry each other’s wives** after divorce. **Rava said to him: Didn’t Rav Sheshet prohibit** marriage in that case? Rav Aḥa bar Ya’akov **said to him: He prohibited** it **and I permit** it. I disagree with his ruling.
+**GEMARA: The sons of Yudan the maidservant were freed. Rav Aḥa bar Ya’akov allowed them to marry each other’s wives** after divorce. **Rava said to him: Didn’t Rav Sheshet prohibit** marriage in that case? Rav Aḥa bar Ya’akov **said to him: He prohibited** it **and I permit** it. I disagree with his ruling.
 
 
 ###### Yevamot 97b:10
@@ -41853,7 +41853,7 @@ It is stated in the mishna: **And if both** uncertain fathers **were in one prie
 **מִצְוַת חֲלִיצָה** בִּשְׁלֹשָׁה דַּיָּינִין, וַאֲפִילּוּ שְׁלָשְׁתָּן הֶדְיוֹטוֹת. חָלְצָה בְּמִנְעָל — חֲלִיצָתָהּ כְּשֵׁרָה, בְּאַנְפִּילְיָא — חֲלִיצָתָהּ פְּסוּלָה. בְּסַנְדָּל שֶׁיֵּשׁ לוֹ עָקֵב — כָּשֵׁר, וְשֶׁאֵין לוֹ עָקֵב — פְּסוּל.
 
 
-**MISHNA:** **The mitzva of *ḥalitza*,** the ritual through which the *yavam* frees the *yevama* of her levirate bonds, **must be** performed before **three judges, and** the ritual does not require the judges to be experts fit to adjudicate other matters, as **even if all three are laymen,** it is acceptable. **If she performed *ḥalitza*** while he was wearing **a shoe** made of soft leather that covers the whole foot, **her *ḥalitza* is valid,** but if she performed *ḥalitza* while he was wearing **a soft shoe [*anpileya*]** made of cloth, **her *ḥalitza* is invalid,** as it is not considered a real shoe. If *ḥalitza* was performed while he was wearing **a sandal,** i.e., footwear made of hard leather, **that has a heel,** it is **valid; but** if performed with a sandal **without a heel, it is invalid** *ḥalitza*.
+**MISHNA: The mitzva of *ḥalitza*,** the ritual through which the *yavam* frees the *yevama* of her levirate bonds, **must be** performed before **three judges, and** the ritual does not require the judges to be experts fit to adjudicate other matters, as **even if all three are laymen,** it is acceptable. **If she performed *ḥalitza*** while he was wearing **a shoe** made of soft leather that covers the whole foot, **her *ḥalitza* is valid,** but if she performed *ḥalitza* while he was wearing **a soft shoe [*anpileya*]** made of cloth, **her *ḥalitza* is invalid,** as it is not considered a real shoe. If *ḥalitza* was performed while he was wearing **a sandal,** i.e., footwear made of hard leather, **that has a heel,** it is **valid; but** if performed with a sandal **without a heel, it is invalid** *ḥalitza*.
 
 
 ###### Yevamot 101a:10

@@ -27,5 +27,5 @@ Version (He): Vilna, 1908-1909 (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Oktzin/r/3:3:1](https://torahapp.org/share/book/Tosafot%20Rabbi%20Akiva%20Eiger%20on%20Mishnah%20Oktzin/r/3:3:1)
 
 
-[אות א] **צריכה מחשבה.**ומ"מ האוכלו חייב משום נבלה דאין לדמות איסור לטומאה או דכיון שמשימו בפיו לאוכלו אין לך מחשבה גדולה מזו. תוספות מנחות (ס"ט ע"א):
+[אות א] **צריכה מחשבה.** ומ"מ האוכלו חייב משום נבלה דאין לדמות איסור לטומאה או דכיון שמשימו בפיו לאוכלו אין לך מחשבה גדולה מזו. תוספות מנחות (ס"ט ע"א):
 

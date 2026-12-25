@@ -6234,7 +6234,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_VIII%20Pregnancy/r/60:211](https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_VIII%20Pregnancy/r/60:211)
 
 
-**שבב (צ'יפ) גנטי** (CMA **–**Chromosomal Micro**-**array Analysis) – בעבר, בבדיקות שגרתיות של דיגום סיסי שִליה ושל דיקור מי שפיר שמיועדות למצוא בעיות כרומוזומליות, היה נבדק הקריוטיפ של העובר, דהיינו – מספר הכרומוזומים והמבנה שלהם. שינויים קטנים בתוך הכרומוזומים לא מתגלים בבדיקת הקריוטיפ.
+**שבב (צ'יפ) גנטי** (CMA **–** Chromosomal Micro**-**array Analysis) – בעבר, בבדיקות שגרתיות של דיגום סיסי שִליה ושל דיקור מי שפיר שמיועדות למצוא בעיות כרומוזומליות, היה נבדק הקריוטיפ של העובר, דהיינו – מספר הכרומוזומים והמבנה שלהם. שינויים קטנים בתוך הכרומוזומים לא מתגלים בבדיקת הקריוטיפ.
 
 
 ###### Sefer Puah, Third Volume; Pregnancy and Birth, VIII Pregnancy 60:212
@@ -6402,7 +6402,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_VIII%20Pregnancy/r/60:228](https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_VIII%20Pregnancy/r/60:228)
 
 
-דיקור החלל הצלומי - ראה אוצר המושגים, ערך **דיקור החלל הצלומי (צלוסינטזיס,** **Coelocentesis)**.
+דיקור החלל הצלומי - ראה אוצר המושגים, ערך **דיקור החלל הצלומי (צלוסינטזיס, Coelocentesis)**.
 
 
 ###### Sefer Puah, Third Volume; Pregnancy and Birth, VIII Pregnancy 60:229
@@ -25567,7 +25567,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_XII%20Contraception/r/79:58](https://torahapp.org/share/book/Sefer%20Puah/s/Third%20Volume%3B%20Pregnancy%20and%20Birth,_XII%20Contraception/r/79:58)
 
 
-**מבוא רפואי**⁴²****
+**מבוא רפואי**⁴²
 
 footnotes:
 ⁴² מבוסס על דברים שכתב למחברי הספר ד"ר רענן טל – מומחה בכירורגיה אורולוגית, עוסק בתפקוד מיני ובפוריות הגבר, ורופא בכיר ביחידה לנוירואורולוגיה במרכז הרפואי רמב"ם.
@@ -42858,7 +42858,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_XVI%20Scientific%20Innovations%20in%20the%20Human%20Body%20and%20Future%20Research/r/102:1](https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_XVI%20Scientific%20Innovations%20in%20the%20Human%20Body%20and%20Future%20Research/r/102:1)
 
 
-**הגנום האנושי והנדסה גנטית**¹
+**הגנום האנושי והנדסה גנטית** ¹
 
 footnotes:
 ¹ הפרק הועבר לאחר כתיבתו לרב דוב פופר, רב יועץ ופוסק במכון פוע"ה ויועץ גנטי מוסמך במרכז הרפואי הדסה עין כרם. הערותיו ותיקוניו שולבו בגוף הפרק, ואנו מודים לו על כך.
@@ -43322,7 +43322,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_Bibliography/r/1](https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_Bibliography/r/1)
 
 
-**מקורות [ביבליוגרפיה] לספר פועה, כרכים א-ד**
+**מקורות [ביבליוגרפיה] לספר פועה, כרכים א-ד** 
 
 לאחר שם הספר מופיעים: שם המחבר, שמו המלא של הספר ופרטי תוכן נוספים, שם העורך (אם יש), שם הוצאה (אם יש), מקום הדפסה, שנת הדפסה. בכתבי עת השתדלנו לכתוב את כלל שנות ההוצאה ואת שם העורכים הראשיים של כל גיליון עד כמה שהשיגה ידנו. ציינו רק כתבי עת בשפה העברית, כתבי עת בשפה האנגלית שהשתמשנו בהם בספר לא צוינו.
 
@@ -44082,7 +44082,7 @@ footnotes:
 [https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_Bibliography/r/95](https://torahapp.org/share/book/Sefer%20Puah/s/Fourth%20Volume%3B%20Gynecology,%20Diseases,%20Society%20and%20Research,_Bibliography/r/95)
 
 
-**בדי השלחן** – הרב שרגא פייוול כהן, בדי השלחן, על שלחן ערוך יורה דעה, חלק הלכות נדה וחלק הלכות טבילה, הוצאת <SMALL>RABBI JACOB JOSEPH SCHOOL PRESS, ניו יורק תש"ם-תשס"ב.
+**בדי השלחן** – הרב שרגא פייוול כהן, בדי השלחן, על שלחן ערוך יורה דעה, חלק הלכות נדה וחלק הלכות טבילה, הוצאת RABBI JACOB JOSEPH SCHOOL PRESS, ניו יורק תש"ם-תשס"ב.
 
 
 ###### Sefer Puah, Fourth Volume; Gynecology, Diseases, Society and Research, Bibliography 96

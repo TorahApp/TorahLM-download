@@ -409,7 +409,7 @@ footnotes:
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/1:17:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/1:17:3)
 
 
-**ותחיין את** **הילדים.** בין זכרים בין נקבות וכן פירשו כל המפרשים:
+**ותחיין את הילדים.** בין זכרים בין נקבות וכן פירשו כל המפרשים:
 
 
 
@@ -806,7 +806,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/2:14:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/2:14:2)
 
 
-**הלהרגני** **אתה אומר** עלי רשע. איך אין אתה ירא לקרות אותי רשע. אין זה אלא שלהרגני אתה אומר ולא ארד עוד לחייך. ובזה מצא הרשע את עוונו. דבשביל שקרא אותו רשע היה רחוק ממנו למסרו למלכות שהוא סכ״נ ממש. אבל מצא עלילה לחשוב כי משה חושב להרגהו. וא״כ הבא להרגך השכם והרגהו. וזהו דרך רשעים בכל עת למצוא מענה על רשעותם:
+**הלהרגני אתה אומר** עלי רשע. איך אין אתה ירא לקרות אותי רשע. אין זה אלא שלהרגני אתה אומר ולא ארד עוד לחייך. ובזה מצא הרשע את עוונו. דבשביל שקרא אותו רשע היה רחוק ממנו למסרו למלכות שהוא סכ״נ ממש. אבל מצא עלילה לחשוב כי משה חושב להרגהו. וא״כ הבא להרגך השכם והרגהו. וזהו דרך רשעים בכל עת למצוא מענה על רשעותם:
 
 
 
@@ -1324,7 +1324,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/3:14:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/3:14:2)
 
 
-**ויאמר.** הוא מאמר בפ״ע. לא כמו שאמרת אם ישאלו מה שמי. אלא מתחלה. **כה תאמר לבני ישראל אהיה** **שלחני אליכם.** השילוח הוא ברור שתהא הגאולה עכ״פ אך אופן הגאולה היא עתידה להתברר:
+**ויאמר.** הוא מאמר בפ״ע. לא כמו שאמרת אם ישאלו מה שמי. אלא מתחלה. **כה תאמר לבני ישראל אהיה שלחני אליכם.** השילוח הוא ברור שתהא הגאולה עכ״פ אך אופן הגאולה היא עתידה להתברר:
 
 
 
@@ -1955,7 +1955,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/4:20:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/4:20:1)
 
 
-**ויקח משה** **וגו׳.** אחר שהודיעו ה׳ שאין לו לירא מרשעי ישראל המבקשים נפשו. שוב נתחזק באמונה ולא ירא אפילו לקחת אשתו ובניו למצרים. אע״ג שהיה לו לירא עבורם מפני פרעה שהרי לא הובטח אלא על עצמו כי אהיה עמך. וכמש״כ בס׳ בראשית ל״ב י׳ דבזה הלשון אין משמעו שמירת הנשים ג״כ. אבל מ״מ כבר בטח לבו שלא יאונה רע גם לאשתו ובניו:
+**ויקח משה וגו׳.** אחר שהודיעו ה׳ שאין לו לירא מרשעי ישראל המבקשים נפשו. שוב נתחזק באמונה ולא ירא אפילו לקחת אשתו ובניו למצרים. אע״ג שהיה לו לירא עבורם מפני פרעה שהרי לא הובטח אלא על עצמו כי אהיה עמך. וכמש״כ בס׳ בראשית ל״ב י׳ דבזה הלשון אין משמעו שמירת הנשים ג״כ. אבל מ״מ כבר בטח לבו שלא יאונה רע גם לאשתו ובניו:
 
 
 ###### Haamek Davar on Exodus 4:20:2
@@ -2405,7 +2405,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/5:11:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/5:11:1)
 
 
-**לכו** **קחו לכם תבן.** טוב שתקחו במחיר מאנשי מצרים:
+**לכו קחו לכם תבן.** טוב שתקחו במחיר מאנשי מצרים:
 
 
 ###### Haamek Davar on Exodus 5:11:2
@@ -2737,7 +2737,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/6:6:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/6:6:3)
 
 
-**והוצאתי אתכם וגו׳.** ביאר ארבע לשונות של גאולה שידוע שקבעו חז״ל נגדם ארבעה כוסות של יין. ויש להסביר ענין ד׳ לשונות. וגם הלא יפה הקשה במרדכי פ׳ ע״פ למה זה קבעו ארבעה כוסות של יין ולא ארבעה מיני לחם או בשר וכדומה. והנה תניא בע״פ דקי״ז ת״ר כוס חמישי אומר עליו הלל הגדול. והובא נוסח זו ברי״ף ורמב״ם וש״ע שמצוה לעשות כוס ה׳ ואינו לעיכובא. והוא פלא ממ״נ או כי צריך להיות חובה או לא יבוא כלל. אבל הענין. דמושכל פשוט הוא שא״א לצייר שיהא איש המוני שהוא כעבד כנעני עומד בעבודת חומר ולבנים ועלה במשך מועט למעלת ישראל ראוי לעמוד במעמד הר סיני לקבל התורה במורא גדול של גלוי שכינה. וע״כ נדרש להעלות דעתו וצלמו של האדם לאט לאט. וכך היה בישראל שהיו מגושמים בצורה ובדעת ונתעלו במשך מועט עד שהגיעו לה״ס. והיינו ד׳ לשונות של גאולה. מתחלה **והוצאתי אתכם מתחת סבלות** **מצרים.** שהוא עסק חומר ולבנים שיצאו מזה משעה שהגיעו למכת ערוב כמו שיבואר להלן ח׳ כ״ח. ועדיין היו בחזקת משועבדים לעבדות עד שהגיעו למכת ברד שאז החל להוקיר את ישראל כמו שיבואר להלן ט׳ ל״ה. וע״ז כתיב **והצלתי אתכם מעבודתם.** הרי נתעלו עוד צלמם ודעתם לשבח. ועדיין היו תחת משרת המלוכה ודעת המלך עליהם. ובמכת בכורות הגיעו למעלת בני חורין ע״ז כתיב **וגאלתי וגו׳.** אח״כ העלה אותם הקב״ה למעלת **ולקחתי אתכם לי לעם וגו׳.** וקבעו לזכרון ארבעה כוסות באשר שאין דבר מאכל ומשקה משנה תואר פניו ודעתו של אדם כמו שתיית יין המשמח לב ומטיב גהה. ובזה יבואר יפה ענין כוס חמישי להלן במקרא הסמוך:
+**והוצאתי אתכם וגו׳.** ביאר ארבע לשונות של גאולה שידוע שקבעו חז״ל נגדם ארבעה כוסות של יין. ויש להסביר ענין ד׳ לשונות. וגם הלא יפה הקשה במרדכי פ׳ ע״פ למה זה קבעו ארבעה כוסות של יין ולא ארבעה מיני לחם או בשר וכדומה. והנה תניא בע״פ דקי״ז ת״ר כוס חמישי אומר עליו הלל הגדול. והובא נוסח זו ברי״ף ורמב״ם וש״ע שמצוה לעשות כוס ה׳ ואינו לעיכובא. והוא פלא ממ״נ או כי צריך להיות חובה או לא יבוא כלל. אבל הענין. דמושכל פשוט הוא שא״א לצייר שיהא איש המוני שהוא כעבד כנעני עומד בעבודת חומר ולבנים ועלה במשך מועט למעלת ישראל ראוי לעמוד במעמד הר סיני לקבל התורה במורא גדול של גלוי שכינה. וע״כ נדרש להעלות דעתו וצלמו של האדם לאט לאט. וכך היה בישראל שהיו מגושמים בצורה ובדעת ונתעלו במשך מועט עד שהגיעו לה״ס. והיינו ד׳ לשונות של גאולה. מתחלה **והוצאתי אתכם מתחת סבלות מצרים.** שהוא עסק חומר ולבנים שיצאו מזה משעה שהגיעו למכת ערוב כמו שיבואר להלן ח׳ כ״ח. ועדיין היו בחזקת משועבדים לעבדות עד שהגיעו למכת ברד שאז החל להוקיר את ישראל כמו שיבואר להלן ט׳ ל״ה. וע״ז כתיב **והצלתי אתכם מעבודתם.** הרי נתעלו עוד צלמם ודעתם לשבח. ועדיין היו תחת משרת המלוכה ודעת המלך עליהם. ובמכת בכורות הגיעו למעלת בני חורין ע״ז כתיב **וגאלתי וגו׳.** אח״כ העלה אותם הקב״ה למעלת **ולקחתי אתכם לי לעם וגו׳.** וקבעו לזכרון ארבעה כוסות באשר שאין דבר מאכל ומשקה משנה תואר פניו ודעתו של אדם כמו שתיית יין המשמח לב ומטיב גהה. ובזה יבואר יפה ענין כוס חמישי להלן במקרא הסמוך:
 
 
 ###### Haamek Davar on Exodus 6:6:4
@@ -2767,7 +2767,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/6:7:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/6:7:2)
 
 
-**והייתי** **לכם לאלהים.** מנהיג טבע הליכות חיי עולם בהשגחה פרטית:
+**והייתי לכם לאלהים.** מנהיג טבע הליכות חיי עולם בהשגחה פרטית:
 
 
 ###### Haamek Davar on Exodus 6:7:3
@@ -2873,7 +2873,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/6:14:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/6:14:1)
 
 
-**אלה ראשי בית** **אבותם.** כאן ייחס בית הלוי באשר עד כה היה הרצון שיהא נעשה הכל ע״י משה בעצמו כמו במדבר ובהר סיני. ורק במדין צירף הקב״ה את אהרן לדיבור הראשון עם ישראל ועם פרעה. אבל עתה כאשר נצטוו שניהם בכל העסק. ואהרן היה גדולתו משום שהיה משבט לוי כמו שאמר ה׳ הלא אהרן אחיך הלוי. ע״כ מיחס עתה כל שבט לוי להודיע כמה היה גדול כח אותו שבט עד שכ״כ גדולי הדור היו באותה שעה מהם ולא משבט ראובן ושמעון שהיו ראשונים להנהגת הדור כמבואר ברבה במדבר פי״ג ע״ז הפסוק אלה ראשי וגו׳ רבנן אמרי כל השבטים לא הנהיגו שררה במצרים ראובן שמעון ולוי הנהיגו שררה במצרים מת ראובן נתנו שררה לשמעון מת שמעון נתנו ללוי מת לוי בקשו לתת שררה ליהודה יצאה ב״ק ואמרה להם הניחו אותה כו׳. ולא חזרה לבני ראובן ושמעון. משום שלא היו מהם גדולי הדור אלא הראשונים. אבל משבט לוי כל הנמנים בפ׳ זו היו מצוינים בגדולה ובמעלה. והיה עוד הרבה בנים לכל אחד. וכן היו בנים לחברון בן קהת כמבואר בס׳ במדבר משפחת החברוני. אלא שאין הכתוב מונה כ״א גדולי הדור שהנהיגו שררה על הצבור. וכ״ז גרם לאהרן שהיה גדול מכולם להצטרף לענין רם ונשא של י״מ. וכמו שסיפר המקרא בדה״י א׳ י״ב. חשיבות של צדוק הכהן הראש שהיו בית אביו שרים עשרים ושנים כך היה גדולת השבט מועיל לאהרן. אבל משה לא בא גדלותו מחמת שבא משבט לוי אלא משום שהיה מסוגל לתורה וכח התורה לבדו גדול ונעלה מכל יחס כדתנן שלהי מס׳ הוריות. כמו איש מסוגל להיות בראש שרי צבאות המלחמה כבודו ויקרתו עולה על כל יחס קרובי מלכותא דארעא:
+**אלה ראשי בית אבותם.** כאן ייחס בית הלוי באשר עד כה היה הרצון שיהא נעשה הכל ע״י משה בעצמו כמו במדבר ובהר סיני. ורק במדין צירף הקב״ה את אהרן לדיבור הראשון עם ישראל ועם פרעה. אבל עתה כאשר נצטוו שניהם בכל העסק. ואהרן היה גדולתו משום שהיה משבט לוי כמו שאמר ה׳ הלא אהרן אחיך הלוי. ע״כ מיחס עתה כל שבט לוי להודיע כמה היה גדול כח אותו שבט עד שכ״כ גדולי הדור היו באותה שעה מהם ולא משבט ראובן ושמעון שהיו ראשונים להנהגת הדור כמבואר ברבה במדבר פי״ג ע״ז הפסוק אלה ראשי וגו׳ רבנן אמרי כל השבטים לא הנהיגו שררה במצרים ראובן שמעון ולוי הנהיגו שררה במצרים מת ראובן נתנו שררה לשמעון מת שמעון נתנו ללוי מת לוי בקשו לתת שררה ליהודה יצאה ב״ק ואמרה להם הניחו אותה כו׳. ולא חזרה לבני ראובן ושמעון. משום שלא היו מהם גדולי הדור אלא הראשונים. אבל משבט לוי כל הנמנים בפ׳ זו היו מצוינים בגדולה ובמעלה. והיה עוד הרבה בנים לכל אחד. וכן היו בנים לחברון בן קהת כמבואר בס׳ במדבר משפחת החברוני. אלא שאין הכתוב מונה כ״א גדולי הדור שהנהיגו שררה על הצבור. וכ״ז גרם לאהרן שהיה גדול מכולם להצטרף לענין רם ונשא של י״מ. וכמו שסיפר המקרא בדה״י א׳ י״ב. חשיבות של צדוק הכהן הראש שהיו בית אביו שרים עשרים ושנים כך היה גדולת השבט מועיל לאהרן. אבל משה לא בא גדלותו מחמת שבא משבט לוי אלא משום שהיה מסוגל לתורה וכח התורה לבדו גדול ונעלה מכל יחס כדתנן שלהי מס׳ הוריות. כמו איש מסוגל להיות בראש שרי צבאות המלחמה כבודו ויקרתו עולה על כל יחס קרובי מלכותא דארעא:
 
 
 
@@ -4459,7 +4459,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/10:9:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/10:9:1)
 
 
-**בנערינו ובזקנינו נלך.** שגם המה מחויבים בעבודה כמו הגברים. וגם. **בבנינו ובבנותינו וגו׳.** אע״פ שהמה באמת לאו בני עבודה נינהו מ״מ. **נלך**עמהם. **כי חג ה׳ לנו.** והוא שמחה וא״א לשמוח בלי בנים ובנות והצאן ובקר אנו צריכין לקרבן החג:
+**בנערינו ובזקנינו נלך.** שגם המה מחויבים בעבודה כמו הגברים. וגם. **בבנינו ובבנותינו וגו׳.** אע״פ שהמה באמת לאו בני עבודה נינהו מ״מ. **נלך** עמהם. **כי חג ה׳ לנו.** והוא שמחה וא״א לשמוח בלי בנים ובנות והצאן ובקר אנו צריכין לקרבן החג:
 
 
 
@@ -4582,7 +4582,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/10:17:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/10:17:1)
 
 
-**שא נא חטאתי.** שאו מיבעי כמו והעתירו אלא אמר לה׳ שהרי אין משה ואהרן יכולין לישא חטאו לה׳. ע״כ ביקש מה׳ שא נא וגו׳. **ויסר** **מעלי וגו׳.** ולא פירש שישלח את ישראל כי השעה נחוצה מאד ואין עת להאריך בדברים שרחש בלבבו באיזה אופנים:
+**שא נא חטאתי.** שאו מיבעי כמו והעתירו אלא אמר לה׳ שהרי אין משה ואהרן יכולין לישא חטאו לה׳. ע״כ ביקש מה׳ שא נא וגו׳. **ויסר מעלי וגו׳.** ולא פירש שישלח את ישראל כי השעה נחוצה מאד ואין עת להאריך בדברים שרחש בלבבו באיזה אופנים:
 
 
 
@@ -4721,7 +4721,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/10:26:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/10:26:2)
 
 
-**ואנחנו לא** **נדע מה נעבוד וגו׳.** איזה. שור או כשב. אם בן שנה או שנתים וכדומה. וא״כ בע״כ יוקח הכל לשם:
+**ואנחנו לא נדע מה נעבוד וגו׳.** איזה. שור או כשב. אם בן שנה או שנתים וכדומה. וא״כ בע״כ יוקח הכל לשם:
 
 
 
@@ -6252,7 +6252,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/14:4:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/14:4:1)
 
 
-**ואכבדה בפרעה** **ובכל חילו.** שלא נטבעו בים אלא חילו של פרעה ולא המון עם מצרים וכ״כ בחי׳ רשב״א יבמות פ׳ הערל:
+**ואכבדה בפרעה ובכל חילו.** שלא נטבעו בים אלא חילו של פרעה ולא המון עם מצרים וכ״כ בחי׳ רשב״א יבמות פ׳ הערל:
 
 
 ###### Haamek Davar on Exodus 14:4:2
@@ -6725,7 +6725,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/14:28:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/14:28:1)
 
 
-**וישבו המים ויכסו וגו׳.**אז נשקעו כולם:
+**וישבו המים ויכסו וגו׳.** אז נשקעו כולם:
 
 
 ###### Haamek Davar on Exodus 14:28:2
@@ -7328,7 +7328,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/15:26:6](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/15:26:6)
 
 
-**כל המחלה וגו׳.** הוא הבטחה המיוחדת לת״ח על מלוי פרנסה שיהא באופן מסובב. שבאמת יסוד לפרנסה בא אך ע״י עבודה. שהוא קרבנות או תפלה כמש״כ בספר בראשית ובס׳ דברים. אבל עסק התורה אין עיקרו בא לתועלת לחיי ישראל אלא להגין מכל רע שע״כ הוא מכונה משמרת כמש״כ בס׳ בראשית עה״פ וישמור משמרתי. אלא באשר שבכלל כל רע הוא חולי. וכדאיתא בעירובין דנ״ד חש בעצמותיו יעסוק בתורה שנאמר ושקוי לעצמותיך חש בכל גופו יעסוק בתורה שנאמר ולכל בשרו מרפא. והרי רעב או צמא מביאין מחלה גדולה. ע״כ מביא עסק התורה לידי פרנסה כדי שלא יחלה. וזהו דבר משה אחרי אשר תהיו עוסקים בתורה **כל המחלה אשר שמתי** **במצרים וגו׳.** ונכלל נזה מחלת צמאון שהיה בעת מכת דם. ומחלת הרעב שהיה בעת מכת ברד וארבה ששחתו התבואה:
+**כל המחלה וגו׳.** הוא הבטחה המיוחדת לת״ח על מלוי פרנסה שיהא באופן מסובב. שבאמת יסוד לפרנסה בא אך ע״י עבודה. שהוא קרבנות או תפלה כמש״כ בספר בראשית ובס׳ דברים. אבל עסק התורה אין עיקרו בא לתועלת לחיי ישראל אלא להגין מכל רע שע״כ הוא מכונה משמרת כמש״כ בס׳ בראשית עה״פ וישמור משמרתי. אלא באשר שבכלל כל רע הוא חולי. וכדאיתא בעירובין דנ״ד חש בעצמותיו יעסוק בתורה שנאמר ושקוי לעצמותיך חש בכל גופו יעסוק בתורה שנאמר ולכל בשרו מרפא. והרי רעב או צמא מביאין מחלה גדולה. ע״כ מביא עסק התורה לידי פרנסה כדי שלא יחלה. וזהו דבר משה אחרי אשר תהיו עוסקים בתורה **כל המחלה אשר שמתי במצרים וגו׳.** ונכלל נזה מחלת צמאון שהיה בעת מכת דם. ומחלת הרעב שהיה בעת מכת ברד וארבה ששחתו התבואה:
 
 
 ###### Haamek Davar on Exodus 15:26:7
@@ -8112,7 +8112,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 **כתב זאת זכרון בספר.** מה שאומר לך כי מחה אמחה וגו׳ תכתוב בספר וגם **ושים באזני יהושע.** זה הענין. ולפי הנראה הוא מיותר. שהרי כל דבר ה׳ למשה נכתב בספר התורה גם בלי דבר ה׳ שיכתוב לזכרון וגם ענין שים באזני יהושע אינו מבואר. אבל מתחלה יש לבאר גוף המאמר כי מחה אמחה את זכר עמלק. אם הכונה למלכות עמלק. על מה קבעו חז״ל מצות זכירה זו לדורות אחר שכבר נמחית מלכות הרשעה זו מה״ע. ואם אפי׳ יש איזה אנשים מזרע אומה זו בעולם מה זה ענין. ואם הכונה שיהא נשכח שמו וזכרו. זה א״א כלל. שהרי התורה נצחית והיא מזכרתו. אלא ע״כ הכונה תעודת עמלק בעולם. דזה ברור שלא לחנם התגרה עמלק עם ישראל. אשר בלי ספק לא נעלם ממנו כי לא בנקל יהי׳ יוכל לו. והלא מתעבר על ריב לא לו. אלא משום שראשית גוים עמלק. כדבר בלעם בעת הופע עליו אור רוה״ק. וע״כ אין הכונה שהיא האומה היותר מצלחת ומאושרת בעולם שהרי מעולם לא היה עמלק כ״א ממלכה שפלה. אלא הענין דכמו שהיה מלחמת אמרפל וחבריו על א״א ביחוד כמו שנתבאר מדיוק המקראות בס׳ בראשית. והוא משום שידעו שעל ידו נעשה עין משפט היינו להוריד השגחה עליונה ע״פ המעשים. כך מאז יצאו ישראל ממצרים ומוכן היה לקבל את התורה. הרע לאוה״ע ביותר. ועמלק הוא ראשית גוים השונא את ההשגחה תכלית שנאה . והבטיח הקב״ה כי תגיע שעה שימחה זכר עמלק היינו תכלית תעודתו שתהי׳ הליכות הטבע חפשי בלי השגחה לפי מעשים. זה הרצון יהי נשכח מאוה״ע והיה ה׳ למלך על כל הארץ. וזהו ימות המשיח שיגיע ב״ב. ואמר ה׳ למשה כתוב זאת זכרון בספר. כאדם שמספר לבנו איזה מעשה להביא לבו למוסר וכשמגיע לענין נחוץ ביותר שיהא מושרש בלבו. מדייק לו אביו ביותר ואומר זכור זה בני. אע״ג שרצונו שיזכור כל הענין מכ״מ מעמידו ביותר על ענין נחוץ בספורו. כך כל התורה עלינו לזכור ע״י כתיבת ס״ת אבל באשר אנחנו רואים שאמר הקב״ה למשה. כתוב זאת זכרון בספר עלינו להשכיל כי יש לנו לזכור זה הענין ביותר. כי הוא תכלית המבוקש שימלא כבוד ה׳ את כל הארץ ועלינו להאמין כי עוד תבא זה השעה והיא ביאת המשיח וע״ז אמר עוד ה׳ ושים באזני יהושע הוא הגדת דבר סוד שבזה. והוא זמן הקץ שגלה לאזנו. והמובן שגם היא יגלה למי שראוי לכך:
 
 
-***Inscribe this in the book as a reminder*** that which I shall say to you,*that I will utterly blot out, etc.*. And also *place [this matter] in the ears of Joshua.* And this appears to be superfluous. For behold, every word of God to Moses was written in the book of the Torah, even without God's word that he write it as a reminder. And also, the matter of, *place it in the ears of Joshua*, is not understood. But first, we have to explain the body of the statement, *that I will utterly blot out, etc.* If the intention is about the kingdom of Amalek, why did the sages, may their memory be blessed, establish the commandment of remembering this for [all of] the generations, given that this evil kingdom was already erased from the world? And even if there are a few people from the descendants of that nation in the world, what does it matter? And if the intention is that its fame and remembrance be forgotten, that is completely impossible. For behold, the Torah is eternal, and it mentions it. Rather, the intention is perforce about Amalek's legacy in the world. For it is clear that Amalek did not harass the people of Israel for nothing. As there is no doubt that they were aware that it would not be easy for them to beat [Israel]. Moreover, were they not getting involved in a conflict that was not [even] theirs? Rather, it was because *Amalek is the first of the nations* (Numbers 24:20), as per the words of Balaam, when the light of the holy spirit manifested itself upon him. And perforce the intention is not that it is the most successful or fortunate nation in the world. For behold, Amalek was always a lowly kingdom. Rather the idea is that just like it is clear from a precise reading of the verses in the book of Genesis that the war of Amraphel and his colleagues was specifically against our father Abraham — because they knew that through him, there would be an Eye of judgment, meaning the bringing down of divine providence according to the actions [of people] — so too, when the Jewish people went out of Egypt and were prepared to receive the Torah, the nations of the world thought that it was very bad. So Amalek is the first of nations, in that it hates providence with the greatest hatred. So the Holy One, blessed be He, promised [here] that there will come a time when the remembrance of Amalek, meaning its legacy that the ways of nature be free from providence according to the actions [of people], will be erased. Such a wish will be forgotten by the nations of the world, and the Lord will be king over all of the world (alluding to Zechariah 14:19). And this is [the nature of] the days of the Messiah, they should come speedily in our days. *And the Lord said to Moses, "Inscribe this in the book as a reminder*," like a man telling his son a story to lead his heart to instruction — when he reaches something that is very critical that it be ingrained in his heart, his father becomes very exacting and says, "Remember this, my son!" Even though his wish is that he remember the whole matter, he nevertheless is more insistent about the critical thing in his story. So, too, must we remember all of the Torah by writing a Torah scroll. But since we see that the Holy One, blessed be He, said to Moses, *Inscribe this in the book as a reminder*, it is incumbent upon us to understand that we must especially remember this thing. As it is the desired goal that the glory of God fills the whole world; and it is incumbent upon us to believe that such a time will still come, and that is the days of the Messiah. And it is about this that God said further, *place it in the ears of Joshua,* the secret about this, and that is the timing of the End which he revealed to his ears. And what is understood is that this too is revealed to someone who is fitting for it.
+***Inscribe this in the book as a reminder*** that which I shall say to you, *that I will utterly blot out, etc.*. And also *place [this matter] in the ears of Joshua.* And this appears to be superfluous. For behold, every word of God to Moses was written in the book of the Torah, even without God's word that he write it as a reminder. And also, the matter of, *place it in the ears of Joshua*, is not understood. But first, we have to explain the body of the statement, *that I will utterly blot out, etc.* If the intention is about the kingdom of Amalek, why did the sages, may their memory be blessed, establish the commandment of remembering this for [all of] the generations, given that this evil kingdom was already erased from the world? And even if there are a few people from the descendants of that nation in the world, what does it matter? And if the intention is that its fame and remembrance be forgotten, that is completely impossible. For behold, the Torah is eternal, and it mentions it. Rather, the intention is perforce about Amalek's legacy in the world. For it is clear that Amalek did not harass the people of Israel for nothing. As there is no doubt that they were aware that it would not be easy for them to beat [Israel]. Moreover, were they not getting involved in a conflict that was not [even] theirs? Rather, it was because *Amalek is the first of the nations* (Numbers 24:20), as per the words of Balaam, when the light of the holy spirit manifested itself upon him. And perforce the intention is not that it is the most successful or fortunate nation in the world. For behold, Amalek was always a lowly kingdom. Rather the idea is that just like it is clear from a precise reading of the verses in the book of Genesis that the war of Amraphel and his colleagues was specifically against our father Abraham — because they knew that through him, there would be an Eye of judgment, meaning the bringing down of divine providence according to the actions [of people] — so too, when the Jewish people went out of Egypt and were prepared to receive the Torah, the nations of the world thought that it was very bad. So Amalek is the first of nations, in that it hates providence with the greatest hatred. So the Holy One, blessed be He, promised [here] that there will come a time when the remembrance of Amalek, meaning its legacy that the ways of nature be free from providence according to the actions [of people], will be erased. Such a wish will be forgotten by the nations of the world, and the Lord will be king over all of the world (alluding to Zechariah 14:19). And this is [the nature of] the days of the Messiah, they should come speedily in our days. *And the Lord said to Moses, "Inscribe this in the book as a reminder*," like a man telling his son a story to lead his heart to instruction — when he reaches something that is very critical that it be ingrained in his heart, his father becomes very exacting and says, "Remember this, my son!" Even though his wish is that he remember the whole matter, he nevertheless is more insistent about the critical thing in his story. So, too, must we remember all of the Torah by writing a Torah scroll. But since we see that the Holy One, blessed be He, said to Moses, *Inscribe this in the book as a reminder*, it is incumbent upon us to understand that we must especially remember this thing. As it is the desired goal that the glory of God fills the whole world; and it is incumbent upon us to believe that such a time will still come, and that is the days of the Messiah. And it is about this that God said further, *place it in the ears of Joshua,* the secret about this, and that is the timing of the End which he revealed to his ears. And what is understood is that this too is revealed to someone who is fitting for it.
 
 
 
@@ -9073,7 +9073,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/19:19:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/19:19:1)
 
 
-**ויהי קול השופר.** אינו קול השופר שהיה תחלה יחד עם רעמים וברקים. אלא אחר ששקטו היה עוד קול השופר עם העשן מודיע לעם **משה ידבר וגו׳** **והקול היה הולך וחזק מאד.** מוסיף להתחזק כאשר יבואר לפנינו טעמו ש״ד. ועל מה הראה להודיענו **משה ידבר.** פרש״י לענין הדברות שלא שמעו מפי הגבורה אלא שתי הדברות. ולא נראה זה הביאור. שהרי זה אינו אלא לחד מ״ד ואפילו למש״כ דלכ״ע לא שמעו בשלימות כמו משה ג״כ ק׳ למה זה נצרך להזהיר את העם שישמעו מפי משה והרי המה הרגישו שהקב״ה מדבר עם משה והמה אינם יודעים מה. ובע״כ ישמעו ממנו. וגם עד כה הסכימו לשמוע מפי משה דברות ה׳. אלא בא הקב״ה להוסיף דאפילו מה שמשה ידבר היינו תורה שבע״פ שהוא אינו לשון הקב״ה בעצמו כמו פרשה שבכתב גם כן ידבר בעצמו לכל ישראל:
+**ויהי קול השופר.** אינו קול השופר שהיה תחלה יחד עם רעמים וברקים. אלא אחר ששקטו היה עוד קול השופר עם העשן מודיע לעם **משה ידבר וגו׳ והקול היה הולך וחזק מאד.** מוסיף להתחזק כאשר יבואר לפנינו טעמו ש״ד. ועל מה הראה להודיענו **משה ידבר.** פרש״י לענין הדברות שלא שמעו מפי הגבורה אלא שתי הדברות. ולא נראה זה הביאור. שהרי זה אינו אלא לחד מ״ד ואפילו למש״כ דלכ״ע לא שמעו בשלימות כמו משה ג״כ ק׳ למה זה נצרך להזהיר את העם שישמעו מפי משה והרי המה הרגישו שהקב״ה מדבר עם משה והמה אינם יודעים מה. ובע״כ ישמעו ממנו. וגם עד כה הסכימו לשמוע מפי משה דברות ה׳. אלא בא הקב״ה להוסיף דאפילו מה שמשה ידבר היינו תורה שבע״פ שהוא אינו לשון הקב״ה בעצמו כמו פרשה שבכתב גם כן ידבר בעצמו לכל ישראל:
 
 
 ###### Haamek Davar on Exodus 19:19:2
@@ -9136,7 +9136,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/19:24:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/19:24:1)
 
 
-**לך** **רד.** מן ההר. וכאן לא בא הדרש לך רד מגדולתך כמו להלן ל״ב ז׳ משום דלא אמר לך רד מן ההר. אבל כאן הרי הדבור הוא בדבר ההר ועלייתו:
+**לך רד.** מן ההר. וכאן לא בא הדרש לך רד מגדולתך כמו להלן ל״ב ז׳ משום דלא אמר לך רד מן ההר. אבל כאן הרי הדבור הוא בדבר ההר ועלייתו:
 
 
 ###### Haamek Davar on Exodus 19:24:2
@@ -9259,7 +9259,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/20:8:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/20:8:1)
 
 
-**זכור את יום השבת** **לקדשו.** לפי הפשט משמעות לקדשו הוא איסור מלאכה שהוא כמו הקדש שאסור ליהנות ממנו. וכמש״כ בספר בראשית עה״פ ויקדש אותו. אבל א״כ אינו מובן לשון זכור את יום השבת לקדשו. מה זו זכירה לכאן. והכי מיבעי קדש את יום השבת. וממילא ביום השביעי היה החיוב לזכור את יום השבת. ומכאן הוציאו חז״ל דרשות. בתלמודין דרשו מזה מ״ע של עונג שבת וקידוש היום. ולדעת המכילתא נ״ל קידוש היום מלקדשו. ודרשו מדכתיב זכור מלפני שבת כדתניא במכילתא זכרהו עד שלא יבא. ועיין מש״כ בס׳ דברים בפ׳ שמור. אמנם לפי הפשט יש להסביר על מלאכה ממש. ובאשר איסור הנאה יש בדברים שאין בהם קדושה ג״כ כמו בב״ח וכלה״כ וכדומה. אבל בשבת איסור מלאכה בו הוא מטעם קדושה וע״כ יש לנהוג בו מורא וכבוד הקדש. ובאשר שזה הענין אינו בפעולה אלא במחשבה מש״ה שייך לשון זכור. שיעלה על זכרונו הענין. כמו משמעות זכרון תרועה כמש״כ במקומו. דמשמעו שיזכור ענין מצוה זו של תרועה. ה״נ משמעו שיעלה במחשבתו קדושת שבת על מה הוא קדוש. ומי קדשו וכדומה שיבא מזה לנהוג אותו היום במעלה:
+**זכור את יום השבת לקדשו.** לפי הפשט משמעות לקדשו הוא איסור מלאכה שהוא כמו הקדש שאסור ליהנות ממנו. וכמש״כ בספר בראשית עה״פ ויקדש אותו. אבל א״כ אינו מובן לשון זכור את יום השבת לקדשו. מה זו זכירה לכאן. והכי מיבעי קדש את יום השבת. וממילא ביום השביעי היה החיוב לזכור את יום השבת. ומכאן הוציאו חז״ל דרשות. בתלמודין דרשו מזה מ״ע של עונג שבת וקידוש היום. ולדעת המכילתא נ״ל קידוש היום מלקדשו. ודרשו מדכתיב זכור מלפני שבת כדתניא במכילתא זכרהו עד שלא יבא. ועיין מש״כ בס׳ דברים בפ׳ שמור. אמנם לפי הפשט יש להסביר על מלאכה ממש. ובאשר איסור הנאה יש בדברים שאין בהם קדושה ג״כ כמו בב״ח וכלה״כ וכדומה. אבל בשבת איסור מלאכה בו הוא מטעם קדושה וע״כ יש לנהוג בו מורא וכבוד הקדש. ובאשר שזה הענין אינו בפעולה אלא במחשבה מש״ה שייך לשון זכור. שיעלה על זכרונו הענין. כמו משמעות זכרון תרועה כמש״כ במקומו. דמשמעו שיזכור ענין מצוה זו של תרועה. ה״נ משמעו שיעלה במחשבתו קדושת שבת על מה הוא קדוש. ומי קדשו וכדומה שיבא מזה לנהוג אותו היום במעלה:
 
 
 
@@ -10209,7 +10209,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/22:8:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/22:8:1)
 
 
-**על כל** **דבר פשע.** פרש״י עפ״י הגמ׳ שפשע בשבועתו שנגנבה ויעידו עדים כי הוא זה ברשותו ישלם שנים. ופי׳ על כל אבידה לטוען ט״ג באבידה שהוא חייב. ולזה הפי׳ אין מקום במקרא לדין מודה במקצת שידוע בגמ׳ עיקר דין זה מהאי קרא דכי הוא זה. וכבר נתקשה בזה הרמב״ן. וכן העיקר הגדול דש״ח חייב בפשיעה ופטור באבידה לא נזכר במקרא מפורש אלא בהאי קרא על כל דבר פשע כפרש״י ב״ק דק״ז ב׳ בד״ה שבועה של״פ ובב״מ דצ״ה בד״ה אש״ח דכתיב בי׳ פשיעה על כל דבר פשע. והרי לפרש״י במקרא לפנינו אין רמז לזה. ואין לומר דחיוב פשיעה למדנו מדלא כתיב פטור אלא בגנבה. דא״כ אבידה דקריבה לפשיעה יותר מגנבה כדאי׳ בב״מ דצ״ד מנ״ל דש״ח פטור. אלא ודאי הי׳ לחז״ל פי׳ אחר במקרא לפי הפשט. ובאמת לפי פרש״י שלפנינו לא נתיישב לשון דבר פשע. דבר מעילה מיבעי כלשון המקרא בפ׳ שבועת הפקדון וגם לשון אשר יאמר כי הוא זה על אמירת העד אינו במשמעות המקרא שהרי לא מיירי בעדים. ויותר ק׳ סיפי׳ דקרא אשר ירשיעון אלהים וגו׳ דפרש״י דיבא דבר שניהם לענין עדים זוממין. והוא פלא. היכן נזכר כאן דין זוממים והרי ע״ז כתיב פ׳ שלמה. אלא ענין רישא דהאי קרא עד על כל אבידה יש לו שני משמעות לפי הפשט. חדא פרש״י. ועוד משמעות אחר הולך ואור עד נכון משפטי התורה. **על כל דבר פשע.** שהמפקיד טוען שמא פשעת. **על שור על חמור על שה על שלמה.** הזכיר המקרא הרבה פרטים. משום דיש נ״מ ביניהם כאשר יבואר. **על כל אבדה.** דהנפקד אומר דהפקדון נאבד ממנו ואינו אומר שנגנב. ואבידה בעצמה פטור. אבל המפקיד טוען שהיה בזה פשיעה ומש״ה נאבדה. ועוד תנאי. **אשר יאמר כי הוא זה.** שהנפקד מודה במקצת בזה פשעתי ולא בכולה. אז **עד האלהים יבא דבר שניהם.** המה יעיינו אם הוא אבידה שקרובה לפשיעה צריך הנפקד לשבע או יביא עדים שלא פשע על כולה. ולמדנו שלא נתחייב שבועה על שלא פשע אלא בטענת ברי ולא ברי ממש אלא קרוב לזה וכדאי׳ בגיטין דנ״א שני כיסין קשורים מצאת והלה אומר לא מצאתי אלא אחד ה״ז נשבע. ואע״ג שאינו ברי כ״כ שלא נתעכל הקשר וכדאי׳ ביצה ד״י דזמנין דמתעכיל קיטרייהו מכ״מ מיקרי טענת ברי לחייב שבועה מה״ת במודה במקצת. וכ״ז למדנו מהאי קרא דעל טענת המפקיד שמא פשעת א״צ לשבע מספק. אלא א״כ שהנפקד טוען אבידה שהוא קרוב לפשיעה וגם הוא מודה שפשע במקצת. אז צריך לשבע שלא פשע בכולה וממילא למדנו עיקר דין מודה במקצת בכל הטענות של ברי או קרוב לברי. [והא דאי׳ בב״ק דק״ו דכי הוא זה אמלוה הוא דכתיב ר״ל טעם הדבר דיש נ״מ בין מודה במקצת לכופר הכל הוא משום מלוה וכדרבה. אבל ממילא גזה״כ אפי׳ בפקדון כפי׳ הריב״א והרא״ש. אלא שעיקר טעם אותו דין כדרבה לא שייך אלא במלוה. אבל מכ״מ זה הדין אפי׳ בלא טעמא דרבה כמו כל דיני תורה שפרטיהן חוקה כמש״כ לעיל בפ׳ יתרו ובפ׳ בא בפ׳ תפלין] וזה הפי׳ הי׳ ידוע לחז״ל בפשיטות. אלא שלא ביארו לנו משום דחכמים תקנו שבועה שלא פשעתי אפי׳ בלי מודה במקצת ובלי טענת ברי. היינו אפי׳ השומר טוען טענת נגנב ואיכא עדים שאינו ברשותו. אבל כ״ז אינו אלא מדרבנן. ומה״ת הוא כמש״כ. והכי מתפרש זה המקרא. ועוד מקרא להלן י״ב כמו שיבואר. ולפי זה הפי׳ מסיים זה המקרא עד האלהים יבא דבר שניהם. היינו שבועה. אבל לא מתפרש אשר ירשיעון וגו׳ אלא כפרש״י. דמיירי המקרא בטוען ט״ג והוא נמצא שקרן. ע״ז הפי׳ מסיים המקרא **אשר ירשיעון אלהים וגו׳.** ולזה הפי׳ לא קאי על אשר יאמר כי הוא זה כלל :
+**על כל דבר פשע.** פרש״י עפ״י הגמ׳ שפשע בשבועתו שנגנבה ויעידו עדים כי הוא זה ברשותו ישלם שנים. ופי׳ על כל אבידה לטוען ט״ג באבידה שהוא חייב. ולזה הפי׳ אין מקום במקרא לדין מודה במקצת שידוע בגמ׳ עיקר דין זה מהאי קרא דכי הוא זה. וכבר נתקשה בזה הרמב״ן. וכן העיקר הגדול דש״ח חייב בפשיעה ופטור באבידה לא נזכר במקרא מפורש אלא בהאי קרא על כל דבר פשע כפרש״י ב״ק דק״ז ב׳ בד״ה שבועה של״פ ובב״מ דצ״ה בד״ה אש״ח דכתיב בי׳ פשיעה על כל דבר פשע. והרי לפרש״י במקרא לפנינו אין רמז לזה. ואין לומר דחיוב פשיעה למדנו מדלא כתיב פטור אלא בגנבה. דא״כ אבידה דקריבה לפשיעה יותר מגנבה כדאי׳ בב״מ דצ״ד מנ״ל דש״ח פטור. אלא ודאי הי׳ לחז״ל פי׳ אחר במקרא לפי הפשט. ובאמת לפי פרש״י שלפנינו לא נתיישב לשון דבר פשע. דבר מעילה מיבעי כלשון המקרא בפ׳ שבועת הפקדון וגם לשון אשר יאמר כי הוא זה על אמירת העד אינו במשמעות המקרא שהרי לא מיירי בעדים. ויותר ק׳ סיפי׳ דקרא אשר ירשיעון אלהים וגו׳ דפרש״י דיבא דבר שניהם לענין עדים זוממין. והוא פלא. היכן נזכר כאן דין זוממים והרי ע״ז כתיב פ׳ שלמה. אלא ענין רישא דהאי קרא עד על כל אבידה יש לו שני משמעות לפי הפשט. חדא פרש״י. ועוד משמעות אחר הולך ואור עד נכון משפטי התורה. **על כל דבר פשע.** שהמפקיד טוען שמא פשעת. **על שור על חמור על שה על שלמה.** הזכיר המקרא הרבה פרטים. משום דיש נ״מ ביניהם כאשר יבואר. **על כל אבדה.** דהנפקד אומר דהפקדון נאבד ממנו ואינו אומר שנגנב. ואבידה בעצמה פטור. אבל המפקיד טוען שהיה בזה פשיעה ומש״ה נאבדה. ועוד תנאי. **אשר יאמר כי הוא זה.** שהנפקד מודה במקצת בזה פשעתי ולא בכולה. אז **עד האלהים יבא דבר שניהם.** המה יעיינו אם הוא אבידה שקרובה לפשיעה צריך הנפקד לשבע או יביא עדים שלא פשע על כולה. ולמדנו שלא נתחייב שבועה על שלא פשע אלא בטענת ברי ולא ברי ממש אלא קרוב לזה וכדאי׳ בגיטין דנ״א שני כיסין קשורים מצאת והלה אומר לא מצאתי אלא אחד ה״ז נשבע. ואע״ג שאינו ברי כ״כ שלא נתעכל הקשר וכדאי׳ ביצה ד״י דזמנין דמתעכיל קיטרייהו מכ״מ מיקרי טענת ברי לחייב שבועה מה״ת במודה במקצת. וכ״ז למדנו מהאי קרא דעל טענת המפקיד שמא פשעת א״צ לשבע מספק. אלא א״כ שהנפקד טוען אבידה שהוא קרוב לפשיעה וגם הוא מודה שפשע במקצת. אז צריך לשבע שלא פשע בכולה וממילא למדנו עיקר דין מודה במקצת בכל הטענות של ברי או קרוב לברי. [והא דאי׳ בב״ק דק״ו דכי הוא זה אמלוה הוא דכתיב ר״ל טעם הדבר דיש נ״מ בין מודה במקצת לכופר הכל הוא משום מלוה וכדרבה. אבל ממילא גזה״כ אפי׳ בפקדון כפי׳ הריב״א והרא״ש. אלא שעיקר טעם אותו דין כדרבה לא שייך אלא במלוה. אבל מכ״מ זה הדין אפי׳ בלא טעמא דרבה כמו כל דיני תורה שפרטיהן חוקה כמש״כ לעיל בפ׳ יתרו ובפ׳ בא בפ׳ תפלין] וזה הפי׳ הי׳ ידוע לחז״ל בפשיטות. אלא שלא ביארו לנו משום דחכמים תקנו שבועה שלא פשעתי אפי׳ בלי מודה במקצת ובלי טענת ברי. היינו אפי׳ השומר טוען טענת נגנב ואיכא עדים שאינו ברשותו. אבל כ״ז אינו אלא מדרבנן. ומה״ת הוא כמש״כ. והכי מתפרש זה המקרא. ועוד מקרא להלן י״ב כמו שיבואר. ולפי זה הפי׳ מסיים זה המקרא עד האלהים יבא דבר שניהם. היינו שבועה. אבל לא מתפרש אשר ירשיעון וגו׳ אלא כפרש״י. דמיירי המקרא בטוען ט״ג והוא נמצא שקרן. ע״ז הפי׳ מסיים המקרא **אשר ירשיעון אלהים וגו׳.** ולזה הפי׳ לא קאי על אשר יאמר כי הוא זה כלל :
 
 
 
@@ -10255,7 +10255,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/22:10:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/22:10:3)
 
 
-**ולא** **ישלם.** הפחת שנפחתה במיתה:
+**ולא ישלם.** הפחת שנפחתה במיתה:
 
 
 
@@ -10361,7 +10361,7 @@ And a man from the house of Levi went - as it was stated that the man was from L
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/22:18:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/22:18:1)
 
 
-**כל שוכב** **עם בהמה.** סמך ענין למכשפה דהרבעת בהמה מסוגלת לכישוף כמו בלעם שהי׳ רוכב על אתונו כידוע במדרש. והי׳ ראוי לכתוב כל שוכב את בהמה כמש״כ בס׳ ויקרא ס״פ מצורע דכל שהנבעל הוא בלי רצון כתיב את. אלא מרומז בזה דעת חז״ל ספ״א דסנהדרין דכאן מיירי בבהמה שרובע את האדם. וא״כ הוא ברצונה של בהמה:
+**כל שוכב עם בהמה.** סמך ענין למכשפה דהרבעת בהמה מסוגלת לכישוף כמו בלעם שהי׳ רוכב על אתונו כידוע במדרש. והי׳ ראוי לכתוב כל שוכב את בהמה כמש״כ בס׳ ויקרא ס״פ מצורע דכל שהנבעל הוא בלי רצון כתיב את. אלא מרומז בזה דעת חז״ל ספ״א דסנהדרין דכאן מיירי בבהמה שרובע את האדם. וא״כ הוא ברצונה של בהמה:
 
 
 
@@ -11312,7 +11312,7 @@ And do all that I speak. You shall know that you do what I speak. That the word 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/24:4:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/24:4:3)
 
 
-**ושתים עשרה מצבה לשנים** **עשר שבטי ישראל.** שיקריב כל אחד קרבן חגיגה וראיה. והעת קצר שיהי׳ כל ישראל על מזבח אחד. ע״כ עשה מצבה בפ״ע לכל שבט. ובמכילתא איתא וחכ״א שתים עשרה מצבות לכל שבט ושבט. וזה היה הכל כדי שיכלו מעשיהם מהר. ואחר שהקריבו כל יחיד אז וישלח את נערי בני ישראל וגו׳. וכל המעשה שהיה לו לדבר באזני העם ביחוד כאשר יבואר לפנינו. וע״ע מ״ש בס׳ בראשית ל״ה א׳ הבדל תכלית בין מזבח למצבה. והנה אז נתקיים מה שאמרו לפרעה שנדרשים להקרבה הרבה כמ״ש לעיל י׳ כ״ו:
+**ושתים עשרה מצבה לשנים עשר שבטי ישראל.** שיקריב כל אחד קרבן חגיגה וראיה. והעת קצר שיהי׳ כל ישראל על מזבח אחד. ע״כ עשה מצבה בפ״ע לכל שבט. ובמכילתא איתא וחכ״א שתים עשרה מצבות לכל שבט ושבט. וזה היה הכל כדי שיכלו מעשיהם מהר. ואחר שהקריבו כל יחיד אז וישלח את נערי בני ישראל וגו׳. וכל המעשה שהיה לו לדבר באזני העם ביחוד כאשר יבואר לפנינו. וע״ע מ״ש בס׳ בראשית ל״ה א׳ הבדל תכלית בין מזבח למצבה. והנה אז נתקיים מה שאמרו לפרעה שנדרשים להקרבה הרבה כמ״ש לעיל י׳ כ״ו:
 
 
 
@@ -11940,7 +11940,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/26:3:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/26:3:1)
 
 
-**אשה** **אל אחותה.** לשון אחותה בגולמים לא שייך אלא במקום שהדקדוק הוא לכוין זל״ז כמו בכרובים. או בקרשים שהדקדוק שיעמדו מכוונות כמו שתי אחיות ומש״ה כתיב בקרשים שיהיו משולבות אשה אל אחותה היינו שיהיו מכוונות ולא בולטות זה מזה. אבל ביריעות התפורות זל״ז בע״כ יהיו מכוונות וא״כ הכי מיבעי תהיין חוברות אחת אל אחת אלא בא ללמדנו על מש״כ לעיל דציורי הכרובים שעל היריעות היו נגמרות מיריעה ליריעה מש״ה הזהיר הכתוב שיהא החבור באופן שיהיו מכוונות להדדי בתכונות הציור:
+**אשה אל אחותה.** לשון אחותה בגולמים לא שייך אלא במקום שהדקדוק הוא לכוין זל״ז כמו בכרובים. או בקרשים שהדקדוק שיעמדו מכוונות כמו שתי אחיות ומש״ה כתיב בקרשים שיהיו משולבות אשה אל אחותה היינו שיהיו מכוונות ולא בולטות זה מזה. אבל ביריעות התפורות זל״ז בע״כ יהיו מכוונות וא״כ הכי מיבעי תהיין חוברות אחת אל אחת אלא בא ללמדנו על מש״כ לעיל דציורי הכרובים שעל היריעות היו נגמרות מיריעה ליריעה מש״ה הזהיר הכתוב שיהא החבור באופן שיהיו מכוונות להדדי בתכונות הציור:
 
 
 
@@ -12278,7 +12278,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/27:1:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/27:1:1)
 
 
-**ועשית את** **המזבח.** ועשית מזבח מיבעי. אלא משום שכבר כתיב מזבח אדמה תעשה לי מש״ה בא הכתוב לפרש כאן אותו מזבח. ובזה מיושב מה שלא ביאר הכתוב כאן שימלאנו באדמה והוא משום שכבר כתיב מזבח אדמה:
+**ועשית את המזבח.** ועשית מזבח מיבעי. אלא משום שכבר כתיב מזבח אדמה תעשה לי מש״ה בא הכתוב לפרש כאן אותו מזבח. ובזה מיושב מה שלא ביאר הכתוב כאן שימלאנו באדמה והוא משום שכבר כתיב מזבח אדמה:
 
 
 ###### Haamek Davar on Exodus 27:1:2
@@ -12433,7 +12433,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/27:14:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/27:14:1)
 
 
-**וחמש** **עשרה וגו׳.** האי וי״ו מיותר. מכאן יצאו לחז״ל ריש מס׳ עירובין לדייק דחמש עשרה אמה היה בגובה. והא ודאי כפי׳ התוס׳ דלא עקר הכתוב מפשוטו דמיירי ברוחב מן הצד של פתח. אלא וי״ו מיותר ללמד דגם בגובה מיירי. והתוס׳ מפרשי עוד דדייקי מדכתיב בפ׳ ויקהל ולכתף השנית מזה ומזה לשער החצר. ויפה כתבו דמזה מוכח יותר. אבל בצלאל למד מהאי וי״ו מיותר. ובפ׳ ויקהל לא כתיב האי וי״ו בשביל שכבר רמז בביאור יותר מדכתיב מזה ומזה:
+**וחמש עשרה וגו׳.** האי וי״ו מיותר. מכאן יצאו לחז״ל ריש מס׳ עירובין לדייק דחמש עשרה אמה היה בגובה. והא ודאי כפי׳ התוס׳ דלא עקר הכתוב מפשוטו דמיירי ברוחב מן הצד של פתח. אלא וי״ו מיותר ללמד דגם בגובה מיירי. והתוס׳ מפרשי עוד דדייקי מדכתיב בפ׳ ויקהל ולכתף השנית מזה ומזה לשער החצר. ויפה כתבו דמזה מוכח יותר. אבל בצלאל למד מהאי וי״ו מיותר. ובפ׳ ויקהל לא כתיב האי וי״ו בשביל שכבר רמז בביאור יותר מדכתיב מזה ומזה:
 
 
 
@@ -12534,7 +12534,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/28:1:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/28:1:2)
 
 
-**ואת בניו אתו.** אין להם הכהונה מצד עצמם אע״ג שהם צדיקים וגדולים. אלא מצד שהמה בני אהרן. וזה הטעות הגיע לנדב ואביהוא בשעה שהביאו אש זרה כאשר יבואר בפ׳ שמיני שכסבורים המה שמצד גדולתם ראוים עכ״פ באותה שעה לעבוד לפני ה׳ כמו ששמש משה בשבעה ימים בחלוק לבן ויבואר עוד בפ׳ שמיני. מש״ה פי׳ הכתוב **אהרן נדב ואביהוא אלעזר ואיתמר בני** **אהרן.** דלא נימא דרק משום אלעזר ואיתמר אמר ואת בניו אתו. משא״כ נדב ואביהוא שהיו גדולים מהם כדמוכח מהא שנתייחדו לעלות אל ה׳ בהר מש״ה פי׳ הכתוב בשמותם דכולם בני אהרן ונדרשים לב״כ. אבל הבכורים אף על גב שלפני העגל היתה העבודה כשרה בהם ולא נאמר עדיין והזר הקרב יומת מ״מ לא היה להם ב״כ אלא בחלוק לבן:
+**ואת בניו אתו.** אין להם הכהונה מצד עצמם אע״ג שהם צדיקים וגדולים. אלא מצד שהמה בני אהרן. וזה הטעות הגיע לנדב ואביהוא בשעה שהביאו אש זרה כאשר יבואר בפ׳ שמיני שכסבורים המה שמצד גדולתם ראוים עכ״פ באותה שעה לעבוד לפני ה׳ כמו ששמש משה בשבעה ימים בחלוק לבן ויבואר עוד בפ׳ שמיני. מש״ה פי׳ הכתוב **אהרן נדב ואביהוא אלעזר ואיתמר בני אהרן.** דלא נימא דרק משום אלעזר ואיתמר אמר ואת בניו אתו. משא״כ נדב ואביהוא שהיו גדולים מהם כדמוכח מהא שנתייחדו לעלות אל ה׳ בהר מש״ה פי׳ הכתוב בשמותם דכולם בני אהרן ונדרשים לב״כ. אבל הבכורים אף על גב שלפני העגל היתה העבודה כשרה בהם ולא נאמר עדיין והזר הקרב יומת מ״מ לא היה להם ב״כ אלא בחלוק לבן:
 
 
 **And his sons with him.** The expression “with him” implies that they only merited the priesthood through being Aharon’s sons. This was the error of Nadav and Avihu when they offered the strange fire before God (Vayikra 10:1)—they thought they were worthy of performing the service on account of their own personal greatness.
@@ -12619,7 +12619,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/28:5:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/28:5:1)
 
 
-**והם** **יקחו וגו׳.** שהם יבחרו המובחר מכל מינים אלו לבגדי כהונה:
+**והם יקחו וגו׳.** שהם יבחרו המובחר מכל מינים אלו לבגדי כהונה:
 
 
 
@@ -12908,7 +12908,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/28:30:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/28:30:2)
 
 
-**ונשא** **אהרן.** שיהא מחשב בזה ולא יהא מסיח דעת מזה אלא יהיה תמיד. **על לבו.** ולהזכירם בתפלתו. **לפני ה׳ תמיד.** ויהא תפלתו בצרוף האורים והתומים ושמות השבטים להועיל. והנה הרמב״ם בה׳ כלי המקדש פ״ט לא פי׳ כן. והפלא שהוא ז״ל כ׳ שם ה״י ואח״כ מכניס קצות העבותות של חושן בטבעות שלמעלה בכתפות האפוד. והרי בכתוב מפורש שלא הי׳ למעלה טבעות אלא משבצות והמקום יאיר עיני:
+**ונשא אהרן.** שיהא מחשב בזה ולא יהא מסיח דעת מזה אלא יהיה תמיד. **על לבו.** ולהזכירם בתפלתו. **לפני ה׳ תמיד.** ויהא תפלתו בצרוף האורים והתומים ושמות השבטים להועיל. והנה הרמב״ם בה׳ כלי המקדש פ״ט לא פי׳ כן. והפלא שהוא ז״ל כ׳ שם ה״י ואח״כ מכניס קצות העבותות של חושן בטבעות שלמעלה בכתפות האפוד. והרי בכתוב מפורש שלא הי׳ למעלה טבעות אלא משבצות והמקום יאיר עיני:
 
 
 
@@ -13854,7 +13854,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/30:20:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/30:20:1)
 
 
-**בבואם** **אל אהל מועד ירחצו מים ולא ימותו.** האי ירחצו מים ולא ימותו מיותר. והיה ראוי לכלול עם או בגשתם וגו׳ וכמו לעיל כ״ח מ״ג לענין בגדי כהונה. אלא נראה מזה דמשונה אזהרה דקידוש יו״ר מלבישת בגדים. דבלבישת בגדים שוה היכל למזבח שאינו מוזהר אלא בשעת עבודה. ולשרת בקודש דכתיב שם קאי גם על אוהל מועד. ומש״ה כתיב לשרת בקודש. דמשמעו בפנים כמש״כ להלן ל״ה י״ט. אבל בקידוש יו״ר מוזהרים על היכל אפילו ביאה ריקנית היינו לתקן וכדומה ומש״ה אפילו משה היה רוחץ יו״ר כמבואר בפ׳ פקודי :
+**בבואם אל אהל מועד ירחצו מים ולא ימותו.** האי ירחצו מים ולא ימותו מיותר. והיה ראוי לכלול עם או בגשתם וגו׳ וכמו לעיל כ״ח מ״ג לענין בגדי כהונה. אלא נראה מזה דמשונה אזהרה דקידוש יו״ר מלבישת בגדים. דבלבישת בגדים שוה היכל למזבח שאינו מוזהר אלא בשעת עבודה. ולשרת בקודש דכתיב שם קאי גם על אוהל מועד. ומש״ה כתיב לשרת בקודש. דמשמעו בפנים כמש״כ להלן ל״ה י״ט. אבל בקידוש יו״ר מוזהרים על היכל אפילו ביאה ריקנית היינו לתקן וכדומה ומש״ה אפילו משה היה רוחץ יו״ר כמבואר בפ׳ פקודי :
 
 
 
@@ -13908,7 +13908,7 @@ Toward the ark-cover. To teach us that the vision of the Holy One and Israel, to
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/30:25:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/30:25:1)
 
 
-**ועשית אותו שמן** **משחת קדש.** בשעת עשיה יהיה לזה התכלית וכבר ביארנו דהפעולה מתחלה במחשבת התכלית הרוחני מועיל הרבה להגיע לתכלית:
+**ועשית אותו שמן משחת קדש.** בשעת עשיה יהיה לזה התכלית וכבר ביארנו דהפעולה מתחלה במחשבת התכלית הרוחני מועיל הרבה להגיע לתכלית:
 
 
 ###### Haamek Davar on Exodus 30:25:2
@@ -14725,7 +14725,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/32:26:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/32:26:1)
 
 
-**מי** **לה׳ אלי.** אין הכוונה מי הוא שלא עבד עבודת כוכבים. שהרי רוב ישראל לא עבדו עבודת כוכבים. אלא מי יודע בעצמו שהוא אך לה׳ למסור נפשו וכל אשר לו לאהבת ה׳ וכבודו. כעין שאמרו ברבה ר״פ מטות על הא דכתיב ואותו תעבוד שאתה מפנה עצמך לתורה ולעסוק במצות ואין לך עבודה אחרת. פי׳ שאינו עובד את עצמו כלל. רק הוא מופרש לה׳. ונדרש משה לשאלה זו משום דאע״ג דשלוחי מצוה אינם ניזוקין. אינו אלא במקום שלא שכיחא הזיקא כידוע. וא״כ לא היה משה יכול להכניס את ההורגים בסכנה עצומה כזה. מש״ה חקר מי לה׳ אלי דזה הכלל דשכיחא הזיקא שאני אינו אלא מי שעושה מצוה כטבע האדם לקוות שכר וגמול אם בעוה״ז אם בעוה״ב אבל מי שהוא מופרש לה׳ בלי שום רצון עצמו כלל. אינו ראוי לפחד משום דבר אפילו מהזיקא דשכיחא . וכן כאן כשרצה משה לעשות זה האופן לצורך השעה חקר מי הוא שיודע בעצמו שהוא אך לה׳ אז יכול לבטוח בו שלא יצא מכשול מדבר המסוכן הלז:
+**מי לה׳ אלי.** אין הכוונה מי הוא שלא עבד עבודת כוכבים. שהרי רוב ישראל לא עבדו עבודת כוכבים. אלא מי יודע בעצמו שהוא אך לה׳ למסור נפשו וכל אשר לו לאהבת ה׳ וכבודו. כעין שאמרו ברבה ר״פ מטות על הא דכתיב ואותו תעבוד שאתה מפנה עצמך לתורה ולעסוק במצות ואין לך עבודה אחרת. פי׳ שאינו עובד את עצמו כלל. רק הוא מופרש לה׳. ונדרש משה לשאלה זו משום דאע״ג דשלוחי מצוה אינם ניזוקין. אינו אלא במקום שלא שכיחא הזיקא כידוע. וא״כ לא היה משה יכול להכניס את ההורגים בסכנה עצומה כזה. מש״ה חקר מי לה׳ אלי דזה הכלל דשכיחא הזיקא שאני אינו אלא מי שעושה מצוה כטבע האדם לקוות שכר וגמול אם בעוה״ז אם בעוה״ב אבל מי שהוא מופרש לה׳ בלי שום רצון עצמו כלל. אינו ראוי לפחד משום דבר אפילו מהזיקא דשכיחא . וכן כאן כשרצה משה לעשות זה האופן לצורך השעה חקר מי הוא שיודע בעצמו שהוא אך לה׳ אז יכול לבטוח בו שלא יצא מכשול מדבר המסוכן הלז:
 
 
 **Whoever is for Ad-noy [come] to me.** Moshe could not have been referring to everyone who did not worship the calf, for that would have included the majority of the people. Rather, he was calling upon those whose intentions were pure and who would give all they owned for God’s honor.
@@ -15349,7 +15349,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/34:1:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/34:1:2)
 
 
-**וכתבתי על** **הלחת את הדברים.** כבר נדרש ע״ז דברים הדברים את הדברים. אפילו מה שתלמיד ותיק עתיד לחדש. ביאר הענין. יש להקדים מש״כ הראב״ע בשם גאון ז״ל דלוחות שניות מכובדים מן הראשונים. והראב״ע כתב ע״ז ואלה כדברי חלום לא מעלין ולא מורידין. אבל דברי גאון לאו דברי ריק הן ובחזית איתא שמאלו תחת לראשי אלו לוחות הראשונים וימינו תחבקני לוחות השניים. והכי איתא ג״כ בש״ר פמ״ז הה״ד טוב לי כי עניתי למען אלמד חקיך לטובתו של משה נתענה ק״ך יום כו׳ אמר הקב״ה נצטערת חייך שאין אתה מפסיד. בלוחות הראשונות לא היה אלא עשרת הדברות ועכשיו שנצטערת אני נותן לך מדרש הלכות ואגדות כו׳ ועי׳ מש״כ בס׳ דברים י׳ א׳. והכוונה בכ״ז דבלוחות הראשונות לא ניתן כח החידוש אלא מה שקיבל משה דיוקי המקראות והלכות היוצא מזה אבל לא לחדש דבר הלכה ע״י י״ג מדות וכדומה הויות התלמוד. ולא הי׳ תורה שבע״פ אלא דברים המקובלים מפי משה ומה שלא היה מקובל היו מדמים מילתא למילתא. אבל בלוחות השניות ניתן כח לכל תלמיד ותיק לחדש הלכה ע״פ המדות והתלמוד אלא שמתחלה לא עסקו בזה אלא משה וזרעו. ובערבות מואב הוכיח משה לישראל שיקבלו זה הדרך כמו שיבואר ריש ס׳ דברים. וכ״ז היה העגל סיבה לזה שנגזר וביום פקדי ופקדתי וגו׳ ומש״ה הגיע בגזרת מרגלים גלות ופזור בארצות. והיא סיבה מכרחת לפלפולה ש״ת מצד שני טעמים היינו מצד שמירת האומה ומצד שמירת ההוראה בישראל כמו שביארנו לעיל ס״פ בא ובריש ס׳ דברים. ומזה הטעם עצמו צוה הקב״ה שיהיה הלוחות השניים בפיסול ידי משה לא משום שלא זכו למעשה אלהים אלא להורות דהלכה המתחדשת בכח לוחות הללו היא השתתפות עמל האדם בסיעתא דשמיא כמו עצם הלוחות שהיה מעשה משה וכתיבת הקב״ה. וע״ע להלן מקרא כ״ז שגם בכתיבה הי׳ השתתפות משה. והיינו מה שאמרו חז״ל דאפי׳ מה שתלמיד ותיק עתיד לחדש הי׳ בלוחות. והכונה שבכח לוחות השניות היה נכלל הכל . וכ״ז דברי גאון. דבזה הפרט הי׳ לוחות שניות מכובדים מן הראשונות. דאע״ג שקדושת הראשונים היתה נעלה מהם וממילא אלו לא נשברו היו נוח להגיע להוראה ע״י סברא ודמוי מילתא למילתא יותר מכאשר נשברו. אבל כאשר נתקלקלנו והננו נצרכים להיות יגעים ולשנן חרבה ש״ת לזה מסוגל יותר לוחות אחרונות וכדומה לזה היו אח״כ שני התלמודים. דהירושלמי קדושתו רבה מהבבלי באשר נעשה ע״י אמוראי קמאי וכמאמר רבא בשבת דקל״ד אנא בהדי תרגימנא דסבי ל״ל. הרי הודה שקדושת הראשונים יותר לכוין את האמת. וגם כי קדושת א״י הי׳ מועיל מ״מ הרי ידענו דכח תלמוד בבלי מכובד מהירו׳. ואע״ג שנקרא בסנהדרין דכ״ז במחשכים הושיבני זה תלמוד בבלי מ״מ אינו לגנאי ח״ו אלא כחה הנפלא להאיר הלכה אפי׳ במחשכים היינו בבבל וחו״ל שאין בה אור אה״ק ולולי כח התלמוד בבלי לא הגענו לאור ההוראה שם. ומעין זה בבחינה עליונה היה הבדל בין לוחות ראשונות לאחרונות. ועי׳ בס׳ דברים ד׳ י״ד:
+**וכתבתי על הלחת את הדברים.** כבר נדרש ע״ז דברים הדברים את הדברים. אפילו מה שתלמיד ותיק עתיד לחדש. ביאר הענין. יש להקדים מש״כ הראב״ע בשם גאון ז״ל דלוחות שניות מכובדים מן הראשונים. והראב״ע כתב ע״ז ואלה כדברי חלום לא מעלין ולא מורידין. אבל דברי גאון לאו דברי ריק הן ובחזית איתא שמאלו תחת לראשי אלו לוחות הראשונים וימינו תחבקני לוחות השניים. והכי איתא ג״כ בש״ר פמ״ז הה״ד טוב לי כי עניתי למען אלמד חקיך לטובתו של משה נתענה ק״ך יום כו׳ אמר הקב״ה נצטערת חייך שאין אתה מפסיד. בלוחות הראשונות לא היה אלא עשרת הדברות ועכשיו שנצטערת אני נותן לך מדרש הלכות ואגדות כו׳ ועי׳ מש״כ בס׳ דברים י׳ א׳. והכוונה בכ״ז דבלוחות הראשונות לא ניתן כח החידוש אלא מה שקיבל משה דיוקי המקראות והלכות היוצא מזה אבל לא לחדש דבר הלכה ע״י י״ג מדות וכדומה הויות התלמוד. ולא הי׳ תורה שבע״פ אלא דברים המקובלים מפי משה ומה שלא היה מקובל היו מדמים מילתא למילתא. אבל בלוחות השניות ניתן כח לכל תלמיד ותיק לחדש הלכה ע״פ המדות והתלמוד אלא שמתחלה לא עסקו בזה אלא משה וזרעו. ובערבות מואב הוכיח משה לישראל שיקבלו זה הדרך כמו שיבואר ריש ס׳ דברים. וכ״ז היה העגל סיבה לזה שנגזר וביום פקדי ופקדתי וגו׳ ומש״ה הגיע בגזרת מרגלים גלות ופזור בארצות. והיא סיבה מכרחת לפלפולה ש״ת מצד שני טעמים היינו מצד שמירת האומה ומצד שמירת ההוראה בישראל כמו שביארנו לעיל ס״פ בא ובריש ס׳ דברים. ומזה הטעם עצמו צוה הקב״ה שיהיה הלוחות השניים בפיסול ידי משה לא משום שלא זכו למעשה אלהים אלא להורות דהלכה המתחדשת בכח לוחות הללו היא השתתפות עמל האדם בסיעתא דשמיא כמו עצם הלוחות שהיה מעשה משה וכתיבת הקב״ה. וע״ע להלן מקרא כ״ז שגם בכתיבה הי׳ השתתפות משה. והיינו מה שאמרו חז״ל דאפי׳ מה שתלמיד ותיק עתיד לחדש הי׳ בלוחות. והכונה שבכח לוחות השניות היה נכלל הכל . וכ״ז דברי גאון. דבזה הפרט הי׳ לוחות שניות מכובדים מן הראשונות. דאע״ג שקדושת הראשונים היתה נעלה מהם וממילא אלו לא נשברו היו נוח להגיע להוראה ע״י סברא ודמוי מילתא למילתא יותר מכאשר נשברו. אבל כאשר נתקלקלנו והננו נצרכים להיות יגעים ולשנן חרבה ש״ת לזה מסוגל יותר לוחות אחרונות וכדומה לזה היו אח״כ שני התלמודים. דהירושלמי קדושתו רבה מהבבלי באשר נעשה ע״י אמוראי קמאי וכמאמר רבא בשבת דקל״ד אנא בהדי תרגימנא דסבי ל״ל. הרי הודה שקדושת הראשונים יותר לכוין את האמת. וגם כי קדושת א״י הי׳ מועיל מ״מ הרי ידענו דכח תלמוד בבלי מכובד מהירו׳. ואע״ג שנקרא בסנהדרין דכ״ז במחשכים הושיבני זה תלמוד בבלי מ״מ אינו לגנאי ח״ו אלא כחה הנפלא להאיר הלכה אפי׳ במחשכים היינו בבבל וחו״ל שאין בה אור אה״ק ולולי כח התלמוד בבלי לא הגענו לאור ההוראה שם. ומעין זה בבחינה עליונה היה הבדל בין לוחות ראשונות לאחרונות. ועי׳ בס׳ דברים ד׳ י״ד:
 
 
 ###### Haamek Davar on Exodus 34:1:3
@@ -15452,7 +15452,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/34:6:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/34:6:1)
 
 
-**ויעבר ה׳** **וגו׳.** היינו העברת טובו ית׳:
+**ויעבר ה׳ וגו׳.** היינו העברת טובו ית׳:
 
 
 ###### Haamek Davar on Exodus 34:6:2
@@ -15547,7 +15547,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/34:10:3](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/34:10:3)
 
 
-**אחר** זה הברית שהוא נצח ישראל ואפילו שבט אחד. שב הקב״ה לבקשת משה ע״ז הדור ילך נא אדני בקרבנו. ע״ז הבטיח **וראה כל העם** **אשר אתה בקרבו את מעשה ה׳ כי נורא הוא אשר אנו עושה עמך.** ואינו מדבר במן ובאר שכבר נעשו לטבע ולא פסק מהם גם בימי הזעף. אלא כוון הקב״ה על מעשה קרח דתן ואבירם שנגעו בכבוד משה עצמו ועשה ה׳ דבר נפלא ונורא לכבודו של משה לבדו. וזהו אשר אני עושה עמך והיינו דכתיב בס׳ דברים י״א ואשר עשה לדתן ואבירם בני אליאב וגו׳ כי עיניכם הרואות את כל מעשה ה׳ הגדול אשר עשה. והנה מכאן והלאה חזר משה למעלתו וביטל גזרת ה׳ לך רד. והיה אז נצרך לתפלה קבועה כמו כל אדם אבל עתה שב למעלתו דרב גובריה ושוב לא התפלל תפלה קבועה במדבר כמש״כ בפ׳ חקת בענין מי מריבה. ומש״ה הוצרך להקדים שבח לתפלה בפ׳ ואתחנן. כ״ז פעל משה בתפלה קבועה בעת רצון של י״ג מדות לבטל גזרה לך רד :
+**אחר** זה הברית שהוא נצח ישראל ואפילו שבט אחד. שב הקב״ה לבקשת משה ע״ז הדור ילך נא אדני בקרבנו. ע״ז הבטיח **וראה כל העם אשר אתה בקרבו את מעשה ה׳ כי נורא הוא אשר אנו עושה עמך.** ואינו מדבר במן ובאר שכבר נעשו לטבע ולא פסק מהם גם בימי הזעף. אלא כוון הקב״ה על מעשה קרח דתן ואבירם שנגעו בכבוד משה עצמו ועשה ה׳ דבר נפלא ונורא לכבודו של משה לבדו. וזהו אשר אני עושה עמך והיינו דכתיב בס׳ דברים י״א ואשר עשה לדתן ואבירם בני אליאב וגו׳ כי עיניכם הרואות את כל מעשה ה׳ הגדול אשר עשה. והנה מכאן והלאה חזר משה למעלתו וביטל גזרת ה׳ לך רד. והיה אז נצרך לתפלה קבועה כמו כל אדם אבל עתה שב למעלתו דרב גובריה ושוב לא התפלל תפלה קבועה במדבר כמש״כ בפ׳ חקת בענין מי מריבה. ומש״ה הוצרך להקדים שבח לתפלה בפ׳ ואתחנן. כ״ז פעל משה בתפלה קבועה בעת רצון של י״ג מדות לבטל גזרה לך רד :
 
 
 ###### Haamek Davar on Exodus 34:10:4
@@ -16025,7 +16025,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/35:10:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/35:10:1)
 
 
-**וכל חכם** **לב בכם.** ג״ז אמר לכל עדת ב״י דאפי׳ מי שאינו לומד תורה אלא שהוא חכם לב היינו חכמת יראת ה׳ כמש״כ לעיל כ״ח ג׳ ול״א ו׳. ומי שנגע יראת ה׳ בלבבו יבא ויעשה ויהי ה׳ אלהיו עמו בס״ד אע״ג שלא למד אומנות זו במצרים:
+**וכל חכם לב בכם.** ג״ז אמר לכל עדת ב״י דאפי׳ מי שאינו לומד תורה אלא שהוא חכם לב היינו חכמת יראת ה׳ כמש״כ לעיל כ״ח ג׳ ול״א ו׳. ומי שנגע יראת ה׳ בלבבו יבא ויעשה ויהי ה׳ אלהיו עמו בס״ד אע״ג שלא למד אומנות זו במצרים:
 
 
 **All those who are wise in heart.** This included not only scholars but all who feared Heaven. If they would come to participate in the making of the Tabernacle, Hashem would assist them even if they had never learned a skilled craft prior to this.
@@ -16148,7 +16148,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/35:24:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/35:24:1)
 
 
-**כל מרים תרומת כסף ונחשת הביאו את תרומת ה׳.** אין הלשון מדויק וגם משונה מבכל הדברים במש״כ בכסף ונחשת כל מרים. דמשמעו חלק מהכל כמו בתרומה וחלה דכתיב בהו תרומה ומש״ה דרשינן עוד ראשית ששיריה ניכרין כדאיתא בחולין דקל״ז. [ומזה הטעם יש לפרש הא דכתיב חזה התנופה ושוק התרומה. משום דהחזה אחד הוא בבע״ח והמובחר שבו. לא שייך לומר בו תרומה משא״כ שוק הוא חלק בשר שוה לכל בשר הבע״ח. והוא המורם מהם] והטעם שמעולם היה מנהג ישראל ליתן תרומה מעסקיהם לצדקה כדי שיצליח העסק. כמבואר בתנחומא פ׳ ראה עשר תעשר. עשר בשביל שתתעשר מכאן נהגו פרגמטוטין להפריש א׳ מעשרה מעמליהן לעמלי תורה וידוע שעיקר מסחור הוא בכסף ונחשת כי רוב המטבעות מהם כידוע ר״פ הזהב. מש״ה כתיב **כל מרים**שהנהיג עד כה להרים תרומת כסף ונחשת כדי להצליח עסקיו והיה מנהגו ליתן לעניים וכדומה. ועתה **הביאו את תרומת ה׳** נתנו זו התרומה לתרומת ה׳. אבל בזהב כתיב תנופה שלא הי׳ מורם משארי זהב שיש לו שיצליח בהם אלא זה בפ״ע הניף לה׳:
+**כל מרים תרומת כסף ונחשת הביאו את תרומת ה׳.** אין הלשון מדויק וגם משונה מבכל הדברים במש״כ בכסף ונחשת כל מרים. דמשמעו חלק מהכל כמו בתרומה וחלה דכתיב בהו תרומה ומש״ה דרשינן עוד ראשית ששיריה ניכרין כדאיתא בחולין דקל״ז. [ומזה הטעם יש לפרש הא דכתיב חזה התנופה ושוק התרומה. משום דהחזה אחד הוא בבע״ח והמובחר שבו. לא שייך לומר בו תרומה משא״כ שוק הוא חלק בשר שוה לכל בשר הבע״ח. והוא המורם מהם] והטעם שמעולם היה מנהג ישראל ליתן תרומה מעסקיהם לצדקה כדי שיצליח העסק. כמבואר בתנחומא פ׳ ראה עשר תעשר. עשר בשביל שתתעשר מכאן נהגו פרגמטוטין להפריש א׳ מעשרה מעמליהן לעמלי תורה וידוע שעיקר מסחור הוא בכסף ונחשת כי רוב המטבעות מהם כידוע ר״פ הזהב. מש״ה כתיב **כל מרים** שהנהיג עד כה להרים תרומת כסף ונחשת כדי להצליח עסקיו והיה מנהגו ליתן לעניים וכדומה. ועתה **הביאו את תרומת ה׳** נתנו זו התרומה לתרומת ה׳. אבל בזהב כתיב תנופה שלא הי׳ מורם משארי זהב שיש לו שיצליח בהם אלא זה בפ״ע הניף לה׳:
 
 
 ###### Haamek Davar on Exodus 35:24:2
@@ -16660,7 +16660,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/38:21:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/38:21:2)
 
 
-**משכן** **העדות.** הוא מיותר. ומכ״ש כאן שאינו מדבר בתכלית המשכן. אלא במנין הוצאות מלאכת המשכן. ומזה יצא דרש ברבה שבא משה ושאל מהקב״ה מה נעשה בנותר. והשיב כל מה שאתה יכול הטל על משכן העדת. והמדרש הוא פלא לפי הנראה שכונת משכן העדות הוא הארון שעמד בקה״ק. והרי כבר הי׳ עשוי כ״צ. וא״א להוסיף על עוביו עוד זהב. אלא נראה פי׳ משכן העדות הוא ארון עץ שעשה משה מתחלה ואח״כ עמד באהל משה ובו הי׳ מונח פרשיות ש״ת עד שנגמרה והובא בסוף לקדה״ק כדאי׳ בב״ב ספ״א. והנה מתחלה צוה הקב״ה לעשות ארון עץ דוקא וביארנו במקומו בס׳ דברים י׳ שבא הכונה ללמדם על עמלה של תלמוד שניתן בכח לוחות שניות. שזה דרכה ש״ת לבא מתחלה בעוני. אמנם אחר היגיעה ועמלה ש״ת הרי יש שני דרכים. א׳ מי שאינו מוסיף לקח בחידוש ופלפול ומגיע לתכלית יגיעתו במהרה ומה שנדרש להוראה מדמי מילתא למילתא. וזה הכח בא מכח הארון שבקדה״ק. שבמעט זמן ניתן לשם הלוחות השניות עצמן ובא לתכלית גדולתו. אבל הדרך הב׳ הוא מי שמוסיף לקח ופלפול ואינו מגיע לתכלית הוראה מהר עד שיגע עוד הרבה. אמנם כשבא לתכליתו הרי הוא מוסיף כבוד וגדולה וזה הכח בא על ידי פרשיות שכתב משה והיו מונחין אצלו. ומש״ה היו עוד בארון עץ עד שלבסוף אמר הקב״ה להטיל עליהם זהב כל שאפשר ללמד שאין קץ וגבול לכבודו. ולפי זה הדרוש יהי׳ משמעות המקרא שאנו עומדים בו **אלה פקודי המשכן.** הידוע עד כה. ועוד הראה חשבון כמה העלה על **משכן העדות** שהוא הארון של אהל משה אשר הוא במעלה רמה וגבוה שקדושתו וגדולתו א״צ לגבול המקום של קדה״ק דוקא. ולא גבול של צמצום זהב שהוא משל לכבוד:
+**משכן העדות.** הוא מיותר. ומכ״ש כאן שאינו מדבר בתכלית המשכן. אלא במנין הוצאות מלאכת המשכן. ומזה יצא דרש ברבה שבא משה ושאל מהקב״ה מה נעשה בנותר. והשיב כל מה שאתה יכול הטל על משכן העדת. והמדרש הוא פלא לפי הנראה שכונת משכן העדות הוא הארון שעמד בקה״ק. והרי כבר הי׳ עשוי כ״צ. וא״א להוסיף על עוביו עוד זהב. אלא נראה פי׳ משכן העדות הוא ארון עץ שעשה משה מתחלה ואח״כ עמד באהל משה ובו הי׳ מונח פרשיות ש״ת עד שנגמרה והובא בסוף לקדה״ק כדאי׳ בב״ב ספ״א. והנה מתחלה צוה הקב״ה לעשות ארון עץ דוקא וביארנו במקומו בס׳ דברים י׳ שבא הכונה ללמדם על עמלה של תלמוד שניתן בכח לוחות שניות. שזה דרכה ש״ת לבא מתחלה בעוני. אמנם אחר היגיעה ועמלה ש״ת הרי יש שני דרכים. א׳ מי שאינו מוסיף לקח בחידוש ופלפול ומגיע לתכלית יגיעתו במהרה ומה שנדרש להוראה מדמי מילתא למילתא. וזה הכח בא מכח הארון שבקדה״ק. שבמעט זמן ניתן לשם הלוחות השניות עצמן ובא לתכלית גדולתו. אבל הדרך הב׳ הוא מי שמוסיף לקח ופלפול ואינו מגיע לתכלית הוראה מהר עד שיגע עוד הרבה. אמנם כשבא לתכליתו הרי הוא מוסיף כבוד וגדולה וזה הכח בא על ידי פרשיות שכתב משה והיו מונחין אצלו. ומש״ה היו עוד בארון עץ עד שלבסוף אמר הקב״ה להטיל עליהם זהב כל שאפשר ללמד שאין קץ וגבול לכבודו. ולפי זה הדרוש יהי׳ משמעות המקרא שאנו עומדים בו **אלה פקודי המשכן.** הידוע עד כה. ועוד הראה חשבון כמה העלה על **משכן העדות** שהוא הארון של אהל משה אשר הוא במעלה רמה וגבוה שקדושתו וגדולתו א״צ לגבול המקום של קדה״ק דוקא. ולא גבול של צמצום זהב שהוא משל לכבוד:
 
 
 ###### Haamek Davar on Exodus 38:21:3
@@ -16709,7 +16709,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/38:24:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/38:24:2)
 
 
-**בכל מלאכת** **הקדש.** משום שלא נתפרש יפה במקרא החשבון מן הזהב העשוי למלאכה כמו מן הכסף. שנתפרש יפה ככר לאדן. והיו הכל יכולים לשקול ולראות שכן הוא. משא״כ זהב לא נתפרש. ועדות ראשי האומנים לא היה אלא בצלאל לבדו. שהרי אהליאב לא היה יודע במעשה זהב וכסף ונחשת מש״ה לא היה עדות בצלאל מהני כ״כ. ואם היה אפשר להראות לכל יותר טוב. כדאי׳ בקידושין דס״ו ב׳ דבמקום שאין נאמנות כ״כ אומרים שלח ואחוי. מש״ה נתפרש בכסף ובנחשת יפה שנעשה בהם אלו ואלו הכלים. ושקלו כל כלי בפ״ע וראו החשבון משא״כ זהב אע״ג שלא היה אלא עד א׳ מכ״מ לא ניתן לשקול כל כלי באשר היה מלאכת הקודש ואין כבוד לשקול הארון והשלחן והמנורה ומזבח הפנימי. ע״כ לא ניתן חשבון פרטי גם על צפוי הקרשים. אחר שלא היו יכולים לעמוד על תמצית החשבון. וההכרח היה לסמוך על עדות של בצלאל שלא דבק מאום ביד האומנים משא״כ בכסף ונחשת נתפרש יפה על מה הוציאו זה הסך. והיה אפשר לחקור ולעמוד על האמת:
+**בכל מלאכת הקדש.** משום שלא נתפרש יפה במקרא החשבון מן הזהב העשוי למלאכה כמו מן הכסף. שנתפרש יפה ככר לאדן. והיו הכל יכולים לשקול ולראות שכן הוא. משא״כ זהב לא נתפרש. ועדות ראשי האומנים לא היה אלא בצלאל לבדו. שהרי אהליאב לא היה יודע במעשה זהב וכסף ונחשת מש״ה לא היה עדות בצלאל מהני כ״כ. ואם היה אפשר להראות לכל יותר טוב. כדאי׳ בקידושין דס״ו ב׳ דבמקום שאין נאמנות כ״כ אומרים שלח ואחוי. מש״ה נתפרש בכסף ובנחשת יפה שנעשה בהם אלו ואלו הכלים. ושקלו כל כלי בפ״ע וראו החשבון משא״כ זהב אע״ג שלא היה אלא עד א׳ מכ״מ לא ניתן לשקול כל כלי באשר היה מלאכת הקודש ואין כבוד לשקול הארון והשלחן והמנורה ומזבח הפנימי. ע״כ לא ניתן חשבון פרטי גם על צפוי הקרשים. אחר שלא היו יכולים לעמוד על תמצית החשבון. וההכרח היה לסמוך על עדות של בצלאל שלא דבק מאום ביד האומנים משא״כ בכסף ונחשת נתפרש יפה על מה הוציאו זה הסך. והיה אפשר לחקור ולעמוד על האמת:
 
 
 
@@ -16863,7 +16863,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/39:22:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/39:22:1)
 
 
-**מעיל האפוד** **מעשה ארג.** בצווי לא נאמר מעשה אורג אלא לענין השפה. וכאן כתיב על כל הבגד. ועוד יש לשום לב. דבכל הבגדים והיריעות והפרכת הקדים הכתוב לבאר את המין שנעשה אותו דבר. ואח״כ כתיב אופן המעשה בין בצווי בין במעשה זולת במסך שער החצר הקדים הכתוב במעשה. אופן העשיה שהיה מעשה רוקם. קודם מהמינים שמהם נעשה. וכבר העירונו ע״ז במקומו ל״ח י״ח. ועתה גם במעיל הקדים הכתוב לבאר שהיה מעשה אורג לפני כליל תכלת. והישוב עכ״ז יבואר לפנינו:
+**מעיל האפוד מעשה ארג.** בצווי לא נאמר מעשה אורג אלא לענין השפה. וכאן כתיב על כל הבגד. ועוד יש לשום לב. דבכל הבגדים והיריעות והפרכת הקדים הכתוב לבאר את המין שנעשה אותו דבר. ואח״כ כתיב אופן המעשה בין בצווי בין במעשה זולת במסך שער החצר הקדים הכתוב במעשה. אופן העשיה שהיה מעשה רוקם. קודם מהמינים שמהם נעשה. וכבר העירונו ע״ז במקומו ל״ח י״ח. ועתה גם במעיל הקדים הכתוב לבאר שהיה מעשה אורג לפני כליל תכלת. והישוב עכ״ז יבואר לפנינו:
 
 
 
@@ -17595,7 +17595,7 @@ I have also granted skill to all who are skillful: In Brachot 55 they (the sages
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/40:38:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Exodus/r/40:38:1)
 
 
-**כי ענן ה׳** **וגו׳.** באשר אירע שהלכו בלילה. וכתיב דעמוד אש היה בלילה ולא עמוד ענן. מש״ה בא הכתוב ללמדנו דעמוד האש שהי׳ בלילה לא היה ענין אחר מעמוד הענן דביום אלא אותו עמוד הענן היה בלילה באור אש. והכי נתבאר לעיל י״ג כ״ב ובס׳ במדבר ט׳ ט״ו:
+**כי ענן ה׳ וגו׳.** באשר אירע שהלכו בלילה. וכתיב דעמוד אש היה בלילה ולא עמוד ענן. מש״ה בא הכתוב ללמדנו דעמוד האש שהי׳ בלילה לא היה ענין אחר מעמוד הענן דביום אלא אותו עמוד הענן היה בלילה באור אש. והכי נתבאר לעיל י״ג כ״ב ובס׳ במדבר ט׳ ט״ו:
 
 
 ###### Haamek Davar on Exodus 40:38:2

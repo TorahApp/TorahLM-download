@@ -27,9 +27,9 @@ Version (En): Sefaria Community Translation (Segments: 1)
 
 
 **בהקדמת** רבינו, בהשגת ראב"ד, בד"ה ושמואל ור"י כו' ור' יוסי בר לקוניא כו'.
-**נ"ב** גם ר' נתן בן עמרם עו"ג ל"ז ע"ב.
-**בהקדמת** מרן כסף משנה, ושם הרב המחבר מגיד משנה שמענו כו'.
-**נ"ב** כן כתב מפורש הריב"ש בתשובה להר"ן סי' שפ"ח עיי"ש: והשיב לזרעו בסימן תע"ג יעוי"ש.
+ **נ"ב** גם ר' נתן בן עמרם עו"ג ל"ז ע"ב.
+ **בהקדמת** מרן כסף משנה, ושם הרב המחבר מגיד משנה שמענו כו'.
+ **נ"ב** כן כתב מפורש הריב"ש בתשובה להר"ן סי' שפ"ח עיי"ש: והשיב לזרעו בסימן תע"ג יעוי"ש.
 
 
 "In the introduction of Rabbeinu, in the critique of Raavad, at the beginning of 'and Shmuel and R' Yehuda...' and 'R' Yossi bar Lakunya...'. Nota Bene: also R' Natan ben Amram, Avodah Zarah 37b. In the introduction of Maran Kesef Mishneh, and there the author of Magid Mishneh mentioned... Nota Bene: this is explicitly written in Rivash in his response to the Ran, Siman 388, see there; and he responded to his descendants in Siman 473."

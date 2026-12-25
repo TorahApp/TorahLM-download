@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English (Segments: 3509)
 מַתְנִי׳ **אוֹר לְאַרְבָּעָה עָשָׂר** בּוֹדְקִין אֶת הֶחָמֵץ לְאוֹר הַנֵּר. כׇּל מָקוֹם שֶׁאֵין מַכְנִיסִין בּוֹ חָמֵץ, אֵין צָרִיךְ בְּדִיקָה. וּבַמָּה אָמְרוּ ״שְׁתֵּי שׁוּרוֹת בַּמַּרְתֵּף״ — מָקוֹם שֶׁמַּכְנִיסִין בּוֹ חָמֵץ. בֵּית שַׁמַּאי אוֹמְרִים: שְׁתֵּי שׁוּרוֹת עַל פְּנֵי כׇּל הַמַּרְתֵּף, וּבֵית הִלֵּל אוֹמְרִים: שְׁתֵּי שׁוּרוֹת הַחִיצוֹנוֹת שֶׁהֵן הָעֶלְיוֹנוֹת.
 
 
-**MISHNA:** **On the evening [*or*] of the fourteenth** of the month of Nisan, **one searches for leavened bread** in his home **by candlelight. Any place into which one does not** typically **take leavened bread does not require a search,** as it is unlikely that there is any leavened bread there. **And with regard to what** the Sages of previous generations meant when they **said** that one must search **two rows** of wine barrels **in a cellar,** i.e., **a place into which one** typically **takes** some **leavened bread,** the early *tanna’im* are in dispute. **Beit Shammai say** that this is referring to searching the first **two rows across the entire cellar, and Beit Hillel say:** There is no need to search that extensively, as it is sufficient to search **the two external rows, which are the upper ones.** This dispute will be explained and illustrated in the Gemara.
+**MISHNA: On the evening [*or*] of the fourteenth** of the month of Nisan, **one searches for leavened bread** in his home **by candlelight. Any place into which one does not** typically **take leavened bread does not require a search,** as it is unlikely that there is any leavened bread there. **And with regard to what** the Sages of previous generations meant when they **said** that one must search **two rows** of wine barrels **in a cellar,** i.e., **a place into which one** typically **takes** some **leavened bread,** the early *tanna’im* are in dispute. **Beit Shammai say** that this is referring to searching the first **two rows across the entire cellar, and Beit Hillel say:** There is no need to search that extensively, as it is sufficient to search **the two external rows, which are the upper ones.** This dispute will be explained and illustrated in the Gemara.
 
 
 ###### Pesachim 2a:2
@@ -3046,7 +3046,7 @@ Once again the Gemara explains the two sides of the dilemma: Do I say that **wit
 **מַתְנִי׳** רַבִּי יְהוּדָה אוֹמֵר: בּוֹדְקִין אוֹר אַרְבָּעָה עָשָׂר, וּבְאַרְבָּעָה עָשָׂר שַׁחֲרִית, וּבִשְׁעַת הַבִּיעוּר. וַחֲכָמִים אוֹמְרִים: לֹא בָּדַק אוֹר אַרְבָּעָה עָשָׂר — יִבְדּוֹק בְּאַרְבָּעָה עָשָׂר.
 
 
-**MISHNA:** **Rabbi Yehuda says: One searches** for leaven **on the evening of the fourteenth** of Nisan, **and on the fourteenth** in **the morning, and at the time of** the **removal** of leaven. **And the Rabbis say:** that is not the case; however, if **one did not search on the evening of the fourteenth he** should **search on the fourteenth** during the day.
+**MISHNA: Rabbi Yehuda says: One searches** for leaven **on the evening of the fourteenth** of Nisan, **and on the fourteenth** in **the morning, and at the time of** the **removal** of leaven. **And the Rabbis say:** that is not the case; however, if **one did not search on the evening of the fourteenth he** should **search on the fourteenth** during the day.
 
 
 ###### Pesachim 10b:14
@@ -6681,9 +6681,7 @@ After citing proof for the opinion of Rabbi Yosei, son of Rabbi Ḥanina, from t
 [https://torahapp.org/share/book/Pesachim/r/21a:7](https://torahapp.org/share/book/Pesachim/r/21a:7)
 
 
-**הַדְרָן עֲלָךְ אוֹר לְאַרְבָּעָה עָשָׂר
-
-**
+**הַדְרָן עֲלָךְ אוֹר לְאַרְבָּעָה עָשָׂר**
 
 
 ###### Pesachim 21a:8
@@ -8815,7 +8813,7 @@ The Gemara comments: The requirement of **grinding** in one *baraita* **is diffi
 **מַתְנִי׳** חָמֵץ שֶׁל גּוֹי שֶׁעָבַר עָלָיו הַפֶּסַח — מוּתָּר בַּהֲנָאָה, וְשֶׁל יִשְׂרָאֵל — אָסוּר בַּהֲנָאָה, שֶׁנֶּאֱמַר: ״לֹא יֵרָאֶה לְךָ שְׂאוֹר״.
 
 
-**MISHNA:** **It is permitted** for a Jew **to** derive **benefit from leavened bread of a gentile over which Passover has elapsed,** i.e., leavened bread that remains after the conclusion of Passover. However, **it is prohibited to** derive **benefit from** leaven **of a Jew** over which Passover has elapsed, **as it is stated:** “And no leavened bread shall be seen with you, **neither shall there be leaven seen with you,** in all your borders” (Exodus 13:7).
+**MISHNA: It is permitted** for a Jew **to** derive **benefit from leavened bread of a gentile over which Passover has elapsed,** i.e., leavened bread that remains after the conclusion of Passover. However, **it is prohibited to** derive **benefit from** leaven **of a Jew** over which Passover has elapsed, **as it is stated:** “And no leavened bread shall be seen with you, **neither shall there be leaven seen with you,** in all your borders” (Exodus 13:7).
 
 
 ###### Pesachim 28a:11
@@ -9534,7 +9532,7 @@ The Gemara continues discussing the ways that a vessel must be cleansed so that 
 **גְּמָ׳** אִיתְּמַר: בַּעַל חוֹב, אַבָּיֵי אָמַר: לְמַפְרֵעַ הוּא גּוֹבֶה. וְרָבָא אָמַר: מִכָּאן וּלְהַבָּא הוּא גּוֹבֶה. כׇּל הֵיכָא דְּאַקְדֵּישׁ לֹוֶה וְזַבֵּין לֹוֶה — כּוּלֵּי עָלְמָא לָא פְּלִיגִי דְּאָתֵי מַלְוֶה וְטָרֵיף,
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagree about the rights of a **creditor** with regard to collateral. **Abaye said: He retroactively collects** the property. In a case where the creditor had a lien on the property of the debtor and the debtor defaults on the loan, it is considered as if the creditor acquired rights to the collateral at the time of the loan and not at the time of collection. **And Rava said:** This is not the case, but rather, **he acquires** the collateral **from that point forward,** and has rights to the collateral only from the time that the loan was due. This dispute has ramifications for the status of the property, and actions undertaken with regard to it, during the intervening period. The Gemara sets several limitations on the scope of this dispute: **Anywhere that the debtor consecrated or sold** the field that was serving as collateral, **everyone agrees** that **the creditor can come and seize** this property and override the sale, because its status as collateral preceded its sale.
+**GEMARA: It was stated** that the *amora’im* disagree about the rights of a **creditor** with regard to collateral. **Abaye said: He retroactively collects** the property. In a case where the creditor had a lien on the property of the debtor and the debtor defaults on the loan, it is considered as if the creditor acquired rights to the collateral at the time of the loan and not at the time of collection. **And Rava said:** This is not the case, but rather, **he acquires** the collateral **from that point forward,** and has rights to the collateral only from the time that the loan was due. This dispute has ramifications for the status of the property, and actions undertaken with regard to it, during the intervening period. The Gemara sets several limitations on the scope of this dispute: **Anywhere that the debtor consecrated or sold** the field that was serving as collateral, **everyone agrees** that **the creditor can come and seize** this property and override the sale, because its status as collateral preceded its sale.
 
 
 
@@ -9738,7 +9736,7 @@ However, **Rabbi Meir holds** that one can derive **an *a fortiori* inference:**
 **מַתְנִי׳** חָמֵץ שֶׁנָּפְלָה עָלָיו מַפּוֹלֶת הֲרֵי הוּא כִּמְבוֹעָר. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: כׇּל שֶׁאֵין הַכֶּלֶב יָכוֹל לְחַפֵּשׂ אַחֲרָיו.
 
 
-**MISHNA:** **Leavened bread upon which a rockslide has fallen is considered as though it has been eliminated,** and it is not necessary to dig it up in order to burn it. **Rabban Shimon ben Gamliel says: Any** leavened bread that has been covered to such an extent **that a dog cannot search after it** is considered to have been eliminated.
+**MISHNA: Leavened bread upon which a rockslide has fallen is considered as though it has been eliminated,** and it is not necessary to dig it up in order to burn it. **Rabban Shimon ben Gamliel says: Any** leavened bread that has been covered to such an extent **that a dog cannot search after it** is considered to have been eliminated.
 
 
 ###### Pesachim 31b:8
@@ -9749,7 +9747,7 @@ However, **Rabbi Meir holds** that one can derive **an *a fortiori* inference:**
 **גְּמָ׳** אָמַר רַב חִסְדָּא: וְצָרִיךְ שֶׁיְּבַטֵּל בְּלִבּוֹ. תָּנָא: כַּמָּה חֲפִישַׂת הַכֶּלֶב — שְׁלֹשָׁה טְפָחִים.
 
 
-**GEMARA:** **Rav Ḥisda said:** Although it is not necessary to dig up the leavened bread, one is nevertheless **required to nullify** the leavened bread **in his heart** lest it become exposed during Passover. Although it may not be visible at the moment, this leavened bread may be uncovered during Passover, and he will transgress a prohibition by its being seen. It was **taught** in the *Tosefta*: **How much,** how deep, **will a dog search?** It will search **three handbreadths** deep.
+**GEMARA: Rav Ḥisda said:** Although it is not necessary to dig up the leavened bread, one is nevertheless **required to nullify** the leavened bread **in his heart** lest it become exposed during Passover. Although it may not be visible at the moment, this leavened bread may be uncovered during Passover, and he will transgress a prohibition by its being seen. It was **taught** in the *Tosefta*: **How much,** how deep, **will a dog search?** It will search **three handbreadths** deep.
 
 
 ###### Pesachim 31b:9
@@ -9771,7 +9769,7 @@ However, **Rabbi Meir holds** that one can derive **an *a fortiori* inference:**
 **מַתְנִי׳** הָאוֹכֵל תְּרוּמַת חָמֵץ בַּפֶּסַח, בְּשׁוֹגֵג — מְשַׁלֵּם קֶרֶן וָחוֹמֶשׁ, בְּמֵזִיד — פָּטוּר מִתַּשְׁלוּמִין וּמִדְּמֵי עֵצִים.
 
 
-**MISHNA:** **If one unwittingly eats *teruma* of leavened bread on Passover,** not realizing that the food was *teruma*, then **he must pay the principal and an** additional **fifth.** This is because one who unwittingly eats *teruma* must compensate the priest for the value of the *teruma* and add a fifth of the value, even though the *teruma* is considered to be valueless on Passover. If he **intentionally** ate the *teruma* then **he is exempt from payment;** as he is liable to receive the severe punishment of *karet*, he is therefore exempt from the lesser punishment of payment. If he ate impure *teruma* in this manner then he is not even required to pay **its monetary** value **in wood,** for one who derives benefit from impure *teruma* calculates its value by treating it as though it were fuel for burning. While impure *teruma* can be used in this manner during the rest of the year, one may not derive any benefit from leavened bread on Passover, and therefore such *teruma* is worthless.
+**MISHNA: If one unwittingly eats *teruma* of leavened bread on Passover,** not realizing that the food was *teruma*, then **he must pay the principal and an** additional **fifth.** This is because one who unwittingly eats *teruma* must compensate the priest for the value of the *teruma* and add a fifth of the value, even though the *teruma* is considered to be valueless on Passover. If he **intentionally** ate the *teruma* then **he is exempt from payment;** as he is liable to receive the severe punishment of *karet*, he is therefore exempt from the lesser punishment of payment. If he ate impure *teruma* in this manner then he is not even required to pay **its monetary** value **in wood,** for one who derives benefit from impure *teruma* calculates its value by treating it as though it were fuel for burning. While impure *teruma* can be used in this manner during the rest of the year, one may not derive any benefit from leavened bread on Passover, and therefore such *teruma* is worthless.
 
 
 ###### Pesachim 31b:11
@@ -9782,7 +9780,7 @@ However, **Rabbi Meir holds** that one can derive **an *a fortiori* inference:**
 **גְּמָ׳** תְּנַן הָתָם: הָאוֹכֵל תְּרוּמָה בְּשׁוֹגֵג — מְשַׁלֵּם קֶרֶן וָחוֹמֶשׁ, אֶחָד הָאוֹכֵל וְאֶחָד הַשּׁוֹתֶה
 
 
-**GEMARA:** **We learned** in a mishna **there,** in *Terumot*: **One who unwittingly eats *teruma* pays the principal and an** additional **fifth, both one who eats** it, **and one who drinks** it.
+**GEMARA: We learned** in a mishna **there,** in *Terumot*: **One who unwittingly eats *teruma* pays the principal and an** additional **fifth, both one who eats** it, **and one who drinks** it.
 
 
 
@@ -10595,7 +10593,7 @@ The Gemara answers: **If you wish, say** this answer: **Here, too,** it is to be
 **מַתְנִי׳** אֵלּוּ דְּבָרִים שֶׁאָדָם יוֹצֵא בָּהֶן יְדֵי חוֹבָתוֹ בַּפֶּסַח: בְּחִטִּים, בִּשְׂעוֹרִים, בְּכוּסְּמִין וּבְשִׁיפוֹן וּבְשִׁיבּוֹלֶת שׁוּעָל. וְיוֹצְאִין בִּדְמַאי וּבְמַעֲשֵׂר רִאשׁוֹן שֶׁנִּטְּלָה תְּרוּמָתוֹ, וּבְמַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּפְדּוּ. וְהַכֹּהֲנִים בַּחַלָּה וּבַתְּרוּמָה.
 
 
-**MISHNA:** **These are** the types of grain **with which a person fulfills his obligation** to eat *matza* **on the** first night of **Passover: With wheat, with barley, with spelt [*kusmin*], with rye [*shifon*], and with oats [*shibbolet shu’al*]. And one fulfills** his obligation by eating not only *matza* made from properly tithed grains, but even **with** *matza* made from **doubtfully tithed produce, and** *matza* made **with first tithe from which its *teruma* was** already **taken,** or **second tithe and consecrated food that were redeemed. And priests** may eat *matza* prepared **from *ḥalla*,** the portion of dough that is given to priests, **or with *teruma*,** as priests are permitted to eat these portions.
+**MISHNA: These are** the types of grain **with which a person fulfills his obligation** to eat *matza* **on the** first night of **Passover: With wheat, with barley, with spelt [*kusmin*], with rye [*shifon*], and with oats [*shibbolet shu’al*]. And one fulfills** his obligation by eating not only *matza* made from properly tithed grains, but even **with** *matza* made from **doubtfully tithed produce, and** *matza* made **with first tithe from which its *teruma* was** already **taken,** or **second tithe and consecrated food that were redeemed. And priests** may eat *matza* prepared **from *ḥalla*,** the portion of dough that is given to priests, **or with *teruma*,** as priests are permitted to eat these portions.
 
 
 ###### Pesachim 35a:5
@@ -11994,7 +11992,7 @@ The Gemara asks: **And** indeed, **what is the reason** for this distinction bet
 **מַתְנִי׳** וְאֵלּוּ יְרָקוֹת שֶׁאָדָם יוֹצֵא בָּהֶן יְדֵי חוֹבָתוֹ בַּפֶּסַח: בַּחֲזֶרֶת, בְּתַמְכָא, וּבְחַרְחֲבִינָא וּבְעוּלְשִׁין וּבְמָרוֹר. יוֹצְאִין בָּהֶן בֵּין לַחִין בֵּין יְבֵשִׁין, אֲבָל לֹא כְּבוּשִׁין וְלֹא שְׁלוּקִין וְלֹא מְבוּשָּׁלִין.
 
 
-**MISHNA:** **And these are the vegetables with which a person** can **fulfill his obligation** to eat bitter herbs **on Passover:** One can fulfill his obligation **with *ḥazeret*, with chervil [*tamkha*], and with field eryngo [*ḥarḥavina*], and with endives [*olashin*], and with *maror*. One fulfills** his **obligation with them whether** they are **fresh** or **whether** they are **dry. However,** one does **not** fulfill his obligation if they are **pickled** in water or vinegar, **nor** if they are **over-boiled [*shaluk*]** in hot water, **nor** if **they are boiled [*mevushal*].**
+**MISHNA: And these are the vegetables with which a person** can **fulfill his obligation** to eat bitter herbs **on Passover:** One can fulfill his obligation **with *ḥazeret*, with chervil [*tamkha*], and with field eryngo [*ḥarḥavina*], and with endives [*olashin*], and with *maror*. One fulfills** his **obligation with them whether** they are **fresh** or **whether** they are **dry. However,** one does **not** fulfill his obligation if they are **pickled** in water or vinegar, **nor** if they are **over-boiled [*shaluk*]** in hot water, **nor** if **they are boiled [*mevushal*].**
 
 
 ###### Pesachim 39a:2
@@ -12305,7 +12303,7 @@ The *baraita* continues: **The principle is: Anything that has the taste of bitt
 **מַתְנִי׳** אֵין שׁוֹרִין אֶת הַמּוּרְסָן לְתַרְנְגוֹלִים, אֲבָל חוֹלְטִין. הָאִשָּׁה לֹא תִּשְׁרֶה אֶת הַמּוּרְסָן שֶׁתּוֹלִיךְ בְּיָדָהּ לַמֶּרְחָץ, אֲבָל שָׁפָה הִיא בִּבְשָׂרָהּ יָבֵשׁ. לֹא יִלְעוֹס אָדָם חִיטִּין וְיַנִּיחַ עַל מַכָּתוֹ, מִפְּנֵי שֶׁהֵן מַחְמִיצוֹת.
 
 
-**MISHNA:** **One** may **not soak coarse bran for** feeding **chickens,** lest it be leavened. **However, one** may **pour boiling water** onto the bran before feeding it to the chickens, as it will not become leavened from this brief exposure to water. **A woman** may **not soak coarse bran to bring by hand to the bathhouse** for use as a cleanser; **however, she** may **rub** coarse bran **on her dry skin.** Likewise, the Sages said: **A person** may **not chew wheat and place it on his wound, due to** the fact **that** the wheat **will be leavened** from the saliva and his chewing.
+**MISHNA: One** may **not soak coarse bran for** feeding **chickens,** lest it be leavened. **However, one** may **pour boiling water** onto the bran before feeding it to the chickens, as it will not become leavened from this brief exposure to water. **A woman** may **not soak coarse bran to bring by hand to the bathhouse** for use as a cleanser; **however, she** may **rub** coarse bran **on her dry skin.** Likewise, the Sages said: **A person** may **not chew wheat and place it on his wound, due to** the fact **that** the wheat **will be leavened** from the saliva and his chewing.
 
 
 ###### Pesachim 39b:13
@@ -12316,7 +12314,7 @@ The *baraita* continues: **The principle is: Anything that has the taste of bitt
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵלּוּ דְּבָרִים שֶׁאֵין בָּאִין לִידֵי חִימּוּץ: הָאָפוּי, וְהַמְבוּשָּׁל, וְחָלוּט שֶׁחֲלָטוֹ בְּרוֹתְחִין. מְבוּשָּׁל? אַדִּמְבַשֵּׁל לֵיהּ, מַחְמַע! אָמַר רַב פָּפָּא: הָאָפוּי שֶׁבִּישְּׁלוֹ קָאָמַר.
 
 
-**GEMARA:** **The Sages taught: The following** foods **do not come to** a state of **leavening:** Foods that have already been **baked, or boiled, or over-boiled in hot water.** With regard to the statement that **boiled** food will not become leavened, the Gemara asks: Why not? **When it is boiled it will become leavened.** The Gemara answers that **Rav Pappa said:** The *tanna* merely **said** that if **it was** first **baked and** afterward **boiled,** it will not be leavened; however, if it was initially boiled it will become leavened.
+**GEMARA: The Sages taught: The following** foods **do not come to** a state of **leavening:** Foods that have already been **baked, or boiled, or over-boiled in hot water.** With regard to the statement that **boiled** food will not become leavened, the Gemara asks: Why not? **When it is boiled it will become leavened.** The Gemara answers that **Rav Pappa said:** The *tanna* merely **said** that if **it was** first **baked and** afterward **boiled,** it will not be leavened; however, if it was initially boiled it will become leavened.
 
 
 ###### Pesachim 39b:14
@@ -12707,7 +12705,7 @@ The Gemara relates: **Rav Pappi permitted the cooks [*burdikei*] of the househol
 **מַתְנִי׳** אֵין נוֹתְנִין קֶמַח לְתוֹךְ חֲרוֹסֶת אוֹ לְתוֹךְ הַחַרְדָּל. וְאִם נָתַן — יֵאָכֵל מִיָּד, וְרַבִּי מֵאִיר אוֹסֵר.
 
 
-**MISHNA:** **One** may **not add flour to *ḥaroset*,** a seasoned, pungent food, **or to mustard,** to dull the sharp taste. In both cases, the pungency of these foods might accelerate the leavening of the flour. **And if one added** flour to either of these, the mixture may **be eaten immediately** before it is leavened; **and Rabbi Meir prohibits** this, lest the food be leavened immediately.
+**MISHNA: One** may **not add flour to *ḥaroset*,** a seasoned, pungent food, **or to mustard,** to dull the sharp taste. In both cases, the pungency of these foods might accelerate the leavening of the flour. **And if one added** flour to either of these, the mixture may **be eaten immediately** before it is leavened; **and Rabbi Meir prohibits** this, lest the food be leavened immediately.
 
 
 ###### Pesachim 40b:14
@@ -12740,7 +12738,7 @@ The *tanna* further states: **Water that has been used by a baker** for cooling 
 **גְּמָ׳** אָמַר רַב כָּהֲנָא: מַחֲלוֹקֶת לְתוֹךְ הַחַרְדָּל, אֲבָל לְתוֹךְ חֲרוֹסֶת — דִּבְרֵי הַכֹּל יִשָּׂרֵף מִיָּד.
 
 
-**GEMARA:** **Rav Kahana said:** The **dispute** between Rabbi Meir and the Rabbis concerns a case where one adds flour **to mustard,** which is extremely pungent and will not leaven the flour immediately. **But** in a case where flour is added **to** the less pungent ***ḥaroset*,** which will leaven the flour quickly, **everyone agrees** that the mixture must **be burned immediately.**
+**GEMARA: Rav Kahana said:** The **dispute** between Rabbi Meir and the Rabbis concerns a case where one adds flour **to mustard,** which is extremely pungent and will not leaven the flour immediately. **But** in a case where flour is added **to** the less pungent ***ḥaroset*,** which will leaven the flour quickly, **everyone agrees** that the mixture must **be burned immediately.**
 
 
 ###### Pesachim 40b:17
@@ -13373,9 +13371,7 @@ The Gemara relates: **Rav Mattana taught** this *halakha* **in Paphunya. On the 
 [https://torahapp.org/share/book/Pesachim/r/42a:14](https://torahapp.org/share/book/Pesachim/r/42a:14)
 
 
-**הָדְרָן עֲלָךְ כׇּל שָׁעָה
-
-**
+**הָדְרָן עֲלָךְ כׇּל שָׁעָה**
 
 
 ###### Pesachim 42a:15
@@ -14647,7 +14643,7 @@ Rav Kahana **said to him** that this derivation is necessary because the two cas
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: לֹא שָׁנוּ אֶלָּא בִּמְקוֹם שֶׁאֵין עֲשׂוּיִין לְחַזֵּק, אֲבָל בִּמְקוֹם שֶׁעֲשׂוּיִין לְחַזֵּק — אֵינוֹ חַיָּיב לְבַעֵר.
 
 
-**GEMARA:** **Rav Yehuda said** that **Shmuel said: They taught** that one is obligated to remove a combined olive-bulk of leaven **only in a case where the** pieces of dough **are not** in a position where they **serve to reinforce** the kneading bowl. **However, in a case where they serve to reinforce** the bowl and they will remain there for this purpose, **he is not obligated to remove** them; he may simply render them null and void.
+**GEMARA: Rav Yehuda said** that **Shmuel said: They taught** that one is obligated to remove a combined olive-bulk of leaven **only in a case where the** pieces of dough **are not** in a position where they **serve to reinforce** the kneading bowl. **However, in a case where they serve to reinforce** the bowl and they will remain there for this purpose, **he is not obligated to remove** them; he may simply render them null and void.
 
 
 ###### Pesachim 45a:14
@@ -15038,7 +15034,7 @@ The Gemara explains: **What are the circumstances** of the mishna’s case? It i
 **מַתְנִי׳** בָּצֵק הַחֵרֵשׁ, אִם יֵשׁ כַּיּוֹצֵא בּוֹ שֶׁהֶחְמִיץ — הֲרֵי זֶה אָסוּר.
 
 
-**MISHNA:** **Deaf dough** is dough for which it is difficult to determine if it has been leavened. It is comparable to a deaf-mute, who cannot communicate. **If there is** dough **similar to it** in that water was added to both at the same time, **which became leavened,** the deaf dough **is prohibited.** Although it has not shown external signs of becoming leavened, it can be presumed that the deaf dough has also become leavened.
+**MISHNA: Deaf dough** is dough for which it is difficult to determine if it has been leavened. It is comparable to a deaf-mute, who cannot communicate. **If there is** dough **similar to it** in that water was added to both at the same time, **which became leavened,** the deaf dough **is prohibited.** Although it has not shown external signs of becoming leavened, it can be presumed that the deaf dough has also become leavened.
 
 
 ###### Pesachim 46a:8
@@ -15104,7 +15100,7 @@ The Gemara asks about this formulation: Why is it necessary to mention the dista
 **מַתְנִי׳** כֵּיצַד מַפְרִישִׁין חַלָּה בְּטוּמְאָה בְּיוֹם טוֹב?
 
 
-**MISHNA:** **How does one separate *ḥalla* in ritual impurity during the Festival** day of Passover? Ordinarily, one may separate ritually pure *ḥalla* from dough and give it to a priest immediately so that he may eat it. Ritually impure *ḥalla* is unfit for a priest and must be burned, yet it is prohibited to bake or burn anything that is not fit to be eaten during the Festival day. However, it is also prohibited to wait and burn it after the Festival day, since it will become leavened in the meantime.
+**MISHNA: How does one separate *ḥalla* in ritual impurity during the Festival** day of Passover? Ordinarily, one may separate ritually pure *ḥalla* from dough and give it to a priest immediately so that he may eat it. Ritually impure *ḥalla* is unfit for a priest and must be burned, yet it is prohibited to bake or burn anything that is not fit to be eaten during the Festival day. However, it is also prohibited to wait and burn it after the Festival day, since it will become leavened in the meantime.
 
 
 ###### Pesachim 46a:14
@@ -15768,7 +15764,7 @@ In light of this discussion, **Rabbi Yirmeya raised a dilemma:** With regard to 
 **מַתְנִי׳** רַבָּן גַּמְלִיאֵל אוֹמֵר: שָׁלֹשׁ נָשִׁים לָשׁוֹת כְּאַחַת וְאוֹפוֹת בְּתַנּוּר אֶחָד, זוֹ אַחַר זוֹ.
 
 
-**MISHNA:** **Rabban Gamliel says: Three women may knead** their dough **as one,** meaning at one time, **and bake** the batches of dough **in one oven, one after the other,** and they need not be concerned that their dough will become leavened while they are waiting to use the oven.
+**MISHNA: Rabban Gamliel says: Three women may knead** their dough **as one,** meaning at one time, **and bake** the batches of dough **in one oven, one after the other,** and they need not be concerned that their dough will become leavened while they are waiting to use the oven.
 
 
 ###### Pesachim 48b:8
@@ -15801,7 +15797,7 @@ In light of this discussion, **Rabbi Yirmeya raised a dilemma:** With regard to 
 **גְּמָ׳** תָּנוּ רַבָּנַן. לָשָׁה, הִיא מְקַטֶּפֶת, וַחֲבֶירְתָּהּ לָשָׁה תַּחְתֶּיהָ. מְקַטֶּפֶת, הִיא אוֹפָה, וַחֲבֶירְתָּהּ מְקַטֶּפֶת תַּחְתֶּיהָ, וְהַשְּׁלִישִׁית לָשָׁה. אוֹפָה הִיא, לָשָׁה, וַחֲבֶירְתָּהּ אוֹפָה תַּחְתֶּיהָ, וְהַשְּׁלִישִׁית מְקַטֶּפֶת, וְחוֹזְרֹת חֲלִילָה. כׇּל זְמַן שֶׁעוֹסְקוֹת בַּבָּצֵק — אֵינוֹ בָּא לִידֵי חִימּוּץ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: When the woman who **kneads** first completes her kneading, **she arranges** her dough **and another** woman **kneads in her place.** When the first woman finishes **arranging** her dough, **she bakes and another** woman **arranges** her dough **in her place, and the third** woman **kneads** her dough. When the first woman finishes **baking, she kneads** the dough for her next batch, **and another** woman **bakes in her place, and the third** woman **arranges** her dough, **and they continue in turn. As long as they are engaged** in handling **the dough, it will not become leavened.**
+**GEMARA: The Sages taught** in a *baraita*: When the woman who **kneads** first completes her kneading, **she arranges** her dough **and another** woman **kneads in her place.** When the first woman finishes **arranging** her dough, **she bakes and another** woman **arranges** her dough **in her place, and the third** woman **kneads** her dough. When the first woman finishes **baking, she kneads** the dough for her next batch, **and another** woman **bakes in her place, and the third** woman **arranges** her dough, **and they continue in turn. As long as they are engaged** in handling **the dough, it will not become leavened.**
 
 
 ###### Pesachim 48b:11
@@ -15845,7 +15841,7 @@ It was taught in the mishna that **Rabbi Akiva says** that **not all women,** no
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵיזֶהוּ שִׂיאוּר? כׇּל שֶׁהִכְסִיפוּ פָּנָיו כְּאָדָם שֶׁעָמְדוּ שַׂעֲרוֹתָיו. סִידּוּק — כְּקַרְנֵי חֲגָבִים, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: אֵיזֶהוּ שִׂיאוּר? כְּקַרְנֵי חֲגָבִים. סִידּוּק — שֶׁנִּתְעָרְבוּ סְדָקִין זֶה בָּזֶה. וְזֶה וָזֶה — הָאוֹכְלוֹ חַיָּיב כָּרֵת.
 
 
-**GEMARA:** **The Sages taught: What is *siur*?** It is **any** dough **whose surface has become pale** like the face of **a person whose hair stands** on end due to fear. **Cracking** is considered to have occurred when cracks **like the antennae of locusts** appear. This is **the statement of Rabbi Meir. And the Rabbis say: What is *siur*?** It is when the dough forms cracks **like the antennae of locusts,** and **cracking** is **when the cracks intermingle. And one who** intentionally **eats** either **this or that is liable** to receive ***karet*.**
+**GEMARA: The Sages taught: What is *siur*?** It is **any** dough **whose surface has become pale** like the face of **a person whose hair stands** on end due to fear. **Cracking** is considered to have occurred when cracks **like the antennae of locusts** appear. This is **the statement of Rabbi Meir. And the Rabbis say: What is *siur*?** It is when the dough forms cracks **like the antennae of locusts,** and **cracking** is **when the cracks intermingle. And one who** intentionally **eats** either **this or that is liable** to receive ***karet*.**
 
 
 ###### Pesachim 48b:15
@@ -15892,7 +15888,7 @@ The Gemara asks: **But didn’t we learn** in the mishna that ***siur* must be b
 **גְּמָ׳** תַּנְיָא, רַבִּי אֱלִיעֶזֶר בַּר צָדוֹק אוֹמֵר: פַּעַם אַחַת שָׁבַת אַבָּא בְּיַבְנֶה, וְחָל אַרְבָּעָה עָשָׂר לִהְיוֹת בְּשַׁבָּת. וּבָא זוּנִין מְמוּנֶּה שֶׁל רַבָּן גַּמְלִיאֵל וְאָמַר: הִגִּיעַ עֵת לְבַעֵר אֶת הֶחָמֵץ, וְהָלַכְתִּי אַחַר אַבָּא וּבִיעַרְנוּ אֶת הֶחָמֵץ.
 
 
-**GEMARA:** **It was taught** in the *Tosefta* that **Rabbi Eliezer bar Tzadok says: One time my father,** Rabbi Tzadok, **spent Shabbat in Yavne, and the fourteenth** of Nisan **occurred on** that **Shabbat. Zonin,** who was **the appointee of Rabban Gamliel, came and said: The time has come to remove leavened bread; and I went with my father and we removed the leavened bread.** This story serves as anecdotal evidence that leaven is removed at the usual time on the fourteenth of Nisan, even on Shabbat.
+**GEMARA: It was taught** in the *Tosefta* that **Rabbi Eliezer bar Tzadok says: One time my father,** Rabbi Tzadok, **spent Shabbat in Yavne, and the fourteenth** of Nisan **occurred on** that **Shabbat. Zonin,** who was **the appointee of Rabban Gamliel, came and said: The time has come to remove leavened bread; and I went with my father and we removed the leavened bread.** This story serves as anecdotal evidence that leaven is removed at the usual time on the fourteenth of Nisan, even on Shabbat.
 
 
 ###### Pesachim 49a:3
@@ -15903,7 +15899,7 @@ The Gemara asks: **But didn’t we learn** in the mishna that ***siur* must be b
 **מַתְנִי׳** הַהוֹלֵךְ לִשְׁחוֹט אֶת פִּסְחוֹ, וְלָמוּל אֶת בְּנוֹ, וְלֶאֱכוֹל סְעוּדַת אֵירוּסִין בְּבֵית חָמִיו, וְנִזְכַּר שֶׁיֵּשׁ לוֹ חָמֵץ בְּתוֹךְ בֵּיתוֹ. אִם יָכוֹל לַחֲזוֹר וּלְבַעֵר וְלַחֲזוֹר לְמִצְוָתוֹ — יַחְזוֹר וִיבַעֵר, וְאִם לָאו — מְבַטְּלוֹ בְּלִבּוֹ.
 
 
-**MISHNA:** **One who is traveling** on the eve of Passover **to slaughter his Paschal lamb, to circumcise his son, or to eat a betrothal feast in his father-in-law’s house, and he remembers that he has leavened bread in his house, if he is able to return** to his house **and remove** the leaven and afterward **return to the mitzva** toward which he was traveling, **he should return** home **and remove** his leaven. **But if** there is not enough time for him to go home and remove the leaven, and still complete the mitzva that he already began, **he should nullify it in his heart,** as by Torah law this is sufficient.
+**MISHNA: One who is traveling** on the eve of Passover **to slaughter his Paschal lamb, to circumcise his son, or to eat a betrothal feast in his father-in-law’s house, and he remembers that he has leavened bread in his house, if he is able to return** to his house **and remove** the leaven and afterward **return to the mitzva** toward which he was traveling, **he should return** home **and remove** his leaven. **But if** there is not enough time for him to go home and remove the leaven, and still complete the mitzva that he already began, **he should nullify it in his heart,** as by Torah law this is sufficient.
 
 
 ###### Pesachim 49a:4
@@ -16555,9 +16551,7 @@ The verse states: “On that day shall the Lord be one **and His name one.”** 
 [https://torahapp.org/share/book/Pesachim/r/50a:22](https://torahapp.org/share/book/Pesachim/r/50a:22)
 
 
-**הַדְרָן עֲלָךְ אֵלּוּ עוֹבְרִין
-
-**
+**הַדְרָן עֲלָךְ אֵלּוּ עוֹבְרִין**
 
 
 ###### Pesachim 50a:23
@@ -17312,7 +17306,7 @@ The mishna cites another custom related to Passover. In **a place where** people
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: אָסוּר לוֹ לְאָדָם שֶׁיֹּאמַר ״בָּשָׂר זֶה לְפֶסַח הוּא״ — מִפְּנֵי שֶׁנִּרְאֶה כְּמַקְדִּישׁ בְּהֶמְתּוֹ וְאוֹכֵל קָדָשִׁים בַּחוּץ. אָמַר רַב פָּפָּא: דַּוְקָא בָּשָׂר, אֲבָל חִיטֵּי — לָא, דְּמִינְטַר לְפִסְחָא קָאָמַר.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said** that it is **prohibited for a person to say** in modern times: **This meat is for Passover, due to** the fact **that one appears to be consecrating his animal** as his Paschal lamb, and he thereby **eats consecrated** items **outside** the permitted area. **Rav Pappa said:** This prohibition against saying: This is for Passover, applies **specifically** to **meat,** which is similar to consecrated meat; **however,** with regard to **wheat, no,** it does not apply. In that case, it is clear that one **is saying that** the flour **be watched for Passover.**
+**GEMARA: Rav Yehuda said** that **Rav said** that it is **prohibited for a person to say** in modern times: **This meat is for Passover, due to** the fact **that one appears to be consecrating his animal** as his Paschal lamb, and he thereby **eats consecrated** items **outside** the permitted area. **Rav Pappa said:** This prohibition against saying: This is for Passover, applies **specifically** to **meat,** which is similar to consecrated meat; **however,** with regard to **wheat, no,** it does not apply. In that case, it is clear that one **is saying that** the flour **be watched for Passover.**
 
 
 ###### Pesachim 53a:14
@@ -17447,7 +17441,7 @@ Doing so **is akin to feeding Jews consecrated** meat **outside** the permitted 
 **גְּמָ׳** תָּנָא: בֵּין שֶׁאָמְרוּ לְהַדְלִיק וּבֵין שֶׁאָמְרוּ שֶׁלֹּא לְהַדְלִיק — שְׁנֵיהֶן לְדָבָר אֶחָד נִתְכַּוְּונוּ. אָמַר רַב יְהוֹשֻׁעַ: דָּרֵשׁ רָבָא ״וְעַמֵּךְ כֻּלָּם צַדִּיקִים לְעוֹלָם יִירְשׁוּ אָרֶץ וְגוֹ׳״, בֵּין שֶׁאָמְרוּ לְהַדְלִיק וּבֵין שֶׁאָמְרוּ שֶׁלֹּא לְהַדְלִיק — שְׁנֵיהֶם לֹא נִתְכַּוְּונוּ אֶלָּא לְדָבָר אֶחָד.
 
 
-**GEMARA:** **It was taught** in th*e Tosefta*: **Both** in a place **where** the Sages **said to kindle and** in a place **where they said not to kindle, they both intended to** achieve the **same objective,** i.e., to distance people from sin, as conjugal relations are prohibited on Yom Kippur. Those who said that one kindles a lamp believe that because people do not engage in relations while a lamp is lit, the lamp will discourage intimacy. Those who maintain the opposite believe that spouses who are unable to see each other will not be tempted to engage in conjugal relations, and therefore it is preferable not to have a lamp lit on Yom Kippur. **Rav Yehoshua said** that **Rava taught: “Your people are all righteous, they shall inherit the land forever;** the branch of My planting, the work of My hands, in which I glory” (Isaiah 60:21). **Both** in a place **where** the Sages **said to kindle and** in a place **where they said not to kindle, they intended only to** achieve the **same objective,** fulfilling a mitzva. Even though different places have different customs, the Jewish people all aspire to sanctity.
+**GEMARA: It was taught** in th*e Tosefta*: **Both** in a place **where** the Sages **said to kindle and** in a place **where they said not to kindle, they both intended to** achieve the **same objective,** i.e., to distance people from sin, as conjugal relations are prohibited on Yom Kippur. Those who said that one kindles a lamp believe that because people do not engage in relations while a lamp is lit, the lamp will discourage intimacy. Those who maintain the opposite believe that spouses who are unable to see each other will not be tempted to engage in conjugal relations, and therefore it is preferable not to have a lamp lit on Yom Kippur. **Rav Yehoshua said** that **Rava taught: “Your people are all righteous, they shall inherit the land forever;** the branch of My planting, the work of My hands, in which I glory” (Isaiah 60:21). **Both** in a place **where** the Sages **said to kindle and** in a place **where they said not to kindle, they intended only to** achieve the **same objective,** fulfilling a mitzva. Even though different places have different customs, the Jewish people all aspire to sanctity.
 
 
 ###### Pesachim 53b:12
@@ -17728,7 +17722,7 @@ Apropos the list of items created during twilight, the Gemara cites that **the S
 **גְּמָ׳** אָמַר שְׁמוּאֵל: אֵין תַּעֲנִית צִיבּוּר בְּבָבֶל אֶלָּא תִּשְׁעָה בְּאָב בִּלְבַד. לְמֵימְרָא דְּסָבַר שְׁמוּאֵל תִּשְׁעָה בְּאָב בֵּין הַשְּׁמָשׁוֹת שֶׁלּוֹ אָסוּר? וְהָאָמַר שְׁמוּאֵל: תִּשְׁעָה בְּאָב בֵּין הַשְּׁמָשׁוֹת שֶׁלּוֹ מוּתָּר. וְכִי תֵּימָא קָסָבַר שְׁמוּאֵל: כׇּל תַּעֲנִית צִיבּוּר בֵּין הַשְּׁמָשׁוֹת שֶׁלּוֹ מוּתָּר, וְהָאֲנַן תְּנַן: ״אוֹכְלִין וְשׁוֹתִין מִבְּעוֹד יוֹם״. לְמַעוֹטֵי מַאי, לָאו לְמַעוֹטֵי בֵּין הַשְּׁמָשׁוֹת? לָא, לְמַעוֹטֵי מִשֶּׁחָשֵׁיכָה.
 
 
-**GEMARA:** **Shmuel said: The only communal fast in Babylonia** during which all the stringencies of a communal fast are observed **is the Ninth of Av.** The Gemara asks: **Is that to say,** based on the parallel he drew between them, **that Shmuel holds** that **the Ninth of Av** is as stringent as communal fast days, in that **during twilight** on the Ninth of Av all activities prohibited on the Ninth of Av are **prohibited? But didn’t Shmuel say:** During **twilight of the Ninth of Av** all activities prohibited on the Ninth of Av are **permitted,** and the Sages did not decree any prohibitions during this time? **And if you say that Shmuel holds:** With regard to **every communal fast, during twilight** those activities considered to be afflictions are **permitted, didn’t we learn** in a mishna with regard to a public fast day: **One may eat and drink while it is still day?** The Gemara analyzes this statement: **What** does the expression: While it is still day, come **to exclude? What, isn’t it to exclude twilight** of a communal fast day, when these activities are prohibited? The Gemara rejects this: **No,** it is **to exclude** the time **after dark,** when these afflictions are certainly in effect.
+**GEMARA: Shmuel said: The only communal fast in Babylonia** during which all the stringencies of a communal fast are observed **is the Ninth of Av.** The Gemara asks: **Is that to say,** based on the parallel he drew between them, **that Shmuel holds** that **the Ninth of Av** is as stringent as communal fast days, in that **during twilight** on the Ninth of Av all activities prohibited on the Ninth of Av are **prohibited? But didn’t Shmuel say:** During **twilight of the Ninth of Av** all activities prohibited on the Ninth of Av are **permitted,** and the Sages did not decree any prohibitions during this time? **And if you say that Shmuel holds:** With regard to **every communal fast, during twilight** those activities considered to be afflictions are **permitted, didn’t we learn** in a mishna with regard to a public fast day: **One may eat and drink while it is still day?** The Gemara analyzes this statement: **What** does the expression: While it is still day, come **to exclude? What, isn’t it to exclude twilight** of a communal fast day, when these activities are prohibited? The Gemara rejects this: **No,** it is **to exclude** the time **after dark,** when these afflictions are certainly in effect.
 
 
 ###### Pesachim 54b:6
@@ -17984,7 +17978,7 @@ The Gemara further asks: **Isn’t there the night** between the thirteenth and 
 **מַתְנִי׳** רַבִּי מֵאִיר אוֹמֵר: כׇּל מְלָאכָה שֶׁהִתְחִיל בָּהּ קוֹדֶם לְאַרְבָּעָה עָשָׂר, גּוֹמְרָהּ בְּאַרְבָּעָה עָשָׂר. אֲבָל לֹא יַתְחִיל בָּהּ בַּתְּחִלָּה בְּאַרְבָּעָה עָשָׂר, אַף עַל פִּי שֶׁיָּכוֹל לְגוֹמְרָהּ. וַחֲכָמִים אוֹמְרִים: שָׁלֹשׁ אוּמָּנִיּוֹת עוֹשִׂין מְלָאכָה בְּעַרְבֵי פְסָחִים עַד חֲצוֹת, וְאֵלּוּ הֵן: הַחַיָּיטִין, וְהַסַּפָּרִים, וְהַכּוֹבְסִין. רַבִּי יוֹסֵי בַּר יְהוּדָה אוֹמֵר: אַף רַצְעָנִין.
 
 
-**MISHNA:** **Rabbi Meir says:** With regard to **any labor that one began before the fourteenth** of Nisan, **he may complete it on the fourteenth** before midday. **However, one** may **not begin** to perform that labor **from the outset on the fourteenth, even if he is able to complete it** before midday. **And the Rabbis say:** The practitioners of only **three crafts** are permitted to **perform labor until midday on Passover eve, and they are: Tailors, barbers, and launderers,** whose work is needed for the Festival. **Rabbi Yosei bar Yehuda says: Even shoemakers** are permitted to work on the fourteenth.
+**MISHNA: Rabbi Meir says:** With regard to **any labor that one began before the fourteenth** of Nisan, **he may complete it on the fourteenth** before midday. **However, one** may **not begin** to perform that labor **from the outset on the fourteenth, even if he is able to complete it** before midday. **And the Rabbis say:** The practitioners of only **three crafts** are permitted to **perform labor until midday on Passover eve, and they are: Tailors, barbers, and launderers,** whose work is needed for the Festival. **Rabbi Yosei bar Yehuda says: Even shoemakers** are permitted to work on the fourteenth.
 
 
 ###### Pesachim 55a:13
@@ -17995,7 +17989,7 @@ The Gemara further asks: **Isn’t there the night** between the thirteenth and 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: לְצוֹרֶךְ הַמּוֹעֵד תְּנַן, אֲבָל שֶׁלֹּא לְצוֹרֶךְ הַמּוֹעֵד — אֲפִילּוּ מִיגְמַר נָמֵי לָא, אוֹ דִילְמָא: שֶׁלֹּא לְצוֹרֶךְ הַמּוֹעֵד תְּנַן, אֲבָל לְצוֹרֶךְ — אַתְחוֹלֵי מַתְחֲלִינַן, אוֹ דִילְמָא: בֵּין לְצוֹרֶךְ הַמּוֹעֵד בֵּין שֶׁלֹּא לְצוֹרֶךְ, מִיגְמַר — אִין, אַתְחוֹלֵי — לָא.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Was it with regard to labor **for the purpose of the Festival** that **we learned** in the mishna that Rabbi Meir permits completing labor on the fourteenth, **but** labor **that is not for the purpose of the Festival may not even be completed? Or perhaps** it was with regard to labor **that is not for the purpose of the Festival** that **we learned** that Rabbi Meir permits completing labor on the fourteenth, **but** with regard to labor **that is for the purpose** of the Festival, **we** may even **initiate** it. **Or perhaps,** with regard to **both** labor **that is for the purpose of the Festival and** labor **that is not for the purpose** of the Festival, **completing, yes,** it is permitted, but **initiating, no,** it is prohibited.
+**GEMARA: A dilemma was raised before** the Sages: Was it with regard to labor **for the purpose of the Festival** that **we learned** in the mishna that Rabbi Meir permits completing labor on the fourteenth, **but** labor **that is not for the purpose of the Festival may not even be completed? Or perhaps** it was with regard to labor **that is not for the purpose of the Festival** that **we learned** that Rabbi Meir permits completing labor on the fourteenth, **but** with regard to labor **that is for the purpose** of the Festival, **we** may even **initiate** it. **Or perhaps,** with regard to **both** labor **that is for the purpose of the Festival and** labor **that is not for the purpose** of the Festival, **completing, yes,** it is permitted, but **initiating, no,** it is prohibited.
 
 
 ###### Pesachim 55a:14
@@ -18097,7 +18091,7 @@ The Gemara asks: **With regard to what** principle do the Rabbis and Rabbi Yosei
 **גְּמָ׳** הַשְׁתָּא אוֹתוֹבֵי מוֹתְבִינַן, אַהְדּוֹרֵי מִיבַּעְיָא?! אָמַר אַבָּיֵי: סֵיפָא אֲתָאן לְחוּלּוֹ שֶׁל מוֹעֵד.
 
 
-**GEMARA:** **Now,** the mishna stated that **placing** a brooding hen to sit on eggs is permitted; **is it necessary** to mention that **restoring** a hen to its brooding place is permitted? **Abaye said: In the last clause** of the mishna **we have arrived at** the *halakhot* of the **intermediate days** of the Festival, when placing a hen to sit on eggs is prohibited, yet one may nevertheless restore a hen that fled, as failure to do so will cause him to incur a loss. On the fourteenth of Nisan, one may even place a hen to brood *ab initio*.
+**GEMARA: Now,** the mishna stated that **placing** a brooding hen to sit on eggs is permitted; **is it necessary** to mention that **restoring** a hen to its brooding place is permitted? **Abaye said: In the last clause** of the mishna **we have arrived at** the *halakhot* of the **intermediate days** of the Festival, when placing a hen to sit on eggs is prohibited, yet one may nevertheless restore a hen that fled, as failure to do so will cause him to incur a loss. On the fourteenth of Nisan, one may even place a hen to brood *ab initio*.
 
 
 ###### Pesachim 55b:7
@@ -18612,9 +18606,7 @@ he **signaled** contemptuously **with his hand** and said: **If goat is better, 
 [https://torahapp.org/share/book/Pesachim/r/57b:3](https://torahapp.org/share/book/Pesachim/r/57b:3)
 
 
-**הַדְרָן עֲלָךְ מָקוֹם שֶׁנָּהֲגוּ וּסְלִיקָא לַהּ פֶּסַח רִאשׁוֹן
-
-**
+**הַדְרָן עֲלָךְ מָקוֹם שֶׁנָּהֲגוּ וּסְלִיקָא לַהּ פֶּסַח רִאשׁוֹן**
 
 
 
@@ -18628,7 +18620,7 @@ he **signaled** contemptuously **with his hand** and said: **If goat is better, 
 מַתְנִי׳ **תָּמִיד נִשְׁחָט** בִּשְׁמוֹנָה וּמֶחְצָה, וְקָרֵב בְּתִשְׁעָה וּמֶחְצָה. בְּעַרְבֵי פְסָחִים נִשְׁחָט בְּשֶׁבַע וּמֶחְצָה, וְקָרֵב בִּשְׁמוֹנֶה וּמֶחְצָה — בֵּין בַּחוֹל בֵּין בְּשַׁבָּת. חָל עֶרֶב פֶּסַח לִהְיוֹת בְּעֶרֶב שַׁבָּת, נִשְׁחָט בְּשֵׁשׁ וּמֶחְצָה, וְקָרֵב בְּשֶׁבַע וּמֶחְצָה, וְהַפֶּסַח אַחֲרָיו.
 
 
-**MISHNA:** **The daily** afternoon **offering is slaughtered at eight and a half** hours of the day, which is two and a half hours after midday, **and is sacrificed,** i.e., its offering on the altar is completed, **at nine and a half** hours of the day. **On the eves of Passover,** when the Paschal lamb must be offered after the daily offering, the daily offering is sacrificed earlier; **it is slaughtered at seven and a half** hours **and sacrificed at eight and a half** hours, **whether** it occurs **during the week or on Shabbat.** If **Passover eve occurs on Shabbat eve,** when the Paschal lamb must be offered even earlier to ensure that it will be roasted before the onset of Shabbat, the daily offering **is slaughtered at six and a half** hours **and sacrificed at seven and a half** hours, **and the Paschal lamb** is offered **thereafter.**
+**MISHNA: The daily** afternoon **offering is slaughtered at eight and a half** hours of the day, which is two and a half hours after midday, **and is sacrificed,** i.e., its offering on the altar is completed, **at nine and a half** hours of the day. **On the eves of Passover,** when the Paschal lamb must be offered after the daily offering, the daily offering is sacrificed earlier; **it is slaughtered at seven and a half** hours **and sacrificed at eight and a half** hours, **whether** it occurs **during the week or on Shabbat.** If **Passover eve occurs on Shabbat eve,** when the Paschal lamb must be offered even earlier to ensure that it will be roasted before the onset of Shabbat, the daily offering **is slaughtered at six and a half** hours **and sacrificed at seven and a half** hours, **and the Paschal lamb** is offered **thereafter.**
 
 
 ###### Pesachim 58a:2
@@ -19253,7 +19245,7 @@ Rav **said to him: Rav Abba bar Ḥiyya already raised** this **contradiction be
 **מַתְנִי׳** הַפָּסַח שֶׁשְּׁחָטוֹ שֶׁלֹּא לִשְׁמוֹ, וְקִבֵּל וְהִלֵּךְ וְזָרַק שֶׁלֹּא לִשְׁמוֹ, אוֹ לִשְׁמוֹ וְשֶׁלֹּא לִשְׁמוֹ, אוֹ שֶׁלֹּא לִשְׁמוֹ וְלִשְׁמוֹ — פָּסוּל.
 
 
-**MISHNA:** **The Paschal lamb that** the priest **slaughtered not for its** own **purpose,** i.e., at the time of slaughter he said that his intent was to slaughter it as a different offering, e.g., a peace-offering or burnt-offering, rather than as a Paschal lamb; or if the priest **received** the blood, or **carried** the blood to the altar, or **sprinkled** the blood on the altar while saying that it was **not for the purpose** of the Paschal lamb; **or** if the priest performed the rites both **for its** own **purpose and not for its** own **purpose; or not for its** own **purpose and for its** own **purpose;** in all these cases, the Paschal lamb is **disqualified.**
+**MISHNA: The Paschal lamb that** the priest **slaughtered not for its** own **purpose,** i.e., at the time of slaughter he said that his intent was to slaughter it as a different offering, e.g., a peace-offering or burnt-offering, rather than as a Paschal lamb; or if the priest **received** the blood, or **carried** the blood to the altar, or **sprinkled** the blood on the altar while saying that it was **not for the purpose** of the Paschal lamb; **or** if the priest performed the rites both **for its** own **purpose and not for its** own **purpose; or not for its** own **purpose and for its** own **purpose;** in all these cases, the Paschal lamb is **disqualified.**
 
 
 ###### Pesachim 59b:12
@@ -19275,7 +19267,7 @@ Rav **said to him: Rav Abba bar Ḥiyya already raised** this **contradiction be
 **גְּמָ׳** בָּעֵי רַב פָּפָּא: בַּעֲבוֹדָה אַחַת תְּנַן, אוֹ בִּשְׁתֵּי עֲבוֹדוֹת תְּנַן?
 
 
-**GEMARA:** **Rav Pappa raised a dilemma:** The mishna says: For its own purpose and not for its own purpose. **Did we learn** in the mishna concerning a case where the priest had both intentions while performing **one rite,** i.e., he stated both intentions while slaughtering? **Or, did we learn** in the mishna concerning a case where the priest had the two intentions while performing **two rites,** i.e., during one rite he said that it was for its own purpose and in another of the four rites he said that it was not for its own purpose?
+**GEMARA: Rav Pappa raised a dilemma:** The mishna says: For its own purpose and not for its own purpose. **Did we learn** in the mishna concerning a case where the priest had both intentions while performing **one rite,** i.e., he stated both intentions while slaughtering? **Or, did we learn** in the mishna concerning a case where the priest had the two intentions while performing **two rites,** i.e., during one rite he said that it was for its own purpose and in another of the four rites he said that it was not for its own purpose?
 
 
 ###### Pesachim 59b:14
@@ -19680,7 +19672,7 @@ If one **slaughtered** the Paschal lamb **before midday it is disqualified, as i
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֵּיצַד שֶׁלֹּא לְאוֹכְלָיו? לְשׁוּם חוֹלֶה אוֹ לְשׁוּם זָקֵן. כֵּיצַד שֶׁלֹּא לִמְנוּיָו? נִמְנוּ עָלָיו חֲבוּרָה זוֹ, וּשְׁחָטוֹ לְשֵׁם חֲבוּרָה אַחֶרֶת.
 
 
-**GEMARA:** **The Sages taught** in the *Tosefta*: **How so** the case of slaughtering the Paschal lamb **for those who cannot eat it?** It is a case where one slaughtered it **for the sake of a sick person or for the sake of an old person** who is unable to eat even an olive-sized portion of the Paschal lamb. **How so** the case of slaughtering the Paschal lamb **for those who did not register for it?** It is a case where **one group registered for it, and one slaughtered it for the sake of a different group.**
+**GEMARA: The Sages taught** in the *Tosefta*: **How so** the case of slaughtering the Paschal lamb **for those who cannot eat it?** It is a case where one slaughtered it **for the sake of a sick person or for the sake of an old person** who is unable to eat even an olive-sized portion of the Paschal lamb. **How so** the case of slaughtering the Paschal lamb **for those who did not register for it?** It is a case where **one group registered for it, and one slaughtered it for the sake of a different group.**
 
 
 ###### Pesachim 61a:8
@@ -20275,7 +20267,7 @@ The Gemara expresses surprise: **But does Rabbi Meir hold that we require that h
 **מַתְנִי׳** הַשּׁוֹחֵט אֶת הַפֶּסַח עַל הֶחָמֵץ — עוֹבֵר בְּלֹא תַעֲשֶׂה. רַבִּי יְהוּדָה אוֹמֵר: אַף הַתָּמִיד. רַבִּי שִׁמְעוֹן אוֹמֵר: הַפֶּסַח בְּאַרְבָּעָה עָשָׂר לִשְׁמוֹ — חַיָּיב, וְשֶׁלֹּא לִשְׁמוֹ — פָּטוּר. וּשְׁאָר כׇּל הַזְּבָחִים, בֵּין לִשְׁמָן וּבֵין שֶׁלֹּא לִשְׁמָן — פָּטוּר.
 
 
-**MISHNA:** **One who slaughters the Paschal lamb with leavened bread** still in his possession **violates a negative commandment,** as the Torah states: “You shall not offer the blood of My sacrifice with leavened bread; neither shall the sacrifice of the festival of Passover be left until the morning” (Exodus 34:25). **Rabbi Yehuda says: Even** one who slaughters **the daily** afternoon **offering** on Passover eve with leaven in his possession violates the commandment. **Rabbi Shimon says:** One who slaughters **the Paschal lamb on the fourteenth** of Nisan **for its** own **purpose** with leaven in his possession **is liable;** but if he slaughtered it **for a different purpose he is exempt. And** for **all other offerings** that one slaughters on Passover eve, when owning leaven is prohibited, **whether** he slaughtered them **for their** own **purpose or** he slaughtered them **for a different purpose, he is exempt.**
+**MISHNA: One who slaughters the Paschal lamb with leavened bread** still in his possession **violates a negative commandment,** as the Torah states: “You shall not offer the blood of My sacrifice with leavened bread; neither shall the sacrifice of the festival of Passover be left until the morning” (Exodus 34:25). **Rabbi Yehuda says: Even** one who slaughters **the daily** afternoon **offering** on Passover eve with leaven in his possession violates the commandment. **Rabbi Shimon says:** One who slaughters **the Paschal lamb on the fourteenth** of Nisan **for its** own **purpose** with leaven in his possession **is liable;** but if he slaughtered it **for a different purpose he is exempt. And** for **all other offerings** that one slaughters on Passover eve, when owning leaven is prohibited, **whether** he slaughtered them **for their** own **purpose or** he slaughtered them **for a different purpose, he is exempt.**
 
 
 ###### Pesachim 63a:8
@@ -20297,7 +20289,7 @@ The Gemara expresses surprise: **But does Rabbi Meir hold that we require that h
 **גְּמָ׳** אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: לְעוֹלָם אֵינוֹ חַיָּיב עַד שֶׁיְּהֵא הֶחָמֵץ לַשּׁוֹחֵט אוֹ לַזּוֹרֵק
 
 
-**GEMARA:** **Rabbi Shimon ben Lakish said: One is never liable** for having violated the commandment: “You shall not offer the blood of My sacrifice with leavened bread” **unless the leavened bread belongs to the one who slaughters** the Paschal lamb, **or to the one who sprinkles** its blood,
+**GEMARA: Rabbi Shimon ben Lakish said: One is never liable** for having violated the commandment: “You shall not offer the blood of My sacrifice with leavened bread” **unless the leavened bread belongs to the one who slaughters** the Paschal lamb, **or to the one who sprinkles** its blood,
 
 
 
@@ -20589,7 +20581,7 @@ The Gemara expresses surprise: **Why** must he expressly state that he is sacrif
 **מַתְנִי׳** הַפֶּסַח נִשְׁחַט בְּשָׁלֹשׁ כִּתּוֹת, שֶׁנֶּאֱמַר: ״וְשָׁחֲטוּ אוֹתוֹ כֹּל קְהַל עֲדַת יִשְׂרָאֵל״, קָהָל, וְעֵדָה, וְיִשְׂרָאֵל. נִכְנְסָה כַּת הָרִאשׁוֹנָה, נִתְמַלְּאָה הָעֲזָרָה, נָעֲלוּ דַּלְתוֹת הָעֲזָרָה, תָּקְעוּ הֵרִיעוּ וְתָקְעוּ,
 
 
-**MISHNA:** **The Paschal lamb was slaughtered in three groups,** meaning those bringing the offering were divided into three separate sets, **as it is stated: “And the whole assembly of the congregation of Israel shall slaughter it** in the afternoon” (Exodus 12:6). The verse is interpreted as referring to three groups: **Assembly, congregation, and Israel.** The procedure for sacrificing the offering was as follows: **The first group** of people sacrificing the offering **entered,** and when **the Temple courtyard became filled** with them **they closed the doors of the Temple courtyard. They sounded uninterrupted, broken, and uninterrupted** trumpet **blasts,** as was done while sacrificing any offering.
+**MISHNA: The Paschal lamb was slaughtered in three groups,** meaning those bringing the offering were divided into three separate sets, **as it is stated: “And the whole assembly of the congregation of Israel shall slaughter it** in the afternoon” (Exodus 12:6). The verse is interpreted as referring to three groups: **Assembly, congregation, and Israel.** The procedure for sacrificing the offering was as follows: **The first group** of people sacrificing the offering **entered,** and when **the Temple courtyard became filled** with them **they closed the doors of the Temple courtyard. They sounded uninterrupted, broken, and uninterrupted** trumpet **blasts,** as was done while sacrificing any offering.
 
 
 ###### Pesachim 64a:12
@@ -20680,7 +20672,7 @@ If this took place on Shabbat, when carrying is prohibited, **the first group wo
 **גְּמָ׳** אָמַר רַבִּי יִצְחָק: אֵין הַפֶּסַח נִשְׁחָט אֶלָּא בְּשָׁלֹשׁ כִּתּוֹת שֶׁל שְׁלֹשִׁים שְׁלֹשִׁים בְּנֵי אָדָם. מַאי טַעְמָא? ״קָהָל״ וְ״עֵדָה״ וְ״יִשְׂרָאֵל״. מְסַפְּקָא לַן אִי בְּבַת אַחַת אִי בְּזֶה אַחַר זֶה,
 
 
-**GEMARA:** **Rabbi Yitzḥak said: The Paschal lamb is slaughtered only in three groups of** at least **thirty people** each. **What is the reason** for this rule? The verse says: **Assembly, congregation, and Israel,** and each of these terms refers to a group of no fewer than ten people. **We are uncertain** as to whether this means that we need three groups of ten people **at the same time** or **one after another.**
+**GEMARA: Rabbi Yitzḥak said: The Paschal lamb is slaughtered only in three groups of** at least **thirty people** each. **What is the reason** for this rule? The verse says: **Assembly, congregation, and Israel,** and each of these terms refers to a group of no fewer than ten people. **We are uncertain** as to whether this means that we need three groups of ten people **at the same time** or **one after another.**
 
 
 ###### Pesachim 64b:4
@@ -21090,9 +21082,7 @@ It was also stated in the mishna: **The first group exited** the Temple courtyar
 [https://torahapp.org/share/book/Pesachim/r/65b:9](https://torahapp.org/share/book/Pesachim/r/65b:9)
 
 
-**הֲדַרַן עֲלָךְ תָּמִיד נִשְׁחָט
-
-**
+**הֲדַרַן עֲלָךְ תָּמִיד נִשְׁחָט**
 
 
 ###### Pesachim 65b:10
@@ -21103,7 +21093,7 @@ It was also stated in the mishna: **The first group exited** the Temple courtyar
 מַתְנִי׳ **אֵלּוּ דְּבָרִים** בַּפֶּסַח דּוֹחִין אֶת הַשַּׁבָּת: שְׁחִיטָתוֹ, וּזְרִיקַת דָּמוֹ, וּמִיחוּי קְרָבָיו, וְהַקְטָרַת חֲלָבָיו. אֲבָל צְלִיָּיתוֹ וַהֲדָחַת קְרָבָיו — אֵינָן דּוֹחִין אֶת הַשַּׁבָּת. הַרְכָּבָתוֹ, וַהֲבָאָתוֹ מִחוּץ לַתְּחוּם, וַחֲתִיכַת יַבַּלְתּוֹ — אֵין דּוֹחִין אֶת הַשַּׁבָּת. רַבִּי אֱלִיעֶזֶר אוֹמֵר: דּוֹחִין.
 
 
-**MISHNA:** **These** are the **matters** related to the **Paschal lamb** that **override Shabbat,** when the eve of Passover occurs on Shabbat: **Its slaughter, the sprinkling of its blood, the cleaning of its intestines and the burning of its fats** on the altar, all of which are services that must be performed on Passover eve while it is still day. **However, its roasting and the washing of its intestines,** which need not be done by day, **do not override Shabbat;** rather, one waits until after Shabbat to perform these tasks. **Carrying** the Paschal lamb through a public domain does not override Shabbat. The Paschal offering consisted of either a lamb or a goat, sometimes quite young and unable to walk the entire way, so that it had to be carried on a person’s shoulders. Similarly, **bringing it from outside the Shabbat limit and cutting off its wart do not override Shabbat,** as all these tasks could have been performed before Shabbat. A wart is considered a blemish that disqualifies the animal from being brought as an offering, but once the wart is removed, the animal is fit to be sacrificed on the altar. **Rabbi Eliezer says:** All of these procedures **override** Shabbat.
+**MISHNA: These** are the **matters** related to the **Paschal lamb** that **override Shabbat,** when the eve of Passover occurs on Shabbat: **Its slaughter, the sprinkling of its blood, the cleaning of its intestines and the burning of its fats** on the altar, all of which are services that must be performed on Passover eve while it is still day. **However, its roasting and the washing of its intestines,** which need not be done by day, **do not override Shabbat;** rather, one waits until after Shabbat to perform these tasks. **Carrying** the Paschal lamb through a public domain does not override Shabbat. The Paschal offering consisted of either a lamb or a goat, sometimes quite young and unable to walk the entire way, so that it had to be carried on a person’s shoulders. Similarly, **bringing it from outside the Shabbat limit and cutting off its wart do not override Shabbat,** as all these tasks could have been performed before Shabbat. A wart is considered a blemish that disqualifies the animal from being brought as an offering, but once the wart is removed, the animal is fit to be sacrificed on the altar. **Rabbi Eliezer says:** All of these procedures **override** Shabbat.
 
 
 ###### Pesachim 65b:11
@@ -21172,7 +21162,7 @@ Rabbi Akiva **said to** Rabbi Eliezer: **My teacher, bring me an appointed time*
 **גְּמָ׳** תָּנוּ רַבָּנַן: הֲלָכָה זוֹ נִתְעַלְּמָה מִבְּנֵי בְתִירָא. פַּעַם אַחַת חָל אַרְבָּעָה עָשָׂר לִהְיוֹת בְּשַׁבָּת, שָׁכְחוּ וְלֹא יָדְעוּ אִם פֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו. אָמְרוּ: כְּלוּם יֵשׁ אָדָם שֶׁיּוֹדֵעַ אִם פֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו? אָמְרוּ לָהֶם: אָדָם אֶחָד יֵשׁ שֶׁעָלָה מִבָּבֶל וְהִלֵּל הַבַּבְלִי שְׁמוֹ, שֶׁשִּׁימֵּשׁ שְׁנֵי גְּדוֹלֵי הַדּוֹר שְׁמַעְיָה וְאַבְטַלְיוֹן, וְיוֹדֵעַ אִם פֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו. שָׁלְחוּ וְקָרְאוּ לוֹ, אָמְרוּ לוֹ: כְּלוּם אַתָּה יוֹדֵעַ אִם הַפֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו? אָמַר לָהֶם: וְכִי פֶּסַח אֶחָד יֵשׁ לָנוּ בַּשָּׁנָה שֶׁדּוֹחֶה אֶת הַשַּׁבָּת? וַהֲלֹא הַרְבֵּה יוֹתֵר מִמָּאתַיִם פְּסָחִים יֵשׁ לָנוּ בַּשָּׁנָה שֶׁדּוֹחִין אֶת הַשַּׁבָּת.
 
 
-**GEMARA:** **The Sages taught** a *baraita* with regard to the basic *halakha* governing the eve of Passover that **occurs** on Shabbat: **This law was forgotten by the sons of Beteira,** who were the leaders of their generation. **The fourteenth** of Nisan **once occurred on Shabbat,** and **they forgot and did not know whether the Paschal lamb overrides Shabbat or not. They said: Is there any person who knows whether the Paschal lamb overrides Shabbat or not? They said to them: There is a certain man** in Jerusalem **who came up from Babylonia, and Hillel the Babylonian is his name.** At one point, **he served the two** most **eminent** scholars **of the generation, Shemaya and Avtalyon, and** he certainly **knows whether the Paschal lamb overrides Shabbat or not.** The sons of Beteira **sent** messengers **and called for him. They said to him: Do you know whether the Paschal lamb overrides Shabbat or not? He said to them: Have we** but **one Paschal lamb during the year that overrides Shabbat? Do we not have many more than two hundred Paschal lambs,** i.e., sacrifices, **during the year that override Shabbat?**
+**GEMARA: The Sages taught** a *baraita* with regard to the basic *halakha* governing the eve of Passover that **occurs** on Shabbat: **This law was forgotten by the sons of Beteira,** who were the leaders of their generation. **The fourteenth** of Nisan **once occurred on Shabbat,** and **they forgot and did not know whether the Paschal lamb overrides Shabbat or not. They said: Is there any person who knows whether the Paschal lamb overrides Shabbat or not? They said to them: There is a certain man** in Jerusalem **who came up from Babylonia, and Hillel the Babylonian is his name.** At one point, **he served the two** most **eminent** scholars **of the generation, Shemaya and Avtalyon, and** he certainly **knows whether the Paschal lamb overrides Shabbat or not.** The sons of Beteira **sent** messengers **and called for him. They said to him: Do you know whether the Paschal lamb overrides Shabbat or not? He said to them: Have we** but **one Paschal lamb during the year that overrides Shabbat? Do we not have many more than two hundred Paschal lambs,** i.e., sacrifices, **during the year that override Shabbat?**
 
 
 ###### Pesachim 66a:4
@@ -22425,7 +22415,7 @@ The Gemara comments: **And** it is **necessary** to state this ruling in both ca
 **מַתְנִי׳** אֵימָתַי מֵבִיא חֲגִיגָה עִמּוֹ? בִּזְמַן שֶׁהוּא בָּא בַּחוֹל, בְּטָהֳרָה וּבְמוּעָט. וּבִזְמַן שֶׁהוּא בָּא בְּשַׁבָּת, בִּמְרוּבֶּה וּבְטוּמְאָה — אֵין מְבִיאִין עִמּוֹ חֲגִיגָה.
 
 
-**MISHNA:** **When does one bring a Festival peace-offering with** the Paschal lamb? A special offering is brought on the fourteenth of Nisan together with the Paschal lamb **when** the Paschal lamb **comes on a weekday** rather than on Shabbat, and when it comes **in** a state of **ritual purity** as opposed to when it is brought in a state of impurity because most of the community is impure, **and** when many people are registered for the Paschal lamb so that each person will receive only **a small** portion from it. When these three conditions are met, the Festival peace-offering is eaten first and the Paschal lamb is eaten afterward. **When,** however, the Paschal lamb **comes on Shabbat,** or **when** few people are registered for it so that each person will receive **a large** portion, or when it is brought **in** a state of **ritual impurity, one does not bring a Festival peace-offering with it.**
+**MISHNA: When does one bring a Festival peace-offering with** the Paschal lamb? A special offering is brought on the fourteenth of Nisan together with the Paschal lamb **when** the Paschal lamb **comes on a weekday** rather than on Shabbat, and when it comes **in** a state of **ritual purity** as opposed to when it is brought in a state of impurity because most of the community is impure, **and** when many people are registered for the Paschal lamb so that each person will receive only **a small** portion from it. When these three conditions are met, the Festival peace-offering is eaten first and the Paschal lamb is eaten afterward. **When,** however, the Paschal lamb **comes on Shabbat,** or **when** few people are registered for it so that each person will receive **a large** portion, or when it is brought **in** a state of **ritual impurity, one does not bring a Festival peace-offering with it.**
 
 
 ###### Pesachim 69b:13
@@ -23053,7 +23043,7 @@ The Gemara returns to what it wanted to prove with regard to the term “first�
 **מַתְנִי׳** הַפֶּסַח שֶׁשְּׁחָטוֹ שֶׁלֹּא לִשְׁמוֹ בְּשַׁבָּת — חַיָּיב עָלָיו חַטָּאת.
 
 
-**MISHNA:** **A Paschal lamb that one slaughtered for a different purpose on Shabbat,** not knowing that it is prohibited for him to do so, is disqualified, and **he is liable** to bring **a sin-offering for it** because he unwittingly performed a prohibited labor on Shabbat.
+**MISHNA: A Paschal lamb that one slaughtered for a different purpose on Shabbat,** not knowing that it is prohibited for him to do so, is disqualified, and **he is liable** to bring **a sin-offering for it** because he unwittingly performed a prohibited labor on Shabbat.
 
 
 ###### Pesachim 71b:8
@@ -23931,9 +23921,7 @@ The Gemara rejects this argument: **From where** is this known to be correct? **
 [https://torahapp.org/share/book/Pesachim/r/73b:16](https://torahapp.org/share/book/Pesachim/r/73b:16)
 
 
-**הָדְרָן עֲלָךְ אֵלּוּ דְּבָרִים
-
-**
+**הָדְרָן עֲלָךְ אֵלּוּ דְּבָרִים**
 
 
 
@@ -23947,7 +23935,7 @@ The Gemara rejects this argument: **From where** is this known to be correct? **
 מַתְנִי׳ **כֵּיצַד צוֹלִין** אֶת הַפֶּסַח? מְבִיאִין שַׁפּוּד שֶׁל רִמּוֹן, וְתוֹחֲבוֹ לְתוֹךְ פִּיו עַד בֵּית נְקוּבָתוֹ, וְנוֹתֵן אֶת כְּרָעָיו וְאֶת בְּנֵי מֵעָיו לְתוֹכוֹ, דִּבְרֵי רַבִּי יוֹסֵי הַגְּלִילִי. רַבִּי עֲקִיבָא אוֹמֵר: כְּמִין בִּישּׁוּל הוּא זֶה, אֶלָּא תּוֹלִין חוּצָה לוֹ. אֵין צוֹלִין אֶת הַפֶּסַח לֹא עַל הַשַּׁפּוּד וְלֹא עַל הָאַסְכָּלָא. אָמַר רַבִּי צָדוֹק: מַעֲשֶׂה בְּרַבָּן גַּמְלִיאֵל שֶׁאָמַר לְטָבִי עַבְדּוֹ: צֵא וּצְלֵה לָנוּ אֶת הַפֶּסַח עַל הָאַסְכָּלָא.
 
 
-**MISHNA:** **How does one roast the Paschal lamb? One brings a spit [*shappud*] of pomegranate** wood **and thrusts it into the mouth** of the lamb **until** it reaches **its anus, and** one then **puts its legs and entrails inside it** and roasts it all together; this is **the statement of Rabbi Yosei HaGelili. Rabbi Akiva says:** One does not insert its legs and entrails inside it, as **this is a type of cooking.** Anything placed inside the offering does not get roasted directly by the fire and is considered to have been cooked. **Rather, one suspends** the legs and entrails from the spit above the animal’s head **outside it. One** may **not roast the Paschal lamb on the** metal **spit nor on** a metal **grill [*askela*].** However, **Rabbi Tzadok said: There was an incident with Rabban Gamliel, who said to his slave Tavi: Go and roast the Paschal lamb for us on the grill.**
+**MISHNA: How does one roast the Paschal lamb? One brings a spit [*shappud*] of pomegranate** wood **and thrusts it into the mouth** of the lamb **until** it reaches **its anus, and** one then **puts its legs and entrails inside it** and roasts it all together; this is **the statement of Rabbi Yosei HaGelili. Rabbi Akiva says:** One does not insert its legs and entrails inside it, as **this is a type of cooking.** Anything placed inside the offering does not get roasted directly by the fire and is considered to have been cooked. **Rather, one suspends** the legs and entrails from the spit above the animal’s head **outside it. One** may **not roast the Paschal lamb on the** metal **spit nor on** a metal **grill [*askela*].** However, **Rabbi Tzadok said: There was an incident with Rabban Gamliel, who said to his slave Tavi: Go and roast the Paschal lamb for us on the grill.**
 
 
 ###### Pesachim 74a:2
@@ -24853,7 +24841,7 @@ The Gemara says: **According to** the opinion of **Levi,** i.e., that aroma is i
 **מַתְנִי׳** חֲמִשָּׁה דְּבָרִים בָּאִין בְּטוּמְאָה, וְאֵינָן נֶאֱכָלִין בְּטוּמְאָה: הָעוֹמֶר, וּשְׁתֵּי הַלֶּחֶם, וְלֶחֶם הַפָּנִים, וְזִבְחֵי שַׁלְמֵי צִבּוּר, וּשְׂעִירֵי רָאשֵׁי חֳדָשִׁים. הַפֶּסַח שֶׁבָּא בְּטוּמְאָה נֶאֱכָל בְּטוּמְאָה, שֶׁלֹּא בָּא מִתְּחִילָּתוֹ אֶלָּא לַאֲכִילָה.
 
 
-**MISHNA:** **Five items,** i.e., offerings, may **be brought in** a state of ritual **impurity,** but **they** may **not be eaten in** a state of ritual **impurity.** They are all communal offerings: **The *omer*,** which is brought in Nisan; **the two loaves** brought on *Shavuot*; **the shewbread,** which were arranged each week; **the communal peace-offerings,** which were brought on *Shavuot*; **and the goats** sacrificed on **the New Moons,** which were sin-offerings eaten by the priests. However, **the Paschal lamb that is sacrificed in impurity is eaten** even **in impurity, as it is brought to begin with only for eating,** which is the essence of the mitzva. With regard to other offerings, the essence of their mitzva is fulfilled when they are sacrificed on the altar, and the eating is non-essential.
+**MISHNA: Five items,** i.e., offerings, may **be brought in** a state of ritual **impurity,** but **they** may **not be eaten in** a state of ritual **impurity.** They are all communal offerings: **The *omer*,** which is brought in Nisan; **the two loaves** brought on *Shavuot*; **the shewbread,** which were arranged each week; **the communal peace-offerings,** which were brought on *Shavuot*; **and the goats** sacrificed on **the New Moons,** which were sin-offerings eaten by the priests. However, **the Paschal lamb that is sacrificed in impurity is eaten** even **in impurity, as it is brought to begin with only for eating,** which is the essence of the mitzva. With regard to other offerings, the essence of their mitzva is fulfilled when they are sacrificed on the altar, and the eating is non-essential.
 
 
 ###### Pesachim 76b:12
@@ -25624,7 +25612,7 @@ The Gemara responds: **This** case is **with regard to ritual impurity,** and **
 **גְּמָ׳** אָמַר רַב גִּידֵּל אָמַר רַב: אִם זָרַק — הוּרְצָה. וְהָא בָּעֵינַן אֲכִילָה! אֲכִילָה לָא מְעַכְּבָא.
 
 
-**GEMARA:** **Rav Giddel said** that **Rav said: If one sprinkled** the blood despite the fact that the meat was ritually impure, **it was** nonetheless **accepted;** one is not obligated to observe the second *Pesaḥ*. The Gemara asks: **Don’t we require** that the Paschal lamb be **eaten,** which could not occur in this case? The Gemara answers: Failure to engage in **eating** the offering **does not preclude** it from being accepted.
+**GEMARA: Rav Giddel said** that **Rav said: If one sprinkled** the blood despite the fact that the meat was ritually impure, **it was** nonetheless **accepted;** one is not obligated to observe the second *Pesaḥ*. The Gemara asks: **Don’t we require** that the Paschal lamb be **eaten,** which could not occur in this case? The Gemara answers: Failure to engage in **eating** the offering **does not preclude** it from being accepted.
 
 
 ###### Pesachim 78b:6
@@ -25968,7 +25956,7 @@ The Gemara notes: **And** it is **necessary to write fat** in that verse **and**
 **גְּמָ׳** תָּנוּ רַבָּנַן: הֲרֵי שֶׁהָיוּ יִשְׂרָאֵל טְמֵאִין וְכֹהֲנִים וּכְלֵי שָׁרֵת טְהוֹרִין, אוֹ שֶׁהָיוּ יִשְׂרָאֵל טְהוֹרִין וְכֹהֲנִים וּכְלֵי שָׁרֵת טְמֵאִין, וַאֲפִילּוּ יִשְׂרָאֵל וְכֹהֲנִים טְהוֹרִין וּכְלֵי שָׁרֵת טְמֵאִין — יַעֲשׂוּ בְּטוּמְאָה, שֶׁאֵין קׇרְבַּן צִיבּוּר חָלוּק.
 
 
-**GEMARA:** **The Sages taught:** If most or all of **the Jewish people were impure and the priests and sacred vessels** used in the Temple service were **pure; or,** conversely, if **the Jewish people were pure and the priests and sacred vessels** were **impure; and even** in a situation in which **the Jewish people and the priests were pure and the sacred vessels** were **impure, they** may **perform** any part of the ritual of the Paschal lamb **in ritual impurity.** The reason for this is that **a communal offering,** which is sacrificed even in a state of ritual impurity, **is not divided.** Therefore, since some of the service must be performed in a state of ritual impurity, it may all be performed in a state of ritual impurity.
+**GEMARA: The Sages taught:** If most or all of **the Jewish people were impure and the priests and sacred vessels** used in the Temple service were **pure; or,** conversely, if **the Jewish people were pure and the priests and sacred vessels** were **impure; and even** in a situation in which **the Jewish people and the priests were pure and the sacred vessels** were **impure, they** may **perform** any part of the ritual of the Paschal lamb **in ritual impurity.** The reason for this is that **a communal offering,** which is sacrificed even in a state of ritual impurity, **is not divided.** Therefore, since some of the service must be performed in a state of ritual impurity, it may all be performed in a state of ritual impurity.
 
 
 ###### Pesachim 79a:15
@@ -27295,7 +27283,7 @@ The Gemara asks: **What is** the practical difference **between these** two opin
 **מַתְנִי׳** הַפֶּסַח שֶׁיָּצָא אוֹ שֶׁנִּטְמָא — יִשָּׂרֵף מִיָּד. נִטְמְאוּ הַבְּעָלִים אוֹ שֶׁמֵּתוּ — תְּעוּבַּר צוּרָתוֹ, וְיִשָּׂרֵף בְּשִׁשָּׁה עָשָׂר. רַבִּי יוֹחָנָן בֶּן בְּרוֹקָה אוֹמֵר: אַף זֶה יִשָּׂרֵף מִיָּד לְפִי שֶׁאֵין לוֹ אוֹכְלִין.
 
 
-**MISHNA:** **A Paschal lamb that was taken out** of its permissible area **or that became ritually impure should be burned immediately** on the eve of Passover. If **the owners became ritually impure or died, its form must** be allowed to **decay** by leaving it for a period of time instead of burning it immediately, **and it should be burned on the sixteenth** of Nisan, immediately after the first day of the Festival. **Rabbi Yoḥanan ben Beroka says: This, too, should be burned immediately, because it has no one to eat it,** which is also so severe a disqualification that decay of form is not required.
+**MISHNA: A Paschal lamb that was taken out** of its permissible area **or that became ritually impure should be burned immediately** on the eve of Passover. If **the owners became ritually impure or died, its form must** be allowed to **decay** by leaving it for a period of time instead of burning it immediately, **and it should be burned on the sixteenth** of Nisan, immediately after the first day of the Festival. **Rabbi Yoḥanan ben Beroka says: This, too, should be burned immediately, because it has no one to eat it,** which is also so severe a disqualification that decay of form is not required.
 
 
 ###### Pesachim 82a:12
@@ -27587,7 +27575,7 @@ The Gemara explains: **And Rabbi Yoḥanan** did not include Rabbi Yosei HaGelil
 **מַתְנִי׳** הָעֲצָמוֹת וְהַגִּידִין וְהַנּוֹתָר — יִשָּׂרְפוּ בְּשִׁשָּׁה עָשָׂר. חָל שִׁשָּׁה עָשָׂר לִהְיוֹת בְּשַׁבָּת — יִשָּׂרְפוּ בְּשִׁבְעָה עָשָׂר. לְפִי שֶׁאֵינָן דּוֹחִין לֹא אֶת הַשַּׁבָּת וְלֹא אֶת יוֹם טוֹב.
 
 
-**MISHNA:** **The bones** of the Paschal lamb that contain edible marrow but cannot be eaten because it is prohibited to break the bones of the Paschal lamb; **and the sinews; and the leftover** meat **should** all **be burned on the sixteenth** of Nisan, immediately after the first day of the Festival. If **the sixteenth occurs on Shabbat, they should be burned on the seventeenth, because** the mitzva to burn **them does not override Shabbat or the Festival.** Therefore, they are burned on the first weekday.
+**MISHNA: The bones** of the Paschal lamb that contain edible marrow but cannot be eaten because it is prohibited to break the bones of the Paschal lamb; **and the sinews; and the leftover** meat **should** all **be burned on the sixteenth** of Nisan, immediately after the first day of the Festival. If **the sixteenth occurs on Shabbat, they should be burned on the seventeenth, because** the mitzva to burn **them does not override Shabbat or the Festival.** Therefore, they are burned on the first weekday.
 
 
 ###### Pesachim 83a:5
@@ -27598,7 +27586,7 @@ The Gemara explains: **And Rabbi Yoḥanan** did not include Rabbi Yosei HaGelil
 **גְּמָ׳** אָמַר רַב מָרִי בַּר אֲבוּהּ אָמַר רַבִּי יִצְחָק: עַצְמוֹת קָדָשִׁים שֶׁשִּׁימְּשׁוּ נוֹתָר — מְטַמְּאִין אֶת הַיָּדַיִם, הוֹאִיל וְנַעֲשָׂה בָּסִיס לְדָבָר הָאָסוּר. נֵימָא מְסַיַּיע לֵיהּ: הָעֲצָמוֹת וְהַגִּידִים וְהַנּוֹתָר — יִשָּׂרְפוּ לְשִׁשָּׁה עָשָׂר.
 
 
-**GEMARA:** **Rav Mari bar Avuh said** that **Rabbi Yitzḥak said: Bones of offerings that served** as a base for **leftover,** meaning that they have leftover meat on them or inside them after the time of eating, **render hands impure,** just as the leftover sacrificial parts themselves render hands impure. **Since** the bones **have become a base for an** intrinsically **prohibited object,** they are treated in the same manner as the prohibited object itself. The Gemara suggests: **Let us say** that the following expression in the mishna **supports him: The bones, and the sinews, and the leftover should be burned on the sixteenth** of Nisan.
+**GEMARA: Rav Mari bar Avuh said** that **Rabbi Yitzḥak said: Bones of offerings that served** as a base for **leftover,** meaning that they have leftover meat on them or inside them after the time of eating, **render hands impure,** just as the leftover sacrificial parts themselves render hands impure. **Since** the bones **have become a base for an** intrinsically **prohibited object,** they are treated in the same manner as the prohibited object itself. The Gemara suggests: **Let us say** that the following expression in the mishna **supports him: The bones, and the sinews, and the leftover should be burned on the sixteenth** of Nisan.
 
 
 ###### Pesachim 83a:6
@@ -27890,7 +27878,7 @@ It was taught in the mishna that if **the sixteenth** of Nisan **occurs** on Sha
 **מַתְנִי׳** כׇּל הַנֶּאֱכָל בְּשׁוֹר הַגָּדוֹל — יֵאָכֵל בִּגְדִי הָרַךְ, וְרָאשֵׁי כְנָפַיִם וְהַסְּחוּסִים.
 
 
-**MISHNA:** **Anything that is** fit to be **eaten in an adult ox,** whose bones have fully hardened, may **be eaten in a young kid.** One may register for a Paschal offering in order to eat any of these parts, and eating any such part is considered a fulfillment of the mitzva to eat the Paschal lamb. However, any part of the animal that is inedible in an adult ox is not considered meat, even if it is soft enough to be eaten in a young kid. One may not register for a Paschal offering in order to eat one of these parts, and eating it is not a fulfillment of the mitzva to eat the Paschal lamb. **And** the soft **ends of the ribs and the cartilage** are soft enough to be considered edible and may therefore be eaten from the Paschal lamb.
+**MISHNA: Anything that is** fit to be **eaten in an adult ox,** whose bones have fully hardened, may **be eaten in a young kid.** One may register for a Paschal offering in order to eat any of these parts, and eating any such part is considered a fulfillment of the mitzva to eat the Paschal lamb. However, any part of the animal that is inedible in an adult ox is not considered meat, even if it is soft enough to be eaten in a young kid. One may not register for a Paschal offering in order to eat one of these parts, and eating it is not a fulfillment of the mitzva to eat the Paschal lamb. **And** the soft **ends of the ribs and the cartilage** are soft enough to be considered edible and may therefore be eaten from the Paschal lamb.
 
 
 ###### Pesachim 84a:4
@@ -27901,7 +27889,7 @@ It was taught in the mishna that if **the sixteenth** of Nisan **occurs** on Sha
 **גְּמָ׳** רַבָּה רָמֵי, תְּנַן: כׇּל הַנֶּאֱכָל בְּשׁוֹר הַגָּדוֹל — יֵאָכֵל בִּגְדִי הָרַךְ, וְשֶׁאֵינוֹ נֶאֱכָל — לֹא. אֵימָא סֵיפָא: רָאשֵׁי כְנָפַיִם וְהַסְּחוּסִים. וְהָא הָנֵי לָא מִתְאַכְלִי בְּשׁוֹר הַגָּדוֹל!
 
 
-**GEMARA:** **Rabba raised a contradiction: We learned** in the mishna that **anything that is** fit to be **eaten in an adult ox may be eaten in a young kid,** which indicates clearly that anything **that is not eaten** in an adult ox is **not** eaten even when it comes from a young kid. **Say the latter clause** of the mishna: **The ends of the ribs and the cartilage** of the young kid may be eaten. **But these are not eaten in an adult ox,** because they have already become as hard as bone and are no longer edible.
+**GEMARA: Rabba raised a contradiction: We learned** in the mishna that **anything that is** fit to be **eaten in an adult ox may be eaten in a young kid,** which indicates clearly that anything **that is not eaten** in an adult ox is **not** eaten even when it comes from a young kid. **Say the latter clause** of the mishna: **The ends of the ribs and the cartilage** of the young kid may be eaten. **But these are not eaten in an adult ox,** because they have already become as hard as bone and are no longer edible.
 
 
 ###### Pesachim 84a:5
@@ -27989,7 +27977,7 @@ When Rabbi Avin came before Rabbi Abbahu and asked him this question, Rabbi Abba
 **מַתְנִי׳** הַשּׁוֹבֵר אֶת הָעֶצֶם בַּפֶּסַח הַטָּהוֹר — הֲרֵי זֶה לוֹקֶה אַרְבָּעִים. אֲבָל הַמּוֹתִיר בַּטָּהוֹר וְהַשּׁוֹבֵר בְּטָמֵא — אֵינוֹ לוֹקֶה אֶת הָאַרְבָּעִים.
 
 
-**MISHNA:** **One who breaks the bone of a Paschal lamb that is ritually pure receives forty lashes** for having violated a prohibition stated in the Torah. **But one who leaves over** part **of a ritually pure** Paschal lamb **and one who breaks** the bone **of a ritually impure** Paschal lamb **do not receive forty lashes.**
+**MISHNA: One who breaks the bone of a Paschal lamb that is ritually pure receives forty lashes** for having violated a prohibition stated in the Torah. **But one who leaves over** part **of a ritually pure** Paschal lamb **and one who breaks** the bone **of a ritually impure** Paschal lamb **do not receive forty lashes.**
 
 
 ###### Pesachim 84a:13
@@ -28559,7 +28547,7 @@ How does one determine the outer boundaries of a particular location? Anything t
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: וְכֵן לִתְפִלָּה. וּפְלִיגָא דְּרַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי. דְּאָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: אֲפִילּוּ מְחִיצָה שֶׁל בַּרְזֶל אֵינָהּ מַפְסֶקֶת בֵּין יִשְׂרָאֵל לַאֲבִיהֶם שֶׁבַּשָּׁמַיִם.
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said: And** the *halakha* is **similar with regard to prayer,** in that one who is standing outside the doorway cannot be included together with those praying inside. The Gemara notes that Rav **disagrees with Rabbi Yehoshua ben Levi, as Rabbi Yehoshua ben Levi said: Even a barrier of iron does not separate between the Jewish people and their Father in Heaven.** Barriers are irrelevant with regard to prayer.
+**GEMARA: Rav Yehuda said** that **Rav said: And** the *halakha* is **similar with regard to prayer,** in that one who is standing outside the doorway cannot be included together with those praying inside. The Gemara notes that Rav **disagrees with Rabbi Yehoshua ben Levi, as Rabbi Yehoshua ben Levi said: Even a barrier of iron does not separate between the Jewish people and their Father in Heaven.** Barriers are irrelevant with regard to prayer.
 
 
 ###### Pesachim 85b:8
@@ -28771,7 +28759,7 @@ The Gemara answers: **You find it in** the case of **the low wall** on the Templ
 **מַתְנִי׳** שְׁתֵּי חֲבוּרוֹת שֶׁהָיוּ אוֹכְלִין בְּבַיִת אֶחָד, אֵלּוּ הוֹפְכִין אֶת פְּנֵיהֶם הֵילָךְ וְאוֹכְלִין, וְאֵלּוּ הוֹפְכִין אֶת פְּנֵיהֶם הֵילָךְ וְאוֹכְלִין, וְהַמֵּיחַם בָּאֶמְצַע. כְּשֶׁהַשַּׁמָּשׁ עוֹמֵד לִמְזוֹג, קוֹפֵץ אֶת פִּיו וּמַחֲזִיר אֶת פָּנָיו, עַד שֶׁמַּגִּיעַ אֵצֶל חֲבוּרָתוֹ וְאוֹכֵל. וְהַכַּלָּה הוֹפֶכֶת אֶת פָּנֶיהָ וְאוֹכֶלֶת.
 
 
-**MISHNA:** **Two groups that were eating** one Paschal lamb **in one house** need not be concerned that they will appear to be one group. Rather, **these turn their faces this way and eat, and these turn their faces that way and eat. And** it is permissible for them to have **the boiler** from which they pour hot water **in the middle,** so that the waiter can easily serve both groups. **When the attendant** who is serving both groups **gets up to pour** for the group of which he is not a member, **he must close his mouth and turn his face** so that he does not accidentally eat with the other group, **until he reaches his group** again **and eats** with it. **And the bride,** who is embarrassed to eat in the presence of men she does not know, **turns her face** away from her group **and eats,** although this may make it seem as though she is part of a different group.
+**MISHNA: Two groups that were eating** one Paschal lamb **in one house** need not be concerned that they will appear to be one group. Rather, **these turn their faces this way and eat, and these turn their faces that way and eat. And** it is permissible for them to have **the boiler** from which they pour hot water **in the middle,** so that the waiter can easily serve both groups. **When the attendant** who is serving both groups **gets up to pour** for the group of which he is not a member, **he must close his mouth and turn his face** so that he does not accidentally eat with the other group, **until he reaches his group** again **and eats** with it. **And the bride,** who is embarrassed to eat in the presence of men she does not know, **turns her face** away from her group **and eats,** although this may make it seem as though she is part of a different group.
 
 
 ###### Pesachim 86a:15
@@ -28947,9 +28935,7 @@ The Gemara relates another incident that is somewhat similar to the one just quo
 [https://torahapp.org/share/book/Pesachim/r/86b:13](https://torahapp.org/share/book/Pesachim/r/86b:13)
 
 
-**הַדְרָן עֲלָךְ כֵּיצַד צוֹלִין
-
-**
+**הַדְרָן עֲלָךְ כֵּיצַד צוֹלִין**
 
 
 
@@ -28963,7 +28949,7 @@ The Gemara relates another incident that is somewhat similar to the one just quo
 מַתְנִי׳ **הָאִשָּׁה** בִּזְמַן שֶׁהִיא בְּבֵית בַּעְלָהּ, שָׁחַט עָלֶיהָ בַּעְלָהּ וְשָׁחַט עָלֶיהָ אָבִיהָ — תֹּאכַל מִשֶּׁל בַּעְלָהּ. הָלְכָה רֶגֶל רִאשׁוֹן לַעֲשׂוֹת בְּבֵית אָבִיהָ, שָׁחַט עָלֶיהָ אָבִיהָ וְשָׁחַט עָלֶיהָ בַּעְלָהּ — תֹּאכַל בִּמְקוֹם שֶׁהִיא רוֹצָה.
 
 
-**MISHNA:** **A woman, when she is** living **in her husband’s house,** if **her husband slaughtered** the Paschal lamb **on her behalf and her father** also **slaughtered** the Paschal lamb **on her behalf, she** should **eat from her husband’s** lamb because it is assumed that the wife intended to be included in her husband’s group. However, if, as was often customary, **she went on the first Festival** following her marriage **to observe** the Festival **in her father’s house,** then, if both **her husband slaughtered** the Paschal lamb **on her behalf and her father** also **slaughtered** the Paschal lamb **on her behalf, she** may **eat in** whichever **place she wishes,** since it is not obvious with whose group she intended to be included.
+**MISHNA: A woman, when she is** living **in her husband’s house,** if **her husband slaughtered** the Paschal lamb **on her behalf and her father** also **slaughtered** the Paschal lamb **on her behalf, she** should **eat from her husband’s** lamb because it is assumed that the wife intended to be included in her husband’s group. However, if, as was often customary, **she went on the first Festival** following her marriage **to observe** the Festival **in her father’s house,** then, if both **her husband slaughtered** the Paschal lamb **on her behalf and her father** also **slaughtered** the Paschal lamb **on her behalf, she** may **eat in** whichever **place she wishes,** since it is not obvious with whose group she intended to be included.
 
 
 ###### Pesachim 87a:2
@@ -30064,7 +30050,7 @@ According to the explanation of Rabbi Yoḥanan, the language of the mishna **is
 **גְּמָ׳** מַאי קָא מַשְׁמַע לַן? הָא קָא מַשְׁמַע לַן דְּאַף עַל גַּב דְּאִימְּנִי עָלָיו חֲבוּרָה זוֹ, חוֹזֶרֶת וְנִמְנִין עָלָיו חֲבוּרָה אַחֶרֶת.
 
 
-**GEMARA:** **What** is the first clause of the mishna **teaching us?** It is obvious that additional people can be registered. **This comes to teach us that although this group was registered for it,** the entire group **can withdraw and a different group can register for it,** despite the fact that no one from the original group remains.
+**GEMARA: What** is the first clause of the mishna **teaching us?** It is obvious that additional people can be registered. **This comes to teach us that although this group was registered for it,** the entire group **can withdraw and a different group can register for it,** despite the fact that no one from the original group remains.
 
 
 ###### Pesachim 89a:22
@@ -30122,7 +30108,7 @@ We learned in the mishna: People can **be registered and withdraw themselves fro
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: בְּנֵי חֲבוּרָה שֶׁהָיוּ יָדָיו שֶׁל אֶחָד מֵהֶן יָפוֹת, מַהוּ שֶׁיֹּאמְרוּ לוֹ: טוֹל חֶלְקְךָ וָצֵא. מִי אָמְרִינַן, מָצֵי אֲמַר לְהוּ: הָא קַבֵּילְתּוּן. אוֹ דִילְמָא, מָצוּ לְמֵימַר לֵיהּ: כִּי קַבֵּלְינַן — לְתַיקּוֹנֵי זְבִיחָה, אַדַּעְתָּא דְּאָכְלַתְּ טְפֵי מִינַּן — לָא קַבֵּלְינָךְ.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: If there is among the **members of a group one of them who has fine hands,** a euphemism for one who always hastens to take a large quantity of food, **what is** the *halakha* concerning whether **they can say to him: Take your** allotted **portion** to eat **and leave;** and don’t take any more from the other’s members portions? **Do we say** that **he can say to them: You accepted me** in the group without preconditions, and you therefore have no right to limit how much I can take now? **Or perhaps they can say to him: When we accepted you, it was** only **for the preparation of the offering,** to ensure that enough people would be registered to guarantee that the entire offering would be eaten with none left over. However, **we did not accept you** with **the understanding that you would eat** considerably **more than us.**
+**GEMARA: A dilemma was raised before** the Sages: If there is among the **members of a group one of them who has fine hands,** a euphemism for one who always hastens to take a large quantity of food, **what is** the *halakha* concerning whether **they can say to him: Take your** allotted **portion** to eat **and leave;** and don’t take any more from the other’s members portions? **Do we say** that **he can say to them: You accepted me** in the group without preconditions, and you therefore have no right to limit how much I can take now? **Or perhaps they can say to him: When we accepted you, it was** only **for the preparation of the offering,** to ensure that enough people would be registered to guarantee that the entire offering would be eaten with none left over. However, **we did not accept you** with **the understanding that you would eat** considerably **more than us.**
 
 
 ###### Pesachim 89b:3
@@ -30488,7 +30474,7 @@ The Gemara asks: How could Abaye have ever claimed that Rabbi Yehuda HaNasi hold
 **מַתְנִי׳** זָב שֶׁרָאָה שְׁתֵּי רְאִיּוֹת — שׁוֹחֲטִין עָלָיו בַּשְּׁבִיעִי. רָאָה שָׁלֹשׁ — שׁוֹחֲטִין עָלָיו בַּשְּׁמִינִי שֶׁלּוֹ.
 
 
-**MISHNA:** **A *zav*,** a man who experiences a gonorrheal discharge, **who saw two sightings** of discharge is ritually impure. To become ritually pure and able to partake of offerings, he must wait seven clean days during which he does not see any discharge. Then he immerses in a ritual bath. He will then be considered ritually pure upon nightfall. **One slaughters** the Paschal lamb **on his behalf** if Passover eve is **on his seventh** day, despite the fact he is still not ritually pure at the time of slaughter, since by the night of Passover he will be ritually pure and able to eat it. If **he saw three** sightings, in which case, in addition to the seven clean days he must bring an offering on the eighth day to be allowed to partake of offerings, **one slaughters** the Paschal lamb **on his behalf** if Passover eve is **on his eighth** day. It is presumed that by the evening his offering will **have** been brought and his purification complete.
+**MISHNA: A *zav*,** a man who experiences a gonorrheal discharge, **who saw two sightings** of discharge is ritually impure. To become ritually pure and able to partake of offerings, he must wait seven clean days during which he does not see any discharge. Then he immerses in a ritual bath. He will then be considered ritually pure upon nightfall. **One slaughters** the Paschal lamb **on his behalf** if Passover eve is **on his seventh** day, despite the fact he is still not ritually pure at the time of slaughter, since by the night of Passover he will be ritually pure and able to eat it. If **he saw three** sightings, in which case, in addition to the seven clean days he must bring an offering on the eighth day to be allowed to partake of offerings, **one slaughters** the Paschal lamb **on his behalf** if Passover eve is **on his eighth** day. It is presumed that by the evening his offering will **have** been brought and his purification complete.
 
 
 ###### Pesachim 90a:20
@@ -30521,7 +30507,7 @@ The Gemara asks: How could Abaye have ever claimed that Rabbi Yehuda HaNasi hold
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר רַב: שׁוֹחֲטִין וְזוֹרְקִין עַל טְבוּל יוֹם וּמְחוּסַּר כִּפּוּרִים,
 
 
-**GEMARA:** **Rav Yehuda said** that **Rav said: One slaughters** the Paschal lamb **and sprinkles** its blood **on behalf of one who has immersed himself during the day** due to a type of ritual impurity from which he will become fully ritually pure upon nightfall. If he immerses on the fourteenth of Nisan, a Paschal lamb may be offered on his behalf. **And** a Paschal lamb may be offered on behalf of one who is ritually impure with a type of ritual impurity that requires that he also bring an atonement offering to fully complete his purification process, even if he still **lacks** the **atonement** offering, i.e., it has not yet been offered. Since he will be ritually pure and able to partake of the Paschal lamb by the evening, the Paschal lamb may be slaughtered on his behalf during the day, although at the time of slaughter he has not yet completed his purification process.
+**GEMARA: Rav Yehuda said** that **Rav said: One slaughters** the Paschal lamb **and sprinkles** its blood **on behalf of one who has immersed himself during the day** due to a type of ritual impurity from which he will become fully ritually pure upon nightfall. If he immerses on the fourteenth of Nisan, a Paschal lamb may be offered on his behalf. **And** a Paschal lamb may be offered on behalf of one who is ritually impure with a type of ritual impurity that requires that he also bring an atonement offering to fully complete his purification process, even if he still **lacks** the **atonement** offering, i.e., it has not yet been offered. Since he will be ritually pure and able to partake of the Paschal lamb by the evening, the Paschal lamb may be slaughtered on his behalf during the day, although at the time of slaughter he has not yet completed his purification process.
 
 
 
@@ -30821,7 +30807,7 @@ The Gemara explains that **it was necessary for** the *baraita* to teach the cas
 **מַתְנִי׳** הָאוֹנֵן,
 
 
-**MISHNA:** **An acute mourner,** i.e., a mourner on the day of the death of an immediate relative;
+**MISHNA: An acute mourner,** i.e., a mourner on the day of the death of an immediate relative;
 
 
 
@@ -30912,7 +30898,7 @@ We learned in the mishna: **Therefore,** even **if** a disqualification **occurr
 **מַתְנִי׳** אֵין שׁוֹחֲטִין אֶת הַפֶּסַח עַל הַיָּחִיד — דִּבְרֵי רַבִּי יְהוּדָה, וְרַבִּי יוֹסֵי מַתִּיר. וַאֲפִילּוּ חֲבוּרָה שֶׁל מֵאָה שֶׁאֵינָן יְכוֹלִין לֶאֱכוֹל כְּזַיִת — אֵין שׁוֹחֲטִין עֲלֵיהֶן.
 
 
-**MISHNA:** **We do not slaughter the Paschal lamb on behalf of an individual,** only for a group of people; **this is the statement of Rabbi Yehuda. And Rabbi Yosei permits** it. **And even** if there is **a group of one hundred who** together **are unable to eat an olive-bulk** of it, **we do not slaughter on their behalf.**
+**MISHNA: We do not slaughter the Paschal lamb on behalf of an individual,** only for a group of people; **this is the statement of Rabbi Yehuda. And Rabbi Yosei permits** it. **And even** if there is **a group of one hundred who** together **are unable to eat an olive-bulk** of it, **we do not slaughter on their behalf.**
 
 
 ###### Pesachim 91a:9
@@ -30934,7 +30920,7 @@ We learned in the mishna: **Therefore,** even **if** a disqualification **occurr
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִן שֶׁאֵין שׁוֹחֲטִין אֶת הַפֶּסַח עַל הַיָּחִיד, תַּלְמוּד לוֹמַר: ״לֹא תוּכַל לִזְבֹּחַ אֶת הַפָּסַח בְּאַחַד״, דִּבְרֵי רַבִּי יְהוּדָה. וְרַבִּי יוֹסֵי אוֹמֵר: יָחִיד וְיָכוֹל לְאׇכְלוֹ — שׁוֹחֲטִין עָלָיו, עֲשָׂרָה וְאֵין יְכוֹלִין לְאׇכְלוֹ — אֵין שׁוֹחֲטִין עֲלֵיהֶן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **From where** is it derived **that we do not slaughter a Paschal lamb on behalf on an individual? The verse states: “You may not sacrifice the Paschal lamb in any one** of your gates, which the Lord your God has given you” (Deuteronomy 16:5). The phrase “in any one” is expounded to mean: For any one person, which indicates that the Paschal lamb is not slaughtered on behalf of an individual; this is **the statement of Rabbi Yehuda. And Rabbi Yosei says:** If there is **an individual and he is able to eat** an olive-bulk of the Paschal lamb, **one slaughters it on his behalf;** whereas if there are **ten** people **and they are unable to eat** together an olive-bulk of the Paschal lamb, **we do not slaughter it on their behalf.**
+**GEMARA: The Sages taught** in a *baraita*: **From where** is it derived **that we do not slaughter a Paschal lamb on behalf on an individual? The verse states: “You may not sacrifice the Paschal lamb in any one** of your gates, which the Lord your God has given you” (Deuteronomy 16:5). The phrase “in any one” is expounded to mean: For any one person, which indicates that the Paschal lamb is not slaughtered on behalf of an individual; this is **the statement of Rabbi Yehuda. And Rabbi Yosei says:** If there is **an individual and he is able to eat** an olive-bulk of the Paschal lamb, **one slaughters it on his behalf;** whereas if there are **ten** people **and they are unable to eat** together an olive-bulk of the Paschal lamb, **we do not slaughter it on their behalf.**
 
 
 ###### Pesachim 91a:11
@@ -31190,7 +31176,7 @@ This is difficult: **Does Rabbi Shimon not** accept **that which Rabbi Elazar sa
 **מַתְנִי׳** אוֹנֵן — טוֹבֵל וְאוֹכֵל אֶת פִּסְחוֹ לָעֶרֶב, אֲבָל לֹא בַּקֳּדָשִׁים. הַשּׁוֹמֵעַ עַל מֵתוֹ,
 
 
-**MISHNA:** **An acute mourner,** i.e., a mourner on the day of the death of an immediate relative, is prohibited from eating sacrificial food. By Torah law, the prohibition applies only to the day of death itself, but it is permitted to partake of sacrificial food on the following night. By rabbinic decree, the period of acute mourning is extended to include the night as well. Despite this, an acute mourner **immerses and eats his Paschal lamb in the evening. But** he may still **not** eat other **sacrificial food.** However, **one who hears about** the death of **his dead,** i.e., he discovers that one of his immediate relatives died more than thirty days after the death, his status of acute mourning applies on a rabbinic level.
+**MISHNA: An acute mourner,** i.e., a mourner on the day of the death of an immediate relative, is prohibited from eating sacrificial food. By Torah law, the prohibition applies only to the day of death itself, but it is permitted to partake of sacrificial food on the following night. By rabbinic decree, the period of acute mourning is extended to include the night as well. Despite this, an acute mourner **immerses and eats his Paschal lamb in the evening. But** he may still **not** eat other **sacrificial food.** However, **one who hears about** the death of **his dead,** i.e., he discovers that one of his immediate relatives died more than thirty days after the death, his status of acute mourning applies on a rabbinic level.
 
 
 
@@ -31226,7 +31212,7 @@ With regard to **a convert who converted on Passover eve, Beit Shammai say: He i
 **גְּמָ׳** מַאי טַעְמָא? קָא סָבַר אֲנִינוּת דְּלַיְלָה דְּרַבָּנַן, וְגַבֵּי פֶּסַח לֹא הֶעֱמִידוּ דִּבְרֵיהֶם בִּמְקוֹם כָּרֵת, גַּבֵּי קָדָשִׁים הַעֲמִידוּ דִּבְרֵיהֶם בִּמְקוֹם עֲשֵׂה.
 
 
-**GEMARA:** **What is the reason** that an acute mourner may eat the Paschal lamb in the evening? The *tanna* of the mishna **holds** that the observance of **acute mourning at night** after the day of one’s relative’s death **is a rabbinic** prohibition. **And with regard to the Paschal lamb,** the Sages waived their prohibition because **they did not uphold their statement** prohibiting consumption of sacrificial food **in a situation** in which doing so would violate a prohibition that carries the punishment **of *karet*,** as is the case with one who neglects to offer the Paschal lamb. On the other hand, **with regard to** other **sacrificial food,** they maintained the prohibition, because **they upheld their statement in a situation** in which neglecting to eat the sacrificial food entails only the neglect of **a positive mitzva.**
+**GEMARA: What is the reason** that an acute mourner may eat the Paschal lamb in the evening? The *tanna* of the mishna **holds** that the observance of **acute mourning at night** after the day of one’s relative’s death **is a rabbinic** prohibition. **And with regard to the Paschal lamb,** the Sages waived their prohibition because **they did not uphold their statement** prohibiting consumption of sacrificial food **in a situation** in which doing so would violate a prohibition that carries the punishment **of *karet*,** as is the case with one who neglects to offer the Paschal lamb. On the other hand, **with regard to** other **sacrificial food,** they maintained the prohibition, because **they upheld their statement in a situation** in which neglecting to eat the sacrificial food entails only the neglect of **a positive mitzva.**
 
 
 ###### Pesachim 92a:4
@@ -31413,9 +31399,7 @@ The case of a ***beit haperas*,** in which the Sages did not uphold their decree
 [https://torahapp.org/share/book/Pesachim/r/92b:3](https://torahapp.org/share/book/Pesachim/r/92b:3)
 
 
-**הֲדַרַן עֲלָךְ הָאִשָּׁה
-
-**
+**הֲדַרַן עֲלָךְ הָאִשָּׁה**
 
 
 ###### Pesachim 92b:4
@@ -31426,7 +31410,7 @@ The case of a ***beit haperas*,** in which the Sages did not uphold their decree
 מַתְנִי׳ **מִי שֶׁהָיָה טָמֵא** אוֹ בְּדֶרֶךְ רְחוֹקָה וְלֹא עָשָׂה אֶת הָרִאשׁוֹן — יַעֲשֶׂה אֶת הַשֵּׁנִי. שָׁגַג אוֹ נֶאֱנַס וְלֹא עָשָׂה אֶת הָרִאשׁוֹן — יַעֲשֶׂה אֶת הַשֵּׁנִי. אִם כֵּן, לָמָּה נֶאֱמַר טָמֵא אוֹ שֶׁהָיָה בְּדֶרֶךְ רְחוֹקָה? שֶׁאֵלּוּ פְּטוּרִין מֵהִכָּרֵת, וְאֵלּוּ חַיָּיבִין בְּהִכָּרֵת.
 
 
-**MISHNA:** **One who was** ritually **impure or on a distant journey and did not observe** the **first** *Pesaḥ* by participating in the offering of the Paschal lamb on the fourteenth of Nisan **should observe the second** *Pesaḥ* by participating in the offering on the fourteenth of Iyyar. If one **unwittingly** forgot **or** was **prevented** due to circumstances **beyond his control and did not observe the first** *Pesaḥ*, **he** too **should observe the second** *Pesaḥ*. **If so,** that the second *Pesaḥ* is observed even by someone who forgot or was prevented from observing the first *Pesaḥ*, **why is it stated** in the Torah that the second *Pesaḥ* is observed only by one who was ritually **impure or on a distant journey?** These cases were specified in order to teach **that these** two groups of people **are exempt from *karet*** if they do not observe the second *Pesaḥ*, **but those** who were not ritually impure or on a distant journey **are liable to** receive ***karet*,** as the Gemara will explain.
+**MISHNA: One who was** ritually **impure or on a distant journey and did not observe** the **first** *Pesaḥ* by participating in the offering of the Paschal lamb on the fourteenth of Nisan **should observe the second** *Pesaḥ* by participating in the offering on the fourteenth of Iyyar. If one **unwittingly** forgot **or** was **prevented** due to circumstances **beyond his control and did not observe the first** *Pesaḥ*, **he** too **should observe the second** *Pesaḥ*. **If so,** that the second *Pesaḥ* is observed even by someone who forgot or was prevented from observing the first *Pesaḥ*, **why is it stated** in the Torah that the second *Pesaḥ* is observed only by one who was ritually **impure or on a distant journey?** These cases were specified in order to teach **that these** two groups of people **are exempt from *karet*** if they do not observe the second *Pesaḥ*, **but those** who were not ritually impure or on a distant journey **are liable to** receive ***karet*,** as the Gemara will explain.
 
 
 ###### Pesachim 92b:5
@@ -31437,7 +31421,7 @@ The case of a ***beit haperas*,** in which the Sages did not uphold their decree
 **גְּמָ׳** אִיתְּמַר: הָיָה בְּדֶרֶךְ רְחוֹקָה וּשְׁחָטוֹ וְזָרְקוּ עָלָיו, רַב נַחְמָן אָמַר: הוּרְצָה. רַב שֵׁשֶׁת אָמַר: לֹא הוּרְצָה. רַב נַחְמָן אָמַר: הוּרְצָה, מֵיחָס הוּא דְּחַס רַחֲמָנָא עָלָיו. וְאִי עָבֵיד — תָּבֹא עָלָיו בְּרָכָה. וְרַב שֵׁשֶׁת אָמַר: לֹא הוּרְצָה, מִידְחֵא דַּחְיֵיהּ רַחֲמָנָא כְּטָמֵא.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagreed about the following issue: If **one was on a distant journey and** others **slaughtered** the Paschal lamb **and sprinkled** its blood **on his** behalf, and he arrived in time to eat the Paschal lamb, does he need to observe the second *Pesaḥ* since he was far away at the time that the sacrifice was offered? **Rav Naḥman said:** His offering **was accepted,** and he need not observe the second *Pesaḥ*. **Rav Sheshet said:** His offering **was not accepted,** and he must sacrifice the Paschal lamb on the second *Pesaḥ*. The Gemara explains their opinions. **Rav Naḥman said:** His offering **was accepted** because **the Torah has mercy on** one who was on a distant journey and allows him the option of observing the second *Pesaḥ*; but **if he** nonetheless **did** participate in the sacrifice of the Paschal lamb on the first *Pesaḥ*, may **blessing come upon him. And Rav Sheshet said:** His offering **is not accepted** because **the Torah deferred his** observance to the second *Pesaḥ* just **as** it does for **one who is ritually impure.** Just as one who is ritually impure may not voluntarily participate in the Paschal lamb, neither may one who is on a distant journey.
+**GEMARA: It was stated** that the *amora’im* disagreed about the following issue: If **one was on a distant journey and** others **slaughtered** the Paschal lamb **and sprinkled** its blood **on his** behalf, and he arrived in time to eat the Paschal lamb, does he need to observe the second *Pesaḥ* since he was far away at the time that the sacrifice was offered? **Rav Naḥman said:** His offering **was accepted,** and he need not observe the second *Pesaḥ*. **Rav Sheshet said:** His offering **was not accepted,** and he must sacrifice the Paschal lamb on the second *Pesaḥ*. The Gemara explains their opinions. **Rav Naḥman said:** His offering **was accepted** because **the Torah has mercy on** one who was on a distant journey and allows him the option of observing the second *Pesaḥ*; but **if he** nonetheless **did** participate in the sacrifice of the Paschal lamb on the first *Pesaḥ*, may **blessing come upon him. And Rav Sheshet said:** His offering **is not accepted** because **the Torah deferred his** observance to the second *Pesaḥ* just **as** it does for **one who is ritually impure.** Just as one who is ritually impure may not voluntarily participate in the Paschal lamb, neither may one who is on a distant journey.
 
 
 ###### Pesachim 92b:6
@@ -31762,7 +31746,7 @@ If one **unwittingly** forgot **on the first** *Pesaḥ* **and intentionally** r
 **מַתְנִי׳** אֵיזוֹ הִיא דֶּרֶךְ רְחוֹקָה? מִן הַמּוֹדִיעִים וְלַחוּץ, וּכְמִדָּתָהּ לְכׇל רוּחַ, דִּבְרֵי רַבִּי עֲקִיבָא. רַבִּי אֱלִיעֶזֶר אוֹמֵר: מֵאִיסְקוּפַּת הָעֲזָרָה וְלַחוּץ. אֲמַר לֵיהּ רַבִּי יוֹסֵי: לְפִיכָךְ נָקוּד עַל ה׳, לוֹמַר: לָא מִפְּנֵי שֶׁרָחוֹק וַדַּאי, אֶלָּא מֵאִיסְקוּפַּת הָעֲזָרָה וְלַחוּץ.
 
 
-**MISHNA:** **What is the** definition of **a distant journey** that exempts one from observing the first *Pesaḥ*? Anywhere **from the** city of **Modi’im and beyond, and** from anywhere located an equal **distance** from Jerusalem and beyond **in every direction;** this is **the statement of Rabbi Akiva. Rabbi Eliezer says: From the threshold of the** Temple **courtyard and beyond** is considered a distant journey; therefore, anyone located outside the courtyard at the time that the Paschal lamb is slaughtered is exempt from observing the first *Pesaḥ*. **Rabbi Yosei said to him: Therefore,** the word is **dotted over the** letter ***heh*** in the word “distant [*reḥoka*]” **to say** that the meaning of the word should be qualified: It should be understood that **it is not because he is really distant; rather,** it includes anyone located **from the threshold of the** Temple **courtyard and beyond.**
+**MISHNA: What is the** definition of **a distant journey** that exempts one from observing the first *Pesaḥ*? Anywhere **from the** city of **Modi’im and beyond, and** from anywhere located an equal **distance** from Jerusalem and beyond **in every direction;** this is **the statement of Rabbi Akiva. Rabbi Eliezer says: From the threshold of the** Temple **courtyard and beyond** is considered a distant journey; therefore, anyone located outside the courtyard at the time that the Paschal lamb is slaughtered is exempt from observing the first *Pesaḥ*. **Rabbi Yosei said to him: Therefore,** the word is **dotted over the** letter ***heh*** in the word “distant [*reḥoka*]” **to say** that the meaning of the word should be qualified: It should be understood that **it is not because he is really distant; rather,** it includes anyone located **from the threshold of the** Temple **courtyard and beyond.**
 
 
 ###### Pesachim 93b:11
@@ -31773,7 +31757,7 @@ If one **unwittingly** forgot **on the first** *Pesaḥ* **and intentionally** r
 **גְּמָ׳** אָמַר עוּלָּא: מִן הַמּוֹדִיעִים לִירוּשָׁלַיִם חֲמִשָּׁה עָשָׂר מִילִין הָוְיָא. סָבַר לַהּ כִּי הָא דְּאָמַר רַבָּה בַּר בַּר חָנָה אָמַר רַבִּי יוֹחָנָן: כַּמָּה מַהֲלַךְ אָדָם בַּיּוֹם — עֲשָׂרָה פַּרְסָאוֹת: מֵעֲלוֹת הַשַּׁחַר וְעַד הָנֵץ הַחַמָּה חֲמֵשֶׁת מִילִין, מִשְּׁקִיעַת הַחַמָּה וְעַד צֵאת הַכּוֹכָבִים חֲמֵשֶׁת מִילִין. פָּשׁוּ לֵהּ תְּלָתִין: חֲמֵיסַר מִצַּפְרָא לְפַלְגָא דְיוֹמָא, וַחֲמֵיסַר מִפַּלְגָא דְיוֹמָא לְאוּרְתָּא.
 
 
-**GEMARA:** **Ulla said:** The distance **from the** city of **Modi’im to Jerusalem is fifteen *mil*. He held like this** following opinion **that Rabba bar bar Ḥana said** that **Rabbi Yoḥanan said: How** far **can an** average **person walk on an** average **day?** One can walk **ten parasangs [*parsaot*],** which are forty *mil*. This is divided in the following way: **From dawn until sunrise** one can walk a distance of **five *mil*,** and **from sunset until the emergence of the stars** one can walk another **five *mil*.** There are **thirty** *mil* **remaining** that one can walk in a day: **Fifteen from the morning until midday, and fifteen from midday until evening.**
+**GEMARA: Ulla said:** The distance **from the** city of **Modi’im to Jerusalem is fifteen *mil*. He held like this** following opinion **that Rabba bar bar Ḥana said** that **Rabbi Yoḥanan said: How** far **can an** average **person walk on an** average **day?** One can walk **ten parasangs [*parsaot*],** which are forty *mil*. This is divided in the following way: **From dawn until sunrise** one can walk a distance of **five *mil*,** and **from sunset until the emergence of the stars** one can walk another **five *mil*.** There are **thirty** *mil* **remaining** that one can walk in a day: **Fifteen from the morning until midday, and fifteen from midday until evening.**
 
 
 ###### Pesachim 93b:12
@@ -32145,7 +32129,7 @@ It was taught in the mishna that **Rabbi Yosei said to him: Therefore,** there i
 **מַתְנִי׳** מָה בֵּין פֶּסַח הָרִאשׁוֹן לַשֵּׁנִי? הָרִאשׁוֹן אָסוּר בְּ״בַל יֵרָאֶה״ וּ״בַל יִמָּצֵא״, וְהַשֵּׁנִי — חָמֵץ וּמַצָּה עִמּוֹ בַּבַּיִת. הָרִאשׁוֹן טָעוּן הַלֵּל בַּאֲכִילָתוֹ, וְהַשֵּׁנִי אֵינוֹ טָעוּן הַלֵּל בַּאֲכִילָתוֹ. זֶה וָזֶה טָעוּן הַלֵּל בַּעֲשִׂיָּיתָן, וְנֶאֱכָלִין צָלִי עַל מַצָּה וּמְרוֹרִים, וְדוֹחִין אֶת הַשַּׁבָּת.
 
 
-**MISHNA:** **What is** the difference **between**the Paschal lamb offered on **the first *Pesaḥ*** and the Paschal lamb offered on **the second***Pesaḥ*? On **the first** *Pesaḥ*, at the time of slaughtering the Paschal lamb, **it is prohibited** to own leavened bread due to the prohibitions: **It shall not be seen, and: It shall not be found. And** on **the second** *Pesaḥ* it is permissible for one to have both **leavened bread and *matza* with him in the house.** Another difference is that the Paschal lamb offered on **the first** *Pesaḥ* **requires** the recitation of ***hallel* as it is eaten and the second does not require** the recitation of ***hallel* as it is eaten.** However, they are the same in that the Paschal lambs sacrificed on **both** the first and second *Pesaḥ* **require** the recitation of ***hallel* as they are prepared,** i.e., as they are slaughtered, **and they are** both **eaten roasted with *matza* and bitter herbs, and they override Shabbat** in that they may be slaughtered and their blood sprinkled even on Shabbat.
+**MISHNA: What is** the difference **between** the Paschal lamb offered on **the first *Pesaḥ*** and the Paschal lamb offered on **the second** *Pesaḥ*? On **the first** *Pesaḥ*, at the time of slaughtering the Paschal lamb, **it is prohibited** to own leavened bread due to the prohibitions: **It shall not be seen, and: It shall not be found. And** on **the second** *Pesaḥ* it is permissible for one to have both **leavened bread and *matza* with him in the house.** Another difference is that the Paschal lamb offered on **the first** *Pesaḥ* **requires** the recitation of ***hallel* as it is eaten and the second does not require** the recitation of ***hallel* as it is eaten.** However, they are the same in that the Paschal lambs sacrificed on **both** the first and second *Pesaḥ* **require** the recitation of ***hallel* as they are prepared,** i.e., as they are slaughtered, **and they are** both **eaten roasted with *matza* and bitter herbs, and they override Shabbat** in that they may be slaughtered and their blood sprinkled even on Shabbat.
 
 
 ###### Pesachim 95a:2
@@ -32156,7 +32140,7 @@ It was taught in the mishna that **Rabbi Yosei said to him: Therefore,** there i
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״כְּכׇל חוּקַּת הַפֶּסַח יַעֲשׂוּ אוֹתוֹ״ — בְּמִצְוָה שֶׁבְּגוּפוֹ הַכָּתוּב מְדַבֵּר.
 
 
-**GEMARA:** **The Sages taught** a halakhic midrash pertaining to the Paschal lamb offered on the second *Pesaḥ*. The verse states with regard to the second *Pesaḥ*: “They shall leave none of it to the morning, nor break a bone in it; **according to all the entire statute of the Paschal lamb they shall offer it”** (Numbers 9:12). The fact that the verse says “it” indicates that **the verse is speaking of a mitzva applicable to** the **body** of the Paschal lamb, meaning that *halakhot* pertaining to the actual Paschal lamb on the first *Pesaḥ* apply equally to the Paschal lamb on the second *Pesaḥ*.
+**GEMARA: The Sages taught** a halakhic midrash pertaining to the Paschal lamb offered on the second *Pesaḥ*. The verse states with regard to the second *Pesaḥ*: “They shall leave none of it to the morning, nor break a bone in it; **according to all the entire statute of the Paschal lamb they shall offer it”** (Numbers 9:12). The fact that the verse says “it” indicates that **the verse is speaking of a mitzva applicable to** the **body** of the Paschal lamb, meaning that *halakhot* pertaining to the actual Paschal lamb on the first *Pesaḥ* apply equally to the Paschal lamb on the second *Pesaḥ*.
 
 
 ###### Pesachim 95a:3
@@ -32434,7 +32418,7 @@ The Gemara answers: These statements were made by **two *tanna’im* in accordan
 **גְּמָ׳** תָּנוּ רַבָּנַן: זָבִין וְזָבוֹת נִדּוֹת וְיוֹלְדוֹת שֶׁאָכְלוּ בְּפֶסַח שֶׁבָּא בְּטוּמְאָה, יָכוֹל יְהוּ חַיָּיבִין — תַּלְמוּד לוֹמַר: ״כׇּל טָהוֹר יֹאכַל בָּשָׂר. וְהַנֶּפֶשׁ אֲשֶׁר תֹּאכַל בָּשָׂר מִזֶּבַח הַשְּׁלָמִים אֲשֶׁר לַה׳ וְטוּמְאָתוֹ עָלָיו וְנִכְרְתָה״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: With regard to ***zavim*, *and zavot*,** and **menstruating women, and women after childbirth who ate of the Paschal lamb that was sacrificed** while the majority of the Jewish people were **in** a state of **ritual impurity,** one **might** have thought that they would be **liable** to receive *karet*; **therefore, the verse states:** “The meat that touches any impure thing shall not be eaten, it shall be burned in fire; **and the meat, every one that is ritually pure may eat the meat. But the soul that eats of the meat of the sacrifice of peace-offerings, that belong to the Lord, having his impurity upon him,** that soul **shall be cut off [*venikhreta*]** from his people” (Leviticus 7:19–20).
+**GEMARA: The Sages taught** in a *baraita*: With regard to ***zavim*, *and zavot*,** and **menstruating women, and women after childbirth who ate of the Paschal lamb that was sacrificed** while the majority of the Jewish people were **in** a state of **ritual impurity,** one **might** have thought that they would be **liable** to receive *karet*; **therefore, the verse states:** “The meat that touches any impure thing shall not be eaten, it shall be burned in fire; **and the meat, every one that is ritually pure may eat the meat. But the soul that eats of the meat of the sacrifice of peace-offerings, that belong to the Lord, having his impurity upon him,** that soul **shall be cut off [*venikhreta*]** from his people” (Leviticus 7:19–20).
 
 
 ###### Pesachim 95b:13
@@ -32569,7 +32553,7 @@ Since this is the source, there is a limitation to the *halakha* pertaining to s
 **מַתְנִי׳** מָה בֵּין פֶּסַח מִצְרַיִם לְפֶסַח דּוֹרוֹת? פֶּסַח מִצְרַיִם מִקָּחוֹ מִבֶּעָשׂוֹר, וְטָעוּן הַזָּאָה בַּאֲגוּדַּת אֵזוֹב, וְעַל הַמַּשְׁקוֹף וְעַל שְׁתֵּי הַמְּזוּזוֹת, וְנֶאֱכָל בְּחִפָּזוֹן, בַּלַּיְלָה אֶחָד. וּפֶסַח דּוֹרוֹת נוֹהֵג כׇּל שִׁבְעָה.
 
 
-**MISHNA:** **What** are the differences **between the Paschal lamb** that the Jewish people offered in **Egypt and the Paschal lamb** offered in all later **generations? The Paschal lamb** the Jewish people offered in **Egypt** had to be **taken from the tenth** of the month of Nisan **and required** the people to **sprinkle** its blood **with a bundle of hyssop,** unlike the Paschal lamb in all later years, **and** its blood was also sprinkled **upon the lintel and the two doorposts, and it was eaten with haste;** in addition, the Paschal lamb in Egypt was only **on one night,** whereas **the Paschal lamb** throughout the **generations is observed for seven** days.
+**MISHNA: What** are the differences **between the Paschal lamb** that the Jewish people offered in **Egypt and the Paschal lamb** offered in all later **generations? The Paschal lamb** the Jewish people offered in **Egypt** had to be **taken from the tenth** of the month of Nisan **and required** the people to **sprinkle** its blood **with a bundle of hyssop,** unlike the Paschal lamb in all later years, **and** its blood was also sprinkled **upon the lintel and the two doorposts, and it was eaten with haste;** in addition, the Paschal lamb in Egypt was only **on one night,** whereas **the Paschal lamb** throughout the **generations is observed for seven** days.
 
 
 ###### Pesachim 96a:7
@@ -32814,7 +32798,7 @@ The mishna stated that **the Paschal lamb of** later **generations applies all s
 **מַתְנִי׳** אָמַר רַבִּי יְהוֹשֻׁעַ: שָׁמַעְתִּי שֶׁתְּמוּרַת פֶּסַח קְרֵיבָה, וּתְמוּרַת פֶּסַח אֵינָהּ קְרֵיבָה, וְאֵין לִי לְפָרֵשׁ.
 
 
-**MISHNA:** **Rabbi Yehoshua said: I heard** two rulings from my teachers: One ruling was **that the substitute of a Paschal lamb is sacrificed** as a peace-offering after Passover, and another ruling was that **the substitute of a Paschal lamb is not sacrificed** as a peace-offering after Passover; **and I cannot explain** these two rulings, as I do not remember the circumstances to which each ruling applies.
+**MISHNA: Rabbi Yehoshua said: I heard** two rulings from my teachers: One ruling was **that the substitute of a Paschal lamb is sacrificed** as a peace-offering after Passover, and another ruling was that **the substitute of a Paschal lamb is not sacrificed** as a peace-offering after Passover; **and I cannot explain** these two rulings, as I do not remember the circumstances to which each ruling applies.
 
 
 ###### Pesachim 96b:4
@@ -33219,7 +33203,7 @@ With regard to **one who separates his Paschal lamb and** then **dies, his son**
 **גְּמָ׳** אָמַר רַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ: שְׁמַע מִינַּהּ תְּלָת. שְׁמַע מִינַּהּ: בַּעֲלֵי חַיִּים נִדְחִין.
 
 
-**GEMARA:** **Rav Huna, son of Rav Yehoshua, said: Conclude three** *halakhot* **from this** mishna, concerning one who separates an unfit sheep as a Paschal lamb: **Conclude from it that living things can be** permanently **deferred;** not only is a sacrifice that has already been slaughtered permanently deferred, but so is a living animal that has been separated as a sacrifice for which it is unfit. This is clear from the fact that a female animal separated as a Paschal lamb is not offered as a peace-offering, but rather redeemed for money, which is then used for free-will offerings. This mishna clearly supports one side of a dispute on this issue in tractate *Yoma* 63b.
+**GEMARA: Rav Huna, son of Rav Yehoshua, said: Conclude three** *halakhot* **from this** mishna, concerning one who separates an unfit sheep as a Paschal lamb: **Conclude from it that living things can be** permanently **deferred;** not only is a sacrifice that has already been slaughtered permanently deferred, but so is a living animal that has been separated as a sacrifice for which it is unfit. This is clear from the fact that a female animal separated as a Paschal lamb is not offered as a peace-offering, but rather redeemed for money, which is then used for free-will offerings. This mishna clearly supports one side of a dispute on this issue in tractate *Yoma* 63b.
 
 
 ###### Pesachim 98a:3
@@ -33387,7 +33371,7 @@ The Rabbis **said to him: One may not cause offerings to be considered disqualif
 וְרַבָּנַן, הֵיכִי עָבְדִינַן? אָמַר רָבָא: נַמְתִּין לוֹ עַד שֶׁיּוּמְמוּ, וְיָבִיא בְּהֵמָה שְׁמֵינָה, וְלֵימָא: כֹּל הֵיכָא דְּאִיתֵיהּ לְפֶסַח — תְּחוּל עֲלֵיהּ דְּהַאי, וְאָכֵיל לְהוּ בְּתוֹרַת בְּכוֹר בַּעַל מוּם.
 
 
-The Gemara asks: **And** according to **the Rabbis, what** should **we do** if a Paschal lamb is intermingled with firstborn animals? Firstborn animals are sanctified from birth, and their sanctity takes effect on them alone. **Rava said: We wait for** the owner **until** the animals **are blemished, and**at that point **he will bring a fat,** unsanctified **animal and say: Anywhere that the Paschal lamb is, its** sanctity **should apply to this** new animal. The new animal is then brought as a peace-offering. And with regard to the original group of animals, **he eats them** according to **the laws of a blemished firstborn** animal. Such an animal is considered unsanctified and is eaten by priests, albeit with certain limitations, such as the fact that the meat cannot be weighed or sold in a degrading manner.
+The Gemara asks: **And** according to **the Rabbis, what** should **we do** if a Paschal lamb is intermingled with firstborn animals? Firstborn animals are sanctified from birth, and their sanctity takes effect on them alone. **Rava said: We wait for** the owner **until** the animals **are blemished, and** at that point **he will bring a fat,** unsanctified **animal and say: Anywhere that the Paschal lamb is, its** sanctity **should apply to this** new animal. The new animal is then brought as a peace-offering. And with regard to the original group of animals, **he eats them** according to **the laws of a blemished firstborn** animal. Such an animal is considered unsanctified and is eaten by priests, albeit with certain limitations, such as the fact that the meat cannot be weighed or sold in a degrading manner.
 
 
 ###### Pesachim 98b:5
@@ -33508,7 +33492,7 @@ Once this has been done, **this one comes to that** person from the marketplace 
 **גְּמָ׳** תָּנוּ רַבָּנַן: אָמַר לָהֶן וְאָמְרוּ לוֹ — אוֹכֵל מִן הָרִאשׁוֹן. לֹא אָמַר לָהֶן וְלֹא אָמְרוּ לוֹ — אֵינָן אַחֲרָאִין זֶה לָזֶה.
 
 
-**GEMARA:** **The Sages taught:** If **he,** the agent, **said to** the other members of the group that if they slaughter their Paschal lamb first they should include him, **and they said to him** that if he slaughters his Paschal lamb first he should include them, all of them **eat from the first** Paschal lamb that was slaughtered, and the second one must be burned. If **he did not say** this **to them and they did not say** this **to him, they are not responsible for each other,** and each side eats its own Paschal lamb.
+**GEMARA: The Sages taught:** If **he,** the agent, **said to** the other members of the group that if they slaughter their Paschal lamb first they should include him, **and they said to him** that if he slaughters his Paschal lamb first he should include them, all of them **eat from the first** Paschal lamb that was slaughtered, and the second one must be burned. If **he did not say** this **to them and they did not say** this **to him, they are not responsible for each other,** and each side eats its own Paschal lamb.
 
 
 
@@ -33563,9 +33547,7 @@ The mishna addressed the question of what **two** individuals **whose Paschal la
 [https://torahapp.org/share/book/Pesachim/r/99a:5](https://torahapp.org/share/book/Pesachim/r/99a:5)
 
 
-**הַדְרָן עֲלָךְ מִי שֶׁהָיָה טָמֵא וּסְלִיקָא לַהּ פֶּסַח שֵׁנִי
-
-**
+**הַדְרָן עֲלָךְ מִי שֶׁהָיָה טָמֵא וּסְלִיקָא לַהּ פֶּסַח שֵׁנִי**
 
 
 
@@ -33885,7 +33867,7 @@ The Gemara further comments: **And Rabba also maintains** that **there is no *ki
 אִינִי?! וְהָאָמַר אַבָּיֵי: כֹּל מִילֵּי דְּמָר הֲוָה עָבֵיד כְּרַב, לְבַר מֵהָנֵי תְּלָת דְּעָבֵיד כִּשְׁמוּאֵל: מַתִּירִין מִבֶּגֶד לְבֶגֶד. וּמַדְלִיקִין מִנֵּר לְנֵר. וַהֲלָכָה כְּרַבִּי שִׁמְעוֹן בִּגְרִירָה.
 
 
-The Gemara expresses surprise at this statement: **Is that so? But didn’t Abaye say:** With regard to **all the** customs **of my Master,** Rabba, **he would act in accordance with** the opinion of **Rav, except for these three** instances, in which **he acted in accordance with** the opinion of **Shmuel:** Rabba maintained that **one** may **untie** ritual fringes [*tzitzit*] **from** one **garment** and tie them **to** another **garment,** contrary to Rav’s opinion that this constitutes a disgrace of the mitzva. He also maintained that on Hanukkah **one** may **light from** one **lamp to** another **lamp,** despite Rav’s opinion that this is prohibited as a mundane usage of the lamp of the mitzva. In addition, Rabba maintained that **the *halakha* is in accordance with** the opinion of **Rabbi Shimon in** the case of <b>dragging.
+The Gemara expresses surprise at this statement: **Is that so? But didn’t Abaye say:** With regard to **all the** customs **of my Master,** Rabba, **he would act in accordance with** the opinion of **Rav, except for these three** instances, in which **he acted in accordance with** the opinion of **Shmuel:** Rabba maintained that **one** may **untie** ritual fringes [*tzitzit*] **from** one **garment** and tie them **to** another **garment,** contrary to Rav’s opinion that this constitutes a disgrace of the mitzva. He also maintained that on Hanukkah **one** may **light from** one **lamp to** another **lamp,** despite Rav’s opinion that this is prohibited as a mundane usage of the lamp of the mitzva. In addition, Rabba maintained that **the *halakha* is in accordance with** the opinion of **Rabbi Shimon in** the case of dragging.
 
 
 ###### Pesachim 101a:8
@@ -33896,7 +33878,7 @@ The Gemara expresses surprise at this statement: **Is that so? But didn’t Abay
 דְּתַנְיָא, רַבִּי שִׁמְעוֹן אוֹמֵר: גּוֹרֵר אָדָם מִטָּה כִּסֵּא וְסַפְסָל בַּשַּׁבָּת, וּבִלְבַד שֶׁלֹּא יִתְכַּוֵּין לַעֲשׂוֹת חָרִיץ.
 
 
-As it was taught</b> in a *baraita* that **Rabbi Shimon says: A person** may **drag a bed, chair, or stool on Shabbat** if it is difficult for him to lift them, **provided that he does not intend to dig a furrow** in the ground. In the event that he does create a furrow, he has not violated a prohibition, as an unintentional act does not constitute a prohibited act of labor on Shabbat. In light of Abaye’s statement that with the exception of those three rulings Rabba always acted in accordance with Rav, why didn’t Rabba follow the opinion of Rav with regard to *kiddush*, as Rav maintains that one fulfills the mitzva of *kiddush* even if he does not eat his Shabbat meal in the same location?
+As it was taught in a *baraita* that **Rabbi Shimon says: A person** may **drag a bed, chair, or stool on Shabbat** if it is difficult for him to lift them, **provided that he does not intend to dig a furrow** in the ground. In the event that he does create a furrow, he has not violated a prohibition, as an unintentional act does not constitute a prohibited act of labor on Shabbat. In light of Abaye’s statement that with the exception of those three rulings Rabba always acted in accordance with Rav, why didn’t Rabba follow the opinion of Rav with regard to *kiddush*, as Rav maintains that one fulfills the mitzva of *kiddush* even if he does not eat his Shabbat meal in the same location?
 
 
 ###### Pesachim 101a:9
@@ -37032,7 +37014,7 @@ The **Rabbi Yitzhak ben Aḥa** mentioned in a ruling **of *halakha* is** the sa
 **גְּמָ׳** תָּנוּ רַבָּנַן: דְּבָרִים שֶׁבֵּין בֵּית שַׁמַּאי וּבֵית הִלֵּל בַּסְּעוּדָה. בֵּית שַׁמַּאי אוֹמְרִים: מְבָרֵךְ עַל הַיּוֹם, וְאַחַר כָּךְ מְבָרֵךְ עַל הַיַּיִן — מִפְּנֵי שֶׁהַיּוֹם גּוֹרֵם לַיַּיִן שֶׁיָּבֹא, וּכְבָר קִידֵּשׁ הַיּוֹם וַעֲדַיִין יַיִן לֹא בָּא.
 
 
-**GEMARA:** **The Sages taught** in the *Tosefta*: These are the **matters** of dispute **between Beit Shammai and Beit Hillel with regard to** the *halakhot* of **a meal. Beit Shammai say:** When reciting *kiddush* over wine, **one recites a blessing over the** sanctification of the **day and thereafter recites a blessing over the wine, because the day causes the wine to come** before the meal. And Beit Shammai offer an additional reason. **The day has** already **been sanctified and the wine has not yet come.**
+**GEMARA: The Sages taught** in the *Tosefta*: These are the **matters** of dispute **between Beit Shammai and Beit Hillel with regard to** the *halakhot* of **a meal. Beit Shammai say:** When reciting *kiddush* over wine, **one recites a blessing over the** sanctification of the **day and thereafter recites a blessing over the wine, because the day causes the wine to come** before the meal. And Beit Shammai offer an additional reason. **The day has** already **been sanctified and the wine has not yet come.**
 
 
 ###### Pesachim 114a:6
@@ -37101,7 +37083,7 @@ And **if you wish, say** instead that this statement was indeed issued **after t
 **גְּמָ׳** אָמַר רֵישׁ לָקִישׁ: זֹאת אוֹמֶרֶת מִצְוֹת צְרִיכוֹת כַּוּוֹנָה. כֵּיוָן דְּלָא בְּעִידָּן חִיּוּבָא דְּמָרוֹר הוּא דְּאָכֵיל לֵיהּ, בְּ״בוֹרֵא פְּרִי הָאֲדָמָה״ הוּא דְּאָכֵיל לֵיהּ. וְדִילְמָא לָא אִיכַּוַּון לְמָרוֹר, הִלְכָּךְ בָּעֵי לְמֶהְדַּר לְאַטְבּוֹלֵי לְשֵׁם מָרוֹר. דְּאִי סָלְקָא דַעְתָּךְ מִצְוָה לָא בָּעֲיָא כַּוּוֹנָה, לְמָה לָךְ תְּרֵי טִיבּוּלֵי? וְהָא טַבֵּיל לֵיהּ חֲדָא זִימְנָא!
 
 
-**GEMARA:** **Reish Lakish said: That is to say** that **mitzvot require intent.** One who performs a mitzva must do so with the intent to fulfill his obligation. The proof of this from the mishna is that **since one does not eat** the lettuce **at the time of his obligation to** eat **bitter herbs,** he eats it after reciting only one blessing: **Who creates fruit of the ground. And** clearly the reason is that **perhaps he did not intend** to fulfill his obligation to eat **bitter herbs,** and **therefore** he **needs to dip it again for the purpose of bitter herbs. For if it could enter your mind** that **mitzvot do not require intent, why do you** need **two dippings? But he** has already **dipped** the lettuce **once.**
+**GEMARA: Reish Lakish said: That is to say** that **mitzvot require intent.** One who performs a mitzva must do so with the intent to fulfill his obligation. The proof of this from the mishna is that **since one does not eat** the lettuce **at the time of his obligation to** eat **bitter herbs,** he eats it after reciting only one blessing: **Who creates fruit of the ground. And** clearly the reason is that **perhaps he did not intend** to fulfill his obligation to eat **bitter herbs,** and **therefore** he **needs to dip it again for the purpose of bitter herbs. For if it could enter your mind** that **mitzvot do not require intent, why do you** need **two dippings? But he** has already **dipped** the lettuce **once.**
 
 
 ###### Pesachim 114b:2
@@ -37528,7 +37510,7 @@ The mishna lists the questions: **Why is this night different from all other nig
 **גְּמָ׳** תָּנוּ רַבָּנַן: חָכָם בְּנוֹ — שׁוֹאֲלוֹ. וְאִם אֵינוֹ חָכָם — אִשְׁתּוֹ שׁוֹאַלְתּוֹ, וְאִם לָאו — הוּא שׁוֹאֵל לְעַצְמוֹ, וַאֲפִילּוּ שְׁנֵי תַּלְמִידֵי חֲכָמִים שֶׁיּוֹדְעִין בְּהִלְכוֹת הַפֶּסַח — שׁוֹאֲלִין זֶה לָזֶה.
 
 
-**GEMARA:** **The Sages taught:** If **his son is wise** and knows how to inquire, his son **asks him. And if he is not wise, his wife asks him. And if** even his wife is **not** capable of asking or if he has no wife, **he asks himself. And even** if **two Torah scholars who know the *halakhot* of Passover** are sitting together and there is no one else present to pose the questions, they **ask each other.**
+**GEMARA: The Sages taught:** If **his son is wise** and knows how to inquire, his son **asks him. And if he is not wise, his wife asks him. And if** even his wife is **not** capable of asking or if he has no wife, **he asks himself. And even** if **two Torah scholars who know the *halakhot* of Passover** are sitting together and there is no one else present to pose the questions, they **ask each other.**
 
 
 ###### Pesachim 116a:9
@@ -37583,7 +37565,7 @@ It was taught in the mishna that the father **begins** his answer **with disgrac
 **מַתְנִי׳** רַבָּן גַּמְלִיאֵל הָיָה אוֹמֵר: כֹּל שֶׁלֹּא אָמַר
 
 
-**MISHNA:** **Rabban Gamliel would say: Anyone who did not say**
+**MISHNA: Rabban Gamliel would say: Anyone who did not say**
 
 
 
@@ -37663,7 +37645,7 @@ Since one does not complete *hallel* at this point in the seder, the mishna asks
 **גְּמָ׳** אָמַר רָבָא: צָרִיךְ שֶׁיֹּאמַר ״וְאוֹתָנוּ הוֹצִיא מִשָּׁם״. אָמַר רָבָא: מַצָּה — צָרִיךְ לְהַגְבִּיהַּ, וּמָרוֹר — צָרִיךְ לְהַגְבִּיהַּ. בָּשָׂר — אֵין צָרִיךְ לְהַגְבִּיהַּ. וְלֹא עוֹד, אֶלָּא שֶׁנִּרְאֶה כְּאוֹכֵל קָדָשִׁים בַּחוּץ.
 
 
-**GEMARA:** **Rava said:** When mentioning the exodus from Egypt one **must say: And He took us out from there.** Furthermore, **Rava said:** When one mentions ***matza*** in the list of the three matters one must recall during the seder, **he must lift** it for display before the assembled company. Likewise, when discussing **bitter herbs, one must raise** them. However, nowadays **one need not raise** the **meat. And not only that, but** it is prohibited to do so, for if one lifts the meat **it appears as though he is eating sacrificial meat outside** the Temple. An observer might think he is presenting it as the meat of a Paschal lamb, and it is prohibited by Torah law to slaughter a sheep as a Paschal lamb outside the Temple.
+**GEMARA: Rava said:** When mentioning the exodus from Egypt one **must say: And He took us out from there.** Furthermore, **Rava said:** When one mentions ***matza*** in the list of the three matters one must recall during the seder, **he must lift** it for display before the assembled company. Likewise, when discussing **bitter herbs, one must raise** them. However, nowadays **one need not raise** the **meat. And not only that, but** it is prohibited to do so, for if one lifts the meat **it appears as though he is eating sacrificial meat outside** the Temple. An observer might think he is presenting it as the meat of a Paschal lamb, and it is prohibited by Torah law to slaughter a sheep as a Paschal lamb outside the Temple.
 
 
 ###### Pesachim 116b:8
@@ -38208,7 +38190,7 @@ The Gemara reports: **Ulla bar Rav descended** to lead the prayer service **befo
 **מַתְנִי׳** מָזְגוּ לוֹ כּוֹס שְׁלִישִׁי מְבָרֵךְ עַל מְזוֹנוֹ. רְבִיעִי גּוֹמֵר עָלָיו אֶת הַלֵּל, וְאוֹמֵר עָלָיו בִּרְכַּת הַשִּׁיר. בֵּין הַכּוֹסוֹת הַלָּלוּ, אִם רוֹצֶה לִשְׁתּוֹת — יִשְׁתֶּה, בֵּין שְׁלִישִׁי לִרְבִיעִי — לֹא יִשְׁתֶּה.
 
 
-**MISHNA:** **They poured for** the leader of the seder **the third cup** of wine, **and he recites the blessing over his food,** Grace After Meals. Next, they pour him the **fourth** cup. **He completes *hallel* over it,** as he already recited the first part of *hallel* before the meal. **And he** also **recites the blessing of the song** at the end of *hallel* **over** the fourth cup. During the period **between these cups,** i.e., the first three cups established by the Sages, **if one wishes to drink** more **he** may **drink;** however, **between the third** cup **and the fourth** cup one should **not drink.**
+**MISHNA: They poured for** the leader of the seder **the third cup** of wine, **and he recites the blessing over his food,** Grace After Meals. Next, they pour him the **fourth** cup. **He completes *hallel* over it,** as he already recited the first part of *hallel* before the meal. **And he** also **recites the blessing of the song** at the end of *hallel* **over** the fourth cup. During the period **between these cups,** i.e., the first three cups established by the Sages, **if one wishes to drink** more **he** may **drink;** however, **between the third** cup **and the fourth** cup one should **not drink.**
 
 
 ###### Pesachim 117b:20
@@ -38219,7 +38201,7 @@ The Gemara reports: **Ulla bar Rav descended** to lead the prayer service **befo
 **גְּמָ׳** אֲמַר לֵיהּ רַב חָנָן לְרָבָא: שְׁמַע מִינַּהּ בִּרְכַּת הַמָּזוֹן טְעוּנָה כּוֹס. אֲמַר לֵיהּ: אַרְבַּע כָּסֵי תִּיקְּנוּ רַבָּנַן דֶּרֶךְ חֵירוּת, כֹּל חַד וְחַד נַעֲבֵיד בֵּיהּ מִצְוָה.
 
 
-**GEMARA:** **Ran Ḥanan said to Rava:** Since the mishna states that Grace After Meals must be recited over the third cup, **learn from it** that Grace After Meals **requires a cup** of wine. Rava **said to him:** This is no proof, for although **the Sages instituted** the drinking of **four cups in the manner of freedom,** once the four cups are in place, with **each and every one** of them **we will perform a mitzva,** despite the fact that they were not originally instituted for this purpose. After the Sages instituted these four cups, they attached a special mitzva to each one. However, this does not prove that there is an obligation to recite Grace After Meals over a cup of wine during the rest of the year.
+**GEMARA: Ran Ḥanan said to Rava:** Since the mishna states that Grace After Meals must be recited over the third cup, **learn from it** that Grace After Meals **requires a cup** of wine. Rava **said to him:** This is no proof, for although **the Sages instituted** the drinking of **four cups in the manner of freedom,** once the four cups are in place, with **each and every one** of them **we will perform a mitzva,** despite the fact that they were not originally instituted for this purpose. After the Sages instituted these four cups, they attached a special mitzva to each one. However, this does not prove that there is an obligation to recite Grace After Meals over a cup of wine during the rest of the year.
 
 
 ###### Pesachim 117b:21
@@ -38946,7 +38928,7 @@ Joshua will **say to David: Take** the cup **and recite the blessing.** David wi
 **מַתְנִי׳** אֵין מַפְטִירִין אַחַר הַפֶּסַח אֲפִיקוֹמָן.
 
 
-**MISHNA:** **One does not conclude after the Paschal lamb with an *afikoman*.**
+**MISHNA: One does not conclude after the Paschal lamb with an *afikoman*.**
 
 
 ###### Pesachim 119b:9
@@ -39169,7 +39151,7 @@ The *baraita* continues: I **might** have thought that **even** the mitzva to ea
 **מַתְנִי׳** יָשְׁנוּ מִקְצָתָן — יֹאכֵלוּ. כּוּלָּן — לֹא יֹאכֵלוּ.
 
 
-**MISHNA:** **If some of** the participants at the seder **fell asleep,** thereby interrupting their meal, **they** may **eat** from the Paschal lamb when they awake. If the **entire** company fell asleep, **they** may **not eat** any more. If they all fall asleep, this is considered a complete interruption, and if they were to resume their meal it would be akin to eating the offering in two different places.
+**MISHNA: If some of** the participants at the seder **fell asleep,** thereby interrupting their meal, **they** may **eat** from the Paschal lamb when they awake. If the **entire** company fell asleep, **they** may **not eat** any more. If they all fall asleep, this is considered a complete interruption, and if they were to resume their meal it would be akin to eating the offering in two different places.
 
 
 
@@ -39439,7 +39421,5 @@ The Gemara explains the two sides of the dilemma. It can be suggested that the *
 [https://torahapp.org/share/book/Pesachim/r/121b:3](https://torahapp.org/share/book/Pesachim/r/121b:3)
 
 
-**הֲדַרַן עֲלָךְ עַרְבֵי פְסָחִים וּסְלִיקָא לַהּ מַסֶּכֶת פְּסָחִים
-
-**
+**הֲדַרַן עֲלָךְ עַרְבֵי פְסָחִים וּסְלִיקָא לַהּ מַסֶּכֶת פְּסָחִים**
 

@@ -404,7 +404,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:3:2)
 
 
-**.**כתב הראב"ד ז"ל קשיא לי מה ששנו במסכת שבת אנקטמין טהורין וכו' ע"כ. ולא ידעתי למה קבע קושיא זו על רבינו תקשי ליה מתני' אמתני' מכ"ש דלמה לא ביאר כדברי כל המפרשים דהך דהכא הוי עשוי לנגן (ולשים בתוכו המעות דומיא דנבלי המשוררין) ואותו של מסכת שבת הוא עשוי למי שנשברה רגלו לחוד ועוד נראה לענ"ד דאותו דשבת אין לו בית קיבול ולכך טהור:
+**.** כתב הראב"ד ז"ל קשיא לי מה ששנו במסכת שבת אנקטמין טהורין וכו' ע"כ. ולא ידעתי למה קבע קושיא זו על רבינו תקשי ליה מתני' אמתני' מכ"ש דלמה לא ביאר כדברי כל המפרשים דהך דהכא הוי עשוי לנגן (ולשים בתוכו המעות דומיא דנבלי המשוררין) ואותו של מסכת שבת הוא עשוי למי שנשברה רגלו לחוד ועוד נראה לענ"ד דאותו דשבת אין לו בית קיבול ולכך טהור:
 
 
 
@@ -434,7 +434,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:10:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/5:10:2)
 
 
-**.**בדפוס מג"ע האקון וכן עיקר:
+**.** בדפוס מג"ע האקון וכן עיקר:
 
 
 
@@ -508,7 +508,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/6:5:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/6:5:2)
 
 
-**.**בדפוס מג"ע הקנונים:
+**.** בדפוס מג"ע הקנונים:
 
 
 
@@ -920,7 +920,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/11:20:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/11:20:2)
 
 
-**.**בדפוס מגדל עוז בשבכד.
+**.** בדפוס מגדל עוז בשבכד.
 
 
 
@@ -1013,7 +1013,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/12:7:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/12:7:2)
 
 
-**.**בדפוס מג"ע כתוב שחמסו:
+**.** בדפוס מג"ע כתוב שחמסו:
 
 
 
@@ -1507,7 +1507,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/18:8:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/18:8:2)
 
 
-**.**צ"ל גיסטרא ומרן ז"ל ציין פ"ב ולא ידעתי למה לא חילק רבינו בין נגמרה מלאכתה ללא נגמרה כדאיתא התם והאמת הוא שאותו דין הביאו רבינו לקמן פי"ט הל' ח':
+**.** צ"ל גיסטרא ומרן ז"ל ציין פ"ב ולא ידעתי למה לא חילק רבינו בין נגמרה מלאכתה ללא נגמרה כדאיתא התם והאמת הוא שאותו דין הביאו רבינו לקמן פי"ט הל' ח':
 
 
 
@@ -1683,7 +1683,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/20:14:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/20:14:2)
 
 
-**.**בדפוס מגדל עוז ובעין. ומ"ש בספרי רבינו
+**.** בדפוס מגדל עוז ובעין. ומ"ש בספרי רבינו
 
 
 ###### Maaseh Rokeach on Vessels 20:14:3
@@ -1735,7 +1735,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:1:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:1:2)
 
 
-**.**במשנה פכ"ט הסגוס וכן העתיק רבינו שם:
+**.** במשנה פכ"ט הסגוס וכן העתיק רבינו שם:
 
 
 
@@ -1754,7 +1754,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/21:2:2)
 
 
-**.**לשון המשנה גומדין ופי' רבינו שם מסוה שמשימין על הפנים ע"כ לכך נראה להגיה כאן והמסוה וכן הוא בדפוס מגדל עוז:
+**.** לשון המשנה גומדין ופי' רבינו שם מסוה שמשימין על הפנים ע"כ לכך נראה להגיה כאן והמסוה וכן הוא בדפוס מגדל עוז:
 
 
 
@@ -1954,7 +1954,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/23:3:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/23:3:2)
 
 
-**.**בדפוס מגדל עוז שנקרא ונוסחתינו עיקר:
+**.** בדפוס מגדל עוז שנקרא ונוסחתינו עיקר:
 
 
 
@@ -2277,7 +2277,7 @@ Version (He): Friedberg Edition (Segments: 230, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/27:2:2](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Vessels/r/27:2:2)
 
 
-**.**הראב"ד ז"ל השיג דבעי מחשבה ולשיטתיה אזיל שכתב בפרק הקודם הל' ז' ורבינו לא הוצרך לבארו:
+**.** הראב"ד ז"ל השיג דבעי מחשבה ולשיטתיה אזיל שכתב בפרק הקודם הל' ז' ורבינו לא הוצרך לבארו:
 
 
 

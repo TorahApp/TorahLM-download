@@ -458,7 +458,7 @@ footnotes:
 בַּת אֵשֶׁת אָבִיו שֶׁהִיא אֲחוֹתוֹ מֵאָבִיו הֲרֵי הִיא עֶרְוָה עָלָיו שֶׁנֶּאֱמַר (ויקרא יח יא) "עֶרְוַת בַּת אֵשֶׁת אָבִיךָ מוֹלֶדֶת אָבִיךָ". אֲבָל אִם נָשָׂא אָבִיו אִשָּׁה וְיֵשׁ לָהּ בַּת מֵאִישׁ אַחֵר אוֹתָהּ הַבַּת מֻתֶּרֶת לוֹ שֶׁאֵין זוֹ מוֹלֶדֶת אָבִיו. וַהֲלֹא מִשּׁוּם אֲחוֹתוֹ חַיָּב עָלֶיהָ וְלָמָּה נֶאֱמַר (ויקרא יח יא) "בַּת אֵשֶׁת אָבִיךָ" לְחַיֵּב עָלֶיהָ אַף מִשּׁוּם זֶה:
 
 
-The daughter of his father's wife who is his paternal sister is an *ervah*for him, [as *ibid.*:11] states: "the nakedness of the daughter of your father's wife, your father's offspring." If, however, a man's father marries a woman and she has a daughter from another man, that daughter is permitted to him.⁸ She is not "your father's offspring." Behold one is already liable for [relations] with her because she is a sister, why then [does the Torah mention]: "the daughter of your father's wife"? So that one should be liable for this prohibition as well.⁹
+The daughter of his father's wife who is his paternal sister is an *ervah* for him, [as *ibid.*:11] states: "the nakedness of the daughter of your father's wife, your father's offspring." If, however, a man's father marries a woman and she has a daughter from another man, that daughter is permitted to him.⁸ She is not "your father's offspring." Behold one is already liable for [relations] with her because she is a sister, why then [does the Torah mention]: "the daughter of your father's wife"? So that one should be liable for this prohibition as well.⁹
 
 footnotes:
 ⁸ Even if they were raised in the same household like a brother and a sister, marriage between them is permitted. We are not considered with the possible impression such a union might create [Shulchan Aruch (Even HaEzer 15:11)].

@@ -460,7 +460,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 2266, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Beurim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Klalei%20Tefisa/r/1](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Beurim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Klalei%20Tefisa/r/1)
 
 
-**קיצור כללי דיני תפיסה מלוקט מפוסקים ראשונים ואחרונים וקצת מחודשים**
+**קיצור כללי דיני תפיסה מלוקט מפוסקים ראשונים ואחרונים וקצת מחודשים** 
 ספק בכור אפי' תפסו הכהן מוציאין מידו הואיל והוא ממון שאין לו תובעין שהבעלים יאמרו ליתן לכהן אחר ואפי' במכירי כהונה לא מהני תפיסה ואפי' בספק שהכהן טוען ברי או תפס קודם שנולד הספק לא מהני. ומוציאין מידו אבל תפס ברשות שהבעלים התפיסו הבהמה להכהן באם שיהיה בכור יהיה שלו ואח"כ נולד ספק אם הוא בכור אין מוציאין מידו:
 
 
@@ -843,7 +843,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 2266, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Beurim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Kitzur%20Dinei%20Migo/r/1](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Beurim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/s/Kitzur%20Dinei%20Migo/r/1)
 
 
-**קיצור כללי מגו ומחודשים מבעל הנתיבות**
+**קיצור כללי מגו ומחודשים מבעל הנתיבות** 
 מגו להוציא לא אמרינן אפילו אינו רק להוציא גוף החפץ ומחזיר הדמים והש"ך בסימן קל"ג ס"ק י"ג מסיק דאמרינן מגו להוציא כשמחזיר הדמים ושם יתבאר אי"ה:
 
 

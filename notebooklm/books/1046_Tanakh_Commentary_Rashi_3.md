@@ -19622,7 +19622,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:3:1)
 
 
-**חַזְּקוּ יָדַיִם רָפוֹת.** כָּל הַנְּבִיאִים, מְבַשְּׂרֵי יְשׁוּעָה, נִחֲמוּ אֶת יִשְׂרָאֵל וְחִזְּקוּ אֶת יְדֵיהֶם הָרָפוֹת. **חַזְּקוּ** לְשׁוֹן מִשְׁקָל כָּבֵד, וּפִתְרוֹנוֹ: חַזְּקוּ אֶת אֲחֵרִים. וְאִם הָיָה בָּא לוֹמַר חִזְקוּ אַתֶּם שֶׁיֶּדְכֶם רָפוֹת, הָיָה לִנָּקֵד ״חִזְקוּ וְאִמְצוּ״ (דברי הימים ב לב:ז). עַכְשָׁיו שֶׁאוֹמֵר לָהֶם לְחַזֵּק וּלְאַמֵּץ אֲחֵרִים, נָקוּד ׳**חַזְּקוּ** **אַמֵּצוּ**. **חִזְקוּ אַל תִּירָאוּ** זֶה נָקוּד ׳חִזְקוּ׳ לְשׁוֹן ׳קַל׳: חִזְקוּ אַתֶּם מֵאֲלֵיכֶם, כְּמוֹ שֶׁיֹּאמַר לְיָחִיד ״חֲזַק וֶאֱמָץ״ (יהושע א:ו), וְלֹא יֹאמַר ׳חַזֵּק׳:
+**חַזְּקוּ יָדַיִם רָפוֹת.** כָּל הַנְּבִיאִים, מְבַשְּׂרֵי יְשׁוּעָה, נִחֲמוּ אֶת יִשְׂרָאֵל וְחִזְּקוּ אֶת יְדֵיהֶם הָרָפוֹת. **חַזְּקוּ** לְשׁוֹן מִשְׁקָל כָּבֵד, וּפִתְרוֹנוֹ: חַזְּקוּ אֶת אֲחֵרִים. וְאִם הָיָה בָּא לוֹמַר חִזְקוּ אַתֶּם שֶׁיֶּדְכֶם רָפוֹת, הָיָה לִנָּקֵד ״חִזְקוּ וְאִמְצוּ״ (דברי הימים ב לב:ז). עַכְשָׁיו שֶׁאוֹמֵר לָהֶם לְחַזֵּק וּלְאַמֵּץ אֲחֵרִים, נָקוּד ׳**חַזְּקוּ אַמֵּצוּ**. **חִזְקוּ אַל תִּירָאוּ** זֶה נָקוּד ׳חִזְקוּ׳ לְשׁוֹן ׳קַל׳: חִזְקוּ אַתֶּם מֵאֲלֵיכֶם, כְּמוֹ שֶׁיֹּאמַר לְיָחִיד ״חֲזַק וֶאֱמָץ״ (יהושע א:ו), וְלֹא יֹאמַר ׳חַזֵּק׳:
 
 
 **Strengthen weak hands** (חַזְּקוּ) All the prophets who brought tidings of salvation consoled Israel and strengthened their weak hands. (The word) is in the intensive conjugation, and its meaning is (the causative, i.e.,) strengthen others. If he intended to say, “Be strong, you whose hands are weak,” it would be vowelized like (2 Chron. 32:7) “Be strong (חִזְקוּ) and be firm (וְאִמְצוּ).” Now that he says to them to strengthen others and to make others firm, it is vowelized, חַזְּקוּ, אַמְּצוּ. “Be strong (חִזְקוּ), do not fear” is vowelized חִזְקוּ, a form of the ‘kal’ conjugation, meaning ‘you be strong by yourselves,’ as one says to singular (Jos. 1:6), “Be strong and be firm (חֲזַק ֶמָץ),” and he does not say, חַזֵּק.
@@ -26345,7 +26345,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:4:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:4:1)
 
 
-**מִדַּעְתִּי כִּי קָשֶׁה אָתָּה.** מֵאֲשֶׁר יָדַעְתִּי אוֹתְךָ כִּי קָשֶׁה אַתָּה, וְאִם יָבֹא הַנֵּס וְלֹא הִגַּדְתִּיו תְּחִלָּה, **תֹּאמַר: ״עָצְבִּי** עֲשָׂאָם״, וְלֹא מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא הֵם. לְפִיכָךְ **אַגִּיד לְךָ מֵאָז בְּטֶרֶם תָּבֹא וְגוֹ׳.** **מִדַּעְתִּי** – מֵ״ם זוֹ מְשַׁמֶּשֶׁת נְתִינַת טַעַם, כְּמוֹ ׳לְפִי שֶׁיָּדַעְתִּי׳. וְדֻגְמָתוֹ: ״כִּי מֵאַהֲבַת ה׳ אֶתְכֶם וּמִשָּׁמְרוֹ אֶת הַשְּׁבוּעָה״ (דברים ז:ח):
+**מִדַּעְתִּי כִּי קָשֶׁה אָתָּה.** מֵאֲשֶׁר יָדַעְתִּי אוֹתְךָ כִּי קָשֶׁה אַתָּה, וְאִם יָבֹא הַנֵּס וְלֹא הִגַּדְתִּיו תְּחִלָּה, **תֹּאמַר: ״עָצְבִּי** עֲשָׂאָם״, וְלֹא מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא הֵם. לְפִיכָךְ **אַגִּיד לְךָ מֵאָז בְּטֶרֶם תָּבֹא וְגוֹ׳. מִדַּעְתִּי** – מֵ״ם זוֹ מְשַׁמֶּשֶׁת נְתִינַת טַעַם, כְּמוֹ ׳לְפִי שֶׁיָּדַעְתִּי׳. וְדֻגְמָתוֹ: ״כִּי מֵאַהֲבַת ה׳ אֶתְכֶם וּמִשָּׁמְרוֹ אֶת הַשְּׁבוּעָה״ (דברים ז:ח):
 
 
 **Because of My knowledge that you are obstinate.** Heb. מִדַּעְתִּי. Because I knew you, that you are obstinate, and if the miracle would come and I had not told of it before, you would say, “My idol performed them, and they were not from the Holy One, blessed be He.” Therefore, I told you from then; when it had not yet come to pass etc. מִדַּעְתִּי [although usually translated ‘from My knowledge,’ in this case,] ; the ‘mem’ denotes the giving of a reason, like ‘Because I knew.’ A similar form [is found in Deut. 7:8:], “For, because of the Lord’s love (מֵאַהֲבַת) for you, and because of His observing (וּמִשָּׁמְרוֹ) the oath.”
@@ -27234,7 +27234,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:26:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:26:1)
 
 
-**וְהַאֲכַלְתִּי אֶת מוֹנַיִךְ.** הַבַּבְלִיִּים לְחַיַּת הַשָּׂדֶה **אֶת בְּשָׂרָם.** **מוֹנַיִךְ** – לְשׁוֹן ״אַל תּוֹנוּ״ (ויקרא כה:יד), אוֹנָאַת דְּבָרִים, הַמְקַנְתְּרִים אוֹתָךְ בְּגִדּוּפֵיהֶם:
+**וְהַאֲכַלְתִּי אֶת מוֹנַיִךְ.** הַבַּבְלִיִּים לְחַיַּת הַשָּׂדֶה **אֶת בְּשָׂרָם. מוֹנַיִךְ** – לְשׁוֹן ״אַל תּוֹנוּ״ (ויקרא כה:יד), אוֹנָאַת דְּבָרִים, הַמְקַנְתְּרִים אוֹתָךְ בְּגִדּוּפֵיהֶם:
 
 
 **And those who taunt you I will feed** their flesh to the beasts of the field. The word מוֹנַיִךְ is an expression akin to (Lev. 25:14) “You shall not taunt (אַל תּוֹנוּ).” This denotes taunting with words, those who anger you with their revilings.
@@ -40284,7 +40284,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **וַיְהִי דְבַר ה׳ אֵלַי לֵאמֹר. מַה לָּכֶם אַתֶּם מֹשְׁלִים אֶת הַמָּשָׁל.** אשנפלאנ״ץ בְּלַעַ״ז:
 
 
-**And the word of the Lord came to me, saying:** **What do you mean that you use this parable** Asanplanz in Old French, comparison, parable.
+**And the word of the Lord came to me, saying: What do you mean that you use this parable** Asanplanz in Old French, comparison, parable.
 
 
 ###### Rashi on Ezekiel 18:2:2
@@ -57900,7 +57900,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **כִּי קָטֹן.** אֲרֵי מְטַלְטְלִין:
 
 
-**for he is small** [*Jonathan*renders:] For they are wandering.
+**for he is small** [*Jonathan* renders:] For they are wandering.
 
 
 
@@ -58907,7 +58907,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **יִתְעַשֵּׁת.** לְשׁוֹן מַחֲשָׁבָה, וְכֵן ״עֶשְׁתֹּנֹתָיו״ (תהלים קמ״ו:ד), ״וּמַלְכָּא עֲשִׁית״ (דניאל ו:ד):
 
 
-**will think** Heb. יִתְעַשֵּׁת, an expression of thought. Cf. (Ps. 146:4) “his thoughts (עֶשְׁתֹּנֹתָיו).” (Dan. 6:4) “And the king thought (עֲשִׁית).” [from *Machberet Menachem*p.139]
+**will think** Heb. יִתְעַשֵּׁת, an expression of thought. Cf. (Ps. 146:4) “his thoughts (עֶשְׁתֹּנֹתָיו).” (Dan. 6:4) “And the king thought (עֲשִׁית).” [from *Machberet Menachem* p.139]
 
 
 
@@ -62354,7 +62354,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 **יִשְׁתַּקְשְׁקוּן.** תִּרְגֵּם יוֹנָתָן: ״קָל נְקוּשׁ זַיְּנֵיהוֹן מִשְׁתְּמַע״, וְהוּא מִלְּשׁוֹן ״וְהֵשִׁיקוּ הַיְקָבִים״ (יואל ב:כד), ״כְּמַשַּׁק גֵּבִים״ (ישעיהו לג:ד), לְשׁוֹן ׳הַשְׁמָעַת קוֹל׳.
 
 
-**they shall clatter** Heb. יִשְׁתַּקְשְׁקוּן. *Jonathan*renders: The sound of the clattering of their weapons is heard. And that is from the expression (Joel 2:24) “And the vats shall roar (וְהֵשִׁיקוּ),” and (Isa. 33:4) “Like the roaring (כְּמַשַק) of the cisterns.” It is an expression of making a sound heard.
+**they shall clatter** Heb. יִשְׁתַּקְשְׁקוּן. *Jonathan* renders: The sound of the clattering of their weapons is heard. And that is from the expression (Joel 2:24) “And the vats shall roar (וְהֵשִׁיקוּ),” and (Isa. 33:4) “Like the roaring (כְּמַשַק) of the cisterns.” It is an expression of making a sound heard.
 
 
 ###### Rashi on Nahum 2:5:3
@@ -93096,7 +93096,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 **יָשׁוּבוּ לָעֶרֶב וְגוֹ׳, הִנֵּה יַבִּיעוּן בְּפִיהֶם.** פִּתְרוֹן שְׁנֵי מִקְרָאוֹת הַלָּלוּ נוֹפֵל זֶה עַל זֶה, **יָשׁוּבוּ לָעֶרֶב** לֹא דַיָּם מַה שֶּׁעָשׂוּ בַּיּוֹם אֶלָּא אַף לָעֶרֶב יָשׁוּבוּ עַל רָעָתָם לִשְׁמֹר שֶׁלֹּא אֶבְרַח וְאֵצֵא מִן הָעִיר, וּמַה עָשׂוּ בַּיּוֹם? הִנֵּה כָּל הַיּוֹם יַבִּיעוּ בְּפִיהֶם לְרַגֵּל עָלַי אֶל שָׁאוּל:
 
 
-**They return in the evening, etc...** **Behold, they spew forth with their mouth** The interpretation of these two verses connects one to the other. **They return in the evening** What they did by day does not suffice them; in the evening they repeat their evil: guarding me that I do not escape and leave the city Now what did they do by day? Behold, all day they spew forth with their mouth, to spy on me to Saul.
+**They return in the evening, etc... Behold, they spew forth with their mouth** The interpretation of these two verses connects one to the other. **They return in the evening** What they did by day does not suffice them; in the evening they repeat their evil: guarding me that I do not escape and leave the city Now what did they do by day? Behold, all day they spew forth with their mouth, to spy on me to Saul.
 
 
 
@@ -107039,7 +107039,7 @@ And “search” (וְדָרְשוּ) means from others, because it is vowelized
 **הוֹדוּ לַה׳ וְגוֹ׳ יֹאמַר נָא יִשְׂרָאֵל.** לְפִי **שֶׁלְּעוֹלָם חַסְדּוֹ** :
 
 
-**Give thanks to the Lord, etc.** **Israel shall now say** because His kindness is eternal.
+**Give thanks to the Lord, etc. Israel shall now say** because His kindness is eternal.
 
 
 

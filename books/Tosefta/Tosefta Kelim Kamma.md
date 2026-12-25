@@ -138,7 +138,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/1:10](https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/1:10)
 
 
-וכשם שהיו במדבר שלש מחנות מחנה שכינה מחנה לויה מחנה ישראל כך היו בירושלים מפתח ירושלים ועד פתח הר הבית מחנה ישראל. מפתח הר הבית ועד שערי נקנור מחנה לויה משערי נקנור ולפנים מחנה שכינה והן הן קלעים שבמדבר מטעם מסעות אין בהם משום קדושה ואין חייבין עליהן משם טומאה. וכמה הוא כדי להעלות ארוכה רואין אותו כאילו ייחור של תאנה שנפשח ומעורה בקליפה קטנה אם יכול לחיות הימנה טמא ואם לאו טהור.
+וכשם שהיו במדבר שלש מחנות מחנה שכינה מחנה לויה מחנה ישראל כך היו בירושלים מפתח ירושלים ועד פתח הר הבית מחנה ישראל. מפתח הר הבית ועד שערי נקנור מחנה לויה משערי נקנור ולפנים מחנה שכינה והן הן קלעים שבמדבר מטעם מסעות אין בהם משום קדושה ואין חייבין עליהן משם טומאה. (וכמה הוא כדי להעלות ארוכה רואין אותו כאילו ייחור של תאנה שנפשח ומעורה בקליפה קטנה אם יכול לחיות הימנה טמא ואם לאו טהור.)
 
 
 And just as when they were in the desert, there were three camps -- the Camp of the Divine Presence (*Shekhinah*), the Camp of the Levites, and the Camp of Israel, so too it was in Jerusalem: From the entrance of Jerusalem until the entrance of the Temple Mount was the Camp of Israel. From the entrance of the Temple Mount until the Gates of Nicanor was the Camp of the Levites. From the Gates of Nicanor and within was the Camp of the Divine Presence, and this was [the area within] the hangings that was in the desert. But at the time that they journeyed¹ [that area] did not have any sanctity [as God's presence arose from the Ark as it traveled], and the people did not incur liability on account of impurity. (And how much is required to promote healing? We look at it as if it was the branch of a fig tree that was broken off, but was still attached by a little bark. If it could [continue] living from that [little bark], it is impure, and if not, it is pure.²
@@ -197,7 +197,7 @@ A damaged jar that had cracked in a furnace (cf. Kel. 2:6), how is it measured? 
 [https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/2:3](https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/2:3)
 
 
-מסרק של צרצור ר' אליעזר אומר אין מטמא באויר וחכ"א מטמא באויר העשוי לכך ולכך כגון הכבכב והאילפס והקדרה מטילין אותו לחומר להכניס ולהוציא טומאה לאחרים ככונס משקה אבל הוא עצמו אין טהור אלא במוציא זיתים בלבד. נבלי יין שיעורן במשקין ור"ש אומר בזרעונין שעורו במשקין ור"ש אומר בזרעונין נסטרא שיעורה במשקה והעתיקה ה"ז טהור הפכין הגלילין שמוליכין בהן שמן למרחץ והצרצורין והשקורין עד שלא הוסקו טהורין ומשהוסקו טמאין והסקין והנאין טמאין חרש שפירש מן חבית ומן הקדרה אם מקבל כשיעור טמא אם לאו טהור נקב ועשאו בזפת טהור שכלי חרש שטהור שעה אחת אין לו טומאה לעולם.
+מסרק של צרצור ר' אליעזר אומר אין מטמא באויר וחכ"א מטמא באויר העשוי לכך ולכך כגון הכבכב והאילפס והקדרה מטילין אותו לחומר להכניס ולהוציא טומאה לאחרים ככונס משקה אבל הוא עצמו אין טהור אלא במוציא זיתים בלבד. נבלי יין שיעורן במשקין ור"ש אומר בזרעונין (שעורו במשקין ור"ש אומר בזרעונין) נסטרא שיעורה במשקה והעתיקה ה"ז טהור הפכין הגלילין שמוליכין בהן שמן למרחץ והצרצורין והשקורין עד שלא הוסקו טהורין ומשהוסקו טמאין והסקין והנאין טמאין חרש שפירש מן חבית ומן הקדרה אם מקבל כשיעור טמא אם לאו טהור נקב ועשאו בזפת טהור שכלי חרש שטהור שעה אחת אין לו טומאה לעולם.
 
 
 The lattice [cover] of a *tzartzur* (a stone water cooler): Rabbi Eliezer says it cannot impart impurity through its airspace, and the Sages say, it does impart impurity through its airspace. If it was [able to be] used for this and for that, such as for a *kavkav* (an arched round vessel), and for a stewpot, and for a cooking pot, they impose upon it the stringencies [both] for receiving [impurity] and for causing impurity to issue forth upon others. [For example, it may receive impurity if it has a hole] large enough for water to seep through, but it itself is only pure [when it has a hole] through which olives can fall. Wineskins: Their minimum size [for being susceptible to impurity is an opening large enough] for liquids [to pass through], and Rabbi Shimon says, for seedlings. A damaged jar (*gis'terah*): Its minimum size is for liquids [to pass through, and a *petikah*¹, behold, that is pure. A Galilean oil cruse that they use to transport oil to a bathhouse, and a stone water cooler and a wooden bowl: Before they are fired they are pure. An earthenware shard that became separated from a jar or from a cooking pot: If it can hold [liquid] of the minimum amount, it is impure, and if not, it is pure. [If] it was punctured and they covered it with pitch, it [remains] pure, for an earthenware vessel that is pure for [even] one hour will never again become impure.
@@ -282,7 +282,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/4:1](https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/4:1)
 
 
-תנור של לבנות תחלתו בכל שהוא ושיריו ברובו שר"מ אומר תחלתו ארבעה ושיריו ארבעה תנור מאימתי מקבל טומאה משהוסק כדי לאפות בו סופגנין רבי יוסי אומר רואין את העצים שהוסק בהן כאילו לא הוסקו לאחר רדיית הפת רשב"ג אומר משם רבי יוחנן טפילת התנור עד כמה חיבור לתנור עד כדי צורך וכמה הוא צורך בתנור טפח ובכירה ג' אצבעות.
+תנור של לבנות תחלתו בכל שהוא ושיריו ברובו שר"מ אומר תחלתו ארבעה ושיריו ארבעה תנור מאימתי מקבל טומאה משהוסק כדי לאפות בו סופגנין רבי יוסי אומר רואין את העצים שהוסק בהן כאילו (לא) הוסקו לאחר רדיית הפת רשב"ג אומר משם רבי יוחנן טפילת התנור עד כמה חיבור לתנור עד כדי צורך וכמה הוא צורך בתנור טפח ובכירה ג' אצבעות.
 
 
 ###### Tosefta Kelim Kamma 4:2
@@ -575,7 +575,7 @@ A blacksmith's furnace that stands on the earth, and he joined [its parts] with 
 [https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/7:7](https://torahapp.org/share/book/Tosefta%20Kelim%20Kamma/r/7:7)
 
 
-עין של תנור שעשה לה לימודין מבפנים ר' יהודה אומר אינה מצלת וחכ"א מצלת כפישה שנתן בה טיט עד חציה והשקיע בה את הכלים ר' יהודה אומר אינה מצלת וחכ"א מצלת כפאה על פי החבית ומירח דופנותיה עם דפנות החבית מצלת על מה שבחבית ועל מה שבינה לחבית ר' יוסי בר' יהודה אומר על שבחבית אינה מצלת עד שימרח עם השפה. החמת מעור הדג והנייר שהלביש בה את החבית וצירף למטה הרי זה מצלת עור הדג והנייר שהלביש בהן את החבית וצדדן למטה אע"פ שמירח בטיט מן הצדדין אינן מצילין שכל שאין מציל באהל המת אינו מציל באהל השרץ.
+עין של תנור שעשה לה לימודין מבפנים ר' יהודה אומר אינה מצלת וחכ"א מצלת כפישה שנתן בה טיט עד חציה והשקיע בה את הכלים ר' יהודה אומר אינה מצלת וחכ"א מצלת כפאה על פי החבית ומירח דופנותיה עם דפנות החבית מצלת על מה שבחבית ועל מה שבינה לחבית ר' יוסי בר' יהודה אומר על שבחבית אינה מצלת עד שימרח עם השפה. החמת מעור הדג והנייר שהלביש בה את החבית וצירף למטה הרי זה מצלת עור הדג והנייר שהלביש בהן את החבית וצדדן למטה אע"פ שמירח בטיט מן הצדדין אינן מצילין (שכל שאין מציל באהל המת אינו מציל באהל השרץ).
 
 
 ###### Tosefta Kelim Kamma 7:8

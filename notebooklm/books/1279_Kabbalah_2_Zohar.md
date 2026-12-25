@@ -17452,7 +17452,7 @@ Therefore prayer was instituted to take the place of sacrifices, provided that i
 דָּבָר אַחֵר, דּוֹדִי לִי וַאֲנִי לוֹ הָרוֹעֶה בַּשּׁוֹשַׁנִּים. מַה הַשׁוֹשַׁנִּים קוֹצִין מְצוּיִין בְּתוֹכָם, אַף הַקָּדוֹשׁ בָּרוּךְ הוּא, מַנְהִיג עוֹלָמוֹ בְּצַדִּיקִים וּרְשָׁעִים. מַה הַשׁוֹשַׁנִּים, אִלְמָלֵא הַקּוֹצִים, אֵין הַשׁוֹשַׁנִּים מִתְקַיְּימִין. כַּךְ אִלְמָלֵא הָרְשָׁעִים, אֵין הַצַּדִּיקִים נִיכָּרִים. דְּאָמַר רִבִּי יְהוּדָה, בְּמָּה הַצַּדִּיקִים נִיכָּרִים, מִתּוֹךְ שֶׁיֵּשׁ רְשָׁעִים, דְּאִלְמָלֵא רְשָׁעִים אֵין הַצַּדִּיקִים נִיכָּרִים. דָּבָר אַחֵר הָרוֹעֶה בַּשּׁוֹשַׁנִּים, הַמַּנְהִיג עוֹלָמוֹ בְּשֵׁשׁ שָׁנִים, וְהַשְּׁבִיעִית שַׁבָּת לַה'. דָּבָר אַחֵר בַּשּׁוֹשַׁנִּים, בְּאוֹתָם שֶׁשּׁוֹנִים בַּתּוֹרָה.
 
 
-We may also explain our text as follows. As thorns are scattered among the lilies, so does the Holy One, blessed be He, permit in His world the wicked to be found among the righteous, for, as without the thorns the lilies could not exist, so would the righteous go unrecognized in the world were it not for the wicked, as R. Judah said: “How are the righteous recognized? By contrast with the wicked I If it were not for the one, the other would not be known.” Another explanation is that God governs the world for the space of six (the lily, *shoshana,*has six, *shesh*, leaves) years (millenniums), and the seventh is the (Messianic) Sabbath of the Lord.
+We may also explain our text as follows. As thorns are scattered among the lilies, so does the Holy One, blessed be He, permit in His world the wicked to be found among the righteous, for, as without the thorns the lilies could not exist, so would the righteous go unrecognized in the world were it not for the wicked, as R. Judah said: “How are the righteous recognized? By contrast with the wicked I If it were not for the one, the other would not be known.” Another explanation is that God governs the world for the space of six (the lily, *shoshana,* has six, *shesh*, leaves) years (millenniums), and the seventh is the (Messianic) Sabbath of the Lord.
 
 
 ###### Zohar, Shemot 51:1
@@ -22264,7 +22264,7 @@ Even that “similitude” was a likeness of the Holy One, blessed be He, not in
 וּבְגִין דָּא יֵימָא אִיהוּ, אַף עַל גַּב דַּאֲנָא אֲדַמֶּה לְכוּ בְּדִיּוּקְנַיְיכוּ, אֶל מִי תְּדַמְּיוּנִי וְאֶשְׁוֶה, דְּהָא קֹדֶם דְּבָּרָא קוּדְשָׁא בְּרִיךְ הוּא דִּיּוּקְנָא בְּעָלְמָא, וְצִיֵּיר צוּרָה, הֲוָה הוּא יְחִידָאי בְּלא צוּרָה וְדִמְיוֹן, וּמַאן (נ"א ואית) דְּאִשְׁתְּמוֹדָע לֵיהּ, קֹדֶם בְּרִיאָה, דְּאִיהוּ לְבַר מִדִּיוּקְנָא, אָסוּר לְמֶעְבַּד לֵיהּ צוּרָה וּדְיוּקְנָא בְּעָלְמָא, לא בְּאוֹת ה', וְלֹא בְּאוֹת י' וַאֲפִילּוּ בִּשְׁמָא קַדִּישָׁא, וְלא בְּשׁוּם אוֹת וּנְקוּדָה בְּעָלְמָא, וְהַאי אִיהוּ כִּי לֹא רְאִיתֶם כָּל תְּמוּנָה, מִכָּל דָּבָר דְּאִית בֵּיהּ תְּמוּנָה וְדִמְיוֹן לא רְאִיתֶם.
 
 
-And therefore He says: “Although I represent Myself to you in your own likeness, to whom will ye liken Me that I should be equal to him?” For in the beginning, before shape and form had been created, He was without form and similitude. Therefore it is forbidden to one who apprehends Him as He is before creation to picture Him under any form or shape whatsoever, not even by His letters *He*and Van, nor by the whole of His Holy Name, nor by any letter or sign soever. The words, “For ye saw no manner of similitude” thus mean, “Ye saw nothing which could be represented by any form or shape, nothing which ye could present or simulate by any finite conception”.
+And therefore He says: “Although I represent Myself to you in your own likeness, to whom will ye liken Me that I should be equal to him?” For in the beginning, before shape and form had been created, He was without form and similitude. Therefore it is forbidden to one who apprehends Him as He is before creation to picture Him under any form or shape whatsoever, not even by His letters *He* and Van, nor by the whole of His Holy Name, nor by any letter or sign soever. The words, “For ye saw no manner of similitude” thus mean, “Ye saw nothing which could be represented by any form or shape, nothing which ye could present or simulate by any finite conception”.
 
 
 ###### Zohar, Bo 15:5
@@ -22385,7 +22385,7 @@ Then He created ministering beings to those vessels: one throne supported on fou
 וְתָקִין לְכֻרְסְיָיא כִּתּוֹת לְשַׁמְּשָׁא לֵיהּ, דְּאִינּוּן מַלְאָכִים. אֶרְאֵלִים שְׂרָפִים. חַיּוֹת. אוֹפַנִּים. חַשְׁמַלִּים. אֵלִים. אֱלהִים. בְּנֵי אֱלהִי"ם. אִישִׁי"ם. וּלְאִלֵּין עָבִיד שַׁמָּשִׁין, סָמָאֵ"ל, וְכָל כִּתּוֹת דִּילֵיהּ, דְּאִינּוּן כַּעֲנָנִים לְמֶרְכַּב בְּהוֹן לְנַחְתָּא בְּאַרְעָא, וְאִינּוּן כְּסוּסִין לוֹן.
 
 
-Then He prepared for the throne angelic hierarchies to serve Him: *malachim*(angels), *erelim, seraphim, hayoth* (living beings), *ophanim, hamshalim, elim, elohim, be’ne* (sons of) *elohim, ishim* (supernal “men”). To these He appointed as ministers Samael and all his groups- these are like clouds to ride upon when He descends to earth: they are like horses.
+Then He prepared for the throne angelic hierarchies to serve Him: *malachim* (angels), *erelim, seraphim, hayoth* (living beings), *ophanim, hamshalim, elim, elohim, be’ne* (sons of) *elohim, ishim* (supernal “men”). To these He appointed as ministers Samael and all his groups- these are like clouds to ride upon when He descends to earth: they are like horses.
 
 
 ###### Zohar, Bo 15:16
@@ -24229,7 +24229,7 @@ When did the Holy One requite him? In the battle of Sisera, when He rooted out a
 וַיִּסַּע עַמּוּד הֶעָנָן מִפְּנֵיהֶם, מַאן עַמּוּד הֶעָנָן דָּא. רִבִּי יוֹסֵי אָמַר, דָּא הוּא עֲנָנָא דְּאִתְחָזֵי תָּדִיר עִם שְׁכִינְתָּא. וְדָא הוּא עֲנָנָא דְּעָאל מֹשֶׁה בְּגַוֵּיהּ. רִבִּי אַבָּא אָמַר, כְּתִיב וַיְיָ' הוֹלֵךְ לִפְנֵיהֶם יוֹמָם, אֶלָּא סִיוּעָא דְּצַדִּיק הוּא, וּפְרִישׂוּ דִּרְשִׁימוּ דִּילֵיהּ, וְעַל דָּא אָזִיל הַאי עָנָן יוֹמָם, וּכְתִיב (תהילים מ״ב:ט׳) יוֹמָם יְצַוֶּה יְיָ' חַסְדּוֹ. וּמִסִּטְרָא דְּחֶסֶ"ד אָתָא עֲנָנָא דָּא, וְדָא חֶסֶד אִתְקְרֵי, וַעֲנָנָא אַחֲרָא אָזִיל בְּלֵילְיָא, וְאִתְקְרֵי עַמּוּד אֵשׁ.
 
 
-AND THE PILLAR OF THE CLOUD REMOVED FROM BEFORE THEM AND STOOD BEHIND THEM. What was this pillar of cloud? R. Jose said that it was the cloud which is always seen with the Shekinah, the cloud into which Moses entered (Ex. 24, 18). R. Abba said that it was that which supports the *Zaddik*, coming from the side of Grace (*Hesed),*wherefore it went by day, while there was another cloud which went by night and was called “pillar of fire”.
+AND THE PILLAR OF THE CLOUD REMOVED FROM BEFORE THEM AND STOOD BEHIND THEM. What was this pillar of cloud? R. Jose said that it was the cloud which is always seen with the Shekinah, the cloud into which Moses entered (Ex. 24, 18). R. Abba said that it was that which supports the *Zaddik*, coming from the side of Grace (*Hesed),* wherefore it went by day, while there was another cloud which went by night and was called “pillar of fire”.
 
 
 ###### Zohar, Beshalach 12:18
@@ -26580,7 +26580,7 @@ Later, R. Isaac dreamt that he was walking by the sea in a strange place, and so
 וְתָא חֲזֵי, כָּל יוֹמָא וְיוֹמָא, נָטִיף טַלָּא מֵעַתִּיקָא קַדִּישָׁא לִזְעֵיר אַפִּין, וּמִתְבָּרְכָאן כָּל חֲקַל תַּפּוּחִין קַדִּישִׁין. וּמֵהַהוּא טַלָּא אַנְגִּיד לְאִינוּן דִּלְתַתָּא, וּמַלְאָכִין קַדִּישִׁין אִתְּזָנוּ מִנֵּיהּ, כָּל חַד וְחַד כְּפוּם מֵיכָלֵיהּ, הֲדָא הוּא דִכְתִיב, (תהילים ע״ח:כ״ה) לֶחֶם אַבִּירִים אָכַל אִישׁ, וּמֵהַהוּא מְזוֹנָא אָכְלוּ יִשְׂרָאֵל בְּמַדְבְּרָא.
 
 
-Every day dew from the Holy Ancient One drops into the “Lesser Countenance” and all the holy apple-fields are blessed. It also descends to those below; and it provides spiritual food for the holy angels, to each rank according to its capacity of perception. It was this food of which the Israelites partook in the wilderness: “each of them ate the food of celestial princes” (*abirim)*(Ps. 58, 26).
+Every day dew from the Holy Ancient One drops into the “Lesser Countenance” and all the holy apple-fields are blessed. It also descends to those below; and it provides spiritual food for the holy angels, to each rank according to its capacity of perception. It was this food of which the Israelites partook in the wilderness: “each of them ate the food of celestial princes” (*abirim)* (Ps. 58, 26).
 
 
 ###### Zohar, Beshalach 28:10

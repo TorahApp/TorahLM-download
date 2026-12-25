@@ -129,7 +129,7 @@ Version (He): Vilna Edition - new (Segments: 163, License: unknown)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/8b:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/8b:1)
 
 
-**ואי**בעית אימא מקמי דליפוש חרון אף כו' מפורש פ"ק (דב"ק) [דע"ז]:
+**ואי** בעית אימא מקמי דליפוש חרון אף כו' מפורש פ"ק (דב"ק) [דע"ז]:
 
 
 
@@ -454,7 +454,7 @@ Version (He): Vilna Edition - new (Segments: 163, License: unknown)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/17a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/17a:1)
 
 
-**את**השלישית גו' לפי הדרש יהיה השלישית כת שלישית שהם הבינונים שיבאו באש של גיהנם לצרפן על מחצה עונותם עד שיזכה שיקרא בשמי שיהיו כצדיקים שנקראו ע"ש של הקב"ה כדאמרינן פ' הספינה:
+**את** השלישית גו' לפי הדרש יהיה השלישית כת שלישית שהם הבינונים שיבאו באש של גיהנם לצרפן על מחצה עונותם עד שיזכה שיקרא בשמי שיהיו כצדיקים שנקראו ע"ש של הקב"ה כדאמרינן פ' הספינה:
 
 
 ###### Chidushei Agadot on Rosh Hashanah 17a:2
@@ -907,7 +907,7 @@ Version (He): Vilna Edition - new (Segments: 163, License: unknown)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/23a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/23a:1)
 
 
-**עשרה**מיני ארזים הם שנאמר אתן במדבר וגו' מפורש בפ' הספינה:
+**עשרה** מיני ארזים הם שנאמר אתן במדבר וגו' מפורש בפ' הספינה:
 
 
 ###### Chidushei Agadot on Rosh Hashanah 23a:2
@@ -1071,7 +1071,7 @@ Version (He): Vilna Edition - new (Segments: 163, License: unknown)
 [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/26a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Rosh%20Hashanah/r/26a:1)
 
 
-**דכתיב**ותיטב לה' משור פר אם כו' פרש"י ותיטב לה' תפלתי משופר ובשור משתעי קרא עכ"ל עיין ע"ז בחידושי הלכות:
+**דכתיב** ותיטב לה' משור פר אם כו' פרש"י ותיטב לה' תפלתי משופר ובשור משתעי קרא עכ"ל עיין ע"ז בחידושי הלכות:
 
 
 ###### Chidushei Agadot on Rosh Hashanah 26a:2

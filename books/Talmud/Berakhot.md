@@ -31,7 +31,7 @@ Version (En): William Davidson Edition - English; Tractate Berakot by A. Cohen, 
 
 The beginning of tractate *Berakhot*, the first tractate in the first of the six orders of Mishna, opens with a discussion of the recitation of *Shema*, as the recitation of *Shema* encompasses an acceptance of the yoke of Heaven and of the mitzvot, and as such, forms the basis for all subsequent teachings. The Mishna opens with the laws regarding the appropriate time to recite *Shema*: 
 
-**MISHNA:** **From when,** that is, from what time, does **one recite *Shema* in the evening? From the time when the priests enter to partake of their *teruma.*** Until when does the time for the recitation of the evening *Shema* extend? **Until the end of the first watch.** The term used in the Torah (Deuteronomy 6:7) to indicate the time for the recitation of the evening *Shema* is *beshokhbekha*, when you lie down, which refers to the time in which individuals go to sleep. Therefore, the time for the recitation of *Shema* is the first portion of the night, when individuals typically prepare for sleep. **That is the statement of Rabbi Eliezer.**
+**MISHNA: From when,** that is, from what time, does **one recite *Shema* in the evening? From the time when the priests enter to partake of their *teruma.*** Until when does the time for the recitation of the evening *Shema* extend? **Until the end of the first watch.** The term used in the Torah (Deuteronomy 6:7) to indicate the time for the recitation of the evening *Shema* is *beshokhbekha*, when you lie down, which refers to the time in which individuals go to sleep. Therefore, the time for the recitation of *Shema* is the first portion of the night, when individuals typically prepare for sleep. **That is the statement of Rabbi Eliezer.**
 
 
 ###### Berakhot 2a:2
@@ -1523,7 +1523,7 @@ The Gemara continues its treatment of the recitation of *Shema* upon one’s bed
 אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: כׇּל הָעוֹסֵק בַּתּוֹרָה — יִסּוּרִין בְּדֵילִין הֵימֶנּוּ, שֶׁנֶּאֱמַר: ״וּבְנֵי רֶשֶׁף יַגְבִּיהוּ עוּף״. וְאֵין ״עוּף״ אֶלָּא תּוֹרָה, שֶׁנֶּאֱמַר ״הֲתָעִיף עֵינֶיךָ בּוֹ וְאֵינֶנּוּ״, וְאֵין ״רֶשֶׁף״ אֶלָּא יִסּוּרִין, שֶׁנֶּאֱמַר: ״מְזֵי רָעָב וּלְחֻמֵי רֶשֶׁף״.
 
 
-Regarding this unclear verse, **Rabbi Shimon ben Lakish said: If one engages in Torah** study, **suffering stays away from him, as it is stated: “And the sparks fly upward.”** And **fly** means **nothing other than Torah, <b>as it is stated: “Will you set your eyes upon it? It is gone;** and sparks</b> means **nothing other than suffering, as it is stated: “Wasting of hunger, and the devouring of the sparks,”** equating devouring sparks with wasting hunger, as both are types of suffering. From here, we derive that through Torah, fly, one is able to distance himself, upward, from suffering, sparks.
+Regarding this unclear verse, **Rabbi Shimon ben Lakish said: If one engages in Torah** study, **suffering stays away from him, as it is stated: “And the sparks fly upward.”** And **fly** means **nothing other than Torah, as it is stated: “Will you set your eyes upon it? It is gone;** and sparks means **nothing other than suffering, as it is stated: “Wasting of hunger, and the devouring of the sparks,”** equating devouring sparks with wasting hunger, as both are types of suffering. From here, we derive that through Torah, fly, one is able to distance himself, upward, from suffering, sparks.
 
 
 ###### Berakhot 5a:7
@@ -2531,7 +2531,7 @@ Back to the topic of deference for a synagogue, the Gemara records that **Rav Hu
 הַהוּא גַבְרָא דְּקָא מְצַלֵּי אֲחוֹרֵי בֵּי כְּנִישְׁתָּא, וְלָא מַהְדַּר אַפֵּיהּ לְבֵי כְּנִישְׁתָּא. חֲלַף אֵלִיָּהוּ. חַזְיֵיהּ, אִידְּמִי לֵיהּ כְּטַיָּיעָא, אֲמַר לֵיהּ: כְּדוּ בָר קָיְימַתְּ קַמֵּי מָרָךְ?! שְׁלַף סַפְסֵרָא וְקַטְלֵיהּ.
 
 
-To reinforce the gravity of this prohibition, the Gemara relates: **A certain individual prayed behind the synagogue and did not turn to face the synagogue.** **Elijah** the Prophet **passed by and he saw him. He appeared to** him **as an Arab [*taya’a*].** Elijah **said: “This is how [*kadu bar*] you stand before your Master?”** Elijah **drew a sword and killed him.**
+To reinforce the gravity of this prohibition, the Gemara relates: **A certain individual prayed behind the synagogue and did not turn to face the synagogue. Elijah** the Prophet **passed by and he saw him. He appeared to** him **as an Arab [*taya’a*].** Elijah **said: “This is how [*kadu bar*] you stand before your Master?”** Elijah **drew a sword and killed him.**
 
 
 ###### Berakhot 6b:21
@@ -2642,7 +2642,7 @@ In passing, the Gemara explains why it was necessary for Elijah to repeat, “an
 וְאִם מְשַׂמְּחוֹ מַה שְּׂכָרוֹ? אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: זוֹכֶה לַתּוֹרָה שֶׁנִּתְּנָה בַּחֲמִשָּׁה קוֹלוֹת, שֶׁנֶּאֱמַר: ״וַיְהִי בַיּוֹם הַשְּׁלִישִׁי בִּהְיוֹת הַבֹּקֶר וַיְהִי קֹלֹת וּבְרָקִים וְעָנָן כָּבֵד עַל הָהָר וְקֹל שׁוֹפָר וְגוֹ׳. וַיְהִי קוֹל הַשֹּׁפָר וְגוֹ׳ וְהָאֱלֹהִים יַעֲנֶנּוּ בְקוֹל״.
 
 
-**What is his reward if he causes** the groom **to rejoice? <b>Rabbi Yehoshua ben Levi said:** He is privileged</b> to acquire **the Torah, which was given with five voices, as it is stated: “And it was on the third day, when it was morning, there were sounds [*kolot*], and lightning and a thick cloud upon the mountain, and the voice of the *shofar*”** (Exodus 19:16). The plural *kolot* indicates at least two sounds, while “the voice of the shofar” is one more. The passage continues: **“And when the voice of the *shofar*** grew louder and louder, Moses spoke **and God answered him by a voice”** (Exodus 19:19). Along with the three previous voices, the second shofar and the voice with which God answered Moses amount to a total of five voices at the revelation at Sinai.
+**What is his reward if he causes** the groom **to rejoice? Rabbi Yehoshua ben Levi said:** He is privileged to acquire **the Torah, which was given with five voices, as it is stated: “And it was on the third day, when it was morning, there were sounds [*kolot*], and lightning and a thick cloud upon the mountain, and the voice of the *shofar*”** (Exodus 19:16). The plural *kolot* indicates at least two sounds, while “the voice of the shofar” is one more. The passage continues: **“And when the voice of the *shofar*** grew louder and louder, Moses spoke **and God answered him by a voice”** (Exodus 19:19). Along with the three previous voices, the second shofar and the voice with which God answered Moses amount to a total of five voices at the revelation at Sinai.
 
 
 ###### Berakhot 6b:31
@@ -4467,7 +4467,7 @@ Having explained the use of the double language of “I will be that I will be,�
 **מַתְנִי׳** מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בְּשַׁחֲרִית? מִשֶּׁיַּכִּיר בֵּין תְּכֵלֶת לְלָבָן. רַבִּי אֱלִיעֶזֶר אוֹמֵר: בֵּין תְּכֵלֶת לְכָרָתֵי. וְגוֹמְרָהּ, עַד הָנֵץ הַחַמָּה, רַבִּי יְהוֹשֻׁעַ אוֹמֵר עַד שָׁלֹשׁ שָׁעוֹת, שֶׁכֵּן דֶּרֶךְ מְלָכִים לַעֲמוֹד בְּשָׁלֹשׁ שָׁעוֹת.
 
 
-**MISHNA:** **From when does one recite *Shema* in the morning**? **From** when a person **can distinguish between sky-blue [*tekhelet*] and white.** 
+**MISHNA: From when does one recite *Shema* in the morning**? **From** when a person **can distinguish between sky-blue [*tekhelet*] and white.** 
 **Rabbi Eliezer says:** From when one can distinguish **between sky-blue and leek-green.** 
 **And** one must **finish** reciting *Shema* **until** the end of the period when you rise, i.e., **sunrise,** when the sun begins to shine. 
 **Rabbi Yehoshua says:** One may recite the morning *Shema* **until three hours** of the day, which this is still considered when you rise, **as that is the habit of kings to rise** from their sleep **at three hours** of the day.
@@ -7779,7 +7779,7 @@ After the conclusion of the final paragraph of *Shema* along with the first word
 חִיָּיא בַּר רַב אָמַר: אָמַר ״אֲנִי ה׳ אֱלֹהֵיכֶם״, צָרִיךְ לוֹמַר ״אֱמֶת״. לֹא אָמַר ״אֲנִי ה׳ אֱלֹהֵיכֶם״ — אֵינוֹ צָרִיךְ לוֹמַר ״אֱמֶת״.
 
 
-**Ḥiyya bar Rav said: If** in the evening **one recited** the portion of ritual fringes concluding with: **I am the Lord, your God, he must recite: True** and Faithful [***emet*** *ve’emuna*], and the entire blessing of redemption. However, **if he did not recite: I am the Lord, your God, he need not recite *emet*** *ve’emuna*.
+**Ḥiyya bar Rav said: If** in the evening **one recited** the portion of ritual fringes concluding with: **I am the Lord, your God, he must recite: True** and Faithful [***emet** ve’emuna*], and the entire blessing of redemption. However, **if he did not recite: I am the Lord, your God, he need not recite *emet*** *ve’emuna*.
 
 
 ###### Berakhot 14b:9
@@ -8035,7 +8035,7 @@ With regard to seeking water, the Gemara comments: **This applies only to the re
 **מַתְנִי׳** הַקּוֹרֵא אֶת שְׁמַע וְלֹא הִשְׁמִיעַ לְאׇזְנוֹ — יָצָא. רַבִּי יוֹסֵי אוֹמֵר: לֹא יָצָא.
 
 
-**MISHNA:** **One who recites *Shema* and did not** recite in a manner **audible to his own ear,** either because he read inaudibly or because he is deaf, **fulfilled** his obligation. **Rabbi Yosei says: He did not fulfill** his obligation.
+**MISHNA: One who recites *Shema* and did not** recite in a manner **audible to his own ear,** either because he read inaudibly or because he is deaf, **fulfilled** his obligation. **Rabbi Yosei says: He did not fulfill** his obligation.
 
 
 ###### Berakhot 15a:7
@@ -8478,7 +8478,7 @@ We learned in the mishna: **One who recited** *Shema* and **was not** sufficient
 אָמַר רַבִּי טָבִי אָמַר רַבִּי יֹאשִׁיָּה: הֲלָכָה כְּדִבְרֵי שְׁנֵיהֶם לְהָקֵל.
 
 
-**Rabbi Tavi said** that **Rabbi Yoshiya said: The *halakha* is in accordance with** **the statements in both** disputes that rule **leniently**.
+**Rabbi Tavi said** that **Rabbi Yoshiya said: The *halakha* is in accordance with the statements in both** disputes that rule **leniently**.
 
 
 ###### Berakhot 15b:21
@@ -9327,7 +9327,7 @@ Such a person lived his life fully, **and about him, Solomon said:**
 מַרְגְּלָא בְּפוּמֵּיהּ דְּאַבָּיֵּי: לְעוֹלָם יְהֵא אָדָם עָרוּם בְּיִרְאָה. ״מַעֲנֶה רַךְ מֵשִׁיב חֵמָה״. וּמַרְבֶּה שָׁלוֹם עִם אֶחָיו וְעִם קְרוֹבָיו וְעִם כָּל אָדָם וַאֲפִילּוּ עִם גּוֹי בַּשּׁוּק, כְּדֵי שֶׁיְּהֵא אָהוּב לְמַעְלָה וְנֶחְמָד לְמַטָּה, וִיהֵא מְקוּבָּל עַל הַבְּרִיּוֹת.
 
 
-**Abaye was wont to say:** **One must always be shrewd** and utilize every strategy **in** order to achieve **fear** of Heaven and performance of mitzvot. One must fulfill the verse: **“A soft answer turns away wrath”** (Proverbs 15:1) and take steps to **increase peace with one’s brethren and with one’s relatives,** **and with all people, even with a non-Jew in the marketplace,** despite the fact that he is of no importance to him and does not know him at all (*Me’iri*), **so that he will be loved above** in God’s eyes, **pleasant below** in the eyes of the people, **and acceptable to all** of God’s **creatures.**
+**Abaye was wont to say: One must always be shrewd** and utilize every strategy **in** order to achieve **fear** of Heaven and performance of mitzvot. One must fulfill the verse: **“A soft answer turns away wrath”** (Proverbs 15:1) and take steps to **increase peace with one’s brethren and with one’s relatives, and with all people, even with a non-Jew in the marketplace,** despite the fact that he is of no importance to him and does not know him at all (*Me’iri*), **so that he will be loved above** in God’s eyes, **pleasant below** in the eyes of the people, **and acceptable to all** of God’s **creatures.**
 
 
 ###### Berakhot 17a:10
@@ -9577,7 +9577,7 @@ May we return to thee : Who reads.
 מַתְנִי׳ **מִי שֶׁמֵּתוֹ** מוּטָּל לְפָנָיו — פָּטוּר מִקְּרִיאַת שְׁמַע וּמִן הַתְּפִלָּה וּמִן הַתְּפִילִּין, וּמִכָּל מִצְוֹת הָאֲמוּרוֹת בַּתּוֹרָה.
 
 
-**MISHNA:** **One whose deceased** relative **is laid out** unburied **before him is exempt from the recitation of *Shema*, from** the *Amida* **prayer, and from** the mitzva to don **phylacteries, as well as all** positive **mitzvot mentioned in the Torah,** until the deceased has been buried.
+**MISHNA: One whose deceased** relative **is laid out** unburied **before him is exempt from the recitation of *Shema*, from** the *Amida* **prayer, and from** the mitzva to don **phylacteries, as well as all** positive **mitzvot mentioned in the Torah,** until the deceased has been buried.
 
 
 ###### Berakhot 17b:13
@@ -10728,7 +10728,7 @@ After citing the *halakha* that one who eats a quantity of food that does not sa
 **גְּמָ׳** אָמַר רָבִינָא: זֹאת אוֹמֶרֶת הִרְהוּר כְּדִבּוּר דָּמֵי. דְּאִי סָלְקָא דַּעְתָּךְ לָאו כְּדִבּוּר דָּמֵי — לָמָּה מְהַרְהֵר?
 
 
-**GEMARA:** **Ravina said: That is to say,** from the mishna that **contemplation is tantamount to speech. As if it would enter your mind** that **it is not tantamount to speech,** then **why** does one who is impure because of a seminal emission **contemplate?** It must be that it is tantamount to speech.
+**GEMARA: Ravina said: That is to say,** from the mishna that **contemplation is tantamount to speech. As if it would enter your mind** that **it is not tantamount to speech,** then **why** does one who is impure because of a seminal emission **contemplate?** It must be that it is tantamount to speech.
 
 
 ###### Berakhot 20b:18
@@ -11989,7 +11989,7 @@ This challenge is rejected by the Gemara, which explains: **When that** *baraita
 וְתִסְבְּרָא?! אִי בִּקְטַנִּים, לְאַחֲרָיו טֶפַח לְמָה לִי? אֶלָּא אִידֵּי וְאִידֵּי בִּגְדוֹלִים, וְלָא קַשְׁיָא, הָא בְּאִישׁ, הָא בָּאִשָּׁה.
 
 
-The Gemara rejects this explanation: **And how can you understand** it that way? **If** that *baraita* is referring to **urination, why do I**need**to** bare **one handbreadth behind him? Rather,** both **this** *baraita* **and that** *baraita* are referring to **defecation, and** the apparent contradiction between the two *baraitot* is**not difficult. This** *baraita* that states that one may bare two handbreadths before him is referring **to a man,** who must bare himself in case he inadvertently urinates. **That** *baraita* that states that one may not bare anything in front is referring **to a woman,** who does not need to uncover herself to account for inadvertent urination.
+The Gemara rejects this explanation: **And how can you understand** it that way? **If** that *baraita* is referring to **urination, why do I** need **to** bare **one handbreadth behind him? Rather,** both **this** *baraita* **and that** *baraita* are referring to **defecation, and** the apparent contradiction between the two *baraitot* is **not difficult. This** *baraita* that states that one may bare two handbreadths before him is referring **to a man,** who must bare himself in case he inadvertently urinates. **That** *baraita* that states that one may not bare anything in front is referring **to a woman,** who does not need to uncover herself to account for inadvertent urination.
 
 
 ###### Berakhot 23b:8
@@ -12000,7 +12000,7 @@ The Gemara rejects this explanation: **And how can you understand** it that way?
 אִי הָכִי הָא דְּקָתָנֵי עֲלַהּ, ״זֶהוּ קַל וָחוֹמֶר שֶׁאֵין עָלָיו תְּשׁוּבָה״ — מַאי ״אֵין עָלָיו תְּשׁוּבָה״? דַּרְכָּא דְמִלְּתָא הָכִי אִיתָא.
 
 
-The Gemara challenges this: **If so, then that which is taught with regard to** this *halakha* in the *baraita*: **This is an *a fortiori***inference**for which there is no refutation,** meaning that even though logically it would seem correct to be stricter in the case of defecating in a regular bathroom than in the case of urinating in a makeshift bathroom, that is not the ruling, is difficult. According to the distinction suggested above, **what** is the meaning of: **for which there is no refutation? That is the nature of the matter;** men and women need to uncover themselves differently.
+The Gemara challenges this: **If so, then that which is taught with regard to** this *halakha* in the *baraita*: **This is an *a fortiori*** inference **for which there is no refutation,** meaning that even though logically it would seem correct to be stricter in the case of defecating in a regular bathroom than in the case of urinating in a makeshift bathroom, that is not the ruling, is difficult. According to the distinction suggested above, **what** is the meaning of: **for which there is no refutation? That is the nature of the matter;** men and women need to uncover themselves differently.
 
 
 ###### Berakhot 23b:9
@@ -12011,7 +12011,7 @@ The Gemara challenges this: **If so, then that which is taught with regard to** 
 אֶלָּא לָאו, תְּפִילִּין, וּתְיוּבְתָּא דְרָבָא אָמַר רַב שֵׁשֶׁת. תְּיוּבְתָּא.
 
 
-**Rather,**is it **not** so that the *baraita* that states: Matters which I permitted you to do here, I prohibited you from doing there, is referring to **phylacteries,** and the *a fortiori* inference that cannot be refuted is similarly referring to phylacteries. **And the refutation of** that which **Rava says** that **Rav Sheshet**says, that the *baraita* is in accordance with the opinion of Beit Shammai, is indeed **a conclusive refutation.**
+**Rather,** is it **not** so that the *baraita* that states: Matters which I permitted you to do here, I prohibited you from doing there, is referring to **phylacteries,** and the *a fortiori* inference that cannot be refuted is similarly referring to phylacteries. **And the refutation of** that which **Rava says** that **Rav Sheshet** says, that the *baraita* is in accordance with the opinion of Beit Shammai, is indeed **a conclusive refutation.**
 
 
 ###### Berakhot 23b:10
@@ -12622,7 +12622,7 @@ The Gemara responds: This is not a proof, as **he says to him as follows: I do n
 תַּנְיָא כְּוָתֵיהּ דְּרַב הוּנָא, תַּנְיָא כְּוָתֵיהּ דְּרַב חִסְדָּא. תַּנְיָא כְּוָתֵיהּ דְּרַב הוּנָא: הַמְהַלֵּךְ בִּמְבוֹאוֹת הַמְטוּנָּפוֹת — מַנִּיחַ יָדוֹ עַל פִּיו וְיִקְרָא קְרִיאַת שְׁמַע. תַּנְיָא כְּוָתֵיהּ דְּרַב חִסְדָּא: הָיָה מְהַלֵּךְ בִּמְבוֹאוֹת הַמְטוּנָּפוֹת — לֹא יִקְרָא קְרִיאַת שְׁמַע, וְלֹא עוֹד אֶלָּא שֶׁאִם הָיָה קוֹרֵא וּבָא — פּוֹסֵק.
 
 
-The Gemara cites tannaitic sources to corroborate both the lenient and the stringent opinions. **It is taught** in a *baraita* **in accordance with** the opinion **of Rav Huna,**and**it is taught** in a *baraita* **in accordance with** the opinion **of Rav Ḥisda. It is taught** in a *baraita* **in accordance with** the opinion **of Rav Huna: One who was walking in filthy alleyways places his hand over his mouth and recites *Shema*. It is taught** in a *baraita* **in accordance with** the opinion **of Rav Ḥisda: One who was walking in filthy alleyways may not recite *Shema*. Furthermore, if he was in the course of reciting** *Shema* when he reached a filthy alleyway, **he stops** his recitation at that point.
+The Gemara cites tannaitic sources to corroborate both the lenient and the stringent opinions. **It is taught** in a *baraita* **in accordance with** the opinion **of Rav Huna,** and **it is taught** in a *baraita* **in accordance with** the opinion **of Rav Ḥisda. It is taught** in a *baraita* **in accordance with** the opinion **of Rav Huna: One who was walking in filthy alleyways places his hand over his mouth and recites *Shema*. It is taught** in a *baraita* **in accordance with** the opinion **of Rav Ḥisda: One who was walking in filthy alleyways may not recite *Shema*. Furthermore, if he was in the course of reciting** *Shema* when he reached a filthy alleyway, **he stops** his recitation at that point.
 
 
 ###### Berakhot 24b:19
@@ -13335,7 +13335,7 @@ The Gemara asks: **Wasn’t this** already **raised as a dilemma** by **Ravina: 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: בַּעַל קֶרִי, שֶׁרָאָה זִיבָה לְרַבִּי יְהוּדָה מַהוּ? כִּי פָּטַר רַבִּי יְהוּדָה הָתָם בְּזָב שֶׁרָאָה קֶרִי, דְּמֵעִיקָּרָא לָאו בַּר טְבִילָה הוּא. אֲבָל בַּעַל קֶרִי שֶׁרָאָה זִיבָה, דְּמֵעִיקָּרָא בַּר טְבִילָה הוּא מְחַיַּיב, אוֹ דִילְמָא לָא שְׁנָא.
 
 
-**GEMARA:** **A dilemma was raised before** the students of the yeshiva: **One who experienced a seminal emission** and was therefore required to immerse himself, who later **saw a discharge** that rendered him a ***zav*; according to Rabbi Yehuda, what is his legal status?** The Gemara explains the sides of the dilemma: **When,** in our mishna, **Rabbi Yehuda exempted a *zav* who saw a seminal emission** from immersion, that **was because from the outset he was not fit for immersion,** as the immersion would not be effective in purifying him from the impurity of a *zav*; **however, one who experienced a seminal emission,** who later **saw a discharge** that rendered him a ***zav*,** who **was fit for immersion** and only later became impure with the severe impurity of a *zav*, would Rabbi Yehuda **require** immersion? **Or perhaps there is no difference** and he is exempt from immersion in both cases?
+**GEMARA: A dilemma was raised before** the students of the yeshiva: **One who experienced a seminal emission** and was therefore required to immerse himself, who later **saw a discharge** that rendered him a ***zav*; according to Rabbi Yehuda, what is his legal status?** The Gemara explains the sides of the dilemma: **When,** in our mishna, **Rabbi Yehuda exempted a *zav* who saw a seminal emission** from immersion, that **was because from the outset he was not fit for immersion,** as the immersion would not be effective in purifying him from the impurity of a *zav*; **however, one who experienced a seminal emission,** who later **saw a discharge** that rendered him a ***zav*,** who **was fit for immersion** and only later became impure with the severe impurity of a *zav*, would Rabbi Yehuda **require** immersion? **Or perhaps there is no difference** and he is exempt from immersion in both cases?
 
 
 ###### Berakhot 26a:9
@@ -13764,7 +13764,7 @@ Based on this mishna, **Rav Kahana said: The *halakha* is in accordance with** t
 אַתָּה אוֹמֵר בְּאַרְבַּע שָׁעוֹת, אוֹ אֵינוֹ אֶלָּא בְּשֵׁשׁ שָׁעוֹת?! כְּשֶׁהוּא אוֹמֵר ״כְּחֹם הַיּוֹם״, הֲרֵי שֵׁשׁ שָׁעוֹת אָמוּר, הָא מָה אֲנִי מְקַיֵּים ״וְחַם הַשֶּׁמֶשׁ וְנָמָס״ — בְּאַרְבַּע שָׁעוֹת. מַנִּי? לָא רַבִּי יְהוּדָה וְלָא רַבָּנַן. אִי רַבִּי יְהוּדָה עַד אַרְבַּע שָׁעוֹת נָמֵי צַפְרָא הוּא! אִי רַבָּנַן — עַד חֲצוֹת נָמֵי צַפְרָא הוּא.
 
 
-The *baraita*continues: Do **you say** that the time when the sun grew hot was **at four hours, or** perhaps **it was only at six hours** of the day? **When** the verse **says: “In the heat of the day”** (Genesis 18:1), **six hours is** already **mentioned** in the Torah as the heat of the day. **How, then, do I establish** the verse: **“And when the sun grew hot it melted”?** This must refer to an earlier time, **at four hours.** The Gemara asks: **Who** is the *tanna* of this mishna? It is **neither Rabbi Yehuda nor the Sages. If** it was in accordance with the opinion of **Rabbi Yehuda, until four hours is also** considered **morning,** as he holds that the daily morning offering may still be sacrificed then, while here it says that in the morning the manna was gathered and it melted after the morning. **If** it was in accordance with the opinion of **the Rabbis, until noon is also** considered **morning,** since, according to the Sages, the daily morning offering could be sacrificed until noon. Apparently, this is an entirely new position.
+The *baraita* continues: Do **you say** that the time when the sun grew hot was **at four hours, or** perhaps **it was only at six hours** of the day? **When** the verse **says: “In the heat of the day”** (Genesis 18:1), **six hours is** already **mentioned** in the Torah as the heat of the day. **How, then, do I establish** the verse: **“And when the sun grew hot it melted”?** This must refer to an earlier time, **at four hours.** The Gemara asks: **Who** is the *tanna* of this mishna? It is **neither Rabbi Yehuda nor the Sages. If** it was in accordance with the opinion of **Rabbi Yehuda, until four hours is also** considered **morning,** as he holds that the daily morning offering may still be sacrificed then, while here it says that in the morning the manna was gathered and it melted after the morning. **If** it was in accordance with the opinion of **the Rabbis, until noon is also** considered **morning,** since, according to the Sages, the daily morning offering could be sacrificed until noon. Apparently, this is an entirely new position.
 
 
 ###### Berakhot 27a:11
@@ -14353,7 +14353,7 @@ In other words, only one who is part of a congregation is prohibited from prayin
 **גְּמָ׳** תָּנוּ רַבָּנַן: בִּכְנִיסָתוֹ מַהוּ אוֹמֵר? ״יְהִי רָצוֹן מִלְּפָנֶיךָ ה׳ אֱלֹהַי שֶׁלֹּא יֶאֱרַע דְּבַר תַּקָּלָה עַל יָדִי, וְלֹא אֶכָּשֵׁל בִּדְבָר הֲלָכָה, וְיִשְׂמְחוּ בִּי חֲבֵרַי, וְלֹא אוֹמַר עַל טָמֵא טָהוֹר, וְלֹא עַל טָהוֹר טָמֵא. וְלֹא יִכָּשְׁלוּ חֲבֵרַי בִּדְבַר הֲלָכָה, וְאֶשְׂמַח בָּהֶם״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* the complete formula of Rabbi Neḥunya ben Hakana’s prayer: **Upon his entrance, what does he say? May it be Your will, Lord my God, that no mishap** in determining the *halakha* **transpires** caused **by me, and that I not fail in any matter of *halakha*, and that my colleagues,** who together with me engage in clarifying the *halakha,* **will rejoice in me.** He specified: **And that I will neither declare pure that which is impure, nor** declare **impure that which is pure and that my colleagues will not fail in any matter of *halakha*, and that I will rejoice in them.**
+**GEMARA: The Sages taught** in a *baraita* the complete formula of Rabbi Neḥunya ben Hakana’s prayer: **Upon his entrance, what does he say? May it be Your will, Lord my God, that no mishap** in determining the *halakha* **transpires** caused **by me, and that I not fail in any matter of *halakha*, and that my colleagues,** who together with me engage in clarifying the *halakha,* **will rejoice in me.** He specified: **And that I will neither declare pure that which is impure, nor** declare **impure that which is pure and that my colleagues will not fail in any matter of *halakha*, and that I will rejoice in them.**
 
 
 ###### Berakhot 28b:5
@@ -15052,7 +15052,7 @@ One formula for the prayer recited in places of danger is cited in the mishna. A
 אֲמַר לֵיהּ אֵלִיָּהוּ לְרַב יְהוּדָה אֲחוּהּ דְּרַב סַלָּא חֲסִידָא: לָא תִּרְתַּח וְלָא תִּחְטֵי. לָא תִּרְוֵי וְלָא תִּחְטֵי. וּכְשֶׁאַתָּה יוֹצֵא לַדֶּרֶךְ, הִמָּלֵךְ בְּקוֹנְךָ וָצֵא. מַאי הִמָּלֵךְ בְּקוֹנְךָ וָצֵא? אָמַר רַבִּי יַעֲקֹב אָמַר רַב חִסְדָּא: זוֹ תְּפִלַּת הַדֶּרֶךְ. וְאָמַר רַבִּי יַעֲקֹב אָמַר רַב חִסְדָּא: כׇּל הַיּוֹצֵא לַדֶּרֶךְ צָרִיךְ לְהִתְפַּלֵּל תְּפִלַּת הַדֶּרֶךְ.
 
 
-On the topic of prayers recited while traveling and in times of danger, the Gemara discusses the traveler’s prayer. When he appeared to him, **Elijah** the Prophet **said to Rav Yehuda brother of Rav Sala Ḥasida: Do not get angry and you will not sin. Do not get drunk and you will not sin. And when you set out on a journey, consult with your Creator, and** then **set out. The Gemara asks: <b>What**is the meaning of: **Consult with your Creator, and**then **set out?**Rabbi Ya’akov said</b> that **Rav Ḥisda said: That is the traveler’s prayer. And Rabbi Ya’akov said** that **Rav Ḥisda said:** It is not only good advice, but established *halakha* that **anyone who sets out on a journey must recite the traveler’s prayer** prior to embarking on his journey.
+On the topic of prayers recited while traveling and in times of danger, the Gemara discusses the traveler’s prayer. When he appeared to him, **Elijah** the Prophet **said to Rav Yehuda brother of Rav Sala Ḥasida: Do not get angry and you will not sin. Do not get drunk and you will not sin. And when you set out on a journey, consult with your Creator, and** then **set out. The Gemara asks: What** is the meaning of: **Consult with your Creator, and** then **set out?** Rabbi Ya’akov said that **Rav Ḥisda said: That is the traveler’s prayer. And Rabbi Ya’akov said** that **Rav Ḥisda said:** It is not only good advice, but established *halakha* that **anyone who sets out on a journey must recite the traveler’s prayer** prior to embarking on his journey.
 
 
 ###### Berakhot 29b:17
@@ -15270,7 +15270,7 @@ In similar circumstances, **Rav Ashi would pray with the congregation individual
 **מַתְנִי׳** רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: אֵין תְּפִלַּת הַמּוּסָפִין אֶלָּא בְּחֶבֶר עִיר. וַחֲכָמִים אוֹמְרִים: בְּחֶבֶר עִיר וְשֶׁלֹּא בְּחֶבֶר עִיר. רַבִּי יְהוּדָה אוֹמֵר מִשְּׁמוֹ: כׇּל מָקוֹם שֶׁיֵּשׁ שָׁם חֶבֶר עִיר — יָחִיד פָּטוּר מִתְּפִלַּת הַמּוּסָפִין.
 
 
-**MISHNA:** **Rabbi Elazar ben Azarya says: The additional prayer is only** recited **in a city where there is a quorum of ten [*ḥever ir*]. The Rabbis say:** One may recite the additional prayer **with a *ḥever ir* or without a *ḥever ir.* Rabbi Yehuda says** another opinion **in his name,** the name of Rabbi Elazar ben Azarya: **Any place where there is a *ḥever ir*, an individual is** completely **exempt from** reciting **the additional prayer.**
+**MISHNA: Rabbi Elazar ben Azarya says: The additional prayer is only** recited **in a city where there is a quorum of ten [*ḥever ir*]. The Rabbis say:** One may recite the additional prayer **with a *ḥever ir* or without a *ḥever ir.* Rabbi Yehuda says** another opinion **in his name,** the name of Rabbi Elazar ben Azarya: **Any place where there is a *ḥever ir*, an individual is** completely **exempt from** reciting **the additional prayer.**
 
 
 ###### Berakhot 30a:18
@@ -15449,7 +15449,7 @@ May we return unto thee : The morning Tefillah !
 מַתְנִי׳ **אֵין עוֹמְדִין** לְהִתְפַּלֵּל אֶלָּא מִתּוֹךְ כּוֹבֶד רֹאשׁ. חֲסִידִים הָרִאשׁוֹנִים הָיוּ שׁוֹהִין שָׁעָה אַחַת, וּמִתְפַּלְּלִין, כְּדֵי שֶׁיְּכַוְּונוּ לִבָּם לַאֲבִיהֶם שֶׁבַּשָּׁמַיִם. אֲפִילּוּ הַמֶּלֶךְ שׁוֹאֵל בִּשְׁלוֹמוֹ — לֹא יְשִׁיבֶנּוּ, וַאֲפִילּוּ נָחָשׁ כָּרוּךְ עַל עֲקֵבוֹ — לֹא יַפְסִיק.
 
 
-**MISHNA:** **One** may **only stand** and begin to pray **from** an approach of **gravity** and submission. There is a tradition that **the early** generations of **pious** men **would wait one hour,** in order to reach the solemn frame of mind appropriate for prayer, **and** then **pray, so that they would focus their hearts toward their Father in Heaven.** Standing in prayer is standing before God and, as such, **even** if **the king greets him, he should not respond to him; and even if a snake is wrapped on his heel, he should not interrupt** his prayer.
+**MISHNA: One** may **only stand** and begin to pray **from** an approach of **gravity** and submission. There is a tradition that **the early** generations of **pious** men **would wait one hour,** in order to reach the solemn frame of mind appropriate for prayer, **and** then **pray, so that they would focus their hearts toward their Father in Heaven.** Standing in prayer is standing before God and, as such, **even** if **the king greets him, he should not respond to him; and even if a snake is wrapped on his heel, he should not interrupt** his prayer.
 
 
 ###### Berakhot 30b:15
@@ -19105,7 +19105,7 @@ The Gemara concludes: **The *halakha* is in accordance with** the opinion of **M
 פִּלְפְּלֵי, רַב שֵׁשֶׁת אָמַר: ״שֶׁהַכֹּל״, רָבָא אָמַר: לָא כְלוּם. וְאָזְדָא רָבָא לְטַעְמֵיהּ, דְּאָמַר רָבָא: כַּס פִּלְפְּלֵי בְּיוֹמָא דְכִפּוּרֵי — פָּטוּר, כַּס זַנְגְּבִילָא בְּיוֹמָא דְכִפּוּרֵי — פָּטוּר.
 
 
-The question arose with regard to the blessing over **peppers. Rav Sheshet said:** One who eats peppers must recite: **By Whose word all things came to be. Rava said: One** need **not recite** a blessing **at all.** **This is consistent with Rava’s opinion** that eating peppers is not considered eating, **as Rava said: One who chews on peppers on Yom Kippur is exempt, one who chews on ginger on Yom Kippur is exempt.** Eating sharp spices is an uncommon practice, and is therefore not considered to be eating, which is prohibited by Torah law on Yom Kippur.
+The question arose with regard to the blessing over **peppers. Rav Sheshet said:** One who eats peppers must recite: **By Whose word all things came to be. Rava said: One** need **not recite** a blessing **at all. This is consistent with Rava’s opinion** that eating peppers is not considered eating, **as Rava said: One who chews on peppers on Yom Kippur is exempt, one who chews on ginger on Yom Kippur is exempt.** Eating sharp spices is an uncommon practice, and is therefore not considered to be eating, which is prohibited by Torah law on Yom Kippur.
 
 
 ###### Berakhot 36b:15
@@ -20416,7 +20416,7 @@ The Gemara considers **the matter** of Rav’s opinion **itself** and cites the 
 **מַתְנִי׳** וְעַל דָּבָר שֶׁאֵין גִּדּוּלוֹ מִן הָאָרֶץ אוֹמֵר ״שֶׁהַכֹּל נִהְיֶה בִּדְבָרוֹ״. עַל הַחוֹמֶץ וְעַל הַנּוֹבְלוֹת וְעַל הַגּוֹבַאי, אוֹמֵר ״שֶׁהַכֹּל נִהְיֶה בִּדְבָרוֹ״. רַבִּי יְהוּדָה אוֹמֵר: כֹּל שֶׁהוּא מִין קְלָלָה אֵין מְבָרְכִין עָלָיו.
 
 
-**MISHNA:** **And over** a food **item whose growth is not from the ground, one recites: By whose word all things came to be.** And **over vinegar,** wine that fermented and spoiled, **and over *novelot*,** dates that spoiled, **and over locusts, one recites: By whose word all things came to be. Rabbi Yehuda says:** Over **any** food item **that is a type** resulting from a **curse, one does not recite a blessing over it** at all. None of the items listed exist under normal conditions, and they come about as the result of a curse.
+**MISHNA: And over** a food **item whose growth is not from the ground, one recites: By whose word all things came to be.** And **over vinegar,** wine that fermented and spoiled, **and over *novelot*,** dates that spoiled, **and over locusts, one recites: By whose word all things came to be. Rabbi Yehuda says:** Over **any** food item **that is a type** resulting from a **curse, one does not recite a blessing over it** at all. None of the items listed exist under normal conditions, and they come about as the result of a curse.
 
 
 ###### Berakhot 40b:13
@@ -20438,7 +20438,7 @@ On a different note: If there were **many types** of food **before him,** over w
 **גְּמָ׳** תָּנוּ רַבָּנַן: עַל דָּבָר שֶׁאֵין גִּדּוּלוֹ מִן הָאָרֶץ, כְּגוֹן בְּשַׂר בְּהֵמוֹת חַיּוֹת וְעוֹפוֹת וְדָגִים אוֹמֵר ״שֶׁהַכֹּל נִהְיֶה בִּדְבָרוֹ״. עַל הֶחָלָב וְעַל הַבֵּיצִים וְעַל הַגְּבִינָה אוֹמֵר ״שֶׁהַכֹּל״. עַל הַפַּת שֶׁעִפְּשָׁה, וְעַל הַיַּיִן שֶׁהִקְרִים, וְעַל הַתַּבְשִׁיל שֶׁעִבֵּר צוּרָתוֹ אוֹמֵר ״שֶׁהַכֹּל״. עַל הַמֶּלַח וְעַל הַזָּמִית וְעַל כְּמֵהִין וּפִטְרִיּוֹת אוֹמֵר ״שֶׁהַכֹּל״. לְמֵימְרָא דִּכְמֵהִין וּפִטְרִיּוֹת לָאו גִּדּוּלֵי קַרְקַע נִינְהוּ? וְהָתַנְיָא הַנּוֹדֵר מִפֵּירוֹת הָאָרֶץ — אָסוּר בְּפֵירוֹת הָאָרֶץ, וּמוּתָּר בִּכְמֵהִין וּפִטְרִיּוֹת, וְאִם אָמַר ״כׇּל גִּדּוּלֵי קַרְקַע עָלַי״ — אָסוּר אַף בִּכְמֵהִין וּפִטְרִיּוֹת.
 
 
-**GEMARA:** **The Sages taught: Over a** food **item whose growth is not from the earth, for example, meat from domesticated animals, non-domesticated animals, and fowl and fish, one recites: By whose word all things came to be.** So too, **over milk, and over eggs, and over cheese, one recites:** By whose word **all things** came to be. This is not only true with regard to items that come from animals, but **over moldy bread, and over wine that fermented slightly, and over a cooked dish that spoiled, one recites: By whose word all things came to be,** because the designated blessing is inappropriate for food that is partially spoiled. Similarly, **over salt and over brine, and over truffles and mushrooms, one recites: By whose word all things came to be.** The Gemara asks: **Is this to say** that **truffles and mushrooms are not** items **that grow from the ground? Wasn’t it taught** in a *baraita*: **One who vows** not to eat **from the fruit of the earth is forbidden** to eat all **fruit of the earth;** however, he **is permitted** to eat **truffles and mushrooms.** And **if he said: All** items **that grow from the ground** are forbidden **to me, he is forbidden** to eat **even truffles and mushrooms.** Apparently, truffles and mushrooms are items that grow from the ground.
+**GEMARA: The Sages taught: Over a** food **item whose growth is not from the earth, for example, meat from domesticated animals, non-domesticated animals, and fowl and fish, one recites: By whose word all things came to be.** So too, **over milk, and over eggs, and over cheese, one recites:** By whose word **all things** came to be. This is not only true with regard to items that come from animals, but **over moldy bread, and over wine that fermented slightly, and over a cooked dish that spoiled, one recites: By whose word all things came to be,** because the designated blessing is inappropriate for food that is partially spoiled. Similarly, **over salt and over brine, and over truffles and mushrooms, one recites: By whose word all things came to be.** The Gemara asks: **Is this to say** that **truffles and mushrooms are not** items **that grow from the ground? Wasn’t it taught** in a *baraita*: **One who vows** not to eat **from the fruit of the earth is forbidden** to eat all **fruit of the earth;** however, he **is permitted** to eat **truffles and mushrooms.** And **if he said: All** items **that grow from the ground** are forbidden **to me, he is forbidden** to eat **even truffles and mushrooms.** Apparently, truffles and mushrooms are items that grow from the ground.
 
 
 ###### Berakhot 40b:15
@@ -21168,7 +21168,7 @@ We learned in the mishna: If **wine came before them during the meal,** each and
 וְהוּא אוֹמֵר עַל הַמּוּגְמָר כּוּ׳. מִדְּקָתָנֵי ״וְהוּא אוֹמֵר עַל הַמּוּגְמָר״, מִכְלָל דְּאִיכָּא עֲדִיף מִינֵּיהּ, וְאַמַּאי!
 
 
-The mishna teaches: **And he,** who recited the blessing over the wine, also **recites** the blessing **over the incense,** although they bring the incense only after the meal. The Gemara asks: **From** the fact **that**the mishna**teaches: And he recites** the blessing **over the incense, it can be inferred** that **there is** someone who should **take precedence over him,** to recite the blessing. That is why the mishna must emphasize that it is he who recites the blessing. **And** **why** does the one who recited the blessing over the wine nevertheless recite the blessing over the incense?
+The mishna teaches: **And he,** who recited the blessing over the wine, also **recites** the blessing **over the incense,** although they bring the incense only after the meal. The Gemara asks: **From** the fact **that** the mishna **teaches: And he recites** the blessing **over the incense, it can be inferred** that **there is** someone who should **take precedence over him,** to recite the blessing. That is why the mishna must emphasize that it is he who recites the blessing. **And why** does the one who recited the blessing over the wine nevertheless recite the blessing over the incense?
 
 
 ###### Berakhot 43a:11
@@ -21190,7 +21190,7 @@ The Gemara responds: **Since he washed his hands first after** the meal, prior t
 מְסַיַּיע לֵיהּ לְרַב, דְּאָמַר רַב חִיָּיא בַּר אָשֵׁי אָמַר רַב: הַנּוֹטֵל יָדָיו תְּחִלָּה בָּאַחֲרוֹנָה — הוּא מְזוּמָּן לַבְּרָכָה. רַב וְרַבִּי חִיָּיא הֲווֹ יָתְבִי קַמֵּיהּ דְּרַבִּי בִּסְעוֹדְתָּא. אֲמַר לֵיהּ רַבִּי לְרַב: קוּם מְשִׁי יְדָךְ. חַזְיֵיהּ דַּהֲוָה מְרַתֵּת. אֲמַר לֵיהּ רַבִּי חִיָּיא: בַּר פַּחֲתֵי, עַיֵּין בְּבִרְכַּת מְזוֹנָא קָאָמַר לָךְ.
 
 
-The Gemara comments: This **supports** the opinion **of Rav, as Rav Ḥiyya bar Ashi says** that **Rav says: He who washes his hands first after** the meal **is designated to recite the blessing** of Grace after Meals. Evidently, being given priority in performing one mitzva related to the meal results in that same person being given priority with regard to other *mitzvot* related to the meal. The Gemara relates: **Rav and Rabbi Ḥiyya were seated before Rabbi Yehuda HaNasi at a meal. Rabbi** Yehuda HaNasi **said to Rav: Stand and wash your hands.** Rabbi Ḥiyya **saw** that Rav **was trembling,** as Rav thought that Rabbi Yehuda HaNasi was criticizing him for eating too much or for having dirty hands. **Rabbi Ḥiyya said** to Rav: **Son of noblemen, he is telling you**to**review Grace after Meals.** As you will be the one reciting Grace after Meals, he told you to wash your hands first.
+The Gemara comments: This **supports** the opinion **of Rav, as Rav Ḥiyya bar Ashi says** that **Rav says: He who washes his hands first after** the meal **is designated to recite the blessing** of Grace after Meals. Evidently, being given priority in performing one mitzva related to the meal results in that same person being given priority with regard to other *mitzvot* related to the meal. The Gemara relates: **Rav and Rabbi Ḥiyya were seated before Rabbi Yehuda HaNasi at a meal. Rabbi** Yehuda HaNasi **said to Rav: Stand and wash your hands.** Rabbi Ḥiyya **saw** that Rav **was trembling,** as Rav thought that Rabbi Yehuda HaNasi was criticizing him for eating too much or for having dirty hands. **Rabbi Ḥiyya said** to Rav: **Son of noblemen, he is telling you** to **review Grace after Meals.** As you will be the one reciting Grace after Meals, he told you to wash your hands first.
 
 
 ###### Berakhot 43a:13
@@ -21581,7 +21581,7 @@ On the topic of salted food, **Rav said: Any meal in which there is no salt is n
 **מַתְנִי׳** אָכַל עֲנָבִים וּתְאֵנִים וְרִמּוֹנִים — מְבָרֵךְ אַחֲרֵיהֶם שָׁלֹשׁ בְּרָכוֹת, דִּבְרֵי רַבָּן גַּמְלִיאֵל. וַחֲכָמִים אוֹמְרִים: בְּרָכָה אַחַת מֵעֵין שָׁלֹשׁ. רַבִּי עֲקִיבָא אוֹמֵר: אֲפִילּוּ אָכַל שֶׁלֶק וְהוּא מְזוֹנוֹ — מְבָרֵךְ עָלָיו שָׁלֹשׁ בְּרָכוֹת. הַשּׁוֹתֶה מַיִם לִצְמָאוֹ — מְבָרֵךְ ״שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ״. רַבִּי טַרְפוֹן אוֹמֵר: ״בּוֹרֵא נְפָשׁוֹת רַבּוֹת וְחֶסְרוֹנָן״.
 
 
-**MISHNA:** **One who ate** from the fruit for which Eretz Yisrael was praised, **grapes and figs and pomegranates, recites** the **three blessings** of Grace after Meals, as he would after eating bread; this is **the statement of Rabban Gamliel. And the Rabbis say:** One need only recite **one blessing abridged from** the **three** blessings of Grace after Meals. **Rabbi Akiva says:** The three blessings of Grace after Meals are not restricted to bread; rather, **even** if **one ate boiled vegetables, but it is his** primary **sustenance, he recites** the **three blessings** of Grace after Meals. Additionally: **One who drinks water** to quench **his thirst recites: By whose word all things came to be. Rabbi Tarfon says:** He recites: **Who creates the many forms of life and their needs.**
+**MISHNA: One who ate** from the fruit for which Eretz Yisrael was praised, **grapes and figs and pomegranates, recites** the **three blessings** of Grace after Meals, as he would after eating bread; this is **the statement of Rabban Gamliel. And the Rabbis say:** One need only recite **one blessing abridged from** the **three** blessings of Grace after Meals. **Rabbi Akiva says:** The three blessings of Grace after Meals are not restricted to bread; rather, **even** if **one ate boiled vegetables, but it is his** primary **sustenance, he recites** the **three blessings** of Grace after Meals. Additionally: **One who drinks water** to quench **his thirst recites: By whose word all things came to be. Rabbi Tarfon says:** He recites: **Who creates the many forms of life and their needs.**
 
 
 ###### Berakhot 44a:9
@@ -22081,7 +22081,7 @@ Similarly, **Rabbi Shimon ben Pazi said: From where** is it derived **that the t
 אִתְּמַר: שְׁנַיִם שֶׁאָכְלוּ כְּאַחַת, פְּלִיגִי רַב וְרַבִּי יוֹחָנָן. חַד אָמַר: אִם רָצוּ לְזַמֵּן — מְזַמְּנִין, וְחַד אָמַר: אִם רָצוּ לְזַמֵּן — אֵין מְזַמְּנִין.
 
 
-The mishna rules that three who ate as one are required to join together and recite Grace after Meals. The Gemara discusses this *halakha* further: **It was stated: Two who ate as one** and wish to join together in a *zimmun*, although they are under no obligation, are they permitted to do so?**Rav and Rabbi Yoḥanan disagreed: One said: If they wanted to join together, they may form a *zimmun*. The other said:** Even **if they wanted to join together, they may not form a *zimmun*.**
+The mishna rules that three who ate as one are required to join together and recite Grace after Meals. The Gemara discusses this *halakha* further: **It was stated: Two who ate as one** and wish to join together in a *zimmun*, although they are under no obligation, are they permitted to do so? **Rav and Rabbi Yoḥanan disagreed: One said: If they wanted to join together, they may form a *zimmun*. The other said:** Even **if they wanted to join together, they may not form a *zimmun*.**
 
 
 ###### Berakhot 45a:11
@@ -22172,7 +22172,7 @@ in the case of a waiter, **because from the outset, they prefer to establish** t
 תָּא שְׁמַע: נָשִׁים מְזַמְּנוֹת לְעַצְמָן, וַעֲבָדִים מְזַמְּנִים לְעַצְמָן, נָשִׁים וַעֲבָדִים וּקְטַנִּים אִם רָצוּ לְזַמֵּן — אֵין מְזַמְּנִין. וְהָא נָשִׁים אֲפִילּוּ מְאָה וְהָא מְאָה נָשֵׁי כִּתְרֵי גַּבְרֵי דָּמְיָין, וְקָתָנֵי נָשִׁים מְזַמְּנוֹת לְעַצְמָן וַעֲבָדִים מְזַמְּנִין לְעַצְמָן!
 
 
-The Gemara cites yet another proof. **Come and hear: Women form a *zimmun* for themselves and slaves form a *zimmun* for themselves;** however, **women, slaves, and minors,** even **if they wish to form a *zimmun*** together, **they may not form a *zimmun*. <b>But aren’t one hundred women** considered **the equivalent of two men,** in that they cannot constitute a prayer quorum? **And** yet, the *baraita* **teaches** that **women form a *zimmun* for themselves and**Canaanite**slaves form a *zimmun* for themselves**. Apparently, like women, two men can form a *zimmun* on their own.</b>
+The Gemara cites yet another proof. **Come and hear: Women form a *zimmun* for themselves and slaves form a *zimmun* for themselves;** however, **women, slaves, and minors,** even **if they wish to form a *zimmun*** together, **they may not form a *zimmun*. But aren’t one hundred women** considered **the equivalent of two men,** in that they cannot constitute a prayer quorum? **And** yet, the *baraita* **teaches** that **women form a *zimmun* for themselves and** Canaanite **slaves form a *zimmun* for themselves**. Apparently, like women, two men can form a *zimmun* on their own.
 
 
 ###### Berakhot 45b:3
@@ -22304,7 +22304,7 @@ The Gemara now explains **the matter** of Rav’s statement **itself: Rav Dimi b
 וְהִלְכְתָא כְּמָר זוּטְרָא. מַאי טַעְמָא? — כֵּיוָן דְּבָעֵי לְאַדְכּוֹרֵי שֵׁם שָׁמַיִם — בְּצִיר מֵעֲשָׂרָה לָאו אוֹרַח אַרְעָא.
 
 
-The Gemara concludes: **And the *halakha* is in accordance with** the opinion of **Mar Zutra. <b>What**is**the reason? Because**in****a *zimmun* of ten **they need to mention the Name of Heaven,**and****it is**not proper conduct**to invoke the Name of Heaven with **fewer than ten** people present.</b>
+The Gemara concludes: **And the *halakha* is in accordance with** the opinion of **Mar Zutra. What** is **the reason? Because** in a *zimmun* of ten **they need to mention the Name of Heaven,** and it is **not proper conduct** to invoke the Name of Heaven with **fewer than ten** people present.
 
 
 ###### Berakhot 45b:15
@@ -23003,7 +23003,7 @@ The Gemara offers several answers: **Abaye said:** The mishna is referring to a 
 תָּנוּ רַבָּנַן: אֵיזֶהוּ עַם הָאָרֶץ? — כֹּל שֶׁאֵינוֹ קוֹרֵא קְרִיאַת שְׁמַע עַרְבִית וְשַׁחֲרִית, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: כֹּל שֶׁאֵינוֹ מַנִּיחַ תְּפִילִּין. בֶּן עַזַּאי אוֹמֵר: כֹּל שֶׁאֵין לוֹ צִיצִית בְּבִגְדוֹ. רַבִּי נָתָן אוֹמֵר: כֹּל שֶׁאֵין מְזוּזָה עַל פִּתְחוֹ. רַבִּי נָתָן בַּר יוֹסֵף אוֹמֵר: כֹּל שֶׁיֵּשׁ לוֹ בָּנִים וְאֵינוֹ מְגַדְּלָם לְתַלְמוּד תּוֹרָה. אֲחֵרִים אוֹמְרִים: אֲפִילּוּ קָרָא וְשָׁנָה וְלֹא שִׁמֵּשׁ תַּלְמִידֵי חֲכָמִים הֲרֵי זֶה עַם הָאָרֶץ. אָמַר רַב הוּנָא: הֲלָכָה כַּאֲחֵרִים.
 
 
-The Gemara cites a *baraita* with additional opinions with regard to the defining characteristics of an *am ha’aretz*: **The Sages taught: Who is an *am ha’aretz*? One who does not recite *Shema* in the evening and morning. This is <b>the statement of Rabbi Eliezer.** Rabbi Yehoshua says:</b> An *am ha’aretz* is **one who does not don phylacteries. Ben Azzai says:** An *am ha’aretz* is **one who does not have ritual fringes on his garment. Rabbi Natan says:** An *am ha’aretz* is **one who does not have a *mezuza* on his doorway. Rabbi Natan bar Yosef says:** An *am ha’aretz* is **one who has children but** who does not want them to study Torah, so he **does not raise them to** engage in **Torah study. *Aḥerim* say: Even if one read the Bible and studied Mishna and did not serve Torah scholars** to learn from them the meaning of the Torah that he studied, **that is an *am ha’aretz*. Rav Huna said: The *halakha* is in accordance with** the opinion of ***Aḥerim*.**
+The Gemara cites a *baraita* with additional opinions with regard to the defining characteristics of an *am ha’aretz*: **The Sages taught: Who is an *am ha’aretz*? One who does not recite *Shema* in the evening and morning. This is the statement of Rabbi Eliezer.** Rabbi Yehoshua says: An *am ha’aretz* is **one who does not don phylacteries. Ben Azzai says:** An *am ha’aretz* is **one who does not have ritual fringes on his garment. Rabbi Natan says:** An *am ha’aretz* is **one who does not have a *mezuza* on his doorway. Rabbi Natan bar Yosef says:** An *am ha’aretz* is **one who has children but** who does not want them to study Torah, so he **does not raise them to** engage in **Torah study. *Aḥerim* say: Even if one read the Bible and studied Mishna and did not serve Torah scholars** to learn from them the meaning of the Torah that he studied, **that is an *am ha’aretz*. Rav Huna said: The *halakha* is in accordance with** the opinion of ***Aḥerim*.**
 
 
 ###### Berakhot 47b:7
@@ -23857,7 +23857,7 @@ On a similar note, **Rabbi Yosei HaGelili says: According to the size of the cro
 **גְּמָ׳** אָמַר שְׁמוּאֵל: לְעוֹלָם אַל יוֹצִיא אָדָם אֶת עַצְמוֹ מִן הַכְּלָל.
 
 
-**GEMARA:** **Shmuel said: One should never exclude himself from the collective.**
+**GEMARA: Shmuel said: One should never exclude himself from the collective.**
 
 
 ###### Berakhot 49b:17
@@ -24014,7 +24014,7 @@ We learned in our mishna with regard to the formula of *zimmun*: This formula is
 אָמַר רַבִּי עֲקִיבָא: מַה מָּצִינוּ בְּבֵית הַכְּנֶסֶת וְכוּ׳. וְרַבִּי עֲקִיבָא, הַאי קְרָא דְּרַבִּי יוֹסֵי הַגְּלִילִי מַאי עָבֵיד לֵיהּ? מִיבְּעֵי לֵיהּ לְכִדְתַנְיָא, הָיָה רַבִּי מֵאִיר אוֹמֵר: מִנַּיִן שֶׁאֲפִילּוּ עוּבָּרִין שֶׁבִּמְעֵי אִמָּן אָמְרוּ שִׁירָה עַל הַיָּם — שֶׁנֶּאֱמַר: ״בְּמַקְהֵלוֹת בָּרְכוּ אֱלֹהִים ה׳ מִמְּקוֹר יִשְׂרָאֵל״. וְאִידַּךְ? מִ״מְּקוֹר״ נָפְקָא.
 
 
-We also learned in our mishna that **Rabbi Akiva said** that there are no distinctions based on the size of the crowd: **What do we find in the synagogue?** Both when there are many and when there are few, as long as there is a quorum of ten, the prayer leader says: Bless the Lord. In the case of Grace after Meals as well, the formula remains the same regardless of the number of people participating in the *zimmun*. The Gemara asks: **And Rabbi Akiva, what does he do with that verse** cited by **Rabbi Yosei HaGelili?** The Gemara answers: **He needs it to** derive **that which was taught** in a *baraita*: **Rabbi Meir says: From where** is it derived **that even fetuses in their mother’s womb recited** the **song at the** Red **Sea? As it is stated** in the chapter of Psalms that describes the exodus from Egypt: **“In assemblies, bless God, the Lord, from the source of Israel,”** and fetuses are included in these assemblies. The Gemara asks: **And** from where does **the other** Sage, Rabbi Yosei HaGelili, derive the matter of the singing of the fetuses? The Gemara answers: **He derives** it **from**“from**the source** of Israel,” which he interprets as an allusion to the womb.
+We also learned in our mishna that **Rabbi Akiva said** that there are no distinctions based on the size of the crowd: **What do we find in the synagogue?** Both when there are many and when there are few, as long as there is a quorum of ten, the prayer leader says: Bless the Lord. In the case of Grace after Meals as well, the formula remains the same regardless of the number of people participating in the *zimmun*. The Gemara asks: **And Rabbi Akiva, what does he do with that verse** cited by **Rabbi Yosei HaGelili?** The Gemara answers: **He needs it to** derive **that which was taught** in a *baraita*: **Rabbi Meir says: From where** is it derived **that even fetuses in their mother’s womb recited** the **song at the** Red **Sea? As it is stated** in the chapter of Psalms that describes the exodus from Egypt: **“In assemblies, bless God, the Lord, from the source of Israel,”** and fetuses are included in these assemblies. The Gemara asks: **And** from where does **the other** Sage, Rabbi Yosei HaGelili, derive the matter of the singing of the fetuses? The Gemara answers: **He derives** it **from** “from **the source** of Israel,” which he interprets as an allusion to the womb.
 
 
 ###### Berakhot 50a:13
@@ -24069,7 +24069,7 @@ The mishna states that Rabbi Akiva holds that in the synagogue, one recites: Ble
 **מַתְנִי׳** שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת — אֵינָן רַשָּׁאִין לֵיחָלֵק. וְכֵן אַרְבָּעָה, וְכֵן חֲמִשָּׁה. שִׁשָּׁה — נֶחְלָקִין, עַד עֲשָׂרָה. וַעֲשָׂרָה — אֵין נֶחֱלָקִין, עַד עֶשְׂרִים.
 
 
-**MISHNA:** **Three** people **who ate as one are not permitted to divide** and recite Grace after Meals individually; rather, they recite the *zimmun* together. **And the same** is true of **four** who ate together, **and the same** is true of **five.** However, a group of **six, up to** but not including **ten** people who ate as one, **may divide** into two groups, each reciting its own *zimmun*. **And** a group of **ten may not divide** into two groups **until there are twenty** people present. The general principle is that a group may not divide unless the smaller groups will be able to recite the same *zimmun* formula that the whole group would have recited.
+**MISHNA: Three** people **who ate as one are not permitted to divide** and recite Grace after Meals individually; rather, they recite the *zimmun* together. **And the same** is true of **four** who ate together, **and the same** is true of **five.** However, a group of **six, up to** but not including **ten** people who ate as one, **may divide** into two groups, each reciting its own *zimmun*. **And** a group of **ten may not divide** into two groups **until there are twenty** people present. The general principle is that a group may not divide unless the smaller groups will be able to recite the same *zimmun* formula that the whole group would have recited.
 
 
 ###### Berakhot 50a:18
@@ -24683,7 +24683,7 @@ May we return unto thee : Three who ate !
 מַתְנִי׳ **אֵלּוּ דְּבָרִים** שֶׁבֵּין בֵּית שַׁמַּאי וּבֵין בֵּית הִלֵּל בַּסְּעוּדָה: בֵּית שַׁמַּאי אוֹמְרִים: מְבָרֵךְ עַל הַיּוֹם, וְאַחַר כָּךְ מְבָרֵךְ עַל הַיַּיִן. וּבֵית הִלֵּל אוֹמְרִים: מְבָרֵךְ עַל הַיַּיִן וְאַחַר כָּךְ מְבָרֵךְ עַל הַיּוֹם.
 
 
-**MISHNA:** **These** are the **matters** of dispute **between Beit Shammai and Beit Hillel with regard to** the *halakhot* of **a meal:** One dispute concerns the order of blessings in *kiddush*. **Beit Shammai say:** When one recites *kiddush* over wine, **one recites a blessing over the** sanctification of the **day and recites a blessing over the wine thereafter. And Beit Hillel say: One recites a blessing over the wine and recites a blessing over the day thereafter.**
+**MISHNA: These** are the **matters** of dispute **between Beit Shammai and Beit Hillel with regard to** the *halakhot* of **a meal:** One dispute concerns the order of blessings in *kiddush*. **Beit Shammai say:** When one recites *kiddush* over wine, **one recites a blessing over the** sanctification of the **day and recites a blessing over the wine thereafter. And Beit Hillel say: One recites a blessing over the wine and recites a blessing over the day thereafter.**
 
 
 ###### Berakhot 51b:12
@@ -24793,7 +24793,7 @@ The mishna cites an additional dispute: **One who ate and forgot and did not rec
 **גְּמָ׳** תָּנוּ רַבָּנַן: דְּבָרִים שֶׁבֵּין בֵּית שַׁמַּאי וּבֵית הִלֵּל בִּסְעוּדָה. בֵּית שַׁמַּאי אוֹמְרִים: מְבָרֵךְ עַל הַיּוֹם וְאַחַר כָּךְ מְבָרֵךְ עַל הַיַּיִן. שֶׁהַיּוֹם גּוֹרֵם לַיַּיִן שֶׁיָּבֹא, וּכְבָר קָדַשׁ הַיּוֹם וַעֲדַיִין יַיִן לֹא בָּא.
 
 
-**GEMARA:** **The Sages taught** in a *Tosefta*: These are the **matters** of dispute **between Beit Shammai and Beit Hillel with regard to** the *halakhot* of **a meal: Beit Shammai say:** When one recites *kiddush* over wine, **one recites a blessing over the** sanctification of the **day and recites a blessing over the wine thereafter as the day causes the wine to come** before the meal. And Beit Shammai offer an additional reason: **The day has** already **been sanctified and the wine has not yet come.** Since Shabbat was sanctified first, it should likewise be mentioned first.
+**GEMARA: The Sages taught** in a *Tosefta*: These are the **matters** of dispute **between Beit Shammai and Beit Hillel with regard to** the *halakhot* of **a meal: Beit Shammai say:** When one recites *kiddush* over wine, **one recites a blessing over the** sanctification of the **day and recites a blessing over the wine thereafter as the day causes the wine to come** before the meal. And Beit Shammai offer an additional reason: **The day has** already **been sanctified and the wine has not yet come.** Since Shabbat was sanctified first, it should likewise be mentioned first.
 
 
 ###### Berakhot 51b:22
@@ -25828,7 +25828,7 @@ We learned in the mishna: **And one does not recite the blessing over the candle
 אָמַר רַב יְהוּדָה אָמַר רַב: לֹא ״יֵאוֹתוּ״ יֵאוֹתוּ מַמָּשׁ, אֶלָּא כׇּל שֶׁאִילּוּ עוֹמֵד בְּקָרוֹב וּמִשְׁתַּמֵּשׁ לְאוֹרָהּ, וַאֲפִילּוּ בְּרִיחוּק מָקוֹם. וְכֵן אָמַר רַב אָשֵׁי: בְּרִיחוּק מָקוֹם שָׁנִינוּ.
 
 
-**Rav Yehuda says**that **Rav says: Derives benefit does not**mean that the one reciting the blessing must**actually derive benefit**from the light of the candle. **Rather, as long as if one were to stand close**to the candle **he could utilize its light,**if he sees it he may recite a blessing over it, **even**if he is now standing **at a distance.**
+**Rav Yehuda says** that **Rav says: Derives benefit does not** mean that the one reciting the blessing must **actually derive benefit** from the light of the candle. **Rather, as long as if one were to stand close** to the candle **he could utilize its light,** if he sees it he may recite a blessing over it, **even** if he is now standing **at a distance.**
 
 
 ###### Berakhot 53b:3
@@ -26185,7 +26185,7 @@ May we return unto thee : The following are the points of variance !
 
 This mishna, which includes all of this chapter’s *mishnayot*, contains a series of blessings and *halakhot* that are not recited at specific times, but rather in response to various experiences and events. 
 
-**MISHNA:<strong> One who sees a place where miracles occurred on Israel’s behalf recites: Blessed…Who performed miracles for our forefathers in this place. One who sees a place from which idolatry was eradicated recites: Blessed…Who eradicated idolatry from our land.**</strong>
+**MISHNA: One who sees a place where miracles occurred on Israel’s behalf recites: Blessed…Who performed miracles for our forefathers in this place. One who sees a place from which idolatry was eradicated recites: Blessed…Who eradicated idolatry from our land.**
 
 
 ###### Berakhot 54a:2
@@ -29547,7 +29547,7 @@ With regard to the verse: **“And brought her unto the man”** (Genesis 2:22),
 וּלְמַאן דְּאָמַר ״פַּרְצוּף״, הֵי מִינַּיְיהוּ סַגִּי בְּרֵישָׁא? אָמַר רַב נַחְמָן בַּר יִצְחָק: מִסְתַּבְּרָא דְּגַבְרָא סַגִּי בְּרֵישָׁא. דְּתַנְיָא: לֹא יְהַלֵּךְ אָדָם אֲחוֹרֵי אִשָּׁה בַּדֶּרֶךְ, וַאֲפִילּוּ אִשְׁתּוֹ. נִזְדַּמְּנָה לוֹ עַל הַגֶּשֶׁר — יְסַלְּקֶנָּה לִצְדָדִין. וְכׇל הָעוֹבֵר אֲחוֹרֵי אִשָּׁה בַּנָּהָר — אֵין לוֹ חֵלֶק לְעוֹלָם הַבָּא.
 
 
-The Gemara asks: **And according to the one who said** that Eve was a **face** or side of Adam, **which one of them walked in front? Rav Naḥman bar Yitzḥak said: It is reasonable** to say **that the man walked in front, as it is taught** in a *baraita*: **A man should not walk behind a woman on a path,** as he will look at her constantly, **even if it is his wife.** If a woman**happens upon him along a bridge, he should** walk quickly in order to **move her to** the **sides** so that she will not walk in front of him. **And anyone who walks behind a woman in a river** in order to see her exposed skin when she lifts her clothing as she passes through the water **has no portion in the World-to-Come.**
+The Gemara asks: **And according to the one who said** that Eve was a **face** or side of Adam, **which one of them walked in front? Rav Naḥman bar Yitzḥak said: It is reasonable** to say **that the man walked in front, as it is taught** in a *baraita*: **A man should not walk behind a woman on a path,** as he will look at her constantly, **even if it is his wife.** If a woman **happens upon him along a bridge, he should** walk quickly in order to **move her to** the **sides** so that she will not walk in front of him. **And anyone who walks behind a woman in a river** in order to see her exposed skin when she lifts her clothing as she passes through the water **has no portion in the World-to-Come.**
 
 
 ###### Berakhot 61a:21
@@ -29580,7 +29580,7 @@ The Gemara asks: **And according to the one who said** that Eve was a **face** o
 מַתְקִיף לַהּ רַב נַחְמָן בַּר יִצְחָק: אֶלָּא מֵעַתָּה, גַּבֵּי אֶלְקָנָה, דִּכְתִיב: ״וַיֵּלֶךְ אֶלְקָנָה אַחֲרֵי אִשְׁתּוֹ״, וְגַבֵּי אֱלִישָׁע, דִּכְתִיב: ״וַיָּקׇם וַיֵּלֶךְ אַחֲרֶיהָ״, הָכִי נָמֵי אַחֲרֶיהָ מַמָּשׁ? אֶלָּא אַחֲרֵי דְבָרֶיהָ וְאַחֲרֵי עֲצָתָהּ, הָכָא נָמֵי אַחֲרֵי דְבָרֶיהָ וְאַחֲרֵי עֲצָתָהּ.
 
 
-**Rav Naḥman bar Yitzḥak strongly objects to this: If that is so** that you understand the verse literally, what do you say about the verse **with regard to Elkana,** the father of the prophet Samuel, **as it is written: “And Elkana walked after his wife,”** and what of the verse **with regard to** the prophet **Elisha, as it is written: “And he arose and followed her”** (II Kings 4:30)? **Does** this verse **mean** that he **literally walked after her? Rather,** certainly this verse means that **he followed her words and advice.** **Here, too,** then the verse concerning Manoah may be similarly interpreted; he **followed** his wife’s **words** **and followed her advice,** and did not literally walk behind her.
+**Rav Naḥman bar Yitzḥak strongly objects to this: If that is so** that you understand the verse literally, what do you say about the verse **with regard to Elkana,** the father of the prophet Samuel, **as it is written: “And Elkana walked after his wife,”** and what of the verse **with regard to** the prophet **Elisha, as it is written: “And he arose and followed her”** (II Kings 4:30)? **Does** this verse **mean** that he **literally walked after her? Rather,** certainly this verse means that **he followed her words and advice. Here, too,** then the verse concerning Manoah may be similarly interpreted; he **followed** his wife’s **words and followed her advice,** and did not literally walk behind her.
 
 
 ###### Berakhot 61a:24
@@ -30265,7 +30265,7 @@ On a parallel note, it is said: **“The Lord beheld, and He repented him** of t
 פְּלִיגִי בָּהּ רַבִּי יַעֲקֹב בַּר אִידֵּי וְרַבִּי שְׁמוּאֵל בַּר נַחְמָנִי. חַד אָמַר כֶּסֶף הַכִּפּוּרִים רָאָה, וְחַד אָמַר בֵּית הַמִּקְדָּשׁ רָאָה. וּמִסְתַּבְּרָא כְּמַאן דְּאָמַר בֵּית הַמִּקְדָּשׁ רָאָה, שֶׁנֶּאֱמַר: ״אֲשֶׁר יֵאָמֵר הַיּוֹם בְּהַר ה׳ יֵרָאֶה״.
 
 
-Additional *amora’im*, **Rabbi Ya’akov bar Idi and Rabbi Shmuel bar Naḥmani, differed** in their opinions of what God saw. **One said: He saw the money of atonement, and one said: He saw the Temple. And**it**stands to reason like the one who says**that**he saw the Temple, as it is stated:** “And Abraham called the name of that place: The Lord will see; **as it is said to this day: On the mount where the Lord is seen”** (Genesis 22:14); generations later, they will recall the initial revelation on Mount Moria, as the angel also appeared to David on this mountain.
+Additional *amora’im*, **Rabbi Ya’akov bar Idi and Rabbi Shmuel bar Naḥmani, differed** in their opinions of what God saw. **One said: He saw the money of atonement, and one said: He saw the Temple. And** it **stands to reason like the one who says** that **he saw the Temple, as it is stated:** “And Abraham called the name of that place: The Lord will see; **as it is said to this day: On the mount where the Lord is seen”** (Genesis 22:14); generations later, they will recall the initial revelation on Mount Moria, as the angel also appeared to David on this mountain.
 
 
 ###### Berakhot 62b:18

@@ -27,8 +27,8 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/11:5:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/11:5:1)
 
 
-**ויראה**
-**לי שלא גזרו עליו אלא כדי שלא יערבוהו עם בשר הקדש וכו'.**
+**ויראה** 
+ **לי שלא גזרו עליו אלא כדי שלא יערבוהו עם בשר הקדש וכו'.**
 
 
 
@@ -42,6 +42,6 @@ Version (He): Friedberg Edition (Segments: 2, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/14:4:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Other%20Sources%20of%20Defilement/r/14:4:1)
 
 
-**לפיכך**
-**יראה לי שספיקו טהור.** עי' כ"מ.
+**לפיכך** 
+ **יראה לי שספיקו טהור.** עי' כ"מ.
 

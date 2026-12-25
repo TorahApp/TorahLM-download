@@ -659,7 +659,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria
 **סוֹרֵג.** מְחִצָּה הָעֲשׂוּיָה נְקָבִים נְקָבִים כְּמִטָּה מְסֹרֶגֶת בַּחֲבָלִים, וְהִיא עֲשׂוּיָה מַדְּפֵי עֵץ אֲרֻכִּים וּקְצָרִים שֶׁמַּרְכִּיבִין אוֹתָן זוֹ עַל זוֹ בַּאֲלַכְסוֹן:
 
 
-***Soreg*(Lattice).** A barrier made with many holes like a staff braided with cords. It was made from long narrow planks of wood that intersect each other diagonally.
+***Soreg* (Lattice).** A barrier made with many holes like a staff braided with cords. It was made from long narrow planks of wood that intersect each other diagonally.
 
 
 ###### Bartenura on Mishnah Middot 2:3:3
@@ -794,7 +794,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria
 **הָיוּ גְבוֹהִים.** הַרְבֵּה, עַד שֶׁהָיוּ כָּל הַפְּתָחִים שֶׁבָּהֶן גָּבְהָן עֶשְׂרִים אַמָּה, לְבַד מִמַּה שֶּׁעַל הַפְּתָחִים:
 
 
-**They were** very**high.** Since all of their doorways were [already] twenty cubits tall, without [measuring the wall that continued] above the doorways.
+**They were** very **high.** Since all of their doorways were [already] twenty cubits tall, without [measuring the wall that continued] above the doorways.
 
 
 ###### Bartenura on Mishnah Middot 2:4:3

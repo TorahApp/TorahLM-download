@@ -26,7 +26,7 @@ Version (En): The Koren Jerusalem Bible (Segments: 197, License: CC-BY-NC)
 [https://torahapp.org/share/book/Hosea/r/1:1](https://torahapp.org/share/book/Hosea/r/1:1)
 
 
-דְּבַר־יְהֹוָ֣ה**׀** אֲשֶׁ֣ר הָיָ֗ה אֶל־הוֹשֵׁ֙עַ֙ בֶּן־בְּאֵרִ֔י בִּימֵ֨י עֻזִּיָּ֥ה יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה וּבִימֵ֛י יָרׇבְעָ֥ם בֶּן־יוֹאָ֖שׁ מֶ֥לֶךְ יִשְׂרָאֵֽל׃
+דְּבַר־יְהֹוָ֣ה **׀** אֲשֶׁ֣ר הָיָ֗ה אֶל־הוֹשֵׁ֙עַ֙ בֶּן־בְּאֵרִ֔י בִּימֵ֨י עֻזִּיָּ֥ה יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה וּבִימֵ֛י יָרׇבְעָ֥ם בֶּן־יוֹאָ֖שׁ מֶ֥לֶךְ יִשְׂרָאֵֽל׃
 
 
 The word of the Lord that came to Hoshea, the son of Be᾽eri, in the days of ῾Uzziyya, Yotam, Aĥaz, and Yeĥizqiyya, kings of Yehuda, and in the days of Yorov῾am the son of Yo᾽ash, king of Yisra᾽el.
@@ -37,7 +37,7 @@ The word of the Lord that came to Hoshea, the son of Be᾽eri, in the days of �
 [https://torahapp.org/share/book/Hosea/r/1:2](https://torahapp.org/share/book/Hosea/r/1:2)
 
 
-תְּחִלַּ֥ת דִּבֶּר־יְהֹוָ֖ה בְּהוֹשֵׁ֑עַ{פ}
+תְּחִלַּ֥ת דִּבֶּר־יְהֹוָ֖ה בְּהוֹשֵׁ֑עַ {פ}
 וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־הוֹשֵׁ֗עַ לֵ֣ךְ קַח־לְךָ֞ אֵ֤שֶׁת זְנוּנִים֙ וְיַלְדֵ֣י זְנוּנִ֔ים כִּֽי־זָנֹ֤ה תִזְנֶה֙ הָאָ֔רֶץ מֵאַחֲרֵ֖י יְהֹוָֽה׃
 
 
@@ -115,7 +115,7 @@ Now when she had weaned Lo-ruĥama, she conceived, and bore a son.
 [https://torahapp.org/share/book/Hosea/r/1:9](https://torahapp.org/share/book/Hosea/r/1:9)
 
 
-וַיֹּ֕אמֶר קְרָ֥א שְׁמ֖וֹ לֹ֣א עַמִּ֑י כִּ֤י אַתֶּם֙ לֹ֣א עַמִּ֔י וְאָנֹכִ֖י לֹא־אֶהְיֶ֥ה לָכֶֽם׃{פ}
+וַיֹּ֕אמֶר קְרָ֥א שְׁמ֖וֹ לֹ֣א עַמִּ֑י כִּ֤י אַתֶּם֙ לֹ֣א עַמִּ֔י וְאָנֹכִ֖י לֹא־אֶהְיֶ֥ה לָכֶֽם׃ {פ}
 
 
 Then God said, Call his name Lo-῾ammi (Not-my-people:) for you are not my people, and I will not be your God.
@@ -283,7 +283,7 @@ And I will blight her vines and her fig trees, concerning which she has said, Th
 [https://torahapp.org/share/book/Hosea/r/2:15](https://torahapp.org/share/book/Hosea/r/2:15)
 
 
-וּפָקַדְתִּ֣י עָלֶ֗יהָ אֶת־יְמֵ֤י הַבְּעָלִים֙ אֲשֶׁ֣ר תַּקְטִ֣יר לָהֶ֔ם וַתַּ֤עַד נִזְמָהּ֙ וְחֶלְיָתָ֔הּ וַתֵּ֖לֶךְ אַחֲרֵ֣י מְאַהֲבֶ֑יהָ וְאֹתִ֥י שָׁכְחָ֖ה נְאֻם־יְהֹוָֽה׃{ס}
+וּפָקַדְתִּ֣י עָלֶ֗יהָ אֶת־יְמֵ֤י הַבְּעָלִים֙ אֲשֶׁ֣ר תַּקְטִ֣יר לָהֶ֔ם וַתַּ֤עַד נִזְמָהּ֙ וְחֶלְיָתָ֔הּ וַתֵּ֖לֶךְ אַחֲרֵ֣י מְאַהֲבֶ֑יהָ וְאֹתִ֥י שָׁכְחָ֖ה נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 And I will visit upon her the days of the Be῾alim, on which she burned incense to them, and she decked herself with her earrings and her jewels, and she went after her lovers, and forgot me, says the Lord.
@@ -360,7 +360,7 @@ And I will betroth thee to me for ever; and I will betroth thee to me in righteo
 [https://torahapp.org/share/book/Hosea/r/2:22](https://torahapp.org/share/book/Hosea/r/2:22)
 
 
-וְאֵרַשְׂתִּ֥יךְ לִ֖י בֶּאֱמוּנָ֑ה וְיָדַ֖עַתְּ אֶת־יְהֹוָֽה׃{פ}
+וְאֵרַשְׂתִּ֥יךְ לִ֖י בֶּאֱמוּנָ֑ה וְיָדַ֖עַתְּ אֶת־יְהֹוָֽה׃ {פ}
 
 
 And I will betroth thee to me in faithfulness: and thou shalt know the Lord.
@@ -371,7 +371,7 @@ And I will betroth thee to me in faithfulness: and thou shalt know the Lord.
 [https://torahapp.org/share/book/Hosea/r/2:23](https://torahapp.org/share/book/Hosea/r/2:23)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא אֶֽעֱנֶה֙ נְאֻם־יְהֹוָ֔ה אֶעֱנֶ֖ה אֶת־הַשָּׁמָ֑יִם וְהֵ֖ם יַעֲנ֥וּ אֶת־הָאָֽרֶץ׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא אֶֽעֱנֶה֙ נְאֻם־יְהֹוָ֔ה אֶעֱנֶ֖ה אֶת־הַשָּׁמָ֑יִם וְהֵ֖ם יַעֲנ֥וּ אֶת־הָאָֽרֶץ׃
 
 
 And it shall come to pass on that day, that I will respond, says the Lord; I will answer the heavens, and they shall answer the earth;
@@ -393,7 +393,7 @@ and the earth shall answer the corn, and the wine, and the oil; and they shall a
 [https://torahapp.org/share/book/Hosea/r/2:25](https://torahapp.org/share/book/Hosea/r/2:25)
 
 
-וּזְרַעְתִּ֤יהָ לִּי֙ בָּאָ֔רֶץ וְרִחַמְתִּ֖י אֶת־לֹ֣א רֻחָ֑מָה וְאָמַרְתִּ֤י לְלֹֽא־עַמִּי֙ עַמִּי־אַ֔תָּה וְה֖וּא יֹאמַ֥ר אֱלֹהָֽי׃{פ}
+וּזְרַעְתִּ֤יהָ לִּי֙ בָּאָ֔רֶץ וְרִחַמְתִּ֖י אֶת־לֹ֣א רֻחָ֑מָה וְאָמַרְתִּ֤י לְלֹֽא־עַמִּי֙ עַמִּי־אַ֔תָּה וְה֖וּא יֹאמַ֥ר אֱלֹהָֽי׃ {פ}
 
 
 And I will sow her to me in the earth; and I will have mercy upon her that had not obtained mercy; and I will say to them that were not my people. Thou art my people; and they shall say, Thou art my God.
@@ -440,7 +440,7 @@ And I said to her, Thou shalt remain as mine for many days; thou shalt not play 
 [https://torahapp.org/share/book/Hosea/r/3:4](https://torahapp.org/share/book/Hosea/r/3:4)
 
 
-כִּ֣י**׀** יָמִ֣ים רַבִּ֗ים יֵֽשְׁבוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֵ֥ין מֶ֙לֶךְ֙ וְאֵ֣ין שָׂ֔ר וְאֵ֥ין זֶ֖בַח וְאֵ֣ין מַצֵּבָ֑ה וְאֵ֥ין אֵפ֖וֹד וּתְרָפִֽים׃
+כִּ֣י **׀** יָמִ֣ים רַבִּ֗ים יֵֽשְׁבוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֵ֥ין מֶ֙לֶךְ֙ וְאֵ֣ין שָׂ֔ר וְאֵ֥ין זֶ֖בַח וְאֵ֣ין מַצֵּבָ֑ה וְאֵ֥ין אֵפ֖וֹד וּתְרָפִֽים׃
 
 
 For the children of Yisra᾽el shall remain for many days, having no king, nor prince, nor sacrifice, nor pillar, nor efod, nor terafim:
@@ -451,7 +451,7 @@ For the children of Yisra᾽el shall remain for many days, having no king, nor p
 [https://torahapp.org/share/book/Hosea/r/3:5](https://torahapp.org/share/book/Hosea/r/3:5)
 
 
-אַחַ֗ר יָשֻׁ֙בוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וּבִקְשׁוּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֵיהֶ֔ם וְאֵ֖ת דָּוִ֣יד מַלְכָּ֑ם וּפָחֲד֧וּ אֶל־יְהֹוָ֛ה וְאֶל־טוּב֖וֹ בְּאַחֲרִ֥ית הַיָּמִֽים׃{פ}
+אַחַ֗ר יָשֻׁ֙בוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וּבִקְשׁוּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֵיהֶ֔ם וְאֵ֖ת דָּוִ֣יד מַלְכָּ֑ם וּפָחֲד֧וּ אֶל־יְהֹוָ֛ה וְאֶל־טוּב֖וֹ בְּאַחֲרִ֥ית הַיָּמִֽים׃ {פ}
 
 
 afterwards the children of Yisra᾽el shall return, and seek the Lord their God, and David their king; and shall come trembling to the Lord and his goodness in the latter days.
@@ -487,7 +487,7 @@ There is swearing, and lying, and killing, and stealing, and committing adultery
 [https://torahapp.org/share/book/Hosea/r/4:3](https://torahapp.org/share/book/Hosea/r/4:3)
 
 
-עַל־כֵּ֣ן**׀** תֶּאֱבַ֣ל הָאָ֗רֶץ וְאֻמְלַל֙ כׇּל־יוֹשֵׁ֣ב בָּ֔הּ בְּחַיַּ֥ת הַשָּׂדֶ֖ה וּבְע֣וֹף הַשָּׁמָ֑יִם וְגַם־דְּגֵ֥י הַיָּ֖ם יֵאָסֵֽפוּ׃
+עַל־כֵּ֣ן **׀** תֶּאֱבַ֣ל הָאָ֗רֶץ וְאֻמְלַל֙ כׇּל־יוֹשֵׁ֣ב בָּ֔הּ בְּחַיַּ֥ת הַשָּׂדֶ֖ה וּבְע֣וֹף הַשָּׁמָ֑יִם וְגַם־דְּגֵ֥י הַיָּ֖ם יֵאָסֵֽפוּ׃
 
 
 Therefore shall the land mourn, and everyone that dwells in it shall languish, along with the wild beasts, and the birds of the sky; indeed, the fish of the sea also shall be taken away.
@@ -663,7 +663,7 @@ Their drunken bout is over; their lewd orgy is done; they have had their fill of
 [https://torahapp.org/share/book/Hosea/r/4:19](https://torahapp.org/share/book/Hosea/r/4:19)
 
 
-צָרַ֥ר ר֛וּחַ אוֹתָ֖הּ בִּכְנָפֶ֑יהָ וְיֵבֹ֖שׁוּ מִזִּבְחוֹתָֽם׃{פ}
+צָרַ֥ר ר֛וּחַ אוֹתָ֖הּ בִּכְנָפֶ֑יהָ וְיֵבֹ֖שׁוּ מִזִּבְחוֹתָֽם׃ {פ}
 
 
 The wind has bound her up in its wings, and they shall be ashamed because of their sacrifices.
@@ -677,7 +677,7 @@ The wind has bound her up in its wings, and they shall be ashamed because of the
 [https://torahapp.org/share/book/Hosea/r/5:1](https://torahapp.org/share/book/Hosea/r/5:1)
 
 
-שִׁמְעוּ־זֹ֨את הַכֹּהֲנִ֜ים וְהַקְשִׁ֣יבוּ**׀** בֵּ֣ית יִשְׂרָאֵ֗ל וּבֵ֤ית הַמֶּ֙לֶךְ֙ הַאֲזִ֔ינוּ כִּ֥י לָכֶ֖ם הַמִּשְׁפָּ֑ט כִּי־פַח֙ הֱיִיתֶ֣ם לְמִצְפָּ֔ה וְרֶ֖שֶׁת פְּרוּשָׂ֥ה עַל־תָּבֽוֹר׃
+שִׁמְעוּ־זֹ֨את הַכֹּהֲנִ֜ים וְהַקְשִׁ֣יבוּ **׀** בֵּ֣ית יִשְׂרָאֵ֗ל וּבֵ֤ית הַמֶּ֙לֶךְ֙ הַאֲזִ֔ינוּ כִּ֥י לָכֶ֖ם הַמִּשְׁפָּ֑ט כִּי־פַח֙ הֱיִיתֶ֣ם לְמִצְפָּ֔ה וְרֶ֖שֶׁת פְּרוּשָׂ֥ה עַל־תָּבֽוֹר׃
 
 
 Hear this, O priests; and hearken, O house of Yisra᾽el; and give ear, O house of the king; for yours is the judgment, because you have been a snare on Miżpa, and a net spread upon Tavor.
@@ -743,7 +743,7 @@ They shall go with their flocks and with their herds to seek the Lord; but they 
 [https://torahapp.org/share/book/Hosea/r/5:7](https://torahapp.org/share/book/Hosea/r/5:7)
 
 
-בַּיהֹוָ֣ה בָּגָ֔דוּ כִּי־בָנִ֥ים זָרִ֖ים יָלָ֑דוּ עַתָּ֛ה יֹאכְלֵ֥ם חֹ֖דֶשׁ אֶת־חֶלְקֵיהֶֽם׃{ס}
+בַּיהֹוָ֣ה בָּגָ֔דוּ כִּי־בָנִ֥ים זָרִ֖ים יָלָ֑דוּ עַתָּ֛ה יֹאכְלֵ֥ם חֹ֖דֶשׁ אֶת־חֶלְקֵיהֶֽם׃ {ס}
 
 
 They have dealt treacherously against the Lord: for they have begotten strange children: now shall a month devour them with their portions.
@@ -955,7 +955,7 @@ I have seen a horrible thing in the house of Yisra᾽el: there harlotry is found
 [https://torahapp.org/share/book/Hosea/r/6:11](https://torahapp.org/share/book/Hosea/r/6:11)
 
 
-גַּם־יְהוּדָ֕ה שָׁ֥ת קָצִ֖יר לָ֑ךְ בְּשׁוּבִ֖י שְׁב֥וּת עַמִּֽי׃{פ}
+גַּם־יְהוּדָ֕ה שָׁ֥ת קָצִ֖יר לָ֑ךְ בְּשׁוּבִ֖י שְׁב֥וּת עַמִּֽי׃ {פ}
 
 
 also, O Yehuda, there is a harvest appointed for thee. When I would have returned the captivity of my people,
@@ -1090,7 +1090,7 @@ Efrayim also is like a silly dove without heart: they call to Miżrayim, they go
 [https://torahapp.org/share/book/Hosea/r/7:12](https://torahapp.org/share/book/Hosea/r/7:12)
 
 
-כַּאֲשֶׁ֣ר יֵלֵ֗כוּ אֶפְר֤וֹשׂ עֲלֵיהֶם֙ רִשְׁתִּ֔י כְּע֥וֹף הַשָּׁמַ֖יִם אוֹרִידֵ֑ם אַיְסִירֵ֕ם כְּשֵׁ֖מַע לַעֲדָתָֽם׃{ס}
+כַּאֲשֶׁ֣ר יֵלֵ֗כוּ אֶפְר֤וֹשׂ עֲלֵיהֶם֙ רִשְׁתִּ֔י כְּע֥וֹף הַשָּׁמַ֖יִם אוֹרִידֵ֑ם אַיְסִירֵ֕ם כְּשֵׁ֖מַע לַעֲדָתָֽם׃ {ס}
 
 
 As they go, I will spread my net upon them; I will bring them down like the birds of the sky; I will chastise them, as their congregation has heard.
@@ -1134,7 +1134,7 @@ Though I have trained them and strengthened their arms, yet do they devise misch
 [https://torahapp.org/share/book/Hosea/r/7:16](https://torahapp.org/share/book/Hosea/r/7:16)
 
 
-יָשׁ֣וּבוּ**׀** לֹ֣א עָ֗ל הָיוּ֙ כְּקֶ֣שֶׁת רְמִיָּ֔ה יִפְּל֥וּ בַחֶ֛רֶב שָׂרֵיהֶ֖ם מִזַּ֣עַם לְשׁוֹנָ֑ם ז֥וֹ לַעְגָּ֖ם בְּאֶ֥רֶץ מִצְרָֽיִם׃
+יָשׁ֣וּבוּ **׀** לֹ֣א עָ֗ל הָיוּ֙ כְּקֶ֣שֶׁת רְמִיָּ֔ה יִפְּל֥וּ בַחֶ֛רֶב שָׂרֵיהֶ֖ם מִזַּ֣עַם לְשׁוֹנָ֑ם ז֥וֹ לַעְגָּ֖ם בְּאֶ֥רֶץ מִצְרָֽיִם׃
 
 
 They turn to them, but to no avail: they are like a deceitful bow: their princes shall fall by the sword for the rage of their tongue: this shall be their derision in the land of Miżrayim.
@@ -1291,7 +1291,7 @@ As for the sacrifices that they burn for me, let them slaughter the flesh, and e
 [https://torahapp.org/share/book/Hosea/r/8:14](https://torahapp.org/share/book/Hosea/r/8:14)
 
 
-וַיִּשְׁכַּ֨ח יִשְׂרָאֵ֜ל אֶת־עֹשֵׂ֗הוּ וַיִּ֙בֶן֙ הֵיכָל֔וֹת וִיהוּדָ֕ה הִרְבָּ֖ה עָרִ֣ים בְּצֻר֑וֹת וְשִׁלַּחְתִּי־אֵ֣שׁ בְּעָרָ֔יו וְאָכְלָ֖ה אַרְמְנֹתֶֽיהָ׃{פ}
+וַיִּשְׁכַּ֨ח יִשְׂרָאֵ֜ל אֶת־עֹשֵׂ֗הוּ וַיִּ֙בֶן֙ הֵיכָל֔וֹת וִיהוּדָ֕ה הִרְבָּ֖ה עָרִ֣ים בְּצֻר֑וֹת וְשִׁלַּחְתִּי־אֵ֣שׁ בְּעָרָ֔יו וְאָכְלָ֖ה אַרְמְנֹתֶֽיהָ׃ {פ}
 
 
 For Yisra᾽el has forgotten his Maker, and builds palaces; and Yehuda has multiplied fortified cities: but I will send a fire upon his cities, and it shall devour their palaces.
@@ -1305,7 +1305,7 @@ For Yisra᾽el has forgotten his Maker, and builds palaces; and Yehuda has multi
 [https://torahapp.org/share/book/Hosea/r/9:1](https://torahapp.org/share/book/Hosea/r/9:1)
 
 
-אַל־תִּשְׂמַ֨ח יִשְׂרָאֵ֤ל׀אֶל־גִּיל֙ כָּעַמִּ֔ים כִּ֥י זָנִ֖יתָ מֵעַ֣ל אֱלֹהֶ֑יךָ אָהַ֣בְתָּ אֶתְנָ֔ן עַ֖ל כׇּל־גׇּרְנ֥וֹת דָּגָֽן׃
+אַל־תִּשְׂמַ֨ח יִשְׂרָאֵ֤ל ׀ אֶל־גִּיל֙ כָּעַמִּ֔ים כִּ֥י זָנִ֖יתָ מֵעַ֣ל אֱלֹהֶ֑יךָ אָהַ֣בְתָּ אֶתְנָ֔ן עַ֖ל כׇּל־גׇּרְנ֥וֹת דָּגָֽן׃
 
 
 Rejoice not, O Yisra᾽el, for joy, as other people: for thou hast gone lewdly astray from thy God, thou hast loved a harlot’s pay upon every cornfloor.
@@ -1338,7 +1338,7 @@ They shall not dwell in the Lord’s land; but Efrayim shall return to Miżrayim
 [https://torahapp.org/share/book/Hosea/r/9:4](https://torahapp.org/share/book/Hosea/r/9:4)
 
 
-לֹא־יִסְּכ֨וּ לַיהֹוָ֥ה׀יַ֘יִן֮ וְלֹ֣א יֶעֶרְבוּ־לוֹ֒ זִבְחֵיהֶ֗ם כְּלֶ֤חֶם אוֹנִים֙ לָהֶ֔ם כׇּל־אֹכְלָ֖יו יִטַּמָּ֑אוּ כִּֽי־לַחְמָ֣ם לְנַפְשָׁ֔ם לֹ֥א יָב֖וֹא בֵּ֥ית יְהֹוָֽה׃
+לֹא־יִסְּכ֨וּ לַיהֹוָ֥ה ׀ יַ֘יִן֮ וְלֹ֣א יֶעֶרְבוּ־לוֹ֒ זִבְחֵיהֶ֗ם כְּלֶ֤חֶם אוֹנִים֙ לָהֶ֔ם כׇּל־אֹכְלָ֖יו יִטַּמָּ֑אוּ כִּֽי־לַחְמָ֣ם לְנַפְשָׁ֔ם לֹ֥א יָב֖וֹא בֵּ֥ית יְהֹוָֽה׃
 
 
 They shall not pour out wine offerings to the Lord, neither shall they be pleasing to him: their sacrifices shall be to them as the bread of mourners; all that eat thereof shall be polluted: for their bread shall be for their hunger only; it shall not come into the house of the Lord.
@@ -1371,7 +1371,7 @@ For, lo, they are gone from destruction: Miżrayim shall gather them up, Mof sha
 [https://torahapp.org/share/book/Hosea/r/9:7](https://torahapp.org/share/book/Hosea/r/9:7)
 
 
-בָּ֣אוּ**׀** יְמֵ֣י הַפְּקֻדָּ֗ה בָּ֚אוּ יְמֵ֣י הַשִּׁלֻּ֔ם יֵדְע֖וּ יִשְׂרָאֵ֑ל אֱוִ֣יל הַנָּבִ֗יא מְשֻׁגָּע֙ אִ֣ישׁ הָר֔וּחַ עַ֚ל רֹ֣ב עֲוֺנְךָ֔ וְרַבָּ֖ה מַשְׂטֵמָֽה׃
+בָּ֣אוּ **׀** יְמֵ֣י הַפְּקֻדָּ֗ה בָּ֚אוּ יְמֵ֣י הַשִּׁלֻּ֔ם יֵדְע֖וּ יִשְׂרָאֵ֑ל אֱוִ֣יל הַנָּבִ֗יא מְשֻׁגָּע֙ אִ֣ישׁ הָר֔וּחַ עַ֚ל רֹ֣ב עֲוֺנְךָ֔ וְרַבָּ֖ה מַשְׂטֵמָֽה׃
 
 
 The days of punishment are come, the days of recompense are come; Yisra᾽el shall know it: the prophet is a fool, the man of spirit is mad; because of the multitude of thy iniquity, great is the hatred.
@@ -1393,7 +1393,7 @@ The watchman of Efrayim with my God, the prophet; a fowler’s snare is in all h
 [https://torahapp.org/share/book/Hosea/r/9:9](https://torahapp.org/share/book/Hosea/r/9:9)
 
 
-הֶעְמִ֥יקוּ שִׁחֵ֖תוּ כִּימֵ֣י הַגִּבְעָ֑ה יִזְכּ֣וֹר עֲוֺנָ֔ם יִפְק֖וֹד חַטֹּאותָֽם׃{ס}
+הֶעְמִ֥יקוּ שִׁחֵ֖תוּ כִּימֵ֣י הַגִּבְעָ֑ה יִזְכּ֣וֹר עֲוֺנָ֔ם יִפְק֖וֹד חַטֹּאותָֽם׃ {ס}
 
 
 They have deeply corrupted themselves, as in the days of Giv῾a: therefore he will remember their iniquity, he will punish their sins.
@@ -1481,7 +1481,7 @@ Efrayim is smitten, their root is dried up, they shall bear no fruit: yea, thoug
 [https://torahapp.org/share/book/Hosea/r/9:17](https://torahapp.org/share/book/Hosea/r/9:17)
 
 
-יִמְאָסֵ֣ם אֱלֹהַ֔י כִּ֛י לֹ֥א שָׁמְע֖וּ ל֑וֹ וְיִֽהְי֥וּ נֹדְדִ֖ים בַּגּוֹיִֽם׃{ס}
+יִמְאָסֵ֣ם אֱלֹהַ֔י כִּ֛י לֹ֥א שָׁמְע֖וּ ל֑וֹ וְיִֽהְי֥וּ נֹדְדִ֖ים בַּגּוֹיִֽם׃ {ס}
 
 
 My God will cast them away, because they did not hearken to him: and they shall be wanderers among the nations.
@@ -1572,7 +1572,7 @@ As for Shomeron, her king is cut off like the foam on the surface of water.
 [https://torahapp.org/share/book/Hosea/r/10:8](https://torahapp.org/share/book/Hosea/r/10:8)
 
 
-וְנִשְׁמְד֞וּ בָּמ֣וֹת אָ֗וֶן חַטַּאת֙ יִשְׂרָאֵ֔ל ק֣וֹץ וְדַרְדַּ֔ר יַעֲלֶ֖ה עַל־מִזְבְּחוֹתָ֑ם וְאָמְר֤וּ לֶהָרִים֙ כַּסּ֔וּנוּ וְלַגְּבָע֖וֹת נִפְל֥וּ עָלֵֽינוּ׃{פ}
+וְנִשְׁמְד֞וּ בָּמ֣וֹת אָ֗וֶן חַטַּאת֙ יִשְׂרָאֵ֔ל ק֣וֹץ וְדַרְדַּ֔ר יַעֲלֶ֖ה עַל־מִזְבְּחוֹתָ֑ם וְאָמְר֤וּ לֶהָרִים֙ כַּסּ֔וּנוּ וְלַגְּבָע֖וֹת נִפְל֥וּ עָלֵֽינוּ׃ {פ}
 
 
 The high places also of Aven, the sin of Yisra᾽el, shall be destroyed: the thorn and the thistle shall come up on their altars; and they shall say to the mountains, Cover us; and to the hills, Fall on us.
@@ -1773,7 +1773,7 @@ They shall walk after the Lord, who shall roar like a lion: when he shall roar, 
 [https://torahapp.org/share/book/Hosea/r/11:11](https://torahapp.org/share/book/Hosea/r/11:11)
 
 
-יֶחֶרְד֤וּ כְצִפּוֹר֙ מִמִּצְרַ֔יִם וּכְיוֹנָ֖ה מֵאֶ֣רֶץ אַשּׁ֑וּר וְהוֹשַׁבְתִּ֥ים עַל־בָּתֵּיהֶ֖ם נְאֻם־יְהֹוָֽה׃{ס}
+יֶחֶרְד֤וּ כְצִפּוֹר֙ מִמִּצְרַ֔יִם וּכְיוֹנָ֖ה מֵאֶ֣רֶץ אַשּׁ֑וּר וְהוֹשַׁבְתִּ֥ים עַל־בָּתֵּיהֶ֖ם נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 They shall come trembling like a bird out of Miżrayim and like a dove out of the land of Ashshur: and I will place them in their houses, says the Lord.
@@ -1966,7 +1966,7 @@ When Efrayim spoke, there was trembling; he exalted himself in Yisra᾽el; but w
 [https://torahapp.org/share/book/Hosea/r/13:2](https://torahapp.org/share/book/Hosea/r/13:2)
 
 
-וְעַתָּ֣ה**׀** יוֹסִ֣פוּ לַחֲטֹ֗א וַיַּעֲשׂ֣וּ לָהֶם֩ מַסֵּכָ֨ה מִכַּסְפָּ֤ם כִּתְבוּנָם֙ עֲצַבִּ֔ים מַעֲשֵׂ֥ה חָרָשִׁ֖ים כֻּלֹּ֑ה לָהֶם֙ הֵ֣ם אֹמְרִ֔ים זֹבְחֵ֣י אָדָ֔ם עֲגָלִ֖ים יִשָּׁקֽוּן׃
+וְעַתָּ֣ה **׀** יוֹסִ֣פוּ לַחֲטֹ֗א וַיַּעֲשׂ֣וּ לָהֶם֩ מַסֵּכָ֨ה מִכַּסְפָּ֤ם כִּתְבוּנָם֙ עֲצַבִּ֔ים מַעֲשֵׂ֥ה חָרָשִׁ֖ים כֻּלֹּ֑ה לָהֶם֙ הֵ֣ם אֹמְרִ֔ים זֹבְחֵ֣י אָדָ֔ם עֲגָלִ֖ים יִשָּׁקֽוּן׃
 
 
 And now they sin more and more, and have made for themselves molten images of their silver, and idols according to their own understanding, all of it the work of the craftsmen: they say of them, Let the men who sacrifice kiss calves.
@@ -2065,7 +2065,7 @@ Where is thy king, that he may save thee in all thy cities? and thy judges of wh
 [https://torahapp.org/share/book/Hosea/r/13:11](https://torahapp.org/share/book/Hosea/r/13:11)
 
 
-אֶֽתֶּן־לְךָ֥ מֶ֙לֶךְ֙ בְּאַפִּ֔י וְאֶקַּ֖ח בְּעֶבְרָתִֽי׃{פ}
+אֶֽתֶּן־לְךָ֥ מֶ֙לֶךְ֙ בְּאַפִּ֔י וְאֶקַּ֖ח בְּעֶבְרָתִֽי׃ {פ}
 
 
 I give thee a king in my anger, and take him away in my wrath.
@@ -2123,7 +2123,7 @@ Though he be fertile among the reed grass, an east wind shall come, the wind of 
 [https://torahapp.org/share/book/Hosea/r/14:1](https://torahapp.org/share/book/Hosea/r/14:1)
 
 
-תֶּאְשַׁם֙ שֹׁמְר֔וֹן כִּ֥י מָרְתָ֖ה בֵּאלֹהֶ֑יהָ בַּחֶ֣רֶב יִפֹּ֔לוּ עֹלְלֵיהֶ֣ם יְרֻטָּ֔שׁוּ וְהָרִיּוֹתָ֖יו יְבֻקָּֽעוּ׃{פ}
+תֶּאְשַׁם֙ שֹׁמְר֔וֹן כִּ֥י מָרְתָ֖ה בֵּאלֹהֶ֑יהָ בַּחֶ֣רֶב יִפֹּ֔לוּ עֹלְלֵיהֶ֣ם יְרֻטָּ֔שׁוּ וְהָרִיּוֹתָ֖יו יְבֻקָּֽעוּ׃ {פ}
 
 
 Shomeron shall be found guilty, for she has rebelled against her God: they shall fall by the sword: their infants shall be dashed in pieces, and their women with child shall be ripped up.
@@ -2156,7 +2156,7 @@ Take with you words, and turn to the Lord: say to him, Forgive all iniquity, and
 [https://torahapp.org/share/book/Hosea/r/14:4](https://torahapp.org/share/book/Hosea/r/14:4)
 
 
-אַשּׁ֣וּר**׀** לֹ֣א יוֹשִׁיעֵ֗נוּ עַל־סוּס֙ לֹ֣א נִרְכָּ֔ב וְלֹא־נֹ֥אמַר ע֛וֹד אֱלֹהֵ֖ינוּ לְמַעֲשֵׂ֣ה יָדֵ֑ינוּ אֲשֶׁר־בְּךָ֖ יְרֻחַ֥ם יָתֽוֹם׃
+אַשּׁ֣וּר **׀** לֹ֣א יוֹשִׁיעֵ֗נוּ עַל־סוּס֙ לֹ֣א נִרְכָּ֔ב וְלֹא־נֹ֥אמַר ע֛וֹד אֱלֹהֵ֖ינוּ לְמַעֲשֵׂ֣ה יָדֵ֑ינוּ אֲשֶׁר־בְּךָ֖ יְרֻחַ֥ם יָתֽוֹם׃
 
 
 Ashshur shall not save us; we will not ride upon horses: nor shall we say any more to the work of our hands, You are our gods: for in Thee the fatherless finds mercy.

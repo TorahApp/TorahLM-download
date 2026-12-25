@@ -115,7 +115,7 @@ footnotes:
 וכן תראה שהתנא דספרי זוטא העמיס הרבה דרשות יותר מבספרי שלפנינו. ואין ביניהם מחלוקת בדינים. אלא שזה התנא העמיס הקבלות הידועות להם שיהא מרומז במקרא. יותר מזה התנא. ואחר כ״ז.
 
 
-You can also see that the *Tanna*¹¹ who authored the *Sifre Zuta*¹² presents many more Scriptural inferences for the *halachos* than our *Sifre*.¹³ There is no disagreement between them about the actual laws rather, one *Tanna* exerted himself more to determine the allusion for the previously known laws than the other. Accordingly, this is what is taught in *Toras Kohanim* in *Vayikra*, *parashah* 4, *halacha* 5,¹⁴ [R. Tarfon complimented R. Akiva,] “You have expounded and are in agreement with the tradition **(*Shemuah*),”¹⁵ i.e., the law is mainly based on *Shemuah*, meaning an oral tradition passed from one man to another.¹⁶
+You can also see that the *Tanna*¹¹ who authored the *Sifre Zuta*¹² presents many more Scriptural inferences for the *halachos* than our *Sifre*.¹³ There is no disagreement between them about the actual laws rather, one *Tanna* exerted himself more to determine the allusion for the previously known laws than the other. Accordingly, this is what is taught in *Toras Kohanim* in *Vayikra*, *parashah* 4, *halacha* 5,¹⁴ [R. Tarfon complimented R. Akiva,] “You have expounded and are in agreement with the tradition (*Shemuah*),”¹⁵ i.e., the law is mainly based on *Shemuah*, meaning an oral tradition passed from one man to another.¹⁶
 
 footnotes:
 ¹¹ A Tanna (pl. tannaim) is a Rabbinic sage whose views are recorded in a Mishna or Baraisa. The period of the Tannaim, lasted about 210 years (10-220 C.E.).
@@ -183,7 +183,7 @@ footnotes:
 וכן הרבה פרשיות עמדנו על דיוקן עפ״י המדרש רבה. כמו פרשה יוה״כ בפ׳ אחרי שנאמרה שלא על הסדר. אכן עפ״י המ״ר שאהרן הי׳ רשאי ליכנס לפנים בכל יום בסדר הפרשה. ואצלו הי׳ הסדר נכון כמש״כ הגר״א ז״ל. וכן פ׳ שחוטי חוץ מבואר ברבה שבמדבר הי׳ אזהרה זו באופן אחר מלדורות. ועפי״ז מובן פי׳ הפ׳ על נכון. ובספרא לא חש התנא אלא להעמיד קבלות שנוגע לדורות שיהיו מרומזין במקרא. ועוד יש הרבה מקראות שלא נתפרש דיוק הלשון בספרא. מחמת שלא הי׳ בהם קבלות ולא העלו בזה המקרא.
 
 
-Likewise, in many *parashios* we come to discover the significance of the textual nuances through [the study] of the *Midrash Rabbah*. For instance, the passage of the Yom Kippur [service] found in *Acharei Mos*²⁷ [when describing the sequence of the service] is written in a different order [from what is to be performed by the High Priest].²⁸ [However], certainly, according to the *Midrash Rabbah*,²⁹ Aharon was permitted to enter the Holy of Holies daily [provided he performed the service] in the order stated in the passage.³⁰ Thus with respect to Aharon’s [daily entry], the chronology [of the service] is correct [as written]; this is explained by the Gra³¹ [in *Eliyahu Rabbah*].³² Further, in the passage **dealing with *shechutei chutz* (the prohibition of slaughtering offerings outside the Temple Courtyard),³³ it is clear from the *Midrash Rabbah* that this prohibition³⁴ is applied differently in the wilderness than for future generations.³⁵ And by using this interpretation, the [seeming textual oddities of the] passage can be properly understood³⁶; whereas the Tanna of the [*baraisa* cited in the] *Sifra* is only concerned in connecting the traditions to the Scriptural allusions applicable to the subsequent generations.³⁷ Additionally, there are many other verses for which the Scriptural allusions have not been explained by the *Sifra*, as [its authors] lacked a tradition and thus did not address the nuances.
+Likewise, in many *parashios* we come to discover the significance of the textual nuances through [the study] of the *Midrash Rabbah*. For instance, the passage of the Yom Kippur [service] found in *Acharei Mos*²⁷ [when describing the sequence of the service] is written in a different order [from what is to be performed by the High Priest].²⁸ [However], certainly, according to the *Midrash Rabbah*,²⁹ Aharon was permitted to enter the Holy of Holies daily [provided he performed the service] in the order stated in the passage.³⁰ Thus with respect to Aharon’s [daily entry], the chronology [of the service] is correct [as written]; this is explained by the Gra³¹ [in *Eliyahu Rabbah*].³² Further, in the passage dealing with *shechutei chutz* (the prohibition of slaughtering offerings outside the Temple Courtyard),³³ it is clear from the *Midrash Rabbah* that this prohibition³⁴ is applied differently in the wilderness than for future generations.³⁵ And by using this interpretation, the [seeming textual oddities of the] passage can be properly understood³⁶; whereas the Tanna of the [*baraisa* cited in the] *Sifra* is only concerned in connecting the traditions to the Scriptural allusions applicable to the subsequent generations.³⁷ Additionally, there are many other verses for which the Scriptural allusions have not been explained by the *Sifra*, as [its authors] lacked a tradition and thus did not address the nuances.
 
 footnotes:
 ²⁷ Lev. 16: 1-34.
@@ -554,7 +554,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/2:8:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/2:8:1)
 
 
-**אשר יעשה מאלה.** לפי הפשט של פ׳ זו היה נראה דמצות הגשה אינו אלא בג׳ מנחות אלה מאפה ומחבת ומרחשת ולא בסלת ולהיפך מצות קומץ אינו אלא במנחת סלת ולא כאן דכתיב****והרים ממנו וגו׳ ולא נזכר בקומצו. אבל באמת כל המנחות טעונין קמיצה והגשה. והכי מפורש בפ׳ וזאת תורת המנחה הקרב וגו׳ והרים ממנו בקומצו. וא״כ יש להתבונן על מה שפי׳ הכתוב דין קומץ בסולת והגשה בג׳ מנחות אלו ונראה דעיקר דין הגשה בא בשביל ג׳ מנחות אלו לפי דבר המיוחד להם כמש״כ לעיל. וכן עיקר דין קמיצה בא בשביל מנחת סולת לפי דבר המיוחד לה. ומכ״מ ממילא הדין ישנו בכולם בשוה. וכיב״ז נתבאר לעיל א׳ י״א לענין שחיטת צפון:
+**אשר יעשה מאלה.** לפי הפשט של פ׳ זו היה נראה דמצות הגשה אינו אלא בג׳ מנחות אלה מאפה ומחבת ומרחשת ולא בסלת ולהיפך מצות קומץ אינו אלא במנחת סלת ולא כאן דכתיב והרים ממנו וגו׳ ולא נזכר בקומצו. אבל באמת כל המנחות טעונין קמיצה והגשה. והכי מפורש בפ׳ וזאת תורת המנחה הקרב וגו׳ והרים ממנו בקומצו. וא״כ יש להתבונן על מה שפי׳ הכתוב דין קומץ בסולת והגשה בג׳ מנחות אלו ונראה דעיקר דין הגשה בא בשביל ג׳ מנחות אלו לפי דבר המיוחד להם כמש״כ לעיל. וכן עיקר דין קמיצה בא בשביל מנחת סולת לפי דבר המיוחד לה. ומכ״מ ממילא הדין ישנו בכולם בשוה. וכיב״ז נתבאר לעיל א׳ י״א לענין שחיטת צפון:
 
 
 ###### Haamek Davar on Leviticus 2:8:2
@@ -886,7 +886,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/4:27:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/4:27:1)
 
 
-**בשגגה מעם** **הארץ.** אין הלשון מדויק והכי מיבעי ואם נפש אחת מעם הארץ תחטא בשגגה בעשותה וגו׳. והנראה דבא הכתוב בזה למעט אם עבירה זו נעשית בזדון בעם הארץ. אז אע״ג שהוא עשה בשגגה אם יודע בעצמו שגם הוא אם אירע לו בזדון שלא היה נמנע ככל עם הארץ וא״כ אינו שב מידיעתו מיקרי ואינו מביא קרבן. וזהו דיוק הכתוב שהוא בשגגה מעם הארץ. שגם המה לא עשו כזאת כ״א בשגגה:
+**בשגגה מעם הארץ.** אין הלשון מדויק והכי מיבעי ואם נפש אחת מעם הארץ תחטא בשגגה בעשותה וגו׳. והנראה דבא הכתוב בזה למעט אם עבירה זו נעשית בזדון בעם הארץ. אז אע״ג שהוא עשה בשגגה אם יודע בעצמו שגם הוא אם אירע לו בזדון שלא היה נמנע ככל עם הארץ וא״כ אינו שב מידיעתו מיקרי ואינו מביא קרבן. וזהו דיוק הכתוב שהוא בשגגה מעם הארץ. שגם המה לא עשו כזאת כ״א בשגגה:
 
 
 
@@ -1232,7 +1232,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/5:24:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/5:24:2)
 
 
-**יתננו** **ביום אשמתו.** לא כמו הקרבן שאינו מחויב להביא מיד ששב מחטאו אלא בבוא הרגל ויעלה לירושלים אז מחויב להביא כל חובותיו משא״כ הקרן וחומש יתננו ביום אשמתו ביום שמכיר כי אשם:
+**יתננו ביום אשמתו.** לא כמו הקרבן שאינו מחויב להביא מיד ששב מחטאו אלא בבוא הרגל ויעלה לירושלים אז מחויב להביא כל חובותיו משא״כ הקרן וחומש יתננו ביום אשמתו ביום שמכיר כי אשם:
 
 
 
@@ -1404,7 +1404,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/6:11:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/6:11:2)
 
 
-**כל** **אשר יגע בהם יקדש.** היינו החולין שאוכלים עם הקדשים יהא נעשה על טהרת הקדש. ואם נטמא אסור לאוכלם למי שאוכל קדש. ולא כשארי חולין שאין מצוה מה״ת לשומרם מטומאה. זהו פשוטו. והדרשה תדרש :
+**כל אשר יגע בהם יקדש.** היינו החולין שאוכלים עם הקדשים יהא נעשה על טהרת הקדש. ואם נטמא אסור לאוכלם למי שאוכל קדש. ולא כשארי חולין שאין מצוה מה״ת לשומרם מטומאה. זהו פשוטו. והדרשה תדרש :
 
 
 
@@ -1778,7 +1778,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/7:30:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/7:30:1)
 
 
-**את החלב על החזה** **יביאנו.** יחד יביאם. ומפרש המקרא למאי צריך החזה לכאן. **את החזה.** כדי להניף וגו׳ דכבר ביארנו בפ׳ תצוה. דחזה ושוק אינן דומים. דחזה הוא בא מאשי ה׳ חלק לכהנים ושוק מחלק בעלים. מש״ה מצוה להניף החזה יחד עם החלבים:
+**את החלב על החזה יביאנו.** יחד יביאם. ומפרש המקרא למאי צריך החזה לכאן. **את החזה.** כדי להניף וגו׳ דכבר ביארנו בפ׳ תצוה. דחזה ושוק אינן דומים. דחזה הוא בא מאשי ה׳ חלק לכהנים ושוק מחלק בעלים. מש״ה מצוה להניף החזה יחד עם החלבים:
 
 
 
@@ -2315,7 +2315,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/9:10:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/9:10:1)
 
 
-**ואת** **החלב וגו׳ מן החטאת וגו׳ כאשר צוה ה׳ את משה.** באשר היה כאן חידוש. דבכ״מ כשמביאים חטאת ועולה שוחטים וזורקים החטאת ואח״כ העולה ואח״כ מקטירים תחלה העולה ואח״כ אימורי החטאת וכדתנן בזבחים פ׳ כל התדיר. וע׳ להלן ט״ז כ״ה. אבל כאן היה ע״פ קבלה להקדים מעשה החטאת בשלימות. ואח״כ להביא העולה. והיינו כאשר צוה וגו׳ וע״ע במקרא י״ג בטעמו של דבר. מש״ה פי׳ הכתוב דבזה קדמה החטאת לעולה שלא כדין לדורות:
+**ואת החלב וגו׳ מן החטאת וגו׳ כאשר צוה ה׳ את משה.** באשר היה כאן חידוש. דבכ״מ כשמביאים חטאת ועולה שוחטים וזורקים החטאת ואח״כ העולה ואח״כ מקטירים תחלה העולה ואח״כ אימורי החטאת וכדתנן בזבחים פ׳ כל התדיר. וע׳ להלן ט״ז כ״ה. אבל כאן היה ע״פ קבלה להקדים מעשה החטאת בשלימות. ואח״כ להביא העולה. והיינו כאשר צוה וגו׳ וע״ע במקרא י״ג בטעמו של דבר. מש״ה פי׳ הכתוב דבזה קדמה החטאת לעולה שלא כדין לדורות:
 
 
 
@@ -2348,7 +2348,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/9:14:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/9:14:1)
 
 
-**וירחץ וגו׳** **ויקטר וגו׳.** נתבאר לעיל ח׳ כ׳:
+**וירחץ וגו׳ ויקטר וגו׳.** נתבאר לעיל ח׳ כ׳:
 
 
 
@@ -3002,7 +3002,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/11:32:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/11:32:1)
 
 
-**כל כלי** **אשר יעשה מלאכה בהם.** לאפוקי אם אינו אלא כסוי לכלי ואין המלאכה נעשה בו:
+**כל כלי אשר יעשה מלאכה בהם.** לאפוקי אם אינו אלא כסוי לכלי ואין המלאכה נעשה בו:
 
 
 
@@ -3538,7 +3538,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/13:27:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/13:27:1)
 
 
-**אם** **פשה וגו׳.** וכבר ידענו דבעינן שיהא בתנאי המראה והגבהות בבהרת:
+**אם פשה וגו׳.** וכבר ידענו דבעינן שיהא בתנאי המראה והגבהות בבהרת:
 
 
 
@@ -3656,7 +3656,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/13:43:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/13:43:2)
 
 
-**כמראה** **צרעת עור בשר.** כל הדינים שתלוי במראה היינו מחיה ופשיון משא״כ דיני שער לבן אינו דומה לעור בשר. (וטה״ד הוא בפרש״י בפסוק מ׳ מש״כ בשער לבן דוק במשנה ובת״כ ותשכח):
+**כמראה צרעת עור בשר.** כל הדינים שתלוי במראה היינו מחיה ופשיון משא״כ דיני שער לבן אינו דומה לעור בשר. (וטה״ד הוא בפרש״י בפסוק מ׳ מש״כ בשער לבן דוק במשנה ובת״כ ותשכח):
 
 
 
@@ -4761,7 +4761,7 @@ There yet remain many other inferences of the verses that remain to be revealed 
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/16:27:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/16:27:2)
 
 
-**את** **עורותם ואת בשרם ואת פרשם.** לפי סוגית הגמ׳ ד״נ הוא פי׳ על הכתוב הקודם ואת פר החטאת ומפרש מה נקרא פר עור ובשר ופרש. ומיהו לעיל ח׳ י״ז דכתיב ואת הפר ואת עורו ואת בשרו ואת פרשו א״א לפרש הכי. ע״כ ביארנו דהיינו ראשו שחשוב ככל הפר וא״כ אפשר ג״כ כאן לפרש הכי ואת פר החטאת היינו הראש יוציא יחיד לבדו שאין כבוד קרבן שיהיה הראש הנשחט נגרר ותלוי ע״כ טוב לחתכו ולהוציאו בפ״ע:
+**את עורותם ואת בשרם ואת פרשם.** לפי סוגית הגמ׳ ד״נ הוא פי׳ על הכתוב הקודם ואת פר החטאת ומפרש מה נקרא פר עור ובשר ופרש. ומיהו לעיל ח׳ י״ז דכתיב ואת הפר ואת עורו ואת בשרו ואת פרשו א״א לפרש הכי. ע״כ ביארנו דהיינו ראשו שחשוב ככל הפר וא״כ אפשר ג״כ כאן לפרש הכי ואת פר החטאת היינו הראש יוציא יחיד לבדו שאין כבוד קרבן שיהיה הראש הנשחט נגרר ותלוי ע״כ טוב לחתכו ולהוציאו בפ״ע:
 
 
 ###### Haamek Davar on Leviticus 16:27:3
@@ -5599,7 +5599,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/19:23:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/19:23:1)
 
 
-**וכי** **תבאו וגו׳.** פרשה בפ״ע. דמכאן ואילך מתחיל חקות ה׳ שיועיל לפרנסה וברכת הארץ. מה שהוזהרו שלא לעשות ומה שיעשו עפ״י עצת התורה ונעשה לחוק ולהלכה כמש״כ לעיל. ובמצות ערלה כבר כתב הרמב״ן ז״ל שהוא כמו בכורים שהמצוה ליתן ראשית משבעת המינים שבח הארץ בכל שנה לה׳. כך המצוה ליתן פרי הראשון מכל עץ מאכל לה׳ אך בשלש שנים הראשונות אין בו כדי כבוד לה׳ ע״כ נזהרנו שלא ליהנות מהם כלל:
+**וכי תבאו וגו׳.** פרשה בפ״ע. דמכאן ואילך מתחיל חקות ה׳ שיועיל לפרנסה וברכת הארץ. מה שהוזהרו שלא לעשות ומה שיעשו עפ״י עצת התורה ונעשה לחוק ולהלכה כמש״כ לעיל. ובמצות ערלה כבר כתב הרמב״ן ז״ל שהוא כמו בכורים שהמצוה ליתן ראשית משבעת המינים שבח הארץ בכל שנה לה׳. כך המצוה ליתן פרי הראשון מכל עץ מאכל לה׳ אך בשלש שנים הראשונות אין בו כדי כבוד לה׳ ע״כ נזהרנו שלא ליהנות מהם כלל:
 
 
 ###### Haamek Davar on Leviticus 19:23:2
@@ -5607,7 +5607,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/19:23:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/19:23:2)
 
 
-**וערלתם ערלתו את** **פריו.** שני אופנים. או לאגוד את האילן שלא יוציא את הפרי כלל. כדרך שעושים מגדלי אילנות כדי שלא יכחישוהו. וע״ז כתיב וערלתם ערלתו. או אם גדל פרי אזי אסור ליהנות ע״ז כתיב את פריו. והוא כמו דכתיב שתי פעמים. וערלתם ערלתו. וערלתם את פריו. ומפרש הכתוב על וערלתם ערלתו **שלש שנים יהיה לכם ערלים.** היינו אטומים. ועל את פריו. **לא יאכל.** זהו פשוטו של מקרא. ומבואר הכי ברבה פ׳ זו דאי׳ דא״א למד דערלה שבגוף הוא במקום שעושה פירות מערלה דאילן. ולכאורה ק׳ הא ערלה דאילן הוא בפירות עצמן ולא במקום שעושה פירות. אלא כדברינו. ומכ״מ הדרשה תדרש:
+**וערלתם ערלתו את פריו.** שני אופנים. או לאגוד את האילן שלא יוציא את הפרי כלל. כדרך שעושים מגדלי אילנות כדי שלא יכחישוהו. וע״ז כתיב וערלתם ערלתו. או אם גדל פרי אזי אסור ליהנות ע״ז כתיב את פריו. והוא כמו דכתיב שתי פעמים. וערלתם ערלתו. וערלתם את פריו. ומפרש הכתוב על וערלתם ערלתו **שלש שנים יהיה לכם ערלים.** היינו אטומים. ועל את פריו. **לא יאכל.** זהו פשוטו של מקרא. ומבואר הכי ברבה פ׳ זו דאי׳ דא״א למד דערלה שבגוף הוא במקום שעושה פירות מערלה דאילן. ולכאורה ק׳ הא ערלה דאילן הוא בפירות עצמן ולא במקום שעושה פירות. אלא כדברינו. ומכ״מ הדרשה תדרש:
 
 
 
@@ -5621,7 +5621,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 **קדש הלולים לה׳.** האף שדינו כמע״ש כידוע מכ״מ ביאר הכתוב שתכליתו של מצוה זו אינו כתכלית מע״ש. דבמע״ש כתיב למען תלמד ליראה וגו׳ וביארו חז״ל בספרי פרשת ראה לא ניתן מע״ש אלא בשביל תלמוד ויראה כמו שיבואר שם ברצות ה׳ משא״כ רבעי תכליתו שיהי׳ הלולים לה׳. היינו שיברכו את ה׳. לפני ה׳ בירושלים מקור הברכה. וזה יהי לתועלת להוסיף תבואתו מאז והלאה. ולמדין מזה שהברכה מוספת השפעה בגידולי ארץ. ומכאן למדו חז״ל לא ליהנות לעולם בלי ברכה כדי שיהא השפעה בגידולי ארץ. וכמש״כ בבראשית ב׳ ה׳ מן אגדה דברכות דל״ה כל הנהנה מן עוה״ז בלי ברכה גוזל את הקב״ה וכנ״י כו׳ ע״ש :
 
 
-**Holy, praises to Adonoy.** Although the laws of the fourth year’s fruits are like *maaser sheni*(the second tithes that are taken to be eaten in Jerusalem), as is known, nevertheless, the Torah explains that the purpose of this mitzvah is not like *maaser sheni*. Concerning *maaser sheni* it says, “in order that you will learn to fear Hashem, etc.” The Sages explained (Sifrei, Parshas Re’eh) that *maaser sheni* was only given for the sake of Torah study and the fear of Hashem. This is not so regarding the mitzvah of the fruits of the fourth year. Its purpose is so that they will say praises to Hashem, which means that they should bless Hashem before His Presence in Jerusalem, the source of blessing. This will be a benefit for them to increase their future produce, and we learn from this that blessings add Divine influence to the field’s crops. The Sages learned from this verse that one should never have any pleasure from the world without making a blessing beforehand, and this is so there will be Divine influence in the crops.
+**Holy, praises to Adonoy.** Although the laws of the fourth year’s fruits are like *maaser sheni* (the second tithes that are taken to be eaten in Jerusalem), as is known, nevertheless, the Torah explains that the purpose of this mitzvah is not like *maaser sheni*. Concerning *maaser sheni* it says, “in order that you will learn to fear Hashem, etc.” The Sages explained (Sifrei, Parshas Re’eh) that *maaser sheni* was only given for the sake of Torah study and the fear of Hashem. This is not so regarding the mitzvah of the fruits of the fourth year. Its purpose is so that they will say praises to Hashem, which means that they should bless Hashem before His Presence in Jerusalem, the source of blessing. This will be a benefit for them to increase their future produce, and we learn from this that blessings add Divine influence to the field’s crops. The Sages learned from this verse that one should never have any pleasure from the world without making a blessing beforehand, and this is so there will be Divine influence in the crops.
 
 
 
@@ -5793,7 +5793,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/19:35:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/19:35:1)
 
 
-**לא** **תעשו עול במשפט** לפי הפשט קשה פה שייכות לכאן במשפט. לבד מה שעמדנו לעיל ט״ו והלא כל עול אסור. אלא משום דמשונה עול של משקלות משארי עולות. דכל עול אינו אסור אלא באופן שאין הנעשק מתרצה לאותו עול. משא״כ עול דמדות ומשקלות אפילו המתאנה אינו מקפיד אסור. אם אך כאשר היה מקפיד היה יכול להוציא במשפט אסור אפילו באמת הוא מוחל. והיינו שדייק הכתוב לא תעשו עול במשפט במדה וגו׳ אפילו באמת אינו עול משום שאינו מקפיד מכ״מ אם היה נשפט עמו היה בזה עול נמצא הוא עול במשפט. ועי׳ ספר דברים כ״ה ט״ז:
+**לא תעשו עול במשפט** לפי הפשט קשה פה שייכות לכאן במשפט. לבד מה שעמדנו לעיל ט״ו והלא כל עול אסור. אלא משום דמשונה עול של משקלות משארי עולות. דכל עול אינו אסור אלא באופן שאין הנעשק מתרצה לאותו עול. משא״כ עול דמדות ומשקלות אפילו המתאנה אינו מקפיד אסור. אם אך כאשר היה מקפיד היה יכול להוציא במשפט אסור אפילו באמת הוא מוחל. והיינו שדייק הכתוב לא תעשו עול במשפט במדה וגו׳ אפילו באמת אינו עול משום שאינו מקפיד מכ״מ אם היה נשפט עמו היה בזה עול נמצא הוא עול במשפט. ועי׳ ספר דברים כ״ה ט״ז:
 
 
 
@@ -5924,7 +5924,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/20:7:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/20:7:1)
 
 
-**והתקדשתם והייתם קדושים כי אני ה׳** **אלהיכם.** לעיל ס״פ שמיני כתיב ג״כ זה הלשון והתקדשתם והייתם קדושים כי קדוש אני. וכן בזו הפ׳ להלן כ״ו כתיב והייתם קדושים כי קדוש אני. וכאן כתיב כי אני ה׳ אלהיכם. היינו משום דשם מיירי בקדושת אכילה ולמנוע תאות דברים האסורים. אבל כאן מיירי בקדושת פרנסה שיהא אדם מתקדש להיות דבק בה׳ להפיק רצון ע״י קרבנות ותפלה וע״ז כתיב **והתקדשתם** שאם תקדשו עצמכם. **והייתם קדושים.** יסייעו אתכם מן השמים כענין תכין לבם תקשיב אזנך. וע״ז מפרש הטעם:
+**והתקדשתם והייתם קדושים כי אני ה׳ אלהיכם.** לעיל ס״פ שמיני כתיב ג״כ זה הלשון והתקדשתם והייתם קדושים כי קדוש אני. וכן בזו הפ׳ להלן כ״ו כתיב והייתם קדושים כי קדוש אני. וכאן כתיב כי אני ה׳ אלהיכם. היינו משום דשם מיירי בקדושת אכילה ולמנוע תאות דברים האסורים. אבל כאן מיירי בקדושת פרנסה שיהא אדם מתקדש להיות דבק בה׳ להפיק רצון ע״י קרבנות ותפלה וע״ז כתיב **והתקדשתם** שאם תקדשו עצמכם. **והייתם קדושים.** יסייעו אתכם מן השמים כענין תכין לבם תקשיב אזנך. וע״ז מפרש הטעם:
 
 
 ###### Haamek Davar on Leviticus 20:7:2
@@ -5995,7 +5995,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/20:15:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/20:15:1)
 
 
-**אל כל** **בהמה.** בעונשין כתיב כל בהמה. בבהמה הרובע ללמד דל״ש בהמה קטנה או גדולה. ולא כמו באדם שדוקא בן תשע ויום א׳ ביאתו ביאה:
+**אל כל בהמה.** בעונשין כתיב כל בהמה. בבהמה הרובע ללמד דל״ש בהמה קטנה או גדולה. ולא כמו באדם שדוקא בן תשע ויום א׳ ביאתו ביאה:
 
 
 
@@ -6200,7 +6200,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/21:5:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/21:5:1)
 
 
-**לא** **יקרחו וגו׳.** כבר נתבאר לעיל י״ט דאע״ג דדין א׳ לכהן ולישראל בזה מכ״מ בלשון האזהרה נשתנו והחמיר הכתוב בכהן מבישראל מש״ה בישראל כתיב בספר דברים י״ד א׳ לא תשימו קרחה בין עיניכם למת. משמעות שימה תיקון בשום לב לעשות עי״ז זכר למת מש״ה בין עיניכם למת. ובכהנים כתיב בראשם. דאפילו מקום שלא יהא ניכר כ״כ הוא מוזהר בפירוש בתורה:
+**לא יקרחו וגו׳.** כבר נתבאר לעיל י״ט דאע״ג דדין א׳ לכהן ולישראל בזה מכ״מ בלשון האזהרה נשתנו והחמיר הכתוב בכהן מבישראל מש״ה בישראל כתיב בספר דברים י״ד א׳ לא תשימו קרחה בין עיניכם למת. משמעות שימה תיקון בשום לב לעשות עי״ז זכר למת מש״ה בין עיניכם למת. ובכהנים כתיב בראשם. דאפילו מקום שלא יהא ניכר כ״כ הוא מוזהר בפירוש בתורה:
 
 
 ###### Haamek Davar on Leviticus 21:5:2
@@ -6349,7 +6349,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/21:12:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/21:12:2)
 
 
-**כי נזר שמן וגו׳.** הוא טעם על שאונן כה״ג אינו מחלל עבודה. כי נזר וגו׳ דהא דאונן פסול לעבודה הוא משום שאינו ראוי לעמוד לפני המלך בשעה שהוא בעצב. ומש״ה גם ישראל אסור לאכול קדשים בשעה שהוא אונן משום דמשלחן גבוה קא אכיל. ואין העצב ראוי לאכול על שלחן המלך אבל כה״ג שהוא דבק לשכינה ראוי להיות פניו ולבו צוהלים אפילו באנינות והיינו טעם **כי** **נזר וגו׳** . ופי׳ משחת אלהיו מבואר לעיל י׳ מקרא ז׳:
+**כי נזר שמן וגו׳.** הוא טעם על שאונן כה״ג אינו מחלל עבודה. כי נזר וגו׳ דהא דאונן פסול לעבודה הוא משום שאינו ראוי לעמוד לפני המלך בשעה שהוא בעצב. ומש״ה גם ישראל אסור לאכול קדשים בשעה שהוא אונן משום דמשלחן גבוה קא אכיל. ואין העצב ראוי לאכול על שלחן המלך אבל כה״ג שהוא דבק לשכינה ראוי להיות פניו ולבו צוהלים אפילו באנינות והיינו טעם **כי נזר וגו׳** . ופי׳ משחת אלהיו מבואר לעיל י׳ מקרא ז׳:
 
 
 
@@ -6458,7 +6458,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/21:20:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/21:20:1)
 
 
-**או גבן** **וגו׳.** המה מומין שאינו ניכר לכל ומהם שיכול לכסות בבגדיו מכ״מ נקרא גלוי כשיהא ערום:
+**או גבן וגו׳.** המה מומין שאינו ניכר לכל ומהם שיכול לכסות בבגדיו מכ״מ נקרא גלוי כשיהא ערום:
 
 
 
@@ -7989,7 +7989,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/25:16:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/25:16:1)
 
 
-**לפי** **רוב השנים וגו׳.** כ״ז המקרא מיותר. שהרי פשוט דלפי רוב שנים המחיר בא מרובה ממעט שנים. אלא בא ללמד שברוב השנים תרבה מקנתו יותר לפי ערך השנים כשהן מעט. שהרי מי שקונה לשנים מועטות אין כדאי להוציא על בנינים משום איזה שנים וא״כ הנאת השדה מעוטה משא״כ ברוב השנים יכול לבנות שם ולעשות בה הרבה תשמישין ולא לענין אונאה דבר הכתוב שהוא שוה יותר ברוב השנים מחמת זה וכן להיפך אלא קמ״ל דלא נימא לזריעה לחוד נמכר ולא לבנות שם כמו שרוצה במשך השנים עד היובל וכמו שוכר וא״כ אין נ״מ ברוב השנים או מעט אלא משתלם לפי חשבון השנים לבד מש״ה למדנו הכתוב שאין כן אלא רשאי לעשות בה כמו בשלו אפי׳ לחפור בורות שו״מ כדמוכח בגיטין דמ״ז דפליגי אם יש קנין לכותי בא״י לחפירת בשו״מ. הא ישראל ודאי שרי. ובערכין דכ״ט ב׳ פרש״י ותוס׳ שהקונה שדה בשנת היובל לרב יכול לקצוץ אילנות. וע׳ ברמב״ם הל׳ שו״י פי״א במל״מ. וע׳ להלן כ״ח. והיינו דמסיים **כי מספר תבואות.** היינו פרנסה והנאה שיש לך מהשדה הוא מוכר לך. ע״כ כל שהשנים מרובות ההנאה מרובה ואין פי׳ תבואות כפי׳ שני תבואות. דשני תבואות הפי׳ שזורעין בהם משא״כ שביעית שהשנה גורמת שלא תהיה הנאת השדה. אבל מספר תבואות פירושו הכנסות השדה יהיה מה שהיה. ושכירות בתים מיקרי ג״כ עללתא:
+**לפי רוב השנים וגו׳.** כ״ז המקרא מיותר. שהרי פשוט דלפי רוב שנים המחיר בא מרובה ממעט שנים. אלא בא ללמד שברוב השנים תרבה מקנתו יותר לפי ערך השנים כשהן מעט. שהרי מי שקונה לשנים מועטות אין כדאי להוציא על בנינים משום איזה שנים וא״כ הנאת השדה מעוטה משא״כ ברוב השנים יכול לבנות שם ולעשות בה הרבה תשמישין ולא לענין אונאה דבר הכתוב שהוא שוה יותר ברוב השנים מחמת זה וכן להיפך אלא קמ״ל דלא נימא לזריעה לחוד נמכר ולא לבנות שם כמו שרוצה במשך השנים עד היובל וכמו שוכר וא״כ אין נ״מ ברוב השנים או מעט אלא משתלם לפי חשבון השנים לבד מש״ה למדנו הכתוב שאין כן אלא רשאי לעשות בה כמו בשלו אפי׳ לחפור בורות שו״מ כדמוכח בגיטין דמ״ז דפליגי אם יש קנין לכותי בא״י לחפירת בשו״מ. הא ישראל ודאי שרי. ובערכין דכ״ט ב׳ פרש״י ותוס׳ שהקונה שדה בשנת היובל לרב יכול לקצוץ אילנות. וע׳ ברמב״ם הל׳ שו״י פי״א במל״מ. וע׳ להלן כ״ח. והיינו דמסיים **כי מספר תבואות.** היינו פרנסה והנאה שיש לך מהשדה הוא מוכר לך. ע״כ כל שהשנים מרובות ההנאה מרובה ואין פי׳ תבואות כפי׳ שני תבואות. דשני תבואות הפי׳ שזורעין בהם משא״כ שביעית שהשנה גורמת שלא תהיה הנאת השדה. אבל מספר תבואות פירושו הכנסות השדה יהיה מה שהיה. ושכירות בתים מיקרי ג״כ עללתא:
 
 
 
@@ -8303,7 +8303,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/25:38:2](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/25:38:2)
 
 
-**לתת לכם את ארץ כנען.**כבר נתבאר לעיל י״ד ל״ד דזה השם מורה על מסחור שהיו כנענים היושבים על הים והירדן מיוחדים בזה. ובא להסמיך בזה דלא נימא דרק להעוסקים בגידולי קרקע אסור להשיג ברבית. אלא ה״ה בעוסקים במסחור:
+**לתת לכם את ארץ כנען.** כבר נתבאר לעיל י״ד ל״ד דזה השם מורה על מסחור שהיו כנענים היושבים על הים והירדן מיוחדים בזה. ובא להסמיך בזה דלא נימא דרק להעוסקים בגידולי קרקע אסור להשיג ברבית. אלא ה״ה בעוסקים במסחור:
 
 
 ###### Haamek Davar on Leviticus 25:38:3
@@ -9550,7 +9550,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 **כערכך הכהן כן יהיה.** מכ״מ אם טעה הכהן ולא העריך באמת כפי שוי׳ כאשר העריך כן יהי׳:
 
 
-**As the *kohein*determines its value for you so shall it be.** Nevertheless, if the *kohein* erred and did not appraise it according to its real worth — as he determined the value, so shall it be.
+**As the *kohein* determines its value for you so shall it be.** Nevertheless, if the *kohein* erred and did not appraise it according to its real worth — as he determined the value, so shall it be.
 
 
 
@@ -9610,7 +9610,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/27:16:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/27:16:1)
 
 
-**זרע חומר שערים וגו׳.**והנה יש להסביר טעמא דהאי דינא אע״ג שמכ״מ חק הוא שהרי אין נ״מ בין פרדסות סבסטי בין חולת המחוז כדתנן בפ״ג דערכין מכ״מ ה״ז ככל חוקי התורה שעיקרן בטעם והפרטים חקה כמש״כ הרמב״ן כ״פ. וע׳ תוס׳ פסחים ד״ל ע״ב בד״ה התורה. ונראה משום דגזרה התורה שאם לא יגאל המקדיש ומכרה לאחר יוצאת לכהנים ביובל. וא״כ אין כדאי להקונה להשביחה שהרי לא יטול מן הכהנים את השבח. כמו המוכר שדה אחוזה שמקבל השבח מן הבעלים כמש״כ לעיל כ״ה כ״ח. וא״כ אין כדאי לאדם לפדות מן הקדש אלא באופן שלא יעבדה מש״ה איננה שוה אלא בזרע שעורים שא״צ עיבוד רב. וממילא אפילו כשהבעלים גואלין א״צ ליתן יותר רק החומש. שהרי אין לה שווי ביותר לשום אדם מש״ה בשדה מקנה קי״ל כחכמים דפודין בשוויה משום שאם ישביח הפודה שמין לבעלים:
+**זרע חומר שערים וגו׳.** והנה יש להסביר טעמא דהאי דינא אע״ג שמכ״מ חק הוא שהרי אין נ״מ בין פרדסות סבסטי בין חולת המחוז כדתנן בפ״ג דערכין מכ״מ ה״ז ככל חוקי התורה שעיקרן בטעם והפרטים חקה כמש״כ הרמב״ן כ״פ. וע׳ תוס׳ פסחים ד״ל ע״ב בד״ה התורה. ונראה משום דגזרה התורה שאם לא יגאל המקדיש ומכרה לאחר יוצאת לכהנים ביובל. וא״כ אין כדאי להקונה להשביחה שהרי לא יטול מן הכהנים את השבח. כמו המוכר שדה אחוזה שמקבל השבח מן הבעלים כמש״כ לעיל כ״ה כ״ח. וא״כ אין כדאי לאדם לפדות מן הקדש אלא באופן שלא יעבדה מש״ה איננה שוה אלא בזרע שעורים שא״צ עיבוד רב. וממילא אפילו כשהבעלים גואלין א״צ ליתן יותר רק החומש. שהרי אין לה שווי ביותר לשום אדם מש״ה בשדה מקנה קי״ל כחכמים דפודין בשוויה משום שאם ישביח הפודה שמין לבעלים:
 
 
 
@@ -9766,7 +9766,7 @@ Do not act as a merchant in your people - That is to say, with your people, as I
 [https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/27:29:1](https://torahapp.org/share/book/Haamek%20Davar%20on%20Leviticus/r/27:29:1)
 
 
-**כל חרם וגו׳.**הדרשות ידוע. והרמב״ן העלה דבר נפלא שהמלך או סנה״ג אם החרימו את האדם יומת. וזה פלא. וכבר הארכנו בזה בהע״ש סימן קמ״ב אות ט׳. ונראה עפ״י הפשט כמש״כ בפ׳ משפטים עה״פ וכי יזיד איש וגו׳ שהמלך יכול להרוג את הרוצח בלי התראה וע״ז כתיב מעם מזבחי תקחנו למות. ואינו דומה למורד במלך שהמזבח קולטו. וכאן הוסיף המקרא שאם נחרם מן המלך שיהרגנו כל מוצאו בשביל רציחה שיכול המלך לגזור אזי לא יפדה מות יומת. וכבר יש להבין זה הדין מהא דכתיב מעם מזבחי תקחנו למות. מכש״כ שא״א לפדותו בכסף. מש״ה מפרש בגמרא בא״א. אבל פשט הכתוב כמש״כ:
+**כל חרם וגו׳.** הדרשות ידוע. והרמב״ן העלה דבר נפלא שהמלך או סנה״ג אם החרימו את האדם יומת. וזה פלא. וכבר הארכנו בזה בהע״ש סימן קמ״ב אות ט׳. ונראה עפ״י הפשט כמש״כ בפ׳ משפטים עה״פ וכי יזיד איש וגו׳ שהמלך יכול להרוג את הרוצח בלי התראה וע״ז כתיב מעם מזבחי תקחנו למות. ואינו דומה למורד במלך שהמזבח קולטו. וכאן הוסיף המקרא שאם נחרם מן המלך שיהרגנו כל מוצאו בשביל רציחה שיכול המלך לגזור אזי לא יפדה מות יומת. וכבר יש להבין זה הדין מהא דכתיב מעם מזבחי תקחנו למות. מכש״כ שא״א לפדותו בכסף. מש״ה מפרש בגמרא בא״א. אבל פשט הכתוב כמש״כ:
 
 
 

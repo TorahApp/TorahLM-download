@@ -56792,7 +56792,7 @@ with harp and the sound of music.
 בַּחֲצֹצְרוֹת וְקוֹל שׁוֹפָר
 
 
-With trumpets and the sound of the*shofar*
+With trumpets and the sound of the *shofar*
 
 
 ###### Shabbat Siddur Sefard Linear, The Morning Prayers, Mizmor Shir 350

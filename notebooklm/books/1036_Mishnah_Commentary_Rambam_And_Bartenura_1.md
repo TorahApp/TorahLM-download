@@ -33446,7 +33446,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria
 **וַאֲסוּרִים.** מַעֲשֵׂר שֵׁנִי וּבִכּוּרִים שֶׁנִּתְעָרְבוּ בְּחֻלִּין אוֹסְרִים תַּעֲרֻבְתָּן בְּכָל שֶׁהוּ, וְאֵין עוֹלִים בְּאֶחָד וּמֵאָה:
 
 
-**Are forbidden.** [If ]*maaser sheni* or *bikkurim* become mixed with *chullin*, the mixture is forbidden irrespective of the relative quantities, and [they] are not nullified if [the ratio to the *chullin* is less than] one to a hundred.
+**Are forbidden.** [If ] *maaser sheni* or *bikkurim* become mixed with *chullin*, the mixture is forbidden irrespective of the relative quantities, and [they] are not nullified if [the ratio to the *chullin* is less than] one to a hundred.
 
 
 ###### Bartenura on Mishnah Bikkurim 2:2:8
@@ -51294,7 +51294,7 @@ Babylonian kutah - it's made from moldy bread and milk. They would dip foods int
 [https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Pesachim/r/3:5:1](https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Pesachim/r/3:5:1)
 
 
-**שְׂאֹר.** שֶׁלֹּא הֶחְמִיץ כָּל צָרְכּוֹ: [סָדוּק].</b> דֶּרֶךְ הַבָּצֵק כְּשֶׁמַּחְמִיץ נַעֲשֶׂה סְדָקִים סְדָקִים:
+**שְׂאֹר.** שֶׁלֹּא הֶחְמִיץ כָּל צָרְכּוֹ: [סָדוּק]. דֶּרֶךְ הַבָּצֵק כְּשֶׁמַּחְמִיץ נַעֲשֶׂה סְדָקִים סְדָקִים:
 
 
 שיאור – that did not ferment all the way: [cracks] it is the manner of dough that rfermits that it makes many cracks.

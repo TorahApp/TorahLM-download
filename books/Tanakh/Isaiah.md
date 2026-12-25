@@ -59,7 +59,7 @@ The ox knows his owner, and the ass his master’s crib: but Yisra᾽el does not
 [https://torahapp.org/share/book/Isaiah/r/1:4](https://torahapp.org/share/book/Isaiah/r/1:4)
 
 
-ה֣וֹי**׀** גּ֣וֹי חֹטֵ֗א עַ֚ם כֶּ֣בֶד עָוֺ֔ן זֶ֣רַע מְרֵעִ֔ים בָּנִ֖ים מַשְׁחִיתִ֑ים עָזְב֣וּ אֶת־יְהֹוָ֗ה נִֽאֲצ֛וּ אֶת־קְד֥וֹשׁ יִשְׂרָאֵ֖ל נָזֹ֥רוּ אָחֽוֹר׃
+ה֣וֹי **׀** גּ֣וֹי חֹטֵ֗א עַ֚ם כֶּ֣בֶד עָוֺ֔ן זֶ֣רַע מְרֵעִ֔ים בָּנִ֖ים מַשְׁחִיתִ֑ים עָזְב֣וּ אֶת־יְהֹוָ֗ה נִֽאֲצ֛וּ אֶת־קְד֥וֹשׁ יִשְׂרָאֵ֖ל נָזֹ֥רוּ אָחֽוֹר׃
 
 
 Ah sinful nation, a people laden with iniquity, a seed of evildoers, children that deal corruptly: they have forsaken the Lord, they have provoked the Holy One of Yisra᾽el to anger, they are gone away backward.
@@ -114,7 +114,7 @@ And the daughter of Żiyyon is left like a shelter in a vineyard, like a lodge i
 [https://torahapp.org/share/book/Isaiah/r/1:9](https://torahapp.org/share/book/Isaiah/r/1:9)
 
 
-לוּלֵי֙ יְהֹוָ֣ה צְבָא֔וֹת הוֹתִ֥יר לָ֛נוּ שָׂרִ֖יד כִּמְעָ֑ט כִּסְדֹ֣ם הָיִ֔ינוּ לַעֲמֹרָ֖ה דָּמִֽינוּ׃{פ}
+לוּלֵי֙ יְהֹוָ֣ה צְבָא֔וֹת הוֹתִ֥יר לָ֛נוּ שָׂרִ֖יד כִּמְעָ֑ט כִּסְדֹ֣ם הָיִ֔ינוּ לַעֲמֹרָ֖ה דָּמִֽינוּ׃ {פ}
 
 
 If the Lord of hosts had not left us a very small remnant, we should have been like Sedom, and we should have been like ῾Amora.
@@ -202,7 +202,7 @@ Wash you, make you clean; put away the evil of your doings from before my eyes; 
 [https://torahapp.org/share/book/Isaiah/r/1:17](https://torahapp.org/share/book/Isaiah/r/1:17)
 
 
-לִמְד֥וּ הֵיטֵ֛ב דִּרְשׁ֥וּ מִשְׁפָּ֖ט אַשְּׁר֣וּ חָמ֑וֹץ שִׁפְט֣וּ יָת֔וֹם רִ֖יבוּ אַלְמָנָֽה׃{ס}
+לִמְד֥וּ הֵיטֵ֛ב דִּרְשׁ֥וּ מִשְׁפָּ֖ט אַשְּׁר֣וּ חָמ֑וֹץ שִׁפְט֣וּ יָת֔וֹם רִ֖יבוּ אַלְמָנָֽה׃ {ס}
 
 
 learn to do well; seek judgment, relieve the oppressed, judge the fatherless, plead for the widow.
@@ -235,7 +235,7 @@ If you are willing and obedient, you shall eat the good of the land:
 [https://torahapp.org/share/book/Isaiah/r/1:20](https://torahapp.org/share/book/Isaiah/r/1:20)
 
 
-וְאִם־תְּמָאֲנ֖וּ וּמְרִיתֶ֑ם חֶ֣רֶב תְּאֻכְּל֔וּ כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃{פ}
+וְאִם־תְּמָאֲנ֖וּ וּמְרִיתֶ֑ם חֶ֣רֶב תְּאֻכְּל֔וּ כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}
 
 
 but if you refuse and rebel, you shall be devoured with the sword: for the mouth of the Lord has spoken it.
@@ -268,7 +268,7 @@ Thy silver is become dross, thy wine is mixed with water:
 [https://torahapp.org/share/book/Isaiah/r/1:23](https://torahapp.org/share/book/Isaiah/r/1:23)
 
 
-שָׂרַ֣יִךְ סוֹרְרִ֗ים וְחַבְרֵי֙ גַּנָּבִ֔ים כֻּלּוֹ֙ אֹהֵ֣ב שֹׁ֔חַד וְרֹדֵ֖ף שַׁלְמֹנִ֑ים יָתוֹם֙ לֹ֣א יִשְׁפֹּ֔טוּ וְרִ֥יב אַלְמָנָ֖ה לֹא־יָב֥וֹא אֲלֵיהֶֽם׃{ס}
+שָׂרַ֣יִךְ סוֹרְרִ֗ים וְחַבְרֵי֙ גַּנָּבִ֔ים כֻּלּוֹ֙ אֹהֵ֣ב שֹׁ֔חַד וְרֹדֵ֖ף שַׁלְמֹנִ֑ים יָתוֹם֙ לֹ֣א יִשְׁפֹּ֔טוּ וְרִ֥יב אַלְמָנָ֖ה לֹא־יָב֥וֹא אֲלֵיהֶֽם׃ {ס}
 
 
 thy princes are rebellious, and companions of thieves: every one loves bribes, and follows after rewards: they judge not the fatherless neither does the cause of the widow reach them.
@@ -356,7 +356,7 @@ For you shall be like an oak whose leave are fading, and like a garden that has 
 [https://torahapp.org/share/book/Isaiah/r/1:31](https://torahapp.org/share/book/Isaiah/r/1:31)
 
 
-וְהָיָ֤ה הֶחָסֹן֙ לִנְעֹ֔רֶת וּפֹעֲל֖וֹ לְנִיצ֑וֹץ וּבָעֲר֧וּ שְׁנֵיהֶ֛ם יַחְדָּ֖ו וְאֵ֥ין מְכַבֶּֽה׃{פ}
+וְהָיָ֤ה הֶחָסֹן֙ לִנְעֹ֔רֶת וּפֹעֲל֖וֹ לְנִיצ֑וֹץ וּבָעֲר֧וּ שְׁנֵיהֶ֛ם יַחְדָּ֖ו וְאֵ֥ין מְכַבֶּֽה׃ {פ}
 
 
 And the strong shall be as tow, and the maker of it as a spark, and they shall both burn together, and none shall quench them.
@@ -381,7 +381,7 @@ The word that Yesha῾yahu the son of Amoż saw concerning Yehuda and Yerushalay
 [https://torahapp.org/share/book/Isaiah/r/2:2](https://torahapp.org/share/book/Isaiah/r/2:2)
 
 
-וְהָיָ֣ה**׀** בְּאַחֲרִ֣ית הַיָּמִ֗ים נָכ֨וֹן יִֽהְיֶ֜ה הַ֤ר בֵּית־יְהֹוָה֙ בְּרֹ֣אשׁ הֶהָרִ֔ים וְנִשָּׂ֖א מִגְּבָע֑וֹת וְנָהֲר֥וּ אֵלָ֖יו כׇּל־הַגּוֹיִֽם׃
+וְהָיָ֣ה **׀** בְּאַחֲרִ֣ית הַיָּמִ֗ים נָכ֨וֹן יִֽהְיֶ֜ה הַ֤ר בֵּית־יְהֹוָה֙ בְּרֹ֣אשׁ הֶהָרִ֔ים וְנִשָּׂ֖א מִגְּבָע֑וֹת וְנָהֲר֥וּ אֵלָ֖יו כׇּל־הַגּוֹיִֽם׃
 
 
 And it shall come to pass in the last days, that the mountain of the Lord’s house shall be established on the top of the mountains, and shall be exalted above the hills; and all the nations shall flow unto it.
@@ -392,7 +392,7 @@ And it shall come to pass in the last days, that the mountain of the Lord’s ho
 [https://torahapp.org/share/book/Isaiah/r/2:3](https://torahapp.org/share/book/Isaiah/r/2:3)
 
 
-וְֽהָלְכ֞וּ עַמִּ֣ים רַבִּ֗ים וְאָֽמְרוּ֙ לְכ֣וּ**׀** וְנַעֲלֶ֣ה אֶל־הַר־יְהֹוָ֗ה אֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב וְיֹרֵ֙נוּ֙ מִדְּרָכָ֔יו וְנֵלְכָ֖ה בְּאֹרְחֹתָ֑יו כִּ֤י מִצִּיּוֹן֙ תֵּצֵ֣א תוֹרָ֔ה וּדְבַר־יְהֹוָ֖ה מִירוּשָׁלָֽ͏ִם׃
+וְֽהָלְכ֞וּ עַמִּ֣ים רַבִּ֗ים וְאָֽמְרוּ֙ לְכ֣וּ **׀** וְנַעֲלֶ֣ה אֶל־הַר־יְהֹוָ֗ה אֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב וְיֹרֵ֙נוּ֙ מִדְּרָכָ֔יו וְנֵלְכָ֖ה בְּאֹרְחֹתָ֑יו כִּ֤י מִצִּיּוֹן֙ תֵּצֵ֣א תוֹרָ֔ה וּדְבַר־יְהֹוָ֖ה מִירוּשָׁלָֽ͏ִם׃
 
 
 And many people shall go and say, Come, and let us go up to the mountain of the Lord, to the house of the God of Ya῾aqov; and he will teach us of his ways, and we will walk in his paths: for out of Żiyyon shall go forth Tora, and the word of the Lord from Yerushalayim.
@@ -403,7 +403,7 @@ And many people shall go and say, Come, and let us go up to the mountain of the 
 [https://torahapp.org/share/book/Isaiah/r/2:4](https://torahapp.org/share/book/Isaiah/r/2:4)
 
 
-וְשָׁפַט֙ בֵּ֣ין הַגּוֹיִ֔ם וְהוֹכִ֖יחַ לְעַמִּ֣ים רַבִּ֑ים וְכִתְּת֨וּ חַרְבוֹתָ֜ם לְאִתִּ֗ים וַחֲנִיתֽוֹתֵיהֶם֙ לְמַזְמֵר֔וֹת לֹא־יִשָּׂ֨א ג֤וֹי אֶל־גּוֹי֙ חֶ֔רֶב וְלֹֽא־יִלְמְד֥וּ ע֖וֹד מִלְחָמָֽה׃{פ}
+וְשָׁפַט֙ בֵּ֣ין הַגּוֹיִ֔ם וְהוֹכִ֖יחַ לְעַמִּ֣ים רַבִּ֑ים וְכִתְּת֨וּ חַרְבוֹתָ֜ם לְאִתִּ֗ים וַחֲנִיתֽוֹתֵיהֶם֙ לְמַזְמֵר֔וֹת לֹא־יִשָּׂ֨א ג֤וֹי אֶל־גּוֹי֙ חֶ֔רֶב וְלֹֽא־יִלְמְד֥וּ ע֖וֹד מִלְחָמָֽה׃ {פ}
 
 
 And he shall judge among the nations, and shall decide among many people: and they shall beat their swords into plowshares, and their spears into pruning hooks: nation shall not lift up sword against nation, neither shall they learn war any more.
@@ -480,7 +480,7 @@ Enter into the rock, and hide in the dust, for fear of the Lord, and for the glo
 [https://torahapp.org/share/book/Isaiah/r/2:11](https://torahapp.org/share/book/Isaiah/r/2:11)
 
 
-עֵינֵ֞י גַּבְה֤וּת אָדָם֙ שָׁפֵ֔ל וְשַׁ֖ח ר֣וּם אֲנָשִׁ֑ים וְנִשְׂגַּ֧ב יְהֹוָ֛ה לְבַדּ֖וֹ בַּיּ֥וֹם הַהֽוּא׃{פ}
+עֵינֵ֞י גַּבְה֤וּת אָדָם֙ שָׁפֵ֔ל וְשַׁ֖ח ר֣וּם אֲנָשִׁ֑ים וְנִשְׂגַּ֧ב יְהֹוָ֛ה לְבַדּ֖וֹ בַּיּ֥וֹם הַהֽוּא׃ {פ}
 
 
 The lofty looks of man shall be humbled, and the haughtiness of men shall be bowed down, and the Lord alone shall be exalted on that day.
@@ -601,7 +601,7 @@ to go into the clefts of the rocks, and into the crevices of the ragged rocks, f
 [https://torahapp.org/share/book/Isaiah/r/2:22](https://torahapp.org/share/book/Isaiah/r/2:22)
 
 
-חִדְל֤וּ לָכֶם֙ מִן־הָ֣אָדָ֔ם אֲשֶׁ֥ר נְשָׁמָ֖ה בְּאַפּ֑וֹ כִּֽי־בַמֶּ֥ה נֶחְשָׁ֖ב הֽוּא׃{פ}
+חִדְל֤וּ לָכֶם֙ מִן־הָ֣אָדָ֔ם אֲשֶׁ֥ר נְשָׁמָ֖ה בְּאַפּ֑וֹ כִּֽי־בַמֶּ֥ה נֶחְשָׁ֖ב הֽוּא׃ {פ}
 
 
 Cease from man, though his breath be in his nostrils: for in what is he to be accounted of?
@@ -681,7 +681,7 @@ When a man shall take hold of his brother of the house of his father, saying, Th
 [https://torahapp.org/share/book/Isaiah/r/3:7](https://torahapp.org/share/book/Isaiah/r/3:7)
 
 
-יִשָּׂא֩ בַיּ֨וֹם הַה֤וּא׀לֵאמֹר֙ לֹא־אֶהְיֶ֣ה חֹבֵ֔שׁ וּבְבֵיתִ֕י אֵ֥ין לֶ֖חֶם וְאֵ֣ין שִׂמְלָ֑ה לֹ֥א תְשִׂימֻ֖נִי קְצִ֥ין עָֽם׃
+יִשָּׂא֩ בַיּ֨וֹם הַה֤וּא ׀ לֵאמֹר֙ לֹא־אֶהְיֶ֣ה חֹבֵ֔שׁ וּבְבֵיתִ֕י אֵ֥ין לֶ֖חֶם וְאֵ֣ין שִׂמְלָ֑ה לֹ֥א תְשִׂימֻ֖נִי קְצִ֥ין עָֽם׃
 
 
 in that day shall he swear, saying, I will not be a healer; for in my house is neither bread nor clothing: make me not a ruler of the people.
@@ -736,7 +736,7 @@ Alas! it shall be ill with the wicked: for according to the deserving of his han
 [https://torahapp.org/share/book/Isaiah/r/3:12](https://torahapp.org/share/book/Isaiah/r/3:12)
 
 
-עַמִּי֙ נֹגְשָׂ֣יו מְעוֹלֵ֔ל וְנָשִׁ֖ים מָ֣שְׁלוּ ב֑וֹ עַמִּי֙ מְאַשְּׁרֶ֣יךָ מַתְעִ֔ים וְדֶ֥רֶךְ אֹרְחֹתֶ֖יךָ בִּלֵּֽעוּ׃{פ}
+עַמִּי֙ נֹגְשָׂ֣יו מְעוֹלֵ֔ל וְנָשִׁ֖ים מָ֣שְׁלוּ ב֑וֹ עַמִּי֙ מְאַשְּׁרֶ֣יךָ מַתְעִ֔ים וְדֶ֥רֶךְ אֹרְחֹתֶ֖יךָ בִּלֵּֽעוּ׃ {פ}
 
 
 As for my people, children are their oppressors, and women rule over them. O my people, they that lead thee cause thee to err, and destroy the way of thy paths.
@@ -769,7 +769,7 @@ The Lord will enter into judgment with the elders of his people, and its princes
 [https://torahapp.org/share/book/Isaiah/r/3:15](https://torahapp.org/share/book/Isaiah/r/3:15)
 
 
-(מלכם) [מַה־לָּכֶם֙] תְּדַכְּא֣וּ עַמִּ֔י וּפְנֵ֥י עֲנִיִּ֖ים תִּטְחָ֑נוּ נְאֻם־אֲדֹנָ֥י יֱהֹוִ֖ה צְבָאֽוֹת׃{ס}
+(מלכם) [מַה־לָּכֶם֙] תְּדַכְּא֣וּ עַמִּ֔י וּפְנֵ֥י עֲנִיִּ֖ים תִּטְחָ֑נוּ נְאֻם־אֲדֹנָ֥י יֱהֹוִ֖ה צְבָאֽוֹת׃ {ס}
 
 
 What mean you by crushing my people to pieces, and grinding the faces of the poor? says the Lord God of hosts.
@@ -791,7 +791,7 @@ Moreover the Lord says, Because the daughters of Żiyyon are haughty, and walk w
 [https://torahapp.org/share/book/Isaiah/r/3:17](https://torahapp.org/share/book/Isaiah/r/3:17)
 
 
-וְשִׂפַּ֣ח אֲדֹנָ֔י קׇדְקֹ֖ד בְּנ֣וֹת צִיּ֑וֹן וַיהֹוָ֖ה פׇּתְהֵ֥ן יְעָרֶֽה׃{ס}
+וְשִׂפַּ֣ח אֲדֹנָ֔י קׇדְקֹ֖ד בְּנ֣וֹת צִיּ֑וֹן וַיהֹוָ֖ה פׇּתְהֵ֥ן יְעָרֶֽה׃ {ס}
 
 
 therefore the Lord will smite with a scab the crown of the head of the daughters of Żiyyon, and the Lord will lay bare their secret parts.
@@ -904,7 +904,7 @@ and her gates shall both lament and mourn; and she being desolate shall sit upon
 [https://torahapp.org/share/book/Isaiah/r/4:1](https://torahapp.org/share/book/Isaiah/r/4:1)
 
 
-וְהֶחֱזִ֩יקוּ֩ שֶׁ֨בַע נָשִׁ֜ים בְּאִ֣ישׁ אֶחָ֗ד בַּיּ֤וֹם הַהוּא֙ לֵאמֹ֔ר לַחְמֵ֣נוּ נֹאכֵ֔ל וְשִׂמְלָתֵ֖נוּ נִלְבָּ֑שׁ רַ֗ק יִקָּרֵ֤א שִׁמְךָ֙ עָלֵ֔ינוּ אֱסֹ֖ף חֶרְפָּתֵֽנוּ׃{ס}
+וְהֶחֱזִ֩יקוּ֩ שֶׁ֨בַע נָשִׁ֜ים בְּאִ֣ישׁ אֶחָ֗ד בַּיּ֤וֹם הַהוּא֙ לֵאמֹ֔ר לַחְמֵ֣נוּ נֹאכֵ֔ל וְשִׂמְלָתֵ֖נוּ נִלְבָּ֑שׁ רַ֗ק יִקָּרֵ֤א שִׁמְךָ֙ עָלֵ֔ינוּ אֱסֹ֖ף חֶרְפָּתֵֽנוּ׃ {ס}
 
 
 And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name; take away our reproach.
@@ -926,7 +926,7 @@ In that day shall the plant of the Lord be beautiful and glorious, and the fruit
 [https://torahapp.org/share/book/Isaiah/r/4:3](https://torahapp.org/share/book/Isaiah/r/4:3)
 
 
-וְהָיָ֣ה**׀** הַנִּשְׁאָ֣ר בְּצִיּ֗וֹן וְהַנּוֹתָר֙ בִּיר֣וּשָׁלַ֔͏ִם קָד֖וֹשׁ יֵאָ֣מֶר ל֑וֹ כׇּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּשָׁלָֽ͏ִם׃
+וְהָיָ֣ה **׀** הַנִּשְׁאָ֣ר בְּצִיּ֗וֹן וְהַנּוֹתָר֙ בִּיר֣וּשָׁלַ֔͏ִם קָד֖וֹשׁ יֵאָ֣מֶר ל֑וֹ כׇּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּשָׁלָֽ͏ִם׃
 
 
 And it shall come to pass, that he that is left in Żiyyon, and he that remains in Yerushalayim, shall be called holy, every one in Yerushalayim that is written to life:
@@ -937,7 +937,7 @@ And it shall come to pass, that he that is left in Żiyyon, and he that remains 
 [https://torahapp.org/share/book/Isaiah/r/4:4](https://torahapp.org/share/book/Isaiah/r/4:4)
 
 
-אִ֣ם**׀** רָחַ֣ץ אֲדֹנָ֗י אֵ֚ת צֹאַ֣ת בְּנוֹת־צִיּ֔וֹן וְאֶת־דְּמֵ֥י יְרוּשָׁלַ֖͏ִם יָדִ֣יחַ מִקִּרְבָּ֑הּ בְּר֥וּחַ מִשְׁפָּ֖ט וּבְר֥וּחַ בָּעֵֽר׃
+אִ֣ם **׀** רָחַ֣ץ אֲדֹנָ֗י אֵ֚ת צֹאַ֣ת בְּנוֹת־צִיּ֔וֹן וְאֶת־דְּמֵ֥י יְרוּשָׁלַ֖͏ִם יָדִ֣יחַ מִקִּרְבָּ֑הּ בְּר֥וּחַ מִשְׁפָּ֖ט וּבְר֥וּחַ בָּעֵֽר׃
 
 
 when the Lord shall have washed away the filth of the daughters of Żiyyon, and shall have purged the blood of Yerushalayim from its midst by the spirit of judgment, and by the spirit of burning.
@@ -948,7 +948,7 @@ when the Lord shall have washed away the filth of the daughters of Żiyyon, and 
 [https://torahapp.org/share/book/Isaiah/r/4:5](https://torahapp.org/share/book/Isaiah/r/4:5)
 
 
-וּבָרָ֣א יְהֹוָ֡ה עַל֩ כׇּל־מְכ֨וֹן הַר־צִיּ֜וֹן וְעַל־מִקְרָאֶ֗הָ עָנָ֤ן׀יוֹמָם֙ וְעָשָׁ֔ן וְנֹ֛גַהּ אֵ֥שׁ לֶהָבָ֖ה לָ֑יְלָה כִּ֥י עַל־כׇּל־כָּב֖וֹד חֻפָּֽה׃
+וּבָרָ֣א יְהֹוָ֡ה עַל֩ כׇּל־מְכ֨וֹן הַר־צִיּ֜וֹן וְעַל־מִקְרָאֶ֗הָ עָנָ֤ן ׀ יוֹמָם֙ וְעָשָׁ֔ן וְנֹ֛גַהּ אֵ֥שׁ לֶהָבָ֖ה לָ֑יְלָה כִּ֥י עַל־כׇּל־כָּב֖וֹד חֻפָּֽה׃
 
 
 And the Lord will create upon every dwelling place of mount Żiyyon, and upon her assemblies, a cloud and smoke by day, and the shining of a flaming fire by night: for upon all the glory shall there be a canopy.
@@ -959,7 +959,7 @@ And the Lord will create upon every dwelling place of mount Żiyyon, and upon he
 [https://torahapp.org/share/book/Isaiah/r/4:6](https://torahapp.org/share/book/Isaiah/r/4:6)
 
 
-וְסֻכָּ֛ה תִּהְיֶ֥ה לְצֵל־יוֹמָ֖ם מֵחֹ֑רֶב וּלְמַחְסֶה֙ וּלְמִסְתּ֔וֹר מִזֶּ֖רֶם וּמִמָּטָֽר׃{פ}
+וְסֻכָּ֛ה תִּהְיֶ֥ה לְצֵל־יוֹמָ֖ם מֵחֹ֑רֶב וּלְמַחְסֶה֙ וּלְמִסְתּ֔וֹר מִזֶּ֖רֶם וּמִמָּטָֽר׃ {פ}
 
 
 And there shall be a tabernacle for a shadow in the daytime from the heat, and for a place of refuge, and for a covert from storm and from rain.
@@ -1039,7 +1039,7 @@ and I will lay it waste: it shall be neither pruned, nor hoed; but there shall c
 [https://torahapp.org/share/book/Isaiah/r/5:7](https://torahapp.org/share/book/Isaiah/r/5:7)
 
 
-כִּ֣י כֶ֜רֶם יְהֹוָ֤ה צְבָאוֹת֙ בֵּ֣ית יִשְׂרָאֵ֔ל וְאִ֣ישׁ יְהוּדָ֔ה נְטַ֖ע שַׁעֲשׁוּעָ֑יו וַיְקַ֤ו לְמִשְׁפָּט֙ וְהִנֵּ֣ה מִשְׂפָּ֔ח לִצְדָקָ֖ה וְהִנֵּ֥ה צְעָקָֽה׃{פ}
+כִּ֣י כֶ֜רֶם יְהֹוָ֤ה צְבָאוֹת֙ בֵּ֣ית יִשְׂרָאֵ֔ל וְאִ֣ישׁ יְהוּדָ֔ה נְטַ֖ע שַׁעֲשׁוּעָ֑יו וַיְקַ֤ו לְמִשְׁפָּט֙ וְהִנֵּ֣ה מִשְׂפָּ֔ח לִצְדָקָ֖ה וְהִנֵּ֥ה צְעָקָֽה׃ {פ}
 
 
 For the vineyard of the Lord of hosts is the house of Yisra᾽el, and the men of Yehuda his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry.
@@ -1072,7 +1072,7 @@ In my ears said the Lord of hosts, Of a truth many houses shall be desolate, gre
 [https://torahapp.org/share/book/Isaiah/r/5:10](https://torahapp.org/share/book/Isaiah/r/5:10)
 
 
-כִּ֗י עֲשֶׂ֙רֶת֙ צִמְדֵּי־כֶ֔רֶם יַעֲשׂ֖וּ בַּ֣ת אֶחָ֑ת וְזֶ֥רַע חֹ֖מֶר יַעֲשֶׂ֥ה אֵיפָֽה׃{ס}
+כִּ֗י עֲשֶׂ֙רֶת֙ צִמְדֵּי־כֶ֔רֶם יַעֲשׂ֖וּ בַּ֣ת אֶחָ֑ת וְזֶ֥רַע חֹ֖מֶר יַעֲשֶׂ֥ה אֵיפָֽה׃ {ס}
 
 
 For ten acres of vineyard shall yield the measure of a bat, and the seed of a ĥomer shall yield one efa.
@@ -1149,7 +1149,7 @@ But the Lord of hosts shall be exalted in the judgment, and God that is holy sha
 [https://torahapp.org/share/book/Isaiah/r/5:17](https://torahapp.org/share/book/Isaiah/r/5:17)
 
 
-וְרָע֥וּ כְבָשִׂ֖ים כְּדׇבְרָ֑ם וְחׇרְב֥וֹת מֵחִ֖ים גָּרִ֥ים יֹאכֵֽלוּ׃{ס}
+וְרָע֥וּ כְבָשִׂ֖ים כְּדׇבְרָ֑ם וְחׇרְב֥וֹת מֵחִ֖ים גָּרִ֥ים יֹאכֵֽלוּ׃ {ס}
 
 
 Then shall the lambs feed as in their pasture, and fat ones and strangers shall feed in the ruins.
@@ -1171,7 +1171,7 @@ Woe to them that draw iniquity with cords of vanity, and sin as it were with a c
 [https://torahapp.org/share/book/Isaiah/r/5:19](https://torahapp.org/share/book/Isaiah/r/5:19)
 
 
-הָאֹמְרִ֗ים יְמַהֵ֧ר׀יָחִ֛ישָׁה מַעֲשֵׂ֖הוּ לְמַ֣עַן נִרְאֶ֑ה וְתִקְרַ֣ב וְתָב֗וֹאָה עֲצַ֛ת קְד֥וֹשׁ יִשְׂרָאֵ֖ל וְנֵדָֽעָה׃{פ}
+הָאֹמְרִ֗ים יְמַהֵ֧ר ׀ יָחִ֛ישָׁה מַעֲשֵׂ֖הוּ לְמַ֣עַן נִרְאֶ֑ה וְתִקְרַ֣ב וְתָב֗וֹאָה עֲצַ֛ת קְד֥וֹשׁ יִשְׂרָאֵ֖ל וְנֵדָֽעָה׃ {פ}
 
 
 that say, Let him make speed, and hasten his work, that we may see it: and let the counsel of the Holy One of Yisra᾽el draw near and come, that we may know it!
@@ -1182,7 +1182,7 @@ that say, Let him make speed, and hasten his work, that we may see it: and let t
 [https://torahapp.org/share/book/Isaiah/r/5:20](https://torahapp.org/share/book/Isaiah/r/5:20)
 
 
-ה֣וֹי הָאֹמְרִ֥ים לָרַ֛ע ט֖וֹב וְלַטּ֣וֹב רָ֑ע שָׂמִ֨ים חֹ֤שֶׁךְ לְאוֹר֙ וְא֣וֹר לְחֹ֔שֶׁךְ שָׂמִ֥ים מַ֛ר לְמָת֖וֹק וּמָת֥וֹק לְמָֽר׃{ס}
+ה֣וֹי הָאֹמְרִ֥ים לָרַ֛ע ט֖וֹב וְלַטּ֣וֹב רָ֑ע שָׂמִ֨ים חֹ֤שֶׁךְ לְאוֹר֙ וְא֣וֹר לְחֹ֔שֶׁךְ שָׂמִ֥ים מַ֛ר לְמָת֖וֹק וּמָת֥וֹק לְמָֽר׃ {ס}
 
 
 Woe to them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
@@ -1193,7 +1193,7 @@ Woe to them that call evil good, and good evil; that put darkness for light, and
 [https://torahapp.org/share/book/Isaiah/r/5:21](https://torahapp.org/share/book/Isaiah/r/5:21)
 
 
-ה֖וֹי חֲכָמִ֣ים בְּעֵינֵיהֶ֑ם וְנֶ֥גֶד פְּנֵיהֶ֖ם נְבֹנִֽים׃{ס}
+ה֖וֹי חֲכָמִ֣ים בְּעֵינֵיהֶ֑ם וְנֶ֥גֶד פְּנֵיהֶ֖ם נְבֹנִֽים׃ {ס}
 
 
 Woe to them that are wise in their own eyes, and prudent in their own sight!
@@ -1215,7 +1215,7 @@ Woe to them that are mighty to drink wine, and warriors to mingle strong drink:
 [https://torahapp.org/share/book/Isaiah/r/5:23](https://torahapp.org/share/book/Isaiah/r/5:23)
 
 
-מַצְדִּיקֵ֥י רָשָׁ֖ע עֵ֣קֶב שֹׁ֑חַד וְצִדְקַ֥ת צַדִּיקִ֖ים יָסִ֥ירוּ מִמֶּֽנּוּ׃{פ}
+מַצְדִּיקֵ֥י רָשָׁ֖ע עֵ֣קֶב שֹׁ֑חַד וְצִדְקַ֥ת צַדִּיקִ֖ים יָסִ֥ירוּ מִמֶּֽנּוּ׃ {פ}
 
 
 who justify the wicked for a bribe, and take away the righteousness of the righteous from him!
@@ -1292,7 +1292,7 @@ their roaring shall be like a lion, they shall shout and roar like young lions: 
 [https://torahapp.org/share/book/Isaiah/r/5:30](https://torahapp.org/share/book/Isaiah/r/5:30)
 
 
-וְיִנְהֹ֥ם עָלָ֛יו בַּיּ֥וֹם הַה֖וּא כְּנַהֲמַת־יָ֑ם וְנִבַּ֤ט לָאָ֙רֶץ֙ וְהִנֵּה־חֹ֔שֶׁךְ צַ֣ר וָא֔וֹר חָשַׁ֖ךְ בַּעֲרִיפֶֽיהָ׃{פ}
+וְיִנְהֹ֥ם עָלָ֛יו בַּיּ֥וֹם הַה֖וּא כְּנַהֲמַת־יָ֑ם וְנִבַּ֤ט לָאָ֙רֶץ֙ וְהִנֵּה־חֹ֔שֶׁךְ צַ֣ר וָא֔וֹר חָשַׁ֖ךְ בַּעֲרִיפֶֽיהָ׃ {פ}
 
 
 And in that day they shall roar against them like the roaring of the sea: and if one look to the land, behold narrow darkness: the light also is darkened in its heavens.
@@ -1317,7 +1317,7 @@ In the year that king ῾Uzziyyahu died I saw the Lord sitting upon a throne, hi
 [https://torahapp.org/share/book/Isaiah/r/6:2](https://torahapp.org/share/book/Isaiah/r/6:2)
 
 
-שְׂרָפִ֨ים עֹמְדִ֤ים׀מִמַּ֙עַל֙ ל֔וֹ שֵׁ֧שׁ כְּנָפַ֛יִם שֵׁ֥שׁ כְּנָפַ֖יִם לְאֶחָ֑ד בִּשְׁתַּ֣יִם**׀** יְכַסֶּ֣ה פָנָ֗יו וּבִשְׁתַּ֛יִם יְכַסֶּ֥ה רַגְלָ֖יו וּבִשְׁתַּ֥יִם יְעוֹפֵֽף׃
+שְׂרָפִ֨ים עֹמְדִ֤ים ׀ מִמַּ֙עַל֙ ל֔וֹ שֵׁ֧שׁ כְּנָפַ֛יִם שֵׁ֥שׁ כְּנָפַ֖יִם לְאֶחָ֑ד בִּשְׁתַּ֣יִם **׀** יְכַסֶּ֣ה פָנָ֗יו וּבִשְׁתַּ֛יִם יְכַסֶּ֥ה רַגְלָ֖יו וּבִשְׁתַּ֥יִם יְעוֹפֵֽף׃
 
 
 Serafim stood above him: each one had six wings; with two he covered his face, and with two he covered his feet, and with two he did fly.
@@ -1328,7 +1328,7 @@ Serafim stood above him: each one had six wings; with two he covered his face, a
 [https://torahapp.org/share/book/Isaiah/r/6:3](https://torahapp.org/share/book/Isaiah/r/6:3)
 
 
-וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ׀קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כׇל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃
+וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כׇל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃
 
 
 And one cried to another, and said, Holy, holy, holy, is the Lord of hosts: the whole earth is full of his glory.
@@ -1438,7 +1438,7 @@ and the Lord has removed men far away, and there be a great forsaking in the mid
 [https://torahapp.org/share/book/Isaiah/r/6:13](https://torahapp.org/share/book/Isaiah/r/6:13)
 
 
-וְע֥וֹד בָּהּ֙ עֲשִׂ֣רִיָּ֔ה וְשָׁ֖בָה וְהָיְתָ֣ה לְבָעֵ֑ר כָּאֵלָ֣ה וְכָאַלּ֗וֹן אֲשֶׁ֤ר בְּשַׁלֶּ֙כֶת֙ מַצֶּ֣בֶת בָּ֔ם זֶ֥רַע קֹ֖דֶשׁ מַצַּבְתָּֽהּ׃{פ}
+וְע֥וֹד בָּהּ֙ עֲשִׂ֣רִיָּ֔ה וְשָׁ֖בָה וְהָיְתָ֣ה לְבָעֵ֑ר כָּאֵלָ֣ה וְכָאַלּ֗וֹן אֲשֶׁ֤ר בְּשַׁלֶּ֙כֶת֙ מַצֶּ֣בֶת בָּ֔ם זֶ֥רַע קֹ֖דֶשׁ מַצַּבְתָּֽהּ׃ {פ}
 
 
 And if one tenth remain in it, then that shall again be consumed: but like a terebinth and like an oak, whose stump remains when they cast their leaves, so the holy seed is its immovable stump.
@@ -1463,7 +1463,7 @@ And it came to pass in the days of Aĥaz the son of Yotam, the son of ῾Uzziyya
 [https://torahapp.org/share/book/Isaiah/r/7:2](https://torahapp.org/share/book/Isaiah/r/7:2)
 
 
-וַיֻּגַּ֗ד לְבֵ֤ית דָּוִד֙ לֵאמֹ֔ר נָ֥חָה אֲרָ֖ם עַל־אֶפְרָ֑יִם וַיָּ֤נַע לְבָבוֹ֙ וּלְבַ֣ב עַמּ֔וֹ כְּנ֥וֹעַ עֲצֵי־יַ֖עַר מִפְּנֵי־רֽוּחַ׃{ס}
+וַיֻּגַּ֗ד לְבֵ֤ית דָּוִד֙ לֵאמֹ֔ר נָ֥חָה אֲרָ֖ם עַל־אֶפְרָ֑יִם וַיָּ֤נַע לְבָבוֹ֙ וּלְבַ֣ב עַמּ֔וֹ כְּנ֥וֹעַ עֲצֵי־יַ֖עַר מִפְּנֵי־רֽוּחַ׃ {ס}
 
 
 And it was told the house of David, saying, Aram is confederate with Efrayim. And his heart was moved, and the heart of his people, as the trees of the forest are moved with the wind.
@@ -1507,7 +1507,7 @@ Because Aram, Efrayim, and the son of Remalyahu, have taken evil counsel against
 [https://torahapp.org/share/book/Isaiah/r/7:6](https://torahapp.org/share/book/Isaiah/r/7:6)
 
 
-נַעֲלֶ֤ה בִֽיהוּדָה֙ וּנְקִיצֶ֔נָּה וְנַבְקִעֶ֖נָּה אֵלֵ֑ינוּ וְנַמְלִ֥יךְ מֶ֙לֶךְ֙ בְּתוֹכָ֔הּ אֵ֖ת בֶּן־טָֽבְאַֽל׃{פ}
+נַעֲלֶ֤ה בִֽיהוּדָה֙ וּנְקִיצֶ֔נָּה וְנַבְקִעֶ֖נָּה אֵלֵ֑ינוּ וְנַמְלִ֥יךְ מֶ֙לֶךְ֙ בְּתוֹכָ֔הּ אֵ֖ת בֶּן־טָֽבְאַֽל׃ {פ}
 
 
 Let us go up against Yehuda, and harass it, and let us make a breach in it for us, and set a king in the midst of it, namely the son of Tave᾽all:
@@ -1540,7 +1540,7 @@ For the head of Aram is Dammeseq, and the head of Dammeseq is Reżin; and within
 [https://torahapp.org/share/book/Isaiah/r/7:9](https://torahapp.org/share/book/Isaiah/r/7:9)
 
 
-וְרֹ֤אשׁ אֶפְרַ֙יִם֙ שֹׁמְר֔וֹן וְרֹ֥אשׁ שֹׁמְר֖וֹן בֶּן־רְמַלְיָ֑הוּ אִ֚ם לֹ֣א תַאֲמִ֔ינוּ כִּ֖י לֹ֥א תֵאָמֵֽנוּ׃{פ}
+וְרֹ֤אשׁ אֶפְרַ֙יִם֙ שֹׁמְר֔וֹן וְרֹ֥אשׁ שֹׁמְר֖וֹן בֶּן־רְמַלְיָ֑הוּ אִ֚ם לֹ֣א תַאֲמִ֔ינוּ כִּ֖י לֹ֥א תֵאָמֵֽנוּ׃ {פ}
 
 
 And the head of Efrayim is Shomeron, and the head of Shomeron is the son of Remalyahu. If you have no faith you shall not be established.
@@ -1628,7 +1628,7 @@ For before the child shall know how to refuse the evil, and choose the good, the
 [https://torahapp.org/share/book/Isaiah/r/7:17](https://torahapp.org/share/book/Isaiah/r/7:17)
 
 
-יָבִ֨יא יְהֹוָ֜ה עָלֶ֗יךָ וְעַֽל־עַמְּךָ֮ וְעַל־בֵּ֣ית אָבִ֒יךָ֒ יָמִים֙ אֲשֶׁ֣ר לֹא־בָ֔אוּ לְמִיּ֥וֹם סוּר־אֶפְרַ֖יִם מֵעַ֣ל יְהוּדָ֑ה אֵ֖ת מֶ֥לֶךְ אַשּֽׁוּר׃{פ}
+יָבִ֨יא יְהֹוָ֜ה עָלֶ֗יךָ וְעַֽל־עַמְּךָ֮ וְעַל־בֵּ֣ית אָבִ֒יךָ֒ יָמִים֙ אֲשֶׁ֣ר לֹא־בָ֔אוּ לְמִיּ֥וֹם סוּר־אֶפְרַ֖יִם מֵעַ֣ל יְהוּדָ֑ה אֵ֖ת מֶ֥לֶךְ אַשּֽׁוּר׃ {פ}
 
 
 The Lord shall bring upon thee, and upon thy people, and upon thy father’s house, days that have not come since the day that Efrayim departed from Yehuda; namely the king of Ashshur.
@@ -1639,7 +1639,7 @@ The Lord shall bring upon thee, and upon thy people, and upon thy father’s hou
 [https://torahapp.org/share/book/Isaiah/r/7:18](https://torahapp.org/share/book/Isaiah/r/7:18)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יִשְׁרֹ֤ק יְהֹוָה֙ לַזְּב֔וּב אֲשֶׁ֥ר בִּקְצֵ֖ה יְאֹרֵ֣י מִצְרָ֑יִם וְלַ֨דְּבוֹרָ֔ה אֲשֶׁ֖ר בְּאֶ֥רֶץ אַשּֽׁוּר׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יִשְׁרֹ֤ק יְהֹוָה֙ לַזְּב֔וּב אֲשֶׁ֥ר בִּקְצֵ֖ה יְאֹרֵ֣י מִצְרָ֑יִם וְלַ֨דְּבוֹרָ֔ה אֲשֶׁ֖ר בְּאֶ֥רֶץ אַשּֽׁוּר׃
 
 
 And it shall come to pass on that day, that the Lord shall whistle to the fly that is in the uttermost end of the canals of Miżrayim, and to the bee that is in the land of Ashshur.
@@ -1661,7 +1661,7 @@ And they shall come, and shall rest all of them in the desolate wadis, and in th
 [https://torahapp.org/share/book/Isaiah/r/7:20](https://torahapp.org/share/book/Isaiah/r/7:20)
 
 
-בַּיּ֣וֹם הַה֡וּא יְגַלַּ֣ח אֲדֹנָי֩ בְּתַ֨עַר הַשְּׂכִירָ֜ה בְּעֶבְרֵ֤י נָהָר֙ בְּמֶ֣לֶךְ אַשּׁ֔וּר אֶת־הָרֹ֖אשׁ וְשַׂ֣עַר הָרַגְלָ֑יִם וְגַ֥ם אֶת־הַזָּקָ֖ן תִּסְפֶּֽה׃{פ}
+בַּיּ֣וֹם הַה֡וּא יְגַלַּ֣ח אֲדֹנָי֩ בְּתַ֨עַר הַשְּׂכִירָ֜ה בְּעֶבְרֵ֤י נָהָר֙ בְּמֶ֣לֶךְ אַשּׁ֔וּר אֶת־הָרֹ֖אשׁ וְשַׂ֣עַר הָרַגְלָ֑יִם וְגַ֥ם אֶת־הַזָּקָ֖ן תִּסְפֶּֽה׃ {פ}
 
 
 On the same day shall the Lord shave with a hired razor that is hired (namely with them beyond the river with the king of Ashshur) the head, and the hair of the legs: and it shall also sweep away the beard.
@@ -1683,7 +1683,7 @@ And it shall come to pass in that day, that a man shall nourish a young cow, and
 [https://torahapp.org/share/book/Isaiah/r/7:22](https://torahapp.org/share/book/Isaiah/r/7:22)
 
 
-וְהָיָ֗ה מֵרֹ֛ב עֲשׂ֥וֹת חָלָ֖ב יֹאכַ֣ל חֶמְאָ֑ה כִּֽי־חֶמְאָ֤ה וּדְבַשׁ֙ יֹאכֵ֔ל כׇּל־הַנּוֹתָ֖ר בְּקֶ֥רֶב הָאָֽרֶץ׃{ס}
+וְהָיָ֗ה מֵרֹ֛ב עֲשׂ֥וֹת חָלָ֖ב יֹאכַ֣ל חֶמְאָ֑ה כִּֽי־חֶמְאָ֤ה וּדְבַשׁ֙ יֹאכֵ֔ל כׇּל־הַנּוֹתָ֖ר בְּקֶ֥רֶב הָאָֽרֶץ׃ {ס}
 
 
 and it shall come to pass, from the abundance of milk that they shall give he shall eat butter: for butter and honey shall every one eat that is left in the land.
@@ -1716,7 +1716,7 @@ With the arrows and with the bow shall men come there; because all the land shal
 [https://torahapp.org/share/book/Isaiah/r/7:25](https://torahapp.org/share/book/Isaiah/r/7:25)
 
 
-וְכֹ֣ל הֶהָרִ֗ים אֲשֶׁ֤ר בַּמַּעְדֵּר֙ יֵעָ֣דֵר֔וּן לֹא־תָב֣וֹא שָׁ֔מָּה יִרְאַ֖ת שָׁמִ֣יר וָשָׁ֑יִת וְהָיָה֙ לְמִשְׁלַ֣ח שׁ֔וֹר וּלְמִרְמַ֖ס שֶֽׂה׃{פ}
+וְכֹ֣ל הֶהָרִ֗ים אֲשֶׁ֤ר בַּמַּעְדֵּר֙ יֵעָ֣דֵר֔וּן לֹא־תָב֣וֹא שָׁ֔מָּה יִרְאַ֖ת שָׁמִ֣יר וָשָׁ֑יִת וְהָיָה֙ לְמִשְׁלַ֣ח שׁ֔וֹר וּלְמִרְמַ֖ס שֶֽׂה׃ {פ}
 
 
 And on all hills that are hoed with the hoe, thou shalt not come there for fear of briers and thorns: but it shall be for the sending forth of oxen, and for the treading of sheep.
@@ -1752,7 +1752,7 @@ And I took to myself faithful witnesses namely Uriyya the priest, and Zekharyahu
 [https://torahapp.org/share/book/Isaiah/r/8:3](https://torahapp.org/share/book/Isaiah/r/8:3)
 
 
-וָֽאֶקְרַב֙ אֶל־הַנְּבִיאָ֔ה וַתַּ֖הַר וַתֵּ֣לֶד בֵּ֑ן{ס}וַיֹּ֤אמֶר יְהֹוָה֙ אֵלַ֔י קְרָ֣א שְׁמ֔וֹ מַהֵ֥ר שָׁלָ֖ל חָ֥שׁ בַּֽז׃
+וָֽאֶקְרַב֙ אֶל־הַנְּבִיאָ֔ה וַתַּ֖הַר וַתֵּ֣לֶד בֵּ֑ן {ס} וַיֹּ֤אמֶר יְהֹוָה֙ אֵלַ֔י קְרָ֣א שְׁמ֔וֹ מַהֵ֥ר שָׁלָ֖ל חָ֥שׁ בַּֽז׃
 
 
 And I came near to the prophetess; and she conceived and bore a son. And the Lord said to me, call his name Maher-shalal-ĥash-baz (the spoil speeds; the prey hastens).
@@ -1763,7 +1763,7 @@ And I came near to the prophetess; and she conceived and bore a son. And the Lor
 [https://torahapp.org/share/book/Isaiah/r/8:4](https://torahapp.org/share/book/Isaiah/r/8:4)
 
 
-כִּ֗י בְּטֶ֙רֶם֙ יֵדַ֣ע הַנַּ֔עַר קְרֹ֖א אָבִ֣י וְאִמִּ֑י יִשָּׂ֣א**׀** אֶת־חֵ֣יל דַּמֶּ֗שֶׂק וְאֵת֙ שְׁלַ֣ל שֹׁמְר֔וֹן לִפְנֵ֖י מֶ֥לֶךְ אַשּֽׁוּר׃{ס}
+כִּ֗י בְּטֶ֙רֶם֙ יֵדַ֣ע הַנַּ֔עַר קְרֹ֖א אָבִ֣י וְאִמִּ֑י יִשָּׂ֣א **׀** אֶת־חֵ֣יל דַּמֶּ֗שֶׂק וְאֵת֙ שְׁלַ֣ל שֹׁמְר֔וֹן לִפְנֵ֖י מֶ֥לֶךְ אַשּֽׁוּר׃ {ס}
 
 
 For before the child shall know how to cry, My father, and my mother, the riches of Dammeseq and the spoil of Shomeron shall be taken away before the king of Ashshur.
@@ -1807,7 +1807,7 @@ Now therefore, behold, the Lord brings up upon them the waters of the river, str
 [https://torahapp.org/share/book/Isaiah/r/8:8](https://torahapp.org/share/book/Isaiah/r/8:8)
 
 
-וְחָלַ֤ף בִּֽיהוּדָה֙ שָׁטַ֣ף וְעָבַ֔ר עַד־צַוָּ֖אר יַגִּ֑יעַ וְהָיָה֙ מֻטּ֣וֹת כְּנָפָ֔יו מְלֹ֥א רֹחַב־אַרְצְךָ֖ עִמָּ֥נוּ אֵֽל׃{ס}
+וְחָלַ֤ף בִּֽיהוּדָה֙ שָׁטַ֣ף וְעָבַ֔ר עַד־צַוָּ֖אר יַגִּ֑יעַ וְהָיָה֙ מֻטּ֣וֹת כְּנָפָ֔יו מְלֹ֥א רֹחַב־אַרְצְךָ֖ עִמָּ֥נוּ אֵֽל׃ {ס}
 
 
 and he shall sweep through Yehuda; he shall overflow and go over, he shall reach even to the neck, and the stretching out of his wings shall fill the breadth of thy land, O ῾Immanu᾽el.
@@ -1829,7 +1829,7 @@ Be broken up you peoples, and be dismayed; and give ear, all you of far countrie
 [https://torahapp.org/share/book/Isaiah/r/8:10](https://torahapp.org/share/book/Isaiah/r/8:10)
 
 
-עֻ֥צוּ עֵצָ֖ה וְתֻפָ֑ר דַּבְּר֤וּ דָבָר֙ וְלֹ֣א יָק֔וּם כִּ֥י עִמָּ֖נוּ אֵֽל׃{ס}
+עֻ֥צוּ עֵצָ֖ה וְתֻפָ֑ר דַּבְּר֤וּ דָבָר֙ וְלֹ֣א יָק֔וּם כִּ֥י עִמָּ֖נוּ אֵֽל׃ {ס}
 
 
 Take counsel together, and it shall come to nought; speak word, and it shall not stand: for God is with us.
@@ -1884,7 +1884,7 @@ And he shall be for a sanctuary; but for a stone of stumbling and for a rock of 
 [https://torahapp.org/share/book/Isaiah/r/8:15](https://torahapp.org/share/book/Isaiah/r/8:15)
 
 
-וְכָ֥שְׁלוּ בָ֖ם רַבִּ֑ים וְנָפְל֣וּ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ וְנִלְכָּֽדוּ׃{פ}
+וְכָ֥שְׁלוּ בָ֖ם רַבִּ֑ים וְנָפְל֣וּ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ וְנִלְכָּֽדוּ׃ {פ}
 
 
 And many among them shall stumble, and fall, and be broken, and be snared, and be taken.
@@ -1917,7 +1917,7 @@ And I will wait upon the Lord, that hides his face from the house of Ya῾aqov, 
 [https://torahapp.org/share/book/Isaiah/r/8:18](https://torahapp.org/share/book/Isaiah/r/8:18)
 
 
-הִנֵּ֣ה אָנֹכִ֗י וְהַיְלָדִים֙ אֲשֶׁ֣ר נָתַן־לִ֣י יְהֹוָ֔ה לְאֹת֥וֹת וּלְמוֹפְתִ֖ים בְּיִשְׂרָאֵ֑ל מֵעִם֙ יְהֹוָ֣ה צְבָא֔וֹת הַשֹּׁכֵ֖ן בְּהַ֥ר צִיּֽוֹן׃{ס}
+הִנֵּ֣ה אָנֹכִ֗י וְהַיְלָדִים֙ אֲשֶׁ֣ר נָתַן־לִ֣י יְהֹוָ֔ה לְאֹת֥וֹת וּלְמוֹפְתִ֖ים בְּיִשְׂרָאֵ֑ל מֵעִם֙ יְהֹוָ֣ה צְבָא֔וֹת הַשֹּׁכֵ֖ן בְּהַ֥ר צִיּֽוֹן׃ {ס}
 
 
 Behold, I and the children whom the Lord has given me are for signs and for portents in Yisra᾽el from the Lord of hosts, who dwells in mount Żiyyon.
@@ -2008,7 +2008,7 @@ Thou hast multiplied the nation, and increased their joy: they joy before Thee a
 [https://torahapp.org/share/book/Isaiah/r/9:3](https://torahapp.org/share/book/Isaiah/r/9:3)
 
 
-כִּ֣י**׀** אֶת־עֹ֣ל סֻבֳּל֗וֹ וְאֵת֙ מַטֵּ֣ה שִׁכְמ֔וֹ שֵׁ֖בֶט הַנֹּגֵ֣שׂ בּ֑וֹ הַחִתֹּ֖תָ כְּי֥וֹם מִדְיָֽן׃
+כִּ֣י **׀** אֶת־עֹ֣ל סֻבֳּל֗וֹ וְאֵת֙ מַטֵּ֣ה שִׁכְמ֔וֹ שֵׁ֖בֶט הַנֹּגֵ֣שׂ בּ֑וֹ הַחִתֹּ֖תָ כְּי֥וֹם מִדְיָֽן׃
 
 
 For Thou hast broken the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, as in the day of Midyan.
@@ -2041,7 +2041,7 @@ For to us a child is born, to us a son is given: and the government is upon his 
 [https://torahapp.org/share/book/Isaiah/r/9:6](https://torahapp.org/share/book/Isaiah/r/9:6)
 
 
-(לם רבה) [לְמַרְבֵּ֨ה] הַמִּשְׂרָ֜ה וּלְשָׁל֣וֹם אֵֽין־קֵ֗ץ עַל־כִּסֵּ֤א דָוִד֙ וְעַל־מַמְלַכְתּ֔וֹ לְהָכִ֤ין אֹתָהּ֙ וּֽלְסַעֲדָ֔הּ בְּמִשְׁפָּ֖ט וּבִצְדָקָ֑ה מֵֽעַתָּה֙ וְעַד־עוֹלָ֔ם קִנְאַ֛ת יְהֹוָ֥ה צְבָא֖וֹת תַּעֲשֶׂה־זֹּֽאת׃{פ}
+(לם רבה) [לְמַרְבֵּ֨ה] הַמִּשְׂרָ֜ה וּלְשָׁל֣וֹם אֵֽין־קֵ֗ץ עַל־כִּסֵּ֤א דָוִד֙ וְעַל־מַמְלַכְתּ֔וֹ לְהָכִ֤ין אֹתָהּ֙ וּֽלְסַעֲדָ֔הּ בְּמִשְׁפָּ֖ט וּבִצְדָקָ֑ה מֵֽעַתָּה֙ וְעַד־עוֹלָ֔ם קִנְאַ֛ת יְהֹוָ֥ה צְבָא֖וֹת תַּעֲשֶׂה־זֹּֽאת׃ {פ}
 
 
 for the increase of the realm and for peace without end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice: from henceforth for ever. The zeal of the Lord of hosts performs this.
@@ -2107,7 +2107,7 @@ Aram before, and Pelishtim behind; and they devoured Yisra᾽el with open mouth.
 [https://torahapp.org/share/book/Isaiah/r/9:12](https://torahapp.org/share/book/Isaiah/r/9:12)
 
 
-וְהָעָ֥ם לֹא־שָׁ֖ב עַד־הַמַּכֵּ֑הוּ וְאֶת־יְהֹוָ֥ה צְבָא֖וֹת לֹ֥א דָרָֽשׁוּ׃{ס}
+וְהָעָ֥ם לֹא־שָׁ֖ב עַד־הַמַּכֵּ֑הוּ וְאֶת־יְהֹוָ֥ה צְבָא֖וֹת לֹ֥א דָרָֽשׁוּ׃ {ס}
 
 
 For the people turned not unto him that smote them, neither do they seek the Lord of hosts.
@@ -2151,7 +2151,7 @@ For the leaders of this people cause them to err; and they that are led by them 
 [https://torahapp.org/share/book/Isaiah/r/9:16](https://torahapp.org/share/book/Isaiah/r/9:16)
 
 
-עַל־כֵּ֨ן עַל־בַּחוּרָ֜יו לֹא־יִשְׂמַ֣ח**׀** אֲדֹנָ֗י וְאֶת־יְתֹמָ֤יו וְאֶת־אַלְמְנוֹתָיו֙ לֹ֣א יְרַחֵ֔ם כִּ֤י כֻלּוֹ֙ חָנֵ֣ף וּמֵרַ֔ע וְכׇל־פֶּ֖ה דֹּבֵ֣ר נְבָלָ֑ה בְּכׇל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃
+עַל־כֵּ֨ן עַל־בַּחוּרָ֜יו לֹא־יִשְׂמַ֣ח **׀** אֲדֹנָ֗י וְאֶת־יְתֹמָ֤יו וְאֶת־אַלְמְנוֹתָיו֙ לֹ֣א יְרַחֵ֔ם כִּ֤י כֻלּוֹ֙ חָנֵ֣ף וּמֵרַ֔ע וְכׇל־פֶּ֖ה דֹּבֵ֣ר נְבָלָ֑ה בְּכׇל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃
 
 
 Therefore the Lord shall have no joy in their young men, neither shall have mercy on their fatherless and widows: for everyone is a flatterer and an evildoer, and every mouth speaks folly. For all this his anger is not turned away, but his hand is stretched out still.
@@ -2195,7 +2195,7 @@ And he snatches on the right hand, and is hungry; and he eats on the left hand, 
 [https://torahapp.org/share/book/Isaiah/r/9:20](https://torahapp.org/share/book/Isaiah/r/9:20)
 
 
-מְנַשֶּׁ֣ה אֶת־אֶפְרַ֗יִם וְאֶפְרַ֙יִם֙ אֶת־מְנַשֶּׁ֔ה יַחְדָּ֥ו הֵ֖מָּה עַל־יְהוּדָ֑ה בְּכׇל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃{ס}
+מְנַשֶּׁ֣ה אֶת־אֶפְרַ֗יִם וְאֶפְרַ֙יִם֙ אֶת־מְנַשֶּׁ֔ה יַחְדָּ֥ו הֵ֖מָּה עַל־יְהוּדָ֑ה בְּכׇל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃ {ס}
 
 
 Menashshe against Efrayim; and Efrayim against Menashshe: and they together are against Yehuda. For all this his anger is not turned away, but his hand is stretched out still.
@@ -2242,7 +2242,7 @@ And what will you do in the day of visitation, and in the desolation which shall
 [https://torahapp.org/share/book/Isaiah/r/10:4](https://torahapp.org/share/book/Isaiah/r/10:4)
 
 
-בִּלְתִּ֤י כָרַע֙ תַּ֣חַת אַסִּ֔יר וְתַ֥חַת הֲרוּגִ֖ים יִפֹּ֑לוּ בְּכׇל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃{פ}
+בִּלְתִּ֤י כָרַע֙ תַּ֣חַת אַסִּ֔יר וְתַ֥חַת הֲרוּגִ֖ים יִפֹּ֑לוּ בְּכׇל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃ {פ}
 
 
 There is nothing to be done except to crouch among the prisoners, and fall among the slain. For all this his anger is not turned away, but his hand is stretched out still.
@@ -2319,7 +2319,7 @@ As my hand has reached the kingdoms of the idols, whose carved idols did exceed 
 [https://torahapp.org/share/book/Isaiah/r/10:11](https://torahapp.org/share/book/Isaiah/r/10:11)
 
 
-הֲלֹ֗א כַּאֲשֶׁ֥ר עָשִׂ֛יתִי לְשֹׁמְר֖וֹן וְלֶאֱלִילֶ֑יהָ כֵּ֛ן אֶעֱשֶׂ֥ה לִירוּשָׁלַ֖͏ִם וְלַעֲצַבֶּֽיהָ׃{פ}
+הֲלֹ֗א כַּאֲשֶׁ֥ר עָשִׂ֛יתִי לְשֹׁמְר֖וֹן וְלֶאֱלִילֶ֑יהָ כֵּ֛ן אֶעֱשֶׂ֥ה לִירוּשָׁלַ֖͏ִם וְלַעֲצַבֶּֽיהָ׃ {פ}
 
 
 shall I not, as I have done to Shomeron and her idols, so do to Yerushalayim and her idols?
@@ -2341,7 +2341,7 @@ Wherefore it shall come to pass, that when the Lord has performed his whole work
 [https://torahapp.org/share/book/Isaiah/r/10:13](https://torahapp.org/share/book/Isaiah/r/10:13)
 
 
-כִּ֣י אָמַ֗ר בְּכֹ֤חַ יָדִי֙ עָשִׂ֔יתִי וּבְחׇכְמָתִ֖י כִּ֣י נְבֻנ֑וֹתִי וְאָסִ֣יר**׀** גְּבוּלֹ֣ת עַמִּ֗ים (ועתידתיהם) [וַעֲתֽוּדֹתֵיהֶם֙] שׁוֹשֵׂ֔תִי וְאוֹרִ֥יד כַּאבִּ֖יר יוֹשְׁבִֽים׃
+כִּ֣י אָמַ֗ר בְּכֹ֤חַ יָדִי֙ עָשִׂ֔יתִי וּבְחׇכְמָתִ֖י כִּ֣י נְבֻנ֑וֹתִי וְאָסִ֣יר **׀** גְּבוּלֹ֣ת עַמִּ֗ים (ועתידתיהם) [וַעֲתֽוּדֹתֵיהֶם֙] שׁוֹשֵׂ֔תִי וְאוֹרִ֥יד כַּאבִּ֖יר יוֹשְׁבִֽים׃
 
 
 For he says, By the strength of my hand I have done it, and by my wisdom; for I am prudent: and I have removed the bounds of the people, and have robbed their treasures, and I have put down the mighty number of their inhabitants.
@@ -2352,7 +2352,7 @@ For he says, By the strength of my hand I have done it, and by my wisdom; for I 
 [https://torahapp.org/share/book/Isaiah/r/10:14](https://torahapp.org/share/book/Isaiah/r/10:14)
 
 
-וַתִּמְצָ֨א כַקֵּ֤ן׀יָדִי֙ לְחֵ֣יל הָעַמִּ֔ים וְכֶֽאֱסֹף֙ בֵּיצִ֣ים עֲזֻב֔וֹת כׇּל־הָאָ֖רֶץ אֲנִ֣י אָסָ֑פְתִּי וְלֹ֤א הָיָה֙ נֹדֵ֣ד כָּנָ֔ף וּפֹצֶ֥ה פֶ֖ה וּמְצַפְצֵֽף׃
+וַתִּמְצָ֨א כַקֵּ֤ן ׀ יָדִי֙ לְחֵ֣יל הָעַמִּ֔ים וְכֶֽאֱסֹף֙ בֵּיצִ֣ים עֲזֻב֔וֹת כׇּל־הָאָ֖רֶץ אֲנִ֣י אָסָ֑פְתִּי וְלֹ֤א הָיָה֙ נֹדֵ֣ד כָּנָ֔ף וּפֹצֶ֥ה פֶ֖ה וּמְצַפְצֵֽף׃
 
 
 And my hand has found as a nest the riches of the people: and as one gathers eggs that are left, have I gathered all the earth; and there was none that moved the wing, or opened the mouth, or chirped.
@@ -2363,7 +2363,7 @@ And my hand has found as a nest the riches of the people: and as one gathers egg
 [https://torahapp.org/share/book/Isaiah/r/10:15](https://torahapp.org/share/book/Isaiah/r/10:15)
 
 
-הֲיִתְפָּאֵר֙ הַגַּרְזֶ֔ן עַ֖ל הַחֹצֵ֣ב בּ֑וֹ אִם־יִתְגַּדֵּ֤ל הַמַּשּׂוֹר֙ עַל־מְנִיפ֔וֹ כְּהָנִ֥יף שֵׁ֙בֶט֙ וְאֶת־מְרִימָ֔יו כְּהָרִ֥ים מַטֶּ֖ה לֹא־עֵֽץ׃{פ}
+הֲיִתְפָּאֵר֙ הַגַּרְזֶ֔ן עַ֖ל הַחֹצֵ֣ב בּ֑וֹ אִם־יִתְגַּדֵּ֤ל הַמַּשּׂוֹר֙ עַל־מְנִיפ֔וֹ כְּהָנִ֥יף שֵׁ֙בֶט֙ וְאֶת־מְרִימָ֔יו כְּהָרִ֥ים מַטֶּ֖ה לֹא־עֵֽץ׃ {פ}
 
 
 Shall the ax boast itself against him that hews with it? or shall the saw magnify itself against him that wields it? as if the rod should shake them that lift it up, or as if the staff should lift up them that are no wood!
@@ -2407,7 +2407,7 @@ and shall consume the glory of his forest, and of his fruitful field, both soul 
 [https://torahapp.org/share/book/Isaiah/r/10:19](https://torahapp.org/share/book/Isaiah/r/10:19)
 
 
-וּשְׁאָ֥ר עֵ֛ץ יַעְר֖וֹ מִסְפָּ֣ר יִהְי֑וּ וְנַ֖עַר יִכְתְּבֵֽם׃{ס}
+וּשְׁאָ֥ר עֵ֛ץ יַעְר֖וֹ מִסְפָּ֣ר יִהְי֑וּ וְנַ֖עַר יִכְתְּבֵֽם׃ {ס}
 
 
 And the rest of the trees of his forest shall be few, that a child may write them down.
@@ -2418,7 +2418,7 @@ And the rest of the trees of his forest shall be few, that a child may write the
 [https://torahapp.org/share/book/Isaiah/r/10:20](https://torahapp.org/share/book/Isaiah/r/10:20)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא לֹא־יוֹסִ֨יף ע֜וֹד שְׁאָ֤ר יִשְׂרָאֵל֙ וּפְלֵיטַ֣ת בֵּֽית־יַעֲקֹ֔ב לְהִשָּׁעֵ֖ן עַל־מַכֵּ֑הוּ וְנִשְׁעַ֗ן עַל־יְהֹוָ֛ה קְד֥וֹשׁ יִשְׂרָאֵ֖ל בֶּאֱמֶֽת׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא לֹא־יוֹסִ֨יף ע֜וֹד שְׁאָ֤ר יִשְׂרָאֵל֙ וּפְלֵיטַ֣ת בֵּֽית־יַעֲקֹ֔ב לְהִשָּׁעֵ֖ן עַל־מַכֵּ֑הוּ וְנִשְׁעַ֗ן עַל־יְהֹוָ֛ה קְד֥וֹשׁ יִשְׂרָאֵ֖ל בֶּאֱמֶֽת׃
 
 
 And it shall come to pass on that day, that the remnant of Yisra᾽el, and such as are escaped of the house of Ya῾aqov, shall no more again rely upon him that smote them; but shall rely upon the Lord, the Holy One of Yisra᾽el in truth.
@@ -2451,7 +2451,7 @@ For though Thy people Yisra᾽el be as the sand of the sea, yet a remnant of the
 [https://torahapp.org/share/book/Isaiah/r/10:23](https://torahapp.org/share/book/Isaiah/r/10:23)
 
 
-כִּ֥י כָלָ֖ה וְנֶחֱרָצָ֑ה אֲדֹנָ֤י יֱהֹוִה֙ צְבָא֔וֹת עֹשֶׂ֖ה בְּקֶ֥רֶב כׇּל־הָאָֽרֶץ׃{פ}
+כִּ֥י כָלָ֖ה וְנֶחֱרָצָ֑ה אֲדֹנָ֤י יֱהֹוִה֙ צְבָא֔וֹת עֹשֶׂ֖ה בְּקֶ֥רֶב כׇּל־הָאָֽרֶץ׃ {פ}
 
 
 For it is determined and decreed; the Lord God of hosts shall do it.
@@ -2495,7 +2495,7 @@ And the Lord of hosts shall stir up a whip for him according to the slaughter of
 [https://torahapp.org/share/book/Isaiah/r/10:27](https://torahapp.org/share/book/Isaiah/r/10:27)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יָס֤וּר סֻבֳּלוֹ֙ מֵעַ֣ל שִׁכְמֶ֔ךָ וְעֻלּ֖וֹ מֵעַ֣ל צַוָּארֶ֑ךָ וְחֻבַּ֥ל עֹ֖ל מִפְּנֵי־שָֽׁמֶן׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יָס֤וּר סֻבֳּלוֹ֙ מֵעַ֣ל שִׁכְמֶ֔ךָ וְעֻלּ֖וֹ מֵעַ֣ל צַוָּארֶ֑ךָ וְחֻבַּ֥ל עֹ֖ל מִפְּנֵי־שָֽׁמֶן׃
 
 
 And it shall come to pass on that day, that his burden shall be taken away from off thy shoulder, and his yoke from off thy neck, and the yoke shall be destroyed because of the fatness.
@@ -2550,7 +2550,7 @@ Madmena is removed; the inhabitants of Gevim flee for safety.
 [https://torahapp.org/share/book/Isaiah/r/10:32](https://torahapp.org/share/book/Isaiah/r/10:32)
 
 
-ע֥וֹד הַיּ֖וֹם בְּנֹ֣ב לַעֲמֹ֑ד יְנֹפֵ֤ף יָדוֹ֙ הַ֣ר (בית) [בַּת־]צִיּ֔וֹן גִּבְעַ֖ת יְרוּשָׁלָֽ͏ִם׃{פ}
+ע֥וֹד הַיּ֖וֹם בְּנֹ֣ב לַעֲמֹ֑ד יְנֹפֵ֤ף יָדוֹ֙ הַ֣ר (בית) [בַּת־]צִיּ֔וֹן גִּבְעַ֖ת יְרוּשָׁלָֽ͏ִם׃ {פ}
 
 
 This very day he will halt at Nov: he will shake his hands against the mountain of the daughter of Żiyyon, the hill of Yerushalayim.
@@ -2572,7 +2572,7 @@ Behold, the Master, the Lord of hosts, shall lop the bough with terror: and the 
 [https://torahapp.org/share/book/Isaiah/r/10:34](https://torahapp.org/share/book/Isaiah/r/10:34)
 
 
-וְנִקַּ֛ף סִֽבְכֵ֥י הַיַּ֖עַר בַּבַּרְזֶ֑ל וְהַלְּבָנ֖וֹן בְּאַדִּ֥יר יִפּֽוֹל׃{ס}
+וְנִקַּ֛ף סִֽבְכֵ֥י הַיַּ֖עַר בַּבַּרְזֶ֑ל וְהַלְּבָנ֖וֹן בְּאַדִּ֥יר יִפּֽוֹל׃ {ס}
 
 
 And he shall cut down the thickets of the forest with iron, and Levanon shall fall by a mighty one.
@@ -2674,7 +2674,7 @@ And the sucking child play on the hole of the cobra, and the weaned child shall 
 [https://torahapp.org/share/book/Isaiah/r/11:9](https://torahapp.org/share/book/Isaiah/r/11:9)
 
 
-לֹא־יָרֵ֥עוּ וְלֹֽא־יַשְׁחִ֖יתוּ בְּכׇל־הַ֣ר קׇדְשִׁ֑י כִּֽי־מָלְאָ֣ה הָאָ֗רֶץ דֵּעָה֙ אֶת־יְהֹוָ֔ה כַּמַּ֖יִם לַיָּ֥ם מְכַסִּֽים׃{ס}
+לֹא־יָרֵ֥עוּ וְלֹֽא־יַשְׁחִ֖יתוּ בְּכׇל־הַ֣ר קׇדְשִׁ֑י כִּֽי־מָלְאָ֣ה הָאָ֗רֶץ דֵּעָה֙ אֶת־יְהֹוָ֔ה כַּמַּ֖יִם לַיָּ֥ם מְכַסִּֽים׃ {ס}
 
 
 They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the Lord, as the waters cover the sea.
@@ -2685,7 +2685,7 @@ They shall not hurt nor destroy in all my holy mountain: for the earth shall be 
 [https://torahapp.org/share/book/Isaiah/r/11:10](https://torahapp.org/share/book/Isaiah/r/11:10)
 
 
-וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא שֹׁ֣רֶשׁ יִשַׁ֗י אֲשֶׁ֤ר עֹמֵד֙ לְנֵ֣ס עַמִּ֔ים אֵלָ֖יו גּוֹיִ֣ם יִדְרֹ֑שׁוּ וְהָיְתָ֥ה מְנֻחָת֖וֹ כָּבֽוֹד׃{פ}
+וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא שֹׁ֣רֶשׁ יִשַׁ֗י אֲשֶׁ֤ר עֹמֵד֙ לְנֵ֣ס עַמִּ֔ים אֵלָ֖יו גּוֹיִ֣ם יִדְרֹ֑שׁוּ וְהָיְתָ֥ה מְנֻחָת֖וֹ כָּבֽוֹד׃ {פ}
 
 
 And in that day it shall be, that the root of Yishay, that stands for a banner of the peoples, to it shall the nations seek: and his resting place shall be glorious.
@@ -2696,7 +2696,7 @@ And in that day it shall be, that the root of Yishay, that stands for a banner o
 [https://torahapp.org/share/book/Isaiah/r/11:11](https://torahapp.org/share/book/Isaiah/r/11:11)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יוֹסִ֨יף אֲדֹנָ֤י׀שֵׁנִית֙ יָד֔וֹ לִקְנ֖וֹת אֶת־שְׁאָ֣ר עַמּ֑וֹ אֲשֶׁ֣ר יִשָּׁאֵר֩ מֵאַשּׁ֨וּר וּמִמִּצְרַ֜יִם וּמִפַּתְר֣וֹס וּמִכּ֗וּשׁ וּמֵעֵילָ֤ם וּמִשִּׁנְעָר֙ וּמֵ֣חֲמָ֔ת וּמֵאִיֵּ֖י הַיָּֽם׃
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יוֹסִ֨יף אֲדֹנָ֤י ׀ שֵׁנִית֙ יָד֔וֹ לִקְנ֖וֹת אֶת־שְׁאָ֣ר עַמּ֑וֹ אֲשֶׁ֣ר יִשָּׁאֵר֩ מֵאַשּׁ֨וּר וּמִמִּצְרַ֜יִם וּמִפַּתְר֣וֹס וּמִכּ֗וּשׁ וּמֵעֵילָ֤ם וּמִשִּׁנְעָר֙ וּמֵ֣חֲמָ֔ת וּמֵאִיֵּ֖י הַיָּֽם׃
 
 
 And it shall come to pass in that day, that the Lord shall set his hand again the second time to recover the remnant of his people, that shall be left, from Ashshur, and from Miżrayim, from Patros, and from Kush, and from ῾Elam, and from Shin῾ar, and from Ḥamat, and from the islands of the sea.
@@ -2820,7 +2820,7 @@ Sing to the Lord; for he has done excellent things: this is known in all the ear
 [https://torahapp.org/share/book/Isaiah/r/12:6](https://torahapp.org/share/book/Isaiah/r/12:6)
 
 
-צַהֲלִ֥י וָרֹ֖נִּי יוֹשֶׁ֣בֶת צִיּ֑וֹן כִּי־גָד֥וֹל בְּקִרְבֵּ֖ךְ קְד֥וֹשׁ יִשְׂרָאֵֽל׃{ס}
+צַהֲלִ֥י וָרֹ֖נִּי יוֹשֶׁ֣בֶת צִיּ֑וֹן כִּי־גָד֥וֹל בְּקִרְבֵּ֖ךְ קְד֥וֹשׁ יִשְׂרָאֵֽל׃ {ס}
 
 
 Cry out and shout, thou inhabitant of Żiyyon: for great is the Holy One of Yisra᾽el in the midst of thee.
@@ -2878,7 +2878,7 @@ The noise of a multitude in the mountains, like as of a great people; a tumultuo
 [https://torahapp.org/share/book/Isaiah/r/13:5](https://torahapp.org/share/book/Isaiah/r/13:5)
 
 
-בָּאִ֛ים מֵאֶ֥רֶץ מֶרְחָ֖ק מִקְצֵ֣ה הַשָּׁמָ֑יִם יְהֹוָה֙ וּכְלֵ֣י זַעְמ֔וֹ לְחַבֵּ֖ל כׇּל־הָאָֽרֶץ׃{ס}
+בָּאִ֛ים מֵאֶ֥רֶץ מֶרְחָ֖ק מִקְצֵ֣ה הַשָּׁמָ֑יִם יְהֹוָה֙ וּכְלֵ֣י זַעְמ֔וֹ לְחַבֵּ֖ל כׇּל־הָאָֽרֶץ׃ {ס}
 
 
 They come from a far country, from the end of heaven, the Lord, and the weapons of his indignation, to destroy the whole land.
@@ -2911,7 +2911,7 @@ Therefore shall all hands be slack, and every man’s heart shall melt:
 [https://torahapp.org/share/book/Isaiah/r/13:8](https://torahapp.org/share/book/Isaiah/r/13:8)
 
 
-וְֽנִבְהָ֓לוּ**׀** צִירִ֤ים וַחֲבָלִים֙ יֹֽאחֵז֔וּן כַּיּוֹלֵדָ֖ה יְחִיל֑וּן אִ֤ישׁ אֶל־רֵעֵ֙הוּ֙ יִתְמָ֔הוּ פְּנֵ֥י לְהָבִ֖ים פְּנֵיהֶֽם׃
+וְֽנִבְהָ֓לוּ **׀** צִירִ֤ים וַחֲבָלִים֙ יֹֽאחֵז֔וּן כַּיּוֹלֵדָ֖ה יְחִיל֑וּן אִ֤ישׁ אֶל־רֵעֵ֙הוּ֙ יִתְמָ֔הוּ פְּנֵ֥י לְהָבִ֖ים פְּנֵיהֶֽם׃
 
 
 and they shall be afraid: pangs and sorrows shall take hold of them; they shall be in pain as a woman in travail: they shall be amazed at one another; their faces shall be as flames.
@@ -3090,7 +3090,7 @@ For the Lord will have mercy on Ya῾aqov, and will yet choose Yisra᾽el, and s
 [https://torahapp.org/share/book/Isaiah/r/14:2](https://torahapp.org/share/book/Isaiah/r/14:2)
 
 
-וּלְקָח֣וּם עַמִּים֮ וֶהֱבִיא֣וּם אֶל־מְקוֹמָם֒ וְהִֽתְנַחֲל֣וּם בֵּֽית־יִשְׂרָאֵ֗ל עַ֚ל אַדְמַ֣ת יְהֹוָ֔ה לַעֲבָדִ֖ים וְלִשְׁפָח֑וֹת וְהָיוּ֙ שֹׁבִ֣ים לְשֹׁבֵיהֶ֔ם וְרָד֖וּ בְּנֹגְשֵׂיהֶֽם׃{ס}
+וּלְקָח֣וּם עַמִּים֮ וֶהֱבִיא֣וּם אֶל־מְקוֹמָם֒ וְהִֽתְנַחֲל֣וּם בֵּֽית־יִשְׂרָאֵ֗ל עַ֚ל אַדְמַ֣ת יְהֹוָ֔ה לַעֲבָדִ֖ים וְלִשְׁפָח֑וֹת וְהָיוּ֙ שֹׁבִ֣ים לְשֹׁבֵיהֶ֔ם וְרָד֖וּ בְּנֹגְשֵׂיהֶֽם׃ {ס}
 
 
 And the people shall take them, and bring them to their place: and the house of Yisra᾽el shall possess them in the land of the Lord for servants and handmaids: and they shall take them captives, whose captives they were; and they shall rule over their oppressors.
@@ -3321,7 +3321,7 @@ For I will rise up against them, says the Lord of hosts, and cut off from Bavel 
 [https://torahapp.org/share/book/Isaiah/r/14:23](https://torahapp.org/share/book/Isaiah/r/14:23)
 
 
-וְשַׂמְתִּ֛יהָ לְמוֹרַ֥שׁ קִפֹּ֖ד וְאַגְמֵי־מָ֑יִם וְטֵאטֵאתִ֙יהָ֙ בְּמַטְאֲטֵ֣א הַשְׁמֵ֔ד נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃{ס}
+וְשַׂמְתִּ֛יהָ לְמוֹרַ֥שׁ קִפֹּ֖ד וְאַגְמֵי־מָ֑יִם וְטֵאטֵאתִ֙יהָ֙ בְּמַטְאֲטֵ֣א הַשְׁמֵ֔ד נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃ {ס}
 
 
 I will also make it a possession for wild birds, and pools of water: and I will sweep it with the broom of destruction, says the Lord of hosts.
@@ -3365,7 +3365,7 @@ This is the purpose that is purposed upon the whole earth: and this is the hand 
 [https://torahapp.org/share/book/Isaiah/r/14:27](https://torahapp.org/share/book/Isaiah/r/14:27)
 
 
-כִּֽי־יְהֹוָ֧ה צְבָא֛וֹת יָעָ֖ץ וּמִ֣י יָפֵ֑ר וְיָד֥וֹ הַנְּטוּיָ֖ה וּמִ֥י יְשִׁיבֶֽנָּה׃{פ}
+כִּֽי־יְהֹוָ֧ה צְבָא֛וֹת יָעָ֖ץ וּמִ֣י יָפֵ֑ר וְיָד֥וֹ הַנְּטוּיָ֖ה וּמִ֥י יְשִׁיבֶֽנָּה׃ {פ}
 
 
 For the Lord of hosts has purposed, and who shall annul it? and his hand is stretched out, and who shall turn it back?
@@ -3420,7 +3420,7 @@ Howl, O gate; cry, O city; thou, entire Peleshet, melt in fear: for there shall 
 [https://torahapp.org/share/book/Isaiah/r/14:32](https://torahapp.org/share/book/Isaiah/r/14:32)
 
 
-וּמַֽה־יַּעֲנֶ֖ה מַלְאֲכֵי־ג֑וֹי כִּ֤י יְהֹוָה֙ יִסַּ֣ד צִיּ֔וֹן וּבָ֥הּ יֶחֱס֖וּ עֲנִיֵּ֥י עַמּֽוֹ׃{פ}
+וּמַֽה־יַּעֲנֶ֖ה מַלְאֲכֵי־ג֑וֹי כִּ֤י יְהֹוָה֙ יִסַּ֣ד צִיּ֔וֹן וּבָ֥הּ יֶחֱס֖וּ עֲנִיֵּ֥י עַמּֽוֹ׃ {פ}
 
 
 What shall one then answer the messengers of the nation? That the Lord has founded Żiyyon, and the poor of his people shall shelter in it.
@@ -3478,7 +3478,7 @@ And Ḥeshbon cries, and ᾽᾽El῾ale: their voice is heard as far as Yahaż: 
 [https://torahapp.org/share/book/Isaiah/r/15:5](https://torahapp.org/share/book/Isaiah/r/15:5)
 
 
-לִבִּי֙ לְמוֹאָ֣ב יִזְעָ֔ק בְּרִיחֶ֕הָ עַד־צֹ֖עַר עֶגְלַ֣ת שְׁלִשִׁיָּ֑ה כִּ֣י**׀** מַעֲלֵ֣ה הַלּוּחִ֗ית בִּבְכִי֙ יַֽעֲלֶה־בּ֔וֹ כִּ֚י דֶּ֣רֶךְ חוֹרֹנַ֔יִם זַעֲקַת־שֶׁ֖בֶר יְעֹעֵֽרוּ׃
+לִבִּי֙ לְמוֹאָ֣ב יִזְעָ֔ק בְּרִיחֶ֕הָ עַד־צֹ֖עַר עֶגְלַ֣ת שְׁלִשִׁיָּ֑ה כִּ֣י **׀** מַעֲלֵ֣ה הַלּוּחִ֗ית בִּבְכִי֙ יַֽעֲלֶה־בּ֔וֹ כִּ֚י דֶּ֣רֶךְ חוֹרֹנַ֔יִם זַעֲקַת־שֶׁ֖בֶר יְעֹעֵֽרוּ׃
 
 
 My heart cries out for Mo᾽av; his fugitives shall flee to Żo῾ar, a heifer of three years old: for by the ascent of Luĥit, with weeping shall they ascend it; for in the way of Ḥoronayim they shall raise up a cry of destruction.
@@ -3569,7 +3569,7 @@ Take counsel, execute judgment; make thy shadow as the night in the midst of the
 [https://torahapp.org/share/book/Isaiah/r/16:4](https://torahapp.org/share/book/Isaiah/r/16:4)
 
 
-יָג֤וּרוּ בָךְ֙ נִדָּחַ֔י מוֹאָ֛ב הֱוִי־סֵ֥תֶר לָ֖מוֹ מִפְּנֵ֣י שׁוֹדֵ֑ד כִּֽי־אָפֵ֤ס הַמֵּץ֙ כָּ֣לָה שֹׁ֔ד תַּ֥מּוּ רֹמֵ֖ס מִן־הָאָֽרֶץ׃{ס}
+יָג֤וּרוּ בָךְ֙ נִדָּחַ֔י מוֹאָ֛ב הֱוִי־סֵ֥תֶר לָ֖מוֹ מִפְּנֵ֣י שׁוֹדֵ֑ד כִּֽי־אָפֵ֤ס הַמֵּץ֙ כָּ֣לָה שֹׁ֔ד תַּ֥מּוּ רֹמֵ֖ס מִן־הָאָֽרֶץ׃ {ס}
 
 
 Let my outcasts, the outcasts of Mo᾽av, dwell with thee; be thou a covert to them from the face of the spoiler: for the extortioner is at an end, the spoiler ceases, the oppressors are consumed out of the land.
@@ -3657,7 +3657,7 @@ Wherefore my heart shall moan like a lyre for Mo᾽av, and my inward parts for Q
 [https://torahapp.org/share/book/Isaiah/r/16:12](https://torahapp.org/share/book/Isaiah/r/16:12)
 
 
-וְהָיָ֧ה כִֽי־נִרְאָ֛ה כִּֽי־נִלְאָ֥ה מוֹאָ֖ב עַל־הַבָּמָ֑ה וּבָ֧א אֶל־מִקְדָּשׁ֛וֹ לְהִתְפַּלֵּ֖ל וְלֹ֥א יוּכָֽל׃{ס}
+וְהָיָ֧ה כִֽי־נִרְאָ֛ה כִּֽי־נִלְאָ֥ה מוֹאָ֖ב עַל־הַבָּמָ֑ה וּבָ֧א אֶל־מִקְדָּשׁ֛וֹ לְהִתְפַּלֵּ֖ל וְלֹ֥א יוּכָֽל׃ {ס}
 
 
 And it shall come to pass, when it is seen that Mo᾽av is weary on the high place, that he shall come to his sanctuary to pray; but he shall not prevail.
@@ -3679,7 +3679,7 @@ This is the word that the Lord has spoken concerning Mo᾽av long ago.
 [https://torahapp.org/share/book/Isaiah/r/16:14](https://torahapp.org/share/book/Isaiah/r/16:14)
 
 
-וְעַתָּ֗ה דִּבֶּ֣ר יְהֹוָה֮ לֵאמֹר֒ בְּשָׁלֹ֤שׁ שָׁנִים֙ כִּשְׁנֵ֣י שָׂכִ֔יר וְנִקְלָה֙ כְּב֣וֹד מוֹאָ֔ב בְּכֹ֖ל הֶהָמ֣וֹן הָרָ֑ב וּשְׁאָ֥ר מְעַ֛ט מִזְעָ֖ר ל֥וֹא כַבִּֽיר׃{פ}
+וְעַתָּ֗ה דִּבֶּ֣ר יְהֹוָה֮ לֵאמֹר֒ בְּשָׁלֹ֤שׁ שָׁנִים֙ כִּשְׁנֵ֣י שָׂכִ֔יר וְנִקְלָה֙ כְּב֣וֹד מוֹאָ֔ב בְּכֹ֖ל הֶהָמ֣וֹן הָרָ֑ב וּשְׁאָ֥ר מְעַ֛ט מִזְעָ֖ר ל֥וֹא כַבִּֽיר׃ {פ}
 
 
 But now the Lord has spoken, saying, Within three years, as the years of a hireling, and the glory of Mo᾽av shall be contemned, with all that great multitude; and the remnant shall be very small and powerless.
@@ -3715,7 +3715,7 @@ The cities of ῾Aro῾er are forsaken: they shall be for flocks, which shall li
 [https://torahapp.org/share/book/Isaiah/r/17:3](https://torahapp.org/share/book/Isaiah/r/17:3)
 
 
-וְנִשְׁבַּ֤ת מִבְצָר֙ מֵאֶפְרַ֔יִם וּמַמְלָכָ֥ה מִדַּמֶּ֖שֶׂק וּשְׁאָ֣ר אֲרָ֑ם כִּכְב֤וֹד בְּנֵֽי־יִשְׂרָאֵל֙ יִֽהְי֔וּ נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃{פ}
+וְנִשְׁבַּ֤ת מִבְצָר֙ מֵאֶפְרַ֔יִם וּמַמְלָכָ֥ה מִדַּמֶּ֖שֶׂק וּשְׁאָ֣ר אֲרָ֑ם כִּכְב֤וֹד בְּנֵֽי־יִשְׂרָאֵל֙ יִֽהְי֔וּ נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃ {פ}
 
 
 The fortress also shall cease from Efrayim, and the kingdom from Dammeseq, and the remnant of Aram shall be as the glory of the children of Yisra᾽el, says the Lord of hosts.
@@ -3770,7 +3770,7 @@ At that day shall a man look to his Maker, and his eyes shall have regard to the
 [https://torahapp.org/share/book/Isaiah/r/17:8](https://torahapp.org/share/book/Isaiah/r/17:8)
 
 
-וְלֹ֣א יִשְׁעֶ֔ה אֶל־הַֽמִּזְבְּח֖וֹת מַעֲשֵׂ֣ה יָדָ֑יו וַאֲשֶׁ֨ר עָשׂ֤וּ אֶצְבְּעֹתָיו֙ לֹ֣א יִרְאֶ֔ה וְהָאֲשֵׁרִ֖ים וְהָחַמָּנִֽים׃{ס}
+וְלֹ֣א יִשְׁעֶ֔ה אֶל־הַֽמִּזְבְּח֖וֹת מַעֲשֵׂ֣ה יָדָ֑יו וַאֲשֶׁ֨ר עָשׂ֤וּ אֶצְבְּעֹתָיו֙ לֹ֣א יִרְאֶ֔ה וְהָאֲשֵׁרִ֖ים וְהָחַמָּנִֽים׃ {ס}
 
 
 And he shall not look to the altars, the work of his hands, neither shall he regard that which his fingers have made, either the asherim or the sun images.
@@ -3781,7 +3781,7 @@ And he shall not look to the altars, the work of his hands, neither shall he reg
 [https://torahapp.org/share/book/Isaiah/r/17:9](https://torahapp.org/share/book/Isaiah/r/17:9)
 
 
-בַּיּ֨וֹם הַה֜וּא יִהְי֣וּ**׀** עָרֵ֣י מָעוּזּ֗וֹ כַּעֲזוּבַ֤ת הַחֹ֙רֶשׁ֙ וְהָ֣אָמִ֔יר אֲשֶׁ֣ר עָֽזְב֔וּ מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָיְתָ֖ה שְׁמָמָֽה׃
+בַּיּ֨וֹם הַה֜וּא יִהְי֣וּ **׀** עָרֵ֣י מָעוּזּ֗וֹ כַּעֲזוּבַ֤ת הַחֹ֙רֶשׁ֙ וְהָ֣אָמִ֔יר אֲשֶׁ֣ר עָֽזְב֔וּ מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָיְתָ֖ה שְׁמָמָֽה׃
 
 
 On that day shall his strong cities be as the forsaken portion of the thicket and the uppermost branch, which they left because of the children of Yisra᾽el: and there shall be desolation.
@@ -3803,7 +3803,7 @@ Because thou hast forgotten the God of thy salvation, and hast not been mindful 
 [https://torahapp.org/share/book/Isaiah/r/17:11](https://torahapp.org/share/book/Isaiah/r/17:11)
 
 
-בְּי֤וֹם נִטְעֵךְ֙ תְּשַׂגְשֵׂ֔גִי וּבַבֹּ֖קֶר זַרְעֵ֣ךְ תַּפְרִ֑יחִי נֵ֥ד קָצִ֛יר בְּי֥וֹם נַחֲלָ֖ה וּכְאֵ֥ב אָנֽוּשׁ׃{ס}
+בְּי֤וֹם נִטְעֵךְ֙ תְּשַׂגְשֵׂ֔גִי וּבַבֹּ֖קֶר זַרְעֵ֣ךְ תַּפְרִ֑יחִי נֵ֥ד קָצִ֛יר בְּי֥וֹם נַחֲלָ֖ה וּכְאֵ֥ב אָנֽוּשׁ׃ {ס}
 
 
 though in the day of thy planting thou make it grow, and in the morning thou make thy seed to flourish: yet the harvest shall disappear in the day of grief and of desperate pain.
@@ -3836,7 +3836,7 @@ The nations shall rush like the rushing of many waters: but he shall rebuke them
 [https://torahapp.org/share/book/Isaiah/r/17:14](https://torahapp.org/share/book/Isaiah/r/17:14)
 
 
-לְעֵ֥ת עֶ֙רֶב֙ וְהִנֵּ֣ה בַלָּהָ֔ה בְּטֶ֥רֶם בֹּ֖קֶר אֵינֶ֑נּוּ זֶ֚ה חֵ֣לֶק שׁוֹסֵ֔ינוּ וְגוֹרָ֖ל לְבֹזְזֵֽינוּ׃{פ}
+לְעֵ֥ת עֶ֙רֶב֙ וְהִנֵּ֣ה בַלָּהָ֔ה בְּטֶ֥רֶם בֹּ֖קֶר אֵינֶ֑נּוּ זֶ֚ה חֵ֣לֶק שׁוֹסֵ֔ינוּ וְגוֹרָ֖ל לְבֹזְזֵֽינוּ׃ {פ}
 
 
 And behold at evening, trouble; and before the morning they are no more. This is the portion of them that spoil us, and the lot of them that rob us.
@@ -3861,7 +3861,7 @@ O land of buzzing wings, which fly beyond the rivers of Kush:
 [https://torahapp.org/share/book/Isaiah/r/18:2](https://torahapp.org/share/book/Isaiah/r/18:2)
 
 
-הַשֹּׁלֵ֨חַ בַּיָּ֜ם צִירִ֗ים וּבִכְלֵי־גֹ֘מֶא֮ עַל־פְּנֵי־מַ֒יִם֒ לְכ֣וּ**׀** מַלְאָכִ֣ים קַלִּ֗ים אֶל־גּוֹי֙ מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט אֶל־עַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֚וֹי קַו־קָ֣ו וּמְבוּסָ֔ה אֲשֶׁר־בָּזְא֥וּ נְהָרִ֖ים אַרְצֽוֹ׃
+הַשֹּׁלֵ֨חַ בַּיָּ֜ם צִירִ֗ים וּבִכְלֵי־גֹ֘מֶא֮ עַל־פְּנֵי־מַ֒יִם֒ לְכ֣וּ **׀** מַלְאָכִ֣ים קַלִּ֗ים אֶל־גּוֹי֙ מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט אֶל־עַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֚וֹי קַו־קָ֣ו וּמְבוּסָ֔ה אֲשֶׁר־בָּזְא֥וּ נְהָרִ֖ים אַרְצֽוֹ׃
 
 
 that sendest ambassadors by the sea, even in vessels of papyrus upon the waters: Go, swift messengers, to a nation tall and smooth, to a people terrible from their beginning onward; a nation mighty and conquering, whose land the rivers have divided!
@@ -3872,7 +3872,7 @@ that sendest ambassadors by the sea, even in vessels of papyrus upon the waters:
 [https://torahapp.org/share/book/Isaiah/r/18:3](https://torahapp.org/share/book/Isaiah/r/18:3)
 
 
-כׇּל־יֹשְׁבֵ֥י תֵבֵ֖ל וְשֹׁ֣כְנֵי אָ֑רֶץ כִּנְשֹׂא־נֵ֤ס הָרִים֙ תִּרְא֔וּ וְכִתְקֹ֥עַ שׁוֹפָ֖ר תִּשְׁמָֽעוּ׃{ס}
+כׇּל־יֹשְׁבֵ֥י תֵבֵ֖ל וְשֹׁ֣כְנֵי אָ֑רֶץ כִּנְשֹׂא־נֵ֤ס הָרִים֙ תִּרְא֔וּ וְכִתְקֹ֥עַ שׁוֹפָ֖ר תִּשְׁמָֽעוּ׃ {ס}
 
 
 All you inhabitants of the world, and dwellers on the earth, see, when he lifts up a banner on the mountains; and when he blows a shofar, hear!
@@ -3905,7 +3905,7 @@ For before the harvest, when the blossom is past, and the bud is ripening into y
 [https://torahapp.org/share/book/Isaiah/r/18:6](https://torahapp.org/share/book/Isaiah/r/18:6)
 
 
-יֵעָזְב֤וּ יַחְדָּו֙ לְעֵ֣יט הָרִ֔ים וּֽלְבֶהֱמַ֖ת הָאָ֑רֶץ וְקָ֤ץ עָלָיו֙ הָעַ֔יִט וְכׇל־בֶּהֱמַ֥ת הָאָ֖רֶץ עָלָ֥יו תֶּחֱרָֽף׃{ס}
+יֵעָזְב֤וּ יַחְדָּו֙ לְעֵ֣יט הָרִ֔ים וּֽלְבֶהֱמַ֖ת הָאָ֑רֶץ וְקָ֤ץ עָלָיו֙ הָעַ֔יִט וְכׇל־בֶּהֱמַ֥ת הָאָ֖רֶץ עָלָ֥יו תֶּחֱרָֽף׃ {ס}
 
 
 They shall be left together to the predatory birds of the mountains, and to the beasts of the earth: and the birds shall summer upon them, and all the beasts of the earth shall winter upon them.
@@ -3916,7 +3916,7 @@ They shall be left together to the predatory birds of the mountains, and to the 
 [https://torahapp.org/share/book/Isaiah/r/18:7](https://torahapp.org/share/book/Isaiah/r/18:7)
 
 
-בָּעֵת֩ הַהִ֨יא יוּבַל־שַׁ֜י לַיהֹוָ֣ה צְבָא֗וֹת עַ֚ם מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט וּמֵעַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֣וֹי**׀** קַו־קָ֣ו וּמְבוּסָ֗ה אֲשֶׁ֨ר בָּזְא֤וּ נְהָרִים֙ אַרְצ֔וֹ אֶל־מְק֛וֹם שֵׁם־יְהֹוָ֥ה צְבָא֖וֹת הַר־צִיּֽוֹן׃{פ}
+בָּעֵת֩ הַהִ֨יא יוּבַל־שַׁ֜י לַיהֹוָ֣ה צְבָא֗וֹת עַ֚ם מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט וּמֵעַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֣וֹי **׀** קַו־קָ֣ו וּמְבוּסָ֗ה אֲשֶׁ֨ר בָּזְא֤וּ נְהָרִים֙ אַרְצ֔וֹ אֶל־מְק֛וֹם שֵׁם־יְהֹוָ֥ה צְבָא֖וֹת הַר־צִיּֽוֹן׃ {פ}
 
 
 In that time shall a present be brought to the Lord of hosts, by a people tall and smooth, even by a people terrible from their beginning onward; a nation mighty and conquering, whose land the rivers have divided, to the place of the name of the Lord of hosts, the mount Żiyyon.
@@ -4095,7 +4095,7 @@ Neither shall there be any work for Miżrayim which the head or tail, branch or 
 [https://torahapp.org/share/book/Isaiah/r/19:16](https://torahapp.org/share/book/Isaiah/r/19:16)
 
 
-בַּיּ֣וֹם הַה֔וּא יִהְיֶ֥ה מִצְרַ֖יִם כַּנָּשִׁ֑ים וְחָרַ֣ד**׀** וּפָחַ֗ד מִפְּנֵי֙ תְּנוּפַת֙ יַד־יְהֹוָ֣ה צְבָא֔וֹת אֲשֶׁר־ה֖וּא מֵנִ֥יף עָלָֽיו׃
+בַּיּ֣וֹם הַה֔וּא יִהְיֶ֥ה מִצְרַ֖יִם כַּנָּשִׁ֑ים וְחָרַ֣ד **׀** וּפָחַ֗ד מִפְּנֵי֙ תְּנוּפַת֙ יַד־יְהֹוָ֣ה צְבָא֔וֹת אֲשֶׁר־ה֖וּא מֵנִ֥יף עָלָֽיו׃
 
 
 In that day shall Miżrayim be like women: and it shall be afraid and fear because of the shaking of the hand of the Lord of hosts, which he shakes over it.
@@ -4106,7 +4106,7 @@ In that day shall Miżrayim be like women: and it shall be afraid and fear becau
 [https://torahapp.org/share/book/Isaiah/r/19:17](https://torahapp.org/share/book/Isaiah/r/19:17)
 
 
-וְ֠הָיְתָ֠ה אַדְמַ֨ת יְהוּדָ֤ה לְמִצְרַ֙יִם֙ לְחׇגָּ֔א כֹּל֩ אֲשֶׁ֨ר יַזְכִּ֥יר אֹתָ֛הּ אֵלָ֖יו יִפְחָ֑ד מִפְּנֵ֗י עֲצַת֙ יְהֹוָ֣ה צְבָא֔וֹת אֲשֶׁר־ה֖וּא יוֹעֵ֥ץ עָלָֽיו׃{ס}
+וְ֠הָיְתָ֠ה אַדְמַ֨ת יְהוּדָ֤ה לְמִצְרַ֙יִם֙ לְחׇגָּ֔א כֹּל֩ אֲשֶׁ֨ר יַזְכִּ֥יר אֹתָ֛הּ אֵלָ֖יו יִפְחָ֑ד מִפְּנֵ֗י עֲצַת֙ יְהֹוָ֣ה צְבָא֔וֹת אֲשֶׁר־ה֖וּא יוֹעֵ֥ץ עָלָֽיו׃ {ס}
 
 
 And the land of Yehuda shall be a trembling to Miżrayim, every one to whom one makes mention of that shall be afraid, because of the counsel of the Lord of hosts, which he has determined against it.
@@ -4117,7 +4117,7 @@ And the land of Yehuda shall be a trembling to Miżrayim, every one to whom one 
 [https://torahapp.org/share/book/Isaiah/r/19:18](https://torahapp.org/share/book/Isaiah/r/19:18)
 
 
-בַּיּ֣וֹם הַה֡וּא יִהְיוּ֩ חָמֵ֨שׁ עָרִ֜ים בְּאֶ֣רֶץ מִצְרַ֗יִם מְדַבְּרוֹת֙ שְׂפַ֣ת כְּנַ֔עַן וְנִשְׁבָּע֖וֹת לַיהֹוָ֣ה צְבָא֑וֹת עִ֣יר הַהֶ֔רֶס יֵאָמֵ֖ר לְאֶחָֽת׃{ס}
+בַּיּ֣וֹם הַה֡וּא יִהְיוּ֩ חָמֵ֨שׁ עָרִ֜ים בְּאֶ֣רֶץ מִצְרַ֗יִם מְדַבְּרוֹת֙ שְׂפַ֣ת כְּנַ֔עַן וְנִשְׁבָּע֖וֹת לַיהֹוָ֣ה צְבָא֑וֹת עִ֣יר הַהֶ֔רֶס יֵאָמֵ֖ר לְאֶחָֽת׃ {ס}
 
 
 In that day there shall be five cities in the land of Miżrayim, speaking the language of Kena῾an and swearing by the Lord of hosts; one shall be called, The city of destruction.
@@ -4161,7 +4161,7 @@ And the Lord shall be known to Miżrayim, and Miżrayim shall know the Lord on t
 [https://torahapp.org/share/book/Isaiah/r/19:22](https://torahapp.org/share/book/Isaiah/r/19:22)
 
 
-וְנָגַ֧ף יְהֹוָ֛ה אֶת־מִצְרַ֖יִם נָגֹ֣ף וְרָפ֑וֹא וְשָׁ֙בוּ֙ עַד־יְהֹוָ֔ה וְנֶעְתַּ֥ר לָהֶ֖ם וּרְפָאָֽם׃{ס}
+וְנָגַ֧ף יְהֹוָ֛ה אֶת־מִצְרַ֖יִם נָגֹ֣ף וְרָפ֑וֹא וְשָׁ֙בוּ֙ עַד־יְהֹוָ֔ה וְנֶעְתַּ֥ר לָהֶ֖ם וּרְפָאָֽם׃ {ס}
 
 
 And the Lord shall smite Miżrayim: he shall smite and heal: and they shall return to the Lord, and he shall be entreated of them, and shall heal them.
@@ -4172,7 +4172,7 @@ And the Lord shall smite Miżrayim: he shall smite and heal: and they shall retu
 [https://torahapp.org/share/book/Isaiah/r/19:23](https://torahapp.org/share/book/Isaiah/r/19:23)
 
 
-בַּיּ֣וֹם הַה֗וּא תִּהְיֶ֨ה מְסִלָּ֤ה מִמִּצְרַ֙יִם֙ אַשּׁ֔וּרָה וּבָא־אַשּׁ֥וּר בְּמִצְרַ֖יִם וּמִצְרַ֣יִם בְּאַשּׁ֑וּר וְעָבְד֥וּ מִצְרַ֖יִם אֶת־אַשּֽׁוּר׃{ס}
+בַּיּ֣וֹם הַה֗וּא תִּהְיֶ֨ה מְסִלָּ֤ה מִמִּצְרַ֙יִם֙ אַשּׁ֔וּרָה וּבָא־אַשּׁ֥וּר בְּמִצְרַ֖יִם וּמִצְרַ֣יִם בְּאַשּׁ֑וּר וְעָבְד֥וּ מִצְרַ֖יִם אֶת־אַשּֽׁוּר׃ {ס}
 
 
 In that day there shall be a highway out of Miżrayim to Ashshur, and Ashshur shall come into Miżrayim, and Miżrayim to Ashshur, and Miżrayim shall worship with Ashshur.
@@ -4194,7 +4194,7 @@ In that day shall Yisra᾽el be the third with Miżrayim and with Ashshur, a ble
 [https://torahapp.org/share/book/Isaiah/r/19:25](https://torahapp.org/share/book/Isaiah/r/19:25)
 
 
-אֲשֶׁ֧ר בֵּרְכ֛וֹ יְהֹוָ֥ה צְבָא֖וֹת לֵאמֹ֑ר בָּר֨וּךְ עַמִּ֜י מִצְרַ֗יִם וּמַעֲשֵׂ֤ה יָדַי֙ אַשּׁ֔וּר וְנַחֲלָתִ֖י יִשְׂרָאֵֽל׃{ס}
+אֲשֶׁ֧ר בֵּרְכ֛וֹ יְהֹוָ֥ה צְבָא֖וֹת לֵאמֹ֑ר בָּר֨וּךְ עַמִּ֜י מִצְרַ֗יִם וּמַעֲשֵׂ֤ה יָדַי֙ אַשּׁ֔וּר וְנַחֲלָתִ֖י יִשְׂרָאֵֽל׃ {ס}
 
 
 whom the Lord of hosts shall bless, saying, Blessed be Miżrayim my people, and Ashshur the work of my hands, and Yisra᾽el my inheritance.
@@ -4219,7 +4219,7 @@ In the year that Tartan came to Ashdod, (when Sargon the king of Ashshur sent hi
 [https://torahapp.org/share/book/Isaiah/r/20:2](https://torahapp.org/share/book/Isaiah/r/20:2)
 
 
-בָּעֵ֣ת הַהִ֗יא דִּבֶּ֣ר יְהֹוָה֮ בְּיַ֣ד יְשַֽׁעְיָ֣הוּ בֶן־אָמוֹץ֮ לֵאמֹר֒ לֵ֗ךְ וּפִתַּחְתָּ֤ הַשַּׂק֙ מֵעַ֣ל מׇתְנֶ֔יךָ וְנַעַלְךָ֥ תַחֲלֹ֖ץ מֵעַ֣ל רַגְלֶ֑ךָ וַיַּ֣עַשׂ כֵּ֔ן הָלֹ֖ךְ עָר֥וֹם וְיָחֵֽף׃{ס}
+בָּעֵ֣ת הַהִ֗יא דִּבֶּ֣ר יְהֹוָה֮ בְּיַ֣ד יְשַֽׁעְיָ֣הוּ בֶן־אָמוֹץ֮ לֵאמֹר֒ לֵ֗ךְ וּפִתַּחְתָּ֤ הַשַּׂק֙ מֵעַ֣ל מׇתְנֶ֔יךָ וְנַעַלְךָ֥ תַחֲלֹ֖ץ מֵעַ֣ל רַגְלֶ֑ךָ וַיַּ֣עַשׂ כֵּ֔ן הָלֹ֖ךְ עָר֥וֹם וְיָחֵֽף׃ {ס}
 
 
 at the same time the Lord spoke by Yesha῾yahu the son of Amoż saying, Go and loose the sackcloth from off thy loins, and put off thy shoe from thy foot. And he did so, walking naked and barefoot.
@@ -4263,7 +4263,7 @@ And they shall be afraid and ashamed of Kush their expectation, and of Miżrayim
 [https://torahapp.org/share/book/Isaiah/r/20:6](https://torahapp.org/share/book/Isaiah/r/20:6)
 
 
-וְ֠אָמַ֠ר יֹשֵׁ֨ב הָאִ֣י הַזֶּה֮ בַּיּ֣וֹם הַהוּא֒ הִנֵּה־כֹ֣ה מַבָּטֵ֗נוּ אֲשֶׁר־נַ֤סְנוּ שָׁם֙ לְעֶזְרָ֔ה לְהִ֨נָּצֵ֔ל מִפְּנֵ֖י מֶ֣לֶךְ אַשּׁ֑וּר וְאֵ֖יךְ נִמָּלֵ֥ט אֲנָֽחְנוּ׃{פ}
+וְ֠אָמַ֠ר יֹשֵׁ֨ב הָאִ֣י הַזֶּה֮ בַּיּ֣וֹם הַהוּא֒ הִנֵּה־כֹ֣ה מַבָּטֵ֗נוּ אֲשֶׁר־נַ֤סְנוּ שָׁם֙ לְעֶזְרָ֔ה לְהִ֨נָּצֵ֔ל מִפְּנֵ֖י מֶ֣לֶךְ אַשּׁ֑וּר וְאֵ֖יךְ נִמָּלֵ֥ט אֲנָֽחְנוּ׃ {פ}
 
 
 And the inhabitant of this coast land shall say on that day, Behold, such is our expectation, whither we flee for help to be delivered from the king of Ashshur: and how shall we escape?
@@ -4288,7 +4288,7 @@ The burden of the desert of the sea. As storms in the south sweep on; so it come
 [https://torahapp.org/share/book/Isaiah/r/21:2](https://torahapp.org/share/book/Isaiah/r/21:2)
 
 
-חָז֥וּת קָשָׁ֖ה הֻגַּד־לִ֑י הַבּוֹגֵ֤ד׀בּוֹגֵד֙ וְהַשּׁוֹדֵ֣ד׀שׁוֹדֵ֔ד עֲלִ֤י עֵילָם֙ צוּרִ֣י מָדַ֔י כׇּל־אַנְחָתָ֖הֿ הִשְׁבַּֽתִּי׃
+חָז֥וּת קָשָׁ֖ה הֻגַּד־לִ֑י הַבּוֹגֵ֤ד ׀ בּוֹגֵד֙ וְהַשּׁוֹדֵ֣ד ׀ שׁוֹדֵ֔ד עֲלִ֤י עֵילָם֙ צוּרִ֣י מָדַ֔י כׇּל־אַנְחָתָ֖הֿ הִשְׁבַּֽתִּי׃
 
 
 A grievous vision is declared to me; He who desires to be treacherous may be treacherous, and he who desires to spoil may spoil, Go up, O ῾Elam: besiege, O Maday; all its sighing have I made to cease.
@@ -4321,7 +4321,7 @@ My heart reeled, fearfulness affrighted me: the night of my pleasure has he turn
 [https://torahapp.org/share/book/Isaiah/r/21:5](https://torahapp.org/share/book/Isaiah/r/21:5)
 
 
-עָרֹ֧ךְ הַשֻּׁלְחָ֛ן צָפֹ֥ה הַצָּפִ֖ית אָכ֣וֹל שָׁתֹ֑ה ק֥וּמוּ הַשָּׂרִ֖ים מִשְׁח֥וּ מָגֵֽן׃{ס}
+עָרֹ֧ךְ הַשֻּׁלְחָ֛ן צָפֹ֥ה הַצָּפִ֖ית אָכ֣וֹל שָׁתֹ֑ה ק֥וּמוּ הַשָּׂרִ֖ים מִשְׁח֥וּ מָגֵֽן׃ {ס}
 
 
 Prepare the table, spread the carpet, eat, drink: arise, princes, and anoint the shield.
@@ -4354,7 +4354,7 @@ And if he should see riders, pairs of horsemen, riders on asses, riders on camel
 [https://torahapp.org/share/book/Isaiah/r/21:8](https://torahapp.org/share/book/Isaiah/r/21:8)
 
 
-וַיִּקְרָ֖א אַרְיֵ֑ה עַל־מִצְפֶּ֣ה**׀** אֲדֹנָ֗י אָנֹכִ֞י עֹמֵ֤ד תָּמִיד֙ יוֹמָ֔ם וְעַ֨ל־מִשְׁמַרְתִּ֔י אָנֹכִ֥י נִצָּ֖ב כׇּל־הַלֵּילֽוֹת׃
+וַיִּקְרָ֖א אַרְיֵ֑ה עַל־מִצְפֶּ֣ה **׀** אֲדֹנָ֗י אָנֹכִ֞י עֹמֵ֤ד תָּמִיד֙ יוֹמָ֔ם וְעַ֨ל־מִשְׁמַרְתִּ֔י אָנֹכִ֥י נִצָּ֖ב כׇּל־הַלֵּילֽוֹת׃
 
 
 and he cried like a lion: My Lord, I stand continually upon the watchtower in the daytime, and I stand on guard whole nights:
@@ -4376,7 +4376,7 @@ and, behold, here come men riding, pairs of horsemen. And he answered and said, 
 [https://torahapp.org/share/book/Isaiah/r/21:10](https://torahapp.org/share/book/Isaiah/r/21:10)
 
 
-מְדֻשָׁתִ֖י וּבֶן־גׇּרְנִ֑י אֲשֶׁ֣ר שָׁמַ֗עְתִּי מֵאֵ֨ת יְהֹוָ֧ה צְבָא֛וֹת אֱלֹהֵ֥י יִשְׂרָאֵ֖ל הִגַּ֥דְתִּי לָכֶֽם׃{פ}
+מְדֻשָׁתִ֖י וּבֶן־גׇּרְנִ֑י אֲשֶׁ֣ר שָׁמַ֗עְתִּי מֵאֵ֨ת יְהֹוָ֧ה צְבָא֛וֹת אֱלֹהֵ֥י יִשְׂרָאֵ֖ל הִגַּ֥דְתִּי לָכֶֽם׃ {פ}
 
 
 O my trodden one, and child of my threshing floor; that which I have heard of the Lord of hosts, the God of Yisra᾽el, have I declared to you.
@@ -4398,7 +4398,7 @@ The burden of Duma. One calls to me out of Se῾ir, Watchman, what of the night?
 [https://torahapp.org/share/book/Isaiah/r/21:12](https://torahapp.org/share/book/Isaiah/r/21:12)
 
 
-אָמַ֣ר שֹׁמֵ֔ר אָתָ֥ה בֹ֖קֶר וְגַם־לָ֑יְלָה אִם־תִּבְעָי֥וּן בְּעָ֖יוּ שֻׁ֥בוּ אֵתָֽיוּ׃{פ}
+אָמַ֣ר שֹׁמֵ֔ר אָתָ֥ה בֹ֖קֶר וְגַם־לָ֑יְלָה אִם־תִּבְעָי֥וּן בְּעָ֖יוּ שֻׁ֥בוּ אֵתָֽיוּ׃ {פ}
 
 
 The watchman said, The morning comes, and also the night: if you will inquire, inquire: return, come.
@@ -4431,7 +4431,7 @@ O inhabitants of the land of Tema, bring water to him that is thirsty, meet the 
 [https://torahapp.org/share/book/Isaiah/r/21:15](https://torahapp.org/share/book/Isaiah/r/21:15)
 
 
-כִּֽי־מִפְּנֵ֥י חֲרָב֖וֹת נָדָ֑דוּ מִפְּנֵ֣י**׀** חֶ֣רֶב נְטוּשָׁ֗ה וּמִפְּנֵי֙ קֶ֣שֶׁת דְּרוּכָ֔ה וּמִפְּנֵ֖י כֹּ֥בֶד מִלְחָמָֽה׃{ס}
+כִּֽי־מִפְּנֵ֥י חֲרָב֖וֹת נָדָ֑דוּ מִפְּנֵ֣י **׀** חֶ֣רֶב נְטוּשָׁ֗ה וּמִפְּנֵי֙ קֶ֣שֶׁת דְּרוּכָ֔ה וּמִפְּנֵ֖י כֹּ֥בֶד מִלְחָמָֽה׃ {ס}
 
 
 For they have fled from the swords, from the drawn sword, and from the bent bow, and from the grievousness of war.
@@ -4453,7 +4453,7 @@ For thus the Lord said to me, Within a year, according to the years of a hirelin
 [https://torahapp.org/share/book/Isaiah/r/21:17](https://torahapp.org/share/book/Isaiah/r/21:17)
 
 
-וּשְׁאָ֧ר מִסְפַּר־קֶ֛שֶׁת גִּבּוֹרֵ֥י בְנֵֽי־קֵדָ֖ר יִמְעָ֑טוּ כִּ֛י יְהֹוָ֥ה אֱלֹהֵֽי־יִשְׂרָאֵ֖ל דִּבֵּֽר׃{ס}
+וּשְׁאָ֧ר מִסְפַּר־קֶ֛שֶׁת גִּבּוֹרֵ֥י בְנֵֽי־קֵדָ֖ר יִמְעָ֑טוּ כִּ֛י יְהֹוָ֥ה אֱלֹהֵֽי־יִשְׂרָאֵ֖ל דִּבֵּֽר׃ {ס}
 
 
 And the residue of the number of archers, the mighty men of the children of Qedar, shall be diminished: for the Lord God of Yisra᾽el has spoken it.
@@ -4478,7 +4478,7 @@ The burden of Ge-ĥizzayon (the Valley of Vision.) What ails thee now, that thou
 [https://torahapp.org/share/book/Isaiah/r/22:2](https://torahapp.org/share/book/Isaiah/r/22:2)
 
 
-תְּשֻׁא֣וֹת**׀** מְלֵאָ֗ה עִ֚יר הֽוֹמִיָּ֔ה קִרְיָ֖ה עַלִּיזָ֑ה חֲלָלַ֙יִךְ֙ לֹ֣א חַלְלֵי־חֶ֔רֶב וְלֹ֖א מֵתֵ֥י מִלְחָמָֽה׃
+תְּשֻׁא֣וֹת **׀** מְלֵאָ֗ה עִ֚יר הֽוֹמִיָּ֔ה קִרְיָ֖ה עַלִּיזָ֑ה חֲלָלַ֙יִךְ֙ לֹ֣א חַלְלֵי־חֶ֔רֶב וְלֹ֖א מֵתֵ֥י מִלְחָמָֽה׃
 
 
 Thou that art full of uproar, a tumultuous city, a joyous city: thy slain men are not slain with the sword, nor dead in battle.
@@ -4577,7 +4577,7 @@ And you numbered the houses of Yerushalayim, and the houses you broke down to fo
 [https://torahapp.org/share/book/Isaiah/r/22:11](https://torahapp.org/share/book/Isaiah/r/22:11)
 
 
-וּמִקְוָ֣ה**׀** עֲשִׂיתֶ֗ם בֵּ֚ין הַחֹ֣מֹתַ֔יִם לְמֵ֖י הַבְּרֵכָ֣ה הַיְשָׁנָ֑ה וְלֹ֤א הִבַּטְתֶּם֙ אֶל־עֹשֶׂ֔יהָ וְיֹצְרָ֥הּ מֵרָח֖וֹק לֹ֥א רְאִיתֶֽם׃
+וּמִקְוָ֣ה **׀** עֲשִׂיתֶ֗ם בֵּ֚ין הַחֹ֣מֹתַ֔יִם לְמֵ֖י הַבְּרֵכָ֣ה הַיְשָׁנָ֑ה וְלֹ֤א הִבַּטְתֶּם֙ אֶל־עֹשֶׂ֔יהָ וְיֹצְרָ֥הּ מֵרָח֖וֹק לֹ֥א רְאִיתֶֽם׃
 
 
 You made also a pond between the two walls for the water of the old pool: but you did not look to him who made it, nor did you see him that fashioned it long ago.
@@ -4599,7 +4599,7 @@ And on that day did the Lord God of hosts call to weeping, and to mourning, and 
 [https://torahapp.org/share/book/Isaiah/r/22:13](https://torahapp.org/share/book/Isaiah/r/22:13)
 
 
-וְהִנֵּ֣ה**׀** שָׂשׂ֣וֹן וְשִׂמְחָ֗ה הָרֹ֤ג׀בָּקָר֙ וְשָׁחֹ֣ט צֹ֔אן אָכֹ֥ל בָּשָׂ֖ר וְשָׁת֣וֹת יָ֑יִן אָכ֣וֹל וְשָׁת֔וֹ כִּ֥י מָחָ֖ר נָמֽוּת׃
+וְהִנֵּ֣ה **׀** שָׂשׂ֣וֹן וְשִׂמְחָ֗ה הָרֹ֤ג ׀ בָּקָר֙ וְשָׁחֹ֣ט צֹ֔אן אָכֹ֥ל בָּשָׂ֖ר וְשָׁת֣וֹת יָ֑יִן אָכ֣וֹל וְשָׁת֔וֹ כִּ֥י מָחָ֖ר נָמֽוּת׃
 
 
 and behold joy and gladness, slaying oxen, and killing sheep, eating meat, and drinking wine: let us eat and drink; for to morrow we shall die.
@@ -4610,7 +4610,7 @@ and behold joy and gladness, slaying oxen, and killing sheep, eating meat, and d
 [https://torahapp.org/share/book/Isaiah/r/22:14](https://torahapp.org/share/book/Isaiah/r/22:14)
 
 
-וְנִגְלָ֥ה בְאׇזְנָ֖י יְהֹוָ֣ה צְבָא֑וֹת אִם־יְ֠כֻפַּ֠ר הֶעָוֺ֨ן הַזֶּ֤ה לָכֶם֙ עַד־תְּמֻת֔וּן אָמַ֛ר אֲדֹנָ֥י יֱהֹוִ֖ה צְבָאֽוֹת׃{פ}
+וְנִגְלָ֥ה בְאׇזְנָ֖י יְהֹוָ֣ה צְבָא֑וֹת אִם־יְ֠כֻפַּ֠ר הֶעָוֺ֨ן הַזֶּ֤ה לָכֶם֙ עַד־תְּמֻת֔וּן אָמַ֛ר אֲדֹנָ֥י יֱהֹוִ֖ה צְבָאֽוֹת׃ {פ}
 
 
 And it was revealed in my ears, by the Lord of hosts: Surely this iniquity shall not be forgiven you till you die, says the Lord God of hosts.
@@ -4720,7 +4720,7 @@ And I will fasten him as a tent peg in a sure place; and he shall be for a glori
 [https://torahapp.org/share/book/Isaiah/r/22:24](https://torahapp.org/share/book/Isaiah/r/22:24)
 
 
-וְתָל֨וּ עָלָ֜יו כֹּ֣ל**׀** כְּב֣וֹד בֵּית־אָבִ֗יו הַצֶּֽאֱצָאִים֙ וְהַצְּפִע֔וֹת כֹּ֖ל כְּלֵ֣י הַקָּטָ֑ן מִכְּלֵי֙ הָאַגָּנ֔וֹת וְעַ֖ד כׇּל־כְּלֵ֥י הַנְּבָלִֽים׃
+וְתָל֨וּ עָלָ֜יו כֹּ֣ל **׀** כְּב֣וֹד בֵּית־אָבִ֗יו הַצֶּֽאֱצָאִים֙ וְהַצְּפִע֔וֹת כֹּ֖ל כְּלֵ֣י הַקָּטָ֑ן מִכְּלֵי֙ הָאַגָּנ֔וֹת וְעַ֖ד כׇּל־כְּלֵ֥י הַנְּבָלִֽים׃
 
 
 And they shall hang upon him all the glory of his father’s house, the offspring and the issue, all vessels of small quantity, from the vessels of cups, even to all the vessels of flagons.
@@ -4731,7 +4731,7 @@ And they shall hang upon him all the glory of his father’s house, the offsprin
 [https://torahapp.org/share/book/Isaiah/r/22:25](https://torahapp.org/share/book/Isaiah/r/22:25)
 
 
-בַּיּ֣וֹם הַה֗וּא נְאֻם֙ יְהֹוָ֣ה צְבָא֔וֹת תָּמוּשׁ֙ הַיָּתֵ֔ד הַתְּקוּעָ֖ה בְּמָק֣וֹם נֶאֱמָ֑ן וְנִגְדְּעָ֣ה וְנָפְלָ֗ה וְנִכְרַת֙ הַמַּשָּׂ֣א אֲשֶׁר־עָלֶ֔יהָ כִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃{פ}
+בַּיּ֣וֹם הַה֗וּא נְאֻם֙ יְהֹוָ֣ה צְבָא֔וֹת תָּמוּשׁ֙ הַיָּתֵ֔ד הַתְּקוּעָ֖ה בְּמָק֣וֹם נֶאֱמָ֑ן וְנִגְדְּעָ֣ה וְנָפְלָ֗ה וְנִכְרַת֙ הַמַּשָּׂ֣א אֲשֶׁר־עָלֶ֔יהָ כִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}
 
 
 On that day, says the Lord of hosts, shall the tent peg that is fastened in the sure place be removed, and be cut down, and fall; and the burden that was upon it shall be cut off: for the Lord has spoken it.
@@ -4745,7 +4745,7 @@ On that day, says the Lord of hosts, shall the tent peg that is fastened in the 
 [https://torahapp.org/share/book/Isaiah/r/23:1](https://torahapp.org/share/book/Isaiah/r/23:1)
 
 
-מַשָּׂ֖א צֹ֑ר הֵילִ֣ילוּ**׀** אֳנִיּ֣וֹת תַּרְשִׁ֗ישׁ כִּֽי־שֻׁדַּ֤ד מִבַּ֙יִת֙ מִבּ֔וֹא מֵאֶ֥רֶץ כִּתִּ֖ים נִגְלָה־לָֽמוֹ׃
+מַשָּׂ֖א צֹ֑ר הֵילִ֣ילוּ **׀** אֳנִיּ֣וֹת תַּרְשִׁ֗ישׁ כִּֽי־שֻׁדַּ֤ד מִבַּ֙יִת֙ מִבּ֔וֹא מֵאֶ֥רֶץ כִּתִּ֖ים נִגְלָה־לָֽמוֹ׃
 
 
 The burden of Żor. Howl, O ships of Tarshish; for it is laid waste, so that there is no house, no entering in: from the land of Kittim it is revealed to them.
@@ -4877,7 +4877,7 @@ And he said, Thou shalt no more rejoice, O thou oppressed virgin, daughter of Ż
 [https://torahapp.org/share/book/Isaiah/r/23:13](https://torahapp.org/share/book/Isaiah/r/23:13)
 
 
-הֵ֣ן**׀** אֶ֣רֶץ כַּשְׂדִּ֗ים זֶ֤ה הָעָם֙ לֹ֣א הָיָ֔ה אַשּׁ֖וּר יְסָדָ֣הּ לְצִיִּ֑ים הֵקִ֣ימוּ (בחיניו) [בַחוּנָ֗יו] עֽוֹרְרוּ֙ אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ לְמַפֵּלָֽה׃
+הֵ֣ן **׀** אֶ֣רֶץ כַּשְׂדִּ֗ים זֶ֤ה הָעָם֙ לֹ֣א הָיָ֔ה אַשּׁ֖וּר יְסָדָ֣הּ לְצִיִּ֑ים הֵקִ֣ימוּ (בחיניו) [בַחוּנָ֗יו] עֽוֹרְרוּ֙ אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ לְמַפֵּלָֽה׃
 
 
 (Behold the land of Kasdim; this people was not till Ashshur founded it for desert dwellers; they set up its towers, they destroyed its palaces; they have brought it to ruin.)
@@ -4888,7 +4888,7 @@ And he said, Thou shalt no more rejoice, O thou oppressed virgin, daughter of Ż
 [https://torahapp.org/share/book/Isaiah/r/23:14](https://torahapp.org/share/book/Isaiah/r/23:14)
 
 
-הֵילִ֖ילוּ אֳנִיּ֣וֹת תַּרְשִׁ֑ישׁ כִּ֥י שֻׁדַּ֖ד מָעֻזְּכֶֽן׃{ס}
+הֵילִ֖ילוּ אֳנִיּ֣וֹת תַּרְשִׁ֑ישׁ כִּ֥י שֻׁדַּ֖ד מָעֻזְּכֶֽן׃ {ס}
 
 
 Howl, O ships of Tarshish: for your strength is laid waste.
@@ -4921,7 +4921,7 @@ Take a lyre, go about the city, thou harlot that hast been forgotten; make sweet
 [https://torahapp.org/share/book/Isaiah/r/23:17](https://torahapp.org/share/book/Isaiah/r/23:17)
 
 
-וְהָיָ֞ה מִקֵּ֣ץ**׀** שִׁבְעִ֣ים שָׁנָ֗ה יִפְקֹ֤ד יְהֹוָה֙ אֶת־צֹ֔ר וְשָׁבָ֖ה לְאֶתְנַנָּ֑הֿ וְזָ֥נְתָ֛ה אֶת־כׇּל־מַמְלְכ֥וֹת הָאָ֖רֶץ עַל־פְּנֵ֥י הָאֲדָמָֽה׃
+וְהָיָ֞ה מִקֵּ֣ץ **׀** שִׁבְעִ֣ים שָׁנָ֗ה יִפְקֹ֤ד יְהֹוָה֙ אֶת־צֹ֔ר וְשָׁבָ֖ה לְאֶתְנַנָּ֑הֿ וְזָ֥נְתָ֛ה אֶת־כׇּל־מַמְלְכ֥וֹת הָאָ֖רֶץ עַל־פְּנֵ֥י הָאֲדָמָֽה׃
 
 
 And it shall come to pass after the end of seventy years, that the Lord will visit Żor, and she shall turn to her hire, and shall play the harlot with all the kingdoms of the world up­­on the face of the earth.
@@ -4932,7 +4932,7 @@ And it shall come to pass after the end of seventy years, that the Lord will vis
 [https://torahapp.org/share/book/Isaiah/r/23:18](https://torahapp.org/share/book/Isaiah/r/23:18)
 
 
-וְהָיָ֨ה סַחְרָ֜הּ וְאֶתְנַנָּ֗הּ קֹ֚דֶשׁ לַֽיהֹוָ֔ה לֹ֥א יֵאָצֵ֖ר וְלֹ֣א יֵחָסֵ֑ן כִּ֣י לַיֹּשְׁבִ֞ים לִפְנֵ֤י יְהֹוָה֙ יִהְיֶ֣ה סַחְרָ֔הּ לֶאֱכֹ֥ל לְשׇׂבְעָ֖ה וְלִמְכַסֶּ֥ה עָתִֽיק׃{פ}
+וְהָיָ֨ה סַחְרָ֜הּ וְאֶתְנַנָּ֗הּ קֹ֚דֶשׁ לַֽיהֹוָ֔ה לֹ֥א יֵאָצֵ֖ר וְלֹ֣א יֵחָסֵ֑ן כִּ֣י לַיֹּשְׁבִ֞ים לִפְנֵ֤י יְהֹוָה֙ יִהְיֶ֣ה סַחְרָ֔הּ לֶאֱכֹ֥ל לְשׇׂבְעָ֖ה וְלִמְכַסֶּ֥ה עָתִֽיק׃ {פ}
 
 
 And her merchandise and her hire shall be holiness to the Lord: it shall not be treasured nor laid up; for her gain shall be for them that dwell before the Lord, to eat sufficiently, and for stately clothing.
@@ -4968,7 +4968,7 @@ And it shall be as with the people, so with the priest; as with the servant, so 
 [https://torahapp.org/share/book/Isaiah/r/24:3](https://torahapp.org/share/book/Isaiah/r/24:3)
 
 
-הִבּ֧וֹק׀תִּבּ֛וֹק הָאָ֖רֶץ וְהִבּ֣וֹז׀תִּבֹּ֑ז כִּ֣י יְהֹוָ֔ה דִּבֶּ֖ר אֶת־הַדָּבָ֥ר הַזֶּֽה׃
+הִבּ֧וֹק ׀ תִּבּ֛וֹק הָאָ֖רֶץ וְהִבּ֣וֹז ׀ תִּבֹּ֑ז כִּ֣י יְהֹוָ֔ה דִּבֶּ֖ר אֶת־הַדָּבָ֥ר הַזֶּֽה׃
 
 
 The land shall be utterly emptied, and utterly spoiled: for the Lord has spoken this word.
@@ -5100,7 +5100,7 @@ They shall lift up their voice, they shall sing; for the majesty of the Lord sha
 [https://torahapp.org/share/book/Isaiah/r/24:15](https://torahapp.org/share/book/Isaiah/r/24:15)
 
 
-עַל־כֵּ֥ן בָּאֻרִ֖ים כַּבְּד֣וּ יְהֹוָ֑ה בְּאִיֵּ֣י הַיָּ֔ם שֵׁ֥ם יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{ס}
+עַל־כֵּ֥ן בָּאֻרִ֖ים כַּבְּד֣וּ יְהֹוָ֑ה בְּאִיֵּ֣י הַיָּ֔ם שֵׁ֥ם יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 Wherefore glorify the Lord in the regions of light, even the name of the Lord God of Yisra᾽el in the isles of the sea.
@@ -5155,7 +5155,7 @@ The earth is utterly broken down, the earth crumbles away, the earth is violentl
 [https://torahapp.org/share/book/Isaiah/r/24:20](https://torahapp.org/share/book/Isaiah/r/24:20)
 
 
-נ֣וֹעַ תָּנ֤וּעַ אֶ֙רֶץ֙ כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה כַּמְּלוּנָ֑ה וְכָבַ֤ד עָלֶ֙יהָ֙ פִּשְׁעָ֔הּ וְנָפְלָ֖ה וְלֹא־תֹסִ֥יף קֽוּם׃{ס}
+נ֣וֹעַ תָּנ֤וּעַ אֶ֙רֶץ֙ כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה כַּמְּלוּנָ֑ה וְכָבַ֤ד עָלֶ֙יהָ֙ פִּשְׁעָ֔הּ וְנָפְלָ֖ה וְלֹא־תֹסִ֥יף קֽוּם׃ {ס}
 
 
 The earth shall reel to and fro like a drunkard, and shall be removed like a frail hut; and its transgression is heavy upon it; and it shall fall, and not rise again.
@@ -5188,7 +5188,7 @@ And they shall be gathered together, as prisoners are gathered in the pit, and s
 [https://torahapp.org/share/book/Isaiah/r/24:23](https://torahapp.org/share/book/Isaiah/r/24:23)
 
 
-וְחָֽפְרָה֙ הַלְּבָנָ֔ה וּבוֹשָׁ֖ה הַחַמָּ֑ה כִּֽי־מָלַ֞ךְ יְהֹוָ֣ה צְבָא֗וֹת בְּהַ֤ר צִיּוֹן֙ וּבִיר֣וּשָׁלַ֔͏ִם וְנֶ֥גֶד זְקֵנָ֖יו כָּבֽוֹד׃{פ}
+וְחָֽפְרָה֙ הַלְּבָנָ֔ה וּבוֹשָׁ֖ה הַחַמָּ֑ה כִּֽי־מָלַ֞ךְ יְהֹוָ֣ה צְבָא֗וֹת בְּהַ֤ר צִיּוֹן֙ וּבִיר֣וּשָׁלַ֔͏ִם וְנֶ֥גֶד זְקֵנָ֖יו כָּבֽוֹד׃ {פ}
 
 
 Then the moon shall be confounded, and the sun ashamed, when the Lord of hosts shall reign in mount Żiyyon, and in Yerushalayim, and before his elders will be his glory.
@@ -5246,7 +5246,7 @@ For Thou hast been a strength to the poor, a strength to the needy in his distre
 [https://torahapp.org/share/book/Isaiah/r/25:5](https://torahapp.org/share/book/Isaiah/r/25:5)
 
 
-כְּחֹ֣רֶב בְּצָי֔וֹן שְׁא֥וֹן זָרִ֖ים תַּכְנִ֑יעַ חֹ֚רֶב בְּצֵ֣ל עָ֔ב זְמִ֥יר עָרִיצִ֖ים יַעֲנֶֽה׃{פ}
+כְּחֹ֣רֶב בְּצָי֔וֹן שְׁא֥וֹן זָרִ֖ים תַּכְנִ֑יעַ חֹ֚רֶב בְּצֵ֣ל עָ֔ב זְמִ֥יר עָרִיצִ֖ים יַעֲנֶֽה׃ {פ}
 
 
 Thou shalt bring down the noise of strangers, as the heat in a dry place; as the heat is removed by the shadow of a cloud, so the song of tyrants shall be brought low.
@@ -5268,7 +5268,7 @@ And in this mountain shall the Lord of hosts make to all the peoples a feast of 
 [https://torahapp.org/share/book/Isaiah/r/25:7](https://torahapp.org/share/book/Isaiah/r/25:7)
 
 
-וּבִלַּע֙ בָּהָ֣ר הַזֶּ֔ה פְּנֵֽי־הַלּ֥וֹט׀הַלּ֖וֹט עַל־כׇּל־הָעַמִּ֑ים וְהַמַּסֵּכָ֥ה הַנְּסוּכָ֖ה עַל־כׇּל־הַגּוֹיִֽם׃
+וּבִלַּע֙ בָּהָ֣ר הַזֶּ֔ה פְּנֵֽי־הַלּ֥וֹט ׀ הַלּ֖וֹט עַל־כׇּל־הָעַמִּ֑ים וְהַמַּסֵּכָ֥ה הַנְּסוּכָ֖ה עַל־כׇּל־הַגּוֹיִֽם׃
 
 
 And he will destroy in this mountain the covering that is cast over all the people, and the veil that is spread over all the nations.
@@ -5279,7 +5279,7 @@ And he will destroy in this mountain the covering that is cast over all the peop
 [https://torahapp.org/share/book/Isaiah/r/25:8](https://torahapp.org/share/book/Isaiah/r/25:8)
 
 
-בִּלַּ֤ע הַמָּ֙וֶת֙ לָנֶ֔צַח וּמָחָ֨ה אֲדֹנָ֧י יֱהֹוִ֛ה דִּמְעָ֖ה מֵעַ֣ל כׇּל־פָּנִ֑ים וְחֶרְפַּ֣ת עַמּ֗וֹ יָסִיר֙ מֵעַ֣ל כׇּל־הָאָ֔רֶץ כִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃{פ}
+בִּלַּ֤ע הַמָּ֙וֶת֙ לָנֶ֔צַח וּמָחָ֨ה אֲדֹנָ֧י יֱהֹוִ֛ה דִּמְעָ֖ה מֵעַ֣ל כׇּל־פָּנִ֑ים וְחֶרְפַּ֣ת עַמּ֗וֹ יָסִיר֙ מֵעַ֣ל כׇּל־הָאָ֔רֶץ כִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}
 
 
 He will destroy death for ever; and the Lord God will wipe away tears from off all faces; and the insult of his people shall he take away from off all the earth: for the Lord has spoken it.
@@ -5323,7 +5323,7 @@ And he shall spread out his hands in the midst of it, as he that swims spreads o
 [https://torahapp.org/share/book/Isaiah/r/25:12](https://torahapp.org/share/book/Isaiah/r/25:12)
 
 
-וּמִבְצַ֞ר מִשְׂגַּ֣ב חוֹמֹתֶ֗יךָ הֵשַׁ֥ח הִשְׁפִּ֛יל הִגִּ֥יעַ לָאָ֖רֶץ עַד־עָפָֽר׃{ס}
+וּמִבְצַ֞ר מִשְׂגַּ֣ב חוֹמֹתֶ֗יךָ הֵשַׁ֥ח הִשְׁפִּ֛יל הִגִּ֥יעַ לָאָ֖רֶץ עַד־עָפָֽר׃ {ס}
 
 
 And the lofty fortress of thy walls shall he bring down, lay low, and bring to the ground, even to the dust.
@@ -5359,7 +5359,7 @@ Open the gates, that the righteous nation that keeps faithfulness may enter in:
 [https://torahapp.org/share/book/Isaiah/r/26:3](https://torahapp.org/share/book/Isaiah/r/26:3)
 
 
-יֵ֣צֶר סָמ֔וּךְ תִּצֹּ֖ר שָׁל֣וֹם׀שָׁל֑וֹם כִּ֥י בְךָ֖ בָּטֽוּחַ׃
+יֵ֣צֶר סָמ֔וּךְ תִּצֹּ֖ר שָׁל֣וֹם ׀ שָׁל֑וֹם כִּ֥י בְךָ֖ בָּטֽוּחַ׃
 
 
 Thou wilt keep him in perfect peace, whose mind is stayed on Thee: because he trusts in Thee.
@@ -5436,7 +5436,7 @@ With my soul have I desired Thee in the night; with my spirit within me I seek T
 [https://torahapp.org/share/book/Isaiah/r/26:10](https://torahapp.org/share/book/Isaiah/r/26:10)
 
 
-יֻחַ֤ן רָשָׁע֙ בַּל־לָמַ֣ד צֶ֔דֶק בְּאֶ֥רֶץ נְכֹח֖וֹת יְעַוֵּ֑ל וּבַל־יִרְאֶ֖ה גֵּא֥וּת יְהֹוָֽה׃{פ}
+יֻחַ֤ן רָשָׁע֙ בַּל־לָמַ֣ד צֶ֔דֶק בְּאֶ֥רֶץ נְכֹח֖וֹת יְעַוֵּ֑ל וּבַל־יִרְאֶ֖ה גֵּא֥וּת יְהֹוָֽה׃ {פ}
 
 
 Let favour be shown to the wicked, yet will he not learn righteousness: in the land of uprightness will he deal unjustly, and will not behold the majesty of the Lord.
@@ -5447,7 +5447,7 @@ Let favour be shown to the wicked, yet will he not learn righteousness: in the l
 [https://torahapp.org/share/book/Isaiah/r/26:11](https://torahapp.org/share/book/Isaiah/r/26:11)
 
 
-יְהֹוָ֛ה רָ֥מָה יָדְךָ֖ בַּל־יֶחֱזָי֑וּן יֶחֱז֤וּ וְיֵבֹ֙שׁוּ֙ קִנְאַת־עָ֔ם אַף־אֵ֖שׁ צָרֶ֥יךָ תֹאכְלֵֽם׃{ס}
+יְהֹוָ֛ה רָ֥מָה יָדְךָ֖ בַּל־יֶחֱזָי֑וּן יֶחֱז֤וּ וְיֵבֹ֙שׁוּ֙ קִנְאַת־עָ֔ם אַף־אֵ֖שׁ צָרֶ֥יךָ תֹאכְלֵֽם׃ {ס}
 
 
 Lord, when Thy hand is lifted up, they will not see; but they shall see with shame Thy zeal for the people, the fire which shall devour Thy enemies.
@@ -5458,7 +5458,7 @@ Lord, when Thy hand is lifted up, they will not see; but they shall see with sha
 [https://torahapp.org/share/book/Isaiah/r/26:12](https://torahapp.org/share/book/Isaiah/r/26:12)
 
 
-יְהֹוָ֕ה תִּשְׁפֹּ֥ת שָׁל֖וֹם לָ֑נוּ כִּ֛י גַּ֥ם כׇּֽל־מַעֲשֵׂ֖ינוּ פָּעַ֥לְתָּ לָּֽנוּ׃{ס}
+יְהֹוָ֕ה תִּשְׁפֹּ֥ת שָׁל֖וֹם לָ֑נוּ כִּ֛י גַּ֥ם כׇּֽל־מַעֲשֵׂ֖ינוּ פָּעַ֥לְתָּ לָּֽנוּ׃ {ס}
 
 
 Lord, Thou wilt ordain peace for us: for Thou also hast performed all our works for us.
@@ -5491,7 +5491,7 @@ They are dead, they shall not live; the shades of the dead shall not rise: there
 [https://torahapp.org/share/book/Isaiah/r/26:15](https://torahapp.org/share/book/Isaiah/r/26:15)
 
 
-יָסַ֤פְתָּ לַגּוֹי֙ יְהֹוָ֔ה יָסַ֥פְתָּ לַגּ֖וֹי נִכְבָּ֑דְתָּ רִחַ֖קְתָּ כׇּל־קַצְוֵי־אָֽרֶץ׃{פ}
+יָסַ֤פְתָּ לַגּוֹי֙ יְהֹוָ֔ה יָסַ֥פְתָּ לַגּ֖וֹי נִכְבָּ֑דְתָּ רִחַ֖קְתָּ כׇּל־קַצְוֵי־אָֽרֶץ׃ {פ}
 
 
 Thou hast increased the nation, O Lord, Thou hast increased the nation: Thou art glorified: Thou hast enlarged all the borders of the land.
@@ -5535,7 +5535,7 @@ We have been with child, we have been in pain, we have as it were brought forth 
 [https://torahapp.org/share/book/Isaiah/r/26:19](https://torahapp.org/share/book/Isaiah/r/26:19)
 
 
-יִֽחְי֣וּ מֵתֶ֔יךָ נְבֵלָתִ֖י יְקוּמ֑וּן הָקִ֨יצוּ וְרַנְּנ֜וּ שֹׁכְנֵ֣י עָפָ֗ר כִּ֣י טַ֤ל אוֹרֹת֙ טַלֶּ֔ךָ וָאָ֖רֶץ רְפָאִ֥ים תַּפִּֽיל׃{פ}
+יִֽחְי֣וּ מֵתֶ֔יךָ נְבֵלָתִ֖י יְקוּמ֑וּן הָקִ֨יצוּ וְרַנְּנ֜וּ שֹׁכְנֵ֣י עָפָ֗ר כִּ֣י טַ֤ל אוֹרֹת֙ טַלֶּ֔ךָ וָאָ֖רֶץ רְפָאִ֥ים תַּפִּֽיל׃ {פ}
 
 
 The dead men of Thy people shall live, my dead body shall arise. Awake and sing, you that dwell in dust: for Thy dew is as the dew on herbs, and the earth shall cast out the shades of the dead.
@@ -5557,7 +5557,7 @@ Come, my people, enter thou into thy chambers, and shut thy doors about thee: hi
 [https://torahapp.org/share/book/Isaiah/r/26:21](https://torahapp.org/share/book/Isaiah/r/26:21)
 
 
-כִּֽי־הִנֵּ֤ה יְהֹוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ לִפְקֹ֛ד עֲוֺ֥ן יֹֽשֵׁב־הָאָ֖רֶץ עָלָ֑יו וְגִלְּתָ֤ה הָאָ֙רֶץ֙ אֶת־דָּמֶ֔יהָ וְלֹא־תְכַסֶּ֥ה ע֖וֹד עַל־הֲרוּגֶֽיהָ׃{פ}
+כִּֽי־הִנֵּ֤ה יְהֹוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ לִפְקֹ֛ד עֲוֺ֥ן יֹֽשֵׁב־הָאָ֖רֶץ עָלָ֑יו וְגִלְּתָ֤ה הָאָ֙רֶץ֙ אֶת־דָּמֶ֔יהָ וְלֹא־תְכַסֶּ֥ה ע֖וֹד עַל־הֲרוּגֶֽיהָ׃ {פ}
 
 
 For, behold, the Lord comes out of his place to punish the inhabitants of the earth for their iniquity: the earth also shall disclose her blood, and shall no more cover her slain.
@@ -5571,7 +5571,7 @@ For, behold, the Lord comes out of his place to punish the inhabitants of the ea
 [https://torahapp.org/share/book/Isaiah/r/27:1](https://torahapp.org/share/book/Isaiah/r/27:1)
 
 
-בַּיּ֣וֹם הַה֡וּא יִפְקֹ֣ד יְהֹוָה֩ בְּחַרְבּ֨וֹ הַקָּשָׁ֜ה וְהַגְּדוֹלָ֣ה וְהַחֲזָקָ֗ה עַ֤ל לִוְיָתָן֙ נָחָ֣שׁ בָּרִ֔חַ וְעַל֙ לִוְיָתָ֔ן נָחָ֖שׁ עֲקַלָּת֑וֹן וְהָרַ֥ג אֶת־הַתַּנִּ֖ין אֲשֶׁ֥ר בַּיָּֽם׃{ס}
+בַּיּ֣וֹם הַה֡וּא יִפְקֹ֣ד יְהֹוָה֩ בְּחַרְבּ֨וֹ הַקָּשָׁ֜ה וְהַגְּדוֹלָ֣ה וְהַחֲזָקָ֗ה עַ֤ל לִוְיָתָן֙ נָחָ֣שׁ בָּרִ֔חַ וְעַל֙ לִוְיָתָ֔ן נָחָ֖שׁ עֲקַלָּת֑וֹן וְהָרַ֥ג אֶת־הַתַּנִּ֖ין אֲשֶׁ֥ר בַּיָּֽם׃ {ס}
 
 
 On that day the Lord with his sore and great and strong sword shall punish Livyatan the flying serpent, and Livyatan that crooked serpent; and he shall slay the crocodile that is in the sea.
@@ -5626,7 +5626,7 @@ Or let him take hold of my strength, that he may make peace with me; and he shal
 [https://torahapp.org/share/book/Isaiah/r/27:6](https://torahapp.org/share/book/Isaiah/r/27:6)
 
 
-הַבָּאִים֙ יַשְׁרֵ֣שׁ יַֽעֲקֹ֔ב יָצִ֥יץ וּפָרַ֖ח יִשְׂרָאֵ֑ל וּמָלְא֥וּ פְנֵי־תֵבֵ֖ל תְּנוּבָֽה׃{פ}
+הַבָּאִים֙ יַשְׁרֵ֣שׁ יַֽעֲקֹ֔ב יָצִ֥יץ וּפָרַ֖ח יִשְׂרָאֵ֑ל וּמָלְא֥וּ פְנֵי־תֵבֵ֖ל תְּנוּבָֽה׃ {פ}
 
 
 In days to come Ya῾aqov shall take root: Yisra᾽el shall blossom and bud, and the face of the world shall be filled with fruit.
@@ -5659,7 +5659,7 @@ By measure, by exile, thou didst contend with them; he removed her by his rough 
 [https://torahapp.org/share/book/Isaiah/r/27:9](https://torahapp.org/share/book/Isaiah/r/27:9)
 
 
-לָכֵ֗ן בְּזֹאת֙ יְכֻפַּ֣ר עֲוֺֽן־יַעֲקֹ֔ב וְזֶ֕ה כׇּל־פְּרִ֖י הָסִ֣ר חַטָּאת֑וֹ בְּשׂוּמ֣וֹ**׀** כׇּל־אַבְנֵ֣י מִזְבֵּ֗חַ כְּאַבְנֵי־גִר֙ מְנֻפָּצ֔וֹת לֹא־יָקֻ֥מוּ אֲשֵׁרִ֖ים וְחַמָּנִֽים׃
+לָכֵ֗ן בְּזֹאת֙ יְכֻפַּ֣ר עֲוֺֽן־יַעֲקֹ֔ב וְזֶ֕ה כׇּל־פְּרִ֖י הָסִ֣ר חַטָּאת֑וֹ בְּשׂוּמ֣וֹ **׀** כׇּל־אַבְנֵ֣י מִזְבֵּ֗חַ כְּאַבְנֵי־גִר֙ מְנֻפָּצ֔וֹת לֹא־יָקֻ֥מוּ אֲשֵׁרִ֖ים וְחַמָּנִֽים׃
 
 
 By this therefore shall the iniquity of Ya῾aqov be atoned; and this is all the fruit to take away his sin; when he makes all the stones of the altar as chalkstones that are beaten in sunder, the asherim and sun images shall not remain standing.
@@ -5681,7 +5681,7 @@ Yet the fortified city shall be solitary, and the habitation forsaken, and left 
 [https://torahapp.org/share/book/Isaiah/r/27:11](https://torahapp.org/share/book/Isaiah/r/27:11)
 
 
-בִּיבֹ֤שׁ קְצִירָהּ֙ תִּשָּׁבַ֔רְנָה נָשִׁ֕ים בָּא֖וֹת מְאִיר֣וֹת אוֹתָ֑הּ כִּ֣י לֹ֤א עַם־בִּינוֹת֙ ה֔וּא עַל־כֵּן֙ לֹא־יְרַחֲמֶ֣נּוּ עֹשֵׂ֔הוּ וְיֹצְר֖וֹ לֹ֥א יְחֻנֶּֽנּוּ׃{פ}
+בִּיבֹ֤שׁ קְצִירָהּ֙ תִּשָּׁבַ֔רְנָה נָשִׁ֕ים בָּא֖וֹת מְאִיר֣וֹת אוֹתָ֑הּ כִּ֣י לֹ֤א עַם־בִּינוֹת֙ ה֔וּא עַל־כֵּן֙ לֹא־יְרַחֲמֶ֣נּוּ עֹשֵׂ֔הוּ וְיֹצְר֖וֹ לֹ֥א יְחֻנֶּֽנּוּ׃ {פ}
 
 
 When its boughs are withered, they shall be broken off: the women shall come, and set them on fire: for it is a people of no understanding: therefore he that made them will not have mercy on them, and he that formed them will show them no favour.
@@ -5692,7 +5692,7 @@ When its boughs are withered, they shall be broken off: the women shall come, an
 [https://torahapp.org/share/book/Isaiah/r/27:12](https://torahapp.org/share/book/Isaiah/r/27:12)
 
 
-וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יַחְבֹּ֧ט יְהֹוָ֛ה מִשִּׁבֹּ֥לֶת הַנָּהָ֖ר עַד־נַ֣חַל מִצְרָ֑יִם וְאַתֶּ֧ם תְּלֻקְּט֛וּ לְאַחַ֥ד אֶחָ֖ד בְּנֵ֥י יִשְׂרָאֵֽל׃{פ}
+וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יַחְבֹּ֧ט יְהֹוָ֛ה מִשִּׁבֹּ֥לֶת הַנָּהָ֖ר עַד־נַ֣חַל מִצְרָ֑יִם וְאַתֶּ֧ם תְּלֻקְּט֛וּ לְאַחַ֥ד אֶחָ֖ד בְּנֵ֥י יִשְׂרָאֵֽל׃ {פ}
 
 
 And it shall come to pass in that day, that the Lord shall beat out his harvest from the strongly flowing river as far as the wadi of Miżrayim, and you shall be gathered up one by one, O children of Yisra᾽el.
@@ -5703,7 +5703,7 @@ And it shall come to pass in that day, that the Lord shall beat out his harvest 
 [https://torahapp.org/share/book/Isaiah/r/27:13](https://torahapp.org/share/book/Isaiah/r/27:13)
 
 
-וְהָיָ֣ה**׀** בַּיּ֣וֹם הַה֗וּא יִתָּקַע֮ בְּשׁוֹפָ֣ר גָּדוֹל֒ וּבָ֗אוּ הָאֹֽבְדִים֙ בְּאֶ֣רֶץ אַשּׁ֔וּר וְהַנִּדָּחִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם וְהִשְׁתַּחֲו֧וּ לַיהֹוָ֛ה בְּהַ֥ר הַקֹּ֖דֶשׁ בִּירוּשָׁלָֽ͏ִם׃{פ}
+וְהָיָ֣ה **׀** בַּיּ֣וֹם הַה֗וּא יִתָּקַע֮ בְּשׁוֹפָ֣ר גָּדוֹל֒ וּבָ֗אוּ הָאֹֽבְדִים֙ בְּאֶ֣רֶץ אַשּׁ֔וּר וְהַנִּדָּחִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם וְהִשְׁתַּחֲו֧וּ לַיהֹוָ֛ה בְּהַ֥ר הַקֹּ֖דֶשׁ בִּירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 And it shall come to pass on that day, that a great shofar shall be blown, and they shall come who were lost in the land of Ashshur, and the outcasts in the land of Miżrayim, and shall worship the Lord in the holy mountain at Yerushalayim.
@@ -5750,7 +5750,7 @@ The crown of pride of the drunkards of Efrayim shall be trodden under feet:
 [https://torahapp.org/share/book/Isaiah/r/28:4](https://torahapp.org/share/book/Isaiah/r/28:4)
 
 
-וְֽהָ֨יְתָ֜ה צִיצַ֤ת נֹבֵל֙ צְבִ֣י תִפְאַרְתּ֔וֹ אֲשֶׁ֥ר עַל־רֹ֖אשׁ גֵּ֣יא שְׁמָנִ֑ים כְּבִכּוּרָהּ֙ בְּטֶ֣רֶם קַ֔יִץ אֲשֶׁ֨ר יִרְאֶ֤ה הָרֹאֶה֙ אוֹתָ֔הּ בְּעוֹדָ֥הּ בְּכַפּ֖וֹ יִבְלָעֶֽנָּה׃{ס}
+וְֽהָ֨יְתָ֜ה צִיצַ֤ת נֹבֵל֙ צְבִ֣י תִפְאַרְתּ֔וֹ אֲשֶׁ֥ר עַל־רֹ֖אשׁ גֵּ֣יא שְׁמָנִ֑ים כְּבִכּוּרָהּ֙ בְּטֶ֣רֶם קַ֔יִץ אֲשֶׁ֨ר יִרְאֶ֤ה הָרֹאֶה֙ אוֹתָ֔הּ בְּעוֹדָ֥הּ בְּכַפּ֖וֹ יִבְלָעֶֽנָּה׃ {ס}
 
 
 and the fading flower of the glorious beauty, which is at the head of the rich valley, shall be as the first ripe fig before the summer; which when one sees, while it is yet in his hand he swallows it up.
@@ -5772,7 +5772,7 @@ In that day shall the Lord of hosts be for a crown of glory, and for a diadem of
 [https://torahapp.org/share/book/Isaiah/r/28:6](https://torahapp.org/share/book/Isaiah/r/28:6)
 
 
-וּלְר֖וּחַ מִשְׁפָּ֑ט לַיּוֹשֵׁב֙ עַל־הַמִּשְׁפָּ֔ט וְלִ֨גְבוּרָ֔ה מְשִׁיבֵ֥י מִלְחָמָ֖ה שָֽׁעְרָה׃{ס}
+וּלְר֖וּחַ מִשְׁפָּ֑ט לַיּוֹשֵׁב֙ עַל־הַמִּשְׁפָּ֔ט וְלִ֨גְבוּרָ֔ה מְשִׁיבֵ֥י מִלְחָמָ֖ה שָֽׁעְרָה׃ {ס}
 
 
 and for a spirit of judgment to him that sits in judgment, and for strength to them that turn back the battle to the gate.
@@ -5794,7 +5794,7 @@ But they also reel through wine, and stagger through strong drink; the priest an
 [https://torahapp.org/share/book/Isaiah/r/28:8](https://torahapp.org/share/book/Isaiah/r/28:8)
 
 
-כִּ֚י כׇּל־שֻׁלְחָנ֔וֹת מָלְא֖וּ קִ֣יא צֹאָ֑ה בְּלִ֖י מָקֽוֹם׃{פ}
+כִּ֚י כׇּל־שֻׁלְחָנ֔וֹת מָלְא֖וּ קִ֣יא צֹאָ֑ה בְּלִ֖י מָקֽוֹם׃ {פ}
 
 
 For all tables are full of vomit and filth, so that there is no place clean.
@@ -5838,7 +5838,7 @@ for with stammering lips and another tongue shall one speak to this people.
 [https://torahapp.org/share/book/Isaiah/r/28:12](https://torahapp.org/share/book/Isaiah/r/28:12)
 
 
-אֲשֶׁ֣ר**׀** אָמַ֣ר אֲלֵיהֶ֗ם זֹ֤את הַמְּנוּחָה֙ הָנִ֣יחוּ לֶעָיֵ֔ף וְזֹ֖את הַמַּרְגֵּעָ֑ה וְלֹ֥א אָב֖וּא שְׁמֽוֹעַ׃
+אֲשֶׁ֣ר **׀** אָמַ֣ר אֲלֵיהֶ֗ם זֹ֤את הַמְּנוּחָה֙ הָנִ֣יחוּ לֶעָיֵ֔ף וְזֹ֖את הַמַּרְגֵּעָ֑ה וְלֹ֥א אָב֖וּא שְׁמֽוֹעַ׃
 
 
 When he said to them, This is the rest; cause the weary to rest and this is the refreshing: they would not hear.
@@ -5849,7 +5849,7 @@ When he said to them, This is the rest; cause the weary to rest and this is the 
 [https://torahapp.org/share/book/Isaiah/r/28:13](https://torahapp.org/share/book/Isaiah/r/28:13)
 
 
-וְהָיָ֨ה לָהֶ֜ם דְּבַר־יְהֹוָ֗ה צַ֣ו לָצָ֞ו צַ֤ו לָצָו֙ קַ֤ו לָקָו֙ קַ֣ו לָקָ֔ו זְעֵ֥יר שָׁ֖ם זְעֵ֣יר שָׁ֑ם לְמַ֨עַן יֵלְכ֜וּ וְכָשְׁל֤וּ אָחוֹר֙ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ וְנִלְכָּֽדוּ׃{פ}
+וְהָיָ֨ה לָהֶ֜ם דְּבַר־יְהֹוָ֗ה צַ֣ו לָצָ֞ו צַ֤ו לָצָו֙ קַ֤ו לָקָו֙ קַ֣ו לָקָ֔ו זְעֵ֥יר שָׁ֖ם זְעֵ֣יר שָׁ֑ם לְמַ֨עַן יֵלְכ֜וּ וְכָשְׁל֤וּ אָחוֹר֙ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ וְנִלְכָּֽדוּ׃ {פ}
 
 
 Therefore the word of the Lord was to them precept upon precept, precept upon precept; line upon line, line upon line; here a little, and there a little; that they might go, and fall backward, and be broken, and snared, and taken.
@@ -5871,7 +5871,7 @@ Wherefore hear the word of the Lord, scornful men, that rule this people which i
 [https://torahapp.org/share/book/Isaiah/r/28:15](https://torahapp.org/share/book/Isaiah/r/28:15)
 
 
-כִּ֣י אֲמַרְתֶּ֗ם כָּרַ֤תְנֽוּ בְרִית֙ אֶת־מָ֔וֶת וְעִם־שְׁא֖וֹל עָשִׂ֣ינוּ חֹזֶ֑ה (שיט) [שׁ֣וֹט] שׁוֹטֵ֤ף כִּי־[יַֽעֲבֹר֙] (עבר) לֹ֣א יְבוֹאֵ֔נוּ כִּ֣י שַׂ֧מְנוּ כָזָ֛ב מַחְסֵ֖נוּ וּבַשֶּׁ֥קֶר נִסְתָּֽרְנוּ׃{פ}
+כִּ֣י אֲמַרְתֶּ֗ם כָּרַ֤תְנֽוּ בְרִית֙ אֶת־מָ֔וֶת וְעִם־שְׁא֖וֹל עָשִׂ֣ינוּ חֹזֶ֑ה (שיט) [שׁ֣וֹט] שׁוֹטֵ֤ף כִּי־[יַֽעֲבֹר֙] (עבר) לֹ֣א יְבוֹאֵ֔נוּ כִּ֣י שַׂ֧מְנוּ כָזָ֛ב מַחְסֵ֖נוּ וּבַשֶּׁ֥קֶר נִסְתָּֽרְנוּ׃ {פ}
 
 
 Because you have said, We have made a covenant with death, and with She᾽ol are we at agreement; when the overflowing scourge shall pass through, it shall not come to us: for we have made lies our refuge, and under falsehood have we hid ourselves:
@@ -5893,7 +5893,7 @@ therefore thus says the Lord God, Behold, I lay in Żiyyon for a foundation a st
 [https://torahapp.org/share/book/Isaiah/r/28:17](https://torahapp.org/share/book/Isaiah/r/28:17)
 
 
-וְשַׂמְתִּ֤י מִשְׁפָּט֙ לְקָ֔ו וּצְדָקָ֖ה לְמִשְׁקָ֑לֶת וְיָעָ֤ה בָרָד֙ מַחְסֵ֣ה כָזָ֔ב וְסֵ֥תֶר מַ֖יִם יִשְׁטֹֽפוּ׃{ס}
+וְשַׂמְתִּ֤י מִשְׁפָּט֙ לְקָ֔ו וּצְדָקָ֖ה לְמִשְׁקָ֑לֶת וְיָעָ֤ה בָרָד֙ מַחְסֵ֣ה כָזָ֔ב וְסֵ֥תֶר מַ֖יִם יִשְׁטֹֽפוּ׃ {ס}
 
 
 Judgment also will I lay by a line, and righteousness by a plummet: and the hail shall sweep away the refuge of lies, and waters shall overflow the hiding place.
@@ -5948,7 +5948,7 @@ For the Lord shall rise up as in mount Perażim, he shall be full of anger as in
 [https://torahapp.org/share/book/Isaiah/r/28:22](https://torahapp.org/share/book/Isaiah/r/28:22)
 
 
-וְעַתָּה֙ אַל־תִּתְלוֹצָ֔צוּ פֶּֽן־יֶחְזְק֖וּ מֽוֹסְרֵיכֶ֑ם כִּֽי־כָלָ֨ה וְנֶחֱרָצָ֜ה שָׁמַ֗עְתִּי מֵאֵ֨ת אֲדֹנָ֧י יֱהֹוִ֛ה צְבָא֖וֹת עַל־כׇּל־הָאָֽרֶץ׃{פ}
+וְעַתָּה֙ אַל־תִּתְלוֹצָ֔צוּ פֶּֽן־יֶחְזְק֖וּ מֽוֹסְרֵיכֶ֑ם כִּֽי־כָלָ֨ה וְנֶחֱרָצָ֜ה שָׁמַ֗עְתִּי מֵאֵ֨ת אֲדֹנָ֧י יֱהֹוִ֛ה צְבָא֖וֹת עַל־כׇּל־הָאָֽרֶץ׃ {פ}
 
 
 Now therefore be not mockers, lest your bands be made strong: for I have heard from the Lord God of hosts that destruction is decreed upon the whole land.
@@ -6025,7 +6025,7 @@ Is the bread corn crushed? No, he will not ever be threshing it; and when he dri
 [https://torahapp.org/share/book/Isaiah/r/28:29](https://torahapp.org/share/book/Isaiah/r/28:29)
 
 
-גַּם־זֹ֕את מֵעִ֛ם יְהֹוָ֥ה צְבָא֖וֹת יָצָ֑אָה הִפְלִ֣א עֵצָ֔ה הִגְדִּ֖יל תּוּשִׁיָּֽה׃{פ}
+גַּם־זֹ֕את מֵעִ֛ם יְהֹוָ֥ה צְבָא֖וֹת יָצָ֑אָה הִפְלִ֣א עֵצָ֔ה הִגְדִּ֖יל תּוּשִׁיָּֽה׃ {פ}
 
 
 This also came from the Lord of hosts. He is wonderful in counsel, and excellent in wisdom.
@@ -6116,7 +6116,7 @@ And the multitude of all the nations that fight against Ari᾽el, even all that 
 [https://torahapp.org/share/book/Isaiah/r/29:8](https://torahapp.org/share/book/Isaiah/r/29:8)
 
 
-וְהָיָ֡ה כַּאֲשֶׁר֩ יַחֲלֹ֨ם הָרָעֵ֜ב וְהִנֵּ֣ה אוֹכֵ֗ל וְהֵקִיץ֮ וְרֵיקָ֣ה נַפְשׁוֹ֒ וְכַאֲשֶׁ֨ר יַחֲלֹ֤ם הַצָּמֵא֙ וְהִנֵּ֣ה שֹׁתֶ֔ה וְהֵקִיץ֙ וְהִנֵּ֣ה עָיֵ֔ף וְנַפְשׁ֖וֹ שׁוֹקֵקָ֑ה כֵּ֣ן יִֽהְיֶ֗ה הֲמוֹן֙ כׇּל־הַגּוֹיִ֔ם הַצֹּבְאִ֖ים עַל־הַ֥ר צִיּֽוֹן׃{פ}
+וְהָיָ֡ה כַּאֲשֶׁר֩ יַחֲלֹ֨ם הָרָעֵ֜ב וְהִנֵּ֣ה אוֹכֵ֗ל וְהֵקִיץ֮ וְרֵיקָ֣ה נַפְשׁוֹ֒ וְכַאֲשֶׁ֨ר יַחֲלֹ֤ם הַצָּמֵא֙ וְהִנֵּ֣ה שֹׁתֶ֔ה וְהֵקִיץ֙ וְהִנֵּ֣ה עָיֵ֔ף וְנַפְשׁ֖וֹ שׁוֹקֵקָ֑ה כֵּ֣ן יִֽהְיֶ֗ה הֲמוֹן֙ כׇּל־הַגּוֹיִ֔ם הַצֹּבְאִ֖ים עַל־הַ֥ר צִיּֽוֹן׃ {פ}
 
 
 It shall even be as when a hungry man dreams, and, behold, he eats; but he awakes, and his soul is empty: or as when a thirsty man dreams, and, behold, he drinks; but he awakes, and, behold, he is faint, and his soul longs for water: so shall the multitude of all the nations be, that fight against mount Żiyyon.
@@ -6160,7 +6160,7 @@ And the vision of all this is become to you as the words of a book that is seale
 [https://torahapp.org/share/book/Isaiah/r/29:12](https://torahapp.org/share/book/Isaiah/r/29:12)
 
 
-וְנִתַּ֣ן הַסֵּ֗פֶר עַל֩ אֲשֶׁ֨ר לֹא־יָדַ֥ע סֵ֛פֶר לֵאמֹ֖ר קְרָ֣א נָא־זֶ֑ה וְאָמַ֕ר לֹ֥א יָדַ֖עְתִּי סֵֽפֶר׃{ס}
+וְנִתַּ֣ן הַסֵּ֗פֶר עַל֩ אֲשֶׁ֨ר לֹא־יָדַ֥ע סֵ֛פֶר לֵאמֹ֖ר קְרָ֣א נָא־זֶ֑ה וְאָמַ֕ר לֹ֥א יָדַ֖עְתִּי סֵֽפֶר׃ {ס}
 
 
 and the book is delivered to him that is not learned, saying, Read this, I pray thee: and he says, I am not learned.
@@ -6182,7 +6182,7 @@ And the Lord said, Since this people draw near, and with their mouth and with th
 [https://torahapp.org/share/book/Isaiah/r/29:14](https://torahapp.org/share/book/Isaiah/r/29:14)
 
 
-לָכֵ֗ן הִנְנִ֥י יוֹסִ֛ף לְהַפְלִ֥יא אֶת־הָעָם־הַזֶּ֖ה הַפְלֵ֣א וָפֶ֑לֶא וְאָֽבְדָה֙ חׇכְמַ֣ת חֲכָמָ֔יו וּבִינַ֥ת נְבֹנָ֖יו תִּסְתַּתָּֽר׃{ס}
+לָכֵ֗ן הִנְנִ֥י יוֹסִ֛ף לְהַפְלִ֥יא אֶת־הָעָם־הַזֶּ֖ה הַפְלֵ֣א וָפֶ֑לֶא וְאָֽבְדָה֙ חׇכְמַ֣ת חֲכָמָ֔יו וּבִינַ֥ת נְבֹנָ֖יו תִּסְתַּתָּֽר׃ {ס}
 
 
 therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
@@ -6259,7 +6259,7 @@ For the terrible one is brought to nought, and the scorner is consumed, and all 
 [https://torahapp.org/share/book/Isaiah/r/29:21](https://torahapp.org/share/book/Isaiah/r/29:21)
 
 
-מַחֲטִיאֵ֤י אָדָם֙ בְּדָבָ֔ר וְלַמּוֹכִ֥יחַ בַּשַּׁ֖עַר יְקֹשׁ֑וּן וַיַּטּ֥וּ בַתֹּ֖הוּ צַדִּֽיק׃{פ}
+מַחֲטִיאֵ֤י אָדָם֙ בְּדָבָ֔ר וְלַמּוֹכִ֥יחַ בַּשַּׁ֖עַר יְקֹשׁ֑וּן וַיַּטּ֥וּ בַתֹּ֖הוּ צַדִּֽיק׃ {פ}
 
 
 that make a man an offender for a word, and ensnare the mentor in the gate, and turn aside the just for a thing of nought.
@@ -6292,7 +6292,7 @@ when he sees his children, the work of my hands, in the midst of him, sanctifyin
 [https://torahapp.org/share/book/Isaiah/r/29:24](https://torahapp.org/share/book/Isaiah/r/29:24)
 
 
-וְיָדְע֥וּ תֹֽעֵי־ר֖וּחַ בִּינָ֑ה וְרוֹגְנִ֖ים יִלְמְדוּ־לֶֽקַח׃{ס}
+וְיָדְע֥וּ תֹֽעֵי־ר֖וּחַ בִּינָ֑ה וְרוֹגְנִ֖ים יִלְמְדוּ־לֶֽקַח׃ {ס}
 
 
 They also that erred in spirit shall come to understanding, and they that murmured shall learn doctrine.
@@ -6350,7 +6350,7 @@ For his princes were at Żo῾an, and his ambassadors came to Ḥanes.
 [https://torahapp.org/share/book/Isaiah/r/30:5](https://torahapp.org/share/book/Isaiah/r/30:5)
 
 
-כֹּ֣ל הֹבִ֔אישׁ עַל־עַ֖ם לֹא־יוֹעִ֣ילוּ לָ֑מוֹ לֹ֤א לְעֵ֙זֶר֙ וְלֹ֣א לְהוֹעִ֔יל כִּ֥י לְבֹ֖שֶׁת וְגַם־לְחֶרְפָּֽה׃{ס}
+כֹּ֣ל הֹבִ֔אישׁ עַל־עַ֖ם לֹא־יוֹעִ֣ילוּ לָ֑מוֹ לֹ֤א לְעֵ֙זֶר֙ וְלֹ֣א לְהוֹעִ֔יל כִּ֥י לְבֹ֖שֶׁת וְגַם־לְחֶרְפָּֽה׃ {ס}
 
 
 They were all ashamed of a people that could not profit them, nor be a help nor profit, but a shame, and also a reproach.
@@ -6416,7 +6416,7 @@ who say to the seers, See not; and to the prophets, Prophesy not to us right thi
 [https://torahapp.org/share/book/Isaiah/r/30:11](https://torahapp.org/share/book/Isaiah/r/30:11)
 
 
-ס֚וּרוּ מִנֵּי־דֶ֔רֶךְ הַטּ֖וּ מִנֵּי־אֹ֑רַח הַשְׁבִּ֥יתוּ מִפָּנֵ֖ינוּ אֶת־קְד֥וֹשׁ יִשְׂרָאֵֽל׃{ס}
+ס֚וּרוּ מִנֵּי־דֶ֔רֶךְ הַטּ֖וּ מִנֵּי־אֹ֑רַח הַשְׁבִּ֥יתוּ מִפָּנֵ֖ינוּ אֶת־קְד֥וֹשׁ יִשְׂרָאֵֽל׃ {ס}
 
 
 get you out of the way, turn aside out of the path, cause the Holy One of Yisra᾽el to cease from before us.
@@ -6449,7 +6449,7 @@ therefore this iniquity shall be to you as a breach ready to fall, bulging out i
 [https://torahapp.org/share/book/Isaiah/r/30:14](https://torahapp.org/share/book/Isaiah/r/30:14)
 
 
-וּ֠שְׁבָרָ֠הּ כְּשֵׁ֨בֶר נֵ֧בֶל יוֹצְרִ֛ים כָּת֖וּת לֹ֣א יַחְמֹ֑ל וְלֹֽא־יִמָּצֵ֤א בִמְכִתָּתוֹ֙ חֶ֔רֶשׂ לַחְתּ֥וֹת אֵשׁ֙ מִיָּק֔וּד וְלַחְשֹׂ֥ף מַ֖יִם מִגֶּֽבֶא׃{ס}
+וּ֠שְׁבָרָ֠הּ כְּשֵׁ֨בֶר נֵ֧בֶל יוֹצְרִ֛ים כָּת֖וּת לֹ֣א יַחְמֹ֑ל וְלֹֽא־יִמָּצֵ֤א בִמְכִתָּתוֹ֙ חֶ֔רֶשׂ לַחְתּ֥וֹת אֵשׁ֙ מִיָּק֔וּד וְלַחְשֹׂ֥ף מַ֖יִם מִגֶּֽבֶא׃ {ס}
 
 
 And he shall break it as the breaking of the potters’ vessel that is broken in pieces; he shall not spare: so that there shall not be found in the bursting of it a shred sufficient for taking fire from the hearth, or for taking water out of the cistern.
@@ -6493,7 +6493,7 @@ One thousand shall flee at the rebuke of one; at the rebuke of five shall you fl
 [https://torahapp.org/share/book/Isaiah/r/30:18](https://torahapp.org/share/book/Isaiah/r/30:18)
 
 
-וְלָכֵ֞ן יְחַכֶּ֤ה יְהֹוָה֙ לַחֲנַנְכֶ֔ם וְלָכֵ֥ן יָר֖וּם לְרַחֶמְכֶ֑ם כִּֽי־אֱלֹהֵ֤י מִשְׁפָּט֙ יְהֹוָ֔ה אַשְׁרֵ֖י כׇּל־ח֥וֹכֵי לֽוֹ׃{פ}
+וְלָכֵ֞ן יְחַכֶּ֤ה יְהֹוָה֙ לַחֲנַנְכֶ֔ם וְלָכֵ֥ן יָר֖וּם לְרַחֶמְכֶ֑ם כִּֽי־אֱלֹהֵ֤י מִשְׁפָּט֙ יְהֹוָ֔ה אַשְׁרֵ֖י כׇּל־ח֥וֹכֵי לֽוֹ׃ {פ}
 
 
 And therefore will the Lord wait, that he may be gracious to you, and therefore will he be exalted, that he may have mercy upon you: for the Lord is a God of judgment: happy are all they that wait for him.
@@ -6570,7 +6570,7 @@ The oxen likewise and the young asses that till the ground shall eat clean prove
 [https://torahapp.org/share/book/Isaiah/r/30:25](https://torahapp.org/share/book/Isaiah/r/30:25)
 
 
-וְהָיָ֣ה**׀** עַל־כׇּל־הַ֣ר גָּבֹ֗הַּ וְעַל֙ כׇּל־גִּבְעָ֣ה נִשָּׂאָ֔ה פְּלָגִ֖ים יִבְלֵי־מָ֑יִם בְּיוֹם֙ הֶ֣רֶג רָ֔ב בִּנְפֹ֖ל מִגְדָּלִֽים׃
+וְהָיָ֣ה **׀** עַל־כׇּל־הַ֣ר גָּבֹ֗הַּ וְעַל֙ כׇּל־גִּבְעָ֣ה נִשָּׂאָ֔ה פְּלָגִ֖ים יִבְלֵי־מָ֑יִם בְּיוֹם֙ הֶ֣רֶג רָ֔ב בִּנְפֹ֖ל מִגְדָּלִֽים׃
 
 
 And there shall be upon every high mountain, and upon every high hill, rivers and streams of waters on the day of the great slaughter, when the towers fall.
@@ -6581,7 +6581,7 @@ And there shall be upon every high mountain, and upon every high hill, rivers an
 [https://torahapp.org/share/book/Isaiah/r/30:26](https://torahapp.org/share/book/Isaiah/r/30:26)
 
 
-וְהָיָ֤ה אוֹר־הַלְּבָנָה֙ כְּא֣וֹר הַחַמָּ֔ה וְא֤וֹר הַֽחַמָּה֙ יִֽהְיֶ֣ה שִׁבְעָתַ֔יִם כְּא֖וֹר שִׁבְעַ֣ת הַיָּמִ֑ים בְּי֗וֹם חֲבֹ֤שׁ יְהֹוָה֙ אֶת־שֶׁ֣בֶר עַמּ֔וֹ וּמַ֥חַץ מַכָּת֖וֹ יִרְפָּֽא׃{פ}
+וְהָיָ֤ה אוֹר־הַלְּבָנָה֙ כְּא֣וֹר הַחַמָּ֔ה וְא֤וֹר הַֽחַמָּה֙ יִֽהְיֶ֣ה שִׁבְעָתַ֔יִם כְּא֖וֹר שִׁבְעַ֣ת הַיָּמִ֑ים בְּי֗וֹם חֲבֹ֤שׁ יְהֹוָה֙ אֶת־שֶׁ֣בֶר עַמּ֔וֹ וּמַ֥חַץ מַכָּת֖וֹ יִרְפָּֽא׃ {פ}
 
 
 Moreover the light of the moon shall be as the light of the sun, and the light of the sun shall be sevenfold, as the light of seven days, on the day that the Lord binds up the breach of his people, and heals the stroke of their wound.
@@ -6658,7 +6658,7 @@ And in every place where the appointed staff shall pass, which the Lord shall la
 [https://torahapp.org/share/book/Isaiah/r/30:33](https://torahapp.org/share/book/Isaiah/r/30:33)
 
 
-כִּֽי־עָר֤וּךְ מֵֽאֶתְמוּל֙ תׇּפְתֶּ֔ה גַּם־[הִ֛יא] (הוא) לַמֶּ֥לֶךְ הוּכָ֖ן הֶעְמִ֣יק הִרְחִ֑ב מְדֻרָתָ֗הּ אֵ֤שׁ וְעֵצִים֙ הַרְבֵּ֔ה נִשְׁמַ֤ת יְהֹוָה֙ כְּנַ֣חַל גׇּפְרִ֔ית בֹּעֲרָ֖ה בָּֽהּ׃{פ}
+כִּֽי־עָר֤וּךְ מֵֽאֶתְמוּל֙ תׇּפְתֶּ֔ה גַּם־[הִ֛יא] (הוא) לַמֶּ֥לֶךְ הוּכָ֖ן הֶעְמִ֣יק הִרְחִ֑ב מְדֻרָתָ֗הּ אֵ֤שׁ וְעֵצִים֙ הַרְבֵּ֔ה נִשְׁמַ֤ת יְהֹוָה֙ כְּנַ֣חַל גׇּפְרִ֔ית בֹּעֲרָ֖ה בָּֽהּ׃ {פ}
 
 
 For its hearth is ordained of old; yes, for the king it is prepared: he has made it deep and large: its bonfire is of much fire and wood; the breath of the Lord, like a stream of brimstone, kindles it.
@@ -6694,7 +6694,7 @@ Yet he also is wise, and will bring evil, and will not call back his words: but 
 [https://torahapp.org/share/book/Isaiah/r/31:3](https://torahapp.org/share/book/Isaiah/r/31:3)
 
 
-וּמִצְרַ֤יִם אָדָם֙ וְֽלֹא־אֵ֔ל וְסוּסֵיהֶ֥ם בָּשָׂ֖ר וְלֹא־ר֑וּחַ וַיהֹוָ֞ה יַטֶּ֣ה יָד֗וֹ וְכָשַׁ֤ל עוֹזֵר֙ וְנָפַ֣ל עָזֻ֔ר וְיַחְדָּ֖ו כֻּלָּ֥ם יִכְלָיֽוּן׃{ס}
+וּמִצְרַ֤יִם אָדָם֙ וְֽלֹא־אֵ֔ל וְסוּסֵיהֶ֥ם בָּשָׂ֖ר וְלֹא־ר֑וּחַ וַיהֹוָ֞ה יַטֶּ֣ה יָד֗וֹ וְכָשַׁ֤ל עוֹזֵר֙ וְנָפַ֣ל עָזֻ֔ר וְיַחְדָּ֖ו כֻּלָּ֥ם יִכְלָיֽוּן׃ {ס}
 
 
 Now Miżrayim is man, and not God; and their horses flesh, and not spirit. When the Lord shall stretch out his hand, the helper shall stumble, and the one who is helped shall fall down, and they shall all perish together.
@@ -6705,7 +6705,7 @@ Now Miżrayim is man, and not God; and their horses flesh, and not spirit. When 
 [https://torahapp.org/share/book/Isaiah/r/31:4](https://torahapp.org/share/book/Isaiah/r/31:4)
 
 
-כִּ֣י כֹ֣ה אָֽמַר־יְהֹוָ֣ה׀אֵלַ֡י כַּאֲשֶׁ֣ר יֶהְגֶּה֩ הָאַרְיֵ֨ה וְהַכְּפִ֜יר עַל־טַרְפּ֗וֹ אֲשֶׁ֨ר יִקָּרֵ֤א עָלָיו֙ מְלֹ֣א רֹעִ֔ים מִקּוֹלָם֙ לֹ֣א יֵחָ֔ת וּמֵהֲמוֹנָ֖ם לֹ֣א יַעֲנֶ֑ה כֵּ֗ן יֵרֵד֙ יְהֹוָ֣ה צְבָא֔וֹת לִצְבֹּ֥א עַל־הַר־צִיּ֖וֹן וְעַל־גִּבְעָתָֽהּ׃
+כִּ֣י כֹ֣ה אָֽמַר־יְהֹוָ֣ה ׀ אֵלַ֡י כַּאֲשֶׁ֣ר יֶהְגֶּה֩ הָאַרְיֵ֨ה וְהַכְּפִ֜יר עַל־טַרְפּ֗וֹ אֲשֶׁ֨ר יִקָּרֵ֤א עָלָיו֙ מְלֹ֣א רֹעִ֔ים מִקּוֹלָם֙ לֹ֣א יֵחָ֔ת וּמֵהֲמוֹנָ֖ם לֹ֣א יַעֲנֶ֑ה כֵּ֗ן יֵרֵד֙ יְהֹוָ֣ה צְבָא֔וֹת לִצְבֹּ֥א עַל־הַר־צִיּ֖וֹן וְעַל־גִּבְעָתָֽהּ׃
 
 
 For thus has the Lord spoken to me, Like the lion and the young lion roaring on their prey, though a multitude of shepherds is called out against him, he will not be afraid of their voice, nor abase himself for the noise of them: so shall the Lord of hosts come down to fight for mount Żiyyon, and for the hill thereof.
@@ -6760,7 +6760,7 @@ Then shall Ashshur fall with the sword, not of a mighty man; and the sword, not 
 [https://torahapp.org/share/book/Isaiah/r/31:9](https://torahapp.org/share/book/Isaiah/r/31:9)
 
 
-וְסַלְעוֹ֙ מִמָּג֣וֹר יַעֲב֔וֹר וְחַתּ֥וּ מִנֵּ֖ס שָׂרָ֑יו נְאֻם־יְהֹוָ֗ה אֲשֶׁר־א֥וּר לוֹ֙ בְּצִיּ֔וֹן וְתַנּ֥וּר ל֖וֹ בִּירוּשָׁלָֽ͏ִם׃{פ}
+וְסַלְעוֹ֙ מִמָּג֣וֹר יַעֲב֔וֹר וְחַתּ֥וּ מִנֵּ֖ס שָׂרָ֑יו נְאֻם־יְהֹוָ֗ה אֲשֶׁר־א֥וּר לוֹ֙ בְּצִיּ֔וֹן וְתַנּ֥וּר ל֖וֹ בִּירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 And his rock shall pass away in terror, and his princes desert the banner in fear, says the Lord, whose hearth is in Żiyyon, and whose furnace is in Yerushalayim.
@@ -6851,7 +6851,7 @@ The instruments also of the churl are evil: he devises wicked devices to destroy
 [https://torahapp.org/share/book/Isaiah/r/32:8](https://torahapp.org/share/book/Isaiah/r/32:8)
 
 
-וְנָדִ֖יב נְדִיב֣וֹת יָעָ֑ץ וְה֖וּא עַל־נְדִיב֥וֹת יָקֽוּם׃{ס}
+וְנָדִ֖יב נְדִיב֣וֹת יָעָ֑ץ וְה֖וּא עַל־נְדִיב֥וֹת יָקֽוּם׃ {ס}
 
 
 But the liberal devises liberal things; and by liberal things shall he stand.
@@ -6983,7 +6983,7 @@ and it shall hail in the downfall of the forest, and the city shall descend into
 [https://torahapp.org/share/book/Isaiah/r/32:20](https://torahapp.org/share/book/Isaiah/r/32:20)
 
 
-אַשְׁרֵיכֶ֕ם זֹרְעֵ֖י עַל־כׇּל־מָ֑יִם מְשַׁלְּחֵ֥י רֶגֶל־הַשּׁ֖וֹר וְהַחֲמֽוֹר׃{ס}
+אַשְׁרֵיכֶ֕ם זֹרְעֵ֖י עַל־כׇּל־מָ֑יִם מְשַׁלְּחֵ֥י רֶגֶל־הַשּׁ֖וֹר וְהַחֲמֽוֹר׃ {ס}
 
 
 Blessed are you that sow beside all waters, that let the feet of the ox and the ass range freely.
@@ -6997,7 +6997,7 @@ Blessed are you that sow beside all waters, that let the feet of the ox and the 
 [https://torahapp.org/share/book/Isaiah/r/33:1](https://torahapp.org/share/book/Isaiah/r/33:1)
 
 
-ה֣וֹי שׁוֹדֵ֗ד וְאַתָּה֙ לֹ֣א שָׁד֔וּד וּבוֹגֵ֖ד וְלֹא־בָ֣גְדוּ ב֑וֹ כַּהֲתִֽמְךָ֤ שׁוֹדֵד֙ תּוּשַּׁ֔ד כַּנְּלֹתְךָ֥ לִבְגֹּ֖ד יִבְגְּדוּ־בָֽךְ׃{ס}
+ה֣וֹי שׁוֹדֵ֗ד וְאַתָּה֙ לֹ֣א שָׁד֔וּד וּבוֹגֵ֖ד וְלֹא־בָ֣גְדוּ ב֑וֹ כַּהֲתִֽמְךָ֤ שׁוֹדֵד֙ תּוּשַּׁ֔ד כַּנְּלֹתְךָ֥ לִבְגֹּ֖ד יִבְגְּדוּ־בָֽךְ׃ {ס}
 
 
 Woe to the spoiler, and thou wast not spoiled; and the traitor, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled; and when thou shalt make an end of betraying, they shall betray thee.
@@ -7052,7 +7052,7 @@ The Lord is exalted; for he dwells on high: he has filled Żiyyon with judgment 
 [https://torahapp.org/share/book/Isaiah/r/33:6](https://torahapp.org/share/book/Isaiah/r/33:6)
 
 
-וְהָיָה֙ אֱמוּנַ֣ת עִתֶּ֔יךָ חֹ֥סֶן יְשׁוּעֹ֖ת חׇכְמַ֣ת וָדָ֑עַת יִרְאַ֥ת יְהֹוָ֖ה הִ֥יא אוֹצָרֽוֹ׃{פ}
+וְהָיָה֙ אֱמוּנַ֣ת עִתֶּ֔יךָ חֹ֥סֶן יְשׁוּעֹ֖ת חׇכְמַ֣ת וָדָ֑עַת יִרְאַ֥ת יְהֹוָ֖ה הִ֥יא אוֹצָרֽוֹ׃ {פ}
 
 
 And he shall be the stability of thy times, a store of salvation, wisdom and know­ledge: the fear of the Lord is his treasure.
@@ -7085,7 +7085,7 @@ The highways lie waste, the wayfaring man ceases: he has broken the covenant, he
 [https://torahapp.org/share/book/Isaiah/r/33:9](https://torahapp.org/share/book/Isaiah/r/33:9)
 
 
-אָבַ֤ל אֻמְלְלָה֙ אָ֔רֶץ הֶחְפִּ֥יר לְבָנ֖וֹן קָמַ֑ל הָיָ֤ה הַשָּׁרוֹן֙ כָּֽעֲרָבָ֔ה וְנֹעֵ֥ר בָּשָׁ֖ן וְכַרְמֶֽל׃{ס}
+אָבַ֤ל אֻמְלְלָה֙ אָ֔רֶץ הֶחְפִּ֥יר לְבָנ֖וֹן קָמַ֑ל הָיָ֤ה הַשָּׁרוֹן֙ כָּֽעֲרָבָ֔ה וְנֹעֵ֥ר בָּשָׁ֖ן וְכַרְמֶֽל׃ {ס}
 
 
 The earth mourns and languishes: Levanon is ashamed and withers: the Sharon is like the ῾Arava; and Bashan and Karmel shake off their leaves.
@@ -7118,7 +7118,7 @@ You shall conceive chaff, you shall bring forth stubble: your breath is a fire t
 [https://torahapp.org/share/book/Isaiah/r/33:12](https://torahapp.org/share/book/Isaiah/r/33:12)
 
 
-וְהָי֥וּ עַמִּ֖ים מִשְׂרְפ֣וֹת שִׂ֑יד קוֹצִ֥ים כְּסוּחִ֖ים בָּאֵ֥שׁ יִצַּֽתּוּ׃{פ}
+וְהָי֥וּ עַמִּ֖ים מִשְׂרְפ֣וֹת שִׂ֑יד קוֹצִ֥ים כְּסוּחִ֖ים בָּאֵ֥שׁ יִצַּֽתּוּ׃ {פ}
 
 
 And the people shall be as the burnings of lime: as thorns cut down that are burned in the fire.
@@ -7140,7 +7140,7 @@ Hear, you that are far off, what I have done; and, you that are near, acknowledg
 [https://torahapp.org/share/book/Isaiah/r/33:14](https://torahapp.org/share/book/Isaiah/r/33:14)
 
 
-פָּחֲד֤וּ בְצִיּוֹן֙ חַטָּאִ֔ים אָחֲזָ֥ה רְעָדָ֖ה חֲנֵפִ֑ים מִ֣י**׀** יָג֣וּר לָ֗נוּ אֵ֚שׁ אֽוֹכֵלָ֔ה מִֽי־יָג֥וּר לָ֖נוּ מוֹקְדֵ֥י עוֹלָֽם׃
+פָּחֲד֤וּ בְצִיּוֹן֙ חַטָּאִ֔ים אָחֲזָ֥ה רְעָדָ֖ה חֲנֵפִ֑ים מִ֣י **׀** יָג֣וּר לָ֗נוּ אֵ֚שׁ אֽוֹכֵלָ֔ה מִֽי־יָג֥וּר לָ֖נוּ מוֹקְדֵ֥י עוֹלָֽם׃
 
 
 The sinners in Żiyyon are afraid; fearfulness has surprised the flatterers. Who among us shall dwell with the devouring fire? who among us shall dwell with everlasting burnings?
@@ -7250,7 +7250,7 @@ Thy tacklings are loosed; they could not strengthen the socket of their mast, th
 [https://torahapp.org/share/book/Isaiah/r/33:24](https://torahapp.org/share/book/Isaiah/r/33:24)
 
 
-וּבַל־יֹאמַ֥ר שָׁכֵ֖ן חָלִ֑יתִי הָעָ֛ם הַיֹּשֵׁ֥ב בָּ֖הּ נְשֻׂ֥א עָוֺֽן׃{ס}
+וּבַל־יֹאמַ֥ר שָׁכֵ֖ן חָלִ֑יתִי הָעָ֛ם הַיֹּשֵׁ֥ב בָּ֖הּ נְשֻׂ֥א עָוֺֽן׃ {ס}
 
 
 And the inhabitant shall not say, I am sick: the people that dwell therein shall be forgiven their iniquity.
@@ -7440,7 +7440,7 @@ Seek out of the book of the Lord, and read: none of these shall be missing, none
 [https://torahapp.org/share/book/Isaiah/r/34:17](https://torahapp.org/share/book/Isaiah/r/34:17)
 
 
-וְהֽוּא־הִפִּ֤יל לָהֶן֙ גּוֹרָ֔ל וְיָד֛וֹ חִלְּקַ֥תָּה לָהֶ֖ם בַּקָּ֑ו עַד־עוֹלָם֙ יִֽירָשׁ֔וּהָ לְד֥וֹר וָד֖וֹר יִשְׁכְּנוּ־בָֽהּ׃{ס}
+וְהֽוּא־הִפִּ֤יל לָהֶן֙ גּוֹרָ֔ל וְיָד֛וֹ חִלְּקַ֥תָּה לָהֶ֖ם בַּקָּ֑ו עַד־עוֹלָם֙ יִֽירָשׁ֔וּהָ לְד֥וֹר וָד֖וֹר יִשְׁכְּנוּ־בָֽהּ׃ {ס}
 
 
 And he has cast the lot for them, and his hand has divided it unto them by line: they shall possess it for ever, from generation to generation shall they dwell therein.
@@ -7465,7 +7465,7 @@ The wilderness and the arid land shall be glad; and the desert shall rejoice, an
 [https://torahapp.org/share/book/Isaiah/r/35:2](https://torahapp.org/share/book/Isaiah/r/35:2)
 
 
-פָּרֹ֨חַ תִּפְרַ֜ח וְתָגֵ֗ל אַ֚ף גִּילַ֣ת וְרַנֵּ֔ן כְּב֤וֹד הַלְּבָנוֹן֙ נִתַּן־לָ֔הּ הֲדַ֥ר הַכַּרְמֶ֖ל וְהַשָּׁר֑וֹן הֵ֛מָּה יִרְא֥וּ כְבוֹד־יְהֹוָ֖ה הֲדַ֥ר אֱלֹהֵֽינוּ׃{פ}
+פָּרֹ֨חַ תִּפְרַ֜ח וְתָגֵ֗ל אַ֚ף גִּילַ֣ת וְרַנֵּ֔ן כְּב֤וֹד הַלְּבָנוֹן֙ נִתַּן־לָ֔הּ הֲדַ֥ר הַכַּרְמֶ֖ל וְהַשָּׁר֑וֹן הֵ֛מָּה יִרְא֥וּ כְבוֹד־יְהֹוָ֖ה הֲדַ֥ר אֱלֹהֵֽינוּ׃ {פ}
 
 
 It shall blossom abundantly, and rejoice even with joy and singing: the glory of the Levanon shall be given to it, the excellency of the Karmel and the Sharon, they shall see the glory of the Lord, and the excellency of our God.
@@ -7553,7 +7553,7 @@ No lion shall be there, nor any ravenous beast shall go up on it, they shall not
 [https://torahapp.org/share/book/Isaiah/r/35:10](https://torahapp.org/share/book/Isaiah/r/35:10)
 
 
-וּפְדוּיֵ֨י יְהֹוָ֜ה יְשֻׁב֗וּן וּבָ֤אוּ צִיּוֹן֙ בְּרִנָּ֔ה וְשִׂמְחַ֥ת עוֹלָ֖ם עַל־רֹאשָׁ֑ם שָׂשׂ֤וֹן וְשִׂמְחָה֙ יַשִּׂ֔יגוּ וְנָ֖סוּ יָג֥וֹן וַאֲנָחָֽה׃{ס}
+וּפְדוּיֵ֨י יְהֹוָ֜ה יְשֻׁב֗וּן וּבָ֤אוּ צִיּוֹן֙ בְּרִנָּ֔ה וְשִׂמְחַ֥ת עוֹלָ֖ם עַל־רֹאשָׁ֑ם שָׂשׂ֤וֹן וְשִׂמְחָה֙ יַשִּׂ֔יגוּ וְנָ֖סוּ יָג֥וֹן וַאֲנָחָֽה׃ {ס}
 
 
 and the ransomed of the Lord shall return, and come to Żiyyon with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.
@@ -7578,7 +7578,7 @@ Now it came to pass in the fourteenth year of king Ḥizqiyyahu, that Sanĥeriv 
 [https://torahapp.org/share/book/Isaiah/r/36:2](https://torahapp.org/share/book/Isaiah/r/36:2)
 
 
-וַיִּשְׁלַ֥ח מֶֽלֶךְ־אַשּׁ֣וּר**׀** אֶת־רַבְשָׁקֵ֨ה מִלָּכִ֧ישׁ יְרוּשָׁלַ֛͏ְמָה אֶל־הַמֶּ֥לֶךְ חִזְקִיָּ֖הוּ בְּחֵ֣יל כָּבֵ֑ד וַֽיַּעֲמֹ֗ד בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃
+וַיִּשְׁלַ֥ח מֶֽלֶךְ־אַשּׁ֣וּר **׀** אֶת־רַבְשָׁקֵ֨ה מִלָּכִ֧ישׁ יְרוּשָׁלַ֛͏ְמָה אֶל־הַמֶּ֥לֶךְ חִזְקִיָּ֖הוּ בְּחֵ֣יל כָּבֵ֑ד וַֽיַּעֲמֹ֗ד בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃
 
 
 And the king of Ashshur sent Ravshaqe from Lakhish to Yerushalayim to king Ḥizqiyyahu with a great army. And he stood by the aqueduct of the upper pool in the highway of the washer’s field.
@@ -7666,7 +7666,7 @@ How then wilt thou turn away the face of one officer of the least of my master�
 [https://torahapp.org/share/book/Isaiah/r/36:10](https://torahapp.org/share/book/Isaiah/r/36:10)
 
 
-וְעַתָּה֙ הֲמִבַּלְעֲדֵ֣י יְהֹוָ֔ה עָלִ֛יתִי עַל־הָאָ֥רֶץ הַזֹּ֖את לְהַשְׁחִיתָ֑הּ יְהֹוָה֙ אָמַ֣ר אֵלַ֔י עֲלֵ֛ה אֶל־הָאָ֥רֶץ הַזֹּ֖את וְהַשְׁחִיתָֽהּ׃{ס}
+וְעַתָּה֙ הֲמִבַּלְעֲדֵ֣י יְהֹוָ֔ה עָלִ֛יתִי עַל־הָאָ֥רֶץ הַזֹּ֖את לְהַשְׁחִיתָ֑הּ יְהֹוָה֙ אָמַ֣ר אֵלַ֔י עֲלֵ֛ה אֶל־הָאָ֥רֶץ הַזֹּ֖את וְהַשְׁחִיתָֽהּ׃ {ס}
 
 
 And am I now come up without the Lord against this land to destroy it? it is the Lord who said to me, Go up against this land, and destroy it.
@@ -7732,7 +7732,7 @@ Neither let Ḥizqiyyahu make you trust in the Lord, saying, The Lord will surel
 [https://torahapp.org/share/book/Isaiah/r/36:16](https://torahapp.org/share/book/Isaiah/r/36:16)
 
 
-אַֽל־תִּשְׁמְע֖וּ אֶל־חִזְקִיָּ֑הוּ{פ}
+אַֽל־תִּשְׁמְע֖וּ אֶל־חִזְקִיָּ֑הוּ {פ}
 כִּי֩ כֹ֨ה אָמַ֜ר הַמֶּ֣לֶךְ אַשּׁ֗וּר עֲשֽׂוּ־אִתִּ֤י בְרָכָה֙ וּצְא֣וּ אֵלַ֔י וְאִכְל֤וּ אִישׁ־גַּפְנוֹ֙ וְאִ֣ישׁ תְּאֵנָת֔וֹ וּשְׁת֖וּ אִ֥ישׁ מֵי־בוֹרֽוֹ׃
 
 
@@ -7799,7 +7799,7 @@ But they held their peace, and answered him not a word: for the king’s command
 [https://torahapp.org/share/book/Isaiah/r/36:22](https://torahapp.org/share/book/Isaiah/r/36:22)
 
 
-וַיָּבֹ֣א אֶלְיָקִ֣ים בֶּן־חִלְקִיָּ֣הוּ אֲשֶׁר־עַל־הַ֠בַּ֠יִת וְשֶׁבְנָ֨א הַסֹּפֵ֜ר וְיוֹאָ֨ח בֶּן־אָסָ֧ף הַמַּזְכִּ֛יר אֶל־חִזְקִיָּ֖הוּ קְרוּעֵ֣י בְגָדִ֑ים וַיַּגִּ֣ידוּ ל֔וֹ אֵ֖ת דִּבְרֵ֥י רַבְשָׁקֵֽה׃{ס}
+וַיָּבֹ֣א אֶלְיָקִ֣ים בֶּן־חִלְקִיָּ֣הוּ אֲשֶׁר־עַל־הַ֠בַּ֠יִת וְשֶׁבְנָ֨א הַסֹּפֵ֜ר וְיוֹאָ֨ח בֶּן־אָסָ֧ף הַמַּזְכִּ֛יר אֶל־חִזְקִיָּ֖הוּ קְרוּעֵ֣י בְגָדִ֑ים וַיַּגִּ֣ידוּ ל֔וֹ אֵ֖ת דִּבְרֵ֥י רַבְשָׁקֵֽה׃ {ס}
 
 
 Then Elyaqim, the son of Ḥilqiyyahu, that was over the household, and Shevna the scribe, and Yo᾽aĥ, the son of Asaf, the recorder, came to Ḥizqiyyahu with their clothes rent, and told him the words of Ravshaqe.
@@ -7824,7 +7824,7 @@ And it came to pass, when king Ḥizqiyyahu heard it, that he rent his clothes, 
 [https://torahapp.org/share/book/Isaiah/r/37:2](https://torahapp.org/share/book/Isaiah/r/37:2)
 
 
-וַ֠יִּשְׁלַ֠ח אֶת־אֶלְיָקִ֨ים אֲשֶׁר־עַל־הַבַּ֜יִת וְאֵ֣ת**׀** שֶׁבְנָ֣א הַסּוֹפֵ֗ר וְאֵת֙ זִקְנֵ֣י הַכֹּהֲנִ֔ים מִתְכַּסִּ֖ים בַּשַּׂקִּ֑ים אֶל־יְשַׁעְיָ֥הוּ בֶן־אָמ֖וֹץ הַנָּבִֽיא׃
+וַ֠יִּשְׁלַ֠ח אֶת־אֶלְיָקִ֨ים אֲשֶׁר־עַל־הַבַּ֜יִת וְאֵ֣ת **׀** שֶׁבְנָ֣א הַסּוֹפֵ֗ר וְאֵת֙ זִקְנֵ֣י הַכֹּהֲנִ֔ים מִתְכַּסִּ֖ים בַּשַּׂקִּ֑ים אֶל־יְשַׁעְיָ֥הוּ בֶן־אָמ֖וֹץ הַנָּבִֽיא׃
 
 
 And he sent Elyaqim, who was over the household, and Shevna the scribe, and the elders of the priests covered with sackcloth, to Yesha῾yahu the prophet the son of Amoż.
@@ -7846,7 +7846,7 @@ And they said to him, Thus says Ḥizqiyyahu, This day is a day of trouble, and 
 [https://torahapp.org/share/book/Isaiah/r/37:4](https://torahapp.org/share/book/Isaiah/r/37:4)
 
 
-אוּלַ֡י יִשְׁמַע֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ אֵ֣ת**׀** דִּבְרֵ֣י רַבְשָׁקֵ֗ה אֲשֶׁר֩ שְׁלָח֨וֹ מֶלֶךְ־אַשּׁ֤וּר׀אֲדֹנָיו֙ לְחָרֵף֙ אֱלֹהִ֣ים חַ֔י וְהוֹכִ֙יחַ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר שָׁמַ֖ע יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְנָשָׂ֣אתָ תְפִלָּ֔ה בְּעַ֥ד הַשְּׁאֵרִ֖ית הַנִּמְצָאָֽה׃
+אוּלַ֡י יִשְׁמַע֩ יְהֹוָ֨ה אֱלֹהֶ֜יךָ אֵ֣ת **׀** דִּבְרֵ֣י רַבְשָׁקֵ֗ה אֲשֶׁר֩ שְׁלָח֨וֹ מֶלֶךְ־אַשּׁ֤וּר ׀ אֲדֹנָיו֙ לְחָרֵף֙ אֱלֹהִ֣ים חַ֔י וְהוֹכִ֙יחַ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר שָׁמַ֖ע יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְנָשָׂ֣אתָ תְפִלָּ֔ה בְּעַ֥ד הַשְּׁאֵרִ֖ית הַנִּמְצָאָֽה׃
 
 
 It may be the Lord thy God will hear the words of Ravshaqe, whom the king of Ashshur his master has sent to taunt the living God, and to revile with words as the Lord thy God has heard: wherefore send up a prayer for the remnant that is left.
@@ -7868,7 +7868,7 @@ So the servants of king Ḥizqiyyahu came to Yesha῾yahu.
 [https://torahapp.org/share/book/Isaiah/r/37:6](https://torahapp.org/share/book/Isaiah/r/37:6)
 
 
-וַיֹּ֤אמֶר אֲלֵיהֶם֙ יְשַֽׁעְיָ֔הוּ כֹּ֥ה תֹאמְר֖וּן אֶל־אֲדֹנֵיכֶ֑ם כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אַל־תִּירָא֙ מִפְּנֵ֤י הַדְּבָרִים֙ אֲשֶׁ֣ר שָׁמַ֔עְתָּ אֲשֶׁ֧ר גִּדְּפ֛וּ נַעֲרֵ֥י מֶלֶךְ־אַשּׁ֖וּר אוֹתִֽי׃
+וַיֹּ֤אמֶר אֲלֵיהֶם֙ יְשַֽׁעְיָ֔הוּ כֹּ֥ה תֹאמְר֖וּן אֶל־אֲדֹנֵיכֶ֑ם כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אַל־תִּירָא֙ מִפְּנֵ֤י הַדְּבָרִים֙ אֲשֶׁ֣ר שָׁמַ֔עְתָּ אֲשֶׁ֧ר גִּדְּפ֛וּ נַעֲרֵ֥י מֶלֶךְ־אַשּׁ֖וּר אוֹתִֽי׃
 
 
 And Yesha῾yahu said to them, Thus shall you say to your master, Thus says the Lord, Be not afraid of the words that thou hast heard, with which the servants of the king of Ashshur have blasphemed me.
@@ -7923,7 +7923,7 @@ Thus shall you speak to Ḥizqiyyahu king of Yehuda, saying, Let not thy God, in
 [https://torahapp.org/share/book/Isaiah/r/37:11](https://torahapp.org/share/book/Isaiah/r/37:11)
 
 
-הִנֵּ֣ה**׀** אַתָּ֣ה שָׁמַ֗עְתָּ אֲשֶׁ֨ר עָשׂ֜וּ מַלְכֵ֥י אַשּׁ֛וּר לְכׇל־הָאֲרָצ֖וֹת לְהַחֲרִימָ֑ם וְאַתָּ֖ה תִּנָּצֵֽל׃
+הִנֵּ֣ה **׀** אַתָּ֣ה שָׁמַ֗עְתָּ אֲשֶׁ֨ר עָשׂ֜וּ מַלְכֵ֥י אַשּׁ֛וּר לְכׇל־הָאֲרָצ֖וֹת לְהַחֲרִימָ֑ם וְאַתָּ֖ה תִּנָּצֵֽל׃
 
 
 Behold, thou hast heard what the kings of Ashshur have done to all the lands by destroying them utterly: and shalt thou be delivered?
@@ -7956,7 +7956,7 @@ Where is the king of Ḥamat, the king of Arpad, and the king of the city of Sef
 [https://torahapp.org/share/book/Isaiah/r/37:14](https://torahapp.org/share/book/Isaiah/r/37:14)
 
 
-וַיִּקַּ֨ח חִזְקִיָּ֧הוּ אֶת־הַסְּפָרִ֛ים מִיַּ֥ד הַמַּלְאָכִ֖ים וַיִּקְרָאֵ֑הוּ וַיַּ֙עַל֙ בֵּ֣ית יְהֹוָ֔ה וַיִּפְרְשֵׂ֥הוּ חִזְקִיָּ֖הוּ לִפְנֵ֥י יְהֹוָֽה׃{ס}
+וַיִּקַּ֨ח חִזְקִיָּ֧הוּ אֶת־הַסְּפָרִ֛ים מִיַּ֥ד הַמַּלְאָכִ֖ים וַיִּקְרָאֵ֑הוּ וַיַּ֙עַל֙ בֵּ֣ית יְהֹוָ֔ה וַיִּפְרְשֵׂ֥הוּ חִזְקִיָּ֖הוּ לִפְנֵ֥י יְהֹוָֽה׃ {ס}
 
 
 And Ḥizqiyyahu took the letters from the hands of the messengers, and read them: and Ḥizqiyyahu went up to the house of the Lord, and spread it before the Lord.
@@ -7989,7 +7989,7 @@ O Lord of hosts, God of Yisra᾽el that sittest upon the keruvim, Thou art the G
 [https://torahapp.org/share/book/Isaiah/r/37:17](https://torahapp.org/share/book/Isaiah/r/37:17)
 
 
-הַטֵּ֨ה יְהֹוָ֤ה׀אׇזְנְךָ֙ וּֽשְׁמָ֔ע פְּקַ֧ח יְהֹוָ֛ה עֵינֶ֖ךָ וּרְאֵ֑ה וּשְׁמַ֗ע אֵ֚ת כׇּל־דִּבְרֵ֣י סַנְחֵרִ֔יב אֲשֶׁ֣ר שָׁלַ֔ח לְחָרֵ֖ף אֱלֹהִ֥ים חָֽי׃
+הַטֵּ֨ה יְהֹוָ֤ה ׀ אׇזְנְךָ֙ וּֽשְׁמָ֔ע פְּקַ֧ח יְהֹוָ֛ה עֵינֶ֖ךָ וּרְאֵ֑ה וּשְׁמַ֗ע אֵ֚ת כׇּל־דִּבְרֵ֣י סַנְחֵרִ֔יב אֲשֶׁ֣ר שָׁלַ֔ח לְחָרֵ֖ף אֱלֹהִ֥ים חָֽי׃
 
 
 Bend Thy ear, O Lord, and hear: open Thy eyes, O Lord, and see: and hear all the words of Sanĥeriv, which he has sent to taunt the living God.
@@ -8066,7 +8066,7 @@ Whom hast thou taunted and blasphemed? and against whom hast thou exalted thy vo
 [https://torahapp.org/share/book/Isaiah/r/37:24](https://torahapp.org/share/book/Isaiah/r/37:24)
 
 
-בְּיַ֣ד עֲבָדֶ֘יךָ֮ חֵרַ֣פְתָּ׀אֲדֹנָי֒ וַתֹּ֗אמֶר בְּרֹ֥ב רִכְבִּ֛י אֲנִ֥י עָלִ֛יתִי מְר֥וֹם הָרִ֖ים יַרְכְּתֵ֣י לְבָנ֑וֹן וְאֶכְרֹ֞ת קוֹמַ֤ת אֲרָזָיו֙ מִבְחַ֣ר בְּרֹשָׁ֔יו וְאָבוֹא֙ מְר֣וֹם קִצּ֔וֹ יַ֖עַר כַּרְמִלּֽוֹ׃
+בְּיַ֣ד עֲבָדֶ֘יךָ֮ חֵרַ֣פְתָּ ׀ אֲדֹנָי֒ וַתֹּ֗אמֶר בְּרֹ֥ב רִכְבִּ֛י אֲנִ֥י עָלִ֛יתִי מְר֥וֹם הָרִ֖ים יַרְכְּתֵ֣י לְבָנ֑וֹן וְאֶכְרֹ֞ת קוֹמַ֤ת אֲרָזָיו֙ מִבְחַ֣ר בְּרֹשָׁ֔יו וְאָבוֹא֙ מְר֣וֹם קִצּ֔וֹ יַ֖עַר כַּרְמִלּֽוֹ׃
 
 
 By thy servants hast thou taunted the Lord, and hast said, By the multitude of my chariots am I come up to the height of the mountains, to the sides of Levanon; and I have cut down its tall cedars, its choice cypresses: and I will enter into its farthest height, its deepest forest.
@@ -8154,7 +8154,7 @@ And the remnant that is escaped of the house of Yehuda shall again take root dow
 [https://torahapp.org/share/book/Isaiah/r/37:32](https://torahapp.org/share/book/Isaiah/r/37:32)
 
 
-כִּ֤י מִירוּשָׁלַ֙͏ִם֙ תֵּצֵ֣א שְׁאֵרִ֔ית וּפְלֵיטָ֖ה מֵהַ֣ר צִיּ֑וֹן קִנְאַ֛ת יְהֹוָ֥ה צְבָא֖וֹת תַּעֲשֶׂה־זֹּֽאת׃{ס}
+כִּ֤י מִירוּשָׁלַ֙͏ִם֙ תֵּצֵ֣א שְׁאֵרִ֔ית וּפְלֵיטָ֖ה מֵהַ֣ר צִיּ֑וֹן קִנְאַ֛ת יְהֹוָ֥ה צְבָא֖וֹת תַּעֲשֶׂה־זֹּֽאת׃ {ס}
 
 
 for out of Yerushalayim shall a remnant go out, and they that escape out of mount Żiyyon: the zeal of the Lord of hosts shall do this.
@@ -8187,7 +8187,7 @@ By the way that he came, by the same shall he return, and he shall not come into
 [https://torahapp.org/share/book/Isaiah/r/37:35](https://torahapp.org/share/book/Isaiah/r/37:35)
 
 
-וְגַנּוֹתִ֛י עַל־הָעִ֥יר הַזֹּ֖את לְהֽוֹשִׁיעָ֑הּ לְמַֽעֲנִ֔י וּלְמַ֖עַן דָּוִ֥ד עַבְדִּֽי׃{ס}
+וְגַנּוֹתִ֛י עַל־הָעִ֥יר הַזֹּ֖את לְהֽוֹשִׁיעָ֑הּ לְמַֽעֲנִ֔י וּלְמַ֖עַן דָּוִ֥ד עַבְדִּֽי׃ {ס}
 
 
 For I will defend this city to save it for my own sake, and for my servant David’s sake.
@@ -8198,7 +8198,7 @@ For I will defend this city to save it for my own sake, and for my servant David
 [https://torahapp.org/share/book/Isaiah/r/37:36](https://torahapp.org/share/book/Isaiah/r/37:36)
 
 
-וַיֵּצֵ֣א**׀** מַלְאַ֣ךְ יְהֹוָ֗ה וַיַּכֶּה֙ בְּמַחֲנֵ֣ה אַשּׁ֔וּר מֵאָ֛ה וּשְׁמֹנִ֥ים וַחֲמִשָּׁ֖ה אָ֑לֶף וַיַּשְׁכִּ֣ימוּ בַבֹּ֔קֶר וְהִנֵּ֥ה כֻלָּ֖ם פְּגָרִ֥ים מֵתִֽים׃
+וַיֵּצֵ֣א **׀** מַלְאַ֣ךְ יְהֹוָ֗ה וַיַּכֶּה֙ בְּמַחֲנֵ֣ה אַשּׁ֔וּר מֵאָ֛ה וּשְׁמֹנִ֥ים וַחֲמִשָּׁ֖ה אָ֑לֶף וַיַּשְׁכִּ֣ימוּ בַבֹּ֔קֶר וְהִנֵּ֥ה כֻלָּ֖ם פְּגָרִ֥ים מֵתִֽים׃
 
 
 Then the angel of the Lord went forth, and smote in the camp of Ashshur a hundred and eighty five thousand: and when they arose early in the morning, behold, they were all dead corpses.
@@ -8220,7 +8220,7 @@ So Sanĥeriv king of Ashshur departed, and went and returned, and dwelt at Ninev
 [https://torahapp.org/share/book/Isaiah/r/37:38](https://torahapp.org/share/book/Isaiah/r/37:38)
 
 
-וַיְהִי֩ ה֨וּא מִֽשְׁתַּחֲוֶ֜ה בֵּ֣ית**׀** נִסְרֹ֣ךְ אֱלֹהָ֗יו וְֽאַדְרַמֶּ֨לֶךְ וְשַׂרְאֶ֤צֶר בָּנָיו֙ הִכֻּ֣הוּ בַחֶ֔רֶב וְהֵ֥מָּה נִמְלְט֖וּ אֶ֣רֶץ אֲרָרָ֑ט וַיִּמְלֹ֛ךְ אֵסַר־חַדֹּ֥ן בְּנ֖וֹ תַּחְתָּֽיו׃{ס}
+וַיְהִי֩ ה֨וּא מִֽשְׁתַּחֲוֶ֜ה בֵּ֣ית **׀** נִסְרֹ֣ךְ אֱלֹהָ֗יו וְֽאַדְרַמֶּ֨לֶךְ וְשַׂרְאֶ֤צֶר בָּנָיו֙ הִכֻּ֣הוּ בַחֶ֔רֶב וְהֵ֥מָּה נִמְלְט֖וּ אֶ֣רֶץ אֲרָרָ֑ט וַיִּמְלֹ֛ךְ אֵסַר־חַדֹּ֥ן בְּנ֖וֹ תַּחְתָּֽיו׃ {ס}
 
 
 And it came to pass, as he was worshipping in the house of Nisrokh his god, that Adrammelekh and Shar᾽eżer his sons smote him with the sword; and they escaped into the land of Ararat: and Esar-ĥaddon his son reigned in his stead.
@@ -8256,7 +8256,7 @@ Then Ḥizqiyyahu turned his face toward the wall, and prayed to the Lord,
 [https://torahapp.org/share/book/Isaiah/r/38:3](https://torahapp.org/share/book/Isaiah/r/38:3)
 
 
-וַיֹּאמַ֗ר אָנָּ֤ה יְהֹוָה֙ זְכׇר־נָ֞א אֵ֣ת אֲשֶׁ֧ר הִתְהַלַּ֣כְתִּי לְפָנֶ֗יךָ בֶּֽאֱמֶת֙ וּבְלֵ֣ב שָׁלֵ֔ם וְהַטּ֥וֹב בְּעֵינֶ֖יךָ עָשִׂ֑יתִי וַיֵּ֥בְךְּ חִזְקִיָּ֖הוּ בְּכִ֥י גָדֽוֹל׃{ס}
+וַיֹּאמַ֗ר אָנָּ֤ה יְהֹוָה֙ זְכׇר־נָ֞א אֵ֣ת אֲשֶׁ֧ר הִתְהַלַּ֣כְתִּי לְפָנֶ֗יךָ בֶּֽאֱמֶת֙ וּבְלֵ֣ב שָׁלֵ֔ם וְהַטּ֥וֹב בְּעֵינֶ֖יךָ עָשִׂ֑יתִי וַיֵּ֥בְךְּ חִזְקִיָּ֖הוּ בְּכִ֥י גָדֽוֹל׃ {ס}
 
 
 and said, Remember now, O Lord, I beseech Thee, how I have walked before Thee in truth and with a perfect heart, and have done that which is good in Thy sight. And Ḥizqiyyahu wept sore.
@@ -8311,7 +8311,7 @@ And this shall be a sign to thee from the Lord, that the Lord will do this thing
 [https://torahapp.org/share/book/Isaiah/r/38:8](https://torahapp.org/share/book/Isaiah/r/38:8)
 
 
-הִנְנִ֣י מֵשִׁ֣יב אֶת־צֵ֣ל הַֽמַּעֲל֡וֹת אֲשֶׁ֣ר יָרְדָה֩ בְמַעֲל֨וֹת אָחָ֥ז בַּשֶּׁ֛מֶשׁ אֲחֹרַנִּ֖ית עֶ֣שֶׂר מַעֲל֑וֹת וַתָּ֤שׇׁב הַשֶּׁ֙מֶשׁ֙ עֶ֣שֶׂר מַעֲל֔וֹת בַּֽמַּעֲל֖וֹת אֲשֶׁ֥ר יָרָֽדָה׃{ס}
+הִנְנִ֣י מֵשִׁ֣יב אֶת־צֵ֣ל הַֽמַּעֲל֡וֹת אֲשֶׁ֣ר יָרְדָה֩ בְמַעֲל֨וֹת אָחָ֥ז בַּשֶּׁ֛מֶשׁ אֲחֹרַנִּ֖ית עֶ֣שֶׂר מַעֲל֑וֹת וַתָּ֤שׇׁב הַשֶּׁ֙מֶשׁ֙ עֶ֣שֶׂר מַעֲל֔וֹת בַּֽמַּעֲל֖וֹת אֲשֶׁ֥ר יָרָֽדָה׃ {ס}
 
 
 behold, I will turn the shadow of the dial, which is gone down in the sun dial of Aĥaz, ten degrees backward. So the sun returned ten degrees, by which it had gone down on the dial.
@@ -8465,7 +8465,7 @@ For Yesha῾yahu had said, Let them take a cake of figs, and lay it for a plaste
 [https://torahapp.org/share/book/Isaiah/r/38:22](https://torahapp.org/share/book/Isaiah/r/38:22)
 
 
-וַיֹּ֥אמֶר חִזְקִיָּ֖הוּ מָ֣ה א֑וֹת כִּ֥י אֶעֱלֶ֖ה בֵּ֥ית יְהֹוָֽה׃{ס}
+וַיֹּ֥אמֶר חִזְקִיָּ֖הוּ מָ֣ה א֑וֹת כִּ֥י אֶעֱלֶ֖ה בֵּ֥ית יְהֹוָֽה׃ {ס}
 
 
 Ḥizqiyyahu also had said, What is the sign that I shall go up to the house of the Lord?
@@ -8490,7 +8490,7 @@ At that time Merodakh-bal᾽adan, the son of Bal᾽adan, king of Bavel, sent let
 [https://torahapp.org/share/book/Isaiah/r/39:2](https://torahapp.org/share/book/Isaiah/r/39:2)
 
 
-וַיִּשְׂמַ֣ח עֲלֵיהֶם֮ חִזְקִיָּ֒הוּ֒ וַיַּרְאֵ֣ם אֶת־בֵּ֣ית נְכֹתֹ֡ה אֶת־הַכֶּסֶף֩ וְאֶת־הַזָּהָ֨ב וְאֶת־הַבְּשָׂמִ֜ים וְאֵ֣ת**׀** הַשֶּׁ֣מֶן הַטּ֗וֹב וְאֵת֙ כׇּל־בֵּ֣ית כֵּלָ֔יו וְאֵ֛ת כׇּל־אֲשֶׁ֥ר נִמְצָ֖א בְּאֹצְרֹתָ֑יו לֹא־הָיָ֣ה דָבָ֗ר אֲ֠שֶׁ֠ר לֹֽא־הֶרְאָ֧ם חִזְקִיָּ֛הוּ בְּבֵית֖וֹ וּבְכׇל־מֶמְשַׁלְתּֽוֹ׃{ס}
+וַיִּשְׂמַ֣ח עֲלֵיהֶם֮ חִזְקִיָּ֒הוּ֒ וַיַּרְאֵ֣ם אֶת־בֵּ֣ית נְכֹתֹ֡ה אֶת־הַכֶּסֶף֩ וְאֶת־הַזָּהָ֨ב וְאֶת־הַבְּשָׂמִ֜ים וְאֵ֣ת **׀** הַשֶּׁ֣מֶן הַטּ֗וֹב וְאֵת֙ כׇּל־בֵּ֣ית כֵּלָ֔יו וְאֵ֛ת כׇּל־אֲשֶׁ֥ר נִמְצָ֖א בְּאֹצְרֹתָ֑יו לֹא־הָיָ֣ה דָבָ֗ר אֲ֠שֶׁ֠ר לֹֽא־הֶרְאָ֧ם חִזְקִיָּ֛הוּ בְּבֵית֖וֹ וּבְכׇל־מֶמְשַׁלְתּֽוֹ׃ {ס}
 
 
 And Ḥizqiyyahu was glad of them, and showed them the house of his treasures, the silver, and the gold, and the spices, and the precious ointment, and all the house of his armour, and all that was found in his treasures: there was nothing in his house, nor in all his dominion, that Ḥizqiyyahu did not show them.
@@ -8501,7 +8501,7 @@ And Ḥizqiyyahu was glad of them, and showed them the house of his treasures, t
 [https://torahapp.org/share/book/Isaiah/r/39:3](https://torahapp.org/share/book/Isaiah/r/39:3)
 
 
-וַיָּבֹא֙ יְשַֽׁעְיָ֣הוּ הַנָּבִ֔יא אֶל־הַמֶּ֖לֶךְ חִזְקִיָּ֑הוּ וַיֹּ֨אמֶר אֵלָ֜יו מָ֥ה אָמְר֣וּ**׀** הָאֲנָשִׁ֣ים הָאֵ֗לֶּה וּמֵאַ֙יִן֙ יָבֹ֣אוּ אֵלֶ֔יךָ וַיֹּ֙אמֶר֙ חִזְקִיָּ֔הוּ מֵאֶ֧רֶץ רְחוֹקָ֛ה בָּ֥אוּ אֵלַ֖י מִבָּבֶֽל׃
+וַיָּבֹא֙ יְשַֽׁעְיָ֣הוּ הַנָּבִ֔יא אֶל־הַמֶּ֖לֶךְ חִזְקִיָּ֑הוּ וַיֹּ֨אמֶר אֵלָ֜יו מָ֥ה אָמְר֣וּ **׀** הָאֲנָשִׁ֣ים הָאֵ֗לֶּה וּמֵאַ֙יִן֙ יָבֹ֣אוּ אֵלֶ֔יךָ וַיֹּ֙אמֶר֙ חִזְקִיָּ֔הוּ מֵאֶ֧רֶץ רְחוֹקָ֛ה בָּ֥אוּ אֵלַ֖י מִבָּבֶֽל׃
 
 
 Then Yesha῾yahu the prophet came to king Ḥizqiyyahu, and said to him, What said these men? and from where did they come to thee? And Ḥizqiyyahu said, They are come from a far country to me, from Bavel.
@@ -8534,7 +8534,7 @@ Then said Yesha῾yahu to Ḥizqiyyahu, Hear the word of the Lord of hosts:
 [https://torahapp.org/share/book/Isaiah/r/39:6](https://torahapp.org/share/book/Isaiah/r/39:6)
 
 
-הִנֵּה֮ יָמִ֣ים בָּאִים֒ וְנִשָּׂ֣א**׀** כׇּל־אֲשֶׁ֣ר בְּבֵיתֶ֗ךָ וַאֲשֶׁ֨ר אָצְר֧וּ אֲבֹתֶ֛יךָ עַד־הַיּ֥וֹם הַזֶּ֖ה בָּבֶ֑ל לֹֽא־יִוָּתֵ֥ר דָּבָ֖ר אָמַ֥ר יְהֹוָֽה׃
+הִנֵּה֮ יָמִ֣ים בָּאִים֒ וְנִשָּׂ֣א **׀** כׇּל־אֲשֶׁ֣ר בְּבֵיתֶ֗ךָ וַאֲשֶׁ֨ר אָצְר֧וּ אֲבֹתֶ֛יךָ עַד־הַיּ֥וֹם הַזֶּ֖ה בָּבֶ֑ל לֹֽא־יִוָּתֵ֥ר דָּבָ֖ר אָמַ֥ר יְהֹוָֽה׃
 
 
 Behold, days are coming that all that is in thy house, and that which thy fathers have laid up in store until this day, shall be carried to Bavel: nothing shall be left, says the Lord.
@@ -8556,7 +8556,7 @@ And of thy sons that shall issue from thee, which thou shalt beget, shall they t
 [https://torahapp.org/share/book/Isaiah/r/39:8](https://torahapp.org/share/book/Isaiah/r/39:8)
 
 
-וַיֹּ֤אמֶר חִזְקִיָּ֙הוּ֙ אֶֽל־יְשַׁעְיָ֔הוּ ט֥וֹב דְּבַר־יְהֹוָ֖ה אֲשֶׁ֣ר דִּבַּ֑רְתָּ וַיֹּ֕אמֶר כִּ֥י יִהְיֶ֛ה שָׁל֥וֹם וֶאֱמֶ֖ת בְּיָמָֽי׃{פ}
+וַיֹּ֤אמֶר חִזְקִיָּ֙הוּ֙ אֶֽל־יְשַׁעְיָ֔הוּ ט֥וֹב דְּבַר־יְהֹוָ֖ה אֲשֶׁ֣ר דִּבַּ֑רְתָּ וַיֹּ֕אמֶר כִּ֥י יִהְיֶ֛ה שָׁל֥וֹם וֶאֱמֶ֖ת בְּיָמָֽי׃ {פ}
 
 
 Then Ḥizqiyyahu said to Yesha῾yahu, Good is the word of the Lord which thou hast spoken. He said moreover, But there shall be peace and truth in my days.
@@ -8581,7 +8581,7 @@ Comfort my people, comfort them, says your God.
 [https://torahapp.org/share/book/Isaiah/r/40:2](https://torahapp.org/share/book/Isaiah/r/40:2)
 
 
-דַּבְּר֞וּ עַל־לֵ֤ב יְרוּשָׁלַ֙͏ִם֙ וְקִרְא֣וּ אֵלֶ֔יהָ כִּ֤י מָֽלְאָה֙ צְבָאָ֔הּ כִּ֥י נִרְצָ֖ה עֲוֺנָ֑הּ כִּ֤י לָֽקְחָה֙ מִיַּ֣ד יְהֹוָ֔ה כִּפְלַ֖יִם בְּכׇל־חַטֹּאתֶֽיהָ׃{ס}
+דַּבְּר֞וּ עַל־לֵ֤ב יְרוּשָׁלַ֙͏ִם֙ וְקִרְא֣וּ אֵלֶ֔יהָ כִּ֤י מָֽלְאָה֙ צְבָאָ֔הּ כִּ֥י נִרְצָ֖ה עֲוֺנָ֑הּ כִּ֤י לָֽקְחָה֙ מִיַּ֣ד יְהֹוָ֔ה כִּפְלַ֖יִם בְּכׇל־חַטֹּאתֶֽיהָ׃ {ס}
 
 
 Speak comfortably to Yerushalayim, and cry to her, that her war service is ended, that her iniquity is pardoned: for she has received of the Lord’s hand double for all her sins.
@@ -8614,7 +8614,7 @@ Every valley shall be exalted, and every mountain and hill shall be made low: an
 [https://torahapp.org/share/book/Isaiah/r/40:5](https://torahapp.org/share/book/Isaiah/r/40:5)
 
 
-וְנִגְלָ֖ה כְּב֣וֹד יְהֹוָ֑ה וְרָא֤וּ כׇל־בָּשָׂר֙ יַחְדָּ֔ו כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃{פ}
+וְנִגְלָ֖ה כְּב֣וֹד יְהֹוָ֑ה וְרָא֤וּ כׇל־בָּשָׂר֙ יַחְדָּ֔ו כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}
 
 
 and the glory of the Lord shall be revealed, and all flesh shall see it together: for the mouth of the Lord has spoken it.
@@ -8647,7 +8647,7 @@ the grass withers, the flower fades: when the breath of the Lord blows upon it: 
 [https://torahapp.org/share/book/Isaiah/r/40:8](https://torahapp.org/share/book/Isaiah/r/40:8)
 
 
-יָבֵ֥שׁ חָצִ֖יר נָ֣בֵֽל צִ֑יץ וּדְבַר־אֱלֹהֵ֖ינוּ יָק֥וּם לְעוֹלָֽם׃{ס}
+יָבֵ֥שׁ חָצִ֖יר נָ֣בֵֽל צִ֑יץ וּדְבַר־אֱלֹהֵ֖ינוּ יָק֥וּם לְעוֹלָֽם׃ {ס}
 
 
 The grass withers, the flower fades: but the word of our God shall stand for ever.
@@ -8680,7 +8680,7 @@ Behold, the Lord God will come with might, and his arm shall rule for him: behol
 [https://torahapp.org/share/book/Isaiah/r/40:11](https://torahapp.org/share/book/Isaiah/r/40:11)
 
 
-כְּרֹעֶה֙ עֶדְר֣וֹ יִרְעֶ֔ה בִּזְרֹעוֹ֙ יְקַבֵּ֣ץ טְלָאִ֔ים וּבְחֵיק֖וֹ יִשָּׂ֑א עָל֖וֹת יְנַהֵֽל׃{ס}
+כְּרֹעֶה֙ עֶדְר֣וֹ יִרְעֶ֔ה בִּזְרֹעוֹ֙ יְקַבֵּ֣ץ טְלָאִ֔ים וּבְחֵיק֖וֹ יִשָּׂ֑א עָל֖וֹת יְנַהֵֽל׃ {ס}
 
 
 He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young.
@@ -8735,7 +8735,7 @@ Behold, the nations are as a drop of a bucket, and are counted as the small dust
 [https://torahapp.org/share/book/Isaiah/r/40:16](https://torahapp.org/share/book/Isaiah/r/40:16)
 
 
-וּלְבָנ֕וֹן אֵ֥ין דֵּ֖י בָּעֵ֑ר וְחַ֨יָּת֔וֹ אֵ֥ין דֵּ֖י עוֹלָֽה׃{פ}
+וּלְבָנ֕וֹן אֵ֥ין דֵּ֖י בָּעֵ֑ר וְחַ֨יָּת֔וֹ אֵ֥ין דֵּ֖י עוֹלָֽה׃ {פ}
 
 
 And Levanon is not sufficient for fuel; nor are its beasts sufficient for a burnt offering.
@@ -8779,7 +8779,7 @@ As for the image, a craftsman casts it, and a refiner plates it with gold, he fo
 [https://torahapp.org/share/book/Isaiah/r/40:20](https://torahapp.org/share/book/Isaiah/r/40:20)
 
 
-הַֽמְסֻכָּ֣ן תְּרוּמָ֔ה עֵ֥ץ לֹא־יִרְקַ֖ב יִבְחָ֑ר חָרָ֤שׁ חָכָם֙ יְבַקֶּשׁ־ל֔וֹ לְהָכִ֥ין פֶּ֖סֶל לֹ֥א יִמּֽוֹט׃{ס}
+הַֽמְסֻכָּ֣ן תְּרוּמָ֔ה עֵ֥ץ לֹא־יִרְקַ֖ב יִבְחָ֑ר חָרָ֤שׁ חָכָם֙ יְבַקֶּשׁ־ל֔וֹ לְהָכִ֥ין פֶּ֖סֶל לֹ֥א יִמּֽוֹט׃ {ס}
 
 
 He that is too impoverished for such a gift, chooses a tree that will not rot; he seeks to him a cunning workman to prepare a carved idol, that shall not be moved.
@@ -8823,7 +8823,7 @@ that brings princes to nothing; he makes the judges of the earth as vanity.
 [https://torahapp.org/share/book/Isaiah/r/40:24](https://torahapp.org/share/book/Isaiah/r/40:24)
 
 
-אַ֣ף בַּל־נִטָּ֗עוּ אַ֚ף בַּל־זֹרָ֔עוּ אַ֛ף בַּל־שֹׁרֵ֥שׁ בָּאָ֖רֶץ גִּזְעָ֑ם וְגַם־נָשַׁ֤ף בָּהֶם֙ וַיִּבָ֔שׁוּ וּסְעָרָ֖ה כַּקַּ֥שׁ תִּשָּׂאֵֽם׃{ס}
+אַ֣ף בַּל־נִטָּ֗עוּ אַ֚ף בַּל־זֹרָ֔עוּ אַ֛ף בַּל־שֹׁרֵ֥שׁ בָּאָ֖רֶץ גִּזְעָ֑ם וְגַם־נָשַׁ֤ף בָּהֶם֙ וַיִּבָ֔שׁוּ וּסְעָרָ֖ה כַּקַּ֥שׁ תִּשָּׂאֵֽם׃ {ס}
 
 
 Scarcely are they planted; scarcely are they sown; scarcely has their stock taken root in the earth: he merely blows upon them and they wither; and the storm wind takes them away as stubble.
@@ -8845,7 +8845,7 @@ To whom then will you liken me, that I should be his equal, says the Holy One.
 [https://torahapp.org/share/book/Isaiah/r/40:26](https://torahapp.org/share/book/Isaiah/r/40:26)
 
 
-שְׂאוּ־מָר֨וֹם עֵינֵיכֶ֤ם וּרְאוּ֙ מִֽי־בָרָ֣א אֵ֔לֶּה הַמּוֹצִ֥יא בְמִסְפָּ֖ר צְבָאָ֑ם לְכֻלָּם֙ בְּשֵׁ֣ם יִקְרָ֔א מֵרֹ֤ב אוֹנִים֙ וְאַמִּ֣יץ כֹּ֔חַ אִ֖ישׁ לֹ֥א נֶעְדָּֽר׃{ס}
+שְׂאוּ־מָר֨וֹם עֵינֵיכֶ֤ם וּרְאוּ֙ מִֽי־בָרָ֣א אֵ֔לֶּה הַמּוֹצִ֥יא בְמִסְפָּ֖ר צְבָאָ֑ם לְכֻלָּם֙ בְּשֵׁ֣ם יִקְרָ֔א מֵרֹ֤ב אוֹנִים֙ וְאַמִּ֣יץ כֹּ֔חַ אִ֖ישׁ לֹ֥א נֶעְדָּֽר׃ {ס}
 
 
 Lift up your eyes on high, and behold who has created these things, that brings out their host by number: he calls them all by names; because of the greatness of his might, and because he is strong in power, not one is missing.
@@ -8867,7 +8867,7 @@ Why sayst thou, O Ya῾aqov, and speakest, O Yisra᾽el, My way is hid from the 
 [https://torahapp.org/share/book/Isaiah/r/40:28](https://torahapp.org/share/book/Isaiah/r/40:28)
 
 
-הֲל֨וֹא יָדַ֜עְתָּ אִם־לֹ֣א שָׁמַ֗עְתָּ אֱלֹהֵ֨י עוֹלָ֤ם׀יְהֹוָה֙ בּוֹרֵא֙ קְצ֣וֹת הָאָ֔רֶץ לֹ֥א יִיעַ֖ף וְלֹ֣א יִיגָ֑ע אֵ֥ין חֵ֖קֶר לִתְבוּנָתֽוֹ׃
+הֲל֨וֹא יָדַ֜עְתָּ אִם־לֹ֣א שָׁמַ֗עְתָּ אֱלֹהֵ֨י עוֹלָ֤ם ׀ יְהֹוָה֙ בּוֹרֵא֙ קְצ֣וֹת הָאָ֔רֶץ לֹ֥א יִיעַ֖ף וְלֹ֣א יִיגָ֑ע אֵ֥ין חֵ֖קֶר לִתְבוּנָתֽוֹ׃
 
 
 Hast thou not known? hast thou not heard, that the everlasting God, the Lord, the Creator of the ends of the earth, faints not, nor is he weary? there is no searching of his understanding.
@@ -8900,7 +8900,7 @@ Even the youths shall faint and be weary, and the young men shall utterly fall:
 [https://torahapp.org/share/book/Isaiah/r/40:31](https://torahapp.org/share/book/Isaiah/r/40:31)
 
 
-וְקוֹיֵ֤ יְהֹוָה֙ יַחֲלִ֣יפוּ כֹ֔חַ יַעֲל֥וּ אֵ֖בֶר כַּנְּשָׁרִ֑ים יָר֙וּצוּ֙ וְלֹ֣א יִיגָ֔עוּ יֵלְכ֖וּ וְלֹ֥א יִיעָֽפוּ׃{ס}
+וְקוֹיֵ֤ יְהֹוָה֙ יַחֲלִ֣יפוּ כֹ֔חַ יַעֲל֥וּ אֵ֖בֶר כַּנְּשָׁרִ֑ים יָר֙וּצוּ֙ וְלֹ֣א יִיגָ֔עוּ יֵלְכ֖וּ וְלֹ֥א יִיעָֽפוּ׃ {ס}
 
 
 but they that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; they shall walk, and not faint.
@@ -8980,7 +8980,7 @@ They helped every one his neighbour; and every one said to his brother, Be of go
 [https://torahapp.org/share/book/Isaiah/r/41:7](https://torahapp.org/share/book/Isaiah/r/41:7)
 
 
-וַיְחַזֵּ֤ק חָרָשׁ֙ אֶת־צֹרֵ֔ף מַחֲלִ֥יק פַּטִּ֖ישׁ אֶת־ה֣וֹלֶם פָּ֑עַם אֹמֵ֤ר לַדֶּ֙בֶק֙ ט֣וֹב ה֔וּא וַיְחַזְּקֵ֥הוּ בְמַסְמְרִ֖ים לֹ֥א יִמּֽוֹט׃{ס}
+וַיְחַזֵּ֤ק חָרָשׁ֙ אֶת־צֹרֵ֔ף מַחֲלִ֥יק פַּטִּ֖ישׁ אֶת־ה֣וֹלֶם פָּ֑עַם אֹמֵ֤ר לַדֶּ֙בֶק֙ ט֣וֹב ה֔וּא וַיְחַזְּקֵ֥הוּ בְמַסְמְרִ֖ים לֹ֥א יִמּֽוֹט׃ {ס}
 
 
 So the carpenter encouraged the goldsmith, and he that smoothes with the hammer him that smote the anvil, saying of the soldering, It is good: and he fastened it with nails, that it should not be moved.
@@ -9046,7 +9046,7 @@ Thou shalt seek them, and shalt not find them, those that contend with thee: the
 [https://torahapp.org/share/book/Isaiah/r/41:13](https://torahapp.org/share/book/Isaiah/r/41:13)
 
 
-כִּ֗י אֲנִ֛י יְהֹוָ֥ה אֱלֹהֶ֖יךָ מַחֲזִ֣יק יְמִינֶ֑ךָ הָאֹמֵ֥ר לְךָ֛ אַל־תִּירָ֖א אֲנִ֥י עֲזַרְתִּֽיךָ׃{ס}
+כִּ֗י אֲנִ֛י יְהֹוָ֥ה אֱלֹהֶ֖יךָ מַחֲזִ֣יק יְמִינֶ֑ךָ הָאֹמֵ֥ר לְךָ֛ אַל־תִּירָ֖א אֲנִ֥י עֲזַרְתִּֽיךָ׃ {ס}
 
 
 For I, the Lord thy God will hold thy right hand, saying to thee, Fear not; I will help thee.
@@ -9079,7 +9079,7 @@ Behold, I will make of thee a new sharp threshing instrument having teeth: thou 
 [https://torahapp.org/share/book/Isaiah/r/41:16](https://torahapp.org/share/book/Isaiah/r/41:16)
 
 
-תִּזְרֵם֙ וְר֣וּחַ תִּשָּׂאֵ֔ם וּסְעָרָ֖ה תָּפִ֣יץ אוֹתָ֑ם וְאַתָּה֙ תָּגִ֣יל בַּֽיהֹוָ֔ה בִּקְד֥וֹשׁ יִשְׂרָאֵ֖ל תִּתְהַלָּֽל׃{ס}
+תִּזְרֵם֙ וְר֣וּחַ תִּשָּׂאֵ֔ם וּסְעָרָ֖ה תָּפִ֣יץ אוֹתָ֑ם וְאַתָּה֙ תָּגִ֣יל בַּֽיהֹוָ֔ה בִּקְד֥וֹשׁ יִשְׂרָאֵ֖ל תִּתְהַלָּֽל׃ {ס}
 
 
 Thou shalt fan them, and the wind shall carry them away, and the storm wind shall scatter them: and thou shalt rejoice in the Lord, and shalt glory in the Holy One of Yisra᾽el.
@@ -9123,7 +9123,7 @@ I will plant in the wilderness the cedar, the shitta tree, and the myrtle, and t
 [https://torahapp.org/share/book/Isaiah/r/41:20](https://torahapp.org/share/book/Isaiah/r/41:20)
 
 
-לְמַ֧עַן יִרְא֣וּ וְיֵדְע֗וּ וְיָשִׂ֤ימוּ וְיַשְׂכִּ֙ילוּ֙ יַחְדָּ֔ו כִּ֥י יַד־יְהֹוָ֖ה עָ֣שְׂתָה זֹּ֑את וּקְד֥וֹשׁ יִשְׂרָאֵ֖ל בְּרָאָֽהּ׃{פ}
+לְמַ֧עַן יִרְא֣וּ וְיֵדְע֗וּ וְיָשִׂ֤ימוּ וְיַשְׂכִּ֙ילוּ֙ יַחְדָּ֔ו כִּ֥י יַד־יְהֹוָ֖ה עָ֣שְׂתָה זֹּ֑את וּקְד֥וֹשׁ יִשְׂרָאֵ֖ל בְּרָאָֽהּ׃ {פ}
 
 
 that they may see, and know, and consider, and understand together, that the hand of the Lord has done this, and the Holy One of Yisra᾽el has created it.
@@ -9145,7 +9145,7 @@ Produce your cause, says the Lord; bring forth your strong reasons, says the Kin
 [https://torahapp.org/share/book/Isaiah/r/41:22](https://torahapp.org/share/book/Isaiah/r/41:22)
 
 
-יַגִּ֙ישׁוּ֙ וְיַגִּ֣ידוּ לָ֔נוּ אֵ֖ת אֲשֶׁ֣ר תִּקְרֶ֑ינָה הָרִאשֹׁנ֣וֹת**׀** מָ֣ה הֵ֗נָּה הַגִּ֜ידוּ וְנָשִׂ֤ימָה לִבֵּ֙נוּ֙ וְנֵדְעָ֣ה אַחֲרִיתָ֔ן א֥וֹ הַבָּא֖וֹת הַשְׁמִיעֻֽנוּ׃
+יַגִּ֙ישׁוּ֙ וְיַגִּ֣ידוּ לָ֔נוּ אֵ֖ת אֲשֶׁ֣ר תִּקְרֶ֑ינָה הָרִאשֹׁנ֣וֹת **׀** מָ֣ה הֵ֗נָּה הַגִּ֜ידוּ וְנָשִׂ֤ימָה לִבֵּ֙נוּ֙ וְנֵדְעָ֣ה אַחֲרִיתָ֔ן א֥וֹ הַבָּא֖וֹת הַשְׁמִיעֻֽנוּ׃
 
 
 Let them bring them forth, and tell us what shall happen: let them relate the former things, what they were, that we may consider them, and know the latter end of them; or declare us things to come.
@@ -9167,7 +9167,7 @@ Declare the things that are to come hereafter, that we may know that you are god
 [https://torahapp.org/share/book/Isaiah/r/41:24](https://torahapp.org/share/book/Isaiah/r/41:24)
 
 
-הֵן־אַתֶּ֣ם מֵאַ֔יִן וּפׇעׇלְכֶ֖ם מֵאָ֑פַע תּוֹעֵבָ֖ה יִבְחַ֥ר בָּכֶֽם׃{פ}
+הֵן־אַתֶּ֣ם מֵאַ֔יִן וּפׇעׇלְכֶ֖ם מֵאָ֑פַע תּוֹעֵבָ֖ה יִבְחַ֥ר בָּכֶֽם׃ {פ}
 
 
 Behold, you are of nothing, and your work of nought: an abomination is he that chooses you.
@@ -9222,7 +9222,7 @@ For I behold, and there is no man; among them, and there is no counsellor, that,
 [https://torahapp.org/share/book/Isaiah/r/41:29](https://torahapp.org/share/book/Isaiah/r/41:29)
 
 
-הֵ֣ן כֻּלָּ֔ם אָ֥וֶן אֶ֖פֶס מַעֲשֵׂיהֶ֑ם ר֥וּחַ וָתֹ֖הוּ נִסְכֵּיהֶֽם׃{פ}
+הֵ֣ן כֻּלָּ֔ם אָ֥וֶן אֶ֖פֶס מַעֲשֵׂיהֶ֑ם ר֥וּחַ וָתֹ֖הוּ נִסְכֵּיהֶֽם׃ {פ}
 
 
 Behold, they are all vanity; their works are nothing: their molten idols are wind and confusion.
@@ -9269,7 +9269,7 @@ A bruised reed shall he not break, and the dimly burning flax shall he not quenc
 [https://torahapp.org/share/book/Isaiah/r/42:4](https://torahapp.org/share/book/Isaiah/r/42:4)
 
 
-לֹ֤א יִכְהֶה֙ וְלֹ֣א יָר֔וּץ עַד־יָשִׂ֥ים בָּאָ֖רֶץ מִשְׁפָּ֑ט וּלְתוֹרָת֖וֹ אִיִּ֥ים יְיַחֵֽלוּ׃{פ}
+לֹ֤א יִכְהֶה֙ וְלֹ֣א יָר֔וּץ עַד־יָשִׂ֥ים בָּאָ֖רֶץ מִשְׁפָּ֑ט וּלְתוֹרָת֖וֹ אִיִּ֥ים יְיַחֵֽלוּ׃ {פ}
 
 
 He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his Tora.
@@ -9280,7 +9280,7 @@ He shall not fail nor be discouraged, till he have set judgment in the earth: an
 [https://torahapp.org/share/book/Isaiah/r/42:5](https://torahapp.org/share/book/Isaiah/r/42:5)
 
 
-כֹּה־אָמַ֞ר הָאֵ֣ל׀יְהֹוָ֗ה בּוֹרֵ֤א הַשָּׁמַ֙יִם֙ וְנ֣וֹטֵיהֶ֔ם רֹקַ֥ע הָאָ֖רֶץ וְצֶאֱצָאֶ֑יהָ נֹתֵ֤ן נְשָׁמָה֙ לָעָ֣ם עָלֶ֔יהָ וְר֖וּחַ לַהֹלְכִ֥ים בָּֽהּ׃
+כֹּה־אָמַ֞ר הָאֵ֣ל ׀ יְהֹוָ֗ה בּוֹרֵ֤א הַשָּׁמַ֙יִם֙ וְנ֣וֹטֵיהֶ֔ם רֹקַ֥ע הָאָ֖רֶץ וְצֶאֱצָאֶ֑יהָ נֹתֵ֤ן נְשָׁמָה֙ לָעָ֣ם עָלֶ֔יהָ וְר֖וּחַ לַהֹלְכִ֥ים בָּֽהּ׃
 
 
 Thus says God the Lord, he that created the heavens, and stretched them out; he that spread forth the earth, and that which comes out of it; he that gives breath to the people upon it, and spirit to them that walk therein:
@@ -9324,7 +9324,7 @@ I am the Lord: that is my name: and my glory will I not give to another, neither
 [https://torahapp.org/share/book/Isaiah/r/42:9](https://torahapp.org/share/book/Isaiah/r/42:9)
 
 
-הָרִאשֹׁנ֖וֹת הִנֵּה־בָ֑אוּ וַֽחֲדָשׁוֹת֙ אֲנִ֣י מַגִּ֔יד בְּטֶ֥רֶם תִּצְמַ֖חְנָה אַשְׁמִ֥יעַ אֶתְכֶֽם׃{פ}
+הָרִאשֹׁנ֖וֹת הִנֵּה־בָ֑אוּ וַֽחֲדָשׁוֹת֙ אֲנִ֣י מַגִּ֔יד בְּטֶ֥רֶם תִּצְמַ֖חְנָה אַשְׁמִ֥יעַ אֶתְכֶֽם׃ {פ}
 
 
 Behold, the former things are come to pass, and new things do I declare: before they spring forth I tell you of them.
@@ -9368,7 +9368,7 @@ Let them give glory to the Lord, and declare his praise in the islands.
 [https://torahapp.org/share/book/Isaiah/r/42:13](https://torahapp.org/share/book/Isaiah/r/42:13)
 
 
-יְהֹוָה֙ כַּגִּבּ֣וֹר יֵצֵ֔א כְּאִ֥ישׁ מִלְחָמ֖וֹת יָעִ֣יר קִנְאָ֑ה יָרִ֙יעַ֙ אַף־יַצְרִ֔יחַ עַל־אֹיְבָ֖יו יִתְגַּבָּֽר׃{ס}
+יְהֹוָה֙ כַּגִּבּ֣וֹר יֵצֵ֔א כְּאִ֥ישׁ מִלְחָמ֖וֹת יָעִ֣יר קִנְאָ֑ה יָרִ֙יעַ֙ אַף־יַצְרִ֔יחַ עַל־אֹיְבָ֖יו יִתְגַּבָּֽר׃ {ס}
 
 
 The Lord shall go forth as a mighty man, he shall stir up ardour like a man of war: he shall cry, indeed, roar; he shall show himself mighty against his foes.
@@ -9412,7 +9412,7 @@ And I will bring the blind by a way that they knew not; I will lead them in path
 [https://torahapp.org/share/book/Isaiah/r/42:17](https://torahapp.org/share/book/Isaiah/r/42:17)
 
 
-נָסֹ֤גוּ אָחוֹר֙ יֵבֹ֣שׁוּ בֹ֔שֶׁת הַבֹּטְחִ֖ים בַּפָּ֑סֶל הָאֹמְרִ֥ים לְמַסֵּכָ֖ה אַתֶּ֥ם אֱלֹהֵֽינוּ׃{פ}
+נָסֹ֤גוּ אָחוֹר֙ יֵבֹ֣שׁוּ בֹ֔שֶׁת הַבֹּטְחִ֖ים בַּפָּ֑סֶל הָאֹמְרִ֥ים לְמַסֵּכָ֖ה אַתֶּ֥ם אֱלֹהֵֽינוּ׃ {פ}
 
 
 They shall be turned back, they shall be greatly ashamed, that trust in carved idols, that say to the molten images, You are our gods.
@@ -9613,7 +9613,7 @@ Let all the nations be gathered together, and let the peoples be assembled: who 
 [https://torahapp.org/share/book/Isaiah/r/43:10](https://torahapp.org/share/book/Isaiah/r/43:10)
 
 
-אַתֶּ֤ם עֵדַי֙ נְאֻם־יְהֹוָ֔ה וְעַבְדִּ֖י אֲשֶׁ֣ר בָּחָ֑רְתִּי לְמַ֣עַן תֵּ֠דְע֠וּ וְתַאֲמִ֨ינוּ לִ֤י וְתָבִ֙ינוּ֙ כִּֽי־אֲנִ֣י ה֔וּא לְפָנַי֙ לֹא־נ֣וֹצַר אֵ֔ל וְאַחֲרַ֖י לֹ֥א יִהְיֶֽה׃{ס}
+אַתֶּ֤ם עֵדַי֙ נְאֻם־יְהֹוָ֔ה וְעַבְדִּ֖י אֲשֶׁ֣ר בָּחָ֑רְתִּי לְמַ֣עַן תֵּ֠דְע֠וּ וְתַאֲמִ֨ינוּ לִ֤י וְתָבִ֙ינוּ֙ כִּֽי־אֲנִ֣י ה֔וּא לְפָנַי֙ לֹא־נ֣וֹצַר אֵ֔ל וְאַחֲרַ֖י לֹ֥א יִהְיֶֽה׃ {ס}
 
 
 You are my witnesses, says the Lord, and my servant whom I have chosen: that you may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
@@ -9646,7 +9646,7 @@ I have declared, and have saved, and I have announced, and there was no strange 
 [https://torahapp.org/share/book/Isaiah/r/43:13](https://torahapp.org/share/book/Isaiah/r/43:13)
 
 
-גַּם־מִיּוֹם֙ אֲנִ֣י ה֔וּא וְאֵ֥ין מִיָּדִ֖י מַצִּ֑יל אֶפְעַ֖ל וּמִ֥י יְשִׁיבֶֽנָּה׃{ס}
+גַּם־מִיּוֹם֙ אֲנִ֣י ה֔וּא וְאֵ֥ין מִיָּדִ֖י מַצִּ֑יל אֶפְעַ֖ל וּמִ֥י יְשִׁיבֶֽנָּה׃ {ס}
 
 
 Yea, from the first I am he; and there is none that can deliver out of my hand: I will work, and who shall reverse it?
@@ -9668,7 +9668,7 @@ Thus says the Lord, your redeemer, the Holy One of Yisra᾽el; For your sake I h
 [https://torahapp.org/share/book/Isaiah/r/43:15](https://torahapp.org/share/book/Isaiah/r/43:15)
 
 
-אֲנִ֥י יְהֹוָ֖ה קְדֽוֹשְׁכֶ֑ם בּוֹרֵ֥א יִשְׂרָאֵ֖ל מַלְכְּכֶֽם׃{ס}
+אֲנִ֥י יְהֹוָ֖ה קְדֽוֹשְׁכֶ֑ם בּוֹרֵ֥א יִשְׂרָאֵ֖ל מַלְכְּכֶֽם׃ {ס}
 
 
 I am the Lord, your Holy One, the Creator of Yisra᾽el, your King.
@@ -9734,7 +9734,7 @@ The beast of the field shall honour me, the jackals and the owls: because I give
 [https://torahapp.org/share/book/Isaiah/r/43:21](https://torahapp.org/share/book/Isaiah/r/43:21)
 
 
-עַם־זוּ֙ יָצַ֣רְתִּי לִ֔י תְּהִלָּתִ֖י יְסַפֵּֽרוּ׃{ס}
+עַם־זוּ֙ יָצַ֣רְתִּי לִ֔י תְּהִלָּתִ֖י יְסַפֵּֽרוּ׃ {ס}
 
 
 This people have I formed for myself; they shall relate my praise.
@@ -9811,7 +9811,7 @@ Thy first father has sinned, and thy teachers have transgressed against me.
 [https://torahapp.org/share/book/Isaiah/r/43:28](https://torahapp.org/share/book/Isaiah/r/43:28)
 
 
-וַאֲחַלֵּ֖ל שָׂ֣רֵי קֹ֑דֶשׁ וְאֶתְּנָ֤ה לַחֵ֙רֶם֙ יַֽעֲקֹ֔ב וְיִשְׂרָאֵ֖ל לְגִדּוּפִֽים׃{פ}
+וַאֲחַלֵּ֖ל שָׂ֣רֵי קֹ֑דֶשׁ וְאֶתְּנָ֤ה לַחֵ֙רֶם֙ יַֽעֲקֹ֔ב וְיִשְׂרָאֵ֖ל לְגִדּוּפִֽים׃ {פ}
 
 
 Therefore I have profaned the princes of the sanctuary, and have given Ya῾aqov to destruction, and Yisra᾽el to reviling.
@@ -9869,7 +9869,7 @@ and they shall spring up as among the grass, as willows by the water courses.
 [https://torahapp.org/share/book/Isaiah/r/44:5](https://torahapp.org/share/book/Isaiah/r/44:5)
 
 
-זֶ֤ה יֹאמַר֙ לַיהֹוָ֣ה אָ֔נִי וְזֶ֖ה יִקְרָ֣א בְשֵֽׁם־יַעֲקֹ֑ב וְזֶ֗ה יִכְתֹּ֤ב יָדוֹ֙ לַֽיהֹוָ֔ה וּבְשֵׁ֥ם יִשְׂרָאֵ֖ל יְכַנֶּֽה׃{פ}
+זֶ֤ה יֹאמַר֙ לַיהֹוָ֣ה אָ֔נִי וְזֶ֖ה יִקְרָ֣א בְשֵֽׁם־יַעֲקֹ֑ב וְזֶ֗ה יִכְתֹּ֤ב יָדוֹ֙ לַֽיהֹוָ֔ה וּבְשֵׁ֥ם יִשְׂרָאֵ֖ל יְכַנֶּֽה׃ {פ}
 
 
 One shall say, I am the Lord’s; and another shall call himself by the name of Ya῾aqov; and another shall subscribe with his hand to the Lord, and surname himself by the name of Yisra᾽el.
@@ -10034,7 +10034,7 @@ And none considers in his heart, neither is there knowledge nor understanding to
 [https://torahapp.org/share/book/Isaiah/r/44:20](https://torahapp.org/share/book/Isaiah/r/44:20)
 
 
-רֹעֶ֣ה אֵ֔פֶר לֵ֥ב הוּתַ֖ל הִטָּ֑הוּ וְלֹא־יַצִּ֤יל אֶת־נַפְשׁוֹ֙ וְלֹ֣א יֹאמַ֔ר הֲל֥וֹא שֶׁ֖קֶר בִּימִינִֽי׃{ס}
+רֹעֶ֣ה אֵ֔פֶר לֵ֥ב הוּתַ֖ל הִטָּ֑הוּ וְלֹא־יַצִּ֤יל אֶת־נַפְשׁוֹ֙ וְלֹ֣א יֹאמַ֔ר הֲל֥וֹא שֶׁ֖קֶר בִּימִינִֽי׃ {ס}
 
 
 He feeds on ashes: a deceived heart has turned him aside, that he cannot deliver his soul, nor say, Is there not a lie in my right hand?
@@ -10067,7 +10067,7 @@ I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy s
 [https://torahapp.org/share/book/Isaiah/r/44:23](https://torahapp.org/share/book/Isaiah/r/44:23)
 
 
-רׇנּ֨וּ שָׁמַ֜יִם כִּֽי־עָשָׂ֣ה יְהֹוָ֗ה הָרִ֙יעוּ֙ תַּחְתִּיּ֣וֹת אָ֔רֶץ פִּצְח֤וּ הָרִים֙ רִנָּ֔ה יַ֖עַר וְכׇל־עֵ֣ץ בּ֑וֹ כִּֽי־גָאַ֤ל יְהֹוָה֙ יַעֲקֹ֔ב וּבְיִשְׂרָאֵ֖ל יִתְפָּאָֽר׃{ס}
+רׇנּ֨וּ שָׁמַ֜יִם כִּֽי־עָשָׂ֣ה יְהֹוָ֗ה הָרִ֙יעוּ֙ תַּחְתִּיּ֣וֹת אָ֔רֶץ פִּצְח֤וּ הָרִים֙ רִנָּ֔ה יַ֖עַר וְכׇל־עֵ֣ץ בּ֑וֹ כִּֽי־גָאַ֤ל יְהֹוָה֙ יַעֲקֹ֔ב וּבְיִשְׂרָאֵ֖ל יִתְפָּאָֽר׃ {ס}
 
 
 Sing, O heavens; for the Lord has done it: shout, you lower parts of the earth: break forth into singing, you mountains, O forest, and every tree in it: for the Lord has redeemed Ya῾aqov, and glorified himself in Yisra᾽el.
@@ -10122,7 +10122,7 @@ That says to the deep, Be dry, and I will dry up thy rivers:
 [https://torahapp.org/share/book/Isaiah/r/44:28](https://torahapp.org/share/book/Isaiah/r/44:28)
 
 
-הָאֹמֵ֤ר לְכ֙וֹרֶשׁ֙ רֹעִ֔י וְכׇל־חֶפְצִ֖י יַשְׁלִ֑ם וְלֵאמֹ֤ר לִירוּשָׁלַ֙͏ִם֙ תִּבָּנֶ֔ה וְהֵיכָ֖ל תִּוָּסֵֽד׃{פ}
+הָאֹמֵ֤ר לְכ֙וֹרֶשׁ֙ רֹעִ֔י וְכׇל־חֶפְצִ֖י יַשְׁלִ֑ם וְלֵאמֹ֤ר לִירוּשָׁלַ֙͏ִם֙ תִּבָּנֶ֔ה וְהֵיכָ֖ל תִּוָּסֵֽד׃ {פ}
 
 
 that says of Koresh, He is my shepherd, and shall perform all my pleasure: and saying to Yerushalayim, Thou shalt be rebuilt; and to the temple, Thy foundation shall be laid.
@@ -10202,7 +10202,7 @@ that they may know from the rising of the sun, and from the west, that there is 
 [https://torahapp.org/share/book/Isaiah/r/45:7](https://torahapp.org/share/book/Isaiah/r/45:7)
 
 
-יוֹצֵ֥ר אוֹר֙ וּבוֹרֵ֣א חֹ֔שֶׁךְ עֹשֶׂ֥ה שָׁל֖וֹם וּב֣וֹרֵא רָ֑ע אֲנִ֥י יְהֹוָ֖ה עֹשֶׂ֥ה כׇל־אֵֽלֶּה׃{פ}
+יוֹצֵ֥ר אוֹר֙ וּבוֹרֵ֣א חֹ֔שֶׁךְ עֹשֶׂ֥ה שָׁל֖וֹם וּב֣וֹרֵא רָ֑ע אֲנִ֥י יְהֹוָ֖ה עֹשֶׂ֥ה כׇל־אֵֽלֶּה׃ {פ}
 
 
 I form the light, and create darkness: I make peace, and create evil: I, the Lord, do all these things.
@@ -10213,7 +10213,7 @@ I form the light, and create darkness: I make peace, and create evil: I, the Lor
 [https://torahapp.org/share/book/Isaiah/r/45:8](https://torahapp.org/share/book/Isaiah/r/45:8)
 
 
-הַרְעִ֤יפוּ שָׁמַ֙יִם֙ מִמַּ֔עַל וּשְׁחָקִ֖ים יִזְּלוּ־צֶ֑דֶק תִּפְתַּח־אֶ֣רֶץ וְיִפְרוּ־יֶ֗שַׁע וּצְדָקָ֤ה תַצְמִ֙יחַ֙ יַ֔חַד אֲנִ֥י יְהֹוָ֖ה בְּרָאתִֽיו׃{ס}
+הַרְעִ֤יפוּ שָׁמַ֙יִם֙ מִמַּ֔עַל וּשְׁחָקִ֖ים יִזְּלוּ־צֶ֑דֶק תִּפְתַּח־אֶ֣רֶץ וְיִפְרוּ־יֶ֗שַׁע וּצְדָקָ֤ה תַצְמִ֙יחַ֙ יַ֔חַד אֲנִ֥י יְהֹוָ֖ה בְּרָאתִֽיו׃ {ס}
 
 
 Shower, O heavens, from above, and let the skies pour down righteousness: let the earth open, and let them bring forth salvation, and let it cause righteousness to spring up also; I, the Lord, have created it.
@@ -10224,7 +10224,7 @@ Shower, O heavens, from above, and let the skies pour down righteousness: let th
 [https://torahapp.org/share/book/Isaiah/r/45:9](https://torahapp.org/share/book/Isaiah/r/45:9)
 
 
-ה֗וֹי רָ֚ב אֶת־יֹ֣צְר֔וֹ חֶ֖רֶשׂ אֶת־חַרְשֵׂ֣י אֲדָמָ֑ה הֲיֹאמַ֨ר חֹ֤מֶר לְיֹֽצְרוֹ֙ מַֽה־תַּעֲשֶׂ֔ה וּפׇעׇלְךָ֖ אֵין־יָדַ֥יִם לֽוֹ׃{ס}
+ה֗וֹי רָ֚ב אֶת־יֹ֣צְר֔וֹ חֶ֖רֶשׂ אֶת־חַרְשֵׂ֣י אֲדָמָ֑ה הֲיֹאמַ֨ר חֹ֤מֶר לְיֹֽצְרוֹ֙ מַֽה־תַּעֲשֶׂ֔ה וּפׇעׇלְךָ֖ אֵין־יָדַ֥יִם לֽוֹ׃ {ס}
 
 
 Woe to him that strives with his maker! Let the potsherd strive with the potsherds of the earth. Shall the clay say to him that fashions it, What makest thou? as for thy work, it has no hands?
@@ -10235,7 +10235,7 @@ Woe to him that strives with his maker! Let the potsherd strive with the potsher
 [https://torahapp.org/share/book/Isaiah/r/45:10](https://torahapp.org/share/book/Isaiah/r/45:10)
 
 
-ה֛וֹי אֹמֵ֥ר לְאָ֖ב מַה־תּוֹלִ֑יד וּלְאִשָּׁ֖ה מַה־תְּחִילִֽין׃{ס}
+ה֛וֹי אֹמֵ֥ר לְאָ֖ב מַה־תּוֹלִ֑יד וּלְאִשָּׁ֖ה מַה־תְּחִילִֽין׃ {ס}
 
 
 Woe to him that says to his father, What begettest thou? or to the woman, With what art thou in travail?
@@ -10268,7 +10268,7 @@ I have made the earth, and created man upon it: I, even my hands, have stretched
 [https://torahapp.org/share/book/Isaiah/r/45:13](https://torahapp.org/share/book/Isaiah/r/45:13)
 
 
-אָֽנֹכִי֙ הַעִירֹתִ֣הֽוּ בְצֶ֔דֶק וְכׇל־דְּרָכָ֖יו אֲיַשֵּׁ֑ר הֽוּא־יִבְנֶ֤ה עִירִי֙ וְגָלוּתִ֣י יְשַׁלֵּ֔חַ לֹ֤א בִמְחִיר֙ וְלֹ֣א בְשֹׁ֔חַד אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃{ס}
+אָֽנֹכִי֙ הַעִירֹתִ֣הֽוּ בְצֶ֔דֶק וְכׇל־דְּרָכָ֖יו אֲיַשֵּׁ֑ר הֽוּא־יִבְנֶ֤ה עִירִי֙ וְגָלוּתִ֣י יְשַׁלֵּ֔חַ לֹ֤א בִמְחִיר֙ וְלֹ֣א בְשֹׁ֔חַד אָמַ֖ר יְהֹוָ֥ה צְבָאֽוֹת׃ {ס}
 
 
 I have raised him up in righteousness, and I will make straight all his ways: he shall build my city, and he shall let go my captives, not for price nor reward, says the Lord of hosts.
@@ -10279,7 +10279,7 @@ I have raised him up in righteousness, and I will make straight all his ways: he
 [https://torahapp.org/share/book/Isaiah/r/45:14](https://torahapp.org/share/book/Isaiah/r/45:14)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה יְגִ֨יעַ מִצְרַ֥יִם וּֽסְחַר־כּוּשׁ֮ וּסְבָאִים֮ אַנְשֵׁ֣י מִדָּה֒ עָלַ֤יִךְ יַעֲבֹ֙רוּ֙ וְלָ֣ךְ יִֽהְי֔וּ אַחֲרַ֣יִךְ יֵלֵ֔כוּ בַּזִּקִּ֖ים יַעֲבֹ֑רוּ וְאֵלַ֤יִךְ יִֽשְׁתַּחֲווּ֙ אֵלַ֣יִךְ יִתְפַּלָּ֔לוּ אַ֣ךְ בָּ֥ךְ אֵ֛ל וְאֵ֥ין ע֖וֹד אֶ֥פֶס אֱלֹהִֽים׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה יְגִ֨יעַ מִצְרַ֥יִם וּֽסְחַר־כּוּשׁ֮ וּסְבָאִים֮ אַנְשֵׁ֣י מִדָּה֒ עָלַ֤יִךְ יַעֲבֹ֙רוּ֙ וְלָ֣ךְ יִֽהְי֔וּ אַחֲרַ֣יִךְ יֵלֵ֔כוּ בַּזִּקִּ֖ים יַעֲבֹ֑רוּ וְאֵלַ֤יִךְ יִֽשְׁתַּחֲווּ֙ אֵלַ֣יִךְ יִתְפַּלָּ֔לוּ אַ֣ךְ בָּ֥ךְ אֵ֛ל וְאֵ֥ין ע֖וֹד אֶ֥פֶס אֱלֹהִֽים׃
 
 
 Thus says the Lord, The labour of Miżrayim, and the merchandise of Kush and of the Seva᾽im, men of stature, shall come over to thee, and they shall be thine: they shall come after thee; in chains they shall come over, and they shall fall down to thee, they shall make supplication to thee, saying, Surely God is in thee; and there is none else, there is no other God.
@@ -10312,7 +10312,7 @@ They shall be ashamed, and also confounded, all of them: they shall go to confus
 [https://torahapp.org/share/book/Isaiah/r/45:17](https://torahapp.org/share/book/Isaiah/r/45:17)
 
 
-יִשְׂרָאֵל֙ נוֹשַׁ֣ע בַּֽיהֹוָ֔ה תְּשׁוּעַ֖ת עוֹלָמִ֑ים לֹא־תֵבֹ֥שׁוּ וְלֹא־תִכָּלְמ֖וּ עַד־ע֥וֹלְמֵי עַֽד׃{פ}
+יִשְׂרָאֵל֙ נוֹשַׁ֣ע בַּֽיהֹוָ֔ה תְּשׁוּעַ֖ת עוֹלָמִ֑ים לֹא־תֵבֹ֥שׁוּ וְלֹא־תִכָּלְמ֖וּ עַד־ע֥וֹלְמֵי עַֽד׃ {פ}
 
 
 But Yisra᾽el shall be saved in the Lord with an everlasting salvation: you shall not be ashamed nor confounded to all eternity.
@@ -10425,7 +10425,7 @@ Bel bows down, Nevo stoops, their idols were upon the beasts, and upon the cattl
 [https://torahapp.org/share/book/Isaiah/r/46:2](https://torahapp.org/share/book/Isaiah/r/46:2)
 
 
-קָרְס֤וּ כָֽרְעוּ֙ יַחְדָּ֔ו לֹ֥א יָכְל֖וּ מַלֵּ֣ט מַשָּׂ֑א וְנַפְשָׁ֖ם בַּשְּׁבִ֥י הָלָֽכָה׃{פ}
+קָרְס֤וּ כָֽרְעוּ֙ יַחְדָּ֔ו לֹ֥א יָכְל֖וּ מַלֵּ֣ט מַשָּׂ֑א וְנַפְשָׁ֖ם בַּשְּׁבִ֥י הָלָֽכָה׃ {פ}
 
 
 They stoop, they bow down together; they could not deliver the burden, but themselves are gone into captivity.
@@ -10447,7 +10447,7 @@ Hearken to me, O house of Ya῾aqov, and all the remnant of the house of Yisra�
 [https://torahapp.org/share/book/Isaiah/r/46:4](https://torahapp.org/share/book/Isaiah/r/46:4)
 
 
-וְעַד־זִקְנָה֙ אֲנִ֣י ה֔וּא וְעַד־שֵׂיבָ֖ה אֲנִ֣י אֶסְבֹּ֑ל אֲנִ֤י עָשִׂ֙יתִי֙ וַאֲנִ֣י אֶשָּׂ֔א וַאֲנִ֥י אֶסְבֹּ֖ל וַאֲמַלֵּֽט׃{ס}
+וְעַד־זִקְנָה֙ אֲנִ֣י ה֔וּא וְעַד־שֵׂיבָ֖ה אֲנִ֣י אֶסְבֹּ֑ל אֲנִ֤י עָשִׂ֙יתִי֙ וַאֲנִ֣י אֶשָּׂ֔א וַאֲנִ֥י אֶסְבֹּ֖ל וַאֲמַלֵּֽט׃ {ס}
 
 
 and even to your old age I am the same; and even to hoar hairs will I carry you: I have made, and I will bear; and I will carry, and will deliver you.
@@ -10480,7 +10480,7 @@ They that scatter gold out of the bag, and weigh silver in the balance, and hire
 [https://torahapp.org/share/book/Isaiah/r/46:7](https://torahapp.org/share/book/Isaiah/r/46:7)
 
 
-יִ֠שָּׂאֻ֠הוּ עַל־כָּתֵ֨ף יִסְבְּלֻ֜הוּ וְיַנִּיחֻ֤הוּ תַחְתָּיו֙ וְיַֽעֲמֹ֔ד מִמְּקוֹמ֖וֹ לֹ֣א יָמִ֑ישׁ אַף־יִצְעַ֤ק אֵלָיו֙ וְלֹ֣א יַעֲנֶ֔ה מִצָּרָת֖וֹ לֹ֥א יוֹשִׁיעֶֽנּוּ׃{ס}
+יִ֠שָּׂאֻ֠הוּ עַל־כָּתֵ֨ף יִסְבְּלֻ֜הוּ וְיַנִּיחֻ֤הוּ תַחְתָּיו֙ וְיַֽעֲמֹ֔ד מִמְּקוֹמ֖וֹ לֹ֣א יָמִ֑ישׁ אַף־יִצְעַ֤ק אֵלָיו֙ וְלֹ֣א יַעֲנֶ֔ה מִצָּרָת֖וֹ לֹ֥א יוֹשִׁיעֶֽנּוּ׃ {ס}
 
 
 They bear him upon the shoulder, they carry him, and set him in his place, and he stands; from his place he cannot move: even if one shall cry out to him, yet can he not answer, nor save him out of his trouble.
@@ -10524,7 +10524,7 @@ declaring the end from the beginning, and from ancient times the things that are
 [https://torahapp.org/share/book/Isaiah/r/46:11](https://torahapp.org/share/book/Isaiah/r/46:11)
 
 
-קֹרֵ֤א מִמִּזְרָח֙ עַ֔יִט מֵאֶ֥רֶץ מֶרְחָ֖ק אִ֣ישׁ (עצתו) [עֲצָתִ֑י] אַף־דִּבַּ֙רְתִּי֙ אַף־אֲבִיאֶ֔נָּה יָצַ֖רְתִּי אַף־אֶעֱשֶֽׂנָּה׃{ס}
+קֹרֵ֤א מִמִּזְרָח֙ עַ֔יִט מֵאֶ֥רֶץ מֶרְחָ֖ק אִ֣ישׁ (עצתו) [עֲצָתִ֑י] אַף־דִּבַּ֙רְתִּי֙ אַף־אֲבִיאֶ֔נָּה יָצַ֖רְתִּי אַף־אֶעֱשֶֽׂנָּה׃ {ס}
 
 
 calling an eagle from the east, the man that executes my counsel from a far country: I have spoken it, I will also bring it to pass; I have purposed it. I will also do it.
@@ -10546,7 +10546,7 @@ Hearken to me, you stout-hearted, that are far from righteous­ness:
 [https://torahapp.org/share/book/Isaiah/r/46:13](https://torahapp.org/share/book/Isaiah/r/46:13)
 
 
-קֵרַ֤בְתִּי צִדְקָתִי֙ לֹ֣א תִרְחָ֔ק וּתְשׁוּעָתִ֖י לֹ֣א תְאַחֵ֑ר וְנָתַתִּ֤י בְצִיּוֹן֙ תְּשׁוּעָ֔ה לְיִשְׂרָאֵ֖ל תִּפְאַרְתִּֽי׃{ס}
+קֵרַ֤בְתִּי צִדְקָתִי֙ לֹ֣א תִרְחָ֔ק וּתְשׁוּעָתִ֖י לֹ֣א תְאַחֵ֑ר וְנָתַתִּ֤י בְצִיּוֹן֙ תְּשׁוּעָ֔ה לְיִשְׂרָאֵ֖ל תִּפְאַרְתִּֽי׃ {ס}
 
 
 I bring near my righteousness; it shall not be far off, and my salvation shall not tarry: and I will place salvation in Żiyyon for Yisra᾽el my glory.
@@ -10560,7 +10560,7 @@ I bring near my righteousness; it shall not be far off, and my salvation shall n
 [https://torahapp.org/share/book/Isaiah/r/47:1](https://torahapp.org/share/book/Isaiah/r/47:1)
 
 
-רְדִ֣י**׀** וּשְׁבִ֣י עַל־עָפָ֗ר בְּתוּלַת֙ בַּת־בָּבֶ֔ל שְׁבִי־לָאָ֥רֶץ אֵין־כִּסֵּ֖א בַּת־כַּשְׂדִּ֑ים כִּ֣י לֹ֤א תוֹסִ֙יפִי֙ יִקְרְאוּ־לָ֔ךְ רַכָּ֖ה וַעֲנֻגָּֽה׃
+רְדִ֣י **׀** וּשְׁבִ֣י עַל־עָפָ֗ר בְּתוּלַת֙ בַּת־בָּבֶ֔ל שְׁבִי־לָאָ֥רֶץ אֵין־כִּסֵּ֖א בַּת־כַּשְׂדִּ֑ים כִּ֣י לֹ֤א תוֹסִ֙יפִי֙ יִקְרְאוּ־לָ֔ךְ רַכָּ֖ה וַעֲנֻגָּֽה׃
 
 
 Come down, and sit in the dust, O virgin daughter of Bavel, sit on the ground: without a throne, O daughter of Kasdim: for thou shalt no more be called tender and delicate.
@@ -10582,7 +10582,7 @@ Take the millstones, and grind meal: uncover thy locks, tuck up the train, uncov
 [https://torahapp.org/share/book/Isaiah/r/47:3](https://torahapp.org/share/book/Isaiah/r/47:3)
 
 
-תִּגָּל֙ עֶרְוָתֵ֔ךְ גַּ֥ם תֵּרָאֶ֖ה חֶרְפָּתֵ֑ךְ נָקָ֣ם אֶקָּ֔ח וְלֹ֥א אֶפְגַּ֖ע אָדָֽם׃{פ}
+תִּגָּל֙ עֶרְוָתֵ֔ךְ גַּ֥ם תֵּרָאֶ֖ה חֶרְפָּתֵ֑ךְ נָקָ֣ם אֶקָּ֔ח וְלֹ֥א אֶפְגַּ֖ע אָדָֽם׃ {פ}
 
 
 Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will spare no man.
@@ -10626,7 +10626,7 @@ I was angry with my people, I have profaned my inheritance, and given them into 
 [https://torahapp.org/share/book/Isaiah/r/47:7](https://torahapp.org/share/book/Isaiah/r/47:7)
 
 
-וַתֹּ֣אמְרִ֔י לְעוֹלָ֖ם אֶהְיֶ֣ה גְבָ֑רֶת עַ֣ד לֹא־שַׂ֥מְתְּ אֵ֙לֶּה֙ עַל־לִבֵּ֔ךְ לֹ֥א זָכַ֖רְתְּ אַחֲרִיתָֽהּ׃{פ}
+וַתֹּ֣אמְרִ֔י לְעוֹלָ֖ם אֶהְיֶ֣ה גְבָ֑רֶת עַ֣ד לֹא־שַׂ֥מְתְּ אֵ֙לֶּה֙ עַל־לִבֵּ֔ךְ לֹ֥א זָכַ֖רְתְּ אַחֲרִיתָֽהּ׃ {פ}
 
 
 And thou didst say I shall be mistress for ever: so that thou didst not lay these things to thy heart, neither didst remember the latter end of it.
@@ -10714,7 +10714,7 @@ Behold, they shall be as stubble; the fire shall burn them; they shall not deliv
 [https://torahapp.org/share/book/Isaiah/r/47:15](https://torahapp.org/share/book/Isaiah/r/47:15)
 
 
-כֵּ֥ן הָיוּ־לָ֖ךְ אֲשֶׁ֣ר יָגָ֑עַתְּ סֹחֲרַ֣יִךְ מִנְּעוּרַ֗יִךְ אִ֤ישׁ לְעֶבְרוֹ֙ תָּע֔וּ אֵ֖ין מוֹשִׁיעֵֽךְ׃{ס}
+כֵּ֥ן הָיוּ־לָ֖ךְ אֲשֶׁ֣ר יָגָ֑עַתְּ סֹחֲרַ֣יִךְ מִנְּעוּרַ֗יִךְ אִ֤ישׁ לְעֶבְרוֹ֙ תָּע֔וּ אֵ֖ין מוֹשִׁיעֵֽךְ׃ {ס}
 
 
 Thus shall those be to thee with whom thou hast laboured, with whom thou hast traded, from thy youth: they shall wander every one to his own quarter, none shall save thee.
@@ -10728,7 +10728,7 @@ Thus shall those be to thee with whom thou hast laboured, with whom thou hast tr
 [https://torahapp.org/share/book/Isaiah/r/48:1](https://torahapp.org/share/book/Isaiah/r/48:1)
 
 
-שִׁמְעוּ־זֹ֣את בֵּֽית־יַעֲקֹ֗ב הַנִּקְרָאִים֙ בְּשֵׁ֣ם יִשְׂרָאֵ֔ל וּמִמֵּ֥י יְהוּדָ֖ה יָצָ֑אוּ הַֽנִּשְׁבָּעִ֣ים**׀** בְּשֵׁ֣ם יְהֹוָ֗ה וּבֵאלֹהֵ֤י יִשְׂרָאֵל֙ יַזְכִּ֔ירוּ לֹ֥א בֶאֱמֶ֖ת וְלֹ֥א בִצְדָקָֽה׃
+שִׁמְעוּ־זֹ֣את בֵּֽית־יַעֲקֹ֗ב הַנִּקְרָאִים֙ בְּשֵׁ֣ם יִשְׂרָאֵ֔ל וּמִמֵּ֥י יְהוּדָ֖ה יָצָ֑אוּ הַֽנִּשְׁבָּעִ֣ים **׀** בְּשֵׁ֣ם יְהֹוָ֗ה וּבֵאלֹהֵ֤י יִשְׂרָאֵל֙ יַזְכִּ֔ירוּ לֹ֥א בֶאֱמֶ֖ת וְלֹ֥א בִצְדָקָֽה׃
 
 
 Hear this, O house of Ya῾aqov, who are called by the name of Yisra᾽el, and are come forth out of the waters of Yehuda, who swear by the name of the Lord, and make mention of the God of Yisra᾽el, but not in truth, nor in righteousness.
@@ -10739,7 +10739,7 @@ Hear this, O house of Ya῾aqov, who are called by the name of Yisra᾽el, and a
 [https://torahapp.org/share/book/Isaiah/r/48:2](https://torahapp.org/share/book/Isaiah/r/48:2)
 
 
-כִּֽי־מֵעִ֤יר הַקֹּ֙דֶשׁ֙ נִקְרָ֔אוּ וְעַל־אֱלֹהֵ֥י יִשְׂרָאֵ֖ל נִסְמָ֑כוּ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃{ס}
+כִּֽי־מֵעִ֤יר הַקֹּ֙דֶשׁ֙ נִקְרָ֔אוּ וְעַל־אֱלֹהֵ֥י יִשְׂרָאֵ֖ל נִסְמָ֑כוּ יְהֹוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃ {ס}
 
 
 For they call themselves of the holy city, and stay themselves upon the God of Yisra᾽el, The Lord of hosts is his name.
@@ -10838,7 +10838,7 @@ Behold, I have refined thee, but not into silver; I have tried thee in the furna
 [https://torahapp.org/share/book/Isaiah/r/48:11](https://torahapp.org/share/book/Isaiah/r/48:11)
 
 
-לְמַעֲנִ֧י לְמַעֲנִ֛י אֶעֱשֶׂ֖ה כִּ֣י אֵ֣יךְ יֵחָ֑ל וּכְבוֹדִ֖י לְאַחֵ֥ר לֹא־אֶתֵּֽן׃{פ}
+לְמַעֲנִ֧י לְמַעֲנִ֛י אֶעֱשֶׂ֖ה כִּ֣י אֵ֣יךְ יֵחָ֑ל וּכְבוֹדִ֖י לְאַחֵ֥ר לֹא־אֶתֵּֽן׃ {פ}
 
 
 For my own sake, for my own sake, will I do it: for how should my name be profaned? and I will not give my glory to another.
@@ -10893,7 +10893,7 @@ I, even I, have spoken; indeed, I have called him: I have brought him, and he sh
 [https://torahapp.org/share/book/Isaiah/r/48:16](https://torahapp.org/share/book/Isaiah/r/48:16)
 
 
-קִרְב֧וּ אֵלַ֣י שִׁמְעוּ־זֹ֗את לֹ֤א מֵרֹאשׁ֙ בַּסֵּ֣תֶר דִּבַּ֔רְתִּי מֵעֵ֥ת הֱיוֹתָ֖הּ שָׁ֣ם אָ֑נִי וְעַתָּ֗ה אֲדֹנָ֧י יֱהֹוִ֛ה שְׁלָחַ֖נִי וְרוּחֽוֹ׃{פ}
+קִרְב֧וּ אֵלַ֣י שִׁמְעוּ־זֹ֗את לֹ֤א מֵרֹאשׁ֙ בַּסֵּ֣תֶר דִּבַּ֔רְתִּי מֵעֵ֥ת הֱיוֹתָ֖הּ שָׁ֣ם אָ֑נִי וְעַתָּ֗ה אֲדֹנָ֧י יֱהֹוִ֛ה שְׁלָחַ֖נִי וְרוּחֽוֹ׃ {פ}
 
 
 Come near to me, hear this; I have not spoken in secret from the beginning; from the time that it was, there have I been: and now the Lord God, and his spirit, has sent me.
@@ -10926,7 +10926,7 @@ O that thou hadst hearkened to my commandments! then had thy peace been as a riv
 [https://torahapp.org/share/book/Isaiah/r/48:19](https://torahapp.org/share/book/Isaiah/r/48:19)
 
 
-וַיְהִ֤י כַחוֹל֙ זַרְעֶ֔ךָ וְצֶאֱצָאֵ֥י מֵעֶ֖יךָ כִּמְעֹתָ֑יו לֹא־יִכָּרֵ֧ת וְֽלֹא־יִשָּׁמֵ֛ד שְׁמ֖וֹ מִלְּפָנָֽי׃{ס}
+וַיְהִ֤י כַחוֹל֙ זַרְעֶ֔ךָ וְצֶאֱצָאֵ֥י מֵעֶ֖יךָ כִּמְעֹתָ֑יו לֹא־יִכָּרֵ֧ת וְֽלֹא־יִשָּׁמֵ֛ד שְׁמ֖וֹ מִלְּפָנָֽי׃ {ס}
 
 
 thy seed also had been as the sand, and the offspring of thy bowels like its pebbles; his name should not have been cut off nor destroyed from before me.
@@ -10959,7 +10959,7 @@ And they thirsted not when he led them through the deserts: he caused water to f
 [https://torahapp.org/share/book/Isaiah/r/48:22](https://torahapp.org/share/book/Isaiah/r/48:22)
 
 
-אֵ֣ין שָׁל֔וֹם אָמַ֥ר יְהֹוָ֖ה לָרְשָׁעִֽים׃{פ}
+אֵ֣ין שָׁל֔וֹם אָמַ֥ר יְהֹוָ֖ה לָרְשָׁעִֽים׃ {פ}
 
 
 There is no peace, says the Lord, for the wicked.
@@ -11006,7 +11006,7 @@ and said to me, Thou art my servant, Yisra᾽el, in whom I will be glorified.
 [https://torahapp.org/share/book/Isaiah/r/49:4](https://torahapp.org/share/book/Isaiah/r/49:4)
 
 
-וַאֲנִ֤י אָמַ֙רְתִּי֙ לְרִ֣יק יָגַ֔עְתִּי לְתֹ֥הוּ וְהֶ֖בֶל כֹּחִ֣י כִלֵּ֑יתִי אָכֵן֙ מִשְׁפָּטִ֣י אֶת־יְהֹוָ֔ה וּפְעֻלָּתִ֖י אֶת־אֱלֹהָֽי׃{ס}
+וַאֲנִ֤י אָמַ֙רְתִּי֙ לְרִ֣יק יָגַ֔עְתִּי לְתֹ֥הוּ וְהֶ֖בֶל כֹּחִ֣י כִלֵּ֑יתִי אָכֵן֙ מִשְׁפָּטִ֣י אֶת־יְהֹוָ֔ה וּפְעֻלָּתִ֖י אֶת־אֱלֹהָֽי׃ {ס}
 
 
 Then I said, I have laboured in vain, I have spent my strength for nought, and in vain: yet surely my judgment is with the Lord, and my reward with my God.
@@ -11017,7 +11017,7 @@ Then I said, I have laboured in vain, I have spent my strength for nought, and i
 [https://torahapp.org/share/book/Isaiah/r/49:5](https://torahapp.org/share/book/Isaiah/r/49:5)
 
 
-וְעַתָּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה יֽוֹצְרִ֤י מִבֶּ֙טֶן֙ לְעֶ֣בֶד ל֔וֹ לְשׁוֹבֵ֤ב יַֽעֲקֹב֙ אֵלָ֔יו וְיִשְׂרָאֵ֖ל (לא) [ל֣וֹ] יֵאָסֵ֑ף וְאֶכָּבֵד֙ בְּעֵינֵ֣י יְהֹוָ֔ה וֵאלֹהַ֖י הָיָ֥ה עֻזִּֽי׃
+וְעַתָּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה יֽוֹצְרִ֤י מִבֶּ֙טֶן֙ לְעֶ֣בֶד ל֔וֹ לְשׁוֹבֵ֤ב יַֽעֲקֹב֙ אֵלָ֔יו וְיִשְׂרָאֵ֖ל (לא) [ל֣וֹ] יֵאָסֵ֑ף וְאֶכָּבֵד֙ בְּעֵינֵ֣י יְהֹוָ֔ה וֵאלֹהַ֖י הָיָ֥ה עֻזִּֽי׃
 
 
 And now, says the Lord that formed me from the womb to be his servant to bring Ya῾aqov back to him, that Yisra᾽el should be gathered to him, and I was honoured in the eyes of the Lord, and my God was my strength.
@@ -11028,7 +11028,7 @@ And now, says the Lord that formed me from the womb to be his servant to bring Y
 [https://torahapp.org/share/book/Isaiah/r/49:6](https://torahapp.org/share/book/Isaiah/r/49:6)
 
 
-וַיֹּ֗אמֶר נָקֵ֨ל מִֽהְיוֹתְךָ֥ לִי֙ עֶ֔בֶד לְהָקִים֙ אֶת־שִׁבְטֵ֣י יַעֲקֹ֔ב (ונצירי) [וּנְצוּרֵ֥י] יִשְׂרָאֵ֖ל לְהָשִׁ֑יב וּנְתַתִּ֙יךָ֙ לְא֣וֹר גּוֹיִ֔ם לִהְי֥וֹת יְשׁוּעָתִ֖י עַד־קְצֵ֥ה הָאָֽרֶץ׃{ס}
+וַיֹּ֗אמֶר נָקֵ֨ל מִֽהְיוֹתְךָ֥ לִי֙ עֶ֔בֶד לְהָקִים֙ אֶת־שִׁבְטֵ֣י יַעֲקֹ֔ב (ונצירי) [וּנְצוּרֵ֥י] יִשְׂרָאֵ֖ל לְהָשִׁ֑יב וּנְתַתִּ֙יךָ֙ לְא֣וֹר גּוֹיִ֔ם לִהְי֥וֹת יְשׁוּעָתִ֖י עַד־קְצֵ֥ה הָאָֽרֶץ׃ {ס}
 
 
 And he said, It is too slight a thing that thou shouldst be my servant to raise up the tribes of Ya῾aqov, and to restore the preserved of Yisra᾽el: I will also give thee for a light to the nations, that my salvation may be to the end of the earth.
@@ -11039,7 +11039,7 @@ And he said, It is too slight a thing that thou shouldst be my servant to raise 
 [https://torahapp.org/share/book/Isaiah/r/49:7](https://torahapp.org/share/book/Isaiah/r/49:7)
 
 
-כֹּ֣ה אָֽמַר־יְהֹוָה֩ גֹּאֵ֨ל יִשְׂרָאֵ֜ל קְדוֹשׁ֗וֹ לִבְזֹה־נֶ֜פֶשׁ לִמְתָ֤עֵֽב גּוֹי֙ לְעֶ֣בֶד מֹשְׁלִ֔ים מְלָכִים֙ יִרְא֣וּ וָקָ֔מוּ שָׂרִ֖ים וְיִֽשְׁתַּחֲו֑וּ לְמַ֤עַן יְהֹוָה֙ אֲשֶׁ֣ר נֶאֱמָ֔ן קְדֹ֥שׁ יִשְׂרָאֵ֖ל וַיִּבְחָרֶֽךָּ׃{ס}
+כֹּ֣ה אָֽמַר־יְהֹוָה֩ גֹּאֵ֨ל יִשְׂרָאֵ֜ל קְדוֹשׁ֗וֹ לִבְזֹה־נֶ֜פֶשׁ לִמְתָ֤עֵֽב גּוֹי֙ לְעֶ֣בֶד מֹשְׁלִ֔ים מְלָכִים֙ יִרְא֣וּ וָקָ֔מוּ שָׂרִ֖ים וְיִֽשְׁתַּחֲו֑וּ לְמַ֤עַן יְהֹוָה֙ אֲשֶׁ֣ר נֶאֱמָ֔ן קְדֹ֥שׁ יִשְׂרָאֵ֖ל וַיִּבְחָרֶֽךָּ׃ {ס}
 
 
 Thus says the Lord, the redeemer of Yisra᾽el, his Holy One, to him whom man despises, to him whom the nation abhors, to a servant of rulers, Kings shall see and arise, princes also shall prostrate themselves, because of the Lord who is faithful, and the Holy One of Yisra᾽el, who has chosen thee.
@@ -11050,7 +11050,7 @@ Thus says the Lord, the redeemer of Yisra᾽el, his Holy One, to him whom man de
 [https://torahapp.org/share/book/Isaiah/r/49:8](https://torahapp.org/share/book/Isaiah/r/49:8)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה בְּעֵ֤ת רָצוֹן֙ עֲנִיתִ֔יךָ וּבְי֥וֹם יְשׁוּעָ֖ה עֲזַרְתִּ֑יךָ וְאֶצׇּרְךָ֗ וְאֶתֶּנְךָ֙ לִבְרִ֣ית עָ֔ם לְהָקִ֣ים אֶ֔רֶץ לְהַנְחִ֖יל נְחָל֥וֹת שֹׁמֵמֽוֹת׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה בְּעֵ֤ת רָצוֹן֙ עֲנִיתִ֔יךָ וּבְי֥וֹם יְשׁוּעָ֖ה עֲזַרְתִּ֑יךָ וְאֶצׇּרְךָ֗ וְאֶתֶּנְךָ֙ לִבְרִ֣ית עָ֔ם לְהָקִ֣ים אֶ֔רֶץ לְהַנְחִ֖יל נְחָל֥וֹת שֹׁמֵמֽוֹת׃
 
 
 Thus says the Lord, In an acceptable time have I answered thee, and in a day of salvation have I helped thee: and I will preserve thee, and give thee for a covenant of the people, to restore the land, and to assign desolate inheritances to their owners.
@@ -11105,7 +11105,7 @@ Behold, these shall come from far: and, lo, these from the north and from the we
 [https://torahapp.org/share/book/Isaiah/r/49:13](https://torahapp.org/share/book/Isaiah/r/49:13)
 
 
-רׇנּ֤וּ שָׁמַ֙יִם֙ וְגִ֣ילִי אָ֔רֶץ (יפצחו) [וּפִצְח֥וּ] הָרִ֖ים רִנָּ֑ה כִּֽי־נִחַ֤ם יְהֹוָה֙ עַמּ֔וֹ וַעֲנִיָּ֖יו יְרַחֵֽם׃{ס}
+רׇנּ֤וּ שָׁמַ֙יִם֙ וְגִ֣ילִי אָ֔רֶץ (יפצחו) [וּפִצְח֥וּ] הָרִ֖ים רִנָּ֑ה כִּֽי־נִחַ֤ם יְהֹוָה֙ עַמּ֔וֹ וַעֲנִיָּ֖יו יְרַחֵֽם׃ {ס}
 
 
 Sing, O heavens; and be joyful, O earth; and break forth into singing, O mountains: for the Lord has comforted his people, and has mercy upon his afflicted.
@@ -11193,7 +11193,7 @@ The children that were taken away from thee shall say again in thy ears, The pla
 [https://torahapp.org/share/book/Isaiah/r/49:21](https://torahapp.org/share/book/Isaiah/r/49:21)
 
 
-וְאָמַ֣רְתְּ בִּלְבָבֵ֗ךְ מִ֤י יָֽלַד־לִי֙ אֶת־אֵ֔לֶּה וַאֲנִ֥י שְׁכוּלָ֖ה וְגַלְמוּדָ֑ה גֹּלָ֣ה**׀** וְסוּרָ֗ה וְאֵ֙לֶּה֙ מִ֣י גִדֵּ֔ל הֵ֤ן אֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י אֵ֖לֶּה אֵיפֹ֥ה הֵֽם׃{פ}
+וְאָמַ֣רְתְּ בִּלְבָבֵ֗ךְ מִ֤י יָֽלַד־לִי֙ אֶת־אֵ֔לֶּה וַאֲנִ֥י שְׁכוּלָ֖ה וְגַלְמוּדָ֑ה גֹּלָ֣ה **׀** וְסוּרָ֗ה וְאֵ֙לֶּה֙ מִ֣י גִדֵּ֔ל הֵ֤ן אֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י אֵ֖לֶּה אֵיפֹ֥ה הֵֽם׃ {פ}
 
 
 Then shalt thou say in thy heart, Who has begotten me these, seeing I have lost my children, a solitary, an exile, and a wanderer to and fro? and who has brought up these? Behold, I was left alone; these, where have they been?
@@ -11215,7 +11215,7 @@ Thus says the Lord God, Behold, I will lift up my hand to the nations, and set u
 [https://torahapp.org/share/book/Isaiah/r/49:23](https://torahapp.org/share/book/Isaiah/r/49:23)
 
 
-וְהָי֨וּ מְלָכִ֜ים אֹמְנַ֗יִךְ וְשָׂרֽוֹתֵיהֶם֙ מֵינִ֣יקֹתַ֔יִךְ אַפַּ֗יִם אֶ֚רֶץ יִשְׁתַּ֣חֲווּ לָ֔ךְ וַעֲפַ֥ר רַגְלַ֖יִךְ יְלַחֵ֑כוּ וְיָדַ֙עַתְּ֙ כִּי־אֲנִ֣י יְהֹוָ֔ה אֲשֶׁ֥ר לֹא־יֵבֹ֖שׁוּ קֹוָֽי׃{ס}
+וְהָי֨וּ מְלָכִ֜ים אֹמְנַ֗יִךְ וְשָׂרֽוֹתֵיהֶם֙ מֵינִ֣יקֹתַ֔יִךְ אַפַּ֗יִם אֶ֚רֶץ יִשְׁתַּ֣חֲווּ לָ֔ךְ וַעֲפַ֥ר רַגְלַ֖יִךְ יְלַחֵ֑כוּ וְיָדַ֙עַתְּ֙ כִּי־אֲנִ֣י יְהֹוָ֔ה אֲשֶׁ֥ר לֹא־יֵבֹ֖שׁוּ קֹוָֽי׃ {ס}
 
 
 And kings shall be thy foster fathers, and their queens thy nursing mothers: they shall bow down to thee with their face towards the earth, and lick up the dust of thy feet; and thou shalt know that I am the Lord: for they shall not be ashamed that wait for me.
@@ -11226,7 +11226,7 @@ And kings shall be thy foster fathers, and their queens thy nursing mothers: the
 [https://torahapp.org/share/book/Isaiah/r/49:24](https://torahapp.org/share/book/Isaiah/r/49:24)
 
 
-הֲיֻקַּ֥ח מִגִּבּ֖וֹר מַלְק֑וֹחַ וְאִם־שְׁבִ֥י צַדִּ֖יק יִמָּלֵֽט׃{ס}
+הֲיֻקַּ֥ח מִגִּבּ֖וֹר מַלְק֑וֹחַ וְאִם־שְׁבִ֥י צַדִּ֖יק יִמָּלֵֽט׃ {ס}
 
 
 Shall the prey be taken from the mighty, or the captive of the victorious delivered?
@@ -11237,7 +11237,7 @@ Shall the prey be taken from the mighty, or the captive of the victorious delive
 [https://torahapp.org/share/book/Isaiah/r/49:25](https://torahapp.org/share/book/Isaiah/r/49:25)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה גַּם־שְׁבִ֤י גִבּוֹר֙ יֻקָּ֔ח וּמַלְק֥וֹחַ עָרִ֖יץ יִמָּלֵ֑ט וְאֶת־יְרִיבֵךְ֙ אָנֹכִ֣י אָרִ֔יב וְאֶת־בָּנַ֖יִךְ אָנֹכִ֥י אוֹשִֽׁיעַ׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה גַּם־שְׁבִ֤י גִבּוֹר֙ יֻקָּ֔ח וּמַלְק֥וֹחַ עָרִ֖יץ יִמָּלֵ֑ט וְאֶת־יְרִיבֵךְ֙ אָנֹכִ֣י אָרִ֔יב וְאֶת־בָּנַ֖יִךְ אָנֹכִ֥י אוֹשִֽׁיעַ׃
 
 
 But thus says the Lord, Even the captives of the mighty shall be taken away, and the prey of the terrible shall be delivered: for I will contend with him that contends with thee, and I will save thy children.
@@ -11248,7 +11248,7 @@ But thus says the Lord, Even the captives of the mighty shall be taken away, and
 [https://torahapp.org/share/book/Isaiah/r/49:26](https://torahapp.org/share/book/Isaiah/r/49:26)
 
 
-וְהַאֲכַלְתִּ֤י אֶת־מוֹנַ֙יִךְ֙ אֶת־בְּשָׂרָ֔ם וְכֶעָסִ֖יס דָּמָ֣ם יִשְׁכָּר֑וּן וְיָדְע֣וּ כׇל־בָּשָׂ֗ר כִּ֣י אֲנִ֤י יְהֹוָה֙ מֽוֹשִׁיעֵ֔ךְ וְגֹאֲלֵ֖ךְ אֲבִ֥יר יַעֲקֹֽב׃{ס}
+וְהַאֲכַלְתִּ֤י אֶת־מוֹנַ֙יִךְ֙ אֶת־בְּשָׂרָ֔ם וְכֶעָסִ֖יס דָּמָ֣ם יִשְׁכָּר֑וּן וְיָדְע֣וּ כׇל־בָּשָׂ֗ר כִּ֣י אֲנִ֤י יְהֹוָה֙ מֽוֹשִׁיעֵ֔ךְ וְגֹאֲלֵ֖ךְ אֲבִ֥יר יַעֲקֹֽב׃ {ס}
 
 
 And I will feed them that oppress thee with their own flesh; and they shall be drunk with their own blood, as with sweet wine: and all flesh shall know that I, the Lord am thy deliverer and the mighty One of Ya῾aqov is thy redeemer.
@@ -11262,7 +11262,7 @@ And I will feed them that oppress thee with their own flesh; and they shall be d
 [https://torahapp.org/share/book/Isaiah/r/50:1](https://torahapp.org/share/book/Isaiah/r/50:1)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה אֵ֣י זֶ֠ה סֵ֣פֶר כְּרִית֤וּת אִמְּכֶם֙ אֲשֶׁ֣ר שִׁלַּחְתִּ֔יהָ א֚וֹ מִ֣י מִנּוֹשַׁ֔י אֲשֶׁר־מָכַ֥רְתִּי אֶתְכֶ֖ם ל֑וֹ הֵ֤ן בַּעֲוֺנֹֽתֵיכֶם֙ נִמְכַּרְתֶּ֔ם וּבְפִשְׁעֵיכֶ֖ם שֻׁלְּחָ֥ה אִמְּכֶֽם׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה אֵ֣י זֶ֠ה סֵ֣פֶר כְּרִית֤וּת אִמְּכֶם֙ אֲשֶׁ֣ר שִׁלַּחְתִּ֔יהָ א֚וֹ מִ֣י מִנּוֹשַׁ֔י אֲשֶׁר־מָכַ֥רְתִּי אֶתְכֶ֖ם ל֑וֹ הֵ֤ן בַּעֲוֺנֹֽתֵיכֶם֙ נִמְכַּרְתֶּ֔ם וּבְפִשְׁעֵיכֶ֖ם שֻׁלְּחָ֥ה אִמְּכֶֽם׃
 
 
 Thus says the Lord, Where is the bill of your mother’s divorcement, with which I have put her away? or which of my creditors is it to whom I have sold you? Behold, for your iniquities have you sold yourselves, and for your transgressions was your mother put away.
@@ -11284,7 +11284,7 @@ Why, when I came, was there no man? when I called, was there none to answer? Is 
 [https://torahapp.org/share/book/Isaiah/r/50:3](https://torahapp.org/share/book/Isaiah/r/50:3)
 
 
-אַלְבִּ֥ישׁ שָׁמַ֖יִם קַדְר֑וּת וְשַׂ֖ק אָשִׂ֥ים כְּסוּתָֽם׃{פ}
+אַלְבִּ֥ישׁ שָׁמַ֖יִם קַדְר֑וּת וְשַׂ֖ק אָשִׂ֥ים כְּסוּתָֽם׃ {פ}
 
 
 I clothe the heavens with blackness, and I make sackcloth their covering.
@@ -11295,7 +11295,7 @@ I clothe the heavens with blackness, and I make sackcloth their covering.
 [https://torahapp.org/share/book/Isaiah/r/50:4](https://torahapp.org/share/book/Isaiah/r/50:4)
 
 
-אֲדֹנָ֣י יֱהֹוִ֗ה נָ֤תַן לִי֙ לְשׁ֣וֹן לִמּוּדִ֔ים לָדַ֛עַת לָע֥וּת אֶת־יָעֵ֖ף דָּבָ֑ר יָעִ֣יר**׀** בַּבֹּ֣קֶר בַּבֹּ֗קֶר יָעִ֥יר לִי֙ אֹ֔זֶן לִשְׁמֹ֖עַ כַּלִּמּוּדִֽים׃
+אֲדֹנָ֣י יֱהֹוִ֗ה נָ֤תַן לִי֙ לְשׁ֣וֹן לִמּוּדִ֔ים לָדַ֛עַת לָע֥וּת אֶת־יָעֵ֖ף דָּבָ֑ר יָעִ֣יר **׀** בַּבֹּ֣קֶר בַּבֹּ֗קֶר יָעִ֥יר לִי֙ אֹ֔זֶן לִשְׁמֹ֖עַ כַּלִּמּוּדִֽים׃
 
 
 The Lord God has given me the tongue of the learned, that I should know how to sustain him that is weary: he wakens morning by morning, he wakens my ear to hear as the learned.
@@ -11350,7 +11350,7 @@ He is near that justifies me; who will contend with me? let us stand together: w
 [https://torahapp.org/share/book/Isaiah/r/50:9](https://torahapp.org/share/book/Isaiah/r/50:9)
 
 
-הֵ֣ן אֲדֹנָ֤י יֱהֹוִה֙ יַעֲזׇר־לִ֔י מִי־ה֖וּא יַרְשִׁיעֵ֑נִי הֵ֤ן כֻּלָּם֙ כַּבֶּ֣גֶד יִבְל֔וּ עָ֖שׁ יֹאכְלֵֽם׃{ס}
+הֵ֣ן אֲדֹנָ֤י יֱהֹוִה֙ יַעֲזׇר־לִ֔י מִי־ה֖וּא יַרְשִׁיעֵ֑נִי הֵ֤ן כֻּלָּם֙ כַּבֶּ֣גֶד יִבְל֔וּ עָ֖שׁ יֹאכְלֵֽם׃ {ס}
 
 
 Behold, the Lord God will help me; who is he that shall condemn me? lo, they all shall grow old as a garment; the moth shall eat them up.
@@ -11361,7 +11361,7 @@ Behold, the Lord God will help me; who is he that shall condemn me? lo, they all
 [https://torahapp.org/share/book/Isaiah/r/50:10](https://torahapp.org/share/book/Isaiah/r/50:10)
 
 
-מִ֤י בָכֶם֙ יְרֵ֣א יְהֹוָ֔ה שֹׁמֵ֖עַ בְּק֣וֹל עַבְדּ֑וֹ אֲשֶׁ֣ר**׀** הָלַ֣ךְ חֲשֵׁכִ֗ים וְאֵ֥ין נֹ֙גַהּ֙ ל֔וֹ יִבְטַח֙ בְּשֵׁ֣ם יְהֹוָ֔ה וְיִשָּׁעֵ֖ן בֵּאלֹהָֽיו׃{ס}
+מִ֤י בָכֶם֙ יְרֵ֣א יְהֹוָ֔ה שֹׁמֵ֖עַ בְּק֣וֹל עַבְדּ֑וֹ אֲשֶׁ֣ר **׀** הָלַ֣ךְ חֲשֵׁכִ֗ים וְאֵ֥ין נֹ֙גַהּ֙ ל֔וֹ יִבְטַח֙ בְּשֵׁ֣ם יְהֹוָ֔ה וְיִשָּׁעֵ֖ן בֵּאלֹהָֽיו׃ {ס}
 
 
 Who is there among you that fears the Lord, that obeys the voice of his servant, that walks in darkness, and has no light? let him trust in the name of the Lord, and rely upon his God.
@@ -11372,7 +11372,7 @@ Who is there among you that fears the Lord, that obeys the voice of his servant,
 [https://torahapp.org/share/book/Isaiah/r/50:11](https://torahapp.org/share/book/Isaiah/r/50:11)
 
 
-הֵ֧ן כֻּלְּכֶ֛ם קֹ֥דְחֵי אֵ֖שׁ מְאַזְּרֵ֣י זִיק֑וֹת לְכ֣וּ**׀** בְּא֣וּר אֶשְׁכֶ֗ם וּבְזִיקוֹת֙ בִּֽעַרְתֶּ֔ם מִיָּדִי֙ הָיְתָה־זֹּ֣את לָכֶ֔ם לְמַעֲצֵבָ֖ה תִּשְׁכָּבֽוּן׃{ס}
+הֵ֧ן כֻּלְּכֶ֛ם קֹ֥דְחֵי אֵ֖שׁ מְאַזְּרֵ֣י זִיק֑וֹת לְכ֣וּ **׀** בְּא֣וּר אֶשְׁכֶ֗ם וּבְזִיקוֹת֙ בִּֽעַרְתֶּ֔ם מִיָּדִי֙ הָיְתָה־זֹּ֣את לָכֶ֔ם לְמַעֲצֵבָ֖ה תִּשְׁכָּבֽוּן׃ {ס}
 
 
 Behold all you that kindle a fire, and that girdle yourselves around with sparks; walk in the light of your fire, and in the sparks that you have kindled. This came to you from my hand; you shall lie down in grief.
@@ -11408,7 +11408,7 @@ Look to Avraham your father, and to Sara that bore you: for he was but one when 
 [https://torahapp.org/share/book/Isaiah/r/51:3](https://torahapp.org/share/book/Isaiah/r/51:3)
 
 
-כִּי־נִחַ֨ם יְהֹוָ֜ה צִיּ֗וֹן נִחַם֙ כׇּל־חׇרְבֹתֶ֔יהָ וַיָּ֤שֶׂם מִדְבָּרָהּ֙ כְּעֵ֔דֶן וְעַרְבָתָ֖הּ כְּגַן־יְהֹוָ֑ה שָׂשׂ֤וֹן וְשִׂמְחָה֙ יִמָּ֣צֵא בָ֔הּ תּוֹדָ֖ה וְק֥וֹל זִמְרָֽה׃{ס}
+כִּי־נִחַ֨ם יְהֹוָ֜ה צִיּ֗וֹן נִחַם֙ כׇּל־חׇרְבֹתֶ֔יהָ וַיָּ֤שֶׂם מִדְבָּרָהּ֙ כְּעֵ֔דֶן וְעַרְבָתָ֖הּ כְּגַן־יְהֹוָ֑ה שָׂשׂ֤וֹן וְשִׂמְחָה֙ יִמָּ֣צֵא בָ֔הּ תּוֹדָ֖ה וְק֥וֹל זִמְרָֽה׃ {ס}
 
 
 For the Lord shall comfort Żiyyon: he will comfort all her waste places; and he will make her wilderness like ῾Eden, and her desert like the garden of the Lord; joy and gladness shall be found in it, thanksgiving, and the voice of melody.
@@ -11441,7 +11441,7 @@ My righteousness is near; my salvation has gone forth, and my arms shall judge t
 [https://torahapp.org/share/book/Isaiah/r/51:6](https://torahapp.org/share/book/Isaiah/r/51:6)
 
 
-שְׂאוּ֩ לַשָּׁמַ֨יִם עֵינֵיכֶ֜ם וְֽהַבִּ֧יטוּ אֶל־הָאָ֣רֶץ מִתַּ֗חַת כִּֽי־שָׁמַ֜יִם כֶּעָשָׁ֤ן נִמְלָ֙חוּ֙ וְהָאָ֙רֶץ֙ כַּבֶּ֣גֶד תִּבְלֶ֔ה וְיֹשְׁבֶ֖יהָ כְּמוֹ־כֵ֣ן יְמוּת֑וּן וִישֽׁוּעָתִי֙ לְעוֹלָ֣ם תִּֽהְיֶ֔ה וְצִדְקָתִ֖י לֹ֥א תֵחָֽת׃{פ}
+שְׂאוּ֩ לַשָּׁמַ֨יִם עֵינֵיכֶ֜ם וְֽהַבִּ֧יטוּ אֶל־הָאָ֣רֶץ מִתַּ֗חַת כִּֽי־שָׁמַ֜יִם כֶּעָשָׁ֤ן נִמְלָ֙חוּ֙ וְהָאָ֙רֶץ֙ כַּבֶּ֣גֶד תִּבְלֶ֔ה וְיֹשְׁבֶ֖יהָ כְּמוֹ־כֵ֣ן יְמוּת֑וּן וִישֽׁוּעָתִי֙ לְעוֹלָ֣ם תִּֽהְיֶ֔ה וְצִדְקָתִ֖י לֹ֥א תֵחָֽת׃ {פ}
 
 
 Lift up your eyes to the heavens, and look upon the earth beneath; for the heavens shall vanish away like smoke, and the earth shall grow old like a garment, and they that dwell in it shall die in like manner: but my salvation shall be forever, and my righteousness shall not be overthrown.
@@ -11463,7 +11463,7 @@ Hearken to me, you that know righteousness, the people in whose heart is my Tora
 [https://torahapp.org/share/book/Isaiah/r/51:8](https://torahapp.org/share/book/Isaiah/r/51:8)
 
 
-כִּ֤י כַבֶּ֙גֶד֙ יֹאכְלֵ֣ם עָ֔שׁ וְכַצֶּ֖מֶר יֹאכְלֵ֣ם סָ֑ס וְצִדְקָתִי֙ לְעוֹלָ֣ם תִּֽהְיֶ֔ה וִישׁוּעָתִ֖י לְד֥וֹר דּוֹרִֽים׃{ס}
+כִּ֤י כַבֶּ֙גֶד֙ יֹאכְלֵ֣ם עָ֔שׁ וְכַצֶּ֖מֶר יֹאכְלֵ֣ם סָ֑ס וְצִדְקָתִי֙ לְעוֹלָ֣ם תִּֽהְיֶ֔ה וִישׁוּעָתִ֖י לְד֥וֹר דּוֹרִֽים׃ {ס}
 
 
 For the moth shall eat them up like a garment, and the worm shall eat them like wool: but my righteousness shall be for ever, and my salvation for all generations.
@@ -11496,7 +11496,7 @@ Art thou not it which dried the sea, the waters of the great deep; that made the
 [https://torahapp.org/share/book/Isaiah/r/51:11](https://torahapp.org/share/book/Isaiah/r/51:11)
 
 
-וּפְדוּיֵ֨י יְהֹוָ֜ה יְשׁוּב֗וּן וּבָ֤אוּ צִיּוֹן֙ בְּרִנָּ֔ה וְשִׂמְחַ֥ת עוֹלָ֖ם עַל־רֹאשָׁ֑ם שָׂשׂ֤וֹן וְשִׂמְחָה֙ יַשִּׂיג֔וּן נָ֖סוּ יָג֥וֹן וַאֲנָחָֽה׃{ס}
+וּפְדוּיֵ֨י יְהֹוָ֜ה יְשׁוּב֗וּן וּבָ֤אוּ צִיּוֹן֙ בְּרִנָּ֔ה וְשִׂמְחַ֥ת עוֹלָ֖ם עַל־רֹאשָׁ֑ם שָׂשׂ֤וֹן וְשִׂמְחָה֙ יַשִּׂיג֔וּן נָ֖סוּ יָג֥וֹן וַאֲנָחָֽה׃ {ס}
 
 
 Therefore the redeemed of the Lord shall return, and come with singing to Żiyyon; and everlasting joy shall be upon their head: they shall obtain gladness and joy; and sorrow and sighing shall flee away.
@@ -11551,7 +11551,7 @@ And I am the Lord thy God, who stirs up the sea, that its waves roared: The Lord
 [https://torahapp.org/share/book/Isaiah/r/51:16](https://torahapp.org/share/book/Isaiah/r/51:16)
 
 
-וָאָשִׂ֤ם דְּבָרַי֙ בְּפִ֔יךָ וּבְצֵ֥ל יָדִ֖י כִּסִּיתִ֑יךָ לִנְטֹ֤עַ שָׁמַ֙יִם֙ וְלִיסֹ֣ד אָ֔רֶץ וְלֵאמֹ֥ר לְצִיּ֖וֹן עַמִּי־אָֽתָּה׃{ס}
+וָאָשִׂ֤ם דְּבָרַי֙ בְּפִ֔יךָ וּבְצֵ֥ל יָדִ֖י כִּסִּיתִ֑יךָ לִנְטֹ֤עַ שָׁמַ֙יִם֙ וְלִיסֹ֣ד אָ֔רֶץ וְלֵאמֹ֥ר לְצִיּ֖וֹן עַמִּי־אָֽתָּה׃ {ס}
 
 
 And I have put my words in thy mouth, and I have covered thee in the shadow of my hand, that I may plant the heavens, and lay the foundations of the earth, and say to Żiyyon, Thou art my people.
@@ -11606,7 +11606,7 @@ Thy sons have fainted, they lie at the head of all the streets, like a bison in 
 [https://torahapp.org/share/book/Isaiah/r/51:21](https://torahapp.org/share/book/Isaiah/r/51:21)
 
 
-לָכֵ֛ן שִׁמְעִי־נָ֥א זֹ֖את עֲנִיָּ֑ה וּשְׁכֻרַ֖ת וְלֹ֥א מִיָּֽיִן׃{פ}
+לָכֵ֛ן שִׁמְעִי־נָ֥א זֹ֖את עֲנִיָּ֑ה וּשְׁכֻרַ֖ת וְלֹ֥א מִיָּֽיִן׃ {פ}
 
 
 Therefore hear now this, thou afflicted, and drunken, but not with wine:
@@ -11628,7 +11628,7 @@ Thus says thy Lord the Lord, and thy God that pleads the cause of his people, Be
 [https://torahapp.org/share/book/Isaiah/r/51:23](https://torahapp.org/share/book/Isaiah/r/51:23)
 
 
-וְשַׂמְתִּ֙יהָ֙ בְּיַד־מוֹגַ֔יִךְ אֲשֶׁר־אָמְר֥וּ לְנַפְשֵׁ֖ךְ שְׁחִ֣י וְנַעֲבֹ֑רָה וַתָּשִׂ֤ימִי כָאָ֙רֶץ֙ גֵּוֵ֔ךְ וְכַח֖וּץ לַעֹבְרִֽים׃{פ}
+וְשַׂמְתִּ֙יהָ֙ בְּיַד־מוֹגַ֔יִךְ אֲשֶׁר־אָמְר֥וּ לְנַפְשֵׁ֖ךְ שְׁחִ֣י וְנַעֲבֹ֑רָה וַתָּשִׂ֤ימִי כָאָ֙רֶץ֙ גֵּוֵ֔ךְ וְכַח֖וּץ לַעֹבְרִֽים׃ {פ}
 
 
 but I will put it into the hand of them that afflict thee; who have said to thy soul, Bow down, that we may go over: and thou hast laid thy body like the ground, and like the street, to them that go over.
@@ -11642,7 +11642,7 @@ but I will put it into the hand of them that afflict thee; who have said to thy 
 [https://torahapp.org/share/book/Isaiah/r/52:1](https://torahapp.org/share/book/Isaiah/r/52:1)
 
 
-עוּרִ֥י עוּרִ֛י לִבְשִׁ֥י עֻזֵּ֖ךְ צִיּ֑וֹן לִבְשִׁ֣י**׀** בִּגְדֵ֣י תִפְאַרְתֵּ֗ךְ יְרוּשָׁלַ֙͏ִם֙ עִ֣יר הַקֹּ֔דֶשׁ כִּ֣י לֹ֥א יוֹסִ֛יף יָבֹא־בָ֥ךְ ע֖וֹד עָרֵ֥ל וְטָמֵֽא׃
+עוּרִ֥י עוּרִ֛י לִבְשִׁ֥י עֻזֵּ֖ךְ צִיּ֑וֹן לִבְשִׁ֣י **׀** בִּגְדֵ֣י תִפְאַרְתֵּ֗ךְ יְרוּשָׁלַ֙͏ִם֙ עִ֣יר הַקֹּ֔דֶשׁ כִּ֣י לֹ֥א יוֹסִ֛יף יָבֹא־בָ֥ךְ ע֖וֹד עָרֵ֥ל וְטָמֵֽא׃
 
 
 Awake, awake; put on thy strength, O Żiyyon; put on thy beautiful garments, O Yerushalayim, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean.
@@ -11653,7 +11653,7 @@ Awake, awake; put on thy strength, O Żiyyon; put on thy beautiful garments, O Y
 [https://torahapp.org/share/book/Isaiah/r/52:2](https://torahapp.org/share/book/Isaiah/r/52:2)
 
 
-הִתְנַעֲרִ֧י מֵעָפָ֛ר ק֥וּמִי שְּׁבִ֖י יְרוּשָׁלָ֑͏ִם (התפתחו) [הִֽתְפַּתְּחִי֙] מוֹסְרֵ֣י צַוָּארֵ֔ךְ שְׁבִיָּ֖ה בַּת־צִיּֽוֹן׃{ס}
+הִתְנַעֲרִ֧י מֵעָפָ֛ר ק֥וּמִי שְּׁבִ֖י יְרוּשָׁלָ֑͏ִם (התפתחו) [הִֽתְפַּתְּחִי֙] מוֹסְרֵ֣י צַוָּארֵ֔ךְ שְׁבִיָּ֖ה בַּת־צִיּֽוֹן׃ {ס}
 
 
 Shake thyself from the dust; arise, and sit down, O Yerushalayim: loose thyself from the bands of thy neck, O captive daughter of Żiyyon.
@@ -11664,7 +11664,7 @@ Shake thyself from the dust; arise, and sit down, O Yerushalayim: loose thyself 
 [https://torahapp.org/share/book/Isaiah/r/52:3](https://torahapp.org/share/book/Isaiah/r/52:3)
 
 
-כִּי־כֹה֙ אָמַ֣ר יְהֹוָ֔ה חִנָּ֖ם נִמְכַּרְתֶּ֑ם וְלֹ֥א בְכֶ֖סֶף תִּגָּאֵֽלוּ׃{ס}
+כִּי־כֹה֙ אָמַ֣ר יְהֹוָ֔ה חִנָּ֖ם נִמְכַּרְתֶּ֑ם וְלֹ֥א בְכֶ֖סֶף תִּגָּאֵֽלוּ׃ {ס}
 
 
 For thus says the Lord, You were sold for nought; and you shall be redeemed without money.
@@ -11697,7 +11697,7 @@ Now therefore, what have I here, says the Lord, that my people is taken away for
 [https://torahapp.org/share/book/Isaiah/r/52:6](https://torahapp.org/share/book/Isaiah/r/52:6)
 
 
-לָכֵ֛ן יֵדַ֥ע עַמִּ֖י שְׁמִ֑י לָכֵן֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־אֲנִי־ה֥וּא הַֽמְדַבֵּ֖ר הִנֵּֽנִי׃{ס}
+לָכֵ֛ן יֵדַ֥ע עַמִּ֖י שְׁמִ֑י לָכֵן֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־אֲנִי־ה֥וּא הַֽמְדַבֵּ֖ר הִנֵּֽנִי׃ {ס}
 
 
 Therefore my people shall know my name: therefore they shall know in that day that I am he that speaks: Behold, here I am.
@@ -11741,7 +11741,7 @@ Break forth into joy, sing together, O waste places of Yerushalayim: for the Lor
 [https://torahapp.org/share/book/Isaiah/r/52:10](https://torahapp.org/share/book/Isaiah/r/52:10)
 
 
-חָשַׂ֤ף יְהֹוָה֙ אֶת־זְר֣וֹעַ קׇדְשׁ֔וֹ לְעֵינֵ֖י כׇּל־הַגּוֹיִ֑ם וְרָאוּ֙ כׇּל־אַפְסֵי־אָ֔רֶץ אֵ֖ת יְשׁוּעַ֥ת אֱלֹהֵֽינוּ׃{ס}
+חָשַׂ֤ף יְהֹוָה֙ אֶת־זְר֣וֹעַ קׇדְשׁ֔וֹ לְעֵינֵ֖י כׇּל־הַגּוֹיִ֑ם וְרָאוּ֙ כׇּל־אַפְסֵי־אָ֔רֶץ אֵ֖ת יְשׁוּעַ֥ת אֱלֹהֵֽינוּ׃ {ס}
 
 
 the Lord has made bare his holy arm in the eyes of all the nations; and all the ends of the earth shall see the salvation of our God.
@@ -11763,7 +11763,7 @@ Depart, depart, go out from there, touch no unclean thing: go out of the midst o
 [https://torahapp.org/share/book/Isaiah/r/52:12](https://torahapp.org/share/book/Isaiah/r/52:12)
 
 
-כִּ֣י לֹ֤א בְחִפָּזוֹן֙ תֵּצֵ֔אוּ וּבִמְנוּסָ֖ה לֹ֣א תֵלֵכ֑וּן כִּֽי־הֹלֵ֤ךְ לִפְנֵיכֶם֙ יְהֹוָ֔ה וּמְאַסִּפְכֶ֖ם אֱלֹהֵ֥י יִשְׂרָאֵֽל׃{ס}
+כִּ֣י לֹ֤א בְחִפָּזוֹן֙ תֵּצֵ֔אוּ וּבִמְנוּסָ֖ה לֹ֣א תֵלֵכ֑וּן כִּֽי־הֹלֵ֤ךְ לִפְנֵיכֶם֙ יְהֹוָ֔ה וּמְאַסִּפְכֶ֖ם אֱלֹהֵ֥י יִשְׂרָאֵֽל׃ {ס}
 
 
 For you shall not go out with haste, nor go by flight: for the Lord will go before you; and the God of Yisra᾽el will be your rearguard.
@@ -11796,7 +11796,7 @@ Just as many were astonished at thee; saying, Surely his visage is too marred to
 [https://torahapp.org/share/book/Isaiah/r/52:15](https://torahapp.org/share/book/Isaiah/r/52:15)
 
 
-כֵּ֤ן יַזֶּה֙ גּוֹיִ֣ם רַבִּ֔ים עָלָ֛יו יִקְפְּצ֥וּ מְלָכִ֖ים פִּיהֶ֑ם כִּ֠י אֲשֶׁ֨ר לֹֽא־סֻפַּ֤ר לָהֶם֙ רָא֔וּ וַאֲשֶׁ֥ר לֹא־שָׁמְע֖וּ הִתְבּוֹנָֽנוּ׃{ס}
+כֵּ֤ן יַזֶּה֙ גּוֹיִ֣ם רַבִּ֔ים עָלָ֛יו יִקְפְּצ֥וּ מְלָכִ֖ים פִּיהֶ֑ם כִּ֠י אֲשֶׁ֨ר לֹֽא־סֻפַּ֤ר לָהֶם֙ רָא֔וּ וַאֲשֶׁ֥ר לֹא־שָׁמְע֖וּ הִתְבּוֹנָֽנוּ׃ {ס}
 
 
 so shall he startle many nations; kings shall shut their mouths: for that which had not been told them shall they see; and that which they had not heard shall they perceive.
@@ -11931,7 +11931,7 @@ He shall see the travail of his soul, he shall be sated with seeing: by his know
 [https://torahapp.org/share/book/Isaiah/r/53:12](https://torahapp.org/share/book/Isaiah/r/53:12)
 
 
-לָכֵ֞ן אֲחַלֶּק־ל֣וֹ בָרַבִּ֗ים וְאֶת־עֲצוּמִים֮ יְחַלֵּ֣ק שָׁלָל֒ תַּ֗חַת אֲשֶׁ֨ר הֶעֱרָ֤ה לַמָּ֙וֶת֙ נַפְשׁ֔וֹ וְאֶת־פֹּשְׁעִ֖ים נִמְנָ֑ה וְהוּא֙ חֵטְא־רַבִּ֣ים נָשָׂ֔א וְלַפֹּשְׁעִ֖ים יַפְגִּֽיעַ׃{פ}
+לָכֵ֞ן אֲחַלֶּק־ל֣וֹ בָרַבִּ֗ים וְאֶת־עֲצוּמִים֮ יְחַלֵּ֣ק שָׁלָל֒ תַּ֗חַת אֲשֶׁ֨ר הֶעֱרָ֤ה לַמָּ֙וֶת֙ נַפְשׁ֔וֹ וְאֶת־פֹּשְׁעִ֖ים נִמְנָ֑ה וְהוּא֙ חֵטְא־רַבִּ֣ים נָשָׂ֔א וְלַפֹּשְׁעִ֖ים יַפְגִּֽיעַ׃ {פ}
 
 
 Surely I will give him a portion with the great, and he shall divide the spoil with the strong; because he has poured out his soul to death, and was numbered with transgressors; but he bore the sin of many, and made intercession for the transgressors.
@@ -11956,7 +11956,7 @@ Sing, O barren one, thou that didst not bear; break forth into singing, and cry 
 [https://torahapp.org/share/book/Isaiah/r/54:2](https://torahapp.org/share/book/Isaiah/r/54:2)
 
 
-הַרְחִ֣יבִי**׀** מְק֣וֹם אׇהֳלֵ֗ךְ וִירִיע֧וֹת מִשְׁכְּנוֹתַ֛יִךְ יַטּ֖וּ אַל־תַּחְשֹׂ֑כִי הַאֲרִ֙יכִי֙ מֵיתָרַ֔יִךְ וִיתֵדֹתַ֖יִךְ חַזֵּֽקִי׃
+הַרְחִ֣יבִי **׀** מְק֣וֹם אׇהֳלֵ֗ךְ וִירִיע֧וֹת מִשְׁכְּנוֹתַ֛יִךְ יַטּ֖וּ אַל־תַּחְשֹׂ֑כִי הַאֲרִ֙יכִי֙ מֵיתָרַ֔יִךְ וִיתֵדֹתַ֖יִךְ חַזֵּֽקִי׃
 
 
 Enlarge the place of thy tent, and let them stretch forth the curtains of thy habitations: spare not: lengthen thy cords, and strengthen thy stakes;
@@ -12022,7 +12022,7 @@ For a small moment have I forsaken thee; but with great mercies will I gather th
 [https://torahapp.org/share/book/Isaiah/r/54:8](https://torahapp.org/share/book/Isaiah/r/54:8)
 
 
-בְּשֶׁ֣צֶף קֶ֗צֶף הִסְתַּ֨רְתִּי פָנַ֥י רֶ֙גַע֙ מִמֵּ֔ךְ וּבְחֶ֥סֶד עוֹלָ֖ם רִחַמְתִּ֑יךְ אָמַ֥ר גֹּאֲלֵ֖ךְ יְהֹוָֽה׃{ס}
+בְּשֶׁ֣צֶף קֶ֗צֶף הִסְתַּ֨רְתִּי פָנַ֥י רֶ֙גַע֙ מִמֵּ֔ךְ וּבְחֶ֥סֶד עוֹלָ֖ם רִחַמְתִּ֑יךְ אָמַ֥ר גֹּאֲלֵ֖ךְ יְהֹוָֽה׃ {ס}
 
 
 In the overflowing of wrath I hid my face from thee for a moment; but with everlasting faithful love will I have mercy on thee, says thy redeemer, the Lord.
@@ -12044,7 +12044,7 @@ For this is as the waters of Noaĥ to me: as I have sworn that the waters of Noa
 [https://torahapp.org/share/book/Isaiah/r/54:10](https://torahapp.org/share/book/Isaiah/r/54:10)
 
 
-כִּ֤י הֶהָרִים֙ יָמ֔וּשׁוּ וְהַגְּבָע֖וֹת תְּמוּטֶ֑ינָה וְחַסְדִּ֞י מֵאִתֵּ֣ךְ לֹא־יָמ֗וּשׁ וּבְרִ֤ית שְׁלוֹמִי֙ לֹ֣א תָמ֔וּט אָמַ֥ר מְרַחֲמֵ֖ךְ יְהֹוָֽה׃{ס}
+כִּ֤י הֶהָרִים֙ יָמ֔וּשׁוּ וְהַגְּבָע֖וֹת תְּמוּטֶ֑ינָה וְחַסְדִּ֞י מֵאִתֵּ֣ךְ לֹא־יָמ֗וּשׁ וּבְרִ֤ית שְׁלוֹמִי֙ לֹ֣א תָמ֔וּט אָמַ֥ר מְרַחֲמֵ֖ךְ יְהֹוָֽה׃ {ס}
 
 
 For the mountains shall depart, and the hills be removed; but my faithful love shall not depart from thee, neither shall the covenant of my peace be removed, says the Lord that has mercy on thee.
@@ -12121,7 +12121,7 @@ Behold, I have created the smith that blows upon the fire of the coals, and that
 [https://torahapp.org/share/book/Isaiah/r/54:17](https://torahapp.org/share/book/Isaiah/r/54:17)
 
 
-כׇּל־כְּלִ֞י יוּצַ֤ר עָלַ֙יִךְ֙ לֹ֣א יִצְלָ֔ח וְכׇל־לָשׁ֛וֹן תָּקוּם־אִתָּ֥ךְ לַמִּשְׁפָּ֖ט תַּרְשִׁ֑יעִי זֹ֡את נַחֲלַת֩ עַבְדֵ֨י יְהֹוָ֧ה וְצִדְקָתָ֛ם מֵאִתִּ֖י נְאֻם־יְהֹוָֽה׃{ס}
+כׇּל־כְּלִ֞י יוּצַ֤ר עָלַ֙יִךְ֙ לֹ֣א יִצְלָ֔ח וְכׇל־לָשׁ֛וֹן תָּקוּם־אִתָּ֥ךְ לַמִּשְׁפָּ֖ט תַּרְשִׁ֑יעִי זֹ֡את נַחֲלַת֩ עַבְדֵ֨י יְהֹוָ֧ה וְצִדְקָתָ֛ם מֵאִתִּ֖י נְאֻם־יְהֹוָֽה׃ {ס}
 
 
 No weapon that is formed against thee shall prosper; and every tongue that shall rise against thee in judgment thou shalt condemn. This is the heritage of the servants of the Lord and the recompense of their righteousness appointed by me, says the Lord.
@@ -12179,7 +12179,7 @@ Behold, I have made him a witness to the peoples, a leader and commander of nati
 [https://torahapp.org/share/book/Isaiah/r/55:5](https://torahapp.org/share/book/Isaiah/r/55:5)
 
 
-הֵ֣ן גּ֤וֹי לֹֽא־תֵדַע֙ תִּקְרָ֔א וְג֥וֹי לֹֽא־יְדָע֖וּךָ אֵלֶ֣יךָ יָר֑וּצוּ לְמַ֙עַן֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ וְלִקְד֥וֹשׁ יִשְׂרָאֵ֖ל כִּ֥י פֵאֲרָֽךְ׃{ס}
+הֵ֣ן גּ֤וֹי לֹֽא־תֵדַע֙ תִּקְרָ֔א וְג֥וֹי לֹֽא־יְדָע֖וּךָ אֵלֶ֣יךָ יָר֑וּצוּ לְמַ֙עַן֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ וְלִקְד֥וֹשׁ יִשְׂרָאֵ֖ל כִּ֥י פֵאֲרָֽךְ׃ {ס}
 
 
 Behold, thou shalt call a nation that thou knowst not, and nations that knew not thee shall run to thee, because of the Lord thy God, and for the Holy One of Yisra᾽el; for he has glorified thee.
@@ -12267,7 +12267,7 @@ For you shall go out with joy, and be led forth with peace: the mountains and th
 [https://torahapp.org/share/book/Isaiah/r/55:13](https://torahapp.org/share/book/Isaiah/r/55:13)
 
 
-תַּ֤חַת הַֽנַּעֲצוּץ֙ יַעֲלֶ֣ה בְר֔וֹשׁ (תחת) [וְתַ֥חַת] הַסִּרְפַּ֖ד יַעֲלֶ֣ה הֲדַ֑ס וְהָיָ֤ה לַֽיהֹוָה֙ לְשֵׁ֔ם לְא֥וֹת עוֹלָ֖ם לֹ֥א יִכָּרֵֽת׃{פ}
+תַּ֤חַת הַֽנַּעֲצוּץ֙ יַעֲלֶ֣ה בְר֔וֹשׁ (תחת) [וְתַ֥חַת] הַסִּרְפַּ֖ד יַעֲלֶ֣ה הֲדַ֑ס וְהָיָ֤ה לַֽיהֹוָה֙ לְשֵׁ֔ם לְא֥וֹת עוֹלָ֖ם לֹ֥א יִכָּרֵֽת׃ {פ}
 
 
 Instead of the thorn shall the cypress come up, and instead of the nettle shall the myrtle tree come up: and it shall be to the Lord for a name, for an everlasting sign that shall not be cut off.
@@ -12292,7 +12292,7 @@ Thus says the Lord, Keep judgment, and do justice: for my salvation is near to c
 [https://torahapp.org/share/book/Isaiah/r/56:2](https://torahapp.org/share/book/Isaiah/r/56:2)
 
 
-אַשְׁרֵ֤י אֱנוֹשׁ֙ יַֽעֲשֶׂה־זֹּ֔את וּבֶן־אָדָ֖ם יַחֲזִ֣יק בָּ֑הּ שֹׁמֵ֤ר שַׁבָּת֙ מֵֽחַלְּל֔וֹ וְשֹׁמֵ֥ר יָד֖וֹ מֵעֲשׂ֥וֹת כׇּל־רָֽע׃{ס}
+אַשְׁרֵ֤י אֱנוֹשׁ֙ יַֽעֲשֶׂה־זֹּ֔את וּבֶן־אָדָ֖ם יַחֲזִ֣יק בָּ֑הּ שֹׁמֵ֤ר שַׁבָּת֙ מֵֽחַלְּל֔וֹ וְשֹׁמֵ֥ר יָד֖וֹ מֵעֲשׂ֥וֹת כׇּל־רָֽע׃ {ס}
 
 
 Happy is the man that does this, and the son of man that lays hold on it; that keeps the Sabbath and does not profane it, and keeps his hand from doing any evil.
@@ -12303,7 +12303,7 @@ Happy is the man that does this, and the son of man that lays hold on it; that k
 [https://torahapp.org/share/book/Isaiah/r/56:3](https://torahapp.org/share/book/Isaiah/r/56:3)
 
 
-וְאַל־יֹאמַ֣ר בֶּן־הַנֵּכָ֗ר הַנִּלְוָ֤ה אֶל־יְהֹוָה֙ לֵאמֹ֔ר הַבְדֵּ֧ל יַבְדִּילַ֛נִי יְהֹוָ֖ה מֵעַ֣ל עַמּ֑וֹ וְאַל־יֹאמַר֙ הַסָּרִ֔יס הֵ֥ן אֲנִ֖י עֵ֥ץ יָבֵֽשׁ׃{פ}
+וְאַל־יֹאמַ֣ר בֶּן־הַנֵּכָ֗ר הַנִּלְוָ֤ה אֶל־יְהֹוָה֙ לֵאמֹ֔ר הַבְדֵּ֧ל יַבְדִּילַ֛נִי יְהֹוָ֖ה מֵעַ֣ל עַמּ֑וֹ וְאַל־יֹאמַר֙ הַסָּרִ֔יס הֵ֥ן אֲנִ֖י עֵ֥ץ יָבֵֽשׁ׃ {פ}
 
 
 Neither let the son of the stranger, that has joined himself to the Lord, speak, saying, The Lord shall surely separate me from his people: neither let the eunuch say, Behold, I am a dry tree.
@@ -12314,7 +12314,7 @@ Neither let the son of the stranger, that has joined himself to the Lord, speak,
 [https://torahapp.org/share/book/Isaiah/r/56:4](https://torahapp.org/share/book/Isaiah/r/56:4)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה לַסָּֽרִיסִים֙ אֲשֶׁ֤ר יִשְׁמְרוּ֙ אֶת־שַׁבְּתוֹתַ֔י וּבָחֲר֖וּ בַּאֲשֶׁ֣ר חָפָ֑צְתִּי וּמַחֲזִיקִ֖ים בִּבְרִיתִֽי׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה לַסָּֽרִיסִים֙ אֲשֶׁ֤ר יִשְׁמְרוּ֙ אֶת־שַׁבְּתוֹתַ֔י וּבָחֲר֖וּ בַּאֲשֶׁ֣ר חָפָ֑צְתִּי וּמַחֲזִיקִ֖ים בִּבְרִיתִֽי׃
 
 
 For thus says the Lord to the eunuchs that keep my sabbaths, and choose the things that please me, and take hold of my covenant;
@@ -12325,7 +12325,7 @@ For thus says the Lord to the eunuchs that keep my sabbaths, and choose the thin
 [https://torahapp.org/share/book/Isaiah/r/56:5](https://torahapp.org/share/book/Isaiah/r/56:5)
 
 
-וְנָתַתִּ֨י לָהֶ֜ם בְּבֵיתִ֤י וּבְחֽוֹמֹתַי֙ יָ֣ד וָשֵׁ֔ם ט֖וֹב מִבָּנִ֣ים וּמִבָּנ֑וֹת שֵׁ֤ם עוֹלָם֙ אֶתֶּן־ל֔וֹ אֲשֶׁ֖ר לֹ֥א יִכָּרֵֽת׃{ס}
+וְנָתַתִּ֨י לָהֶ֜ם בְּבֵיתִ֤י וּבְחֽוֹמֹתַי֙ יָ֣ד וָשֵׁ֔ם ט֖וֹב מִבָּנִ֣ים וּמִבָּנ֑וֹת שֵׁ֤ם עוֹלָם֙ אֶתֶּן־ל֔וֹ אֲשֶׁ֖ר לֹ֥א יִכָּרֵֽת׃ {ס}
 
 
 And to them will I give in my house and within my walls a memorial better than sons and daughters: I will give them an everlasting name, that shall not be cut off.
@@ -12369,7 +12369,7 @@ The Lord God who gathers the outcasts of Yisra᾽el says, Yet will I gather othe
 [https://torahapp.org/share/book/Isaiah/r/56:9](https://torahapp.org/share/book/Isaiah/r/56:9)
 
 
-כֹּ֖ל חַיְת֣וֹ שָׂדָ֑י אֵתָ֕יוּ לֶאֱכֹ֥ל כׇּל־חַיְת֖וֹ בַּיָּֽעַר׃{פ}
+כֹּ֖ל חַיְת֣וֹ שָׂדָ֑י אֵתָ֕יוּ לֶאֱכֹ֥ל כׇּל־חַיְת֖וֹ בַּיָּֽעַר׃ {פ}
 
 
 All you beasts of the field, come into the forest, to devour all the beasts thereof.
@@ -12427,7 +12427,7 @@ The righteous perishes, and no man lays it to heart: and merciful men are taken 
 [https://torahapp.org/share/book/Isaiah/r/57:2](https://torahapp.org/share/book/Isaiah/r/57:2)
 
 
-יָב֣וֹא שָׁל֔וֹם יָנ֖וּחוּ עַל־מִשְׁכְּבוֹתָ֑ם הֹלֵ֖ךְ נְכֹחֽוֹ׃{ס}
+יָב֣וֹא שָׁל֔וֹם יָנ֖וּחוּ עַל־מִשְׁכְּבוֹתָ֑ם הֹלֵ֖ךְ נְכֹחֽוֹ׃ {ס}
 
 
 He that walks in his uprightness, shall enter in peace to them that rest in their graves.
@@ -12559,7 +12559,7 @@ When thou criest, let thy collection of idols deliver thee; but the wind shall c
 [https://torahapp.org/share/book/Isaiah/r/57:14](https://torahapp.org/share/book/Isaiah/r/57:14)
 
 
-וְאָמַ֥ר סֹֽלּוּ־סֹ֖לּוּ פַּנּוּ־דָ֑רֶךְ הָרִ֥ימוּ מִכְשׁ֖וֹל מִדֶּ֥רֶךְ עַמִּֽי׃{ס}
+וְאָמַ֥ר סֹֽלּוּ־סֹ֖לּוּ פַּנּוּ־דָ֑רֶךְ הָרִ֥ימוּ מִכְשׁ֖וֹל מִדֶּ֥רֶךְ עַמִּֽי׃ {ס}
 
 
 And one shall say, Bank up, build up, prepare the way, take up the stumblingblock out of the way of my people.
@@ -12614,7 +12614,7 @@ I have seen his ways, and will heal him: I will lead him also, and bestow comfor
 [https://torahapp.org/share/book/Isaiah/r/57:19](https://torahapp.org/share/book/Isaiah/r/57:19)
 
 
-בּוֹרֵ֖א (נוב) [נִ֣יב] שְׂפָתָ֑יִם שָׁל֨וֹם׀שָׁל֜וֹם לָרָח֧וֹק וְלַקָּר֛וֹב אָמַ֥ר יְהֹוָ֖ה וּרְפָאתִֽיו׃
+בּוֹרֵ֖א (נוב) [נִ֣יב] שְׂפָתָ֑יִם שָׁל֨וֹם ׀ שָׁל֜וֹם לָרָח֧וֹק וְלַקָּר֛וֹב אָמַ֥ר יְהֹוָ֖ה וּרְפָאתִֽיו׃
 
 
 I will create a new expression of the lips: Peace, peace, both for far and near, says the Lord. And I will heal him.
@@ -12636,7 +12636,7 @@ But the wicked are like the troubled sea, which cannot be still, and whose water
 [https://torahapp.org/share/book/Isaiah/r/57:21](https://torahapp.org/share/book/Isaiah/r/57:21)
 
 
-אֵ֣ין שָׁל֔וֹם אָמַ֥ר אֱלֹהַ֖י לָרְשָׁעִֽים׃{פ}
+אֵ֣ין שָׁל֔וֹם אָמַ֥ר אֱלֹהַ֖י לָרְשָׁעִֽים׃ {פ}
 
 
 There will be no peace, says my God, for the wicked.
@@ -12793,7 +12793,7 @@ If thou restrain thy foot because of the sabbath, from pursuing thy business on 
 [https://torahapp.org/share/book/Isaiah/r/58:14](https://torahapp.org/share/book/Isaiah/r/58:14)
 
 
-אָ֗ז תִּתְעַנַּג֙ עַל־יְהֹוָ֔ה וְהִרְכַּבְתִּ֖יךָ עַל־[בָּ֣מֳתֵי] (במותי) אָ֑רֶץ וְהַאֲכַלְתִּ֗יךָ נַחֲלַת֙ יַעֲקֹ֣ב אָבִ֔יךָ כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃{פ}
+אָ֗ז תִּתְעַנַּג֙ עַל־יְהֹוָ֔ה וְהִרְכַּבְתִּ֖יךָ עַל־[בָּ֣מֳתֵי] (במותי) אָ֑רֶץ וְהַאֲכַלְתִּ֗יךָ נַחֲלַת֙ יַעֲקֹ֣ב אָבִ֔יךָ כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}
 
 
 then shalt thou delight thyself in the Lord; and I will cause thee to ride upon the high places of the earth, and feed thee with the heritage of Ya῾aqov thy father: for the mouth of the Lord has spoken it.
@@ -12950,7 +12950,7 @@ in transgressing and denying the Lord, and departing away from our God, speaking
 [https://torahapp.org/share/book/Isaiah/r/59:14](https://torahapp.org/share/book/Isaiah/r/59:14)
 
 
-וְהֻסַּ֤ג אָחוֹר֙ מִשְׁפָּ֔ט וּצְדָקָ֖ה מֵרָח֣וֹק תַּעֲמֹ֑ד כִּֽי־כָשְׁלָ֤ה בָֽרְחוֹב֙ אֱמֶ֔ת וּנְכֹחָ֖ה לֹא־תוּכַ֥ל לָבֽוֹא׃{ס}
+וְהֻסַּ֤ג אָחוֹר֙ מִשְׁפָּ֔ט וּצְדָקָ֖ה מֵרָח֣וֹק תַּעֲמֹ֑ד כִּֽי־כָשְׁלָ֤ה בָֽרְחוֹב֙ אֱמֶ֔ת וּנְכֹחָ֖ה לֹא־תוּכַ֥ל לָבֽוֹא׃ {ס}
 
 
 And judgment is turned away backwards, and justice stands afar off: for truth is fallen in the street and upright dealing cannot enter.
@@ -13027,7 +13027,7 @@ But to Żiyyon a redeemer shall come, and to them that turn from transgression i
 [https://torahapp.org/share/book/Isaiah/r/59:21](https://torahapp.org/share/book/Isaiah/r/59:21)
 
 
-וַאֲנִ֗י זֹ֣את בְּרִיתִ֤י אוֹתָם֙ אָמַ֣ר יְהֹוָ֔ה רוּחִי֙ אֲשֶׁ֣ר עָלֶ֔יךָ וּדְבָרַ֖י אֲשֶׁר־שַׂ֣מְתִּֽי בְּפִ֑יךָ לֹֽא־יָמ֡וּשׁוּ מִפִּ֩יךָ֩ וּמִפִּ֨י זַרְעֲךָ֜ וּמִפִּ֨י זֶ֤רַע זַרְעֲךָ֙ אָמַ֣ר יְהֹוָ֔ה מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃{ס}
+וַאֲנִ֗י זֹ֣את בְּרִיתִ֤י אוֹתָם֙ אָמַ֣ר יְהֹוָ֔ה רוּחִי֙ אֲשֶׁ֣ר עָלֶ֔יךָ וּדְבָרַ֖י אֲשֶׁר־שַׂ֣מְתִּֽי בְּפִ֑יךָ לֹֽא־יָמ֡וּשׁוּ מִפִּ֩יךָ֩ וּמִפִּ֨י זַרְעֲךָ֜ וּמִפִּ֨י זֶ֤רַע זַרְעֲךָ֙ אָמַ֣ר יְהֹוָ֔ה מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃ {ס}
 
 
 As for me, this is my covenant with them, says the Lord; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed, says the Lord, from henceforth and for ever.
@@ -13129,7 +13129,7 @@ Who are these that fly as a cloud, and as the doves to their windows?
 [https://torahapp.org/share/book/Isaiah/r/60:9](https://torahapp.org/share/book/Isaiah/r/60:9)
 
 
-כִּי־לִ֣י**׀** אִיִּ֣ים יְקַוּ֗וּ וׇאֳנִיּ֤וֹת תַּרְשִׁישׁ֙ בָּרִ֣אשֹׁנָ֔ה לְהָבִ֤יא בָנַ֙יִךְ֙ מֵרָח֔וֹק כַּסְפָּ֥ם וּזְהָבָ֖ם אִתָּ֑ם לְשֵׁם֙ יְהֹוָ֣ה אֱלֹהַ֔יִךְ וְלִקְד֥וֹשׁ יִשְׂרָאֵ֖ל כִּ֥י פֵאֲרָֽךְ׃
+כִּי־לִ֣י **׀** אִיִּ֣ים יְקַוּ֗וּ וׇאֳנִיּ֤וֹת תַּרְשִׁישׁ֙ בָּרִ֣אשֹׁנָ֔ה לְהָבִ֤יא בָנַ֙יִךְ֙ מֵרָח֔וֹק כַּסְפָּ֥ם וּזְהָבָ֖ם אִתָּ֑ם לְשֵׁם֙ יְהֹוָ֣ה אֱלֹהַ֔יִךְ וְלִקְד֥וֹשׁ יִשְׂרָאֵ֖ל כִּ֥י פֵאֲרָֽךְ׃
 
 
 Surely the isles shall wait for me, and the ships of Tarshish first, to bring thy sons from far, their silver and their gold with them, to the name of the Lord thy God, and to the Holy One of Yisra᾽el, because he has glorified thee.
@@ -13272,7 +13272,7 @@ Thy people also shall be all righteous: they shall inherit the land for ever; th
 [https://torahapp.org/share/book/Isaiah/r/60:22](https://torahapp.org/share/book/Isaiah/r/60:22)
 
 
-הַקָּטֹן֙ יִהְיֶ֣ה לָאֶ֔לֶף וְהַצָּעִ֖יר לְג֣וֹי עָצ֑וּם אֲנִ֥י יְהֹוָ֖ה בְּעִתָּ֥הּ אֲחִישֶֽׁנָּה׃{ס}
+הַקָּטֹן֙ יִהְיֶ֣ה לָאֶ֔לֶף וְהַצָּעִ֖יר לְג֣וֹי עָצ֑וּם אֲנִ֥י יְהֹוָ֖ה בְּעִתָּ֥הּ אֲחִישֶֽׁנָּה׃ {ס}
 
 
 The least one shall become a thousand, and the smallest one a strong nation: I the Lord will hasten it in its time.
@@ -13308,7 +13308,7 @@ to proclaim an acceptable year of the Lord, and a day of vengeance of our God; t
 [https://torahapp.org/share/book/Isaiah/r/61:3](https://torahapp.org/share/book/Isaiah/r/61:3)
 
 
-לָשׂ֣וּם**׀** לַאֲבֵלֵ֣י צִיּ֗וֹן לָתֵת֩ לָהֶ֨ם פְּאֵ֜ר תַּ֣חַת אֵ֗פֶר שֶׁ֤מֶן שָׂשׂוֹן֙ תַּ֣חַת אֵ֔בֶל מַעֲטֵ֣ה תְהִלָּ֔ה תַּ֖חַת ר֣וּחַ כֵּהָ֑ה וְקֹרָ֤א לָהֶם֙ אֵילֵ֣י הַצֶּ֔דֶק מַטַּ֥ע יְהֹוָ֖ה לְהִתְפָּאֵֽר׃
+לָשׂ֣וּם **׀** לַאֲבֵלֵ֣י צִיּ֗וֹן לָתֵת֩ לָהֶ֨ם פְּאֵ֜ר תַּ֣חַת אֵ֗פֶר שֶׁ֤מֶן שָׂשׂוֹן֙ תַּ֣חַת אֵ֔בֶל מַעֲטֵ֣ה תְהִלָּ֔ה תַּ֖חַת ר֣וּחַ כֵּהָ֑ה וְקֹרָ֤א לָהֶם֙ אֵילֵ֣י הַצֶּ֔דֶק מַטַּ֥ע יְהֹוָ֖ה לְהִתְפָּאֵֽר׃
 
 
 to appoint to those who mourn in Żiyyon, to give to them a garland instead of ashes, the oil of joy instead of mourning, the garment of praise instead of the spirit of heav­iness, that they might be called trees of righteousness, the planting of the Lord, that he might be glorified.
@@ -13374,7 +13374,7 @@ For I the Lord love judgment, I hate robbery with burnt offerings; and I will gi
 [https://torahapp.org/share/book/Isaiah/r/61:9](https://torahapp.org/share/book/Isaiah/r/61:9)
 
 
-וְנוֹדַ֤ע בַּגּוֹיִם֙ זַרְעָ֔ם וְצֶאֱצָאֵיהֶ֖ם בְּת֣וֹךְ הָעַמִּ֑ים כׇּל־רֹֽאֵיהֶם֙ יַכִּיר֔וּם כִּ֛י הֵ֥ם זֶ֖רַע בֵּרַ֥ךְ יְהֹוָֽה׃{פ}
+וְנוֹדַ֤ע בַּגּוֹיִם֙ זַרְעָ֔ם וְצֶאֱצָאֵיהֶ֖ם בְּת֣וֹךְ הָעַמִּ֑ים כׇּל־רֹֽאֵיהֶם֙ יַכִּיר֔וּם כִּ֛י הֵ֥ם זֶ֖רַע בֵּרַ֥ךְ יְהֹוָֽה׃ {פ}
 
 
 And their seed shall be known among the nations, and their off­spring among the peoples: all that see them shall acknowledge them, that they are the seed which the Lord has blessed.
@@ -13396,7 +13396,7 @@ I will greatly rejoice in the Lord, my soul shall be joyful in my God; for he ha
 [https://torahapp.org/share/book/Isaiah/r/61:11](https://torahapp.org/share/book/Isaiah/r/61:11)
 
 
-כִּ֤י כָאָ֙רֶץ֙ תּוֹצִ֣יא צִמְחָ֔הּ וּכְגַנָּ֖ה זֵרוּעֶ֣יהָ תַצְמִ֑יחַ כֵּ֣ן**׀** אֲדֹנָ֣י יֱהֹוִ֗ה יַצְמִ֤יחַ צְדָקָה֙ וּתְהִלָּ֔ה נֶ֖גֶד כׇּל־הַגּוֹיִֽם׃
+כִּ֤י כָאָ֙רֶץ֙ תּוֹצִ֣יא צִמְחָ֔הּ וּכְגַנָּ֖ה זֵרוּעֶ֣יהָ תַצְמִ֑יחַ כֵּ֣ן **׀** אֲדֹנָ֣י יֱהֹוִ֗ה יַצְמִ֤יחַ צְדָקָה֙ וּתְהִלָּ֔ה נֶ֖גֶד כׇּל־הַגּוֹיִֽם׃
 
 
 For as the earth brings forth her growth, and as the garden causes the things that are sown in it to spring forth; so the Lord God will cause righteousness and praise to spring forth before all the nations.
@@ -13498,7 +13498,7 @@ The Lord has sworn by his right hand, and by the arm of his strength, Surely I w
 [https://torahapp.org/share/book/Isaiah/r/62:9](https://torahapp.org/share/book/Isaiah/r/62:9)
 
 
-כִּ֤י מְאַסְפָיו֙ יֹאכְלֻ֔הוּ וְהִֽלְל֖וּ אֶת־יְהֹוָ֑ה וּמְקַבְּצָ֥יו יִשְׁתֻּ֖הוּ בְּחַצְר֥וֹת קׇדְשִֽׁי׃{ס}
+כִּ֤י מְאַסְפָיו֙ יֹאכְלֻ֔הוּ וְהִֽלְל֖וּ אֶת־יְהֹוָ֑ה וּמְקַבְּצָ֥יו יִשְׁתֻּ֖הוּ בְּחַצְר֥וֹת קׇדְשִֽׁי׃ {ס}
 
 
 but they that have gathered it shall eat it, and praise the Lord; and they that have brought it together shall drink it in the courts of my sanctuary.
@@ -13531,7 +13531,7 @@ Behold, the Lord has proclaimed to the end of the world, Say to the daughter of 
 [https://torahapp.org/share/book/Isaiah/r/62:12](https://torahapp.org/share/book/Isaiah/r/62:12)
 
 
-וְקָרְא֥וּ לָהֶ֛ם עַם־הַקֹּ֖דֶשׁ גְּאוּלֵ֣י יְהֹוָ֑ה וְלָךְ֙ יִקָּרֵ֣א דְרוּשָׁ֔ה עִ֖יר לֹ֥א נֶעֱזָֽבָה׃{ס}
+וְקָרְא֥וּ לָהֶ֛ם עַם־הַקֹּ֖דֶשׁ גְּאוּלֵ֣י יְהֹוָ֑ה וְלָךְ֙ יִקָּרֵ֣א דְרוּשָׁ֔ה עִ֖יר לֹ֥א נֶעֱזָֽבָה׃ {ס}
 
 
 And they shall call them, The holy people, The redeemed of the Lord: and thou shalt be called, Derusha (Sought out,) a city not forsaken.
@@ -13545,7 +13545,7 @@ And they shall call them, The holy people, The redeemed of the Lord: and thou sh
 [https://torahapp.org/share/book/Isaiah/r/63:1](https://torahapp.org/share/book/Isaiah/r/63:1)
 
 
-מִי־זֶ֣ה**׀** בָּ֣א מֵאֱד֗וֹם חֲמ֤וּץ בְּגָדִים֙ מִבׇּצְרָ֔ה זֶ֚ה הָד֣וּר בִּלְבוּשׁ֔וֹ צֹעֶ֖ה בְּרֹ֣ב כֹּח֑וֹ אֲנִ֛י מְדַבֵּ֥ר בִּצְדָקָ֖ה רַ֥ב לְהוֹשִֽׁיעַ׃
+מִי־זֶ֣ה **׀** בָּ֣א מֵאֱד֗וֹם חֲמ֤וּץ בְּגָדִים֙ מִבׇּצְרָ֔ה זֶ֚ה הָד֣וּר בִּלְבוּשׁ֔וֹ צֹעֶ֖ה בְּרֹ֣ב כֹּח֑וֹ אֲנִ֛י מְדַבֵּ֥ר בִּצְדָקָ֖ה רַ֥ב לְהוֹשִֽׁיעַ׃
 
 
 Who is this that comes from Edom, with crimsoned garments from Bożra? this one that is glorious in his apparel, striding in the greatness of his strength? I that speak in righteousness, mighty to save.
@@ -13567,7 +13567,7 @@ Why is thy apparel red, and thy garments like his that treads in the winepress?
 [https://torahapp.org/share/book/Isaiah/r/63:3](https://torahapp.org/share/book/Isaiah/r/63:3)
 
 
-פּוּרָ֣ה**׀** דָּרַ֣כְתִּי לְבַדִּ֗י וּמֵֽעַמִּים֙ אֵֽין־אִ֣ישׁ אִתִּ֔י וְאֶדְרְכֵ֣ם בְּאַפִּ֔י וְאֶרְמְסֵ֖ם בַּחֲמָתִ֑י וְיֵ֤ז נִצְחָם֙ עַל־בְּגָדַ֔י וְכׇל־מַלְבּוּשַׁ֖י אֶגְאָֽלְתִּי׃
+פּוּרָ֣ה **׀** דָּרַ֣כְתִּי לְבַדִּ֗י וּמֵֽעַמִּים֙ אֵֽין־אִ֣ישׁ אִתִּ֔י וְאֶדְרְכֵ֣ם בְּאַפִּ֔י וְאֶרְמְסֵ֖ם בַּחֲמָתִ֑י וְיֵ֤ז נִצְחָם֙ עַל־בְּגָדַ֔י וְכׇל־מַלְבּוּשַׁ֖י אֶגְאָֽלְתִּי׃
 
 
 I have trodden the winepress alone; and of the peoples there was none with me: for I have trodden them in my anger, and trampled them in my fury; and their blood was sprinkled upon my garments, and I have stained all my raiment.
@@ -13600,7 +13600,7 @@ And I looked and there was none to help; and I gazed astonished but there was no
 [https://torahapp.org/share/book/Isaiah/r/63:6](https://torahapp.org/share/book/Isaiah/r/63:6)
 
 
-וְאָב֤וּס עַמִּים֙ בְּאַפִּ֔י וַאֲשַׁכְּרֵ֖ם בַּחֲמָתִ֑י וְאוֹרִ֥יד לָאָ֖רֶץ נִצְחָֽם׃{ס}
+וְאָב֤וּס עַמִּים֙ בְּאַפִּ֔י וַאֲשַׁכְּרֵ֖ם בַּחֲמָתִ֑י וְאוֹרִ֥יד לָאָ֖רֶץ נִצְחָֽם׃ {ס}
 
 
 And I trod down peoples in my anger, and made them drunk with my fury, and I poured out their lifeblood on the earth:
@@ -13611,7 +13611,7 @@ And I trod down peoples in my anger, and made them drunk with my fury, and I pou
 [https://torahapp.org/share/book/Isaiah/r/63:7](https://torahapp.org/share/book/Isaiah/r/63:7)
 
 
-חַֽסְדֵ֨י יְהֹוָ֤ה׀אַזְכִּיר֙ תְּהִלֹּ֣ת יְהֹוָ֔ה כְּעַ֕ל כֹּ֥ל אֲשֶׁר־גְּמָלָ֖נוּ יְהֹוָ֑ה וְרַב־טוּב֙ לְבֵ֣ית יִשְׂרָאֵ֔ל אֲשֶׁר־גְּמָלָ֥ם כְּֽרַחֲמָ֖יו וּכְרֹ֥ב חֲסָדָֽיו׃
+חַֽסְדֵ֨י יְהֹוָ֤ה ׀ אַזְכִּיר֙ תְּהִלֹּ֣ת יְהֹוָ֔ה כְּעַ֕ל כֹּ֥ל אֲשֶׁר־גְּמָלָ֖נוּ יְהֹוָ֑ה וְרַב־טוּב֙ לְבֵ֣ית יִשְׂרָאֵ֔ל אֲשֶׁר־גְּמָלָ֥ם כְּֽרַחֲמָ֖יו וּכְרֹ֥ב חֲסָדָֽיו׃
 
 
 I will mention the acts of the Lord’s faithful love, and the praises of the Lord, according to all that the Lord has bestowed on us, and the great goodness toward the house of Yisra᾽el which he has bestowed on them according to his mercies, and according to the abundance of his faithful love.
@@ -13633,7 +13633,7 @@ For he said, Surely they are my people, children that will not lie: so he was th
 [https://torahapp.org/share/book/Isaiah/r/63:9](https://torahapp.org/share/book/Isaiah/r/63:9)
 
 
-בְּֽכׇל־צָרָתָ֣ם**׀** (לא) [ל֣וֹ] צָ֗ר וּמַלְאַ֤ךְ פָּנָיו֙ הוֹשִׁיעָ֔ם בְּאַהֲבָת֥וֹ וּבְחֶמְלָת֖וֹ ה֣וּא גְאָלָ֑ם וַֽיְנַטְּלֵ֥ם וַֽיְנַשְּׂאֵ֖ם כׇּל־יְמֵ֥י עוֹלָֽם׃
+בְּֽכׇל־צָרָתָ֣ם **׀** (לא) [ל֣וֹ] צָ֗ר וּמַלְאַ֤ךְ פָּנָיו֙ הוֹשִׁיעָ֔ם בְּאַהֲבָת֥וֹ וּבְחֶמְלָת֖וֹ ה֣וּא גְאָלָ֑ם וַֽיְנַטְּלֵ֥ם וַֽיְנַשְּׂאֵ֖ם כׇּל־יְמֵ֥י עוֹלָֽם׃
 
 
 In all their affliction he was afflicted, and the angel of his presence saved them: in his love and in his pity he redeemed them; and he bore them, and carried them all the days of old.
@@ -13655,7 +13655,7 @@ But they rebelled, and vexed his holy spirit: therefore he was turned to be thei
 [https://torahapp.org/share/book/Isaiah/r/63:11](https://torahapp.org/share/book/Isaiah/r/63:11)
 
 
-וַיִּזְכֹּ֥ר יְמֵֽי־עוֹלָ֖ם מֹשֶׁ֣ה עַמּ֑וֹ אַיֵּ֣ה**׀** הַֽמַּעֲלֵ֣ם מִיָּ֗ם אֵ֚ת רֹעֵ֣י צֹאנ֔וֹ אַיֵּ֛ה הַשָּׂ֥ם בְּקִרְבּ֖וֹ אֶת־ר֥וּחַ קׇדְשֽׁוֹ׃
+וַיִּזְכֹּ֥ר יְמֵֽי־עוֹלָ֖ם מֹשֶׁ֣ה עַמּ֑וֹ אַיֵּ֣ה **׀** הַֽמַּעֲלֵ֣ם מִיָּ֗ם אֵ֚ת רֹעֵ֣י צֹאנ֔וֹ אַיֵּ֛ה הַשָּׂ֥ם בְּקִרְבּ֖וֹ אֶת־ר֥וּחַ קׇדְשֽׁוֹ׃
 
 
 Then he remembered the days of old, Moshe, and his people saying, Where is he that brought them up out of the sea with the shepherds of his flock? where is he that put his holy spirit within him?
@@ -13768,7 +13768,7 @@ As when fire kindles brushwood, as when fire causes the water to bubble up; to m
 [https://torahapp.org/share/book/Isaiah/r/64:2](https://torahapp.org/share/book/Isaiah/r/64:2)
 
 
-בַּעֲשׂוֹתְךָ֥ נוֹרָא֖וֹת לֹ֣א נְקַוֶּ֑ה יָרַ֕דְתָּ מִפָּנֶ֖יךָ הָרִ֥ים נָזֹֽלּוּ׃{ס}
+בַּעֲשׂוֹתְךָ֥ נוֹרָא֖וֹת לֹ֣א נְקַוֶּ֑ה יָרַ֕דְתָּ מִפָּנֶ֖יךָ הָרִ֥ים נָזֹֽלּוּ׃ {ס}
 
 
 When Thou didst terrible things which we looked not for; when Thou didst come down, the mountains flowed down at Thy presence.
@@ -13867,7 +13867,7 @@ Our holy and our beautiful house, where our fathers praised Thee, is burnt with 
 [https://torahapp.org/share/book/Isaiah/r/64:11](https://torahapp.org/share/book/Isaiah/r/64:11)
 
 
-הַעַל־אֵ֥לֶּה תִתְאַפַּ֖ק יְהֹוָ֑ה תֶּחֱשֶׁ֥ה וּתְעַנֵּ֖נוּ עַד־מְאֹֽד׃{פ}
+הַעַל־אֵ֥לֶּה תִתְאַפַּ֖ק יְהֹוָ֑ה תֶּחֱשֶׁ֥ה וּתְעַנֵּ֖נוּ עַד־מְאֹֽד׃ {פ}
 
 
 Wilt Thou restrain Thyself at these things, O Lord? wilt Thou hold Thy peace, and afflict us so very greatly?
@@ -13947,7 +13947,7 @@ Behold, it is written before me: I will not keep silence, but will repay,
 [https://torahapp.org/share/book/Isaiah/r/65:7](https://torahapp.org/share/book/Isaiah/r/65:7)
 
 
-עֲ֠וֺנֹֽתֵיכֶ֠ם וַעֲוֺנֹ֨ת אֲבוֹתֵיכֶ֤ם יַחְדָּו֙ אָמַ֣ר יְהֹוָ֔ה אֲשֶׁ֤ר קִטְּרוּ֙ עַל־הֶ֣הָרִ֔ים וְעַל־הַגְּבָע֖וֹת חֵרְפ֑וּנִי וּמַדֹּתִ֧י פְעֻלָּתָ֛ם רִאשֹׁנָ֖ה (על) [אֶל־]חֵיקָֽם׃{ס}
+עֲ֠וֺנֹֽתֵיכֶ֠ם וַעֲוֺנֹ֨ת אֲבוֹתֵיכֶ֤ם יַחְדָּו֙ אָמַ֣ר יְהֹוָ֔ה אֲשֶׁ֤ר קִטְּרוּ֙ עַל־הֶ֣הָרִ֔ים וְעַל־הַגְּבָע֖וֹת חֵרְפ֑וּנִי וּמַדֹּתִ֧י פְעֻלָּתָ֛ם רִאשֹׁנָ֖ה (על) [אֶל־]חֵיקָֽם׃ {ס}
 
 
 indeed I will pay home into their bosoms your iniquities, and the iniquities of your fathers together, says the Lord, who burned incense on the mountains, and blasphemed me on the hills: therefore will I repay their former work in full measure into their bosom.
@@ -13958,7 +13958,7 @@ indeed I will pay home into their bosoms your iniquities, and the iniquities of 
 [https://torahapp.org/share/book/Isaiah/r/65:8](https://torahapp.org/share/book/Isaiah/r/65:8)
 
 
-כֹּ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה כַּאֲשֶׁ֨ר יִמָּצֵ֤א הַתִּירוֹשׁ֙ בָּֽאֶשְׁכּ֔וֹל וְאָמַר֙ אַל־תַּשְׁחִיתֵ֔הוּ כִּ֥י בְרָכָ֖ה בּ֑וֹ כֵּ֤ן אֶֽעֱשֶׂה֙ לְמַ֣עַן עֲבָדַ֔י לְבִלְתִּ֖י הַֽשְׁחִ֥ית הַכֹּֽל׃
+כֹּ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה כַּאֲשֶׁ֨ר יִמָּצֵ֤א הַתִּירוֹשׁ֙ בָּֽאֶשְׁכּ֔וֹל וְאָמַר֙ אַל־תַּשְׁחִיתֵ֔הוּ כִּ֥י בְרָכָ֖ה בּ֑וֹ כֵּ֤ן אֶֽעֱשֶׂה֙ לְמַ֣עַן עֲבָדַ֔י לְבִלְתִּ֖י הַֽשְׁחִ֥ית הַכֹּֽל׃
 
 
 Thus says the Lord, As the wine is found in the cluster, and one says, Destroy it not; for a blessing is in it: so will I do for my servants’ sakes that I may not destroy them all.
@@ -14002,7 +14002,7 @@ But you that forsake the Lord that forget my holy mountain, that set out a table
 [https://torahapp.org/share/book/Isaiah/r/65:12](https://torahapp.org/share/book/Isaiah/r/65:12)
 
 
-וּמָנִ֨יתִי אֶתְכֶ֜ם לַחֶ֗רֶב וְכֻלְּכֶם֙ לַטֶּ֣בַח תִּכְרָ֔עוּ יַ֤עַן קָרָ֙אתִי֙ וְלֹ֣א עֲנִיתֶ֔ם דִּבַּ֖רְתִּי וְלֹ֣א שְׁמַעְתֶּ֑ם וַתַּעֲשׂ֤וּ הָרַע֙ בְּעֵינַ֔י וּבַאֲשֶׁ֥ר לֹֽא־חָפַ֖צְתִּי בְּחַרְתֶּֽם׃{פ}
+וּמָנִ֨יתִי אֶתְכֶ֜ם לַחֶ֗רֶב וְכֻלְּכֶם֙ לַטֶּ֣בַח תִּכְרָ֔עוּ יַ֤עַן קָרָ֙אתִי֙ וְלֹ֣א עֲנִיתֶ֔ם דִּבַּ֖רְתִּי וְלֹ֣א שְׁמַעְתֶּ֑ם וַתַּעֲשׂ֤וּ הָרַע֙ בְּעֵינַ֔י וּבַאֲשֶׁ֥ר לֹֽא־חָפַ֖צְתִּי בְּחַרְתֶּֽם׃ {פ}
 
 
 you will I destine for the sword, and you shall all bow down to the slaughter: because when I called, you did not answer; when I spoke, you did not hear; but did evil before my eyes, and did choose that in which I delighted not.
@@ -14013,7 +14013,7 @@ you will I destine for the sword, and you shall all bow down to the slaughter: b
 [https://torahapp.org/share/book/Isaiah/r/65:13](https://torahapp.org/share/book/Isaiah/r/65:13)
 
 
-לָכֵ֞ן כֹּה־אָמַ֣ר**׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנֵּ֨ה עֲבָדַ֤י׀יֹאכֵ֙לוּ֙ וְאַתֶּ֣ם תִּרְעָ֔בוּ הִנֵּ֧ה עֲבָדַ֛י יִשְׁתּ֖וּ וְאַתֶּ֣ם תִּצְמָ֑אוּ הִנֵּ֧ה עֲבָדַ֛י יִשְׂמָ֖חוּ וְאַתֶּ֥ם תֵּבֹֽשׁוּ׃
+לָכֵ֞ן כֹּה־אָמַ֣ר **׀** אֲדֹנָ֣י יֱהֹוִ֗ה הִנֵּ֨ה עֲבָדַ֤י ׀ יֹאכֵ֙לוּ֙ וְאַתֶּ֣ם תִּרְעָ֔בוּ הִנֵּ֧ה עֲבָדַ֛י יִשְׁתּ֖וּ וְאַתֶּ֣ם תִּצְמָ֑אוּ הִנֵּ֧ה עֲבָדַ֛י יִשְׂמָ֖חוּ וְאַתֶּ֥ם תֵּבֹֽשׁוּ׃
 
 
 Therefore thus says the Lord God, Behold, my servants shall eat, but you shall be hungry: behold, my servants shall drink, but you shall be thirsty: behold, my servants shall rejoice, but you shall be ashamed:
@@ -14145,7 +14145,7 @@ And it shall come to pass, that before they call, I will answer; and while they 
 [https://torahapp.org/share/book/Isaiah/r/65:25](https://torahapp.org/share/book/Isaiah/r/65:25)
 
 
-זְאֵ֨ב וְטָלֶ֜ה יִרְע֣וּ כְאֶחָ֗ד וְאַרְיֵה֙ כַּבָּקָ֣ר יֹאכַל־תֶּ֔בֶן וְנָחָ֖שׁ עָפָ֣ר לַחְמ֑וֹ לֹֽא־יָרֵ֧עוּ וְלֹֽא־יַשְׁחִ֛יתוּ בְּכׇל־הַ֥ר קׇדְשִׁ֖י אָמַ֥ר יְהֹוָֽה׃{ס}
+זְאֵ֨ב וְטָלֶ֜ה יִרְע֣וּ כְאֶחָ֗ד וְאַרְיֵה֙ כַּבָּקָ֣ר יֹאכַל־תֶּ֔בֶן וְנָחָ֖שׁ עָפָ֣ר לַחְמ֑וֹ לֹֽא־יָרֵ֧עוּ וְלֹֽא־יַשְׁחִ֛יתוּ בְּכׇל־הַ֥ר קׇדְשִׁ֖י אָמַ֥ר יְהֹוָֽה׃ {ס}
 
 
 The wolf and the lamb shall feed together, and the lion shall eat straw like the ox: and dust shall be the serpent’s food. They shall not hurt nor destroy in all my holy mountain, says the Lord.
@@ -14192,7 +14192,7 @@ He that kills an ox is like one who slays a man; that sacrifices a lamb, is like
 [https://torahapp.org/share/book/Isaiah/r/66:4](https://torahapp.org/share/book/Isaiah/r/66:4)
 
 
-גַּם־אֲנִ֞י אֶבְחַ֣ר בְּתַעֲלֻלֵיהֶ֗ם וּמְגֽוּרֹתָם֙ אָבִ֣יא לָהֶ֔ם יַ֤עַן קָרָ֙אתִי֙ וְאֵ֣ין עוֹנֶ֔ה דִּבַּ֖רְתִּי וְלֹ֣א שָׁמֵ֑עוּ וַיַּעֲשׂ֤וּ הָרַע֙ בְּעֵינַ֔י וּבַאֲשֶׁ֥ר לֹא־חָפַ֖צְתִּי בָּחָֽרוּ׃{ס}
+גַּם־אֲנִ֞י אֶבְחַ֣ר בְּתַעֲלֻלֵיהֶ֗ם וּמְגֽוּרֹתָם֙ אָבִ֣יא לָהֶ֔ם יַ֤עַן קָרָ֙אתִי֙ וְאֵ֣ין עוֹנֶ֔ה דִּבַּ֖רְתִּי וְלֹ֣א שָׁמֵ֑עוּ וַיַּעֲשׂ֤וּ הָרַע֙ בְּעֵינַ֔י וּבַאֲשֶׁ֥ר לֹא־חָפַ֖צְתִּי בָּחָֽרוּ׃ {ס}
 
 
 I also will choose torments for them, and will bring their fears upon them; because when I called, none did answer; when I spoke, they did not hear: but they did evil before my eyes, and chose that in which I delighted not.
@@ -14247,7 +14247,7 @@ Who has heard of such a thing? who has seen such things? Shall the earth be made
 [https://torahapp.org/share/book/Isaiah/r/66:9](https://torahapp.org/share/book/Isaiah/r/66:9)
 
 
-הַאֲנִ֥י אַשְׁבִּ֛יר וְלֹ֥א אוֹלִ֖יד יֹאמַ֣ר יְהֹוָ֑ה אִם־אֲנִ֧י הַמּוֹלִ֛יד וְעָצַ֖רְתִּי אָמַ֥ר אֱלֹהָֽיִךְ׃{ס}
+הַאֲנִ֥י אַשְׁבִּ֛יר וְלֹ֥א אוֹלִ֖יד יֹאמַ֣ר יְהֹוָ֑ה אִם־אֲנִ֧י הַמּוֹלִ֛יד וְעָצַ֖רְתִּי אָמַ֥ר אֱלֹהָֽיִךְ׃ {ס}
 
 
 Shall I bring to the birth, and not cause to bring forth? says the Lord: or shall I who cause to bring forth, thereupon shut the womb? says thy God.
@@ -14269,7 +14269,7 @@ Rejoice with Yerushalayim, and be glad with her, all you that love her: rejoice 
 [https://torahapp.org/share/book/Isaiah/r/66:11](https://torahapp.org/share/book/Isaiah/r/66:11)
 
 
-לְמַ֤עַן תִּֽינְקוּ֙ וּשְׂבַעְתֶּ֔ם מִשֹּׁ֖ד תַּנְחֻמֶ֑יהָ לְמַ֧עַן תָּמֹ֛צּוּ וְהִתְעַנַּגְתֶּ֖ם מִזִּ֥יז כְּבוֹדָֽהּ׃{ס}
+לְמַ֤עַן תִּֽינְקוּ֙ וּשְׂבַעְתֶּ֔ם מִשֹּׁ֖ד תַּנְחֻמֶ֑יהָ לְמַ֧עַן תָּמֹ֛צּוּ וְהִתְעַנַּגְתֶּ֖ם מִזִּ֥יז כְּבוֹדָֽהּ׃ {ס}
 
 
 that you may suck, and be satisfied with the breast of her consolations; that you may drink deeply, and be delighted with the abundance of her glory.
@@ -14280,7 +14280,7 @@ that you may suck, and be satisfied with the breast of her consolations; that yo
 [https://torahapp.org/share/book/Isaiah/r/66:12](https://torahapp.org/share/book/Isaiah/r/66:12)
 
 
-כִּי־כֹ֣ה**׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִ֣י נֹטֶֽה־אֵ֠לֶ֠יהָ כְּנָהָ֨ר שָׁל֜וֹם וּכְנַ֧חַל שׁוֹטֵ֛ף כְּב֥וֹד גּוֹיִ֖ם וִֽינַקְתֶּ֑ם עַל־צַד֙ תִּנָּשֵׂ֔אוּ וְעַל־בִּרְכַּ֖יִם תְּשׇׁעֳשָֽׁעוּ׃
+כִּי־כֹ֣ה **׀** אָמַ֣ר יְהֹוָ֗ה הִנְנִ֣י נֹטֶֽה־אֵ֠לֶ֠יהָ כְּנָהָ֨ר שָׁל֜וֹם וּכְנַ֧חַל שׁוֹטֵ֛ף כְּב֥וֹד גּוֹיִ֖ם וִֽינַקְתֶּ֑ם עַל־צַד֙ תִּנָּשֵׂ֔אוּ וְעַל־בִּרְכַּ֖יִם תְּשׇׁעֳשָֽׁעוּ׃
 
 
 For thus says the Lord, Behold, I will extend peace to her like a river, and the glory of the nations like a flowing stream: then shall you suck, you shall be carried upon her sides, and be dandled upon her knees.
@@ -14302,7 +14302,7 @@ As one whom his mother comforts, so will I comfort you; and you shall be comfort
 [https://torahapp.org/share/book/Isaiah/r/66:14](https://torahapp.org/share/book/Isaiah/r/66:14)
 
 
-וּרְאִיתֶם֙ וְשָׂ֣שׂ לִבְּכֶ֔ם וְעַצְמוֹתֵיכֶ֖ם כַּדֶּ֣שֶׁא תִפְרַ֑חְנָה וְנוֹדְעָ֤ה יַד־יְהֹוָה֙ אֶת־עֲבָדָ֔יו וְזָעַ֖ם אֶת־אֹיְבָֽיו׃{ס}
+וּרְאִיתֶם֙ וְשָׂ֣שׂ לִבְּכֶ֔ם וְעַצְמוֹתֵיכֶ֖ם כַּדֶּ֣שֶׁא תִפְרַ֑חְנָה וְנוֹדְעָ֤ה יַד־יְהֹוָה֙ אֶת־עֲבָדָ֔יו וְזָעַ֖ם אֶת־אֹיְבָֽיו׃ {ס}
 
 
 And when you see this, your heart shall rejoice, and your bones shall flourish like grass: and the hand of the Lord shall be known toward his servants, and his indignation toward his enemies.
@@ -14357,7 +14357,7 @@ For I know their works and their thoughts: the time shall come, that I will gath
 [https://torahapp.org/share/book/Isaiah/r/66:19](https://torahapp.org/share/book/Isaiah/r/66:19)
 
 
-וְשַׂמְתִּ֨י בָהֶ֜ם א֗וֹת וְשִׁלַּחְתִּ֣י מֵהֶ֣ם׀פְּ֠לֵיטִ֠ים אֶֽל־הַגּוֹיִ֞ם תַּרְשִׁ֨ישׁ פּ֥וּל וְל֛וּד מֹ֥שְׁכֵי קֶ֖שֶׁת תֻּבַ֣ל וְיָוָ֑ן הָאִיִּ֣ים הָרְחֹקִ֗ים אֲשֶׁ֨ר לֹֽא־שָׁמְע֤וּ אֶת־שִׁמְעִי֙ וְלֹא־רָא֣וּ אֶת־כְּבוֹדִ֔י וְהִגִּ֥ידוּ אֶת־כְּבוֹדִ֖י בַּגּוֹיִֽם׃
+וְשַׂמְתִּ֨י בָהֶ֜ם א֗וֹת וְשִׁלַּחְתִּ֣י מֵהֶ֣ם ׀ פְּ֠לֵיטִ֠ים אֶֽל־הַגּוֹיִ֞ם תַּרְשִׁ֨ישׁ פּ֥וּל וְל֛וּד מֹ֥שְׁכֵי קֶ֖שֶׁת תֻּבַ֣ל וְיָוָ֑ן הָאִיִּ֣ים הָרְחֹקִ֗ים אֲשֶׁ֨ר לֹֽא־שָׁמְע֤וּ אֶת־שִׁמְעִי֙ וְלֹא־רָא֣וּ אֶת־כְּבוֹדִ֔י וְהִגִּ֥ידוּ אֶת־כְּבוֹדִ֖י בַּגּוֹיִֽם׃
 
 
 And I will set a sign among them, and I will send those that escape of them to the nations, to Tarshish, Pul, and Lud, that draw the bow, to Tuval, and Yavan, to the distant islands, that have not heard my fame, and have not seen my glory; and they shall declare my glory among the nations.
@@ -14368,7 +14368,7 @@ And I will set a sign among them, and I will send those that escape of them to t
 [https://torahapp.org/share/book/Isaiah/r/66:20](https://torahapp.org/share/book/Isaiah/r/66:20)
 
 
-וְהֵבִ֣יאוּ אֶת־כׇּל־אֲחֵיכֶ֣ם מִכׇּל־הַגּוֹיִ֣ם׀מִנְחָ֣ה׀לַיהֹוָ֡ה בַּסּוּסִ֡ים וּ֠בָרֶ֠כֶב וּבַצַּבִּ֨ים וּבַפְּרָדִ֜ים וּבַכִּרְכָּר֗וֹת עַ֣ל הַ֥ר קׇדְשִׁ֛י יְרוּשָׁלַ֖͏ִם אָמַ֣ר יְהֹוָ֑ה כַּאֲשֶׁ֣ר יָבִ֩יאוּ֩ בְנֵ֨י יִשְׂרָאֵ֧ל אֶת־הַמִּנְחָ֛ה בִּכְלִ֥י טָה֖וֹר בֵּ֥ית יְהֹוָֽה׃
+וְהֵבִ֣יאוּ אֶת־כׇּל־אֲחֵיכֶ֣ם מִכׇּל־הַגּוֹיִ֣ם ׀ מִנְחָ֣ה ׀ לַיהֹוָ֡ה בַּסּוּסִ֡ים וּ֠בָרֶ֠כֶב וּבַצַּבִּ֨ים וּבַפְּרָדִ֜ים וּבַכִּרְכָּר֗וֹת עַ֣ל הַ֥ר קׇדְשִׁ֛י יְרוּשָׁלַ֖͏ִם אָמַ֣ר יְהֹוָ֑ה כַּאֲשֶׁ֣ר יָבִ֩יאוּ֩ בְנֵ֨י יִשְׂרָאֵ֧ל אֶת־הַמִּנְחָ֛ה בִּכְלִ֥י טָה֖וֹר בֵּ֥ית יְהֹוָֽה׃
 
 
 And they shall bring all your brethren out of all the nations for an offering to the Lord upon horses, and in chariots, and in litters, and upon mules, and upon fleet camels, to my holy mountain Yerushalayim, says the Lord, as the children of Yisra᾽el bring an offering in a clean vessel to the house of the Lord.

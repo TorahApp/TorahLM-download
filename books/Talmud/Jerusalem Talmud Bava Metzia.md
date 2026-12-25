@@ -1880,7 +1880,7 @@ footnotes:
 ⁶⁴ Overcharging (or underpaying) the current rate, forbidden in Lev.25:14. Overcharges of less than 16 2/3% are not recoverable in court.
 ⁶⁵ A drachma (in the Roman Empire identified with the denar) is 6 obols.
 ⁶⁶ A market maker in that commodity.
-⁶⁷ Since he has to know what the going rate is for what he sells. This implies that for R. Jehudah a trader is permitted to have a sale with reductions of at least 16 2/3% of the going rate; the Sages would only permit a sale with reductions 16 2/3%.
+⁶⁷ Since he has to know what the going rate is for what he sells. This implies that for R. Jehudah a trader is permitted to have a sale with reductions of at least 16 2/3% of the going rate; the Sages would only permit a sale with reductions <16 2/3%.
 ⁶⁸ The buyer returns the article and gets his money back.
 ⁶⁹ He keeps the article.
 
@@ -3947,7 +3947,7 @@ If a river flooded his olive trees and carried them to another’s field³⁰; o
 
 footnotes:
 ²⁷ It is forbidden to cut down fruit bearing trees (Ševi‘it 4:9, Notes 109–113). But one is permitted to cut down a fruit tree which does no longer yield a commercially useful crop, or if its wood is more valuable than its crop.
-²⁸ If the yield in oil is  1/96 of the volume of olives harvested. This is such a minute quantity that nobody is supposed to quarrel about it.
+²⁸ If the yield in oil is < 1/96 of the volume of olives harvested. This is such a minute quantity that nobody is supposed to quarrel about it.
 ²⁹ The buyer, instead of cutting down the tree for its wood, left it standing on the seller’s ground until the next harvest. Then the seller may claim part of the yield.
 ³⁰ The Mishnah presupposes not that the trees were torn away by the flood but that the flood eroded the earth around the trees which then were carried away with their roots still embedded in the original owner’s earth. Then the owner of the parcel on which they were deposited can dig a hole in which to set the tree with its original earth and hope for a normal harvest. When the flood swept land away, it becomes ownerless since the owner is presumed to have abandoned hope of recovery (Halakhah 2:1); it does not have to be returned (Tosephta 2:2; Šeqalim 7:3).
 

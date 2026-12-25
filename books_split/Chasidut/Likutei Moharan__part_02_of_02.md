@@ -33,7 +33,7 @@ Version (En): Likutey Moharan Volumes 1-11, trans. by Moshe Mykoff. Breslov Rese
 עַצְבוּת הוּא מִדָּה רָעָה מְאֹד. וּמַה שֶּׁהָאָדָם אֵינוֹ נוֹסֵעַ לְהַצַּדִּיק, הוּא מֵחֲמַת עַצְבוּת וּכְבֵדוּת.
 
 
-Sadness is a very evil trait. And, a person’s not traveling to the tzaddik is due to sadness and sluggishness and slothfulness.
+Sadness is a very evil trait. And, a person’s not traveling to the tzaddik is due to sadness and sluggishness (and slothfulness).
 
 
 ###### Likutei Moharan 155:1:2
@@ -44,7 +44,7 @@ Sadness is a very evil trait. And, a person’s not traveling to the tzaddik is 
 וְכֵן מַה שֶּׁאֵינוֹ מִתְפַּלֵּל כָּרָאוּי, הוּא מֵחֲמַת עַצְבוּת וְעַצְלוּת. הַיְנוּ מֵחֲמַת חֶסְרוֹן אֱמוּנָה, כִּי בְּוַדַּאי אִם הָיָה לוֹ אֱמוּנָה שְׁלֵמָה, וְהָיָה מַאֲמִין שֶׁהַשֵּׁם יִתְבָּרַךְ עוֹמֵד עָלָיו, וְשׁוֹמֵעַ כָּל דִּבּוּר וְדִבּוּר שֶׁיּוֹצֵא מִפִּיו, וּמַאֲזִין לְקוֹל תְּפִלָּתוֹ, בְּוַדַּאי לֹא הָיָה לוֹ שׁוּם עַצְבוּת וְעַצְלוּת וּכְבֵדוּת בִּתְפִלָּתוֹ, וּבְוַדַּאי הָיָה מִתְפַּלֵּל כָּרָאוּי;
 
 
-Likewise, a person’s not praying or studying Torah with inspiration and intensity is due to sadness and slothfulness—i.e., due to a lack of faith. For certainly, if he had perfect faith and believed that God is close to him and hears every single word that comes from his mouth, and hearkens to the sound of his prayer, he would definitely not have any sadness, slothfulness or sluggishness in his prayers. And he would certainly pray properly.
+Likewise, a person’s not praying (or studying Torah with inspiration and intensity) is due to sadness and slothfulness—i.e., due to a lack of faith. For certainly, if he had perfect faith and believed that God is close to him and hears every single word that comes from his mouth, and hearkens to the sound of his prayer, he would definitely not have any sadness, slothfulness or sluggishness in his prayers. And he would certainly pray properly.
 
 
 ###### Likutei Moharan 155:1:3
@@ -66,7 +66,7 @@ However, the confusion of prayer is mainly due to a lack of faith. As a result, 
 כְּמוֹ לְמָשָׁל, כְּשֶׁמַּנִּיחִין חִטָּה בְּאֶרֶץ טוֹבָה, אֲזַי הוּא גָּדֵל וְצוֹמֵחַ יָפֶה, וְאֵינוֹ מַזִּיק לוֹ שׁוּם רוּחַ וְלֹא זִיקִים וּרְעָמִים, וְזֶה מֵחֲמַת שֶׁיֵּשׁ כֹּחַ הַצּוֹמֵחַ וְכֹחַ הַגּוֹדֵל, עַל כֵּן אֵינוֹ מַזִּיק לוֹ שׁוּם דָּבָר. אֲבָל כְּשֶׁנּוֹתְנִין הַחִטָּה בְּאֶרֶץ שֶׁאֵינָהּ טוֹבָה לִזְרִיעָה, אֲזַי הוּא נִרְקָב בָּאָרֶץ, מֵחֲמַת שֶׁאֵין לוֹ כֹּחַ הַצּוֹמֵחַ וְכֹחַ הַגּוֹדֵל.
 
 
-This is similar, for example, to placing wheat in good earth. It then grows and sprouts well, and is not harmed by any winds, storms or thunder. This is because it has the power to sprout and the power to grow, and so nothing harms it. But when the wheat is put in earth unsuitable for sowing, it then rots in the earth because it has neither the power to sprout nor the power to grow.
+This is similar, for example, to placing wheat in good earth. It then grows and sprouts well, and is not harmed by any winds, storms or thunder. This is because (it) has the power to sprout and the power to grow, and so nothing harms it. But when the wheat is put in earth unsuitable for sowing, it then rots in the earth because it has neither the power to sprout nor the power to grow.
 
 
 ###### Likutei Moharan 155:1:5
@@ -77,7 +77,7 @@ This is similar, for example, to placing wheat in good earth. It then grows and 
 וֶאֱמוּנָה הִיא בְּחִינַת כֹּחַ הַגּוֹדֵל וְכֹחַ הַצּוֹמֵחַ, כְּמוֹ שֶׁכָּתוּב (אסתר ב׳:ז׳): וַיְהִי אוֹמֵן אֶת הֲדַסָּה – לְשׁוֹן גִּדּוּל, וּכְמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (שבת לא): אֱמוּנָה – זֶה סֵדֶר זְרָעִים. וְעַל כֵּן כְּשֶׁיֵּשׁ לוֹ אֱמוּנָה, שֶׁהִיא בְּחִינַת כֹּחַ הַגּוֹדֵל וְכֹחַ הַצּוֹמֵחַ, אֲזַי אֵין מַזִּיק לוֹ שׁוּם דָּבָר, וְאֵינוֹ יָרֵא מִשּׁוּם אָדָם וְשׁוּם דָּבָר, וּמִתְפַּלֵּל בְּחִיּוּת כָּרָאוּי, וְנוֹסֵעַ לְהַצַּדִּיק, כִּי אֵינוֹ מִתְיָרֵא וּמִתְפַּחֵד מִשּׁוּם עִנְיָן שֶׁבָּעוֹלָם.
 
 
-Now, *EMuNah* (faith) is an aspect of growing power and sprouting power. As it is written (Esther 2:7), “And *ŒMeiN* (he raised) Hadassah”—an expression connoting growth. As our Sages teach: Faith—this is the Order of *Zera’im* (Seeds) (Shabbat 31a). Therefore, when one has faith, which is the aspect of growing power and sprouting power, he is then not harmed by any obstacle, and he is not afraid of anybody or anything. He prays with proper vitality and travels to the tzaddik, for he is neither frightened by nor afraid of anything in the world.
+Now, *EMuNah* (faith) is an aspect of growing power and sprouting power. As it is written (Esther 2:7), “And *ŒMeiN* (he raised) Hadassah”—an expression connoting growth. As our Sages teach: Faith—this is the Order of *Zera’im* (Seeds) (Shabbat 31a). Therefore, when one has faith, which is the aspect of growing power and sprouting power, he is then not harmed by any (obstacle), and he is not afraid of anybody or anything. He prays with proper vitality and travels to the tzaddik, for he is neither frightened by nor afraid of anything in the world.
 
 
 ###### Likutei Moharan 155:1:6
@@ -88,7 +88,7 @@ Now, *EMuNah* (faith) is an aspect of growing power and sprouting power. As it i
 אֲבָל כְּשֶׁיֵּשׁ חֶסְּרוֹן בָּאֱמוּנָה, אֲזַי אֵין לוֹ כֹּחַ הַגּוֹדֵל וְכֹחַ הַצּוֹמֵחַ, וַאֲזַי הוּא נִרְקָב מַמָּשׁ, כְּמוֹ הַחִטָּה הַנַּ"ל, וְעַל־כֵּן יֵשׁ לוֹ עַצְבוּת וְעַצְלוּת וּכְבֵדוּת, וְהוּא נִרְקָב מַמָּשׁ.
 
 
-But when he lacks faith, he then does not have the power to grow and the power to sprout. In that case, he literally rots, like the aforementioned wheat. As a result, he experiences sadness, slothfulness and sluggishness, and literally rots.
+But when (he) lacks faith, he then does not have the power to grow and the power to sprout. In that case, he literally rots, like the aforementioned wheat. As a result, he experiences sadness, slothfulness and sluggishness, and literally rots.
 
 
 
@@ -204,7 +204,7 @@ They [the Sages] said there: “And another opinion holds: He [Moshe] saw truth.
 וְצָרִיךְ כָּל אָדָם לְבַקֵּשׁ מֵהַשֵּׁם יִתְבָּרַךְ שֶׁיִּהְיֶה לוֹ כִּסּוּפִין וְגַעְגּוּעִים לְאֶרֶץ־יִשְׂרָאֵל, וְגַם שֶׁיִּהְיֶה גַּעְגּוּעִים לְכָל הַצַּדִּיקִים לְאֶרֶץ־יִשְׂרָאֵל. וְהוּא סְגֻלָּה לְהַכַּעַס וְלָעַצְבוּת, כִּי כָּל הַכּוֹעֵס כְּאִלּוּ עוֹבֵד עַכּוּ"ם (שבת קה), אֲבָל אֶרֶץ־יִשְׂרָאֵל הוּא בְּחִינַת אֱמוּנָה, בְּחִינַת אֶרֶךְ־אַפַּיִם, הֶפֶךְ הַכַּעַס.
 
 
-And each person has to request of God that he yearn and long for the Land of Israel, and that all the tzaddikim have great longing for the Land of Israel. This is also a propitious method for [overcoming] anger and sadness, for “whoever gets angry, it is as if he served idolatry” (Shabbat 105b). But the Land of Israel corresponds to faith/”slow to anger”; the reverse of the Diaspora, which is idolatry/Divine wrath.
+And each person has to request of God that he yearn and long for the Land of Israel, and that all the tzaddikim have great longing for the Land of Israel. This is also a propitious method for [overcoming] anger and sadness, for “whoever gets angry, it is as if he served idolatry” (Shabbat 105b). But the Land of Israel corresponds to faith/”slow to anger”; the reverse (of the Diaspora, which is idolatry/Divine wrath).
 
 
 ###### Likutei Moharan 155:3:7
@@ -254,7 +254,7 @@ That which a person speaks privately with his Master is an aspect of *ruach hako
 וְכֵן כָּל אֶחָד לְפִי בְּחִינָתוֹ הוּא בְּחִינַת רוּחַ־הַקֹּדֶשׁ, כְּמוֹ שֶׁכָּתוּב (תהילים כ״ז:ח׳): לְךָ אָמַר לִבִּי, כְּמוֹ שֶׁפֵּרֵשׁ רַשִׁ"י: לְךָ – בִּשְׁבִילְךָ וּבִשְׁלִיחוּתְךָ, אָמַר לִי לִבִּי. שֶׁכָּל הַדְּבָרִים שֶׁהַלֵּב אוֹמֵר, הֵם דִּבְרֵי הַשֵּׁם יִתְבָּרַךְ מַמָּשׁ, וְהוּא בְּחִינַת רוּחַ־הַקֹּדֶשׁ.
 
 
-Likewise, [for] each person, commensurate with his level, this is an aspect of holy spirit. As it is written (Psalms 27:8), “To You my heart said”; which Rashi explains: “To You”—for Your sake and at Your charge my heart said to me. Everything the heart says to a person, to do good or to speak good words before God, is literally the word of God. This is an aspect of holy spirit.
+Likewise, [for] each person, commensurate with his level, this is an aspect of holy spirit. As it is written (Psalms 27:8), “To You my heart said”; which Rashi explains: “To You”—for Your sake and at Your charge my heart said to me. Everything the heart says (to a person, to do good or to speak good words before God,) is literally the word of God. This is an aspect of holy spirit.
 
 
 ###### Likutei Moharan 156:1:4
@@ -276,7 +276,7 @@ Aperson must always originate, each time requesting with original supplications 
 *, וְעַל יְדֵי זֶה יִטְהַר לִבּוֹ, כְּמוֹ שֶׁכָּתוּב (במדבר ל״א:כ״ג): כָּל דָּבָר אֲשֶׁר יָבֹא בָאֵשׁ תַּעֲבִירוּ בָאֵשׁ. וּכְשֶׁיֵּשׁ לוֹ טָהֳרַת הַלֵּב, אֲזַי זוֹכֶה לְדַבֵּר בְּכָל פַּעַם דִּבּוּרִים חֲדָשִׁים, שֶׁהוּא בְּחִינַת רוּחַ־הַקֹּדֶשׁ.
 
 
-Through this, his heart will be purified. As it is written (Numbers 31:23), “Anything that was used over fire, must go through fire and be purified.” And when he has purity of heart, he then merits to each time speak new words—an aspect of holy spirit.
+Through this, his heart will be purified. As it is written (Numbers 31:23), “Anything that was used over fire, must go through fire (and be purified).” And when he has purity of heart, he then merits to each time speak new words—an aspect of holy spirit.
 
 
 ###### Likutei Moharan 156:1:6
@@ -312,7 +312,7 @@ Then: **an upright spirit renew within me—**He will merit to originate new wor
 וְלָבוֹא לְהִתְלַהֲבוּת וַחֲמִימוּת לְהַשֵּׁם יִתְבָּרַךְ, הוּא עַל יְדֵי תְּנוּעָה. כִּי תְּנוּעָה מְעוֹרֵר חֲמִימוּת, כְּמוֹ שֶׁאָנוּ רוֹאִין בְּחוּשׁ, אִם יִזְרֹק חֵץ וְיִתְחַב בְּרֹאשׁוֹ שַׁעֲוָה, אֲזַי יִמַּס הַשַּׁעֲוָה מֵחֲמַת הַחֲמִימוּת הַבָּא עַל יְדֵי הַתְּנוּעָה. וְכֵן כְּשֶׁאָדָם הוֹלֵךְ הֵנָּה וָהֵנָּה, עַל־יְדֵי תְּנוּעָתוֹ הוּא מַזִּיעַ. (וְעִקַּר הַתְּנוּעָה הוּא מֵהַמַּחֲשָׁבָה, כִּי מִתְּחִלָּה הַמַּחֲשָׁבָה נוֹחָה וּשְׁקֵטָה, וְאַחַר־כָּךְ מַתְחֶלֶת הַמַּחֲשָׁבָה לְהִתְנוֹעֵעַ מִמַּחֲשָׁבָה לְמַחֲשָׁבָה. הַיְנוּ מִתְּחִלָּה כְּשֶׁיָּשַׁב עַל מְקוֹמוֹ,
 
 
-**2.** Now, the way to come to inspiration and warmth for God is through motion. This is because motion gives rise to warmth. As we see empirically, if one shoots an arrow which has wax affixed to its head, the wax then melts because of the warmth that results from the motion. Likewise, when a person walks to and fro, he creates warmth in the heart through his motion. {And the essence of motion is from the power of thought. For at first, the power of thought is at rest and still. After that, the power of thought begins to move from one thought to the next. That is, at first, when he sat in his place, his thought was to sit. But after that, when he wants to go, his thought begins to move from the first thought to thinking about going. As a result, he draws down warmth. This is why when a person sleeps, he has to cover himself; because when the power of thought is at rest and still, he has no warmth.}
+**2.** Now, the way to come to inspiration and warmth for God is through motion. This is because motion gives rise to warmth. As we see empirically, if one shoots an arrow which has wax affixed to its head, the wax then melts because of the warmth that results from the motion. Likewise, when a person walks to and fro, (he creates warmth in the heart) through his motion. {And the essence of motion is from the power of thought. For at first, the power of thought is at rest and still. After that, the power of thought begins to move from one thought to the next. That is, at first, when he sat in his place, his thought was to sit. But after that, when he wants to go, his thought begins to move from the first thought to thinking about going. As a result, he draws down warmth. This is why when a person sleeps, he has to cover himself; because when the power of thought is at rest and still, he has no warmth.}
 
 
 ###### Likutei Moharan 156:2:2
@@ -334,7 +334,7 @@ The same holds true for spiritual matters. When the power of thought thinks abou
 וְכֵן עִקַּר חֲמִימוּת יְסוֹד הָאֵשׁ, הוּא מַה שֶּׁמְּקַבֵּל מִתְּנוּעַת הַכּוֹכָבִים. כִּי יְסוֹד הָאֵשׁ הוּא לְמַעְלָה מִיסוֹד הָאֲוִיר וְסָמוּךְ לַגַּלְגַּלִּים, וְכֵן כָּל גַּלְגַּל מְקַבֵּל מִגַּלְגַּל שֶׁלְּמַעְלָה הֵימֶנּוּ.
 
 
-Similarly, the primary warmth of the element of fire is that which it receives from the motion of the stars. This is because the element of fire is above the element of air, and close to the celestial spheres. So, too, each celestial sphere receives warmth from the celestial sphere above it.
+Similarly, the primary warmth of the element of fire is that which it receives from the motion of the stars. This is because the element of fire is above the element of air, and close to the celestial spheres. So, too, each celestial sphere receives (warmth) from the celestial sphere above it.
 
 
 ###### Likutei Moharan 156:2:4
@@ -434,7 +434,7 @@ A number of people related that upon occasion they had seen a fire burning off i
 וְיֵשׁ אֵדִים שֶׁיֵּשׁ לָהֶם כֹּחַ שֶׁל גָּפְרִית, וְעוֹלִים אֵיזֶה אֵדִים וְנִתְקַבְּצִים זֶה עִם זֶה, וּמַכֶּה עֲלֵיהֶם רוּחַ קַר מִלְּמַעְלָה וְנוֹפְלִים לְמַטָּה וּמַתְחִילִין לִבְעֹר לְפִי שָׁעָה,
 
 
-Now, there are mists that have the power of sulphur, so that some mists rise up and join one with the other and begin to burn. Then, when the wind comes and strikes them from above, they suddenly dissipate.
+Now, there are mists that have the power of sulphur, so that some mists rise up and join one with the other (and begin to burn. Then, when the wind comes and strikes them from above, they suddenly dissipate.)
 
 
 ###### Likutei Moharan 158:1:3
@@ -495,7 +495,7 @@ Know! there is an intermediary. This is the *Shekhinah* (the Divine Presence), w
 וְיָדוּעַ שֶׁיֵּשׁ חִלּוּק בֵּין לִמּוּד הַתּוֹרוֹת, שֶׁלֹּא כָּל אָדָם וְאָדָם לוֹמֵד בִּבְחִינָה אַחַת, וּמִי שֶׁזּוֹכֶה לִלְמֹד לְהַשְּׁכִינָה, שֶׁלִּמּוּדוֹ עוֹלֶה לְהַשְּׁכִינָה, אֲזַי הַשְּׁכִינָה מְקַבֶּלֶת הַלִּמּוּד הַתּוֹרָה וּמַעֲלָה לְהַשֵּׁם יִתְבָּרַךְ, וְנִמְשָׁךְ מִזֶּה שֶׁפַע, הַיְנוּ שֶׁפַע רוּחָנִיּוּת וְשֶׁפַע גַּשְׁמִיּוּת.
 
 
-It is known that there are different categories of Torah study—not everyone’s study is the same. When one merits studying *LiShMaH* (for its own sake)—i.e., *L’SheM Hashem* (for God’s Name), which is the aspect of the *Shekhinah,* as is known—then the *Shekhinah* receives that study and elevates it to God in the aspect of *mayin nukvin* (feminine waters). From this is drawn an influx of bounty, namely spiritual bounty and material bounty.
+It is known that there are different categories of Torah study—not everyone’s study is the same. When one merits studying (*LiShMaH* (for its own sake)—i.e., *L’SheM Hashem* (for God’s Name), which is the aspect of the *Shekhinah,* as is known)—then the *Shekhinah* receives (that) study and elevates it to God (in the aspect of *mayin nukvin* (feminine waters)). From this is drawn an influx of bounty, namely spiritual bounty and material bounty.
 
 
 ###### Likutei Moharan 159:1:3
@@ -528,7 +528,7 @@ Now this is the aspect of right and left which is in the Torah. That is (Proverb
 אַךְ לֹא כָּל אָדָם זוֹכֶה לָזֶה, שֶׁיִּהְיֶה לִמּוּדוֹ עוֹלֶה לְהַשְּׁכִינָה, כִּי לָזֶה צָרִיךְ שֶׁיִּהְיֶה אָדָם יָקָר, וְשֶׁיִּהְיֶה לִמּוּדוֹ רַק לְהַשְּׁכִינָה, הַיְנוּ לְאוֹקְמָא שְׁכִינְתָּא מֵעַפְרָא, וְלֹא כָּל אָדָם זוֹכֶה לְלִמּוּד זֶה, וְאַף אִם לוֹמֵד בְּיִרְאַת שָׁמַיִם, וְגַם אִם אוֹמֵר שֶׁלִּמּוּדוֹ לְאוֹקְמָא שְׁכִינְתָּא מֵעַפְרָא, עִם כָּל זֶה מִי יוֹדֵעַ אִם רָאוּי לְכָךְ שֶׁיִּהְיֶה לִמּוּדוֹ לְהַשְּׁכִינָה.
 
 
-However, not every person merits to this, to have his study rise up to the *Shekhinah*. To achieve this, he must be an esteemed individual, and his study should be only for the Divine Presence—i.e., to pick the *Shekhinah* off the ground. Not every person merits to this study. And even if it seems to him that he studies with the fear of God, and also if he recites wholeheartedly: “For the sake of unifying [the Holy One and His *Shekhinah* ]…”—nevertheless, who knows if he is deserving of this, of having his study be for the *Shekhinah*.
+However, not every person merits to this, to have his study rise up to the *Shekhinah*. To achieve this, he must be an esteemed individual, and his study should be only for the Divine Presence—i.e., to pick the *Shekhinah* off the ground. Not every person merits to this study. And even if (it seems to him that) he studies with the fear of God, and also if he recites (wholeheartedly: “For the sake of unifying [the Holy One and His *Shekhinah* ]…”)—nevertheless, who knows if he is deserving of this, of having his study be for the *Shekhinah*.
 
 
 ###### Likutei Moharan 159:1:6
@@ -550,7 +550,7 @@ When his study does not rise up to the *Shekhinah,* then, although the Torah goe
 וְכָל בְּנֵי עוֹלָם שׁוֹאֲבִים מֵהָאֲוִיר, וְכֻלָּם שׁוֹאֲבִים מִזֹּאת הַתּוֹרָה שֶׁנִּתְפַּזְּרָה לְמַטָּה בָּאֲוִיר, בְּהָקִיץ אוֹ בְּשֵׁנָה. וּלְפִי מַהוּת הָאָדָם שֶׁמַּגִּיעַ לוֹ מֵהַתּוֹרָה הַזֹּאת, כֵּן נַעֲשֶׂה מִמֶּנָּה, כִּי אָדָם כָּשֵׁר וִירֵא שָׁמַיִם, אֲפִלּוּ מִקְּטַנֵּי הָעֵרֶךְ, אוֹ אָדָם גָּדוֹל וְצַדִּיק, כְּשֶׁמְּקַבְּלִין מֵהַתּוֹרוֹת אֵלּוּ שֶׁנִּתְפַּזְּרוּ, אֲזַי נַעֲשֶׂה אֶצְלוֹ מִזֶּה טַ"ל תּוֹרָה (הקדמת התיקונים ובתיקונים מזוהר חדש ובילקוט ישעיה כו), וּמַגִּיעַ לָהֶם מִזֶּה הִתְעוֹרְרוּת חָדָשׁ וְחֵשֶׁק לְהַתּוֹרָה,
 
 
-All the people of the world draw from the air, and they also draw from the Torah that has been scattered below into the air, either while awake or asleep. And, in accordance with the nature of the person to whom this Torah reaches, that is what happens to it. A virtuous and God-fearing person of even limited prominence, or a great person and a tzaddik, when they receive from these Torah [studies] which have been scattered, [the Torah] is transformed for them into the “dew of life” and the “dew of Torah” (Ketuvot 111b). They receive from this a new and powerful arousal for the Torah.
+All the people of the world draw from the air, and they also draw from the Torah that has been scattered below into the air, either while awake or asleep. And, in accordance with the nature of the person to whom this Torah reaches, that is what happens to it. A virtuous and God-fearing person of even limited prominence, or a great person and a tzaddik, when they receive from these Torah [studies] which have been scattered, [the Torah] is transformed for them into (the “dew of life” and) the “dew of Torah” (Ketuvot 111b). They receive from this a new (and powerful) arousal for the Torah.
 
 
 ###### Likutei Moharan 159:1:8
@@ -583,7 +583,7 @@ As for lesser individuals, who are unable to perceive deeply and originate, they
 אַךְ כְּשֶׁמַּגִּיעַ לִבְנֵי אָדָם שֶׁאֵינָם כְּשֵׁרִים, אֲזַי נַעֲשֶׂה הֶפֶךְ מִזֶּה, שֶׁנַּעֲשֶׂה אֶצְלוֹ מֵאֵלּוּ הַתּוֹרוֹת ל"ט מְלָאכוֹת, שֶׁמַּגִּיעַ לוֹ אַדְּרַבָּא חֵשֶׁק נִמְרָץ וְהִתְעוֹרְרוּת חָדָשׁ לִיגִיעוֹת וּטְרָחוֹת וַעֲבוֹדַת הָעוֹלָם הַזֶּה, שֶׁהוּא הַהֶפֶךְ מַמָּשׁ מִטַּ"ל תּוֹרָה, הַיְנוּ ל"ט מְלָאכוֹת, שֶׁהוּא בְּחִינַת (בראשית ג׳:י״ט): בְּזֵעַת אַפֶּךָ תֹּאכַל לֶחֶם.
 
 
-However, when it reaches people who are not virtuous, then the reverse happens: in his possession these Torah [studies] are transformed into the thirty-nine works. He receives a keen aspiration and a new arousal for evil desires and the endeavors of this world. This is literally the reverse of the *TaL* (dew) of Torah—i.e., *Lamed Tet* (thirty-nine) works, corresponding to (Genesis 3:19), “By the sweat of your brow you will eat bread.”
+However, when it reaches people who are not virtuous, then the reverse happens: in his possession these Torah [studies] are transformed into the thirty-nine works. He receives a keen aspiration and a new arousal (for evil desires) and the endeavors of this world. This is literally the reverse of the *TaL* (dew) of Torah—i.e., *Lamed Tet* (thirty-nine) works, corresponding to (Genesis 3:19), “By the sweat of your brow you will eat bread.”
 
 
 ###### Likutei Moharan 159:1:11
@@ -605,7 +605,7 @@ This is the aspect of right and left in the Torah, as mentioned. In other words,
 וְדָבָר זֶה הוּא מְבֹאָר בְּגַשְׁמִיּוּת מַמָּשׁ, כִּי כְּשֶׁהָאָדָם לוֹמֵד יוֹצְאִים הֲבָלִים וְאֵדִים מִפִּיו, וַאֲפִלּוּ אִם לִפְעָמִים אֵינוֹ מוֹצִיא דִּבּוּר מִפִּיו, עַל כָּל זֶה בְּשָׁעָה שֶׁיּוֹשֵׁב עַל הַסֵּפֶר וּמְעַיֵּן, יוֹצְאִים הֲבָלִים וְאֵדִים מִמֶּנּוּ, וְיֵשׁ בָּהֶם חֲמִימוּת וְלַחוּת, כַּיָּדוּעַ בַּטֶּבַע,
 
 
-This matter is actually clarified from the physical. When a person studies, vapors and mists come out of his mouth. And occasionally, even when he says nothing, during the time he sits studying the book, vapors and mists nonetheless emerge from his mouth. They contain warmth and moisture, as is known from nature.
+This matter is actually clarified from the physical. When a person studies, vapors and mists come out of his mouth. And occasionally, even when he says nothing, during the time he sits studying the book, vapors and mists nonetheless emerge (from his mouth). They contain warmth and moisture, as is known from nature.
 
 
 ###### Likutei Moharan 159:1:13
@@ -627,7 +627,7 @@ Now, these vapors and mists that come out are an aspect of fire and water. When 
 וְכֵן בֶּאֱמֶת טַל בְּגַשְׁמִיּוּת יֵשׁ בּוֹ גַּם כֵּן שְׁנֵי כֹּחוֹת – טוֹב וָרַע, לְהָמִית וּלְהַחֲיוֹת, וְנַעֲשֶׂה גַּם כֵּן מֵהָאֵדִים הָעוֹלִים מִן הָאָרֶץ, וּבַלַּיְלָה יֵשׁ קְרִירוּת, וּמַכֶּה עֲלֵיהֶם הָרוּחַ קַר מִלְּמַעְלָה וְנוֹפְלִים לְמַטָּה, וְנַעֲשֶׂה מֵהֶם טַל, וְהוּא חִיּוּת כָּל הָעֲשָׂבִים, וּבְהֵמוֹת הָאוֹכְלוֹת מִמֶּנּוּ, נַעֲשִׂים שְׁמֵנִים,
 
 
-And so, in truth, physical dew also has two forces: good and evil, for death and for life. These, too, are made from the mists that rise up from the ground. There is a coolness at night, and the cold air strikes them from above so that they fall below. The [mists] are thus transformed into dew. This is the life-force of all the grasses, and the animals that eat them while the dew is still on them grow fat.
+And so, in truth, physical dew also has two forces: good and evil, for death and for life. These, too, are made from the mists that rise up from the ground. There is a coolness at night, and the cold air strikes them from above so that they fall below. The [mists] are thus transformed into dew. This is the life-force of all the grasses, and the animals that eat (them while the dew is still on them) grow fat.
 
 
 ###### Likutei Moharan 159:1:15
@@ -694,7 +694,7 @@ This is because the pulse comes from the breath, and the breath comes from the a
 הַמַּחֲלֹקֶת מַגְבִּיהַּ וּמֵרִים אֶת הָאָדָם, כִּי הָאָדָם עֵץ הַשָּׂדֶה (דברים כ׳:י״ט),
 
 
-Controversy raises and elevates a person with increased zeal in the service of God. This is because “man is the tree of the field” (Deuteronomy 20:19).
+Controversy raises and elevates a person (with increased zeal in the service of God). This is because “man is the tree of the field” (Deuteronomy 20:19).
 
 
 ###### Likutei Moharan 161:1:2
@@ -772,7 +772,7 @@ Occasionally, speech is set and ready to be articulated, yet it does not emerge 
 כִּי יֵשׁ שָׁלֹשׁ קְלִפּוֹת, וְהַקְּלִפּוֹת רוֹצִים תָּמִיד לִתְפֹּס הַדִּבּוּר לְעַצְמָם, בִּפְרָט דִּבּוּר הַקָּדוֹשׁ מֵאָדָם גָּדוֹל, כִּי אֶצְלָם כָּל הַדִּבּוּרִים יָפִים וְנָאִים וַחֲשׁוּבִים, וְרוֹצִים לְתָפְסָם, מִכָּל־שֶׁכֵּן כְּשֶׁהַדִּבּוּר נָאֶה בֶּאֱמֶת, כִּי הַמִּצְרִיִּים שֶׁהָיוּ כֻּלָּם שְׁחוֹרִים, אִלּוּ לֹא הָיְתָה שָׂרָה יְפַת תֹּאַר כָּל־כָּךְ, גַּם כֵּן הָיְתָה חֲשׁוּבָה בְּעֵינֵיהֶם מְאֹד,
 
 
-This is because there are three evil forces. The evil forces always want to capture speech for themselves, especially the holy speech of a great person. For them, all words are fine, pleasant and important, and they want to capture them. And certainly so when speech is truly pleasant. Hence, even if Sarah had not been so very beautiful, the Egyptians, all of whom were dark-skinned, would nonetheless have admired her greatly.
+This is because there are three evil forces. The evil forces always want to capture speech for themselves, especially the holy speech of a great person. For them, all words are fine, pleasant and important, and they want to capture them. And certainly so when speech is truly pleasant. Hence, (even) if Sarah had not been so very beautiful, the Egyptians, all of whom were dark-skinned, would nonetheless have admired her greatly.
 
 
 ###### Likutei Moharan 163:1:3
@@ -849,7 +849,7 @@ But if speech is mundane, the possibility exists for it to be taken captive ther
 וְיֵשׁ אָדָם, שֶׁנַּעֲשֶׂה מִכֻּלּוֹ וּמִמֶּנּוּ דִּבּוּר, שֶׁנַּעֲשֶׂה שִׂיחָה בְּפִי הַבְּרִיּוֹת, וְהַכֹּל דּוֹבְרִין מִמֶּנּוּ, וְהוּא הוֹלֵךְ נָע וָנָד וּמִתְפַּזֵּר בְּפִי כֻּלָּם, וְאֵצֶל כָּל אֶחָד וְאֶחָד שֶׁבָּא לְשָׁם יֵשׁ לוֹ עִנּוּיִים וְצָרוֹת מְשֻׁנּוֹת,
 
 
-Moreover, there is a person who is turned entirely into speech; becoming the topic of people’s conversation, with everyone talking about him. He wanders about and becomes scattered, [because he is] in everyone’s mouth. Wherever he comes, he suffers severe torment and unnatural misfortune.
+Moreover, there is a person who is turned entirely into speech; becoming the topic of people’s conversation, with everyone talking about him. He wanders about and becomes scattered, [because he is] in everyone’s mouth. Wherever he comes, he suffers (severe) torment and unnatural misfortune.
 
 
 ###### Likutei Moharan 163:1:10
@@ -860,7 +860,7 @@ Moreover, there is a person who is turned entirely into speech; becoming the top
 כִּי אֵצֶל כָּל אֵחָד יֵשׁ לוֹ פַּרְעֹה לְפִי בְּחִינָתוֹ, וּכְשֶׁבָּא לְפִי אָדָם גָּדוֹל, שָׁם פַּרְעֹה מֶלֶךְ וּמִצְרַיִם מְדִינָה, וּשְׁלֹשָׁה שָׂרִים, אַף כְּשֶׁהֵם תּוֹפְסִים הַדִּבּוּר וְנוֹפֵל אֲלֵיהֶם, צַר לוֹ מְאֹד, עִם כָּל זֶה יֵשׁ לוֹ נַיְחָא שֶׁאֶפְשָׁר לוֹ לִמְצֹא שָׁם נִיצוֹצוֹת הַקְּדוֹשִׁים, וְיִהְיֶה טוֹבָה מִזֶּה.
 
 
-For each person, commensurate with his level, possesses a “Pharaoh,” the nape of the neck. When he comes into the mouth of a great person—there Pharaoh is king, Egypt is the land, and there are three officers. And even though he is very pained when they capture speech and control [the words], he is nevertheless relieved, for he can find holy sparks there and be benefited by this.
+For each person, commensurate with his level, possesses a “Pharaoh,” (the nape of the neck). When he comes into the mouth of a great person—there Pharaoh is king, Egypt is the land, and there are three officers. (And) even though he is very pained when they capture speech and control [the words], he is nevertheless relieved, for he can find holy sparks there and be benefited by this.
 
 
 ###### Likutei Moharan 163:1:11
@@ -871,7 +871,7 @@ For each person, commensurate with his level, possesses a “Pharaoh,” the nap
 אַךְ כְּשֶׁבָּא לְפִי אֲנָשִׁים שְׁפָלִים, וְשָׁם כְּשֶׁתּוֹפְסִים הַדִּבּוּר לְהָעֹרֶף וְהוּא נוֹפֵל שָׁם, וְשָׁם מִדְבַּר שְׁמָמָה צִיָּה וַעֲרָבָה לֹא עָבַר בָּהּ אִישׁ, אֵין לוֹ עִם מִי לִפְגֹּעַ, צַר וּמַר מְאֹד, הַנֶּפֶשׁ הוֹלֶכֶת נָעָה וְנָדָה וּמִתְפַּזֶּרֶת בְּפִזּוּר הַנֶּפֶשׁ בְּפִי כַּמָּה אֲנָשִׁים, וְהוּא עָיֵף וְרָעֵב וְצָמֵא בַּמִּדְבָּר, וְאֵין לָהּ אֹכֶל לְהָשִׁיב נַפְשָׁהּ הָרְעֵבָה וְהַצְּמֵאָה, וְאוֹכֶלֶת אֶת עַצְמָהּ, בִּבְחִינַת: אִישׁ בְּשַׂר זְרוֹעוֹ יֹאכֵלוּ (ישעיהו ט׳:י״ט)
 
 
-But when he comes into the mouth of base people, where they capture the speech for the nape, and is controlled there—in ‘a desolate wilderness, drought-ridden and dry, through which no man passed’ (cf. Jeremiah 2:6)—it, speech, has no one to meet. It is very painful and bitter. [His] soul wanders about and becomes scattered; a scattering of the soul into the mouths of numerous people. He is tired, hungry and thirsty in the wilderness; and it [his soul] has no sustenance with which to restore its starving and parched self i.e., it has no one to meet it and elevate it from there, so that it eats itself up. This corresponds to (Isaiah 9:19), “Every man eats the flesh of his own arm.”
+But when he comes into the mouth of base people, where they capture the speech for the nape, and is controlled there—in ‘a desolate wilderness, drought-ridden and dry, through which no man passed’ (cf. Jeremiah 2:6)—it, (speech,) has no one to meet. It is very painful and bitter. [His] soul wanders about and becomes scattered; a scattering of the soul into the mouths of numerous people. He is tired, hungry and thirsty in the wilderness; and it [his soul] has no sustenance with which to restore its starving and parched self (i.e., it has no one to meet it and elevate it from there), so that it eats itself up. This corresponds to (Isaiah 9:19), “Every man eats the flesh of his own arm.”
 
 
 ###### Likutei Moharan 163:1:12
@@ -893,7 +893,7 @@ This is like the man who has been overcome by a great chill but has no cover wit
 וּמַה נַּעֲשֶׂה, וַאֲנַחְנוּ גָּרַמְנוּ לְעַצְמֵנוּ, שֶׁלֹּא שָׁמַעְנוּ לְעֵצוֹת טוֹבוֹת שֶׁנָּתַן לָנוּ הַשֵּׁם יִתְבָּרַךְ (כִּי פָנוּ אֵלַי עֹרֶף, וְלֹא פָנִים). וְאָז הוּא חָבוּשׁ בְּבֵית־הָאֲסוּרִין, כִּי נִתְפַּס וְנֶאֱסַר שָׁם.
 
 
-What is there to do? We brought this on ourselves by not accepting the good advice given us by God, as in (Jeremiah 2:27), “They turned their back to Me, and not their face.” And then, he is imprisoned in jail, because he is caught and bound there.
+What is there to do? We brought this on ourselves by not accepting the good advice given us by God, (as in) (Jeremiah 2:27), “They turned their back to Me, and not their face.” And then, he is imprisoned in jail, because he is caught and bound there.
 
 
 ###### Likutei Moharan 163:1:14
@@ -1406,7 +1406,7 @@ Therefore, the main guarding of the *brit* is merited through joy. This is becau
 כִּי כָל אֶחָד לְפִי נִשְׁמָתוֹ וּלְפִי עֲבוֹדָתוֹ, כָּךְ יֵשׁ לוֹ יִסּוּרִים. יֵשׁ שֶׁיֵּשׁ לוֹ יִסּוּרִים מִבָּנָיו וּמֵאָבִיו וּמִשָּׁכֵן, וְיֵשׁ שֶׁהוּא בְּמַדְרֵגָה גְּדוֹלָה מִמֶּנּוּ, וְיֵשׁ לוֹ יִסּוּרִים מִשְּׁכֵנִים רְחוֹקִים, וְיֵשׁ גָּדוֹל מִמֶּנּוּ, וְיֵשׁ לוֹ יִסּוּרִים מִכָּל הָעִיר, וְיֵשׁ גָּדוֹל מְאֹד, וְיֵשׁ לוֹ יִסּוּרִים מִכָּל הָעוֹלָם.
 
 
-Every person, depending on his soul and his service [of God], such is the suffering he experiences. One person experiences suffering from his children and his wife, or from his father and mother, or a neighbor. Another person is on a greater level than he; he experiences suffering from distant neighbors. Another is still greater; he experiences suffering from the entire city. And there is one who is very great; he experiences suffering from the entire world.
+Every person, depending on his soul and his service [of God], such is the suffering he experiences. One person experiences suffering from his children (and his wife,) or from his father (and mother), or a neighbor. Another person is on a greater level than he; he experiences suffering from distant neighbors. Another is still greater; he experiences suffering from the entire city. And there is one who is very great; he experiences suffering from the entire world.
 
 
 ###### Likutei Moharan 170:1:3
@@ -1550,7 +1550,7 @@ Whatever lack a person experiences—be it children or livelihood or health—is
 וְהִנֵּה הַצֵּל הוּא מִדָּבָר גַּשְׁמִי שֶׁעוֹמֵד נֶגֶד דָּבָר רוּחָנִי (הַיְנוּ דָּבָר שֶׁהוּא דַּק מִמֶּנּוּ), כְּמוֹ גֶּשֶׁם עֵץ וָאֶבֶן נֶגֶד אוֹר הַלְּבָנָה וְהַחַמָּה עוֹשֶׂה צֵל, וְכֵן לִקּוּי חַמָּה וּלְבָנָה עַל־יְדֵי צֵל הָאָרֶץ, וְכֵן הַחַמָּה בְּעַצְמָהּ נֶגֶד מַה שֶּׁלְּמַעְלָה מִמֶּנָּה, הוּא גַּשְׁמִיּוּת, וְעוֹשֶׂה צֵל נֶגְדּוֹ,
 
 
-Now, behold, the shadow comes from a material thing standing opposite a spiritual thing {i.e., which is more ethereal than it}. For example, the materiality of a tree or a stone opposite the light of the sun or the moon casts a shadow. Likewise, a solar or lunar eclipse is because of the earth’s shadow. And also the sun itself, vis-à-vis that which is above it, is material and casts a shadow opposite it.
+Now, behold, the shadow comes from a material thing standing opposite a spiritual thing {i.e., which is more ethereal than it}. For example, the materiality of a tree or a stone opposite the light (of the sun or the moon) casts a shadow. Likewise, a solar or lunar eclipse (is) because of the earth’s shadow. And also the sun itself, vis-à-vis that which is above it, is material and casts a shadow opposite it.
 
 
 ###### Likutei Moharan 172:1:3
@@ -1608,7 +1608,7 @@ This is also the meaning of: “The wise will inherit glory” (Proverbs 3:35). 
 וּכְשֶׁהַשֵּׁם יִתְבָּרַךְ מַרְאֶה פָּנִים שׂוֹחֲקוֹת – חַיִּים וְטוֹבָה לָעוֹלָם, וּלְהֵפֶךְ – לְהֵפֶךְ, חַס וְשָׁלוֹם. וְכֵן הַצַּדִּיק, כְּשֶׁמַּרְאֶה פָּנִים שׂוֹחֲקוֹת, הוּא טוֹב, וְכֵן לְהֵפֶךְ.
 
 
-**2.** When God displays a joyous countenance, there is then life and good for the world. The reverse is also true, God forbid. Similarly, when the tzaddik displays a joyous countenance, it is good for the world. And the reverse is also true.
+**2.** When God displays a joyous countenance, there is (then) life and good for the world. The reverse is also true, God forbid. Similarly, when the tzaddik displays a joyous countenance, it is (good for the world). And the reverse is also true.
 
 
 ###### Likutei Moharan 172:2:2
@@ -1619,7 +1619,7 @@ This is also the meaning of: “The wise will inherit glory” (Proverbs 3:35). 
 וְזֶה: רְאֵה נָתַתִּי לִפְנֵיכֶם הַיּוֹם אֶת הַחַיִּים וְאֶת הַטּוֹב, אֶת הַמָּוֶת וְכוּ', הַיְנוּ לַפָּנִים שֶׁלָּכֶם:
 
 
-This is the meaning of: “See, therefore, that I am placing *liPhNeIkheM* (before you) today both a blessing and a curse” (Deuteronomy 11:26)—specifically “in your *PaNIM* (countenance)”.
+This is the meaning of: (“See, therefore, that I am placing *liPhNeIkheM* (before you) today both a blessing and a curse” (Deuteronomy 11:26)—specifically “in your *PaNIM* (countenance)”).
 
 
 
@@ -2049,7 +2049,7 @@ For a person has to completely nullify his will vis-à-vis the will of God. He s
 דַּע כִּי צָרִיךְ דַּוְקָא וִדּוּי דְּבָרִים, כִּי צָרִיךְ לְפָרֵט אֶת הַחֵטְא, וְצָרִיךְ לְהִתְוַדּוֹת בְּדִבּוּרִים בְּכָל פַּעַם עַל כָּל מַה שֶּׁעָשָׂה.
 
 
-Know! a person must specifically practice confession before God. One should detail the transgression and each time verbally confess all that he has done.
+Know! a person must specifically practice confession (before God). One should detail the transgression and each time verbally confess all that he has done.
 
 
 ###### Likutei Moharan 178:1:2
@@ -2060,7 +2060,7 @@ Know! a person must specifically practice confession before God. One should deta
 וְיֵשׁ לָזֶה מְנִיעוֹת רַבּוֹת; לִפְעָמִים נִשְׁכַּח מֵאִתּוֹ הַחֵטְא, וְיֵשׁ שֶׁיִּכְבַּד עָלָיו מְאֹד וְקָשֶׁה לוֹ לְהוֹצִיא הַדִּבּוּר לְהִתְוַדּוֹת, וְעוֹד מְנִיעוֹת רַבּוֹת. וְצָרִיךְ לָזֶה שִׂמְחָה שֶׁל מִצְוָה, כְּגוֹן חֲתֻנָּה שֶׁל מִצְוָה אוֹ שְׁאָר מִצְוָה בְּשִׂמְחָה.
 
 
-Now, there are many obstacles to this. Sometimes, one forgets the transgression; or else [the transgression] weighs so heavily on him that he finds it hard to articulate the confession; as well as the numerous additional obstacles. For this reason, a person must awaken within himself the joy of a mitzvah; for example, the mitzvah of a wedding or another joyous mitzvah.
+Now, there are many obstacles to this. Sometimes, one forgets the transgression; or else [the transgression] weighs so heavily on him that he finds it hard to articulate the confession; as well as the numerous additional obstacles. For this reason, a person must (awaken within himself) the joy of a mitzvah; for example, the mitzvah of a wedding or another joyous mitzvah.
 
 
 ###### Likutei Moharan 178:1:3
@@ -2071,7 +2071,7 @@ Now, there are many obstacles to this. Sometimes, one forgets the transgression;
 כִּי שִׂמְחָה הוּא קוֹמָה שְׁלֵמָה מֵרַמַ"ח אֵבָרִים וּשְׁסָ"ה גִּידִים, וְעַל־כֵּן כְּשֶׁהוּא שָׂמֵחַ אוֹ מְרַקֵּד, צָרִיךְ לִרְאוֹת שֶׁיַּעֲבֹר בְּכָל הַשִּׂמְחָה, מֵרֹאשׁ וְעַד עָקֵב, כִּי לִפְעָמִים הַשִּׂמְחָה רַק בָּרַגְלִין, וְלִפְעָמִים בַּלֵּב, אוֹ בְּהַמֹּחִין, בְּחִינַת (ישעיהו ל״ה:י׳): וְשִׂמְחַת עוֹלָם עַל רֹאשָׁם; אַךְ עִקַּר הַשִּׂמְחָה – שֶׁיַּעֲבֹר בְּכָל הַשִּׂמְחָה, הַיְנוּ בְּכָל הַקּוֹמָה שֶׁיֵּשׁ בְּהַשִּׂמְחָה. וְצָרִיךְ לָזֶה מִצְווֹת רַבּוֹת,
 
 
-For joy is a complete structure of two hundred forty-eight limbs and three hundred sixty-five sinews. Therefore, when he rejoices or dances, he must make certain the joy traverses from head to heel. This is because sometimes the joy is only in the feet, and at other times in the heart or the mentalities. This is as in, “everlasting joy upon their heads” (Isaiah 35:10) ; or as in, “joy in my heart” (Psalms 4:8). However, the main joy is when he traverses the entire joy—i.e., throughout the entire structure that exists in joy. For this, numerous mitzvot are needed.
+For joy is a complete structure of two hundred forty-eight limbs and three hundred sixty-five sinews. Therefore, when he rejoices or dances, he must make certain the joy (traverses) from head to heel. This is because sometimes the joy is only in the feet, and at other times in the heart or the mentalities. This is as in, “everlasting joy upon their heads” (Isaiah 35:10) ; (or as in, “joy in my heart” (Psalms 4:8)). However, the main joy is when he traverses the entire joy—i.e., throughout the entire structure that exists in joy. For this, numerous mitzvot are needed.
 
 
 ###### Likutei Moharan 178:1:4
@@ -2104,7 +2104,7 @@ On the contrary, he experiences worry—the opposite of joy; as in (ibid. 38:19)
 אַךְ עַל יְדֵי רִבּוּי הַמִּצְווֹת, כִּי אֲפִלּוּ פּוֹשְׁעֵי יִשְׂרָאֵל מְלֵאִים מִצְווֹת כְּרִמּוֹן (חגיגה כז), עַל יְדֵי זֶה נִתְבַּטֵּל הַדְּאָגָה שֶׁל הַחֵטְא, הַמּוֹנַעַת הַשִּׂמְחָה, כִּי רִבּוּי אוֹר הַשִּׂמְחָה שֶׁל רִבּוּי מִצְווֹת שֶׁלּוֹ נִתְלַהֵב וּמְבַטֵּל הַמְּנִיעוֹת שֶׁל הַחֵטְא. וַאֲזַי יָכוֹל לְהִתְוַדּוֹת,
 
 
-However, through numerous mitzvot—for even the Jewish sinner is filled with mitzvot, as a pomegranate [is filled with seeds] (Chagigah 27a)—the worry of the transgression, which prevents joy, is nullified. This is because the abundant light of joy from his numerous mitzvot sparkles and so eliminates the worry from him. At that point, he is able to confess.
+However, through numerous mitzvot—for even the Jewish sinner is filled with mitzvot, as a pomegranate [is filled with seeds] (Chagigah 27a)—the worry of the transgression, which prevents joy, is nullified. This is because the abundant light of joy from his numerous mitzvot sparkles and so eliminates (the worry from him). At that point, he is able to confess.
 
 
 ###### Likutei Moharan 178:1:7
@@ -2115,7 +2115,7 @@ However, through numerous mitzvot—for even the Jewish sinner is filled with mi
 וְעַל יְדֵי וִדּוּי דְּבָרִים נִתְתַּקֵּן עוֹלַם הַדִּבּוּר, כַּמְבֹאָר בְּמָקוֹם אַחֵר (לעיל בסימן ע"ח), כִּי פְּגַם הַחֵטְא – בַּנֶּפֶשׁ, וְהַנֶּפֶשׁ הוּא בְּחִינַת הַדִּבּוּר, בִּבְחִינַת (שיר השירים ה׳:ו׳): נַפְשִׁי יָצְאָה בְדַבְּרוֹ; וְעַל כֵּן צָרִיךְ לְהִתְוַדּוֹת בְּדִבּוּרִים דַּוְקָא, לְתַקֵּן וְלִבְנוֹת פְּגַם הַדִּבּוּר, כְּמוֹ שֶׁכָּתוּב (הושע י״ד:ג׳): קְחוּ עִמָּכֶם דְּבָרִים וְשׁוּבוּ אֶל ה', וְעַיֵּן בְּמָקוֹם אַחֵר (שם).
 
 
-Through verbal confession he rectifies the World of Speech, as explained elsewhere. This is because the blemish of the transgression is in the soul, and the soul corresponds to speech, as in (Song of Songs 5:6), “My soul came forth when he spoke.” It is therefore specifically necessary for the confession to be articulated—in order to rectify and construct the World of Speech. As it is written (Hoshea 14:3), “Take with you words and return to God.” Study this elsewhere [in *Likutey Moharan* ].
+Through verbal confession he rectifies the World of Speech, as explained elsewhere. This is because the blemish of the transgression is in the soul, and the soul corresponds to speech, as in (Song of Songs 5:6), “My soul came forth when he spoke.” It is therefore specifically necessary for the confession to be articulated—in order to rectify and construct the (World of) Speech. As it is written (Hoshea 14:3), “Take with you words and return to God.” Study this elsewhere [in *Likutey Moharan* ].
 
 
 ###### Likutei Moharan 178:1:8
@@ -2126,7 +2126,7 @@ Through verbal confession he rectifies the World of Speech, as explained elsewhe
 וְעַל יְדֵי שֶׁנִּתְקָן וְנִבְנֶה הַדִּבּוּר עַל יְדֵי וִדּוּי דְּבָרִים, עַל־יְדֵי־זֶה נַעֲשֶׂה יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, שֶׁנִּתְעוֹרֵר הַקּוֹל דִּלְעֵלָּא וְנִתְיַחֵד עִם הַדִּבּוּר, כִּי צָרִיךְ הִתְעוֹרְרוּת תַּחְתּוֹן, הַיְנוּ לִבְנוֹת הַדִּבּוּר, וְעַל־יְדֵי־זֶה מִתְעוֹרֵר וּמִתְאַוֶּה הַקּוֹל וּמִתְיַחֵד עִם הַדִּבּוּר.
 
 
-And, by rectifying and constructing speech through verbal confession, a unification is created between the Holy One and His *Shekhinah:* the upper voice is awakened and unites with speech. For it is first necessary to have an arousal of the lower elements—i.e., to construct speech—and through this the voice awakens and longs, and unites with speech.
+And, by rectifying and constructing speech through verbal confession, a unification is created between the Holy One and His *Shekhinah:* the upper voice is awakened and unites with speech. For (it is first) necessary to have an arousal (of the lower elements)—i.e., to construct speech—and through this the voice awakens and longs, and unites with speech.
 
 
 ###### Likutei Moharan 178:1:9
@@ -2137,7 +2137,7 @@ And, by rectifying and constructing speech through verbal confession, a unificat
 וְזֶה בְּחִינַת (תהילים ק״ג:כ׳): עוֹשֵׂי דְבָרוֹ לִשְׁמֹעַ בְּקוֹל דְּבָרוֹ, וְאִיתָא בַּזֹּהַר (לך לך דף צ): זַכְיָן לְמִשְׁמַע קָלִין מִלְּעֵילָא; הַיְנוּ עַל־יְדֵי "עוֹשֵׂי דְּבָרוֹ", שֶׁמְּתַקְּנִין הַדִּבּוּר, עַל יְדֵי זֶה "לִשְׁמֹעַ בְּקוֹל דְּבָרוֹ" – שֶׁנִּתְעוֹרֵר הַקּוֹל לְהִתְיַחֵד בְּדִבּוּר, וְזַכְיָן לְמִשְׁמַע קָלִין וְכוּ'. (וְיֵשׁ בָּזֶה עוֹד דְּבָרִים נִפְלָאִים בְּעִנְיַן שְׁמִיעַת קוֹל נְגִינָה וְקוֹל כְּלִי זֶמֶר),
 
 
-This corresponds to (Psalms 103:20) “[Strong warriors] who do His word, so as to hear the sound of His word”; [about which] it is found in the *Zohar* (I, 90a): They merit to hear voices from Above. That is, because of those “who do His word”—who rectify speech; through this, “so as to hear the sound of His words”—the voice is awakened to unite with speech, and one merits to hear voices. {There are additional amazing teachings concerning hearing the sound of music and the voice of song.}
+This corresponds to (Psalms 103:20) “[Strong warriors] who do His word, so as to hear the sound of His word”; [about which] it is found in the *Zohar* (I, 90a): They merit to hear voices from Above. That is, because of those “who do His word”—who rectify speech; through this, “so as to hear the sound of His words”—the voice is awakened to unite with speech, and one merits to hear voices. {There are additional amazing teachings concerning hearing the sound of music and the (voice of song).}
 
 
 ###### Likutei Moharan 178:1:10
@@ -2624,7 +2624,7 @@ Although there are other people between them, who disrupt and destroy the shape 
 וְהַקָּדוֹשׁ־בָּרוּךְ־הוּא עַל כֻּלָּם, וְהוּא בְּחִינַת רֹאשׁ בֵּית־דִּין, כִּי אֵלּוּ הַצַּדִּיקִים שֶׁיּוֹשְׁבִים בְּעִגּוּל הֵם בְּחִינַת בֵּית־דִּין, שֶׁמֵּהֶם יוֹצֵא הַמִּשְׁפָּט לְכָל אֶחָד וְאֶחָד, הֵן לִזְכוּת הֵן לְחוֹבָה, וְכֵן פַּרְנָסָה יוֹצֵאת מֵהֶם, שֶׁהֵם מְחַלְּקִין הַפַּרְנָסָה לְכָל אֶחָד וְאֶחָד כָּרָאוּי לוֹ.
 
 
-And the Holy One is as at their head. He corresponds to the head of the court. For these tzaddikim who sit in a circle are the aspect of a court. From them is issued justice to every person, be it for merit or liability. Livelihood also comes from them; they distribute livelihood to every person as he deserves.
+And the Holy One is as at (their head). He corresponds to the head of the court. For these tzaddikim who sit in a circle are the aspect of a court. From them is issued justice to every person, be it for merit or liability. Livelihood also comes from them; they distribute livelihood to every person as he deserves.
 
 
 ###### Likutei Moharan 183:1:4
@@ -2660,7 +2660,7 @@ There is also a love in which they can bear not seeing each other, yet it is nev
 וְזֶה בְּחִינַת (סנהדרין ל): סַנְהֶדְּרִין הָיְתָה יוֹשֶׁבֶת כְּגֹרֶן עֲגֻלָּה. סַנְהֶדְּרִין זֶה בְּחִינַת הַצַּדִּיקִים, שֶׁמֵּהֶם יוֹצְאִין כָּל הַמִּשְׁפָּטִים וְכָל הַפַּרְנָסָה כַּנַּ"ל, וְזֶה בְּחִינַת כְּגֹרֶן, שֶׁמִּשָּׁם יוֹצֵא מְזוֹנוֹת וּפַרְנָסָה, וִישִׁיבָתָם בְּעִגּוּל כַּנַּ"ל, וְכָל זֶה כְּדֵי שֶׁיִּהְיוּ רוֹאִין זֶה אֶת זֶה, כְּמוֹ שֶׁכָּתוּב שָׁם בַּגְּמָרָא, הַיְנוּ בְּחִינַת אַהֲבָה, שֶׁהִיא בְּחִינַת רְאִיָּה כַּנַּ"ל:
 
 
-**2.** This corresponds to: The Sanhedrin was arranged like a circular granary (Sanhedrin 36b). “Sanhedrin” corresponds to the tzaddikim from whom come all rulings and livelihood, as above. And this is the aspect of “granary,” corresponding to sustenance and livelihood. As mentioned, they sat in a circle; this is “circular”. As the Talmud records, all this was so that they would see one another—the aspect of love, which is the aspect of seeing, as above.
+**2.** This corresponds to: The Sanhedrin was arranged like a circular granary (Sanhedrin 36b). “Sanhedrin” corresponds to the tzaddikim from whom come all rulings and livelihood, as above. And this is the aspect of “granary,” (corresponding to) sustenance and livelihood. As mentioned, they sat in a circle; (this is “circular”). As the Talmud records, all this was so that they would see one another—the aspect of love, which is the aspect of seeing, as above.
 
 
 
@@ -3047,7 +3047,7 @@ That is, it is a great lovingkindness from God that He repays man measure for me
 אַךְ דַּע, שֶׁעִקַּר מַה שֶּׁמְּשַׁלֵּם הַשֵּׁם יִתְבָּרַךְ מִדָּה בְּמִדָּה, הוּא בְּאֶרֶץ־יִשְׂרָאֵל, כְּמָה שֶׁכָּתוּב (איוב כ׳:כ״ז): יְגַלּוּ שָׁמַיִם עֲוֹנוֹ וְאֶרֶץ מִתְקוֹמֶמָה לוֹ, אֶרֶץ הַיְנוּ בְּחִינוֹת אֶרֶץ־יִשְׂרָאֵל, הִיא מִתְקוֹמְמָה לוֹ וְשָׁם נִתְגַּלֶּה עֲווֹנוֹ, כִּי שָׁם מְדַקְדְּקִין לְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ, מִדָּה כְּנֶגֶד מִדָּה.
 
 
-But know! God’s repaying measure for measure is mainly in the Land of Israel. As it is written (Job 20:27), “Heaven will reveal his iniquity, and the land will rise up against him.” “The land” is the Land of Israel. She “will rise up against him” to repay him measure for measure. And there, “his iniquity” is revealed, for there they are exacting to “pay each man commensurate with his deeds,” measure for measure.
+But know! God’s repaying measure for measure is mainly in the Land of Israel. As it is written (Job 20:27), “Heaven will reveal his iniquity, and the land will rise up against him.” “The land” is the Land of Israel. She “will rise up against him” (to repay him measure for measure). And there, “his iniquity” is revealed, for there they are exacting to “pay each man commensurate with his deeds,” measure for measure.
 
 
 ###### Likutei Moharan 187:1:4
@@ -3069,7 +3069,7 @@ This is the meaning of that which is written about the Land of Israel (Numbers 1
 וְעַל כֵּן הַיּוֹשְׁבִים שָׁם בְּאֶרֶץ־יִשְׂרָאֵל יֵשׁ לָהֶם עַל הָרֹב יִסּוּרִין, מֵחֲמַת שֶׁמְּמַהֲרִין שָׁם לְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ:
 
 
-This is why those who live in the Land of Israel for the most part experience hardships—because they are exacting there to “pay each man commensurate with his deeds.”
+This is why those who live in the Land of Israel for the most part experience hardships—because (they are exacting) there to “pay each man commensurate with his deeds.”
 
 
 
@@ -3136,7 +3136,7 @@ Therefore, a person has to come to the sage to search for and recognize that whi
 צָרִיךְ לִזָּהֵר מְאֹד מֵעַצְבוּת וְעַצְלוּת, כִּי עִקַּר נְשִׁיכַת הַנָּחָשׁ הוּא עַצְבוּת וְעַצְלוּת, בִּבְחִינַת (ישעיהו ס״ה:כ״ה): וְנָחָשׁ עָפָר לַחְמוֹ; עָפָר הִיא בְּחִינַת עַצְבוּת וְעַצְלוּת, שֶׁהֵם בָּאִים מִיסוֹד הֶעָפָר, כַּמּוּבָא בַּסְּפָרִים:
 
 
-One has to be very vigilant against sadness and sluggishness. For the bite of the serpent is mainly sadness and sluggishness, as in (Isaiah 65:25), “Dust shall be the serpents food.” “Dust” corresponds to sadness and sluggishness which come from the element of dust, as is brought in the writings. Study above, *Likutey Moharan* I, 56:end.
+One has to be very vigilant against sadness and sluggishness. For the bite of the serpent is mainly sadness and sluggishness, as in (Isaiah 65:25), “Dust shall be the serpents food.” “Dust” corresponds to sadness and sluggishness which come from the element of dust, as is brought in the writings. (Study above, *Likutey Moharan* I, 56:end.)
 
 
 
@@ -3230,7 +3230,7 @@ God answered him (Exodus 19:10): “God said to Moshe, ‘Go to the people and s
 וּבָזֶה הָיָה תָּלוּי בְּחִירַת מֹשֶׁה לְקַבֵּל אֶת הַתּוֹרָה אוֹ שֶׁלֹּא לְקַבֵּל, כִּי לֹא הָיָה אֶפְשָׁר לְקַבֵּל אֶת הַתּוֹרָה רַק אַחַר שְׁלשָׁה יָמִים כְּמוֹ שֶׁהָיָה בֶּאֱמֶת, וְאִם לֹא הָיָה מוֹסִיף יוֹם אֶחָד, לֹא הָיָה מְקַבֵּל אֶת הַתּוֹרָה, וְהַשֵּׁם יִתְבָּרַךְ לֹא אָמַר לוֹ רַק שְׁנֵי יָמִים, וְהוּא הֵבִין מִדַּעְתּוֹ וּבָחַר לוֹ לְקַבֵּל אֶת הַתּוֹרָה וְהוֹסִיף יוֹם אֶחָד, שֶׁעַל־יְדֵי־זֶה הָיָה קַבָּלַת הַתּוֹרָה,
 
 
-So Moshe’s free will to receive the Torah or not to receive the Torah was contingent on this. For it was only possible to receive the Torah after three days, which is how it in fact happened. Had he not added one day, he would not have received the Torah for, in fact, the *Shekhinah* only descended after three days. God only told him two days. But he understood on his own. He chose to receive the Torah and added one day; because of which, the Giving of the Torah transpired.
+So Moshe’s free will to receive the Torah or not to receive the Torah was contingent on this. For it was only possible to receive the Torah after three days, which is how it in fact happened. Had he not added one day, he would not have received the Torah (for, in fact, the *Shekhinah* only descended after three days). God only told him two days. But he understood on his own. He chose to receive the Torah and added one day; because of which, the Giving of the Torah transpired.
 
 
 ###### Likutei Moharan 190:1:9
@@ -3241,7 +3241,7 @@ So Moshe’s free will to receive the Torah or not to receive the Torah was cont
 וּבָזֶה הָיָה תָּלוּי עִקַּר הַבְּחִירָה שֶׁל מֹשֶׁה בַּמֶּה שֶּׁהוֹסִיף יוֹם אֶחָד מִדַּעְתּוֹ:
 
 
-Thus, Moshe’s free will was essentially contingent on this: his adding a day on his own initiative.The words of the wise are pleasing.
+Thus, Moshe’s free will was essentially contingent on this: his adding a day on his own initiative.(The words of the wise are pleasing.)
 
 
 
@@ -3805,7 +3805,7 @@ Rather, a person has to pray and beseech God with compassionate pleas and entrea
 וְזֶה: אַל תַּעַשֶׂה תְּפִלָּתְךָ קֶבַע, מִלְּשׁוֹן גְּזֵלָה, כְּמוֹ שֶׁכָּתוּב (משלי כ״ב:כ״ג): וְקָבַע אֶת קֹבְעֵיהֶם נָפֶשׁ.
 
 
-This is: **do not make your prayer *keva*—**The term *KeVA* (routine) connotes “stealing,” as it is written (Proverbs 22:23), “and *KaVA* (rob) the life of those who rob them.”
+This is: **do not make your prayer *keva*—**(The term *KeVA* (routine)) connotes “stealing,” as it is written (Proverbs 22:23), “and *KaVA* (rob) the life of those who rob them.”
 
 
 ###### Likutei Moharan 196:1:5
@@ -3855,7 +3855,7 @@ And even if someone is humble, it is without wisdom. This is known: humility wit
 וְעִקַּר הָעֲנָוָה – כְּשֶׁהִיא בְּחָכְמָה, וְעַל יְדֵי פְּגַם לָשׁוֹן הָרָע נַעֲשֶׂה פֵּרוּד בֵּין עֲנָוָה לְחָכְמָה, וְעַל־יְדֵי־זֶה אִי אֶפְשָׁר לִהְיוֹת עָנָו.
 
 
-The essence of humility is when it is with wisdom. But through the blemish of slander, a separation is made between humility and wisdom. Because of this, it is impossible to be properly humble.
+The essence of humility is when it is with wisdom. But through the blemish of slander, a separation is made between humility and wisdom. Because of this, it is impossible to be (properly) humble.
 
 
 ###### Likutei Moharan 197:1:4
@@ -4410,7 +4410,7 @@ This is the difference between a younger and an older person. For someone who is
 וְזֶה: תָּעִיתִי כְּשֶׂה אֹבֵד – הַיְנוּ שֶׁתָּעִיתִי מֵהַדֶּרֶךְ הַיָּשָׁר כְּשֶׂה אוֹבֵד הַנּוֹטֶה מֵהַדֶּרֶךְ כַּנַּ"ל, עַל כֵּן אֲנִי שׁוֹאֵל מִלְּפָנֶיךָ:
 
 
-And this is the explanation of [the opening verse]: **{“I have strayed like a lost sheep; *bakesh* (seek out) Your servant for I have not forgotten Your commandments.”}** **I strayed like a lost sheep—**That is, I strayed from the straight road, like a lost sheep that has gone off the road, as explained above. Therefore, I ask of You:
+And this is the explanation of [the opening verse]: **{“I have strayed like a lost sheep; *bakesh* (seek out) Your servant for I have not forgotten Your commandments.”} I strayed like a lost sheep—**That is, I strayed from the straight road, like a lost sheep that has gone off the road, as explained above. Therefore, I ask of You:
 
 
 ###### Likutei Moharan 206:1:9
@@ -4587,7 +4587,7 @@ However, when the tzaddik mitigates their words, he thus transforms their words 
 פֵּרוּשׁ: מַה שֶּׁרְשָׁעִים עוֹשִׂים יִסּוּרִים לְצַדִּיקִים וְרוֹדְפִים אֶת הַצַּדִּיקִים, זֶה סִבָּה מֵאֵת הַשֵּׁם יִתְבָּרַךְ כְּדֵי שֶׁיִּתְבוֹנֵן הַצַּדִּיק וִיפַשְׁפֵּשׁ בְּמַעֲשָׂיו. נִמְצָא שֶׁהָרָשָׁע הוּא כְּמוֹ צוֹפֶה, כְּשׁוֹמֵר הָעִיר שֶׁנִּקְרָא צוֹפֶה, כֵּן הָרָשָׁע הוּא שׁוֹמֵר אֶת הַצַּדִּיק מִלִּפֹּל בְּגַשְׁמִיּוּת:
 
 
-An explanation: That the wicked afflict the righteous and pursue them is brought about by God in order that the tzaddik should consider and examine his deeds. Thus it is that the wicked man is like a watchman, like the guard of the city, who is called a *tzopheh*. So too, the wicked man guards the tzaddik from succumbing to physicality.
+An explanation: That the wicked afflict the righteous and pursue (them) is brought about by God in order that the tzaddik should consider and examine his deeds. Thus it is that the wicked man is like a watchman, like the guard of the city, who is called a *tzopheh*. So too, the wicked man guards the tzaddik from succumbing to physicality.
 
 
 ###### Likutei Moharan 208:1:3
@@ -4609,7 +4609,7 @@ Another explanation: Some of the opposition that tzaddikim face is for their ben
 צוֹפֶה רָשָׁע לַצַּדִּיק – צוֹפֶה לְשׁוֹן מִכְסֶה, כְּמוֹ שֶׁכָּתוּב (שמות כ״ה:י״א): וְצִפִּיתָ אוֹתוֹ זָהָב, אֲבָל אֵלּוּ הָרְשָׁעִים מַרְבִּים בְּמַחֲלֹקֶת, מַרְבִּים בְּמִכְסֶה, עַד שֶׁאֵין כֹּחַ בַּצַּדִּיקִים לִסְבֹּל מַחֲלָקְתָּם וְשִׂנְאָתָם שֶׁל הָרְשָׁעִים, וְזֶהוּ:
 
 
-**The wicked man *tzopheh* for the tzaddik—***TZoPheh* connotes a covering, as in (Exodus 25:11), “*v’TZiPita* (you shall overlay) it with gold.” Yet, these wicked ones increase the opposition and increase the covering to such an extent, that the tzaddikim are unable to bear the opposition and hatred of the wicked. And this is:
+**The wicked man *tzopheh* for the tzaddik—***TZoPheh* connotes a covering, as in (Exodus 25:11), “*v’TZiPita* (you shall overlay) it with gold.” Yet, these wicked ones increase the opposition (and) increase the covering to such an extent, that the tzaddikim are unable to bear the opposition and hatred of the wicked. And this is:
 
 
 ###### Likutei Moharan 208:1:5
@@ -4620,7 +4620,7 @@ Another explanation: Some of the opposition that tzaddikim face is for their ben
 וּמְבַקֵּשׁ לַהֲמִיתוֹ – כְּמוֹ שֶׁמְּכַסִּין אֶת אָדָם מֵרֹאשׁוֹ וְעַד רַגְלָיו עַד שֶׁאִי אֶפְשָׁר לוֹ לְהַנְשִׁים, כֵּן אֵלּוּ הָרְשָׁעִים הֵן מְכַסִּין וּמַרְבִּים בְּצִפּוּיִים בְּמַחֲלֹקֶת וּמְבַקְשִׁין לַהֲמִיתוֹ, אֲבָל: וַה' לֹא יַעַזְבֶנּוּ בְיָדוֹ:
 
 
-**and seeks to kill him—**like people who cover someone from head to toe until he is unable to breathe. Likewise, the wicked man covers the tzaddik and increases the veils and the opposition, seeking to kill him. Nevertheless, **“But God will not abandon him into [the wicked man’s] hand.”**
+**and seeks to kill him—**like people who cover someone from head to toe until he is unable to breathe. Likewise, the wicked man covers (the tzaddik) and increases the veils (and) the opposition, seeking to kill him. Nevertheless, **“But God will not abandon him into [the wicked man’s] hand.”**
 
 
 
@@ -4648,7 +4648,7 @@ Another explanation: Some of the opposition that tzaddikim face is for their ben
 כִּי יָדוּע,ַ שֶׁיֵּשׁ לְכָל אָדָם תְּפִלּוֹת רָעוֹת, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (ברכות סג לפי נוסחת העין יעקב): גַּנָּבָא עַל מַחְתַּרְתָּא רַחֲמָנָא קַרְיָא. נִמְצָא אַחַר־כָּךְ, כְּשֶׁעוֹמֵד לְהִתְפַּלֵּל תְּפִלָּה הָרָאוּי לְהִתְפַּלֵּל, אֲזַי בָּא הַתְּפִלָּה רָעָה וּמְבַלְבֶלֶת אוֹתוֹ, וְזֶה בְּחִינַת תְּפִלּוֹת כְּנֶגֶד, שֶׁהִיא מִתְנַגֶּדֶת לוֹ,
 
 
-It is known that everybody has bad prayers. As our Sages, of blessed memory, said: [Even] a thief poised at the breach calls out to God. Then afterwards, when someone readies himself to pray a prayer that ought to be prayed, the bad prayer comes and confuses him. This is the aspect of: **Daily prayers *kNeGeD* (paralleling)—**It *mitNaGeDet* (opposes) him.
+It is known that everybody has bad prayers. As our Sages, of blessed memory, said: [Even] a thief poised at the breach calls out to God. (Then) afterwards, when someone readies himself to pray a prayer that ought to be prayed, the bad prayer comes and confuses him. This is the aspect of: **Daily prayers *kNeGeD* (paralleling)—**It *mitNaGeDet* (opposes) him.
 
 
 ###### Likutei Moharan 209:1:3
@@ -4698,7 +4698,7 @@ By doing business honestly, a person fulfills [the mitzvah of] “You shall love
 וּכְשֶׁמְּקַיֵּם וְאָהַבְתָּ, עַל יְדֵי זֶה יִהְיֶה לוֹ פַּרְנָסָה בְּלֹא יְגִיעָה וָטֹרַח, כִּי אָמְרוּ חֲכָמֵינוּ זִכְרוֹנָם לִבְרָכָה (פסחים קיח): קָשִׁין מְזוֹנוֹתָיו כִּקְרִיעַת יַם־סוּף, וּקְרִיעַת יַם סוּף הָיָה עַל־יְדֵי זְכוּת אַבְרָהָם, בְּחִינַת וְאָהַבְתָּ, כְּמוֹ שֶׁאָמְרוּ חֲכָמֵינוּ זִכְרוֹנָם לִבְרָכָה: וַיָּשָׁב הַיָּם לִפְנוֹת בֹּקֶר – דָּא בֹּקֶר דְּאַבְרָהָם.
 
 
-And when a person fulfills “You shall love,” his livelihood is without struggle or toil. As our Sages, of blessed memory, said: “A person’s livelihood is as difficult as splitting the Red Sea” (Pesachim 118a). Splitting the Red Sea was in the merit of Avraham, who is himself the aspect of “And you shall love,” as our Sages, of blessed memory, said: “the sea returned just before morning” (Exodus 14:27)—this is the morning of Avraham (Zohar II, 170b).
+And when a person fulfills “You shall love,” his livelihood is without struggle or toil. As our Sages, of blessed memory, said: “A person’s livelihood is as difficult as splitting the Red Sea” (Pesachim 118a). Splitting the Red Sea was in the merit of Avraham, (who is himself the) aspect of “And you shall love,” as our Sages, of blessed memory, said: “the sea returned just before morning” (Exodus 14:27)—this is the morning of Avraham (Zohar II, 170b).
 
 
 ###### Likutei Moharan 210:1:3
@@ -4709,7 +4709,7 @@ And when a person fulfills “You shall love,” his livelihood is without strug
 נִמְצָא כְּשֶׁהִגִּיעַ עֵת הַבֹּקֶר בְּחִינַת אַבְרָהָם, אֲזַי יָצָא מִקִּשּׁוּי לְקַל, כִּי עַד הַבֹּקֶר הָיָה קָשֶׁה לְפָנָיו קְרִיעַת יַם סוּף, נִמְצָא עַל יְדֵי מַשָּׂא וּמַתָּן בֶּאֱמוּנָה אָחוּז בִּבְחִינַת וְאָהַבְתָּ, בְּחִינַת אַבְרָהָם, אֲזַי אֵין קָשִׁין לוֹ מְזוֹנוֹתָיו: לְשׁוֹן רַבֵּנוּ זִכְרוֹנוֹ לִבְרָכָה
 
 
-Thus it is that when morning—the aspect of Avraham/love—arrives, the difficult becomes relaxed. For until the morning, splitting the Red Sea was difficult for Him. From this we may conclude that by doing business honestly, a person is linked to the aspect of “And you shall love”/Avraham, and as a result he has no difficulty [earning] his livelihood.
+Thus it is that when morning—the aspect of Avraham/(love)—arrives, the difficult becomes relaxed. For until the morning, splitting the Red Sea was difficult for Him. From this we may conclude that by doing business honestly, a person is linked to the aspect of “And you shall love”/Avraham, and as a result he has no difficulty [earning] his livelihood.
 
 
 
@@ -5508,7 +5508,7 @@ Thus it is that through the lungs the moisture is maintained and is not dried ou
 וַאֲזַי יְכוֹלִין לַעֲשׂוֹת מֵהַצִּפְצוּף, דְּהַיְנוּ הַקּוֹל הַיּוֹצֵא מֵהַקָּנֶה, שֶׁהוּא רַק קוֹל פָּשׁוּט וְצִפְצוּף, שֶׁיִּהְיֶה נַעֲשֶׂה דִּבּוּר, עַל־יְדֵי חֲמִשָּׁה מוֹצָאוֹת הַפֶּה שֶׁמְּחַתְּכִים הַדִּבּוּר,
 
 
-**2.** And then, one can transform all the tones—i.e., the sound that emanates from the throat, which is nothing more than undifferentiated sound and mere tones—into speech, by means of the mouth’s five articulators, which enunciate speech.
+**2.** And then, one can transform (all the tones)—i.e., the sound that emanates from the throat, which is nothing more than undifferentiated sound and (mere) tones—into speech, by means of the mouth’s five articulators, which enunciate speech.
 
 
 ###### Likutei Moharan 225:2:2
@@ -5519,7 +5519,7 @@ Thus it is that through the lungs the moisture is maintained and is not dried ou
 כִּי עִקַּר הַהֶבְדֵּל שֶׁיֵּשׁ בֵּין אָדָם לְחַי, הוּא עַל־יְדֵי חִתּוּךְ הַדִּבּוּר, שֶׁהוּא גֶּדֶר הָאָדָם שֶׁהוּא מְדַבֵּר, בִּבְחִינַת (שמות ד׳:י״א): מִי שָׂם פֶּה לָאָדָם, וְעִקַּר הַהֶבְדֵּל הוּא חִתּוּךְ הַדִּבּוּר, דְּהַיְנוּ שֶׁהָאָדָם עוֹשֶׂה מֵהַצִּפְצוּף וְהַקּוֹל, חִתּוּךְ הָאוֹתִיּוֹת וְהַדִּבּוּר, כִּי גַּם בְּהֵמוֹת וְעוֹפוֹת יֵשׁ לָהֶם קוֹל וְצִפְצוּף, רַק שֶׁאֵין לָהֶם חִתּוּךְ הָאוֹתִיּוֹת וְהַדִּבּוּר, וְזֶהוּ גֶּדֶר הָאָדָם שֶׁיָּכוֹל לַחֲתֹּךְ הַדִּבּוּר כַּנַּ"ל.
 
 
-For the main difference between man and animal is the articulation of speech, this being the definition of man: he is a *medaber* (speaker). This is the aspect of “Who equipped man with a mouth?” (Exodus 4:11). The essential distinction is [in] the articulation of speech—i.e., that man turns the tone and undifferentiated sound into articulated letters and speech. For animals and birds also have sounds and tones, but they do not have articulation of letters and speech. This is what distinguishes human status—[man] is able to articulate speech, as explained.
+For the main difference between man and animal is the articulation of speech, this being the definition of man: he is a *medaber* (speaker). This is the aspect of “Who equipped man with a mouth?” (Exodus 4:11). The essential distinction is [in] the articulation of speech—i.e., that man turns the tone and (undifferentiated) sound into articulated letters and speech. For animals and birds also have sounds and tones, but they do not have articulation of letters and speech. This is (what distinguishes) human status—[man] is able to articulate speech, as explained.
 
 
 
@@ -5630,7 +5630,7 @@ In the main, song comes from the aspect of the tribe of Levi, who were conductor
 וּכְשֶׁמְּזַמְּרִים אֵלּוּ הַנִּגּוּנִים הַנַּ"ל בְּשַׁבָּת, עַל־יְדֵי־זֶה מַעֲלִין אוֹתָם, כִּי בְּשַׁבָּת נִשְׁלָם הָאוֹר, בִּבְחִינַת מַה שֶּׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (ברכות מג:): פְּסִיעָה גַּסָּה נוֹטֶלֶת מְאוֹר עֵינָיו וְכוּ' וּמְהַדְּרָא לֵהּ בְּקִדּוּשָׁא דְּבֵי שִׁמְשָׁא. נִמְצָא שֶׁבְּשַׁבָּת הָאוֹר בִּשְׁלֵמוּת, בִּבְחִינַת: פּוֹסְעִים בּוֹ פְּסִיעָה קְטַנָּה; וַאֲזַי מַעֲלִין הַנִּגּוּנִים הַנַּ"ל שֶׁיְּנִיקָתָם מִקִּלְקוּל הָרְאוּת כַּנַּ"ל, עַל־יְדֵי שַׁבָּת, שֶׁהוּא בְּחִינַת תִּקּוּן הָרְאוּת בִּשְׁלֵמוּת כַּנַּ"ל:
 
 
-When people sing the aforementioned songs on Shabbat, they elevate them. For on Shabbat the OR (light) is completed, in the aspect of what our Sages, of blessed memory, said: Haughty strides remove one five-hundredth of the *me’OR* (light) of his eyes… and it returns with the nighttime *kiddush* (Berakhot 43b). Thus it is that the light is perfected on Shabbat, corresponding to, “They walk on [Shabbat] with unpretentious steps” (Shabbat Table Song). They elevate the aforementioned songs, which are nourished from dimmed sight, by means of Shabbat, which is the aspect of the complete rectification of sight, as explained above.
+When people sing the aforementioned songs on Shabbat, they elevate them. For on Shabbat the OR (light) is completed, in the aspect of what our Sages, of blessed memory, said: Haughty strides remove (one five-hundredth of) the *me’OR* (light) of his eyes… and it returns with the nighttime *kiddush* (Berakhot 43b). Thus it is that the light is perfected on Shabbat, corresponding to, “They walk on [Shabbat] with unpretentious steps” (Shabbat Table Song). They elevate the aforementioned songs, which are nourished from dimmed sight, by means of Shabbat, which is the aspect of the complete rectification of sight, as explained above.
 
 
 
@@ -5658,7 +5658,7 @@ I heard [this lesson] in his name, which he told over in the name of another tza
 כִּי יֵשׁ רְשָׁעִים שֶׁהֵם מְגֻלְגָּלִים בָּעֲשָׂבִים הַגְּדֵלִים עַל הַגַּגּוֹת, וְאֵין לָהֶם עֲלִיָּה, כִּי אֵין קוֹצְרִין אוֹתָן הָעֲשָׂבִים, וְזֶה בְּחִינַת (תהילים קכ״ט:ו׳): יִהְיוּ כְּחָצִיר גַּגּוֹת וְכוּ', שֶׁלֹּא מִלֵּא כַפּוֹ קוֹצֵר וְכוּ', וְלֹא אָמְרוּ הָעוֹבְרִים בִּרְכַּת ה' וְכוּ'. כִּי אֵין קוֹצְרִין אוֹתָן וְאֵין אוֹמְרִים עֲלֵיהֶם בִּרְכַּת ה' בְּשָׁעָה שֶׁעוֹבְרִין עֲלֵיהֶם, וְעַל כֵּן אֵין לָהֶם עֲלִיָּה,
 
 
-There are wicked people who are reincarnated in grasses that grow on roof tops. They have no spiritual elevation, because these grasses are not harvested. This is the aspect of “They will be like the grasses of the roofs… which do not fill the palms of the harvesters… and the passersby do not say, ‘God’s blessing be upon you’…” (Psalms 129:6-8). For they are not harvested, and no one says about them ‘God’s blessing’ when he passes by. They therefore have no spiritual elevation.
+There are wicked people who are reincarnated in grasses that grow on roof tops. They have no spiritual elevation, because these grasses are not harvested. This is the aspect of “They will be like the grasses of the roofs… which do not fill the palms of the harvesters… and the passersby do not say, ‘God’s blessing (be upon you)’…” (Psalms 129:6-8). For they are not harvested, and no one says about them ‘God’s blessing’ when he passes by. They therefore have no spiritual elevation.
 
 
 ###### Likutei Moharan 227:1:3
@@ -5669,7 +5669,7 @@ There are wicked people who are reincarnated in grasses that grow on roof tops. 
 אֲבָל אוֹתָהּ הַתְּבוּאָה שֶׁקּוֹצְרִין, אוֹמְרִים הָעוֹבְרִים בִּרְכַּת ה' כַּנַּ"ל, וְעַל יְדֵי זֶה יֵשׁ לָהּ עֲלִיָּה:
 
 
-However, about that grain which they do harvest, it is right to say, “God’s blessing.” Through this it has spiritual elevation.
+However, (about that) grain which they do harvest, (it is right to say,) “God’s blessing.” Through this it has spiritual elevation.
 
 
 
@@ -6340,7 +6340,7 @@ When there are judgments, God forbid, then the Attribute of Judgment would destr
 אֲבָל הָאָדָם יֵשׁ לוֹ כֹּחַ לְכַלּוֹת לְגַמְרֵי אֶת חֲבֵרוֹ, חַס וְשָׁלוֹם, וְעַל כֵּן כְּשֶׁיֵּשׁ דִּינִים עַל אָדָם אֶחָד, חַס וְשָׁלוֹם, וּבָא אָדָם אַחֵר וְעוֹמֵד וְחוֹלֵק עָלָיו, אֲזַי מִדַּת הַדִּין מִסְתַּלֵּק מִמֶּנּוּ, כִּי הֵם רוֹצִים יוֹתֵר שֶׁיִּנְקֹם בּוֹ הָאָדָם, כִּי יֵשׁ לוֹ כֹּחַ כַּנַּ"ל.
 
 
-Humans, however, are capable of destroying each other totally, God forbid. Therefore, when there are judgments against a particular person, God forbid, and some other person comes forward to oppose him, the Attribute of Judgment departs from him. This is because they prefer that revenge be taken from him by a human being, for [humans] have [greater] capability, as explained above.This is what King David, of blessed memory, prayed: “Let us fall into God’s hand”—because the Attribute of Judgment cannot destroy totally—“but let me not fall into the hands of man” (2 Samuel 24:14), as explained above.
+Humans, however, are capable of destroying each other totally, God forbid. Therefore, when there are judgments against a particular person, God forbid, and some other person comes forward to oppose him, the Attribute of Judgment departs from him. This is because they prefer that revenge be taken from him by a human being, for [humans] have [greater] capability, as explained above.(This is what King David, of blessed memory, prayed: “Let us fall into God’s hand”—because the Attribute of Judgment cannot destroy totally—“but let me not fall into the hands of man” (2 Samuel 24:14), as explained above.)
 
 
 ###### Likutei Moharan 241:1:3
@@ -6398,7 +6398,7 @@ However, when a human being takes revenge, he is capable of destroying totally, 
 וְעַל־כֵּן עַל־יְדֵי־זֶה הֵשִׁיב פִּינְחָס אֶת חֲמָתִי וְסִלֵּק מִדַּת הַדִּין כַּנַּ"ל. אֲבָל בֶּאֱמֶת פִּינְחָס בְּוַדַּאי הָיָה רַחֲמָן, וּבְוַדַּאי אַחַר־כָּךְ הֵקֵל הַדִּינִים מֵעֲלֵיהֶם:
 
 
-Thus, it was through this that “Pinchas turned away My anger” and removed the Attribute of Judgment, as explained above. However, Pinchas was in fact a most compassionate person, and afterwards certainly eased the judgments from [the Jews]. That is, Pinchas transposed the word “*ChaMaTI* (My anger)” into “*MaChiTI* (I have wiped away) your sins like a cloud” (Isaiah 44:22) .
+Thus, it was through this that “Pinchas turned away My anger” and removed the Attribute of Judgment, as explained above. However, Pinchas was in fact a most compassionate person, and afterwards certainly eased the judgments from [the Jews]. (That is, Pinchas transposed the word “*ChaMaTI* (My anger)” into “*MaChiTI* (I have wiped away) your sins like a cloud” (Isaiah 44:22) .)
 
 
 
@@ -6741,7 +6741,7 @@ This is the aspect of “Who is strong? The one who conquers his evil inclinatio
 דַּע, שֶׁכָּל מִינֵי צַעַר וְכָל הַיִּסּוּרִים אֵינָם רַק מֵחֶסְרוֹן הַדַּעַת, כִּי מִי שֶׁיֵּשׁ לוֹ דַּעַת, וְיוֹדֵעַ שֶׁהַכֹּל בְּהַשְׁגָּחָה מֵהַשֵּׁם יִתְבָּרַךְ, אֵין לוֹ שׁוּם יִסּוּרִין, וְאֵינוֹ מַרְגִּישׁ שׁוּם צַעַר, כִּי ה' נָתַן וַה' לָקַח (איוב א).
 
 
-Know! all manner of suffering and all afflictions are due only to a lack of *daat*. For someone who has *daat,* and so knows that everything is by Divine Providence, certainly experiences no affliction and feels no suffering, because “God has given; God has taken away” (Job 1:21).
+Know! all manner of suffering and all afflictions are due only to a lack of *daat*. For someone who has *daat,* and so knows that everything is by Divine Providence, (certainly) experiences no affliction and feels no suffering, because “God has given; God has taken away” (Job 1:21).
 
 
 ###### Likutei Moharan 250:1:2
@@ -6752,7 +6752,7 @@ Know! all manner of suffering and all afflictions are due only to a lack of *daa
 וְאַף־עַל־פִּי שֶׁיֵּשׁ יִסּוּרִין שֶׁבְּהֶכְרֵחַ מַרְגִּישִׁים אוֹתָם, כְּגוֹן הַיִּסּוּרִים שֶׁבָּאִים מֵחֲמַת הַהַרְכָּבָה, כְּמוֹ יִסּוּרִים שֶׁיֵּשׁ מִיצִיאַת הַנְּשָׁמָה מִן הַגּוּף, וְהֵם יִסּוּרֵי הַחוֹלֶה שֶׁבָּאִים מֵחֲמַת שֶׁמַּתְחֶלֶת הַנְּשָׁמָה לְהִתְפַּשֵּׁט מִן הַגּוּף, וּמֵחֲמַת שֶׁנִּקְשְׁרָה הַנְּשָׁמָה בְּהַגּוּף בְּקֶשֶׁר אַמִּיץ וְחָזָק, עַל כֵּן בְּהֶכְרֵחַ מַרְגִּישׁ הַיִּסּוּרִים בְּעֵת הַפֵּרוּד, אַף־עַל־פִּי־כֵן הַיִּסּוּרִים קַלִּים מְאֹד וְנוֹחִים לְהִתְקַבֵּל בְּעֵת שֶׁיּוֹדֵעַ בְּדַעַת בָּרוּר שֶׁהַכֹּל בְּהַשְׁגָּחָה מֵהַשֵּׁם יִתְבָּרַךְ, וּמִכָּל שֶׁכֵּן שְׁאָר מִינֵי צַעַר וְיִסּוּרִין, שֶׁאֵין מַרְגִּישִׁין כְּלָל כְּשֶׁיֵּשׁ לוֹ דַּעַת כַּנַּ"ל,
 
 
-And although there are afflictions that we cannot help but feel, for example the afflictions caused by the [body-soul] compound—such as the affliction caused by the soul’s departure from the body; this being also the affliction of a person who is sick, which stems from the soul beginning to separate from the body, and since the soul is compounded with the body through a firm and powerful bond, he cannot help but feel the affliction at the time of separation—nevertheless, the afflictions are very mild, and are bearable when one knows with a clear *daat* that everything is by Divine Providence. All the more so, other forms of suffering and affliction, which a person does not feel at all when he possesses *daat,* as explained above.
+And although there are afflictions that we cannot help but feel, for example the afflictions caused by the [body-soul] compound—such as the affliction caused by the soul’s departure from the body; this being also the affliction of a person who is sick, which stems from the soul beginning to separate from the body, and since the soul is (compounded) with the body through a firm and powerful bond, he cannot help but feel the affliction at the time of separation—nevertheless, the afflictions are very mild, and are bearable when one knows with a clear *daat* that everything is by Divine Providence. All the more so, other forms of suffering and affliction, which a person does not feel at all when he possesses *daat,* as explained above.
 
 
 ###### Likutei Moharan 250:1:3
@@ -6777,7 +6777,7 @@ Thus, in the main, the suffering of the afflictions stems from their taking the 
 וְזֶה עִקַּר צַעַר שֶׁל יִשְׂרָאֵל שֶׁיֵּשׁ לָהֶם בַּגָּלוּת, הַכֹּל הוּא מֵחֲמַת שֶׁנָּפְלוּ מֵהַדַּעַת וְתוֹלִין הַכֹּל בַּטֶּבַע וּבְמִקְרִים וּבְמַזָּל, וּמֵחֲמַת זֶה יֵשׁ לָהֶם צַעַר וְיִסּוּרִין כַּנַּ"ל, וְזֶה בָּא לָהֶם מֵחֲמַת שֶׁהֵם שְׁרוּיִין בֵּין הָעַכּוּ"ם וְלָמְדוּ מֵהֶם, מֵחֲמַת שֶׁרוֹאִין שְׁעָתָם מַצְלַחַת מְאֹד, וְיִשְׂרָאֵל נִבְזִים וּשְׁפָלִים, עַל־כֵּן הֵם לוֹמְדִים מֵהֶם וְתוֹלִין הַכֹּל בְּטֶבַע וּמִקְרֶה, וּמַחֲמַת זֶה בְּעַצְמוֹ יֵשׁ לָהֶם יִסּוּרִים, כִּי אִלּוּ הָיָה לָהֶם דַּעַת שֶׁהַכֹּל בְּהַשְׁגָּחָה. לֹא הָיָה לָהֶם יִסּוּרִים כְּלָל כַּנַּ"ל.
 
 
-**2.** And this, in the main, is the suffering that Israel experiences in the exile, all because they have fallen from *daat* and attribute everything to nature, coincidences and fortune. Because of this they experience suffering and affliction, as explained above. This happens to them because they live among the nations and have learned from them; because they see fate smiling upon them, while the Jewish people are despised and lowly. They therefore learn from them and attribute everything to nature and coincidence, and because of this itself they experience affliction. For if they had the *daat* that everything is by Divine Providence, they would experience no affliction whatsoever, as explained above.
+**2.** And this, in the main, is the suffering that Israel experiences in the exile, all because they have fallen from *daat* and attribute everything to nature, (coincidences) and fortune. Because of this they experience suffering and affliction, as explained above. This happens to them because they live among the (nations) and have learned from them; because they see fate smiling upon them, while the Jewish people are despised and lowly. They therefore learn from them and attribute everything to nature and coincidence, and because of this itself they experience affliction. For if they had the *daat* that everything is by Divine Providence, they would experience no affliction whatsoever, as explained above.
 
 
 ###### Likutei Moharan 250:2:2
@@ -6788,7 +6788,7 @@ Thus, in the main, the suffering of the afflictions stems from their taking the 
 וּבֶאֱמֶת יִשְׂרָאֵל הֵם לְמַעְלָה מֵהַטֶּבַע, רַק כְּשֶׁהֵם חוֹטְאִים, חַס וְשָׁלוֹם, אֲזַי נוֹפְלִים אֶל תַּחַת הַטֶּבַע, כְּמוֹ הָעַכּוּ"ם שֶׁהֵם תַּחַת הַמַּזָּל וְהַטֶּבַע, וַאֲזַי יֵשׁ לָהֶם גָּלוּת וָצַעַר, חַס וְשָׁלוֹם, וְעִקַּר הַצַּעַר וְהַגָּלוּת שֶׁלָּהֶם הוּא רַק עַל־יְדֵי־זֶה בְּעַצְמוֹ שֶׁאֵין לָהֶם דַּעַת, וְתוֹלִין בַּטֶּבַע.
 
 
-In truth, Israel is above nature. However when they sin, God forbid, they become subject to nature, like the nations, who are subject to fate and nature. Then, they experience exile and suffering, God forbid. And in the main, their suffering and exile are due only to this itself—that they lack *daat,* and attribute it to nature.
+In truth, Israel is above nature. However when they sin, God forbid, they become subject to nature, like the (nations), who are subject to fate and nature. Then, they experience exile and suffering, God forbid. And in the main, their suffering and exile are due only to this itself—that they lack *daat,* and attribute it to nature.
 
 
 ###### Likutei Moharan 250:2:3
@@ -6799,7 +6799,7 @@ In truth, Israel is above nature. However when they sin, God forbid, they become
 וּכְשֶׁהַקָּדוֹשׁ־בָּרוּךְ־הוּא רוֹצֶה לְרַחֵם עַל יִשְׂרָאֵל, וּלְהוֹשִׁיעָם מִגָּלוּתָם, וְלַעֲשוֹת קֵץ וָסוֹף מֵהַמֵּצֵר לָהֶם, אֲזַי מַמְשִׁיךְ עֲלֵיהֶם הַשְׁגָּחָה, וַאֲזַי מַכְנִיעַ וּמְבַטֵּל הַטֶּבַע וְהַמַּזָּל שֶׁהָיָה מְחַיֵּב שֶׁיִּהְיוּ יִשְׂרָאֵל נְתוּנִים תַּחַת יָדָם, וַאֲזַי מְחַיֵּב הַמֵּצֵר לָהֶם, וְיִשְׂרָאֵל עוֹלִים עֲלֵיהֶם עַל יְדֵי הַהַשְׁגָּחָה:
 
 
-And when the Holy One wishes to show compassion for the Jewish people and save them from their exile, and put an end to the nation oppressing them, He then infuses them with Providence, thus subduing and eliminating the nature and fate that obliged Israel to be under their control. Thus He destroys the nation that oppresses them, and the Jewish people ascend above them by means of Providence.
+And when the Holy One wishes to show compassion for the Jewish people and save them from their exile, and put an end to the (nation) oppressing them, He then infuses them with Providence, thus subduing and eliminating the nature and fate that obliged Israel to be under their control. Thus He (destroys the nation) that oppresses them, and the Jewish people ascend above them by means of Providence.
 
 
 
@@ -6813,7 +6813,7 @@ And when the Holy One wishes to show compassion for the Jewish people and save t
 וְדַע, שֶׁזֹּאת הַהַשְׁגָּחָה הוּא מַמְשִׁיךְ מִסּוֹף הָעוֹלָם, כִּי לֶעָתִיד בְּעֵת הַקֵּץ יִתְבַּטֵּל הַטֶּבַע לְגַמְרֵי, וְלֹא יִהְיֶה רַק הַשְׁגָּחָה לְבַד, כְּמָה שֶׁכָּתוּב (ישעיהו נ״א:ו׳): כִּי הַשָּׁמַיִם כֶּעָשָׁן נִמְלָחוּ וְהָאָרֶץ כַּבֶּגֶד תִּבְלֶה, הַיְנוּ שֶׁיִּתְבַּטֵּל הַטֶּבַע שֶׁהִיא עַל פִּי מַעֲרֶכֶת הַכּוֹכָבִים וּמַזָּלוֹת, וְזֶהוּ נִמְלָחוּ, הַיְנוּ שֶׁיִּתְבַּלְבְּלוּ וְיִתְעַרְבְּבוּ כָּל הַמַּזָּלוֹת, וְלֹא יִהְיֶה שׁוּם מַזָּל רַק הַשְׁגָּחָה לְבַד, וְאָז יִהְיוּ יִשְׂרָאֵל לְמַעְלָה.
 
 
-**3.** Know, too, that He draws this Providence from the world’s end, for in the Future, at the End of Days, nature will be eliminated entirely. There will not be anything but Providence alone, as it is written (Isaiah 51:6), “For the heavens vanish like smoke, the earth wears away like a garment”—i.e., nature, which is governed by the fixed movements of the stars and constellations, will be voided. This is the meaning of “vanish”—i.e., all the constellations will be eliminated and jumbled, such that there will be no fate, just Providence alone. Then, Israel will be on top.
+**3.** Know, too, that He draws this Providence from the world’s end, for in the Future, at the End of Days, nature will be eliminated entirely. There will not be anything but Providence alone, as it is written (Isaiah 51:6), “For the heavens vanish like smoke, the earth wears away like a garment”—i.e., nature, which is governed by the fixed movements of the stars and constellations, will be voided. This is the meaning of “vanish”—i.e., all the constellations will be (eliminated) and jumbled, such that there will be no fate, just Providence alone. Then, Israel will be on top.
 
 
 ###### Likutei Moharan 250:3:2
@@ -6824,7 +6824,7 @@ And when the Holy One wishes to show compassion for the Jewish people and save t
 וְעַל־כֵּן גַּם עַתָּה כְּשֶׁהַשֵּׁם יִתְבָּרַךְ רוֹצֶה לַעֲשׂוֹת קֵץ וְסוֹף מֵאֵיזֶה עַכּוּ"ם וְשֶׁיִּהְיוּ יִשְׂרָאֵל לְמַעְלָה, אֲזַי מַמְשִׁיךְ עֲלֵיהֶם הַשְׁגָּחָה מִקֵּץ וְסוֹף הָעוֹלָם, שֶׁאָז לֹא יִהְיֶה רַק הַשְׁגָּחָה, וְעַל־יְדֵי זֹאת הַהַשְׁגָּחָה נִתְעַלִּים יִשְׂרָאֵל, וְנַעֲשֵׂה קֵץ וְסוֹף מֵהָעַכּוּ"ם שֶׁהָיָה מְצֵרָה לָהֶם. וְזֶה בְּחִינַת (יחזקאל ז׳:ב׳): קֵץ בָּא הַקֵּץ; הַיְנוּ כְּשֶׁהַקָּדוֹשׁ־בָּרוּךְ־הוּא רוֹצֶה לְהָבִיא קֵץ עַל הָעַכּוּ"ם, אֲזַי מַמְשִׁיךְ הַשְׁגָּחָה מִקֵּץ הָאַחֲרוֹן כַּנַּ"ל:
 
 
-Therefore, now as well, when the Holy One wishes to put an end to some nation and that Israel should be on top, He infuses them with Providence from the world’s end, when there will be nothing but Providence. And by means of this Providence the Jewish people ascend, and an end is made of the nation that oppressed them. This is the aspect of “The end… the end is coming” (Ezekiel 7:6)—i.e., when the Holy One wishes to put an end to a nation, He then draws Providence from the Final End, as explained above.
+Therefore, now as well, when the Holy One wishes to put an end to some (nation) and that Israel should be on top, He infuses them with Providence from the world’s end, when there will be nothing but Providence. And by means of this Providence the Jewish people ascend, and an end is made of the (nation) that oppressed them. This is the aspect of “The end… the end is coming” (Ezekiel 7:6)—i.e., when the Holy One wishes to (put an end to a nation), He then draws Providence from the Final End, as explained above.
 
 
 
@@ -6838,7 +6838,7 @@ Therefore, now as well, when the Holy One wishes to put an end to some nation an
 וּתְפִלָּה הוּא בְּחִינַת הַשְׁגָּחָה לְמַעְלָה מֵהַטֶּבַע, כִּי הַטֶּבַע מְחַיֵּב כָּךְ, וּתְפִלָּה מְשַׁנָּה הַטֶּבַע, וְהוּא בְּחִינוֹת גָּדוֹל, בְּחִינַת (דברים ד׳:ז׳): כִּי מִי גוֹי גָּדוֹל אֲשֶׁר לוֹ אֱלֹקִים קְרוֹבִים אֵלָיו כַּה' אֱלֹקֵינוּ בְּכָל קָרְאֵינוּ אֵלָיו; כִּי זֶה גְּדֻלָּתֵנוּ, שֶׁהַשֵּׁם יִתְבָּרַךְ שׁוֹמֵעַ תְּפִלָּתֵנוּ, וּמְשַׁנֶּה הַטֶּבַע עַל יְדֵי הַשְׁגָּחָתוֹ יִתְבָּרַךְ, וּכְמוֹ שֶׁכָּתוּב (מלכים ח): סַפְּרָה נָּא לִי אֶת הַגְּדוֹלוֹת אֲשֶׁר עָשָׂה אֱלִישָׁע; וּכְמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (מגילה כז): וֶאֱלִישָׁע דַּעֲבַד – בְּרַחֲמֵי הוּא דַּעֲבַד. נִמְצָא שֶׁתְּפִלָּה שֶׁהִיא בְּחִינַת נִסִּים וְהַשְׁגָּחָה, הֶפֶךְ הַטֶּבַע, הִיא בְּחִינַת גָּדוֹל:
 
 
-**4.** Prayer is the aspect of Providence, the aspect of transcending nature; for the natural course dictates a certain thing, and prayer changes nature’s course. This is the aspect of greatness, the aspect of “For what nation is so great that they have God so close to it, as God our Lord is, whenever we call upon Him?” (Deuteronomy 4:7). This is our greatness, that God hears our prayers and changes the natural order by means of His Divine Providence. As it is written (2 Kings 8:4), “Tell me, please, of the great things Elisha has done”; and as our Sages, of blessed memory said: That which Elisha accomplished, he accomplished through prayer (Megillah 27a). Thus it is that prayer, which is the aspect of miracles and Providence, is the antithesis of nature—this is the aspect of greatness.
+**4.** Prayer is the aspect of Providence, (the aspect of) transcending nature; for the natural course dictates a certain thing, and prayer changes nature’s course. This is the aspect of greatness, the aspect of “For what nation is so great that they have God so close to it, as God our Lord is, whenever we call upon Him?” (Deuteronomy 4:7). This is our greatness, that God hears our prayers and changes the natural order by means of His Divine Providence. As it is written (2 Kings 8:4), “Tell me, please, of the great things Elisha has done”; and as our Sages, of blessed memory said: That which Elisha accomplished, he accomplished through prayer (Megillah 27a). Thus it is that prayer, which is the aspect of miracles and Providence, is the antithesis of nature—this is the aspect of greatness.
 
 
 
@@ -6852,7 +6852,7 @@ Therefore, now as well, when the Holy One wishes to put an end to some nation an
 וְזֶה פֵּרוּשׁ מַה שֶּׁהֵשִׁיב אוֹבֵי טַמְיָא לְרַב קְטִינָא (ברכות נט): מַאי גּוֹהָא, בְּשָׁעָה שֶׁהַקָּדוֹשׁ־בָּרוּךְ־הוּא זוֹכֵר אֶת בָּנָיו שֶׁהֵן שְׁרוּיִין בְּצַעַר בֵּין הָעַכּוּ"ם, מוֹרִיד שְׁנֵי דְּמָעוֹת לַיָּם הַגָּדוֹל, וְקוֹלוֹ נִשְׁמָע מִסּוֹף עוֹלָם וְעַד סוֹפוֹ.
 
 
-**5.** This is the explanation of what the necromancer answered Rav Ketina: What is an earthquake? At the time the Holy One remembers His children, that they are living in suffering among the nations, He sheds two tears into the Great Sea, and His voice is heard from one end of the world to the other (Berakhot 59a).
+**5.** This is the explanation of what the necromancer answered Rav Ketina: What is an earthquake? At the time the Holy One remembers His children, that they are living in suffering among the (nations), He sheds two tears into the Great Sea, and His voice is heard from one end of the world to the other (Berakhot 59a).
 
 
 ###### Likutei Moharan 250:5:2
@@ -6863,7 +6863,7 @@ Therefore, now as well, when the Holy One wishes to put an end to some nation an
 הַיְנוּ כְּשֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא זוֹכֵר שֶׁהֵן שְׁרוּיִין בְּצַעַר בֵּין הָעַכּוּ"ם – בֵּין הָעַכּוּ"ם דַּיְקָא, כִּי זֶה עִקַּר הַצַּעַר, מַה שֶּׁהֵן שְׁרוּיִין בֵּין הָעַכּוּ"ם וְלָמְדוּ מֵהֶם וְנָפְלוּ מֵהַדַּעַת וְתוֹלִין בְּהַמַּזָּל וְהַטֶּבַע, וְזֶה עִקַּר הַצַּעַר שֶׁלָּהֶם כַּנַּ"ל,
 
 
-That is, when the Holy One recalls that they are living in suffering among the nations—specifically among the nations, for this is the crux of the suffering, that they reside among the nations and have learned from them, so that they have fallen from *daat* and attribute everything to nature and fate. This is the essence of their suffering, as explained above.
+That is, when the Holy One recalls that they are living in suffering among the (nations)—specifically among the (nations), for this is the crux of the suffering, that they reside among the (nations) and have learned from them, so that they have fallen from *daat* and attribute (everything to nature and fate). This is the essence of their suffering, as explained above.
 
 
 ###### Likutei Moharan 250:5:3
@@ -6896,7 +6896,7 @@ This is: **He sheds two tears—**He draws the elements of Providence.
 לַיָּם הַגָּדוֹל – הַיְנוּ בְּחִינוֹת הָעַכּוּ"ם הַמּוֹשְׁלִין עַל יִשְׂרָאֵל, בְּחִינַת (ישעיהו נ״ז:כ׳): וְהָרְשָׁעִים כַּיָּם נִגְרָשׁ; וַאֲזַי נַעֲשֶׂה בְּחִינוֹת גָּדוֹל, בְּחִינוֹת הַשְׁגָּחָה, בְּחִינוֹת תְּפִלָּה שֶׁהִיא בְּחִינַת גָּדוֹל כַּנַּ"ל. וְזֶהוּ:
 
 
-**into the Great Sea—**This is the aspect of the nations that rule over the Jews, the aspect of “but the wicked are like the troubled sea” (Isaiah 57:20). This then produces the aspect of greatness/Providence, the aspect of prayer, which is great, as explained above. And this is:
+**into the Great Sea—**This is the aspect of the (nations) that rule over the Jews, the aspect of “but the wicked are like the troubled sea” (Isaiah 57:20). This then produces the aspect of greatness/Providence, the aspect of prayer, which is great, as explained above. And this is:
 
 
 ###### Likutei Moharan 250:5:6
@@ -6907,7 +6907,7 @@ This is: **He sheds two tears—**He draws the elements of Providence.
 וְקוֹלוֹ נִשְׁמָע מִסּוֹף הָעוֹלָם וְעַד סוֹפוֹ; הַיְנוּ שֶׁמַּמְשִׁיךְ הַשְׁגָּחָה מִסּוֹף הָעוֹלָם מִקֵּץ הָאַחֲרוֹן, עַד סוֹפוֹ – לַעֲשׂוֹת סוֹף וְקֵץ מֵהָעַכּוּ"ם הַמּוֹשְׁלִים בְּיִשְׂרָאֵל, בְּחִינוֹת: קֵץ בָּא הַקֵּץ כַּנַּ"ל:
 
 
-**His voice is heard from one end of the world to the other—**That is, He draws Providence from “one end of the world,” from the Final End, “to the other end”—to put an end to the nation that rules over them, corresponding to “The end… the end is coming,” as explained above.
+**His voice is heard from one end of the world to the other—**That is, He draws Providence from “one end of the world,” from the Final End, “to the other end”—to put an end to the (nation that rules over them), corresponding to “The end… the end is coming,” as explained above.
 
 
 
@@ -6921,7 +6921,7 @@ This is: **He sheds two tears—**He draws the elements of Providence.
 וְזֶה בְּחִינַת דְּמָעוֹת שֶׁבּוֹכִין בְּעֵת הַצַּעַר, כִּי מֵאַחַר שֶׁיֵּשׁ לוֹ יִסּוּרִין וָצַעַר, עַל־כֵּן הוּא צָרִיךְ לִבְחִינוֹת הַשְׁגָּחָה, כְּדֵי שֶׁיִּהְיֶה לוֹ יְשׁוּעָה כַּנַּ"ל, וְעַל־כֵּן מוֹרִידִין דְּמָעוֹת כְּדֵי לְהַמְשִׁיךְ עַל יָדָם חֶלְקֵי הַהַשְׁגָּחָה וְהָרְאוּת, כִּי הַהַשְׁגָּחָה וְהָרְאוּת נִמְשָׁךְ לְתוֹךְ הַדְּמָעוֹת, בִּבְחִינוֹת: וְשָׁבוּ הֶעָבִים אַחַר הַגָּשֶׁם – זֶה הָרְאוּת, שֶׁהוֹלֵךְ אַחַר הַבֶּכִי; הַיְנוּ שֶׁהֵם מְחַסְּרִים הָרְאוּת וְנוֹטְלִים חֵלֶק מֵהָרְאוּת, נִמְצָא שֶׁהָרְאוּת נִמְשָׁךְ לְתוֹךְ הַדְּמָעוֹת כַּנַּ"ל:
 
 
-**6.** This is the aspect of tears shed at a time of suffering. On account of one’s experiencing affliction and suffering, he therefore needs the aspect of Providence in order that he might be saved, as explained above. This is why we shed tears, in order to draw through them the elements of Providence and vision. This is because Providence and vision are drawn into the tears, in the aspect of “‘The clouds return after the rain’—this is the vision, which is diminished after crying.” That is, they lessen the sight and take away a portion of the vision. Thus it is that vision is drawn into the tears, as explained above.
+**6.** This is the aspect of tears (shed) at a time of suffering. On account of one’s experiencing affliction and suffering, he therefore needs the aspect of Providence in order that he might be saved, as explained above. This is why we shed tears, in order to draw through them the elements of Providence and vision. This is because Providence and vision are drawn into the tears, in the aspect of “‘The clouds return after the rain’—this is the vision, which is diminished after crying.” That is, they lessen the sight and take away a portion of the vision. Thus it is that vision is drawn into the tears, as explained above.
 
 
 
@@ -6974,7 +6974,7 @@ Know! as a result of conflict, namely dispute, upstanding people entertain the t
 אֲבָל דַּע, שֶׁעַל־יְדֵי צְדָקָה שֶׁלָּהֶם, יֵשׁ כֹּחַ בְּמַחֲשַׁבְתָּם לְהִתְקַיֵּם אֲפִלּוּ אִם יִמְסֹר הַמִּלְחָמָה לַה'. כִּי יֵשׁ צְדָקוֹת שֶׁרְשָׁעִים נוֹתְנִים, כִּי מָצִינוּ שֶׁאֲפִלּוּ מַלְכֵי עַכּוּ"ם נוֹתְנִים צְדָקָה וְעוֹשִׂים טוֹבוֹת, כְּמוֹ שֶׁכָּתוּב (משלי כ״ח:ח׳): לְחוֹנֵן דַּלִּים יְקַבְּצֶנּוּ, כְּמוֹ שֶׁפֵּרֵשׁ רַשִׁ"י, עַיֵּן שָׁם:
 
 
-Know however, that as a result of their charity, their thoughts are able to prevail even if one hands over the conflict to God. For there are charities that the wicked give. As we find, even kings of the nations give charity and do kindness, as it is written (Proverbs 28:8), “[he] amasses it for the one who will benefit the poor,” as Rashi explains; see there.
+Know however, that as a result of their charity, their thoughts are able to prevail even if one hands over the conflict to God. For there are charities that the wicked give. As we find, even kings (of the nations) give charity and do kindness, as it is written (Proverbs 28:8), “[he] amasses it for the one who will benefit the poor,” as Rashi explains; see there.
 
 
 
@@ -7580,7 +7580,7 @@ Now in the beginning, this spring is narrow and small. Yet afterwards, it widens
 עַל כֵּן מִי שֶׁרוֹצֶה לְחַדֵּשׁ חִדּוּשִׁין דְּאוֹרַיְתָא שֶׁיֵּשׁ בָּהֶן מַמָּשׁ, הוּא צָרִיךְ לִבְכּוֹת מִקֹּדֶם, כִּי כְּשֶׁנַּעֲשִׂין נְהָרוֹת הַנַּ"ל וְהַכֹּל בָּאִים לִשְׁתּוֹת מֵהֶם, אֲזַי יָבוֹאוּ גַּם־כֵּן קְלִפּוֹת וְסִטְרָא אָחֳרָא, חַס וְשָׁלוֹם, לִשְׁתּוֹת גַּם־כֵּן מִשָּׁם, עַל־כֵּן צָרִיךְ לִבְכּוֹת מִקֹּדֶם, וַאֲזַי עוֹשֶׂה עַל־יְדֵי הַבְּכִי נְהָרוֹת, בִּבְחִינַת (איוב כ״ח:י״א, עיין רש"י שם): מִבְּכִי נְהָרוֹת חִבֵּשׁ; שֶׁעַל־יְדֵי הַבְּכִי מְתַקֵּן נְהָרוֹת, וּמִשָּׁם שׁוֹתִין דֵּי סִפּוּקָם כָּל הַקְּלִפּוֹת וְסִטְרָא אָחֳרָא. וְאַחַר־כָּךְ, כְּשֶׁעוֹשֶׂה נְהָרוֹת מֵחִדּוּשִׁין דְּאוֹרַיְתָא שֶׁמְּחַדֵּשׁ אַחַר־כָּךְ, אֲזַי יָכוֹל לְהַמְשִׁיכָם רַק לִמְקוֹמוֹת שֶׁצָּרִיךְ, שֶׁלֹּא יִשְׁתּוּ מִמֶּנּוּ זָרִים.
 
 
-Therefore, someone who wants to originate Torah insights of value must first cry. This is because when the aforementioned rivers are made and everyone comes to drink from them, the forces of evil and the Other Side come as well to drink from there, God forbid. A person therefore has to cry first, so that rivers are formed from the crying, in the aspect of “He prepared rivers from the crying” (Rashi on Job 28:11). By crying, he prepares and establishes the rivers, and all the evil forces and the Other Side drink their fill from there. Thus afterwards, when he forms rivers from the Torah insights he later originates, he is then able to draw them into only appropriate places, so that no stranger drinks from them.
+Therefore, someone who wants to originate Torah insights of value must first cry. This is because when the aforementioned rivers are made and everyone comes to drink from them, the forces of evil and the Other Side come as well to drink from there, God forbid. A person therefore has to cry first, so that rivers are formed from the crying, in the aspect of “He prepared rivers from the crying” (Rashi on Job 28:11). By crying, he prepares (and establishes) the rivers, and all the evil forces and the Other Side drink their fill from there. Thus afterwards, when he forms rivers from the Torah insights he later originates, he is then able to draw them into only appropriate places, so that no stranger drinks from them.
 
 
 ###### Likutei Moharan 262:1:4
@@ -7602,7 +7602,7 @@ This is why a work of halakhah and original insights is called a *MaSeKheTa*. Th
 וְזֶה בְּחִינַת (תהילים קל״ז:א׳): עַל נַהֲרוֹת בָּבֶל, שָׁם יָשַׁבְנוּ גַּם בָּכִינוּ – זֶה בְּחִינַת תַּלְמוּד בַּבְלִי, שֶׁנַּעֲשֶׂה אֵצֶל הַיְשִׁיבוֹת, שֶׁמֵּהֶם נַעֲשִׂין נְהָרוֹת כַּנַּ"ל. וְזֶהוּ: גַּם בָּכִינוּ – כִּי צָרִיךְ לִבְכּוֹת מִקֹּדֶם, בִּבְחִינַת: וְשִׁקֻּוַי בִּבְכִי מָסָכְתִּי, כַּנַּ"ל:
 
 
-This is also the aspect of “By the rivers of Babylon, there *YaShaVnu* (we sat down) and also wept” (Psalms 137:1). “Babylon” is the aspect of the Babylonian Talmud that was made in the YeShiVas, from which rivers are formed, as explained above. And this is “and also wept”—because it is necessary to first cry, in the aspect of “I mixed my drink with tears,” as explained above.
+This is also the aspect of “By the rivers of Babylon, there *YaShaVnu* (we sat down) and also wept” (Psalms 137:1). (“Babylon”) is the aspect of the Babylonian Talmud that was made in the YeShiVas, from which rivers are formed, as explained above. And this is “and also wept”—because it is necessary to first cry, in the aspect of “I mixed my drink with tears,” as explained above.
 
 
 
@@ -7702,7 +7702,7 @@ This is the aspect of “The men accompanied the women” (Exodus 35:22) mention
 וְעַל כֵּן כְּשֶׁנּוֹתֵן לְעָנִי שֶׁאֵינוֹ הָגוּן, אֲזַי אַדְּרַבָּא הוּא נִפְגָּם יוֹתֵר, כִּי חוֹזֵר וּמַשְׁפִּיעַ לְמָקוֹם שֶׁאֵינוֹ צָרִיךְ. וְעַיֵּן בְּמָקוֹם אַחֵר (לעיל בסי' לא, ובסי' נד), שֶׁמְּבֹאָר גַּם כֵּן שֶׁצְּדָקָה הוּא תִּקּוּן הַבְּרִית:
 
 
-Therefore, when someone gives to an undeserving pauper, then, on the contrary, he increases the blemish. For he is once again providing for a place that he should not. See also elsewhere, where it is likewise explained that charity is a rectification for the *brit* .I heard many more things regarding this from [Rebbe Nachman’s] holy lips, but forgot them, because they were not written down immediately.
+Therefore, when someone gives to an undeserving pauper, then, on the contrary, he increases the blemish. For he is once again providing for a place that he should not. See also elsewhere, where it is likewise explained that charity is a rectification for the *brit* .(I heard many more things regarding this from [Rebbe Nachman’s] holy lips, but forgot them, because they were not written down immediately.)
 
 
 
@@ -9711,7 +9711,7 @@ And this is “that He took from the man”—i.e., Supernal Man, as it is writt
 וְזֶהוּ שֶׁאָמַר רַב עַמְרָם חֲסִידָא אֶל הַמַּלְאָךְ (קדושין פא): אֲנָא בִּשְׂרָא וְאַנְתְּ אֵשׁ, וַאֲנָא עֲדִיפְנָא מִנָּךְ. בִּשְׂרָא רָאשֵׁי־תֵבוֹת: שִׁשִּׁים רִבּוֹא בְּכָרֵס אֶחָד, דְּהַיְנוּ בְּחִינַת שָׁרְשֵׁי הַנְּשָמוֹת, שֶׁעַל־יְדֵי־זֶה יֵשׁ לוֹ כֹּחַ, שֶׁיִּהְיֶה לוֹ מֶמְשָׁלָה עַל הַמַּלְאָכִים, בְּחִינַת: אֲנָא עֲדִיפְנָא מִנָּךְ, כַּנַּ"ל:
 
 
-This is also the meaning of what Rav Amram Chasida answered the angel: Even though I am *bisra* (flesh) and you are fire, I am more powerful than you (Kiddushin 81a). *BiSRA* is an acronym for *Shishim Rebo B’kareis Echad* (six-hundred thousand in a single womb)—i.e., the roots of the souls. Through this he has the ability to maintain dominion over the angels, as in “I am more powerful than you.”
+This is also the meaning of what Rav Amram Chasida answered the angel: (Even though) I am *bisra* (flesh) and you are fire, I am more powerful than you (Kiddushin 81a). *BiSRA* is an acronym for *Shishim Rebo B’kareis Echad* (six-hundred thousand in a single womb)—i.e., the roots of the souls. Through this he has the ability (to maintain dominion) over the angels, as in “I am more powerful than you.”
 
 
 ###### Likutei Moharan, Part II 1:3:1
@@ -9865,7 +9865,7 @@ And this is: “The first watch, a donkey brays.” This corresponds to the crav
 שְׁלִישִׁית – תִּינוֹק יוֹנֵק מִשְּׁדֵי אִמּוֹ, וְאִשָּׁה מְסַפֶּרֶת עִם בַּעְלָהּ; זֶה בְּחִינַת מִשְׁגָּל, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (כתובות יג.): רָאוּהָ מְדַבֶּרֶת וְכוּ',
 
 
-“The third, an infant nurses from its mother’s breasts and a woman converses with her husband.” This connotes the craving for sexual pleasure, as our Sages, of blessed memory, taught: “They saw her conversing…” (Ketuvot 13a).
+“The third, an infant nurses from its mother’s breasts and a woman converses with her husband.” This connotes (the craving for) sexual pleasure, as our Sages, of blessed memory, taught: “They saw her conversing…” (Ketuvot 13a).
 
 
 ###### Likutei Moharan, Part II 1:4:12
@@ -9887,7 +9887,7 @@ And this is the meaning of “an infant nurses from its mother’s breasts,” b
 וְזֶה שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (ע"ז ד:): לֹא הָיָה דָּוִד רָאוּי לְאוֹתוֹ מַעֲשֶׂה, שֶׁנֶּאֱמַר (תהילים ק״ט:כ״ב): וְלִבִּי חָלַל בְּקִרְבִּי. כִּי לִבִּי חָלַל בְּקִרְבִּי – רָאשֵׁי תֵבוֹת חָלָב, הַיְנוּ שֶׁעַל יְדֵי חָלָב כְּשֵׁרָה לִבּוֹ חָלַל בְּקִרְבּוֹ, וְאֵין מִתְגַּבֵּר בּוֹ תַּאֲוָה זוֹ, וְעַל־כֵּן דָּוִד, שֶׁהָיָה בִּבְחִינָה זוֹ, לֹא הָיָה רָאוּי לְאוֹתוֹ מַעֲשֶׂה. וּלְהֶפֶךְ, חָלָב אִשָּׁה חֲצוּפָה מוֹלִיד חֲמִימוּת הַרְבֵּה, בְּחִינַת: חַם לִבִּי בְּקִרְבִּי (תהילים ל״ט:ד׳) – רָאשֵׁי תֵבוֹת חָלָב וְכַנַּ"ל.
 
 
-This is as our Sages, of blessed memory, taught (Avodah Zarah 4b) : David was not suited for that deed, as it is stated (Psalms 109:22), “and my heart is hollow within me.” The initial letters of *Lebee Chalal B’kirbi* (“my heart is hollow within me”) spell *ChaLaV* (milk). In other words, because of the modest woman’s milk, his heart is hollow within him and this desire does not dominate him. Therefore David, who had attained this level, was not suited for that deed. Conversely, the milk of an immodest woman generates excessive passion in the heart, corresponding to “*Cham Lebee B’kirbi* (My heart is hot within me)” (Psalms 39:4), the initial letters of which spell *ChaLaV,* [in the manner] explained above.
+This is as our Sages, of blessed memory, taught (Avodah Zarah 4b) : David was not suited for that deed, as it is stated (Psalms 109:22), “and my heart is hollow within me.” The initial letters of *Lebee Chalal B’kirbi* (“my heart is hollow within me”) spell *ChaLaV* (milk). In other words, because of the modest woman’s milk, his heart is hollow within him and this desire does not dominate him. Therefore David, who had attained this level, was not suited for that deed. Conversely, the milk of an immodest woman generates excessive passion (in the heart), corresponding to “*Cham Lebee B’kirbi* (My heart is hot within me)” (Psalms 39:4), the initial letters of which spell *ChaLaV,* [in the manner] explained above.
 
 
 ###### Likutei Moharan, Part II 1:4:14
@@ -9942,7 +9942,7 @@ Each festival signifies a renewal of the mentalities, as a new intellect is draw
 כִּי בְּפֶסַח נִתְתַּקֵּן תַּאֲוַת מָמוֹן, כְּמוֹ שֶׁכָּתוּב (שמות י״ב:ל״ו): וַה' נָתַן אֶת חֵן הָעָם בְּעֵינֵי מִצְרַיִם וַיַּשְׁאִילוּם – בְּעַל כָּרְחָם (ברכות ט), כִּי הֵם לֹא רָצוּ כְּלָל, כִּי אָז נִתְתַּקֵּן תַּאֲוַת מָמוֹן.
 
 
-On Pesach the craving for wealth is rectified, as it is written (Exodus 12:36), “God granted the people favor in the eyes of the Egyptians, who lent them”—against their will (Berakhot 9b). The [Jews] did not want to receive anything, because the craving for wealth had at that time been rectified.
+On Pesach the craving for wealth is rectified, as it is written (Exodus 12:36), “God granted the people favor in the eyes of the Egyptians, who lent them”—against their will (Berakhot 9b). The [Jews] did not want to (receive) anything, because the craving for wealth had at that time been rectified.
 
 
 ###### Likutei Moharan, Part II 1:5:5
@@ -10756,7 +10756,7 @@ And as a result of all these concepts: **at the time appointed for our festive d
 וִימֵי הוֹדָאָה זֶה בְּחִינַת שַׁעֲשׁוּעַ עוֹלָם הַבָּא, כִּי זֶה עִקָּר שַׁעֲשׁוּעַ עוֹלָם הַבָּא – לְהוֹדוֹת וּלְהַלֵּל לִשְׁמוֹ הַגָּדוֹל יִתְבָּרַךְ וּלְהַכִּיר אוֹתוֹ יִתְבָּרַךְ, שֶׁעַל־יְדֵי־זֶה סְמוּכִים וּקְרוֹבִים אֵלָיו יִתְבָּרַךְ, כִּי כָל מַה שֶּׁיּוֹדְעִין וּמַכִּירִין אוֹתוֹ יִתְבָּרַךְ בְּיוֹתֵר, סְמוּכִין אֵלָיו בְּיוֹתֵר,
 
 
-“Days of thanksgiving” is the delight of the World to Come, for the essence of the delight of the World to Come is thanking and praising God’s great name. It is knowing and acknowledging God, through which we come nearer and closer to Him. For the more we know and acknowledge God, the nearer we are to Him..
+“Days of thanksgiving” is the delight of the World to Come, for the essence of the delight of the World to Come is thanking and praising God’s great name. It is (knowing) and acknowledging God, through which we come nearer and closer to Him. For the more we know and acknowledge God, the nearer we are to Him..
 
 
 ###### Likutei Moharan, Part II 2:1:3
@@ -10767,7 +10767,7 @@ And as a result of all these concepts: **at the time appointed for our festive d
 כִּי שְׁאָר כָּל הַדְּבָרִים יִתְבַּטְּלוּ לֶעָתִיד כֻּלָּם, בִּבְחִינַת: כָּל הַקָּרְבָּנוֹת בְּטֵלִין, חוּץ מִקָּרְבַּן תּוֹדָה (מ"ר צו פ"ט, אמור פ' כ"ז ע"ש), שֶׁלֹּא יִשָּׁאֵר לֶעָתִיד, רַק בְּחִינַת תּוֹדָה וְהוֹדָאָה, לְהוֹדוֹת וּלְהַלֵּל וְלָדַעַת אוֹתוֹ יִתְבָּרַךְ, כְּמוֹ שֶׁכָּתוּב (ישעיהו י״א:ט׳): כִּי מָלְאָה הָאָרֶץ דֵּעָה אֶת ה' כַּמַּיִם לַיָּם מְכַסִּים, שֶׁזֶּה כָּל שַׁעֲשׁוּעַ עוֹלָם הַבָּא:
 
 
-In time to come everything else will be of no consequence whatsoever, as in “All the sacrifices will be abolished other than the thanksgiving-offering” (Vayikra Rabbah 9:7, 27:12; see there). Of all the *hitKaRVut* (closeness), the only one that will remain then is the thanksgiving- *KoRBan* (offering). This is the closeness achieved through thanksgiving and expressing gratitude. Giving thanks and praise and knowing and acknowledging God, as it is written (Isaiah 11:9), “for the earth will be filled with *daat* (unitive knowledge and awareness) of God, as water covers the seabed”—this is the entire delight of the World to Come.
+In time to come everything else will be of no consequence whatsoever, as in “All the sacrifices will be abolished other than the thanksgiving-offering” (Vayikra Rabbah 9:7, 27:12; see there). (Of all the *hitKaRVut* (closeness),) the only one that will remain then (is the thanksgiving- *KoRBan* (offering). This is the closeness achieved through) thanksgiving and expressing gratitude. Giving thanks and praise and knowing (and acknowledging) God, as it is written (Isaiah 11:9), “for the earth will be filled with *daat* (unitive knowledge and awareness) of God, as water covers the seabed”—this is the entire delight of the World to Come.
 
 
 ###### Likutei Moharan, Part II 2:2:1
@@ -10833,7 +10833,7 @@ And then, at the time of trouble, all the blood gathers and rises to the heart. 
 וְעַל כֵּן כְּשֶׁיֵּשׁ, חַס וְשָׁלוֹם, צָרָה לָאָדָם, הַלֵּב דּוֹפֵק בִּדְפִיקוֹת גְּדוֹלוֹת, כִּי הוּא מְבַקֵּשׁ לְנַעֲנֵעַ מֵעַצְמוֹ וּלְהַשְׁלִיכָם מֵעָלָיו, וְעַל כֵּן הוּא דּוֹפֵק בִּדְפִיקוֹת גְּדוֹלוֹת בִּשְׁעַת הַצָּרָה, חַס וְשָׁלוֹם, וְאַחַר כָּךְ כְּשֶׁיוֹצְאִין מֵהַצָּרָה, אֲזַי חוֹזְרִין תַּהֲלוּכוֹת הַדָּמִים לֵילֵךְ כַּסֵּדֶר בְּתוֹךְ שְׁבִילֵי הַגּוּף. וְעַל כֵּן הַתּוֹדָה, שֶׁהִיא בָּאָה כְּשֶׁיוֹצְאִין מֵהַצָּרָה, הִיא מְכֻנָּה בְּשֵׁם הֲלָכָה, עַל שֵׁם תַּהֲלוּכוֹת הַדָּמִים, שֶׁהוֹלְכִין כַּסֵּדֶר כְּשֶׁיוֹצְאִין מֵהַצָּרָה כַּנַּ"ל:
 
 
-Therefore, when a person experiences troubles, God forbid, his heart pounds. Seeking to shake them off and rid itself of them, it pounds when trouble strikes, God forbid. But afterwards, when one emerges from danger, the blood’s coursing through the body’s arteries returns to normal. The thanksgiving that ensues when one emerges from danger is known as *HaLaKhah,* on account of the *taHaLuKhot* (coursing) of the blood returning to flow normally through the body’s arteries when one emerges from danger.
+Therefore, when a person experiences troubles, God forbid, his heart pounds. Seeking to shake them off and rid itself of them, it pounds when trouble strikes, God forbid. But afterwards, when one emerges from danger, the blood’s coursing through the body’s arteries returns to normal. The thanksgiving that ensues when one emerges from danger is known as *HaLaKhah,* on account of the *taHaLuKhot* (coursing) of the blood (returning to flow) normally (through the body’s arteries) when one emerges from danger.
 
 
 ###### Likutei Moharan, Part II 2:3:1
@@ -11515,7 +11515,7 @@ Then, after the mitigation, it is yerapei, with a *TZeiReI,* as in “Is there n
 **א** וְאֶת הָעֹרְבִים צִוִּיתִי לְכַלְכֶּלְךָ (מלכים־א יז) – זֶה בְּחִינַת צְדָקָה. כִּי בַּתְּחִלָּה, כְּשֶׁמַּתְחִילִין לְהִתְנַדֵּב לִצְדָקָה, אֲזַי צְרִיכִין לְשַׁבֵּר אֶת הָאַכְזָרִיּוּת שֶׁלּוֹ לְהָפְכוֹ לְרַחֲמָנוּת, וְזֶהוּ עִקָּר עֲבוֹדַת הַצְּדָקָה. כִּי מִי שֶׁהוּא רַחֲמָן בְּטִבְעוֹ וְנוֹתֵן צְדָקָה מֵחֲמַת רַחֲמָנוּת שֶׁבְּטִבְעוֹ, אֵין זֶה עֲבוֹדָה, כִּי יֵשׁ גַּם כַּמָּה חַיּוֹת שֶׁהֵם רַחֲמָנִים בְּטִבְעָם, רַק עִקָּר הָעֲבוֹדָה – לְשַׁבֵּר הָאַכְזָרִיּוּת לְהָפְכוֹ לְרַחֲמָנוּת.
 
 
-***“V ’et HaOrvim Tziviti LeChalkelekha*** (And I Have Commanded the Ravens to Feed You)” (1 Kings 17:4)—this alludes to charity. Initially, when a person begins donating charity, he has to break his heartlessness and turn it into compassion. This is the essential devotion of charity. When someone naturally compassionate gives charity purely out of his compassionate instinct, it is not an act of devotion—there are also animals that are compassionate by nature. Rather, the essential devotion is transforming cruelty into compassion.
+***“V ’et HaOrvim Tziviti LeChalkelekha*** (And I Have Commanded the Ravens to Feed You)” (1 Kings 17:4)—this alludes to charity. Initially, when a person begins donating charity, he has to break his heartlessness and turn it into compassion. This is the essential devotion of charity. When someone naturally compassionate gives charity purely out of his compassionate instinct, it is not an act of devotion—there are (also animals) that are compassionate by nature. Rather, the essential devotion is transforming cruelty into compassion.
 
 
 ###### Likutei Moharan, Part II 4:1:3
@@ -11537,7 +11537,7 @@ This is the meaning of “And I have commanded the ravens to feed you.” The ra
 **ב** וּבְחִינָה זוֹ, דְּהַיְנוּ הַתְחָלַת הַצְּדָקָה הִיא קָשָׁה וּכְבֵדָה מְאֹד. כִּי כָל הָעֲבוֹדוֹת וְכָל הַתְּשׁוּבוֹת, כָּל מַה שֶּׁרוֹצִין לַעֲשׂוֹת אֵיזֶה עֻבְדָּא בַּעֲבוֹדַת הַשֵּׁם, כַּמָּה קָלִין שֶׁל אוֹי וַאֲבוֹי וְכַמָּה גְּנִיחוֹת וְכַמָּה כְּפִילוּת וְכַמָּה הַטָּיוֹת (הַיְנוּ תְּנוּעוֹת מְשֻׁנּוֹת שֶׁעוֹשִׂין יִרְאֵי ה' בַּעֲבוֹדָתָם) צְרִיכִין לַעֲשׂוֹת קֹדֶם שֶׁעוֹשִׂין אֵיזֶה עֻבְדָּא. וְעִקָּר בַּהַתְחָלָה, שֶׁאָז קָשֶׁה מְאֹד, כִּי כָל הַתְחָלוֹת קָשׁוֹת (מכילתא פ' יתרו והובא בפירש"י שם), וּצְרִיכִין כַּמָּה קָלִין וְכַמָּה גְּנִיחוֹת וְכוּ' קֹדֶם שֶׁמַּתְחִילִין אֵיזֶהוּ הַתְחָלָה.
 
 
-**2.** Beginning the devotion of charity is very difficult and demanding. All devotions and all acts of repentance—whatever act one wants to carry out in service of God—must be preceded by many cries of “*Oy vavoy!*” and many groans, genuflections and gesticulations {i.e., the contortions which the God-fearing make during their devotions}. This is mainly at the beginning, for it is very difficult then, because all beginnings are difficult (Mekhilta: Bachodesh 2). One needs many cries and sighs, etc., before giving birth to any act.
+**2.** Beginning the devotion of charity is very difficult and demanding. All devotions and all acts of repentance—whatever act one wants to carry out in service of God—must be preceded by many cries of “*Oy vavoy!*” and many groans, genuflections and gesticulations {i.e., the contortions which the God-fearing make during their devotions}. This is mainly at the beginning, for it is very difficult then, because all beginnings are difficult (Mekhilta: Bachodesh 2). One needs many cries and sighs, etc., before (giving birth to any act).
 
 
 ###### Likutei Moharan, Part II 4:2:2
@@ -11559,7 +11559,7 @@ Afterwards as well, after the beginning, service of God does not come easily. As
 וּבִפְרָט מַבְכִּירָה, דְּהַיְנוּ הוֹלָדָה רִאשׁוֹנָה שֶׁל אִשָּׁה, שֶׁאָז קָשֶׁה עָלֶיהָ מְאֹד, כְּמוֹ שֶׁכָּתוּב (ירמיהו ד׳:ל״א): צָרָה כְּמַבְכִּירָה, שֶׁזֶּה בְּחִינַת הַהַתְחָלָה, בְּחִינַת: כָּל הַתְחָלוֹת קָשׁוֹת כַּנַּ"ל.
 
 
-This is especially so for a first-time birth, because a woman’s first delivery is very difficult for her, as it is written, “in anguish, like she that gives birth for the first time” (Jeremiah 4:31). This is a beginning, which is very difficult, as in, “all beginnings are difficult.”
+This is especially so for a first-time birth, because a woman’s first delivery is very difficult for her, as it is written, “in anguish, like she that gives birth for the first time” (Jeremiah 4:31). This is a beginning, (which is very difficult, as in,) “all beginnings are difficult.”
 
 
 ###### Likutei Moharan, Part II 4:2:4
@@ -11592,7 +11592,7 @@ And in charity itself there is also a beginning. This is when one begins to give
 **ג** אַךְ הַתּוֹעֶלֶת שֶׁל הַצְּדָקָה גָּדוֹל מְאֹד מְאֹד, כִּי הַצְּדָקָה מוֹעֶלֶת תָּמִיד, כִּי צָרְכֵי הַגּוּף הֵם רַבִּים מְאֹד, וַאֲפִלּוּ הַהֶכְרֵחִיּוֹת הֵם רַבִּים וּגְדוֹלִים מְאֹד: אֲכִילָה וּשְׁתִיָּה וּמַלְבּוּשִׁים וְדִירוֹת, שֶׁיְּכוֹלִין לְבַלּוֹת יָמָיו וְשָׁנָיו אֲפִלּוּ עַל הַהֶכְרֵחִיּוֹת לְבַד, וְהֵם מוֹנְעִין אֶת הָאָדָם מְאֹד מֵעֲבוֹדַת הַבּוֹרֵא,
 
 
-**3.** Nevertheless, the benefit of giving charity is extremely great, as charity helps always. The body’s needs are numerous. Even the essentials—such as eating, drinking, clothing and shelter—are numerous and vast. One can spend all one’s days and years on the necessities alone, and they considerably hinder a person’s service of the Creator.
+**3.** Nevertheless, the benefit of giving charity is extremely great, as charity helps always. The body’s needs are numerous. Even the essentials—(such as) eating, drinking, clothing and shelter—are numerous and vast. One can spend all one’s days and years on the necessities alone, and they considerably hinder a person’s service of the Creator.
 
 
 ###### Likutei Moharan, Part II 4:3:2
@@ -11625,7 +11625,7 @@ The labors and works that we engage in create “the Tabernacle.” All works ar
 וְל"ט מְלָאכוֹת הֵם כְּנֶגֶד מְלֶאכֶת הַמִּשְׁכָּן, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (שבת מט:): אָבוֹת מְלָאכוֹת אַרְבָּעִים חָסֵר אַחַת – כְּנֶגֶד מִי כְּנֶגֶד מְלֶאכֶת הַמִּשְׁכָּן. וְצִיּוּרָא דְּמַשְׁכְּנָא כְּצִיּוּרָא דְּעֻבְדָּא דִּבְרֵאשִׁית (ת"ז דף יב בהקדמה), וְהָאָדָם עוֹשֶׂה הַמְּלָאכָה, וְצִיּוּרָא דְּגוּפָא כְּצִיּוּרָא דְּמַשְׁכְּנָא (בהקדמת התיקונים שם). נִמְצָא שֶׁעַל יְדֵי הָאָדָם שֶׁעוֹשֶׂה הַמְּלָאכָה וְהָעֵסֶק, עַל־יְדֵי־זֶה נַעֲשֶׂה בְּחִינַת מִשְׁכָּן, כְּשֶׁעוֹשֶׂה הַמְּלָאכָה וְהָעֵסֶק כָּרָאוּי, כְּמוֹ שֶׁצָּרִיךְ לַעֲשׂוֹת, וְעַל־יְדֵי־זֶה נוֹתֵן חִיּוּת וְהֶאָרָה לְמַעֲשֵׂה בְרֵאשִׁית, וְהוּא קִיּוּם הָעוֹלָם. נִמְצָא שֶׁגַּם זֶה הוּא עֲבוֹדַת הַבּוֹרֵא:
 
 
-And the thirty-nine-works correspond to the works of the Tabernacle, as our Sages, of blessed memory, taught: What do the forty-less-one primary works parallel? They parallel the works of the Tabernacle (Shabbat 49b), for the forms of the Tabernacle resembled the forms of the Act of Creation (see Tikkuney Zohar, Introduction, p.13a). A nd [they parallel] the human who does the work, for the form of the [human] body resembles the form of the Tabernacle (ibid.). It follows that by a person engaging in work and labor, a Tabernacle is created. When he performs the work and labor fittingly, the way he should, he gives vitality to the Act of Creation and illuminates it, and [his labor] is the world’s mainstay. It follows that this, too, is the service of God.
+And the thirty-nine-works correspond to the works of the Tabernacle, as our Sages, of blessed memory, taught: What do the forty-less-one primary works parallel? They parallel the works of the Tabernacle (Shabbat 49b), for the forms of the Tabernacle resembled the forms of the Act of Creation (see Tikkuney Zohar, Introduction, p.13a). A nd [they parallel] the human (who does) the work, for the form of the [human] body resembles the form of the Tabernacle (ibid.). It follows that by a person engaging in work and labor, a Tabernacle is created. When he performs the work and labor fittingly, the way he should, he gives vitality to the Act of Creation and illuminates it, and [his labor] is the world’s mainstay. It follows that this, too, is the service of God.
 
 
 ###### Likutei Moharan, Part II 4:3:5
@@ -11647,7 +11647,7 @@ Even so, if He were to pour His lovingkindness upon us, we would have no need fo
 וּמֵאַחַר שֶׁהוּא יִתְבָּרַךְ הָיָה יָכוֹל לִבְרֹא עוֹלָמוֹת כָּאֵלּוּ בְּלִי אִתְעָרוּתָא דִּלְתַתָּא כְּלָל, רַק עַל־יְדֵי חַסְדּוֹ, בְּוַדַּאי הוּא יָכוֹל לְהַחֲיוֹת וּלְקַיֵּם הָעוֹלָמוֹת רַק עַל־יְדֵי חַסְדּוֹ, וְלֹא הָיִינוּ צְרִיכִים לַעֲשׂוֹת כְּלָל שׁוּם עֵסֶק וּמְלָאכָה, וַאֲפִלּוּ הַהֶכְרֵחִיּוֹת הָיוּ נַעֲשִׂין עַל־יְדֵי אֲחֵרִים, כְּמוֹ שֶׁכָּתוּב (ישעיהו ס״א:ה׳-ו׳): וְעָמְדוּ זָרִים וְרָעוּ צֹאנְכֶם, וּבְנֵי נֵכָר אִכָּרֵיכֶם וְכֹרְמֵיכֶם, וְאַתֶּם כֹּהֲנֵי ה' תִּקָּרֵאוּ. כֹּהַנֵי ה' דַיְקָא, בְּחִינַת חֶסֶד, בְּחִינַת: עוֹלָם חֶסֶד יִבָּנֶה, הַיְנוּ שֶׁיִּהְיוּ נִקְרָאִים כֹּהֲנֵי ה', בְּחִינַת חֶסֶד, שֶׁאֵין צְרִיכִים לַעֲשׂוֹת שׁוּם מְלָאכָה, רַק הָעוֹלָם מִתְקַיֵּם בְּחַסְדּוֹ כַּנַּ"ל. אַךְ כְּשֶׁהַחֶסֶד נִתְעַכֵּב, חַס וְשָׁלוֹם, וְאֵין מַשְׁפִּיעַ עָלֵינוּ חַסְדּוֹ, אֲזַי צְרִיכִין לַעֲשׂוֹת בִּשְׁבִיל אִתְעָרוּתָא דִּלְתַתָּא כַּנַּ"ל.
 
 
-Considering that God could have created worlds such as these solely by means of His lovingkindness, without any arousal from below, He can certainly sustain and perpetuate the worlds solely by means of His lovingkindness. Then we would not have had to engage in any labor or work whatsoever, as even the [work for one’s] necessities would be done by others, as it is written (Isaiah 61:5-6), “Foreigners will stand and pasture your flocks, and the sons of the stranger will be your ploughmen and your vineyard workers. And you will be called ‘priests of God.’” Specifically “priests of God,” which is the concept of lovingkindness, as in “The world is built on lovingkindness.” In other words, they will be called “priests of God”/God’s lovingkindness, for they will not have to engage in any labor or work. The world will sustain itself solely by His lovingkindness. But when the lovingkindness is held back with God, God forbid, so that He does not bestow His lovingkindness upon us, it is necessary to act to effect an arousal from below.
+Considering that God could have created worlds such as these solely by means of His lovingkindness, without any arousal from below, He can certainly sustain and perpetuate the worlds solely by means of His lovingkindness. Then we would not have had to engage in any labor or work whatsoever, as even the [work for one’s] necessities would be done by others, as it is written (Isaiah 61:5-6), “Foreigners will stand and pasture your flocks, and the sons of the stranger will be your ploughmen and your vineyard workers. And you will be called ‘priests of God.’” Specifically “priests of God,” which is the concept of lovingkindness, as in “The world is built on lovingkindness.” In other words, they will be called “priests of God”/(God’s) lovingkindness, for they will not have to engage in any (labor or) work. The world will sustain itself solely by His lovingkindness. But when the lovingkindness is held back (with God), God forbid, so that He does not bestow His lovingkindness upon us, it is necessary to act to effect an arousal from below.
 
 
 ###### Likutei Moharan, Part II 4:3:7
@@ -11658,7 +11658,7 @@ Considering that God could have created worlds such as these solely by means of 
 וְזֶה בְּחִינַת (תהילים ס״ב:י״ג): וּלְךָ ה' הַחֶסֶד, כִּי אַתָּה תְּשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ. הַיְנוּ כְּשֶׁהַחֶסֶד נִתְעַכֵּב אֶצְלוֹ יִתְבָּרַךְ, שֶׁזֶּה בְּחִינַת: וּלְךָ ה' הַחֶסֶד – שֶׁהַחֶסֶד נִתְעַכֵּב אֶצְלוֹ יִתְבָּרַךְ וְאֵין מַשְׁפִּיעוֹ עָלֵינוּ, אֲזַי: כִּי אַתָּה תְּשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ, הַיְנוּ כְּפִי הָעֲשִׂיּוֹת וְהָעֲסָקִים שֶׁעוֹשֶׂה, כֵּן הוּא יִתְבָּרַךְ מְשַׁלֵּם. כִּי צְרִיכִין לַעֲשׂוֹת דַּוְקָא, מֵחֲמַת שֶׁהַחֶסֶד נִתְעַכֵּב אֶצְלוֹ יִתְבָּרַךְ וְאֵינוֹ מַשְׁפִּיעוֹ עָלֵינוּ, אֲבָל אִם הָיָה מַשְׁפִּיעַ עָלֵינוּ הַחֶסֶד, לֹא הָיִינוּ צְרִיכִין לַעֲשׂוֹת כְּלָל, וַאֲזַי הָיָה נִתְקַיֵּם: כִּי אַתָּה תְּשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ, כְּאִלּוּ הוּא עוֹשֶׂה, כִּי אֵין צְרִיכִין לַעֲשׂוֹת כְּלָל כְּשֶׁשּׁוֹפֵעַ חַסְדּוֹ כַּנַּ"ל:
 
 
-This is the meaning of “Yours, O God, is lovingkindness, for You pay each man commensurate with his deeds” (Psalms 62:13). When the lovingkindness is held back with God, that is, “Yours, O God, is lovingkindness,” for the lovingkindness is held back with God and He does not bestow it upon us—then “for You pay each man commensurate with his deeds,” i.e., God repays him commensurate with his actions and labors. His actions must be specifically in order to effect an arousal, because the lovingkindness is held back with God and He does not bestow it upon us. If, however, He would bestow the lovingkindness upon us, we would not have to act at all. Then, “for You pay each man as if his deeds” would be fulfilled—it would be *as if* he acts, for we do not have to do anything when He bestows His lovingkindness.
+This is the meaning of “Yours, O God, is lovingkindness, for You pay each man commensurate with his deeds” (Psalms 62:13). When the lovingkindness is held back with God, that is, “Yours, O God, is lovingkindness,” for the lovingkindness is held back with God and He does not bestow it upon us—then “for You pay each man commensurate with his deeds,” i.e., God repays (him) commensurate with his actions and labors. His actions must be specifically (in order to effect an arousal), because the lovingkindness is held back with God and He does not bestow it upon us. If, however, He would bestow the lovingkindness upon us, we would not have to act at all. Then, “for You pay each man as if his deeds” would be fulfilled—it would be *as if* he acts, for we do not have to do anything when He bestows His lovingkindness.
 
 
 ###### Likutei Moharan, Part II 4:4:1
@@ -11702,7 +11702,7 @@ This is the meaning of “and behold! the staff of Aharon of the house of Levi h
 אֲבָל כְּשֶׁאֵין נִתְגַּלֶּה הָרָצוֹן, וְסוֹבְרִים שֶׁיֵּשׁ חִיּוּב הַטֶּבַע, חַס וְשָׁלוֹם, וּכְאִלּוּ מִתְנַהֵג הַכֹּל עַל־פִּי הַטֶּבַע, חַס וְשָׁלוֹם, אֵין שַׁיָּךְ יִרְאָה כְּלָל, כִּי אֵין שָׂכָר וָעֹנֶשׁ כְּלָל, חַס וְשָׁלוֹם, מֵאַחַר שֶׁהַכֹּל מִתְנַהֵג רַק כְּפִי חִיּוּב הַטֶּבַע, חַס וְשָׁלוֹם. נִמְצָא שֶׁעִקָּר הַיִּרְאָה – עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן:
 
 
-But when Divine Will is concealed and people presume that there is determinism, God forbid—as if everything is governed by the laws of nature, God forbid—fear of Heaven has no application. This is because there is no reward and punishment, God forbid, since everything is determined by nature’s dictates, God forbid. It follows that fear of Heaven is mainly the result of the revelation of Divine Will—that everything is governed solely by God’s Will.
+But when Divine Will is concealed and people presume that there is determinism, God forbid—as if everything is governed by the laws of nature, God forbid—fear of Heaven has no application. This is because there is no reward and punishment, God forbid, since everything is determined by nature’s dictates, God forbid. It follows that fear of Heaven is mainly the result of the revelation of Divine Will—(that everything is governed solely by God’s Will).
 
 
 ###### Likutei Moharan, Part II 4:6:1
@@ -11801,7 +11801,7 @@ This is as in “The righteous one will rejoice when he sees revenge, he will ba
 וּכְמוֹ שֶׁכָּתוּב (שם): וְיֹאמַר אָדָם אַךְ פְּרִי לַצַּדִּיק, אַךְ יֵשׁ אֱלֹקִים שֹׁפְטִים בָּאָרֶץ. דְּהַיְנוּ, שֶׁנִּתְגַּלֶּה שֶׁיֵּשׁ אֱלֹקִים שׁוֹפֵט בִּרְצוֹנוֹ, וְיֵשׁ פְּרִי לַצַּדִּיק, וּבָהֶם יִנְקֹם, וְעַל־יְדֵי־זֶה: יִשְׂמַח צַדִּיק. וְזֶה בְּחִינַת שִׂמְחַת יוֹם טוֹב, עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן, שֶׁנִּתְגַּלֶּה בְּיוֹם טוֹב עַל־יְדֵי קוֹל הַקְּרִיאָה, שֶׁהַיּוֹם טוֹב מַכְרִיז וְקוֹרֵא אֶת הָרָצוֹן כַּנַּ"ל,
 
 
-This is also as it is written, “Men will say: There is, indeed, reward for the righteous; there is, indeed, a God Who judges the land.” When it is revealed that there is a God who judges as He wills, and that there is “reward for the righteous” and He will take revenge against [those that afflicted] them, then “The righteous one will rejoice.” This is the joy of the festivals—i.e., the revelation of Divine Will, revealed on the festival through the proclamation, for the festival announces and proclaims Divine Will.
+This is also as it is written, “Men will say: There is, indeed, reward for the righteous; there is, indeed, a God Who judges the land.” (When) it is revealed that there is a God who judges as He wills, and that there is “reward for the righteous” and He will take revenge against [those that afflicted] them, (then) “The righteous one will rejoice.” This is the joy of the festivals—i.e., the revelation of Divine Will, revealed on the festival through the proclamation, for the festival announces and proclaims Divine Will.
 
 
 ###### Likutei Moharan, Part II 4:6:10
@@ -11812,7 +11812,7 @@ This is also as it is written, “Men will say: There is, indeed, reward for the
 אַךְ לֹא כָּל אֶחָד וְאֶחָד שׁוֹמֵעַ קוֹל הַקְּרִיאָה הַנַּ"ל שֶׁל יוֹם טוֹב, כִּי יֵשׁ חַיּוֹת רָעוֹת דּוֹרְסִים וְטוֹרְפִים, וְהֵם חַכְמֵי הַטֶּבַע, שֶׁמַּרְאִין בְּחָכְמָתָם הַמֻּטְעֵית שֶׁהַכֹּל עַל פִּי הַטֶּבַע, וּכְאִלּוּ אֵין שׁוּם רָצוֹן, חַס וְשָׁלוֹם, וַאֲפִלּוּ הָאוֹתוֹת נוֹרָאוֹת שֶׁעָשָׂה עִמָּנוּ הַשֵּׁם יִתְבָּרַךְ, מְשִׂימִים הַכֹּל בְּתוֹךְ דֶּרֶךְ הַטֶּבַע. וְהַחֲכָמִים הַלָּלוּ הֵם בְּחִינַת חַיּוֹת רָעוֹת, וְהֵם דּוֹרְסִים וְטוֹרְפִים רַבִּים מִבְּנֵי עַמֵּנוּ, שֶׁטּוֹעִים גַּם כֵּן אַחֲרֵיהֶם וְסוֹבְרִים כְּמוֹתָם, כְּאִלּוּ הַכֹּל עַל פִּי חִיּוּב הַטֶּבַע, חַס וְשָׁלוֹם, וּכְשֶׁהֵם מִתְגַּבְּרִים, אֲזַי קוֹל שַׁאֲגָתָם עוֹלֶה וּמִתְגַּבֵּר עַל קוֹל הַקְּרִיאָה שֶׁל יוֹם טוֹב, שֶׁקּוֹרֵא אֶת הָרָצוֹן, וַאֲזַי נִשְׁבָּת שִׂמְחַת יוֹם טוֹב, חַס וְשָׁלוֹם, כִּי עִקָּר שִׂמְחַת יוֹם טוֹב – עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן כַּנַּ"ל.
 
 
-However, not everyone hears the festival’s proclamation, on account of the wild animals that claw at and tear apart their prey. These are the deterministic scientists who demonstrate through their erroneous ideologies that everything is caused by the laws of nature, as if there is no Divine Will whatsoever, God forbid. Even the awesome miraculous signs that God has performed on our behalf, they associate with nature. These scientists are like wild animals; they prey upon many of our fellow Jews, who mistakenly follow them and think like them, as if [it were true that] everything is determined by the dictates of nature, God forbid. And when they grow strong, the roaring sound of those wild animals drowns out the festival’s proclamation, which proclaims Divine Will. As a result, the joy of the festival ceases, God forbid, because the main joy of the festival comes about through the revelation of Divine Will.
+However, not everyone hears the festival’s proclamation, on account of the wild animals that claw at and tear apart their prey. These are the deterministic scientists who demonstrate through their erroneous ideologies that everything is caused by the laws of nature, as if there is no Divine Will (whatsoever), God forbid. Even the awesome miraculous signs that God has performed on our behalf, they associate with nature. These scientists are like wild animals; they prey upon many of our fellow Jews, who mistakenly follow them and think like them, as if [it were true that] everything is determined by the dictates of nature, God forbid. And when they grow strong, the roaring sound (of those wild animals) drowns out the festival’s proclamation, which proclaims Divine Will. As a result, the joy of the festival ceases, God forbid, because the main joy of the festival comes about through the revelation of Divine Will.
 
 
 ###### Likutei Moharan, Part II 4:6:11
@@ -11823,7 +11823,7 @@ However, not everyone hears the festival’s proclamation, on account of the wil
 וְזֶה בְּחִינַת (שם עד): שָׁאֲגוּ צֹרְרֶיךָ בְּקֶרֶב מוֹעֲדֶךָ, שָׂמוּ אוֹתֹתָם אֹתוֹת – שֶׁשַּׁאֲגַת הַצּוֹרְרִים, דְּהַיְנוּ קוֹל הַחַיּוֹת רָעוֹת, שֶׁהֵם חַכְמֵי הַטֶּבַע, נִכְנָס בְּקֶרֶב הַמּוֹעֲדִים מַמָּשׁ, הַיְנוּ בְּתוֹךְ קוֹל הַקְּרִיאָה שֶׁל יוֹם טוֹב, שֶׁמַּכְרִיז וְקוֹרֵא אֶת הָרָצוֹן כַּנַּ"ל, וְשַׁאֲגַת הַצּוֹרְרִים נִכְנָס בְּתוֹכָם מַמָּשׁ, וְשׁוֹאֲגִים בְּקוֹלָם שֶׁהַכֹּל רַק עַל פִּי חִיּוּב הַטֶּבַע, חַס וְשָׁלוֹם, כְּפִי סֵדֶר אוֹתוֹת הַשָּׁמַיִם. וְזֶה: שָׂמוּ אוֹתֹתָם אֹתוֹת – שֶׁמְּשִׂימִים אוֹתוֹת הַשָּׁמַיִם לְאוֹתוֹת, שֶׁאוֹמְרִים שֶׁהַכֹּל רַק עַל פִּי אוֹתוֹת הַשָּׁמַיִם, כְּפִי חִיּוּב הַטֶּבַע, חַס וְשָׁלוֹם:
 
 
-This is the meaning of “Your enemies roared inside *Mo’ADekha* (Your meeting place), they made their signs for signs” (Psalms 74:4). The roar of the enemies—i.e., the sound of the wild animals, i.e., the deterministic scientists—literally penetrates the *Mo ’ED* (festival), namely their proclamation, which announces and proclaims Divine Will. The roar of the enemies literally enters them, so that they roar loudly and demonstrate that everything is determined solely by the laws of nature, God forbid, according to the order of the heavenly signs. This is “they made their signs for signs”—they turn the heavenly signs into signs, saying that everything is caused by the heavenly signs as determined by nature, God forbid. This is the reason that not everyone is able to hear the festival’s proclamation.
+This is the meaning of “Your enemies roared inside *Mo’ADekha* (Your meeting place), they made their signs for signs” (Psalms 74:4). The roar of the enemies—i.e., the sound of the wild animals, i.e., the deterministic scientists—literally penetrates the *Mo ’ED* (festival), namely their proclamation, which announces and proclaims Divine Will. The roar of the enemies literally enters them, so that they roar loudly (and demonstrate) that everything is determined solely by the laws of nature, God forbid, according to the order of the heavenly signs. This is “they made their signs for signs”—they turn the heavenly signs into signs, saying that everything is caused by the heavenly signs as determined by nature, God forbid. (This is the reason that not everyone is able to hear the festival’s proclamation.)
 
 
 ###### Likutei Moharan, Part II 4:7:1
@@ -11834,7 +11834,7 @@ This is the meaning of “Your enemies roared inside *Mo’ADekha* (Your meeting
 **ז** וְהַכְנָעָתָם שֶׁל אֵלּוּ הַחַיּוֹת רָעוֹת, חַכְמֵי הַטֶּבַע, הוּא עַל־יְדֵי חָכָם גָּדוֹל שֶׁבִּקְּדֻשָּׁה, שֶׁיָּכוֹל לְקַשֵּׁר כָּל הָרְצוֹנוֹת בְּשֹׁרֶשׁ הָרָצוֹן, שֶׁשָּׁם הוּא בְּחִינַת הִסְתַּלְּקוּת מֹשֶׁה, כַּיָּדוּעַ (זוהר פ' יתרו פח: וע' זוהר נשא קכ"ט). וְהוּא בְּחִינַת מֵצַח הָרָצוֹן, בְּחִינַת (שמות כ״ח:ל״ח): וְהָיָה עַל מִצְחוֹ לְרָצוֹן. וְצָרִיךְ לְקַשֵּׁר כָּל הָרְצוֹנוֹת שֶׁיֵּשׁ בָּעוֹלָם לְשֹׁרֶשׁ הָרָצוֹן, וְעַל־יְדֵי־זֶה הוּא מִתְגַּבֵּר וּמַכְנִיעַ וְסוֹתֵר דֵּעוֹת חַכְמֵי הַטֶּבַע, שֶׁכּוֹפְרִים בְּרָצוֹן.
 
 
-**7.** Overcoming these wild animals, the deterministic scientists, is through a great and holy sage. He is able to bind all wills to the root of Divine Will, which conceptually is the level at which Moshe passed away, as is known (Zohar II, p.88b). This is the Brow of *Ratzon,* as in “and it shall be on his brow always to bring them *ratzon*” (Exodus 28:38). He must bind all the wills of this world to the root of Divine Will. This strengthens and empowers the lower will by means of the root of Divine Will, and it overcomes and refutes the ideology of the deterministic scientists who heretically deny Divine Will.
+**7.** Overcoming these wild animals, the deterministic scientists, is through a great and holy sage. He is able to bind all wills to the root of Divine Will, which conceptually is the level at which Moshe passed away, as is known (Zohar II, p.88b). This is the Brow of *Ratzon,* as in “and it shall be on his brow (always) to bring them *ratzon*” (Exodus 28:38). He must bind all the wills of this world to the root of Divine Will. This strengthens (and empowers the lower will by means of the root of Divine Will), and it overcomes and refutes the ideology of the deterministic scientists who heretically deny Divine Will.
 
 
 ###### Likutei Moharan, Part II 4:7:2
@@ -11889,7 +11889,7 @@ Now, there are times when the influence of the Serpent’s Brow becomes the more
 אֲבָל כְּשֶׁהַזְּקֵנִים, הַמַּאֲרִיכֵי יָמִים שֶׁבַּדּוֹר, פּוֹגְמִים אֶת יְמֵיהֶם וְאֵין מוֹסִיפִין אוֹר קְדֻשָּׁה וָדַעַת בְּכָל יוֹם וָיוֹם, מִזֶּה יוֹנֵק מֵצַח הַנָּחָשׁ, חָכְמַת הַטֶּבַע הַנַּ"ל, (כִּי מִנְּפִילַת הַיָּמִים שֶׁל הַזְּקֵנִים, אֲשֶׁר אֵין דַּעְתָּם מִתְיַשֶּׁבֶת כַּנַּ"ל, מִפְּגַם הַדַּעַת הַזֶּה שֶׁל אֵלּוּ הַזְּקֵנִים יוֹנֵק מֵצַח הַנָּחָשׁ, שֶׁהוּא חָכְמַת הַטֶּבַע) וּמִתְגַּבֵּר, חַס וְשָׁלוֹם, דַּעַת חָכְמַת הַטֶּבַע, שֶׁכּוֹפְרִים בָּרָצוֹן עַל־יְדֵי נְפִילַת הַדַּעַת וְהַיָּמִים, שֶׁנּוֹפְלִים מֵהַזְּקֵנִים הַמַּאֲרִיכֵי יָמִים שֶׁאֵינָם כָּרָאוּי כַּנַּ"ל.
 
 
-But when the generation’s elders, those with length-of-days, spoil their days by not gaining additional light of holiness and *daat* each day, this sustains the Serpent’s Brow, the root of determinism. {This is because the Serpent’s Brow/determinism feeds off the fallen days of the elders whose minds are not becoming more settled.} Determinism, the denial of Divine Will, grows more influential, God forbid, due to the fallen *daat* and days of unworthy elders, those with length-of-days, as discussed above.
+But when the generation’s elders, those with length-of-days, spoil their days by not gaining additional light of holiness and *daat* each day, this sustains the Serpent’s Brow, the (root of) determinism. {This is because the Serpent’s Brow/determinism feeds off the fallen days of the elders whose minds are not becoming more settled.} Determinism, the denial of Divine Will, grows more influential, God forbid, due to the fallen *daat* and days of unworthy elders, those with length-of-days, as discussed above.
 
 
 ###### Likutei Moharan, Part II 4:8:3
@@ -11955,7 +11955,7 @@ As discussed above, the essential devotion of charity is “And I have commanded
 וַאֲזַי כְּשֶׁנִּכְנָע מֵצַח הַנָּחָשׁ וְנִתְגַּלֶּה בְּחִינַת מֵצַח הָרָצוֹן, אֲזַי נִכְנָעִים וְנוֹפְלִים קוֹל הַחַיּוֹת רָעוֹת, וְנִשְׁמַע קוֹל הַקְּרִיאָה שֶׁל יוֹם טוֹב, שֶׁהוּא הִתְגַּלּוּת הָרָצוֹן כַּנַּ"ל. וַאֲזַי כְּשֶׁנִּתְגַּלֶּה הָרָצוֹן, נַעֲשֶׂה יִרְאָה כַּנַּ"ל. וְעַל־יְדֵי הַיִּרְאָה יְכוֹלִין לְקַבֵּל הַחֶסֶד כַּנַּ"ל. וּכְשֶׁשּׁוֹפֵעַ הַחֶסֶד, אֲזַי אֵין צְרִיכִין לַעֲשׂוֹת שׁוּם עֵסֶק וּמְלָאכָה כַּנַּ"ל, כִּי אֲזַי נִתְקַיֵּם: וְעָמְדוּ זָרִים וְרָעוּ צֹאנְכֶם וְכוּ' וְאַתֶּם כֹּהֲנֵי ה' תִּקָּרֵאוּ וְכוּ', כַּנַּ"ל. וְכָל זֶה נַעֲשֶׂה עַל־יְדֵי הַצְּדָקָה כַּנַּ"ל. נִמְצָא שֶׁתּוֹעֶלֶת הַצְּדָקָה גָּדוֹל מְאֹד:
 
 
-And then, once the Serpent’s Brow is overcome and the Brow of Divine Will is revealed, the sound of the wild animals is quieted and the festival’s proclamation, the revelation of Divine Will, is heard, as discussed above. The revelation of Divine Will then leads to the fear of Heaven, as discussed above. Fear of Heaven makes it possible to receive lovingkindness, as discussed above. And when lovingkindness descends, we will not have to engage in any labor or work. “Foreigners will stand and pasture your flocks… And you will be called ‘priests of God’” will then be fulfilled, as discussed above. All this is achieved by giving charity. It follows, that the benefit of giving charity is very great.
+And then, once the Serpent’s Brow is overcome and the Brow of Divine Will is revealed, the sound of the wild animals (is quieted) and the festival’s proclamation, the revelation of Divine Will, is heard, as discussed above. The revelation of Divine Will then leads to the fear of Heaven, as discussed above. Fear of Heaven makes it possible to receive lovingkindness, as discussed above. And when lovingkindness descends, we will not have to engage in any labor or work. “Foreigners will stand and pasture your flocks… And you will be called ‘priests of God’” will then be fulfilled, as discussed above. All this is achieved by giving charity. It follows, that the benefit of giving charity is very great.
 
 
 ###### Likutei Moharan, Part II 4:10:1
@@ -11977,7 +11977,7 @@ And then, once the Serpent’s Brow is overcome and the Brow of Divine Will is r
 כִּי גַּם מַה שֶּׁנּוֹתְנִין לָעַכּוּ"ם, הוּא גַּם־כֵּן בְּחִינַת צְדָקָה, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (ב"ב ט): וְנוֹגְשַׂיִךְ צְדָקָה, וְעַל־יְדֵי צְדָקָה נַעֲשֶׂה רָצוֹן כַּנַּ"ל. וְזֶהוּ שֶׁאָמַר לוֹ: וְלָקַחְתָּ מִנְחָתִי מִיָּדִי, הַיְנוּ צְדָקָה, בְּחִינַת (מלאכי ג׳:ג׳): מַגִּישֵׁי מִנְחָה בִּצְדָקָה.
 
 
-Even what we give to non-Jews is considered charity, as it is written (Isaiah 60:17) : “and [God will make] your taskmasters charity” (Bava Basra 9a). And giving charity creates favor. Thus [Yaakov] said to him, “then accept this offering from my hand”—i.e., charity, as in “presenters of an offering of charity” (Malachi 3:3).
+Even what we give to non-Jews is considered charity, as (it is written (Isaiah 60:17)): “and [God will make] your taskmasters charity” (Bava Basra 9a). And giving charity creates favor. Thus [Yaakov] said to him, “then accept this offering from my hand”—i.e., charity, as in “presenters of an offering of charity” (Malachi 3:3).
 
 
 ###### Likutei Moharan, Part II 4:10:3
@@ -12098,7 +12098,7 @@ But David was a man of valor and stood up to him, saying that he had once had an
 וְעַל כֵּן: וְהָיָה הַפְּלִשְׁתִּי כְּאֶחָד מֵהֶם – כִּי הוּא גַּם כֵּן בְּחִינָה זוֹ מַמָּשׁ, שֶׁכָּל כֹּחוֹ מִמֵּצַח הַנָּחָשׁ, בְּחִינַת: וּמִצְחַת נְחֹשֶׁת וְכוּ' כַּנַּ"ל, וְעַל כֵּן גַּם הוּא כְּמוֹתָם, וְאוּכַל לְהַכְנִיעוֹ וּלְהַפִּילוֹ.
 
 
-Therefore, **and that Philistine shall be like one of them—** For he, too, is exactly like this. All his strength is from *Metzach haNachash,* as in “*mitzchat nechoshet…*.” He is therefore like them, and so I am able to defeat and humble him.
+Therefore, **and that Philistine shall be like one of them—** For he, too, is exactly like this. All his strength is from *Metzach haNachash,* as in “*mitzchat nechoshet…*.” He is therefore like them, and so I am able to defeat and (humble him).
 
 
 ###### Likutei Moharan, Part II 4:11:11
@@ -12109,7 +12109,7 @@ Therefore, **and that Philistine shall be like one of them—** For he, too, is 
 וְזֶה שֶׁכָּתוּב (שם): וַתִּטְבַּע הָאֶבֶן בְּמִצְחוֹ – הַיְנוּ בְּמֵצַח הַנָּחָשׁ, שֶׁהִכְנִיעוֹ עַל־יְדֵי בְּחִינַת (משלי י״א:א׳): אֶבֶן שְׁלֵמָה רְצוֹנוֹ, בְּחִינַת רָצוֹן כַּנַּ"ל.
 
 
-This is as it is written: **the st one sunk into his brow—** This alludes to the Serpent’s Brow, which he humbled by means of *Ratzon,* as in “a perfect stone is His *ratzon*” (Proverbs 11:1)—i.e., the root of *ratzon,* the Brow of Divine Will.
+This is as it is written: **the st one sunk into his brow—** This alludes to the Serpent’s Brow, which he (humbled) by means of (*Ratzon,*) as in “a perfect stone is His *ratzon*” (Proverbs 11:1)—i.e., (the root of *ratzon,* the Brow of Divine Will).
 
 
 ###### Likutei Moharan, Part II 4:11:12
@@ -12120,7 +12120,7 @@ This is as it is written: **the st one sunk into his brow—** This alludes to t
 וְזֶה בְּחִינַת שֶׁהִזְהִיר יִשַׁי אֶת דָּוִד בְּלֶכְתּוֹ לְשָׁם: וְאֶת עֲרֻבָּתָם תִּקָּח. זֶה בְּחִינַת עוֹרֵב, בְּחִינַת צְדָקָה. כִּי עִקָּר עֲבוֹדַת הַצְּדָקָה – בִּבְחִינַת עוֹרֵב, בְּחִינַת: וְאֶת הָעֹרְבִים צִוִּיתִי וְכוּ' כַּנַּ"ל, כִּי עַל־יְדֵי הַצְּדָקָה הוּא מוֹצִיא הַחִיּוּת שֶׁל מֵצַח הַנָּחָשׁ, שֶׁיּוֹנֵק מִזִּקְנֵי הַדּוֹר כַּנַּ"ל:
 
 
-And this is what Yishai warned David as he headed for there: “and redeem their *ARuBah* (pledges)” (1 Samuel 17:18). This alludes to the *OReV* (raven), charity. The essential devotion of charity is to be like the raven, as in “And I have commanded the ravens….” By giving charity he takes away the vitality of the Serpent’s Brow, which feeds off the elders of the generation.
+And this is what Yishai warned David as he headed for there: “and redeem their *ARuBah* (pledges)” (1 Samuel 17:18). This alludes to the *OReV* (raven), charity. The essential devotion of charity (is) to be like the raven, as in “And I have commanded the ravens….” By giving charity he takes away the vitality of the Serpent’s Brow, which feeds off the elders of the generation.
 
 
 ###### Likutei Moharan, Part II 4:11:13
@@ -12131,7 +12131,7 @@ And this is what Yishai warned David as he headed for there: “and redeem their
 וְדַע, שֶׁאֲפִלּוּ כְּשֶׁמַּכְנִיעִין וְסוֹתְרִין דֵּעוֹת חַכְמֵי הַטֶּבַע וּמַשְׁפִּילִין אוֹתָם, אַף־עַל־פִּי־כֵן אִם אֵין הִתְגַּלּוּת הָרָצוֹן חָזָק וְתַקִּיף, דְּהַיְנוּ שֶׁעֲדַיִן יֵשׁ סָפֵק בָּרָצוֹן, שֶׁאֵינוֹ מְבֹרָר בְּבֵרוּר חָזָק שֶׁמִּתְנַהֵג רַק עַל פִּי הָרָצוֹן, אַף־עַל־פִּי שֶׁחָכְמַת הַטֶּבַע נִכְנַעַת, אַף־עַל־פִּי־כֵן מֵאַחַר שֶׁהָרָצוֹן אֵינוֹ חָזָק, עֲדַיִן יֵשׁ יְכֹלֶת, חַס וְשָׁלוֹם, לְמֵצַח הַנָּחָשׁ, חָכְמַת הַטֶּבַע, שֶׁיַּחֲזֹר וְיִתְעוֹרֵר וְיִתְגַּבֵּר כְּבַתְּחִלָּה, וְגַם עַל זֶה צְרִיכִין כֹּחַ הַצְּדָקָה, כִּי הַצְּדָקָה מוֹעֶלֶת תָּמִיד וְעוֹמֶדֶת תָּמִיד כְּנֶגֶד מֵצַח הַנָּחָשׁ כַּנַּ"ל:
 
 
-And know! even after a person has successfully defeated and refuted the ideologies of the deterministic scientists and has humbled them, if the revelation of Divine Will is not powerful and firm—if any doubt remains about Divine Will such that it is not decisively clear that everything is governed solely by God’s Divine Will—then even though the determinism has been defeated, nonetheless, since Divine Will is not yet [sufficiently] influential, there is the possibility, God forbid, that the Serpent’s Brow/determinism will reawaken and return to its original strength. This, too, requires the power of charity, because charity is always beneficial and always counters the Serpent’s Brow.
+And know! even after a person has successfully defeated and refuted the ideologies of the deterministic scientists and has humbled them, if the revelation of Divine Will is not powerful and firm—if any doubt remains about Divine Will such that it is not decisively clear that everything is governed solely by (God’s) Divine Will—then even though the determinism has been defeated, nonetheless, since Divine Will is not yet [sufficiently] influential, there is the possibility, God forbid, that the Serpent’s Brow/determinism will reawaken and return to its original strength. This, too, requires the power of charity, because charity is always beneficial and always counters the Serpent’s Brow.
 
 
 ###### Likutei Moharan, Part II 4:11:14
@@ -12230,7 +12230,7 @@ And know! even after a person has successfully defeated and refuted the ideologi
 וְזֶהוּ שֶׁאֲתָא פּוּשְׁקַנְצָא, דְּהַיְנוּ עוֹרֵב, בְּחִינַת צְדָקָה, וּפְסַקֵהּ לְרֵישֵׁהּ, שֶׁחָתַךְ רֹאשׁ הַנָּחָשׁ בְּחִינוֹת מֵצַח הַנָּחָשׁ, שֶׁהִכְנִיעוֹ וַהֲרָגוֹ עַל־יְדֵי הַצְּדָקָה כַּנַּ"ל.
 
 
-This is the meaning of “A *Pushkantza* came”—i.e., a raven/charity—“and chopped of its head.” It cut off and defeated the head of the serpent. This refers to the Serpent’s Brow, which it defeated and killed by means of charity.
+This is the meaning of “A *Pushkantza* came”—i.e., a raven/charity—“and chopped of its head.” It cut off (and defeated) the head of the serpent. This refers to the Serpent’s Brow, which it defeated and killed by means of charity.
 
 
 ###### Likutei Moharan, Part II 4:11:23
@@ -12252,7 +12252,7 @@ This is the meaning of “A *Pushkantza* came”—i.e., a raven/charity—“an
 וְזֶהוּ אִתְהֲפִכוּ מַיָּא – הַיְנוּ שַׁאֲגַת הַחַיּוֹת רָעוֹת, בְּחִינַת (איוב ג׳:כ״ד): יִתְּכוּ כַמַּיִם שַׁאֲגֹתָי. וַהֲווֹ דְּמָא – זֶה בְּחִינַת: יִשְׂמַח צַדִּיק כִּי חָזָה נָקָם, פְּעָמָיו יִרְחַץ בְּדַם הָרָשָׁע כַּנַּ"ל. כִּי עַל־יְדֵי הַכְנָעַת קוֹל שַׁאֲגַת הַחַיּוֹת רָעוֹת, עַל־יְדֵי־זֶה: יִשְׂמַח צַדִּיק כִּי חָזָה נָקָם וְכוּ', כִּי נִשְׁמַע קוֹל הַקְּרִיאָה שֶׁל יוֹם טוֹב כַּנַּ"ל.
 
 
-“The water turned” alludes to the roaring of the wild animals, as in “my roaring pours forth like water” (Job 3:23). “Blood red”—this is as in “The righteous one will rejoice when he sees revenge, he will bathe his feet in the blood of the wicked one.” By quieting the roar of the enemies/wild animals, “The righteous one will rejoice when he sees revenge…,” for the festival’s proclamation is heard, as discussed above.
+“The water turned” alludes to the roaring of the wild animals, as in “my roaring pours forth like water” (Job 3:23). “Blood red”—this is as in “The righteous one will rejoice when he sees revenge, he will bathe his feet in the blood of the wicked one.” By quieting the roar of the (enemies)/wild animals, “The righteous one will rejoice when he sees revenge…,” for the festival’s proclamation is heard, as discussed above.
 
 
 ###### Likutei Moharan, Part II 4:11:25
@@ -12274,7 +12274,7 @@ This is the meaning of “A *Pushkantza* came”—i.e., a raven/charity—“an
 וְזֶהוּ: הָדַר אָתֵי קָא בָּעֵי בָּלְעָה לִסְפִינְתָּא – שֶׁחָזַר וּבָא הַתַּנִּין מֵצַח הַנָּחָשׁ לִבְלֹעַ הַסְּפִינָה, בְּחִינַת שֹׁרֶשׁ הָרָצוֹן, חַס וְשָׁלוֹם, כַּנַּ"ל.
 
 
-And this is: **It again came wanting to swallow the ship—** The sea serpent/Serpent’s Brow again came “to swallow the ship”—i.e., to blemish the root of Divine Will, God forbid.
+And this is: **It again came wanting to swallow the ship—** The sea serpent/Serpent’s Brow again came “to swallow the ship”—(i.e., to blemish) the root of Divine Will, (God forbid).
 
 
 ###### Likutei Moharan, Part II 4:11:27
@@ -12318,7 +12318,7 @@ And this is: **It again came wanting to swallow the ship—** The sea serpent/Se
 וְזֶהוּ: צִפֳּרֵי מְלִיחֵי, כִּי הֵם כַּצִּפֳּרִים הָאֲחֻזוֹת בַּפָּח (קהלת ט׳:י״ב). וְזֶהוּ מְלִיחֵי – לְשׁוֹן מְמֻלָּח, הַיְנוּ מְבֻלְבָּל, כִּי גַּם הֵם נִתְבַּלְבְּלוּ עַל־יְדֵי חַיּוֹת רָעוֹת הַנַּ"ל, וְטָעוּ גַּם כֵּן אַחֲרֵיהֶם, וְעַכְשָׁו פָּרְחוּ לְהוּ וְיָצְאוּ לְשָׁלוֹם עַל־יְדֵי הָאֶבֶן טוֹב הַנַּ"ל, עַל־יְדֵי בְּחִינַת הָרָצוֹן שֶׁנִּתְגַּלֶּה עַתָּה כַּנַּ"ל.
 
 
-This is the meaning of “*m’lichei* birds,” for they are “as birds trapped in a snare” (Ecclesiastes 9:12). *M’LiChei* (salted) connotes *meMuLaCh,* i.e., confused. They, too, were confused by the aforementioned wild animals and mistakenly followed after them. However, now “they flew off” and emerged safely as a result of the precious stone—i.e., Divine Will that has now been revealed through charity, as discussed above.
+This is the meaning of “*m’lichei* birds,” for they are “as birds trapped in a snare” (Ecclesiastes 9:12). *M’LiChei* (salted) connotes *meMuLaCh,* i.e., confused. They, too, were confused by the aforementioned wild animals and mistakenly followed after them. However, now “they flew off” and emerged safely as a result of the precious stone—i.e., Divine Will that has now been revealed (through charity), as discussed above.
 
 
 ###### Likutei Moharan, Part II 4:11:31
@@ -12326,7 +12326,7 @@ This is the meaning of “*m’lichei* birds,” for they are “as birds trappe
 [https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/4:11:31](https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/4:11:31)
 
 
-וַאֲזַי כְּשֶׁנִּתְגַּלֶּה הָרָצוֹן, אֲזַי נַעֲשֶׂה יִרְאָה, וְעַל־יְדֵי יִרְאָה מְקַבְּלִין הַחֶסֶד כַּנַּ"ל. וְזֶה גַּם כֵּן בְּחִינַת פָּרְחוּ, בְּחִינַת: וְהִנֵּה פָּרַח מַטֵּה אַהֲרֹן לְבֵית לֵוִי, הַיְנוּ בְּחִינַת הַשְׁפָּעַת הַחֶסֶד עַל־יְדֵי הַיִּרְאָה, שֶׁנַּעֲשֶׂה עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן כַּנַּ"ל: ****
+וַאֲזַי כְּשֶׁנִּתְגַּלֶּה הָרָצוֹן, אֲזַי נַעֲשֶׂה יִרְאָה, וְעַל־יְדֵי יִרְאָה מְקַבְּלִין הַחֶסֶד כַּנַּ"ל. וְזֶה גַּם כֵּן בְּחִינַת פָּרְחוּ, בְּחִינַת: וְהִנֵּה פָּרַח מַטֵּה אַהֲרֹן לְבֵית לֵוִי, הַיְנוּ בְּחִינַת הַשְׁפָּעַת הַחֶסֶד עַל־יְדֵי הַיִּרְאָה, שֶׁנַּעֲשֶׂה עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן כַּנַּ"ל:
 
 
 And when Divine Will is revealed, it leads to fear of Heaven, through which we are able to receive lovingkindness, as discussed above. *PaRChu* (flew off) alludes to this as well, as in “and behold! the staff of Aharon the Levite *PaRaCh* (had blossomed).” This refers to the bestowal of lovingkindness produced by the fear of Heaven when Divine Will is revealed.
@@ -12362,7 +12362,7 @@ Charity is healing, as in “charity, with healing in its wings” (Malachi 3:20
 כִּי רְפוּאוֹת הַמַּכָּה הִיא עַל־יְדֵי כַּמָּה בְּחִינוֹת. שֶׁבִּתְחִלָּה צְרִיכִין שֶׁיֻּפְתַּח פִּי הַמַּכָּה, אַחַר כָּךְ צָרִיךְ כֹּחַ הַמּוֹשֵׁךְ, שֶׁיִּמְשֹׁךְ וְיוֹצִיא הַלֵּחָה וְהַדָּמִים הַמְקֻלְקָלִים מִתּוֹךְ הַמַּכָּה, אַחַר־כָּךְ צְרִיכִין לְהָדִיחַ כָּל הַדָּמִים, שֶׁלֹּא יִהְיֶה בָּהֶם שׁוּם קִלְקוּל וַעֲכִירוּת, כְּדֵי שֶׁיּוּכְלוּ הַדָּמִים לֵילֵךְ וּלְסַבֵּב כָּל סֵדֶר סִבּוּבָם כְּסֵדֶר בְּלִי שׁוּם עִכּוּב. כִּי כְּשֶׁהַדָּמִים הוֹלְכִים וּמְסַבְּבִים בַּגּוּף כְּדַרְכָּם, כְּשֶׁבָּאִים לְמָקוֹם שֶׁיֵּשׁ בּוֹ קִלְקוּל, דְּהַיְנוּ בִּמְקוֹם הַמַּכָּה, נִתְעַכְּבִים שָׁם, וְשָׁם נִתְעַכֵּב וְנִמְשָׁךְ כָּל עֲכִירוּת וְקִלְקוּל שֶׁיֵּשׁ בְּהַדָּמִים, כִּי כֵן הַדֶּרֶךְ – שֶׁבַּמָּקוֹם הַמְּקֻלְקָל שָׁם נִתְעַכֵּב כָּל מִינֵי עֲכִירוּת וְקִלְקוּל שֶׁיֵּשׁ בְּהַדָּמִים, וַאֲזַי נִתְעַכְּבִים שָׁם הַדָּמִים, וְאֵין יְכוֹלִים לְסַבֵּב סִבּוּבָם כְּסֵדֶר הִלּוּכָם וּמְרוּצָתָם, כִּי יֵשׁ לְהַדָּמִים סֵדֶר הַהִלּוּךְ, שֶׁהוֹלְכִים וּמְסַבְּבִים הַגּוּף כָּךְ וְכָךְ פְּעָמִים בְּשָׁעָה, וְכַיּוֹצֵא, וּכְשֶׁיֵּשׁ בָּהֶם עֲכִירוּת, נִתְעַכְּבִים בַּמָּקוֹם הַמְּקֻלְקָל כַּנַּ"ל, וְאֵינָם יְכוֹלִים לְסַבֵּב כַּסֵּדֶר, עַל־כֵּן צְרִיכִין לַהֲדִיחָם וּלְכַבְּסָם. אַחַר כָּךְ צְרִיכִים לִסְגֹּר פִּי הַמַּכָּה.
 
 
-Healing a wound entails a number of steps. To begin with, the mouth of the wound has to be opened. Then a purgative must be [applied] in order to draw out and remove the pus and infected blood from inside the wound. After that, all the blood has to be cleansed until no infections or impurities are left, so that the blood can flow and circulate, coursing regularly without any obstruction. For when the blood that flows and circulates through the body’s arteries reaches an area that is dysfunctional, i.e., the location of the wound, its flow is retarded there, and all the impurities and infections in the blood collect at that spot. That is what generally happens: all the different kinds of impurities and infections in the blood collect at the point of dysfunction, so that the blood is retarded there and cannot circulate in the manner which it ordinarily flows. For the blood courses in a regular manner, circulating through the body so many times an hour, and the like. But when there are impurities in the blood, it is blocked at the point of dysfunction, and is unable to circulate normally. It is therefore necessary to cleanse and purify [the blood]. Finally, we have to close the mouth of the wound.
+Healing a wound entails a number of steps. To begin with, the mouth of the wound has to be opened. Then a purgative must be [applied] in order to draw out and remove the pus and infected blood from inside the wound. After that, all the blood has to be cleansed until no infections or impurities are left, so that the blood can flow and circulate, coursing regularly without any obstruction. For when the blood that flows and circulates through the (body’s arteries) reaches an area that is dysfunctional, i.e., the location of the wound, its flow is retarded there, and all the impurities and infections in the blood collect at that spot. That is what generally happens: all the different kinds of impurities and infections in the blood collect at the point of dysfunction, so that the blood is retarded there and cannot circulate in the manner which it ordinarily flows. For the blood courses in a regular manner, circulating through the body so many times an hour, and the like. But when there are impurities in the blood, it is blocked at the point of dysfunction, and is unable to circulate normally. It is therefore necessary to cleanse and purify [the blood]. Finally, we have to close the mouth of the wound.
 
 
 ###### Likutei Moharan, Part II 4:12:4
@@ -12373,7 +12373,7 @@ Healing a wound entails a number of steps. To begin with, the mouth of the wound
 וְכָל אֵלּוּ בְּחִינוֹת רְפוּאוֹת נַעֲשִׂים עַל־יְדֵי בְּחִינוֹת הַנַּ"ל,
 
 
-Each of these steps of healing—i.e., firstly, opening the mouth of the wound, then purging it of the pus, then purifying and cleansing the infected blood, and finally sealing the mouth of the wound—is accomplished by means of the concepts discussed above [in the lesson].
+Each of these steps of healing—(i.e., firstly, opening the mouth of the wound, then purging it of the pus, then purifying and cleansing the infected blood, and finally sealing the mouth of the wound)—is accomplished by means of the concepts discussed above [in the lesson].
 
 
 ###### Likutei Moharan, Part II 4:12:5
@@ -12395,7 +12395,7 @@ Giving charity causes the wound to open, as in “open, you shall open.”
 חָכְמָה הִיא בְּחִינַת כֹּחַ הַמּוֹשֵׁךְ, בִּבְחִינַת (איוב כ״ח:י״ח): וּמֶשֶׁךְ חָכְמָה מִפְּנִינִים – מִלִּפְנַי וְלִּפְנִים (וּכְמוֹ שֶׁדָּרְשׁוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה (ירושלמי שבת פ' המצניע) עַל פָּסוּק: יְקָרָה הִיא מִפְּנִינִים – מִלִּפְנַי וְלִפְנִים, עַיֵּן שָׁם), שֶׁבְּחִינַת חָכְמָה מוֹשֶׁכֶת וּמוֹצִיאָה הַקִּלְקוּל מִלִּפְנַי וְלִפְנִים, מִכָּל מְקוֹמוֹת הַפְּנִימִיִּים.
 
 
-“An elder is one who has acquired wisdom” is the purgative, as in “the drawing of wisdom [is more precious] *mePeNiNiM* (than pearls)” (Job 28:18)— *meliPhNai u’meliPhNiM* (from the innermost recesses). {As our Sages, of blessed memory, taught on the verse “She is more precious than *peninim*”— *meliphnai v’liphnim* (see Yerushalmi, Shabbat 69b on Proverbs 3:15) .} Wisdom purges the dysfunction from the innermost recesses, from all the deepest places.
+(“An elder is one who has acquired) wisdom” is the purgative, as in “the drawing of wisdom [is more precious] *mePeNiNiM* (than pearls)” (Job 28:18)— *meliPhNai u’meliPhNiM* (from the innermost recesses). {As our Sages, of blessed memory, taught on the verse “She is more precious than *peninim*”— *meliphnai v’liphnim* (see Yerushalmi, Shabbat 69b on Proverbs 3:15) .} Wisdom purges the dysfunction from the innermost recesses, from all the deepest places.
 
 
 ###### Likutei Moharan, Part II 4:12:7
@@ -12483,7 +12483,7 @@ Through the aforementioned concepts we merit the bestowal of lovingkindness; His
 מִקְרָא קֹדֶשׁ יִהְיֶה לָכֶם – הַיְנוּ קוֹל הַקְּרִיאָה שֶׁל יוֹם טוֹב שֶׁהוּא הִתְגַּלּוּת הָרָצוֹן, שֶׁזֶּה בְּחִינַת מִקְרָא קֹדֶשׁ כַּנַּ"ל, שֶׁהוּא נִשְׁמַע עַתָּה עַל־יְדֵי הַצְּדָקָה, שֶׁמַּכְנִיעַ אֶת מֵצַח הַנָּחָשׁ, חָכְמַת הַטֶּבַע, כַּנַּ"ל. וַאֲזַי עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן, כָּל מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ –
 
 
-**you shall observe an occasion proclaimed sacred—** This alludes to the festival’s proclamation, the revelation of Divine Will, which is “an occasion proclaimed sacred.” It is heard now because the roar of the enemies, the wild animals sustained by the Serpent’s Brow, has been defeated through charity, which defeats the Serpent’s Brow/determinism. This brings to the revelation of Divine Will.
+**you shall observe an occasion proclaimed sacred—** This alludes to the festival’s proclamation, the revelation of Divine Will, which is “an occasion proclaimed sacred.” It is heard now (because the roar of the enemies, the wild animals sustained by the Serpent’s Brow, has been defeated) through charity, which defeats the Serpent’s Brow/determinism. This brings to (the revelation of Divine Will).
 
 
 ###### Likutei Moharan, Part II 4:13:6
@@ -12494,7 +12494,7 @@ Through the aforementioned concepts we merit the bestowal of lovingkindness; His
 כִּי עַל־יְדֵי הִתְגַּלּוּת הָרָצוֹן נַעֲשֶׂה יִרְאָה, וְעַל־יְדֵי יִרְאָה נִשְׁפָּע חֶסֶד, וַאֲזַי אֵין צְרִיכִין לַעֲשׂוֹת שׁוּם מְלָאכָה, כִּי נִתְקַיֵּם הָעוֹלָם בְּחַסְדּוֹ, בִּבְחִינַת: עוֹלָם חֶסֶד יִבָּנֶה, וַאֲזַי: וְעָמְדוּ זָרִים וְרָעוּ צֹאנְכֶם וְכוּ', וְאַתֶּם כֹּהֲנֵי ה' תִּקָּרֵאוּ, כַּנַּ"ל. וְזֶהוּ:
 
 
-And revealing Divine Will produces fear of Heaven, through which it is possible to receive lovingkindness, so that the world is sustained through His lovingkindness, as in “The world is built on lovingkindness.” As a result, we have no need to engage in any labor or work. “Foreigners will stand and pasture your flocks…. And you will be called ‘priests of God’” will be fulfilled. And this is:
+(And) revealing Divine Will produces fear of Heaven, through which (it is possible to receive lovingkindness, so that) the world (is sustained) through His lovingkindness, as in “The world is built on lovingkindness.” As a result, (we have no need to engage in any labor or work.) “Foreigners will stand and pasture your flocks…. And you will be called ‘priests of God’” (will be fulfilled). And this is:
 
 
 ###### Likutei Moharan, Part II 4:13:7
@@ -15352,7 +15352,7 @@ And this is “Happy are you, O land whose king is a free man”—that *Malkhut
 [https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/7:10:18](https://torahapp.org/share/book/Likutei%20Moharan/s/Part%20II/r/7:10:18)
 
 
-וְזֶה בְּחִינַת (תענית ה:): אֵין מְסִיחִין בִּסְעֻדָּה, כִּי אָז, בִּשְׁעַת סְעֻדָּה, מֵאִיר הֶאָרַת הָרָצוֹן, שֶׁהוּא בְּחִינַת הֶאָרַת הַמַּקִּיפִים, שֶׁהֵם בְּחִינַת שְׁתִיקָה, בְּחִינַת: שְׁתֹק, כָּךְ עָלָה בְּמַחֲשָׁבָה, כַּנַּ"ל: ****
+וְזֶה בְּחִינַת (תענית ה:): אֵין מְסִיחִין בִּסְעֻדָּה, כִּי אָז, בִּשְׁעַת סְעֻדָּה, מֵאִיר הֶאָרַת הָרָצוֹן, שֶׁהוּא בְּחִינַת הֶאָרַת הַמַּקִּיפִים, שֶׁהֵם בְּחִינַת שְׁתִיקָה, בְּחִינַת: שְׁתֹק, כָּךְ עָלָה בְּמַחֲשָׁבָה, כַּנַּ"ל:
 
 
 This is also the principle: One should not talk during a meal (Taanit 5b). For it is then, during a meal, that the revelation of Desire manifests. This is synonymous with the light of the *makifim,* which are the concept of silence: “Be silent! Thus has it arisen in thought,” as discussed above.
@@ -20076,7 +20076,7 @@ For Moshe *Rabbeinu* was that leader. He could illuminate even those who corresp
 וְזֶהוּ: לְכוּ חֲזוּ. לְכוּ דַּיְקָא, הַיְנוּ בְּחִינַת הָרַגְלִין, שֶׁהֵם כְּלֵי הַהֲלִיכָה, גַּם הֵם יֶחֱזוּ מִפְעֲלוֹת ה' אֲשֶׁר שָׂם שַׁמּוֹת בָּאָרֶץ. הַיְנוּ פְּעֻלוֹת ה' אֲשֶׁר שָׂם בָּאָרֶץ הַזּוֹ, דְּהַיְנוּ בְּזֶה הָעוֹלָם הַשָּׁפָל, שֶׁעַל־יְדֵי מִפְעֲלוֹת ה' שֶׁבָּאָרֶץ הַזֹּאת הַשְּׁפָלָה, יְכוֹלִין לָדַעַת וּלְהַשִּׂיג הַתַּכְלִית. וְזֶהוּ:
 
 
-This is the meaning of: **{“Go and see the works of God, Who has placed *shamot* (devastations) on the earth.”}** **Go and see—** Specifically “Go,” the concept of the feet, which are the instruments of ambulation. They, too, will “see the works of God, Who has placed devastations on the earth”—i.e., the works of God placed on this earth, namely, in this lowly world. Through the works of God on this lowly earth it is possible to know and attain the ultimate purpose. And this is:
+This is the meaning of: **{“Go and see the works of God, Who has placed *shamot* (devastations) on the earth.”} Go and see—** Specifically “Go,” the concept of the feet, which are the instruments of ambulation. They, too, will “see the works of God, Who has placed devastations on the earth”—i.e., the works of God placed on this earth, namely, in this lowly world. Through the works of God on this lowly earth it is possible to know and attain the ultimate purpose. And this is:
 
 
 ###### Likutei Moharan, Part II 39:1:10
@@ -23618,7 +23618,7 @@ And this is: **The well which captains *chafaruha.***
 וְזֶה שֶׁכָּתוּב: סֶלַע יִשְׁכֹּן וְיִתְלֹנָן (איוב ל״ט:כ״ח). סֶלַע זֶה הַבְּאֵר, בְּחִינַת בֵּאוּרֵי הַתּוֹרָה, בְּחִינַת: בְּאֵר חֲפָרוּהָ שָׂרִים כַּנַּ"ל. וְזֶהוּ:
 
 
-**10.** And this is as it is written: **{“Does the eagle soar by your command, building its nest up high, dwelling on the rock and lodging there, upon the crag and fortress? From there *chafar* (it searches) for food; its eyes look out to the distance”** (Job 39:27-29)**.}** **dwelling on the rock and lodging—** “Rock” is the *B’ER,* the concept of *Bei’URei* Torah, the concept of “The *b’er* which captains *chafaruha*” as mentioned above. And this is:
+**10.** And this is as it is written: **{“Does the eagle soar by your command, building its nest up high, dwelling on the rock and lodging there, upon the crag and fortress? From there *chafar* (it searches) for food; its eyes look out to the distance”** (Job 39:27-29)**.} dwelling on the rock and lodging—** “Rock” is the *B’ER,* the concept of *Bei’URei* Torah, the concept of “The *b’er* which captains *chafaruha*” as mentioned above. And this is:
 
 
 ###### Likutei Moharan, Part II 72:10:2
@@ -24652,7 +24652,7 @@ In my humble opinion, that is what [the Rebbe] wants to clarify with these verse
 וַיִּשְׁמַע יִתְרוֹ קְרִיעַת יַם־סוּף וְכוּ' כַּנַּ"ל. קְרִיעַת יַם־סוּף זֶה בִּטּוּל הַזְּמַנִּים, וַיַּשְׁקֵף ה' וְכוּ' – פֵּרוּשׁ, בָּזֶה רוֹצֶה לְבָאֵר וּלְהוֹכִיחַ בְּקִצּוּר נִפְלָא, שֶׁקְּרִיעַת יַם־סוּף הוּא בְּחִינַת בִּטּוּל הַזְּמַנִּים, כִּי בִּקְרִיעַת יַם־סוּף כְּתִיב (שמות י"ד):
 
 
-**{“And Yitro heard”** (Exodus 18:1) **the splitting of the Red Sea and the war against Amalek ☛ splitting the Red Sea, this is the nullification of the times ☛ “and God looked out over the camp of Egypt through a pillar of fire and cloud, and He confused them”** (ibid. 14:24) **☛ “a pillar of fire” is night and “cloud” is day, and the Blessed Holy One mixed them together and nullified the times ☛ the war against Amalek is repentance ☛ “Moshe, Aharon and Chur”** (Exodus 17:10) **; Rashi comments: they were fasting ☛ because of this “And Yitro heard”—he heard the voice.}** **“And Yitro heard” the splitting of the Red Sea…. Splitting the Red Sea, this is nullification of the times, “and God looked out…”—** The explanation is: Through this he wants to clarify and prove, with incredible conciseness, that splitting the Red Sea is the concept of nullification of the times, because concerning the splitting of the Red Sea it is written:
+**{“And Yitro heard”** (Exodus 18:1) **the splitting of the Red Sea and the war against Amalek ☛ splitting the Red Sea, this is the nullification of the times ☛ “and God looked out over the camp of Egypt through a pillar of fire and cloud, and He confused them”** (ibid. 14:24) **☛ “a pillar of fire” is night and “cloud” is day, and the Blessed Holy One mixed them together and nullified the times ☛ the war against Amalek is repentance ☛ “Moshe, Aharon and Chur”** (Exodus 17:10) **; Rashi comments: they were fasting ☛ because of this “And Yitro heard”—he heard the voice.} “And Yitro heard” the splitting of the Red Sea…. Splitting the Red Sea, this is nullification of the times, “and God looked out…”—** The explanation is: Through this he wants to clarify and prove, with incredible conciseness, that splitting the Red Sea is the concept of nullification of the times, because concerning the splitting of the Red Sea it is written:
 
 
 ###### Likutei Moharan, Part II 79:2:5
@@ -24696,7 +24696,7 @@ Using this approach, go back and consider all of the topics listed above, and yo
 הַקֹּל קוֹל יַעֲקֹב. כְּרוּז. עֵשָׂו וַיִּשָּׂא קוֹלוֹ. הַיְנוּ שֶׁצְּרִיכִין לְהַגְבִּיר הַקּוֹל קוֹל יַעֲקֹב עַל הַקּוֹל דְּסִטְרָא־אָחֳרָא שֶׁהוּא בְּחִינַת עֵשָׂו, שֶׁנֶּאֱמַר בּוֹ וַיִּשָּׂא קוֹלוֹ, שֶׁהוּא מִתְגַּבֵּר לְהַעֲלִים, חַס וְשָׁלוֹם, הַקּוֹל שֶׁל יַעֲקֹב, וּצְרִיכִין לְהַתְגַּבֵּר לְהַכְנִיעַ הַקּוֹל שֶׁל עֵשָׂו, כְּדֵי שֶׁנִּזְכֶּה לִשְׁמֹעַ הַקּוֹל שֶׁל יַעֲקֹב. וְזֶה זוֹכִין עַל־יְדֵי תְּשׁוּבָה, שֶׁהוּא בִּטּוּל הַזְּמַנִּים כַּנַּ"ל.
 
 
-**{“The voice is the voice of Yaakov”** (Genesis 27:22) **☛ a declaration ☛ Esav, “And he raised his voice”** (Genesis 27:38) **☛ Yitzchak, time, *kuf tzaddi,* sleepers, etc. ☛ “you shall return to God your Lord and heed His voice”** (Deuteronomy 4:30) **☛ “Yitzchak the son of Avraham”** (Genesis 25:19) **, time unites ☛ “Avraham who loved Me”** (Isaiah 41:8) **☛ “in his eyes but a few days because of his love”** (Genesis 29:20) **☛ “the remnant who returns is your son”** (Isaiah 7:3) **☛ “If you return, I will take you back and you will stand before Me”** (Jeremiah 15:19)**.}** **“The voice is the voice of Yaakov,” a declaration. Esav, “And he raised his voice”**—That is, one must raise “The voice is the voice of Yaakov” over the voice of the Other Side, which is the concept of Esav, of whom it is stated, “And he raised his voice.” He strengthens himself in order to drown out Yaakov’s voice, God forbid. And so it is necessary for us to overpower and subdue Esav’s voice in order that we merit hearing the voice of Yaakov. One merits this through repentance, which is nullification of the times, as mentioned above.
+**{“The voice is the voice of Yaakov”** (Genesis 27:22) **☛ a declaration ☛ Esav, “And he raised his voice”** (Genesis 27:38) **☛ Yitzchak, time, *kuf tzaddi,* sleepers, etc. ☛ “you shall return to God your Lord and heed His voice”** (Deuteronomy 4:30) **☛ “Yitzchak the son of Avraham”** (Genesis 25:19) **, time unites ☛ “Avraham who loved Me”** (Isaiah 41:8) **☛ “in his eyes but a few days because of his love”** (Genesis 29:20) **☛ “the remnant who returns is your son”** (Isaiah 7:3) **☛ “If you return, I will take you back and you will stand before Me”** (Jeremiah 15:19)**.} “The voice is the voice of Yaakov,” a declaration. Esav, “And he raised his voice”**—That is, one must raise “The voice is the voice of Yaakov” over the voice of the Other Side, which is the concept of Esav, of whom it is stated, “And he raised his voice.” He strengthens himself in order to drown out Yaakov’s voice, God forbid. And so it is necessary for us to overpower and subdue Esav’s voice in order that we merit hearing the voice of Yaakov. One merits this through repentance, which is nullification of the times, as mentioned above.
 
 
 ###### Likutei Moharan, Part II 79:2:9

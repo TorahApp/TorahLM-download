@@ -7082,7 +7082,7 @@ Version (He): Vilna Edition (Segments: 1393, License: Public Domain)
 [https://torahapp.org/share/book/Ran%20on%20Gittin/r/32a:1](https://torahapp.org/share/book/Ran%20on%20Gittin/r/32a:1)
 
 
-****ולא ידעינן אי חוק גט אי חוק מזון וכסות וכן כראוי:
+ולא ידעינן אי חוק גט אי חוק מזון וכסות וכן כראוי:
 
 
 ###### Ran on Gittin 32a:2

@@ -854,7 +854,7 @@ who has not made me a slave.
 
 
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם
-** שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / ** שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
+ שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
 
 
 Blessed are You, LORD our God, King of the Universe,
@@ -1219,7 +1219,7 @@ say twice each day –
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Accepting%20the%20Sovereignty%20of%20Heaven/r/8](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Accepting%20the%20Sovereignty%20of%20Heaven/r/8)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -3625,7 +3625,7 @@ as is written by Your prophet,
 לְעֻמָּתָם בָּרוּךְ יֹאמֵֽרוּ
 
 
-*Cong. then Leader:* *Leader:**Leader:*▴Holy, ▴holy, ▴holy is the LORD of hosts
+*Cong. then Leader: Leader:Leader:*▴Holy, ▴holy, ▴holy is the LORD of hosts
 the whole world is filled with His glory.”
 Those facing them say “Blessed – ”
 
@@ -4135,7 +4135,7 @@ Blessed are You, LORD, who listens to prayer.
 
 **In times of drought in Israel, add:*
 וַעֲנֵֽנוּ And answer us through the attribute of compassion, Creator of the universe who chooses His people Israel to make known His greatness and majestic glory. You who listen to prayer, grant dew and rain on the face of the earth, satisfying the whole universe from Your goodness. Fill our hands from Your blessings and Your hand’s rich gift. Guard and deliver this year from all evil, all kinds of destruction and punishment, and give it hope and a peaceful end. Spare us and have compassion on us and on all our produce and fruit, blessing us with bounteous rain. May we merit life, plenty and peace as in the good years. Remove from us plague, sword and famine, wild animals, captivity and plunder, the evil instinct and serious and dangerous illnesses and events. Decree for us goodly decrees, and may Your compassion prevail over Your other attributes, that You may act toward Your children through the attribute of compassion, and in compassion and favor accept our prayer.
-*Continue with “for You listen” above.*
+ *Continue with “for You listen” above.*
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, The Amida 57
@@ -4459,8 +4459,8 @@ Blessed are You, LORD, who blesses His people Israel with peace.
 בָּרוּךְ אַתָּה יהוה, עוֹשֶׂה הַשָּׁלוֹם.
 
 
-**Between Rosh HaShana and Yom Kippur
-outside Israel,* *many end the blessing:*
+**Between Rosh HaShana and Yom Kippur*
+*outside Israel, many end the blessing:*
 Blessed are You, LORD, who makes peace.
 
 
@@ -4585,7 +4585,7 @@ We have turned away from Your commandments and good laws, to no avail, for You a
 **י״ג מדות**
 
 
-<b>THIRTEEN ATTRIBUTES OF DIVINE COMPASSION(.b)
+THIRTEEN ATTRIBUTES OF DIVINE COMPASSION(.b)
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Viduy 8
@@ -5720,7 +5720,7 @@ You who cling to the LORD your God are all alive today.
 בָּרְכוּ אֶת יהוה הַמְבֹרָךְ.
 
 
-*Oleh: *Bless the LORD, the blessed One.
+*Oleh:* Bless the LORD, the blessed One.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Reading of the Torah 23
@@ -5731,7 +5731,7 @@ You who cling to the LORD your God are all alive today.
 בָּרוּךְ יהוה הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
 
-*Cong: *Bless the LORD, the blessed One, for ever and all time.
+*Cong:* Bless the LORD, the blessed One, for ever and all time.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Reading of the Torah 24
@@ -5742,7 +5742,7 @@ You who cling to the LORD your God are all alive today.
 בָּרוּךְ יהוה הַמְבֹרָךְ לְעוֹלָם וָעֶד.
 
 
-*Oleh: **Oleh: *Bless the LORD, the blessed One, for ever and all time.
+*Oleh: Oleh:* Bless the LORD, the blessed One, for ever and all time.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Reading of the Torah 25
@@ -5958,7 +5958,7 @@ in all their dwelling places – and let us say: Amen.
 וִיקַבֵּץ נִדָּחֵֽינוּ מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ, וְנֹאמַר אָמֵן.
 
 
-יְהִי רָצוֹן</b> May it be the will of our Father in heaven that we may hear and be given good tidings of salvation and consolation,
+יְהִי רָצוֹן May it be the will of our Father in heaven that we may hear and be given good tidings of salvation and consolation,
 and that our dispersed be gathered from the four quarters of the earth – and let us say: Amen.
 
 
@@ -6548,7 +6548,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/3](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/3)
 
 
-** הַיּוֹם יוֹם רִאשׁוֹן בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם רִאשׁוֹן בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Sunday:* Today is the first day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6562,7 +6562,7 @@ and say: Amen.
 לְדָוִד מִזְמוֹר, לַיהוה הָאָֽרֶץ וּמְלוֹאָהּ, תֵּבֵל וְיֹֽשְׁבֵי בָהּ׃ כִּי־הוּא עַל־יַמִּים יְסָדָהּ, וְעַל־נְהָרוֹת יְכוֹנְנֶֽהָ׃ מִי־יַעֲלֶה בְהַר־יהוה, וּמִי־יָקוּם בִּמְקוֹם קָדְשׁוֹ׃ נְקִי כַפַּֽיִם וּבַר־לֵבָב, אֲשֶׁר לֹא־נָשָׂא לַשָּׁוְא נַפְשִׁי, וְלֹא נִשְׁבַּע לְמִרְמָה׃ יִשָּׂא בְרָכָה מֵאֵת יהוה, וּצְדָקָה מֵאֱלֹהֵי יִשְׁעוֹ׃ זֶה דּוֹר דֹּרְשָׁו, מְבַקְשֵׁי פָנֶֽיךָ יַעֲקֹב סֶֽלָה׃ שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם, וְהִנָּשְׂאוּ פִּתְחֵי עוֹלָם, וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד׃ מִי זֶה מֶֽלֶךְ הַכָּבוֹד, יהוה עִזּוּז וְגִבּוֹר, יהוה גִּבּוֹר מִלְחָמָה׃ שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם, וּשְׂאוּ פִּתְחֵי עוֹלָם, וְיָבֹא מֶֽלֶךְ הַכָּבוֹד׃ ◂מִי הוּא זֶה מֶֽלֶךְ הַכָּבוֹד, יהוה צְבָאוֹת הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה׃
 
 
-לְדָוִד מִזְמוֹר A psalm of David. The earth is the LORD’s and all it contains, the world and all who live in it. For He founded it on the seas and established it on the streams. Who may climb the mountain of the LORD? Who may stand in His holy place? He who has clean hands and a pure heart, who has not taken My name in vain or sworn deceitfully. He shall receive a blessing from the LORD, and just reward from the God of his salvation. This is a generation of those who seek Him, the descendants of Jacob who seek Your presence, Selah! Lift up your heads, O gates; be uplifted, eternal doors, so that the King of glory may enter. Who is the King of glory? It is the LORD, strong and mighty, the LORD mighty in battle. Lift up your heads, O gates; lift them up, eternal doors, that the King of glory may enter.**▸**Who is He, the King of glory? The LORD of hosts, He is the King of glory, Selah!
+לְדָוִד מִזְמוֹר A psalm of David. The earth is the LORD’s and all it contains, the world and all who live in it. For He founded it on the seas and established it on the streams. Who may climb the mountain of the LORD? Who may stand in His holy place? He who has clean hands and a pure heart, who has not taken My name in vain or sworn deceitfully. He shall receive a blessing from the LORD, and just reward from the God of his salvation. This is a generation of those who seek Him, the descendants of Jacob who seek Your presence, Selah! Lift up your heads, O gates; be uplifted, eternal doors, so that the King of glory may enter. Who is the King of glory? It is the LORD, strong and mighty, the LORD mighty in battle. Lift up your heads, O gates; lift them up, eternal doors, that the King of glory may enter. **▸** Who is He, the King of glory? The LORD of hosts, He is the King of glory, Selah!
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, The Daily Psalm 6
@@ -6570,7 +6570,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/6](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/6)
 
 
-** הַיּוֹם יוֹם שֵׁנִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם שֵׁנִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Monday:* Today is the second day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6592,7 +6592,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/9](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/9)
 
 
-** הַיּוֹם יוֹם שְׁלִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם שְׁלִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Tuesday:* Today is the third day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6614,7 +6614,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/12](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/12)
 
 
-** הַיּוֹם יוֹם רְבִיעִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם רְבִיעִי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Wednesday:* Today is the fourth day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6636,7 +6636,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/15](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/15)
 
 
-** הַיּוֹם יוֹם חֲמִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
+הַיּוֹם יוֹם חֲמִישִׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ:
 
 
 *Thursday:* Today is the fifth day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6658,7 +6658,7 @@ and say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/18](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_The%20Daily%20Psalm/r/18)
 
 
-** הַיּוֹם יוֹם שִׁשִּׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ
+הַיּוֹם יוֹם שִׁשִּׁי בְּשַׁבָּת, שֶׁבּוֹ הָיוּ הַלְוִיִּם אוֹמְרִים בְּבֵית הַמִּקְדָּשׁ
 
 
 *Friday:* Today is the sixth day of the week, on which the Levites used to say this psalm in the Temple:
@@ -6694,7 +6694,7 @@ and say: Amen.
 לְדָוִד, יהוה אוֹרִי וְיִשְׁעִי, מִמִּי אִירָא, יהוה מָעוֹז־חַיַּי, מִמִּי אֶפְחָד׃ בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי, צָרַי וְאֹיְבַי לִי, הֵֽמָּה כָשְׁלוּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶה עָלַי מַחֲנֶה, לֹא־יִירָא לִבִּי, אִם־תָּקוּם עָלַי מִלְחָמָה, בְּזֹאת אֲנִי בוֹטֵֽחַ׃ אַחַת שָׁאַֽלְתִּי מֵאֵת־יהוה, אוֹתָהּ אֲבַקֵּשׁ, שִׁבְתִּי בְּבֵית־יהוה כָּל־יְמֵי חַיַּי, לַחֲזוֹת בְּנֹֽעַם־יהוה, וּלְבַקֵּר בְּהֵיכָלוֹ׃ כִּי יִצְפְּנֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה, יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ, בְּצוּר יְרוֹמְמֵֽנִי׃ וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי, וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה, אָשִֽׁירָה וַאֲזַמְּרָה לַיהוה׃ שְׁמַע־יהוה קוֹלִי אֶקְרָא, וְחָנֵּֽנִי וַעֲנֵֽנִי׃ לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי, אֶת־פָּנֶֽיךָ יהוה אֲבַקֵּשׁ׃ אַל־תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי, אַל תַּט־בְּאַף עַבְדֶּֽךָ, עֶזְרָתִי הָיִֽיתָ, אַל־תִּטְּשֵֽׁנִי וְאַל־תַּעַזְבֵֽנִי, אֱלֹהֵי יִשְׁעִי׃ כִּי־אָבִי וְאִמִּי עֲזָבֽוּנִי, וַיהוה יַאַסְפֵֽנִי׃ הוֹרֵֽנִי יהוה דַּרְכֶּֽךָ, וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר, לְמַֽעַן שׁוֹרְרָי׃ אַל־תִּתְּנֵֽנִי בְּנֶֽפֶשׁ צָרָי, כִּי קָֽמוּ־בִי עֵדֵי־שֶֽׁקֶר, וִיפֵֽחַ חָמָס׃ ◂לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב־יהוה בְּאֶֽרֶץ חַיִּים׃ קַוֵּה אֶל־יהוה, חֲזַק וְיַאֲמֵץ לִבֶּֽךָ, וְקַוֵּה אֶל־יהוה׃
 
 
-לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence.**▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
+לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence. **▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, The Daily Psalm 28
@@ -7624,7 +7624,7 @@ May it be Your will, Lord my God and the God of my ancestors, to provide my hous
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Personal%20Supplications/r/12](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Personal%20Supplications/r/12)
 
 
-</b>פרשת היראה<b>
+פרשת היראה
 
 
 **THE CHAPTER OF REVERENCE**
@@ -8610,8 +8610,8 @@ Blessed are You, LORD, who listens to prayer.
 עֲנֵֽנוּ יהוה עֲנֵֽנוּ בְּיוֹם צוֹם תַּעֲנִיתֵֽנוּ, כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל תֵּֽפֶן אֶל רִשְׁעֵֽנוּ, וְאַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנּוּ, וְאַל תִּתְעַלַּם מִתְּחִנָּתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ, יְהִי נָא חַסְדְּךָ לְנַחֲמֵֽנוּ, טֶֽרֶם נִקְרָא אֵלֶֽיךָ עֲנֵֽנוּ, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָה טֶֽרֶם יִקְרָֽאוּ וַאֲנִי אֶעֱנֶה, עוֹד הֵם מְדַבְּרִים וַאֲנִי אֶשְׁמָע: כִּי אַתָּה יהוה הָעוֹנֶה בְּעֵת צָרָה, פּוֹדֶה וּמַצִּיל בְּכָל עֵת צָרָה וְצוּקָה.
 
 
-**At this point on fast days, the congregation adds “Answer us” below.
-In times of drought in Israel, say “And answer us” on page 124.*
+**At this point on fast days, the congregation adds “Answer us” below.*
+*In times of drought in Israel, say “And answer us” on page 124.*
 עֲנֵֽנוּ Answer us, Lord, answer us on our Fast Day, for we are in great distress. Look not at our wickedness. Do not hide Your face from us and do not ignore our plea. Be near to our cry; please let Your loving-kindness comfort us. Even before we call to You, answer us, as is said, “Before they call, I will answer. While they are still speaking, I will hear.” For You, Lord, are the One who answers in time of distress, redeems and rescues in all times of trouble and anguish.
 *Continue with “for You listen” above.*
 
@@ -8929,8 +8929,8 @@ Blessed are You, LORD, who blesses His people Israel with peace.
 בָּרוּךְ אַתָּה יהוה, עוֹשֶׂה הַשָּׁלוֹם.
 
 
-**Between Rosh HaShana and Yom Kippur
-outside Israel,* *many end the blessing:*
+**Between Rosh HaShana and Yom Kippur*
+*outside Israel, many end the blessing:*
 Blessed are You, LORD, who makes peace.
 
 
@@ -9632,7 +9632,7 @@ the LORD is One.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Ma%27ariv%20for%20Weekdays/r/14](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Ma%27ariv%20for%20Weekdays/r/14)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -10213,8 +10213,8 @@ Blessed are You, LORD, who revives the dead.
 
 אַתָּה קָדוֹשׁ You are holy and Your name is holy,
 and holy ones praise You daily, Selah!
-Blessed are You, LORD, the holy God. /*Between Rosh HaShana and Yom Kippur:* the holy King./*
-(If forgotten, repeat the Amida.)*
+Blessed are You, LORD, the holy God. /*Between Rosh HaShana and Yom Kippur:* the holy King./
+*(If forgotten, repeat the Amida.)*
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Weekdays, Ma'ariv for Weekdays 52
@@ -10911,8 +10911,8 @@ Blessed are You, LORD, who blesses His people Israel with peace.
 בָּרוּךְ אַתָּה יהוה, עוֹשֶׂה הַשָּׁלוֹם.
 
 
-**Between Rosh HaShana and Yom Kippur
-outside Israel,* *many end the blessing:*
+**Between Rosh HaShana and Yom Kippur*
+*outside Israel, many end the blessing:*
 Blessed are You, LORD, who makes peace.
 
 
@@ -11294,7 +11294,7 @@ and say: Amen.
 לְדָוִד, יהוה אוֹרִי וְיִשְׁעִי, מִמִּי אִירָא, יהוה מָעוֹז־חַיַּי, מִמִּי אֶפְחָד׃ בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי, צָרַי וְאֹיְבַי לִי, הֵֽמָּה כָשְׁלוּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶה עָלַי מַחֲנֶה, לֹא־יִירָא לִבִּי, אִם־תָּקוּם עָלַי מִלְחָמָה, בְּזֹאת אֲנִי בוֹטֵֽחַ׃ אַחַת שָׁאַֽלְתִּי מֵאֵת־יהוה, אוֹתָהּ אֲבַקֵּשׁ, שִׁבְתִּי בְּבֵית־יהוה כָּל־יְמֵי חַיַּי, לַחֲזוֹת בְּנֹֽעַם־יהוה, וּלְבַקֵּר בְּהֵיכָלוֹ׃ כִּי יִצְפְּנֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה, יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ, בְּצוּר יְרוֹמְמֵֽנִי׃ וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי, וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה, אָשִֽׁירָה וַאֲזַמְּרָה לַיהוה׃ שְׁמַע־יהוה קוֹלִי אֶקְרָא, וְחָנֵּֽנִי וַעֲנֵֽנִי׃ לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי, אֶת־פָּנֶֽיךָ יהוה אֲבַקֵּשׁ׃ אַל־תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי, אַל תַּט־בְּאַף עַבְדֶּֽךָ, עֶזְרָתִי הָיִֽיתָ, אַל־תִּטְּשֵֽׁנִי וְאַל־תַּעַזְבֵֽנִי, אֱלֹהֵי יִשְׁעִי׃ כִּי־אָבִי וְאִמִּי עֲזָבֽוּנִי, וַיהוה יַאַסְפֵֽנִי׃ הוֹרֵֽנִי יהוה דַּרְכֶּֽךָ, וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר, לְמַֽעַן שׁוֹרְרָי׃ אַל־תִּתְּנֵֽנִי בְּנֶֽפֶשׁ צָרָי, כִּי קָֽמוּ־בִי עֵדֵי־שֶֽׁקֶר, וִיפֵֽחַ חָמָס׃ ◂לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב־יהוה בְּאֶֽרֶץ חַיִּים׃ קַוֵּה אֶל־יהוה, חֲזַק וְיַאֲמֵץ לִבֶּֽךָ, וְקַוֵּה אֶל־יהוה׃
 
 
-לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence.**▸**Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
+לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence. **▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
 
 
 
@@ -12210,7 +12210,7 @@ the LORD is One.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Shema%20before%20Sleep%20at%20Night/r/7](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Weekdays,_Shema%20before%20Sleep%20at%20Night/r/7)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -18110,7 +18110,7 @@ the LORD is One.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessings%20of%20the%20Shema/r/39](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessings%20of%20the%20Shema/r/39)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -20297,8 +20297,8 @@ so that all Israel may be united in friendship, and let us say: Amen.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessing%20the%20New%20Month/r/6](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Blessing%20the%20New%20Month/r/6)
 
 
-רֹאשׁ חֹֽדֶשׁ ** יִהְיֶה בְּיוֹם ** (*וּבְיוֹם **) הַבָּא עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה.
-**וּלְמָחֳרָתוֹ בְּיוֹם
+רֹאשׁ חֹֽדֶשׁ יִהְיֶה בְּיוֹם (*וּבְיוֹם ) הַבָּא עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל לְטוֹבָה.
+וּלְמָחֳרָתוֹ בְּיוֹם
 
 
 The new month of (*Hebrew month*) will occur on (*day of week*).
@@ -21128,7 +21128,7 @@ Those who keep the Sabbath and call it a delight shall rejoice in Your kingship.
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Musaf%20for%20Shabbat/r/67](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Musaf%20for%20Shabbat/r/67)
 
 
-אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, רְצֵה בִמְנוּחָתֵֽנוּ, וְחַדֵּשׁ עָלֵֽינוּ בְּיוֹם הַשַּׁבָּת הַזֶּה אֶת הַחֹֽדֶשׁ הַזֶּה לְטוֹבָה וְלִבְרָכָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לִישׁוּעָה וּלְנֶחָמָה, לְפַרְנָסָה וּלְכַלְכָּלָה, לְחַיִּים וּלְשָׁלוֹם, לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן (** וּלְכַפָּרַת פָּֽשַׁע), כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַֽרְתָּ מִכָּל הָאֻמּוֹת, וְשַׁבַּת קׇדְשְׁךָ לָהֶם הוֹדָֽעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָֽעְתָּ. בָּרוּךְ אַתָּה יהוה, מְקַדֵּשׁ הַשַּׁבָּת יִשְׂרָאֵל וְרָאשֵׁי חֳדָשִׁים.
+אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, רְצֵה בִמְנוּחָתֵֽנוּ, וְחַדֵּשׁ עָלֵֽינוּ בְּיוֹם הַשַּׁבָּת הַזֶּה אֶת הַחֹֽדֶשׁ הַזֶּה לְטוֹבָה וְלִבְרָכָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לִישׁוּעָה וּלְנֶחָמָה, לְפַרְנָסָה וּלְכַלְכָּלָה, לְחַיִּים וּלְשָׁלוֹם, לִמְחִילַת חֵטְא וְלִסְלִיחַת עָוֹן ( וּלְכַפָּרַת פָּֽשַׁע), כִּי בְעַמְּךָ יִשְׂרָאֵל בָּחַֽרְתָּ מִכָּל הָאֻמּוֹת, וְשַׁבַּת קׇדְשְׁךָ לָהֶם הוֹדָֽעְתָּ וְחֻקֵּי רָאשֵׁי חֳדָשִׁים לָהֶם קָבָֽעְתָּ. בָּרוּךְ אַתָּה יהוה, מְקַדֵּשׁ הַשַּׁבָּת יִשְׂרָאֵל וְרָאשֵׁי חֳדָשִׁים.
 
 
 Our God and God of our ancestors, find favor in our rest, and on this Sabbath day renew for us the coming month for good and blessing, joy and gladness, deliverance and consolation, sustenance and support, life and peace, pardon of sin and forgiveness of iniquity (*From Mar ḥeshvan to Adar II in a Jewish leap year* (*see page 1332*): and atonement of transgression). For You have chosen Your people Israel from all nations; You have made known to them Your holy Sabbath, and instituted for them rules for the New Moon. Blessed are You, LORD, who sanctifies the Sabbath, Israel and the New Moons.
@@ -25664,7 +25664,7 @@ A song of ascents. Come, bless the LORD, all you servants of the LORD, who night
 [https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Ethics%20of%20the%20Fathers/r/1:1](https://torahapp.org/share/book/The%20Koren%20Shalem%20Siddur%3B%20Ashkenaz/s/Shabbat,_Ethics%20of%20the%20Fathers/r/1:1)
 
 
-****כָּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵֽלֶק לָעוֹלָם הַבָּא. שֶׁנֶּאֱמַר:
+כָּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵֽלֶק לָעוֹלָם הַבָּא. שֶׁנֶּאֱמַר:
 וְעַמֵּךְ כֻּלָּם צַדִּיקִים, לְעוֹלָם יִֽירְשׁוּ אָֽרֶץ
 נֵֽצֶר מַטָּעַי, מַעֲשֵׂה יָדַי לְהִתְפָּאֵר׃
 א מֹשֶׁה קִבֵּל תּוֹרָה מִסִּינַי וּמְסָרָהּ לִיהוֹשֻֽׁעַ, וִיהוֹשֻֽׁעַ לִזְקֵנִים, וּזְקֵנִים לִנְבִיאִים, וּנְבִיאִים מְסָרֽוּהָ לְאַנְשֵׁי כְנֶֽסֶת הַגְּדוֹלָה. הֵם אָמְרוּ שְׁלֹשָׁה דְבָרִים: הֱווּ מְתוּנִים בַּדִּין, וְהַעֲמִֽידוּ תַּלְמִידִים הַרְבֵּה, וַעֲשׂוּ סְיָג לַתּוֹרָה.
@@ -28147,7 +28147,7 @@ and say: Amen.
 לְדָוִד, יהוה אוֹרִי וְיִשְׁעִי, מִמִּי אִירָא, יהוה מָעוֹז־חַיַּי, מִמִּי אֶפְחָד׃ בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת־בְּשָׂרִי, צָרַי וְאֹיְבַי לִי, הֵֽמָּה כָשְׁלוּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶה עָלַי מַחֲנֶה, לֹא־יִירָא לִבִּי, אִם־תָּקוּם עָלַי מִלְחָמָה, בְּזֹאת אֲנִי בוֹטֵֽחַ׃ אַחַת שָׁאַֽלְתִּי מֵאֵת־יהוה, אוֹתָהּ אֲבַקֵּשׁ, שִׁבְתִּי בְּבֵית־יהוה כָּל־יְמֵי חַיַּי, לַחֲזוֹת בְּנֹֽעַם־יהוה, וּלְבַקֵּר בְּהֵיכָלוֹ׃ כִּי יִצְפְּנֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה, יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ, בְּצוּר יְרוֹמְמֵֽנִי׃ וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי, וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה, אָשִֽׁירָה וַאֲזַמְּרָה לַיהוה׃ שְׁמַע־יהוה קוֹלִי אֶקְרָא, וְחָנֵּֽנִי וַעֲנֵֽנִי׃ לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי, אֶת־פָּנֶֽיךָ יהוה אֲבַקֵּשׁ׃ אַל־תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי, אַל תַּט־בְּאַף עַבְדֶּֽךָ, עֶזְרָתִי הָיִֽיתָ, אַל־תִּטְּשֵֽׁנִי וְאַל־תַּעַזְבֵֽנִי, אֱלֹהֵי יִשְׁעִי׃ כִּי־אָבִי וְאִמִּי עֲזָבֽוּנִי, וַיהוה יַאַסְפֵֽנִי׃ הוֹרֵֽנִי יהוה דַּרְכֶּֽךָ, וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר, לְמַֽעַן שׁוֹרְרָי׃ אַל־תִּתְּנֵֽנִי בְּנֶֽפֶשׁ צָרָי, כִּי קָֽמוּ־בִי עֵדֵי־שֶֽׁקֶר, וִיפֵֽחַ חָמָס׃ ◂לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב־יהוה בְּאֶֽרֶץ חַיִּים׃ קַוֵּה אֶל־יהוה, חֲזַק וְיַאֲמֵץ לִבֶּֽךָ, וְקַוֵּה אֶל־יהוה׃
 
 
-לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence.**▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
+לְדָוִד By David. The LORD is my light and my salvation – whom then shall I fear? The LORD is the stronghold of my life – of whom shall I be afraid? When evil men close in on me to devour my flesh, it is they, my enemies and foes, who stumble and fall. Should an army besiege me, my heart would not fear. Should war break out against me, still I would be confident. One thing I ask of the LORD, only this do I seek: to live in the House of the LORD all the days of my life, to gaze on the beauty of the LORD and worship in His Temple. For He will keep me safe in His pavilion on the day of trouble. He will hide me under the cover of His tent. He will set me high upon a rock. Now my head is high above my enemies who surround me. I will sacrifice in His tent with shouts of joy. I will sing and chant praises to the LORD. LORD, hear my voice when I call. Be gracious to me and answer me. On Your behalf my heart says, “Seek My face.” Your face, LORD, will I seek. Do not hide Your face from me. Do not turn Your servant away in anger. You have been my help. Do not reject or forsake me, God, my Savior. Were my father and my mother to forsake me, the LORD would take me in. Teach me Your way, LORD, and lead me on a level path, because of my oppressors. Do not abandon me to the will of my foes, for false witnesses have risen against me, breathing violence. **▸** Were it not for my faith that I shall see the LORD’s goodness in the land of the living. Hope in the LORD. Be strong and of good courage, and hope in the LORD!
 
 
 
@@ -30390,7 +30390,7 @@ Please pay attention, my masters.
 **עמידה לשחרית, מנחה ומעריב**
 
 
-**AMIDA FOR SHAḤARIT, MINḤA, AND MA'ARIV**</small
+**AMIDA FOR SHAḤARIT, MINḤA, AND MA'ARIV**
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Amida for Yom Tov 4
@@ -30933,9 +30933,9 @@ God, our Savior and Help, Selah!▾▾Blessed are You, LORD, whose name is “th
 *קהל:* כֵּן יְהִי רָצוֹן
 
 
-*For the blessing of the Kohanim in Israel, see page 838.
-The Leader says the following during the Repetition of the Shaḥarit Amida.
-It is also said in Israel when no Kohanim bless the congregation. See laws 370–377.*
+*For the blessing of the Kohanim in Israel, see page 838.*
+*The Leader says the following during the Repetition of the Shaḥarit Amida.*
+*It is also said in Israel when no Kohanim bless the congregation. See laws 370–377.*
 Our God and God of our fathers, bless us with the threefold blessing in the Torah, written by the hand of Moses Your servant and pronounced by Aaron and his sons the priests, Your holy people, as it is said:
 May the Lord bless you and protect you.
 *Cong:* May it be Your will.
@@ -32260,7 +32260,7 @@ With long life I will satisfy him and show him My salvation.
 אֵל מָלֵא רַחֲמִים, שׁוֹכֵן בַּמְּרוֹמִים, הַמְצֵא מְנוּחָה נְכוֹנָה עַל כַּנְפֵי הַשְּׁכִינָה, בְּמַעֲלוֹת קְדוֹשִׁים וּטְהוֹרִים, כְּזֹֽהַר הָרָקִֽיעַ מַזְהִירִים, לְנִשְׁמַת (*פלונית* בַּת *פלוני*) שֶׁהָלְכָה לְעוֹלָמָהּ, בַּעֲבוּר שֶׁבְּלִי נֶֽדֶר אֶתֵּן צְדָקָה בְּעַד הַזְכָּרַת נִשְׁמָתָהּ, בְּגַן עֵֽדֶן תְּהֵא מְנוּחָתָהּ. לָכֵן, בַּֽעַל הָרַחֲמִים יַסְתִּירָהּ בְּסֵֽתֶר כְּנָפָיו לְעוֹלָמִים, וְיִצְרֹר בִּצְרוֹר הַחַיִּים אֶת נִשְׁמָתָהּ, יהוה הוּא נַחֲלָתָהּ, וְתָנֽוּחַ בְּשָׁלוֹם עַל מִשְׁכָּבָהּ, וְנֹאמַר אָמֵן.
 
 
-אֵל מָלֵא רַחֲמִים God, full of mercy, who dwells on high, grant fitting rest on the wings of the Divine Presence, in the heights of the holy and the pure who shine like the radiance of heaven, to the soul of (*name* daughter of  *father’s* *name*) who has gone to her eternal home, and to this I pledge (without formal vow) to give charity in her memory, may her resting place be in the Garden of Eden. Therefore, Master of compassion, shelter her in the shadow of Your wings forever and bind her soul in the bond of everlasting life. The LORD is her heritage; may she rest in peace, and let us say: Amen.
+אֵל מָלֵא רַחֲמִים God, full of mercy, who dwells on high, grant fitting rest on the wings of the Divine Presence, in the heights of the holy and the pure who shine like the radiance of heaven, to the soul of (*name* daughter of  *father’s name*) who has gone to her eternal home, and to this I pledge (without formal vow) to give charity in her memory, may her resting place be in the Garden of Eden. Therefore, Master of compassion, shelter her in the shadow of Your wings forever and bind her soul in the bond of everlasting life. The LORD is her heritage; may she rest in peace, and let us say: Amen.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Yizkor 24
@@ -33634,7 +33634,7 @@ May it be Your will, LORD my God and God of my fathers, that You act for the sak
 שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, חֵן וָחֶֽסֶד וְרַחֲמִים, עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ. בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יהוה אֱלֹהֵֽינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד, וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל, בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ. בָּרוּךְ אַתָּה יהוה, הַמְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם.
 
 
-**שִׂים שָׁלוֹם**Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace. Blessed are You, LORD, who blesses His people Israel with peace.
+**שִׂים שָׁלוֹם** Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace. Blessed are You, LORD, who blesses His people Israel with peace.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Birkat Kohanim 44
@@ -33679,7 +33679,7 @@ Kohanim!
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בִּקְדֻשָּׁתוֹ שֶׁל אַהֲרֹן, וְצִוָּֽנוּ לְבָרֵךְ אֶת עַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה.
 
 
-**בָּרוּךְ**Blessed are You, LORD our God, King of the Universe,
+**בָּרוּךְ** Blessed are You, LORD our God, King of the Universe,
 who has made us holy with the holiness of Aaron,
 and has commanded us to bless His people Israel with love.
 
@@ -33747,7 +33747,7 @@ May it be Your will. May the Lord turn His face toward you, and grant you peace.
 שִׂים שָׁלוֹם טוֹבָה וּבְרָכָה, חֵן וָחֶֽסֶד וְרַחֲמִים, עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל עַמֶּֽךָ. בָּרְכֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ, כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יהוה אֱלֹהֵֽינוּ, תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד, וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּךָ יִשְׂרָאֵל, בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלוֹמֶֽךָ.
 
 
-**שִׂים שָׁלוֹם**Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace.
+**שִׂים שָׁלוֹם** Grant peace, goodness and blessing, grace, loving-kindness and compassion to us and all Israel Your people. Bless us, our Father, all as one, with the light of Your face, for by the light of Your face You have given us, LORD our God, the Torah of life and love of kindness, righteousness, blessing, compassion, life and peace. May it be good in Your eyes to bless Your people Israel at every time, in every hour, with Your peace.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Birkat Kohanim 61
@@ -34878,7 +34878,7 @@ words, / all of them repeating “We are the LORD’s and to Him our eyes are tu
 
 
 As You saved those circling [the Altar,] the wine-vat You carved out, with
-luscious willows, / as they sang out, “I**and HE: save us, please” – so, save us, please.
+luscious willows, / as they sang out, “I and HE: save us, please” – so, save us, please.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Festivals, Hoshanot for Shabbat Hol HaMo'ed 24
@@ -36664,7 +36664,7 @@ May it be Your will, LORD our God, God of our ancestors, who chooses good prophe
 וְהַיּוֹם הַזֶּה תִּתֵּן בִּשְׁכִינַת עֻזְּךָ חָמֵשׁ גְּבוּרוֹת מְמֻתָּקוֹת, עַל יְדֵי חֲבִיטַת עֲרָבָה מִנְהַג נְבִיאֶֽיךָ הַקְּדוֹשִׁים, וְתִתְעוֹרֵר הָאַהֲבָה בֵּינֵיהֶם. וּתְנַשְּׁקֵֽנוּ מִנְּשִׁיקוֹת פִּֽיךָ, מַמְתֶּֽקֶת כָּל הַגְּבוּרוֹת וְכָל הַדִּינִין. וְתָאִיר לִשְׁכִינַת עֻזְּךָ בְּשֵׁם יוּ״ד הֵ״א וָא״ו שֶׁהוּא טַל אוֹרוֹת טַלֶּֽךָ, וּמִשָּׁם תַּשְׁפִּֽיעַ שֶֽׁפַע לְעַבְדְּךָ הַמִּתְפַּלֵּל לְפָנֶֽיךָ, שֶׁתַּאֲרִיךְ יָמָיו וְתִמְחַל לוֹ חֲטָאָיו וַעֲוֹנוֹתָיו וּפְשָׁעָיו. וְתִפְשֹׁט יְמִינְךָ וְיָדְךָ לְקַבְּלוֹ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ. וְאוֹצָרְךָ הַטּוֹב תִּפְתַּח לְהַשְׂבִּֽיעַ מַֽיִם נֶֽפֶשׁ שׁוֹקֵקָה, כְּמוֹ שֶׁכָּתוּב: יִפְתַּח יהוה לְךָ אֶת־אוֹצָרוֹ הַטּוֹב אֶת־הַשָּׁמַֽיִם לָתֵת מְטַר־אַרְצְךָ בְּעִתּוֹ, וּלְבָרֵךְ אֵת כָּל־מַעֲשֵׂה יָדֶֽךָ׃ אָמֵן.
 
 
-On this day, invest Your mighty Presence with the five sweetened powers – by means of the beating of the willows, the custom of Your holy prophets – and let love be awakened among them. Kiss us with the kisses of Your mouth, which sweetens all might and all judgments. Shine light upon Your mighty Presence, by the name *Yod-**Heh-Vav*, which is the dew that is a dew of light. And from that place, emanate plenty to Your servant, who prays here before You; lengthen his life and forgive him his sins and iniquities and rebellions. And extend Your hand, Your right hand, to receive him in full repentance before You. Open Your treasury of good, to satisfy the yearning soul with water, as it is written, “The LORD will open His good treasury for You, open the heavens, to grant your land its rain in its right time, and to bless all the work of your hands:” Amen.
+On this day, invest Your mighty Presence with the five sweetened powers – by means of the beating of the willows, the custom of Your holy prophets – and let love be awakened among them. Kiss us with the kisses of Your mouth, which sweetens all might and all judgments. Shine light upon Your mighty Presence, by the name *Yod-Heh-Vav*, which is the dew that is a dew of light. And from that place, emanate plenty to Your servant, who prays here before You; lengthen his life and forgive him his sins and iniquities and rebellions. And extend Your hand, Your right hand, to receive him in full repentance before You. Open Your treasury of good, to satisfy the yearning soul with water, as it is written, “The LORD will open His good treasury for You, open the heavens, to grant your land its rain in its right time, and to bless all the work of your hands:” Amen.
 
 
 
@@ -40318,7 +40318,7 @@ let us bless (*in a minyan* our God,) the One from whose food we have eaten.
 בָּרוּךְ (אֱלֹהֵֽינוּ) שֶׁאָכַֽלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִֽינוּ.
 
 
-*Leader* Blessed be (*in a minyan:*our God,) the One from whose food we have eaten, and by whose goodness we live.
+*Leader* Blessed be (*in a minyan:* our God,) the One from whose food we have eaten, and by whose goodness we live.
 
 
 ###### The Koren Shalem Siddur; Ashkenaz, Giving Thanks, Birkat HaMazon; Grace after Meals 23
@@ -42150,7 +42150,7 @@ Blessed are you to the LORD.
 בָּרוּךְ הוּא וּבָרוּךְ שְׁמוֹ.
 
 
-*Leader* With your permission, my masters and teachers, let us bless (*in a minyan:*our God,) the One from whose food we have eaten.
+*Leader* With your permission, my masters and teachers, let us bless (*in a minyan:* our God,) the One from whose food we have eaten.
 *Others* Blessed be (*in a minyan:* our God,) the One from whose food we have eaten, and by whose goodness we live.
 *Leader* Blessed be (*in a minyan:* our God,) the One from whose food we have eaten, and by whose goodness we live.
 Blessed be He, and blessed be His name.
@@ -43407,7 +43407,7 @@ swiftly and soon – and say: Amen.
 *אבל:* יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר
 וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל
 שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא (בְּרִיךְ הוּא)
-לְעֵֽלָּא מִן כָּל בִּרְכָתָא*בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
+לְעֵֽלָּא מִן כָּל בִּרְכָתָא *בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
 וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא
 דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. (אָמֵן)
 
@@ -43736,7 +43736,7 @@ for ever and all time.
 *אבל:* יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר
 וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל
 שְׁמֵהּ דְּקֻדְשָׁא בְּרִיךְ הוּא (בְּרִיךְ הוּא)
-לְעֵֽלָּא מִן כָּל בִּרְכָתָא*בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
+לְעֵֽלָּא מִן כָּל בִּרְכָתָא *בעשרת ימי תשובה:* לְעֵֽלָּא לְעֵֽלָּא מִכָּל בִּרְכָתָא/
 וְשִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא
 דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. (אָמֵן)
 
@@ -55602,7 +55602,7 @@ A Song for Tu BiShevat - the mnemonic is I will bless the Lord, (*Avarekh Ya-h*)
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/46:4](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/46:4)
 
 
-**ואחר** כך ישרוף את החמץ****
+**ואחר** כך ישרוף את החמץ
 
 
 ###### Leshon Chakhamim, Part I 47:1
@@ -56850,7 +56850,7 @@ A Song for Tu BiShevat - the mnemonic is I will bless the Lord, (*Avarekh Ya-h*)
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:81](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:81)
 
 
-**(יו״ד)** **יַחֵ֥ל** יִשְׂרָאֵ֗ל אֶל־יְ֫הֹוָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃
+**(יו״ד) יַחֵ֥ל** יִשְׂרָאֵ֗ל אֶל־יְ֫הֹוָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃
 
 
 ###### Leshon Chakhamim, Part I 56:82
@@ -56914,7 +56914,7 @@ A Song for Tu BiShevat - the mnemonic is I will bless the Lord, (*Avarekh Ya-h*)
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:89](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20I/r/56:89)
 
 
-**(ה״י)** **הָאִ֣ירָה** פָ֭נֶיךָ עַל־עַבְדֶּ֑ךָ ה֖וֹשִׁיעֵ֣נִי בְחַסְדֶּֽךָ׃
+**(ה״י) הָאִ֣ירָה** פָ֭נֶיךָ עַל־עַבְדֶּ֑ךָ ה֖וֹשִׁיעֵ֣נִי בְחַסְדֶּֽךָ׃
 
 
 ###### Leshon Chakhamim, Part I 56:90
@@ -70812,7 +70812,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/1:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/1:3)
 
 
-**קְח֤וּ** עִמָּכֶם֙ דְּבָרִ֔ים וְשׁ֖וּבוּ אֶל־יְהֹוָ֑ה אִמְר֣וּ אֵלָ֗יו כׇּל־תִּשָּׂ֤א עָוֺן֙ וְקַח־ט֔וֹב וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ׃**** וְנֶאֱמַר**** לְאָדָ֥ם מַעַרְכֵי־לֵ֑ב וּ֝מֵיְהֹוָ֗ה מַעֲנֵ֥ה לָשֽׁוֹן׃ וְנֶאֱמַר אֲ֭דֹנָי שְׂפָתַ֣י תִּפְתָּ֑ח וּ֝פִ֗י יַגִּ֥יד תְּהִלָּתֶֽךָ׃
+**קְח֤וּ** עִמָּכֶם֙ דְּבָרִ֔ים וְשׁ֖וּבוּ אֶל־יְהֹוָ֑ה אִמְר֣וּ אֵלָ֗יו כׇּל־תִּשָּׂ֤א עָוֺן֙ וְקַח־ט֔וֹב וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ׃ וְנֶאֱמַר לְאָדָ֥ם מַעַרְכֵי־לֵ֑ב וּ֝מֵיְהֹוָ֗ה מַעֲנֵ֥ה לָשֽׁוֹן׃ וְנֶאֱמַר אֲ֭דֹנָי שְׂפָתַ֣י תִּפְתָּ֑ח וּ֝פִ֗י יַגִּ֥יד תְּהִלָּתֶֽךָ׃
 
 
 ###### Leshon Chakhamim, Part II 1:4
@@ -72364,7 +72364,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:3)
 
 
-**לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא אוֹתִיּוֹת יוֹ״ד וְהֵ״א בְּאוֹתִיּוֹת וָא״ו וְהֵ״א בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵֽינִי מוּכָן לומר ולהזכיר בפי שנים ועשרים אותיות הַתּוֹרָה וחמשה אותיות מנצפ״ך הכפולות, וִיהִי**** רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שתצרף ברחמיך הרבים את אותיות אלו לתיבות כרצונך לטובה ולתיקון הצריך לגופי ונפשי ורוחי ונשמתי ועשה עמי כל אות ואות לְטוֹבָה וְלִבְרָכָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, כי רחום אתה ומרבה להטיב ודרכך לעשות חֶסֶד חִנָּם עם כל בריותיך. וְכַכָּתוּב טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃ אֲ‍דֹנָי נֶגְדְּךָ כָל תַּאֲוָתֵנוּ וְאַנְחָתֵנוּ מִמְּךָ לֹא נִסְתָּרָה:
+**לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא אוֹתִיּוֹת יוֹ״ד וְהֵ״א בְּאוֹתִיּוֹת וָא״ו וְהֵ״א בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵֽינִי מוּכָן לומר ולהזכיר בפי שנים ועשרים אותיות הַתּוֹרָה וחמשה אותיות מנצפ״ך הכפולות, וִיהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שתצרף ברחמיך הרבים את אותיות אלו לתיבות כרצונך לטובה ולתיקון הצריך לגופי ונפשי ורוחי ונשמתי ועשה עמי כל אות ואות לְטוֹבָה וְלִבְרָכָה, לְשָׂשׂוֹן וּלְשִׂמְחָה, לְחַיִּים טוֹבִים וּלְשָׁלוֹם, כי רחום אתה ומרבה להטיב ודרכך לעשות חֶסֶד חִנָּם עם כל בריותיך. וְכַכָּתוּב טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃ אֲ‍דֹנָי נֶגְדְּךָ כָל תַּאֲוָתֵנוּ וְאַנְחָתֵנוּ מִמְּךָ לֹא נִסְתָּרָה:
 
 
 ###### Leshon Chakhamim, Part II 2:4
@@ -72844,7 +72844,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:63](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:63)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** בבעו מנך במטו מנך, תהוי דכיר תדיר למטרוניתא דידך דאיהי בגלותא גבן. שומר אנת, שומר אתקרית. אנת נטיר מטרוניתא דידך, שומר מה מלילה שומר מה מליל, דרגא דלילה ודרגא דליל, קֻדְשָׁא בְּרִיךְ הוּא , אנת נטיר כולא, אנת שומר דנטיר ביתא, והא ודאי שמירה דידך אשתכח גבי מטרוניתא תדיר, ואנת זמין לקבלא לה ולאשתכחא בהדא, אייתי בוקר בעגל לאתחברא בהדה:
+**קֻדְשָׁא** בְּרִיךְ הוּא בבעו מנך במטו מנך, תהוי דכיר תדיר למטרוניתא דידך דאיהי בגלותא גבן. שומר אנת, שומר אתקרית. אנת נטיר מטרוניתא דידך, שומר מה מלילה שומר מה מליל, דרגא דלילה ודרגא דליל, קֻדְשָׁא בְּרִיךְ הוּא , אנת נטיר כולא, אנת שומר דנטיר ביתא, והא ודאי שמירה דידך אשתכח גבי מטרוניתא תדיר, ואנת זמין לקבלא לה ולאשתכחא בהדא, אייתי בוקר בעגל לאתחברא בהדה:
 
 
 ###### Leshon Chakhamim, Part II 2:64
@@ -72852,7 +72852,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:64](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:64)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** הא משכונא דידך גבן, הא כיסופא דילך גבן, הא ערסא דילך בהדן, ובגין דא לא תשבוק לן לעלמין, קֻדְשָׁא בְּרִיךְ הוּא הא אמרת למעני למעני אעשה, ואעשה לְמַֽעַן שמי, הא רחמך נפישין וסגיאין, בבעו מנך במטו מנך אתער רחמי על שכינתא ועל בנהא דאינון בגלותא למפרק לון בַּעֲגָלָא וּבִזְמַן קָרִיב אָמֵן:
+**קֻדְשָׁא** בְּרִיךְ הוּא הא משכונא דידך גבן, הא כיסופא דילך גבן, הא ערסא דילך בהדן, ובגין דא לא תשבוק לן לעלמין, קֻדְשָׁא בְּרִיךְ הוּא הא אמרת למעני למעני אעשה, ואעשה לְמַֽעַן שמי, הא רחמך נפישין וסגיאין, בבעו מנך במטו מנך אתער רחמי על שכינתא ועל בנהא דאינון בגלותא למפרק לון בַּעֲגָלָא וּבִזְמַן קָרִיב אָמֵן:
 
 
 ###### Leshon Chakhamim, Part II 2:65
@@ -72860,7 +72860,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:65](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:65)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** בבעו מנך הוי דכיר רחימותא דאברהם סבא דאזל קמך בארה קשוט, ועשר זמנין נסית ליה וקיים בכולא, בבעו מנך הוי דכיר עובדא דאברהם רחימא דעקד ליצחק בריה בלבא שלים למעבד רעותך, ואתכלילו מיא באשא ואשא במיא ואשתלים דא בדא, במטו מנך הוי דכיר צערא דאברהם בשעתא דְּאִתְמַר ליה אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָה, בבעו מנך הוי דכיר צדקתא דיצחק עקידא דמסר גרמיה בלבא שלים כדקא יאות למעבד רעותך, דפקדת לאבוי אברהם רחימא, לאסקא ליה לעולה על גבי מדבחא, והא אסקיה ואתעקד ואזדמן בדינא על ידא דאברהם רחימא כדקא יאות, והא. אתבריר יצחק עקידא ואסתליק ברעותא קמך כריח דקטורת בוסמין, דקרבין קמך תרין זמנין ביומא ואשתלים קרבנא, במטו מנך הוי דכיר צערא דיעקב שלימא דהוה ליה בגידול בנין, וכמה עקתין אשכח בהאי עלמא, דא איהו שלימו דאבהן, הא איהו אספקלריא המאירה, הא איהו שמשא דנהיר לכל סטרין, בבעו מנך במטו מנך, הוי דכיר צדקתא דרחל אימנא עקרא דביתא, דאעילת צרתה בביתה, ובגינה תמחול ותשבוק לחובין ולעויין והפרוק יעקב מארעא רחיקא ותסיק זרעיה מארעא דשביה:
+**קֻדְשָׁא** בְּרִיךְ הוּא בבעו מנך הוי דכיר רחימותא דאברהם סבא דאזל קמך בארה קשוט, ועשר זמנין נסית ליה וקיים בכולא, בבעו מנך הוי דכיר עובדא דאברהם רחימא דעקד ליצחק בריה בלבא שלים למעבד רעותך, ואתכלילו מיא באשא ואשא במיא ואשתלים דא בדא, במטו מנך הוי דכיר צערא דאברהם בשעתא דְּאִתְמַר ליה אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָה, בבעו מנך הוי דכיר צדקתא דיצחק עקידא דמסר גרמיה בלבא שלים כדקא יאות למעבד רעותך, דפקדת לאבוי אברהם רחימא, לאסקא ליה לעולה על גבי מדבחא, והא אסקיה ואתעקד ואזדמן בדינא על ידא דאברהם רחימא כדקא יאות, והא. אתבריר יצחק עקידא ואסתליק ברעותא קמך כריח דקטורת בוסמין, דקרבין קמך תרין זמנין ביומא ואשתלים קרבנא, במטו מנך הוי דכיר צערא דיעקב שלימא דהוה ליה בגידול בנין, וכמה עקתין אשכח בהאי עלמא, דא איהו שלימו דאבהן, הא איהו אספקלריא המאירה, הא איהו שמשא דנהיר לכל סטרין, בבעו מנך במטו מנך, הוי דכיר צדקתא דרחל אימנא עקרא דביתא, דאעילת צרתה בביתה, ובגינה תמחול ותשבוק לחובין ולעויין והפרוק יעקב מארעא רחיקא ותסיק זרעיה מארעא דשביה:
 
 
 ###### Leshon Chakhamim, Part II 2:66
@@ -72868,7 +72868,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:66](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:66)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** הוי דכיר כד הוה שמאלך מתחות רישא דמטרוניתא ואיהי מתענגא על סגיאו דשלמא. וימינא מחבקא באחוה ובנשיקין. ונדרת לה דלא תשבוק רחימותא דילה לעלמין, ואומית לה אם אשכחך ירושלים תשכח ימיני:
+**קֻדְשָׁא** בְּרִיךְ הוּא הוי דכיר כד הוה שמאלך מתחות רישא דמטרוניתא ואיהי מתענגא על סגיאו דשלמא. וימינא מחבקא באחוה ובנשיקין. ונדרת לה דלא תשבוק רחימותא דילה לעלמין, ואומית לה אם אשכחך ירושלים תשכח ימיני:
 
 
 ###### Leshon Chakhamim, Part II 2:67
@@ -72876,7 +72876,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:67](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:67)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** הוי דכיר כד הוו קיימין לגבך בטורא דסיני שתין רבוא יִשְׂרָאֵל וקבילו לך עלייהו, ואתעטרת בהו יתיר מכל עממייא והוו אזלין אבתרך לכל רעותך:
+**קֻדְשָׁא** בְּרִיךְ הוּא הוי דכיר כד הוו קיימין לגבך בטורא דסיני שתין רבוא יִשְׂרָאֵל וקבילו לך עלייהו, ואתעטרת בהו יתיר מכל עממייא והוו אזלין אבתרך לכל רעותך:
 
 
 ###### Leshon Chakhamim, Part II 2:68
@@ -72892,7 +72892,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:69](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:69)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** במטו מנך הוי דכיר ההיא רחימתא דנפשא ההיא שפנוניתא שלימתא דאיהי יחידתא דילך דאתייחדא עמך ביחודא. איהי דנטלא בכל יומא חמש ועשרין אתוון דיחודא ואתקריאת כ״ה. כה, כה, כה, תחדי איהי בגו היכלין דילה. תחדי איהי בנהורין קדישין ועטרין קדישין דילה. כה, כה, כה, תחדי בכמה תיקונין אלין. בכמה תיקונין שפירין. ובכמה תיקונין עלאין דכל מקורין אתתקנו לגבה. והא עתיד לאוספא לה שפירו על שפירו. נהירו על נהירו. תיקונין על תיקונין:
+**קֻדְשָׁא** בְּרִיךְ הוּא במטו מנך הוי דכיר ההיא רחימתא דנפשא ההיא שפנוניתא שלימתא דאיהי יחידתא דילך דאתייחדא עמך ביחודא. איהי דנטלא בכל יומא חמש ועשרין אתוון דיחודא ואתקריאת כ״ה. כה, כה, כה, תחדי איהי בגו היכלין דילה. תחדי איהי בנהורין קדישין ועטרין קדישין דילה. כה, כה, כה, תחדי בכמה תיקונין אלין. בכמה תיקונין שפירין. ובכמה תיקונין עלאין דכל מקורין אתתקנו לגבה. והא עתיד לאוספא לה שפירו על שפירו. נהירו על נהירו. תיקונין על תיקונין:
 
 
 ###### Leshon Chakhamim, Part II 2:70
@@ -72900,7 +72900,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:70](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:70)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** הא חדוה ורעוא אית לה למטרוניתא מלכותא קדישא למהוי גבך. ולא לאתפרשא מנך. דהא כל חדוה ורעוא דילה לאו איהו אלא בך. דהא לית חדוה ורעו לאתתא אלא בבעלה:
+**קֻדְשָׁא** בְּרִיךְ הוּא הא חדוה ורעוא אית לה למטרוניתא מלכותא קדישא למהוי גבך. ולא לאתפרשא מנך. דהא כל חדוה ורעוא דילה לאו איהו אלא בך. דהא לית חדוה ורעו לאתתא אלא בבעלה:
 
 
 ###### Leshon Chakhamim, Part II 2:71
@@ -72908,7 +72908,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:71](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:71)
 
 
-**קֻדְשָׁא** בְּרִיךְ הוּא**** הא יהבת שכינתא ביניהון דישראל למהוי רביעא עלייהו כאימא על בנין. ולאגנא עלייהו בכל סטרין. ויהבת לה משכונא בגווייהו דישראל. למנדע דלא תנשי לון ולא תשבוק לון לעלמין. הא איהי בעיא למהוי משכונא לגבך ולסלקא לקבלך. ואנן אחריך נרוצה, איהי אמרה לקמך משכני. בבעו מנך אושיט ימינך לגבה לקבלא לה ולסלקא לה לחבקא לה ברעותא שלים כדקא יאות, טול את רעוא בקדמיתא. ולבתר דתטול אנת איהי וכל עולימתאן דילה יהון ברעוא:
+**קֻדְשָׁא** בְּרִיךְ הוּא הא יהבת שכינתא ביניהון דישראל למהוי רביעא עלייהו כאימא על בנין. ולאגנא עלייהו בכל סטרין. ויהבת לה משכונא בגווייהו דישראל. למנדע דלא תנשי לון ולא תשבוק לון לעלמין. הא איהי בעיא למהוי משכונא לגבך ולסלקא לקבלך. ואנן אחריך נרוצה, איהי אמרה לקמך משכני. בבעו מנך אושיט ימינך לגבה לקבלא לה ולסלקא לה לחבקא לה ברעותא שלים כדקא יאות, טול את רעוא בקדמיתא. ולבתר דתטול אנת איהי וכל עולימתאן דילה יהון ברעוא:
 
 
 ###### Leshon Chakhamim, Part II 2:72
@@ -73164,7 +73164,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:103](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/2:103)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** אין כמדת בשר ודם מדותיך. איה קנאתך וגבורתיך אל חי ה׳ צבאות, איה כל נפלאותיך הגדולות והנוראות. אשר ספרו לנו אבותינו. איה חסדיך הראשונים אשר עמנו ידענו אבינו כי חטאנו אמת עשית ואנחנו הרשענו. אך אל באפך תוכיחנו. ואל בחמתך תיסרנו. אִם־עֲוֺנֵ֙ינוּ֙ עָ֣נוּ בָ֔נוּ. מחול וסלח לנו, עׇזְרֵ֤נוּ ׀ אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ. כִּ֥י עָלֶ֖יךָ עֵינֵֽינוּ. למענך עשה ולא לנו. לֹ֤א לָ֥נוּ יְהֹוָ֗ה לֹ֫א לָ֥נוּ. זוכר חסדי אבות. עשה לְמַֽעַן אבותינו. תתאזר בחנינותיך. תתלבש בצדקותיך. ותבא לְפָנֶֽיךָ מדת טובך וענותנותך. יִוָּדַע לְעֵינֵי הַכֹּל, טוּבְךָ וְחַסְדְּךָ עִמָּנוּ. חֲתֹם פֶּה־שָׂטָן, וְאַל יַשְׂטִין עָלֵינוּ. וְהָסֵר הַשָּׂטָן מִלְּפָנֵֽינוּ וּמֵאַֽחֲרֵֽינוּ, וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, אין כמדת בשר ודם מדותיך. איה קנאתך וגבורתיך אל חי ה׳ צבאות, איה כל נפלאותיך הגדולות והנוראות. אשר ספרו לנו אבותינו. איה חסדיך הראשונים אשר עמנו ידענו אבינו כי חטאנו אמת עשית ואנחנו הרשענו. אך אל באפך תוכיחנו. ואל בחמתך תיסרנו. אִם־עֲוֺנֵ֙ינוּ֙ עָ֣נוּ בָ֔נוּ. מחול וסלח לנו, עׇזְרֵ֤נוּ ׀ אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ. כִּ֥י עָלֶ֖יךָ עֵינֵֽינוּ. למענך עשה ולא לנו. לֹ֤א לָ֥נוּ יְהֹוָ֗ה לֹ֫א לָ֥נוּ. זוכר חסדי אבות. עשה לְמַֽעַן אבותינו. תתאזר בחנינותיך. תתלבש בצדקותיך. ותבא לְפָנֶֽיךָ מדת טובך וענותנותך. יִוָּדַע לְעֵינֵי הַכֹּל, טוּבְךָ וְחַסְדְּךָ עִמָּנוּ. חֲתֹם פֶּה־שָׂטָן, וְאַל יַשְׂטִין עָלֵינוּ. וְהָסֵר הַשָּׂטָן מִלְּפָנֵֽינוּ וּמֵאַֽחֲרֵֽינוּ, וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ:
 
 
 ###### Leshon Chakhamim, Part II 2:104
@@ -73292,7 +73292,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/3:10](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/3:10)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** דרכם של יִשְׂרָאֵל עמך בניך בני בחונך להתפלל אליך ה׳. ולהתחנן לְפָנֶֽיךָ ואתה בטובך תשמע תפלתם ותקבל בְּרַֽחֲמִים וּבְרָצוֹן שאלתם ובקשתם ותחנתם. וְכַכָּתוּב יַחֵ֥ל יִשְׂרָאֵ֗ל אֶל־יְ֫הֹוָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃ וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל עֲוֺנֹתָֽיו׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, דרכם של יִשְׂרָאֵל עמך בניך בני בחונך להתפלל אליך ה׳. ולהתחנן לְפָנֶֽיךָ ואתה בטובך תשמע תפלתם ותקבל בְּרַֽחֲמִים וּבְרָצוֹן שאלתם ובקשתם ותחנתם. וְכַכָּתוּב יַחֵ֥ל יִשְׂרָאֵ֗ל אֶל־יְ֫הֹוָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃ וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל עֲוֺנֹתָֽיו׃
 
 
 ###### Leshon Chakhamim, Part II 3:11
@@ -73332,7 +73332,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/3:15](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/3:15)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** דרכם של התועים בישימון דרך לצעוק אֵלֶֽיךָ יְהֹוָה בַּצַּר לָהֶם, ואתה בטובך תצילם ממצוקותיהם. ותדריכם בְּדֶרֶךְ יְשָׁרָה לָלֶכֶת אֶל עִיר מוֹשָׁב. וְכַכָּתוּב וַיִּצְעֲק֣וּ אֶל־יְ֭הֹוָה בַּצַּ֣ר לָהֶ֑ם מִ֝מְּצ֥וּקוֹתֵיהֶ֗ם יַצִּילֵֽם׃ וַֽ֭יַּדְרִיכֵם בְּדֶ֣רֶךְ יְשָׁרָ֑ה לָ֝לֶ֗כֶת אֶל־עִ֥יר מוֹשָֽׁב׃ יוֹד֣וּ לַיהֹוָ֣ה חַסְדּ֑וֹ וְ֝נִפְלְאוֹתָ֗יו לִבְנֵ֥י אָדָֽם׃ כִּֽי־הִ֭שְׂבִּיעַ נֶ֣פֶשׁ שֹׁקֵקָ֑ה וְנֶ֥פֶשׁ רְ֝עֵבָ֗ה מִלֵּא־טֽוֹב׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, דרכם של התועים בישימון דרך לצעוק אֵלֶֽיךָ יְהֹוָה בַּצַּר לָהֶם, ואתה בטובך תצילם ממצוקותיהם. ותדריכם בְּדֶרֶךְ יְשָׁרָה לָלֶכֶת אֶל עִיר מוֹשָׁב. וְכַכָּתוּב וַיִּצְעֲק֣וּ אֶל־יְ֭הֹוָה בַּצַּ֣ר לָהֶ֑ם מִ֝מְּצ֥וּקוֹתֵיהֶ֗ם יַצִּילֵֽם׃ וַֽ֭יַּדְרִיכֵם בְּדֶ֣רֶךְ יְשָׁרָ֑ה לָ֝לֶ֗כֶת אֶל־עִ֥יר מוֹשָֽׁב׃ יוֹד֣וּ לַיהֹוָ֣ה חַסְדּ֑וֹ וְ֝נִפְלְאוֹתָ֗יו לִבְנֵ֥י אָדָֽם׃ כִּֽי־הִ֭שְׂבִּיעַ נֶ֣פֶשׁ שֹׁקֵקָ֑ה וְנֶ֥פֶשׁ רְ֝עֵבָ֗ה מִלֵּא־טֽוֹב׃
 
 
 ###### Leshon Chakhamim, Part II 3:16
@@ -75676,7 +75676,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:31](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:31)
 
 
-**מִי־אֵ֣ל** כָּמ֗וֹךָ:**** אֵ֥ל: תִּקּוּנָא קַדְמָאָה דדיקנא דאריך שֶׁהוּא שערות שבצד הזקן שתחת פאתי הראש:
+**מִי־אֵ֣ל** כָּמ֗וֹךָ: אֵ֥ל: תִּקּוּנָא קַדְמָאָה דדיקנא דאריך שֶׁהוּא שערות שבצד הזקן שתחת פאתי הראש:
 
 
 ###### Leshon Chakhamim, Part II 4:32
@@ -75684,7 +75684,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:32](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:32)
 
 
-**נֹשֵׂ֤א** עָוֺן֙:**** רַח֖וּם: תִּקּוּנָא תִנְיָנָא שֶׁהוּא שפה העליונה:
+**נֹשֵׂ֤א** עָוֺן֙: רַח֖וּם: תִּקּוּנָא תִנְיָנָא שֶׁהוּא שפה העליונה:
 
 
 ###### Leshon Chakhamim, Part II 4:33
@@ -75708,7 +75708,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:35](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:35)
 
 
-**לֹֽא־הֶחֱזִ֤יק** לָעַד֙ אַפּ֔וֹ:**** אַפַּ֖יִם: תִּקּוּנָא חֲמִישָׁאָה שֶׁהוּא ארחא שבאמצע הזקן:
+**לֹֽא־הֶחֱזִ֤יק** לָעַד֙ אַפּ֔וֹ: אַפַּ֖יִם: תִּקּוּנָא חֲמִישָׁאָה שֶׁהוּא ארחא שבאמצע הזקן:
 
 
 ###### Leshon Chakhamim, Part II 4:36
@@ -75716,7 +75716,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:36](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:36)
 
 
-**כִּֽי־חָפֵ֥ץ** חֶ֖סֶד הֽוּא:**** וְרַב־חֶ֥סֶד: תִּקּוּנָא שְׁתִיתָאָה שֶׁהוּא מרחב הלחיים:
+**כִּֽי־חָפֵ֥ץ** חֶ֖סֶד הֽוּא: וְרַב־חֶ֥סֶד: תִּקּוּנָא שְׁתִיתָאָה שֶׁהוּא מרחב הלחיים:
 
 
 ###### Leshon Chakhamim, Part II 4:37
@@ -75740,7 +75740,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:39](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:39)
 
 
-**וְתַשְׁלִ֛יךְ** בִּמְצֻל֥וֹת יָ֖ם כׇּל־חַטֹּאותָֽם:**** לָאֲלָפִ֔ים: תִּקּוּנָא תְשִׁיעָאָה שערות שבין תרין מזלות (ויכוין להשליך כל המקטרגים למצולות ים דנחש ופלוני):
+**וְתַשְׁלִ֛יךְ** בִּמְצֻל֥וֹת יָ֖ם כׇּל־חַטֹּאותָֽם: לָאֲלָפִ֔ים: תִּקּוּנָא תְשִׁיעָאָה שערות שבין תרין מזלות (ויכוין להשליך כל המקטרגים למצולות ים דנחש ופלוני):
 
 
 ###### Leshon Chakhamim, Part II 4:40
@@ -75748,7 +75748,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:40](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:40)
 
 
-**תִּתֵּ֤ן** אֱמֶת֙ לְיַֽעֲקֹ֔ב:**** נֹשֵׂ֥א עָוֺ֛ן: תִּקּוּנָא עֲשִׁירָאָה שערות הסמוכות לגרון:
+**תִּתֵּ֤ן** אֱמֶת֙ לְיַֽעֲקֹ֔ב: נֹשֵׂ֥א עָוֺ֛ן: תִּקּוּנָא עֲשִׁירָאָה שערות הסמוכות לגרון:
 
 
 ###### Leshon Chakhamim, Part II 4:41
@@ -75756,7 +75756,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:41](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:41)
 
 
-**חֶ֖סֶד** לְאַבְרָהָ֑ם:**** וָפֶ֖שַׁע: תִּקּוּנָא חַד סָר שערות השוים - בהתפשטותם:
+**חֶ֖סֶד** לְאַבְרָהָ֑ם: וָפֶ֖שַׁע: תִּקּוּנָא חַד סָר שערות השוים - בהתפשטותם:
 
 
 ###### Leshon Chakhamim, Part II 4:42
@@ -75764,7 +75764,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:42](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:42)
 
 
-**אֲשֶׁר־נִשְׁבַּ֥עְתָּ** לַאֲבֹתֵ֖ינוּ:**** וְחַטָּאָ֑ה: תִּקּוּנָא תְּרֵיסָר שֶׁהוּא הפה:
+**אֲשֶׁר־נִשְׁבַּ֥עְתָּ** לַאֲבֹתֵ֖ינוּ: וְחַטָּאָ֑ה: תִּקּוּנָא תְּרֵיסָר שֶׁהוּא הפה:
 
 
 ###### Leshon Chakhamim, Part II 4:43
@@ -75772,7 +75772,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:43](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:43)
 
 
-**מִ֥ימֵי** קֶֽדֶם:**** וְנַקֵּה֙: אל״ף ה״י יו״ד ה״י: תִּקּוּנָא תְּלֵיסַר שֶׁהוּא מזל התחתון ונקה מספר שם אל״ף ה״י יו״ד ה״י ויכוין עַל־יְדֵי שם זה לנקות את נצוצי הקדושה שנפלו לקליפות להעלותם לשרשם:
+**מִ֥ימֵי** קֶֽדֶם: וְנַקֵּה֙: אל״ף ה״י יו״ד ה״י: תִּקּוּנָא תְּלֵיסַר שֶׁהוּא מזל התחתון ונקה מספר שם אל״ף ה״י יו״ד ה״י ויכוין עַל־יְדֵי שם זה לנקות את נצוצי הקדושה שנפלו לקליפות להעלותם לשרשם:
 
 
 ###### Leshon Chakhamim, Part II 4:44
@@ -75828,7 +75828,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:50](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/4:50)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הבטחתנו עַל־יְדֵי יְשַׁעְיָה נְבִיאָךְ: כׇּל־כְּלִ֞י יוּצַ֤ר עָלַ֙יִךְ֙ לֹ֣א יִצְלָ֔ח וְכׇל־לָשׁ֛וֹן תָּקוּם־אִתָּ֥ךְ לַמִּשְׁפָּ֖ט תַּרְשִׁ֑יעִי זֹאת נַחֲלַת֩ עַבְדֵ֨י יְהֹוָ֧ה וְצִדְקָתָ֛ם מֵאִתִּ֖י נְאֻם־יְהֹוָֽה׃ הִנֵּה אֲנַֽחְנוּ עבדיך עמך וְנַחֲלָתְךָ בְּנֵי בְרִיתֶךָ. בְּנֵי אַבְרָהָם אֹהֲבֶךָ, זֶרַע יִצְחָק עֲקֵדֶךָ, עֲדַת יַעֲקֹב בִּנְךָ בְּכוֹרֶךָ, מְצַפִּים לִישׁוּעָתְךָ וּבוֹטְחִים עַל צִדְקוֹתֶיךָ. כִּי כֵן דַּרְכְּךָ לַעֲשׂוֹת חֶסֶד חִנָּם תָּמִיד, חָנֵּנוּ יְהֹוָה חָנֵּנוּ, וּבִישׁוּעָתְךָ מַלְכֵּנוּ תָּרוּם וְתַגְבִּיהַּ קַרְנֵנוּ, וּמַהֵר חוּשָׁה לְעֶזְרָתֵנוּ, וְכָל־הַקָּמִים עָלֵינוּ לְרָעָה, מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחְשְׁבוֹתָם. תִּפֹּ֨ל עֲלֵיהֶ֤ם אֵימָ֙תָה֙ וָפַ֔חַד בִּגְדֹ֥ל זְרוֹעֲךָ֖ יִדְּמ֣וּ כָּאָ֑בֶן. יִֽהְי֗וּ כְּמֹ֥ץ לִפְנֵי־ר֑וּחַ יְהֹוָ֣ה דּוֹחֶֽה׃ יֵבֹ֤שׁוּ רֹֽדְפַי֙ וְאַל־אֵבֹ֣שָׁה אָ֔נִי יֵחַ֣תּוּ הֵ֔מָּה וְאַל־אֵחַ֖תָּה אָ֑נִי הָבִ֤יא עֲלֵיהֶם֙ י֣וֹם רָעָ֔ה וּמִשְׁנֶ֥ה שִׁבָּר֖וֹן שׇׁבְרֵֽם׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הבטחתנו עַל־יְדֵי יְשַׁעְיָה נְבִיאָךְ: כׇּל־כְּלִ֞י יוּצַ֤ר עָלַ֙יִךְ֙ לֹ֣א יִצְלָ֔ח וְכׇל־לָשׁ֛וֹן תָּקוּם־אִתָּ֥ךְ לַמִּשְׁפָּ֖ט תַּרְשִׁ֑יעִי זֹאת נַחֲלַת֩ עַבְדֵ֨י יְהֹוָ֧ה וְצִדְקָתָ֛ם מֵאִתִּ֖י נְאֻם־יְהֹוָֽה׃ הִנֵּה אֲנַֽחְנוּ עבדיך עמך וְנַחֲלָתְךָ בְּנֵי בְרִיתֶךָ. בְּנֵי אַבְרָהָם אֹהֲבֶךָ, זֶרַע יִצְחָק עֲקֵדֶךָ, עֲדַת יַעֲקֹב בִּנְךָ בְּכוֹרֶךָ, מְצַפִּים לִישׁוּעָתְךָ וּבוֹטְחִים עַל צִדְקוֹתֶיךָ. כִּי כֵן דַּרְכְּךָ לַעֲשׂוֹת חֶסֶד חִנָּם תָּמִיד, חָנֵּנוּ יְהֹוָה חָנֵּנוּ, וּבִישׁוּעָתְךָ מַלְכֵּנוּ תָּרוּם וְתַגְבִּיהַּ קַרְנֵנוּ, וּמַהֵר חוּשָׁה לְעֶזְרָתֵנוּ, וְכָל־הַקָּמִים עָלֵינוּ לְרָעָה, מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחְשְׁבוֹתָם. תִּפֹּ֨ל עֲלֵיהֶ֤ם אֵימָ֙תָה֙ וָפַ֔חַד בִּגְדֹ֥ל זְרוֹעֲךָ֖ יִדְּמ֣וּ כָּאָ֑בֶן. יִֽהְי֗וּ כְּמֹ֥ץ לִפְנֵי־ר֑וּחַ יְהֹוָ֣ה דּוֹחֶֽה׃ יֵבֹ֤שׁוּ רֹֽדְפַי֙ וְאַל־אֵבֹ֣שָׁה אָ֔נִי יֵחַ֣תּוּ הֵ֔מָּה וְאַל־אֵחַ֖תָּה אָ֑נִי הָבִ֤יא עֲלֵיהֶם֙ י֣וֹם רָעָ֔ה וּמִשְׁנֶ֥ה שִׁבָּר֖וֹן שׇׁבְרֵֽם׃
 
 
 ###### Leshon Chakhamim, Part II 4:51
@@ -76460,7 +76460,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/5:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/5:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** עשה לְמַֽעַן רַחֲמֶיךָ וַחֲסָדֶיךָ וּלְמַֽעַן שלשה עשר תיקונים דיקנא קדישא עלאה המתגלים ומשפיעים ומאירים בעולם האצילות בחודש השביעי הזה ועי״כ נפתחים שלשה עשר שערי רחמים כדי לקבל השבים בתשובה וְכַכָּתוּב: דִּרְשׁ֥וּ יְהֹוָ֖ה בְּהִמָּֽצְא֑וֹ קְרָאֻ֖הוּ בִּֽהְיוֹת֥וֹ קָרֽוֹב׃ וְתָּחוּס וְתַחְמוֹל וּתְרַחֵם עלינו ועל בני ביתנו ועל כל יִשְׂרָאֵל אחינו, וְקַבֵּל בְּרַֽחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ. הֲשִׁיבֵֽנוּ אָבִינוּ לְתֽוֹרָתֶֽךָ, וְקָֽרְבֵֽנוּ מַלְכֵּֽנוּ לַֽעֲבֽוֹדָתֶֽךָ, וְהַֽחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ. כי אתה ה׳ הרוצה בתשובה, וִימִינְךָ פְשׁוּטָה לְקַבֵּל שָׁבִים, ואתה צוית אותנו עַל־יְדֵי מֹשֶׁה עַבְדֶָךְ: וְשַׁבְתָּ֞ עַד־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ וְשָׁמַעְתָּ֣ בְקֹל֔וֹ. וְנֶאֱמַר עַל־יְדֵי יְשַׁעְיָה נְבִיאָךְ: דִּרְשׁ֥וּ יְהֹוָ֖ה בְּהִמָּֽצְא֑וֹ קְרָאֻ֖הוּ בִּֽהְיוֹת֥וֹ קָרֽוֹב׃ וְנֶאֱמַר עַל־יְדֵי הוֹשֵֽׁעַ נְבִיאָךְ: אֶרְפָּא֙ מְשׁ֣וּבָתָ֔ם אֹהֲבֵ֖ם נְדָבָ֑ה כִּ֛י שָׁ֥ב אַפִּ֖י מִמֶּֽנּוּ׃ וּבְדִבְרֵי קָדְשָׁךְ כָּתוּב לֵאמֹר:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, עשה לְמַֽעַן רַחֲמֶיךָ וַחֲסָדֶיךָ וּלְמַֽעַן שלשה עשר תיקונים דיקנא קדישא עלאה המתגלים ומשפיעים ומאירים בעולם האצילות בחודש השביעי הזה ועי״כ נפתחים שלשה עשר שערי רחמים כדי לקבל השבים בתשובה וְכַכָּתוּב: דִּרְשׁ֥וּ יְהֹוָ֖ה בְּהִמָּֽצְא֑וֹ קְרָאֻ֖הוּ בִּֽהְיוֹת֥וֹ קָרֽוֹב׃ וְתָּחוּס וְתַחְמוֹל וּתְרַחֵם עלינו ועל בני ביתנו ועל כל יִשְׂרָאֵל אחינו, וְקַבֵּל בְּרַֽחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ. הֲשִׁיבֵֽנוּ אָבִינוּ לְתֽוֹרָתֶֽךָ, וְקָֽרְבֵֽנוּ מַלְכֵּֽנוּ לַֽעֲבֽוֹדָתֶֽךָ, וְהַֽחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ. כי אתה ה׳ הרוצה בתשובה, וִימִינְךָ פְשׁוּטָה לְקַבֵּל שָׁבִים, ואתה צוית אותנו עַל־יְדֵי מֹשֶׁה עַבְדֶָךְ: וְשַׁבְתָּ֞ עַד־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ וְשָׁמַעְתָּ֣ בְקֹל֔וֹ. וְנֶאֱמַר עַל־יְדֵי יְשַׁעְיָה נְבִיאָךְ: דִּרְשׁ֥וּ יְהֹוָ֖ה בְּהִמָּֽצְא֑וֹ קְרָאֻ֖הוּ בִּֽהְיוֹת֥וֹ קָרֽוֹב׃ וְנֶאֱמַר עַל־יְדֵי הוֹשֵֽׁעַ נְבִיאָךְ: אֶרְפָּא֙ מְשׁ֣וּבָתָ֔ם אֹהֲבֵ֖ם נְדָבָ֑ה כִּ֛י שָׁ֥ב אַפִּ֖י מִמֶּֽנּוּ׃ וּבְדִבְרֵי קָדְשָׁךְ כָּתוּב לֵאמֹר:
 
 
 ###### Leshon Chakhamim, Part II 5:4
@@ -76628,7 +76628,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/7:6](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/7:6)
 
 
-**וַֽ֭יּוֹצִיאֵם** בְּכֶ֣סֶף וְזָהָ֑ב**** (יכוין כס״ה בפ״ז) וְאֵ֖ין בִּשְׁבָטָ֣יו כּוֹשֵֽׁל׃ וַתַּעְדִּ֞י זָהָ֣ב וָכֶ֗סֶף (יכוין כס״ה בפ״ז) וּמַלְבּוּשֵׁךְ֙ ששי [שֵׁ֤שׁ] וָמֶ֙שִׁי֙ וְרִקְמָ֔ה סֹ֧לֶת וּדְבַ֛שׁ וָשֶׁ֖מֶן אכלתי [אָכָ֑לְתְּ] וַתִּ֙יפִי֙ בִּמְאֹ֣ד מְאֹ֔ד וַֽתִּצְלְחִ֖י לִמְלוּכָֽה׃
+**וַֽ֭יּוֹצִיאֵם** בְּכֶ֣סֶף וְזָהָ֑ב (יכוין כס״ה בפ״ז) וְאֵ֖ין בִּשְׁבָטָ֣יו כּוֹשֵֽׁל׃ וַתַּעְדִּ֞י זָהָ֣ב וָכֶ֗סֶף (יכוין כס״ה בפ״ז) וּמַלְבּוּשֵׁךְ֙ ששי [שֵׁ֤שׁ] וָמֶ֙שִׁי֙ וְרִקְמָ֔ה סֹ֧לֶת וּדְבַ֛שׁ וָשֶׁ֖מֶן אכלתי [אָכָ֑לְתְּ] וַתִּ֙יפִי֙ בִּמְאֹ֣ד מְאֹ֔ד וַֽתִּצְלְחִ֖י לִמְלוּכָֽה׃
 
 
 ###### Leshon Chakhamim, Part II 7:7
@@ -76940,7 +76940,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**בִּזְכוּת** אברהם אוהבך שאמר יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם. **מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ: (ר״ת מי״ם)
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, **בִּזְכוּת** אברהם אוהבך שאמר יֻקַּֽח־נָ֣א מְעַט־מַ֔יִם. **מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ: (ר״ת מי״ם)
 
 
 ###### Leshon Chakhamim, Part II 12:4
@@ -77052,7 +77052,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:17](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/12:17)
 
 
-**בִּזְכוּת** הנס שנעשה בצור שכתוב בו הִנְנִ֣י עֹמֵד֩ לְפָנֶ֨יךָ שָּׁ֥ם ׀ עַֽל־הַצּוּר֮ בְּחֹרֵב֒ וְהִכִּ֣יתָ בַצּ֗וּר וְיָצְא֥וּ מִמֶּ֛נּוּ מַ֖יִם,**מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ:
+**בִּזְכוּת** הנס שנעשה בצור שכתוב בו הִנְנִ֣י עֹמֵד֩ לְפָנֶ֨יךָ שָּׁ֥ם ׀ עַֽל־הַצּוּר֮ בְּחֹרֵב֒ וְהִכִּ֣יתָ בַצּ֗וּר וְיָצְא֥וּ מִמֶּ֛נּוּ מַ֖יִם, **מַ**לֵּא **יָ**דֵֽינוּ **מִ**בִּרְכוֹתֶֽיךָ, **מֵ**עֹֽשֶׁר **מַ**תְּנוֹת **יָ**דֶֽיךָ:
 
 
 ###### Leshon Chakhamim, Part II 12:18
@@ -77540,7 +77540,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/18:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/18:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כי כהַיּוֹם הַזֶּה שֶׁהוּא יום (פ׳) לחודש (פ׳) שֶׁהוּא היה יום שמיני ללידתי נכנסתי בבריתו של אברהם אָבִינוּ עליו השלום, בשנה הראשונה שנולדתי בה, וקיים בי עבדך אבי מצות מילה ופריעה (ע״י שליח) כאשר צוית אותנו בְּתוֹרָֽתְךָֽ הַקְּדוֹשָׁה, ונתגלה הכלי השלישי של היסוד האמיתי הנקרא קודש קדשים, ויצא אורו, ונתבטלה אחיזת החיצונים ונתחברו שמונה ושבעים אורות החסדים עם שמונה ושבעים אורות הגבורות ונתמתקו אורות הגבורות באורות החסדים:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כי כהַיּוֹם הַזֶּה שֶׁהוּא יום (פ׳) לחודש (פ׳) שֶׁהוּא היה יום שמיני ללידתי נכנסתי בבריתו של אברהם אָבִינוּ עליו השלום, בשנה הראשונה שנולדתי בה, וקיים בי עבדך אבי מצות מילה ופריעה (ע״י שליח) כאשר צוית אותנו בְּתוֹרָֽתְךָֽ הַקְּדוֹשָׁה, ונתגלה הכלי השלישי של היסוד האמיתי הנקרא קודש קדשים, ויצא אורו, ונתבטלה אחיזת החיצונים ונתחברו שמונה ושבעים אורות החסדים עם שמונה ושבעים אורות הגבורות ונתמתקו אורות הגבורות באורות החסדים:
 
 
 ###### Leshon Chakhamim, Part II 18:4
@@ -77588,7 +77588,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/19:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/19:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כי ביום מחר שֶׁהוּא יום פ׳ לחודש פ׳ נפטר עבדך אבי פ׳ (נפטרה אמתך אמי פ׳) מֵעוֹלָם הַזֶּה ברצונך אלהי השמים והארץ אשר בידך נפש כל חי, ועתה הנני מְקַבֵּל עָלַי להתענות לְפָנֶֽיךָ לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים, כאשר תקנו עבדיך חכמי יִשְׂרָאֵל להתענות לְפָנֶֽיךָ הבן ביום הפטירה של אביו (אמו). וִיהִי**** רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שתתן לי כח ויכולת להתענות לְפָנֶֽיךָ כראוי, וְיַעֲלֶה לְפָנֶֽיךָ כְּאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בתענית זה וְיִהְיֶה חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה מִעוּט חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי למחר כְּאִלּוּ הִקְרַבְתִּיו עַל־גַּבֵּי מִזְבַּחֲךָ הקדוש, וְתִרְצֵנִי ברחמיך הרבים, ותחוס ותחמול על נר״ן של עבדך אבי (אמתך מ׳) פ׳ ויבא זכרונו (זכרונה) לְפָנֶֽיךָ לברכה וטובה ולשלום, ותלוה אליו השלובה ועל משכבו יהיה שלום ותבטל כח כל המקטרגים, ותסתום פה כל המשטינים, ותגביר חסדיך על מדת הדין ויתמתקו הגבורות הקשות עַל־יְדֵי פלא העליון אשר הוא חסדים גדולים ורחמים גמורים. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כי ביום מחר שֶׁהוּא יום פ׳ לחודש פ׳ נפטר עבדך אבי פ׳ (נפטרה אמתך אמי פ׳) מֵעוֹלָם הַזֶּה ברצונך אלהי השמים והארץ אשר בידך נפש כל חי, ועתה הנני מְקַבֵּל עָלַי להתענות לְפָנֶֽיךָ לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים, כאשר תקנו עבדיך חכמי יִשְׂרָאֵל להתענות לְפָנֶֽיךָ הבן ביום הפטירה של אביו (אמו). וִיהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שתתן לי כח ויכולת להתענות לְפָנֶֽיךָ כראוי, וְיַעֲלֶה לְפָנֶֽיךָ כְּאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בתענית זה וְיִהְיֶה חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה מִעוּט חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי למחר כְּאִלּוּ הִקְרַבְתִּיו עַל־גַּבֵּי מִזְבַּחֲךָ הקדוש, וְתִרְצֵנִי ברחמיך הרבים, ותחוס ותחמול על נר״ן של עבדך אבי (אמתך מ׳) פ׳ ויבא זכרונו (זכרונה) לְפָנֶֽיךָ לברכה וטובה ולשלום, ותלוה אליו השלובה ועל משכבו יהיה שלום ותבטל כח כל המקטרגים, ותסתום פה כל המשטינים, ותגביר חסדיך על מדת הדין ויתמתקו הגבורות הקשות עַל־יְדֵי פלא העליון אשר הוא חסדים גדולים ורחמים גמורים. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 19:4
@@ -77612,7 +77612,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/19:6](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/19:6)
 
 
-**הנה** אנכי מוכן לִלְמוֹד תּוֹרָה וסתרי תורה ומשנה, ואני מכוין לזכות בלימוד זה לנר״ן של פב״פ אשר נפטר מֵעוֹלָם הַזֶּה כהַיּוֹם הַזֶּה שֶׁהוּא יום פ׳ לחודש פ׳ בִּרְצוֹן אֱלֹהֵי הַשָּׁמַֽיִם וְהָאָרֶץ. וִיהִי**** רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שבזכות תּֽוֹרָתֶֽךָ הַקְּדוֹשָׁה וסודותיה תתמלא רחמים על נר״ן של עבדך פב״פ. והיו למאורות לאור באור החיים, בָּֽרְכֵֽם טַהֲרֵם רַחֲמֵי צִדְקָתֶֽךָ תָּמִיד גָּמְלֵם. יִ֭רְוְיֻן מִדֶּ֣שֶׁן בֵּיתֶ֑ךָ וְנַ֖חַל עֲדָנֶ֣יךָ תַשְׁקֵֽם׃ ותבטל כח כל המקטרגים ותסתום פה כל המשטינים, ותגביר חסדיך על מדת הדין ויתמתקו הגבורות הקשות עַל־יְדֵי פלא העליון אשר הוא חסדים גדולים ורחמים גמורים. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**הנה** אנכי מוכן לִלְמוֹד תּוֹרָה וסתרי תורה ומשנה, ואני מכוין לזכות בלימוד זה לנר״ן של פב״פ אשר נפטר מֵעוֹלָם הַזֶּה כהַיּוֹם הַזֶּה שֶׁהוּא יום פ׳ לחודש פ׳ בִּרְצוֹן אֱלֹהֵי הַשָּׁמַֽיִם וְהָאָרֶץ. וִיהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שבזכות תּֽוֹרָתֶֽךָ הַקְּדוֹשָׁה וסודותיה תתמלא רחמים על נר״ן של עבדך פב״פ. והיו למאורות לאור באור החיים, בָּֽרְכֵֽם טַהֲרֵם רַחֲמֵי צִדְקָתֶֽךָ תָּמִיד גָּמְלֵם. יִ֭רְוְיֻן מִדֶּ֣שֶׁן בֵּיתֶ֑ךָ וְנַ֖חַל עֲדָנֶ֣יךָ תַשְׁקֵֽם׃ ותבטל כח כל המקטרגים ותסתום פה כל המשטינים, ותגביר חסדיך על מדת הדין ויתמתקו הגבורות הקשות עַל־יְדֵי פלא העליון אשר הוא חסדים גדולים ורחמים גמורים. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 19:7
@@ -77732,7 +77732,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/21:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/21:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כי למחר הוא יום ארבעה עשר לחדש ניסן אשר בחודש הזה גאלת את אבותינו ממצרים ועשית שְׁפָטִים במצרים ובאלהיהם והרגת בכוריהם ונתת לנו את ממונם וקרעת לנו את הים. והנה עבדיך חכמי יִשְׂרָאֵל יסדו לנו ברוח קדשך אשר הופעת עליהם להתענות כל בכור בישראל ביום ארבעה עשר לחודש ניסן זכרון לחסדך הגדול אשר בכורי מצרים הרגת ובכורך יִשְׂרָאֵל גאלת. והנה אנכי עבדך בן אמתך אשר חמלת עלי וזכיתני ועשיתני בכור לאבי (לאמי) הנני מוכן להתענות למחר שֶׁהוּא יום ארבעה עשר לחודש ניסן אשר יסדו לנו חכמי יִשְׂרָאֵל, וְכַּאֲשֶׁר צִוִּיתָנוּ בְּתוֹרָֽתְךָ עַל־יְדֵי מֹשֶׁה עַבְדָךְ: לֹ֣א תָס֗וּר מִן־הַדָּבָ֛ר אֲשֶׁר־יַגִּ֥ידֽוּ לְךָ֖ יָמִ֥ין וּשְׂמֹֽאל:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כי למחר הוא יום ארבעה עשר לחדש ניסן אשר בחודש הזה גאלת את אבותינו ממצרים ועשית שְׁפָטִים במצרים ובאלהיהם והרגת בכוריהם ונתת לנו את ממונם וקרעת לנו את הים. והנה עבדיך חכמי יִשְׂרָאֵל יסדו לנו ברוח קדשך אשר הופעת עליהם להתענות כל בכור בישראל ביום ארבעה עשר לחודש ניסן זכרון לחסדך הגדול אשר בכורי מצרים הרגת ובכורך יִשְׂרָאֵל גאלת. והנה אנכי עבדך בן אמתך אשר חמלת עלי וזכיתני ועשיתני בכור לאבי (לאמי) הנני מוכן להתענות למחר שֶׁהוּא יום ארבעה עשר לחודש ניסן אשר יסדו לנו חכמי יִשְׂרָאֵל, וְכַּאֲשֶׁר צִוִּיתָנוּ בְּתוֹרָֽתְךָ עַל־יְדֵי מֹשֶׁה עַבְדָךְ: לֹ֣א תָס֗וּר מִן־הַדָּבָ֛ר אֲשֶׁר־יַגִּ֥ידֽוּ לְךָ֖ יָמִ֥ין וּשְׂמֹֽאל:
 
 
 ###### Leshon Chakhamim, Part II 21:4
@@ -77951,7 +77951,7 @@ For the sake of the unification of the Holy One, blessed be He, and His Divine P
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/23:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/23:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שקיימתי מצותיך בשמירת ימי נידות וספרתי שבעה נקיים והנה בעתה אנכי מוכנת ומזומנת לקיים מצות הטבילה במים הכשרים כמצותיך אשר צויתני. והנה אנכי מקיימת מצוה זו לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל, לְתַקֵּן שֹֽׁרֶשׁ מִצְוָה זוֹ בְּמָקוֹם עֶלְיוֹן. וְיַעֲלֶה לְפָנֶֽיךָ כְּאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שקיימתי מצותיך בשמירת ימי נידות וספרתי שבעה נקיים והנה בעתה אנכי מוכנת ומזומנת לקיים מצות הטבילה במים הכשרים כמצותיך אשר צויתני. והנה אנכי מקיימת מצוה זו לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל, לְתַקֵּן שֹֽׁרֶשׁ מִצְוָה זוֹ בְּמָקוֹם עֶלְיוֹן. וְיַעֲלֶה לְפָנֶֽיךָ כְּאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן:
 
 
 Master of the Universe, It is revealed and known before you that I have fulfilled Your commandments by keeping the days of menstruation and I have counted seven clean days. And behold, I am prepared and ready to fulfill the commandment of immersion in proper water at its time, as per the commandments that You have commanded me. Behold, I am fulfilling this commandment for the sake of the unification of the Holy One, blessed be He, with His divine presence, in complete unification on behalf of all of Israel, in order to rectify the root of this commandment in the supernal place. And may it ascend before You as if I had intended all of the intentions that are fitting to intend.
@@ -78699,7 +78699,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/29:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/29:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הריני מְקַבֵּל עָלַי להתענות תַּֽעֲנִית יָחִיד למחר מעלות השחר עד סוף היום כְּדֵי שֶׁיְּהֵא מִעוּט חלבי ובשרי ודמי אשר מתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְרוּצֶה כְּקָרְבַּן אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה כְּאִלּוּ הִקְרַבְתִּיו עַל־גַּבֵּי מִזְבַּחֲךָ הקדוש, וְיִהְיֶה החלק המתמעט מן חלבי ובשרי ודמי וְאֵשׁ חַמִּימוּת חֻלְשַׁת גּוּפִי וריח העולה מפי בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ לְכַפֵּר בַּעֲד נֶפֶשׁ רוּחַ וּנְשָׁמָה וגוף של עבדך פב״פ. וְיִהְיֶה לו מחילה וסליחה וכפרה מלפניך, ותצילהו ותפדהו מכל צָרָה וְצוּקָה וְתָּחוּס וְתַחְמוֹל וּתְרַחֵם על גּוּף וְנֶפֶשׁ וְרֽוּחַ וּנְשָׁמָה של עבדך פב״פ. ותהיה מנוחתם כבוד מְנוּחַת שָׁלוֹם הַשְׁקֵט וָבֶטַח בָּֽרְכֵֽם טַהֲרֵם רַחֲמֵי צִדְקָתֶֽךָ תָּמִיד גָּמְלֵם. (בט״ר צת״ג) ותפתח להם שערי אור שבעת הימים שערי דרור, שערי היכלות עליונים, שערי זוהר הרקיע שערי ירושלים העליונה, שערי צרור החיים, ותלוה אליהם השלום, יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הריני מְקַבֵּל עָלַי להתענות תַּֽעֲנִית יָחִיד למחר מעלות השחר עד סוף היום כְּדֵי שֶׁיְּהֵא מִעוּט חלבי ובשרי ודמי אשר מתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְרוּצֶה כְּקָרְבַּן אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה כְּאִלּוּ הִקְרַבְתִּיו עַל־גַּבֵּי מִזְבַּחֲךָ הקדוש, וְיִהְיֶה החלק המתמעט מן חלבי ובשרי ודמי וְאֵשׁ חַמִּימוּת חֻלְשַׁת גּוּפִי וריח העולה מפי בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ לְכַפֵּר בַּעֲד נֶפֶשׁ רוּחַ וּנְשָׁמָה וגוף של עבדך פב״פ. וְיִהְיֶה לו מחילה וסליחה וכפרה מלפניך, ותצילהו ותפדהו מכל צָרָה וְצוּקָה וְתָּחוּס וְתַחְמוֹל וּתְרַחֵם על גּוּף וְנֶפֶשׁ וְרֽוּחַ וּנְשָׁמָה של עבדך פב״פ. ותהיה מנוחתם כבוד מְנוּחַת שָׁלוֹם הַשְׁקֵט וָבֶטַח בָּֽרְכֵֽם טַהֲרֵם רַחֲמֵי צִדְקָתֶֽךָ תָּמִיד גָּמְלֵם. (בט״ר צת״ג) ותפתח להם שערי אור שבעת הימים שערי דרור, שערי היכלות עליונים, שערי זוהר הרקיע שערי ירושלים העליונה, שערי צרור החיים, ותלוה אליהם השלום, יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 29:4
@@ -78803,7 +78803,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/30:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/30:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כְּדֵי שֶׁיְּהֵא מִעוּט חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ כְּקָרְבַּן ריח נחוח אשרו לה׳ שעל ידי זה תשלח בטובך ובחסדך רְפוּאָה שְׁלֵמָה למאתים ושמונה וארבעים אברים ושלש מאות וחמשה וששים גידין של עבדך פב״פ. ותצילהו מכל חוֹלִי וּמַחֲלָה. ומכל כאב ומכח. ותבטל מעליו כל גזרות קשות ורעות. ותבטל מעליו כל המקטרגים ומשטינים, ותחייהו חיים ארוכים טובים ומתוקנים. אל נא רפא נא לעבדך פב״פ. ג״פ
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כְּדֵי שֶׁיְּהֵא מִעוּט חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ כְּקָרְבַּן ריח נחוח אשרו לה׳ שעל ידי זה תשלח בטובך ובחסדך רְפוּאָה שְׁלֵמָה למאתים ושמונה וארבעים אברים ושלש מאות וחמשה וששים גידין של עבדך פב״פ. ותצילהו מכל חוֹלִי וּמַחֲלָה. ומכל כאב ומכח. ותבטל מעליו כל גזרות קשות ורעות. ותבטל מעליו כל המקטרגים ומשטינים, ותחייהו חיים ארוכים טובים ומתוקנים. אל נא רפא נא לעבדך פב״פ. ג״פ
 
 
 ###### Leshon Chakhamim, Part II 30:4
@@ -78923,7 +78923,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/31:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/31:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הֲרֵינִי מְקַבֵּל עָלַי להתענות תַּֽעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כדי שֶׁיִּהְיֶה מִעוּט חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְרוּצֶה לְפָנֶֽיךָ כְּקָרְבַּן ריח ניחוח לה׳ לְכַפֵּר בַּעֲד פב״פ בעבור חטאו שחטא ובטל מצות עשה של הנחת תפלין בכל יום והיה קרקפתא דלא מנח תפלין:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הֲרֵינִי מְקַבֵּל עָלַי להתענות תַּֽעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כדי שֶׁיִּהְיֶה מִעוּט חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְרוּצֶה לְפָנֶֽיךָ כְּקָרְבַּן ריח ניחוח לה׳ לְכַפֵּר בַּעֲד פב״פ בעבור חטאו שחטא ובטל מצות עשה של הנחת תפלין בכל יום והיה קרקפתא דלא מנח תפלין:
 
 
 ###### Leshon Chakhamim, Part II 31:4
@@ -79155,7 +79155,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/34:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/34:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כדי שֶׁיִּהְיֶה חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ כְּקָרְבַּן רֵיחַ־נִיחוֹחַ אִשֵּׁה לַֽיהֹוָֽה לְכַפֵּר בַּעֲד נֶפֶשׁ רוּחַ וּנְשָׁמָה, של עבדך פב״פ, ולְכַפֵּר בַּעֲד נֶפֶשׁ רוּחַ וּנְשָׁמָה של אמתך פב״פ. שנפטרו מֵעוֹלָם הַזֶּה בִּרְצוֹן אֱלֹהֵי הַשָּׁמַֽיִם וְהָאָרֶץ, ולתקן ולחזק ולעזור את נפשם ורוחם ונשמתם שלא עצרו כח לבא אל מנוחתם ותהיה מנוחתם כבוד, מְנוּחַת שָׁלוֹם הַשְׁקֵט וָבֶטַח:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כדי שֶׁיִּהְיֶה חֶלְבִּי וְדָמִי שמתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ כְּקָרְבַּן רֵיחַ־נִיחוֹחַ אִשֵּׁה לַֽיהֹוָֽה לְכַפֵּר בַּעֲד נֶפֶשׁ רוּחַ וּנְשָׁמָה, של עבדך פב״פ, ולְכַפֵּר בַּעֲד נֶפֶשׁ רוּחַ וּנְשָׁמָה של אמתך פב״פ. שנפטרו מֵעוֹלָם הַזֶּה בִּרְצוֹן אֱלֹהֵי הַשָּׁמַֽיִם וְהָאָרֶץ, ולתקן ולחזק ולעזור את נפשם ורוחם ונשמתם שלא עצרו כח לבא אל מנוחתם ותהיה מנוחתם כבוד, מְנוּחַת שָׁלוֹם הַשְׁקֵט וָבֶטַח:
 
 
 ###### Leshon Chakhamim, Part II 34:4
@@ -79211,7 +79211,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/35:2](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/35:2)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים לְכַפֵּר בַּעֲד אמתך האשה פב״פ:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים לְכַפֵּר בַּעֲד אמתך האשה פב״פ:
 
 
 ###### Leshon Chakhamim, Part II 35:3
@@ -79451,7 +79451,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/37:11](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/37:11)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** כשהיה בית המקדש קיים היו מקריבין לְפָנֶֽיךָ עולות ומנחות וחטאות ואשמות על מזבחך הַקָּדוֹשׁ ועתה בַּעֲוֹנוֹתֵֽינוּ חרב מקדש וְאֵין לָנוּ מזבח וְלֹא כֹהֵן שֶׁיְּכַפֵּר בַּעֲדֵנוּ, וְגָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שהקרבתי לְפָנֶֽיךָ חֶלְבִּי וְדָמִי בְּתַעֲנִיתִי הַיּוֹם הַזֶּה והרתחתי אותם בְּחַמִּימוּת חֻלְשַׁת גּוּפִי כדי שֶׁיִּהְיֶה נחשב תַּֽעֲנִיתִי זה כְּקָרְבַּן אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה לְכַפֵּר בַּעֲד עבדך פב״פ וּלְבַטֵּל מֵעָלָיו כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת וּלְבַטֵּל מֵעָלָיו כל קללות ואלות וכל פִתְחוֹן פֶּה לרעה:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, כשהיה בית המקדש קיים היו מקריבין לְפָנֶֽיךָ עולות ומנחות וחטאות ואשמות על מזבחך הַקָּדוֹשׁ ועתה בַּעֲוֹנוֹתֵֽינוּ חרב מקדש וְאֵין לָנוּ מזבח וְלֹא כֹהֵן שֶׁיְּכַפֵּר בַּעֲדֵנוּ, וְגָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שהקרבתי לְפָנֶֽיךָ חֶלְבִּי וְדָמִי בְּתַעֲנִיתִי הַיּוֹם הַזֶּה והרתחתי אותם בְּחַמִּימוּת חֻלְשַׁת גּוּפִי כדי שֶׁיִּהְיֶה נחשב תַּֽעֲנִיתִי זה כְּקָרְבַּן אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה לְכַפֵּר בַּעֲד עבדך פב״פ וּלְבַטֵּל מֵעָלָיו כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת וּלְבַטֵּל מֵעָלָיו כל קללות ואלות וכל פִתְחוֹן פֶּה לרעה:
 
 
 ###### Leshon Chakhamim, Part II 37:12
@@ -79635,7 +79635,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/40:2](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/40:2)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים לְכַפֵּר בַּעֲד אמתך פב״פ, על חטא שחטאה בסרך עון עֲבוֹדָה זָרָה והקרבה שעשתה לכוחות הרעות:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הֲרֵֽינִי לְפָנֶֽיךָ בְּתַעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים לְכַפֵּר בַּעֲד אמתך פב״פ, על חטא שחטאה בסרך עון עֲבוֹדָה זָרָה והקרבה שעשתה לכוחות הרעות:
 
 
 ###### Leshon Chakhamim, Part II 40:3
@@ -79707,7 +79707,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/41:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/41:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** הריני מְקַבֵּל עָלַי להתענות תַּֽעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כְּדֵי שֶׁיְּהֵא מִעוּט חֶלְבִּי וְדָמִי אשר מתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ כְּקָרְבַּן ריה נחוח אשה לה׳ לְכַפֵּר בַּעֲד עבדך פב״פ וּלְבַטֵּל מֵעָלָיו כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת וּלְבַטֵּל מֵעָלָיו כל המקטרגים והמשטינים ויתרפא רְפוּאָה שְׁלֵמָה מִכָּל־מִינֵי חוֹלִי וּמַחֲלָה ומכל דאגה ומיחוש ובלבול הדעת וּמִכָּל־צַעַר ויסורין:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, הריני מְקַבֵּל עָלַי להתענות תַּֽעֲנִית יָחִיד לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים כְּדֵי שֶׁיְּהֵא מִעוּט חֶלְבִּי וְדָמִי אשר מתמעט בְּתַעֲנִיתִי חָשׁוּב וּמְקֻבָּל וּמְרֻצֶּה לְפָנֶֽיךָ כְּקָרְבַּן ריה נחוח אשה לה׳ לְכַפֵּר בַּעֲד עבדך פב״פ וּלְבַטֵּל מֵעָלָיו כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת וּלְבַטֵּל מֵעָלָיו כל המקטרגים והמשטינים ויתרפא רְפוּאָה שְׁלֵמָה מִכָּל־מִינֵי חוֹלִי וּמַחֲלָה ומכל דאגה ומיחוש ובלבול הדעת וּמִכָּל־צַעַר ויסורין:
 
 
 ###### Leshon Chakhamim, Part II 41:4
@@ -79763,7 +79763,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/41:10](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/41:10)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** עשה לְמַֽעַן רַחֲמֶיךָ וַחֲסָדֶיךָ וּלְמַֽעַן תּֽוֹרָתֶֽךָ הַקְּדוֹשָׁה שקריתי (הַלַּֽיְלָה הַזֹּאת) (הַיּוֹם הַזֶּה) וְתָּחוּס וְתַחְמוֹל וּתְרַחֵם על עבדך פב״פ ותחייהו חיים ארוכים טובים ומתוקנים ותרפאהו רְפוּאָה שְׁלֵמָה בכל איבריו וגידיו ותקרע רוע גזר דינו (יכוין קר״ע שט״ן) ותבטל מעליו כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת ותתן לו אורך ימים ושנות חיים וקיים בו הברכות אֲשֶׁר צִוִּֽיתָ אֶת אַֽהֲרֹן ואת בניו לְבָרֵךְ אֶת־עַמְּךָ יִשְׂרָאֵל. כַּכָּתוּב יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃ יחזור פסוקים הנזכר ג״פ
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, עשה לְמַֽעַן רַחֲמֶיךָ וַחֲסָדֶיךָ וּלְמַֽעַן תּֽוֹרָתֶֽךָ הַקְּדוֹשָׁה שקריתי (הַלַּֽיְלָה הַזֹּאת) (הַיּוֹם הַזֶּה) וְתָּחוּס וְתַחְמוֹל וּתְרַחֵם על עבדך פב״פ ותחייהו חיים ארוכים טובים ומתוקנים ותרפאהו רְפוּאָה שְׁלֵמָה בכל איבריו וגידיו ותקרע רוע גזר דינו (יכוין קר״ע שט״ן) ותבטל מעליו כָּל־גְּזֵרוֹת קָשׁוֹת וְרָעוֹת ותתן לו אורך ימים ושנות חיים וקיים בו הברכות אֲשֶׁר צִוִּֽיתָ אֶת אַֽהֲרֹן ואת בניו לְבָרֵךְ אֶת־עַמְּךָ יִשְׂרָאֵל. כַּכָּתוּב יְבָרֶכְךָ֥ יְהֹוָ֖ה וְיִשְׁמְרֶֽךָ׃ יָאֵ֨ר יְהֹוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃ יִשָּׂ֨א יְהֹוָ֤ה ׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃ יחזור פסוקים הנזכר ג״פ
 
 
 ###### Leshon Chakhamim, Part II 41:11
@@ -80059,7 +80059,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/42:32](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/42:32)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כשהיה בית המקדש קיים היו מקריבין לְפָנֶֽיךָ עולות ומנחות וחטאות ואשמות על מזבחך הַקָּדוֹשׁ ועתה בַּעֲוֹנוֹתֵֽינוּ הרבים חרב בית המקדש וְאֵין לָנוּ מזבח כפרה ולא כהן שיכפר בעדנו וְגָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שהקרבתי לְפָנֶֽיךָ חֶלְבִּי וְדָמִי בְּתַעֲנִיתִי הַיּוֹם הַזֶּה והרתחתי אותם בְּחַמִּימוּת חֻלְשַׁת גּוּפִי כדי שֶׁיִּהְיֶה נחשב תַּֽעֲנִיתִי זה כְּקָרְבַּן אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה לִמְחוֹל וְלִסְלֹחַ וּלְכַפֵּר בַּעֲד גּוּף וְנֶפֶשׁ וְרֽוּחַ וּנְשָׁמָה של המ׳ פב״פ בָּֽרְכֵֽם טַהֲרֵם רַחֲמֵי צִדְקָתֶֽךָ תָּמִיד גָּמְלֵם (בט״ר צת״ג) ירויון מדשן ביתך ומנחל עדניך תשקם ותהיה מנוחתם שלום השקט ובטח. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ כשהיה בית המקדש קיים היו מקריבין לְפָנֶֽיךָ עולות ומנחות וחטאות ואשמות על מזבחך הַקָּדוֹשׁ ועתה בַּעֲוֹנוֹתֵֽינוּ הרבים חרב בית המקדש וְאֵין לָנוּ מזבח כפרה ולא כהן שיכפר בעדנו וְגָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שהקרבתי לְפָנֶֽיךָ חֶלְבִּי וְדָמִי בְּתַעֲנִיתִי הַיּוֹם הַזֶּה והרתחתי אותם בְּחַמִּימוּת חֻלְשַׁת גּוּפִי כדי שֶׁיִּהְיֶה נחשב תַּֽעֲנִיתִי זה כְּקָרְבַּן אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה לִמְחוֹל וְלִסְלֹחַ וּלְכַפֵּר בַּעֲד גּוּף וְנֶפֶשׁ וְרֽוּחַ וּנְשָׁמָה של המ׳ פב״פ בָּֽרְכֵֽם טַהֲרֵם רַחֲמֵי צִדְקָתֶֽךָ תָּמִיד גָּמְלֵם (בט״ר צת״ג) ירויון מדשן ביתך ומנחל עדניך תשקם ותהיה מנוחתם שלום השקט ובטח. יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 43:1
@@ -80091,7 +80091,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/43:4](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/43:4)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ אשר חטאתי עויתי ופשעתי באיסור ערוה ובאתי על אשת אחי אחר מיתת בעלה כמה פעמים ופגמתי בבריאה וגרמתי מניעת עליית תִּפְאֶֽרֶת וּמַלְכוּת לבלתי יעלו למעלה ממקומם כראוי להם:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ אשר חטאתי עויתי ופשעתי באיסור ערוה ובאתי על אשת אחי אחר מיתת בעלה כמה פעמים ופגמתי בבריאה וגרמתי מניעת עליית תִּפְאֶֽרֶת וּמַלְכוּת לבלתי יעלו למעלה ממקומם כראוי להם:
 
 
 ###### Leshon Chakhamim, Part II 43:5
@@ -80139,7 +80139,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/43:10](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/43:10)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ מה שֶּׁחָטָֽאתִי עויתי ופשעתי בעון ביאה על הנדה כמה פעמים:
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, גָּלוּי וְיָדוּעַ לְפָנֶֽיךָ מה שֶּׁחָטָֽאתִי עויתי ופשעתי בעון ביאה על הנדה כמה פעמים:
 
 
 ###### Leshon Chakhamim, Part II 43:11
@@ -80843,7 +80843,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/47:4](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/47:4)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** מוֹדֶה אֲנִי**** לְפָנֶֽיךָ אשר חטאתי בעון שהכשלתי את יִשְׂרָאֵל באיסור בשר טריפה שגרמתי בזה פגם במקום הקודש ולכן הנני מפריש מאתים ושמונים ותשע פרטות אלה שבידי לצדקה שהם כמנין טרף לתקן טרף ניצוצי הקדושה שנטרפו ויצאו לחוץ ועתה יתוקנו ויחזרו ויעלו אל מקום הקודש בְּמָקוֹם עֶלְיוֹן בסוד הכתוב כִּ֛י ה֥וּא טָרָ֖ף וְיִרְפָּאֵ֑נוּ יַ֖ךְ וְיַחְבְּשֵֽׁנוּ. וְכַכָּתוּב טֶ֭רֶף נָתַ֣ן לִירֵאָ֑יו יִזְכֹּ֖ר לְעוֹלָ֣ם בְּרִיתֽוֹ׃ וּלְמַֽעַן השם הַקָּדוֹשׁ טִפְטֻפִיִהָ שעולה מספרו עם נקודותיו שהם חיר״ק ושב״א וקבו״ץ וחי״רק וחיר״ק וקמ״ץ מספר רפ״ט ומספר אפר״ח יתבררו ניצוצי הקדושה ויהיו פורחים ועולים למקום עליון במקום הקודש. וְיַעֲלֶה לְפָנֶֽיךָ כְּאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בתיקון זה וברוב רחמיך וברוב חסדיך תצילני מטרף הגלגול ותשמרני שלא אתגלגל בעלה אילן בסוד והעלה נבל. ותפטרני לשלום ואהיה פטור מן הטרף וּלְמַֽעַן היסוד הַקָּדוֹשׁ הנקרא פרט וּלְמַֽעַן נשמת עבדך רבי טרפון עליו השלום. מָגִנִּ֥י עַל־אֱלֹהִ֑ים (יכוין גי׳ רפ״ט) מ֝וֹשִׁ֗יעַ יִשְׁרֵי־לֵֽב׃ יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, מוֹדֶה אֲנִי לְפָנֶֽיךָ אשר חטאתי בעון שהכשלתי את יִשְׂרָאֵל באיסור בשר טריפה שגרמתי בזה פגם במקום הקודש ולכן הנני מפריש מאתים ושמונים ותשע פרטות אלה שבידי לצדקה שהם כמנין טרף לתקן טרף ניצוצי הקדושה שנטרפו ויצאו לחוץ ועתה יתוקנו ויחזרו ויעלו אל מקום הקודש בְּמָקוֹם עֶלְיוֹן בסוד הכתוב כִּ֛י ה֥וּא טָרָ֖ף וְיִרְפָּאֵ֑נוּ יַ֖ךְ וְיַחְבְּשֵֽׁנוּ. וְכַכָּתוּב טֶ֭רֶף נָתַ֣ן לִירֵאָ֑יו יִזְכֹּ֖ר לְעוֹלָ֣ם בְּרִיתֽוֹ׃ וּלְמַֽעַן השם הַקָּדוֹשׁ טִפְטֻפִיִהָ שעולה מספרו עם נקודותיו שהם חיר״ק ושב״א וקבו״ץ וחי״רק וחיר״ק וקמ״ץ מספר רפ״ט ומספר אפר״ח יתבררו ניצוצי הקדושה ויהיו פורחים ועולים למקום עליון במקום הקודש. וְיַעֲלֶה לְפָנֶֽיךָ כְּאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בתיקון זה וברוב רחמיך וברוב חסדיך תצילני מטרף הגלגול ותשמרני שלא אתגלגל בעלה אילן בסוד והעלה נבל. ותפטרני לשלום ואהיה פטור מן הטרף וּלְמַֽעַן היסוד הַקָּדוֹשׁ הנקרא פרט וּלְמַֽעַן נשמת עבדך רבי טרפון עליו השלום. מָגִנִּ֥י עַל־אֱלֹהִ֑ים (יכוין גי׳ רפ״ט) מ֝וֹשִׁ֗יעַ יִשְׁרֵי־לֵֽב׃ יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 47:5
@@ -80891,7 +80891,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/48:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/48:3)
 
 
-**רִבּוֹנוֹ** שֶׁל עוֹלָם,**** מוֹדֶה אֲנִי לְפָנֶֽיךָ אשר חטאתי עויתי ופשעתי לְפָנֶֽיךָ שאכלתי בשר טריפה ועברתי על מה שכתוב בתורה וּבָשָׂ֨ר בַּשָּׂדֶ֤ה טְרֵפָה֙ לֹ֣א תֹאכֵ֔לוּ לַכֶּ֖לֶב תַּשְׁלִכ֥וּן אֹתֽוֹ. ונכשלתי ופגמתי ברע שברפ״ח ניצוצין דקליפת נוגה שנטרפה מן הכלב הרע שבקליפה שֶׁהוּא סוד ב״ן ופגמתי ברפ״ח ניצוצין דקדושה שנטרפו ויצאו לחוץ עם הכלים של המלכים שנתקנו בסוד כי הוא טרף וירפאנו ובסוד טֶ֭רֶף נָתַ֣ן לִירֵאָ֑יו ועל זֹאת הייתי צריך להתענות רפ״ט ימים רצופים וְגָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שאיני יכול להתענות רפ״ט ימים רצופים, ועבדיך חכמי יִשְׂרָאֵל ז״ל תקנו לפדות בכסף כל תַּֽעֲנִית לכן יְהִי רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁתִּהְיֶה חֲשׁוּבָה וּמְקוּבֶּלֶת וּרְצוּיָה לְפָנֶֽיךָ הפרשת ממון זה שבידי לצדקה כאילו התעניתי רפ״ט ימים רצופין וּכְאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בתיקון זה. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ: יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**רִבּוֹנוֹ** שֶׁל עוֹלָם, מוֹדֶה אֲנִי לְפָנֶֽיךָ אשר חטאתי עויתי ופשעתי לְפָנֶֽיךָ שאכלתי בשר טריפה ועברתי על מה שכתוב בתורה וּבָשָׂ֨ר בַּשָּׂדֶ֤ה טְרֵפָה֙ לֹ֣א תֹאכֵ֔לוּ לַכֶּ֖לֶב תַּשְׁלִכ֥וּן אֹתֽוֹ. ונכשלתי ופגמתי ברע שברפ״ח ניצוצין דקליפת נוגה שנטרפה מן הכלב הרע שבקליפה שֶׁהוּא סוד ב״ן ופגמתי ברפ״ח ניצוצין דקדושה שנטרפו ויצאו לחוץ עם הכלים של המלכים שנתקנו בסוד כי הוא טרף וירפאנו ובסוד טֶ֭רֶף נָתַ֣ן לִירֵאָ֑יו ועל זֹאת הייתי צריך להתענות רפ״ט ימים רצופים וְגָּלוּי וְיָדוּעַ לְפָנֶֽיךָ שאיני יכול להתענות רפ״ט ימים רצופים, ועבדיך חכמי יִשְׂרָאֵל ז״ל תקנו לפדות בכסף כל תַּֽעֲנִית לכן יְהִי רָצוֹן מִלְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁתִּהְיֶה חֲשׁוּבָה וּמְקוּבֶּלֶת וּרְצוּיָה לְפָנֶֽיךָ הפרשת ממון זה שבידי לצדקה כאילו התעניתי רפ״ט ימים רצופין וּכְאִלּוּ כִּוַּנְתִּי בְּכָל־הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בתיקון זה. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ: יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 48:4
@@ -80923,7 +80923,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/49:3](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/49:3)
 
 
-**לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא אוֹתִיּוֹת יוֹ״ד וְהֵ״א בְּאוֹתִיּוֹת וָא״ו וְהֵ״א (ע״י שפע א״ס המשפיע בהם ומיחדם) בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵֽינִי מוּכָן לומר שנים ועשרים אותיות הַתּוֹרָה הַקְּדוֹשָׁה, וִיהִי**** רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שתצרף ברחמיך הרבים את אותיות אלו לתיבות כרצונך כי רחום אתה ומרבה להטיב ואנחנו עבדיך בניך בני בחוניך. כוונתינו לעשות רצונך ה׳ נגדך כל תאותינו ואנחתנו ממך לא נסתרה, וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתַּעֲשֶׁה לְמַֽעַן שִׁמְךָ הַגָּדוֹל וּלְמַֽעַן תּֽוֹרָתֶֽךָ הַקְּדוֹשָׁה, ותתקן כל פגמינו ופגמי אדה״ר שפגמנו בכללות אבי״ע ובכל פרטי אבי״ע, ויתבררו ויתוקנו ויעלו כל ניצוצי הקדושה של נרנח״י אשר נפלו בקלי׳ ע״י אדה״ר וְעַל יָדֵֽינוּבגלגולים אלו ובגלגולים אחרים, ויתבררו ויתוקנו ויעלו שארית רפ״ח ניצוצין ויתוקנו כל לבושי נדנה״י דִּכְלָלוּת וּפְרָטוּת אבי״ע ויתבררו חלקי הנפש שנפגמו ונפלו בנוגה דאבי״ע ונוגה כאור תהיה אל מקום הקודש. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ: יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא אוֹתִיּוֹת יוֹ״ד וְהֵ״א בְּאוֹתִיּוֹת וָא״ו וְהֵ״א (ע״י שפע א״ס המשפיע בהם ומיחדם) בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵֽינִי מוּכָן לומר שנים ועשרים אותיות הַתּוֹרָה הַקְּדוֹשָׁה, וִיהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שתצרף ברחמיך הרבים את אותיות אלו לתיבות כרצונך כי רחום אתה ומרבה להטיב ואנחנו עבדיך בניך בני בחוניך. כוונתינו לעשות רצונך ה׳ נגדך כל תאותינו ואנחתנו ממך לא נסתרה, וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתַּעֲשֶׁה לְמַֽעַן שִׁמְךָ הַגָּדוֹל וּלְמַֽעַן תּֽוֹרָתֶֽךָ הַקְּדוֹשָׁה, ותתקן כל פגמינו ופגמי אדה״ר שפגמנו בכללות אבי״ע ובכל פרטי אבי״ע, ויתבררו ויתוקנו ויעלו כל ניצוצי הקדושה של נרנח״י אשר נפלו בקלי׳ ע״י אדה״ר וְעַל יָדֵֽינוּבגלגולים אלו ובגלגולים אחרים, ויתבררו ויתוקנו ויעלו שארית רפ״ח ניצוצין ויתוקנו כל לבושי נדנה״י דִּכְלָלוּת וּפְרָטוּת אבי״ע ויתבררו חלקי הנפש שנפגמו ונפלו בנוגה דאבי״ע ונוגה כאור תהיה אל מקום הקודש. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ: יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 49:4
@@ -82467,7 +82467,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/49:196](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/49:196)
 
 
-**לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא אוֹתִיּוֹת יוֹ״ד וְהֵ״א בְּאוֹתִיּוֹת וָא״ו וְהֵ״א בְּיִחוּדָא שְׁלִים (יהוה), בְּשֵׁם כָּל־יִשְׂרָאֵל, הריני לומד תהלים וסתרי תורה לתקון עון הנדה שחטאה וקלקלה בו האשה פב״פ ששכבה עם בעלה כמה פעמים בגדתה, וִיהִי**** רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שתמחול וְתִסְלַח וּתְכַפֵּר לאמתך פב״פ אשר חטאה ופשעה בעון הנדה ותחשוב לה כאלו עשתה כל התקון הראוי לעון זה, יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
+**לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, בִּדְחִֽילוּ וּרְחִֽימוּ, וּרְחִֽימוּ וּדְחִֽילוּ, לְיַחֲדָא אוֹתִיּוֹת יוֹ״ד וְהֵ״א בְּאוֹתִיּוֹת וָא״ו וְהֵ״א בְּיִחוּדָא שְׁלִים (יהוה), בְּשֵׁם כָּל־יִשְׂרָאֵל, הריני לומד תהלים וסתרי תורה לתקון עון הנדה שחטאה וקלקלה בו האשה פב״פ ששכבה עם בעלה כמה פעמים בגדתה, וִיהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שתמחול וְתִסְלַח וּתְכַפֵּר לאמתך פב״פ אשר חטאה ופשעה בעון הנדה ותחשוב לה כאלו עשתה כל התקון הראוי לעון זה, יִ֥הְיֽוּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי׃
 
 
 ###### Leshon Chakhamim, Part II 50:1
@@ -82787,7 +82787,7 @@ And may it be Your will before You, Lord, my God and God of my fathers, that You
 [https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/50:40](https://torahapp.org/share/book/Leshon%20Chakhamim/s/Part%20II/r/50:40)
 
 
-ה֭וֹדוּ לְאֵ֣ל הַשָּׁמָ֑יִם כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ:****
+ה֭וֹדוּ לְאֵ֣ל הַשָּׁמָ֑יִם כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ:
 
 
 ###### Leshon Chakhamim, Part II 50:41

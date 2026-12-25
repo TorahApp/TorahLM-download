@@ -5124,7 +5124,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nehemiah/r/12:37:2](https://torahapp.org/share/book/Rashi%20on%20Nehemiah/r/12:37:2)
 
 
-**וְנֶגְדָּם עָלוּ.** וּלְפָנֵיהֶם עָלוּ מִ**שַּׁעַר הָעַיִן** **לְמַעֲלוֹת** שֶׁל **עִיר דָּוִד** וְאוֹתָן **מַעֲלוֹת** הָיוּ **לַחוֹמָה**:
+**וְנֶגְדָּם עָלוּ.** וּלְפָנֵיהֶם עָלוּ מִ**שַּׁעַר הָעַיִן לְמַעֲלוֹת** שֶׁל **עִיר דָּוִד** וְאוֹתָן **מַעֲלוֹת** הָיוּ **לַחוֹמָה**:
 
 
 **and opposite them** And before them they ascended from the Fountain Gate to the steps of the City of David, and those steps led to the wall.

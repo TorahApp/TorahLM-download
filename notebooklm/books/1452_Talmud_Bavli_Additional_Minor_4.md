@@ -1,3 +1,1808 @@
+# Hagahot MeAlfas Yashan on Avodah Zarah
+
+הגהות מאלפס ישן על עבודה זרה
+
+Link: [https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah)
+
+דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
+
+11th-century code that presents practical legal conclusions of talmudic passages and served later authorities as a basis for determining law.
+
+Sections: Daf-Comment
+
+Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Hagahot MeAlfas Yashan
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna Edition (Segments: 205, License: Public Domain)
+
+
+## Daf 1a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 1a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1a:1)
+
+
+נ"ב וכולהו צריכי דאי תנא לשאת ולתת עמהן ה"א משום דקא חשיבא להו מילתיה ואזיל ומודה אבל לשאול מהם משום דממעטי קא ממעט להו שפיר דמי ואי תנא לשאול מהם משום דחשיבא ליה מלתא ואזיל ומודה אבל ללוות מהם צערא בעלמא אית ליה אמר תוב לא הדרי זוזי ואי תנא ללוות מהם משום דקאמר בעל כרחי מפרענא והשתא מיהא אזיל ומודה אבל ליפרע מהם דתו לא הדרי זוזי אימא צערא אית ליה ולא אזיל ומודה צריכי:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 1a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1a:2)
+
+
+ברונא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 1a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1a:3)
+
+
+נ"ב הן בלא אידיהן איכא בינייהו ת"ק סבר הן בלא אידיהן ורבנן סברי הן ואידיהן אב"א נשא ונתן איכא בינייהו ת"ק סבר נשא ונתן מותר ורבנן בתראי סברי נשא ונתן אסור ואב"א דשמואל איכא בינייהו דאמר שמואל בגולה אינו אסור אלא יום א' ת"ק סבר דשמואל רבנן בתראי לית להו דשמואל ואב"א דנחום המדי איכא בינייהו דתניא נחום המדי אומר אינו אסור אלא יום אחד לפני אידם ת"ק ל"ל דנחום המדי ורבנן בתראי אית להו דנחום המדי:
+
+
+
+## Daf 1b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 1b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1b:1)
+
+
+נ"ב וכמו הא דייקינן בפרק הגוזל בתרא גבי מאי דקתני הושיט ולא קתני תן:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 1b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1b:2)
+
+
+דתניא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 1b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/1b:3)
+
+
+נ"ב דאמרינן התם החולץ למעוברת והפילה רבי יוחנן אמר אינה צריכה חליצה ור"ל אמר צריכה חליצה מן האחין:
+
+
+
+## Daf 2a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 2a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/2a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/2a:1)
+
+
+נ"ב גבי ההוא צחנתא פי' דג קטן דאתי לסכרא נפק רב הונא בר חננא וחזי ביה קלפי פי' קשקשים ושרייה ורבא אסר דחייש שמא דגים טמאי' וטהורים יש וקשקשים באו מן הטהורים:
+
+
+
+## Daf 2b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 2b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/2b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/2b:1)
+
+
+נ"ב בכורות דף לא ע"א תמורה דף כא ע"א:
+
+
+
+## Daf 3a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:1)
+
+
+נ"ב פי' זוז:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:2)
+
+
+נ"ב היה ליה למיחש ואפ"ה וכו' כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:3)
+
+
+אסורין כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:4)
+
+
+דבכי כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:5)
+
+
+נ"ב פי' שצלאו בתנור בשני שפודים זה רחוק מזה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:6)
+
+
+נ"ב פי' שוק של עבודת כוכבים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:7)
+
+
+נ"ב עובד כוכבים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:8
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:8](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:8)
+
+
+תי' אימר נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3a:9
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:9](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3a:9)
+
+
+לישראל כצ"ל:
+
+
+
+## Daf 3b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:1)
+
+
+לא מן הנהרות ולא מן האגמים תיבות אלו רשומים למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:2)
+
+
+נ"ב פירות:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:3)
+
+
+צ"ל יהודה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:4)
+
+
+נ"ב דגבי מעיין תנא שחיי' ולא תנא הנחת פה הלכך לא שייך למתני כיוצא בו גביה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:5)
+
+
+נ"ב פי' שממעט העובדי כוכבים ומדלדלתו שלוקח בהמטות שמשתמשין בהן:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 3b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/3b:6)
+
+
+נ"ב פי' אסור לעשות כתות ביריד דהעובדי כוכבים ניח לזה ואזיל ומודה:
+
+
+
+## Daf 4a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:1)
+
+
+ובכולן כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:2)
+
+
+נ"ב עבודת כוכבים איצטרך לאשמעינן דלא תימא האי לאו לעבודת כוכבים קא בעי לה והא דאמר הכי כי היכי דליזלי גביה וכי יהיה מותר לזבוני ליה קמ"ל דאי פרש ואמר לעבודת כוכבים אמרי' דודאי לעבודת כוכבים בעי להו ואסור לזבוני:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:3)
+
+
+נ"ב פי' הלוה מעות בבני אקרא פי' בבעל נהר א' ששמו אקרא ושם עירם שנוותא:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:4)
+
+
+נ"ב גבי הא דאמרינן לעיל לוקחין מהן עבדים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:5)
+
+
+נ"ב פי' מאי מצוה יש כאן דנשרי ליה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:6)
+
+
+נ"ב מסקינן דאפי' עבד עובד כוכבים מותר מפני שמכניסו תחת כנפי השכינה ומשום דממעט להו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:7)
+
+
+נ"ב פי' הא דאמרינן דלכתחלה אין פודין את ההקדש בשויו היינו דוקא בזמן שבהמ"ק קיים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4a:8
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:8](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4a:8)
+
+
+נ"ב מותר:
+
+
+
+## Daf 4b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:1)
+
+
+תיבות ואל וכו' המחלוקת רשומים למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:2)
+
+
+נ"ב שלמים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:3)
+
+
+כגון מעביר ד' אמות ברה"ר שהוא לבדו עשה עקירה וההנחה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:4)
+
+
+נ"ב שעשו המלאכה בשנים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:5)
+
+
+נ"ב גבי אין עמו עובד כוכבים מניחו על החמור דמקשי התם והלא מחמר ומשנינן אמר רב:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:6)
+
+
+נ"ב אמר ר' יוחנן המחמר אחר בהמתו בשבת פטור מכלום הוקשה כל התורה לעבודת כוכבים מה התם עד דעביד בה מעשההכא נמי עד דעביד מעשה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:7)
+
+
+נ"ב פי' לפי מה שיחזיקו לו טובה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:8
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:8](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:8)
+
+
+דהנוטל כלי מהאומן כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:9
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:9](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:9)
+
+
+נ"ב משום:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 4b:10
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:10](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/4b:10)
+
+
+תי' ספק רשום למחוק:
+
+
+
+## Daf 5a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:1)
+
+
+וא"ת מאי שנא מלפני דלפני דאמרי' לעיל י"ל דהתם מיירי כגון שאינו מוזהר על לפני עור לא תתן מכשול לפי' אין אנו חוששין אם העכו"ם ימכור לחבירו אבל הכא דמיירי בישראל החשוד אנו מוזהרים שלא יבא שום ישראל לידי תקלה על ידינו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:2)
+
+
+בהמה בטמאה כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:3)
+
+
+נמי כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:4)
+
+
+כשם שהוא אסור למכור להם כך אסור כו' והד"א:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5a:5)
+
+
+ולא כן כצ"ל:
+
+
+
+## Daf 5b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5b:1)
+
+
+תי' יבול נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 5b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/5b:2)
+
+
+נ"ב בגמ' ל"ג והיינו אלא מימרא בפני עצמה הוא:
+
+
+
+## Daf 6a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6a:1)
+
+
+נ"ב דתניא:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6a:2)
+
+
+נ"ב גבי הא דמבעיא התם אי אוכל מחמת מאכיל צריך נט"י אי לאו ואמרינן התם ת"ש דרב הונא אורי לרב המנונא ואכיל וא"ל אי לאו דרב המנונא את לא ספינא לך מ"ט לאו משום דזהיר ולא נגע (פי' אלמא לא צריך נ"י) לא דזריז קדם ומשי ידיה (פי' וה"ק ליה יודע אני בך שנטלת ידך):
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6a:3)
+
+
+נ"ב איכא:
+
+
+
+## Daf 6b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:1)
+
+
+תי' שנהגו רשום ונ"ב שאמרו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:2)
+
+
+נ"ב נ"ל הישראל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:3)
+
+
+נ"ב שפוחתין מכתובתה ז' טרעפקי' בשבת דהיינו טרעפיק ליום לשבעת ימי השבוע:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 6b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/6b:4)
+
+
+נ"ב דמוסיפים על כתובתה שלש טרעפיקין בשבת דהיינו חצי טרעפיק ליום לששת ימי השבוע:
+
+
+
+## Daf 7a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 7a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7a:1)
+
+
+עובדא דרבאגבי שבת סתמא הוי כצ"ל:
+
+
+
+## Daf 7b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 7b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7b:1)
+
+
+או יורדין כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 7b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7b:2)
+
+
+תי' תלמידי רשום למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 7b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/7b:3)
+
+
+נ"ב ואיצטריך למיתנא מילדת ומינקה דאי אשמועינן מילדת הו"א בההיא קאמרי רבנן דשרי דלא אפשר משום דאחרות רואות אותה אבל מינקת אפשר דשפי' ליה סם לדד מאבראי וקטלא ליה אימא מודו ליה לר"מ ואי אשמועינן מינקת בההיא קאמר ר"מ דאסור משום דשפי' ליה לדד סם מאבראי וקטלה ליה אבל מילדת דלא אפשר היכא דאחרים עומדי' ע"ג אימא מודי ליה לרבנן צריכי:
+
+
+
+## Daf 8b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 8b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:1)
+
+
+נ"ב התוס' דף כז ע"ב וז"ל לחיי שעה לא חיישינן והא דאמרו ביומא מפקחין עליו את הגל בשבת לחוש לחיי שעה אלמא דחיישינן לחיי שעה איכא למימר דהכא והתם עבדינן לטיבותא דהתם אם לא תחוש ימות והכא אם תחוש ולא יתרפא ימות וכאן וכאן שבקינן הודאי למעבד הספק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 8b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:2)
+
+
+נ"ב ומתנו שם:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 8b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:3)
+
+
+נ"ב דמקשינן בגמרא דאי רפוי ממון דאמרינן במתני' הוא דבר שאין בה סכנה אלא שיכול העובד כוכבים לקלקלו שתכאב לו יותר ויוציא ממון לרפאותו ורפוי נפשות דבר שיש בו סכנה והאר"י אפי' ריבדא דכוסילתא (פי' כלי שנקרא קרנא דאומנא) ומתרצין אלא רפוי ממון בהמתו רפוי נפשות גופו כדכתב הר"ן לעיל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 8b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:4)
+
+
+נ"ב גבי עובדא דהוי ה' נשים עומדות יחד ובהן שתי אחיות ואדם או לקט כלכלה של פירות ואמר כולכן מקודשות לי בכלכלה זו ואמרו חכמים האחיות אינן מקודשות ומקשינן אחיות הוא דאינו מקודשת הא נכריות מקודשות ה"ד אי דאמר כולכון קני את וחמור הוא ואת וחמור לא קנה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 8b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/8b:5)
+
+
+נ"ב במתניתא קמייתא דהיא אומרת בתולה נשאתני והוא אומר אלמנה נשאתיך אם יש עדים. ומקשינן בגמ' כיון דרוב נשים בתולות נשאות כי לא אתו עדים מאי הוי פי' זיל בתר רובא:
+
+
+
+## Daf 9a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:1)
+
+
+מקיש רוצח לנערה מאורסה מה נערה מאורסה ניתן להצילה בנפשו אף רוצח ניתן להצילו בנפשו כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:2)
+
+
+נ"ב לפי' מה שכתב הר"ן בפ' כל שעה גי' הרי"ף תיהרג ואל תעבור:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:3)
+
+
+ונמצאלמד רוצח מה וכו' כצ"ל והשאר נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:4)
+
+
+דבר כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9a:5)
+
+
+מחתה גחלים כן כשאין וכו' כצ"ל:
+
+
+
+## Daf 9b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9b:1)
+
+
+אמר רב זוטרא וכו' ב סייעתא דשמיא כ"ז מוקף:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 9b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/9b:2)
+
+
+נ"ב גבי ההיא דלוקחין בהמה לקרבן ואין חוששין שמא הקצוה לעבודת כוכבים:
+
+
+
+## Daf 10a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:1)
+
+
+תחלה כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:2)
+
+
+ונ"ב מר חד מתוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:3)
+
+
+נ"ב אין אומרים קידוש היום אלא על היין הראוי לנסך על המזבח ואמרי' למעוטי מאי ואסיקנא למעוטי יין מזוג:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:4)
+
+
+נ"ב שאין דרך לצאת כל הנכנס אלא מן המים נשארו והוציאו היין כי המים שהם כבדים הם נבלעים למטה והיין שהוא קל צף למעלה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:5)
+
+
+בדרוקא כצ"ל ונ"ב ופי' נותן מים בשמרים. [וכ"ה הב"ח]:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:6)
+
+
+נ"ב משנה פי"א דתרומות:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10a:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10a:7)
+
+
+נ"ב גבי האי עובדא דאמרינן בגמ' דההיא דאגליה ליה קסטא דמיא והיה ניים גבה אתא לגביה דרב חלקיה א"ל הרי אמרו אימת ישן עליהם ואסיקנא דלא הוא דלא אמרי' אימת ישן עליהם:
+
+
+
+## Daf 10b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:1)
+
+
+כנדוקאה כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:2)
+
+
+נ"ב אתא לקמיה דרבא אמר למאי ניחוש לה חדא דתנן ג' משקים אסורים וכו' ועוד התורה חסה על ממונם של ישראל א"ל רב נחמן ר"ש וסכנת נפשות ואת אמרא התורה חסה על ממונן של ישראל מאי ר' שמעון דתניא רבי שמעון אומר אף הציר והדבש יש בהם משום גילוי:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:3)
+
+
+או חותם כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:4)
+
+
+תיבת רב נמתק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:5)
+
+
+נ"ב פי' שהיה העובד כוכבים המביאו ירא מן הנשיא שהוא שליט ע"פ המלכות:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 10b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/10b:6)
+
+
+נ"ב הוה:
+
+
+
+## Daf 11a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11a:1)
+
+
+נ"ב וחתים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11a:2)
+
+
+בפי הכלי כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11a:3)
+
+
+נ"ב משום האי טעמא:
+
+
+
+## Daf 11b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:1)
+
+
+נ"ב פי' כלי חרס:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:2)
+
+
+פי' אוכף:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:3)
+
+
+ויתן יינו של כותי ביינו של ישראל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:4)
+
+
+נ"ב פי' מלשון להתגרד בו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 11b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/11b:5)
+
+
+בשזפת בה זפת:
+
+
+
+## Daf 12a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 12a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12a:1)
+
+
+נ"ב בברייתא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 12a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12a:2)
+
+
+נ"ב מעיקרא:
+
+
+
+## Daf 12b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 12b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:1)
+
+
+נ"ב בגמ' גרסי' אמר רב עוירא הני חצבי שחימי דארמאי כיון דלא בלעי טובא משכשכן במים ומותרים אמר רב פפי הני כלי חרס פתוותא כו' כדלעיל (שחימי מקרקע שחומתית ריש"א בלעז: פתוותא כלי חרס):
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 12b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:2)
+
+
+והלכתא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 12b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:3)
+
+
+נ"ב גבי הא דמקשי' אשמואל דאמר תתאה גבר מהא דתנן סכו בשמן של תרומה וכו' דכיון דתם הוא ומבלע בלע אמאי סגי ליה בקליפה ליתסר לגמרי ומשני שאני סיכה וכו':
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 12b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/12b:4)
+
+
+נ"ב גבי עביט של מימי רגלים שנשבר דבלעו חרסי' ממי רגלים הזבים ועיין בפי' הברטנורה על משנה חרסי' שנשתמש בהן משקין טמאים בפ' ט' דכלים:
+
+
+
+## Daf 13a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13a:1)
+
+
+נ"ב בגמ' רסי' איירי:
+
+
+
+## Daf 13b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:1)
+
+
+תי' והשלקות רשום למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:2)
+
+
+נ"ב והשלקות:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:3)
+
+
+נ"ב עור:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:4)
+
+
+נ"ב פי' פליטתן שפולטין ומקיאין שמנונית אחר שבלעו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:5)
+
+
+נ"ב היסק התנור אפיית הפת תקוני גחלים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 13b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/13b:6)
+
+
+נ"ב אכתפיה דר' שמלאי שמעי' א"ל שמלאי לא היית אמש בבהמ"ד כשהתרנו את השמן:
+
+
+
+## Daf 14a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:1)
+
+
+נ"ב פלטר:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:2)
+
+
+נ"ב משום חתנות:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:3)
+
+
+נ"ב פי' ואיכא למיחש שמא הכניסו בה ראש צפור דרור שהיא טמא ואיכא משום גיעולי עובדי כוכבים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:4)
+
+
+נ"ב בפרק כל שעה אמר רבא כי הוינא רב נחמן כי הוי נפקי ימי דפסחא אמר לון פוקו וזבינו חמירא דבני חילא:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:5)
+
+
+נ"ב דברים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14a:6)
+
+
+נ"ב נסחא משובשת נזדמנה לפניו בדברי הרמב"ם שהרי בנוסחאות שלנו הזכיר שדה וכמו שכתב הכסף משנה:
+
+
+
+## Daf 14b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14b:1)
+
+
+כשעת כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 14b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/14b:2)
+
+
+נ"ב פי' אצל המצרים:
+
+
+
+## Daf 15a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:1)
+
+
+נ"ב אמר רב וכצ"ל בר"ן:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:2)
+
+
+תי' פשיטא רשום למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:3)
+
+
+תי' לבסוף אסור רשומים למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:4)
+
+
+נ"ב דאמרי' התם דר' יוחנן ס"ל כלישנא דאמר כל שאינו עולה על שלחן מלכים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:5)
+
+
+לא הוי בשיל וכי מהפיך ביה בשיל אמאי מותר בשולי עובדי כוכבים נינהו כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15a:6)
+
+
+נ"ב דאמרינן התם זר שאחז מזלג בידו והכה א' מהאברים שעל המערכה והפך מה שלמעלה למטה חייב מיתה משום והזר הקרב יומת ומקשינן בגמרא היכי דמי אי דלא מהפיך לא מעכיל פשיטא ואי דלא מהפיך בהו נמי מעכיל מאי קא עביד לא צריכא דאי לא מהפיך בהו מעכלי בתרתי שעי והשתא מעכל בחד שעה והא קמ"ל דכל קרובי עבודה עבודה היא:
+
+
+
+## Daf 15b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15b:1)
+
+
+ליה כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15b:2)
+
+
+נ"ב אפי':
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 15b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/15b:3)
+
+
+נ"ב לוקחים זרע כרפס וזרע פשתן וזרע תלתן ושורין אותן במים פושרים ומניחים אותם עד שצומקים ומביאים כלים חדשים מלאים מים ושורין בהם עפר נקי ומדבקים בו הזרעונים הללו ואח"כ הולכים לבית המרחץ ותוך זמן מועט זה שעומד שם מלבלבי ועושים פרחים וכשאוכלים ממנו מצטננים מחמימות המרחץ משער ראשם עד צפרני רגלם:
+
+
+
+## Daf 16a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:1)
+
+
+נ"ב הרי זה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:2)
+
+
+חמפ"ג כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:3)
+
+
+תי' חלב נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:4)
+
+
+ואין כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:5)
+
+
+נ"ב לאו ודאי טמא דאם כן הוי ספק טומאה ברה"י דספקו טמא ושורפין עליו אלא לסתם רוקים קרי טמא:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:6)
+
+
+נ"ב ואע"ג דספק טומאה ברה"ר ספקו טהור כיון שהוא לח ונדבק בגוף האדם דין רה"י יש לו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:7)
+
+
+קלפי כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:8
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:8](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:8)
+
+
+ואסורה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16a:9
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:9](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16a:9)
+
+
+נ"ב דמקשי' התם מדר' יהודה לדר' יהודה דתנן דג טמא צירו אסור ר' יהודה אומר רביעית בסאתים והאמר ר"י מין במינו לא בטיל:
+
+
+
+## Daf 16b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:1)
+
+
+נ"ב מעשה שהיה כך היה שמצאו כלבית באלפס של בשר ושיילה לר' יוחנן ואמר לטעמי' קפילא ארמאה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:2)
+
+
+הוה כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:3)
+
+
+נ"ב אין ספק שהר"ן לא היה גורס בכלבית בסתומות אחד בפתוחות שתים כמו שכתוב בנוסחאות שלנו שא"כ לא היה כותב שהרי"ף סמך על פי' הרמב"ם אדרבה הוא מפרש ההיפך עי' בב"י טור יו"ד סימן פ"ג:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:4)
+
+
+נ"ב גבי הא דאמר אביי שהדג שהוא בנהר הנקרא דבב מותר ואמרי' עלה מ"ט:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:5)
+
+
+נ"ב עי' בכ"מ סוף פ"ג מהלכות מאכלות אסורות שמעמיד דברי הראב"ד:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 16b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/16b:6)
+
+
+נ"ב פי' דגים מלוחים:
+
+
+
+## Daf 17a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:1)
+
+
+נ"ב בר חיננא:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:2)
+
+
+נ"ב פי' מראה מקום חיתוך שוה אע"פ שאין החתיכות מתחברין יחד:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:3)
+
+
+נ"ב מכלל דדג טמא אית לה עובר:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:4)
+
+
+נ"ב והאי דנקט ביצת השרץ ולא קתני סתם משום דאי לא אשמועינן ה"א אם רקמה משום עוף טמא הוא דאסור ובעי לאתרויי ביה משום שרץ העוף ואי אתרו ביה משום שרץ הארץ לא לקי קמ"ל. וא"ת אי הכי מאי איריא טמאה אפילו טהורה נמי דתניא כל השרץ השורץ על הארץ לרבות אפרוחים שלא נתפתחו עיניהם משום דההיא מדרבנן איירי אבל טמאת השרץ גמור הוא ולוקה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:5)
+
+
+נ"ב דבפ' אלו טרפות אמר רב אסי שמונה ספיקות הן ופי' ח' עופות יש להן סימני טהרה אלא שאין קורקבנו נקלף ביד כ"א בסכין ומספקא לן אי קלוף כי האי הוי קלוף אי לא ואי ס"ד דסמנים הן מדאורייתא אמאי מספקא ליה לרב אסי בהני לבדוק בבצייהו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17a:6)
+
+
+נ"ב קרבי:
+
+
+
+## Daf 17b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:1)
+
+
+נ"ב משום הכי מקשי' ולבדוק בסימנים ומתרצי' בחתוך פי' דליכא למיקם אכודרת ועגולגולת הדר פריך ולבדוק בחלבון וחלמון ומשני בטרופות בקערה ופריך תו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:2)
+
+
+כולי' עלמא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:3)
+
+
+תי' הנשמעים רשום למחוק ונ"ב הנודעים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:4)
+
+
+נ"ב דמודה דאזלינן בתר רובא דליתא קמן:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:5)
+
+
+נ"ב כולן מוכרות בשר שחוטה וא' מוכרת בשר נבילה ונמצא בשר בארץ אזלי' בתר רובא והיינו רובא דאיתא קמן דהא חזי' מרובא דהיתרא אבל גבי קטנים דעלמא דאינם סריסים הוי רובא דליתא קמן:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:6)
+
+
+נ"ב אם י"ב מהם מזכים וי"א מחייבים זכאי:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 17b:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/17b:7)
+
+
+נ"ב גבי ההיא דתינוק שנמצא בצד העיסה ובצק בידו (פי' וידוע שנטל מן העיסה) ר' מאיר מטהר וחכמים מטמאין מפני שדרכו של תינוק לטפח (פי' בשרצים ונבלות) והוינן בה מ"ט דר"מ קסבר רוב תינוקות מטפחין ומעוט אין מטפחין ועיסה בחזקת טהרה עומדת וסמיך מעוט' לחזקה אתרע ביה רובא ורבנן מעוט' כמאן דליתא דמי וחזקה ורובא רובא עדיף:
+
+
+
+## Daf 18a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:1)
+
+
+נ"ב מאליה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:2)
+
+
+נ"ב כיון דק"ל כר' יוחנן דאמר עבודת כוכבים שנשברה מאליה אסורה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:3)
+
+
+תי' דאין נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:4)
+
+
+תי' אין נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18a:5)
+
+
+לרי"ף כצ"ל:
+
+
+
+## Daf 18b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:1)
+
+
+תושב כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:2)
+
+
+נ"ב בגמ' בעי למילף מהכי דגר תושב נמי מבטל ומש"ה קאמר מאי עובדה ומאי שאינו עובדה אילימא אידי ואידי עובד כוכבים היינו וכו' אלא לאו עובדה עובד כוכבים ושאינו עובדה גר תושב ומשנינן לא לעולם אימא אידי ואידי עובד כוכבים:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:3)
+
+
+רישא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:4)
+
+
+סיפא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:5)
+
+
+נ"ב דמחלוקת דחכמים ור"מ דחכ"א דגר תושב כל שקיבל עליו ז' מצות בני נח ורמ"א כל שקבל בפני ג' חברים שלא לעבוד עבודת כוכבים אחרים אומרים כל שקיבל עליו כל מצות האמורים בתורה חוץ מאיסור נבילות:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:6)
+
+
+נ"ב כל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:7)
+
+
+מבטל דלאו בר מיניה לא מבטל כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 18b:8
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:8](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/18b:8)
+
+
+נ"ב ועשית מנורת כלל זהב טהור פרט מקשה תעשה המנורה חזר וכלל:
+
+
+
+## Daf 19a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 19a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19a:1)
+
+
+ואמר כצ"ל:
+
+
+
+## Daf 19b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 19b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:1)
+
+
+נ"ב במרחץ אין משיבין במרחץ:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 19b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:2)
+
+
+נ"ב משום דשקלי' וטרי' בגמ' מאי גנובתיה דאיכא מאן דאמר גנובתיה דא"ל אעומדת על פי הביב וכו' ואיכא מ"ד דגנובתיה מאי דא"ל אני לא באתי בגבולה וכו' ומסקנא דגמ' דגנובתי' מהכא דא"ל אין אומרים נעשה מרחץ נוי לאפרודיטי וכו':
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 19b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:3)
+
+
+תי' נמי רשום למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 19b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/19b:4)
+
+
+נ"ב פי' שלא יהיו נאסרים כיון שקרקע עולם הן:
+
+
+
+## Daf 20a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:1)
+
+
+תי' אחר רשום למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:2)
+
+
+נ"ב בני:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:3)
+
+
+נ"ב כתב כסף משנה פ"ח מהל' עבודת כוכבים שאפשר שהיה לו להרמב"ם גירסא דמסיימ' דבני רבי חייא שרו והלכ' כוותייהו לגבי ר"י:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:4)
+
+
+כלגבוה כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:5)
+
+
+נ"ב דאמר:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:6)
+
+
+נ"ב ופשיט להא בעיא אם יש נעבד במחובר לגבוה מק"ו ומה אתנן זונה שמותר בתלוש להדיוט אסור במחובר לגבוה דכתיב לא תביא אתנן זונה וכו' ל"ש תלוש ול"ש מחובר נעבד שאסור בתלוש להדיוט אינו דין שאסור במחובר לגבוה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:7)
+
+
+והרב כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:8
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:8](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:8)
+
+
+ואפשר כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:9
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:9](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:9)
+
+
+נ"ב גבי הא דבעי רב פפא המשתחוה לבהמה קרניה מה הן לחצוצרות שוקיה מה הן לחלילין:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:10
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:10](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:10)
+
+
+נ"ב דאמרי' עלה דאם עבר ולקטן ביו"ט כשר ומפרשינן בגמ' בשענביו שחורות עסקינן אבל ירוקות לא פסלי ומיירי דהושחרו מעיו"ט ופשטינן מהא דדחוי מעיקרא לא הוי דחוי:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20a:11
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:11](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20a:11)
+
+
+נ"ב כגון כשנשחרו ענבי ההדס ביו"ט שאז קודם שנשחרו שהיו ירוקים ההדס היה ראוי למצוה וכשנשחרו נדחה וכאשר ירקו אח"כ חזר ונראה:
+
+
+
+## Daf 20b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:1)
+
+
+זמן:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:2)
+
+
+תי' אפי' רשום למחוק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:3)
+
+
+נ"ב פי' שנעבדה אינה אסורה להדיוט וכן אילן יבש אפשר שנשתנה מברייתו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:4)
+
+
+נ"ב דבדיעבד שחיטתו כשרה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 20b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/20b:5)
+
+
+נ"ב פי' אם שחט בו שחיטתו פסולה:
+
+
+
+## Daf 21a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:1)
+
+
+נ"ב גבי הא דאמרו על ריב"ז שהיה יושב בצילו של היכל ודורש כל היום כולו ואביי מוכיח מהתם דהיכא דלא אפשר וקא מיכוין שרי דריב"ז לא היה אפשר לדרוש הלכות החג בשום בית המדרש שלא היה מחזיק כל הבאים לשמוע הדרשה ומכוין ליהנות בצל הקדש ושרי ורבא אמר דמשום הא לא אריא דשאני היכל וכו' פי' דאין הנאת צילם נאסרת באופן זה שאינו דרך הנאתו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:2)
+
+
+מדמקשינן כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:3)
+
+
+והא כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:4)
+
+
+נ"ב למימר:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:5)
+
+
+נ"ב אמר:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:6
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:6](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:6)
+
+
+ואם כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21a:7
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:7](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21a:7)
+
+
+נ"ב דבטלה לגבי זקנה ואינה חייבת בערלה ואין בה דין רבעי:
+
+
+
+## Daf 21b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21b:1)
+
+
+נ"ב פי' הול"ל מודה ר' יוסי שאין נוטעין אגוז של ערלה:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 21b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/21b:2)
+
+
+נ"ב דהיינו ר' יוסי:
+
+
+
+## Daf 22a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 22a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/22a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/22a:1)
+
+
+נ"ב אפי':
+
+
+
+## Daf 22b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 22b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/22b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/22b:1)
+
+
+נ"ב בגמ' גרסי' ונשתרי לך וכתב ב"י ולמוכרן כל אחד בפני עצמה אמר לו כן כמו שפרש"י ז"ל:
+
+
+
+## Daf 23b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 23b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/23b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/23b:1)
+
+
+תי' פנים נמחק:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 23b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/23b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/23b:2)
+
+
+נ"ב ביה:
+
+
+
+## Daf 25b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 25b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:1)
+
+
+נ"ב אם:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 25b:2
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:2)
+
+
+נ"ב צ"ל לחנותא וכ"ה בגמ' ע"ש:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 25b:3
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:3](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:3)
+
+
+נ"ב יין לפיו:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 25b:4
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:4](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:4)
+
+
+הוי כצ"ל:
+
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 25b:5
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:5](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/25b:5)
+
+
+נ"ב נ"ל שנוגע לדרוך היין ואף על פי שלמדנו סכסוך דרגל כו':
+
+
+
+## Daf 28b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 28b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/28b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/28b:1)
+
+
+אין דרך נסוך בכך ע"י קרקוש יין בתוך הכלי בשעה שנשאר ולפי זה כו' כצ"ל:
+
+
+
+## Daf 33a
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 33a:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/33a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/33a:1)
+
+
+שהוא מפליג בכדי שישתום כו' דש"מ דכולה מתני' בסתומין בכדי וכו':
+
+
+
+## Daf 38b
+
+###### Hagahot MeAlfas Yashan on Avodah Zarah 38b:1
+
+[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/38b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Avodah%20Zarah/r/38b:1)
+
+
+אפומייהו. שוליהם למעלה ופיהם למטה משום חותם בתוך חותם כצ"ל:
+
+
+
+---
+
 # Hagahot MeAlfas Yashan on Berakhot
 
 הגהות מאלפס ישן על ברכות
@@ -3885,142 +5690,6 @@ Version (He): Vilna Edition (Segments: 37, License: Public Domain)
 
 
 פליג עליה כצ"ל:
-
-
-
----
-
-# Hagahot MeAlfas Yashan on Sukkah
-
-הגהות מאלפס ישן על סוכה
-
-Link: [https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah)
-
-דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
-
-11th-century code that presents practical legal conclusions of talmudic passages and served later authorities as a basis for determining law.
-
-Sections: Daf-Comment
-
-Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Hagahot MeAlfas Yashan
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna Edition (Segments: 11, License: Public Domain)
-
-
-## Daf 1b
-
-###### Hagahot MeAlfas Yashan on Sukkah 1b:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/1b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/1b:1)
-
-
-מן היתה גבוהה מכ' אמה כו' עד משתי רוחות כ"ז ליתא ונכתב על הגליון:
-
-
-
-## Daf 3a
-
-###### Hagahot MeAlfas Yashan on Sukkah 3a:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/3a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/3a:1)
-
-
-בא"י הגי' ולהוציא הימנה ולטלטל בכולה:
-
-
-
-## Daf 5a
-
-###### Hagahot MeAlfas Yashan on Sukkah 5a:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/5a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/5a:1)
-
-
-מן וכמה עד המשנ' פירס כו' ליתא ונכתב כ"ז על הגליון:
-
-
-
-## Daf 10b
-
-###### Hagahot MeAlfas Yashan on Sukkah 10b:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/10b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/10b:1)
-
-
-מן מאי מדובללת עד טעמא דצלתה כו' ליתא ונכתב על הגליון:
-
-
-
-## Daf 13a
-
-###### Hagahot MeAlfas Yashan on Sukkah 13a:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/13a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/13a:1)
-
-
-מן ראשו ורובו עד ואסיקנא ליתא ונכתב על הגליון:
-
-
-###### Hagahot MeAlfas Yashan on Sukkah 13a:2
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/13a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/13a:2)
-
-
-בש"א לא יצא ובה"א יצא מיבעי ליה ולא קשיא:
-
-
-
-## Daf 15b
-
-###### Hagahot MeAlfas Yashan on Sukkah 15b:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/15b:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/15b:1)
-
-
-וענפיו ובגליון כתוב ס"א ופריו:
-
-
-
-## Daf 17a
-
-###### Hagahot MeAlfas Yashan on Sukkah 17a:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/17a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/17a:1)
-
-
-נמי חזי ליה כצ"ל:
-
-
-###### Hagahot MeAlfas Yashan on Sukkah 17a:2
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/17a:2](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/17a:2)
-
-
-תרומת מעשר של דמאי וממתני' כו':
-
-
-
-## Daf 18a
-
-###### Hagahot MeAlfas Yashan on Sukkah 18a:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/18a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/18a:1)
-
-
-בא"י מוגה רבה בכל המימרות וכן בר"ן:
-
-
-
-## Daf 21a
-
-###### Hagahot MeAlfas Yashan on Sukkah 21a:1
-
-[https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/21a:1](https://torahapp.org/share/book/Hagahot%20MeAlfas%20Yashan%20on%20Sukkah/r/21a:1)
-
-
-והיינו טעמא דלולב:
 
 
 
@@ -38048,7 +39717,7 @@ Version (He): Vilna Edition (Segments: 532, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Menachot/r/13a:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Menachot/r/13a:9)
 
 
-**** משמע שאם היו נותנין אודרא של נסיון ביורה פסלה כולה משום כליל תכלת שיהא כל עיקר מראה החלזון בצמר שלא יהא דבר אחר צבוע בה מתחלה:
+משמע שאם היו נותנין אודרא של נסיון ביורה פסלה כולה משום כליל תכלת שיהא כל עיקר מראה החלזון בצמר שלא יהא דבר אחר צבוע בה מתחלה:
 
 
 ###### Nimukei Yosef on Menachot 13a:10
@@ -46915,8 +48584,8 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/33b:25](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/33b:25)
 
 
-**סליקו להו פרק הזהב
-איזהו נשך.** מפרש בגמ' שהוא נושך מיניה מאי דלא יהיב ליה ובתר מעיקרא אזלינן שאם הלוה לו סלע בה' דינרין או סאתים חטין בשלש אע"פ שהוזלו החטין ועמדו שלש בדמי שתים איכא נשך ותרבית מדאורייתא ונפקא מינה לדידן דקי"ל לקמן [דף סה:] דרבית קצוצה יוצאה בדיינים אבל הלואת סאה בסאה אע"פ שהוקרו החטין ועמדו בדמי שתים רבית דרבנן היא ואינה יוצאה בדיינים והכי משמע ממתניתין דהכא דבכל ענין הוה רבית דאורייתא כיון שהלוה מעיקרא סאתים בשלש ולקמן נמי גבי סאה בסאה הכי אמרינן דבתר מעיקרא אזלינן:
+**סליקו להו פרק הזהב**
+**איזהו נשך.** מפרש בגמ' שהוא נושך מיניה מאי דלא יהיב ליה ובתר מעיקרא אזלינן שאם הלוה לו סלע בה' דינרין או סאתים חטין בשלש אע"פ שהוזלו החטין ועמדו שלש בדמי שתים איכא נשך ותרבית מדאורייתא ונפקא מינה לדידן דקי"ל לקמן [דף סה:] דרבית קצוצה יוצאה בדיינים אבל הלואת סאה בסאה אע"פ שהוקרו החטין ועמדו בדמי שתים רבית דרבנן היא ואינה יוצאה בדיינים והכי משמע ממתניתין דהכא דבכל ענין הוה רבית דאורייתא כיון שהלוה מעיקרא סאתים בשלש ולקמן נמי גבי סאה בסאה הכי אמרינן דבתר מעיקרא אזלינן:
 
 
 ###### Nimukei Yosef on Bava Metzia 33b:26
@@ -48475,7 +50144,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/40a:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/40a:11)
 
 
-**** לבהמתו וכן אם דרכן להעלות שכר הבהמה מעלין :
+לבהמתו וכן אם דרכן להעלות שכר הבהמה מעלין :
 
 
 ###### Nimukei Yosef on Bava Metzia 40a:12
@@ -51535,7 +53204,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/50a:22](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/50a:22)
 
 
-**** [טול את שלך אצטריך ליה סד"א] שומר חנם נמי לא הוי דאיני שומרו עוד קאמר ליה קמ"ל דאינו תופס על שכרו הוא דקאמר ליה אבל מדין פקדון לא סליק נפשיה:
+[טול את שלך אצטריך ליה סד"א] שומר חנם נמי לא הוי דאיני שומרו עוד קאמר ליה קמ"ל דאינו תופס על שכרו הוא דקאמר ליה אבל מדין פקדון לא סליק נפשיה:
 
 
 ###### Nimukei Yosef on Bava Metzia 50a:23
@@ -55171,7 +56840,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/60a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Metzia/r/60a:3)
 
 
-**** וכ' הרנב"ר ז"ל יש להסתפק אם יכול המשאיל להשתמש בה בעוד שאין השואל משתמש בה דאיכא למימר דיכול משאיל לומר לו לא השאלתיה לך אלא למלאכתך ועכשיו כיון שאינה צריכה לך תנה לי ואשתמש בה או אפשר שיכול שואל לומר לו כיון ששאלת לי לכל תשמישי אני יכול לעכב על ידך שאם תשמש בה יפחות או אפשר שישבר בידך ונפקא מינה עוד לענין תשלומי אונסין דודאי אע"פ שהוא שאול לו לעולם אם נאנס או נגנב חייב לשלם שאינו מקבל מתנה דשואל הוא ואם כן כשתמצא לומר שאין המשאיל יכול להשתמש בו כלל אפילו בשעה שאין השואל צריך לו אם נאנס אינו חייב לשלם אלא דמי שברים לבד שהרי אין למשאיל זכות בו בעודו שלם ואם המשאיל יכול להשתמש בו ונגנב או נאנס משלם לו לפי זכותו:
+וכ' הרנב"ר ז"ל יש להסתפק אם יכול המשאיל להשתמש בה בעוד שאין השואל משתמש בה דאיכא למימר דיכול משאיל לומר לו לא השאלתיה לך אלא למלאכתך ועכשיו כיון שאינה צריכה לך תנה לי ואשתמש בה או אפשר שיכול שואל לומר לו כיון ששאלת לי לכל תשמישי אני יכול לעכב על ידך שאם תשמש בה יפחות או אפשר שישבר בידך ונפקא מינה עוד לענין תשלומי אונסין דודאי אע"פ שהוא שאול לו לעולם אם נאנס או נגנב חייב לשלם שאינו מקבל מתנה דשואל הוא ואם כן כשתמצא לומר שאין המשאיל יכול להשתמש בו כלל אפילו בשעה שאין השואל צריך לו אם נאנס אינו חייב לשלם אלא דמי שברים לבד שהרי אין למשאיל זכות בו בעודו שלם ואם המשאיל יכול להשתמש בו ונגנב או נאנס משלם לו לפי זכותו:
 
 
 ###### Nimukei Yosef on Bava Metzia 60a:4
@@ -65803,43 +67472,11 @@ Version (He): Vilna Edition (Segments: 801, License: Public Domain)
 
 ---
 
-# Chiddushei Rabbi Akiva Eiger on Makkot
+# Piskei Tosafot on Mishnah Kinnim
 
-חידושי רבי עקיבא איגר על מסכת מכות
+פסקי תוספות על משנה קינים
 
-Link: [https://torahapp.org/share/book/Chiddushei%20Rabbi%20Akiva%20Eiger%20on%20Makkot](https://torahapp.org/share/book/Chiddushei%20Rabbi%20Akiva%20Eiger%20on%20Makkot)
-
-דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
-
-19th-century anthology of Rabbi Akiva Eiger’s commentary, known for its sharp analytic questions.
-
-Sections: Daf-Comment
-
-Location: Talmud/Bavli/Acharonim on Talmud/Chiddushei Rabbi Akiva Eiger/Seder Nezikin
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Chiddushei Rabbi Akiva Eiger, Warsaw 1892 (Segments: 1, License: Public Domain)
-
-
-## Daf 6a
-
-###### Chiddushei Rabbi Akiva Eiger on Makkot 6a:1
-
-[https://torahapp.org/share/book/Chiddushei%20Rabbi%20Akiva%20Eiger%20on%20Makkot/r/6a:1](https://torahapp.org/share/book/Chiddushei%20Rabbi%20Akiva%20Eiger%20on%20Makkot/r/6a:1)
-
-
-**תד"ה נרבע יציל וכו' ויש ליישב דמנרבע לרצונו פריך כו'.**תמוה לי דהא פירכת הש"ס רק לר"י דס"ל דאף בלא נתכוין להעיד פוסל והרי לר"י לשיטתי' דס"ל שם דהוזם לד"מ כשר לד"נ. ומבואר שם דלדידי' בודאי מומר אוכל נבילות בודאי כשר להעיד. א"כ לדידי' לכאורה גם נרבע כשר לד"נ. וצלע"ג:
-
-
-
----
-
-# Piskei Tosafot on Meilah
-
-פסקי תוספות על מעילה
-
-Link: [https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah)
+Link: [https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim)
 
 חיבור מימי הביניים המתמצת את פסקי ההלכה של בעלי התוספות בפירושם על התלמוד ומצוטט רבות בקרב פוסקי ההלכה.
 
@@ -65851,281 +67488,940 @@ Location: Talmud/Bavli/Rishonim on Talmud/Piskei Tosafot/Seder Kodashim
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 25, License: Public Domain)
+Version (He): Vilna Edition (Segments: 11, License: Public Domain)
 
 
 ## Comment 1
 
-###### Piskei Tosafot on Meilah 1:1
+###### Piskei Tosafot on Mishnah Kinnim 1:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/1:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/1:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/1:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/1:1)
 
 
-קדשי קדשים גם קבול דמן בכלי שרת בצפון:
+חטאת העוף אוחז בראש ובגוף ומזה למטה מחוט הסיקרא ואין בו מתן דם באצבע והזאתה בקרן מערבית דרומית:
 
 
 
 ## Comment 2
 
-###### Piskei Tosafot on Meilah 2:1
+###### Piskei Tosafot on Mishnah Kinnim 2:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/2:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/2:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/2:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/2:1)
 
 
-אשם מצורע קבול דמו ביד:
+מליקתה כשירה בכל מקום במזבח ואם מיצה דמה למעלה לא פסלה חטאת בהמה נותן באצבע בד' קרנות עולת העוף נעשית למעלה בקרן דרומית מזרחית מיצוי ומליקה אבל הזאה אין בה עולת בהמה למטה שתי המתנות שהן ארבע אחת על קרן מזרחית צפונית ואחת על קרן מערבית דרומית וזורק במזרחית אחת לכאן ואחת לכאן ואם שינה פסול:
 
 
 
 ## Comment 3
 
-###### Piskei Tosafot on Meilah 3:1
+###### Piskei Tosafot on Mishnah Kinnim 3:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/3:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/3:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/3:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/3:1)
 
 
-הבא על יבמתו אפילו שניהם שוגגין קנאה:
+זב וזבה יולדת מצורע שמע קול אלה מטמא מקדש וקדשיו מביאין שני פרידין אחת לעולה ואחת לחטאת האומר הרי עלי קן מביא שני פרידין לעולה הרי עלי פרידה אחת יביא פרידה אחת עולה הרי עלי כבש יביא כבש לעולה כל הראוי לעולה אין יוצא מידי עולה לענין בל תאחר ושאר מיני קדשים אין חילוק בין נדר לנדבה:
 
 
 
 ## Comment 4
 
-###### Piskei Tosafot on Meilah 4:1
+###### Piskei Tosafot on Mishnah Kinnim 4:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/4:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/4:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/4:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/4:1)
 
 
-מי שיש בו היתר לכהנים אין בו מעילה מזריקה ואילך:
+ירעה עד שיסתאב או פדיון לא שייך בעופות אלא בבהמות:
 
 
 
 ## Comment 5
 
-###### Piskei Tosafot on Meilah 5:1
+###### Piskei Tosafot on Mishnah Kinnim 5:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/5:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/5:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/5:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/5:1)
 
 
-מחשבת חוץ לזמנו צריך שלא יהא שאר מחשבות אלא דחוץ לזמנו:
+אין הקינין מתפרשות אלא בלקיחת בעלים או בהפרשת הכהן אי אפשר לעשות מקן אחד כי אם אחד עולה ואחד חטאת:
 
 
 
 ## Comment 6
 
-###### Piskei Tosafot on Meilah 6:1
+###### Piskei Tosafot on Mishnah Kinnim 6:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/6:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/6:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/6:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/6:1)
 
 
-אין מעילה בקדשים קלים ולא בחזה ושוק וזרוע בשלה ולא באמורים:
+המחויב להביא חובה צריך להביא שתי תורים או שני בני יונה ולא יביא אחד תור ואחד בן יונה:
 
 
 
 ## Comment 7
 
-###### Piskei Tosafot on Meilah 7:1
+###### Piskei Tosafot on Mishnah Kinnim 7:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/7:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/7:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/7:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/7:1)
 
 
-לא שייך לא זו אף זו בדבר אחר:
+האומר הרי עלי להביא קן כשאביא חובתי יקריב שני קינים וקן ראשון עולה לחובה וקן שני לנדר:
 
 
 
 ## Comment 8
 
-###### Piskei Tosafot on Meilah 8:1
+###### Piskei Tosafot on Mishnah Kinnim 8:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/8:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/8:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/8:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/8:1)
 
 
-אין מחשבין אלא בד' עבודות דם ושלא בשעת שפיכת דם ליסוד ולהקטרת אמורים חשו לשפוך דם ליסוד מהני מחשבה:
+אמר הרי קן עם חובתי ולא הביא הנדר עם החובה מיד צריך להביא שלש פרידין כי צריך להביא שלש עולות יחד:
 
 
 
 ## Comment 9
 
-###### Piskei Tosafot on Meilah 9:1
+###### Piskei Tosafot on Mishnah Kinnim 9:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/9:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/9:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/9:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/9:1)
 
 
-פר ושעיר של ע"ז ופר העלם דבר הוי לכל שבט ושבט:
+מאי זה מין שמביא יביא עולה ואם הקדים העולה חטאת:
 
 
 
 ## Comment 10
 
-###### Piskei Tosafot on Meilah 10:1
+###### Piskei Tosafot on Mishnah Kinnim 10:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/10:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/10:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/10:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/10:1)
 
 
-קטורת שנתנה במכתשת נפסלה בט"י ולא בלינה:
+חצוצרות של משה למסע המחנות אין באין אלא מעשת של כסף חצוצרות שבאין לשיר על הקדש היו מקרנים או משל כסף:
 
 
 
 ## Comment 11
 
-###### Piskei Tosafot on Meilah 11:1
+###### Piskei Tosafot on Mishnah Kinnim 11:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/11:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/11:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/11:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Mishnah%20Kinnim/r/11:1)
 
 
-תרומת הדשן שיעורו כמו שיכול לקמוץ בקומצו:
+כהן גדול על שולי מעילו היו תלויין כמין רמונים צבוע תכלת מצמר וקשין ותלויין אצל הפעמונים וכשנוגעין הפעמונים אצל הרמונים בשעת הילוכו נשמע קולו:
+
+
+
+---
+
+# Piskei Tosafot on Rosh Hashanah
+
+פסקי תוספות על ראש השנה
+
+Link: [https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah)
+
+חיבור מימי הביניים המתמצת את פסקי ההלכה של בעלי התוספות בפירושם על התלמוד ומצוטט רבות בקרב פוסקי ההלכה.
+
+Medieval work summarizing the bottom-line legal conclusions that emerge from the Tosafists’ Talmud commentary.
+
+Sections: Comment-Paragraph
+
+Location: Talmud/Bavli/Rishonim on Talmud/Piskei Tosafot/Seder Moed
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna Edition (Segments: 72, License: Public Domain)
+
+
+## Comment 1
+
+###### Piskei Tosafot on Rosh Hashanah 1:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/1:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/1:1)
+
+
+אין לפסול שטר מספק. ד"ה לשטרות: דף ב ע"א
+
+
+
+## Comment 2
+
+###### Piskei Tosafot on Rosh Hashanah 2:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/2:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/2:1)
+
+
+הנותן צדקה כדי שיחיו בניו הויא צדקה. אל תהיו כעבדים כו' היינו בתוהא על הראשונות. ד"ה בשביל: דף ד ע"א
+
+
+
+## Comment 3
+
+###### Piskei Tosafot on Rosh Hashanah 3:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/3:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/3:1)
+
+
+צדקה אינו עובר עד שיעברו שלש רגלים אם לא שהעניים לפנינו. ד"ה צדקות: שם
+
+
+
+## Comment 4
+
+###### Piskei Tosafot on Rosh Hashanah 4:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/4:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/4:1)
+
+
+ביעור מעשרות ערב יום טוב הראשון של פסח של רביעית ושל שביעית כשיגיע עונת מעשרות חייב להפריש ומשהפריש עובר בבל תאחר אף קודם זמן ביעור בכורים מעצרת עד חג יש קריאה ומשם עד חנוכה בלא קריאה. ד"ה ומעשרות: שם
+
+
+
+## Comment 5
+
+###### Piskei Tosafot on Rosh Hashanah 5:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/5:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/5:1)
+
+
+לקט שכחה ופאה יניחם בשדה ואם נטלן עובר וחייב להחזירן. ד"ה לקט: שם ע"ב
+
+
+
+## Comment 6
+
+###### Piskei Tosafot on Rosh Hashanah 6:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/6:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/6:1)
+
+
+פז"ר קש"ב רגל לענין אבילות אם עבר שבעה קודן לרגל בטלה ממנו שלשים ואי ליכא שבעה נוהג שבעה אחר החג. ד"ה פז"ר: שם
+
+
+
+## Comment 7
+
+###### Piskei Tosafot on Rosh Hashanah 7:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/7:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/7:1)
+
+
+לינה דאסור לצאת כל שבעת ימי החג וכן מביאי קרבן טעונין לינה לילה אחת אפילו עופות ומנחות יין לבונה עצים וביכורים. ד"ה מה: דף ה ע"א
+
+
+
+## Comment 8
+
+###### Piskei Tosafot on Rosh Hashanah 8:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/8:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/8:1)
+
+
+בעון נדרים שנודר ואינו משלם אשתו מתה ולא במאחר נדרו. ד"ה אלא: דף ו ע"א
+
+
+
+## Comment 9
+
+###### Piskei Tosafot on Rosh Hashanah 9:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/9:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/9:1)
+
+
+חייבי חטאות ואשמות אין ממשכנין אותן עולות ושלמים ממשכנין אותן כשמתעצל. ד"ה יקריב: שם
+
+
+
+## Comment 10
+
+###### Piskei Tosafot on Rosh Hashanah 10:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/10:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/10:1)
+
+
+תקופות מונין מתשרי ומולד מניסן ומונין שנת תוהו. ד"ה לתקופות: דף ח ע"א
+
+
+
+## Comment 11
+
+###### Piskei Tosafot on Rosh Hashanah 11:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/11:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/11:1)
+
+
+להזכיר דר"ח בראש השנה מה שאומרים ושני שעירים לכפר היינו של ראש השנה ודראש חדש. ד"ה שהחדש: ע"ב
 
 
 
 ## Comment 12
 
-###### Piskei Tosafot on Meilah 12:1
+###### Piskei Tosafot on Rosh Hashanah 12:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/12:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/12:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/12:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/12:1)
 
 
-אברים שפקעו מעל המזבח קודם חצות לא יחזיר ומועלין בהם ולא אחר חצות:
+שנת החמשים עולה לכאן ולכאן. יובל משמט מתחילתו וזמנו של שטר מוכיח עליו. כתובה דאורייתא. ד"ה ולאפוקי: דף ט ע"א
 
 
 
 ## Comment 13
 
-###### Piskei Tosafot on Meilah 13:1
+###### Piskei Tosafot on Rosh Hashanah 13:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/13:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/13:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/13:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/13:1)
 
 
-אין מעילה במחובר לקרקע:
+תאינת שביעית קוצה בסכין ולא בברזל המיוחד לכך. מן המשומר אי אתה בוצר. שומרי ספיחין מודיעין לעולם שהן לעומר וממילא פורשים וגם שומרים מבהמה חיה ועוף. ד"ה וקציר: שם
 
 
 
 ## Comment 14
 
-###### Piskei Tosafot on Meilah 14:1
+###### Piskei Tosafot on Rosh Hashanah 14:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/14:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/14:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/14:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/14:1)
 
 
-אפי' בשנה פשוטה מפ' מנין כמנין ימות החמה:
+תוספת יום הכפורים ושבת משהו. ד"ה ורבי עקיבא: שם
 
 
 
 ## Comment 15
 
-###### Piskei Tosafot on Meilah 15:1
+###### Piskei Tosafot on Rosh Hashanah 15:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/15:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/15:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/15:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/15:1)
 
 
-בשר מן החי אינו מטמא אלא אבר מטמא אפי' בכל שהוא:
+אין מתענין בעצרת ובפורים ובערב יום הכפורים. ד"ה כאילו: ע"ב
 
 
 
 ## Comment 16
 
-###### Piskei Tosafot on Meilah 16:1
+###### Piskei Tosafot on Rosh Hashanah 16:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/16:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/16:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/16:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/16:1)
 
 
-כל שהוא מכמה מינים אין מצטרפין למזון ב' סעודות ולעירוב:
+סיפוק בגפנים שהבריך והוציא זמורה וכן בשנה שניה אינו ערלה כשלא הפסיקן ואם הפסיק חייב. ד"ה מרכיב: שם
 
 
 
 ## Comment 17
 
-###### Piskei Tosafot on Meilah 17:1
+###### Piskei Tosafot on Rosh Hashanah 17:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/17:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/17:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/17:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/17:1)
 
 
-כל ששיעורו בכותבת צריך למעך חלל הכותבת לגרעין. וצ"ע בכזית מלא לוגמיו היינו שיסלקנו למקום אחר ויראה כמלא לוגמיו:
+מותר ליטע ערב שביעית. ד"ה ומותר: שם
 
 
 
 ## Comment 18
 
-###### Piskei Tosafot on Meilah 18:1
+###### Piskei Tosafot on Rosh Hashanah 18:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/18:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/18:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/18:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/18:1)
 
 
-אין היתר מצטרף לאיסור אלא בנבלע בו:
+הנוטע שלשים יום לפני ראש השנה עלתה לו שנה פירות רבעי אסורים עד שיפדם. ד"ה ופירות: דף י ע"א
 
 
 
 ## Comment 19
 
-###### Piskei Tosafot on Meilah 19:1
+###### Piskei Tosafot on Rosh Hashanah 19:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/19:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/19:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/19:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/19:1)
 
 
-צרף המעילה לזמן מרובה אם לא נודע לו בינתים:
+עליית מזלות. ד"ה יום: דף יא ע"ב
 
 
 
 ## Comment 20
 
-###### Piskei Tosafot on Meilah 20:1
+###### Piskei Tosafot on Rosh Hashanah 20:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/20:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/20:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/20:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/20:1)
 
 
-שולח יד בפקדון והגבהו ע"מ לגוזלו חייב:
+לא נגזר על החולה מתי יתרפא ויש להתפלל עליו. גזר דין דרבים נקרע. ד"ה כמאן: דף טז ע"א
 
 
 
 ## Comment 21
 
-###### Piskei Tosafot on Meilah 21:1
+###### Piskei Tosafot on Rosh Hashanah 21:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/21:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/21:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/21:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/21:1)
 
 
-אין מעילה במעות הקדש בידו וסבור שהם שלו ולא נתכוין להוציאם מרשות מי שהן:
+תוקעין בשופר של איל. ד"ה בשופר: שם
 
 
 
 ## Comment 22
 
-###### Piskei Tosafot on Meilah 22:1
+###### Piskei Tosafot on Rosh Hashanah 22:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/22:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/22:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/22:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/22:1)
 
 
-אין מעילה במחובר אם לא שהי' קדוש קודם לכן ושוב בנאן במחובר:
+כשעושה מצוה פעמים אינו עובר בבל תוסיף להכי נוטלין הרבה פעמים ערבה. ד"ה ותוקעים: ע"ב
 
 
 
 ## Comment 23
 
-###### Piskei Tosafot on Meilah 23:1
+###### Piskei Tosafot on Rosh Hashanah 23:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/23:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/23:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/23:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/23:1)
 
 
-בשחיטה הוי תלוש ולבסוף חברו כמחובר ובע"ז הוי תלוש ובהכשר פליגי:
+כשאין תוקעין בראש השנה מפני האונס מריעין בסופה. ד"ה שאין: שם
 
 
 
 ## Comment 24
 
-###### Piskei Tosafot on Meilah 24:1
+###### Piskei Tosafot on Rosh Hashanah 24:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/24:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/24:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/24:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/24:1)
 
 
-כל אדם יכול לפדות הקדש אף אינו ברשותו ואינו שלו:
+אין אדם יכול לכוין תפלתו. ד"ה ועיון: שם
 
 
 
 ## Comment 25
 
-###### Piskei Tosafot on Meilah 25:1
+###### Piskei Tosafot on Rosh Hashanah 25:1
 
-[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/25:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Meilah/r/25:1)
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/25:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/25:1)
 
 
-דבר שיש לו מתירין אפי' באלף לא בטיל אפי' בדרבנן:
+רשעים גמורים נכתבין למיתה וצדיקים לחיים ולפעמים להפך. ד"ה ונחתמין: שם
+
+
+
+## Comment 26
+
+###### Piskei Tosafot on Rosh Hashanah 26:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/26:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/26:1)
+
+
+הרשעים שנידונו בגיהנם עדיין יש דין אחר לזכותם לחיי העולם הבא. ד"ה ליום הדין: שם
+
+
+
+## Comment 27
+
+###### Piskei Tosafot on Rosh Hashanah 27:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/27:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/27:1)
+
+
+משפט רשעים בגיהנם י"ב חדש ג' אינן עולין לאלתר. ד"ה כי: דף יז ע"א
+
+
+
+## Comment 28
+
+###### Piskei Tosafot on Rosh Hashanah 28:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/28:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/28:1)
+
+
+העוסק בתורה כמניח תפילין דמי. קרקפתא דלא מנח תפילין אלא מבזה אותן. יש ירא להניחן משום דבעינן גוף נקי. ד"ה קרקפתא: שם
+
+
+
+## Comment 29
+
+###### Piskei Tosafot on Rosh Hashanah 29:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/29:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/29:1)
+
+
+שלש עשרה מדות. ד"ה שלש: ע"ב
+
+
+
+## Comment 30
+
+###### Piskei Tosafot on Rosh Hashanah 30:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/30:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/30:1)
+
+
+י"ז בתמוז הובקעה העיר בשניה שבעה באב נכנסו גוים להיכל וקלקלו ז' ח' וט' לערב הציתו בו האור ודלק עד סוף י'. ד"ה זה: דף יח ע"ב
+
+
+
+## Comment 31
+
+###### Piskei Tosafot on Rosh Hashanah 31:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/31:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/31:1)
+
+
+ימים כתובים במגילת תענית בהספד מותר לפניהן ואחריהן ולהתענות אסורין ולפניהן ואחריהן בשבתות שרו בתענית. ד"ה אסורין: דף יט ע"א
+
+
+
+## Comment 32
+
+###### Piskei Tosafot on Rosh Hashanah 32:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/32:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/32:1)
+
+
+אדר הראשון מלא והשני חסר. ד"ה אדר: ע"ב
+
+
+
+## Comment 33
+
+###### Piskei Tosafot on Rosh Hashanah 33:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/33:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/33:1)
+
+
+הלבנה בחידושה מתחלת ביום וזורחת מעט בתחלת הלילה ולילה שניה מוספת מעט וכן לעולם עד שנתמלאת לזרוח עד סוף הלילה ומתחסרת והולכת בסופה. מולד זקן היינו שנולד אחר שמונה עשרה שעות. ד"ה חצות: דף כ ע"ב
+
+
+
+## Comment 34
+
+###### Piskei Tosafot on Rosh Hashanah 34:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/34:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/34:1)
+
+
+במקום שלא יגיעו שלוחי בית דין עושין יום הכפורים שני ימים. ד"ז בגמרא: דף כא ע"א
+
+
+
+## Comment 35
+
+###### Piskei Tosafot on Rosh Hashanah 35:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/35:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/35:1)
+
+
+אתם אפילו שוגגין או מזידין היינו כשקבעו בשלשים או בשלשים ואחד. ד"ה לוי איקלע: דף כא ע"א
+
+
+
+## Comment 36
+
+###### Piskei Tosafot on Rosh Hashanah 36:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/36:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/36:1)
+
+
+מברכין על החדש עד שש עשרה. ד"ה כי חזי: שם
+
+
+
+## Comment 37
+
+###### Piskei Tosafot on Rosh Hashanah 37:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/37:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/37:1)
+
+
+סוחרי שביעית שמלקט על מנת לאכול והותיר מותר למכור וכן לוקח על מנת לאכול אבל מלקט על מנת למכור או לוקח בזול למכור ביוקר אסור. ד"ה אלו הן: דף כב ע"א
+
+
+
+## Comment 38
+
+###### Piskei Tosafot on Rosh Hashanah 38:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/38:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/38:1)
+
+
+עדים שראו החדש מחללין השבת וכן עדים המעידים על העדים. ד"ה מחללין: שם
+
+
+
+## Comment 39
+
+###### Piskei Tosafot on Rosh Hashanah 39:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/39:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/39:1)
+
+
+בראש חדש אין רגילין במלאכה והוא יום טוב של נשים שלא נתנו לעגל נזמיהן. ד"ה משום: דף כג ע"א
+
+
+
+## Comment 40
+
+###### Piskei Tosafot on Rosh Hashanah 40:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/40:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/40:1)
+
+
+ערמונים אינן קשטי"ן. ד"ה ערמונים: שם
+
+
+
+## Comment 41
+
+###### Piskei Tosafot on Rosh Hashanah 41:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/41:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/41:1)
+
+
+היוצא חוץ לתחום אין לו אלא ארבע אמות מה שהעיר כארבע אמות היינו במוקפת מחיצות. ד"ה לא היו: ע"ב
+
+
+
+## Comment 42
+
+###### Piskei Tosafot on Rosh Hashanah 42:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/42:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/42:1)
+
+
+מנורה כשאינה באה זהב אינה באה גביעים. ד"ה שפודים: דף כד ע"ב
+
+
+
+## Comment 43
+
+###### Piskei Tosafot on Rosh Hashanah 43:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/43:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/43:1)
+
+
+אין להתיר לעשות צורת אדם. ד"ה חוץ: שם
+
+
+
+## Comment 44
+
+###### Piskei Tosafot on Rosh Hashanah 44:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/44:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/44:1)
+
+
+אמירה לנכרי לא גזור לגבי מצוה צריך ליזהר כשמלוים לנכרים ומחתימים בשעוה ואם הנכרי מביאו מעצמו מותר. ד"ה שאני. שם
+
+
+
+## Comment 45
+
+###### Piskei Tosafot on Rosh Hashanah 45:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/45:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/45:1)
+
+
+צורת חמה ודרקון על האזורין מותרין אפילו בולטין ושאר שמא מותרין אפי' בצורת אדם. (אינו בתוספות):
+
+
+
+## Comment 46
+
+###### Piskei Tosafot on Rosh Hashanah 46:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/46:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/46:1)
+
+
+בתקופת טבת שעות קטנות ובתמוז להפך. ד"ה ראינוהו: שם
+
+
+
+## Comment 47
+
+###### Piskei Tosafot on Rosh Hashanah 47:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/47:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/47:1)
+
+
+בעדות החדש עד הרואה נעשה דיין ולא עד המעיד ובקיום שטרות אפילו עד המעיד ובדיני נפשות כלל לא. ד"ה דרחמנא: דף כו ע"א
+
+
+
+## Comment 48
+
+###### Piskei Tosafot on Rosh Hashanah 48:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/48:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/48:1)
+
+
+יעל שטיינבוק ובערוך פירש היא כבשה נקבה. שופר דוקא כפוף. ד"ה של יעל: ע"ב
+
+
+
+## Comment 49
+
+###### Piskei Tosafot on Rosh Hashanah 49:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/49:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/49:1)
+
+
+נוהגין ששנים קורין בתורה שהחזן מקרא אותו. ד"ה אבל: דף כז ע"א
+
+
+
+## Comment 50
+
+###### Piskei Tosafot on Rosh Hashanah 50:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/50:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/50:1)
+
+
+זה היום תחילת מעשיך היינו שנידון בו. הקליר יסד כרבי אליעזר וכרבי יהושע בבריאת העולם. ד"ה כמאן מצלינן: שם
+
+
+
+## Comment 51
+
+###### Piskei Tosafot on Rosh Hashanah 51:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/51:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/51:1)
+
+
+שופר שנסדק לארכו על פני כולו פסול דגרע מדיבק שני שברים דשם שופר עליהם. ד"ה שופר: שם
+
+
+
+## Comment 52
+
+###### Piskei Tosafot on Rosh Hashanah 52:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/52:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/52:1)
+
+
+ניקב וסתמו במינו וחזר לכמות שהיה תחלה כשר ואפילו עיכב התקיעה קודם שנסתם ואם לא סתמו כלל אפילו עתה מעכב התקיעה כשר. ד"ה ניקב: ע"ב
+
+
+
+## Comment 53
+
+###### Piskei Tosafot on Rosh Hashanah 53:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/53:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/53:1)
+
+
+צפהו זהב במקום הנחת פיו מבפנים כשר. מבחוץ אם נשתנה קולו פסול ובמקום הרחב כשר כיון שיש בלאו הכי שיעור שופר אבל דיבק ב' חתיכות שאין בו שיעור שופר אפילו במינו פסול. ד"ה צפהו זהב: שם
+
+
+
+## Comment 54
+
+###### Piskei Tosafot on Rosh Hashanah 54:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/54:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/54:1)
+
+
+נתן שופר בתוך שופר אם קול חיצון שמע לא יצא שהקול יוצא באויר והיינו שנים ושלשה שופרות. ד"ה אם: שם
+
+
+
+## Comment 55
+
+###### Piskei Tosafot on Rosh Hashanah 55:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/55:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/55:1)
+
+
+אין מחיצות ברזל מפסקת לענות עם הצבור קדושה ויהא שמיה רבא וכל דבר שבקדושה. ד"ה ושמע: שם
+
+
+
+## Comment 56
+
+###### Piskei Tosafot on Rosh Hashanah 56:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/56:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/56:1)
+
+
+בשופר של ע"ז לא יצא ובשל ישראל דאין לה ביטול. ד"ה אמר: דף כח ע"א [ועי' בסוכה (דף לא ב) בתוס' ד"ה באשרה דמשה]:
+
+
+
+## Comment 57
+
+###### Piskei Tosafot on Rosh Hashanah 57:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/57:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/57:1)
+
+
+המודר הנאה מן השופר תוקע בו אפילו אמר הנאת תקיעת שופר עלי. ד"ה המודר: שם
+
+
+
+## Comment 58
+
+###### Piskei Tosafot on Rosh Hashanah 58:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/58:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/58:1)
+
+
+בשמיני ספק שביעי יתבינן בסוכה. ד"ה דלמא. ע"ב
+
+
+
+## Comment 59
+
+###### Piskei Tosafot on Rosh Hashanah 59:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/59:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/59:1)
+
+
+עלה לדוכן פעם אחת ביום (טוב) [שוב] אינו עובר עוד בעשה. ד"ה הכא: שם
+
+
+
+## Comment 60
+
+###### Piskei Tosafot on Rosh Hashanah 60:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/60:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/60:1)
+
+
+אין יובל מפקיע מיד מקדיש לוי כמו מישראל. שביעית משמטת כספים ולא יובל. ד"ה קמ"ל: דף כט ע"א
+
+
+
+## Comment 61
+
+###### Piskei Tosafot on Rosh Hashanah 61:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/61:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/61:1)
+
+
+השומע תקיעה אסור לתקוע עוד בחנם [בשבת]. ד"ה וביבנה: דף ל ע"א
+
+
+
+## Comment 62
+
+###### Piskei Tosafot on Rosh Hashanah 62:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/62:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/62:1)
+
+
+כשיש צורך מקריבין מוסף אחר תמיד הערבים. ד"ה ונתקלקלו: ע"ב
+
+
+
+## Comment 63
+
+###### Piskei Tosafot on Rosh Hashanah 63:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/63:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/63:1)
+
+
+[הזי"ו ל"ך האזינו זכר ירכיבהו וירא לולא כי ידין. ד"ה הזי"ו]: דף לא ע"א
+
+
+
+## Comment 64
+
+###### Piskei Tosafot on Rosh Hashanah 64:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/64:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/64:1)
+
+
+חטאת רובע דינר דחטאת עני אחד משש עשרה דעשיר דכבש בסלע ארבעה דינרים ורובע אחד מי"ו. ד"ה רובע: ע"ב
+
+
+
+## Comment 65
+
+###### Piskei Tosafot on Rosh Hashanah 65:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/65:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/65:1)
+
+
+בזמן הזה יכול לחלל לכתחילה שוה מנה על פרוטה וכן כרם רבעי בזמן הזה. ד"ה ובקש: שם
+
+
+
+## Comment 66
+
+###### Piskei Tosafot on Rosh Hashanah 66:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/66:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/66:1)
+
+
+אנו מסיימין קראי בתורה. פסוקי דכתובים מקדימין לנביאים משום דקדמי לנביאי. ד"ה מתחיל: דף לב ע"א
+
+
+
+## Comment 67
+
+###### Piskei Tosafot on Rosh Hashanah 67:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/67:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/67:1)
+
+
+הנשים מברכות על מצות עשה שהזמן גרמא וכן סומא. אפילו בירך הערב נא חוזר ומברך על התורה. במקום שאין לוי קורא כהן במקומו. ד"ה הא: דף לג ע"א
+
+
+
+## Comment 68
+
+###### Piskei Tosafot on Rosh Hashanah 68:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/68:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/68:1)
+
+
+צריך ליזהר בשברים שלא יאריך. צריך להאריך בתקיעת קשר"ק כשיעור שלשה יבבות ושלשה שברים ובתקיעת תקיעה שברים תקיעה כשיעור שלשה שברים ובקר"ק כשלשה יבבות ויכול להאריך כמו שירצה ואין לחוש אם הוסיף בשברים וריב"א לא פירש כן. נוהגין לתקוע בישיבה ל' קולות שלשה קשר"ק שלשה קש"ק שלשה קר"ק וחוזרין ותוקעין בתפלה. וצ"ע כשמסיימין סדר קשר"ק ומתחילין קש"ק מה צורך באותה תקיעה וכן בתקיעה ראשונה של קר"ק. ד"ה שיעור: ע"ב
+
+
+
+## Comment 69
+
+###### Piskei Tosafot on Rosh Hashanah 69:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/69:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/69:1)
+
+
+שהה לגמור קריאת שמע חוזר לראש וכשאומר זולתות ופיוטין אף שהה מהיכא דקאי עד סופו אין בכך כלום. ד"ה לדידי: דף לד ע"ב
+
+
+
+## Comment 70
+
+###### Piskei Tosafot on Rosh Hashanah 70:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/70:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/70:1)
+
+
+יחיד שלא הזכיר דראש חדש יכוין לבו לתפלת שליח צבור מראש ועד סוף ויוצא ודוקא טעה דטריחא ליה אבל לא התפלל כל עיקר לא. ד"ה כך: שם
+
+
+
+## Comment 71
+
+###### Piskei Tosafot on Rosh Hashanah 71:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/71:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/71:1)
+
+
+אם אמר נעשה ונקריב לפניך אין צריך לומר מקראות דמוסף ור"ת פירש דמלכיות אם לא התחיל אין צריך לומר יותר ודמוסף צריך לומר לעולם ורבינו שמואל פירש דאכולהו קאי כיון שאמר ובתורתך כתוב לאמר שוב א"צ בירושלמי אף על פי ששלחנו לכם סדר מועדות אל תשנו ממנהג אבותיכם. ד"ה אילימא: דף לה ע"א
+
+
+
+## Comment 72
+
+###### Piskei Tosafot on Rosh Hashanah 72:1
+
+[https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/72:1](https://torahapp.org/share/book/Piskei%20Tosafot%20on%20Rosh%20Hashanah/r/72:1)
+
+
+ברכות דראש השנה מתוך שאין רגילין בהן משמיעין קולם וגם יש בהן ברכות ארוכות ומטעה אחד את חבירו לפיכך שליח צבור מוציא הרבים ידי חובתן. [אינו בתוספות]: שם
 
 
 
@@ -66214,1339 +68510,6 @@ Version (He): Vilna Edition (Segments: 6, License: Public Domain)
 
 
 גבי העברת שער פר"ת שדינם שוה שאסורות בתער ומותרין במספרים אבל של בית השחי ושל בית הערוה אסור אפילו במספרים וכן היא מסקנת הרא"ש ואסור אפי' לחתכו בידו כדי להשירו אבל מותר לחככו בבגדו להשירו כתבו הגאונים מי שמגלח כל שיער שבו מראשו ועד רגליו שמותר לו לגלח גם של בית השחי ובית הערוה דכיון שמגלח כל גופו אין זה יפוי אדרבה נוול אלא שלשם רפואה מגלח ומיהו אם כשחופף בשערות כדי להסיר נופלות מאליו אין בכך כלום דדבר זה שאינו מתכוין הוא ואין לומר דהוי פסיק רישיה ואע"ג דע"י החפיפה הן נופלות כיון דאי בעי הוה מצי לחוף מבלי שישרו גם כי חייף כדרכו אין בכך כלום וצ"ע גבי כורך חבלים אחד של צמרו אחד של פשתן בידו דאיתא בשבת פ' במה בהמה דפירש רש"י שם דטעם האיסור הוא מפני שמתחמם בכלאים וסבירא ליה לההוא תנא דבר שאינו מתכוין אסור ואם כן לדידן דקי"ל בכל התורה כולה דבר שאינו מתכוין מותר הכא שרי דהא לאו פסיק רישיה הוא ואי פסיק רישיה הוא לא היה צ"ל דאתיא כמ"ד דבר שאין מתכוין אסור והנה הרי"ף ומיי' פ"י מהל' כלאים וסמג לאוין רס"ב והרא"ש שם והטור י"ד סי' ש' הביאו דבר זה לפסק הלכה ופסקו דכי כרכן וקשרן שאסור לתת החבלים בידו וקשה דהא דבר שאין מתכוין הוא ושרי ואין לומר דס"ל דגבי כלאים דבר שאין מתכוין אסור דהא גבי מוכרי כסות כולהו פסקו דאם אינו מתכוין בחמה מפני החמה ובגשמים מפני גשמים שרי כר"ש ולתרץ קושיא זו דלדידהו הוי האי מלתא פסיק רישיה כי אע"פ שאינו מתכוין לחמום בעל כרחו מתהנה הוא והוי פסיק רישיה אי נמי מיירי דמתכוין לחמום הלכך אסור אבל קשה למה לא הזכירו דבר זה שום אחד מהם כלל ועיקר כי באמת הקושיא עצומה והר"ן ס"ל כדעת הרי"ף הכא דשרי לפי שהוא דבר שאינו מתכוין ואם כך היה דעת הרא"ש לומר שאינו מתכוין מה מאד תקשי בנו הטור י"ד שפסק כאן להדיא לאיסור ולדבר שאינו מתכוין בענין כלאים פסק להיתרא:
-
-
-
----
-
-# Nimukei Yosef on Makkot
-
-נימוקי יוסף על מכות
-
-Link: [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot)
-
-פירוש מהמאה ה-15 של רב יוסף בן דויד חביבא על הלכות הרי"ף
-
-11th-century code that presents practical legal conclusions of talmudic passages and served later authorities as a basis for determining law.
-
-Sections: Daf-Comment
-
-Location: Talmud/Bavli/Rishonim on Talmud/Rif/Commentary/Nimukei Yosef
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna Edition (Segments: 161, License: Public Domain)
-
-
-## Daf 1a
-
-###### Nimukei Yosef on Makkot 1a:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:1)
-
-
-**כיצד העדים וכו'.** מפרש בגמ' [דף ב.] להאי כיצד קאי אדלעיל אסיומא דסנהדרין דתנן בשלהי הנחנקין כל הזוממין מקדימין לאותה מיתה פירוש שרצו לחייב הנדון חוץ מזוממי בת כהן ובועלה שאין נדונין במיתה שלה שהיא שריפה אלא במיתת הבועל וקאמר הכא עוד יש עדים זוממין אחרים שאין מקיימין בהם דין הזמה ממש אלא מלקות וכיצד כגון עדים כהנים שהעידו על מי שהוחזק בכהן שהוא בן גרושה כלומר שנתגרשה אמו קודם שנולד והוא חלל:
-
-
-###### Nimukei Yosef on Makkot 1a:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:2)
-
-
-**אין** אומרים אם הוזמו יעשה זה בן גרושה תחתיו לקיים כאשר זמם ומפרש טעמא בגמרא דאם כן גם זרעו היה נפסל וכתיב ועשיתם לו ולא לזרעו אלא לוקה משום והיה אם בן הכות הרשע ומוכח בגמ' דבכי האי גוונא מיירי האי קרא היכא דלא שייך בעדותן כאשר זמם (או משום לא תענה כו') משמע שאם לא הוזמו היה מועיל עדותם לעשותו חלל שאם לא כן לא היו לוקין:
-
-
-###### Nimukei Yosef on Makkot 1a:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:3)
-
-
-**ובן חלוצה.** חלל מדרבנן:
-
-
-###### Nimukei Yosef on Makkot 1a:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:4)
-
-
-**הרג** את הנפש בשוגג שהוא חייב גלות:
-
-
-###### Nimukei Yosef on Makkot 1a:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:5)
-
-
-**אין אומרים.** לבהאי עדות נמי לא שייך הזמה לומר יגלה זה תחתיו כמו שהיה רוצה לחייבו גלות ומפרש טעמא בגמ' משום דכתיב הוא ינוס משמע מכה נפש הוא שינוס אבל לא זוממיו אלא סופג את הארבעים משום אם בן הכות הרשע:
-
-
-###### Nimukei Yosef on Makkot 1a:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:6)
-
-
-**שגרש את אשתו.** והביאתן האשה לחייב בעל בכתובתה והוזמו וזה אומר לא גרשתיה ואיני חייב בכתובתה:
-
-
-###### Nimukei Yosef on Makkot 1a:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:7)
-
-
-**והלא בין היום וכו'.** כלומר אי אפשר לחייבו בכל הכתובה דבלא עדותן אם ימות או יגרשנה סופו ליתן לה כתובתה אלא אומדים מה שהפסידוהו אם לא הוזמו שהיה צריך לפרעה מעתה ובלא עדותן יכול הבעל למכור זכות שהיה לו בכתובה אם תמות בחייו ועתה שמעידין שגירש אין לו זכות בה כלל ולפי זה האומד ישלמו לו העדים:
-
-
-###### Nimukei Yosef on Makkot 1a:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:8)
-
-
-**גמ' משום דהצדיקו וכו'.** אי והרשיעו והצדיקו קאי אבית לין וצדיק ורשע בבעלי דינין למה הוזכרה כאן צדקת הצדיק וכי בכל מקום שיזכו ב"ד או חייבו יש מלקות אלא ודאי בעלים שהוזמו מיירי לכך אמר והיה אם בן הכות הרשע שיש לדקדק אם הם בני מלקות כגון שאי אפשר לקיים בהו כאשר זמם:
-
-
-###### Nimukei Yosef on Makkot 1a:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:9)
-
-
-**לאו שאין בו מעשה.** לאו דלא תענה דבור בעלמא הוא ואין בו מעשה ויש ספרים דגרסי (עי' תוס' ד' ע"ב ד"ה ורבנן ותוס' סנהדרין י' ע"א ד"ה משום:) ולאו שניתן לאזהרת מיתת ב"ד וכגון לא תעשה מלאכה דחלול שבת לא לקי דלא נאמר ללקות עליו אלא להזהיר שלא יעשה שאם יעבור יענש בב"ד:
-
-
-###### Nimukei Yosef on Makkot 1a:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:10)
-
-
-**תנו רבנן.** אין נעשין בן גרושה וכו'. כדפירש במתני' משום לכתיב ועשיתם לו כאשר זמם לו ולא לזרעו ואם תאמר יפסל הוא ולא זרעו אין זה כאשר זמם שהוא העיד על אותו פלוני כדי לפסול לו ולזרעו:
-
-
-###### Nimukei Yosef on Makkot 1a:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:11)
-
-
-**ואין גולין.** דכתיב הוא ינוס ולא עדיו:
-
-
-###### Nimukei Yosef on Makkot 1a:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:12)
-
-
-**ואין** משלמין את הכופר אם העידו על שורו המועד שהרג את הנפש והוזמו ואמרה תורה אם כופר יושת עליו אין משלמין את הכופר שרצו לחייבו דסבר כופרא כפרה על שהמית את האדם והני עדים זוממין לאו בני כפרה נינהו שהרי שורם לא המית אדם:
-
-
-###### Nimukei Yosef on Makkot 1a:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:13)
-
-
-**ואין נמכרים לעבד עברי.** אם העידו על אדם אחד שגנב ואין לו מה לשלם והיו מחייבין אותו למכור עצמו בגנבתו והוזמו אין נמכרים משום דכתיב ונמכר בגנבתו ולא בזממו אבל אם יש להם צריכים לשלם מה שרצו לחייבו ויש מפרשי' כגון אם העידו על בן חורין שהוא עבד אין נמכרים הם בעבד עברי אלא לוקין:
-
-
-###### Nimukei Yosef on Makkot 1a:14
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:14](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:14)
-
-
-**ואף אין משלמין ע"פ עצמם.** אם הוזמו ולא הספיקו לגבות מהם ובאו לב"ד אחר ואמרו הוזמנו בבית דין פלוני אין משלמין אותו ממון שהעידו בו על פי עצמן:
-
-
-###### Nimukei Yosef on Makkot 1a:15
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:15)
-
-
-**קנס הוא.** כל תשלום עדים זוממין קנס הוא כיון דלא שילם על פיהם כלום דאם שילם לא משלמי דכתיב כאשר זמם ולא כאשר עשה:
-
-
-###### Nimukei Yosef on Makkot 1a:16
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:16](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1a:16)
-
-
-**כיצד שמין וכו'.** מפורש בהלכות ז"ל פירש גאון כך נראין הדברים רב חסדא אמר בבעל אם הוא זקן שהוא קרוב למיתה כמנהג העולם יותר מן הבחורים החולה הוא או בריא היש לו נכסיס הרבה שקרוב בעיניו לגרשה ולתת לה כתובתה היש ביניהם מריבה שקרוב לגרשה אם לאו רב נתן בר אושעיא אמר בחילוף הדברים הללו החולה היא אם בריאה הזקנה היא אם ילדה כי הלוקח מקח כזה בזאת הוא שם אמר רב פפא באשה ובכתובתה מדאמרינן אמר רב פפא ולא אמרינן רב פפא אמר גמרינן דעל טעמיה דרב נתן בר אושעיא הוא דסמיך ופרושי פרשיה או דהוסיף ביה היכי דמי דקאמר שמין באשה כמו שמפורש למעלה:
-
-
-
-## Daf 1b
-
-###### Nimukei Yosef on Makkot 1b:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:1)
-
-
-**ועוד** שמין בכתובתה היש בה הרבה שהלוקח ירחיב לבו לתת לה בה יותר שאם נתאלמנה או נתגרשה הוא לוקח הרבה וממציא עצמו לסכן בממונו או מועט יש בה שאף על פי שתתאלמן או תתגרש אין שם דבר הרבה עד כאן והרא"ש ז"ל פירשה על דרך המשנה הסמוכה לה כמה אדם רוצה ליתן ויהיו בידו אלף זוז וכו' הכא נמי שמין כמה אדם נותן בכתובתה של זו שחייבוהו ליתן מיד שתשאר בידו על אלמנות וגירושין או שמא לא יצטרך לפרעה לעולם כי שמא תמות בחייו ויירשנה בין נכסי מלוג או נכסי צאן ברזל ותוספת כל מה שבאו להפסידו ובעי עלה כיצד שמין בשלמא סיפא השומא ידועה בין שלשים יום ובין שנים עשר חדש אבל כאן איך ישומו זמן מיתה וגירושין ואמר רב חסדא דשמין בבעל אם הוא ילד או זקן או בריא או חלש דבזה נותן הלוקח עיניו וכן לענין גירושין אם ותרן וקפדן הוא שיגרשנה או סבלן ולא יגרשנה ורב נתן סבר דבאשה נותן הלוקח עיניו אם יולדת בצער או קנטרנית שאין הבעל יכול לסובלה ורב פפא סבר כרב נתן דשמין באשה וגם בקרקע המיוחד לכתובתה אם היא עידית או זיבורית דבזה נותן הלוקח עיניו ומה שפירש רב אלפסי ז"ל בכתובתה אם היא מועטת או מרובה אין זה נכון להיינו מתני' כמה אדם רוצה ליתן בכתובתה של זו והיינו לפי גודלה ולפי קטנה והלכתא כרב פפא עד כאן:
-
-
-###### Nimukei Yosef on Makkot 1b:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:2)
-
-
-**מתני' מעידין אנו .** כלומר על מנת כן הלוהו שיפרעם לו מכאן ועד שלשים יום:
-
-
-###### Nimukei Yosef on Makkot 1b:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:3)
-
-
-**והוא אומר וכו'.** שהלוה עצמו מודה שהוא חייב האלף זוז אלא שאומר שאין לו ליתנם על [עשר] שנה ונמצאו עדים זוממין אומדין ההפסד שהיה ללוה בהקדמה זו וכך ישלמו:
-
-
-###### Nimukei Yosef on Makkot 1b:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:4)
-
-
-**גמ'** אינו רשאי לתבעו תוך שלשים יום דסתם הלואה שלשים יום ומיהו נאמן לומר תוך שלשים יום פרעתי שאין זה ממש כקובע זמן לחבירו שאינו נאמן לומר פרעתי תוך זמנו כדאיתא פ"ק דב"ב (דף ה.) וכתב ר"ת ז"ל דהוא הדין סתם שאלה ל' יום מיהו לא משמע הכי בפ' שואל (דף קמח.) גבי הא דאמרי' השאילני לא אתי למיכתב הלויני אתי למכתב ופי' רבינו שלמה יצחקי דהלויני לזמן מרובה דקי"ל במס' מכות (דף ג:) סתם הלואה ל' יום אלמא דסתם שאלה אינה כך וכן נמי משמע באבל רבתי גבי המשאיל לחבירו חלוק לילך לבית האבל אינו רשאי ליטלו עד שיצאו ימי האבל וברגל עד שיצאו ימי הרגל ולמשתה עד שיצאו ימי המשתה משמע הא שאלו סתם אפילו קודם שיצאו ימי הרגל וימי המשתה נוטלו:
-
-
-###### Nimukei Yosef on Makkot 1b:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:5)
-
-
-**מתני' שלא השם.** דלוקין משום לא תענה ומשלמין משום כאשר זמם:
-
-
-###### Nimukei Yosef on Makkot 1b:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:6)
-
-
-**וחכ"א.** מפרש טעמא בגמ' בסמוך:
-
-
-###### Nimukei Yosef on Makkot 1b:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:7)
-
-
-**גמ' שתי רשעיות.** וטעמא דמשלם ואינו לוקה ולא איפכא משום דילפי רבנן מחובל בחבירו דאיכא ממון חמשה דברים ומלקות משום לא יוסיף וקא ילפינן מקרא דמשלם ואינו לוקה כדאיתא בכתובות (דף לב:):
-
-
-###### Nimukei Yosef on Makkot 1b:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:8)
-
-
-**מתני' משלשין ביניהם.** כלומר זה יתן מנה וזה יתן מנה כמו שרצו להפסידו ואיכא אשר זמם:
-
-
-###### Nimukei Yosef on Makkot 1b:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:9)
-
-
-**ואין משלשין במכות.** שאם ילקה זה חצי מלקות וזה חצי לא מקיים כאשר זמם שכל אחד רוצה לחייבו מלקות ארבעים ואין ראוי לצרף חצי מלקות של זה עם חצי מלקות של זה שהרי הם שני גופים אבל הממון הרי בא הכל ליד מי שהעידו עליו א"נ דילפינן מלקות ממיתה שאם הוזמו שניהם נהרגים אף במלקות שניהם לוקין:
-
-
-###### Nimukei Yosef on Makkot 1b:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:10)
-
-
-**מתני' עד שיוזמו בעצמן.** כלומר עד שיוזמו גוף העדים עצמן:
-
-
-###### Nimukei Yosef on Makkot 1b:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:11)
-
-
-**כיצד וכו'.** אין אלו זוממין. ומ"מ הכחשה הויא והרוצח פטור והם אין נהרגין:
-
-
-###### Nimukei Yosef on Makkot 1b:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:12)
-
-
-**עמנו הייתם במקום פלוני.** רחוק מאותו מקום שאתם אומרים יותר ממהלך יום זו היא הזמה בגוף העדים לא בענין המעשה:
-
-
-###### Nimukei Yosef on Makkot 1b:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/1b:13)
-
-
-**גמ' לגמלא פרחא.** כלומר אע"פ שיש שם בין מקום למקום יותר מכדי מהלך יום לא חיישינן שמא הלכו בגמל פורח שהולך במרוצה ולא יהו מוזמין שאין לנו לשער אלא בדבר מצוי לכל והם מוזמין:
-
-
-
-## Daf 2a
-
-###### Nimukei Yosef on Makkot 2a:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:1)
-
-
-**מתני' כתוב בהלכות הא מתני' חזינן בה פירושא לרבוותא דלא דייק דקסליק אדעתייהו דהא דקתני באו אחרים והזימום וכו'.** הרי למדנו דבאו אחרים והזימום ר"ל זאת הכת המזמת את הראשונה הזימה כל כיתות העדים הבאים להעיד על עדות זו כולן יהרגו כל אותן הכתות יהרגו על פי אותן ב' המזימין אותם:
-
-
-###### Nimukei Yosef on Makkot 2a:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:2)
-
-
-**איסטסיס היא זו.** כלומר וכי יורה של איסטיס היא זו. שכל הנוגע בה יצטבע מן הצבע וה"נ איך אפשר שכל אלו הכתות היו עמהן במקום פלוני וכי כ"ע גבייהו קיימי:
-
-
-###### Nimukei Yosef on Makkot 2a:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:3)
-
-
-**אלא אינה נהרגת וכו'.** כלומר לא נאמין אותה כת המזמת ואלא על כת ראשונה בלבד:
-
-
-###### Nimukei Yosef on Makkot 2a:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:4)
-
-
-**גמ' ואשתקור.** שהוכחשו ולא כוונו עדותם:
-
-
-###### Nimukei Yosef on Makkot 2a:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:5)
-
-
-**הוחזקה זו.** להביא עלי שקר ולא נקבל ממנה אף אם הביא עדים אחרים:
-
-
-###### Nimukei Yosef on Makkot 2a:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:6)
-
-
-**כל ישראל מי הוחזקו.** הלכך יש לנו לקבל אותם שלא הוחזקו שקרנים:
-
-
-###### Nimukei Yosef on Makkot 2a:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:7)
-
-
-**מתני' עד שיגמור הדין.** אותו שהעידו עליו להריגה על פיהם:
-
-
-###### Nimukei Yosef on Makkot 2a:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:8)
-
-
-**משום דכתיב נפש בנפש.** כדאיתא בגמ':
-
-
-###### Nimukei Yosef on Makkot 2a:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:9)
-
-
-**א"כ למה נאמר נפש תחת נפש.** לדברי חכמים:
-
-
-###### Nimukei Yosef on Makkot 2a:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:10)
-
-
-**יכול משקבלו ב"ד עדותן.** של עדים והוזמו יהרגו אע"פ שלא נגמר דינו של אותו שהעידו עליו:
-
-
-###### Nimukei Yosef on Makkot 2a:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:11)
-
-
-**ת"ל נפש תחת נפש.** שהגיעוהו על כדי להיות נדון בנפשו:
-
-
-###### Nimukei Yosef on Makkot 2a:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2a:12)
-
-
-**מה ג' מזימין שנים.** דהא רובא נינהו:
-
-
-
-## Daf 2b
-
-###### Nimukei Yosef on Makkot 2b:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:1)
-
-
-**ומנין שאפי' ק'.** ששנים מזימין אותם:
-
-
-###### Nimukei Yosef on Makkot 2b:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:2)
-
-
-**ת"ל עדים.** לומר אפי' ק' אין להם אלא דין ב' עדים:
-
-
-###### Nimukei Yosef on Makkot 2b:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:3)
-
-
-**עד שיזומו שניהם.** דאין קרוי עדות בפחות מב':
-
-
-###### Nimukei Yosef on Makkot 2b:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:4)
-
-
-**עד שיזומו שלשתן.** דלא תימא כיון שהוזמו השנים שהם עיקר העדות סגי קמ"ל דלא:
-
-
-###### Nimukei Yosef on Makkot 2b:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:5)
-
-
-**גמ' אמר רבא.** הא דאמרינן דאפי' מאה חשובין כב' ועד שיזומו כולם דוקא שהעיד כל אחד בתוך כדי דיבור של חבירו דהיינו כדי שאלת תלמיד לרב אבל אם יש הפסק יותר בין זה לזה לא הוי עדות אחד וכל מי שהעיד עד אותו הפסק חושבין אותו עדות אחת מכאן ואילך חושבין אותו עדות אחרת ואם הוזמו העדים הראשונים נהרגין אע"פ שלא הוזמו עדות האחרת:
-
-
-###### Nimukei Yosef on Makkot 2b:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:6)
-
-
-**מתני' לא בא הג' להקל.** השלישי אינו יכול לומר כבר העידו השנים ונתקיים העדות בהם ושאפילו הוזם לא ישלם אלא אע"פ שלא היה צריך אם העיד תוך כדי דבור דינו להתחייב אם הוזם כיוצא באלו וריב"א מפרש דר"ע חולק על ר"ש ומפרש כך לא בא הג' להקל עליו ולומר שלא יזומו עד שיזומו כולם אלא להחמיר עליו ולומר שנהרג מיהא כשניזם אבל אם הוזמו ב' הראשונים נהרגין אע"פ שלא הוזם השלישי ועוד פירש הר"י בן גיאות דאם הוזמו השנים אע"פ שלא הוזם הג' נעשו כולם זוממין וענש הכתוב השלישי שנטפל לשנים שעברו והעידו שקר כיוצא בהן אלמא שהב' הוזמו ולא השלישי דאילו הוזם הג' גם הוא היה נקרא עובר עבירה והרי נעשה לין ג' כדין הב' בטפולו להם לא בהזמתו ומ"מ אף לפי זה הלכה כר"ש דת"ק אית ליה דר"ש וה"ל ר"ע יחיד:
-
-
-###### Nimukei Yosef on Makkot 2b:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:7)
-
-
-**מה שנים נמצא אחד וכו'.** י"ל שהוא סיום ר"ע דגם לענין זה הוקש השלישי לשנים או שנאו מפני מחלוקת ר"י ור':
-
-
-###### Nimukei Yosef on Makkot 2b:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:8)
-
-
-**בד"א וכו'.** בד"א שאם נמצא א' מהם קרוב או פסול עדותן בטלה ואפילו הם ק' בדיני נפשות:
-
-
-###### Nimukei Yosef on Makkot 2b:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:9)
-
-
-**תתקיים עדות בשאר.** ואפילו התרו בהם ואמרו לאסהודי אתינן אינן נפסלים הכשרים בשביל הפסולין ורבי פליג ואמר דלא שנו [אלא] בזמן שהתרה בהם שגלו את דעת העדים אם באו לראות או להעיד כדמפרש בגמרא ואמרו לאסהודי אתינא ובכי האי אפילו בדיני ממונות פסול:
-
-
-###### Nimukei Yosef on Makkot 2b:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:10)
-
-
-**שלא התרו בהם.** היינו דאתו למחזי ולא לאסהודי אפילו בדיני נפשות לא פסילי וי"מ בזמן שהתרו בהם כשהתרו כל העדים בנדון ודאי להעיד באו והם כולם עדות אחת ומתבטלת בעדות הפסולין אבל אם לא התרו בהם [לא] [בדפו"י הגי' או בדיני ממונות] ובדיני ממונות דלא שייך התראה יתברר ע"פ העדים אם הם עדות אחת או לא וכדאיתא בגמרא:
-
-
-###### Nimukei Yosef on Makkot 2b:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:11)
-
-
-**מה יעשו.** כלומר דא"כ מה יעשו והדין נותן שאין העדות פסולה דאי לא תימא הכי מה יעשו ב' אחין ואחד עמהם שראו באחד וכו' ואחד מן האחין לא הלך להעיד אלא לראות מה היה הדבר וכי מפני שהיה אחד מהם פסול בראיה תבטל עדות השאר שכוונו להעיד:
-
-
-###### Nimukei Yosef on Makkot 2b:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:12)
-
-
-**גמ'** זה לשון ההלכות וחזינן לגאון דקאמר ה"מ בעדות על פה אבל שטר שיש בו שלשה עדים ב' מהם קרובים זה לזה אם לא נודע בעדות ברורה שישבו שלשתן להעיד וכתבו עדותם זה בפני זה דדמי כמאן דאמרי למסהד אתינן לא מבטלינן לשטרא מספק אלא תתקיים העדות בשאר דאמרינן דלמא חד שבק רווחא למאן דקשיש מיניה ובא זה הקרוב וחתם שלא מדעת חברו:
-
-
-###### Nimukei Yosef on Makkot 2b:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:13)
-
-
-**ירושלמי פירש ההלכה.** היכי אמרינן להו. כשלא התרו בנדון או בדיני ממונות לאין שם התראה והם רבים במה יתברר אם היא עדות אחת ומתבטל בעדות הקרובים או לא:
-
-
-###### Nimukei Yosef on Makkot 2b:14
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:14](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:14)
-
-
-**למחזי אתיתו וכו'.** שואלין אותם שאם יאמרו כווננו לראות בעלמא לא נעשית עדות אחת ואינה מתבטלת בעדות הקרובים ואם אמרו מתחלה היתה כוונתנו לראות כדי להעיד עדותן בטלה ופר"י דוקא שהעידו כבר בבית דין והרמ"ה ז"ל כתב דהא דאמרינן אי למחזי אתו עדותם כשרה דוקא דלא אסהידו בהדי הדדי בבית דין בתוך כדי דבור אבל אם העידו כל אחד בתוך כדי דבור של חבירו עדותן בטלה דעיקר עדות בשעת הבאה הוא:
-
-
-###### Nimukei Yosef on Makkot 2b:15
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:15)
-
-
-**הלכה כרבי יוסי.** דאמר דדיני ממונות אפילו כוונו הפסולים להעיד עם הכשרים תתקיים העדות בשאר:
-
-
-###### Nimukei Yosef on Makkot 2b:16
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:16](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:16)
-
-
-**הלכה כר'.** דכשבאו להעיד דיני ממונות ודיני נפשות דין אחד להם והלכה כרבי דר"נ פסק כוותיה:
-
-
-###### Nimukei Yosef on Makkot 2b:17
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:17](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:17)
-
-
-**וחזינן לגאון דקאמר וכו'.** וכ"כ ר"ח ז"ל וכ' הרמב"ן ז"ל וכל שכן לב' אחרונים שנמצאו קרובין או פסולין שהוא כשר דאמר בתר הכי אתי הנך וחתמי ואין דעת התוספות כן אלא לעולם צריך שיהו ב' האחרונים כשרים ובפרק גט פשוט היא בארוכה:
-
-
-###### Nimukei Yosef on Makkot 2b:18
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:18](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/2b:18)
-
-
-**בתשובה** לרי"ף ז"ל לב' החתומים בשטר והאחד קרוב והשני רחוק וזכור לעדות ושניהן באו להעיד אלא שלא היה מכיר בקורבתו והכשיר עדותו של שני וחייבו שבועה על פיו ובלבד שלא יהא רגיל בו ונאמן לומר שלא ידע בקורבתו כשם שנאמן לומר למחזי אתינא כן כתב הרמב"ן ז"ל והביא ראיה לדבריו מן התוספתא וכתב בהלכות גדולות קאמרי רבנן דשטרא דחתימי עליה סהדי ואשתכח חד פסול נהי לממונא לא מפקינן אפומיה אבל משבעינן ליה אפומא דהאי עד כשר והאי דלא מפסיל עד כשר בצרופו של פסול דאמרינן רווחא שבק למאן דקשיש מיניה ואתא פסול וחתים ומ"מ משמע מתוך לשונו דדוקא [לא] נפסל הכשר במה שנמצא חתום עם הפסול אבל אם העידו יחד בב"ד נתבטל גם עדות הכשר ויש מן המפרשים ז"ל שכתב יראה שאם הזמין המלוה עדים כשרים ועמדו שם פסולים אף אם כוונו להעיד ובאו לב"ד להעיד לא נתבטל עדות הכשרים דכיון דייחד את עדיו לאו כל כמינייהו להפסיד לזה ממונו דהא דקאמר תלמודא דשיילינן להו אי לאסהודי אי למחזי היינו בדבר הנעשה בפי רוב עם בלא הזמנת עדים ובאים כולם להעיד אבל המזמין עדיו והוציא כל האחרים מן העדות לאו כל כמינייהו לבטל העדות וכן כשאדם צריך לעדות ומצוה להחרים שכל מי שיודע דו עדות שיבא ויעיל ובאו בערבוביא והעידו כשרים ופסולין ראיתי רבותי דנין שלא נתבטלה עדות הכשרים שלא היתה כוונתו אלא בראויים להעיד ע"כ וכן דעת הרא"ש ז"ל:
-
-
-
-## Daf 3a
-
-###### Nimukei Yosef on Makkot 3a:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:1)
-
-
-**הירושלמי שכתבנו ר' יוחנן אמר פסול.** דס"ל לא פלגינן דבורא ולא נאמין אותם אפי' לגבי אותו מקבל מתנה שהוא רחוק להם:
-
-
-###### Nimukei Yosef on Makkot 3a:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:2)
-
-
-**מה שנים נמצא אחד מהם קרוב וכו'.** כלומר וכמו שאנו מחמירים בעדות על פה לפסול הכשרים מפני שהיו במעמד אחד עם הפסולים ה"נ כיון שנתכוון לשמוע העדות לקרובו מקבל מתנה כמו לרחוק ראוי לפסול דכיון שבטל מקצת העדות בטלה כולה ונראה כי הרב ז"ל פוסק כר' יוחנן דלא פלגינן דבורא וכן פסק ר"ח ז"ל. ורבינו אפרים פסק כר"ל דפלגינן דבורא דהכי ס"ל לרבא במסכת גיטין (דף ח:) גבי עבד שהביא גיטו וכתוב בו עצמך ונכסי קנויין לך וכו' דמסיק רבא אחד זה ואחד זה עצמו קנה נכסים לא קנה דפלגינן דיבורא והאי ירושלמי נמי מייתי ליה עלה דהך ברייתא [התם] (בפ"ק דגיטין הלכה א) דקאמר אתיא כהדא כתב כל נכסיו לשני בני אדם כאחד וכו' וכן כתב רבינו האי גאון ז"ל בתשובה על שטר צוואה שאחד מן העדים קרוב לאחד מן היורשין והכשיר לרחוקים לבתרי גופי דברי הכל פלגינן דיבורא וכן כתב הרמב"ן ז"ל אהך דקאמר לקמן [ד' ז.] ואי ליתיה ללוה לאו בתר ערבא אזיל ודוקא מהאי טעמא הא לאו הכי כשרים אלמא כתב נכסיו לשני בני אדם והעדים קרובים לזה ורחוקים לזה כשרים להעיד לרחוק:
-
-
-###### Nimukei Yosef on Makkot 3a:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:3)
-
-
-**תרי גיסי.** בעלי שתי אחיות:
-
-
-###### Nimukei Yosef on Makkot 3a:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:4)
-
-
-**במזוייף מחוכו.** כשעדי השטר קרובין זה לזה או פסולין:
-
-
-###### Nimukei Yosef on Makkot 3a:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:5)
-
-
-**שהוא פסול.** ואפי' יש עדים כשרים שמסרו לו בפניהם אינו מועיל:
-
-
-###### Nimukei Yosef on Makkot 3a:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:6)
-
-
-**מתני' היו שנים רואין אותו.** היו ב' עדים רואין לאחד הורג נפש מחלון וכו':
-
-
-###### Nimukei Yosef on Makkot 3a:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:7)
-
-
-**ואחד מתרה.** וראו נמי לא' מתרה בהורג באמצע שני החלונות:
-
-
-###### Nimukei Yosef on Makkot 3a:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:8)
-
-
-**הרי אלו עדות אחד.** לענין זה שאם נמצא א' מהן קרוב או פסול שבטל כל העדות ואינן נזומין עד שיזומו כולן:
-
-
-###### Nimukei Yosef on Makkot 3a:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:9)
-
-
-**לפיכך אם נמצאה כת אחת מהן זוממת.** כיון שהן ב' עדיות הוא והן נהרגין ההורג נהרג בעדות כת שניה שלא הוזמה והכת שהוזמה נמי נהרגת ע"פ המזימים:
-
-
-###### Nimukei Yosef on Makkot 3a:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:10)
-
-
-**והשניה פטורה.** אם הוזמה הכת שניה אחר שנהרג הרוצח פטורה היא דכיון שנהרג ההורג על פיהם שוב אין נהרגין דקי"ל [דף ה:] לא הרגו נהרגין הרגו אין נהרגין דכתיב כאשר זמם לעשות ולא כאשר עשה וה"מ דבעינן רואין זה את זה בדיני נפשות אבל בדיני ממונות קי"ל כר' יהושע בן קרחה דאפילו הלואה אחר הלואה מצטרפין כגון זה אומר בפני הלוהו מנה ואחד אומר בפני הלוהו מנה וזה לא ראה של זה דמ"מ תרוייהו מסהדי דחייב ליה חד מנה כדאיתא בשלהי פרק זה בורר בסנהדרין [דף ל.] כ"ש כשראו שניהם ההלואה ביחד זה מחלון זה וזה מחלון זה וש"מ מהכא יליף לה ר' יהושע מדחזינן בגמ' דהכשיר קרא עדות מיוחדת בממון:
-
-
-###### Nimukei Yosef on Makkot 3a:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:11)
-
-
-**גמ' עדות מיוחדת.** כגון שראו ההלואה אחד מחלון זה ואחד מחלון זה ולא היו רואין זה את זה ובדיני נפשות הוא דלא. כלומר בדיני נפשות הוא שצריכין כל העדים שיראו עושה העבירה כא':
-
-
-###### Nimukei Yosef on Makkot 3a:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:12)
-
-
-**אבל בדיני ממונות.** אע"פ שראו זה אחר זה מצטרפין:
-
-
-###### Nimukei Yosef on Makkot 3a:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:13)
-
-
-**מתני' אינו נהרג.** פליג אתנא קמא דאמר ואחד מתרה בו באמצע דמשמע דלא בעיא שאותם המעידים עליו בב"ד יתרו בו אלא אדם אחר אם התרה בו יהרג:
-
-
-###### Nimukei Yosef on Makkot 3a:14
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:14](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:14)
-
-
-**ע"פ שנים.** יקום כלומר שיהא הדבר כולו שהוא העדות והתראה קם על פי שנים העדים:
-
-
-###### Nimukei Yosef on Makkot 3a:15
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:15)
-
-
-**ד"א** מפי תורגמן שמא יחליף התורגמן בלשון העדות ועוד כשישמעו הם מפי העדים יתכן להם לחקור אותם יותר:
-
-
-###### Nimukei Yosef on Makkot 3a:16
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:16](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:16)
-
-
-**גמ' לעוזי.** לשון עלגים מלשון עם לועז:
-
-
-###### Nimukei Yosef on Makkot 3a:17
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:17](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:17)
-
-
-**ידע מאי דהוו אמרי.** מבין היה לשונם ומכוין טענותיהם אבל לא היה מהיר בלשון כדי להשיבם והעמיד מליץ להשיב להם מה שרבא חוקר אותם:
-
-
-###### Nimukei Yosef on Makkot 3a:18
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:18](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:18)
-
-
-**אלעא וטוביה.** פי' רש"י ז"ל דעדי הלואה היו והלוה והערב לא היו מודים בה:
-
-
-###### Nimukei Yosef on Makkot 3a:19
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:19](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:19)
-
-
-**רחיקי נינהו.** ויכולין לחייב הלוה בעדותן ויפרע למלוה:
-
-
-###### Nimukei Yosef on Makkot 3a:20
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:20](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:20)
-
-
-**לאו בתר ערבא אזיל.** כלומר וה"ל כאילו נכתב השטר על הלוה ועל הערב וכיון שפסולין לערב מפני קורבה פסולין גם ללוה והראב"ד ז"ל כתב שטענותיהם על עסקי פרעון שהלוה והערב היו מודים בהלואה או שיש עדים אחרים כשרים על ההלואה אלא שאומר לוה למלוה פרעתיך ובטענה זו נפטר הערב והביא המלוה אלו העדים שהודה לו היום בפניהם שלא פרע ונמצא הערב מתחייב:
-
-
-###### Nimukei Yosef on Makkot 3a:21
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:21](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:21)
-
-
-**משיראו כמנאפים.** משיראו אותם העדים דבוקים זע"ז כדרך כל בועל הרי אלו נהרגין בראיה זו ואין זוקקין לראות שהערה בה והכניס כמכחול בשפופרת:
-
-
-###### Nimukei Yosef on Makkot 3a:22
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:22](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:22)
-
-
-**הדרן** עלך כיצד העדים
-
-
-###### Nimukei Yosef on Makkot 3a:23
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:23](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:23)
-
-
-**אלו הן הגולין.** כלומר הגולין ממקומם לעיר מקלט כשהרג בשוגג:
-
-
-###### Nimukei Yosef on Makkot 3a:24
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:24](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3a:24)
-
-
-**וחי.** (אחיך) והתורה חיים היא דכתיב כי היא חייך ואורך ימיך כי חיים הם למוצאיהם ואע"פ שיש בעיר מקלט רב אחר שילמדנו אפ"ה אותו שרגיל עמו עדיף טפי לפי שלא מן הכל אדם זוכה ללמוד:
-
-
-
-## Daf 3b
-
-###### Nimukei Yosef on Makkot 3b:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:1)
-
-
-**מכאן שלא ישנה וכו'.** שמא יזדמן לו שיהרוג כיון שאינו זהיר ויצטרך רבו לגלות עמו:
-
-
-###### Nimukei Yosef on Makkot 3b:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:2)
-
-
-**הדרן** עלך אלו הן הגולין
-
-
-###### Nimukei Yosef on Makkot 3b:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:3)
-
-
-**אלו** הן הלוקין הבא על אחותו ועל אחות אביו ועל אחות אמו ועל אחות אשתו ועל אשת אחיו ועל אשת אחי אביו ועל הנדה אלמנה לכ"ג גרושה וחלוצה לכהן הדיוט ממזרת ונתינה לישראל בת ישראל לנתין וממזר אלמנה וגרושה חייבים משום ב' שמות גרושה וחלוצה אינם חייבים אלא משום שם אחד בלבד:
-
-
-###### Nimukei Yosef on Makkot 3b:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:4)
-
-
-**הנוטל** האם על הבנים רבי יהודה אומר לוקה ואינו משלח וחכמים אומרים משלח ואינו לוקה זה הכלל כל מצות עשה שיש בה קום עשה אין חייבין עליו:
-
-
-###### Nimukei Yosef on Makkot 3b:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:5)
-
-
-**ואינו משלח.** דסבר שלח תשלח מעיקרא משמע קודם שיקח:
-
-
-###### Nimukei Yosef on Makkot 3b:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:6)
-
-
-**משלח ואינו לוקה.** והלכה כחכמים הלכך אם נטל אם מעל הבנים ישלחנה ויפטר ממלקות או מאיסור שעשה כגון האידנא דליכא מלקות:
-
-
-###### Nimukei Yosef on Makkot 3b:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:7)
-
-
-**גמ' שיש בה קום עשה.** כגון שילוח הקן:
-
-
-###### Nimukei Yosef on Makkot 3b:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:8)
-
-
-**קיים עשה שבה.** כגון ששלחה אחר שלקח:
-
-
-###### Nimukei Yosef on Makkot 3b:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:9)
-
-
-**בטל עשה שבה.** כלומר בטלו בידים בענין שלא יכול לקיימו עוד כגון ששחטה חייב מלקות:
-
-
-###### Nimukei Yosef on Makkot 3b:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:10)
-
-
-**מאי קאמרת.** כלומר דבריך סותרים זה את זה לרישא משמע שלא שלחה אפי' מתה מאליה חייב והדר תני בטל דוקא חייב הא מתה פטור:
-
-
-###### Nimukei Yosef on Makkot 3b:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:11)
-
-
-**הני קיימו ולא קיימו פי' בהלכות.** כלומר אע"פ שלא בטלה לעשה כיון שלא קיים לוקה על לא תעשה ע"כ כלומר תפוס רישא דוקא דאם לא קיימו חייב ורש"י גורס בדברי רבי יוחנן תני בטלו ולא בטלו דכל זמן שלא בטל העשה אע"פ שהתרו בו ב"ד לקיימו ולא קיימו עדיין יש לו תקנה לתקן הלאו אבל לגירסת הרי"ף ז"ל מיד כשהתרו בו ב"ד לתקן הלאו ולא תיקן שוב אין לו תקנה לתקן אותו ולוקה:
-
-
-###### Nimukei Yosef on Makkot 3b:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:12)
-
-
-**אמרינן** בגמרא [דף טז:] המשהה נקביו והשותה בקרנא דאומנא עובר משום אל תשקצו את נפשותיכם:
-
-
-###### Nimukei Yosef on Makkot 3b:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:13)
-
-
-**מתני' הקורח קרחה בראשו.** תולש בידו שער ראשו או זקנו על מת. ומקיף ומשחית אף שלא על מת ומקיף נקרא המשחית ומגלח צדעיו בתער ומשוה אותן לאחורי אזנו ולמצחו שאין שם שער דכתיב לא תקיפו פאת ראשכם:
-
-
-###### Nimukei Yosef on Makkot 3b:14
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:14](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:14)
-
-
-**ומשחית את פאת זקנו.** משום דכתיב את פאת זקנך ולקמן מפרש מקום הפאות:
-
-
-###### Nimukei Yosef on Makkot 3b:15
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:15)
-
-
-**והשורט שריטה אחת.** ששורט בצפרני ידיו בפניו או בשאר בשרו או בכלי ופי' הרמ"ה ז"ל דחייב תרתי משום ושרט לנפש ומשום לא תתגודדו וגדידה ושריטה אחת:
-
-
-###### Nimukei Yosef on Makkot 3b:16
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:16](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:16)
-
-
-**חייב על כל אחה ואחת.** דכתיב לנפש לחייב על כל נפש ונפש ומדכתיב ושרט ולא כתיב לא תשרטו לחייב על כל שרט ושרט:
-
-
-###### Nimukei Yosef on Makkot 3b:17
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:17](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:17)
-
-
-**אחת מכאן.** דיש ב' פאות לראש והם במקום שני צדעיו ופאה לשון סוף וקצה הוא:
-
-
-###### Nimukei Yosef on Makkot 3b:18
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:18](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:18)
-
-
-**שתים מכאן.** בכל לחי יש ב' עצמות וכל עצם איקרי פאה:
-
-
-###### Nimukei Yosef on Makkot 3b:19
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:19](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:19)
-
-
-**ואחד** מלמטה בשבולת הזקן למטה והוא עצם ה' והיא פאה:
-
-
-###### Nimukei Yosef on Makkot 3b:20
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:20](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:20)
-
-
-**אינו חייב אלא אחת.** כיון לנכתבו בלאו אחד:
-
-
-###### Nimukei Yosef on Makkot 3b:21
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:21](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:21)
-
-
-**על שיטלנו בתער.** דכתיב ולא תשחית אבל במספרים מותר דלית בהו השחתה שהרי ניכר שם השער כדמפרש בגמ':
-
-
-###### Nimukei Yosef on Makkot 3b:22
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:22](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:22)
-
-
-**אפי' לקטו.** כיון שמעבירים שרש השער מיקרי השחתה:
-
-
-###### Nimukei Yosef on Makkot 3b:23
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:23](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:23)
-
-
-**מלקט.** כלי הספרים שמלקטין בו השערות הדקות:
-
-
-###### Nimukei Yosef on Makkot 3b:24
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:24](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:24)
-
-
-**ורהיטני.** הוא דוגמתו ועל שם שהוא רץ בגלוחו וקל נקרא כך כדמתרגם וירץ ורהט:
-
-
-###### Nimukei Yosef on Makkot 3b:25
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:25](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/3b:25)
-
-
-**גמ' ת"ל קרחה וכו'.** מוקי לה בגמ' בחדא התראה וכגון דסך חמש אצבעותיו [נשא] וקרח חמש קרחות בבת אחת על מת אחד דאי בזה אחר זה והתראה לכל אחת פשיטא דחייב על כל אחת ואחת ואי בהתראה אחת בזה אחר זה אינו חייב אלא אחת כיון דאינם כולם תוך כדי דבור של התראה:
-
-
-
-## Daf 4a
-
-###### Nimukei Yosef on Makkot 4a:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:1)
-
-
-**לפי שנאמר.** בישראל לא תתגוללו:
-
-
-###### Nimukei Yosef on Makkot 4a:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:2)
-
-
-**אלא בין העינים.** היינו בהתחלת השער סמוך למצח:
-
-
-###### Nimukei Yosef on Makkot 4a:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:3)
-
-
-**מה כאן חייב.** כלומר גבי כהנים:
-
-
-###### Nimukei Yosef on Makkot 4a:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:4)
-
-
-**מה להלן.** גבי ישראל כתיב בין עיניכם למת:
-
-
-###### Nimukei Yosef on Makkot 4a:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:5)
-
-
-**כדי שיראה מראשו.** שיראה מבשר הראש כל שהוא ערום בלא שער:
-
-
-###### Nimukei Yosef on Makkot 4a:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:6)
-
-
-**כגריס.** של פול פנוי מאין שער ויש אומרים בגמ' ב' שערות וכן פסק הרא"ש ז"ל לאזלינן לחומרא ובשתי שערות חייב וכן פסק הרמ"ה ז"ל ומיהו איסורא איכא אפי' בשער אחד וכן אסור ללקט שער אחד לבן מתוך שחור או לצובעו:
-
-
-###### Nimukei Yosef on Makkot 4a:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:7)
-
-
-**זה המשוה צדעיו שבאחורי אזנו ופדחתו.** שהוא המצח שאין שם שער ומשוה צדעיו שהן באמצען להן כמנהג הכומרים וכתב ה"ר ישעיה שאינו חייב אלא בתער דומיא דפאת זקן דילפינן פאת פאת מזקן כדתניא בתוספתא וחייב על הראש שתים אחת בראש הצדע מכאן ואחת בראש הצדע מכאן ואינו חייב על שיקיפנו בתער וכן כתב הרמב"ם ז"ל:
-
-
-###### Nimukei Yosef on Makkot 4a:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:8)
-
-
-**ואחד הניקף.** משום דכתיב לא תקיפו משמע לא תניחו עצמיכם להיות ניקפין:
-
-
-###### Nimukei Yosef on Makkot 4a:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:9)
-
-
-**במסייע.** מזמין ומטה עצמו אליו להקיפו:
-
-
-###### Nimukei Yosef on Makkot 4a:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:10)
-
-
-**ומאן דמקיף לקמן חייב.** אף על גב דניקף לאו בר חיובא הוא מיחייב מקיפו:
-
-
-###### Nimukei Yosef on Makkot 4a:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:11)
-
-
-**מאן מקיף להו.** שהיו רגילים להקיף ראש הקטנים לגמרי:
-
-
-###### Nimukei Yosef on Makkot 4a:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:12)
-
-
-**חובה.** שם אשתו של רב הונא:
-
-
-###### Nimukei Yosef on Makkot 4a:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:13)
-
-
-**תקברינהו לבנה.** בתמיה וכי היא רוצה לקבור את בניה ולדבריו השיב לו שאסור לגדול להקיף את הקטן והואי כשגגה היוצאת וכולהו שני וכו' ורב הונא לא אסר אלא לאיש:
-
-
-###### Nimukei Yosef on Makkot 4a:14
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:14](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:14)
-
-
-**והלכה כרב הונא.** דאשה מותרת להקיף הקטן לכתחלה כיון דאינה בכלל הקפה כדאמר ואזיל לא שנא אם הוקפה או הקיפה פטורה ויש שהיו מתירים להקיף לאיש ע"י עובד כוכבים אשה וקטן כיון דמקיף לאו בר חיובא וליתא דכי היכי דאיש המקיף את הקטן חייב אע"ג לניקף לאו בר חיובא ה"נ קטן ואשה המקיפין לאיש חייב הניקף אע"ג דמקיף לאו בר חיובא ויש מסתפקין אם ישראל מוזהר להקיף לעובד כוכבים לדעת רב הונא דומיא דקטן והרא"ש ז"ל כתב לאע"ג דאסר רב הונא לאיש להקיף קטן שאני התם משום דאתי לכלל חיוב אבל עובד כוכבים מותר להקיפו ולפי זה ה"ה להקיף אשה דשרי ועבדים כתב הרמ"ה ז"ל אע"ג דלענין מצות דינם כנשים הואיל ויש להם זקן אסורים בהקפה ולשון ההלכות וקי"ל לאשה שהקיפה או שניקפה פטורה דכתיב לא תקיפו פאת ראשכם וכו' כל שישנו בהשחתת זקן ישנו בהקפת פאת הראש והני נשי הואיל וליתנהו בהשחתת פאת זקן ליתנהו בהקפת פאת ראש ותנן נמי כל מל"ת בין שלא הזמן גרמה בין שהזמן גרמה אחד האנשים ואחד הנשים חייבין חוץ מבל תקיף ובל תשחית [ובל תטמא] למתים:
-
-
-###### Nimukei Yosef on Makkot 4a:15
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:15)
-
-
-**אמר רב מקל אדם.** אם הכביד עליו שערו מקל אותו בתער:
-
-
-###### Nimukei Yosef on Makkot 4a:16
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:16](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:16)
-
-
-**הרי זה לוקה.** משום לא ילבש גבר שמלת אשה ומתרגם לא יתקן גבר בתקוני איתתא:
-
-
-###### Nimukei Yosef on Makkot 4a:17
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:17](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:17)
-
-
-**ושאר אברים מי שרי.** בתער:
-
-
-###### Nimukei Yosef on Makkot 4a:18
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:18](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:18)
-
-
-**[כי קאמר רב] במספרים.** יש מפרשים בשאר אברים מותר במספרים וכדמפרש כעין תער וכי האי גוונא בבית השחי ובבית הערוה אסור ויש שגורסים אלא כי קאמר רב וכו' וחוזר בו מתירוץ ראשון ובכל מקום התיר במספרים אפי' כעין תער כלומר אפילו בית השחי ובית הערוה מותר במספרים אפילו כעין תער שמגלח סמוך לבשר ובתער ממש אף בשאר אברים אסור מדברי סופרים ובית השחי ובית הערוה אסור מן התורה:
-
-
-###### Nimukei Yosef on Makkot 4a:19
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:19](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:19)
-
-
-**מכת** מרדות דסבר ר' יוחנן שאינו אסור אלא מדברי סופרים ויש מפרשים לר' יוחנן אפי' במספרים כעין תער קאמר שאסור מדרבנן:
-
-
-###### Nimukei Yosef on Makkot 4a:20
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:20](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:20)
-
-
-**ונמצא** כתוב על שם הרי"ף ז"ל שכתב בתשובה וששאלת עלהעברת בית השחי ובית הערוה אם הוא מותר או לא ראיתי בזה תשובה לרבינו שרירא גאון ז"ל דהאילנא יש בו צד היתר והטעם כי עתה רגילים להעביר אנשים ונשים ואיסורו היה משום לא ילבש גבר שמלת אשה ועתה אינו עדי הנשים בלבד אלא עדי הנשים והאנשים וכן כתב הרמב"ם ז"ל העברת שער משאר הגוף כגון בית השחי ובית הערוה אינו אסור מד"ת אלא מדברי סופרים והמעבירו מכין אותו מכת מרדות בד"א במקום שאין מעבירים אותו אלא נשים כדי שלא יתקן עצמו תקון נשים אבל במקום שמעבירין השער [הנשים] והאנשים אם העביר אין מכין אותו ומותר להעביר שער אברים במספרים בכ"מ ע"כ:
-
-
-###### Nimukei Yosef on Makkot 4a:21
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:21](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:21)
-
-
-**אגלאי בית השחי.** כשהפשיטוהו למלקות:
-
-
-###### Nimukei Yosef on Makkot 4a:22
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:22](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:22)
-
-
-**דין מן חבריא הוא.** שנזהר מן האיסור:
-
-
-###### Nimukei Yosef on Makkot 4a:23
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:23](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:23)
-
-
-**מהו** להקל בית השחי ובית הערוה בתער:
-
-
-###### Nimukei Yosef on Makkot 4a:24
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:24](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:24)
-
-
-**והא קא גדל.** ואין כאן תקון אשה שאינו עושה אלא להנצל מן הצער:
-
-
-###### Nimukei Yosef on Makkot 4a:25
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:25](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:25)
-
-
-**בר פחתי.** מלשון פחת יהודה:
-
-
-###### Nimukei Yosef on Makkot 4a:26
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:26](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:26)
-
-
-**כל זמן שגדל.** כלומר שגדל הרבה נושר מאליו:
-
-
-###### Nimukei Yosef on Makkot 4a:27
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:27](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:27)
-
-
-**מהו לחוך.** בבית הערוה כדי להסירו:
-
-
-###### Nimukei Yosef on Makkot 4a:28
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:28](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:28)
-
-
-**בתפלה בבגדו מאי.** לחוך כשמתפלל להסיר הכנים מבשרו ולית הלכתא כוותיה. לכיון דאינו נוגע בבשרו מותר:
-
-
-###### Nimukei Yosef on Makkot 4a:29
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:29](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:29)
-
-
-**סוף** זקנו והם ה' פאות שיש בזקן כדלקמן:
-
-
-###### Nimukei Yosef on Makkot 4a:30
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:30](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:30)
-
-
-**והשורט וכו' המשרט בכלי.** על מת חייב ואשמועינן לשריטה שייך בכלי:
-
-
-###### Nimukei Yosef on Makkot 4a:31
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:31](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:31)
-
-
-**אחת היא.** לשניהם שוים על מת אלא שהמשרט ביד צריך להתרות בו משום ושרט לנפש ובכלי משום לא תתגודדו דסבר דשריטה וגדידה אחת היא ושניהם בין ביד בין בכלי:
-
-
-###### Nimukei Yosef on Makkot 4a:32
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:32](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:32)
-
-
-**על עבודת כוכבים וכו'.** ופירשו התוס' לאו בעובד עבודת כוכבים מיירי דאם דרכה בכך אידי ואידי חייב אלא שורט לעבודת כוכבים כחק העובדי כוכבים ואותו דרכו בכלי ולא ביד:
-
-
-###### Nimukei Yosef on Makkot 4a:33
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:33](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:33)
-
-
-**מחוי רב ששת.** מראה לתלמידיו פרקי הראש וגם פרקי הזקן:
-
-
-###### Nimukei Yosef on Makkot 4a:34
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:34](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:34)
-
-
-**בי פירקי רישא.** במקום הצדעים והוא מקום חיבור הגלגולת עם הלחי:
-
-
-###### Nimukei Yosef on Makkot 4a:35
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:35](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4a:35)
-
-
-**בי פרקי דיקנא.** פי' רש"י ז"ל בי פרקי דיקנא מקום חיבור הסנטר לעצם אחד מימין הסנטר ואחד משמאל ושבולת הזקן באמצע הרי שלשה וחיבור הצדעים ללחי מכאן ומכאן הרי חמש ור"ח פירש מקום חיבור הלחי לצדעים הוי פאה אחת וכן מצד אחד הרי שנים ושני גבולי שפה אחת מימין הפה ואחת מהשמאל ושבולת הזקן י"מ שעצם הצדעים למעלה המחובר ללחי הוא רחב ויש לו ב' פאות הרי ד' פאות במקום חבורן ואחת למטה כשבולת הזקן מקום חיבור שני הלחיים וכך פרש"י ז"ל שבועות ובפירוש התורה וכתב הרא"ש ז"ל וירא שמים יצא ידי כולם ולא יעביר תער על זקנו ולא כאותם שמניחים חוט כל שהוא על הפאות כי לפעמים אינו מכוין על הפאות ע"כ כתב הרמב"ם ז"ל פאה זו שמניחי' על הצדע לא נתנו בה חכמים שיעור ושמענו מזקננו שלא יניח פחות מארבע שערות ובספר המצות הביא תוספתא יש תולש שתי שערות וחייב משום נזיר ומשום מקיף וכן כתב אבי העזרי נראה דעל כל פאה מיחייב בשתי שערות כדתניא בתוספתא על ג' מקומות חייב בב' שערות בשבת ובפאה ובתולש סימני טומאה ע"כ:
-
-
-
-## Daf 4b
-
-###### Nimukei Yosef on Makkot 4b:1
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:1)
-
-
-**מתני' קעקע.** לשון קריעה וחקיקה:
-
-
-###### Nimukei Yosef on Makkot 4b:2
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:2)
-
-
-**עד שיכתוב ויקעקע.** כלומר אחר שקרע עורו הניח דיו באותו שריטה ונכרת שם זמן גדול ובעינן תרתי לחיובא שריטה וכתיבה ולישנא דקרא נקט דכתיב וכתובת קעקע שהרי תחלה הוא קורע העור ואח"כ כותב:
-
-
-###### Nimukei Yosef on Makkot 4b:3
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:3)
-
-
-**עד שיכתוב שם השם.** כלומר על אותה שריטה שיכתוב את השם ומפרש בברייתא שם עבודת כוכבים ואזהרתיה מדכתיב אני ה' ולא אחר ולית הלכתא כוותיה אלא כת"ק:
-
-
-###### Nimukei Yosef on Makkot 4b:4
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:4)
-
-
-**גמ' עד דכתב אני ה' ממש.** שתי התיבות:
-
-
-###### Nimukei Yosef on Makkot 4b:5
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:5)
-
-
-**שנאמר** וכתובת שם עבודת כוכבים לא תתנו בכם ולמה כי אני ה' ולא תעשו אדון אחר זולתי:
-
-
-###### Nimukei Yosef on Makkot 4b:6
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:6)
-
-
-**אפי' אריבדא דכוסילתא.** אפי' על מקום הקזה קפיד שלא ליתן עליו דבר שחור שנראה ככתובת קעקע ולית הלכתא כוותיה ולא כרב מלכיו אלא כרב אשי דהוא בתרא וכל מקום מכה מותר:
-
-
-###### Nimukei Yosef on Makkot 4b:7
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:7)
-
-
-**מתני' אינו חייב אלא אחת.** על אותו כוס ששתה סמוך להתראה אבל על האחרים לא לקי דיכול לומר שכחתי שהיה אסור אבל אם התרו בו על כוס וכוס חייב על כל אחת ואחת וה"ה לכל איסורי נזיר דהיינו גלוח שער וטומאת מת וכן לכל איסורים שבתורה כגון לבישת שעטנז וכן כהן מטמא למתים כענין נזיר:
-
-
-###### Nimukei Yosef on Makkot 4b:8
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:8)
-
-
-**גמ' לא פושט ולובש ממש.** כלומר לא תאמר עד שיפשוט וילבש אח"כ הוא דחייב מלקות על כל לבישה ולבישה שהרי עשה מעשה אלא אפילו מכניס ומוציא בית יד אונקלי כלומר אפילו לא פשט אלא שהוציא בית ראשו או בית יד הבגד שלו והכניסן חייב שהרי נראה כמכין עצמו ללבוש ולפשוט:
-
-
-###### Nimukei Yosef on Makkot 4b:9
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:9)
-
-
-**מחוי.** מראה לתלמידיו באיזה ענין מתחייב:
-
-
-###### Nimukei Yosef on Makkot 4b:10
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:10)
-
-
-**אפי' לא שהה.** כלומר אפילו לא הכניס והוציא בית יד אלא ששהה אחר התראה ועמד לבוש הכלאים בכדי שהיה יכול לפשוט וללבוש ארבעה או חמשה פעמים חייב על כל אחת ואחת אף על פי שאין עושה מעשה דכיון שמתחלה עשה מעשה כשלבש ועתה שוהה כדי לפשוט וללבוש חשוב מעשה כיון שהתרו בו על כל שהיה ושהיה:
-
-
-###### Nimukei Yosef on Makkot 4b:11
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:11)
-
-
-**מתני'** כמה מלקין:
-
-
-###### Nimukei Yosef on Makkot 4b:12
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:12](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:12)
-
-
-**שנאמר במספר ארבעים.** מדלא כתיב והכהו לפניו ארבעים במספר אלא כתיב במספר והדר כתיב ארבעים מנין הסכום תרגום ותוכן לבנים סכום לבניא כלומר מנין שהוא סמוך למ' שרוצה לספור מ' ולא יספור מ' לגמרי וקי"ל דאין מכין אותו אלא מכות הראויות להשתלש שליש מלפניו ושני שלישים מלאחריו משום דכתיב והכהו לפניו כדי רשעתו מכלל דלאחריו שתי רשעיות ואין לך מנין שהוא סוכם את המלקות להיות ג' ג' חלקים אלא י"ג והן כולן ל"ט:
-
-
-###### Nimukei Yosef on Makkot 4b:13
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:13](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:13)
-
-
-**ר'** יהודה אומר מ' שלמות ולוקה היתירה בין כתפיו וטעמא דרבי יהודה משום דכתיב מה המכות האלה בין ידיך ורבנן האי קרא בתינוקות של בית רבן כתיב כדאיתא בגמ':
-
-
-###### Nimukei Yosef on Makkot 4b:14
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:14](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:14)
-
-
-**כל חייבי כריתות.** אם התרו בהס למלקות משום הלאו שכתוב בהן ולקו נפטרו מהכרת. לגאון ז"ל מלקות דאורייתא צריך אומדן ב"ד וצריך שיהו מכות משולשות ולא היו מלקים אלא על חייבי לאוין ועל חייבי כריתות שאין בהן מיתת ב"ד אבל עבר על מצות עשה אי נמי חייבי לאוין בלא התראה היו מכין אותו בלא מספר ובלא אומד וקורין אותה מכת מרדות מדרבנן על שם שמרד בדברי תורה או בדברי סופרים ולרב נטרונאי מלקות התורה אין לנו עכשיו ומלקות התורה ארבעים חסר אחת ומכת מרדות אינה כך אלא היו חובטין אותו על שיקבל או עד שתצא נפשו וכיצד חובטו מכהו באפסר כפול לשנים בלא חשבון אלא לפי שודא דדיינא ע"כ:
-
-
-###### Nimukei Yosef on Makkot 4b:15
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:15)
-
-
-**ממקומו הוא למד.** כלומר אינך צריך ללמוד מק"ו לעשה מצוה שיוסיפו לו על חייו שהרי מגוף המקרא אתה למד שאפילו נמנע מעשות עבירה שיוסיפו לו חיים שנאמר אשר יעשה אותה האדם וחי בהם ומה עשה והלא בעריות הוא עוסק שיפרוש מהן אלא האי אשר יעשה פרישה היא וקאמר וחי בהם כאילו עשה מצוה:
-
-
-###### Nimukei Yosef on Makkot 4b:16
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:16](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:16)
-
-
-**קצה ממנו.** שמואס אותו:
-
-
-###### Nimukei Yosef on Makkot 4b:17
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:17](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:17)
-
-
-**הרבה להם תורה וכו'.** כלומר הרבה להס איסורים שיש דברים שאע"פ שלא אסרן הכתוב היו ישראל פורשים מהם כגון דם ונבלה ושרצים נמצא שלא כתבן אלא כדי להרבות להם שכר ולזכותם בעולם הזה ולעולם הבא שנאמר ה' חפץ למען צדקו יגדיל תורה ויאדיר:
-
-
-###### Nimukei Yosef on Makkot 4b:18
-
-[https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:18](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Makkot/r/4b:18)
-
-
-**סליקא** לה פרק ואלו הן הלוקין וסליקא לה מסכת מכות
 
 
 
@@ -67869,7 +68832,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/1b:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/1b:7)
 
 
-**** ישן והא תנן (דף כו.) אדם מועד לעולם בין ער בין ישן בין שוגג בין מזיד דכיון שדרכו דכאיף ופשיט ומתהפך שלא מדעתו כשהוא ישן עד שמתקרב אצל הניזק דרכו להזיק מיקרי:
+ישן והא תנן (דף כו.) אדם מועד לעולם בין ער בין ישן בין שוגג בין מזיד דכיון שדרכו דכאיף ופשיט ומתהפך שלא מדעתו כשהוא ישן עד שמתקרב אצל הניזק דרכו להזיק מיקרי:
 
 
 ###### Nimukei Yosef on Bava Kamma 1b:8
@@ -67933,7 +68896,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/1b:15](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/1b:15)
 
 
-**** מפגל כגון שוחט ע"מ לאכול כזית בשר למחר אי נמי כהן ששחט חטאת ישראל שלא לשם חטאת שהוא פסול:
+מפגל כגון שוחט ע"מ לאכול כזית בשר למחר אי נמי כהן ששחט חטאת ישראל שלא לשם חטאת שהוא פסול:
 
 
 ###### Nimukei Yosef on Bava Kamma 1b:16
@@ -67965,7 +68928,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/1b:19](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/1b:19)
 
 
-**** ובשור דאזיק שור ובור ואש ושומר חנם ושואל ונושא שכר ושוכר בכלל תשלומי כפל ותשלומי ד' וה' וקרן דגנב בכלל דבכלהו כתיב ישלם וגמרי' משן ורגל דכתיב ישלם ושור שהמית את האדם כתיב ביה כסף וכו' ואונס ומפתה ומוציא שם רע נמי כתיב בהו כסף וגמרינן מבור דכתיב ביה כסף ישיב לבעליו בנזק [דחובל בחבירו] כתיב נתינה וגמרי' משור שהמית את האדם דכתיב ונתן פדיון נפשו וכדרך זה כולן ומסור ומפגל נמי מאבות נזיקין נינהו לשלם ממיטב ודוקא במזיד אבל בשוגג פטורין כדאיתא פרק הנזקין:
+ובשור דאזיק שור ובור ואש ושומר חנם ושואל ונושא שכר ושוכר בכלל תשלומי כפל ותשלומי ד' וה' וקרן דגנב בכלל דבכלהו כתיב ישלם וגמרי' משן ורגל דכתיב ישלם ושור שהמית את האדם כתיב ביה כסף וכו' ואונס ומפתה ומוציא שם רע נמי כתיב בהו כסף וגמרינן מבור דכתיב ביה כסף ישיב לבעליו בנזק [דחובל בחבירו] כתיב נתינה וגמרי' משור שהמית את האדם דכתיב ונתן פדיון נפשו וכדרך זה כולן ומסור ומפגל נמי מאבות נזיקין נינהו לשלם ממיטב ודוקא במזיד אבל בשוגג פטורין כדאיתא פרק הנזקין:
 
 
 
@@ -68444,7 +69407,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/4a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/4a:4)
 
 
-**** יורשים הוו דכל חד מינייהו לא זכי ביה בחלקיה אלא מכח ירושה וכח ירושה לא הויא אלא היכא דמטי ליה לאחוי מאי דחזי ליה לפום ממונא דשבק אבוהון וכיון דבא בע"ח ונטל חלקו של אחד מהן אגלאי מילתא דמה שחלקו תחלה לאו חלוקה היא דכחלוקה בטעות הויא ובטלה וחוזרים לחלוק הנשאר כבראשונה והכי איפסיקא הלכתא כרב התם בב"ב פ' בית כור (דף קז.) הלכך שני אחים שחלקו אחד נטל קרקע ואחד נטל כספים ובא בע"ח ונטל את הקרקע דינא הוא דאזיל האי ונטיל פלגא בכספים ולא מצי אידך למימר ליה להכי שקילי כספים דאי מגנבי לא משתלמנא מינך ולהכי שקלת ארעא דאי מטרפא מינך לא משתלמת מינאי:
+יורשים הוו דכל חד מינייהו לא זכי ביה בחלקיה אלא מכח ירושה וכח ירושה לא הויא אלא היכא דמטי ליה לאחוי מאי דחזי ליה לפום ממונא דשבק אבוהון וכיון דבא בע"ח ונטל חלקו של אחד מהן אגלאי מילתא דמה שחלקו תחלה לאו חלוקה היא דכחלוקה בטעות הויא ובטלה וחוזרים לחלוק הנשאר כבראשונה והכי איפסיקא הלכתא כרב התם בב"ב פ' בית כור (דף קז.) הלכך שני אחים שחלקו אחד נטל קרקע ואחד נטל כספים ובא בע"ח ונטל את הקרקע דינא הוא דאזיל האי ונטיל פלגא בכספים ולא מצי אידך למימר ליה להכי שקילי כספים דאי מגנבי לא משתלמנא מינך ולהכי שקלת ארעא דאי מטרפא מינך לא משתלמת מינאי:
 
 
 ###### Nimukei Yosef on Bava Kamma 4a:5
@@ -68599,7 +69562,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/4b:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/4b:6)
 
 
-**** מפרש טעמא דרבנן התם פרק אלו הן הנשרפין (דף עח.) מקרא דכתיב כי יכה כל נפש אדם [עד שיכה] כל נפש משמע וקי"ל כרבנן דרבים נינהו לגבי רבי יהודה בן בתירא דפליג עלייהו ומיהו מיירי בשיש בראשון כדי להמית דאם לא היה בו כדי להמית אפילו לרבנן האחרון חייב כדמוכח התם:
+מפרש טעמא דרבנן התם פרק אלו הן הנשרפין (דף עח.) מקרא דכתיב כי יכה כל נפש אדם [עד שיכה] כל נפש משמע וקי"ל כרבנן דרבים נינהו לגבי רבי יהודה בן בתירא דפליג עלייהו ומיהו מיירי בשיש בראשון כדי להמית דאם לא היה בו כדי להמית אפילו לרבנן האחרון חייב כדמוכח התם:
 
 
 ###### Nimukei Yosef on Bava Kamma 4b:7
@@ -70403,7 +71366,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/10b:5](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/10b:5)
 
 
-**** שחפר הכלב ברגליו הדלת ופתחה הלכך בעל גחלת פטור שהרי שמר מסתם חיות של הפקר ובעל הכלב חייב שסתם כלבים יש להם בעלים ועליהן לשמרן הרב רבינו יום טוב בן אברהם בשם רבו ז"ל והרמ"ה ז"ל פי דבעל גחלת דרחמנא [דף נה:] פטריה בשמירה פחותה כשמירה דשן ורגל וכדפירשנו במתני':
+שחפר הכלב ברגליו הדלת ופתחה הלכך בעל גחלת פטור שהרי שמר מסתם חיות של הפקר ובעל הכלב חייב שסתם כלבים יש להם בעלים ועליהן לשמרן הרב רבינו יום טוב בן אברהם בשם רבו ז"ל והרמ"ה ז"ל פי דבעל גחלת דרחמנא [דף נה:] פטריה בשמירה פחותה כשמירה דשן ורגל וכדפירשנו במתני':
 
 
 ###### Nimukei Yosef on Bava Kamma 10b:6
@@ -70579,7 +71542,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/10b:27](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/10b:27)
 
 
-**** [ל' גמ'] בפני בעלים ובפני בית דין דכתיב והועד בבעליו ואין עדות אלא בפני ב"ד מהא דתניא תרתי זימני דאינו נעשה מועד עד שיעידו בו בפני בעלים ובפני בית דין שמעינן דאף על גב דבעלמא (דף קיב:) אמרו שאין מקבלין עדים שלא בפני בעל דין אבל אם היה הוא חולה או עדיו חולים או שמבקשים לילך למדינת הים מקבלין הכא אין מקבלין לעולם ואין צריך לומר שאם עברו וקבלו [בבריא] אינו כלום אבל בעלמא צריך עיון כיון שהתירו לקבל כשהוא חולה אם עברו וקבלו. כשהוא בריא אם קבלתן קבלה ורבותינו ז"ל אמרו דלא עשו ולא כלום דהוי להו טועין בדבר משנה דחוזר (סנהדרין דף לג.) וכן הדין בכל דבר שאין רשות לבית דין לעשות לכתחלה במקום אחד אם עברו ועשו לא עשו ולא כלום ואף על פי שהן רשאין לעשותו בשאר מקומות עכ"ל הרא"ה ז"ל ובריש פרק הגוזל ומאכיל (קיב:) גבי וכי מקבלין עדים שלא בפני בעל דין חזר ז"ל מספיקו וכתב כסברת רבו דהוי טועה בדבר משנה וחוזר:
+[ל' גמ'] בפני בעלים ובפני בית דין דכתיב והועד בבעליו ואין עדות אלא בפני ב"ד מהא דתניא תרתי זימני דאינו נעשה מועד עד שיעידו בו בפני בעלים ובפני בית דין שמעינן דאף על גב דבעלמא (דף קיב:) אמרו שאין מקבלין עדים שלא בפני בעל דין אבל אם היה הוא חולה או עדיו חולים או שמבקשים לילך למדינת הים מקבלין הכא אין מקבלין לעולם ואין צריך לומר שאם עברו וקבלו [בבריא] אינו כלום אבל בעלמא צריך עיון כיון שהתירו לקבל כשהוא חולה אם עברו וקבלו. כשהוא בריא אם קבלתן קבלה ורבותינו ז"ל אמרו דלא עשו ולא כלום דהוי להו טועין בדבר משנה דחוזר (סנהדרין דף לג.) וכן הדין בכל דבר שאין רשות לבית דין לעשות לכתחלה במקום אחד אם עברו ועשו לא עשו ולא כלום ואף על פי שהן רשאין לעשותו בשאר מקומות עכ"ל הרא"ה ז"ל ובריש פרק הגוזל ומאכיל (קיב:) גבי וכי מקבלין עדים שלא בפני בעל דין חזר ז"ל מספיקו וכתב כסברת רבו דהוי טועה בדבר משנה וחוזר:
 
 
 ###### Nimukei Yosef on Bava Kamma 10b:28
@@ -71346,7 +72309,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/13a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/13a:4)
 
 
-**** בין בשעת נפילה מטעם נתקל כדפרי' ולאחר נפילה מטעם מפקיר נזקיו:
+בין בשעת נפילה מטעם נתקל כדפרי' ולאחר נפילה מטעם מפקיר נזקיו:
 
 
 ###### Nimukei Yosef on Bava Kamma 13a:5
@@ -72820,7 +73783,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/20a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/20a:1)
 
 
-**** מתני' טעמא דר"מ משום דסבר סתם שוורים לאו בחזקת שימור דבעלים קיימי דכיון דאצל עצמו בחזקת שימור קיימי כדאמרי' בפ"ק (דף טו.) לטעמא דמ"ד פלגא נזקא קנסא לא עבדי להו בעלים שימור כלל ואמר רחמנא תם ישלם חצי נזק כי היכי דליעבד ליה שמירה פחותה הדר אמר גבי מועד ולא ישמרנו בעליו להוסיף לו שמירה דליעבד לו שמירה מעולה ויליף נגיחה דתם מנגיחה דמועד בהיקשא או בן יגח או בת יגח דדרשינן מיניה נגיחה לתם נגיחה לנזקין וקי"ל כר"מ דסליק טעמיה (וטעמא) [כטעמא] דמ"ד פלגא נזקא קנסא דאיפסיקא הלכתא כותיה:
+מתני' טעמא דר"מ משום דסבר סתם שוורים לאו בחזקת שימור דבעלים קיימי דכיון דאצל עצמו בחזקת שימור קיימי כדאמרי' בפ"ק (דף טו.) לטעמא דמ"ד פלגא נזקא קנסא לא עבדי להו בעלים שימור כלל ואמר רחמנא תם ישלם חצי נזק כי היכי דליעבד ליה שמירה פחותה הדר אמר גבי מועד ולא ישמרנו בעליו להוסיף לו שמירה דליעבד לו שמירה מעולה ויליף נגיחה דתם מנגיחה דמועד בהיקשא או בן יגח או בת יגח דדרשינן מיניה נגיחה לתם נגיחה לנזקין וקי"ל כר"מ דסליק טעמיה (וטעמא) [כטעמא] דמ"ד פלגא נזקא קנסא דאיפסיקא הלכתא כותיה:
 
 
 ###### Nimukei Yosef on Bava Kamma 20a:2
@@ -73349,7 +74312,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/21b:6](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/21b:6)
 
 
-**** משכנו של ישראל כתב הרא"ש ז"ל דאפילו משכנו שלא בשעת הלואתו ואפילו למאן דאמר (ב"מ דף פב. וכ"מ) בעל חוב קונה משכון מוציאין אותו מידו דע"כ אין לו אלא שעבוד עליו כיון שהיה יכול ישראל לפדותו ולסלקו בדמים הלכך פקע ליה שעבודיה כשמת מכאן נראה דכותי שהלוה לישראל על המשכון ונפל המשכון מיד הכותי ומצאו ישראל אחר חייב להשיבו לבעליו דכיון דנפל מיד הכותי פקע ליה שעבודיה וכשמצאו ישראל זה יחזור לבעליו ישראל ראשון ולא לכותי דאין חייב להחזיר אבידה לכותי ואם בא לומר משום קדוש השם אחזירו לכותי יקדש השם בשלו ולא בשל אחרים בלא דעתם וכן פסק ראב"ן עכ"ל התוספות:
+משכנו של ישראל כתב הרא"ש ז"ל דאפילו משכנו שלא בשעת הלואתו ואפילו למאן דאמר (ב"מ דף פב. וכ"מ) בעל חוב קונה משכון מוציאין אותו מידו דע"כ אין לו אלא שעבוד עליו כיון שהיה יכול ישראל לפדותו ולסלקו בדמים הלכך פקע ליה שעבודיה כשמת מכאן נראה דכותי שהלוה לישראל על המשכון ונפל המשכון מיד הכותי ומצאו ישראל אחר חייב להשיבו לבעליו דכיון דנפל מיד הכותי פקע ליה שעבודיה וכשמצאו ישראל זה יחזור לבעליו ישראל ראשון ולא לכותי דאין חייב להחזיר אבידה לכותי ואם בא לומר משום קדוש השם אחזירו לכותי יקדש השם בשלו ולא בשל אחרים בלא דעתם וכן פסק ראב"ן עכ"ל התוספות:
 
 
 ###### Nimukei Yosef on Bava Kamma 21b:7
@@ -77636,7 +78599,7 @@ Version (He): Vilna Edition (Segments: 1589, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/36a:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Kamma/r/36a:10)
 
 
-**** ואמר [ליה גזלן] לית לך גבאי דבהך [השבת] צמר מהדר ליה סמנין דהא איתנהו עלה והרי כאומר לו הרי שלך לפניך ומ"מ הא לא אתי אלא אליבא דמאן דלא דאין דינא דגרמי אבל למאן דדאין דינא דגרמי [דף ק א] דקי"ל כותיה חייב דהא אותבינה בדוכתא דלא מצי למשקלינהו:
+ואמר [ליה גזלן] לית לך גבאי דבהך [השבת] צמר מהדר ליה סמנין דהא איתנהו עלה והרי כאומר לו הרי שלך לפניך ומ"מ הא לא אתי אלא אליבא דמאן דלא דאין דינא דגרמי אבל למאן דדאין דינא דגרמי [דף ק א] דקי"ל כותיה חייב דהא אותבינה בדוכתא דלא מצי למשקלינהו:
 
 
 ###### Nimukei Yosef on Bava Kamma 36a:11
@@ -80710,7 +81673,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/2a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/2a:1)
 
 
-****ומשני בשקנו מידו על הודאה זו:
+ומשני בשקנו מידו על הודאה זו:
 
 
 ###### Nimukei Yosef on Bava Batra 2a:2
@@ -81079,7 +82042,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/3b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/3b:9)
 
 
-**** אמר המחבר פירוש מעזיבה מן (נחמיה ג) ויעזבו את ירושלים והם לוחות המשימין על הקורות או קנים וצרורות כפי מנהג המקום ושמו מליטה בלשון ארמי מן [וטמנתם] במלט ע"כ:
+אמר המחבר פירוש מעזיבה מן (נחמיה ג) ויעזבו את ירושלים והם לוחות המשימין על הקורות או קנים וצרורות כפי מנהג המקום ושמו מליטה בלשון ארמי מן [וטמנתם] במלט ע"כ:
 
 
 ###### Nimukei Yosef on Bava Batra 3b:10
@@ -86783,7 +87746,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/28a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/28a:4)
 
 
-** קשיא וכו'.** כתב רבינו חננאל ז"ל שקבלה מן הגאונים ז"ל דלא דחינן מימרא בקשיא אלא בתיובתא אם כן קיימא לן כשמואל אהא דאמר מודה לי אבא וכן פסק הרב אלפסי ז"ל אבל אי לא מת קיימא לן כר"מ [דאמר] עליו להביא ראיה כדמפורש בסמוך:
+**קשיא וכו'.** כתב רבינו חננאל ז"ל שקבלה מן הגאונים ז"ל דלא דחינן מימרא בקשיא אלא בתיובתא אם כן קיימא לן כשמואל אהא דאמר מודה לי אבא וכן פסק הרב אלפסי ז"ל אבל אי לא מת קיימא לן כר"מ [דאמר] עליו להביא ראיה כדמפורש בסמוך:
 
 
 ###### Nimukei Yosef on Bava Batra 28a:5
@@ -87694,7 +88657,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/30b:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/30b:4)
 
 
-**** אמר המחבר והתם בדוכתא (בכתובות דף כא.) אמרינן דאי אחוי החי חתימת ידיה אחספא מצי איהו עם אחר שבשוק לקיים חתימת השני נמצא ששני אחין או אב ובנו מצטרפי עם אחד שבשוק לקיים שטר אחד ומיהו אם בא אחד מן השוק והעיד על חתימת החי ואח"כ בא החי ומעיד על עצמו [מצטרף הוא או אחיו עם אחר שבשוק על חתימת המת דהשתא] ליכא אפומא דאחי אלא פלגא אבל אם העיד ראשונה החי עצמו הוה אידך יתר שהוא כנטול זו סברת הריטב"א ז"ל כי חצי הממון יוצא על פי האח החתום שמעיד על חתימתו וחצי האחר יוצא בין אחיו ואחר שבשוק נמצא דנפיק נכי ריבעא דממונא אפומא דאחי ורחמנא אמר ע"פ שנים החצי ע"פ זה והחצי ע"פ זה והכא ג' חלקים ע"פ א' דשני אחין כא' חשבינן להו:
+אמר המחבר והתם בדוכתא (בכתובות דף כא.) אמרינן דאי אחוי החי חתימת ידיה אחספא מצי איהו עם אחר שבשוק לקיים חתימת השני נמצא ששני אחין או אב ובנו מצטרפי עם אחד שבשוק לקיים שטר אחד ומיהו אם בא אחד מן השוק והעיד על חתימת החי ואח"כ בא החי ומעיד על עצמו [מצטרף הוא או אחיו עם אחר שבשוק על חתימת המת דהשתא] ליכא אפומא דאחי אלא פלגא אבל אם העיד ראשונה החי עצמו הוה אידך יתר שהוא כנטול זו סברת הריטב"א ז"ל כי חצי הממון יוצא על פי האח החתום שמעיד על חתימתו וחצי האחר יוצא בין אחיו ואחר שבשוק נמצא דנפיק נכי ריבעא דממונא אפומא דאחי ורחמנא אמר ע"פ שנים החצי ע"פ זה והחצי ע"פ זה והכא ג' חלקים ע"פ א' דשני אחין כא' חשבינן להו:
 
 
 ###### Nimukei Yosef on Bava Batra 30b:5
@@ -88357,7 +89320,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/33a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/33a:7)
 
 
-**** גרסי' בגמרא לא יסוד אדם את ביתו בסיד אא"כ ערב בו תבן או חול:
+גרסי' בגמרא לא יסוד אדם את ביתו בסיד אא"כ ערב בו תבן או חול:
 
 
 ###### Nimukei Yosef on Bava Batra 33a:8
@@ -89186,7 +90149,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/36b:20](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/36b:20)
 
 
-**תאלין.**שתלים שהם בחורים קטנים:
+**תאלין.** שתלים שהם בחורים קטנים:
 
 
 ###### Nimukei Yosef on Bava Batra 36b:21
@@ -89663,7 +90626,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/40a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/40a:3)
 
 
-****חמורך הוא דלא ידע דחמרא דידיה הוא והאי דקאמר ליה חמורך הוא שתמכרנה לי כתבתי האי בבא משום דאיכא דפסיק הכא כרבי יהודה מדשקיל רבא וטרי בה לפרושה ולפי זה כשאמר חמורך זה משמע דידע דחמורו הוא מדאמר חמורך אם כן מאי דקאמר זה כמי שאמר כמו שהוא עכשיו עם משאו קנה וקנה כליו העומדים עליו ואיכא מאן דאמר דאין ראיה מהא דרבא דמשום דקשיא רישא לסיפא הוא דפריש לה וכתב (הרנב"ר ז"ל) דכן נראה דעת הרב אלפס ז"ל שלא הביאה הלכך אע"ג דידע דחמרא דידיה הוא ואמר ליה חמורך זה אין שק וכומני מכורין ולפ"ז כיון דדינא דהמוציא מחבירו עליו הראיה משמע כי הא פסקא בתרא דלית הלכתא כותיה דר' יהודה:
+חמורך הוא דלא ידע דחמרא דידיה הוא והאי דקאמר ליה חמורך הוא שתמכרנה לי כתבתי האי בבא משום דאיכא דפסיק הכא כרבי יהודה מדשקיל רבא וטרי בה לפרושה ולפי זה כשאמר חמורך זה משמע דידע דחמורו הוא מדאמר חמורך אם כן מאי דקאמר זה כמי שאמר כמו שהוא עכשיו עם משאו קנה וקנה כליו העומדים עליו ואיכא מאן דאמר דאין ראיה מהא דרבא דמשום דקשיא רישא לסיפא הוא דפריש לה וכתב (הרנב"ר ז"ל) דכן נראה דעת הרב אלפס ז"ל שלא הביאה הלכך אע"ג דידע דחמרא דידיה הוא ואמר ליה חמורך זה אין שק וכומני מכורין ולפ"ז כיון דדינא דהמוציא מחבירו עליו הראיה משמע כי הא פסקא בתרא דלית הלכתא כותיה דר' יהודה:
 
 
 ###### Nimukei Yosef on Bava Batra 40a:4
@@ -90011,7 +90974,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/42a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/42a:3)
 
 
-**** כיון דלית ביה אלא ב' מינים א' אדום ואחד לבן וקרי לשון חמה לאדום ש"מ שמש אדום ונפקא מינה לנודר מן האדום שיהא אסור באורו של שמש:
+כיון דלית ביה אלא ב' מינים א' אדום ואחד לבן וקרי לשון חמה לאדום ש"מ שמש אדום ונפקא מינה לנודר מן האדום שיהא אסור באורו של שמש:
 
 
 ###### Nimukei Yosef on Bava Batra 42a:4
@@ -90231,7 +91194,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/44a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/44a:7)
 
 
-**** והרכינה (והיינו מה שנשאר עדיין בדופני הכלי) ומיצה מה שנשאר עדיין בשולי הכלי שנתמצה שם הרי הוא של מוכר מפני שהלוקח מתיאש ממנו כדאיתא בגמרא:
+והרכינה (והיינו מה שנשאר עדיין בדופני הכלי) ומיצה מה שנשאר עדיין בשולי הכלי שנתמצה שם הרי הוא של מוכר מפני שהלוקח מתיאש ממנו כדאיתא בגמרא:
 
 
 ###### Nimukei Yosef on Bava Batra 44a:8
@@ -90557,7 +91520,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/45a:22](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/45a:22)
 
 
-**גסטרון.**מיני מתכות מעורבין וטעמא משום שפוחתין והולכין:
+**גסטרון.** מיני מתכות מעורבין וטעמא משום שפוחתין והולכין:
 
 
 
@@ -91097,7 +92060,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/47a:11](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/47a:11)
 
 
-****איתמר המוכר חבית של יין לחבירו והחמיצה אמר רב שלשה ימים הראשונים ברשות מוכר מכאן ואילך ברשות לוקח ושמואל אמר חמרא אכתפא דגברא שוור עבד רב יוסף עובדא בשכרא כוותיה דרב בחמרא כוותיה דשמואל. הלוקח חבית יין ולא אמר דבעי ליה למקפה אם החמיצה תוך ג' ימים שקנאה ודאי ברשות מוכר החמיצה דא"א שיהיה חומץ גמור אם לא התחיל כבר חמוצו ג' ימים ואפילו שטעמו לוקח כשלקחו ולא הרגיש בו שום חמוץ אינה ראיה ובודאי ברשות מוכר החמיצה הלכך במקום יין נתן לו חומץ והוי מקח טעות אבל אם החמיץ מג' ימים ואילך ברשות לוקח הוא דאינו ידוע בודאי ברשות מי החמיץ והמוציא מחבירו עליו הראיה ושמואל אמר כיון שהיין מתנועע בטלטול הכתפים כשמביאים אותו מרשות מוכר לרשות לוקח הלכך אימא דבטלטול זה נתקלקלה ואפילו החמיץ תוך ג' ברשות לוקח הוא ואע"פ שהוא בקנקנו דמוכר דאילו בקנקנו דלוקח אפילו א"ל למקפה הוי ברשות לוקח דמצי א"ל מוכר קנקנך החמיצה אבל אמר לו למקפה והיין בקנקנו של מוכר בהא לא אמר שמואל שהטלטול גורם דיין המתקיים בטלטול היה צריך שיתן לו כיון דא"ל למקפה והלכתא כעובדא דרב יוסף דשכר אינו מתקלקל כל כך ע"י טלטול כיין הלכך בשכר קי"ל כרב ובחמרא כשמואל:
+איתמר המוכר חבית של יין לחבירו והחמיצה אמר רב שלשה ימים הראשונים ברשות מוכר מכאן ואילך ברשות לוקח ושמואל אמר חמרא אכתפא דגברא שוור עבד רב יוסף עובדא בשכרא כוותיה דרב בחמרא כוותיה דשמואל. הלוקח חבית יין ולא אמר דבעי ליה למקפה אם החמיצה תוך ג' ימים שקנאה ודאי ברשות מוכר החמיצה דא"א שיהיה חומץ גמור אם לא התחיל כבר חמוצו ג' ימים ואפילו שטעמו לוקח כשלקחו ולא הרגיש בו שום חמוץ אינה ראיה ובודאי ברשות מוכר החמיצה הלכך במקום יין נתן לו חומץ והוי מקח טעות אבל אם החמיץ מג' ימים ואילך ברשות לוקח הוא דאינו ידוע בודאי ברשות מי החמיץ והמוציא מחבירו עליו הראיה ושמואל אמר כיון שהיין מתנועע בטלטול הכתפים כשמביאים אותו מרשות מוכר לרשות לוקח הלכך אימא דבטלטול זה נתקלקלה ואפילו החמיץ תוך ג' ברשות לוקח הוא ואע"פ שהוא בקנקנו דמוכר דאילו בקנקנו דלוקח אפילו א"ל למקפה הוי ברשות לוקח דמצי א"ל מוכר קנקנך החמיצה אבל אמר לו למקפה והיין בקנקנו של מוכר בהא לא אמר שמואל שהטלטול גורם דיין המתקיים בטלטול היה צריך שיתן לו כיון דא"ל למקפה והלכתא כעובדא דרב יוסף דשכר אינו מתקלקל כל כך ע"י טלטול כיין הלכך בשכר קי"ל כרב ובחמרא כשמואל:
 
 
 ###### Nimukei Yosef on Bava Batra 47a:12
@@ -91223,7 +92186,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/48a:7](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/48a:7)
 
 
-****פי' הר"ש ז"ל דאין לו חלק (למוכר) [לחנוני] בחבית אלא שנותן לו בעל היין למכור ויתן לו שכר טרחו והוא בקנקנו הילכך דינא הוא דמקבל ליה מיניה שהיין אינו של חנוני כדי דנימא מזלו גרם ולא בקנקנו שיוכל לטעון קנקנך קלקלו והמפרשים פירשו שהחנוני קנה היין כדמשמע הל' דאמר דזבין וא"ת א"כ אמאי יקבל אותו המוכר אפילו יהיה בקנקנו הא מצי למימר ליה לא איבעי לך לשהויי או חמרך אכתפיה דגברא שוור דמסתמא הלוקח הביאו לביתו והטלטול קלקלו י"ל דכיון דלקחו אדעתא דסבויי למכור אותו בחנות הוי כאילו א"ל למקפה בעינן ליה וה"ל למיתן ליה חמרא דמתקיים דכל היכא דגלי לו דעתו כאילו מפרש בהדיא הוא ומ"מ בקנקן דמוכר איירי וכדלעיל:
+פי' הר"ש ז"ל דאין לו חלק (למוכר) [לחנוני] בחבית אלא שנותן לו בעל היין למכור ויתן לו שכר טרחו והוא בקנקנו הילכך דינא הוא דמקבל ליה מיניה שהיין אינו של חנוני כדי דנימא מזלו גרם ולא בקנקנו שיוכל לטעון קנקנך קלקלו והמפרשים פירשו שהחנוני קנה היין כדמשמע הל' דאמר דזבין וא"ת א"כ אמאי יקבל אותו המוכר אפילו יהיה בקנקנו הא מצי למימר ליה לא איבעי לך לשהויי או חמרך אכתפיה דגברא שוור דמסתמא הלוקח הביאו לביתו והטלטול קלקלו י"ל דכיון דלקחו אדעתא דסבויי למכור אותו בחנות הוי כאילו א"ל למקפה בעינן ליה וה"ל למיתן ליה חמרא דמתקיים דכל היכא דגלי לו דעתו כאילו מפרש בהדיא הוא ומ"מ בקנקן דמוכר איירי וכדלעיל:
 
 
 ###### Nimukei Yosef on Bava Batra 48a:8
@@ -91619,7 +92582,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/50a:10](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/50a:10)
 
 
-**** הוא מתמה דהחדוש אינו על המותר דהא אינן שלו אלא הרביעיות לפיכך תאני רבין איפכא וטעמא דכיון דאיכא כ"כ לא מחיל מידי:
+הוא מתמה דהחדוש אינו על המותר דהא אינן שלו אלא הרביעיות לפיכך תאני רבין איפכא וטעמא דכיון דאיכא כ"כ לא מחיל מידי:
 
 
 ###### Nimukei Yosef on Bava Batra 50a:11
@@ -91863,7 +92826,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/52a:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/52a:2)
 
 
-**** ואע"ג דכתיב למען ירבו ימיכם וימי בניכם ולא בעי למימר ולא בנותיכם דהתם ברכה שאני ובודאי לבנים ובנות קא מברך אבל הכא אי בעי ליה למימר בנות ה"ל לפרושי:
+ואע"ג דכתיב למען ירבו ימיכם וימי בניכם ולא בעי למימר ולא בנותיכם דהתם ברכה שאני ובודאי לבנים ובנות קא מברך אבל הכא אי בעי ליה למימר בנות ה"ל לפרושי:
 
 
 ###### Nimukei Yosef on Bava Batra 52a:3
@@ -92096,7 +93059,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/53b:2](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/53b:2)
 
 
-****וחלק הראוי לאביו אע"פ שמת האב קודם שיבא ליד בנו או בתו היכא דליכא בן זוכין בו כדחזינן שזכו בנות צלפחד בחלק חפר אבי אביהן של מת וחלקו נכסיו עם שאר אחיו של מת חלק כחלק כאילו היה צלפחד קיים שהיה חולק עמהם בודאי ואם הוא בכור ומת קודם לכן קודם שיגיע לידו חלק בכורתו כצלפחד שמת בחיי חפר ולא בא לארץ ולא זכה בה אפ"ה בנותיו נטלו חלק בכורתו כאילו היה הוא קיים. ואע"ג דכתב קרא בכל אשר ימצא לו ודרשינן דוקא במה שהוא מוחזק ולא שהוא ראוי וחלק הארץ לא זכה בה חפר אפ"ה הא אמרינן בגמ' [דף קיט.] דארץ ישראל מוחזקת היא כיון דאמר רחמנא ונתתי אותה לכם מורשה כמי שהיו מוחזקין בה דמיא וכיון שכן כי היכי שהיה זוכה בה צלפחד אילו היה קיים ה"ה בניו וכן שנינו בתוספתא. ובירושלמי כיצד אין נוטל בראוי כבמוחזק מת אביו בחיי אבי אביו נוטל פי שנים מנכסי אביו ואינו נוטל פי שנים בנכסי אבי אביו ואם היה אביו בכור נוטל פי שנים מנכסי אבי אביו הרי מפורש שהבן נוטל חלק בכורת אביו מנכסי אבי אביו אע"ג שמת אביו קודם שיזכה בה אבל כשהבן בכור ולא האב אינו נוטל פי שנים מנכסי אבי אביו אפילו מאותו חלק הראוי להגיע לאביו מפני שהוא ראוי ואין הבכור נוטל בראוי אבל כשאביו בכור הוא עומד במקומו והוי כאילו האב נוטל בכורתו מאביו שהיה מוחזק בה ומעתה אפילו הוא בכור בן בכור אינו נוטל פי שנים כשבא לחלוק הירושה עם אחיו הבאה להם מאבי אביהם מפני שאמרנו שאין זוכה אלא בבכורת אביו כשהוא חולק עם אחי אביו משום שהוא כאביו ובמקומו הוא קם ובאותה בכורה שבא מצד האב כל הבנים שוין בה ואינו דין שיקח הוא אע"פ שהוא בכור טפי משאר אחיו כיון דמשום בכורתו אינו זוכה בנכסי אבי אביו דראוי הוא לגבי דידיה וכדאמרן וכן דעת הרב בן מג"ש ז"ל והסכימו האחרונים לפירושו אע"פ שלא כתב כן בה"ג ז"ל וברור הוא:
+וחלק הראוי לאביו אע"פ שמת האב קודם שיבא ליד בנו או בתו היכא דליכא בן זוכין בו כדחזינן שזכו בנות צלפחד בחלק חפר אבי אביהן של מת וחלקו נכסיו עם שאר אחיו של מת חלק כחלק כאילו היה צלפחד קיים שהיה חולק עמהם בודאי ואם הוא בכור ומת קודם לכן קודם שיגיע לידו חלק בכורתו כצלפחד שמת בחיי חפר ולא בא לארץ ולא זכה בה אפ"ה בנותיו נטלו חלק בכורתו כאילו היה הוא קיים. ואע"ג דכתב קרא בכל אשר ימצא לו ודרשינן דוקא במה שהוא מוחזק ולא שהוא ראוי וחלק הארץ לא זכה בה חפר אפ"ה הא אמרינן בגמ' [דף קיט.] דארץ ישראל מוחזקת היא כיון דאמר רחמנא ונתתי אותה לכם מורשה כמי שהיו מוחזקין בה דמיא וכיון שכן כי היכי שהיה זוכה בה צלפחד אילו היה קיים ה"ה בניו וכן שנינו בתוספתא. ובירושלמי כיצד אין נוטל בראוי כבמוחזק מת אביו בחיי אבי אביו נוטל פי שנים מנכסי אביו ואינו נוטל פי שנים בנכסי אבי אביו ואם היה אביו בכור נוטל פי שנים מנכסי אבי אביו הרי מפורש שהבן נוטל חלק בכורת אביו מנכסי אבי אביו אע"ג שמת אביו קודם שיזכה בה אבל כשהבן בכור ולא האב אינו נוטל פי שנים מנכסי אבי אביו אפילו מאותו חלק הראוי להגיע לאביו מפני שהוא ראוי ואין הבכור נוטל בראוי אבל כשאביו בכור הוא עומד במקומו והוי כאילו האב נוטל בכורתו מאביו שהיה מוחזק בה ומעתה אפילו הוא בכור בן בכור אינו נוטל פי שנים כשבא לחלוק הירושה עם אחיו הבאה להם מאבי אביהם מפני שאמרנו שאין זוכה אלא בבכורת אביו כשהוא חולק עם אחי אביו משום שהוא כאביו ובמקומו הוא קם ובאותה בכורה שבא מצד האב כל הבנים שוין בה ואינו דין שיקח הוא אע"פ שהוא בכור טפי משאר אחיו כיון דמשום בכורתו אינו זוכה בנכסי אבי אביו דראוי הוא לגבי דידיה וכדאמרן וכן דעת הרב בן מג"ש ז"ל והסכימו האחרונים לפירושו אע"פ שלא כתב כן בה"ג ז"ל וברור הוא:
 
 
 ###### Nimukei Yosef on Bava Batra 53b:3
@@ -92388,7 +93351,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/55b:8](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/55b:8)
 
 
-**** כיון דמשעה שנולד לא ידעינן אם זכר הוא שהרי סימניו היו מכוסין בבשר ורחמנא אמר שיהיה ניכר שהוא בן בצאתו מרחם אמו ולפיכך אם פשוט הוא הטומטום אינו ממעט בחלק בכורה כיצד אם הם ג' אחין בכור וב' פשוטין ואחד מהפשוטין טומטום והניח אביהם ו' מנין יסתלק הטומטום מהם כאילו אינו ויחלקו הבכור והפשוט הששה מנין נמצא שיגיע לחלק הבכור ד' מנין שהוא פי שנים יקח לעצמו ב' מנין שהם חלק בכורתו וב' המנין הנשארים יערבו אותם עם ב' המנין שהגיעו לחלק הפשוט ואותן ד' מנין יחלוקו בין שלשתם בשוה עם הטומטום נמצא שיגיע לחלק כל אחד מנה ושליש מנה נמצאו ביד הבכור ג' מנין ושליש נמצא שמרויח זה השליש משום סלוק הטומטום:
+כיון דמשעה שנולד לא ידעינן אם זכר הוא שהרי סימניו היו מכוסין בבשר ורחמנא אמר שיהיה ניכר שהוא בן בצאתו מרחם אמו ולפיכך אם פשוט הוא הטומטום אינו ממעט בחלק בכורה כיצד אם הם ג' אחין בכור וב' פשוטין ואחד מהפשוטין טומטום והניח אביהם ו' מנין יסתלק הטומטום מהם כאילו אינו ויחלקו הבכור והפשוט הששה מנין נמצא שיגיע לחלק הבכור ד' מנין שהוא פי שנים יקח לעצמו ב' מנין שהם חלק בכורתו וב' המנין הנשארים יערבו אותם עם ב' המנין שהגיעו לחלק הפשוט ואותן ד' מנין יחלוקו בין שלשתם בשוה עם הטומטום נמצא שיגיע לחלק כל אחד מנה ושליש מנה נמצאו ביד הבכור ג' מנין ושליש נמצא שמרויח זה השליש משום סלוק הטומטום:
 
 
 ###### Nimukei Yosef on Bava Batra 55b:9
@@ -92423,7 +93386,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/56a:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/56a:3)
 
 
-**** [ואין הבא אחריו בכור לנחלה] אבל אינו בכור לכהן זה הנולד אחרי כן דבפטר רחם תליא רחמנא וכבר הוה פטר רחם ביציאת ראשון אע"פ שהי' נפל ומ"מ לגבי בכורה דאב אינו תלוי בפטר רחם אלא בראשית אונו וכיון שהראשון היה נפל לא הפסיד דינו הנולד אחריו:
+[ואין הבא אחריו בכור לנחלה] אבל אינו בכור לכהן זה הנולד אחרי כן דבפטר רחם תליא רחמנא וכבר הוה פטר רחם ביציאת ראשון אע"פ שהי' נפל ומ"מ לגבי בכורה דאב אינו תלוי בפטר רחם אלא בראשית אונו וכיון שהראשון היה נפל לא הפסיד דינו הנולד אחריו:
 
 
 ###### Nimukei Yosef on Bava Batra 56a:4
@@ -92533,7 +93496,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/57a:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/57a:1)
 
 
-**** במסכת ערכין בפ' השיג יד (דף יז:) מפרש לה מדכתיב והוא עד או ראה או ידע אם לא יגיד בעינן ראיה והגדה בכשרות והא דבמביא גט [דף כג.] הכשיר כל שתחלתו וסופו בדעת ואע"פ שנשתנה התם קיום שטרות דרבנן והקילו בה רבנן משום עגונא:
+במסכת ערכין בפ' השיג יד (דף יז:) מפרש לה מדכתיב והוא עד או ראה או ידע אם לא יגיד בעינן ראיה והגדה בכשרות והא דבמביא גט [דף כג.] הכשיר כל שתחלתו וסופו בדעת ואע"פ שנשתנה התם קיום שטרות דרבנן והקילו בה רבנן משום עגונא:
 
 
 ###### Nimukei Yosef on Bava Batra 57a:2
@@ -92742,7 +93705,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/58b:3](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/58b:3)
 
 
-**** מה לי הורה מה לי הלכה מ"מ כולהו ס"ל דהלכה כר' יוחנן אם כן במאי קא מיפלגי:
+מה לי הורה מה לי הלכה מ"מ כולהו ס"ל דהלכה כר' יוחנן אם כן במאי קא מיפלגי:
 
 
 ###### Nimukei Yosef on Bava Batra 58b:4
@@ -93093,7 +94056,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/61a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/61a:4)
 
 
-**** מכר שליש איכא למימר דלהכי מכר והקדיש מעיקרא כדי להודיע על החזרה שמחזיר לבניו שהוא בדין כדהדר ליה :
+מכר שליש איכא למימר דלהכי מכר והקדיש מעיקרא כדי להודיע על החזרה שמחזיר לבניו שהוא בדין כדהדר ליה :
 
 
 ###### Nimukei Yosef on Bava Batra 61a:5
@@ -93810,7 +94773,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/64b:9](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/64b:9)
 
 
-**** פי' במתניתין (הוא) נתן ואע"פ שבשעה שהיה נותן להם האב היה אומר שדעתו לתת כיוצא בו לאחרים אין אומרין שעל מנת כן נתן להם. הריטב"א ז"ל:
+פי' במתניתין (הוא) נתן ואע"פ שבשעה שהיה נותן להם האב היה אומר שדעתו לתת כיוצא בו לאחרים אין אומרין שעל מנת כן נתן להם. הריטב"א ז"ל:
 
 
 ###### Nimukei Yosef on Bava Batra 64b:10
@@ -94035,7 +94998,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/66a:4](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/66a:4)
 
 
-**** [לשון גמרא והא דתניא ילדה זכר ונקבה אין לו אלא מנה במאי ומוקי לה במבשרני] אין לו אלא מנה. משמע שהייתי אומר שיטול יותר וטעמא מאי הא לא אמר אלא מנה. [במבשרני] משום דכיון דאמר בזכר מנה ובנקבה מנה הייתי אומר דכשאמר זכר ונקבה מנה מנה על כל אחד ואחד קאמר קמ"ל דאין לו אלא מנה ונ"ל דאף בנותן מתנה לאשר יולד לו לא יטול יותר דהא מדינא לא קני כלל כיון שלא יצא לאויר העולם אע"ג שהוא בעולם בבטן אמו ולא קני אלא משום תקנה ובשכיב מרע כדפירשנו במתני' הלכך די שיקנה מה שפירש ממש ואף אם אמר כן למה שילדה אשתי ואירע כן שכבר ילדה שהרי מועיל בו קנין אפ"ה לא מפקינן משאר הבנים היורשים המוחזקים אלא מה שפירש ממש בעינן והא דמוקי לה במבשרני שאין דעתו קרובה אליו היינו למעוטי דלא יהיב ליה בתאומים אם לא פירש כדאמרינן הכא דאמר נמי זכר ונקבה ממש דאילו בבניו כיון שדעתו של אדם קרובה אליהם יהיב נמי אפילו בתאומים לזכר כמו שאמר ולנקבה כמו שאמר כדפירשנו במתניתין:
+[לשון גמרא והא דתניא ילדה זכר ונקבה אין לו אלא מנה במאי ומוקי לה במבשרני] אין לו אלא מנה. משמע שהייתי אומר שיטול יותר וטעמא מאי הא לא אמר אלא מנה. [במבשרני] משום דכיון דאמר בזכר מנה ובנקבה מנה הייתי אומר דכשאמר זכר ונקבה מנה מנה על כל אחד ואחד קאמר קמ"ל דאין לו אלא מנה ונ"ל דאף בנותן מתנה לאשר יולד לו לא יטול יותר דהא מדינא לא קני כלל כיון שלא יצא לאויר העולם אע"ג שהוא בעולם בבטן אמו ולא קני אלא משום תקנה ובשכיב מרע כדפירשנו במתני' הלכך די שיקנה מה שפירש ממש ואף אם אמר כן למה שילדה אשתי ואירע כן שכבר ילדה שהרי מועיל בו קנין אפ"ה לא מפקינן משאר הבנים היורשים המוחזקים אלא מה שפירש ממש בעינן והא דמוקי לה במבשרני שאין דעתו קרובה אליו היינו למעוטי דלא יהיב ליה בתאומים אם לא פירש כדאמרינן הכא דאמר נמי זכר ונקבה ממש דאילו בבניו כיון שדעתו של אדם קרובה אליהם יהיב נמי אפילו בתאומים לזכר כמו שאמר ולנקבה כמו שאמר כדפירשנו במתניתין:
 
 
 ###### Nimukei Yosef on Bava Batra 66a:5
@@ -95844,7 +96807,7 @@ Version (He): Vilna Edition (Segments: 2038, License: Public Domain)
 [https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/75b:1](https://torahapp.org/share/book/Nimukei%20Yosef%20on%20Bava%20Batra/r/75b:1)
 
 
-****שכתוב בו עד אחד בגמרא פריך פשיטא:
+שכתוב בו עד אחד בגמרא פריך פשיטא:
 
 
 ###### Nimukei Yosef on Bava Batra 75b:2

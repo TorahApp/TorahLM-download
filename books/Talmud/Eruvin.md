@@ -51,7 +51,7 @@ If the entrance to the alleyway is **wider than ten cubits, one must diminish** 
 **גְּמָ׳** תְּנַן הָתָם: סוּכָּה שֶׁהִיא גְּבוֹהָה לְמַעְלָה מֵעֶשְׂרִים אַמָּה פְּסוּלָה, וְרַבִּי יְהוּדָה מַכְשִׁיר. מַאי שְׁנָא גַּבֵּי סוּכָּה דְּתָנֵי ״פְּסוּלָה״ וְגַבֵּי מָבוֹי תָּנֵי תַּקַּנְתָּא?
 
 
-**GEMARA:** **We learned** in a mishna **there,** in tractate *Sukka*: **A *sukka* that is more than twenty cubits high is unfit, and Rabbi Yehuda deems it fit.** The *halakhot* are similar in substance but differ in formulation, and accordingly the Gemara asks: **What is the difference** that **with regard to a *sukka*** the mishna **teaches** that it is **unfit, whereas with regard to an alleyway, it teaches** the method of **rectification,** that one must diminish the height of the cross beam?
+**GEMARA: We learned** in a mishna **there,** in tractate *Sukka*: **A *sukka* that is more than twenty cubits high is unfit, and Rabbi Yehuda deems it fit.** The *halakhot* are similar in substance but differ in formulation, and accordingly the Gemara asks: **What is the difference** that **with regard to a *sukka*** the mishna **teaches** that it is **unfit, whereas with regard to an alleyway, it teaches** the method of **rectification,** that one must diminish the height of the cross beam?
 
 
 ###### Eruvin 2a:4
@@ -2097,7 +2097,7 @@ Rav Yosef **said to** Abaye: **I do not know** in accordance with which of his t
 הַשְׁתָּא דַּאֲמַר לֵיהּ רַב שֵׁשֶׁת לְרַב שְׁמוּאֵל בַּר אַבָּא, וְאָמְרִי לֵיהּ לְרַב יוֹסֵף בַּר אַבָּא: אַסְבְּרָא לָךְ, כָּאן — שֶׁעֵירְבוּ, כָּאן — שֶׁלֹּא עֵירְבוּ.
 
 
-The Gemara comments: **Now that Rav Sheshet said to Rav Shmuel bar Abba, and some say** that he said **to Rav Yosef bar Abba: I will explain to you** Rav’s statement with regard to an alleyway that was breached along the entire length of its back wall into a courtyard. One must make a distinction based on the nature of the case: **Here**it is referring to a case **where** the residents of the courtyard **established an *eiruv*** together. In that case, Rav permits carrying in the alleyway and is not concerned with the breach into the courtyard, as the courtyard and the alleyway are treated as a single domain. **There** it is referring to a case **where** the residents **did not establish an *eiruv*** together. In that case, Rav prohibits carrying in the alleyway, because the alleyway now has new residents, i.e., the residents of the courtyard, who did not participate in the *eiruv*, and they prevent the residents of the alleyway from carrying.
+The Gemara comments: **Now that Rav Sheshet said to Rav Shmuel bar Abba, and some say** that he said **to Rav Yosef bar Abba: I will explain to you** Rav’s statement with regard to an alleyway that was breached along the entire length of its back wall into a courtyard. One must make a distinction based on the nature of the case: **Here** it is referring to a case **where** the residents of the courtyard **established an *eiruv*** together. In that case, Rav permits carrying in the alleyway and is not concerned with the breach into the courtyard, as the courtyard and the alleyway are treated as a single domain. **There** it is referring to a case **where** the residents **did not establish an *eiruv*** together. In that case, Rav prohibits carrying in the alleyway, because the alleyway now has new residents, i.e., the residents of the courtyard, who did not participate in the *eiruv*, and they prevent the residents of the alleyway from carrying.
 
 
 ###### Eruvin 7b:4
@@ -4718,7 +4718,7 @@ This is **to teach you that anyone who humbles himself, the Holy One, Blessed be
 **מַתְנִי׳** הַקּוֹרָה שֶׁאָמְרוּ רְחָבָה כְּדֵי לְקַבֵּל אָרִיחַ. וְאָרִיחַ, חֲצִי לְבֵנָה שֶׁל שְׁלֹשָׁה טְפָחִים. דַּיָּיהּ לַקּוֹרָה שֶׁתְּהֵא רְחָבָה טֶפַח כְּדֵי לְקַבֵּל אָרִיחַ לְרׇחְבּוֹ.
 
 
-**MISHNA:** **The** cross **beam, which** the Sages **stated** may be used to render an alleyway fit for one to carry within it, must be **wide enough to receive** and hold **a small brick. And** this **small brick** is **half a large brick,** which measures **three handbreadths,** i.e., a handbreadth and a half. **It is sufficient that the** cross **beam will be a handbreadth in width,** not a handbreadth and a half, **enough to hold a small brick across its width.**
+**MISHNA: The** cross **beam, which** the Sages **stated** may be used to render an alleyway fit for one to carry within it, must be **wide enough to receive** and hold **a small brick. And** this **small brick** is **half a large brick,** which measures **three handbreadths,** i.e., a handbreadth and a half. **It is sufficient that the** cross **beam will be a handbreadth in width,** not a handbreadth and a half, **enough to hold a small brick across its width.**
 
 
 ###### Eruvin 13b:16
@@ -5109,7 +5109,7 @@ The Gemara asks: **Isn’t it written** elsewhere with regard to Solomon’s Sea
 **מַתְנִי׳** לְחָיַיִן שֶׁאָמְרוּ — גּוֹבְהָן עֲשָׂרָה טְפָחִים, וְרׇחְבָּן וְעוֹבְיָין כׇּל שֶׁהוּא. רַבִּי יוֹסֵי אוֹמֵר: רׇחְבָּן שְׁלֹשָׁה טְפָחִים.
 
 
-**MISHNA:** **The side posts** the Sages **spoke** of with regard to rendering an alleyway fit for one to carry within it, **their height** must be at least **ten handbreadths, and their width and thickness** may be **any amount. Rabbi Yosei says: Their width** must be at least **three handbreadths.**
+**MISHNA: The side posts** the Sages **spoke** of with regard to rendering an alleyway fit for one to carry within it, **their height** must be at least **ten handbreadths, and their width and thickness** may be **any amount. Rabbi Yosei says: Their width** must be at least **three handbreadths.**
 
 
 ###### Eruvin 14b:11
@@ -5442,7 +5442,7 @@ The Gemara suggests: **Shall we say** that **Abaye and Rava disagree** only in a
 **מַתְנִי׳** בַּכֹּל עוֹשִׂין לְחָיַיִן אֲפִילּוּ בְּדָבָר שֶׁיֵּשׁ בּוֹ רוּחַ חַיִּים, וְרַבִּי מֵאִיר אוֹסֵר. וּמְטַמֵּא מִשּׁוּם גּוֹלֵל,
 
 
-**MISHNA:** **One may construct side posts from anything, even a living creature,** provided that it was properly attached to the entrance of the alleyway, **and Rabbi Meir prohibits** using a living creature as a side post. The mishna continues with a similar dispute: Even a living creature **imparts ritual impurity** if it used as the **covering of a grave.**
+**MISHNA: One may construct side posts from anything, even a living creature,** provided that it was properly attached to the entrance of the alleyway, **and Rabbi Meir prohibits** using a living creature as a side post. The mishna continues with a similar dispute: Even a living creature **imparts ritual impurity** if it used as the **covering of a grave.**
 
 
 
@@ -5467,7 +5467,7 @@ The Gemara suggests: **Shall we say** that **Abaye and Rava disagree** only in a
 **גְּמָ׳** תַּנְיָא, רַבִּי מֵאִיר אוֹמֵר: כָּל דָּבָר שֶׁיֵּשׁ בּוֹ רוּחַ חַיִּים אֵין עוֹשִׂין אוֹתוֹ לֹא דּוֹפֶן לְסוּכָּה וְלֹא לֶחִי לְמָבוֹי, לֹא פַּסִּין לְבֵירָאוֹת וְלֹא גּוֹלֵל לְקֶבֶר. מִשּׁוּם רַבִּי יוֹסֵי הַגְּלִילִי אָמְרוּ: אַף אֵין כּוֹתְבִין עָלָיו גִּיטֵּי נָשִׁים.
 
 
-**GEMARA:** **It was taught** in a *baraita* that **Rabbi Meir says: An animate object may neither be used as a wall for a *sukka*, nor as a side post for an alleyway, nor as** one of the upright **boards** surrounding **a well, nor as the covering of a grave. They said in the name of Rabbi Yosei HaGelili: Nor may one write women’s bills of divorce on it.**
+**GEMARA: It was taught** in a *baraita* that **Rabbi Meir says: An animate object may neither be used as a wall for a *sukka*, nor as a side post for an alleyway, nor as** one of the upright **boards** surrounding **a well, nor as the covering of a grave. They said in the name of Rabbi Yosei HaGelili: Nor may one write women’s bills of divorce on it.**
 
 
 ###### Eruvin 15b:3
@@ -5577,7 +5577,7 @@ The Gemara continues: **And the Rabbis** explain that **this** phrase: **A scrol
 **גְּמָ׳** אִיתְּמַר, פָּרוּץ כְּעוֹמֵד — רַב פָּפָּא אָמַר: מוּתָּר, רַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ אָמַר: אָסוּר.
 
 
-**GEMARA:** **It is stated** that the *amora’im* disagree about the case where the **breached** segment of the partition **equals the standing** portion. **Rav Pappa said: It is permitted** to carry within that enclosure. **Rav Huna, son of Rav Yehoshua, said: It is prohibited.**
+**GEMARA: It is stated** that the *amora’im* disagree about the case where the **breached** segment of the partition **equals the standing** portion. **Rav Pappa said: It is permitted** to carry within that enclosure. **Rav Huna, son of Rav Yehoshua, said: It is prohibited.**
 
 
 ###### Eruvin 15b:13
@@ -6034,7 +6034,7 @@ The mishna cites an additional dispute: **Any partition that is not** constructe
 **גְּמָ׳** אָמַר רַב הַמְנוּנָא אָמַר רַב: הֲרֵי אָמְרוּ, עוֹמֵד מְרוּבֶּה עַל הַפָּרוּץ בִּשְׁתִי — הָוֵי עוֹמֵד. בָּעֵי רַב הַמְנוּנָא: בְּעֵרֶב מַאי?
 
 
-**GEMARA:** **Rav Hamnuna said** that **Rav said:** It was concluded in the previous mishna that the Rabbis **said** that **in** the case of a partition that consists only of **warp,** i.e., vertical, elements, if **the standing** segment of the partition **is greater than the breached** segment, the fence **is** considered **standing. Rav Hamnuna raised a dilemma: What is** the *halakha* in the case of a partition that consists only of **woof,** i.e., horizontal, elements? Is it also considered standing if the standing segment is greater than the breached segment, or not?
+**GEMARA: Rav Hamnuna said** that **Rav said:** It was concluded in the previous mishna that the Rabbis **said** that **in** the case of a partition that consists only of **warp,** i.e., vertical, elements, if **the standing** segment of the partition **is greater than the breached** segment, the fence **is** considered **standing. Rav Hamnuna raised a dilemma: What is** the *halakha* in the case of a partition that consists only of **woof,** i.e., horizontal, elements? Is it also considered standing if the standing segment is greater than the breached segment, or not?
 
 
 ###### Eruvin 16b:14
@@ -6389,7 +6389,7 @@ The Gemara answers: **There is** a practical halakhic difference **between them*
 **גְּמָ׳** תָּנוּ רַבָּנַן: מַחֲנֶה הַיּוֹצֵאת לְמִלְחֶמֶת הָרְשׁוּת מוּתָּרִין בְּגֶזֶל עֵצִים יְבֵשִׁים. רַבִּי יְהוּדָה בֶּן תֵּימָא אוֹמֵר: אַף חוֹנִין בְּכׇל מָקוֹם. וּבִמְקוֹם שֶׁנֶּהֶרְגוּ שָׁם נִקְבָּרִין.
 
 
-**GEMARA:** **The Sages taught** in a *Tosefta*: With regard to a military **camp that goes out to** wage **an optional war, it is permitted** for the soldiers **to steal dry wood. Rabbi Yehuda ben Teima says: They may also encamp in any location,** even if they damage the field in which they are encamped. **And in the place where they were killed, there they are buried** and the owner of the site cannot object, as moving the corpse for burial elsewhere dishonors the dead.
+**GEMARA: The Sages taught** in a *Tosefta*: With regard to a military **camp that goes out to** wage **an optional war, it is permitted** for the soldiers **to steal dry wood. Rabbi Yehuda ben Teima says: They may also encamp in any location,** even if they damage the field in which they are encamped. **And in the place where they were killed, there they are buried** and the owner of the site cannot object, as moving the corpse for burial elsewhere dishonors the dead.
 
 
 ###### Eruvin 17a:17
@@ -6620,7 +6620,7 @@ Rather, **this is** the **difficulty for Rabbi Yonatan:** The prohibition agains
 מַתְנִי׳ **עוֹשִׂין פַּסִּין** לְבֵירָאוֹת.
 
 
-**MISHNA:** **One may arrange** upright **boards [*passin*] around a well** in the public domain in order to permit drawing water from the well on Shabbat. A well is usually at least four handbreadths wide and ten handbreadths deep. Therefore, it is considered a private domain, and it is prohibited to draw water from it on Shabbat, as that would constitute a violation of the prohibition to carry from a private domain into a public one. The Sages therefore instituted that a virtual partition may be built in the area surrounding the well, so that the enclosed area could be considered a private domain, thus permitting use of the well and carrying of the water within the partitioned area.
+**MISHNA: One may arrange** upright **boards [*passin*] around a well** in the public domain in order to permit drawing water from the well on Shabbat. A well is usually at least four handbreadths wide and ten handbreadths deep. Therefore, it is considered a private domain, and it is prohibited to draw water from it on Shabbat, as that would constitute a violation of the prohibition to carry from a private domain into a public one. The Sages therefore instituted that a virtual partition may be built in the area surrounding the well, so that the enclosed area could be considered a private domain, thus permitting use of the well and carrying of the water within the partitioned area.
 
 
 ###### Eruvin 17b:16
@@ -8935,7 +8935,7 @@ The Gemara adds: **Rabbi Shimon ben Elazar stated a principle:** With regard to 
 **מַתְנִי׳** רַבִּי יְהוּדָה אוֹמֵר: אִם הָיָה דֶּרֶךְ רְשׁוּת הָרַבִּים מַפְסַקְתָּן — יְסַלְּקֶנָּה לִצְדָדִין. וַחֲכָמִים אוֹמְרִים: אֵינוֹ צָרִיךְ.
 
 
-**MISHNA:** **Rabbi Yehuda says: If the path of the public domain passes through** the area of the upright boards surrounding a well **and obstructs it, one must divert** the path **to the sides,** so that the public will circumvent the enclosed area; otherwise, the partition is invalid and the enclosed area cannot be regarded as a private domain. **And the Rabbis say: One need not** divert the path of the public domain, for the partition is valid even if many people pass through it.
+**MISHNA: Rabbi Yehuda says: If the path of the public domain passes through** the area of the upright boards surrounding a well **and obstructs it, one must divert** the path **to the sides,** so that the public will circumvent the enclosed area; otherwise, the partition is invalid and the enclosed area cannot be regarded as a private domain. **And the Rabbis say: One need not** divert the path of the public domain, for the partition is valid even if many people pass through it.
 
 
 ###### Eruvin 22a:20
@@ -8946,7 +8946,7 @@ The Gemara adds: **Rabbi Shimon ben Elazar stated a principle:** With regard to 
 **גְּמָ׳** רַבִּי יוֹחָנָן וְרַבִּי אֶלְעָזָר דְּאָמְרִי תַּרְוַויְיהוּ: כָּאן הוֹדִיעֲךָ כּוֹחָן שֶׁל מְחִיצּוֹת.
 
 
-**GEMARA:** **Rabbi Yoḥanan and Rabbi Elazar both said: Here,** the Rabbis **informed you of the strength of partitions;** although a path of the public domain passes through the partitions and the partitions do not constitute effective barriers, they are still strong enough to allow one to carry.
+**GEMARA: Rabbi Yoḥanan and Rabbi Elazar both said: Here,** the Rabbis **informed you of the strength of partitions;** although a path of the public domain passes through the partitions and the partitions do not constitute effective barriers, they are still strong enough to allow one to carry.
 
 
 ###### Eruvin 22a:21
@@ -9293,7 +9293,7 @@ Rava **said to him: Did you say the paths of Beit Gilgul? Joshua,** who conquere
 **גְּמָ׳** אָמַר רַב יוֹסֵף אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: הֲלָכָה כְּרַבִּי יְהוּדָה בֶּן בָּבָא. וְאָמַר רַב יוֹסֵף אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: לֹא הוּתְּרוּ פַּסֵּי בֵירָאוֹת אֶלָּא לִבְאֵר מַיִם חַיִּים בִּלְבַד.
 
 
-**GEMARA:** **Rav Yosef said** that **Rav Yehuda said** that **Shmuel said:** The ***halakha* is in accordance with** the opinion of **Rabbi Yehuda ben Bava. And Rav Yosef** also **said** that **Rav Yehuda said** that **Shmuel said:** Upright **boards** surrounding a **well were permitted only in** the case of **a well** containing potable, running **spring water.**
+**GEMARA: Rav Yosef said** that **Rav Yehuda said** that **Shmuel said:** The ***halakha* is in accordance with** the opinion of **Rabbi Yehuda ben Bava. And Rav Yosef** also **said** that **Rav Yehuda said** that **Shmuel said:** Upright **boards** surrounding a **well were permitted only in** the case of **a well** containing potable, running **spring water.**
 
 
 ###### Eruvin 23a:2
@@ -9337,7 +9337,7 @@ The Gemara comments: **And it was necessary** to cite both of these statements, 
 **מַתְנִי׳** וְעוֹד אָמַר רַבִּי יְהוּדָה בֶּן בָּבָא: הַגִּינָּה וְהַקַּרְפֵּף שֶׁהֵן שִׁבְעִים אַמָּה וְשִׁירַיִים עַל שִׁבְעִים אַמָּה וְשִׁירַיִים הַמּוּקָּפוֹת גָּדֵר גָּבוֹהַּ עֲשָׂרָה טְפָחִים — מְטַלְטְלִין בְּתוֹכָהּ, וּבִלְבַד שֶׁיְּהֵא בָּהּ שׁוֹמֵירָה אוֹ בֵּית דִּירָה, אוֹ שֶׁתְּהֵא סְמוּכָה לָעִיר.
 
 
-**MISHNA:** **And furthermore, Rabbi Yehuda ben Bava said:** With regard to **a garden or a *karpef*,** an enclosed courtyard used for storage, **that is** not more than **seventy cubits and a remainder,** a little more, as will be explained below, **by seventy cubits and a remainder, and is surrounded by a wall ten handbreadths high, one may carry inside it,** as it constitutes a proper private domain. This is **provided that it contains a watchman’s booth or a dwelling place, or it is near the town** in which its owner lives, so that he uses it and it is treated like a dwelling.
+**MISHNA: And furthermore, Rabbi Yehuda ben Bava said:** With regard to **a garden or a *karpef*,** an enclosed courtyard used for storage, **that is** not more than **seventy cubits and a remainder,** a little more, as will be explained below, **by seventy cubits and a remainder, and is surrounded by a wall ten handbreadths high, one may carry inside it,** as it constitutes a proper private domain. This is **provided that it contains a watchman’s booth or a dwelling place, or it is near the town** in which its owner lives, so that he uses it and it is treated like a dwelling.
 
 
 ###### Eruvin 23a:6
@@ -10752,7 +10752,7 @@ The mishna records yet another teaching handed down by Rabbi Elai: **And I also 
 מַתְנִי׳ **בַּכֹּל מְעָרְבִין** וּמִשְׁתַּתְּפִין, חוּץ מִן הַמַּיִם וּמִן הַמֶּלַח.
 
 
-**MISHNA:** **One may establish a joining** of houses in courtyards [*eiruv ḥatzerot*] in order to permit carrying on Shabbat in a courtyard shared by two or more houses, and one may establish a joining of Shabbat borders [*eiruv teḥumin*] in order to extend the distance one is permitted to walk on Shabbat; **and** similarly, **one may merge** courtyards in order to permit carrying in an alleyway shared by two or more courtyards. This may be done **with all** kinds of food **except for water and salt,** as they are not considered foods and therefore may not be used for these purposes.
+**MISHNA: One may establish a joining** of houses in courtyards [*eiruv ḥatzerot*] in order to permit carrying on Shabbat in a courtyard shared by two or more houses, and one may establish a joining of Shabbat borders [*eiruv teḥumin*] in order to extend the distance one is permitted to walk on Shabbat; **and** similarly, **one may merge** courtyards in order to permit carrying in an alleyway shared by two or more courtyards. This may be done **with all** kinds of food **except for water and salt,** as they are not considered foods and therefore may not be used for these purposes.
 
 
 ###### Eruvin 26b:18
@@ -10810,7 +10810,7 @@ It was additionally stated that one may establish an *eiruv teḥumin* **for a p
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: אֵין לְמֵידִין מִן הַכְּלָלוֹת, וַאֲפִילּוּ בִּמְקוֹם שֶׁנֶּאֱמַר בּוֹ חוּץ.
 
 
-**GEMARA:** **Rabbi Yoḥanan said: One may not learn from general statements,** i.e., when a general statement is made in a mishna using the word all, it is not to be understood as an all-inclusive, general statement without exceptions. This is true **even in a place where it says** the word **except.** Even in that case, there may be other exceptions to the rule that are not listed.
+**GEMARA: Rabbi Yoḥanan said: One may not learn from general statements,** i.e., when a general statement is made in a mishna using the word all, it is not to be understood as an all-inclusive, general statement without exceptions. This is true **even in a place where it says** the word **except.** Even in that case, there may be other exceptions to the rule that are not listed.
 
 
 ###### Eruvin 27a:3
@@ -12517,7 +12517,7 @@ The Gemara answers: **Rav Yosef** could have **said to you:** In fact, **all agr
 **מַתְנִי׳** מְעָרְבִין בִּדְמַאי, וּבְמַעֲשֵׂר רִאשׁוֹן שֶׁנִּטְּלָה תְּרוּמָתוֹ, וּבְמַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּפְדּוּ, וְהַכֹּהֲנִים בְּחַלָּה.
 
 
-**MISHNA:** **One may establish an *eiruv* with *demai*,** produce purchased from one who may not have separated the required tithes, **and** similarly, one may establish an *eiruv* **with** the **first tithe whose *teruma* has been taken** in order to be given to a priest, **and with** the **second tithe and consecrated articles that have been redeemed; and priests** may establish an *eiruv* **with *ḥalla*,** the portion of dough that must be given to a priest.
+**MISHNA: One may establish an *eiruv* with *demai*,** produce purchased from one who may not have separated the required tithes, **and** similarly, one may establish an *eiruv* **with** the **first tithe whose *teruma* has been taken** in order to be given to a priest, **and with** the **second tithe and consecrated articles that have been redeemed; and priests** may establish an *eiruv* **with *ḥalla*,** the portion of dough that must be given to a priest.
 
 
 ###### Eruvin 31a:11
@@ -12988,7 +12988,7 @@ The Gemara asks: **With regard to what** principle **do they disagree?** The Gem
 **גְּמָ׳** יָתֵיב רַבִּי חִיָּיא בַּר אַבָּא וְרַבִּי אַסִּי וְרָבָא בַּר נָתָן, וְיָתֵיב רַב נַחְמָן גַּבַּיְיהוּ, וְיָתְבִי וְקָאָמְרִי: הַאי אִילָן, דְּקָאֵי הֵיכָא? אִילֵּימָא דְּקָאֵי בִּרְשׁוּת הַיָּחִיד, מָה לִי לְמַעְלָה מָה לִי לְמַטָּה? רְשׁוּת הַיָּחִיד עוֹלָה עַד לָרָקִיעַ.
 
 
-**GEMARA:** **Rabbi Ḥiyya bar Abba sat, and** with him sat **Rabbi Asi and Rava bar Natan, and Rav Naḥman sat beside them, and they sat and said: This tree** mentioned in the mishna, **where does it stand? If you say it stands in the private domain, what** is the difference **to me** whether the *eiruv* is placed **above** ten handbreadths or **below** ten handbreadths? **The private domain ascends to the sky,** and there is no difference whether an object is above or below ten handbreadths.
+**GEMARA: Rabbi Ḥiyya bar Abba sat, and** with him sat **Rabbi Asi and Rava bar Natan, and Rav Naḥman sat beside them, and they sat and said: This tree** mentioned in the mishna, **where does it stand? If you say it stands in the private domain, what** is the difference **to me** whether the *eiruv* is placed **above** ten handbreadths or **below** ten handbreadths? **The private domain ascends to the sky,** and there is no difference whether an object is above or below ten handbreadths.
 
 
 ###### Eruvin 32b:5
@@ -13385,7 +13385,7 @@ The Gemara answers: This ruling **is necessary only** in a case **where** the pi
 **גְּמָ׳** רָמֵי לֵיהּ רַב אַדָּא בַּר מַתְנָא לְרָבָא: תָּלוּשׁ וְנָעוּץ — אִין. לֹא תָּלוּשׁ וְנָעוּץ — לָא. מַנִּי? רַבָּנַן הִיא, דְּאָמְרִי: כׇּל דָּבָר שֶׁהוּא מִשּׁוּם שְׁבוּת גָּזְרוּ עָלָיו בֵּין הַשְּׁמָשׁוֹת. וְהָא אָמְרַתְּ רֵישָׁא רַבִּי! רֵישָׁא רַבִּי וְסֵיפָא רַבָּנַן?!
 
 
-**GEMARA:** **Rav Adda bar Mattana raised a contradiction before Rava** concerning two tannaitic rulings: The mishna states that if the reed **was detached** from its place of growth **and** then **stuck** into the ground, **yes,** the *eiruv* is valid. That indicates that if it **was not detached and** then **stuck** back into the ground, **no,** the *eiruv* is not valid. In accordance with **whose** opinion is this mishna? **It is** in accordance with the opinion of **the Rabbis, who say: Anything that is** prohibited on Shabbat **due to rabbinic decree [*shevut*],** such as using a tree on Shabbat, **they issued the decree** to apply even **during twilight.** Therefore, if the *eiruv* was on top of a reed that was still attached to the ground in its original place of growth, since it is prohibited by rabbinic decree to make use of trees on Shabbat, one cannot remove the *eiruv* from its place at the time that he must establish his Shabbat residence, and therefore his *eiruv* is invalid. But **didn’t you say** that **the first clause,** i.e., the previous mishna, is in accordance with the opinion of **Rabbi** Yehuda HaNasi? How can you say that **the first clause** is in accordance with the opinion of **Rabbi** Yehuda HaNasi **and the latter clause** is in accordance with the opinion of **the Rabbis?**
+**GEMARA: Rav Adda bar Mattana raised a contradiction before Rava** concerning two tannaitic rulings: The mishna states that if the reed **was detached** from its place of growth **and** then **stuck** into the ground, **yes,** the *eiruv* is valid. That indicates that if it **was not detached and** then **stuck** back into the ground, **no,** the *eiruv* is not valid. In accordance with **whose** opinion is this mishna? **It is** in accordance with the opinion of **the Rabbis, who say: Anything that is** prohibited on Shabbat **due to rabbinic decree [*shevut*],** such as using a tree on Shabbat, **they issued the decree** to apply even **during twilight.** Therefore, if the *eiruv* was on top of a reed that was still attached to the ground in its original place of growth, since it is prohibited by rabbinic decree to make use of trees on Shabbat, one cannot remove the *eiruv* from its place at the time that he must establish his Shabbat residence, and therefore his *eiruv* is invalid. But **didn’t you say** that **the first clause,** i.e., the previous mishna, is in accordance with the opinion of **Rabbi** Yehuda HaNasi? How can you say that **the first clause** is in accordance with the opinion of **Rabbi** Yehuda HaNasi **and the latter clause** is in accordance with the opinion of **the Rabbis?**
 
 
 ###### Eruvin 34b:6
@@ -13473,7 +13473,7 @@ The Gemara raises a question with regard to the previously cited *baraita*: **Is
 **מַתְנִי׳** נְתָנוֹ בְּמִגְדָּל וְאָבַד הַמַּפְתֵּחַ — הֲרֵי זֶה עֵירוּב. רַבִּי אֱלִיעֶזֶר אוֹמֵר: אִם אֵינוֹ יוֹדֵעַ שֶׁהַמַּפְתֵּחַ בִּמְקוֹמוֹ — אֵינוֹ עֵירוּב.
 
 
-**MISHNA:** **If one put** the *eiruv* **in a cupboard** and locked it, **and the key was lost,** so that he is now unable to open the cupboard and access the *eiruv*, **it is** nonetheless a valid ***eiruv*. Rabbi Eliezer says: If he does not know that the key is in its place, it is not** a valid ***eiruv*.**
+**MISHNA: If one put** the *eiruv* **in a cupboard** and locked it, **and the key was lost,** so that he is now unable to open the cupboard and access the *eiruv*, **it is** nonetheless a valid ***eiruv*. Rabbi Eliezer says: If he does not know that the key is in its place, it is not** a valid ***eiruv*.**
 
 
 ###### Eruvin 34b:14
@@ -14134,7 +14134,7 @@ The mishna continues: **And if he said: Establish an *eiruv* for me with** the c
 **מַתְנִי׳** מַתְנֶה אָדָם עַל עֵירוּבוֹ, וְאוֹמֵר: אִם בָּאוּ גּוֹיִם מִן הַמִּזְרָח — עֵירוּבִי לַמַּעֲרָב. מִן הַמַּעֲרָב — עֵירוּבִי לַמִּזְרָח. אִם בָּאוּ לְכָאן וּלְכָאן — לִמְקוֹם שֶׁאֶרְצֶה אֵלֵךְ. לֹא בָּאוּ לֹא לְכָאן וְלֹא לְכָאן — הֲרֵינִי כִּבְנֵי עִירִי.
 
 
-**MISHNA:** **A person may make a condition with regard to his *eiruv*** of Shabbat borders. In other words, he need not decide in advance in which direction his *eiruv* should take effect. For example, he may deposit an *eiruv* on each of two opposite sides of his town, **and say: If gentiles come from the east, my *eiruv* is in the west,** so that I can escape in that direction; and if they come **from the west, my *eiruv* is in the east. If they come from here and from there,** i.e., from both directions, **I will go wherever I wish,** and my *eiruv* will retroactively take effect in that direction; and **if they do not come** at all, **neither from here nor from there, I will be like** the rest of **the inhabitants of my town** and give up both *eiruvin* that I deposited, leaving me with two thousand cubits in all directions from the town.
+**MISHNA: A person may make a condition with regard to his *eiruv*** of Shabbat borders. In other words, he need not decide in advance in which direction his *eiruv* should take effect. For example, he may deposit an *eiruv* on each of two opposite sides of his town, **and say: If gentiles come from the east, my *eiruv* is in the west,** so that I can escape in that direction; and if they come **from the west, my *eiruv* is in the east. If they come from here and from there,** i.e., from both directions, **I will go wherever I wish,** and my *eiruv* will retroactively take effect in that direction; and **if they do not come** at all, **neither from here nor from there, I will be like** the rest of **the inhabitants of my town** and give up both *eiruvin* that I deposited, leaving me with two thousand cubits in all directions from the town.
 
 
 ###### Eruvin 36b:4
@@ -14572,7 +14572,7 @@ The Gemara answers: **This is what they said to him: According to our** own opin
 **מַתְנִי׳** רַבִּי אֱלִיעֶזֶר אוֹמֵר: יוֹם טוֹב הַסָּמוּךְ לַשַּׁבָּת, בֵּין מִלְּפָנֶיהָ וּבֵין מִלְּאַחֲרֶיהָ — מְעָרֵב אָדָם שְׁנֵי עֵירוּבִין, וְאוֹמֵר: עֵירוּבִי בָּרִאשׁוֹן לַמִּזְרָח וּבַשֵּׁנִי לַמַּעֲרָב; בָּרִאשׁוֹן לַמַּעֲרָב וּבַשֵּׁנִי לַמִּזְרָח; עֵירוּבִי בָּרִאשׁוֹן, וּבַשֵּׁנִי כִּבְנֵי עִירִי; עֵירוּבִי בַּשֵּׁנִי, וּבְרִאשׁוֹן כִּבְנֵי עִירִי.
 
 
-**MISHNA:** **Rabbi Eliezer says:** With regard to **a Festival adjacent to Shabbat, whether before it,** on a Friday, **or after it,** on a Sunday, **a person** may **establish two *eiruvin*** of Shabbat borders [*teḥumin*] **and say** as follows: **My *eiruv* on the first** day shall be **to the east, and on the second** day **to the west.** Alternatively, one may say: **On the first** day it shall be **to the west and on the second** day **to the east.** Similarly, one may say: **My *eiruv*** shall apply **on the first** day, **but on the second** day I shall be **like** the rest of **the inhabitants of my town,** or: **My *eiruv*** shall apply **on the second** day, **but on the first** day I shall be **like** the rest of **the inhabitants of my town.**
+**MISHNA: Rabbi Eliezer says:** With regard to **a Festival adjacent to Shabbat, whether before it,** on a Friday, **or after it,** on a Sunday, **a person** may **establish two *eiruvin*** of Shabbat borders [*teḥumin*] **and say** as follows: **My *eiruv* on the first** day shall be **to the east, and on the second** day **to the west.** Alternatively, one may say: **On the first** day it shall be **to the west and on the second** day **to the east.** Similarly, one may say: **My *eiruv*** shall apply **on the first** day, **but on the second** day I shall be **like** the rest of **the inhabitants of my town,** or: **My *eiruv*** shall apply **on the second** day, **but on the first** day I shall be **like** the rest of **the inhabitants of my town.**
 
 
 ###### Eruvin 38a:3
@@ -15095,7 +15095,7 @@ The Gemara adds: **And the Rabbis,** who do not accept the opinion of Shmuel, ar
 **גְּמָ׳** מַאן ״לֹא הוֹדוּ לוֹ״? אָמַר רַב: רַבִּי יוֹסֵי הִיא, דְּתַנְיָא: מוֹדִים חֲכָמִים לְרַבִּי אֱלִיעֶזֶר בְּרֹאשׁ הַשָּׁנָה שֶׁהָיָה יָרֵא שֶׁמָּא תִּתְעַבֵּר, מְעָרֵב אָדָם שְׁנֵי עֵירוּבִין, וְאוֹמֵר: עֵירוּבִי בָּרִאשׁוֹן לַמִּזְרָח, וּבַשֵּׁנִי לַמַּעֲרָב. בָּרִאשׁוֹן לַמַּעֲרָב, וּבַשֵּׁנִי לַמִּזְרָח. עֵירוּבִי בָּרִאשׁוֹן, וּבַשֵּׁנִי כִּבְנֵי עִירִי. עֵירוּבִי בַּשֵּׁנִי, וּבָרִאשׁוֹן כִּבְנֵי עִירִי. רַבִּי יוֹסֵי אוֹסֵר.
 
 
-**GEMARA:** **Who are** the Sages who **did not agree with** Rabbi Yehuda? **Rav said: It is** those who follow the opinion of **Rabbi Yosei, as it was taught** in the *Tosefta*: Even though **the Rabbis** disagree with him about a Festival and Shabbat that occur on consecutive days and say that one cannot make two separate *eiruvin* for the two days, they **concede to Rabbi Eliezer** with regard to **Rosh HaShana that** if **a person feared that** the month of Elul **might be extended, he may establish two *eiruvin* and say: My *eiruv* on the first** day shall be **to the east, and on the second** day **to the west,** or: **On the first** day it shall be **to the west, and on the second** day **to the east,** or: **My *eiruv*** shall apply **on the first** day, **but on the second** day I shall be **like** the rest of **the inhabitants of my town,** or: **My *eiruv*** shall apply **on the second** day, **but on the first** day I shall be **like** the rest of **the inhabitants of my town.** But **Rabbi Yosei prohibits** it.
+**GEMARA: Who are** the Sages who **did not agree with** Rabbi Yehuda? **Rav said: It is** those who follow the opinion of **Rabbi Yosei, as it was taught** in the *Tosefta*: Even though **the Rabbis** disagree with him about a Festival and Shabbat that occur on consecutive days and say that one cannot make two separate *eiruvin* for the two days, they **concede to Rabbi Eliezer** with regard to **Rosh HaShana that** if **a person feared that** the month of Elul **might be extended, he may establish two *eiruvin* and say: My *eiruv* on the first** day shall be **to the east, and on the second** day **to the west,** or: **On the first** day it shall be **to the west, and on the second** day **to the east,** or: **My *eiruv*** shall apply **on the first** day, **but on the second** day I shall be **like** the rest of **the inhabitants of my town,** or: **My *eiruv*** shall apply **on the second** day, **but on the first** day I shall be **like** the rest of **the inhabitants of my town.** But **Rabbi Yosei prohibits** it.
 
 
 ###### Eruvin 39a:13
@@ -17526,7 +17526,7 @@ The Gemara refutes this proof by asking: **What is** David’s **dilemma? If you
 **גְּמָ׳** תַּנְיָא, אָמַר רַבִּי יְהוּדָה: מַעֲשֶׂה בְּרַבִּי טַרְפוֹן שֶׁהָיָה מְהַלֵּךְ בַּדֶּרֶךְ וְחָשְׁכָה לוֹ, וְלָן חוּץ לָעִיר. לְשַׁחֲרִית מְצָאוּהוּ רוֹעֵי בָקָר, אָמְרוּ לוֹ: רַבִּי, הֲרֵי הָעִיר לְפָנֶיךָ, הִכָּנֵס! נִכְנַס וְיָשַׁב בְּבֵית הַמִּדְרָשׁ, וְדָרַשׁ כׇּל הַיּוֹם כּוּלּוֹ.
 
 
-**GEMARA:** **It was taught** in a *baraita* that **Rabbi Yehuda said: It once happened that Rabbi Tarfon was walking along the way** on Shabbat eve, **and night fell upon him, and he spent the night outside the town. In the morning, cowherds** who came to graze their cattle outside the town **found him** and **said to him: Master, the town is before you; enter. He entered and sat in the study hall and taught the entire day.** This indicates that one is permitted to enter.
+**GEMARA: It was taught** in a *baraita* that **Rabbi Yehuda said: It once happened that Rabbi Tarfon was walking along the way** on Shabbat eve, **and night fell upon him, and he spent the night outside the town. In the morning, cowherds** who came to graze their cattle outside the town **found him** and **said to him: Master, the town is before you; enter. He entered and sat in the study hall and taught the entire day.** This indicates that one is permitted to enter.
 
 
 ###### Eruvin 45a:23
@@ -17628,7 +17628,7 @@ With regard to a case where there **were three** people in this situation, **and
 **גְּמָ׳** בָּעֵי רָבָא: מַאי קָסָבַר רַבִּי יוֹחָנָן בֶּן נוּרִי? מִסְבָּר קָא סָבַר: חֶפְצֵי הֶפְקֵר קוֹנִין שְׁבִיתָה.
 
 
-**GEMARA:** **Rava raised a dilemma: What does Rabbi Yoḥanan ben Nuri hold?** Does **he hold** that **ownerless objects acquire residence** for Shabbat, i.e., even an article that does not belong to anyone acquires residence at the onset of Shabbat and can therefore be carried two thousand cubits in each direction?
+**GEMARA: Rava raised a dilemma: What does Rabbi Yoḥanan ben Nuri hold?** Does **he hold** that **ownerless objects acquire residence** for Shabbat, i.e., even an article that does not belong to anyone acquires residence at the onset of Shabbat and can therefore be carried two thousand cubits in each direction?
 
 
 ###### Eruvin 45b:5
@@ -19858,7 +19858,7 @@ A *baraita* **was taught in accordance with** the opinion of **Shmuel. If one er
 לֵימָא תֶּיהְוֵי תְּיוּבְתֵּיהּ דְּרַב? רַב תַּנָּא הוּא וּפָלֵיג.
 
 
-The Gemara poses a question: **Let us say** that this *baraita* is a **conclusive refutation of** the opinion of **Rav?** The Gemara answers: This *baraita* indeed differs with Rav’s ruling. Nevertheless, his opinion is not disqualified, as **Rav himself** had ***tanna*** status and therefore, unlike later *amora’im*, could **disagree**with opinions of *tanna’im*.
+The Gemara poses a question: **Let us say** that this *baraita* is a **conclusive refutation of** the opinion of **Rav?** The Gemara answers: This *baraita* indeed differs with Rav’s ruling. Nevertheless, his opinion is not disqualified, as **Rav himself** had ***tanna*** status and therefore, unlike later *amora’im*, could **disagree** with opinions of *tanna’im*.
 
 
 ###### Eruvin 50b:16
@@ -20486,7 +20486,7 @@ We learned in the mishna that **Rabbi Meir says: Anyone who can establish an *ei
 **מַתְנִי׳** מִי שֶׁיָּצָא חוּץ לַתְּחוּם אֲפִילּוּ אַמָּה אַחַת לֹא יִכָּנֵס. רַבִּי אֱלִיעֶזֶר אוֹמֵר: שְׁתַּיִם — יִכָּנֵס, שָׁלֹשׁ — לֹא יִכָּנֵס.
 
 
-**MISHNA:** **One who** intentionally, not for the purpose of performing a mitzva, **went out beyond** his Shabbat **limit, even** if only **one** cubit, **may not reenter. Rabbi Eliezer says:** If he went out **two** cubits **he may reenter;** however, if he went out **three** cubits **he may not reenter.**
+**MISHNA: One who** intentionally, not for the purpose of performing a mitzva, **went out beyond** his Shabbat **limit, even** if only **one** cubit, **may not reenter. Rabbi Eliezer says:** If he went out **two** cubits **he may reenter;** however, if he went out **three** cubits **he may not reenter.**
 
 
 ###### Eruvin 52b:7
@@ -20497,7 +20497,7 @@ We learned in the mishna that **Rabbi Meir says: Anyone who can establish an *ei
 **גְּמָ׳** אָמַר רַבִּי חֲנִינָא: רַגְלוֹ אַחַת בְּתוֹךְ הַתְּחוּם, וְרַגְלוֹ אַחַת חוּץ לַתְּחוּם — לֹא יִכָּנֵס, דִּכְתִיב: ״אִם תָּשִׁיב מִשַּׁבָּת רַגְלֶךָ״. ״רַגְלְךָ״ כְּתִיב.
 
 
-**GEMARA:** **Rabbi Ḥanina said:** If **one of his feet was within the** Shabbat **limit, and his other foot was beyond the** Shabbat **limit, he may not reenter, as it is written: “If you turn away your feet [*raglekha*] due to Shabbat”** (Isaiah 58:13). The word *raglekha* **is written** in defective form without the letter *yod*, and can therefore be read as **your foot** in the singular, indicating that Shabbat can be desecrated by the reentry of even a single foot.
+**GEMARA: Rabbi Ḥanina said:** If **one of his feet was within the** Shabbat **limit, and his other foot was beyond the** Shabbat **limit, he may not reenter, as it is written: “If you turn away your feet [*raglekha*] due to Shabbat”** (Isaiah 58:13). The word *raglekha* **is written** in defective form without the letter *yod*, and can therefore be read as **your foot** in the singular, indicating that Shabbat can be desecrated by the reentry of even a single foot.
 
 
 ###### Eruvin 52b:8
@@ -20593,7 +20593,7 @@ The Gemara raises another difficulty. **But wasn’t it taught** in a different 
 מַתְנִי׳ **כֵּיצַד מְעַבְּרִין** אֶת הֶעָרִים? בַּיִת נִכְנָס בַּיִת יוֹצֵא, פִּגּוּם נִכְנָס פִּגּוּם יוֹצֵא, הָיוּ שָׁם גְּדוּדִיּוֹת גְּבוֹהוֹת עֲשָׂרָה טְפָחִים,
 
 
-**MISHNA:** **How does one extend** the boundaries of **cities** in order to ensure that all its protrusions are included within the borders of the city? He extends a straight line across the edge of the city, and if **a house is recessed and** another **house protrudes,** or **a turret [*pagum*] is recessed and** another **turret protrudes** from that line, and similarly, if **there were remnants** of walls **ten handbreadths high,**
+**MISHNA: How does one extend** the boundaries of **cities** in order to ensure that all its protrusions are included within the borders of the city? He extends a straight line across the edge of the city, and if **a house is recessed and** another **house protrudes,** or **a turret [*pagum*] is recessed and** another **turret protrudes** from that line, and similarly, if **there were remnants** of walls **ten handbreadths high,**
 
 
 
@@ -22501,7 +22501,7 @@ Rav Ashi **said to him: This** statement **applies only to a circle** enclosed *
 **מַתְנִי׳** נוֹתְנִין קַרְפֵּף לָעִיר, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: לֹא אָמְרוּ קַרְפֵּף אֶלָּא בֵּין שְׁתֵּי עֲיָירוֹת, אִם יֵשׁ לָזוֹ שִׁבְעִים אַמָּה וְשִׁירַיִים וּלָזוֹ שִׁבְעִים אַמָּה וְשִׁירַיִים — עוֹשֶׂה קַרְפֵּף אֶת שְׁתֵּיהֶן לִהְיוֹת אֶחָד.
 
 
-**MISHNA:** **One allocates a *karpef* to** every **city,** i.e., the measure of a *karpef*, which is slightly more than seventy cubits, is added to every city, and the two thousand cubits of the Shabbat limit are measured from there; **this is the statement of Rabbi Meir. And the Rabbis say: They spoke of** the addition of **a *karpef* only** with regard to the space **between two** adjacent **cities.** How so? **If this** city **has seventy cubits and a remainder** vacant on one side, **and that** city **has seventy cubits and a remainder** vacant on the adjacent side, and the two areas of seventy-plus cubits overlap, **the *karpef* combines the two** cities **into one.**
+**MISHNA: One allocates a *karpef* to** every **city,** i.e., the measure of a *karpef*, which is slightly more than seventy cubits, is added to every city, and the two thousand cubits of the Shabbat limit are measured from there; **this is the statement of Rabbi Meir. And the Rabbis say: They spoke of** the addition of **a *karpef* only** with regard to the space **between two** adjacent **cities.** How so? **If this** city **has seventy cubits and a remainder** vacant on one side, **and that** city **has seventy cubits and a remainder** vacant on the adjacent side, and the two areas of seventy-plus cubits overlap, **the *karpef* combines the two** cities **into one.**
 
 
 ###### Eruvin 57a:12
@@ -22746,7 +22746,7 @@ Rava **went out** and **showed** Rav Safra **the foundations of a wall** of one 
 **מַתְנִי׳** אֵין מוֹדְדִין אֶלָּא בְּחֶבֶל שֶׁל חֲמִשִּׁים אַמָּה, לֹא פָּחוֹת וְלֹא יוֹתֵר. וְלֹא יִמְדּוֹד אֶלָּא כְּנֶגֶד לִבּוֹ.
 
 
-**MISHNA:** **One may measure** a Shabbat limit **only with a rope fifty cubits** long, **no less and no more,** as will be explained in the Gemara. **And one may measure** the limit **only at the level of one’s heart,** i.e., whoever comes to measure the limit must hold the rope next to his chest.
+**MISHNA: One may measure** a Shabbat limit **only with a rope fifty cubits** long, **no less and no more,** as will be explained in the Gemara. **And one may measure** the limit **only at the level of one’s heart,** i.e., whoever comes to measure the limit must hold the rope next to his chest.
 
 
 ###### Eruvin 57b:16
@@ -23575,7 +23575,7 @@ It is stated in the mishna that **Rabbi Shimon says:** The excluded area must be
 **מַתְנִי׳** מִי שֶׁהָיָה בַּמִּזְרָח וְאָמַר לִבְנוֹ: ״עָרֵב לִי בַּמַּעֲרָב״, בַּמַּעֲרָב וַאֲמַר לִבְנוֹ: ״עָרֵב לִי בַּמִּזְרָח״, אִם יֵשׁ הֵימֶנּוּ וּלְבֵיתוֹ אַלְפַּיִם אַמָּה, וּלְעֵירוּבוֹ יוֹתֵר מִכָּאן — מוּתָּר לְבֵיתוֹ, וְאָסוּר לְעֵירוּבוֹ.
 
 
-**MISHNA:** **One who was to the east** of his home when Shabbat began, **and he had said to his son** before Shabbat: **Establish an *eiruv* for me to the west;** or, if he was **to the west** of his home **and he had said to his son: Establish an *eiruv* for me to the east,** the *halakha* is as follows: **If there is** a distance of **two thousand cubits from his** current location **to his house, and** the distance **to his *eiruv* is greater than this, he is permitted** to walk **to his house,** and from there he may walk two thousand cubits in every direction, **but it is prohibited** for him **to** walk to the spot where his son had deposited **his *eiruv*.**
+**MISHNA: One who was to the east** of his home when Shabbat began, **and he had said to his son** before Shabbat: **Establish an *eiruv* for me to the west;** or, if he was **to the west** of his home **and he had said to his son: Establish an *eiruv* for me to the east,** the *halakha* is as follows: **If there is** a distance of **two thousand cubits from his** current location **to his house, and** the distance **to his *eiruv* is greater than this, he is permitted** to walk **to his house,** and from there he may walk two thousand cubits in every direction, **but it is prohibited** for him **to** walk to the spot where his son had deposited **his *eiruv*.**
 
 
 ###### Eruvin 60a:19
@@ -23633,7 +23633,7 @@ If, however, **he placed** his *eiruv* **outside the** city’s **boundary, even
 **גְּמָ׳** קָא סָלְקָא דַּעְתָּךְ: ״לַמִּזְרָח״, לְמִזְרַח בֵּיתוֹ. ״לַמַּעֲרָב״, לְמַעֲרַב בֵּיתוֹ.
 
 
-**GEMARA:** **It** might **enter your mind** to say that when the mishna states that one was standing **to the east,** it means that he was standing **to the east of his house** and that he had instructed his son to establish an *eiruv* to the west of his house. Similarly, when it states that he was standing **to the west,** it means that he was positioned **to the west of his house** and that he had instructed his son to establish an *eiruv* to the east of his house. In such a case, the person’s house is located between him and his *eiruv*.
+**GEMARA: It** might **enter your mind** to say that when the mishna states that one was standing **to the east,** it means that he was standing **to the east of his house** and that he had instructed his son to establish an *eiruv* to the west of his house. Similarly, when it states that he was standing **to the west,** it means that he was positioned **to the west of his house** and that he had instructed his son to establish an *eiruv* to the east of his house. In such a case, the person’s house is located between him and his *eiruv*.
 
 
 ###### Eruvin 60b:3
@@ -23955,7 +23955,7 @@ The Gemara asks: If so, we should be concerned about the reverse scenario, that 
 **מַתְנִי׳** אַנְשֵׁי עִיר גְּדוֹלָה מְהַלְּכִין אֶת כׇּל עִיר קְטַנָּה, וְאַנְשֵׁי עִיר קְטַנָּה מְהַלְּכִין אֶת כׇּל עִיר גְּדוֹלָה. כֵּיצַד? מִי שֶׁהָיָה בְּעִיר גְּדוֹלָה וְנָתַן אֶת עֵירוּבוֹ בְּעִיר קְטַנָּה, בְּעִיר קְטַנָּה וְנָתַן אֶת עֵירוּבוֹ בְּעִיר גְּדוֹלָה — מְהַלֵּךְ אֶת כּוּלָּהּ, וְחוּצָה לָהּ אַלְפַּיִם אַמָּה.
 
 
-**MISHNA:** **The residents of a large city may walk through an entire small city, and the residents of a small city may walk through an entire large city,** even if part of it is located more than two thousand cubits from their city. **How so? One who was in a large city and placed his *eiruv* in a small city,** or one who was **in a small city and placed his *eiruv* in a large city, may walk** through **the entire** city in which he placed his *eiruv* **and** another **two thousand cubits beyond it,** as the entire city is considered as though it were only four cubits.
+**MISHNA: The residents of a large city may walk through an entire small city, and the residents of a small city may walk through an entire large city,** even if part of it is located more than two thousand cubits from their city. **How so? One who was in a large city and placed his *eiruv* in a small city,** or one who was **in a small city and placed his *eiruv* in a large city, may walk** through **the entire** city in which he placed his *eiruv* **and** another **two thousand cubits beyond it,** as the entire city is considered as though it were only four cubits.
 
 
 ###### Eruvin 61a:21
@@ -24002,7 +24002,7 @@ The Rabbis **said to him: When** does this apply? **When** the cave **has no res
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שָׁבַת בְּעִיר חֲרֵיבָה, לְרַבָּנַן מְהַלֵּךְ אֶת כּוּלָּהּ וְחוּצָה לָהּ אַלְפַּיִם אַמָּה. הִנִּיחַ אֶת עֵירוּבוֹ בְּעִיר חֲרֵיבָה — אֵין לוֹ מִמְּקוֹם עֵירוּבוֹ אֶלָּא אַלְפַּיִם אַמָּה. רַבִּי אֶלְעָזָר אוֹמֵר: אֶחָד שָׁבַת וְאֶחָד הִנִּיחַ — מְהַלֵּךְ אֶת כּוּלָּהּ וְחוּצָה לָהּ אַלְפַּיִם אַמָּה.
 
 
-**GEMARA:** **Rav Yehuda said that Shmuel said:** If **one established his Shabbat residence in a desolate city** whose walls are still standing, **according to the Rabbis he may walk through all of it** as though it were four cubits, **and** he may walk an additional **two thousand cubits beyond it.** If, however, **he** merely **placed his *eiruv* in a desolate city, he has only two thousand cubits from the place of his *eiruv*.** The Rabbis distinguish between one who establishes his Shabbat residence by actually being present in that location at the onset of Shabbat and one who does so by placing his *eiruv* there before Shabbat. **Rabbi Elazar says: Whether he established his Shabbat residence** through his physical presence **or he** merely **placed his *eiruv*** there, **he may walk through all of it and** another **two thousand cubits beyond it.**
+**GEMARA: Rav Yehuda said that Shmuel said:** If **one established his Shabbat residence in a desolate city** whose walls are still standing, **according to the Rabbis he may walk through all of it** as though it were four cubits, **and** he may walk an additional **two thousand cubits beyond it.** If, however, **he** merely **placed his *eiruv* in a desolate city, he has only two thousand cubits from the place of his *eiruv*.** The Rabbis distinguish between one who establishes his Shabbat residence by actually being present in that location at the onset of Shabbat and one who does so by placing his *eiruv* there before Shabbat. **Rabbi Elazar says: Whether he established his Shabbat residence** through his physical presence **or he** merely **placed his *eiruv*** there, **he may walk through all of it and** another **two thousand cubits beyond it.**
 
 
 ###### Eruvin 61b:2
@@ -24109,7 +24109,7 @@ The Gemara relates that **Mar Yehuda** once **found the residents of Mavrakhta p
 מַתְנִי׳ **הַדָּר** עִם הַנׇּכְרִי בֶּחָצֵר, אוֹ עִם מִי שֶׁאֵינוֹ מוֹדֶה בָּעֵירוּב — הֲרֵי זֶה אוֹסֵר עָלָיו.
 
 
-**MISHNA:** **One who resides with a gentile in** the same **courtyard, or** one who lives in the same courtyard **with one who does not accept** the principle of ***eiruv*,** even though he is not a gentile, such as a Samaritan [*Kuti*], **this** person **renders it prohibited for him** to carry from his own house into the courtyard or from the courtyard into his house, unless he rents this person’s rights in the courtyard, as will be explained below.
+**MISHNA: One who resides with a gentile in** the same **courtyard, or** one who lives in the same courtyard **with one who does not accept** the principle of ***eiruv*,** even though he is not a gentile, such as a Samaritan [*Kuti*], **this** person **renders it prohibited for him** to carry from his own house into the courtyard or from the courtyard into his house, unless he rents this person’s rights in the courtyard, as will be explained below.
 
 
 ###### Eruvin 61b:12
@@ -24156,7 +24156,7 @@ The Gemara relates that **Mar Yehuda** once **found the residents of Mavrakhta p
 **גְּמָ׳** יָתֵיב אַבָּיֵי בַּר אָבִין וְרַב חִינָּנָא בַּר אָבִין, וְיָתֵיב אַבָּיֵי גַּבַּיְיהוּ, וְיָתְבִי וְקָאָמְרִי: בִּשְׁלָמָא רַבִּי מֵאִיר קָסָבַר דִּירַת גּוֹי שְׁמָהּ דִּירָה, וְלָא שְׁנָא חַד וְלָא שְׁנָא תְּרֵי.
 
 
-**GEMARA:** **Abaye bar Avin and Rav Ḥinana bar Avin were sitting, and Abaye was sitting beside them, and they sat and said: Granted,** the opinion of **Rabbi Meir,** the author of the unattributed mishna, is clear, as **he holds** that **the residence of a gentile is considered a** significant **residence.** In other words, the gentile living in the courtyard is considered a resident who has a share in the courtyard. Since he cannot join in an *eiruv* with the Jew, he renders it prohibited for the Jew to carry from his house to the courtyard or from the courtyard to his house. Consequently, the case of **one** Jew living in the courtyard is **no different** from the case of **two** Jews living there. In both cases, the gentile renders it prohibited for carrying.
+**GEMARA: Abaye bar Avin and Rav Ḥinana bar Avin were sitting, and Abaye was sitting beside them, and they sat and said: Granted,** the opinion of **Rabbi Meir,** the author of the unattributed mishna, is clear, as **he holds** that **the residence of a gentile is considered a** significant **residence.** In other words, the gentile living in the courtyard is considered a resident who has a share in the courtyard. Since he cannot join in an *eiruv* with the Jew, he renders it prohibited for the Jew to carry from his house to the courtyard or from the courtyard to his house. Consequently, the case of **one** Jew living in the courtyard is **no different** from the case of **two** Jews living there. In both cases, the gentile renders it prohibited for carrying.
 
 
 ###### Eruvin 62a:2
@@ -27006,7 +27006,7 @@ The Gemara raises a difficulty: If so, **say** an explanation of **the last clau
 **מַתְנִי׳** אַנְשֵׁי חָצֵר שֶׁשָּׁכַח אֶחָד מֵהֶן וְלֹא עֵירַב — בֵּיתוֹ אָסוּר מִלְּהַכְנִיס וּמִלְּהוֹצִיא לוֹ וְלָהֶם, וְשֶׁלָּהֶם מוּתָּרִין לוֹ וְלָהֶם. נָתְנוּ לוֹ רְשׁוּתָן — הוּא מוּתָּר, וְהֵן אֲסוּרִין.
 
 
-**MISHNA:** **If one of the residents of a courtyard forgot and did not participate in an *eiruv*** with the other residents before Shabbat, and on Shabbat he renounced his rights in the courtyard to the other residents, **his house is prohibited** both **to him,** who forgot to establish an *eiruv*, **and to them,** the other residents, **to bring in** objects from the courtyard to his house **or to take** them **out** from his house into the courtyard. **But their** houses **are permitted** both **to him and to them,** for taking objects out into the courtyard and for bringing them in. **If they gave** away **their rights** in the courtyard **to him,** i.e., if they renounced their rights in his favor, **he is permitted** to carry from his house into the courtyard, **but they are prohibited** from doing so.
+**MISHNA: If one of the residents of a courtyard forgot and did not participate in an *eiruv*** with the other residents before Shabbat, and on Shabbat he renounced his rights in the courtyard to the other residents, **his house is prohibited** both **to him,** who forgot to establish an *eiruv*, **and to them,** the other residents, **to bring in** objects from the courtyard to his house **or to take** them **out** from his house into the courtyard. **But their** houses **are permitted** both **to him and to them,** for taking objects out into the courtyard and for bringing them in. **If they gave** away **their rights** in the courtyard **to him,** i.e., if they renounced their rights in his favor, **he is permitted** to carry from his house into the courtyard, **but they are prohibited** from doing so.
 
 
 ###### Eruvin 69b:11
@@ -27675,7 +27675,7 @@ If, however, he was in partnership **with this** one **in wine and with that** o
 **גְּמָ׳** אָמַר רַב: וּבִכְלִי אֶחָד. אָמַר רָבָא, דַּיְקָא נָמֵי דְּקָתָנֵי: לָזֶה בְּיַיִן וְלָזֶה בְּשֶׁמֶן — צְרִיכִין לְעָרֵב. אִי אָמְרַתְּ בִּשְׁלָמָא: רֵישָׁא בִּכְלִי אֶחָד, וְסֵיפָא בִּשְׁנֵי כֵלִים — שַׁפִּיר. אֶלָּא אִי אָמְרַתְּ: רֵישָׁא בִּשְׁנֵי כֵלִים, וְסֵיפָא בִּשְׁנֵי כֵלִים — מָה לִי יַיִן וָיַיִן, מָה לִי יַיִן וָשֶׁמֶן?!
 
 
-**GEMARA:** **Rav said:** The *halakha* that one who is in partnership in wine with both his neighbors need not establish an *eiruv* applies only if their wine is **in one vessel. Rava said:** The language of the mishna **is also precise, as it teaches:** If he was in partnership **with this one in wine and with the** other **one in oil, they must establish an *eiruv*. Granted, if you say** that **the first clause** of the mishna deals **with one vessel, and the latter clause** deals **with two vessels,** one of wine and one of oil, **it is well. But, if you say** that **the first clause** of the mishna speaks **of two vessels, and the latter clause** also speaks **of two vessels, what** difference is it **to me** if it is **wine and wine or wine and oil?** The *halakha* should be the same in both cases.
+**GEMARA: Rav said:** The *halakha* that one who is in partnership in wine with both his neighbors need not establish an *eiruv* applies only if their wine is **in one vessel. Rava said:** The language of the mishna **is also precise, as it teaches:** If he was in partnership **with this one in wine and with the** other **one in oil, they must establish an *eiruv*. Granted, if you say** that **the first clause** of the mishna deals **with one vessel, and the latter clause** deals **with two vessels,** one of wine and one of oil, **it is well. But, if you say** that **the first clause** of the mishna speaks **of two vessels, and the latter clause** also speaks **of two vessels, what** difference is it **to me** if it is **wine and wine or wine and oil?** The *halakha* should be the same in both cases.
 
 
 ###### Eruvin 71a:16
@@ -27945,7 +27945,7 @@ The Gemara **raises an objection** from the *baraita* itself. **And the Rabbis s
 **גְּמָ׳** אָמַר רַב נַחְמָן: מַחְלוֹקֶת בִּמְסִיפָס, אֲבָל בִּמְחִיצָה עֲשָׂרָה — דִּבְרֵי הַכֹּל עֵירוּב לְכׇל חֲבוּרָה וַחֲבוּרָה. אִיכָּא דְּאָמְרִי, אָמַר רַב נַחְמָן: אַף בִּמְסִיפָס מַחְלוֹקֶת.
 
 
-**GEMARA:** **Rav Naḥman said:** The **dispute** applies only where they divided the hall **with a partition of pegs [*mesifas*]. However,** if they divided it **with** a sturdy **partition ten** handbreadths high, **all agree** that a separate contribution to the ***eiruv*** is required **for each and every group,** as this certainly divides the hall into separate living quarters. **Some say** a different version of the previous passage, according to which **Rav Naḥman said** as follows: **Even** where they merely divided the room **with a partition of pegs,** there is a **dispute** about whether this is considered a full-fledged partition.
+**GEMARA: Rav Naḥman said:** The **dispute** applies only where they divided the hall **with a partition of pegs [*mesifas*]. However,** if they divided it **with** a sturdy **partition ten** handbreadths high, **all agree** that a separate contribution to the ***eiruv*** is required **for each and every group,** as this certainly divides the hall into separate living quarters. **Some say** a different version of the previous passage, according to which **Rav Naḥman said** as follows: **Even** where they merely divided the room **with a partition of pegs,** there is a **dispute** about whether this is considered a full-fledged partition.
 
 
 ###### Eruvin 72a:8
@@ -28832,7 +28832,7 @@ If the residents of both courtyards **put their *eiruv* in one place, and one** 
 **גְּמָ׳** כִּי אֲתָא רַב דִּימִי אָמַר רַבִּי יַנַּאי: זוֹ דִּבְרֵי רַבִּי עֲקִיבָא, דְּאָמַר: אֲפִילּוּ רֶגֶל הַמּוּתֶּרֶת בִּמְקוֹמָהּ — אוֹסֶרֶת שֶׁלֹּא בִּמְקוֹמָהּ. אֲבָל חֲכָמִים אוֹמְרִים: כְּשֵׁם שֶׁרֶגֶל הַמּוּתֶּרֶת אֵינָהּ אוֹסֶרֶת — כָּךְ רֶגֶל הָאֲסוּרָה אֵינָהּ אוֹסֶרֶת.
 
 
-**GEMARA:** **When Rav Dimi came** from Eretz Yisrael to Babylonia **he said** in the name of **Rabbi Yannai: This** mishna, which states that if the residents of the outer courtyard established an *eiruv* but the residents of the inner one did not, they are both prohibited from carrying, is **the statement of Rabbi Akiva, who said: Even** the **foot** of one **who is permitted in its** own **place,** i.e., even someone from a courtyard in which he is permitted to carry, **renders** it **prohibited when** he is **not in its** own **place.** If he enjoys the right of entry to another courtyard he is considered like a resident of that courtyard as well, and if he does not participate in the *eiruv*, no one in that courtyard may carry. **However, the Rabbis say: Just as** the **foot** of one **who is permitted** in its own place **does not render** it **prohibited** to carry in another courtyard, **so** too, the **foot** of one **who is prohibited** in his place **does not render** it **prohibited** to carry in another courtyard. Consequently, if only the residents of the outer courtyard established an *eiruv*, the residents of the inner one do not render it prohibited to carry in the outer courtyard.
+**GEMARA: When Rav Dimi came** from Eretz Yisrael to Babylonia **he said** in the name of **Rabbi Yannai: This** mishna, which states that if the residents of the outer courtyard established an *eiruv* but the residents of the inner one did not, they are both prohibited from carrying, is **the statement of Rabbi Akiva, who said: Even** the **foot** of one **who is permitted in its** own **place,** i.e., even someone from a courtyard in which he is permitted to carry, **renders** it **prohibited when** he is **not in its** own **place.** If he enjoys the right of entry to another courtyard he is considered like a resident of that courtyard as well, and if he does not participate in the *eiruv*, no one in that courtyard may carry. **However, the Rabbis say: Just as** the **foot** of one **who is permitted** in its own place **does not render** it **prohibited** to carry in another courtyard, **so** too, the **foot** of one **who is prohibited** in his place **does not render** it **prohibited** to carry in another courtyard. Consequently, if only the residents of the outer courtyard established an *eiruv*, the residents of the inner one do not render it prohibited to carry in the outer courtyard.
 
 
 ###### Eruvin 75a:10
@@ -30572,7 +30572,7 @@ It was further taught in the *baraita*: **And you** can **say likewise with rega
 **מַתְנִי׳** כֵּיצַד מִשְׁתַּתְּפִין בְּמָבוֹי? מַנִּיחַ אֶת הֶחָבִית, וְאוֹמֵר: הֲרֵי זוֹ לְכׇל בְּנֵי מָבוֹי, וּמְזַכֶּה לָהֶן עַל יְדֵי בְּנוֹ וּבִתּוֹ הַגְּדוֹלִים, וְעַל יְדֵי עַבְדּוֹ וְשִׁפְחָתוֹ הָעִבְרִים, וְעַל יְדֵי אִשְׁתּוֹ.
 
 
-**MISHNA:** **How does one merge** the courtyards that open **into the alleyway,** if a person wishes to act on behalf of all the residents of the alleyway? **He places a barrel** filled with his own food **and says: This is for all the residents of the alleyway.** For this gift to be acquired by the others, someone must accept it on their behalf, **and** the *tanna* therefore teaches that **he** may **confer possession to them** even **by means of his adult son or daughter, and** likewise **by means of his Hebrew slave or maidservant,** whom he does not own, **and by means of his wife.** These people may acquire the *eiruv* on behalf of all the residents of the alleyway.
+**MISHNA: How does one merge** the courtyards that open **into the alleyway,** if a person wishes to act on behalf of all the residents of the alleyway? **He places a barrel** filled with his own food **and says: This is for all the residents of the alleyway.** For this gift to be acquired by the others, someone must accept it on their behalf, **and** the *tanna* therefore teaches that **he** may **confer possession to them** even **by means of his adult son or daughter, and** likewise **by means of his Hebrew slave or maidservant,** whom he does not own, **and by means of his wife.** These people may acquire the *eiruv* on behalf of all the residents of the alleyway.
 
 
 ###### Eruvin 79b:11
@@ -30594,7 +30594,7 @@ It was further taught in the *baraita*: **And you** can **say likewise with rega
 **גְּמָ׳** אָמַר רַב יְהוּדָה: חָבִית שֶׁל שִׁיתּוּפֵי מְבוֹאוֹת צָרִיךְ לְהַגְבִּיהַּ מִן הַקַּרְקַע טֶפַח.
 
 
-**GEMARA:** **Rav Yehuda said:** With regard to **a barrel for the merging of alleyways,** the one acquiring it on behalf of the alleyway’s residents **must raise** it **a handbreadth from the ground,** as he must perform a valid act of acquisition on their behalf.
+**GEMARA: Rav Yehuda said:** With regard to **a barrel for the merging of alleyways,** the one acquiring it on behalf of the alleyway’s residents **must raise** it **a handbreadth from the ground,** as he must perform a valid act of acquisition on their behalf.
 
 
 ###### Eruvin 79b:13
@@ -30996,7 +30996,7 @@ The Gemara clarifies their opinions: With regard to **the one who said** that on
 **מַתְנִי׳** נִתְמַעֵט הָאוֹכֶל — מוֹסִיף וּמְזַכֶּה, וְאֵין צָרִיךְ לְהוֹדִיעַ. נִתּוֹסְפוּ עֲלֵיהֶן — מוֹסִיף וּמְזַכֶּה, וְצָרִיךְ לְהוֹדִיעַ.
 
 
-**MISHNA:** **If the food** in the barrel for the merging of the alleyway **diminished** and was less than the requisite measure, **one** may **add** a little of his own **and confer possession** to the others, **and he need not inform** them of his addition. However, if new residents **were added to** the residents of the alleyway, **he may add** food on behalf of those residents **and confer possession** to them, **and he must inform** the new residents of their inclusion in the merging of alleyways.
+**MISHNA: If the food** in the barrel for the merging of the alleyway **diminished** and was less than the requisite measure, **one** may **add** a little of his own **and confer possession** to the others, **and he need not inform** them of his addition. However, if new residents **were added to** the residents of the alleyway, **he may add** food on behalf of those residents **and confer possession** to them, **and he must inform** the new residents of their inclusion in the merging of alleyways.
 
 
 ###### Eruvin 80b:6
@@ -31150,7 +31150,7 @@ And Rav Yehuda **incidentally teaches us that** food for **two meals consists of
 **מַתְנִי׳** בַּכֹּל מְעָרְבִין וּמִשְׁתַּתְּפִין, חוּץ מִן הַמַּיִם וּמִן הַמֶּלַח, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: כִּכָּר הוּא עֵירוּב, אֲפִילּוּ מַאֲפֶה סְאָה, וְהוּא פְּרוּסָה — אֵין מְעָרְבִין בָּהּ. כִּכָּר כְּאִיסָּר וְהוּא שָׁלֵם — מְעָרְבִין בּוֹ.
 
 
-**MISHNA:** **One** may **join** courtyards **and merge** alleyways **with all** types of food, **except for water and salt,** as they are not considered foods. This is **the statement of Rabbi Eliezer. Rabbi Yehoshua says** that a different limitation applies: A whole **loaf** may be used for **an *eiruv*.** With regard to **a baked** product even the size **of a *se’a*, if it** consists of **pieces, one** may **not join** courtyards **with it.** However, with regard to **a loaf,** even one the size of **an *issar*, if it is whole, one** may **join** courtyards **with it.**
+**MISHNA: One** may **join** courtyards **and merge** alleyways **with all** types of food, **except for water and salt,** as they are not considered foods. This is **the statement of Rabbi Eliezer. Rabbi Yehoshua says** that a different limitation applies: A whole **loaf** may be used for **an *eiruv*.** With regard to **a baked** product even the size **of a *se’a*, if it** consists of **pieces, one** may **not join** courtyards **with it.** However, with regard to **a loaf,** even one the size of **an *issar*, if it is whole, one** may **join** courtyards **with it.**
 
 
 
@@ -31340,7 +31340,7 @@ Having mentioned this verse, the Gemara asks a related question: **What is** the
 **מַתְנִי׳** נוֹתֵן אָדָם מָעָה לַחֶנְוָנִי וְלַנַּחְתּוֹם כְּדֵי שֶׁיְּזַכֶּה לוֹ עֵירוּב, דִּבְרֵי רַבִּי אֱלִיעֶזֶר.
 
 
-**MISHNA:** **A person** may **give a *ma’a*** coin **to a grocer or a baker,** if they live in the same alleyway or courtyard, **so that** the grocer or baker **will confer upon him possession** of wine or bread **for** a merging of the alleyway or **an *eiruv*,** if other residents come to them to purchase these products for that purpose. This is **the statement of Rabbi Eliezer.**
+**MISHNA: A person** may **give a *ma’a*** coin **to a grocer or a baker,** if they live in the same alleyway or courtyard, **so that** the grocer or baker **will confer upon him possession** of wine or bread **for** a merging of the alleyway or **an *eiruv*,** if other residents come to them to purchase these products for that purpose. This is **the statement of Rabbi Eliezer.**
 
 
 ###### Eruvin 81a:18
@@ -31695,7 +31695,7 @@ The Gemara answers: **That** opinion in the *baraita*, with regard to those disq
 **מַתְנִי׳** כֵּיצַד מִשְׁתַּתְּפִין בִּתְחוּמִין? מַנִּיחַ אֶת הֶחָבִית, וְאוֹמֵר: הֲרֵי זֶה לְכׇל בְּנֵי עִירִי, לְכׇל מִי שֶׁיֵּלֵךְ לְבֵית הָאֵבֶל אוֹ לְבֵית הַמִּשְׁתֶּה. וְכׇל שֶׁקִּיבֵּל עָלָיו מִבְּעוֹד יוֹם — מוּתָּר, מִשֶּׁתֶּחְשַׁךְ — אָסוּר. שֶׁאֵין מְעָרְבִין מִשֶּׁתֶּחְשַׁךְ.
 
 
-**MISHNA:** **How does one participate in** the joining of Shabbat **boundaries?** One who wishes to establish a joining of Shabbat boundaries for himself and others **places a barrel** of food in the location he designates as their place of residence, **and says: This is for all the residents of my town, for anyone who** wishes to **go** on Shabbat **to a house of mourning or to a house of** a wedding **feast** situated beyond the Shabbat limit. **Anyone who accepted upon himself while it was still day,** i.e., before the onset of Shabbat, that he will rely on the *eiruv*, **is permitted** to rely upon it; but if one did so only **after nightfall,** he is **prohibited** to rely upon it, as the principle is that **one may not establish an *eiruv* after nightfall.**
+**MISHNA: How does one participate in** the joining of Shabbat **boundaries?** One who wishes to establish a joining of Shabbat boundaries for himself and others **places a barrel** of food in the location he designates as their place of residence, **and says: This is for all the residents of my town, for anyone who** wishes to **go** on Shabbat **to a house of mourning or to a house of** a wedding **feast** situated beyond the Shabbat limit. **Anyone who accepted upon himself while it was still day,** i.e., before the onset of Shabbat, that he will rely on the *eiruv*, **is permitted** to rely upon it; but if one did so only **after nightfall,** he is **prohibited** to rely upon it, as the principle is that **one may not establish an *eiruv* after nightfall.**
 
 
 ###### Eruvin 82a:11
@@ -31706,7 +31706,7 @@ The Gemara answers: **That** opinion in the *baraita*, with regard to those disq
 **גְּמָ׳** אָמַר רַב יוֹסֵף: אֵין מְעָרְבִין אֶלָּא לִדְבַר מִצְוָה. מַאי קָא מַשְׁמַע לַן? תְּנֵינָא: לְכׇל מִי שֶׁיֵּלֵךְ לְבֵית הָאֵבֶל אוֹ לְבֵית הַמִּשְׁתֶּה!
 
 
-**GEMARA:** **Rav Yosef said: One may establish a joining** of Shabbat boundaries **only for the purpose of a mitzva,** i.e., to enable the fulfillment of a religious obligation, but not for an optional activity. The Gemara asks: **What** novel element **is he teaching us** by this? **We** explicitly **learned** this idea in the mishna from the phrase: **For anyone who** wishes to **go** on Shabbat **to a house of mourning or to a house of a** wedding **feast.** This mishna indicates that an *eiruv* may be established only for the purpose of a mitzva, e.g., in order to comfort mourners or to celebrate a wedding, but not for any other reason.
+**GEMARA: Rav Yosef said: One may establish a joining** of Shabbat boundaries **only for the purpose of a mitzva,** i.e., to enable the fulfillment of a religious obligation, but not for an optional activity. The Gemara asks: **What** novel element **is he teaching us** by this? **We** explicitly **learned** this idea in the mishna from the phrase: **For anyone who** wishes to **go** on Shabbat **to a house of mourning or to a house of a** wedding **feast.** This mishna indicates that an *eiruv* may be established only for the purpose of a mitzva, e.g., in order to comfort mourners or to celebrate a wedding, but not for any other reason.
 
 
 ###### Eruvin 82a:12
@@ -31940,7 +31940,7 @@ The Gemara raises an objection: **Wasn’t** it taught in that same *baraita*: *
 **מַתְנִי׳** כַּמָּה הוּא שִׁיעוּרוֹ? מְזוֹן שְׁתֵּי סְעוּדוֹת לְכׇל אֶחָד וְאֶחָד. מְזוֹנוֹ לַחוֹל וְלֹא לַשַּׁבָּת, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: לַשַּׁבָּת וְלֹא לַחוֹל, וְזֶה וָזֶה מִתְכַּוְּונִים לְהָקֵל.
 
 
-**MISHNA:** **What is the measure** for a joining of Shabbat boundaries? It consists of a quantity of **food** sufficient for **two meals for each and every one** of those included in the *eiruv*. The *tanna’im* disagree with regard to the size of these two meals. It is referring to **one’s food** that he eats **on a weekday and not on Shabbat;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** It is referring to the amount he eats **on Shabbat and not on a weekday. And** both **this** Sage, Rabbi Meir, **and that** Sage, Rabbi Yehuda, **intended to be lenient,** as Rabbi Meir maintains that people eat more food on Shabbat, whereas Rabbi Yehuda believes that they consume more on a weekday.
+**MISHNA: What is the measure** for a joining of Shabbat boundaries? It consists of a quantity of **food** sufficient for **two meals for each and every one** of those included in the *eiruv*. The *tanna’im* disagree with regard to the size of these two meals. It is referring to **one’s food** that he eats **on a weekday and not on Shabbat;** this is **the statement of Rabbi Meir. Rabbi Yehuda says:** It is referring to the amount he eats **on Shabbat and not on a weekday. And** both **this** Sage, Rabbi Meir, **and that** Sage, Rabbi Yehuda, **intended to be lenient,** as Rabbi Meir maintains that people eat more food on Shabbat, whereas Rabbi Yehuda believes that they consume more on a weekday.
 
 
 ###### Eruvin 82b:14
@@ -32904,7 +32904,7 @@ If, however, one deposited his *eiruv* in **a hay shed or** in **a cowshed or** 
 **גְּמָ׳** אָמַר רַב יְהוּדָה בְּרֵיהּ דְּרַב שְׁמוּאֵל בַּר שִׁילַת: כׇּל מָקוֹם שֶׁאָמְרוּ הַדָּר שָׁם אֵינוֹ אוֹסֵר — הַנּוֹתֵן אֶת עֵירוּבוֹ אֵינוֹ עֵירוּב, חוּץ מִבֵּית שַׁעַר דְּיָחִיד. וְכׇל מָקוֹם שֶׁאָמְרוּ חֲכָמִים אֵין מַנִּיחִין בּוֹ עֵירוּב — מַנִּיחִין בּוֹ שִׁיתּוּף, חוּץ מֵאֲוִיר מָבוֹי.
 
 
-**GEMARA:** **Rav Yehuda, son of Rav Shmuel bar Sheilat, said: Any place** with regard to **which** the Sages **said** that **one who resides there does not render it prohibited** for the other residents of the courtyard to carry, **one who places his *eiruv*** there, his **is not a** valid ***eiruv*, except for a gatehouse** that belongs **to an individual.** If a structure is used as a passageway by only one person, he does not render it prohibited for the other residents of the courtyard, and an *eiruv* placed there is a valid *eiruv*. **And any place** with regard to **which the Sages said** that **a joining** of courtyards **may not be placed there, a merging** of alleyways **may be placed there, except for** the **airspace** of an **alleyway,** which is not inside one of the courtyards.
+**GEMARA: Rav Yehuda, son of Rav Shmuel bar Sheilat, said: Any place** with regard to **which** the Sages **said** that **one who resides there does not render it prohibited** for the other residents of the courtyard to carry, **one who places his *eiruv*** there, his **is not a** valid ***eiruv*, except for a gatehouse** that belongs **to an individual.** If a structure is used as a passageway by only one person, he does not render it prohibited for the other residents of the courtyard, and an *eiruv* placed there is a valid *eiruv*. **And any place** with regard to **which the Sages said** that **a joining** of courtyards **may not be placed there, a merging** of alleyways **may be placed there, except for** the **airspace** of an **alleyway,** which is not inside one of the courtyards.
 
 
 ###### Eruvin 85b:12
@@ -33061,7 +33061,7 @@ The Gemara adds: **So too, it was taught** in a *baraita* that if the tenant **h
 **מַתְנִי׳** הַמַּנִּיחַ בֵּיתוֹ וְהָלַךְ לִשְׁבּוֹת בְּעִיר אַחֶרֶת, אֶחָד נׇכְרִי וְאֶחָד יִשְׂרָאֵל — הֲרֵי זֶה אוֹסֵר, דִּבְרֵי רַבִּי מֵאִיר. רַבִּי יְהוּדָה אוֹמֵר: אֵינוֹ אוֹסֵר.
 
 
-**MISHNA:** **One who leaves his house,** which is located in a shared courtyard, **and goes to spend Shabbat in a different town, whether** he is **a gentile or a Jew, he renders it prohibited** for the other residents to use the courtyard as though he were still at home; this is **the statement of Rabbi Meir. Rabbi Yehuda says: He does not render it prohibited for** them, as he left behind him an empty residence.
+**MISHNA: One who leaves his house,** which is located in a shared courtyard, **and goes to spend Shabbat in a different town, whether** he is **a gentile or a Jew, he renders it prohibited** for the other residents to use the courtyard as though he were still at home; this is **the statement of Rabbi Meir. Rabbi Yehuda says: He does not render it prohibited for** them, as he left behind him an empty residence.
 
 
 ###### Eruvin 86a:7
@@ -33094,7 +33094,7 @@ The Gemara adds: **So too, it was taught** in a *baraita* that if the tenant **h
 **גְּמָ׳** אָמַר רַב: הֲלָכָה כְּרַבִּי שִׁמְעוֹן. וְדַוְקָא בִּתּוֹ, אֲבָל בְּנוֹ — לָא. דְּאָמְרִי אִינָשֵׁי: נְבַח בָּךְ כַּלְבָּא — עוּל, נְבַח בָּךְ גּוּרַיְיתָא — פּוֹק.
 
 
-**GEMARA:** **Rav said: The *halakha* is in accordance with** the opinion of **Rabbi Shimon.** The Gemara comments: **And** this is the *halakha* **only** if one went to **his daughter’s** house; **but** if he went to **his son’s** house, **no,** this is not the *halakha*. One cannot be sure that he will be able to stay at his son’s house, for his daughter-in-law might object to his presence and force him to return home. **As people say: If a dog barks at you, enter; if a female dog barks at you, leave.** In other words, the objections of a female, such as one’s daughter-in-law, who will certainly not be opposed by her husband, are more powerful than those of a male, such as one’s son-in-law.
+**GEMARA: Rav said: The *halakha* is in accordance with** the opinion of **Rabbi Shimon.** The Gemara comments: **And** this is the *halakha* **only** if one went to **his daughter’s** house; **but** if he went to **his son’s** house, **no,** this is not the *halakha*. One cannot be sure that he will be able to stay at his son’s house, for his daughter-in-law might object to his presence and force him to return home. **As people say: If a dog barks at you, enter; if a female dog barks at you, leave.** In other words, the objections of a female, such as one’s daughter-in-law, who will certainly not be opposed by her husband, are more powerful than those of a male, such as one’s son-in-law.
 
 
 ###### Eruvin 86a:10
@@ -33127,7 +33127,7 @@ The Gemara adds: **So too, it was taught** in a *baraita* that if the tenant **h
 **גְּמָ׳** אָמַר רַב הוּנָא: לְמַטָּה — לְמַטָּה מַמָּשׁ, לְמַעְלָה — לְמַעְלָה מַמָּשׁ, וְזֶה וָזֶה בְּבוֹר. וְרַב יְהוּדָה אָמַר: לְמַטָּה — לְמַטָּה מִן הַמַּיִם, לְמַעְלָה — לְמַעְלָה מִן הַמַּיִם.
 
 
-**GEMARA:** **Rav Huna said:** When Beit Shammai said **below,** they meant **actually below,** near the water; the partition need not touch the water itself. When Beit Hillel said **above,** they meant **actually above,** higher than the water and near the rim of the cistern. **And both of these** are within the airspace of the **cistern. And Rav Yehuda said: Below** means **below the water,** so that part of the partition is inside the water; whereas **above** means **above the water,** in such a manner that the partition does not come into contact with the water.
+**GEMARA: Rav Huna said:** When Beit Shammai said **below,** they meant **actually below,** near the water; the partition need not touch the water itself. When Beit Hillel said **above,** they meant **actually above,** higher than the water and near the rim of the cistern. **And both of these** are within the airspace of the **cistern. And Rav Yehuda said: Below** means **below the water,** so that part of the partition is inside the water; whereas **above** means **above the water,** in such a manner that the partition does not come into contact with the water.
 
 
 ###### Eruvin 86a:13
@@ -33452,7 +33452,7 @@ The Gemara answers: It is necessary in the case of a balcony **that is built in 
 **גְּמָ׳** תָּנוּ רַבָּנַן: עָשׂוּ לָהּ בִּכְנִיסָה וְלֹא עָשׂוּ לָהּ בִּיצִיאָה, עָשׂוּ לָהּ בִּיצִיאָה וְלֹא עָשׂוּ לָהּ בִּכְנִיסָה — אֵין מְמַלְּאִין הֵימֶנָּה בְּשַׁבָּת, אֶלָּא אִם כֵּן עָשׂוּ לָהּ מְחִיצָה עֲשָׂרָה טְפָחִים בִּיצִיאָה וּבִכְנִיסָה. רַבִּי יְהוּדָה אוֹמֵר: כּוֹתֶל שֶׁעַל גַּבָּהּ תִּידּוֹן מִשּׁוּם מְחִיצָה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: If **they erected** a partition **for** the water channel **at the entrance but they did not erect** one **for it at the exit,** or if **they erected** a partition **for it at the exit but they did not erect** one **for it at the entrance, one may not draw** water **from it on Shabbat, unless they erected for it a partition ten handbreadths** high both **at the exit and at the entrance. Rabbi Yehuda says: The wall** that runs **on top of it,** i.e., the courtyard wall, **is considered as a partition.** Therefore, there is no need for a special partition.
+**GEMARA: The Sages taught** in a *baraita*: If **they erected** a partition **for** the water channel **at the entrance but they did not erect** one **for it at the exit,** or if **they erected** a partition **for it at the exit but they did not erect** one **for it at the entrance, one may not draw** water **from it on Shabbat, unless they erected for it a partition ten handbreadths** high both **at the exit and at the entrance. Rabbi Yehuda says: The wall** that runs **on top of it,** i.e., the courtyard wall, **is considered as a partition.** Therefore, there is no need for a special partition.
 
 
 ###### Eruvin 87a:12
@@ -34297,7 +34297,7 @@ The Gemara asks: **And where they did not establish an *eiruv*, what is the reas
 מַתְנִי׳ **כָּל גַּגּוֹת** הָעִיר רְשׁוּת אַחַת, וּבִלְבַד שֶׁלֹּא יְהֵא גַּג גָּבוֹהַּ עֲשָׂרָה אוֹ נָמוּךְ עֲשָׂרָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: כָּל אֶחָד וְאֶחָד רְשׁוּת בִּפְנֵי עַצְמוֹ.
 
 
-**MISHNA:** **All the roofs of the city** are considered **one domain.** It is permitted to carry from one roof to another, even if the residents of the houses did not establish an *eiruv* between them. The Sages did not prohibit carrying between roofs, as it is rare to transfer an item from one roof to another. However, it is only permitted to transfer objects between roofs **provided that** one **roof is neither ten** handbreadths **higher nor ten** handbreadths **lower** than the adjacent roof. This is **the statement of Rabbi Meir. And the Rabbis say: Each and every one** of the roofs is **a domain in and of itself.** It is permitted to carry from one to the other only if the residents of both houses established an *eiruv*.
+**MISHNA: All the roofs of the city** are considered **one domain.** It is permitted to carry from one roof to another, even if the residents of the houses did not establish an *eiruv* between them. The Sages did not prohibit carrying between roofs, as it is rare to transfer an item from one roof to another. However, it is only permitted to transfer objects between roofs **provided that** one **roof is neither ten** handbreadths **higher nor ten** handbreadths **lower** than the adjacent roof. This is **the statement of Rabbi Meir. And the Rabbis say: Each and every one** of the roofs is **a domain in and of itself.** It is permitted to carry from one to the other only if the residents of both houses established an *eiruv*.
 
 
 ###### Eruvin 89a:5
@@ -34319,7 +34319,7 @@ The Gemara asks: **And where they did not establish an *eiruv*, what is the reas
 **גְּמָ׳** יָתֵיב אַבָּיֵי בַּר אָבִין וְרַבִּי חֲנִינָא בַּר אָבִין, וְיָתֵיב אַבָּיֵי גַּבַּיְיהוּ, וְיָתְבִי וְקָאָמְרִי: בִּשְׁלָמָא רַבָּנַן סָבְרִי כְּשֵׁם שֶׁדִּיּוּרִין חֲלוּקִין לְמַטָּה, כָּךְ דִּיּוּרִין חֲלוּקִין לְמַעְלָה.
 
 
-**GEMARA:** **Abaye bar Avin and Rabbi Ḥanina bar Avin were sitting, and Abaye was sitting beside them, and they sat and said: Granted, the Rabbis maintain: Just as residents are divided** into separate domains **below,** and they may not carry from house to house without an *eiruv*, **so are residents divided** into separate domains **above,** on the rooftops, and it is prohibited to carry from one roof to another without an *eiruv*.
+**GEMARA: Abaye bar Avin and Rabbi Ḥanina bar Avin were sitting, and Abaye was sitting beside them, and they sat and said: Granted, the Rabbis maintain: Just as residents are divided** into separate domains **below,** and they may not carry from house to house without an *eiruv*, **so are residents divided** into separate domains **above,** on the rooftops, and it is prohibited to carry from one roof to another without an *eiruv*.
 
 
 ###### Eruvin 89a:7
@@ -36346,7 +36346,7 @@ The Gemara expresses surprise: **But did Shmuel** really **say this? Didn’t we
 **גְּמָ׳** אָמַר רַבָּה: לָא תֵּימָא הַיְינוּ טַעְמָא דְּרַבִּי יְהוּדָה מִשּׁוּם דְּקָא סָבַר שְׁתֵּי מְחִיצוֹת דְּאוֹרָיְיתָא. אֶלָּא מִשּׁוּם דְּקָסָבַר: פִּי תִקְרָה יוֹרֵד וְסוֹתֵם.
 
 
-**GEMARA:** **Rabba said: Do not say this is Rabbi Yehuda’s reason; that he maintains** that **by Torah law two partitions** constitute a private domain, i.e., the areas beneath the upper story and the bridge are considered private domains, as each has two partitions, one on each side of the public domain. Rather, the reason for Rabbi Yehuda’s opinion is **because he maintains** that **the edge of a roof descends and seals.** The edges of the upper story and the bridge are considered to seal the areas beneath them.
+**GEMARA: Rabba said: Do not say this is Rabbi Yehuda’s reason; that he maintains** that **by Torah law two partitions** constitute a private domain, i.e., the areas beneath the upper story and the bridge are considered private domains, as each has two partitions, one on each side of the public domain. Rather, the reason for Rabbi Yehuda’s opinion is **because he maintains** that **the edge of a roof descends and seals.** The edges of the upper story and the bridge are considered to seal the areas beneath them.
 
 
 ###### Eruvin 95a:16
@@ -36420,7 +36420,7 @@ Rabba **said to him: From that** *baraita*, **yes,** it is indeed possible to ar
 מַתְנִי׳ **הַמּוֹצֵא תְּפִילִּין** — מַכְנִיסָן זוּג זוּג. רַבָּן גַּמְלִיאֵל אוֹמֵר: שְׁנַיִם שְׁנַיִם. בַּמֶּה דְּבָרִים אֲמוּרִים — בִּישָׁנוֹת, אֲבָל בַּחֲדָשׁוֹת — פָּטוּר.
 
 
-**MISHNA:** **One who finds phylacteries** outside the city on Shabbat, where they are in danger of becoming lost or damaged, **brings them in** to his house **pair** by **pair** by donning them in the manner in which they are typically donned for the mitzva. **Rabban Gamliel says:** He brings them in **two** pairs by **two** pairs. **In what** case **is this statement** that one is permitted to carry phylacteries inside **said?** It is **with regard to old** phylacteries, which have already been used and are designated for the mitzva. **However, with regard to new** ones, as it is unclear whether they are phylacteries or merely amulets in the form of phylacteries, he is **exempt** from performing the task.
+**MISHNA: One who finds phylacteries** outside the city on Shabbat, where they are in danger of becoming lost or damaged, **brings them in** to his house **pair** by **pair** by donning them in the manner in which they are typically donned for the mitzva. **Rabban Gamliel says:** He brings them in **two** pairs by **two** pairs. **In what** case **is this statement** that one is permitted to carry phylacteries inside **said?** It is **with regard to old** phylacteries, which have already been used and are designated for the mitzva. **However, with regard to new** ones, as it is unclear whether they are phylacteries or merely amulets in the form of phylacteries, he is **exempt** from performing the task.
 
 
 ###### Eruvin 95a:23
@@ -37772,7 +37772,7 @@ The Gemara asks: **This** upper **ledge, what are its circumstances? If it is no
 **מַתְנִי׳** עוֹמֵד אָדָם בִּרְשׁוּת הַיָּחִיד וּמְטַלְטֵל בִּרְשׁוּת הָרַבִּים. בִּרְשׁוּת הָרַבִּים וּמְטַלְטֵל בִּרְשׁוּת הַיָּחִיד, וּבִלְבַד שֶׁלֹּא יוֹצִיא חוּץ מֵאַרְבַּע אַמּוֹת.
 
 
-**MISHNA:** **A person** may **stand in a private domain and move** objects that are **in a public domain,** as there is no concern that he might mistakenly bring them into the private domain. Similarly, one may stand **in a public domain and move** objects **in a private domain, provided that he does not carry** them **beyond four cubits** in the public domain, which is prohibited on Shabbat.
+**MISHNA: A person** may **stand in a private domain and move** objects that are **in a public domain,** as there is no concern that he might mistakenly bring them into the private domain. Similarly, one may stand **in a public domain and move** objects **in a private domain, provided that he does not carry** them **beyond four cubits** in the public domain, which is prohibited on Shabbat.
 
 
 ###### Eruvin 98b:14
@@ -37805,7 +37805,7 @@ However, **a person** may **not stand in a private domain and urinate into a pub
 **גְּמָ׳** מַתְנֵי לֵיהּ רַב חִינָּנָא בַּר שֶׁלֶמְיָא לְחִיָּיא בַּר רַב קַמֵּיהּ דְּרַב: לֹא יַעֲמוֹד אָדָם בִּרְשׁוּת הַיָּחִיד וּמְטַלְטֵל בִּרְשׁוּת הָרַבִּים. אֲמַר לֵיהּ: שָׁבְקַתְּ רַבָּנַן וְעָבְדַתְּ כְּרַבִּי מֵאִיר?!
 
 
-**GEMARA:** **Rav Ḥinnana bar Shelamiya would teach** this mishna **to Ḥiyya bar Rav before Rav** as follows: **A person** may **not stand in a private domain and move** objects that are **in a public domain.** Rav **said to him:** Have **you abandoned** the majority opinion of **the Rabbis and followed** the solitary dissenting opinion of **Rabbi Meir,** who is stringent in this regard?
+**GEMARA: Rav Ḥinnana bar Shelamiya would teach** this mishna **to Ḥiyya bar Rav before Rav** as follows: **A person** may **not stand in a private domain and move** objects that are **in a public domain.** Rav **said to him:** Have **you abandoned** the majority opinion of **the Rabbis and followed** the solitary dissenting opinion of **Rabbi Meir,** who is stringent in this regard?
 
 
 
@@ -38006,7 +38006,7 @@ The Gemara expresses surprise at this ruling: **But doesn’t he** do so **invol
 **מַתְנִי׳** לֹא יַעֲמוֹד אָדָם בִּרְשׁוּת הַיָּחִיד וְיִשְׁתֶּה בִּרְשׁוּת הָרַבִּים, בִּרְשׁוּת הָרַבִּים וְיִשְׁתֶּה בִּרְשׁוּת הַיָּחִיד, אֶלָּא אִם כֵּן הִכְנִיס רֹאשׁוֹ וְרוּבּוֹ לִמְקוֹם שֶׁהוּא שׁוֹתֶה. וְכֵן בַּגַּת.
 
 
-**MISHNA:** **A person** may **stand in a private domain** and extend his head **and drink in a public domain,** and he may stand **in a public domain and drink in a private domain, only if he brings his head and most of his** body **into the domain** in **which he drinks. And the same** applies **in a winepress,** as will be explained in the Gemara.
+**MISHNA: A person** may **stand in a private domain** and extend his head **and drink in a public domain,** and he may stand **in a public domain and drink in a private domain, only if he brings his head and most of his** body **into the domain** in **which he drinks. And the same** applies **in a winepress,** as will be explained in the Gemara.
 
 
 ###### Eruvin 99a:19
@@ -38108,7 +38108,7 @@ The Gemara clarifies this statement. **As we learned** in a mishna: **One** may 
 **מַתְנִי׳** קוֹלֵט אָדָם מִן הַמַּזְחֵילָה לְמַטָּה מֵעֲשָׂרָה טְפָחִים, וּמִן הַצִּינּוֹר מִכׇּל מָקוֹם שׁוֹתֶה.
 
 
-**MISHNA:** **A person** standing in a public domain on Shabbat may **catch** water in a vessel **from a gutter** running along the side of a roof, if it is **less than ten handbreadths** off the ground, which is part of the public domain. **And from a pipe** that protrudes from the roof, **one** may **drink in any manner,** i.e., not only by catching the water in a vessel, but even by pressing his mouth directly against the spout.
+**MISHNA: A person** standing in a public domain on Shabbat may **catch** water in a vessel **from a gutter** running along the side of a roof, if it is **less than ten handbreadths** off the ground, which is part of the public domain. **And from a pipe** that protrudes from the roof, **one** may **drink in any manner,** i.e., not only by catching the water in a vessel, but even by pressing his mouth directly against the spout.
 
 
 ###### Eruvin 99b:6
@@ -38306,7 +38306,7 @@ If **its roots** were **three handbreadths higher than the ground, one** may **n
 **גְּמָ׳** אָמַר רַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ: אֵין מְטַלְטְלִין בּוֹ יָתֵר מִבֵּית סָאתַיִם, מַאי טַעְמָא?
 
 
-**GEMARA:** **Rav Huna, son of Rav Yehoshua, said: One** may **not move** objects in the area **under** the tree if it is **more than two *beit se’a*. What is the reason** for this prohibition?
+**GEMARA: Rav Huna, son of Rav Yehoshua, said: One** may **not move** objects in the area **under** the tree if it is **more than two *beit se’a*. What is the reason** for this prohibition?
 
 
 
@@ -38920,7 +38920,7 @@ Similarly, **Rabbi Yoḥanan said: Even if the Torah had not been given, we woul
 **גְּמָ׳** וּרְמִינְהוּ: דֶּלֶת הַנִּגְרֶרֶת וּמַחְצֶלֶת הַנִּגְרֶרֶת, וְקַנְקַן הַנִּגְרָר, בִּזְמַן שֶׁקְּשׁוּרִין וּתְלוּיִין — נוֹעֲלִין בָּהֶן בְּשַׁבָּת, וְאֵין צָרִיךְ לוֹמַר בְּיוֹם טוֹב!
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a *baraita*: With regard to **a door, or a mat, or a lattice [*kankan*] that drag** along the ground and are used for closing up openings, **when they are tied and suspended** in place **one** may **close** an opening **with them on Shabbat; and needless to say** this is permitted **on a Festival.** According to the *baraita*, the critical factor is apparently that they must be tied and suspended, not that they have to be held up above the ground.
+**GEMARA: And** the Gemara **raises a contradiction** from a *baraita*: With regard to **a door, or a mat, or a lattice [*kankan*] that drag** along the ground and are used for closing up openings, **when they are tied and suspended** in place **one** may **close** an opening **with them on Shabbat; and needless to say** this is permitted **on a Festival.** According to the *baraita*, the critical factor is apparently that they must be tied and suspended, not that they have to be held up above the ground.
 
 
 ###### Eruvin 101a:3
@@ -39019,7 +39019,7 @@ With regard to bundles of thorns used to seal a breach, the Gemara cites a relat
 **מַתְנִי׳** לֹא יַעֲמוֹד אָדָם בִּרְשׁוּת הַיָּחִיד וְיִפְתַּח בִּרְשׁוּת הָרַבִּים, בִּרְשׁוּת הָרַבִּים וְיִפְתַּח בִּרְשׁוּת הַיָּחִיד, אֶלָּא אִם כֵּן עָשָׂה מְחִיצָה גְּבוֹהָ עֲשָׂרָה טְפָחִים, דִּבְרֵי רַבִּי מֵאִיר.
 
 
-**MISHNA:** **A person** may **not stand in the private domain and open** a door located **in the public domain** with a key, lest he inadvertently transfer the key from one domain to the other. Likewise, one may not stand **in the public domain and open** a door **in the private domain** with a key, **unless** in the latter case **he erected a partition ten handbreadths high** around the door and stands inside it. This is **the statement of Rabbi Meir.**
+**MISHNA: A person** may **not stand in the private domain and open** a door located **in the public domain** with a key, lest he inadvertently transfer the key from one domain to the other. Likewise, one may not stand **in the public domain and open** a door **in the private domain** with a key, **unless** in the latter case **he erected a partition ten handbreadths high** around the door and stands inside it. This is **the statement of Rabbi Meir.**
 
 
 ###### Eruvin 101a:12
@@ -39278,7 +39278,7 @@ it is **in** a case **where it cannot be picked up by its rope,** as it is too t
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵיזֶהוּ נֶגֶר הַנִּגְרָר שֶׁנּוֹעֲלִין בַּמִּקְדָּשׁ אֲבָל לֹא בַּמְּדִינָה — כׇּל שֶׁקָּשׁוּר וְתָלוּי, וְרֹאשׁוֹ אֶחָד מַגִּיעַ לָאָרֶץ. רַבִּי יְהוּדָה אוֹמֵר: זֶה אַף בַּמְּדִינָה מוּתָּר, אֶלָּא אֵיזֶהוּ נֶגֶר שֶׁנּוֹעֲלִין בַּמִּקְדָּשׁ אֲבָל לֹא בַּמְּדִינָה — כֹּל שֶׁאֵינוֹ לֹא קָשׁוּר וְלֹא תָּלוּי, וְשׁוֹמְטוֹ וּמַנִּיחוֹ בְּקֶרֶן זָוִית.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **Which is the bolt that drags** along the ground **with which one** may **lock** a door on Shabbat **in the Temple but not in the** rest of the **country? Any that is tied** to the door **and suspended** from it, **while one end** of the bolt **reaches the ground. Rabbi Yehuda says: This** type of bolt **is permitted even in** the rest of **the country. Rather, which is** the **bolt with which one** may **lock** a door **in the Temple but not in** the rest of **the country? Any that is neither tied** to the door **nor suspended** from it, **but which one removes** after use **and places in a corner.**
+**GEMARA: The Sages taught** in a *baraita*: **Which is the bolt that drags** along the ground **with which one** may **lock** a door on Shabbat **in the Temple but not in the** rest of the **country? Any that is tied** to the door **and suspended** from it, **while one end** of the bolt **reaches the ground. Rabbi Yehuda says: This** type of bolt **is permitted even in** the rest of **the country. Rather, which is** the **bolt with which one** may **lock** a door **in the Temple but not in** the rest of **the country? Any that is neither tied** to the door **nor suspended** from it, **but which one removes** after use **and places in a corner.**
 
 
 ###### Eruvin 102a:5
@@ -39512,7 +39512,7 @@ The Gemara is surprised at this answer: **But if that is so,** one who **pulled 
 **מַתְנִי׳** מַחְזִירִין צִיר הַתַּחְתּוֹן בַּמִּקְדָּשׁ, אֲבָל לֹא בַּמְּדִינָה. וְהָעֶלְיוֹן — כָּאן וְכָאן אָסוּר. רַבִּי יְהוּדָה אוֹמֵר: הָעֶלְיוֹן — בַּמִּקְדָּשׁ, וְהַתַּחְתּוֹן — בַּמְּדִינָה.
 
 
-**MISHNA:** **One** may **restore** the **lower hinge pin** of the door of a carriage, box, or cupboard that becomes dislocated to its place on Shabbat **in the Temple,** as this action is prohibited by rabbinic decree, which is not in effect in the Temple; **but** it may **not** be restored to its place **in** the rest of **the country. And** restoring **the upper** hinge pin **is prohibited in both** places, as this is considered building, a labor prohibited by Torah law, which applies everywhere. **Rabbi Yehuda says:** Restoring **the upper** hinge pin to its place is permitted **in the Temple, while** one may restore **the lower one** to its place even **in** the rest of **the country.**
+**MISHNA: One** may **restore** the **lower hinge pin** of the door of a carriage, box, or cupboard that becomes dislocated to its place on Shabbat **in the Temple,** as this action is prohibited by rabbinic decree, which is not in effect in the Temple; **but** it may **not** be restored to its place **in** the rest of **the country. And** restoring **the upper** hinge pin **is prohibited in both** places, as this is considered building, a labor prohibited by Torah law, which applies everywhere. **Rabbi Yehuda says:** Restoring **the upper** hinge pin to its place is permitted **in the Temple, while** one may restore **the lower one** to its place even **in** the rest of **the country.**
 
 
 ###### Eruvin 102b:6
@@ -39523,7 +39523,7 @@ The Gemara is surprised at this answer: **But if that is so,** one who **pulled 
 **גְּמָ׳** תָּנוּ רַבָּנַן: צִיר דֶּלֶת שִׁידָּה תֵּיבָה וּמִגְדָּל, בַּמִּקְדָּשׁ — מַחֲזִירִין, בַּמְּדִינָה — דּוֹחֲקִין. וְהָעֶלְיוֹן — כָּאן וְכָאן לֹא יַחֲזִיר, גְּזֵרָה שֶׁמָּא יִתְקַע. וְאִם תָּקַע — חַיָּיב חַטָּאת.
 
 
-**GEMARA:** **The Sages taught** a *baraita*: With regard to the lower **hinge pin of the door of a carriage, box, or cupboard, one** may **restore** it to its place **in the Temple; in the** rest of the **country one** may only push it **back** into place, provided that it did not come out of its socket entirely. As for **the upper** hinge, **one** may **not restore** it **in either** place. This is prohibited as **a preventive measure, lest** one come to **bang** it in forcefully, thereby performing an actual labor prohibited by Torah law. **And if he** actually **banged** it in, **he is liable** to bring **a sin-offering,** as his action is considered building.
+**GEMARA: The Sages taught** a *baraita*: With regard to the lower **hinge pin of the door of a carriage, box, or cupboard, one** may **restore** it to its place **in the Temple; in the** rest of the **country one** may only push it **back** into place, provided that it did not come out of its socket entirely. As for **the upper** hinge, **one** may **not restore** it **in either** place. This is prohibited as **a preventive measure, lest** one come to **bang** it in forcefully, thereby performing an actual labor prohibited by Torah law. **And if he** actually **banged** it in, **he is liable** to bring **a sin-offering,** as his action is considered building.
 
 
 ###### Eruvin 102b:7
@@ -39545,7 +39545,7 @@ With regard to the hinge pin of the door of **a pit, cistern, or an extension** 
 **מַתְנִי׳** מַחְזִירִין רְטִיָּה בַּמִּקְדָּשׁ, אֲבָל לֹא בַּמְּדִינָה. אִם בַּתְּחִילָּה — כָּאן וְכָאן אָסוּר.
 
 
-**MISHNA:** **One** may **return** to its place **a bandage** that became detached from a wound on Shabbat **in the Temple.** In the Temple, this is not prohibited as a preventive measure, lest one come to spread the ointment and thereby perform the prohibited labor of smoothing. **However,** one may **not** return a bandage to its place **in** the rest of **the country. If** one sought to apply the bandage **for the first time** to an untreated wound on Shabbat, **it is prohibited in both** places.
+**MISHNA: One** may **return** to its place **a bandage** that became detached from a wound on Shabbat **in the Temple.** In the Temple, this is not prohibited as a preventive measure, lest one come to spread the ointment and thereby perform the prohibited labor of smoothing. **However,** one may **not** return a bandage to its place **in** the rest of **the country. If** one sought to apply the bandage **for the first time** to an untreated wound on Shabbat, **it is prohibited in both** places.
 
 
 ###### Eruvin 102b:9
@@ -39556,7 +39556,7 @@ With regard to the hinge pin of the door of **a pit, cistern, or an extension** 
 **גְּמָ׳** תָּנוּ רַבָּנַן: רְטִיָּה שֶׁפֵּרְשָׁה מֵעַל גַּבֵּי מַכָּה — מַחְזִירִין בְּשַׁבָּת. רַבִּי יְהוּדָה אוֹמֵר: הוּחְלְקָה לְמַטָּה — דּוֹחֲקָהּ לְמַעְלָה, לְמַעְלָה — דּוֹחֲקָהּ לְמַטָּה, וּמְגַלֶּה מִקְצָת הָרְטִיָּה וּמְקַנֵּחַ פִּי הַמַּכָּה, וְחוֹזֵר וּמְגַלֶּה מִקְצָת רְטִיָּה וּמְקַנֵּחַ פִּי הַמַּכָּה.
 
 
-**GEMARA:** **The Sages taught** a *baraita*: With regard to a **bandage that became detached from a wound, one** may **return** it to its place **on Shabbat** in all cases. **Rabbi Yehuda says:** If **it slipped downward, one** may **push it upward;** if it slipped **upward, one** may **push it** downward. **One** may also **uncover part of the bandage and clean the opening of the wound** on one side, **and then uncover another part of the bandage** on the other side **and clean the opening of the wound** on that side.
+**GEMARA: The Sages taught** a *baraita*: With regard to a **bandage that became detached from a wound, one** may **return** it to its place **on Shabbat** in all cases. **Rabbi Yehuda says:** If **it slipped downward, one** may **push it upward;** if it slipped **upward, one** may **push it** downward. **One** may also **uncover part of the bandage and clean the opening of the wound** on one side, **and then uncover another part of the bandage** on the other side **and clean the opening of the wound** on that side.
 
 
 ###### Eruvin 102b:10
@@ -39611,7 +39611,7 @@ However, **one** may **not clean the bandage itself, because** that would involv
 **מַתְנִי׳** קוֹשְׁרִין נִימָא בַּמִּקְדָּשׁ, אֲבָל לֹא בַּמְּדִינָה. וְאִם בַּתְּחִילָּה — כָּאן וְכָאן אָסוּר.
 
 
-**MISHNA:** **One** may **tie up** on Shabbat **a string [*nima*]** that came loose from a harp used **in the Temple, but not in** the rest of **the country. And** tying the string to the harp for **the first time is prohibited** both **here and there.**
+**MISHNA: One** may **tie up** on Shabbat **a string [*nima*]** that came loose from a harp used **in the Temple, but not in** the rest of **the country. And** tying the string to the harp for **the first time is prohibited** both **here and there.**
 
 
 ###### Eruvin 102b:15
@@ -39622,7 +39622,7 @@ However, **one** may **not clean the bandage itself, because** that would involv
 **גְּמָ׳** וּרְמִינְהוּ: נִימַת כִּנּוֹר שֶׁנִּפְסְקָה — לֹא הָיָה קוֹשְׁרָהּ אֶלָּא עוֹנְבָהּ! לָא קַשְׁיָא: הָא — רַבָּנַן, וְהָא — רַבִּי אֱלִיעֶזֶר.
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a *baraita*: If **a harp string broke, one would not tie it up** with a knot, **but fashion a bow.** This teaching indicates that tying up a harp string is prohibited even in the Temple. The Gemara answers: It is **not difficult; this** *baraita*, which prohibits tying, was taught **in accordance with** the opinion of **the Rabbis; and that** mishna is in accordance with the opinion of **Rabbi Eliezer.**
+**GEMARA: And** the Gemara **raises a contradiction** from a *baraita*: If **a harp string broke, one would not tie it up** with a knot, **but fashion a bow.** This teaching indicates that tying up a harp string is prohibited even in the Temple. The Gemara answers: It is **not difficult; this** *baraita*, which prohibits tying, was taught **in accordance with** the opinion of **the Rabbis; and that** mishna is in accordance with the opinion of **Rabbi Eliezer.**
 
 
 ###### Eruvin 102b:16
@@ -39746,7 +39746,7 @@ The Gemara continues its citation of the *baraita*. **Rabbi Shimon ben Elazar sa
 **גְּמָ׳** וּרְמִינְהוּ: הֶרְכֵּיבוֹ, וַהֲבָאָתוֹ מִחוּץ לַתְּחוּם, וַחֲתִיכַת יַבַּלְתּוֹ — אֵין דּוֹחִין, רַבִּי אֱלִיעֶזֶר אוֹמֵר: דּוֹחִין!
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from another mishna: When Passover eve occurs on Shabbat, the acts of **carrying** a Paschal lamb on one’s shoulders, **bringing it** to the Temple **from outside the** Shabbat **boundary, and cutting off its wart** to render it fit for the altar, **do not override** the prohibitions of Shabbat. **Rabbi Eliezer,** conforming to his standard opinion, **says: They override** the Shabbat prohibitions. The mishna in *Eiruvin* apparently contradicts the opinion of these Sages.
+**GEMARA: And** the Gemara **raises a contradiction** from another mishna: When Passover eve occurs on Shabbat, the acts of **carrying** a Paschal lamb on one’s shoulders, **bringing it** to the Temple **from outside the** Shabbat **boundary, and cutting off its wart** to render it fit for the altar, **do not override** the prohibitions of Shabbat. **Rabbi Eliezer,** conforming to his standard opinion, **says: They override** the Shabbat prohibitions. The mishna in *Eiruvin* apparently contradicts the opinion of these Sages.
 
 
 ###### Eruvin 103a:8
@@ -40013,7 +40013,7 @@ The Gemara rejects this argument: **And according to your reasoning, Rabbi Eliez
 **גְּמָ׳** אָמַר רַב יְהוּדָה בְּרֵיהּ דְּרַבִּי חִיָּיא: לֹא שָׁנוּ אֶלָּא גֶּמִי, אֲבָל צִלְצוֹל קָטָן — הָוֵי יִתּוּר בְּגָדִים.
 
 
-**GEMARA:** **Rav Yehuda, son of Rabbi Ḥiyya, said: They taught** that **only a reed** is permitted. **However, a small sash is** prohibited, as it would be **considered an extra garment,** and it is prohibited for a priest to add to the priestly garments prescribed by the Torah.
+**GEMARA: Rav Yehuda, son of Rabbi Ḥiyya, said: They taught** that **only a reed** is permitted. **However, a small sash is** prohibited, as it would be **considered an extra garment,** and it is prohibited for a priest to add to the priestly garments prescribed by the Torah.
 
 
 ###### Eruvin 103b:10
@@ -40159,7 +40159,7 @@ The Gemara explains: The *tanna* **teaches us** another **matter in passing, tha
 **מַתְנִי׳** בּוֹזְקִין מֶלַח עַל גַּבֵּי כֶּבֶשׁ בִּשְׁבִיל שֶׁלֹּא יַחְלִיקוּ, וּמְמַלְּאִין מִבּוֹר הַגּוֹלָה וּמִבּוֹר הַגָּדוֹל בַּגַּלְגַּל בַּשַּׁבָּת, וּמִבְּאֵר הַקַּר בְּיוֹם טוֹב.
 
 
-**MISHNA:** **One** may **scatter salt** on Shabbat **on** the **ramp** that leads to the altar **so that** the priests will **not slip** on their way up. **And** likewise, **one** may **draw water from the Cistern of the Exiles and from the Great Cistern,** which were located in the Temple, **by** means of **the wheel** designed for drawing water, even **on Shabbat. And** one may draw water **from the Heker Well** only **on a Festival.**
+**MISHNA: One** may **scatter salt** on Shabbat **on** the **ramp** that leads to the altar **so that** the priests will **not slip** on their way up. **And** likewise, **one** may **draw water from the Cistern of the Exiles and from the Great Cistern,** which were located in the Temple, **by** means of **the wheel** designed for drawing water, even **on Shabbat. And** one may draw water **from the Heker Well** only **on a Festival.**
 
 
 ###### Eruvin 104a:6
@@ -40170,7 +40170,7 @@ The Gemara explains: The *tanna* **teaches us** another **matter in passing, tha
 **גְּמָ׳** רָמֵי לֵיהּ רַב אִיקָא מִפַּשְׁרוּנְיָא לְרָבָא, תְּנַן: בּוֹזְקִין מֶלַח עַל גַּבֵּי הַכֶּבֶשׁ בִּשְׁבִיל שֶׁלֹּא יַחֲלִיקוּ. בַּמִּקְדָּשׁ — אִין, בַּמְּדִינָה — לָא. וּרְמִינְהִי: חָצֵר שֶׁנִּתְקַלְקְלָה בְּמֵימֵי גְשָׁמִים — מֵבִיא תֶּבֶן וּמְרַדֶּה בָּהּ!
 
 
-**GEMARA:** **Rav Ika from Pashronya raised a contradiction before Rava: We learned** in the mishna: **One** may **scatter salt** on Shabbat **on the ramp** that leads to the altar, **so that** the priests will **not slip,** from which it can be inferred: **In the Temple, yes,** it is permitted to do so, but outside the Temple, **in** the rest of **the country, no,** it is prohibited to scatter salt on a ramp. **And** he **raised** his **contradiction** from a *baraita*: With regard to **a courtyard that was damaged** on Shabbat **by rainwater,** so that it became difficult to cross, **one** may **bring straw and scatter it about** to absorb the water. Apparently, an action of this kind is permitted even outside the Temple.
+**GEMARA: Rav Ika from Pashronya raised a contradiction before Rava: We learned** in the mishna: **One** may **scatter salt** on Shabbat **on the ramp** that leads to the altar, **so that** the priests will **not slip,** from which it can be inferred: **In the Temple, yes,** it is permitted to do so, but outside the Temple, **in** the rest of **the country, no,** it is prohibited to scatter salt on a ramp. **And** he **raised** his **contradiction** from a *baraita*: With regard to **a courtyard that was damaged** on Shabbat **by rainwater,** so that it became difficult to cross, **one** may **bring straw and scatter it about** to absorb the water. Apparently, an action of this kind is permitted even outside the Temple.
 
 
 ###### Eruvin 104a:7
@@ -40503,7 +40503,7 @@ It is obvious that on a weekday the creeping animal carcass is removed from wher
 **גְּמָ׳** אָמַר רַב טָבִי בַּר קִיסְנָא אָמַר שְׁמוּאֵל: הַמַּכְנִיס טְמֵא שֶׁרֶץ לַמִּקְדָּשׁ — חַיָּיב, שֶׁרֶץ עַצְמוֹ — פָּטוּר. מַאי טַעְמָא? אָמַר קְרָא: ״מִזָּכָר וְעַד נְקֵבָה תְּשַׁלֵּחוּ״, מִי שֶׁיֵּשׁ לוֹ טׇהֳרָה בְּמִקְוֶה. יָצָא שֶׁרֶץ שֶׁאֵין לוֹ טׇהֳרָה.
 
 
-**GEMARA:** **Rav Tavi bar Kisna said** that **Shmuel said:** With regard to **one who brings into the Temple** an object that was **defiled by a creeping animal** carcass, **he is liable,** but if he brings in the carcass of **a creeping animal itself, he is exempt. What is the reason** for this distinction? **The verse said: “Both male and female shall you put out,** without the camp shall you put them; that they defile not their camp, in the midst whereof I dwell” (Numbers 5:3). This verse teaches that the obligation to send out of the camp applies only to **one who has** the option of **purification in a ritual bath,** i.e., the male and female mentioned by the Torah; this **excludes** the carcass of **a creeping animal, which has no purification.** Consequently, one who brings the carcass of a creeping animal into the Temple is exempt, as he did not transgress the Torah’s commandment to send away the impure.
+**GEMARA: Rav Tavi bar Kisna said** that **Shmuel said:** With regard to **one who brings into the Temple** an object that was **defiled by a creeping animal** carcass, **he is liable,** but if he brings in the carcass of **a creeping animal itself, he is exempt. What is the reason** for this distinction? **The verse said: “Both male and female shall you put out,** without the camp shall you put them; that they defile not their camp, in the midst whereof I dwell” (Numbers 5:3). This verse teaches that the obligation to send out of the camp applies only to **one who has** the option of **purification in a ritual bath,** i.e., the male and female mentioned by the Torah; this **excludes** the carcass of **a creeping animal, which has no purification.** Consequently, one who brings the carcass of a creeping animal into the Temple is exempt, as he did not transgress the Torah’s commandment to send away the impure.
 
 
 ###### Eruvin 104b:11

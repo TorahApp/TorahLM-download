@@ -614,7 +614,7 @@ Version (En): Chizkuni, translated and annotated by Eliyahu Munk; Sefaria Commun
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/1:11:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/1:11:1)
 
 
-**תדשא הארץ** כאן מתחיל לספר מלאכת יום שלישי והלביש את הארץ עשבים ואילנות ביום שהקווה את המים קודם שנתייבש ע״‎י המאורות שנתן ביום רביעי. ד״‎א **יקוו המים**כבר נגמרה מלאכת יום שני על ידי הרקיע שהבדיל ועכשיו מתחיל מלאכת יום שלישי שאם לא יקוו המים מעל פני הארץ איך תראה היבשה בדשא עשב ואילנות.
+**תדשא הארץ** כאן מתחיל לספר מלאכת יום שלישי והלביש את הארץ עשבים ואילנות ביום שהקווה את המים קודם שנתייבש ע״‎י המאורות שנתן ביום רביעי. ד״‎א **יקוו המים** כבר נגמרה מלאכת יום שני על ידי הרקיע שהבדיל ועכשיו מתחיל מלאכת יום שלישי שאם לא יקוו המים מעל פני הארץ איך תראה היבשה בדשא עשב ואילנות.
 
 
 תדשא הארץ, “let the earth sprout vegetation;” at this point the Torah begins with its report of G-d’s creative activity on the third “day”. The major result was that the surface of the earth became covered with different categories of vegetation including trees, in anticipation of G-d’s placing the luminaries in the sky on the fourth day. A different exegesis: the waters had already completed the process of contracting on the second day as part of that day’s activity, aided by the רקיע, horizon/atmosphere blowing itself up on the second day; for if the (upper) waters had not contracted, how could the earth beneath have become visible and already be covered with vegetation including trees?.
@@ -4493,7 +4493,7 @@ Rashi understands the whole verse as describing the seasons of the year which wi
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/12:6:3](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/12:6:3)
 
 
-**והכנעני אז בארץ.**פרש״‎י שהיה הולך וכובש ארץ ישראל מזרעו של שם לפי שחם אביו גדול שנתים משם דודו. עוד פרש״‎י בחלקו של שם עצמו נפלה הארץ כשחלק נח. חז״‎ק שהרי בפרשת שלח ובפרשת עקב פרש״‎י שחם בנה חברון לבנו כנען א״‎כ משמע שארץ כנען נפלה לחלקו של חם, אלא יש לומר לשם שפירש רש״‎י כאן שהיה כובש את א״‎י מזרעו של שם שמא היינו במקצת הארץ ולא בכולה במצר צפוני מזרחי ועלה לחלקו של שם ובאותו חלק היתה ירושלים וארץ בני כנען היתה מתפשטת לצד מצרים אחיהם לדרומו של עולם ובה היתה חברון אבל לפי לשון התלמוד שבמסכת כתובות ניחא אפשר אדם בונה בית לבנו קטן ואח״‎כ לבנו גדול וכו'. דלא בחם מיירי כלל אלא בנח וכך פי׳‎ אפשר דנח בנה חברון לשם בנו הקטן והדר בנה צוען לחם בנו הגדול ממנו בתמיה, אלא מאי בודאי בנה צוען לחם בנו ברישא והדר בנה חברון לשם בנו הקטן ממנו דחם גדול היה משם שתי שנים כדאיתא בפרק בן סורר ומורה. והא דקחשיב שם ברישא דרך חשיבותא קא חשיב. והשתא ניחא שפיר דחברון לחלקו של שם נפלה.
+**והכנעני אז בארץ.** פרש״‎י שהיה הולך וכובש ארץ ישראל מזרעו של שם לפי שחם אביו גדול שנתים משם דודו. עוד פרש״‎י בחלקו של שם עצמו נפלה הארץ כשחלק נח. חז״‎ק שהרי בפרשת שלח ובפרשת עקב פרש״‎י שחם בנה חברון לבנו כנען א״‎כ משמע שארץ כנען נפלה לחלקו של חם, אלא יש לומר לשם שפירש רש״‎י כאן שהיה כובש את א״‎י מזרעו של שם שמא היינו במקצת הארץ ולא בכולה במצר צפוני מזרחי ועלה לחלקו של שם ובאותו חלק היתה ירושלים וארץ בני כנען היתה מתפשטת לצד מצרים אחיהם לדרומו של עולם ובה היתה חברון אבל לפי לשון התלמוד שבמסכת כתובות ניחא אפשר אדם בונה בית לבנו קטן ואח״‎כ לבנו גדול וכו'. דלא בחם מיירי כלל אלא בנח וכך פי׳‎ אפשר דנח בנה חברון לשם בנו הקטן והדר בנה צוען לחם בנו הגדול ממנו בתמיה, אלא מאי בודאי בנה צוען לחם בנו ברישא והדר בנה חברון לשם בנו הקטן ממנו דחם גדול היה משם שתי שנים כדאיתא בפרק בן סורר ומורה. והא דקחשיב שם ברישא דרך חשיבותא קא חשיב. והשתא ניחא שפיר דחברון לחלקו של שם נפלה.
 
 
 והכנעני אז בארץ, “and the Canaanite was at that time in the process of conquering the Holy Land from the descendants of Shem. (according to Rashi) The justification appears to have been that Cham his father was senior to his brother Shem by two years. Rashi explains further that originally that land had been bequeathed by Noach to his son Shem. This is why G-d told Avraham that in due course, He would give that land back to Avraham’s descendants, as he was a descendant of Shem. In Numbers 13,22 as well as in Deuteronomy 11,10 Rashi states that Cham had built the city of Chevron for his son Canaan. According to this it would appear that the land of Canaan (Holy Land) had been given by Noach to his son Cham. We must therefore understand what Rashi wrote here as referring not to Shem personally, but as to one of Shem’s descendants. Perhaps he referred only to part, the northern section of Eretz Yisrael. His section included Jerusalem. The major section of the land of Canaan spread southwards in the direction of Egypt. Chevron was already part of the southern section. However, if we look at the wording in the Talmud in Ketuvot 112, where the Talmud challenges the underlying assumption that Cham built a city for his younger son Canaan before he built a city for his older son Mitzrayim, this sounds peculiar. According to the Torah in Numbers 13,22 Chevron was built seven years before Tzoan of Egypt. Clearly then the Torah had not spoken of Cham having built these cities, but of Noach. We may assume that the interpretation of the passage we quoted from the Talmud is to be understood as a question, i.e. “surely this is unbelievable?” [This is the way it appears in our versions of the Talmud. Ed.] Noach built Chevron for his younger son Shem, and subsequently he built Tzoan for his son who was 2 years older than Shem. The Torah, according to the Talmud, wished to state that the city of Chevron was seven times more successful than the city Tzoan. [The word שנים, usually meaning “years,” may also be used instead of פעמים, “repeated times.” Ed.] If we accept this interpretation, the line that the Canaanites were at that time trying to wrest the land of Shem from him, i.e. to conquer Chevron and Jerusalem, makes much better sense.
@@ -10259,7 +10259,7 @@ The last two letters in the word ואברככה are כה.
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:18:3](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:18:3)
 
 
-**שבע שנים**היה לו לומר שנה או שנתיים אלא לא היה בדעתו של יעקב שיתנו לו אשה יפה כרחל בשביל עבודה מועטת ולכך אמר שבע שנים.
+**שבע שנים** היה לו לומר שנה או שנתיים אלא לא היה בדעתו של יעקב שיתנו לו אשה יפה כרחל בשביל עבודה מועטת ולכך אמר שבע שנים.
 
 
 שבע שנים, “for seven years.” He should not have offered to serve Lavan for more than a year or maximum two years. Yaakov felt that Lavan would not give him a beautiful girl such as Rachel for a relatively cheap price. He also wanted Rachel to know how highly he prized her as a wife to be. This is why he volunteered seven years of work.
@@ -10347,7 +10347,7 @@ The last two letters in the word ואברככה are כה.
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:30:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/29:30:1)
 
 
-**ויאהב גם את רחל מלאה**מהו גם [את] אלא נוהג שבעולם אשה ראשונה שאדם בועל אהבתו תקועה בלבו עולמית וכאן יעקב אהב את רחל כשבא אליה יותר מלאה אעפ״‎י שבא אל לאה תחלה וזהו גם.
+**ויאהב גם את רחל מלאה** מהו גם [את] אלא נוהג שבעולם אשה ראשונה שאדם בועל אהבתו תקועה בלבו עולמית וכאן יעקב אהב את רחל כשבא אליה יותר מלאה אעפ״‎י שבא אל לאה תחלה וזהו גם.
 
 
 ויאהב גם את רחל מלאה, “Yaakov also loved Rachel more than (he loved) Leah.” What is the meaning of the word גם, “also,” in this verse? Normally a man’s first wife occupies a permanent place in his heart, more so than any subsequent wives he will take. The Torah tells us that whenever Yaakov spent time with Rachel, he enjoyed that “quality time,” more than when he spent time with Leah. This was so although his first experience of marital intimacy had been with Leah. This is hinted at by the word גם.
@@ -10413,7 +10413,7 @@ The last two letters in the word ואברככה are כה.
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:6:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:6:1)
 
 
-**דנני**שנתעקרתי, **וגם שמע בקלי** שזכיתי לבנים.
+**דנני** שנתעקרתי, **וגם שמע בקלי** שזכיתי לבנים.
 
 
 דנני, “He has judged me;” she acknowledges that she had been appropriately punished for having been jealous of her sister. Nonetheless she had also then been rewarded. (Compare Bereshit Rabbah 71,7)
@@ -10545,7 +10545,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:25:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:25:1)
 
 
-**ויהי כאשר ילדה רחל את יוסף** כלומר כאשר תמו ימי עבדותו שהרי בשבע שנים אחרונות נולדו כל השבטים. ורחל ילדה באחרונה דכתיב ורחל עקרה וכשנולד יוסף תמו י״‎ד שנה של ימי עבדותו לפיכך **ויאמר, שלחני ואלכה**וגו'. ד״‎א **ויאמר, שלחני**אבל קודם שנולד יוסף לא נטל יעקב רשות אמר שמא לא יתן לנו רשות ולא יניחנו ללכת עמו, כי ירא לאמר ישנאנה ויגרשנה לפי שהיא עקרה, תנן התם בסדר עולם אחד עשר שבטים ודינה כולם נולדו בשבע שנים כל אחד ואחד לשבעה חדשים. פי׳‎ לכל אחד ואחד ששה חדשים לעיבור ושבוע לטומאה. והכי קיי״‎ל יולדת לשבעה יולדת למקוטעין.
+**ויהי כאשר ילדה רחל את יוסף** כלומר כאשר תמו ימי עבדותו שהרי בשבע שנים אחרונות נולדו כל השבטים. ורחל ילדה באחרונה דכתיב ורחל עקרה וכשנולד יוסף תמו י״‎ד שנה של ימי עבדותו לפיכך **ויאמר, שלחני ואלכה** וגו'. ד״‎א **ויאמר, שלחני** אבל קודם שנולד יוסף לא נטל יעקב רשות אמר שמא לא יתן לנו רשות ולא יניחנו ללכת עמו, כי ירא לאמר ישנאנה ויגרשנה לפי שהיא עקרה, תנן התם בסדר עולם אחד עשר שבטים ודינה כולם נולדו בשבע שנים כל אחד ואחד לשבעה חדשים. פי׳‎ לכל אחד ואחד ששה חדשים לעיבור ושבוע לטומאה. והכי קיי״‎ל יולדת לשבעה יולדת למקוטעין.
 
 
 ויהי כאשר רחל ילדה יוסף, “it occurred as soon as Rachel had born Joseph,” i.e. when Yaakov’s second term of indenture to Lavan had been completed; now all the 12 sons that were to become the twelve tribes of Israel had been born. [according to Ibn Ezra, who considers Dinah as one of those 12. Ed] Rachel’s giving birth completed this circle, she who had been described as barren in 29,31 finally having overcome her handicap. Yaakov therefore now approached Lavan by announcing that he planned to go home to his parents. A different interpretation: the words “ויאמר שלחני,” Yaakov had not asked Lavan for permission to leave previously because he was afraid that as long as Rachel was still barren, Lavan would suspect him of treating her with disdain on account of this. Now that she too had born him a son, he felt confident that Lavan would permit him to leave. We have found the following text in the book called seder olam: “eleven of the tribes, plus Dinah were born during the seven years of Yaakov serving his second term of seven years. Each one of these was born after a pregnancy of only seven months by his respective mother. The 84 months of these seven years are made up of the mothers being actively pregnant for six months each, and allowing for one week of ritual impurity separating each birth from the next.” [Clearly this is a mystic approach which saw in these 84 months a single preordained sequence, and the mothers all being perceived as if they were only one mother. Ed.] The text in seder olam interprets a statement in the Talmud Rosh hashanah 11 in this sense. [The Talmud there discusses the viability of a fetus that was born after less than 36 weeks’ pregnancy. Ed.]
@@ -10594,7 +10594,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:28:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:28:1)
 
 
-**ויאמר נקבה שכרך** וגו׳‎ לעיל קאי, כלומר אם נא מצאתי חן בעיניך שידעתי שנתברכתי בגללך **נקבה שכרך עלי**וגו'. והא דכתיב **נקבה שכרך**משום שהפסיק בינתיים בדברים חזר לאמר **ויאמר**, וכפל לשון כזה יש הרבה במקרא.
+**ויאמר נקבה שכרך** וגו׳‎ לעיל קאי, כלומר אם נא מצאתי חן בעיניך שידעתי שנתברכתי בגללך **נקבה שכרך עלי** וגו'. והא דכתיב **נקבה שכרך** משום שהפסיק בינתיים בדברים חזר לאמר **ויאמר**, וכפל לשון כזה יש הרבה במקרא.
 
 
 ויאמר נקבה שכרך, “he said: tell me what you wish to receive as compensation for tending my flocks?” This line refers to when Lavan had told Yaakov that he realised that Yaakov’s presence had been especially beneficial for him. He was interested in keeping Yaakov near him as he had been such a source of blessing for him. The repetition of the word ויאמר in two successive verses is not especially unusual.
@@ -10660,7 +10660,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:1)
 
 
-**וענתה בי צדקתי**וגו׳‎ סרסהו וענתה לפניך בי צדקתי ביום מחר כי אתה תבא על שכרי לראות מה לקחתי בשכרי.
+**וענתה בי צדקתי** וגו׳‎ סרסהו וענתה לפניך בי צדקתי ביום מחר כי אתה תבא על שכרי לראות מה לקחתי בשכרי.
 
 
 וענתה בי צדקתי, an abbreviated verse; the meaning is: “my truthfulness will be demonstrated on the following day i.e. in the future, (when these animals will produce young) when you have a chance to check on what I have selected as the basis for my wages.
@@ -10671,7 +10671,7 @@ The word: בגד, which is spelled as a single word instead of as two words: i.e
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:2](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/30:33:2)
 
 
-**ביום**בבי״‎ת.
+**ביום** בבי״‎ת.
 
 
 ביום, the letter ב does not have the vowel patach, as Yaakov cannot predict the exact day when this will be proven several months later.
@@ -11555,7 +11555,7 @@ The construction: על צאן לבן, must be understood as similar to Leviticus
 [https://torahapp.org/share/book/Chizkuni/s/Genesis/r/32:32:1](https://torahapp.org/share/book/Chizkuni/s/Genesis/r/32:32:1)
 
 
-**ויזרח לו השמש** בכל יום ויום מתקופת טבת עד תקופת תמוז מקדים וממהר השמש לזרוח על יום שעבר קרוב לל״‎ו חלקים וכמו כן מאחר הוא ומעכב שקיעתו מיום שעבר קרוב לל״‎ו חלקים בין הכל ע״‎ב חלקים כל יום גדול על יום שעבר. ואסמכתא מהכא **ויזרח לו**לו בגימטריה הכי הוי. כיצד קים לן אין השמש מהלך ביום תקופת טבת רק רוח דרומית ומשם ואילך הולך היום וגדול ומקדים השמש זריחתו מתוך מזרח ומאחר שקיעתו בתוך מערב עד שהוא זורח באמצע מזרח ושוקע באמצע מערב ביום תקופת ניסן שהימים והלילות שוים והולך שתי רוחות בי״‎ב שעות נמצא יום תקופת ניסן גדולשש שעות על יום תקופת טבת א״‎כ מצינו לתקופה אחת שהיא רביעית השנה הזמן רבה רבע יום שהוא שש שעות. ולחדש חמה שהוא שלשים יום ועשר שעות ומחצה הזמן רבה שתי שעות. ולחצי חדש שעה. לרביע החדש שהוא שבעה ימים וארבע עשרה שעות ומחצה וקל״‎ה חלקים הזמן רבה תק״‎מ חלקים שהם חצי שעה. לכ״‎ו שעות וי״‎ט חלקים שהם השביעית מרביע החדש הזמן רבה השביעית מתק״‎מ חלקים שהוא ע״‎ז חלקים. וכנגד שיש לך יתר על יום קרוב לאחת מי״‎ג ידות מהשביעית מרביעית החדש שהוא השתי שעות וי״‎ט חלקים. כנגדו יש לך לסלק קרוב לאחת מהי״‎ג ידות משל ע״‎ז חלקים וישארו ע״‎ב חלקים, שכן היום הולך ורבה על חברו מתקופת טבת עד תקופת תמוז וכמו כן חוזר וחסר מחברו ע״‎ב חלקים בכל יום מתקופת תמוז עד תקופת טבת.
+**ויזרח לו השמש** בכל יום ויום מתקופת טבת עד תקופת תמוז מקדים וממהר השמש לזרוח על יום שעבר קרוב לל״‎ו חלקים וכמו כן מאחר הוא ומעכב שקיעתו מיום שעבר קרוב לל״‎ו חלקים בין הכל ע״‎ב חלקים כל יום גדול על יום שעבר. ואסמכתא מהכא **ויזרח לו** לו בגימטריה הכי הוי. כיצד קים לן אין השמש מהלך ביום תקופת טבת רק רוח דרומית ומשם ואילך הולך היום וגדול ומקדים השמש זריחתו מתוך מזרח ומאחר שקיעתו בתוך מערב עד שהוא זורח באמצע מזרח ושוקע באמצע מערב ביום תקופת ניסן שהימים והלילות שוים והולך שתי רוחות בי״‎ב שעות נמצא יום תקופת ניסן גדולשש שעות על יום תקופת טבת א״‎כ מצינו לתקופה אחת שהיא רביעית השנה הזמן רבה רבע יום שהוא שש שעות. ולחדש חמה שהוא שלשים יום ועשר שעות ומחצה הזמן רבה שתי שעות. ולחצי חדש שעה. לרביע החדש שהוא שבעה ימים וארבע עשרה שעות ומחצה וקל״‎ה חלקים הזמן רבה תק״‎מ חלקים שהם חצי שעה. לכ״‎ו שעות וי״‎ט חלקים שהם השביעית מרביע החדש הזמן רבה השביעית מתק״‎מ חלקים שהוא ע״‎ז חלקים. וכנגד שיש לך יתר על יום קרוב לאחת מי״‎ג ידות מהשביעית מרביעית החדש שהוא השתי שעות וי״‎ט חלקים. כנגדו יש לך לסלק קרוב לאחת מהי״‎ג ידות משל ע״‎ז חלקים וישארו ע״‎ב חלקים, שכן היום הולך ורבה על חברו מתקופת טבת עד תקופת תמוז וכמו כן חוזר וחסר מחברו ע״‎ב חלקים בכל יום מתקופת תמוז עד תקופת טבת.
 
 
 ויזרח לו השמש, “the sun shone for him.” In the In the Western hemisphere, the sun’s rays rise earlier and became stronger on a daily basis starting in the month of Tevet, until in the month of Tammuz the days again start to become shorter and the sun’s rays weaker. Our author tries to show how the season’s variations are hinted at in the words of the Torah here. The reason why the author does this is because he was troubled by the Torah in our verse making it appear as if the sun shone only for Yaakov and not the rest of the world. He uses the numerical value of the word: 36=לו, as the basis of this exegesis. [I have decided to omit the details of this astronomical part of his exegesis of this verse. Ed.]
@@ -16749,7 +16749,7 @@ Reuven, Shimon; the Torah first mentioned the two oldest sons of Yaakov’s seni
 **ותקרא שמו משה** כדברי רבותינו שנתגיירה והיתה לומדת לשון הקודש על שם הנס שנמשה מן המים להזכיר כי מן העברים הוא ולכך אינו נזכר בכל התורה אלא על שם זה. ד״‎א בת פרעה לא היתה יודעת לשון הקודש, אלא כך פשוטו של מקרא, **ותקרא** יוכבד את שמו משה **ותאמר** לה בת פרעה מהו לשון משה והגידה היא לה שהוא לשון המשכה ואז אמרה בת פרעה יפה קראתו כן כי מן המים משיתהו. **משה.** משוי אין כתיב כאן אלא משה, לומר כשם שמשיתיהו כן יהיה הוא מושה אחרים פי׳‎ יהיה מושה ישראל ממצרים.
 
 
-ותקרא שמו משה, “she named him: Moses.” According to our sages this proves that she converted (by immersing herself in the Nile) to Judaism and learned the Hebrew tongue.) She commemorated the miracles of his having been saved from the waters of the Nile by expressing this in her choice of name. An alternate explanation: the daughter of Pharaoh did not know any Hebrew, but the plain meaning of the text is that his mother Yocheved called him Moses. When the daughter of Pharaoh wanted to know the meaning of this name, she explained to her that in Hebrew the word משה derived from המשכה, means drawing something, pulling it. When hearing this, the daughter of Pharaoh agreed wholeheartedly with the name given to this infant, for in her own words: “I have pulled him out of the water.” She added that in the future she hoped that what she had done for that infant he would do for others when he would grow up, that is, that he would pull the Jewish people out of Egypt. (Midrash hagadol)
+ותקרא שמו משה, “she named him: Moses.” According to our sages this proves that she converted (by immersing herself in the Nile) to Judaism and learned the Hebrew tongue.) She commemorated the miracles of his& having been saved from the waters of the Nile by expressing this in her choice of name. An alternate explanation: the daughter of Pharaoh did not know any Hebrew, but the plain meaning of the text is that his mother Yocheved called him Moses. When the daughter of Pharaoh wanted to know the meaning of this name, she explained to her that in Hebrew the word משה derived from המשכה, means drawing something, pulling it. When hearing this, the daughter of Pharaoh agreed wholeheartedly with the name given to this infant, for in her own words: “I have pulled him out of the water.” She added that in the future she hoped that what she had done for that infant he would do for others when he would grow up, that is, that he would pull the Jewish people out of Egypt. (Midrash hagadol)
 
 
 ###### Chizkuni, Exodus 2:12:1
@@ -18530,7 +18530,7 @@ The expression ויחגו which occurs here for the first time is familiar to us
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/9:3:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/9:3:1)
 
 
-**הנה יד ה׳‎ הויה**לפי סברת שקול הדעת יש פתחון פה לבעל דין לחלוק ולומר על מכת דבר וברד שלא שמשו רביע החדש.
+**הנה יד ה׳‎ הויה** לפי סברת שקול הדעת יש פתחון פה לבעל דין לחלוק ולומר על מכת דבר וברד שלא שמשו רביע החדש.
 
 
 הנה יד ה' הויה, “here the hand of Hashem will be active;” according to normal logic there is a reason for people to believe and to say that neither the plague of hail or the plague of pestilence could have lasted for a week each. (death of the afflicted would have occurred immediately)
@@ -20792,7 +20792,7 @@ The answer of the father is that this was a reminder of the haste in which all t
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:1)
 
 
-**וכל פטר חמר**פרשה זו נשנית בשביל מצות בכור חמור ופדיון חמור שנתחדשו בה.
+**וכל פטר חמר** פרשה זו נשנית בשביל מצות בכור חמור ופדיון חמור שנתחדשו בה.
 
 
 וכל פטר חמור, “and every firstling of a donkey;” this paragraph has been repeated because the laws about the firstlings of donkeys, and the redemption of them was a totally new concept.
@@ -20803,7 +20803,7 @@ The answer of the father is that this was a reminder of the haste in which all t
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/13:13:2)
 
 
-**בבניך תפדה**מצוה זו לא נהגה עד לאחר שנתקדשו הלויים בשנה שניה תחת כל בכור בבני ישראל.
+**בבניך תפדה** מצוה זו לא נהגה עד לאחר שנתקדשו הלויים בשנה שניה תחת כל בכור בבני ישראל.
 
 
 בבניך תפדה, “as well as amongst your sons, you have to redeem.” This law did not become applicable until after the Levites had become sanctified in lieu of the firstborn sons during the second year of the Israelites in the desert. (Numbers 3,45)
@@ -21177,7 +21177,7 @@ The answer of the father is that this was a reminder of the haste in which all t
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/14:19:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/14:19:1)
 
 
-**ויסע מלאך האלהים** הוא המוליך את עמוד הענן ומתוך כך ויסע עמוד הענן.**מלאך האלהים** הוא שנאמר וה׳‎ הולך לפניהם, ומפני שהוא שלוחו של הקב״‎ה קורא לו הכתוב ה'. ד״‎א **ויסע מלאך** הכתוב סתם דבריו בתחלתו שלא הודיע מי הוא המלאך ההולך לפניהם ואח״‎כ פי׳‎ שהוא עמוד הענן, והיה החשך בין ישראל ובין מצרים כמו שמפרש והולך.
+**ויסע מלאך האלהים** הוא המוליך את עמוד הענן ומתוך כך ויסע עמוד הענן. **מלאך האלהים** הוא שנאמר וה׳‎ הולך לפניהם, ומפני שהוא שלוחו של הקב״‎ה קורא לו הכתוב ה'. ד״‎א **ויסע מלאך** הכתוב סתם דבריו בתחלתו שלא הודיע מי הוא המלאך ההולך לפניהם ואח״‎כ פי׳‎ שהוא עמוד הענן, והיה החשך בין ישראל ובין מצרים כמו שמפרש והולך.
 
 
 ויסע מלאך האלוקים, “G-d’s angel travelled, etc.” the Torah speaks of the angel that moves the pillar of cloud and the pillar of fire. (Compare comment on 13,21) Previously the Torah had simply spoken of Hashem walking ahead of the Israelites, without mentioning the word “angel.” Seeing that an angel is always a messenger of G-d, the Torah had simply referred to him as “G-d.”A different interpretation: whereas initially the Torah had not given us specifics about what medium G-d employed, it now gives us more detail. [Possibly, seeing we have been told that one angel normally is charged with only one task at a time, here the same angel performed what could be interpreted as more than one task. Ed.] At any rate, as a result of the angel’s activity there was absolute darkness between the camp of the Israelites and that of the Egyptian pursuers. This will be spelled out clearly in the verses following.
@@ -22944,7 +22944,7 @@ The words: שכבת הטל, (especially with the prefix ה indicating that the d
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/18:22:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/18:22:2)
 
 
-**והקל מעליך**י״‎מ שהוא לשון צווי והקל המשא מעליך.
+**והקל מעליך** י״‎מ שהוא לשון צווי והקל המשא מעליך.
 
 
 והקל מעליך, “thus you can make it easier for yourself;” according to some commentators this phrase can be understood not only as advice or prediction, but as tantamount to a command.
@@ -23095,7 +23095,7 @@ The words: שכבת הטל, (especially with the prefix ה indicating that the d
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/19:3:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/19:3:2)
 
 
-**ותגיד לבנ״‎י**פרש״‎י לזכרים דברים הקשים כגידים, וכדי לדרוש בו כן הוא מלא אבל לפי פשוטו ותגיד לבני ישראל קאי אאתם ראיתם אשר עשיתי וגו׳‎ שלשון אגדה לא תשמש לעולם ענין הבא אלא לשעבר.
+**ותגיד לבנ״‎י** פרש״‎י לזכרים דברים הקשים כגידים, וכדי לדרוש בו כן הוא מלא אבל לפי פשוטו ותגיד לבני ישראל קאי אאתם ראיתם אשר עשיתי וגו׳‎ שלשון אגדה לא תשמש לעולם ענין הבא אלא לשעבר.
 
 
 ותגיד לבני ישראל, “and explain in detail to the Children of Israel!” According to Rashi, the reason for the apparent repetition, the first part of the verse is addressed to the women who will be told in a brief outline, whereas the second part is addressed to the men in far greater detail emphasizing reward and punishment for observance or non observance of the Torah commandments. He derives the word ותגיד which is uncharacteristically spelled with the letter י in the middle as derived from the word גיד, meaning “a tough sinew,” as a hint that some of the commandments will be found to present a real challenge for those willing to observe them. According to the plain meaning of the text, however, the words: ותגד לבני ישראל, refer to verse 4 where G-d tells Moses: אתם ראיתם, ”you have seen, etc.” The reason why this is the preferable version is that homiletic explanations never speak in terms of the future, but always in terms of the past. Here G-d instructs Moses concerning what he is to do in the future when he addresses the people.
@@ -27619,7 +27619,7 @@ The word אל here has been chosen instead of the prefix letter ב, which means 
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:1)
 
 
-**שתי כתפת**כמין שתי רצועות **חברת**זו בצד זו.**יהיה לו**לאפוד **אל שני קצותיו**הכתפות יהיו לו על כל פני שני קצותיו אחת מימין ואחת משמאל ועל שם שזוקפות ועולות עד צוארי הכהן נקראות כתפות.
+**שתי כתפת** כמין שתי רצועות **חברת** זו בצד זו.**יהיה לו** לאפוד **אל שני קצותיו** הכתפות יהיו לו על כל פני שני קצותיו אחת מימין ואחת משמאל ועל שם שזוקפות ועולות עד צוארי הכהן נקראות כתפות.
 
 
 שתי כתפות, “two epaulettes;” these have been mentioned first in verse 7. They looked like short belts joined to one another, and they would be attached to both the front and the back of the ephod. They would rest both over his right shoulder and over his left shoulder. They bore the name “shoulderpieces,” as they stood upright forming a kind of collar around the High Priest’s neck.
@@ -27641,7 +27641,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:3](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:7:3)
 
 
-**וחבר**האפוד יהיה מחובר ע״‎י מחט אל הכתפות.
+**וחבר** האפוד יהיה מחובר ע״‎י מחט אל הכתפות.
 
 
 וחבר, this word from the end of verse 7, means that the shoulder pieces were joined to the ephod by means of pins (like safety pins).
@@ -27652,7 +27652,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:1)
 
 
-**וחשב אפדתו**כעין חגורה והוא שנאמר בו ויחגור אותו בחשב האפוד.
+**וחשב אפדתו** כעין חגורה והוא שנאמר בו ויחגור אותו בחשב האפוד.
 
 
 וחשב אפדתו, “and its skillfully woven band;” this was an integral part of the ephod, looking like a belt; this is why it was described in Leviticus 8,7: ויחגור אותו בחשב האפד, “he girded him with the girdle.”
@@ -27663,7 +27663,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:2)
 
 
-**אשר עליו**על פני כל היקפו של אפוד היתה מלאכת החשב נראית יוצאת ובולטת כגון חגורה אחת על שאר מלאכת האפוד כעין מלאכת פי המעיל היינו **אשר עליו**פירוש על האפוד.
+**אשר עליו** על פני כל היקפו של אפוד היתה מלאכת החשב נראית יוצאת ובולטת כגון חגורה אחת על שאר מלאכת האפוד כעין מלאכת פי המעיל היינו **אשר עליו** פירוש על האפוד.
 
 
 אשר עליו, “which is upon it;” all around the circumference of the ephod this woven band was visible and protruding as if a single belt looking (its woven pattern) like the cloth parts of the ephod. It looked similar to the workmanship of the robe over which it was worn. In other words: the word עליו, refers to the ephod.
@@ -27674,7 +27674,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:3](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:8:3)
 
 
-**ממנו יהיה וגו׳‎**על הסדר כמו שפירשתי לעיל עד ויורדות משני צואריו מעט אל מול פניו של אפוד.
+**ממנו יהיה וגו׳‎** על הסדר כמו שפירשתי לעיל עד ויורדות משני צואריו מעט אל מול פניו של אפוד.
 
 
 ממנו יהיה, “it shall be of the same piece.” (verse 8) Compare my explanation on verse 25, this chapter, until the word: ויורדות, “and hanging down slightly on both sides of his neck, facing the front of the ephod. ”You are to make two additional rings which you will attach to the two lower extremities of the breastplate pointing to the inner part of the ephod, underneath in its forepart of, above the skillfully woven band of the ephod, so that they were on a level with the lower edge of the breastplate. כמעשהו ממנו יהיה, “it shall be of one piece with it.” This is a reference to the woven patterns of the ephod. It shall not be woven as a separate piece of cloth. Afterwards it will be attached to the edge of the ephod. The ephod would have two epaulettes at its two extreme edges and these would be joined, (tied). They would be joined by means of a pin or needle (type of safety pin) so that they would be seen to protrude as if standing, this being the reason why the Torah called them כתפות, “shoulder pieces,” prominent like shoulders. According to a different opinion, these epaulettes were very wide, hence they were compared to shoulders. According to that opinion, this is why they were described as חוברות, for if they had been narrow like thin belts, they could not have been properly attached to the breastplate which would have been in danger of falling down.
@@ -27903,7 +27903,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:1)
 
 
-**ואת שתי קצות שתי העבותות** דוגמא עד יעבור עמך ה׳‎ עד יעבור עם זו קנית נשאו נהרות ה׳‎ נשאו נהרות קולם, ועוד הרבה, פירוש **שתי קצות שתי העבתת**האלה **תתן על שתי המשבצות**האמורות למעלה בין פרשת אפוד לפרשת החשן.
+**ואת שתי קצות שתי העבותות** דוגמא עד יעבור עמך ה׳‎ עד יעבור עם זו קנית נשאו נהרות ה׳‎ נשאו נהרות קולם, ועוד הרבה, פירוש **שתי קצות שתי העבתת** האלה **תתן על שתי המשבצות** האמורות למעלה בין פרשת אפוד לפרשת החשן.
 
 
 ואת שתי קצות העבותות, “and the other two ends of the wreathen chains, etc.;” this somewhat cumbersome formulation is also found in Exodus 15,16, where we read: עד יעבור עמך ה', עד יעבור עם זו קנית, “until Your people of Hashem has passed, until this people You have acquired has passed;” a similar construction is also found in Psalms 93,3: נשאו נהרות ה' נשאו נהרות קולם, “the ocean raises its voice o Lord, the oceans sound their thunder.” These are just a few examples of this type of construction. The meaning of the verse is as follows: the two ends of the two wreathen chains shall be attached to the two golden frames, משבצות, mentioned in verse 13, between the ephod and spread across the breastplate.
@@ -27914,7 +27914,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:25:2)
 
 
-**ונתתה**את שתי המשבצות האלה **על**קצות**כתפות האפד**הנכפלות ויורדות משני צואריו מעט **אל מול פניו**של אפוד, פירוש מול שפתו העליונה על אפוד שבאה מאחוריו ונכפלת מעט לפניו של כהן גדול על ידי החשב שהוא חוגר. למעלה כתב עשיית המשבצות וכאן כתב קביעותם.
+**ונתתה** את שתי המשבצות האלה **על** קצות **כתפות האפד** הנכפלות ויורדות משני צואריו מעט **אל מול פניו** של אפוד, פירוש מול שפתו העליונה על אפוד שבאה מאחוריו ונכפלת מעט לפניו של כהן גדול על ידי החשב שהוא חוגר. למעלה כתב עשיית המשבצות וכאן כתב קביעותם.
 
 
 ונתת, you are to place these two golden frames at the edge of the epaulettes of the ephod which are folded over and hanging down on either side of the High Priest’s neck, slightly protruding forward towards the face of it, i.e. opposite the upper edge which was at his back. It will be partially folded at the front of the High Priests due to the belt and the decorated band which he is tightening with his belt. In the earlier part of this paragraph the construction of these garments was described, whereas here the Torah describes how they were to be worn. [At the end of volume 4, I hope to attach illustrations of all this. Ed.]
@@ -27925,7 +27925,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:26:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:26:1)
 
 
-**ועשית שתי טבעות זהב** אחרות **ושמת אתם על שני קצות החשן על שפתו**התחתונה **אשר אל עבר האפוד ביתה**כלומר בקצות השפתות התחתונות העומדות כנגד קצות האפוד הנכפלות ובאות לפניו מעט כמו שאמרנו, דהיינו בקרני זויותיו הפנימיות הדבוקות למעיל וזהו ביתה.
+**ועשית שתי טבעות זהב** אחרות **ושמת אתם על שני קצות החשן על שפתו** התחתונה **אשר אל עבר האפוד ביתה** כלומר בקצות השפתות התחתונות העומדות כנגד קצות האפוד הנכפלות ובאות לפניו מעט כמו שאמרנו, דהיינו בקרני זויותיו הפנימיות הדבוקות למעיל וזהו ביתה.
 
 
 ועשית שתי טבעות זהב, “you will construct two golden rings;” additional ones. ושמת אותם על שתי כתפות מלמטה ממול פניו, ”attach them to the two ends of the breastplate at its edge, at its inner edge which faces the ephod”. In other words: these rings were attached to the inside of the breastplate so as to be in contact with the ephod. This is the meaning of the word:.ביתה
@@ -27936,7 +27936,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:1)
 
 
-**ועשית**עוד **שתי טבעות זהב ונתת אתם על שתי כתפות מלמטה ממול פניו**כלומר בצד אחוריו של כה״‎ג בקצות התחתונות של כתפות המחוברות מול שפתו העליונה של אפוד שהוא פניו של אפוד, היינו **ממול פניו.**י״‎מ האפוד היה מפניו ומאחוריו של כהן גדול כמין לבוש קצר שקורין קורשיט״‎א, כי איך יתכן שיהיה ממתניו ולמטה לשם קשוט הרי לא מצינו לבוש כענין זה רק במכנסים כדי לכסות בשר ערוה, ועוד הרי החוטין כפולים לעשרים ושמנה כמו שפרש״‎י וכבד הוא מאד וא״‎כ נמצא טורד רגלי הכהן העוסק בעבודה ועוד כשהכהן שוחה עצמו לצדדין הכתפות נשמטות מעל כתפיו לפיכך י״‎מ שהוא ממתניו ולמעלה עד גובה כתפיו כמדת שאר בגדיו.
+**ועשית** עוד **שתי טבעות זהב ונתת אתם על שתי כתפות מלמטה ממול פניו** כלומר בצד אחוריו של כה״‎ג בקצות התחתונות של כתפות המחוברות מול שפתו העליונה של אפוד שהוא פניו של אפוד, היינו **ממול פניו.**י״‎מ האפוד היה מפניו ומאחוריו של כהן גדול כמין לבוש קצר שקורין קורשיט״‎א, כי איך יתכן שיהיה ממתניו ולמטה לשם קשוט הרי לא מצינו לבוש כענין זה רק במכנסים כדי לכסות בשר ערוה, ועוד הרי החוטין כפולים לעשרים ושמנה כמו שפרש״‎י וכבד הוא מאד וא״‎כ נמצא טורד רגלי הכהן העוסק בעבודה ועוד כשהכהן שוחה עצמו לצדדין הכתפות נשמטות מעל כתפיו לפיכך י״‎מ שהוא ממתניו ולמעלה עד גובה כתפיו כמדת שאר בגדיו.
 
 
 ועשית (עוד) שתי טבעות זהב ונתת אותם על שתי כתפות למטה ממול פניו. “You are to make still another two rings and you shall put them on the two epaulettes of the ephod underneath on the front part thereof, close to the coupling thereof. This was at the rear of the High Priest’s back, at the lower end of where it was joined to the decorated band of the ephod. Some commentators claim that the ephod covered both the High Priest’s front and his back, similar to a short skirt known as korshit? They could not imagine that a garment worn beneath one’s loins could be described as “decorative.” We never find such garments except those designed to cover one’s private parts. Furthermore according to Rashi, the yarns used in these garments consisted of 28 threads each, and no one would have worn such heavy underwear. If the High Priest had had to wear such underwear it would have impeded him in carrying out some parts of his priestly duties. When he bent down they would have fallen off his shoulders. Therefore some commentators believe that they could only have covered the upper part of his torso. They would reach up to shoulder height.
@@ -27947,7 +27947,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:2](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:2)
 
 
-**ממול פניו**בעבר החיצונה של אפוד ולא בעבר הפנימי הדבוק לגבו של כהן וע״‎י שאמר אצל החשן ביתה אמר כאן באפוד ממול פניו.
+**ממול פניו** בעבר החיצונה של אפוד ולא בעבר הפנימי הדבוק לגבו של כהן וע״‎י שאמר אצל החשן ביתה אמר כאן באפוד ממול פניו.
 
 
 ###### Chizkuni, Exodus 28:27:3
@@ -27955,7 +27955,7 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:3](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:27:3)
 
 
-ובאיזה מקום בכתפות תתן טבעות אלו, **לעמת מחברתו**נגד מקום שהאפוד מחובר אל הכתפות ע״‎י תפירתו בחשב **ממעל לחשב האפוד**.
+ובאיזה מקום בכתפות תתן טבעות אלו, **לעמת מחברתו** נגד מקום שהאפוד מחובר אל הכתפות ע״‎י תפירתו בחשב **ממעל לחשב האפוד**.
 
 
 ###### Chizkuni, Exodus 28:28:1
@@ -27963,8 +27963,8 @@ According to a different opinion, these epaulettes were very wide, hence they we
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:28:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/28:28:1)
 
 
-**וירכסו את החשן מטבעתיו** התחתונות **אל טבעת** הנתונות בשולי כתפות **האפוד** אחורי כהן גדול **בפתיל תכלת להיות** שפתו של חשן התחתונה על חשב האפוד.**
-ולא יזח** לא יסח אותיות שמוצאיהם מקום אחד מתחלפות זו בזו כמו שפרש״‎י בפרשת קדושים.
+**וירכסו את החשן מטבעתיו** התחתונות **אל טבעת** הנתונות בשולי כתפות **האפוד** אחורי כהן גדול **בפתיל תכלת להיות** שפתו של חשן התחתונה על חשב האפוד. 
+**ולא יזח** לא יסח אותיות שמוצאיהם מקום אחד מתחלפות זו בזו כמו שפרש״‎י בפרשת קדושים.
 
 
 וירכסו את החשן מטבעותיו, “They shall bind the breastplate by the rings thereof unto the rings of the ephod with the thread of blue wool so that it will be above the skillfully woven band of the ephod, and so that the breastplate will be prevented from moving around on top of the ephod.” Rashi has explained this in detail in his commentary of Kedoshim (Leviticus 19,16.).
@@ -30803,7 +30803,7 @@ The incense spices, though pure, need purification, as it is written in Ecclesia
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/40:38:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/40:38:1)
 
 
-**לעיני כל בית ישראל בכל מסעיהם** מה שפרש״‎י בכל מסע שהיו נוסעים כו'. היינו בכל חנייה שהיו חונים כמו שפירש הוא בסמוך, אלא פירש לך לישנא דקרא. **חסלת פרשת פקודי.****סליק ספר שמות בעזרת השם.**
+**לעיני כל בית ישראל בכל מסעיהם** מה שפרש״‎י בכל מסע שהיו נוסעים כו'. היינו בכל חנייה שהיו חונים כמו שפירש הוא בסמוך, אלא פירש לך לישנא דקרא. **חסלת פרשת פקודי. סליק ספר שמות בעזרת השם.**
 
 
 לעיני כל בית ישראל בכל מטעיהם, “in view of all the Children of Israel during all their journeys.” According to Rashi, the meaning of this line is that while the Israelites were encamped as opposed to when they were journeying.
@@ -31084,7 +31084,7 @@ The use of the word: עליו in this sense is also found in Psalms 44,23, על�
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/1:5:4](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/1:5:4)
 
 
-**בני אהרן.**שלא יהיו זקנים מרתתים, כמו שאמרו רבותינו מאימתי כהן פסול משירתת.
+**בני אהרן.** שלא יהיו זקנים מרתתים, כמו שאמרו רבותינו מאימתי כהן פסול משירתת.
 
 
 בני אהרן, “the sons of Aaron.” To exclude elderly priests whose hands might tremble. Our sages in the Talmud tractate Chulin, folio 24 stated that the age or appearance of age, when a priest becomes disqualified from slaughtering is when his hands begin to tremble.
@@ -35964,7 +35964,7 @@ What is clear from verses 46-48 is that merely entering that house during the pe
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/15:16:3](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/15:16:3)
 
 
-**ורחץ**במים ואפילו במי מקוה.
+**ורחץ** במים ואפילו במי מקוה.
 
 
 ורחץ במים, “he may even immerse himself in a ritual bath;” [does not require spring water. Ed.]
@@ -40785,7 +40785,7 @@ All regular residents in Israel are to dwell in a sukkah during the festival. On
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/26:17:2](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/26:17:2)
 
 
-**ונגפתם לפני איביכם<b>היינו <b>ורדו בכם שנאיכם** כנגד ונפלו אויביכם לפניכם והיא מכה ששית.</b></b>
+**ונגפתם לפני איביכםהיינו ורדו בכם שנאיכם** כנגד ונפלו אויביכם לפניכם והיא מכה ששית.
 
 
 ונגפתם לפני אויביכם, “you will be smitten before your enemies.” This is the reverse of the blessing that “you will pursue and overwhelm those who hate you.” This is the sixth of the seven plagues.
@@ -43586,7 +43586,7 @@ In this verse the word משכן refers to the courtyard surrounding that structu
 [https://torahapp.org/share/book/Chizkuni/s/Numbers/r/7:89:1](https://torahapp.org/share/book/Chizkuni/s/Numbers/r/7:89:1)
 
 
-**ובבא משה** לפי שדבר הכתוב בחנכת המזבח למדנו כאן שהשכינה שורה בו ומשם יוצא הקול. יש מפרשים שתחלת הספר של ויקרא אל משה היה כשנשלמה החנוכה.**שלימא סדרא דפרשת נשא**
+**ובבא משה** לפי שדבר הכתוב בחנכת המזבח למדנו כאן שהשכינה שורה בו ומשם יוצא הקול. יש מפרשים שתחלת הספר של ויקרא אל משה היה כשנשלמה החנוכה. **שלימא סדרא דפרשת נשא**
 
 
 ובבא משה, “and when Moses entered;” seeing that the subject here is the consecration of the altar, we are told here that the Presence of the Lord was manifest over the Tabernacle, and that G-d’s voice emanated from within it. Some commentators feel that the beginning of the Book of Leviticus completes the report about the consecration of the altar. (Ibn Ezra)
@@ -51753,7 +51753,7 @@ The word איש was added to exclude the number of women in each family as being
 [https://torahapp.org/share/book/Chizkuni/s/Numbers/r/32:42:2](https://torahapp.org/share/book/Chizkuni/s/Numbers/r/32:42:2)
 
 
-**ויקרא לה** לקנת נבח. **לה** רפה ע״‎י שלא קרא לה נבח אלא לפי שעה עד שובו מעבר הירדן להודיע שהיא היתה שלו. כאן פירש״‎י ותמהני מה ידרוש בשתי תיבות הדומות לה ויאמר לה בועז לבנות לה בית, ויש נותנים בהם טעם הא דכתיב ויאמר לה בועז מוסב היא על מה שאמרה אנכי לא אהיה כאחת שפחותיך אמר לה בועז חס ושלום גם לא כאמהות ולא כשפחות זהו שאמרו הזקנים לבועז יתן ה׳‎ את האשה הבאה אל ביתך כרחל וכלאה שהיו גבירות. ומה שכתוב לבנות לה בית, בקש לבנות ולא בנה זו עניות תורה שירדה לבבל ואשתרבובי אישתרבב לעולם שזכו ללמוד ולא ללמד והוא שאמרו רבותינו לבנות ולא בנה ולפיכך שלשתם רפה שהם במקום לא.**שלימא סדרא דפרשת מטות**
+**ויקרא לה** לקנת נבח. **לה** רפה ע״‎י שלא קרא לה נבח אלא לפי שעה עד שובו מעבר הירדן להודיע שהיא היתה שלו. כאן פירש״‎י ותמהני מה ידרוש בשתי תיבות הדומות לה ויאמר לה בועז לבנות לה בית, ויש נותנים בהם טעם הא דכתיב ויאמר לה בועז מוסב היא על מה שאמרה אנכי לא אהיה כאחת שפחותיך אמר לה בועז חס ושלום גם לא כאמהות ולא כשפחות זהו שאמרו הזקנים לבועז יתן ה׳‎ את האשה הבאה אל ביתך כרחל וכלאה שהיו גבירות. ומה שכתוב לבנות לה בית, בקש לבנות ולא בנה זו עניות תורה שירדה לבבל ואשתרבובי אישתרבב לעולם שזכו ללמוד ולא ללמד והוא שאמרו רבותינו לבנות ולא בנה ולפיכך שלשתם רפה שהם במקום לא. **שלימא סדרא דפרשת מטות**
 
 
 ויקרא לה, “he named it,” he (Novach) renamed K’nath. The word נבח is spelled “weak,” the letter ב not having a dot in it. This suggests that the renaming was temporary, and lasted only until the members of his tribe returned from helping the other tribes conquer the land on the West Bank (14 years). It had to be named so, so that in the interval no one could stake a claim to this land and take it away from its rightful owner who was an absentee. This is what Rashi explains here, quoting Rabbi Moshe Hadarshan. He wonders how Rabbi Moshe Hadarshan can explain this phenomenon in 2 similar situations in Ruth 2,14 and Zecharyah 5,11.where the words בית and בעז also have no dot in the letter ב. There are some commentators who try to explain the absence of the dots in the 2 examples I just mentioned. Their reasoning is brilliant, but I decided that it is not relevant to us here as texts composed by authors of the books of prophets or Scriptures need not be examined as carefully as those in the Torah. Here we must assume that the sages responsible for the vocalisation in the Torah, had been inspired with Holy Spirit when they performed their task.
@@ -52340,7 +52340,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:1)
 
 
-**אלה הדברים**כל מקום שנאמר בו אלה פסל את הראשונים שהרי הראשונים מצוות ומשפטים ואלו רובם דברי תוכחה ומוסר. ואין לפרוך מאלה המצות והחוקים והמשפטים דלעיל מיניה וכיוצא בו משום דהא תמן סליק ענינא.
+**אלה הדברים** כל מקום שנאמר בו אלה פסל את הראשונים שהרי הראשונים מצוות ומשפטים ואלו רובם דברי תוכחה ומוסר. ואין לפרוך מאלה המצות והחוקים והמשפטים דלעיל מיניה וכיוצא בו משום דהא תמן סליק ענינא.
 
 
 אלה הדברים, “these are the words, etc.” wherever a paragraph is introduced with the word: אלה, it is not to be considered as continuation of what preceded it. Up to now we read about commandments involving ritual and social legislation, whereas from here on in we are reading words of admonition and warnings about a dire future for the Jewish people if these warnings should be ignored. There is no point in countering that Numbers 36,13 also begins with the word: אלה, or to point to Leviticus 26,3 27,34, as in those instances the verse itself concludes the subject matter that had been under discussion.
@@ -52351,7 +52351,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:2)
 
 
-**אל כל ישראל**מלמד שהיה קולו של משה הולך כשעור מחנה ישראל.
+**אל כל ישראל** מלמד שהיה קולו של משה הולך כשעור מחנה ישראל.
 
 
 אל כל ישראל, “to all the Israelites.” This teaches that Moses’ voice was powerful enough to be heard throughout the camp without megaphones.
@@ -52362,7 +52362,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:3)
 
 
-**בעבר הירדן**ובאיזה עבר באותו שבעבר בארץ מואב ולא באותו עבר שבארץ כנען.
+**בעבר הירדן** ובאיזה עבר באותו שבעבר בארץ מואב ולא באותו עבר שבארץ כנען.
 
 
 בעבר הירדן, the term here refers to the Israelites on the east bank of the Jordan, on the plains of Moav as mentioned in verse 5, not to the area settled by the tribes of Reuven and Gad, previously owned by the Emorites.
@@ -52373,7 +52373,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:4)
 
 
-**במדבר בערבה**כלומר דברים אלו שדבר משה בעבר הירדן כבר דבר משה אותם אליהם במקומות שמפרש, ודוגמא זו מצינו בפרשת ואתחנן גבי בעבר הירדן בגיא מול בית פעור וגו'. **במדבר**שכנגד הר סיני שנקרא מדבר סיני.
+**במדבר בערבה** כלומר דברים אלו שדבר משה בעבר הירדן כבר דבר משה אותם אליהם במקומות שמפרש, ודוגמא זו מצינו בפרשת ואתחנן גבי בעבר הירדן בגיא מול בית פעור וגו'. **במדבר** שכנגד הר סיני שנקרא מדבר סיני.
 
 
 במדבר בערבה, in the desert, the Aravah. In other words, the things Moses was about to speak to the Israelites here, he had already spoken to them about in the various places that will be named forthwith. We find a similar formulation in Deuteronomy 4,46: במדבר in the desert;” this is the desert facing Mount Sinai.
@@ -52384,7 +52384,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:5)
 
 
-**בערבה**במקום אחר באותו מדבר שנקרא ערבה וכן הוא אומר בפרשה זו ונעבור וגו׳‎ מדרך הערבה מאילת ומעציון גבר וגו׳‎ ובאיזה מקום בו באותו שהוא מול סוף הוא מדבר פארן הגדול והנורא שמתחיל מאיתם כדכתיב ויחנו באיתם אשר בקצה המדבר, ובא ומגיע עד ארץ מואב, כדכתיב ונעבור דרך מדבר מואב. וכ״‎כ בפרשת עקב אשר הוליכך ה׳‎ אלוקיך זה ארבעים שנה במדבר, ומדבר זה הוא שעליו פרש״‎י בפ׳‎ מסעי שקראו יחזקאל מדבר העמים לפי שכמה מקומות יושבות בצדו והוא מדבר שור הוא מדבר איתם הוא מדבר סין הוא מדבר פארן הוא מדבר סיני הוא מדבר קדש הוא מדבר צין הוא מדבר קדמות הוא מדבר מואב שעל שם המקומות שבצדו קוראין לו מדבר פלוני ומדבר פלוני.
+**בערבה** במקום אחר באותו מדבר שנקרא ערבה וכן הוא אומר בפרשה זו ונעבור וגו׳‎ מדרך הערבה מאילת ומעציון גבר וגו׳‎ ובאיזה מקום בו באותו שהוא מול סוף הוא מדבר פארן הגדול והנורא שמתחיל מאיתם כדכתיב ויחנו באיתם אשר בקצה המדבר, ובא ומגיע עד ארץ מואב, כדכתיב ונעבור דרך מדבר מואב. וכ״‎כ בפרשת עקב אשר הוליכך ה׳‎ אלוקיך זה ארבעים שנה במדבר, ומדבר זה הוא שעליו פרש״‎י בפ׳‎ מסעי שקראו יחזקאל מדבר העמים לפי שכמה מקומות יושבות בצדו והוא מדבר שור הוא מדבר איתם הוא מדבר סין הוא מדבר פארן הוא מדבר סיני הוא מדבר קדש הוא מדבר צין הוא מדבר קדמות הוא מדבר מואב שעל שם המקומות שבצדו קוראין לו מדבר פלוני ומדבר פלוני.
 
 
 בערבה, “another place in the same desert known as Aravah. It is referred to again in our portion in chapter 2,8: 'ונעבור....מדרך הערבה מאילת ומעציון גבר וגו; which location precisely was this? The one opposite the reeds, the great desert of Paran which commences at a place known as Eytam. This is why the Torah wrote (Numbers 33,6) ויחנו באיתם אשר בקצה המדבר, “they encamped at Eytam which is at the edge of the desert.” Now we are told that this was also extending to the boundary of the land of Moav. We have proof of this in Deut. 2,8, as well as in Deut. 8,2. The place also appears in Ezekiel 20,35 as מדבר העמים, “desert of nations.” Several nations had a border touching the edge of this desert. This is why sometimes it appears as מדבר שור, or ,מדבר קדמות or מדבר מואב
@@ -52395,7 +52395,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:6](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:6)
 
 
-**בין פארן**לפי שהוא מדבר גדול נותן לך סימן היכן הוא בו.
+**בין פארן** לפי שהוא מדבר גדול נותן לך סימן היכן הוא בו.
 
 
 בין פארן, between Paran, etc., seeing that the desert was very large, Moses supplies more detail concerning where what had occurred.
@@ -52406,7 +52406,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:7](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:7)
 
 
-**ובין תפל ולבן**יש לנו לומר מכח שקול סברת הפשט כי מקומות הם וכן ודי זהב אבל אינם נזכרים בפ׳‎ מסעי או נזכרו בפ׳‎ מסעי בשמות אחרים כמו רתמה ודיבון גד ועלמון דבלתימה, ושניר שנקרא בארבע שמות.
+**ובין תפל ולבן** יש לנו לומר מכח שקול סברת הפשט כי מקומות הם וכן ודי זהב אבל אינם נזכרים בפ׳‎ מסעי או נזכרו בפ׳‎ מסעי בשמות אחרים כמו רתמה ודיבון גד ועלמון דבלתימה, ושניר שנקרא בארבע שמות.
 
 
 ובין תופל ולבן, “and between Tofel and Lavan;” we are forced to use our logic concerning these names, as we have no documents to even prove that they existed. It is most likely that they were names of sites where the Israelites had encamped, but many may have received their names only as a result of having served as a base for the Israelites during those years. Quite a few of these names did not appear in the list of the Israelites’ journey enumerated chronologically in parshat Massey. The Hermon for example, according to tradition - appear four times, each time with a different name. Compare our author on Numbers 33,19, and 46.
@@ -52417,7 +52417,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:8](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:1:8)
 
 
-**וחצרת**פרש״‎י במחלוקתו של קרח ואם תאמר לפי סדר המקרא מחלקותו של קרח היה במדבר פארן אחרי שלוח המרגלים, ועוד היאך תרגם אונקלוס ובחצירות דארגיזו על בשרא הלא בקברות התאוה הרגיזו וכתיב מקברות התאוה נסעו העם חצרות, אלא י״‎ל אילו נקט ליה ברש״‎י דמחלקתו של קרח היה במדבר פארן אמטו להכי לא ידעינן ביה היכן שהרי מדבר גדול הוא מהלך כמה ימים כמו שאמרנו למעלה ונקט ליה חצרות דסמיך ליה מקום ניכר וידוע להם.
+**וחצרת** פרש״‎י במחלוקתו של קרח ואם תאמר לפי סדר המקרא מחלקותו של קרח היה במדבר פארן אחרי שלוח המרגלים, ועוד היאך תרגם אונקלוס ובחצירות דארגיזו על בשרא הלא בקברות התאוה הרגיזו וכתיב מקברות התאוה נסעו העם חצרות, אלא י״‎ל אילו נקט ליה ברש״‎י דמחלקתו של קרח היה במדבר פארן אמטו להכי לא ידעינן ביה היכן שהרי מדבר גדול הוא מהלך כמה ימים כמו שאמרנו למעלה ונקט ליה חצרות דסמיך ליה מקום ניכר וידוע להם.
 
 
 וחצרות, and Chatzerot; according to Rashi this refers to the rebellion of Korach, which had taken place there. If you were to argue that according to the sequence in which the Torah has documented all these events, the rebellion of Korach must have occurred when the Israelites were encamped in the desert of Paran, shortly after the return of the spies, and you would further argue that according to Targum Onkelos the Israelites were angry at the absence of meat at Chatzerot, whereas the Torah wrote that they journeyed to Chatzerot from Kivrot hataavah, the place where they had received the quails, (Numbers 11,35) you will realise the difficulty in reconciling what appear to be contradictory statements. The desert of Paran is many days’ march long, and to fix a place’s name based on that loose definition is not really helpful at all. [Some of the places named here were quite clearly given names after the occurrence of the event the place was to commemorate. There is no guarantee that the name was given immediately after the event in question.]
@@ -52428,7 +52428,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:2:1)
 
 
-**אחד עשר יום מחרב**מקצר מדברים שנאמר במהלך אחד עשר יום שעשו מחורב עד שלוח המרגלים מקדש ברנע שהרי מיום שנשבע הקב״‎ה שלא יכנסו לארץ לא נתחדשה מצוה רק בשנת הארבעים.
+**אחד עשר יום מחרב** מקצר מדברים שנאמר במהלך אחד עשר יום שעשו מחורב עד שלוח המרגלים מקדש ברנע שהרי מיום שנשבע הקב״‎ה שלא יכנסו לארץ לא נתחדשה מצוה רק בשנת הארבעים.
 
 
 אחד עשר יום מחורב, “eleven days’ march from Mount Chorev.” Some of the speeches recalled by Moses here occurred during the journeys of the Israelites after leaving Mount Sinai, during the first eleven days. It took them eleven days to cover the distance from Mount Sinai to Kadesh, the place from which the spies were dispatched. The fact is that no new commandments were revealed to the Jewish people after the return of the spies until the fortieth year, after the last of the men of military age at the Exodus had died, and G-d’s presence returned to be visible.
@@ -52439,7 +52439,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:2:2)
 
 
-**אחד עשר יום**חסר בי״‎ת כאילו כתוב באחד עשר יום דוגמא כי ששת ימים עשה ה׳‎ את השמים וגו׳‎ אם הגד תגידו אותו לי שבעת ימי המשתה דשופטים. הזעק לי את איש יהודה שלשת ימים דשמואל ועוד הרבה.
+**אחד עשר יום** חסר בי״‎ת כאילו כתוב באחד עשר יום דוגמא כי ששת ימים עשה ה׳‎ את השמים וגו׳‎ אם הגד תגידו אותו לי שבעת ימי המשתה דשופטים. הזעק לי את איש יהודה שלשת ימים דשמואל ועוד הרבה.
 
 
 אחד עשר יום, “eleven days,” there is a letter ב missing in the word אחד, which according to the rules of grammar should have been spelled באחד, so that the phrase would read: באחד עשר יום, “we find a similar anomaly in Exodus 31,17: כי ששת ימים עשה ה' את השמים, “for during six days G-d made heaven, etc,” there too we would have expected the letter ב at the beginning of the word ששת. Our author cites a few more examples of this, adding that it occurs frequently. (Judges 14,12; Samuel II 20,4)
@@ -52450,7 +52450,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:2:3)
 
 
-**אחד עשר יום**פרש״‎י אמר להם משה וגו׳‎ עד נמצא בג׳‎ ימים הלכו כל הדרך מה שפרש״‎י כך לאו לאשמועינן הג׳‎ חניות על פי הימים שהרי אין מעשרים באייר עד כ״‎ט בסיון רק ל״‎ח ימים אלא אתא לאשמעינן שלא הלכו מכ׳‎ באייר עד כ״‎ט בסיון אלא שלש חניות. חניה ראשונה היא קברות התאוה שעשו בה ל׳‎ ימים שלמים ט׳‎ מאייר וכ״‎א מסיון ועוד צא מהם חניה שנית היא חצרות שעשו בה ח׳‎ ימים שלמים ומקצת מכ״‎ט בסיון, ומחניה שלישית היא קדש ברנע שהיתה בכ״‎ט בסיון שלחו המרגלים כמו שפרשתי בפרשת בהעלתך.
+**אחד עשר יום** פרש״‎י אמר להם משה וגו׳‎ עד נמצא בג׳‎ ימים הלכו כל הדרך מה שפרש״‎י כך לאו לאשמועינן הג׳‎ חניות על פי הימים שהרי אין מעשרים באייר עד כ״‎ט בסיון רק ל״‎ח ימים אלא אתא לאשמעינן שלא הלכו מכ׳‎ באייר עד כ״‎ט בסיון אלא שלש חניות. חניה ראשונה היא קברות התאוה שעשו בה ל׳‎ ימים שלמים ט׳‎ מאייר וכ״‎א מסיון ועוד צא מהם חניה שנית היא חצרות שעשו בה ח׳‎ ימים שלמים ומקצת מכ״‎ט בסיון, ומחניה שלישית היא קדש ברנע שהיתה בכ״‎ט בסיון שלחו המרגלים כמו שפרשתי בפרשת בהעלתך.
 
 
 אחד עשר יום, Rashi understands this line as a reproof by Moses, who is telling the people that although normally it takes eleven days to cover the distance from Mount Chorev to Kadesh, with the help of G-d they had covered that distance in only three days, seeing that the Torah had reported that they had broken camp on the twentieth day of the month of lyar. When you consider that the people had spent thirty days at Kivrat Hataavah consuming the quails, and seven days waiting for Miriam to recover from the affliction of Tzoraat at Chatzerot, it followed that they covered the distance in three days, as there had been only three way stations and by the 29th of Sivan the spies had been sent out, so that only thirty eight days had elapsed since their departure from Mount Chorev. (Compare author’s commentary on Numbers 9,1.)
@@ -52461,7 +52461,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:3:1)
 
 
-**ויהי בארבעים שנה**פי׳‎ לך הכתוב שדבר עליהם בעבר הירדן בשנת הארבעים שדבר עליהם תחלה במדבר סיני בעשתי עשר חדש באחד לחדש היינו ל״‎ו ימים קודם מיתתו.
+**ויהי בארבעים שנה** פי׳‎ לך הכתוב שדבר עליהם בעבר הירדן בשנת הארבעים שדבר עליהם תחלה במדבר סיני בעשתי עשר חדש באחד לחדש היינו ל״‎ו ימים קודם מיתתו.
 
 
 ויהי בארבעים שנה, “it was during the fortieth year, etc.” the Torah reveals here that Moses addressed the people on the east bank of the Jordan, recalling what he had told the earlier generation already while they were at Mount Sinai. בעשתי עשר חדש באחד לחדש, “in the eleventh month , on the first day of the month. In other words, he began this speech 36 days prior to his death.
@@ -52472,7 +52472,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:3:2)
 
 
-**ככל אשר צוה ה׳‎ אתו**ולא את נביא אחר.
+**ככל אשר צוה ה׳‎ אתו** ולא את נביא אחר.
 
 
 ככל אשר צוה ה' אותו, “in accordance with all the Lord had commanded him.” The word אותו which is not really needed, was added to emphasise that Hashem had not issued such instructions to any other prophet.
@@ -52483,7 +52483,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:4:1)
 
 
-**אחרי הכתו**וגו׳‎ לפי שכתב לקמן ולא אבה סיחון מלך חשבון וגו׳‎ ושניהם בשנת הארבעים, קדם הכתוב ולמדך כאן שמלחמת סיחון קדמה למשנה תורה.
+**אחרי הכתו** וגו׳‎ לפי שכתב לקמן ולא אבה סיחון מלך חשבון וגו׳‎ ושניהם בשנת הארבעים, קדם הכתוב ולמדך כאן שמלחמת סיחון קדמה למשנה תורה.
 
 
 אחרי הכותו את סיחון, “after He had smitten Sichon, etc.;” we have been told in Deut. 2,30 that Sichon was not willing to allow the Israelites to cross his territory on their way to the land of Canaan. Both the campaigns against Sichon and Og took place in the fortieth year of the Israelites’ wanderings. This comes to teach you that Moshe gave all the speeches in Deuteronomy after the war with Sichon.
@@ -52494,7 +52494,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:5:1)
 
 
-**הואיל משה באר**כל המצוות, גם עשרת הדברים ששמעו מפי הגבורה רצה הקב״‎ה שישמעום גם הנולדים במדבר מפי ציר נאמן.
+**הואיל משה באר** כל המצוות, גם עשרת הדברים ששמעו מפי הגבורה רצה הקב״‎ה שישמעום גם הנולדים במדבר מפי ציר נאמן.
 
 
 הואיל משה באר, “Moses undertook to expound this Torah;” he expounded all the commandments in the Torah, including the Ten Commandments that the people had heard from G-d directly. Hashem wished that the new generation which had been born after the revelation at Mount Sinai, should hear the Ten Commandments at least from the mouth of Moses. He was the most reliable human being that this task could be entrusted to.
@@ -52505,7 +52505,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:6:1)
 
 
-**דבר אלינו בחרב**פתח להו הכא כדי לקרובי דעתייהו במילי דבדיחותא.
+**דבר אלינו בחרב** פתח להו הכא כדי לקרובי דעתייהו במילי דבדיחותא.
 
 
 דבר אלינו בחרב, “which He spoke to us at Chorev.” He commenced with words of encouragement (Compare Aruch hashalem under the entry בדח.
@@ -52516,7 +52516,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:7:1)
 
 
-**פנו וסעו לכם**וגו׳‎ ראה נתתי לפניכם וגו׳‎ הוא שנאמר בפר׳‎ משפטים הנה אנכי שולח מלאך וגו׳‎ עד ושתי את גבולך וגו'.
+**פנו וסעו לכם** וגו׳‎ ראה נתתי לפניכם וגו׳‎ הוא שנאמר בפר׳‎ משפטים הנה אנכי שולח מלאך וגו׳‎ עד ושתי את גבולך וגו'.
 
 
 פנו וסאו לכם וגו׳, “turn around and start journeying, etc.” ראה נתתי לפניכם, see, I have given before you’” (verse 8) Moses refers back to Exodus 23,20-32, where G-d had told Moses that He appointed His angel to proceed ahead of the people on their journey to the Holy Land.
@@ -52527,7 +52527,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:7:2)
 
 
-**בערבה**היא הערבה שאמר למעלה.
+**בערבה** היא הערבה שאמר למעלה.
 
 
 בערבה, “on the plains,” this is the plain that Moses had spoken of earlier in verse 1.
@@ -52538,7 +52538,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:8:1)
 
 
-**[ראה נתתי לפניכם**לשון ראה נופל על כמה דברים].
+**[ראה נתתי לפניכם** לשון ראה נופל על כמה דברים].
 
 
 ###### Chizkuni, Deuteronomy 1:9:1
@@ -52557,7 +52557,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:12:1)
 
 
-**וריבכם**של זה עם זה.
+**וריבכם** של זה עם זה.
 
 
 וריבכם, “and your quarrels;” this refers to internal quarrels between Jew and fellow Jew.
@@ -52568,7 +52568,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:13:1)
 
 
-**ואשימם**ואשמם חסר יו״‎ד ה״‎ג בפרש״‎י. והסופרים מצאו בתחלה בפרש״‎י יו״‎ד וי״‎ו ונקודה אחת על הוי״‎ו כדי להשלים התבה כענין זה י״‎ו והיו סבורים שהוא אלף והרגילו מהיום הזה לכתוב חסר א'.
+**ואשימם** ואשמם חסר יו״‎ד ה״‎ג בפרש״‎י. והסופרים מצאו בתחלה בפרש״‎י יו״‎ד וי״‎ו ונקודה אחת על הוי״‎ו כדי להשלים התבה כענין זה י״‎ו והיו סבורים שהוא אלף והרגילו מהיום הזה לכתוב חסר א'.
 
 
 ואשמם, “I will appoint them;” the letter י before the first letter מ, is missing hereRashi comments on this as follows: this י was deliberately removed in order to tell us that when the Israelites commit sins, much of the blame can be laid at the doorstep of the heads of the legal system that have not enforced Torah laws diligently and fairly. (one version of Rashi) Our author’s version did have the letter י in his Torah scroll. Clearly, Rashi’s Torah scroll did not have that letter.
@@ -52579,7 +52579,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:15:1)
 
 
-**אנשים חכמים וידעים**פרש״‎י אבל נבונים לא מצאתי זו אחת משבע מדות שאמר יתרו למשה ולא מצא אלא שלש וא״‎ת היכן הם שבע מדות שאמר יתרו למשה הרי אינן אלא ארבע אנשי חיל יראי אלוקים אנשי אמת שונאי בצע אלא הכי הוי פי׳‎ וזו אחת מהשבע מדות שאמר יתרו למשה ששם הארבע וכאן השלש הרי שבע בין כאן ולהלן. והכי איתא באלה הדברים רבה, אמר רבי ברכיה בשם רבי חמא ב״‎ר חנינא צריכים הדיינים שתהיינה בהן שבע מדות ואלו הם חכמים ונבונים וידועים ומה שכתב להלן ואתה תחזה מכל העם אנשי חיל יראי אלוקים אנשי אמת שונאי בצע הרי שבע ולמה לא נכתבו שבעתם כאחת ללמד שאם לא מצאו משבע מביאים מד׳‎ לא מצאו מד׳‎ מביאים מג׳‎ חכמים ונבונים וידועים לא מצאו מג׳‎ מביאים משנים לא מצאו משנים מביאים מאחד שכך כתיב אשת חיל מי ימצא.
+**אנשים חכמים וידעים** פרש״‎י אבל נבונים לא מצאתי זו אחת משבע מדות שאמר יתרו למשה ולא מצא אלא שלש וא״‎ת היכן הם שבע מדות שאמר יתרו למשה הרי אינן אלא ארבע אנשי חיל יראי אלוקים אנשי אמת שונאי בצע אלא הכי הוי פי׳‎ וזו אחת מהשבע מדות שאמר יתרו למשה ששם הארבע וכאן השלש הרי שבע בין כאן ולהלן. והכי איתא באלה הדברים רבה, אמר רבי ברכיה בשם רבי חמא ב״‎ר חנינא צריכים הדיינים שתהיינה בהן שבע מדות ואלו הם חכמים ונבונים וידועים ומה שכתב להלן ואתה תחזה מכל העם אנשי חיל יראי אלוקים אנשי אמת שונאי בצע הרי שבע ולמה לא נכתבו שבעתם כאחת ללמד שאם לא מצאו משבע מביאים מד׳‎ לא מצאו מד׳‎ מביאים מג׳‎ חכמים ונבונים וידועים לא מצאו מג׳‎ מביאים משנים לא מצאו משנים מביאים מאחד שכך כתיב אשת חיל מי ימצא.
 
 
 אנשים חכמים וידעים, “wise and knowledgeable men;” Rashi points out that apparently Moses had not found men possessed of בינה, insight, one of the criteria Yitro had told him to look for in men appointed to judge others. He had only found men that could be called: righteous, wise, and knowledgeable. If you were to ask what happened to the other four qualifications stipulated by Yitro as a precondition for acting as a judge? (Compare Exodus 18,21) The fact that the seven qualifications do not appear consecutively, but only four of them appear in the verse quoted, is a hint that if all these virtues could not be found in one man, then we would have to settle for less. Solomon in Proverbs 31 already pointed out how difficult it is to find even one woman who can be described as אשת חיל, “a woman of valour.”Rabbi B’rechyah in the name of Rabi Chama, son of Rabbi Chanina, is quoted in Deuteronomy Rabbah, 1,10, as having said: judges must possess seven virtues: wisdom, insight, knowledge, plus the four listed in Exodus 18,21. The reason that do not all appear together is to teach that the seven virtues are meant as in the best case scenario. If it is impossible to find people with all these virtues, naturally we have to settle for less, [just as we never had a king that possessed all the virtues listed in Deuteronomy 17,15-20.]
@@ -52590,7 +52590,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:17:1)
 
 
-**לא תגורו מפני איש**אין לו לדיין לגור מפני איש כי אין לבעל דין לשנוא הדיין אם הוא מענישו שיש לו לדיין להשיב לבעל הדין הרי הקב״‎ה חייבך **כי המשפט לאלקים הוא.**
+**לא תגורו מפני איש** אין לו לדיין לגור מפני איש כי אין לבעל דין לשנוא הדיין אם הוא מענישו שיש לו לדיין להשיב לבעל הדין הרי הקב״‎ה חייבך **כי המשפט לאלקים הוא.**
 
 
 לא תגורו מפני איש, (Moses is speaking to the judges, or potential judges) “do not display fear of anyone;” [you cannot be commanded not to have fear just as you cannot be commanded to love; but you can be commanded not to display your fear. Ed.] If a judge is afraid that the party whom he will convict will hate him henceforth, he is reminded that ultimately the judgment is G-ds and he had only carried out G-d’s will.
@@ -52601,7 +52601,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:18:1)
 
 
-**ואצוה אתכם בעת ההיא**וגו׳‎ לא בשביל ללמוד תורה נתעכבתם מ״‎ם שנה שהרי בשעה קלה למדתי את כל התורה לכם רק בעונותיכם נתעכבתם.
+**ואצוה אתכם בעת ההיא** וגו׳‎ לא בשביל ללמוד תורה נתעכבתם מ״‎ם שנה שהרי בשעה קלה למדתי את כל התורה לכם רק בעונותיכם נתעכבתם.
 
 
 ואצוה אתכם בעת ההיא, I commanded you at that time;” you have not been held up in the desert for 40 years in order to study the Torah, because I could have taught you the Torah in a few hours, but you were held up on account of your sins.
@@ -52612,7 +52612,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:19:1)
 
 
-**ונסע מחרב**הוא שנא׳‎ בפ׳‎ בהעלותך ויסעו מהר ה׳‎ וגו'.
+**ונסע מחרב** הוא שנא׳‎ בפ׳‎ בהעלותך ויסעו מהר ה׳‎ וגו'.
 
 
 ונסע מחורב, ”we journeyed from Mount Chorev;” Moses referred to what the Torah had written in Numbers10,1.
@@ -52623,7 +52623,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:19:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:19:2)
 
 
-**כאשר צוה ה׳‎ אלקינו אתנו**כמו שפי׳‎ למעלה גבי פנו וסעו לכם וגו'.
+**כאשר צוה ה׳‎ אלקינו אתנו** כמו שפי׳‎ למעלה גבי פנו וסעו לכם וגו'.
 
 
 כאשר צוה ה' אלוקינו אותנו, “as the Lord our G-d commanded us;” our author has explained this already in verse 7.
@@ -52634,7 +52634,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:19:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:19:3)
 
 
-**ונבא עד קדש ברנע**בכ״‎ט בסיון כמו שפירשתי.
+**ונבא עד קדש ברנע** בכ״‎ט בסיון כמו שפירשתי.
 
 
 ונבא עד קדש ברנע, “and we came as far as Kadesh Barnea.” This was on the 29th day of Sivan, as I have already explained on verse 2.
@@ -52645,7 +52645,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:20:1)
 
 
-**ואמר אלכם באתם עד הר האמרי**היינו דכתיב בפ׳‎ שלח עלו זה בנגב ועליתם את ההר וכתיב וישכימו בבקר ויעלו אל ראש ההר.
+**ואמר אלכם באתם עד הר האמרי** היינו דכתיב בפ׳‎ שלח עלו זה בנגב ועליתם את ההר וכתיב וישכימו בבקר ויעלו אל ראש ההר.
 
 
 ואומר אליכם, באתם עד הר האמרי, “and I said to you: you have arrived at the Mountain of the Emorite;” here Moses refers to what has been written in Numbers 13,17: עלו זה בנגב ועליתם את ההר, “ascend here in the south and climb the mountain!” it also says there in chapter 14,40: וישכימו בבקר ויעלו על ראש ההר, “they arose early in the morning and ascended the top of the mountain.”
@@ -52656,7 +52656,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:22:1)
 
 
-**ויחפרו לנו**לשון חפוש שהחופר מחפש מה שיש בסתר.
+**ויחפרו לנו** לשון חפוש שהחופר מחפש מה שיש בסתר.
 
 
 ויחפרו לנו, “and espy on our behalf;” the expression חפר describes someone searching for something, generally below the surface of the earth; the principal meaning is to search for something which has been deliberately hidden. (Ibn Ezra)
@@ -52667,7 +52667,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:23:1)
 
 
-**שנים עשר אנשים**פרש״‎י מגיד שלא היה שבט לוי עמהם. ע״‎י שלא היה לו חלק בארץ כמו שפירש״‎י בפ׳‎ שלח.
+**שנים עשר אנשים** פרש״‎י מגיד שלא היה שבט לוי עמהם. ע״‎י שלא היה לו חלק בארץ כמו שפירש״‎י בפ׳‎ שלח.
 
 
 שנים עשר אנשים, “twelve men;” on this Rashi comments that there was no representative of the tribe of Levi among these 12 men. The reason was that they would not inherit any ancestral land in Eretz Yisrael, as Rashi already explained on Numbers 13,16.
@@ -52678,7 +52678,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:24:1)
 
 
-**עד נחל אשכל**פרש״‎י מלמד שהלכו בה ארבע אומנים שתי וערב פ׳‎ שורות כדאיתא בהשוכר את הפועלים, פועלים בהליכתן אוכלים מן הענבים מאומן לאומן ובחזרתן מן הגת פי׳‎ משורה לשורה.
+**עד נחל אשכל** פרש״‎י מלמד שהלכו בה ארבע אומנים שתי וערב פ׳‎ שורות כדאיתא בהשוכר את הפועלים, פועלים בהליכתן אוכלים מן הענבים מאומן לאומן ובחזרתן מן הגת פי׳‎ משורה לשורה.
 
 
 עד נחל אשכול, “as far as the valley of Eshkol;” Rashi comments that the spies walked in a formation of crisscrossing the land in four directions. This has been explained already in the Talmud tractate Baba Metzia, folio 91.
@@ -52689,7 +52689,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:27:1)
 
 
-**הוציאנו מארץ מצרים**פרש״‎י הוצאתו לשנאה היתה וכו׳‎ כלומר שדה הבעל פחותה משל שקיא משום דשל בעל אינה טוענת פירות רק במי גשמים וכשאין לה גשמים פוסקת אבל של שקיא אינה פוסקת שהרי משקים אותה תמיד.
+**הוציאנו מארץ מצרים** פרש״‎י הוצאתו לשנאה היתה וכו׳‎ כלומר שדה הבעל פחותה משל שקיא משום דשל בעל אינה טוענת פירות רק במי גשמים וכשאין לה גשמים פוסקת אבל של שקיא אינה פוסקת שהרי משקים אותה תמיד.
 
 
 הוציאנו מארץ מצרים, “He took us out of the land of Egypt;” Rashi, basing himself on Sifrey, says that G-d’s taking us out of Egypt was interpreted by the Israelites as an act of hatred; he quotes a parable with a king who owned two fields and had two sons. One field was very productive, as it was well irrigated, whereas the other one was far less so. He gave the productive one to his beloved son, and the inferior one to the son he disapproved of. The people of Israel were aware that Egypt was very well irrigated from the waters of the Nile, never depending on rainfall. On the other hand, Moses himself told them that the earth in the land of Israel depended on rainfall, and that by withholding rainfall this could make it very hard to work. They therefore reasoned that G-d must hate them why else would He expect them to exchange fertile Egypt for hilly Canaan?
@@ -52700,7 +52700,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:28:1)
 
 
-**[ובצורת בשמים**אויר נקרא שמים].
+**[ובצורת בשמים** אויר נקרא שמים].
 
 
 ###### Chizkuni, Deuteronomy 1:36:1
@@ -52708,7 +52708,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:36:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:36:1)
 
 
-**[זולתי**יו״‎ד יתרה].
+**[זולתי** יו״‎ד יתרה].
 
 
 ###### Chizkuni, Deuteronomy 1:36:2
@@ -52716,7 +52716,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:36:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:36:2)
 
 
-**[הארץ אשר דרך בה**אשר הלך בה].
+**[הארץ אשר דרך בה** אשר הלך בה].
 
 
 ###### Chizkuni, Deuteronomy 1:36:3
@@ -52724,7 +52724,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:36:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:36:3)
 
 
-**מלא אחרי ה׳‎**מלא דברי משה שהיה מדבר בשמו.
+**מלא אחרי ה׳‎** מלא דברי משה שהיה מדבר בשמו.
 
 
 מלא אחרי ה, “who has fully followed G-d’s instructions.” Moses refers to the instructions he had issued in the name of G-d. [G-d did not address Calev directly, ever. Ed.]
@@ -52735,7 +52735,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:37:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:37:1)
 
 
-**גם בי התאנף ה׳‎**הפסיק בין יהושע לכלב לומר נטלה רשות ממני ונתנה ליהושע וכל זה **בגללכם**שגרמתם לי כעס ולא דקדקתי בלשוני ובמעשי ונענשתי.
+**גם בי התאנף ה׳‎** הפסיק בין יהושע לכלב לומר נטלה רשות ממני ונתנה ליהושע וכל זה **בגללכם** שגרמתם לי כעס ולא דקדקתי בלשוני ובמעשי ונענשתי.
 
 
 .'גם בי התאנף ה, “the Lord was angry at me also.” He took the position of leader from me and gave it to Joshua; all of this happened only on your account when you caused me to lose my temper and therefore not carry out G-d’s instructions to me to the letter. I was punished for hitting the rock instead of speaking to it.
@@ -52746,7 +52746,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:40:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:40:1)
 
 
-**ואתם פנו לכם וסעו**וגו׳‎ הוא שנאמר בפרשת שלח פנו וסעו לכם וגו'.
+**ואתם פנו לכם וסעו** וגו׳‎ הוא שנאמר בפרשת שלח פנו וסעו לכם וגו'.
 
 
 ואתם פנו לכם וסעו וגו, as for you, (as opposed to the ten spies who died on the spot), “turn around and begin journeying in a reverse direction.” (Moses was quoting Numbers 14,25).
@@ -52757,7 +52757,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:41:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:41:1)
 
 
-**ותענו ותאמרו**וגו׳‎ עד ולא האזין אליכם מפורש בפ׳‎ שלח.
+**ותענו ותאמרו** וגו׳‎ עד ולא האזין אליכם מפורש בפ׳‎ שלח.
 
 
 ותענו ותאמרו וגו, you answered and said to me: “we have sinned;” we have explained verses 41-49 already in Numbers 14,41-43.
@@ -52768,7 +52768,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:44:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:44:1)
 
 
-**כאשר תעשינה הדברים**פירש״‎י מה הדבורה הזאת כשהיא מכה את אדם מיד מתה כלומר היא מתה בטורח שמכה את האדם מרוב חלישות שבה, אף הם אעפ״‎י שהם חלשים שתמיד כשהיו נוגעים בכם מיד מתים אעפ״‎י כן הכו אתכם בשעיר עד חרמה. ד״‎א **כאשר תעשינה הדברים**אם אחת יוצאה ממקומה כולם יוצאות אחריה כך וירד העמלקי והכנעני וגו'.
+**כאשר תעשינה הדברים** פירש״‎י מה הדבורה הזאת כשהיא מכה את אדם מיד מתה כלומר היא מתה בטורח שמכה את האדם מרוב חלישות שבה, אף הם אעפ״‎י שהם חלשים שתמיד כשהיו נוגעים בכם מיד מתים אעפ״‎י כן הכו אתכם בשעיר עד חרמה. ד״‎א **כאשר תעשינה הדברים** אם אחת יוצאה ממקומה כולם יוצאות אחריה כך וירד העמלקי והכנעני וגו'.
 
 
 כאשר תעשינה הדבורים, “as bees do;” Rashi comments just as a bee sting results in that bee dying immediately after it has stung a human being, in other words, the effort expended in stinging weakens the bee so that it dies from exhaustion, so the Emorites who defeat you, though being successful, will not live to enjoy their victory, but die soon after. Nonetheless they did inflict a defeat on your soldiers so that these fled as they struck you and injured you; but, they did not succeed in killing a single one of you.
@@ -52779,7 +52779,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:44:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:44:2)
 
 
-**ויכתו אתכם**הכה ופצוע אבל לא הרגום כדי שלא יתחלל שמו של הקב״‎ה להגדיל פי אויביהם עליהם. תדע שהרי לא מנה הכתוב הנופלים במלחמה זו כמו שעשה בשאר מלחמות.
+**ויכתו אתכם** הכה ופצוע אבל לא הרגום כדי שלא יתחלל שמו של הקב״‎ה להגדיל פי אויביהם עליהם. תדע שהרי לא מנה הכתוב הנופלים במלחמה זו כמו שעשה בשאר מלחמות.
 
 
 ויכתו אתכם, as far as Chormah. An alternate interpretation; when a single bee leaves its formation, all the other bees immediately follow suit. Example: וירד העמלקי והכנעני, (verse 45) As soon as Amalekite descended all the Canaanites followed suit.
@@ -52790,7 +52790,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:45:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:45:1)
 
 
-**ותשבו ותבכו**הוא שנאמר בפ׳‎ שלח ויתאבלו כל העם מאד. ודינו להיות נכתב תכף אחר וסעו לכם המדברה דרך ים סוף.
+**ותשבו ותבכו** הוא שנאמר בפ׳‎ שלח ויתאבלו כל העם מאד. ודינו להיות נכתב תכף אחר וסעו לכם המדברה דרך ים סוף.
 
 
 ותשובו ותבכו, “you returned (repented) and wept.” Moses here referred to Numbers 14,39: ויתאבלו, “they mourned;” as soon as they mourned for what they thought would be their fate in accordance with the majority report of the spies, G-d issued instructions concerning their immediate future. You commenced reversing your journeys in the direction of the sea of reeds.
@@ -52801,7 +52801,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:46:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:46:1)
 
 
-**ותשבו בקדש ימים רבים**פי׳‎ כאן שעמדו בקדש ברנע וחסרו בפ׳‎ שלח.
+**ותשבו בקדש ימים רבים** פי׳‎ כאן שעמדו בקדש ברנע וחסרו בפ׳‎ שלח.
 
 
 ותשבו בקדש ימים רבים, “you remained in Kadesh for many years.” Here we are told by Moses that they stayed at Kadesh Barnea for a long time, something that had not been spelled out in Numbers chapter 14.
@@ -52812,7 +52812,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:46:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:46:2)
 
 
-**[ותשבו**לשון עכבה].
+**[ותשבו** לשון עכבה].
 
 
 ###### Chizkuni, Deuteronomy 1:46:3
@@ -52820,7 +52820,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:46:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/1:46:3)
 
 
-**כימים אשר ישבתם**כלומר כמו שאתם יודעים.
+**כימים אשר ישבתם** כלומר כמו שאתם יודעים.
 
 
 ###### Chizkuni, Deuteronomy 2:1:1
@@ -52828,7 +52828,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:1:1)
 
 
-**ונפן ונסע המדברה דרך ים סוף כאשר דבר**כמו שמפרש והולך **ונסב את הר שעיר. ימים רבים**י״‎ט שנה הם המסעות שמרתמה עד מדבר צין הוא קדש כמו שפי׳‎ בפ׳‎ חוקת.
+**ונפן ונסע המדברה דרך ים סוף כאשר דבר** כמו שמפרש והולך **ונסב את הר שעיר. ימים רבים** י״‎ט שנה הם המסעות שמרתמה עד מדבר צין הוא קדש כמו שפי׳‎ בפ׳‎ חוקת.
 
 
 ונפן ונסע המדברה דרך ים סוף כאשר דבר, “we turned around and journeyed into the desert in the direction of the sea of reeds, as G-d had said.” ימים רבים They journeyed in the desert for 19 years from Ritma to the Zin Desert (another name for Kadesh), as reported in Parshat Chukat (see Numbers 20.1).
@@ -52839,7 +52839,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:2:1)
 
 
-**ויאמר ה׳‎ אלי**בשנת הארבעים כשבאנו לקדש.
+**ויאמר ה׳‎ אלי** בשנת הארבעים כשבאנו לקדש.
 
 
 ויאמר ה' אלי, ‘the Lord said to me;” this was only in the fortieth year when we came to Kadesh.
@@ -52850,7 +52850,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:3:1)
 
 
-**ההר הזה**הר שעיר.
+**ההר הזה** הר שעיר.
 
 
 ההר הזה, “this mountain.” This is Mount Seir.
@@ -52861,7 +52861,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:3:2)
 
 
-**פנו לכם צפנה**צווי זה לא היה לאלתר עד שגמרו לסבב כל ארץ אדום ומואב וה״‎ק עתידים אתם לפנות דרך צפון ובתוך כך ואת העם צו וגו׳‎ והם חשבו לפנות מיד ולפיכך שלחו לו ליטול רשות לעבור.
+**פנו לכם צפנה** צווי זה לא היה לאלתר עד שגמרו לסבב כל ארץ אדום ומואב וה״‎ק עתידים אתם לפנות דרך צפון ובתוך כך ואת העם צו וגו׳‎ והם חשבו לפנות מיד ולפיכך שלחו לו ליטול רשות לעבור.
 
 
 פנו לכם צפונה, “turn northward!” this commandment was not meant to be carried out immediately. It went into effect only after the detour around the territory of Edom and Moav had been completed. The people appear to have misunderstood this part of the instructions. This may be why in verse 4, Moses spelled this out in greater detail. If there had had not been some misunderstanding it is not clear why they asked the King of Edom for permission to cross his territory.
@@ -52872,7 +52872,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:4:1)
 
 
-**ואת העם צו לאמר**פי׳‎ כאן האזהרה שחסר בפ׳‎ חוקת וחסר כאן השליחות שפי׳‎ בפ׳‎ חוקת.
+**ואת העם צו לאמר** פי׳‎ כאן האזהרה שחסר בפ׳‎ חוקת וחסר כאן השליחות שפי׳‎ בפ׳‎ חוקת.
 
 
 ואת העם צו לאמר, “and command the people as follows:” Moses explains the warning here which he had failed to explain in Parshat Chukat. On the other hand, he does not repeat the details of the request in Numbers 20,1421.
@@ -52883,7 +52883,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:8:1)
 
 
-**ונעבר מאת אחינו**הפכו פניהם לצפון כמו שנצטוו פנו לכם צפונה והוא כשנסעו מאובות ולכך יש כאן פרשה אפי׳‎ באמצע הפסוק.
+**ונעבר מאת אחינו** הפכו פניהם לצפון כמו שנצטוו פנו לכם צפונה והוא כשנסעו מאובות ולכך יש כאן פרשה אפי׳‎ באמצע הפסוק.
 
 
 ונעבור מאת אחינו, “we passed by our brethren, etc.” they did so by turning northward as they had been commanded in verse 3. Their point of departure was Ovot. This is why there is a most unusual end of paragraph mark (letter ס plus two blank spaces in our chumashim, in the middle of a sentence.)
@@ -52894,7 +52894,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:9:1)
 
 
-**ויאמר ה׳‎ אלי אל תצר את מואב**לי הזהיר על כולם לפי שהייתי עתיד ליקבר בערבות מואב. על שלש אומות הללו שעיר עמון ומואב הזהיר הקב״‎ה את ישראל שלא יכבשו את ארצם. שעיר לפי שמצינו שנקרא חוי כדכתיב ואת אהליבמה בת ענה בת צבעון החוי ויש לבעל דין פתחון פה לחלוק ולומר שהוא החוי הנמנה בשבעה עממים שנתנו לישראל לכך כתב לך כאן ובשעיר ישבו החורים לפנים כלומר עיקר שמם חורי ואינו משבע עממים והא דקרי להו חוי משום דמריחי לארעא כי חיויא ואומר קנה זה יפה לגפנים וזה לדקלים. **מואב**לפי שארצו נקראת ארץ רפאים כדכתיב רפאים יחשבו אף הם ויש פתחון פה לומר שנתנה לאברהם כדכתיב בפ׳‎ לך֪ לך ואת הרפאים ויש להם לישראל זכות לכבשם לכך כתב לך כאן והמואבים יקראו להם אימים כלומר כך עיקר שמם ואינן רפאים שנתנו לאברהם, ואין להם לישראל דין בארצם. עמון כמו כן נקראו רפאים כדכתיב ארץ רפאים תחשב אף היא וכדי שלא יאמרו עליהם הותרו לישראל כמו שאמרנו ואת הרפאים כתב לך כאן **והעמונים יקראו להם**זמזומים כלומר כך עיקר שמם ואינם הרפאים שנתנו לאברהם. ד״‎א על שלש אומות הללו הוזהרו ע״‎י שנתנו לאברהם בברית בין הבתרים כדכתיב את הקיני ואת הקנזי ואת הקדמוני והם עמון ומואב ואדום שלא יאמרו ישראל עליהם הרי הם מותרים לנו שהרי הם מעשרה עממין שנתנו לאברהם לכך נאמר ונשמרתם מאד וגו׳‎ שעדיין לא נתמלאת סאתם ולא הותרו לישראל עד ימות המשיח כמו שפירש״‎י אבל שאר האומות שלא היה להם לישראל שום טענה עליהם לא הוצרכו ישראל להזהר עליהם אמאי תיסק אדעתייהו לכבשן.
+**ויאמר ה׳‎ אלי אל תצר את מואב** לי הזהיר על כולם לפי שהייתי עתיד ליקבר בערבות מואב. על שלש אומות הללו שעיר עמון ומואב הזהיר הקב״‎ה את ישראל שלא יכבשו את ארצם. שעיר לפי שמצינו שנקרא חוי כדכתיב ואת אהליבמה בת ענה בת צבעון החוי ויש לבעל דין פתחון פה לחלוק ולומר שהוא החוי הנמנה בשבעה עממים שנתנו לישראל לכך כתב לך כאן ובשעיר ישבו החורים לפנים כלומר עיקר שמם חורי ואינו משבע עממים והא דקרי להו חוי משום דמריחי לארעא כי חיויא ואומר קנה זה יפה לגפנים וזה לדקלים. **מואב** לפי שארצו נקראת ארץ רפאים כדכתיב רפאים יחשבו אף הם ויש פתחון פה לומר שנתנה לאברהם כדכתיב בפ׳‎ לך֪ לך ואת הרפאים ויש להם לישראל זכות לכבשם לכך כתב לך כאן והמואבים יקראו להם אימים כלומר כך עיקר שמם ואינן רפאים שנתנו לאברהם, ואין להם לישראל דין בארצם. עמון כמו כן נקראו רפאים כדכתיב ארץ רפאים תחשב אף היא וכדי שלא יאמרו עליהם הותרו לישראל כמו שאמרנו ואת הרפאים כתב לך כאן **והעמונים יקראו להם** זמזומים כלומר כך עיקר שמם ואינם הרפאים שנתנו לאברהם. ד״‎א על שלש אומות הללו הוזהרו ע״‎י שנתנו לאברהם בברית בין הבתרים כדכתיב את הקיני ואת הקנזי ואת הקדמוני והם עמון ומואב ואדום שלא יאמרו ישראל עליהם הרי הם מותרים לנו שהרי הם מעשרה עממין שנתנו לאברהם לכך נאמר ונשמרתם מאד וגו׳‎ שעדיין לא נתמלאת סאתם ולא הותרו לישראל עד ימות המשיח כמו שפירש״‎י אבל שאר האומות שלא היה להם לישראל שום טענה עליהם לא הוצרכו ישראל להזהר עליהם אמאי תיסק אדעתייהו לכבשן.
 
 
 ויאמר ה' אלי: אל תצא את מואב, “the Lord said to me: do not harass Moav!” He addressed me in the singular mode, but meant for this commandment to include the whole nation. The reason for this command was because Moses was going to be buried in the territory of Moav. G-d issued instructions not to harass in one way or another, three nations, Seir, Edom, and Moav. Their territories were not to be violated. (B’chor shor) We know that the territory of Seir was not to be violated as this nation was also known by the name of Chivi, as mentioned in Genesis 36,2: אהליבמה בת ענה בת צבעון החוי. One could argue that this Chivi was one of the seven nations that G-d had promised to the Israelites. In order to forestall such claim, the Torah added in our chapter in verse 12: that the Chorim used to dwell in that region originally, but they had been supplanted by the descendants of Esau who had wiped out that population just as the Israelites wiped out the Canaanite nations when they received the Holy Land fromG-d. We are to realise that basically that land belonged to the Chorim. They were not part of the seven Canaanite tribes. The reason they were called חוי, as explained in the Talmud tractate Shabbat folio 85, is that the original inhabitants the Chori, were able through their sense of smell to determine which kind of soil was most suitable to plant what kind of crop on. The Chivi, on the other hand, were able to taste the soil and determine what to grow on that particular soil. Moav, their land had originally been called the land of the Refaim, (Verse 11) and it is possible that it had been given to Avraham as stated in Genesis 15,20, so that the Israelites had a certain right to claim it as their ancestral land. The Moabites used to call the previous inhabitants of that land: Eymim. Apparently, that was their original name, and they were not identical with the Refaim given to Avraham, so that the Israelites had absolutely no prior claim to that land. Ammon. The land occupied by the Ammonites were also part of the Refaim, (verse 20) In order that no one should be able to claim it as belonging to or designated for Israel, Moses tells us what the names of the original inhabitants used to be, such as Zamzumim. They are not to be confused with the Refaim given to Avraham. A different approach: The Israelites were specifically warned not to enter into any hostilities with these three nations, although they had been included in G-d’s promise to Avraham’s descendants in chapter 15 in the Book of Genesis. The peoples referred to as: Keyni, K’nizi, and Kadmoni, are simply different names for the people more commonly known as: Ammon, Moav and Edom. By using the expression: ונשמרתם מאד, “be extremely careful no to, etc.,” Moses impresses the seriousness of the sin to contravene this warning. The Israelites did not need to be warned concerning any other nations in that region, as they had never for a moment entertained any hostile designs against them, their lands not having been promised to Avraham. Rashi comments that the promise to Avraham of the lands of the last three nations mentioned in the covenant between the pieces in Genesis chapter 15, was not meant to be fulfilled until the coming of the Messiah.
@@ -52905,7 +52905,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:9:2)
 
 
-**נתתי את ער ירשה**סיחון לקחה כדכתיב אכלה ער מואב וחזרה למואב באחרונה.
+**נתתי את ער ירשה** סיחון לקחה כדכתיב אכלה ער מואב וחזרה למואב באחרונה.
 
 
 נתתי את ער ירושה, “for I have given it to the descendants of Lot as an ancestral land.”
@@ -52916,7 +52916,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:11:1)
 
 
-**רפאים יחשבו אף הם כענקים**מרוב גבורתם אבל אינו כן שהרי המואבים יקראו להם אימים וכן עיקר שמם.
+**רפאים יחשבו אף הם כענקים** מרוב גבורתם אבל אינו כן שהרי המואבים יקראו להם אימים וכן עיקר שמם.
 
 
 רפאים יחשבו אף הם כענקים, “the Refaim were also considered as part of a race of giants.” They were considered as such not because of their height, but because of their physical strength. That they were not truly giants is clear from the fact that the Moabites called them Eymim. This was the name by which most people called them.
@@ -52927,7 +52927,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:12:1)
 
 
-**כאשר עשה ישראל**בני גד ובני ראובן. **לארץ ירשתו**של מואב שמתחלה היתה משל מואב וכבשה סיחון ונפלה לסוף ביד ישראל.
+**כאשר עשה ישראל** בני גד ובני ראובן. **לארץ ירשתו** של מואב שמתחלה היתה משל מואב וכבשה סיחון ונפלה לסוף ביד ישראל.
 
 
 כאשר עשה ישראל, “just as the Israelites did to the land which became their ancestral heritage.” Moses is speaking of the land settled by the tribes of Reuven, Gad., and half the tribe of Menashe.
@@ -52938,7 +52938,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:14:1)
 
 
-**והימים אשר הלכנו מקדש ברנע**לאו הליכה דוקא אלא בין עמידה בין הליכה. **אשר הלכנו מקדש ברנע**משנה שניה שבאנו לקדש ברנע **עד אשר עברנו את נחל זרד**, והא דנקט **את נחל זרד**משום שהיה ראשון לכל הנהרות שעברו.
+**והימים אשר הלכנו מקדש ברנע** לאו הליכה דוקא אלא בין עמידה בין הליכה. **אשר הלכנו מקדש ברנע** משנה שניה שבאנו לקדש ברנע **עד אשר עברנו את נחל זרד**, והא דנקט **את נחל זרד** משום שהיה ראשון לכל הנהרות שעברו.
 
 
 והימים אשר הלכנו מקדש ברנע, “and the number of years it took us to walk from Kadesh Barnea to the Wadi Zered were 38 years.” Not all of these years were spent walking, of course, but the total period including the encampments was 38 years, until the last of the men of military ages at the time of the Exodus had died. The reason why the river Zered is named here is that it was the first of several rivers the Israelites crossed on their march north.
@@ -52949,7 +52949,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:16:1)
 
 
-**ויהי כאשר תמו**מה שלא נכנסו ישראל מיד לאותו פרק לארץ היינו טעמא לפי שנגזר על משה שלא ליכנס לארץ ואין כבודו שיעברו כלם והוא ישאר יחידי.
+**ויהי כאשר תמו** מה שלא נכנסו ישראל מיד לאותו פרק לארץ היינו טעמא לפי שנגזר על משה שלא ליכנס לארץ ואין כבודו שיעברו כלם והוא ישאר יחידי.
 
 
 ויהי כאשר תמו, “it was when they completed;” the reason why they did not cross into the land of Canaan at once was out of respect for Moses for whom it had been decreed that he could not enter the Holy Land, and it would have been painful for him to see his people crossing while he had to remain behind.
@@ -52960,7 +52960,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:16:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:16:2)
 
 
-**כל אנשי המלחמה**אותם שנאמר בהם ויעפילו לעלות ההרה שאמר משה להם ותחגרו איש את כלי מלחמתו.
+**כל אנשי המלחמה** אותם שנאמר בהם ויעפילו לעלות ההרה שאמר משה להם ותחגרו איש את כלי מלחמתו.
 
 
 כל אנשי המלחמה, “all the fighting men;” this refers to the ones who had begun to fight against Moses’ wish after the debacle of the spies. (Numbers 14,44)
@@ -52971,7 +52971,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:17:1)
 
 
-**וידבר ה׳‎ אלי**פירש״‎י אבל משילוח מרגלים עד כאן לא נאמר וידבר אלא ויאמר ללמדך שכל ל״‎ח שנה שהיו ישראל נזופים לא נתיחד עמו הדבור וכו'. פירוש דבור משמע מפיו רבוי דברים והוא ענין חיבה כגון שני אוהבים שמדברים זה עם זה מתוך חבה. אבל אמירה משמע מיעוט דברים אמירה גרידא בעלמא. ובתענית פרש״‎י לא היה הדבור ביחוד ובחבה דכתיב וידבר ה׳‎ אלי נתייחד עמי הדבור ואע״‎ג דמקמי הכי כתיבי קראי דכתיב בהו וידבר אית דאמרי לא היה הדבור אל משה פה אל פה אלא בחזיון לילה.
+**וידבר ה׳‎ אלי** פירש״‎י אבל משילוח מרגלים עד כאן לא נאמר וידבר אלא ויאמר ללמדך שכל ל״‎ח שנה שהיו ישראל נזופים לא נתיחד עמו הדבור וכו'. פירוש דבור משמע מפיו רבוי דברים והוא ענין חיבה כגון שני אוהבים שמדברים זה עם זה מתוך חבה. אבל אמירה משמע מיעוט דברים אמירה גרידא בעלמא. ובתענית פרש״‎י לא היה הדבור ביחוד ובחבה דכתיב וידבר ה׳‎ אלי נתייחד עמי הדבור ואע״‎ג דמקמי הכי כתיבי קראי דכתיב בהו וידבר אית דאמרי לא היה הדבור אל משה פה אל פה אלא בחזיון לילה.
 
 
 וידבר ה' אלי, “the Lord spoke to me;” Rashi comments here that since the debacle with the spies G-d had not been reported as speaking to Moses, in the mode of dibbur, which signifies fondness for the person addressed. This line proves that the Jewish people were in disgrace during the entire thirty eight years since then, and if G-d had communicated such a communication is described as amirah as opposed to dibbur. The former is a reference to a very brief and succinct communication. During all these years,G-d communicated with Moses not on the “face to face basis,” while he was awake, but by nocturnal images.
@@ -52982,7 +52982,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:19:1)
 
 
-**וקרבת מול בני עמון**אבל לא הגיעו אל מקומם שהרי ארצם במזרחה של ארץ עוג מלך הבשן.
+**וקרבת מול בני עמון** אבל לא הגיעו אל מקומם שהרי ארצם במזרחה של ארץ עוג מלך הבשן.
 
 
 וקרבת מול בני עמון, “when you come near to being opposite the Bney Ammon;” actually they did not get to the boundary of the Bney Ammon, as their lands were to the east of both the kingdoms of Sichon and Og, king of Bashan.
@@ -52993,7 +52993,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:20:1)
 
 
-**ארץ רפאים תחשב אף היא**ואינו כן שהרי **והעמונים יקראו להם זמזמים**על שם מחשבות ותחבולות מלחמות פו״‎ר פנשיד״‎ש דבטניי״‎א בלע״‎ז וזהו עיקר שמם.
+**ארץ רפאים תחשב אף היא** ואינו כן שהרי **והעמונים יקראו להם זמזמים** על שם מחשבות ותחבולות מלחמות פו״‎ר פנשיד״‎ש דבטניי״‎א בלע״‎ז וזהו עיקר שמם.
 
 
 ארץ רפאים תחשב אף היא, “that land was also considered as land of the Refaim.” It was considered “as if,” but in fact was not. They were really Zamzumim, because they were always implicated in a war or in the planning of a war.
@@ -53004,7 +53004,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:25:1)
 
 
-**היום הזה אחל תת פחדך**פי׳‎ קודם לכן כשראו שבעה עממים שמאן אדום נתון עבור ישראל בגבולו וגם סיחון מלך מואב לא אבה, אמרו השבעה עממין ומה עמון ומואב אפילו כשהיו כל אחד בפני עצמו לא יכלו ישראל לעמוד בפניהם אנו שאנחנו שבעה על אחת כמה וכמה שלא יוכלו לעמוד לפנינו כיון שנפלו סיחון ועוג לפני ישראל פחדו הכנענים היינו **היום הזה אחל תת פחדך**וגו'.
+**היום הזה אחל תת פחדך** פי׳‎ קודם לכן כשראו שבעה עממים שמאן אדום נתון עבור ישראל בגבולו וגם סיחון מלך מואב לא אבה, אמרו השבעה עממין ומה עמון ומואב אפילו כשהיו כל אחד בפני עצמו לא יכלו ישראל לעמוד בפניהם אנו שאנחנו שבעה על אחת כמה וכמה שלא יוכלו לעמוד לפנינו כיון שנפלו סיחון ועוג לפני ישראל פחדו הכנענים היינו **היום הזה אחל תת פחדך** וגו'.
 
 
 היום הזה אחל תת פחדך, “this day I will begin to give the dread of you, etc;” prior to this, when the seven Canaanite nations noted that the Israelites, instead of invading the land of the Edomites or Moabites detoured around their countries, they reasoned that if the Israelites were afraid to face these nations individually, they would be even more afraid to face a combination of Canaanite nations. When they observed that the Israelites had vanquished both Sichon and Og in short order, they had to revise their attitude and began to tremble at the thought of facing them. This is what G-d meant when he told Moses that as of that day the Canaanites dreaded the military might of the Israelites.
@@ -53015,7 +53015,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:26:1)
 
 
-**ממדבר קדמות**לשון קדמה מזרחה ממדבר שבמזרח ולא ממדבר שבדרום וכן מצינו בספר שופטים שבמזרח היה מדבר כדכתיב ויירשו את כל גבול האמורי מארנון ועד היבוק ומן המדבר ועד הירדן.
+**ממדבר קדמות** לשון קדמה מזרחה ממדבר שבמזרח ולא ממדבר שבדרום וכן מצינו בספר שופטים שבמזרח היה מדבר כדכתיב ויירשו את כל גבול האמורי מארנון ועד היבוק ומן המדבר ועד הירדן.
 
 
 ממדבר קדמות, “from the desert of Kedemot.” The name of that desert is related to the well known expression קדמה מזרחה, “forward in an easterly direction.” In other words, the desert took its name from the fact that it was situated in the east, as opposed to the south, where most of the deserts in the region were located. Compare Judges 11,22: ויירשו את כל גבול האמורי מארנון עד היבוק ומן המדבר עד הירדן, “and they appropriated (as an inheritance) all the territory of the Ammonites from the Arnon river to the Yabbok river and from the wilderness to the Jordan.”
@@ -53026,7 +53026,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:26:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:26:2)
 
 
-**דברי שלום**לפי שרוב ארץ סיחון היתה מארץ מואב ועמון ולא מארץ כנען קראו לו לשלום אבל עוג שארצו היתה מארץ רפאים שהיה מארץ כנען לא קראו לו לשלום שאין קוראין לשלום על ארץ שבעה אומות כמו שמפורש בפ׳‎ שופטים.
+**דברי שלום** לפי שרוב ארץ סיחון היתה מארץ מואב ועמון ולא מארץ כנען קראו לו לשלום אבל עוג שארצו היתה מארץ רפאים שהיה מארץ כנען לא קראו לו לשלום שאין קוראין לשלום על ארץ שבעה אומות כמו שמפורש בפ׳‎ שופטים.
 
 
 דברי שלום, “with words of peace;” seeing that most of the territory possessed by Sichon had been conquered from the Moabites and the Ammonites, and not from the Canaanites, they were sincere in their offer of traversing these lands in apeaceful manner. Offering peace to the seven Canaanite nations is forbidden as we know from Deut. 20,16.
@@ -53037,7 +53037,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:29:1)
 
 
-**כאשר עשו לי בני עשו**פרש״‎י לא לענין לעבור את ארצם אלא לענין מכר אוכל ומים כלו׳‎ **כאשר עשו לי בני עשו**אינו מוסב אאעברה נא בארצך שהרי כתיב וימאן אדום נתון ישראל עבור בגבולו אבל מוסב הוא אאוכל בכסף תשבירני וגו׳‎ כלומר **כאשר**מכרו **לי בני עשו**אוכל ומים, ומסברא יש לנו לומר שבני עשו מכרו להם אוכל ומים שהרי כתיב לעיל ויאמר ה׳‎ אלי וגו׳‎ אוכל תשברו מאתם. ופי׳‎ **כאשר עשו לי בני עשו הישבים בשעיר והמואבים הישבים בער**, משמע אלו קדמו כמו אלו. ומ״‎ש בפ׳‎ תצא על דבר אשר לא קדמו, קאי אלא יבא עמוני. ואשר שכר קאי אמואבים. א״‎נ סתם מואבים לא קדמו אבל אותם שבער קדמו בענין סחורה ע״‎י שעברו ישראל אצלם כדכתיב אשר נטה לשבת ער. והיינו דכתיב **כאשר עשו לי בני עשו הישבים בשעיר והמואבים הישבים בער**אך לפי׳‎ זה חז״‎ק הרי ביבמות בפר׳‎ הערל משמע בהדיא שבקשו לפסול את דוד שבא מרות המואביה על דבר אשר לא קדמו. לפיכך י״‎מ אוכל בכסף תשבירני וגו׳‎ עד אעברה ברגלי דברי השליחות ולא יותר והדברים שבפ׳‎ חוקת מוכיחים, אבל מכאן ואילך הם דברי משה שהיה מזכיר לישראל דברים שהיו כבר וצריך לסרס המקראות ולא אבה סיחון מלך חשבון העבירנו בו **כאשר עשו לי בני עשו, והמואבים**שלא נתנו לנו לעבור. דוגמא שפרש״‎י בפ׳‎ וירא גבי ויאמר ה׳‎ אם נא מצאתי חן בעיניך.
+**כאשר עשו לי בני עשו** פרש״‎י לא לענין לעבור את ארצם אלא לענין מכר אוכל ומים כלו׳‎ **כאשר עשו לי בני עשו** אינו מוסב אאעברה נא בארצך שהרי כתיב וימאן אדום נתון ישראל עבור בגבולו אבל מוסב הוא אאוכל בכסף תשבירני וגו׳‎ כלומר **כאשר** מכרו **לי בני עשו** אוכל ומים, ומסברא יש לנו לומר שבני עשו מכרו להם אוכל ומים שהרי כתיב לעיל ויאמר ה׳‎ אלי וגו׳‎ אוכל תשברו מאתם. ופי׳‎ **כאשר עשו לי בני עשו הישבים בשעיר והמואבים הישבים בער**, משמע אלו קדמו כמו אלו. ומ״‎ש בפ׳‎ תצא על דבר אשר לא קדמו, קאי אלא יבא עמוני. ואשר שכר קאי אמואבים. א״‎נ סתם מואבים לא קדמו אבל אותם שבער קדמו בענין סחורה ע״‎י שעברו ישראל אצלם כדכתיב אשר נטה לשבת ער. והיינו דכתיב **כאשר עשו לי בני עשו הישבים בשעיר והמואבים הישבים בער** אך לפי׳‎ זה חז״‎ק הרי ביבמות בפר׳‎ הערל משמע בהדיא שבקשו לפסול את דוד שבא מרות המואביה על דבר אשר לא קדמו. לפיכך י״‎מ אוכל בכסף תשבירני וגו׳‎ עד אעברה ברגלי דברי השליחות ולא יותר והדברים שבפ׳‎ חוקת מוכיחים, אבל מכאן ואילך הם דברי משה שהיה מזכיר לישראל דברים שהיו כבר וצריך לסרס המקראות ולא אבה סיחון מלך חשבון העבירנו בו **כאשר עשו לי בני עשו, והמואבים** שלא נתנו לנו לעבור. דוגמא שפרש״‎י בפ׳‎ וירא גבי ויאמר ה׳‎ אם נא מצאתי חן בעיניך.
 
 
 כאשר עשו לי בני עשו, “as the descendants of Esau did for me.” This was not a reference to traversing their territory, but a reference to their letting the Israelites buy their water and food from them. The Torah had never spelled this out before, but it is logical to assume that they had done so, seeing that the Torah had specifically permitted them to do so. (Deut. 2,6) Our verse merely explains what was meant in verse 6., כאשר עשו לי בני עשו היושבים בשעיר והמואבים היושבים בער“as the descendants of Esau who live in Seir have done for me, as well as the Moabites who dwell in Or.” It sounds clear that both the Moabites mentioned here as well as the Edomites mentioned here had volunteered to supply the Israelites with these victuals. This is in stark contrast to what the Torah had described in Deut. 23,4 as the reason why proselytes from the Moabites and the Ammonites must not be accepted. It says there that these two tribes had not come forward with offers of bread and water for a nation that had just come out of Egypt, and had hired Bileam to curse the Israelites. How do we reconcile these two verses? Moreover, the Talmud in tractate Yevamot, folio 77, even tells that several hundreds of years later, some of the Israelites wanted to declare King David as not fit to be their king, but as not being Jewish, since his maternal ancestor Ruth had been a Moabite, and her conversion therefore was null and void. In light of all this, some commentators feel forced to conclude that the verses from Deut. 2,6 until and including verse 29, are only Moses’ formulation of the words the delegation were to say to the rulers of that land, but are not to be understood as testimony by the Torah, and that some Moabites and some Edomites had come forward with such offers. What follows are words by Moses recalling what had happened in how making war on Sichon and Og had not been aggression by the Israelites, but self defense, as the other side had started the hostilities. Instead of understanding the Torah as telling us that the Moabites of Or and the Ammonites had been generous, Moses includes them all in a negative light. None of these kings had allowed the Israelites to cross their lands. The ones that got away with it were the ones whom G-d had commanded the Israelites not to harass as they were not Canaanites, on the contrary, were related to the Israelites through Avraham‘s family.
@@ -53048,7 +53048,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:37:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/2:37:1)
 
 
-**רק אל ארץ בני עמון**שהיא עכשיו בידם.
+**רק אל ארץ בני עמון** שהיא עכשיו בידם.
 
 
 רק אל ארץ בני עמון לא קרבת, “only to the land of the Bney Ammon did you not come close;” according to Ibn Ezra Moses speaks only of land that was in possession of that nation at the time he spoke. This excluded the land captured from Sichon, which at one time did belong to the Bney Ammon, but which would not be returned to them by the Israelites who had taken it away from Sichon.
@@ -53059,7 +53059,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:1:1)
 
 
-**ונפן ונעל**מדרום לצפון.
+**ונפן ונעל** מדרום לצפון.
 
 
 ונפן ונעל, “we turned around and ascended; from the south to the north.”
@@ -53070,7 +53070,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:1:2)
 
 
-**דרך הבשן**שבין הירדן וארץ בני עמון שכל ההולך מדרום לצפון עולה הוא.
+**דרך הבשן** שבין הירדן וארץ בני עמון שכל ההולך מדרום לצפון עולה הוא.
 
 
 דרך הבשן, “on the way to Bashan,” which is situated between the river Jordan and the land of the Bney Ammon. Anyone travelling from the south to the north in that region is automatically ascending.
@@ -53081,7 +53081,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:11:1)
 
 
-**הנה ערשו ערש ברזל**לשון כרך ומגדל ומבצר כמו בפאת מטה ובדמשק ערש. ובל׳‎ תלמוד מערבא לה בכל מחוזא ערסייתא, כלומר מבצר מוקף חומה חזקה כברזל.
+**הנה ערשו ערש ברזל** לשון כרך ומגדל ומבצר כמו בפאת מטה ובדמשק ערש. ובל׳‎ תלמוד מערבא לה בכל מחוזא ערסייתא, כלומר מבצר מוקף חומה חזקה כברזל.
 
 
 הנה ערשו ערש ברזל, “behold, his bedstead was a bedstead made of iron.” This need not be understood literally; it means that the materials used in constructing the city walls were as sturdy as if they had been made out of strong metal. (B’chor shor) The word ערש occurs in Amos 3,12 as meaning: the leg of a bed.
@@ -53092,7 +53092,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:11:2)
 
 
-**תשע אמות ארכה**גבהה של חומה סביב המבצר וארבע אמות רחבה של חומה.
+**תשע אמות ארכה** גבהה של חומה סביב המבצר וארבע אמות רחבה של חומה.
 
 
 תשע אמות ארכה “it was nine cubits long.” (about 5,4 meters.) This is the average height of the walls of walled cities in those days, while depth of the wall was four cubits (about 2.4 meters).
@@ -53103,7 +53103,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:11:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:11:3)
 
 
-**באמת איש**באמת כל אדם שאינו תינוק.
+**באמת איש** באמת כל אדם שאינו תינוק.
 
 
 באמת איש, measurements applied to fully mature men.
@@ -53114,7 +53114,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:12:1)
 
 
-**ואת הארץ הזאת ירשנו**מקרא קצר וה״‎ק **ואת הארץ הזאת**אשר **ירשנו**וגו'. **ועריו נתתי לראובני**וגו׳‎ עד נשיכם וטפכם וגו׳‎ מפורש בפ׳‎ מטות.
+**ואת הארץ הזאת ירשנו** מקרא קצר וה״‎ק **ואת הארץ הזאת** אשר **ירשנו** וגו'. **ועריו נתתי לראובני** וגו׳‎ עד נשיכם וטפכם וגו׳‎ מפורש בפ׳‎ מטות.
 
 
 ואת הארץ הזאת ירשנו, “and this land we have inherited;” this phrase is abbreviated; the line should have begun with the words: ‘”and this land which we have inherited at that time ...as well as its towns, I have given to the tribe of Reuven.” All of this has been explained in Numbers 32,33.
@@ -53125,7 +53125,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:18:1)
 
 
-**ואצו אתכם**עם בני ראובן ובני גד מדבר לפי שהיו בכלל ישראל אמר **אתכם**ולא אמר אותם.
+**ואצו אתכם** עם בני ראובן ובני גד מדבר לפי שהיו בכלל ישראל אמר **אתכם** ולא אמר אותם.
 
 
 ואצו אתכם, “I commanded you;” Moses addresses the tribes of Reuven and Gad. The reason he used the pronoun אתכם, “you,” instead of as we might have expected אותם, “them,” is because these two tribes remained part of the Jewish nation made up of twelve tribes owning ancestral land. (Ibn Ezra)
@@ -53136,7 +53136,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:21:1)
 
 
-**ואת יהושוע צויתי**וגו׳‎ היינו דכתיב בפרשת פנחס ויסמוך ידיו עליו ויצוהו. **שלימא סדרא דפרשת דברים**
+**ואת יהושוע צויתי** וגו׳‎ היינו דכתיב בפרשת פנחס ויסמוך ידיו עליו ויצוהו. **שלימא סדרא דפרשת דברים**
 
 
 ואת יהושע צותי, “and I have commanded Joshua;” this is what has been written in Numbers 27,23: ויסמוך ידיו עליו ויצוהו, “he (Moses) placed his hands firmly upon him, and he commanded him.”
@@ -53147,7 +53147,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:23:1)
 
 
-**ואתחנן**ואתמלא תחנונים וכן בהתחננו אלינו בהתמלאו תחנונים אלינו ולפירוש רש״‎י שפרשו לשון חנם נראה שהנו״‎ן אחרונה במקום מ״‎ם.
+**ואתחנן** ואתמלא תחנונים וכן בהתחננו אלינו בהתמלאו תחנונים אלינו ולפירוש רש״‎י שפרשו לשון חנם נראה שהנו״‎ן אחרונה במקום מ״‎ם.
 
 
 ואתחנן, “I pleaded;” the root חנן when used in the reflexive conjugation occurs in this sense also in Genesis 42,21 when Joseph is described as pleading with his brothers. According to Rashi, who considers the root of the word to be חנם, the final letter ן at the end, should really have been a final ם.
@@ -53158,7 +53158,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:1)
 
 
-**ה׳‎ אלקים**באל״‎ף דל״‎ת.
+**ה׳‎ אלקים** באל״‎ף דל״‎ת.
 
 
 ה' אלוקים, the first name of G-d here is a reference to the attribute aleph dalet, not to the tetragram, (an attribute that can be used normally only by the High priest in the Holy of Holies on the Day of Atonement). The second attribute used by Moses here is the tetragram. (Nachmanides)
@@ -53169,7 +53169,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:2)
 
 
-**אתה החלות להראות**לי כבוש ארץ סיחון ועוג כך אעברה נא ואראה כיבוש ארץ חמשה עממים.
+**אתה החלות להראות** לי כבוש ארץ סיחון ועוג כך אעברה נא ואראה כיבוש ארץ חמשה עממים.
 
 
 אתה החלות להראות, “You have begun to show;” Moses refers to the conquest of the lands of Sichon and Og by the army of the Israelites, a feat which would have been unthinkable without G-d’s active intervention. Since he had been permitted to witness this, he pleaded to also be permitted to witness the conquest of the lands occupied by the other five Canaanite tribes.
@@ -53180,7 +53180,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:3)
 
 
-**כמעשיך**שכלם בחכמה.
+**כמעשיך** שכלם בחכמה.
 
 
 כמעשיך, “as Your (other) works;” all of which demonstrate Your superior wisdom.
@@ -53191,7 +53191,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:24:4)
 
 
-**וכגבורתך**ביכולת.
+**וכגבורתך** ביכולת.
 
 
 וכגבורתך, ”and Your superior abilities.”
@@ -53202,7 +53202,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:25:1)
 
 
-**אעברה נא ואראה את הארץ הטובה**וכי לאכול מפריה או לשבוע מטובה משה היה צריך אלא הכי קאמר הרבה מצוות נצטוו ישראל ואינן נוהגות אלא בארץ לפיכך אעברה נא לקיים את המצוות.
+**אעברה נא ואראה את הארץ הטובה** וכי לאכול מפריה או לשבוע מטובה משה היה צריך אלא הכי קאמר הרבה מצוות נצטוו ישראל ואינן נוהגות אלא בארץ לפיכך אעברה נא לקיים את המצוות.
 
 
 אעברה נא ואראה את הארץ הטובה, “please let me cross and see first hand the good land;” the question asked by most commentators is if Moses really only wanted to cross the Jordan for the mundane purpose of enjoying the fruit that grew in the Holy Land. It appears unbelievable to them that this could be the correct interpretation of this verse. They therefore conclude that the meaning of Moses’ plea was that he wished to be able to fulfill the many commandments of the Torah that can be fulfilled only while the person doing so is on the soil of the Holy Land.
@@ -53213,7 +53213,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:25:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:25:2)
 
 
-**והלבנן**בית המקדש שנעשה מעצי הלבנון.
+**והלבנן** בית המקדש שנעשה מעצי הלבנון.
 
 
 והלבנון, “and the Lebanon.” The word: הלבנון here is a simile for the permanent Temple. (Ibn Ezra) Seeing that Solomon used the cedar wood of that region to line the inner walls of the Temple that he built, this interpretation is not as far fetched as it might appear to some.
@@ -53224,7 +53224,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:26:1)
 
 
-**ויתעבר ה׳‎ בי למענכם**אמר הקב״‎ה למשה אם אתה עובר בארץ יאמרו מה שנגזר על דור המדבר שלא ליכנס לארץ היינו לפי שאין להם חלק לעולם הבא ואם תכנס לארץ בתפלתך יאמרו לא חש משה אלא על עצמו אלא תיקבר אצלם ותביא עמך לעתיד היינו ויתא ראשי עם.
+**ויתעבר ה׳‎ בי למענכם** אמר הקב״‎ה למשה אם אתה עובר בארץ יאמרו מה שנגזר על דור המדבר שלא ליכנס לארץ היינו לפי שאין להם חלק לעולם הבא ואם תכנס לארץ בתפלתך יאמרו לא חש משה אלא על עצמו אלא תיקבר אצלם ותביא עמך לעתיד היינו ויתא ראשי עם.
 
 
 ויתעבר ה' בי למענכם, “but the Lord was angry at me for your sakes;” G-d had said to Moses: “if you cross the Jordan into the Holy Land, people will say that the decree against the generation which had come out of Egypt to die in the desert was because they had forfeited their claim on an afterlife. If I now allow you to enter the Holy Land in response to your prayer, they will say that Moses was not concerned with anyone but himself. Therefore you will be buried where they are buried, and both you and they will rise at the time of the resurrection and live in the Holy Land.” This is the meaning of: ויתא ראשי עם in Deuteronomy 33,21: “they (the tribe of Gad) positioned himself at the head of the fighting men of the people”, i.e. as the pioneers. Moses, by agreeing to be buried in the fields of Moab displayed his total identification with the fate of his people.
@@ -53235,7 +53235,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:26:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:26:2)
 
 
-**רב לך**במה שהראיתיך כבוש ארץ סיחון ועוג, על שאמרת אעברה **אל תוסף דבר אלי עוד בדבר הזה**ועל שאמרת ואראה את הארץ הטובה הריני שומע לך עלה ראש הפסגה וגו'.
+**רב לך** במה שהראיתיך כבוש ארץ סיחון ועוג, על שאמרת אעברה **אל תוסף דבר אלי עוד בדבר הזה** ועל שאמרת ואראה את הארץ הטובה הריני שומע לך עלה ראש הפסגה וגו'.
 
 
 רב לך, “it is enough for you;” the fact that you merited to experience the conquest of the lands of Sichon and Og.“As far as your request to cross the Jordan is concerned, do not continue to belabour this subject with Me. As far as your request to see the land with your own eyes, is concerned, I am willing to grant that wish of yours.”
@@ -53246,7 +53246,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:27:1)
 
 
-**עלה ראש הפסגה**וגו'. הוא שנאמר בפנחס עלה אל הר העברים וגו'. וא״‎ת מי יעבור לפני העם הזה **וצו את יהושע**וגו'.
+**עלה ראש הפסגה** וגו'. הוא שנאמר בפנחס עלה אל הר העברים וגו'. וא״‎ת מי יעבור לפני העם הזה **וצו את יהושע** וגו'.
 
 
 עלה על ראש הפסגה, “ascend to the top of the summit;” if you were to ask who it is that will cross the Jordan with these people, command Joshua to do so. [The reader must appreciate that when Moses tells the people here that he had pleaded with G-d, his plea had been made immediately after he had been told that he would not be allowed to cross the Jordan, after he had struck the rock. (verse 28) 'עלה ראש הפסגה וגו, this is what G-d had told Moses already in the portion of Pinchas, Numbers 27,12 when He had said to him: עלה אל הר העברים, “ascend to the top of Mount Avarim.”
@@ -53257,7 +53257,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:28:1)
 
 
-**[וצו**מלשון וצוה].
+**[וצו** מלשון וצוה].
 
 
 ###### Chizkuni, Deuteronomy 3:29:1
@@ -53265,7 +53265,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/3:29:1)
 
 
-**ונשב בגיא**כדכתיב וישב ישראל בשיטים ויחל העם לזנות וגו׳‎ ונפלו מהם ארבעה ועשרים אלף ואנחנו יושבים בו.
+**ונשב בגיא** כדכתיב וישב ישראל בשיטים ויחל העם לזנות וגו׳‎ ונפלו מהם ארבעה ועשרים אלף ואנחנו יושבים בו.
 
 
 ונשב בגיא, “we settled down in the valley.” Moses refers to Numbers 25,1, 'וישב ישראל בשיטים ויחל העם לזנות וגו, Israel settled down at Shittim, and the people began to indulge in harlotry, etc.” At that time, 24000 of them fell victim to a plague as a result of their misconduct. As a result of this we are still stuck here.
@@ -53276,7 +53276,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:1:1)
 
 
-**ועתה ישראל**וגו׳‎ לרישיה דסיפרא קאי זכור והסתכל כי אחרי שעשה לך הקב״‎ה ממתן תורה ועד עכשיו כל הטובות הללו אתה הכעסת לפניו כמה פעמים ובשבילכם נטרדתי מלהכנס לארץ ומכאן ואילך שמע אל החוקים וקבל מהם מוסר והכל מחול.
+**ועתה ישראל** וגו׳‎ לרישיה דסיפרא קאי זכור והסתכל כי אחרי שעשה לך הקב״‎ה ממתן תורה ועד עכשיו כל הטובות הללו אתה הכעסת לפניו כמה פעמים ובשבילכם נטרדתי מלהכנס לארץ ומכאן ואילך שמע אל החוקים וקבל מהם מוסר והכל מחול.
 
 
 ועתה ישראל וגו, “and now, Israel, etc;” according to the beginning of the Sifri at the beginning of this paragraph, the words: ועתה ישראל, “and now, Israel, etc.;” are Moses’ introduction to relating laws in the Torah, after he had reminded the people why it had taken so long since the Exodus until now and the reason why they were still on the east bank of the river Jordan. He had reviewed how in spite of all the disappointments that their conduct had caused G-d, He had not stopped displaying His fondness for them in a tangible manner each day. He, Moses, would have long ago been able to enter the Holy Land had it not been for the delays caused by them, and his having exhausted the lifespan accorded to him during those years. [His having struck the rock by mistake would have been a scenario that could never have occurred but for their having been condemned to be in the desert for so many years. Ed.] It certainly was time for them now to listen to all the laws that it would be their duty to observe once they crossed the river Jordan
@@ -53287,7 +53287,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:1:2)
 
 
-**למען תחיו**כי עובדי פעור נשמדו.
+**למען תחיו** כי עובדי פעור נשמדו.
 
 
 למען תחיו, in order that you will continue to live;” the people who had worshipped the Peor had all been killed for having failed to keep such a basic commandment.
@@ -53298,7 +53298,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:1:3)
 
 
-**ובאתם וירשתם**שלא תאמרו כבר נאמר לאלה תחלק הארץ לנו נתנה הארץ בין זכאין בין חייבין אל תאמרו כך שהרי אין כניסתכם בארץ תלויה אלא בזכות שתשמעו **אל החקים ואל המשפטים**כמו שמפרש והולך.
+**ובאתם וירשתם** שלא תאמרו כבר נאמר לאלה תחלק הארץ לנו נתנה הארץ בין זכאין בין חייבין אל תאמרו כך שהרי אין כניסתכם בארץ תלויה אלא בזכות שתשמעו **אל החקים ואל המשפטים** כמו שמפרש והולך.
 
 
 ובאתם אתם וירשתם, “therefore it is up to you to inherit” by keeping G-d’s commandments. Do not think or even say, since Moses had been told by G-d that the lsraelites standing in front of Him in Numbers 26,53, who had been told that the land would be distributed to them, this was the kind of promise that could not be revoked even if they would prove unworthy.
@@ -53309,7 +53309,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:2:1)
 
 
-**לא תספו על הדבר**שע״‎י שהוספתם על דברי שהזהרתי ראה נתן ה׳‎ לפניך את הארץ עלה רש והוספתם ואמרתם נשלחה אנשים לפנינו התוספת גרמה לאבותיכם שפגריהם מתו במדבר.
+**לא תספו על הדבר** שע״‎י שהוספתם על דברי שהזהרתי ראה נתן ה׳‎ לפניך את הארץ עלה רש והוספתם ואמרתם נשלחה אנשים לפנינו התוספת גרמה לאבותיכם שפגריהם מתו במדבר.
 
 
 לא תוסיפו על הדברת ״, “do not add to the word, etc.” Moses reminds the people that when they had been told in Deut. 1,21 עלה רש “ascend and take ancestral possession,” they had added a condition of their own by requesting to dispatch spies. If they had not done so, they would have settled in the Holy Land 40 years earlier and would not have had to watch a whole generation die in the desert. Their fathers had become corpses in the desert.
@@ -53320,7 +53320,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:2:2)
 
 
-**ולא תגרעו ממנו**אני אמרתי לא תעלו ואתם גרעתם מצותי ויצא העמלקי והכנעני ויכום ויכתום. מעתה קחו מצותי בלי תוספת וגירוע. ד״‎א **לא תספו על הדבר**וגו׳‎ תשובה למיני ישראל שפקרו על התלמוד ואמרו איך הוסיפו חכמי ישראל כמה דברים בתלמוד שאינה בתורה הרי כתיב **לא תספו על הדבר, ולא תגרעו ממנו**ימחו ההוספות מספר חיים. הרי תשובה לדבריהם שהרי לשון זה אינו רק בשני מקומות בתורה ואינו רק גבי אלקות ויראה. כלומר אין לך להוסיף ליראה על יראת הקב״‎ה יראה אחרת ולא לגרוע מיראתו. כאן בפ׳‎ ואתחנן כתיב **לא תספו על הדבר**וכתיב לאלתר עינכם הרואות את אשר עשה ה׳‎ בבעל פעור וגו'. ובפ׳‎ ראה כתיב לא תוסף עליו ולא תגרע ממנו וכתיב לעיל בסמוך כי גם את בניהם ואת בנותיהם ישרפו באש לאלהיהם. אבל במצות דעלמא לא הזהיר הקב״‎ה שלא להוסיף כדי לעשות סייג וגדר לתורה.
+**ולא תגרעו ממנו** אני אמרתי לא תעלו ואתם גרעתם מצותי ויצא העמלקי והכנעני ויכום ויכתום. מעתה קחו מצותי בלי תוספת וגירוע. ד״‎א **לא תספו על הדבר** וגו׳‎ תשובה למיני ישראל שפקרו על התלמוד ואמרו איך הוסיפו חכמי ישראל כמה דברים בתלמוד שאינה בתורה הרי כתיב **לא תספו על הדבר, ולא תגרעו ממנו** ימחו ההוספות מספר חיים. הרי תשובה לדבריהם שהרי לשון זה אינו רק בשני מקומות בתורה ואינו רק גבי אלקות ויראה. כלומר אין לך להוסיף ליראה על יראת הקב״‎ה יראה אחרת ולא לגרוע מיראתו. כאן בפ׳‎ ואתחנן כתיב **לא תספו על הדבר** וכתיב לאלתר עינכם הרואות את אשר עשה ה׳‎ בבעל פעור וגו'. ובפ׳‎ ראה כתיב לא תוסף עליו ולא תגרע ממנו וכתיב לעיל בסמוך כי גם את בניהם ואת בנותיהם ישרפו באש לאלהיהם. אבל במצות דעלמא לא הזהיר הקב״‎ה שלא להוסיף כדי לעשות סייג וגדר לתורה.
 
 
 ולא תגרעו ממנו, “nor must you diminish any of G-d’s words as spelled out in the Torah. After the debacle with the spies, when some of you had decided to after all fulfill G-d’s command of ascending to conquer, I had warned you that you would do so at your peril and that you would fail and suffer casualties (compare Numbers 14,42.) You decided to ignore my warning and as a result you paid dearly for that omission. (Compare Numbers 14,45) From now on I warn you to accept My commandments as given without emendations of any kind. A different interpretation of the verse commencing with: “do not add, etc.” The verse is a response to the heretics who deny the validity of the Talmud, by quoting this verse and by pointing out that the sages of the Talmud had ignored it, adding laws of their own by the hundreds. The answer of the sages is that the warning not to add or subtract from the laws of the Torah appears only twice, each time in connection with idolatry, i.e. not to violate the belief and service of the One and only Creator. Immediately following this warning, the Torah illustrates its meaning by reminding the people of what happened to those who had worshipped Peor in addition, (verse 3) Also in Deut. 13,1, the Torah illustrates what is meant by this law by reminding people not to sacrifice any of their children to the cult of the moloch. (Deut. 12,31) When it comes to any of the other commandments, however, the sages are not only entitled but encouraged to surround the Biblical laws with “fences,” in order to protect us not to violate the Biblical laws.
@@ -53331,7 +53331,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:3:1)
 
 
-**עיניכם הראות**לעיל קאי למען תחיו ובאתם וירשתם שהרי **עיניכם הראות, כי כל האיש אשר הלך אחרי בעל פעור השמידו ה׳‎**אע״‎פ שהיו ראויים להיות מבאי הארץ כדכתיב ויהי כאשר תמו כל אנשי המלחמה למות מקרב העם ויאמר ה׳‎ אלי וגו׳‎ ואחר כך באו לשטים ושם מתו במגפת בעל פעור.
+**עיניכם הראות** לעיל קאי למען תחיו ובאתם וירשתם שהרי **עיניכם הראות, כי כל האיש אשר הלך אחרי בעל פעור השמידו ה׳‎** אע״‎פ שהיו ראויים להיות מבאי הארץ כדכתיב ויהי כאשר תמו כל אנשי המלחמה למות מקרב העם ויאמר ה׳‎ אלי וגו׳‎ ואחר כך באו לשטים ושם מתו במגפת בעל פעור.
 
 
 עיניכם הרואות, “Your eyes which have seen, etc.;” in verse 1 of this chapter Moses had told us to observe the laws of the Torah to ensure that the people whom he addressed would indeed inherit the Holy Land. It was also a warning not to once more miss that opportunity as it had been missed a few months earlier by 24000 of them who had worshipped the Peor. This had happened to them although up until that moment their conduct had entitled them to inherit their shares of that land. The previous generation had all died because of the sin related to the spies, and immediately after that G-d had told me that the time had come to make up for this now, and even now some of the people had wasted that opportunity by worshipping Peor, The time had therefore come to repeat the warning not to deviate by one iota in the laws concerning idolatry.
@@ -53342,7 +53342,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:3:2)
 
 
-**בבעל פעור**בשביל בעל פעור ורבים כן.
+**בבעל פעור** בשביל בעל פעור ורבים כן.
 
 
 “In Ba’al Pe’or” – for Ba’al Pe’or. And the same grammatical form is frequent in the Bible.
@@ -53353,7 +53353,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:3:3)
 
 
-**השמידו ה׳‎ אלקיך מקרבך**אבל ואתם הדבקים בה׳‎ אלקיכם לפיכך אתם חיים כולכם היום ולפי שהיו מול בית פעור הזהיר תחלה על עבודת כוכבים.
+**השמידו ה׳‎ אלקיך מקרבך** אבל ואתם הדבקים בה׳‎ אלקיכם לפיכך אתם חיים כולכם היום ולפי שהיו מול בית פעור הזהיר תחלה על עבודת כוכבים.
 
 
 “G-d killed everyone who worshipped Pe’or” – but all of you cleaved to G-d, you G-d – therefore you are alive today. Since they were still camped at Ba’al Pe’or Moshe started his speech by warning against idol worship.
@@ -53364,7 +53364,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:7:1)
 
 
-**בכל קראנו אליו**בכל מאמצי קריאתנו כדכתיב ובקשתם משם את ה׳‎ אלקיך ומצאת כי תדרשנו בכל לבבך ובכל נפשך.
+**בכל קראנו אליו** בכל מאמצי קריאתנו כדכתיב ובקשתם משם את ה׳‎ אלקיך ומצאת כי תדרשנו בכל לבבך ובכל נפשך.
 
 
 בכל קראינו אליו, “whenever we call upon Him.” Whenever we make an effort to call upon His assistance; (compare: Deut.4,29): ובקשתם משם את ה' אלוקיך ומצאת כי תדרשנו בכל לבבך ובכל נפשך, “but from there (exile) you will seek the Lord your G-d; you will find Him if you seek Him out with all your heart and all your soul.
@@ -53375,7 +53375,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:9:1)
 
 
-**אשר ראו עיניך**כדכתיב וכל העם רואים את הקולות.
+**אשר ראו עיניך** כדכתיב וכל העם רואים את הקולות.
 
 
 אשר ראו עיניך, which your eyes have seen.” Compare Exodus 20,18: “and all the people saw the thunder.”
@@ -53386,7 +53386,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:11:1)
 
 
-**ותעמדון תחת ההר**שנאמר ויתיצבו בתחתית ההר.
+**ותעמדון תחת ההר** שנאמר ויתיצבו בתחתית ההר.
 
 
 ותעמדון תחת ההר, “you were standing at the bottom of the Mountain.” Compare Exodus 19,17: ויתיצבו בתחתית ההר “they stood (at attention) at he base of the Mountain.”
@@ -53397,7 +53397,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:11:2)
 
 
-**וההר בער באש עד לב השמים חשך ענן וערפל**ואם תאמר פסוק זה ראשו מכחיש את סופו כיצד דבר בוער באש אין חשך שולט שם, אלא שניהם שמשו כאחד והולך ומפרש כיצד וידבר אליכם מתוך האש קול דברים שהייתם אתם שומעים ותמונה אינכם רואים ע״‎י **חשך ענן וערפל**שהיה שם שלא נתן רשות להסתכל בדמות כבודו.
+**וההר בער באש עד לב השמים חשך ענן וערפל** ואם תאמר פסוק זה ראשו מכחיש את סופו כיצד דבר בוער באש אין חשך שולט שם, אלא שניהם שמשו כאחד והולך ומפרש כיצד וידבר אליכם מתוך האש קול דברים שהייתם אתם שומעים ותמונה אינכם רואים ע״‎י **חשך ענן וערפל** שהיה שם שלא נתן רשות להסתכל בדמות כבודו.
 
 
 וההר בוער באש עד לב השמים חשך ענן וערפל, “and the Mountain was ablaze with fire to the very heart of the heavens, darkness, cloud, and thick darkness.” If you were to say that the beginning of this verse appears to contradict its end seeing that if something burns and is aflame, there is obviously no darkness there? The miracle at the time was that darkness and light coexisted. Moses continues by explaining what took place: The Lord spoke to you out of the fire; what you heard, were the sounds of His voice. However, you had no vision of something by means of a picture, an illustration. The reason that you could not see the vision, the picture, was that it was enveloped by different degrees of darkness. This had to be so, as no human being is allowed a visual image of the essence of the Lord.
@@ -53408,7 +53408,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:11:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:11:3)
 
 
-**עד לב השמים**באמצע כנגד הרואים.
+**עד לב השמים** באמצע כנגד הרואים.
 
 
 עד לב השמים, a figure of speech, as the heaven does not have a heart; it is a simile for the center of heaven, its innermost part. (Ibn Ezra)
@@ -53419,7 +53419,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:13:1)
 
 
-**ויגד לכם את בריתו**אבל שאר מצות אותי צוה בעת ההיא ללמד אתכם חוקים ומשפטים.
+**ויגד לכם את בריתו** אבל שאר מצות אותי צוה בעת ההיא ללמד אתכם חוקים ומשפטים.
 
 
 ויגד לכם את בריתו, “He declared unto you His covenant.” All the other commandments were revealed to you through me. He instructed me to do so at that time. (Compare verse 14)
@@ -53430,7 +53430,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:15:1)
 
 
-**כל תמונה**שום תמונה דוגמא לא תעשה כל מלאכה כל אלמנה ויתום וכן כל סמל כל בהמה כל צפור כל רמש כל דגה.
+**כל תמונה** שום תמונה דוגמא לא תעשה כל מלאכה כל אלמנה ויתום וכן כל סמל כל בהמה כל צפור כל רמש כל דגה.
 
 
 כל תמונה, “any visual image.” Compare Exodus 20,10: לא תעשה כל מלאכה, which cannot mean: “you must not do every work,” but must mean: “you shall not perform any kind of work, such as, etc.” The author refers the reader to additional examples of this formulation in Exodus 22,21, as well as in our verse, תמונת כל סמל, as well as verses 17 and 18 in our chapter. In all of these examples the word כל does not mean “all,” but “any.”
@@ -53441,7 +53441,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:16:1)
 
 
-**פן תשחתון**לעיל קאי כי לא ראיתם כל תמונה. **פן תשחתון**היום או למחר ותאמרו כתבנית כבודו שראינו בסיני נעשה סמל.
+**פן תשחתון** לעיל קאי כי לא ראיתם כל תמונה. **פן תשחתון** היום או למחר ותאמרו כתבנית כבודו שראינו בסיני נעשה סמל.
 
 
 פן תשחיתון, “lest you will become corrupt;” this refers to the previous verse in which the people had been reminded that even during the revelation at Mount Sinai they had never had a visual image of their G-d. How much less are they allowed to fashion imaginary images of Him, and become thoroughly corrupted in their belief in the One and only but invisible G-d, their Creator.
@@ -53452,7 +53452,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:17:1)
 
 
-**אשר תעוף בשמים**בהרבה מקומות נקרא האויר שמים כמו שפירשתי בפ׳‎ בראשית.
+**אשר תעוף בשמים** בהרבה מקומות נקרא האויר שמים כמו שפירשתי בפ׳‎ בראשית.
 
 
 אשר תעוף בשמים, ”which flies in the heavens.” There are many places in the Bible where the sky is simply referred to as שמים, “heaven.” The author refers the reader to his commentary on Genesis 1,20, where he dealt with this topic.
@@ -53463,7 +53463,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:19:1)
 
 
-**לכל העמים**להאיר להם ואפילו להדיוטות, ועלוב הוא מי שמתחוה לדבר שנברא לתשמישו. ד״‎א **אשר חלק אותם לכל העמים**להיות יראתם כי אינו חושש בהם. אבל **ואתכם לקח להיות לו לעם נחלה**ואיך תשתחוה להם לפיכך אין לך לעבוד יראה אחרת אלא הוא.
+**לכל העמים** להאיר להם ואפילו להדיוטות, ועלוב הוא מי שמתחוה לדבר שנברא לתשמישו. ד״‎א **אשר חלק אותם לכל העמים** להיות יראתם כי אינו חושש בהם. אבל **ואתכם לקח להיות לו לעם נחלה** ואיך תשתחוה להם לפיכך אין לך לעבוד יראה אחרת אלא הוא.
 
 
 לכל העמים, “unto all the peoples;” the luminaries shine for all of mankind, regardless of their religious orientation. They shine equally for the dumb and the intelligent, the righteous or the evil doers. Anyone who worships such phenomena which do not distinguish between different categories of creatures, must surely consider himself as having been greatly humiliated by such “gods.”A different interpretation about the words: לכל.....אשר חלק העמים, “which He has assigned to all the nations.” According to this approach, the phenomena in the sky are indeed intended to exert a degree of awe for all the other nations, barring the Jewish people. You, the Jewish people whom G-d has chosen as His inheritance on earth, it behooves not to bow down to any power but to Him. They need not be in awe of any other phenomena in nature.
@@ -53474,7 +53474,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:20:1)
 
 
-**ויוצא אתכם מכור הברזל**רבי עקיבא אומר שהיו שורפים בניהם של ישראל בכור של אש.
+**ויוצא אתכם מכור הברזל** רבי עקיבא אומר שהיו שורפים בניהם של ישראל בכור של אש.
 
 
 ויוצא אתכם מכור הברזל, “He has taken you out of the iron crucible;” Rabbi Akiva says that by this G-d (Moses) refers to the gentiles who burn their first born sons as sacrifices to their “so called” deities. (Yakut Shimoni on this verse, quoting Pirkey de Rabbi Eliezer).
@@ -53485,7 +53485,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:21:1)
 
 
-**התאנף בי על דבריכם**אעפ״‎כ אני מזהיר אתכם השמרו לכם.
+**התאנף בי על דבריכם** אעפ״‎כ אני מזהיר אתכם השמרו לכם.
 
 
 התאנף בי על דבריכם, “He (the Lord) was angry at me on your account; in spite of this I am warning you: “be on your guard!”(verse 23)
@@ -53496,7 +53496,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:22:1)
 
 
-**כי אנכי מת בארץ הזאת**לפיכך תשמרו לכם פן תשכחו וגו׳‎ אבל אם הייתי עובר עמכם ורואה אתכם הייתי מוחה בידכם.
+**כי אנכי מת בארץ הזאת** לפיכך תשמרו לכם פן תשכחו וגו׳‎ אבל אם הייתי עובר עמכם ורואה אתכם הייתי מוחה בידכם.
 
 
 כי אנכי מת בארץ הזאת, “for I am going to die in this land;” this is why I must warn you now not to forget my teachings, as once you have crossed the Jordan I will no longer be with you. If I would have been able to cross with you, I would have been in a position to actively prevent you from forgetting the Torah.
@@ -53507,7 +53507,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:22:2)
 
 
-**אינני עבר את הירדן**ויש לכם להתבונן כי לא לצרכי אני אומר לכם לשמור את המצות.
+**אינני עבר את הירדן** ויש לכם להתבונן כי לא לצרכי אני אומר לכם לשמור את המצות.
 
 
 אינני עובר את הירדן, “I am not going to cross the river Jordan.” You will therefore realise that what I am telling you is not for my benefit, but for yours. [I will no longer have to fulfill the Torah’s commandments.]
@@ -53518,7 +53518,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:23:1)
 
 
-**אשר צוך ה׳‎ אלקיך**ארישא דקרא קאי **פן תשכחו את ברית ה׳‎ אלקיכם, אשר צוך.**ד״‎א **אשר צוך**כאשר צוך.
+**אשר צוך ה׳‎ אלקיך** ארישא דקרא קאי **פן תשכחו את ברית ה׳‎ אלקיכם, אשר צוך.** ד״‎א **אשר צוך** כאשר צוך.
 
 
 אשר צוך ה' אלוקיך, “which the Lord your G-d has commanded you.” These words refer to the beginning of the verse, i.e. for you not to forget the covenant with the Lord. An alternate interpretation: the words quoted mean: “as I have commanded you.”.
@@ -53529,7 +53529,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:24:1)
 
 
-**אש אכלה הוא**כאש אכלה הוא.
+**אש אכלה הוא** כאש אכלה הוא.
 
 
 אש אוכלה הוא, “He, (the Lord) is a devouring fire.” He is comparable to a devouring fire.
@@ -53540,7 +53540,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:25:1)
 
 
-**כי תוליד בנים ובני בנים**אין אני מתירא מן האבות שראו מעשה הקב״‎ה ונוראותיו אבל מבני בניהם שלא ראו אני מתירא.
+**כי תוליד בנים ובני בנים** אין אני מתירא מן האבות שראו מעשה הקב״‎ה ונוראותיו אבל מבני בניהם שלא ראו אני מתירא.
 
 
 כי תוליד בנים ובני בנים, “When you shall beget children, and children’s children;” Moses implies that when he warned the people not to forget the Lord’s covenant, he did not refer to the generation he was addressing. He was not worried that they would forget. What he was concerned about was future generations, who had not been eye witnesses to what the Lord had done for the Jewish people.
@@ -53551,7 +53551,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:25:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:25:2)
 
 
-**ונושנתם בארץ**ותהיו נואשים ותאמרו כבר נתישבנו בה ולא נפסיד עוד.
+**ונושנתם בארץ** ותהיו נואשים ותאמרו כבר נתישבנו בה ולא נפסיד עוד.
 
 
 ונושנתם בארץ, “and you have become old established in the land;” you will therefore take it for granted and not worry about ever losing that land.
@@ -53562,7 +53562,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:26:1)
 
 
-**את השמים ואת הארץ**צבא השמים וצבא הארץ.
+**את השמים ואת הארץ** צבא השמים וצבא הארץ.
 
 
 את השמים ואת הארץ, “both heaven and earth;” Moses refers to all the stars in heaven, as well as to the permanent and unalterable phenomena that are part of the earth. [The rock of Gibraltar, the Himalayan Mountains, etc. Ed.] (Compare Ibn Ezra)
@@ -53573,7 +53573,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:28:1)
 
 
-**ועבדתם שם**וגו׳‎ דוגמא שנאמר בדברי הימים וימים רבים לישראל ללא אלקים אמת וללא כהן וללא מורה וללא תורה.
+**ועבדתם שם** וגו׳‎ דוגמא שנאמר בדברי הימים וימים רבים לישראל ללא אלקים אמת וללא כהן וללא מורה וללא תורה.
 
 
 ועבדתם שם וגו, “and there you will worship, etc.” We find a similar construction in Chronicles II 15,3: וימים רבים לישראל ללא אלוהי אמת, וללא כהן מורה, וללא מורה וללא תורה.”^^!has gone many years without the true G-d, without a priest to give them instruction, and without teaching and without the Torah.”
@@ -53584,7 +53584,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:32:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:32:1)
 
 
-**כי שאל נא**כלומר שאל נא לדורות הראשונים אם נעשה כן לשום אומה ולפיכך מקפיד הקב״‎ה עלינו בזמן שאנו חוטאים יותר מעל שאר אומה אחרת.
+**כי שאל נא** כלומר שאל נא לדורות הראשונים אם נעשה כן לשום אומה ולפיכך מקפיד הקב״‎ה עלינו בזמן שאנו חוטאים יותר מעל שאר אומה אחרת.
 
 
 כי שאל נא, “for ask now of the days past;” make enquiries of earlier generations if any nation ever experienced what you have been granted to experience;” seeing that we have been granted more privileges than any generation of mankind experienced, our G-d is especially mindful that we do not prove ungrateful.
@@ -53595,7 +53595,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:1)
 
 
-**או הנסה**כל זה תשאל.
+**או הנסה** כל זה תשאל.
 
 
 ?או הנסה, “or did He ever test or examine?” This is all part of the questions you must ask yourselves
@@ -53606,7 +53606,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:2)
 
 
-**לקחת לו גוי מקרב גוי**שאף אתם הייתם גויים כמוהם כדכתיב ואומר אליכם איש גלולי עיניו השליכו.
+**לקחת לו גוי מקרב גוי** שאף אתם הייתם גויים כמוהם כדכתיב ואומר אליכם איש גלולי עיניו השליכו.
 
 
 לקחת לו גוי מקרב גוי, “to take for Himself a nation from the midst of another nation, etc.;” after all, you were Egyptians just like all the other Egyptians. We have proof of this from Ezekiel 20,7: ואומר אליהם איש גלולי עיניו השליכו, “I also said to them: cast away everyone of you all the detestable things that you are drawn to.”
@@ -53617,7 +53617,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:3)
 
 
-**ובמלחמה**כי ה׳‎ נלחם להם במצרים.
+**ובמלחמה** כי ה׳‎ נלחם להם במצרים.
 
 
 ובמלחמה, “and by war;” for the Lord fought on their behalf against Egypt. (Exodus 14,25)
@@ -53628,7 +53628,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:34:4)
 
 
-**ובמוראים**לשון ראיה כתרגומו.
+**ובמוראים** לשון ראיה כתרגומו.
 
 
 ובמוראים, “all very visibly.” [The author, basing himself on the Targum traces the word to ראה, “to see.” Ed.]
@@ -53639,7 +53639,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:37:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:37:1)
 
 
-**ויבחר בזרעו אחריו**רמז ליעקב ואילו אמר בזרעם אחריהם היה פתחון פה לשמונה גויים שיצאו מאברהם ומיצחק זולתינו שיאמרו אנו נבחרים כמותכם.
+**ויבחר בזרעו אחריו** רמז ליעקב ואילו אמר בזרעם אחריהם היה פתחון פה לשמונה גויים שיצאו מאברהם ומיצחק זולתינו שיאמרו אנו נבחרים כמותכם.
 
 
 ויבחר בזרעו אחריו, “and chose their seed after them;” this is a hint to Yaakov; if the Torah had written: בזרעם אחריהם, it could have been interpreted as eight nations. (the six sons of Keturah, Esau and Ishmael) all of whom had emerged from Avraham and Yitzchok) in addition to the Jewish people.
@@ -53650,7 +53650,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:37:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:37:2)
 
 
-**ויוצאך בפניו**בפני מצרים כמו שמפרש והולך וכתיב יצאו כל צבאות ה׳‎ לעיני מצרים ומצינו מצרים נקראים בלשון יחיד והנה מצרים נוסע אחריהם.
+**ויוצאך בפניו** בפני מצרים כמו שמפרש והולך וכתיב יצאו כל צבאות ה׳‎ לעיני מצרים ומצינו מצרים נקראים בלשון יחיד והנה מצרים נוסע אחריהם.
 
 
 ויוציאך בפניו, and Who brought you out from its presence (the Egyptians’) as was spelled out presently, in Exodus 12,41: “יצאו כל צבאות ה' לעיני מצרים, “all the hosts of the Lord went out from the land of Egypt.” This is not the only time in the Bible that Egypt is referred to in the singular mode, i.e. בפניו instead of בפניהם. One example that comes to mind, is Exodus 14,10: והנה מצרים נוסע אחריהם, and behold: Egypt is marching after them, instead of “are marching after them.”
@@ -53661,7 +53661,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:38:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:38:1)
 
 
-**כיום הזה**שירשו ישראל ארץ סיחון ועוג.
+**כיום הזה** שירשו ישראל ארץ סיחון ועוג.
 
 
 כיום הזה, as on this day; the day on which the Israelites had conquered the lands of Sichon and Og.
@@ -53672,7 +53672,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:41:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:41:1)
 
 
-**אז יבדיל משה**אחרי הכותו את סיחון ועוג וכבר פירש הצווי בפ׳‎ מסעי וכאן הזכיר המעשה להזכיר טובה זו עם שאר הטובות שעשה להם. ועל עצמו אומר משה כך והוא כאילו כתיב אז הבדלתי דוגמא אדם כי יקריב מכם קרבן לה׳‎ זה הדבר אשר צוך ה׳‎ וכן הרבה.
+**אז יבדיל משה** אחרי הכותו את סיחון ועוג וכבר פירש הצווי בפ׳‎ מסעי וכאן הזכיר המעשה להזכיר טובה זו עם שאר הטובות שעשה להם. ועל עצמו אומר משה כך והוא כאילו כתיב אז הבדלתי דוגמא אדם כי יקריב מכם קרבן לה׳‎ זה הדבר אשר צוך ה׳‎ וכן הרבה.
 
 
 אז יבדיל משה, “then Moses separated;” after having defeated Sichon and Og; the commandment to establish cities of refuge had been given already in Numbers 35,14. Here the Torah only mentions that it now had been carried out as the requisite land had been conquered. Moses mentions it only as one of many positive measures he had undertaken on the people’s behalf. Although he could have described this in the first person, i.e. “I set apart these cities,” it was not in his nature to do so, just as he did not do so in Leviticus 1,2, when he described “if anyone of you is willing to offer an offering to the Lord,” he actually had himself in mind. The same is true of Exodus 16,32, and numerous other occasions in the Torah.
@@ -53683,7 +53683,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:43:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:43:1)
 
 
-**ואת ראמת בגלעד**כאן משמע שלא היה למנשה חלק בארץ גלעד ובפ׳‎ מטות כתיב ויתן משה את הגלעד למכיר בן מנשה ונראה לפרש שיש לכולם חלק בארץ גלעד וכן פי׳‎ להלן וכתיב בפ׳‎ בדברים וחצי הר הגלעד ועריו נתתי לראובני ולגדי ויתר הגלעד נתתי לחצי שבט המנשה.
+**ואת ראמת בגלעד** כאן משמע שלא היה למנשה חלק בארץ גלעד ובפ׳‎ מטות כתיב ויתן משה את הגלעד למכיר בן מנשה ונראה לפרש שיש לכולם חלק בארץ גלעד וכן פי׳‎ להלן וכתיב בפ׳‎ בדברים וחצי הר הגלעד ועריו נתתי לראובני ולגדי ויתר הגלעד נתתי לחצי שבט המנשה.
 
 
 ואת ראמות בגלעד, “and Ramot in Gilad;” from here we could infer that the tribe of Menashe did not own any land in that region. On the other hand, the Torah wrote in Numbers 32,40 that Moses gave the Gilad to Machir, son of Menashe. How are we to account for this discrepancy? We must assume that the tribes that settled on the east bank of the Jordan all shared some territory formerly known as Gilad. The same appears the case when the Torah wrote in Deut.3,12: וחצי הר הגלעד ועריו נתתי לראובני ולגדי, ויתר הגלעד נתתי לחצי שבט המנשה, “and I gave half of the mountain of Gilad and its towns to Reuven and Gad; and the remainder of the Gilad I gave to half the tribe of Menashe.”
@@ -53694,7 +53694,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:45:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:45:1)
 
 
-**אלה העדת והחקים**כל מקום שנאמר אלה פסל את הראשונים. דוקא אלה נאמרו בצאתם ממצרים אבל הראשונים כגון הבדלת ערי מקלט לא היה בצאתם ממצרים רק בשנת הארבעים.
+**אלה העדת והחקים** כל מקום שנאמר אלה פסל את הראשונים. דוקא אלה נאמרו בצאתם ממצרים אבל הראשונים כגון הבדלת ערי מקלט לא היה בצאתם ממצרים רק בשנת הארבעים.
 
 
 אלה העדות והחוקים, “These are the testimonial laws and the statutes;” wherever a paragraph is introduced with the word אלה, this constitutes a break with what had preceded it. (Sh’mot Rabbah 1,2) What the Torah says it that the laws given to the people after the Exodus from Egypt have now been concluded. Laws that follow were not revealed to the people until the fortieth year. The details of laws pertaining to cities of refuge were not revealed until now. [Exodus 21 13, in which mention is made of a place where an inadvertent killer can flee to, apparently did not provide details. Ed.]
@@ -53705,7 +53705,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:45:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:45:2)
 
 
-**העדת**התראות כמו רד העד בעם.
+**העדת** התראות כמו רד העד בעם.
 
 
 העדות, the word means the same as התראות, “encounter,” it is used in this sense in Exodus 19,21: רד העד בעם, “descend and warn the people by meeting them.” [Normally the word עדות means “testimony,” eye witness report, i.e. the witness had been present at the occurrence about which he testifies. Ed.]
@@ -53716,7 +53716,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:46:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/4:46:1)
 
 
-**[בעבר הירדן בגיא מול בית פעור**כלומר דברים אלו שדבר משה בעבר הירדן כבר דבר אליהם גם בגיא מול בית פעור בארץ סיחון וגו'].
+**[בעבר הירדן בגיא מול בית פעור** כלומר דברים אלו שדבר משה בעבר הירדן כבר דבר אליהם גם בגיא מול בית פעור בארץ סיחון וגו'].
 
 
 ###### Chizkuni, Deuteronomy 5:1:1
@@ -53724,7 +53724,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:1:1)
 
 
-**אל כל ישראל**להשמיעם עשרת הדברות לנולדים אחר מתן תורה.
+**אל כל ישראל** להשמיעם עשרת הדברות לנולדים אחר מתן תורה.
 
 
 אל כל ישראל, “to all of Israel;” they were to all have part in the reading of the ten Commandments by Moses by witnessing it. Everyone who had been born after the revelation at Mount Sinai was to be present.
@@ -53735,7 +53735,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:3:1)
 
 
-**לא את אבתינו**לבדם **כרת, את הברית, כי אתנו אנחנו**דוגמא לא יקרא שמך עוד (יעקב) לבד כי אם ישראל עמו. כדאיתא במדרש תלים גבי מפי עוללים ויונקים יסדת עוז שאפילו העוברים במעי אמן קבלו את התורה וערבו את אביהן שיקבלו את התורה ונעשה כריסן של אמן שהיו עוברות מאירה כזכוכית והיו נראים ורואים פני שכינה וכשהקב״‎ה אומר אנכי ה׳‎ הן עונים אחריו הן. לא יהיה לך והם עונים אחריו לאו. וכן על כל הן הן ועל כל לאו לאו.
+**לא את אבתינו** לבדם **כרת, את הברית, כי אתנו אנחנו** דוגמא לא יקרא שמך עוד (יעקב) לבד כי אם ישראל עמו. כדאיתא במדרש תלים גבי מפי עוללים ויונקים יסדת עוז שאפילו העוברים במעי אמן קבלו את התורה וערבו את אביהן שיקבלו את התורה ונעשה כריסן של אמן שהיו עוברות מאירה כזכוכית והיו נראים ורואים פני שכינה וכשהקב״‎ה אומר אנכי ה׳‎ הן עונים אחריו הן. לא יהיה לך והם עונים אחריו לאו. וכן על כל הן הן ועל כל לאו לאו.
 
 
 לא את אבותינו (לבדם) כרת את הברית כי אתנו אנחנו, “not only with our fathers (alone) did the Lord establish the covenant;” we find a similar formulation in Genesis 32,29 לבדם) לא יקרא שמך יעקב כי אם ישראל עמו), “your name will no longer be Yaakov, but the name Yisrael will henceforth be added to it.”We find a similar interpretation in the Midrash Tehillim on Psalms 8,3: מפי עוללים ויונקים יסדת עוז, “from the mouths of infants and sucklings You have founded strength.” This is interpreted to mean that even unborn children have received the Torah and are guarantors for this to their parents that they will observe the Torah in due course. The Midrash describes the unborn fetuses as having been given visions of G-d and having heard the Ten Commandments, and responded after each that they considered it as binding for them.
@@ -53746,7 +53746,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:3:2)
 
 
-**כי אתנו אנחנו**אע״‎פ שיש עכשיו בנו כמה בני אדם שנולדו אחר מכן ולא היו במעמד אותו הברית מ״‎מ חלה עליהם הברית הכתוב כדכתיב פוקד עון אבות על בנים ועל בני בנים על שלישים ועל רבעים ועושה חסד לאלפים וגו'. דוגמא זו כתיב בפרשת נצבים ולא אתכם לבדכם אנכי כורת את הברית הזאת.
+**כי אתנו אנחנו** אע״‎פ שיש עכשיו בנו כמה בני אדם שנולדו אחר מכן ולא היו במעמד אותו הברית מ״‎מ חלה עליהם הברית הכתוב כדכתיב פוקד עון אבות על בנים ועל בני בנים על שלישים ועל רבעים ועושה חסד לאלפים וגו'. דוגמא זו כתיב בפרשת נצבים ולא אתכם לבדכם אנכי כורת את הברית הזאת.
 
 
 כי אתנו אנחנו, “but with us here” (He concluded the covenant). Even though there are quite a few amongst us here to day who have not stood at Mount Sinai, not having been born yet, the covenant applies to them and is binding on them. [The answer to the question of how an unborn person can be held accountable for violating a covenant he had not been a party to when it was concluded, is that in Jewish law one may accept obligations on behalf of people who are not present and aware of it, provided that these obligations are for the benefit of the party on whose behalf these obligations have been accepted. Becoming part of G-d’s people is perceived of being such a benefit. Ed.] The proof that this is so is that G-d has told us that He is meting out penalties for up to the fourth generation after the sinner committed his sin, whereas He allows even the descendent 1000 generations down the line to participate in the reward given to his forbear for good deeds performed. (Exodus 20,6)
@@ -53757,7 +53757,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:4:1)
 
 
-**פנים בפנים דבר ה׳‎ עמכם**אנכי ולא יהיה לך.
+**פנים בפנים דבר ה׳‎ עמכם** אנכי ולא יהיה לך.
 
 
 פנים בפנים דבר ה' עמכם, “The Lord spoke with you face to face;” Moses refers to the first two commandments that G-d addressed directly to all the people, before they asked Moses to become their gobetween as they found G-d’s voice too overpowering and were afraid of dying. (Compare verse 22)
@@ -53768,7 +53768,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:5:1)
 
 
-**אנכי עומד בין ה׳‎ וביניכם**להגיד לכם שאר הדברות.
+**אנכי עומד בין ה׳‎ וביניכם** להגיד לכם שאר הדברות.
 
 
 אנכי עומד בין ה' ובינכם, “I stood between the Lord and between you;” I did so in order to convey the other eight commandments to you.
@@ -53779,7 +53779,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:5:2)
 
 
-**ולא עליתם בהר לאמר**כשבא לאמר לכם עשרת הדברות.
+**ולא עליתם בהר לאמר** כשבא לאמר לכם עשרת הדברות.
 
 
 ולא עליתם בהר לאמר, and you did not ascend the Mountain;” you did not have to ascend the Mountain during the revelation of the Ten Commandments, nor as I did for 40 days thereafter in order to receive the whole Torah. (Ibn Ezra)
@@ -53790,7 +53790,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:10:1)
 
 
-**ולשמרי מצותו**כתיב מצותי קרי.
+**ולשמרי מצותו** כתיב מצותי קרי.
 
 
 ולשומרי מצותו, “and to those who observe His commandments. The word מצותו is read as if it had been spelled מצותיו, “His commandments” (pl.)
@@ -53801,7 +53801,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:12:1)
 
 
-**שמור את יום השבת**בדברות הראשונות שבא להזכיר להם את יום השבת שנתן להם במרה נופל בו לשון זכור אבל כאן בדברות שניות שנאמרו בשנת הארבעים בשביל אותם שלא שמעו הראשונות, נופל בו לשון שמירה לפי שהענין לא היה חדש להם. ד״‎א **שמור את יום השבת**לשון ואביו שמר את הדבר המתן מבעוד יום מתי תבא שבת לקדשו כדר׳‎ ינאי שהיה מתעטף ואומר בואי כלה בואי כלה. דבר אחר זכור נאמר ליורדי הים ושמור ליושבי יבשה.
+**שמור את יום השבת** בדברות הראשונות שבא להזכיר להם את יום השבת שנתן להם במרה נופל בו לשון זכור אבל כאן בדברות שניות שנאמרו בשנת הארבעים בשביל אותם שלא שמעו הראשונות, נופל בו לשון שמירה לפי שהענין לא היה חדש להם. ד״‎א **שמור את יום השבת** לשון ואביו שמר את הדבר המתן מבעוד יום מתי תבא שבת לקדשו כדר׳‎ ינאי שהיה מתעטף ואומר בואי כלה בואי כלה. דבר אחר זכור נאמר ליורדי הים ושמור ליושבי יבשה.
 
 
 שמור את יום השבת, “to observe the Sabbath day.” In the first version of the Ten Commandments the Torah wrote: זכור את יום השבת, “to remember the Sabbath day.” This was in order to remind the people of the Sabbath each week as they were not to go out looking for manna. Now, in the fortieth year, when the people had been familiar with the manna since the day they were born, it was more appropriate for Moses to underline the importance of the observance of the commandments related to Sabbath observance. Another interpretation for the difference in the terminology used on these two occasions for the law to keep the Sabbath day. The expression שמר also means “to remember.” It was used first by Yaakov when Joseph related the dream to him in which sun, moon and eleven stars bowed down to him (Genesis 37,11) The word שמר refers to long term remembering. Yaakov/Joseph had to wait for 22 years until they understood the meaning of that dream. זכור, on the other hand, refers to remembering for a short period of time. This is like the person who waits all day long for the arrival of the Shabbat so that he can properly sanctify it, like Rabbi Yannai who would wrap himself in his tallit and stand at the eve of Shabbat at twilight, saying: Come, my bride; come, my bride. It is also possible that the expression זכור is addressed to people embarking on protracted voyages on the sea, where they may lose track of time, whereas the expression שמור is addressed to people living on dry land.
@@ -53812,7 +53812,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:12:2)
 
 
-**כאשר צוך**פי׳‎ רש״‎י במרה. בדברות ראשונות נאמרה בם זכור דקאי הוא אשבת שנתן במרה לא הוזקק לכתוב כאשר צוך אבל בדברות הללו שלא נאמר בם זכור אלא שמור צריך לכתוב שם **כאשר צוך**כדי לפרש בו במרה לפי שמכאן ולהלן הזהירם על מצות שבת שנתן במרה ששם היה עיקר המצוה. וראיה לדבר מאגדת פסח אלו נתן לנו את השבת ולא קרבנו לפני הר סיני וכו'. ולפי הפשט **כאשר צוך**כלומר כמו שפי׳‎ לך הטעם בדברות הראשונות כי ששת ימים עשה ה׳‎ וגו'. ד״‎א בדבר שמור ובדבר כבד שייך למכתב בהו כאשר צוך לפי ששתיהם מצות עשה.
+**כאשר צוך** פי׳‎ רש״‎י במרה. בדברות ראשונות נאמרה בם זכור דקאי הוא אשבת שנתן במרה לא הוזקק לכתוב כאשר צוך אבל בדברות הללו שלא נאמר בם זכור אלא שמור צריך לכתוב שם **כאשר צוך** כדי לפרש בו במרה לפי שמכאן ולהלן הזהירם על מצות שבת שנתן במרה ששם היה עיקר המצוה. וראיה לדבר מאגדת פסח אלו נתן לנו את השבת ולא קרבנו לפני הר סיני וכו'. ולפי הפשט **כאשר צוך** כלומר כמו שפי׳‎ לך הטעם בדברות הראשונות כי ששת ימים עשה ה׳‎ וגו'. ד״‎א בדבר שמור ובדבר כבד שייך למכתב בהו כאשר צוך לפי ששתיהם מצות עשה.
 
 
 כאשר צוך, “as He has commanded you.” Rashi comments that this commandment was first issued at Marah (Exodus 15,25.) When the first version of the Ten Commandments was read to the people, they were to remember that already at Marah they had received instructions about parts of the Sabbath legislation. In our paragraph, the people had to be reminded that actually the Sabbath legislation had preceded the revelation on Mount Sinai, and that the bulk of that legislation had been taught to the people already at Marah. We can find proof of this in the Haggadah shel Pessach, where the author, recounting 15 stages of gifts we had received from G-d, states specifically that if G-d had given us only the Sabbath, and never added the revelation at Mount Sinai, this too would have been ample reason to thank Him. According to the plain meaning of the words כאשר צוך is that G-d when He commanded us to observe the Sabbath by reminding us that we should emulate Him and rest on that day just as He had rested on that day. (Exodus 20 11) Still another interpretation: seeing that this expression also occurs in the fifth commandment, which follows immediately, and these two commandments comprise both negative and positive aspects, they are especially to be remembered for that feature. [This is according to the view that both the word זכור and the word שמור, mean: “to remember.” Ed.]
@@ -53823,7 +53823,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:15:1)
 
 
-**וזכרת כי עבד היית**פי׳‎ הכתוב כאן הטעם מפני מה שובתים עבד ואמה שע״‎י כך שאתה והם עובדים כל ששת ימי המעשה ובשביעי נחים תזכור כי היית עבד כמוהו במצרים ויפדך ה', אבל בדברות הראשונות לא פי׳‎ הטעם שלא רצה להזכיר את גנותם בשמחתם ואע״‎ג דכתיב בהן בראשונות אשר הוצאתיך מארץ מצרים מ״‎מ דרך כבוד הזכירו. ד״‎א **וזכרת כי עבד היית**במצרים ויפדך הקב״‎ה משם למנוחה לכן ינוח עבדך ואמתך כמוך.
+**וזכרת כי עבד היית** פי׳‎ הכתוב כאן הטעם מפני מה שובתים עבד ואמה שע״‎י כך שאתה והם עובדים כל ששת ימי המעשה ובשביעי נחים תזכור כי היית עבד כמוהו במצרים ויפדך ה', אבל בדברות הראשונות לא פי׳‎ הטעם שלא רצה להזכיר את גנותם בשמחתם ואע״‎ג דכתיב בהן בראשונות אשר הוצאתיך מארץ מצרים מ״‎מ דרך כבוד הזכירו. ד״‎א **וזכרת כי עבד היית** במצרים ויפדך הקב״‎ה משם למנוחה לכן ינוח עבדך ואמתך כמוך.
 
 
 וזכרת כי עבד היית, “you shall remember that you used to be a slave;” the reason why this has been written here, i.e. that your male and female servants also have to rest on the Sabbath, is that we ourselves were slaves and did not enjoy the luxury of resting on the Sabbath. We must not treat our slaves as we have been treated. In the first version of the Ten Commandments that were given on a joyous occasion, the Torah did not want to dampen our sense of joy by reminding us of our low status in Egypt. It therefore omitted mentioning that we used to be slaves. [Besides, 49 days after having escaped from Egypt, who would need a reminder of that? Ed.] It was sufficient to emphasise that it was G-d Who had taken us out of Egypt, and that we had not staged a revolt to bring this about. (Exodus 20,2) An alternate interpretation: if G-d redeemed us from slavery and intolerable conditions and gave us the Sabbath as a reminder, our own slaves are certainly to be granted no less by us.
@@ -53834,7 +53834,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:15:2)
 
 
-**כי עבד היית בארץ מצרים**ובדברות ראשונות כתיב כי ששת ימים עשה ה׳‎ את השמים וגו׳‎ לכך תקנו חכמים בקדוש שבת על הכוס זכר למעשה בראשית כמו שכתב בדברות שניות. אבל זמנים שלא נקבעו לזכר בראשית אין אומרים בהם אלא זכר ליציאת מצרים.
+**כי עבד היית בארץ מצרים** ובדברות ראשונות כתיב כי ששת ימים עשה ה׳‎ את השמים וגו׳‎ לכך תקנו חכמים בקדוש שבת על הכוס זכר למעשה בראשית כמו שכתב בדברות שניות. אבל זמנים שלא נקבעו לזכר בראשית אין אומרים בהם אלא זכר ליציאת מצרים.
 
 
 כי עבד היית בארץ מצרים, “for you were a slave in the land of Egypt.” In this version of the Ten Commandments, G-d does not emphasise His being the Creator of the universe in six days, (Exodus 20,11) and this is why we mention this when we recite the blessing over wine when making kiddush, i.e. sanctifying the Sabbath. On other special occasions that do not symbolise the creation of the universe, we content ourselves with reminding ourselves of the making of the Jewish nation, i. e. זכר ליציאת מצרים, “a reminder of the Exodus from Egypt.”
@@ -53845,7 +53845,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:15:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:15:3)
 
 
-**על כן**שהקב״‎ה רוצה שתזכור **כי עבד היית.**
+**על כן** שהקב״‎ה רוצה שתזכור **כי עבד היית.**
 
 
 על כן, “therefore,” G-d wishes us to remember that our status in Egypt was a deplorable one, we were lowly slaves.
@@ -53856,7 +53856,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:16:1)
 
 
-**ולמען ייטב לך**יתור הוא על הראשונות כלומר אם תכבדם הקב״‎ה יתן לך עוד שכר טוב, ולפי שהראשונות חסרות אות טי״‎ת כתב ולמען כדי להשלים בהם כל אותיות אלפא ביתא פשוטות וכפולות.
+**ולמען ייטב לך** יתור הוא על הראשונות כלומר אם תכבדם הקב״‎ה יתן לך עוד שכר טוב, ולפי שהראשונות חסרות אות טי״‎ת כתב ולמען כדי להשלים בהם כל אותיות אלפא ביתא פשוטות וכפולות.
 
 
 ולמען ייטב לך, “and in order that it will go well with you;” in the first version of the commandment to honour our parents, this promise of a reward was absent. In other words, G-d promises an additional reward for honouring our parents. A careful reading of the first version of the Ten Commandments will reveal that the letter ט is the only letter of the Hebrew alphabet that did not appear in it. The second version therefore includes it, as that letter symbolises טוב goodness. Moses caught on to this and took it upon himself to make up for this deficiency by adding a line that included this letter.
@@ -53867,7 +53867,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:17:1)
 
 
-**עד שוא**אפילו עדות בחנם.
+**עד שוא** אפילו עדות בחנם.
 
 
 עד שוא, “a vain witness.” If someone testifies against someone whom he had seen perform a crime deliberately, but his testimony is not supported by a second witness or there are two witnesses but the person was not warned about the consequences of his crime before performing it, he is not to come forward to bring a charge he knows that a conviction could not be obtained under these circumstances.
@@ -53878,7 +53878,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:17:2)
 
 
-**לא תענה**כגון ראהו יחידי או שנים בלא התראה.
+**לא תענה** כגון ראהו יחידי או שנים בלא התראה.
 
 
 ###### Chizkuni, Deuteronomy 5:18:1
@@ -53886,7 +53886,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:18:1)
 
 
-**ולא תתאוה**אין תאוה אלא בלב אם גמר בלבו ע״‎י תחנונים או ע״‎י רבוי רעים או ע״‎י אימתו שימכור לו חפצו, מיד עובר עליו בלא תתאוה הוציא חמדתו בפיו עובר בלא תחמוד, כולם ולא ולא לבד מלא תרצח שאין בו וי״‎ו. מתחלת אנכי עד ולשומרי מצותי אין בין דברות ראשונות לשניות שום שינוי לפי שהקב״‎ה חזר ופירשם כמו שמפורש בפרשת יתרו ולא רצה משה אפי׳‎ בפרשה זו לשנות בהם שום דבר. אבל השאר שחזר משה ופירשם אין חששא בשנוי המלות אחרי שהם שוות בטעם. וזה הכלל כל דבר שינוי במקרא תמצא בפעם שנית מלות שונות אך הטעם שוה, ומדברת לא תשא שאין בה שינוי אין להקפיד כי כך היה המקרא. ועשרת הדברות שבפרשת יתרו הם דברי הקב״‎ה בלי תוספת ומגרעת לבד למען ייטב לך כמו שפירש״‎י והם לבדם הכתובות על לוחות הברית. ואותם שבפרשה זו הם הם דברי משה וכאן סדרן משה אחר סברת הבחורים שתחלה חומדים אשה ואח״‎כ בית ואח״‎כ עבד ואמה ואח״‎כ שדות וחמורים. ובפרשת יתרו סדרם הקב״‎ה על סברת דעת אנשי חכמה שקונים תחלה בית ואח״‎כ אשה ואח״‎כ עבד ואמה ואח״‎כ שור וחמור.
+**ולא תתאוה** אין תאוה אלא בלב אם גמר בלבו ע״‎י תחנונים או ע״‎י רבוי רעים או ע״‎י אימתו שימכור לו חפצו, מיד עובר עליו בלא תתאוה הוציא חמדתו בפיו עובר בלא תחמוד, כולם ולא ולא לבד מלא תרצח שאין בו וי״‎ו. מתחלת אנכי עד ולשומרי מצותי אין בין דברות ראשונות לשניות שום שינוי לפי שהקב״‎ה חזר ופירשם כמו שמפורש בפרשת יתרו ולא רצה משה אפי׳‎ בפרשה זו לשנות בהם שום דבר. אבל השאר שחזר משה ופירשם אין חששא בשנוי המלות אחרי שהם שוות בטעם. וזה הכלל כל דבר שינוי במקרא תמצא בפעם שנית מלות שונות אך הטעם שוה, ומדברת לא תשא שאין בה שינוי אין להקפיד כי כך היה המקרא. ועשרת הדברות שבפרשת יתרו הם דברי הקב״‎ה בלי תוספת ומגרעת לבד למען ייטב לך כמו שפירש״‎י והם לבדם הכתובות על לוחות הברית. ואותם שבפרשה זו הם הם דברי משה וכאן סדרן משה אחר סברת הבחורים שתחלה חומדים אשה ואח״‎כ בית ואח״‎כ עבד ואמה ואח״‎כ שדות וחמורים. ובפרשת יתרו סדרם הקב״‎ה על סברת דעת אנשי חכמה שקונים תחלה בית ואח״‎כ אשה ואח״‎כ עבד ואמה ואח״‎כ שור וחמור.
 
 
 ולא תתאוה, “and you shall not covet.” The expression “to covet” is used only when it describes the desire of one’s heart, not when one plans to act upon that desire. (Ibn Ezra) As soon as someone becomes aware, that his neighbour, due to various kinds of pressure is known to consider selling it and instead of financially supporting his neighbour exploits his reduced circumstances, and decides in his mind to buy it from him, he has violated this commandment. When he expressed his intention by mouth, he has violated the commandment of לא תחמד, as written at the beginning of verse 18. All the last five commandments are introduced with the connective letter ו except for the first one in that string, the warning not to commit murder, i.e. לא תרצח. In all the Ten Commandments, commencing with the word: אנכי, until the words: ולשומרי מצותו at the end of verse 10, there is no difference between the wording of the first set of the Ten Commandments and the wording of the second set, as G-d repeated the wording, and therefore their meaning is identical in both instances. Moses had not intended to introduce any changes either. However, in the second version in our chapter, the changes that Moses did introduce did not change the meaning of the commandment. There is a general rule concerning when something in the Torah has been repeated, you will always find a minor change in the wording or spelling. The change you see was part of the original Torah scroll and has not been introduced subsequently. The Ten Commandments on the first set of the Tablets, which Moses had smashed and the Commandments on the second Tablets quoted in the Book of Deuteronomy are identical with the exception of that addition for the reason given for the commandment to honour one’s parents. What we see written down in the Book of Deuteronomy is the version of the second set of Tablets Moses received from G-d. Basically, the text in the Torah scroll Moses handed down to us is the one that represents Moses’ words. Here Moses arranged the order of the examples quoted in the tenth commandment, according to how people develop desires as they grow older. First they desire a better house, one that that they could not afford previously. Next, they desire a woman who they feel has more to offer them than the one they had married when relatively young and inexperienced. Next they also desire such assets as make life more comfortable, even if they have to acquire them by making someone who owns them part with theirs.
@@ -53897,7 +53897,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:19:1)
 
 
-**קול גדול ולא יסף**כתרגומו ולא פסק כמו שדרשו רבותינו כל מ׳‎ יום שעמד משה בהר לא פסקו קולות מן ההר. ד״‎א לא הוסיף קולו לומר לכל ישראל יותר על עשרת הדברות דוגמא כי יסף מכאוב על מכאובי.
+**קול גדול ולא יסף** כתרגומו ולא פסק כמו שדרשו רבותינו כל מ׳‎ יום שעמד משה בהר לא פסקו קולות מן ההר. ד״‎א לא הוסיף קולו לומר לכל ישראל יותר על עשרת הדברות דוגמא כי יסף מכאוב על מכאובי.
 
 
 קול גדול ולא יסף, “with a strong voice that did not weaken;” according to our sages this voice continued to be heard during the entire forty days that Moses spent on Mount Sinai, immediately after the revelation. Another interpretation of that line: the words ולא יסף mean that the Israelites did not hear anything but the Ten Commandments, so as no to distract them. This would be in line with Jeremiah 45,3: כי יסף מכאוב על מכאובי,”for He had added to my grief.”
@@ -53908,7 +53908,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:24:1)
 
 
-**ואת תדבר אלינו**בנחת כקול משה ונוכל לשמעו.
+**ואת תדבר אלינו** בנחת כקול משה ונוכל לשמעו.
 
 
 ואת תדבר אלינו, “and you shall speak to us;” Moses’ voice, a voice familiar to them and not so overpowering, would be easier to bear, so that they could understand it better.
@@ -53919,7 +53919,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:26:1)
 
 
-**מי יתן והיה לבבם**אעפ״‎י שיש בידי לתת, דברה תורה כלשון בני אדם.
+**מי יתן והיה לבבם** אעפ״‎י שיש בידי לתת, דברה תורה כלשון בני אדם.
 
 
 מי יתן והיה לבבם , “Oh that they had such a heart, etc.;” even though it was within G-d’s power to grant the people such a heart, He preferred to use a syntax familiar to them.
@@ -53930,7 +53930,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:28:1)
 
 
-**ואתה פה עמד עמדי**שוב לעמוד עמדי.
+**ואתה פה עמד עמדי** שוב לעמוד עמדי.
 
 
 ואתה פה עמוד עמדי, “but as for you, stay here with Me!” G-d invites Moses to again spend time with Him by ascending the Mountain.
@@ -53941,7 +53941,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:28:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/5:28:2)
 
 
-**ועשו בארץ**וגו׳‎ הוא שנאמר למעלה ואותי צוה בעת ההיא ללמד לעשותכם בארץ וגו'.
+**ועשו בארץ** וגו׳‎ הוא שנאמר למעלה ואותי צוה בעת ההיא ללמד לעשותכם בארץ וגו'.
 
 
 ועשו בארץ, “in order that they will perform them in the land, etc.” Moses refers to what he had said in Deut. 4,14:, that the Lord had commanded him to teach the people His commandments.
@@ -53952,7 +53952,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:2:1)
 
 
-**אשר אנכי מצוך**כ״‎ף רפה.
+**אשר אנכי מצוך** כ״‎ף רפה.
 
 
 אשר אנכי מצוך, “which I am commanding you.” The letter ך at the end of the word מצוך, is “weak,” (does not have a dot in it).
@@ -53963,7 +53963,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:3:1)
 
 
-**ארץ זבת חלב ודבש**מקרא קצר, וה״‎ק **כאשר דבר ה׳‎ אלקי אבתיך**לתת **לך ארץ זבת**וגו'. דבר אחר חסר בי״‎ת דוגמת הנמצא בית ה׳‎ ועוד הרבה וה״‎ק כאשר תרבון מאד בארץ זבת חלב ודבש.
+**ארץ זבת חלב ודבש** מקרא קצר, וה״‎ק **כאשר דבר ה׳‎ אלקי אבתיך** לתת **לך ארץ זבת** וגו'. דבר אחר חסר בי״‎ת דוגמת הנמצא בית ה׳‎ ועוד הרבה וה״‎ק כאשר תרבון מאד בארץ זבת חלב ודבש.
 
 
 ארץ זבת חלב ודבש, “a land flowing with milk and honey.” This is an abbreviated sentence, and should read: כאשר דבר ה' אלוקי אבותיך לתת לך ארץ זבת חלב ודבש, “as the Lord the G-d of your father said to give you a land flowing with milk and honey.”An alternate interpretation: there is only a letter ב missing at the beginning of the word ארץ. We have other such examples such as in Kings II 12,11: 'הנמצא בית ה where we would have expected 'הנמצא ב בית ה, “which is in the Temple.” The author claims that there are numerous more such examples that he could quote. The sentence would conclude by saying that “as the Israelites would greatly multiply in the land is flowing with milk and honey.”
@@ -53974,7 +53974,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:4:1)
 
 
-**שמע ישראל**מצינו באגדה עי״‎ן של שמע תלויה לפי שהקב״‎ה ברא מעשיו בעי״‎ן עי״‎ן, כיצד ישראל אחד מע׳‎ שבאומות, האומות אחד בע׳‎ שבבהמות, בהמות אחד מע׳‎ שבעופות, עופות אחד מע׳‎ שבדגים, דגים אחד מע׳‎ שבשדים, שדים אחד משבעים שבמלאכים. והקב״‎ה מלך על כולם ועל זה יסד הפייט באזהרת ראשית ושמו מעולה למעלה משבעים.
+**שמע ישראל** מצינו באגדה עי״‎ן של שמע תלויה לפי שהקב״‎ה ברא מעשיו בעי״‎ן עי״‎ן, כיצד ישראל אחד מע׳‎ שבאומות, האומות אחד בע׳‎ שבבהמות, בהמות אחד מע׳‎ שבעופות, עופות אחד מע׳‎ שבדגים, דגים אחד מע׳‎ שבשדים, שדים אחד משבעים שבמלאכים. והקב״‎ה מלך על כולם ועל זה יסד הפייט באזהרת ראשית ושמו מעולה למעלה משבעים.
 
 
 שמע ישראל, “Hear O Israel!” we have an aggadic text according to which the letter ע in the word שמע is supposed to be “hanging”, i.e. not written directly on the line with the other letters in that word. The reason for this is supposed to be that G-d created the universe by using this letter. What is meant by this? Israel is one amongst 70 nations, the number of nations are one seventieth of the number of beasts that populate the earth. The number of fourlegged red blooded beasts on earth are one seventieth of the number of species of birds. The species of birds amount to one seventieth of the species of fish, which in turn are one seventieth of the number of different malignant forces, evil spirits, which in turn are one seventieth of the number of angels in heaven. The Lord G-d, presides over all of these creatures as the sole ruler. This is what the liturgist referred to when in his poem entitled ראשית. (No source provided)
@@ -53985,7 +53985,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:4:2)
 
 
-**שמע ישראל**וגו׳‎ שמע והבן לדבר זה ה׳‎ שהיה מאז מאין תחלה הוא ה׳‎ של עכשיו והוא ה׳‎ שיהא חי וקיים באין סוף ותכלה ובענין זה הוא **אחד,**כלומר יש בו לבדו אחדות כזה מה שלא היה ולא יהיה כן בשום דבר שבעולם. ד״‎א אי אפשר כאן אלא בשלש אזכרות מפני קטרוג של אומות העולם שאם אמר שמע ישראל ה׳‎ אחד, היו כל אומה ואומה אומרים על חרפותם על שלנו הוא אומר שהוא אחד, עכשיו שאנו אומרים אלקינו נודע שעל אלקי ישראל הוא מדבר שהוא עמם. ואם אמר ה׳‎ אלקינו אחד היו אומרים שאלקי ישראל אחד מן האלהים. וכ״‎ש אם אמר שמע ישראל אלקינו אחד.
+**שמע ישראל** וגו׳‎ שמע והבן לדבר זה ה׳‎ שהיה מאז מאין תחלה הוא ה׳‎ של עכשיו והוא ה׳‎ שיהא חי וקיים באין סוף ותכלה ובענין זה הוא **אחד,** כלומר יש בו לבדו אחדות כזה מה שלא היה ולא יהיה כן בשום דבר שבעולם. ד״‎א אי אפשר כאן אלא בשלש אזכרות מפני קטרוג של אומות העולם שאם אמר שמע ישראל ה׳‎ אחד, היו כל אומה ואומה אומרים על חרפותם על שלנו הוא אומר שהוא אחד, עכשיו שאנו אומרים אלקינו נודע שעל אלקי ישראל הוא מדבר שהוא עמם. ואם אמר ה׳‎ אלקינו אחד היו אומרים שאלקי ישראל אחד מן האלהים. וכ״‎ש אם אמר שמע ישראל אלקינו אחד.
 
 
 שמע ישראל וגו, you are to listen in order to understand that G-d in respect to the aggadah quoted He is One, and no one preceded Him. He will remain thus, as He is eternal, the same G-d that existed even prior to the dawn of the universe. In all respects He is אחד, one, i.e. unique, not part of a twosome or threesome. No such self sufficient Being exists in His universe. Neither is there ever going to be a Being comparable to Him. A different interpretation of this verse: all the nations have claimed this Being as their household god. Now that theJewish people have claimed Him as theirs, it has become known throughout the world that He is our G-d, seeing that He communicates with us directly. If the Torah instead of writing as it did, had only written: ה' אלוקינו אחד, “the Lord our G-d is unique,” this uniqueness would have been perceived as restricted to His nation Israel, just like they each worship their own national deity. They would have said so even more if the Torah had only written: שמע ישראל אלוקינו אחד, “hear Israel our G-d is One.”
@@ -53996,7 +53996,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:5:1)
 
 
-**בכל לבבך**פרש״‎י בשני יצריך פי׳‎ לבך לא מצי למקרי אלא חד אבל לבבך מצי למקרי לבביך שני לבבות.
+**בכל לבבך** פרש״‎י בשני יצריך פי׳‎ לבך לא מצי למקרי אלא חד אבל לבבך מצי למקרי לבביך שני לבבות.
 
 
 בכל לבבך, “with all your heart;” according to Rashi, the reason that the word is written with two successive letters ב is that G-d wishes to be loved even by our “evil urge,” not only by our urge to do good. After all, we each only have one heart so it should have been spelled .לבך
@@ -54007,7 +54007,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:5:2)
 
 
-**ובכל מאדך**לשון מאד, במאד מאד שים לבך ונפשך לאהבה אותו.
+**ובכל מאדך** לשון מאד, במאד מאד שים לבך ונפשך לאהבה אותו.
 
 
 ובכל מאדך. The word מאד always describes an intensity, extremity. Moses asks us to love G-d with the utmost intensity we are capable of.
@@ -54018,7 +54018,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:6:1)
 
 
-**והיו הדברים האלה**לפי שאמר למעלה ואהבת את ה׳‎ אלקיך ואיני יודע כיצד ת״‎ל, **והיו הדברים האלה, על לבבך**מתוך כך תהיה מכירו ואוהב אותו.
+**והיו הדברים האלה** לפי שאמר למעלה ואהבת את ה׳‎ אלקיך ואיני יודע כיצד ת״‎ל, **והיו הדברים האלה, על לבבך** מתוך כך תהיה מכירו ואוהב אותו.
 
 
 והיו הדברים האלה, “and these words.....shall remain”seeing that Moses had said previously that we should love G-d, and he had not added any adjective describing the kind of love he had in mind, he adds additional dimensions, primarily the fact that this should be a steadfast, constant feeling of love for Him. If it is, we will doubtless get to know Him better. (Sifri)
@@ -54029,7 +54029,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:8:1)
 
 
-**וקשרתם לאות על ידך**בכרך אחד ובקשר אחד אבל של ראש **והיו לטטפת בין עיניך**שמשמע ארבע כמו שפרש״‎י.
+**וקשרתם לאות על ידך** בכרך אחד ובקשר אחד אבל של ראש **והיו לטטפת בין עיניך** שמשמע ארבע כמו שפרש״‎י.
 
 
 וקשרתם לאות על ידך, “you are to bind them (these words) on your hand;” in a single wrapping and a single knot. On the other hand, the phylacteries to be worn on your head, will have the shape of טוטפות, “frontlets worn between your eyes on your forehead,” i.e. four separate sections, as explained by Rashi.
@@ -54040,7 +54040,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:8:2)
 
 
-**על ידך**בכמה מקומות נקרא שמאל יד.
+**על ידך** בכמה מקומות נקרא שמאל יד.
 
 
 על ידך, “on your hand;” all over your hand and arm. Your left hand is referred to as יד, when no adjective is added.
@@ -54051,7 +54051,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:9:1)
 
 
-**וכתבתם על מזזות ביתך ובשעריך**כדי שתזכרם בשעת ביאה ויציאה. **על מזזות**שומע אני שתי מזוזת ר׳‎ יצחק אומר הרי הוא אומר ונתנו על שתי המזוזת ועל המשקוף זה בנה אב כל מקום שנאמר מזוזת אינו אלא אחת עד שיפרוט לך הכתוב שתי המזוזות. **על מזזות**אמרו רבותינו נגד כתפות האדם בתחלת שליש העליון ולצד חוץ.
+**וכתבתם על מזזות ביתך ובשעריך** כדי שתזכרם בשעת ביאה ויציאה. **על מזזות** שומע אני שתי מזוזת ר׳‎ יצחק אומר הרי הוא אומר ונתנו על שתי המזוזת ועל המשקוף זה בנה אב כל מקום שנאמר מזוזת אינו אלא אחת עד שיפרוט לך הכתוב שתי המזוזות. **על מזזות** אמרו רבותינו נגד כתפות האדם בתחלת שליש העליון ולצד חוץ.
 
 
 וכתבתם על מזוזות ביתך ובשעריך, “you shall inscribe them on the doorposts of your house and of your gates.” This is so that you will remember the fact that the Lord your G-d is One and unique, both when you enter your house and when you leave it. Rabbi Yitzchok, in commenting on the words: “you shall affix it (some of the blood of the Passover lamb) to the two upright posts and the lintel of your house,” (Exodus 12,7) comments that from here we learn that every time the Torah uses the term מזוזות, it refers to either one of the side posts, except when the word is spelled with a second letter ו. (Talmud tractate Menachot folio 34) He views the two sideposts of the door as a simile for a human being’s two shoulders. The mezuzzah, i.e. the parchment scroll containing the text of the commandment, is to be affixed at the lower end of the upper third of that post, at shoulder height of a person of average height. It is affixed at an angle the upper part of it pointing toward the outside of the house.
@@ -54062,7 +54062,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:9:2)
 
 
-**על מזזות ביתך**על מזוזת ביאתך מאותו צד שאתה נכנס בו תחלה היינו מימין דכי עקר איניש כרעיה דימינה עקר ברישא.
+**על מזזות ביתך** על מזוזת ביאתך מאותו צד שאתה נכנס בו תחלה היינו מימין דכי עקר איניש כרעיה דימינה עקר ברישא.
 
 
 על מזוזות ביתך. The word ביתך, can also be a reminder of ביאתך, “where you enter.” It will be on the right side of the person entering the house, so that it matches the right foot with which one enters one’s house first. (Compare folio 34, of the tractate Menachot quoted before.
@@ -54073,7 +54073,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:9:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:9:3)
 
 
-**ובשעריך**דומיא ד**ביתך**מה ביתך מקום כבוד אף כל מקום כבוד פרט לבית לולין ורפת ובית התבן וכיוצא בהם.
+**ובשעריך** דומיא ד**ביתך** מה ביתך מקום כבוד אף כל מקום כבוד פרט לבית לולין ורפת ובית התבן וכיוצא בהם.
 
 
 ובשעריך, “and upon your gates.” This word is used as an alternate expression for “your house.” Just as your house is a status symbol, so the entrance to any part of your residence that is a status symbol requires to have a mezzuzah. This excludes the toilets, the bathroom, and other places which instead of being status symbols, are reminders of what we have in common with the lower forms of life, the animals. [When Moses was commanded to meet Pharaoh at the edge of the Nile, where he would excrete, unseen, as he made believe that being a deity he never had to excrete, G-d wanted to remind him that He was aware of this sham. (Exodus 7,15. Ed.]
@@ -54084,7 +54084,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:12:1)
 
 
-**מבית עבדים**פרש״‎י ממקום שהייתם שם עבדים, ואם תאמר הרי בפרשת יתרו גבי מבית עבדים פירש״‎י ולא עבדים לעבדים אלא י״‎ל דהכי קאמר התם או אינו אלא מבית עבדים שהייתם עבדים לעבדים כלומר לא הייתם עבדים לפרעה רק לעבדיו בלבד תלמוד לומר ויפדך מבית עבדים מיד פרעה אמור מעתה עבדים למלך היו ולא עבדים לעבדים ואעפ״‎כ הוציא אתכם מתחת ידו.
+**מבית עבדים** פרש״‎י ממקום שהייתם שם עבדים, ואם תאמר הרי בפרשת יתרו גבי מבית עבדים פירש״‎י ולא עבדים לעבדים אלא י״‎ל דהכי קאמר התם או אינו אלא מבית עבדים שהייתם עבדים לעבדים כלומר לא הייתם עבדים לפרעה רק לעבדיו בלבד תלמוד לומר ויפדך מבית עבדים מיד פרעה אמור מעתה עבדים למלך היו ולא עבדים לעבדים ואעפ״‎כ הוציא אתכם מתחת ידו.
 
 
 מבית עבדים, “out of the house of bondage.” Rashi comments on this unusual phrase [surely the Israelites had not only been liberated from a house, Ed.] that the word “house” here is to be understood as “any place containing Israelites as slaves.” If you were to point out that in Exodus 20,2 where the expression מבית עבדים occurs again, Rashi comments that while in Egypt the Jews were slaves of Pharaoh, not of every Egyptian householder. Or perhaps they were the slaves of ordinary Egyptians who were themselves slaves of Pharaoh. And then again, in Deuteronomy 7.8 we read, “He redeemed you out of the house of bondage, from the hand of Pharaoh king of Egypt.” This means that even though they were slaves of Pharaoh He redeemed them.
@@ -54095,7 +54095,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:13:1)
 
 
-**ובשמו תשבע**אינו אומר תשבע על משקל תשמע אלא **תשבע**הראה לכל שאתה מושבע בשמו כשישביעוך אחרים בשמו אל תעבור על השבועה לפי שהוא אדוניך.
+**ובשמו תשבע** אינו אומר תשבע על משקל תשמע אלא **תשבע** הראה לכל שאתה מושבע בשמו כשישביעוך אחרים בשמו אל תעבור על השבועה לפי שהוא אדוניך.
 
 
 ובשמו תשבע, “and (only) in His name may you pronounce any oaths.” Make sure that when you do swear, that everyone who hears you knows that you are using only His name. When others make you take an oath, do not violate that oath, as you have sworn in His name.
@@ -54106,7 +54106,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:16:1)
 
 
-**כאשר נסיתם במסה**הבי״‎ת נקודה בפת״‎ח שם מקום נזכר שאמרו בו היש ה׳‎ בקרבנו אם אין פירוש אם הוא בקרבנו נעבדנו.
+**כאשר נסיתם במסה** הבי״‎ת נקודה בפת״‎ח שם מקום נזכר שאמרו בו היש ה׳‎ בקרבנו אם אין פירוש אם הוא בקרבנו נעבדנו.
 
 
 כאשר נסיתם במסה, “as you have tried Him at Massah,” The letter ב in the word במסה, has the vowel patach under it, as Massah is the name of a place. At that place, the Israelites had questioned whether the Lord is in their midst or not (Exodus 17,7).
@@ -54117,7 +54117,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:17:1)
 
 
-**ועדתיו**אזהרותיו מצות לא תעשה.
+**ועדתיו** אזהרותיו מצות לא תעשה.
 
 
 ועדותיו, “and His testimonies.” This is a reference not to violate negative commandments.
@@ -54128,7 +54128,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:20:1)
 
 
-**[כי ישאלך בנך מחר**מחר זה לאחר זמן הוא].
+**[כי ישאלך בנך מחר** מחר זה לאחר זמן הוא].
 
 
 ###### Chizkuni, Deuteronomy 6:20:2
@@ -54136,7 +54136,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:20:2)
 
 
-**אשר צוה ה׳‎ אלקינו אתכם**בבן חכם הכתוב מדבר שמדקדק כל כך בטעם המצוות, ובמה שאמר **אתכם**לא הוציא עצמו מן הכלל דכיון שאמר **ה׳‎ אלקינו**קבל עליו עול מלכות שמים, ו**אתכם**דקאמר היינו משום שלא נולד בשעת הצווי, אבל האומר מה העבודה הזאת לכם ולא הזכיר שם שמים מוציא עצמו מן הכלל של העבודה דמשמע שאינה עליו.
+**אשר צוה ה׳‎ אלקינו אתכם** בבן חכם הכתוב מדבר שמדקדק כל כך בטעם המצוות, ובמה שאמר **אתכם** לא הוציא עצמו מן הכלל דכיון שאמר **ה׳‎ אלקינו** קבל עליו עול מלכות שמים, ו**אתכם** דקאמר היינו משום שלא נולד בשעת הצווי, אבל האומר מה העבודה הזאת לכם ולא הזכיר שם שמים מוציא עצמו מן הכלל של העבודה דמשמע שאינה עליו.
 
 
 אשר צוה ה׳ אלוקינו אתכם, “which the Lord our G-d commanded you.” When the Torah spoke of the questions raised by the intelligent son (according to the author of the Haggadah shel Pessach who identifies him by quoting our verse), he does so seeing that this son has understood that not all the 613 commandments belong to the same category, but he has subdivided them into the three categories: ,עדות חוקים, משפטים. When it appears at first glance as if he excludes himself, because he described the laws as being addressed to אתכם “to you,” as if he were to exclude himself, he hastens to say אלוקינו “our G-d,” to prevent anyone thinking that he excludes himself. Since he is a member of the second generation and had not personally heard the Ten Commandments at Mount Sinai, he in fact is to be commended for including himself, as he could have argued that he had not said נעשה ונשמע, “we will perform the laws as soon as we know what they are.” (Exodus 24.7) This is in stark contrast to the “wicked son” in Exodus 12,26, who characterizes the laws as applying only “to you,” thereby excluding himself.
@@ -54147,7 +54147,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:22:1)
 
 
-**לעינינו**ואנחנו עדים בדבר.
+**לעינינו** ואנחנו עדים בדבר.
 
 
 לעינינו, “before our eyes.” We are witnesses of this.
@@ -54158,7 +54158,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:24:1)
 
 
-**לטוב לנו כל הימים לחיתנו כהיום הזה**פי׳‎ נהיה אותם הנוחלים כל הימים שהם חיי העוה״‎ב. ודבר זה תשובה לסכלות ולחוסר דעת המינין ששואלים לישראל למה לא פי׳‎ משה בדבריו לישראל שיירשו גן עדן והבאת העולם הבא אם יקיימו התורה. תשובה לדבריהם הרי כאן בפירוש הזכיר שכר העולם הבא ומה שלא נדר להם בהרבה מקומות אלא הארץ ושלות העולם הזה היינו כדי להשמיעם דבר השוה לכל אנשים ולנשים ולטף לחכמים ולשאינם חכמים כדי להמשיך לבם ליראה וכמו כן מטעם זה לא הזהיר משה רבנו לישראל עונש גיהנם אם לא ישמרו מצות התורה אלא הזהירם עונש חי העולם הזה כמו שמפורש בפרשת בחוקותי ובפרשת תבא ובכמה מקומות אחרים.
+**לטוב לנו כל הימים לחיתנו כהיום הזה** פי׳‎ נהיה אותם הנוחלים כל הימים שהם חיי העוה״‎ב. ודבר זה תשובה לסכלות ולחוסר דעת המינין ששואלים לישראל למה לא פי׳‎ משה בדבריו לישראל שיירשו גן עדן והבאת העולם הבא אם יקיימו התורה. תשובה לדבריהם הרי כאן בפירוש הזכיר שכר העולם הבא ומה שלא נדר להם בהרבה מקומות אלא הארץ ושלות העולם הזה היינו כדי להשמיעם דבר השוה לכל אנשים ולנשים ולטף לחכמים ולשאינם חכמים כדי להמשיך לבם ליראה וכמו כן מטעם זה לא הזהיר משה רבנו לישראל עונש גיהנם אם לא ישמרו מצות התורה אלא הזהירם עונש חי העולם הזה כמו שמפורש בפרשת בחוקותי ובפרשת תבא ובכמה מקומות אחרים.
 
 
 לטוב לנו כל הימים לחיותנו כיום הזה, “for our good, always, and to keep us alive as of this day.” In other words, Moses gives the Torah’s answer that we will be the ones inheriting כל הימים, “all the days,” i.e. also in the world of the future. This verse is the answer to the ridiculous philosophy of the heretics who are asking the Israelites (sarcastically) “why did Moses never spell out that there is such a thing as an afterlife, something we call: עולם הבא?” The answer to their question has been spelled out in our verse. The fact that in many other instances Moses did not spell out that this afterlife is the reward for living a life of Torah observance, and he is more concerned with their observing the commandments while they are alive on this earth, is because Moses addresses every Jew, whether a grandfather or at the beginning of his adolescence. In other words, what he speaks about must be relevant to the nation as a whole. In this way he hopes to increase the awe in which each individual Jew relates to our G-d. For the same reason you have not heard him writing or speaking about gehinom, the domain reserved for the perpetual sinners, in which they are burned to a crisp, according to many other religions, and which will inspire them with dread of their god, not admiration and love, he warned them only about punishment in this life. (Compare the portions bechukotai, and ki tavo and a number of other places.)
@@ -54169,7 +54169,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/6:25:1)
 
 
-**וצדקה תהיה לנו**סרסהו וצדקה תהיה לנו לפני ה׳‎ אלקינו כי נשמור וגו׳‎ כלומר שכר גדול נקבל על כך. ד״‎א מוסב אכי ישאלך בנך מחר, אמור לו **וצדקה תהיה לנו**כלומר שכר גדול נקבל על זאת כדי להמשיך לבו ליראת שמים.
+**וצדקה תהיה לנו** סרסהו וצדקה תהיה לנו לפני ה׳‎ אלקינו כי נשמור וגו׳‎ כלומר שכר גדול נקבל על כך. ד״‎א מוסב אכי ישאלך בנך מחר, אמור לו **וצדקה תהיה לנו** כלומר שכר גדול נקבל על זאת כדי להמשיך לבו ליראת שמים.
 
 
 וצדקה תהיה לנו, “and it will be a righteousness for us, etc;” this verse has also not been spelled out completely; it should have read: 'וצדקה תהיה לנו לפני ה' אלוקינו כי נשמור וגו “and it will be a righteousness before the Lord our G-d, when we observe, etc.” in other words, Moses holds out the promises of a great reward for keeping the Torah. An alternate interpretation: this sentence is an appendage to the one that commenced with the question of the intelligent son in verse 20. Moses assures this son that there will be a great reward in store for him if he observes the various categories of commandments in the Torah about which he had enquired. This reward is the encouragement to diligently study and observe the Torah.
@@ -54180,7 +54180,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:3:1)
 
 
-**ולא תתחתן בם**עליו נאמר מן הגויים אשר אמר ה׳‎ וגו'.
+**ולא תתחתן בם** עליו נאמר מן הגויים אשר אמר ה׳‎ וגו'.
 
 
 לא תתחתן בם, “do not intermarry with them.” The nations referred to are the ones mentioned in Kings I 11,1.
@@ -54191,7 +54191,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:4:1)
 
 
-**כי יסיר**החותן **את בנך**חתנו **מאחרי** ויפתנו אחרי טעותו והוא יתפתה אחריו לפי שאין להם עול מצות, וכל שכן בתך שהיא כבושה תחת בנו.
+**כי יסיר** החותן **את בנך** חתנו **מאחרי** ויפתנו אחרי טעותו והוא יתפתה אחריו לפי שאין להם עול מצות, וכל שכן בתך שהיא כבושה תחת בנו.
 
 
 כי יסיר, “for he will turn away;” this is the son of a Canaanite marrying a Jewish girl, mentioned in verse three. The father of such a child will bring him up as a heathen, although legally, he is a Jew, his mother being Jewish. In the case of the child being a daughter, this will be even more so, as living as a heathen is so much easier for the children who do not have to observe all the commandments of the Jewish religion. (B’chor shor)
@@ -54202,7 +54202,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:7:1)
 
 
-**לא מרבכם מכל העמים**שבעה עממים הנזכרים למעלה,
+**לא מרבכם מכל העמים** שבעה עממים הנזכרים למעלה,
 
 
 לא מרובכם מכל העמים, “not because you were more numerous than all the other nations;” the “other” nations referred to here are the seven Canaanite tribes that will be replaced by the Israelites shortly.
@@ -54213,7 +54213,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:7:2)
 
 
-**כי אתם המעט**מכולם, אלא כי מאהבת ה׳‎ אתכם.
+**כי אתם המעט** מכולם, אלא כי מאהבת ה׳‎ אתכם.
 
 
 כי אתם המעט מכולם, “rather because you are the least numerous;” but it is because He loves you.
@@ -54224,7 +54224,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:9:1)
 
 
-**וידעת כי ה׳‎ אלקיך**וגו׳‎ מוסב למעלה מתוך שאתה רואה שהקב״‎ה שמר הבטחתו לאבותינו יכול אחר להבין ולדעת כי הוא **הנאמן שמר הברית והחסד**וגו'.
+**וידעת כי ה׳‎ אלקיך** וגו׳‎ מוסב למעלה מתוך שאתה רואה שהקב״‎ה שמר הבטחתו לאבותינו יכול אחר להבין ולדעת כי הוא **הנאמן שמר הברית והחסד** וגו'.
 
 
 וידעת כי ה' אלוקין־, “for you know that He is the Lord your G-d;” this is a continuation of the two previous verses. The reason why you are so certain that Hashem is the Lord your G-d is because you are aware of what He has done for your ancestors commencing with Avraham. He has faithfully kept all the promises He has given them. (B’chor shor)
@@ -54235,7 +54235,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:9:2)
 
 
-**לאלף דור**למה נאמר שלא תאמר כיון שלא מרובכם חשק ה׳‎ אתכם כי אם מאהבתו ומשמרו את השבועה מה לנו לעמול לקיים מצותיו הוא זקוק לקיים שבועתו לכך נאמר **לאלף דור**כלומר ימתין אלף דור קודם, שלא ימצא דור כשר לקבל הברית והחסד עבור האבות שנשבע להם.
+**לאלף דור** למה נאמר שלא תאמר כיון שלא מרובכם חשק ה׳‎ אתכם כי אם מאהבתו ומשמרו את השבועה מה לנו לעמול לקיים מצותיו הוא זקוק לקיים שבועתו לכך נאמר **לאלף דור** כלומר ימתין אלף דור קודם, שלא ימצא דור כשר לקבל הברית והחסד עבור האבות שנשבע להם.
 
 
 לאלף דור, “for up to a thousand generations.” Why did these words have to be added? Having told you that G-d loves you, you might think that you do not have to bother to keep all the commandments of His Torah, seeing that G-d is obligated to keep His oath to our forefathers, regardless. G-d is willing to wait with keeping His promises for as long as a thousand generations, if in the interval no generation had proved worthy of what He had promised to the forefathers.
@@ -54246,7 +54246,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:9:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:9:3)
 
 
-**שמר הברית**לשון המתנה כמו ואביו שמר את הדבר.
+**שמר הברית** לשון המתנה כמו ואביו שמר את הדבר.
 
 
 שומר הברית, “He keeps His covenant;” the word שומר here means: “waiting in anticipation,” as it did in Genesis 37,11 where Yaakov was described as awaiting fulfillment of Joseph’s dream with the words: ואביו שמר את הדבר, “and his father remained in expectation of what would happen.”
@@ -54257,7 +54257,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:10:1)
 
 
-**ומשלם לשנאיו אל פניו**בחייו נפרע ממנו בעונותיו.
+**ומשלם לשנאיו אל פניו** בחייו נפרע ממנו בעונותיו.
 
 
 ומשלם לשונאיו אל פניו, “and He repays them that hate Him to his face.” He punishes such people for their sins during their lifetime.
@@ -54268,7 +54268,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:10:2)
 
 
-**אל פניו ישלם לו**ואינו נפרע מבניו כשאינם אוחזין מעשיו בידם כדכתיב ביחזקאל הוא לא ימות בעון אביו וגו'.
+**אל פניו ישלם לו** ואינו נפרע מבניו כשאינם אוחזין מעשיו בידם כדכתיב ביחזקאל הוא לא ימות בעון אביו וגו'.
 
 
 אל פניו ישלם לו, “He pays him in his lifetime,” instead of waiting to punish his children if they continue in their father’s way. If they do not do so, (continue to sin) they will not be burdened with the sins of their fathers. This is spelled out clearly in Ezekiel 18,17: והוא לא ימות בעדן אביו, “but he will not die on account of the sin of his father.”
@@ -54279,7 +54279,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:11:1)
 
 
-**ושמרתם את המצוה**כנגד שהוא שומר הברית והחסד. **שלימא סידרא דפרשת ואתחנן**
+**ושמרתם את המצוה** כנגד שהוא שומר הברית והחסד. **שלימא סידרא דפרשת ואתחנן**
 
 
 ושמרתם את המצוה, “You shall therefore keep the commandment;” your observing His commandments will be appropriate as a repayment for G-d keeping His promises to the forefathers.”
@@ -54290,7 +54290,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:12:1)
 
 
-**והיה עקב תשמעון**בשביל שתשמעון את המשפטים וגו'. **ושמר ה׳‎ לך את הברית ואת החסד**וגו'. שלדור כשר הוא שומר הבטחת חסד האבות כמו שפי׳‎ למעלה. ואם לא תשמור מצותיו לא ישמור לך החסד אלא לדור אחר כשר ישמרנו.
+**והיה עקב תשמעון** בשביל שתשמעון את המשפטים וגו'. **ושמר ה׳‎ לך את הברית ואת החסד** וגו'. שלדור כשר הוא שומר הבטחת חסד האבות כמו שפי׳‎ למעלה. ואם לא תשמור מצותיו לא ישמור לך החסד אלא לדור אחר כשר ישמרנו.
 
 
 והיה עקב משמעון, “it shall come to pass as a result of your hearkening, etc;” Moses tells the people that on account of their observing the laws of the Torah the blessings following will be bestowed upon them collectively. On the other hand, if you do not observe His commandments He will not fulfill the terms of His covenant until the following generation.
@@ -54301,7 +54301,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:20:1)
 
 
-**הצרעה**י״‎מ חולי בגוף כמין צרעת.
+**הצרעה** י״‎מ חולי בגוף כמין צרעת.
 
 
 הצרעה, “the hornet;” according to some interpretations this is a type of disease similar to tzoraat, afflicting the body. (Ibn Ezra)
@@ -54312,7 +54312,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:22:1)
 
 
-**[הגוים האל מפניך**חוץ ממראית פניך].
+**[הגוים האל מפניך** חוץ ממראית פניך].
 
 
 ###### Chizkuni, Deuteronomy 7:22:2
@@ -54320,7 +54320,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:22:2)
 
 
-**לא תוכל כלתם מהר**יכול אתה אלא אין תקנתך לכלותם מהר **פן תרבה עליך חית השדה.**
+**לא תוכל כלתם מהר** יכול אתה אלא אין תקנתך לכלותם מהר **פן תרבה עליך חית השדה.**
 
 
 לא תוכל כלותם מהר, “you will not be able to destroy them quickly;” the word תוכל is not to be understood as an inability on your part. It will not be in your interest to do so, as you would create a vacuum of not enough people in the land, that would encourage invasion by free roaming beasts.
@@ -54331,7 +54331,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:25:1)
 
 
-**תשרפון באש**שהרי לבטל על ידי כנעני אי אפשר לפי שבשעה שאמרו אלה אלהיך ישראל אוו לאלוהות הרבה וכל העבודת כוכבים שהיו בארץ כנען משל ישראל הם שהרי הארץ מוחזקת להם ועבודת כוכבים של ישראל אין לה ביטול עולמית אלא שריפה או שוחק וזורה לרוח.
+**תשרפון באש** שהרי לבטל על ידי כנעני אי אפשר לפי שבשעה שאמרו אלה אלהיך ישראל אוו לאלוהות הרבה וכל העבודת כוכבים שהיו בארץ כנען משל ישראל הם שהרי הארץ מוחזקת להם ועבודת כוכבים של ישראל אין לה ביטול עולמית אלא שריפה או שוחק וזורה לרוח.
 
 
 תשרפון באש, “you are to burn them by fire.” When the Israelites, after seeing the golden calf, addressed it with the words: “these are your deities (pl) Israel!” all types of idolatries were included in that declaration, and there is a rule that the only way an idolatry practiced by a Jew can be nullified is by destroying the idol by burning it. (Compare Talmud tractate Menachot folio 53) The only other way is to reduce it to dust and throw the dust to the winds.
@@ -54342,7 +54342,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:25:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:25:2)
 
 
-**פן תוקש בו**לפי שפעמים תהיה מקיימה בשביל הכסף והזהב ומטעם זה לא תביא תועבה אל ביתך פן תכשל בה ותהיה לחרם.
+**פן תוקש בו** לפי שפעמים תהיה מקיימה בשביל הכסף והזהב ומטעם זה לא תביא תועבה אל ביתך פן תכשל בה ותהיה לחרם.
 
 
 פן מוקש בו, “lest you be ensnared by it.” Sometimes one hesitates to destroy such images completely as one does not wish to destroy the value of the gold or silver that was part of it. Moses warns that by harbouring any part of it you are inviting disaster to befall your home and family.
@@ -54353,7 +54353,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/7:26:1)
 
 
-**שקץ תשקצנו**הכסף והזהב.
+**שקץ תשקצנו** הכסף והזהב.
 
 
 שקץ תשקצנו, “you are to treat it as if it were an abomination (regardless of its market value). The reference is to residual gold and silver of such deities even after they have been dismantled.
@@ -54364,7 +54364,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:1:1)
 
 
-**כל המצוה**אלא תחמוד קאי ואלא מאי.
+**כל המצוה** אלא תחמוד קאי ואלא מאי.
 
 
 כל המצוה, ”Every commandment,” Moses refers especially to the commandment not to covet the gold of the idolatries mentioned in verse 25 of the previous chapter.
@@ -54375,7 +54375,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:1)
 
 
-**וזכרת את כל הדרך**אם יאמר לך יצרך לחמוד כסף וזהב שעליהם בטח ביוצרך **וזכרת את כל הדרך אשר הוליכך**ולא הוצרכת לכסף ולזהב.
+**וזכרת את כל הדרך** אם יאמר לך יצרך לחמוד כסף וזהב שעליהם בטח ביוצרך **וזכרת את כל הדרך אשר הוליכך** ולא הוצרכת לכסף ולזהב.
 
 
 וזכרת את כל הדרך, “you will remember the whole trek;” if your heart urges you to covet the gold and silver which are part of the idols of these nations, I remind you of the last 40 years in the desert when you had no need for, nor even use for gold and silver;
@@ -54386,7 +54386,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:2)
 
 
-**[במדבר**זה המדבר הגדול והנורא שמתחיל באיתם ובא ומגיע עד ארץ מואב].
+**[במדבר** זה המדבר הגדול והנורא שמתחיל באיתם ובא ומגיע עד ארץ מואב].
 
 
 ###### Chizkuni, Deuteronomy 8:2:3
@@ -54394,7 +54394,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:3)
 
 
-**למען ענתך**כדי לנסותך אם תתרעם.
+**למען ענתך** כדי לנסותך אם תתרעם.
 
 
 למען ענותך, “in order to test you to see if you would revolt.
@@ -54405,7 +54405,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:2:4)
 
 
-**התשמר מצותו אם לא**אין נסיון גבי הקב״‎ה שהרי הכל גלוי לפניו אלא נסהו לפני מדת הדין ומדת הרחמים כמו שפי׳‎ בפרשת בשלח.
+**התשמר מצותו אם לא** אין נסיון גבי הקב״‎ה שהרי הכל גלוי לפניו אלא נסהו לפני מדת הדין ומדת הרחמים כמו שפי׳‎ בפרשת בשלח.
 
 
 התשמור מצותיו אם לא “if you would observe His commandments or not.” Actually the term נסיין in the sense of a “test,” that could be passed or failed, does not exist in G-d’s vocabulary, seeing that He knows the result of the “test” in advance, being omniscient. G-d employs such “tests” in order to demonstrate to the attribute of justice as well as to the attribute of mercy the true nature of the Jewish people, as I have explained in my commentary on Exodus 16,4.
@@ -54416,7 +54416,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:3:1)
 
 
-**ויענך**בדרך כדכתיב ענה בדרך כחי.
+**ויענך** בדרך כדכתיב ענה בדרך כחי.
 
 
 ויענך “He afflicted you,” on the way, as in Psalms 102,24: ענה בדרך כחי, “He drained my strength while I was on the way.”
@@ -54427,7 +54427,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:3:2)
 
 
-**וירעבך**שלא נתן לך מן אלא דבר יום ביומו וזהו **וירעבך**שאינו דומה מי שיש לו פת בסלו למי שאין לו פת בסלו. ד״‎א **וירעבך**שאם הוריד לך מן בעוד שהיית שבע מן הצידה שהיתה בידך שהוצאת ממצרים לא היית משגיח עליו אפי׳‎ לטועמו שלא היית מניח לחם שהיית רגיל בו בשביל **מן אשר לא ידעת ולא ידעון אבתיך**ולכך הרעיבך.
+**וירעבך** שלא נתן לך מן אלא דבר יום ביומו וזהו **וירעבך** שאינו דומה מי שיש לו פת בסלו למי שאין לו פת בסלו. ד״‎א **וירעבך** שאם הוריד לך מן בעוד שהיית שבע מן הצידה שהיתה בידך שהוצאת ממצרים לא היית משגיח עליו אפי׳‎ לטועמו שלא היית מניח לחם שהיית רגיל בו בשביל **מן אשר לא ידעת ולא ידעון אבתיך** ולכך הרעיבך.
 
 
 וירעבך, “He starved you;” by not giving you more manna than enough for one day at a time. We have a principle that it is not possible to compare the state of mind of people who have a supply of food in their travel bag with those who, even though not hungry, do not have such a supply to fall back on.(Talmud, tractate Yuma folio 74) An alternate interpretation of the last phrase: וירעיבך, if G-d would have provided you with manna while you still had supplies of regular food which you took out of Egypt with you, you would not even have bothered to taste it in order to see if you liked it. This is why He waited until you were hungry, after having exhausted your supplies. You then had no option but to eat what G-d had provided for you. Seeing that this was something totally unknown to you or to your forefathers, G-d had to “starve” you in order to have you accept His food. [We know how often the people treated the manna as something lacking substance, and they even dubbed it as לחם הקלקל,” (Numbers 21,5). Ed,]
@@ -54438,7 +54438,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:4:1)
 
 
-**שמלתך לא בלתה**אלא תחמוד קאי וזכרת את כל הדרך שהספיק לך הקב״‎ה כל מחסורך בארץ מדבר ולא חסרת דבר ומה אם במדבר כלכל אותך ביישוב לא כל שכן.
+**שמלתך לא בלתה** אלא תחמוד קאי וזכרת את כל הדרך שהספיק לך הקב״‎ה כל מחסורך בארץ מדבר ולא חסרת דבר ומה אם במדבר כלכל אותך ביישוב לא כל שכן.
 
 
 שמלתך לא בלתה, “your garments did not wear out;” this is relevant to chapter 7 verse 25, where matters you should not covet have been discussed. Although you have travelled a long distance in the desert, for almost forty years, G-d has made certain that your clothing did not need replacing. When you observe G-d’s commandments, you will not need all the things that ordinary people require in order to live on this earth comfortably. If He was able to look after you in an uninhabitable desert, how much more so can He look after you in habitable areas of the earth.
@@ -54449,7 +54449,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:5:1)
 
 
-**ה׳‎ אלקיך מיסרך**שלא הושיט לך מזון לכמה ימים בפעם אחת פן תמרוד בו אלא מזון לפרנסת היום כדי שיהו עיניך תמיד תלויות בו.
+**ה׳‎ אלקיך מיסרך** שלא הושיט לך מזון לכמה ימים בפעם אחת פן תמרוד בו אלא מזון לפרנסת היום כדי שיהו עיניך תמיד תלויות בו.
 
 
 ה' אלוקיך מיסרך, “the Lord your G-d chastens you. By not providing you with a food supply sufficient for a week or even longer, so that you will be afraid to rebel against Him for fear He might withhold your food, He has succeeded in making you a chastened nation.” Only the feeling that one can exist independently of G-d results in one’s rebelling against the Torah laws. He has taught you to be dependent on His largesse daily.
@@ -54460,7 +54460,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:7:1)
 
 
-**כי ה׳‎ אלקיך מביאך**וגו׳‎ ושמא מחמת רוב שפע טובה שבה תחטאו.
+**כי ה׳‎ אלקיך מביאך** וגו׳‎ ושמא מחמת רוב שפע טובה שבה תחטאו.
 
 
 כי ה׳ אלוקיך מביאך, “for the Lord your G-d is about to bring you to a good land;” seeing it provides your needs in abundance, there is a danger that you might forget Him and imagine that you can manage on your own.
@@ -54471,7 +54471,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:7:2)
 
 
-**יצאים בבקעה ובהר**ובכך אין בני ההר צריכין לירד לבקעה ואין בני הבקעה צריכין לעלות להר למים.
+**יצאים בבקעה ובהר** ובכך אין בני ההר צריכין לירד לבקעה ואין בני הבקעה צריכין לעלות להר למים.
 
 
 יוצאים בבקעה ובהר, “springing forth both in the valleys and in the mountainous regions.” This makes it unnecessary for the people dwelling in the mountainous regions to have to descend to the valleys in order to secure their needs, i.e. their water supply.
@@ -54482,7 +54482,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:9:1)
 
 
-**לא תחסר כל בה**כל הגדל בה אינו גדל בחסרון אלא בשפע.
+**לא תחסר כל בה** כל הגדל בה אינו גדל בחסרון אלא בשפע.
 
 
 לא תחסר כל בה, “you shall not lack for anything in it.” Whatever grows in that land will grow in abundance.
@@ -54493,7 +54493,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:1)
 
 
-**ואכלת ושבעת**וגו׳‎ מכאן אנו אומרין שלש ברכות בברכת המזון. **ואכלת ושבעת וברכת**שמברכין על האכילה, זו היא ברכת הזן. **וברכת את ה׳‎ אלקיך**לרבות בעל הבית.
+**ואכלת ושבעת** וגו׳‎ מכאן אנו אומרין שלש ברכות בברכת המזון. **ואכלת ושבעת וברכת** שמברכין על האכילה, זו היא ברכת הזן. **וברכת את ה׳‎ אלקיך** לרבות בעל הבית.
 
 
 ואכלת ושבעת וגו׳, “you will eat and be satisfied;” this verse is the one from which the sages derived the first three blessings in the prayer known as ברכת המזון, saying grace after meals. The three pertinent words are: ואכלת ושבעת וברכת “when you have eaten and been satisfied you are to say grace.” The first blessing concludes with the words: הזן את הכל. “He Who gives food to all.” The word את in the line: את ה׳ אלוקיך; this is a reference to the owner of the house in which you have consumed this food, i.e. your host.
@@ -54504,7 +54504,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:2)
 
 
-**על הארץ**זו היא ברכת הארץ נודה לך ה׳‎ א'.
+**על הארץ** זו היא ברכת הארץ נודה לך ה׳‎ א'.
 
 
 על הארץ, “for the land; this is a reference to the paragraph in our grace which commences with the words: נודה לך, “let us give thanks to You.”
@@ -54515,7 +54515,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:3)
 
 
-**הטבה אשר נתן לך**זו היא ברכת בונה ירושלים כדכתיב ההר הטוב הזה והלבנון. השתא אחר אכילה כשהוא שבע ונפשו קצה באוכל צריך לברך, מתחלה כשהוא רעב ותאב ושמח על האכילה לכ״‎ש שצריך לברך ברכת המוציא.
+**הטבה אשר נתן לך** זו היא ברכת בונה ירושלים כדכתיב ההר הטוב הזה והלבנון. השתא אחר אכילה כשהוא שבע ונפשו קצה באוכל צריך לברך, מתחלה כשהוא רעב ותאב ושמח על האכילה לכ״‎ש שצריך לברך ברכת המוציא.
 
 
 הטובה אשר נתן לך, “the good one that He gave to you.” This is a reference to the third paragraph in which we ask G-d to rebuild Jerusalem, compare Talmud tractate Sotah folio 5. After a person has sated himself, and is revolted by seeing more food, he is obligated to pronounce these benedictions. If this is so, it follows automatically, without having to be spelled out, that when he is hungry and sits down to a meal that he will bless the Lord Who has provided it directly or indirectly. He does so by reciting the blessing concluding with the words: המוציא לחם מן הארץ, “Who has caused the earth to produce “bread,” i.e. food.
@@ -54526,7 +54526,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:10:4)
 
 
-**ואכלת ושבעת וברכת**כאן רמז לשלשה שצריכין לזמן ואכלת חד ושבעת תרי וברכת שלישי.
+**ואכלת ושבעת וברכת** כאן רמז לשלשה שצריכין לזמן ואכלת חד ושבעת תרי וברכת שלישי.
 
 
 ואכלת ושבעת וברכת, “these words are also a hint that when three people share a meal, they add an additional blessing to Hashem, זימון.
@@ -54537,7 +54537,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/8:14:1)
 
 
-**ורם לבבך ושכחת**וכתיב לעיל השמר לך פן תשכח אזהרה מכאן לגסי הרוח.
+**ורם לבבך ושכחת** וכתיב לעיל השמר לך פן תשכח אזהרה מכאן לגסי הרוח.
 
 
 ורם לבבך ושכחת, “and your heart feels superior, as a result of which you will forget” (the Lord and His largesse). Moses had warned against such a phenomenon already in verse 11. The phenomenon of becoming haughty is tragically all too common.
@@ -54548,7 +54548,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:1:1)
 
 
-**אתה עבר היום**לזמן אחר. ד״‎א חשוב כאילו **אתה עבר היום.**
+**אתה עבר היום** לזמן אחר. ד״‎א חשוב כאילו **אתה עבר היום.**
 
 
 אתה עובר היום, “you are crossing this day;” this is not to be understood literally, but means: “in the immediate future.”An alternate interpretation of these words: “you are being considered as if crossing the Jordan already on this day.”
@@ -54559,7 +54559,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:4:1)
 
 
-**[מורישם מפניך**חוץ ממראית פניך].
+**[מורישם מפניך** חוץ ממראית פניך].
 
 
 ###### Chizkuni, Deuteronomy 9:7:1
@@ -54567,7 +54567,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:7:1)
 
 
-**אשר הקצפת במדבר**אחר שנסעו מחורב.
+**אשר הקצפת במדבר** אחר שנסעו מחורב.
 
 
 אשר הקצפת במדבר, “how you made the Lord your G-d angry in the desert;” this occurred already immediately after the people had broken camp after over 11 months at Mount Sinai. (Ibn Ezra)
@@ -54578,7 +54578,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:9:1)
 
 
-**בעלתי ההרה**ביום אחד בשבת שבעה בסיון.
+**בעלתי ההרה** ביום אחד בשבת שבעה בסיון.
 
 
 בעלותי ההרה, “while I ascended the Mountain.” This occurred on the first day of the week, the seventh day of the month of Sivan. [That is, Moses ascended Mount Sinai on the day following the Revelation which was on the Sabbath, the sixth of Sivan. Ed.]
@@ -54589,7 +54589,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:9:2)
 
 
-**ואשב בהר ארבעים יום וארבעים לילה**מעלות השחר של יום אחד בשבת שבעה בסיון עד עלות השחר של יום שישי בשבת שבעה בתמוז.
+**ואשב בהר ארבעים יום וארבעים לילה** מעלות השחר של יום אחד בשבת שבעה בסיון עד עלות השחר של יום שישי בשבת שבעה בתמוז.
 
 
 ואשב בהר ארבעים וארבעים לילה, “I remained on the mountain for forty days and forty nights. This was from the day after the Sabbath of the revelation until dawn of the Friday on the 17th day of Sivan.
@@ -54600,7 +54600,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:11:1)
 
 
-**ויהי מקץ ארבעים יום וארבעים לילה**שכלו בעלות השחר של יום ששי בשבת י״‎ז בתמוז.
+**ויהי מקץ ארבעים יום וארבעים לילה** שכלו בעלות השחר של יום ששי בשבת י״‎ז בתמוז.
 
 
 ויהי מקץ ארבעים יום וארבעים לילה, “it was at the end of forty days and forty nights;” these forty nights had expired at dawn on the Friday of the seventeenth day in Sivan.
@@ -54611,7 +54611,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:15:1)
 
 
-**ואפן וארד מן ההר**באותו יום עצמו י״‎ז בתמוז.
+**ואפן וארד מן ההר** באותו יום עצמו י״‎ז בתמוז.
 
 
 ואפן וארד מן ההר, I turned around and descended from the Mountain,” on the same day, the seventeenth day in Tammuz.
@@ -54622,7 +54622,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:17:1)
 
 
-**ואשברם לעיניכם**שלא לחייבכם שהרי כתיב לא יהיה לך אלהים אחרים על פני ואתם עשיתם את העגל.
+**ואשברם לעיניכם** שלא לחייבכם שהרי כתיב לא יהיה לך אלהים אחרים על פני ואתם עשיתם את העגל.
 
 
 ואשברם לעיניכם, “I smashed them in front of your eyes.” I did this in order not to make you guilty of transgressing the law written thereon. It was written on them that you are not to have other deities, and you had made a golden calf for yourselves.!”.
@@ -54633,7 +54633,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:18:1)
 
 
-**ואתנפל לפני ה׳‎ כראשנה ארבעים יום וארבעים לילה**מה שפירש״‎י כאן ויאמר למשה סלחתי כדברך, אינו הכתוב שכתב בפרשת שלח על המרגלים ויאמר ה׳‎ סלחתי כדברך אלא הוא לשונו של רש״‎י. דהא קים לן בי״‎ז בתמוז תיכף ליצ״‎מ נעשה העגל והמרגלים לא נשתלחו עד בכ״‎ט בסיון של אחר כן.
+**ואתנפל לפני ה׳‎ כראשנה ארבעים יום וארבעים לילה** מה שפירש״‎י כאן ויאמר למשה סלחתי כדברך, אינו הכתוב שכתב בפרשת שלח על המרגלים ויאמר ה׳‎ סלחתי כדברך אלא הוא לשונו של רש״‎י. דהא קים לן בי״‎ז בתמוז תיכף ליצ״‎מ נעשה העגל והמרגלים לא נשתלחו עד בכ״‎ט בסיון של אחר כן.
 
 
 ואתנפל לפני ה' כראשונה ארבעים יום וארבעים לילה. I prostrated myself before the Lord, as previously, for forty days and forty nights. This verse does not refer to Rashi’s commentary here that G-d responded to Moses with the words: סלחתי כדברך, “I have forgiven, in accordance with your words.” This phrase occurs in Scriptures only once, after the Sin of the Spies and the subsequent rebellion of the people. But the verse here alludes to Moses’ second period of isolation to obtain forgiveness after the sin of the golden calf.(Exodus 32,30.) That quote is Rashi’s own words, for on the seventeenth of Tammus during the first year of the Exodus Moses returned up to the Mountain in order to obtain forgiveness for the sin of the golden calf. The spies had not been dispatched until the twenty ninth day of Sivan in the second year of their wanderings.
@@ -54644,7 +54644,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:18:2)
 
 
-**כראשנה**לא קאי הוא אואתנפל שהרי עדיין לא בקש עליהם רחמים על העגל אל קאי הוא אארבעים יום וארבעים לילה. כלומר עמדתי בהר **ארבעים יום וארבעים לילה**בלא אכילה ושתיה כמו שעשיתי פעם ראשונה. וארבעים יום הללו התחילו מתחלת ליל שביעי בשבת י״‎ח תמוז עד תחלת ליל חמישי בשבת כ״‎ט באב, ובמ׳‎ יום הללו לא עלה בהר אלא נתפלל באהלו שנטה לו מחוץ למחנה כמו שפי׳‎ בפרשת תשא.
+**כראשנה** לא קאי הוא אואתנפל שהרי עדיין לא בקש עליהם רחמים על העגל אל קאי הוא אארבעים יום וארבעים לילה. כלומר עמדתי בהר **ארבעים יום וארבעים לילה** בלא אכילה ושתיה כמו שעשיתי פעם ראשונה. וארבעים יום הללו התחילו מתחלת ליל שביעי בשבת י״‎ח תמוז עד תחלת ליל חמישי בשבת כ״‎ט באב, ובמ׳‎ יום הללו לא עלה בהר אלא נתפלל באהלו שנטה לו מחוץ למחנה כמו שפי׳‎ בפרשת תשא.
 
 
 כראשונה, “as originally;” this word does not refer to the word: “I prostrated myself;” it could not have done, as he had not previously asked G-d to forgive the sin of the golden calf. It simply refers to a period of forty days and forty nights. Moses makes the point that he had had to stay on the Mountain without food or drink twice on two separate occasions. This had occurred the first time when he had ascended the Mountain of the seventh day of Sivan in order to obtain the first set of commandments. The second 40-day period to secure the forgiveness for the sin of the golden calf commenced on the eighteenth day of Tammus, and he returned at the beginning of the twenty ninth day of the month of Av. During those 40 days he did not ascend the mountain but prayed in his own tent, the one he had erected outside the camp, [as G-d had made Himself inaccessible to prayer inside the confines of the camp, as I have explained in my commentary on Exodus 32,11].
@@ -54655,7 +54655,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:19:1)
 
 
-**גם בפעם ההיא**שהרי כבר נתפלל עליהם בים ובמרה ובמסה.
+**גם בפעם ההיא** שהרי כבר נתפלל עליהם בים ובמרה ובמסה.
 
 
 גם בפעם ההיא, “also on that occasion.” He had already prayed for them at the sea of reeds, (Exodus 14,15) at Marah (15,25) and at Massah.(Exodus 17,4)
@@ -54666,7 +54666,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:21:1)
 
 
-**ואת חטאתכם**העגל והוא חטאת.
+**ואת חטאתכם** העגל והוא חטאת.
 
 
 ואת חטאתכם, “and your sin;” the golden calf (IbnEzra)
@@ -54677,7 +54677,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:21:2)
 
 
-**דק לעפר**הלמ״‎ד נקודה בשו״‎א.
+**דק לעפר** הלמ״‎ד נקודה בשו״‎א.
 
 
 דק לעפר, fine as dust; the letter ל in this word has a semivowel, sh’va na.
@@ -54688,7 +54688,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:22:1)
 
 
-**ובתבערה**הוא קברות התאוה. **ובמסה**הוא רפידים, אלא קורא אותם על שם המאורע כדי להוכיחם. ולפי שיש לו לקברות התאוה שני שמות על שם המאורע הזכירו בשניהם.
+**ובתבערה** הוא קברות התאוה. **ובמסה** הוא רפידים, אלא קורא אותם על שם המאורע כדי להוכיחם. ולפי שיש לו לקברות התאוה שני שמות על שם המאורע הזכירו בשניהם.
 
 
 ובתבערה and at Taveyrah; this is a reference to Taveyrah, also known as kivrat hataavah, the burial ground of the greedy ones, where thousands had died for eating too much meat for too long. (Numbers 11,3.) Seeing that this place had two names, Moses mentions both of them.
@@ -54699,7 +54699,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:25:1)
 
 
-**ואתנפל לפני ה׳‎**פרש״‎י אלו הן עצמן האמורים למעלה וכו׳‎ וראיה לדבר שכתוב בהם **את ארבעים היום ואת ארבעים הלילה**כלומר אותם הנזכרים למעלה.
+**ואתנפל לפני ה׳‎** פרש״‎י אלו הן עצמן האמורים למעלה וכו׳‎ וראיה לדבר שכתוב בהם **את ארבעים היום ואת ארבעים הלילה** כלומר אותם הנזכרים למעלה.
 
 
 ואתנפל לפני ה, “I threw myself down before the Lord;” according to Rashi, these are the same forty days of which Moses had spoken already in verse 18. His proof is that he himself wrote: “the forty days and nights,” i.e. the ones referred to already.
@@ -54710,7 +54710,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:26:1)
 
 
-**ואמר ה׳‎**באל״‎ף דל״‎ת.
+**ואמר ה׳‎** באל״‎ף דל״‎ת.
 
 
 ואמר ה, Moses uses G-d’s attribute spelled with the letters aleph dalet.
@@ -54721,7 +54721,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:27:1)
 
 
-**אל קשי העם הזה**הקו״‎ף נקודה בשו״‎א.
+**אל קשי העם הזה** הקו״‎ף נקודה בשו״‎א.
 
 
 אל קשי העם הזה, ”to the stubbornness of this people.” The letter ק in the word קשי, has the semi vowel sh’va na.
@@ -54732,7 +54732,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/9:28:1)
 
 
-**ומשנאתו אותם**וי״‎ו זה במקום או כמו מן הכשבים ומן העזים, ומקלל אביו ואמו, ומכה אביו ואמו, וכן הרבה. וכן כאן פי׳‎ או משנאתו אותם פתה אותם בדברים והוציאם להמיתם.
+**ומשנאתו אותם** וי״‎ו זה במקום או כמו מן הכשבים ומן העזים, ומקלל אביו ואמו, ומכה אביו ואמו, וכן הרבה. וכן כאן פי׳‎ או משנאתו אותם פתה אותם בדברים והוציאם להמיתם.
 
 
 ומשנאתו אותם, “or because of His hatred for them;” the letter ו at the beginning of the word ומשנאתו is to be understood as if the Torah had written: או, “or.” We have numerous occasions where the letter ו means “or,” for instance in Exodus 12,5: מן הכבשים, “or from amongst the sheep;” or in Exodus 21,17: ומכה אביו ואמו, “or if someone strikes his father or his mother,” to mention just a few.
@@ -54743,7 +54743,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:1:1)
 
 
-**בעת ההיא**הוא כ״‎ט באב הוא שנאמר בפרשת תשא ויאמר ה׳‎ אל משה פסל לך וגו'.
+**בעת ההיא** הוא כ״‎ט באב הוא שנאמר בפרשת תשא ויאמר ה׳‎ אל משה פסל לך וגו'.
 
 
 בעת ההיא, “at that time;” on the night of the twenty ninth of Av;” this is a reference to Exodus 34,1, when G-d said to Moses to that he was to carve out stones for the second set of Tablets.
@@ -54754,7 +54754,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:1:2)
 
 
-**ארון עץ**פלוגתא בירושלמי חד אמר ארון אחד וחד אמר שנים היו.
+**ארון עץ** פלוגתא בירושלמי חד אמר ארון אחד וחד אמר שנים היו.
 
 
 ארון עץ, “an ark made of wood.” There is disagreement among the sages in the Jerusalem Talmud, tractate shekalim, chapter six halachah 1, if this refers to a single ark or to two. The latter opinion holds that one of these arks was to contain the Torah scroll, and the other was to contain the second set of Tablets.
@@ -54765,7 +54765,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:2:1)
 
 
-**ושמתם בארון**ולא תהיה נושאים עוד על ידיך ולא יהיו עוד על ידיך, ולא יהיו מצויות לך לשברם כמו האחרות.
+**ושמתם בארון** ולא תהיה נושאים עוד על ידיך ולא יהיו עוד על ידיך, ולא יהיו מצויות לך לשברם כמו האחרות.
 
 
 ושמתם בארון, “you shall put them inside the ark.” You shall not carry them in your hands so that you will not have an opportunity to smash them in a fit of anger, as you did with the last ones. (B’chor shor)
@@ -54776,7 +54776,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:3:1)
 
 
-**ואעל ההרה**בעלות השחר של יום חמישי כ״‎ט באב והוא שנאמר בפרשת כי תשא וישכם משה בבוקר ויעל אל הר סיני וגו'.
+**ואעל ההרה** בעלות השחר של יום חמישי כ״‎ט באב והוא שנאמר בפרשת כי תשא וישכם משה בבוקר ויעל אל הר סיני וגו'.
 
 
 ואעל ההרה, “I ascended the Mountain.” This was at dawn on Thursday the twenty ninth day of Av. This ascent has been referred to in Exodus 34,4, where the Torah reported Moses ascending early in the morning.
@@ -54787,7 +54787,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:4:1)
 
 
-**ויתנם ה׳‎ אלי**ביום ג׳‎ בשבת בעשרה בתשרי.
+**ויתנם ה׳‎ אלי** ביום ג׳‎ בשבת בעשרה בתשרי.
 
 
 ויתנם ה׳ אלי, “the Lord handed them to me.” This was on the Tuesday, the tenth day of the month of Tishrey.
@@ -54798,7 +54798,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:5:1)
 
 
-**ואפן וארד מן ההר**באותו יום עצמו ביום ג׳‎ בשבת עשרה בתשרי והוא שנאמר בפרשת תשא ויהי ברדת משה מן ההר וגו'. ואע״‎פ שנתעכב קצת יום עשרה בתשרי שירד מן ההר והביא את הלוחות אינו ממנין המ׳‎ יום שלישיים שהרי כבר נשלמו הם בעלות השחר של עשרה בתשרי. נמצא תחלת פרישתו ביום שני בשבת שהוא ר״‎ח סיון של מתן תורה שבו התחיל משה להתענות כדי למרק אכילתו להיות כמלאכי השרת לקבל התורה בטהרה ובעליה אחרונה ביום ה׳‎ בשבת בכ״‎ט באב וסוף תעניותיו ביום שני בשבת בי׳‎ בתשרי לכך נהגו העולם להתענות שני וחמישי ושני סדר זה מר״‎ח סיון עד י׳‎ בתשרי. כך מצאתי.
+**ואפן וארד מן ההר** באותו יום עצמו ביום ג׳‎ בשבת עשרה בתשרי והוא שנאמר בפרשת תשא ויהי ברדת משה מן ההר וגו'. ואע״‎פ שנתעכב קצת יום עשרה בתשרי שירד מן ההר והביא את הלוחות אינו ממנין המ׳‎ יום שלישיים שהרי כבר נשלמו הם בעלות השחר של עשרה בתשרי. נמצא תחלת פרישתו ביום שני בשבת שהוא ר״‎ח סיון של מתן תורה שבו התחיל משה להתענות כדי למרק אכילתו להיות כמלאכי השרת לקבל התורה בטהרה ובעליה אחרונה ביום ה׳‎ בשבת בכ״‎ט באב וסוף תעניותיו ביום שני בשבת בי׳‎ בתשרי לכך נהגו העולם להתענות שני וחמישי ושני סדר זה מר״‎ח סיון עד י׳‎ בתשרי. כך מצאתי.
 
 
 ואפן וארד מן ההר, “I turned around and descended from the Mountain;” on the same day, on Tuesday, the tenth day of Tishrey. This is what is written in Exodus 34,29: ויהי ברדת משה מן ההר, “it happened while Moses was on his descent from the Mountain, etc.;” even though Moses had delayed briefly on the Mountain, he descended on that day and brought the second set of Tablets with him. This day is not included in the third 40 days that Moses had spent on the Mountain. Those forty days had already been completed at dawn of the day that Moses descended. Moses’ absences from the people, and his fasting, therefore commenced on Monday, the first day of Sivan, prior to the revelation on the sixth day of the month, as he had to completely discharge any remnants of food and drink consumed before he ascended the Mountain where he had to be comparable to angels who do not eat or drink. He therefore could remain in a constant state of ritual purity. He completed his fasting on Monday the ninth day of Tishrey. This is why it became a custom among some of our people to observe Mondays and Thursdays commencing with the first day of Sivan and concluding on the tenth day of Tishrey.
@@ -54809,7 +54809,7 @@ Once the people had come to this location, they gradually spread out in differen
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:6:1)
 
 
-**ובני ישראל נסעו מבארת**כלומר אל תאמרו בתחלת הארבעים שנה במעשה העגל מת אהרן ולא הועילה לו תפלתי שהרי בסוף הארבעים מת הוא בהר ההר באותו זמן כשנסעו בנ״‎י מבארות בני יעקן שבאו שם ממוסרה כדכתיב בפרשת מסעי ויסעו ממסורות ויחנו בבני יעקן והלכו משם עד הר ההר שם מת אהרן ולא במעשה העגל. **שם מת אהרן**אז מת אהרן כמו משם רועה אבן ישראל שפי׳‎ מאז. ד״‎א נמצא במדרש מתוך שהיה קברו בראש ההר היו רואים את קברו כל השמונה מסעות שחזרו עד שבאו למוסרה שנעלם מהם, וחדשו שם צער גדול לאבלו ונדמה להם שמת שם היינו דכתיב **שם מת אהרן**וגם דבר זה גרם להם לחזור.
+**ובני ישראל נסעו מבארת** כלומר אל תאמרו בתחלת הארבעים שנה במעשה העגל מת אהרן ולא הועילה לו תפלתי שהרי בסוף הארבעים מת הוא בהר ההר באותו זמן כשנסעו בנ״‎י מבארות בני יעקן שבאו שם ממוסרה כדכתיב בפרשת מסעי ויסעו ממסורות ויחנו בבני יעקן והלכו משם עד הר ההר שם מת אהרן ולא במעשה העגל. **שם מת אהרן** אז מת אהרן כמו משם רועה אבן ישראל שפי׳‎ מאז. ד״‎א נמצא במדרש מתוך שהיה קברו בראש ההר היו רואים את קברו כל השמונה מסעות שחזרו עד שבאו למוסרה שנעלם מהם, וחדשו שם צער גדול לאבלו ונדמה להם שמת שם היינו דכתיב **שם מת אהרן** וגם דבר זה גרם להם לחזור.
 
 
 The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aaron died at the Golden Calf affair at the beginning of the forty years and my[Moses] prayer didn't help him, because ultimately [as the pasuk shows us] Aaron died at the end of the forty years at Mount Hor at the same time as The Children of Israel journeyed from Beeroth-bene-jaakan after arriving there from Moserah.
@@ -54820,7 +54820,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:8:1)
 
 
-**בעת ההיא הבדיל ה׳‎ את שבט הלוי**הגזרה היתה בהר סיני אבל משה לא הבדילם עד הקמת המשכן.
+**בעת ההיא הבדיל ה׳‎ את שבט הלוי** הגזרה היתה בהר סיני אבל משה לא הבדילם עד הקמת המשכן.
 
 
 בעת ההיא הבדיל ה' את שבט הלוי, “at that time the Lord set the tribe of Levi apart;” this decree was issued while the people were still encamped around Mount Sinai. Moses acted upon that decree only after the Tabernacle had been erected, and it had assumed practical meaning. This would have been a number of months after he had received these instructions.
@@ -54831,7 +54831,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:10:1)
 
 
-**גם בפעם ההיא**בפנים מאירות כדי שלא יתחלל שמו שכן התפללתי פן יאמרו יושבי הארץ אשר הוצאתנו משם מבלתי יכולת ה׳‎ להביאם וגו'. אבל לאחר שתעברו את הירדן ויהרוג לפניכם שלושים ואחד מלכים וינחילכם את הארץ אם תחטאו לו לא תועיל לכם תפלה לפי שלא יהא שם חלול לומר מבלתי יכולת ה׳‎ להביאם וגו׳‎ אלא יאמרו כל הגוים על מה עשה ה׳‎ ככה ואמרו על אשר עזבו וגו׳‎ ויתשם ה׳‎ מעל אדמתם.
+**גם בפעם ההיא** בפנים מאירות כדי שלא יתחלל שמו שכן התפללתי פן יאמרו יושבי הארץ אשר הוצאתנו משם מבלתי יכולת ה׳‎ להביאם וגו'. אבל לאחר שתעברו את הירדן ויהרוג לפניכם שלושים ואחד מלכים וינחילכם את הארץ אם תחטאו לו לא תועיל לכם תפלה לפי שלא יהא שם חלול לומר מבלתי יכולת ה׳‎ להביאם וגו׳‎ אלא יאמרו כל הגוים על מה עשה ה׳‎ ככה ואמרו על אשר עזבו וגו׳‎ ויתשם ה׳‎ מעל אדמתם.
 
 
 גם בפעם ההוא, “also on that occasion.” He did so with a friendly mien. He did so in order that the Holy name should not become desecrated, as I had said in my prayer. (Deut. 9.28) However, once you will have defeated the thirty one Canaanite kings and you have taken over their land, if you would commence to sin again, even prayers would not help, as in the meantime G-d had demonstrated that He had kept His part of the bargain, i.e. that He had not been too weak to overcome those nations. The people then would ask why disaster had overtaken the Jews (Compare Deut. 29,23) and they would conclude that it had been their fault, not that of their G-d.
@@ -54842,7 +54842,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:10:2)
 
 
-**כימים הראשנים**מ׳‎ יום ומ׳‎ לילה מעלות השחר של כ״‎ט באב עד עלות השחר של עשרה בתשרי.
+**כימים הראשנים** מ׳‎ יום ומ׳‎ לילה מעלות השחר של כ״‎ט באב עד עלות השחר של עשרה בתשרי.
 
 
 כימים הראשונים, “as on the first occasion;” forty days and nights on each occasion, from dawn on the twenty ninth of Av until dawn on the tenth of Tishrey.
@@ -54853,7 +54853,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:11:1)
 
 
-**קום לך למסע**הוא שנאמר לך נחה את העם וגו'.
+**קום לך למסע** הוא שנאמר לך נחה את העם וגו'.
 
 
 קום, לך למסע, “arise go to make the people go;” this is a reminder of Exodus 32,34: נחה את העם, “lead the nation!”
@@ -54864,7 +54864,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:15:1)
 
 
-**ויבחר בזרעם אחריהם בכם**בבי״‎ת, שמה שפירש״‎י כמו שאתם רואים אתכם חשוקים וכו׳‎ לאו אבכם קאי אלא אכיום הזה וכן הפירוש ויבחר בזרעם והוא אתם היינו דכתיב **בכם.**
+**ויבחר בזרעם אחריהם בכם** בבי״‎ת, שמה שפירש״‎י כמו שאתם רואים אתכם חשוקים וכו׳‎ לאו אבכם קאי אלא אכיום הזה וכן הפירוש ויבחר בזרעם והוא אתם היינו דכתיב **בכם.**
 
 
 ויבחר בזרעם אחריהם, בכם, He chose their seeds after them, i.e. “whom did He choose” “you;” this is the meaning of the verse, as Rashi explains, based on the prefix ב in the word בכם. You, i.e. your generation, are the generation of the patriarchs’ seed that He has chosen. Rashi focuses on the words: כיום הזה, “as of now,” at the end of our verse.
@@ -54875,7 +54875,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:1)
 
 
-**את ה׳‎ אלקיך תירא**שלא לעבור על מצות לא תעשה.
+**את ה׳‎ אלקיך תירא** שלא לעבור על מצות לא תעשה.
 
 
 את ה' אלוקיך תירא, “You shall fear the Lord your G-d;” This is a warning not to transgress negative commandments.
@@ -54886,7 +54886,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:2)
 
 
-**אתו תעבד**במצות עשה.
+**אתו תעבד** במצות עשה.
 
 
 אותו תעבוד, “Him you shall serve!” This refers to observance of the positive commandments.
@@ -54897,7 +54897,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:3)
 
 
-**ובו תדבק**בלב. ד״‎א לפי שכתב למעלה בסמוך קצת דרכיו של הקב״‎ה לכך כתב כאן **ובו תדבק**כלומר תדבק בדרכיו ועשה כמוהו. אבל בפרשת ואתחנן לא כתב שם כלל מדרכיו של הקב״‎ה לפיכך לא כתב שם אלא אותו תעבוד ובשמו תשבע.
+**ובו תדבק** בלב. ד״‎א לפי שכתב למעלה בסמוך קצת דרכיו של הקב״‎ה לכך כתב כאן **ובו תדבק** כלומר תדבק בדרכיו ועשה כמוהו. אבל בפרשת ואתחנן לא כתב שם כלל מדרכיו של הקב״‎ה לפיכך לא כתב שם אלא אותו תעבוד ובשמו תשבע.
 
 
 ובו תדבק, “and to Him you shall cleave!” With your heart;Another interpretation of this phrase: seeing that Moses had earlier told the people about some of G-d’s ways of doing things, he adds now that we should emulate what we have learned about how G-d does things. In the portion of Vaetchanan he had not said anything about specific ways in which G-d operates, (Deut. 6,13) this is why he elaborates here.
@@ -54908,7 +54908,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:20:4)
 
 
-**ובשמו תשבע**בפה. וא״‎ת הרי כתיב לא תשא את שם וגו׳‎ אלא כשיצרך מתגבר עליך לעבור עבירה אז אתה מותר לישבע בשמו שלא תעבור העבירה כמו שעשה בועז.
+**ובשמו תשבע** בפה. וא״‎ת הרי כתיב לא תשא את שם וגו׳‎ אלא כשיצרך מתגבר עליך לעבור עבירה אז אתה מותר לישבע בשמו שלא תעבור העבירה כמו שעשה בועז.
 
 
 ובשמו תשבע, “and by His name you shall swear.” This refers to your mouth, as opposed to your heart. If you were to ask that the third commandment of the Ten Commandments had indicated that oaths should be used very sparingly, that is quite true; however, if the need to swear an oath arises you must make sure to swear only by His name. Such situations are primarily when you are tempted to commit a transgression, and you use your oath to stop yourself from giving in to that temptation. (Compare Ruth 3,13 where Boaz did so according to the Talmud in tractate T’murah folio 3)
@@ -54919,7 +54919,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/10:21:1)
 
 
-**הוא תהלתך**יש לך להתפאר בו כמו שמפרש והולך.
+**הוא תהלתך** יש לך להתפאר בו כמו שמפרש והולך.
 
 
 הוא תהלתך, “He is your glory;” you are to boast about having Him as your G-d, as will be explained forthwith.
@@ -54930,7 +54930,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:2:1)
 
 
-**ואשר לא ראו את מוסר**מה שהוא אומר בסמוך.
+**ואשר לא ראו את מוסר** מה שהוא אומר בסמוך.
 
 
 ואשר לא ראו את מוסר, “and who have not witnessed Your chastisement;” Moses will furnish the details immediately.
@@ -54941,7 +54941,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:4:1)
 
 
-**ואשר עשה לחיל מצרים, אשר הציף את מי ים סוף על פניהם ברדפם אחריהם**ברדוף המים אחרי המצרים והיינו דכתיב נערמו מים שתרגם אונקלוס חכימו מיא שחכמו והערימו לעשות רצון בוראם לרדוף אחרי המצרים.
+**ואשר עשה לחיל מצרים, אשר הציף את מי ים סוף על פניהם ברדפם אחריהם** ברדוף המים אחרי המצרים והיינו דכתיב נערמו מים שתרגם אונקלוס חכימו מיא שחכמו והערימו לעשות רצון בוראם לרדוף אחרי המצרים.
 
 
 ואשר עשה לחיל מצרים, “and what He did to the army of Egypt;” [Moses adds in verse 6, that G-d had killed Datan and Aviram. These two actions do not appear to be related to one another, neither in the manner in which either party met its death, nor in the quantity of people involved in each action.] Why did Moses treat them in such a manner? He wished to demonstrate how both the earth and the ocean collaborated with G-d. The Egyptians did not drown in the regular manner but the waves piled up upon them forcing them below. [In the case of Datan and Aviram, though they stood far away from Korach, they were also swallowed by the earth which strained to carry out what it perceived to be G-d’s will.] Onkelos pays tribute to the astuteness with which nature cooperated with G-d, i.e. חכימא מיא, “the waters acted with wisdom.”
@@ -54952,7 +54952,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:5:1)
 
 
-**ואשר עשה לכם במדבר**בדבר המן.
+**ואשר עשה לכם במדבר** בדבר המן.
 
 
 ואשר עשה לכם במדבר, “and what He did for you in the desert;” this is a reference to the manna. (Ibn Ezra)
@@ -54963,7 +54963,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:6:1)
 
 
-**ואת בתיהם**נשיהם ובניהם וטפם.
+**ואת בתיהם** נשיהם ובניהם וטפם.
 
 
 ואת בתיהם, “and their houses.” Wives, children, and their young infants went to their deaths.
@@ -54974,7 +54974,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:8:1)
 
 
-**למען תחזקו**אינו אומר עשו המצוות למען תחזקו דאין משמשים את הרב על מנת לקבל פרס, אלא ה״‎ק **למען**שמור המצות **תחזקו**וגו׳‎ וכן למען תאריכון ימים וגו'.
+**למען תחזקו** אינו אומר עשו המצוות למען תחזקו דאין משמשים את הרב על מנת לקבל פרס, אלא ה״‎ק **למען** שמור המצות **תחזקו** וגו׳‎ וכן למען תאריכון ימים וגו'.
 
 
 למען תחזקו, “in order that you will remain strong;” Moses does not mean that the commandments should be performed in order to strengthen the Israelites’ bodies; it is never recommended that we serve the Lord for the sake of reward on this earth. (Avot, 1,3) What he meant was that performance of the commandments as a whole punctiliously, would ensure that their stay on the ancestral land they were about to be given would endure for many years. (verse 9)
@@ -54985,7 +54985,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:10:1)
 
 
-**כי הארץ אשר אתה בא שמה**וגו׳‎ צריכים אתם לשמור מצותיו.
+**כי הארץ אשר אתה בא שמה** וגו׳‎ צריכים אתם לשמור מצותיו.
 
 
 כי הארץ אשר אתה בא שמה וגו :”for the land that you are about to come to, etc.; ”the nature of that land requires that you observe G-d’s commandments.
@@ -54996,7 +54996,7 @@ The Children of Israel journeyed from Beeroth-bene-jaakan, meaning do not say Aa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:10:2)
 
 
-**כי הארץ אשר אתה בא שמה, לא כארץ מצרים היא, אשר תזרע בה את זרעך**וגו׳‎ אלא מאי הרי יש לך צורך שישים הקב״‎ה עיניו עליו תמיד לפיכך והיה אם שמוע תשמע ונתתי מטר ארצכם וגו'.
+**כי הארץ אשר אתה בא שמה, לא כארץ מצרים היא, אשר תזרע בה את זרעך** וגו׳‎ אלא מאי הרי יש לך צורך שישים הקב״‎ה עיניו עליו תמיד לפיכך והיה אם שמוע תשמע ונתתי מטר ארצכם וגו'.
 
 
 This land is not like Egypt where all the farmer had to do was to plant the seed and nature would take over automatically, as the Nile would irrigate the seedlings and the crops would grow. Therefore: והיה אם תשמעו. “It will be as a result of your hearkening, etc, I will direct My rain to the land that needs it. (vv. 11:13-14)
@@ -55007,7 +55007,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:10:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:10:3)
 
 
-**לא כארץ מצרים היא**וגו׳‎ פרש״‎י חם בנה צוען למצרים בנו וחברון לכנען וכו׳‎ ומה שפרש״‎י בפרשת לך לך והכנעני אז בארץ שהיה הולך וכובש את ארץ ישראל מזרעו של שם היינו מצד צפונה של א״‎י שהיא עלתה לחלקו של שם, אבל מקצת דרומה של ארץ ישראל עלתה לחלקו של כנען וכן היתה חברון בנויה כמו שמפרש בפרשת לך לך.
+**לא כארץ מצרים היא** וגו׳‎ פרש״‎י חם בנה צוען למצרים בנו וחברון לכנען וכו׳‎ ומה שפרש״‎י בפרשת לך לך והכנעני אז בארץ שהיה הולך וכובש את ארץ ישראל מזרעו של שם היינו מצד צפונה של א״‎י שהיא עלתה לחלקו של שם, אבל מקצת דרומה של ארץ ישראל עלתה לחלקו של כנען וכן היתה חברון בנויה כמו שמפרש בפרשת לך לך.
 
 
 והיה אם לא כארץ מצרים היא, “it is not like the land of Egypt;” Rashi explains as follows: Cham, Noach’s youngest son had built Tzoan in Egypt and Chevron in Canaan. When Rashi commented on Genesis 12,6, that the Canaanite was still living in that land, it means that the Canaanites at that time were in the process of capturing that land from Shem, Cham’s older brother. They did so by proceeding from the north of the land, which had been part of Shem’s ancestral land and that of his descendants. The lower, i.e. more southerly part of what is now the land of Israel had belonged to Cham. Chevron belonged to that part of the land of Canaan. This too has been explained by Rashi.
@@ -55018,7 +55018,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:11:1)
 
 
-**ארץ הרים ובקעת**ואין אדם יכול להשקותה מן הנהרות ולפי שאתם צריכים לי ע״‎י גשמים בעתם הזהרו במצותי כדי שאתן לכם גשמיכם בעתם.
+**ארץ הרים ובקעת** ואין אדם יכול להשקותה מן הנהרות ולפי שאתם צריכים לי ע״‎י גשמים בעתם הזהרו במצותי כדי שאתן לכם גשמיכם בעתם.
 
 
 ארץ הרים ובקעות, “a land of hills and valleys.” No one was able to irrigate his fields by drawing on the waters from the rivers. Seeing that you will depend on rainfall at the appropriate season, you will do well to observe the commandments properly.
@@ -55029,7 +55029,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:12:1)
 
 
-**דרש אותה**לפקוד את יושביה ולדקדק את מעשיהם.
+**דרש אותה** לפקוד את יושביה ולדקדק את מעשיהם.
 
 
 דורש אותה, “He cares for it constantly;” He examines the people’s morals in that land especially carefully.
@@ -55040,7 +55040,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:12:2)
 
 
-**מרשית השנה**חסר אל״‎ף.
+**מרשית השנה** חסר אל״‎ף.
 
 
 מרשית השנה, “from the beginning of the year;” the word ראשית appears here without the customary letter .א
@@ -55051,7 +55051,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:12:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:12:3)
 
 
-**ועד אחרית שנה**ברשותו לברך את הפירות אף כשהם בבתיכם וכן אמר יצו ה׳‎ אתך את הברכה באסמיך.
+**ועד אחרית שנה** ברשותו לברך את הפירות אף כשהם בבתיכם וכן אמר יצו ה׳‎ אתך את הברכה באסמיך.
 
 
 ועד אחרית שנה, right until the end of the year. He is entitled to bless the fruit of the land even after it has reached their storage places in their homes. We know that from the promise in Deut. 28,8, יצו ה׳ את הברכה באסמיך, “the Lord will command the blessing in your barns.”
@@ -55062,7 +55062,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:14:1)
 
 
-**ואספת דגנך**לפי שנאמר והגית בו יומם ולילה שומע אני כמשמעו לכך נאמר **ואספת דגנך**יש לך רשות להתעסק במלאכתך.
+**ואספת דגנך** לפי שנאמר והגית בו יומם ולילה שומע אני כמשמעו לכך נאמר **ואספת דגנך** יש לך רשות להתעסק במלאכתך.
 
 
 ואספת דגנך, “you will gather in your grain harvest.” Even though you have been commanded to study Torah day and night, you have permission to go about your business in the full meaning of the word [not as in the desert when your bread came down from heaven and you were totally free to devote yourselves to Torah study. Ed.]
@@ -55073,7 +55073,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:16:1)
 
 
-**פן יפתה לבבכם**לשון פתיות כמו ופותה תמית קנאה, כלומר **השמרו לכם פן יפתה לבבכם**ויעשו פתיות. ואילו היה לשון פיתוי היה לו לומר פן יפותה כמו יפותה קצין.
+**פן יפתה לבבכם** לשון פתיות כמו ופותה תמית קנאה, כלומר **השמרו לכם פן יפתה לבבכם** ויעשו פתיות. ואילו היה לשון פיתוי היה לו לומר פן יפותה כמו יפותה קצין.
 
 
 פן יפתה לבבכם, “lest your heart be fooled;” the root פתה appears in this sense in Job 5,2: “passion slays the fool.” Moses warns the people not to be misled by the urges of their heart and commit foolishness. If the root of this word would be פתוי, “temptation,” Moses should have written: יפותה, as in Proverbs 25,15.
@@ -55084,7 +55084,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:16:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:16:2)
 
 
-**ועבדתם אלהים אחרים**ר׳‎ יוסי אומר למה נקרא שמם אלהים שלא ליתן פתחון פה לבאי עולם לומר אילו היו נקראים כמוהו היה בהם צורך. והרי הן נקראים על שמו ואין בהם צורך.
+**ועבדתם אלהים אחרים** ר׳‎ יוסי אומר למה נקרא שמם אלהים שלא ליתן פתחון פה לבאי עולם לומר אילו היו נקראים כמוהו היה בהם צורך. והרי הן נקראים על שמו ואין בהם צורך.
 
 
 ועבדתם אלהים אחרים, “you will worship other deities.” Rabbi Yossi queries why these deities are called elohim in the Torah seeing that they are idols.He said it so that the gentiles would not have a pretext to say that if these “deities” had been called by their individual names in the Torah, instead of simply “non gods,” this would be proof that G-d had had need of them for some purpose at some time. [Our author dealt with this problem already in his commentary on Exodus 20,3, the main point of which was that the translation “other gods,” is incorrect, and it should be translated as: “deities” worshipped by others.”]
@@ -55095,7 +55095,7 @@ This land is not like Egypt where all the farmer had to do was to plant the seed
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:16:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:16:3)
 
 
-**אחרים**שהם נעשו אחרים, אם הוא משל זהב ונצטרך בעליו מחליפו ועושהו אחר משל כסף ואם היה משל כסף עושהו אחר משל נחושת.
+**אחרים** שהם נעשו אחרים, אם הוא משל זהב ונצטרך בעליו מחליפו ועושהו אחר משל כסף ואם היה משל כסף עושהו אחר משל נחושת.
 
 
 According to the Sifri on the word אחרים, that word could be translated as “exchangeable,” if the owner of a golden idol finds himself hard up, he will sell the golden one and exchange it for something similar made of silver, etc.
@@ -55106,7 +55106,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:17:1)
 
 
-**ואבדתם**לשון גלות כמו האובדים בארץ אשור.
+**ואבדתם** לשון גלות כמו האובדים בארץ אשור.
 
 
 ואבדתם, “you will become lost,” the reference is to exile, similar to when the prophet Isaiah 27,13 refers to the exiles from Ashur returning to their homeland as האובדים בארץ אשור, “the ones who were lost in the land of Ashur.”
@@ -55117,7 +55117,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:18:1)
 
 
-**על לבבכם**אצל לבבכם כמו וסכות על הארון, ונתת על הכפורת, והוא ששנו רבותינו שתהא שימה כנגד הלב.
+**על לבבכם** אצל לבבכם כמו וסכות על הארון, ונתת על הכפורת, והוא ששנו רבותינו שתהא שימה כנגד הלב.
 
 
 על לבבכם, “in your hearts;” the word על usually translated as “on, above, etc.,” also appears quite a few times as meaning “next to, beside,” the author cites Exodus 40,3 as an example where the Torah writes: וסכותה על הארון, which is translated as: “you shall screen the ark,” i.e. the dividing curtain before or beside the Holy of Holies screens the Ark from view. In our verse the meaning would be that G-d’s word shall always be close to our hearts.
@@ -55128,7 +55128,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:21:1)
 
 
-**למען ירבו ימיכם וימי בניכם**אף נשים חייבות במזוזה משום דאינהו נמי בעי חיי.
+**למען ירבו ימיכם וימי בניכם** אף נשים חייבות במזוזה משום דאינהו נמי בעי חיי.
 
 
 למען ירבו ימיכם וימי בניכם, “so that you will live long and your children will live long, etc..” Women are also obligated to put mezzuzot on their homes when no man shares the home they live in. This is logical, seeing that they too wish to enjoy long life. (Talmud, Kidushin, folio 31.)
@@ -55139,7 +55139,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:22:1)
 
 
-**כי אם שמר תשמרון, כי**במקום אלא דלעיל קאי ואבדתם מהרה פירוש אם אבוד תאבדון מהרה ע״‎י פיתוי לבבכם דעו כי לא תכנסו שם עוד אלא **אם שמר תשמרון.** **שלימא סדרא דפרשת עקב**
+**כי אם שמר תשמרון, כי** במקום אלא דלעיל קאי ואבדתם מהרה פירוש אם אבוד תאבדון מהרה ע״‎י פיתוי לבבכם דעו כי לא תכנסו שם עוד אלא **אם שמר תשמרון. שלימא סדרא דפרשת עקב**
 
 
 כי אם שמור תשמרון, “for if you diligently keep all these commandments;” the word כי is used here instead of the word: אלא, “but.” ואבדתם מהרה, “if you do not keep the commandments now, you will not have to go into exile as you will not even enter the Holy land in the first place. The condition for entering is that you have a record of keeping the laws of the Torah.
@@ -55150,7 +55150,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:26:1)
 
 
-**ראה אנכי נתן לפניכם**עד כאן הוכיחם על יראת שמים מכאן ואילך מתחיל לסדר לפניהם את המצות.
+**ראה אנכי נתן לפניכם** עד כאן הוכיחם על יראת שמים מכאן ואילך מתחיל לסדר לפניהם את המצות.
 
 
 ראה אנכי נותן לפניכם, “Behold, I set before you;” up until now Moses had concentrated on the need to revere the Lord; from now on he concentrates on spelling out specific commandments.
@@ -55161,7 +55161,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:29:1)
 
 
-**ונתת את הברכה**בפה כמו שמפרש בפרשת תבא דוגמא ונתן אותם על ראש השעיר.
+**ונתת את הברכה** בפה כמו שמפרש בפרשת תבא דוגמא ונתן אותם על ראש השעיר.
 
 
 ונתתה את הברכה, “you shall set the blessing;” verbally, as the author has explained in Deuteronomy 27,11-14; another example can be found in Leviticus 16,21: ונתן אותם על ראש השעיר, “he will place them on the head of the he-goat” (the sins of Israel).
@@ -55172,7 +55172,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:29:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:29:2)
 
 
-**על הר גרזים**בסמוך, וכן וסכות על הארון ונתת על המערכת.
+**על הר גרזים** בסמוך, וכן וסכות על הארון ונתת על המערכת.
 
 
 על הר גריזים, “next to Mount Gerizim.” The word על meaning “next to,” is also used in this sense in Exodus 40, 3 וסכות על הארון, “you shall screen the ark.” So also Leviticus 24.7: And thou shalt put pure frankincense with each row.
@@ -55183,7 +55183,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:30:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:30:1)
 
 
-**אחרי דרך מבוא השמש, אחרי**עברת הירדן ב**דרך מבוא השמש.**מה שפירש״‎י הרבה והלאה למרחוק לאו רחוק ביותר אלא ששים מיל מן הירדן ובאותו יום עצמו שעברו את הירדן אחר שעשו את המצות המוטלות בהר גריזים ובהר עיבל באו להם ולנו בגלגל כמו שמפורש ביהושע ובמסכת סוטה.
+**אחרי דרך מבוא השמש, אחרי** עברת הירדן ב**דרך מבוא השמש.** מה שפירש״‎י הרבה והלאה למרחוק לאו רחוק ביותר אלא ששים מיל מן הירדן ובאותו יום עצמו שעברו את הירדן אחר שעשו את המצות המוטלות בהר גריזים ובהר עיבל באו להם ולנו בגלגל כמו שמפורש ביהושע ובמסכת סוטה.
 
 
 אחרי דרך מבא השמש, “behind the way of the going down of the sun.” Rashi’s commentary on this phrase is that the people travelled a tremendous distance on that day. According to the Talmud, tractate Sotah, folio 36, the Israelites on that day, after having crossed the river Jordan, would have marched 60 mil to Mount Gerizim and Mount Eyval. After having performed all the commandments they were to perform there, on that day they would then march back to Gilgal where they would spend the night as detailed in Joshua 8,30-35 as well as in Sotah 36. [I am not sure if our author questions the literal meaning of the Talmud concerning this. Ed.]
@@ -55194,7 +55194,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:30:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/11:30:2)
 
 
-**מול הגלגל**כתב לך באיזה מקום מן ההרים לפי שההרים ארוכים.
+**מול הגלגל** כתב לך באיזה מקום מן ההרים לפי שההרים ארוכים.
 
 
 מול הגלגל, “facing Gilgal;” The reason why Moses pinpoints the location is because the chain of mountains is long, and Moses wished to give precise directions.
@@ -55205,7 +55205,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:1:1)
 
 
-**אלה החקים**כ״‎מ שנאמר בו אלה פסל את הראשונים אף כאן המקומות הראשונים כגון הר גריזים והר עיבל צריכין אתם ומצווין אתם לקיים אבל המקומות שעבדו שם הגויים אבד תאבדון.
+**אלה החקים** כ״‎מ שנאמר בו אלה פסל את הראשונים אף כאן המקומות הראשונים כגון הר גריזים והר עיבל צריכין אתם ומצווין אתם לקיים אבל המקומות שעבדו שם הגויים אבד תאבדון.
 
 
 אלה החוקים, “these are the statutes;” whenever the Torah commences a paragraph with the word אלה, this means that what follows is not a continuation in some form of what had preceded it. In this case too, the subject of the function of the two mountains Gerizim and Eyval are not connected to what follows. The commandment to be performed on or near these mountains, were one time only commandments. The places near there on which the gentiles had worshipped idols had to be totally destroyed.
@@ -55216,7 +55216,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:2:1)
 
 
-**אבד תאבדון את כל המקמות**בכלים שנשתמשו בהם לעבודת כוכבים הכתוב מדבר דאילו המקומות אי אפשר לאבדן ועוד דקרקע עולם אינה נאסרת כדמפרש ואזיל.
+**אבד תאבדון את כל המקמות** בכלים שנשתמשו בהם לעבודת כוכבים הכתוב מדבר דאילו המקומות אי אפשר לאבדן ועוד דקרקע עולם אינה נאסרת כדמפרש ואזיל.
 
 
 אבד תאבדון את כל המקומות, “you are to utterly destroy all the sites, etc.; ”the Torah here speaks of vessels used in the worship of idols, [not the earth itself on which the idol stands. Ed.] Besides, it is impossible to forbid the surface of the earth for use, as if so, the idolaters would be able to turn all habitable surfaces on the globe into forbidden areas. (B’chor shor)
@@ -55227,7 +55227,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:2:2)
 
 
-**את אלהיהם על ההרים**ודרשו רבותינו ולא ההרים אלהיהם.
+**את אלהיהם על ההרים** ודרשו רבותינו ולא ההרים אלהיהם.
 
 
 את אלהיהם על ההרים, “their deities on the mountains;” our sages explain that they had not turned the mountains themselves into deities. (Sifri )
@@ -55238,7 +55238,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:2:3)
 
 
-**את אלהיהם**חסר וי״‎ו ומוסב הוא לעיל. ואם תאמר אלהיהם על ההרים אשר עבדו שם הגויים את אלהיהם.
+**את אלהיהם** חסר וי״‎ו ומוסב הוא לעיל. ואם תאמר אלהיהם על ההרים אשר עבדו שם הגויים את אלהיהם.
 
 
 את אלהיהם, “this word has the letter ו missing after the letter ל.” In this way it is a continuation of the line: “upon which the gentile nations had served their idols.” The paragraph is a commandment to remove and destroy all idols everywhere the Canaanites had worshipped such socalled deities.
@@ -55249,7 +55249,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:1)
 
 
-**ונתצתם את מזבחתם**אהדריה קרא בשביל **ואבדתם את שמם. ואשריהם תשרפון באש**ובפרשת ואתחנן כתיב ואשריהם תגדעון ואמרו רבותינו כשנטעו ואחר עבדו מגדע מה שנוסף אחר שעבדו וכשנטעו אחר העבודה כולו בשריפה.
+**ונתצתם את מזבחתם** אהדריה קרא בשביל **ואבדתם את שמם. ואשריהם תשרפון באש** ובפרשת ואתחנן כתיב ואשריהם תגדעון ואמרו רבותינו כשנטעו ואחר עבדו מגדע מה שנוסף אחר שעבדו וכשנטעו אחר העבודה כולו בשריפה.
 
 
 ונתצתם את מזבחותם, “you shall break down all their altars;” the phrase is a repetition as it is needed for the other half, the commandment to wipe out the names of these deities, (at the end of the verse). ואשריהם תשרפון באש, “and burn their asherim by fire.” In Deuteronomy 7,5, the Torah instructed that the asherim ought to be hewn down, מגדעון. Our sages explain this difference by saying that if these trees had been planted before they had been worshipped whatever had grown after that has to be cut down. If they had been planted after on that site idolatry had already been practiced, the entire tree or trees have to be burned.
@@ -55260,7 +55260,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:2)
 
 
-**ופסילי אלהיהם תגדעון**ובפרשת ואתחנן כתיב ופסילי אלהיהם תשרפון באש לומר אילן שפסלו במחובר וגדעו נוטל מה שגדעו היינו תגדעון אבל פסול שנפסל כולו בתלוש ישרף. ד״‎א ליתן כאן וכאן גדיעה ושריפה שאם ישרפנו בלא גדיעה שמא לא ישרפנו כולו ואם יגדענו בלא שרפה הרי יעמידנו.
+**ופסילי אלהיהם תגדעון** ובפרשת ואתחנן כתיב ופסילי אלהיהם תשרפון באש לומר אילן שפסלו במחובר וגדעו נוטל מה שגדעו היינו תגדעון אבל פסול שנפסל כולו בתלוש ישרף. ד״‎א ליתן כאן וכאן גדיעה ושריפה שאם ישרפנו בלא גדיעה שמא לא ישרפנו כולו ואם יגדענו בלא שרפה הרי יעמידנו.
 
 
 ופסילי אלהיהם תגדעון, “and the graven images of their deities you must cut down. In Deuteronomy 7,5, we read that ופסיליהם תשרפו באש, “and their carved images you must burn.” This refers to these images having been carved into the trunk of the tree while the tree was still planted in the earth. If a figure had been carved into the trunk after it had been cut down, you must burn the whole trunk of that tree. If he had cut down the image without burning the tree, the tree may remain standing. An alternate interpretation of the differing methods for destroying symbols of paganism: in both instances either cutting down such symbols or burning them is the appropriate method of destroying them.
@@ -55271,7 +55271,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:3)
 
 
-**ואשריהם תשרפון באש**ע״‎י שארץ כנען היתה מוחזקת להם לישראל מאת הקב״‎ה ובשעה שאמרו בעגל אלה אלהיך ישראל אוו לאלוהות הרבה ונעשו כל העבודת כוכבים שבארץ כנען משל ישראל ועבודת כוכבים של ישראל אין לה בטול עולמית.
+**ואשריהם תשרפון באש** ע״‎י שארץ כנען היתה מוחזקת להם לישראל מאת הקב״‎ה ובשעה שאמרו בעגל אלה אלהיך ישראל אוו לאלוהות הרבה ונעשו כל העבודת כוכבים שבארץ כנען משל ישראל ועבודת כוכבים של ישראל אין לה בטול עולמית.
 
 
 ואשריהם תשרפון באש, “and their existing asherim you must burn by fire.” Seeing that the Holy Land had been designated as belonging to Israel by G-d, and at the time when the Israelites had said at the time of the golden calf: “these are your deities O Israel,” they yearned for a multiplicity of deities. As a result of this outcry, all the various deities served in the land of Canaan became partially owned by the Israelites. (Talmud, tractate Sanhedrin folio 63) Idols owned by Israelites can never be utterly annulled. (Talmud tractate Avodah Zarah folio 53) They must be destroyed utterly beyond any recognition physically.
@@ -55282,7 +55282,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:3:4)
 
 
-**ואבדתם את שמם**כמו שמצינו מוסבות שם.
+**ואבדתם את שמם** כמו שמצינו מוסבות שם.
 
 
 ואבדתם את שמם, “you must abolish their names, even.” (Compare Numbers 32,38, their names had been changed)
@@ -55293,7 +55293,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:4:1)
 
 
-**לא תעשון כן**לזבוח להקב״‎ה בכל המקומות.
+**לא תעשון כן** לזבוח להקב״‎ה בכל המקומות.
 
 
 לא תעשון כן, “You shall not do likewise, etc.” you cannot serve the Lord your G-d and sacrifice offerings to Him at any place that you choose.
@@ -55304,7 +55304,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:5:1)
 
 
-**כי אם אל המקום אשר יבחר**לא פי׳‎ המקום לפי שהשכינה שרתה בכמה מקומות כמו גלגל שילה נוב וגבעון ובית עולמים וחייב אדם לשנות לתלמידו דרך קצרה.
+**כי אם אל המקום אשר יבחר** לא פי׳‎ המקום לפי שהשכינה שרתה בכמה מקומות כמו גלגל שילה נוב וגבעון ובית עולמים וחייב אדם לשנות לתלמידו דרך קצרה.
 
 
 כי אם אל המקום אשר יבחר, “except at a place of His choosing.” Moses did not spell out the name of that place, seeing that at different times G-d’s Presence decides to accept homage at different locations. [but never at more than one place at a given time. Ed.]
@@ -55315,7 +55315,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:7:1)
 
 
-**ואכלתם שם**כהנים ולוים.
+**ואכלתם שם** כהנים ולוים.
 
 
 ואכלתם שם “ you will eat there;” this is a reference to the priests and the Levites. (Ibn Ezra)
@@ -55326,7 +55326,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:7:2)
 
 
-**אתם ובתיכם**לא נאמר והלוי לפי שפרשה זו נאמרה לענין קודם שנתחלקה הארץ שאין הישראל מוזהר על הלוי לפי שאין לו נחלה יותר מהלוי אבל למטה שנאמר בו והניח לכם מכל אויבכם מסביב וישבתם לבטח מזהיר על הלוים.
+**אתם ובתיכם** לא נאמר והלוי לפי שפרשה זו נאמרה לענין קודם שנתחלקה הארץ שאין הישראל מוזהר על הלוי לפי שאין לו נחלה יותר מהלוי אבל למטה שנאמר בו והניח לכם מכל אויבכם מסביב וישבתם לבטח מזהיר על הלוים.
 
 
 אתם ובתיכם, “you and your household members.” The word: “and the Levite,” has not been repeated here seeing that this paragraph had been addressed to the Israelites before the land had been distributed to the tribes, and the Israelites had not yet been warned to give the Levite his due. However, later on, in verse 10, when Moses speaks of the period after the distribution of the land has taken place, as the period in which they will enjoy peace and security, the Torah does warn the Israelite not to neglect the Levites.
@@ -55337,7 +55337,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:8:1)
 
 
-**לא תעשון ככל אשר אנחנו עשים**וגו׳‎ תלה הכתוב איסור הבמות בבנין הבית לפי שעדיין לא נבנה הבית ולא נחו מאויביהם והיו טרודים במלחמה והיו יראים לבא כולם לעשות קרבנותיהם במקום אחד וכן כתיב בסמוך והניח לכם מכל אויביכם וגו׳‎ והיה המקום אשר יבחר וגו', וכן אמר דוד ויהי כי ישב המלך בביתו וה׳‎ הניח לו מכל אויביו מסביב ויאמר המלך אל נתן הנה אנכי יושב בבית ארזים וארון האלוקים יושב בתוך היריעה ועתה הניח ה׳‎ לי מסביב אין שטן ואין פגע רע ועתה הנני אומר לבנות בית וגו'.
+**לא תעשון ככל אשר אנחנו עשים** וגו׳‎ תלה הכתוב איסור הבמות בבנין הבית לפי שעדיין לא נבנה הבית ולא נחו מאויביהם והיו טרודים במלחמה והיו יראים לבא כולם לעשות קרבנותיהם במקום אחד וכן כתיב בסמוך והניח לכם מכל אויביכם וגו׳‎ והיה המקום אשר יבחר וגו', וכן אמר דוד ויהי כי ישב המלך בביתו וה׳‎ הניח לו מכל אויביו מסביב ויאמר המלך אל נתן הנה אנכי יושב בבית ארזים וארון האלוקים יושב בתוך היריעה ועתה הניח ה׳‎ לי מסביב אין שטן ואין פגע רע ועתה הנני אומר לבנות בית וגו'.
 
 
 לא תעשון ככל אשר אנחנו עושים פה היום, “You are not to act as we are in the habit of doing here at this time;” the Torah connects the prohibition of offering sacrifices on private altars to the building of a central Temple; the reason is that such a Temple cannot be built until all the parts of the country have been conquered. Until such time the people would be afraid to absent themselves for longer periods from their homes for fear of encouraging attacks by the enemy. The Torah therefore links worship at a central Temple to feeling secure from attacks by potential enemies. Such a situation would not arise until four hundred years after the wars fought by Joshua, when we read in Samuel II 7,1 that David told the prophet Natan, that he felt the time had come to provide G-d with a permanent home (in Jerusalem). [We are told in Kings I 6,1 that Solomon’s Temple was not built until four hundred and eighty years after the Exodus from Egypt. David had told the prophet that he felt secure enough to undertake the building of a permanent Temple, seeing that he had vanquished all the enemies surrounding the land of Israel. While agreeing with that statement, the actual building was delayed so that a king who had not had to fight wars, i.e. his son Solomon, would be the symbol of peace, the symbol of G-d’s rule on earth. Ed.]
@@ -55348,7 +55348,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:8:2)
 
 
-**איש כל הישר בעיניו**כמו שפירש״‎י, ואין לפרש **כל הישר בעיניו**לומר שהיו עושין כל איש במה בראש גגו או בחצרו שהרי במדבר נאסרו הבמות כדכתיב ואל פתח אהל מועד לא הביאו וגו'.
+**איש כל הישר בעיניו** כמו שפירש״‎י, ואין לפרש **כל הישר בעיניו** לומר שהיו עושין כל איש במה בראש גגו או בחצרו שהרי במדבר נאסרו הבמות כדכתיב ואל פתח אהל מועד לא הביאו וגו'.
 
 
 איש כל הישר בעיניו, “everyone whatsoever was right in his eyes;” Rashi is at pains to make sure that we do not understand these words literally, but that it refers to offering sacrifices in his backyard, instead of bringing the animals concerned to the Tabernacle or its successor, such as Shiloh where a permanent structure, but without a solid roof, functioned as the central place of worship for over three hundred and fifty years. [The fact that Rashi is correct is proved, when in verse fourteen, Moses spells out that all sacrifices will have to be offered in a place designated by G-d Himself, or they would not be welcome, and the person doing so would instead be punished with the most severe punishment available, karet, being excised posthumously from membership in the Jewish people. (Leviticus 17,9) Ed.]
@@ -55359,7 +55359,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:9:1)
 
 
-**אל המנוחה**כשיניח הקב״‎ה אתכם מכל אויביכם מסביב.
+**אל המנוחה** כשיניח הקב״‎ה אתכם מכל אויביכם מסביב.
 
 
 אל המנוחה, “to the rest;” you will not experience such a feeling until your enemies all around you have been thoroughly defeated.
@@ -55370,7 +55370,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:9:2)
 
 
-**ואל הנחלה**שתעברו את הירדן ותירשו את הארץ.
+**ואל הנחלה** שתעברו את הירדן ותירשו את הארץ.
 
 
 ואל הנחלה, “and to the inheritance;” this will not be the case until after you have crossed the Jordan and have taken possession of the west bank.
@@ -55381,7 +55381,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:13:1)
 
 
-**השמר לך פן תעלה**וגו׳‎ מה שהחמיר הכתוב כל כך לאסור הבמות משנבנה בית עולמים היינו שעל ידי הבמות גרמו להם לישראל שנמנעו לעלות לרגל ומזבחים ומקטרים בבמות, ומשהתחילו לזבוח ולקטר בבמות עוד הוסיפו למעול מעל לזבוח ולקטר לעגלים שבבית אל ושבדן.
+**השמר לך פן תעלה** וגו׳‎ מה שהחמיר הכתוב כל כך לאסור הבמות משנבנה בית עולמים היינו שעל ידי הבמות גרמו להם לישראל שנמנעו לעלות לרגל ומזבחים ומקטרים בבמות, ומשהתחילו לזבוח ולקטר בבמות עוד הוסיפו למעול מעל לזבוח ולקטר לעגלים שבבית אל ושבדן.
 
 
 השמר לך פן תעלה עולותיך בכל מקום, “Take heed not to offer your burnt offerings at any place;” the reason why the Torah is so insistent that offerings not be brought other than at a central location, is that seeing the Israelites are supposed to make at least three pilgrimages a year to the Temple in Jerusalem, if they were legally able to offer the sacrifices that they need to offer also on private altars, many would use that as an excuse not to make the pilgrimages to Jerusalem. Once they would get into the habit to offer sacrifices to Hashem on private altars, it would be a small step to also offer some sacrifices, such as calves, to other “deities.” [As we saw once Jerobam erected these calves by blocking the highways to Jerusalem to pilgrims. (Compare Kings I chapter 12) Ed.]
@@ -55392,7 +55392,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:15:1)
 
 
-**תזבח ואכלת בשר**פרש״‎י אין לך בהם היתר גזה, כלומר הגוזז עובר בלא תגזוז אבל הגזה מותרת בהנאה כדאמרינן התם שער של בכור שהניחו בחלון ומת מותר. ועוד פרש״‎י אין לך בהן היתר חלב כאן משמע שהחלב אסור בהנאה מן התורה ובמעילה אמרינן חלב המוקדשין וביצת תורין לא נהנין ולא מועלין ומדלא מועלין אלמא ליכא איסורא מדאורייתא אלא מדרבנן אלא י״‎ל אם היתה חולבת בשעה שהקדישה החלב אסור אף דאורייתא אבל כשאינה חולבת בשעת הקדש אינו אסור אלא מדרבנן.
+**תזבח ואכלת בשר** פרש״‎י אין לך בהם היתר גזה, כלומר הגוזז עובר בלא תגזוז אבל הגזה מותרת בהנאה כדאמרינן התם שער של בכור שהניחו בחלון ומת מותר. ועוד פרש״‎י אין לך בהן היתר חלב כאן משמע שהחלב אסור בהנאה מן התורה ובמעילה אמרינן חלב המוקדשין וביצת תורין לא נהנין ולא מועלין ומדלא מועלין אלמא ליכא איסורא מדאורייתא אלא מדרבנן אלא י״‎ל אם היתה חולבת בשעה שהקדישה החלב אסור אף דאורייתא אבל כשאינה חולבת בשעת הקדש אינו אסור אלא מדרבנן.
 
 
 תזבח ואכלת בשר, “you will slaughter and proceed to eat meat;” Rashi comments on this that the Torah does not speak about animals raised for food, but about animals raised to be offered as a sacrifice on the altar. What the Torah actually comes to approve here is the killing for food of animals raised for a holy purpose. According to Rashi, based on Sifri, the Torah speaks here of an animal that had been raised by its owner to be offered as a sacrifice. Before it could be sacrificed however, it developed a blemish that disqualified it as the sacrifice it had been intended for. This animal may now be slaughtered and its meat be eaten, though its wool may not be shorn nor may it not be milked for its milk to be drunk. The word: רק, “only, except,” is the hint of what is the true meaning of the verse. An animal destined as a sacrifice, when disqualified through a permanent blemish, may be used by its owner secularly only as food, but not for any other mundane purpose. However, if it had been shorn by someone other than the owner, the wool is not subject to any restrictions just because it had originally grown on the back of an animal that had been sanctified. The subject and its ramifications are discussed in the Talmud tractate Meilah folio 12. [Since, unfortunately for the last 2000 years this subject is not of practical significance, I have not given some more details mentioned in the Talmud there. Ed.]
@@ -55403,7 +55403,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:15:2)
 
 
-**הטמא והטהור [יחדיו] יאכלנו**בין טמא בין טהור רשאין לאכלו מה שאין כן קודם שנפל בו מום שהטמא האוכלו חייב כרת.
+**הטמא והטהור [יחדיו] יאכלנו** בין טמא בין טהור רשאין לאכלו מה שאין כן קודם שנפל בו מום שהטמא האוכלו חייב כרת.
 
 
 הטמא והטהור יחדיו “the ritually pure and the ritually impure, may eat it together.” Prior to that animal’s disqualification by its blemish, the ritually impure person would have been forbidden to eat of its meat. The penalty for doing so knowingly, is karet, posthumous separation from the Jewish people.
@@ -55414,7 +55414,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:16:1)
 
 
-**רק הדם לא תאכלו**אעפ״‎י שע״‎י פדיון אני מתיר לך הבשר שהיתה אסורה מתחלה הדם אין אני מתיר לך, והוא הדין לחלב שאינו מותר אלא נקט ליה דם משום דאית ביה מילי אחריני שהדם נוהג בבהמה חיה ועוף בין טמאים בין טהורים וחלב אינו נוהג אלא בבהמה טהורה בלבד פרק כל הבשר.
+**רק הדם לא תאכלו** אעפ״‎י שע״‎י פדיון אני מתיר לך הבשר שהיתה אסורה מתחלה הדם אין אני מתיר לך, והוא הדין לחלב שאינו מותר אלא נקט ליה דם משום דאית ביה מילי אחריני שהדם נוהג בבהמה חיה ועוף בין טמאים בין טהורים וחלב אינו נוהג אלא בבהמה טהורה בלבד פרק כל הבשר.
 
 
 רק הדם לא תאכלו, “only the blood you must not eat.” Even though the Torah permits every Jew to eat the meat through a process of redemption, i.e. paying compensation to the Temple treasury for the one time sanctified animal, plus a small premium, its blood had been forbidden already prior to this animal having been sanctified, so how could it possibly be released through redemption? The same rule applies to the forbidden fat parts of any animal slated as a sacrifice. The reason why the Torah singled out blood as its example, is that blood of any animal, whether fit to become a sacrifice or not, is forbidden, whereas the fat of those animals not suitable as sacrifices were never forbidden. (Compare Talmud tractate Chulin folio 117)
@@ -55425,7 +55425,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:17:1)
 
 
-**לא תוכל**פרש״‎י רבי יהושע בן קרחה אומר יכול אתה אבל אינך רשאי כיוצא בו ואת היבוסי וגו׳‎ לפי שכרת להם אברהם ברית כשלקח מהם מערת המכפלה לא יבוסים היו אלא חתים היו אלא על שם העיר ששמה יבוס, כך מפורש בפרקי דר׳‎ אליעזר. ומה שפרש״‎י בספר שמואל ואת היבוסי מזרעו של אבימלך היו היינו דלא כרבי יהושע, ואף כי כתוב אם תשקור לי ולניני ולנכדי וכבר עברו אותן דורות בימי דוד מ״‎מ רואין היו השבועה כתובה על הפסחים וסבורין שעדיין השבועה קיימת.
+**לא תוכל** פרש״‎י רבי יהושע בן קרחה אומר יכול אתה אבל אינך רשאי כיוצא בו ואת היבוסי וגו׳‎ לפי שכרת להם אברהם ברית כשלקח מהם מערת המכפלה לא יבוסים היו אלא חתים היו אלא על שם העיר ששמה יבוס, כך מפורש בפרקי דר׳‎ אליעזר. ומה שפרש״‎י בספר שמואל ואת היבוסי מזרעו של אבימלך היו היינו דלא כרבי יהושע, ואף כי כתוב אם תשקור לי ולניני ולנכדי וכבר עברו אותן דורות בימי דוד מ״‎מ רואין היו השבועה כתובה על הפסחים וסבורין שעדיין השבועה קיימת.
 
 
 לא תוכל לאכול, “you cannot eat;” Rashi quotes Rabbi Joshua son of Korchah as saying that the words לא תוכל, do not mean that the Levites are physically unable to eat the tithes in their homes or towns, but that they are forbidden to do so. [What applies to the first tithe given to the Levite also applies to the “second” tithe that the Israelite during the respective years may consume himself but only in Jerusalem, or other designated town housing the Tabernacle at the time. If such second tithe has been redeemed by the farmer, then the money received must be spent in Jerusalem or its equivalent, for food, drink or clothing and such for the farmer and his family. The same applies to other gifts given to the priests, such as the firstlings of the harvest each year. The “gift” known as t’rumah, from the grain fields, may be eaten in the priest’s home by himself and his family and household.] According to Rashi on Joshua 15,63, the words ולא יכלו בני יהודה להורישם, “and the members of the tribe of Yehudah were unable to dislodge the Jebusite from their city (Jerusalem)” are also to be understood as a prohibition. i.e. the covenant made between Avraham and Avimelech for four generations, had not yet expired, so that G-d had not yet given permission for the Israelites to conquer that part of the land of Israel. The inhabitants of that city at that time were not Jebusites, i.e. Canaanites, to whom that covenant did not apply, but were Philistines to whom it did apply.)
@@ -55436,7 +55436,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:17:2)
 
 
-**לאכל בשעריך מעשר דגנך**עם הלויים מדבר במעשר ראשון ועם ישראל במעשר שני.
+**לאכל בשעריך מעשר דגנך** עם הלויים מדבר במעשר ראשון ועם ישראל במעשר שני.
 
 
 לאכול בשעריך מעשר דגנך, “you may not eat in your gates tithes of your grain harvest.” After noting that Levites and their families may eat the First Tithe in their homes, Moses addresses the Israelites and instructs them that the second tithe (or food bought with the money used to redeem the second tithe) must not be eaten in their homes but only in Jerusalem.
@@ -55447,7 +55447,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:17:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:17:3)
 
 
-**ובכרת בקרך וצאנך**והלא הבכור אינו נאכל אלא לכהנים והאי קרא בישראל כתיב אלא מפרישין היו ממנו שני ולדות הראשון של בהמה הבכור לכהן, והשני להם, ודרכן של ישראל לאכול בירושלים את שלהם כעין מעשר שני. ד״‎א בנקבות בכורות הכתוב מדבר ודרכן של ישראל לאכלן בירושלים ובירושלמי פלוגתא מהני תרי לישני. ד״‎א בבכור ממש דבר הכתוב ועם הכהנים מדבר כי הכהנים וגם הלויים בכלל ישראל הם כמו לפני ה׳‎ אלוקיך תאכלנו שפירושו מי שחייב לאכלו.
+**ובכרת בקרך וצאנך** והלא הבכור אינו נאכל אלא לכהנים והאי קרא בישראל כתיב אלא מפרישין היו ממנו שני ולדות הראשון של בהמה הבכור לכהן, והשני להם, ודרכן של ישראל לאכול בירושלים את שלהם כעין מעשר שני. ד״‎א בנקבות בכורות הכתוב מדבר ודרכן של ישראל לאכלן בירושלים ובירושלמי פלוגתא מהני תרי לישני. ד״‎א בבכור ממש דבר הכתוב ועם הכהנים מדבר כי הכהנים וגם הלויים בכלל ישראל הם כמו לפני ה׳‎ אלוקיך תאכלנו שפירושו מי שחייב לאכלו.
 
 
 ובכורות בקרך וצאנך, nor the firstlings of your cattle or flocks. Seeing that the firstlings may only be eaten by the priests, this verse appears to present a difficulty; why would it be addressed to the Israelites as a whole? It could not refer to firstlings that had been born blemished. Apparently, the farmers would set aside two “firstlings.” The first would be given to the priest, and the second would be treated as sanctified also, and therefore be consumed only in Jerusalem, as if it were part of a second tithe. An alternate interpretation of this phrase: the verse speaks of firstling animals that had been born as females and thus did not have to be given to the priests. The farmers would eat these female firstborns in Jerusalem, voluntarily. In the Jerusalem Talmud there is a dispute concerning the accuracy of this version. One opinion treats the verse as applying to a regular male firstling animal, in which case Moses would have been addressing only the priests, whereas the second opinion claims that there is no problem as the priests are also Israelites and Moses did not need to address them separately. [Seeing that this quotation from the Jerusalem Talmud has not been found by Rabbi Chavell on whose annotations I base myself, I may be forgiven for feeling a little confused. Ed.] לפני ה' אלוקיך, “in the presence of the Lord your G-d, i.e. on sacred ground in the Temple precincts,” Moses addresses whoever this applies to, without spelling out who they are.
@@ -55458,7 +55458,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:19:1)
 
 
-**כל ימיך**אף בשמיטין ויובלות.
+**כל ימיך** אף בשמיטין ויובלות.
 
 
 כל ימיך, “as long as you live.” This includes even the years of sh’mittah and Jubilee years when no crops are harvested. (Sifri)
@@ -55469,7 +55469,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:19:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:19:2)
 
 
-**על אדמתך**הואיל ויש לישראל נחלה בארץ וללוי אין נחלה צריך שיתנו עיניהם עליהם בשעה שהם שרויין על אדמתן אבל בגולה לא שכשם שאין ללוי נחלה כך אין לישראל נחלה.
+**על אדמתך** הואיל ויש לישראל נחלה בארץ וללוי אין נחלה צריך שיתנו עיניהם עליהם בשעה שהם שרויין על אדמתן אבל בגולה לא שכשם שאין ללוי נחלה כך אין לישראל נחלה.
 
 
 על אדמתך, “on your soil.” Seeing that only the ordinary Israelites possess ancestral land in Israel, as distinct from the Levites, the Israelites are obligated to look after the needs of the Levites as long as they are on their own land, but not when all the Jews are in exile, and the ordinary Israelites do not enjoy the advantage of owning ancestral land.
@@ -55480,7 +55480,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:1)
 
 
-**כי ירחיב**פרשה זו נאמרה כבר למעלה וחזר ושנאה לפי שנאמר בה למטה ועשית עולותיך. ד״‎א לפי שכל מה שכתב בה תדיר הוא בכל יום וחזר ושנאן כדי שיהיו רגילין ובקיאים בו.
+**כי ירחיב** פרשה זו נאמרה כבר למעלה וחזר ושנאה לפי שנאמר בה למטה ועשית עולותיך. ד״‎א לפי שכל מה שכתב בה תדיר הוא בכל יום וחזר ושנאן כדי שיהיו רגילין ובקיאים בו.
 
 
 כי ירחיב, “when He will expand, etc.” the content of this paragraph has already been written in verses 15-16 of our chapter. Why was it repeated? The reason is verse 27, in which Moses emphasises that the law to offer sacrificial offerings only in the Temple designated by G-d, i.e. Jerusalem is not affected by the size of country. An alternate interpretation: seeing that the laws Moses speaks about apply daily, he repeats them so that the people will be thoroughly familiar with them.
@@ -55491,7 +55491,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:2)
 
 
-**כאשר דבר לך**והיכן דבר ושתי את גבולך וגו'.
+**כאשר דבר לך** והיכן דבר ושתי את גבולך וגו'.
 
 
 כאשר דבר לך, “as He has said to you (promised);” We find this promise in Exodus 23,31, 'ושתי את גבולך וגו, “I will set your borders, etc.;” [an area far in excess of the Israel of King Solomon. Ed.]
@@ -55502,7 +55502,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:3)
 
 
-**ואמרת אכלה בשר**מכאן שלא יהא אדם לוקח ליטרא בשר אלא אם כן נמלך תחלה.
+**ואמרת אכלה בשר** מכאן שלא יהא אדם לוקח ליטרא בשר אלא אם כן נמלך תחלה.
 
 
 ואמרת אוכלה בשר, and you say: “I wish to eat meat” (other than sacrificial meat) from this verse we see that one should not eat without first having prepared it ritually. [You do not eat meat as you eat an apple or a pear. Meat must be soaked and salted to remove all traces of blood before it is fit to be eaten. Ed.]
@@ -55513,7 +55513,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:20:4)
 
 
-**כי תאוה נפשך**כי במקום אם.
+**כי תאוה נפשך** כי במקום אם.
 
 
 כי תאוה נפשך, “when you experience a true craving for meat.” The word כי in this verse is used as an alternative for the word אם, “if” or “when.”
@@ -55524,7 +55524,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:21:1)
 
 
-**כי ירחק ממך המקום**על אותן שאינן מארץ כנען הכתוב מדבר ואעפ״‎כ דינם כמשפט שעריך.
+**כי ירחק ממך המקום** על אותן שאינן מארץ כנען הכתוב מדבר ואעפ״‎כ דינם כמשפט שעריך.
 
 
 כי ירחק ממך המקום, “for the place (the Temple) is located far distant from you.” The Torah here addresses Israelites who dwell beyond the borders of the Holy Land. In spite of this, the same law applies to them as to those who dwell within it.
@@ -55535,7 +55535,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:22:1)
 
 
-**הטמא והטהור יחדיו**אינו אומר שיאכלוהו בקערה אחת אלא כל אחד יאכל בפני עצמו דוגמא ויענו כל העם יחדו וגו'.
+**הטמא והטהור יחדיו** אינו אומר שיאכלוהו בקערה אחת אלא כל אחד יאכל בפני עצמו דוגמא ויענו כל העם יחדו וגו'.
 
 
 הטמא והטהור יחדו, “the ritually impure together with the ritually pure.” Moses does not suggest that they both eat from the same bowl, as that would result in the ritually pure person becoming contaminated with a degree of the impurity of the ritually impure person. But they can both eat meat which was duly slaughtered etc., but not offered as a sacrifice, at the same table. Another example of the word יחדו, “together,” being used in this sense is Exodus 19,8: ויענו כל העם יחדו, “all the people responded together.”
@@ -55546,7 +55546,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:26:1)
 
 
-**תשא ובאת אל המקום**הוא שאנו אומרים בתפלה במועדות והשיאנו ה׳‎ אלקינו את ברכת מועדיך וכו'.
+**תשא ובאת אל המקום** הוא שאנו אומרים בתפלה במועדות והשיאנו ה׳‎ אלקינו את ברכת מועדיך וכו'.
 
 
 תשא ובאת אל המקום, “you shall take and go to the place;” when we pray on the festivals we say in our mussaph prayer: והשיאנו ה' אלוקינו את ברכת מועדיך, “cause us O Lord our G-d to take with us the blessing of Your festivals, etc.”
@@ -55557,7 +55557,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:27:1)
 
 
-**ודם זבחיך**שלמיך.
+**ודם זבחיך** שלמיך.
 
 
 ודם זבחיך, “and the blood of your meat offerings,” this is a reference to the socalled sh’lamim, “peace offerings,” (consumed in the main by the donors)
@@ -55568,7 +55568,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:27:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:27:2)
 
 
-**והבשר תאכל**הכהן את הראוי לו וישראל את הראוי לו.
+**והבשר תאכל** הכהן את הראוי לו וישראל את הראוי לו.
 
 
 והבשר תאכל, “and the meat you may eat;” [as opposed to the blood and the fat parts. Ed.] the meat will be consumed by the priest on duty at that time according to the priestly roster, or the common Israelite, depending on the type of offering and the parts of the animal designated for either priest or laymen. (Ibn Ezra).
@@ -55579,7 +55579,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:29:1)
 
 
-**כי יכרית**וגו׳‎ נסמכה פרשה זו כאן שהרי אם לא יכרית את הגויים לא ירחיב את גבולך.
+**כי יכרית** וגו׳‎ נסמכה פרשה זו כאן שהרי אם לא יכרית את הגויים לא ירחיב את גבולך.
 
 
 כי יכרית ה' אלוקיך, “when the Lord your G-d will cut off, etc.” this paragraph has been inserted here, as unless G-d cuts off the gentile nations, how is He going to widen the boundaries of your Land?
@@ -55590,7 +55590,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:29:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:29:2)
 
 
-**לרשת אותם מפניך**תיבת **מפניך**קאי אכי יכרית.
+**לרשת אותם מפניך** תיבת **מפניך** קאי אכי יכרית.
 
 
 לרשת אותם מפניך, “and to dispossess them on your account;” the word מפניך actually is the continuation of the beginning of the verse, i.e. כי יכרית.
@@ -55601,7 +55601,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:31:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/12:31:1)
 
 
-**אשר שנא**אפי׳‎ אתה עובד הקב״‎ה באותה עבודה שהם עובדים את אלהיהם אתה מכעיסו.
+**אשר שנא** אפי׳‎ אתה עובד הקב״‎ה באותה עבודה שהם עובדים את אלהיהם אתה מכעיסו.
 
 
 אשר שנא, “which He hates;” He hates these rituals even if you employ them in order to serve Him;” it would enrage him.
@@ -55612,7 +55612,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:1:1)
 
 
-**לא תסף עליו**הסמ״‎ך נקודה בצרי. **עליו**מן הבקר ומן הצאן והתורים ובני יונה תקריבו את קרבנכם ולא תוסף עליו להקריב בניך ובנותיך.
+**לא תסף עליו** הסמ״‎ך נקודה בצרי. **עליו** מן הבקר ומן הצאן והתורים ובני יונה תקריבו את קרבנכם ולא תוסף עליו להקריב בניך ובנותיך.
 
 
 לא תוסף עליו, “do not add thereto;” the letter ס here has the vowel tzeyre under it.עליו, additional numbers of sheep, goats of bulls to the offerings. Neither must you add other categories of offerings, such as your sons or daughters.
@@ -55623,7 +55623,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:1:2)
 
 
-**ולא תגרע ממנו**מן המינים שהכשרתי לך לקרבן.
+**ולא תגרע ממנו** מן המינים שהכשרתי לך לקרבן.
 
 
 ולא תגרע ממנו, “neither are you to detract from the number of animal species that I have authorized for of offerings”.
@@ -55634,7 +55634,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:2:1)
 
 
-**כי יקום בקרבך נביא**נסמכה כאן בשביל עבודת כוכבים שדבר בה בסמוך.
+**כי יקום בקרבך נביא** נסמכה כאן בשביל עבודת כוכבים שדבר בה בסמוך.
 
 
 כי יקום בקרבך נביא, “if a prophet arises in your midst;” this subject is introduced here as the subject of idolatry will follow thereafter.
@@ -55645,7 +55645,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:3:1)
 
 
-**ובא האות והמופת**וי״‎ו במקום או, כלומר או המופת דוגמא מכה אביו ואמו, ועוד הרבה. תניא אר״‎ע ח״‎ו שהקב״‎ה מעמיד חמה לעוברי רצונו אלא בנביא שמתחלתו היה נביא אמת ולבסוף נביא שקר כגון חנניה בן עזור דבר הכתוב והכי קאמר קרא אם יקום בקרבך נביא אמת ובעוד שהוא נביא אמת ונתן לך אות או מופת על דברים שאמר לו הקב״‎ה **ובא האות והמופת**שאמר ואח״‎כ נעשה נביא שקר ואומר לך עבוד עבודת כוכבים ויכול אתה לסמוך עליו בהרבה אותות שראית על ידו לכך נאמר לא תשמע אל דברי הנביא ההוא, וא״‎ת מאחר שסופו לקלקל למה נתן הקב״‎ה את רוחו עליו להיותו נביא אמת פן יטעה את בניו. תשובה לדבר כי מנסה ה׳‎ אלוקיכם אתכם וגו׳‎ וכ״‎ש אם יעשה האות ע״‎י מכשפות או ע״‎י אחיזת עיניים או ע״‎י גנבה כגון ששמע דברי נביא אמת והלך הוא ואמר כן בשם עבודת כוכבים לא תשמע לו אלא אחרי ה׳‎ אלוקיכם תלכו.
+**ובא האות והמופת** וי״‎ו במקום או, כלומר או המופת דוגמא מכה אביו ואמו, ועוד הרבה. תניא אר״‎ע ח״‎ו שהקב״‎ה מעמיד חמה לעוברי רצונו אלא בנביא שמתחלתו היה נביא אמת ולבסוף נביא שקר כגון חנניה בן עזור דבר הכתוב והכי קאמר קרא אם יקום בקרבך נביא אמת ובעוד שהוא נביא אמת ונתן לך אות או מופת על דברים שאמר לו הקב״‎ה **ובא האות והמופת** שאמר ואח״‎כ נעשה נביא שקר ואומר לך עבוד עבודת כוכבים ויכול אתה לסמוך עליו בהרבה אותות שראית על ידו לכך נאמר לא תשמע אל דברי הנביא ההוא, וא״‎ת מאחר שסופו לקלקל למה נתן הקב״‎ה את רוחו עליו להיותו נביא אמת פן יטעה את בניו. תשובה לדבר כי מנסה ה׳‎ אלוקיכם אתכם וגו׳‎ וכ״‎ש אם יעשה האות ע״‎י מכשפות או ע״‎י אחיזת עיניים או ע״‎י גנבה כגון ששמע דברי נביא אמת והלך הוא ואמר כן בשם עבודת כוכבים לא תשמע לו אלא אחרי ה׳‎ אלוקיכם תלכו.
 
 
 ובא האות והמופת, “and the sign or wonder predicted will come to pass;” the letter ו in the word והמופת means: “or.”We have a similar construction in Exodus 21,15, where the line: ומכה אביו ואמו, means: “anyone who strikes his father or his mother.” Similar constructions occur in Exodus 21,17, and in numerous other places in the Torah. The Sifri quotes a Baraitha in which Rabbi Akiva is cited as saying that we must not be misled into believing that G-d would interfere with the position of sun or moon in order to comply with the wishes of a false prophet. What is meant in our verse is that a true prophet, who has in the past performed miracles, and had thus legitimised himself by having performed such miracles, has become a heretic and the people now believe him, not knowing that he has become a heretic. If such a prophet would call on the people to perform acts of idolatry, he must not be believed, regardless of the fact that at one time he was a legitimate prophet. No true prophet is to be believed if his message entails violating laws of the Torah, regardless of how many times he had in the past demonstrated that he was a true prophet, unless when he did so he said that he suggested such a violation only as a one time emergency measure due to exceptional circumstances. If you were to ask, that seeing that G-d knew in advance that such a prophet would turn into a heretic, so why did He equip him with prophetic powers in the first place?The Torah answers this question by telling us that it is G-d’s way of testing our faith in Moses’ Torah being the one and only Torah He has given us, and that it will not undergo changes in the course of history. (verse 4) This is even more true, when the socalled prophet performs acts by a slight of hand which deceive the onlookers into believing that he had performed miracle. The same is true if such a charlatan knows how to trick you into believing that you had heard things in the name of the Lord, things which he had never heard from G-d. Do not let either your eyes or your ears deceive you when the subject is the inviolability of the laws of the Torah. You must follow only the revealed word of G-d as handed down by Moses in the Torah.
@@ -55656,7 +55656,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:4:1)
 
 
-**לא תשמע אל דברי הנביא ההוא**ואין הדין נותן להיות האות שלו גדול מן הצווי שלי שהרי מעכשיו אני מזהירכם ומצוה אתכם על זאת.
+**לא תשמע אל דברי הנביא ההוא** ואין הדין נותן להיות האות שלו גדול מן הצווי שלי שהרי מעכשיו אני מזהירכם ומצוה אתכם על זאת.
 
 
 לא תשמע אל דברי הניא ההוא, “do not listen to the words of that “prophet;” it is illogical to believe that such a prophet’s miracle could override My commandments to you, seeing that I have warned you of the possibility of such false prophets arising already before any such person did in fact claim to be My prophet.
@@ -55667,7 +55667,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:4:2)
 
 
-**כי מנסה**כבר פירשתי כי אין נסיון בשביל הקב״‎ה כי הכל גלוי לפניו.
+**כי מנסה** כבר פירשתי כי אין נסיון בשביל הקב״‎ה כי הכל גלוי לפניו.
 
 
 כי מנסה “for He is testing;” I already explained the meaning of this “test.”
@@ -55678,7 +55678,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:4:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:4:3)
 
 
-**הישכם**היו״‎ד נקודה בחיר״‎ק.
+**הישכם** היו״‎ד נקודה בחיר״‎ק.
 
 
 הישכם, the letter י in this word has the vowel chirik.
@@ -55689,7 +55689,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:6:1)
 
 
-**כי דבר סרה**דברים כדי להסיר אתכם מיראתו, אזהרה למדיח מנין תלמוד לומר לא ישמע על פיך.
+**כי דבר סרה** דברים כדי להסיר אתכם מיראתו, אזהרה למדיח מנין תלמוד לומר לא ישמע על פיך.
 
 
 כי דבר סרה, “for something perverse;” he falsified the message he claimed to have received from Me,” What he did was to lead you astray from revering Me. Where is the warning to such a false prophet not to practice his perversion given? It has been spelled out in the words of the Torah, with which he his familiar, “do not listen to him!” (Exodus 23,13) (Compare Torah sh’leymah by Rabbi Menachem Kasher item 182 on that verse.)
@@ -55700,7 +55700,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:7:1)
 
 
-**אחיך בן אמך**הוא הדין לבן אביך אלא דבר הכתוב בהווה לפי שהוא אוהבו ורגיל אצלו יותר מן אחיו בן אביו לפי שאינו חולק עמו בנחלה.
+**אחיך בן אמך** הוא הדין לבן אביך אלא דבר הכתוב בהווה לפי שהוא אוהבו ורגיל אצלו יותר מן אחיו בן אביו לפי שאינו חולק עמו בנחלה.
 
 
 אחיך בן אמך, “your brother, the son of your mother.” The same applies to “your brother, the son of your father;” the reason why the Torah chose as its example the brother, son of your mother,” is that normally the bonds to one’s mother are closer, and one is in the same house with one’s mother all the time, while the father is in the field or elsewhere outside the house, earning his livelihood. Moreover, brotherly love to one another is often tainted by the fact that one has to share the father’s inheritance with one’s brother of the father, but not with a brother of the same mother.
@@ -55711,7 +55711,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:9:1)
 
 
-**לא תאבה לו**פרש״‎י לא תהי תאב לו לא תאהבנו לפי שנאמר ואהבת לרעך כמוך, את זה לא תאהב **ולא תשמע אליו**בהתחננו על נפשו למחול לו, לפי שנאמר עזוב תעזוב עמו לזה לא תעזוב עמו. פרש״‎י נקט ליה לשון הברייתא והתרגום משבק תשבוק מה די בלבך עלוהי ותפרק עמיה פי׳‎ בשונא דעלמא אתה חייב לעזוב שנאתו אבל לזה המסית לא תעזוב שנאתו ולא תאבה לו.
+**לא תאבה לו** פרש״‎י לא תהי תאב לו לא תאהבנו לפי שנאמר ואהבת לרעך כמוך, את זה לא תאהב **ולא תשמע אליו** בהתחננו על נפשו למחול לו, לפי שנאמר עזוב תעזוב עמו לזה לא תעזוב עמו. פרש״‎י נקט ליה לשון הברייתא והתרגום משבק תשבוק מה די בלבך עלוהי ותפרק עמיה פי׳‎ בשונא דעלמא אתה חייב לעזוב שנאתו אבל לזה המסית לא תעזוב שנאתו ולא תאבה לו.
 
 
 לא תאבה לו, “you shall not consent to him (his suggestion) according to Rashi the root of the word is אהב, Hence the meaning of the line is: “do not profess to love him;” we have a similar construction when the Torah asks us to love our fellow human beings as thyself in Leviticus 19,18. ולא תשמע אליו, “and to not even listen to him.” If he pleads with you to forgive him, in order not to report his criminal suggestions to the authorities, although as a rule the Torah teaches us not to abandon a person in need, (Exodus 23,5), in this instance this rule is to be ignored. Even though we are not to indulge in reciprocal hatred when the hatred has been initiated by the other person, in this instance we must react differently and prevent the spread of idolatry by enabling such a person to convert naive people to his seduction.
@@ -55722,7 +55722,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:11:1)
 
 
-**באבנים ומת**עד שימות, מלמד שאם לא מת בראשונים ימות בשניה. אזהרה להדיוט המסית מנין ת״‎ל וכל העם ישמעו ויראו ולא יוסיפו לעשות וגו'.
+**באבנים ומת** עד שימות, מלמד שאם לא מת בראשונים ימות בשניה. אזהרה להדיוט המסית מנין ת״‎ל וכל העם ישמעו ויראו ולא יוסיפו לעשות וגו'.
 
 
 באבנים ומת, “with stones so that he will die.” The stoning is to continue until the false prophet or seducer will die. If the first rock did not kill him then more rocks will be hurled at him. (Sifri) Where did the Torah issue its warning against such seducers who had not claimed to be prophets able to perform miracles? Compare verse 12 and how it is explained in the Talmud tractate Sanhedrin folio 63.
@@ -55733,7 +55733,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:18:1)
 
 
-**ולא ידבק בידך מאומה מן החרם**שלא תהא נראה מתכוין להנאתך לשלול שלל ולבוז בז.
+**ולא ידבק בידך מאומה מן החרם** שלא תהא נראה מתכוין להנאתך לשלול שלל ולבוז בז.
 
 
 ולא ידבק בידך מאומה מן החרם, “none of the loot shall cleave to your hand lest it appear that you wanted to “take the spoil and seize the booty.” (Isaiah 10.6). (B’chor shor)
@@ -55744,7 +55744,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:18:2)
 
 
-**ורחמך**החי״‎ת בפתח והמ״‎ם בשוא.
+**ורחמך** החי״‎ת בפתח והמ״‎ם בשוא.
 
 
 ורחמך, “and He will have compassion on you.” The letter ר in the word ורחמך has the vowel chirik, followed by the vowel patach under the letter ח, and the semi vowel sh’va, under the letter .מ
@@ -55755,7 +55755,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:18:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/13:18:3)
 
 
-**והרבך**למלאת חסרון בעיר אחרת.
+**והרבך** למלאת חסרון בעיר אחרת.
 
 
 והרבך, “and He will cause you to multiply” in another city [to compensate for the destruction of the idolatrous city.]
@@ -55766,7 +55766,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:1:1)
 
 
-**בנים אתם**נסמכה פרשה זו לכאן להזהיר שלא יתגודדו לפי שמא יש במתי עיר הנדחת אב או בן או אח או שום קרוב.
+**בנים אתם** נסמכה פרשה זו לכאן להזהיר שלא יתגודדו לפי שמא יש במתי עיר הנדחת אב או בן או אח או שום קרוב.
 
 
 בנים אתם, “you are the children, etc.;” this paragraph has been inserted here in order to warn you not to observe pagan methods of expressing mourning after the death of close relatives. Possibly, one of the inhabitants of the idolatrous city discussed in the previous paragraph was a close relative, and you might have had to observe mourning rites as he or she had been put to death as a result of that city’s destruction.
@@ -55777,7 +55777,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:1:2)
 
 
-**בנים אתם לה׳‎ אלקיכם**לפיכך לא תתגודדו על מה שיארע לכם אפי׳‎ אינך מבין מדוע אירע לך כך אלא סמוך עליו כי כל מעשיו של הקב״‎ה לטובה כמו הקטנים שאינם מבינים מעשה אביהם אלא סומכים הם עליו.
+**בנים אתם לה׳‎ אלקיכם** לפיכך לא תתגודדו על מה שיארע לכם אפי׳‎ אינך מבין מדוע אירע לך כך אלא סמוך עליו כי כל מעשיו של הקב״‎ה לטובה כמו הקטנים שאינם מבינים מעשה אביהם אלא סומכים הם עליו.
 
 
 בנים אתם לה' אלוקיכם, “you are children of the Lord your G-d;” it is just because you are children of Mine that you shall not cut yourself because of what happened (the death of a family member) even if you do not understand why this happened to you but you must accept that all of G-d’s actions are for the best. Just as small children do not always understand what their father does, but appreciate that it is for their benefit, the same is true in your relationship to Me.
@@ -55788,7 +55788,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:1:3)
 
 
-**ולא תשימו קרחה בין עיניכם למת**אם מת אביכם לא תתגודדו ולא תעשו קרחה ואל תצטערו יותר מדאי כי אינכם יתומים בכך שהרי יש לכם אב גדול חי וקיים הוא הקב״‎ה, ועוד כי עם קדוש אתה ואינך רשאי לנוול עצמך.
+**ולא תשימו קרחה בין עיניכם למת** אם מת אביכם לא תתגודדו ולא תעשו קרחה ואל תצטערו יותר מדאי כי אינכם יתומים בכך שהרי יש לכם אב גדול חי וקיים הוא הקב״‎ה, ועוד כי עם קדוש אתה ואינך רשאי לנוול עצמך.
 
 
 ולא תשימו קרחה בין עיניכם למת, “neither are you to make bald spots between your eyes for the dead.” Even if your father died, you are not as bereaved as would be one of the gentiles who lost his father, as you have a Father in heaven who will never die. Furthermore, you are a holy nation, and as such are not at liberty to desecrate your bodies.
@@ -55799,7 +55799,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:3:1)
 
 
-**לא תאכל כל תועבה**סמכו כאן לפי שכתוב למעלה כי עם קדוש אתה לה׳‎ אלוקיך ותהיו מובדלים מן הכנענים האוכלים טומאות ותועבות רק תאכל טהרות.
+**לא תאכל כל תועבה** סמכו כאן לפי שכתוב למעלה כי עם קדוש אתה לה׳‎ אלוקיך ותהיו מובדלים מן הכנענים האוכלים טומאות ותועבות רק תאכל טהרות.
 
 
 לא תאכל כל תועבה, “you must not eat anything that is abominable.” This subject is linked here to that of forbidden rites of mourning, as it too is part of your being a holy nation, as repeated in the last verse. Holiness, i.e. apartness, means, among other things, that your food is different from that of the pagans, who eat all kinds of abominations. You are to eat only what is ritually pure.
@@ -55810,7 +55810,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:3:2)
 
 
-**[כל תועבה**שום תועבה].
+**[כל תועבה** שום תועבה].
 
 
 ###### Chizkuni, Deuteronomy 14:5:1
@@ -55818,7 +55818,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:1)
 
 
-**איל**ציר״‎ף בלע״‎ז.
+**איל** ציר״‎ף בלע״‎ז.
 
 
 איל, “the hart, etc;” [our author proceeds to translate the names of these seven species into medieval French, something of little use my readers. Ed.] In plain English, permitted species of mammals are: ox, sheep, goat; deer, gazelle, roebuck, wild goat, ibex, antelope and mountain sheep plus unnamed species (if there are such) displaying the identification marks listed by the Torah.
@@ -55829,7 +55829,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:2)
 
 
-**צבי**צברי״‎ל שולבי״‎א.
+**צבי** צברי״‎ל שולבי״‎א.
 
 
 ###### Chizkuni, Deuteronomy 14:5:3
@@ -55837,7 +55837,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:3)
 
 
-**ויחמור**ביבר״‎א כדאמרינן בבכורות הני ביעי דיחמורא.
+**ויחמור** ביבר״‎א כדאמרינן בבכורות הני ביעי דיחמורא.
 
 
 ###### Chizkuni, Deuteronomy 14:5:4
@@ -55845,7 +55845,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:4)
 
 
-**אקו**אשטנבו״‎ק.
+**אקו** אשטנבו״‎ק.
 
 
 ###### Chizkuni, Deuteronomy 14:5:5
@@ -55853,7 +55853,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:5)
 
 
-**דישון**שגל״‎א.
+**דישון** שגל״‎א.
 
 
 ###### Chizkuni, Deuteronomy 14:5:6
@@ -55861,7 +55861,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:6](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:6)
 
 
-**תאו**שוליי״‎א תאו הוא תוא.
+**תאו** שוליי״‎א תאו הוא תוא.
 
 
 ###### Chizkuni, Deuteronomy 14:5:7
@@ -55869,7 +55869,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:7](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:5:7)
 
 
-**זמר**לא איתפרש.
+**זמר** לא איתפרש.
 
 
 ###### Chizkuni, Deuteronomy 14:6:1
@@ -55877,7 +55877,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:6:1)
 
 
-**וכל בהמה מפרסת פרסה**אע״‎פ שמנאן בשמן הואיל ואינך בקי בשמותיהן נותן לך סימן בהן להבדיל הטהורות מן הטמאות. **מפרסת פרסה ושסעת שסע שתי פרסות מעלת גרה**שלש סימנין הם אין לה פרסה כגון כלב וחתול אסורה, ואם היא שסועה ואינה מעלת גרה כגון חזיר אסורה ואפילו יש לה פרסה כיון שאינה שסועה כגון סוס וחמור אסורה. ואם היא מעלת גרה ואין לה פרסה כגון גמל ארנבת ושפן אסורה.
+**וכל בהמה מפרסת פרסה** אע״‎פ שמנאן בשמן הואיל ואינך בקי בשמותיהן נותן לך סימן בהן להבדיל הטהורות מן הטמאות. **מפרסת פרסה ושסעת שסע שתי פרסות מעלת גרה** שלש סימנין הם אין לה פרסה כגון כלב וחתול אסורה, ואם היא שסועה ואינה מעלת גרה כגון חזיר אסורה ואפילו יש לה פרסה כיון שאינה שסועה כגון סוס וחמור אסורה. ואם היא מעלת גרה ואין לה פרסה כגון גמל ארנבת ושפן אסורה.
 
 
 מפרסת פרסה ושסעת שסע שתי פרסות מעלת גרה “And every beast that parteth the hoof, and hath the hoof wholly cloven in two, and cheweth the cud.” Any mammal that displays some of these identifying marks but not others are forbidden. [The Torah proceeds to name the most popular mammals kept as domestic beats, such as pigs, dogs, camels, hares and rabbits must not be eaten. The latter, including cats, must not be eaten because they have no hooves at all.]
@@ -55888,7 +55888,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:8:1)
 
 
-**ולא גרה**חסר הוא והוא כמו ולא יגר גרה. או כמו ולא לו גרה. **ובנבלתם לא תגעו**כדי לאכול מהם, כמו בכל קודש לא תגע דמפקינן מיניה אזהרה לאוכל וכפל מלה הוא, ונראין הדברים דאי ס״‎ד על הנגיעה נזהר למה הוזהר על האכילה.
+**ולא גרה** חסר הוא והוא כמו ולא יגר גרה. או כמו ולא לו גרה. **ובנבלתם לא תגעו** כדי לאכול מהם, כמו בכל קודש לא תגע דמפקינן מיניה אזהרה לאוכל וכפל מלה הוא, ונראין הדברים דאי ס״‎ד על הנגיעה נזהר למה הוזהר על האכילה.
 
 
 ובנבלתם לא תגעו "you are not to touch their carcasses" with a view to preparing them as food, just as the Torah forbade touching holy things in Leviticus 12,4 for people in a state of bodily ritual impurity. Touching such carcasses and eating them is considered part of the same prohibition. If touching these carcasses by itself were the prohibition, why would the Torah have to bother forbidding eating them?
@@ -55899,7 +55899,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:10:1)
 
 
-**טמא הוא לכם**מאוס ונתעב לשון ככה יאכלו בני ישראל את לחמם טמא, ואין לפרש טומאה ממש שהרי אין טומאה בדגים.
+**טמא הוא לכם** מאוס ונתעב לשון ככה יאכלו בני ישראל את לחמם טמא, ואין לפרש טומאה ממש שהרי אין טומאה בדגים.
 
 
 טמא הוא לכם, “it is ritually impure for you.” The word טמא here is not to be understood in the ritual sense of impurity, the person having contacted such animals requiring to perform purification rites before handling matters that are holy, but is an expression for something detestable. The concept of ritual impurity does not exist concerning fish. The expression טמא as clearly meaning something detestable is found in Ezekiel 4,13: “shall the Israelites eat their bread unclean in a disgusting unappetizing manner (among the nations that banish them?)”
@@ -55910,7 +55910,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:11:1)
 
 
-**כל צפור טהרה**כל מקום שנאמר צפור בטהור הכתוב מדבר אמר רב יצחק עוף טהור נקרא עוף ונקרא צפור והטמא אינו נקרא אלא עוף בלבד.
+**כל צפור טהרה** כל מקום שנאמר צפור בטהור הכתוב מדבר אמר רב יצחק עוף טהור נקרא עוף ונקרא צפור והטמא אינו נקרא אלא עוף בלבד.
 
 
 כל צפור טהורה, “any ritually pure bird;” whenever the Torah uses the term צפור instead of עוף for “bird,” it is automatically referring to a ritually pure species of birds. The latter term, however, is used on different occasions for either category of birds. Ritually impure birds are always described as עוף. (Sifri)
@@ -55921,7 +55921,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:12:1)
 
 
-**וזה אשר לא תאכלו**פרש״‎י לאסור את השחוטה בת״‎כ מפני שהיא קצרה.
+**וזה אשר לא תאכלו** פרש״‎י לאסור את השחוטה בת״‎כ מפני שהיא קצרה.
 
 
 וזה אשר לא תאכלו, “and these are the ones of which you may not eat;” Rashi explains that the word זה is meant to include that the prohibition includes if these birds had been of the permitted kind, but were used in the procedure prescribed for the sin offering of a leper. They must not be eaten even though slaughtered in the appropriate manner. (Compare Leviticus 14,4)
@@ -55932,7 +55932,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:13:1)
 
 
-**ראה דיה איה דאה**ארבעתן אחד הן כיצד הואיל וכתב כאן למינה גבי דיה כמו שכתב בפ׳‎ שמיני גבי איה ש״‎מ איה ודיה אחת הן. דאי ס״‎ד תרי נינהו מיכדי משנה תורה קאתי לאוסופי א״‎כ ה״‎ל למכתב הכא למינה גבי איה, וראה ודאה אחת הן דמשנה תורה לאוסופי קא אתי ואי לאו דדאה היא חדא מהני תלת הוה מני לה הכא. ודאה ודיה אחת הן דאמרינן למה נקרא שמה ראה שרואה ביותר שעומדת כאן ורואה בא״‎י את הנבלות. ואיה כמו כן רואה ביותר כדכתיב ולא שזפתו עין איה אלמא ארבעתן חדא נינהו וד׳‎ שמות יש להם, וסימן דלא ליטעי בין דאה לראה, רר בשרו בפ׳‎ ראה ראה ברי״‎ש.
+**ראה דיה איה דאה** ארבעתן אחד הן כיצד הואיל וכתב כאן למינה גבי דיה כמו שכתב בפ׳‎ שמיני גבי איה ש״‎מ איה ודיה אחת הן. דאי ס״‎ד תרי נינהו מיכדי משנה תורה קאתי לאוסופי א״‎כ ה״‎ל למכתב הכא למינה גבי איה, וראה ודאה אחת הן דמשנה תורה לאוסופי קא אתי ואי לאו דדאה היא חדא מהני תלת הוה מני לה הכא. ודאה ודיה אחת הן דאמרינן למה נקרא שמה ראה שרואה ביותר שעומדת כאן ורואה בא״‎י את הנבלות. ואיה כמו כן רואה ביותר כדכתיב ולא שזפתו עין איה אלמא ארבעתן חדא נינהו וד׳‎ שמות יש להם, וסימן דלא ליטעי בין דאה לראה, רר בשרו בפ׳‎ ראה ראה ברי״‎ש.
 
 
 .ראה, איה דיה, דאה “glede, falcon, buzzard and kite;” [none of these species can be indentified with certainty. This is why different translations use some of the names interchangeably. Ed.] According to our author, the four names mentioned here are really one. How is this to be understood? Seeing that we find the expression למינה, “according to its kind (species)”in the singular mode instead of in the plural mode at the end of this verse, they must have something important in common with each other. We find a similar verse in Leviticus 11,14, in connection with the bird called איה, this proves that איה and דיה are two names for the same species. Similarly, ראה and דיה are also the same species. [I have omitted the author’s somewhat convoluted method of proving this point. Ed.]
@@ -55943,7 +55943,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:15:1)
 
 
-**ואת בת היענה**הוא הדין ליענה עצמה אלא דנקט ליה קרא **בת**לפי שאינה ראויה לאכילה אלא כשהיא קטנה אבל כשהיא גדולה אין בשרה ראוי לאכילה שהיא קשה כעץ.
+**ואת בת היענה** הוא הדין ליענה עצמה אלא דנקט ליה קרא **בת** לפי שאינה ראויה לאכילה אלא כשהיא קטנה אבל כשהיא גדולה אין בשרה ראוי לאכילה שהיא קשה כעץ.
 
 
 ואת בת היענה, “and the little owl;” the same is true of the יענה, the great owl. The Torah mentions the little owl as it is not fit to be eaten except as long as it is very young. Its flesh is hard as wood when it matures. (b’chor shor)
@@ -55954,7 +55954,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:20:1)
 
 
-**כל עוף טהור תאכלו**לפי פשוטו להביא חגבים טהורים שלא הזכיר כאן.
+**כל עוף טהור תאכלו** לפי פשוטו להביא חגבים טהורים שלא הזכיר כאן.
 
 
 כל עוף טהור תאכלו, “you may eat every ritually pure bird.” According to the plain meaning of the text this includes certain species of locusts and grasshoppers not listed here by name.
@@ -55965,7 +55965,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:1)
 
 
-**לא תאכלו כל נבלה**אפילו נבלת בהמה חיה ועוף טהור ודגים טמאים ואהדריה קרא שלא ליתן פתחון פה לבעל דין לחלוק ולומר לא הזהיר אכילת נבלה רק נבלת בהמה חיה ועופות טהורים.
+**לא תאכלו כל נבלה** אפילו נבלת בהמה חיה ועוף טהור ודגים טמאים ואהדריה קרא שלא ליתן פתחון פה לבעל דין לחלוק ולומר לא הזהיר אכילת נבלה רק נבלת בהמה חיה ועופות טהורים.
 
 
 לא תאכלו כל נבלה, “you must not eat the carcass of any animal that died of natural causes.” This includes carcasses of normally ritually pure mammals, free roaming beasts birds and ritually not pure fish. Ritually pure fish are permitted to be eaten whether they died from natural causes or were killed by man. The reason why this appears to have been repeated is so that no one would have an excuse to say that only the carcasses of mammals, free roaming beasts and pure birds are forbidden if they died from natural causes.
@@ -55976,7 +55976,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:2)
 
 
-**כל נבלה**שום נבלה דוגמא לא תאכל כל תועבה לא תעשה כל מלאכה.
+**כל נבלה** שום נבלה דוגמא לא תאכל כל תועבה לא תעשה כל מלאכה.
 
 
 כל נבלה, “any type of carcass that died of natural causes.” The use of the word כל to mean “any,” and not “all,” we have seen already in verse 3 in our chapter “כל תועבה,” anything abominable, as well as in Exodus 20,10: לא תעשה כל מלאכה,”you must not perform any work.”
@@ -55987,7 +55987,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:3)
 
 
-**או מכר לנכרי**הלמ״‎ד בשוא.
+**או מכר לנכרי** הלמ״‎ד בשוא.
 
 
 או מכור לנכרי, or to be sold to a gentile.” The letter ל in the word לנכרי has the semi vowel sh’va.
@@ -55998,7 +55998,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:21:4)
 
 
-**לא תבשל גדי**כתבו כאן ע״‎י שהוא בשר.
+**לא תבשל גדי** כתבו כאן ע״‎י שהוא בשר.
 
 
 לא תבשל גדי, “do not boil a kid;” This was repeated here to teach that (its youth notwithstanding?) it is considered as meat. (Ibn Ezra)
@@ -56009,7 +56009,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:22:1)
 
 
-**עשר תעשר**נסמכה פרשה זו כאן לפי שאסר למעלה אכילת הטומאה בא אחריו לאסור לאכול בבשר ובדגן ותירוש ויצהר הקדוש רק במקום הנבחר.
+**עשר תעשר** נסמכה פרשה זו כאן לפי שאסר למעלה אכילת הטומאה בא אחריו לאסור לאכול בבשר ובדגן ותירוש ויצהר הקדוש רק במקום הנבחר.
 
 
 עשר תעשר, “you must surely tithe, etc.;” the reason why this paragraph was added at this point is that earlier we had read about not eating anything that is ritually impure. Here we are told that it is forbidden to eat any sanctified meat or agricultural products except in certain holy locations.
@@ -56020,7 +56020,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:22:2)
 
 
-**עשר תעשר**לרבות סחורה [תנחומא]. ד״‎א **עשר תעשר**יכול כל דבר שגדולו מן הארץ כגון סטים וקוצה יהיו חייבים במעשר ת״‎ל עשר תעשר ואכלת יכול אפילו דבש וחלב יהיו חייבים במעשר ת״‎ל היצא השדה שנה שנה. **היצא השדה**למעט עציץ שאינו נקוב שאינו יונק מן השדה. כבר נאמרה פרשה זו שלש פעמים וכל פעם שנשנית לדבר שנתחדש בה נשנית כמו שפרש״‎י, ועכשיו נשנית לענין חלול מעשר שני כדכתיב ונתת בכסף.
+**עשר תעשר** לרבות סחורה [תנחומא]. ד״‎א **עשר תעשר** יכול כל דבר שגדולו מן הארץ כגון סטים וקוצה יהיו חייבים במעשר ת״‎ל עשר תעשר ואכלת יכול אפילו דבש וחלב יהיו חייבים במעשר ת״‎ל היצא השדה שנה שנה. **היצא השדה** למעט עציץ שאינו נקוב שאינו יונק מן השדה. כבר נאמרה פרשה זו שלש פעמים וכל פעם שנשנית לדבר שנתחדש בה נשנית כמו שפרש״‎י, ועכשיו נשנית לענין חלול מעשר שני כדכתיב ונתת בכסף.
 
 
 עשר תעשר, “the command is repeated in order to also forbid trading in tithes, not only eating in the wrong location.” (Tanchuma, Reay section 18) An alternate interpretation: The words עשר תעשר, by themselves, could be understood as applying to anything that grows being subject to tithing. The fact that the Torah added the word: ואכלת, “and that you eat,” restricts the need to tithe to crops grown with the intent to serve as food. I might now have thought that such foods as honey and milk could be included also in the legislation to tithe; in order to tell us that this is not so, the Torah added the words: היוצא השדה, “which is the product of the field.” This excludes among other items plants that are grown in closed flower pots because they do not derive their nutrients from the moisture in the soil. Actually, the command about tithing has been written in three separate parts of the Torah, and each time it has been repeated a new element has been added to this commandment as Rashi has explained. At this stage the new element is that of not desecrating the second tithe, as indicated by the need to convert (redeem) it if it is not capable of being transported to Jerusalem.
@@ -56031,7 +56031,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:23:1)
 
 
-**למען תלמד ליראה**תהיה רגיל כמו עגלה מלומדה פרא למוד מדבר שכשתעלה לרגל לאכול מעשר שני שלך ותראה כהנים בעבודתם ולוים בשירם וישראל במעמדם וסנהדרין יושבים ודנים דינים ישרים ומורים הוראות שמשם הוראה יוצאה לכל ישראל ת״‎ל **ליראה את ה׳‎ אלקיך.**
+**למען תלמד ליראה** תהיה רגיל כמו עגלה מלומדה פרא למוד מדבר שכשתעלה לרגל לאכול מעשר שני שלך ותראה כהנים בעבודתם ולוים בשירם וישראל במעמדם וסנהדרין יושבים ודנים דינים ישרים ומורים הוראות שמשם הוראה יוצאה לכל ישראל ת״‎ל **ליראה את ה׳‎ אלקיך.**
 
 
 למען תלמד ליראה, “in order that you may learn to revere, etc.” This expression is meant to refer to reverence for the Lord becoming something natural, a daily occurrence, part of your everyday life, not something restricted to when one visits the synagogue and prays intently. When people observe the laws of the second tithe that apply to the average farmer being observed by huge crowds coming to Jerusalem and being exposed to priests in great numbers, this will make a deep impression upon them and be an unforgettable experience. Seeing the Supreme Court in session in Jerusalem will also be an experience that will increase the degree of reverence for the Lord your G-d.
@@ -56042,7 +56042,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:25:1)
 
 
-**וצרת הכסף בידך**הדל״‎ת בשו״‎א.
+**וצרת הכסף בידך** הדל״‎ת בשו״‎א.
 
 
 וצרת הכסף בידך, ”and bind up the money (silver coins);” the letter ד in the word of בידך, has the semi vowel sh’va.
@@ -56053,7 +56053,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:27:1)
 
 
-**והלוי אשר בשעריך**ולא לחזור אחר לוי אחר.
+**והלוי אשר בשעריך** ולא לחזור אחר לוי אחר.
 
 
 והלוי אשר בשעריך, “and the Levite who is within your gates;” you are not to seek out Levites that do not live within your cities to give these tithes to. (Ibn Ezra)
@@ -56064,7 +56064,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:27:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:27:2)
 
 
-**לא תעזבנו**כבר הזהיר עליו בעשה ולאו וחזר כאן באזהרתו לומר לך לא תהא סבור לצאת בו ידי חובה במעשר לבדו אם אינו מספיק לו.
+**לא תעזבנו** כבר הזהיר עליו בעשה ולאו וחזר כאן באזהרתו לומר לך לא תהא סבור לצאת בו ידי חובה במעשר לבדו אם אינו מספיק לו.
 
 
 לא תעזבנו, “do not abandon him.” The Torah had already stated the same instruction in a positive formulation, i.e. to look after the Levites. (Deut. 12,12) Now it adds the negative aspect, forbidding us to abandon the Levite. Do not think that you have fulfilled the tithing obligation merely by giving your First Tithe to the local Levi. The new angle here is that in the event that the tithes that the Levite in your town receives are not adequate, you must dig into your pocket to offer him additional support.
@@ -56075,7 +56075,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:28:1)
 
 
-**תוציא את כל מעשר**וגו׳‎ בשלש שנים תוציא כל המעשרות כיצד בשנה ראשונה של שמטה מעשר ראשון ללוי מעשר שני לאכול לבעל הבית בירושלים וכן בשנה שניה ובשנה שלישית מעשר ראשון ללוי ומעשר עני לחלק לעניים כדנפקת לן משנה שלישית שנת המעשר שנה שאין בה אלא אחד משני מעשרות וזהו מעשר ראשון אבל מכל מקום צריך ליתן מעשר עני במקום מעשר שני הרי לסוף ג׳‎ שנים תוציא כל המעשרות שיש לך להוציא מעשר ראשון מעשר שני מעשר עני.
+**תוציא את כל מעשר** וגו׳‎ בשלש שנים תוציא כל המעשרות כיצד בשנה ראשונה של שמטה מעשר ראשון ללוי מעשר שני לאכול לבעל הבית בירושלים וכן בשנה שניה ובשנה שלישית מעשר ראשון ללוי ומעשר עני לחלק לעניים כדנפקת לן משנה שלישית שנת המעשר שנה שאין בה אלא אחד משני מעשרות וזהו מעשר ראשון אבל מכל מקום צריך ליתן מעשר עני במקום מעשר שני הרי לסוף ג׳‎ שנים תוציא כל המעשרות שיש לך להוציא מעשר ראשון מעשר שני מעשר עני.
 
 
 תוציא את כל מעשר, “you shall bring forth all the tithes;” there are three years in the seven year sh’mittah cycle that the tithe instead of being deposited in your towns (your homes) awaiting Levites to ask for it must be brought out and not kept anymore. How does all this work? In the first year of the cycle the first tithe goes to a Levite, whereas the second tithe is taken to Jerusalem by the owner to be eaten there with his family. The same is true of the second year of the cycle. In the third year of the cycle the first tithe goes to the Levite, whereas the second “tithe” is to be distributed locally or as near as possible to the poor. The verse that is relevant to this is chapter Deut. 26,12. The Torah calls that year: “the year of the tithe,” as only the first tithe is given to the Levite in that year. The gifts given to the poor amounting to the same amount as the second tithe, is not called tithe, as it is designated for the poor at the full discretion of the grower of that produce. The second three years of the cycle are a repeat of the first three years.
@@ -56086,7 +56086,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:28:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/14:28:2)
 
 
-**והנחת בשעריך**במעשר שני אמרתי לך לעלותו לירושלים אבל במעשר עני **והנחתו בשעריך.**
+**והנחת בשעריך** במעשר שני אמרתי לך לעלותו לירושלים אבל במעשר עני **והנחתו בשעריך.**
 
 
 והנחת בשערך, “and deposit it in your gates.” Whereas the second tithe is to be taken to Jerusalem, the tithe for the poor is to he kept locally, so as to be available conveniently for the local poor.
@@ -56097,7 +56097,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:1:1)
 
 
-**מקץ שבע שנים**מסוף אין דין השמטה נוהגת אלא בשנה אחרונה של שבע שנים. נסמכה פרשה זו כאן לפי שאמר למעלה מעשר עני ניתן ליתום ולאלמנה בא ולמד על השמטה כך.
+**מקץ שבע שנים** מסוף אין דין השמטה נוהגת אלא בשנה אחרונה של שבע שנים. נסמכה פרשה זו כאן לפי שאמר למעלה מעשר עני ניתן ליתום ולאלמנה בא ולמד על השמטה כך.
 
 
 מקץ שבע שנים, “at the conclusion of seven years;” the rules governing the sh’mittah year do not commence until the end of the seventh year. The reason why this paragraph is appended here is that in 14,29, we have read that we have to care for the poor, the orphans, the widows, and the stranger, and this is what basically the sh’mittah legislation is also about.
@@ -56108,7 +56108,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:1)
 
 
-**וזה דבר השמטה**אפילו **דבר השמיטה**משמטת אם אדם חייב לחבירו שבועה השביעית משמטת.
+**וזה דבר השמטה** אפילו **דבר השמיטה** משמטת אם אדם חייב לחבירו שבועה השביעית משמטת.
 
 
 וזה דבר השמיטה, “and this is the manner of the sh’mittah, release;” this year even releases a person from fulfilling an undertaking confirmed by an oath. If a person had undertaken to do something for his fellow and confirmed it by an oath, the advent of the end of the last day of the sh’mittah year releases him from it if he had not made good on his promise until then. (B’chor shor)
@@ -56119,7 +56119,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:2)
 
 
-**שמוט כל בעל משה ידו**מלוה היא משמטת ולא גזל ופקדון.
+**שמוט כל בעל משה ידו** מלוה היא משמטת ולא גזל ופקדון.
 
 
 שמוט כל בעל משה ידו, “every creditor shall release that which he has lent;” only loans are released, not proceeds from a robbery or something given to keep in trust. (Sifri)
@@ -56130,7 +56130,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:3)
 
 
-**לא יגש**המשה **את רעהו ואת אחיו כי קרא**הלוה **שמטה**לשדותיו לשם שמים ואין לו במה יפרע ואינו זורע ואינו קוצר, אבל בשאר שנים אדם זורע וקוצר ואם המלוה דוחקו אומר לו המתן לי עד שאמכור את תבואתי.
+**לא יגש** המשה **את רעהו ואת אחיו כי קרא** הלוה **שמטה** לשדותיו לשם שמים ואין לו במה יפרע ואינו זורע ואינו קוצר, אבל בשאר שנים אדם זורע וקוצר ואם המלוה דוחקו אומר לו המתן לי עד שאמכור את תבואתי.
 
 
 לא יגוש, “he (the creditor) shall not exact it.” Why does this have to be added? The Torah has already asked the creditor to release the debtor from his indebtedness, if he had been unable to repay him. Imagine the following scenario: a debtor, who owns a field, has dutifully released the seventh year’s crop to fulfill G-d’s commandment, as a result of which has no crop of his own to sell and to use the proceeds to repay his loan to his creditor. During normal years he would not have had a problem to repay his loan. If the creditor now presses the debtor to repay him what he owes him, but adds that he will gladly wait until after next year’s crop has ripened for the debtor to repay him, this is forbidden. The Torah forbids the creditor to extend the terms of the loan. This would not be fulfilling the Torah’s law of: “release it!” This is the meaning of the term: מקרא קודש in Leviticus 23,7 and elsewhere.
@@ -56141,7 +56141,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:2:4)
 
 
-**כי קרא שמטה**כי פגע זמן השמטה לשון מקרא קודש.
+**כי קרא שמטה** כי פגע זמן השמטה לשון מקרא קודש.
 
 
 כי קרא שמטה, “Time is of the essence in this legislation.”
@@ -56152,7 +56152,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:3:1)
 
 
-**את הנכרי**שזורע וקוצר ובוצר שיכול למכור ולשלם אותו **תגש.**
+**את הנכרי** שזורע וקוצר ובוצר שיכול למכור ולשלם אותו **תגש.**
 
 
 את הנכרי, “the gentile debtor, who is allowed to grow crops during that year and sell them, and is therefore able to repay his debts, him you may exact repayment from during that year.
@@ -56163,7 +56163,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:3:2)
 
 
-**את אחיך תשמט ידך**ולא המוסר שטרותיו לב״‎ד מכאן אמרו הלל הזקן התקין פרוסבול מפני תקון העולם שראה את העם שנמנעו מלהלוות זה את זה ועברו על מה שכתוב בתורה, וזהו גופו של פרוסבול מוסרני לכם פלוני ופלוני הדיינין שבמקום פלוני כל חוב שיש לי שאגבנו כל זמן שארצה והדיינין והעדים חותמין למטה ושוב אין שמטה משמטת הלואתו שהרי כאילו גבו ב״‎ד חובו של זה ולא קרינן ביה לא יגוש.
+**את אחיך תשמט ידך** ולא המוסר שטרותיו לב״‎ד מכאן אמרו הלל הזקן התקין פרוסבול מפני תקון העולם שראה את העם שנמנעו מלהלוות זה את זה ועברו על מה שכתוב בתורה, וזהו גופו של פרוסבול מוסרני לכם פלוני ופלוני הדיינין שבמקום פלוני כל חוב שיש לי שאגבנו כל זמן שארצה והדיינין והעדים חותמין למטה ושוב אין שמטה משמטת הלואתו שהרי כאילו גבו ב״‎ד חובו של זה ולא קרינן ביה לא יגוש.
 
 
 את אחיך תשמוט ידך, “what is your brother’s you must not exact from him.”There is an exception to this rule when the creditor in question has deposited the loan agreement with a Jewish court, and he charges the court with collecting the debt from the debtor, as if the debt were owed to the court. In this way a debtor who is able to repay but hides behind this legislation to procrastinate repayment until the end of this year will not benefit by his insincerity. He will prefer to repay the creditor and not ruin his reputation as a potential borrower. This system known as prusbol, was introduced by Hillel, as otherwise lenders would simply not extend loans to indigent borrowers who did not either put up a security or pay interest, which it is forbidden for a Jew to charge a fellow Jew.
@@ -56174,7 +56174,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:4:1)
 
 
-**אפס כי לא יהיה בך אביון**אם תשמרו שמטין ויובלין כי העניים המוכרים את עצמן ואת בנותיהן חוזרין בשמטה, ואם יש עליו חוב משמיטין אותו וביובל חוזרין נחלותיו וממכריו ונמצא שלא יהיה בך אביון.
+**אפס כי לא יהיה בך אביון** אם תשמרו שמטין ויובלין כי העניים המוכרים את עצמן ואת בנותיהן חוזרין בשמטה, ואם יש עליו חוב משמיטין אותו וביובל חוזרין נחלותיו וממכריו ונמצא שלא יהיה בך אביון.
 
 
 אפס כי לא יהיה בך אביון, “there will be no destitute among you;” this is the Torah’s promise if the people of Israel will meticulously observe the sh’mittah and yovel year legislation. [The latter occurs only once in 50 years. Ed.] The reason that is so is that the poor who had felt forced to sell themselves or their daughters, will automatically regain their status as free men in the next sh’mittah year, and if they still owe money, that debt will have been scrapped at the end of the most recent sh’mittah cycle. With the advent of the yovel year, they or their heirs will automatically regain their title to the ancestral heritage they might have had to sell earlier. No one will therefore be permanently destitute. (b’chor shor)
@@ -56185,7 +56185,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:4:2)
 
 
-**כי ברך יברכך**אלא ברך יברכך, וללוה ולמלוה קאי הלוה כמו שפי׳‎ והמלוה אעפ״‎י שהוא משמט הלואותיו. **כי לא יהיה בך אביון כי ברך יברכך**ולא תפסיד בכך כלום, ואם תאמר א״‎כ ישובו לי הלואותי שהשביעית משמטתן לכך נאמר והעבטת גויים רבים שתוכל ליפרע מהם. וא״‎ת אינם מסורים בידי לגוש לכך נאמר ומשלת בגויים רבים ובך לא ימשולו.
+**כי ברך יברכך** אלא ברך יברכך, וללוה ולמלוה קאי הלוה כמו שפי׳‎ והמלוה אעפ״‎י שהוא משמט הלואותיו. **כי לא יהיה בך אביון כי ברך יברכך** ולא תפסיד בכך כלום, ואם תאמר א״‎כ ישובו לי הלואותי שהשביעית משמטתן לכך נאמר והעבטת גויים רבים שתוכל ליפרע מהם. וא״‎ת אינם מסורים בידי לגוש לכך נאמר ומשלת בגויים רבים ובך לא ימשולו.
 
 
 כי ברך יברכך, G-d will bless both the lender and the borrower (hence the repeat of the verb ברך in this verse). We have already explained how the borrower will become blessed. As a result of the lender having foregone a claim he had on the borrower, G-d promises him that he will not become poorer as a result of having done so. In practice, G-d will see to it that he has the opportunity to extend loans to gentiles who will pay him generous interest for having received such loans. (Verse 6) If you were to argue that you do not even have contact with such gentiles, the Torah promises that they, of themselves, will make contact with you for such purpose, as you will dominate their countries politically, i.e. ומשלת בגויים רבים, “you will rule over many nations,” (end of verse 6).
@@ -56196,7 +56196,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:6:1)
 
 
-**ברכך כאשר דבר לך**והיכן דבר ברוך תהיה מכל העמים.
+**ברכך כאשר דבר לך** והיכן דבר ברוך תהיה מכל העמים.
 
 
 ברכך כאשר דבר לך, “He will bless you as He has promised you.” Where has this blessing been spelled out? Look at Deuteronomy 7,4.
@@ -56207,7 +56207,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:7:1)
 
 
-**ולא תקפץ**ולא תסגור כמו קפצה פיה.
+**ולא תקפץ** ולא תסגור כמו קפצה פיה.
 
 
 ולא תקפץ, “and do not shut (your hand).” This expression occurs in the same meaning in Psalms 107,42 as well as in Job 5,16.
@@ -56218,7 +56218,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:8:1)
 
 
-**והעבט תעביטנו**קח את עבוטו להלוות לו עליו.
+**והעבט תעביטנו** קח את עבוטו להלוות לו עליו.
 
 
 העבט תעביטנו, “take his security pawn as a guarantee that he will repay you the loan.”
@@ -56229,7 +56229,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:9:1)
 
 
-**קרבה שנת השבע**שצויתיך שדך לא תזרע וכרמך לא תזמור ולפיכך **ורעה עינך**וגו'.
+**קרבה שנת השבע** שצויתיך שדך לא תזרע וכרמך לא תזמור ולפיכך **ורעה עינך** וגו'.
 
 
 קרבה שנת השבע, “the seventh year of the sh’mittah is approaching; “I might not get paid back because of the law to remit outstanding debts.” Moreover, in the coming year this lender will not even be allowed to seed his field and harvest a crop from which to sustain himself. As a result of such considerations he does not wish to extend a loan to the needy.
@@ -56240,7 +56240,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:10:1)
 
 
-**ולא ירע לבבך בתתך לו**אל יעלה על לבבך שתהיה בכך חסר **כי בגלל הדבר הזה יברכך**וגו'.
+**ולא ירע לבבך בתתך לו** אל יעלה על לבבך שתהיה בכך חסר **כי בגלל הדבר הזה יברכך** וגו'.
 
 
 ולא ירע לבבך בתתך לו, “not only are you not to refuse a loan but you must not extend a loan reluctantly;” the Torah warns you not to think that you will suffer economic hardship for having been goodhearted. G-d promises that He will bless you for your good heartedness.
@@ -56251,7 +56251,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:1)
 
 
-**כי לא יחדל אביון**ולמעלה שכתב בו אפס כי לא יהיה בך אביון על תנאי הוא אומר כי לא יהיה בך אביון רק אם שמוע תשמע, וכאן שהוא אומר **כי לא יחדל**מכאן לשון שמא הוא. בפ׳‎ זו יש ארבע כי משמשים בד׳‎ לשונות. כי יהיה בך אביון לשון אם, כי פתוח תפתח לשון אלא, כי בגלל הדבר הזה לשון דהא. **כי לא יחדל אביון**לשון שמא הוא שמא לא תכשירו מעשיכם בכל הצורך.
+**כי לא יחדל אביון** ולמעלה שכתב בו אפס כי לא יהיה בך אביון על תנאי הוא אומר כי לא יהיה בך אביון רק אם שמוע תשמע, וכאן שהוא אומר **כי לא יחדל** מכאן לשון שמא הוא. בפ׳‎ זו יש ארבע כי משמשים בד׳‎ לשונות. כי יהיה בך אביון לשון אם, כי פתוח תפתח לשון אלא, כי בגלל הדבר הזה לשון דהא. **כי לא יחדל אביון** לשון שמא הוא שמא לא תכשירו מעשיכם בכל הצורך.
 
 
 כי לא יחדל אביון, “for there will not cease to be destitute people.” This sounds like a contradiction to what the Torah had promised in verse 4, where it stated that there would not be destitute people in our land. The promise in verse 4 had been linked to a condition. i.e. that the entire population observes the sh’mittah and yovel legislation. The critical word there had been the word כי. In our verse here this word occurs again but here it means: “maybe, possibly.” In our paragraph the word כי occurs no fewer than four times. It has a different meaning each time. We have a conditional word כי in כי יהיה בך אביון, “if there should be among you a destitute person;” we have a word כי meaning “but,” in כי פתוח תפתח, “but you shall definitively open your hand;” we have the word כי meaning “because of” in בגלל הדבר הזה, “for the sake of this matter G-d will bless you;” and we have the word כי meaning “so that not,” in כי לא יחדל אביון “if perchance your actions were not charitable enough to prevent the existence of destitute people among you.”
@@ -56262,7 +56262,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:2)
 
 
-**לאחיך**הקרוב קודם.
+**לאחיך** הקרוב קודם.
 
 
 לאחיך, “to your brother, who takes precedence over your unrelated neighbour.
@@ -56273,7 +56273,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:3)
 
 
-**לעניך**ממשפחתך.
+**לעניך** ממשפחתך.
 
 
 לענייך, “to the poor,” in your family who take precedence over the other poor of your towns.
@@ -56284,7 +56284,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:11:4)
 
 
-**ולאבינך בארצך**שבעירך קודמים.
+**ולאבינך בארצך** שבעירך קודמים.
 
 
 לאביוניך בארצך, “to the destitute in your country (city),” who take precedence over the destitute people in other cities. (Ibn Ezra)
@@ -56295,7 +56295,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:12:1)
 
 
-**כי ימכר**נסמכה פרשה זו כאן לפי שהענין למעלה ולמטה מדבר בעני.
+**כי ימכר** נסמכה פרשה זו כאן לפי שהענין למעלה ולמטה מדבר בעני.
 
 
 כי ימכר לך, “if your brother (fellow Jew) will be sold to you;” the reason why this paragraph has been written here is because the paragraphs written immediately preceding this one dealt with situations in which Jews have become poor, and how to forestall wholesale poverty amongst Jews.
@@ -56306,7 +56306,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:12:2)
 
 
-**ועבדך**ולא ליורש.
+**ועבדך** ולא ליורש.
 
 
 ועבדך, “and he will serve you;” the emphasis is on the pronoun ending “you,” which precludes this Jewish servant from being passed on to the heir of his master, even if the period for which he had been indentured had not come to an end. (Sifri)
@@ -56317,7 +56317,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:12:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:12:3)
 
 
-**תשלחנו חפשי מעמך**חלה ונתרפא יכול יחזיר לו שכר בטלנותו ת״‎ל ובשביעית יצא לחפשי חנם.
+**תשלחנו חפשי מעמך** חלה ונתרפא יכול יחזיר לו שכר בטלנותו ת״‎ל ובשביעית יצא לחפשי חנם.
 
 
 תשלחנו חפשי מעמך “you have to release him unconditionally.” If he was released due to having fallen sick, and he recovered, and you felt that he should recompense you for the period that he was not working for you, the Torah writes: “in the seventh year he will go free, period,” regardless of whether he has rendered the required number of years of service. (Sifri on Exodus 21,2)
@@ -56328,7 +56328,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:14:1)
 
 
-**מצאנך מגרנך ומיקבך**לחם יין ובשר שהרי במכרוהו ב״‎ד הכתוב מדבר ואין לו כלום כי ב״‎ד שלמו דמי מכירתו בגנבת ובמה יתפרנס אם לא תעניק לו.
+**מצאנך מגרנך ומיקבך** לחם יין ובשר שהרי במכרוהו ב״‎ד הכתוב מדבר ואין לו כלום כי ב״‎ד שלמו דמי מכירתו בגנבת ובמה יתפרנס אם לא תעניק לו.
 
 
 מצאנך, מגרנך, ומיקבך, “from your flocks, your threshingfloor or your winepress.” These terms are short for “bread, wine, and meat.” The verse discusses a thief who has been sold by the court as he did not have the means to repay his victim for what he had stolen from him. Seeing that he is penniless, how could he establish an economic footing and not begin to steal again unless you provided him with these essentials? (B’chor shor)
@@ -56339,7 +56339,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:17:1)
 
 
-**ונתת באזנו ובדלת**הדלת של עץ ונוח לנקוב כנגדו יותר מכנגד האבן.
+**ונתת באזנו ובדלת** הדלת של עץ ונוח לנקוב כנגדו יותר מכנגד האבן.
 
 
 ונתת באזנו ובדלת, “and you will thrust it (the awl) through his ear into the door;” the door frame is presumed to be made of wood and therefore can be pierced easily, as opposed to a door frame made of stone. (B’chor shor)
@@ -56350,7 +56350,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:18:1)
 
 
-**לא יקשה בעינך בשלחך אתו חפשי**ובהענקה **מעמך.** **כי משנה שכר שכיר עבדך**שהרי דין זמן שכיר שלש שנים כדכתיב בשלש שנים כשני שכיר ונקלה כבוד מואב, וזה עבד שש שנים. ד״‎א סרסהו כי משנה שש שנים עבדך כלומר שני פעמים שלש שנים שהן שש שנים. דהא בנרצע מישתעי קרא והשעבוד אחרון לאו שש שנים דוקא אלא פעמים פחות ולפעמים יותר.
+**לא יקשה בעינך בשלחך אתו חפשי** ובהענקה **מעמך. כי משנה שכר שכיר עבדך** שהרי דין זמן שכיר שלש שנים כדכתיב בשלש שנים כשני שכיר ונקלה כבוד מואב, וזה עבד שש שנים. ד״‎א סרסהו כי משנה שש שנים עבדך כלומר שני פעמים שלש שנים שהן שש שנים. דהא בנרצע מישתעי קרא והשעבוד אחרון לאו שש שנים דוקא אלא פעמים פחות ולפעמים יותר.
 
 
 לא יקשה בעיניך, “it shall not appear an unreasonably hard rule to you;” (that you have to give him so much for “free”) The Torah reminds the owner that he had obtained far more value in labour from this “slave” than he would have had from an ordinary hired labourer working for him as he had been at his disposal not only during the daylight hours, etc. Our author suggests a different comparison, one found in Isaiah 16,14, according to which fixed labour is hired only for three years and this man has served six years. [Different calculations are made by different commentators; the basic common denominator agreed is that the Torah reminds the employer/owner, that this servant/slave has done more for him than a hired hand would have done. Ed.]
@@ -56361,7 +56361,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:18:2)
 
 
-**יברכך ה׳‎ אלקיך**בכל מקום שאומר להם הקב״‎ה לישראל שיוותרו משלהם לשום מצוה בו מבטיח להם שלא יהיו חסרים בכך כי יברכם במעשה ידיהם.
+**יברכך ה׳‎ אלקיך** בכל מקום שאומר להם הקב״‎ה לישראל שיוותרו משלהם לשום מצוה בו מבטיח להם שלא יהיו חסרים בכך כי יברכם במעשה ידיהם.
 
 
 יברכך ה' אלוקיך, “the Lord your G-d will bless you.” Whenever the Torah asks members of the Jewish people to give up something they considered as belonging to them, we find a verse where G-d promises them that they will enjoy His blessing, i.e. that in the end instead of becoming poorer through sharing material blessings with the less fortunate members of society, they will become wealthier. They will experience beyond question that G-d will make all their undertakings successful.
@@ -56372,7 +56372,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:19:1)
 
 
-**כל הבכור**סמכו כאן ע״‎י שדבר למעלה בדין עבד עברי וכאן **לא תעבד בבכר שורך** ופרשה זו של בכור נשנית כאן לחדש בה דין בכור בעל מום.
+**כל הבכור** סמכו כאן ע״‎י שדבר למעלה בדין עבד עברי וכאן **לא תעבד בבכר שורך** ופרשה זו של בכור נשנית כאן לחדש בה דין בכור בעל מום.
 
 
 כל הבכור, “all the firstling males, etc.;” this paragraph has been written here seeing that previously the Torah dealt with the rules governing the treatment of a Jewish “slave,” i.e. someone employed by a fellow Jew not of his free choice, and not free to leave such employment at will. Here, in verse 19, the Torah imposes restrictions on how the owner of an animal is not free to treat such an animal as if it did not possess any rights, i.e. לא תעבוד בבכור שורך, “you shall not make the firstborn of your ox perform menial labour.” Not only that, but the Torah has repeated this legislation in order to teach us that a blemished firstling animal must not even be offered as a sacrifice to G-d.
@@ -56383,7 +56383,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:19:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:19:2)
 
 
-**אשר יולד**פרט ליוצא דופן.
+**אשר יולד** פרט ליוצא דופן.
 
 
 אשר יולד "which is born": exclude a first-born who was born by a Caesarian birth (Ibn Ezra)
@@ -56394,7 +56394,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:19:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:19:3)
 
 
-**הזכר תקדיש**נהוג בו דין קדושה כיצד **לא תעבד**בו **ולא תגז**אותו, שהרי אינו שלך אלא לאכלו לפני ה׳‎ לאחר זריקת דמו והקטרת אימוריו ואינו טעון נסכים ולא סמיכה ולא תנופה חי ושחוט.
+**הזכר תקדיש** נהוג בו דין קדושה כיצד **לא תעבד** בו **ולא תגז** אותו, שהרי אינו שלך אלא לאכלו לפני ה׳‎ לאחר זריקת דמו והקטרת אימוריו ואינו טעון נסכים ולא סמיכה ולא תנופה חי ושחוט.
 
 
 הזכר תקדיש, if such a firstling animal is male, you must treat it as holy for the Lord your G-d. You must offer such an animal to the Lord your G-d as His, and consume the parts that are permitted in a location that is sacred, after having performed the rites pertaining to sacrificial animals. The rituals are fewer than normal sacrificial offerings, as there is no need to perform s’michah, etc. i.e. the symbolic acts raising this animal to the status of being holy as such, as it has been born holy. (Talmud tractate Menachot, folio 90)
@@ -56405,7 +56405,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:21:1)
 
 
-**כל מום רע**להביא נולד בעל מום ממעי אמו.
+**כל מום רע** להביא נולד בעל מום ממעי אמו.
 
 
 כל מום רע, “any serious blemish;” for instance the offering to G-d as a sacrifice if it was born with a serious (permanent) blemish. (Sifri)
@@ -56416,7 +56416,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:21:2)
 
 
-**לא תזבחנו**לפי שנאמר להלן לי הוא, שומע אני בין תם בין בעל מום לכך נאמר **לא תזבחנו.**
+**לא תזבחנו** לפי שנאמר להלן לי הוא, שומע אני בין תם בין בעל מום לכך נאמר **לא תזבחנו.**
 
 
 לא תזבחנו, “you must not sacrifice it;” the reason is clear, seeing that G-d had already declared this animal as being “Mine,” so how could the owner of its mother bring it as “his offering” (compare Exodus 12,9) From that verse I would have inferred that both perfect and blemished firstborn animals could not be offered as a sacrifice. This is why the Torah repeats here that we speak about a blemished firstborn male animal only.
@@ -56427,7 +56427,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:22:1)
 
 
-**בשעריך תאכלנו**לכהן הוא אומר.
+**בשעריך תאכלנו** לכהן הוא אומר.
 
 
 בשעריך תאכלנו, ”you shall eat it within your gates (not on sacred grounds);” the Torah here addresses the priest, as a commoner is not allowed to eat it anywhere.
@@ -56438,7 +56438,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/15:22:2)
 
 
-**הטמא והטהור**כבר פירשתי למעלה בפרשה זו.
+**הטמא והטהור** כבר פירשתי למעלה בפרשה זו.
 
 
 הטמא והטהור, “the ritually impure as well as the ritually pure.” The author already explained this term in his commentary on Exodus 12,15.
@@ -56449,7 +56449,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:1)
 
 
-**שמור**המתן.
+**שמור** המתן.
 
 
 שמור, “wait until the month of spring.” The month of Nissan is called the month of spring, as the spring equinox occurs always during that month.
@@ -56460,7 +56460,7 @@ According to the Sifri on the word אחרים, that word could be translated as 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:2)
 
 
-**את חדש האביב**חדש ניסן נקרא חדש האביב על שם שהתבואות שנקראו אביב מתבשלות בו והם שעורים כדכתיב כי השעורה אביב.
+**את חדש האביב** חדש ניסן נקרא חדש האביב על שם שהתבואות שנקראו אביב מתבשלות בו והם שעורים כדכתיב כי השעורה אביב.
 
 
 Crops known as אביב, ripen during that month in the land of Israel. They are primarily the barley crops. We have been told this already in connection with the plague of hail in Exodus 9,31.
@@ -56471,7 +56471,7 @@ Crops known as אביב, ripen during that month in the land of Israel. They are
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:3)
 
 
-**ועשית פסח**אהדריה קרא בשביל לא תוכל לזבוח את הפסח.
+**ועשית פסח** אהדריה קרא בשביל לא תוכל לזבוח את הפסח.
 
 
 ועשית פסח, “and you must observe the Passover;” the Torah was forced to repeat this law as in verse 5 of this chapter it stipulated that once the people were in their own land they were forbidden to offer this offering and consume it in their own dwellings, outside of Jerusalem.
@@ -56482,7 +56482,7 @@ Crops known as אביב, ripen during that month in the land of Israel. They are
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:1:4)
 
 
-**ממצרים לילה**תיבת לילה קאי אועשית פסח.
+**ממצרים לילה** תיבת לילה קאי אועשית פסח.
 
 
 In the expression: ממצרים לילה, “from Egypt, at night,” the word לילה here refers only to the eating of the Passover, as the Exodus did not commence until the morning of the fifteenth of Nissan, and they had been absolutely forbidden on pain of death to leave their homes already during that night. (Exodus 12,22)
@@ -56493,7 +56493,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:1)
 
 
-**לא תאכל עליו חמץ**עמו כמו ראשו על כרעיו ועל קרבו, לא תשחט על חמץ דם זבחי.
+**לא תאכל עליו חמץ** עמו כמו ראשו על כרעיו ועל קרבו, לא תשחט על חמץ דם זבחי.
 
 
 לא תאכל עליו חמץ, “you must not eat any leavened products with it.” The word עליו here means the same as the word: עמו, “with it,” elsewhere. Other examples where the word עליו is used in the same sense as here are: Exodus 12,9: ראשו על כרעיו ועל קרבו, “its head with its legs, and with the inwards thereof.” Compare also Exodus 34,25: לא תשחוט על חמץ דם זבחי, “do not offer the blood of My sacrifice with leavened bread. “
@@ -56504,7 +56504,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:2)
 
 
-**שבעת ימים תאכל עליו**וגו׳‎ בגללו כמו כי עליך הורגנו כל היום כי עליך נשאנו חרפה פי׳‎ תאכל מצות בגלל הקרבן הבא לזכרון יצי״‎מ.
+**שבעת ימים תאכל עליו** וגו׳‎ בגללו כמו כי עליך הורגנו כל היום כי עליך נשאנו חרפה פי׳‎ תאכל מצות בגלל הקרבן הבא לזכרון יצי״‎מ.
 
 
 שבעת ימים תאכל עליו מצות, “for seven consecutive days shall you eat unleavened bread with it.” In this verse we best translate the word: עליו as “on account of it.” Compare also Psalms 44,23: כי עליך הורגנו כל היום, “for on Your account we are being killed every day;” compare also Psalms 69,8: כי עליב נשאני חרפה, “for on Your account have I been reviled.” In other words: you are to eat unleavened bread on account of the Passover sacrifice which you offer as a memorial of the Exodus from Egypt.
@@ -56515,7 +56515,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:3)
 
 
-**לחם עני**דרכו של עני כשנותנים לו מעט קמח אין לו כלי להחם בו המים ללושו ולא פנאי להחמיץ אלא בוללו במעט מים צוננין וזורקו בתנור או בכירה.
+**לחם עני** דרכו של עני כשנותנים לו מעט קמח אין לו כלי להחם בו המים ללושו ולא פנאי להחמיץ אלא בוללו במעט מים צוננין וזורקו בתנור או בכירה.
 
 
 לחם עוני, “bread of affliction.” Poor people when given a small amount of flour, do not have a vessel at hand in order to make a proper dough. They also do not have enough time to spare to wait for the dough to rise before baking it. Therefore they throw the mixture of flour and water into the heated stove at once and retrieve is as soon as it is baked.
@@ -56526,7 +56526,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:4)
 
 
-**כי בחפזון יצאת מארץ מצרים**הרי אומר לך שהיה יכול הקב״‎ה להעמידו במצרים עד שתחמיץ בצק שלהם ויכינו להם צידה הא אינו אלא כדי שיהא זכר לדבר ששבעת ימים תאכל מצות וגו'.
+**כי בחפזון יצאת מארץ מצרים** הרי אומר לך שהיה יכול הקב״‎ה להעמידו במצרים עד שתחמיץ בצק שלהם ויכינו להם צידה הא אינו אלא כדי שיהא זכר לדבר ששבעת ימים תאכל מצות וגו'.
 
 
 כי בחפזון יצאת, “for when you departed from Egypt you were in a great hurry;” G-d could have waited until the Israelites had baked their dough by taking their time. However, He wanted them to have an eternal reminder of the haste in which their departure had taken place, and therefore He urged them to act with haste.
@@ -56537,7 +56537,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:3:5)
 
 
-**למען תזכר את יום צאתך**וגו׳‎ לכך אנו אומרים פרשת ציצית שחרית וערבית לפי שיש לנו להזכיר יציאת מצרים ימים ולילות כדתנן בשלהי פ״‎ק דברכות אמר רבי אלעזר בן עזריה הרי אני כבן שבעים שנה ולא זכיתי שתאמר יציאת מצרים בלילות עד שדרשה בן זומא וכו'.
+**למען תזכר את יום צאתך** וגו׳‎ לכך אנו אומרים פרשת ציצית שחרית וערבית לפי שיש לנו להזכיר יציאת מצרים ימים ולילות כדתנן בשלהי פ״‎ק דברכות אמר רבי אלעזר בן עזריה הרי אני כבן שבעים שנה ולא זכיתי שתאמר יציאת מצרים בלילות עד שדרשה בן זומא וכו'.
 
 
 למען תזכור את יום צאתך ממצרים, “all this in order that you will have a visible reminder of the day that you came out of Egypt.” Rabbi Eleazar ben Azaryah is quoted in the Haggadah shel Pessach as saying that although he feels as if seventy years old, he had not properly understood the meaning of the words: “in order that you may remember the day you came out of Egypt all the days of your lives,” until the sage ben Zoma had explained the word כל in this verse to mean: “the whole days of your lives,” i.e. not only the daylight hours but also during the nighttime.
@@ -56548,7 +56548,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:4:1)
 
 
-**ולא ילין מן הבשר**שאם ילין לא יהא נראה זמן קבע אכילתו. כאן פרש״‎י לפי שלא נאמר אלא בפסח מצרים, חז״‎ק הרי כתיב בפ׳‎ בהעלותך לא תשאירו ממנו עד בוקר ובפ׳‎ כי תשא ולא ילין לבקר זבח חג הפסח.
+**ולא ילין מן הבשר** שאם ילין לא יהא נראה זמן קבע אכילתו. כאן פרש״‎י לפי שלא נאמר אלא בפסח מצרים, חז״‎ק הרי כתיב בפ׳‎ בהעלותך לא תשאירו ממנו עד בוקר ובפ׳‎ כי תשא ולא ילין לבקר זבח חג הפסח.
 
 
 ולא ילין מן הבשר, “and no part of the meat of the Passover lamb is to remain uneaten until the morning of the 15th of the month.”If it were allowed to remain uneaten all night long, it would follow that this sacrifice is the only one for which no timelimit for eating it had been fixed by the Torah. Rashi comments that this limitation actually had been decreed only for the original Passover which had been consumed in Egypt. This seems difficult, as we have a verse in Exodus 34,24 as well as in Numbers 9,12 where this prohibition to leave part of the Passover until the following morning is spelled out clearly.
@@ -56559,7 +56559,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:5:1)
 
 
-**לא תוכל לזבח את הפסח**הוא הדין לשאר קרבנות אלא משום דכתיב בכל מושבותיכם תאכלו מצות, סד״‎א אף פסח כן תלמוד לומר לא תוכל לזבח את הפסח. ד״‎א אעפ״‎י שכבר הזהיר בכיוצא בזה אהדריה קרא שלא תאמר הואיל וכולו נאכל לזרים שחיטתו בכל מקום קמ״‎ל.
+**לא תוכל לזבח את הפסח** הוא הדין לשאר קרבנות אלא משום דכתיב בכל מושבותיכם תאכלו מצות, סד״‎א אף פסח כן תלמוד לומר לא תוכל לזבח את הפסח. ד״‎א אעפ״‎י שכבר הזהיר בכיוצא בזה אהדריה קרא שלא תאמר הואיל וכולו נאכל לזרים שחיטתו בכל מקום קמ״‎ל.
 
 
 לא תוכל לזבוח את הפסח באחד שעריך, “you must not slaughter the Passover in one of your gates;” this applies not only to the Passover but to all other sacrifices. The reason it has been repeated here is that seeing that the Torah had decreed that during the days of the Passover festival unleavened bread only must be eaten “in all your dwellings,” I might have concluded that seeing that at least on the first night when the Passover lamb is to be eaten at the same time as unleavened bread, someone might have erred believing that what applied to the eating of Matza would apply also to the Passover lamb. An alternate interpretation: even though the Torah had already warned concerning this, it saw fit to repeat the warning because seeing that this was a sacrifice permitted (commanded) to be eaten by all the commoners, it could also be slaughtered everywhere.
@@ -56570,7 +56570,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:6:1)
 
 
-**שם תזבח את הפסח**לפי שהזכיר הבכור הנאכל במקדש הזכיר אחריו הפסח הנאכל גם במקדש ולפי שהזכיר הפסח הזכיר אחריו החג השני ואחריו גם השלישי אבל יום תרועה ויום העשור לא הזכיר לפי שאין הצבור מתקבצים בהם במקדש.
+**שם תזבח את הפסח** לפי שהזכיר הבכור הנאכל במקדש הזכיר אחריו הפסח הנאכל גם במקדש ולפי שהזכיר הפסח הזכיר אחריו החג השני ואחריו גם השלישי אבל יום תרועה ויום העשור לא הזכיר לפי שאין הצבור מתקבצים בהם במקדש.
 
 
 שם תזבח את הפסח, “there only, (in the place decreed by the Lord) you will slaughter the Passover.” Seeing that the Torah, in connection with the offerings of the firstling male animals which could be consumed only on the hallowed grounds of the Temple, and seeing that the rules of the second Passover (for people who through no fault of their own had been unable to slaughter it on the fourteenth day of Nissan, were also written in Numbers chapter 9, and there no mention was made of where such a substitute Passover was to be slaughtered, the Torah here makes sure that we cannot remain in any doubt about this. Not only the date, but also the location are of the essence. The Torah here did not bother to mention New Year’s or the Day of Atonement, as neither of these Holy Days involves assemblies in Jerusalem.
@@ -56581,7 +56581,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:6:2)
 
 
-**בערב**שומע אני כמשמעו ת״‎ל **מועד צאתך**משש שעות ולמעלה וכן הוא אומר ויהי בעצם היום הזה יצאו וגו׳‎ ואעפ״‎י שאין ראיה לדבר לבין הערבים שהוא משש שעות ולמעלה זכר לדבר כי פנה היום כי ינטו צללי ערב.
+**בערב** שומע אני כמשמעו ת״‎ל **מועד צאתך** משש שעות ולמעלה וכן הוא אומר ויהי בעצם היום הזה יצאו וגו׳‎ ואעפ״‎י שאין ראיה לדבר לבין הערבים שהוא משש שעות ולמעלה זכר לדבר כי פנה היום כי ינטו צללי ערב.
 
 
 בערב, “in the evening;” this may be understood literally, i.e. after noon, until nightfall. In the Jewish calendar, the evening commences “a half hour after noon.” Since the Israelites did not leave until the morning of the following day, our verse must speak about the afternoon and evening of the day before. The author admits that there is nowhere a definite proof that the evening starts that early, he cites support from verses in Jeremiah 6,4,
@@ -56592,7 +56592,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:7:1)
 
 
-**ובשלת**לשון הכנת אוכל והזמנה כמו הבשילו אשכלותיה ענבים, לא תבשל גדי בחלב אמו.
+**ובשלת** לשון הכנת אוכל והזמנה כמו הבשילו אשכלותיה ענבים, לא תבשל גדי בחלב אמו.
 
 
 ובשלת, the true meaning of the word בשל is: “to make something ready and fit to eat.” The author cites Genesis 40,10, הבשילו אשכלותיה ענבים, “its grape clusters had become ripe,” or Exodus 23,19: גם, לא תבשל גדי בחלב אמו "do not boil the kid in the milk of its mother,” as support.
@@ -56603,7 +56603,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:8:1)
 
 
-**ששת ימים תאכל מצות**אהדריה קרא לפי שהוצא יום שביעי מכלל האחרים, ד״‎א **ששת ימים תאכל מצות**אינו אומר להוציא את יום השביעי מכלל האחרים אלא לעיל קאי וה״‎ק ופנית בבקר והלכת לאהליך וכל הששה ימים הנשארים משם ואילך תאכל מצות.
+**ששת ימים תאכל מצות** אהדריה קרא לפי שהוצא יום שביעי מכלל האחרים, ד״‎א **ששת ימים תאכל מצות** אינו אומר להוציא את יום השביעי מכלל האחרים אלא לעיל קאי וה״‎ק ופנית בבקר והלכת לאהליך וכל הששה ימים הנשארים משם ואילך תאכל מצות.
 
 
 ששת ימים תאכל מצות, “for six consecutive days you must eat unleavened bread;” this too is basically a repetition as the commandment to eat unleavened bread only during all the days of Passover has already been spelled out, so that this line adds only that whereas during six of these days the eating of bread is optional (unleavened bread only of course,) on the first day, when the Passover is being eaten to the accompaniment of the eating of matza, i.e. eating “bread,” is mandatory. The subject of the pilgrimage to Jerusalem for Passover therefore is to be understood as follows: you will go up to Jerusalem no later than so that you time your arrival to be not later than noon, and having gotten rid of any chametz, something leavened, you proceed to slaughter your Passover lamb, and prepare it for consumption in the evening, and in the meantime you have baked your matzot which does not take long. When you have performed all the rituals on that evening, you are free to leave Jerusalem in the morning, [if you live within the distance that travel is allowed on a festival. Ed.] During the remaining six days, when you feel the desire to eat bread, you may bake fresh matzot every day.
@@ -56614,7 +56614,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:8:2)
 
 
-**וביום השביעי**ליום ראשון קאי.
+**וביום השביעי** ליום ראשון קאי.
 
 
 וביום השביעי, “and on the seventh day;” this is the seventh day when you started counting from the night of the Seder.
@@ -56625,7 +56625,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:8:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:8:3)
 
 
-**עצרת**עצור עצמך בו מן הדברים שעצרת עצמך בשאר הימים שעברו.
+**עצרת** עצור עצמך בו מן הדברים שעצרת עצמך בשאר הימים שעברו.
 
 
 עצרת, “shall be a solemn an assembly;” on that day you will abstain from all the activities that you have abstained from during the preceding six days. [This translation of the word: עצרת is borrowed from the commentary of Rash’bam Ed.]
@@ -56636,7 +56636,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:9:1)
 
 
-**שבעה שבעת**אהדריה קרא בשביל **מהחל חרמש בקמה תחל לספר**ומשום במקום אשר יבחר.
+**שבעה שבעת** אהדריה קרא בשביל **מהחל חרמש בקמה תחל לספר** ומשום במקום אשר יבחר.
 
 
 שבעה שבעות, “seven weeks;” the reason why this verse too is a kind of repetition, i.e. we had already heard that unleavened bread was to be eaten during the festival of Passover, after which seven weeks were to be counted, etc. in Leviticus 23,14-22, is that there is a new element here, i.e. that the count is to begin when the first offering of the new barley harvest, the omer, is offered to G-d in the Temple. The validity of this law as a Biblical law is related to the Jewish people living on their own land at that time. (Compare verse 11)
@@ -56647,7 +56647,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:10:1)
 
 
-**ועשית חג שבעות**כבר פי׳‎ בפ׳‎ אמור מפני מה לא פירש הכתוב זמנו של חג זה מה שלא עשה כן בשאר מועדים.
+**ועשית חג שבעות** כבר פי׳‎ בפ׳‎ אמור מפני מה לא פירש הכתוב זמנו של חג זה מה שלא עשה כן בשאר מועדים.
 
 
 ועשית חג שבועות, “you will keep the festival of weeks;” the author refers to his commentary on the significance of this festival in Leviticus chapter 23, where he explained why the Torah did not give us a date for when this festival is to be observed, as opposed to all the other festivals where the month and days they are to be observed have been spelled out.
@@ -56658,7 +56658,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:12:1)
 
 
-**וזכרת כי עבד היית במצרים**בשאר חגים יש מצות שיש להזכיר שבגינן יצאו ישראל ממצרים כגון מצות בפסח, סוכה בחג האסיף, שופר בר״‎ה, תענית ביום הכפורים, אבל עצרת אין בו שום רמז לפיכך כתוב בו **וזכרת.**
+**וזכרת כי עבד היית במצרים** בשאר חגים יש מצות שיש להזכיר שבגינן יצאו ישראל ממצרים כגון מצות בפסח, סוכה בחג האסיף, שופר בר״‎ה, תענית ביום הכפורים, אבל עצרת אין בו שום רמז לפיכך כתוב בו **וזכרת.**
 
 
 וזכרת כי עבד היית במצרים, “you are to remember that you used to be a slave in Egypt.” It is noteworthy that this festival, as opposed to Passover, New Year’s Day fasting on the day of Atonement, and Sukkot, is not accompanied by specific rituals which are to serve as such reminders. This is why it was necessary for the Torah here to tell us that we must remember the significance of this day without visible reminders of its significance.
@@ -56669,7 +56669,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:12:2)
 
 
-**כי עבד היית במצרים**אל תאמר איך אתבטל מן הקציר אלא זכור שלא היה בידך כלום כשחננך הקב״‎ה ולא היה לך פנאי לנוח ולשמוח לפיכך **ושמרת ועשית.**
+**כי עבד היית במצרים** אל תאמר איך אתבטל מן הקציר אלא זכור שלא היה בידך כלום כשחננך הקב״‎ה ולא היה לך פנאי לנוח ולשמוח לפיכך **ושמרת ועשית.**
 
 
 כי עבד היית במצרים; “the Torah reminds you that your preoccupation with bringing in the wheat harvest at this time is not to be considered as more important than a pilgrimage to Jerusalem, for if the Lord had not taken you out of bondage in Egypt you would not have a crop to harvest. While you had been in Egypt you did not have an opportunity to rest and enjoy a festival, so doing once you have taken up residence in your own country is by itself a fitting reminder of how your status has changed.
@@ -56680,7 +56680,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:13:1)
 
 
-**חג הסכת**אהדריה קרא בשביל במקום אשר יבחר.
+**חג הסכת** אהדריה קרא בשביל במקום אשר יבחר.
 
 
 חג הסוכות, “the festival of huts;” this has also been repeated on account of the words: “in the place that the Lord will choose, i.e. Jerusalem.” (verse 15)
@@ -56691,7 +56691,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:13:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:13:2)
 
 
-**באספך מגרנך**שבשדה לבית.
+**באספך מגרנך** שבשדה לבית.
 
 
 באספך מגרנך, “when you have gathered in from your threshing grounds;” into your house;
@@ -56702,7 +56702,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:13:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:13:3)
 
 
-**ומיקבך**שבגת לאוצר.
+**ומיקבך** שבגת לאוצר.
 
 
 ומיקבך, “and from your winepress,” into the storage vats.”
@@ -56713,7 +56713,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:14:1)
 
 
-**ושמחת בחגך**הזכיר למעלה בשבועות שמחה לפי שהוא זמן קציר וזמן שמחה כדכתיב שמחו לפניך כשמחת בקציר, וכ״‎ש עכשיו בסוכות שאספו הכל מן השדה אבל בפסח לא הזכיר שמחה לפי שעקרו של חג להזכרת הנס של יציאת מצרים הוא ועדיין אין עקר שמחה לקנות תבואה, ועוד שנינו בד׳‎ פרקים העולם נדון בפסח על התבואה ושמא יבא ברד או ארבה חסיל שדפון ירקון וילקה אותן.
+**ושמחת בחגך** הזכיר למעלה בשבועות שמחה לפי שהוא זמן קציר וזמן שמחה כדכתיב שמחו לפניך כשמחת בקציר, וכ״‎ש עכשיו בסוכות שאספו הכל מן השדה אבל בפסח לא הזכיר שמחה לפי שעקרו של חג להזכרת הנס של יציאת מצרים הוא ועדיין אין עקר שמחה לקנות תבואה, ועוד שנינו בד׳‎ פרקים העולם נדון בפסח על התבואה ושמא יבא ברד או ארבה חסיל שדפון ירקון וילקה אותן.
 
 
 ושמחת בחגך, “you shall rejoice on your festival;” “rejoicing” has been mentioned already in connection with the festival of weeks (verse 11); The reason why it was mentioned there is that it is the period of harvesting a major part of the grain harvest. (Isaiah 9,2.) At the time of Sukkot, such joy is increased greatly as everything that the fields and orchards produce is now being gathered in. Joy is not mentioned in connection with Passover as the season of ingathering produce has not yet started. Furthermore” we have been taught in the Mishnah Rosh hashanah 16,1 that one of the four days on which the world is being judged concerning the produce for the coming year is Passover. In other words, the fate of the harvest still hangs in the balance, and it would be premature to rejoice therefore.
@@ -56724,7 +56724,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:15:1)
 
 
-**שבעת ימים תחג**לפי שהית טרוד בפסח בקציר שעורים ובשבועות בקציר חטים לא הטרחתיך אלא יום אחד אבל בחג הסוכות שהכל בפנים ואין לך טירוד של כלום צריך אתה לחוג שבעת ימים. ד״‎א ע״‎י שיש לך בו הרבה להוציא אספת הכל בבית וגם הפרשת מעשר שני ז׳‎ ימים תחוג מה שאין כן בפסח ועצרת. ד״‎א לפי שכל יום ויום רגל בפני עצמו ע״‎י שהוא חלוק בקרבנותיו.
+**שבעת ימים תחג** לפי שהית טרוד בפסח בקציר שעורים ובשבועות בקציר חטים לא הטרחתיך אלא יום אחד אבל בחג הסוכות שהכל בפנים ואין לך טירוד של כלום צריך אתה לחוג שבעת ימים. ד״‎א ע״‎י שיש לך בו הרבה להוציא אספת הכל בבית וגם הפרשת מעשר שני ז׳‎ ימים תחוג מה שאין כן בפסח ועצרת. ד״‎א לפי שכל יום ויום רגל בפני עצמו ע״‎י שהוא חלוק בקרבנותיו.
 
 
 שבעת ימים תחוג, “you are to celebrate for seven days;” seeing that in the days before Passover you have been very preoccupied with its preparations, as well as the harvesting of the barley crop, and in the days preceding Pentecost you have been preoccupied with harvesting the wheat crop, I bothered you with an interruption of only one day. By the time Sukkot arrives, your harvests have all been brought safely under a roof so that you did not have much to distract you, you can afford to enjoy this festival for seven days without having concerns of a secular nature. An alternate interpretation: you have already gathered a lot in your house in preparation for the journey, including the Second Tithe which must be consumed in Jerusalem. It will take you seven days to consume all this, as opposed to Passover and Shavuot when you do not bring so much with you to Jerusalem. Still another interpretation: Seeing that the mussaph offerings are different each day, this festival is actually like seven festivals of one day each. This is why this festival is different from the seven days known as חג המצות, “the festival of unleavened breads.”
@@ -56735,7 +56735,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:15:2)
 
 
-**שבעת ימים תחג**מה שאין כן בפסח אבל שמיני עצרת אין צריך להזכיר בפירוש מסתמא כשיעלה לרגל לשם חג הסוכות הרי שמיני בכלל שהרי כשאלו יוצאים זה נכנס ומטעם זה לא הזכירו הכתוב אף בפ׳‎ משפטים ובפ׳‎ תשא אבל בפ׳‎ אמור ובפ׳‎ פנחס דמשתעיין בקרבנות הזכירן בפירוש הואיל והקרבנות חלוקים.
+**שבעת ימים תחג** מה שאין כן בפסח אבל שמיני עצרת אין צריך להזכיר בפירוש מסתמא כשיעלה לרגל לשם חג הסוכות הרי שמיני בכלל שהרי כשאלו יוצאים זה נכנס ומטעם זה לא הזכירו הכתוב אף בפ׳‎ משפטים ובפ׳‎ תשא אבל בפ׳‎ אמור ובפ׳‎ פנחס דמשתעיין בקרבנות הזכירן בפירוש הואיל והקרבנות חלוקים.
 
 
 שבעת ימים תחוג, “you shall celebrate for seven days; but the eighth day is a special day, the final day; it does not need to be spelled out here. It is as if with the conclusion of the seventh day the eighth day commences automatically. [Our author mentions this as in Leviticus chapter 23 the eighth day has been given special mention as if it were part of the first seven days. Ed.] The fact is that that day has not been mentioned either in connection with the pilgrimage festivals in Exodus chapter 23 or in Exodus chapter 34. [The simplest reason is that the people observing that day have already been in Jerusalem for seven days and do not have to travel there now again. Ed.] On every occasion when the mussaph offerings are mentioned, the eighth day is mentioned also, as it has a different offering, (as in Leviticus 23,36. and Numbers 29,35.)
@@ -56746,7 +56746,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:15:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:15:3)
 
 
-**והיית אך שמח**פרש״‎י ולפי תלמודו למדנו מכאן לרבות לילי יום טוב האחרון לשמחה כלומר מ**והיית אך שמח**לכללו עם שבעת הימים שלפניו, ד**אך**דהכא לחלק אתא לרבות ליל יום טוב האחרון שיש שמחה לפניו כדאיתא פרק לולב וערבה. ולפי פשוטו **והיית אך שמח**שכל פירותיך כנוסות לבית ולאוצר מה שאין כן בפסח ובשבועות ולכך כתיב בפסח ופנית בבקר וגו׳‎ ואע״‎פ שמשך זמן שלו ז׳‎ ימים.
+**והיית אך שמח** פרש״‎י ולפי תלמודו למדנו מכאן לרבות לילי יום טוב האחרון לשמחה כלומר מ**והיית אך שמח** לכללו עם שבעת הימים שלפניו, ד**אך** דהכא לחלק אתא לרבות ליל יום טוב האחרון שיש שמחה לפניו כדאיתא פרק לולב וערבה. ולפי פשוטו **והיית אך שמח** שכל פירותיך כנוסות לבית ולאוצר מה שאין כן בפסח ובשבועות ולכך כתיב בפסח ופנית בבקר וגו׳‎ ואע״‎פ שמשך זמן שלו ז׳‎ ימים.
 
 
 והיית אך שמח, “and you shall be altogether joyful.” According to Rashi, we learn from this formulation that also the night of the eighth day is included in the time for active enjoyment. In other words, although days begin at nightfall, in this instance the last day is perceived as an extension of the seven previous days. On the other hand, the period of such joyfulness is not part of the evening of the first day as it has not been preceded by an especially joyful day. This has been spelled out in the Talmud. The plain meaning of the text, however, is that seeing that by now all the produce produced by the fields and the orchards have been harvested and put into storage your joy is complete. This is also why in connection with Passover, when none of this is the case, the Torah permits the pilgrims to return home on the day following the first day of the festival, i.e. the 16th day of Nissan. This is in spite of the fact that the duration of that festival is seven days.
@@ -56757,7 +56757,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:1)
 
 
-**שלוש פעמים בשנה**שלא תאמר בחג השבועות ובחג הסוכות שכתוב בהן ושמחת אתה ובנך ובתך וגו׳‎ חייב אדם להעלות בנו עמו לרגל אבל בחג המצות שאין שמחה כתיב בו אין האב חייב בו, לכך נאמר **שלוש פעמים בשנה יראה כל זכורך.**ד״‎א **שלוש פעמים**אהדריה קרא בשביל **ולא יראה את פני ה׳‎ ריקם**שהרי למעלה לא נאמר לא יראה אלא בחג המצות.
+**שלוש פעמים בשנה** שלא תאמר בחג השבועות ובחג הסוכות שכתוב בהן ושמחת אתה ובנך ובתך וגו׳‎ חייב אדם להעלות בנו עמו לרגל אבל בחג המצות שאין שמחה כתיב בו אין האב חייב בו, לכך נאמר **שלוש פעמים בשנה יראה כל זכורך.** ד״‎א **שלוש פעמים** אהדריה קרא בשביל **ולא יראה את פני ה׳‎ ריקם** שהרי למעלה לא נאמר לא יראה אלא בחג המצות.
 
 
 שלש פעמים בשנה, “three times annually;” why did this have to be repeated? In order that you should not say that seeing that when the Torah writes about the festival of Shavuot in verse 11: “you shall rejoice in the presence of the Lord your G-d, you, your son and your daughter, your male servant as well as your female servant;” whereas on the Passover festival when no mention has been made of joy, the father need not take along his family, and the Torah had spoken of “all your males,” the sons have to be taken along on each of these festivals. A different interpretation: the instruction had to be repeated as we might have thought that the commandment not to appear before G-d emptyhanded which is written only here and in connection with Passover, also applies on the third pilgrimage festival.
@@ -56768,7 +56768,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:2)
 
 
-**כל זכורך**כל שיכול לעלות עם **כל זכורך**יצאו מי שמלאכתן בזויה ומאוסה וריחם רע ואינן יכולים לעלות עם חבריהם שהם פטורים כמו שדרשו רבותינו בפרק קמא דחגיגה.
+**כל זכורך** כל שיכול לעלות עם **כל זכורך** יצאו מי שמלאכתן בזויה ומאוסה וריחם רע ואינן יכולים לעלות עם חבריהם שהם פטורים כמו שדרשו רבותינו בפרק קמא דחגיגה.
 
 
 כל זכורך, “all of your males;” the law applies to all those who are able to make the journey with your males, i.e. not including people whose vocation is such that their very presence is so offensive due to the way they smell, for instance, that they would not be allowed to present themselves before a temporal king either, far less before the King of Kings. The details of these restrictions have been spelled out in the Talmud, tractate Chagigah 4,1.
@@ -56779,7 +56779,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:3)
 
 
-**בחג המצות ובחג השבעות**מקיש חג השבועות לחג המצות מה חג המצות יש לו תשלומין כל שבעה אף חג השבועות כן.
+**בחג המצות ובחג השבעות** מקיש חג השבועות לחג המצות מה חג המצות יש לו תשלומין כל שבעה אף חג השבועות כן.
 
 
 בחג המצות ובחג השבועות, on the festival of unleavened breads and the festival of Shavuot; the Torah compares these two festivals to one another as both allow for offering the specific gift offerings at a later occasion. This period lasts for seven days. (Talmud tractate Rosh Hashanah 4,2.)
@@ -56790,7 +56790,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:16:4)
 
 
-**ובחג הסכות**בא ללמדנו שהוא אחרון או שהוא גורם לענין בל תאחר. **שלימא סדרא דפרשת ראה**
+**ובחג הסכות** בא ללמדנו שהוא אחרון או שהוא גורם לענין בל תאחר. **שלימא סדרא דפרשת ראה**
 
 
 ובחג הסוכות, “and on the festival of huts;” the reason that it has been named here separately is that the Sages taught with regard to those who are liable for vows of monetary payment, for various offerings, for vows of charity tithes or for all the agricultural gifts that must be given to the poor, once three Festivals have passed they transgress the prohibition: “You shall not delay”. Rabbi Shimon says: These three Festivals must be in their proper order, with the festival of Passover first and Sukkot last. (Rosh Hashana 4ab)
@@ -56801,7 +56801,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:18:1)
 
 
-**שפטים ושטרים תתן לך בכל שעריך**פרשה זו נסמכה כאן לומר לך אעפ״‎י שאתה חייב ללכת שלש פעמים בשנה למקום הכהנים ושם תשאל מהם משפטים וחוקים כל זה יספיק לך עד שיהא לך שופטים ושוטרים בכל שעריך.
+**שפטים ושטרים תתן לך בכל שעריך** פרשה זו נסמכה כאן לומר לך אעפ״‎י שאתה חייב ללכת שלש פעמים בשנה למקום הכהנים ושם תשאל מהם משפטים וחוקים כל זה יספיק לך עד שיהא לך שופטים ושוטרים בכל שעריך.
 
 
 שופטים ושוטרים תתן לך בכל שעריך, “Judges and policemen shall you provide for yourselves in all your gates;” this paragraph has been inserted in the Torah at this point in order to tell you that although you are obligated to travel to the place where the priests officiate all year three times a year and you can submit all your legal problems to them on those occasions, this arrangement will suffice until you have judges and enforcers in all your towns (Ibn Ezra)
@@ -56812,7 +56812,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:1)
 
 
-**לא תטה משפט, ולא תקח שחד**למעלה בפרשת משפטים הזהיר על האביון וכאן בסתם.
+**לא תטה משפט, ולא תקח שחד** למעלה בפרשת משפטים הזהיר על האביון וכאן בסתם.
 
 
 לא תטה משפט ולא תקח שוחד, “do not pervert judgment, nor accept any bribe;” earlier in Exodus 23,6 the subject of not perverting judgment when destitute people are before the court has already been discussed; here the warning concerns all the people. [The people addressed are primarily the judges. Ed.].
@@ -56823,7 +56823,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:2)
 
 
-**ולא תקח שחד**אף בלא הטיית משפט שהרי כבר הזהיר לא תטה משפט.
+**ולא תקח שחד** אף בלא הטיית משפט שהרי כבר הזהיר לא תטה משפט.
 
 
 ולא תקח שוחד, do not even accept a bribe in order to pass fair judgment. Bribing judges in order for them not to pervert justice has already been forbidden.
@@ -56834,7 +56834,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:3)
 
 
-**ויסלף**לשון עוות כמו וסלף בוגדים ישדם.
+**ויסלף** לשון עוות כמו וסלף בוגדים ישדם.
 
 
 ויסלף, “nor pervert,” we find this root used in the same sense in Proverbs 11,3: וסלף בוגדים ישדם, “but the perversity of the treacherous will destroy them.”.
@@ -56845,7 +56845,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:19:4)
 
 
-**דברי צדיקם**הם בעלי הדין דוגמא והצדיקו את הצדיק.
+**דברי צדיקם** הם בעלי הדין דוגמא והצדיקו את הצדיק.
 
 
 דברי צדיקים, “the words of the righteous.” Here the Torah refers to the litigants, not the judges. Compare Deuteronomy 25,1: והצדיקו את הצדיק, “by justifying the righteous.”
@@ -56856,7 +56856,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:20:1)
 
 
-**צדק צדק תרדף**עם בעלי הדין מדבר.
+**צדק צדק תרדף** עם בעלי הדין מדבר.
 
 
 צדק צדק תרדוף, “Justice, Justice, you are to pursue;” here too the Torah addresses the litigants. [Bechor Shor notes that this warning is addressed to the judges, as well as to the litigants. Ed.]
@@ -56867,7 +56867,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:21:1)
 
 
-**לא תטע לך אשרה**נסמכה לכאן לומר כי הדין נותן שיתחיל השופט לדקדק תחלה על עבודת כוכבים המפורסמת. כאן פרש״‎י אזהרה לנוטע אילן וכו׳‎ כלומר מ**לא תטע**נפקא לן נוטע אילן. ומ**כל עץ**נפקא לן בונה בית כלומר מכל עץ אפי׳‎ תלוש ולבסוף חברו.
+**לא תטע לך אשרה** נסמכה לכאן לומר כי הדין נותן שיתחיל השופט לדקדק תחלה על עבודת כוכבים המפורסמת. כאן פרש״‎י אזהרה לנוטע אילן וכו׳‎ כלומר מ**לא תטע** נפקא לן נוטע אילן. ומ**כל עץ** נפקא לן בונה בית כלומר מכל עץ אפי׳‎ תלוש ולבסוף חברו.
 
 
 לא תטע לך אשרה, “do not plant for yourself an asherah; even if that asherah was not meant to be used as a place of worship. When conflicting claims face a judge, and he has to decide with which claims to deal with first, he is to deal with any matter that involves idolatry first. The term describes trees at the entrance to house of worship. Rashi understands the verse as prohibiting the planting of a tree or house on the Temple Mount. The words: לא תטע, would refer to the former, and the words: כל עץ, would refer to someone building a house, i.e. even from wood that is not fit to become a tree, having been cut and then reassembled.
@@ -56878,7 +56878,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/16:21:2)
 
 
-**אצל המזבח**שהרי דרכם לעשות לך אצל מזבח של עבודת כוכבים כמו שמפורש גבי גדעון, ועוד שלא יהא נראה בבואם להקריב למזבח כאילו הם באים לעבוד האשרה כדכתיב ואשריהם על עץ רענן.
+**אצל המזבח** שהרי דרכם לעשות לך אצל מזבח של עבודת כוכבים כמו שמפורש גבי גדעון, ועוד שלא יהא נראה בבואם להקריב למזבח כאילו הם באים לעבוד האשרה כדכתיב ואשריהם על עץ רענן.
 
 
 אצל מזבח, “next to an altar;” it was a common practice for the pagans to do this. This has been explained in Judges 6,25. Furthermore, the purpose of not allowing such trees in such locations was to prevent people seeing someone going there from thinking that that individual was on his way to worshipping an idol. Jeremiah 17,2, describes such worship of an asherah as a widely accepted practice.
@@ -56889,7 +56889,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:1:1)
 
 
-**לא תזבח**לאחר שהזכיר איסור מצבה ואשרה הזכיר איסור זבח.
+**לא תזבח** לאחר שהזכיר איסור מצבה ואשרה הזכיר איסור זבח.
 
 
 לא תזבח, “do not slaughter as a sacrifice, etc.;” After having prohibited sacrificing to idols, the Torah proceeds to prohibit defective, blemished, animals to the Lord our G-d, also.
@@ -56900,7 +56900,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:2:1)
 
 
-**כי ימצא**אחר שהזכיר אזהרת אשרה ואיסור זבח שב להזהיר היחיד על עבודת כוכבים.
+**כי ימצא** אחר שהזכיר אזהרת אשרה ואיסור זבח שב להזהיר היחיד על עבודת כוכבים.
 
 
 כי ימצא, “if there will be found amongst you, etc.;” now the Torah addresses individual Israelites who may become guilty of idolatry.
@@ -56911,7 +56911,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:5:1)
 
 
-**אל שעריך**לפי הפשט הוא מקום המשפט כדי שלא יהא התובע טורח ומחזר אחר הנתבע אלא ישב ויצפה אותו מתי יעבור שם שהרי אינו יכול להשמט מלעבור על ידי דרך השער. וכן מצינו ובועז עלה השער וישב שם והנה הגואל עובר אשר דבר בועז.
+**אל שעריך** לפי הפשט הוא מקום המשפט כדי שלא יהא התובע טורח ומחזר אחר הנתבע אלא ישב ויצפה אותו מתי יעבור שם שהרי אינו יכול להשמט מלעבור על ידי דרך השער. וכן מצינו ובועז עלה השער וישב שם והנה הגואל עובר אשר דבר בועז.
 
 
 אל שעריך, “to your gates;” according to the plain meaning of the text “the gates” is the place where the court sits in judgment. The location has been chosen as it is so central and public that any accused cannot avoid passing it for any length of time, at which time the judges will arrest the accused for a hearing. We find an illustration of this in the Book of Ruth, (Ruth 4,1) when the potential redeemer of Ruth is accosted by Boaz in such a square.
@@ -56922,7 +56922,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:5:2)
 
 
-**וסקלתם באבנים**הוא או היא דוגמא באש ישרפו אותו ואתהן.
+**וסקלתם באבנים** הוא או היא דוגמא באש ישרפו אותו ואתהן.
 
 
 וסקלתם באבנים, “you shall stone them with stones;” males or females as the case may be; we find a similar formula when the penalty is death by burning (swallowing molten lead) (Leviticus 20,14)
@@ -56933,7 +56933,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:1)
 
 
-**על פי שנים עדים**וגו׳‎ לפי שנאמר למעלה והוגד לך ושמעת כתב לך כאן אעפ״‎י כן לא יומת רק **על פי שנים, או שלשה עדים.**
+**על פי שנים עדים** וגו׳‎ לפי שנאמר למעלה והוגד לך ושמעת כתב לך כאן אעפ״‎י כן לא יומת רק **על פי שנים, או שלשה עדים.**
 
 
 ###### Chizkuni, Deuteronomy 17:6:2
@@ -56941,7 +56941,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:2)
 
 
-**[על פי שנים עדים או שלשה**זו ואצ״‎ל זו קתני].
+**[על פי שנים עדים או שלשה** זו ואצ״‎ל זו קתני].
 
 
 ###### Chizkuni, Deuteronomy 17:6:3
@@ -56949,7 +56949,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:3)
 
 
-**יומת המת**העתיד להיות מת דוגמא שמצינו על יעקב ויוסף ומשה הנה אנכי מת.
+**יומת המת** העתיד להיות מת דוגמא שמצינו על יעקב ויוסף ומשה הנה אנכי מת.
 
 
 יומת המת, “he that has to die shall be executed;” we find similar constructions in Genesis 48,21, concerning Yaakov and Joseph, הנה אנכי מת, “here I am dead;” and in Deuteronomy 31,27, where Moses describes a situation after his death,ואף גם אחרי מותי, “and also after my death.”
@@ -56960,7 +56960,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:6:4)
 
 
-**על פי עד אחד**ואם תאמר מאי אשמעינן הא קים לן דאפילו לגבי ממון אין עד אחד מהימן כ״‎ש גבי נפשות אלא י״‎ל דעונש דין נפשות חמור [לעדים] וסד״‎א דעד אחד מהימן קמ״‎ל.
+**על פי עד אחד** ואם תאמר מאי אשמעינן הא קים לן דאפילו לגבי ממון אין עד אחד מהימן כ״‎ש גבי נפשות אלא י״‎ל דעונש דין נפשות חמור [לעדים] וסד״‎א דעד אחד מהימן קמ״‎ל.
 
 
 לא יומת על פי עד אחד, “he must not be executed on the basis of the testimony of only one witness.” If you were to ask what news this verse contains, after all a single witness cannot bring about a conviction even if the case involves only a possible fine! [something reversible if proven to have been based on a false testimony. Ed.] How much more impossible is it to convict someone of a capital crime based on the testimony of only one witness! We would have to answer that seeing that the crime carrying a death penalty is so severe, surely the testimony of one witness is sufficient, if the penalty is to be a deterrent. The Torah does not accept this kind of reasoning and insists on at least two eye witnesses.והוגד לך ושמעת, since in verse 4 the Torah had written that the commission of the crime of idolatry had been so well known that you had heard about it, and it had been accepted as fact, the Torah insists that this is not the basis of convicting someone.[One of the reasons that the Torah insists on this is that even if no witnesses were prepared to testify to what they are known to have seen, G-d will punish the accused sinner for what he did, even if a panel of human judges was unable to do so for technical reasons. Ed.]
@@ -56971,7 +56971,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:8:1)
 
 
-**כי יפלא**יתכסה מתיבות שיש להם שני פנים בפירושם שהרי מצינו כי יפליא נדר, כי יפליא לנדור, שפתרונם לשון פירוש דוגמא דשן לדשנו. מחלצות ואחלצה צוררי ריקם, וכן הרבה.
+**כי יפלא** יתכסה מתיבות שיש להם שני פנים בפירושם שהרי מצינו כי יפליא נדר, כי יפליא לנדור, שפתרונם לשון פירוש דוגמא דשן לדשנו. מחלצות ואחלצה צוררי ריקם, וכן הרבה.
 
 
 כי יפלא ממך דבר, “if there is a matter which is too difficult for you. [a local court, Ed.] The word יפלא is similar in meaning to the word יתכסה, “hidden;” The word belongs to a category of words that can have two meanings depending on the context in which it appears. We find the phrase כי יפליא נדר, (Leviticus 27,2) “when someone clearly utters a vow;” on the other hand we find כי יפליא לנדור, (Numbers 6,2) “when someone makes a vow to deny himself something. The author cites more examples.”
@@ -56982,7 +56982,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:8:2)
 
 
-**ממך דבר**עם הדיין מדבר אפילו אם נעלם ממך הדין שבא לפניך להמית המת ע״‎י העדות של השנים או השלושה לכך סמכו כאן.
+**ממך דבר** עם הדיין מדבר אפילו אם נעלם ממך הדין שבא לפניך להמית המת ע״‎י העדות של השנים או השלושה לכך סמכו כאן.
 
 
 ממך דבר, “the Torah addresses a specific judge who is unable to determine whether the accused in a capital case deserves the death penalty.
@@ -56993,7 +56993,7 @@ In the expression: ממצרים לילה, “from Egypt, at night,” the word �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:8:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:8:3)
 
 
-**בין דם לדם, בין נגע לנגע**תרגום ירושלמי בין דם לדם בין דם קטולין לדם בתולים. ובין מכתש סגיר למכתש נתקא. קטול״‎א היא מאכלת.
+**בין דם לדם, בין נגע לנגע** תרגום ירושלמי בין דם לדם בין דם קטולין לדם בתולים. ובין מכתש סגיר למכתש נתקא. קטול״‎א היא מאכלת.
 
 
 The Torah lists three different categories of subjects in which the judge in question does not feel competent to hand down a ruling. [All three categories are subjects for which the priests are the proper address to give rulings. Ed.]
@@ -57012,7 +57012,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:9:1)
 
 
-**ובאת אל הכהנים**תשובה למיני ישראל שפוקרין בדברי חכמים אם נתנה התורה ככתבה ולא לענין אחר למה הוצרך לבא לירושלים.
+**ובאת אל הכהנים** תשובה למיני ישראל שפוקרין בדברי חכמים אם נתנה התורה ככתבה ולא לענין אחר למה הוצרך לבא לירושלים.
 
 
 ובאת אל הכהן, “and you come to the priest, etc.” This verse is a clear example to the scoffers who question the teachings of the Sages. They maintain that the written Torah was to be interpreted literally and that there is no parallel oral Torah. If there were no such oral Torah, the most competent scholars of which reside in Jerusalem, what would be the point of travelling to Jerusalem for clarification?
@@ -57023,7 +57023,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:12:1)
 
 
-**העמד לשרת**אין שירות אלא מעומד.
+**העמד לשרת** אין שירות אלא מעומד.
 
 
 העומד לשרת, (to the priest) “the one who stands to minister;” the reason the Torah adds the word: העומד, is to teach that service in the Temple, or ritual service generally, must be performed while standing. (Sifri)
@@ -57034,7 +57034,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:1)
 
 
-**שום תשים**כשהזכיר השופט פי׳‎ המשפטים שהוא חייב לשמור.
+**שום תשים** כשהזכיר השופט פי׳‎ המשפטים שהוא חייב לשמור.
 
 
 שום תשים, “be sure to appoint for yourself!” Once the Torah mentions the authority of judges, it also describes the limitations imposed on the ruler [the first one being that he must be appointed with the approval of G-d. Ed.].
@@ -57045,7 +57045,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:2)
 
 
-**אשר יבחר ה׳‎**על פי נביא או על פי אורים ותומים.
+**אשר יבחר ה׳‎** על פי נביא או על פי אורים ותומים.
 
 
 אשר יבחר ה, “whom the Lord will choose;” how do we know that the King has been chosen by the Lord? He will be chosen by the foremost prophet at that time, or in the absence of prophets, through consultation by the High Priest with G-d by means of the urim vetumim, the parchment in a pocket beneath the High Priest’s breastplate.
@@ -57056,7 +57056,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:3)
 
 
-**לא תוכל**יכול אתה אבל אינך רשאי.
+**לא תוכל** יכול אתה אבל אינך רשאי.
 
 
 לא תוכל, “you are legally forbidden, hence “unable;”(Sifri).
@@ -57067,7 +57067,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:15:4)
 
 
-**לתת עליך איש נכרי**פן יסיתך לעבוד יראתו.
+**לתת עליך איש נכרי** פן יסיתך לעבוד יראתו.
 
 
 לתת עליך איש נכרי, “you may not appoint over yourself a foreigner.” The reason for this is that a foreigner may wish to impose his religion upon you.
@@ -57078,7 +57078,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:16:1)
 
 
-**וה׳‎ אמר לכם לא תספון**מצוה היתה ולא נכתבה.
+**וה׳‎ אמר לכם לא תספון** מצוה היתה ולא נכתבה.
 
 
 וה׳ אמר לכם לא תוסיפו, “seeing that the Lord has said to you (not to return to Egypt to reside there).” (Ibn Ezra)
@@ -57089,7 +57089,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:17:1)
 
 
-**וזהב לא ירבה לו**פרש״‎י אלא כדי ליתן לאפסניא שלו, לשון הוצאה בלשון יוני.
+**וזהב לא ירבה לו** פרש״‎י אלא כדי ליתן לאפסניא שלו, לשון הוצאה בלשון יוני.
 
 
 וזהב לא ירבה לו, “and he is not to amass gold for himself.” Rashi understands this imprecise instruction to mean that he must not amass more gold than necessary in order to pay the wages of his soldiers. (Sifri)
@@ -57100,7 +57100,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:18:1)
 
 
-**מלפני הכהנים**פי׳‎ **מלפני הכהנים**יקחנה ויעתיק ממנה.
+**מלפני הכהנים** פי׳‎ **מלפני הכהנים** יקחנה ויעתיק ממנה.
 
 
 מלפני הכהנים, “a copy of the original retained by the priests.”
@@ -57111,7 +57111,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:20:1)
 
 
-**לבלתי רום לבבו מאחיו**היינו טעמא לכסף וזהב לא ירבה לו.
+**לבלתי רום לבבו מאחיו** היינו טעמא לכסף וזהב לא ירבה לו.
 
 
 לבלתי רום לבבו מאחיו, “so as not to lift his heart above that of his brethren.” This is the reason why the king must not amass material wealth mentioned in verse 17.
@@ -57122,7 +57122,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:20:2)
 
 
-**ולבלתי סור מן המצוה**היינו טעמא לוהיה עמו וקרא בו.
+**ולבלתי סור מן המצוה** היינו טעמא לוהיה עמו וקרא בו.
 
 
 ולבלתי סור מן המצוה, “and in order not to turn aside from the commandment;” this is the reason why the King must always have a Torah scroll with him from which he is to read daily.
@@ -57133,7 +57133,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:20:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/17:20:3)
 
 
-**למען יאריך ימים**לפי שהרבנות מקברת את בעליה צריך הוא לדבר שיאריך ימים, ומטעם זה אומרין יחי המלך בשעה שמעמידין מלך.
+**למען יאריך ימים** לפי שהרבנות מקברת את בעליה צריך הוא לדבר שיאריך ימים, ומטעם זה אומרין יחי המלך בשעה שמעמידין מלך.
 
 
 למען יאריך ימים, “so that he may prolong his life;” it is a well known fact that the burden of high office is bound to shorten the life of the people charged with it. In order to counteract this, the Torah provides the King with an antidote, i.e. regular daily Torah study. This is also why when the King is crowned, the crowd welcomes him with the shout: יחי המלך. “long life to the King!” (Kings I 1,25)
@@ -57144,7 +57144,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:1:1)
 
 
-**לא יהיה לכהנים**אחר שהזכיר משפטי המלך שהוא שופט הזכיר גם משפט הכהנים שהם מורי התורה.
+**לא יהיה לכהנים** אחר שהזכיר משפטי המלך שהוא שופט הזכיר גם משפט הכהנים שהם מורי התורה.
 
 
 לא יהיה לכהנים, “the priests (and Levites) shall not have (own);” after the Torah had spelled out details pertaining to Jewish Kings, it proceeds to do the same for the hereditary positions of priests and Levites. They are charged with teaching the people Torah, [i.e. worrying about their spiritual welfare, whereas the King is charged with looking after their material well being. Ibn Ezra].
@@ -57155,7 +57155,7 @@ The Torah lists three different categories of subjects in which the judge in que
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:1:2)
 
 
-**לא יהיה לכהנים הלוים**וגו׳‎ שאם יהיה להם לא יוכלו לעבדה ולשמרה לפי שהם זקוקים להיות קבועים תמיד אצל המקדש.
+**לא יהיה לכהנים הלוים** וגו׳‎ שאם יהיה להם לא יוכלו לעבדה ולשמרה לפי שהם זקוקים להיות קבועים תמיד אצל המקדש.
 
 
 The reason why the priests and Levites will not own ancestral land in the Holy Land is that if they did they would neglect its upkeep, as they are required to constantly be present in the Temple.
@@ -57166,7 +57166,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:2:1)
 
 
-**ונחלה לא יהיה לו בקרב אחיו**בספרי דרשו ונחלה לא יהיה לו זו נחלת שאר. פי׳‎ אותם שלא היו ללוי אחים אלא מצד אביו כגון יוסף דן ונפתלי גד ואשר ובנימין בקרב אחיו זו נחלת חמשה אותן שהיו אחיו מצד אביו ומצד אמו כגון ראובן שמעון יהודה יששכר זבולון וצריכי תרי הני מעוטי דאי לא כתיב אלא חד מיעוטא מוקמינן ליה בנחלת שאר אחיו שהיו אחיו מצד אביו ולא מצד אמו אבל בנחלת אחיו מצד אביו ומצד אמו אימא דינחיל עמהם קמ״‎ל תרי מעוטי. פי׳‎ אחר נחלת שאר הוא שאר שבטים שלא הנחילום משה ויהושע. נחלת חמשה הם חמשה שבטים שהנחילום משה ויהושע. שהרי כך היה המעשה משה הנחיל לראובני ולגדי ולחצי שבט המנשה. ויהושע הנחיל ליהודה ואפרים ולחצי שבט המנשה.
+**ונחלה לא יהיה לו בקרב אחיו** בספרי דרשו ונחלה לא יהיה לו זו נחלת שאר. פי׳‎ אותם שלא היו ללוי אחים אלא מצד אביו כגון יוסף דן ונפתלי גד ואשר ובנימין בקרב אחיו זו נחלת חמשה אותן שהיו אחיו מצד אביו ומצד אמו כגון ראובן שמעון יהודה יששכר זבולון וצריכי תרי הני מעוטי דאי לא כתיב אלא חד מיעוטא מוקמינן ליה בנחלת שאר אחיו שהיו אחיו מצד אביו ולא מצד אמו אבל בנחלת אחיו מצד אביו ומצד אמו אימא דינחיל עמהם קמ״‎ל תרי מעוטי. פי׳‎ אחר נחלת שאר הוא שאר שבטים שלא הנחילום משה ויהושע. נחלת חמשה הם חמשה שבטים שהנחילום משה ויהושע. שהרי כך היה המעשה משה הנחיל לראובני ולגדי ולחצי שבט המנשה. ויהושע הנחיל ליהודה ואפרים ולחצי שבט המנשה.
 
 
 ונחלה לא יהיה לו בקרב אחיו, “they shall have no inheritance among their brethren.” In the Sifri (according to the version at the disposal of Rashi) the word נחלה is understood to refer to inherited land i.e. through being brothers only through the father’s side, whereas the words בקרב אחיו, would refer to brothers both from the same father and the same mother. [in other words the sons of Leah, Ed.] The Torah was forced to list these two categories separately; as if it had not included each category separately we might have thought that when their claim was based on being full brothers by sharing the same father and mother they would qualify for such an inheritance. [In order for this to make sense, we would have to distinguish between ancestral land allocations made by Moses during his lifetime, and that made by Joshua. Once the land had been distributed and settled no questions could arise, as Levites had been born to Levites and priests to priests, and neither had a father who had left him his ancestral share of the land. The versions of this Sifri are confusing and who are we to determine the correct version? Ed.]
@@ -57177,7 +57177,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:3:1)
 
 
-**וזה יהיה משפט הכהנים**אחר שכתב שאין להם נחלה כתב שיקחו מן הזבח הזרוע בשכר השחיטה והלחיים בשכר הברכה והקיבה בשכר הבדיקה.
+**וזה יהיה משפט הכהנים** אחר שכתב שאין להם נחלה כתב שיקחו מן הזבח הזרוע בשכר השחיטה והלחיים בשכר הברכה והקיבה בשכר הבדיקה.
 
 
 וזה יהיה משפט הכהנים “and this will be the priests’ due;” after denying the priests ancestral land, the Torah proceeds to tell us how the priests were compensated. They receive the foreleg as payment for performing the slaughter;they receive the cheekbones as payment for blessing the people, and they receive the stomach as reward for performing the examinations required to make sure that the animal was not blemished internally. (Talmud, tractate Chulin folio 136)
@@ -57188,7 +57188,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:3:2)
 
 
-**[וזה יהיה משפט הכהנים**ישא ויזכיר מה שהכהנים צריכים].
+**[וזה יהיה משפט הכהנים** ישא ויזכיר מה שהכהנים צריכים].
 
 
 ###### Chizkuni, Deuteronomy 18:4:1
@@ -57196,7 +57196,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:1)
 
 
-**ראשית דגנך**פרש״‎י בינונית אחד מחמשים וקרא כתיב אחד אחוז מן החמישים תרומה ראשונה נקראת תרומה גדולה על שם שהיא גדולה במדתה על מדות של מעשר ראשון ושל תרומת מעשר, כיצד לאחר שהורמה היא שהיא אחד מן החמישים צריך לנכות את הארבעים ותשע חלקים הנשארים ולעשות מהם חמישים חלקים כדי ליטול מהם חמשה החלקים למעשר ראשון.
+**ראשית דגנך** פרש״‎י בינונית אחד מחמשים וקרא כתיב אחד אחוז מן החמישים תרומה ראשונה נקראת תרומה גדולה על שם שהיא גדולה במדתה על מדות של מעשר ראשון ושל תרומת מעשר, כיצד לאחר שהורמה היא שהיא אחד מן החמישים צריך לנכות את הארבעים ותשע חלקים הנשארים ולעשות מהם חמישים חלקים כדי ליטול מהם חמשה החלקים למעשר ראשון.
 
 
 ראשית דגנך, “the first fruit of your grain harvest;” According to Rashi, the average amount donated to the priests from this harvest was 2%. This is based on a verse describing how the loot from the campaign against Midian was shared out. (Numbers 31,47) Why was this repeated once more, when it had already been repeated? The donation called תרומה גדולה, to describe the first donation,” was called such called by this adjective was because it is the largest of the gifts the farmer has to make or to allow to remain in the field, uncut. How do we arrive at such a statement, when on the face of it the tithe of a tenth of the harvest appears to be much more? After deducting the 2% set aside from the harvest before any other deductions, the remaining 49 parcels of 2% each have to be divided into 50 equal amounts in order to set aside 5 parts of each as the tithe to be given to the Levite.
@@ -57207,7 +57207,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:2)
 
 
-**וראשית גז צאנך**אינו נוהג אלא בארץ כדרבי אלעאי בפרק ראשית הגז.
+**וראשית גז צאנך** אינו נוהג אלא בארץ כדרבי אלעאי בפרק ראשית הגז.
 
 
 וראשית גז צאנך, “and the first of the fleece of your sheep.” According to the view of Rabbi Ilai this had to be done only in respect of sheep raised in the land of Israel. (Chulin 136).
@@ -57218,7 +57218,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:3)
 
 
-**צאנך**פרט לטריפה.
+**צאנך** פרט לטריפה.
 
 
 צאנך, “your sheep or goats;” this excludes animals which prove inedible due to faulty slaughter or diseased part discovered afterwards which would have led to the death of this animal within less than 12 months, in other words: an animal that was treif.
@@ -57229,7 +57229,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:4:4)
 
 
-**תתן לו**שיהא בו כדי מתנה מכאן אמרו נותן לו ביהודה משקל ה׳‎ סלעים שהם עשר בגליל.
+**תתן לו** שיהא בו כדי מתנה מכאן אמרו נותן לו ביהודה משקל ה׳‎ סלעים שהם עשר בגליל.
 
 
 תתן לו, “you are to give to him” (one or more of the priests who is on duty during that roster (usually a week, except during the pilgrimage festivals when all the priests we equally entitled to share in this). The expression תתן, i.e. something valuable enough to qualify for the term מתנה, “gift,” led to the peculiar system where if you lived in the territory of Yehudah, you were required to give a minimum of 5 shekel worth, as opposed to the Galil (northern section of Israel) where you had to give the priest twice as much. (as only then would people in that part of the country consider that amount as a “gift.”
@@ -57240,7 +57240,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:6:1)
 
 
-**וכי יבא הלוי**הזכיר הלויים אחר הכהנים כי גם הם יורו את התורה כמו שמפורש בדברי הימים, זהו לפי הפשט דברים ככתבן.
+**וכי יבא הלוי** הזכיר הלויים אחר הכהנים כי גם הם יורו את התורה כמו שמפורש בדברי הימים, זהו לפי הפשט דברים ככתבן.
 
 
 וכי יבא הלוי, “and if a Levite comes, etc.” the Levites are mentioned after the priests as they too have been charged with teaching the people the Torah, [and the fact that they do not have to work the land makes them free to do so. Ed.] Their task has been spelled out clearly in Chronicles II 17,79; in fact, we see there that they were travelling teachers, leaving the towns set aside for the Levites and visiting small communities in order to teach there. This is the plain meaning of the words as written.
@@ -57251,7 +57251,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:8:1)
 
 
-**חלק כחלק יאכלו**ומה שכתב בבני עלי ספחני נא אל אחת הכהונות לאכול לחם, דמשמע שלא היו לוקחין חלק היינו על ידי שתלה הכתוב החלוקה בשירות דכתיב ושרת את אחיו בשם ה׳‎ מי שעובד חולק וזרעו של עלי לא הגיעו לכלל שנים להיות ראויין לעבודה הם שלשים שנה כדכתיב בבני עלי כל מרבית ביתך ימותו אנשים פירוש בחורים.
+**חלק כחלק יאכלו** ומה שכתב בבני עלי ספחני נא אל אחת הכהונות לאכול לחם, דמשמע שלא היו לוקחין חלק היינו על ידי שתלה הכתוב החלוקה בשירות דכתיב ושרת את אחיו בשם ה׳‎ מי שעובד חולק וזרעו של עלי לא הגיעו לכלל שנים להיות ראויין לעבודה הם שלשים שנה כדכתיב בבני עלי כל מרבית ביתך ימותו אנשים פירוש בחורים.
 
 
 חלק כחלק יאכלו, “they shall eat (receive) equal shares, etc.” when we were told in Samuel I 2,36 that the sons of the High Priest Eli would have to go begging to get a morsel to eat, from which we see that even as priests they did not get their allotted shares, and from which we also know that allocations were based only on service actually performed in the Temple, we must remember that these offspring of Eli described there had not yet attained the age at which they were fit to perform such service, i.e. they were below thirty years of age. This is clear from what is written in Samuel I 2,33. [There they were destined not to die until they had attained full maturity, i.e. the age at which, but for the curse, they could have performed Temple service. Ed.].
@@ -57262,7 +57262,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:8:2)
 
 
-**לבד ממכריו**אם מכר ביתו שירש מאבותיו לא יאמרו לו לא תטול חלק שהרי יש לך. ד״‎א **לבד ממכריו על האבות**לשון הכירה כמו איש מאת מכרו, פי׳‎ אם יש לו מכירים וקרובים מאבותיו שיתנו לו קרבנם להקריבם הרשות בידו להקריב אעפ״‎י שאינו מאותה משמרה.
+**לבד ממכריו** אם מכר ביתו שירש מאבותיו לא יאמרו לו לא תטול חלק שהרי יש לך. ד״‎א **לבד ממכריו על האבות** לשון הכירה כמו איש מאת מכרו, פי׳‎ אם יש לו מכירים וקרובים מאבותיו שיתנו לו קרבנם להקריבם הרשות בידו להקריב אעפ״‎י שאינו מאותה משמרה.
 
 
 לבד ממכריו, “beside what is due to them as a result of his having sold the house he had inherited from his parents.” [The fact that therefore he had independent means and did not need to go begging was not taken into consideration by the Torah when it legislated what he was entitled to due to having been born a Levite.]’An alternate interpretation of this phrase: the word ממכריו is derived from מכיר, “knowing someone personally.” The Torah tells us if the Levite in question has friends who are willing to give him handouts from the goodness of their hearts, this does not therefore prevent him from claiming what is due and sharing it with his fellow Levites. This is so even if he does not ask for his share during the week his roster is performing the sacrificial service in the Temple. [This is an important piece of legislation, as the Rabbis stipulated that when someone has independent means, even minimal amounts, he is not entitled to ask for handouts. Ed.]
@@ -57273,7 +57273,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:9:1)
 
 
-**כי אתה בא אל הארץ**אחר שכתב הכהנים והמלך שאתה חייב לשמוע להם כתב לך אותם שאתה מוזהר משמוע להם.
+**כי אתה בא אל הארץ** אחר שכתב הכהנים והמלך שאתה חייב לשמוע להם כתב לך אותם שאתה מוזהר משמוע להם.
 
 
 'כי אתה בא אל הארץ וגו, “when you will come to the land, etc.” After the Torah had told you what type of authority the priests and the King possess, and that you must be obedient to them, it now tells you what kind of instructions you must disobey, if such are decreed by them. [You are to record those in writing also.]
@@ -57284,7 +57284,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:10:1)
 
 
-**לא ימצא בך מעביר**וגו׳‎ אזהרה שמענו עונש מניין תלמוד לומר אשר יתן מזרעו למולך.
+**לא ימצא בך מעביר** וגו׳‎ אזהרה שמענו עונש מניין תלמוד לומר אשר יתן מזרעו למולך.
 
 
 'לא ימצא בך מעביר בנו באש וגו, “there must not be found amongst you any father who makes his son pass through fire, etc.” Where is the penalty for such abuse of parental authority written? It is found in the otherwise superfluous words: אשר מזרעו, “from his offspring,” in Leviticus 20,2, where the same subject has been discussed already.
@@ -57295,7 +57295,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:10:2)
 
 
-**קסם קסמים**פרש״‎י האוחז את מקלו ואומר אם אלך אם לא אלך. וי״‎מ מודד מקלו באצבעו או בידו פעם אחת אומר אלך ופעם אחת אומר לא אלך ואם בסוף המקל יארע לא אלך אינו הולך וזהו אוחז במקלו.
+**קסם קסמים** פרש״‎י האוחז את מקלו ואומר אם אלך אם לא אלך. וי״‎מ מודד מקלו באצבעו או בידו פעם אחת אומר אלך ופעם אחת אומר לא אלך ואם בסוף המקל יארע לא אלך אינו הולך וזהו אוחז במקלו.
 
 
 קוסם קסמים, “someone using divination to learn about future events;” according to Rashi, an example of divination would be if a person takes hold of his walking cane, asking it if it is in his interest to undertake a certain journey. The subject appears also in Hoseah 4,12, although no examples are given how the cane would give its sign. [Some commentators therefore do not understand the word: “walking cane” literally, but see it as a synonym for an idol made of wood. The idol would be asked and give some sign to the questioner. Ed.]
@@ -57306,7 +57306,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:11:1)
 
 
-**ושאל אוב וידעני**וגו׳‎ תנו רבנן בעל אוב זה המדבר מבין הפרקים ומבין אצילי ידיו פרש״‎י מעלה את המת ויושב לו באחד מבין פרקי העצמות של המכשף כגון על פרקי אצבעותיו או פרקי ברכיו. ת״‎ר בעל אוב אחד המעלה בזכורו ואחד המעלה בגולגולת. בזכורו פרש״‎י מעלה את המת על זכרותו בגלגולת המוטלת מן המת לארץ ועונה מה ששואלים אותו ע״‎י מכשפות. הכי מיתנייא והכי פירש״‎י בפרק ארבע מיתות.
+**ושאל אוב וידעני** וגו׳‎ תנו רבנן בעל אוב זה המדבר מבין הפרקים ומבין אצילי ידיו פרש״‎י מעלה את המת ויושב לו באחד מבין פרקי העצמות של המכשף כגון על פרקי אצבעותיו או פרקי ברכיו. ת״‎ר בעל אוב אחד המעלה בזכורו ואחד המעלה בגולגולת. בזכורו פרש״‎י מעלה את המת על זכרותו בגלגולת המוטלת מן המת לארץ ועונה מה ששואלים אותו ע״‎י מכשפות. הכי מיתנייא והכי פירש״‎י בפרק ארבע מיתות.
 
 
 ושואל אוב וידעוני, “or consulting a ghost or familiar spirit.” According to the Talmud tractate Sanhedrin, folio 65, the people referred to are those who pretend that they can produce answers by consulting carcasses or skeletons, and producing what sounds like responses to their questions that appear to emanate between the joints of the bones of the dead. Rashi quotes a different version of this kind of trickery. The point is that through appearing to be able to communicate with the dead, these people presumably make a good living by misleading their naive customers. All of this kind of necromancy is punishable by death if performed by a Jewish person in Israel.
@@ -57317,7 +57317,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:12:1)
 
 
-**ובגלל התועבת האלה, מוריש אותם מפניך**נמצא שאינן מצילין את דורשיהם ולא יועילו ביום עברה לפיכך תמים תהיה ולא לחזר אחר מעוננים וקוסמים.
+**ובגלל התועבת האלה, מוריש אותם מפניך** נמצא שאינן מצילין את דורשיהם ולא יועילו ביום עברה לפיכך תמים תהיה ולא לחזר אחר מעוננים וקוסמים.
 
 
 ובגלל התועבות האלה מוריש אותם מפניך, “on account of the previous inhabitants of this land having performed all of these abominations the Lord is dispossessing them of this land.” Their expulsion is proof that their protectors were powerless, so why would you even think of turning to such means for knowing the future? As a result of this failure of the idols G-d suggests that you “be wholehearted with the Lord your G-d.”
@@ -57328,7 +57328,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:13:1)
 
 
-**תמים תהיה עם ה׳‎ אלקיך**לשון שלמות אל תאמר אהיה ירא יראה אחרת עמו כמו שמצינו בגרי אריות שכתוב עליהם את ה׳‎ היו יראים ואת אלהיהם היו עובדים ונמצאת עמו חסר ביראה אלא תהיה ככלי מלא תם ושלם מענין אחד כלומר שלם תהיה עמו בכל מעשיך ובכל מחשבותיך ועל זה אמר שלמה בחכמתו בכל דרכיך דעהו וגו'.
+**תמים תהיה עם ה׳‎ אלקיך** לשון שלמות אל תאמר אהיה ירא יראה אחרת עמו כמו שמצינו בגרי אריות שכתוב עליהם את ה׳‎ היו יראים ואת אלהיהם היו עובדים ונמצאת עמו חסר ביראה אלא תהיה ככלי מלא תם ושלם מענין אחד כלומר שלם תהיה עמו בכל מעשיך ובכל מחשבותיך ועל זה אמר שלמה בחכמתו בכל דרכיך דעהו וגו'.
 
 
 תמים תהיה עם ה' אלוקיך, “be wholehearted with the Lord your G-d.” The expression תמימות, means “to have an exclusive relationship with either man or G-d.” One does not flirt with any alternatives. The opposite of this occurred with the nations that were made to live in Israel as exchange for the Ten Tribes which the Assyrians had exiled. They professed to worship the Jewish way of life, but without abandoning their own religion. As a result, they became victims of the lions invading their part of the Land of Israel. (Compare Kings II 17,33)
@@ -57339,7 +57339,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:14:1)
 
 
-**כי הגוים האלה**אלה הגוים **אשר אתה יורש**על כרחם צריכים הם להיות שומעים **אל מעננים ואל קסמים**לפי שאין הקב״‎ה מדבר עמהם ואינו משרה שכינתו עליהם.
+**כי הגוים האלה** אלה הגוים **אשר אתה יורש** על כרחם צריכים הם להיות שומעים **אל מעננים ואל קסמים** לפי שאין הקב״‎ה מדבר עמהם ואינו משרה שכינתו עליהם.
 
 
 כי הגוים האלה, “for these nations, etc.” The nations that you are about to dispossess if they do not emigrate, or to kill outright, had a need to turn to all these pseudo prophets or healers seeing that they have no direct line of communication with the Lord G-d, their Creator. [I have provided you with a prophet similar in stature to Moses, G-d has said. He said nothing of the kind to the Canaanites. G-d first listed the King, then the Judges, and finally the Prophets, as means of communicating with Him. Ed.]
@@ -57350,7 +57350,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:14:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:14:2)
 
 
-**ואתה לא כן**אינך צריך כמותם לשמוע אל מעוננים ואל קוסמים שהרי נביא מקרבך כמוני וגו'.
+**ואתה לא כן** אינך צריך כמותם לשמוע אל מעוננים ואל קוסמים שהרי נביא מקרבך כמוני וגו'.
 
 
 ואתה לא כן “but as for you, the Lord thy God has not permitted you to do so” – because you do not need to listen to soothsayers and diviners because you have a prophet from amongst you, like me (verse 15).
@@ -57361,7 +57361,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:15:1)
 
 
-**מאחיך כמני**זה יהושע.
+**מאחיך כמני** זה יהושע.
 
 
 מאחיך כמוני, “from amongst your brethren, someone like me;” Moses refers to Joshua in this verse.
@@ -57372,7 +57372,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:15:2)
 
 
-**אליו תשמעון**כדכתיב וישמעו אליו בני ישראל.
+**אליו תשמעון** כדכתיב וישמעו אליו בני ישראל.
 
 
 אליו משמעון, “you are to be obedient to him.” Compare what is written in Deuteronomy 34,9, “all the Israelites listened to him” (were obedient).
@@ -57383,7 +57383,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:16:1)
 
 
-**לא אסף**הסמ״‎ך בצרי.
+**לא אסף** הסמ״‎ך בצרי.
 
 
 לא אוסף, “I do not wish to continue, etc.” [Moses refers to when, during the revelation at Mount Sinai 39 years earlier, the people who had been listening to G-d’s voice directly, had found that voice so frightening that they asked Moses to be their go between. (Exodus 20,16)] The letter ס in the word אוסף has the vowel tzeyreh;
@@ -57394,7 +57394,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/18:22:1)
 
 
-**ולא יהיה הדבר ולא יבא**וגו׳‎ וכגון שאין שם תשובה ומעשים טובים שינחם הקב״‎ה ויעכב הפרענות כגון חזקיה ונינוה וכיוצא בהם. ד״‎א **ולא יהיה הדבר ולא יבא**וגו׳‎ אלמא משמע שלא יבא לעולם ובפרשת ראה כתוב ובא האות והמופת, וי״‎ל דההיא דפרשת ראה דמשמע שבא מיירי בנביא שקר שמתחלתו היה אמת כמו שפי׳‎ להלן והכא מיירי בנביא שקר מתחלתו.
+**ולא יהיה הדבר ולא יבא** וגו׳‎ וכגון שאין שם תשובה ומעשים טובים שינחם הקב״‎ה ויעכב הפרענות כגון חזקיה ונינוה וכיוצא בהם. ד״‎א **ולא יהיה הדבר ולא יבא** וגו׳‎ אלמא משמע שלא יבא לעולם ובפרשת ראה כתוב ובא האות והמופת, וי״‎ל דההיא דפרשת ראה דמשמע שבא מיירי בנביא שקר שמתחלתו היה אמת כמו שפי׳‎ להלן והכא מיירי בנביא שקר מתחלתו.
 
 
 ולא יהיה הדבר ולא יבא, “and that thing will not come to pass; it will not happen;” for instance, if that “prophet” had promised that an impending disaster will be averted, or if he had promised something positive, that something will not occur; Jonah was afraid of being labelled a false prophet when Nineveh was not destroyed as he had predicted. [He had not told the people that penitence was a remedy that would be the reason through which it could be averted. Ed.] An alternate explanation for the apparent repetition in our verse: the prediction would not come true at the time promised nor would it come true sometime later. This could be taken as proof that it would never come true. In Deuteronomy 13,3, when the same subject is discussed, the Torah writes about the “prophet’s” prediction coming true. How are we to account for the difference? Here the Torah speaks about a charlatan, someone who had never been a prophet; there the Torah speaks of someone who had been known as a true prophet in the past but had become a heretic, so that what he had predicted lately had not been something that G-d had told him about.
@@ -57405,7 +57405,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:1:1)
 
 
-**כי יכרית**אחר שהשלים לפרש דברי המעוננים הזכיר טהרת הארץ מתועבות המעוננים ומהכרתת הכנענים ומטומאת דם נקי.
+**כי יכרית** אחר שהשלים לפרש דברי המעוננים הזכיר טהרת הארץ מתועבות המעוננים ומהכרתת הכנענים ומטומאת דם נקי.
 
 
 כי יכרית, “When the Lord shall cut off, etc.” after Moses had dealt with the subject of impostors of different kinds, he now turns to the subject of cleansing the earth of the Holy Land of any vestiges of idolatry left behind by its former inhabitants. It must also be cleaned of traces of blood spilled that had belonged to innocent people.
@@ -57416,7 +57416,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:2:1)
 
 
-**שלוש ערים**וגו׳‎ כבר נצטוו על כך ולא שנאו אלא בשביל תכין לך הדרך.
+**שלוש ערים** וגו׳‎ כבר נצטוו על כך ולא שנאו אלא בשביל תכין לך הדרך.
 
 
 שלש ערים, “three cities, etc.; the people had already been commanded concerning these cities of refuge in Numbers 35,14, and the only reason this is repeated here again is to add the instruction to the population to erect signposts for the benefit of the people searching for such a city in order to escape the wrath of a blood avenger of the slain victim.
@@ -57427,7 +57427,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:3:1)
 
 
-**תכין לך הדרך**שיהיה הדרך גדול וכבוש ומכוון שלא יטעה מלילך אל המקלט רבי אבין בשם רבי יעקב אומר על כל מיזל ומיזל היה עומד בורגן ועל כל בורגן ובורגן צלם והיתה ידו של צלם עקומה והיתה מראה להיכן עיר המקלט והיינו על כן יורה חטאים בדרך.
+**תכין לך הדרך** שיהיה הדרך גדול וכבוש ומכוון שלא יטעה מלילך אל המקלט רבי אבין בשם רבי יעקב אומר על כל מיזל ומיזל היה עומד בורגן ועל כל בורגן ובורגן צלם והיתה ידו של צלם עקומה והיתה מראה להיכן עיר המקלט והיינו על כן יורה חטאים בדרך.
 
 
 תכין לך הדרך, “prepare the way for yourself;” the route to such cities of refuge should not be a narrow path, etc., but a road that is easy to travel, and has been marked clearly. Rabbi Avin, son of Rabbi Yaakov, is quoted in a Midrash on Psalms 25,10 describing how every mile or so, there were markers how to get to these cities, and in every kiosk, there were directional signals identifying the route. [The purpose was not only for the killer to know how to get to such cities, but to remind the people at large to be careful never to become guilty of killing through negligence. Ed.] This was hinted at two verses earlier in the same chapter of Psalms.
@@ -57438,7 +57438,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:3:2)
 
 
-**ושלשת את גבול ארצך**כיצד ארץ ישראל היתה ארבע מאות פרסה. מדרום לחברון מאה פרסה ומחברון לשכם מאה פרסה ומשכם לקדש מאה פרסה ומקדש לצפון מאה פרסה נמצא ערי מקלט שבשני הקצוות לצפון ולדרום רחוקות הם מן האמצעיות הרבה והיינו תלמודא מאי שני מהאי גיסי דמירחקי ובאמצעי דמקרבי ומשני דבשכם נמי שכיחי רוצחים דכתיב חבר כהנים דרך ירצחו שכמה.
+**ושלשת את גבול ארצך** כיצד ארץ ישראל היתה ארבע מאות פרסה. מדרום לחברון מאה פרסה ומחברון לשכם מאה פרסה ומשכם לקדש מאה פרסה ומקדש לצפון מאה פרסה נמצא ערי מקלט שבשני הקצוות לצפון ולדרום רחוקות הם מן האמצעיות הרבה והיינו תלמודא מאי שני מהאי גיסי דמירחקי ובאמצעי דמקרבי ומשני דבשכם נמי שכיחי רוצחים דכתיב חבר כהנים דרך ירצחו שכמה.
 
 
 ושלשת את גבול ארצך, “so that you will effectively divide the borders of your country into three segments;” how did this work out in practice? The Land of Israel was 400 miles long (from south to north) It was about 100 miles from Chevron to Sh’chem, and from there to Kadesh another 100 miles. The three cities of refuge therefore symbolically divided the land into three sections. You will note that the center section therefore was shorter than the northern and southern section respectively. This is accounted for in the minds of the sages by the fact that both Chevron and Sh’chem were cities in which a lot of bloodshed occurred. They quote a verse in Hosea 6,9, as supporting their interpretation.
@@ -57449,7 +57449,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:3:3)
 
 
-**כל רצח**בין מזיד בין שוגג כמו שפי׳‎ למעלה בפרשת מסעי.
+**כל רצח** בין מזיד בין שוגג כמו שפי׳‎ למעלה בפרשת מסעי.
 
 
 כל רוצח, “every murderer, regardless of intentional or unintentional.” We explained this already on Numbers 35,14.
@@ -57460,7 +57460,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:4:1)
 
 
-**את רעהו**עם רעהו.
+**את רעהו** עם רעהו.
 
 
 את רעהו, “his neighbour;” the word את here is to be understood as meaning: עם, “with;” (while together with him).
@@ -57471,7 +57471,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:4:2)
 
 
-**בבלי דעת**פרט למתכוין להרוג את הבהמה והרג את האדם.
+**בבלי דעת** פרט למתכוין להרוג את הבהמה והרג את האדם.
 
 
 בבלי דעת, “without intent;” these words are meant to exclude someone who did intend to kill his animal, but instead killed a human being. (Talmud, tractate Makkot folio 7)
@@ -57482,7 +57482,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:5:1)
 
 
-**הוא ינוס אל אחת הערים האלה וחי**עביד להו חיותא אין עושין להם כרכין גדולים שלא תהא רגלו של גואל הדם מצויה שם ולא כפרים קטנים שלא יקחנו בחזקה אלא עיירות בינוניות ואם תלמיד חכם הוא מגלין רבו עמו ואם רב הוא מגלין ישיבתו עמו דתורה חיותיה היא.
+**הוא ינוס אל אחת הערים האלה וחי** עביד להו חיותא אין עושין להם כרכין גדולים שלא תהא רגלו של גואל הדם מצויה שם ולא כפרים קטנים שלא יקחנו בחזקה אלא עיירות בינוניות ואם תלמיד חכם הוא מגלין רבו עמו ואם רב הוא מגלין ישיבתו עמו דתורה חיותיה היא.
 
 
 הוא ינוס אל אחת הערים האל וחי, “he will flee to one of these cities and live.” The population of these towns is deliberately limited, so that a potential blood avenger cannot hide in large crowds and carry out his plan undetected. (Talmud Makkot, folio 10) The city fathers see to it that the persons consigned there will have employment or work enabling them to make a living. If a Torah scholar has the misfortune to have to reside there, his teacher is brought there and looked after also. If he is himself a Rabbi of a Torah academy, his students are brought to him to live there.
@@ -57493,7 +57493,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:6:1)
 
 
-**והכהו נפש**חסר והרי הוא כאילו כתיב והכהו מכת נפש.
+**והכהו נפש** חסר והרי הוא כאילו כתיב והכהו מכת נפש.
 
 
 והכהו נפש, “and strike him fatally;” there is a word missing in this phrase, i.e. the word מכת “a blow;”.
@@ -57504,7 +57504,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:6:2)
 
 
-**ולו אין משפט מות**ללמד על הרוצח במזיד אפי׳‎ אינו נהרג ע״‎י שופטים יש לו משפט מות ביד גואל הדם.
+**ולו אין משפט מות** ללמד על הרוצח במזיד אפי׳‎ אינו נהרג ע״‎י שופטים יש לו משפט מות ביד גואל הדם.
 
 
 ולו אין משפט מות, “while he was not deserving of the death penalty;” this teaches that even an intentional killer who has not been sentenced to death by the court (for some technical reason connected to the evidence presumably) may still be subject to death at the hands of the blood avenger.
@@ -57515,7 +57515,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:13:1)
 
 
-**וטוב לך**לא ירבו בך שופכי דמים.
+**וטוב לך** לא ירבו בך שופכי דמים.
 
 
 וטוב לך, “that it may go well with you,” so that the number of people guilty of bloodshed may not increase in your land.”
@@ -57526,7 +57526,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:14:1)
 
 
-**לא תסיג**נסמכה כאן שהרי ע״‎י השגת גבול באים לידי ריב ומכות ורציחה ולכך כתיב אחריו נפש בנפש עין בעין והטוען שחברו הסיג גבולו עליו להביא עדים לכך כתיב לא יקום עד אחד באיש לרוצח ולמסיג גבול ולכל דבר.
+**לא תסיג** נסמכה כאן שהרי ע״‎י השגת גבול באים לידי ריב ומכות ורציחה ולכך כתיב אחריו נפש בנפש עין בעין והטוען שחברו הסיג גבולו עליו להביא עדים לכך כתיב לא יקום עד אחד באיש לרוצח ולמסיג גבול ולכל דבר.
 
 
 לא תסיג, “do not remove, etc.;” the reason why this legislation has been written here [when on the face of it, it is not related to what preceded it. Ed.] is that most serious disagreements resulting in bloodshed have their origin in disputes over borders. This is why immediately afterwards we also have the line: “an eye for an eye, a life for a life etc.” (verse 21). We also have the warning not to convict anyone on the basis of the testimony of only a single witness. (Verse 15).
@@ -57537,7 +57537,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:14:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:14:2)
 
 
-**אשר גבלו ראשנים**מחלקי הארץ.
+**אשר גבלו ראשנים** מחלקי הארץ.
 
 
 אשר גבלו ראשונים, “which (the borders) have been marked by those who divided the Land,” that is, by Joshua, Elazar and the tribal leaders.
@@ -57548,7 +57548,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:15:1)
 
 
-**לא יקום עד אחד באיש**אין לי אלא לדיני נפשות לדיני ממונות מנין ת״‎ל לכל עון לקרבנות מנין ת״‎ל בכל חטא אשר יחטא. **ולכל עון**לשום עון.
+**לא יקום עד אחד באיש** אין לי אלא לדיני נפשות לדיני ממונות מנין ת״‎ל לכל עון לקרבנות מנין ת״‎ל בכל חטא אשר יחטא. **ולכל עון** לשום עון.
 
 
 לא יקום עד אחד באיש, “one witness shall not rise up against a man;” as written here it appears as if this restriction applies only in cases involving a possible death sentence; how do we know that it applies also in matters involving only damages of a financial nature? This is why the Torah adds: לכל עון, “concerning any sin;” how do I know that it applies even in matters involving ritual matters, sacrifices? This is why the Torah added: בכל חטא אשר יחטא, “concerning any sin that he may become guilty of,” between man and G-d or between man and man. How do I know it applies also concerning any misdemeanor? This is why the Torah had commenced with the comprehensive words: לכל עון.
@@ -57559,7 +57559,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:19:1)
 
 
-**ועשיתם לו כאשר זמם**עונש שמענו אזהרה מנין ת״‎ל אל תשת ידך עם רשע וגו׳‎ אי נמי לא תענה ברעך.
+**ועשיתם לו כאשר זמם** עונש שמענו אזהרה מנין ת״‎ל אל תשת ידך עם רשע וגו׳‎ אי נמי לא תענה ברעך.
 
 
 ועשיתם לו כאשר זמם, “you will do to him in accordance with the penalty that he had planned for his victim to be convicted of. The Torah has taught the penalty here; where is the prohibition to commit such a crime written? See Exodus 23,1 as well as at the ninth of the Ten Commandments in Exodus 20,14.
@@ -57570,7 +57570,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:21:1)
 
 
-**ולא תחוס עינך**על מי שהוא חייב אין לך לחוס אבל בצאתך למלחמה יש לך לחוס ולחמול על מארס ובונה ונוטע כרם ורך הלבב ולכך נסמך כאן כי תצא למלחמה.
+**ולא תחוס עינך** על מי שהוא חייב אין לך לחוס אבל בצאתך למלחמה יש לך לחוס ולחמול על מארס ובונה ונוטע כרם ורך הלבב ולכך נסמך כאן כי תצא למלחמה.
 
 
 ולא תחוס עינך, “and your eye shall not display pity.” You shall not have pity with the guilty person; on the other hand, even during war time you shall display pity on people who are in the process of building their homes for the first time, be it that they are engaged to be married, that they are in the middle of building a house, or planting an orchard. The Torah teaches you a lesson here of when it is appropriate to display pity and concern, and when not. This is why these two paragraphs one dealing with expansionist wars, the other about people undermining faith in the Lord of their brethren, follow one another in the Torah.
@@ -57581,7 +57581,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/19:21:2)
 
 
-**עין בעין**למעלה בחובל בחבירו וכאן בעדים זוממין.
+**עין בעין** למעלה בחובל בחבירו וכאן בעדים זוממין.
 
 
 עין בעין, “an eye for an eye, etc.;” the Torah once more repeats that justice must be based on the punishment fitting the crime. In Exodus 21.24 these penalties are decreed for bodily injuries, while here they are intended for conspiring witnesses.
@@ -57592,7 +57592,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:1:1)
 
 
-**כי ה׳‎ אלקיך עמך**כליו עמך כגון הארון וחצוצרות.
+**כי ה׳‎ אלקיך עמך** כליו עמך כגון הארון וחצוצרות.
 
 
 כי ה' אלוקיך עמך, “for the Lord your G-d is with you.” The Torah refers to the Holy Ark, and the trumpets, both of which are instruments representing the presence of the Lord among the Jewish people which will give them courage when fighting a war.
@@ -57603,7 +57603,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:2:1)
 
 
-**והיה כקרבכם אל המלחמה**כיון שמגיעים לספר מתנה עליהם כל התנאים הללו ואין צ״‎ל אם הקרבים למלחמה שהרי קרבים כתיב אבתריה שמע ישראל אתם קרבים היום וגו'.
+**והיה כקרבכם אל המלחמה** כיון שמגיעים לספר מתנה עליהם כל התנאים הללו ואין צ״‎ל אם הקרבים למלחמה שהרי קרבים כתיב אבתריה שמע ישראל אתם קרבים היום וגו'.
 
 
 והיה כקרבכם אל המלחמה, “and it will be when you will be close to the battle, etc.” once the soldiers have approached the borders of the enemy, before actually engaging him in battle, Moses informs them of all the conditions which must be observed during active warfare. They are, of course, reserved for the men actually engaged in the fighting. This is clear from the wording in verse three, where only those men are being addressed. [Seeing that the Torah speaks not of a defensive war, but of a war designed to enlarge the borders of Israel, with the approval of G-d of course. Ed.]
@@ -57614,7 +57614,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:2:2)
 
 
-**ונגש הכהן ודבר אל העם**תני חדא כהן מדבר וכהן משמיע ותני אידך שוטר מדבר ושוטר משמיע אמר אביי מונגש עד ודברו כהן מדבר ושוטר משמיע מויספו ואילך שוטר מדבר ושוטר משמיע.
+**ונגש הכהן ודבר אל העם** תני חדא כהן מדבר וכהן משמיע ותני אידך שוטר מדבר ושוטר משמיע אמר אביי מונגש עד ודברו כהן מדבר ושוטר משמיע מויספו ואילך שוטר מדבר ושוטר משמיע.
 
 
 ונגש הכהן ודבר אל העם, “the priest shall approach and address the people. The soldiers are being addressed separately by the priest, representing the spiritual voice of the people, and the mundane authorities, officers, charged with ensuring success in battle, According to the Talmud, what is written from the words: ונגש in verse three, until verse five, when the secular authorities the commander continues. [There are different opinions about these sequences. Seeing that we cannot prove which is correct, it does not pay to go into further details. Ed.]
@@ -57625,7 +57625,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:3:1)
 
 
-**אל תיראו**בלב.
+**אל תיראו** בלב.
 
 
 אל תיראו, “do not be afraid;” these words address the heart.
@@ -57636,7 +57636,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:3:2)
 
 
-**ואל תחפזו**לנוס.
+**ואל תחפזו** לנוס.
 
 
 ואל תחפזו, “and do not be alarmed,” resulting in fleeing;.
@@ -57647,7 +57647,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:3:3)
 
 
-**ואל תערצו**במעשה.
+**ואל תערצו** במעשה.
 
 
 ”ואל תערצו, “and do not display fear, [even if you feel it. Ed.]
@@ -57658,7 +57658,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:5:1)
 
 
-**אשר בנה,**אשר נטע אשר ארס, תנו רבנן למדה תורה דרך ארץ שיבנה אדם בית ויטע כרם ואחר כך יארש אשה וכן אמרו רבותינו במקום אחר הכן בחוץ מלאכתך זו בית ועתדה בשדה לך זו כרם אחר ובנית ביתך זו אשה וכדי ליראם במלחמה הזכיר משה שלשה אלו ולפי שמשלשה אלו הוכיחם בפרשת תבא אשה תארש בית תבנה כרם תטע ויהרהרו בלבם אם יארע להם תקלה במלחמה בשביל קללת משה הוא ולתת בלב החוטאים לשוב.
+**אשר בנה,** אשר נטע אשר ארס, תנו רבנן למדה תורה דרך ארץ שיבנה אדם בית ויטע כרם ואחר כך יארש אשה וכן אמרו רבותינו במקום אחר הכן בחוץ מלאכתך זו בית ועתדה בשדה לך זו כרם אחר ובנית ביתך זו אשה וכדי ליראם במלחמה הזכיר משה שלשה אלו ולפי שמשלשה אלו הוכיחם בפרשת תבא אשה תארש בית תבנה כרם תטע ויהרהרו בלבם אם יארע להם תקלה במלחמה בשביל קללת משה הוא ולתת בלב החוטאים לשוב.
 
 
 אשר בנה, “who has built;” the Torah here teaches the correct order in which young men are to approach the subject of matrimony; first they have to make a commitment to the woman they have chosen; then they have to provide for their bride a place to live in; then they have to establish a sound economic base, such as planting a vineyard. Having done so, they may proceed to complete the wedding ceremonies. The reason why such people are excused from fighting in an expansionary war, is that their worries about if they will be able to complete their plans for the future will distract them from performing their military duties to the best of their abilities. They will worry that in spite of promises from G-d they may be or have been guilty of sins which will be used by G-d to withdraw His protection from them when they are facing danger.
@@ -57669,7 +57669,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:5:2)
 
 
-**ילך וישב לביתו פן ימות**שהרי כל לבו ותאותו לגמור את מה שהתחיל ואין לבו למלחמה לכן ינוס ויניס אחרים.
+**ילך וישב לביתו פן ימות** שהרי כל לבו ותאותו לגמור את מה שהתחיל ואין לבו למלחמה לכן ינוס ויניס אחרים.
 
 
 ילך וישוב לביתו פן ימות, “he would not be much use in battle if he is too preoccupied with his personal concerns.” [As to the fainthearted soldiers, they are excused so that their low morale does not infect and undermine the confidence of their comrades in arms. Therefore they are best sent home.]
@@ -57680,7 +57680,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:5:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:5:3)
 
 
-**יחנכנו**החי״‎ת בשו״‎א.
+**יחנכנו** החי״‎ת בשו״‎א.
 
 
 יחנכנו, “will dedicate it.” The letter ח in this word has the semi vowel sh’va under it.
@@ -57691,7 +57691,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:6:1)
 
 
-**ולא חללו**לשון חלילים וכבר היה מנהגם לחול בכרמים כמו שמצינו בבנות שילה וכן נטעו כרמים וחללו.
+**ולא חללו** לשון חלילים וכבר היה מנהגם לחול בכרמים כמו שמצינו בבנות שילה וכן נטעו כרמים וחללו.
 
 
 ולא חללו, “and has not been able to enjoy the fruit of it.” The word describes dancing of a kind. It was customary at the end of the fourth year after planting a vineyard for the owner to give a party seeing that up to then the fruit of that vineyard was not at his free disposal. (Compare Judges 21,21, about the daughters of Shiloh.)
@@ -57702,7 +57702,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:6:2)
 
 
-**יחללנו**היו״‎ד בשו״‎א והחי״‎ת בפת״‎ח.
+**יחללנו** היו״‎ד בשו״‎א והחי״‎ת בפת״‎ח.
 
 
 ###### Chizkuni, Deuteronomy 20:8:1
@@ -57710,7 +57710,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:1)
 
 
-**מי האיש הירא**לסבול מכת אחרים.
+**מי האיש הירא** לסבול מכת אחרים.
 
 
 מי האיש הירא, “who is the man who is afraid?” The first part of this verse speaks about people whose fear is based on becoming the victim of painful injuries, or worse.
@@ -57721,7 +57721,7 @@ The reason why the priests and Levites will not own ancestral land in the Holy L
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:2)
 
 
-**ורך הלבב**להכות אחר.
+**ורך הלבב** להכות אחר.
 
 
 The second part of the verse describing “fear,” speaks of someone who is uncomfortable about having to inflict pain, injury or worse, on opponents that have never done him any harm or even threatened to do so. Such a person is described by the Torah as רך הלבב , “faint hearted.” (Ibn Ezra)
@@ -57732,7 +57732,7 @@ The second part of the verse describing “fear,” speaks of someone who is unc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:3)
 
 
-**ילך**וישמע לדברי הכהן מערכי המלחמה.
+**ילך** וישמע לדברי הכהן מערכי המלחמה.
 
 
 ילך וישוב לביתו, “let him go and return to his house.” He is not released from every duty, but is assigned to support the troops in the frontline by keeping the lengthening lines of supply open. This is as opposed to the previous three categories of mobilized men, who are released from any participation.
@@ -57743,7 +57743,7 @@ The second part of the verse describing “fear,” speaks of someone who is unc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:8:4)
 
 
-**וישב לביתו**ויביא מים ומזון לבני המלחמה, אבל בונה ונוטע ומארס אינו מביא מים ומזון, בד״‎א במלחמת רשות אבל במלחמת מצוה הכל יוצאין אפילו חתן מחדרו וכלה מחופתה.
+**וישב לביתו** ויביא מים ומזון לבני המלחמה, אבל בונה ונוטע ומארס אינו מביא מים ומזון, בד״‎א במלחמת רשות אבל במלחמת מצוה הכל יוצאין אפילו חתן מחדרו וכלה מחופתה.
 
 
 Any war which involves defending the land of Israel against an invasion by Gentiles is to be resisted without any reservations such as listed above. In fact, according to the Talmud in tractate Sotah folio 44, even a bridegroom just after the vows have been completed must join his unit to defend the country and its people.
@@ -57754,7 +57754,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:9:1)
 
 
-**ופקדו**לשון ויפקד המלך פקידים.
+**ופקדו** לשון ויפקד המלך פקידים.
 
 
 ופקדו, “and they shall appoint, etc.” This takes place after all those that have been allowed to return home have done so. The use of the root פקד to describe making appointments is first found in the advice Joseph gave to Pharaoh in Genesis 41,34.
@@ -57765,7 +57765,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:11:1)
 
 
-**למס ועבדוך**פרש״‎י עד שיקבלו עליהם מסים ושעבוד כלומר ודי לך בכך, כלומר דכיון דהערים רחוקות ממך מאד לא מסתפינא אשר ילמדו אתכם אבל של שבעה עממים הקרובות צריך לגייר כמו שפרש״‎י בסמוך.
+**למס ועבדוך** פרש״‎י עד שיקבלו עליהם מסים ושעבוד כלומר ודי לך בכך, כלומר דכיון דהערים רחוקות ממך מאד לא מסתפינא אשר ילמדו אתכם אבל של שבעה עממים הקרובות צריך לגייר כמו שפרש״‎י בסמוך.
 
 
 למס ועבדוך, “shall become liable to be taxed by you and become subservient.” Rashi explained that it is sufficient that they make an oral declaration to do so. Seeing that some of their cities may be a long distance away from you, it is unlikely that they will teach you and your children their pagan culture; this is why the rule that you must not allow a soul to survive in the lands captured by Joshua does not need to be applied in such situations as described here. Conversion to Judaism by any of the members of the seven Canaanite nations whose territory would form the first Jewish state is out of the question.
@@ -57776,7 +57776,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:16:1)
 
 
-**לא תחיה כל נשמה**פן יערערו הנשארים על ירושת קרוביהם והיינו דוקא כשתכנס בארצם להלחם עליהם אבל אם מארצם הם באים אליך בנפש חפצה להיות לך למס ועבדוך בארצך קודם שתלך אתה להלחם עליהם יכול אתה להחיותם. ולפי פירוש זה לא פשעו ישראל כשקבלו את הגבעונים.
+**לא תחיה כל נשמה** פן יערערו הנשארים על ירושת קרוביהם והיינו דוקא כשתכנס בארצם להלחם עליהם אבל אם מארצם הם באים אליך בנפש חפצה להיות לך למס ועבדוך בארצך קודם שתלך אתה להלחם עליהם יכול אתה להחיותם. ולפי פירוש זה לא פשעו ישראל כשקבלו את הגבעונים.
 
 
 לא תחיה כל נשמה, “you must not allow to remain for anyone to be alive;” if you were to ignore this commandment, the survivors would stir up trouble internationally, even, over having been deprived of their ancestral land. The validity of this commandment is limited to the generation Moses is addressing, i.e. the period during which the Israelites will be engaged in fighting the Canaanites in order to settle in the land promised by G-d to their patriarchs, Avraham, Yitzchok, and Yaakov. If members of these tribes had emigrated voluntarily, and at some future date return individually, and even wish to convert to Judaism this is acceptable. According to this interpretation, the Israelites under Joshua did not sin when they accepted the conversion of the Givonim, even though these had misrepresented themselves.
@@ -57787,7 +57787,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:17:1)
 
 
-**כי החרם תחרימם**יכול תהא ביזתם אסורה לך ת״‎ל ובתים מלאים כל טוב.
+**כי החרם תחרימם** יכול תהא ביזתם אסורה לך ת״‎ל ובתים מלאים כל טוב.
 
 
 כי החרם תחרימם, “but you shall utterly destroy them.” You might think that also their belongings would be out of bounds to you, (as the booty from Jericho); in order to assure you that this is not so, the Torah wrote in Deut. 6,11, that you will capture (and keep) their houses and contents intact.
@@ -57798,7 +57798,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:1)
 
 
-**כי תצור אל עיר**אין צרין על עיר של כנענים פחות מג׳‎ ימים קודם השבת ואם הקיפוה ואירע שבת להיות אין השבת מפסקת מלחמתה זה אחד מג׳‎ דברים שאמר שמאי הזקן אין מפליגין את הספינה לים הגדול אלא ג׳‎ ימים קודם השבת. בד״‎א בדרך רחוקה אבל בדרך קרובה מפליגין אותה וה״‎מ בשלוחי רשות אבל בשלוחי מצוה מצוה להם לפרוש איזה יום שירצו.
+**כי תצור אל עיר** אין צרין על עיר של כנענים פחות מג׳‎ ימים קודם השבת ואם הקיפוה ואירע שבת להיות אין השבת מפסקת מלחמתה זה אחד מג׳‎ דברים שאמר שמאי הזקן אין מפליגין את הספינה לים הגדול אלא ג׳‎ ימים קודם השבת. בד״‎א בדרך רחוקה אבל בדרך קרובה מפליגין אותה וה״‎מ בשלוחי רשות אבל בשלוחי מצוה מצוה להם לפרוש איזה יום שירצו.
 
 
 כי תצור אל עיר ימים רבים , “when you lay siege to a city for a long time;” from this we learn that one does not lay siege to a city for less than three days before the Sabbath. If the city had been encircled and the Sabbath occurs before the city surrenders, this is not a reason to cease military activity on the Sabbath. This rule is one of three that the sage Shammai, (contemporary of Hillel) had stated. The three are: one does not engage in an ocean voyage less than three days before the Sabbath. This rule applies when the destination is further way than a three day voyage. If it closer, under normal circumstances, it may be undertaken closer to the Sabbath. (Sifri) These restrictions apply to those who travel for voluntary matters but not to those whose travel is for a matter of mitzva; the latter can leave on any day. All the rules concerning how to conduct a siege are valid only during expansionary wars. [Defensive wars when the land of Israel has been attacked, are not subject to any of these restrictions. Such defensive action may be commenced on any day of the week. Ed.]
@@ -57809,7 +57809,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:2)
 
 
-**לא תשחית את עצה**את הסמוך לה.
+**לא תשחית את עצה** את הסמוך לה.
 
 
 לא תשחית את עצה, “You must not destroy its (fruitbearing) trees;” this applies to trees near the town under siege.
@@ -57820,7 +57820,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:3)
 
 
-**כי ממנו תאכל**לאחר שתכבשנה.
+**כי ממנו תאכל** לאחר שתכבשנה.
 
 
 כי ממנו תאכל, “for you will be able to eat their fruit once you have conquered the town.”
@@ -57831,7 +57831,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:19:4)
 
 
-**כי האדם עץ השדה**פרש״‎י הרי כי משמש בלשון דילמא וכו'. ובתמיה שמא אתה חושב שעץ השדה מנהגו וענינו להכנס בתוך המצור מפניך כמו האדם ויש לך רשות לכרתו ויתיסר ביסורי רעב וצמא כעין אנשי העיר שבני החיל מרעיבים אותם במצור, ומאחר שאינו כן למה תשחיתנו.
+**כי האדם עץ השדה** פרש״‎י הרי כי משמש בלשון דילמא וכו'. ובתמיה שמא אתה חושב שעץ השדה מנהגו וענינו להכנס בתוך המצור מפניך כמו האדם ויש לך רשות לכרתו ויתיסר ביסורי רעב וצמא כעין אנשי העיר שבני החיל מרעיבים אותם במצור, ומאחר שאינו כן למה תשחיתנו.
 
 
 כי האדם עץ השדה, according to Rashi, the word כי here means :”perhaps” and is used as a question, i.e. “did you think perhaps that rules that apply to human beings are the same as those applying to fruitbearing trees?” Why should the tree which is giving man of its fruit suffer and endure the hardships of the population of the town you have laid siege to? Seeing that these trees are not guilty of anything why would you destroy them?
@@ -57842,7 +57842,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:20:1)
 
 
-**כי לא עץ מאכל הוא**אפילו היה עץ מאכל אלא שיבש אתה רשאי לכרתו. ד״‎א צריך לסרס המקרא כי עץ השדה לבא מפניך האדם במצור וכי במקום אלא וה״‎ק לא תכרות כל עץ מאכל שבשדה אלא אותו עץ שאדם שבמצור יכול לברוח מפניך ולהכנס בו להיות כנגדך ולמנוע אותך לבא עד החומה כלומר יער הסמוך לעיר המצור אותו תוכל לכרות אפילו הם עץ מאכל.
+**כי לא עץ מאכל הוא** אפילו היה עץ מאכל אלא שיבש אתה רשאי לכרתו. ד״‎א צריך לסרס המקרא כי עץ השדה לבא מפניך האדם במצור וכי במקום אלא וה״‎ק לא תכרות כל עץ מאכל שבשדה אלא אותו עץ שאדם שבמצור יכול לברוח מפניך ולהכנס בו להיות כנגדך ולמנוע אותך לבא עד החומה כלומר יער הסמוך לעיר המצור אותו תוכל לכרות אפילו הם עץ מאכל.
 
 
 כי לא עץ מאכל הוא, “for it is not a tree providing food; the Torah suggests that once a fruitbearing tree has reached a stage when it no longer bears fruit, it may be treated as if it had never born fruit. Another interpretation: you must not cut down any fruitbearing tree on the field; the exception are those trees that serve as cover for your enemies and help them escape you and continue in their fight against you. If such trees make it impossible for you to reach the walls of the city which you are besieging, you may remove such an obstacle by cutting it down even if it still does bear fruit.
@@ -57853,7 +57853,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:20:2)
 
 
-**רק עץ אשר תדע כי לא עץ מאכל הוא**וגו׳‎ אפילו רחוק הוא מן העיר. ולמה נאמר כן אם הרשות בידו לכרות עץ מאכל עץ שאינו מאכל לא כ״‎ש אלא כתב לך רק עץ אשר תדע וגו׳‎ ללמדך שאין עונשים מן הדין.
+**רק עץ אשר תדע כי לא עץ מאכל הוא** וגו׳‎ אפילו רחוק הוא מן העיר. ולמה נאמר כן אם הרשות בידו לכרות עץ מאכל עץ שאינו מאכל לא כ״‎ש אלא כתב לך רק עץ אשר תדע וגו׳‎ ללמדך שאין עונשים מן הדין.
 
 
 רק עץ אשר תדע כי לא עץ מאכל הוא וגו, “only a category of tree of which you know that it does not bear edible fruit, you may destroy even it is far from the walls of the city which you are besieging. ”Why did this line have to be written here? If it is permissible to cut down a fruit-bearing tree under certain conditions, is it is not simple logic that you may cut down non fruit bearing trees? The answer is something that we have come across repeatedly. Punishment for a sin committed may never be imposed based only on logic. Unless the Torah has specifically spelled out such punishment, it is not for us human beings to determine appropriate penalties for violating laws made by the Creator.
@@ -57864,7 +57864,7 @@ Any war which involves defending the land of Israel against an invasion by Genti
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:20:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/20:20:3)
 
 
-ד״‎א אלא עץ השדה הרחוקים מן העיר שהאדם יכול לבא מפניך להמלט במצור כלומר עץ היער שבני אדם מן העיר עושים מהם בנינים סביבות לעיר כדי לבא מפניך להכנס ולהמלט בהם במצור אפי׳‎ הם עצי מאכל. **רק עץ אשר תדע**וגו׳‎ אפי׳‎ הוא סמוך לעיר. **אתו תשחית וכרת**לרבות כל דבר, אם סופנו לרבות כל דבר מה תלמוד לומר כל עץ מאכל לומר לך שאילן סרק קודם לאילן מאכל יכול אפילו מעולה בדמים תלמוד לומר **רק**. ד״‎א כמשמעו ואותו לא תכרות ולמה כי האדם עץ השדה כי כח האדם הצר על העיר וחייו הם עץ השדה דוגמא כי נפש הוא חובל שפרושו כי חיי נפש הוא חובל שעל ידי שתאכל ממנו תוכל לעמוד שם. לבא מפניך במצור כדי להביא ולהכניס בני העיר מפניך במצור **עד רדתה.**
+ד״‎א אלא עץ השדה הרחוקים מן העיר שהאדם יכול לבא מפניך להמלט במצור כלומר עץ היער שבני אדם מן העיר עושים מהם בנינים סביבות לעיר כדי לבא מפניך להכנס ולהמלט בהם במצור אפי׳‎ הם עצי מאכל. **רק עץ אשר תדע** וגו׳‎ אפי׳‎ הוא סמוך לעיר. **אתו תשחית וכרת** לרבות כל דבר, אם סופנו לרבות כל דבר מה תלמוד לומר כל עץ מאכל לומר לך שאילן סרק קודם לאילן מאכל יכול אפילו מעולה בדמים תלמוד לומר **רק**. ד״‎א כמשמעו ואותו לא תכרות ולמה כי האדם עץ השדה כי כח האדם הצר על העיר וחייו הם עץ השדה דוגמא כי נפש הוא חובל שפרושו כי חיי נפש הוא חובל שעל ידי שתאכל ממנו תוכל לעמוד שם. לבא מפניך במצור כדי להביא ולהכניס בני העיר מפניך במצור **עד רדתה.**
 
 
 An alternate interpretation: The text has to be understood literally, “It you must not cut down.” If you wish to understand the rationale: for man is similar to the tree of the field; for just as the people who lay siege to a city and the living beings inside are compared here to the tree of the field. In order to illustrate this better, let us compare it to Deuteronomy 24,6, כי נפש הוא חובל, “for this would be equivalent to taking that person’s life;” where the Torah compares vital household utensils taken by a creditor to secure his loan as the creditor taking the debtor’s life. The human being owing the money can continue to exist only as long as he is not deprived of these vital utensils. The fruit-bearing trees around a city are similarly a basic utensil ensuring the inhabitants’ economic survival. Since the object of the siege is not to kill all its inhabitants,but to make them subservient to you, depriving them of their fruit bearing trees would be neither in your interest and certainly not in their interest.
@@ -57875,7 +57875,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:1:1)
 
 
-**כי ימצא חלל**אחר שהזכיר המלחמה עם האויבים הזכיר אדם נלחם עם אחר.
+**כי ימצא חלל** אחר שהזכיר המלחמה עם האויבים הזכיר אדם נלחם עם אחר.
 
 
 כי ימצא חלל, “if someone unidentifiable is found slain,” after the Torah discussed certain aspects of war between nations, it now turns to the result of individuals who had apparently fought one another and the victor had escaped as there had not been any witnesses.
@@ -57886,7 +57886,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:1:2)
 
 
-**כי ימצא חלל**ולא טמון בגל.
+**כי ימצא חלל** ולא טמון בגל.
 
 
 כי ימצא חלל, “he had been found dead, the killer not having buried him;”.
@@ -57897,7 +57897,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:1:3)
 
 
-**נפל**ולא תלוי באילן דאין דרך רוצח לשהות ולטמון ולהתלות מפני שירא לנפשו. ד״‎א **נפל**שוכן דאין לומר שנפל כשראהו שהרי מצאו נהרג **בשדה**ולא הצף על פני המים דאין להבחין מאין הוא בא.
+**נפל** ולא תלוי באילן דאין דרך רוצח לשהות ולטמון ולהתלות מפני שירא לנפשו. ד״‎א **נפל** שוכן דאין לומר שנפל כשראהו שהרי מצאו נהרג **בשדה** ולא הצף על פני המים דאין להבחין מאין הוא בא.
 
 
 נופל בשדה, “lying in the field;” he was not hung from a tree; it is not customary for a murderer to take the time to hang his victim as he is busy hiding his identity as quickly as he is able to. An alternate interpretation of the words: נופל בשדה: not floating on the surface of a body of water. There was no indication of where he might have come from.
@@ -57908,7 +57908,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:2:1)
 
 
-**ומדדו**אפילו נמצא בעליל מצוה לעסוק במדידה שמתוך שהיו עסוקים בדבר יבואו מתוך הערים הנמדדות ומי שהלך מביתו ולא חזר באים בני משפחתו ומכירים הנרצח אם מכירין אותו מעידים עליו ולא תהיה אשתו עגונה ובניו יורדים לירושת אביהם ואין ב״‎ד ממחין בידם ומתוך כך יהא נודע מי הלך עמו ומי נתלוה עמו ופעמים נתפרסם ע״‎י כן.
+**ומדדו** אפילו נמצא בעליל מצוה לעסוק במדידה שמתוך שהיו עסוקים בדבר יבואו מתוך הערים הנמדדות ומי שהלך מביתו ולא חזר באים בני משפחתו ומכירים הנרצח אם מכירין אותו מעידים עליו ולא תהיה אשתו עגונה ובניו יורדים לירושת אביהם ואין ב״‎ד ממחין בידם ומתוך כך יהא נודע מי הלך עמו ומי נתלוה עמו ופעמים נתפרסם ע״‎י כן.
 
 
 ומדדו, ”they (the authorities) will measure;” even if it clear how far he is removed from the nearest habitation, the act of performing the measuring will draw the attention of the public to what has happened in their vicinity; the people of the neighbouring towns or villages will institute searches for any resident not accounted for so that the identity of the slain person may be established. If someone in the neighbouring towns has not been accounted for, the family members will come to inspect the carcass to determine if he was related to them. Through these searches it may be determined who might have kept company with the slain man, and if there was a woman in the vicinity whose husband had disappeared and who was therefore an agunah, an abandoned woman unable to remarry until proof would forthcoming that her husband had died, and who could be able to remarry once the identity of the slain main was determined as having been her husband.
@@ -57919,7 +57919,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:3:1)
 
 
-**והיה העיר**והיה דבר זה לעיר שיקחו **עגלת בקר**דוגמת והיה הנערה.
+**והיה העיר** והיה דבר זה לעיר שיקחו **עגלת בקר** דוגמת והיה הנערה.
 
 
 והיה העיר, “and it shall be that the city, etc.;” it will be up to the elders or inhabitants of the site closest to where the slain person was found to take a female heifer of the herd, etc.;” the inverted use of the male pronoun for a female i.e. עבד “he was worked,” instead of: “she was worked,” is also found in Genesis 24,13, with the word: הנערה
@@ -57938,7 +57938,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:1)
 
 
-**אל נחל איתן**אל נהר איתן כמו הובשת נהרות איתן וראיה לדבר ורחצו ידיהם.
+**אל נחל איתן** אל נהר איתן כמו הובשת נהרות איתן וראיה לדבר ורחצו ידיהם.
 
 
 אל נחל איתן, “to a virgin piece of land of ancient origin;” we find this same expression also in Psalms 74,15: אתה הובשת נהרות איתן, where the psalmist credits G-d with both drying up rivers, and with providing the driest parts of nature suddenly producing torrents of water. According to Ibn Ezra, איתן means: hard as rock. If we needed proof, perhaps it can be found in verse 6 where the elders suddenly wash their hands in that driest of regions. Where did they take the water from to do so ?.
@@ -57949,7 +57949,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:2)
 
 
-**אשר לא יעבד**שלא היו בו גבים להשקות קרקע הסמוך לו.
+**אשר לא יעבד** שלא היו בו גבים להשקות קרקע הסמוך לו.
 
 
 אשר לא עבד בה, “which has never been made to work;” there had never been water holes in that vicinity from which it could have been irrigated.”
@@ -57960,7 +57960,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:3)
 
 
-**ולא יזרע**אין זורעין קרקע הסמוכה לו.
+**ולא יזרע** אין זורעין קרקע הסמוכה לו.
 
 
 ולא יזרע, “it had never been sown;” nor had the adjoining soil ever been sown.
@@ -57971,7 +57971,7 @@ An alternate interpretation: The text has to be understood literally, “It you 
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:4)
 
 
-**ולא יזרע**דוגמא אל ארץ גזרה כי לשניהם פרוש אחד.
+**ולא יזרע** דוגמא אל ארץ גזרה כי לשניהם פרוש אחד.
 
 
 We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, “a land completely cut off,” the final resting place of the scapegoat that carries the sins of the Jewish people on the Day of Atonement.
@@ -57982,7 +57982,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:5)
 
 
-**וערפו**כשם שהנהרג נערף.
+**וערפו** כשם שהנהרג נערף.
 
 
 וערפו, “they shall break the neck;” this symbolises what had been the method by which the slain person had died.
@@ -57993,7 +57993,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:6](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:4:6)
 
 
-**את העגלה**סימן ואות כשם שהעגלה תמה ונקיה שלא עשתה שום דבר והקרקע קרקע בתולה כך אנו נקיים מן הרציחה.
+**את העגלה** סימן ואות כשם שהעגלה תמה ונקיה שלא עשתה שום דבר והקרקע קרקע בתולה כך אנו נקיים מן הרציחה.
 
 
 את העגלה, “the heifer;” the entire procedure symbolises that just as the slain person had been deprived of what a human being can accomplish in life, so the animal that takes its place is one that had never been allowed to fulfill its function in life. It had died in a state of virginity and had been consigned to virgin earth that also never fulfilled its function, the reason for its existence, to be the source of nourishment for man. The simile of “virginity,” also applies to the people who perform these rites and who profess to be totally innocent, (virginal) of any guilt in the death of the slain person
@@ -58004,7 +58004,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:5:1)
 
 
-**ונגשו הכהנים**וכל זקני העיר הן הם שנאמר למעלה ויצאו זקניך ושופטיך כי הכהנים שופטי ישראל המה.
+**ונגשו הכהנים** וכל זקני העיר הן הם שנאמר למעלה ויצאו זקניך ושופטיך כי הכהנים שופטי ישראל המה.
 
 
 ונגשו הכהנים, “and the priests will approach;” they as well as all the elders of the town nearest the slain person; the Torah resumes the narrative interrupted in verse 2. The priests are often identified with the judges of Israel, and have been referred to as such in that verse as colleagues of the elders.
@@ -58015,7 +58015,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:5:2)
 
 
-**בני לוי**אפילו הם בעלי מומין.
+**בני לוי** אפילו הם בעלי מומין.
 
 
 בני לוי, the Levites, who are not subject to having to have unblemished bodies in order to fulfill their normal functions related to the Temple. (Sifri)
@@ -58026,7 +58026,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:5:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:5:3)
 
 
-**ולברך בשם ה׳‎**מגיד שברכת כהנים כשירה אף בבעלי מומים.
+**ולברך בשם ה׳‎** מגיד שברכת כהנים כשירה אף בבעלי מומים.
 
 
 ולברך בשם ה, ”and to pronounce the blessings using the name of The Lord;” we learn from here that the priests may pronounce the priestly blessings even if they have blemished bodies. [Although they may, of course, not perform service on consecrated ground. Ed.]
@@ -58037,7 +58037,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:6:1)
 
 
-**ירחצו את ידיהם**סימן כשם שידינו נקיות כך אנו נקיים מחלל זה.
+**ירחצו את ידיהם** סימן כשם שידינו נקיות כך אנו נקיים מחלל זה.
 
 
 ירחצו את ידיהם, “they shall wash their hands;” a symbolic gesture, as if to say: “just as our hands are clean from dirt, so our bodies are free from sin.”
@@ -58048,7 +58048,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:7:1)
 
 
-**וענו ואמרו**אזקנים קאי דסליק מיניה.
+**וענו ואמרו** אזקנים קאי דסליק מיניה.
 
 
 וענו ואמרו, “and they shall speak and say:” this verse addresses the elders who are taking leave from the ritual;.
@@ -58059,7 +58059,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:7:2)
 
 
-**ידינו לא שפכה**כתיב בה״‎א ללמד שבעל הבית חייב לאורח שלו ה׳‎ דברים אכילה שתיה לויה לינה מתנה דבר גדול או דבר קטן. וכי עלתה על לבנו שזקני ישראל ב״‎ד שופכי דמים אלא לא בא לידנו ופטרנוהו בלא מזונות פרש״‎י והיינו **ידינו לא שפכה,**כלומר מזונות הוצרך ולא היו לו, וראה אחד נושא מזונות ובא לחטפן ממנו לאונס רעבונו ועמד זה עליו והרגו.
+**ידינו לא שפכה** כתיב בה״‎א ללמד שבעל הבית חייב לאורח שלו ה׳‎ דברים אכילה שתיה לויה לינה מתנה דבר גדול או דבר קטן. וכי עלתה על לבנו שזקני ישראל ב״‎ד שופכי דמים אלא לא בא לידנו ופטרנוהו בלא מזונות פרש״‎י והיינו **ידינו לא שפכה,** כלומר מזונות הוצרך ולא היו לו, וראה אחד נושא מזונות ובא לחטפן ממנו לאונס רעבונו ועמד זה עליו והרגו.
 
 
 ידינו לא שפכה את הדם הזה, “our hands have not spilled this blood;” it is unusual for the last letter in the word שפכה to be the letter ה instead of the appropriate letter ו, for the plural ending plural. According to our sages, a host is duty bound to provide his guest with five amenities: food, drink, accompany him a short distance when he leaves, provide with a bed for the night if he wishes to stay for the night, and to give him an ever so minimal gift on his departure. The letter ה would therefore be a veiled reference to that law. You may well ask if the Torah really thought that the priests and elders who lived many kilometers distant from where this murder occurred, had really been suspected of having had a hand in this foul deed; why should they need to have to declare that they were innocent of this crime? Rashi explains that the declaration by the elders and priests refers to the murdered person not having been seen by any of them and not having been denied anything he had asked for. The Rabbis felt also that possibly the murdered person, after having been denied his needs in the last city he visited, turned to the first person whom he encountered who had some food on him and snatched it, as a result of which a fight developed during which he was killed. He may even have acted in selfdefense, and have become a victim.
@@ -58070,7 +58070,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:7:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:7:3)
 
 
-**ועינינו לא ראו**לא ראינוהו והנחנוהו בלא לויה פרש״‎י חבורה שילך עמו הכי מיתניא והכי פרש״‎י בסוטה. וד״‎א **ועינינו לא ראו**מכאן למלוה את חברו שצריך לעמוד במקומו עד שיתעלם מעיניו.
+**ועינינו לא ראו** לא ראינוהו והנחנוהו בלא לויה פרש״‎י חבורה שילך עמו הכי מיתניא והכי פרש״‎י בסוטה. וד״‎א **ועינינו לא ראו** מכאן למלוה את חברו שצריך לעמוד במקומו עד שיתעלם מעיניו.
 
 
 ועינינו לא ראו, “and our eyes have not seen;” i.e. have not seen this individual while he was alive so that we could have become guilty of not performing our duty toward him. The duty hinted at, according to Rashi, is to give him safe conduct. An alternate interpretation; there is a saying in the Talmud, according to which when someone accompanies a person he has to remain where they parted until that person is no longer within his field of vision.
@@ -58081,7 +58081,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:8:1)
 
 
-**כפר לעמך ישראל**ששגו ולא שמרו הדרכים מסוכנות.
+**כפר לעמך ישראל** ששגו ולא שמרו הדרכים מסוכנות.
 
 
 כפר לעמך ישראל, “forgive Your people Israel!” They ask forgiveness for not having provided adequate security on the roads leading to their town so that this kind of murder could not have occurred and the perpetrator escaping with impunity. (Ibn Ezra)...
@@ -58092,7 +58092,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:8:2)
 
 
-**אשר פדית**כאשר פדיתם כבר כן פדם מעונש זה **ואל תתן**עונש **דם נקי בקרב עמך ישראל.**
+**אשר פדית** כאשר פדיתם כבר כן פדם מעונש זה **ואל תתן** עונש **דם נקי בקרב עמך ישראל.**
 
 
 אשר פדית, “just as You have liberated the people of Israel from Egypt in spite of their shortcomings, exonerate us from any responsibility in the killing of this unknown individual.” Do not burden Your people with the guilt of shedding innocent blood.
@@ -58103,7 +58103,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:9:1)
 
 
-**ואתה תבער**פרש״‎י מגיד שאם נמצא ההורג אחר שנתערפה וכו׳‎ וא״‎ת הא אמרינן בפרק אלו נערות ולארץ לא יכופר לדם, אשר שופך בה למה לי לומר שאם נמצא ההורג אחר שנתערפה העגלה שאין פוטרים אותו, ואתה תבער הדם הנקי למה לי לומר לך הוקשו כל שופכי דמים לעגלה ערופה לומר מה עגלה ערופה מן הצואר אף כל שופכי דמים מן הצואר, אלא י״‎ל סוגיא דכתובות אתיא כמאן דאמר חנק חמור ואי לאו דהוקשו שופכי דמים לעגלה ערופה לומר שהם מן הצואר הייתי אומר רוצח בחנק לפי שהוא חמור, ואינו כן אלא קים ליה לפרש״‎י כרבנן דסייף חמור ודין מיתת רוצח בסייף מק״‎ו דעבד, השתא קטל עבדא דינו בסייף דהוא חמור כדכתיב נקום ינקם ואין נקמה אלא חרב כדכתיב חרב נוקמת נקם ברית, קטל בן חורין לא כ״‎ש, ואתה תבער אתא למה שפרש״‎י הכא שאם נמצא ההורג אחר שנתערפה וכו'. וא״‎ת לפירוש רש״‎י דואתה תבער אתא לאם נמצא ההורג לאחר שנתערפה האי ולארץ לא יכופר לדם אשר שופך בה במאי מוקים ליה אלא י״‎ל דמוקים ליה כדאיתא בכריתות דאם נמצא ההורג לאחר יום הכפורים שממיתין אותו.
+**ואתה תבער** פרש״‎י מגיד שאם נמצא ההורג אחר שנתערפה וכו׳‎ וא״‎ת הא אמרינן בפרק אלו נערות ולארץ לא יכופר לדם, אשר שופך בה למה לי לומר שאם נמצא ההורג אחר שנתערפה העגלה שאין פוטרים אותו, ואתה תבער הדם הנקי למה לי לומר לך הוקשו כל שופכי דמים לעגלה ערופה לומר מה עגלה ערופה מן הצואר אף כל שופכי דמים מן הצואר, אלא י״‎ל סוגיא דכתובות אתיא כמאן דאמר חנק חמור ואי לאו דהוקשו שופכי דמים לעגלה ערופה לומר שהם מן הצואר הייתי אומר רוצח בחנק לפי שהוא חמור, ואינו כן אלא קים ליה לפרש״‎י כרבנן דסייף חמור ודין מיתת רוצח בסייף מק״‎ו דעבד, השתא קטל עבדא דינו בסייף דהוא חמור כדכתיב נקום ינקם ואין נקמה אלא חרב כדכתיב חרב נוקמת נקם ברית, קטל בן חורין לא כ״‎ש, ואתה תבער אתא למה שפרש״‎י הכא שאם נמצא ההורג אחר שנתערפה וכו'. וא״‎ת לפירוש רש״‎י דואתה תבער אתא לאם נמצא ההורג לאחר שנתערפה האי ולארץ לא יכופר לדם אשר שופך בה במאי מוקים ליה אלא י״‎ל דמוקים ליה כדאיתא בכריתות דאם נמצא ההורג לאחר יום הכפורים שממיתין אותו.
 
 
 ואתה תבער, “So You shall remove, etc;” Rashi explains here that the reference here is that in the event that the murderer is found after the eglah arufah, the heifer that was supposed to atone for the deed, had already been put to death, the people who had killed that beast should not be held responsible for wasting its life, and the murderer will be dealt with judicially. Although Rashi says that he will be executed, seeing that there were neither witnesses nor warning how can that be? [Rashi, of course quoted the Talmud, Sotah folio 47 to that effect. Ed.] If you were to ask that we have learned in the Talmud in tractate Ketuvot, folio 37, that the meaning of the verse in Numbers 35,33: ולארץ לא יכופר לדם אשר שופך בה, “but no expiation can be made for the land for the blood that is shed therein (of innocent people)”, so why was this verse necessary at all? The answer is in order to give us guidance for the scenario described by Rashi, as quoted in the Talmud Sotah 47. Why do we need the request that G-d should remove the innocent blood? It is to teach that all murderers are basically compared to the paragraph dealing with the heifer discussed in our chapter. Just as that heifer’s death is caused by breaking its neck, the neck of all murderers is broken as part of the execution, [Cutting off his neck with a sword. Ed.] On the other hand, that leaves the problem with the sage who holds that the death penalty for murder is strangulation. That death penalty is rated as harsher than the death penalty by cutting off one’s head with the sword. [The reader must remember that whereas the two death penalties by stoning or burning have been spelled out in the Torah, the other two types of death penalties have not been spelled out. Ed.] If not for the verse in the Talmud in tractate Ketuvot folio 37, we would have thought that the sin of murder warrants a more severe penalty that cutting off the head. Our author pursues these details; I have decided that they are not of great interest to either a potential victim or an innocent bystander. Ed.
@@ -58114,7 +58114,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:9:2)
 
 
-**[ואתה תבער**לשון בעור וכליון].
+**[ואתה תבער** לשון בעור וכליון].
 
 
 ###### Chizkuni, Deuteronomy 21:9:3
@@ -58122,7 +58122,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:9:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:9:3)
 
 
-**כי תעשה הישר**אם תעשה הישר והמצוה כהלכתה אתה תבער עונש הדם שמתוך הרגש המדידה יהא נודע מי הכהו. **שלימא סדרא דפרשת שופטים ושוטרים**
+**כי תעשה הישר** אם תעשה הישר והמצוה כהלכתה אתה תבער עונש הדם שמתוך הרגש המדידה יהא נודע מי הכהו. **שלימא סדרא דפרשת שופטים ושוטרים**
 
 
 כי תעשה הישר, “when you will do what is right in the eyes of the Lord.” The word כי in this verse is to be understood as if the Torah had written: אם, ”if.” or “when.” In practice the essential part in carrying out this commandment is the measuring of which is the nearest inhabited location to the site where the body of the slain person was discovered. Without determining this, the whole procedure leading to atonement cannot even commence. As mentioned previously, the “measuring” is far more than a mere technicality. The publicity connected to the taking of these measurements sets in motion a search for the killer.
@@ -58133,7 +58133,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:10:1)
 
 
-**כי תצא**נסמכה כאן לומר שאין דין פרשה זו של חוצה לארץ כדין פרשיות דלעיל שנוהגות בארץ.
+**כי תצא** נסמכה כאן לומר שאין דין פרשה זו של חוצה לארץ כדין פרשיות דלעיל שנוהגות בארץ.
 
 
 כי תצא, “when you go forth;” the introductory words of this paragraph are intended to teach that what follows are rules that apply only outside the boundaries of the Holy Land, and that they are not comparable to those that apply in the Holy land. The paragraphs that we have read prior to this, generally applied to conduct of Israelites in the Land of Israel.
@@ -58144,7 +58144,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:10:2)
 
 
-**כי תצא למלחמה**במלחמת הרשות הכתוב מדבר שבמלחמת ארץ ישראל אין לומר **ושבית שביו.**
+**כי תצא למלחמה** במלחמת הרשות הכתוב מדבר שבמלחמת ארץ ישראל אין לומר **ושבית שביו.**
 
 
 כי תצא למלחמה, “when you go forth to do battle;” the Torah refers only to what are known in the Talmud as milchemet r’shut, wars that have been sanctioned by G-d after consultation with Him through the High Priest. The reason that this is clear beyond doubt is that the Torah permits you to take prisoners.
@@ -58155,7 +58155,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:10:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:10:3)
 
 
-**ושבית שביו**לרבות כנענים שבתוכם ה״‎ג רש״‎י.
+**ושבית שביו** לרבות כנענים שבתוכם ה״‎ג רש״‎י.
 
 
 ושבית שביו, “and you carry away prisoners you have taken.” This includes Canaanites, who might have emigrated from their land during the wars conducted by Joshua. (Rashi, based on Sifri)
@@ -58166,7 +58166,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:11:1)
 
 
-**אשת יפת תאר**פרש״‎י אפי׳‎ אשת איש וא״‎ת מנא לן למדרש הא אלא י״‎ל לא מצינו אשת שאינו דבוק וה״‎ל למכתב אשה יפת תואר והשתא דכתב **אשת**ש״‎מ למדרש אשת איש הוא דאתא סד״‎א כיון שהיא אשת איש תאסר עליך אפי׳‎ אחר כל המעשים המוטלים עליך לעשות לה משום דלבא נמשך אחר בעלה ומכרת היא בקריצותיו וברמיזותיו ואיכא למיחש קמ״‎ל דאפילו הכי מותרת.
+**אשת יפת תאר** פרש״‎י אפי׳‎ אשת איש וא״‎ת מנא לן למדרש הא אלא י״‎ל לא מצינו אשת שאינו דבוק וה״‎ל למכתב אשה יפת תואר והשתא דכתב **אשת** ש״‎מ למדרש אשת איש הוא דאתא סד״‎א כיון שהיא אשת איש תאסר עליך אפי׳‎ אחר כל המעשים המוטלים עליך לעשות לה משום דלבא נמשך אחר בעלה ומכרת היא בקריצותיו וברמיזותיו ואיכא למיחש קמ״‎ל דאפילו הכי מותרת.
 
 
 אשת יפת תואר, “an attractive looking woman.” The term includes women that are married.” If you were to ask where the Midrash making that statement had its source, the fact that the word אשת instead of אשה, is in a construct mode, strongly suggests this. If married prisoners were excluded from the legislation about to follow, the Torah should have written: אשה יפת תואר. If you would query further by quoting the Talmud in tractate Sanhedrin, Tossaphot folio 52, that the term “marriage” as understood in Jewish law does not exist among gentiles, the Torah uses the term here only because you might have thought that if this woman had been “married,” i.e. in an exclusive sexual relationship with one partner, she could not be married by a Jewish soldier, at least not unless divorced, the Torah makes clear that this is not so. It is certainly remarkable that the Torah permits a Jewish soldier to marry such a prisoner of war even after she had undergone all the procedures which follow.
@@ -58177,7 +58177,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:11:2)
 
 
-**ולקחת**לפי פשוטו **וחשקת, ולקחת** אותה **לך לאשה**כמו שכתוב למעלה רק הנשים והטף תבוז לך.
+**ולקחת** לפי פשוטו **וחשקת, ולקחת** אותה **לך לאשה** כמו שכתוב למעלה רק הנשים והטף תבוז לך.
 
 
 ולקחת, “you will marry,” according to the plain meaning of the text this means that you, the captor, intend to marry her as soon as possible. We had been told already in Deut.20,14, that it is permissible to take women, children and livestock as loot in the expansionary war described in that paragraph.
@@ -58188,7 +58188,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:12:1)
 
 
-**וגלחה את ראשה**כדין מצורע כדרך יוצאים מחול לקדש כמו שעשו הלוים.
+**וגלחה את ראשה** כדין מצורע כדרך יוצאים מחול לקדש כמו שעשו הלוים.
 
 
 וגלחה את ראשה, “she is to shave off the hair of her head.” This is parallel to the rites observed by a person afflicted with the skin disease known as tzoraat prior to that person regaining a status of ritual purity. (Leviticus 14,9) Even Levites, prior to their appointment to their new status, had to do this, as it is a symbolic way of advancing to a level of holiness from the level of profaneness. (Numbers 8,7) [Whatever can be removed from that prisoner while she was still a gentile must be removed before she can become a member of a holy nation. Hence both hair and nails have to be removed.]
@@ -58199,7 +58199,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:12:2)
 
 
-**ועשתה את צפרניה**תטול אותם ואין נופל בהם לשון גלוח אלא לשון עשייה ותקון ודומה לו לא עשה רגליו ולא עשה שפמו והיינו אליבא דרבי אליעזר.
+**ועשתה את צפרניה** תטול אותם ואין נופל בהם לשון גלוח אלא לשון עשייה ותקון ודומה לו לא עשה רגליו ולא עשה שפמו והיינו אליבא דרבי אליעזר.
 
 
 ועשתה את צפרניה, “she must pare her nails.” When speaking of paring nails, the Torah does not use the term: “shave,” but uses a term which implies that the result will be an improvement in one’s appearance. We are familiar with a parallel to this from Samuel II 19,25: לא עשה את שפמו ולא עשה את רגליו, “he had not trimmed his mustache or pared his toe nails (as a sign of mourning or distress).” This is how Rabbi Eliezer in the Sifri interprets our verse.
@@ -58210,7 +58210,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:1)
 
 
-**והסירה את שמלת שביה**לפי שעבדה בהם עבודת כוכבים דוגמא והחליפו שמלותיכם וכל מה שאפשר להעביר מעליה מכל מה שהיה עליה בעוד שהיתה כנענית תעביר כגון שערה וצפרניה.
+**והסירה את שמלת שביה** לפי שעבדה בהם עבודת כוכבים דוגמא והחליפו שמלותיכם וכל מה שאפשר להעביר מעליה מכל מה שהיה עליה בעוד שהיתה כנענית תעביר כגון שערה וצפרניה.
 
 
 והסירה את שמלת שביה, “and she is to remove the outer garment she wore when taken prisoner;” this was a garment she wore while worshipping her idols. We have examples in the Bible of such garments having to be scrapped in Genesis 35,2, where Yaakov commands his family members to scrap the captured garments they were wearing, which had originated in the city of Sh’chem. Anything that she was able to remove, which was a reminder of when she worshipped idols, had to be removed and destroyed.
@@ -58221,7 +58221,7 @@ We have read about similar pieces of land in Leviticus 16,22, ארץ גזרה, �
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:2)
 
 
-**שמלת שביה**ואין צ״‎ל שתרחץ שהרי כבר נאמר אתם ושביכם.
+**שמלת שביה** ואין צ״‎ל שתרחץ שהרי כבר נאמר אתם ושביכם.
 
 
 There was no need for the Torah to add that her body too must undergo an immersion in a ritual bath, Such a rule had already been made plain in Numbers 31,19 where the Jewish soldiers returning from the penal expedition against Midian had to undergo bodily purification for seven days as they had been in contact with dead bodies of Midianites.
@@ -58232,7 +58232,7 @@ There was no need for the Torah to add that her body too must undergo an immersi
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:3)
 
 
-**ובכתה**שהבכי מפכח ומשכח את הצער.
+**ובכתה** שהבכי מפכח ומשכח את הצער.
 
 
 ובכתה את אביה ואת אמה, “and she is to observe a period of weeping (mourning) for her father and mother.” Weeping helps a person release feelings that had been suppressed. This will help her get over the loss of her parents.
@@ -58243,7 +58243,7 @@ There was no need for the Torah to add that her body too must undergo an immersi
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:4)
 
 
-**את אביה ואת אמה**כסבורה היא שמא נהרגו כאשר היא נשבית.
+**את אביה ואת אמה** כסבורה היא שמא נהרגו כאשר היא נשבית.
 
 
 She may have assumed that her parents had died during the fighting. (Ibn Ezra)
@@ -58254,7 +58254,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:13:5)
 
 
-**ואחר כן תבוא אליה**אבל לא קודם לכן שאין דרך ארץ שהיא תבכה ואתה תשחק עמה.
+**ואחר כן תבוא אליה** אבל לא קודם לכן שאין דרך ארץ שהיא תבכה ואתה תשחק עמה.
 
 
 ואחר כן תבא אליה, “after all this, her captor may join her and marry her.” He is not allowed to have carnal relations with her before this. It would be in very bad taste to indulge in carnal relations with such a prisoner while she was weeping for her parents, and you were enjoying her body.
@@ -58265,7 +58265,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:14:1)
 
 
-**לא תתעמר בה**גבי סחורת מכר אדם נופל בו לשון זה וכן והתעמר בו ומכרו.
+**לא תתעמר בה** גבי סחורת מכר אדם נופל בו לשון זה וכן והתעמר בו ומכרו.
 
 
 לא תתעמר בה, [the Torah now addresses the soldier, Ed] “do not treat her as a slave;” this verb is used for treating merchandise. The Torah warns the husband, or ex husband, of this prisoner of war, not to treat that woman as if she were merely chattel to be sold; (verse 24)
@@ -58276,7 +58276,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:14:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:14:2)
 
 
-**תחת אשר עניתה**לעיל קאי **ושלחתה לנפשה**ולרצונה מאחר שאין אתה רוצה לישאנה די לך ממה שעניתה.
+**תחת אשר עניתה** לעיל קאי **ושלחתה לנפשה** ולרצונה מאחר שאין אתה רוצה לישאנה די לך ממה שעניתה.
 
 
 תחת אשר עניתה, “seeing that you have already humbled her.” These words still refer to the line: ושלחתה לנפשה, “you shall let her go her own way;”
@@ -58287,7 +58287,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:15:1)
 
 
-**כי תהיין לאיש שתי נשים**נסמכה כאן לפי שיש למעלה כיוצא בו וחשקת בה והיה אם לא חפצת בה.
+**כי תהיין לאיש שתי נשים** נסמכה כאן לפי שיש למעלה כיוצא בו וחשקת בה והיה אם לא חפצת בה.
 
 
 כי תהיינה לאיש שתי נשים, “If a man has two wives;” this paragraph is appropriate here as we have just read of a union that is unsatisfactory to the husband, although it had commenced with mutual fondness of the parties. (verses 11 and 14)
@@ -58298,7 +58298,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:15:2)
 
 
-**וילדו לו**מ״‎מ אפי׳‎ יוצא דופן.
+**וילדו לו** מ״‎מ אפי׳‎ יוצא דופן.
 
 
 וילדה לו, “and she gives birth for him;” by any means, even by caesarean section. (Sifri)
@@ -58309,7 +58309,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:16:1)
 
 
-**את אשר יהיה לו**מלמד שהבן נוטל בראוי כבמוחזק.
+**את אשר יהיה לו** מלמד שהבן נוטל בראוי כבמוחזק.
 
 
 את אשר יהיה לו, “whatever he shall own.” From this formulation we learn that a son is entitled to inherit also what is owed to his father at the time of his death as well as what is on hand.
@@ -58320,7 +58320,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:16:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:16:2)
 
 
-**על פני בן השנואה**במקום בן השנואה כמו לא יהיה לך אלהים אחרים על פני ויכהן אלעזר על פני אהרן אביו.
+**על פני בן השנואה** במקום בן השנואה כמו לא יהיה לך אלהים אחרים על פני ויכהן אלעזר על פני אהרן אביו.
 
 
 על פני בן השנואה, “in preference to the firstborn son of the wife he dislikes;” [if he had literally hated her, he would have had to divorce her. We find that our matriarch Leah also considered herself “hated” by her husband, clearly an exaggeration; otherwise Yaakov would have kicked her out after the wedding night. (Compare Genesis 29,33) Ed.] We find the expression: על פני, meaning “preferable to” also in Exodus 20,3: לא יהיה לך אלוהים אחרים על פני, “you must not have other deities that you prefer to Me.” Compare also: Numbers 3,4: ויכהן אלעזר ואיתמר על פני אהרן אביהם, “he appointed Eleazar and Ittamar as priests (even) while their father was still alive.
@@ -58331,7 +58331,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:1)
 
 
-**בן השנואה יכיר**לפי שדרכו של אדם כשאינו רוצה לגמול חסד עם קרובו עושה עצמו כאילו אינו מכירו כדכתיב ויתנכר אליה, ואומר מדוע מצאתי חן בעיניך להכירני ואנכי נוכריה בא זה ולמד שלזה יעשה הכירא או יאמר בפני אנשים כי הוא הבכור אם הוא במקום שאין מכירים ועוד בא ולמד שנאמן אדם לומר בני זה בכור. **יכיר לתת לו**כדי לתת לו אחריו ללמד אם מת איש והניח נשיו מעוברות אין לו לנולד ראשון דין בכור שהרי לא הכירו אביו בחייו.
+**בן השנואה יכיר** לפי שדרכו של אדם כשאינו רוצה לגמול חסד עם קרובו עושה עצמו כאילו אינו מכירו כדכתיב ויתנכר אליה, ואומר מדוע מצאתי חן בעיניך להכירני ואנכי נוכריה בא זה ולמד שלזה יעשה הכירא או יאמר בפני אנשים כי הוא הבכור אם הוא במקום שאין מכירים ועוד בא ולמד שנאמן אדם לומר בני זה בכור. **יכיר לתת לו** כדי לתת לו אחריו ללמד אם מת איש והניח נשיו מעוברות אין לו לנולד ראשון דין בכור שהרי לא הכירו אביו בחייו.
 
 
 בן השנואה יכיר, “he must recognise the son of the “hated” wife as his firstborn. The reason why the Torah chose the expression “recognise” here is that usually when someone wishes to deny a relative some favour that the latter claims he is entitled to, he behaves as if he does not even ”know” such a person. We find an example of this expression in such a situation when Joseph’s brothers came to Egypt to buy grain and he pretended not to know who they were, i.e. ויתנכר, (Genesis 42,7). The Torah there had told us that he had recognised them immediately. On the other hand, when Boaz treated Ruth, whom he had never even met, with kindness and consideration, (Ruth 2,10) she is so astounded that she asked him what prompted him to treat her as if he had known her for a long time, מדוע מצאתי חן בעיניך, “what caused me to have found favour in your eyes, ואני נכריה, when I am a complete stranger?”The Torah demands of the father of his biological and chronological firstborn to introduce him as such to anyone who does not know him. Moreover, Jewish law decrees that when a father introduces his son in such a way he is trustworthy and does not have to provide independent proof for his claim. (Talmud, tractate Kidushin, folio 74.)
@@ -58342,7 +58342,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:2)
 
 
-**פי שנים**כבר פי׳‎ בפרשת במדבר מפני מה בכור נוטל פי שנים.
+**פי שנים** כבר פי׳‎ בפרשת במדבר מפני מה בכור נוטל פי שנים.
 
 
 פי שנים, “a double portion,” (inheritance); I have already explained on Numbers 3,12 why this is so.
@@ -58353,7 +58353,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:3)
 
 
-**ימצא לו**לאב תחת ידו בעת המיתה.
+**ימצא לו** לאב תחת ידו בעת המיתה.
 
 
 ימצא לו, “of all that he actually owns and has control over at the time of his death.” (excluding receivables)
@@ -58364,7 +58364,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:4)
 
 
-**[כי הוא ראשית אונו**לשון שבח].
+**[כי הוא ראשית אונו** לשון שבח].
 
 
 ###### Chizkuni, Deuteronomy 21:17:5
@@ -58372,7 +58372,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:17:5)
 
 
-**לו משפט הבכרה**ולא לבת.
+**לו משפט הבכרה** ולא לבת.
 
 
 לו משפט הבכורה, “the rights of the firstborn are his.” (not a female firstborn.)
@@ -58383,7 +58383,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:18:1)
 
 
-**כי יהיה לאיש**נסמכה כאן לומר שאם הוא סורר ומורה לא יבכרוהו אלא ימיתוהו.
+**כי יהיה לאיש** נסמכה כאן לומר שאם הוא סורר ומורה לא יבכרוהו אלא ימיתוהו.
 
 
 כי יהיה לאיש וגו, “if a man has, etc.” the reason why the paragraph dealing with a wayward son is appended here is that if such a son is a firstborn, his rights as such are null and void, and the parent must deliver him to the court in order that he will be executed, i.e. he will inherit nothing, not only no double portion.
@@ -58394,7 +58394,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:18:2)
 
 
-**בן סורר ומורה**תנן התם מאימתי בן סורר ומורה חייב משיאכל תרטימר בשר וישתה חצי לוג יין האיטלקי ר׳‎ יוסי אומר מנה בשר ולוג יין א״‎ר זירא תרטימר איני יודע מהו אלא מתוך שכפל ר׳‎ יוסי ביין כפל נמי בבשר נמצא תרטימר חצי מנה. כאן פרש״‎י על שם סופו נהרג וכו׳‎ כלומר ילסטם את הבריות ויהרגם אף בשבת ויתחיב סקילה דוגמא הרודף אחר חברו להרגו שניתן רשות לכל אדם להציל את הנרדף בנפשו של רוצח ומצוה להרגו על שם העתיד שרוצה להרוג את חברו אם יניחוהו אע״‎ג שעדיין לא עשה שום דבר. ואל תשיבני מן ישמעאל שלא היה נדון אלא לפי מעשיו של אותה שעה שהרי ישמעאל כשר היה באותה שעה ממה שהיה עתיד להיות רשע בסופו כמו שפי׳‎ בפרשת וירא.
+**בן סורר ומורה** תנן התם מאימתי בן סורר ומורה חייב משיאכל תרטימר בשר וישתה חצי לוג יין האיטלקי ר׳‎ יוסי אומר מנה בשר ולוג יין א״‎ר זירא תרטימר איני יודע מהו אלא מתוך שכפל ר׳‎ יוסי ביין כפל נמי בבשר נמצא תרטימר חצי מנה. כאן פרש״‎י על שם סופו נהרג וכו׳‎ כלומר ילסטם את הבריות ויהרגם אף בשבת ויתחיב סקילה דוגמא הרודף אחר חברו להרגו שניתן רשות לכל אדם להציל את הנרדף בנפשו של רוצח ומצוה להרגו על שם העתיד שרוצה להרוג את חברו אם יניחוהו אע״‎ג שעדיין לא עשה שום דבר. ואל תשיבני מן ישמעאל שלא היה נדון אלא לפי מעשיו של אותה שעה שהרי ישמעאל כשר היה באותה שעה ממה שהיה עתיד להיות רשע בסופו כמו שפי׳‎ בפרשת וירא.
 
 
 בן סורר ומורה, “a son who is stubborn and rebellious.” We have learned concerning this in the Mishnah in Sanhedrin folio 70, that such a son does not become legally guilty of such treatment by his parents until he has consumed a certain amount of meat and drunk a certain amount of wine, both of which he had stolen from his parents. There is some discussion of what precisely is the amount of meat and wine described there. Either way, it is a relatively insignificant amount. Furthermore, according to the Talmud, this theft must occur while the son in question is between 13 years and three months, but before he has become thirteen and a half. Rashi explains that the law as it stands is not only not cruel, but is designed to preserve the afterlife for such a wayward son, for if, at such a tender age he were allowed to continue in this way, most likely he would become guilty of the kind of crime that would lead to his forfeiting his share in the world to come because he would have killed an innocent person. If you were to ask how it is that we punish someone for a sin never committed, or punishable merely by a fine, consider the law of the רודף, someone observed chasing a second person with clear intent to murder that person unless stopped in time. Jewish law not only permits, but expects us to kill this potential murderer before he can carry out his evil intention. Do not quote me Genesis 21,17 when Yishmael is about to perish from thirst and an angel is dispatched to save him, (against the protestations of other angels who predict the harm his descendants will do to the descendants of Avraham), and where G-d explains that He cannot allow him to die now as now is not guilty. [The comparison is very lopsided when examined closely and with reference to a period when no Torah had as yet been given. Ed.]
@@ -58405,7 +58405,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:18:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:18:3)
 
 
-**מורה**מקנתר כמו מורת רוח.
+**מורה** מקנתר כמו מורת רוח.
 
 
 מורה, “rebellious;” compare Genesis 26,35: מורת רוח, “of rebellious spirit.”
@@ -58416,7 +58416,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:22:1)
 
 
-**וכי יהיה באיש**סמכו כאן לפי שזה וזה בתלייה.
+**וכי יהיה באיש** סמכו כאן לפי שזה וזה בתלייה.
 
 
 וכי יהיה באיש חטא משפט מות, “If someone had been guilty of a capital offense, (and had been duly executed);” this was added at this point as the corpse is going to be hung (for a few hours maximum)
@@ -58427,7 +58427,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:22:2)
 
 
-**על עץ**דבר תלוש דוגמא יעשו עץ גבוה חמשים.
+**על עץ** דבר תלוש דוגמא יעשו עץ גבוה חמשים.
 
 
 על עץ, not a tree that is still rooted in the earth, but on a wooden structure that had once been a tree. All the sinners guilty of death through stoning, including the rebellious son, will be hung afterwards as a deterrent, but must be buried before sunset. Compare Esther 5,14, where the gallows constructed by Haman to hang Mordechai from is called: עץ, “tree.”
@@ -58438,7 +58438,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:23:1)
 
 
-**לא תלין נבלתו על העץ**אלא **קבור תקברנו**בו ביום עצמו שנתלה שלא יאמרו הרואים דינו של מגדף בתליה ושמא זה מגדף היה וגנאי הוא למלך. ד״‎א **כי קללת אלקים תלוי**יאמרו אם הקל במצוות הקב״‎ה כבר נטל במיתה את שלו ודי לו במה שנתלה. ד״‎א לדיינים קאי אם יעמוד על העץ והעוברים שם יראוהו בעל פרצוף וקומה ופעמים יהיו סבורים שעל עבירה קלה נדון ויקללו את הדיינים שדנוהו לתליה.
+**לא תלין נבלתו על העץ** אלא **קבור תקברנו** בו ביום עצמו שנתלה שלא יאמרו הרואים דינו של מגדף בתליה ושמא זה מגדף היה וגנאי הוא למלך. ד״‎א **כי קללת אלקים תלוי** יאמרו אם הקל במצוות הקב״‎ה כבר נטל במיתה את שלו ודי לו במה שנתלה. ד״‎א לדיינים קאי אם יעמוד על העץ והעוברים שם יראוהו בעל פרצוף וקומה ופעמים יהיו סבורים שעל עבירה קלה נדון ויקללו את הדיינים שדנוהו לתליה.
 
 
 .לא תלין נבלתו על עץ , “you must not allow his corpse to remain hanging from a tree or gallows,” but bury him on the same day. The reason for this is so that people will not confuse this corpse with the one of a blasphemer whose body is to be displayed by hanging, and people might believe that the corpse they are looking at is that of a blasphemer. It would be considered as an insult to a mortal king if too much publicity would be given to someone who had mutinied against him even if he had already been punished for his crime. Similarly, it would be an insult to the immortal King, our Creator, if too much publicity were to be given to someone who had been audacious enough to insult the Creator through blasphemy. An alternate interpretation for the line: כי קללת אלוקים תלוי, people seeing the corpse of someone who had been executed for violating G-d’s commands would reason that the guilty party had already paid the price for what he had done; why subject him to indignities by displaying his body?A third interpretation for the above line: this line is addressed to the judges; people seeing the face of the corpse hanging, and knowing the judges who decreed the corpse’s execution might curse them for having executed him for a minor crime, or for not looking for a technicality to avoid having to convict that person of a capital crime.
@@ -58449,7 +58449,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:23:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:23:2)
 
 
-**כי קבור תקברנו ביום ההוא**ואל יטמא בו נוגע או מאהיל.
+**כי קבור תקברנו ביום ההוא** ואל יטמא בו נוגע או מאהיל.
 
 
 כי קבור תקברנו ביום ההוא, “but you must inter him the day of his execution,” instead of becoming ritually contaminated by touching the corpse or by being with it under the same roof.
@@ -58460,7 +58460,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:23:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/21:23:3)
 
 
-**נתן לך נחלה**דין זה אינו נוהג אלא בארץ שבעה עממים.
+**נתן לך נחלה** דין זה אינו נוהג אלא בארץ שבעה עממים.
 
 
 ###### Chizkuni, Deuteronomy 22:1:1
@@ -58468,7 +58468,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:1:1)
 
 
-**לא תראה את שור אחיך**אפילו בשעה שאתה יוצא למלחמה. והזכיר שור וחמור והוא הדין לכל בהמותיו.
+**לא תראה את שור אחיך** אפילו בשעה שאתה יוצא למלחמה. והזכיר שור וחמור והוא הדין לכל בהמותיו.
 
 
 לא תראה את אחיך או את שיו נדחים, “do not inactively watch the ox or sheep of your brother which has gone astray” (voluntarily or against its will); this law applies even in war time when you are on the way to the front; what applies to ox or sheep applies to all categories of domestic beasts.
@@ -58479,7 +58479,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:1:2)
 
 
-**והתעלמת מהם**תרגומו ותתכביש, ולא תוכל להתעלם תרגומו לית לך רשו לכסיותה. לפי שוהתעלמת משתעי בבהמה שאין נופל בה לשון כסוי שאין אדם עשוי להטמינה בתיבתו אך נופל בה לשון כבוש פנים אבל גבי שמלתו נופל בה לשון כסוי שיכול לכסותה בכנף בגדו. ד״‎א קרוב לזה העלמה המתורגמן בלשון כבישה היינו בענין שישנו ברשותו.
+**והתעלמת מהם** תרגומו ותתכביש, ולא תוכל להתעלם תרגומו לית לך רשו לכסיותה. לפי שוהתעלמת משתעי בבהמה שאין נופל בה לשון כסוי שאין אדם עשוי להטמינה בתיבתו אך נופל בה לשון כבוש פנים אבל גבי שמלתו נופל בה לשון כסוי שיכול לכסותה בכנף בגדו. ד״‎א קרוב לזה העלמה המתורגמן בלשון כבישה היינו בענין שישנו ברשותו.
 
 
 והתעלמתם מהם, “and you blithely ignore them or hide from them;” you must not ignore their plight. The examples chosen by the Torah are animals that are too big for you to be able claim that you overlooked them as their owners hid them.
@@ -58490,7 +58490,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:1:3)
 
 
-**השב תשיבם לאחיך**אהדריה קרא בשביל ואם לא קרוב אחיך אליך ולא ידעתו.
+**השב תשיבם לאחיך** אהדריה קרא בשביל ואם לא קרוב אחיך אליך ולא ידעתו.
 
 
 השב תשיבם לאחיך, “you must make every effort to restore these animals to your brother.” The Torah is so serious about this demand that it repeats it with slightly different wording in another place (Exodus 23:4).
@@ -58501,7 +58501,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:4:1)
 
 
-**או שורו נפלים**שנאו בשביל **והתעלמת**פעמים שאתה מתעלם.
+**או שורו נפלים** שנאו בשביל **והתעלמת** פעמים שאתה מתעלם.
 
 
 או שורו נופלים בדרך, “or his donkey or ox collapsing on the way,” [due to having been overloaded, Ed.] even though the owner is someone who hates you, you must not ignore this, but assist them in helping the animal to get up.
@@ -58512,7 +58512,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:5:1)
 
 
-**לא יהיה כלי גבר על אשה**לפי שהוא גנאי ופריצות ולכך לא נטלה יעל חרב או חנית אלא המקבת והיתד למחץ רקת סיסרא ונסמכה פרשה זו כאן לפי שדבר למעלה בעניני מלחמה ואשה לא נבראת רק להקים זרע ואם תצא למלחמה תרגיל את עצמה לידי זנות וכן אם ילבש גבר שמלת אשה.
+**לא יהיה כלי גבר על אשה** לפי שהוא גנאי ופריצות ולכך לא נטלה יעל חרב או חנית אלא המקבת והיתד למחץ רקת סיסרא ונסמכה פרשה זו כאן לפי שדבר למעלה בעניני מלחמה ואשה לא נבראת רק להקים זרע ואם תצא למלחמה תרגיל את עצמה לידי זנות וכן אם ילבש גבר שמלת אשה.
 
 
 לא יהיה כלי גבר על אשה, “a woman must not wear men’s clothing;” it is an act of disgrace and sexual provocation;”Having taken note of this law, Yael, the Kenite woman who killed Sisera, the general who had commanded the army of the Canaanite King Jabin of Chatzor, did not use weapons used by male soldiers, such as arrows or a sword when doing so, but took a tent pin. (Judges, 4,21) This paragraph has been written immediately after those dealing with women and warfare, in order to remind us that warfare is something reserved for men, not women. When men go out to war they are likely to encounter situations making promiscuity a great temptation. They are therefore warned not to add to such temptation by dressing up as women. (Ibn Ezra)
@@ -58523,7 +58523,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:1)
 
 
-**כי יקרא**נסמכה פרשה זו כאן לפי שכתב בה **בדרך**ובדרך קרא משתעי.
+**כי יקרא** נסמכה פרשה זו כאן לפי שכתב בה **בדרך** ובדרך קרא משתעי.
 
 
 כי יקרא קן צפור, “if a bird’s nest happens” (to be along the way you are walking,) the reason why this paragraph has been written here is because it also deals with chance encounters on the way, i.e. בדרך, “on the way,”
@@ -58534,7 +58534,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:2)
 
 
-**קן צפור**כ״‎מ שנאמר צפור בטהור הכתוב מדבר אבל עוף טמא אינו בר שלוח כדאמר ר׳‎ יצחק עוף טהור נקרא עוף ונקרא צפור והטמא אינו נקרא אלא עוף בלבד.
+**קן צפור** כ״‎מ שנאמר צפור בטהור הכתוב מדבר אבל עוף טמא אינו בר שלוח כדאמר ר׳‎ יצחק עוף טהור נקרא עוף ונקרא צפור והטמא אינו נקרא אלא עוף בלבד.
 
 
 קן צפור, “a bird’s nest;” whenever the word צפור instead of עוף occurs in the Torah meaning bird, it refers to a ritually pure bird, one that Israelites are allowed to eat if slaughtered in the prescribed fashion. Therefore the legislation following next applies only to this category of birds. (Compare Rabbi Yitzchok in the Talmud, tractate Chulin folio 139)
@@ -58545,7 +58545,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:3)
 
 
-**לא תקח האם על הבנים**לפי שהוא דרך אכזריות ורעבתנות וכן גדי בחלב אמו וכן אותו ואת בנו וכן נטע רבעי.
+**לא תקח האם על הבנים** לפי שהוא דרך אכזריות ורעבתנות וכן גדי בחלב אמו וכן אותו ואת בנו וכן נטע רבעי.
 
 
 לא תקח האם על הבנים, “you must not take the mother bird together with its young ones;” it would be an act of cruel insensitivity, comparable to cooking the kid in the milk of its mother, something the Torah has repeatedly forbidden. (Deut.14,21) as well as the prohibition to slaughter, even as a sacrifice, a mother cow together with its calf on the same day. (Leviticus 22,28) Our author considers the requirement that the fruit of one’s vineyard even after four years may be consumed by the owner only in Jerusalem, as also in a category intended to teach us how not to give in to the urge to indulge in drinking wine, etc.
@@ -58556,7 +58556,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:6:4)
 
 
-**על הבנים**עם הבנים דוגמא על שדה הארץ יחשב על עולת התמיד על פרשה ישרוף.
+**על הבנים** עם הבנים דוגמא על שדה הארץ יחשב על עולת התמיד על פרשה ישרוף.
 
 
 על הבנים, “with the young.” Other examples of the word על being used as meaning “with,” are found in Leviticus25,31, על שדה הארץ יחשב, “it will be considered as belonging with the fields of the land.” Compare also Numbers 28,10, על עולת התמיד, with the daily burnt offering, or Numbers 19,5: על פרשה ישרוף, “he is to burn it together with its excrement.”
@@ -58567,7 +58567,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:7:1)
 
 
-**ואת הבנים תקח לך**לאכילתך למדנו מכאן שהביצים נאכלים אעפ״‎י שהם יוצאים מן החי.
+**ואת הבנים תקח לך** לאכילתך למדנו מכאן שהביצים נאכלים אעפ״‎י שהם יוצאים מן החי.
 
 
 ואת הבנים תקח לך, “and the young ones you may take for yourself,” in order to eat them. We learn from here that the eggs may be eaten even, though they have been taken from a living bird. (Talmud, tractate Chulin, folio 64, and Tossaphot there)
@@ -58578,7 +58578,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:7:2)
 
 
-**למען**דבר זה **ייטב לך. והארכת ימים**השכר מרובה מן ההפסד.
+**למען** דבר זה **ייטב לך. והארכת ימים** השכר מרובה מן ההפסד.
 
 
 והארכת ימים, And you will enjoy long life.” The reward will be far greater than if you had ignored G-d’s law and taken mother bird and its young for yourself.
@@ -58589,7 +58589,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:7:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:7:3)
 
 
-**והארכת ימים**מדה כנגד מדה שלא הכרת הקן לגמרי מכל וכל והנחת העקר.
+**והארכת ימים** מדה כנגד מדה שלא הכרת הקן לגמרי מכל וכל והנחת העקר.
 
 
 והארכת ימים, the reward matches the fulfillment of the commandment. By not killing both mother bird and all its young, thus not making that family extinct, you will yourself be rewarded with additional years of healthy life.
@@ -58600,7 +58600,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:8:1)
 
 
-**כי תבנה**אין לי אלא בונה לוקח מחברו או נותן לו במתנה מנין ת״‎ל בית מכל מקום.
+**כי תבנה** אין לי אלא בונה לוקח מחברו או נותן לו במתנה מנין ת״‎ל בית מכל מקום.
 
 
 כי תבנה בית חדש, “When you build a new house;” This command appears to only include one who builds a house. From where do we derive also one who purchases a house or receives it as a gift? The verse states, “House,” which means any kind of house.
@@ -58611,7 +58611,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:8:2)
 
 
-**ועשית**אם עשהו ונפל עליו לעולם לעשותו ונסמכה כאן לומר אחר שילחמו והם בארץ יתחילו במצות הבית ואחר כך במצות הזרע והנטע.
+**ועשית** אם עשהו ונפל עליו לעולם לעשותו ונסמכה כאן לומר אחר שילחמו והם בארץ יתחילו במצות הבית ואחר כך במצות הזרע והנטע.
 
 
 ועשית, “you must install a parapet for your roof.” If the old roof had collapsed, you must replace it with a new one. This law is introduced here to remind you that after you have completed the conquest of the Holy Land, and have taken over many houses intact from their previous owners, who may not have had such a protective rail or fence on their roof, you must now provide such a parapet. [After dealing with one kind of hazard that your property may present to outsiders, the Torah warns against being the cause of other kinds of hazards by writing as a general rule:]
@@ -58622,7 +58622,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:8:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:8:3)
 
 
-**ולא תשים דמים בביתך**לרבות כל דבר המזיק כגון כלב רע וסולם רעוע.
+**ולא תשים דמים בביתך** לרבות כל דבר המזיק כגון כלב רע וסולם רעוע.
 
 
 לא תשים דמים בביתיך, “do not place anything in a position in your house that might cause bloodshed.” This includes ferocious dogs and shaky ladders. (Talmud, tractate Ketuvot folio 41)
@@ -58633,7 +58633,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:9:1)
 
 
-**לא תזרע כרמך**ולמעלה הזהיר שדך. **פן תקדש**פן תתערב דוגמא קדש וקדשה שמתערבים עם אחרים.
+**לא תזרע כרמך** ולמעלה הזהיר שדך. **פן תקדש** פן תתערב דוגמא קדש וקדשה שמתערבים עם אחרים.
 
 
 לא תזרע כרמך כלאים, “do not sow your vineyard with more than one kind of seed;” previously, in Leviticus 19,19 we had a similar law where we were warned not to sow two seeds in one field. [The reason given is that the seeds might mingle and produce a new species that is not fit for human consumption because it is something that runs counter to the way G-d created the earth, where we were always told the word למינו, “according to its species.” Ed.] פן תקדש The use of the verb קדש here is similar to קדש וקדשה “man-prostitute and woman-prostitute” (Compare Deut. 23,18) because they too, are mixing with other people.
@@ -58644,7 +58644,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:9:2)
 
 
-**כלאים**כלאי זרעים ע״‎י שאינם נכרים כל כך ואין הדבר מפורסם החמיר עליהם הכתוב לאסרם בהנאה.
+**כלאים** כלאי זרעים ע״‎י שאינם נכרים כל כך ואין הדבר מפורסם החמיר עליהם הכתוב לאסרם בהנאה.
 
 
 כלאים, different kinds of seeds, that are hard to tell apart, and therefore are apt not to be recognised. In order to give the warning more deterrent power, the penalty for having grown crops based on mixing seed is not only that they are forbidden to be eaten, they are forbidden to make any kind of use of. [When the mixing of species is more visible, such as mixing linen and wool, or mating two different species of animals, the penalty is less severe.]
@@ -58655,7 +58655,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:10:1)
 
 
-**לא תחרש בשור ובחמר**שהשור מעלה גרה תמיד ואוכל והחמור אינו מעלה גרה נמצא שזה אוכל וזה מתענה וזהו צער בעלי חיים. ד״‎א לפי שהשור מלך בבהמות ועל דמותו כסא הכבוד והחמור בהמה בזויה אין הזווג נאה. ד״‎א רחמיו של הקב״‎ה על כל מעשיו ואין כח החמור ככח השור.
+**לא תחרש בשור ובחמר** שהשור מעלה גרה תמיד ואוכל והחמור אינו מעלה גרה נמצא שזה אוכל וזה מתענה וזהו צער בעלי חיים. ד״‎א לפי שהשור מלך בבהמות ועל דמותו כסא הכבוד והחמור בהמה בזויה אין הזווג נאה. ד״‎א רחמיו של הקב״‎ה על כל מעשיו ואין כח החמור ככח השור.
 
 
 לא תחרוש בשור וחמור, “do not plough with an ox and donkey together pulling the plough.” The ox, being an animal that chews the cud is constantly eating, whereas the donkey in the meantime is being overworked. This is an example of inflicting pain on living creatures. (Baaley Tossaphot.) Another explanation is that the ox is considered to be the king of the domesticated animals and his image is engraved on the Divine Throne, while the donkey is considered to be a despicable animal. This is not a befitting union. An alternate interpretation; G-d’s mercy extends not only to human beings but to all of His creatures. Therefore these two categories of beasts being mismatched as one is far stronger than the other, it would be causing the donkey pain to be part of such a team pulling the plough.
@@ -58666,7 +58666,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:10:2)
 
 
-**יחדו**בצד אחד קשורים להוציא אם קשרם בצד אחר. ורבותינו אמרו הוא הדין לכל שני מינים דילפינן שור שור משבת ואדם מותר בכולם ונסמכה כאן לפי שדבר בענין זריעה למעלה לפיכך סמך לו שעטנז.
+**יחדו** בצד אחד קשורים להוציא אם קשרם בצד אחר. ורבותינו אמרו הוא הדין לכל שני מינים דילפינן שור שור משבת ואדם מותר בכולם ונסמכה כאן לפי שדבר בענין זריעה למעלה לפיכך סמך לו שעטנז.
 
 
 יחדו, “together;” it is forbidden only when the two animals are tied together to the ploughshare. (Sifri). Our sages in the Talmud, tractate Baba Kama folio 54, state: what is stated here includes any two animals of different species, but excludes two human beings pulling the plough together, even if one is considerably stronger than the other. The reason why this law is written here is that we previously spoke about sowing different kinds of seeds, and ploughing is closely related to sowing.
@@ -58677,7 +58677,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:11:1)
 
 
-**צמר ופשתים יחדו**לפי שבאה תקלה ע״‎י שניהם נאסרו להיות בבת אחת הבל הביא מבכורות צאנו קין הביא מזרע פשתן. ד״‎א לפי שמשניהם בגדי כהונה הזהירם ללבשם בחול רק למשרתיו בשעת עבודתן ולכך לא נמצא נגע רק בבגד צמר ובגד פשתים להראות שיש פשע בכלאים. אהדריה קרא ללמדך דשעטנז היינו צמר ופשתים.
+**צמר ופשתים יחדו** לפי שבאה תקלה ע״‎י שניהם נאסרו להיות בבת אחת הבל הביא מבכורות צאנו קין הביא מזרע פשתן. ד״‎א לפי שמשניהם בגדי כהונה הזהירם ללבשם בחול רק למשרתיו בשעת עבודתן ולכך לא נמצא נגע רק בבגד צמר ובגד פשתים להראות שיש פשע בכלאים. אהדריה קרא ללמדך דשעטנז היינו צמר ופשתים.
 
 
 צמר ופשתים יחדו, “wool and linen together.” The reason why only these two categories of yarns are forbidden to be mixed is that the two were involved in the first murder. Kayin’s offering to G-d had consisted of leftover flax that he had grown, while Hevel had offered sheep which grow wool. Seeing that these two species had been indirectly responsible for the first disagreement between two human beings ending in the death of one, we are to be forever mindful of this. An alternate interpretation: These two fibers were used in the garments worn by the priests when performing service in the Temple but are not permitted to be worn by the priests at any other times. This is why the affliction known as tzoraat, does not strike garments consisting of any other fibers. This is a reminder that there is a basic problem involving these fibers, one that is overcome only on holy consecrated ground when used by the priests in their service to G-d. The Torah teaches that the expression shatnes, means a mixture of woolen and flax (linen) fibers.
@@ -58688,7 +58688,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:12:1)
 
 
-**גדלים**לשון קליעה נסמכה לשעטנז בשביל הציצית שמותר בו.
+**גדלים** לשון קליעה נסמכה לשעטנז בשביל הציצית שמותר בו.
 
 
 גדילים, “twisted strings;” the expression is a variant for קליעה, “plaited work.” This law appears here as in connection with the tzitzit, fringes used in a ritual context that must be attached to four cornered garments, the prohibition for plaiting wool and linen has been waived. (Ibn Ezra)
@@ -58699,7 +58699,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:12:2)
 
 
-**גדלים תעשה לך**אהדריה בשביל ארבע כנפות לא בעלת שלש.
+**גדלים תעשה לך** אהדריה בשביל ארבע כנפות לא בעלת שלש.
 
 
 ארבע כנפות, “four corners.;” only four-cornered garments (or more corners) are subject to this commandment, not three-cornered ones. (Ibn Ezra)
@@ -58710,7 +58710,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:13:1)
 
 
-**כי יקח איש אשה**נסמכה כאן לפי שספר למעלה בבית ואחר כך שדה ואחר כך בגד חזרו והזכיר אחר כן בעלת הבית.
+**כי יקח איש אשה** נסמכה כאן לפי שספר למעלה בבית ואחר כך שדה ואחר כך בגד חזרו והזכיר אחר כן בעלת הבית.
 
 
 כי יקח איש אשה, “When a man marries a woman, etc.” seeing that the Torah had dealt with man’s basic preoccupations previously, i.e. building a house, planting and harvesting a field, and the rules governing his clothing, it is appropriate to add some aspects of marriage and its restrictions at this point.
@@ -58721,7 +58721,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:13:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:13:2)
 
 
-**ובא אליה ושנאה**מקודם לכן שנאה.
+**ובא אליה ושנאה** מקודם לכן שנאה.
 
 
 ובא אליה ושנאה, “and after having had marital relations with her he hates her;” this translation is inaccurate: the Torah means that he had hated her already previously.
@@ -58732,7 +58732,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:14:1)
 
 
-**ואקרב אליה**לשון שכיבה כמו ואבימלך לא קרב אליה ואקרב אל הנביאה.
+**ואקרב אליה** לשון שכיבה כמו ואבימלך לא קרב אליה ואקרב אל הנביאה.
 
 
 ואקרב אליה, “when I wanted to become intimate with her, etc.” an elegant expression for carnal relations. Compare Genesis 20,4: ואבימלך לא בא אליה, “and Avimelech had not slept with her.” Or, Isaiah 8,3: ואקרב אל הנביאה, “I was intimate with the prophetess.”
@@ -58743,7 +58743,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:18:1)
 
 
-**ויסרו אתו**מכת מרדות על שעבר על מצות עשה ואהבת לרעך כמוך.
+**ויסרו אתו** מכת מרדות על שעבר על מצות עשה ואהבת לרעך כמוך.
 
 
 ויסרו אותו, “they will chastise him;” they will administer punitive lashes to his skin for having transgressed the positive commandment that “you shall love your neighbour as if he were yourself.” (Leviticus 19,18)
@@ -58754,7 +58754,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:19:1)
 
 
-**ונתנו לאבי הנערה**כולם חסרים חוץ מזה כי אז היא שלמה כמוצאת שלום.
+**ונתנו לאבי הנערה** כולם חסרים חוץ מזה כי אז היא שלמה כמוצאת שלום.
 
 
 ונתנו לאבי הנערה, “and they (the elders of the town) give to the father of the girl;” all of the elders. The word נער is repeatedly spelled without the letter ה at the end of the word in this paragraph, but here it is read as if spelled with that letter, suggesting that harmony is being restored through the procedure decreed by the Torah.
@@ -58765,7 +58765,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:19:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:19:2)
 
 
-**לא יוכל לשלחה**אעפ״‎י ששאר בני אדם נאמנים על נשותיהם אם מצאו בהן ערות דבר זה אינו נאמן אלא בעדים הואיל והוחזק שקרן. ד״‎א מודדים לו מדה כנגד מדה הוא בקש לאסרה עליו ולשלחה ממנו לכך **לא יוכל לשלחה,**וכן במאנס לפי שלפעמים הוא כונסה בעל כרחו לפיכך בידוע שיגרשנה אם יוכל וכל ימיו בעמוד והחזר הוא.
+**לא יוכל לשלחה** אעפ״‎י ששאר בני אדם נאמנים על נשותיהם אם מצאו בהן ערות דבר זה אינו נאמן אלא בעדים הואיל והוחזק שקרן. ד״‎א מודדים לו מדה כנגד מדה הוא בקש לאסרה עליו ולשלחה ממנו לכך **לא יוכל לשלחה,** וכן במאנס לפי שלפעמים הוא כונסה בעל כרחו לפיכך בידוע שיגרשנה אם יוכל וכל ימיו בעמוד והחזר הוא.
 
 
 לא יוכל לשלחה, “he can never divorce her at his own initiative;” this is in spite of the fact that generally, when husbands claim to have found that their wives had betrayed them they are considered as telling the truth. This type of individual is not believed unless he can corroborate his claim of her lack of virginity when she got married by eye witnesses. He has been proven a liar, therefore in the future his claims must be substantiated if he is to be taken seriously. A different interpretation: he is being dealt with on the basis of מדה כנגד מדה, “measure for measure,” i.e. tit for tat. He had tried to send her away (i.e. divorce her), hence he will never be able to rid himself of her. The Torah decreed the same penalty for someone who had raped (compare verse 29 this chapter). Seeing that he had forced himself upon his partner once, it is likely that sooner or later he will tire of her and try to divorce her. The Torah therefore prevented such a person from doing so. כל ימיו, “all his life.” [The Talmud there queries why the Torah used language that implied that he had done such a thing as divorcing her once before, whereas he had actually not done anything! The answer given by the Talmud is that this is the reason why that person also has not been punished with 39 lashes as he would have been had he violated a negative commandment by performing a forbidden act.]
@@ -58776,7 +58776,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:22:1)
 
 
-**ומתו גם שניהם**פרש״‎י לרבות הבאים מאחריהם פי׳‎ שלא תאמר מאחר שדינם של הנואף והנואפת נגמר למיתה חשובים הם כמתים ואם באו הם וזנו הוא באחרת והיא באחר סד״‎א הואיל והראשונים נגמר דינם למיתה חשובים הם כמתים לא חשיב מעשייהו כדאמרינן בעלמא גברא קטילא קטלי ואין ממיתים אחרים על ידם, קמ״‎ל **גם**דהכא לרבות הבאים מאחריהם דקטלינן להו. ד״‎א **גם**לרבות הבאים מאחריהם האיש השוכב עם אשת איש אעפ״‎י שהיא קטנה, ואשת איש אעפ״‎י שהיא נבעלת לקטן ואעפ״‎י שאמר למעלה שהנערה לבדה נסקלת היינו משום דאין בו הבועל ניכר אבל הכא שהבועל ניכר גם שניהם מתים ומיתתם בחנק. ד״‎א **גם שניהם**לרבות אם היא הרה אין שומרים להרגה עד שתלד, ונסמכה כאן כדי לסמוך דין בעילות.
+**ומתו גם שניהם** פרש״‎י לרבות הבאים מאחריהם פי׳‎ שלא תאמר מאחר שדינם של הנואף והנואפת נגמר למיתה חשובים הם כמתים ואם באו הם וזנו הוא באחרת והיא באחר סד״‎א הואיל והראשונים נגמר דינם למיתה חשובים הם כמתים לא חשיב מעשייהו כדאמרינן בעלמא גברא קטילא קטלי ואין ממיתים אחרים על ידם, קמ״‎ל **גם** דהכא לרבות הבאים מאחריהם דקטלינן להו. ד״‎א **גם** לרבות הבאים מאחריהם האיש השוכב עם אשת איש אעפ״‎י שהיא קטנה, ואשת איש אעפ״‎י שהיא נבעלת לקטן ואעפ״‎י שאמר למעלה שהנערה לבדה נסקלת היינו משום דאין בו הבועל ניכר אבל הכא שהבועל ניכר גם שניהם מתים ומיתתם בחנק. ד״‎א **גם שניהם** לרבות אם היא הרה אין שומרים להרגה עד שתלד, ונסמכה כאן כדי לסמוך דין בעילות.
 
 
 ומתו גם שניהם, “they will both have to die;” Rashi explains the unusual wording, i.e. not “they will both be executed,” by saying that this includes the descendents of this pair of sinners. We are not to assume that as soon as these people have been convicted, even though not yet executed, any unborn children will not be affected by their deeds, since their parents had already been considered legally dead. What these people had done does not come under the heading of “if the parents sinned why should the children be punished for this? The word גם, “also,” in our verse is the Torah’s hint that this situation is different from other situations in which parents are both guilty of a serious sin violating the laws of chastity. An alternate approach to our verse: the word גם does indeed refer to the descendants of this pair of adulterers. Even if the willing female partner is a minor, she will also be subject to the penalty of having committed adultery. The same is true for an adult married woman who committed adultery with a boy that had not yet reached puberty. This is though even though we had been told in verse 21 that the girl involved who by being described as נערה was not yet an adult was alone in being stoned to death, (seeing she shamed her father under whose roof she had indulged in such shameless conduct). Furthermore, we cannot punish the person with whom she lost her virginity as we do not know who he was. If the adulterer (male) was known and there is evidence against both, they will both be subject to death by strangulation. Another interpretation of the apparently superfluous word גם: even if the woman involved in this adultery is pregnant at the time, we do not wait with carrying out the death sentence until her baby is born. According to an interpretation in Ibn Ezra, the word גם is a hint that more laws concerning forbidden sexual unions will follow.
@@ -58787,7 +58787,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:23:1)
 
 
-**[כי יהיה נערה בתולה**לשון זכר נופל על לשון נקבה].
+**[כי יהיה נערה בתולה** לשון זכר נופל על לשון נקבה].
 
 
 ###### Chizkuni, Deuteronomy 22:24:1
@@ -58795,7 +58795,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:24:1)
 
 
-**וסקלתם אתם באבנים**החמיר הכתוב בארוסה להיותה בסקילה יותר מנשואה לפי שעדין לא טעמה טעם ביאה והלכה היא וזנתה ופגמה כבודה ומשפחתה ואיכא קלון טפי מנשואה שכבר נפגמה, ועל הבועל ע״‎י שארוס שלה היה מצפה לקחתה בבתוליה ולטעום בה טעם בתולים והלך זה והקדימו ופגמה ראשון.
+**וסקלתם אתם באבנים** החמיר הכתוב בארוסה להיותה בסקילה יותר מנשואה לפי שעדין לא טעמה טעם ביאה והלכה היא וזנתה ופגמה כבודה ומשפחתה ואיכא קלון טפי מנשואה שכבר נפגמה, ועל הבועל ע״‎י שארוס שלה היה מצפה לקחתה בבתוליה ולטעום בה טעם בתולים והלך זה והקדימו ופגמה ראשון.
 
 
 וסקלתם אותם באבנים, “you shall stone them (to death) with stones. The Torah decrees a harsher mode of death for the woman who committed an adulteress act while betrothed, seeing that still having been a virgin, and not having tasted the physical gratification of sexual intercourse, she nonetheless shamed her family; this is a sin which reflects on her father and her family in whose house she lost her innocence and therefore reflects on there having been something wrong in her upbringing. Once she has been married and lived in her husband’s home, the family can blame her aberration as connected to her having left her father’s home. The adulterer is also stoned because he prevented the fiancé of this woman from being the first one to have sexual intercourse with her.
@@ -58806,7 +58806,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:24:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:24:2)
 
 
-**על דבר אשר לא צעקה בעיר**דבר זה מוכיח שנתרצית לעבירה שהרי לא היתה יראה פן יהרגנה אם היתה צועקת הואיל והוא בעיר.
+**על דבר אשר לא צעקה בעיר** דבר זה מוכיח שנתרצית לעבירה שהרי לא היתה יראה פן יהרגנה אם היתה צועקת הואיל והוא בעיר.
 
 
 על דבר אשר לא צעקה בעיר, “because she did not loudly protest being violated,” even though in a city where help would have been at hand. Her silence is proof that she did not really object to being violated by the rapist. She had no reason to fear being killed as the rapist would surely have been found and brought to justice.
@@ -58817,7 +58817,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:25:1)
 
 
-**ואם בשדה**וגו׳‎ ואם תאמר מה חלוק יש בין עיר לשדה שחלק הכתוב ענינם בשתי פרשיות כאן וכאן דינם בסקילה, שיש פתחון לבעל דין לחלוק ולומר שלא צעקה ונתרצית דאי צעקה הוו שמעי לה דהא הוו תמן סהדי דכתיב ומת האיש ואין מיתה בלא עדים והתראה, אלא י״‎ל שיש חלוק בשדה מבעיר כיצד אם מצאה בעיר לעולם תדון בסקילה אם לא צעקה אבל אם צעקה בשדה אפילו באו עדים באמצע הביאה וראוה שנתרצית לעבירה פטורה היא, וכן הפירוש **ואם בשדה ימצא האיש את הנערה**ובאו עדים באמצע הביאה והתרו בו בהא אמר קרא **ומת האיש, לבדו** מ״‎מ אם אנס או פתה שהרי נואף הוא והנערה אפי׳‎ אמרה להו לסהדי הניחו לו אמר קרא לא תעשה דבר אין לה חטא מות למה כי בשדה מצאה יחידה ויש לנו לומר צעקה הנערה בתחלת ביאה ואין מושיע לה דאינהו לא הוו תמן בשעת ביאה אבל השתא דאמרה הניחו לו היינו משום דיצרה אלבשה. ולפי פשוטו צעקה הנערה כמו ומלט את העיר בחכמתו שפירושו אילו התיעצו בו היה ממלט העיר בחכמתו אף כאן אילו צעקה לא היה אדם מושיעה והיתה יראה פן יהרגנה אם כן ספק הוא לן אם נתרצית אם לאו ומספק אין להרגה דספק נפשות להקל.
+**ואם בשדה** וגו׳‎ ואם תאמר מה חלוק יש בין עיר לשדה שחלק הכתוב ענינם בשתי פרשיות כאן וכאן דינם בסקילה, שיש פתחון לבעל דין לחלוק ולומר שלא צעקה ונתרצית דאי צעקה הוו שמעי לה דהא הוו תמן סהדי דכתיב ומת האיש ואין מיתה בלא עדים והתראה, אלא י״‎ל שיש חלוק בשדה מבעיר כיצד אם מצאה בעיר לעולם תדון בסקילה אם לא צעקה אבל אם צעקה בשדה אפילו באו עדים באמצע הביאה וראוה שנתרצית לעבירה פטורה היא, וכן הפירוש **ואם בשדה ימצא האיש את הנערה** ובאו עדים באמצע הביאה והתרו בו בהא אמר קרא **ומת האיש, לבדו** מ״‎מ אם אנס או פתה שהרי נואף הוא והנערה אפי׳‎ אמרה להו לסהדי הניחו לו אמר קרא לא תעשה דבר אין לה חטא מות למה כי בשדה מצאה יחידה ויש לנו לומר צעקה הנערה בתחלת ביאה ואין מושיע לה דאינהו לא הוו תמן בשעת ביאה אבל השתא דאמרה הניחו לו היינו משום דיצרה אלבשה. ולפי פשוטו צעקה הנערה כמו ומלט את העיר בחכמתו שפירושו אילו התיעצו בו היה ממלט העיר בחכמתו אף כאן אילו צעקה לא היה אדם מושיעה והיתה יראה פן יהרגנה אם כן ספק הוא לן אם נתרצית אם לאו ומספק אין להרגה דספק נפשות להקל.
 
 
 ואם בשדה וגו, if this rape had taken place on an field, far from civilization and help; you might argue that there is not much difference between rape in this paragraph and that in the previous paragraph, as the fact that the Torah decrees the death penalty for her attacker makes it is clear that witnesses must have been at hand, otherwise how could her attacker have been brought to justice? We have to answer that there is a basic difference between a rape that takes place in an open field, of a woman who walked there without a chaperone, and rape in a city where a woman feels safe in walking the streets alone, unaccompanied. If the victim did not raise her voice in the city when attacked, where the chances are great that her cries will be heard, we must interpret this as tacit consent on her part, hence the more severe type of the death penalty. If that woman was attacked while walking alone in the field, and she had raised her voice and by chance her rape had been observed by witnesses who had heard her cries, and the attacker had been caught then he is brought to justice; he would be brought to justice even if she had not cried out, as we give her credit for having been afraid that if she cried out her attacker would also kill her. She is therefore not considered as having consented to her violation. The Torah does not justify her tacit compliance, but even if she told the witnesses not to interfere, she is not executed, as her compliance is presumed to have been influenced by fear for her life. The Torah even excuses her behaviour if when the witnesses arrived the rape was in full progress and her libido had been aroused by her attacker. Whenever there exists doubt about the victim of a rape having consented tacitly, no court will punish her. [Public opinion might. Ed.]
@@ -58828,7 +58828,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:28:1)
 
 
-**כי ימצא איש נערה בתולה**סמכו כאן כדי לסמוך דין בתולות.
+**כי ימצא איש נערה בתולה** סמכו כאן כדי לסמוך דין בתולות.
 
 
 כי ימצא איש נער בתולה, “if a man finds a young girl who is a virgin, etc.;” this paragraph is added at this point as other laws concerning virgins preceded it.
@@ -58839,7 +58839,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/22:29:1)
 
 
-**לא יוכל שלחה**שותה בעציצו אפילו חגרת אפילו סומא.
+**לא יוכל שלחה** שותה בעציצו אפילו חגרת אפילו סומא.
 
 
 לא יוכל שלחה, “he is not permitted to divorce her;” (lit. he must continue to drink out of the vessel he has chosen) he cannot terminate this marriage even if she was blind or lame. (Talmud tractate Ketuvot folio 39)
@@ -58850,7 +58850,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:1:1)
 
 
-**לא יקח איש את אשת אביו**לא מיירי הכא באיסור אשת אב ולא בא ללמדנו שיש ממזר מחייבי כרת כגון מאשת אב וה״‎ה לשאר עריות שיש בהן כרת אלא קמייתא שבפרשת עריות שיש בהן כרת דספר ויקרא נקט. ובאנוסת אביו קמיירי מדסמיך ליה ונתן האיש השוכב וגו', לפיכך נסמכה כאן.
+**לא יקח איש את אשת אביו** לא מיירי הכא באיסור אשת אב ולא בא ללמדנו שיש ממזר מחייבי כרת כגון מאשת אב וה״‎ה לשאר עריות שיש בהן כרת אלא קמייתא שבפרשת עריות שיש בהן כרת דספר ויקרא נקט. ובאנוסת אביו קמיירי מדסמיך ליה ונתן האיש השוכב וגו', לפיכך נסמכה כאן.
 
 
 לא יקח איש את אשת אביו, “a man must not marry a woman who had been the wife of his father;” (even if she had only been raped by his father, and not legally married) This law does not come under the heading of a woman legally married to his father, as the offspring of such a marriage, i.e. the man the Torah speaks about here, would then be a bastard who cannot marry any Jewish woman. If he had done so he would be guilty of the karet penalty, and would forfeit his share in the afterlife. Here we speak of a woman who had been raped by his father, and this is why this verse follows the last verse of the last chapter which dealt with rape, when the penalty had been a financial one payable to the girl’s father. According to the opinion of rabbi Akiva, the karet penalty is sometimes also applicable to violation of commandments where this had not been spelled out. According to the other sages, our paragraph would have to speak of someone sleeping with his aunt while that aunt was awaiting completion of the process of completing the levirate marriage.
@@ -58861,7 +58861,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:1:2)
 
 
-**ולא יגלה כנף אביו**הוא כנף שראה אביו דוגמת ופרשת כנפיך על אמתך.
+**ולא יגלה כנף אביו** הוא כנף שראה אביו דוגמת ופרשת כנפיך על אמתך.
 
 
 ולא יגלה כנף אביו, “and neither is he to uncover his father’s robe.” According to the Talmud, tractate Yevamot, folio 49, what is meant here by the word כנף, is a robe which his father was in the habit of revealing, i.e. a woman with whom his father had indulged in extra marital relations. We find this word in a similar context in Ruth 3,9, where Ruth requests that Boaz, as her late husband’s redeemer become her partner in a levirate marriage.
@@ -58872,7 +58872,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:2:1)
 
 
-**לא יבא פצוע דכה**אחרי שאין מולידין למה ישאו נשים.
+**לא יבא פצוע דכה** אחרי שאין מולידין למה ישאו נשים.
 
 
 לא יבא פצוע דכה בקהל ה, someone with crushed private parts must not marry a Jewish woman. Seeing that such a person cannot sire children there is no point in his marrying a Jewish girl who will thus be prevented from becoming a mother.
@@ -58883,7 +58883,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:2:2)
 
 
-**וכרות שפכה**האבר נכרת שממנו ישפכו מימיו והזרע.
+**וכרות שפכה** האבר נכרת שממנו ישפכו מימיו והזרע.
 
 
 וכרות שפכה, “or maimed genitals;” this refers to a problem involving transmitting semen to the tip of the penis.
@@ -58894,7 +58894,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:3:1)
 
 
-**לא יבא ממזר**הואיל ונשרש בעבירה כמו כרת יפסל הוא וזרעו.
+**לא יבא ממזר** הואיל ונשרש בעבירה כמו כרת יפסל הוא וזרעו.
 
 
 לא יבא ממזר בקהל ה, “a bastard must not marry a Jewish woman;” seeing that he is a product of a union punishable by extinction of its seed, what point is there in such a male impregnating a Jewish woman with his seed?
@@ -58905,7 +58905,7 @@ She may have assumed that her parents had died during the fighting. (Ibn Ezra)
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:3:2)
 
 
-**ממזר**שנולד ממי שהוא זר אצל אמו.
+**ממזר** שנולד ממי שהוא זר אצל אמו.
 
 
 The definition of a mamzer from the root זר, alien, is someone whose mother was out of bounds to the male who had impregnated her.
@@ -58916,7 +58916,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:4:1)
 
 
-**לא יבא עמוני ומואבי**סמך פרשת ממזר לפרשת עמון ומואב לפי שפסולם פסול עולם.
+**לא יבא עמוני ומואבי** סמך פרשת ממזר לפרשת עמון ומואב לפי שפסולם פסול עולם.
 
 
 לא יבא עמוני ומואבי בקהל ה, “male members of the Ammonite or Moabite peoples must not marry Jewish women. This rule follows the rule about bastard because marriage with both is forbidden forever.
@@ -58927,7 +58927,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:5:1)
 
 
-**על דבר אשר לא קדמו אתכם**בחנם שהרי בדמים אין להחזיק להם טובה.
+**על דבר אשר לא קדמו אתכם** בחנם שהרי בדמים אין להחזיק להם טובה.
 
 
 על דבר אשר לא קדמו אתכם, “the reason why male members of the last named two nations may not marry Jewish women is that their forbears did not offer the Israelites who were coming out of Egypt either water to slake their thirst nor bread to still their hunger. If they had offered to sell their water or bread, there still would not have been any reason to be grateful to them for this, as they would have done so out of greed.
@@ -58938,7 +58938,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:7:1)
 
 
-**לא תדרש שלמם וטבתם**אם באת להלחם על עירם מורשה ומצווה אתה להשחית כל עץ מאכל שבה כמו שמצינו באלישע במלכים וכל עץ טוב תפילו ולא כבשאר אומות שנאמר בהם כי תקרב אל עיר להלחם עליה וקראת אליה לשלום וכי תצור וגו׳‎ לא תשחית את עצה.
+**לא תדרש שלמם וטבתם** אם באת להלחם על עירם מורשה ומצווה אתה להשחית כל עץ מאכל שבה כמו שמצינו באלישע במלכים וכל עץ טוב תפילו ולא כבשאר אומות שנאמר בהם כי תקרב אל עיר להלחם עליה וקראת אליה לשלום וכי תצור וגו׳‎ לא תשחית את עצה.
 
 
 לא תדרוש שלומם וטובתם, “do not seek their peace nor their prosperity.” If you will be engaged in war with them it is a duty for you to destroy their cities and property including any fruitbearing trees inside their territory. We find this spelled out by the prophet Elisha in Kings II 3,19 when the Israelites were ordered to attack Moav after the latter had ceased paying taxes to the Kingdom of Israel. This treatment of the Moabites is in direct contrast to other expansionary wars when felling fruit bearing trees is strictly forbidden. Neither were the Israelites at the time allowed to offer peace to the Ammonites or to the Moabites if they decided that they had no other option. (Compare Deuteronomy 20,10 and 19)
@@ -58949,7 +58949,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:8:1)
 
 
-**לא תתעב אדמי, מצרי**סמכו כאן לפי שאף הם בכלל לא יבא.
+**לא תתעב אדמי, מצרי** סמכו כאן לפי שאף הם בכלל לא יבא.
 
 
 לא תתעב אדומי ומצרי, “do not abhor an Edomite for he is your brother, nor an Egyptian for you were a stranger in his land” [in the days of Joseph when no other country was able to provide food and for many years thereafter until they became slaves. Ed.] This verse is written here as the members of these nations could not marry a Jew or Jewess until the third generation after their conversion.
@@ -58960,7 +58960,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:8:2)
 
 
-**[כי אחיך הוא**ובכ״‎א אינו חייב על גניבתו].
+**[כי אחיך הוא** ובכ״‎א אינו חייב על גניבתו].
 
 
 ###### Chizkuni, Deuteronomy 23:9:1
@@ -58968,7 +58968,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:9:1)
 
 
-**דור שלישי**לפי ששם פוסקת הקורבה כדכתיב ולמען תספר באזני בנך ובן בנך ואומר עליה לבניכם ספרו ובניכם לבניהם ובניהם לדור אחר.
+**דור שלישי** לפי ששם פוסקת הקורבה כדכתיב ולמען תספר באזני בנך ובן בנך ואומר עליה לבניכם ספרו ובניכם לבניהם ובניהם לדור אחר.
 
 
 דור שלישי, “the third generation;” at that point the relationship to the original Egyptians, (also generally speaking) is no longer considered as meaningful in the character development of the great-grandson. We know this from Exodus 10,2 where the Torah commands us to familiarise our children and grandchildren with what happened to us in Egypt.[Does the Torah not expect the third generation to relate to matters so long in the past, long before they were born, seriously? If so why were we commanded throughout our history never to forget what Amalek did to our forefathers 100 generations ago? The prophet extends this by one more generation (Yoel 1,3). Ed.].
@@ -58979,7 +58979,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:10:1)
 
 
-**כי תצא מחנה**נסמכה כאן מפני מלחמת מדין שהזכיר דבר בלעם.
+**כי תצא מחנה** נסמכה כאן מפני מלחמת מדין שהזכיר דבר בלעם.
 
 
 כי תצא מחנה, “when you go forth in camp, etc.;” this verse was written here as the punitive against Midian was mentioned which had been conducted on account of Bileam’s having caused the Israelites to be seduced into sinning and 24000 had died on account of that. There was a reference to this evil prophet in verse 6 of our chapter.
@@ -58990,7 +58990,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:11:1)
 
 
-**מקרה לילה**המ״‎ם משמוש כמו מ״‎ם משדה אחוזתו.
+**מקרה לילה** המ״‎ם משמוש כמו מ״‎ם משדה אחוזתו.
 
 
 מקרה לילה, “due to nocturnal emission of semen during the night;” the letter מ in the word מקרה here is a prefix not part of the word itself, just as it is in the word משדה in Leviticus 27,16: משדה אחוזתו, “part of his ancestral field.”
@@ -59001,7 +59001,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:13:1)
 
 
-**[ויד תהיה לך**מקום יהיה לך].
+**[ויד תהיה לך** מקום יהיה לך].
 
 
 ###### Chizkuni, Deuteronomy 23:14:1
@@ -59009,7 +59009,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:14:1)
 
 
-**ויתד תהיה לך על אזנך**לפי שהיוצאים למלחמה אינם אלא זכרים וכשהם נושאין את הארון עמהם אינם יכולים לעשות לו מחיצה כאילו הוא במקום מנוחתו אבל במדבר שכל ישראל היו שם אנשים ונשים וטף והיו לארון מחיצות לא הוצרכו בעלי קריין לצאת ממחנה ישראל ולא לירד מחוץ למחנה לצאת שמה חוץ אף כל אחד חופר ברשותו ומכסה.
+**ויתד תהיה לך על אזנך** לפי שהיוצאים למלחמה אינם אלא זכרים וכשהם נושאין את הארון עמהם אינם יכולים לעשות לו מחיצה כאילו הוא במקום מנוחתו אבל במדבר שכל ישראל היו שם אנשים ונשים וטף והיו לארון מחיצות לא הוצרכו בעלי קריין לצאת ממחנה ישראל ולא לירד מחוץ למחנה לצאת שמה חוץ אף כל אחד חופר ברשותו ומכסה.
 
 
 ויתד תהיה לך על אזנך, “you shall have a paddle amongst your weapons;” seeing that only men were going out to fight a war, and seeing that they had the Holy Ark with them when they went to war but were not able to build separating walls, which would have insulated the Ark from exposure to the ritually impure, the people who had nocturnal seminal emissions were required to leave the camp. But when the Israelites wandered for forty years in the desert, there were men, women and children in the camp. Therefore, separating walls were built to separate the Ark and the Tent of meeting from the camp. In the desert those who were ritually impure did not have to leave the camp of the Israelites (but only the camp of the Levites) because of the ever-present danger. In the army everyone had to dig his own hole outside the camp to bury his excrement and cover it, but during the forty years in the desert, everyone dug his own hole in his backyard within the camp of the Israelites.
@@ -59020,7 +59020,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:15:1)
 
 
-**מתהלך בקרב מחניך**הוא הארון שעשה משה שהיה יוצא עמהם למלחמה.
+**מתהלך בקרב מחניך** הוא הארון שעשה משה שהיה יוצא עמהם למלחמה.
 
 
 מתהלך בקרב מחנך, “Who walks in the midst of your camp;” the reference is to the Holy Ark which Moses had made in order for the people to have such an Ark to take with them when going out to war. (Rashi on Deut. 10,1)i
@@ -59031,7 +59031,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:16:1)
 
 
-**לא תסגיר עבד אל אדניו**נסמכה כאן לפי שמנהג הוא בלכתם למלחמה פעמים שיברח למחניהם עבד שאינו ישראל.
+**לא תסגיר עבד אל אדניו** נסמכה כאן לפי שמנהג הוא בלכתם למלחמה פעמים שיברח למחניהם עבד שאינו ישראל.
 
 
 לא תסגיר עבד אל אדניו, “do not hand over to his master a slave who had escaped from him.” This verse was inserted here as it was the habit during wartime that many slaves used the confusion reigning to escape from their masters. [They chose the land of Israel as a favourite destination, as they knew they would be treated there humanely. Ed.]
@@ -59042,7 +59042,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:17:1)
 
 
-**במקום אשר יבחר**במקום שפרנסתו יוצא.
+**במקום אשר יבחר** במקום שפרנסתו יוצא.
 
 
 במקום אשר יבחר, “in a place of his choice;” a place where he could find an opportunity to earn a livelihood.
@@ -59053,7 +59053,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:17:2)
 
 
-**לא תוננו**כמו שהזהיר בהונאת גר.
+**לא תוננו** כמו שהזהיר בהונאת גר.
 
 
 לא תוננו, “do not treat him unfairly.” The Torah bids us to treat him fairly, just as it had bidden us to treat all aliens fairly, escaped slaves or not.
@@ -59064,7 +59064,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:18:1)
 
 
-**לא תהיה קדשה**נסמכה כאן בעבור העבד שדבר למעלה.
+**לא תהיה קדשה** נסמכה כאן בעבור העבד שדבר למעלה.
 
 
 לא תהיה קדשה, “there must not be Jewish harlots;” the verse is appended here on account of the previous verse having dealt with escaped gentile slaves, many of whom might have been forced to be harlots.
@@ -59075,7 +59075,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:19:1)
 
 
-**לא תביא אתנן זונה**סמך זונה לקדשה, **אתנן**לשון מתנה שנתנו לה הזונים אחריה והאל״‎ף נוספת כמו אזרוע אסוך אתמול.
+**לא תביא אתנן זונה** סמך זונה לקדשה, **אתנן** לשון מתנה שנתנו לה הזונים אחריה והאל״‎ף נוספת כמו אזרוע אסוך אתמול.
 
 
 לא תביא אתנן זונה בית ה, “do not bring the payment received for practicing harlotry to the house of the Lord;” this verse is added here as the Torah just warned us not to tolerate Jewish harlots in our midst. The expression אתנן from the root נתן “to give,” means “gift.” It is an expression used exclusively in connection with payments made to harlots. The letter א at the beginning, which appears extraneous, is similar to the letter א in the word אזרוע in Jeremiah 32,21, instead of זרוע for “arm.” We also find such an apparently superfluous letter א in the word אתמול for “yesterday,” which appears more frequently meaning the same as תמול.
@@ -59086,7 +59086,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:20:1)
 
 
-**לא תשיך לאחיך**למעלה דבר בעני וגר וכאן באחיך ואפילו לעשיר. נסמכה כאן לפי שהזכיר עבד נכרי לומר לך אעפ״‎י שכתוב בו לא תוננו יש לך רשות לטול ממנו שכר הלואה.
+**לא תשיך לאחיך** למעלה דבר בעני וגר וכאן באחיך ואפילו לעשיר. נסמכה כאן לפי שהזכיר עבד נכרי לומר לך אעפ״‎י שכתוב בו לא תוננו יש לך רשות לטול ממנו שכר הלואה.
 
 
 לא תשיך לאחיך, “do not charge your brother interest on a loan.” (Brother=fellow Jew) In Leviticus 25,36 we read about this subject as applying to the poor even if he is a resident stranger. Here it is addressed only to fellow Jews, but includes wealthy Jews who are short of cash but not short of saleable assets. The reason that this verse appears here is that seeing we have been warned not to treat escaped gentile slaves unfairly, this does not include that we must extend loans to such people without charging interest.
@@ -59097,7 +59097,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:22:1)
 
 
-**כי תדר נדר**סמכו כאן לפי שהזכיר באתנן זונה לכל נדר.
+**כי תדר נדר** סמכו כאן לפי שהזכיר באתנן זונה לכל נדר.
 
 
 כי תדור נדר, “When you shall vow a vow, etc.” It is possible that this verse appears here as we read previously (verse 19) about a harlot not being allowed to fulfill a vow she had made to the Lord by using money earned from practicing her trade.
@@ -59108,7 +59108,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:22:2)
 
 
-**והיה בך חטא**עונש.
+**והיה בך חטא** עונש.
 
 
 והיה בך חטא, “and you would wind up having committed a punishable sin instead of a good deed.”
@@ -59119,7 +59119,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:24:1)
 
 
-**מצא שפתיך תשמר**מה שנדרת שלא לעשות **ועשית**מה שאמרת לעשות ובלבד שיהיה הדבר לשם ה׳‎ אלוקיך.
+**מצא שפתיך תשמר** מה שנדרת שלא לעשות **ועשית** מה שאמרת לעשות ובלבד שיהיה הדבר לשם ה׳‎ אלוקיך.
 
 
 מוצא שפתיך תשמור, “that which has come forth from your lips you should observe and do.” “Observe” what you have vowed not to do and “do” what you vowed to do but make sure that you do this for the sake of Heaven.
@@ -59130,7 +59130,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:24:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:24:2)
 
 
-**כאשר נדרת, נדבה**לא כפאתך שום בריה לנדור אלא מדעתך נדבת.
+**כאשר נדרת, נדבה** לא כפאתך שום בריה לנדור אלא מדעתך נדבת.
 
 
 כאשר נדרת, “as you have vowed, voluntarily.” No one forced you to make such a vow, so that not honouring it, or delay in honouring it is entirely your fault.
@@ -59141,7 +59141,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:25:1)
 
 
-**כי תבא בכרם רעך**נסמכה כאן לומר לך כי בשלך שייך נדר ובשל אחרים שייך לומר לא תקח.
+**כי תבא בכרם רעך** נסמכה כאן לומר לך כי בשלך שייך נדר ובשל אחרים שייך לומר לא תקח.
 
 
 כי תבא בכרם רעך, “when you came into your neighbour’s vineyard, etc.” The reason why this subject is discussed here is to contrast it with your having vowed something. When you make a vow it can only be concerning something that you own; when you enter your neighbour’s private property anything you remove comes under the heading of “taking.” (Ibn Ezra) [Ibn Ezra assumes that you have business in your neighbour’s vineyard, seeing you have been hired to help harvest the grapes. Ed.]
@@ -59152,7 +59152,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:25:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/23:25:2)
 
 
-**ואכלת ענבים כנפשך**בנפשו של פועל מה נפשך אם חסמת פטור אף פועל אם חסמת פטור. כל מצוה ומצוה בפני עצמו והסמיכות על פי דרשה כדאמר רב יוסף אפילו למאן דלא דריש סמוכין בכל התורה כולה במשנה תורה קא דריש. הזהיר עני שלא לגזול ענבים וחרמש בקמה ולקחת אשה והיתה לו, וגם לאחר ויצאה מרשותו, והלוקח אשה שישמח בה ולא יהא עשוק לצאת בצבא, וחבילת רחיים ורכב עושק, וגם גונב נפש, וכן בנגע צרעת שאם לא ישמרו משפטים תזיק את הקרובים, וכן לא תעשוק את העני בעבוטו. והשכיר, והבנים הקטנים שמתים בעון אביהם, והטיית משפט גר יתום ואלמנה, וחובל בגד אלמנה, ושכחת עומר בשדה של עני, וכן לא תעולל, וכן פן יוסיף ונקלה אחיך, וחסימת השור עושק שיגע ולא יאכל, והממאן ליבם דומה לעושק, והמחזקת במבושים עושקת, אבן ואבן איפה ואיפה עושק ממש, גם עמלק עשה עושק לישראל.
+**ואכלת ענבים כנפשך** בנפשו של פועל מה נפשך אם חסמת פטור אף פועל אם חסמת פטור. כל מצוה ומצוה בפני עצמו והסמיכות על פי דרשה כדאמר רב יוסף אפילו למאן דלא דריש סמוכין בכל התורה כולה במשנה תורה קא דריש. הזהיר עני שלא לגזול ענבים וחרמש בקמה ולקחת אשה והיתה לו, וגם לאחר ויצאה מרשותו, והלוקח אשה שישמח בה ולא יהא עשוק לצאת בצבא, וחבילת רחיים ורכב עושק, וגם גונב נפש, וכן בנגע צרעת שאם לא ישמרו משפטים תזיק את הקרובים, וכן לא תעשוק את העני בעבוטו. והשכיר, והבנים הקטנים שמתים בעון אביהם, והטיית משפט גר יתום ואלמנה, וחובל בגד אלמנה, ושכחת עומר בשדה של עני, וכן לא תעולל, וכן פן יוסיף ונקלה אחיך, וחסימת השור עושק שיגע ולא יאכל, והממאן ליבם דומה לעושק, והמחזקת במבושים עושקת, אבן ואבן איפה ואיפה עושק ממש, גם עמלק עשה עושק לישראל.
 
 
 ואכלת ענבים כנפשך ,“you may eat as many grapes as you desire;” provided the owner has not specifically forbidden you to do so. (Meiri) The sages disagree about the significance of the sequence in which the Torah’s laws have been written, i.e. if the order implies a legal linkage to what preceded it. According to Rabbi Joseph in the Talmud tractate Yevamot folio 4, the laws in the Book of Deuteronomy are an exception in that even the scholars who hold that elsewhere such a linkage does not exist, concerning such sequences in the Book of Deuteronomy they agree that the order in which these laws have been written are of some legal significance. He quotes as examples all the laws written in these chapters, including even the command to wipe out the memory of what Amalek did to the Israelites when they had come out of Egypt. (Deut.25,19)
@@ -59163,7 +59163,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:2:1)
 
 
-**והלכה והיתה לאיש אחר**אפילו לא היה לו לאחרון בה אלא הויה בעלמא שנתארסה לו לא יוכל בעלה הראשון לשוב ולקחתה שהרי כתיב **והיתה**אבל אם לאחר שגרשה זנתה מותר לבעלה לשוב לקחתה כדמוכח בסוטה פרק היה מביא ומה אני מקיים אשר הטמאה לרבות אשה המזנה תחת בעלה שאסורה לו.
+**והלכה והיתה לאיש אחר** אפילו לא היה לו לאחרון בה אלא הויה בעלמא שנתארסה לו לא יוכל בעלה הראשון לשוב ולקחתה שהרי כתיב **והיתה** אבל אם לאחר שגרשה זנתה מותר לבעלה לשוב לקחתה כדמוכח בסוטה פרק היה מביא ומה אני מקיים אשר הטמאה לרבות אשה המזנה תחת בעלה שאסורה לו.
 
 
 והלכה והיתה לאיש אחר, “and she goes and has become someone else’s wife;” the wording implies that even if she had only become betrothed to another man and had not yet consummated this bond, her former husband must on no account take her back as his wife. The sages derive this from the passive: והיתה, “she has become some other man’s.” If, after having been divorced, this woman had engaged in sexual relationships with another man without having a legal marriage with him, even if she had been paid as a harlot for such a relationship, her former husband is allowed to remarry her. If that woman had been divorced because she had been guilty of adultery, her husband cannot remarry her even if she had not remarried or had not been intimate with any other man.
@@ -59174,7 +59174,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:3:1)
 
 
-**[ושלחה מביתו**לשון שלוח].
+**[ושלחה מביתו** לשון שלוח].
 
 
 ###### Chizkuni, Deuteronomy 24:4:1
@@ -59182,7 +59182,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:4:1)
 
 
-**אחרי אשר הטמאה**בשכבת זרע של בועל.
+**אחרי אשר הטמאה** בשכבת זרע של בועל.
 
 
 אחרי אשר הטמאה, “she had been defiled.” This means that she had absorbed semen from her partner in sin.
@@ -59193,7 +59193,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:4:2)
 
 
-**הטמאה**המ״‎ם בקמץ.
+**הטמאה** המ״‎ם בקמץ.
 
 
 הטמאה , The letter מ in that word has the vowel kametz.
@@ -59204,7 +59204,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:5:1)
 
 
-**ולא יעבר עליו**קול כרוז לענשו ממון.
+**ולא יעבר עליו** קול כרוז לענשו ממון.
 
 
 ולא יעבור עליו, “and no summons to explain himself in the court applies to him;” he fill not be fined.
@@ -59215,7 +59215,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:5:2)
 
 
-**לכל דבר**הלמ״‎ד דלכל יתירה היא.
+**לכל דבר** הלמ״‎ד דלכל יתירה היא.
 
 
 לכל דבר, “concerning serving in the army in any capacity;” the letter ל at the beginning of the word לכל, is superfluous. (Ibn Ezra)
@@ -59226,7 +59226,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:5:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:5:3)
 
 
-**נקי יהיה לביתו**ההיא דפרשת שופטים מיירי בשאירס אשה ולא לקחה והלך למלחמה שהולך לביתו הואיל והיה עם אחיו במלחמה ואח״‎כ חזר אינה היא המדה שיהיה שהוי בביתו מכל דבר ואחיו יהיו בצרת פחד המלחמה דין הוא שיתקן דרכים להולכים במלחמה ויספיק להם מים ומזון אבל הכא מיירי כגון שארס אשה ולקחה בנשואין שלא יצא במלחמה ולא יתקן להם דרכים ולא יספיק להם מים ומזון ולהכי איצטרכי קראי לרבות ביתו וכרמו כעין אשתו.
+**נקי יהיה לביתו** ההיא דפרשת שופטים מיירי בשאירס אשה ולא לקחה והלך למלחמה שהולך לביתו הואיל והיה עם אחיו במלחמה ואח״‎כ חזר אינה היא המדה שיהיה שהוי בביתו מכל דבר ואחיו יהיו בצרת פחד המלחמה דין הוא שיתקן דרכים להולכים במלחמה ויספיק להם מים ומזון אבל הכא מיירי כגון שארס אשה ולקחה בנשואין שלא יצא במלחמה ולא יתקן להם דרכים ולא יספיק להם מים ומזון ולהכי איצטרכי קראי לרבות ביתו וכרמו כעין אשתו.
 
 
 נקי יהיה לביתו, this refers to the person discussed already in Deut: 20,6 i.e. someone whose bride was betrothed to him but the last stage in the marriage ceremonies, i.e. the chuppah, and the bride receiving her ring and a declaration by her groom that he married her and that the ring was the token of this, had not yet taken place. If he had reported for military duty, he is sent back home with orders to complete the marriage ceremonies. Once these have been completed, he is to devote the whole first year of his marriage to make life pleasant for his bride. We needed several extra words in the Torah to make clear that he is not subject to auxiliary duties not connected with actual service at the front where he would not be exposed to danger. For instance, he might have been required to repair damage to roads, etc., or to help with bringing food and drink to the soldiers serving at the front. The rules applying to this newly wed are identical to the rules applying to someone who had not yet moved into his new house, or had not yet harvested the fourth-year crop from his new vineyard.
@@ -59237,7 +59237,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:6:1)
 
 
-**לא יחבל רחים**חסר תיבה אחת והוא כאילו כתוב לא יחבול החובל ד״‎א אדסליק מיניה קאי אחר שנתן לו רשות להשאר בביתו יהא נזהר ש**לא יחבל רחים ורכב**של יוצאי צבא כי נפשם הוא חובל כי מה יעשו זולתם במלחמה.
+**לא יחבל רחים** חסר תיבה אחת והוא כאילו כתוב לא יחבול החובל ד״‎א אדסליק מיניה קאי אחר שנתן לו רשות להשאר בביתו יהא נזהר ש**לא יחבל רחים ורכב** של יוצאי צבא כי נפשם הוא חובל כי מה יעשו זולתם במלחמה.
 
 
 לא יחבול ריחים, “A creditor is not to take as a pledge for an overdue loan the upper millstone;” although the word: “creditor,” did not appear in this verse it is clear that the creditor is the subject in this legislation. An alternate interpretation: The verse addresses itself to the creditor, who normally is not even allowed into the house of the debtor, seeing that such pledges are taken by the court’s messenger in order to preserve the self respect of the debtor. In this instance, the creditor was allowed into the debtor’s house to look for a suitable pledge.
@@ -59248,7 +59248,7 @@ The definition of a mamzer from the root זר, alien, is someone whose mother wa
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:6:2)
 
 
-**רחים ורכב**לא זו ולא זו בלבד אלא כל דבר שהוא כלי אמנתו.
+**רחים ורכב** לא זו ולא זו בלבד אלא כל דבר שהוא כלי אמנתו.
 
 
 The Torah warns him not to take something which is essential for the debtor to earn his livelihood.
@@ -59259,7 +59259,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:6:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:6:3)
 
 
-**[לא יחבל רחים ורכב**שאסור למשכן את אשתו]. רחים אינם נכתבים אלא בלשון רבים דוגמא שמים מים חיים פנים מלקחים מעים **[כי נפש הוא חבל**חיי נפש].
+**[לא יחבל רחים ורכב** שאסור למשכן את אשתו]. רחים אינם נכתבים אלא בלשון רבים דוגמא שמים מים חיים פנים מלקחים מעים **[כי נפש הוא חבל** חיי נפש].
 
 
 ריחים, this is one of a number of words (nouns) that always appear in the plural mode; some others are: ,שמים מים, חיים, פנים, מלקחים, מעים. (Seeing that the lower millstone is anchored to the ground, only the upper one could serve as a pledge. Ed.)
@@ -59270,7 +59270,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:7:1)
 
 
-**כי ימצא איש גנב נפש**למה נאמר לפי שנאמר להלן וגונב איש וגו׳‎ שומע אני אפילו בן שמונה במשמע ת״‎ל מאחיו אינו חייב עד שיגנוב בן קיימא.
+**כי ימצא איש גנב נפש** למה נאמר לפי שנאמר להלן וגונב איש וגו׳‎ שומע אני אפילו בן שמונה במשמע ת״‎ל מאחיו אינו חייב עד שיגנוב בן קיימא.
 
 
 כי ימצא איש גונב נפש, “when a man is found having kidnapped a person, etc.;” why has this verse been repeated seeing that it has been written already in Exodus 21,16? (In Exodus nothing is mentioned about the nationality of the kidnapped person. Here the circumstances are defined more clearly, i.e. from among his brethren, i.e. excluding gentiles and even Edomites, i.e. descendants of Yitzchok who elsewhere were addressed even by Moses as “brother.”(Numbers 20,14). An alternate interpretation: Ed.) if we had only heard about the first verse dealing with this subject, I might have thought that even an eight day old baby is included in the legislation, i.e. if such a young baby had been kidnapped. (Sifri, as elaborated on by Malbim) The Torah in our verse therefore adds the word מאחיו, “from among his brethren,” meaning that a baby under 30 days old is not included, as we are not sure yet that he is healthy enough to grow up to be a man.
@@ -59281,7 +59281,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:7:2)
 
 
-**מאחיו מבני ישראל**הוסיף עוד מבני ישראל להוציא אדום שנקרא אח, עונש שמענו אזהרה מנין ת״‎ל לא תגנב.
+**מאחיו מבני ישראל** הוסיף עוד מבני ישראל להוציא אדום שנקרא אח, עונש שמענו אזהרה מנין ת״‎ל לא תגנב.
 
 
 מאחיו מבני ישראל, “from among his brethren the Children of Israel.” The words: מבני ישראל, are intended to exclude a Jew kidnapping an Edomite (even though Moses addressed the Edomites (who descended from Isaac) as “brothers”. (Numbers 20,14.) The death penalty does not apply in that case. Where do we find the verse in which kidnapping is forbidden as a crime? See Exodus 20,13 in the Ten Commandments, לא תגנוב, “do not steal!”
@@ -59292,7 +59292,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:8:1)
 
 
-**השמר בנגע הצרעת**שלא תהדר פני גדול לפטור מלשלחו חוץ לשלש מחנות שהרי זכור את אשר עשה ה׳‎ אלוקיך למרים שהיתה אחות למלך וכהן גדול ואעפ״‎כ נסגרה חוץ למחנה שבעת ימים.
+**השמר בנגע הצרעת** שלא תהדר פני גדול לפטור מלשלחו חוץ לשלש מחנות שהרי זכור את אשר עשה ה׳‎ אלוקיך למרים שהיתה אחות למלך וכהן גדול ואעפ״‎כ נסגרה חוץ למחנה שבעת ימים.
 
 
 השמר בנגע הצרעת, “be most careful with the plague known as tzoraat;” Do not give honor to someone who is great to exempt him from being sent outside of the three camps. Remember what Hashem, your God, did to Miriam, who was the sister of the king and the sister of the *Kohein Godol*, and even so was quarantined outside the camp for seven days.
@@ -59303,7 +59303,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:1)
 
 
-**כי תשה ברעך**כבר נאמרה מצוה זו אם כסף תלוה את עמי ונשנית כאן בשביל בחוץ תעמוד וגו׳‎ וללמד על בעל חוב שדינו בזבורית.
+**כי תשה ברעך** כבר נאמרה מצוה זו אם כסף תלוה את עמי ונשנית כאן בשביל בחוץ תעמוד וגו׳‎ וללמד על בעל חוב שדינו בזבורית.
 
 
 כי תשה ברעך, “when you lend your neighbour something;” what follows has also been written before in Exodus 22,24; the reason it has been repeated here is that Moses added the warning to the creditor that when requesting a pledge as security for this loan (which is overdue) he must not enter the home of the debtor; it also teaches that when the debtor is unable to repay the loan in cash and the debtor owns land of different qualities, the creditor may only demand repayment from the lowest grade of soil owned by the debtor.
@@ -59314,7 +59314,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:2)
 
 
-**משאת מאומה**לרבות שכר שכיר והקפת חנות.
+**משאת מאומה** לרבות שכר שכיר והקפת חנות.
 
 
 משאת מאומה, ”any kind of loan;” even the wages owed the debtor as day labourer, or his credit at the store where he buys his groceries. (Sifri)
@@ -59325,7 +59325,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:3)
 
 
-**משאת**אל״‎ף כתיב ולא קרי.
+**משאת** אל״‎ף כתיב ולא קרי.
 
 
 משאת, the letter א in this word is not heard when reading the Torah in public.
@@ -59336,7 +59336,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:10:4)
 
 
-**לא תבא אל ביתו**שמא יש בו דבר של צניעות.
+**לא תבא אל ביתו** שמא יש בו דבר של צניעות.
 
 
 לא תבא אל ביתו, “you, the creditor, must not enter his (the debtor’s) house when requesting the pledge or the payment. The reason may be that to preserve the sense of privacy, i.e. chastity of the people dwelling inside.
@@ -59347,7 +59347,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:11:1)
 
 
-**[בחוץ תעמד והאיש, יוציא**ע״‎י שליח בי״‎ד].
+**[בחוץ תעמד והאיש, יוציא** ע״‎י שליח בי״‎ד].
 
 
 ###### Chizkuni, Deuteronomy 24:11:2
@@ -59355,7 +59355,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:11:2)
 
 
-**יוציא אליך**מכאן לבעל חוב שדינו בזבורית שהרי דרכו של ב״‎ה להוציא פחות שבכלים.
+**יוציא אליך** מכאן לבעל חוב שדינו בזבורית שהרי דרכו של ב״‎ה להוציא פחות שבכלים.
 
 
 יוציא אליך “the debtor is to bring it to you while you are waiting outside.” From these words we learn that the debtor may bring inferior items as pledge, as unless forced, it is natural for him to tender his least valuable possession. (Talmud, tractate Gittin, folio 50)
@@ -59366,7 +59366,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:11:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:11:3)
 
 
-**העבוט החוצה**לאו דוקא דבר המטלטל דה״‎ה דמצי להעמידו על פחות שבקרקעותיו.
+**העבוט החוצה** לאו דוקא דבר המטלטל דה״‎ה דמצי להעמידו על פחות שבקרקעותיו.
 
 
 העבוט החוצה, “the pledge to the outside.” The pledge does not have to be something portable as suggested by these words.
@@ -59377,7 +59377,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:12:1)
 
 
-**ואם איש**לרבות עשיר אם כן למה נאמר **עני**לומר לך ממהר אני להפרע על ידי עני יותר מע״‎י עשיר.
+**ואם איש** לרבות עשיר אם כן למה נאמר **עני** לומר לך ממהר אני להפרע על ידי עני יותר מע״‎י עשיר.
 
 
 ואם איש עני הוא, “and if the debtor is a poor man;” what follows does not only apply to a poor man, but the Torah used this example as it applies mostly to poor people. The temptation of the creditor to take a pledge from the poor debtor before he will have nothing left to pledge, while he will wait for the rich debtor to repay the loan.
@@ -59388,7 +59388,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:13:1)
 
 
-**ולך תהיה צדקה**שמחזירו לו כל שלושים יום ואחר שלושים יום מוכרו בב״‎ד ואם יותיר יחזיר לו.
+**ולך תהיה צדקה** שמחזירו לו כל שלושים יום ואחר שלושים יום מוכרו בב״‎ד ואם יותיר יחזיר לו.
 
 
 ולך יהיה צדקה, ”and it shall be accounted as a righteous act for you;” if you restore the pledge to that debtor every evening or every morning. If after thirty days of your doing this the debtor still has not paid up, the court will sell it and give the proceeds to the creditor. If it was sold for more than what was owed, the surplus is given back to the debtor. (Talmud, tractate Baba Metzia, folio 114a).
@@ -59399,7 +59399,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:14:1)
 
 
-**לא תעשק שכיר**כבר נאמר בפרשת קדושים ואהדריה בשביל **או מגרך.**
+**לא תעשק שכיר** כבר נאמר בפרשת קדושים ואהדריה בשביל **או מגרך.**
 
 
 לא תעשוק שכיר, “do not oppress a hired hand.” This has also been written already in Leviticus 19,13, but has been repeated here to include the resident stranger.”
@@ -59410,7 +59410,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:15:1)
 
 
-**ביומו תתן שכרו**אחר גמר המלאכה אם הוא שכיר יום משלם לו כל הלילה ואם של לילה משלם לו כל היום וכן אמרו רבותינו שהרי כאן הוא אומר ולא תבוא עליו השמש ובמקום אחר הוא אומר לא תלין פעולת שכיר אתך עד בוקר.
+**ביומו תתן שכרו** אחר גמר המלאכה אם הוא שכיר יום משלם לו כל הלילה ואם של לילה משלם לו כל היום וכן אמרו רבותינו שהרי כאן הוא אומר ולא תבוא עליו השמש ובמקום אחר הוא אומר לא תלין פעולת שכיר אתך עד בוקר.
 
 
 ביומו תתן שכרו, “you are to pay him his wages on the day that he has worked.” The wages become due as soon as he has completed the required number of hours. If he was hired to perform his work during daylight hours, he must be paid no later than sunrise of the following day; if he was hired perform his work during the night , he must be paid no later than sunset of that day. This we have learned in the Talmud tractate Baba Metzia folio 111. This is based on the Torah writing here: ולא תבא עליו השמש כי עני הוא, “(on the same day you are to pay him;) before the sun sets.” We also have another verse spelling out that the night must not pass before the labourer receives his pay for the previous day’s work. (Leviticus 19,13)
@@ -59421,7 +59421,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:15:2)
 
 
-**כי עני הוא**אם הוא עני.
+**כי עני הוא** אם הוא עני.
 
 
 כי עני הוא. Especially if he is a poor person.
@@ -59432,7 +59432,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:15:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:15:3)
 
 
-**ואליו הוא נשא את נפשו**מתאוה את נפשו כמו אליך ה׳‎ נפשי אשא.
+**ואליו הוא נשא את נפשו** מתאוה את נפשו כמו אליך ה׳‎ נפשי אשא.
 
 
 ואליו הוא נושא את נפשו, “for he has depended on being paid on time with all his heart.” We find this expression used in the same sense in Psalms 25,1: אליך ה' נפשי אשא, “to You My Lord I hope with all my soul.”
@@ -59443,7 +59443,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:16:1)
 
 
-**ובנים לא יומתו על אבות**בב״‎ד, כדכתיב ואת בני המכים לא המית ככתוב בתורת משה, אבל הקב״‎ה פוקד עון אבות על בנים כשהם אוחזים מעשים רעים של אבותם.
+**ובנים לא יומתו על אבות** בב״‎ד, כדכתיב ואת בני המכים לא המית ככתוב בתורת משה, אבל הקב״‎ה פוקד עון אבות על בנים כשהם אוחזים מעשים רעים של אבותם.
 
 
 ובנים לא יומתו על אבות, “and children must not be executed for the sins of the fathers.” The Torah addresses itself to the courts. We have an example of such a dilemma facing a court, in Kings II 14,6. King Amazzia was tempted to execute the children of the assassins of his father, but the Bible compliments him for resisting this temptation by obeying the warning in our verse not to do so. While human courts are not permitted to do this, the Lord, Who knows what is in our minds at all times, is permitted to do so as when He does so, He does so because it is in the best interest of those who are treated thus. (Compare Exodus 20,5) Basically, whenever G-d does so, He had waited for generations for the new generations to become better than their fathers and grandfathers. None of these children and grandchildren would ever have been born if G-d had punished their sinful parents and grandparents, instead of extending His mercy for two more generations. They are therefore being punished for their own sins, not for the sins of their parents. (Talmud, tractate Sanhedrin 27.)
@@ -59454,7 +59454,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:17:1)
 
 
-**ולא תחבל בגד אלמנה**אפילו עשירה ואפילו להחזיר לה לפי שהיא יחידה פן יבא הדבר לידי עבירה.
+**ולא תחבל בגד אלמנה** אפילו עשירה ואפילו להחזיר לה לפי שהיא יחידה פן יבא הדבר לידי עבירה.
 
 
 ולא תחבול בגד אלמנה, “and you are not to take (as a pledge for an overdue loan) the garment of a widow.” You may not even take the garment of a wealthy widow as a pledge, even if you give it back to her, for she is single and this may lead to sexual impropriety.
@@ -59465,7 +59465,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:18:1)
 
 
-**וזכרת כי עבד היית**כשתזכור בעצמך שהיית עבד כבר וצריך לאחרים תרחם על גר יתום ואלמנה ולא תטה משפט.
+**וזכרת כי עבד היית** כשתזכור בעצמך שהיית עבד כבר וצריך לאחרים תרחם על גר יתום ואלמנה ולא תטה משפט.
 
 
 וזכרת כי עבד היית, “you shall remember that you used to be a slave in Egypt.” The Lord liberated you from that sorry state by having mercy on you. You should have learned from this to have mercy on your less fortunate neighbours. Do not ever exploit their misfortune by treating them unfairly.
@@ -59476,7 +59476,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:19:1)
 
 
-**לגר ליתום ולאלמנה יהיה למען יברכך**ולא תהיה חסר בכך כלום.
+**לגר ליתום ולאלמנה יהיה למען יברכך** ולא תהיה חסר בכך כלום.
 
 
 לגר, ליתום, ולאלמנה יהיה, למען יברכך ה, “(these sheaves the owner appears to have forgotten) are rightfully the stranger’s, the orphan’s and the widow’s, in order that the Lord will bless you (also in the future).” You will not be deprived of anything by not going back to pick up what you left behind by mistake.
@@ -59487,7 +59487,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:20:1)
 
 
-**לא תפאר**לשון פארות.
+**לא תפאר** לשון פארות.
 
 
 לא תפאר, “do not go over the boughs again,” (to look for something you had not noticed the first time.) (According to Ibn Ezra, we find the word פארות in Ezekiel 17,6: where it means “branches pointing upwards” which would eventually bear fruit. [If so, our verse would instruct the owner of the orchard not to harvest every last branch so that in the next year the tree would have difficulty in regenerating itself. Ed.]
@@ -59498,7 +59498,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:20:2)
 
 
-**[לא תפאר**ענינו לקיחת הפאר, ההפך מפארך חבוש התקן הפאר].
+**[לא תפאר** ענינו לקיחת הפאר, ההפך מפארך חבוש התקן הפאר].
 
 
 ###### Chizkuni, Deuteronomy 24:21:1
@@ -59506,7 +59506,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:21:1)
 
 
-**כי תבצר כרמך**חז״‎ק, זה קשה אמאי שנאו. וא״‎ת שנאו בשביל **אחריך**הא ליתא דהא קים לן אפי׳‎ לפניו מוזהר על עוללות.
+**כי תבצר כרמך** חז״‎ק, זה קשה אמאי שנאו. וא״‎ת שנאו בשביל **אחריך** הא ליתא דהא קים לן אפי׳‎ לפניו מוזהר על עוללות.
 
 
 כי תבצור כרמך, “when you gather the grapes of your vineyard, etc.;” why did this verse have to be written, seeing that we have a similar verse already in Leviticus 19,10? If you were to say that the word אחריך, “after you,” is new here, i.e. that the prohibition applies only to grapes the farmer has left behind him, this is not so, as we have learned in the Mishnah in Peah 7,4 that these types of grapes known as ollelot, prematurely fallen grapes, may not be picked up by the farmer even if they are in front of him.
@@ -59517,7 +59517,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/24:21:2)
 
 
-**לא תעולל**פרש״‎י איזו היא עוללות כל שאין לה לא כתף ולא נטף כו׳‎ כתף פסיגין זה על גב זה פי׳‎ כמין אשכלות קטנות יוצאות מצדיה וזו יחידה שאין לה כתפות חוברות לה ואין נמצאות רק מעט, נטף אלו התלויות בשדרה ויורדות פירוש שהגרגרים רצופים ונוטפים למטה ושל זו מפוזרים ואינם תכופים זה לזה.
+**לא תעולל** פרש״‎י איזו היא עוללות כל שאין לה לא כתף ולא נטף כו׳‎ כתף פסיגין זה על גב זה פי׳‎ כמין אשכלות קטנות יוצאות מצדיה וזו יחידה שאין לה כתפות חוברות לה ואין נמצאות רק מעט, נטף אלו התלויות בשדרה ויורדות פירוש שהגרגרים רצופים ונוטפים למטה ושל זו מפוזרים ואינם תכופים זה לזה.
 
 
 עוללות, Rashi explains that grapes known as ollelot have no shoulder and are not shaped like drops. [The Talmud goes into greater detail, explaining which kind of grapes the farmer must not keep for himself. Ed.]
@@ -59528,7 +59528,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:1:1)
 
 
-**[והצדיקו את הצדיק**אלו בעלי דינים].
+**[והצדיקו את הצדיק** אלו בעלי דינים].
 
 
 ###### Chizkuni, Deuteronomy 25:2:1
@@ -59536,7 +59536,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:2:1)
 
 
-**בן הכות**בן מלקות כמו בן מות ו**בן**זה כמו יהושע בן נון אגור בן יקה.
+**בן הכות** בן מלקות כמו בן מות ו**בן** זה כמו יהושע בן נון אגור בן יקה.
 
 
 בן הכות, “deserves to be punished by physical lashes;” the expression is similar to בן מות, “deserving of the death penalty,” the word בן here with the vowel chirik under the latter ב, is similar to the one in the name of Joshua, i.e. יהושע בן נון, “Joshua, son of Nun,” or אגור בן יקה, in Proverbs 30,1.
@@ -59547,7 +59547,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:2:2)
 
 
-**והכהו לפניו**לשופט קאי וכן אמרו רבותינו.
+**והכהו לפניו** לשופט קאי וכן אמרו רבותינו.
 
 
 והכהו לפניו, “and he has to strike him in his presence.” The man carrying out the court’s judgment must do so in the presence of the judge who had convicted the sinner. (Compare Talmud, tractate Makkot folio 22.)
@@ -59558,7 +59558,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:2:3)
 
 
-**כדי רשעתו**לפי רשעתו שהרשע יכנו מכות גדולות או קטנות וכולן במספר הקצוב.
+**כדי רשעתו** לפי רשעתו שהרשע יכנו מכות גדולות או קטנות וכולן במספר הקצוב.
 
 
 כדי רשעתו, “according to the measure of his wickedness.” This sounds somewhat indefinite, as if the judge could impose different penalties of lashes for different sins. The conclusion of the Talmud is that under no circumstances must the number 39 be exceeded. Possibly, the degree of force used to apply the lashes varies with different sins.
@@ -59569,7 +59569,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:3:1)
 
 
-**ארבעים**בשביל שעבר על התורה שנתנה לארבעים יום וילקה ארבעים ויצא מידי ענשו.
+**ארבעים** בשביל שעבר על התורה שנתנה לארבעים יום וילקה ארבעים ויצא מידי ענשו.
 
 
 ארבעים, “forty;” the number 40 is symbolic of the forty days Moses spent on Mount Sinai when he received the Torah, so that it takes forty lashes to cleanse the sinner of the guilt he had accumulated by having deliberately violated a negative commandment by committing an act which must be interpreted as rebellious. (Tanchuma Bamidbar section 23.)
@@ -59580,7 +59580,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:3:2)
 
 
-**יכנו**ולא על כסותו והיכן הוא לוקה בין כתפיו.
+**יכנו** ולא על כסותו והיכן הוא לוקה בין כתפיו.
 
 
 יכנו, “he will beat him;” on his body, not on the garment or garments he is wearing. The part of the body where these lashes are to be applied is between the shoulders of the sinner.
@@ -59591,7 +59591,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:3:3)
 
 
-**לא יסיף**והלא כבר נאמר לא תוסיפו על הדבר ולא תגרעו ממנו אם כן למה חזר ואמר **לא יסיף**לומר לך שאין חכמים רשאים להוסיף אבל לגרוע הרשות בידם ולפיכך העמיד הכתוב הענין במכות הראויות להשתלש.
+**לא יסיף** והלא כבר נאמר לא תוסיפו על הדבר ולא תגרעו ממנו אם כן למה חזר ואמר **לא יסיף** לומר לך שאין חכמים רשאים להוסיף אבל לגרוע הרשות בידם ולפיכך העמיד הכתוב הענין במכות הראויות להשתלש.
 
 
 לא יוסיף, “he must not exceed this number;” why was this repeated seeing that we read it already in Deuteronomy 4,2, where it appeared as a general rule? According to the Rabbis, it means that whereas the sages do not have the right to increase this mode of punishment, they may impose fewer lashes, such as when the health of the sinner is fragile, and similar considerations. This is also why the Rabbis divided the areas of the body to which these lashes are to be applied, to shoulder, chest, and the upper back where it joins the shoulder.
@@ -59602,7 +59602,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:4:1)
 
 
-**לא תחסם שור**פרש״‎י להוציא את האדם כלומר לפוטרו מן הלאו אם חסמו דאין אתה מוזהר עליו וא״‎ת תיפוק ליה מואכלת ענבים כנפשך שבעך דאינו לוקה בחסימת אדם כדאמרינן מה נפשך אם חסמת פטור וכו׳‎ אלא י״‎ל דתרוייהו צריכי דאי כתב רחמנא כנפשך ולא כתב שור ה״‎א פטור מתשלומים שהרי בבהמה איכא תשלומים כדתניא החוסם פי פרה ודש בה משלם ד׳‎ קבין לפרה כו׳‎ אבל חוסם אדם פטור מתשלומים הא למיפטריה מלאו המחייבו מלקות לא מפטרינן ליה כתב רחמנא שור להוציא את האדם לפוטרו מן הלאו ואי כתיב רחמנא שור ולא כתב כנפשך לא פטרינן ליה מתשלומים אלא ממלקות לכך כתיבי תרוייהו כנפשך ושור בדישו. פרש״‎י למה נאמר דיש וכו׳‎ אף כל כיוצא בו, כלומר שאין לך רשות לחסום לא שור ולא אדם בדישו בכיוצא בו יצא החולב והמגבן כו׳‎ כלומר שאין הפועל אוכל בהם. ע״‎א למה נאמר די״‎ל לך מה דיש מיוחד דבר שלא נגמרה מלאכתו וגידולו מן הארץ אף כל כיוצא בו שגדולו מן הארץ ולא נגמרה מלאכתו אינו יכול לחסום שורו בשעת מלאכתו ונקיש חוסם לנחסם מה נחסם דהיינו שור מותר לאכול בשעת דישו בדבר שגידולו מן הארץ ולא נגמרה מלאכתו אף דוגמא דחוסם דהיינו אדם מותר לאכול בשעת מלאכה בדבר שגדולו מן הארץ ולא נגמרה מלאכתו למעשר יצא החולב והמגבן וכו׳‎ שאין הפועל אוכל מהם אפילו בשעת מלאכה.
+**לא תחסם שור** פרש״‎י להוציא את האדם כלומר לפוטרו מן הלאו אם חסמו דאין אתה מוזהר עליו וא״‎ת תיפוק ליה מואכלת ענבים כנפשך שבעך דאינו לוקה בחסימת אדם כדאמרינן מה נפשך אם חסמת פטור וכו׳‎ אלא י״‎ל דתרוייהו צריכי דאי כתב רחמנא כנפשך ולא כתב שור ה״‎א פטור מתשלומים שהרי בבהמה איכא תשלומים כדתניא החוסם פי פרה ודש בה משלם ד׳‎ קבין לפרה כו׳‎ אבל חוסם אדם פטור מתשלומים הא למיפטריה מלאו המחייבו מלקות לא מפטרינן ליה כתב רחמנא שור להוציא את האדם לפוטרו מן הלאו ואי כתיב רחמנא שור ולא כתב כנפשך לא פטרינן ליה מתשלומים אלא ממלקות לכך כתיבי תרוייהו כנפשך ושור בדישו. פרש״‎י למה נאמר דיש וכו׳‎ אף כל כיוצא בו, כלומר שאין לך רשות לחסום לא שור ולא אדם בדישו בכיוצא בו יצא החולב והמגבן כו׳‎ כלומר שאין הפועל אוכל בהם. ע״‎א למה נאמר די״‎ל לך מה דיש מיוחד דבר שלא נגמרה מלאכתו וגידולו מן הארץ אף כל כיוצא בו שגדולו מן הארץ ולא נגמרה מלאכתו אינו יכול לחסום שורו בשעת מלאכתו ונקיש חוסם לנחסם מה נחסם דהיינו שור מותר לאכול בשעת דישו בדבר שגידולו מן הארץ ולא נגמרה מלאכתו אף דוגמא דחוסם דהיינו אדם מותר לאכול בשעת מלאכה בדבר שגדולו מן הארץ ולא נגמרה מלאכתו למעשר יצא החולב והמגבן וכו׳‎ שאין הפועל אוכל מהם אפילו בשעת מלאכה.
 
 
 לא תחסום שור בדשו, “do not muzzle the ox while it is engaged in treading corn.” Rashi claims that this wording is meant to exclude human beings. You may muzzle the mouth of a human being under such circumstances {Sifri) If you were to argue that seeing that the Torah permitted human labourers engaged in assisting the owner in harvesting his vineyard, the Torah had made it plain that while so engaged the labourer could eat to his heart’s content, (Deut.23,25) the Rabbis stated that if the owner of the vineyard had muzzled his labourer to prevent him from eating any of his grapes, he does not have to compensate him for this financially, it is plain that our verse applies only to animals? [The Talmud, tractate Baba Metzia folio 91, states that if a farmer had violated this commandment and muzzled his ox while it was threshing, he is assessed a certain amount of monetary fine depending on the size of the animal involved, i.e. more for an ox than for a donkey, since the former eats more. The Torah does not excuse a human being from a trespass involving the penalty of 39 lashes, however. Had the Torah not written both the verse in Deut 23,25, and our verse here, I would have thought that the Torah excuses the employer of a human being only from the penalty of being subjected to lashes, but not from the financial compensation due for being denied his rights. Therefore the Torah wrote both verses to make sure that we understand that only animals are subject to this legislation and the penalty for violating it. The critical words are respectively: כנפשך “according to your heart’s desire,” and: בדשו, “while engaged in threshing.”According to Rash,i we must question why the Torah writes: בדשו, ”when he is busy threshing;” surely the rule of not muzzling someone’s mouth applies also before the ox had started to thresh, otherwise nobody would bother to observe this commandment! Besides, why was the ox singled out as an example for this commandment, surely it applies to other animals engaged in performing work with food also? The example of the ox was chosen as it is the animal that is used for such tasks more than any other. The law applies, of course, also to other animals that can be used to do threshing, It does not apply to human beings, even if these were used for threshing corn, as this is not a normal occupation for which human beings are used. The word בדשו is chosen as it applies to an activity that is as yet not completed, you may not use the product until other commandments have been fulfilled, such as tithing, setting aside challah. But it applies to activities preparing nature’s products to serve man as food, working with dough, etc. These are products that are not yet even “owned” in the full sense of the word by the farmer himself until he has given the appropriate portions to the priests, the Levites, the poor, the orphans and the widows. Anyone engaged in such a process must not be denied partaking of the product while working with it. The exception is: milking cows and making cheese. [no part of those need to be shared with the poor or the priests. Ed.]
@@ -59613,7 +59613,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:1)
 
 
-**כי ישבו אחים**פרט לאחים מן האם דגמרינן גז״‎ש מאחים משנים עשר עבדיך אחים אנחנו.
+**כי ישבו אחים** פרט לאחים מן האם דגמרינן גז״‎ש מאחים משנים עשר עבדיך אחים אנחנו.
 
 
 כי ישבו אחים יחדו ,“when brothers live together, etc.” the word: [“together” here is not to be understood in terms of space but in terms of time, i.e. both are alive at the same time. They share time on earth. In addition,] only brothers who share the same father are referred to in the legislation about to be revealed here. [We are familiar with the basic principle about the levirate marriage from Tamar and the sons of Yehudah in Genesis chapter 38, long before the Torah was given to the Jewish people. Ed.] That there are distinctions between brothers from the father and brothers from the mother, we know from when Joseph’s brothers on their arrival in Egypt described themselves by saying that they were all the sons of one father. (Genesis 42,11)
@@ -59624,7 +59624,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:2)
 
 
-**ומת אחד מהם**האל״‎ף בפת״‎ח.
+**ומת אחד מהם** האל״‎ף בפת״‎ח.
 
 
 ומת אחד מהם, “and one of them died;” the letter א, has the vowel patach;
@@ -59635,7 +59635,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:3)
 
 
-**יבמה יבא עליה**מצוה לפי שהיתה בכלל היתר ונאסרה וחזרה להתרה יכול תחזור להתרה הראשון ת״‎ל יבמה יבא עליה מצוה, כיוצא בו מצות תאכלו וגו׳‎ כמו שפירשתי בפ׳‎ צו.
+**יבמה יבא עליה** מצוה לפי שהיתה בכלל היתר ונאסרה וחזרה להתרה יכול תחזור להתרה הראשון ת״‎ל יבמה יבא עליה מצוה, כיוצא בו מצות תאכלו וגו׳‎ כמו שפירשתי בפ׳‎ צו.
 
 
 יבמה בא עליה ולקחה, “her husband’s brother shall go into her and take her as a wife;” this is a positive commandment, whereas previously this woman had been out of bounds for him as a possible wife, now she is not only permitted, but it is considered a good deed to marry her. This is the preferable solution to this widow’s problem, although the Torah offers an alternate solution, also. This is indicated by the fact that the widow has not returned to her previous status before she had become married to her deceased husband, i.e. free to marry other men. Our author refers the reader to his commentary on Leviticus 6,9 where he compared the situation to the words .
@@ -59646,7 +59646,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:5:4)
 
 
-**ויבמה**מתבות שיש בה שני פנים בפרושם זה למפרע מזה כעין דשן לדשנו וכיוצא בהם פירוש יעביר ויסיר היבום ותהיה אשתו.
+**ויבמה** מתבות שיש בה שני פנים בפרושם זה למפרע מזה כעין דשן לדשנו וכיוצא בהם פירוש יעביר ויסיר היבום ותהיה אשתו.
 
 
 ויבמה, “and he will perform the ritual of the levirate marriage with her.” This is one of the words which allows for two ways to interpret them. It is similar to Exodus 27,3, לדשנו, and other similar words. The meaning of the expression: ויבמה, therefore is: ”the period of suspended status of potential levirate marriage will come to an end” and “he will make her his wife” in the full sense of the word.
@@ -59657,7 +59657,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:1)
 
 
-**[ועלתה**גבי דין שייך לשון עליה].
+**[ועלתה** גבי דין שייך לשון עליה].
 
 
 ###### Chizkuni, Deuteronomy 25:7:2
@@ -59665,7 +59665,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:2)
 
 
-**ועלתה יבמתו השערה**היבמה הולכת אחר היבם.
+**ועלתה יבמתו השערה** היבמה הולכת אחר היבם.
 
 
 ועלתה יבמתו השערה, “his deceased brother’s widow will proceed to the gate” (where the elders are in session) she will be walking behind her brother in law.
@@ -59676,7 +59676,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:3)
 
 
-**השערה**מצוה בב״‎ד שיהא בגבהה של עיר ושיהא בזקנים.
+**השערה** מצוה בב״‎ד שיהא בגבהה של עיר ושיהא בזקנים.
 
 
 השערה, it is a rule that the place where the elders are holding their deliberations is on an elevation relative to the rest of the town’s streets. (Sifri)
@@ -59687,7 +59687,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:7:4)
 
 
-**להקים לאחיו שם בישראל**ולא בגרים מכאן אמרו שני אחים גרים שהיתה הורתן שלא בקדושה ולידתן בקדושה פטורין מן החליצה ומן היבום.
+**להקים לאחיו שם בישראל** ולא בגרים מכאן אמרו שני אחים גרים שהיתה הורתן שלא בקדושה ולידתן בקדושה פטורין מן החליצה ומן היבום.
 
 
 להקים לאחיו שם בישראל, “he refuses to establish a name for his deceased brother in Israel.” The addition of the word: בישראל “in Israel,” prompted the sages to declare that the levirate marriage legislation does not apply to the two brothers who were conceived before their parents converted, but who were born after their parent’s conversion so that they were Jews from birth. (Sifri) Nevertheless, the ritual described here would not be necessary for the widow of such a husband and she is free to marry any Jewish man of her choice.
@@ -59698,7 +59698,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:8:1)
 
 
-**ועמד**דבריו בעמידה כדי שישמעוהו הזקנים.
+**ועמד** דבריו בעמידה כדי שישמעוהו הזקנים.
 
 
 ועמד, “and her brother-in-law is required to stand up;” he is required to do this in order that all the elders present can hear his refusal clearly;
@@ -59709,7 +59709,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:1)
 
 
-**וחלצה נעלו**משל עור כדכתיב ואנעלך תחש וברגל ימין דילפינן רגל רגל ממצורע.
+**וחלצה נעלו** משל עור כדכתיב ואנעלך תחש וברגל ימין דילפינן רגל רגל ממצורע.
 
 
 וחלצה נעלו, “she will loosen his shoe;” this shoe must be made from leather, as we know from Ezekiel 16,10: ואנעלך תחש, “and I shod you in Tachash leather. [The skins of the animal from which this leather was made was used as the upper layer of the coverings of the Tabernacle, Exodus 26,14. Ed] This procedure has to be performed on the right foot of the brother-in-law, seeing that whenever the word רגל, foot or leg, is used without any other adjective, the right foot is meant. (Talmud tractate Yevamot folio 104)
@@ -59720,7 +59720,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:2)
 
 
-**וחלצה נעלו**לפי פשוטו להקנות לו ירושת אחיו המת כמו שמצינו בבועז לקיים כל דבר שלף איש נעלו ונתן לרעהו ולתשובת המינים וחלצה נעלו פירוש אם תחפוץ ליבמי אעבוד אותך כשפחה לאדוניה והוא ישיב לה לא חפצתי לקחתה.
+**וחלצה נעלו** לפי פשוטו להקנות לו ירושת אחיו המת כמו שמצינו בבועז לקיים כל דבר שלף איש נעלו ונתן לרעהו ולתשובת המינים וחלצה נעלו פירוש אם תחפוץ ליבמי אעבוד אותך כשפחה לאדוניה והוא ישיב לה לא חפצתי לקחתה.
 
 
 וחלצה נעלו, according to the plain meaning of the text this procedure enables her to become the heir of her deceased husband, as her brother-in-law who would normally inherit his estate had refused to “inherit” the whole estate, i.e. his widow also. The best known example in the Bible of the procedure is the story of Ruth and Boaz, in Ruth chapter 4. In answer to the heretics criticising this procedure as demeaning for women, this procedure may be understood as follows: “if you wish to perform your duty to marry me, I will serve you like a maid serves her master.” ...
@@ -59731,7 +59731,7 @@ The Torah warns him not to take something which is essential for the debtor to e
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:3)
 
 
-**וירקה בפניו**כדי לבזותו על אשר מאס בה לומר שמאחר שאינך חפץ בי אינני חוששת בך אלא כרוק הזה.
+**וירקה בפניו** כדי לבזותו על אשר מאס בה לומר שמאחר שאינך חפץ בי אינני חוששת בך אלא כרוק הזה.
 
 
 When he replies that he is not willing to do so, she will spit out in front of him to signal that she thinks his refusal by rejecting her is disgusting. She hints by her action that as of now she considers him as not worth any more than the spittle she has ejected from her mouth.
@@ -59742,7 +59742,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:9:4)
 
 
-**וענתה ואמרה**כדי לבזותו ולישב דעתו.
+**וענתה ואמרה** כדי לבזותו ולישב דעתו.
 
 
 וענתה ואמרה, she will reply and say: she does this in order 1) to shame her brotherinlaw, and b) to put her mind at rest.
@@ -59753,7 +59753,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:11:1)
 
 
-**אשת האחד**ולא אשת שליח ב״‎ד.
+**אשת האחד** ולא אשת שליח ב״‎ד.
 
 
 אשת האחד, “the wife of the one,” (of the two men fighting one another) as opposed to the wife of the messenger from the court. (According to the Sifri, the altercation may have been the result of one of the men having been convicted of receiving 39 lashes, and the wife attacks the messenger from the court who was supposed to carry out the sentence.) The text wants to make plain that this is not the scenario here.
@@ -59764,7 +59764,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:11:2)
 
 
-**והחזיקה במבשיו**אין לי אלא **במבושיו**מנין לרבות כל דבר שיש בו סכנה תלמוד לומר **והחזיקה**מכל מקום.
+**והחזיקה במבשיו** אין לי אלא **במבושיו** מנין לרבות כל דבר שיש בו סכנה תלמוד לומר **והחזיקה** מכל מקום.
 
 
 והחזיקה במבושיו, “and she takes hold of his private parts;” seeing that the Torah singles out the man’s private parts I might have thought that the woman will be punished only for the fact that she chose to attack those parts; in order to show that this was only one example, but the same applies to other parts of the body, the word והחזיקה, “she takes a firm hold,” has been added.
@@ -59775,7 +59775,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:12:1)
 
 
-**וקצתה את כפה**פרט לאשת שליח ב״‎ד שאם החזיקה במבושיו של אותו המתקוטט עם בעלה כשהוא בא להכריחו מכח שליחות ב״‎ד שהיא פטורה.
+**וקצתה את כפה** פרט לאשת שליח ב״‎ד שאם החזיקה במבושיו של אותו המתקוטט עם בעלה כשהוא בא להכריחו מכח שליחות ב״‎ד שהיא פטורה.
 
 
 וקצותה את כפה, “you shall cut off her hand;” this penalty excludes the wife of the court messenger who had been sent to beat a condemned person. If this person attacks her husband (the court messenger) and she defends him by taking hold of that person’s private parts, she will not be convicted. (Talmud tractate Baba Kamma folio 28) [After looking up the folio quoted in the Talmud, I have come to the conclusion that the point that the Talmud is making there is that if an authorised messenger from the court is attacked and forced to defend himself, he will not be held culpable even if he had attacked the other party by hurting his private parts when he had no other option. Ed.]
@@ -59786,7 +59786,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:13:1)
 
 
-**גדולה וקטנה**פרש״‎י גדולה שמכחשת את הקטנה כלומר לא יהיה לך שני משקלות האחד מחמשה רביעי הליטרא והשני משלשה רביעים אע״‎פ שהם ב׳‎ ליטרות ישרות כשהן בבת אחת לפי שהלב יודע שכוונתו ליטול בגדולה ולהחזיר בקטנה היינו גדולה שמכחשת את הקטנה שמחסרת אותה רביע אחד.
+**גדולה וקטנה** פרש״‎י גדולה שמכחשת את הקטנה כלומר לא יהיה לך שני משקלות האחד מחמשה רביעי הליטרא והשני משלשה רביעים אע״‎פ שהם ב׳‎ ליטרות ישרות כשהן בבת אחת לפי שהלב יודע שכוונתו ליטול בגדולה ולהחזיר בקטנה היינו גדולה שמכחשת את הקטנה שמחסרת אותה רביע אחד.
 
 
 גדולה וקטנה, “large or small.” Rashi comments here that the Torah speaks of two stones used as weights, both having the same markings. The deception practiced by this is that when selling, the merchant uses the smaller stone when weighing the goods for his customer, whereas when he is buying he is using the larger stone when weighing what is due to him. When the Torah writes that we are not to have two weights, the meaning is that when these two stones, one weighing 1.25 liter (a weight used in those days) and the other .75 liter, are both put on one side of the scale, together show the weight of 2 liter; but one is smaller and the other, larger - thus hiding the deception when they are each used independently. This is what he meant when Rashi wrote that “the larger stone contradicts the smaller stone.”
@@ -59797,7 +59797,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:13:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:13:2)
 
 
-**בכיסך**בית מקום למאזנים.
+**בכיסך** בית מקום למאזנים.
 
 
 בכיסך, not literally in your pocket, but in the place where weights are normally kept. (Ibn Ezra)
@@ -59808,7 +59808,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:18:1)
 
 
-**ויזנב בך**רדף אחר אותם שהיו בזנב החיל.
+**ויזנב בך** רדף אחר אותם שהיו בזנב החיל.
 
 
 ויזנב בך, “and attacked the hindmost of you.” Amalek chased after the Jewish people until he caught up with the slowest moving ones. (Ibn Ezra) [The people had not yet been organised into army groups, etc., as we learned in the Book of Numbers. Ed.]
@@ -59819,7 +59819,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:18:2)
 
 
-**הנחשלים**הנחלשים מתיבות הפוכות כמו כשבים כבשים.
+**הנחשלים** הנחלשים מתיבות הפוכות כמו כשבים כבשים.
 
 
 הנחשלים, as if spelled הנחלשים, “the weakest of them.”
@@ -59830,7 +59830,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:18:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:18:3)
 
 
-**ואתה עיף ויגע**אל תתמה אם עשה בך כך שהרי היית **עיף ויגע**מטורח הדרך, ועוד שהיית **לא ירא אלקים**, כדאיתא במכילתא אחרים אומרים ולא ירא אלוקים אלו ישראל שהיו בהם מצוות ולא קיימום אבל אם הייתם יראי אלוקים לא היה יכול לך.
+**ואתה עיף ויגע** אל תתמה אם עשה בך כך שהרי היית **עיף ויגע** מטורח הדרך, ועוד שהיית **לא ירא אלקים**, כדאיתא במכילתא אחרים אומרים ולא ירא אלוקים אלו ישראל שהיו בהם מצוות ולא קיימום אבל אם הייתם יראי אלוקים לא היה יכול לך.
 
 
 ואתה עיף ויגע, “while you were tired and worn out.” There is no reason for your being surprised at his taken advantage of you at that time, as he exploited the fact that you were worn out from long marches. (Mechilta) Another interpretation of the words: ולא ירא אלוקים, “he displayed no fear of G-d,” these words are addressed by Moses to the Jewish people; he tells them that if they at the time had observed the commandments that they already knew about, Amalek could not have done them any harm and could not even have caught up with them.
@@ -59841,7 +59841,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/25:19:1)
 
 
-**תמחה**קודם שפשט ידו במקדש, ולמעלה שאמר אמחה היינו לאחר שפשט ידו במקדש. **שלימא סדרא דפרשת כי תצא**
+**תמחה** קודם שפשט ידו במקדש, ולמעלה שאמר אמחה היינו לאחר שפשט ידו במקדש. **שלימא סדרא דפרשת כי תצא**
 
 
 !תמחה, “blot out!” do so before Amalek can attack the Temple. When the Torah, in Exodus 17,14 had written that G-d had said that He would blot out Amalek, it referred to the period after Amalek had successfully attacked the Temple. (early version of Tanchuma)
@@ -59852,7 +59852,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:1:1)
 
 
-**והיה כי תבוא אל הארץ**לפי שאמר למעלה בסמוך והיה בהניח וגו׳‎ פירש לך כאן שיש מצות נוהגות קודם לוהניח כגון בכורים ומעשר וכתיבת התורה על האבנים ובנין המזבח והברכה והקללה על שני ההרים.
+**והיה כי תבוא אל הארץ** לפי שאמר למעלה בסמוך והיה בהניח וגו׳‎ פירש לך כאן שיש מצות נוהגות קודם לוהניח כגון בכורים ומעשר וכתיבת התורה על האבנים ובנין המזבח והברכה והקללה על שני ההרים.
 
 
 והיה כי תבא אל הארץ, “it will be when you come to the Land, etc.” seeing that Moses had told the people in Deut. 25,19 that the commandment to wipe out Amalek would apply only after Hashem had given the people rest from all their enemies, he has to tell them here that what follows applies as soon as they enter and make their homes in the Holy Land. Some notable commandments that become due as soon as they will reap harvests in that land, are: the bringing to the Temple of the first ripened fruit of the seven species for which the land is famous, tithing the grain harvest by giving the Levites their share, inscribing the text of the Torah in the stones of the Jordan river, building the altar, as well as reciting the blessings and curses detailed in chapter 27,12-26 on the two mountains designates for this.
@@ -59863,7 +59863,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:1)
 
 
-**ולקחת מראשית**חזר בה בשביל ללמדך סדר המצוות.
+**ולקחת מראשית** חזר בה בשביל ללמדך סדר המצוות.
 
 
 ולקחת מראשית פרי האדמה, “you shall take of the first of all the fruit of the ground;” the reason why the Torah repeats this commandment which had appeared already in Exodus 23,19, is to list the commandments in a certain order.
@@ -59874,7 +59874,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:2)
 
 
-**מראשית**פרש״‎י ולא כל ראשית. כלומר אינך צריך להביא כל הפרי שלם אלא מקצתו. ד״‎א **מראשית**מן העלוי כמו ראשית תבואתו, ראשית שמנים ימשחו, שהוא לשון שבח ועלוי. ד״‎א **מראשית**מאותם שמתבשלין ראשונה לפי שהן חביבין.
+**מראשית** פרש״‎י ולא כל ראשית. כלומר אינך צריך להביא כל הפרי שלם אלא מקצתו. ד״‎א **מראשית** מן העלוי כמו ראשית תבואתו, ראשית שמנים ימשחו, שהוא לשון שבח ועלוי. ד״‎א **מראשית** מאותם שמתבשלין ראשונה לפי שהן חביבין.
 
 
 מראשית, from the first,” Rashi emphasises the importance of the letter מ i.e. “from,” as opposed to “all.”It is not even necessary to bring the entire fruit only part of it. [My version of Rashi, does not have this, but states that the farmer may designate the respective fruit before it has fully ripened. Ed.] An alternate interpretation: the word מראשית does not describe a time but describes quality, i.e. the best of these first fruit is to be brought to the Temple. The word ראשית appears in this sense of quality also in Jeremiah 2,3 ראשית תבואתו, “the best of His harvest;” [G-d comparing other nations to Israel whom He had chosen. Ed] The prophet Amos in Amos 6,6 also uses the word ראשית in that sense when he said: וראשית שמנים ימשחו, “and they anoint themselves with the choicest oils. Still another interpretation: the word מראשית means from the first in their respective category that have ripened, the very fact that they ripened earlier making those fruit superior.
@@ -59885,7 +59885,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:3)
 
 
-**כל פרי האדמה**פרי אתה מביא בכורים ואין אתה מביא יין ושמן לבכורים.
+**כל פרי האדמה** פרי אתה מביא בכורים ואין אתה מביא יין ושמן לבכורים.
 
 
 כל פרי האדמה, “you are to bring these specimens in their original state,” i. e. when whole, not the wine you made out of the grapes, or the oil out of the olives, for instance. (Sifri)
@@ -59896,7 +59896,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:4)
 
 
-**ושמת בטנא**דרך כבוד ולא בחיק ולא בכנף הבגד.
+**ושמת בטנא** דרך כבוד ולא בחיק ולא בכנף הבגד.
 
 
 ושמת בטנא, ”and you shall put it in a basket;” it should be presented in a dignified manner.
@@ -59907,7 +59907,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:2:5)
 
 
-**והלכת אל המקום**על ידו של בעל הבכורים יעשה הכל לקיטה והולכה ולא ע״‎י שליח וכן מנהג אם נתן המלך שדה לעבדו העבד עצמו מביא לו דורון מפירות השדה.
+**והלכת אל המקום** על ידו של בעל הבכורים יעשה הכל לקיטה והולכה ולא ע״‎י שליח וכן מנהג אם נתן המלך שדה לעבדו העבד עצמו מביא לו דורון מפירות השדה.
 
 
 והלכת אל המקום, “and you will go to the place, etc.;” the owner of the first ripened fruit is to do all this himself, not through someone whom he designated in his place. This refers both to collecting the fruit from the tree or cutting it from the ground. When a King employs a servant to tend to his fields, he also expects that tenant to bring him his share personally, not to delegate someone else with performing that duty.
@@ -59918,7 +59918,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:3:1)
 
 
-**אשר יהיה בימים ההם**ואין לך להשהות בכוריך עד שיהיה שם אחד מקרוביך ליתנם לו.
+**אשר יהיה בימים ההם** ואין לך להשהות בכוריך עד שיהיה שם אחד מקרוביך ליתנם לו.
 
 
 אשר יהיה בימים ההם, “who will be on duty during those days; he is not to wait until a relative of his who happens to be a priest is on duty and to give it to him.
@@ -59929,7 +59929,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:3:2)
 
 
-**הגדתי היום**מודה אני לפניך כי באתי אל הארץ כמו שנשבע ועמד באמונתו ונטלת בה חלקי ועכשיו אני מביא לו דורון מפירותיה להזכיר שהוא נתנה לנו.
+**הגדתי היום** מודה אני לפניך כי באתי אל הארץ כמו שנשבע ועמד באמונתו ונטלת בה חלקי ועכשיו אני מביא לו דורון מפירותיה להזכיר שהוא נתנה לנו.
 
 
 הגדתי היום, “I profess this day, etc.;” I give thanks today for having been privileged to come to this country [or to have been born in it] the land that Lord your G-d had sworn to your forefathers to become ours. He has kept His promise, and I have received my share of it. Now it is my turn to tender a gift from its produce in order to demonstrate that it is He Who has given it to our people.”
@@ -59940,7 +59940,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:4:1)
 
 
-**ולקח הכהן הטנא מידך**שלוחו של מלך מקבל הדורון.
+**ולקח הכהן הטנא מידך** שלוחו של מלך מקבל הדורון.
 
 
 ולקח הכהן הטנא מידך, “the priest will accept the basket from your hands;” the priest acts as the delegate of the king, i.e. Hashem, in this instance.
@@ -59951,7 +59951,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:4:2)
 
 
-**והניחו לפני מזבח**אם אין מזבח אין בכורים.
+**והניחו לפני מזבח** אם אין מזבח אין בכורים.
 
 
 והניחו לפני מזבח ה' אלוקיך, “he will deposit it in front of the altar of the Lord your G-d.” If there is no altar, i.e. if the Temple is not standing, there are no bikkurim. (Sifri)
@@ -59962,7 +59962,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:5:1)
 
 
-**ארמי אבד אבי**סרסהו יעקב אבי הארמי כשהיה הוא בארם היה אובד פי׳‎ עני בלא ממון שלא היה מוחזק בארץ.
+**ארמי אבד אבי** סרסהו יעקב אבי הארמי כשהיה הוא בארם היה אובד פי׳‎ עני בלא ממון שלא היה מוחזק בארץ.
 
 
 ארמי אובד אבי, “my forefather used to be a wandering Aramean;” this verse has been abbreviated. In full, it should have read: “Yaakov my forefather was a wandering Aramean.” While he was serving Lavan in Aram he was no better than a wandering Aramean, he had no house or land of his own; he was not even a resident in that country.”
@@ -59973,7 +59973,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:5:2)
 
 
-**אבד**לשון עני כמו תנו שכר לאובד ישתה וישכח רישו, ואין לתמוה איך נקרא יעקב ארמי שהרי דוגמתו מצינו יתרא הישמעאלי והוא היה ישראלי.
+**אבד** לשון עני כמו תנו שכר לאובד ישתה וישכח רישו, ואין לתמוה איך נקרא יעקב ארמי שהרי דוגמתו מצינו יתרא הישמעאלי והוא היה ישראלי.
 
 
 אובד, “poor,” compare Proverbs 31,6, תנו שכר לאובד, “give liquor to the one who is perishing.”It is not astounding to find Yaakov referred to as Arami, as in Chronicles I 2,17 (יתר(ו is called Ishmaelite, although in Samuel II 17,24, he is clearly called Israelite.
@@ -59984,7 +59984,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:8:1)
 
 
-**ובמרא גדל**כתרגומו ובחזונא רבא כדכתיב המסות הגדולות אשר ראו עיניך וגו'.
+**ובמרא גדל** כתרגומו ובחזונא רבא כדכתיב המסות הגדולות אשר ראו עיניך וגו'.
 
 
 ובמורא גדול, “and with awesome power,” compare Deuteronomy 7,19.
@@ -59995,7 +59995,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:9:1)
 
 
-**ארץ זבת חלב ודבש**מה זבת חלב ודבש דלהלן ארץ חמשה עממים אף זבת חלב ודבש דהכא ארץ חמשה עממים. מכאן היה רבי יוסי הגלילי אומר אין מביאין בכורים מעבר לירדן שהרי אינה ארץ זבת חלב ודבש.
+**ארץ זבת חלב ודבש** מה זבת חלב ודבש דלהלן ארץ חמשה עממים אף זבת חלב ודבש דהכא ארץ חמשה עממים. מכאן היה רבי יוסי הגלילי אומר אין מביאין בכורים מעבר לירדן שהרי אינה ארץ זבת חלב ודבש.
 
 
 ארץ זבת חלב ודבש, “a land flowing with milk and honey.” Just as the land flowing with milk and honey refers to only five of the seven Canaanite tribes where it is first mentioned in Exodus 13,5 so here too Moses refers to the areas of these five tribes. This is also the source of the statement of Rabbi Yossi ha’glili who ruled that firstling fruit could not be brought from produce grown on the east Bank of the Jordan because that area is not part of the land flowing with milk and honey [as the quality of the soil there did not lend itself to producing superior fruit].
@@ -60006,7 +60006,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:10:1)
 
 
-**והנחתו, והשתחוית**מלמד שטעונין הנפה שתי פעמים אחת בשעת קריאה ואחת בשעת השתחויה.
+**והנחתו, והשתחוית** מלמד שטעונין הנפה שתי פעמים אחת בשעת קריאה ואחת בשעת השתחויה.
 
 
 והנחתו והשתחוית, “and you shall set it down and worship the Lord your G-d;” the verse teaches that these fruit have to be deposited twice. Once at the time the recitation is read, and once when the donor prostrated himself in prayer.
@@ -60017,7 +60017,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:10:2)
 
 
-**והשתחוית**כאדם שנוטל רשות מרבו והולך לו.
+**והשתחוית** כאדם שנוטל רשות מרבו והולך לו.
 
 
 והשתחוית, “you will bow down,” as people do when taking leave of a superior such as a Rabbi.
@@ -60028,7 +60028,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:12:1)
 
 
-**כי תכלה לעשר**אהדריה קרא בשביל הוידוי כדכתיב בערתי הקודש מן הבית.
+**כי תכלה לעשר** אהדריה קרא בשביל הוידוי כדכתיב בערתי הקודש מן הבית.
 
 
 כי תכלה לעשר, “when you complete tithing, etc.” this verse is also a repetition of Deut. 14,28; it is inserted here only on account of the confession as per verse 13: בערתי הקודש מן הבית, “I have removed everything that is holy (second tithe) from the house;”
@@ -60039,7 +60039,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:12:2)
 
 
-**ונתתה ללוי ולגר ליתום ולאלמנה**לאיזה מהם שתרצה.
+**ונתתה ללוי ולגר ליתום ולאלמנה** לאיזה מהם שתרצה.
 
 
 ונתתי ללוי לגר וליתום ולאלמנה, “and I have also given to the Levite, the stranger the orphan and the widow.” This is not necessarily to be understood as cumulative, but you have given to any of the above mentioned categories of people.
@@ -60050,7 +60050,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:13:1)
 
 
-**בערתי הקדש**העליון במשמע אלו הבכורים כדתנן במסכת בכורים יש במעשר ובבכורים מה שאין כן בתרומה שהתרומה והמעשר טעונים ביאת מקום וחייבים בבעור וכו'.
+**בערתי הקדש** העליון במשמע אלו הבכורים כדתנן במסכת בכורים יש במעשר ובבכורים מה שאין כן בתרומה שהתרומה והמעשר טעונים ביאת מקום וחייבים בבעור וכו'.
 
 
 בערתי הקודש, this is a reference to the bikkurim as these have to be brought to the Temple. Compare Mishnah in tractate Bikkurim 2,2: tithing and firstling fruit rules have something in common with one another which they do not share with T’rumah (2% of the grain harvest given to the priest as the first type of tithe) in that they require to be brought to Jerusalem, and that failing this they have to be destroyed.
@@ -60061,7 +60061,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:1)
 
 
-**לא אכלתי באני ממנו**(ולא השחתיו בטמא ו)לא גזלתי ממנו כמו וידיו תשבנה אונו.
+**לא אכלתי באני ממנו** (ולא השחתיו בטמא ו)לא גזלתי ממנו כמו וידיו תשבנה אונו.
 
 
 לא אכלתי באוני ממנו, “I have not eaten from it when it was stolen property;” the expression און occurs in this sense in Job 20,10: ידיו תשבנה אונו, “his own hands must restore his wealth” (the illegally acquired wealth).
@@ -60072,7 +60072,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:2)
 
 
-**ולא בערתי ממנו**לא השחתיו **בטמא** בדבר טמא, שהרי אסור להוציא מן הדגן בשום דבר קודם שיפרשו ממנו המעשר שהוא קדוש.
+**ולא בערתי ממנו** לא השחתיו **בטמא** בדבר טמא, שהרי אסור להוציא מן הדגן בשום דבר קודם שיפרשו ממנו המעשר שהוא קדוש.
 
 
 ולא בערתי ממנו, “neither I have destroyed any of it unlawfully;” בטמא, “nor have I eaten any of it while in a state of ritual impurity.” It is forbidden to make any use of the harvested grains before the tithes are separated.
@@ -60083,7 +60083,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:3)
 
 
-**ולא נתתי ממנו למת**אלא לך הבאתיו ונתתיו כי אתה אלקים חיים ומלך עולם.
+**ולא נתתי ממנו למת** אלא לך הבאתיו ונתתיו כי אתה אלקים חיים ומלך עולם.
 
 
 ולא נתתי ממנו למת, “nor have I given any of it for the dead;” (a euphemism for given it to idols, i.e. “dead deities.”) I have given all of it to the living G-d, the King of the universe.
@@ -60094,7 +60094,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:14:4)
 
 
-**עשיתי ככל אשר צויתני**על הבכורים ועל המעשרות.
+**עשיתי ככל אשר צויתני** על הבכורים ועל המעשרות.
 
 
 עשיתי ככל אשר צויתני, “I have acted in accordance with all that You have commanded me.” regarding first fruits and the tithes (of all that my fields produced).
@@ -60105,7 +60105,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:15:1)
 
 
-**ואת האדמה**שתתן אתה מטר השמים על פני האדמה כדי שנעבדך לשנה הבאה במצוות התלויות בארץ.
+**ואת האדמה** שתתן אתה מטר השמים על פני האדמה כדי שנעבדך לשנה הבאה במצוות התלויות בארץ.
 
 
 ואת האדמה, “and the soil,” in order that You will provide the rain at the appropriate time so that I can continue to serve You with the same fervor next year, and fulfill all the commandments connected with ownership of this land.
@@ -60116,7 +60116,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:1)
 
 
-**את החקים האלה**של בכורים ושל מעשר שיהיו לך חק ומשפט.
+**את החקים האלה** של בכורים ושל מעשר שיהיו לך חק ומשפט.
 
 
 את החוקים האלה, “these statutes.” The ones pertaining to the tithes and the firstlings of the fruit,
@@ -60127,7 +60127,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:2)
 
 
-**ואת המשפטים**התלויים במעשר כגון לא אכלתי באוני וגו'.
+**ואת המשפטים** התלויים במעשר כגון לא אכלתי באוני וגו'.
 
 
 ואת המשפטים, “and the details surrounding these laws,” a reference to the details connected with the laws of tithing, such as not eating from these when in a state of mourning. (verse 14)
@@ -60138,7 +60138,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:3)
 
 
-**ושמרת**בלבבך.
+**ושמרת** בלבבך.
 
 
 ושמרת, “you shall observe,” in your heart.
@@ -60149,7 +60149,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:16:4)
 
 
-**ועשית אותם**בארץ.
+**ועשית אותם** בארץ.
 
 
 ועשית אותם, “and perform them, in the Holy Land.”
@@ -60160,7 +60160,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:17:1)
 
 
-**את ה׳‎ האמרת**אתה הזקקת שאמר הקב״‎ה ונתרצה להיות לך לאלוקים מתוך שקבלת עליך מצותיו וגם הוא כמו כן. **האמירך**הפעילך שאמרת שתהיה לו לעם סגולה לפי שעשה לך נסים וגבורות.
+**את ה׳‎ האמרת** אתה הזקקת שאמר הקב״‎ה ונתרצה להיות לך לאלוקים מתוך שקבלת עליך מצותיו וגם הוא כמו כן. **האמירך** הפעילך שאמרת שתהיה לו לעם סגולה לפי שעשה לך נסים וגבורות.
 
 
 את ה׳ האמרת היום, “you have avouched the Lord this day;” you have singled out the Lord today; by accepting G-d’s commandments you, Israel, have adopted the Lord your G-d as your only deity. He has reciprocated by making you His special people, as He demonstrated by all the miracles He performed for your sake.
@@ -60171,7 +60171,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:17:2)
 
 
-**האמרת**פאישדיר״‎ה בלע״‎ז. ד״‎א לשון תמורה החלפת כל היראות שבעולם בו שהנחת כלם ובחרת בו וכמו כן החליף הוא כל האומות הקדמונים ובחר בך לשמור מצותיו. והאל״‎ף יסוד נופל הוא כמו אל״‎ף דאזרוע דאסוך דאתמול. ד״‎א לשון שבח כמו יתאמרו כל פועלי און.
+**האמרת** פאישדיר״‎ה בלע״‎ז. ד״‎א לשון תמורה החלפת כל היראות שבעולם בו שהנחת כלם ובחרת בו וכמו כן החליף הוא כל האומות הקדמונים ובחר בך לשמור מצותיו. והאל״‎ף יסוד נופל הוא כמו אל״‎ף דאזרוע דאסוך דאתמול. ד״‎א לשון שבח כמו יתאמרו כל פועלי און.
 
 
 אמרת, according to Rash’bam,“you have become as if betrothed;” An alternate interpretation: you traded, exchanged; you have abandoned all other powers in nature by accepting Me as comprising all those forces combined. (seeing that I created all these forces.) He, in turn, has abandoned all attempts to directly educate the other nations by concentrating on you as His pilot project. [Some of these words are mine Ed.] [In order to understand this interpretation, the letter א in the words האמרת and האמירך have to be considered as non existent, something similar being the case in Jeremiah 32,21: ובאזרוע as well as in Kings II 4,2: דאסוך, and in Psalms 90,4: אתמול. A different interpretation: the word האמירך is an expression of admiration, praise, as in Psalms 94,4: יתאמת, ”will they indulge in self-glorification? [The psalmist speaks of the wicked. Ed.]
@@ -60182,7 +60182,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/26:19:1)
 
 
-**ולתתך עליון**וגו׳‎ והיכן דבר ונתנך ה׳‎ לראש ולא לזנב.
+**ולתתך עליון** וגו׳‎ והיכן דבר ונתנך ה׳‎ לראש ולא לזנב.
 
 
 ולתתן עליון, “and to place you supreme;” where is the source for G-d doing this? Compare Deut. 28,13: 'ונתנך ה לראש ולא לזנב, “and the Lord will make you the head and not the tail.”
@@ -60193,7 +60193,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:1)
 
 
-**והקמת לך אבנים**פרש״‎י נמצאת אתה אומר שלשה מיני אבנים היו, י״‎ב בירדן וכנגדן בגלגל וכנגדם בהר עיבל כדאיתא במסכת סוטה. חז״‎ק שהרי במסכת סוטה משמע באידך גיסא נמצאת אומר שלשה מיני אבנים היו אחד שהקים משה בערבות מואב שנאמר הואיל משה באר אתיא באר באר ואחד שהקים יהושע בגלגל הם אותם עצמם שבנו מהם מזבח בהר עיבל וסדוהו בסיד וכתבו עליו התורה והעלו עליו עולות ושלמים ואכלו ושמחו וברכו וקללו, וקפלו את האבנים ובאו ולנו בגלגל שנאמר והעברת אותם עמכם והנחתם אותם במלון אשר תלינו בו הלילה וכתיב את שתים עשרה האבנים האלה אשר לקחו מן הירדן הקים יהושע בגלגל.
+**והקמת לך אבנים** פרש״‎י נמצאת אתה אומר שלשה מיני אבנים היו, י״‎ב בירדן וכנגדן בגלגל וכנגדם בהר עיבל כדאיתא במסכת סוטה. חז״‎ק שהרי במסכת סוטה משמע באידך גיסא נמצאת אומר שלשה מיני אבנים היו אחד שהקים משה בערבות מואב שנאמר הואיל משה באר אתיא באר באר ואחד שהקים יהושע בגלגל הם אותם עצמם שבנו מהם מזבח בהר עיבל וסדוהו בסיד וכתבו עליו התורה והעלו עליו עולות ושלמים ואכלו ושמחו וברכו וקללו, וקפלו את האבנים ובאו ולנו בגלגל שנאמר והעברת אותם עמכם והנחתם אותם במלון אשר תלינו בו הלילה וכתיב את שתים עשרה האבנים האלה אשר לקחו מן הירדן הקים יהושע בגלגל.
 
 
 והקמות לך אבנים, “you shall set up for yourselves stones;” according to Rashi the Torah decrees three times that such stones shall be set up; once in the river Jordan, once in Gilgal, the first stop of the Israelites after crossing that river; and the third time at the base of Mount Eyval. He bases himself on the Talmud, tractate Sotah folio 35. [Actually, according to the Talmud there, one set of stones was erected in the land of Moav, another in the Jordan river by Joshua, and the third was erected by Joshua at Gilgal. The Talmud has two versions about this subject, Rashi apparently having preferred the other version. There is much discussion about this subject; seeing that we cannot resolve what the sages did not resolve who were chronologically much closer to the event, there is no sense in our pursuing the subject further, as it is of no consequence even after Moshiach will have come. Ed.]
@@ -60204,7 +60204,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:2)
 
 
-**אבנים גדלות**להכיל כתב חשבון מצות התורה כמו שכתובות בהלכות גדולות בענין אזהרות.
+**אבנים גדלות** להכיל כתב חשבון מצות התורה כמו שכתובות בהלכות גדולות בענין אזהרות.
 
 
 אבנים גדולות, “large stones;” large enough to engrave the list of the commandments in the Torah just as the Gaonim wrote Asharot (piyutim, i.e. poems about the commandments) in the volume Halachot Gedolot.
@@ -60215,7 +60215,7 @@ When he replies that he is not willing to do so, she will spit out in front of h
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:3)
 
 
-**ושדת אתם בשיד**להשכיב הסיד בין שורה לשורה כדי לחברן זו לזו כענין בנין שאר אבנים.
+**ושדת אתם בשיד** להשכיב הסיד בין שורה לשורה כדי לחברן זו לזו כענין בנין שאר אבנים.
 
 
 These stones were to be placed on one another and separated by some kind of mortar, just as in any normal building.
@@ -60226,7 +60226,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:2:4)
 
 
-**[בשיד**לשון סיד].
+**[בשיד** לשון סיד].
 
 
 ###### Chizkuni, Deuteronomy 27:4:1
@@ -60234,7 +60234,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:4:1)
 
 
-**תקימו את אבנים האלה**הוא שנאמר למעלה והקימות לך אבנים גדולות וגו'.
+**תקימו את אבנים האלה** הוא שנאמר למעלה והקימות לך אבנים גדולות וגו'.
 
 
 תקימו את האבנים האלה, “you shall set up these stones.” This verse refers to the stones mentioned in verse two.
@@ -60245,7 +60245,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:4:2)
 
 
-**בהר עיבל**להיות נחמה ולישב את דעתם לאותם העומדים על הקללה בהר עיבל ומטעם זה כתיב ובנית שם מזבח וגו׳‎ וכתיב וזבחת שלמיך ואכלת שם ושמחת לפני ה׳‎ אלוקיך ללמדך ששכינה ביניהם.
+**בהר עיבל** להיות נחמה ולישב את דעתם לאותם העומדים על הקללה בהר עיבל ומטעם זה כתיב ובנית שם מזבח וגו׳‎ וכתיב וזבחת שלמיך ואכלת שם ושמחת לפני ה׳‎ אלוקיך ללמדך ששכינה ביניהם.
 
 
 בהר עיבל, “at Mount Eyval.” In order to pacify the tribes that had been ordered to stand on Mount Eyval while listening to the curses, Moses ordered the building of an altar of stones to be built there on which burnt offerings were to be offered [This is the only time we hear about burnt offerings being offered other than on the altar at the entrance to the Tabernacle, inside its compound for the last 39 years. Also peace offerings were to be offered there, i.e. offerings that in the main were eaten by the people at large, not the priests and their households. Ed.] This would convince the tribes lined up there that the presence of the Lord was as much in evidence there as above the Tabernacle itself.
@@ -60256,7 +60256,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:5:1)
 
 
-**לא תניף עליהם ברזל אבנים שלמות תבנה**מכאן למדו רבותינו במסכת מדות שהברזל פוסל בנגיעה ופגימה לכל דבר אפילו בלא ברזל, אזהרה שמענו עונש מנין תלמוד לומר כי חרבך הנפת עליה ותחלליה.
+**לא תניף עליהם ברזל אבנים שלמות תבנה** מכאן למדו רבותינו במסכת מדות שהברזל פוסל בנגיעה ופגימה לכל דבר אפילו בלא ברזל, אזהרה שמענו עונש מנין תלמוד לומר כי חרבך הנפת עליה ותחלליה.
 
 
 לא תניף עליהם ברזל, “you shall not lift up any iron tool over these stones in connection with building this altar. אבנים שלמות תבנה, “you are to use whole stones for building it.” (unhewn) Our sages in the Mishna Middot 3:4 derive from this verse that if any of these stones had been touched by iron the altar is disqualified from being used. Moreover any blemish on any of the stones used in building it, similarly disqualifies an altar from being used. Having heard the commandment not to use iron, where did we learn about the penalty if these instructions would be disregarded? It is found in Exodus 20,22: כי חרבך הנפת עליה ותחללה, “for if you have lifted an iron tool over it you have desecrated it.”
@@ -60267,7 +60267,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:9:1)
 
 
-**היום הזה נהיית לעם**אחרי שאתה מקבל עליך שבועת התורה.
+**היום הזה נהיית לעם** אחרי שאתה מקבל עליך שבועת התורה.
 
 
 היום הזה נהיית לעם, “on this day you have become a nation” after you have accepted the laws of the Torah with a solemn oath.
@@ -60278,7 +60278,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:12:1)
 
 
-**אלה יעמדו**כל העומדים על הברכה היו בני הגבירות וע״‎י שבני לאה רבים נטלו מהם הקטן והגדול להשלים המנין על בני השפחות שלא היו רק ד׳‎ והיו על הקללה הגדול והקטן הגדול הוא ראובן לפי שהיה חשוד מבלהה וענה אמן על ארור שוכב עם אשת רעהו ואביו וידעו בודאי שלא פשע בדבר, והכי איתא בפרק במה בהמה יוצאה אפשר עתיד זרעו לעמוד על הר עיבל ולומר ארור שוכב עם אשת אביו ויבא חטא זה לידו והקטן הוא זבולון.
+**אלה יעמדו** כל העומדים על הברכה היו בני הגבירות וע״‎י שבני לאה רבים נטלו מהם הקטן והגדול להשלים המנין על בני השפחות שלא היו רק ד׳‎ והיו על הקללה הגדול והקטן הגדול הוא ראובן לפי שהיה חשוד מבלהה וענה אמן על ארור שוכב עם אשת רעהו ואביו וידעו בודאי שלא פשע בדבר, והכי איתא בפרק במה בהמה יוצאה אפשר עתיד זרעו לעמוד על הר עיבל ולומר ארור שוכב עם אשת אביו ויבא חטא זה לידו והקטן הוא זבולון.
 
 
 אלה יעמדו, “the following are to stand, etc.;” all the tribes that stood on the mountain listening to the blessings were descended from Yaakov’s principal wives Leah and Rachel. Seeing that Leah had so many sons, they took the oldest and the youngest of these and placed them with the four tribes that were descended from the auxiliary wives. Leah’s oldest son who had been under suspicion of having committed an inappropriate act with one of Yaakov’s auxiliary wives was placed there so that the curse on people sleeping with their neighbour’s, or their father’s wives would be impressed on the descendants of his who heard it.
@@ -60289,7 +60289,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:12:2)
 
 
-**לברך את העם**פרש״‎י ששה שבטים עלו וכו'. היינו אליבא דמשנת ואלו נאמרין, אבל רבי אומר אלו ואלו ישראל ולויים למטה הם עומדים כדכתיב בספר יהושע וכל ישראל וזקניו ושופטיו והכהנים והלוים עומדים מזה ומזה לארון וגו'. ומה שכתוב בפ׳‎ ראה על הר גריזים ועל הר עיבל היינו בסמוך כדכתיב וסכות על הארון. תניא רבי אליעזר אומר אי אפשר לומר לוי למטה שכבר נאמר לוי למעלה אלה יעמדו לברך את העם על הר גריזים שמעון ולוי ויהודה, ואי אפשר לומר לוי למעלה שכבר נאמר ביהושע וכל ישראל וזקניו וגו׳‎ והכהנים והלוים עומדים מזה ומזה לארון הא כיצד זקני כהונה ולויה למטה והשאר למעלה, ר׳‎ יהושע אומר כל הראוי לשירות לשאת את הארון דהיינו מבן שלשים עד בן חמשים למטה אצל הארון והשאר למעלה. עוד פרש״‎י כאן ופתחו בברכה ברוך האיש וגו׳‎ וראיה מיהושע חציו אל מול הר גריזים וחציו אל מול הר עיבל כאשר צוה משה עבד ה׳‎ לברך את עם ישראל בראשונה.
+**לברך את העם** פרש״‎י ששה שבטים עלו וכו'. היינו אליבא דמשנת ואלו נאמרין, אבל רבי אומר אלו ואלו ישראל ולויים למטה הם עומדים כדכתיב בספר יהושע וכל ישראל וזקניו ושופטיו והכהנים והלוים עומדים מזה ומזה לארון וגו'. ומה שכתוב בפ׳‎ ראה על הר גריזים ועל הר עיבל היינו בסמוך כדכתיב וסכות על הארון. תניא רבי אליעזר אומר אי אפשר לומר לוי למטה שכבר נאמר לוי למעלה אלה יעמדו לברך את העם על הר גריזים שמעון ולוי ויהודה, ואי אפשר לומר לוי למעלה שכבר נאמר ביהושע וכל ישראל וזקניו וגו׳‎ והכהנים והלוים עומדים מזה ומזה לארון הא כיצד זקני כהונה ולויה למטה והשאר למעלה, ר׳‎ יהושע אומר כל הראוי לשירות לשאת את הארון דהיינו מבן שלשים עד בן חמשים למטה אצל הארון והשאר למעלה. עוד פרש״‎י כאן ופתחו בברכה ברוך האיש וגו׳‎ וראיה מיהושע חציו אל מול הר גריזים וחציו אל מול הר עיבל כאשר צוה משה עבד ה׳‎ לברך את עם ישראל בראשונה.
 
 
 לברך את העם, “to bless the people;” the following tribes are to stand on Mount Gerizim, etc.” Rashi following the Mishnah tractate Sotah, folio 32, comments that six tribes ascended Mount Gerizim, and 6 tribes ascended Mount Eyval, the priests and that the Levites were standing at the respective bases of these two mountains. On the other hand, the opinion of Rabbi there, is that both the twelve tribes and the Levites stood at the base of the mountains as described in the Book of Joshua, the latter standing next to the Holy Ark. (Joshua 8,33) According to Rabbi, what has been described in Deuteronomy 11,29 means that the other tribes stood near each of those two mountains. The word על mentioned there, means the same as in Exodus 40, 3: וסכות על הארון, “you will screen the Ark with it.”Rabbi Eliezer, son of Yaakov, in tractate Sotah 37, claims that it is impossible that the members of the tribe of Levi stood at the base of these mountains as they had already been included as one of the tribes that stood on the mountain in our verse here, [which was written long before the one in Joshua 8,33. Ed.] At the same time, the verse in Joshua 8,33 clearly appears to contradict this. How are we to resolve this apparent contradiction? According to Rabbi Yoshiah, the Levites who were potentially fit to carry the Holy Ark, i.e. the ones 30 years and older but below the age of 50, stood at the base of the mountain, next to the Holy Ark, whereas the other Levites stood on Mount Gerizim. Rashi further comments on our verse here, that the Levites standing at the base faced the six tribes standing on top of Mount Gerizim commenced blessing the six tribes, using the text written for the curses but inverting it by saying that all the people not guilty of the sins described in our chapter are blessed.
@@ -60300,7 +60300,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:15:1)
 
 
-**ושם בסתר**כל הארורים הכתובין כאן כולן על עבירות שרגילות להיות בסתר כיצד אביו ואמו מי יודע אם יקלל אותם.
+**ושם בסתר** כל הארורים הכתובין כאן כולן על עבירות שרגילות להיות בסתר כיצד אביו ואמו מי יודע אם יקלל אותם.
 
 
 ושם בסתר. “and he set it up in secret;” all the transgressions mentioned in this chapter deal with sins usually committed in the privacy of one’s house, and therefore it is impossible to find witnesses who had warned the perpetrator in a legally acceptable manner. To quote just one example: “who would know if someone had cursed his father or mother?”
@@ -60311,7 +60311,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:17:1)
 
 
-**מסיג גבול**דבר סתר הוא, גם משגה עור לא יוכל לפרסם מי השגהו.
+**מסיג גבול** דבר סתר הוא, גם משגה עור לא יוכל לפרסם מי השגהו.
 
 
 מסיג גבול, “who removes his neighbour’s landmark.” The perpetrator certainly would not do such a thing in broad daylight. Similarly, he would not deliberately make a blind person go astray where there were witnesses observing this. He knows that the blind person himself cannot identify him.
@@ -60322,7 +60322,7 @@ These stones were to be placed on one another and separated by some kind of mort
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:19:1)
 
 
-**גר יתום ואלמנה**אין להם כח ועזר לפרסם הדבר לערער על הדיין, ושוכב עם אשת אביו ואחותו וחותנתו אינו נחשד להתיחד עמהן, גם שוכב עם בהמה לא תצעק על הרובע, ולוקח שוחד דבר סתר הוא, חוץ מעבודת כוכבים ומכה רעהו דהיינו מלשינות שרגילים להיות פעמים בגלוי ופעמים בסתר ולכך לא נאמר בסתר שעל עבירות שבגלוי לא יבא לכלל שאם יעשה אותם בגלוי ב״‎ד יענישוהו.
+**גר יתום ואלמנה** אין להם כח ועזר לפרסם הדבר לערער על הדיין, ושוכב עם אשת אביו ואחותו וחותנתו אינו נחשד להתיחד עמהן, גם שוכב עם בהמה לא תצעק על הרובע, ולוקח שוחד דבר סתר הוא, חוץ מעבודת כוכבים ומכה רעהו דהיינו מלשינות שרגילים להיות פעמים בגלוי ופעמים בסתר ולכך לא נאמר בסתר שעל עבירות שבגלוי לא יבא לכלל שאם יעשה אותם בגלוי ב״‎ד יענישוהו.
 
 
 גר, יתום, ואלמנה, “a stranger, orphan, or widow;” all these categories of people lack influential friends or protectors who will protest their having been maltreated to the authorities. People who have carnal relations with their closest relatives who live in the same house with them are not suspected of having been guilty of such behaviour, neither are people normally suspected of having sexual relations with their domestic animals. The only two sins listed here which are committed openly are idolatry and violent behaviour against one’s neighbour committed usually while angry and out of control. This is why the Torah adds the word “committed secretly,” when speaking of these two sins. When these two sins are committed openly there is a court which can take action against the perpetrator.
@@ -60344,7 +60344,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/27:26:1)
 
 
-**אשר לא יקים**יקבל. כמו למען הקים אותך היום לו לעם **[ארור אשר לא יקים**חוזר וכולל כל אזהרותיו].
+**אשר לא יקים** יקבל. כמו למען הקים אותך היום לו לעם **[ארור אשר לא יקים** חוזר וכולל כל אזהרותיו].
 
 
 אשר לא יקים, “who does not accept;” this expression is used in the same sense in Deut. 29,12: למען הקים אותך היום לעם, “in order to accept you this day as a nation.”
@@ -60355,7 +60355,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:2:1)
 
 
-**ובאו עליך כל**וגו׳‎ ולא תטרח לחזר אחריהם.
+**ובאו עליך כל** וגו׳‎ ולא תטרח לחזר אחריהם.
 
 
 ובאו עליך כל הברכות האלה, “and all these blessings will come upon you;” you will not have to strive to secure them.
@@ -60366,7 +60366,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:3:1)
 
 
-**ברוך אתה בעיר**בכל מיני סחורה. ד״‎א **ברוך אתה בעיר**שתכניס תבואתך לעיר.
+**ברוך אתה בעיר** בכל מיני סחורה. ד״‎א **ברוך אתה בעיר** שתכניס תבואתך לעיר.
 
 
 ברוך אתה בעיר, “you will be blessed in the city;” all kinds of merchandise will be available there. An alternate interpretation of this phrase: you will be able to bring your harvests from the field safely into your barns in the city.
@@ -60377,7 +60377,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:3:2)
 
 
-**בשדה**בזריעה ובנטיעה.
+**בשדה** בזריעה ובנטיעה.
 
 
 בשדה, “in the field;” both at the time of seeding and of planting.
@@ -60388,7 +60388,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:6:1)
 
 
-**ברוך אתה בבאך, בצאתך**למלחמה, כענין שנאמר אשר יצא לפניהם ואשר יבא לפניהם.
+**ברוך אתה בבאך, בצאתך** למלחמה, כענין שנאמר אשר יצא לפניהם ואשר יבא לפניהם.
 
 
 ברוך אתה בבואך...ובצאתך, ”you will be blessed when you are coming in ...and when you are going out.” This refers to coming home from war and going out to do battle. The expressions בא and צאת, are used in this sense in Numbers 27,17: אשר יצא לפניהם ואשר יבא לפניהם , “who will go out in front of you when going to war and before you when returning from battle.”
@@ -60399,7 +60399,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:9:1)
 
 
-**יקימך**יעמידך.
+**יקימך** יעמידך.
 
 
 יקימך, same as יעמידך, “He will establish you.”
@@ -60410,7 +60410,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:10:1)
 
 
-**וראו כל עמי הארץ**וגו׳‎ עליו נאמר כל אשר יקרא בשם ה׳‎ ימלט.
+**וראו כל עמי הארץ** וגו׳‎ עליו נאמר כל אשר יקרא בשם ה׳‎ ימלט.
 
 
 וראו כל עמי הארץ, “and all the peoples of the earth will see, etc.” concerning Israel it had been said in Yoel 3,5: כל אשר יקרא בשם ה׳ ימלט; “but everyone who will invoke the name of the Lord will be saved.”
@@ -60421,7 +60421,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:10:2)
 
 
-**כי שם ה׳‎ נקרא עליך**שיהא הוא קרוי ה׳‎ אלוקי ישראל כשיקימך לו לעם, דוגמא כי שמך נקרא על עירך ועל עמך.
+**כי שם ה׳‎ נקרא עליך** שיהא הוא קרוי ה׳‎ אלוקי ישראל כשיקימך לו לעם, דוגמא כי שמך נקרא על עירך ועל עמך.
 
 
 כי שם ה׳ נקרא עליך, “that the name of the Lord is proclaimed over you.” When G-d has blessed you visibly to all the nations, you are perceived as being the favorite of the G-d of Israel.
@@ -60432,7 +60432,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:10:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:10:3)
 
 
-**וראו**לשון הבנה כמו ולבי ראה הרבה חכמה ודעת.
+**וראו** לשון הבנה כמו ולבי ראה הרבה חכמה ודעת.
 
 
 וראו, “they will understand” (i.e. see with their mind’seye) Compare Ecclesiastes 1,16: ולבי ראה הרבה חכמה ודעת, “and my mind has absorbed much wisdom and learning.”
@@ -60443,7 +60443,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:12:1)
 
 
-**והלוית גוים רבים**שפירותיהן יהיו נרקבים.
+**והלוית גוים רבים** שפירותיהן יהיו נרקבים.
 
 
 והלוית גוים רבים, “and you will lend to many nations;” to nations who were plagued with crop failures or storage problems in their barns.
@@ -60454,7 +60454,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:16:1)
 
 
-**ארור**כמו שבברוך אמר לשון שפע והצלחה כך בארור לשון חסרון והפסד, וכן תרגם אונקלוס לשון צרעת ממארת סגירת מחסרא.
+**ארור** כמו שבברוך אמר לשון שפע והצלחה כך בארור לשון חסרון והפסד, וכן תרגם אונקלוס לשון צרעת ממארת סגירת מחסרא.
 
 
 ארור, just as the meaning of ברוך commonly translated as “blessed,” means enjoying the abundance of success and good things, so the word ארור, its opposite, means loss of valuable things and dearth of many essential things.
@@ -60465,7 +60465,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:20:1)
 
 
-**ואת המגערת**אני גוער בתבואות והם נמנעות לצאת, וכן הנני גוער לכם את הזרע.
+**ואת המגערת** אני גוער בתבואות והם נמנעות לצאת, וכן הנני גוער לכם את הזרע.
 
 
 ואת המגערת, “curse;” the root of the word is גער to be angry;” G-d will express His anger by letting your crops fail. Proof that this is the correct interpretation of the word מגערת, can be found in Malachi 2,3: הנני גוער לכם את הזרע, “I will put your seed under a curse;”
@@ -60476,7 +60476,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:22:1)
 
 
-**ובחרב**אין זה חרב ממש אלא לשון חורב ויובש.
+**ובחרב** אין זה חרב ממש אלא לשון חורב ויובש.
 
 
 ובחרב, “and with fiery heat;” here the word חרב is not used in the literal sense meaning “sword,” but as something derived from חורב and יובש, “dried out by excessive heart of the sun.” (Compare Ibn Ezra)
@@ -60487,7 +60487,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:23:1)
 
 
-**נחשת**כנחושת וכן ברזל. ובת״‎כ למפרע ליתן את האמור של זה בזה.
+**נחשת** כנחושת וכן ברזל. ובת״‎כ למפרע ליתן את האמור של זה בזה.
 
 
 נחושת, “copper;” not literally turning the sky into copper, but delivering moisture only like copper when its “sweats.” The same euphemism is used also for the word ברזל, “iron,” describing the earth beneath. In the commentary by Torat Kohanim, these euphemisms are understood in the reverse sense, i.e. the earth being like copper and the sky like iron. This is the way it had been described in Leviticus 27,19, where the chastisement has been authored by G-d Himself.
@@ -60498,7 +60498,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:24:1)
 
 
-**אבק ועפר**הרוח הרגיל להביא מטר השמים יבוא בחוזק ויוריד **אבק ועפר**מעל ראשי ההרים ויהפוך שרשי האילנות למעלה.
+**אבק ועפר** הרוח הרגיל להביא מטר השמים יבוא בחוזק ויוריד **אבק ועפר** מעל ראשי ההרים ויהפוך שרשי האילנות למעלה.
 
 
 אבק ועפר, “powder and dust;” the strong winds which normally bring rain from the sky, will instead be sandstorms originating in the tops of the mountains so strong that they turn the trees’ roots upside down.
@@ -60509,7 +60509,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:24:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:24:2)
 
 
-**אבק**האל״‎ף בקמץ.
+**אבק** האל״‎ף בקמץ.
 
 
 אבק ועפר, the letter א has the vowel kametz under it.
@@ -60520,7 +60520,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:26:1)
 
 
-**ואין מחריד**אין חושש לינתן לקברו מרוב צרות שאילו היו חרדים היו שואלים לקבורה. ד״‎א **ואין מחריד**לעוף ולבהמה.
+**ואין מחריד** אין חושש לינתן לקברו מרוב צרות שאילו היו חרדים היו שואלים לקבורה. ד״‎א **ואין מחריד** לעוף ולבהמה.
 
 
 ואין מחריד, “and there is no one to frighten them away.” No one will bother to bury these carcasses as the survivors have so many other problems to deal with. An alternate interpretation: no one will chase the vultures away.
@@ -60531,7 +60531,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:27:1)
 
 
-**ובטחורים**הם צריבים היוצאים ממקום הנסתר לפיכך כתיב **בעפלים**לשון ויבא אל העופל, ונקראו פי״‎ק בלע״‎ז.
+**ובטחורים** הם צריבים היוצאים ממקום הנסתר לפיכך כתיב **בעפלים** לשון ויבא אל העופל, ונקראו פי״‎ק בלע״‎ז.
 
 
 ובטחורים, and incurable hemorrhoids. Seeing that these ailments originate in hidden regions of the body they cannot be treated medically, and are described in the written text as עפולין, “from a dark place.”
@@ -60542,7 +60542,7 @@ On this verse Rashi comments that there are eleven sins which have been introduc
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:27:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:27:2)
 
 
-**אשר לא תוכל להרפא**אחר שהקב״‎ה מכה מי ירפא.
+**אשר לא תוכל להרפא** אחר שהקב״‎ה מכה מי ירפא.
 
 
 Since these ailments have been inflicted by G-d and are not phenomena known in nature, it is evident that physicians cannot deal with this.
@@ -60553,7 +60553,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:29:1)
 
 
-**כאשר ימשש העור באפלה**כי הוא ירא מאד שהרי כשהוא במקום שיש אורה אחרים רואים ומצילין אותו מן הפחתים ומן הבורות.
+**כאשר ימשש העור באפלה** כי הוא ירא מאד שהרי כשהוא במקום שיש אורה אחרים רואים ומצילין אותו מן הפחתים ומן הבורות.
 
 
 כאשר ימשש העור באפלה, “as the blind gropes in the darkness.” He does so out of fear. If he felt that he was in an area that was lit up, there would be people who would assist him, or at least warn him of obstacles in his way. (Talmud Megillah, 24)
@@ -60564,7 +60564,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:30:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:30:1)
 
 
-**אשה תארש**וגו׳‎ לפי שדרך בני אדם לחכם לבנות בית ואח״‎כ לוקח שדה ואח״‎כ לוקח אשה כמש״‎כ בפרשת שופטים מי האיש אשר בנה בית או מי האיש אשר נטע כרם ומי האיש אשר ארש אשה והלך זה השוטה ושינה הענין יקולל לפי מעשיו.
+**אשה תארש** וגו׳‎ לפי שדרך בני אדם לחכם לבנות בית ואח״‎כ לוקח שדה ואח״‎כ לוקח אשה כמש״‎כ בפרשת שופטים מי האיש אשר בנה בית או מי האיש אשר נטע כרם ומי האיש אשר ארש אשה והלך זה השוטה ושינה הענין יקולל לפי מעשיו.
 
 
 אשה תארש; ”you shall betroth a woman to become your wife, seeing that normal people first build themselves a house wherein he and his wife can live, before he offers to marry a woman, something we know already from Deuteronomy 20,5: “who is the man that has built ahouse and has not consecrated it, .... and has planted avineyard,...or has become engaged to a woman?” here the Torah illustrates the foolishness of the person who did not do this in the accepted order, and how his plans therefore will not be realised. He only has his own foolishness to blame for this, not fate.
@@ -60575,7 +60575,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:32:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:32:1)
 
 
-**בניך ובנתיך נתנים לעם אחר**זו אשת אב שמושלת על בני אותה שמתה מריעה להם.
+**בניך ובנתיך נתנים לעם אחר** זו אשת אב שמושלת על בני אותה שמתה מריעה להם.
 
 
 בניך ובנותיך נתנים לעם אחר, “your sons and your daughters will be given to another nation.” According to the Talmud, tractate Yevamot folio 63, here the Torah speaks of the second wife of a father who maltreats his children from his first wife.
@@ -60586,7 +60586,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:32:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:32:2)
 
 
-**וכלות**לשון כלתה נפשי.
+**וכלות** לשון כלתה נפשי.
 
 
 וכלות, an expression describing longing for something in vain. Compare Psalms 84,3, וגם כלתה נפשי, “and my soul almost perished from longing.” (Ibn Ezra)
@@ -60597,7 +60597,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:33:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:33:1)
 
 
-**יאכל עם אשר לא ידעת**לא יחזיקו לך טובה כי אינם מכירך.
+**יאכל עם אשר לא ידעת** לא יחזיקו לך טובה כי אינם מכירך.
 
 
 יאכל עם אשר לא ידעת, “a nation which you do not know will consume it.” They do not do you any favours as they do not even know you.
@@ -60608,7 +60608,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:44:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:44:1)
 
 
-**הוא יהיה לראש**שהרי כן כתיב עבד לוה לאיש מלוה.
+**הוא יהיה לראש** שהרי כן כתיב עבד לוה לאיש מלוה.
 
 
 הוא יהיה לראש, “he shall become the head;” this is based on Proverbs 22,7, עבד לוה לאיש מלוה, “the borrower is a slave to the lender.”
@@ -60619,7 +60619,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:49:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:49:1)
 
 
-**כאשר ידאה הנשר**זו היא מלכות בבל כדכתיב קדמתא כאריא גפין דנשרא לה.
+**כאשר ידאה הנשר** זו היא מלכות בבל כדכתיב קדמתא כאריא גפין דנשרא לה.
 
 
 כאשר יראה הנשר, “as the eagle sweeps down,” this is a reference to the Babylonian Empire concerning which it has been written in Daniel 7,4: “like a lion with eagles’ wings.”
@@ -60630,7 +60630,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:49:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:49:2)
 
 
-**גוי אשר לא תשמע לשנו**ולא תוכל להתחנן ולהתפשר עמו ועוד שיהיה עז פנים ואכזר.
+**גוי אשר לא תשמע לשנו** ולא תוכל להתחנן ולהתפשר עמו ועוד שיהיה עז פנים ואכזר.
 
 
 גוי אשר לא תשמע לשונו, “a people whose language you do not understand.” This is why you cannot even plead with them and come to terms with them. Apart from that, you can tell from their facial expressions that they are cruel and tough.
@@ -60641,7 +60641,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:50:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:50:1)
 
 
-**גוי עז פנים**זו מלכות רומי כדכתיב ובאחרית הימים ככלות הפושעים יעמוד מלך עז פנים.
+**גוי עז פנים** זו מלכות רומי כדכתיב ובאחרית הימים ככלות הפושעים יעמוד מלך עז פנים.
 
 
 גוי עז פנים, “a nation of fierce countenance;” this is a reference to the Roman Empire, as we know from Daniel 8,23: ובאחרית מלכותם הימים ככלות הפושעים יעמוד מלך עז פנים, “and at the end of their kingdom when the sinners have met their end, a brazenfaced king shall arise;”
@@ -60652,7 +60652,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:54:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:54:1)
 
 
-**אשר יותיר**האויב.
+**אשר יותיר** האויב.
 
 
 אשר יותיב, “whom he has remaining;” a reference to the enemy, or: the remnant in hiding. (Ibn Ezra)
@@ -60663,7 +60663,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:59:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:59:1)
 
 
-**והפלא**באל״‎ף.
+**והפלא** באל״‎ף.
 
 
 והפלא, “He will make wonderful, in the sense of the plague being extraordinary long lasting.” The last letter of the word is an א, (not a .(ה
@@ -60674,7 +60674,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:59:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:59:2)
 
 
-**רעים ונאמנים**ארוכים ומקוימים כמו ונאמן ביתך וממלכתך עד עולם, וכן ותקעתיו יתד במקום נאמן שתרגם יונתן באתר קיים.
+**רעים ונאמנים** ארוכים ומקוימים כמו ונאמן ביתך וממלכתך עד עולם, וכן ותקעתיו יתד במקום נאמן שתרגם יונתן באתר קיים.
 
 
 רעים ונאמנים, “painful and of long duration;” compare Samuel II 7,16: ונאמן ביתך וממלכתך עד עולם, “and your house and your dynasty will endure for a long time.” Compare also Isaiah 22,3 which both the Targum and Rash’bam understand in the same sense.
@@ -60685,7 +60685,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:60:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:60:1)
 
 
-**את כל מדוה**כתיב בה״‎א.
+**את כל מדוה** כתיב בה״‎א.
 
 
 את כל מדוה מצרים, “all the diseases current in Egypt;”
@@ -60696,7 +60696,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:61:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:61:1)
 
 
-**אשר לא כתוב**הכשדים היו לוקחים בחורי ישראל היפים וקושרין אותם בכרעי מטותיהם ומשמשים מטותיהם כדי שתהיינה נשותיהם מסתכלות בהן בשעת תשמיש ותאוו להם וילדו כמותם, פעם אחד אמר חד לחבריה הא היכא כתיב אמר ליה זהו **גם כל חלי וכל מכה אשר לא כתוב**וגו'.
+**אשר לא כתוב** הכשדים היו לוקחים בחורי ישראל היפים וקושרין אותם בכרעי מטותיהם ומשמשים מטותיהם כדי שתהיינה נשותיהם מסתכלות בהן בשעת תשמיש ותאוו להם וילדו כמותם, פעם אחד אמר חד לחבריה הא היכא כתיב אמר ליה זהו **גם כל חלי וכל מכה אשר לא כתוב** וגו'.
 
 
 אשר לא כתוב, “which have not been recorded (in the Torah);” the Chaldeans used to tie good looking male Jews to their bedposts during the time they engaged in sexual relations with their wives, in order that their wives at the time by looking at these good looking males would become aroused and their babies would resemble what they had seen at that time. It happened once that one of them told his colleague that this is what has been written here, i.e. what is meant by “perversions which have not been recorded in the Torah.” (Talmud, tractate Gittin folio 58.)
@@ -60707,7 +60707,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:65:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:65:1)
 
 
-**[לב רגז**לב מפחד].
+**[לב רגז** לב מפחד].
 
 
 ###### Chizkuni, Deuteronomy 28:68:1
@@ -60715,7 +60715,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:68:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:68:1)
 
 
-**והשיבך ה׳‎ מצרים באניות**שהרי נחל מצרים מפסיק בין ארץ מצרים ובין ארץ ישראל כמו שפרש״‎י בפ׳‎ מסעי.
+**והשיבך ה׳‎ מצרים באניות** שהרי נחל מצרים מפסיק בין ארץ מצרים ובין ארץ ישראל כמו שפרש״‎י בפ׳‎ מסעי.
 
 
 והשיבך ה' מצרים באניות, ”and the Lord will ship you back to Egypt in ships;” there is a river separating the Land of Canaan from Egypt as explained by Rashi on Numbers 34,3.
@@ -60726,7 +60726,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:68:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:68:2)
 
 
-**באניות**מכה קשה לפי שמכניסין בהן הכל זקן בחור נשים בתולות טף שאין יכולין ללכת ברגליהם.
+**באניות** מכה קשה לפי שמכניסין בהן הכל זקן בחור נשים בתולות טף שאין יכולין ללכת ברגליהם.
 
 
 באניות, “in ships;” this is a severe punishment, as all kinds of people of both sexes and ages, sick and healthy, were thrown together into the holds of these boats.
@@ -60737,7 +60737,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:69:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:69:1)
 
 
-**אשר צוה ה׳‎ את משה**גם תוכחות אלו נאמרו על פי הדבור.
+**אשר צוה ה׳‎ את משה** גם תוכחות אלו נאמרו על פי הדבור.
 
 
 אשר צוה ה' את משה, ”that G-d had commanded Moses. Theses chastisements were also told him as a form of revelation.
@@ -60748,7 +60748,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:69:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:69:2)
 
 
-**מלבד הברית**פרש״‎י קללות שבמשנה תורה שנאמרו בסיני כמו ששנו רבותינו במסכת סוטה כל המצות האמורות בתורה נאמרו ונשנו ונשתלשו ובכל פעם שנאמרו נתנו כולם בברוך ובארור הוא שפרש״‎י קללות שבמשנה תורה שנאמרו בסיני.
+**מלבד הברית** פרש״‎י קללות שבמשנה תורה שנאמרו בסיני כמו ששנו רבותינו במסכת סוטה כל המצות האמורות בתורה נאמרו ונשנו ונשתלשו ובכל פעם שנאמרו נתנו כולם בברוך ובארור הוא שפרש״‎י קללות שבמשנה תורה שנאמרו בסיני.
 
 
 מלבד הברית, Rashi explains the reference is to all the curses recorded in the Book of Deuteronomy which have been authored by Moses, but approved by G-d to be said to the people publicly. In some instances he even repeated commandments that had already been recorded in one of the other four Books of Moses. Rashi calls these curses as having been revealed to Moses already while he stood on Mount Sinai.
@@ -60759,7 +60759,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:69:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/28:69:3)
 
 
-**אשר כרת אתם בחרב**אלו תוכחות שבפ׳‎ בחוקתי שכתוב בסופן ביד משה והיינו חורב.
+**אשר כרת אתם בחרב** אלו תוכחות שבפ׳‎ בחוקתי שכתוב בסופן ביד משה והיינו חורב.
 
 
 אשר כרת אתם. “which He concluded as a covenant with them at Mount Chorev” (Sinai). This is a reference to chapter 26 in the Book of Leviticus which Moses wrote down at the end of that Book, before the people had left for their journey after staying around Mount Chorev for about a year, after having been given the Ten Commandments.
@@ -60770,7 +60770,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:3:1)
 
 
-**ואזנים לשמע עד היום הזה**ויום זה בכלל.
+**ואזנים לשמע עד היום הזה** ויום זה בכלל.
 
 
 ואזנים לשמוע עד היום הזה, “and ears with which to hear until this day.” This day is included in that statement.
@@ -60781,7 +60781,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:5:1)
 
 
-**למען תדעו כי אני ה׳‎ אלקיכם**לא משה אמרו אלא מן ואולך אתכם [קוממיות] עד סוף סדרא הם הם דברי הקב״‎ה, כמו שדרשו רבותינו ז״‎ל בפרשת תשא גבי וכל הארץ אשר אמרתי אשר אמרת מבעי ליה אלא עד כאן דברי התלמיד מכאן ואילך דברי הרב.
+**למען תדעו כי אני ה׳‎ אלקיכם** לא משה אמרו אלא מן ואולך אתכם [קוממיות] עד סוף סדרא הם הם דברי הקב״‎ה, כמו שדרשו רבותינו ז״‎ל בפרשת תשא גבי וכל הארץ אשר אמרתי אשר אמרת מבעי ליה אלא עד כאן דברי התלמיד מכאן ואילך דברי הרב.
 
 
 למען תדעו כי אני ה' אלוקיכם, in order that you will know that I am the Lord your G-d.” Moses had not spoken these words (i.e. at his own initiative), but from the words: ואלך אתכם at the beginning of verse 4, until the end of this Parshah, we are reading G-d’s word, as our sages have already explained on Exodus 32,13, in respect of the words: וכל הארץ הזאת אשר אמרתי, “and this whole land of which I have spoken;” we would actually have expected there the word: אמרת, “which You spoke of,” as Moses had been the speaker at the beginning of that verse.” The truth is that as far as there we read the words of the student, from there on we read the words of the Teacher.
@@ -60792,7 +60792,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:8:1)
 
 
-**ושמרתם את דברי הברית הזאת**מאחר שעשו לכם כל החסדים האלו הכתובים למעלה. **שלימא סדרא דפרשת והיה כי תבא**
+**ושמרתם את דברי הברית הזאת** מאחר שעשו לכם כל החסדים האלו הכתובים למעלה. **שלימא סדרא דפרשת והיה כי תבא**
 
 
 ושמרתם את דברי הברית הזאת, “observe therefore the words of this covenant;” you are obligated to do so in light of all the favours the Lord has done for you as recorded earlier.
@@ -60803,7 +60803,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:9:1)
 
 
-**אתם נצבים היום כלכם**חשוב ושאינו חשוב והטעם כדי לעברך בברית, כדכתיב לעיל ויקרא משה אל כל ישראל וגו'.
+**אתם נצבים היום כלכם** חשוב ושאינו חשוב והטעם כדי לעברך בברית, כדכתיב לעיל ויקרא משה אל כל ישראל וגו'.
 
 
 אתם נצבים היום כולכם, “you are standing this day all of you;” all of you regardless of your social standing in the community are equally standing facing the Lord, in order to enter into the new covenant. (see verse 11). This had already been announced by Moses in the verses of our chapter leading up to this point.
@@ -60814,7 +60814,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:9:2)
 
 
-**ראשיכם שבטיכם**פי׳‎ **ראשיכם**שהם ראשי **שבטיכם**דוגמא האהלה שרה אמו. ומי הם **זקניכם ושטריכם.**
+**ראשיכם שבטיכם** פי׳‎ **ראשיכם** שהם ראשי **שבטיכם** דוגמא האהלה שרה אמו. ומי הם **זקניכם ושטריכם.**
 
 
 ראשיכם, זקניכם, the leaders of your tribes; who are these leaders? זקניכם ושוטריכם, “your elders and your appointed officials;”
@@ -60825,7 +60825,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:10:1)
 
 
-**מחטב עציך**זה העבד.
+**מחטב עציך** זה העבד.
 
 
 מחוטב עציך, “including the hewers of wood, i.e. male servants;”
@@ -60836,7 +60836,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:10:2)
 
 
-**עד שאב מימיך**זו השפחה.
+**עד שאב מימיך** זו השפחה.
 
 
 עד שואב מימיך, “including the drawers of your water, i.e. female servants.”
@@ -60847,7 +60847,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:11:1)
 
 
-**לעברך**כאיש אחד.
+**לעברך** כאיש אחד.
 
 
 לעברך, “so that you will participate,” (note the singular mode) i.e. all as if you were one single person.
@@ -60858,7 +60858,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:11:2)
 
 
-**כרת עמך היום**כולכם מוכנים עכשיו לעבור ואין איש יכול לומר לא הייתי שם ולא קבלתי הברית עלי, אבל לאחר שתעברו את הירדן ותתפזרו איש איש לירושתו ויהיו בכם יולדת חולה או זקן אין יכולת בכם לאסוף כולכם בבת אחת כמו עתה להעבירם בברית הקב״‎ה ובאלתו.
+**כרת עמך היום** כולכם מוכנים עכשיו לעבור ואין איש יכול לומר לא הייתי שם ולא קבלתי הברית עלי, אבל לאחר שתעברו את הירדן ותתפזרו איש איש לירושתו ויהיו בכם יולדת חולה או זקן אין יכולת בכם לאסוף כולכם בבת אחת כמו עתה להעבירם בברית הקב״‎ה ובאלתו.
 
 
 כורת עמך היום, “which He concludes with you this day.” No one can ever claim that he had not been present at that time and had confirmed accepting the covenant. This was the last time the entire nation would be present at the same spot simultaneously, as after the land had been distributed to the tribes, the elderly and the mothers who had just given birth, as well as any sick people could not be expected to come to Jerusalem on the festivals designated for the annual pilgrimages.
@@ -60869,7 +60869,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:12:1)
 
 
-**[למען הקים אתך**יקבל].
+**[למען הקים אתך** יקבל].
 
 
 ###### Chizkuni, Deuteronomy 29:15:1
@@ -60877,7 +60877,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:15:1)
 
 
-**אשר ישבנו בארץ מצרים**עם אותם שיצאו מארץ מצרים ובשעת הגזרה פחותים היו מבן עשרים שנה ויתרים על ששים שלא נגזרה עליהם גזרה זו במדבר.
+**אשר ישבנו בארץ מצרים** עם אותם שיצאו מארץ מצרים ובשעת הגזרה פחותים היו מבן עשרים שנה ויתרים על ששים שלא נגזרה עליהם גזרה זו במדבר.
 
 
 אשר ישבו בארץ מצרים, “who had dwelled in the land of Egypt;” together with the ones who had still dwelled in the land of Egypt (who had been minors at the time of the Exodus) and who had experienced all that you have witnessed during the last forty years in the desert, etc. The decree to die in the desert had applied only to males who had been twenty years of age at the time of the Exodus, and had not been older than 60 years at the time when it was issued.
@@ -60888,7 +60888,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:17:1)
 
 
-**פן יש בכם שרש פרה**וגו׳‎ מסתיר בלבו העבירה כשרש זה המכוסה בארץ ואחר כך פורה, אבל אם יעשה העבירה בגלוי יש כח בידנו לעשות ממנו משפט.
+**פן יש בכם שרש פרה** וגו׳‎ מסתיר בלבו העבירה כשרש זה המכוסה בארץ ואחר כך פורה, אבל אם יעשה העבירה בגלוי יש כח בידנו לעשות ממנו משפט.
 
 
 פן יש בכם שרש פורה ראש ולענה, “lest there be amongst you a root that bears gall and wormwood. “
@@ -60899,7 +60899,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:1)
 
 
-**את דברי האלה הזאת**ארור האיש אשר יעשה וגו׳‎ האמורים בפ׳‎ תבא.
+**את דברי האלה הזאת** ארור האיש אשר יעשה וגו׳‎ האמורים בפ׳‎ תבא.
 
 
 את דברי האלה הזאת, “the words of this curse.” This is a reference to the curses pronounced at Mount Eyval, in chapter 27, 15-26.
@@ -60910,7 +60910,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:2)
 
 
-**והתברך**לשון ברכה כאשר ישמע הקללה, יתברך **בלבבו**ויאמר **שלום יהיה לי**כמו אדם כאשר שומע הקללה אומר חוץ ממני.
+**והתברך** לשון ברכה כאשר ישמע הקללה, יתברך **בלבבו** ויאמר **שלום יהיה לי** כמו אדם כאשר שומע הקללה אומר חוץ ממני.
 
 
 והתברך, “and he blesses himself, i.e. he reassures himself; he considers himself immune from these curses (by interpreting them as applicable only to the community, not to individuals.)
@@ -60921,7 +60921,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:3)
 
 
-**[והתברך בלבבו**עושה עצמו מברך].
+**[והתברך בלבבו** עושה עצמו מברך].
 
 
 ###### Chizkuni, Deuteronomy 29:18:4
@@ -60929,7 +60929,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:4)
 
 
-**כי בשררות לבי אלך**אם בשרירות לבי.
+**כי בשררות לבי אלך** אם בשרירות לבי.
 
 
 כי בשרירות לבי אלך, “even though I do my own thing,” i.e. I ignore rules meant for others.
@@ -60940,7 +60940,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:18:5)
 
 
-**למען ספות הרוה**כדי להרבות עונות שנפשו רוה ושבעה מהן שאין בהם יצר הרע כגון לבישת שעטנז וכיוצא בהן. **את הצמאה**[עם הצמאה], עם העונות שנפשו תאבה וצמאה להם כגון גזל ועריות וכיוצא בהן. ד״‎א **למען ספות הרוה את הצמאה**להוסיף ולשבוע שובע עבירות את מי שהוא רעב וצמא מהם כלומר מתי יבא יום לעבור עבירה בפרהסיא שיוכל לשבוע עצמו ממה שהוא צמא היום כי ירא פן ישפטוהו מי שהכח בידם. ד״‎א להוסיף ולחבר הצדקים עם הרשעים ולעשות כמעשיהם, הכתוב המשיל הצדיק לרוה על שם והיתה נפשם כגן רוה, והרשע לצמאה על שם והיה כערער בערבה.
+**למען ספות הרוה** כדי להרבות עונות שנפשו רוה ושבעה מהן שאין בהם יצר הרע כגון לבישת שעטנז וכיוצא בהן. **את הצמאה** [עם הצמאה], עם העונות שנפשו תאבה וצמאה להם כגון גזל ועריות וכיוצא בהן. ד״‎א **למען ספות הרוה את הצמאה** להוסיף ולשבוע שובע עבירות את מי שהוא רעב וצמא מהם כלומר מתי יבא יום לעבור עבירה בפרהסיא שיוכל לשבוע עצמו ממה שהוא צמא היום כי ירא פן ישפטוהו מי שהכח בידם. ד״‎א להוסיף ולחבר הצדקים עם הרשעים ולעשות כמעשיהם, הכתוב המשיל הצדיק לרוה על שם והיתה נפשם כגן רוה, והרשע לצמאה על שם והיה כערער בערבה.
 
 
 למען ספות הרוה, “the irrigated plants will be swept away with the dried out ones.” He feels that if the community has sinned and G-d will punish them, it makes no difference that he adds a few extra sins which he as an individual indulges in. [He denied G-d’s supervision of individuals who are sinful, as otherwise the community would be made to pay for the sins of each individual. We can perhaps understand this logic as the deluge swept away everyone and they could not all have been equally guilty. He also distinguishes between sins that are due to the evil urge, such as indulging in forbidden but tasty food, and others such as not wearing garments with a mixture of wool and linen, which did not require him to resist temptation. Ed.] An alternate interpretation of the line: למען ספות הרוה את הצמאה; he cannot wait until violation of Torah laws becomes popular, so that he may indulge in it openly rather than secretly and make an outcast of himself. In the meantime he has to suffer like a plant suffers that is not irrigated. He may even have restrained himself from sinning although harbouring a fervent desire to do so as he is afraid of being caught and convicted. The Torah appears to compare the righteous to the well watered plant, and the sinner or potential sinner, to the plant that thirsts for water. (Compare Yehudah Halevi quoted by Ibn Ezra)
@@ -60951,7 +60951,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:20:1)
 
 
-**והבדילו**מדה כנגד מדה הוא חשב להבדיל מן המצוות ולכך **והבדילו.**
+**והבדילו** מדה כנגד מדה הוא חשב להבדיל מן המצוות ולכך **והבדילו.**
 
 
 והבדילו, “and the Lord shall separate him, etc;” his punishment will correspond to the principle of the punishment matching the sin. He used his individualism as a way to escape punishment; as a retribution he will be singled out for punishment while G-d is not (yet) dealing with communally committed sins.
@@ -60962,7 +60962,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:20:2)
 
 
-**לרעה**לפי שמצינו הבדלה לטובה בעת ההיא הבדיל ה׳‎ את שבט הלוי לעמוד לשרת.
+**לרעה** לפי שמצינו הבדלה לטובה בעת ההיא הבדיל ה׳‎ את שבט הלוי לעמוד לשרת.
 
 
 לרעה, “for evil;” this had to be spelled out as G-d also singles out people “for good,” when the occasion justifies this. A well known example is the tribe of Levi, who, as the only tribe not to worship the golden calf, was rewarded by being singled out to become a special tribe.
@@ -60973,7 +60973,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:21:1)
 
 
-**ואמר הדור האחרון**שלא היה נולד בשעת הברית.
+**ואמר הדור האחרון** שלא היה נולד בשעת הברית.
 
 
 ואמר הדור הארון, “and the next generation will say, etc.” Moses refers to a generation that had not yet been born at the time when this covenant was entered into by the Jewish people.
@@ -60984,7 +60984,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:21:2)
 
 
-**והנכרי אשר יבא מארץ רחוקה**ולא שמע הברית ויתמה ממכות הארץ אבל היודעים לא יתמהו.
+**והנכרי אשר יבא מארץ רחוקה** ולא שמע הברית ויתמה ממכות הארץ אבל היודעים לא יתמהו.
 
 
 והנכרי אשר מארץ רחוקה, “as well as a stranger who had come from a distant land;” and had not heard about the solemn covenant; he will be astounded at the desolation in the land of Israel between the Jewish people and their G-d; the people around who knew about this covenant and its having breached by the Jewish people will not be surprised at all at what happened to this nation and its land.
@@ -60995,7 +60995,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:22:1)
 
 
-**גפרית ומלח שרפה כל ארצה**מה ענין מלח לגפרית אלא אין לך דבר עומד בפני האש יותר ממלח ואין לך דבר כלה על יד אש יותר מגפרית לומר לך אם קיימו את התורה היו עומדים לפני כמלח זה שאין האש אוכלתו. עכשיו שלא קיימוה האש שהתורה יוצאת ממנו תאכלם כגפרית זה שהאש אוכלתו.
+**גפרית ומלח שרפה כל ארצה** מה ענין מלח לגפרית אלא אין לך דבר עומד בפני האש יותר ממלח ואין לך דבר כלה על יד אש יותר מגפרית לומר לך אם קיימו את התורה היו עומדים לפני כמלח זה שאין האש אוכלתו. עכשיו שלא קיימוה האש שהתורה יוצאת ממנו תאכלם כגפרית זה שהאש אוכלתו.
 
 
 גפרית ומלח שרפה כל ארצה, “all of its land having become salt and brimstone;” what is the connection between salt and brimstone? Nothing can withstand fire better than salt, and nothing can be destroyed more totally that when it is treated with brimstone. The Torah means to tell you that if the Israelites had remained loyal to their covenant, they could have withstood any attempt at destruction as salt can withstand it; seeing that they had not, they were destroyed utterly as if they had been rubbed out with brimstone. Brimstone destroys even what the fire had not been able to destroy.
@@ -61006,7 +61006,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:22:2)
 
 
-**ומלח**כדכתיב ותהי נציב מלח.
+**ומלח** כדכתיב ותהי נציב מלח.
 
 
 ומלח, “and salt;” the Torah had reported that the wife of Lot who had failed to obey the instruction of the angel not to look back, was turned in a pillar of salt. (Genesis 19,26(
@@ -61017,7 +61017,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:22:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:22:3)
 
 
-**שרפה כל ארצה**וכי בעון יחיד יקצוף הקב״‎ה על כל העדה תשובה לדבר מפסל מיכה שגדל שרשו שזנו אחריו שבט הדני ואחריו עשרת השבטים.
+**שרפה כל ארצה** וכי בעון יחיד יקצוף הקב״‎ה על כל העדה תשובה לדבר מפסל מיכה שגדל שרשו שזנו אחריו שבט הדני ואחריו עשרת השבטים.
 
 
 שרפה כל ארצה, “its whole land is as if burned.” Is it conceivable that G-d would become so angry on account of a sin committed by a single individual? The fact is that the destruction of the area occupied by the Ten tribes and the population being sent into exile, had nothing to do with an individual’s sins, but with erection of public idols, two golden calves built to block the route to Jerusalem during the lifetime of Solomon’s son Rechavam, hundreds of years before theKingdom of the Ten Tribes went into exile and the idol erected by Michah, and the appointment as Levites by people not born to members of that tribe. (Judges chapter 8,33) The latter phenomena happened already prior to the time of the prophet Samuel and the dynasty of David/Solomon, long before the Kingdom of Solomon was divided.
@@ -61028,7 +61028,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:1)
 
 
-**הנסתרת**לפי שאמר למעלה והתברך בלבבו ומסברא בסתר הוא עושה.
+**הנסתרת** לפי שאמר למעלה והתברך בלבבו ומסברא בסתר הוא עושה.
 
 
 הנסתרות לה' אלוקינו, “sins committed in the privacy of one’s home, (which could not be witnessed and brought to court) will be taken care of by the Lord our G-d;” this had to be stated specifically in light of what we read in verse 18 about individuals who feel safe from punishment for their personal sins in periods when the community at large is Torahobservant.
@@ -61039,7 +61039,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:2)
 
 
-**לה׳‎ אלקינו**עליו הדבר מוטל להיותו נפרע מן העוברים בסתר.
+**לה׳‎ אלקינו** עליו הדבר מוטל להיותו נפרע מן העוברים בסתר.
 
 
 לה׳ אלוקינו, “it is His duty to punish sins committed in places inaccessible to witnesses.”
@@ -61050,7 +61050,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:3)
 
 
-**והנגלת**והעבירות הנגלות תלויות בנו ובבנינו אם לא נבער הרע מקרבנו, ולפי שלא תאמר מדה זו נוהגת לעולם נקוד על **לנו ולבנינו**לומר שמשעברו את הירדן וקבלו את התורה ונעשו ערבים זה לזה אף **הנסתרות, לנו ולבנינו**. וא״‎ת א״‎כ הוא דממעטינן נסתרות מלה׳‎ אלוקינו היה לו לנקוד על ה׳‎ אלוקינו אלא אינו דרך לנקוד עליו מפני שנראה כמוחק, ולפי שהנקודה של לנו ולבנינו במקום הנקודה שהיה לו לנקוד על ה', נקודה אף העין שבעד כדי להשלים י״‎א אותיות שבלה׳‎ אלוקינו. חז״‎ק אמאי לא פי׳‎ רש״‎י כאן נקודת עי״‎ן שבעד.
+**והנגלת** והעבירות הנגלות תלויות בנו ובבנינו אם לא נבער הרע מקרבנו, ולפי שלא תאמר מדה זו נוהגת לעולם נקוד על **לנו ולבנינו** לומר שמשעברו את הירדן וקבלו את התורה ונעשו ערבים זה לזה אף **הנסתרות, לנו ולבנינו**. וא״‎ת א״‎כ הוא דממעטינן נסתרות מלה׳‎ אלוקינו היה לו לנקוד על ה׳‎ אלוקינו אלא אינו דרך לנקוד עליו מפני שנראה כמוחק, ולפי שהנקודה של לנו ולבנינו במקום הנקודה שהיה לו לנקוד על ה', נקודה אף העין שבעד כדי להשלים י״‎א אותיות שבלה׳‎ אלוקינו. חז״‎ק אמאי לא פי׳‎ רש״‎י כאן נקודת עי״‎ן שבעד.
 
 
 והנגלות, ”but the sins committed publicly, etc,” dealing with deliberate sins committed in full view of the public must be dealt with by the judiciary by both you and your children, as otherwise such phenomena cannot be eradicated from your midst. This law becomes effective from the moment the Jewish people will cross the river Jordan. From that moment on their acceptance of the covenant with G-d meant that each individual Jew shared in the responsibility for the conduct of each fellow Jew. From that moment on we also became responsible. In order that you should not say that this approach applies forever (under all circumstances), the words והנגלות לנו ולבנינו, “and the publicly committed sins are also the responsibility of us and our children,” have been dotted, i. e. as long as we observe that part of the law, by letting our judiciary punish sinners of sins committed in public, G-d will take care of those that were committed secretly.[The dots, wherever they appear, have been added by learned scribes long after the Torah had been given, i.e. have been added by human initiative. There are dots only on ten letters, whereas there are eleven sins that were listed in the list of curses as being typical of sins committed secretly in Deuteronomy chapter 27, commencing with verse 15. This is deliberate in order to avoid giving the impression that we are telling G-d how to administer His laws. This is also the reason why the dots which we would have expected over the words לה' אלוקינו, where they would have made more sense, appear instead over the words לנו ולבנינו, Ed.]
@@ -61061,7 +61061,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/29:28:4)
 
 
-**הנסתרת לה׳‎ אלקינו**עליו נאמר וגם מהם אקח לכהנים וללויים וגו'.
+**הנסתרת לה׳‎ אלקינו** עליו נאמר וגם מהם אקח לכהנים וללויים וגו'.
 
 
 הנסתרות לה' אלוקינו, when the prophet Isaiah, at the end of describing the idyllic state of mankind on earth after the arrival of the Messiah, states that G-d will also select priests and Levites from among the gentile nations,(Isaiah 66,13) this is also something reserved for G-d’s judgment, covered by the line הנסתרות לה' אלוקינו, “that there are hidden matters which only G-d is aware of,” not man.
@@ -61072,7 +61072,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:3:1)
 
 
-**ושב ה׳‎ אלקיך את שבותך**לעיל קאי וישליכם אל ארץ אחרת ואם תשוב הוא ישוב **את שבותך. [ושב**כמו והשיב].
+**ושב ה׳‎ אלקיך את שבותך** לעיל קאי וישליכם אל ארץ אחרת ואם תשוב הוא ישוב **את שבותך. [ושב** כמו והשיב].
 
 
 ושב ה' את שבותך, “the Lord will return with you from your captivity;” in chapter29,27, G-d had been described as expelling His people from the Holy Land to any other land, now, if the people have repented their wrongdoings, He promises to bring them back and remain with them.
@@ -61083,7 +61083,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:9:1)
 
 
-**כאשר שש על אבתיך**שירשו את הארץ שהרי עם הגולים ממנה מדבר.
+**כאשר שש על אבתיך** שירשו את הארץ שהרי עם הגולים ממנה מדבר.
 
 
 כאשר שש על אבותיך, ”as He used to take delight in your forefathers.” This is a reference to the generation who inherited the Holy Land. G-d is addressing the exiles at this point.
@@ -61094,7 +61094,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:10:1)
 
 
-**כי תשמע בקול, כי תשוב**הרי בא ללמדנו שקבע קץ הגאולה בתשובה ושמירת חוקים ו**מצותיו וחקתיו.**
+**כי תשמע בקול, כי תשוב** הרי בא ללמדנו שקבע קץ הגאולה בתשובה ושמירת חוקים ו**מצותיו וחקתיו.**
 
 
 כי תשמע בקול...כי תשוב, “if you will listen to the voice of Hashem.....and return to the Lord;” we learn here that the time for the redemption from exile depends on two factors, a) penitence, b) performance of the positive commandments and avoiding the transgressions listed in the negative commandments.
@@ -61105,7 +61105,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:10:2)
 
 
-**הכתובה**הוא [גם] לשון רבות לנקבות כמו הכתובים בלשון רבים לזכרים כמו שפי׳‎ למעלה גבי ויהי ידיו אמונה.
+**הכתובה** הוא [גם] לשון רבות לנקבות כמו הכתובים בלשון רבים לזכרים כמו שפי׳‎ למעלה גבי ויהי ידיו אמונה.
 
 
 הכתובה, “which has been recorded in writing; we would have expected this word to be in the plural mode as it covers multiple laws. Instead we find a singular feminine mode. This is not something unique; for instance we find something analogous in Exodus 17,12 where Moses’ hands are described as remaining steady, i.e. ויהי ידיו אמונה.
@@ -61116,7 +61116,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:13:1)
 
 
-**ולא מעבר לים היא**הוא הים הגדול שאין אדם יכול לעברו דרך רחבו מפני חשכת המים.
+**ולא מעבר לים היא** הוא הים הגדול שאין אדם יכול לעברו דרך רחבו מפני חשכת המים.
 
 
 ולא מעבר לים היא, “neither is it beyond the ocean;” this refers to the Mediterranean, which man cannot cross (as even if he had a ship) because the surface of the waters are dark (and he would get lost at night). (Ibn Ezra).
@@ -61127,7 +61127,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:19:1)
 
 
-**העדתי בכם היום את השמים ואת הארץ**הן לטובה הן לחילוף אם תשמרו המצות ונתתי גשמיכם בעתם ונתנה הארץ פריה, ואם תעברו מצותי יד העדים תהיה בכם בראשונה כדכתיב ועצר את השמים ולא יהיה מטר והאדמה לא תתן את יבולה.
+**העדתי בכם היום את השמים ואת הארץ** הן לטובה הן לחילוף אם תשמרו המצות ונתתי גשמיכם בעתם ונתנה הארץ פריה, ואם תעברו מצותי יד העדים תהיה בכם בראשונה כדכתיב ועצר את השמים ולא יהיה מטר והאדמה לא תתן את יבולה.
 
 
 העידותי בכם היום את השמים ואת הארץ, “I call as witness against you this day both heaven and earth;” witness in the positive as well as in the negative sense of the word. If you will perform the commandments in the Torah heaven and earth will testify on your behalf; if not, they will testify at the heavenly tribunal against you. They will do this by heaven denying the essential rain to make your crops ripen. (Deut. 11,17)
@@ -61138,7 +61138,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/30:20:1)
 
 
-**כי הוא חייך**אהקב״‎ה קאי. **שלימא סדרא דפרשת נצבים**
+**כי הוא חייך** אהקב״‎ה קאי. **שלימא סדרא דפרשת נצבים**
 
 
 כי הוא חייך, “for He is your life;” a reference to Hashem.
@@ -61149,7 +61149,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:1:1)
 
 
-**וילך משה**מאהל מועד שהיה דר שם שנאמר והחונים לפני משכן ה׳‎ משה ואהרן ובניו. והלך לו אצל כל שבט ושבט להודיעם כי הוא מת ולא יפחדו אך יחזקו לבם בדברי יהושע, ולמה הוצרך לטרוח וללכת אחריהם היה לו לכנסם בחצוצרות שעשה משה, אלא אמר ר׳‎ יהושע דסכנין משום ר׳‎ לוי חצוצרות שעשה משה במדבר כיון שנטה משה למות גנזן הקב״‎ה שלא יהא משה תוקע בהן והם באין אצלו לקיים מה שנאמר ואין שלטון ביום המות.
+**וילך משה** מאהל מועד שהיה דר שם שנאמר והחונים לפני משכן ה׳‎ משה ואהרן ובניו. והלך לו אצל כל שבט ושבט להודיעם כי הוא מת ולא יפחדו אך יחזקו לבם בדברי יהושע, ולמה הוצרך לטרוח וללכת אחריהם היה לו לכנסם בחצוצרות שעשה משה, אלא אמר ר׳‎ יהושע דסכנין משום ר׳‎ לוי חצוצרות שעשה משה במדבר כיון שנטה משה למות גנזן הקב״‎ה שלא יהא משה תוקע בהן והם באין אצלו לקיים מה שנאמר ואין שלטון ביום המות.
 
 
 וילך משה, “Moses went;” from near the Tabernacle where he had his residence, as we know from: והחונים לפני משכן ה' משה אהרן ובניו, “and the ones encamped in front of the Tent of meeting: Moses, Aaron and his sons.”He now went from each tribe to the next to advise them of his impending death. He assured them that they had nothing to fear from his impending death, but that they should take heart and support their new leader Joshua. Why did Moses feel that he had to address and reassure each tribe separately? Why did he not merely use his trumpets and call a great assembly of the whole nation? According to Rabbi Joshua in the name of Rabbi Levi of Sakkinon, the trumpets which Moses had made in the desert, G-d hid them so that no one, not even he himself, would ever blow them again, as it would have been unseemly to do so on the day when he knew he was going to die. On that day Moses’ control over events had come to an end.
@@ -61160,7 +61160,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:2:1)
 
 
-**אמר אלי לא תעבר את הירדן הזה**ובכך אין אתם מפסידין כלום כי ה׳‎ אלקיך הוא עובר לפניך וגו'.
+**אמר אלי לא תעבר את הירדן הזה** ובכך אין אתם מפסידין כלום כי ה׳‎ אלקיך הוא עובר לפניך וגו'.
 
 
 אמר אלי לא תעבור את הירדן הזה, “He had said to me: you will not cross this river Jordan.” You, the people, will not lose anything by that fact, as G-d Himself will cross the river Jordan ahead of you, leading you. (verse 3)
@@ -61171,7 +61171,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:3:1)
 
 
-**כאשר דבר ה׳‎**נביא מקרבך מאחיך כמוני יקים לך וגו', וכתיב קח לך את יהושע בן נון איש אשר רוח בו וגו'.
+**כאשר דבר ה׳‎** נביא מקרבך מאחיך כמוני יקים לך וגו', וכתיב קח לך את יהושע בן נון איש אשר רוח בו וגו'.
 
 
 כאשר דבר ה, “as the Lord had said.” This is a reference to Deuteronomy 18,15, where G-d had promised: “that He would raise a prophet amongst them, just like Moses.” He had also told him to take Joshua the son of Nun who had been filled with the spirit of G-d (Numbers 27,18).”
@@ -61182,7 +61182,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:5:1)
 
 
-**אשר צויתי אתכם**לא תחיה כל נשמה.
+**אשר צויתי אתכם** לא תחיה כל נשמה.
 
 
 אשר צויתי אתכם, “which I have commanded you.” This is a reference to Deut. 20,16, where G-d had commanded the Jewish people not to allow a single soul of the Canaanites to remain alive, (unless they had left that land of their own accord).
@@ -61193,7 +61193,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:7:1)
 
 
-**לעיני כל ישראל**שלא יאמרו למחר בעוד שמשה קיים לא נתן לך רשות.
+**לעיני כל ישראל** שלא יאמרו למחר בעוד שמשה קיים לא נתן לך רשות.
 
 
 לעיני כל ישראל, “in the sight of all of Israel;” this was necessary so that none of them would ever be able to say toJoshua that as long as Moses had been alive he had not had permission to assume the mantle of leadership.
@@ -61204,7 +61204,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:7:2)
 
 
-**כי אתה תבוא את העם הזה**לפי שכאן היה מדבר משה עם יהושע לעיני כל ישראל חלק להם לישראל כבוד כלומר תבואו עם העם הזה.
+**כי אתה תבוא את העם הזה** לפי שכאן היה מדבר משה עם יהושע לעיני כל ישראל חלק להם לישראל כבוד כלומר תבואו עם העם הזה.
 
 
 כי אתה תבא את העם הזה, “for you will come with this people;” seeing that here Moses was speaking with Joshua in the presence of the whole people, he honoured the Jewish people by not saying that Joshua would go ahead of them when crossing the Jordan, but that they would walk alongside them.
@@ -61215,7 +61215,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:9:1)
 
 
-**אל הכהנים בני לוי הנשאים את ארון**וגו'. ואע״‎פ שהלויים היו נושאים ולא הכהנים מ״‎מ תיכף אחר פטירתו של משה נשאוהו הכהנים כשעברו ישראל את הירדן כדאיתא בסוטה תניא אמר ר׳‎ יוסי בשלשה מקומות נשאו הכהנים את הארון כשעברו את הירדן וכשסבבו את יריחו וכשהחזירוהו למקומו. ד״‎א משום שהכהנים מתקנין המשאות לבני לוי כמו שמפורש בפרשת במדבר קרי להו לכהנים נושאי, ארון ברית ה׳‎ וגו'.
+**אל הכהנים בני לוי הנשאים את ארון** וגו'. ואע״‎פ שהלויים היו נושאים ולא הכהנים מ״‎מ תיכף אחר פטירתו של משה נשאוהו הכהנים כשעברו ישראל את הירדן כדאיתא בסוטה תניא אמר ר׳‎ יוסי בשלשה מקומות נשאו הכהנים את הארון כשעברו את הירדן וכשסבבו את יריחו וכשהחזירוהו למקומו. ד״‎א משום שהכהנים מתקנין המשאות לבני לוי כמו שמפורש בפרשת במדבר קרי להו לכהנים נושאי, ארון ברית ה׳‎ וגו'.
 
 
 אל הכהנים בני לוי הנושאים את הארון וגו, “to the priests the members of the tribe of Levi, who were charged with carrying the Holy Ark, etc.” Even though it was the Levites who carried the Holy Ark, and not the priests, (Numbers 7,8) as soon as Moses had died, the priests carried the Holy Ark when the Israelites were in the process of crossing the river Jordan. (Compare Talmud, tractate Sotah folio 33). They did so again when the people marched around Jericho and when they returned the Ark to its place in the days of King Solomon, when it was transferred from the Tabernacle. (Kings I 8,6) An alternate interpretation: seeing that it was the priests who assigned the transportation of the Ark to the Levites, as spelled out in Numbers 4,5, they could have been described as the prime movers. They were referred to there as נושאי הארון, “the carriers of the Ark.”
@@ -61226,7 +61226,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:10:1)
 
 
-**מקץ שבע שנים**וגו׳‎ בתחילת השנה למען ילמדו כל השנה כמו שמפרש והולך **בחג הסכות**בבא כל ישראל וגו'.
+**מקץ שבע שנים** וגו׳‎ בתחילת השנה למען ילמדו כל השנה כמו שמפרש והולך **בחג הסכות** בבא כל ישראל וגו'.
 
 
 מקץ שבע שנים, “at the end of (every) seven years;” at the beginning of the eight’s year. [The sh’mittah year. Ed.] This was in order to enable the idle farmers to devote the whole year to the study of the Torah. בבא כל ישראל, “when the whole Jewish nation would come” (on the pilgrimage for Sukkot)
@@ -61237,7 +61237,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:10:2)
 
 
-**במעד שנת השמטה**מאחר שהיא שנה ראשונה של שבע שנים של שמיטה למה הוא קורא אותה **שנת השמטה**תשובה לדבר לפי שעדיין דין שביעית נוהג בה בקציר היוצא מקציר שביעית.
+**במעד שנת השמטה** מאחר שהיא שנה ראשונה של שבע שנים של שמיטה למה הוא קורא אותה **שנת השמטה** תשובה לדבר לפי שעדיין דין שביעית נוהג בה בקציר היוצא מקציר שביעית.
 
 
 במועד שנת השמטה, “on the feast of Sukkot;” seeing that this year is the first year in the new sh’mittah cycle which comprises seven years, why does the Torah refer to that year as שנת השמטה, the year of the sh’mittah? The reason is that many of the restrictions that applied during the previous year were still in force, such as the residue of the “harvest” of the previous year. (Compare Talmud, tractate Rosh Hashanah folio 12. It is stated there that any crop which had completed one third of its growth before the end of the sh’mittah year was still considered as subject to the regulations applicable during that year.)
@@ -61248,7 +61248,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:11:1)
 
 
-**תקרא את התורה**ליהושע היה מצוה ולכך היה קורא אותה המלך.
+**תקרא את התורה** ליהושע היה מצוה ולכך היה קורא אותה המלך.
 
 
 תקרא את התורה הזאת, “you shall read out publicly this Torah;” this commandment was addressed to Joshua. This is why he is also referred to as the king.
@@ -61259,7 +61259,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:12:1)
 
 
-**הקהל את העם**וגו׳‎ שהכל פנוים ואין אוסף לבית כלום כי הכל הפקר.
+**הקהל את העם** וגו׳‎ שהכל פנוים ואין אוסף לבית כלום כי הכל הפקר.
 
 
 הקהל את העם, “assemble the nation;” they are all available not having chores to attend to, seeing that they are not at home but in Jerusalem (or wherever the Tabernacle stood prior to Jerusalem having been captured by David about 400 years later).
@@ -61270,7 +61270,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:16:1)
 
 
-**אשר הוא בא שמה בקרבו**בקרב הארץ, לשון זכר כמו ולא נשא אותם הארץ. נעתם ארץ.
+**אשר הוא בא שמה בקרבו** בקרב הארץ, לשון זכר כמו ולא נשא אותם הארץ. נעתם ארץ.
 
 
 אשר הוא בא שמה בקרבו, “to which it (the nation of Israel) goes to be among them.” The words: בקרב הארץ, are treated as in the masculine mode, just as in Genesis 13,6: ולא נשא אותם הארץ, “and the land could not support (both) of them;” or as in Isaiah 9,18: נעתם ארץ, “the earth was shaken.” [The word ארץ, ארצות, “land, lands,” is treated as a feminine noun in the vast majority of instances when it occurs. Ed.]
@@ -61281,7 +61281,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:17:1)
 
 
-**והסתרתי פני מהם**זו היא דרך חבה כאדם שחטא לו בנו ואומר להלקותו שלא בפניו מתוך שאוהבו.
+**והסתרתי פני מהם** זו היא דרך חבה כאדם שחטא לו בנו ואומר להלקותו שלא בפניו מתוך שאוהבו.
 
 
 והסתרתי פני מהם, “I will hide My face from them.” This is evidence of G-d’s fondness of the Jewish people, His acting like a father who while forced to discipline his son cannot bring himself to watch the pain he is inflicting upon him.
@@ -61292,7 +61292,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:19:1)
 
 
-**ולמדה את בני ישראל**ליהושע אומר הקב״‎ה כך.
+**ולמדה את בני ישראל** ליהושע אומר הקב״‎ה כך.
 
 
 ולמדה את בני ישראל, “and teach it to the Children of Israel!” G-d is speaking in this way to Joshua. [Seeing that Moses will no longer be around, as he is dying on this day, it is clear that these words must have been addressed to his successor. Ed.
@@ -61303,7 +61303,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:21:1)
 
 
-**וענתה השירה הזאת**כאילו השירה עונה לאותם שיאמרו למה מצאתנו כל זאת.
+**וענתה השירה הזאת** כאילו השירה עונה לאותם שיאמרו למה מצאתנו כל זאת.
 
 
 וענתה השירה הזאת, “and this song shall testify before them as a witness;” we must imagine this as if the “song” will reply to those who say “why have all these disasters befallen us?”
@@ -61314,7 +61314,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:21:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:21:2)
 
 
-**לפניו**נגדו.
+**לפניו** נגדו.
 
 
 לפניו, “in response to this;”
@@ -61325,7 +61325,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:21:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:21:3)
 
 
-**כי לא תשכח מפי זרעו**אעפ״‎י שיש בה כמה תוכחות יש בסופה נחמות.
+**כי לא תשכח מפי זרעו** אעפ״‎י שיש בה כמה תוכחות יש בסופה נחמות.
 
 
 כי לא תשכח מפי זרעו, “it shall not be forgotten from the mouth of their offspring;” although there are many chastisements, eventually this will end in words of comfort.
@@ -61336,7 +61336,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:23:1)
 
 
-**ויצו את יהושע**הקב״‎ה ציוהו ואריש פר׳‎ קאי.
+**ויצו את יהושע** הקב״‎ה ציוהו ואריש פר׳‎ קאי.
 
 
 ויצו את יהושע, “He commanded Joshua;” The Lord commanded him (not Moses) These words refer to verse 14 in our chapter.
@@ -61347,7 +61347,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:23:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:23:2)
 
 
-**כי אתה תביא**כיון שלא היו ישראל שם לא הוצרך לחלוק להם כבוד כמו למעלה לפיכך אמר **כי אתה תביא את בני ישראל.**
+**כי אתה תביא** כיון שלא היו ישראל שם לא הוצרך לחלוק להם כבוד כמו למעלה לפיכך אמר **כי אתה תביא את בני ישראל.**
 
 
 אתה תביא כי, “for you are going to bring;” seeing that the people were not present at the time when G-d said these words to Joshua, G-d did not have to pay them a special compliment, as Moses had done in verse 7.
@@ -61358,7 +61358,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:25:1)
 
 
-**ויצו משה את הלוים**הנזכרים במקום אחר שהם כהנים ואין לומר לוים ממש שהרי אינם נוגעין בארון.
+**ויצו משה את הלוים** הנזכרים במקום אחר שהם כהנים ואין לומר לוים ממש שהרי אינם נוגעין בארון.
 
 
 ויצו משה את הלוים, “Moses ordered the Levites, etc.” these are the Levites who had been mentioned in verse 9 as the “priests, who were the sons of the Levites;” Moses was not addressing the tribe of the Levites here. After all, the Levites at large were prohibited from touching the Holy Ark, much less carrying it.
@@ -61369,7 +61369,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:28:1)
 
 
-**ואעידה בם את השמים ואת הארץ**זהו מעשה ממש ולעיל שאמר העידותי בכם היום את השמים ואת הארץ אינו רק ספור דברים.
+**ואעידה בם את השמים ואת הארץ** זהו מעשה ממש ולעיל שאמר העידותי בכם היום את השמים ואת הארץ אינו רק ספור דברים.
 
 
 ואעידה בם את השמים ואת הארץ, “and I will appoint as witnesses against them Heaven and Earth.” Here Moses actually appointed Heaven and Earth as witnesses, while earlier (in verse 30.19) he merely told the Jewish people that these would be witnesses against them.
@@ -61380,7 +61380,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:29:1)
 
 
-**אחרי מותי**מופלג שהרי כל ימי יהושע והזקנים שהאריכו ימים אחריו עבדו הם את הקב״‎ה.
+**אחרי מותי** מופלג שהרי כל ימי יהושע והזקנים שהאריכו ימים אחריו עבדו הם את הקב״‎ה.
 
 
 אחרי מותי . It is a historical fact that during the life time of Joshua and the elders of his time who survived him, the Jewish people remained absolutely loyal to G-d and His Torah. (Joshua 24,31)
@@ -61391,7 +61391,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:30:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/31:30:1)
 
 
-**את דברי השירה הזאת**פר׳‎ האזינו לפי שמזכיר בה שספק צרכיהם במדבר ובא״‎י ואיך חטאו וגלו ועתידין להגאל. **שלימא סדרא דפרשת וילך**
+**את דברי השירה הזאת** פר׳‎ האזינו לפי שמזכיר בה שספק צרכיהם במדבר ובא״‎י ואיך חטאו וגלו ועתידין להגאל. **שלימא סדרא דפרשת וילך**
 
 
 את דברי השירה הזאת, “the words of this song;” this is a reference to the next portion, Haazinu, the major part of which consists of Moses’ parting song/poem to his nation. The subject is that G-d had provided for them in the desert as well as in the land of Israel, and how in spite of this they would forsake Him and be exiled, until eventually they would be redeemed from exile.
@@ -61402,7 +61402,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:1)
 
 
-**האזינו השמים**לשון אוזן פירוש הטו אזניכם. ואדסליק מיניה קאי ואעידה בם את השמים ואת הארץ אמר לעדים שישמעו דבר העדות.
+**האזינו השמים** לשון אוזן פירוש הטו אזניכם. ואדסליק מיניה קאי ואעידה בם את השמים ואת הארץ אמר לעדים שישמעו דבר העדות.
 
 
 האזינו השמים, “hearken o heaven, etc.;” the word האזינו is derived from אזן, “ear.” Moses asks the heavens and the earth to lend their ears to what he is about to say. This is a direct continuation of the last verse in the previous portion, Vayelech, in which he had announced this poem/song to the people. He now calls on the eternal heaven and earth to act as witnesses to what he had to say, seeing that he, as a mortal, cannot do so anymore.
@@ -61413,7 +61413,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:2)
 
 
-**האזינו השמים**שהרי לפניכם נתתי לכם את התורה שנאמר כי מן השמים דברתי עמכם.
+**האזינו השמים** שהרי לפניכם נתתי לכם את התורה שנאמר כי מן השמים דברתי עמכם.
 
 
 האזינו השמים, “you have been witnesses when I gave the Torah to this people,” as Moses quoted G-d as saying in Exodus 20,20: כי מן השמים דברתי עמכם, “for I have spoken with you from the heaven”.
@@ -61424,7 +61424,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:3)
 
 
-**ותשמע הארץ**שעליה עמדו כשאמרו נעשה ונשמע.
+**ותשמע הארץ** שעליה עמדו כשאמרו נעשה ונשמע.
 
 
 ותשמע הארץ, “hear o earth,” singular mode, there being only one earth, seeing that the people were standing on it when they had said: נעשה ונשמע, “we will carry out the laws of the Torah as soon as we will hear them” (Exodus 24,7).
@@ -61435,7 +61435,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:4)
 
 
-**האזינו**על שם שהם מרובים כמ״‎ש רבותינו ז״‎ל שהם שבעה אמר להם לשון רבים.
+**האזינו** על שם שהם מרובים כמ״‎ש רבותינו ז״‎ל שהם שבעה אמר להם לשון רבים.
 
 
 האזינו, Moses addresses the heavens in the plural mode as the Sages suggested (in TB Hagiga 12b) there are seven different heavens.
@@ -61446,7 +61446,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:5)
 
 
-**ותשמע הארץ**והארץ היא יחידה אמר בה לשון יחיד.
+**ותשמע הארץ** והארץ היא יחידה אמר בה לשון יחיד.
 
 
 ותשמע הארץ, But the earth is only one, therefore he addresses the earth in the singular mode.
@@ -61457,7 +61457,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:6](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:6)
 
 
-**האזינו השמים, ותשמע הארץ**עליו נאמר שמעו שמים והאזיני ארץ כי ה׳‎ דבר. משה רבינו היה באותו פרק רחוק מן השמים ועומד בארץ לפיכך נתן האזנה לשמים שכן מנהג הוא שאומר לאותו העומד רחוק לשון האזנה שיטה אזנו לשמוע ע״‎י שהוא רחוק ונתן שמיעה לארץ שאין לומר לקרוב בלשון האזנה אלא בלשון שמיעה. אבל ישעיה שהיה מדבר בשמו של הקב״‎ה נתן שמיעה לשמים והאזנה לארץ. וי״‎מ למפרע האזנה שייכא במקום שהוא קרוב ושמיעה שהוא מקום רחוק משה שרגילותו היא בשמים אמר **האזינו השמים, ותשמע הארץ**שהיתה רחוקה ממנו בא ישעיה ואמר סמך לדבר שמעו שמים שהיה רחוק מהם והאזיני ארץ שהיה קרוב לה.
+**האזינו השמים, ותשמע הארץ** עליו נאמר שמעו שמים והאזיני ארץ כי ה׳‎ דבר. משה רבינו היה באותו פרק רחוק מן השמים ועומד בארץ לפיכך נתן האזנה לשמים שכן מנהג הוא שאומר לאותו העומד רחוק לשון האזנה שיטה אזנו לשמוע ע״‎י שהוא רחוק ונתן שמיעה לארץ שאין לומר לקרוב בלשון האזנה אלא בלשון שמיעה. אבל ישעיה שהיה מדבר בשמו של הקב״‎ה נתן שמיעה לשמים והאזנה לארץ. וי״‎מ למפרע האזנה שייכא במקום שהוא קרוב ושמיעה שהוא מקום רחוק משה שרגילותו היא בשמים אמר **האזינו השמים, ותשמע הארץ** שהיתה רחוקה ממנו בא ישעיה ואמר סמך לדבר שמעו שמים שהיה רחוק מהם והאזיני ארץ שהיה קרוב לה.
 
 
 האזינו השמים ותשמע הארץ, the prophet Isaiah (Isaiah 1,2) took his cue from Moses, when he said: שמעו שמים והאזיני ארץ, “hear o heavens and give ear o earth;” when Moses recited this poem he was far from heaven, standing on earth; this is why the verb to describe hearing that he used was האזינו when addressing the heavens. One normally addresses first the people most distant and asks them to pay attention to what one has to say. Isaiah, who spoke at the instruction of the Lord, felt closer to heaven at that time, so that he reversed the use of the terms שמע and האזין respectively. When speaking to someone close by, the expression !האזין is not appropriate. Isaiah, at the time, considered himself as closer to heaven than to earth, seeing that he delivered a message from G-d in the heaven. Some commentators feel that exactly the opposite is true, and that the expression האזין, is the correct expression to be used when addressing someone close by, whereas the expression שמע is reserved for some further away. Moses who was so familiar with heaven and what goes on there, commenced with. האזינו therefore, and used the term שמע to call on the earth to listen, as by that time he was no longer at home on earth and had almost been completely absorbed by the heavenly regions.
@@ -61468,7 +61468,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:7](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:7)
 
 
-**השמים**צבא השמים.
+**השמים** צבא השמים.
 
 
 השמים, with the definitive prefix ה, makes it plain that he addresses the whole range of angels who have their homes in heavenly regions.
@@ -61479,7 +61479,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:8](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:1:8)
 
 
-**והארץ**צבא הארץ.
+**והארץ** צבא הארץ.
 
 
 והארץ, and similarly, all the forces active on earth as part of what we call: “nature.”
@@ -61490,7 +61490,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:1)
 
 
-**יערף כמטר לקחי**דברים שאני אומר לכם אינם דברים בטלים אלא כשם שהמטר יורד ואין הנאתו וטיבו נכרין ונראין וסוף שמגדל פירות, אף כך **לקחי**ו**אמרתי**. ד״‎א לשון תפלה הוא יהי רצון שלא ישובו דברי ריקם אלא יעשו פירות בלבות השומעים כמעשה המטר והטל בארץ להולידה ולהצמיחה. הזכיר כאן ד׳‎ רוחות העולם כשם שהעיד עליהם שמים וארץ כך העיד עליהם ארבע רוחות העולם שאם ישמרו התורה ינשבו להם רוחות טובות.
+**יערף כמטר לקחי** דברים שאני אומר לכם אינם דברים בטלים אלא כשם שהמטר יורד ואין הנאתו וטיבו נכרין ונראין וסוף שמגדל פירות, אף כך **לקחי** ו**אמרתי**. ד״‎א לשון תפלה הוא יהי רצון שלא ישובו דברי ריקם אלא יעשו פירות בלבות השומעים כמעשה המטר והטל בארץ להולידה ולהצמיחה. הזכיר כאן ד׳‎ רוחות העולם כשם שהעיד עליהם שמים וארץ כך העיד עליהם ארבע רוחות העולם שאם ישמרו התורה ינשבו להם רוחות טובות.
 
 
 יערוף כמטר לקחי, “may my discourse come down as rain;” the words that I am going to address to you are not meaningless, but just as the value of the rain when it comes down to earth is not immediately visible and felt as a benefit, nonetheless eventually it is responsible for the growing and ripening of the fruit on the trees, and its benefit becomes evident.” An alternate interpretation of Moses’ introductory comments: may it be the Lord’s will that my words will not return to me empty, but that they will grow like fruit in your hearts and in the hearts of all those who listen to them. May they act like the dew on the earth which promotes the growth of the grain crops. Moses mentions four different directions on earth here, as we will see, and just as he has called heaven and earth as witnesses, he appeals separately to all the four winds blowing from the four directions on the surfaces of the earth, north and south, east and west. He implies that if the Jewish people will conduct themselves as G-d wishes them to conduct themselves, the winds from each of these four directions will blow beneficially for them. Moses now addresses the four winds of Heaven. Just as he asked Heaven and Earth testify, so does he request the Winds to serve as witnesses. And if the Jewish people will observe the Torah, then these witnesses will direct benevolent winds toward them
@@ -61501,7 +61501,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:2)
 
 
-**יערף כמטר**זהו רוח מערבי שבא מעורפו של עולם ודרכו להביא מטר.
+**יערף כמטר** זהו רוח מערבי שבא מעורפו של עולם ודרכו להביא מטר.
 
 
 יערוף כמטר, this is a reference to west wind which originates in the neck of the world and usually brings rain in its wake.
@@ -61512,7 +61512,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:3)
 
 
-**תזל כטל**רוח צפוני שהיא נוחה כטל.
+**תזל כטל** רוח צפוני שהיא נוחה כטל.
 
 
 תזל כטל אמרתי, “may my speech distil just as the dew.” This is a reference to the northern wind, which is pleasant just like the dew.
@@ -61523,7 +61523,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:4)
 
 
-**כשעירם**רוח דרומית שמשתערת כשעירים.
+**כשעירם** רוח דרומית שמשתערת כשעירים.
 
 
 כשעירים עלי דשא, “as the small rain on the tender grass;” this is a reference to the wind blowing from the south which is stormy like its namesake, the billy goats.
@@ -61534,7 +61534,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:2:5)
 
 
-**וכרביבים**רוח מזרחית שמרבה זרעים ומגדלת צמחים. והם מנשבות בכל יום רוח מזרחית בבוקר ורוח דרומית בחצי היום רוח מערבית בתחלת הלילה ורוח צפונית בחצי הלילה בימות החמה יפה ובימות הגשמים קשה רוח דרומית למפרע, מערבית לעולם קשה מזרחית לעולם יפה.
+**וכרביבים** רוח מזרחית שמרבה זרעים ומגדלת צמחים. והם מנשבות בכל יום רוח מזרחית בבוקר ורוח דרומית בחצי היום רוח מערבית בתחלת הלילה ורוח צפונית בחצי הלילה בימות החמה יפה ובימות הגשמים קשה רוח דרומית למפרע, מערבית לעולם קשה מזרחית לעולם יפה.
 
 
 כרביבים, “and like the showers on the herbs.” This is a reference to the east wind, which is beneficial for seedlings and which blows most of the day. According to the opinion of our author, the east wind blows mostly in the morning, the south wind around noon, the west wind at the beginning of the night, and the northern wind around midnight. The northern wind is prevalent during the summer, when it is welcome, whereas when it blows in the winter it is difficult to bear; the opposite is the case with the wind originating in the south. The western wind is difficult to bear at any time. Eastern winds are always welcome [I presume the latter observations are meant to describe human reactions, as opposed to the reactions of the earth. Ed.].
@@ -61545,7 +61545,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:3:1)
 
 
-**כי שם ה׳‎ אקרא**לעיל קאי אתם שמים וארץ וד׳‎ רוחות העולם וכל אשר בכם צריכין אתם לידע ליתן גודל ושבח להקב״‎ה כשאזכיר שמו בקריאת התורה וכן הוא אומר הללוהו שמים וארץ, ואומר השמים מספרים כבוד אל וגו', שהרי בה אתם מתקיימים כדכתיב אם לא בריתי יומם ולילה חוקות שמים וארץ לא שמתי, ובשם זה שאני קורא נבראתם כי יש בו ד׳‎ אותיות יו״‎ד ה״‎א וא״‎ו ה״‎א, והם עושים שש תיבות כנגד ד׳‎ רוחות והשמים וארץ שנבראו בו.
+**כי שם ה׳‎ אקרא** לעיל קאי אתם שמים וארץ וד׳‎ רוחות העולם וכל אשר בכם צריכין אתם לידע ליתן גודל ושבח להקב״‎ה כשאזכיר שמו בקריאת התורה וכן הוא אומר הללוהו שמים וארץ, ואומר השמים מספרים כבוד אל וגו', שהרי בה אתם מתקיימים כדכתיב אם לא בריתי יומם ולילה חוקות שמים וארץ לא שמתי, ובשם זה שאני קורא נבראתם כי יש בו ד׳‎ אותיות יו״‎ד ה״‎א וא״‎ו ה״‎א, והם עושים שש תיבות כנגד ד׳‎ רוחות והשמים וארץ שנבראו בו.
 
 
 כי שם ה' אקרא, “for I will proclaim the Holy Name of the Lord;” this refers to Moses’ previous reference to heaven and earth; he tells his people that at all times they need to proclaim the greatness of the Lord both in heaven an on earth; this is similar to the psalmist proclaiming in Psalms 69,35: הללוהו שמים וארץ, “praise the heavens and the earth!” The psalmist also phrases this thought when he said (Psalms 19,2) השמים מספרים כבוד אל, “the heavens tell of the glory of G-d.” We do all this whenever we read the Torah in public and a forum of ten male adults is present. The prophet Jeremiah, 33,25, has taught us that G-d is on record as saying that if it were not for His covenant with the Jewish people, He would not consider it worthwhile to have created the universe, i.e. day or night and all of nature that goes with it. The letters in the names of G-d themselves provide a hint, 6 letters which in addition to the four directions of earth point to heaven and earth themselves, [i.e. the number 6 reminding us of the number of days G-d took to create our universe.]
@@ -61556,7 +61556,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:3:2)
 
 
-**כי שם ה׳‎ אקרא**מתורגם בתרגום ירושלמי אמר משה נביאה וי לכון רשיעיא דמדכרין שמיה דקודשא ארום לית אפשר לחד מן מלאכי מרומא למדכר שמא מפרשא עד זמן דאינון אמרין, קק״‎ק תלת זימני ומנהון יליף משה דלא הוה מדכר שמא מפרשא עד זמן דהוה מחנך פומיה בעשרים וחד מלין דאינון תמנין וחמש אתין, פי׳‎ מן האזינו עד הזכרת ה׳‎ יש כ״‎א תיבות מן פ״‎ה אותיות והכי איתא בספרי: אמר משה די לי שאהיה אחר שבעה מלאכים פי׳‎ הם מזכירין את השם אחר שלש תיבות קדוש קדוש קדוש ודי לי אחר ז׳‎ מהם כלומר להזכיר השם אחר ז׳‎ פעמים שלש תיבות שהם כ״‎א תיבות והם התיבות שמן האזינו עד הזכרת השם. לפיכך תקנו חכמים עשרים ואחת תיבות בקדושה שבכל יום קודם הזכרת השם וזהו סדרן: נקדש שמך בעולם כשם שמקדישים אותו בשמי מרום וכן כתוב על יד נביאך וקרא זה אל זה ואמר קדוש קדוש קדוש ה׳‎ וכו'. ובקדושת יוצר שבת שמונים וחמש אותיות וזהו פרטן נקדישך ונעריצך כסוד שיח שרפי קדש המקדישים שמך בקדש ככתוב על יד נביאך וקרא זה אל זה ואמר קק״‎ק, וכן במוסף אין לנו להזכיר את השם קודם פ״‎ה אותיות וזהו סדר הקריאה ופרט הכתיבה: כתר יתנו לך המוני מעלה עם עמך קבוצי מטה יחד קדושה לך ישלשו ככתוב על יד נביאך וקרא זה אל זה ואמר קק״‎ק.
+**כי שם ה׳‎ אקרא** מתורגם בתרגום ירושלמי אמר משה נביאה וי לכון רשיעיא דמדכרין שמיה דקודשא ארום לית אפשר לחד מן מלאכי מרומא למדכר שמא מפרשא עד זמן דאינון אמרין, קק״‎ק תלת זימני ומנהון יליף משה דלא הוה מדכר שמא מפרשא עד זמן דהוה מחנך פומיה בעשרים וחד מלין דאינון תמנין וחמש אתין, פי׳‎ מן האזינו עד הזכרת ה׳‎ יש כ״‎א תיבות מן פ״‎ה אותיות והכי איתא בספרי: אמר משה די לי שאהיה אחר שבעה מלאכים פי׳‎ הם מזכירין את השם אחר שלש תיבות קדוש קדוש קדוש ודי לי אחר ז׳‎ מהם כלומר להזכיר השם אחר ז׳‎ פעמים שלש תיבות שהם כ״‎א תיבות והם התיבות שמן האזינו עד הזכרת השם. לפיכך תקנו חכמים עשרים ואחת תיבות בקדושה שבכל יום קודם הזכרת השם וזהו סדרן: נקדש שמך בעולם כשם שמקדישים אותו בשמי מרום וכן כתוב על יד נביאך וקרא זה אל זה ואמר קדוש קדוש קדוש ה׳‎ וכו'. ובקדושת יוצר שבת שמונים וחמש אותיות וזהו פרטן נקדישך ונעריצך כסוד שיח שרפי קדש המקדישים שמך בקדש ככתוב על יד נביאך וקרא זה אל זה ואמר קק״‎ק, וכן במוסף אין לנו להזכיר את השם קודם פ״‎ה אותיות וזהו סדר הקריאה ופרט הכתיבה: כתר יתנו לך המוני מעלה עם עמך קבוצי מטה יחד קדושה לך ישלשו ככתוב על יד נביאך וקרא זה אל זה ואמר קק״‎ק.
 
 
 כי שם ה' אקרא, these words have been interpreted by the author of the Targum Jerusalem (32.3) as meaning that Moses prophesied: “woe to you sinful the gentiles who mention the Holy Name of the Lord;” Even the angels are not able to pronounce that holy name until after the Jewish people here on earth have proclaimed it in the kedushah, by saying: קדוש קדוש קדוש three times. It was Moses who here provided the key to praising G-d in this mode. There are 21 words from the beginning of our portion, containing 85 letters. According to the Sifri, Moses said: “I am satisfied to be immediately behind in rank to seven angels,” i.e. to recite the holy Name of G-d after these twenty one words. This is the reason why the sages arranged for the part of our daily prayers known as “kedushah” to comprise a total of 21 words. [The 21 words are: נקדש את שמך בעולם כשם שמקדישים אותו בשמי מרום, וכן כתוב על יד נביאך וקרא זה אל זה ואמר קדוש קדוש קדוש. In the corresponding morning kedushah prayer on Sabbath mornings, there are 85 words, beginning with: נקדישך ונעריצך כסוד שיח שרפי קודש המקדישים שמך בקודש וגו'. We are not allowed to pronounce the critical words: קדוש קדוש קדוש until after an introduction of 85 words. The same is true of the kedushah prayer in the mussaph service, which commences with words: 'כתר יתנו לך המוני מעלה וגו.]
@@ -61567,7 +61567,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:4:1)
 
 
-**הצור תמים פעלו**אדלעיל קאי לשמים ולארץ וד׳‎ רוחות.
+**הצור תמים פעלו** אדלעיל קאי לשמים ולארץ וד׳‎ רוחות.
 
 
 הצור תמים פעליו, “The Rock, all of whose works are perfect;” this is again a reference to the “heaven and earth,” and the four directions on earth, north south, east and west.
@@ -61578,7 +61578,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:4:2)
 
 
-**תמים פעלו**פעולותיו בתמימות ושלמות שלא כמדת הקב״‎ה מדת בשר ודם מדת בשר ודם בונה בנין אין פעולתו תמימה ושלמה שהרי לא בנה העצים והאבנים והעפר אבל סודרן זה על זה אבל הקב״‎ה פעלו תמים ושלם שהוא בורא את הכל.
+**תמים פעלו** פעולותיו בתמימות ושלמות שלא כמדת הקב״‎ה מדת בשר ודם מדת בשר ודם בונה בנין אין פעולתו תמימה ושלמה שהרי לא בנה העצים והאבנים והעפר אבל סודרן זה על זה אבל הקב״‎ה פעלו תמים ושלם שהוא בורא את הכל.
 
 
 תמים פעליו, all of G-d’s activities are performed in a perfect manner, as opposed to the works performed by man. When a human being constructs a building it will always be found that when he reviews it, that he had omitted something which needs replacing, adding, removing, or changing. Not so with anything G-d has constructed. One of the reasons man cannot complete something perfectly at the first try is that he has not created the raw materials that he uses in the building’s construction.
@@ -61589,7 +61589,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:4:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:4:3)
 
 
-**כי כל דרכיו משפט**לפי שרוצה לספר איך לקח נקמה מישראל ואח״‎כ מעמים אחרים. בישראל הצדיק תחלה את הדין שכל עניניו במשפט ובצדק כמו שמפרש והולך.
+**כי כל דרכיו משפט** לפי שרוצה לספר איך לקח נקמה מישראל ואח״‎כ מעמים אחרים. בישראל הצדיק תחלה את הדין שכל עניניו במשפט ובצדק כמו שמפרש והולך.
 
 
 כי כל דרכיו משפט, “for all His ways are just;” Moses wants to tell the Jewish people that although in the limited time that man spends on earth he cannot always live long enough; however, all that G-d has planned works out perfectly in the end, the fact is that G-d judges His people first for their wrong doings, (something that results in their repentance and rehabilitation) whereas He deals with the gentile nations later but they will not then have a chance to rehabilitate themselves.) The details of how this works will be spelled out in the verses following.
@@ -61600,7 +61600,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:5:1)
 
 
-**שחת לו לא בניו מומם. שחת לו**הקב״‎ה אותם שלא היו בניו. כענין שאמר הושע לא עמי אתם. ועונותיכם הטו אלה שנקראו **לא בניו**. ד״‎א אם שחת הוא ונפרע מבני אדם לא לו אין הדבר עליו כדכתיב כי לא ענה מלבו ויגה בני איש.
+**שחת לו לא בניו מומם. שחת לו** הקב״‎ה אותם שלא היו בניו. כענין שאמר הושע לא עמי אתם. ועונותיכם הטו אלה שנקראו **לא בניו**. ד״‎א אם שחת הוא ונפרע מבני אדם לא לו אין הדבר עליו כדכתיב כי לא ענה מלבו ויגה בני איש.
 
 
 שחת לו לא בניו, “Is corruption His? No His children’s is the blemish.” Did G-d cause them to become corrupted, so that they would no longer be His children? Compare Hoseah 2,1: !לא עמי אתם, “You are not My people!” Rather it was your sins which have made you corrupt, so that you are no longer fit to be identified with your “father” in heaven.
@@ -61611,7 +61611,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:5:2)
 
 
-**בניו מומם**דוגמא כי משחתם בהם מום בם פי׳‎ מהם באה ההשחתה.
+**בניו מומם** דוגמא כי משחתם בהם מום בם פי׳‎ מהם באה ההשחתה.
 
 
 בניו מומם, “His children have become blemished, have caused it themselves;” Compare Leviticus 22,25, (according to Seforno) כי משחתם בהם מום בם, “for their corruption is within them, not only external.”
@@ -61622,7 +61622,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:6:1)
 
 
-**הלה׳‎ תגמלו זאת**בתמיהה לעבוד יראה אחרת.
+**הלה׳‎ תגמלו זאת** בתמיהה לעבוד יראה אחרת.
 
 
 ?הלה' תגמלו זאת, ”is this how you requite the Lord?” Do you repay His favours to you by worshipping other deities?
@@ -61633,7 +61633,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:6:2)
 
 
-**ולא חכם**לא החכים כתרגומו ולא חכימו ומה שכולו קמץ היינו בשביל האתנחתא.
+**ולא חכם** לא החכים כתרגומו ולא חכימו ומה שכולו קמץ היינו בשביל האתנחתא.
 
 
 ולא חכם, ”you surely are most unwise!” You have not acquired any wisdom. The word is a verb, i.e. החכים, “he became wise.” The reason why we have two vowels kametz here is on account of the phrase here terminating with the dividing cantillation sign etnachta.
@@ -61644,7 +61644,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:6:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:6:3)
 
 
-**קנך**לשון תקון ובריאה כמו הר זה קנתה ימינו.
+**קנך** לשון תקון ובריאה כמו הר זה קנתה ימינו.
 
 
 קנך, from תקון, healthy, in good condition. Compare Psalms 78,54: הר זה קנתה ימינו, “His right hand had acquired this mountain.”
@@ -61655,7 +61655,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:7:1)
 
 
-**זכר ימות עולם**עכשיו מזכיר והולך החסדים שהקב״‎ה עשה עם ישראל.
+**זכר ימות עולם** עכשיו מזכיר והולך החסדים שהקב״‎ה עשה עם ישראל.
 
 
 זכור ימות עולם, “remember the days of old;” Moses now proceeds to remind the people of a whole list of acts of loving kindness G-d had performed for them (B’chor shor)
@@ -61666,7 +61666,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:7:2)
 
 
-**בינו שנות דר ודר**שהרי קודם שהיו ישראל בעולם היה הקב״‎ה מתקן להם מקום.
+**בינו שנות דר ודר** שהרי קודם שהיו ישראל בעולם היה הקב״‎ה מתקן להם מקום.
 
 
 בינו שנות דור ודור, “consider the years of many generations.” G-d had prepared a specific land on earth for the Jewish people already long before they had come into existence. (B’chor shor)
@@ -61677,7 +61677,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:8:1)
 
 
-**בהנחל עליון גוים**שהנחיל לכל אומה ואומה את נחלתה.
+**בהנחל עליון גוים** שהנחיל לכל אומה ואומה את נחלתה.
 
 
 בהנחל עליון גוים, “When the Most High gave to the gentile nations, etc.;” He allocated to each nation its territory on earth.
@@ -61688,7 +61688,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:8:2)
 
 
-**בהפרידו בני אדם**בדור הפלגה שהפרידן והלכו איש איש למקומו.
+**בהפרידו בני אדם** בדור הפלגה שהפרידן והלכו איש איש למקומו.
 
 
 בהפרידו בני אדם, “at the time when He separated the children of man,” i.e. after the destruction of the Tower they had built. (Genesis chapter 11, 19)
@@ -61699,7 +61699,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:8:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:8:3)
 
 
-**יצב גבלת עמים למספר בני ישראל**בירר נחלה לי״‎ב שבטים שעדין לא נולדו ומסרה לי״‎ב בני כנען שהם עבדי בני שם כדכתיב ויהי כנען עבד למו, שלא יוכל לערער עליה כלום דמה שקנה עבד קנה רבו ושמרו אותה עד שבאו ישראל אדוניהם ונטלוה מידם וכן פי׳‎ למעלה בסוף פרשת קדושים. ובני כנען י״‎ב היו כדכתיב וכנען ילד את צידון בכורו ואת חת ואת היבוסי ואת האמורי ואת הגרגשי ואת החוי ואת הערקי ואת הסיני ואת הארודי ואת הצמרי ואת החמתי והם י״‎א ואחר נפוצו משפחות הכנעני שנחלקה אחת ממשפחותיו לשתים ויצא ממנו הפריזי שאינו מנוי כאן הרי י״‎ב למספר בני ישראל.
+**יצב גבלת עמים למספר בני ישראל** בירר נחלה לי״‎ב שבטים שעדין לא נולדו ומסרה לי״‎ב בני כנען שהם עבדי בני שם כדכתיב ויהי כנען עבד למו, שלא יוכל לערער עליה כלום דמה שקנה עבד קנה רבו ושמרו אותה עד שבאו ישראל אדוניהם ונטלוה מידם וכן פי׳‎ למעלה בסוף פרשת קדושים. ובני כנען י״‎ב היו כדכתיב וכנען ילד את צידון בכורו ואת חת ואת היבוסי ואת האמורי ואת הגרגשי ואת החוי ואת הערקי ואת הסיני ואת הארודי ואת הצמרי ואת החמתי והם י״‎א ואחר נפוצו משפחות הכנעני שנחלקה אחת ממשפחותיו לשתים ויצא ממנו הפריזי שאינו מנוי כאן הרי י״‎ב למספר בני ישראל.
 
 
 יצב גבולות עמים למספר בני ישראל, “He set the borders of the peoples according to the number of the Children of Israel.” He set aside 12 portions of land for the as yet unborn 12 founding fathers of the Jewish nation. There is a tradition that the twelve sons of Canaan (listed in Genesis chapter 10, where eleven have been named) who used to be slaves of the descendants of Shem, son of Noach, as per the curse of their grandfather Noach, received the lands which in due course were taken over from them by the 12 tribes of Israel under the leadership of Joshua. When the Israelites took over, the former inhabitants had no legal claim against the at all, as whatever slaves “own,” is really the property of their masters, and seeing that the Israelites were descendants of Shem, the Canaanites’ master, they had not had any title to that land ever. It is not surprising that one these tribes of Canaan split into two, during the approximately 300 years between the end of the deluge and the time of Avraham. The author has mentioned this tradition already in his commentary on Leviticus 20,24.
@@ -61710,7 +61710,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:9:1)
 
 
-**כי חלק ה׳‎ עמו**מכל האומות לקחן לחלקו.
+**כי חלק ה׳‎ עמו** מכל האומות לקחן לחלקו.
 
 
 כי חלק ה׳ עמו, “for the portion of the Lord is His people.” He took His own share just as all the nations of the earth took a share each. (B’chor shor)
@@ -61721,7 +61721,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:9:2)
 
 
-**יעקב חבל נחלתו**כפל מלה הוא וחבל לשון חלק כמו חבלים נפלו לי בנעימים ולשון חבל שייך גבי נחלה לפי שמודדים בו את הקרקע.
+**יעקב חבל נחלתו** כפל מלה הוא וחבל לשון חלק כמו חבלים נפלו לי בנעימים ולשון חבל שייך גבי נחלה לפי שמודדים בו את הקרקע.
 
 
 יעקב חבל נחלתו, “Yaakov the lot of His inheritance;” there is a repetition here as the word חבל is understood as meaning the same as the word חלק. We find this word used in this sense in Psalms 16.6: חבלים נפלו לי, “tracts of land have fallen to my lot;” the same word is also used as meaning: “inheritance,” as one measures land by using a חבל, “rope.” (B’chor shor)
@@ -61732,7 +61732,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:12:1)
 
 
-**בדד ינחנו**בספרי דורשו לשון מנוחה עתיד אני להושיב אתכם בנחת רוח בעולם.
+**בדד ינחנו** בספרי דורשו לשון מנוחה עתיד אני להושיב אתכם בנחת רוח בעולם.
 
 
 בדד ינחנו, “the Lord all by Himself did lead him;” in the Sifri, the word ינחנו is perceived as derived from מנוחה “rest;” G-d is understood by Moses as promising that in the future the Jewish people will experience rest and contentment in the world.
@@ -61743,7 +61743,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:1)
 
 
-**ירכבהו על במותי ארץ**עליו נאמר והרכבתיך על במותי ארץ וגו'.
+**ירכבהו על במותי ארץ** עליו נאמר והרכבתיך על במותי ארץ וגו'.
 
 
 ירכיבהו על במותי ארץ, “He would make him ride on the high places on the earth;” we have a parallel of this promise in Isaiah 58,14: והרכבתיך על במותיך תדרוך, “I’ll set you astride the heights of the earth.”
@@ -61754,7 +61754,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:2)
 
 
-**ירכבהו על במותי ארץ**שרי ארץ כמו ואתה על במותימו תדרוך. **במותי**יתר וא״‎ו והמ״‎ם בחטף קמץ.
+**ירכבהו על במותי ארץ** שרי ארץ כמו ואתה על במותימו תדרוך. **במותי** יתר וא״‎ו והמ״‎ם בחטף קמץ.
 
 
 במותי ארץ, “the princes of the earth;” as in Deuteronomy 33 29: ואתה על במותימו תדרוך, “and you shall tread on their high places.” The letter ו is extraneous, and the letter מ should have a short vowel kametz, chataf kametz.
@@ -61765,7 +61765,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:3)
 
 
-**וינקהו דבש מסלע**הוא דבש התמרים הגדלים בדקלים שבסלעים ושבהרים. ד״‎א **דבש מסלע**הוא דבש דבורים שהדבורים מביאים בנקיקי הסלעים כדמתרגם רב יוסף כאשר תעשינה הדבורים כמה דנתזן דברייתא ושיטן ברום עלמא ומייתן דובשא מעשבא טוריא.
+**וינקהו דבש מסלע** הוא דבש התמרים הגדלים בדקלים שבסלעים ושבהרים. ד״‎א **דבש מסלע** הוא דבש דבורים שהדבורים מביאים בנקיקי הסלעים כדמתרגם רב יוסף כאשר תעשינה הדבורים כמה דנתזן דברייתא ושיטן ברום עלמא ומייתן דובשא מעשבא טוריא.
 
 
 ויניקהו דבש מסלע, “He made him suck honey from a rock;” this is a reference to the honey from dates which grows on palm trees between rocks and in the mountains. An alternate interpretation: the honey found in the crags of rocks is bee honey, as the bees hide it there. (B’chor shor) This would be in accordance with Rabbi Joseph quoted in the Targum when interpreting the line; כאשר תעשינה הדבורים, “as the bees produce”, on Deuteronomy 1,44.
@@ -61776,7 +61776,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:13:4)
 
 
-**ושמן מחלמיש צור**דרך זיתים להיות גדלים במקום אבנים וצורים.
+**ושמן מחלמיש צור** דרך זיתים להיות גדלים במקום אבנים וצורים.
 
 
 ושמן מחלמיש צור, “and oil out of a flinty rock.” It is the habit of olive trees to grow in areas surrounded by rocky earth., on Deuteronomy 1,44.
@@ -61787,7 +61787,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:14:1)
 
 
-**עם חלב כליות חטה**עם שמן חמדת חטים המובחרים כמו ותכל המלך דוד שהוא כמו ותכל נפש דוד כלתה נפשי לשון חמדה ותאוה. ד״‎א חטים גסות ככליות ועל ידי שיש להם ציירא וחריץ מדמה אותם לכליות.
+**עם חלב כליות חטה** עם שמן חמדת חטים המובחרים כמו ותכל המלך דוד שהוא כמו ותכל נפש דוד כלתה נפשי לשון חמדה ותאוה. ד״‎א חטים גסות ככליות ועל ידי שיש להם ציירא וחריץ מדמה אותם לכליות.
 
 
 עם חלב כליות חטה, “with the kidney fat of wheat.” With the fat from the best grades of wheat, i.e. this kind of wheat is likened to the fat surrounding the kidneys. The kernels of such wheat are described as big as a kidney. These kernels have an indentation and a shape similar to kernels of wheat.
@@ -61798,7 +61798,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:15:1)
 
 
-**עשהו**לשון עושר כמו וישראל עושה חיל פי׳‎ נטש הוא הקב״‎ה המעשירו.
+**עשהו** לשון עושר כמו וישראל עושה חיל פי׳‎ נטש הוא הקב״‎ה המעשירו.
 
 
 עשהו, “Who made him;” the word: עשה here is a simile for wealth, עושר, as in Numbers 24,18: וישראל עושה חיל, where it means that Israel is abandoning the G-d who has made it wealthy.” [This editor admits that he has not understood the interpretation nor its comparison to Numbers 24,18.]
@@ -61809,7 +61809,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:17:1)
 
 
-**לשדים**על שם ששודדים דעתו של אדם נקראו שדים.
+**לשדים** על שם ששודדים דעתו של אדם נקראו שדים.
 
 
 לשדים, “to demons;” the word is derived from the root שדד, “to ruin, lay waste.” Demons have that effect on the brains of human beings. (B’chor shor)
@@ -61820,7 +61820,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:17:2)
 
 
-**לא ידעום**בהקב״‎ה נאמר וידע אלקים כי ידעתי את מכאוביו אבל הם התועבות לא ידעום בצרתם ולא יעזבו להם ולמה לא ידעום שהם **חדשים**ו**מקרוב באו**תמול פסלו יוצרו.
+**לא ידעום** בהקב״‎ה נאמר וידע אלקים כי ידעתי את מכאוביו אבל הם התועבות לא ידעום בצרתם ולא יעזבו להם ולמה לא ידעום שהם **חדשים** ו**מקרוב באו** תמול פסלו יוצרו.
 
 
 לא ידעום, “that they have not known;” the brain of human beings is described as not possessing knowledge, as opposed to G-d Who is always described as “knowing,” i.e. וידע אלוקים, (Exodus 2,25) or כי ידעתי את מכאוביו, ”for I have known its pains;” (Exodus 3, 7) The socalled “deities” which idolaters worship have absolutely no knowledge of the emotions of the people who worship them. As to the reason why such “deities” cannot help their worshippers, this is because they are new, often even of more recent origin than their worshippers, .חדשים מקרוב באו
@@ -61831,7 +61831,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:17:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:17:3)
 
 
-**לא שערום אבתיכם**לא פקדום אבותיכם ולא חששו בהם, לשון פוקד עון דמתרגמינן מסער.
+**לא שערום אבתיכם** לא פקדום אבותיכם ולא חששו בהם, לשון פוקד עון דמתרגמינן מסער.
 
 
 לא שערום אבותיכם, “your fathers had not been in dread of them.” (their hairs, שער, did not stand on edge in fear of them.) Seeing that they did not punish your forefathers, פקד, you had no reason to fear them and sinned relentlessly.
@@ -61842,7 +61842,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:18:1)
 
 
-**צור ילדך**הולידך כמו ילד את שלח ילד את עבר.
+**צור ילדך** הולידך כמו ילד את שלח ילד את עבר.
 
 
 צור ילדך, “of the Rock that begot you,” the word is used in the conjugation kal, actively, although its meaning is causative; we find an example of this mode in Genesis 10,24: וארפכשד ילד את שלח, “and Arpachshad sired Shalach,” instead of הוליד. Similarly, in the same verse: ושלח ילד את עבר, “and Shalach sired Ever.”
@@ -61853,7 +61853,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:18:2)
 
 
-**תשי**היו״‎ד שבתשי כיו״‎ד מאל תמחי שהוא כמו אל תמח.
+**תשי** היו״‎ד שבתשי כיו״‎ד מאל תמחי שהוא כמו אל תמח.
 
 
 תשי, “was unmindful;” the letter י in this word, is just like the letter י in Jeremiah 18,23: אלתמחי, where it is also superfluous and the prophet could have written: אל תמח, “do not wipe out!”
@@ -61864,7 +61864,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:18:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:18:3)
 
 
-**מחללך**מוציאך ממצרים במחולות ושירים.
+**מחללך** מוציאך ממצרים במחולות ושירים.
 
 
 מחוללך, “that bore you;” a reminder how when you were (brought out of Egypt you danced for joy and sang songs; מחולות, dances.
@@ -61875,7 +61875,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:20:1)
 
 
-**אסתירה פני מהם**ומתוך כך **אראה מה אחריתם**מה יועיל להם העבודת כוכבים שבחרו.
+**אסתירה פני מהם** ומתוך כך **אראה מה אחריתם** מה יועיל להם העבודת כוכבים שבחרו.
 
 
 אסתירה פני מהם, “I will hide My face from them;” by doing so I will await what awaits them when I do not supervise their fate every minute. We will see how useful the stars will be which they worship instead of Me. (B’chor shor)
@@ -61886,7 +61886,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:20:2)
 
 
-**כי דור תהפכת המה**אתמול אמרו כל אשר דבר ה׳‎ נעשה ונשמע והיום אמרו לעגל אלה אלוהיך ישראל.
+**כי דור תהפכת המה** אתמול אמרו כל אשר דבר ה׳‎ נעשה ונשמע והיום אמרו לעגל אלה אלוהיך ישראל.
 
 
 כי דור תהפוכות המה, “for they are a perverse generation;” only yesterday they said: “we will carry out everything the Lord bids us to do as soon as we will hear the details;” (Exodus 24,7) today they say to a golden calf: “you have taken us out of Egypt.” (Exodus 32,4)
@@ -61897,7 +61897,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:21:1)
 
 
-**בלא עם**אלו כשדים כדכתיב זה העם לא היה.
+**בלא עם** אלו כשדים כדכתיב זה העם לא היה.
 
 
 בלא עם, “with a vile nation.” (literally, a nonation). Compare Isaiah 23,13: "זה העם לא היה" “this nation never existed.”
@@ -61908,7 +61908,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:22:1)
 
 
-**כי אש קדחה באפי**הקנאה קדחה ובערה אש באפי. ד״‎א קדחה כמו נקדחה דוגמא כל אלה חברו שהוא כמו נתחברו.
+**כי אש קדחה באפי** הקנאה קדחה ובערה אש באפי. ד״‎א קדחה כמו נקדחה דוגמא כל אלה חברו שהוא כמו נתחברו.
 
 
 כי אש קדחה באפי, “for a fire is kindled in My ostril;” the jealousy kindled that fire in G-d’s nostril. An alternate interpretation of this simile: though written in the active mode, this word is to be understood as if it had been written in the passive mode, i.e. נקדחה. We have other examples of words written in the active mode actually portraying something that has happened, i.e. passive; one such example is found in Genesis 14,3: כל אלה חברו, “all these (kings) came together,” whereas we would have expected the reflexive/passive mode נתחברו. (Compare Ibn Ezra)
@@ -61919,7 +61919,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:22:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:22:2)
 
 
-**ותאכל ארץ ויבלה**כדי להרעיבם.
+**ותאכל ארץ ויבלה** כדי להרעיבם.
 
 
 ותאכל ארץ ויבולה, “ it has consumed the earth and its produce.” This happened in order to starve your people.
@@ -61930,7 +61930,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:22:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:22:3)
 
 
-**ותלהט מוסדי הרים**מה שהסתיר תחת ההרים להניס מפני פחד האויבים דוגמא עשו להם בני ישראל את המנהרות אשר בהרים. ד״‎א ותלהט מוסדי הרים אפילו בשאול לא יוכלו להמלט מפני האש.
+**ותלהט מוסדי הרים** מה שהסתיר תחת ההרים להניס מפני פחד האויבים דוגמא עשו להם בני ישראל את המנהרות אשר בהרים. ד״‎א ותלהט מוסדי הרים אפילו בשאול לא יוכלו להמלט מפני האש.
 
 
 ותלהט מוסדי הרים, “and sets ablaze the foundations of the mountains.” Anyone hiding beneath the mountains will be forced to flee from fear of the approaching enemies. As an example, we may recall Judges 6,2, when the Israelites had dug tunnels to hide in caves from their adversaries under the mountains. An alternate interpretation of this simile: “setting the base of mountains ablaze,” means that they could not flee there on account of the fire.
@@ -61941,7 +61941,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:23:1)
 
 
-**אספה**לשון אסיפה כמו לספות עוד על חרון אף ה'.
+**אספה** לשון אסיפה כמו לספות עוד על חרון אף ה'.
 
 
 אספה, “I will heap;” from the word אסיפה, collecting. The root is used also in Numbers 32,14: לספות עוד על חרון אף ה', “to augment still further G-d’s anger.
@@ -61952,7 +61952,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:1)
 
 
-**מזי רעב**שרופי רעב כמין למזי לאתונא.
+**מזי רעב** שרופי רעב כמין למזי לאתונא.
 
 
 מזי רעב, “the wasting due to famine;” burned by hunger; compare Daniel 3,19, למזי לאתונא, “to heat up the kiln;”
@@ -61963,7 +61963,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:2)
 
 
-**ולחמי [רשף]**אכולי עוף לשון לכו לחמו בלחמי ולשון ובני רשף יגביהו עוף. ד״‎א **ולחמי**חצים כמו שמה שבר רשפי קשת. ד״‎א **ולחמי**מאש האויבים כמו רשפיה רשפי אש.
+**ולחמי [רשף]** אכולי עוף לשון לכו לחמו בלחמי ולשון ובני רשף יגביהו עוף. ד״‎א **ולחמי** חצים כמו שמה שבר רשפי קשת. ד״‎א **ולחמי** מאש האויבים כמו רשפיה רשפי אש.
 
 
 ולחמי רשף, “their flesh consumed by the vultures;” compare Proverbs 9,5: לכו לחמו בלחמי, “come and eat my bread;” (compare the commentaries on that phrase there.) Compare also Job 5,7: ובני רשף יגביהו עוף, “as the sparks fly upwards.”
@@ -61974,7 +61974,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:3)
 
 
-**ושן בהמת**חיות רעות שכן מצינו חיה נקראת בהמה וקץ עליו העיט וכל בהמת הארץ עליו תחרף.
+**ושן בהמת** חיות רעות שכן מצינו חיה נקראת בהמה וקץ עליו העיט וכל בהמת הארץ עליו תחרף.
 
 
 ###### Chizkuni, Deuteronomy 32:24:4
@@ -61982,7 +61982,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:24:4)
 
 
-**[אשלח**הכא כתיב משקל כבד ודגש לפי שהוא שלוח של השחתה].
+**[אשלח** הכא כתיב משקל כבד ודגש לפי שהוא שלוח של השחתה].
 
 
 ###### Chizkuni, Deuteronomy 32:26:1
@@ -61990,7 +61990,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:26:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:26:1)
 
 
-**אמרתי אפאיהם**אכלה גם הפיאה שלא להניח מהם פיאה.
+**אמרתי אפאיהם** אכלה גם הפיאה שלא להניח מהם פיאה.
 
 
 אמרתי אפאיהם, “I said I would make an end of them;” the word is related to פיאה, “corner, remnant,” I would not even leave a remnant of them. (B’chor shor)
@@ -62001,7 +62001,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:27:1)
 
 
-**ולא ה׳‎ פעל כל זאת**לא באת זו להם מאתו כדי להוכיחם אלא על כי **ידנו רמה.**
+**ולא ה׳‎ פעל כל זאת** לא באת זו להם מאתו כדי להוכיחם אלא על כי **ידנו רמה.**
 
 
 ולא ה' פעל כל זאת, “and that not the Lord had brought all this about.” [Moses is quoting the enemies of the Jewish people. Ed.] They deny that our misfortune was G-d’s way of chastising His people.
@@ -62012,7 +62012,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:28:1)
 
 
-**כי גוי אבד עצות המה**בספרי דורשו רבי יהודה עד ראו עתה כנגד ישראל ור׳‎ נחמיה דורשו כנגד האומות רבי יהודה דורשו כלפי ישראל ולעיל קאי וה״‎ק אמרתי אפאיהם לישראל **כי גוי אבד עצות המה,**אבדו עצה שנתנו להם היא התורה.
+**כי גוי אבד עצות המה** בספרי דורשו רבי יהודה עד ראו עתה כנגד ישראל ור׳‎ נחמיה דורשו כנגד האומות רבי יהודה דורשו כלפי ישראל ולעיל קאי וה״‎ק אמרתי אפאיהם לישראל **כי גוי אבד עצות המה,** אבדו עצה שנתנו להם היא התורה.
 
 
 כי גוי אובד עצות המה , “for they are a people void of counsel;” There are two opposing interpretations in the Sifri concerning who are the subject in this phrase; according to Rabbi Yehudah, the subject are the Jewish people; according to Rabbi Nechemyah, the subject are the gentile nations, who have no concept of how G-d’s ways of educational punishment works. According to RabbiNechemyah the words refer to what the gentile nations were quoted as saying in verse 27. According to Rabbi Yehudah, the Jewish people had rejected all the sound advice G-d had given them about how to live their lives by following the rules of the Torah.
@@ -62023,7 +62023,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:29:1)
 
 
-**לו חכמו**ישראל **ישכילו זאת**מה שהולך ומפרש.
+**לו חכמו** ישראל **ישכילו זאת** מה שהולך ומפרש.
 
 
 לו חכמו, “if they (the Israelites) had been wise;” ישכילו זאת, “they would understand this;” Moses will elaborate on what the “this” is.
@@ -62034,7 +62034,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:29:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:29:2)
 
 
-**יבינו לאחריתם**יסתכלו ויתבוננו אל פורענותם שיש להם בגלותם היינו לאחריתם ומה היה להם להבין.
+**יבינו לאחריתם** יסתכלו ויתבוננו אל פורענותם שיש להם בגלותם היינו לאחריתם ומה היה להם להבין.
 
 
 יבינו לאחריתם, “they would understand that what has happened to them lately had been the natural result of their disloyalty to the covenant they had entered into with Hashem. What should have made them realise all this?
@@ -62045,7 +62045,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:30:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:30:1)
 
 
-**איכה ירדף**וגו׳‎ היאך נשתנה הענין שהיום אחד מן האומות רודף אלף ממנו **ושנים**מהם **יניסו רבבה**ממנו ואמש אחד ממנו רודף אלף מן האומות ושניים ממנו יניסו מהם רבבה ומפני מה אירע להם כך **אם לא כי צורם מכרם**צורם של ישראל מכרם.
+**איכה ירדף** וגו׳‎ היאך נשתנה הענין שהיום אחד מן האומות רודף אלף ממנו **ושנים** מהם **יניסו רבבה** ממנו ואמש אחד ממנו רודף אלף מן האומות ושניים ממנו יניסו מהם רבבה ומפני מה אירע להם כך **אם לא כי צורם מכרם** צורם של ישראל מכרם.
 
 
 איכה ירדוף וגו, “how could one chase a thousand? How could a situation have changed so radically that whereas previously one Israelite could put 1000 gentiles to flight, and two Israelites could put ten thousand adversaries to flight, whereas now one gentile can put one thousand Israelites to flight, whereas by now the situation is reversed? Not only must we marvel at this fact but we must ask ourselves why something like this could have happened? Is it not obvious that this could only have happened because our “Rock” has abandoned us? Our author sites as proof that Moses was not exaggerating (Judges 20,10).
@@ -62056,7 +62056,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:30:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:30:2)
 
 
-**רבבה**עשרת אלפים וראיה לדבר ולקחנו עשרה למאה ומאה לאלף ואלף לרבבה.
+**רבבה** עשרת אלפים וראיה לדבר ולקחנו עשרה למאה ומאה לאלף ואלף לרבבה.
 
 
 רבבה, “ten thousand;”
@@ -62067,7 +62067,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:30:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:30:3)
 
 
-**ושנים יניסו רבבה**הרי אחד רודף חמשת אלפים ובמדה טובה כתיב ורדפו מכם חמשה מאה ומאה מכם רבבה ירדופו הרי אין אחד רודף לכל היותר רק מאה א״‎כ מצינו מדת פורעניות מרובה ממדה טובה אלא י״‎ל דבמדה טובה כתיב בה ונפלו אויבכם לפניכם לחרב ולכך אין צריך לרדוף לאחד רק מאה שהרי יפלו לפניו אבל במדת פורעניות לא כתיב נפילה ולא יהרוג הרודף רק ירדוף לכך אין מיחוש אם הוא רודף כל כך.
+**ושנים יניסו רבבה** הרי אחד רודף חמשת אלפים ובמדה טובה כתיב ורדפו מכם חמשה מאה ומאה מכם רבבה ירדופו הרי אין אחד רודף לכל היותר רק מאה א״‎כ מצינו מדת פורעניות מרובה ממדה טובה אלא י״‎ל דבמדה טובה כתיב בה ונפלו אויבכם לפניכם לחרב ולכך אין צריך לרדוף לאחד רק מאה שהרי יפלו לפניו אבל במדת פורעניות לא כתיב נפילה ולא יהרוג הרודף רק ירדוף לכך אין מיחוש אם הוא רודף כל כך.
 
 
 ושנים יניסו רבבה “and two men can put ten thousand of their adversaries to flight;” in other words, one can even put five thousand of the enemy to flight. When the Israelites were loyal to the Torah, the Torah described Leviticus 26,8, five as putting one hundred of the enemy to flight. When they were disloyal to the Torah the ratio of their enemies putting them to flight is multiplied; in fact when the Israelites pursue their enemies they catch them so fast that no astronomical figures have to be mentioned. The enemies fall before them like flies, do not need to be pursued for any great distance. When the Torah speaks of us fleeing, it does not mention being killed, rather it mentions that we will be so nervous that even when no pursuer is in sight we will flee. (Leviticus 26,17)
@@ -62078,7 +62078,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:31:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:31:1)
 
 
-**כי לא כצורנו צורם**שהרי אין צורם חזק כצורנו ואעפ״‎כ אויבנו פלילים ודיינים עלינו אלא אין לתלות הדבר אלא על כי צורם מכרם ע״‎י עונותם.
+**כי לא כצורנו צורם** שהרי אין צורם חזק כצורנו ואעפ״‎כ אויבנו פלילים ודיינים עלינו אלא אין לתלות הדבר אלא על כי צורם מכרם ע״‎י עונותם.
 
 
 כי לא כצורנו צורם, “for not like our Rock, is their “rock;” this is still part of the rhetorical question asked by Moses in verse 30: “how can one man pursue one thousand?” In spite of all this, our enemies still insist on sitting in judgment of us! Our erstwhile success and present failure can only be ascribed to Divine interference both then and now. It is due to their Rock having sold them because of their sins.”
@@ -62089,7 +62089,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:32:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:32:1)
 
 
-**כי מגפן סדם גפנם**בתמיה וכי מגפנם של סדום הם וממטעם של עמורה ש**ענבמו ענבי רוש**וגו׳‎ כלומר כל מחשבותם לרעה והלא אינם אלא ממטע קדש שנאמר ואנכי נטעתיך שורק וגו'.
+**כי מגפן סדם גפנם** בתמיה וכי מגפנם של סדום הם וממטעם של עמורה ש**ענבמו ענבי רוש** וגו׳‎ כלומר כל מחשבותם לרעה והלא אינם אלא ממטע קדש שנאמר ואנכי נטעתיך שורק וגו'.
 
 
 כי מגפן סדום גפנם, “for is then their vine of the vine of Sodom, and are then their grapes those that originate in Amora? (sister city of Sodom of old) Are all their thoughts sinful as the ones from those two cities, and is there nothing remotely sacred left in their philosophies? Did I not plant them as noble vines, etc.? (Jeremiah 2,21)
@@ -62100,7 +62100,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:34:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:34:1)
 
 
-**הלא הוא כמס עמדי**יום תשלום פורענותם כמו שמפרש והולך.
+**הלא הוא כמס עמדי** יום תשלום פורענותם כמו שמפרש והולך.
 
 
 הלא הוא כמוס עמדי, “is this not laid up in store with Me?” Moses refers to the day when retribution for all their sins will come, as will be explained forthwith.
@@ -62111,7 +62111,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:35:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:35:1)
 
 
-**לי נקם ושלם**עלי לעשות נקמה ותשלומין מישראל.
+**לי נקם ושלם** עלי לעשות נקמה ותשלומין מישראל.
 
 
 לי נקם ושלם, “vengeance is Mine and recompense;” G-d will pay back to the Jewish people for all the sins that He had to watch them indulge in.
@@ -62122,7 +62122,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:35:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:35:2)
 
 
-**וחש עתדת למו**מצינו לשון זכר נופל על לשון נקבה כי יהיה נערה בתולה והיה העיר הקרובה אך בגורל יחלק את הארץ ועוד הרבה.
+**וחש עתדת למו** מצינו לשון זכר נופל על לשון נקבה כי יהיה נערה בתולה והיה העיר הקרובה אך בגורל יחלק את הארץ ועוד הרבה.
 
 
 וחש עתידות למו, “and the things that are to come will make haste in arriving. This is one of the examples of masculine and feminine modes being used apparently indiscriminately. [The word עתידות is in the feminine mode, whereas the word למו, is an adjective in the masculine mode. Ed.] Other examples of such inconsistent grammatical combinations are found in: Deut, 22,23: כי יהיה נערה בתולה, when there is (masculine pronoun) “when there is a young virgin;” or in Deut. 21,3: והיה העיר הקרובה, “and the nearest city will be etc.; the word עיר is feminine, where as the pronoun והיה is in the masculine mode. The author quotes more such examples. And so in this verse: וחש is masculine and עתידות feminine. Ed.]
@@ -62133,7 +62133,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:36:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:36:1)
 
 
-**כי ידין**לשון יסורים כמו כי בם ידין עמים ייסרם ביסורים.
+**כי ידין** לשון יסורים כמו כי בם ידין עמים ייסרם ביסורים.
 
 
 כי ידין, “for He will judge, etc.” this kind of judgment involves the sinner having to endure painful experiences on his body. An example of this is found in Job 36,31: בם ידין עמים, “by means of these things He controls people” (judges people), giving or denying them their food supply.
@@ -62144,7 +62144,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:36:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:36:2)
 
 
-**ועל עבדיו יתנחם**מ״‎מ עליהם יתנחם ע״‎י תשובה וכן מצינו ונחמתי על הרעה אשר דברתי עליהם.
+**ועל עבדיו יתנחם** מ״‎מ עליהם יתנחם ע״‎י תשובה וכן מצינו ונחמתי על הרעה אשר דברתי עליהם.
 
 
 ועל עבדיו יתנחם, “and He will repent Himself for His servants.” When His erstwhile servants who had become disloyal but had subsequently done penitence, He will repent His harsh decrees. We find confirmation of this in Jeremiah18,8.
@@ -62155,7 +62155,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:36:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:36:3)
 
 
-**כי יראה כי אזלת יד**כחם של ישראל. **כי אזלת יד**דוגמא ושבת לנשיא ושכורת ולא מיין.
+**כי יראה כי אזלת יד** כחם של ישראל. **כי אזלת יד** דוגמא ושבת לנשיא ושכורת ולא מיין.
 
 
 כי יראה כי אזלת יד, “when He sees that its strength is spent;” compare Isaiah 51,21: ושכורת ולא מיין, “and drunk but not from wine.”
@@ -62166,7 +62166,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:37:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:37:1)
 
 
-**ואמר אי אלהימו**לכשיהיו ישראל נגאלים ויהיו הם למעלה והאומות למטה ואמר ישראל אי אלהימו של עובדי כוכבים שאין יכולים להציל אומותיהם.
+**ואמר אי אלהימו** לכשיהיו ישראל נגאלים ויהיו הם למעלה והאומות למטה ואמר ישראל אי אלהימו של עובדי כוכבים שאין יכולים להציל אומותיהם.
 
 
 ואמר אי אלהימו, and it is said: “where are their deities?” (a mocking question by Israel’s enemies) It makes fun of the people whom G-d had spent so much effort to redeem from Egypt, and who by now have fallen so low. All the deities they worship now in lieu of their G-d do not have the power between them to help them.
@@ -62177,7 +62177,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:38:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:38:1)
 
 
-**אשר חלב זבחימו**הזבחים שהעובדי כוכבים זובחים לתקרובת עבודת כוכבים שלהם הם עצמם אוכלים ומתפרנסים מאותו תקרובת.
+**אשר חלב זבחימו** הזבחים שהעובדי כוכבים זובחים לתקרובת עבודת כוכבים שלהם הם עצמם אוכלים ומתפרנסים מאותו תקרובת.
 
 
 אשר חלב זבחימו יאכלו, “who did eat the fat of their sacrifices;” the sacrifices offered by the gentile nations to their respective deities. The fact is that the gentiles themselves consume the “offerings” they present to their inert deities.
@@ -62188,7 +62188,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:38:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:38:2)
 
 
-**יקומו ויעזרכם**כל כך יאמרו ישראל לעת הגאולה.
+**יקומו ויעזרכם** כל כך יאמרו ישראל לעת הגאולה.
 
 
 יקומו ויעזרכם, “let them arise now and help you!” The Israelites will say this about the deities of the gentiles when the time for their own salvation has come.
@@ -62199,7 +62199,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:39:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:39:1)
 
 
-**ראו עתה כי אני**וגו׳‎ כך יאמר הקב״‎ה לאלה ששעבדו בישראל.
+**ראו עתה כי אני** וגו׳‎ כך יאמר הקב״‎ה לאלה ששעבדו בישראל.
 
 
 ראו עתה כי אני אני הוא, “See now that I, even I am He;” thus says the Lord to the nations that had enslave Israel.
@@ -62210,7 +62210,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:39:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:39:2)
 
 
-**כי אני אני הוא**אני הוא אשר לא אשתנה.
+**כי אני אני הוא** אני הוא אשר לא אשתנה.
 
 
 כי אני אני הוא, “I am the One Who will not change, always remain the same;”
@@ -62221,7 +62221,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:39:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:39:3)
 
 
-**אני אמית ואחיה.**עליו נאמר ובלע המות לנצח אמית לשעבר בישראל ועכשיו ואחיה **מחצתי**אותם לשעבר **ואני ארפא**להם מכאן ואילך.
+**אני אמית ואחיה.** עליו נאמר ובלע המות לנצח אמית לשעבר בישראל ועכשיו ואחיה **מחצתי** אותם לשעבר **ואני ארפא** להם מכאן ואילך.
 
 
 אני אמית ואחיה, “I kill and I resurrect;” about Him it has been said: ובלע המות לנצח, “He will do away with death forever;” (Isaiah 25,8) now the time has come that I will bring to life מחצתי, “I have wounded;” a reference to what He did to the Israelites in the not too distant past; ואני ארפה, “and I heal;” from now on I will heal them to remain well permanently.
@@ -62232,7 +62232,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:40:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:40:1)
 
 
-**כי אשא אל שמים ידי**כמנהג בני אדם כדי להבין השומעים.
+**כי אשא אל שמים ידי** כמנהג בני אדם כדי להבין השומעים.
 
 
 כי אשא אל שמים ידי, “for I lift up my hand to heaven;” as do human beings in order to ensure that the people present will listen to them.
@@ -62243,7 +62243,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:41:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:41:1)
 
 
-**ותאחז ידי**את החרב במשפט גבורת המלחמה.
+**ותאחז ידי** את החרב במשפט גבורת המלחמה.
 
 
 ותאחז ידי, and My hand will hold on to judgment;” holding on to the sword with one’s hand, in order to administer justice.
@@ -62265,7 +62265,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:2)
 
 
-**וחרבי תאכל בשר**וכי אפשר לחרב שתאכל בשר אלא הריני מאכיל לאחרים ממה שחרבי הורג כענין שנאמר בן אדם אמור לצפור כל כנף ולכל חית השדה וגו׳‎ בשר גבורים תאכלו ודם נשיאי הארץ תשתו וגו׳‎ ואכלתם חלב לשבעה ושתיתם דם לשכרון הכי נדרש בספרי.
+**וחרבי תאכל בשר** וכי אפשר לחרב שתאכל בשר אלא הריני מאכיל לאחרים ממה שחרבי הורג כענין שנאמר בן אדם אמור לצפור כל כנף ולכל חית השדה וגו׳‎ בשר גבורים תאכלו ודם נשיאי הארץ תשתו וגו׳‎ ואכלתם חלב לשבעה ושתיתם דם לשכרון הכי נדרש בספרי.
 
 
 וחרבי תאכל בשר, “and My sword shall devour flesh.” How is it possible for a sword to devour flesh? It means that G-d will arrange for others to be fed with meat as a result of what My sword has accomplished. This can be compared to what Ezekiel wrote in Ezekiel 39,17: בן אדם אמור לצפור כל כנף ולכל חית השדה האספו מסביב על זבחי, “Now you, Ben Adam, says My Lord, Hashem, say to every winged bird and to the beasts in the field: ‘gather around Me, and take part in My feast,’ etc.” Our author quotes several more verses from Scripture containing a similar message; (Ezekiel 39,18, 39,19, including the use of the word “becoming drunk.”) This is the interpretation given by Sifri.
@@ -62276,7 +62276,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:3)
 
 
-**מדם חלל ושביה**ממה שעשו בחללי עמי ובשבויי עמי.
+**מדם חלל ושביה** ממה שעשו בחללי עמי ובשבויי עמי.
 
 
 מדם חלל ושביה, “from the blood of the slain and the captives (wounded?)” from what My arrows have done to the slain and the wounded of My people
@@ -62287,7 +62287,7 @@ Since these ailments have been inflicted by G-d and are not phenomena known in n
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:4)
 
 
-**מראש פרעות אויב**סרסהו מפרעות ראש אויב.
+**מראש פרעות אויב** סרסהו מפרעות ראש אויב.
 
 
 מראש פרעות אויב, “from the longhaired head of the enemy.” This verse has been truncated; it should read: מפרעות ראש אויב, “from the long haired enemy chiefs.”
@@ -62309,7 +62309,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:6](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:6)
 
 
-(כז) **פן יאמרו**האומות **ידנו רמה**וגו'.
+(כז) **פן יאמרו** האומות **ידנו רמה** וגו'.
 
 
 27.דינו רמה וגו' פן יאמרו, completely differently, understanding it as being addressed to the nations of the world.
@@ -62320,7 +62320,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:7](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:7)
 
 
-(כח) **כי גוי אבד עצות המה**שבעה האומות אבדו ז׳‎ מצוות שנתתי להם.
+(כח) **כי גוי אבד עצות המה** שבעה האומות אבדו ז׳‎ מצוות שנתתי להם.
 
 
 28. כי גוי אובד עצות המה, “for any of the gentile nations are each a nation completely deprived of counsel, seeing that they do not even observe the seven basic laws given by the Lord to all of mankind, and they do not practice them.
@@ -62331,7 +62331,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:8](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:8)
 
 
-(כט) **לו חכמו**אם היו האומות חכמים **ישכילו זאת**מה שמפרש והולך איכה ירדוף היום אחד ממנו אלף מישראל ולשעבר היה בהפך.
+(כט) **לו חכמו** אם היו האומות חכמים **ישכילו זאת** מה שמפרש והולך איכה ירדוף היום אחד ממנו אלף מישראל ולשעבר היה בהפך.
 
 
 29. לו חכמו, “had they possessed any wisdom;” if they had possessed any wisdom they would have understood that if one man could have put a thousand of the enemy to flight, this could never have been possible by natural means, but only because this one man had been supported by a superior heavenly force, i.e. the G-d Who had taken the Jewish people out of Egypt. Similarly, if now one of their enemies could frighten a thousand of them, this could also only have been possible because their G-d had abandoned them at that point.
@@ -62342,7 +62342,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:9](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:9)
 
 
-**יבינו לאחריתם**בפורעניות שעתיד לבא עליהם על ששעבדו בישראל כדכתיב וחש עתידות למו.
+**יבינו לאחריתם** בפורעניות שעתיד לבא עליהם על ששעבדו בישראל כדכתיב וחש עתידות למו.
 
 
 יבינו לאחריתם, they would have realised that something similar or worse would happen to them for having enslaved the Jewish people, G-d’s people, as we know from verse 35 וחש עתידות למו, “this will come to pass speedily.”
@@ -62353,7 +62353,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:10](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:10)
 
 
-(ל) **אם לא כי צורם מכרם**ומפני מה אירע להם שאחד ממנו רודף אלף מהם **אם לא כי צורם**של ישראל מכרם בידינו כל כך היה להם לז׳‎ אומות להבין.
+(ל) **אם לא כי צורם מכרם** ומפני מה אירע להם שאחד ממנו רודף אלף מהם **אם לא כי צורם** של ישראל מכרם בידינו כל כך היה להם לז׳‎ אומות להבין.
 
 
 30. אם לא כי צורם מכרם, “unless their Rock had sold them.” This is the only reason why a single gentile had been able to put a thousand of them to flight. All of this the gentile nations should have understood.
@@ -62364,7 +62364,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:11](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:11)
 
 
-(לא) **כי לא כצורנו צורם**שהרי אין צורם חלש כצורנו ובשביל כך היו אויבנו ישראל פלילים לשעבר והיו דנים אותנו ומושלים בנו.
+(לא) **כי לא כצורנו צורם** שהרי אין צורם חלש כצורנו ובשביל כך היו אויבנו ישראל פלילים לשעבר והיו דנים אותנו ומושלים בנו.
 
 
 31. כי לא כצורנו צורם, “for their Rock is not like our rock, i.e. weak.” This is also why our enemies, the Jewish people, in the past had been able to lord it over us.
@@ -62375,7 +62375,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:12](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:12)
 
 
-(לב) **כי מגפן סדם גפנם**ומפני מה מכרם צורם אלא ודאי מפני ש**מגפן סדם גפנם**וממטעה של עמרה הם ש**ענבמו ענבי רוש**וגו׳‎ כדכתיב וחטאתם כסדום הגידו כלומר אין בהם טוב אלא כולם רעים ואין הקב״‎ה תובע עלבונם.
+(לב) **כי מגפן סדם גפנם** ומפני מה מכרם צורם אלא ודאי מפני ש**מגפן סדם גפנם** וממטעה של עמרה הם ש**ענבמו ענבי רוש** וגו׳‎ כדכתיב וחטאתם כסדום הגידו כלומר אין בהם טוב אלא כולם רעים ואין הקב״‎ה תובע עלבונם.
 
 
 32. כי מגפן סדום גפנם, “why did their Rock sell them? Because they acted as if their origin had been the vines of Sodom, and because they behaved at if they had been planted in Amorah. We have proof of this from the writings of Isaiah 3,9: “they avow their sins like Sodom and they do not conceal them.” None of them are good, they have all become confirmed sinners, but for the longest time due to G-d’s patience He had not demanded an accounting from them.
@@ -62386,7 +62386,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:13](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:13)
 
 
-(לד) **הלא הוא כמס עמדי**מה שאמרו על עמי כי מגפן סדום גפנם שהרי אינו כן אלא עליהם נאמר ואנכי נטעתיך שורק וגו'.
+(לד) **הלא הוא כמס עמדי** מה שאמרו על עמי כי מגפן סדום גפנם שהרי אינו כן אלא עליהם נאמר ואנכי נטעתיך שורק וגו'.
 
 
 34. הלא הוא כמוס עמדי, “what the gentile nations have been saying about My people, i.e. that they originated in Sodom and Amorah, is quite untrue; in fact I, the Lord have planted them as a noble plant.” (Jeremiah 2,21)
@@ -62397,7 +62397,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:14](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:14)
 
 
-(לה) **לי נקם ושלם**לעשות מן ז׳‎ האומות **לעת תמוט רגלם**של ז׳‎ האומות **כי קרוב יום אידם**של ז׳‎ אומות **וחש עתדת למו**לז׳‎ אומות.
+(לה) **לי נקם ושלם** לעשות מן ז׳‎ האומות **לעת תמוט רגלם** של ז׳‎ האומות **כי קרוב יום אידם** של ז׳‎ אומות **וחש עתדת למו** לז׳‎ אומות.
 
 
 35. לי נקם ושלם, “vengeance is Mine and the right to pay back the gentile nations;”לעת תמוט רגלם, “at the time when their feet shall slip.” (that of the gentile nations) כי קרוב ים אידם, “for the day of their calamity is near.”
@@ -62408,7 +62408,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:15](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:15)
 
 
-(לו) **כי יראה וגו'** ולמה ינקום אותם **כי יראה**האויב **כי אזלת**ידם של ישראל.
+(לו) **כי יראה וגו'** ולמה ינקום אותם **כי יראה** האויב **כי אזלת** ידם של ישראל.
 
 
 36. כי ידין, “for He will judge (those nations);” כי יראה, “when He sees;” Why will He choose that time to exact vengeance? because these nations had taken advantage of the Jewish people when these had been at a low point in their fortunes.
@@ -62419,7 +62419,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:16](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:16)
 
 
-(לז) **ואמר**ויאמר האויב **אי אלהימו**של ישראל.
+(לז) **ואמר** ויאמר האויב **אי אלהימו** של ישראל.
 
 
 37. The gentile nations had called out with glee: “where is their famous G-d now?”
@@ -62430,7 +62430,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:17](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:17)
 
 
-(לח) **יקומו ויעזרכם**כי כל כך יאמר האויב ולפיכך ידין עמו.
+(לח) **יקומו ויעזרכם** כי כל כך יאמר האויב ולפיכך ידין עמו.
 
 
 38. אשר חלב זבחימו יאכלו, “the G-d of Israel will consume the fate of its offerings;” יקומו ויעזרכם, “may they (these deities) arise and help you.” Seeing that the gentiles have blasphemed in such a manner the G-d of Israel will duly punish them.
@@ -62441,7 +62441,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:18](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:18)
 
 
-(לט) **ראו עתה**וגו׳‎ כמו שפירשתי למעלה.
+(לט) **ראו עתה** וגו׳‎ כמו שפירשתי למעלה.
 
 
 39. ראו עתה כי אני הוא, the reader is referred to the author’s commentary on this verse above.
@@ -62452,7 +62452,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:19](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:42:19)
 
 
-**ואין מידי מציל**כנגד שאמר האויב יקומו ויעזרכם.
+**ואין מידי מציל** כנגד שאמר האויב יקומו ויעזרכם.
 
 
 ואין מידי מציל, “and no one can save them from My hand.” This is G-d’s reply to the sarcastic words of the gentiles in verse 38.
@@ -62463,7 +62463,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:43:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:43:1)
 
 
-**הרנינו גוים עמו**לשון יללה כמו קומי רוני בלילה הלילו אותם גויים ששעבדו לישראל למה **כי דם עבדיו יקום.**ד״‎א **הרנינו**לשון שבח **הרנינו גוים**לפני הקב״‎ה ומי הם הגויים ישראל **עמו**שהרי **דם עבדיו יקום.**ד״‎א כל הגויים הרנינו והללו עמו של הקב״‎ה שהרי הוא נפרע מצריהם היינו כי דם עבדיו יקום.
+**הרנינו גוים עמו** לשון יללה כמו קומי רוני בלילה הלילו אותם גויים ששעבדו לישראל למה **כי דם עבדיו יקום.** ד״‎א **הרנינו** לשון שבח **הרנינו גוים** לפני הקב״‎ה ומי הם הגויים ישראל **עמו** שהרי **דם עבדיו יקום.** ד״‎א כל הגויים הרנינו והללו עמו של הקב״‎ה שהרי הוא נפרע מצריהם היינו כי דם עבדיו יקום.
 
 
 הרנינו גוים עמו “sing aloud o you nations!” this is not a song of joy but a lament, similar to what we read in Lamentations 2,19: קומי רני בלילה, “arise cry out in the night!” These words are addressed to the nations which have enslaved the Jewish people. Why are these nations now to sing songs of mourning? Because G-d is avenging the innocent blood of Jews that has been spilled by them. An alternate interpretation of the words הרניו, etc.; “sing a song of praise nations, before the Lord!” Who are the “nations” that are supposed to sing this song of praise? The Israelites His people, seeing that He has avenged their blood. A third interpretation of this line: all the nations are urged to sing of praise of G-d’s people, the Jewish people. He has avenged their oppressors, i.e. the blood of His servants.
@@ -62474,7 +62474,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:43:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:43:2)
 
 
-**וכפר**לשון פיוס כמו אכפרה פניו.
+**וכפר** לשון פיוס כמו אכפרה פניו.
 
 
 וכפר, “and make expiation;” the word is used as one indicating pacification, appeasement. Compare Genesis 32,21, when Yaakov sends costly gifts to his brother Esau in order to make him forget that he had once taken his blessing The word by which he described this was אכפרה פניו, “I wish to appease him.”
@@ -62485,7 +62485,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:43:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:43:3)
 
 
-**אדמתו עמו**יש תבות חסרות וי״‎ו בתחלתן כמו וחללה זונה שמש ירח עמד זבולה. אף כאן אדמתו עמו כמו אדמתו ועמו כלומר ירצה ויפייס אדמתו ועמו בהנקמו מאויביהם.
+**אדמתו עמו** יש תבות חסרות וי״‎ו בתחלתן כמו וחללה זונה שמש ירח עמד זבולה. אף כאן אדמתו עמו כמו אדמתו ועמו כלומר ירצה ויפייס אדמתו ועמו בהנקמו מאויביהם.
 
 
 אדמתו עמו, “for the land of His people.” In classical Hebrew we find words where the letter ו is missing at the beginning of the word, such as Leviticus 21,14 וחללה זונה where we would have expected a connective letter ו at the beginning of the word זונה. Another example of that letter being missing is found in Chabakuk 3,11: ,שמש ירח עמד זבולה, “sun (and) moon stand still on high,” where the connective letter ו is missing before the word ירח, “moon.” In our verse also the letter ו is missing at the beginning of the word עמו, His people. G-d wishes to appease the earth of the Holy Land for having burdened it with absorbing blood shed of innocent Jews, by taking His revenge from the antisemites.
@@ -62496,7 +62496,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:44:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:44:1)
 
 
-**ויבא משה וידבר**וגו׳‎ הוא שנאמר למעלה וידבר משה באזני כל קהל ישראל וגו'.
+**ויבא משה וידבר** וגו׳‎ הוא שנאמר למעלה וידבר משה באזני כל קהל ישראל וגו'.
 
 
 ויבא משה וידבר, “Moses came and spoke, etc.” this is a reference to what we read in Deut: 31,30: “Moses spoke in the ears of the people, etc.;”
@@ -62507,7 +62507,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:44:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:44:2)
 
 
-**הוא והושע בן נון**שהרי לשניהם צוה הקב״‎ה כדכתיב קח את יהושע וכתיב ועתה כתבו לכם את השירה הזאת ולמדה את בני ישראל. **והושע בן נון**בתחלה כשנכנס להיות משרתו של משה קראו משה יהושע שכן דרך מלכים לשנות שם למשרתיהם כגון יוסף, דניאל חנניה מישאל ועזריה. ועכשיו כשנעשה מלך חזר לשמו הראשון ומכל מקום בכל המקרא קורהו יהושע לפי שהורגל בו כבר.
+**הוא והושע בן נון** שהרי לשניהם צוה הקב״‎ה כדכתיב קח את יהושע וכתיב ועתה כתבו לכם את השירה הזאת ולמדה את בני ישראל. **והושע בן נון** בתחלה כשנכנס להיות משרתו של משה קראו משה יהושע שכן דרך מלכים לשנות שם למשרתיהם כגון יוסף, דניאל חנניה מישאל ועזריה. ועכשיו כשנעשה מלך חזר לשמו הראשון ומכל מקום בכל המקרא קורהו יהושע לפי שהורגל בו כבר.
 
 
 הוא והושע בן נון, “he and Joshua son of Nun;” They had both been commanded by G-d in chapter 31,14: “present yourselves in the Tent of Meeting and I will issue a command.” There is also another occasion when G-d commands Moses and Joshua simultaneously, to write down Moses’ parting song/poem for the people (in verse 19 chapter 31.) Why does the Torah here call Joshua by his birth name Hoshea? It is the custom of kings to instruct their servants in this manner Compare Joseph in Genesis 41,45, or Daniel and Chananiah, Mishael, and Azaryah being commanded by the king to change their Hebrew names (Daniel 1,7). In this instance, now that Joshua has become the King of the Israelites, he is addressed again by his original name of Hosea. Nonetheless, seeing the people had been used to his name Joshua already, this name is used in Scripture in most instances.
@@ -62518,7 +62518,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:47:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:47:1)
 
 
-**כי לא דבר רק הוא מכם**ולא תעשוהו בחנם שאם אין אתה לומד תורה אין אתה יודע באיזו עבירה אתה חייב ותעשה אותה ותמות וכן במצוות אם אין אתה למד לא תהא יודע באיזו מצוה שתהא זוכה ולא תעשנה.
+**כי לא דבר רק הוא מכם** ולא תעשוהו בחנם שאם אין אתה לומד תורה אין אתה יודע באיזו עבירה אתה חייב ותעשה אותה ותמות וכן במצוות אם אין אתה למד לא תהא יודע באיזו מצוה שתהא זוכה ולא תעשנה.
 
 
 כי לא דבר רק הוא מכם, “for it is no vain thing for you;” You will not perform all these commandments without compensation. If you do not study the Torah you will not know when you will be guilty of transgressing a law and will die on account of this. (A reference to actively transgressing negative commandments) By the same token you will not know which commandments to fulfill in order to qualify for the rewards in store for you, and you will miss out on that.
@@ -62529,7 +62529,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:48:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:48:1)
 
 
-**בעצם היום הזה**שאמר להם השירה.
+**בעצם היום הזה** שאמר להם השירה.
 
 
 בעצם היום הזה, “on this very day,” when he composed the song.
@@ -62540,7 +62540,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:49:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/32:49:1)
 
 
-**אשר על פני ירחו**אלא שהירדן בנתים. **שלימא סדרא דפרשת האזינו**
+**אשר על פני ירחו** אלא שהירדן בנתים. **שלימא סדרא דפרשת האזינו**
 
 
 אשר על פני יריחו, “facing Jericho, with only the river Jordan intervening in between.
@@ -62551,7 +62551,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:1:1)
 
 
-**וזאת הברכה**וי״‎ו מוסיף על ענין ראשון לעיל דבר אתם תוכחות וכאן ברכם.
+**וזאת הברכה** וי״‎ו מוסיף על ענין ראשון לעיל דבר אתם תוכחות וכאן ברכם.
 
 
 וזאת הברכה, “and this was the blessing, etc.” the letter ו at the beginning of the word וזאת, indicates that the paragraph following is a continuation of what we have read immediately before. Whereas up to now Moses had admonished the people, he now switched to blessing them.
@@ -62562,7 +62562,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:1)
 
 
-**ה׳‎ מסיני בא**י״‎מ הקב״‎ה שהוא מסיני בא וזרח, דוגמא יברכך ה׳‎ מציון.
+**ה׳‎ מסיני בא** י״‎מ הקב״‎ה שהוא מסיני בא וזרח, דוגמא יברכך ה׳‎ מציון.
 
 
 ה' מסיני בא, “The Lord had come from Sinai;” some commentators understand this phrase as meaning: “the Lord, Whose glorious presence, shechinah, emanates fro Sinai, etc;” we find an example of such a construction in Psalms 134,3: יברכך ה׳ מסיני, “may the Lord Whose glorious presence emanates from Sinai, bless you;”
@@ -62573,7 +62573,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:2)
 
 
-**וזרח משעיר למו**מצד שעיר נראה תחלת זריחת הברקים והלפידים, והאי דנקט לשון וזרח משום דהר שעיר למזרחו של סיני הוא, **הופיע מהר פארן**גם הר פארן למזרחו של סיני הוא. ומה שנסע הקב״‎ה ממזרחו של עולם לכבודן של ישראל היה כדי ללכת לקראתם שהרי תמיד ממערב למזרח הם הולכים כמו שפירש״‎י בפרשת מסעי.
+**וזרח משעיר למו** מצד שעיר נראה תחלת זריחת הברקים והלפידים, והאי דנקט לשון וזרח משום דהר שעיר למזרחו של סיני הוא, **הופיע מהר פארן** גם הר פארן למזרחו של סיני הוא. ומה שנסע הקב״‎ה ממזרחו של עולם לכבודן של ישראל היה כדי ללכת לקראתם שהרי תמיד ממערב למזרח הם הולכים כמו שפירש״‎י בפרשת מסעי.
 
 
 וזרח משעיר למו, “and He shone forth from Seir, to them;” the sunrise is witnessed each morning from the East, the sun breaking forth from behind the mountains of Seir. It appears as if lightning suddenly illuminated the earth. [According to our author, these mountains are situated to the east of Mount Sinai. On our maps this is not quite so, as these mountains are more northern than easterly from Mount Sinai. Ed. ] הופיע מהר פארן, “He manifested Himself from the mountain of Paran. [This mountain is also assumed to be situated to the east of Mount Sinai. Ed.] The concept of G-d making His appearance from an easterly direction of the universe is seen as a tribute to the people of Israel, meaning that the Lord came forward toward them. According to Rashi on Numbers 34,3, on the words: ממדבר צין, where he elaborates in an unusually lengthy manner on the geography of that region, this is to be understood as a sign of His fondness of the people.
@@ -62584,7 +62584,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:3)
 
 
-**מימינו אש דת למו**לפי שהוא דרך חבה כדכתיב וימינו תחבקני.
+**מימינו אש דת למו** לפי שהוא דרך חבה כדכתיב וימינו תחבקני.
 
 
 מימינו אש דת למו, “at His right hand was a fiery law unto them.” That the right side is one which symbolises fondness we know from Song of Songs 2,6: וימינו תחבקני, “and His right hand embraces me.”
@@ -62595,7 +62595,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:2:4)
 
 
-**אשדת**כתיב מלה חדא וקרי תרתי.
+**אשדת** כתיב מלה חדא וקרי תרתי.
 
 
 אשדת, spelled in the text as a single word, but read as if it had been written: אש דת.
@@ -62606,7 +62606,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:3:1)
 
 
-**אף חבב עמים**כדכתיב והייתם לי סגולה, ולמה שהרי **כל קדשיו בידך,**כיצד **והם תכו לרגליך**פי׳‎ תוך רגליך כדכתיב ויתיצבו בתחתית ההר. ד״‎א אף כשהקב״‎ה מחבב עמים ומוסר ישראל בידם **כל קדשיו**של ישראל הם **בידך והם**ישראל **תכו לרגלך**בשבילך ובשביל מצותיך הם מוכים ומדוכאים.
+**אף חבב עמים** כדכתיב והייתם לי סגולה, ולמה שהרי **כל קדשיו בידך,** כיצד **והם תכו לרגליך** פי׳‎ תוך רגליך כדכתיב ויתיצבו בתחתית ההר. ד״‎א אף כשהקב״‎ה מחבב עמים ומוסר ישראל בידם **כל קדשיו** של ישראל הם **בידך והם** ישראל **תכו לרגלך** בשבילך ובשביל מצותיך הם מוכים ומדוכאים.
 
 
 אף חובב עמים, “Lover, indeed of the peoples;” (the twelve tribes of Israel are termed “peoples). We know that the Israelites were viewed as “special” by G-d when He said to us in Exodus 19,5: והייתם לי סגולה, “you will be for Me a treasure;” Why is this so? It is because all of His holy beings are under His direct supervision. How does this work in practice? “והם תוכו לרגליו, “they are sitting between His feet;” Compare Exodus 19,17: ויתיצבו בתחתית ההר, “they had taken up their positions at the base of the Mountain.” (Sinai). An alternate interpretation: even at times when G-d is fond of the gentile nations and delivers the sinful Israelites into their hands, they still remain under His direct supervision, (though they may not be aware of it.)
@@ -62617,7 +62617,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:3:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:3:2)
 
 
-**לרגלך**כמו ויברך ה׳‎ אותך לרגלי. ד״‎א **והם תכו לרגלך**תוך בית המקדש שהוא הדום רגליך שם הם מצויים.
+**לרגלך** כמו ויברך ה׳‎ אותך לרגלי. ד״‎א **והם תכו לרגלך** תוך בית המקדש שהוא הדום רגליך שם הם מצויים.
 
 
 והם, “and they are;” Israel, תוכו לרגלך; after all when the gentiles persecute them it is only because they are G-d’s people, having entered into a covenant with Him to observe His commandments.לרגלך, this expression, presuming that G-d has physical dimensions, is also used in Genesis 30,30 where even the pagan Lavan acknowledges the existence and personal providence of Yaakov by his G-d when he enriched Lavan in order that the latter treat Yaakov fairly. This is why Yaakov could say to him there: ‘ויברך ה׳ אותך לרגלי, “He has blessed you at my foot.”Another interpretation of the words: והם תוכו לרגלך, “in the Holy Temple.” The Temple is perceived as G-d’s footstool on earth. His presence manifests itself in and around the Temple. This is where most Israelites are found three times a year at least.
@@ -62628,7 +62628,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:3:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:3:3)
 
 
-**ישא מדברתיך**נשאו וסבלו בסבר פנים יפות שני דברים שיצאו מפיך אנכי ולא יהיה לך.
+**ישא מדברתיך** נשאו וסבלו בסבר פנים יפות שני דברים שיצאו מפיך אנכי ולא יהיה לך.
 
 
 ישא מדברותיך, “receiving part of Your words.” This was a reference to the first two of the Ten Commandments during the revelation at Mount Sinai which the whole people heard directly from the mouth of G-d before having asked Moses to become their interpreter. (Deuteronomy, 5,21-26)
@@ -62639,7 +62639,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:4:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:4:1)
 
 
-**תורה צוה לנו משה**אבל השאר שעולין למנין תורה אמרו הם **תורה צוה לנו משה**מאתך, שלא יכלו לסבול מפי הגבורה אלא שתי דברות, כמו שפירשתי בפרשת יתרו.
+**תורה צוה לנו משה** אבל השאר שעולין למנין תורה אמרו הם **תורה צוה לנו משה** מאתך, שלא יכלו לסבול מפי הגבורה אלא שתי דברות, כמו שפירשתי בפרשת יתרו.
 
 
 תורה צוה לנו משה, “Moses commanded the Torah to us;” whereas G-d had commanded them the first two commandments, Moses commanded them the remaining 611 commandments. (This is why the numerical value of the letters in the word תורה total 611) In spite of the extraordinary spiritual high level the whole people had attained at that time, i.e. they were able to “see” thunder not just hear it, they could not listen to the voice of the Lord any longer and had feared they would die.
@@ -62650,7 +62650,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:4:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:4:2)
 
 
-**תורה צוה לנו משה**וגו׳‎ סרסהו תורה צוה משה להיותה מורשה לנו קהלת יעקב.
+**תורה צוה לנו משה** וגו׳‎ סרסהו תורה צוה משה להיותה מורשה לנו קהלת יעקב.
 
 
 תורה צוה לנו משה וגו, this verse appears in a truncated mode and should by rights read: תורה צוה לנו משה להיותה מורשה לנו קהלת יעקב, ”Moses commanded us this Torah in order for it to become a heritage to the congregation of Yaakov.”
@@ -62661,7 +62661,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:5:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:5:1)
 
 
-**ויהי בישרון מלך בהתאסף ראשי עם**באמור ה׳‎ אלי הקהל את העם ואשמיעם את דברי. ועלינו לקיים את התורה שצוה לנו ומאחר שקבלנו את התורה זכו לברכה.
+**ויהי בישרון מלך בהתאסף ראשי עם** באמור ה׳‎ אלי הקהל את העם ואשמיעם את דברי. ועלינו לקיים את התורה שצוה לנו ומאחר שקבלנו את התורה זכו לברכה.
 
 
 ויהי, “he became,” i.e. Moses; בישורון מלך בהתאסף ראשי עם, “King in Yeshurun, when the leaders of the people assembled.” This was recorded in Deuteronomy 4,10: באמור ה' אלי הקהל את העם ואשמיעם את דברי, when the Lord said to me: “assemble the people so that I can let them hear My words.”It is up to us to keep the Torah which He commanded us, and after having accepted it, it became a source of blessing for us.
@@ -62672,7 +62672,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:5:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:5:2)
 
 
-**[ויהי בישרון מלך**משה שהיה מלך, על שם שהושיע את ישראל].
+**[ויהי בישרון מלך** משה שהיה מלך, על שם שהושיע את ישראל].
 
 
 ###### Chizkuni, Deuteronomy 33:6:1
@@ -62680,7 +62680,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:6:1)
 
 
-**יחי ראובן ואל ימת**כשיעבור את הירדן חלוץ לפני בני ישראל.
+**יחי ראובן ואל ימת** כשיעבור את הירדן חלוץ לפני בני ישראל.
 
 
 יחי ראובן ואל ימות, “may Reuven live and not die;” Moses refers to the period when the members of that tribe would be in the vanguard of crossing the Jordan and battling the Canaanites.
@@ -62691,7 +62691,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:6:2)
 
 
-**ויהי מתיו מספר**באותו מספר שיעברו שם בו ישובו שלא יפקד איש מהם.
+**ויהי מתיו מספר** באותו מספר שיעברו שם בו ישובו שלא יפקד איש מהם.
 
 
 ויהי מתיו מספר, “let the number of his men of military age that had been counted not decline.” (Let them not suffer casualties)
@@ -62702,7 +62702,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:7:1)
 
 
-**וזאת ליהודה**וזאת הברכה עצמה תהא חלה על יהודה. כאן פירש״‎י אמר משה מי גרם לראובן שיודה יהודה ואם תאמר הרי הודאת ראובן קדמה לשל יהודה שהרי בפרשת וישב גבי וישב ראובן אל הבור פרש״‎י לא היה במכירה שהיה עסוק בשקו ובתעניתו ויהודה לא הודה עד שנתעברה תמר, אלא י״‎ל דודאי ראובן אודי קודם אלא בצנעה אודי בשקו ובתעניתו אבל בפרהסיא לא אודי וכשהודה יהודה ואמר צדקה ממני עמד ראובן ופרסם הודאתו ואמר אף אני בלבלתי יצועי אבי. וראיה לדבר מדסמך משה רבינו ברכת יהודה לברכת ראובן, משום שעל ידי יהודה הודה ראובן הודאה חשובה ומפורסמת וה״‎ק מי גרם לראובן שהודה בפרהסיא יהודה.
+**וזאת ליהודה** וזאת הברכה עצמה תהא חלה על יהודה. כאן פירש״‎י אמר משה מי גרם לראובן שיודה יהודה ואם תאמר הרי הודאת ראובן קדמה לשל יהודה שהרי בפרשת וישב גבי וישב ראובן אל הבור פרש״‎י לא היה במכירה שהיה עסוק בשקו ובתעניתו ויהודה לא הודה עד שנתעברה תמר, אלא י״‎ל דודאי ראובן אודי קודם אלא בצנעה אודי בשקו ובתעניתו אבל בפרהסיא לא אודי וכשהודה יהודה ואמר צדקה ממני עמד ראובן ופרסם הודאתו ואמר אף אני בלבלתי יצועי אבי. וראיה לדבר מדסמך משה רבינו ברכת יהודה לברכת ראובן, משום שעל ידי יהודה הודה ראובן הודאה חשובה ומפורסמת וה״‎ק מי גרם לראובן שהודה בפרהסיא יהודה.
 
 
 וזאת ליהודה, “and this for Yehudah;” he meant that his blessing that Reuven should not suffer casualties in battle, should also apply to the men of military age of the tribe of Yehudah;At this point Rashi said (based on the Talmud tractate Sotah folio 7) that Moses gave the credit for Reuven’s having done penitence to how Yehudah had demeaned himself publicly when admitting that his daughterinlaw had become pregnant by him. (Genesis 38,26) In Genesis 37,29, we read about Reuven being mortified when Joseph was no longer in the pit the brothers had thrown him into. Although he had not even been present when Joseph was sold, he held himself responsible for not staying around at that time. Yehudah, though admitting his paternity of his daughterinlaw’s Tamar’s babies did not do so until challenged. Until Yehudah admitted his guilt publicly, Reuven had done so only privately; (Genesis 37,29). After hearing of Yehudah’s confession, he too admitted his defiling his father’s couch openly.
@@ -62713,7 +62713,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:7:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:7:2)
 
 
-**שמע ה׳‎ קול יהודה**כשיצעק במלחמה ויצטרך סיוע. ולפי שיהודה עולה תחלה למלחמה הוצרך להתפלל עליו בענין צורך המלחמה, ועל ראובן כמו כן לפי שעבר ראובן ראשון כדכתיב והחלוץ עבר לפניהם ושמעון לא הוזקק להזכירו כאן לפי שהיה רגיל ללכת עם יהודה כדכתיב בספר שופטים עלה אתי בגורלי. ד״‎א יחי ראובן, לפי שחטא נגד כבוד אביו וראוי היה למות, כדכתיב כבד את אביך למען יאריכון ימיך הא אם לא תכבדהו ויקצרו, לכך אמר ואל ימות.
+**שמע ה׳‎ קול יהודה** כשיצעק במלחמה ויצטרך סיוע. ולפי שיהודה עולה תחלה למלחמה הוצרך להתפלל עליו בענין צורך המלחמה, ועל ראובן כמו כן לפי שעבר ראובן ראשון כדכתיב והחלוץ עבר לפניהם ושמעון לא הוזקק להזכירו כאן לפי שהיה רגיל ללכת עם יהודה כדכתיב בספר שופטים עלה אתי בגורלי. ד״‎א יחי ראובן, לפי שחטא נגד כבוד אביו וראוי היה למות, כדכתיב כבד את אביך למען יאריכון ימיך הא אם לא תכבדהו ויקצרו, לכך אמר ואל ימות.
 
 
 שמע ה׳ קול יהודה, “hear o Lord the voice of Yehudah!” Whenever Yehudah finds himself in difficulties and appeals to You for help on behalf of his people, grant his plea! He is singled out for this as he normally leads the rest of the tribes in warfare. (Compare Judges 1,2) The same applied to Reuven, as he had been the first tribe to cross the Jordan and face the enemy. Compare Joshua 6,7.) Shimon did not need to be mentioned separately as that tribe always made common cause with Yehudah as reported in the Book of Judges. [His territory was an enclave within the territory of Yehudah. Ed.] (Compare Judges 1,3) A different interpretation of Moses’s pleading: יחי ראובן, “may Reuven live!” Seeing that the founding father of the tribe of Reuven had committed a serious offense against his father Yaakov, and the commandment of honouring father and mother is accompanied by the promise that people doing so would enjoy long life, (Exodus 20,12) it could be inferred that people failing to do so would have their lives cut short, Moses blesses the tribe, emphasising that the descendants of Reuven should not be affected by something their founding father had done wrong.
@@ -62724,7 +62724,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:7:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:7:3)
 
 
-**וזאת ליהודה**זאת הברכה עצמה תהא כן ליהודה, שבענין זה חטא הוא שציער לאביו בכתונת יוסף. ושמעון לא רצה להזכיר בברכה לפי שהיה בלבו של משה ע״‎י שקדם בניכולו של יוסף, כמו שפירש״‎י בפרשת מקץ.
+**וזאת ליהודה** זאת הברכה עצמה תהא כן ליהודה, שבענין זה חטא הוא שציער לאביו בכתונת יוסף. ושמעון לא רצה להזכיר בברכה לפי שהיה בלבו של משה ע״‎י שקדם בניכולו של יוסף, כמו שפירש״‎י בפרשת מקץ.
 
 
 וזאת ליהודה, “the following is the blessing for Yehudah, as distinct from praise for its founding father. Its founding father had also caused his father grief due to Joseph’s having been sold at the time was due to his suggestion. (Genesis 37,27) Moses was not willing to mention the name of the tribe of Shimon as Moses held him responsible in his heart for being the one who had first suggested that Joseph be killed. (Compare Rashi’s commentary on Genesis 42,24)
@@ -62735,7 +62735,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:8:1)
 
 
-**וללוי אמר**וגו׳‎ אותם שנתנו האורים והתומים לשאת על לבו כבר הוא איש חסיד.
+**וללוי אמר** וגו׳‎ אותם שנתנו האורים והתומים לשאת על לבו כבר הוא איש חסיד.
 
 
 וללוי אמר וגו׳, “and of Levi he said, etc.” Moses referred to the Levite (singular) who had been chosen to wear the breastplate with the Urim and Tumim, (the High Priest of the people) evidence that he was considered a pious individual,
@@ -62746,7 +62746,7 @@ Rabbi Nechemyah interprets the whole sequence commencing with verse 27:
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:8:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:8:2)
 
 
-**אשר נסיתו במסה תריבהו על מי מריבה**ואע״‎פ כן הוא אומר
+**אשר נסיתו במסה תריבהו על מי מריבה** ואע״‎פ כן הוא אומר
 
 
 Even though G-d had put him to a test repeatedly, and although he had failed a test by the Lord at Massah/Merivah, he had nevertheless qualified to become so holy that he was not allowed to defile himself even for the burial of his father or mother or brother or son. [The High Priest in any generation is not allowed to cause himself to become ritually defiled except when a corpse has no one else who could bury him without delay; Leviticus 21,11) Ed.],
@@ -62757,7 +62757,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:9:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:9:1)
 
 
-**לאביו ולאמו לא ראיתיו**אם מת לו אב ואם אח ובן צריך לעשות לו כמי שאינו מכירו כדכתיב לאביו ולאמו לא יטמא, ולמה **כי שמרו אמרתך**שאמרת ומן המקדש לא יצא אפי׳‎ בשעת צערו אינו רשאי לצאת אחריהם ואפילו למ״‎ד מקדושתו לא יצא אבל יוצא הוא אחר המת מ״‎מ כשהן נגלין הוא מכוסה וכשהן נכסין הוא נגלה. ד״‎א **האמר לאביו ולאמו לא ראיתיו**לא טעו אחריהם במעשה העגל.
+**לאביו ולאמו לא ראיתיו** אם מת לו אב ואם אח ובן צריך לעשות לו כמי שאינו מכירו כדכתיב לאביו ולאמו לא יטמא, ולמה **כי שמרו אמרתך** שאמרת ומן המקדש לא יצא אפי׳‎ בשעת צערו אינו רשאי לצאת אחריהם ואפילו למ״‎ד מקדושתו לא יצא אבל יוצא הוא אחר המת מ״‎מ כשהן נגלין הוא מכוסה וכשהן נכסין הוא נגלה. ד״‎א **האמר לאביו ולאמו לא ראיתיו** לא טעו אחריהם במעשה העגל.
 
 
 כי שמרו אמרתיך, “for the Levites observed Your commandments not to defile the sanctity of the Tabernacle/Temple.” (Leviticus 21,12) None of the Levites committed the error of worshipping the golden calf, and they were prepared to execute family members whom they found doing so. (Sifri and Rashi)
@@ -62768,7 +62768,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:9:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:9:2)
 
 
-**ובריתך ינצרו**מה שאמרת ברית כהונת עולם.
+**ובריתך ינצרו** מה שאמרת ברית כהונת עולם.
 
 
 ובריתך ינצורו, “and they kept Your covenant.” The covenant G-d made with the priests whose status became hereditary from father to son. (Numbers 25,13)
@@ -62779,7 +62779,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:10:1)
 
 
-**יורו משפטיך ליעקב**מאחר שאינם מכירים פנים ראוים הם שיורו משפטיך וכן הוא אומר ואת עמי יורו וגו׳‎ וכתיב ובאת אל הכהנים הלוים והגידו לך את דבר המשפט. ד״‎א **יורו משפטיך**לפי שהם פנויים שאין להם נחלה להיות טרודים בה להבטל מדברי תורה.
+**יורו משפטיך ליעקב** מאחר שאינם מכירים פנים ראוים הם שיורו משפטיך וכן הוא אומר ואת עמי יורו וגו׳‎ וכתיב ובאת אל הכהנים הלוים והגידו לך את דבר המשפט. ד״‎א **יורו משפטיך** לפי שהם פנויים שאין להם נחלה להיות טרודים בה להבטל מדברי תורה.
 
 
 יורו משפטיך ליעקב, “They will teach Your ordinances to Yaakov;” seeing that they are impartial people not showing undue favours to anyone, they are qualified to teach and help enforce Your laws. (Compare Ezekiel 44,23: ואת עמי יורו,”and My people they will instruct.) It is also written in Deut: 17,9: ובאת אל הכהנים הלוים והגידו לך את דבר המשפט, “when you will come to the priests, who are members of the tribe of the Levites, and they will tell you matters concerning the ordinances.”An alternate interpretation: “they will teach you the laws of the Torah, since they do not have to earn their living from farming, etc., they have the time to study and teach all these laws.” The reason they did not receive any share of the land of Israel was to enable them to do just that.
@@ -62790,7 +62790,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:11:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:11:1)
 
 
-**ופעל ידיו תרצה**שעל קרבן ידו כתיב ונרצה לו לכפר עליו ואם זר מקריב אינו מתרצה.
+**ופעל ידיו תרצה** שעל קרבן ידו כתיב ונרצה לו לכפר עליו ואם זר מקריב אינו מתרצה.
 
 
 ופועל ידיו תרצה, “and may the work of his hands be welcomed by You;” the “work” Moses speaks of are the sacrifices of the priests who are members of this tribe. The expression נרצה is especially appropriate for the expiation for sins most sacrifices are meant to achieve. If anyone who is not a member of the priestly tribe offers such sacrifices they will not achieve this.
@@ -62801,7 +62801,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:11:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:11:2)
 
 
-**מן יקומון**ממי שירצו לקום כנגדו.
+**מן יקומון** ממי שירצו לקום כנגדו.
 
 
 מן יקומון, “from anyone rising up against the Israelites.”
@@ -62823,7 +62823,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:12:2)
 
 
-**ידיד ה׳‎**הוא בנימין הידיד. ישכן לבטח עליו על שכינה, אצל שכינה כמו ועליו מטה מנשה.
+**ידיד ה׳‎** הוא בנימין הידיד. ישכן לבטח עליו על שכינה, אצל שכינה כמו ועליו מטה מנשה.
 
 
 ידיד ה, “the beloved one of the Lord;” he is called the beloved one because ישכון לבטח עליו, “seeing that the protective Presence of the Lord which resides in the Temple is constantly manifest on his ancestral land.” The term: עליו, in the sense of “by Him,” is also found in Numbers 2,20, ועליו מנשה, where it describes the location of the tribe of Menashe as next to Ephrayim, both parts of the tribe of Joseph.
@@ -62834,7 +62834,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:12:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:12:3)
 
 
-**חפף עליו**הקב״‎ה על בנימין ומצילו.
+**חפף עליו** הקב״‎ה על בנימין ומצילו.
 
 
 חופף עליו כל היום, “G-d’s manifestation covers him (Binyamin) all day long;” it saves him from potential attackers.
@@ -62845,7 +62845,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:12:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:12:4)
 
 
-**ובין כתפיו**גבוליו כמו אל כתף ים כנרת. **שכן**כלומר בין גבוליו של הקב״‎ה שכן בנימין, נחלתו סמוכה אצל בית המקדש. ולפי שכל השבטים היו שותפים במכירתו של יוסף, ובנימין לא היה שותף עמהם וכל השבטים נולדו חוצה לארץ ובנימין נולד בארץ ישראל זכה הוא להיות השכינה שורה בחלקו.
+**ובין כתפיו** גבוליו כמו אל כתף ים כנרת. **שכן** כלומר בין גבוליו של הקב״‎ה שכן בנימין, נחלתו סמוכה אצל בית המקדש. ולפי שכל השבטים היו שותפים במכירתו של יוסף, ובנימין לא היה שותף עמהם וכל השבטים נולדו חוצה לארץ ובנימין נולד בארץ ישראל זכה הוא להיות השכינה שורה בחלקו.
 
 
 ובין כתפיו שכן, ”and He dwells between his shoulders.” The word כתף, “shoulder,” is used by Moses as a metaphor, similar to Numbers 34,11, where it describes the slopes leading to the sea of Galilee as “shoulder.” The reason why this tribe received such a complimentary title is that its founding father was the only son of Yaakov who had not been involved in the sale of their brother Joseph. And furthermore, Benyamin was the only one of the twelve brothers who was born in the Land of Israel. This is why G-d’s Presence could feel so at home on its territory and that is why the Temple was located on it.
@@ -62856,7 +62856,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:13:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:13:1)
 
 
-**וליוסף אמר מברכת ה׳‎ ארצו**גבי אדם כתיב ולאדם אמר כי שמעת לקול אשתך ארורה האדמה בעבורך. אבל יוסף לא שמע לקול האשה כדכתיב ולא שמע אליה ולפיכך **מברכת ה׳‎ ארצו.**
+**וליוסף אמר מברכת ה׳‎ ארצו** גבי אדם כתיב ולאדם אמר כי שמעת לקול אשתך ארורה האדמה בעבורך. אבל יוסף לא שמע לקול האשה כדכתיב ולא שמע אליה ולפיכך **מברכת ה׳‎ ארצו.**
 
 
 וליוסף אמר מבורכת ה' ארצו, “and of Joseph he said: “blessed by the Lord be his land;” When Adam, the first human being, had sinned by allowing himself to be seduced by his wife, the land on which he lived afterwards was cursed as a result, and his livelihood became one that required hard toil. Joseph, who had withstood the deduction by the wife of Potiphar, was rewarded in that the land his descendants dwelled on was especially blessed.
@@ -62867,7 +62867,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:14:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:14:1)
 
 
-**וממגד גרש ירחים**הפירות מתגרשות מן הארץ והאילנות בחדוש הירח, בירח אחד כונס קייצים, בשני מוסק זיתים, בשלישי לוקט תמרים. וכן בכל ירח וירח.
+**וממגד גרש ירחים** הפירות מתגרשות מן הארץ והאילנות בחדוש הירח, בירח אחד כונס קייצים, בשני מוסק זיתים, בשלישי לוקט תמרים. וכן בכל ירח וירח.
 
 
 וממגד גרש ירחים, “and from the precious things due to the moons.” The fruit of the trees emanate from the earth, and the trees start growing at the beginning of the month. On each new moon a different category of fruit tree commences the cycle of growing and subsequently ripening. Our author quotes four examples of this as an illustration.
@@ -62878,7 +62878,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:15:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:15:1)
 
 
-**ומראש הררי קדם**לשון שבח כמו ראשית תבואתו כי הוא ראשית אונו ראשית שמנים ימשחו פי׳‎ מטוב כל ההרים שנבראו מששת ימי בראשית.
+**ומראש הררי קדם** לשון שבח כמו ראשית תבואתו כי הוא ראשית אונו ראשית שמנים ימשחו פי׳‎ מטוב כל ההרים שנבראו מששת ימי בראשית.
 
 
 ומראש הררי קדם; “and from the top of the ancient mountains.” This is an expression of praise, as for instance in Jeremiah 2,3: ראשית תבואתה, “the first fruit of its harvest, orAmos 6,6: וראשית שמנים, “with the choicest oils.” Moses refers to the choicest mountains that were created during the first six days of creation.
@@ -62889,7 +62889,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:15:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:15:2)
 
 
-**הררי קדם**ארץ אפרים בנו של יוסף ארץ הרים היתה כדכתיב צופים מהר אפרים.
+**הררי קדם** ארץ אפרים בנו של יוסף ארץ הרים היתה כדכתיב צופים מהר אפרים.
 
 
 הררי קדם, the mountains of Ephrayim; the land allocated to the tribe of Joseph’s descendant Ephrayim, son of Joseph was especially mountainous. Compare Samuel I 1,1, צופים מהר אפרים, “from the district of Tzofim in the mountains of Ephrayim.
@@ -62900,7 +62900,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:16:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:16:1)
 
 
-**ורצון שכני סנה**רצון של שוכן סנה יהי כן.
+**ורצון שכני סנה** רצון של שוכן סנה יהי כן.
 
 
 ורצון שוכני סנה, “May it enjoy the good will of Him (G-d) that dwells in the (burning) bush.”
@@ -62911,7 +62911,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:16:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:16:2)
 
 
-**נזיר אחיו**לשון זכו נזיריה משלג כלומר יוסף שהיה שר על כל אחיו.
+**נזיר אחיו** לשון זכו נזיריה משלג כלומר יוסף שהיה שר על כל אחיו.
 
 
 נזיר אחיו, (according to Rashi) ‘the one who had been separated from his brothers.” According to other commentators this ought to be translated as: “the prince among his brothers.” Use of the expression נזיר as meaning “prince” is found in Lamentations 4,7: זכו נזירה משלג, “her princes were purer than snow.” Joseph had clearly been at least a prince among his brothers.
@@ -62922,7 +62922,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:17:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:17:1)
 
 
-**בכור שורו**המלך הראשון שבחר לו הקב״‎ה מזרעו של יוסף הוא שהיה יהושע וקורהו בכור שהומלך ראשון לזרעו. ומדמה המלך לשור לפי שהוא מלך בבהמות.
+**בכור שורו** המלך הראשון שבחר לו הקב״‎ה מזרעו של יוסף הוא שהיה יהושע וקורהו בכור שהומלך ראשון לזרעו. ומדמה המלך לשור לפי שהוא מלך בבהמות.
 
 
 בכור שורו, “His firstling bullock;” Joshua was the first king chosen by G-d from the descendants of Joseph. This is why he is referred to by Moses here as בכור, “firstborn.” The reason why Moses compares a king to an ox is because the ox or bullock is the king amongst the domesticated four legged mammals. (Talmud tractate Chagigah folio 13.)
@@ -62933,7 +62933,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:17:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:17:2)
 
 
-**והם רבבות אפרים**הקרניים הם רבבות אפרים שהיו קרוביו ואנשי מלחמתו.
+**והם רבבות אפרים** הקרניים הם רבבות אפרים שהיו קרוביו ואנשי מלחמתו.
 
 
 והם רבבות אפרים, “and they (the horns) are tens of thousands of the warriors of Ephrayim.” Seeing that Joshua was from the tribe of Ephrayim, the soldiers of that tribe would be the first to rally around him when war broke out.
@@ -62944,7 +62944,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:17:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:17:3)
 
 
-**והם אלפי מנשה**זהו גדעון ונתן הרבבות לאפרים לפי שנתן לו יעקב הגדולה.
+**והם אלפי מנשה** זהו גדעון ונתן הרבבות לאפרים לפי שנתן לו יעקב הגדולה.
 
 
 והם אלפי מנשה, the Israelites had a great leader from the tribe of Menashe also, by the name of Gideon, who was known for fighting with far fewer soldiers, i.e.,אלפי מנשה, the thousands of Menashe. Yaakov when on his deathbed, had insisted on placing his right hand on Ephrayim, the younger of the two brothers. This is reflected in Moses’ blessing here.
@@ -62955,7 +62955,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:18:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:18:1)
 
 
-**שמח זבולן**מתרעם על חלקו היה כמו ששנו רבותינו זבולון עם חרף נפשו למות משום דנפתלי על מרומי שדה לפיכך אמר לו משה **שמח זבולן**בחלקך ואל תתעצב אם נפל חלקך על הים כי אתה משתכר בו כמו שמפרש והולך.
+**שמח זבולן** מתרעם על חלקו היה כמו ששנו רבותינו זבולון עם חרף נפשו למות משום דנפתלי על מרומי שדה לפיכך אמר לו משה **שמח זבולן** בחלקך ואל תתעצב אם נפל חלקך על הים כי אתה משתכר בו כמו שמפרש והולך.
 
 
 שמח זבולון, “rejoice Zevulun;” he had complained about the portions of ancestral land he had drawn. We read in the Talmud tractate Megillah, folio 6 That he complained about having received mountainous territory and sandy territory alongside the ocean, compared to Naftaly who had been given apparently fruitful earth in the mountainous regions, as had most other tribes. (Deborah praised this tribe in her victory song in Judges 5,18 as literally having mocked death in the constant danger as a seafaring tribe. When Zevulun had seen Naftaly completely exposed, as the other tribes simply failed to respond to Deborah’s call to arms, he responded without hesitation. Foreseeing all this in a prophetic vision, Moses is trying to calm Zevulun for having received his share near the beaches of the ocean where they would be far less exposed than Naftaly; would he have preferred to have been exposed to the dangers Naftaly faced?) It will be explained soon how Zevulun in fact benefited by his territory facing the ocean.
@@ -62966,7 +62966,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:18:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:18:2)
 
 
-**בצאתך**משה רבינו ברך כל אחד ואחד במה שצריך, הוא היה יוצא בפרקמטיא, כדכתיב זבולון לחוף ימים ישכון לכך ברכו שישמרו בצאתו.
+**בצאתך** משה רבינו ברך כל אחד ואחד במה שצריך, הוא היה יוצא בפרקמטיא, כדכתיב זבולון לחוף ימים ישכון לכך ברכו שישמרו בצאתו.
 
 
 בצאתך, “when you are setting out;” Moses blesses each tribe according to what he foresees will be its special needs. Zevulun as a seafarer, who derives his livelihood from maritime trade, will require a special blessing to keep his ships safe when they are on the high seas, so that his merchandise will not be lost at sea. Compare Yaakov’s blessing for him in Genesis 49,13, where reference is made to the beaches of the sea in connection with him. Moses blesses him in wishing him that instead of being fearful when setting out on each voyage, he should be joyful, confident of G-d’s help.
@@ -62977,7 +62977,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:18:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:18:3)
 
 
-**ויששכר באהליך**ארצו היתה טובה לזריעה והיה הוא יושב באהלים לשמור שדותיו ויתפלל משה שיצליח וישמח בשדותיו וכן אמר לו יעקב רובץ בין המשפתיים בין הגבולים לשמור שדותיו.
+**ויששכר באהליך** ארצו היתה טובה לזריעה והיה הוא יושב באהלים לשמור שדותיו ויתפלל משה שיצליח וישמח בשדותיו וכן אמר לו יעקב רובץ בין המשפתיים בין הגבולים לשמור שדותיו.
 
 
 ויששכר באהליך, whereas he blesses Yissochor by wishing him similar confidence seeing that his fertile soil may become the envy of his neighbours, so that he is forced to stand guard watching against potential robbers. Moses wishes him success in this. Yaakov had already hinted at this in his blessing for this son when he said in Genesis 49,14: רובץ בין המשפתים, “crouching among the sheepfolds.”
@@ -62988,7 +62988,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:19:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:19:1)
 
 
-**ושפני טמוני חול**פעמים שהספינות נשברות בנמל וטבועות וטמונות בחול וכשהים נקמט ומתמעט כמנהגו בכל יום באים בני זבולון ונוטלים אותו ממון.
+**ושפני טמוני חול** פעמים שהספינות נשברות בנמל וטבועות וטמונות בחול וכשהים נקמט ומתמעט כמנהגו בכל יום באים בני זבולון ונוטלים אותו ממון.
 
 
 ושפני טמוני חול, “and the hidden treasures of the sand.” Sometimes when ships break up when at harbour and are buried deep in the sand; when the waters of the sea retreat, it is revealed that this sand which buried their ships had also hidden treasures which would have remained undiscovered if the ship had not broken up.
@@ -62999,7 +62999,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:20:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:20:1)
 
 
-**מרחיב גד**ברכו כך על שם שנתן לו ארץ רחבה ארץ מקנה.
+**מרחיב גד** ברכו כך על שם שנתן לו ארץ רחבה ארץ מקנה.
 
 
 מרחיב גד, “Who enlarges Gad; Moses blesses him to whom G-d had given a large territory, suitable for raising sheep and cattle.
@@ -63010,7 +63010,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:20:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:20:2)
 
 
-**וטרף זרוע אף קדקד**מדקאמר **אף קדקד**משמע שהוא מכה בזרוע תחלה כיצד בשעה שבא גד להגביה ידו ולהכות את שכנגדו מגביה ידו כנגד החרב וכן גד חותך הזרוע תחלה ומכה בראש וממיתו בהכאה אחת.
+**וטרף זרוע אף קדקד** מדקאמר **אף קדקד** משמע שהוא מכה בזרוע תחלה כיצד בשעה שבא גד להגביה ידו ולהכות את שכנגדו מגביה ידו כנגד החרב וכן גד חותך הזרוע תחלה ומכה בראש וממיתו בהכאה אחת.
 
 
 וטרף זרוע אף קדקוד, “to tear off arm and scalp;” seeing that the scalp is mentioned last, it is clear that he disabled his opponent first by disabling his arm which carries his weapon. He does so by taking aim at the sword raised against him. By doing so he succeeds in not only disabling his opponent’s arm but decapitating him at the same time with one stroke.
@@ -63021,7 +63021,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:21:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:21:1)
 
 
-**וירא ראשית לו**אע״‎פ שעמון ומואב מערערין עליה כמו שמצינו גבי יפתח ומה טעם **כי שם חלקת מחקק ספון**כמו שפרש״‎י. ד״‎א **כי שם חלקת מחקק**וגו׳‎ כי שם נחלתו וחלקו של ראובן שנקרא מחוקק כדכתיב בפלגות ראובן גדולים חקקי לב, שם היא ספונה וסדורה כבר. ד״‎א אף לגד קאי וקורהו על שם גדולתו וחשיבותו **מחקק**שר ושופט.
+**וירא ראשית לו** אע״‎פ שעמון ומואב מערערין עליה כמו שמצינו גבי יפתח ומה טעם **כי שם חלקת מחקק ספון** כמו שפרש״‎י. ד״‎א **כי שם חלקת מחקק** וגו׳‎ כי שם נחלתו וחלקו של ראובן שנקרא מחוקק כדכתיב בפלגות ראובן גדולים חקקי לב, שם היא ספונה וסדורה כבר. ד״‎א אף לגד קאי וקורהו על שם גדולתו וחשיבותו **מחקק** שר ושופט.
 
 
 וירא ראשית לו, “he chose a first part for himself.” Even though the Ammonites and Moabites dispute his territorial claims to its land, as is evident from Judges 11,13 and Yiftach rebutting their arguments. (Compare Rashi there) Another interpretation of this line: What is the meaning of the phrase: כי שם חלקת מחוקק צפון, “for in part of that land the grave of the Israelites’ lawgiver (Moses would be hidden)" Alternately, Reuven has been referred to as the lawgiver; in Judges 5,15, when Deborah describes him as such with the words: בפלגות ראובן גדולים חקקי לב, “among the clans of Reuven who were debating great decisions of the heart.” The Reuvenites had long been entrenched in these lands already, (at the time of Yiftach, 300 years after Moses had died). According to yet another interpretation the whole line speaks about both Reuven and Gad, the two tribes who had decided to settle on the east bank of the Jordan river. Since both of these tribes had proven outstandingly strong, Moses accords them recognition already in his parting words to the people.
@@ -63032,7 +63032,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:22:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:22:1)
 
 
-**יזנק מן הבשן**יצא ויטרוף טרף ולפי שבשן מקום אריות וחיות רעות מדמה אותו לאריה.
+**יזנק מן הבשן** יצא ויטרוף טרף ולפי שבשן מקום אריות וחיות רעות מדמה אותו לאריה.
 
 
 יזנק מן הבשן, “he leaps forth from the region of Bashan.” He (Dan) conquers in that region, although it is well known as the habitat of lions and other ferocious beasts.
@@ -63043,7 +63043,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:23:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:23:1)
 
 
-**שבע רצון**פירותיו מבכרות וכל זמן שירצה יאכל וישבע מהם קודם שיאכל אדם פירות ממקום אחר.
+**שבע רצון** פירותיו מבכרות וכל זמן שירצה יאכל וישבע מהם קודם שיאכל אדם פירות ממקום אחר.
 
 
 שבע רצון, Naftaly is satisfied, aware of having been favoured;” the fruit of his orchards is not only of the highest quality, but also ripens ahead of those in other regions of the land. Whenever he tastes them he is gratefully conscious of his good fortune.
@@ -63054,7 +63054,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:23:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:23:2)
 
 
-**ומלא ברכת ה׳‎**כל הבא בארצו ורואה פירות מבכרות מודה ומברך את הקב״‎ה עליהם.
+**ומלא ברכת ה׳‎** כל הבא בארצו ורואה פירות מבכרות מודה ומברך את הקב״‎ה עליהם.
 
 
 ומלא ברכת ה “and filled with G-d’s blessing.” Whoever visits his part of the land of Israel and blesses the Almighty for its fruits.
@@ -63065,7 +63065,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:1)
 
 
-**ברוך מבנים אשר, ברוך**מפי שאר **בנים**יהי **אשר**וסוף הפסוק מוכיח.
+**ברוך מבנים אשר, ברוך** מפי שאר **בנים** יהי **אשר** וסוף הפסוק מוכיח.
 
 
 ברך מבנים אשר, “Asher be blessed more than the other sons (of Yaakov).” He receives these blessings from the other tribes, as proved from the end of this verse.
@@ -63076,7 +63076,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:2)
 
 
-**יהי רצוי אחיו**כולם מברכים אותו ולמה **וטבל בשמן רגלו**שארצו מושכת שמן כמעין וכל אחיו ונשותיהן סכין אותו ומתענגים בו ומברכים אותו.
+**יהי רצוי אחיו** כולם מברכים אותו ולמה **וטבל בשמן רגלו** שארצו מושכת שמן כמעין וכל אחיו ונשותיהן סכין אותו ומתענגים בו ומברכים אותו.
 
 
 יהי רצוי אחיו, “let him be the most favoured among his brothers.” What is the reason why all the other tribes bless Asher? He is able to bathe his feet in oil, i.e. this tribe enjoys an abundance of oil harvested from the olive trees on his territory. All of his brothers can anoint themselves with this oil at minimal cost.
@@ -63087,7 +63087,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:3)
 
 
-**ברוך מבנים אשר**פרש״‎י אין בכל השבטים שנתברך בבנים כאשר. כלומר שהגדיל חשבונו כל כך האחרון מן הראשון ואע״‎פ שגם מנשה נתרבה כל כך ההוא בבניו של יעקב קאמר.
+**ברוך מבנים אשר** פרש״‎י אין בכל השבטים שנתברך בבנים כאשר. כלומר שהגדיל חשבונו כל כך האחרון מן הראשון ואע״‎פ שגם מנשה נתרבה כל כך ההוא בבניו של יעקב קאמר.
 
 
 ברוך מבנים אשר, according to Rashi, the interpretation of this line is that there is no other tribe that has enjoyed being as fruitful, having so many children. (Rashi quotes Sifri as his source, adding that he does not know the reason for this.) If we consider the numbers of the tribes’ male children provided by the Torah, Menashe appears to have been equally blessed if not more so. The latter, of course was not a son but a grandson of Yaakov.
@@ -63098,7 +63098,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:24:4)
 
 
-**יהי רצוי אחיו**כשעשה ראובן אותו מעשה הלך אשר וספר המעשה לאחיו ונזפוהו אמרו כך אתה מוציא דבה על אחינו הגדול ונדוהו לאשר בא משה והתיר נדויו. כשם שהיו אומרים למנודה ארור כך אומרים למתירו **ברוך** ולפי שמנודה היה אסור בתשמיש המטה אמר **מבנים**. ולפי שרחקוהו אחיו אמר **יהי רצוי אחיו**שיקרבוהו, ולפי שמנודה היה אסור בסיכה ברכו **וטבל בשמן רגלו.** ולפי שמנודה אסור בנעילת הסנדל ברכו **ברזל ונחשת מנעלך, מנעלך**יהיו מברזל ומפתחותיך מנחושת דרך עושר ובהם תנעול ענינך אבל לא דרך דלות לנעול הפתחים ביתדות של עץ.
+**יהי רצוי אחיו** כשעשה ראובן אותו מעשה הלך אשר וספר המעשה לאחיו ונזפוהו אמרו כך אתה מוציא דבה על אחינו הגדול ונדוהו לאשר בא משה והתיר נדויו. כשם שהיו אומרים למנודה ארור כך אומרים למתירו **ברוך** ולפי שמנודה היה אסור בתשמיש המטה אמר **מבנים**. ולפי שרחקוהו אחיו אמר **יהי רצוי אחיו** שיקרבוהו, ולפי שמנודה היה אסור בסיכה ברכו **וטבל בשמן רגלו.** ולפי שמנודה אסור בנעילת הסנדל ברכו **ברזל ונחשת מנעלך, מנעלך** יהיו מברזל ומפתחותיך מנחושת דרך עושר ובהם תנעול ענינך אבל לא דרך דלות לנעול הפתחים ביתדות של עץ.
 
 
 יהי רצוי אחיו, according to tradition, when Reuven had defiled the couch of his father, it was Asher who told his other brothers about this. When hearing this, the brothers chided him for badmouthing their oldest brother. They ostracised him forthwith. Moses now revoked this ostracism. Seeing that when someone is ostracised this is introduced by the word: “be cursed,” Moses reversed this by now introducing his blessing of this tribe with an additional word of blessing, i.e. ברוך. When someone has been officially ostracised he is not allowed to engage in marital intercourse. He is also not allowed to anoint his skin with oil, nor to wear normal shoes; hence Moses refers to this tribe’s feet being shod with exceptionally strong shoes, i.e. his shoes are as strong as iron. [According to Rabbi Chavell, this interpretation is found in Tossaphot. Ed.]
@@ -63109,7 +63109,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:25:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:25:1)
 
 
-**דבאך**לשון דאבה מתיבות הפוכות כמו כשבים כבשים שמלה שלמה ואלו הם ימי הזקנה שהאדם דואב בהם כלומר אפילו בעת זקנתם הם בעלי כח ע״‎י תענוגים וסיכת השמן מעמידם. כדאמר מר חמין ושמן שסכתני אמי בילדותי עמדו לי בימי זקנותי.
+**דבאך** לשון דאבה מתיבות הפוכות כמו כשבים כבשים שמלה שלמה ואלו הם ימי הזקנה שהאדם דואב בהם כלומר אפילו בעת זקנתם הם בעלי כח ע״‎י תענוגים וסיכת השמן מעמידם. כדאמר מר חמין ושמן שסכתני אמי בילדותי עמדו לי בימי זקנותי.
 
 
 דבאך, “your old age.” The expression is one of דאבה, “old age;” it is one of the words in which the sequence of two letters have been reversed, such as in כשבים and כבשים sheep, or שמלה and שלמה, both meaning: dress, or garment. Moses refers to the days of old age which often are days of anxiety and depression, i.e. דאבה. Moses blesses Asher in that even in his old age he would be full of vigour and enjoy the golden age. Compare a statement to this effect in the Talmud, tractate Chulin, folio 24.
@@ -63120,7 +63120,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:27:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:27:1)
 
 
-**ומתחת זרעת עולם**וכמו כן רוכב הוא זרועות עולם שהם מתחת והם יסודי עולם שסובלים כל העולם כמו הזרועות שסובלות המשא כלומר מושל בעליונים ובתחתונים והוא בעזרך.
+**ומתחת זרעת עולם** וכמו כן רוכב הוא זרועות עולם שהם מתחת והם יסודי עולם שסובלים כל העולם כמו הזרועות שסובלות המשא כלומר מושל בעליונים ובתחתונים והוא בעזרך.
 
 
 ומתחת זרועות עולם, “and underneath are the everlasting arms;” Asher is perceived riding on the globe which is seen as beneath the rider. The “arms” are seen as supporting the universe, carrying its weight. The One Who rules both the upper regions of the universe and its lower regions is seen as supporting Asher also.
@@ -63131,7 +63131,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:27:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:27:2)
 
 
-**ויגרש מפניך אויב**עמלק סיחון ועוג **ויאמר השמד**תמחה את זכר עמלק, לא תחיה כל נשמה.
+**ויגרש מפניך אויב** עמלק סיחון ועוג **ויאמר השמד** תמחה את זכר עמלק, לא תחיה כל נשמה.
 
 
 ויגרש מפניך אויב, “He thrusts out the enemy from before you. They are specifically: Amalek, Sichon and Og.,ויאמר: השמד, and Who said: “destroy,” i.e. תמחה את זכר עמלק “wipe out the memory of Amalek” (Deut 25,19” (Deut 25) and לא תחיה כל נשמה “do not allow a single soul to survive” (in the land of Canaan).
@@ -63142,7 +63142,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:28:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:28:1)
 
 
-**עין יעקב**זרע יעקב כמו ומימי יהודה יצאו יזל מים מדליו וזרעו על מים רבים הזרע נדמה למים כך פי׳‎ דונש **[עין יעקב**עניני יעקב].
+**עין יעקב** זרע יעקב כמו ומימי יהודה יצאו יזל מים מדליו וזרעו על מים רבים הזרע נדמה למים כך פי׳‎ דונש **[עין יעקב** עניני יעקב].
 
 
 עין יעקב, “the fountain of Yaakov;” a metaphor for the descendants of Yaakov, as in Isaiah 48,1: וממי יהודה יצאו, “and who came forth from the waters of Yehudah.” (metaphor for “from the loins of”)
@@ -63153,7 +63153,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:29:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:29:1)
 
 
-**ויכחשו איבך לך**מי שאויבים לך בלבם מכחשים לך מתוך יראה ומראים עצמם אוהביך ויהיו משועבדים לעשות רצונך.
+**ויכחשו איבך לך** מי שאויבים לך בלבם מכחשים לך מתוך יראה ומראים עצמם אוהביך ויהיו משועבדים לעשות רצונך.
 
 
 ויכחשו אויביך לך, “and when your enemies will try to deceive you, etc.;” your enemies will sometimes pretend to be your friends in order to lull you into a sense of security.
@@ -63164,7 +63164,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:29:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/33:29:2)
 
 
-**[מגן עזרך, חרב גאותך**על הקב״‎ה הוא אומר, שהוא המגן והחרב].
+**[מגן עזרך, חרב גאותך** על הקב״‎ה הוא אומר, שהוא המגן והחרב].
 
 
 ###### Chizkuni, Deuteronomy 34:1:1
@@ -63172,7 +63172,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:1)
 
 
-**ויעל משה**כמו שאמר לו הקב״‎ה עלה אל הר העברים ואף על פי כן איחר לעלות עד שברכן תחלה.
+**ויעל משה** כמו שאמר לו הקב״‎ה עלה אל הר העברים ואף על פי כן איחר לעלות עד שברכן תחלה.
 
 
 ויעל משה, “Moses ascended;” G-d had told him to ascend Mount Nebo already in Numbers ,27,12; at that time the Mountain was called: הר העברים. Nonetheless, Moses had waited with doing this until he had blessed his people.
@@ -63183,7 +63183,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:2)
 
 
-**הר נבו**הוא הר העברים הוא ראש הפסגה.
+**הר נבו** הוא הר העברים הוא ראש הפסגה.
 
 
 הר נבו, “Mount Nebo.” This mountain is identical with the one called: הר העברים in Numbers chapter 27. It is also known as Rosh Hapisga (here, as well as in Deut. 3,27 and Numbers 21,20 and 23,14).
@@ -63194,7 +63194,7 @@ Even though G-d had put him to a test repeatedly, and although he had failed a t
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:3)
 
 
-**נבו**בחלקו של ראובן היה כדכתיב ובני ראובן בנו את חשבון וגו׳‎ ואת נבו ואת בעל מעון ומה שכתב גבי גד כי שם חלקת מחוקק ספון י״‎ל דנבו על הספר היה בין נחלת ראובן וגד.
+**נבו** בחלקו של ראובן היה כדכתיב ובני ראובן בנו את חשבון וגו׳‎ ואת נבו ואת בעל מעון ומה שכתב גבי גד כי שם חלקת מחוקק ספון י״‎ל דנבו על הספר היה בין נחלת ראובן וגד.
 
 
 The name in this verse appears to relate to the summit of that range of mountains which was situated on the territory of Reuven, as pointed out in Numbers 32,37 where the members of the tribe of Reuven are described as having built Nebo, etc.; when it is written concerning the territory of the tribe of Gad: “for that is where the grave of the lawgiver is situated,” (Deut. 33,21) it appears that this must have been at the boundary between the territories of Reuven and Gad.
@@ -63205,7 +63205,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:4](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:4)
 
 
-**את כל הארץ**ראה משה בעיניו מה שלא הלך יהושע ברגליו שהרי נשאר מארץ ישראל שלא כבש וחלקה בחייו לשבטים כמו שמפורש בספר יהושע.
+**את כל הארץ** ראה משה בעיניו מה שלא הלך יהושע ברגליו שהרי נשאר מארץ ישראל שלא כבש וחלקה בחייו לשבטים כמו שמפורש בספר יהושע.
 
 
 את כל הארץ, “the whole land;” Moses saw the entire land of Canaan with his physical eyes, more than what Joshua would step on with his feet during his wars of conquest. (Joshua 18, 210)
@@ -63216,7 +63216,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:5](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:5)
 
 
-**את הגלעד**מן הגלעד, שהיה בעבר הירדן מזרחה שמש שהיה משה עומד בו.
+**את הגלעד** מן הגלעד, שהיה בעבר הירדן מזרחה שמש שהיה משה עומד בו.
 
 
 את הגלעד, “the region known as Gilead;” Moses at the time when looking at the West Bank of the river Jordan was standing in that region, -
@@ -63227,7 +63227,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:6](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:1:6)
 
 
-**עד דן**שהוא גבול ארץ ישראל כדכתיב מדן באר שבע.
+**עד דן** שהוא גבול ארץ ישראל כדכתיב מדן באר שבע.
 
 
 עד דן, “looking as far north as Dan,” the northern boundary of the land of Israel. (Compare what is written in Samuel I 3,20, etc.)
@@ -63238,7 +63238,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:2:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:2:1)
 
 
-**עד הים האחרון**הוא גבול ארץ ישראל לצד המערב.
+**עד הים האחרון** הוא גבול ארץ ישראל לצד המערב.
 
 
 עד הים האחרון, “as far as the western boundary of the land of Israel.”
@@ -63249,7 +63249,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:3:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:3:1)
 
 
-**עיר התמרים**לפי שהיתה משונה בחשיבות הזכירה בפירוש.
+**עיר התמרים** לפי שהיתה משונה בחשיבות הזכירה בפירוש.
 
 
 עיר התמרים, “the city of date palms;” so called as it was exceptionally excellent as mentioned specifically.
@@ -63260,7 +63260,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:6:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:6:1)
 
 
-**ויקבר אתו בגי**שלשה סימנים נתנו במקום קבורתו של משה שאמר **בגי**ובאי זה גיא **בארץ מואב**ובאי זה מקום **מול בית פעור**ואפילו הכי **לא ידע איש את קבורתו** ללמדך שלא קברו איש.
+**ויקבר אתו בגי** שלשה סימנים נתנו במקום קבורתו של משה שאמר **בגי** ובאי זה גיא **בארץ מואב** ובאי זה מקום **מול בית פעור** ואפילו הכי **לא ידע איש את קבורתו** ללמדך שלא קברו איש.
 
 
 ויקבר אותו בגיא, “He was buried in the valley;” we have been given three points as to where Moses grave was situated. A) in the valley; B) in which valley? “in the land of Moav;” C) at what location? opposite Beyt Peor. Even after having been given these three details still no one ever located the precise point where Moses is buried. (Talmud tractate Sotah folio 13) This proves that he was not buried by a human being.
@@ -63271,7 +63271,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:6:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:6:2)
 
 
-**עד היום הזה**שלא יקבר איש אצלו כענין שנעשה בבית אל ושלא ידרשו בו שואלי מתים.
+**עד היום הזה** שלא יקבר איש אצלו כענין שנעשה בבית אל ושלא ידרשו בו שואלי מתים.
 
 
 עד היום הזה, “until this day.” The principal reason for this is to make it impossible for anyone to be buried next to him. This was in order to prevent necromancers from using this site for their purposes.
@@ -63282,7 +63282,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:7:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:7:1)
 
 
-**לא כהתה עינו**מקירון פנים.
+**לא כהתה עינו** מקירון פנים.
 
 
 לא כהתה עינו, “his eye had not become dim;” he had exuded light until the end of his days, as he had when he had returned to earth from Mount Sinai on the last occasion.
@@ -63293,7 +63293,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:8:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:8:1)
 
 
-**ויבכו בני ישראל**ובאהרן כתיב כל בית ישראל לפי שכשמת אהרן מי הוא הרואה את משה בוכה ולא יבכה הוא.
+**ויבכו בני ישראל** ובאהרן כתיב כל בית ישראל לפי שכשמת אהרן מי הוא הרואה את משה בוכה ולא יבכה הוא.
 
 
 ויבכו בני ישראל, “The Children of Israel wept, etc.” when Aaron had died the Torah describes “the whole house of Israel” as having mourned his passing. (Numbers 20,29) The reason for the difference was that at that time anyone seeing Moses cry at the death of his brother could not help crying also. When Moses died there was no one left of such a stature that it would cause him to cry also. [Alternately, the women did not weep at Moses’ passing.]
@@ -63304,7 +63304,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:10:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:10:1)
 
 
-**ולא קם נביא עוד בישראל כמשה**אפי׳‎ בישראל אבל בעובדי כוכבים לא צריך למימר שהרי כתיב ונפלינו אני ועמך מכל העם אשר על פני האדמה.
+**ולא קם נביא עוד בישראל כמשה** אפי׳‎ בישראל אבל בעובדי כוכבים לא צריך למימר שהרי כתיב ונפלינו אני ועמך מכל העם אשר על פני האדמה.
 
 
 ולא קם נביא עוד בישראל כמשה, “there never again arose in Israel a prophet of the stature of Moses;” the reason the word בישראל, “in Israel,” has been added here is to tell the reader that we do not need to be told that no such prophet arose amongst the gentiles, but that even among the Israelites there never arose a prophet to equal Moses in his stature. We had been given proof of this in Exodus 33,16, when the Torah wrote: נפלינו אני ועמך מכל העם אשר על פני האדמה, “and so that we are distinguished, I and Your people from all the people that are on the earth.”
@@ -63315,7 +63315,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:10:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:10:2)
 
 
-**אשר ידעו ה׳‎ פנים אל פנים**כדכתיב פה אל פה אדבר בו ומראה ולא בחידות ותמונת ה׳‎ יביט. דבר אחר הקדוש ברוך הוא ידעו למשה אבל משה לא ידעו לקב״‎ה פנים אל פנים כדכתיב לא יראני האדם וחי.
+**אשר ידעו ה׳‎ פנים אל פנים** כדכתיב פה אל פה אדבר בו ומראה ולא בחידות ותמונת ה׳‎ יביט. דבר אחר הקדוש ברוך הוא ידעו למשה אבל משה לא ידעו לקב״‎ה פנים אל פנים כדכתיב לא יראני האדם וחי.
 
 
 אשר ידעו ה' פנים אל פנים, “who knew the Lord face to face.” This has been recorded in Numbers 12,8: פה אל פה אדבר בו ומראה לא בחידות ותמונת ה' יביט, “with him I speak mouth to mouth, even manifestly and not in dark speeches and he beholds a visual image of the Lord.”An alternate interpretation: “G-d did know Moses face to face, but Moses did not know G-d face to face, for G-d Himself is on record as saying: כי לא יראני האדם וחי, “for no human being can see Me while he is still alive.” (Exodus 33,20)
@@ -63326,7 +63326,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:12:1](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:12:1)
 
 
-**[ולכל היד החזקה**אלו תשע מכות].
+**[ולכל היד החזקה** אלו תשע מכות].
 
 
 ###### Chizkuni, Deuteronomy 34:12:2
@@ -63334,7 +63334,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:12:2](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:12:2)
 
 
-**ולכל המורא**לשון מראה.
+**ולכל המורא** לשון מראה.
 
 
 ולכל המורא, “and in all the awe inspiring manifestations;”
@@ -63345,7 +63345,7 @@ The name in this verse appears to relate to the summit of that range of mountain
 [https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:12:3](https://torahapp.org/share/book/Chizkuni/s/Deuteronomy/r/34:12:3)
 
 
-**לעיני כל ישראל**לפיכך האמינוהו.
+**לעיני כל ישראל** לפיכך האמינוהו.
 
 
 לעיני כל ישראל, “in the sight of all of Israel.” Therefore they believed in him.

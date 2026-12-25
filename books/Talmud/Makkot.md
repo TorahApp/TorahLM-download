@@ -29,7 +29,7 @@ Version (En): William Davidson Edition - English; Sefaria Community Translation 
 מַתְנִי׳ **כֵּיצַד הָעֵדִים** נַעֲשִׂים זוֹמְמִין? ״מְעִידִין אָנוּ בְּאִישׁ פְּלוֹנִי שֶׁהוּא בֶּן גְּרוּשָׁה אוֹ בֶּן חֲלוּצָה״, אֵין אוֹמְרִים: יֵעָשֶׂה זֶה בֶּן גְּרוּשָׁה אוֹ בֶּן חֲלוּצָה תַּחְתָּיו, אֶלָּא לוֹקֶה אַרְבָּעִים.
 
 
-**MISHNA:** **How are witnesses rendered conspiring** witnesses? This applies in a case where two witnesses came before the court and said: **We testify with regard to so-and-so,** who is a priest, **that he is the son of a divorced woman or the son of a *ḥalutza*,** a *yevama* who performed the rite of *ḥalitza* to free herself from the levirate bond. Those testimonies render him a *ḥalal* (see Leviticus 21:6–7), one disqualified from the priesthood due to flawed lineage. If a second set of witnesses testifies in court and renders the first set conspiring witnesses, **one does not say** with regard to each of the conspiring witnesses: **This** witness **shall be rendered the son of a divorced woman or the son of a *ḥalutza* in his stead. Rather, he receives forty lashes** as punishment for his false testimony.
+**MISHNA: How are witnesses rendered conspiring** witnesses? This applies in a case where two witnesses came before the court and said: **We testify with regard to so-and-so,** who is a priest, **that he is the son of a divorced woman or the son of a *ḥalutza*,** a *yevama* who performed the rite of *ḥalitza* to free herself from the levirate bond. Those testimonies render him a *ḥalal* (see Leviticus 21:6–7), one disqualified from the priesthood due to flawed lineage. If a second set of witnesses testifies in court and renders the first set conspiring witnesses, **one does not say** with regard to each of the conspiring witnesses: **This** witness **shall be rendered the son of a divorced woman or the son of a *ḥalutza* in his stead. Rather, he receives forty lashes** as punishment for his false testimony.
 
 
 ###### Makkot 2a:2
@@ -442,7 +442,7 @@ Rather, the court **estimates how much** money **a person** would be **willing t
 **גְּמָ׳** אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: הַמַּלְוֶה אֶת חֲבֵירוֹ לְעֶשֶׂר שָׁנִים – שְׁבִיעִית מְשַׁמַּטְתּוֹ.
 
 
-**GEMARA:** **Rav Yehuda says** that **Shmuel says:** In the case of **one who lends** money to **another for** a period of **ten years, the Sabbatical** Year **abrogates** the debt (see Deuteronomy 15:1–11) and absolves the borrower of the obligation to repay it.
+**GEMARA: Rav Yehuda says** that **Shmuel says:** In the case of **one who lends** money to **another for** a period of **ten years, the Sabbatical** Year **abrogates** the debt (see Deuteronomy 15:1–11) and absolves the borrower of the obligation to repay it.
 
 
 
@@ -960,7 +960,7 @@ The Gemara asks: **And** concerning **the Rabbis,** what do they derive from tha
 **מַתְנִי׳** אֵין הָעֵדִים נַעֲשִׂים זוֹמְמִין עַד שֶׁיָּזֵימּוּ אֶת עַצְמָן.
 
 
-**MISHNA:** **Witnesses are not rendered conspiring** witnesses **until** the witnesses who come to render them conspiring **impeach** the witnesses **themselves** and not merely their testimony.
+**MISHNA: Witnesses are not rendered conspiring** witnesses **until** the witnesses who come to render them conspiring **impeach** the witnesses **themselves** and not merely their testimony.
 
 
 ###### Makkot 5a:6
@@ -1216,7 +1216,7 @@ The Gemara rejects this suggestion: **Reish Lakish** could **say to you: I state
 **מַתְנִי׳** אֵין הָעֵדִים זוֹמְמִין נֶהֱרָגִין עַד שֶׁיִּגָּמֵר הַדִּין. שֶׁהֲרֵי הַצַּדּוּקִין אוֹמְרִים: עַד שֶׁיֵּהָרֵג, שֶׁנֶּאֱמַר ״נֶפֶשׁ תַּחַת נָפֶשׁ״.
 
 
-**MISHNA:** **The conspiring witnesses are executed only** if they are rendered conspiring witnesses after **the verdict** of the accused **is concluded.** This is in contrast to the opinion of the Sadducees, **as the Sadducees say:** Conspiring witnesses are executed **only** if they are rendered conspiring witnesses after the accused **is killed** on the basis of their testimony, **as it is stated: “A life for a life”** (Exodus 21:23; see Deuteronomy 19:21).
+**MISHNA: The conspiring witnesses are executed only** if they are rendered conspiring witnesses after **the verdict** of the accused **is concluded.** This is in contrast to the opinion of the Sadducees, **as the Sadducees say:** Conspiring witnesses are executed **only** if they are rendered conspiring witnesses after the accused **is killed** on the basis of their testimony, **as it is stated: “A life for a life”** (Exodus 21:23; see Deuteronomy 19:21).
 
 
 ###### Makkot 5b:9
@@ -1552,7 +1552,7 @@ With regard to the dispute in the mishna, **it was stated** that there is an amo
 **גְּמָ׳** אָמַר רַב זוּטְרָא בַּר טוֹבִיָּא אָמַר רַב: מִנַּיִן לְעֵדוּת מְיוּחֶדֶת שֶׁהִיא פְּסוּלָה? שֶׁנֶּאֱמַר: ״לֹא יוּמַת עַל פִּי עֵד אֶחָד״. מַאי אֶחָד? אִילֵּימָא עֵד אֶחָד מַמָּשׁ – מֵרֵישָׁא שָׁמְעִינַן לָהּ, ״עַל פִּי שְׁנַיִם עֵדִים״! אֶלָּא מַאי ״אֶחָד״? אֶחָד אֶחָד.
 
 
-**GEMARA:** **Rav Zutra bar Tuvya says** that **Rav says: From where** is it derived with regard **to disjointed testimony,** in which each of the witnesses saw the incident independent of the other, **that it is not valid?** It is derived from a verse, **as it is stated: “He shall not die at the mouth of one witness”** (Deuteronomy 17:6). The exposition is as follows: **What** is the meaning of **“one** witness”? **If we say** that it means **one witness literally, we learn it from the first** portion of the verse: **“At the mouth of two witnesses,”** indicating that the testimony of fewer than two witnesses is not valid. **Rather, what** is the meaning of **“one** witness”? It means that the accused is not executed based on the testimony of people who witnessed an incident with **one** witness here and **one** witness elsewhere.
+**GEMARA: Rav Zutra bar Tuvya says** that **Rav says: From where** is it derived with regard **to disjointed testimony,** in which each of the witnesses saw the incident independent of the other, **that it is not valid?** It is derived from a verse, **as it is stated: “He shall not die at the mouth of one witness”** (Deuteronomy 17:6). The exposition is as follows: **What** is the meaning of **“one** witness”? **If we say** that it means **one witness literally, we learn it from the first** portion of the verse: **“At the mouth of two witnesses,”** indicating that the testimony of fewer than two witnesses is not valid. **Rather, what** is the meaning of **“one** witness”? It means that the accused is not executed based on the testimony of people who witnessed an incident with **one** witness here and **one** witness elsewhere.
 
 
 ###### Makkot 6b:4
@@ -1783,7 +1783,7 @@ The Gemara asks: **With regard to one who engages in intercourse with a forbidde
 [https://torahapp.org/share/book/Makkot/r/7a:13](https://torahapp.org/share/book/Makkot/r/7a:13)
 
 
-**הֲדַרַן עֲלָךְ כֵּיצַד הָעֵדִים **
+**הֲדַרַן עֲלָךְ כֵּיצַד הָעֵדִים**
 
 
 We will return to you, "How are witnesses"
@@ -1797,7 +1797,7 @@ We will return to you, "How are witnesses"
 מַתְנִי׳ **אֵלּוּ** הֵן הַגּוֹלִין: הַהוֹרֵג נֶפֶשׁ בִּשְׁגָגָה, הָיָה מְעַגֵּל בַּמַּעְגֵּילָה וְנָפְלָה עָלָיו וַהֲרָגַתּוּ, הָיָה מְשַׁלְשֵׁל בֶּחָבִית וְנָפְלָה עָלָיו וַהֲרָגַתּוּ, הָיָה יוֹרֵד בַּסּוּלָּם וְנָפַל עָלָיו (וַהֲרָגַתּוּ) [וַהֲרָגוֹ] – הֲרֵי זֶה גּוֹלֶה. אֲבָל אִם הָיָה מוֹשֵׁךְ בַּמַּעְגֵּילָה וְנָפְלָה עָלָיו וַהֲרָגַתּוּ, הָיָה דּוֹלֶה בֶּחָבִית וְנִפְסַק הַחֶבֶל וְנָפְלָה עָלָיו וַהֲרָגַתּוּ
 
 
-**MISHNA:** **These are** the people **who are exiled:** Anyone **who kills a person unintentionally.** Whether one is liable to be exiled depends on the particular circumstances of the case: If **one was rolling a roller** to smooth the covering of mortar that he applied to seal his roof **and** the roller **fell upon** a person **and killed him,** or if **one was lowering a barrel** from the roof **and it fell on** a person **and killed him,** or if he **was descending a ladder and he fell on** a person **and killed him,** in all of these cases, **he is exiled. But if one was pulling a roller** toward him **and it fell** from his hands **upon** a person **and killed him,** or if **one was lifting a barrel and the rope was severed and it fell upon** a person **and killed him,**
+**MISHNA: These are** the people **who are exiled:** Anyone **who kills a person unintentionally.** Whether one is liable to be exiled depends on the particular circumstances of the case: If **one was rolling a roller** to smooth the covering of mortar that he applied to seal his roof **and** the roller **fell upon** a person **and killed him,** or if **one was lowering a barrel** from the roof **and it fell on** a person **and killed him,** or if he **was descending a ladder and he fell on** a person **and killed him,** in all of these cases, **he is exiled. But if one was pulling a roller** toward him **and it fell** from his hands **upon** a person **and killed him,** or if **one was lifting a barrel and the rope was severed and it fell upon** a person **and killed him,**
 
 
 
@@ -1998,7 +1998,7 @@ The Gemara rejects that parallel: **No,** that is not the point of contention, *
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶם רַבִּי לַחֲכָמִים: וְכִי נֶאֱמַר ״וְנָשַׁל הַבַּרְזֶל מֵעֵצוֹ״? וַהֲלֹא לֹא נֶאֱמַר אֶלָּא ״מִן הָעֵץ״! וְעוֹד, נֶאֱמַר ״עֵץ״ לְמַטָּה וְנֶאֱמַר ״עֵץ״ לְמַעְלָה, מָה ״עֵץ״ הָאָמוּר לְמַעְלָה מִן הָעֵץ הַמִּתְבַּקֵּעַ, אַף ״עֵץ״ הָאָמוּר לְמַטָּה מִן הָעֵץ הַמִּתְבַּקֵּעַ.
 
 
-**GEMARA:** **It is taught** in a *baraita* that **Rabbi** Yehuda HaNasi **said to the Rabbis: Is it stated** in the verse: **And the blade displaces from its wood** handle? **But isn’t it stated:** “And the blade displaces **from the wood”** (Deuteronomy 19:5), indicating that it is a wood chip from the tree that causes the death of the person? **And furthermore: *Etz* is stated below:** “And the blade displaces from the *etz*,” **and *etz* is stated above,** earlier in the same verse: “And his hand wields the ax to cut down the *etz*.” **Just as** the term ***etz* stated above** is referring to wood **from the tree that is being split, so too,** the term ***etz* stated below** is referring to wood **from the tree that is being split,** not to the wood of the ax handle.
+**GEMARA: It is taught** in a *baraita* that **Rabbi** Yehuda HaNasi **said to the Rabbis: Is it stated** in the verse: **And the blade displaces from its wood** handle? **But isn’t it stated:** “And the blade displaces **from the wood”** (Deuteronomy 19:5), indicating that it is a wood chip from the tree that causes the death of the person? **And furthermore: *Etz* is stated below:** “And the blade displaces from the *etz*,” **and *etz* is stated above,** earlier in the same verse: “And his hand wields the ax to cut down the *etz*.” **Just as** the term ***etz* stated above** is referring to wood **from the tree that is being split, so too,** the term ***etz* stated below** is referring to wood **from the tree that is being split,** not to the wood of the ax handle.
 
 
 ###### Makkot 7b:19
@@ -2067,7 +2067,7 @@ The Gemara asks: **But according to Rabbi** Yehuda HaNasi, **how can you find** 
 **מַתְנִי׳** הַזּוֹרֵק אֶבֶן לִרְשׁוּת הָרַבִּים וְהָרַג – הֲרֵי זֶה גּוֹלֶה. רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: אִם מִכְּשֶׁיָּצָאתָה הָאֶבֶן מִיָּדוֹ הוֹצִיא הַלָּה אֶת רֹאשׁוֹ וְקִבְּלָהּ – הֲרֵי זֶה פָּטוּר.
 
 
-**MISHNA:** **One who threw a stone into the public domain and killed** a person **is exiled. Rabbi Eliezer ben Ya’akov says: If after the stone left his hand the other** person **placed his head out** into the public domain **and received** a blow from the stone, **he is exempt,** as when he cast the stone into the public domain there was no one there.
+**MISHNA: One who threw a stone into the public domain and killed** a person **is exiled. Rabbi Eliezer ben Ya’akov says: If after the stone left his hand the other** person **placed his head out** into the public domain **and received** a blow from the stone, **he is exempt,** as when he cast the stone into the public domain there was no one there.
 
 
 ###### Makkot 8a:5
@@ -2301,7 +2301,7 @@ The Gemara challenges: **He requires that** verse for a different derivation, **
 **מַתְנִי׳** הָאָב גּוֹלֶה עַל יְדֵי הַבֵּן, וְהַבֵּן גּוֹלֶה עַל יְדֵי הָאָב. הַכֹּל גּוֹלִין עַל יְדֵי יִשְׂרָאֵל, וְיִשְׂרָאֵל גּוֹלִין עַל יְדֵיהֶן, חוּץ מִגֵּר תּוֹשָׁב. וְגֵר תּוֹשָׁב אֵינוֹ גּוֹלֶה אֶלָּא עַל יְדֵי גֵּר תּוֹשָׁב.
 
 
-**MISHNA:** **The father is exiled** to a city of refuge **due to** his unintentional murder of his **son. And the son is exiled due to** his unintentional murder of his **father. Everyone is exiled due to** their unintentional murder of **a Jew, and a Jew is exiled due to** his unintentional murder of any of **them, except for** the unintentional murder of **a gentile who resides in Eretz Yisrael and observes the seven Noahide mitzvot [*ger toshav*]. And a *ger toshav* is exiled only due to** his unintentional murder of **a *ger toshav*.**
+**MISHNA: The father is exiled** to a city of refuge **due to** his unintentional murder of his **son. And the son is exiled due to** his unintentional murder of his **father. Everyone is exiled due to** their unintentional murder of **a Jew, and a Jew is exiled due to** his unintentional murder of any of **them, except for** the unintentional murder of **a gentile who resides in Eretz Yisrael and observes the seven Noahide mitzvot [*ger toshav*]. And a *ger toshav* is exiled only due to** his unintentional murder of **a *ger toshav*.**
 
 
 ###### Makkot 8b:9
@@ -2582,7 +2582,7 @@ The Gemara comments: **From here** it is derived **that a descendant of Noah,** 
 **מַתְנִי׳** הַסּוֹמֵא אֵינוֹ גּוֹלֶה, דִּבְרֵי רַבִּי יְהוּדָה. רַבִּי מֵאִיר אוֹמֵר: גּוֹלֶה. הַשּׂוֹנֵא אֵינוֹ גּוֹלֶה. רַבִּי יוֹסֵי אוֹמֵר: הַשּׂוֹנֵא נֶהֱרָג, מִפְּנֵי שֶׁהוּא כְּמוּעָד. רַבִּי שִׁמְעוֹן אוֹמֵר: יֵשׁ שׂוֹנֵא גּוֹלֶה וְיֵשׁ שׂוֹנֵא שֶׁאֵינוֹ גּוֹלֶה. זֶה הַכְּלָל: כֹּל שֶׁהוּא יָכוֹל לוֹמַר לְדַעַת הָרַג – אֵינוֹ גּוֹלֶה, וְשֶׁלֹּא לְדַעַת הָרַג – הֲרֵי זֶה גּוֹלֶה.
 
 
-**MISHNA:** **A blind person** who unintentionally murdered another **is not exiled;** this is **the statement of Rabbi Yehuda. Rabbi Meir says:** He is **exiled. The enemy** of the victim **is not exiled,** as presumably it was not a completely unintentional act. **Rabbi Yosei says:** Not only is **an enemy** not exiled, but he **is executed** by the court, **because** his halakhic status is **like** that of one who is **forewarned** by witnesses not to perform the action, as presumably he performed the action intentionally. **Rabbi Shimon says: There is an enemy who is exiled and there is an enemy who is not exiled. This is the principle:** In **any** case **where** an observer **could say he killed knowingly,** where circumstances lead to the assumption that it was an intentional act, the enemy **is not exiled,** even if he claims that he acted unintentionally. **And** if it is clear that **he killed unknowingly,** as circumstances indicate that he acted unintentionally, **he is exiled,** even though the victim is his enemy.
+**MISHNA: A blind person** who unintentionally murdered another **is not exiled;** this is **the statement of Rabbi Yehuda. Rabbi Meir says:** He is **exiled. The enemy** of the victim **is not exiled,** as presumably it was not a completely unintentional act. **Rabbi Yosei says:** Not only is **an enemy** not exiled, but he **is executed** by the court, **because** his halakhic status is **like** that of one who is **forewarned** by witnesses not to perform the action, as presumably he performed the action intentionally. **Rabbi Shimon says: There is an enemy who is exiled and there is an enemy who is not exiled. This is the principle:** In **any** case **where** an observer **could say he killed knowingly,** where circumstances lead to the assumption that it was an intentional act, the enemy **is not exiled,** even if he claims that he acted unintentionally. **And** if it is clear that **he killed unknowingly,** as circumstances indicate that he acted unintentionally, **he is exiled,** even though the victim is his enemy.
 
 
 ###### Makkot 9b:5
@@ -2692,7 +2692,7 @@ The apparent contradiction between a case where the object **was displaced** acc
 **מַתְנִי׳** לְהֵיכָן גּוֹלִין? לְעָרֵי מִקְלָט, לְשָׁלֹשׁ שֶׁבְּעֵבֶר הַיַּרְדֵּן וּלְשָׁלֹשׁ שֶׁבְּאֶרֶץ כְּנַעַן. שֶׁנֶּאֱמַר: ״אֵת שְׁלֹשׁ הֶעָרִים תִּתְּנוּ מֵעֵבֶר לַיַּרְדֵּן וְאֵת שְׁלֹשׁ הֶעָרִים תִּתְּנוּ בְּאֶרֶץ כְּנָעַן וְגוֹ׳״. עַד שֶׁלֹּא נִבְחֲרוּ שָׁלֹשׁ שֶׁבְּאֶרֶץ יִשְׂרָאֵל לֹא הָיוּ שָׁלֹשׁ שֶׁבְּעֵבֶר הַיַּרְדֵּן קוֹלְטוֹת, שֶׁנֶּאֱמַר: ״שֵׁשׁ עָרֵי מִקְלָט תִּהְיֶינָה״ – עַד שֶׁיִּהְיוּ שֶׁשְׁתָּן קוֹלְטוֹת כְּאַחַת.
 
 
-**MISHNA:** **To where are** the unintentional murderers **exiled?** They are exiled **to cities of refuge, to three** cities **that** were **in** the east **bank of the Jordan and to three cities that** were **in the land of Canaan,** i.e., Eretz Yisrael, **as it is stated: “Three cities shall you give beyond the Jordan and three cities shall you give in the land of Canaan;** they shall be cities of refuge” (Numbers 35:14). The mishna comments: **Until** the **three** cities of refuge **that** were **in Eretz Yisrael were selected,** an unintentional murderer **would not be admitted** to the **three that** were **in** the east **bank of the Jordan,** even though the latter three were already selected by Moses (see Deuteronomy 4:41), **as it is stated: “Six cities of refuge shall they be”** (Numbers 35:13), from which it is derived that they do not become cities of refuge **until** all **six of them admit** unintentional murderers **as one.**
+**MISHNA: To where are** the unintentional murderers **exiled?** They are exiled **to cities of refuge, to three** cities **that** were **in** the east **bank of the Jordan and to three cities that** were **in the land of Canaan,** i.e., Eretz Yisrael, **as it is stated: “Three cities shall you give beyond the Jordan and three cities shall you give in the land of Canaan;** they shall be cities of refuge” (Numbers 35:14). The mishna comments: **Until** the **three** cities of refuge **that** were **in Eretz Yisrael were selected,** an unintentional murderer **would not be admitted** to the **three that** were **in** the east **bank of the Jordan,** even though the latter three were already selected by Moses (see Deuteronomy 4:41), **as it is stated: “Six cities of refuge shall they be”** (Numbers 35:13), from which it is derived that they do not become cities of refuge **until** all **six of them admit** unintentional murderers **as one.**
 
 
 ###### Makkot 9b:15
@@ -2736,7 +2736,7 @@ The mishna continues: **And roads were aligned for them from this** city, i.e., 
 **גְּמָ׳** תָּנוּ רַבָּנַן: שָׁלֹשׁ עָרִים הִבְדִּיל מֹשֶׁה בְּעֵבֶר הַיַּרְדֵּן וּכְנֶגְדָּן הִבְדִּיל יְהוֹשֻׁעַ בְּאֶרֶץ כְּנַעַן, וּמְכֻוּוֹנוֹת הָיוּ כְּמִין שְׁתֵּי שׁוּרוֹת שֶׁבַּכֶּרֶם: חֶבְרוֹן בְּהַר יְהוּדָה כְּנֶגֶד בֶּצֶר בַּמִּדְבָּר, שְׁכֶם בְּהַר אֶפְרַיִם כְּנֶגֶד רָמוֹת בַּגִּלְעָד, קֶדֶשׁ בְּהַר נַפְתָּלִי כְּנֶגֶד גּוֹלָן בַּבָּשָׁן. ״וְשִׁלַּשְׁתָּ״ – שֶׁיְּהוּ מְשׁוּלָּשִׁין, שֶׁיְּהֵא מִדָּרוֹם לְחֶבְרוֹן כְּמֵחֶבְרוֹן לִשְׁכֶם, וּמֵחֶבְרוֹן לִשְׁכֶם כְּמִשְּׁכֶם לְקֶדֶשׁ, וּמִשְּׁכֶם לְקֶדֶשׁ כְּמִקֶּדֶשׁ לַצָּפוֹן.
 
 
-**GEMARA:** **The Sages taught: Moses designated three cities** of refuge **in the** east **bank of the Jordan, and corresponding to them, Joshua designated** three cities of refuge **in the land of Canaan. And the cities were aligned like two rows** of vines **in a vineyard:** In Eretz Yisrael there was **Hebron in Mount Judea, corresponding to Bezer in the wilderness; Shechem in Mount Ephraim, corresponding to Ramoth in the Gilead;** and **Kadesh in Mount Naphtali, corresponding to Golan in the Bashan.** From the term **“And you shall divide [*veshilashta*]”** (Deuteronomy 19:3), it is derived **that** the three cities in Eretz Yisrael will serve as **three [*meshulashin*]** lines of demarcation dividing the length of the land into four equal parts, in a manner **that** the distance **from the southern** border of Eretz Yisrael **to Hebron,** the southernmost city of refuge, **will be like** the distance **from Hebron to Shechem, and** the distance **from Hebron to Shechem** will be **like** the distance **from Shechem to Kadesh, and** the distance **from Shechem to Kadesh** will be **like** the distance **from Kadesh to the northern** border.
+**GEMARA: The Sages taught: Moses designated three cities** of refuge **in the** east **bank of the Jordan, and corresponding to them, Joshua designated** three cities of refuge **in the land of Canaan. And the cities were aligned like two rows** of vines **in a vineyard:** In Eretz Yisrael there was **Hebron in Mount Judea, corresponding to Bezer in the wilderness; Shechem in Mount Ephraim, corresponding to Ramoth in the Gilead;** and **Kadesh in Mount Naphtali, corresponding to Golan in the Bashan.** From the term **“And you shall divide [*veshilashta*]”** (Deuteronomy 19:3), it is derived **that** the three cities in Eretz Yisrael will serve as **three [*meshulashin*]** lines of demarcation dividing the length of the land into four equal parts, in a manner **that** the distance **from the southern** border of Eretz Yisrael **to Hebron,** the southernmost city of refuge, **will be like** the distance **from Hebron to Shechem, and** the distance **from Hebron to Shechem** will be **like** the distance **from Shechem to Kadesh, and** the distance **from Shechem to Kadesh** will be **like** the distance **from Kadesh to the northern** border.
 
 
 ###### Makkot 9b:19
@@ -3862,7 +3862,7 @@ The Gemara rejects that understanding. **And** how can **you understand** it in 
 **גְּמָ׳** וּרְמִינְהִי: אִילָן שֶׁהוּא עוֹמֵד בְּתוֹךְ הַפָּנִים וְנוֹטֶה לַחוּץ, אוֹ עוֹמֵד בַּחוּץ וְנוֹטֶה לִפְנִים, מִכְּנֶגֶד הַחוֹמָה וְלִפְנִים – כְּלִפְנִים, מִכְּנֶגֶד הַחוֹמָה וְלַחוּץ – כְּלַחוּץ!
 
 
-**GEMARA:** **And** the Gemara **raises a contradiction** from a mishna (*Ma’aser Sheni* 3:7) taught with regard to second tithe. Second-tithe produce must be consumed within Jerusalem or redeemed outside of Jerusalem: With regard to **a tree that stands within** Jerusalem, **and** whose boughs **extend outside** the city wall, **or** a tree that **stands outside** the city wall **and** whose boughs **extend inside** the wall, the principle is: The halakhic status of any part of the tree that is **above the wall and inward** is that of an area **within** the wall and the halakhic status of any part of the tree that is **above the wall and outward** is that of an area **outside** the wall. Apparently, the trunk does not follow the boughs and the boughs do not follow the trunk. The status of each part of the tree is determined by its position relative to the wall.
+**GEMARA: And** the Gemara **raises a contradiction** from a mishna (*Ma’aser Sheni* 3:7) taught with regard to second tithe. Second-tithe produce must be consumed within Jerusalem or redeemed outside of Jerusalem: With regard to **a tree that stands within** Jerusalem, **and** whose boughs **extend outside** the city wall, **or** a tree that **stands outside** the city wall **and** whose boughs **extend inside** the wall, the principle is: The halakhic status of any part of the tree that is **above the wall and inward** is that of an area **within** the wall and the halakhic status of any part of the tree that is **above the wall and outward** is that of an area **outside** the wall. Apparently, the trunk does not follow the boughs and the boughs do not follow the trunk. The status of each part of the tree is determined by its position relative to the wall.
 
 
 ###### Makkot 12a:21
@@ -3997,7 +3997,7 @@ The Gemara rejects that explanation. **Say that you heard Rabbi Yehuda** express
 **מַתְנִי׳** כַּיּוֹצֵא בּוֹ, רוֹצֵחַ שֶׁגָּלָה לָעִיר מִקְלָטוֹ וְרָצוּ אַנְשֵׁי הָעִיר לְכַבְּדוֹ, יֹאמַר לָהֶם ״רוֹצֵחַ אֲנִי״, אָמְרוּ לוֹ: ״אַף עַל פִּי כֵן״ – יְקַבֵּל מֵהֶן, שֶׁנֶּאֱמַר: ״וְזֶה דְּבַר הָרוֹצֵחַ״.
 
 
-**MISHNA:** **Similarly,** in the case of **a murderer who was exiled to a city of refuge and the people of the city sought to honor him** due to his prominence, **he shall say to them: I am a murderer.** If the residents of the city **say to him:** We are aware of your status and **nevertheless,** we wish to honor you, **he may accept** the honor **from them, as it is stated: “And this is the matter [*devar*] of the murderer”** (Deuteronomy 19:4), from which it is derived that the murderer is required to say [*ledabber*] to them that he is a murderer. He is not required to tell them any more than that.
+**MISHNA: Similarly,** in the case of **a murderer who was exiled to a city of refuge and the people of the city sought to honor him** due to his prominence, **he shall say to them: I am a murderer.** If the residents of the city **say to him:** We are aware of your status and **nevertheless,** we wish to honor you, **he may accept** the honor **from them, as it is stated: “And this is the matter [*devar*] of the murderer”** (Deuteronomy 19:4), from which it is derived that the murderer is required to say [*ledabber*] to them that he is a murderer. He is not required to tell them any more than that.
 
 
 
@@ -4022,7 +4022,7 @@ The unintentional murderers **would pay a fee to the Levites** as rent for their
 **גְּמָ׳** אָמַר רַב כָּהֲנָא: מַחֲלוֹקֶת בְּשֵׁשׁ, דְּמָר סָבַר ״לָכֶם״ – לִקְלִיטָה. וּמָר סָבַר: ״לָכֶם״ – לְכׇל צׇרְכֵיכֶם. אֲבָל בְּאַרְבָּעִים וּשְׁתַּיִם – דִּבְרֵי הַכֹּל הָיוּ מַעֲלִין לָהֶם שָׂכָר.
 
 
-**GEMARA:** **Rav Kahana said:** This **dispute** between Rabbi Yehuda and Rabbi Meir is with regard to payment of rent to the Levite landlords **in** the **six** cities of refuge designated in the Torah and in the book of Joshua, **as** one **Sage,** Rabbi Yehuda, **holds** that in the verse: “They shall be cities of refuge for you” (Numbers 35:11), the term **“for you”** means that the cities shall be for you only **for providing refuge,** and therefore they must pay rent to the Levites. **And** one **Sage,** Rabbi Meir, **holds** that the term **“for you”** means **for all your needs;** therefore, they are not required to pay rent. **But with regard to the forty-two** additional Levite cities, which also served as cities of refuge, **everyone agrees** that the unintentional murderers **would pay rent to** the Levite landlords.
+**GEMARA: Rav Kahana said:** This **dispute** between Rabbi Yehuda and Rabbi Meir is with regard to payment of rent to the Levite landlords **in** the **six** cities of refuge designated in the Torah and in the book of Joshua, **as** one **Sage,** Rabbi Yehuda, **holds** that in the verse: “They shall be cities of refuge for you” (Numbers 35:11), the term **“for you”** means that the cities shall be for you only **for providing refuge,** and therefore they must pay rent to the Levites. **And** one **Sage,** Rabbi Meir, **holds** that the term **“for you”** means **for all your needs;** therefore, they are not required to pay rent. **But with regard to the forty-two** additional Levite cities, which also served as cities of refuge, **everyone agrees** that the unintentional murderers **would pay rent to** the Levite landlords.
 
 
 ###### Makkot 13a:3
@@ -4074,7 +4074,7 @@ The Gemara asks: **What** is the meaning of: **And likewise,** the same is true 
 [https://torahapp.org/share/book/Makkot/r/13a:7](https://torahapp.org/share/book/Makkot/r/13a:7)
 
 
-**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַגּוֹלִין **
+**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַגּוֹלִין**
 
 
 We shall return to you, Chapter "Aielu hein haGolen"
@@ -6286,7 +6286,7 @@ The Gemara asks: **And** does **Rabbi Yosei hold** that the status of **gifts th
 **מַתְנִי׳** הַקּוֹרֵחַ קׇרְחָה בְּרֹאשׁוֹ וְהַמַּקִּיף פְּאַת רֹאשׁוֹ, וְהַמַּשְׁחִית פְּאַת זְקָנוֹ, וְהַשּׂוֹרֵט שְׂרִיטָה אַחַת עַל הַמֵּת – חַיָּיב. שָׂרַט שְׂרִיטָה אַחַת עַל חֲמִשָּׁה מֵתִים, אוֹ חָמֵשׁ שְׂרִיטוֹת עַל מֵת אֶחָד – חַיָּיב עַל כׇּל אַחַת וְאַחַת.
 
 
-**MISHNA:** **One who creates a bald spot upon his head, and one who rounds the edge of his head** by shaving the hair adjacent to the ear, **and one who mars the edge of his beard, and one who cuts one incision** in a display of mourning **over the dead,** are all **liable** to receive lashes. If **he cut one incision over five dead** people, **or five incisions over one dead** person, he is **liable** to receive lashes **for each and every one.**
+**MISHNA: One who creates a bald spot upon his head, and one who rounds the edge of his head** by shaving the hair adjacent to the ear, **and one who mars the edge of his beard, and one who cuts one incision** in a display of mourning **over the dead,** are all **liable** to receive lashes. If **he cut one incision over five dead** people, **or five incisions over one dead** person, he is **liable** to receive lashes **for each and every one.**
 
 
 ###### Makkot 20a:10
@@ -6319,7 +6319,7 @@ The Gemara asks: **And** does **Rabbi Yosei hold** that the status of **gifts th
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״לֹא יִקְרְחוּ״, יָכוֹל אֲפִילּוּ קָרַח אַרְבַּע וְחָמֵשׁ קְרִיחוֹת לֹא יְהֵא חַיָּיב אֶלָּא אַחַת? תַּלְמוּד לוֹמַר ״קׇרְחָה״ – לְחַיֵּיב עַל כׇּל קׇרְחָה וְקׇרְחָה. ״בְּרֹאשָׁם״ מָה תַּלְמוּד לוֹמַר? לְפִי שֶׁנֶּאֱמַר ״לֹא תִתְגֹּדְדוּ וְלֹא תָשִׂימוּ קׇרְחָה בֵּין עֵינֵיכֶם לָמֵת״, יָכוֹל לֹא יְהֵא חַיָּיב אֶלָּא עַל בֵּין הָעֵינַיִם בִּלְבַד, מִנַּיִן לְרַבּוֹת כָּל הָרֹאשׁ? תַּלְמוּד לוֹמַר ״בְּרֹאשָׁם״ – לְרַבּוֹת כׇּל הָרֹאשׁ.
 
 
-**GEMARA:** **The Sages taught:** From the verse concerning priests: **“They shall not create** a bald spot upon their heads” (Leviticus 21:5), one **might** have thought that **even** if **he created four or five bald spots** in one action, **he will be liable to** receive **only one** set of lashes. Therefore, **the verse states: “Bald spot,”** in the singular, **to** render one **liable** to receive lashes **for each and every bald** spot. The verse continues: **“Upon their heads”; what** is the meaning when **the verse states** that term? **Since it is stated: “You shall neither lacerate yourselves, nor place a bald spot between your eyes for the dead”** (Deuteronomy 14:1), one **might** have thought **that one would be liable only for** placing a bald spot **between the eyes. From where** is it derived **that** the prohibition **includes** placing a bald spot on **the entire head? The verse states: “Upon their heads,” to include the entire head.**
+**GEMARA: The Sages taught:** From the verse concerning priests: **“They shall not create** a bald spot upon their heads” (Leviticus 21:5), one **might** have thought that **even** if **he created four or five bald spots** in one action, **he will be liable to** receive **only one** set of lashes. Therefore, **the verse states: “Bald spot,”** in the singular, **to** render one **liable** to receive lashes **for each and every bald** spot. The verse continues: **“Upon their heads”; what** is the meaning when **the verse states** that term? **Since it is stated: “You shall neither lacerate yourselves, nor place a bald spot between your eyes for the dead”** (Deuteronomy 14:1), one **might** have thought **that one would be liable only for** placing a bald spot **between the eyes. From where** is it derived **that** the prohibition **includes** placing a bald spot on **the entire head? The verse states: “Upon their heads,” to include the entire head.**
 
 
 ###### Makkot 20a:13
@@ -6600,7 +6600,7 @@ The Gemara answers: **Actually, he derives** the *halakha* by means of **a verba
 **מַתְנִי׳** הַכּוֹתֵב כְּתוֹבֶת קַעֲקַע. כָּתַב וְלֹא קִעֲקַע, קִעֲקַע וְלֹא כָּתַב – אֵינוֹ חַיָּיב, עַד שֶׁיִּכְתּוֹב וִיקַעְקַע (בְּיָדוֹ) [בִּדְיוֹ] וּבִכְחוֹל וּבְכׇל דָּבָר שֶׁהוּא רוֹשֵׁם. רַבִּי שִׁמְעוֹן בֶּן יְהוּדָה מִשּׁוּם רַבִּי שִׁמְעוֹן אוֹמֵר: אֵינוֹ חַיָּיב עַד שֶׁיִּכְתּוֹב שָׁם אֶת הַשֵּׁם, שֶׁנֶּאֱמַר: ״וּכְתֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶם אֲנִי ה׳״.
 
 
-**MISHNA:** **One who imprints a tattoo,** by inserting a dye into recesses carved in the skin, is also liable to receive lashes. If **one imprinted** on the skin with a dye **but did not carve** the skin, or if **one carved** the skin **but did not imprint** the tattoo by adding a dye, **he is not liable;** he is not liable **until he imprints and carves** the skin, **with ink, or with kohl [*keḥol*], or with any substance that marks. Rabbi Shimon ben Yehuda says in the name of Rabbi Shimon: He is liable only if he writes the name there, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord”** (Leviticus 19:28).
+**MISHNA: One who imprints a tattoo,** by inserting a dye into recesses carved in the skin, is also liable to receive lashes. If **one imprinted** on the skin with a dye **but did not carve** the skin, or if **one carved** the skin **but did not imprint** the tattoo by adding a dye, **he is not liable;** he is not liable **until he imprints and carves** the skin, **with ink, or with kohl [*keḥol*], or with any substance that marks. Rabbi Shimon ben Yehuda says in the name of Rabbi Shimon: He is liable only if he writes the name there, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord”** (Leviticus 19:28).
 
 
 ###### Makkot 21a:11
@@ -6611,7 +6611,7 @@ The Gemara answers: **Actually, he derives** the *halakha* by means of **a verba
 **גְּמָ׳** אֲמַר לֵיהּ רַב אַחָא בְּרֵיהּ דְּרָבָא לְרַב אָשֵׁי: עַד דְּיִכְתּוֹב ״אֲנִי ה׳״ מַמָּשׁ? אֲמַר לֵיהּ: לָא. כִּדְתָנֵי בַּר קַפָּרָא: אֵינוֹ חַיָּיב עַד שֶׁיִּכְתּוֹב שֵׁם עֲבוֹדָה זָרָה, שֶׁנֶּאֱמַר: ״וּכְתוֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶם אֲנִי ה׳״ – אֲנִי ה׳, וְלֹא אַחֵר.
 
 
-**GEMARA:** **Rav Aḥa, son of Rava, said to Rav Ashi:** Is Rabbi Shimon saying that one is liable only **if he actually inscribes** the words **“I am the Lord”** in his skin? Rav Ashi **said to him: No,** he is saying **as bar Kappara teaches: One is liable only if he inscribes a name of** an object of **idol worship, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord,”** which means: Do not place an idolatrous name on your skin, as **I am the Lord, and no** one **else.**
+**GEMARA: Rav Aḥa, son of Rava, said to Rav Ashi:** Is Rabbi Shimon saying that one is liable only **if he actually inscribes** the words **“I am the Lord”** in his skin? Rav Ashi **said to him: No,** he is saying **as bar Kappara teaches: One is liable only if he inscribes a name of** an object of **idol worship, as it is stated: “And a tattoo inscription you shall not place upon you, I am the Lord,”** which means: Do not place an idolatrous name on your skin, as **I am the Lord, and no** one **else.**
 
 
 ###### Makkot 21a:12
@@ -6655,7 +6655,7 @@ The Gemara addresses the matter of placing burnt ashes on a wound. The Gemara re
 **מַתְנִי׳** נָזִיר שֶׁהָיָה שׁוֹתֶה יַיִן כׇּל הַיּוֹם – אֵין חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ ״אַל תִּשְׁתֶּה״, ״אַל תִּשְׁתֶּה״, וְהוּא שׁוֹתֶה – חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מִטַּמֵּא לְמֵתִים כׇּל הַיּוֹם – אֵינוֹ חַיָּיב אֶלָּא אַחַת, אָמְרוּ לוֹ ״אַל תִּטַּמֵּא״, ״אַל תִּטַּמֵּא״, וְהוּא מִטַּמֵּא – חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מְגַלֵּחַ כׇּל הַיּוֹם – אֵינוֹ חַיָּיב אֶלָּא אַחַת, אָמְרוּ לוֹ ״אַל תְּגַלֵּחַ״, ״אַל תְּגַלֵּחַ״, וְהוּא מְגַלֵּחַ – חַיָּיב עַל כׇּל אַחַת וְאַחַת.
 
 
-**MISHNA:** **A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If onlookers **said to him: Do not drink, do not drink,** forewarning him several times, **and he drinks** after each forewarning, he is **liable** to receive lashes **for each and every** drink. If the nazirite **was rendering himself impure** through exposure **to corpses all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not render yourself impure, do not render yourself impure, and he renders himself impure** after each forewarning, he is **liable for each and every** incident. If the nazirite **was shaving** his hair **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and** after each forewarning **he shaves,** he is **liable for each and every** time he shaves.
+**MISHNA: A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If onlookers **said to him: Do not drink, do not drink,** forewarning him several times, **and he drinks** after each forewarning, he is **liable** to receive lashes **for each and every** drink. If the nazirite **was rendering himself impure** through exposure **to corpses all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not render yourself impure, do not render yourself impure, and he renders himself impure** after each forewarning, he is **liable for each and every** incident. If the nazirite **was shaving** his hair **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and** after each forewarning **he shaves,** he is **liable for each and every** time he shaves.
 
 
 ###### Makkot 21a:16
@@ -6702,7 +6702,7 @@ Apropos the case where one receives several sets of lashes for performing a sing
 **גְּמָ׳** אָמַר רַב בִּיבִי אָמַר רַבִּי יוֹסֵי: ״פּוֹשֵׁט וְלוֹבֵשׁ״ – לוֹבֵשׁ מַמָּשׁ, אוֹ אֲפִילּוּ מַכְנִיס וּמוֹצִיא בֵּית יָד אוּנְקְלֵי שֶׁלּוֹ? מַחְוֵי רַב אַחָא בְּרֵיהּ דְּרַב אִיקָא: עַיּוֹלֵי וְאַפּוֹקֵי. רַב אָשֵׁי אוֹמֵר: אֲפִילּוּ לֹא שָׁהָה אֶלָּא כְּדֵי לִפְשׁוֹט וְלִלְבּוֹשׁ – חַיָּיב.
 
 
-**GEMARA:** **Rav Beivai says** that **Rabbi Yosei says** that when the mishna teaches with regard to wearing a garment of diverse kinds of wool and linen: And **he removes** it **and dons** it after each forewarning, does it mean that one is liable for each forewarning only if he **actually** removes and **dons** it, **or** perhaps one is liable **even** if **he inserts and removes** his arm from **the sleeve of his garment [*unkali*];** perhaps this is also considered removing and donning the garment? The Gemara relates: **Rav Aḥa, son of Rav Ika, gestured:** One is liable only for actually **inserting** his body in the garment entirely **and** then **removing** it. **Rav Ashi says:** The reference in the mishna is not to actually removing and donning the garment; rather, **even if he only waited** an interval **equivalent** to the period required **to remove and to don** the garment, he is **liable** to receive lashes for each and every forewarning.
+**GEMARA: Rav Beivai says** that **Rabbi Yosei says** that when the mishna teaches with regard to wearing a garment of diverse kinds of wool and linen: And **he removes** it **and dons** it after each forewarning, does it mean that one is liable for each forewarning only if he **actually** removes and **dons** it, **or** perhaps one is liable **even** if **he inserts and removes** his arm from **the sleeve of his garment [*unkali*];** perhaps this is also considered removing and donning the garment? The Gemara relates: **Rav Aḥa, son of Rav Ika, gestured:** One is liable only for actually **inserting** his body in the garment entirely **and** then **removing** it. **Rav Ashi says:** The reference in the mishna is not to actually removing and donning the garment; rather, **even if he only waited** an interval **equivalent** to the period required **to remove and to don** the garment, he is **liable** to receive lashes for each and every forewarning.
 
 
 ###### Makkot 21b:4
@@ -7071,7 +7071,7 @@ The mishna teaches: **One assesses** the number of lashes that the one being pun
 **מַתְנִי׳** כֵּיצַד מַלְקִין אוֹתוֹ? כּוֹפֶה שְׁתֵּי יָדָיו עַל הָעַמּוּד הֵילָךְ וְהֵילָךְ, וְחַזַּן הַכְּנֶסֶת אוֹחֵז בִּבְגָדָיו, אִם נִקְרְעוּ – נִקְרְעוּ, וְאִם נִפְרְמוּ – נִפְרְמוּ, עַד שֶׁהוּא מְגַלֶּה אֶת לִבּוֹ. וְהָאֶבֶן נְתוּנָה מֵאַחֲרָיו. חַזַּן הַכְּנֶסֶת עוֹמֵד עָלָיו וּרְצוּעָה בְּיָדוֹ, שֶׁל עֵגֶל, כְּפוּלָה אֶחָד לִשְׁנַיִם וּשְׁנַיִם לְאַרְבָּעָה, וּשְׁתֵּי רְצוּעוֹת שֶׁל חֲמוֹר עוֹלוֹת וְיוֹרְדוֹת בָּהּ. יָדָהּ טֶפַח וּרְחָבָה טֶפַח, וְרֹאשָׁהּ מַגַּעַת עַל פִּי כְרֵיסוֹ.
 
 
-**MISHNA:** **How do they flog him? He ties** the **two hands** of the person being flogged **on this** side **and that** side **of a post, and the attendant of the congregation takes hold of his garments** to remove them. **If they were ripped** in the process, **they were ripped, and if they were unraveled, they were unraveled,** and he continues **until he bares his chest. And the stone** upon which the attendant stands when flogging **is situated behind** the person being flogged. **The attendant of the congregation stands on it with a strap in his hand.** It is a strap **of calf** hide, and is **doubled, one into two, and two into four, and two straps of donkey** hide **go up and down** the doubled strap of calf hide. The length of **its handle** is **one handbreadth,** and the **width** of the straps is **one handbreadth, and** the strap must be long enough so that **its end reaches the top of his abdomen,** i.e., his navel, when he is flogged from behind.
+**MISHNA: How do they flog him? He ties** the **two hands** of the person being flogged **on this** side **and that** side **of a post, and the attendant of the congregation takes hold of his garments** to remove them. **If they were ripped** in the process, **they were ripped, and if they were unraveled, they were unraveled,** and he continues **until he bares his chest. And the stone** upon which the attendant stands when flogging **is situated behind** the person being flogged. **The attendant of the congregation stands on it with a strap in his hand.** It is a strap **of calf** hide, and is **doubled, one into two, and two into four, and two straps of donkey** hide **go up and down** the doubled strap of calf hide. The length of **its handle** is **one handbreadth,** and the **width** of the straps is **one handbreadth, and** the strap must be long enough so that **its end reaches the top of his abdomen,** i.e., his navel, when he is flogged from behind.
 
 
 ###### Makkot 22b:11
@@ -7316,7 +7316,7 @@ The Gemara asks with regard to the opinion attributed to Rabbi Yehuda: **But isn
 **מַתְנִי׳** כׇּל חַיָּיבֵי כָרֵיתוֹת שֶׁלָּקוּ – נִפְטְרוּ יְדֵי כְּרִיתָתָם, שֶׁנֶּאֱמַר: ״וְנִקְלָה אָחִיךָ לְעֵינֶיךָ״ – כְּשֶׁלָּקָה הֲרֵי הוּא כְּאָחִיךָ, דִּבְרֵי רַבִּי חֲנַנְיָה בֶּן גַּמְלִיאֵל.
 
 
-**MISHNA:** **All those liable** to receive ***karet* who were flogged are exempted from their** punishment of ***karet*, as it is stated: “And your brother shall be debased before your eyes”** (Deuteronomy 25:3), indicating: **Once he is flogged he is as your brother,** as his sin has been atoned and he is no longer excised from the Jewish people; this is **the statement of Rabbi Ḥananya ben Gamliel.**
+**MISHNA: All those liable** to receive ***karet* who were flogged are exempted from their** punishment of ***karet*, as it is stated: “And your brother shall be debased before your eyes”** (Deuteronomy 25:3), indicating: **Once he is flogged he is as your brother,** as his sin has been atoned and he is no longer excised from the Jewish people; this is **the statement of Rabbi Ḥananya ben Gamliel.**
 
 
 ###### Makkot 23a:20
@@ -7374,7 +7374,7 @@ The Gemara asks with regard to the opinion attributed to Rabbi Yehuda: **But isn
 **גְּמָ׳** אָמַר רַבִּי יוֹחָנָן: חֲלוּקִין עָלָיו חֲבֵרָיו עַל רַבִּי חֲנַנְיָה בֶּן גַּמְלִיאֵל. אָמַר רַב אַדָּא בַּר אַהֲבָה: אָמְרִי בֵּי רַב, תְּנֵינַן: אֵין בֵּין שַׁבָּת לְיוֹם הַכִּפּוּרִים אֶלָּא שֶׁזֶּה זְדוֹנוֹ בִּידֵי אָדָם וְזֶה זְדוֹנוֹ בְּהִכָּרֵת. וְאִם אִיתָא, אִידֵּי וְאִידֵּי בִּידֵי אָדָם הוּא.
 
 
-**GEMARA:** **Rabbi Yoḥanan says: Rabbi Ḥananya ben Gamliel’s colleagues are in disagreement with him** and hold that lashes do not exempt the sinner from *karet*. **Rav Adda bar Ahava said** that this is so, as **they say** in **the school of Rav** that **we learned** in a mishna (*Megilla* 7b): **The difference between Shabbat and Yom Kippur** with regard to the labor prohibited on those days **is only that** in **this** case, Shabbat, **its intentional** desecration is punishable **by human hands,** as he is stoned by a court based on the testimony of witnesses who forewarned the transgressor, **and** in **that** case, Yom Kippur, **its intentional** desecration is punishable at the hand of God, **with *karet*. And if** the statement of Rabbi Ḥananya ben Gamliel **is so,** in both **this** case, Shabbat, **and that** case, Yom Kippur, the punishment would be **by human hands.** Apparently, the *tanna* of the mishna, the Rabbis, disagrees with Rabbi Ḥananya ben Gamliel.
+**GEMARA: Rabbi Yoḥanan says: Rabbi Ḥananya ben Gamliel’s colleagues are in disagreement with him** and hold that lashes do not exempt the sinner from *karet*. **Rav Adda bar Ahava said** that this is so, as **they say** in **the school of Rav** that **we learned** in a mishna (*Megilla* 7b): **The difference between Shabbat and Yom Kippur** with regard to the labor prohibited on those days **is only that** in **this** case, Shabbat, **its intentional** desecration is punishable **by human hands,** as he is stoned by a court based on the testimony of witnesses who forewarned the transgressor, **and** in **that** case, Yom Kippur, **its intentional** desecration is punishable at the hand of God, **with *karet*. And if** the statement of Rabbi Ḥananya ben Gamliel **is so,** in both **this** case, Shabbat, **and that** case, Yom Kippur, the punishment would be **by human hands.** Apparently, the *tanna* of the mishna, the Rabbis, disagrees with Rabbi Ḥananya ben Gamliel.
 
 
 ###### Makkot 23b:5
@@ -7949,7 +7949,7 @@ Rabbi Akiva **said to them: That is why I am laughing, as it is written,** when 
 [https://torahapp.org/share/book/Makkot/r/24b:5](https://torahapp.org/share/book/Makkot/r/24b:5)
 
 
-**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַלּוֹקִין וּסְלִיקָא לַהּ מַסֶּכֶת מַכּוֹת **
+**הֲדַרַן עֲלָךְ אֵלּוּ הֵן הַלּוֹקִין וּסְלִיקָא לַהּ מַסֶּכֶת מַכּוֹת**
 
 
 We will return to you and we have acquired Tractate Makkos.

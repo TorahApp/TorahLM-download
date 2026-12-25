@@ -1206,7 +1206,7 @@ Having rejected the previous explanation of Rav’s ruling, the Gemara presents 
 **מַתְנִי׳** הַגּוֹזֵל אֶת חֲבֵירוֹ שָׁוֶה פְּרוּטָה, וְנִשְׁבַּע לוֹ – יוֹלִיכֶנּוּ אַחֲרָיו לְמָדַי. לֹא יִתֵּן לֹא לִבְנוֹ, וְלֹא לִשְׁלוּחוֹ, אֲבָל נוֹתֵן לִשְׁלִיחַ בֵּית דִּין. וְאִם מֵת – יַחֲזִיר לְיוֹרְשָׁיו.
 
 
-**MISHNA:** **One who robs another** of an item having **the value of** at least **one *peruta* and takes** a false **oath to** the robbery victim claiming his innocence, and then later wishes to repent, must **bring** the money, which includes the principal together with an additional one-fifth payment, to the robbery victim, even if this necessitates following **after him to** a distant place like **Media.** The robber **may not give** the payment **to** the robbery victim’s **son** to return it to the robbery victim, **and neither** may he give it **to his agent, but he may give** the payment **to an agent of the court. And if** the robbery victim **dies, he returns it to his heirs.**
+**MISHNA: One who robs another** of an item having **the value of** at least **one *peruta* and takes** a false **oath to** the robbery victim claiming his innocence, and then later wishes to repent, must **bring** the money, which includes the principal together with an additional one-fifth payment, to the robbery victim, even if this necessitates following **after him to** a distant place like **Media.** The robber **may not give** the payment **to** the robbery victim’s **son** to return it to the robbery victim, **and neither** may he give it **to his agent, but he may give** the payment **to an agent of the court. And if** the robbery victim **dies, he returns it to his heirs.**
 
 
 ###### Bava Kamma 103a:9
@@ -3635,7 +3635,7 @@ Although he cannot sacrifice the offering before paying the principal, if **he g
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אָשָׁם״ – זֶה קֶרֶן, ״הַמּוּשָׁב״ – זֶה חוֹמֶשׁ. אוֹ אֵינוֹ אֶלָּא: ״אָשָׁם״ – זֶה אַיִל?
 
 
-**GEMARA:** **The Sages taught** in explanation of the verse cited in the mishna: “But if the man has no kinsman…the restitution for guilt that is made shall be the Lord’s, even the priest’s” (Numbers 5:8): With regard to the word **“guilt,” this** is referring to the **principal,** i.e., the stolen item itself or its equivalent value; **“the restitution…that is made,” this** is referring to the additional **one-fifth** payment. **Or** perhaps this is **not** the proper interpretation of the verse. **Rather,** it should be interpreted: **“Guilt,” this** is referring to the **ram** of the guilt-offering.
+**GEMARA: The Sages taught** in explanation of the verse cited in the mishna: “But if the man has no kinsman…the restitution for guilt that is made shall be the Lord’s, even the priest’s” (Numbers 5:8): With regard to the word **“guilt,” this** is referring to the **principal,** i.e., the stolen item itself or its equivalent value; **“the restitution…that is made,” this** is referring to the additional **one-fifth** payment. **Or** perhaps this is **not** the proper interpretation of the verse. **Rather,** it should be interpreted: **“Guilt,” this** is referring to the **ram** of the guilt-offering.
 
 
 ###### Bava Kamma 110a:13
@@ -4188,7 +4188,7 @@ In what manner? The *halakha* of misuse of **consecrated** property can be learn
 [https://torahapp.org/share/book/Bava%20Kamma/r/111a:21](https://torahapp.org/share/book/Bava%20Kamma/r/111a:21)
 
 
-**הֲדַרַן עֲלָךְ הַגּוֹזֵל עֵצִים. **
+**הֲדַרַן עֲלָךְ הַגּוֹזֵל עֵצִים.**
 
 
 
@@ -4213,7 +4213,7 @@ In what manner? The *halakha* of misuse of **consecrated** property can be learn
 **גְּמָ׳** אָמַר רַב חִסְדָּא: גָּזַל וְלֹא נִתְיָיאֲשׁוּ הַבְּעָלִים, וּבָא אַחֵר וַאֲכָלוֹ מִמֶּנּוּ – רָצָה מִזֶּה גּוֹבֶה, רָצָה מִזֶּה גּוֹבֶה. מַאי טַעְמָא? כֹּל כַּמָּה דְּלֹא נִתְיָיאֲשׁוּ הַבְּעָלִים – בִּרְשׁוּתֵיהּ דְּמָרֵיהּ קָאֵי.
 
 
-**GEMARA:** **Rav Ḥisda says:** If one **robbed** another, **and the owners** of the stolen item **have not** yet **despaired** of retrieving it, **and another** person **came,** took it **from** the robber **and ate it,** if the owner **wishes he may collect from this one,** i.e., the first robber, and if **he wishes he may collect from that one,** i.e., the second robber. **What is the reason** that he may collect from whomever he chooses? It is because **as long as the owners did not despair** of retrieving it, **it remains the possession of its owner,** so that when the second robber stole it from the first, he was in fact stealing from the original owner. Nevertheless, since the first robber was already obligated to return the item, his obligation remains in force and the owner may demand payment from him if he wishes.
+**GEMARA: Rav Ḥisda says:** If one **robbed** another, **and the owners** of the stolen item **have not** yet **despaired** of retrieving it, **and another** person **came,** took it **from** the robber **and ate it,** if the owner **wishes he may collect from this one,** i.e., the first robber, and if **he wishes he may collect from that one,** i.e., the second robber. **What is the reason** that he may collect from whomever he chooses? It is because **as long as the owners did not despair** of retrieving it, **it remains the possession of its owner,** so that when the second robber stole it from the first, he was in fact stealing from the original owner. Nevertheless, since the first robber was already obligated to return the item, his obligation remains in force and the owner may demand payment from him if he wishes.
 
 
 ###### Bava Kamma 111b:3
@@ -4816,7 +4816,7 @@ Continuing the discussion of court dates, **Rav Yehuda says:** The court **does 
 **מַתְנִי׳** אֵין פּוֹרְטִין לֹא מִתֵּיבַת הַמּוֹכְסִין, וְלֹא מִכִּיס שֶׁל גַּבָּאִין, וְאֵין נוֹטְלִין מֵהֶם צְדָקָה. אֲבָל נוֹטֵל הוּא מִתּוֹךְ בֵּיתוֹ אוֹ מִן הַשּׁוּק.
 
 
-**MISHNA:** **One may not exchange** larger coins for smaller ones **from the trunk of customs collectors nor from the purse of tax collectors, and one may not take charity from them,** as they are assumed to have obtained their funds illegally. **But one may take** money **from** the collector’s **house or from** money he has with him in **the market** that he did not take from his collection trunk or purse.
+**MISHNA: One may not exchange** larger coins for smaller ones **from the trunk of customs collectors nor from the purse of tax collectors, and one may not take charity from them,** as they are assumed to have obtained their funds illegally. **But one may take** money **from** the collector’s **house or from** money he has with him in **the market** that he did not take from his collection trunk or purse.
 
 
 ###### Bava Kamma 113a:13
@@ -6250,7 +6250,7 @@ Similarly, if **a river washed away his donkey and the donkey of another,** and 
 **גְּמָ׳** וְאַמַּאי? לֵימָא לֵיהּ: מֵהֶפְקֵירָא קָא זָכֵינָא! מִי לָא תַּנְיָא: הֲרֵי שֶׁהָיָה טָעוּן כַּדֵּי יַיִן וְכַדֵּי שֶׁמֶן, וְרָאָה שֶׁהֵן מִשְׁתַּבְּרוֹת, לֹא יֹאמַר: ״הֲרֵי זֶה תְּרוּמָה וּמַעֲשֵׂר עַל פֵּירוֹת שֶׁיֵּשׁ לִי בְּתוֹךְ בֵּיתִי״, וְאִם אָמַר – לֹא אָמַר כְּלוּם?
 
 
-**GEMARA:** **And why** does one who pours out wine have the right to collect only this wage? **Let him say to** the owner of the honey: **I have acquired** your honey **from ownerless** property. **Isn’t it taught** in a *baraita*: **One who was laden** with **jugs of wine and jugs of oil and saw that they were breaking** and their contents were leaking out should **not say: This is hereby** separated as ***teruma* and tithe for** the **produce that I have in my house. And** even **if he said** this, it is as though **he did not say anything.** The fact that one cannot separate produce that is about to be lost as *teruma* or tithe indicates that such property is considered ownerless.
+**GEMARA: And why** does one who pours out wine have the right to collect only this wage? **Let him say to** the owner of the honey: **I have acquired** your honey **from ownerless** property. **Isn’t it taught** in a *baraita*: **One who was laden** with **jugs of wine and jugs of oil and saw that they were breaking** and their contents were leaking out should **not say: This is hereby** separated as ***teruma* and tithe for** the **produce that I have in my house. And** even **if he said** this, it is as though **he did not say anything.** The fact that one cannot separate produce that is about to be lost as *teruma* or tithe indicates that such property is considered ownerless.
 
 
 ###### Bava Kamma 115b:4
@@ -6751,7 +6751,7 @@ The Gemara explains: **As long as he did not retract** his commitment, he is **c
 **גְּמָ׳** אָמַר רַב נַחְמָן בַּר יִצְחָק: מַאן דְּתָנֵי ״מַסִּיקִין״ – לָא מִשְׁתַּבַּשׁ, וּמַאן דְּתָנֵי ״מַצִּיקִין״ – לָא מִשְׁתַּבַּשׁ. מַאן דְּתָנֵי ״מַצִּיקִין״ לָא מִשְׁתַּבַּשׁ, דִּכְתִיב: ״בְּמָצוֹר וּבְמָצוֹק״.
 
 
-**GEMARA:** **Rav Naḥman bar Yitzḥak said: One who teaches** the mishna using the term ***massikin* does not err, and one who teaches** the mishna using the term ***matzikin*** also **does not err,** as both terms may be used to refer to thugs. **One who teaches** the mishna using the term ***matzikin* does not err, as it is written: “In the siege and in the distress [*matzok*]** with which your enemies shall distress you” (Deuteronomy 28:55). Consequently, *matzikin* are individuals who cause distress to others.
+**GEMARA: Rav Naḥman bar Yitzḥak said: One who teaches** the mishna using the term ***massikin* does not err, and one who teaches** the mishna using the term ***matzikin*** also **does not err,** as both terms may be used to refer to thugs. **One who teaches** the mishna using the term ***matzikin* does not err, as it is written: “In the siege and in the distress [*matzok*]** with which your enemies shall distress you” (Deuteronomy 28:55). Consequently, *matzikin* are individuals who cause distress to others.
 
 
 ###### Bava Kamma 116b:18
@@ -7252,7 +7252,7 @@ The Gemara notes that **Rabba** conforms **to his** standard line of **reasoning
 **גְּמָ׳** תָּנוּ רַבָּנַן: הַגּוֹזֵל שָׂדֶה מֵחֲבֵירוֹ וּשְׁטָפָהּ נָהָר – חַיָּיב לְהַעֲמִיד לוֹ שָׂדֶה אַחֵר, דִּבְרֵי רַבִּי אֶלְעָזָר. וַחֲכָמִים אוֹמְרִים, אוֹמֵר לוֹ: ״הֲרֵי שֶׁלְּךָ לְפָנֶיךָ״.
 
 
-**GEMARA:** **The Sages taught:** In the case of **one who robbed a field from another and a river** then **flooded it,** the robber is **liable to provide** the field’s owner with **a different field.** This is **the statement of Rabbi Elazar. And the Rabbis say:** He is exempt from doing so, as **he** can **say to** the owner: **That which is yours is before you.**
+**GEMARA: The Sages taught:** In the case of **one who robbed a field from another and a river** then **flooded it,** the robber is **liable to provide** the field’s owner with **a different field.** This is **the statement of Rabbi Elazar. And the Rabbis say:** He is exempt from doing so, as **he** can **say to** the owner: **That which is yours is before you.**
 
 
 ###### Bava Kamma 117b:16
@@ -7665,7 +7665,7 @@ The Gemara responds: One can **say** that **if we held in accordance with** the 
 **מַתְנִי׳** אֵין לוֹקְחִין מִן הָרוֹעִים – צֶמֶר וְחָלָב וּגְדָיִים, וְלֹא מִשּׁוֹמְרֵי פֵירוֹת – עֵצִים וּפֵירוֹת.
 
 
-**MISHNA:** **One may not purchase wool, milk, and kids from the shepherds** who tend the flocks of others, due to the concern that they have stolen these items from the owners of the flocks. **And** similarly, one may **not** purchase **wood and produce from produce watchmen.**
+**MISHNA: One may not purchase wool, milk, and kids from the shepherds** who tend the flocks of others, due to the concern that they have stolen these items from the owners of the flocks. **And** similarly, one may **not** purchase **wood and produce from produce watchmen.**
 
 
 ###### Bava Kamma 118b:15
@@ -7687,7 +7687,7 @@ The Gemara responds: One can **say** that **if we held in accordance with** the 
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵין לוֹקְחִין מִן הָרוֹעִים לֹא עִזִּים וְלֹא גְּדָיִים וְלֹא גִּיזִּין וְלֹא תְּלוּשִׁין שֶׁל צֶמֶר, אֲבָל לוֹקְחִין מֵהֶן תְּפוּרִין – מִפְּנֵי שֶׁהֵן שֶׁלָּהֶן. וְלוֹקְחִין מֵהֶן חָלָב וּגְבִינָה בַּמִּדְבָּר, וְלֹא בַּיִּשּׁוּב.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 11:9): **One may purchase from shepherds neither goats, nor kids, nor fleeces, nor torn** pieces **of wool, but one may purchase sewn** garments **from them, because they are** presumed to be **theirs. And one may purchase milk and cheese from them in an unsettled area, but not in a settled area.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 11:9): **One may purchase from shepherds neither goats, nor kids, nor fleeces, nor torn** pieces **of wool, but one may purchase sewn** garments **from them, because they are** presumed to be **theirs. And one may purchase milk and cheese from them in an unsettled area, but not in a settled area.**
 
 
 ###### Bava Kamma 118b:17
@@ -8020,7 +8020,7 @@ The Gemara relates: When **Ravina arrived at Bei Meḥoza, the women of Bei Me�
 **מַתְנִי׳** מוֹכִין שֶׁהַכּוֹבֵס מוֹצִיא – הֲרֵי אֵלּוּ שֶׁלּוֹ, וְהַסּוֹרֵק מוֹצִיא – הֲרֵי אֵלּוּ שֶׁל בַּעַל הַבַּיִת. כּוֹבֵס נוֹטֵל שְׁלֹשָׁה חוּטִין – וְהֵן שֶׁלּוֹ, יָתֵר מִכֵּן – הֲרֵי אֵלּוּ שֶׁל בַּעַל הַבַּיִת. אִם הָיָה שָׁחוֹר עַל גַּבֵּי הַלָּבָן – נוֹטֵל אֶת הַכֹּל וְהֵן שֶׁלּוֹ.
 
 
-**MISHNA:** **Strands** of wool **that the launderer removes** from the garment **belong to him,** as it can be assumed that the customer is uninterested in them, **but** strands that **the carder,** i.e., one who prepares wool for use as a textile, **removes belong to the customer,** as it is assumed that the customer would want them, since the carder often removes a significant number of strands. **A launderer takes three threads** that were inserted at the edge of a garment, **and they are his,** but with regard to **more** threads **than this, these** additional threads **belong to the customer. If** these **were black** threads **on a white** garment, **he takes all of them and they are his.** As the removal of the threads improves the appearance of the garment, the customer does not want them.
+**MISHNA: Strands** of wool **that the launderer removes** from the garment **belong to him,** as it can be assumed that the customer is uninterested in them, **but** strands that **the carder,** i.e., one who prepares wool for use as a textile, **removes belong to the customer,** as it is assumed that the customer would want them, since the carder often removes a significant number of strands. **A launderer takes three threads** that were inserted at the edge of a garment, **and they are his,** but with regard to **more** threads **than this, these** additional threads **belong to the customer. If** these **were black** threads **on a white** garment, **he takes all of them and they are his.** As the removal of the threads improves the appearance of the garment, the customer does not want them.
 
 
 ###### Bava Kamma 119a:23
@@ -8042,7 +8042,7 @@ In the case of **a tailor who left** enough **thread** attached to the cloth tha
 **גְּמָ׳** תָּנוּ רַבָּנַן: לוֹקְחִין מוֹכִין מִן הַכּוֹבֵס, מִפְּנֵי שֶׁהֵן שֶׁלּוֹ. הַכּוֹבֵס נוֹטֵל שְׁנֵי חוּטִין הָעֶלְיוֹנִים – וְהֵן שֶׁלּוֹ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 11:13): **One may purchase strands** of wool **from a launderer, because they are** assumed to be **his. A launderer may take the two upper threads** of a garment, **and they are his.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 11:13): **One may purchase strands** of wool **from a launderer, because they are** assumed to be **his. A launderer may take the two upper threads** of a garment, **and they are his.**
 
 
 
@@ -14081,7 +14081,7 @@ The Gemara challenges this: **But isn’t it written: “And her husband went wi
 **גְּמָ׳** תָּנוּ רַבָּנַן: מָקוֹם שֶׁנָּהֲגוּ נָשִׁים לָצֵאת אַחַר הַמִּיטָּה – יוֹצְאוֹת, לִפְנֵי הַמִּיטָּה – יוֹצְאוֹת. רַבִּי יְהוּדָה אוֹמֵר: לְעוֹלָם נָשִׁים לִפְנֵי הַמִּיטָּה יוֹצְאוֹת, שֶׁכֵּן מָצִינוּ בְּדָוִד שֶׁיָּצָא אַחַר מִיטָּתוֹ שֶׁל אַבְנֵר, שֶׁנֶּאֱמַר: ״וְהַמֶּלֶךְ דָּוִד הֹלֵךְ אַחַר הַמִּטָּה״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: In **a place where women were accustomed to follow the bier, they would follow** it, and the men would walk in front of the bier, and if the women were accustomed to walk **in front of the bier, they would go** in front of it. **Rabbi Yehuda says: Women always go in front of the bier, as that is what we found with regard to** King **David, who followed the bier of Abner, as it is stated: “And King David followed the bier,”** and presumably David did not go among the women.
+**GEMARA: The Sages taught** in a *baraita*: In **a place where women were accustomed to follow the bier, they would follow** it, and the men would walk in front of the bier, and if the women were accustomed to walk **in front of the bier, they would go** in front of it. **Rabbi Yehuda says: Women always go in front of the bier, as that is what we found with regard to** King **David, who followed the bier of Abner, as it is stated: “And King David followed the bier,”** and presumably David did not go among the women.
 
 
 ###### Sanhedrin 20a:8
@@ -14227,7 +14227,7 @@ The Gemara **raises an objection** from the mishna (*Kelim* 16:1): **From when**
 **מַתְנִי׳** וּמוֹצִיא לְמִלְחֶמֶת הָרְשׁוּת עַל פִּי בֵּית דִּין שֶׁל שִׁבְעִים וְאֶחָד, וּפוֹרֵץ לַעֲשׂוֹת לוֹ דֶּרֶךְ וְאֵין מְמַחֶה בְּיָדוֹ. דֶּרֶךְ הַמֶּלֶךְ אֵין לוֹ שִׁיעוּר, וְכׇל הָעָם בּוֹזְזִין וְנוֹתְנִין לוֹ, וְהוּא נוֹטֵל חֵלֶק בָּרֹאשׁ.
 
 
-**MISHNA:** **And** the king **brings out** people **for** conscription in **an optional war,** i.e., a war that is not mandated by the Torah and is not a war of defense, **on the basis of a court of seventy-one, and breaches** fences of anyone in his way **to create a pathway for himself** for his various needs, **and no one can protest his power. The pathway of the king has no measure,** neither lengthwise nor widthwise, and one cannot protest that this pathway is wider than necessary. **And all the people take spoils** in war **and give** them **to him, and he takes the first portion** of the spoils.
+**MISHNA: And** the king **brings out** people **for** conscription in **an optional war,** i.e., a war that is not mandated by the Torah and is not a war of defense, **on the basis of a court of seventy-one, and breaches** fences of anyone in his way **to create a pathway for himself** for his various needs, **and no one can protest his power. The pathway of the king has no measure,** neither lengthwise nor widthwise, and one cannot protest that this pathway is wider than necessary. **And all the people take spoils** in war **and give** them **to him, and he takes the first portion** of the spoils.
 
 
 ###### Sanhedrin 20b:5
@@ -14238,7 +14238,7 @@ The Gemara **raises an objection** from the mishna (*Kelim* 16:1): **From when**
 **גְּמָ׳** תְּנֵינָא חֲדָא זִימְנָא: אֵין מוֹצִיאִין לְמִלְחֶמֶת הָרְשׁוּת אֶלָּא עַל פִּי בֵּית דִּין שֶׁל שִׁבְעִים וְאֶחָד. אַיְּידֵי דִּתְנָא כֹּל מִילֵּי דְּמֶלֶךְ, תְּנָא נָמֵי מוֹצִיאִין לְמִלְחֶמֶת הָרְשׁוּת.
 
 
-**GEMARA:** **We** already **learn** this on **another occasion** in the mishna (2a): And the king may **bring out** the nation **to an optional war only on the basis of a court of seventy-one** judges. Why did the mishna need to repeat it here? The Gemara explains: **Since** in the mishna here the *tanna* **taught all matters** pertaining **to the king, he also taught** the *halakha* of **bringing out** the nation **to an optional war,** although this *halakha* was taught at the beginning of the tractate in the context of the *halakhot* of the court of seventy-one judges.
+**GEMARA: We** already **learn** this on **another occasion** in the mishna (2a): And the king may **bring out** the nation **to an optional war only on the basis of a court of seventy-one** judges. Why did the mishna need to repeat it here? The Gemara explains: **Since** in the mishna here the *tanna* **taught all matters** pertaining **to the king, he also taught** the *halakha* of **bringing out** the nation **to an optional war,** although this *halakha* was taught at the beginning of the tractate in the context of the *halakhot* of the court of seventy-one judges.
 
 
 ###### Sanhedrin 20b:6
@@ -14750,7 +14750,7 @@ The verse continues: **“And he prepared for himself chariots and riders and fi
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״לֹא יַרְבֶּה לוֹ סוּסִים״ – יָכוֹל אֲפִילּוּ כְּדֵי מֶרְכַּבְתּוֹ וּפָרָשָׁיו? תַּלְמוּד לוֹמַר ״לוֹ״ – לוֹ אֵינוֹ מַרְבֶּה, אֲבָל מַרְבֶּה הוּא כְּדֵי רִכְבּוֹ וּפָרָשָׁיו. הָא מָה אֲנִי מְקַיֵּים ״סוּסִים״? סוּסִים הַבַּטְלָנִין. מִנַּיִין שֶׁאֲפִילּוּ סוּס אֶחָד וְהוּא בָּטֵל שֶׁהוּא בְּ״לֹא יַרְבֶּה״? תַּלְמוּד לוֹמַר ״לְמַעַן הַרְבּוֹת סוּס״.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* with regard to the verse: **“He shall not accumulate many horses [*susim*] for himself** nor return the people to Egypt for the sake of accumulating horses [*sus*]” (Deuteronomy 17:16): One **might** have thought that he shall not have **even** enough horses **for his chariot and riders.** Therefore, **the verse states: “For himself,”** teaching that only if the horses are **for himself,** for personal pleasure, **he shall not accumulate** them, **but he may accumulate** horses **for his chariot and riders. How, then, do I realize** the meaning of **“horses [*susim*]”** in the verse? It is referring to **idle horses,** which serve no purpose other than glorifying the king. **From where** is it derived **that even** if the king has **one horse that is idle, that he** transgresses **“he shall not accumulate”? The verse states: “For the sake of accumulating horses [*sus*],”** with the term for horses written in the singular.
+**GEMARA: The Sages taught** in a *baraita* with regard to the verse: **“He shall not accumulate many horses [*susim*] for himself** nor return the people to Egypt for the sake of accumulating horses [*sus*]” (Deuteronomy 17:16): One **might** have thought that he shall not have **even** enough horses **for his chariot and riders.** Therefore, **the verse states: “For himself,”** teaching that only if the horses are **for himself,** for personal pleasure, **he shall not accumulate** them, **but he may accumulate** horses **for his chariot and riders. How, then, do I realize** the meaning of **“horses [*susim*]”** in the verse? It is referring to **idle horses,** which serve no purpose other than glorifying the king. **From where** is it derived **that even** if the king has **one horse that is idle, that he** transgresses **“he shall not accumulate”? The verse states: “For the sake of accumulating horses [*sus*],”** with the term for horses written in the singular.
 
 
 ###### Sanhedrin 21b:8
@@ -15072,7 +15072,7 @@ The Gemara asks: **According to Rabbi Shimon, who says** that **this script was 
 **מַתְנִי׳** אֵין רוֹכְבִין עַל סוּסוֹ, וְאֵין יוֹשְׁבִין עַל כִּסְאוֹ, וְאֵין מִשְׁתַּמְּשִׁין בְּשַׁרְבִיטוֹ, וְאֵין רוֹאִין אוֹתוֹ כְּשֶׁהוּא מִסְתַּפֵּר, וְלֹא כְּשֶׁהוּא עָרוֹם, וְלֹא כְּשֶׁהוּא בְּבֵית הַמֶּרְחָץ, שֶׁנֶּאֱמַר: ״שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ״, שֶׁתְּהֵא אֵימָתוֹ עָלֶיךָ.
 
 
-**MISHNA:** **One may not ride on** the king’s **horse, and one may not sit on his throne, and one may not use his scepter, and one may not see him when he is having his hair cut, nor when he is naked, nor when he is in the bathhouse, as it is stated: “You shall set a king over you”** (Deuteronomy 17:15), meaning, ensure **that his fear should be upon you.** All of these actions would lessen one’s fear of and reverence for the king.
+**MISHNA: One may not ride on** the king’s **horse, and one may not sit on his throne, and one may not use his scepter, and one may not see him when he is having his hair cut, nor when he is naked, nor when he is in the bathhouse, as it is stated: “You shall set a king over you”** (Deuteronomy 17:15), meaning, ensure **that his fear should be upon you.** All of these actions would lessen one’s fear of and reverence for the king.
 
 
 ###### Sanhedrin 22a:12
@@ -15083,7 +15083,7 @@ The Gemara asks: **According to Rabbi Shimon, who says** that **this script was 
 **גְּמָ׳** אָמַר רַב יַעֲקֹב אָמַר רַבִּי יוֹחָנָן: אֲבִישַׁג מוּתֶּרֶת לִשְׁלֹמֹה, וַאֲסוּרָה לַאֲדֹנִיָּה. מוּתֶּרֶת לִשְׁלֹמֹה – דְּמֶלֶךְ הָיָה, וּמֶלֶךְ מִשְׁתַּמֵּשׁ בְּשַׁרְבִיטוֹ שֶׁל מֶלֶךְ. וַאֲסוּרָה לַאֲדֹנִיָּה – דְּהֶדְיוֹט הוּא.
 
 
-**GEMARA:** **Rav Ya’akov says** that **Rabbi Yoḥanan says: Abishag** the Shunammite was **permitted to Solomon but forbidden to Adonijah,** who in fact wanted to marry her. She was **permitted to Solomon, as he was a king, and a king may use the scepter of a king.** Abishag’s status was similar to the king’s scepter, as she had been designated to serve King David. She was **forbidden to Adonijah, as he** was **an ordinary** person, not a king.
+**GEMARA: Rav Ya’akov says** that **Rabbi Yoḥanan says: Abishag** the Shunammite was **permitted to Solomon but forbidden to Adonijah,** who in fact wanted to marry her. She was **permitted to Solomon, as he was a king, and a king may use the scepter of a king.** Abishag’s status was similar to the king’s scepter, as she had been designated to serve King David. She was **forbidden to Adonijah, as he** was **an ordinary** person, not a king.
 
 
 ###### Sanhedrin 22a:13
@@ -16225,7 +16225,7 @@ Similarly, one who **was obligated** by Torah law to take **an oath to another,*
 **גְּמָ׳** אָמַר רַב דִּימִי בְּרֵיהּ דְּרַב נַחְמָן בְּרֵיהּ דְּרַב יוֹסֵף: כְּגוֹן דְּקַבְּלֵיהּ עֲלֵיהּ בְּחַד.
 
 
-**GEMARA:** **Rav Dimi, son of Rav Naḥman, son of Rav Yosef, says:** The case of a litigant who accepts his father or the father of the other litigant as a judge is referring to **where** the litigant **accepted** this relative **upon himself as one** of the judges in a court of three, where the other two judges are fit. It is not referring to where he accepted him as the sole judge.
+**GEMARA: Rav Dimi, son of Rav Naḥman, son of Rav Yosef, says:** The case of a litigant who accepts his father or the father of the other litigant as a judge is referring to **where** the litigant **accepted** this relative **upon himself as one** of the judges in a court of three, where the other two judges are fit. It is not referring to where he accepted him as the sole judge.
 
 
 ###### Sanhedrin 24a:22
@@ -16459,7 +16459,7 @@ The Gemara suggests: **Come** and **hear** a resolution to the dilemma, **as Rav
 **מַתְנִי׳** וְאֵלּוּ הֵן הַפְּסוּלִין: הַמְשַׂחֵק בְּקוּבְיָא, וְהַמַּלְוֶה בְּרִיבִּית, וּמַפְרִיחֵי יוֹנִים, וְסוֹחֲרֵי שְׁבִיעִית.
 
 
-**MISHNA:** **And these** on the following list **are the ones** who are **disqualified** by the Sages from bearing witness due to their unseemly behavior, as they are considered wicked individuals guilty of monetary transgressions: **One who plays with dice [*bekubbiyya*]** for money, **and one who lends** money **with interest, and those who fly pigeons, and merchants** who trade in the produce **of the Sabbatical** Year, which may be eaten but may not be sold as an object of commerce.
+**MISHNA: And these** on the following list **are the ones** who are **disqualified** by the Sages from bearing witness due to their unseemly behavior, as they are considered wicked individuals guilty of monetary transgressions: **One who plays with dice [*bekubbiyya*]** for money, **and one who lends** money **with interest, and those who fly pigeons, and merchants** who trade in the produce **of the Sabbatical** Year, which may be eaten but may not be sold as an object of commerce.
 
 
 ###### Sanhedrin 24b:16
@@ -17995,7 +17995,7 @@ Based on this conclusion, one of the witnesses who testified against bar Ḥama 
 **מַתְנִי׳** וְאֵלּוּ הֵן הַקְּרוֹבִין: אָחִיו, וַאֲחִי אָבִיו, וַאֲחִי אִמּוֹ, וּבַעַל אֲחוֹתוֹ, וּבַעַל אֲחוֹת אָבִיו, וּבַעַל אֲחוֹת אִמּוֹ, וּבַעַל אִמּוֹ, וְחָמִיו, וְגִיסוֹ. הֵן וּבְנֵיהֶן וְחַתְנֵיהֶן, וְחוֹרְגוֹ לְבַדּוֹ.
 
 
-**MISHNA:** **And these are** the ones disqualified from bearing witness or from serving as judges due to their status as **relatives** of one of the litigants or of each other: One’s **brother, and his paternal uncle, and his maternal uncle, and his sister’s husband, and the husband of his paternal aunt, and the husband of his maternal aunt, and his mother’s husband, and his father-in-law, and his brother-in-law,** i.e., the husband of his wife’s sister. **They** themselves, all of these people, **and** also **their sons, and their sons-in-law** are considered relatives. **And his stepson alone** is disqualified, but not his stepson’s sons or sons-in-law.
+**MISHNA: And these are** the ones disqualified from bearing witness or from serving as judges due to their status as **relatives** of one of the litigants or of each other: One’s **brother, and his paternal uncle, and his maternal uncle, and his sister’s husband, and the husband of his paternal aunt, and the husband of his maternal aunt, and his mother’s husband, and his father-in-law, and his brother-in-law,** i.e., the husband of his wife’s sister. **They** themselves, all of these people, **and** also **their sons, and their sons-in-law** are considered relatives. **And his stepson alone** is disqualified, but not his stepson’s sons or sons-in-law.
 
 
 ###### Sanhedrin 27b:11
@@ -18039,7 +18039,7 @@ If one **was** once **a relative and became unrelated** by the time of the trial
 **גְּמָ׳** מְנָהָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״לֹא יוּמְתוּ אָבוֹת עַל בָּנִים״. מָה תַּלְמוּד לוֹמַר? אִם לְלַמֵּד שֶׁלֹּא יוּמְתוּ אָבוֹת בַּעֲוֹן בָּנִים וּבָנִים בַּעֲוֹן אָבוֹת, הֲרֵי כְּבָר נֶאֱמַר: ״אִישׁ בְּחֶטְאוֹ יוּמָתוּ״.
 
 
-**GEMARA:** **From where is this matter,** that relatives are disqualified from bearing witness, derived? The Gemara answers: It is **as the Sages taught** in a *baraita*: **“The fathers shall not be put to death for the children,** neither shall the children be put to death for the fathers; every man shall be put to death for his own sin” (Deuteronomy 24:16). **Why** must **the verse state** this first clause? **If** it is **to teach that the fathers shall not be put to death for the sin of the children, nor** shall **the children** be put to death **for the sin of the fathers,** this is unnecessary, as **it is in any event stated: “Every man shall be put to death for his own sin.”**
+**GEMARA: From where is this matter,** that relatives are disqualified from bearing witness, derived? The Gemara answers: It is **as the Sages taught** in a *baraita*: **“The fathers shall not be put to death for the children,** neither shall the children be put to death for the fathers; every man shall be put to death for his own sin” (Deuteronomy 24:16). **Why** must **the verse state** this first clause? **If** it is **to teach that the fathers shall not be put to death for the sin of the children, nor** shall **the children** be put to death **for the sin of the fathers,** this is unnecessary, as **it is in any event stated: “Every man shall be put to death for his own sin.”**
 
 
 ###### Sanhedrin 27b:15
@@ -18917,7 +18917,7 @@ The Gemara answers: **One** part of the verse is necessary **for** the *halakha*
 **מַתְנִי׳** כֵּיצַד בּוֹדְקִים אֶת הָעֵדִים? הָיוּ מַכְנִיסִין אוֹתָן לַחֶדֶר, וּמְאַיְּימִין עֲלֵיהֶן, וּמוֹצִיאִין אֶת כׇּל הָאָדָם לַחוּץ, וּמְשַׁיְּירִין אֶת הַגָּדוֹל שֶׁבָּהֶן.
 
 
-**MISHNA:** **How do** the judges **examine the witnesses? They bring them into a room** in the courthouse **and intimidate them** so that they will speak only the truth. **And they take all the people,** other than the judges, **outside** so that they should not tell the other witnesses the questions the judges ask and the answers the first witness gives, **and they leave** only **the eldest of** the witnesses to testify first.
+**MISHNA: How do** the judges **examine the witnesses? They bring them into a room** in the courthouse **and intimidate them** so that they will speak only the truth. **And they take all the people,** other than the judges, **outside** so that they should not tell the other witnesses the questions the judges ask and the answers the first witness gives, **and they leave** only **the eldest of** the witnesses to testify first.
 
 
 ###### Sanhedrin 29a:14
@@ -20216,7 +20216,7 @@ The Gemara relates: There was **a certain student, about whom a rumor emerged th
 **מַתְנִי׳** כׇּל זְמַן שֶׁמֵּבִיא רְאָיָה – סוֹתֵר אֶת הַדִּין. אָמַר לוֹ: ״כׇּל רְאָיוֹת שֶׁיֵּשׁ לְךָ הָבֵא מִיכָּן עַד שְׁלֹשִׁים יוֹם״. מָצָא בְּתוֹךְ שְׁלֹשִׁים יוֹם – סוֹתֵר, לְאַחַר שְׁלֹשִׁים יוֹם – אֵינוֹ סוֹתֵר.
 
 
-**MISHNA:** **Any time** one of the litigants **brings** additional **proof, he can overturn the verdict** that was decided according to previous proofs. If one litigant **said to** the other: **Bring all the proofs that you have from now until thirty days** from now, if **he found** additional proof **within thirty days, he can overturn** the verdict. If he found it **after thirty days, he cannot overturn** the verdict anymore.
+**MISHNA: Any time** one of the litigants **brings** additional **proof, he can overturn the verdict** that was decided according to previous proofs. If one litigant **said to** the other: **Bring all the proofs that you have from now until thirty days** from now, if **he found** additional proof **within thirty days, he can overturn** the verdict. If he found it **after thirty days, he cannot overturn** the verdict anymore.
 
 
 ###### Sanhedrin 31a:13
@@ -20648,7 +20648,7 @@ The Gemara asks: **This** matter **itself** is **difficult** to understand. **Yo
 מַתְנִי׳ **אֶחָד דִּינֵי מָמוֹנוֹת** וְאֶחָד דִּינֵי נְפָשׁוֹת בִּדְרִישָׁה וּבַחֲקִירָה, שֶׁנֶּאֱמַר: ״מִשְׁפַּט אֶחָד יִהְיֶה לָכֶם״.
 
 
-**MISHNA:** **Both** cases of **monetary law and** cases of **capital law are equal with regard to** the requirement for **inquiry and interrogation** of the witnesses, **as it is stated: “You shall have one manner of law”** (Leviticus 24:22), meaning that all legal procedures must be uniform.
+**MISHNA: Both** cases of **monetary law and** cases of **capital law are equal with regard to** the requirement for **inquiry and interrogation** of the witnesses, **as it is stated: “You shall have one manner of law”** (Leviticus 24:22), meaning that all legal procedures must be uniform.
 
 
 ###### Sanhedrin 32a:2
@@ -22435,7 +22435,7 @@ The Gemara rejects this proof: **But perhaps there,** those who were with Moses 
 **מַתְנִי׳** סַנְהֶדְרִין הָיְתָה כַּחֲצִי גּוֹרֶן עֲגוּלָּה, כְּדֵי שֶׁיְּהוּ רוֹאִין זֶה אֶת זֶה. וּשְׁנֵי סוֹפְרֵי הַדַּיָּינִין עוֹמְדִים לִפְנֵיהֶם, אֶחָד מִיָּמִין וְאֶחָד מִשְּׂמֹאל, וְכוֹתְבִין דִּבְרֵי מְחַיְּיבִין וְדִבְרֵי מְזַכִּין. רַבִּי יְהוּדָה אוֹמֵר: שְׁלֹשָׁה, אֶחָד כּוֹתֵב דִּבְרֵי הַמְזַכִּין, וְאֶחָד כּוֹתֵב דִּבְרֵי הַמְחַיְּיבִין, וְהַשְּׁלִישִׁי כּוֹתֵב דִּבְרֵי הַמְזַכִּין וְדִבְרֵי הַמְחַיְּיבִין.
 
 
-**MISHNA:** **A Sanhedrin** of twenty-three **was** arranged in the same layout **as half of a circular threshing floor, in order that** all the judges **will see one another** and the witnesses. **And two judges’ scribes stand before** the court, **one on the right and one on the left, and they write the statements of those who find** the accused **liable and the statements of those who acquit** the accused. **Rabbi Yehuda says:** There were **three** scribes. **One writes** only **the statements of those who acquit** the accused, **one writes** only **the statements of those who find** him **liable, and the third writes** both **the statements of those who acquit** the accused **and the statements of those who find** him **liable,** so that if there is uncertainty concerning the precise wording that one of the scribes writes, it can be compared to the words of the third scribe.
+**MISHNA: A Sanhedrin** of twenty-three **was** arranged in the same layout **as half of a circular threshing floor, in order that** all the judges **will see one another** and the witnesses. **And two judges’ scribes stand before** the court, **one on the right and one on the left, and they write the statements of those who find** the accused **liable and the statements of those who acquit** the accused. **Rabbi Yehuda says:** There were **three** scribes. **One writes** only **the statements of those who acquit** the accused, **one writes** only **the statements of those who find** him **liable, and the third writes** both **the statements of those who acquit** the accused **and the statements of those who find** him **liable,** so that if there is uncertainty concerning the precise wording that one of the scribes writes, it can be compared to the words of the third scribe.
 
 
 
@@ -22548,7 +22548,7 @@ The Gemara relates: There were **certain hooligans [*biryonei*] who were** livin
 **מַתְנִי׳** כֵּיצַד מְאַיְּימִין אֶת הָעֵדִים עַל עֵידֵי נְפָשׁוֹת? הָיוּ מַכְנִיסִין אוֹתָן וּמְאַיְּימִין עֲלֵיהֶן: שֶׁמָּא תֹּאמְרוּ מֵאוֹמֶד וּמִשְּׁמוּעָה, עֵד מִפִּי עֵד וּמִפִּי אָדָם נֶאֱמָן, שֶׁמָּא אִי אַתֶּם יוֹדְעִין שֶׁסּוֹפֵנוּ לִבְדּוֹק אֶתְכֶם בִּדְרִישָׁה וּבַחֲקִירָה.
 
 
-**MISHNA:** **How does** the court **intimidate the witnesses in** giving **testimony for** cases of **capital law? They would bring** the witnesses **in and intimidate them** by saying to them: **Perhaps** what **you say** in your testimony is **based on conjecture, or** perhaps it is **based on a rumor,** perhaps it is **testimony** based on **hearsay,** e.g., you heard a witness testify to this in a different court, **or** perhaps it is **based on the statement of a trusted person. Perhaps you do not know that ultimately we examine you with inquiry and interrogation,** and if you are lying, your lie will be discovered.
+**MISHNA: How does** the court **intimidate the witnesses in** giving **testimony for** cases of **capital law? They would bring** the witnesses **in and intimidate them** by saying to them: **Perhaps** what **you say** in your testimony is **based on conjecture, or** perhaps it is **based on a rumor,** perhaps it is **testimony** based on **hearsay,** e.g., you heard a witness testify to this in a different court, **or** perhaps it is **based on the statement of a trusted person. Perhaps you do not know that ultimately we examine you with inquiry and interrogation,** and if you are lying, your lie will be discovered.
 
 
 ###### Sanhedrin 37a:11
@@ -22639,7 +22639,7 @@ The court says to the witnesses: **And perhaps you will say:**
 **גְּמָ׳** תָּנוּ רַבָּנַן: כֵּיצַד מֵאוֹמֶד? אוֹמֵר לָהֶן: שֶׁמָּא כָּךְ רְאִיתֶם? שֶׁרָץ אַחַר חֲבֵירוֹ לְחוּרְבָּה, וְרַצְתֶּם אַחֲרָיו, וּמְצָאתֶם סַיִיף בְּיָדוֹ וְדָמוֹ מְטַפְטֵף, וְהָרוּג מְפַרְפֵּר. אִם כָּךְ רְאִיתֶם – לֹא רְאִיתֶם כְּלוּם.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **How does** the court describe testimony **based on conjecture?** The court **says to** the witnesses: **Perhaps you saw** this man about whom you are testifying **pursuing another into a ruin, and you pursued him and found a sword in his hand, dripping** with **blood, and the one** who was ultimately **killed** was **convulsing. If you saw** only **this,** it is as if **you saw nothing,** and you cannot testify to the murder.
+**GEMARA: The Sages taught** in a *baraita*: **How does** the court describe testimony **based on conjecture?** The court **says to** the witnesses: **Perhaps you saw** this man about whom you are testifying **pursuing another into a ruin, and you pursued him and found a sword in his hand, dripping** with **blood, and the one** who was ultimately **killed** was **convulsing. If you saw** only **this,** it is as if **you saw nothing,** and you cannot testify to the murder.
 
 
 ###### Sanhedrin 37b:3
@@ -25097,7 +25097,7 @@ The Gemara asks: **But** why not **send** a pair of rabbis **with him from the o
 **גְּמָ׳** אָמַר אַבָּיֵי: וְצָרִיךְ לְמֵימַר בְּיוֹם פְּלוֹנִי, וּבְשָׁעָה פְּלוֹנִית, וּבְמָקוֹם פְּלוֹנִי. דִּילְמָא אִיכָּא דְּיָדַעי וְאָתֵי וּמַזֵּים לְהוּ.
 
 
-**GEMARA:** **Abaye says: And** the crier **must** also publicly **proclaim** that the transgression was committed **on such and such a day, at such and such an hour, and at such and such a place,** as **perhaps there are those who know** that the witnesses could not have been in that place at that time, **and they will come** forward **and render** the witnesses **conspiring witnesses.**
+**GEMARA: Abaye says: And** the crier **must** also publicly **proclaim** that the transgression was committed **on such and such a day, at such and such an hour, and at such and such a place,** as **perhaps there are those who know** that the witnesses could not have been in that place at that time, **and they will come** forward **and render** the witnesses **conspiring witnesses.**
 
 
 ###### Sanhedrin 43a:20
@@ -25210,7 +25210,7 @@ Then **they brought Toda in** to stand trial. Toda **said** to the judges: **Sha
 **מַתְנִי׳** הָיָה רָחוֹק מִבֵּית הַסְּקִילָה כְּעֶשֶׂר אַמּוֹת, אוֹמְרִים לוֹ: ״הִתְוַדֵּה״, שֶׁכֵּן דֶּרֶךְ כׇּל הַמּוּמָתִין מִתְוַדִּין. שֶׁכׇּל הַמִּתְוַדֶּה יֵשׁ לוֹ חֵלֶק לָעוֹלָם הַבָּא, שֶׁכֵּן מָצִינוּ בְּעָכָן שֶׁאָמַר לוֹ יְהוֹשֻׁעַ: ״בְּנִי שִׂים נָא כָבוֹד לַה׳ אֱלֹהֵי יִשְׂרָאֵל וְתֶן לוֹ תוֹדָה״. ״וַיַּעַן עָכָן אֶת יְהוֹשֻׁעַ וַיֹּאמַר אׇמְנָה אָנֹכִי חָטָאתִי וְכָזֹאת וְכָזֹאת וְגוֹ׳״. וּמִנַּיִן שֶׁכִּיפֵּר לוֹ וִידּוּיוֹ? שֶׁנֶּאֱמַר: ״וַיֹּאמֶר יְהוֹשֻׁעַ מֶה עֲכַרְתָּנוּ יַעְכֳּרְךָ ה׳ בַּיּוֹם הַזֶּה״. בְּיוֹם הַזֶּה אַתָּה עָכוּר, וְאִי אַתָּה עָכוּר לָעוֹלָם הַבָּא.
 
 
-**MISHNA:** **When** the condemned man **is at a distance of about ten cubits from the place of stoning, they say to him: Confess** your transgressions, **as the way of all who are being executed is to confess. As whoever confesses** and regrets his transgressions **has a portion in the World-to-Come. For so we find with regard to Achan, that Joshua said to him: “My son, please give glory to the Lord, God of Israel, and make confession to Him”** (Joshua 7:19). And the next verse states: **“And Achan answered Joshua, and said: Indeed I have sinned against the Lord, God of Israel, and like this and like that** have I done.” **And from where** is it derived **that** Achan’s **confession achieved atonement for him?** It is derived from here, **as it is stated: “And Joshua said: Why have you brought trouble on us? The Lord shall trouble you this day”** (Joshua 7:25). Joshua said to Achan as follows: **On this day** of your judgment **you are troubled, but you will not be troubled in the World-to-Come.**
+**MISHNA: When** the condemned man **is at a distance of about ten cubits from the place of stoning, they say to him: Confess** your transgressions, **as the way of all who are being executed is to confess. As whoever confesses** and regrets his transgressions **has a portion in the World-to-Come. For so we find with regard to Achan, that Joshua said to him: “My son, please give glory to the Lord, God of Israel, and make confession to Him”** (Joshua 7:19). And the next verse states: **“And Achan answered Joshua, and said: Indeed I have sinned against the Lord, God of Israel, and like this and like that** have I done.” **And from where** is it derived **that** Achan’s **confession achieved atonement for him?** It is derived from here, **as it is stated: “And Joshua said: Why have you brought trouble on us? The Lord shall trouble you this day”** (Joshua 7:25). Joshua said to Achan as follows: **On this day** of your judgment **you are troubled, but you will not be troubled in the World-to-Come.**
 
 
 ###### Sanhedrin 43b:4
@@ -25678,7 +25678,7 @@ The Gemara asks: Even **if** the witnesses **retracted** their testimony, **what
 **מַתְנִי׳** הָיָה רָחוֹק מִבֵּית הַסְּקִילָה אַרְבַּע אַמּוֹת, מַפְשִׁיטִין אוֹתוֹ אֶת בְּגָדָיו. הָאִישׁ מְכַסִּין אוֹתוֹ מִלְּפָנָיו, וְהָאִשָּׁה מִלְּפָנֶיהָ וּמֵאַחֲרֶיהָ, דִּבְרֵי רַבִּי יְהוּדָה. וַחֲכָמִים אוֹמְרִים: הָאִישׁ נִסְקָל עָרוֹם, וְאֵין הָאִשָּׁה נִסְקֶלֶת עֲרוּמָּה.
 
 
-**MISHNA:** **When** the condemned man **is at a distance of four cubits from the place of stoning, they take off his clothes. They cover a man’s** genitals **in the front, and a woman** is covered both **in the front and in the back;** this is **the statement of Rabbi Yehuda. But the Rabbis say: A man is stoned naked,** i.e., wearing only that cloth covering, **but a woman is not stoned naked,** but is stoned while clothed.
+**MISHNA: When** the condemned man **is at a distance of four cubits from the place of stoning, they take off his clothes. They cover a man’s** genitals **in the front, and a woman** is covered both **in the front and in the back;** this is **the statement of Rabbi Yehuda. But the Rabbis say: A man is stoned naked,** i.e., wearing only that cloth covering, **but a woman is not stoned naked,** but is stoned while clothed.
 
 
 
@@ -25791,7 +25791,7 @@ The Gemara suggests: **Let us say** that whether one rules in accordance with th
 **מַתְנִי׳** בֵּית הַסְּקִילָה הָיָה גָּבוֹהַּ שְׁתֵּי קוֹמוֹת. אֶחָד מִן הָעֵדִים דּוֹחֲפוֹ עַל מׇתְנָיו. נֶהְפַּךְ עַל לִבּוֹ, הוֹפְכוֹ עַל מׇתְנָיו. וְאִם מֵת בָּהּ – יָצָא.
 
 
-**MISHNA:** **The place of stoning** from which the condemned man is pushed to his death **is** a platform **twice the height** of an ordinary person. He is made to stand at the edge of the platform, and then **one of the witnesses** who testified against him **pushes him** down **by the hips,** so that he falls face up onto the ground. If **he turned over onto his chest,** with his face downward, the witness **turns him** over **onto his hips. And if he dies through this** fall to the ground, the obligation to stone the transgressor is **fulfilled.**
+**MISHNA: The place of stoning** from which the condemned man is pushed to his death **is** a platform **twice the height** of an ordinary person. He is made to stand at the edge of the platform, and then **one of the witnesses** who testified against him **pushes him** down **by the hips,** so that he falls face up onto the ground. If **he turned over onto his chest,** with his face downward, the witness **turns him** over **onto his hips. And if he dies through this** fall to the ground, the obligation to stone the transgressor is **fulfilled.**
 
 
 ###### Sanhedrin 45a:11
@@ -26270,7 +26270,7 @@ The Gemara explains: **As the verse states: “And if a man has committed a sin,
 **מַתְנִי׳** כֵּיצַד תּוֹלִין אוֹתוֹ? מְשַׁקְּעִין אֶת הַקּוֹרָה בָּאָרֶץ, וְהָעֵץ יוֹצֵא וּמַקִּיף שְׁתֵּי יָדָיו זוֹ עַל גַּב זוֹ, וְתוֹלֶה אוֹתוֹ. רַבִּי יוֹסֵי אוֹמֵר: הַקּוֹרָה מוּטָּה עַל הַכּוֹתֶל, וְתוֹלֶה אוֹתוֹ כְּדֶרֶךְ שֶׁהַטַּבָּחִין עוֹשִׂין.
 
 
-**MISHNA:** **How do they hang** the corpse of one who was put to death by stoning? **They sink a post into the earth** with a piece of **wood jutting out,** forming a T-shaped structure. **And** the court appointee then **places** the dead man’s **two hands one upon the other,** ties them, **and hangs him** by his hands. **Rabbi Yosei says: The post** is not sunk into the ground; rather, it **leans against a wall, and he hangs** the corpse on it **the way that butchers do** with meat.
+**MISHNA: How do they hang** the corpse of one who was put to death by stoning? **They sink a post into the earth** with a piece of **wood jutting out,** forming a T-shaped structure. **And** the court appointee then **places** the dead man’s **two hands one upon the other,** ties them, **and hangs him** by his hands. **Rabbi Yosei says: The post** is not sunk into the ground; rather, it **leans against a wall, and he hangs** the corpse on it **the way that butchers do** with meat.
 
 
 ###### Sanhedrin 46a:14
@@ -26339,7 +26339,7 @@ After the executed transgressor is taken down he is buried, **and they would not
 **גְּמָ׳** תָּנוּ רַבָּנַן: אִילּוּ נֶאֱמַר ״חֵטְא וְתָלִיתָ״, הָיִיתִי אוֹמֵר תּוֹלִין אוֹתוֹ וְאַחַר כָּךְ מְמִיתִין אוֹתוֹ, כְּדֶרֶךְ שֶׁהַמַּלְכוּת עוֹשָׂה. תַּלְמוּד לוֹמַר: ״וְהוּמָת וְתָלִיתָ״ – מְמִיתִין אוֹתוֹ וְאַחַר כָּךְ תּוֹלִין אוֹתוֹ. הָא כֵּיצַד? מְשַׁהִין אוֹתוֹ עַד סָמוּךְ לִשְׁקִיעַת הַחַמָּה, וְגוֹמְרִין אֶת דִּינוֹ, וּמְמִיתִין אוֹתוֹ, וְאַחַר כָּךְ תּוֹלִין אוֹתוֹ. אֶחָד קוֹשֵׁר וְאֶחָד מַתִּיר, כְּדֵי לְקַיֵּים מִצְוַת תְּלִיָּיה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **Were it stated:** And if a man has committed **a sin** worthy of death **you shall hang** him on a tree, **I would have said** that first **they hang him and** only **afterward they put him to death, the way the** gentile **government does,** executing the transgressor by hanging. Therefore, **the verse states:** “And if a man has committed a sin worthy of death, **and he is put to death, and you shall hang** him on a tree” (Deuteronomy 21:22), teaching that first **they put him to death, and** only **afterward they hang him. How so? They delay** the verdict **until** it is **near** to **sunset, and** then **they conclude his judgment, and they put him to death, and** immediately **afterward hang him. One ties** him to the hanging post, **and another** immediately **unties** him, **in order to fulfill the mitzva of hanging** the corpse of the executed transgressor.
+**GEMARA: The Sages taught** in a *baraita*: **Were it stated:** And if a man has committed **a sin** worthy of death **you shall hang** him on a tree, **I would have said** that first **they hang him and** only **afterward they put him to death, the way the** gentile **government does,** executing the transgressor by hanging. Therefore, **the verse states:** “And if a man has committed a sin worthy of death, **and he is put to death, and you shall hang** him on a tree” (Deuteronomy 21:22), teaching that first **they put him to death, and** only **afterward they hang him. How so? They delay** the verdict **until** it is **near** to **sunset, and** then **they conclude his judgment, and they put him to death, and** immediately **afterward hang him. One ties** him to the hanging post, **and another** immediately **unties** him, **in order to fulfill the mitzva of hanging** the corpse of the executed transgressor.
 
 
 ###### Sanhedrin 46b:3
@@ -26350,7 +26350,7 @@ After the executed transgressor is taken down he is buried, **and they would not
 תָּנוּ רַבָּנַן: ״עֵץ״ – שׁוֹמֵעַ אֲנִי בֵּין בְּתָלוּשׁ בֵּין בִּמְחוּבָּר. תַּלְמוּד לוֹמַר ״כִּי קָבוֹר״ – מִי שֶׁאֵינוֹ מְחוּסָּר אֶלָּא קְבוּרָה, יָצָא זֶה שֶׁמְחוּסָּר קְצִיצָה וּקְבוּרָה.
 
 
-**The Sages taught:** From the verse: “And you shall hang him on **a tree,” I** would **derive** that the body may be hung **either** on a tree that has been **detached** from the ground **or** on one that is still **attached** to the ground. Therefore, **the verse states:** “His body shall not remain all night upon the tree, **but you shall bury** him [***kavor*** *tikberennu*] that day” (Deuteronomy 21:23). Based on the doubled verb, it is derived that not only must the transgressor’s body be buried, but the tree on which it is hung must also be buried. As the verse employs the same term to instruct that both must be buried, the verse teaches that the corpse must be hung on a tree **that** has already been detached from the ground and **is lacking only burial,** just as the corpse is lacking only burial. This serves to **exclude** hanging the corpse on a tree **that** is still attached to the ground and **is lacking** both **cutting down and burial.**
+**The Sages taught:** From the verse: “And you shall hang him on **a tree,” I** would **derive** that the body may be hung **either** on a tree that has been **detached** from the ground **or** on one that is still **attached** to the ground. Therefore, **the verse states:** “His body shall not remain all night upon the tree, **but you shall bury** him [***kavor** tikberennu*] that day” (Deuteronomy 21:23). Based on the doubled verb, it is derived that not only must the transgressor’s body be buried, but the tree on which it is hung must also be buried. As the verse employs the same term to instruct that both must be buried, the verse teaches that the corpse must be hung on a tree **that** has already been detached from the ground and **is lacking only burial,** just as the corpse is lacking only burial. This serves to **exclude** hanging the corpse on a tree **that** is still attached to the ground and **is lacking** both **cutting down and burial.**
 
 
 ###### Sanhedrin 46b:4
@@ -26438,7 +26438,7 @@ The Gemara relates: **King Shapur,** the monarch of Persia, once **said to Rav �
 דְּלֶיעֱבֵד לֵיהּ אָרוֹן. ״תִּקְבְּרֶנּוּ״! לָא מַשְׁמַע לֵיהּ.
 
 
-The Gemara explains: In that case, King Shapur could have replied that the verse merely proves **that a coffin should be made for** the deceased so that he can be placed in it, not that the deceased should be buried in the ground, as the verse could be understood as instructing that the corpse be placed in some sort of receptacle, not in the ground. The Gemara challenges: Rav Ḥama could still have claimed that the mitzva of burial is derived from the doubled verb “you shall **bury him** [*kavor **tikberennu*****].”** The Gemara answers: In that case, King Shapur could have replied that **he does not learn** anything from a doubled verb, which seems to be merely a stylistic choice and not the source of a new *halakha*.
+The Gemara explains: In that case, King Shapur could have replied that the verse merely proves **that a coffin should be made for** the deceased so that he can be placed in it, not that the deceased should be buried in the ground, as the verse could be understood as instructing that the corpse be placed in some sort of receptacle, not in the ground. The Gemara challenges: Rav Ḥama could still have claimed that the mitzva of burial is derived from the doubled verb “you shall **bury him** [*kavor **tikberennu***].” The Gemara answers: In that case, King Shapur could have replied that **he does not learn** anything from a doubled verb, which seems to be merely a stylistic choice and not the source of a new *halakha*.
 
 
 ###### Sanhedrin 46b:12
@@ -27674,7 +27674,7 @@ The verse states with regard to Joab: **“And he was buried in his own house, i
 מַתְנִי׳ **אַרְבַּע מִיתוֹת** נִמְסְרוּ לְבֵית דִּין: סְקִילָה, שְׂרֵיפָה, הֶרֶג, וָחֶנֶק. רַבִּי שִׁמְעוֹן אוֹמֵר: שְׂרֵיפָה, סְקִילָה, חֶנֶק, וָהֶרֶג. זוֹ מִצְוַת הַנִּסְקָלִין.
 
 
-**MISHNA:** **Four types of** the **death** penalty **were given over to** the **court,** with which those who committed certain transgressions are executed. They are, in descending order of severity: **Stoning, burning, killing** by decapitation, **and strangulation. Rabbi Shimon says:** They are, in descending order of severity: **Burning, stoning, strangulation, and killing. This** execution, described in the previous chapter, is referring to **the mitzva of those who are stoned,** i.e., to the process of execution by stoning.
+**MISHNA: Four types of** the **death** penalty **were given over to** the **court,** with which those who committed certain transgressions are executed. They are, in descending order of severity: **Stoning, burning, killing** by decapitation, **and strangulation. Rabbi Shimon says:** They are, in descending order of severity: **Burning, stoning, strangulation, and killing. This** execution, described in the previous chapter, is referring to **the mitzva of those who are stoned,** i.e., to the process of execution by stoning.
 
 
 ###### Sanhedrin 49b:2
@@ -27685,7 +27685,7 @@ The verse states with regard to Joab: **“And he was buried in his own house, i
 **גְּמָ׳** אָמַר רָבָא אָמַר רַב סְחוֹרָא אָמַר רַב הוּנָא: כׇּל מָקוֹם שֶׁשָּׁנוּ חֲכָמִים דֶּרֶךְ מִנְיָין, אֵין מוּקְדָּם וּמְאוּחָר, חוּץ מִשִּׁבְעָה סַמָּנִין.
 
 
-**GEMARA:** **Rava says** that **Rav Seḥora says** that **Rav Huna says: Wherever the Sages taught** a *halakha* **by means of a list, there is no significance to the order** of their list, **except for** in the mishna that discusses the **seven** abrasive **substances,** where the order is significant.
+**GEMARA: Rava says** that **Rav Seḥora says** that **Rav Huna says: Wherever the Sages taught** a *halakha* **by means of a list, there is no significance to the order** of their list, **except for** in the mishna that discusses the **seven** abrasive **substances,** where the order is significant.
 
 
 ###### Sanhedrin 49b:3
@@ -29064,7 +29064,7 @@ The Gemara answers: The Mishna states this **because it teaches** in the previou
 **מַתְנִי׳** מִצְוַת הַנִּשְׂרָפִין – הָיוּ מְשַׁקְּעִין אוֹתוֹ בַּזֶּבֶל עַד אַרְכוּבּוֹתָיו, וְנוֹתְנִין סוּדָר קָשָׁה לְתוֹךְ הָרַכָּה, וְכוֹרֵךְ עַל צַוָּארוֹ. זֶה מוֹשֵׁךְ אֶצְלוֹ וְזֶה מוֹשֵׁךְ אֶצְלוֹ, עַד שֶׁפּוֹתֵחַ אֶת פִּיו. וּמַדְלִיק אֶת הַפְּתִילָה וְזוֹרְקָהּ לְתוֹךְ פִּיו, וְיוֹרֶדֶת לְתוֹךְ מֵעָיו וְחוֹמֶרֶת אֶת בְּנֵי מֵעָיו.
 
 
-**MISHNA:** **The mitzva of those who are burned,** i.e., the process of execution by burning, is carried out in the following manner: The executioners **submerge** the condemned one **in dung up to his knees** so he cannot move, **and they place a rough scarf within a soft one,** so his throat will not be wounded, **and wrap** these scarves **around his neck. This** one, i.e., one of the witnesses, **pulls** the scarf **toward himself, and that** one, the other witness, **pulls** it **toward himself, until** the condemned one is forced to **open his mouth,** as he is choking. **And** another person then **lights the wick and throws it into his mouth, and it goes down into his intestines and burns his intestines** and he dies.
+**MISHNA: The mitzva of those who are burned,** i.e., the process of execution by burning, is carried out in the following manner: The executioners **submerge** the condemned one **in dung up to his knees** so he cannot move, **and they place a rough scarf within a soft one,** so his throat will not be wounded, **and wrap** these scarves **around his neck. This** one, i.e., one of the witnesses, **pulls** the scarf **toward himself, and that** one, the other witness, **pulls** it **toward himself, until** the condemned one is forced to **open his mouth,** as he is choking. **And** another person then **lights the wick and throws it into his mouth, and it goes down into his intestines and burns his intestines** and he dies.
 
 
 ###### Sanhedrin 52a:7
@@ -29097,7 +29097,7 @@ The Gemara answers: The Mishna states this **because it teaches** in the previou
 **גְּמָ׳** מַאי פְּתִילָה? אָמַר רַב מַתְנָה: פְּתִילָה שֶׁל אֲבָר.
 
 
-**GEMARA:** **What** kind of **wick** is the mishna referring to? **Rav Mattana says: A wick of lead,** i.e., a long, thin piece of lead in the shape of a wick, which is melted and poured down into the intestines.
+**GEMARA: What** kind of **wick** is the mishna referring to? **Rav Mattana says: A wick of lead,** i.e., a long, thin piece of lead in the shape of a wick, which is melted and poured down into the intestines.
 
 
 ###### Sanhedrin 52a:10
@@ -29386,7 +29386,7 @@ The Gemara asks: **Which** incident **did he tell** the Sages about **first? If 
 **מַתְנִי׳** מִצְוַת הַנֶּהֱרָגִין הָיוּ מַתִּיזִין אֶת רֹאשׁוֹ בְּסַיִיף, כְּדֶרֶךְ שֶׁהַמַּלְכוּת עוֹשָׂה. רַבִּי יְהוּדָה אוֹמֵר: נִיוּוּל הוּא לוֹ, אֶלָּא מַנִּיחִין אֶת רֹאשׁוֹ עַל הַסַּדָּן וְקוֹצֵץ בְּקוֹפִיץ. אָמְרוּ לוֹ: אֵין מִיתָה מְנוֶּוּלֶת מִזּוֹ.
 
 
-**MISHNA:** **The mitzva of those who are killed,** i.e., the process of execution by decapitation, is carried out in the following manner: The executioners **cut off his head with a sword, the way that the monarchy does** when a king sentences a person to death. **Rabbi Yehuda says:** This manner of execution is improper, as **it degrades him. Rather, they place the head of** the condemned **on the block, and chop** it off **with a cleaver [*bekofitz*].** The Rabbis **said to him:** If you are concerned about his degradation, **there is no death** penalty more **degrading than that.** It is better for him to be executed in the manner described first.
+**MISHNA: The mitzva of those who are killed,** i.e., the process of execution by decapitation, is carried out in the following manner: The executioners **cut off his head with a sword, the way that the monarchy does** when a king sentences a person to death. **Rabbi Yehuda says:** This manner of execution is improper, as **it degrades him. Rather, they place the head of** the condemned **on the block, and chop** it off **with a cleaver [*bekofitz*].** The Rabbis **said to him:** If you are concerned about his degradation, **there is no death** penalty more **degrading than that.** It is better for him to be executed in the manner described first.
 
 
 ###### Sanhedrin 52b:9
@@ -29397,7 +29397,7 @@ The Gemara asks: **Which** incident **did he tell** the Sages about **first? If 
 **גְּמָ׳** תַּנְיָא, אָמַר לָהֶן רַבִּי יְהוּדָה לַחֲכָמִים: אַף אֲנִי יוֹדֵעַ שֶׁמִּיתָה מְנוּוֶּלֶת הִיא, אֲבָל מָה אֶעֱשֶׂה? שֶׁהֲרֵי אָמְרָה תּוֹרָה ״וּבְחֻקֹּתֵיהֶם לֹא תֵלֵכוּ״.
 
 
-**GEMARA:** **It is taught** in a *baraita* (*Tosefta* 9:3): **Rabbi Yehuda said to the Rabbis: I too, know that it is a degrading death, but what shall I do, as the Torah states: “And you shall not follow their statutes”** (Leviticus 18:3), i.e., it is prohibited to adopt the practices of the gentiles.
+**GEMARA: It is taught** in a *baraita* (*Tosefta* 9:3): **Rabbi Yehuda said to the Rabbis: I too, know that it is a degrading death, but what shall I do, as the Torah states: “And you shall not follow their statutes”** (Leviticus 18:3), i.e., it is prohibited to adopt the practices of the gentiles.
 
 
 ###### Sanhedrin 52b:10
@@ -29529,7 +29529,7 @@ The Gemara challenges: **If** so, perhaps it should be derived that **just as th
 **מַתְנִי׳** מִצְוַת הַנֶּחְנָקִין: הָיוּ מְשַׁקְּעִין אוֹתוֹ בְּזֶבֶל עַד אַרְכוּבּוֹתָיו, וְנוֹתֵן סוּדָר קָשָׁה לְתוֹךְ הָרַכָּה, וְכוֹרֵךְ עַל צַוָּארוֹ. זֶה מוֹשֵׁךְ אֶצְלוֹ וְזֶה מוֹשֵׁךְ אֶצְלוֹ, עַד שֶׁנַּפְשׁוֹ יוֹצֵאת.
 
 
-**MISHNA:** **The mitzva of those who are strangled** is carried out in the following manner: The agents of the court **submerge** the condemned one **in dung up to his knees** so he cannot move, **and** one of them **places a rough scarf within a soft one, and wraps** it **around his neck. This** one, i.e., one of the witnesses, **pulls** the scarf **toward him, and that** one, the other witness, **pulls** it **toward him, until the soul of** the condemned one **departs.**
+**MISHNA: The mitzva of those who are strangled** is carried out in the following manner: The agents of the court **submerge** the condemned one **in dung up to his knees** so he cannot move, **and** one of them **places a rough scarf within a soft one, and wraps** it **around his neck. This** one, i.e., one of the witnesses, **pulls** the scarf **toward him, and that** one, the other witness, **pulls** it **toward him, until the soul of** the condemned one **departs.**
 
 
 ###### Sanhedrin 52b:22
@@ -29540,7 +29540,7 @@ The Gemara challenges: **If** so, perhaps it should be derived that **just as th
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אִישׁ״ – פְּרָט לְקָטָן, ״אֲשֶׁר יִנְאַף אֶת אֵשֶׁת אִישׁ״ – פְּרָט לְאֵשֶׁת קָטָן, ״אֵשֶׁת רֵעֵהוּ״ – פְּרָט לְאֵשֶׁת אֲחֵרִים.
 
 
-**GEMARA:** **The Sages taught:** The verse states: “And a man who commits adultery with another man’s wife, even he who commits adultery with his neighbor’s wife, both the adulterer and the adulteress shall be put to death” (Leviticus 20:10). The term: **“A man,”** is interpreted as **excluding a minor boy** who committed adultery before he came of age. The phrase: **“Who commits adultery with another man’s wife,”** is interpreted as **excluding the wife of a minor boy;** marriage to a minor is not considered halakhic marriage. **“His neighbor’s wife” excludes the wife of another,** i.e., a gentile, who is not referred to as “his neighbor.”
+**GEMARA: The Sages taught:** The verse states: “And a man who commits adultery with another man’s wife, even he who commits adultery with his neighbor’s wife, both the adulterer and the adulteress shall be put to death” (Leviticus 20:10). The term: **“A man,”** is interpreted as **excluding a minor boy** who committed adultery before he came of age. The phrase: **“Who commits adultery with another man’s wife,”** is interpreted as **excluding the wife of a minor boy;** marriage to a minor is not considered halakhic marriage. **“His neighbor’s wife” excludes the wife of another,** i.e., a gentile, who is not referred to as “his neighbor.”
 
 
 ###### Sanhedrin 52b:23
@@ -29741,7 +29741,7 @@ Ravina **said to** Rav Aḥa of Difti: It is the *halakha* concerning **the rest
 **מַתְנִי׳** אֵלּוּ הֵן הַנִּסְקָלִין: הַבָּא עַל הָאֵם, וְעַל אֵשֶׁת הָאָב, וְעַל הַכַּלָּה, וְעַל הַזְּכוּר, וְעַל הַבְּהֵמָה, וְהָאִשָּׁה הַמְּבִיאָה אֶת הַבְּהֵמָה. וְהַמְגַדֵּף, וְהָעוֹבֵד עֲבוֹדָה זָרָה, וְהַנּוֹתֵן מִזַּרְעוֹ לַמּוֹלֶךְ, וּבַעַל אוֹב וְיִדְּעוֹנִי, וְהַמְחַלֵּל אֶת הַשַּׁבָּת, וְהַמְקַלֵּל אָבִיו וְאִמּוֹ, וְהַבָּא עַל נַעֲרָה הַמְאוֹרָסָה, וְהַמֵּסִית, וְהַמֵּדִיחַ, וְהַמְכַשֵּׁף, וּבֵן סוֹרֵר וּמוֹרֶה.
 
 
-**MISHNA:** **These** transgressors **are those who are stoned** to death: **One who engages in intercourse with** his **mother; or with** his **father’s wife,** even if she is not his mother; **or with** his **daughter-in-law; or with a male; or with an animal; and a woman who engages in intercourse with an animal. And one who blasphemes, and one who engages in idol worship. And one who gives of his offspring to Molekh, and a necromancer, and a sorcerer. And one who desecrates Shabbat, and one who curses his father or his mother, and one who engages in intercourse with a betrothed young woman, and an inciter** who incites individuals to idol worship, **and a subverter** who incites an entire city to idol worship, **and a warlock, and a stubborn and rebellious son.**
+**MISHNA: These** transgressors **are those who are stoned** to death: **One who engages in intercourse with** his **mother; or with** his **father’s wife,** even if she is not his mother; **or with** his **daughter-in-law; or with a male; or with an animal; and a woman who engages in intercourse with an animal. And one who blasphemes, and one who engages in idol worship. And one who gives of his offspring to Molekh, and a necromancer, and a sorcerer. And one who desecrates Shabbat, and one who curses his father or his mother, and one who engages in intercourse with a betrothed young woman, and an inciter** who incites individuals to idol worship, **and a subverter** who incites an entire city to idol worship, **and a warlock, and a stubborn and rebellious son.**
 
 
 ###### Sanhedrin 53a:15
@@ -30319,7 +30319,7 @@ The mishna teaches with regard to **one who engages in intercourse with his daug
 **גְּמָ׳** זָכָר מְנָא לַן? דְּתָנוּ רַבָּנַן: ״אִישׁ״ – פְּרָט לְקָטָן, ״אֲשֶׁר יִשְׁכַּב אֶת זָכָר״ – בֵּין גָּדוֹל בֵּין קָטָן, ״מִשְׁכְּבֵי אִשָּׁה״ – מַגִּיד לְךָ הַכָּתוּב שֶׁשְּׁנֵי מִשְׁכָּבוֹת בָּאִשָּׁה.
 
 
-**GEMARA:** **From where do we** derive the prohibition and punishment for homosexual intercourse with **a male?** It is **as the Sages taught** in a *baraita* with regard to the verse: “And if a man lies with a male as with a woman, both of them have committed an abomination; they shall be put to death, their blood shall be upon them” (Leviticus 20:13): The word **“man” excludes a minor boy.** The phrase **“lies with a male”** is referring to any male, **whether** he is **an adult man** or **whether** he is **a minor boy.** The phrase **“as with a woman [*mishkevei isha*],”** referring to lying with a woman, appears in the plural. **The verse teaches you that** there are **two** manners of **lying with a woman** for which one who engages in intercourse with a woman forbidden to him is punished, vaginal and anal intercourse.
+**GEMARA: From where do we** derive the prohibition and punishment for homosexual intercourse with **a male?** It is **as the Sages taught** in a *baraita* with regard to the verse: “And if a man lies with a male as with a woman, both of them have committed an abomination; they shall be put to death, their blood shall be upon them” (Leviticus 20:13): The word **“man” excludes a minor boy.** The phrase **“lies with a male”** is referring to any male, **whether** he is **an adult man** or **whether** he is **a minor boy.** The phrase **“as with a woman [*mishkevei isha*],”** referring to lying with a woman, appears in the plural. **The verse teaches you that** there are **two** manners of **lying with a woman** for which one who engages in intercourse with a woman forbidden to him is punished, vaginal and anal intercourse.
 
 
 ###### Sanhedrin 54a:30
@@ -30977,7 +30977,7 @@ The Gemara rejects this proof: **No,** perhaps **the latter clause** is referrin
 **מַתְנִי׳** הַמְגַדֵּף אֵינוֹ חַיָּיב עַד שֶׁיְּפָרֵשׁ הַשֵּׁם. אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן קׇרְחָה:
 
 
-**MISHNA:** **One who blasphemes,** i.e., one who curses God, **is not liable unless he utters the name** of God and curses it. **Rabbi Yehoshua ben Korḥa said:**
+**MISHNA: One who blasphemes,** i.e., one who curses God, **is not liable unless he utters the name** of God and curses it. **Rabbi Yehoshua ben Korḥa said:**
 
 
 
@@ -33273,7 +33273,7 @@ The mishna teaches: **And the third** witness **says: I too** heard **as he** di
 **מַתְנִי׳** הָעוֹבֵד עֲבוֹדָה זָרָה: אֶחָד הָעוֹבֵד, וְאֶחָד הַמְזַבֵּחַ, וְאֶחָד הַמְקַטֵּר, וְאֶחָד הַמְנַסֵּךְ, וְאֶחָד הַמִּשְׁתַּחֲוֶה, וְאֶחָד הַמְקַבְּלוֹ עָלָיו לֶאֱלוֹהַּ, וְהָאוֹמֵר לוֹ ״אֵלִי אַתָּה״.
 
 
-**MISHNA:** **One who worships idols** is executed by stoning. This includes **one who worships** an idol, **and one who slaughters** an animal as an idolatrous offering, **and one who burns** incense as an idolatrous offering, **and one who pours a libation** in idol worship, **and one who bows** to an idol, **and one who** declares that he **accepts** an idol **upon himself as a god, and one who says to** an idol: **You are my god.**
+**MISHNA: One who worships idols** is executed by stoning. This includes **one who worships** an idol, **and one who slaughters** an animal as an idolatrous offering, **and one who burns** incense as an idolatrous offering, **and one who pours a libation** in idol worship, **and one who bows** to an idol, **and one who** declares that he **accepts** an idol **upon himself as a god, and one who says to** an idol: **You are my god.**
 
 
 ###### Sanhedrin 60b:2
@@ -33306,7 +33306,7 @@ The mishna teaches: **And the third** witness **says: I too** heard **as he** di
 **גְּמָ׳** מַאי ״אֶחָד הָעוֹבֵד״?
 
 
-**GEMARA:** **What** is added in the mishna by stating the phrase: **One who worships?** Since worship is the general description of all the actions detailed in the mishna, why is this phrase necessary?
+**GEMARA: What** is added in the mishna by stating the phrase: **One who worships?** Since worship is the general description of all the actions detailed in the mishna, why is this phrase necessary?
 
 
 ###### Sanhedrin 60b:5
@@ -35208,7 +35208,7 @@ Rav Menashe **went** and **asked** the Sages in **the study hall** whether his i
 **מַתְנִי׳** הַנּוֹתֵן מִזַּרְעוֹ לַמּוֹלֶךְ, אֵינוֹ חַיָּיב עַד שֶׁיִּמְסוֹר לַמּוֹלֶךְ וְיַעֲבִיר בָּאֵשׁ. מָסַר לַמּוֹלֶךְ וְלֹא הֶעֱבִיר בָּאֵשׁ, הֶעֱבִיר בָּאֵשׁ וְלֹא מָסַר לַמּוֹלֶךְ – אֵינוֹ חַיָּיב עַד שֶׁיִּמְסוֹר לַמּוֹלֶךְ וְיַעֲבִיר בָּאֵשׁ.
 
 
-**MISHNA:** **One who gives of his offspring to Molekh,** for which one is executed by stoning, **is not liable unless he hands over** his child **to the** priests of **Molekh and passes** the child **through the fire.** If **he handed over** the child **to the** priests of **Molekh but did not pass** him **through the fire,** or if **he passed** him **through the fire but did not hand** him **over to the** priests of **Molekh, he is not liable, unless he hands** the child **over to the** priests of **Molekh and passes** him **through the fire.**
+**MISHNA: One who gives of his offspring to Molekh,** for which one is executed by stoning, **is not liable unless he hands over** his child **to the** priests of **Molekh and passes** the child **through the fire.** If **he handed over** the child **to the** priests of **Molekh but did not pass** him **through the fire,** or if **he passed** him **through the fire but did not hand** him **over to the** priests of **Molekh, he is not liable, unless he hands** the child **over to the** priests of **Molekh and passes** him **through the fire.**
 
 
 ###### Sanhedrin 64a:18
@@ -35486,7 +35486,7 @@ The Gemara answers that it is necessary **for that which is taught** in a *barai
 אָמַר לוֹ רַבִּי יִשְׁמָעֵאל: וַהֲלֹא כְּבָר נֶאֱמַר ״וְנִכְרְתָה״! וְכִי שְׁלֹשָׁה עוֹלָמִים יֵשׁ? אֶלָּא ״וְנִכְרְתָה״ – בָּעוֹלָם הַזֶּה, ״הִכָּרֵת״ – לָעוֹלָם הַבָּא, ״תִּכָּרֵת״ – דִּבְּרָה תוֹרָה כִלְשׁוֹן בְּנֵי אָדָם.
 
 
-**Rabbi Yishmael said to him: But isn’t it already stated** in the previous verse: “He blasphemes the Lord; that soul **shall be excised [*venikhreta*]”** (Numbers 15:30)? **Are there three worlds** in which the sinner is excised? **Rather,** from the term in the verse **“*venikhreta*”** it is derived that the sinner is excised **in this world,** from the term **“*hikkaret*”** it is derived that the sinner is excised **in the World-to-Come,** and nothing is derived from the doubled verb “*hikkaret **tikkaret*****,”** as **the Torah spoke in the language of people.**
+**Rabbi Yishmael said to him: But isn’t it already stated** in the previous verse: “He blasphemes the Lord; that soul **shall be excised [*venikhreta*]”** (Numbers 15:30)? **Are there three worlds** in which the sinner is excised? **Rather,** from the term in the verse **“*venikhreta*”** it is derived that the sinner is excised **in this world,** from the term **“*hikkaret*”** it is derived that the sinner is excised **in the World-to-Come,** and nothing is derived from the doubled verb “*hikkaret **tikkaret***,” as **the Torah spoke in the language of people.**
 
 
 
@@ -35511,7 +35511,7 @@ The Gemara answers that it is necessary **for that which is taught** in a *barai
 **גְּמָ׳** מַאי שְׁנָא הָכָא דְּקָתָנֵי בַּעַל אוֹב וְיִדְּעוֹנִי, וּמַאי שְׁנָא גַּבֵּי כָּרֵיתוֹת דְּקָתָנֵי בַּעַל אוֹב וְשַׁיְּירֵיהּ לְיִדְּעוֹנִי?
 
 
-**GEMARA:** **What is different here, that** the mishna **teaches** the *halakhot* of both **a necromancer and a sorcerer, and what is different in** tractate ***Karetot*** (2a), **that** the mishna **teaches** the *halakha* of **a necromancer but leaves out** the *halakha* of **a sorcerer?**
+**GEMARA: What is different here, that** the mishna **teaches** the *halakhot* of both **a necromancer and a sorcerer, and what is different in** tractate ***Karetot*** (2a), **that** the mishna **teaches** the *halakha* of **a necromancer but leaves out** the *halakha* of **a sorcerer?**
 
 
 ###### Sanhedrin 65a:3
@@ -36023,7 +36023,7 @@ The term is also referring to one who says to a collector of charity: **Do not**
 **גְּמָ׳** מִכְּלָל דְּאִיכָּא מִידֵּי דְּחִילּוּל שַׁבָּת הָוֵי, וְאֵין חַיָּיבִין לֹא עַל שִׁגְגָתוֹ חַטָּאת וְלֹא עַל זְדוֹנוֹ כָּרֵת.
 
 
-**GEMARA:** **By inference, there is** another **matter that is a desecration of Shabbat,** and it is prohibited by the Torah, **but for its unwitting** performance **one is not obligated** to bring **a sin-offering, nor** does one receive ***karet* for its intentional** performance. Otherwise, the statement in the mishna that one is liable for desecrating Shabbat for performing an act for which one receives *karet* or is obligated to bring a sin-offering would have been superfluous.
+**GEMARA: By inference, there is** another **matter that is a desecration of Shabbat,** and it is prohibited by the Torah, **but for its unwitting** performance **one is not obligated** to bring **a sin-offering, nor** does one receive ***karet* for its intentional** performance. Otherwise, the statement in the mishna that one is liable for desecrating Shabbat for performing an act for which one receives *karet* or is obligated to bring a sin-offering would have been superfluous.
 
 
 ###### Sanhedrin 66a:5
@@ -36045,7 +36045,7 @@ The Gemara asks: **What is** the labor activity that desecrates Shabbat but whos
 **מַתְנִי׳** הַמְקַלֵּל אָבִיו וְאִמּוֹ אֵינוֹ חַיָּיב עַד שֶׁיְּקַלְּלֵם בַּשֵּׁם. קִלְּלָם בְּכִנּוּי, רַבִּי מֵאִיר מְחַיֵּיב וַחֲכָמִים פּוֹטְרִין.
 
 
-**MISHNA:** **One who curses his father or his mother is not liable** to be executed by stoning **unless he curses them with the name** of God. If **he cursed them with an appellation** of the name of God, **Rabbi Meir deems** him **liable, and the Rabbis deem** him **exempt.**
+**MISHNA: One who curses his father or his mother is not liable** to be executed by stoning **unless he curses them with the name** of God. If **he cursed them with an appellation** of the name of God, **Rabbi Meir deems** him **liable, and the Rabbis deem** him **exempt.**
 
 
 ###### Sanhedrin 66a:7
@@ -36056,7 +36056,7 @@ The Gemara asks: **What is** the labor activity that desecrates Shabbat but whos
 **גְּמָ׳** מַאן חֲכָמִים? רַבִּי מְנַחֵם בְּרַבִּי יוֹסֵי הוּא. דְּתַנְיָא: רַבִּי מְנַחֵם בְּרַבִּי יוֹסֵי אוֹמֵר, ״בְּנׇקְבוֹ שֵׁם יוּמָת״ – מָה תַּלְמוּד לוֹמַר ״שֵׁם״? לִימֵּד עַל מְקַלֵּל אָבִיו וְאִמּוֹ שֶׁאֵינוֹ חַיָּיב עַד שֶׁיְּקַלְּלֵם בַּשֵּׁם.
 
 
-**GEMARA:** **Who are the Rabbis** mentioned here? **It is Rabbi Menaḥem, son of Rabbi Yosei. As it is taught** in a *baraita* that **Rabbi Menaḥem, son of Rabbi Yosei, says:** The verse states: “And he who blasphemes the name of the Lord shall be put to death; all the congregation shall stone him; the convert as well as the homeborn, **when he blasphemes the name he shall be put to death”** (Leviticus 24:16). **Why** must **the verse state “the name”** a second time, which appears to be a superfluous repetition? This term **taught concerning** one who transgresses other prohibitions of cursing, e.g., **one who curses his father or his mother, that he is not liable** to be executed by stoning **unless he curses them with the name** of God. If he merely uses an appellation, he is exempt.
+**GEMARA: Who are the Rabbis** mentioned here? **It is Rabbi Menaḥem, son of Rabbi Yosei. As it is taught** in a *baraita* that **Rabbi Menaḥem, son of Rabbi Yosei, says:** The verse states: “And he who blasphemes the name of the Lord shall be put to death; all the congregation shall stone him; the convert as well as the homeborn, **when he blasphemes the name he shall be put to death”** (Leviticus 24:16). **Why** must **the verse state “the name”** a second time, which appears to be a superfluous repetition? This term **taught concerning** one who transgresses other prohibitions of cursing, e.g., **one who curses his father or his mother, that he is not liable** to be executed by stoning **unless he curses them with the name** of God. If he merely uses an appellation, he is exempt.
 
 
 ###### Sanhedrin 66a:8
@@ -36301,7 +36301,7 @@ The Gemara answers: **If so,** if it is prohibited to curse God but not judges, 
 **מַתְנִי׳** הַבָּא עַל נַעֲרָה הַמְאוֹרָסָה אֵינוֹ חַיָּיב, עַד שֶׁתְּהֵא נַעֲרָה, בְּתוּלָה, מְאוֹרָסָה, וְהִיא בְּבֵית אָבִיהָ. בָּאוּ עָלֶיהָ שְׁנַיִם, הָרִאשׁוֹן בִּסְקִילָה וְהַשֵּׁנִי בְּחֶנֶק.
 
 
-**MISHNA:** **One who engages in intercourse with a betrothed young woman is not liable** to be executed by stoning **unless she is a young woman,** i.e., neither a minor nor an adult; **a virgin; betrothed** but not yet married; **and she** lives **in her father’s home,** having yet to move in with her husband. If **two** men **engaged in intercourse with her, the first** is liable to be executed **by stoning, and the second** is liable to be executed **by strangulation.** The second man is executed in this manner in accordance with the *halakha* of one who engages in intercourse with a married or non-virgin betrothed woman, as she was no longer a virgin when he engaged in intercourse with her.
+**MISHNA: One who engages in intercourse with a betrothed young woman is not liable** to be executed by stoning **unless she is a young woman,** i.e., neither a minor nor an adult; **a virgin; betrothed** but not yet married; **and she** lives **in her father’s home,** having yet to move in with her husband. If **two** men **engaged in intercourse with her, the first** is liable to be executed **by stoning, and the second** is liable to be executed **by strangulation.** The second man is executed in this manner in accordance with the *halakha* of one who engages in intercourse with a married or non-virgin betrothed woman, as she was no longer a virgin when he engaged in intercourse with her.
 
 
 ###### Sanhedrin 66b:3
@@ -36312,7 +36312,7 @@ The Gemara answers: **If so,** if it is prohibited to curse God but not judges, 
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״נַעֲרָה״ – וְלֹא בּוֹגֶרֶת, ״בְּתוּלָה״ – וְלֹא בְּעוּלָה, ״מְאוֹרָסָה״ – וְלֹא נְשׂוּאָה, ״בְּבֵית אָבִיהָ״ – פְּרָט לְשֶׁמָּסַר הָאָב לִשְׁלוּחֵי הַבַּעַל.
 
 
-**GEMARA:** **The Sages taught** with regard to the conditions stated in the mishna: The punishment of stoning applies only if the woman is **a young woman,** a category that applies until she is approximately twelve-and-a-half years of age, **but not a grown woman.** She must be **a virgin but not a non-virgin.** She must be **betrothed but not married.** She must be living **in her father’s home, excluding** a case **where the father transferred** his daughter **to the husband’s agents** to bring her to her husband’s home for the purpose of marriage; in such a case, even though she has not arrived there yet, she is already considered a married woman according to *halakha*.
+**GEMARA: The Sages taught** with regard to the conditions stated in the mishna: The punishment of stoning applies only if the woman is **a young woman,** a category that applies until she is approximately twelve-and-a-half years of age, **but not a grown woman.** She must be **a virgin but not a non-virgin.** She must be **betrothed but not married.** She must be living **in her father’s home, excluding** a case **where the father transferred** his daughter **to the husband’s agents** to bring her to her husband’s home for the purpose of marriage; in such a case, even though she has not arrived there yet, she is already considered a married woman according to *halakha*.
 
 
 ###### Sanhedrin 66b:4
@@ -37672,7 +37672,7 @@ The reason is **that all are found** frequently **with her in sin,** and in the 
 **מַתְנִי׳** מֵאֵימָתַי חַיָּיב? מִשֶּׁיֹּאכַל תַּרְטֵימָר בָּשָׂר, וְיִשְׁתֶּה חֲצִי לוֹג יַיִן הָאִיטַלְקִי. רַבִּי יוֹסֵי אוֹמֵר: מָנֶה בָּשָׂר, וְלוֹג יַיִן.
 
 
-**MISHNA:** **From when** is a stubborn and rebellious son **liable? From when he eats a *tarteimar* of meat and drinks a half-*log* of Italian wine. Rabbi Yosei says:** From when he eats **a *maneh* of meat and** drinks **a *log* of wine.**
+**MISHNA: From when** is a stubborn and rebellious son **liable? From when he eats a *tarteimar* of meat and drinks a half-*log* of Italian wine. Rabbi Yosei says:** From when he eats **a *maneh* of meat and** drinks **a *log* of wine.**
 
 
 ###### Sanhedrin 70a:3
@@ -37705,7 +37705,7 @@ The mishna summarizes: If **he ate an item that** involves performing **a mitzva
 **גְּמָ׳** אָמַר רַבִּי זֵירָא: תַּרְטֵימָר זֶה אֵינִי יוֹדֵעַ מַהוּ, אֶלָּא מִתּוֹךְ שֶׁכָּפַל רַבִּי יוֹסֵי בְּיַיִן, נִמְצָא כּוֹפֵל אַף בַּבָּשָׂר, וְנִמְצָא תַּרְטֵימָר חֲצִי מָנֶה.
 
 
-**GEMARA:** **Rabbi Zeira says:** Concerning **this *tarteimar*** that is mentioned in the mishna, **I do not know what** its measure **is. But since Rabbi Yosei** is found to have **doubled** the measure **of the wine,** as the unattributed opinion in the mishna speaks of a half-*log* whereas Rabbi Yosei requires a *log*, he presumably **is found** to have **doubled** the measure of **the meat as well.** Therefore, it **turns out** that **a *tarteimar*** is equivalent to **one-half of a *maneh*.**
+**GEMARA: Rabbi Zeira says:** Concerning **this *tarteimar*** that is mentioned in the mishna, **I do not know what** its measure **is. But since Rabbi Yosei** is found to have **doubled** the measure **of the wine,** as the unattributed opinion in the mishna speaks of a half-*log* whereas Rabbi Yosei requires a *log*, he presumably **is found** to have **doubled** the measure of **the meat as well.** Therefore, it **turns out** that **a *tarteimar*** is equivalent to **one-half of a *maneh*.**
 
 
 ###### Sanhedrin 70a:6
@@ -38316,7 +38316,7 @@ The Gemara asks: **What is the reason** for the statement **of Rabbi Elazar, son
 **מַתְנִי׳** הָיָה אֶחָד מֵהֶם גִּידֵּם, אוֹ חִיגֵּר, אוֹ אִלֵּם, אוֹ סוֹמֵא, אוֹ חֵרֵשׁ – אֵינוֹ נַעֲשֶׂה בֵּן סוֹרֵר וּמוֹרֶה, שֶׁנֶּאֱמַר: ״וְתָפְשׂוּ בוֹ אָבִיו וְאִמּוֹ״ – וְלֹא גִּדְמִין, ״וְהוֹצִיאוּ אֹתוֹ״ – וְלֹא חִגְּרִין, ״וְאָמְרוּ״ – וְלֹא אִלְּמִין, ״בְּנֵנוּ זֶה״ – וְלֹא סוֹמִין, ״אֵינֶנּוּ שֹׁמֵעַ בְּקֹלֵנוּ״ – וְלֹא חֵרְשִׁין.
 
 
-**MISHNA:** **If one of** the parents **was without hands, or lame, or mute, or blind, or deaf,** their son **does not become a stubborn and rebellious son, as it is stated:** “Then shall his father and his mother lay hold of him, and bring him out to the elders of his city and to the gate of his place. And they shall say to the elders of his city: This son of ours is stubborn and rebellious; he will not obey our voices; he is a glutton and a drunkard” (Deuteronomy 21:19–20). The Sages derive: **“Then shall his father and his mother lay hold of him,” but not** people **without hands,** who cannot do this. **“And bring him out,” but not lame people,** who cannot walk. **“And they shall say,” but not mutes. “This son of ours,” but not blind people,** who cannot point to their son and say “this.” **“He will not obey our voices,” but not deaf people,** who cannot hear whether or not he declined to obey them.
+**MISHNA: If one of** the parents **was without hands, or lame, or mute, or blind, or deaf,** their son **does not become a stubborn and rebellious son, as it is stated:** “Then shall his father and his mother lay hold of him, and bring him out to the elders of his city and to the gate of his place. And they shall say to the elders of his city: This son of ours is stubborn and rebellious; he will not obey our voices; he is a glutton and a drunkard” (Deuteronomy 21:19–20). The Sages derive: **“Then shall his father and his mother lay hold of him,” but not** people **without hands,** who cannot do this. **“And bring him out,” but not lame people,** who cannot walk. **“And they shall say,” but not mutes. “This son of ours,” but not blind people,** who cannot point to their son and say “this.” **“He will not obey our voices,” but not deaf people,** who cannot hear whether or not he declined to obey them.
 
 
 ###### Sanhedrin 71a:22
@@ -38407,7 +38407,7 @@ The mishna teaches: If **he sins again, he is judged by** a court of **twenty-th
 **גְּמָ׳** אָמַר רַבִּי חֲנִינָא: בֶּן נֹחַ שֶׁבֵּירַךְ אֶת הַשֵּׁם וְאַחַר כָּךְ נִתְגַּיֵּיר – פָּטוּר, הוֹאִיל וְנִשְׁתַּנָּה דִּינוֹ, נִשְׁתַּנֵּית מִיתָתוֹ.
 
 
-**GEMARA:** **Rabbi Ḥanina says:** If **a descendant of Noah blessed,** i.e., cursed, **the name** of God, **and afterward he converted** to Judaism, he is **exempt** from punishment, **since his trial** procedure **changed, and the death** penalty to which **he** is subject also **changed.** A descendant of Noah is tried by a single judge, and he can be sentenced to death on the basis of the testimony of a single witness even without having been forewarned; whereas a Jew is tried by a court of twenty-three and can be executed only on the basis of the testimony of two witnesses, and this only after having been forewarned. A descendant of Noah is killed by the sword for this transgression, whereas a Jew is killed by stoning.
+**GEMARA: Rabbi Ḥanina says:** If **a descendant of Noah blessed,** i.e., cursed, **the name** of God, **and afterward he converted** to Judaism, he is **exempt** from punishment, **since his trial** procedure **changed, and the death** penalty to which **he** is subject also **changed.** A descendant of Noah is tried by a single judge, and he can be sentenced to death on the basis of the testimony of a single witness even without having been forewarned; whereas a Jew is tried by a court of twenty-three and can be executed only on the basis of the testimony of two witnesses, and this only after having been forewarned. A descendant of Noah is killed by the sword for this transgression, whereas a Jew is killed by stoning.
 
 
 ###### Sanhedrin 71b:7
@@ -38561,7 +38561,7 @@ The Gemara suggests: **Shall we say** that the following *baraita* **supports** 
 **מַתְנִי׳** בֵּן סוֹרֵר וּמוֹרֶה נִידּוֹן עַל שֵׁם סוֹפוֹ. יָמוּת זַכַּאי וְאַל יָמוּת חַיָּיב, שֶׁמִּיתָתָן שֶׁל רְשָׁעִים – הֲנָאָה לָהֶן וַהֲנָאָה לָעוֹלָם. לַצַּדִּיקִים – רַע לָהֶן וְרַע לָעוֹלָם.
 
 
-**MISHNA:** **A stubborn and rebellious son is sentenced** to death not because of the severity of the transgression that he already committed but **on account of his ultimate end,** because a boy of his nature will grow up to lead an immoral life, and it is better that **he should die** while he is still **innocent,** before causing excessive harm, **and not die** after he becomes **guilty.** This is **because the death of the wicked is beneficial to them,** because they can no longer sin, **and** it is also **beneficial to the world,** which is now rid of those who do it harm. Conversely, the death **of the righteous is detrimental to them,** as they can no longer engage in the performance of mitzvot, **and** it is also **detrimental to the world,** as the righteous are now absent from it.
+**MISHNA: A stubborn and rebellious son is sentenced** to death not because of the severity of the transgression that he already committed but **on account of his ultimate end,** because a boy of his nature will grow up to lead an immoral life, and it is better that **he should die** while he is still **innocent,** before causing excessive harm, **and not die** after he becomes **guilty.** This is **because the death of the wicked is beneficial to them,** because they can no longer sin, **and** it is also **beneficial to the world,** which is now rid of those who do it harm. Conversely, the death **of the righteous is detrimental to them,** as they can no longer engage in the performance of mitzvot, **and** it is also **detrimental to the world,** as the righteous are now absent from it.
 
 
 ###### Sanhedrin 71b:21
@@ -38597,7 +38597,7 @@ The **dispersal of the wicked,** so that they are not found in close proximity t
 **גְּמָ׳** תַּנְיָא, רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר: וְכִי מִפְּנֵי שֶׁאָכַל זֶה תַּרְטֵימָר בָּשָׂר וְשָׁתָה חֲצִי לוֹג יַיִן הָאִיטַלְקִי אָמְרָה תּוֹרָה יֵצֵא לְבֵית דִּין לִיסָּקֵל? אֶלָּא הִגִּיעָה תּוֹרָה לְסוֹף דַּעְתּוֹ שֶׁל בֵּן סוֹרֵר וּמוֹרֶה, שֶׁסּוֹף מְגַמֵּר נִכְסֵי אָבִיו וּמְבַקֵּשׁ לִמּוּדוֹ וְאֵינוֹ מוֹצֵא, וְיוֹצֵא לְפָרָשַׁת דְּרָכִים וּמְלַסְטֵם אֶת הַבְּרִיּוֹת.
 
 
-**GEMARA:** **It is taught** in a *baraita* that further elaborates upon the words of the mishna: **Rabbi Yosei HaGelili says:** Is it simply **due to** the fact **that** the boy **ate a *tarteimar* of meat and drank a half-*log* of Italian wine** that **the Torah states** that **he shall be taken out to court to be stoned? Rather, the Torah penetrated the ultimate mind-set of the stubborn and rebellious son** and the inevitable results of his actions, and it is understood **that** he will continue on this path, and **in the end he will squander his father’s property, and** then, **seeking** the pleasures **to which he had become accustomed but not finding** them, **he will go out to the crossroads and rob people.**
+**GEMARA: It is taught** in a *baraita* that further elaborates upon the words of the mishna: **Rabbi Yosei HaGelili says:** Is it simply **due to** the fact **that** the boy **ate a *tarteimar* of meat and drank a half-*log* of Italian wine** that **the Torah states** that **he shall be taken out to court to be stoned? Rather, the Torah penetrated the ultimate mind-set of the stubborn and rebellious son** and the inevitable results of his actions, and it is understood **that** he will continue on this path, and **in the end he will squander his father’s property, and** then, **seeking** the pleasures **to which he had become accustomed but not finding** them, **he will go out to the crossroads and rob people.**
 
 
 ###### Sanhedrin 72a:2
@@ -38619,7 +38619,7 @@ The **dispersal of the wicked,** so that they are not found in close proximity t
 **מַתְנִי׳** הַבָּא בַּמַּחְתֶּרֶת נִידּוֹן עַל שֵׁם סוֹפוֹ. הָיָה בָּא בַּמַּחְתֶּרֶת וְשָׁבַר אֶת הֶחָבִית, אִם יֵשׁ לוֹ דָּמִים – חַיָּיב, אִם אֵין לוֹ דָּמִים – פָּטוּר.
 
 
-**MISHNA:** **A burglar** who is found breaking into a house may be killed by the owner of the house with impunity (see Exodus 22:1). He too is **sentenced on account of his ultimate end,** as it is presumed that if the owner of the house would resist the burglar, the burglar would kill the owner of the house. If the burglar **was breaking into** a house, **and** in the course of doing so **he broke a barrel, if there is blood**-guiltiness **for** killing **him,** i.e., if the homeowner would be liable for killing him, the burglar is **liable** to pay for the value of the barrel. An example of this is if a father broke into his son’s house, in which case it is presumed that even if the son resists his father, his father would never kill him, and therefore the son may not kill his father, and if he does so he is liable. **If there is no blood**-guiltiness **for** killing **him,** i.e., if the homeowner would be exempt from punishment for killing him, the burglar is **exempt** from paying for the barrel.
+**MISHNA: A burglar** who is found breaking into a house may be killed by the owner of the house with impunity (see Exodus 22:1). He too is **sentenced on account of his ultimate end,** as it is presumed that if the owner of the house would resist the burglar, the burglar would kill the owner of the house. If the burglar **was breaking into** a house, **and** in the course of doing so **he broke a barrel, if there is blood**-guiltiness **for** killing **him,** i.e., if the homeowner would be liable for killing him, the burglar is **liable** to pay for the value of the barrel. An example of this is if a father broke into his son’s house, in which case it is presumed that even if the son resists his father, his father would never kill him, and therefore the son may not kill his father, and if he does so he is liable. **If there is no blood**-guiltiness **for** killing **him,** i.e., if the homeowner would be exempt from punishment for killing him, the burglar is **exempt** from paying for the barrel.
 
 
 ###### Sanhedrin 72a:4
@@ -38630,7 +38630,7 @@ The **dispersal of the wicked,** so that they are not found in close proximity t
 **גְּמָ׳** אָמַר רָבָא: מַאי טַעְמָא דְּמַחְתֶּרֶת? חֲזָקָה אֵין אָדָם מַעֲמִיד עַצְמוֹ עַל מָמוֹנוֹ, וְהַאי מֵימָר אָמַר: אִי אָזֵילְנָא, קָאֵי לְאַפַּאי וְלָא שָׁבֵיק לִי, וְאִי קָאֵי לְאַפַּאי – קָטֵילְנָא לֵיהּ. וְהַתּוֹרָה אָמְרָה: אִם בָּא לְהוֹרְגְּךָ – הַשְׁכֵּם לְהוֹרְגוֹ.
 
 
-**GEMARA:** **Rava says: What is the reason for** this *halakha* concerning **a burglar** who breaks into a house? He explains: There is **a presumption** that **a person does not restrain himself** when faced **with** losing **his money, and** therefore **this** burglar **must have said** to himself: **If I go** in and the owner sees me, he will **rise against me and not allow me** to steal from him, **and if he rises against me, I will kill him. And the Torah stated** a principle: **If** someone **comes to kill you, rise and kill him** first.
+**GEMARA: Rava says: What is the reason for** this *halakha* concerning **a burglar** who breaks into a house? He explains: There is **a presumption** that **a person does not restrain himself** when faced **with** losing **his money, and** therefore **this** burglar **must have said** to himself: **If I go** in and the owner sees me, he will **rise against me and not allow me** to steal from him, **and if he rises against me, I will kill him. And the Torah stated** a principle: **If** someone **comes to kill you, rise and kill him** first.
 
 
 ###### Sanhedrin 72a:5
@@ -38999,7 +38999,7 @@ The Gemara rejects this proof: This forewarning is **not necessary** except in a
 **מַתְנִי׳** וְאֵלּוּ הֵן שֶׁמַּצִּילִין אוֹתָן בְּנַפְשָׁן: הָרוֹדֵף אַחַר חֲבֵירוֹ לְהׇרְגוֹ, וְאַחַר הַזָּכָר, וְאַחַר הַנַּעֲרָה הַמְאוֹרָסָה. אֲבָל הָרוֹדֵף אַחַר בְּהֵמָה, וְהַמְחַלֵּל אֶת הַשַּׁבָּת, וְעוֹבֵד עֲבוֹדָה זָרָה – אֵין מַצִּילִין אוֹתָן בְּנַפְשָׁן.
 
 
-**MISHNA:** **And these are the ones who are saved** from transgressing even **at** the cost of **their lives;** that is to say, these people may be killed so that they do not perform a transgression: **One who pursues another to kill him, or** pursues **a male** to sodomize him, **or** pursues **a betrothed young woman** to rape her. **But** with regard to **one who pursues an animal** to sodomize it, **or one who** seeks to **desecrate Shabbat, or** one who is going to **engage in idol worship,** they **are not saved at** the cost of **their lives.** Rather, they are forewarned not to transgress, and if they proceed to transgress after having been forewarned, they are brought to trial, and if they are found guilty, they are executed.
+**MISHNA: And these are the ones who are saved** from transgressing even **at** the cost of **their lives;** that is to say, these people may be killed so that they do not perform a transgression: **One who pursues another to kill him, or** pursues **a male** to sodomize him, **or** pursues **a betrothed young woman** to rape her. **But** with regard to **one who pursues an animal** to sodomize it, **or one who** seeks to **desecrate Shabbat, or** one who is going to **engage in idol worship,** they **are not saved at** the cost of **their lives.** Rather, they are forewarned not to transgress, and if they proceed to transgress after having been forewarned, they are brought to trial, and if they are found guilty, they are executed.
 
 
 ###### Sanhedrin 73a:2
@@ -39010,7 +39010,7 @@ The Gemara rejects this proof: This forewarning is **not necessary** except in a
 **גְּמָ׳** תָּנוּ רַבָּנַן: מִנַּיִין לְרוֹדֵף אַחַר חֲבֵירוֹ לְהׇרְגוֹ שֶׁנִּיתָּן לְהַצִּילוֹ בְּנַפְשׁוֹ? תַּלְמוּד לוֹמַר: ״לֹא תַעֲמֹד עַל דַּם רֵעֶךָ״. וְהָא לְהָכִי הוּא דַּאֲתָא? הַאי מִיבְּעֵי לֵיהּ לְכִדְתַנְיָא: מִנַּיִין לָרוֹאֶה אֶת חֲבֵירוֹ שֶׁהוּא טוֹבֵעַ בַּנָּהָר, אוֹ חַיָּה גּוֹרַרְתּוֹ, אוֹ לִסְטִין בָּאִין עָלָיו, שֶׁהוּא חַיָּיב לְהַצִּילוֹ? תַּלְמוּד לוֹמַר: ״לֹא תַעֲמֹד עַל דַּם רֵעֶךָ״. אִין, הָכִי נָמֵי.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **From where** is it derived **that with regard to one who pursues another** in order **to kill him,** the pursued party **may be saved at** the cost of the pursuer’s **life? The verse states: “You shall not stand idly by the blood of another”** (Leviticus 19:16); rather, you must save him from death. The Gemara asks: **But does this** verse really **come to** teach us **this? This** verse **is required for that which is taught** in a *baraita*: **From where** is it derived **that one who sees another drowning in a river, or being dragged away by** a wild **animal, or being attacked by bandits [*listin*], is obligated to save him? The Torah states: “You shall not stand idly by the blood of another.”** The Gemara answers: **Yes,** it **is indeed so** that this verse relates to the obligation to save one whose life is in danger.
+**GEMARA: The Sages taught** in a *baraita*: **From where** is it derived **that with regard to one who pursues another** in order **to kill him,** the pursued party **may be saved at** the cost of the pursuer’s **life? The verse states: “You shall not stand idly by the blood of another”** (Leviticus 19:16); rather, you must save him from death. The Gemara asks: **But does this** verse really **come to** teach us **this? This** verse **is required for that which is taught** in a *baraita*: **From where** is it derived **that one who sees another drowning in a river, or being dragged away by** a wild **animal, or being attacked by bandits [*listin*], is obligated to save him? The Torah states: “You shall not stand idly by the blood of another.”** The Gemara answers: **Yes,** it **is indeed so** that this verse relates to the obligation to save one whose life is in danger.
 
 
 ###### Sanhedrin 73a:3
@@ -39756,7 +39756,7 @@ The Gemara asks: **But** if the woman was unmarried, **let** the man **marry her
 מַתְנִי׳ **וְאֵלּוּ הֵן הַנִּשְׂרָפִין**: הַבָּא עַל אִשָּׁה וּבִתָּהּ, וּבַת כֹּהֵן שֶׁזִּנְּתָה.
 
 
-**MISHNA:** **And these are** the transgressors **who are burned** in the implementation of the court-imposed death penalty: **One who engaged in intercourse with a woman and her daughter, and** one who is **the daughter of a priest** and **who committed adultery.**
+**MISHNA: And these are** the transgressors **who are burned** in the implementation of the court-imposed death penalty: **One who engaged in intercourse with a woman and her daughter, and** one who is **the daughter of a priest** and **who committed adultery.**
 
 
 ###### Sanhedrin 75a:8
@@ -40502,7 +40502,7 @@ The Gemara asks: **What** is the difference **between them?** Clearly Rabbi Akiv
 **מַתְנִי׳** וְאֵלּוּ הַנֶּהֱרָגִין: הָרוֹצֵחַ, וְאַנְשֵׁי עִיר הַנִּדַּחַת.
 
 
-**MISHNA:** **And these are** the transgressors **who are killed** by decapitation in the implementation of the court-imposed death penalty: **The murderer; and the residents of an idolatrous city,** all of whom engaged in idol worship.
+**MISHNA: And these are** the transgressors **who are killed** by decapitation in the implementation of the court-imposed death penalty: **The murderer; and the residents of an idolatrous city,** all of whom engaged in idol worship.
 
 
 ###### Sanhedrin 76b:10
@@ -40513,7 +40513,7 @@ The Gemara asks: **What** is the difference **between them?** Clearly Rabbi Akiv
 רוֹצֵחַ שֶׁהִכָּה אֵת רֵעֵהוּ בְּאֶבֶן אוֹ בְּבַרְזֶל, וְכָבַשׁ עָלָיו לְתוֹךְ הַמַּיִם אוֹ לְתוֹךְ הָאוּר, וְאֵינוֹ יָכוֹל לַעֲלוֹת מִשָּׁם וָמֵת – חַיָּיב.
 
 
-The mishna elaborates: In the case of **a murderer who struck another with a stone or with iron, or held him in the water or in the fire, and** the victim **could not extricate himself from there and he died,**the murderer is **liable** to be executed.
+The mishna elaborates: In the case of **a murderer who struck another with a stone or with iron, or held him in the water or in the fire, and** the victim **could not extricate himself from there and he died,** the murderer is **liable** to be executed.
 
 
 ###### Sanhedrin 76b:11
@@ -41072,7 +41072,7 @@ The Gemara asks: **Why do I also** need **this** ruling? **This** case of sodomy
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֶת זוֹ דָּרַשׁ רַבִּי נְחֶמְיָה, ״אִם יָקוּם וְהִתְהַלֵּךְ בַּחוּץ
 
 
-**GEMARA:** **The Sages taught: Rabbi Neḥemya interpreted this** verse in arriving at his ruling. It is written: **“If he rises and walks outside**
+**GEMARA: The Sages taught: Rabbi Neḥemya interpreted this** verse in arriving at his ruling. It is written: **“If he rises and walks outside**
 
 
 
@@ -41739,7 +41739,7 @@ When this narrative was heard, **Shmuel said to Rav Yehuda: Long-toothed one:**
 **מַתְנִי׳** מִי שֶׁנִּתְחַיֵּיב בִּשְׁתֵּי מִיתוֹת בֵּית דִּין – נִידּוֹן בַּחֲמוּרָה. עָבַר עֲבֵירָה שֶׁנִּתְחַיֵּיב שְׁתֵּי מִיתוֹת – נִידּוֹן בַּחֲמוּרָה. רַבִּי יוֹסֵי אוֹמֵר: נִידּוֹן בַּזִּיקָּה הָרִאשׁוֹנָה שֶׁבָּאָה עָלָיו.
 
 
-**MISHNA:** **One who is liable** to be executed **with two** different **court**-imposed **death** penalties, as he violated two different capital transgressions, **is sentenced to the** more **severe** form of execution. If one **violated** one **transgression** for **which he is liable** to receive **two death** penalties, e.g., if one engaged in intercourse with his mother-in-law, who is also a married woman, **he is sentenced to the** more **severe** form of execution. **Rabbi Yosei says: He is sentenced** to the form of execution that he is liable to receive due **to the first relationship that came upon him,** i.e., if she was his mother-in-law before she was married, he is executed by burning; if she was married before she was his mother-in-law, he is punished by strangulation.
+**MISHNA: One who is liable** to be executed **with two** different **court**-imposed **death** penalties, as he violated two different capital transgressions, **is sentenced to the** more **severe** form of execution. If one **violated** one **transgression** for **which he is liable** to receive **two death** penalties, e.g., if one engaged in intercourse with his mother-in-law, who is also a married woman, **he is sentenced to the** more **severe** form of execution. **Rabbi Yosei says: He is sentenced** to the form of execution that he is liable to receive due **to the first relationship that came upon him,** i.e., if she was his mother-in-law before she was married, he is executed by burning; if she was married before she was his mother-in-law, he is punished by strangulation.
 
 
 ###### Sanhedrin 81a:3
@@ -41896,7 +41896,7 @@ Rava **said to him: Adda my son,** will **you kill him with two death penalties?
 **מַתְנִי׳** מִי שֶׁלָּקָה וְשָׁנָה, בֵּית דִּין מַכְנִיסִין אוֹתוֹ לַכִּיפָּה, וּמַאֲכִילִין אוֹתוֹ שְׂעוֹרִין עַד שֶׁכְּרֵיסוֹ מִתְבַּקַּעַת.
 
 
-**MISHNA:** **One who was flogged** for violating a prohibition **and** then **repeated** the violation and was flogged again assumes the status of a forewarned transgressor. The **court places him into the vaulted chamber [*lakippa*] and feeds him barley** bread **until his belly ruptures** due to the low-quality food, and he dies.
+**MISHNA: One who was flogged** for violating a prohibition **and** then **repeated** the violation and was flogged again assumes the status of a forewarned transgressor. The **court places him into the vaulted chamber [*lakippa*] and feeds him barley** bread **until his belly ruptures** due to the low-quality food, and he dies.
 
 
 ###### Sanhedrin 81b:3
@@ -41907,7 +41907,7 @@ Rava **said to him: Adda my son,** will **you kill him with two death penalties?
 **גְּמָ׳** מִשּׁוּם דְּלָקָה וְשָׁנָה, בֵּית דִּין כּוֹנְסִין אוֹתוֹ לַכִּיפָּה? אָמַר רַבִּי יִרְמְיָה אָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: הָכָא בְּמַלְקִיּוֹת שֶׁל כָּרֵיתוֹת עָסְקִינַן, דְּגַבְרָא בַּר קְטָלָא הוּא, וְקָרוֹבֵי הוּא דְּלָא מְיקָרַב קְטָלֵיהּ. וְכֵיוָן דְּקָא מְוַותַּר לַהּ לְנַפְשֵׁיהּ, מְקָרְבִינַן לֵיהּ לִקְטָלֵיהּ עִילָּוֵיהּ.
 
 
-**GEMARA:** **Due to** the fact **that he was flogged and repeated** the violation does the **court place him into the vaulted chamber** for the duration of his life and advance his death? **Rabbi Yirmeya says** that **Rabbi Shimon ben Lakish says: Here, we are dealing with lashes** administered for violations of prohibitions punishable **by excision from the World-to-Come [*karet*]. As** when one violates such a prohibition, **the man is** essentially **liable to** be punished with **death** at the hand of Heaven, **but his death is not advanced** by the court, as it is administered by the heavenly court. **And** in this case, **since he surrenders his life** through his repeated transgressions, **we advance his execution upon him** by placing him in the vaulted chamber.
+**GEMARA: Due to** the fact **that he was flogged and repeated** the violation does the **court place him into the vaulted chamber** for the duration of his life and advance his death? **Rabbi Yirmeya says** that **Rabbi Shimon ben Lakish says: Here, we are dealing with lashes** administered for violations of prohibitions punishable **by excision from the World-to-Come [*karet*]. As** when one violates such a prohibition, **the man is** essentially **liable to** be punished with **death** at the hand of Heaven, **but his death is not advanced** by the court, as it is administered by the heavenly court. **And** in this case, **since he surrenders his life** through his repeated transgressions, **we advance his execution upon him** by placing him in the vaulted chamber.
 
 
 ###### Sanhedrin 81b:4
@@ -43066,7 +43066,7 @@ The Gemara answers: These are **two *tanna’im* and** they disagree **with rega
 מַתְנִי׳ **אֵלּוּ הֵן הַנֶּחְנָקִין** – הַמַּכֶּה אָבִיו וְאִמּוֹ, וְגוֹנֵב נֶפֶשׁ מִיִּשְׂרָאֵל, וְזָקֵן מַמְרֵא עַל פִּי בֵּית דִּין, וּנְבִיא הַשֶּׁקֶר, וְהַמִּתְנַבֵּא בְּשֵׁם עֲבוֹדָה זָרָה, וְהַבָּא עַל אֵשֶׁת אִישׁ, וְזוֹמְמֵי בַּת כֹּהֵן וּבוֹעֲלָהּ.
 
 
-**MISHNA:** **These are** the transgressors **who are strangled** in the implementation of the court-imposed death penalty: **One who strikes his father or his mother, and one who abducts a Jewish person, and a rebellious elder according to** the **court, and a false prophet, and one who prophesies in the name of idol worship, and one who engages in intercourse with a married woman, and conspiring** witnesses who testify that **the daughter of a priest** committed adultery, even though were she guilty, she would be executed by burning. **And her paramour** is also executed via strangulation as in any case where a man engages in intercourse with a married woman.
+**MISHNA: These are** the transgressors **who are strangled** in the implementation of the court-imposed death penalty: **One who strikes his father or his mother, and one who abducts a Jewish person, and a rebellious elder according to** the **court, and a false prophet, and one who prophesies in the name of idol worship, and one who engages in intercourse with a married woman, and conspiring** witnesses who testify that **the daughter of a priest** committed adultery, even though were she guilty, she would be executed by burning. **And her paramour** is also executed via strangulation as in any case where a man engages in intercourse with a married woman.
 
 
 ###### Sanhedrin 84b:2
@@ -43501,7 +43501,7 @@ Despite several attempts to cite proof contradicting his opinion, there is no co
 **מַתְנִי׳** הַמַּכֶּה אָבִיו וְאִמּוֹ אֵינוֹ חַיָּיב עַד שֶׁיַּעֲשֶׂה בָּהֶן חַבּוּרָה. זֶה חוֹמֶר בַּמְקַלֵּל מִבַּמַּכֶּה, שֶׁהַמְקַלֵּל לְאַחַר מִיתָה חַיָּיב, וְהַמַּכֶּה לְאַחַר מִיתָה פָּטוּר.
 
 
-**MISHNA:** **One who strikes his father or his mother is not liable** to be executed **unless he wounds** one of **them. This is a stringency with regard to one who curses** his father that is more severe **than** the *halakha* **with regard to one who strikes** his father, **as one who curses** his father or his mother **after** his or her **death is liable, but one who strikes** one of them **after** his or her **death is exempt,** as he did not cause a wound.
+**MISHNA: One who strikes his father or his mother is not liable** to be executed **unless he wounds** one of **them. This is a stringency with regard to one who curses** his father that is more severe **than** the *halakha* **with regard to one who strikes** his father, **as one who curses** his father or his mother **after** his or her **death is liable, but one who strikes** one of them **after** his or her **death is exempt,** as he did not cause a wound.
 
 
 ###### Sanhedrin 85b:4
@@ -43512,7 +43512,7 @@ Despite several attempts to cite proof contradicting his opinion, there is no co
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אָבִיו וְאִמּוֹ קִלֵּל״ – לְאַחַר מִיתָה. שֶׁיָּכוֹל, הוֹאִיל וְחִיֵּיב בַּמַּכֶּה וְחִיֵּיב בַּמְקַלֵּל, מָה מַכֶּה אֵינוֹ חַיָּיב אֶלָּא מֵחַיִּים – אַף הַמְקַלֵּל אֵינוֹ חַיָּיב אֶלָּא מֵחַיִּים.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* that it is written: “For any man who curses his father and his mother shall die; **he has cursed his father and his mother;** his blood shall be upon him” (Leviticus 20:9). This is referring to one who curses his parents even **after** their **death, as** one **might** have thought: **Since one is liable for striking and one is liable for cursing, just as one who strikes is liable only when** his father or mother are **alive, so too, one who curses is liable only when** they are **alive.**
+**GEMARA: The Sages taught** in a *baraita* that it is written: “For any man who curses his father and his mother shall die; **he has cursed his father and his mother;** his blood shall be upon him” (Leviticus 20:9). This is referring to one who curses his parents even **after** their **death, as** one **might** have thought: **Since one is liable for striking and one is liable for cursing, just as one who strikes is liable only when** his father or mother are **alive, so too, one who curses is liable only when** they are **alive.**
 
 
 ###### Sanhedrin 85b:5
@@ -43666,7 +43666,7 @@ The Gemara asks: **If so,** is **that** consistent with that **which is taught w
 **מַתְנִי׳** הַגּוֹנֵב נֶפֶשׁ מִיִּשְׂרָאֵל אֵינוֹ חַיָּיב עַד שֶׁיַּכְנִיסֶנּוּ לִרְשׁוּתוֹ. רַבִּי יְהוּדָה אוֹמֵר: עַד שֶׁיַּכְנִיסֶנּוּ לִרְשׁוּתוֹ וְיִשְׁתַּמֵּשׁ בּוֹ, שֶׁנֶּאֱמַר: ״וְהִתְעַמֵּר בּוֹ וּמְכָרוֹ״. הַגּוֹנֵב אֶת בְּנוֹ, רַבִּי יִשְׁמָעֵאל בְּנוֹ שֶׁל רַבִּי יוֹחָנָן בֶּן בְּרוֹקָה מְחַיֵּיב, וַחֲכָמִים פּוֹטְרִין. גָּנַב מִי שֶׁחֶצְיוֹ עֶבֶד וְחֶצְיוֹ בֶּן חוֹרִין, רַבִּי יְהוּדָה מְחַיֵּיב, וַחֲכָמִים פּוֹטְרִין.
 
 
-**MISHNA:** **One who abducts a Jewish person is not liable** to be executed **unless he brings** the abductee **into his domain. Rabbi Yehuda says:** He is not liable **unless he brings him into his domain and exploits him, as it is stated:** “If a man shall be found abducting a person of his brethren from the children of Israel, **and he exploited him and sold him,** then that abductor shall die” (Deuteronomy 24:7). The phrase “exploited him” indicates using him for labor. With regard to **one who abducts his** own **son** and sells him, **Rabbi Yishmael, son of Rabbi Yoḥanan ben Beroka, deems** him **liable, and the Rabbis deem** him **exempt.** If **one abducted one who is a half-slave half-freeman,** i.e., a Canaanite slave who belonged to two owners and was emancipated by one of them, **Rabbi Yehuda deems** him **liable, and the Rabbis deem** him **exempt.**
+**MISHNA: One who abducts a Jewish person is not liable** to be executed **unless he brings** the abductee **into his domain. Rabbi Yehuda says:** He is not liable **unless he brings him into his domain and exploits him, as it is stated:** “If a man shall be found abducting a person of his brethren from the children of Israel, **and he exploited him and sold him,** then that abductor shall die” (Deuteronomy 24:7). The phrase “exploited him” indicates using him for labor. With regard to **one who abducts his** own **son** and sells him, **Rabbi Yishmael, son of Rabbi Yoḥanan ben Beroka, deems** him **liable, and the Rabbis deem** him **exempt.** If **one abducted one who is a half-slave half-freeman,** i.e., a Canaanite slave who belonged to two owners and was emancipated by one of them, **Rabbi Yehuda deems** him **liable, and the Rabbis deem** him **exempt.**
 
 
 ###### Sanhedrin 85b:19
@@ -44123,7 +44123,7 @@ The Gemara asks: **But still, what** is the purpose **of stating** that *halakha
 **מַתְנִי׳** זָקֵן מַמְרֵא עַל פִּי בֵּית דִּין, שֶׁנֶּאֱמַר: ״כִּי יִפָּלֵא מִמְּךָ דָבָר לַמִּשְׁפָּט״. שְׁלֹשָׁה בָּתֵּי דִינִין הָיוּ שָׁם: אֶחָד יוֹשֵׁב עַל פֶּתַח הַר הַבַּיִת, וְאֶחָד יוֹשֵׁב עַל פֶּתַח הָעֲזָרָה, וְאֶחָד יוֹשֵׁב בְּלִשְׁכַּת הַגָּזִית.
 
 
-**MISHNA:** **A rebellious elder according to** the **court,** who does not observe the ruling of the court, is executed by strangulation, **as it is stated: “If there shall be a matter too hard for you in judgment**…and you shall arise and ascend unto the place that the Lord your God shall choose…and you shall do according to the matter that they shall declare unto you…and the man that shall do so intentionally, not to listen…and that man shall die” (Deuteronomy 17:8–12). **There were three courts there** in Jerusalem. **One convenes at the entrance to the Temple Mount, and one convenes at the entrance to the** Temple **courtyard, and one convenes in the Chamber of Hewn Stone.**
+**MISHNA: A rebellious elder according to** the **court,** who does not observe the ruling of the court, is executed by strangulation, **as it is stated: “If there shall be a matter too hard for you in judgment**…and you shall arise and ascend unto the place that the Lord your God shall choose…and you shall do according to the matter that they shall declare unto you…and the man that shall do so intentionally, not to listen…and that man shall die” (Deuteronomy 17:8–12). **There were three courts there** in Jerusalem. **One convenes at the entrance to the Temple Mount, and one convenes at the entrance to the** Temple **courtyard, and one convenes in the Chamber of Hewn Stone.**
 
 
 ###### Sanhedrin 86b:16
@@ -44178,7 +44178,7 @@ An elder who issues a ruling contrary to the ruling of his colleagues, and his c
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״כִּי יִפָּלֵא מִמְּךָ דָבָר״ –
 
 
-**GEMARA:** **The Sages taught** with regard to that which is stated: “If there shall be a matter too hard for you in judgment, between blood and blood, between plea and plea, and between mark and mark, even matters of controversy within your gates, then you shall arise, and ascend to the place that the Lord your God shall choose” (Deuteronomy 17:8). **“If there shall be a matter too hard [*yippaleh*] for you”;**
+**GEMARA: The Sages taught** with regard to that which is stated: “If there shall be a matter too hard for you in judgment, between blood and blood, between plea and plea, and between mark and mark, even matters of controversy within your gates, then you shall arise, and ascend to the place that the Lord your God shall choose” (Deuteronomy 17:8). **“If there shall be a matter too hard [*yippaleh*] for you”;**
 
 
 
@@ -44927,7 +44927,7 @@ The Gemara asks: If the rebellious elder’s ruling was with regard to one who *
 **גְּמָ׳** אָמַר רַבִּי אֶלְעָזָר אָמַר רַבִּי אוֹשַׁעְיָא: אֵינוֹ חַיָּיב אֶלָּא עַל דָּבָר שֶׁעִיקָּרוֹ מִדִּבְרֵי תוֹרָה וּפֵירוּשׁוֹ מִדִּבְרֵי סוֹפְרִים, וְיֵשׁ בּוֹ לְהוֹסִיף, וְאִם הוֹסִיף גּוֹרֵעַ. וְאֵין לָנוּ אֶלָּא תְּפִילִּין, אַלִּיבָּא דְּרַבִּי יְהוּדָה.
 
 
-**GEMARA:** **Rabbi Elazar says** that **Rabbi Oshaya says: One is liable only for** issuing a ruling with regard to **a matter whose essence,** whose basic obligation, **is from matters of Torah and whose explanation is from** traditional **rabbinic interpretations** of the Torah **and which includes** the possibility **to add** to it, **and if one added** to it, **one compromises** his fulfillment of the mitzva and does not satisfy his obligation. **And we have only** the mitzva to don **phylacteries** that meets those criteria. **And** Rabbi Oshaya’s statement is **in accordance with** the opinion **of Rabbi Yehuda,** who says: A rebellious elder is liable only for a matter whose essence is from matters of Torah and whose explanation is from traditional rabbinic interpretations of the Torah.
+**GEMARA: Rabbi Elazar says** that **Rabbi Oshaya says: One is liable only for** issuing a ruling with regard to **a matter whose essence,** whose basic obligation, **is from matters of Torah and whose explanation is from** traditional **rabbinic interpretations** of the Torah **and which includes** the possibility **to add** to it, **and if one added** to it, **one compromises** his fulfillment of the mitzva and does not satisfy his obligation. **And we have only** the mitzva to don **phylacteries** that meets those criteria. **And** Rabbi Oshaya’s statement is **in accordance with** the opinion **of Rabbi Yehuda,** who says: A rebellious elder is liable only for a matter whose essence is from matters of Torah and whose explanation is from traditional rabbinic interpretations of the Torah.
 
 
 ###### Sanhedrin 88b:16
@@ -45007,7 +45007,7 @@ The Gemara challenges: **If so,** the status of **phylacteries** is **also** the
 **מַתְנִי׳** אֵין מְמִיתִין אוֹתוֹ לֹא בְּבֵית דִּין שֶׁבְּעִירוֹ, וְלֹא בְּבֵית דִּין שֶׁבְּיַבְנֶה, אֶלָּא מַעֲלִין אוֹתוֹ לְבֵית דִּין הַגָּדוֹל שֶׁבִּירוּשָׁלַיִם. וּמְשַׁמְּרִין אוֹתוֹ עַד הָרֶגֶל, וּמְמִיתִין אוֹתוֹ בָּרֶגֶל, שֶׁנֶּאֱמַר: ״וְכׇל הָעָם יִשְׁמְעוּ וְיִרָאוּ וְלֹא יְזִידוּן עוֹד״. דִּבְרֵי רַבִּי עֲקִיבָא. רַבִּי יְהוּדָה אוֹמֵר: אֵין מְעַנִּין אֶת דִּינוֹ שֶׁל זֶה, אֶלָּא מְמִיתִין אוֹתוֹ מִיָּד, וְכוֹתְבִין וְשׁוֹלְחִין שְׁלוּחִין בְּכׇל הַמְּקוֹמוֹת: ״אִישׁ פְּלוֹנִי מִתְחַיֵּיב מִיתָה בְּבֵית דִּין״.
 
 
-**MISHNA:** **One does not execute** the rebellious elder, **neither in the court that is in his city, nor in the court that is in Yavne,** although that was the seat of the Sanhedrin after the destruction of the Second Temple. **Rather, one takes him up to the High Court in Jerusalem. And they guard him** in incarceration **until the pilgrimage Festival, and** the court **executes him during the pilgrimage Festival, as it is stated: “And all the nation shall hear, and fear, and no longer sin intentionally”** (Deuteronomy 17:13); this is **the statement of Rabbi Akiva. Rabbi Yehuda says: One does not delay** administering **justice** to **this** individual. **Rather,** the court **executes him immediately, and** the judges **write** reports **and dispatch agents to all the places,** informing them: **So-and-so is liable** to be punished with the **court**-imposed **death** penalty for disobeying the court.
+**MISHNA: One does not execute** the rebellious elder, **neither in the court that is in his city, nor in the court that is in Yavne,** although that was the seat of the Sanhedrin after the destruction of the Second Temple. **Rather, one takes him up to the High Court in Jerusalem. And they guard him** in incarceration **until the pilgrimage Festival, and** the court **executes him during the pilgrimage Festival, as it is stated: “And all the nation shall hear, and fear, and no longer sin intentionally”** (Deuteronomy 17:13); this is **the statement of Rabbi Akiva. Rabbi Yehuda says: One does not delay** administering **justice** to **this** individual. **Rather,** the court **executes him immediately, and** the judges **write** reports **and dispatch agents to all the places,** informing them: **So-and-so is liable** to be punished with the **court**-imposed **death** penalty for disobeying the court.
 
 
 ###### Sanhedrin 89a:4
@@ -45018,7 +45018,7 @@ The Gemara challenges: **If so,** the status of **phylacteries** is **also** the
 **גְּמָ׳** תָּנוּ רַבָּנַן: אֵין מְמִיתִין אוֹתוֹ לֹא בְּבֵית דִּין שֶׁבְּעִירוֹ וְלֹא בְּבֵית דִּין שֶׁבְּיַבְנֶה, אֶלָּא מַעֲלִין אוֹתוֹ לְבֵית דִּין הַגָּדוֹל שֶׁבִּירוּשָׁלַיִם וּמְשַׁמְּרִין אוֹתוֹ עַד הָרֶגֶל, וּמְמִיתִין אוֹתוֹ בָּרֶגֶל, שֶׁנֶּאֱמַר: ״וְכׇל הָעָם יִשְׁמְעוּ וְיִרָאוּ״. דִּבְרֵי רַבִּי עֲקִיבָא.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* (*Tosefta* 11:3): **One does not execute** the rebellious elder, **neither in the court that is in his city, nor in the court that is in Yavne. Rather, one takes him up to the High Court that is in Jerusalem. And they guard him** in incarceration **until the pilgrimage Festival, and** the court **executes him during the pilgrimage Festival, as it is stated: “And all the nation shall hear, and fear”** (Deuteronomy 17:13); this is **the statement of Rabbi Akiva.**
+**GEMARA: The Sages taught** in a *baraita* (*Tosefta* 11:3): **One does not execute** the rebellious elder, **neither in the court that is in his city, nor in the court that is in Yavne. Rather, one takes him up to the High Court that is in Jerusalem. And they guard him** in incarceration **until the pilgrimage Festival, and** the court **executes him during the pilgrimage Festival, as it is stated: “And all the nation shall hear, and fear”** (Deuteronomy 17:13); this is **the statement of Rabbi Akiva.**
 
 
 ###### Sanhedrin 89a:5
@@ -45051,7 +45051,7 @@ The Gemara challenges: **If so,** the status of **phylacteries** is **also** the
 **מַתְנִי׳** נְבִיא הַשֶּׁקֶר הַמִּתְנַבֵּא מַה שֶּׁלֹּא שָׁמַע, וּמַה שֶּׁלֹּא נֶאֱמַר לוֹ – מִיתָתוֹ בִּידֵי אָדָם.
 
 
-**MISHNA:** **The false prophet** mentioned in the Torah includes **one who prophesies that which he did not hear** from God **and** one who prophesies **that which was not said to him,** even if it was said to another prophet. In those cases, **his execution is at the hand of man,** through strangulation imposed by the court.
+**MISHNA: The false prophet** mentioned in the Torah includes **one who prophesies that which he did not hear** from God **and** one who prophesies **that which was not said to him,** even if it was said to another prophet. In those cases, **his execution is at the hand of man,** through strangulation imposed by the court.
 
 
 ###### Sanhedrin 89a:8
@@ -45106,7 +45106,7 @@ In the case of **one who engages in intercourse with a married woman once she en
 **גְּמָ׳** תָּנוּ רַבָּנַן: שְׁלֹשָׁה מִיתָתָן בִּידֵי אָדָם, וּשְׁלֹשָׁה מִיתָתָן בִּידֵי שָׁמַיִם. הַמִּתְנַבֵּא מַה שֶּׁלֹּא שָׁמַע, וּמַה שֶּׁלֹּא נֶאֱמַר לוֹ, וְהַמִּתְנַבֵּא בְּשֵׁם עֲבוֹדָה זָרָה – מִיתָתָן בִּידֵי אָדָם. הַכּוֹבֵשׁ אֶת נְבוּאָתוֹ, וְהַמְוַותֵּר עַל דִּבְרֵי נָבִיא, וְנָבִיא שֶׁעָבַר עַל דִּבְרֵי עַצְמוֹ – מִיתָתָן בִּידֵי שָׁמַיִם.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* about the punishment of those who sin concerning prophecy: With regard to **three** of them, **their execution is at the hand of man, and** with regard to **three** of them, **their execution is at the hand of Heaven.** In the case of **one who prophesies that which he did not hear** from God, **and** one who prophesies **that which was not stated to him, and one who prophesies in the name of idol worship, their execution is at the hand of man.** In the case of **one who suppresses his prophecy, and one who** contemptuously **forgoes the statement of a prophet, and a prophet who violated his own statement, their execution is at the hand of Heaven.**
+**GEMARA: The Sages taught** in a *baraita* about the punishment of those who sin concerning prophecy: With regard to **three** of them, **their execution is at the hand of man, and** with regard to **three** of them, **their execution is at the hand of Heaven.** In the case of **one who prophesies that which he did not hear** from God, **and** one who prophesies **that which was not stated to him, and one who prophesies in the name of idol worship, their execution is at the hand of man.** In the case of **one who suppresses his prophecy, and one who** contemptuously **forgoes the statement of a prophet, and a prophet who violated his own statement, their execution is at the hand of Heaven.**
 
 
 ###### Sanhedrin 89a:13
@@ -45637,7 +45637,7 @@ The *baraita* continues: **The daughter of a priest** is an exception, as **she*
 מַתְנִי׳ **כׇּל יִשְׂרָאֵל** יֵשׁ לָהֶם חֵלֶק לָעוֹלָם הַבָּא, שֶׁנֶּאֱמַר: ״וְעַמֵּךְ כֻּלָּם צַדִּיקִים לְעוֹלָם יִירְשׁוּ אָרֶץ נֵצֶר מַטָּעַי מַעֲשֵׂה יָדַי לְהִתְפָּאֵר״. וְאֵלּוּ שֶׁאֵין לָהֶם חֵלֶק לָעוֹלָם הַבָּא: הָאוֹמֵר אֵין תְּחִיַּית הַמֵּתִים מִן הַתּוֹרָה, וְאֵין תּוֹרָה מִן הַשָּׁמַיִם, וְאֶפִּיקוֹרוֹס.
 
 
-**MISHNA:** **All of the Jewish people,** even sinners and those who are liable to be executed with a court-imposed death penalty, **have a share in the World-to-Come, as it is stated: “And your people also shall be all righteous, they shall inherit the land forever; the branch of My planting, the work of My hands, for My name to be glorified”** (Isaiah 60:21). **And these** are the exceptions, the people **who have no share in the World-to-Come,** even when they fulfilled many mitzvot: **One who says: There is no resurrection of the dead** derived **from the Torah, and** one who says: The **Torah** did **not** originate **from Heaven, and an *epikoros*,** who treats Torah scholars and the Torah that they teach with contempt.
+**MISHNA: All of the Jewish people,** even sinners and those who are liable to be executed with a court-imposed death penalty, **have a share in the World-to-Come, as it is stated: “And your people also shall be all righteous, they shall inherit the land forever; the branch of My planting, the work of My hands, for My name to be glorified”** (Isaiah 60:21). **And these** are the exceptions, the people **who have no share in the World-to-Come,** even when they fulfilled many mitzvot: **One who says: There is no resurrection of the dead** derived **from the Torah, and** one who says: The **Torah** did **not** originate **from Heaven, and an *epikoros*,** who treats Torah scholars and the Torah that they teach with contempt.
 
 
 ###### Sanhedrin 90a:16
@@ -45670,7 +45670,7 @@ The *baraita* continues: **The daughter of a priest** is an exception, as **she*
 **גְּמָ׳** וְכׇל כָּךְ לָמָּה? תָּנָא: הוּא כָּפַר בִּתְחִיַּית הַמֵּתִים, לְפִיכָךְ לֹא יִהְיֶה לוֹ חֵלֶק בִּתְחִיַּית הַמֵּתִים, שֶׁכׇּל מִדּוֹתָיו שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא מִדָּה כְּנֶגֶד מִדָּה.
 
 
-**GEMARA:** **And why** is one punished **to that extent** for saying that there is no resurrection of the dead derived from the Torah? The Sages **taught** in a *baraita*: **He denied the resurrection of the dead; therefore he will not have a share in the resurrection of the dead, as all measures** dispensed **by the Holy One, Blessed be He,** to His people are dispensed **measure for measure,** i.e., the response is commensurate with the action.
+**GEMARA: And why** is one punished **to that extent** for saying that there is no resurrection of the dead derived from the Torah? The Sages **taught** in a *baraita*: **He denied the resurrection of the dead; therefore he will not have a share in the resurrection of the dead, as all measures** dispensed **by the Holy One, Blessed be He,** to His people are dispensed **measure for measure,** i.e., the response is commensurate with the action.
 
 
 ###### Sanhedrin 90a:19

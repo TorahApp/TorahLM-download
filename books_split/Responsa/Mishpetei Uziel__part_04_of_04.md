@@ -2502,8 +2502,8 @@ Version (En): Sefaria Community Translation (Segments: 36)
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VII,%20Even%20HaEzer/r/6:1](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20VII,%20Even%20HaEzer/r/6:1)
 
 
-**אם מותר לסתום לאיש שבילי הזרע שלו לשם רפואה
-ואם מותר – אם יכול להמשיך נשואיו אחרי הסתימה**
+**אם מותר לסתום לאיש שבילי הזרע שלו לשם רפואה**
+**ואם מותר – אם יכול להמשיך נשואיו אחרי הסתימה**
 
 
 ###### Mishpetei Uziel, Volume VII, Even HaEzer 6:2
@@ -36656,8 +36656,8 @@ footnotes:
 [https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20IX,_Orach%20Chayim/r/5:1](https://torahapp.org/share/book/Mishpetei%20Uziel/s/Volume%20IX,_Orach%20Chayim/r/5:1)
 
 
-**א. איסור מלאכת שבת בחצי שיעור - בשיטת הרמב"ם 
-ב. האם ערל ראוי להמנות כחבר בוועד הקהילה**
+**א. איסור מלאכת שבת בחצי שיעור - בשיטת הרמב"ם** 
+**ב. האם ערל ראוי להמנות כחבר בוועד הקהילה**
 
 
 ###### Mishpetei Uziel, Volume IX, Orach Chayim 5:2

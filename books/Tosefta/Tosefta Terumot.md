@@ -1260,7 +1260,7 @@ One who eats impure terumah pays its value in money to the priest (Yevamot 90a:3
 [https://torahapp.org/share/book/Tosefta%20Terumot/r/7:3](https://torahapp.org/share/book/Tosefta%20Terumot/r/7:3)
 
 
-[אחד האוכל ואחד השותה ואחד הסך] אכל וחזר ואכל אם יש מתחלת אכילה ראשונה עד סוף אכילה אחרונה כדי אכילת פרס מצטרפין ואם לאו אין מצטרפין שתה חזר ושתה חזר ושתה אם יש מתחלת שתיה ראשונה עד סוף שתיה אחרונה כדי [שתית רביעית] מצטרפין ואם לאו אין מצטרפין [כשם שאכילה בכזית כך שתיה בכזית] אכילה ושתיה אין מצטרפין אכל כזית אפילו מחמשת המינין הרי אלו מצטרפין אכל כחצי זית ונודע לו וחזר ואכל כחצי זית אחר ממין אחר הרי אלו אין מצטרפין.
+[אחד האוכל ואחד השותה ואחד הסך] אכל וחזר ואכל אם יש מתחלת אכילה ראשונה עד סוף אכילה אחרונה כדי אכילת פרס מצטרפין ואם לאו אין מצטרפין שתה חזר ושתה חזר ושתה אם יש מתחלת שתיה ראשונה עד סוף שתיה אחרונה כדי [שתית רביעית] מצטרפין ואם לאו אין מצטרפין [כשם שאכילה בכזית כך שתיה בכזית] אכילה ושתיה אין מצטרפין אכל כזית אפילו מחמשת המינין הרי אלו מצטרפין אכל כחצי זית ונודע לו וחזר ואכל כחצי זית (אחר) ממין אחר הרי אלו אין מצטרפין.
 
 
 One who eats, one who drinks, and one who anoints himself with terumah [unwittingly must repay its value and a fifth (Ter. 6:1)]. If he ate [terumah] and came back and ate again, if the time [that elapsed from] when he started eating until he finished eating is less than the amount of time to eat a *p'ras* (half a loaf of bread), [the two acts of eating] join together [for purposes of liability], and if not, they do not join together. If he drank [terumah] and came back and drank again, if [the elapsed time] from the first drinking to the last drinking is less than the amount of time to drink a *revi'it* (a quarter-*log*), [the two acts of drinking] join together, and if not, they do not join together. [Moreover,] just as eating an olive's bulk [triggers liability], so too drinking an olive's bulk [triggers liability]. Eating and drinking do not join together [for purposes of liability]. If he ate an olive's bulk, even from five different types of food, behold, all these join together [if all the eating was in a short time period]. If he ate half of an olive's bulk, and it became known to him [that he was eating terumah], and then he came back and ate another half of an olive's bulk [of terumah] afterwards from a different kind [of food], behold, these do not combine.
@@ -1644,7 +1644,7 @@ Vessels which were oiled with unclean oil, and [later] he returned and oiled the
 [https://torahapp.org/share/book/Tosefta%20Terumot/r/8:12](https://torahapp.org/share/book/Tosefta%20Terumot/r/8:12)
 
 
-קדירה שבשל בה בשר לא יבשל בה חלב [בישל בה בשר חולין לא יבשל בה תרומה] תרומה לא יבשל בה חולין ואם בשלן ה"ז בנותן טעם.
+קדירה שבשל בה בשר לא יבשל בה חלב [בישל בה (בשר) חולין לא יבשל בה תרומה] תרומה לא יבשל בה חולין ואם בשלן ה"ז בנותן טעם.
 
 
 A pot in which one cooked meat, one should not cook milk in it. [If] one cooked chullin meat in it, one should not cook terumah in it, [and if one cooked] terumah, one should not cook chullin in it. And if one cooked these things [realizing it after the fact], it is forbidden if it imparts taste.
@@ -2032,7 +2032,7 @@ They do not bring terumah from the threshing floor into the city, or from the de
 [https://torahapp.org/share/book/Tosefta%20Terumot/r/10:18](https://torahapp.org/share/book/Tosefta%20Terumot/r/10:18)
 
 
-עשרה אין חולקין להם בין הגרנות אלו הן חרש שוטה וקטן טומטום ואנדרוגינוס נשים ועבדים וערל וטמא והנושא אשה שאינה הוגנת לו וכולן [נותנין] להם תרומה מתוך הבית חוץ מן הטמא והנושא אשה שאינה הוגנת לו.
+עשרה אין חולקין להם בין הגרנות אלו הן חרש שוטה וקטן טומטום ואנדרוגינוס נשים ועבדים וערל וטמא והנושא אשה שאינה הוגנת לו וכולן [נותנין] להם תרומה מתוך הבית (חוץ) מן הטמא והנושא אשה שאינה הוגנת לו.
 
 
 [There are] ten [types of priests to whom] they do not distribute terumah from the threshing floor (Yevamot 99b:13), and they are: A deaf-mute, an insane person, and a minor, a *tumtum* (whose genitals are concealed), and a hermaphrodite, and a slave, and a woman, and an uncircumcised man, and one who is impure, and one who marries an unsuitable woman (i.e., one who is disqualified from marrying a priest). But as to all of them, they may send them terumah, to their homes, with the exception of one who is impure, and one who marries an unsuitable woman.

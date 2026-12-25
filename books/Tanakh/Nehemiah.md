@@ -76,7 +76,7 @@ And they answered me [(in the order of my inquiries)]: The remnant who are left 
 [https://torahapp.org/share/book/Nehemiah/r/1:4](https://torahapp.org/share/book/Nehemiah/r/1:4)
 
 
-וַיְהִ֞י כְּשׇׁמְעִ֣י**׀** אֶת־הַדְּבָרִ֣ים הָאֵ֗לֶּה יָשַׁ֙בְתִּי֙ וָֽאֶבְכֶּ֔ה וָאֶתְאַבְּלָ֖ה יָמִ֑ים וָֽאֱהִ֥י צָם֙ וּמִתְפַּלֵּ֔ל לִפְנֵ֖י אֱלֹהֵ֥י הַשָּׁמָֽיִם׃
+וַיְהִ֞י כְּשׇׁמְעִ֣י **׀** אֶת־הַדְּבָרִ֣ים הָאֵ֗לֶּה יָשַׁ֙בְתִּי֙ וָֽאֶבְכֶּ֔ה וָאֶתְאַבְּלָ֖ה יָמִ֑ים וָֽאֱהִ֥י צָם֙ וּמִתְפַּלֵּ֔ל לִפְנֵ֖י אֱלֹהֵ֥י הַשָּׁמָֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -188,7 +188,7 @@ And they are Your servants and Your people that You have redeemed with Your grea
 [https://torahapp.org/share/book/Nehemiah/r/1:11](https://torahapp.org/share/book/Nehemiah/r/1:11)
 
 
-אָנָּ֣א אֲדֹנָ֗י תְּהִ֣י נָ֣א אׇזְנְךָֽ־קַ֠שֶּׁ֠בֶת אֶל־תְּפִלַּ֨ת עַבְדְּךָ֜ וְאֶל־תְּפִלַּ֣ת עֲבָדֶ֗יךָ הַֽחֲפֵצִים֙ לְיִרְאָ֣ה אֶת־שְׁמֶ֔ךָ וְהַצְלִֽיחָה־נָּ֤א לְעַבְדְּךָ֙ הַיּ֔וֹם וּתְנֵ֣הוּ לְרַחֲמִ֔ים לִפְנֵ֖י הָאִ֣ישׁ הַזֶּ֑ה וַאֲנִ֛י הָיִ֥יתִי מַשְׁקֶ֖ה לַמֶּֽלֶךְ׃{פ}
+אָנָּ֣א אֲדֹנָ֗י תְּהִ֣י נָ֣א אׇזְנְךָֽ־קַ֠שֶּׁ֠בֶת אֶל־תְּפִלַּ֨ת עַבְדְּךָ֜ וְאֶל־תְּפִלַּ֣ת עֲבָדֶ֗יךָ הַֽחֲפֵצִים֙ לְיִרְאָ֣ה אֶת־שְׁמֶ֔ךָ וְהַצְלִֽיחָה־נָּ֤א לְעַבְדְּךָ֙ הַיּ֔וֹם וּתְנֵ֣הוּ לְרַחֲמִ֔ים לִפְנֵ֖י הָאִ֣ישׁ הַזֶּ֑ה וַאֲנִ֛י הָיִ֥יתִי מַשְׁקֶ֖ה לַמֶּֽלֶךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -207,7 +207,7 @@ I beseech you, O L-rd, let Your ear be inclined to the prayer of Your servant [(
 [https://torahapp.org/share/book/Nehemiah/r/2:1](https://torahapp.org/share/book/Nehemiah/r/2:1)
 
 
-וַיְהִ֣י**׀** בְּחֹ֣דֶשׁ נִיסָ֗ן שְׁנַ֥ת עֶשְׂרִ֛ים לְאַרְתַּחְשַׁ֥סְתְּא הַמֶּ֖לֶךְ יַ֣יִן לְפָנָ֑יו וָאֶשָּׂ֤א אֶת־הַיַּ֙יִן֙ וָאֶתְּנָ֣ה לַמֶּ֔לֶךְ וְלֹא־הָיִ֥יתִי רַ֖ע לְפָנָֽיו׃
+וַיְהִ֣י **׀** בְּחֹ֣דֶשׁ נִיסָ֗ן שְׁנַ֥ת עֶשְׂרִ֛ים לְאַרְתַּחְשַׁ֥סְתְּא הַמֶּ֖לֶךְ יַ֣יִן לְפָנָ֑יו וָאֶשָּׂ֤א אֶת־הַיַּ֙יִן֙ וָאֶתְּנָ֣ה לַמֶּ֔לֶךְ וְלֹא־הָיִ֥יתִי רַ֖ע לְפָנָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -223,7 +223,7 @@ And it was, in the month of Nissan, the twentieth year of Artachshast [(Darius)]
 [https://torahapp.org/share/book/Nehemiah/r/2:2](https://torahapp.org/share/book/Nehemiah/r/2:2)
 
 
-וַיֹּ֩אמֶר֩ לִ֨י הַמֶּ֜לֶךְ מַדּ֣וּעַ**׀** פָּנֶ֣יךָ רָעִ֗ים וְאַתָּה֙ אֵֽינְךָ֣ חוֹלֶ֔ה אֵ֣ין זֶ֔ה כִּי־אִ֖ם רֹ֣עַֽ לֵ֑ב וָאִירָ֖א הַרְבֵּ֥ה מְאֹֽד׃
+וַיֹּ֩אמֶר֩ לִ֨י הַמֶּ֜לֶךְ מַדּ֣וּעַ **׀** פָּנֶ֣יךָ רָעִ֗ים וְאַתָּה֙ אֵֽינְךָ֣ חוֹלֶ֔ה אֵ֣ין זֶ֔ה כִּי־אִ֖ם רֹ֣עַֽ לֵ֑ב וָאִירָ֖א הַרְבֵּ֥ה מְאֹֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -287,7 +287,7 @@ And I said to the king: If it pleases the king, and if your servant is worthy in
 [https://torahapp.org/share/book/Nehemiah/r/2:6](https://torahapp.org/share/book/Nehemiah/r/2:6)
 
 
-וַיֹּ֩אמֶר֩ לִ֨י הַמֶּ֜לֶךְ וְהַשֵּׁגַ֣ל**׀** יוֹשֶׁ֣בֶת אֶצְל֗וֹ עַד־מָתַ֛י יִהְיֶ֥ה מַֽהֲלָכְךָ֖ וּמָתַ֣י תָּשׁ֑וּב וַיִּיטַ֤ב לִפְנֵֽי־הַמֶּ֙לֶךְ֙ וַיִּשְׁלָחֵ֔נִי וָֽאֶתְּנָ֥ה ל֖וֹ זְמָֽן׃
+וַיֹּ֩אמֶר֩ לִ֨י הַמֶּ֜לֶךְ וְהַשֵּׁגַ֣ל **׀** יוֹשֶׁ֣בֶת אֶצְל֗וֹ עַד־מָתַ֛י יִהְיֶ֥ה מַֽהֲלָכְךָ֖ וּמָתַ֣י תָּשׁ֑וּב וַיִּיטַ֤ב לִפְנֵֽי־הַמֶּ֙לֶךְ֙ וַיִּשְׁלָחֵ֔נִי וָֽאֶתְּנָ֥ה ל֖וֹ זְמָֽן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -335,7 +335,7 @@ And [I request that] you send a letter to Asaf, keeper of the king's forests, th
 [https://torahapp.org/share/book/Nehemiah/r/2:9](https://torahapp.org/share/book/Nehemiah/r/2:9)
 
 
-וָֽאָב֗וֹא אֶֽל־פַּֽחֲווֹת֙ עֵ֣בֶר הַנָּהָ֔ר וָאֶתְּנָ֣ה לָהֶ֔ם אֵ֖ת אִגְּר֣וֹת הַמֶּ֑לֶךְ וַיִּשְׁלַ֤ח עִמִּי֙ הַמֶּ֔לֶךְ שָׂ֥רֵי חַ֖יִל וּפָרָשִֽׁים׃{פ}
+וָֽאָב֗וֹא אֶֽל־פַּֽחֲווֹת֙ עֵ֣בֶר הַנָּהָ֔ר וָאֶתְּנָ֣ה לָהֶ֔ם אֵ֖ת אִגְּר֣וֹת הַמֶּ֑לֶךְ וַיִּשְׁלַ֤ח עִמִּי֙ הַמֶּ֔לֶךְ שָׂ֥רֵי חַ֖יִל וּפָרָשִֽׁים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -383,7 +383,7 @@ And I came to Jerusalem and I stayed there for three days.
 [https://torahapp.org/share/book/Nehemiah/r/2:12](https://torahapp.org/share/book/Nehemiah/r/2:12)
 
 
-וָאָק֣וּם**׀** לַ֗יְלָה אֲנִי֮ וַאֲנָשִׁ֣ים׀מְעַט֮ עִמִּי֒ וְלֹא־הִגַּ֣דְתִּי לְאָדָ֔ם מָ֗ה אֱלֹהַי֙ נֹתֵ֣ן אֶל־לִבִּ֔י לַעֲשׂ֖וֹת לִירוּשָׁלָ֑͏ִם וּבְהֵמָה֙ אֵ֣ין עִמִּ֔י כִּ֚י אִם־הַבְּהֵמָ֔ה אֲשֶׁ֥ר אֲנִ֖י רֹכֵ֥ב בָּֽהּ׃
+וָאָק֣וּם **׀** לַ֗יְלָה אֲנִי֮ וַאֲנָשִׁ֣ים ׀ מְעַט֮ עִמִּי֒ וְלֹא־הִגַּ֣דְתִּי לְאָדָ֔ם מָ֗ה אֱלֹהַי֙ נֹתֵ֣ן אֶל־לִבִּ֔י לַעֲשׂ֖וֹת לִירוּשָׁלָ֑͏ִם וּבְהֵמָה֙ אֵ֣ין עִמִּ֔י כִּ֚י אִם־הַבְּהֵמָ֔ה אֲשֶׁ֥ר אֲנִ֖י רֹכֵ֥ב בָּֽהּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -399,7 +399,7 @@ And I arose at night, I and a few men with me, and I told no one what my G-d had
 [https://torahapp.org/share/book/Nehemiah/r/2:13](https://torahapp.org/share/book/Nehemiah/r/2:13)
 
 
-וָאֵצְאָ֨ה בְשַֽׁעַר־הַגַּ֜יְא לַ֗יְלָה וְאֶל־פְּנֵי֙ עֵ֣ין הַתַּנִּ֔ין וְאֶל־שַׁ֖עַר הָאַשְׁפֹּ֑ת וָאֱהִ֨י שֹׂבֵ֜ר בְּחוֹמֹ֤ת יְרוּשָׁלַ֙͏ִם֙ אֲשֶׁר־[הֵ֣ם׀פְּרוּצִ֔ים] (המפרוצים) וּשְׁעָרֶ֖יהָ אֻכְּל֥וּ בָאֵֽשׁ׃
+וָאֵצְאָ֨ה בְשַֽׁעַר־הַגַּ֜יְא לַ֗יְלָה וְאֶל־פְּנֵי֙ עֵ֣ין הַתַּנִּ֔ין וְאֶל־שַׁ֖עַר הָאַשְׁפֹּ֑ת וָאֱהִ֨י שֹׂבֵ֜ר בְּחוֹמֹ֤ת יְרוּשָׁלַ֙͏ִם֙ אֲשֶׁר־[הֵ֣ם ׀ פְּרוּצִ֔ים] (המפרוצים) וּשְׁעָרֶ֖יהָ אֻכְּל֥וּ בָאֵֽשׁ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -479,7 +479,7 @@ And [(the next day)] I said to them: You see the evil in which we find ourselves
 [https://torahapp.org/share/book/Nehemiah/r/2:18](https://torahapp.org/share/book/Nehemiah/r/2:18)
 
 
-וָאַגִּ֨יד לָהֶ֜ם אֶת־יַ֣ד אֱלֹהַ֗י אֲשֶׁר־הִיא֙ טוֹבָ֣ה עָלַ֔י וְאַף־דִּבְרֵ֥י הַמֶּ֖לֶךְ אֲשֶׁ֣ר אָֽמַר־לִ֑י וַיֹּֽאמְרוּ֙ נָק֣וּם וּבָנִ֔ינוּ וַיְחַזְּק֥וּ יְדֵיהֶ֖ם לַטּוֹבָֽה׃{פ}
+וָאַגִּ֨יד לָהֶ֜ם אֶת־יַ֣ד אֱלֹהַ֗י אֲשֶׁר־הִיא֙ טוֹבָ֣ה עָלַ֔י וְאַף־דִּבְרֵ֥י הַמֶּ֖לֶךְ אֲשֶׁ֣ר אָֽמַר־לִ֑י וַיֹּֽאמְרוּ֙ נָק֣וּם וּבָנִ֔ינוּ וַיְחַזְּק֥וּ יְדֵיהֶ֖ם לַטּוֹבָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -495,7 +495,7 @@ And I told them of the hand of my G-d upon me for the good [(i.e., His having gr
 [https://torahapp.org/share/book/Nehemiah/r/2:19](https://torahapp.org/share/book/Nehemiah/r/2:19)
 
 
-וַיִּשְׁמַע֩ סַנְבַלַּ֨ט הַחֹרֹנִ֜י וְטֹבִיָּ֣ה**׀** הָעֶ֣בֶד הָֽעַמּוֹנִ֗י וְגֶ֙שֶׁם֙ הָֽעַרְבִ֔י וַיַּלְעִ֣גוּ לָ֔נוּ וַיִּבְז֖וּ עָלֵ֑ינוּ וַיֹּאמְר֗וּ מָֽה־הַדָּבָ֤ר הַזֶּה֙ אֲשֶׁ֣ר אַתֶּ֣ם עֹשִׂ֔ים הַעַ֥ל הַמֶּ֖לֶךְ אַתֶּ֥ם מֹרְדִֽים׃
+וַיִּשְׁמַע֩ סַנְבַלַּ֨ט הַחֹרֹנִ֜י וְטֹבִיָּ֣ה **׀** הָעֶ֣בֶד הָֽעַמּוֹנִ֗י וְגֶ֙שֶׁם֙ הָֽעַרְבִ֔י וַיַּלְעִ֣גוּ לָ֔נוּ וַיִּבְז֖וּ עָלֵ֑ינוּ וַיֹּאמְר֗וּ מָֽה־הַדָּבָ֤ר הַזֶּה֙ אֲשֶׁ֣ר אַתֶּ֣ם עֹשִׂ֔ים הַעַ֥ל הַמֶּ֖לֶךְ אַתֶּ֥ם מֹרְדִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -511,7 +511,7 @@ And Sanvalat the Choronite and Toviah the Ammonite slave and Geshem the Arab hea
 [https://torahapp.org/share/book/Nehemiah/r/2:20](https://torahapp.org/share/book/Nehemiah/r/2:20)
 
 
-וָאָשִׁ֨יב אוֹתָ֜ם דָּבָ֗ר וָאוֹמַ֤ר לָהֶם֙ אֱלֹהֵ֣י הַשָּׁמַ֗יִם ה֚וּא יַצְלִ֣יחַֽ לָ֔נוּ וַאֲנַ֥חְנוּ עֲבָדָ֖יו נָק֣וּם וּבָנִ֑ינוּ וְלָכֶ֗ם אֵֽין־חֵ֧לֶק וּצְדָקָ֛ה וְזִכָּר֖וֹן בִּירוּשָׁלָֽ͏ִם׃{פ}
+וָאָשִׁ֨יב אוֹתָ֜ם דָּבָ֗ר וָאוֹמַ֤ר לָהֶם֙ אֱלֹהֵ֣י הַשָּׁמַ֗יִם ה֚וּא יַצְלִ֣יחַֽ לָ֔נוּ וַאֲנַ֥חְנוּ עֲבָדָ֖יו נָק֣וּם וּבָנִ֑ינוּ וְלָכֶ֗ם אֵֽין־חֵ֧לֶק וּצְדָקָ֛ה וְזִכָּר֖וֹן בִּירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -530,7 +530,7 @@ And I rejoined: The G-d of heaven, He will prosper us, and we, His servants, wil
 [https://torahapp.org/share/book/Nehemiah/r/3:1](https://torahapp.org/share/book/Nehemiah/r/3:1)
 
 
-וַיָּ֡קׇם אֶלְיָשִׁיב֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְאֶחָ֣יו הַכֹּהֲנִ֗ים וַיִּבְנוּ֙ אֶת־שַׁ֣עַר הַצֹּ֔אן הֵ֣מָּה קִדְּשׁ֔וּהוּ וַֽיַּעֲמִ֖ידוּ דַּלְתֹתָ֑יו וְעַד־מִגְדַּ֤ל הַמֵּאָה֙ קִדְּשׁ֔וּהוּ עַ֖ד מִגְדַּ֥ל חֲנַנְאֵֽל׃{ס}
+וַיָּ֡קׇם אֶלְיָשִׁיב֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְאֶחָ֣יו הַכֹּהֲנִ֗ים וַיִּבְנוּ֙ אֶת־שַׁ֣עַר הַצֹּ֔אן הֵ֣מָּה קִדְּשׁ֔וּהוּ וַֽיַּעֲמִ֖ידוּ דַּלְתֹתָ֑יו וְעַד־מִגְדַּ֤ל הַמֵּאָה֙ קִדְּשׁ֔וּהוּ עַ֖ד מִגְדַּ֥ל חֲנַנְאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -546,7 +546,7 @@ And Elyashiv the high-priest arose with his brother priests and they built the S
 [https://torahapp.org/share/book/Nehemiah/r/3:2](https://torahapp.org/share/book/Nehemiah/r/3:2)
 
 
-וְעַל־יָד֥וֹ בָנ֖וּ אַנְשֵׁ֣י יְרֵח֑וֹ וְעַל־יָד֣וֹ בָנָ֔ה זַכּ֖וּר בֶּן־אִמְרִֽי׃{ס}
+וְעַל־יָד֥וֹ בָנ֖וּ אַנְשֵׁ֣י יְרֵח֑וֹ וְעַל־יָד֣וֹ בָנָ֔ה זַכּ֖וּר בֶּן־אִמְרִֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -562,7 +562,7 @@ And near him [i.e., near every builder who built the Sheep Gate], the men of Yer
 [https://torahapp.org/share/book/Nehemiah/r/3:3](https://torahapp.org/share/book/Nehemiah/r/3:3)
 
 
-וְאֵת֙ שַׁ֣עַר הַדָּגִ֔ים בָּנ֖וּ בְּנֵ֣י הַסְּנָאָ֑ה הֵ֣מָּה קֵר֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו מַנְעוּלָ֖יו וּבְרִיחָֽיו׃{ס}
+וְאֵת֙ שַׁ֣עַר הַדָּגִ֔ים בָּנ֖וּ בְּנֵ֣י הַסְּנָאָ֑ה הֵ֣מָּה קֵר֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו מַנְעוּלָ֖יו וּבְרִיחָֽיו׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -578,7 +578,7 @@ And the Fish Gate was built by the sons of Hassna'ah. They built it and set up i
 [https://torahapp.org/share/book/Nehemiah/r/3:4](https://torahapp.org/share/book/Nehemiah/r/3:4)
 
 
-וְעַל־יָדָ֣ם הֶחֱזִ֗יק מְרֵמ֤וֹת בֶּן־אוּרִיָּה֙ בֶּן־הַקּ֔וֹץ{ס}וְעַל־יָדָ֣ם הֶחֱזִ֔יק מְשֻׁלָּ֥ם בֶּן־בֶּרֶכְיָ֖ה בֶּן־מְשֵׁיזַבְאֵ֑ל{ס}וְעַל־יָדָ֣ם הֶֽחֱזִ֔יק צָד֖וֹק בֶּֽן־בַּעֲנָֽא׃{ס}
+וְעַל־יָדָ֣ם הֶחֱזִ֗יק מְרֵמ֤וֹת בֶּן־אוּרִיָּה֙ בֶּן־הַקּ֔וֹץ {ס} וְעַל־יָדָ֣ם הֶחֱזִ֔יק מְשֻׁלָּ֥ם בֶּן־בֶּרֶכְיָ֖ה בֶּן־מְשֵׁיזַבְאֵ֑ל {ס} וְעַל־יָדָ֣ם הֶֽחֱזִ֔יק צָד֖וֹק בֶּֽן־בַּעֲנָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -594,7 +594,7 @@ And near them adding [(to the wall)], were Meremoth, the son of Uriah, the son o
 [https://torahapp.org/share/book/Nehemiah/r/3:5](https://torahapp.org/share/book/Nehemiah/r/3:5)
 
 
-וְעַל־יָדָ֖ם הֶחֱזִ֣יקוּ הַתְּקוֹעִ֑ים וְאַדִּֽירֵיהֶם֙ לֹא־הֵבִ֣יאוּ צַוָּרָ֔ם בַּעֲבֹדַ֖ת אֲדֹנֵיהֶֽם׃{ס}
+וְעַל־יָדָ֖ם הֶחֱזִ֣יקוּ הַתְּקוֹעִ֑ים וְאַדִּֽירֵיהֶם֙ לֹא־הֵבִ֣יאוּ צַוָּרָ֔ם בַּעֲבֹדַ֖ת אֲדֹנֵיהֶֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -610,7 +610,7 @@ And near them, adding, were the Tekoites. But their wealthy ones did not place t
 [https://torahapp.org/share/book/Nehemiah/r/3:6](https://torahapp.org/share/book/Nehemiah/r/3:6)
 
 
-וְאֵת֩ שַׁ֨עַר הַיְשָׁנָ֜ה הֶחֱזִ֗יקוּ יֽוֹיָדָע֙ בֶּן־פָּסֵ֔חַ וּמְשֻׁלָּ֖ם בֶּן־בְּסֽוֹדְיָ֑ה הֵ֣מָּה קֵר֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו וּמַנְעֻלָ֖יו וּבְרִיחָֽיו׃{ס}
+וְאֵת֩ שַׁ֨עַר הַיְשָׁנָ֜ה הֶחֱזִ֗יקוּ יֽוֹיָדָע֙ בֶּן־פָּסֵ֔חַ וּמְשֻׁלָּ֖ם בֶּן־בְּסֽוֹדְיָ֑ה הֵ֣מָּה קֵר֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו וּמַנְעֻלָ֖יו וּבְרִיחָֽיו׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -626,7 +626,7 @@ And the Old Gate was restored by Yoyada the son of Paseach and Meshulam the son 
 [https://torahapp.org/share/book/Nehemiah/r/3:7](https://torahapp.org/share/book/Nehemiah/r/3:7)
 
 
-וְעַל־יָדָ֨ם הֶחֱזִ֜יק מְלַטְיָ֣ה הַגִּבְעֹנִ֗י וְיָדוֹן֙ הַמֵּרֹ֣נֹתִ֔י אַנְשֵׁ֥י גִבְע֖וֹן וְהַמִּצְפָּ֑ה לְכִסֵּ֕א פַּחַ֖ת עֵ֥בֶר הַנָּהָֽר׃{ס}
+וְעַל־יָדָ֨ם הֶחֱזִ֜יק מְלַטְיָ֣ה הַגִּבְעֹנִ֗י וְיָדוֹן֙ הַמֵּרֹ֣נֹתִ֔י אַנְשֵׁ֥י גִבְע֖וֹן וְהַמִּצְפָּ֑ה לְכִסֵּ֕א פַּחַ֖ת עֵ֥בֶר הַנָּהָֽר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -642,7 +642,7 @@ And near them, adding, were Melatyah the Giveonite and Yadon the Meronothite, me
 [https://torahapp.org/share/book/Nehemiah/r/3:8](https://torahapp.org/share/book/Nehemiah/r/3:8)
 
 
-עַל־יָד֣וֹ הֶחֱזִ֗יק עֻזִּיאֵ֤ל בֶּֽן־חַרְהֲיָה֙ צֽוֹרְפִ֔ים{ס}וְעַל־יָד֣וֹ הֶחֱזִ֔יק חֲנַנְיָ֖ה בֶּן־הָרַקָּחִ֑ים וַיַּֽעַזְבוּ֙ יְר֣וּשָׁלַ֔͏ִם עַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃{ס}
+עַל־יָד֣וֹ הֶחֱזִ֗יק עֻזִּיאֵ֤ל בֶּֽן־חַרְהֲיָה֙ צֽוֹרְפִ֔ים {ס} וְעַל־יָד֣וֹ הֶחֱזִ֔יק חֲנַנְיָ֖ה בֶּן־הָרַקָּחִ֑ים וַיַּֽעַזְבוּ֙ יְר֣וּשָׁלַ֔͏ִם עַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -658,7 +658,7 @@ Near him, Uziel the son of Charhaya of the Tzorfim added, and near him, Chananya
 [https://torahapp.org/share/book/Nehemiah/r/3:9](https://torahapp.org/share/book/Nehemiah/r/3:9)
 
 
-וְעַל־יָדָ֤ם הֶחֱזִיק֙ רְפָיָ֣ה בֶן־ח֔וּר שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ יְרוּשָׁלָֽ͏ִם׃{ס}
+וְעַל־יָדָ֤ם הֶחֱזִיק֙ רְפָיָ֣ה בֶן־ח֔וּר שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ יְרוּשָׁלָֽ͏ִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -674,7 +674,7 @@ And near them, Refayah the son of Chur, chief of half the population of Jerusale
 [https://torahapp.org/share/book/Nehemiah/r/3:10](https://torahapp.org/share/book/Nehemiah/r/3:10)
 
 
-וְעַל־יָדָ֧ם הֶחֱזִ֛יק יְדָיָ֥ה בֶן־חֲרוּמַ֖ף וְנֶ֣גֶד בֵּית֑וֹ וְעַל־יָד֣וֹ הֶחֱזִ֔יק חַטּ֖וּשׁ בֶּן־חֲשַׁבְנְיָֽה׃{ס}
+וְעַל־יָדָ֧ם הֶחֱזִ֛יק יְדָיָ֥ה בֶן־חֲרוּמַ֖ף וְנֶ֣גֶד בֵּית֑וֹ וְעַל־יָד֣וֹ הֶחֱזִ֔יק חַטּ֖וּשׁ בֶּן־חֲשַׁבְנְיָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -690,7 +690,7 @@ And near them, Yedayah the son of Charumaf added, near his house, [(the city wal
 [https://torahapp.org/share/book/Nehemiah/r/3:11](https://torahapp.org/share/book/Nehemiah/r/3:11)
 
 
-מִדָּ֣ה שֵׁנִ֗ית הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־חָרִ֔ם וְחַשּׁ֖וּב בֶּן־פַּחַ֣ת מוֹאָ֑ב וְאֵ֖ת מִגְדַּ֥ל הַתַּנּוּרִֽים׃{ס}
+מִדָּ֣ה שֵׁנִ֗ית הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־חָרִ֔ם וְחַשּׁ֖וּב בֶּן־פַּחַ֣ת מוֹאָ֑ב וְאֵ֖ת מִגְדַּ֥ל הַתַּנּוּרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -706,7 +706,7 @@ A second measure [of wall] [(corresponding to that of his upper neighbor [verse 
 [https://torahapp.org/share/book/Nehemiah/r/3:12](https://torahapp.org/share/book/Nehemiah/r/3:12)
 
 
-וְעַל־יָד֣וֹ הֶחֱזִ֗יק שַׁלּוּם֙ בֶּן־הַלּוֹחֵ֔שׁ שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ יְרוּשָׁלָ֑͏ִם ה֖וּא וּבְנוֹתָֽיו׃{ס}
+וְעַל־יָד֣וֹ הֶחֱזִ֗יק שַׁלּוּם֙ בֶּן־הַלּוֹחֵ֔שׁ שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ יְרוּשָׁלָ֑͏ִם ה֖וּא וּבְנוֹתָֽיו׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -738,7 +738,7 @@ The Gate of the Valley was added by Chanun and the inhabitants of Zanoach. They 
 [https://torahapp.org/share/book/Nehemiah/r/3:14](https://torahapp.org/share/book/Nehemiah/r/3:14)
 
 
-וְאֵ֣ת**׀** שַׁ֣עַר הָאַשְׁפּ֗וֹת הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־רֵכָ֔ב שַׂ֖ר פֶּ֣לֶךְ בֵּית־הַכָּ֑רֶם ה֣וּא יִבְנֶ֔נּוּ וְיַעֲמִיד֙ דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָֽיו׃{ס}
+וְאֵ֣ת **׀** שַׁ֣עַר הָאַשְׁפּ֗וֹת הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־רֵכָ֔ב שַׂ֖ר פֶּ֣לֶךְ בֵּית־הַכָּ֑רֶם ה֣וּא יִבְנֶ֔נּוּ וְיַעֲמִיד֙ דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָֽיו׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -754,7 +754,7 @@ And the Dung Gate was added by Malkiyah the son of Rechav, the chief of the prin
 [https://torahapp.org/share/book/Nehemiah/r/3:15](https://torahapp.org/share/book/Nehemiah/r/3:15)
 
 
-וְאֵת֩ שַׁ֨עַר הָעַ֜יִן הֶ֠חֱזִ֠יק שַׁלּ֣וּן בֶּן־כׇּל־חֹזֶה֮ שַׂ֣ר פֶּ֣לֶךְ הַמִּצְפָּה֒ ה֤וּא יִבְנֶ֙נּוּ֙ וִיטַֽלְלֶ֔נּוּ (ויעמידו) [וְיַעֲמִיד֙] דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָ֑יו וְ֠אֵ֠ת חוֹמַ֞ת בְּרֵכַ֤ת הַשֶּׁ֙לַח֙ לְגַן־הַמֶּ֔לֶךְ וְעַד־הַֽמַּעֲל֔וֹת הַיּוֹרְד֖וֹת מֵעִ֥יר דָּוִֽיד׃{ס}
+וְאֵת֩ שַׁ֨עַר הָעַ֜יִן הֶ֠חֱזִ֠יק שַׁלּ֣וּן בֶּן־כׇּל־חֹזֶה֮ שַׂ֣ר פֶּ֣לֶךְ הַמִּצְפָּה֒ ה֤וּא יִבְנֶ֙נּוּ֙ וִיטַֽלְלֶ֔נּוּ (ויעמידו) [וְיַעֲמִיד֙] דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָ֑יו וְ֠אֵ֠ת חוֹמַ֞ת בְּרֵכַ֤ת הַשֶּׁ֙לַח֙ לְגַן־הַמֶּ֔לֶךְ וְעַד־הַֽמַּעֲל֔וֹת הַיּוֹרְד֖וֹת מֵעִ֥יר דָּוִֽיד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -770,7 +770,7 @@ And the Ayin Gate was added by Shalun the son of Kol-chozeh, chief of the princi
 [https://torahapp.org/share/book/Nehemiah/r/3:16](https://torahapp.org/share/book/Nehemiah/r/3:16)
 
 
-אַחֲרָ֤יו הֶחֱזִיק֙ נְחֶמְיָ֣ה בֶן־עַזְבּ֔וּק שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ בֵּֽית־צ֑וּר עַד־נֶ֙גֶד֙ קִבְרֵ֣י דָוִ֔יד וְעַד־הַבְּרֵכָה֙ הָעֲשׂוּיָ֔ה וְעַ֖ד בֵּ֥ית הַגִּבֹּרִֽים׃{ס}
+אַחֲרָ֤יו הֶחֱזִיק֙ נְחֶמְיָ֣ה בֶן־עַזְבּ֔וּק שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ בֵּֽית־צ֑וּר עַד־נֶ֙גֶד֙ קִבְרֵ֣י דָוִ֔יד וְעַד־הַבְּרֵכָה֙ הָעֲשׂוּיָ֔ה וְעַ֖ד בֵּ֥ית הַגִּבֹּרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -786,7 +786,7 @@ After him, Nechemiah the son of Azbuk, chief of half the principality of Beth-tz
 [https://torahapp.org/share/book/Nehemiah/r/3:17](https://torahapp.org/share/book/Nehemiah/r/3:17)
 
 
-אַחֲרָ֛יו הֶחֱזִ֥יקוּ הַלְוִיִּ֖ם רְח֣וּם בֶּן־בָּנִ֑י{ס}עַל־יָד֣וֹ הֶחֱזִ֗יק חֲשַׁבְיָ֛ה שַׂר־חֲצִי־פֶ֥לֶךְ קְעִילָ֖ה לְפִלְכּֽוֹ׃{ס}
+אַחֲרָ֛יו הֶחֱזִ֥יקוּ הַלְוִיִּ֖ם רְח֣וּם בֶּן־בָּנִ֑י {ס} עַל־יָד֣וֹ הֶחֱזִ֗יק חֲשַׁבְיָ֛ה שַׂר־חֲצִי־פֶ֥לֶךְ קְעִילָ֖ה לְפִלְכּֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -802,7 +802,7 @@ After him, the Levites added, Rechum the son of Bani. Near him, Chashavyah the c
 [https://torahapp.org/share/book/Nehemiah/r/3:18](https://torahapp.org/share/book/Nehemiah/r/3:18)
 
 
-אַחֲרָיו֙ הֶחֱזִ֣יקוּ אֲחֵיהֶ֔ם בַּוַּ֖י בֶּן־חֵנָדָ֑ד שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ קְעִילָֽה׃{ס}
+אַחֲרָיו֙ הֶחֱזִ֣יקוּ אֲחֵיהֶ֔ם בַּוַּ֖י בֶּן־חֵנָדָ֑ד שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ קְעִילָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -818,7 +818,7 @@ After him, their brother [Levites] added, Bavai the son of Chenadad, the chief o
 [https://torahapp.org/share/book/Nehemiah/r/3:19](https://torahapp.org/share/book/Nehemiah/r/3:19)
 
 
-וַיְחַזֵּ֨ק עַל־יָד֜וֹ עֵ֧זֶר בֶּן־יֵשׁ֛וּעַ שַׂ֥ר הַמִּצְפָּ֖ה מִדָּ֣ה שֵׁנִ֑ית מִנֶּ֕גֶד עֲלֹ֥ת הַנֶּ֖שֶׁק הַמִּקְצֹֽעַ׃{ס}
+וַיְחַזֵּ֨ק עַל־יָד֜וֹ עֵ֧זֶר בֶּן־יֵשׁ֛וּעַ שַׂ֥ר הַמִּצְפָּ֖ה מִדָּ֣ה שֵׁנִ֑ית מִנֶּ֕גֶד עֲלֹ֥ת הַנֶּ֖שֶׁק הַמִּקְצֹֽעַ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -834,7 +834,7 @@ And Ezer the son of Yeshua, chief of Mitzpah, added near him a second measure [o
 [https://torahapp.org/share/book/Nehemiah/r/3:20](https://torahapp.org/share/book/Nehemiah/r/3:20)
 
 
-אַחֲרָ֨יו הֶחֱרָ֧ה הֶחֱזִ֛יק בָּר֥וּךְ בֶּן־[זַכַּ֖י] (זבי) מִדָּ֣ה שֵׁנִ֑ית מִ֨ן־הַמִּקְצ֔וֹעַ עַד־פֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב הַכֹּהֵ֖ן הַגָּדֽוֹל׃{ס}
+אַחֲרָ֨יו הֶחֱרָ֧ה הֶחֱזִ֛יק בָּר֥וּךְ בֶּן־[זַכַּ֖י] (זבי) מִדָּ֣ה שֵׁנִ֑ית מִ֨ן־הַמִּקְצ֔וֹעַ עַד־פֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב הַכֹּהֵ֖ן הַגָּדֽוֹל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -850,7 +850,7 @@ After him, Baruch the son of Zabbai added a second measure, from the corner to t
 [https://torahapp.org/share/book/Nehemiah/r/3:21](https://torahapp.org/share/book/Nehemiah/r/3:21)
 
 
-אַחֲרָ֣יו הֶחֱזִ֗יק מְרֵמ֧וֹת בֶּן־אוּרִיָּ֛ה בֶּן־הַקּ֖וֹץ מִדָּ֣ה שֵׁנִ֑ית מִפֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב וְעַד־תַּכְלִ֖ית בֵּ֥ית אֶלְיָשִֽׁיב׃{ס}
+אַחֲרָ֣יו הֶחֱזִ֗יק מְרֵמ֧וֹת בֶּן־אוּרִיָּ֛ה בֶּן־הַקּ֖וֹץ מִדָּ֣ה שֵׁנִ֑ית מִפֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב וְעַד־תַּכְלִ֖ית בֵּ֥ית אֶלְיָשִֽׁיב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -882,7 +882,7 @@ And after him, the priests, the men of the plain, added.
 [https://torahapp.org/share/book/Nehemiah/r/3:23](https://torahapp.org/share/book/Nehemiah/r/3:23)
 
 
-אַחֲרָ֨יו הֶחֱזִ֧יק בִּנְיָמִ֛ן וְחַשּׁ֖וּב נֶ֣גֶד בֵּיתָ֑ם{ס}אַחֲרָ֣יו הֶחֱזִ֗יק עֲזַרְיָ֧ה בֶן־מַעֲשֵׂיָ֛ה בֶּן־עֲנָֽנְיָ֖ה אֵ֥צֶל בֵּיתֽוֹ׃{ס}
+אַחֲרָ֨יו הֶחֱזִ֧יק בִּנְיָמִ֛ן וְחַשּׁ֖וּב נֶ֣גֶד בֵּיתָ֑ם {ס} אַחֲרָ֣יו הֶחֱזִ֗יק עֲזַרְיָ֧ה בֶן־מַעֲשֵׂיָ֛ה בֶּן־עֲנָֽנְיָ֖ה אֵ֥צֶל בֵּיתֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -914,7 +914,7 @@ After him, Binui the son of Chenadad added a second measure, from the house of A
 [https://torahapp.org/share/book/Nehemiah/r/3:25](https://torahapp.org/share/book/Nehemiah/r/3:25)
 
 
-פָּלָ֣ל בֶּן־אוּזַי֮ מִנֶּ֣גֶד הַמִּקְצ֒וֹעַ֒ וְהַמִּגְדָּ֗ל הַיּוֹצֵא֙ מִבֵּ֤ית הַמֶּ֙לֶךְ֙ הָֽעֶלְי֔וֹן אֲשֶׁ֖ר לַחֲצַ֣ר הַמַּטָּרָ֑ה אַחֲרָ֖יו פְּדָיָ֥ה בֶן־פַּרְעֹֽשׁ׃{ס}
+פָּלָ֣ל בֶּן־אוּזַי֮ מִנֶּ֣גֶד הַמִּקְצ֒וֹעַ֒ וְהַמִּגְדָּ֗ל הַיּוֹצֵא֙ מִבֵּ֤ית הַמֶּ֙לֶךְ֙ הָֽעֶלְי֔וֹן אֲשֶׁ֖ר לַחֲצַ֣ר הַמַּטָּרָ֑ה אַחֲרָ֖יו פְּדָיָ֥ה בֶן־פַּרְעֹֽשׁ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -930,7 +930,7 @@ Pallal the son of Uzzai [added] opposite the corner and the tower projecting fro
 [https://torahapp.org/share/book/Nehemiah/r/3:26](https://torahapp.org/share/book/Nehemiah/r/3:26)
 
 
-וְהַ֨נְּתִינִ֔ים הָי֥וּ יֹשְׁבִ֖ים בָּעֹ֑פֶל עַ֠ד נֶ֜גֶד שַׁ֤עַר הַמַּ֙יִם֙ לַמִּזְרָ֔ח וְהַמִּגְדָּ֖ל הַיּוֹצֵֽא׃{ס}
+וְהַ֨נְּתִינִ֔ים הָי֥וּ יֹשְׁבִ֖ים בָּעֹ֑פֶל עַ֠ד נֶ֜גֶד שַׁ֤עַר הַמַּ֙יִם֙ לַמִּזְרָ֔ח וְהַמִּגְדָּ֖ל הַיּוֹצֵֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -962,7 +962,7 @@ After them, the Tekoites added a second measure opposite the great projecting to
 [https://torahapp.org/share/book/Nehemiah/r/3:28](https://torahapp.org/share/book/Nehemiah/r/3:28)
 
 
-מֵעַ֣ל**׀** שַׁ֣עַר הַסּוּסִ֗ים הֶחֱזִ֙יקוּ֙ הַכֹּ֣הֲנִ֔ים אִ֖ישׁ לְנֶ֥גֶד בֵּיתֽוֹ׃{ס}
+מֵעַ֣ל **׀** שַׁ֣עַר הַסּוּסִ֗ים הֶחֱזִ֙יקוּ֙ הַכֹּ֣הֲנִ֔ים אִ֖ישׁ לְנֶ֥גֶד בֵּיתֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -978,7 +978,7 @@ Above the Horse Gate, the priests added, each opposite his house.
 [https://torahapp.org/share/book/Nehemiah/r/3:29](https://torahapp.org/share/book/Nehemiah/r/3:29)
 
 
-אַחֲרָ֧יו הֶחֱזִ֛יק צָד֥וֹק בֶּן־אִמֵּ֖ר נֶ֣גֶד בֵּית֑וֹ{ס}וְאַחֲרָ֤יו הֶחֱזִיק֙ שְׁמַֽעְיָ֣ה בֶן־שְׁכַנְיָ֔ה שֹׁמֵ֖ר שַׁ֥עַר הַמִּזְרָֽח׃{ס}
+אַחֲרָ֧יו הֶחֱזִ֛יק צָד֥וֹק בֶּן־אִמֵּ֖ר נֶ֣גֶד בֵּית֑וֹ {ס} וְאַחֲרָ֤יו הֶחֱזִיק֙ שְׁמַֽעְיָ֣ה בֶן־שְׁכַנְיָ֔ה שֹׁמֵ֖ר שַׁ֥עַר הַמִּזְרָֽח׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -994,7 +994,7 @@ After them, Tzaddok the son of Immer added opposite his house, and after him, Sh
 [https://torahapp.org/share/book/Nehemiah/r/3:30](https://torahapp.org/share/book/Nehemiah/r/3:30)
 
 
-(אחרי) [אַחֲרָ֨יו] הֶחֱזִ֜יק חֲנַנְיָ֣ה בֶן־שֶׁלֶמְיָ֗ה וְחָנ֧וּן בֶּן־צָלָ֛ף הַשִּׁשִּׁ֖י מִדָּ֣ה שֵׁנִ֑י{ס}אַחֲרָ֣יו הֶחֱזִ֗יק מְשֻׁלָּם֙ בֶּן־בֶּ֣רֶכְיָ֔ה נֶ֖גֶד נִשְׁכָּתֽוֹ׃{ס}
+(אחרי) [אַחֲרָ֨יו] הֶחֱזִ֜יק חֲנַנְיָ֣ה בֶן־שֶׁלֶמְיָ֗ה וְחָנ֧וּן בֶּן־צָלָ֛ף הַשִּׁשִּׁ֖י מִדָּ֣ה שֵׁנִ֑י {ס} אַחֲרָ֣יו הֶחֱזִ֗יק מְשֻׁלָּם֙ בֶּן־בֶּ֣רֶכְיָ֔ה נֶ֖גֶד נִשְׁכָּתֽוֹ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -1026,7 +1026,7 @@ After him, Malkiyah the son of the Tzorfi added until the house of the Nethinim 
 [https://torahapp.org/share/book/Nehemiah/r/3:32](https://torahapp.org/share/book/Nehemiah/r/3:32)
 
 
-וּבֵ֨ין עֲלִיַּ֤ת הַפִּנָּה֙ לְשַׁ֣עַר הַצֹּ֔אן הֶחֱזִ֥יקוּ הַצֹּרְפִ֖ים וְהָרֹכְלִֽים׃{פ}
+וּבֵ֨ין עֲלִיַּ֤ת הַפִּנָּה֙ לְשַׁ֣עַר הַצֹּ֔אן הֶחֱזִ֥יקוּ הַצֹּרְפִ֖ים וְהָרֹכְלִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1058,7 +1058,7 @@ And it was, when Sanvalet heard that we were building the wall, he was irate and
 [https://torahapp.org/share/book/Nehemiah/r/3:34](https://torahapp.org/share/book/Nehemiah/r/3:34)
 
 
-וַיֹּ֣אמֶר**׀** לִפְנֵ֣י אֶחָ֗יו וְחֵיל֙ שֹֽׁמְר֔וֹן וַיֹּ֕אמֶר מָ֛ה הַיְּהוּדִ֥ים הָאֲמֵלָלִ֖ים עֹשִׂ֑ים הֲיַעַזְב֨וּ לָהֶ֤ם הֲיִזְבָּ֙חוּ֙ הַיְכַלּ֣וּ בַיּ֔וֹם הַיְחַיּ֧וּ אֶת־הָאֲבָנִ֛ים מֵעֲרֵמ֥וֹת הֶעָפָ֖ר וְהֵ֥מָּה שְׂרוּפֽוֹת׃
+וַיֹּ֣אמֶר **׀** לִפְנֵ֣י אֶחָ֗יו וְחֵיל֙ שֹֽׁמְר֔וֹן וַיֹּ֕אמֶר מָ֛ה הַיְּהוּדִ֥ים הָאֲמֵלָלִ֖ים עֹשִׂ֑ים הֲיַעַזְב֨וּ לָהֶ֤ם הֲיִזְבָּ֙חוּ֙ הַיְכַלּ֣וּ בַיּ֔וֹם הַיְחַיּ֧וּ אֶת־הָאֲבָנִ֛ים מֵעֲרֵמ֥וֹת הֶעָפָ֖ר וְהֵ֥מָּה שְׂרוּפֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1074,7 +1074,7 @@ And he said before his brothers and the host of Shomron [(oppressors of Judah)].
 [https://torahapp.org/share/book/Nehemiah/r/3:35](https://torahapp.org/share/book/Nehemiah/r/3:35)
 
 
-וְטוֹבִיָּ֥ה הָעַמֹּנִ֖י אֶצְל֑וֹ וַיֹּ֗אמֶר גַּ֚ם אֲשֶׁר־הֵ֣ם בּוֹנִ֔ים אִם־יַעֲלֶ֣ה שׁוּעָ֔ל וּפָרַ֖ץ חוֹמַ֥ת אַבְנֵיהֶֽם׃{פ}
+וְטוֹבִיָּ֥ה הָעַמֹּנִ֖י אֶצְל֑וֹ וַיֹּ֗אמֶר גַּ֚ם אֲשֶׁר־הֵ֣ם בּוֹנִ֔ים אִם־יַעֲלֶ֣ה שׁוּעָ֔ל וּפָרַ֖ץ חוֹמַ֥ת אַבְנֵיהֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1122,7 +1122,7 @@ And do not cover up their transgressions, and do not erase their sins from befor
 [https://torahapp.org/share/book/Nehemiah/r/3:38](https://torahapp.org/share/book/Nehemiah/r/3:38)
 
 
-וַנִּבְנֶה֙ אֶת־הַ֣חוֹמָ֔ה וַתִּקָּשֵׁ֥ר כׇּל־הַחוֹמָ֖ה עַד־חֶצְיָ֑הּ וַיְהִ֧י לֵ֦ב לָעָ֖ם לַעֲשֽׂוֹת׃{פ}
+וַנִּבְנֶה֙ אֶת־הַ֣חוֹמָ֔ה וַתִּקָּשֵׁ֥ר כׇּל־הַחוֹמָ֖ה עַד־חֶצְיָ֑הּ וַיְהִ֧י לֵ֦ב לָעָ֖ם לַעֲשֽׂוֹת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1253,7 +1253,7 @@ And I positioned beneath that place [(around Jerusalem)] behind the wall [(on th
 [https://torahapp.org/share/book/Nehemiah/r/4:8](https://torahapp.org/share/book/Nehemiah/r/4:8)
 
 
-וָאֵ֣רֶא וָאָק֗וּם וָאֹמַ֞ר אֶל־הַחֹרִ֤ים וְאֶל־הַסְּגָנִים֙ וְאֶל־יֶ֣תֶר הָעָ֔ם אַל־תִּֽירְא֖וּ מִפְּנֵיהֶ֑ם אֶת־אֲדֹנָ֞י הַגָּד֤וֹל וְהַנּוֹרָא֙ זְכֹ֔רוּ וְהִֽלָּחֲמ֗וּ עַל־אֲחֵיכֶם֙ בְּנֵיכֶ֣ם וּבְנֹתֵיכֶ֔ם נְשֵׁיכֶ֖ם וּבָתֵּיכֶֽם׃{פ}
+וָאֵ֣רֶא וָאָק֗וּם וָאֹמַ֞ר אֶל־הַחֹרִ֤ים וְאֶל־הַסְּגָנִים֙ וְאֶל־יֶ֣תֶר הָעָ֔ם אַל־תִּֽירְא֖וּ מִפְּנֵיהֶ֑ם אֶת־אֲדֹנָ֞י הַגָּד֤וֹל וְהַנּוֹרָא֙ זְכֹ֔רוּ וְהִֽלָּחֲמ֗וּ עַל־אֲחֵיכֶם֙ בְּנֵיכֶ֣ם וּבְנֹתֵיכֶ֔ם נְשֵׁיכֶ֖ם וּבָתֵּיכֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1285,7 +1285,7 @@ And it was, when our foes heard that [their intent] was known to us, G-d destroy
 [https://torahapp.org/share/book/Nehemiah/r/4:10](https://torahapp.org/share/book/Nehemiah/r/4:10)
 
 
-וַיְהִ֣י**׀** מִן־הַיּ֣וֹם הַה֗וּא חֲצִ֣י נְעָרַי֮ עֹשִׂ֣ים בַּמְּלָאכָה֒ וְחֶצְיָ֗ם מַחֲזִיקִים֙ וְהָרְמָחִ֣ים הַמָּגִנִּ֔ים וְהַקְּשָׁת֖וֹת וְהַשִּׁרְיֹנִ֑ים וְהַ֨שָּׂרִ֔ים אַחֲרֵ֖י כׇּל־בֵּ֥ית יְהוּדָֽה׃
+וַיְהִ֣י **׀** מִן־הַיּ֣וֹם הַה֗וּא חֲצִ֣י נְעָרַי֮ עֹשִׂ֣ים בַּמְּלָאכָה֒ וְחֶצְיָ֗ם מַחֲזִיקִים֙ וְהָרְמָחִ֣ים הַמָּגִנִּ֔ים וְהַקְּשָׁת֖וֹת וְהַשִּׁרְיֹנִ֑ים וְהַ֨שָּׂרִ֔ים אַחֲרֵ֖י כׇּל־בֵּ֥ית יְהוּדָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1397,7 +1397,7 @@ Also at that time I said to the people: Let each man and his youth spend the nig
 [https://torahapp.org/share/book/Nehemiah/r/4:17](https://torahapp.org/share/book/Nehemiah/r/4:17)
 
 
-וְאֵ֨ין אֲנִ֜י וְאַחַ֣י וּנְעָרַ֗י וְאַנְשֵׁ֤י הַמִּשְׁמָר֙ אֲשֶׁ֣ר אַחֲרַ֔י אֵין־אֲנַ֥חְנוּ פֹשְׁטִ֖ים בְּגָדֵ֑ינוּ אִ֖ישׁ שִׁלְח֥וֹ הַמָּֽיִם׃{פ}
+וְאֵ֨ין אֲנִ֜י וְאַחַ֣י וּנְעָרַ֗י וְאַנְשֵׁ֤י הַמִּשְׁמָר֙ אֲשֶׁ֣ר אַחֲרַ֔י אֵין־אֲנַ֥חְנוּ פֹשְׁטִ֖ים בְּגָדֵ֑ינוּ אִ֖ישׁ שִׁלְח֥וֹ הַמָּֽיִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1528,7 +1528,7 @@ And my heart counseled me, and I quarreled with the nobles and the officers and 
 [https://torahapp.org/share/book/Nehemiah/r/5:8](https://torahapp.org/share/book/Nehemiah/r/5:8)
 
 
-וָאֹמְרָ֣ה לָהֶ֗ם אֲנַ֣חְנוּ קָ֠נִ֠ינוּ אֶת־אַחֵ֨ינוּ הַיְּהוּדִ֜ים הַנִּמְכָּרִ֤ים לַגּוֹיִם֙ כְּדֵ֣י בָ֔נוּ וְגַם־אַתֶּ֛ם תִּמְכְּר֥וּ אֶת־אֲחֵיכֶ֖ם וְנִמְכְּרוּ־לָ֑נוּ וַֽיַּחֲרִ֔ישׁוּ וְלֹ֥א מָצְא֖וּ דָּבָֽר׃{פ}
+וָאֹמְרָ֣ה לָהֶ֗ם אֲנַ֣חְנוּ קָ֠נִ֠ינוּ אֶת־אַחֵ֨ינוּ הַיְּהוּדִ֜ים הַנִּמְכָּרִ֤ים לַגּוֹיִם֙ כְּדֵ֣י בָ֔נוּ וְגַם־אַתֶּ֛ם תִּמְכְּר֥וּ אֶת־אֲחֵיכֶ֖ם וְנִמְכְּרוּ־לָ֑נוּ וַֽיַּחֲרִ֔ישׁוּ וְלֹ֥א מָצְא֖וּ דָּבָֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1624,7 +1624,7 @@ I also shook out my hem and said: So shall G d shake out every man who does not 
 [https://torahapp.org/share/book/Nehemiah/r/5:14](https://torahapp.org/share/book/Nehemiah/r/5:14)
 
 
-גַּ֞ם מִיּ֣וֹם**׀** אֲשֶׁר־צִוָּ֣ה אוֹתִ֗י לִהְי֣וֹת פֶּחָם֮ בְּאֶ֣רֶץ יְהוּדָה֒ מִשְּׁנַ֣ת עֶשְׂרִ֗ים וְ֠עַ֠ד שְׁנַ֨ת שְׁלֹשִׁ֤ים וּשְׁתַּ֙יִם֙ לְאַרְתַּחְשַׁ֣סְתְּא הַמֶּ֔לֶךְ שָׁנִ֖ים שְׁתֵּ֣ים עֶשְׂרֵ֑ה אֲנִ֣י וְאַחַ֔י לֶ֥חֶם הַפֶּחָ֖ה לֹ֥א אָכַֽלְתִּי׃
+גַּ֞ם מִיּ֣וֹם **׀** אֲשֶׁר־צִוָּ֣ה אוֹתִ֗י לִהְי֣וֹת פֶּחָם֮ בְּאֶ֣רֶץ יְהוּדָה֒ מִשְּׁנַ֣ת עֶשְׂרִ֗ים וְ֠עַ֠ד שְׁנַ֨ת שְׁלֹשִׁ֤ים וּשְׁתַּ֙יִם֙ לְאַרְתַּחְשַׁ֣סְתְּא הַמֶּ֔לֶךְ שָׁנִ֖ים שְׁתֵּ֣ים עֶשְׂרֵ֑ה אֲנִ֣י וְאַחַ֔י לֶ֥חֶם הַפֶּחָ֖ה לֹ֥א אָכַֽלְתִּי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1704,7 +1704,7 @@ And, one day's fare was one ox (and) five stuffed sheep; and [an abundance of] f
 [https://torahapp.org/share/book/Nehemiah/r/5:19](https://torahapp.org/share/book/Nehemiah/r/5:19)
 
 
-זׇכְרָה־לִּ֥י אֱלֹהַ֖י לְטוֹבָ֑ה כֹּ֥ל אֲשֶׁר־עָשִׂ֖יתִי עַל־הָעָ֥ם הַזֶּֽה׃{פ}
+זׇכְרָה־לִּ֥י אֱלֹהַ֖י לְטוֹבָ֑ה כֹּ֥ל אֲשֶׁר־עָשִׂ֖יתִי עַל־הָעָ֥ם הַזֶּֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1771,7 +1771,7 @@ And I sent to them messengers, saying: I am busy with a great project and I will
 [https://torahapp.org/share/book/Nehemiah/r/6:4](https://torahapp.org/share/book/Nehemiah/r/6:4)
 
 
-וַיִּשְׁלְח֥וּ אֵלַ֛י כַּדָּבָ֥ר הַזֶּ֖ה אַרְבַּ֣ע פְּעָמִ֑ים וָאָשִׁ֥יב אוֹתָ֖ם כַּדָּבָ֥ר הַזֶּֽה׃{פ}
+וַיִּשְׁלְח֥וּ אֵלַ֛י כַּדָּבָ֥ר הַזֶּ֖ה אַרְבַּ֣ע פְּעָמִ֑ים וָאָשִׁ֥יב אוֹתָ֖ם כַּדָּבָ֥ר הַזֶּֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1819,7 +1819,7 @@ In it, such words were written: It has been heard [(by all the gentiles)] and Ga
 [https://torahapp.org/share/book/Nehemiah/r/6:7](https://torahapp.org/share/book/Nehemiah/r/6:7)
 
 
-וְגַם־נְבִיאִ֡ים הֶעֱמַ֣דְתָּ לִקְרֹא֩ עָלֶ֨יךָ בִֽירוּשָׁלַ֜͏ִם לֵאמֹ֗ר מֶ֚לֶךְ בִּֽיהוּדָ֔ה וְעַתָּה֙ יִשָּׁמַ֣ע לַמֶּ֔לֶךְ כַּדְּבָרִ֖ים הָאֵ֑לֶּה וְעַתָּ֣ה לְכָ֔ה וְנִֽוָּעֲצָ֖ה יַחְדָּֽו׃{פ}
+וְגַם־נְבִיאִ֡ים הֶעֱמַ֣דְתָּ לִקְרֹא֩ עָלֶ֨יךָ בִֽירוּשָׁלַ֜͏ִם לֵאמֹ֗ר מֶ֚לֶךְ בִּֽיהוּדָ֔ה וְעַתָּה֙ יִשָּׁמַ֣ע לַמֶּ֔לֶךְ כַּדְּבָרִ֖ים הָאֵ֑לֶּה וְעַתָּ֣ה לְכָ֔ה וְנִֽוָּעֲצָ֖ה יַחְדָּֽו׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1915,7 +1915,7 @@ And I realized that, behold, not G-d had sent him (for he spoke [these things] t
 [https://torahapp.org/share/book/Nehemiah/r/6:13](https://torahapp.org/share/book/Nehemiah/r/6:13)
 
 
-לְמַ֤עַן שָׂכוּר֙ ה֔וּא לְמַֽעַן־אִירָ֥א וְאֶֽעֱשֶׂה־כֵּ֖ן וְחָטָ֑אתִי וְהָיָ֤ה לָהֶם֙ לְשֵׁ֣ם רָ֔ע לְמַ֖עַן יְחָֽרְפֽוּנִי׃{פ}
+לְמַ֤עַן שָׂכוּר֙ ה֔וּא לְמַֽעַן־אִירָ֥א וְאֶֽעֱשֶׂה־כֵּ֖ן וְחָטָ֑אתִי וְהָיָ֤ה לָהֶם֙ לְשֵׁ֣ם רָ֔ע לְמַ֖עַן יְחָֽרְפֽוּנִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1947,7 +1947,7 @@ Remember, my G-d, Toviah and Sanvalat [to punish them] for these deeds, as well 
 [https://torahapp.org/share/book/Nehemiah/r/6:15](https://torahapp.org/share/book/Nehemiah/r/6:15)
 
 
-וַתִּשְׁלַם֙ הַֽחוֹמָ֔ה בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה לֶאֱל֑וּל לַחֲמִשִּׁ֥ים וּשְׁנַ֖יִם יֽוֹם׃{פ}
+וַתִּשְׁלַם֙ הַֽחוֹמָ֔ה בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה לֶאֱל֑וּל לַחֲמִשִּׁ֥ים וּשְׁנַ֖יִם יֽוֹם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1979,7 +1979,7 @@ And when all of our foes heard and all the nations around us saw [(that the city
 [https://torahapp.org/share/book/Nehemiah/r/6:17](https://torahapp.org/share/book/Nehemiah/r/6:17)
 
 
-גַּ֣ם**׀** בַּיָּמִ֣ים הָהֵ֗ם מַרְבִּ֞ים חֹרֵ֤י יְהוּדָה֙ אִגְּרֹ֣תֵיהֶ֔ם הוֹלְכ֖וֹת עַל־טוֹבִיָּ֑ה וַאֲשֶׁ֥ר לְטוֹבִיָּ֖ה בָּא֥וֹת אֲלֵיהֶֽם׃
+גַּ֣ם **׀** בַּיָּמִ֣ים הָהֵ֗ם מַרְבִּ֞ים חֹרֵ֤י יְהוּדָה֙ אִגְּרֹ֣תֵיהֶ֔ם הוֹלְכ֖וֹת עַל־טוֹבִיָּ֑ה וַאֲשֶׁ֥ר לְטוֹבִיָּ֖ה בָּא֥וֹת אֲלֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2011,7 +2011,7 @@ For many in Judah were covenanted with him. For he was a son-in-law of Shechanya
 [https://torahapp.org/share/book/Nehemiah/r/6:19](https://torahapp.org/share/book/Nehemiah/r/6:19)
 
 
-גַּ֣ם טוֹבֹתָ֗יו הָי֤וּ אֹמְרִים֙ לְפָנַ֔י וּדְבָרַ֕י הָי֥וּ מוֹצִיאִ֖ים ל֑וֹ אִגְּר֛וֹת שָׁלַ֥ח טוֹבִיָּ֖ה לְיָֽרְאֵֽנִי׃{פ}
+גַּ֣ם טוֹבֹתָ֗יו הָי֤וּ אֹמְרִים֙ לְפָנַ֔י וּדְבָרַ֕י הָי֥וּ מוֹצִיאִ֖ים ל֑וֹ אִגְּר֛וֹת שָׁלַ֥ח טוֹבִיָּ֖ה לְיָֽרְאֵֽנִי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2094,7 +2094,7 @@ And the city was spacious and large, and the people few in its midst, and the ho
 [https://torahapp.org/share/book/Nehemiah/r/7:5](https://torahapp.org/share/book/Nehemiah/r/7:5)
 
 
-וַיִּתֵּ֤ן אֱלֹהַי֙ אֶל־לִבִּ֔י וָאֶקְבְּצָ֞ה אֶת־הַחֹרִ֧ים וְאֶת־הַסְּגָנִ֛ים וְאֶת־הָעָ֖ם לְהִתְיַחֵ֑שׂ וָֽאֶמְצָ֗א סֵ֤פֶר הַיַּ֙חַשׂ֙ הָעוֹלִ֣ים בָּרִאשׁוֹנָ֔ה וָאֶמְצָ֖א כָּת֥וּב בּֽוֹ׃{פ}
+וַיִּתֵּ֤ן אֱלֹהַי֙ אֶל־לִבִּ֔י וָאֶקְבְּצָ֞ה אֶת־הַחֹרִ֧ים וְאֶת־הַסְּגָנִ֛ים וְאֶת־הָעָ֖ם לְהִתְיַחֵ֑שׂ וָֽאֶמְצָ֗א סֵ֤פֶר הַיַּ֙חַשׂ֙ הָעוֹלִ֣ים בָּרִאשׁוֹנָ֔ה וָאֶמְצָ֖א כָּת֥וּב בּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2110,7 +2110,7 @@ And my G-d put it in my heart to gather the nobles and the officers and the peop
 [https://torahapp.org/share/book/Nehemiah/r/7:6](https://torahapp.org/share/book/Nehemiah/r/7:6)
 
 
-אֵ֣לֶּה**׀** בְּנֵ֣י הַמְּדִינָ֗ה הָעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֣ר הֶגְלָ֔ה נְבוּכַדְנֶצַּ֖ר מֶ֣לֶךְ בָּבֶ֑ל וַיָּשׁ֧וּבוּ לִֽירוּשָׁלַ֛͏ִם וְלִיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ׃
+אֵ֣לֶּה **׀** בְּנֵ֣י הַמְּדִינָ֗ה הָעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֣ר הֶגְלָ֔ה נְבוּכַדְנֶצַּ֖ר מֶ֣לֶךְ בָּבֶ֑ל וַיָּשׁ֧וּבוּ לִֽירוּשָׁלַ֛͏ִם וְלִיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2126,7 +2126,7 @@ These are the men of the land [(Eretz Yisrael)] who went up from the captivity o
 [https://torahapp.org/share/book/Nehemiah/r/7:7](https://torahapp.org/share/book/Nehemiah/r/7:7)
 
 
-הַבָּאִ֣ים עִם־זְרֻבָּבֶ֗ל יֵשׁ֡וּעַ נְחֶמְיָ֡ה עֲ֠זַרְיָ֠ה רַֽעַמְיָ֨ה נַחֲמָ֜נִי מׇרְדֳּכַ֥י בִּלְשָׁ֛ן מִסְפֶּ֥רֶת בִּגְוַ֖י נְח֣וּם בַּעֲנָ֑ה מִסְפַּ֕ר אַנְשֵׁ֖י עַ֥ם יִשְׂרָאֵֽל׃{ס}
+הַבָּאִ֣ים עִם־זְרֻבָּבֶ֗ל יֵשׁ֡וּעַ נְחֶמְיָ֡ה עֲ֠זַרְיָ֠ה רַֽעַמְיָ֨ה נַחֲמָ֜נִי מׇרְדֳּכַ֥י בִּלְשָׁ֛ן מִסְפֶּ֥רֶת בִּגְוַ֖י נְח֣וּם בַּעֲנָ֑ה מִסְפַּ֕ר אַנְשֵׁ֖י עַ֥ם יִשְׂרָאֵֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2142,7 +2142,7 @@ Those who came with Zerubavel: Yeshua [(Yehoshua the son of Yehotzadak, the high
 [https://torahapp.org/share/book/Nehemiah/r/7:8](https://torahapp.org/share/book/Nehemiah/r/7:8)
 
 
-בְּנֵ֣י פַרְעֹ֔שׁ אַלְפַּ֕יִם מֵאָ֖ה וְשִׁבְעִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י פַרְעֹ֔שׁ אַלְפַּ֕יִם מֵאָ֖ה וְשִׁבְעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2158,7 +2158,7 @@ The men of Parosh, two thousand and one hundred and seventy-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:9](https://torahapp.org/share/book/Nehemiah/r/7:9)
 
 
-בְּנֵ֣י שְׁפַטְיָ֔ה שְׁלֹ֥שׁ מֵא֖וֹת שִׁבְעִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י שְׁפַטְיָ֔ה שְׁלֹ֥שׁ מֵא֖וֹת שִׁבְעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2174,7 +2174,7 @@ The men of Shefatyah, three hundred and seventy-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:10](https://torahapp.org/share/book/Nehemiah/r/7:10)
 
 
-בְּנֵ֣י אָרַ֔ח שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י אָרַ֔ח שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2190,7 +2190,7 @@ The men of Arach, three hundred and fifty-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:11](https://torahapp.org/share/book/Nehemiah/r/7:11)
 
 
-בְּנֵֽי־פַחַ֥ת מוֹאָ֛ב לִבְנֵ֥י יֵשׁ֖וּעַ וְיוֹאָ֑ב אַלְפַּ֕יִם וּשְׁמֹנֶ֥ה מֵא֖וֹת שְׁמֹנָ֥ה עָשָֽׂר׃{ס}
+בְּנֵֽי־פַחַ֥ת מוֹאָ֛ב לִבְנֵ֥י יֵשׁ֖וּעַ וְיוֹאָ֑ב אַלְפַּ֕יִם וּשְׁמֹנֶ֥ה מֵא֖וֹת שְׁמֹנָ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2206,7 +2206,7 @@ The men of the governor of Moav: Of the men of Yeshua and Yoav, two thousand and
 [https://torahapp.org/share/book/Nehemiah/r/7:12](https://torahapp.org/share/book/Nehemiah/r/7:12)
 
 
-בְּנֵ֣י עֵילָ֔ם אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃{ס}
+בְּנֵ֣י עֵילָ֔ם אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2222,7 +2222,7 @@ The men of Eilam, one thousand and two hundred and fifty-four.
 [https://torahapp.org/share/book/Nehemiah/r/7:13](https://torahapp.org/share/book/Nehemiah/r/7:13)
 
 
-בְּנֵ֣י זַתּ֔וּא שְׁמֹנֶ֥ה מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֣י זַתּ֔וּא שְׁמֹנֶ֥ה מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2238,7 +2238,7 @@ The men of Zatu, eight hundred and forty-five.
 [https://torahapp.org/share/book/Nehemiah/r/7:14](https://torahapp.org/share/book/Nehemiah/r/7:14)
 
 
-בְּנֵ֣י זַכָּ֔י שְׁבַ֥ע מֵא֖וֹת וְשִׁשִּֽׁים׃{ס}
+בְּנֵ֣י זַכָּ֔י שְׁבַ֥ע מֵא֖וֹת וְשִׁשִּֽׁים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2254,7 +2254,7 @@ The men of Zakkai, seven hundred and sixty.
 [https://torahapp.org/share/book/Nehemiah/r/7:15](https://torahapp.org/share/book/Nehemiah/r/7:15)
 
 
-בְּנֵ֣י בִנּ֔וּי שֵׁ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁמֹנָֽה׃{ס}
+בְּנֵ֣י בִנּ֔וּי שֵׁ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2270,7 +2270,7 @@ The men of Binui, six hundred and forty-eight.
 [https://torahapp.org/share/book/Nehemiah/r/7:16](https://torahapp.org/share/book/Nehemiah/r/7:16)
 
 
-בְּנֵ֣י בֵבָ֔י שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃{ס}
+בְּנֵ֣י בֵבָ֔י שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2286,7 +2286,7 @@ The men of Bevai, six hundred and twenty-eight.
 [https://torahapp.org/share/book/Nehemiah/r/7:17](https://torahapp.org/share/book/Nehemiah/r/7:17)
 
 
-בְּנֵ֣י עַזְגָּ֔ד אַלְפַּ֕יִם שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י עַזְגָּ֔ד אַלְפַּ֕יִם שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2302,7 +2302,7 @@ The men of Azgad, two thousand and three hundred and twenty-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:18](https://torahapp.org/share/book/Nehemiah/r/7:18)
 
 
-בְּנֵי֙ אֲדֹ֣נִיקָ֔ם שֵׁ֥שׁ מֵא֖וֹת שִׁשִּׁ֥ים וְשִׁבְעָֽה׃{ס}
+בְּנֵי֙ אֲדֹ֣נִיקָ֔ם שֵׁ֥שׁ מֵא֖וֹת שִׁשִּׁ֥ים וְשִׁבְעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2318,7 +2318,7 @@ The men of Adonikam, six hundred and sixty-seven.
 [https://torahapp.org/share/book/Nehemiah/r/7:19](https://torahapp.org/share/book/Nehemiah/r/7:19)
 
 
-בְּנֵ֣י בִגְוָ֔י אַלְפַּ֖יִם שִׁשִּׁ֥ים וְשִׁבְעָֽה׃{ס}
+בְּנֵ֣י בִגְוָ֔י אַלְפַּ֖יִם שִׁשִּׁ֥ים וְשִׁבְעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2334,7 +2334,7 @@ The men of Bigvai, two thousand and sixty-seven.
 [https://torahapp.org/share/book/Nehemiah/r/7:20](https://torahapp.org/share/book/Nehemiah/r/7:20)
 
 
-בְּנֵ֣י עָדִ֔ין שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֣י עָדִ֔ין שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2350,7 +2350,7 @@ The men of Adin, six hundred and fifty-five.
 [https://torahapp.org/share/book/Nehemiah/r/7:21](https://torahapp.org/share/book/Nehemiah/r/7:21)
 
 
-בְּנֵֽי־אָטֵ֥ר לְחִזְקִיָּ֖ה תִּשְׁעִ֥ים וּשְׁמֹנָֽה׃{ס}
+בְּנֵֽי־אָטֵ֥ר לְחִזְקִיָּ֖ה תִּשְׁעִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2366,7 +2366,7 @@ The men of Ater, of Chizkiyah, ninety-eight.
 [https://torahapp.org/share/book/Nehemiah/r/7:22](https://torahapp.org/share/book/Nehemiah/r/7:22)
 
 
-בְּנֵ֣י חָשֻׁ֔ם שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃{ס}
+בְּנֵ֣י חָשֻׁ֔ם שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2382,7 +2382,7 @@ The men of Chusham, three hundred and twenty-eight.
 [https://torahapp.org/share/book/Nehemiah/r/7:23](https://torahapp.org/share/book/Nehemiah/r/7:23)
 
 
-בְּנֵ֣י בֵצָ֔י שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאַרְבָּעָֽה׃{ס}
+בְּנֵ֣י בֵצָ֔י שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2398,7 +2398,7 @@ The men of Beitzai, three hundred and twenty-four.
 [https://torahapp.org/share/book/Nehemiah/r/7:24](https://torahapp.org/share/book/Nehemiah/r/7:24)
 
 
-בְּנֵ֣י חָרִ֔יף מֵאָ֖ה שְׁנֵ֥ים עָשָֽׂר׃{ס}
+בְּנֵ֣י חָרִ֔יף מֵאָ֖ה שְׁנֵ֥ים עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2414,7 +2414,7 @@ The men of Charif, one hundred and twelve.
 [https://torahapp.org/share/book/Nehemiah/r/7:25](https://torahapp.org/share/book/Nehemiah/r/7:25)
 
 
-בְּנֵ֥י גִבְע֖וֹן תִּשְׁעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֥י גִבְע֖וֹן תִּשְׁעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2430,7 +2430,7 @@ The men of Giveon, ninety-five.
 [https://torahapp.org/share/book/Nehemiah/r/7:26](https://torahapp.org/share/book/Nehemiah/r/7:26)
 
 
-אַנְשֵׁ֤י בֵֽית־לֶ֙חֶם֙ וּנְטֹפָ֔ה מֵאָ֖ה שְׁמֹנִ֥ים וּשְׁמֹנָֽה׃{ס}
+אַנְשֵׁ֤י בֵֽית־לֶ֙חֶם֙ וּנְטֹפָ֔ה מֵאָ֖ה שְׁמֹנִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2446,7 +2446,7 @@ The men of Beth-lechem and Netofa, one hundred and eighty-five.
 [https://torahapp.org/share/book/Nehemiah/r/7:27](https://torahapp.org/share/book/Nehemiah/r/7:27)
 
 
-אַנְשֵׁ֣י עֲנָת֔וֹת מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃{ס}
+אַנְשֵׁ֣י עֲנָת֔וֹת מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2462,7 +2462,7 @@ The men of Anathoth, one hundred and twenty-eight.
 [https://torahapp.org/share/book/Nehemiah/r/7:28](https://torahapp.org/share/book/Nehemiah/r/7:28)
 
 
-אַנְשֵׁ֥י בֵית־עַזְמָ֖וֶת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃{ס}
+אַנְשֵׁ֥י בֵית־עַזְמָ֖וֶת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2478,7 +2478,7 @@ The men of Beth-azmaveth, forty-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:29](https://torahapp.org/share/book/Nehemiah/r/7:29)
 
 
-אַנְשֵׁ֨י קִרְיַ֤ת יְעָרִים֙ כְּפִירָ֣ה וּבְאֵר֔וֹת שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+אַנְשֵׁ֨י קִרְיַ֤ת יְעָרִים֙ כְּפִירָ֣ה וּבְאֵר֔וֹת שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2494,7 +2494,7 @@ The men of Kiryath-ye'arim, Kefirah, and Be'eiroth, seven hundred and forty-thre
 [https://torahapp.org/share/book/Nehemiah/r/7:30](https://torahapp.org/share/book/Nehemiah/r/7:30)
 
 
-אַנְשֵׁ֤י הָֽרָמָה֙ וָגָ֔בַע שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאֶחָֽד׃{ס}
+אַנְשֵׁ֤י הָֽרָמָה֙ וָגָ֔בַע שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאֶחָֽד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2510,7 +2510,7 @@ The men of Haramah and Gava, six hundred and twenty-one.
 [https://torahapp.org/share/book/Nehemiah/r/7:31](https://torahapp.org/share/book/Nehemiah/r/7:31)
 
 
-אַנְשֵׁ֣י מִכְמָ֔ס מֵאָ֖ה וְעֶשְׂרִ֥ים וּשְׁנָֽיִם׃{ס}
+אַנְשֵׁ֣י מִכְמָ֔ס מֵאָ֖ה וְעֶשְׂרִ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2526,7 +2526,7 @@ The men of Michmas, one hundred and twenty-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:32](https://torahapp.org/share/book/Nehemiah/r/7:32)
 
 
-אַנְשֵׁ֤י בֵֽית־אֵל֙ וְהָעָ֔י מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+אַנְשֵׁ֤י בֵֽית־אֵל֙ וְהָעָ֔י מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2542,7 +2542,7 @@ The men of Beth-el and Ai, one hundred and twenty-three.
 [https://torahapp.org/share/book/Nehemiah/r/7:33](https://torahapp.org/share/book/Nehemiah/r/7:33)
 
 
-אַנְשֵׁ֥י נְב֛וֹ אַחֵ֖ר חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃{ס}
+אַנְשֵׁ֥י נְב֛וֹ אַחֵ֖ר חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2558,7 +2558,7 @@ The men of Nevo-acher, fifty-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:34](https://torahapp.org/share/book/Nehemiah/r/7:34)
 
 
-בְּנֵי֙ עֵילָ֣ם אַחֵ֔ר אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃{ס}
+בְּנֵי֙ עֵילָ֣ם אַחֵ֔ר אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2574,7 +2574,7 @@ The men of Eilam-acher, one thousand and two hundred and fifty-four.
 [https://torahapp.org/share/book/Nehemiah/r/7:35](https://torahapp.org/share/book/Nehemiah/r/7:35)
 
 
-בְּנֵ֣י חָרִ֔ם שְׁלֹ֥שׁ מֵא֖וֹת וְעֶשְׂרִֽים׃{ס}
+בְּנֵ֣י חָרִ֔ם שְׁלֹ֥שׁ מֵא֖וֹת וְעֶשְׂרִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2590,7 +2590,7 @@ The men of Charim, three hundred and twenty.
 [https://torahapp.org/share/book/Nehemiah/r/7:36](https://torahapp.org/share/book/Nehemiah/r/7:36)
 
 
-בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2606,7 +2606,7 @@ The men of Yerecho, three hundred and forty-five.
 [https://torahapp.org/share/book/Nehemiah/r/7:37](https://torahapp.org/share/book/Nehemiah/r/7:37)
 
 
-בְּנֵי־לֹד֙ חָדִ֣יד וְאֹנ֔וֹ שְׁבַ֥ע מֵא֖וֹת וְעֶשְׂרִ֥ים וְאֶחָֽד׃{ס}
+בְּנֵי־לֹד֙ חָדִ֣יד וְאֹנ֔וֹ שְׁבַ֥ע מֵא֖וֹת וְעֶשְׂרִ֥ים וְאֶחָֽד׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2622,7 +2622,7 @@ The men of Lod, Chadid, and Ono, seven hundred and twenty-one.
 [https://torahapp.org/share/book/Nehemiah/r/7:38](https://torahapp.org/share/book/Nehemiah/r/7:38)
 
 
-בְּנֵ֣י סְנָאָ֔ה שְׁלֹ֣שֶׁת אֲלָפִ֔ים תְּשַׁ֥ע מֵא֖וֹת וּשְׁלֹשִֽׁים׃{פ}
+בְּנֵ֣י סְנָאָ֔ה שְׁלֹ֣שֶׁת אֲלָפִ֔ים תְּשַׁ֥ע מֵא֖וֹת וּשְׁלֹשִֽׁים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2638,7 +2638,7 @@ The men of Sena'ah, three thousand and nine hundred and thirty.
 [https://torahapp.org/share/book/Nehemiah/r/7:39](https://torahapp.org/share/book/Nehemiah/r/7:39)
 
 
-הַֽכֹּהֲנִ֑ים בְּנֵ֤י יְדַֽעְיָה֙ לְבֵ֣ית יֵשׁ֔וּעַ תְּשַׁ֥ע מֵא֖וֹת שִׁבְעִ֥ים וּשְׁלֹשָֽׁה׃{ס}
+הַֽכֹּהֲנִ֑ים בְּנֵ֤י יְדַֽעְיָה֙ לְבֵ֣ית יֵשׁ֔וּעַ תְּשַׁ֥ע מֵא֖וֹת שִׁבְעִ֥ים וּשְׁלֹשָֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2654,7 +2654,7 @@ The priests: the children of Yedayah of the house of Yeshua, nine hundred and se
 [https://torahapp.org/share/book/Nehemiah/r/7:40](https://torahapp.org/share/book/Nehemiah/r/7:40)
 
 
-בְּנֵ֣י אִמֵּ֔ר אֶ֖לֶף חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃{ס}
+בְּנֵ֣י אִמֵּ֔ר אֶ֖לֶף חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2670,7 +2670,7 @@ The men of Immer, one thousand and fifty-two.
 [https://torahapp.org/share/book/Nehemiah/r/7:41](https://torahapp.org/share/book/Nehemiah/r/7:41)
 
 
-בְּנֵ֣י פַשְׁח֔וּר אֶ֕לֶף מָאתַ֖יִם אַרְבָּעִ֥ים וְשִׁבְעָֽה׃{ס}
+בְּנֵ֣י פַשְׁח֔וּר אֶ֕לֶף מָאתַ֖יִם אַרְבָּעִ֥ים וְשִׁבְעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2686,7 +2686,7 @@ The men of Pashchur, one thousand and two hundred and forty-seven.
 [https://torahapp.org/share/book/Nehemiah/r/7:42](https://torahapp.org/share/book/Nehemiah/r/7:42)
 
 
-בְּנֵ֣י חָרִ֔ם אֶ֖לֶף שִׁבְעָ֥ה עָשָֽׂר׃{ס}
+בְּנֵ֣י חָרִ֔ם אֶ֖לֶף שִׁבְעָ֥ה עָשָֽׂר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2702,7 +2702,7 @@ The men of Charim, one thousand and seventeen.
 [https://torahapp.org/share/book/Nehemiah/r/7:43](https://torahapp.org/share/book/Nehemiah/r/7:43)
 
 
-הַלְוִיִּ֑ם בְּנֵֽי־יֵשׁ֧וּעַ לְקַדְמִיאֵ֛ל לִבְנֵ֥י לְהוֹדְוָ֖ה שִׁבְעִ֥ים וְאַרְבָּעָֽה׃{ס}
+הַלְוִיִּ֑ם בְּנֵֽי־יֵשׁ֧וּעַ לְקַדְמִיאֵ֛ל לִבְנֵ֥י לְהוֹדְוָ֖ה שִׁבְעִ֥ים וְאַרְבָּעָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2718,7 +2718,7 @@ The Levites: the men of Yeshua and Kadmiel, of the sons of Hodvah, seventy-four.
 [https://torahapp.org/share/book/Nehemiah/r/7:44](https://torahapp.org/share/book/Nehemiah/r/7:44)
 
 
-הַֽמְשֹׁרְרִ֑ים בְּנֵ֣י אָסָ֔ף מֵאָ֖ה אַרְבָּעִ֥ים וּשְׁמֹנָֽה׃{ס}
+הַֽמְשֹׁרְרִ֑ים בְּנֵ֣י אָסָ֔ף מֵאָ֖ה אַרְבָּעִ֥ים וּשְׁמֹנָֽה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2734,7 +2734,7 @@ The singers, the men of Asaf, one hundred and forty-eight.
 [https://torahapp.org/share/book/Nehemiah/r/7:45](https://torahapp.org/share/book/Nehemiah/r/7:45)
 
 
-הַשֹּֽׁעֲרִ֗ים בְּנֵֽי־שַׁלֻּ֤ם בְּנֵֽי־אָטֵר֙ בְּנֵֽי־טַלְמֹ֣ן בְּנֵֽי־עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י מֵאָ֖ה שְׁלֹשִׁ֥ים וּשְׁמֹנָֽה׃{פ}
+הַשֹּֽׁעֲרִ֗ים בְּנֵֽי־שַׁלֻּ֤ם בְּנֵֽי־אָטֵר֙ בְּנֵֽי־טַלְמֹ֣ן בְּנֵֽי־עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י מֵאָ֖ה שְׁלֹשִׁ֥ים וּשְׁמֹנָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2750,7 +2750,7 @@ The gatekeepers: the sons of Shalum, the sons of Ater, the sons of Talmon, the s
 [https://torahapp.org/share/book/Nehemiah/r/7:46](https://torahapp.org/share/book/Nehemiah/r/7:46)
 
 
-הַנְּתִינִ֑ים בְּנֵי־צִחָ֥א בְנֵי־חֲשֻׂפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃{ס}
+הַנְּתִינִ֑ים בְּנֵי־צִחָ֥א בְנֵי־חֲשֻׂפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2766,7 +2766,7 @@ The Nethinim [(hewers of wood and drawers of water)]: the sons of Tzicha, the so
 [https://torahapp.org/share/book/Nehemiah/r/7:47](https://torahapp.org/share/book/Nehemiah/r/7:47)
 
 
-בְּנֵי־קֵירֹ֥ס בְּנֵי־סִיעָ֖א בְּנֵ֥י פָדֽוֹן׃{ס}
+בְּנֵי־קֵירֹ֥ס בְּנֵי־סִיעָ֖א בְּנֵ֥י פָדֽוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2782,7 +2782,7 @@ The sons of Keros, the sons of Sia, the sons of Padon.
 [https://torahapp.org/share/book/Nehemiah/r/7:48](https://torahapp.org/share/book/Nehemiah/r/7:48)
 
 
-בְּנֵי־לְבָנָ֥ה בְנֵי־חֲגָבָ֖א בְּנֵ֥י שַׁלְמָֽי׃{ס}
+בְּנֵי־לְבָנָ֥ה בְנֵי־חֲגָבָ֖א בְּנֵ֥י שַׁלְמָֽי׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2798,7 +2798,7 @@ The sons of Levana, the sons of Chagava, the sons of Salmai.
 [https://torahapp.org/share/book/Nehemiah/r/7:49](https://torahapp.org/share/book/Nehemiah/r/7:49)
 
 
-בְּנֵי־חָנָ֥ן בְּנֵי־גִדֵּ֖ל בְּנֵי־גָֽחַר׃{ס}
+בְּנֵי־חָנָ֥ן בְּנֵי־גִדֵּ֖ל בְּנֵי־גָֽחַר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2814,7 +2814,7 @@ The sons of Chanan, the sons of Gidel, the sons of Gachar.
 [https://torahapp.org/share/book/Nehemiah/r/7:50](https://torahapp.org/share/book/Nehemiah/r/7:50)
 
 
-בְּנֵי־רְאָיָ֥ה בְנֵי־רְצִ֖ין בְּנֵ֥י נְקוֹדָֽא׃{ס}
+בְּנֵי־רְאָיָ֥ה בְנֵי־רְצִ֖ין בְּנֵ֥י נְקוֹדָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2830,7 +2830,7 @@ The sons of Re'ayah, the sons of Retzin, the sons of Nekoda.
 [https://torahapp.org/share/book/Nehemiah/r/7:51](https://torahapp.org/share/book/Nehemiah/r/7:51)
 
 
-בְּנֵי־גַזָּ֥ם בְּנֵי־עֻזָּ֖א בְּנֵ֥י פָסֵֽחַ׃{ס}
+בְּנֵי־גַזָּ֥ם בְּנֵי־עֻזָּ֖א בְּנֵ֥י פָסֵֽחַ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2846,7 +2846,7 @@ The sons of Gazam, the sons of Uzza, the sons of Paseyach.
 [https://torahapp.org/share/book/Nehemiah/r/7:52](https://torahapp.org/share/book/Nehemiah/r/7:52)
 
 
-בְּנֵי־בֵסַ֥י בְּנֵי־מְעוּנִ֖ים בְּנֵ֥י (נפושסים) [נְפִֽישְׁסִֽים]׃{ס}
+בְּנֵי־בֵסַ֥י בְּנֵי־מְעוּנִ֖ים בְּנֵ֥י (נפושסים) [נְפִֽישְׁסִֽים]׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2862,7 +2862,7 @@ The sons of Bessai, the sons of Meunim, the sons of Nefissim.
 [https://torahapp.org/share/book/Nehemiah/r/7:53](https://torahapp.org/share/book/Nehemiah/r/7:53)
 
 
-בְּנֵי־בַקְבּ֥וּק בְּנֵֽי־חֲקוּפָ֖א בְּנֵ֥י חַרְחֽוּר׃{ס}
+בְּנֵי־בַקְבּ֥וּק בְּנֵֽי־חֲקוּפָ֖א בְּנֵ֥י חַרְחֽוּר׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2878,7 +2878,7 @@ The sons of Bakbuk, the sons of Chakufa, the sons of Charchur.
 [https://torahapp.org/share/book/Nehemiah/r/7:54](https://torahapp.org/share/book/Nehemiah/r/7:54)
 
 
-בְּנֵי־בַצְלִ֥ית בְּנֵֽי־מְחִידָ֖א בְּנֵ֥י חַרְשָֽׁא׃{ס}
+בְּנֵי־בַצְלִ֥ית בְּנֵֽי־מְחִידָ֖א בְּנֵ֥י חַרְשָֽׁא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2894,7 +2894,7 @@ The sons of Batzlith, the sons of Mechida, the sons of Charsha.
 [https://torahapp.org/share/book/Nehemiah/r/7:55](https://torahapp.org/share/book/Nehemiah/r/7:55)
 
 
-בְּנֵי־בַרְק֥וֹס בְּֽנֵי־סִֽיסְרָ֖א בְּנֵי־תָֽמַח׃{ס}
+בְּנֵי־בַרְק֥וֹס בְּֽנֵי־סִֽיסְרָ֖א בְּנֵי־תָֽמַח׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2910,7 +2910,7 @@ The sons of Barkos, the sons of Sisra, the sons of Tamach.
 [https://torahapp.org/share/book/Nehemiah/r/7:56](https://torahapp.org/share/book/Nehemiah/r/7:56)
 
 
-בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא׃{ס}
+בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2926,7 +2926,7 @@ The sons of Netziach, the sons of Chatifa.
 [https://torahapp.org/share/book/Nehemiah/r/7:57](https://torahapp.org/share/book/Nehemiah/r/7:57)
 
 
-בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סוֹטַ֥י בְּנֵי־סֹפֶ֖רֶת בְּנֵ֥י פְרִידָֽא׃{ס}
+בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סוֹטַ֥י בְּנֵי־סֹפֶ֖רֶת בְּנֵ֥י פְרִידָֽא׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2942,7 +2942,7 @@ The sons [i.e., the descendants] of the servants of Solomon: the sons of Sotai, 
 [https://torahapp.org/share/book/Nehemiah/r/7:58](https://torahapp.org/share/book/Nehemiah/r/7:58)
 
 
-בְּנֵי־יַעְלָ֥א בְנֵי־דַרְק֖וֹן בְּנֵ֥י גִדֵּֽל׃{ס}
+בְּנֵי־יַעְלָ֥א בְנֵי־דַרְק֖וֹן בְּנֵ֥י גִדֵּֽל׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2958,7 +2958,7 @@ The sons of Yalah, the sons of Darkon, the sons of Gidel.
 [https://torahapp.org/share/book/Nehemiah/r/7:59](https://torahapp.org/share/book/Nehemiah/r/7:59)
 
 
-בְּנֵ֧י שְׁפַטְיָ֣ה בְנֵֽי־חַטִּ֗יל{ס}בְּנֵ֛י פֹּכֶ֥רֶת הַצְּבָיִ֖ים בְּנֵ֥י אָמֽוֹן׃{ס}
+בְּנֵ֧י שְׁפַטְיָ֣ה בְנֵֽי־חַטִּ֗יל {ס} בְּנֵ֛י פֹּכֶ֥רֶת הַצְּבָיִ֖ים בְּנֵ֥י אָמֽוֹן׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -2974,7 +2974,7 @@ The sons of Shefatyah, the sons of Chatil, the sons of Pochereth-hatzvayim, the 
 [https://torahapp.org/share/book/Nehemiah/r/7:60](https://torahapp.org/share/book/Nehemiah/r/7:60)
 
 
-כׇּ֨ל־הַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה שְׁלֹ֥שׁ מֵא֖וֹת תִּשְׁעִ֥ים וּשְׁנָֽיִם׃{פ}
+כׇּ֨ל־הַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה שְׁלֹ֥שׁ מֵא֖וֹת תִּשְׁעִ֥ים וּשְׁנָֽיִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2990,7 +2990,7 @@ All of the Nethinim and the sons of the servants of Solomon, three hundred and n
 [https://torahapp.org/share/book/Nehemiah/r/7:61](https://torahapp.org/share/book/Nehemiah/r/7:61)
 
 
-וְאֵ֗לֶּה הָֽעוֹלִים֙ מִתֵּ֥ל מֶ֙לַח֙ תֵּ֣ל חַרְשָׁ֔א כְּר֥וּב אַדּ֖וֹן וְאִמֵּ֑ר וְלֹ֣א יָכְל֗וּ לְהַגִּ֤יד בֵּית־אֲבֹתָם֙ וְזַרְעָ֔ם אִ֥ם מִיִּשְׂרָאֵ֖ל הֵֽם׃{ס}
+וְאֵ֗לֶּה הָֽעוֹלִים֙ מִתֵּ֥ל מֶ֙לַח֙ תֵּ֣ל חַרְשָׁ֔א כְּר֥וּב אַדּ֖וֹן וְאִמֵּ֑ר וְלֹ֣א יָכְל֗וּ לְהַגִּ֤יד בֵּית־אֲבֹתָם֙ וְזַרְעָ֔ם אִ֥ם מִיִּשְׂרָאֵ֖ל הֵֽם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3006,7 +3006,7 @@ And those who went up from Tel-melach, Tel-charshah, Keruv, Addon (and) Immer co
 [https://torahapp.org/share/book/Nehemiah/r/7:62](https://torahapp.org/share/book/Nehemiah/r/7:62)
 
 
-בְּנֵי־דְלָיָ֥ה בְנֵֽי־טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א שֵׁ֥שׁ מֵא֖וֹת וְאַרְבָּעִ֥ים וּשְׁנָֽיִם׃{פ}
+בְּנֵי־דְלָיָ֥ה בְנֵֽי־טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א שֵׁ֥שׁ מֵא֖וֹת וְאַרְבָּעִ֥ים וּשְׁנָֽיִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3086,7 +3086,7 @@ All the congregation together [(including the priests, the Levites, the Nethinim
 [https://torahapp.org/share/book/Nehemiah/r/7:67](https://torahapp.org/share/book/Nehemiah/r/7:67)
 
 
-מִ֠לְּבַ֠ד עַבְדֵיהֶ֤ם וְאַמְהֹֽתֵיהֶם֙ אֵ֔לֶּה שִׁבְעַ֣ת אֲלָפִ֔ים שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁבְעָ֑ה וְלָהֶ֗ם מְשֹֽׁרְרִים֙ וּמְשֹׁ֣רְר֔וֹת מָאתַ֖יִם וְאַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃{ס}
+מִ֠לְּבַ֠ד עַבְדֵיהֶ֤ם וְאַמְהֹֽתֵיהֶם֙ אֵ֔לֶּה שִׁבְעַ֣ת אֲלָפִ֔ים שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁבְעָ֑ה וְלָהֶ֗ם מְשֹֽׁרְרִים֙ וּמְשֹׁ֣רְר֔וֹת מָאתַ֖יִם וְאַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3166,7 +3166,7 @@ And what the rest of the people gave — twenty thousand golden darkemonim, two 
 [https://torahapp.org/share/book/Nehemiah/r/7:72](https://torahapp.org/share/book/Nehemiah/r/7:72)
 
 
-וַיֵּשְׁב֣וּ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֡ם וְהַשּׁוֹעֲרִים֩ וְהַמְשֹׁרְרִ֨ים וּמִן־הָעָ֧ם וְהַנְּתִינִ֛ים וְכׇל־יִשְׂרָאֵ֖ל בְּעָרֵיהֶ֑ם{ס}וַיִּגַּע֙ הַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י וּבְנֵ֥י יִשְׂרָאֵ֖ל בְּעָרֵיהֶֽם׃
+וַיֵּשְׁב֣וּ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֡ם וְהַשּׁוֹעֲרִים֩ וְהַמְשֹׁרְרִ֨ים וּמִן־הָעָ֧ם וְהַנְּתִינִ֛ים וְכׇל־יִשְׂרָאֵ֖ל בְּעָרֵיהֶ֑ם {ס} וַיִּגַּע֙ הַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י וּבְנֵ֥י יִשְׂרָאֵ֖ל בְּעָרֵיהֶֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3217,7 +3217,7 @@ And Ezra the priest brought the Torah before the congregation, from man to woman
 [https://torahapp.org/share/book/Nehemiah/r/8:3](https://torahapp.org/share/book/Nehemiah/r/8:3)
 
 
-וַיִּקְרָא־בוֹ֩ לִפְנֵ֨י הָרְח֜וֹב אֲשֶׁ֣ר**׀** לִפְנֵ֣י שַֽׁעַר־הַמַּ֗יִם מִן־הָאוֹר֙ עַד־מַחֲצִ֣ית הַיּ֔וֹם נֶ֛גֶד הָאֲנָשִׁ֥ים וְהַנָּשִׁ֖ים וְהַמְּבִינִ֑ים וְאׇזְנֵ֥י כׇל־הָעָ֖ם אֶל־סֵ֥פֶר הַתּוֹרָֽה׃
+וַיִּקְרָא־בוֹ֩ לִפְנֵ֨י הָרְח֜וֹב אֲשֶׁ֣ר **׀** לִפְנֵ֣י שַֽׁעַר־הַמַּ֗יִם מִן־הָאוֹר֙ עַד־מַחֲצִ֣ית הַיּ֔וֹם נֶ֛גֶד הָאֲנָשִׁ֥ים וְהַנָּשִׁ֖ים וְהַמְּבִינִ֑ים וְאׇזְנֵ֥י כׇל־הָעָ֖ם אֶל־סֵ֥פֶר הַתּוֹרָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3233,7 +3233,7 @@ And he read in it before the square in front of the Water Gate from daylight unt
 [https://torahapp.org/share/book/Nehemiah/r/8:4](https://torahapp.org/share/book/Nehemiah/r/8:4)
 
 
-וַֽיַּעֲמֹ֞ד עֶזְרָ֣א הַסֹּפֵ֗ר עַֽל־מִגְדַּל־עֵץ֮ אֲשֶׁ֣ר עָשׂ֣וּ לַדָּבָר֒ וַיַּֽעֲמֹ֣ד אֶצְל֡וֹ מַתִּתְיָ֡ה וְשֶׁ֡מַע וַ֠עֲנָיָ֠ה וְאוּרִיָּ֧ה וְחִלְקִיָּ֛ה וּמַעֲשֵׂיָ֖ה עַל־יְמִינ֑וֹ וּמִשְּׂמֹאל֗וֹ פְּ֠דָיָ֠ה וּמִֽישָׁאֵ֧ל וּמַלְכִּיָּ֛ה וְחָשֻׁ֥ם וְחַשְׁבַּדָּ֖נָה זְכַרְיָ֥ה מְשֻׁלָּֽם׃{פ}
+וַֽיַּעֲמֹ֞ד עֶזְרָ֣א הַסֹּפֵ֗ר עַֽל־מִגְדַּל־עֵץ֮ אֲשֶׁ֣ר עָשׂ֣וּ לַדָּבָר֒ וַיַּֽעֲמֹ֣ד אֶצְל֡וֹ מַתִּתְיָ֡ה וְשֶׁ֡מַע וַ֠עֲנָיָ֠ה וְאוּרִיָּ֧ה וְחִלְקִיָּ֛ה וּמַעֲשֵׂיָ֖ה עַל־יְמִינ֑וֹ וּמִשְּׂמֹאל֗וֹ פְּ֠דָיָ֠ה וּמִֽישָׁאֵ֧ל וּמַלְכִּיָּ֛ה וְחָשֻׁ֥ם וְחַשְׁבַּדָּ֖נָה זְכַרְיָ֥ה מְשֻׁלָּֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3265,7 +3265,7 @@ And Ezra opened the scroll in the sight of all of the people (for he was [standi
 [https://torahapp.org/share/book/Nehemiah/r/8:6](https://torahapp.org/share/book/Nehemiah/r/8:6)
 
 
-וַיְבָ֣רֶךְ עֶזְרָ֔א אֶת־יְהֹוָ֥ה הָאֱלֹהִ֖ים הַגָּד֑וֹל וַיַּֽעֲנ֨וּ כׇל־הָעָ֜ם אָמֵ֤ן׀אָמֵן֙ בְּמֹ֣עַל יְדֵיהֶ֔ם וַיִּקְּד֧וּ וַיִּֽשְׁתַּחֲו֛וּ לַיהֹוָ֖ה אַפַּ֥יִם אָֽרְצָה׃
+וַיְבָ֣רֶךְ עֶזְרָ֔א אֶת־יְהֹוָ֥ה הָאֱלֹהִ֖ים הַגָּד֑וֹל וַיַּֽעֲנ֨וּ כׇל־הָעָ֜ם אָמֵ֤ן ׀ אָמֵן֙ בְּמֹ֣עַל יְדֵיהֶ֔ם וַיִּקְּד֧וּ וַיִּֽשְׁתַּחֲו֛וּ לַיהֹוָ֖ה אַפַּ֥יִם אָֽרְצָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3281,7 +3281,7 @@ And Ezra blessed the L-rd, the great G d, and all the people answered Amen! Amen
 [https://torahapp.org/share/book/Nehemiah/r/8:7](https://torahapp.org/share/book/Nehemiah/r/8:7)
 
 
-וְיֵשׁ֡וּעַ וּבָנִ֡י וְשֵׁרֵ֥בְיָ֣ה**׀** יָמִ֡ין עַקּ֡וּב שַׁבְּתַ֣י׀הֽוֹדִיָּ֡ה מַעֲשֵׂיָ֡ה קְלִיטָ֣א עֲזַרְיָה֩ יוֹזָבָ֨ד חָנָ֤ן פְּלָאיָה֙ וְהַלְוִיִּ֔ם מְבִינִ֥ים אֶת־הָעָ֖ם לַתּוֹרָ֑ה וְהָעָ֖ם עַל־עׇמְדָֽם׃
+וְיֵשׁ֡וּעַ וּבָנִ֡י וְשֵׁרֵ֥בְיָ֣ה **׀** יָמִ֡ין עַקּ֡וּב שַׁבְּתַ֣י ׀ הֽוֹדִיָּ֡ה מַעֲשֵׂיָ֡ה קְלִיטָ֣א עֲזַרְיָה֩ יוֹזָבָ֨ד חָנָ֤ן פְּלָאיָה֙ וְהַלְוִיִּ֔ם מְבִינִ֥ים אֶת־הָעָ֖ם לַתּוֹרָ֑ה וְהָעָ֖ם עַל־עׇמְדָֽם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3297,7 +3297,7 @@ And Yeshua, Bani, Sherevyah, Yamin, Akuv, Shabthai, Hodiyah, Ma'aseyah, Kelita, 
 [https://torahapp.org/share/book/Nehemiah/r/8:8](https://torahapp.org/share/book/Nehemiah/r/8:8)
 
 
-וַֽיִּקְרְא֥וּ בַסֵּ֛פֶר בְּתוֹרַ֥ת הָאֱלֹהִ֖ים מְפֹרָ֑שׁ וְשׂ֣וֹם שֶׂ֔כֶל וַיָּבִ֖ינוּ בַּמִּקְרָֽא׃{פ}
+וַֽיִּקְרְא֥וּ בַסֵּ֛פֶר בְּתוֹרַ֥ת הָאֱלֹהִ֖ים מְפֹרָ֑שׁ וְשׂ֣וֹם שֶׂ֔כֶל וַיָּבִ֖ינוּ בַּמִּקְרָֽא׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3313,7 +3313,7 @@ And they read in the explicated scroll of the Torah of G-d with application, and
 [https://torahapp.org/share/book/Nehemiah/r/8:9](https://torahapp.org/share/book/Nehemiah/r/8:9)
 
 
-וַיֹּ֣אמֶר נְחֶמְיָ֣ה ה֣וּא הַתִּרְשָׁ֡תָא וְעֶזְרָ֣א הַכֹּהֵ֣ן׀הַסֹּפֵ֡ר וְהַלְוִיִּם֩ הַמְּבִינִ֨ים אֶת־הָעָ֜ם לְכׇל־הָעָ֗ם הַיּ֤וֹם קָדֹֽשׁ־הוּא֙ לַיהֹוָ֣ה אֱלֹהֵיכֶ֔ם אַל־תִּֽתְאַבְּל֖וּ וְאַל־תִּבְכּ֑וּ כִּ֤י בוֹכִים֙ כׇּל־הָעָ֔ם כְּשׇׁמְעָ֖ם אֶת־דִּבְרֵ֥י הַתּוֹרָֽה׃
+וַיֹּ֣אמֶר נְחֶמְיָ֣ה ה֣וּא הַתִּרְשָׁ֡תָא וְעֶזְרָ֣א הַכֹּהֵ֣ן ׀ הַסֹּפֵ֡ר וְהַלְוִיִּם֩ הַמְּבִינִ֨ים אֶת־הָעָ֜ם לְכׇל־הָעָ֗ם הַיּ֤וֹם קָדֹֽשׁ־הוּא֙ לַיהֹוָ֣ה אֱלֹהֵיכֶ֔ם אַל־תִּֽתְאַבְּל֖וּ וְאַל־תִּבְכּ֑וּ כִּ֤י בוֹכִים֙ כׇּל־הָעָ֔ם כְּשׇׁמְעָ֖ם אֶת־דִּבְרֵ֥י הַתּוֹרָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3361,7 +3361,7 @@ And the Levites hushed all the people, saying: Be still, for this is a holy day;
 [https://torahapp.org/share/book/Nehemiah/r/8:12](https://torahapp.org/share/book/Nehemiah/r/8:12)
 
 
-וַיֵּלְכ֨וּ כׇל־הָעָ֜ם לֶאֱכֹ֤ל וְלִשְׁתּוֹת֙ וּלְשַׁלַּ֣ח מָנ֔וֹת וְלַעֲשׂ֖וֹת שִׂמְחָ֣ה גְדוֹלָ֑ה כִּ֤י הֵבִ֙ינוּ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר הוֹדִ֖יעוּ לָהֶֽם׃{פ}
+וַיֵּלְכ֨וּ כׇל־הָעָ֜ם לֶאֱכֹ֤ל וְלִשְׁתּוֹת֙ וּלְשַׁלַּ֣ח מָנ֔וֹת וְלַעֲשׂ֖וֹת שִׂמְחָ֣ה גְדוֹלָ֑ה כִּ֤י הֵבִ֙ינוּ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר הוֹדִ֖יעוּ לָהֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3409,7 +3409,7 @@ And they found it written in the Torah that the L-rd had commanded through Moses
 [https://torahapp.org/share/book/Nehemiah/r/8:15](https://torahapp.org/share/book/Nehemiah/r/8:15)
 
 
-וַאֲשֶׁ֣ר יַשְׁמִ֗יעוּ וְיַעֲבִ֨ירוּ ק֥וֹל בְּכׇל־עָרֵיהֶם֮ וּבִירוּשָׁלַ֣͏ִם לֵאמֹר֒ צְא֣וּ הָהָ֗ר וְהָבִ֙יאוּ֙ עֲלֵי־זַ֙יִת֙ וַעֲלֵי־עֵ֣ץ שֶׁ֔מֶן וַעֲלֵ֤י הֲדַס֙ וַעֲלֵ֣י תְמָרִ֔ים וַעֲלֵ֖י עֵ֣ץ עָבֹ֑ת לַעֲשֹׂ֥ת סֻכֹּ֖ת כַּכָּתֽוּב׃{ס}
+וַאֲשֶׁ֣ר יַשְׁמִ֗יעוּ וְיַעֲבִ֨ירוּ ק֥וֹל בְּכׇל־עָרֵיהֶם֮ וּבִירוּשָׁלַ֣͏ִם לֵאמֹר֒ צְא֣וּ הָהָ֗ר וְהָבִ֙יאוּ֙ עֲלֵי־זַ֙יִת֙ וַעֲלֵי־עֵ֣ץ שֶׁ֔מֶן וַעֲלֵ֤י הֲדַס֙ וַעֲלֵ֣י תְמָרִ֔ים וַעֲלֵ֖י עֵ֣ץ עָבֹ֑ת לַעֲשֹׂ֥ת סֻכֹּ֖ת כַּכָּתֽוּב׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3425,7 +3425,7 @@ and that they should publish and proclaim in all their cities, and in Yerushalay
 [https://torahapp.org/share/book/Nehemiah/r/8:16](https://torahapp.org/share/book/Nehemiah/r/8:16)
 
 
-וַיֵּצְא֣וּ הָעָם֮ וַיָּבִ֒יאוּ֒ וַיַּעֲשׂוּ֩ לָהֶ֨ם סֻכּ֜וֹת אִ֤ישׁ עַל־גַּגּוֹ֙ וּבְחַצְרֹ֣תֵיהֶ֔ם וּבְחַצְר֖וֹת בֵּ֣ית הָאֱלֹהִ֑ים וּבִרְחוֹב֙ שַׁ֣עַר הַמַּ֔יִם וּבִרְח֖וֹב שַׁ֥עַר אֶפְרָֽיִם׃{ס}
+וַיֵּצְא֣וּ הָעָם֮ וַיָּבִ֒יאוּ֒ וַיַּעֲשׂוּ֩ לָהֶ֨ם סֻכּ֜וֹת אִ֤ישׁ עַל־גַּגּוֹ֙ וּבְחַצְרֹ֣תֵיהֶ֔ם וּבְחַצְר֖וֹת בֵּ֣ית הָאֱלֹהִ֑ים וּבִרְחוֹב֙ שַׁ֣עַר הַמַּ֔יִם וּבִרְח֖וֹב שַׁ֥עַר אֶפְרָֽיִם׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -3441,7 +3441,7 @@ And the people went out and brought [(what they had been instructed to bring)], 
 [https://torahapp.org/share/book/Nehemiah/r/8:17](https://torahapp.org/share/book/Nehemiah/r/8:17)
 
 
-וַיַּֽעֲשׂ֣וּ כׇֽל־הַ֠קָּהָ֠ל הַשָּׁבִ֨ים מִן־הַשְּׁבִ֥י׀סֻכּוֹת֮ וַיֵּשְׁב֣וּ בַסֻּכּוֹת֒ כִּ֣י לֹֽא־עָשׂ֡וּ מִימֵי֩ יֵשׁ֨וּעַ בִּן־נ֥וּן כֵּן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַה֑וּא וַתְּהִ֥י שִׂמְחָ֖ה גְּדוֹלָ֥ה מְאֹֽד׃
+וַיַּֽעֲשׂ֣וּ כׇֽל־הַ֠קָּהָ֠ל הַשָּׁבִ֨ים מִן־הַשְּׁבִ֥י ׀ סֻכּוֹת֮ וַיֵּשְׁב֣וּ בַסֻּכּוֹת֒ כִּ֣י לֹֽא־עָשׂ֡וּ מִימֵי֩ יֵשׁ֨וּעַ בִּן־נ֥וּן כֵּן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַה֑וּא וַתְּהִ֥י שִׂמְחָ֖ה גְּדוֹלָ֥ה מְאֹֽד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3457,7 +3457,7 @@ And all the congregation that had returned from the captivity made succoth, and 
 [https://torahapp.org/share/book/Nehemiah/r/8:18](https://torahapp.org/share/book/Nehemiah/r/8:18)
 
 
-וַ֠יִּקְרָ֠א בְּסֵ֨פֶר תּוֹרַ֤ת הָאֱלֹהִים֙ י֣וֹם׀בְּי֔וֹם מִן־הַיּוֹם֙ הָֽרִאשׁ֔וֹן עַ֖ד הַיּ֣וֹם הָאַחֲר֑וֹן וַיַּֽעֲשׂוּ־חָג֙ שִׁבְעַ֣ת יָמִ֔ים וּבַיּ֧וֹם הַשְּׁמִינִ֛י עֲצֶ֖רֶת כַּמִּשְׁפָּֽט׃{פ}
+וַ֠יִּקְרָ֠א בְּסֵ֨פֶר תּוֹרַ֤ת הָאֱלֹהִים֙ י֣וֹם ׀ בְּי֔וֹם מִן־הַיּוֹם֙ הָֽרִאשׁ֔וֹן עַ֖ד הַיּ֣וֹם הָאַחֲר֑וֹן וַיַּֽעֲשׂוּ־חָג֙ שִׁבְעַ֣ת יָמִ֔ים וּבַיּ֧וֹם הַשְּׁמִינִ֛י עֲצֶ֖רֶת כַּמִּשְׁפָּֽט׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3508,7 +3508,7 @@ And the seed of Israel were separated from all of the foreigners [i.e., the idol
 [https://torahapp.org/share/book/Nehemiah/r/9:3](https://torahapp.org/share/book/Nehemiah/r/9:3)
 
 
-וַיָּק֙וּמוּ֙ עַל־עׇמְדָ֔ם וַֽיִּקְרְא֗וּ בְּסֵ֨פֶר תּוֹרַ֧ת יְהֹוָ֛ה אֱלֹהֵיהֶ֖ם רְבִעִ֣ית הַיּ֑וֹם וּרְבִעִית֙ מִתְוַדִּ֣ים וּמִֽשְׁתַּחֲוִ֔ים לַיהֹוָ֖ה אֱלֹהֵיהֶֽם׃{פ}
+וַיָּק֙וּמוּ֙ עַל־עׇמְדָ֔ם וַֽיִּקְרְא֗וּ בְּסֵ֨פֶר תּוֹרַ֧ת יְהֹוָ֛ה אֱלֹהֵיהֶ֖ם רְבִעִ֣ית הַיּ֑וֹם וּרְבִעִית֙ מִתְוַדִּ֣ים וּמִֽשְׁתַּחֲוִ֔ים לַיהֹוָ֖ה אֱלֹהֵיהֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4052,7 +4052,7 @@ Behold, we are servants this day; and the land that You gave our fathers, to eat
 [https://torahapp.org/share/book/Nehemiah/r/9:37](https://torahapp.org/share/book/Nehemiah/r/9:37)
 
 
-וּתְבוּאָתָ֣הּ מַרְבָּ֗ה לַמְּלָכִ֛ים אֲשֶׁר־נָתַ֥תָּה עָלֵ֖ינוּ בְּחַטֹּאותֵ֑ינוּ וְעַ֣ל גְּ֠וִיֹּתֵ֠ינוּ מֹשְׁלִ֤ים וּבִבְהֶמְתֵּ֙נוּ֙ כִּרְצוֹנָ֔ם וּבְצָרָ֥ה גְדֹלָ֖ה אֲנָֽחְנוּ׃{פ}
+וּתְבוּאָתָ֣הּ מַרְבָּ֗ה לַמְּלָכִ֛ים אֲשֶׁר־נָתַ֥תָּה עָלֵ֖ינוּ בְּחַטֹּאותֵ֑ינוּ וְעַ֣ל גְּ֠וִיֹּתֵ֠ינוּ מֹשְׁלִ֤ים וּבִבְהֶמְתֵּ֙נוּ֙ כִּרְצוֹנָ֔ם וּבְצָרָ֥ה גְדֹלָ֖ה אֲנָֽחְנוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4279,7 +4279,7 @@ Zakkur, Sherevyah, Shevanyah.
 [https://torahapp.org/share/book/Nehemiah/r/10:14](https://torahapp.org/share/book/Nehemiah/r/10:14)
 
 
-הוֹדִיָּ֥ה בָנִ֖י בְּנִֽינוּ׃{ס}
+הוֹדִיָּ֥ה בָנִ֖י בְּנִֽינוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4599,7 +4599,7 @@ And we took upon ourselves as mitzvoth to give for ourselves a third of a shekel
 [https://torahapp.org/share/book/Nehemiah/r/10:34](https://torahapp.org/share/book/Nehemiah/r/10:34)
 
 
-לְלֶ֣חֶם הַֽמַּעֲרֶ֡כֶת וּמִנְחַ֣ת הַתָּמִ֣יד וּלְעוֹלַ֣ת הַ֠תָּמִ֠יד הַשַּׁבָּת֨וֹת הֶחֳדָשִׁ֜ים לַמּוֹעֲדִ֗ים וְלַקֳּדָשִׁים֙ וְלַ֣חַטָּא֔וֹת לְכַפֵּ֖ר עַל־יִשְׂרָאֵ֑ל וְכֹ֖ל מְלֶ֥אכֶת בֵּית־אֱלֹהֵֽינוּ׃{ס}
+לְלֶ֣חֶם הַֽמַּעֲרֶ֡כֶת וּמִנְחַ֣ת הַתָּמִ֣יד וּלְעוֹלַ֣ת הַ֠תָּמִ֠יד הַשַּׁבָּת֨וֹת הֶחֳדָשִׁ֜ים לַמּוֹעֲדִ֗ים וְלַקֳּדָשִׁים֙ וְלַ֣חַטָּא֔וֹת לְכַפֵּ֖ר עַל־יִשְׂרָאֵ֑ל וְכֹ֖ל מְלֶ֥אכֶת בֵּית־אֱלֹהֵֽינוּ׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4714,7 +4714,7 @@ For to the chambers the sons of Israel and the sons of the Levites would bring t
 [https://torahapp.org/share/book/Nehemiah/r/11:1](https://torahapp.org/share/book/Nehemiah/r/11:1)
 
 
-וַיֵּשְׁב֥וּ שָׂרֵֽי־הָעָ֖ם בִּירוּשָׁלָ֑͏ִם וּשְׁאָ֣ר הָ֠עָ֠ם הִפִּ֨ילוּ גוֹרָל֜וֹת לְהָבִ֣יא**׀** אֶחָ֣ד מִן־הָעֲשָׂרָ֗ה לָשֶׁ֙בֶת֙ בִּֽירוּשָׁלַ֙͏ִם֙ עִ֣יר הַקֹּ֔דֶשׁ וְתֵ֥שַׁע הַיָּד֖וֹת בֶּעָרִֽים׃
+וַיֵּשְׁב֥וּ שָׂרֵֽי־הָעָ֖ם בִּירוּשָׁלָ֑͏ִם וּשְׁאָ֣ר הָ֠עָ֠ם הִפִּ֨ילוּ גוֹרָל֜וֹת לְהָבִ֣יא **׀** אֶחָ֣ד מִן־הָעֲשָׂרָ֗ה לָשֶׁ֙בֶת֙ בִּֽירוּשָׁלַ֙͏ִם֙ עִ֣יר הַקֹּ֔דֶשׁ וְתֵ֥שַׁע הַיָּד֖וֹת בֶּעָרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4730,7 +4730,7 @@ And the chiefs of the cities dwelt in Jerusalem, and the rest of the people cast
 [https://torahapp.org/share/book/Nehemiah/r/11:2](https://torahapp.org/share/book/Nehemiah/r/11:2)
 
 
-וַֽיְבָרְכ֖וּ הָעָ֑ם לְכֹל֙ הָֽאֲנָשִׁ֔ים הַמִּֽתְנַדְּבִ֔ים לָשֶׁ֖בֶת בִּירוּשָׁלָֽ͏ִם׃{פ}
+וַֽיְבָרְכ֖וּ הָעָ֑ם לְכֹל֙ הָֽאֲנָשִׁ֔ים הַמִּֽתְנַדְּבִ֔ים לָשֶׁ֖בֶת בִּירוּשָׁלָֽ͏ִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4794,7 +4794,7 @@ And Ma'aseyah the son of Baruch the son of Kol-chozeh, the son of Chazayah the s
 [https://torahapp.org/share/book/Nehemiah/r/11:6](https://torahapp.org/share/book/Nehemiah/r/11:6)
 
 
-כׇּל־בְּנֵי־פֶ֕רֶץ הַיֹּשְׁבִ֖ים בִּירוּשָׁלָ֑͏ִם אַרְבַּ֥ע מֵא֛וֹת שִׁשִּׁ֥ים וּשְׁמֹנָ֖ה אַנְשֵׁי־חָֽיִל׃{פ}
+כׇּל־בְּנֵי־פֶ֕רֶץ הַיֹּשְׁבִ֖ים בִּירוּשָׁלָ֑͏ִם אַרְבַּ֥ע מֵא֛וֹת שִׁשִּׁ֥ים וּשְׁמֹנָ֖ה אַנְשֵׁי־חָֽיִל׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4842,7 +4842,7 @@ And, after him, Gabbai-sallai, nine-hundred and twenty-eight.
 [https://torahapp.org/share/book/Nehemiah/r/11:9](https://torahapp.org/share/book/Nehemiah/r/11:9)
 
 
-וְיוֹאֵ֥ל בֶּן־זִכְרִ֖י פָּקִ֣יד עֲלֵיהֶ֑ם וִיהוּדָ֧ה בֶן־הַסְּנוּאָ֛ה עַל־הָעִ֖יר מִשְׁנֶֽה׃{פ}
+וְיוֹאֵ֥ל בֶּן־זִכְרִ֖י פָּקִ֣יד עֲלֵיהֶ֑ם וִיהוּדָ֧ה בֶן־הַסְּנוּאָ֛ה עַל־הָעִ֖יר מִשְׁנֶֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4922,7 +4922,7 @@ And his brethren, heads of the fathers' [houses of the priests], two hundred and
 [https://torahapp.org/share/book/Nehemiah/r/11:14](https://torahapp.org/share/book/Nehemiah/r/11:14)
 
 
-וַאֲחֵיהֶם֙ גִּבֹּ֣רֵי חַ֔יִל מֵאָ֖ה עֶשְׂרִ֣ים וּשְׁמֹנָ֑ה וּפָקִ֣יד עֲלֵיהֶ֔ם זַבְדִּיאֵ֖ל בֶּן־הַגְּדוֹלִֽים׃{ס}
+וַאֲחֵיהֶם֙ גִּבֹּ֣רֵי חַ֔יִל מֵאָ֖ה עֶשְׂרִ֣ים וּשְׁמֹנָ֑ה וּפָקִ֣יד עֲלֵיהֶ֔ם זַבְדִּיאֵ֖ל בֶּן־הַגְּדוֹלִֽים׃ {ס}
 
 
 **The Koren Jerusalem Bible:**
@@ -4986,7 +4986,7 @@ And Matanyah the son of Michah the son of Zavdi the son of Asaf, the head, for t
 [https://torahapp.org/share/book/Nehemiah/r/11:18](https://torahapp.org/share/book/Nehemiah/r/11:18)
 
 
-כׇּל־הַלְוִיִּם֙ בְּעִ֣יר הַקֹּ֔דֶשׁ מָאתַ֖יִם שְׁמֹנִ֥ים וְאַרְבָּעָֽה׃{פ}
+כׇּל־הַלְוִיִּם֙ בְּעִ֣יר הַקֹּ֔דֶשׁ מָאתַ֖יִם שְׁמֹנִ֥ים וְאַרְבָּעָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5034,7 +5034,7 @@ And the rest of Israel, the priests, the Levites, in all the cities of Judah, ea
 [https://torahapp.org/share/book/Nehemiah/r/11:21](https://torahapp.org/share/book/Nehemiah/r/11:21)
 
 
-וְהַנְּתִינִ֖ים יֹשְׁבִ֣ים בָּעֹ֑פֶל וְצִיחָ֥א וְגִשְׁפָּ֖א עַל־הַנְּתִינִֽים׃{פ}
+וְהַנְּתִינִ֖ים יֹשְׁבִ֣ים בָּעֹ֑פֶל וְצִיחָ֥א וְגִשְׁפָּ֖א עַל־הַנְּתִינִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5226,7 +5226,7 @@ Anathoth, Nov, Ananyah.
 [https://torahapp.org/share/book/Nehemiah/r/11:33](https://torahapp.org/share/book/Nehemiah/r/11:33)
 
 
-חָצ֥וֹר׀רָמָ֖ה גִּתָּֽיִם׃
+חָצ֥וֹר ׀ רָמָ֖ה גִּתָּֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -5274,7 +5274,7 @@ Lod and Ono, Gei-hacharashim.
 [https://torahapp.org/share/book/Nehemiah/r/11:36](https://torahapp.org/share/book/Nehemiah/r/11:36)
 
 
-וּמִ֨ן־הַלְוִיִּ֔ם מַחְלְק֥וֹת יְהוּדָ֖ה לְבִנְיָמִֽין׃{פ}
+וּמִ֨ן־הַלְוִיִּ֔ם מַחְלְק֥וֹת יְהוּדָ֖ה לְבִנְיָמִֽין׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5389,7 +5389,7 @@ Shemayah and Yoyariv, Yedayah.
 [https://torahapp.org/share/book/Nehemiah/r/12:7](https://torahapp.org/share/book/Nehemiah/r/12:7)
 
 
-סַלּ֣וּ עָמ֔וֹק חִלְקִיָּ֖ה יְדַֽעְיָ֑ה אֵ֣לֶּה רָאשֵׁ֧י הַכֹּהֲנִ֛ים וַאֲחֵיהֶ֖ם בִּימֵ֥י יֵשֽׁוּעַ׃{פ}
+סַלּ֣וּ עָמ֔וֹק חִלְקִיָּ֖ה יְדַֽעְיָ֑ה אֵ֣לֶּה רָאשֵׁ֧י הַכֹּהֲנִ֛ים וַאֲחֵיהֶ֖ם בִּימֵ֥י יֵשֽׁוּעַ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5629,7 +5629,7 @@ Of Chikiyah, Chashavyah; of Yedayah, Nethanel.
 [https://torahapp.org/share/book/Nehemiah/r/12:22](https://torahapp.org/share/book/Nehemiah/r/12:22)
 
 
-הַלְוִיִּם֩ בִּימֵ֨י אֶלְיָשִׁ֜יב יוֹיָדָ֤ע וְיוֹחָנָן֙ וְיַדּ֔וּעַ כְּתוּבִ֖ים רָאשֵׁ֣י אָב֑וֹת וְהַכֹּ֣הֲנִ֔ים עַל־מַלְכ֖וּת דָּרְיָ֥וֶשׁ הַפָּֽרְסִֽי׃{פ}
+הַלְוִיִּם֩ בִּימֵ֨י אֶלְיָשִׁ֜יב יוֹיָדָ֤ע וְיוֹחָנָן֙ וְיַדּ֔וּעַ כְּתוּבִ֖ים רָאשֵׁ֣י אָב֑וֹת וְהַכֹּ֣הֲנִ֔ים עַל־מַלְכ֖וּת דָּרְיָ֥וֶשׁ הַפָּֽרְסִֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5693,7 +5693,7 @@ Matanyah and Bakbukyah, Ovadyah, Meshulam, Talmon, Akuv — watchers. Gatekeeper
 [https://torahapp.org/share/book/Nehemiah/r/12:26](https://torahapp.org/share/book/Nehemiah/r/12:26)
 
 
-אֵ֕לֶּה בִּימֵ֛י יוֹיָקִ֥ים בֶּן־יֵשׁ֖וּעַ בֶּן־יוֹצָדָ֑ק וּבִימֵי֙ נְחֶמְיָ֣ה הַפֶּחָ֔ה וְעֶזְרָ֥א הַכֹּהֵ֖ן הַסּוֹפֵֽר׃{פ}
+אֵ֕לֶּה בִּימֵ֛י יוֹיָקִ֥ים בֶּן־יֵשׁ֖וּעַ בֶּן־יוֹצָדָ֑ק וּבִימֵי֙ נְחֶמְיָ֣ה הַפֶּחָ֔ה וְעֶזְרָ֥א הַכֹּהֵ֖ן הַסּוֹפֵֽר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -5821,7 +5821,7 @@ And Azaryah, Ezra, and Meshulam.
 [https://torahapp.org/share/book/Nehemiah/r/12:34](https://torahapp.org/share/book/Nehemiah/r/12:34)
 
 
-יְהוּדָה֙ וּבִנְיָמִ֔ן וּֽשְׁמַֽעְיָ֖ה וְיִרְמְיָֽה׃{פ}
+יְהוּדָה֙ וּבִנְיָמִ֔ן וּֽשְׁמַֽעְיָ֖ה וְיִרְמְיָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6029,7 +6029,7 @@ For [so had it been ordained] or yore in the days of David and Asaf, the chief s
 [https://torahapp.org/share/book/Nehemiah/r/12:47](https://torahapp.org/share/book/Nehemiah/r/12:47)
 
 
-וְכׇל־יִשְׂרָאֵל֩ בִּימֵ֨י זְרֻבָּבֶ֜ל וּבִימֵ֣י נְחֶמְיָ֗ה נֹ֥תְנִ֛ים מְנָי֛וֹת הַמְשֹׁרְרִ֥ים וְהַשֹּׁעֲרִ֖ים דְּבַר־י֣וֹם בְּיוֹמ֑וֹ וּמַקְדִּשִׁים֙ לַלְוִיִּ֔ם וְהַ֨לְוִיִּ֔ם מַקְדִּשִׁ֖ים לִבְנֵ֥י אַהֲרֹֽן׃{פ}
+וְכׇל־יִשְׂרָאֵל֩ בִּימֵ֨י זְרֻבָּבֶ֜ל וּבִימֵ֣י נְחֶמְיָ֗ה נֹ֥תְנִ֛ים מְנָי֛וֹת הַמְשֹׁרְרִ֥ים וְהַשֹּׁעֲרִ֖ים דְּבַר־י֣וֹם בְּיוֹמ֑וֹ וּמַקְדִּשִׁים֙ לַלְוִיִּ֔ם וְהַ֨לְוִיִּ֔ם מַקְדִּשִׁ֖ים לִבְנֵ֥י אַהֲרֹֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6176,7 +6176,7 @@ And it grieved me greatly, and I threw all the vessels of Toviah's house out of 
 [https://torahapp.org/share/book/Nehemiah/r/13:9](https://torahapp.org/share/book/Nehemiah/r/13:9)
 
 
-וָאֹ֣מְרָ֔ה וַֽיְטַהֲר֖וּ הַלְּשָׁכ֑וֹת וָאָשִׁ֣יבָה שָּׁ֗ם כְּלֵי֙ בֵּ֣ית הָאֱלֹהִ֔ים אֶת־הַמִּנְחָ֖ה וְהַלְּבוֹנָֽה׃{פ}
+וָאֹ֣מְרָ֔ה וַֽיְטַהֲר֖וּ הַלְּשָׁכ֑וֹת וָאָשִׁ֣יבָה שָּׁ֗ם כְּלֵי֙ בֵּ֣ית הָאֱלֹהִ֔ים אֶת־הַמִּנְחָ֖ה וְהַלְּבוֹנָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6240,7 +6240,7 @@ And all of Judah brought the tithe of grain, wine and oil to the [Temple] storeh
 [https://torahapp.org/share/book/Nehemiah/r/13:13](https://torahapp.org/share/book/Nehemiah/r/13:13)
 
 
-וָאוֹצְרָ֣ה עַל־א֠וֹצָר֠וֹת שֶׁלֶמְיָ֨ה הַכֹּהֵ֜ן וְצָד֣וֹק הַסּוֹפֵ֗ר וּפְדָיָה֙ מִן־הַלְוִיִּ֔ם וְעַ֨ל־יָדָ֔ם חָנָ֥ן בֶּן־זַכּ֖וּר בֶּן־מַתַּנְיָ֑ה כִּ֤י נֶאֱמָנִים֙ נֶחְשָׁ֔בוּ וַעֲלֵיהֶ֖ם לַחֲלֹ֥ק לַאֲחֵיהֶֽם׃{פ}
+וָאוֹצְרָ֣ה עַל־א֠וֹצָר֠וֹת שֶׁלֶמְיָ֨ה הַכֹּהֵ֜ן וְצָד֣וֹק הַסּוֹפֵ֗ר וּפְדָיָה֙ מִן־הַלְוִיִּ֔ם וְעַ֨ל־יָדָ֔ם חָנָ֥ן בֶּן־זַכּ֖וּר בֶּן־מַתַּנְיָ֑ה כִּ֤י נֶאֱמָנִים֙ נֶחְשָׁ֔בוּ וַעֲלֵיהֶ֖ם לַחֲלֹ֥ק לַאֲחֵיהֶֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6272,7 +6272,7 @@ Remember me, my G-d, for this, and do not erase my lovingkindnesses which I have
 [https://torahapp.org/share/book/Nehemiah/r/13:15](https://torahapp.org/share/book/Nehemiah/r/13:15)
 
 
-בַּיָּמִ֣ים הָהֵ֡מָּה רָאִ֣יתִי בִֽיהוּדָ֣ה׀דֹּֽרְכִֽים־גִּתּ֣וֹת׀בַּשַּׁבָּ֡ת וּמְבִיאִ֣ים הָעֲרֵמ֣וֹת וְֽעֹמְסִ֪ים עַל־הַחֲמֹרִ֟ים וְאַף־יַ֜יִן עֲנָבִ֤ים וּתְאֵנִים֙ וְכׇל־מַשָּׂ֔א וּמְבִיאִ֥ים יְרוּשָׁלַ֖͏ִם בְּי֣וֹם הַשַּׁבָּ֑ת וָאָעִ֕יד בְּי֖וֹם מִכְרָ֥ם צָֽיִד׃
+בַּיָּמִ֣ים הָהֵ֡מָּה רָאִ֣יתִי בִֽיהוּדָ֣ה ׀ דֹּֽרְכִֽים־גִּתּ֣וֹת ׀ בַּשַּׁבָּ֡ת וּמְבִיאִ֣ים הָעֲרֵמ֣וֹת וְֽעֹמְסִ֪ים עַל־הַחֲמֹרִ֟ים וְאַף־יַ֜יִן עֲנָבִ֤ים וּתְאֵנִים֙ וְכׇל־מַשָּׂ֔א וּמְבִיאִ֥ים יְרוּשָׁלַ֖͏ִם בְּי֣וֹם הַשַּׁבָּ֑ת וָאָעִ֕יד בְּי֖וֹם מִכְרָ֥ם צָֽיִד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6320,7 +6320,7 @@ And I fought with the nobles of Judah and said to them: What is this evil thing 
 [https://torahapp.org/share/book/Nehemiah/r/13:18](https://torahapp.org/share/book/Nehemiah/r/13:18)
 
 
-הֲל֨וֹא כֹ֤ה עָשׂוּ֙ אֲבֹ֣תֵיכֶ֔ם וַיָּבֵ֨א אֱלֹהֵ֜ינוּ עָלֵ֗ינוּ אֵ֚ת כׇּל־הָרָעָ֣ה הַזֹּ֔את וְעַ֖ל הָעִ֣יר הַזֹּ֑את וְאַתֶּ֞ם מוֹסִיפִ֤ים חָרוֹן֙ עַל־יִשְׂרָאֵ֔ל לְחַלֵּ֖ל אֶת־הַשַּׁבָּֽת׃{פ}
+הֲל֨וֹא כֹ֤ה עָשׂוּ֙ אֲבֹ֣תֵיכֶ֔ם וַיָּבֵ֨א אֱלֹהֵ֜ינוּ עָלֵ֗ינוּ אֵ֚ת כׇּל־הָרָעָ֣ה הַזֹּ֔את וְעַ֖ל הָעִ֣יר הַזֹּ֑את וְאַתֶּ֞ם מוֹסִיפִ֤ים חָרוֹן֙ עַל־יִשְׂרָאֵ֔ל לְחַלֵּ֖ל אֶת־הַשַּׁבָּֽת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6368,7 +6368,7 @@ And the merchants and the sellers of all wares slept outside of Jerusalem one or
 [https://torahapp.org/share/book/Nehemiah/r/13:21](https://torahapp.org/share/book/Nehemiah/r/13:21)
 
 
-וָאָעִ֣ידָה בָהֶ֗ם וָאֹמְרָ֤ה אֲלֵיהֶם֙ מַדּ֜וּעַ אַתֶּ֤ם לֵנִים֙ נֶ֣גֶד הַחוֹמָ֔ה אִם־תִּשְׁנ֕וּ יָ֖ד אֶשְׁלַ֣ח בָּכֶ֑ם מִן־הָעֵ֣ת הַהִ֔יא לֹא־בָ֖אוּ בַּשַּׁבָּֽת׃{פ}
+וָאָעִ֣ידָה בָהֶ֗ם וָאֹמְרָ֤ה אֲלֵיהֶם֙ מַדּ֜וּעַ אַתֶּ֤ם לֵנִים֙ נֶ֣גֶד הַחוֹמָ֔ה אִם־תִּשְׁנ֕וּ יָ֖ד אֶשְׁלַ֣ח בָּכֶ֑ם מִן־הָעֵ֣ת הַהִ֔יא לֹא־בָ֖אוּ בַּשַּׁבָּֽת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6384,7 +6384,7 @@ And I warned them, saying: Why do you sleep near the wall? If you do this again,
 [https://torahapp.org/share/book/Nehemiah/r/13:22](https://torahapp.org/share/book/Nehemiah/r/13:22)
 
 
-וָאֹמְרָ֣ה לַלְוִיִּ֗ם אֲשֶׁ֨ר יִֽהְי֤וּ מִֽטַּהֲרִים֙ וּבָאִים֙ שֹׁמְרִ֣ים הַשְּׁעָרִ֔ים לְקַדֵּ֖שׁ אֶת־י֣וֹם הַשַּׁבָּ֑ת גַּם־זֹאת֙ זׇכְרָה־לִּ֣י אֱלֹהַ֔י וְח֥וּסָה עָלַ֖י כְּרֹ֥ב חַסְדֶּֽךָ׃{פ}
+וָאֹמְרָ֣ה לַלְוִיִּ֗ם אֲשֶׁ֨ר יִֽהְי֤וּ מִֽטַּהֲרִים֙ וּבָאִים֙ שֹׁמְרִ֣ים הַשְּׁעָרִ֔ים לְקַדֵּ֖שׁ אֶת־י֣וֹם הַשַּׁבָּ֑ת גַּם־זֹאת֙ זׇכְרָה־לִּ֣י אֱלֹהַ֔י וְח֥וּסָה עָלַ֖י כְּרֹ֥ב חַסְדֶּֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -6400,7 +6400,7 @@ And I charged the Levites [(of the incoming watch)] to purify themselves and com
 [https://torahapp.org/share/book/Nehemiah/r/13:23](https://torahapp.org/share/book/Nehemiah/r/13:23)
 
 
-גַּ֣ם**׀** בַּיָּמִ֣ים הָהֵ֗ם רָאִ֤יתִי אֶת־הַיְּהוּדִים֙ הֹשִׁ֗יבוּ נָשִׁים֙ (אשדודיות) [אַשְׁדֳּדִיּ֔וֹת] (עמוניות) [עַמֳּנִיּ֖וֹת] מוֹאֲבִיּֽוֹת׃
+גַּ֣ם **׀** בַּיָּמִ֣ים הָהֵ֗ם רָאִ֤יתִי אֶת־הַיְּהוּדִים֙ הֹשִׁ֗יבוּ נָשִׁים֙ (אשדודיות) [אַשְׁדֳּדִיּ֔וֹת] (עמוניות) [עַמֳּנִיּ֖וֹת] מוֹאֲבִיּֽוֹת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6512,7 +6512,7 @@ Remember unto them [(Israel) the good that they did)] in rejecting [(the unquali
 [https://torahapp.org/share/book/Nehemiah/r/13:30](https://torahapp.org/share/book/Nehemiah/r/13:30)
 
 
-וְטִֽהַרְתִּ֖ים מִכׇּל־נֵכָ֑ר{פ}
+וְטִֽהַרְתִּ֖ים מִכׇּל־נֵכָ֑ר {פ}
 וָאַעֲמִ֧ידָה מִשְׁמָר֛וֹת לַכֹּהֲנִ֥ים וְלַלְוִיִּ֖ם אִ֥ישׁ בִּמְלַאכְתּֽוֹ׃
 
 

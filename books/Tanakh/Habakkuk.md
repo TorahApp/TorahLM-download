@@ -202,7 +202,7 @@ Therefore they sacrifice to their net, and burn incense to their drag; because b
 [https://torahapp.org/share/book/Habakkuk/r/1:17](https://torahapp.org/share/book/Habakkuk/r/1:17)
 
 
-הַ֥עַל כֵּ֖ן יָרִ֣יק חֶרְמ֑וֹ וְתָמִ֛יד לַהֲרֹ֥ג גּוֹיִ֖ם לֹ֥א יַחְמֽוֹל׃{ס}
+הַ֥עַל כֵּ֖ן יָרִ֣יק חֶרְמ֑וֹ וְתָמִ֛יד לַהֲרֹ֥ג גּוֹיִ֖ם לֹ֥א יַחְמֽוֹל׃ {ס}
 
 
 Shall they therefore empty their net, and not spare to slay the nations continually?
@@ -249,7 +249,7 @@ For there is still a vision for the appointed time; and it speaks concerning the
 [https://torahapp.org/share/book/Habakkuk/r/2:4](https://torahapp.org/share/book/Habakkuk/r/2:4)
 
 
-הִנֵּ֣ה עֻפְּלָ֔ה לֹא־יָשְׁרָ֥ה נַפְשׁ֖וֹ בּ֑וֹ וְצַדִּ֖יק בֶּאֱמוּנָת֥וֹ יִֽחְיֶֽה׃{ס}
+הִנֵּ֣ה עֻפְּלָ֔ה לֹא־יָשְׁרָ֥ה נַפְשׁ֖וֹ בּ֑וֹ וְצַדִּ֖יק בֶּאֱמוּנָת֥וֹ יִֽחְיֶֽה׃ {ס}
 
 
 Behold, his soul is puffed up; it is not upright in him: but the just shall live by his faith.
@@ -293,7 +293,7 @@ Shall not thy exactors rise up suddenly against thee, and thy shakers awaken, an
 [https://torahapp.org/share/book/Habakkuk/r/2:8](https://torahapp.org/share/book/Habakkuk/r/2:8)
 
 
-כִּֽי־אַתָּ֤ה שַׁלּ֙וֹתָ֙ גּוֹיִ֣ם רַבִּ֔ים יְשׇׁלּ֖וּךָ כׇּל־יֶ֣תֶר עַמִּ֑ים מִדְּמֵ֤י אָדָם֙ וַֽחֲמַס־אֶ֔רֶץ קִרְיָ֖ה וְכׇל־יֹ֥שְׁבֵי בָֽהּ׃{פ}
+כִּֽי־אַתָּ֤ה שַׁלּ֙וֹתָ֙ גּוֹיִ֣ם רַבִּ֔ים יְשׇׁלּ֖וּךָ כׇּל־יֶ֣תֶר עַמִּ֑ים מִדְּמֵ֤י אָדָם֙ וַֽחֲמַס־אֶ֔רֶץ קִרְיָ֖ה וְכׇל־יֹ֥שְׁבֵי בָֽהּ׃ {פ}
 
 
 Because thou hast spoiled many nations, all the remnant of the peoples shall spoil thee; because of men’s blood, and for the violence done to the land, to the city, and all that dwell in it.
@@ -326,7 +326,7 @@ Thou hast devised shame to thy house by cutting off many peoples, and hast sinne
 [https://torahapp.org/share/book/Habakkuk/r/2:11](https://torahapp.org/share/book/Habakkuk/r/2:11)
 
 
-כִּי־אֶ֖בֶן מִקִּ֣יר תִּזְעָ֑ק וְכָפִ֖יס מֵעֵ֥ץ יַעֲנֶֽנָּה׃{פ}
+כִּי־אֶ֖בֶן מִקִּ֣יר תִּזְעָ֑ק וְכָפִ֖יס מֵעֵ֥ץ יַעֲנֶֽנָּה׃ {פ}
 
 
 For the stone shall cry out of the wall, and the beam out of the timber shall answer it.
@@ -359,7 +359,7 @@ Behold, is it not of the Lord of hosts that the peoples labour only for fire, an
 [https://torahapp.org/share/book/Habakkuk/r/2:14](https://torahapp.org/share/book/Habakkuk/r/2:14)
 
 
-כִּ֚י תִּמָּלֵ֣א הָאָ֔רֶץ לָדַ֖עַת אֶת־כְּב֣וֹד יְהֹוָ֑ה כַּמַּ֖יִם יְכַסּ֥וּ עַל־יָֽם׃{פ}
+כִּ֚י תִּמָּלֵ֣א הָאָ֔רֶץ לָדַ֖עַת אֶת־כְּב֣וֹד יְהֹוָ֑ה כַּמַּ֖יִם יְכַסּ֥וּ עַל־יָֽם׃ {פ}
 
 
 For the earth shall be filled with the knowledge of the glory of the Lord, as the waters cover the sea.
@@ -403,7 +403,7 @@ For the violence done to Levanon covers thee, and the spoil of beasts, which mad
 [https://torahapp.org/share/book/Habakkuk/r/2:18](https://torahapp.org/share/book/Habakkuk/r/2:18)
 
 
-מָה־הוֹעִ֣יל פֶּ֗סֶל כִּ֤י פְסָלוֹ֙ יֹֽצְר֔וֹ מַסֵּכָ֖ה וּמ֣וֹרֶה שָּׁ֑קֶר כִּ֣י בָטַ֞ח יֹצֵ֤ר יִצְרוֹ֙ עָלָ֔יו לַעֲשׂ֖וֹת אֱלִילִ֥ים אִלְּמִֽים׃{ס}
+מָה־הוֹעִ֣יל פֶּ֗סֶל כִּ֤י פְסָלוֹ֙ יֹֽצְר֔וֹ מַסֵּכָ֖ה וּמ֣וֹרֶה שָּׁ֑קֶר כִּ֣י בָטַ֞ח יֹצֵ֤ר יִצְרוֹ֙ עָלָ֔יו לַעֲשׂ֖וֹת אֱלִילִ֥ים אִלְּמִֽים׃ {ס}
 
 
 What use is there in a carved idol, that its carver has fashioned, a molten image, and a teacher of lies? that the maker should trust in his own manufacture, when he makes dumb idols?
@@ -425,7 +425,7 @@ Woe to him that says to the wood, Awake; to the dumb stone, Arise, Can it teach?
 [https://torahapp.org/share/book/Habakkuk/r/2:20](https://torahapp.org/share/book/Habakkuk/r/2:20)
 
 
-וַיהֹוָ֖ה בְּהֵיכַ֣ל קׇדְשׁ֑וֹ הַ֥ס מִפָּנָ֖יו כׇּל־הָאָֽרֶץ׃{ס}
+וַיהֹוָ֖ה בְּהֵיכַ֣ל קׇדְשׁ֑וֹ הַ֥ס מִפָּנָ֖יו כׇּל־הָאָֽרֶץ׃ {ס}
 
 
 But the Lord is in his holy temple: let all the earth keep silence before him.
@@ -494,7 +494,7 @@ Before him goes the pestilence, and burning coals go forth at his feet.
 [https://torahapp.org/share/book/Habakkuk/r/3:6](https://torahapp.org/share/book/Habakkuk/r/3:6)
 
 
-עָמַ֣ד**׀** וַיְמֹ֣דֶד אֶ֗רֶץ רָאָה֙ וַיַּתֵּ֣ר גּוֹיִ֔ם וַיִּתְפֹּֽצְצוּ֙ הַרְרֵי־עַ֔ד שַׁח֖וּ גִּבְע֣וֹת עוֹלָ֑ם הֲלִיכ֥וֹת עוֹלָ֖ם לֽוֹ׃
+עָמַ֣ד **׀** וַיְמֹ֣דֶד אֶ֗רֶץ רָאָה֙ וַיַּתֵּ֣ר גּוֹיִ֔ם וַיִּתְפֹּֽצְצוּ֙ הַרְרֵי־עַ֔ד שַׁח֖וּ גִּבְע֣וֹת עוֹלָ֑ם הֲלִיכ֥וֹת עוֹלָ֖ם לֽוֹ׃
 
 
 He stands and shakes the earth: he beholds, and causes the nations to tremble; and the everlasting mountains are dashed in pieces; the eternal hills bow. His ways are as of old.
@@ -571,7 +571,7 @@ Thou dost march through the land in indignation, Thou dost thresh the nations in
 [https://torahapp.org/share/book/Habakkuk/r/3:13](https://torahapp.org/share/book/Habakkuk/r/3:13)
 
 
-יָצָ֙אתָ֙ לְיֵ֣שַׁע עַמֶּ֔ךָ לְיֵ֖שַׁע אֶת־מְשִׁיחֶ֑ךָ מָחַ֤צְתָּ רֹּאשׁ֙ מִבֵּ֣ית רָשָׁ֔ע עָר֛וֹת יְס֥וֹד עַד־צַוָּ֖אר סֶֽלָה׃{פ}
+יָצָ֙אתָ֙ לְיֵ֣שַׁע עַמֶּ֔ךָ לְיֵ֖שַׁע אֶת־מְשִׁיחֶ֑ךָ מָחַ֤צְתָּ רֹּאשׁ֙ מִבֵּ֣ית רָשָׁ֔ע עָר֛וֹת יְס֥וֹד עַד־צַוָּ֖אר סֶֽלָה׃ {פ}
 
 
 Thou hast come forth for the salvation of Thy people, for the salvation of Thy anointed, Thou hast crushed the head of the house of the wicked, uncovering it from the foundation to the neck. (Sela.)
@@ -604,7 +604,7 @@ Thou hast trodden through the sea with Thy horses, through the heap of great wat
 [https://torahapp.org/share/book/Habakkuk/r/3:16](https://torahapp.org/share/book/Habakkuk/r/3:16)
 
 
-שָׁמַ֣עְתִּי**׀** וַתִּרְגַּ֣ז בִּטְנִ֗י לְקוֹל֙ צָלְל֣וּ שְׂפָתַ֔י יָב֥וֹא רָקָ֛ב בַּעֲצָמַ֖י וְתַחְתַּ֣י אֶרְגָּ֑ז אֲשֶׁ֤ר אָנ֙וּחַ֙ לְי֣וֹם צָרָ֔ה לַעֲל֖וֹת לְעַ֥ם יְגוּדֶֽנּוּ׃
+שָׁמַ֣עְתִּי **׀** וַתִּרְגַּ֣ז בִּטְנִ֗י לְקוֹל֙ צָלְל֣וּ שְׂפָתַ֔י יָב֥וֹא רָקָ֛ב בַּעֲצָמַ֖י וְתַחְתַּ֣י אֶרְגָּ֑ז אֲשֶׁ֤ר אָנ֙וּחַ֙ לְי֣וֹם צָרָ֔ה לַעֲל֖וֹת לְעַ֥ם יְגוּדֶֽנּוּ׃
 
 
 When I heard, my belly trembled; my lips quivered at the sound: rottenness enters my bones, and I tremble where I stand, that I should wait for the day of trouble: when he comes up against the people whom he invades.

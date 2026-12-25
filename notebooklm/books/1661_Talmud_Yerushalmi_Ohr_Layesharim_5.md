@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 3
@@ -1835,7 +1835,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/227](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/227)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 228
@@ -1843,7 +1843,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/228](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/228)
 
 
-אשל באר שבע ח אֵלון - מישר - aulon (י' אליצור)
+אשל באר שבע ח > אֵלון - מישר - aulon (י' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 229
@@ -1851,7 +1851,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/229](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/229)
 
 
-בר אילן כ-כא על החברייא (מ' בר)
+בר אילן כ-כא > על החברייא (מ' בר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 230
@@ -1859,7 +1859,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/230](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/230)
 
 
-בר אילן ל-לא סיומה של מגילת תענית וגלגולי ביאורו בתלמודים (ד' הנשקה)
+בר אילן ל-לא > סיומה של מגילת תענית וגלגולי ביאורו בתלמודים (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 231
@@ -1867,7 +1867,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/231](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/231)
 
 
-בר אילן ל-לא מסביב ל'סידרא' (מ' עסיס)
+בר אילן ל-לא > מסביב ל'סידרא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 232
@@ -1875,7 +1875,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/232](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/232)
 
 
-דברי הקונגרס העולמי השישי למדעי היהדות א לתולדות המזוזה (ב"צ לוריא)
+דברי הקונגרס העולמי השישי למדעי היהדות א > לתולדות המזוזה (ב"צ לוריא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 233
@@ -1883,7 +1883,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/233](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/233)
 
 
-דברי הקונגרס העולמי השמיני למדעי היהדות ב לשאלת מקומם של בתי המדרש של בר קפרא ורבי הושעיה רבה (ד' אורמן)
+דברי הקונגרס העולמי השמיני למדעי היהדות ב > לשאלת מקומם של בתי המדרש של בר קפרא ורבי הושעיה רבה (ד' אורמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 234
@@ -1891,7 +1891,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/234](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/234)
 
 
-דברי הקונגרס העולמי השנים עשר למדעי היהדות ב בית המדרש בארץ ישראל בתקופת המשנה והתלמוד - המושג והמוסד (ח' שפירא)
+דברי הקונגרס העולמי השנים עשר למדעי היהדות ב > בית המדרש בארץ ישראל בתקופת המשנה והתלמוד - המושג והמוסד (ח' שפירא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 235
@@ -1899,7 +1899,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/235](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/235)
 
 
-חינוך והיסטוריה חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
+חינוך והיסטוריה > חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 236
@@ -1907,7 +1907,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/236](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/236)
 
 
-יובל שי לשונות סופרים (א"ש רוזנטל)
+יובל שי > לשונות סופרים (א"ש רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 237
@@ -1915,7 +1915,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/237](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/237)
 
 
-כנישתא 1 מה ראוי להסתיר בקריאת המקרא? על מקראות ותרגומים שקריאתם נאסרה (ד' הנשקה)
+כנישתא 1 > מה ראוי להסתיר בקריאת המקרא? על מקראות ותרגומים שקריאתם נאסרה (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 238
@@ -1923,7 +1923,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/238](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/238)
 
 
-כנישתא 2 השתלשלות מנהגי קריאת התורה בפרשת התוכחה (ח' טלבי)
+כנישתא 2 > השתלשלות מנהגי קריאת התורה בפרשת התוכחה (ח' טלבי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 239
@@ -1931,7 +1931,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/239](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/239)
 
 
-כנישתא 3 ברכת חתנים וברכת אבלים (מ' כ"ץ ומ' סבתו)
+כנישתא 3 > ברכת חתנים וברכת אבלים (מ' כ"ץ ומ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 240
@@ -1939,7 +1939,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/240](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/240)
 
 
-לשוננו י מנצפ"ך צופים אמרום (נ"ה טור-סיני)
+לשוננו י > מנצפ"ך צופים אמרום (נ"ה טור-סיני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 241
@@ -1947,7 +1947,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/241](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/241)
 
 
-לשוננו ע על כתב התורה בדברי חז"ל (א): המסורת על החלפת הכתב בידי עזרא (ש' נאה)
+לשוננו ע > על כתב התורה בדברי חז"ל (א): המסורת על החלפת הכתב בידי עזרא (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 242
@@ -1955,7 +1955,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/242](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/242)
 
 
-לשוננו עב על כתב התורה בדברי חז"ל (ב): תעתיקים וקוצים (ש' נאה)
+לשוננו עב > על כתב התורה בדברי חז"ל (ב): תעתיקים וקוצים (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 243
@@ -1963,7 +1963,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/243](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/243)
 
 
-מדעי היהדות 41 מהדורת הירושלמי של המילון ההיסטורי (ב' אליצור)
+מדעי היהדות 41 > מהדורת הירושלמי של המילון ההיסטורי (ב' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 244
@@ -1971,7 +1971,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/244](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/244)
 
 
-מהות כג פיוטים ארמיים מארץ ישראל ואחיזתם במציאות (מ' בר-אילן)
+מהות כג > פיוטים ארמיים מארץ ישראל ואחיזתם במציאות (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 245
@@ -1979,7 +1979,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/245](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/245)
 
 
-מחקרי תלמוד ב שלוש מחלוקות מוחלפות בבתי-מדרשותיהם של רב ושמואל (מ' כהנא)
+מחקרי תלמוד ב > שלוש מחלוקות מוחלפות בבתי-מדרשותיהם של רב ושמואל (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 246
@@ -1987,7 +1987,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/246](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/246)
 
 
-מחקרי תלמוד ג 'תורה שבעל פה' פשוטה כמשמעה (י' זוסמן)
+מחקרי תלמוד ג > 'תורה שבעל פה' פשוטה כמשמעה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 247
@@ -1995,7 +1995,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/247](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/247)
 
 
-סידרא ח 'לישני אחריני' בירושלמי (ל' מוסקוביץ)
+סידרא ח > 'לישני אחריני' בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 248
@@ -2003,7 +2003,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/248](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/248)
 
 
-סידרא י הערות וביאורים בירושלמי (ל' מוסקוביץ)
+סידרא י > הערות וביאורים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 249
@@ -2011,7 +2011,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/249](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/249)
 
 
-סידרא כו עיון במשנת מגילה ד,א לאור מגמת עריכתה של המסכת (מ' סבתו)
+סידרא כו > עיון במשנת מגילה ד,א לאור מגמת עריכתה של המסכת (מ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 250
@@ -2019,7 +2019,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/250](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/250)
 
 
-סידרא כז-כח ברכת המצוות (ד' הנשקה)
+סידרא כז-כח > ברכת המצוות (ד' הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 251
@@ -2027,7 +2027,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/251](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/251)
 
 
-סיני צח אופייה ומקורה של מגילת תענית (מ' בר-אילן)
+סיני צח > אופייה ומקורה של מגילת תענית (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 252
@@ -2035,7 +2035,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/252](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/252)
 
 
-סיני קז המעבר ממגילה לקודקס ורישומו בקריאת התורה (מ' בר-אילן)
+סיני קז > המעבר ממגילה לקודקס ורישומו בקריאת התורה (מ' בר-אילן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 253
@@ -2043,7 +2043,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/253](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/253)
 
 
-ספר זכרון להרב יצחק נסים ב 'ואפילו על דרבי... לית היא מקשייא' (מ' עסיס)
+ספר זכרון להרב יצחק נסים ב > 'ואפילו על דרבי... לית היא מקשייא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 254
@@ -2051,7 +2051,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/254](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/254)
 
 
-עטרה לחיים: מחקרים בספרות התלמודית והרבנית 'ויידא אמרה דא' (ל' מוסקוביץ)
+עטרה לחיים: מחקרים בספרות התלמודית והרבנית > 'ויידא אמרה דא' (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 255
@@ -2059,7 +2059,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/255](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/255)
 
 
-עיונים בהיסטוריוגרפיה מקורות ארץ ישראליים היסטוריוגרפיים קדומים במסורת התלמוד הבבלי (ש' ספראי)
+עיונים בהיסטוריוגרפיה > מקורות ארץ ישראליים היסטוריוגרפיים קדומים במסורת התלמוד הבבלי (ש' ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 256
@@ -2067,7 +2067,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/256](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/256)
 
 
-ציון כח העלילה שהיהודים עובדים לחמור בימי יוון ורומא (ר' נהר-ברנהיים)
+ציון כח > העלילה שהיהודים עובדים לחמור בימי יוון ורומא (ר' נהר-ברנהיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 257
@@ -2075,7 +2075,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/257](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/257)
 
 
-קדמוניות טז החפירות בבית מגורים יהודי בחורבת סוסיה (י' הירשפלד)
+קדמוניות טז > החפירות בבית מגורים יהודי בחורבת סוסיה (י' הירשפלד)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 258
@@ -2083,7 +2083,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/258](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/258)
 
 
-קתדרה 60 ממרכז קהילתי למקדש מעט: הריהוט והפנים של בית הכנסת העתיק (י"ל לוין)
+קתדרה 60 > ממרכז קהילתי למקדש מעט: הריהוט והפנים של בית הכנסת העתיק (י"ל לוין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 259
@@ -2091,7 +2091,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/259](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/259)
 
 
-קתדרה 99 'המטהרת שבמרחץ' - מקווה טהרה בבית המרחץ (א' גרוסברג)
+קתדרה 99 > 'המטהרת שבמרחץ' - מקווה טהרה בבית המרחץ (א' גרוסברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 260
@@ -2099,7 +2099,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/260](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/260)
 
 
-תרביץ כ שוב על כתב יד ליידן של הירושלמי (ש' ליברמן)
+תרביץ כ > שוב על כתב יד ליידן של הירושלמי (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 261
@@ -2107,7 +2107,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/261](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/261)
 
 
-תרביץ לו רבי זירא ומנהג בבל בארץ ישראל (א' גולדברג)
+תרביץ לו > רבי זירא ומנהג בבל בארץ ישראל (א' גולדברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 262
@@ -2115,7 +2115,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/262](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/262)
 
 
-תרביץ נא מגילות הספרים בין קומראן לימי הביניים: עורות יהודיים ונכריים למיניהם ולתקופותיהם (מ' הרן)
+תרביץ נא > מגילות הספרים בין קומראן לימי הביניים: עורות יהודיים ונכריים למיניהם ולתקופותיהם (מ' הרן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 263
@@ -2123,7 +2123,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/263](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/263)
 
 
-תרביץ נג כתובות יהודיות מתקופת המשנה והתלמוד באיזור קצרין שבגולן (ד' אורמן)
+תרביץ נג > כתובות יהודיות מתקופת המשנה והתלמוד באיזור קצרין שבגולן (ד' אורמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 264
@@ -2131,7 +2131,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/264](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/264)
 
 
-תרביץ ס סוגיות מוחלפות בירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מוחלפות בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 265
@@ -2139,7 +2139,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/265](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/265)
 
 
-תרביץ סד לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
+תרביץ סד > לחקר הגופים הזרים האגדיים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 266
@@ -2147,7 +2147,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/266](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/266)
 
 
-תרביץ סה מקום השכינה בתודעת המתפלל (א' ארליך)
+תרביץ סה > מקום השכינה בתודעת המתפלל (א' ארליך)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 267
@@ -2155,7 +2155,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/267](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/267)
 
 
-תרביץ סה עלילת הדם ההלניסטית - תוכנה, מקורותיה וגלגוליה (ב' בר-כוכבא)
+תרביץ סה > עלילת הדם ההלניסטית - תוכנה, מקורותיה וגלגוליה (ב' בר-כוכבא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 268
@@ -2163,7 +2163,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/268](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/268)
 
 
-תרביץ סו כפלי גרסה בירושלמי (ל' מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 269
@@ -2171,7 +2171,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/269](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/269)
 
 
-תרביץ סו הכל עולין למניין שבעה (ח' וש' ספראי)
+תרביץ סו > הכל עולין למניין שבעה (ח' וש' ספראי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 270
@@ -2179,7 +2179,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/270](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/270)
 
 
-תרביץ סט מבנהו וחלוקתו של מדרש תורת כוהנים (ב): פרשות, פרקים, הלכות (ש' נאה)
+תרביץ סט > מבנהו וחלוקתו של מדרש תורת כוהנים (ב): פרשות, פרקים, הלכות (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 271
@@ -2187,7 +2187,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/271](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/271)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (ש' נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 272
@@ -2195,7 +2195,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/272](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/272)
 
 
-תרביץ עד 'פרשת ראש חודש כיצד קורין אותה?' (מ' סבתו)
+תרביץ עד > 'פרשת ראש חודש כיצד קורין אותה?' (מ' סבתו)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 273
@@ -2203,7 +2203,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/273](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/273)
 
 
-תרביץ עז בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
+תרביץ עז > בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 274
@@ -2211,7 +2211,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/274](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/274)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 275
@@ -2219,7 +2219,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/275](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/275)
 
 
-תרביץ פב להיקפה הקדום של פרשת שקלים (ש' אליצור)
+תרביץ פב > להיקפה הקדום של פרשת שקלים (ש' אליצור)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 276
@@ -2227,7 +2227,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/276](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/276)
 
 
-48 HUCA הגהות ופירושים בירושלמי שבת (מ' עסיס)
+48 HUCA > הגהות ופירושים בירושלמי שבת (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 277
@@ -2267,7 +2267,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/281](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Megillah/s/Introduction/r/281)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah, Introduction 282
@@ -2760,7 +2760,7 @@ footnotes:
 
 מציעים קושיה: **בעון קומי** – שאלו (הקשו) לפני **רבי זעירא** (רבי זירא, מגדולי אמוראי ארץ ישראל בדור השלישי)**: איתא חמי!** – בוא (ו)ראה! **חל להיות לכרכים בשבת** – אם חל חמישה עשר באדר בשבת, **- קורין בערב שבת** – כרכים קוראים את המגילה ביום שישי עם העיירות (כמו ששנינו במשנה, שאם חל ארבעה עשר באדר ביום שישי - כפרים מקדימים ליום הכניסה, ועיירות וכרכים קוראים בו ביום)**, חל להיות לעיירות בשבת** – אם חל ארבעה עשר באדר בשבת, **- ידחו ליום הכניסה** – עיירות קוראים את המגילה ביום הכניסה עם הכפרים (כמו ששנינו במשנה, שאם חל ארבעה עשר באדר בשבת - כפרים ועיירות מקדימים ליום הכניסה, וכרכים למחר)**?!** (בתמיהה) – מן הדין שעיירות מקדימים ליום הכניסה אם חל ארבעה עשר באדר בשבת, יש להסיק שאם זמן קריאת המגילה חל בשבת מקדימים ליום הכניסה, ולאור זה יש לתמוה על הדין שכרכים קוראים ביום שישי אם חל חמישה עשר באדר בשבת!
 
-ומתרצים: **אמר רבי לא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי. - אולי צריך לומר: 'אמר **לון**' (אמר להם רבי זעירא), כרגיל בירושלמי אחרי 'בעון קומי ר' פלוני', וכמו שהוא בסוגיה השנייה. והשיבוש נוצר כך: אמר לון אמ' ר' לא)**: מפני כבוד כרכים, שלא יהו אומרים: ראינו כרכים ו(עיירות)[כפרים]** (כך הגרסה בהבאת הירושלמי שבתוספות רי"ד, וכפי שתיקנו "קורבן העדה" ו"שערי תורת ארץ ישראל") **קורין כאחת** – אם חל חמישה עשר באדר בשבת כרכים אינם מקדימים ליום הכניסה, משום שחוששים לכבודם של הכרכים, אם יהיו כרכים וכפרים קוראים באותו היום, ולכן כרכים קוראים ביום שישי**.**
+ומתרצים: **אמר רבי לא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי. - אולי צריך לומר: 'אמר **לון**' (אמר להם רבי זעירא), כרגיל בירושלמי אחרי 'בעון קומי ר' פלוני', וכמו שהוא בסוגיה השנייה. והשיבוש נוצר כך: אמר לון > אמ' ר' לא)**: מפני כבוד כרכים, שלא יהו אומרים: ראינו כרכים ו(עיירות)[כפרים]** (כך הגרסה בהבאת הירושלמי שבתוספות רי"ד, וכפי שתיקנו "קורבן העדה" ו"שערי תורת ארץ ישראל") **קורין כאחת** – אם חל חמישה עשר באדר בשבת כרכים אינם מקדימים ליום הכניסה, משום שחוששים לכבודם של הכרכים, אם יהיו כרכים וכפרים קוראים באותו היום, ולכן כרכים קוראים ביום שישי**.**
 
 ומציעים קושיה (כדי לפרוך את דעת רבי לא): **מעתה** – אם כן (אם הדברים שלפני כן נכונים, מתעורר קושי)**,** (צריך להוסיף: '**חל להיות לעיירות בשבת**' ("שערי תורת ארץ ישראל")) **לא ידחו** (בהבאת הירושלמי שבתוספות רי"ד נוסף 'עיירות') **ליום הכניסה, שלא יהו אומרין: ראינו כפרים ועיירות קורין כאחת!** – מדוע לא אמרו שאם חל ארבעה עשר באדר בשבת עיירות קוראים ביום שישי ולא מקדימים ליום הכניסה, משום שחוששים לכבודם של העיירות, אם יהיו עיירות וכפרים קוראים באותו היום? - ומציעים קושיה נוספת: **מעתה** – אם כן (אם הדברים שלפני כן נכונים, מתעורר קושי)**, חל להיות בשֵיני, חל להיות בחמישי, חל להיות בשבת!** (המילים 'בחמישי חל להיות' הושלמו במסירה שלפנינו על ידי מגיה. אבל יש למחוק את המילים 'חל להיות בשבת', ואינן בהבאת הירושלמי שבתוספות רי"ד, והן יתירות כאן, ואפשר שהן שייכות לעיל אחרי המילה 'מעתה' הראשונה או שהן שייכות להלן אחרי המילים 'אשכח תני') – מדוע אמרו שעיירות וכפרים קוראים באותו היום אם חל ארבעה עשר באדר ביום שני או ביום חמישי (בימי הכניסה), ואין חוששים לכבודם של העיירות, אם יהיו עיירות וכפרים קוראים באותו היום? (אין מתרצים את הקושיה)
 
@@ -3208,7 +3208,7 @@ footnotes:
 ניתן לשער שלא היו הספדים אלו אלא קינות, בקשות כפרה, בקשות מחילת עוון ווידוי, בקשות סליחה והבעת תקווה לעתיד טוב יותר. מסתבר שכנגד אותם מנהגים רווחים של הספד פולחני פסק מחבר מגילת תענית שאין לספוד, ממש כשם שקבע שאין להתענות, שכן התענית וההספד מנהגים פולחניים היו ("אופייה ומקורה של מגילת תענית", "סיני" צח, עמודים קיד-קלז).
 • • •
 
-דעותיהם של רבי מאיר ושל רבי יוסי במשנה בתעניות בעניין תענית והספד בימים של מגילת תענית, לפניהם ולאחריהם:table
+דעותיהם של רבי מאיר ושל רבי יוסי במשנה בתעניות בעניין תענית והספד בימים של מגילת תענית, לפניהם ולאחריהם:(table)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Megillah 1:4:10
@@ -5827,7 +5827,7 @@ footnotes:
 **תלמוד**
 ב**משנה זבחים** יד,ו שנינו: "**באו לשילה ונאסרו הבמות**. לא היה שם תקרה, אלא **בית של אבנים מלמטן ויריעות מלמעלן. והיא היתה מנוחה**. **קודשי קודשים נאכלים לפנים מן הקלעים, קודשים קלים ומעשר שני בכל הרואה**".
 
-**רבי פינחס בשם רבי יוסה בירבי אילעאי** (נראה שצריך לומר: '**רבי פינחס** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) שאמר **בשם רבי אילא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי)'. - השיבוש נוצר כך: ב' ר' (=בשם רבי) ביר' (=בירבי). ובשל כך נוסף 'בשם' לפני 'רבי יוסה')**: כתוב אחד** – במקרא (בסקירת תולדות ישראל מיציאת מצרים עד בחירת דוד למלך) **אומר: "וַיִּטֹּשׁ מִשְׁכַּן שִׁלוֹ**, אֹהֶל שִׁכֵּן בָּאָדָם**"** (תהילים עח,ס) – ה' עזב (ויש עוד במשמע: הרס והחריב) את המשכן בעיר שילה, האוהל שנטה לו ה' בקרב בני האדם**, וכתוב אחר** – במקרא (בסיפור על הולדת שמואל והקדשתו לה') **אומר: "וַתְּבִאֵהוּ בֵית י'י שִׁלוֹ"** (שמואל א א,כד) – חנה הביאה את שמואל לבית ה' בשילה**. הא כיצד?** – איך יתיישבו שני הכתובים הללו? (שבכתוב אחד משכן שילה נקרא "אוהל" ובכתוב אחד הוא נקרא "בית") - **בית של אבנים מלמטן ויריעות מלמעלן** – במשכן שילה היו מלמטה כתלים העשויים אבנים, ולכן נקרא "בית", והיו מלמעלה יריעות פרוסות במקום תקרה (היריעות שהיו במשכן שבמדבר), ולכן נקרא "אוהל"**. והיא היתה 'מְנוּחָה'** (דברים יב,ט) – תקופת משכן שילה מכונה בתורה "מנוחה", שכתוב בעניין ההקרבה כשייכנסו בני ישראל לארץ ויותרו הבמות: "לֹא תַעֲשׂוּן כְּכֹל אֲשֶׁר אֲנַחְנוּ עֹשִׂים פֹּה הַיּוֹם אִישׁ כָּל הַיָּשָׁר בְּעֵינָיו, כִּי לֹא בָאתֶם עַד עָתָּה אֶל הַמְּנוּחָה וְאֶל הַנַּחֲלָה אֲשֶׁר ה' אֱלֹהֶיךָ נֹתֵן לָךְ" (דברים יב,ח-ט) (בירושלמי להלן נחלקו תנאים האם "מנוחה" זו שילה או שזו ירושלים)**.**
+**רבי פינחס בשם רבי יוסה בירבי אילעאי** (נראה שצריך לומר: '**רבי פינחס** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) שאמר **בשם רבי אילא** (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי)'. - השיבוש נוצר כך: ב' ר' (=בשם רבי) > ביר' (=בירבי). ובשל כך נוסף 'בשם' לפני 'רבי יוסה')**: כתוב אחד** – במקרא (בסקירת תולדות ישראל מיציאת מצרים עד בחירת דוד למלך) **אומר: "וַיִּטֹּשׁ מִשְׁכַּן שִׁלוֹ**, אֹהֶל שִׁכֵּן בָּאָדָם**"** (תהילים עח,ס) – ה' עזב (ויש עוד במשמע: הרס והחריב) את המשכן בעיר שילה, האוהל שנטה לו ה' בקרב בני האדם**, וכתוב אחר** – במקרא (בסיפור על הולדת שמואל והקדשתו לה') **אומר: "וַתְּבִאֵהוּ בֵית י'י שִׁלוֹ"** (שמואל א א,כד) – חנה הביאה את שמואל לבית ה' בשילה**. הא כיצד?** – איך יתיישבו שני הכתובים הללו? (שבכתוב אחד משכן שילה נקרא "אוהל" ובכתוב אחד הוא נקרא "בית") - **בית של אבנים מלמטן ויריעות מלמעלן** – במשכן שילה היו מלמטה כתלים העשויים אבנים, ולכן נקרא "בית", והיו מלמעלה יריעות פרוסות במקום תקרה (היריעות שהיו במשכן שבמדבר), ולכן נקרא "אוהל"**. והיא היתה 'מְנוּחָה'** (דברים יב,ט) – תקופת משכן שילה מכונה בתורה "מנוחה", שכתוב בעניין ההקרבה כשייכנסו בני ישראל לארץ ויותרו הבמות: "לֹא תַעֲשׂוּן כְּכֹל אֲשֶׁר אֲנַחְנוּ עֹשִׂים פֹּה הַיּוֹם אִישׁ כָּל הַיָּשָׁר בְּעֵינָיו, כִּי לֹא בָאתֶם עַד עָתָּה אֶל הַמְּנוּחָה וְאֶל הַנַּחֲלָה אֲשֶׁר ה' אֱלֹהֶיךָ נֹתֵן לָךְ" (דברים יב,ח-ט) (בירושלמי להלן נחלקו תנאים האם "מנוחה" זו שילה או שזו ירושלים)**.**
 
 הכתובים קוראים למשכן שילה "בית ה'" או "בית האלוהים" (שופטים יח,לא; שם יט,יח; שמואל א א,ז; שם א,כד; שם ג,טו), וגם קוראים לו בשם הקדום של המשכן "אוהל מועד" (יהושע יט,נא; שמואל א ב,כב).
 
@@ -5976,7 +5976,7 @@ footnotes:
 
 ומציעים תמיהה: **רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני) **בעא קומי** – שאל (הקשה) לפני **רבי יוחנן: מעתה** – אם כן (אם הדברים שלפני כן נכונים, מתעורר קושי כמוצע בהמשך)**, אם אין ארון - אין פסח?!** (בתמיהה) – וכי יש ללמוד בדרך "גזירה שווה" זו גם כן, שאם אין ארון - אין פסח?! שכן גם בפסח נאמר "שָׁם": "וְזָבַחְתָּ פֶּסַח לה' אֱלֹהֶיךָ צֹאן וּבָקָר בַּמָּקוֹם אֲשֶׁר יִבְחַר ה' לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ב); "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם תִּזְבַּח אֶת הַפֶּסַח" (דברים טז,ו). והרי גם כשהיו הבמות מותרות נהג פסח, שהיה קרב בבמה גדולה!
 
-ומציעים דרשה חלופה: **אמר רבי יוסי בירבי בון** (הראשון, אמורא ארץ ישראלי בדור השני והשלישי)**: אזכרה, אזכרה** (אזכרה לא נאמרה בארון ולא במעשר שני. וצריך לומר: '**שׂוּמָה, שומה**', כעין מה שהגיה ב"שערי תורת ארץ ישראל". נראה שהשיבוש נוצר כך: שׂוּמה שׁוּם ה' אזכרה (אזכרה היא שם ה'). - בירושלמי כתובות ד,ג אמר רבי יוסי בירבי בון בשם רבי יוחנן ורבי שמעון בן לקיש לימוד אחר 'שומה' 'שומה'. ואפשר שגם כאן אמר רבי יוסי בירבי בון בשם רבי יוחנן) – במעשר שני נאמר: "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֵיכֶם מִכָּל שִׁבְטֵיכֶם **לָשׂוּם** אֶת שְׁמוֹ שָׁם... וַהֲבֵאתֶם שָׁמָּה עֹלֹתֵיכֶם וְזִבְחֵיכֶם וְאֵת מַעְשְׂרֹתֵיכֶם" (דברים יב,ה-ו). ובארון נאמר: "**וְשַׂמְתָּ** שָׁם אֵת אֲרוֹן הָעֵדוּת" (שמות מ,ג)**. מה אזכרה** (צריך לומר: '**שומה**') **שנאמר להלן - הבמות אסורות** – כשם שבהקמת המשכן, כשהיה הארון במקומו במשכן היו הבמות אסורות**, אף אזכרה** (צריך לומר: '**שומה**') **שנאמר כאן - הבמות אסורות** – כך גם בכניסתם של ישראל לארץ, כשנהג מעשר שני היו הבמות אסורות. אבל כשהיו הבמות מותרות לא נהג מעשר שני. ברם בפסח לא נאמרה שימה, ולכן אין ללמוד שאם אין ארון אין פסח (בפסח נאמר: "בַּמָּקוֹם אֲשֶׁר יִבְחַר ה' לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ב); "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ו))**.**
+ומציעים דרשה חלופה: **אמר רבי יוסי בירבי בון** (הראשון, אמורא ארץ ישראלי בדור השני והשלישי)**: אזכרה, אזכרה** (אזכרה לא נאמרה בארון ולא במעשר שני. וצריך לומר: '**שׂוּמָה, שומה**', כעין מה שהגיה ב"שערי תורת ארץ ישראל". נראה שהשיבוש נוצר כך: שׂוּמה > שׁוּם ה' > אזכרה (אזכרה היא שם ה'). - בירושלמי כתובות ד,ג אמר רבי יוסי בירבי בון בשם רבי יוחנן ורבי שמעון בן לקיש לימוד אחר 'שומה' 'שומה'. ואפשר שגם כאן אמר רבי יוסי בירבי בון בשם רבי יוחנן) – במעשר שני נאמר: "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֵיכֶם מִכָּל שִׁבְטֵיכֶם **לָשׂוּם** אֶת שְׁמוֹ שָׁם... וַהֲבֵאתֶם שָׁמָּה עֹלֹתֵיכֶם וְזִבְחֵיכֶם וְאֵת מַעְשְׂרֹתֵיכֶם" (דברים יב,ה-ו). ובארון נאמר: "**וְשַׂמְתָּ** שָׁם אֵת אֲרוֹן הָעֵדוּת" (שמות מ,ג)**. מה אזכרה** (צריך לומר: '**שומה**') **שנאמר להלן - הבמות אסורות** – כשם שבהקמת המשכן, כשהיה הארון במקומו במשכן היו הבמות אסורות**, אף אזכרה** (צריך לומר: '**שומה**') **שנאמר כאן - הבמות אסורות** – כך גם בכניסתם של ישראל לארץ, כשנהג מעשר שני היו הבמות אסורות. אבל כשהיו הבמות מותרות לא נהג מעשר שני. ברם בפסח לא נאמרה שימה, ולכן אין ללמוד שאם אין ארון אין פסח (בפסח נאמר: "בַּמָּקוֹם אֲשֶׁר יִבְחַר ה' לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ב); "אֶל הַמָּקוֹם אֲשֶׁר יִבְחַר ה' אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם" (דברים טז,ו))**.**
 
 אף ששאר המעשרות נהגו כבר החל מתקופת שילה ושוב לא פסקו, שונה מעשר שני משאר המעשרות, שמעשר שני צריך לאוכלו בקדושה "לפני ה'", וכיון שבנוב ובגבעון לא היה שם הארון ואין זה "לפני ה'", לא נהג כלל מעשר שני בתקופת נוב וגבעון.
 
@@ -6700,9 +6700,9 @@ footnotes:
 כיוון שהביאו לעיל מימרה שאמר עולא בירייה בשם רבי לעזר שאמר בשם רבי חנינה, מביאים מימרה נוספת בשם אמוראים אלה, אף על פי שאין קשר ענייני בין המימרות. מימרה זו מובאת בירושלמי מועד קטן ג,ז, וגם שם היא מובאת מטעם זה. שלשלת מוסרים זו אינה מצויה בשום מקום אחר בתלמוד. תופעה זו, של הבאת מימרות מפני שכולן מיוחסות לאותו חכם או לאותה שלשלת מוסרים אף על פי שאין קשר ענייני ביניהן, מצויה בהרבה מקומות באגדות הירושלמי (על פי "לחקר הגופים הזרים האגדיים בירושלמי", "תרביץ" סד, עמוד 257 והערה 113; "לדרכי שילובן של האגדות בירושלמי", "אסופות" יא, עמוד רא והערה 23).
 
 
-**רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי חלבו** (אמורא בדור השלישי) שאמר בשם **עולא בירייה** שאמר בשם **רבי לעזר** שאמר **בשם רבי חנינה: עתיד הקב"ה להיעשות ראש חוּלָה** (ראש המחול, מנהל המחולות, המנצח על המחולות) **לצדיקים לעתיד לבוא** – באחרית הימים יחולל וירקוד הקב"ה עם הצדיקים, כשהוא באמצע מעגל החוגגים והצדיקים מסביבו. ראש המחול הוא המנצח על הריקודים, ומקומו במרכז העיגול, והכול רוקדים סביבו ומסתכלים בו**. -** ומציעים מקור לקביעה: **מה טעמא?** – מה הטעם? (מה המקור בכתוב לדבר זה?) נאמר: **"שִׁיתוּ לִבְּכֶם לְחֵילָה"** (תהילים מח,יד) – שימו ליבכם לחֵיל (חומה) של ירושלים (כתוב לפניו: "יִשְׂמַח הַר צִיּוֹן, תָּגֵלְנָה בְּנוֹת יְהוּדָה... סֹבּוּ צִיּוֹן וְהַקִּיפוּהָ..." (תהילים מח,יב-יג) - החוגגים שייאספו בהר ציון ישמחו וייצאו במחול, וגם בנות יהודה החוגגות יגילו וייצאו במחול, והחוגגים יקיפו את ירושלים סביב), **- 'לחולה' כתיב** – כתוב (הכתיב הוא 'לחולה' - שימו ליבכם למחול שעתיד להיות. - בספרים שלפנינו גם הכתיב הוא "לחילה". אפשר שהיה לפני בעל המדרש נוסח אחר, או שהכוונה היא: דרוש כאילו כך הוא הכתיב)**. - והצדיקים מראין אותו באצבע** – מצביעים על הקב"ה בשעת הריקוד (במקבילה במדרשי האגדה: '**והם חלים** (רוקדים) **לפניו בעלמות** **ומראים עליו באצבע**'), **ואומרים: "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד**, **הוּא יְנַהֲגֵנוּ עַל מוּת"** (תהילים מח,טו) – ה' הוא אלוהינו לעולם ("על מות" - לא נתברר הפירוש). ודרשו לשון "זה", שהוא כינוי רומז למי שמראים עליו. ודרשו "הוא ינהגנו על מות", שהקב"ה ינהל את הרוקדים בעלמות**.**
+**רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי חלבו** (אמורא בדור השלישי) שאמר בשם **עולא בירייה** שאמר בשם **רבי לעזר** שאמר **בשם רבי חנינה: עתיד הקב"ה להיעשות ראש חוּלָה** (ראש המחול, מנהל המחולות, המנצח על המחולות) **לצדיקים לעתיד לבוא** – באחרית הימים יחולל וירקוד הקב"ה עם הצדיקים, כשהוא באמצע מעגל החוגגים והצדיקים מסביבו. ראש המחול הוא המנצח על הריקודים, ומקומו במרכז העיגול, והכול רוקדים סביבו ומסתכלים בו**. -** ומציעים מקור לקביעה: **מה טעמא?** – מה הטעם? (מה המקור בכתוב לדבר זה?) נאמר: **"שִׁיתוּ לִבְּכֶם לְחֵילָה"** (תהילים מח,יד) – שימו ליבכם לחֵיל (חומה) של ירושלים (כתוב לפניו: "יִשְׂמַח הַר צִיּוֹן, תָּגֵלְנָה בְּנוֹת יְהוּדָה... סֹבּוּ צִיּוֹן וְהַקִּיפוּהָ..." (תהילים מח,יב-יג) - החוגגים שייאספו בהר ציון ישמחו וייצאו במחול, וגם בנות יהודה החוגגות יגילו וייצאו במחול, והחוגגים יקיפו את ירושלים סביב), **- 'לחולה' כתיב** – כתוב (הכתיב הוא 'לחולה' - שימו ליבכם למחול שעתיד להיות. - בספרים שלפנינו גם הכתיב הוא "לחילה". אפשר שהיה לפני בעל המדרש נוסח אחר, או שהכוונה היא: דרוש כאילו כך הוא הכתיב)**. - והצדיקים מראין אותו באצבע** – מצביעים על הקב"ה בשעת הריקוד (במקבילה במדרשי האגדה: '**והם חלים** (רוקדים) **לפניו בעלמות ומראים עליו באצבע**'), **ואומרים: "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד**, **הוּא יְנַהֲגֵנוּ עַל מוּת"** (תהילים מח,טו) – ה' הוא אלוהינו לעולם ("על מות" - לא נתברר הפירוש). ודרשו לשון "זה", שהוא כינוי רומז למי שמראים עליו. ודרשו "הוא ינהגנו על מות", שהקב"ה ינהל את הרוקדים בעלמות**.**
 
-ומבארים את המילים "על מות" בכמה דרכים (מחלוקת בספרים האם היא מילה אחת או שתי מילים, ולפי הפירושים כאן היא מילה אחת): **פירוש אחד:** **"עלמות" - בעלימות** (מגיה במסירה שלפנינו הוסיף 'בזריזות'. ובמקבילות בירושלמי מועד קטן ובמדרשי האגדה נוסף '"עלמות" - בזריזות') – הקב"ה ינהיג אותנו (בריקוד) בחוזק ("עלמות" - עַלְמוּת (כוח עלומים))**; פירוש שני:** **"עלמות" - כאילין עלמות** (צריך לומר כמו במקבילות: '**עולימתא**') – הקב"ה ינהיג אותנו (בריקוד) בזריזות כמו העֲלָמוֹת (נערות, נשים צעירות) האלו המחוללות ומרקדות בזריזות ("עלמות" - עֲלָמוֹת). העלמות האלה היו משתתפות קבועות במשתה בריקודים ובזמר**. פירוש שלישי:** **תירגם עקילס** – מתרגם התורה ליוונית בהשגחת חכמי יבנה (ירושלמי לעיל א,ח)**: אתאנסייא** (מילה יוונית שפירושה: חיי נצח, אלמוות)**, עולם שאין בו מות** – הקב"ה ינהיג אותנו בעולם העתיד שיש בו חיים נצחיים (עקילס תרגם את המילה "עלמות" כאילו היה כתוב 'אַלְמָוֶת' בחילוף אותיות א ו-ע. ואפשר שעקילס תרגם "על מות" - למעלה מן המוות)**. פירוש רביעי:** **והצדיקים מראין אותו באצבע ואומרים: "כי זה אלהים אלהינו עולם ועד הוא ינהגנו עלמות"** (תהילים מח,טו) (משפט זה חוזר על האמור לעיל, ונראה שהוא ייתור) [צריך להוסיף כמו במקבילה במדרשי האגדה: **"עלמות" - בשני עולמות**] **- הוא ינהגנו** (במקבילה בירושלמי מועד קטן בהעתקה ראשונה: 'הוא ניהגנו') **בעולם הזה, הוא ינהגנו לעתיד לבוא** (במקבילה בירושלמי מועד קטן בהעתקה שנייה: 'לעולם הבא') – הקב"ה ינהיג אותנו בשני העולמות, העולם הזה והעולם הבא ("עלמות" - עולמות), כלומר, כשם שהוא הנהיג אותנו בעולם הזה, כך הוא ינהיג אותנו גם לעולם הבא. כך יהיו הצדיקים אומרים לעתיד לבוא (הנוסח 'הוא ניהגנו (בעבר) בעולם הזה' במועד קטן בהעתקה ראשונה הוא הנכון. כאן ובמועד קטן בהעתקה שנייה נכתב 'הוא ינהגנו (בעתיד) בעולם הזה' בהשפעת הפסוק המצוטט לפני כן ובהשפעת המשך המשפט. הנוסח 'לעתיד לבוא' כאן ובמועד קטן בהעתקה ראשונה מתאים לנוסח הדרשה בתחילתה: 'עתיד הקב"ה להיעשות ראש חולה לצדיקים לעתיד לבוא'. במועד קטן בהעתקה שנייה נכתב 'לעולם הבא' בהשפעת ההנגדה ל'בעולם הזה')**.**
+ומבארים את המילים "על מות" בכמה דרכים (מחלוקת בספרים האם היא מילה אחת או שתי מילים, ולפי הפירושים כאן היא מילה אחת): **פירוש אחד: "עלמות" - בעלימות** (מגיה במסירה שלפנינו הוסיף 'בזריזות'. ובמקבילות בירושלמי מועד קטן ובמדרשי האגדה נוסף '"עלמות" - בזריזות') – הקב"ה ינהיג אותנו (בריקוד) בחוזק ("עלמות" - עַלְמוּת (כוח עלומים))**; פירוש שני: "עלמות" - כאילין עלמות** (צריך לומר כמו במקבילות: '**עולימתא**') – הקב"ה ינהיג אותנו (בריקוד) בזריזות כמו העֲלָמוֹת (נערות, נשים צעירות) האלו המחוללות ומרקדות בזריזות ("עלמות" - עֲלָמוֹת). העלמות האלה היו משתתפות קבועות במשתה בריקודים ובזמר**. פירוש שלישי: תירגם עקילס** – מתרגם התורה ליוונית בהשגחת חכמי יבנה (ירושלמי לעיל א,ח)**: אתאנסייא** (מילה יוונית שפירושה: חיי נצח, אלמוות)**, עולם שאין בו מות** – הקב"ה ינהיג אותנו בעולם העתיד שיש בו חיים נצחיים (עקילס תרגם את המילה "עלמות" כאילו היה כתוב 'אַלְמָוֶת' בחילוף אותיות א ו-ע. ואפשר שעקילס תרגם "על מות" - למעלה מן המוות)**. פירוש רביעי: והצדיקים מראין אותו באצבע ואומרים: "כי זה אלהים אלהינו עולם ועד הוא ינהגנו עלמות"** (תהילים מח,טו) (משפט זה חוזר על האמור לעיל, ונראה שהוא ייתור) [צריך להוסיף כמו במקבילה במדרשי האגדה: **"עלמות" - בשני עולמות**] **- הוא ינהגנו** (במקבילה בירושלמי מועד קטן בהעתקה ראשונה: 'הוא ניהגנו') **בעולם הזה, הוא ינהגנו לעתיד לבוא** (במקבילה בירושלמי מועד קטן בהעתקה שנייה: 'לעולם הבא') – הקב"ה ינהיג אותנו בשני העולמות, העולם הזה והעולם הבא ("עלמות" - עולמות), כלומר, כשם שהוא הנהיג אותנו בעולם הזה, כך הוא ינהיג אותנו גם לעולם הבא. כך יהיו הצדיקים אומרים לעתיד לבוא (הנוסח 'הוא ניהגנו (בעבר) בעולם הזה' במועד קטן בהעתקה ראשונה הוא הנכון. כאן ובמועד קטן בהעתקה שנייה נכתב 'הוא ינהגנו (בעתיד) בעולם הזה' בהשפעת הפסוק המצוטט לפני כן ובהשפעת המשך המשפט. הנוסח 'לעתיד לבוא' כאן ובמועד קטן בהעתקה ראשונה מתאים לנוסח הדרשה בתחילתה: 'עתיד הקב"ה להיעשות ראש חולה לצדיקים לעתיד לבוא'. במועד קטן בהעתקה שנייה נכתב 'לעולם הבא' בהשפעת ההנגדה ל'בעולם הזה')**.**
 
 ב**בבלי תענית** לא,א אמרו: אמר רבי חלבו אמר עולא ביראה אמר רבי אלעזר: עתיד הקב"ה לעשות מחול לצדיקים בגן עדן, והוא עומד באמצע / יושב ביניהם, וכל אחד ואחד (מהצדיקים) מראה עליו (על הקב"ה) באצבעו, שנאמר: "ואמר ביום ההוא: הנה אלוהינו, זה קיווינו לו ויושיענו, זה ה' קיווינו לו, נגילה ונשמחה בישועתו" (ישעיהו כה,ט) (כל אחד יאמר "זה אלוהינו" כמראה באצבע).
 
@@ -8365,9 +8365,9 @@ footnotes:
 
 **צורת כתיבת עשרת בני המן**
 
-**אריח על גבי אריח ולבינה על גבי לבינה**table
+**אריח על גבי אריח ולבינה על גבי לבינה**(table)
 
-**לפי רבי יוסי בירבי בון**table
+**לפי רבי יוסי בירבי בון**(table)
 
 כיוון שדיברו על אופן קריאתם של עשרת בני המן, מדברים על מה שצריך לומר בעת הזכרת שמותיהם של המן ובניו ובעת הזכרת שמות אחרים.
 
@@ -9440,7 +9440,7 @@ footnotes:
 
 כאן המשך המקבילה בירושלמי סנהדרין.
 
-מציעים ברייתא: **תני:** – שונה (התנא): **עבדים ושפחות** (צריך לומר כמו במקבילה: 'ו**שטרות**', וכמו שהוא להלן בהסבר הברייתא. הטעות 'שטרות' 'שפחות' נגרמה בשל הדמיון בצורת האותיות 'טר' 'פח' וכן בשל שגרת הלשון 'עבדים ושפחות' הרווח בספרות חכמים) **ומיטלטלין אין להם איגרת ביקורת** (כתב הערכה ושומה, או כתב חקירה ודרישה) – כשבית דין מוכרים אותם, אין כותבים איגרת ביקורת**.**
+מציעים ברייתא: **תני:** – שונה (התנא): **עבדים ושפחות** (צריך לומר כמו במקבילה: 'ו**שטרות**', וכמו שהוא להלן בהסבר הברייתא. הטעות 'שטרות' > 'שפחות' נגרמה בשל הדמיון בצורת האותיות 'טר' > 'פח' וכן בשל שגרת הלשון 'עבדים ושפחות' הרווח בספרות חכמים) **ומיטלטלין אין להם איגרת ביקורת** (כתב הערכה ושומה, או כתב חקירה ודרישה) – כשבית דין מוכרים אותם, אין כותבים איגרת ביקורת**.**
 
 כאן התחלת מקבילה גם בירושלמי כתובות יא,ה.
 
@@ -9644,7 +9644,7 @@ footnotes:
 ומציעים סיוע ממקור אמוראי לאמור לפני כן: **תדע לך** – מכאן תוכל להוכיח**, דאמר רבי שמעון בן לקיש: בכל מקום אינו קורא על פה** – הקורא בתורה אסור לקרוא על פה (ירושלמי לעיל ד,א), **והכא** – וכאן, **קורא על פה** – ביום הכיפורים, לאחר שהכוהן הגדול קורא "אחרי מות" ו"אך בעשור", הוא קורא בעל פה את פרשת מוסף של יום הכיפורים "ובעשור לחודש השביעי" (במדבר כט,ז-יא), כמו ששנינו במשנה יומא ז,א, אף שאסור לקרוא על פה דברים שבכתב. הרי שמותר לקרוא על פה אם הוא סדרו של היום, והוא הדין שמותר לדלג מפרשה לפרשה אם הוא סדרו של היום (בדילוג מ"אחרי מות" ל"אך בעשור" צריך הכוהן הגדול לגלול את ספר התורה מעט בשל קרבתן של שתי הפרשות זו לזו, ולכן הוא קורא "אך בעשור" מן הכתב. אבל בדילוג מ"אך בעשור" ל"ובעשור", אילו היה קורא "ובעשור" מן הכתב, היה צריך הכוהן הגדול לגלול את ספר התורה הרבה בשל ריחוקן של שתי הפרשות זו מזו, אך משום חולשתו של הכוהן הגדול ביום הכיפורים מחמת הצום ועבודת היום המוטלת עליו אין להטריחו יותר מדי ואינו גולל, ולכן הוא קורא "ובעשור" בעל פה)**.**
 
 
-ומספרים: **רבי יוסה מפקד לבר עולא חזנא דכנישתא דבבלייא** – (היה) מצַווה את בר עולא החזן של בית הכנסת של הבבליים (של היהודים מבבל שעלו לארץ ישראל. בתי כנסת של הבבליים היו בטבריה ובציפורי. כאן מדובר בבית הכנסת שהיה בטבריה, כי מקומו של רבי יוסה היה בטבריה. - חזן הוא משגיח בבית כנסת. מקור המילה באכדית, אולי מן השורש 'חזה')**: כד דהיא הדא** (צריך לומר כמו במקבילה ביומא: '**ח**דא', וכן הוא במקבילה בסוטה בכתב יד רומי) **אורייא, תהוי גוילא** (צריך לומר כמו במקבילות: '**גייל לה**') **אחורי** (במקבילה ביומא: 'להדי', ובמקבילה בסוטה: 'לחורי'. 'להדי' אינה בארמית גלילית אלא בארמית בבלית ופירושה 'לפני', והיא שיבוש של 'לחורי' שנגרם בשל הדמיון בצורת האותיות 'חר' 'הד') **פרוכתא** – כאשר היא תורה אחת (כשיש לכם ספר תורה אחד בלבד ביום שקוראים בו שתי פרשות, ואתם צריכים לגלול את הספר בשעת הקריאה מפרשה אחת לפרשה אחרת), תהיה גולל אותה אחורי הפרוכת (ולא במקום שבו קוראים בתורה באמצע אולם בית הכנסת, לפי שאין גוללים ספר תורה ברבים, כדברי רבי שמעון בן לקיש לעיל, מפני כבוד ספר התורה)**. כד דאינון תרתיי, תי מייבל חדא ומייתי חדא** (שתי המילים האחרונות נוספו במסירה שלפנינו על ידי מגיה כמו שהוא במקבילות) – (ו)כאשר הן שתיים (כשיש לכם שני ספרי תורה ביום שקוראים בו שתי פרשות), תהיה מוביל (לוקח למקום אחר) אחת ומביא אחת (תחילה מביאים לאולם בית הכנסת ספר תורה אחד וקוראים בו פרשה אחת, ואחר כך מחזירים אותו למקומו ומביאים ספר תורה שני וקוראים בו פרשה אחרת, כדי לחלוק כבוד לכל ספר בפני עצמו (שמהלכים אחר ספר התורה מפני כבודו), אבל אין מביאים ומחזירים את שניהם יחד)**.**
+ומספרים: **רבי יוסה מפקד לבר עולא חזנא דכנישתא דבבלייא** – (היה) מצַווה את בר עולא החזן של בית הכנסת של הבבליים (של היהודים מבבל שעלו לארץ ישראל. בתי כנסת של הבבליים היו בטבריה ובציפורי. כאן מדובר בבית הכנסת שהיה בטבריה, כי מקומו של רבי יוסה היה בטבריה. - חזן הוא משגיח בבית כנסת. מקור המילה באכדית, אולי מן השורש 'חזה')**: כד דהיא הדא** (צריך לומר כמו במקבילה ביומא: '**ח**דא', וכן הוא במקבילה בסוטה בכתב יד רומי) **אורייא, תהוי גוילא** (צריך לומר כמו במקבילות: '**גייל לה**') **אחורי** (במקבילה ביומא: 'להדי', ובמקבילה בסוטה: 'לחורי'. 'להדי' אינה בארמית גלילית אלא בארמית בבלית ופירושה 'לפני', והיא שיבוש של 'לחורי' שנגרם בשל הדמיון בצורת האותיות 'חר' > 'הד') **פרוכתא** – כאשר היא תורה אחת (כשיש לכם ספר תורה אחד בלבד ביום שקוראים בו שתי פרשות, ואתם צריכים לגלול את הספר בשעת הקריאה מפרשה אחת לפרשה אחרת), תהיה גולל אותה אחורי הפרוכת (ולא במקום שבו קוראים בתורה באמצע אולם בית הכנסת, לפי שאין גוללים ספר תורה ברבים, כדברי רבי שמעון בן לקיש לעיל, מפני כבוד ספר התורה)**. כד דאינון תרתיי, תי מייבל חדא ומייתי חדא** (שתי המילים האחרונות נוספו במסירה שלפנינו על ידי מגיה כמו שהוא במקבילות) – (ו)כאשר הן שתיים (כשיש לכם שני ספרי תורה ביום שקוראים בו שתי פרשות), תהיה מוביל (לוקח למקום אחר) אחת ומביא אחת (תחילה מביאים לאולם בית הכנסת ספר תורה אחד וקוראים בו פרשה אחת, ואחר כך מחזירים אותו למקומו ומביאים ספר תורה שני וקוראים בו פרשה אחרת, כדי לחלוק כבוד לכל ספר בפני עצמו (שמהלכים אחר ספר התורה מפני כבודו), אבל אין מביאים ומחזירים את שניהם יחד)**.**
 
 הפרוכת היתה על פני קיתון קטון שהיה בבית הכנסת והיה מיועד לתיבה עם הספרים, או שהפרוכת היתה פרושה בתוך בית הכנסת וייחדה פינה לתיבה ("בשלהי הבית השני ובתקופת המשנה", עמוד 160).
 
@@ -9951,7 +9951,7 @@ footnotes:
 ב**בבלי ברכות** לג,ב ו**מגילה** כה,א אמרו: "על קן ציפור יגיעו רחמיך". - מאי טעמא? - אמר עולא: פליגי בה תרי אמוראי במערבא (בארץ ישראל), רבי יוסי בר אבין ורבי יוסי בר זבידא; חד אמר: מפני שמטיל (מעורר) קנאה במעשה בראשית (בתוך מעשה בראשית, שאומר על זה הגיעו רחמיו ועל זה לא הגיעו, ועל ידי זה מעורר קנאה ביניהם), וחד אמר: מפני שעושה מידותיו של הקב"ה רחמים, ואינן אלא גזירות.
 
 שני אמוראי ארץ ישראל הנזכרים בבבלי, רבי יוסי בר אבין ורבי יוסי בר זבידא, הם שניים מהאמוראים הנזכרים בירושלמי, רבי יוסי בירבי בון ורבי יוסי. לפי הבבלי, שני האמוראים באו לתת טעם מדוע משתקים את האומר "על קן ציפור יגיעו רחמיך". ואילו לפי הירושלמי, רבי יוסי בא לפרש את דברי האומר כך, ורבי יוסי בירבי בון בא לשלול את דברי המתרגמים הנותנים טעם של רחמים למצוות "שילוח הקן" (לפי הגהתנו ופירושנו). לפי הירושלמי, הטעם שמשתקים את האומר כך נאמר להלן מפי רבי שמואל בר רב יצחק.
-הטעם הנזכר בבבלי "מפני שמטיל קנאה במעשה בראשית" אינו נזכר בירושלמי, וגם הטעם "מפני שעושה מידותיו של הקב"ה רחמים" אינו נזכר בירושלמי אלא נראה כהרכבה של המילים "מידותיו של הקב"ה" שבדברי רבי פינחס ורבי יוסי בשם רבי סימון עם המילים "שהן עושין גזירותיו של הקב"ה רחמים" שבדברי רבי יוסי בירבי בון. ברם נראה שיש להגיה בבבלי: 'מפני שעושה **מצוותיו** של הקב"ה רחמים' (מצותיו מדותיו). לפי הגהה זו בבבלי, טעם זה מתאים לדברי רבי יוסי בירבי בון בירושלמי, ו"מצוותיו" בבבלי הן הן "גזירותיו" בירושלמי (המילים "ואינן אלא גזירות" בבבלי הן תוספת מאוחרת על פי לשון דומה המצויה במקומות אחרים: "אלא גזירת המלך הוא", "אלא גזירתו של הקב"ה הוא"). ואם כן, מי שאמר את הטעם הזה בבבלי הוא רבי יוסי בר אבין. ומזה יוצא שמי שאמר את הטעם האחר בבבלי הוא רבי יוסי בר זבידא. ומעתה אפשר לשער שהביטוי "נותן קצבה" שבדברי רבי יוסי בירושלמי הפך לביטוי "מטיל קנאה" בבבלי (קצבה קנאה). הביטוי "מטיל קנאה" מופיע בעיקר בבבלי.
+הטעם הנזכר בבבלי "מפני שמטיל קנאה במעשה בראשית" אינו נזכר בירושלמי, וגם הטעם "מפני שעושה מידותיו של הקב"ה רחמים" אינו נזכר בירושלמי אלא נראה כהרכבה של המילים "מידותיו של הקב"ה" שבדברי רבי פינחס ורבי יוסי בשם רבי סימון עם המילים "שהן עושין גזירותיו של הקב"ה רחמים" שבדברי רבי יוסי בירבי בון. ברם נראה שיש להגיה בבבלי: 'מפני שעושה **מצוותיו** של הקב"ה רחמים' (מצותיו > מדותיו). לפי הגהה זו בבבלי, טעם זה מתאים לדברי רבי יוסי בירבי בון בירושלמי, ו"מצוותיו" בבבלי הן הן "גזירותיו" בירושלמי (המילים "ואינן אלא גזירות" בבבלי הן תוספת מאוחרת על פי לשון דומה המצויה במקומות אחרים: "אלא גזירת המלך הוא", "אלא גזירתו של הקב"ה הוא"). ואם כן, מי שאמר את הטעם הזה בבבלי הוא רבי יוסי בר אבין. ומזה יוצא שמי שאמר את הטעם האחר בבבלי הוא רבי יוסי בר זבידא. ומעתה אפשר לשער שהביטוי "נותן קצבה" שבדברי רבי יוסי בירושלמי הפך לביטוי "מטיל קנאה" בבבלי (קצבה > קנאה). הביטוי "מטיל קנאה" מופיע בעיקר בבבלי.
 
 לפי הבבלי, המזכיר בתפילתו קן ציפור בדרך תחנונים (שאומר: 'כרחמיך על קן ציפור, כך יגיעו רחמיך עליי' - "**י**גיעו" בזמן עתיד), משתקים אותו, מפני שעושה מצוותיו של הקב"ה רחמים, שכן בבבלי אמרו טעם זה בעניין תפילה. אבל לפי הירושלמי, לא במקרה הזה שנינו שמשתקים אותו, שלא אמרו בירושלמי טעם זה אלא בעניין תרגום המקרא אבל לא בעניין תפילה.
 
@@ -10274,7 +10274,7 @@ footnotes:
 תניא נמי הכי: תלאה במקל או שהניחה (קבע אותה) אחר הדלת - סכנה ואין בה מצווה. של בית מונבז המלך היו עושים בפונדקות כן (היו תולים מזוזה במקל), זכר למזוזה (כדי להזכיר את מצוות מזוזה, אבל לא היו מקיימים בכך את המצווה).
 
 בירושלמי: בית מלוון, פולמסיות. בתוספתא: בית מולבז / מונבז, פונדקאות. בבבלי: בית מונבז המלך, פונדקות.
-אולי יש להגיה בירושלמי על פי התוספתא והבבלי: מלוון מלווז מלבז (כך הוגה ב"עיונים ומחקרים" ב עמוד 166 וב"עלי תמר").
+אולי יש להגיה בירושלמי על פי התוספתא והבבלי: מלוון > מלווז > מלבז (כך הוגה ב"עיונים ומחקרים" ב עמוד 166 וב"עלי תמר").
 
 מונבז השני או מונבז המלך היה בנם של הלני המלכה ומונבז הראשון. הוא התגייר כמו אימו ואחיו הצעיר איזטס השני. לאחר מותו של אחיו איזטס בערך בשנת 55 לספירה, מונבז שלט כמלך של חדייב (ממלכה עתיקה באשור).
 
@@ -10320,9 +10320,9 @@ footnotes:
 להלן סדר המשפטים לפי השערתנו:
 
 
-**... היאך "שמע" שלה רואה את הפתח?**
+**(...) היאך "שמע" שלה רואה את הפתח?**
 
-**רבי ירמיה בשם רבי זעורה: כיני מתניתא: ...**
+**רבי ירמיה בשם רבי זעורה: כיני מתניתא: (...)**
 
 בדרך כלל 'כיני מתניתא' בא מיד אחרי המקור שעליו הוא מוסב, אולם יש שהמונח בא בתגובה לקושיה שלפניו ("הטרמינולוגיה של הירושלמי", עמוד 277).
 
@@ -10486,7 +10486,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 3
@@ -12222,7 +12222,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/219](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/219)
 
 
-בר אילן ל-לא מסביב ל'סידרא' (מ' עסיס)
+בר אילן ל-לא > מסביב ל'סידרא' (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 220
@@ -12230,7 +12230,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/220](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/220)
 
 
-ההיסטוריה של ארץ ישראל ה החברה היהודית (א' אופנהיימר)
+ההיסטוריה של ארץ ישראל ה > החברה היהודית (א' אופנהיימר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 221
@@ -12238,7 +12238,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/221](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/221)
 
 
-חינוך והיסטוריה חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
+חינוך והיסטוריה > חינוך קטנים בתקופת התלמוד - מסורת ומציאות (י' גפני)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 222
@@ -12246,7 +12246,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/222](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/222)
 
 
-לשוננו יג - ד הסך והסכום (ז' בן-חיים)
+לשוננו יג - ד > הסך והסכום (ז' בן-חיים)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 223
@@ -12254,7 +12254,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/223](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/223)
 
 
-לשוננו מא לטיב ניב לשון המשנה: 'כיצד' כמילת הגבלה (א' גולדברג)
+לשוננו מא > לטיב ניב לשון המשנה: 'כיצד' כמילת הגבלה (א' גולדברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 224
@@ -12262,7 +12262,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/224](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/224)
 
 
-לשוננו ע סכום וקעום (מ' פלורנטין)
+לשוננו ע > סכום וקעום (מ' פלורנטין)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 225
@@ -12270,7 +12270,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/225](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/225)
 
 
-מחקרי ירושלים במחשבת ישראל 1, ד ההתייחסות הערכית למלאכה בספרות חז"ל (מ' איילי)
+מחקרי ירושלים במחשבת ישראל 1, ד > ההתייחסות הערכית למלאכה בספרות חז"ל (מ' איילי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 226
@@ -12278,7 +12278,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/226](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/226)
 
 
-מחקרי ירושלים במחשבת ישראל ג דורשין במעשה בראשית (ב' ליפשיץ)
+מחקרי ירושלים במחשבת ישראל ג > דורשין במעשה בראשית (ב' ליפשיץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 227
@@ -12286,7 +12286,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/227](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/227)
 
 
-מחקרי תלמוד ג 'אתא ר' פלוני' (ל' מוסקוביץ)
+מחקרי תלמוד ג > 'אתא ר' פלוני' (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 228
@@ -12294,7 +12294,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/228](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/228)
 
 
-מחקרים בתלמוד ובמדרש קווים לתולדות התפתחותה של מידת כלל ופרט בתקופת התנאים (מ' כהנא)
+מחקרים בתלמוד ובמדרש > קווים לתולדות התפתחותה של מידת כלל ופרט בתקופת התנאים (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 229
@@ -12302,7 +12302,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/229](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/229)
 
 
-מנחת ספיר נטילת ידיים בספרות התנאית: מהיטהרות להתקדשות (י' פורסטנברג)
+מנחת ספיר > נטילת ידיים בספרות התנאית: מהיטהרות להתקדשות (י' פורסטנברג)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 230
@@ -12310,7 +12310,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/230](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/230)
 
 
-סידרא ט על ראשית הפיוט: בירורים מדרשיים ותלמודיים (מ' ביאליק לרנר)
+סידרא ט > על ראשית הפיוט: בירורים מדרשיים ותלמודיים (מ' ביאליק לרנר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 231
@@ -12318,7 +12318,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/231](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/231)
 
 
-סידרא י הערות וביאורים בירושלמי (ל' מוסקוביץ)
+סידרא י > הערות וביאורים בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 232
@@ -12326,7 +12326,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/232](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/232)
 
 
-סידרא כ בירורי ירושלמי (ל' מוסקוביץ)
+סידרא כ > בירורי ירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 233
@@ -12334,7 +12334,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/233](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/233)
 
 
-סידרא כב עיון משווה במדרשי קהלת - לטיבו של קהלת זוטא (ר' קיפרווסר)
+סידרא כב > עיון משווה במדרשי קהלת - לטיבו של קהלת זוטא (ר' קיפרווסר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 234
@@ -12342,7 +12342,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/234](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/234)
 
 
-סידרא כד-כה ויקרא רבה ובראשית רבה: עיון מחודש בקטעים מקבילים (ח' מיליקובסקי)
+סידרא כד-כה > ויקרא רבה ובראשית רבה: עיון מחודש בקטעים מקבילים (ח' מיליקובסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 235
@@ -12350,7 +12350,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/235](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/235)
 
 
-סיני קלד השילוח כנקודת ציון בדיני ראייה (י' אדלר)
+סיני קלד > השילוח כנקודת ציון בדיני ראייה (י' אדלר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 236
@@ -12358,7 +12358,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/236](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/236)
 
 
-ספר זיכרון לנ"ה טור-סיני הדים (ד' שפרבר)
+ספר זיכרון לנ"ה טור-סיני > הדים (ד' שפרבר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 237
@@ -12366,7 +12366,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/237](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/237)
 
 
-ספר זכרון להרב יצחק נסים ב פשוט, פשוש (ח"ז דימיטרובסקי)
+ספר זכרון להרב יצחק נסים ב > פשוט, פשוש (ח"ז דימיטרובסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 238
@@ -12374,7 +12374,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/238](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/238)
 
 
-קתדרה יז כך היה וכך יהיה - יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (ש' ליברמן)
+קתדרה יז > כך היה וכך יהיה - יהודי ארץ ישראל ויהדות העולם בתקופת המשנה והתלמוד (ש' ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 239
@@ -12382,7 +12382,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/239](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/239)
 
 
-תרביץ כח המחלוקת הראשונה (פרק בתולדות ההלכה) (א"א הלוי)
+תרביץ כח > המחלוקת הראשונה (פרק בתולדות ההלכה) (א"א הלוי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 240
@@ -12390,7 +12390,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/240](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/240)
 
 
-תרביץ לו שימושי המילים היווניות בייה, ביה, בי במדרשים (י' וארטסקי)
+תרביץ לו > שימושי המילים היווניות בייה, ביה, בי במדרשים (י' וארטסקי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 241
@@ -12398,7 +12398,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/241](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/241)
 
 
-תרביץ לז ללשון המשנה (ח' ילון)
+תרביץ לז > ללשון המשנה (ח' ילון)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 242
@@ -12406,7 +12406,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/242](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/242)
 
 
-תרביץ מו קטע של ירושלמי סנהדרין (מ' עסיס)
+תרביץ מו > קטע של ירושלמי סנהדרין (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 243
@@ -12414,7 +12414,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/243](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/243)
 
 
-תרביץ נה מהדורת המכילתא דרבי ישמעאל לשמות בראי קטעי הגניזה (מ' כהנא)
+תרביץ נה > מהדורת המכילתא דרבי ישמעאל לשמות בראי קטעי הגניזה (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 244
@@ -12422,7 +12422,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/244](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/244)
 
 
-תרביץ נו מובאות מהמכילתא לדברים פרשות עקב והאזינו (מ' כהנא)
+תרביץ נו > מובאות מהמכילתא לדברים פרשות עקב והאזינו (מ' כהנא)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 245
@@ -12430,7 +12430,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/245](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/245)
 
 
-תרביץ נט חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
+תרביץ נט > חקר תולדות ההלכה ומגילות מדבר יהודה (י' זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 246
@@ -12438,7 +12438,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/246](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/246)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 247
@@ -12446,7 +12446,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/247](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/247)
 
 
-תרביץ סו כפלי גרסה בירושלמי (ל' מוסקוביץ)
+תרביץ סו > כפלי גרסה בירושלמי (ל' מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 248
@@ -12454,7 +12454,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/248](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/248)
 
 
-תרביץ עא 'סתור סורגיא מן עזרתא': כ"ג במרחשוון במגילת תענית (ע' ליבנר)
+תרביץ עא > 'סתור סורגיא מן עזרתא': כ"ג במרחשוון במגילת תענית (ע' ליבנר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 249
@@ -12462,7 +12462,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/249](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/249)
 
 
-תרביץ עז בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
+תרביץ עז > בעקבות הדף החדש של הביאור למגילת תענית (ו' נעם)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 250
@@ -12470,7 +12470,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/250](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/250)
 
 
-תרביץ עח 'הן האדם היה כאחד ממנו': פולמוס, השתקה וריסון עצמי (ע' שרמר)
+תרביץ עח > 'הן האדם היה כאחד ממנו': פולמוס, השתקה וריסון עצמי (ע' שרמר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 251
@@ -12478,7 +12478,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/251](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/251)
 
 
-תרביץ פא הברייתא של ארבעת הבנים (י' תבורי)
+תרביץ פא > הברייתא של ארבעת הבנים (י' תבורי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 252
@@ -12486,7 +12486,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/252](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/252)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (מ' עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 253
@@ -12526,7 +12526,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/257](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Chagigah/s/Introduction/r/257)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Chagigah, Introduction 258
@@ -14582,7 +14582,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 בבראשית רבה א,ה (ראה לעיל) קטע זה ('למלך שבנה פלטין...') בא לאחר קטע שהובא בירושלמי לעיל ('המתכבד בקלון חבירו...'), ויש לגרוס בירושלמי כמו בבראשית רבה.
 
 
-משל **לפרדיסו של מלך ועלייה בנויה על גביו** – על גבי הפרדס, כדי לשמור עליו**. עליו להציץ** – יש לשומר היושב בעלייה להציץ מן העלייה לתוך הפרדס לשמור עליו**, אבל לא ליגע** (נראה שצריך לומר על פי התוספתא: '**ליזון**' (זג, וןע)) – אין לו לזון את עיניו (להשביע את ראייתו, ליהנות מראייתו) מן הפרדס בהצצה זו (בלשון חכמים יש 'לָזוּן עיניים מ-' בבניין פָּעַל כלשון התוספתא ויש באותו מובן גם 'לִיזּוֹן מ-' בבניין נפעל (בלי 'עיניים') כלשון הירושלמי לפי הגהתנו)**.**
+משל **לפרדיסו של מלך ועלייה בנויה על גביו** – על גבי הפרדס, כדי לשמור עליו**. עליו להציץ** – יש לשומר היושב בעלייה להציץ מן העלייה לתוך הפרדס לשמור עליו**, אבל לא ליגע** (נראה שצריך לומר על פי התוספתא: '**ליזון**' (ז>ג, ון>ע)) – אין לו לזון את עיניו (להשביע את ראייתו, ליהנות מראייתו) מן הפרדס בהצצה זו (בלשון חכמים יש 'לָזוּן עיניים מ-' בבניין פָּעַל כלשון התוספתא ויש באותו מובן גם 'לִיזּוֹן מ-' בבניין נפעל (בלי 'עיניים') כלשון הירושלמי לפי הגהתנו)**.**
 
 מקומו של משל הפרדס בירושלמי לעיל לאחר המעשה בארבעה שנכנסו לפרדס, כמו שהוא בתוספתא. שלושה מהארבעה שנכנסו לפרדס הציצו וזנו את עיניהם מן המראה, ולפיכך אירע להם מה שאירע.
 
@@ -15557,7 +15557,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 
 מציעים שאלה: **גופה של** ה**תרומה, מהו שי**י**עשה כזב אצל הקודש?** – האם עשו חכמים גם את אוכל התרומה עצמו כזב לעניין קודש לטמא במשא ובהיסט, כמו שעשו את בגדיו של אוכל התרומה מדרס לעניין קודש?
 
-ופושטים את השאלה ממקור תנאי: **נישמעינה מן הדא:** – נשמע (נלמד) אותה מזאת (הברייתא): **החותך שפופרת** (קנה חלול) **של** ה**קודש** – שמתקין ועושה אותה כלי כדי להשתמש בה לקודש**, החותכה והמטבילה - טעון טבילה** – האדם שחותך או מטביל את השפופרת טעון טבילה במקווה של ארבעים סאה מים אחרי שהוא חותך או מטביל אותה, מפני שנטמא ממנה (השפופרת טעונה טבילה כדין כלים הנגמרים בטהרה שצריכים טבילה לקודש, מפני שמחמירים בקודשים וחוששים שמא נטמאו ולא נתן דעתו עליהם (משנה חגיגה ג,ב). בירושלמי להלן ג,ב מובאת ברייתא זו בקשר לדין המשנה שכלים הנגמרים בטהרה צריכים טבילה לקודש, ומזה מוכח שהחותכה והמטבילה טעון טבילה אחרי שהוא חותך או מטביל אותה ולא לפני כן**.** - ויש להציע קושיה: **ניחא** – (הדבר) נוח, **חותכה** – הדין של מקרה זה מובן (החותך אותה טעון טבילה, כי אי אפשר שלא ייגע בה וייטמא ממנה כשהוא חותך אותה)**.** אבל **מטבילה** – הדין של מקרה זה אינו מובן, **- ויכרכינה בסיב ויטבילה!** – מדוע אמרו שהמטביל אותה טעון טבילה? והרי יכול הוא לכרוך אותה בסיב שאינו מקבל טומאה וחוצץ בינו ובינה, כדי שלא ייגע בה וייטמא ממנה כשהוא מטביל אותה! (אין סיב חוצץ בטבילה) - ויש לתרץ את הקושיה בהצעת אוקימתא: **אלא** (בירושלמי להלן ג,ב: '**אמר רבי אילא:**' (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי), וכך צריך לומר כאן במקום 'אלא', וכן הגיה בגליונות הרש"ל. השיבוש נוצר כך: א' ר' לא אלא) **תיפתר** – תתפרש (הברייתא) (לאור נדירותו של הסגנון 'אלא תיפתר' מתעורר החשד שמא יסודו בטעות ("הטרמינולוגיה של הירושלמי", עמוד 609, הערה 291))**, בשחתכה על מנת להטבילה** – המטביל את השפופרת טעון טבילה אחרי שהוא מטביל אותה, ואינו יכול לכרוך אותה בסיב ולהטבילה, במקרה שהחותך חתכה על מנת להטבילה, שכיוון שכך, לא נזהר בטהרתה כשחתכה ויש לחשוש שנטמאה טומאה חמורה שמטמאת אדם אף שלא במגע, ולכן המטביל אינו יכול לכרוך אותה בסיב ולהטבילה, שאין הסיב מועיל אלא שלא ייטמא במגע. - הרי שלגבי קודש עשו כלי שנגמר בטהרה כמשכבו ומושבו של הזב שמטמאים אדם במשא ובהיסט. וכמו שכלי אף שהוא טהור לתרומה מטמא את האדם לקודש במשא ובהיסט, הוא הדין שאדם אף שהוא טהור לתרומה מטמא את הקודש במשא ובהיסט. הרי שעשו את גופו של אוכל תרומה כזב לגבי קודש. כך יש לפשוט את השאלה על גופו של אוכל תרומה לעניין קודש**.**
+ופושטים את השאלה ממקור תנאי: **נישמעינה מן הדא:** – נשמע (נלמד) אותה מזאת (הברייתא): **החותך שפופרת** (קנה חלול) **של** ה**קודש** – שמתקין ועושה אותה כלי כדי להשתמש בה לקודש**, החותכה והמטבילה - טעון טבילה** – האדם שחותך או מטביל את השפופרת טעון טבילה במקווה של ארבעים סאה מים אחרי שהוא חותך או מטביל אותה, מפני שנטמא ממנה (השפופרת טעונה טבילה כדין כלים הנגמרים בטהרה שצריכים טבילה לקודש, מפני שמחמירים בקודשים וחוששים שמא נטמאו ולא נתן דעתו עליהם (משנה חגיגה ג,ב). בירושלמי להלן ג,ב מובאת ברייתא זו בקשר לדין המשנה שכלים הנגמרים בטהרה צריכים טבילה לקודש, ומזה מוכח שהחותכה והמטבילה טעון טבילה אחרי שהוא חותך או מטביל אותה ולא לפני כן**.** - ויש להציע קושיה: **ניחא** – (הדבר) נוח, **חותכה** – הדין של מקרה זה מובן (החותך אותה טעון טבילה, כי אי אפשר שלא ייגע בה וייטמא ממנה כשהוא חותך אותה)**.** אבל **מטבילה** – הדין של מקרה זה אינו מובן, **- ויכרכינה בסיב ויטבילה!** – מדוע אמרו שהמטביל אותה טעון טבילה? והרי יכול הוא לכרוך אותה בסיב שאינו מקבל טומאה וחוצץ בינו ובינה, כדי שלא ייגע בה וייטמא ממנה כשהוא מטביל אותה! (אין סיב חוצץ בטבילה) - ויש לתרץ את הקושיה בהצעת אוקימתא: **אלא** (בירושלמי להלן ג,ב: '**אמר רבי אילא:**' (רבי אלעאי, אמורא ארץ ישראלי בדור השלישי), וכך צריך לומר כאן במקום 'אלא', וכן הגיה בגליונות הרש"ל. השיבוש נוצר כך: א' ר' לא > אלא) **תיפתר** – תתפרש (הברייתא) (לאור נדירותו של הסגנון 'אלא תיפתר' מתעורר החשד שמא יסודו בטעות ("הטרמינולוגיה של הירושלמי", עמוד 609, הערה 291))**, בשחתכה על מנת להטבילה** – המטביל את השפופרת טעון טבילה אחרי שהוא מטביל אותה, ואינו יכול לכרוך אותה בסיב ולהטבילה, במקרה שהחותך חתכה על מנת להטבילה, שכיוון שכך, לא נזהר בטהרתה כשחתכה ויש לחשוש שנטמאה טומאה חמורה שמטמאת אדם אף שלא במגע, ולכן המטביל אינו יכול לכרוך אותה בסיב ולהטבילה, שאין הסיב מועיל אלא שלא ייטמא במגע. - הרי שלגבי קודש עשו כלי שנגמר בטהרה כמשכבו ומושבו של הזב שמטמאים אדם במשא ובהיסט. וכמו שכלי אף שהוא טהור לתרומה מטמא את האדם לקודש במשא ובהיסט, הוא הדין שאדם אף שהוא טהור לתרומה מטמא את הקודש במשא ובהיסט. הרי שעשו את גופו של אוכל תרומה כזב לגבי קודש. כך יש לפשוט את השאלה על גופו של אוכל תרומה לעניין קודש**.**
 • • •
 בגדי קודש מדרס לחטאת (ראה במשנתנו).
 
@@ -15789,7 +15789,7 @@ Dictionary of Greek and Latin Legal Terms in Rabbinic Literature (ד' שפרבר
 דברי רבי זעורה בירושלמי הם כדברי התוספתא. התוספתא מפרשת מה שאמר רבי מאיר במשנה כלים, שיש הבדל בין בית הצביעה לאחוריים לידיים הטמאות, ורבי זעורה מפרש את משנתנו על פי דברי רבי מאיר במשנה כלים.
 
 הלשון 'אי אפשר לומר... אי אפשר לומר... אמור מעתה...' נמצא בכמה מקומות בספרות התנאית (ראה למשל משנה ערכין ח,ז ותוספתא כלים (בבא מציעא) ה,ב ואהלות יג,ט).
-המילה 'אבל' בגרסה שלפנינו 'אבל איפשר לומר' היא אשגרה מהלשונות 'אי אפשר... אבל אפשר...' ו-'אפשר... אבל אי אפשר...' שנמצאים בכמה מקומות בספרות התנאית (ראה למשל משנה זבחים א,ד ונידה ו,א) אך משמעם שונה ממשמע הלשון כאן. ואפשר שהמילה 'אבל' בגרסה שלפנינו נוצרה בדרך של שיבוש כך: איפשר אי אפשר א' אפשר אבל איפשר.
+המילה 'אבל' בגרסה שלפנינו 'אבל איפשר לומר' היא אשגרה מהלשונות 'אי אפשר... אבל אפשר...' ו-'אפשר... אבל אי אפשר...' שנמצאים בכמה מקומות בספרות התנאית (ראה למשל משנה זבחים א,ד ונידה ו,א) אך משמעם שונה ממשמע הלשון כאן. ואפשר שהמילה 'אבל' בגרסה שלפנינו נוצרה בדרך של שיבוש כך: איפשר > אי אפשר > א' אפשר > אבל איפשר.
 
 'כן אנן קיימין' מתפרש כמו 'אמור מעתה' בלשון התנאים. ירושלמי חגיגה: 'כן אנן קיימין', לעומת המקבילה החלקית אך קרובה בתוספתא כלים: 'אמור מעתה' ("הטרמינולוגיה של הירושלמי", עמוד 297, הערה 333).
 
@@ -17172,7 +17172,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למנינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למנינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Moed Katan, Introduction 3
@@ -18424,7 +18424,7 @@ footnotes:
 בבבלי הובאה ברייתא שהיא הברייתא בתוספתא שהובאה בירושלמי. חכמים בירושלמי הם רבי יהודה בבבלי. גם בירושלמי (לפי רבי יוסי) וגם בבבלי אמרו, שהתנא ששנה את משנתנו הוא חכמים (רבי יהודה). גם בירושלמי וגם בבבלי אמרו שלדעת חכמים (רבי יהודה), בדבר האבד מותר לעשות מלאכה בחול המועד רק כשאין בה טרחה, אבל בדבר שאינו אבד אסור לעשות מלאכה בחול המועד אפילו כשאין בה טרחה.
 הבבלי והירושלמי נחלקו במעיין היוצא בתחילה, שלפי הבבלי אין טרחה להשקות ממעיין חדש, אלא יש רק חשש שמא יבוא לטרוח, ואילו לפי הירושלמי יש טרחה להשקות ממעיין חדש. לכן, לפי הבבלי, לדעת רבי יהודה, מותר להשקות בית השלחין בחול המועד אפילו ממעיין שיצא בתחילה, ואילו לפי הירושלמי, לדעת חכמים (רבי יהודה), מותר להשקות בית השלחין בחול המועד רק ממעיין שלא יצא בתחילה.
 • • •
-ושואלים: **עד כמה תשהא** (תשהה) **ותיעשה בית השלחין? –** כמה ימים תחכה השדה עד שתהיה לבית השלחין?**** ומסבירים (את השאלה): **עד כדי שתשהא שנים שלשה ימים קודם לרגל? –** האם השדה תהיה לבית השלחין (שיהיה מותר להשקותה בחול המועד) כשתחכה השדה משך זמן של שניים או שלושה ימים לאחר ההשקאה שלפני החג (שיעברו שניים או שלושה ימים מזמן שישקו את השדה לפני החג (יום טוב ראשון))? או שמא הדבר תלוי בדבר אחר?
+ושואלים: **עד כמה תשהא** (תשהה) **ותיעשה בית השלחין? –** כמה ימים תחכה השדה עד שתהיה לבית השלחין? ומסבירים (את השאלה): **עד כדי שתשהא שנים שלשה ימים קודם לרגל? –** האם השדה תהיה לבית השלחין (שיהיה מותר להשקותה בחול המועד) כשתחכה השדה משך זמן של שניים או שלושה ימים לאחר ההשקאה שלפני החג (שיעברו שניים או שלושה ימים מזמן שישקו את השדה לפני החג (יום טוב ראשון))? או שמא הדבר תלוי בדבר אחר?
 
 ומשיבים: **נישמעינה מן הדא: –** נלמד אותה (את ההלכה במקרה זה) מן זאת (הברייתא): **קברייל נגב קומי מועדא תלתא יומין –** קברייל (נהר בארץ ישראל שכך שמו) יבש לפני החג (יום טוב ראשון) שלושה ימים**. חזר במועדא –** חזר (הנהר) בחול המועד (שבאו לו מים)**. אתא עובדה קומי רב חונה –** בא המעשה לפני רב הונא (שהשקו את השדות מן הנהר לפני שיבש, ורצו להשקותן שוב מן הנהר בחול המועד)**, ואמר** (רב הונא)**: אילין דאכחשין - ישתיין –** אלה (השדות) שנעשו רזות (ועומדות להתקלקל) - ישתו (מותר להשקותן)**, אילין דלא אכחשין - לא ישתיין –** אלה (השדות) שלא נעשו רזות (ואינן עומדות להתקלקל) - לא ישתו (אסור להשקותן). מכאן שאם עברו שלושה ימים מזמן שהשקו את השדה לפני החג (יום טוב ראשון), אם תתקלקל אם לא ישקו אותה בחול המועד, מותר להשקותה, אבל אם לא תתקלקל אם לא ישקו אותה בחול המועד, אסור להשקותה, שהדבר תלוי במצב הגידול בשדה**.**
 
@@ -18494,7 +18494,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/1:1:4](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/1:1:4)
 
 
-**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) **בעי –** שאל**: מי תמציות שלא פסקו –** לא פסקו עוד המים לזחול מן ההרים, שעדיין ההרים מזילים ופולטים מים משכבותיהם העליונות**, מה הן? –** מה הם מי תמציות שלא פסקו, שנזכרו במשנה מקוואות א,ו? **-** ואומרים: **נישמעינה מן הדא: –** נלמד אותה (את התשובה לשאלה זו) מן זאת (הברייתא בתוספתא מקוואות): **אילו הן מי תמציות? - כל זמן שהגשמים יורדין וההרים בוצצין** (מזילים מים, מטפטפים), הרי הן**** (המים המכונסים בקרקע)**** כמי מעיין**** (כך צריך להוסיף כמו בתוספתא)**. פסקו גשמים, אף על פי שההרים בוצצין, הרי הן** (המים המכונסים בקרקע) **כמי תמציות –** ופסקו מלהיות כמי מעיין**. פסקו** ההרים **מלהיות בוצצין, הרי הן** (המים המכונסים בקרקע) **כמי גביים** (גבאים) **–** ופסקו מלהיות כמי תמציות**.**
+**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) **בעי –** שאל**: מי תמציות שלא פסקו –** לא פסקו עוד המים לזחול מן ההרים, שעדיין ההרים מזילים ופולטים מים משכבותיהם העליונות**, מה הן? –** מה הם מי תמציות שלא פסקו, שנזכרו במשנה מקוואות א,ו? **-** ואומרים: **נישמעינה מן הדא: –** נלמד אותה (את התשובה לשאלה זו) מן זאת (הברייתא בתוספתא מקוואות): **אילו הן מי תמציות? - כל זמן שהגשמים יורדין וההרים בוצצין** (מזילים מים, מטפטפים), הרי הן (המים המכונסים בקרקע) כמי מעיין (כך צריך להוסיף כמו בתוספתא)**. פסקו גשמים, אף על פי שההרים בוצצין, הרי הן** (המים המכונסים בקרקע) **כמי תמציות –** ופסקו מלהיות כמי מעיין**. פסקו** ההרים **מלהיות בוצצין, הרי הן** (המים המכונסים בקרקע) **כמי גביים** (גבאים) **–** ופסקו מלהיות כמי תמציות**.**
 
 הגרסה בברייתא שבתוספתא היא על פי כתב יד של התוספתא. אבל בדפוסים של התוספתא ובראשונים חסרות המילים "הרי הן כמי מעיין". גם בירושלמי, הן ב"שרידי הירושלמי" והן במסירה שלפנינו, חסרות המילים האלו.
 הגרסה בתוספתא: "פסקו גשמים וההרים ביצין, הרי כמי תמציות". אבל הגרסה בירושלמי: "פסקו גשמים, **אף על פי** שההרים בוצצין, הרי כמי תמציות".
@@ -18604,11 +18604,11 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/1:2:2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/1:2:2)
 
 
-**תמן תנינן:** – שם (במסכת אחרת - שביעית ג,ג) שנינו (משנה):**** היה לו דבר מועט (מעט זבל), מוסיף עליו והולך**** (מוציא את המעט שיש לו, ואחר כך מוסיף עליו מעט מעט)**. רבי לעזר בן עזריה אוסר** – להוציא מעט מעט, **עד שיעמיק שלשה** – שייתן את הזבל בבור עמוק שלושה טפחים, **או עד שיגביה שלשה** – שייתן את הזבל על מקום שהוא גבוה משאר הקרקע שלושה טפחים, **או עד שיתן על הסלע.**
+**תמן תנינן:** – שם (במסכת אחרת - שביעית ג,ג) שנינו (משנה): היה לו דבר מועט (מעט זבל), מוסיף עליו והולך (מוציא את המעט שיש לו, ואחר כך מוסיף עליו מעט מעט)**. רבי לעזר בן עזריה אוסר** – להוציא מעט מעט, **עד שיעמיק שלשה** – שייתן את הזבל בבור עמוק שלושה טפחים, **או עד שיגביה שלשה** – שייתן את הזבל על מקום שהוא גבוה משאר הקרקע שלושה טפחים, **או עד שיתן על הסלע.**
 
-ואומרים: **פתר לה תרין פתרין** – פתר (פירשו, הסבירו) אותה (את המשנה במסכת שביעית) בשני פתרונות (פירושים, הסברים)**.** הפירוש האחד:**** היה לו דבר מועט - **בשהיה לו דבר ממועט** (מועט) **בתוך ביתו מערב שביעית** (בשנה השישית) – ולא הוציאו לשדהו ערב שביעית, **והוא מבקש להוציאו בתוך** (לתוך) **שדהו בשביעית** – כדי לעשות שם ערמה, **- הרי זה מוסיף עליו והולך** – מוציא לשדהו בשביעית את המעט שיש לו בתוך ביתו, ואחר כך מוסיף עליו מעט מעט, **משיפסקו עוברי עבירה** (הגרסה במקבילה: עוב**ד**י עב**וד**ה)**** – משעה שבשאר השנים פסקו לעשות בשדה את עבודות החרישה והזריעה והזיבול, כדין המוציאים זבלים לאשפתות, שמאותה שעה ברור שהמוציא זבל לשדה אינו מתכוון לזבלו, ולכן אין לחשוש שיהא נראה כמזבל את אותו המקום**. רבי לעזר בן עזריה אוסר** – להוציא לשדהו בשביעית את המעט שיש לו בתוך ביתו**. מה טעמא דרבי לעזר בן עזריה?** – מה הטעם של רבי אלעזר בן עזריה? **- שמא לא ימצא לו זבל** – להוסיף עליו מעט מעט עד שיצטרף לכשיעור, **ונמצא מזבל את אותו המקום** – בזבל שמוציא בשביעית מתוך ביתו**.**
+ואומרים: **פתר לה תרין פתרין** – פתר (פירשו, הסבירו) אותה (את המשנה במסכת שביעית) בשני פתרונות (פירושים, הסברים)**.** הפירוש האחד: היה לו דבר מועט - **בשהיה לו דבר ממועט** (מועט) **בתוך ביתו מערב שביעית** (בשנה השישית) – ולא הוציאו לשדהו ערב שביעית, **והוא מבקש להוציאו בתוך** (לתוך) **שדהו בשביעית** – כדי לעשות שם ערמה, **- הרי זה מוסיף עליו והולך** – מוציא לשדהו בשביעית את המעט שיש לו בתוך ביתו, ואחר כך מוסיף עליו מעט מעט, **משיפסקו עוברי עבירה** (הגרסה במקבילה: עוב**ד**י עב**וד**ה) – משעה שבשאר השנים פסקו לעשות בשדה את עבודות החרישה והזריעה והזיבול, כדין המוציאים זבלים לאשפתות, שמאותה שעה ברור שהמוציא זבל לשדה אינו מתכוון לזבלו, ולכן אין לחשוש שיהא נראה כמזבל את אותו המקום**. רבי לעזר בן עזריה אוסר** – להוציא לשדהו בשביעית את המעט שיש לו בתוך ביתו**. מה טעמא דרבי לעזר בן עזריה?** – מה הטעם של רבי אלעזר בן עזריה? **- שמא לא ימצא לו זבל** – להוסיף עליו מעט מעט עד שיצטרף לכשיעור, **ונמצא מזבל את אותו המקום** – בזבל שמוציא בשביעית מתוך ביתו**.**
 
-**אתיא דרבי לעזר בן עזריה כרבי יוסה** (רבי יוסי בן חלפתא, תנא בדור הרביעי)**** – באה דעתו של רבי אלעזר בן עזריה כדעת רבי יוסי**. כמה דרבי יוסי אמר:** – כמו שרבי יוסי אמר: **אין זבל מצוי** – אינו נמצא הרבה**, כן** – כך **רבי לעזר בן עזריה אמר: אין זבל מצאוי** (מצוי)**** – ולכן חשש שמא לא ימצא לו זבל (במקבילה חסר מ"אתיא" עד כאן)**.**
+**אתיא דרבי לעזר בן עזריה כרבי יוסה** (רבי יוסי בן חלפתא, תנא בדור הרביעי) – באה דעתו של רבי אלעזר בן עזריה כדעת רבי יוסי**. כמה דרבי יוסי אמר:** – כמו שרבי יוסי אמר: **אין זבל מצוי** – אינו נמצא הרבה**, כן** – כך **רבי לעזר בן עזריה אמר: אין זבל מצאוי** (מצוי) – ולכן חשש שמא לא ימצא לו זבל (במקבילה חסר מ"אתיא" עד כאן)**.**
 
 והיכן אמר רבי יוסי כן? -
 ב**משנה בבא מציעא** ה,ז שנו: ופוסק עימו על הזבל (מותר ללוקח לפסוק עם המוכר שייתן לו מעות מיד על מנת שייתן כנגדן זבל לזבל את שדהו) כל ימות השנה (אף על פי שאין למוכר עכשיו זבל כלל, מפני שהוא מצוי תמיד). רבי יוסי אומר: אין פוסקים על הזבל, אלא אם כן היה לו זבל באשפה (רבי יוסי סובר, שאין הלוקח פוסק עם המוכר על הזבל עד שיהא לו זבל באשפה); וחכמים מתירים (לפסוק על הזבל, אף על פי שאין לו).
@@ -18619,11 +18619,11 @@ footnotes:
 דעתם של חכמים (תנא קמא החלוק על רבי אלעזר בן עזריה), שהתירו להוציא לשדהו בשביעית את המעט שיש לו בתוך ביתו, שהזבל מצוי (כדעת תנא קמא החלוק על רבי יוסי במשנה בבבא מציעא), ולכן לא חששו חכמים שמא לא ימצא לו זבל.
 
 
-ואומרים: **פתר לה פתר חורן –** פתר (פירשו, הסבירו) אותה (את המשנה במסכת שביעית) בפתרון (פירוש, הסבר) אחר.**** הפירוש האחר: היה לו דבר מועט - **בשהיה לו דבר ממועט** (מועט) **בתוך ביתו בערב שביעית והוא מבקש להוציאו לתוך שדהו בשביעית –** במסירה שלפנינו הועתקה כאן בטעות הלשון שנאמרה לעיל, וצריך לומר כאן כמו ב"שרידי הירושלמי": **בשהיה לו דבר ממועט בתוך שדהו מערב שביעית –** שהוציאו לשדהו ערב שביעית, כדי לעשות שם ערמה, **- הרי זה מוסיף** עליו **והולך –** מוסיף בשביעית עליו (על המעט שהוציא לשדהו ערב שביעית) מעט מעט, **משיפסקו עוברי עבירה** (הגרסה במקבילה: עוב**ד**י עב**וד**ה) **–** משעה שבשאר השנים פסקו לעשות בשדה את עבודות החרישה והזריעה והזיבול**. רבי לעזר בן עזריה אוסר –** להוסיף בשביעית עליו מעט מעט**. מה טעמא דרבי לעזר בן עזריה? –** מה הטעם של רבי אלעזר בן עזריה? **- שמא לא ימצא לו זבל –** להוסיף עליו מעט מעט עד שיצטרף לכשיעור, **ונמצא מזבל את אותו מקום –** בזבל שמוסיף עליו בשביעית**.**
+ואומרים: **פתר לה פתר חורן –** פתר (פירשו, הסבירו) אותה (את המשנה במסכת שביעית) בפתרון (פירוש, הסבר) אחר. הפירוש האחר: היה לו דבר מועט - **בשהיה לו דבר ממועט** (מועט) **בתוך ביתו בערב שביעית והוא מבקש להוציאו לתוך שדהו בשביעית –** במסירה שלפנינו הועתקה כאן בטעות הלשון שנאמרה לעיל, וצריך לומר כאן כמו ב"שרידי הירושלמי": **בשהיה לו דבר ממועט בתוך שדהו מערב שביעית –** שהוציאו לשדהו ערב שביעית, כדי לעשות שם ערמה, **- הרי זה מוסיף** עליו **והולך –** מוסיף בשביעית עליו (על המעט שהוציא לשדהו ערב שביעית) מעט מעט, **משיפסקו עוברי עבירה** (הגרסה במקבילה: עוב**ד**י עב**וד**ה) **–** משעה שבשאר השנים פסקו לעשות בשדה את עבודות החרישה והזריעה והזיבול**. רבי לעזר בן עזריה אוסר –** להוסיף בשביעית עליו מעט מעט**. מה טעמא דרבי לעזר בן עזריה? –** מה הטעם של רבי אלעזר בן עזריה? **- שמא לא ימצא לו זבל –** להוסיף עליו מעט מעט עד שיצטרף לכשיעור, **ונמצא מזבל את אותו מקום –** בזבל שמוסיף עליו בשביעית**.**
 
 ושואלים (לפי הפירוש האחר): **ולא כבר הוא מזובל מערב שביעית! –** והלא אותו מקום שמוסיף עליו זבל בשביעית יש בו כבר זבל מערב שביעית, שהוציאו כדי לעשות שם ערמה! ולכן, אף אם לא ימצא זבל, אינו מזבל את אותו מקום, ומדוע אסר רבי אלעזר בן עזריה להוסיף עליו בשביעית?
 
-ומשיבים:**** אמר **רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**** בשם **רבי בון בר חייה** (אמורא ארץ ישראלי בדור השלישי)**** שאמר **בשם רבי בא בר ממל** (אמורא ארץ ישראלי בדור השני-השלישי)**: מפני מראית העין –** רבי אלעזר בן עזריה אסר להוסיף עליו בשביעית מפני מראית העין (מפני מה שעין הבריות רואה), שנראה כמזבל את שדהו, שאסור בשביעית, וחשש רבי אלעזר בן עזריה שמא יחשדו הבריות, בראותן את המעשה, שהוא עובר עבירה, שאינן יודעות שאותו מקום יש בו כבר זבל מערב שביעית, שהוציאו כדי לעשות שם ערמה**, עד שיוציא עשר משפלות כאחת –** שכשמוציא עשר קופות בבת אחת ונותן אותן בערמה אחת, אינו נראה כמזבל בשביעית (עשר משפלות הוא שיעור של אשפה אחת)**.**
+ומשיבים: אמר **רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) בשם **רבי בון בר חייה** (אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי בא בר ממל** (אמורא ארץ ישראלי בדור השני-השלישי)**: מפני מראית העין –** רבי אלעזר בן עזריה אסר להוסיף עליו בשביעית מפני מראית העין (מפני מה שעין הבריות רואה), שנראה כמזבל את שדהו, שאסור בשביעית, וחשש רבי אלעזר בן עזריה שמא יחשדו הבריות, בראותן את המעשה, שהוא עובר עבירה, שאינן יודעות שאותו מקום יש בו כבר זבל מערב שביעית, שהוציאו כדי לעשות שם ערמה**, עד שיוציא עשר משפלות כאחת –** שכשמוציא עשר קופות בבת אחת ונותן אותן בערמה אחת, אינו נראה כמזבל בשביעית (עשר משפלות הוא שיעור של אשפה אחת)**.**
 
 ושואלים (לפי הפירוש האחר): **ולית לרבנן –** וכי אין לחכמים (וכי אינם סבורים) **מפני מראית העין? –** וכי אינם חוששים לכך? ומדוע התירו חכמים (תנא קמא החלוק על רבי אלעזר בן עזריה) להוסיף עליו בשביעית?
 
@@ -18677,7 +18677,7 @@ footnotes:
 
 ואומרים: **דבר שהוא לצורך המועד –** רק אם אמת המים שנתקלקלה היא לצורך המועד - מותר לתקנה בחול המועד**, אבל דבר שאינו לצורך המועד –** אם אמת המים שנתקלקלה אינה לצורך המועד, **- אסור –** לתקנה בחול המועד**. בשל יחיד –** רק אם אמת המים היא של יחיד (לצורך יחיד), יש לחלק, שאם היא לצורך המועד - מותר לתקנה, ואם אינה לצורך המועד - אסור לתקנה**, אבל בשל רבים –** אם אמת המים היא של רבים (לצורך רבים), אין לחלק**, אפילו דבר שאינו לצורך המועד –** אף אם אמת המים שנתקלקלה אינה לצורך המועד, **- מותר –** לתקנה בחול המועד**. כהדא –** כזאת (כמו העובדה הזאת), **דבני דסכותא איתפחתת במועדא –** שהמרחץ (מקום שמתרחצים בו) של סכותא (שם יישוב בעבר הירדן המזרחי) נפחתה (נתקלקלה) בחול המועד; פירוש אחר: [אמת המים] של בני (אנשי) סכותא נפחתה בחול המועד, **ושרא לון רבי אבהו מעבדינה במועדא –** והתיר להם רבי אבהו (אמורא ארץ ישראלי בדור השלישי) לעשותה (לתקנה) בחול המועד. הרי שדבר של רבים, אף שאינו לצורך המועד - מותר לתקנו בחול המועד**.**
 
-ושואלים: **בטריח וכיוונו –** בדבר שגורם טרחה, וכיוונו לעשותו בחול המועד, **לא סברנן מימר: –** וכי לא סברנו לומר (משנה להלן א,י; ב,ג):**** דברים שנשברו, אפילו נשברו מערב יום טוב, מותר לתקנם בחול המועד, **ובלבד שלא יכוין את מלאכתו במועד? –** שלא יתכוון בערב יום טוב להשהות את מלאכת התיקון, כדי לעשותה בחול המועד. ואם כן, כיצד התיר להם רבי אבהו לתקן את המרחץ / אמת המים בחול המועד?
+ושואלים: **בטריח וכיוונו –** בדבר שגורם טרחה, וכיוונו לעשותו בחול המועד, **לא סברנן מימר: –** וכי לא סברנו לומר (משנה להלן א,י; ב,ג): דברים שנשברו, אפילו נשברו מערב יום טוב, מותר לתקנם בחול המועד, **ובלבד שלא יכוין את מלאכתו במועד? –** שלא יתכוון בערב יום טוב להשהות את מלאכת התיקון, כדי לעשותה בחול המועד. ואם כן, כיצד התיר להם רבי אבהו לתקן את המרחץ / אמת המים בחול המועד?
 
 ומשיבים: **אמרין: –** אומרים: **אין לא מתעבדא כדון, לא מתעבדא עוד –** אם לא תיעשה (תתוקן המרחץ / אמת המים) עתה (בחול המועד), לא תיעשה עוד, משום שבחול המועד הפועלים מצויים, שהם בטלים ממלאכה. ולכן התיר להם רבי אבהו לתקן את המרחץ / אמת המים בחול המועד, שהרי זה כדבר האבד**.**
 
@@ -18861,7 +18861,7 @@ footnotes:
 
 ושואלים: **ומניין לציון? –** מניין למדים שמציינים את הקברות? (מה המקור בכתוב לדבר זה?)
 
-ומשיבים (תשובה אחת): אמר **רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) בשם **רבי יעקב בר בת יעקב** (אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי חונייה דברת חוורן** (אמורא ארץ ישראלי בדור המעבר בין התנאים לאמוראים, מהיישוב ברת חוורן בהרי חוורן בעבר הירדן)**; רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **אמר לה –** אמר אותה (את שלשלת המסירה של המימרה כך)**:** אמר **רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי) **בשם רבי חונייה דברת חוורן;** ויש שאמר אותה (את שלשלת המסירה של המימרה כך):**** אמר **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי) בשם **רבי עוזיאל בריה דרבי חונייה –** בנו של רבי חונייה **דברת חוורן** (אמורא ארץ ישראלי בדור השני) (במקבילות וב"שרידי הירושלמי" נוסף: בשם רבי חונייה דברת חוורן)**:** נאמר (בפרשת צרעת האדם): **"וְטָמֵא טָמֵא יִקְרָא"** (ויקרא יג,מה) **–** דינו של מצורע, שכשילך בין הבריות יכריז כל הזמן: 'טמא! טמא!', כדי שיתרחקו ממנו ולא ייטמאו בו, והוא הדין בשאר הטמאים. ולמדים מכאן, שמציינים את הקברות, **- כדי שתהא** ה**טומאה קוראה לו בפיה ואומרת לו: פְּרוֹשׁ –** שעל ידי הציון, הטומאה שבאותו מקום היא כמכריזה ואומרת בעצמה למי שעובר אצלה להתרחק ממנה, כדי שלא יאהיל עליה וייטמאו הטהרות שבידו. וכך נדרש הכתוב: "וטמא" - הדבר הטמא עצמו, "טמא יקרא" - יודיע שהוא טמא**.**
+ומשיבים (תשובה אחת): אמר **רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) בשם **רבי יעקב בר בת יעקב** (אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי חונייה דברת חוורן** (אמורא ארץ ישראלי בדור המעבר בין התנאים לאמוראים, מהיישוב ברת חוורן בהרי חוורן בעבר הירדן)**; רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **אמר לה –** אמר אותה (את שלשלת המסירה של המימרה כך)**:** אמר **רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי) **בשם רבי חונייה דברת חוורן;** ויש שאמר אותה (את שלשלת המסירה של המימרה כך): אמר **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי) בשם **רבי עוזיאל בריה דרבי חונייה –** בנו של רבי חונייה **דברת חוורן** (אמורא ארץ ישראלי בדור השני) (במקבילות וב"שרידי הירושלמי" נוסף: בשם רבי חונייה דברת חוורן)**:** נאמר (בפרשת צרעת האדם): **"וְטָמֵא טָמֵא יִקְרָא"** (ויקרא יג,מה) **–** דינו של מצורע, שכשילך בין הבריות יכריז כל הזמן: 'טמא! טמא!', כדי שיתרחקו ממנו ולא ייטמאו בו, והוא הדין בשאר הטמאים. ולמדים מכאן, שמציינים את הקברות, **- כדי שתהא** ה**טומאה קוראה לו בפיה ואומרת לו: פְּרוֹשׁ –** שעל ידי הציון, הטומאה שבאותו מקום היא כמכריזה ואומרת בעצמה למי שעובר אצלה להתרחק ממנה, כדי שלא יאהיל עליה וייטמאו הטהרות שבידו. וכך נדרש הכתוב: "וטמא" - הדבר הטמא עצמו, "טמא יקרא" - יודיע שהוא טמא**.**
 
 ומשיבים (תשובה שנייה): אמר **רבי לא** (רבי אילא / אלעאי, אמורא ארץ ישראלי בדור השלישי) **בשם רבי שמואל בר נחמן** (אמורא ארץ ישראלי בדור השני-השלישי)**:** נאמר (בנבואה אל גוג): **"וְעָבְרוּ הָעֹבְרִים בָּאָרֶץ וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן"** (יחזקאל לט,טו) **–** אנשים שימנו בני ישראל יהיו עוברים בארץ ומציינים את מקומם של החללים מאנשי צבאו של גוג שייפלו בקרב (הגרסה ב"שרידי הירושלמי": "ועברו העוברים בארץ וראה עצם" – מיכן...). וכך דורשים את מילות הכתוב: **"עֶצֶם" - מיכן** (מכאן) **שמציינין על העצמות –** מזה נלמדת ההלכה, שצריך לעשות ציון במקום שנמצא בו רובע (רבע) הקב של עצמות מת (ללא בשר), שנלקט מעצמות שיש בהן רוב בניינו (שתי שוקיים וירך או שתי ירכיים ושוק) או רוב מניינו (מאה עשרים וחמש עצמות, שהוא רוב מניין האברים שבגוף) של המת, אף על פי שאין ברובע לא רוב בניינו ולא רוב מניינו של המת, שרובע הקב עצמות מרוב הבניין או מרוב המניין מטמא את המאהיל עליו; וכן צריך לעשות ציון במקום שנמצאות בו עצמות שיש בהן רוב בניינו של המת, או שנמצאות בו עצמות שיש בהן רוב מניינו של המת אף על פי שאינן רוב בניינו, שרוב בניינו ורוב מניינו של מת, אף על פי שאין בהם רובע הקב, מטמאים את המאהיל עליהם (משנה אהלות ב,א)**; "אָדָם" - מיכן שמציינין על השזרה ועל הגולגולת –** מזה נלמדת ההלכה, שצריך לעשות ציון במקום שנמצאת בו שדרה (מערכת חוליות עצם העוברות לאורך הגב) או גולגולת (מערכת עצמות הראש) מן המת שלא חסרו, אף על פי שאין על עצמות אלו בשר כלל, שהשדרה והגולגולת מטמאות את המאהיל עליהן (משנה אהלות ב,א). השדרה והגולגולת הן עיקרו של אדם וניכרת בהן צורת אדם, ולכן למדים שמציינים אותן מהמילה "אדם"**; "וּבָנָה" - מיכן שמציינין על גבי אבן קבועה –** מזה נלמדת ההלכה, שהאבן שמציינים על גביה את מקום הטומאה צריכה להיות מחוברת לקרקע, שהיא כבנויה בארץ**.** ש**אם אומר את** (אתה)**: על גבי אבן תלושה –** שאילו היתה האבן המצויינת יכולה להיות גם שאינה מחוברת לקרקע**, אף** (הלא) **היא הולכת ומטמא במקום אחר –** הרי יש לחשוש שהאבן המצויינת תתגלגל ממקום הטומאה למקום אחר, כיון שאינה מחוברת לקרקע, והמאהיל עליה במקום האחר יהיה סבור שנטמאו הטהרות שבידו, וישרוף אותן לשווא, שהרי אין טומאה במקום האחר (לפעמים "אם אומר את" בא במקום המונח "אין תימר", כמו כאן. המונח "אין תימר" מציע אפשרות כדי לדחותה. בהוראה זו המונח בא לבסס את האמור לפניו באמצעות הוכחה בדרך השלילה. הטענות המועלות בלשון "אין תימר" נדחות לעיתים על סמך חששות, מעין "גזירה שמא", כמו כאן)**. "אֶצְלוֹ" - במקום טהרה –** מזה נלמדת ההלכה, שאם מציינים על גבי הקרקע, אין עושים ציון על גבי המקום שנמצאת בו הטומאה, אלא עושים ציון על גבי מקום טהור סמוך למקום הטומאה, שאם יציינו במקום הטומאה, יש לחשוש שמא העובר לא ישים לב לציון עד שיגיע אליו ויאהיל עליו וכבר נטמאו הטהרות שבידו, אבל כשמציינים סמוך למקום הטומאה, מי שלא ישים לב לציון עד שיגיע אליו ויאהיל עליו, עדיין לא נטמאו הטהרות שבידו (למדים זאת משום שכתוב "אצלו" - על ידו, ולא כתוב "עליו")**; "צִיּוּן" - מיכן לציון –** מזה נלמדת ההלכה, שמציינים את הטומאה**.**
 
@@ -18885,7 +18885,7 @@ footnotes:
 'קמצוץ' הוא מת המונח בכיווץ איברים, והיפוכו של 'קמצוץ' הוא 'פשוט' - מת המונח בפישוט איברים.
 
 
-וממשיכים את הברייתא: **היו שתים** – מצא שתי אבנים מצויינות סמוכות זו לזו, ורווח ביניהן**, המאהיל עליהן** – על האבנים - **טהור**, **וביניהן** – המאהיל על הרווח בין האבנים - **טמא** – שהטומאה בין האבנים המצויינות ואינה תחתיהן, שאין מניחים את האבנים המצויינות במקום הטומאה, אלא במקום טהור סמוך למקום הטומאה**.** ומוסיפים: **אם היה חרוש ב**י**נתיים** – אם היה הרווח שבין שתי האבנים המצויינות חרוש**, הרי הן כיחידיות** – כשתי אבנים יחידות, שהטומאה תחת כל אחת מהן ואינה ביניהן, שאין חורשים מקום שיש בו טומאה**,** ולכן, **ביניהן** – המאהיל על הרווח בין האבנים - **טהור** – שמן הסתם מי שחרש בין האבנים ידע שאין טומאה ביניהן ולכן חרש שם, ומעתה אין לנו להחזיק טומאה באותו מקום**,** ו**סביבותיהן** (נראה שצריך לומר: **ועליהן**)**** – המאהיל על האבנים - **טמא.**
+וממשיכים את הברייתא: **היו שתים** – מצא שתי אבנים מצויינות סמוכות זו לזו, ורווח ביניהן**, המאהיל עליהן** – על האבנים - **טהור**, **וביניהן** – המאהיל על הרווח בין האבנים - **טמא** – שהטומאה בין האבנים המצויינות ואינה תחתיהן, שאין מניחים את האבנים המצויינות במקום הטומאה, אלא במקום טהור סמוך למקום הטומאה**.** ומוסיפים: **אם היה חרוש ב**י**נתיים** – אם היה הרווח שבין שתי האבנים המצויינות חרוש**, הרי הן כיחידיות** – כשתי אבנים יחידות, שהטומאה תחת כל אחת מהן ואינה ביניהן, שאין חורשים מקום שיש בו טומאה**,** ולכן, **ביניהן** – המאהיל על הרווח בין האבנים - **טהור** – שמן הסתם מי שחרש בין האבנים ידע שאין טומאה ביניהן ולכן חרש שם, ומעתה אין לנו להחזיק טומאה באותו מקום**,** ו**סביבותיהן** (נראה שצריך לומר: **ועליהן**) – המאהיל על האבנים - **טמא.**
 
 **תני –** שנוי (שנו ברייתא בתוספתא שקלים א,ה)**: אין מציינין על הבשר –** אין עושים ציון במקום שנמצא בו בשר מן המת (ללא עצמות), אף על פי שכזית בשר מן המת מטמא את המאהיל עליו**,** ומנמקים: **שמא נתאכל** (במקבילה במעשר שני: יתאכל) **הבשר –** אולי יכלה הבשר, כדרכו של בשר המת, ולא יהיה בו עוד כזית, ולא יטמא את המאהיל עליו, ואם יעשו שם ציון, המאהיל עליו יהיה סבור שנטמאו הטהרות שבידו, וישרוף אותן לשווא**.**
 
@@ -19177,7 +19177,7 @@ footnotes:
 
 
 **גמרא**
-**תמן תנינן –** שם (במסכת אחרת - משנה נגעים ד,י) שנינו**: בהרת –** אחד ממראות נגעי צרעת בעור הבשר (כתם לבן בהיר בעור האדם), והוא הדין מראה אחר, שכן כל נגעי עור הבשר נקראים בשם "בהרת", **כגריס –** ששיעור גודלה של הבהרת כגודל גריס (חצי פול), שאין הבהרת נידונה כנגע אלא אם כן היא גדולה כגריס, והסגיר אותה הכוהן שבעת ימים**, ופסת** (ופסתה) **כגריס –** לאחר ההסגר - בסוף שבוע ראשון להסגרו (לאחר שהסגיר הכוהן את הנגע שבעת ימים) או בסוף שבוע שני להסגרו (לאחר שהסגירו הכוהן עוד שבעת ימים), או לאחר הפטור (לאחר שפטרו הכוהן בסוף שבוע שני וטיהרו), ראה הכוהן שפסתה (התפשטה) הבהרת בעור הבשר בשיעור גריס, והחליט אותו הכוהן לטומאה (קבע שהוא טמא) מחמת הפסיון (התפשטות)**, ונולד לפסיון מחיה או שער לבן –** אחרי שפסתה והוחלט, הופיע בפסיון מחית בשר חי (בשר בריא כשיעור עדשה המוקף מן הנגע) או שער לבן (שתי שערות לבנות), שהם סימני טומאה**,** **והלכה לה האום –** עיקר הנגע (מלשון 'אֵם') הלך (עבר) לו, ונשאר הפסיון כגריס, והמחיה או השער הלבן שבו, **- רבי עקיבה** (גדול התנאים בדור השלישי) **מטמא –** את הבהרת, שיש כאן נגע כגריס ובו סימן טומאה**; וחכמים אומרים: תיראה כתחילה –** כבהרת חדשה, שהבהרת הראשונה הלכה לה, ועכשיו יש בהרת חדשה כגריס**.**
+**תמן תנינן –** שם (במסכת אחרת - משנה נגעים ד,י) שנינו**: בהרת –** אחד ממראות נגעי צרעת בעור הבשר (כתם לבן בהיר בעור האדם), והוא הדין מראה אחר, שכן כל נגעי עור הבשר נקראים בשם "בהרת", **כגריס –** ששיעור גודלה של הבהרת כגודל גריס (חצי פול), שאין הבהרת נידונה כנגע אלא אם כן היא גדולה כגריס, והסגיר אותה הכוהן שבעת ימים**, ופסת** (ופסתה) **כגריס –** לאחר ההסגר - בסוף שבוע ראשון להסגרו (לאחר שהסגיר הכוהן את הנגע שבעת ימים) או בסוף שבוע שני להסגרו (לאחר שהסגירו הכוהן עוד שבעת ימים), או לאחר הפטור (לאחר שפטרו הכוהן בסוף שבוע שני וטיהרו), ראה הכוהן שפסתה (התפשטה) הבהרת בעור הבשר בשיעור גריס, והחליט אותו הכוהן לטומאה (קבע שהוא טמא) מחמת הפסיון (התפשטות)**, ונולד לפסיון מחיה או שער לבן –** אחרי שפסתה והוחלט, הופיע בפסיון מחית בשר חי (בשר בריא כשיעור עדשה המוקף מן הנגע) או שער לבן (שתי שערות לבנות), שהם סימני טומאה**, והלכה לה האום –** עיקר הנגע (מלשון 'אֵם') הלך (עבר) לו, ונשאר הפסיון כגריס, והמחיה או השער הלבן שבו, **- רבי עקיבה** (גדול התנאים בדור השלישי) **מטמא –** את הבהרת, שיש כאן נגע כגריס ובו סימן טומאה**; וחכמים אומרים: תיראה כתחילה –** כבהרת חדשה, שהבהרת הראשונה הלכה לה, ועכשיו יש בהרת חדשה כגריס**.**
 
 הגרסה של הסופר של המסירה שלפנינו: "תמן תנינן: בהרת כגריס ופסת כגריס ועוד והלכה לה האום (עיקר הנגע הלך לגמרי, ונשאר רק הפסיון) - רבי עקיבא מטמא (שהרי פסתה הבהרת מבתחילה); וחכמים אומרים: תיראה כתחילה (שהואיל והבהרת הראשונה הלכה כולה, אין כאן אלא בהרת חדשה כגריס ועוד, ויסגירנה, שהפסיון נידון כנגע חדש)", והיא סוף משנה נגעים ד,ט (וכך הגרסה בכתב יד אשכנזי וכנראה גם ב"שרידי הירושלמי"). והמגיה מחק והגיה במסירה שלפנינו כמו שהובא כאן, והיא תחילת משנה נגעים ד,י שלאחריה.
 הגרסה של המגיה היא הנכונה, משום שהביאו את המשנה כדי לשאול עליה את השאלה שבסמוך "...ומה ביניהון?", ויסוד השאלה הוא, שחכמים שאומרים תיראה כתחילה **מחליטים** את הבהרת החדשה, וכך הוא במקרה שבתחילת משנה י, אבל במקרה שבסוף משנה ט, חכמים שאומרים תיראה כתחילה **מסגירים** את הבהרת החדשה.
@@ -19212,7 +19212,7 @@ footnotes:
 
 ושואלים: **הא רבי עקיבה מטמא ומחליט –** הרי רבי עקיבא מטמא את הבהרת ומחליט אותו לטומאה (קובע שהוא טמא)**, ורבנן אמרי תיראה כתחילה** ו**מחליטין –** וגם חכמים שאומרים תיראה הבהרת כתחילה מחליטים אותו לטומאה, שאף כשיראנה הכוהן בתחילה יטמאנה מיד משום המחיה או השער הלבן שבה**. ומה ביניהון? –** ומה ביניהם? מה ההבדל בין רבי עקיבא לחכמים? והרי לדברי הכל מחליטים אותו לטומאה!
 
-ומשיבים: **עָרֵב היה לו שמוע "פטור" מפי כהן שעה אחת** (כך הוא גם בכתב יד אשכנזי, אך במסירה שלפנינו נמחקה תשובה זו על ידי מגיה)**** – לפי חכמים, אומנם אם יראה הכוהן את הנגע החדש יטמאנו הכוהן, אבל אם יראה הכוהן את הנגע הראשון תחילה לפני שיראה את הנגע החדש יפטרנו הכוהן ויטהרנו, שכן אין רואים שני נגעים בבת אחת, אלא רואה את הנגע האחד תחילה ופוסק את דינו, וחוזר ורואה את הנגע השני ופוסק את דינו (משנה נגעים ג,א), ונעים הוא לו למצורע לשמוע מפי הכוהן שהוא טהור ואפילו לזמן קצר, עד שישמע מפיו שהוא טמא שוב**.**
+ומשיבים: **עָרֵב היה לו שמוע "פטור" מפי כהן שעה אחת** (כך הוא גם בכתב יד אשכנזי, אך במסירה שלפנינו נמחקה תשובה זו על ידי מגיה) – לפי חכמים, אומנם אם יראה הכוהן את הנגע החדש יטמאנו הכוהן, אבל אם יראה הכוהן את הנגע הראשון תחילה לפני שיראה את הנגע החדש יפטרנו הכוהן ויטהרנו, שכן אין רואים שני נגעים בבת אחת, אלא רואה את הנגע האחד תחילה ופוסק את דינו, וחוזר ורואה את הנגע השני ופוסק את דינו (משנה נגעים ג,א), ונעים הוא לו למצורע לשמוע מפי הכוהן שהוא טהור ואפילו לזמן קצר, עד שישמע מפיו שהוא טמא שוב**.**
 
 ומשיבים (עוד תשובה לשאלה: מה ביניהם? מה ההבדל בין רבי עקיבא לחכמים?): **שמואל** (מגדולי אמוראי בבל בדור הראשון) **אמר: פריחה ביניהון –** פריחה ביניהם (ההבדל ביניהם הוא בענין פריחה, כשנולד לפסיון מחיה או שער לבן והלכה לה האום, ואחר כך פרח הנגע בכל גופו)**. רבי עקיבה אומר: היא קדמייתא –** היא (הבהרת) הראשונה (עדיין זה הנגע הראשון)**, בפורח מן הטמא - טהור –** כשפרח הנגע בכולו הרי הוא טהור, כיון שכבר הוחלט לטומאה מחמת הפסיון, והוא נשאר בטומאתו, וההלכה היא שמי שהיה בו נגע והוחלט לטומאה, ואחר כך פרח הנגע בכל גופו, שכולו הפך לבן, טהור (משנה נגעים ח,א)**; ורבנן אמרי: –** וחכמים אומרים: **חורי היא –** (בהרת) אחרת היא (יש כאן נגע חדש)**, בפורח מן הטהור - טמא –** כשפרח הנגע בכולו הרי הוא טמא, כיון שהבהרת הראשונה הלכה לה, ואין הבהרת החדשה טמאה עד שיראנה הכוהן ויטמאנה, וההלכה היא שמי שהיה בו נגע והוחלט בסימני טומאה, והלכו להם סימני טומאה, ופטרו הכוהן וטיהרו, ואחר כך פרח הנגע בכל גופו, טמא משום פסיון (משנה שם). ומדובר שהכוהן ראה את הנגע הראשון ופטרו וטיהרו לפני שפרח בכולו, ולכן כשפרח בכולו הוא פורח מן הטהור**.**
 
@@ -19473,7 +19473,7 @@ footnotes:
 
 במשנה שנינו: ועושים... **וארון עם המת בחצר.**
 
-ואומרים: **הדא דת** (=דאת) **אמר –** זאת (ההלכה) שאתה אומר (שעושים ארון רק כשהמת נמצא באותה חצר שעושים בה את הארון), **- במת שאינו מפורסם –** כשהמת אינו אדם מפורסם (ידוע לרבים)**, אבל במת שהוא מפורסם –** כשהמת הוא אדם מפורסם, **- עושין לו ארון אפילו בשוק –** מותר לעשות לו ארון בחול המועד אפילו בשוק, מפני שהכל יודעים שהארון נעשה בשביל המת ולא יחשדוהו שהוא עושה לצורך אחר**.** ומספרים (מעשה לראיה): **כד דמך –** כשנפטר **רבי חנניה חברון דרבנין –** חברם של החכמים**** (אמורא בדור השלישי)**, עבדון ליה ארון בשוקא –** עשו לו ארון בשוק (בחול המועד), משום שהיה אדם מפורסם, שהיה מגדולי הדור**.**
+ואומרים: **הדא דת** (=דאת) **אמר –** זאת (ההלכה) שאתה אומר (שעושים ארון רק כשהמת נמצא באותה חצר שעושים בה את הארון), **- במת שאינו מפורסם –** כשהמת אינו אדם מפורסם (ידוע לרבים)**, אבל במת שהוא מפורסם –** כשהמת הוא אדם מפורסם, **- עושין לו ארון אפילו בשוק –** מותר לעשות לו ארון בחול המועד אפילו בשוק, מפני שהכל יודעים שהארון נעשה בשביל המת ולא יחשדוהו שהוא עושה לצורך אחר**.** ומספרים (מעשה לראיה): **כד דמך –** כשנפטר **רבי חנניה חברון דרבנין –** חברם של החכמים (אמורא בדור השלישי)**, עבדון ליה ארון בשוקא –** עשו לו ארון בשוק (בחול המועד), משום שהיה אדם מפורסם, שהיה מגדולי הדור**.**
 
 ואומרים: **הכל מודין –** תנא קמא ורבי יהודה, שנחלקו במשנה בענין עשיית ארון למת בחול המועד, מסכימים, **שלא יקוץ לו ארזים –** אסור לקצוץ בחול המועד עצי ארז, כדי לעשות למת ארון של עץ, משום שאינו ניכר שעושה לצורך המת, ושמא יאמרו שלצורך בנין הוא, ולכן לא התירו לטרוח טורח גדול כל כך**; ודכוותה: –** וכמוה (כמו ההלכה הזאת לענין עשיית ארון של עץ, כך ההלכה הבאה לענין עשיית ארון של אבן): **לא יחצוב לו אבנים –** אסור לחצוב בחול המועד אבנים, כדי לעשות למת ארון של אבן**.** אבל אם **היו חצובות –** היו האבנים חצובות, שחתכו אותן מהסלע, **- תפלוגתא דרבי יהודה ורבנן –** מחלוקת של רבי יהודה וחכמים (תנא קמא במשנתנו), שתנא קמא מתיר לסתת אבנים חצובות ולעשות ארון למת בחול המועד, כמו שמתיר לנסר עצים קצוצים ולעשות ארון למת, ורבי יהודה אוסר לסתת אבנים חצובות ולעשות ארון למת בחול המועד, כמו שאוסר לנסר עצים קצוצים ולעשות ארון למת**.**
 • • •
@@ -19511,7 +19511,7 @@ footnotes:
 
 ואומרים (טעם אחד): אמר **שמעון בר בא** (אמורא בדור השלישי) **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: מפני ביטול פרייה ורבייה –** שאם היה מותר לשאת נשים במועד, לא היו נושאים נשים במשך השנה, אלא היו ממתינים ודוחים את הנישואים עד המועד, כדי לעשות סעודה אחת בשביל המועד ובשביל הנישואין, וכך לחסוך בהוצאות, או כדי שלא ייבטל ממלאכתו, שהרי במועד הוא פנוי מעשיית מלאכה, ועל ידי כך לא היו מקיימים במשך השנה את מצות פרייה ורבייה, שהיא מצוה חשובה**.**
 
-**בעון קומי –** שאלו לפני **רבי יסה** (במקבילה: רבי יוסי)**: העבד - מהו שישא** (ב"שרידי הירושלמי" ובמקבילה נוסף: אישה) **במועד? –** האם מותר לעבד כנעני לשאת שפחה כנענית במועד? שאם עבד אינו מצווה בפרייה ורבייה, מותר לו לשאת במועד, מפני שאין בו הטעם של ביטול פרייה ורבייה. **- אמר לון: –** אמר להם (רבי יסה): **נישמעינה מן הדא: –** נלמד אותה (את ההלכה במקרה זה) מן זאת (המשנה): **מי שחציו עבד וחציו בן חורין –** כגון עבד כנעני של שני שותפים ושחררו אחד מהם, **- עובד את רבו יום אחד ואת עצמו יום אחד; דברי בית הלל** – שעל ידי כך נמצא העבד חציו ברשות רבו וחציו ברשות עצמו**. בית שמאי אומרים: תיקנתם את רבו** – שלא יפסיד**, ואת עצמו לא תיקנתם** – אבל את העבד עצמו לא תיקנתם, שהרי **לישא שפחה** – כנענית, **אינו יכול** – שכבר חציו בן חורין, ובן חורין אסור בשפחה כנענית**;** ולישא **בת חורין אינו יכול** – שעדיין חציו עבד, ועבד אסור בבת חורין**; יבטל** – מלשאת אישה**? והלא לא נברא העולם אלא לפירייה ורבייה, שנאמר: "לֹא תֹהוּ בְרָאָהּ, לָשֶׁבֶת יְצָרָהּ"** (ישעיהו מה,יח)**** – לא ברא ה' את הארץ להיות תוהו מאין יושב, אלא יצרה שיפרו וירבו בה, **אלא מפני תיקון העולם** – שלא ייבטל העבד מפרייה ורבייה, **כופין את רבו ועושה אותו בן חורין… וחזרו בית הלל להורות כדברי בית שמאי** – שקיבלו בית הלל את דבריהם של בית שמאי (משנה גיטין ד,ה) **–** הרי שעבד מצווה בפרייה ורבייה**; ואמר שמעון בר בא בשם רבי יוחנן: מפני ביטול פרייה ורבייה –** אין נושאים נשים במועד מפני ביטול פרייה ורבייה**. הדא אמרה –** זאת אומרת (הסק מכאן (מהמשנה בגיטין וממה שאמר שמעון בר בא בשם רבי יוחנן))**, שהעבד מצווה על פרייה ורבייה, וכל שהוא מצווה על פירייה וריבייה - אסור לו לישא** אישה **במועד –** ולכן אסור לעבד כנעני לשאת שפחה במועד**** (הגרסה במקבילה: 'נישמעינה מן הדא: ליבטל? והלא לא נברא העולם אלא לפירייה ורבייה; ואמר רבי שמעון בר אבא בשם רבי יוחנן: כל שהוא מצווה על פרייה ורבייה - אסור לו לישא אשה במועד'. נראה שבמקבילה נשמט בשל הדומות בין "בשם רבי יוחנן" ובין "כל שהוא מצווה")**.**
+**בעון קומי –** שאלו לפני **רבי יסה** (במקבילה: רבי יוסי)**: העבד - מהו שישא** (ב"שרידי הירושלמי" ובמקבילה נוסף: אישה) **במועד? –** האם מותר לעבד כנעני לשאת שפחה כנענית במועד? שאם עבד אינו מצווה בפרייה ורבייה, מותר לו לשאת במועד, מפני שאין בו הטעם של ביטול פרייה ורבייה. **- אמר לון: –** אמר להם (רבי יסה): **נישמעינה מן הדא: –** נלמד אותה (את ההלכה במקרה זה) מן זאת (המשנה): **מי שחציו עבד וחציו בן חורין –** כגון עבד כנעני של שני שותפים ושחררו אחד מהם, **- עובד את רבו יום אחד ואת עצמו יום אחד; דברי בית הלל** – שעל ידי כך נמצא העבד חציו ברשות רבו וחציו ברשות עצמו**. בית שמאי אומרים: תיקנתם את רבו** – שלא יפסיד**, ואת עצמו לא תיקנתם** – אבל את העבד עצמו לא תיקנתם, שהרי **לישא שפחה** – כנענית, **אינו יכול** – שכבר חציו בן חורין, ובן חורין אסור בשפחה כנענית**;** ולישא **בת חורין אינו יכול** – שעדיין חציו עבד, ועבד אסור בבת חורין**; יבטל** – מלשאת אישה**? והלא לא נברא העולם אלא לפירייה ורבייה, שנאמר: "לֹא תֹהוּ בְרָאָהּ, לָשֶׁבֶת יְצָרָהּ"** (ישעיהו מה,יח) – לא ברא ה' את הארץ להיות תוהו מאין יושב, אלא יצרה שיפרו וירבו בה, **אלא מפני תיקון העולם** – שלא ייבטל העבד מפרייה ורבייה, **כופין את רבו ועושה אותו בן חורין… וחזרו בית הלל להורות כדברי בית שמאי** – שקיבלו בית הלל את דבריהם של בית שמאי (משנה גיטין ד,ה) **–** הרי שעבד מצווה בפרייה ורבייה**; ואמר שמעון בר בא בשם רבי יוחנן: מפני ביטול פרייה ורבייה –** אין נושאים נשים במועד מפני ביטול פרייה ורבייה**. הדא אמרה –** זאת אומרת (הסק מכאן (מהמשנה בגיטין וממה שאמר שמעון בר בא בשם רבי יוחנן))**, שהעבד מצווה על פרייה ורבייה, וכל שהוא מצווה על פירייה וריבייה - אסור לו לישא** אישה **במועד –** ולכן אסור לעבד כנעני לשאת שפחה במועד (הגרסה במקבילה: 'נישמעינה מן הדא: ליבטל? והלא לא נברא העולם אלא לפירייה ורבייה; ואמר רבי שמעון בר אבא בשם רבי יוחנן: כל שהוא מצווה על פרייה ורבייה - אסור לו לישא אשה במועד'. נראה שבמקבילה נשמט בשל הדומות בין "בשם רבי יוחנן" ובין "כל שהוא מצווה")**.**
 
 עד כאן המקבילה בירושלמי גיטין.
 
@@ -19521,7 +19521,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/1:7:3](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/1:7:3)
 
 
-ואומרים (טעם שני): אמר **רבי אילא** (אמורא ארץ ישראלי בדור השלישי)**** בשם **רבי לעזר** (בן פדת, אמורא בדור השני)**** שאמר **בשם רבי חנינה** (בר חמא, אמורא ארץ ישראלי בדור הראשון)**: על שם** (משום) **שאין מערבין שמחה בשמחה –** כשאדם חייב במצות שמחה, אינו רשאי לערב בה שמחת מצוה אחרת, וצריך לעשות כל שמחה לעצמה, שכשמערב אינו שמח כראוי בכל אחת מהן. אסור לשאת אישה בחול המועד, משום שאסור לערב בשמחת המועד שמחה אחרת, ובמועד צריך לשמוח בשמחת המועד בלבד**.**
+ואומרים (טעם שני): אמר **רבי אילא** (אמורא ארץ ישראלי בדור השלישי) בשם **רבי לעזר** (בן פדת, אמורא בדור השני) שאמר **בשם רבי חנינה** (בר חמא, אמורא ארץ ישראלי בדור הראשון)**: על שם** (משום) **שאין מערבין שמחה בשמחה –** כשאדם חייב במצות שמחה, אינו רשאי לערב בה שמחת מצוה אחרת, וצריך לעשות כל שמחה לעצמה, שכשמערב אינו שמח כראוי בכל אחת מהן. אסור לשאת אישה בחול המועד, משום שאסור לערב בשמחת המועד שמחה אחרת, ובמועד צריך לשמוח בשמחת המועד בלבד**.**
 
 **רבי לא** (רבי אילא) **שמע לה מן הדא: –** למד אותה (את ההלכה שאין מערבים שמחה בשמחה) מזאת (מהפסוק הזה שנאמר בחנוכת המקדש והמזבח בימי שלמה): **"כִּי חֲנֻכַּת הַמִּזְבֵּחַ עָשׂוּ שִׁבְעַת יָמִים וְהֶחָג שִׁבְעַת יָמִים"** (דברי הימים ב ז,ט) **–** שלמה וכל ישראל עימו עשו את חנוכת הבית והמזבח שבעת ימים, שהסתיימו בערב חג הסוכות, ולאחריהם עשו את חג הסוכות שבעת ימים. ולא דחו את החנוכה ועשו אותה בחג הסוכות, משום שאין מערבים בשמחת המועד שמחה אחרת, ועשו את שמחת החנוכה לחוד ואת שמחת החג לחוד**.**
 
@@ -19529,7 +19529,7 @@ footnotes:
 
 ואומרים (טעם שלישי): אמר **רבי אבהו** (ב"שרידי הירושלמי": רבי בא) **בשם רבי לעזר: מפני הטורח –** שיש בהכנת סעודת הנישואין. אסור לשאת אישה בחול המועד, משום שאם יישא אישה במועד, יצטרך לטרוח במועד טורח גדול בהכנת סעודת הנישואין, ואסור לטרוח במועד טרחה יתרה**.**
 
-**תני: –** שנוי (שנו ברייתא):**** אף על פי שאין נושאים נשים במועד, **אבל מתכוין הוא –** מותר לו בכוונה תחילה להמתין ולדחות את הנישואים במשך השנה, **ונושא מערב הרגל –** נושא אישה בערב החג, ואף על פי שימי המשתה שלאחר יום הנישואין יחולו במועד**.**
+**תני: –** שנוי (שנו ברייתא): אף על פי שאין נושאים נשים במועד, **אבל מתכוין הוא –** מותר לו בכוונה תחילה להמתין ולדחות את הנישואים במשך השנה, **ונושא מערב הרגל –** נושא אישה בערב החג, ואף על פי שימי המשתה שלאחר יום הנישואין יחולו במועד**.**
 
 ושואלים: **לית הדא פליגא על רבי לעזר? –** האם אין זאת (הברייתא) חלוקה על רבי אלעזר (שאמר: מפני הטורח)? שלפי דעתו יש לאסור לשאת אישה גם בערב הרגל מפני הטורח, כיון שימי המשתה שלאחר יום הנישואין יחולו במועד, ואם התירו לשאת אישה בערב הרגל ואסרו רק במועד, הרי שאין הטעם מפני הטורח. **לית הדא פליגא על רבי יוחנן? –** האם אין זאת (הברייתא) חלוקה על רבי יוחנן (שאמר: מפני ביטול פרייה ורבייה)? שלפי דעתו יש לאסור לשאת אישה גם בערב הרגל מפני ביטול פרייה ורבייה, שאם מותר לשאת אישה בערב הרגל, אינו נושא אישה במשך השנה, אלא ממתין ודוחה את הנישואים עד ערב הרגל, כיון שימי המשתה שלאחר יום הנישואין יחולו במועד, ועל ידי כך אינו מקיים במשך השנה את מצות פרייה ורבייה, ואם התירו לשאת אישה בערב הרגל ואסרו רק במועד, הרי שאין הטעם מפני ביטול פרייה ורבייה. **ואפילו על רבי חנינה לית היא פליגא? –** והאם אפילו על רבי חנינה (שאמר: משום שאין מערבים שמחה בשמחה) אין היא (הברייתא) חלוקה? שלפי דעתו יש לאסור לשאת אישה גם בערב הרגל משום שאין מערבים שמחה בשמחה, כיון שימי המשתה שלאחר יום הנישואין יחולו במועד, ואם התירו לשאת אישה בערב הרגל ואסרו רק במועד, הרי שאין הטעם משום שאין מערבים שמחה בשמחה.
 
@@ -19635,11 +19635,11 @@ footnotes:
 
 
 במשנה שנינו: **רבי יהודה אומר: לא תסוד, מפני שהוא ניוול לה.** אבל תנא קמא חלוק על רבי יהודה ומתיר לאישה לסוד את בשרה במועד, מפני ששמחה הוא לה, שהסיד מסיר את השערות.
-ואומרים: **תרין אמורין** (במקבילה וב"שרידי הירושלמי" אין שתי מילים אלו) **–** שני אמוראים (נחלקו בהסבר מחלוקת תנא קמא ורבי יהודה)**, רבי חנניה** (במקבילה: חנינה)**** (רבי חנינה דציפורין, אמורא ארץ ישראלי בדור החמישי-השישי) **ורבי מנא** (מגדולי ואחרוני האמוראים הארץ ישראלים בדור החמישי) **- חד אמר: –** (אמורא) אחד אמר: **בסיד שהיא מתרתו בתוך המועד נחלקו –** תנא קמא ורבי יהודה נחלקו בסיד שהאישה מתירה (מסירה) אותו בתוך המועד, שתנא קמא מתיר לה לסוד אותו במועד, שאף על פי שצער הוא לה במועד כשסדה אותו, מכל מקום שמחה הוא לה במועד כשתסיר אותו, ורבי יהודה אוסר לה לסוד אותו במועד, כיון שצער הוא לה במועד כשסדה אותו**, אבל בסיד שהיא מתרתו לאחר המועד –** בסיד שהאישה מתירה (מסירה) אותו לאחר המועד ולא בתוך המועד, **- דברי הכל אסור –** אפילו תנא קמא אוסר לה לסוד אותו במועד, כיון שצער הוא לה במועד כשסדה אותו, ואין הוא שמחה לה במועד, שלא תסיר אותו עד לאחר המועד**. וחורנה אמר: –** ו(אמורא) אחר אמר: **בסיד שהיא מתרתו לאחר המועד נחלקו –** תנא קמא ורבי יהודה נחלקו בסיד שהאישה מתירה (מסירה) אותו לאחר המועד, שתנא קמא מתיר לה לסוד אותו במועד, שאף על פי שצער הוא לה במועד כשסדה אותו, ואין הוא שמחה לה במועד, שלא תסיר אותו עד לאחר המועד, מכל מקום שמחה הוא לה לאחר זמן כשתסיר אותו, ורבי יהודה אוסר לה לסוד אותו במועד, כיון שצער הוא לה במועד כשסדה אותו, ואין הוא שמחה לה במועד, שלא תסיר אותו עד לאחר המועד**, אבל בסיד שהיא מתרתו בתוך המועד –** בסיד שהאישה מתירה (מסירה) אותו בתוך המועד, **- דברי הכל מותר –** אפילו רבי יהודה מתיר לה לסוד אותו במועד, שאף על פי שצער הוא לה במועד כשסדה אותו, מכל מקום שמחה הוא לה במועד כשתסיר אותו**.**
+ואומרים: **תרין אמורין** (במקבילה וב"שרידי הירושלמי" אין שתי מילים אלו) **–** שני אמוראים (נחלקו בהסבר מחלוקת תנא קמא ורבי יהודה)**, רבי חנניה** (במקבילה: חנינה) (רבי חנינה דציפורין, אמורא ארץ ישראלי בדור החמישי-השישי) **ורבי מנא** (מגדולי ואחרוני האמוראים הארץ ישראלים בדור החמישי) **- חד אמר: –** (אמורא) אחד אמר: **בסיד שהיא מתרתו בתוך המועד נחלקו –** תנא קמא ורבי יהודה נחלקו בסיד שהאישה מתירה (מסירה) אותו בתוך המועד, שתנא קמא מתיר לה לסוד אותו במועד, שאף על פי שצער הוא לה במועד כשסדה אותו, מכל מקום שמחה הוא לה במועד כשתסיר אותו, ורבי יהודה אוסר לה לסוד אותו במועד, כיון שצער הוא לה במועד כשסדה אותו**, אבל בסיד שהיא מתרתו לאחר המועד –** בסיד שהאישה מתירה (מסירה) אותו לאחר המועד ולא בתוך המועד, **- דברי הכל אסור –** אפילו תנא קמא אוסר לה לסוד אותו במועד, כיון שצער הוא לה במועד כשסדה אותו, ואין הוא שמחה לה במועד, שלא תסיר אותו עד לאחר המועד**. וחורנה אמר: –** ו(אמורא) אחר אמר: **בסיד שהיא מתרתו לאחר המועד נחלקו –** תנא קמא ורבי יהודה נחלקו בסיד שהאישה מתירה (מסירה) אותו לאחר המועד, שתנא קמא מתיר לה לסוד אותו במועד, שאף על פי שצער הוא לה במועד כשסדה אותו, ואין הוא שמחה לה במועד, שלא תסיר אותו עד לאחר המועד, מכל מקום שמחה הוא לה לאחר זמן כשתסיר אותו, ורבי יהודה אוסר לה לסוד אותו במועד, כיון שצער הוא לה במועד כשסדה אותו, ואין הוא שמחה לה במועד, שלא תסיר אותו עד לאחר המועד**, אבל בסיד שהיא מתרתו בתוך המועד –** בסיד שהאישה מתירה (מסירה) אותו בתוך המועד, **- דברי הכל מותר –** אפילו רבי יהודה מתיר לה לסוד אותו במועד, שאף על פי שצער הוא לה במועד כשסדה אותו, מכל מקום שמחה הוא לה במועד כשתסיר אותו**.**
 
 ב**משנה עבודה זרה** א,א שנו: לפני אידיהם (חגיהם) של גויים שלושה ימים אסור ליפרע מהם (לגבות מהם את חובם, שהגוי שמח, ומודה לאלילו על כך). רבי יהודה אומר: נפרעים מהם (מותר לגבות חוב מגוי), מפני שהוא מצר לו (שפרעון החוב גורם לו צער, ואינו מודה לאלילו על כך). אמרו לו (חכמים): אף על פי שמצר הוא עכשיו, שמח הוא לאחר זמן (ביום חגו, שסילק חובו, והוא מודה ביום חגו לאלילו).
 
-ואומרים: **ולא ידעין מאן אמר דא ומאן אמר דא –** ואין יודעים מי אמר זו ומי אמר זו (מי האמורא שאמר שבסיד שהיא מתרתו בתוך המועד נחלקו, ומי האמורא שאמר שבסיד שהיא מתרתו לאחר המועד נחלקו)**. מן מה דאמר –** ממה שאמר **רבי חנינה** (ב"שרידי הירושלמי": חנניה)**** בשם **רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**** שאמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: ורבי** (במקבילה: רבי) **יודה כדעתיה –** רבי יהודה כדעתו (הולך לשיטתו)**; כמה דרבי יודה אמר תמן: –** כמו שרבי יהודה אמר שם (במסכת עבודה זרה): **צרת שעה צרה –** אפילו צער לזמן נחשב צער, אף על פי שלאחר זמן יהפוך הצער לשמחה, ולכן התיר רבי יהודה לגבות חוב מגוי לפני יום חגו, כיון שפרעון החוב גורם לו צער לזמן, וצער לזמן נחשב צער**, כן הוא אומר הכא: –** כך הוא (רבי יהודה) אומר כאן (במסכת מועד קטן): **ניוול שעה ניוול –** אפילו כיעור לזמן נחשב כיעור, אף על פי שלאחר זמן יהפוך הכיעור ליופי, ולכן רבי יהודה אוסר לאישה לסוד את בשרה במועד, כיון שכל זמן שהסיד על גופה היא מתנוולת (מתכערת) בו, וצער הוא לה, וכיעור לזמן נחשב כיעור**. הוי: –** הוה אומר (הסק מכאן, ממה שאמר רבי חנינה, שרבי יהודה הולך כאן לשיטתו שם): **דו** (=דהוא) **אמר: –** שהוא (רבי חנינה) אמר: **בסיד שהוא** (צריך לומר: שה**י**א) **מתרתו בתוך המועד נחלקו –** תנא קמא ורבי יהודה נחלקו בסיד שהאישה מתירה (מסירה) אותו בתוך המועד, שרבי יהודה אוסר לה לסוד אותו במועד, שאף על פי ששמחה הוא לה במועד כשתסיר אותו, מכל מקום צער הוא לה במועד כשסדה אותו, וצער לזמן נחשב צער לדעת רבי יהודה**, אבל בסיד שהיא מתרתו לאחר המועד - דברי הכל אסור –** כך אמר רבי חנינה. ומכאן שרבי מנא החלוק על רבי חנינה אמר: בסיד שהיא מתרתו לאחר המועד נחלקו, אבל בסיד שהיא מתרתו בתוך המועד - דברי הכל מותר (שלפי רבי מנא, רבי יהודה אינו הולך כאן לשיטתו שם). ומעתה אנו יודעים מי אמר זו ומי אמר זו**.**
+ואומרים: **ולא ידעין מאן אמר דא ומאן אמר דא –** ואין יודעים מי אמר זו ומי אמר זו (מי האמורא שאמר שבסיד שהיא מתרתו בתוך המועד נחלקו, ומי האמורא שאמר שבסיד שהיא מתרתו לאחר המועד נחלקו)**. מן מה דאמר –** ממה שאמר **רבי חנינה** (ב"שרידי הירושלמי": חנניה) בשם **רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: ורבי** (במקבילה: רבי) **יודה כדעתיה –** רבי יהודה כדעתו (הולך לשיטתו)**; כמה דרבי יודה אמר תמן: –** כמו שרבי יהודה אמר שם (במסכת עבודה זרה): **צרת שעה צרה –** אפילו צער לזמן נחשב צער, אף על פי שלאחר זמן יהפוך הצער לשמחה, ולכן התיר רבי יהודה לגבות חוב מגוי לפני יום חגו, כיון שפרעון החוב גורם לו צער לזמן, וצער לזמן נחשב צער**, כן הוא אומר הכא: –** כך הוא (רבי יהודה) אומר כאן (במסכת מועד קטן): **ניוול שעה ניוול –** אפילו כיעור לזמן נחשב כיעור, אף על פי שלאחר זמן יהפוך הכיעור ליופי, ולכן רבי יהודה אוסר לאישה לסוד את בשרה במועד, כיון שכל זמן שהסיד על גופה היא מתנוולת (מתכערת) בו, וצער הוא לה, וכיעור לזמן נחשב כיעור**. הוי: –** הוה אומר (הסק מכאן, ממה שאמר רבי חנינה, שרבי יהודה הולך כאן לשיטתו שם): **דו** (=דהוא) **אמר: –** שהוא (רבי חנינה) אמר: **בסיד שהוא** (צריך לומר: שה**י**א) **מתרתו בתוך המועד נחלקו –** תנא קמא ורבי יהודה נחלקו בסיד שהאישה מתירה (מסירה) אותו בתוך המועד, שרבי יהודה אוסר לה לסוד אותו במועד, שאף על פי ששמחה הוא לה במועד כשתסיר אותו, מכל מקום צער הוא לה במועד כשסדה אותו, וצער לזמן נחשב צער לדעת רבי יהודה**, אבל בסיד שהיא מתרתו לאחר המועד - דברי הכל אסור –** כך אמר רבי חנינה. ומכאן שרבי מנא החלוק על רבי חנינה אמר: בסיד שהיא מתרתו לאחר המועד נחלקו, אבל בסיד שהיא מתרתו בתוך המועד - דברי הכל מותר (שלפי רבי מנא, רבי יהודה אינו הולך כאן לשיטתו שם). ומעתה אנו יודעים מי אמר זו ומי אמר זו**.**
 
 עד כאן המקבילה בירושלמי עבודה זרה.
 
@@ -19684,9 +19684,9 @@ footnotes:
 **גמרא**
 במשנה שנינו: ההדיוט תופר כדרכו, והאומן מכלב. מהו כדרכו, ומהו מכלב? -
 
-ומסבירים: **דבית רבי יניי –** חכמי בית מדרשו של רבי ינאי**** (מגדולי אמוראי ארץ ישראל בדור הראשון, ייסד בית מדרש שהתקיים כמה דורות אחריו) **אמרו: כדרכו - ממלא את המחט –** תוחב (נועץ) את המחט באריג כמה פעמים כמלוא אורך המחט ומושך את המחט, ונמצאו כמה תפרים במשיכה אחת, שכך היא דרך תפירה ('כדרכו' - כדרך שתופרים בחול)**, מכלב - אחת אחת –** תופר את התפרים אחד אחד, שתוחב את המחט פעם אחת ומושכה ושוב תוחב פעם אחת ומושך, שלא כחייט אומן התופר כמה תפרים בבת אחת, מפני שהאומן צריך לשנות במועד**. רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני) **אמר: כדרכו - אחת אחת –** תופר את התפרים אחד אחד, שכך היא דרך תפירה של הדיוט ('כדרכו' - כדרך שהדיוט תופר בחול)**, מכלב - מפסיע –** תופר דרך דילוג, שאינו עושה את התפרים זה אחר זה, אלא תופר תפרים רחבים ומניח רווחים ביניהם, כאילו היה פוסע פסיעות גדולות ומדלג באמצע**.**
+ומסבירים: **דבית רבי יניי –** חכמי בית מדרשו של רבי ינאי (מגדולי אמוראי ארץ ישראל בדור הראשון, ייסד בית מדרש שהתקיים כמה דורות אחריו) **אמרו: כדרכו - ממלא את המחט –** תוחב (נועץ) את המחט באריג כמה פעמים כמלוא אורך המחט ומושך את המחט, ונמצאו כמה תפרים במשיכה אחת, שכך היא דרך תפירה ('כדרכו' - כדרך שתופרים בחול)**, מכלב - אחת אחת –** תופר את התפרים אחד אחד, שתוחב את המחט פעם אחת ומושכה ושוב תוחב פעם אחת ומושך, שלא כחייט אומן התופר כמה תפרים בבת אחת, מפני שהאומן צריך לשנות במועד**. רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני) **אמר: כדרכו - אחת אחת –** תופר את התפרים אחד אחד, שכך היא דרך תפירה של הדיוט ('כדרכו' - כדרך שהדיוט תופר בחול)**, מכלב - מפסיע –** תופר דרך דילוג, שאינו עושה את התפרים זה אחר זה, אלא תופר תפרים רחבים ומניח רווחים ביניהם, כאילו היה פוסע פסיעות גדולות ומדלג באמצע**.**
 
-ואומרים: **מתניתא מסייעא לרבי יוחנן: –** הברייתא (הבאה) מסייעת לרבי יוחנן: **הרוצענין** (סנדלרים העושים נעליים) **מכלבין במועד –** ואינם תופרים כדרכם, מפני שהאומן צריך לשנות במועד**. אין תימר: –** אם תאמר (כדברי דבית רבי יניי):**** מכלב - **אחת אחת, - כך היא אומנותן! –** הרי תפירה של אחת אחת היא מלאכתם של הסנדלרים, ובמועד הם צריכים לשנות, שהאומן אינו עושה כדרכו במועד, ולכן אי אפשר לך לומר ש'מכלב' - אחת אחת, **אלא כי נן** (=אנן) **קיימין –** אלא כשאנו עוסקים (בהלכה ששנינו בברייתא מדובר)**, במפסיע –** שתפירה כזו אין היא מלאכתם של הסנדלרים, ומכאן שאף 'מכלב' שבמשנה הוא מפסיע, כדברי רבי יוחנן (אומנם דרכם של חייטים למלא את המחט ולא אחת אחת, ודרכם של רצענים אחת אחת, ברם אין לפרש 'מכלב' שבמשנה באופן אחד ואותה מילה שבברייתא באופן אחר. - המונח "אין תימר" מציע אפשרות כדי לדחותה. בהוראה זו המונח בא לבסס את האמור לפניו באמצעות הוכחה בדרך השלילה. כאן המונח בא לבסס סיוע)**.**
+ואומרים: **מתניתא מסייעא לרבי יוחנן: –** הברייתא (הבאה) מסייעת לרבי יוחנן: **הרוצענין** (סנדלרים העושים נעליים) **מכלבין במועד –** ואינם תופרים כדרכם, מפני שהאומן צריך לשנות במועד**. אין תימר: –** אם תאמר (כדברי דבית רבי יניי): מכלב - **אחת אחת, - כך היא אומנותן! –** הרי תפירה של אחת אחת היא מלאכתם של הסנדלרים, ובמועד הם צריכים לשנות, שהאומן אינו עושה כדרכו במועד, ולכן אי אפשר לך לומר ש'מכלב' - אחת אחת, **אלא כי נן** (=אנן) **קיימין –** אלא כשאנו עוסקים (בהלכה ששנינו בברייתא מדובר)**, במפסיע –** שתפירה כזו אין היא מלאכתם של הסנדלרים, ומכאן שאף 'מכלב' שבמשנה הוא מפסיע, כדברי רבי יוחנן (אומנם דרכם של חייטים למלא את המחט ולא אחת אחת, ודרכם של רצענים אחת אחת, ברם אין לפרש 'מכלב' שבמשנה באופן אחד ואותה מילה שבברייתא באופן אחר. - המונח "אין תימר" מציע אפשרות כדי לדחותה. בהוראה זו המונח בא לבסס את האמור לפניו באמצעות הוכחה בדרך השלילה. כאן המונח בא לבסס סיוע)**.**
 
 ואומרים: **אי זהו הדיוט, ואי זהו אומן –** לענין תפירה**? - אמר רבי יוסי בן חנינה** (אמורא ארץ ישראלי בדור השני-השלישי)**: כל שהוא מזויג** (מזווג) **את האומריות** (אִמְרוֹת, חתיכות אריג התפורות בשפת הבגד כדי שלא יתבלה או לנוי) **–** כל מי שיכול לחבר את האמרות לשולי הבגד שיהיו שוות ומכוונות, **- זהו אומן –** ואינו עושה כדרכו במועד**, וכל שאינו מזויג את האומריות –** כל מי שאינו יכול לחבר את האמרות לשולי הבגד שיהיו שוות ומכוונות, אלא עושה אותן רחבות במקום אחד וצרות במקום אחר, **- זה הוא הדיוט –** ועושה כדרכו במועד (בדפוסים נשמט בשל דמיון המילים, ונכתב בטעות: אמר רבי יוסי בן חנינה: כל שהוא מזויג את האומריות - זה הוא הדיוט. ובר"ח ובריצ"ג שהביאו את הירושלמי הגרסה היא כמו שלפנינו)**.**
 
@@ -19724,7 +19724,7 @@ footnotes:
 הלשון "ולא ידעין אי כהדא ד... ואין כהדא ד... דברי הכל" נמצאת גם בירושלמי להלן ג,ה וסוכה ד,ט.
 
 
-**אמר רבי בון בר חייה** (אמורא ארץ ישראלי בדור השלישי) **קומי –** לפני **רבי זעורה** (מגדולי האמוראים בדור השלישי)**: מתניתא אמרה כן: –** המשנה (הבאה) אמרה כך: **סירוג - שתי וערב –** כמו שהורה רבי יסא**, דתנינן תמן: –** ששנינו שם**** (במסכת אחרת - משנה כלים יט,א): **החבל –** שמסרגים בו מיטה חדשה, **מאימתי הוא חיבור למטה –** שאם נוגעת טומאה במיטה נטמא גם החבל, וכן להפך**?** - **משיסרג בה –** במיטה, **שלשה בתים –** הרווח שבין חבל לחבל נקרא בית, ומשיסרג מן החבל במיטה בשיעור שלושה בתים, הרי כל החבל חיבור למיטה, הואיל וכולו עומד להיסרג בה**. אית לך מימר –** וכי יש לך (אפשר לך) לומר (בפירוש דברי המשנה שם), סירוג - **שתי ולא ערב או ערב ולא שתי?! –** שהרי הבתים נעשים על ידי סריגת שתי וערב ולא על ידי סריגת שתי או סריגת ערב. ולכן 'סירוג' - שתי וערב, שכן אין לפרש 'מסרגין' שבמשנה כאן באופן אחד ואותה מילה שבמשנה שם באופן אחר. מהמשנה שם יש ללמוד גם כן, שלדעת הכל 'סירוג' - שתי וערב, כדברי רבי חייה בר בא, ואין מי שיכול לפרש מילה זו באופן אחר.
+**אמר רבי בון בר חייה** (אמורא ארץ ישראלי בדור השלישי) **קומי –** לפני **רבי זעורה** (מגדולי האמוראים בדור השלישי)**: מתניתא אמרה כן: –** המשנה (הבאה) אמרה כך: **סירוג - שתי וערב –** כמו שהורה רבי יסא**, דתנינן תמן: –** ששנינו שם (במסכת אחרת - משנה כלים יט,א): **החבל –** שמסרגים בו מיטה חדשה, **מאימתי הוא חיבור למטה –** שאם נוגעת טומאה במיטה נטמא גם החבל, וכן להפך**?** - **משיסרג בה –** במיטה, **שלשה בתים –** הרווח שבין חבל לחבל נקרא בית, ומשיסרג מן החבל במיטה בשיעור שלושה בתים, הרי כל החבל חיבור למיטה, הואיל וכולו עומד להיסרג בה**. אית לך מימר –** וכי יש לך (אפשר לך) לומר (בפירוש דברי המשנה שם), סירוג - **שתי ולא ערב או ערב ולא שתי?! –** שהרי הבתים נעשים על ידי סריגת שתי וערב ולא על ידי סריגת שתי או סריגת ערב. ולכן 'סירוג' - שתי וערב, שכן אין לפרש 'מסרגין' שבמשנה כאן באופן אחד ואותה מילה שבמשנה שם באופן אחר. מהמשנה שם יש ללמוד גם כן, שלדעת הכל 'סירוג' - שתי וערב, כדברי רבי חייה בר בא, ואין מי שיכול לפרש מילה זו באופן אחר.
 
 ב**בבלי מועד קטן** י,א אמרו: מסרגים את המיטות. - מאי מסרגים ומאי ממתחים? - כי אתא רב דימי אמר: פליגי בה רבי חייא בר אבא ורבי אסי, ותרוייהו משמיה דחזקיה ורבי יוחנן; חד אמר: מסרגים - שתי וערב (רש"י: אורגים חבלים של מיטה שתי וערב), וממתחים - שתי בלא ערב (רש"י: שמותח השתי, ואינו אורג בה הערב). וחד אמר: מסרגים - שתי בלא ערב, וממתחים - שאם היה רפוי (רש"י: שנארג זה ימים רבים, והיו החבלים רפויים ותלויים למטה, שאינם מתוחים) ממתחו.
 אמר ליה רב נחמן בר יצחק לרבי חייא בר אבין: מי איכא למאן דאמר מסרגים שתי בלא ערב? והתנן (משנה כלים טז,א), רבי מאיר אומר: המיטה - משיסרוג בה שלשה בתים! (רש"י: לעולם אינה מקבלת טומאה עד שיסרג בה שלשה בתי נירים, שהשתי כבר מתוח, ואורג בה שלשה בתי נירים של ערב, אלמא, דמסרגים קרי שתי וערב) - אלא, כי אתא רבין אמר: במסרגים - כולי עלמא לא פליגי דשתי וערב. כי פליגי - בממתחים, מר סבר: ממתחים שתי בלא ערב, ומר סבר: שאם היה רפוי - ממתחו.
@@ -19930,7 +19930,7 @@ footnotes:
 
 במשנה שנינו: **הציר והצינור והקורה והמנעול והמפתח שנשברו, מתקנן במועד, ובלבד שלא יכוין את מלאכתו במועד.**
 
-ואומרים: ההלכה ששנינו במשנה היא **כהדא: –** כזאת (כמו העובדה הזאת): **רבי מנא** (מגדולי ואחרוני אמוראי ארץ ישראל בדור החמישי) **איתבר עֲוָקא דסולמיה –** נשבר החווק (שלב) של סולמו**, שאל לרבי יונה אבוי –** אביו**** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **ושרא ליה –** והתיר לו (לרבי מנא בנו לתקנו בחול המועד, לפי שהיא מלאכת דבר האבד, כמו ששנינו במשנה)**. אפילו כן אמר ליה: –** אף על פי כן (שהתיר לו), אמר לו (רבי יונה לרבי מנא): **פוק חמי חד סב וסמוך עלוי –** צא (לשוק) וראה זקן אחד (ושאל אותו) וסמוך עליו (ואל תסמוך עלי בלבד)**. נפק ואשכח –** יצא (רבי מנא) ומצא את **רבי בון בר כהנא** (אמורא ארץ ישראלי בדור השלישי)**, ושאל ליה ושרא ליה –** ושאל אותו והתיר לו**.**
+ואומרים: ההלכה ששנינו במשנה היא **כהדא: –** כזאת (כמו העובדה הזאת): **רבי מנא** (מגדולי ואחרוני אמוראי ארץ ישראל בדור החמישי) **איתבר עֲוָקא דסולמיה –** נשבר החווק (שלב) של סולמו**, שאל לרבי יונה אבוי –** אביו (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **ושרא ליה –** והתיר לו (לרבי מנא בנו לתקנו בחול המועד, לפי שהיא מלאכת דבר האבד, כמו ששנינו במשנה)**. אפילו כן אמר ליה: –** אף על פי כן (שהתיר לו), אמר לו (רבי יונה לרבי מנא): **פוק חמי חד סב וסמוך עלוי –** צא (לשוק) וראה זקן אחד (ושאל אותו) וסמוך עליו (ואל תסמוך עלי בלבד)**. נפק ואשכח –** יצא (רבי מנא) ומצא את **רבי בון בר כהנא** (אמורא ארץ ישראלי בדור השלישי)**, ושאל ליה ושרא ליה –** ושאל אותו והתיר לו**.**
 
 לעיל בהלכה ב אמרו, שרבי ירמיה אסר לתקן בחול המועד אמת מים שנתקלקלה רק מחמת ההלכה (המשנה במסכת מעשר שני ובמסכת סוטה), ששנינו בה שגזרו שלא להכות בפטיש בחול המועד. אפשר שמשום כך חשש רבי יונה (שהיה תלמידו של רבי ירמיה) להתיר לתקן בחול המועד חווק סולם שנשבר, ואף על פי שמשנתנו התירה לתקן בחול המועד דברים שנשברו, יש לאסור משום המשנה בענין הפטיש, שכן יש להכות בפטיש כדי לתקן חווק סולם שנשבר. וראה בבלי מועד קטן יא,א.
 
@@ -20003,7 +20003,7 @@ footnotes:
 משנתנו מדברת בהפיכת הזיתים ביורה של שולקי זיתים בשעה שעמדה על האש, ורק במקרה זה יש הפסד אם לא יטענום את הקורה, ואין משנתנו מדברת בזיתים שבמעטן, ואדרבה הזיתים שם נתלכדו לגוש אחד והיה צורך להפריד בקרדומות גושים גושים ולהעלותם על הגג כדי שיתנגבו ויוציאו את ריחם הרע ואחר כך כתשום ואחר זה טחנום וכו' באופן שיש זמן מספיק ואין צורך לחלל את המועד בעשייתם בבית הבד.
 
 
-**מי שהפך את זיתיו –** ביורה של שולקי זיתים והכינם לעצירת שמנם לפני החג, **ואירעו אֵבֶל –** לפני החג, ולא היה יכול לעוצרם, שאבל אסור במלאכה, **או אונס –** או שאירע לו אונס אחר לפני החג, שמנע ממנו לעצור את זיתיו, **או שהטעוהו –** פועלים לפני החג, שהבטיחוהו לבוא למלאכתו ולא באו, ולא נזדמנו לו אחרים, והגיע המועד**, טוען קורה ראשונה –** מותר לו במועד לטעון את קורת בית הבד על הזיתים פעם ראשונה, כדי שיזוב מקצת שמנם, ולא יבוא לידי הפסד גדול אם יתאחר להוציא את שמנם עד לאחר החג, **ומניחה לאחר המועד –** משהה את הקורה על הזיתים**** עד לאחר החג, ואינו טוען אותה פעם שנייה ושלישית וכו'**; דברי רבי יהודה** (בר אלעאי, תנא בדור הרביעי)**. רבי יוסי** (בר חלפתא, תנא בדור הרביעי) **אומר: זולף –** שופך ומוציא את השמן שיצא בטעינה הראשונה, **וגומר –** טוען את הקורה פעם שנייה ושלישית וכו' וגומר את סחיטת הזיתים, שמוציא מהם את כל שמנם, **כדרכו –** כדרך שהוא עושה בחול, בלא שינוי**.**
+**מי שהפך את זיתיו –** ביורה של שולקי זיתים והכינם לעצירת שמנם לפני החג, **ואירעו אֵבֶל –** לפני החג, ולא היה יכול לעוצרם, שאבל אסור במלאכה, **או אונס –** או שאירע לו אונס אחר לפני החג, שמנע ממנו לעצור את זיתיו, **או שהטעוהו –** פועלים לפני החג, שהבטיחוהו לבוא למלאכתו ולא באו, ולא נזדמנו לו אחרים, והגיע המועד**, טוען קורה ראשונה –** מותר לו במועד לטעון את קורת בית הבד על הזיתים פעם ראשונה, כדי שיזוב מקצת שמנם, ולא יבוא לידי הפסד גדול אם יתאחר להוציא את שמנם עד לאחר החג, **ומניחה לאחר המועד –** משהה את הקורה על הזיתים עד לאחר החג, ואינו טוען אותה פעם שנייה ושלישית וכו'**; דברי רבי יהודה** (בר אלעאי, תנא בדור הרביעי)**. רבי יוסי** (בר חלפתא, תנא בדור הרביעי) **אומר: זולף –** שופך ומוציא את השמן שיצא בטעינה הראשונה, **וגומר –** טוען את הקורה פעם שנייה ושלישית וכו' וגומר את סחיטת הזיתים, שמוציא מהם את כל שמנם, **כדרכו –** כדרך שהוא עושה בחול, בלא שינוי**.**
 
 יש ספרים (במשניות ובמשנה שבבבלי) שגרסו במשנתנו בדברי רבי יוסי: זולף וגומר וגף כדרכו (כמו במשנה ב). אבל בכתבי יד של המשנה ושל הבבלי אין המילה "וגף".
 • • •
@@ -20080,7 +20080,7 @@ footnotes:
 
 ואומרים: **מנו** (=מַן הוא) **אמרו לו? –** מי הוא 'אמרו לו'? מי הוא שחלוק על רבי יהודה שאמר בברייתא: זורעים את נירו פשתן? **- רבי יוסה –** רבי יוסי חלוק על רבי יהודה בברייתא**.**
 
-ותמהים: **מחלפה שיטתיה דרבי יודה!** – מוחלפת (הפוכה) שיטתו של רבי יהודה (דבריו כאן סותרים את דבריו שלו עצמו במקום אחר)!**** ומבארים את הסתירה: **תמן הוא אמר:** – שם (במקום אחר, לעיל) הוא אמר: **יאבד דבר ממועט ואל יאבד דבר מרובה** – רבי יהודה חושש להפסד מרובה ואינו חושש להפסד מועט, ולכן הוא מתיר למי שהפך את זיתיו ואירעו אבל או אונס קודם המועד לטעון במועד את קורת בית הבד על הזיתים פעם ראשונה, מפני שיש בזה הפסד מרובה, אבל אינו מתיר לו לטעון במועד את הקורה פעם שנייה, מפני שיש בזה הפסד מועט**, וכא** (=והכא)**** הוא **אמר הכין!** – וכאן (בברייתא) הוא אומר כך: אחרים זורעים לו את נירו פשתן בימי אבלו, הרי שרבי יהודה חושש אפילו להפסד מועט! שכן אם יתאחר לזרוע עד לאחר ימי אבלו, לא יבוא אלא לידי הפסד מועט.
+ותמהים: **מחלפה שיטתיה דרבי יודה!** – מוחלפת (הפוכה) שיטתו של רבי יהודה (דבריו כאן סותרים את דבריו שלו עצמו במקום אחר)! ומבארים את הסתירה: **תמן הוא אמר:** – שם (במקום אחר, לעיל) הוא אמר: **יאבד דבר ממועט ואל יאבד דבר מרובה** – רבי יהודה חושש להפסד מרובה ואינו חושש להפסד מועט, ולכן הוא מתיר למי שהפך את זיתיו ואירעו אבל או אונס קודם המועד לטעון במועד את קורת בית הבד על הזיתים פעם ראשונה, מפני שיש בזה הפסד מרובה, אבל אינו מתיר לו לטעון במועד את הקורה פעם שנייה, מפני שיש בזה הפסד מועט**, וכא** (=והכא) הוא **אמר הכין!** – וכאן (בברייתא) הוא אומר כך: אחרים זורעים לו את נירו פשתן בימי אבלו, הרי שרבי יהודה חושש אפילו להפסד מועט! שכן אם יתאחר לזרוע עד לאחר ימי אבלו, לא יבוא אלא לידי הפסד מועט.
 
 ומיישבים את הסתירה: **שנייא היא תמן** – שונה היא (ההלכה) שם (לעיל במשנה)**, שדרכו להערים** –שהוא עלול להערים. אילו היה רבי יהודה מתיר למי שהפך את זיתיו קודם המועד לטעון במועד את הקורה כדרכו בחול עד שתכלה מלאכתו, יש לחשוש שמא מי שלא הפך את זיתיו קודם המועד יהפוך אותם במועד ויטען את הקורה כדרכו בחול עד שתכלה מלאכתו, שיערים ויכוון מלאכתו במועד ויאמר שהפכם קודם המועד, ולכן לא התיר רבי יהודה למי שהפך את זיתיו קודם המועד אלא לטעון במועד את קורת בית הבד על הזיתים פעם ראשונה, שכיון שכך, אין לחשוש שמא מי שלא הפך את זיתיו קודם המועד יערים, מפני שמוטב לו להמתין עד לאחר המועד ולטעון את הקורה כדרכו עד שתכלה מלאכתו. הרי שטעמו של רבי יהודה במשנה שהוא חושש משום הערמה, ולא כמו שאמרו לעיל, שכן רבי יהודה חושש אפילו להפסד מועט, כמו שאמר בברייתא**.**
 
@@ -20228,7 +20228,7 @@ footnotes:
 
 אמר **רבי יעקב בר אחא בשם רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**: הדא שיירתא שרי מיזבון מינה במועדא –** השיירה הזו (העוברת ממקום למקום ונכנסת לעיר למכור) מותר לקנות ממנה בחול המועד**,** אם **הוה ידע דשיירתא מיעול ומיזלא עיבידתיה –** אם היה יודע שהשיירה נכנסת (לעיר) ומוזילה מעשיה (מוכרת סחורותיה בזול), שכיון שעכשיו בחול המועד מוצא לקנות ממנה בזול, ולאחר המועד לא ימצא לקנות בזול, מותר לקנות ממנה בחול המועד, מפני שהוא דבר האבד**.**
 
-**אמר רבי מנא** (מגדולי ואחרוני אמוראי ארץ ישראל בדור החמישי)**: אִין ידע דִּלָּא** (=דאִין לא. במסירה שלפנינו נכתב "דל" ומגיה הוסיף "א") **מיזבן** (**ו**)**הוא פחת מן אגרא** (נראה שיש לגרוס: **קרנא**, כמו שגרסו כמה ראשונים) **- יזבין –** אם יודע שאם אינו מוכר, הוא פוחת מן הקרן (סכום כסף יסודי שעליו נוסף הרווח) - ימכור (אם יודע המוכר, שאם לא ימכור את סחורתו בחול המועד, יוכל למכור אותה לאחר המועד אם יגרע מן הקרן - מותר לו למכור אותה בחול המועד), מפני שהפחתה מהקרן היא דבר האבד**, ואי לא - לא יזבין –** ואם לא - לא ימכור**** (אם יודע המוכר, שאף אם לא ימכור את סחורתו בחול המועד, יוכל למכור אותה לאחר המועד בלא שיגרע מן הקרן, אף שיפסיד את הרווח - אסור לו למכור אותה בחול המועד, אלא ימתין עד לאחר המועד), מפני שהפסד הרווח אינו דבר האבד, ואין זה דבר האבד אלא אם כן יפסיד מן הקרן**.**
+**אמר רבי מנא** (מגדולי ואחרוני אמוראי ארץ ישראל בדור החמישי)**: אִין ידע דִּלָּא** (=דאִין לא. במסירה שלפנינו נכתב "דל" ומגיה הוסיף "א") **מיזבן** (**ו**)**הוא פחת מן אגרא** (נראה שיש לגרוס: **קרנא**, כמו שגרסו כמה ראשונים) **- יזבין –** אם יודע שאם אינו מוכר, הוא פוחת מן הקרן (סכום כסף יסודי שעליו נוסף הרווח) - ימכור (אם יודע המוכר, שאם לא ימכור את סחורתו בחול המועד, יוכל למכור אותה לאחר המועד אם יגרע מן הקרן - מותר לו למכור אותה בחול המועד), מפני שהפחתה מהקרן היא דבר האבד**, ואי לא - לא יזבין –** ואם לא - לא ימכור (אם יודע המוכר, שאף אם לא ימכור את סחורתו בחול המועד, יוכל למכור אותה לאחר המועד בלא שיגרע מן הקרן, אף שיפסיד את הרווח - אסור לו למכור אותה בחול המועד, אלא ימתין עד לאחר המועד), מפני שהפסד הרווח אינו דבר האבד, ואין זה דבר האבד אלא אם כן יפסיד מן הקרן**.**
 
 **אמר רבי יוסי בר בון** (מגדולי ואחרוני אמוראי ארץ ישראל בדור החמישי)**: אגרא וקרנא קרן הוא –** רווח וקרן - קרן הוא (הקרן בתוספת הרווח הוא הקרן, שהרווח הוא בכלל הקרן, והפחתה מהרווח דינה כהפחתה מהקרן), ולכן **אִין ידע דִּלָּא** (=דאִין לא) **מזבין** (**ו**)**הוא פחת מן קרנא** (נראה שיש לגרוס: **אגרא**) **- יזבן –** אם יודע שאם אינו מוכר, הוא פוחת מן השכר (רווח) - ימכור (אם יודע המוכר, שאם לא ימכור את סחורתו בחול המועד, יוכל למכור אותה לאחר המועד אם יגרע מן הרווח, אף שלא יגרע מן הקרן - מותר לו למכור אותה בחול המועד), מפני שהפחתה מהרווח גם היא דבר האבד (וכל שכן אם יגרע מן הקרן - מותר לו למכור אותה בחול המועד)**, ואי לא - לא יזבן –** ואם לא - לא ימכור (אם יודע המוכר, שאף אם לא ימכור את סחורתו בחול המועד, יוכל למכור אותה לאחר המועד בלא שיגרע מן הרווח - אסור לו למכור אותה בחול המועד, אלא ימתין עד לאחר המועד), מפני שאינו דבר האבד. רבי יוסי בר בון חלוק על רבי מנא**.**
 
@@ -20244,7 +20244,7 @@ footnotes:
 ב**ירושלמי שבת** ו,ד אמרו: "הרדידים" (ישעיהו ג,כג) - לסוטה, כמא דתימר: "נשאו את רדידי מעלי שומרי החומות" (שיר השירים ה,ז).
 
 
-**רבי יצחק בירבי לעזר** (אמורא ארץ ישראלי בדור הרביעי) **מפקד –** ציוה **לרבי הושעיה בירבי שמי**י**** (אמורא ארץ ישראלי בדור החמישי) **דהוה פרוש –** שאומנותו היתה פרישה (הפלגה) לים לסחורה**: אין את ידע דאת מזבן ואילפא מורכא לך ואת אתי מסתי** (כך הוא גם ב"שרידי הירושלמי") **גבן - זבין –** אם אתה יודע שאתה מוכר, והספינה (אונייה) ממתינה לך (להפליג בה חזרה), ואתה בא ונראה אצלנו - תמכור (אם אתה יודע שתספיק בחול המועד להפליג ולמכור את סחורתך ולהפליג חזרה ולשוב לביתך - מותר לך בחול המועד להפליג ולמכור, משום שבשובך תוכל לקנות בשכר מכירתך לצורך המועד)**, ואי לא - לא תזבין –** ואם לא - לא תמכור (אסור לך בחול המועד להפליג ולמכור)**.**
+**רבי יצחק בירבי לעזר** (אמורא ארץ ישראלי בדור הרביעי) **מפקד –** ציוה **לרבי הושעיה בירבי שמי**י (אמורא ארץ ישראלי בדור החמישי) **דהוה פרוש –** שאומנותו היתה פרישה (הפלגה) לים לסחורה**: אין את ידע דאת מזבן ואילפא מורכא לך ואת אתי מסתי** (כך הוא גם ב"שרידי הירושלמי") **גבן - זבין –** אם אתה יודע שאתה מוכר, והספינה (אונייה) ממתינה לך (להפליג בה חזרה), ואתה בא ונראה אצלנו - תמכור (אם אתה יודע שתספיק בחול המועד להפליג ולמכור את סחורתך ולהפליג חזרה ולשוב לביתך - מותר לך בחול המועד להפליג ולמכור, משום שבשובך תוכל לקנות בשכר מכירתך לצורך המועד)**, ואי לא - לא תזבין –** ואם לא - לא תמכור (אסור לך בחול המועד להפליג ולמכור)**.**
 
 ב**ירושלמי שבת** ב,ו אמרו: רבי כהן אחוי דרבי חייה בר בא הוה פריש (פרוש)...
 ו**שם** יא,ה אמרו: רבי יצחק בירבי אלעזר מפקד לרבי הושעיה בירבי שמי דהוה פריש...
@@ -20443,7 +20443,7 @@ footnotes:
 
 **רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון) **שאל לרבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני)**: מהו ליקח בתים מן הגוי? –** האם מותר לקנות בתים מגוי בארץ ישראל?
 
-**אמר ליה: –** אמר לו (רבי שמעון בן לקיש לרבי יהושע בן לוי): **אימת רבי שאל? –** מתי רבי (לשון כבוד כלפי רבי יהושע בן לוי) שאל? (על איזה זמן מוסבת השאלה?)**** האם **בשבת?** (האם השאלה מוסבת על שבת? משום שבחול המועד אין שום שאלה, שמותר לקנות מן הגוי, כמפורש בברייתא שבתוספתא (ראה להלן)) **תני: –** שנוי (שנו ברייתא): **בשבת מותר –** מותר לקנות בשבת בית מגוי בארץ ישראל, שהתירו חכמים מיקח וממכר בשבת משום כיבוש ויישוב ארץ ישראל. אבל לא התירו אלא כשהגוי עושה מעשה, ולא כשהישראל עושה מעשה האסור בשבת, כגון לתת את הכסף לגוי**. כיצד הוא** (הישראל) **עושה? –** והרי לא התירו לו לתת את הכסף לגוי בשבת! **מראה לו כיסין של דינרין –** הישראל מראה לגוי שקים של מטבעות שיש לו בביתו, כדי שיסמוך הגוי עליו שייתנם לו למחר**, והגוי חותם –** הגוי כותב שטר מכירה וחותם עליו, **ומעלה לארכיים –** הישראל מקיים ומאשר את השטר בארכאות של הגויים, כדי שיהיה לשטר תוקף**;** ומניין שכיבוש ארץ ישראל מותר בשבת? - **שכן מצאנו שלא נכבשה יריחו אלא בשבת, דכתיב: –** שכתוב (בסיפור כיבוש יריחו בימי יהושע): **"**וְסַבֹּתֶם אֶת הָעִיר כֹּל אַנְשֵׁי הַמִּלְחָמָה הַקֵּיף אֶת הָעִיר פַּעַם אֶחָת, **כֹּה תַעֲשֶׂה שֵׁשֶׁת יָמִים"** (יהושע ו,ג)**, וכתיב: –** וכתוב: **"וּבַיּוֹם הַשְּׁבִיעִי תָּסֹבּוּ אֶת הָעִיר שֶׁבַע פְּעָמִים"** (שם ו,ד) **–** כך אמר ה' ליהושע על הקפת יריחו לפני כיבושה ביום השביעי, והתחילו להקיף את יריחו ביום ראשון בשבוע, והיא נכבשה בשבת, ואף על פי שחיללו שבת בכיבושה (למדו כך משום שפירשו ש"ששת ימים" הם ששת ימי המעשה ו"היום השביעי" הוא שבת)**, וכתיב: –** וכתוב (בציווי שלא לכרות עצי פרי במצור על עיר אויב): **"**וּבָנִיתָ מָצוֹר עַל הָעִיר אֲשֶׁר הִוא עֹשָׂה עִמְּךָ מִלְחָמָה **עַד רִדְתָּהּ"** (דברים כ,כ) **–** עד שתכבוש אותה ("רדתה" - לשון רדייה (כיבוש)), **-** המילים "עד רדתה" מיותרות, אלא שבא הכתוב לומר, שאם התחלת לצור על אויבך שהוא עושה עימך מלחמה, אל תפסיק במלחמה קודם שאתה מכניע את האויב ומכריעו הכרעה גמורה, שלא ישוב לעשות עוד מלחמה איתך, ומשמע: **אפילו בשבת –** שלא תפסיק במלחמה עד שתכבוש את העיר אפילו בשבת, והרי ראיה גם מן התורה שכיבוש מותר בשבת, ואפילו במלחמת רשות (הכתוב הזה מדבר במלחמת רשות). רכישת בתים ושדות מגויים בארץ ישראל היא ככיבוש, ולכן היא מותרת בשבת (אלא שאין היא ככיבוש לגמרי, שבכיבוש התירו לעשות בשבת מעשים האסורים אפילו מדאורייתא, כיון שאי אפשר לכבוש בלא כך, ואילו ברכישה לא התירו לעשות בשבת מעשים האסורים אפילו מדרבנן, אלא התירו איסור מיקח וממכר עצמו ואיסור אמירה לגוי (ראה להלן מהבבלי) בלבד שהם מדרבנן, ורק באופן שנאמר כאן, כיון שאפשר לרכוש בכך)**.**
+**אמר ליה: –** אמר לו (רבי שמעון בן לקיש לרבי יהושע בן לוי): **אימת רבי שאל? –** מתי רבי (לשון כבוד כלפי רבי יהושע בן לוי) שאל? (על איזה זמן מוסבת השאלה?) האם **בשבת?** (האם השאלה מוסבת על שבת? משום שבחול המועד אין שום שאלה, שמותר לקנות מן הגוי, כמפורש בברייתא שבתוספתא (ראה להלן)) **תני: –** שנוי (שנו ברייתא): **בשבת מותר –** מותר לקנות בשבת בית מגוי בארץ ישראל, שהתירו חכמים מיקח וממכר בשבת משום כיבוש ויישוב ארץ ישראל. אבל לא התירו אלא כשהגוי עושה מעשה, ולא כשהישראל עושה מעשה האסור בשבת, כגון לתת את הכסף לגוי**. כיצד הוא** (הישראל) **עושה? –** והרי לא התירו לו לתת את הכסף לגוי בשבת! **מראה לו כיסין של דינרין –** הישראל מראה לגוי שקים של מטבעות שיש לו בביתו, כדי שיסמוך הגוי עליו שייתנם לו למחר**, והגוי חותם –** הגוי כותב שטר מכירה וחותם עליו, **ומעלה לארכיים –** הישראל מקיים ומאשר את השטר בארכאות של הגויים, כדי שיהיה לשטר תוקף**;** ומניין שכיבוש ארץ ישראל מותר בשבת? - **שכן מצאנו שלא נכבשה יריחו אלא בשבת, דכתיב: –** שכתוב (בסיפור כיבוש יריחו בימי יהושע): **"**וְסַבֹּתֶם אֶת הָעִיר כֹּל אַנְשֵׁי הַמִּלְחָמָה הַקֵּיף אֶת הָעִיר פַּעַם אֶחָת, **כֹּה תַעֲשֶׂה שֵׁשֶׁת יָמִים"** (יהושע ו,ג)**, וכתיב: –** וכתוב: **"וּבַיּוֹם הַשְּׁבִיעִי תָּסֹבּוּ אֶת הָעִיר שֶׁבַע פְּעָמִים"** (שם ו,ד) **–** כך אמר ה' ליהושע על הקפת יריחו לפני כיבושה ביום השביעי, והתחילו להקיף את יריחו ביום ראשון בשבוע, והיא נכבשה בשבת, ואף על פי שחיללו שבת בכיבושה (למדו כך משום שפירשו ש"ששת ימים" הם ששת ימי המעשה ו"היום השביעי" הוא שבת)**, וכתיב: –** וכתוב (בציווי שלא לכרות עצי פרי במצור על עיר אויב): **"**וּבָנִיתָ מָצוֹר עַל הָעִיר אֲשֶׁר הִוא עֹשָׂה עִמְּךָ מִלְחָמָה **עַד רִדְתָּהּ"** (דברים כ,כ) **–** עד שתכבוש אותה ("רדתה" - לשון רדייה (כיבוש)), **-** המילים "עד רדתה" מיותרות, אלא שבא הכתוב לומר, שאם התחלת לצור על אויבך שהוא עושה עימך מלחמה, אל תפסיק במלחמה קודם שאתה מכניע את האויב ומכריעו הכרעה גמורה, שלא ישוב לעשות עוד מלחמה איתך, ומשמע: **אפילו בשבת –** שלא תפסיק במלחמה עד שתכבוש את העיר אפילו בשבת, והרי ראיה גם מן התורה שכיבוש מותר בשבת, ואפילו במלחמת רשות (הכתוב הזה מדבר במלחמת רשות). רכישת בתים ושדות מגויים בארץ ישראל היא ככיבוש, ולכן היא מותרת בשבת (אלא שאין היא ככיבוש לגמרי, שבכיבוש התירו לעשות בשבת מעשים האסורים אפילו מדאורייתא, כיון שאי אפשר לכבוש בלא כך, ואילו ברכישה לא התירו לעשות בשבת מעשים האסורים אפילו מדרבנן, אלא התירו איסור מיקח וממכר עצמו ואיסור אמירה לגוי (ראה להלן מהבבלי) בלבד שהם מדרבנן, ורק באופן שנאמר כאן, כיון שאפשר לרכוש בכך)**.**
 
 רבי יהושע בן לוי, שהיה קשיש מרבי שמעון בן לקיש, בדק את רבי שמעון בן לקיש ושאל אותו שאלה זו, כדי לראות אם הוא יבין בעצמו שאין כוונתו לחול המועד (ירושלמי תרומות ט,ד: רבי עקיבה שאל [ל]רבי שמעון בן יוחי מיבדקוניה. ויקרא רבה כב,ו: רבי חנינא שאל את רבי אלעזר. ואפשר כן, רבא שאיל לתלמידא? אלא לא בעא אלא למיבדקיניה) ("תוספתא כפשוטה").
 
@@ -20658,7 +20658,7 @@ footnotes:
 
 במשנה שנינו: הציידים והדשושות והגרוסות עושים בצנעה לצורך המועד. רבי יוסי אומר: הם החמירו על עצמם.
 
-ואומרים: **קיבלו עליהן** (התחייבו) **חרמי טיבריה –** הדייגים (שפורשים חרמים (רשתות גדולות) לצוד דגים) שבעיר טבריה, **ודשושי** (ב"שרידי הירושלמי": ו**ר**שושי) **עכו –** הדשושות (שכותשים גרעינים) שבעיר עכו, **וגרוסי ציפורין –** הגרוסות (שעושים גריסים) שבעיר ציפורין,**** (במקבילה בפסחים וב"שרידי הירושלמי": וגרוסי ציפורין ודשושי עכו), **שלא לעשות מלאכה בחולו של מועד –** שהחמירו על עצמם שלא לעשות את מלאכתם כלל, מפני כבוד המועד. כך הם דברי רבי יוסי**.**
+ואומרים: **קיבלו עליהן** (התחייבו) **חרמי טיבריה –** הדייגים (שפורשים חרמים (רשתות גדולות) לצוד דגים) שבעיר טבריה, **ודשושי** (ב"שרידי הירושלמי": ו**ר**שושי) **עכו –** הדשושות (שכותשים גרעינים) שבעיר עכו, **וגרוסי ציפורין –** הגרוסות (שעושים גריסים) שבעיר ציפורין, (במקבילה בפסחים וב"שרידי הירושלמי": וגרוסי ציפורין ודשושי עכו), **שלא לעשות מלאכה בחולו של מועד –** שהחמירו על עצמם שלא לעשות את מלאכתם כלל, מפני כבוד המועד. כך הם דברי רבי יוסי**.**
 
 ואומרים: **ניחא גרוסי ציפורין** ו**דשושי** (ב"שרידי הירושלמי": ו**ר**שושי) **עכו –** נוח (מובן) שקיבלו עליהם הגרוסות והדשושות שלא לעשות בחול המועד, מפני שאינם ממעטים בשמחת החג של בני עירם, כשאינם עושים בחול המועד, שכן הם יכולים לעשות קודם המועד לצורך המועד**.** ושואלים: אבל **חרמי טיבריה –** מדוע קיבלו עליהם החרמים שלא לעשות בחול המועד? **- ואינן ממעטין בשמחת הרגל?! –** וכי אינם ממעטים בשמחת החג של בני עירם, כשאינם עושים בחול המועד?! שהלא אין הם יכולים לצוד דגים קודם המועד לצורך המועד, כיון שהדגים שניצודו קודם המועד אינם מתקיימים במועד, ואם אינם צדים דגים בחול המועד, אין לבני עירם דגים לאכול במועד, ונמצא שהם ממעטים בשמחת החג.
 
@@ -20728,11 +20728,11 @@ footnotes:
 **גמרא**
 במשנה שנינו: **אלו מגלחין במועד: הבא ממדינת הים ומבית השבייה, והיוצא מבית האסורין.**
 
-ומדייקים: **הא** – אבל **שאר כל בני אדם אסורין** מלגלח בחול המועד**.** מה הטעם שהם אסורים? והרי גילוח שמחה הוא לאדם! ועוד, שכיון שהוא לייפוי היה ראוי להתיר לכבוד המועד! - ואומרים: **אמר רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי)**: גזרו** (חכמים) **עליהן** (על שאר כל בני אדם)**** – שיהיו אסורים מלגלח בחול המועד, כדי **שלא ייכנסו לרגל** (החג)**** כשהם **מנוולין** (מכוערים, מאוסים)**** – שמצוה על האדם להתנאות בגילוח בערב הרגל, ואם היו מותרים לגלח בחול המועד, לא היו חוששים לגלח קודם המועד, והיו מניחים גילוחם לחול המועד שהם בטלים ממלאכתם, וכיון שיודעים שאסורים מלגלח בחול המועד, יגלחו קודם המועד, וייכנסו לחג כשהם נאים ולא כשהם בשערות מגודלות**.**
+ומדייקים: **הא** – אבל **שאר כל בני אדם אסורין** מלגלח בחול המועד**.** מה הטעם שהם אסורים? והרי גילוח שמחה הוא לאדם! ועוד, שכיון שהוא לייפוי היה ראוי להתיר לכבוד המועד! - ואומרים: **אמר רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי)**: גזרו** (חכמים) **עליהן** (על שאר כל בני אדם) – שיהיו אסורים מלגלח בחול המועד, כדי **שלא ייכנסו לרגל** (החג) כשהם **מנוולין** (מכוערים, מאוסים) – שמצוה על האדם להתנאות בגילוח בערב הרגל, ואם היו מותרים לגלח בחול המועד, לא היו חוששים לגלח קודם המועד, והיו מניחים גילוחם לחול המועד שהם בטלים ממלאכתם, וכיון שיודעים שאסורים מלגלח בחול המועד, יגלחו קודם המועד, וייכנסו לחג כשהם נאים ולא כשהם בשערות מגודלות**.**
 
 ומביאים ענין דומה: **תמן תנינן: –** שם (במסכת אחרת) שנינו (משנה תענית ב,ז): **אנשי משמר –** הכוהנים היו נחלקים לעשרים וארבעה משמרות, ובכל שבוע היה עובד במקדש משמר אחד, **ואנשי מעמד –** אף ישראלים נחלקו לעשרים וארבעה מעמדות, מעמד לכל שבוע, והם היו שליחי כל ישראל לעמוד במקדש על קורבנות הציבור בשעת הקרבתם, **אסורין –** בשבוע של משמרתם, **מלספר –** שערותיהם, **ומלכבס –** בגדיהם**, ובחמישי –** ביום חמישי בשבוע של משמרתם, **מותרין** לספר ולכבס **מפני כבוד השבת –** שדרך רוב בני אדם להסתפר ולכבס ביום חמישי, ולא ביום שישי, מפני שביום שישי הם עסוקים בהכנת צורכי השבת, לכן התירו לאנשי משמר ולאנשי מעמד לספר ולכבס ביום חמישי, וכל שכן ביום שישי**.**
 
-ומדייקים: **הא** – אבל **שאר כל הימים** אנשי משמר ואנשי מעמד **אסורין** מלספר ומלכבס**.** מה הטעם שהם אסורים? - ואומרים: **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי)**** אמר בשם **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי)**** שאמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**,** וכן **רבי אבון** (רבין, אמורא בדור השלישי-הרביעי)**** אמר בשם **רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי) (נוסף על פי המקבילה ו"שרידי הירושלמי")**** שאמר **בשם חזקיה** (אמורא ארץ ישראלי בדור הראשון)**: גזרו** (חכמים) **עליהן** (על אנשי משמר ואנשי מעמד)**** – שיהיו אסורים מלספר ומלכבס, כדי **שלא ייכנסו לשבתן** (לשבוע של משמרתם)**** כשהם **מנוולין** – שכיון שאסורים מלספר ומלכבס בשבוע של משמרתם, יספרו ויכבסו בגדיהם קודם לכן, וייכנסו לשבוע של משמרתם כשהם נאים ונקיים ולא כשהם בשערות מגודלות ובבגדים מלוכלכים**.**
+ומדייקים: **הא** – אבל **שאר כל הימים** אנשי משמר ואנשי מעמד **אסורין** מלספר ומלכבס**.** מה הטעם שהם אסורים? - ואומרים: **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) אמר בשם **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**,** וכן **רבי אבון** (רבין, אמורא בדור השלישי-הרביעי) אמר בשם **רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי) (נוסף על פי המקבילה ו"שרידי הירושלמי") שאמר **בשם חזקיה** (אמורא ארץ ישראלי בדור הראשון)**: גזרו** (חכמים) **עליהן** (על אנשי משמר ואנשי מעמד) – שיהיו אסורים מלספר ומלכבס, כדי **שלא ייכנסו לשבתן** (לשבוע של משמרתם) כשהם **מנוולין** – שכיון שאסורים מלספר ומלכבס בשבוע של משמרתם, יספרו ויכבסו בגדיהם קודם לכן, וייכנסו לשבוע של משמרתם כשהם נאים ונקיים ולא כשהם בשערות מגודלות ובבגדים מלוכלכים**.**
 
 לאנשי משמר זמן המשמר הוא יום טוב שלהם, ולכן אנשי משמר בשבוע של משמרתם וכל אדם בחול המועד דינם שווה, שאסורים לספר ולכבס.
 
@@ -20862,7 +20862,7 @@ footnotes:
 נידוי הוא הרחקת אדם מן הציבור ובידודו במצב של השפלה וביזיון בתורת עונש או כאמצעי כפייה. בית דין מנדים אדם שחייבו אותו בית דין לשלם לחברו ולא רצה לשלם או אדם שמבזה תלמיד חכם או שמזלזל בכבוד הרב.
 
 
-ואומרים: **מה אנן קיימין?** – במה אנו עסוקים? (באיזה מקרה מדובר בהלכה ששנינו במשנתנו, שהמנודה שהתירו לו את נידויו מותר לגלח בחול המועד?) **אם בשהתירו לו קודם לרגל** – כשהתירו לו חכמים את נידויו לפני החג, **- יגלח** – את שערו לפני החג, ואינו מותר לגלח בחול המועד, כיון שאפשר היה לו לגלח בערב יום טוב**; אם בשלא התירו לו קודם לרגל** – כשלא התירו לו חכמים את נידויו לפני החג, והתירו לו בחול המועד, **- אל יגלח** – אינו מותר לגלח בחול המועד, כיון שפשע, שהיה לו ללכת אצל חכמים לפני החג שיתירו לו את נידויו, או שהיה לו לפייס את בעל דינו לפני החג כדי שיתירו לו את נידויו, ואין זה אונס שנתיר לו בשביל כך לגלח במועד**; אלא כי נן** (=אנן) **קיימין** – אלא כשאנו עסוקים (בהלכה ששנינו במשנתנו מדובר)**, בשהתירו לו קודם לרגל** – כשהתירו לו חכמים את נידויו לפני החג, **וחל יום שלשים שלו** – של נידויו, **להיות ברגל** – ולא היה יכול לגלח שערו לפני הרגל, אף על פי שהתירו לו את נידויו**,** מפני **שאין נידוי פחות משלשים** יום**** – מי שנידו אותו חכמים צריך לנהוג נידויו שלושים יום, וכיון שקודם הרגל היה אנוס, שלא בו היה תלוי הדבר, לכן מותר לגלח בחול המועד לאחר שיעברו ימי נידויו, **ואין נזיפה פחותה משבעה ימים** – מי שנזפו בו חכמים צריך לנהוג נזיפתו שבעה ימים, שנזיפה חמורה פחות מנידוי**.**
+ואומרים: **מה אנן קיימין?** – במה אנו עסוקים? (באיזה מקרה מדובר בהלכה ששנינו במשנתנו, שהמנודה שהתירו לו את נידויו מותר לגלח בחול המועד?) **אם בשהתירו לו קודם לרגל** – כשהתירו לו חכמים את נידויו לפני החג, **- יגלח** – את שערו לפני החג, ואינו מותר לגלח בחול המועד, כיון שאפשר היה לו לגלח בערב יום טוב**; אם בשלא התירו לו קודם לרגל** – כשלא התירו לו חכמים את נידויו לפני החג, והתירו לו בחול המועד, **- אל יגלח** – אינו מותר לגלח בחול המועד, כיון שפשע, שהיה לו ללכת אצל חכמים לפני החג שיתירו לו את נידויו, או שהיה לו לפייס את בעל דינו לפני החג כדי שיתירו לו את נידויו, ואין זה אונס שנתיר לו בשביל כך לגלח במועד**; אלא כי נן** (=אנן) **קיימין** – אלא כשאנו עסוקים (בהלכה ששנינו במשנתנו מדובר)**, בשהתירו לו קודם לרגל** – כשהתירו לו חכמים את נידויו לפני החג, **וחל יום שלשים שלו** – של נידויו, **להיות ברגל** – ולא היה יכול לגלח שערו לפני הרגל, אף על פי שהתירו לו את נידויו**,** מפני **שאין נידוי פחות משלשים** יום – מי שנידו אותו חכמים צריך לנהוג נידויו שלושים יום, וכיון שקודם הרגל היה אנוס, שלא בו היה תלוי הדבר, לכן מותר לגלח בחול המועד לאחר שיעברו ימי נידויו, **ואין נזיפה פחותה משבעה ימים** – מי שנזפו בו חכמים צריך לנהוג נזיפתו שבעה ימים, שנזיפה חמורה פחות מנידוי**.**
 
 נראה שלפי הירושלמי, אם לא פשע המנודה, כגון שלא היה בידו לפייס את בעל דינו קודם הרגל, או שלא מצא עד הרגל מי שיתירו, מותר לגלח במועד (על פי ריטב"א ור"מ המאירי).
 
@@ -20874,7 +20874,7 @@ footnotes:
 ב**בבלי מועד קטן** טז,א אמרו, שאם נידו בית דין אדם שחייבו אותו בית דין לשלם לחברו ולא רצה לשלם, מתירים לו את נידויו, כשפייס את חברו, אף על פי שלא עברו שלושים יום, וההתר חל מיד, אבל אם נידו אדם שביזה תלמיד חכם או שזלזל בכבוד הרב, אין מתירים לו את נידויו עד שיעברו שלושים יום.
 
 
-ואומרים: **אין נידוי פחות משלשים יום –** שנאמר (בענין המתאווים במדבר): **"עַד חֹדֶשׁ יָמִים עַד אֲשֶׁר יֵצֵא מֵאַפְּכֶם** וְהָיָה לָכֶם לְזָרָא**"** (במדבר יא,כ)**** – ה' אמר לעם, שייתן להם בשר ויאכלו אותו חודש ימים, עד שיימאס הבשר עליהם ויתעבו וירחיקו אותו. ואפשר לפרש את המילים "והיה לכם לזרא", שהדבר הזה יגרום לכם שתהיו מנודים ומורחקים עד חודש ימים. ומכאן יש ללמוד שאין נידוי פחות משלושים יום**, ואין נזיפה פחותה משבעה ימים –** שנאמר (בענין עונשה של מרים שדיברה במשה): **"**וְאָבִיהָ יָרֹק יָרַק בְּפָנֶיהָ **הֲלֹא תִכָּלֵם שִׁבְעַת יָמִים"** (במדבר יב,יד)**** – ה' אמר למשה, שאילו היה האב כועס על בתו ונוזף בה מפני שדיברה במשה, ולאות נזיפה היה יורק בה, היתה נכלמת ולא היתה מעזה לראות את פניו במשך שבעה ימים. ומכאן יש ללמוד שאין נזיפה פחות משבעה ימים**.**
+ואומרים: **אין נידוי פחות משלשים יום –** שנאמר (בענין המתאווים במדבר): **"עַד חֹדֶשׁ יָמִים עַד אֲשֶׁר יֵצֵא מֵאַפְּכֶם** וְהָיָה לָכֶם לְזָרָא**"** (במדבר יא,כ) – ה' אמר לעם, שייתן להם בשר ויאכלו אותו חודש ימים, עד שיימאס הבשר עליהם ויתעבו וירחיקו אותו. ואפשר לפרש את המילים "והיה לכם לזרא", שהדבר הזה יגרום לכם שתהיו מנודים ומורחקים עד חודש ימים. ומכאן יש ללמוד שאין נידוי פחות משלושים יום**, ואין נזיפה פחותה משבעה ימים –** שנאמר (בענין עונשה של מרים שדיברה במשה): **"**וְאָבִיהָ יָרֹק יָרַק בְּפָנֶיהָ **הֲלֹא תִכָּלֵם שִׁבְעַת יָמִים"** (במדבר יב,יד) – ה' אמר למשה, שאילו היה האב כועס על בתו ונוזף בה מפני שדיברה במשה, ולאות נזיפה היה יורק בה, היתה נכלמת ולא היתה מעזה לראות את פניו במשך שבעה ימים. ומכאן יש ללמוד שאין נזיפה פחות משבעה ימים**.**
 
 ב**מסכת שמחות** ה,יז שנו: אין נידוי פחות משלושים יום, ואין נזיפה פחות משבעה ימים.
 וב**בבלי מועד קטן** טז,א אמרו: תנו רבנן: אין נידוי פחות משלושים יום, ואין נזיפה (רש"י: גערה) פחות משבעה ימים. ואף על פי שאין ראיה לדבר, זכר לדבר: שנאמר: "ואביה ירוק ירק בפניה הלא תיכלם שבעת ימים" (במדבר יב).
@@ -20966,7 +20966,7 @@ footnotes:
 
 ומשיבים: **אמר רבי חנינה: משניתנה** (התורה) **לא ניתנה אלא "אחרי רבים להטות"** (שמות כג,ב) **–** לאחר שניתנה התורה מן השמים, בכל מחלוקת שיחלקו בה החכמים, אין מכריעים את ההלכה על פי ראיה מן השמים, אלא הולכים אחרי המרובים, וכיון שרבי אליעזר יחיד וחכמים מרובים, אין הלכה כדברי רבי אליעזר אלא כדברי חכמים**.**
 
-ושואלים: **ולית רבי אליעזר ידע –** וכי אין רבי אליעזר יודע **ש"אחרי רבים להטות"?! –** ומדוע ביקש להוכיח מן החרוב שהלכה כדבריו?**** (במסירה שלפנינו נשמטה שאלה זו בשל שוויון סופות, ונוספה בידי מגיה, וישנה גם ב"שרידי הירושלמי")
+ושואלים: **ולית רבי אליעזר ידע –** וכי אין רבי אליעזר יודע **ש"אחרי רבים להטות"?! –** ומדוע ביקש להוכיח מן החרוב שהלכה כדבריו? (במסירה שלפנינו נשמטה שאלה זו בשל שוויון סופות, ונוספה בידי מגיה, וישנה גם ב"שרידי הירושלמי")
 
 ומשיבים: **לא הקפיד אלא על ידי** (בגלל) **ששרפו טהרותיו בפניו –** רבי אליעזר וחכמים נחלקו בתנורו של חכיניי (כמובא בסמוך), שרבי אליעזר טיהר את התנור, ולא טימא התנור אוכלים או משקים של תרומה שבתוכו, וחכמים טימאו את התנור, וטימא התנור אוכלים או משקים של תרומה שבתוכו, ושרפו חכמים בנוכחותו של רבי אליעזר את הטהרות הללו, שהוא טיהר לפני שנידונו בבית הוועד ולפני שהוכרעה בהן הלכה כל שהיא, ולכן התרגז רבי אליעזר וביקש להוכיח שהלכה כדבריו, כיון שבשרפת הטהרות שטיהר רבי אליעזר לפני הכרעת ההלכה היתה הפגנה של התנגדות להכרעותיו ופסקיו בהלכה ושל ביטול תלמודו ושמועתו**.**
 
@@ -21173,7 +21173,7 @@ footnotes:
 ב**ירושלמי שבת** א,ד ו**פסחים** א,ו אמרו: הלל ושמי גזרו על טהרת הידיים.
 
 
-**תמן תנינן: –** שם (במקום אחר - משנה עדויות ה,ו) שנינו: **עקביא בן מהללאל** (חכם בדור החמישי של הזוגות) **העיד ארבעה דברים** (המפורטים במשנה שם)**. אמרו לו** (חכמים)**: עקביא, חזור בך בארבעה דברים שהיית אומר** (נגד דעת הרבים)**, ונעשך אב בית דין** (סגן לנשיא הסנהדרין) **לישראל. אמר להן** (עקביא לחכמים)**: מוטב לי להיקרא שוטה כל ימי** (שוויתרתי על שררה חשובה זו)**, ולא ליעשות שעה אחת רשע לפני המקום, שלא יהיו אומרים** (הבריות)**: בשביל שררה חזר בו** (ויהיה בזה חילול השם)**. ...**(וזה הוא הדבר הרביעי:) **הוא** (עקביא בן מהללאל) **היה אומר: אין משקין** (המים המאררים של סוטה) **לא את הגיורת ולא את שפחה המשוחררת** (לדעת עקביא בן מהללאל אין תורת הסוטה נוהגת בגיורת ובשפחה כנענית ששוחררה, ואם קינא לה בעלה ונסתרה עם איש אחר, אין משקים אותה את המים המאררים)**; וחכמים אומרים: משקין** (המים המאררים אף את הגיורת ואת השפחה המשוחררת, שכל דיני הסוטה נוהגים בהן כמו בשאר נשי ישראל)**. אמרו לו** (חכמים לעקביא)**: מעשה בכרכמית** (כך שמה)**, שפחה משוחררת שהיתה בירושלים, והשקוה שמעיה ואבטליון** (מחכמי הזוגות בדור הרביעי של הזוגות)**** (והרי ראיה לדברינו)**. אמר להם** (עקביא בן מהללאל)**: דכמה השקוה.**
+**תמן תנינן: –** שם (במקום אחר - משנה עדויות ה,ו) שנינו: **עקביא בן מהללאל** (חכם בדור החמישי של הזוגות) **העיד ארבעה דברים** (המפורטים במשנה שם)**. אמרו לו** (חכמים)**: עקביא, חזור בך בארבעה דברים שהיית אומר** (נגד דעת הרבים)**, ונעשך אב בית דין** (סגן לנשיא הסנהדרין) **לישראל. אמר להן** (עקביא לחכמים)**: מוטב לי להיקרא שוטה כל ימי** (שוויתרתי על שררה חשובה זו)**, ולא ליעשות שעה אחת רשע לפני המקום, שלא יהיו אומרים** (הבריות)**: בשביל שררה חזר בו** (ויהיה בזה חילול השם)**. ...**(וזה הוא הדבר הרביעי:) **הוא** (עקביא בן מהללאל) **היה אומר: אין משקין** (המים המאררים של סוטה) **לא את הגיורת ולא את שפחה המשוחררת** (לדעת עקביא בן מהללאל אין תורת הסוטה נוהגת בגיורת ובשפחה כנענית ששוחררה, ואם קינא לה בעלה ונסתרה עם איש אחר, אין משקים אותה את המים המאררים)**; וחכמים אומרים: משקין** (המים המאררים אף את הגיורת ואת השפחה המשוחררת, שכל דיני הסוטה נוהגים בהן כמו בשאר נשי ישראל)**. אמרו לו** (חכמים לעקביא)**: מעשה בכרכמית** (כך שמה)**, שפחה משוחררת שהיתה בירושלים, והשקוה שמעיה ואבטליון** (מחכמי הזוגות בדור הרביעי של הזוגות) (והרי ראיה לדברינו)**. אמר להם** (עקביא בן מהללאל)**: דכמה השקוה.**
 
 פוסקים את דברי המשנה ואומרים: **מהו דכמה? –** מה פירוש המילה 'דכמה'? **- דכוותה –** שכמותה (המים שהשקו שמעיה ואבטליון את השפחה היו כמותה ודוגמתה של אותה שפחה, שהיו המים דבר הדומה לה, שאין בו חשיבות, שלא פעלו המים כלום (יש פירושים נוספים למילה 'דכמה'. יש ספרים (במשניות ובבבלי בברכות) שגרסו במשנה: דוגמה השקוה. ולשתי הגרסאות הפירוש הוא אחד. ובכתב יד של המשנה הגרסה: דיכמה))**.**
 
@@ -21333,7 +21333,7 @@ footnotes:
 
 כיון שדיברו בענין נידוי של זקן, מדברים עוד בענין זה.
 
-אמר **רבי אחא** (אמורא ארץ ישראלי בדור הרביעי)**** בשם **רבי תנחום רבי חייה** (על פי שלשלות דומות של שמועות צריך לומר: רבי תנחום **בירבי** חייה (אמורא ארץ ישראלי בדור השלישי))**** שאמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: זקן** (חכם שנסמך (נתמנה) לדיין) **שנידה לצורך עצמו –** לתועלת עצמו, כדי להתגדל ולקנות לו שם, או כדי להשתכר ממון מהמנודה מהתרת הנידוי, ולא מפני שהמנודה ביזה אותו ופגע בכבודו, **אפילו כהלכה –** אפילו נידה כהלכה, שהמנודה חייב נידוי מפני שעשה דבר שמנדים עליו, **- אין נידויו נידוי –** כיון שלא התכוון לנדות מפני ההלכה**.**
+אמר **רבי אחא** (אמורא ארץ ישראלי בדור הרביעי) בשם **רבי תנחום רבי חייה** (על פי שלשלות דומות של שמועות צריך לומר: רבי תנחום **בירבי** חייה (אמורא ארץ ישראלי בדור השלישי)) שאמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: זקן** (חכם שנסמך (נתמנה) לדיין) **שנידה לצורך עצמו –** לתועלת עצמו, כדי להתגדל ולקנות לו שם, או כדי להשתכר ממון מהמנודה מהתרת הנידוי, ולא מפני שהמנודה ביזה אותו ופגע בכבודו, **אפילו כהלכה –** אפילו נידה כהלכה, שהמנודה חייב נידוי מפני שעשה דבר שמנדים עליו, **- אין נידויו נידוי –** כיון שלא התכוון לנדות מפני ההלכה**.**
 
 לפי הפירוש למימרה זו, אין ניגוד בין מימרה זו ובין המימרה ב**בבלי מועד קטן** טז,ב-יז,א: אמר רבי תנחום בריה דרבי חייא איש כפר עכו אמר רבי יעקב בר אחא אמר רבי שמלאי: תלמיד שנידה לכבודו (רש"י: ולא לשם שמים, אלא שהתריס נגדו) - נידויו נידוי.
 אפשר שרבי תנחום בירבי חייה בירושלמי כאן הוא אותו רבי תנחום בריה דרבי חייא בבבלי, ואם נכון הדבר, אפשר שיש מכאן ראיה שהוראות אלו אינן סותרות זו את זו, שהרי אין להניח שאותו חכם ימסור הלכות מנוגדות זו לזו.
@@ -21369,7 +21369,7 @@ footnotes:
 לקטע הבא מקבילה בירושלמי נדרים ט,א.
 
 
-ואומרים: ההלכה ששנינו במשנה, שמדברת כשלא מצאו פתח להתרת נדרו אלא לאחר זמן, היא **כהדא:** – כזאת (כמו העובדה הזאת): **רבי שמעון ברבי** (בדור המעבר בין התנאים לאמוראים, בנו של רבי יהודה הנשיא) **לא מצאו** (המתירים את נדרו) **פתח לנדרו** – שנשאל על נדרו ולא מצאו פתח להתרת נדרו**, עד שבא אחד מזקני הגליל** – ומצא פתח להתרת נדרו**, ואית דאמרין:** – ויש שאומרים: **רבי שמעון בן אלעזר** (תנא בדור החמישי) **הוה** – היה (אותו זקן שבא ומצא פתח להתרת נדרו, כמסופר להלן)**, והוה נסיב ליה מן הכא ומקים ליה הכא** – והיה (אותו זקן) לוקח אותו (את רבי שמעון ברבי) מכאן ומעמיד אותו כאן (תוך כדי שביקש למצוא פתח לנדרו)**, נס**י**ב ליה מן הכא ומקים ליה הכא** – לוקח אותו מכאן ומעמיד אותו כאן**, עד דאקימיה גו שימשא מפלי מאנוי** – עד שהעמיד (אותו זקן) אותו (את רבי שמעון ברבי) בשמש מפלה כליו (בדק את בגדיו אם יש בהם כינים, שהצטער רבי שמעון ברבי מחום השמש, עד שחש כאילו יש כינים בבגדיו)**. אמרון ליה:** – אמרו לו (לרבי שמעון ברבי): **אילו הויתה ידע דהדין סבא עבד לך הכין, נדר הוויתא?** – אילו היית יודע שהזקן הזה עושה לך כך, האם נודר היית? **- אמר לון:** – אמר להם: **לא** – לא הייתי נודר**. ושרון ליה** – והתירו לו (את נדרו בפתח זה שמצאו)**. - וליה אמרין** (צריך לומר כמו במקבילה: **אמרון**, והמילה 'וליה' יתרה)**:** – אמרו (לאותו זקן): **הדא מנן לך?** – זאת (דרך זאת למצוא פתח להתרת נדר) מניין לך? **- אמר לון:** – אמר להם (אותו זקן): **משרת מאיר הייתי בברחו שנים** (נראה שצריך לומר: **שנית**)**** – הייתי שמשו של רבי מאיר (גדול התנאים בדור הרביעי) כשברח בפעם השנייה, וממנו למדתי זאת**. ויש אומרים: מקלו של רבי מאיר היתה בידו** (במקבילה: בידי) **והיא** (המקל) **היתה מלמדתו** (במקבילה: מלמדת לי) **דעת** (חוכמה)**.**
+ואומרים: ההלכה ששנינו במשנה, שמדברת כשלא מצאו פתח להתרת נדרו אלא לאחר זמן, היא **כהדא:** – כזאת (כמו העובדה הזאת): **רבי שמעון ברבי** (בדור המעבר בין התנאים לאמוראים, בנו של רבי יהודה הנשיא) **לא מצאו** (המתירים את נדרו) **פתח לנדרו** – שנשאל על נדרו ולא מצאו פתח להתרת נדרו**, עד שבא אחד מזקני הגליל** – ומצא פתח להתרת נדרו**, ואית דאמרין:** – ויש שאומרים: **רבי שמעון בן אלעזר** (תנא בדור החמישי) **הוה** – היה (אותו זקן שבא ומצא פתח להתרת נדרו, כמסופר להלן)**, והוה נסיב ליה מן הכא ומקים ליה הכא** – והיה (אותו זקן) לוקח אותו (את רבי שמעון ברבי) מכאן ומעמיד אותו כאן (תוך כדי שביקש למצוא פתח לנדרו)**, נס**י**ב ליה מן הכא ומקים ליה הכא** – לוקח אותו מכאן ומעמיד אותו כאן**, עד דאקימיה גו שימשא מפלי מאנוי** – עד שהעמיד (אותו זקן) אותו (את רבי שמעון ברבי) בשמש מפלה כליו (בדק את בגדיו אם יש בהם כינים, שהצטער רבי שמעון ברבי מחום השמש, עד שחש כאילו יש כינים בבגדיו)**. אמרון ליה:** – אמרו לו (לרבי שמעון ברבי): **אילו הויתה ידע דהדין סבא עבד לך הכין, נדר הוויתא?** – אילו היית יודע שהזקן הזה עושה לך כך, האם נודר היית? **- אמר לון:** – אמר להם: **לא** – לא הייתי נודר**. ושרון ליה** – והתירו לו (את נדרו בפתח זה שמצאו)**. - וליה אמרין** (צריך לומר כמו במקבילה: **אמרון**, והמילה 'וליה' יתרה)**:** – אמרו (לאותו זקן): **הדא מנן לך?** – זאת (דרך זאת למצוא פתח להתרת נדר) מניין לך? **- אמר לון:** – אמר להם (אותו זקן): **משרת מאיר הייתי בברחו שנים** (נראה שצריך לומר: **שנית**) – הייתי שמשו של רבי מאיר (גדול התנאים בדור הרביעי) כשברח בפעם השנייה, וממנו למדתי זאת**. ויש אומרים: מקלו של רבי מאיר היתה בידו** (במקבילה: בידי) **והיא** (המקל) **היתה מלמדתו** (במקבילה: מלמדת לי) **דעת** (חוכמה)**.**
 
 ב**בבלי נדרים** כב,ב-כג,א סיפרו: רבי שמעון ברבי הוה ליה נדרא למישרא, אתא לקמייהו דרבנן, אמרי ליה: נדרת אדעתא דהכי? - אמר: אין. - אדעתא דהכי? - אין. כמה זימנין. והוו מצטערי רבנן משימשא לטולא ומטולא לשימשא (שהיו חכמים יוצאים ממקום שיש בו שמש ועוברים למקום שיש בו צל, ומצל לשמש, מרוב צער, שלא היו יכולים להתיר לו). אמר ליה בטנית בריה דאבא שאול בן בטנית: מי נדרת אדעתא דמצטערי רבנן מטולא לשימשא ומשימשא לטולא? - אמר: לא. ושריוה.
 
@@ -21409,12 +21409,12 @@ footnotes:
 
 אומרים: **תני:** – שנוי (שנו ברייתא בתוספתא מועד קטן ב,א): **כל אלו** – שנמנו במשנתנו, שאירע להם אונס ולא היו יכולים לגלח לפני הרגל, **שאמרו** – במשנתנו**: מגלחין במועד** – מותרים לגלח את שערם בחול המועד, **- מותרין לגלח בתוך שלשים יום של אבל** – אם אירע להם אונס ולא היו יכולים לגלח לפני האבל, כגון מי שבא ממדינת הים או שיצא מבית האסורים ומצא אבל בתוך ביתו, - מותרים לגלח בתוך שלושים ימי האבלות**.**
 
-ואומרים: **אית תניי תני: –** יש תנא השונה (ברייתא): כל אלו שאמרו: מגלחים במועד - **אסור** – אסורים לגלח בתוך שלושים יום של אבל**; ואית תניי תני: –** ויש תנא השונה (ברייתא):**** כל אלו שאמרו: מגלחים במועד - **מותר** – מותרים לגלח בתוך שלושים יום של אבל (כמו ששנו בברייתא שבתוספתא שהובאה לעיל)**. אמר רב חסדא** (אמורא בבלי בדור השני-השלישי)**:** אין התנאים חלוקים, אלא **מאן דאמר:** – מי (התנא) שאמר: **מותר** – מותר לגלח בתוך שלושים יום של אבל**, בשיש שם רגל** – כשחל רגל בתוך שלושים ימי האבלות, שכיון שאירע לו אונס ולא היה יכול לגלח לפני האבלות, מותר לגלח ברגל שבתוך שלושים (וכגון שלא עברו עליו קודם הרגל שבעת ימי האבלות הראשונים, שלא בטלו ממנו גזירות שלושים ואסור לגלח בערב הרגל, וברגל הוא בתוך אבלות של שלושים. אבל אם עברו עליו קודם הרגל שבעת ימי האבלות הראשונים, בטלו ממנו גזירות שלושים ומותר לגלח בערב הרגל אפילו לא אירע לו אונס (ראה להלן ג,ה))**; מאן דאמר:** – מי (התנא) שאמר: **אסור** – אסור לגלח בתוך שלושים יום של אבל**, בשאין שם רגל** – כשלא חל רגל בתוך שלושים ימי האבלות, אסור לגלח בתוך שלושים, אף על פי שאירע לו אונס ולא היה יכול לגלח לפני האבלות. לדעת רב חסדא, אין לומר שהתנאים חלוקים, והתנא שאמר מותר סבור, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - מותר לגלח בתוך שלושים, והתנא שאמר אסור סבור, שמי שהיה אנוס - אסור לגלח בתוך שלושים, אלא שני התנאים סבורים, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים, אלא אם כן יש רגל**.**
+ואומרים: **אית תניי תני: –** יש תנא השונה (ברייתא): כל אלו שאמרו: מגלחים במועד - **אסור** – אסורים לגלח בתוך שלושים יום של אבל**; ואית תניי תני: –** ויש תנא השונה (ברייתא): כל אלו שאמרו: מגלחים במועד - **מותר** – מותרים לגלח בתוך שלושים יום של אבל (כמו ששנו בברייתא שבתוספתא שהובאה לעיל)**. אמר רב חסדא** (אמורא בבלי בדור השני-השלישי)**:** אין התנאים חלוקים, אלא **מאן דאמר:** – מי (התנא) שאמר: **מותר** – מותר לגלח בתוך שלושים יום של אבל**, בשיש שם רגל** – כשחל רגל בתוך שלושים ימי האבלות, שכיון שאירע לו אונס ולא היה יכול לגלח לפני האבלות, מותר לגלח ברגל שבתוך שלושים (וכגון שלא עברו עליו קודם הרגל שבעת ימי האבלות הראשונים, שלא בטלו ממנו גזירות שלושים ואסור לגלח בערב הרגל, וברגל הוא בתוך אבלות של שלושים. אבל אם עברו עליו קודם הרגל שבעת ימי האבלות הראשונים, בטלו ממנו גזירות שלושים ומותר לגלח בערב הרגל אפילו לא אירע לו אונס (ראה להלן ג,ה))**; מאן דאמר:** – מי (התנא) שאמר: **אסור** – אסור לגלח בתוך שלושים יום של אבל**, בשאין שם רגל** – כשלא חל רגל בתוך שלושים ימי האבלות, אסור לגלח בתוך שלושים, אף על פי שאירע לו אונס ולא היה יכול לגלח לפני האבלות. לדעת רב חסדא, אין לומר שהתנאים חלוקים, והתנא שאמר מותר סבור, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - מותר לגלח בתוך שלושים, והתנא שאמר אסור סבור, שמי שהיה אנוס - אסור לגלח בתוך שלושים, אלא שני התנאים סבורים, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים, אלא אם כן יש רגל**.**
 
 בכמה מקומות בירושלמי הובאו דברי רב חסדא ליישוב סתירות בין מקורות תנאיים על דרך "אית תניי תני... ואית תניי תני...". רב חסדא מעמיד את המקורות כסותרים, אף על פי שנראה יותר שהם חולקים.
 
 
-ואומרים: **מתניתא פליגא על רב חסדא** (נראה שצריך לומר: מתניתא **מסייעא ל**רב חסדא)**:** – הברייתא (להלן) מסייעת לרב חסדא (שאמר, שאין התנאים לעיל חלוקים, ושניהם סבורים, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים): **הרי שתכפוהו אבליו זה אחר זה** – מי שאירעו לו אבלויות זו אחר זו ללא הפסק, והכביד (הגדיל, הרבה) שערו, **- הרי זה מיקל בסכין ובמספרת** – מותר להפחית את שערו ולחתוך אותו בסכין או במספרת (כלי העשוי מחתיכת מתכת אחת כפופה בעלת שני להבים בקצותיה), שאין הדרך לגלח בהם, **אבל לא במספריים** – אסור לחתוך את שערו במספריים (כלי העשוי משתי חתיכות מתכת בעלות להב המחוברות בציר), שהדרך לגלח בהם. עד כאן הברייתא**.** ואילו היה התנא לעיל שאמר מותר סבור, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - מותר לגלח בתוך שלושים, היה לנו לשאול על הברייתא, לפי דעתו זו של התנא לעיל: **וייעשה אבל השני אצל הראשון כמי שהוא אנוס ויגלח!** – שכיון שלא היה יכול לגלח לפני אבלו השני מחמת אבלו הראשון, יהיה מותר לגלח בתוך שלושים יום של אבלו השני אפילו כדרכו במספריים, כדין מי שהיה אנוס ולא היה יכול לגלח לפני האבלות, ומדוע אמרה הברייתא שמי שתכפוהו אבליו - אסור לגלח בתוך שלושים יום של אבלו השני כדרכו במספריים? -**** אלא **הוי:** – הוה אומר (הסק מכאן, ממה שאמרה הברייתא): **לא אתאמרת** – לא נאמרה (ההלכה שאמר התנא לעיל, שכל אלו שאמרו: מגלחים במועד - מותרים לגלח בתוך שלושים יום של אבל), **אלא מפני כבוד הרגל** – שחל רגל בתוך שלושים ימי האבלות, שמותר לגלח ברגל שבתוך שלושים רק מפני כבוד הרגל, שלא יהיה מנוול (מכוער, מאוס) במקצת הרגל, ולא מפני שאירע לו אונס ולא היה יכול לגלח לפני האבלות, משום שאף התנא לעיל שאמר מותר סבור, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים, כמו שאמר רב חסדא, ולכן, מי שתכפוהו אבליו - אסור לגלח בתוך שלושים יום של אבלו השני כדרכו במספריים**.**
+ואומרים: **מתניתא פליגא על רב חסדא** (נראה שצריך לומר: מתניתא **מסייעא ל**רב חסדא)**:** – הברייתא (להלן) מסייעת לרב חסדא (שאמר, שאין התנאים לעיל חלוקים, ושניהם סבורים, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים): **הרי שתכפוהו אבליו זה אחר זה** – מי שאירעו לו אבלויות זו אחר זו ללא הפסק, והכביד (הגדיל, הרבה) שערו, **- הרי זה מיקל בסכין ובמספרת** – מותר להפחית את שערו ולחתוך אותו בסכין או במספרת (כלי העשוי מחתיכת מתכת אחת כפופה בעלת שני להבים בקצותיה), שאין הדרך לגלח בהם, **אבל לא במספריים** – אסור לחתוך את שערו במספריים (כלי העשוי משתי חתיכות מתכת בעלות להב המחוברות בציר), שהדרך לגלח בהם. עד כאן הברייתא**.** ואילו היה התנא לעיל שאמר מותר סבור, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - מותר לגלח בתוך שלושים, היה לנו לשאול על הברייתא, לפי דעתו זו של התנא לעיל: **וייעשה אבל השני אצל הראשון כמי שהוא אנוס ויגלח!** – שכיון שלא היה יכול לגלח לפני אבלו השני מחמת אבלו הראשון, יהיה מותר לגלח בתוך שלושים יום של אבלו השני אפילו כדרכו במספריים, כדין מי שהיה אנוס ולא היה יכול לגלח לפני האבלות, ומדוע אמרה הברייתא שמי שתכפוהו אבליו - אסור לגלח בתוך שלושים יום של אבלו השני כדרכו במספריים? - אלא **הוי:** – הוה אומר (הסק מכאן, ממה שאמרה הברייתא): **לא אתאמרת** – לא נאמרה (ההלכה שאמר התנא לעיל, שכל אלו שאמרו: מגלחים במועד - מותרים לגלח בתוך שלושים יום של אבל), **אלא מפני כבוד הרגל** – שחל רגל בתוך שלושים ימי האבלות, שמותר לגלח ברגל שבתוך שלושים רק מפני כבוד הרגל, שלא יהיה מנוול (מכוער, מאוס) במקצת הרגל, ולא מפני שאירע לו אונס ולא היה יכול לגלח לפני האבלות, משום שאף התנא לעיל שאמר מותר סבור, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים, כמו שאמר רב חסדא, ולכן, מי שתכפוהו אבליו - אסור לגלח בתוך שלושים יום של אבלו השני כדרכו במספריים**.**
 
 **רבי שמואל בר רב יצחק** (אמורא בדור השלישי) **בעי:** – שאל (על דברי הברייתא שאמרה, שמי שתכפוהו אבליו - מותר לגלח שלא כדרכו (להקל בסכין ובמספרת) בימי אבלו): **ניחא בתוך שבעה** – נוח (מובן) שמי שתכפוהו אבליו - אסור לגלח כדרכו בתוך שבעת ימי האבלות הראשונים של אבלו השני**.** אבל **בתוך שלשים!** – האם מי שתכפוהו אבליו - אסור לגלח כדרכו גם בתוך שלושים יום של אבלו השני לאחר שבעת ימי האבלות הראשונים?
 
@@ -21429,7 +21429,7 @@ footnotes:
 לפי סוגיה זו, מי שתכפוהו אבליו - מותר לספר שלא כדרכו ולכבס (במים) בתוך שבעת ימי האבלות הראשונים של אבלו השני, ובתוך שלושים יום של אבלו השני לאחר שבעת ימי האבלות הראשונים הוא מותר לספר כדרכו ולגהץ (לכבס בחומרי ניקוי); ומי שלא תכפוהו אבליו - מותר לספר שלא כדרכו ולכבס (במים) בתוך שלושים יום של אבלו לאחר שבעת ימי האבלות הראשונים.
 
 
-לעיל אמרו, שיש תנא השונה (ברייתא): כל אלו שאמרו: מגלחים במועד - אסורים לגלח בתוך שלושים יום של אבל, ויש תנא השונה (ברייתא):**** כל אלו שאמרו: מגלחים במועד - מותרים לגלח בתוך שלושים יום של אבל.
+לעיל אמרו, שיש תנא השונה (ברייתא): כל אלו שאמרו: מגלחים במועד - אסורים לגלח בתוך שלושים יום של אבל, ויש תנא השונה (ברייתא): כל אלו שאמרו: מגלחים במועד - מותרים לגלח בתוך שלושים יום של אבל.
 
 **אמר רבי מתניה** (אמורא ארץ ישראלי בדור החמישי-השישי)**:** אין התנאים לעיל חלוקים, אלא **מאן דאמר:** – מי (התנא) שאמר: **אסור** – אסור לגלח בתוך שלושים יום של אבל, **- כדרכו במספרים** – מי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בימי אבלו כדרכו במספריים, אבל שלא כדרכו בסכין ובמספרת מותר לגלח. והתנא שאמר מותר לגלח בתוך שלושים יום של אבל - שלא כדרכו בסכין ובמספרת, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - מותר לגלח בימי אבלו שלא כדרכו בסכין ובמספרת, אבל כדרכו במספריים אסור לגלח. ולכן, מי שתכפוהו אבליו - אסור לגלח בתוך שלושים יום של אבלו השני כדרכו במספריים, אבל שלא כדרכו בסכין ובמספרת מותר לגלח. גם לדעת רבי מתניה, אין התנאים חלוקים, ושני התנאים סבורים, שמי שהיה אנוס ולא היה יכול לגלח לפני האבלות - אסור לגלח בתוך שלושים כדרכו במספריים, אבל שלא כדרכו בסכין ובמספרת מותר לגלח**.**
 
@@ -21460,7 +21460,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:1:16](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:1:16)
 
 
-אומרים: **שפם ונטילת צפורנים –** גילוח שפם (שיער מעל לשפה העליונה) וקיצוץ ציפורניים, **- אית תניי תני: –** יש תנא השונה (ברייתא): **ברגל מותר –** בחול המועד מותר לגלח שפמו ולקצץ ציפורניו, **ובאבל אסור –** אבל בתוך שלשים יום של אבל אסור לגלח שפמו ולקצץ ציפורניו**; אית תניי תני: –** יש תנא השונה (ברייתא להפך): **ברגל אסור –** בחול המועד אסור, **ובאבל מותר –** אבל בתוך שלשים יום של אבל מותר**.** אין התנאים חלוקים, אלא **מאן דאמר:** – מי (התנא) שאמר: **ברגל מותר –** בחול המועד מותר לגלח שפמו ולקצץ ציפורניו, **- בשיש שם רגל** (המילה "בשיש" היא באשגרה מלעיל לענין תספורת, וכאן צריך לומר: **שיש**)**** – שהוא בתוך שלשים יום של אבל, שמכיון שחל רגל בתוך ימי האבלות, מותר לגלח שפמו ולקצץ ציפורניו בחול המועד, אף על פי שהוא בתוך ימי אבלו, מפני שלא היה יכול לגלח שפמו ולקצץ ציפורניו לפני הרגל מחמת האבלות**, ובאבל אסור –** אבל בתוך שלשים יום של אבל אסור לגלח שפמו ולקצץ ציפורניו, **- בשאין שם רגל** – כשלא חל רגל בתוך ימי האבלות, אסור לגלח שפמו ולקצץ ציפורניו בתוך ימי אבלו**. מאן דאמר:** – מי (התנא) שאמר: **ברגל אסור –** בחול המועד אסור לגלח שפמו ולקצץ ציפורניו, **- בשיש שם הערמה** – כשלא היה אבל, ולא גילח שפמו ולא קיצץ ציפורניו לפני הרגל, שכיון שאנו חוששים שבכוונה דחה את גילוח השפם וקיצוץ הציפורניים לחול המועד שעה שהוא בטל ממלאכה, לכן אסור לגלח שפמו ולקצץ ציפורניו בחול המועד, כשם שאסור לגלח שערו בחול המועד, כדי שלא ייכנס לרגל כשהוא מנוול**, באבל מותר –** אבל בתוך שלשים יום של אבל מותר לגלח שפמו ולקצץ ציפורניו, **- בשאין שם הערמה** (המילה "בשאין" היא אגב "בשיש" שברישא, וכאן הכוונה: שאין, שהרי באבל אין שייכת הערמה) **–** שחל רגל בתוך ימי האבלות, שמכיון שאין שם הערמה, שהרי לא היה יכול לגלח שפמו ולקצץ ציפורניו לפני הרגל מחמת האבלות, מותר לגלח שפמו ולקצץ ציפורניו בחול המועד (על פי "תוספתא כפשוטה")**.**
+אומרים: **שפם ונטילת צפורנים –** גילוח שפם (שיער מעל לשפה העליונה) וקיצוץ ציפורניים, **- אית תניי תני: –** יש תנא השונה (ברייתא): **ברגל מותר –** בחול המועד מותר לגלח שפמו ולקצץ ציפורניו, **ובאבל אסור –** אבל בתוך שלשים יום של אבל אסור לגלח שפמו ולקצץ ציפורניו**; אית תניי תני: –** יש תנא השונה (ברייתא להפך): **ברגל אסור –** בחול המועד אסור, **ובאבל מותר –** אבל בתוך שלשים יום של אבל מותר**.** אין התנאים חלוקים, אלא **מאן דאמר:** – מי (התנא) שאמר: **ברגל מותר –** בחול המועד מותר לגלח שפמו ולקצץ ציפורניו, **- בשיש שם רגל** (המילה "בשיש" היא באשגרה מלעיל לענין תספורת, וכאן צריך לומר: **שיש**) – שהוא בתוך שלשים יום של אבל, שמכיון שחל רגל בתוך ימי האבלות, מותר לגלח שפמו ולקצץ ציפורניו בחול המועד, אף על פי שהוא בתוך ימי אבלו, מפני שלא היה יכול לגלח שפמו ולקצץ ציפורניו לפני הרגל מחמת האבלות**, ובאבל אסור –** אבל בתוך שלשים יום של אבל אסור לגלח שפמו ולקצץ ציפורניו, **- בשאין שם רגל** – כשלא חל רגל בתוך ימי האבלות, אסור לגלח שפמו ולקצץ ציפורניו בתוך ימי אבלו**. מאן דאמר:** – מי (התנא) שאמר: **ברגל אסור –** בחול המועד אסור לגלח שפמו ולקצץ ציפורניו, **- בשיש שם הערמה** – כשלא היה אבל, ולא גילח שפמו ולא קיצץ ציפורניו לפני הרגל, שכיון שאנו חוששים שבכוונה דחה את גילוח השפם וקיצוץ הציפורניים לחול המועד שעה שהוא בטל ממלאכה, לכן אסור לגלח שפמו ולקצץ ציפורניו בחול המועד, כשם שאסור לגלח שערו בחול המועד, כדי שלא ייכנס לרגל כשהוא מנוול**, באבל מותר –** אבל בתוך שלשים יום של אבל מותר לגלח שפמו ולקצץ ציפורניו, **- בשאין שם הערמה** (המילה "בשאין" היא אגב "בשיש" שברישא, וכאן הכוונה: שאין, שהרי באבל אין שייכת הערמה) **–** שחל רגל בתוך ימי האבלות, שמכיון שאין שם הערמה, שהרי לא היה יכול לגלח שפמו ולקצץ ציפורניו לפני הרגל מחמת האבלות, מותר לגלח שפמו ולקצץ ציפורניו בחול המועד (על פי "תוספתא כפשוטה")**.**
 
 הבדילו בין גילוח שיער ובין גילוח שפם וקיצוץ ציפורניים, שגילוח שיער אסור בחול המועד, אף אם היה אבל לפני הרגל ולא היה יכול לגלח שערו, מה שאין כן גילוח שפם וקיצוץ ציפורניים, שהרי יש שמתירים לאבל גילוח שפם וקיצוץ ציפורניים אפילו בלי רגל.
 לפי הברייתות האלו בירושלמי, אסרו גילוח שפם וקיצוץ ציפורניים ברגל (בלי אבלות), משום שהיה צריך לגלחם ולקצצם לפני הרגל, וכן אסרו גילוח שפם וקיצוץ ציפורניים באבל, אבל באבל ברגל מותר, משום שלא היה יכול לגלחם ולקצצם לפני הרגל ("תוספתא כפשוטה").
@@ -21507,7 +21507,7 @@ footnotes:
 
 **ואלו מכבסין** – בגדיהם, **במועד** – בחול המועד**:**
 
-**הבא ממדינת הים** (ארצות רחוקות שמעבר לים)**** – שבא ממקום רחוק בחול המועד או בערב יום טוב סמוך לחשכה, ולא היה יכול לכבס בגדיו לפני הרגל, **ומבית השבייה** – שהיה שבוי בידי גויים, ושוחרר מידם בחול המועד או בערב יום טוב סמוך לחשכה**,**
+**הבא ממדינת הים** (ארצות רחוקות שמעבר לים) – שבא ממקום רחוק בחול המועד או בערב יום טוב סמוך לחשכה, ולא היה יכול לכבס בגדיו לפני הרגל, **ומבית השבייה** – שהיה שבוי בידי גויים, ושוחרר מידם בחול המועד או בערב יום טוב סמוך לחשכה**,**
 
 **והיוצא מבית האסורין** (בית סוהר)**,**
 
@@ -21724,7 +21724,7 @@ footnotes:
 **גמרא**
 במשנה שנינו: אין כותבים שטרי חוב במועד.
 
-מביאים ברייתא: **אין כותבין שטרי ארסיות** (אריסות) **וקבלנות במועד –** אסור לכתוב בחול המועד שטר אריסות (אריס מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה חלק מהתבואה שתהיה עושה) או שטר קבלנות (קבלן מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה סכום קצוב במעות לשנה, בין שתעשה השדה הרבה ובין שתעשה מעט), ואפילו כבר קיבל האריס או הקבלן את השדה**. השם שם כדרכו, ובלבד שלא ימוד ושלא ישקול ולא ימנה** (בברייתא המקבילה שבתוספתא לא שנו הלכה זו ברישא אלא בסיפא בלבד)**. ומקבלין קיבולת** (מלאכה בקבלנות) **במועד –** אומנים מקבלים עליהם בחול המועד לעשות מלאכה בשכר קצוב,**** על מנת **לעשותה** (את המלאכה) **לאחר המועד –** שהרי אין כאן אלא תנאי ודיבור בלבד**, ואין מקבלין קיבולת במועד** על מנת **לעשותה בתוך המועד –** בחול המועד עצמו**. השם שם כדרכו –** מותר לשום (להעריך) בחול המועד דבר הראוי לשומה, כדרך שהוא עושה בחול (ימי החול)**, ובלבד שלא ימוד –** אסור למדוד בחול המועד דבר הראוי למדידה, כגון בנאי לא ימדוד מידת הבנין שמקבל לבנות, או צבע לא ימדוד מידת הבגדים שמקבל לצבוע, **ושלא ישקול –** אסור לשקול בחול המועד דבר הראוי לשקילה, כגון אורג לא ישקול משקל המטוה (חוטים טוויים) שמקבל לארוג, או צורף לא ישקול משקל הכסף והזהב שמקבל לצרוף, **ולא ימנה –** אסור למנות בחול המועד דבר הראוי למנין, כגון כובס לא ימנה מנין הבגדים שמקבל לכבס, שלא יעשה בחול המועד כדרך שהוא עושה בחול, לפי שהוא מזלזל במועד**.**
+מביאים ברייתא: **אין כותבין שטרי ארסיות** (אריסות) **וקבלנות במועד –** אסור לכתוב בחול המועד שטר אריסות (אריס מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה חלק מהתבואה שתהיה עושה) או שטר קבלנות (קבלן מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה סכום קצוב במעות לשנה, בין שתעשה השדה הרבה ובין שתעשה מעט), ואפילו כבר קיבל האריס או הקבלן את השדה**. השם שם כדרכו, ובלבד שלא ימוד ושלא ישקול ולא ימנה** (בברייתא המקבילה שבתוספתא לא שנו הלכה זו ברישא אלא בסיפא בלבד)**. ומקבלין קיבולת** (מלאכה בקבלנות) **במועד –** אומנים מקבלים עליהם בחול המועד לעשות מלאכה בשכר קצוב, על מנת **לעשותה** (את המלאכה) **לאחר המועד –** שהרי אין כאן אלא תנאי ודיבור בלבד**, ואין מקבלין קיבולת במועד** על מנת **לעשותה בתוך המועד –** בחול המועד עצמו**. השם שם כדרכו –** מותר לשום (להעריך) בחול המועד דבר הראוי לשומה, כדרך שהוא עושה בחול (ימי החול)**, ובלבד שלא ימוד –** אסור למדוד בחול המועד דבר הראוי למדידה, כגון בנאי לא ימדוד מידת הבנין שמקבל לבנות, או צבע לא ימדוד מידת הבגדים שמקבל לצבוע, **ושלא ישקול –** אסור לשקול בחול המועד דבר הראוי לשקילה, כגון אורג לא ישקול משקל המטוה (חוטים טוויים) שמקבל לארוג, או צורף לא ישקול משקל הכסף והזהב שמקבל לצרוף, **ולא ימנה –** אסור למנות בחול המועד דבר הראוי למנין, כגון כובס לא ימנה מנין הבגדים שמקבל לכבס, שלא יעשה בחול המועד כדרך שהוא עושה בחול, לפי שהוא מזלזל במועד**.**
 
 ב**תוספתא מועד קטן** ב,ג שנו: אין כותבים שטרות עריסיות (אריסות) וקַבָּלוּת (קבלנות) במועד. רבי יהודה מתיר, שמא יקדמנו אחר.
 
@@ -21888,7 +21888,7 @@ footnotes:
 
 ומשיבים (תשובה שלישית): **אמר רבי אחא** (אמורא ארץ ישראלי בדור הרביעי)**: תיפתר –** תתפרש (מימרה זו של רב תוסבר)**, שסתמו גוי –** שקברו את המת בערב שבת סמוך לחשכה, ולא היה להם פנאי לסתום את הגולל, ובא גוי וסתם את הגולל בשבת, שכיון שמתחילים למנות עליו שבעה ושלושים ימים של אבלות משעה שנסתם הגולל, חל יום ראשון של אבלותו בשבת**.**
 
-ומשיבים (תשובה רביעית): **אית דבעי מימר: –** יש (חכם) שרוצה לומר:**** תפרש (תסביר את המימרה שאמר רב), **שבאת לו שמועה קרובה בשבת –** שבאה לאבל בשבת השמועה שמת לו מת, והגיעה השמועה בתוך שלושים יום למיתת המת, שכיון שמתחילים למנות עליו שבעה ושלושים ימים של אבלות משעה שבאה לו השמועה, חל יום ראשון של אבלותו בשבת**.**
+ומשיבים (תשובה רביעית): **אית דבעי מימר: –** יש (חכם) שרוצה לומר: תפרש (תסביר את המימרה שאמר רב), **שבאת לו שמועה קרובה בשבת –** שבאה לאבל בשבת השמועה שמת לו מת, והגיעה השמועה בתוך שלושים יום למיתת המת, שכיון שמתחילים למנות עליו שבעה ושלושים ימים של אבלות משעה שבאה לו השמועה, חל יום ראשון של אבלותו בשבת**.**
 
 ב**מסכת שמחות** ב,י שנו: מי שנפל לים, או ששטפו נהר, או שאכלתו חיה רעה... מאימתי מתחילים למנות? - משעה שנתייאשו לבקש. מצאוהו איברים איברים, אין מונים עד שימצאו ראשו ורובו; רבי יהודה אומר: השדרה והגולגולת הרי הן רובו.
 • • •
@@ -21908,7 +21908,7 @@ footnotes:
 הביטוי "הוה ליה עובדא" משמעו בפרקנו: אירע לו מוות. ונקטו לשון נקייה.
 
 
-**אמר רבי זריקן** (אמורא בדור השלישי)**: מן מתניתן ילף לה רבי אמי –** ממשנתנו (המובאת להלן) למד אותה (את הנהגתו) רבי אמי (שגילח ביום השלושים)**, דתנינן תמן:** ששנינו שם (במקום אחר - משנה נזיר ג,ב): **מי שנזר שתי נזיריות –** כגון שאמר: הריני נזיר שתי נזירויות; ודינו, שהוא מונה שלושים יום לנזירותו הראשונה (סתם נזירות שלושים יום) ומגלח את שער ראשו ומביא את קורבנותיו, ומתחיל מיד למנות שלושים יום לנזירותו השנייה, **- מגלח את הראשונה יום שלשים ואחד –** הרי זה מגלח לסוף נזירותו הראשונה ביום שלושים ואחד, לאחר שמנה שלושים יום לנזירותו**, ואת השנייה יום ששים ואחד –** ומגלח לסוף נזירותו השנייה ביום שישים ואחד, שהואיל וגילח את הראשונה ביום שלושים ואחד, הרי בו ביום התחילה נזירותו השנייה, ונמצא יום שישים ואחד הוא יום שלושים ואחד לנזירותו השנייה, ולכן מגלח בו את השנייה. **ואם גלח את הראשונה יום שלשים –** ואם הקדים הנזיר וגילח שערו ביום השלושים לנזירותו הראשונה, שיצא בדיעבד ידי חובת נזירותו, מפני שמקצת היום ככולו, וכיון שנהג נזירות בתחילת יום השלושים, קודם שגילח שער ראשו, הרי זה כאילו נהג נזירות כל אותו היום, ונמצא שהשלים את שלושים ימי נזירותו הראשונה, ומתחיל את נזירותו השנייה ביום שלושים, שיום שלושים עולה לו מן המנין לנזירותו הראשונה וגם לנזירותו השנייה, **- מגלח את השניה יום ששים –** שהוא יום שלושים ואחד לנזירותו השניה, והרי הוא מגלח בו לכתחילה**; ואם גלח –** את השנייה, **יום ששים חסר אחד –** שהוא יום שלושים לנזירותו השנייה, **- יצא** **–** שכן המגלח ביום שלושים יצא בדיעבד. הרי שבנזירות סתם שהיא שלושים יום אומרים מקצת היום ככולו, ומזה למד רבי אמי שגם באבלות של שלושים יום אומרים מקצת היום ככולו**.**
+**אמר רבי זריקן** (אמורא בדור השלישי)**: מן מתניתן ילף לה רבי אמי –** ממשנתנו (המובאת להלן) למד אותה (את הנהגתו) רבי אמי (שגילח ביום השלושים)**, דתנינן תמן:** ששנינו שם (במקום אחר - משנה נזיר ג,ב): **מי שנזר שתי נזיריות –** כגון שאמר: הריני נזיר שתי נזירויות; ודינו, שהוא מונה שלושים יום לנזירותו הראשונה (סתם נזירות שלושים יום) ומגלח את שער ראשו ומביא את קורבנותיו, ומתחיל מיד למנות שלושים יום לנזירותו השנייה, **- מגלח את הראשונה יום שלשים ואחד –** הרי זה מגלח לסוף נזירותו הראשונה ביום שלושים ואחד, לאחר שמנה שלושים יום לנזירותו**, ואת השנייה יום ששים ואחד –** ומגלח לסוף נזירותו השנייה ביום שישים ואחד, שהואיל וגילח את הראשונה ביום שלושים ואחד, הרי בו ביום התחילה נזירותו השנייה, ונמצא יום שישים ואחד הוא יום שלושים ואחד לנזירותו השנייה, ולכן מגלח בו את השנייה. **ואם גלח את הראשונה יום שלשים –** ואם הקדים הנזיר וגילח שערו ביום השלושים לנזירותו הראשונה, שיצא בדיעבד ידי חובת נזירותו, מפני שמקצת היום ככולו, וכיון שנהג נזירות בתחילת יום השלושים, קודם שגילח שער ראשו, הרי זה כאילו נהג נזירות כל אותו היום, ונמצא שהשלים את שלושים ימי נזירותו הראשונה, ומתחיל את נזירותו השנייה ביום שלושים, שיום שלושים עולה לו מן המנין לנזירותו הראשונה וגם לנזירותו השנייה, **- מגלח את השניה יום ששים –** שהוא יום שלושים ואחד לנזירותו השניה, והרי הוא מגלח בו לכתחילה**; ואם גלח –** את השנייה, **יום ששים חסר אחד –** שהוא יום שלושים לנזירותו השנייה, **- יצא –** שכן המגלח ביום שלושים יצא בדיעבד. הרי שבנזירות סתם שהיא שלושים יום אומרים מקצת היום ככולו, ומזה למד רבי אמי שגם באבלות של שלושים יום אומרים מקצת היום ככולו**.**
 
 ב**משנה נזיר** ג,א שנו: מי שאמר: הריני נזיר (שנזר נזירות סתם, והרי הוא נזיר שלושים יום), מגלח יום שלושים ואחד. ואם גילח ליום שלושים - יצא.
 ההלכה שבמשנה ב נלמדת מההלכה שבמשנה א. הירושלמי מביא את משנה ב שם, וכוונתו למשנה א שם, שכן לפעמים הירושלמי מביא את הסיפא של משנה בלבד, וכוונתו לרישא. כיון שהירושלמי מביא רק את תחילתה של משנה ב, הושלם בתוך הפירוש המשכה של משנה ב.
@@ -21916,7 +21916,7 @@ footnotes:
 
 **אמר רבי יוסי** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי)**: תמן –** שם (במשנה נזיר), **- לשעבר –** אין אומרים בנזירות מקצת היום ככולו אלא בדיעבד, שאם גילח ביום השלושים לנזירותו יצא בדיעבד, אבל לכתחילה מגלח ביום שלושים ואחד לאחר שמנה שלושים יום שלמים לנזירותו**, והכא –** ו(אילו) כאן (באבלות), **- כתחילה –** רבי אמי גילח לכתחילה ביום שלושים, ולא היה לו לרבי אמי ללמוד אותה ממשנתנו ששנינו שם, שלא כמו שאמר רבי זריקן**.**
 • • •
-**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) **הורי –** הורה (פסק הלכה) **לרבי יצחק עטושייא** (אמורא ארץ ישראלי בדור השלישי-הרביעי, נקרא על שם מקומו, שהיה מכפר עיטוש, יישוב סמוך לחיפה מדרום)**, ואית דאמרי: –** ויש אומרים: רבי ירמיה הורה **לרבי חייה בריה דרבי –** בנו של רבי **יצחק עטושיא** (אמורא ארץ ישראלי בדור הרביעי)**, לגלח יום שלשים –** התיר לו לגלח ביום השלושים של אבלותו, **מן מתניתן: –** ממשנתנו (למד את ההלכה ממשנתנו כאן):**** הקובר את מתו **שמונת ימים קודם לרגל –** ונמצא שנהג יום אחד לפני הרגל באבלות של שלושים**, בטלו ממנו גזירת** (ב"שרידי הירושלמי": גזיר**ו**ת) **שלשים –** ואינו צריך להשלים את שלושים ימי האבלות לאחר הרגל, ומותר בגילוח ביום השמיני של אבלותו שחל בערב הרגל**; - היא שמיני היא** יום **שלשים –** יום שמיני של אבלות שחל בערב הרגל ויום שלושים של אבלות שווים. רבי ירמיה סבר שביום השמיני שחל בערב הרגל מותר לגלח, לפי שאומרים בו מקצת היום ככולו, מפני שהוא היום האחרון של האבלות (כיון שבטלו ממנו גזירות שלושים), שביום האחרון של האבלות אומרים מקצת היום ככולו, ומזה למד רבי ירמיה שגם ביום השלושים מותר לגלח, לפי שאומרים בו מקצת היום ככולו, מפני שהוא היום האחרון של האבלות**.**
+**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) **הורי –** הורה (פסק הלכה) **לרבי יצחק עטושייא** (אמורא ארץ ישראלי בדור השלישי-הרביעי, נקרא על שם מקומו, שהיה מכפר עיטוש, יישוב סמוך לחיפה מדרום)**, ואית דאמרי: –** ויש אומרים: רבי ירמיה הורה **לרבי חייה בריה דרבי –** בנו של רבי **יצחק עטושיא** (אמורא ארץ ישראלי בדור הרביעי)**, לגלח יום שלשים –** התיר לו לגלח ביום השלושים של אבלותו, **מן מתניתן: –** ממשנתנו (למד את ההלכה ממשנתנו כאן): הקובר את מתו **שמונת ימים קודם לרגל –** ונמצא שנהג יום אחד לפני הרגל באבלות של שלושים**, בטלו ממנו גזירת** (ב"שרידי הירושלמי": גזיר**ו**ת) **שלשים –** ואינו צריך להשלים את שלושים ימי האבלות לאחר הרגל, ומותר בגילוח ביום השמיני של אבלותו שחל בערב הרגל**; - היא שמיני היא** יום **שלשים –** יום שמיני של אבלות שחל בערב הרגל ויום שלושים של אבלות שווים. רבי ירמיה סבר שביום השמיני שחל בערב הרגל מותר לגלח, לפי שאומרים בו מקצת היום ככולו, מפני שהוא היום האחרון של האבלות (כיון שבטלו ממנו גזירות שלושים), שביום האחרון של האבלות אומרים מקצת היום ככולו, ומזה למד רבי ירמיה שגם ביום השלושים מותר לגלח, לפי שאומרים בו מקצת היום ככולו, מפני שהוא היום האחרון של האבלות**.**
 
 **אמר רבי יוסה: שנייא היא תמן –** שונה היא (ההלכה) שם (במשנתנו)**, שמפני כבוד הרגל התירו –** ביום השמיני שחל בערב הרגל מותר לגלח, לפי שאומרים בו מקצת היום ככולו, ולא מפני שהוא היום האחרון של האבלות, שביום האחרון של האבלות אין אומרים מקצת היום ככולו, אלא מפני כבוד הרגל, שלא יהיה ברגל מנוול, ואילו ביום השלושים אסור לגלח, לפי שאין אומרים בו מקצת היום ככולו, שביום האחרון של האבלות אין אומרים מקצת היום ככולו, ולא היה לו לרבי ירמיה ללמוד ממשנתנו שביום השלושים מותר לגלח, שיום שמיני של אבלות שחל בערב הרגל ויום שלושים של אבלות אינם שווים**.**
 
@@ -21964,7 +21964,7 @@ footnotes:
 גם בבבלי שהובא לעיל וגם בירושלמי אמר שמואל שהלכה כאבא שאול, אלא שהבבלי לשיטתו הביא את דברי שמואל לענין יום שביעי ויום שלושים, ואילו הירושלמי לשיטתו הביא את דברי שמואל לענין יום שמיני.
 
 
-**רבי בא** (רבי אבא, אמורא בדור השלישי)**** אמר **בשם רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים)**: דברי אבא שאול - בין ימים בין גזירות בטלו –** לדעת אבא שאול, הקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו גם הימים של שלושים, שהם שלושים היום עצמם של האבלות, וגם הגזירות של שלושים, שהם האיסורים בכל שלושים היום של האבלות (איחוי וגיהוץ ותגלחת)**; אבל דברי חכמים - ימים בטלו, גזירות לא בטלו** (הגרסה בכתב יד אשכנזי: גזירות בטלו, ימים לא בטלו. וגרסה זו היא בהשפעת הבבלי, אבל בירושלמי אין לגרוס כך, אלא הגרסה היא כמו במסירה שלפנינו) **–** לדעת חכמים, החלוקים על אבא שאול, הקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו רק הימים של שלושים אבל לא הגזירות של שלושים**.**
+**רבי בא** (רבי אבא, אמורא בדור השלישי) אמר **בשם רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים)**: דברי אבא שאול - בין ימים בין גזירות בטלו –** לדעת אבא שאול, הקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו גם הימים של שלושים, שהם שלושים היום עצמם של האבלות, וגם הגזירות של שלושים, שהם האיסורים בכל שלושים היום של האבלות (איחוי וגיהוץ ותגלחת)**; אבל דברי חכמים - ימים בטלו, גזירות לא בטלו** (הגרסה בכתב יד אשכנזי: גזירות בטלו, ימים לא בטלו. וגרסה זו היא בהשפעת הבבלי, אבל בירושלמי אין לגרוס כך, אלא הגרסה היא כמו במסירה שלפנינו) **–** לדעת חכמים, החלוקים על אבא שאול, הקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו רק הימים של שלושים אבל לא הגזירות של שלושים**.**
 
 במשנה שנינו, שהקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו גזירות שלושים, ולכן אמרו לעיל שמשנתנו היא דברי אבא שאול ("בין ימים בין גזירות בטלו") ולא דברי חכמים ("ימים בטלו, גזירות לא בטלו").
 
@@ -21973,7 +21973,7 @@ footnotes:
 
 ומשיבים: **רב חונה** (רב הונא, גדול אמוראי בבל בדור השני) **אמר: ערב הרגל ביניהון** – ערב הרגל ביניהם (ההבדל ביניהם הוא בענין גילוח לאחר הרגל, כשקבר את מתו שמונה ימים קודם לרגל ובערב הרגל לא גילח). חכמים אומרים, שאם לא גילח בערב הרגל, אסור לגלח אחר הרגל עד שיעברו שלושים יום, שלדעת חכמים, רק הימים של שלושים בטלו בגלל הרגל, שמותר לו לגלח בערב הרגל מפני כבוד הרגל, כדי שלא יהיה מנוול ברגל, אבל הגזירות של שלושים לא בטלו, ואם לא גילח בערב הרגל לכבוד הרגל, הוא נשאר באיסורו, אבל אם גילח בערב הרגל לכבוד הרגל, ביטל מעליו גזירות שלושים. ואבא שאול אומר: אפילו לא גילח ערב הרגל, מותר לגלח אחר הרגל, שלדעת אבא שאול, גם הגזירות של שלושים בטלו בגלל הרגל, ואפילו לא גילח בערב הרגל, בטל איסורו**.**
 
-ואומרים: **אם גילח ערב הרגל, יגלח אחר הרגל; אם לא גילח ערב הרגל, אל יגלח אחר הרגל** – הקובר את מתו שמונה ימים קודם לרגל, מותר בגילוח בערב הרגל, ואם גילח בערב הרגל, מותר לגלח גם אחר הרגל,**** אבל אם לא גילח בערב הרגל, אסור לגלח אחר הרגל עד שיעברו שלושים יום, כיון שהלכה כחכמים שהגזירות של שלושים לא בטלו.
+ואומרים: **אם גילח ערב הרגל, יגלח אחר הרגל; אם לא גילח ערב הרגל, אל יגלח אחר הרגל** – הקובר את מתו שמונה ימים קודם לרגל, מותר בגילוח בערב הרגל, ואם גילח בערב הרגל, מותר לגלח גם אחר הרגל, אבל אם לא גילח בערב הרגל, אסור לגלח אחר הרגל עד שיעברו שלושים יום, כיון שהלכה כחכמים שהגזירות של שלושים לא בטלו.
 
 אבל **רבי יוחנן אמר: אף על פי שלא גילח ערב הרגל, יגלח לאחר הרגל** – אפילו לא גילח ערב הרגל, מותר לגלח אחר הרגל, כיון שהלכה כאבא שאול שגם הגזירות של שלושים בטלו (לעיל פסק רבי יוחנן במפורש כאבא שאול)**.**
 
@@ -21999,7 +21999,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:5:5](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:5:5)
 
 
-ומספרים: **רבי לעזר** (בן פדת, אמורא בדור השני) **הורי** – הורה (פסק הלכה) **לרבי שמעון בר בא** (רב שמן בר אבא, אמורא בדור השלישי)**** – שקבר את מתו שמונה ימים קודם לרגל, ולא גילח ערב הרגל, **לגלח לאחר הרגל –** התיר לו לגלח לאחר הרגל. הוראת רבי אלעזר לרבי שמעון בר אבא היתה אחרי שכבר עברו שלושים יום לקבורת מתו**.**
+ומספרים: **רבי לעזר** (בן פדת, אמורא בדור השני) **הורי** – הורה (פסק הלכה) **לרבי שמעון בר בא** (רב שמן בר אבא, אמורא בדור השלישי) – שקבר את מתו שמונה ימים קודם לרגל, ולא גילח ערב הרגל, **לגלח לאחר הרגל –** התיר לו לגלח לאחר הרגל. הוראת רבי אלעזר לרבי שמעון בר אבא היתה אחרי שכבר עברו שלושים יום לקבורת מתו**.**
 
 ואומרים: **ולא ידעין** – ואין יודעים (כאיזו דעה הורה רבי אלעזר), **אי כהדא דאבא שאול** – האם (הורה רבי אלעזר) כמו זאת (כמו הדעה הזאת) של אבא שאול (שלדעת אבא שאול, אפילו לא גילח ערב הרגל, מותר לגלח אחר הרגל, אפילו לא עברו שלושים יום לקבורת מתו, ואם כן, יש להוכיח מהוראה זו, שפסק רבי אלעזר כאבא שאול, כמו שאמר רבי יוחנן), **ואין כהדא דרבנן דברי הכל** – או האם (הורה רבי אלעזר גם) כמו זאת (כמו הדעה הזאת) של חכמים (שלדעת חכמים, אם לא גילח ערב הרגל, אסור לגלח אחר הרגל, אלא אם עברו שלושים יום לקבורת מתו), ונמצא, שכשהורה רבי אלעזר לרבי שמעון בר בא לגלח לאחר הרגל, אחרי שכבר עברו שלושים יום לקבורת מתו, הורה כדברי הכל (ואם כן, אין להוכיח מהוראה זו, כיצד פסק רבי אלעזר). ונשארים בספק, כיצד היתה ההוראה של רבי אלעזר**.**
 
@@ -22076,7 +22076,7 @@ footnotes:
 האיסורים בשני הימים הראשונים של האבלות נקראים בירושלמי כאן "גזירות שניים". בירושלמי להלן מובאים שניים מהאיסורים הללו (איסור הנחת תפילין ואיסור עשיית מלאכה אפילו אין לו מה לאכול).
 
 
-אומרים: **ודכוותה: –** ושכמותה (כמו ההלכה הזאת ששנינו במשנה, שהקובר את מתו שלושה ימים קודם לרגל, בטלו ממנו גזירות שבעה, והקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו גזירות שלושים, כך ההלכה הבאה):**** הקובר את מתו **יום אחד לפני הרגל –** שנהג אבלות קודם הרגל יום אחד**, בטלו ממנו גזיר**ו**ת שנים –** בטלו ממנו האיסורים של שני הימים הראשונים של האבלות, ומשלים את שבעת ימי האבלות לאחר הרגל ונוהג גזירות שבעה לאחר הרגל שישה ימים, שלא בטלו ממנו גזירות שבעה**.**
+אומרים: **ודכוותה: –** ושכמותה (כמו ההלכה הזאת ששנינו במשנה, שהקובר את מתו שלושה ימים קודם לרגל, בטלו ממנו גזירות שבעה, והקובר את מתו שמונה ימים קודם לרגל, בטלו ממנו גזירות שלושים, כך ההלכה הבאה): הקובר את מתו **יום אחד לפני הרגל –** שנהג אבלות קודם הרגל יום אחד**, בטלו ממנו גזיר**ו**ת שנים –** בטלו ממנו האיסורים של שני הימים הראשונים של האבלות, ומשלים את שבעת ימי האבלות לאחר הרגל ונוהג גזירות שבעה לאחר הרגל שישה ימים, שלא בטלו ממנו גזירות שבעה**.**
 
 ב**מסכת שמחות** ז,ב שנו: מי שמת לו מת יום אחד קודם הרגל, הרי זה מפסיק כל הרגל, ומונה שישה לאחר הרגל.
 
@@ -22106,7 +22106,7 @@ footnotes:
 אבל פטור מן התפילין, משום שקשה לו שלא יסיח דעתו מהם כשאין דעתו מיושבת מחמת צערו.
 
 
-ושואלים (על הברייתא במסכת שמחות שהוסיפה "ומן התפילין"): **אם ביום השני אינו נותן תפילין –** לדעת רבי יהושע**, צורכה מימר: –** האם יש צורך לומר (בברייתא במסכת שמחות): **מי שמתו מוטל לפניו –** שמת לו אחד מקרוביו שהוא חייב להתאבל עליו, ועדיין לא קברוהו,**** פטור מן התפילין**?** כיון שאפילו ביום השני אינו מניח תפילין לדעת רבי יהושע, היש צורך לומר הלכה זו שמי שמתו מוטל לפניו פטור מן התפילין? שהרי אם ביום השני של אבלותו, שהוא אבל ואינו אונן, אינו מניח תפילין, כל שכן שאינו מניח תפילין לפני שנקבר המת, שהוא אונן! ולמה צריך התנא במסכת שמחות לשנות שמי שמתו מוטל לפניו פטור מן התפילין?
+ושואלים (על הברייתא במסכת שמחות שהוסיפה "ומן התפילין"): **אם ביום השני אינו נותן תפילין –** לדעת רבי יהושע**, צורכה מימר: –** האם יש צורך לומר (בברייתא במסכת שמחות): **מי שמתו מוטל לפניו –** שמת לו אחד מקרוביו שהוא חייב להתאבל עליו, ועדיין לא קברוהו, פטור מן התפילין**?** כיון שאפילו ביום השני אינו מניח תפילין לדעת רבי יהושע, היש צורך לומר הלכה זו שמי שמתו מוטל לפניו פטור מן התפילין? שהרי אם ביום השני של אבלותו, שהוא אבל ואינו אונן, אינו מניח תפילין, כל שכן שאינו מניח תפילין לפני שנקבר המת, שהוא אונן! ולמה צריך התנא במסכת שמחות לשנות שמי שמתו מוטל לפניו פטור מן התפילין?
 
 ומשיבים: **אלא בגין דתנא דא, תנא דא –** אלא בשביל ששנה זאת, שנה זאת (בגלל שהיה התנא צריך לשנות שמי שמתו מוטל לפניו פטור מקריאת שמע, שאינו פטור ממנה אלא כשמתו מוטל לפניו ולא כשהוא אבל, שנה גם שהוא פטור מן התפילין, שלא הוזכרו תפילין אלא אגב גררת קריאת שמע, אבל באמת אין התנא צריך לשנות תפילין, כיון שאפילו ביום השני הוא פטור מהם)**.**
 
@@ -22209,7 +22209,7 @@ footnotes:
 • • •
 מביאים ברייתא (עוד בענין איסור עשיית מלאכה באבלות): **אריסיו –** האריסים של האבל (אריס מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה חלק מהתבואה שתהיה עושה), **וחכיריו –** החכירים של האבל (חכיר מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה מידה קצובה מן התבואה לשנה, בין שתעשה השדה הרבה ובין שתעשה מעט), **וקַבָּליו –** הקבלנים של האבל (קבלן מקבל שדה מחברו לעבד אותה על מנת לתת לבעליה סכום קצוב במעות לשנה, בין שתעשה השדה הרבה ובין שתעשה מעט), שקיבלו שדות מבעליהן לעבד אותן קודם שנהיה אבל, ואירע לבעל השדות אבל, **- הרי אלו עושין –** מותר להם לעבד את השדות של האבל בימי אבלותו, כיון שיש להם הפסד אם לא יעבדו את השדות בימי האבלות, שיש להם חלק בתבואה**.**
 
-אבל **איכריו –** האיכרים (עובדי אדמה) של האבל; ונראה שצריך לומר: **חַמָּריו** **–** החמרים (נוהגי חמורים) של האבל, או שצריך לומר: **קָרָריו** **–** הקררים (נוהגים בקרון (עגלה)) של האבל, **וספניו –** הספנים (עובדים בספינה) של האבל, **וגַמָּליו –** הגמלים (נוהגי גמלים) של האבל, שנשכרו לבעל הבהמות והספינה לזמן מרובה קודם שנהיה אבל, ואירע לבעל הבהמות והספינה אבל, **- אינן עושין –** אסור להם לעשות את המלאכה של האבל בימי אבלותו, כיון שאין להם הפסד אם לא יעשו את המלאכה בימי האבלות, שהמלאכה כולה היא של האבל, וגם אין לאבל הפסד מרובה אם לא יעשו עד לאחר ימי אבלותו, ולכן אינם עושים**.**
+אבל **איכריו –** האיכרים (עובדי אדמה) של האבל; ונראה שצריך לומר: **חַמָּריו –** החמרים (נוהגי חמורים) של האבל, או שצריך לומר: **קָרָריו –** הקררים (נוהגים בקרון (עגלה)) של האבל, **וספניו –** הספנים (עובדים בספינה) של האבל, **וגַמָּליו –** הגמלים (נוהגי גמלים) של האבל, שנשכרו לבעל הבהמות והספינה לזמן מרובה קודם שנהיה אבל, ואירע לבעל הבהמות והספינה אבל, **- אינן עושין –** אסור להם לעשות את המלאכה של האבל בימי אבלותו, כיון שאין להם הפסד אם לא יעשו את המלאכה בימי האבלות, שהמלאכה כולה היא של האבל, וגם אין לאבל הפסד מרובה אם לא יעשו עד לאחר ימי אבלותו, ולכן אינם עושים**.**
 
 ב**ירושלמי דמאי** ו,א אמרו: החוכר - בפירות, השוכר - במעות, המקבל - למחצה לשליש ולרביע.
 
@@ -22269,9 +22269,9 @@ footnotes:
 
 מביאים ברייתא (בענין דברים שאסרו על האונן לפני הקבורה): **אָבֵל, כל זמן שמתו מוטל לפניו –** שמת לו אחד מקרוביו שהוא חייב להתאבל עליו, והמת מונח בביתו ועדיין לא קברוהו, שהוא אונן**, אוכל אצל חבירו –** צריך לאכול בבית חבירו, ואסור לו לאכול בביתו (אסור לאונן לאכול בפני המת, לפי שהוא כ"לועג לרש" אם אוכל בפניו, שכיון שהמת אינו יכול לאכול, חלשה דעתו, והמחליש דעתו כאילו חירף לעושהו. הכתוב אומר: "לֹעֵג לָרָשׁ חֵרֵף עֹשֵׂהוּ" (משלי יז,ה) - הלועג לעני הוא מבזה את יוצרו, את ה')**;** ואם **אין לו חבר –** שיאכל אצלו, **- אוכל בבית אחר –** צריך לאכול בבית אחר שיש לו, ואסור לו לאכול בביתו שהמת מונח בו**;** ואם **אין לו בית אחר –** שיאכל בו, אלא ביתו שהמת מונח בו, **- עושה מחיצה ואוכל –** צריך לאכול כשמחיצה מבדילה בינו ובין המת**;** ו**אם אינו יכול לעשות מחיצה –** בינו ובין המת, **- הופך** (מפנה) **את פניו כנגד** (כלפי) **הכותל ואוכל –** צריך לאכול כשפניו אל הכותל, ואסור לו לאכול כשפניו אל המת**. ואינו לא מיסב ואוכל –** בכל מקום שהאונן אוכל, אסור לו לאכול כשהוא מיסב (יושב על מיטה כדרך שאוכלים בסעודה), אלא צריך לאכול כשאינו מיסב**, ולא אוכל כל צורכו –** אסור לו לאכול כל צורכו, אלא אוכל רק מה שצריך להשקיט רעבונו**, ולא שותה כל צורכו –** אסור לו לשתות כל צורכו, אלא שותה רק מה שצריך להשקיט צמאונו**, ולא אוכל בשר ולא שותה יין –** אסור לו לאכול בשר ולשתות יין**. ואין מזמנין עליו –** אין מצרפים את האונן לזימון (צירוף חבורת אוכלים לברכת מיוחדת קודם ברכת המזון), הואיל והאונן אינו מותר לאכול בחבורה אלא בינו לבין עצמו, והוא מברך ברכת המזון לעצמו**, ואם בירך –** ברכת הזימון, **- אין עונין אחריו אמן** (המילה 'אמן' כאן ולהלן היא אשגרה ("פירושים וחידושים בירושלמי")) **–** אחרים השומעים את ברכת הזימון שבירך אינם עונים אחריו, שאין האונן מברך ברכת הזימון לאחרים**, ואחרים שבירכו –** ברכת הזימון, **- אינו עונה אחריהן אמן –** אונן השומע את ברכת הזימון שבירכו אינו עונה אחריהם, שאין אחרים מברכים ברכת הזימון לאונן (בברכת הזימון המזמן אומר לחבריו "נברך..." והם עונים אחריו "ברוך...")**. במה דברים אמורים** (במקבילה בברכות במסירה שלפנינו: הדא דתימר (והם ביטויים נרדפים)) **–** שאסור לאונן לאכול ולשתות כדרכו ואינו מצטרף לזימון**? בחול –** שמת לו מת בחול (ימים שאינם שבת ולא חג), שבחול הוא צריך לנהוג באנינות**; אבל בשבת –** שמת לו מת בשבת, **- מיסב ואוכל –** מותר לאונן לאכול כשהוא מיסב**, ואוכל כל צורכו, ושותה כל צורכו –** מותר לו לאכול ולשתות כל צורכו**, ואוכל בשר ושותה יין –** מותר לו לאכול בשר ולשתות יין**, ומזמנין עליו –** מצרפים את האונן לזימון**, ואם בירך –** ברכת הזימון, **- עונין אחריו אמן –** אחרים השומעים את ברכת הזימון שבירך עונים אחריו**, ואחרים שבירכו –** ברכת הזימון, **- עונה אחריהן אמן –** אונן השומע את ברכת הזימון שבירכו עונה אחריהם; שבשבת מותר לאונן לאכול ולשתות כדרכו והוא מותר לאכול בחבורה והוא מצטרף לזימון, משום כבוד השבת**.**
 
-**אמר רבן שמעון בן גמליאל** (תנא בדור הרביעי)**: הואיל והיתרתה** (והיתרתָּ) **לו את כל אלו –** כיון שהותר לאונן בשבת לאכול ולשתות כדרכו**, חייביהו** (חייבֵהו) **בשאר מצותיה של תורה! –** צריך לחייב את האונן בשבת בשאר המצוות!**** אם **חיי שעה היתרתה לו –** אם הותר לאונן מזון שאינו אלא חיי שעה, שבשבת מותר לו לאכול ולשתות כדרכו**,** האם **חיי עולם לא כל שכן? –** בוודאי ובוודאי שצריך לחייב את האונן במצוות שהם חיי עולם! - תנא קמא ורבן שמעון בן גמליאל נחלקו האם אונן חייב במצוות בשבת. לפי תנא קמא, אין בין שבת לימות החול אלא שבימות החול אונן אסור לאכול ולשתות כדרכו ואינו מצטרף לזימון ובשבת מותר לאכול ולשתות כדרכו והוא מצטרף לזימון, אולם בשבת הוא פטור מהמצוות כמו בימות החול. ולפי רבן שמעון בן גמליאל, הדין נותן שבשבת הוא חייב בכל המצוות.
+**אמר רבן שמעון בן גמליאל** (תנא בדור הרביעי)**: הואיל והיתרתה** (והיתרתָּ) **לו את כל אלו –** כיון שהותר לאונן בשבת לאכול ולשתות כדרכו**, חייביהו** (חייבֵהו) **בשאר מצותיה של תורה! –** צריך לחייב את האונן בשבת בשאר המצוות! אם **חיי שעה היתרתה לו –** אם הותר לאונן מזון שאינו אלא חיי שעה, שבשבת מותר לו לאכול ולשתות כדרכו**,** האם **חיי עולם לא כל שכן? –** בוודאי ובוודאי שצריך לחייב את האונן במצוות שהם חיי עולם! - תנא קמא ורבן שמעון בן גמליאל נחלקו האם אונן חייב במצוות בשבת. לפי תנא קמא, אין בין שבת לימות החול אלא שבימות החול אונן אסור לאכול ולשתות כדרכו ואינו מצטרף לזימון ובשבת מותר לאכול ולשתות כדרכו והוא מצטרף לזימון, אולם בשבת הוא פטור מהמצוות כמו בימות החול. ולפי רבן שמעון בן גמליאל, הדין נותן שבשבת הוא חייב בכל המצוות.
 
-**רבי יודה בר פזי** (אמורא ארץ ישראלי בדור השלישי)**** אמר **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: הלכה כרבן שמעון בן גמליאל –** שאמר שבשבת אונן חייב בכל המצוות**.**
+**רבי יודה בר פזי** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: הלכה כרבן שמעון בן גמליאל –** שאמר שבשבת אונן חייב בכל המצוות**.**
 
 אף על פי שאונן פטור מכל המצוות, הוא חייב בברכת המזון, מפני שאין בה מעשה, ואין חשש שמא על ידי טרדתו בה יתעצל בקבורת קרובו המוטלת עליו, וכן מפני שאינה צריכה כוונת הלב, ויוצא גם אם מרוב צערו אינו מכוון ("פירושים וחידושים בירושלמי").
 נראה לומר שיש לפנינו בברייתא זו שבירושלמי לשונות כפולות. יש שגרסו בלשון קצרה: "ואין מזמנים עליו", כלומר, שאין מצטרף לזימון, שכולל שני דברים, שאין מברך ברכת הזימון לאחרים ואין מברכים לו, ויש שגרסו לשון ארוכה: "אם בירך - אין עונים אחריו, ואחרים שבירכו - אינו עונה אחריהם" ("פירושים וחידושים בירושלמי").
@@ -22384,9 +22384,9 @@ footnotes:
 
 אומרים (בענין התחלת מנין ימי אבלות): **הרי שמוליכין אותו ממקום למקום –** אם מוליכים את המת ממקום שמת למקום אחר כדי לקוברו**, כגון אילין דקברין בבית שריי –** כמו אלה (האנשים) שקוברים (את מתיהם) בבית שערים (עיר בגליל התחתון) (הגרסה ברמב"ן בתורת האדם ובחידושיו בחולין וברבנו יחיאל וברא"ש בתוספותיו ובפסקיו: אילין **דקיסרין** (קיסריה, עיר על חוף ים התיכון) דקברין...)**, - אית תניי תני: –** יש תנא השונה (ברייתא): **אלו שכָּן** (שכאן) **מונין משיצא המת –** האבלים שנשארים כאן (המקום שמת המת) מתחילים למנות ימי אבלות משעה שיצא המת מפתח החצר**, ואלו ששם מונין משייסתם הגולל –** האבלים שהולכים לשם (המקום שקוברים את המת) מתחילים למנות ימי אבלות משעה שנקבר המת ונסתם הגולל**;** ו**אית תניי תני: –** ויש תנא השונה (ברייתא): **אלו ואלו מונין משיסתם הגולל –** גם האבלים שנשארים כאן וגם האבלים שהולכים לשם מתחילים למנות ימי אבלות משעה שנקבר המת ונסתם הגולל**.**
 
-**רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי)**** אמר **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: הכל הולך אחר גדול המשפחה –** התחלת מנין ימי האבלות תלויה במקום שנמצא הגדול במשפחה. [**מהו אחר גדול המשפחה? - אם היה גדול המשפחה כאן - אלו ואלו מונין משיצא המת; ואם היה גדול המשפחה שם - אלו ואלו מונין משיסתם הגולל** (המוסגר הושלם על פי ראשונים, וראה להלן)]**.**
+**רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי) אמר **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: הכל הולך אחר גדול המשפחה –** התחלת מנין ימי האבלות תלויה במקום שנמצא הגדול במשפחה. [**מהו אחר גדול המשפחה? - אם היה גדול המשפחה כאן - אלו ואלו מונין משיצא המת; ואם היה גדול המשפחה שם - אלו ואלו מונין משיסתם הגולל** (המוסגר הושלם על פי ראשונים, וראה להלן)]**.**
 
-**רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי)**** אמר **בשם רבי אסי** (אמורא ארץ ישראלי בדור השלישי)**: לחומרין –** הולכים אחר גדול המשפחה לחומרה**.** ואומרים: **מהו** ל**חומרין? –** מה פירוש הדברים? **- אם היה גדול המשפחה כאן –** אם גדול המשפחה נשאר כאן (המקום שמת המת), **- אלו שכאן מונין משיצא המת, ואלו ששם מונין משיסתם הגולל –** ואין אלו ששם מונים משיצא המת, שאין הולכים אחר גדול המשפחה לקולה**;** ו**אם היה גדול המשפחה שם –** אם גדול המשפחה הולך לשם (המקום שקוברים את המת) **- אלו ואלו מונין משיסתם הגולל –** ואין אלו שכאן מונים משיצא המת, שהולכים אחר גדול המשפחה לחומרה**.**
+**רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי) אמר **בשם רבי אסי** (אמורא ארץ ישראלי בדור השלישי)**: לחומרין –** הולכים אחר גדול המשפחה לחומרה**.** ואומרים: **מהו** ל**חומרין? –** מה פירוש הדברים? **- אם היה גדול המשפחה כאן –** אם גדול המשפחה נשאר כאן (המקום שמת המת), **- אלו שכאן מונין משיצא המת, ואלו ששם מונין משיסתם הגולל –** ואין אלו ששם מונים משיצא המת, שאין הולכים אחר גדול המשפחה לקולה**;** ו**אם היה גדול המשפחה שם –** אם גדול המשפחה הולך לשם (המקום שקוברים את המת) **- אלו ואלו מונין משיסתם הגולל –** ואין אלו שכאן מונים משיצא המת, שהולכים אחר גדול המשפחה לחומרה**.**
 
 [ואומרים: **ואם אין שם גדול משפחה - אלו שכאן מונין משיצא המת, ואלו ששם מונין משיסתם הגולל** (המוסגר הושלם על פי ראשונים, וראה להלן)]
 
@@ -22439,7 +22439,7 @@ footnotes:
 
 ואומרים: **רבי יונה ורבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **תריהון אמרין: –** שניהם אומרים: **הדא דת אמר –** זאת (ההלכה) שאתה אומר (שאם פינו את המת מקבר לקבר - חוזרים ומונים משייסתם הגולל השני) **- בתוך שבעה –** רק כשפינו את המת מקבר לקבר בתוך שבעה ימים משקברוהו בקבר הראשון**; אבל לאחר שבעה –** אם לא פינו את המת מקבר לקבר בתוך שבעה ימים משקברוהו בקבר הראשון, **- כבר עבר האבל –** כבר עברה אבלותם, ואין חוזרים ומונים ימי אבלות משעה שנקבר המת בקבר השני**.** כמו כן, זאת (ההלכה) שאתה אומר (שאם פינו את המת מקבר לקבר - חוזרים ומונים משייסתם הגולל השני) - **בשנתנו דעתן לפנותו –** רק כשהיה בדעתם מתחילה כשקברוהו בקבר הראשון לפנות את המת מקבר לקבר**; אבל אם לא נתן דעתו** (לא נתנו דעתן) **לפנותו –** אם לא היה בדעתם מתחילה כשקברוהו בקבר הראשון לפנות את המת מקבר לקבר, שקברוהו בקבר הראשון על מנת שתהיה קבורתו שם, ואחר כך נמלכו לפנותו ופינוהו, **- משייסתם הגולל הראשון –** האבלים מונים ימי אבלות משעה שנקבר המת בקבר הראשון, ואין חוזרים ומונים משעה שנקבר המת בקבר השני. נמצא שאין חוזרים ומונים משייסתם הגולל השני אלא אם כן נתנו דעתם לפנותו וגם פינוהו בתוך שבעה; אבל אם לא נתנו דעתם לפנותו אף על פי שפינוהו בתוך שבעה, או שנתנו דעתם לפנותו ולא פינוהו בתוך שבעה - אין חוזרים ומונים משייסתם הגולל השני**.**
 
-ואומרים:**** ההלכה שאמרו, שאם לא נתנו דעתם לפנותו - מונים משייסתם הגולל הראשון, היא **כהדא:** – כזאת (כמו העובדה הזאת): **גמלייל** (גמליאל) **דיקונתיה** – של קונתיה (נקרא על שם עירו קונתיה, אולי קנת בעבר הירדן המזרחי. לפי סברה אחת, קונתיה הוא תואר לאדם ממשפחת הנשיאים), **קברוניה בורסאיי** (אולי צריך לומר: **ביסראיי**. ואולי צריך לומר כמו בראבי"ה ובאו"ז: **כורסאיי**) **גבון** – קברו אותו אנשי ביסרא (הצורה היוונית של בית שערים) / אנשי כורסי (בחוף המזרחי של הכינרת) אצלם (כיון שנפטר שם)**. בתר תלתא יומין אימלכון מחזרא יתיה** – אחר שלושה ימים נמלכו להחזיר אותו (לפנות אותו ולקבור אותו במקומו, ופינוהו)**. אתון ושאלון לרבי סימון** – באו (האבלים) ושאלו את רבי סימון**. אמר לון** – אמר להם **רבי סימון בשם רבי יהושע בן לוי: מכיון שלא נתתם דעתכם לפנותו** – מכיון שלא היה בדעתכם מתחילה לפנות את המת מקבר לקבר**, משייסתם הגולל הראשון –** אתם מונים ימי אבלות משעה שנקבר המת בקבר הראשון, ואין חוזרים ומונים משעה שנקבר המת בקבר השני**.**
+ואומרים: ההלכה שאמרו, שאם לא נתנו דעתם לפנותו - מונים משייסתם הגולל הראשון, היא **כהדא:** – כזאת (כמו העובדה הזאת): **גמלייל** (גמליאל) **דיקונתיה** – של קונתיה (נקרא על שם עירו קונתיה, אולי קנת בעבר הירדן המזרחי. לפי סברה אחת, קונתיה הוא תואר לאדם ממשפחת הנשיאים), **קברוניה בורסאיי** (אולי צריך לומר: **ביסראיי**. ואולי צריך לומר כמו בראבי"ה ובאו"ז: **כורסאיי**) **גבון** – קברו אותו אנשי ביסרא (הצורה היוונית של בית שערים) / אנשי כורסי (בחוף המזרחי של הכינרת) אצלם (כיון שנפטר שם)**. בתר תלתא יומין אימלכון מחזרא יתיה** – אחר שלושה ימים נמלכו להחזיר אותו (לפנות אותו ולקבור אותו במקומו, ופינוהו)**. אתון ושאלון לרבי סימון** – באו (האבלים) ושאלו את רבי סימון**. אמר לון** – אמר להם **רבי סימון בשם רבי יהושע בן לוי: מכיון שלא נתתם דעתכם לפנותו** – מכיון שלא היה בדעתכם מתחילה לפנות את המת מקבר לקבר**, משייסתם הגולל הראשון –** אתם מונים ימי אבלות משעה שנקבר המת בקבר הראשון, ואין חוזרים ומונים משעה שנקבר המת בקבר השני**.**
 
 ומספרים: **יישוע אחוי דדוריי** – אחיו של דוריי, **הוה ליה עובדא –** היה לו מעשה (אירע לו מקרה מוות, ופינו את המת מקבר לקבר)**. אתא שאל לרבי אבהו** – בא ושאל את רבי אבהו (אמורא ארץ ישראלי בדור השלישי)**. אמר ליה:** – אמר לו (רבי אבהו ליישוע): **משיסתם הגולל השני –** חזור ומנה ימי אבלות משעה שנקבר המת בקבר השני**. אמר ליה** – אמר לו (לרבי אבהו) **רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי)**: עמך הייתי, ושאלתינה לרבי אבודמא דמן חיפה** – ושאלתי אותה (את ההלכה הזאת) את רבי אבודמא שמן חיפה (אמורא ארץ ישראלי בדור השני-השלישי)**, אמר** (רבי אבודמא)**: משייסתם הגולל הראשון** – ולכן היה לך לומר ליישוע כמו ששמעת מפי רבי אבודמא**. אמר ליה:** – אמר לו (רבי אבהו לרבי יעקב בר אחא): **אנא לא שמעית** – אני לא שמעתי (שאמר רבי אבודמא כך)**. אִין שמעת** (בכתב יד אשכנזי: שמעת את)**, פוק והורי** – אם שמעת אתה, צא והורה (פסוק הלכה כפי ששמעת)**.**
 • • •
@@ -22452,7 +22452,7 @@ footnotes:
 
 שואלים: **מניין לאבל מן התורה שבעה?** – מהו המקור בתורה שלמדים ממנו שחובת אבלות על מיתת קרובו של אדם היא שבעה ימים?
 
-ומשיבים (תשובה אחת): נאמר (במיתת יעקב): **"וַיַּעַשׂ לְאָבִיו אֵבֶל שִׁבְעַת יָמִים"** (בראשית נ,י)**** – למדים מיוסף שעשה כך ליעקב אביו**.**
+ומשיבים (תשובה אחת): נאמר (במיתת יעקב): **"וַיַּעַשׂ לְאָבִיו אֵבֶל שִׁבְעַת יָמִים"** (בראשית נ,י) – למדים מיוסף שעשה כך ליעקב אביו**.**
 
 ותמהים (על תשובה זו): **ולמידין דבר קודם למתן תורה?** – וכי אפשר ללמוד הלכה מהמסופר בתורה שעשו קודם מתן תורה? אין משיבים על תמיהה זו.
 
@@ -22474,7 +22474,7 @@ footnotes:
 מצינו בהרבה מקומות שלמדו דינים מקודם מתן תורה. נאמרו חילוקים שונים בדבר, ומהם: דבר שיש בו טעם וסברה למדים גם מקודם מתן תורה, ודווקא מצוה בלי טעם אלא גזירת הכתוב הוא שאין למדים מקודם מתן תורה; או: במקום שאין סברה לחלק למדים גם מקודם מתן תורה, ודווקא במקום שיש לחלק ולומר שהם עשו לצורך ידוע - כגון באבלות על יעקב שהשעה היתה צריכה לכבודו של יעקב - אין למדים משם.
 
 
-ומשיבים (תשובה שנייה לשאלה: מניין לאבל מן התורה שבעה?): **רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי)**** אמר **בשם רבי זעורא** (רבי זירא, מגדולי האמוראים בדור השלישי)**** שהוא **שמע לה מן הדא:** – למד אותה (את ההלכה שחובת האבלות היא שבעה ימים) מזאת (מהפסוק הזה שנאמר בימי המילואים במשכן): **"וּפֶתַח אֹהֶל מוֹעֵד תֵּשְׁבוּ יוֹמָם וָלַיְלָה שִׁבְעַת יָמִים וּשְׁמַרְתֶּם אֶת מִשְׁמֶרֶת (משכן** (מילה זו אינה בפסוק)**) י'י"** (ויקרא ח,לה)**** – משה ציוה את אהרן ואת בניו שישהו בחצר המשכן בשבעת ימי המילואים וישמרו את משמרת ה'; ודורשים שכוונת הכתוב "ושמרתם את משמרת ה'" היא, שאהרן ובניו נצטוו לשמור כמספר הימים ששמר ה', **- כשם ששימר הקב"ה על עולמו שבעה** – כמו ששמר הקב"ה שבעה ימי אבלות על עולמו לפני שבא המבול והשמיד את העולם**, כך אתם שמרו על אחיכם שבעה** – כך נצטוו אהרן ובניו לשמור שבעה ימי אבלות על אחיהם נדב ואביהוא לפני שמתו ביום השמיני למילואים (ואף נדב ואביהוא היו בכלל זה והתאבלו על עצמם לפני שמתו)**. - ומניין ששימר הקב"ה על עולמו שבעה? -** שנאמר (בסיפור המבול): **"וַיְהִי לְשִׁבְעַת הַיָּמִים וּמֵי הַמַּבּוּל הָיוּ עַל הָאָרֶץ"** (בראשית ז,י)**** – המבול היה לאחר גמר שבעת הימים; ולפי מה שדורשים כאן, אלו שבעת הימים שבהם שמר הקב"ה אבלות על עולמו לפני שבא המבול והשמיד את העולם**. - ומתאבלין קודם שימות המת?** – וכי מתאבלים על המת לפני שמת?! ואיך התאבל הקב"ה על עולמו לפני שהיה המבול? **- אלא בשר ודם** (אדם) **שאינו יודע מה עתיד להיות - אינו מתאבל עד שימות המת, אבל הקב"ה שהוא יודע מה עתיד להיות - שימר על עולמו תחילה** – לפני שהיה המבול**.**
+ומשיבים (תשובה שנייה לשאלה: מניין לאבל מן התורה שבעה?): **רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי) אמר **בשם רבי זעורא** (רבי זירא, מגדולי האמוראים בדור השלישי) שהוא **שמע לה מן הדא:** – למד אותה (את ההלכה שחובת האבלות היא שבעה ימים) מזאת (מהפסוק הזה שנאמר בימי המילואים במשכן): **"וּפֶתַח אֹהֶל מוֹעֵד תֵּשְׁבוּ יוֹמָם וָלַיְלָה שִׁבְעַת יָמִים וּשְׁמַרְתֶּם אֶת מִשְׁמֶרֶת (משכן** (מילה זו אינה בפסוק)**) י'י"** (ויקרא ח,לה) – משה ציוה את אהרן ואת בניו שישהו בחצר המשכן בשבעת ימי המילואים וישמרו את משמרת ה'; ודורשים שכוונת הכתוב "ושמרתם את משמרת ה'" היא, שאהרן ובניו נצטוו לשמור כמספר הימים ששמר ה', **- כשם ששימר הקב"ה על עולמו שבעה** – כמו ששמר הקב"ה שבעה ימי אבלות על עולמו לפני שבא המבול והשמיד את העולם**, כך אתם שמרו על אחיכם שבעה** – כך נצטוו אהרן ובניו לשמור שבעה ימי אבלות על אחיהם נדב ואביהוא לפני שמתו ביום השמיני למילואים (ואף נדב ואביהוא היו בכלל זה והתאבלו על עצמם לפני שמתו)**. - ומניין ששימר הקב"ה על עולמו שבעה? -** שנאמר (בסיפור המבול): **"וַיְהִי לְשִׁבְעַת הַיָּמִים וּמֵי הַמַּבּוּל הָיוּ עַל הָאָרֶץ"** (בראשית ז,י) – המבול היה לאחר גמר שבעת הימים; ולפי מה שדורשים כאן, אלו שבעת הימים שבהם שמר הקב"ה אבלות על עולמו לפני שבא המבול והשמיד את העולם**. - ומתאבלין קודם שימות המת?** – וכי מתאבלים על המת לפני שמת?! ואיך התאבל הקב"ה על עולמו לפני שהיה המבול? **- אלא בשר ודם** (אדם) **שאינו יודע מה עתיד להיות - אינו מתאבל עד שימות המת, אבל הקב"ה שהוא יודע מה עתיד להיות - שימר על עולמו תחילה** – לפני שהיה המבול**.**
 
 במקבילה ב**בראשית רבה** ק,ז וב**בראשית רבה** (תיאודור-אלבק) כי"ו פרשה קא נאמר: ...רבי הושעיא מייתי לה מהכא: "ופתח אוהל מועד תשבו יומם ולילה שבעת ימים ושמרתם את משמרת י"י" (ויקרא ח,לה) - מה הקב"ה שימר לעולמו שבעה ימים, אף אתם שמרו לאחיכם שבעה ימים, דאמר רבי יהושע בן לוי: שבעה ימים נתאבל הקב"ה על עולמו.
 וב**בראשית רבה** לב,ז נאמר: "ויהי לשבעת הימים" - אמר רבי יהושע בן לוי: שבעה ימים נתאבל הקב"ה על עולמו קודם שיביא המבול. מה טעם? - "ויתעצב" (בראשית ו,ו).
@@ -22488,14 +22488,14 @@ footnotes:
 וב**בראשית רבה** לב,ז וב**מדרש תהילים** כו,ז נאמר: "ויהי לשבעת הימים ומי המבול היו על הארץ" (בראשית ז,י) - אמר רבי הושעיא: מלמד שתלה (עיכב את העונש) להם הקב"ה שבעת ימי אבלו של מתושלח הצדיק (שמת באותו זמן) כדי שיעשו תשובה, ולא עשו.
 
 
-ומשיבים (תשובה רביעית לשאלה: מניין לאבל מן התורה שבעה?): **אמר רבי הושעיה** (מגדולי אמוראי ארץ ישראל בדור הראשון)**:** נאמר (אחרי מיתת נדב ואביהוא בני אהרן): **"**וּמִפֶּתַח אֹהֶל מוֹעֵד לֹא תֵצְאוּ פֶּן תָּמֻתוּ **כִּי שֶׁמֶן מִשְׁחַת י'י עֲלֵיכֶם"** (ויקרא י,ז)**** – משה אמר לאהרן ולבניו שלא יצאו מחצר המשכן בימי אבלם; ודורשים שכוונת הכתוב "כי שמן משחת ה' עליכם" היא, שאהרן ובניו נצטוו שלא לצאת כמספר הימים שנמשחו בשמן המשחה, **- כשם שנתרויתם** (שנתרביתם) **בשמן המשחה כל שבעה** – כמו שבימי המילואים נמשחו אהרן ובניו בשמן המשחה שבעה ימים**, כך אתם שמרו על אחיכם כל שבעה** – כך נצטוו אהרן ובניו לשמור שבעה ימי אבלות על אחיהם נדב ואביהוא לאחר שמתו ביום השמיני למילואים**.**
+ומשיבים (תשובה רביעית לשאלה: מניין לאבל מן התורה שבעה?): **אמר רבי הושעיה** (מגדולי אמוראי ארץ ישראל בדור הראשון)**:** נאמר (אחרי מיתת נדב ואביהוא בני אהרן): **"**וּמִפֶּתַח אֹהֶל מוֹעֵד לֹא תֵצְאוּ פֶּן תָּמֻתוּ **כִּי שֶׁמֶן מִשְׁחַת י'י עֲלֵיכֶם"** (ויקרא י,ז) – משה אמר לאהרן ולבניו שלא יצאו מחצר המשכן בימי אבלם; ודורשים שכוונת הכתוב "כי שמן משחת ה' עליכם" היא, שאהרן ובניו נצטוו שלא לצאת כמספר הימים שנמשחו בשמן המשחה, **- כשם שנתרויתם** (שנתרביתם) **בשמן המשחה כל שבעה** – כמו שבימי המילואים נמשחו אהרן ובניו בשמן המשחה שבעה ימים**, כך אתם שמרו על אחיכם כל שבעה** – כך נצטוו אהרן ובניו לשמור שבעה ימי אבלות על אחיהם נדב ואביהוא לאחר שמתו ביום השמיני למילואים**.**
 
 במקבילה ב**בראשית רבה** ק,ז וב**בראשית רבה** (תיאודור-אלבק) כי"ו פרשה קא נאמר: ...ריש לקיש בשם בר קפרא מייתי לה מהכא: "ומפתח אוהל מועד לא תצאו" וגו' (ויקרא י,ז) - מה אתם נמשחתם בשמן המשחה שבעה ימים, אף אתם שמרו לאחיכם שבעה ימים.
 
 
-ומשיבים (תשובה חמישית לשאלה: מניין לאבל מן התורה שבעה?): **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי)**** אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**:** נאמר (בעונשה של מרים שהיתה מצורעת): **"אַל נָא תְהִי כַּמֵּת"** (במדבר יב,יב)**** – אהרן פנה אל משה שיתפלל על מרים, שנאכל גופה על ידי הצרעת, והיא משולה למת; ומכאן שהמצורע נחשב כמת**, "תִּסָּגֵר** שִׁבְעַת יָמִים מִחוּץ לַמַּחֲנֶה**"** (במדבר יב,יד)**** – ה' אמר למשה, שבגלל צרעתה מרים תיסגר שבעת ימים ותהיה מבודדת מחוץ למחנה; הרי שהשווה הכתוב מצורע ומת, ודורשים: **- מה ימי המת שבעה, אף ימי הסגר שבעה** (צריך לומר כמו במקבילה בבראשית רבה: **מה ימי הסגר שבעה, אף ימי המת שבעה**, וכן הוא בקונטרס אחרון לר"ש הדרשן וברבנו יחיאל)**** – כמו שהימים שהכוהן מסגיר את המצורע הם שבעה (ככתוב כאן, וכן מפורש בפרשת צרעת האדם - ויקרא יג), כך גם הימים שמתאבלים על המת הם שבעה**.**
+ומשיבים (תשובה חמישית לשאלה: מניין לאבל מן התורה שבעה?): **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**:** נאמר (בעונשה של מרים שהיתה מצורעת): **"אַל נָא תְהִי כַּמֵּת"** (במדבר יב,יב) – אהרן פנה אל משה שיתפלל על מרים, שנאכל גופה על ידי הצרעת, והיא משולה למת; ומכאן שהמצורע נחשב כמת**, "תִּסָּגֵר** שִׁבְעַת יָמִים מִחוּץ לַמַּחֲנֶה**"** (במדבר יב,יד) – ה' אמר למשה, שבגלל צרעתה מרים תיסגר שבעת ימים ותהיה מבודדת מחוץ למחנה; הרי שהשווה הכתוב מצורע ומת, ודורשים: **- מה ימי המת שבעה, אף ימי הסגר שבעה** (צריך לומר כמו במקבילה בבראשית רבה: **מה ימי הסגר שבעה, אף ימי המת שבעה**, וכן הוא בקונטרס אחרון לר"ש הדרשן וברבנו יחיאל) – כמו שהימים שהכוהן מסגיר את המצורע הם שבעה (ככתוב כאן, וכן מפורש בפרשת צרעת האדם - ויקרא יג), כך גם הימים שמתאבלים על המת הם שבעה**.**
 
-ומספרים: **חד ברבי** (=בי רבי) **אמר הדא דרבי יוחנן קומי דרבי שמעון בן לקיש** – אחד מבני הישיבה אמר את זאת (המימרה) של רבי יוחנן לפני רבי שמעון בן לקיש (מגדולי אמוראי ארץ ישראל בדור השני)**, ולא קביל עלוי** – ולא קיבל עליו (לא הסכים רבי שמעון בן לקיש)**.** ולמה לא קיבל? - **אמר** (רבי שמעון בן לקיש)**: הכא עבד לה להסגר** (צריך לומר כמו במקבילה בבראשית רבה: **תמן הוא עבד לה הסגר**) – שם (במקום אחר, לעיל) הוא (רבי יוחנן) עושה אותה (את הצרעת של מרים) הסגר (צרעת של הסגר, שבדרשתו לעיל מהכתוב במרים הוא משווה מצורע מוסגר ומת)**, והכא הוא עבד להחלט** (צריך לומר כמו במקבילה בבראשית רבה: **והכא הוא עבד לה החלט**) – וכאן (להלן) הוא (רבי יוחנן) עושה אותה (את הצרעת של מרים) החלט (צרעת של החלט, שבדרשתו להלן מהכתוב במרים הוא משווה מצורע מוחלט ומת, ואם כן, מוחלפת שיטתו של רבי יוחנן, שדבריו סותרים זה את זה)**; דאמר** – שאמר **רבי יוחנן בשם רבי יניי** (מגדולי אמוראי ארץ ישראל בדור הראשון)**: "אל נא תהי כמת"** (במדבר יב,יב)**** – הרי שהשווה הכתוב מצורע ומת, ודורשים: **- מה ימי המת אינן עולין** – נזיר שנטמא למת בתוך ימי נזירותו - הימים שבהם היה טמא אינם עולים לנזיר למנין ימי הנזירות (במדבר ו,ט-יב)**, אף ימי החלט אינן עולין** – נזיר שנצטרע בתוך ימי נזירותו והכוהן החליט אותו לטומאה - הימים שבהם היה מוחלט לטומאה אינם עולים לנזיר למנין ימי הנזירות**.**
+ומספרים: **חד ברבי** (=בי רבי) **אמר הדא דרבי יוחנן קומי דרבי שמעון בן לקיש** – אחד מבני הישיבה אמר את זאת (המימרה) של רבי יוחנן לפני רבי שמעון בן לקיש (מגדולי אמוראי ארץ ישראל בדור השני)**, ולא קביל עלוי** – ולא קיבל עליו (לא הסכים רבי שמעון בן לקיש)**.** ולמה לא קיבל? - **אמר** (רבי שמעון בן לקיש)**: הכא עבד לה להסגר** (צריך לומר כמו במקבילה בבראשית רבה: **תמן הוא עבד לה הסגר**) – שם (במקום אחר, לעיל) הוא (רבי יוחנן) עושה אותה (את הצרעת של מרים) הסגר (צרעת של הסגר, שבדרשתו לעיל מהכתוב במרים הוא משווה מצורע מוסגר ומת)**, והכא הוא עבד להחלט** (צריך לומר כמו במקבילה בבראשית רבה: **והכא הוא עבד לה החלט**) – וכאן (להלן) הוא (רבי יוחנן) עושה אותה (את הצרעת של מרים) החלט (צרעת של החלט, שבדרשתו להלן מהכתוב במרים הוא משווה מצורע מוחלט ומת, ואם כן, מוחלפת שיטתו של רבי יוחנן, שדבריו סותרים זה את זה)**; דאמר** – שאמר **רבי יוחנן בשם רבי יניי** (מגדולי אמוראי ארץ ישראל בדור הראשון)**: "אל נא תהי כמת"** (במדבר יב,יב) – הרי שהשווה הכתוב מצורע ומת, ודורשים: **- מה ימי המת אינן עולין** – נזיר שנטמא למת בתוך ימי נזירותו - הימים שבהם היה טמא אינם עולים לנזיר למנין ימי הנזירות (במדבר ו,ט-יב)**, אף ימי החלט אינן עולין** – נזיר שנצטרע בתוך ימי נזירותו והכוהן החליט אותו לטומאה - הימים שבהם היה מוחלט לטומאה אינם עולים לנזיר למנין ימי הנזירות**.**
 
 לקטע הזה מקבילה בירושלמי נזיר ז,ג, אלא ששם סדר המימרות מהופך לפי הענין.
 
@@ -22511,7 +22511,7 @@ footnotes:
 בבבלי יבמות קג,ב אמרו, שמצורע מוחלט הושווה למת, אבל מצורע מוסגר לא הושווה למת (וראה רש"י שם).
 
 
-**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) אמר בשם**** (**ו**)**רבי חייה** (בר אבא, אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי שמעון בן לקיש;** וכן **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר בשם **רבי יוסי בן חנינה** (אמורא ארץ ישראלי בדור השני-השלישי) שאמר **בשם רבי שמעון בן לקיש:** נאמר (במות משה): **"**וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבֹת מוֹאָב שְׁלֹשִׁים יוֹם **וַיִּתְּמוּ יְמֵי בְכִי אֵבֶל מֹשֶׁה"** (דברים לד,ח)**** – נשלמו ימי אבלו של משה**.** ודורשים את ייתור המילים: **"ימי" - שבעה** – הם שבעת ימי האבל על מת**, "בכי" - שנים** – הם שני ימי האבל הראשונים, שהם עיקר האבלות ובהם בוכים על המת**, "אבל" - שלשים** – הם שלושים ימי האבל על מת**. ואית דמחלפין:** – ויש שמחליפים (הופכים את הדברים, ודורשים את המילים כסדרם של הימים): **"ימי" - שנים** – שאין "ימי" פחות משניים**, "בכי" - שבעה, "אבל" - שלשים.**
+**רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) אמר בשם (**ו**)**רבי חייה** (בר אבא, אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי שמעון בן לקיש;** וכן **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר בשם **רבי יוסי בן חנינה** (אמורא ארץ ישראלי בדור השני-השלישי) שאמר **בשם רבי שמעון בן לקיש:** נאמר (במות משה): **"**וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבֹת מוֹאָב שְׁלֹשִׁים יוֹם **וַיִּתְּמוּ יְמֵי בְכִי אֵבֶל מֹשֶׁה"** (דברים לד,ח) – נשלמו ימי אבלו של משה**.** ודורשים את ייתור המילים: **"ימי" - שבעה** – הם שבעת ימי האבל על מת**, "בכי" - שנים** – הם שני ימי האבל הראשונים, שהם עיקר האבלות ובהם בוכים על המת**, "אבל" - שלשים** – הם שלושים ימי האבל על מת**. ואית דמחלפין:** – ויש שמחליפים (הופכים את הדברים, ודורשים את המילים כסדרם של הימים): **"ימי" - שנים** – שאין "ימי" פחות משניים**, "בכי" - שבעה, "אבל" - שלשים.**
 
 לפי הירושלמי לעיל, שלוש גזירות הן הנוהגות בשלושים ימי האבלות: גזירות שניים, גזירות שבעה וגזירות שלושים. גזירות אלו מחלקות את שלושים ימי האבלות לשלושה זמנים: שני הימים הראשונים, שבהם נוהגים גזירות שניים, גזירות שבעה וגזירות שלושים; היום השלישי עד היום השביעי, שבהם נוהגים גזירות שבעה וגזירות שלושים; והיום השמיני עד היום השלושים, שבהם נוהגים גזירות שלושים. הדרשה שדרשו כאן היא אסמכתא בעלמא לשלושה זמני אבלות אלה.
 
@@ -22529,9 +22529,9 @@ footnotes:
 דעת הבבלי היא כדעת בר קפרא בירושלמי לעיל, שתוקפו של אבל שלושה ימים. אבל דעת הירושלמי שתוקפו של אבל שני ימים, ולכן, לפי הירושלמי, יש איסורים הנוהגים בשני הימים הראשונים של האבלות בלבד (גזירות שניים).
 
 
-ומשיבים (תשובה שישית לשאלה: מניין לאבל מן התורה שבעה?): **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) אמר בשם **רבי חייה** (בר אבא) שאמר **בשם רבי שמעון בן לקיש;** וכן **רבי יונה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) אמר בשם**** (**ו**)**רבי חייה** (בר אבא) שאמר בשם**** (**ו**)**רבי שמעון בן לקיש** שאמר **בשם רבי יודן נשייא** (רבי יהודה נשיאה, בדור הראשון לאמוראי ארץ ישראל)**:** נאמר (בנבואת הפורענות): **"וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל"** (עמוס ח,י)**** – לא תשמחו בחגים אלא תתאבלו על מתיכם; הרי שהשווה הכתוב חג ואבל, ודורשים: **- מה ימי החג שבעה, אף ימי האבל שבעה** – כמו שחג הפסח הוא שבעה ימים, כך גם האבל על המת הוא שבעה ימים**.**
+ומשיבים (תשובה שישית לשאלה: מניין לאבל מן התורה שבעה?): **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) אמר בשם **רבי חייה** (בר אבא) שאמר **בשם רבי שמעון בן לקיש;** וכן **רבי יונה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) אמר בשם (**ו**)**רבי חייה** (בר אבא) שאמר בשם (**ו**)**רבי שמעון בן לקיש** שאמר **בשם רבי יודן נשייא** (רבי יהודה נשיאה, בדור הראשון לאמוראי ארץ ישראל)**:** נאמר (בנבואת הפורענות): **"וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל"** (עמוס ח,י) – לא תשמחו בחגים אלא תתאבלו על מתיכם; הרי שהשווה הכתוב חג ואבל, ודורשים: **- מה ימי החג שבעה, אף ימי האבל שבעה** – כמו שחג הפסח הוא שבעה ימים, כך גם האבל על המת הוא שבעה ימים**.**
 
-**אמר רבי אמי לרבי חייה בר בא: או מה ימי החג שמונה, אף ימי האבל שמונה!** – אולי כמו שחג הסוכות הוא שמונה ימים, כך גם האבל על המת הוא שמונה ימים! ולכן אין ללמוד מכאן שאבלות היא שבעה ימים! **- אמר ליה:** – אמר לו (השיב רבי חייה בר בא לרבי אמי): **שמיני רגל בפני עצמו הוא** – חג הסוכות הוא שבעה ימים ולא שמונה, מפני שהיום השמיני של חג הסוכות (יום טוב האחרון של חג) הוא חג בפני עצמו, שהוא חלוק מהימים שלפניו לכמה דינים, ואם כן, אין חג יותר משבעה ימים, ולכן יש ללמוד מכאן שאבלות היא שבעה ימים**. -** אמר רבי אמי לרבי חייה בר בא: **או מה העצרת יום אחד, אף האבל יום אחד!** – אולי כמו שחג השבועות הוא יום אחד, כך גם האבל על המת הוא יום אחד בלבד! ולכן אין ללמוד מכאן שאבלות היא שבעה ימים! **- אמר ליה:** – אמר לו (השיב רבי חייה בר בא לרבי אמי): **מיכן** (מכאן)**** – מהכתוב הזה למדים, **לשמועה רחוקה** – כיון שהשווה הכתוב חג ואבל, יש ללמוד מכאן הן אבלות של שמועה קרובה, שהיא שבעה ימים כמו חג הפסח וחג הסוכות, והן אבלות של שמועה רחוקה, שהיא יום אחד בלבד כמו חג השבועות**.**
+**אמר רבי אמי לרבי חייה בר בא: או מה ימי החג שמונה, אף ימי האבל שמונה!** – אולי כמו שחג הסוכות הוא שמונה ימים, כך גם האבל על המת הוא שמונה ימים! ולכן אין ללמוד מכאן שאבלות היא שבעה ימים! **- אמר ליה:** – אמר לו (השיב רבי חייה בר בא לרבי אמי): **שמיני רגל בפני עצמו הוא** – חג הסוכות הוא שבעה ימים ולא שמונה, מפני שהיום השמיני של חג הסוכות (יום טוב האחרון של חג) הוא חג בפני עצמו, שהוא חלוק מהימים שלפניו לכמה דינים, ואם כן, אין חג יותר משבעה ימים, ולכן יש ללמוד מכאן שאבלות היא שבעה ימים**. -** אמר רבי אמי לרבי חייה בר בא: **או מה העצרת יום אחד, אף האבל יום אחד!** – אולי כמו שחג השבועות הוא יום אחד, כך גם האבל על המת הוא יום אחד בלבד! ולכן אין ללמוד מכאן שאבלות היא שבעה ימים! **- אמר ליה:** – אמר לו (השיב רבי חייה בר בא לרבי אמי): **מיכן** (מכאן) – מהכתוב הזה למדים, **לשמועה רחוקה** – כיון שהשווה הכתוב חג ואבל, יש ללמוד מכאן הן אבלות של שמועה קרובה, שהיא שבעה ימים כמו חג הפסח וחג הסוכות, והן אבלות של שמועה רחוקה, שהיא יום אחד בלבד כמו חג השבועות**.**
 
 ואומרים: **ותני כן: –** ושנוי (שנו ברייתא) כך (כמו שאמר רבי חייא בר בא, שאבלות של שמועה רחוקה היא יום אחד בלבד): **שמועה קרובה יש לה שבעה ושלושים –** כשהשמועה על מות המת היא קרובה, ששמע אדם שמת קרובו זמן מועט קודם לכן, מונה עליו שבעה ושלושים ימים של אבלות מיום השמועה**, ורחוקה אין לה שבעה ושלשים –** אבל כשהשמועה על מות המת היא רחוקה, ששמע אדם שמת קרובו זמן רב קודם לכן, אין מונה עליו שבעה ושלושים ימים של אבלות, אלא נוהג אבלות יום אחד בלבד ביום השמועה**.**
 
@@ -22580,7 +22580,7 @@ footnotes:
 הכינוי 'חברייא', המופיע תכופות בירושלמי, מתייחס לקבוצת תלמידי חכמים באחת מישיבותיה של ארץ ישראל, בייחוד בטבריה, בתקופת האמוראים, שעדיין לא הגיעו להוראה.
 
 
-**רבי אידי דקיסרין** (אמורא ארץ ישראלי בדור השלישי)**** אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: באת לו שמועה קרובה בשבת –** אם באה לאדם בשבת השמועה שמת לו מת, והשבת היתה יום השלושים למיתת המת (אם שמע ביום שלושים עצמו, הרי היא שמועה קרובה), ולאחר השבת עברו שלושים יום למיתת המת, **- קורע למחר ומתאבל –** לאחר השבת הוא קורע את הבגד על המת ומונה שבעה ימים של אבלות, מכיון שהגיעה השמועה בתוך שלושים יום למיתת המת**.**
+**רבי אידי דקיסרין** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: באת לו שמועה קרובה בשבת –** אם באה לאדם בשבת השמועה שמת לו מת, והשבת היתה יום השלושים למיתת המת (אם שמע ביום שלושים עצמו, הרי היא שמועה קרובה), ולאחר השבת עברו שלושים יום למיתת המת, **- קורע למחר ומתאבל –** לאחר השבת הוא קורע את הבגד על המת ומונה שבעה ימים של אבלות, מכיון שהגיעה השמועה בתוך שלושים יום למיתת המת**.**
 
 **אמר רבי חנניה** (רבי חנינא דציפורין, אמורא ארץ ישראלי בדור החמישי)**: אינו מתאבל –** לאחר השבת הוא קורע את הבגד על המת, אבל אינו מונה שבעה ימים של אבלות, אלא נוהג אבלות יום אחד בלבד, מכיון שהשמועה שמת לו מת באה לו בשבת, כשאינו יכול לנהוג אבלות, שאין אבלות בשבת, ודינו כדין מי שבאה לו השמועה לאחר שלושים יום למיתת המת, שזו היא שמועה רחוקה. רבי חנניה חלוק על רבי יוחנן**.**
 
@@ -22603,7 +22603,7 @@ footnotes:
 • • •
 **רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: אפילו טפילה לטפילה –** אף אם מת הבן של הבן, **- אסור בתגלחת –** אבי אביו אסור לגלח את שערו כל שלושים יום (הבן הוא טפילה לאביו, ובן הבן הוא טפילה לטפילה ביחס לאבי אביו)**.**
 
-ואומרים: ההלכה הזאת שאמר רבי יוחנן היא **כהדא:** – כזאת (כמו העובדה הזאת): **רבי מנא הוה בקיסרין** – היה בקיסריה**. שמע דדמך בר בריה ואזל וספד** (צריך לומר: וספ**ר**)**** – שמע שמת בן בנו, והלך (רבי מנא) וסיפר (גזז את שערו)**. אמרון ליה:** – אמרו לו (תלמידיו לרבי מנא): **לא כן אלפן רבי:** – וכי לא כך לימד אותנו רבי (נקטו לשון כבוד כלפי רבי מנא רבם, והכוונה: וכי לא כך לימדת אותנו): **אפילו טפילה בטפילה - אסור בתגלחת?** – ומדוע הלכת וסיפרת כששמעת שמת בן בנך? **- אמר לון:** – אמר להם (רבי מנא לתלמידיו): **באינון דהוון גביה** – (ההלכה הזאת שאמר רבי יוחנן מדברת רק) באלה שהיו אצלו (אצל המת כשמת)**; אנן לא הוינן גביה** – אנו לא היינו אצלו (אצל המת כשמת, ולכן הייתי מותר לספר את שערי)**.**
+ואומרים: ההלכה הזאת שאמר רבי יוחנן היא **כהדא:** – כזאת (כמו העובדה הזאת): **רבי מנא הוה בקיסרין** – היה בקיסריה**. שמע דדמך בר בריה ואזל וספד** (צריך לומר: וספ**ר**) – שמע שמת בן בנו, והלך (רבי מנא) וסיפר (גזז את שערו)**. אמרון ליה:** – אמרו לו (תלמידיו לרבי מנא): **לא כן אלפן רבי:** – וכי לא כך לימד אותנו רבי (נקטו לשון כבוד כלפי רבי מנא רבם, והכוונה: וכי לא כך לימדת אותנו): **אפילו טפילה בטפילה - אסור בתגלחת?** – ומדוע הלכת וסיפרת כששמעת שמת בן בנך? **- אמר לון:** – אמר להם (רבי מנא לתלמידיו): **באינון דהוון גביה** – (ההלכה הזאת שאמר רבי יוחנן מדברת רק) באלה שהיו אצלו (אצל המת כשמת)**; אנן לא הוינן גביה** – אנו לא היינו אצלו (אצל המת כשמת, ולכן הייתי מותר לספר את שערי)**.**
 
 "לא כן אלפן רבי" הוא סגנון שגור בפי התלמידים בפנייה אל רבותיהם.
 בירושלמי להלן ג,ז אמר רבי מנא לשון דומה בענין ההלכה שמותר להספיד בחול המועד חכם שמת: "באינון דהוון גביה; אנן לא הוינן גביה".
@@ -22630,17 +22630,17 @@ footnotes:
 **כִּי כֹה אָמַר ה': אַל תָּבוֹא בֵּית מַרְזֵחַ, וְאַל תֵּלֵךְ לִסְפּוֹד** (מתים)**, וְאַל תָּנֹד לָהֶם** (בראשך לנחמם, אל תלך לנחם אבלים)...
 
 
-**דאמר** (צריך לומר: **אמר** או: **ואמר**) **רבי אבהו:** ה' אמר ליחזקאל הנביא: **"הֵאָנֵק דֹּם"** (יחזקאל כד,יז)**** – היאנח דומם, בשקט, שלא ישמעוך, אל תרים קולך כדרך האבלים, **- מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהוא** (האבל) **צריך לצווח** – לזעוק בקול על המת**;**
+**דאמר** (צריך לומר: **אמר** או: **ואמר**) **רבי אבהו:** ה' אמר ליחזקאל הנביא: **"הֵאָנֵק דֹּם"** (יחזקאל כד,יז) – היאנח דומם, בשקט, שלא ישמעוך, אל תרים קולך כדרך האבלים, **- מיכן** (מכאן) – מהכתוב הזה למדים, **שהוא** (האבל) **צריך לצווח** – לזעוק בקול על המת**;**
 
-**"מֵתִים אֵבֶל לֹא תַעֲשֶׂה"** (שם)**** – אבל של מתים (מנהגי אבל שעושים על מתים) לא תעשה, **- מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהוא** (האבל) **צריך להתאבל** – על המת**;**
+**"מֵתִים אֵבֶל לֹא תַעֲשֶׂה"** (שם) – אבל של מתים (מנהגי אבל שעושים על מתים) לא תעשה, **- מיכן** (מכאן) – מהכתוב הזה למדים, **שהוא** (האבל) **צריך להתאבל** – על המת**;**
 
-**"פְּאֵרְךָ חֲבוֹשׁ עָלֶיךָ"** (שם)**** – כובעך תחבוש (לפי פשטות הכתוב, פאר היא מצנפת. בימיהם היה מנהג האבל להסיר את מצנפתו או כובעו לאות אבל ולגלות את ראשו), **- אית דבעי מימר: –** יש שרוצים לומר: "פארך" **אלו התפילין** – שבראש, שהתפילין שבראש הן כעין תכשיט שחובשים על הראש ומתפארים בו, ומכאן שהאבל אסור להניח תפילין**; אית דבעי מימר: –** יש שרוצים לומר: "פארך" **זה הגיהוץ** – בגדים מגוהצים, שהם מפארים את הלובש אותם, ומכאן שהאבל אסור ללבוש בגדים מגוהצים**; -** ואומרים: **מאן דאמר: –** מי שאמר:**** "פארך" **אלו התפילין -** יש לשאול עליו: **אי מה התפילין לשני ימים, אף האבל לשני ימים!** – אולי כמו שאיסור הנחת תפילין הוא בשני הימים הראשונים של האבלות בלבד (לדעת רבי יהושע לעיל), כך גם האבל על המת הוא בשני הימים הראשונים בלבד ולא שבעה ימים! (שהרי סמך אותם הכתוב: "מתים אבל לא תעשה, פארך חבוש עליך") **מאן דאמר: –** מי שאמר:**** "פארך" **זה הגיהוץ -** יש לשאול עליו: **אי מה הגיהוץ שלשים יום, אף האבל שלשים!** – אולי כמו שאיסור לבישת בגדים מגוהצים הוא שלושים יום (כמו שאמרו לעיל: גזירת שלושים - גיהוץ), כך גם האבל על המת הוא שלושים יום ולא שבעה ימים! - אין משיבים על שאלות אלו.
+**"פְּאֵרְךָ חֲבוֹשׁ עָלֶיךָ"** (שם) – כובעך תחבוש (לפי פשטות הכתוב, פאר היא מצנפת. בימיהם היה מנהג האבל להסיר את מצנפתו או כובעו לאות אבל ולגלות את ראשו), **- אית דבעי מימר: –** יש שרוצים לומר: "פארך" **אלו התפילין** – שבראש, שהתפילין שבראש הן כעין תכשיט שחובשים על הראש ומתפארים בו, ומכאן שהאבל אסור להניח תפילין**; אית דבעי מימר: –** יש שרוצים לומר: "פארך" **זה הגיהוץ** – בגדים מגוהצים, שהם מפארים את הלובש אותם, ומכאן שהאבל אסור ללבוש בגדים מגוהצים**; -** ואומרים: **מאן דאמר: –** מי שאמר: "פארך" **אלו התפילין -** יש לשאול עליו: **אי מה התפילין לשני ימים, אף האבל לשני ימים!** – אולי כמו שאיסור הנחת תפילין הוא בשני הימים הראשונים של האבלות בלבד (לדעת רבי יהושע לעיל), כך גם האבל על המת הוא בשני הימים הראשונים בלבד ולא שבעה ימים! (שהרי סמך אותם הכתוב: "מתים אבל לא תעשה, פארך חבוש עליך") **מאן דאמר: –** מי שאמר: "פארך" **זה הגיהוץ -** יש לשאול עליו: **אי מה הגיהוץ שלשים יום, אף האבל שלשים!** – אולי כמו שאיסור לבישת בגדים מגוהצים הוא שלושים יום (כמו שאמרו לעיל: גזירת שלושים - גיהוץ), כך גם האבל על המת הוא שלושים יום ולא שבעה ימים! - אין משיבים על שאלות אלו.
 
-**"וּנְעָלֶיךָ תָּשִׂים בְּרַגְלֶיךָ"** (שם)**** – שלא כדרך האבל החולץ נעליו, **- מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהוא** (האבל) **אסור בנעילת הסנדל** (נעל של עור)**** – בשבעת ימי האבלות**;**
+**"וּנְעָלֶיךָ תָּשִׂים בְּרַגְלֶיךָ"** (שם) – שלא כדרך האבל החולץ נעליו, **- מיכן** (מכאן) – מהכתוב הזה למדים, **שהוא** (האבל) **אסור בנעילת הסנדל** (נעל של עור) – בשבעת ימי האבלות**;**
 
-**"וְלֹא תַעְטֶה עַל שָׂפָם"** (שם)**** – לא תעטוף את פניך עד השפם כמנהג האבלים, **- מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהוא** (האבל) **צריך לכסות את פיו** – צריך לכסות את פיו מן השפם ועד הסנטר (האבל חייב בכיסוי הראש בשבעת ימי האבלות, שיעטוף את ראשו בסודר ויכסה במקצתו את פיו ואת שפמו)**. -** ושואלים: **ויכסינה מלרע** (מלמטה)**!** – מדוע אמרו, שיכסה את פיו מן השפם? מדוע לא אמרו, שיכסה את פיו ממנו ולמטה בלא השפם? **- אמר רב חסדא** (אמורא בבלי בדור השני-השלישי)**: דלא יהוון אמרין: פומיה הוא חשש** – שלא יהיו אומרים (הרואים אותו שהוא מכסה את פיו ממנו ולמטה בלא השפם): פיו הוא חושש (מרגיש כאב בפיו, ומכסה את פיו מפני הכאב, ולא משום האבלות)**.**
+**"וְלֹא תַעְטֶה עַל שָׂפָם"** (שם) – לא תעטוף את פניך עד השפם כמנהג האבלים, **- מיכן** (מכאן) – מהכתוב הזה למדים, **שהוא** (האבל) **צריך לכסות את פיו** – צריך לכסות את פיו מן השפם ועד הסנטר (האבל חייב בכיסוי הראש בשבעת ימי האבלות, שיעטוף את ראשו בסודר ויכסה במקצתו את פיו ואת שפמו)**. -** ושואלים: **ויכסינה מלרע** (מלמטה)**!** – מדוע אמרו, שיכסה את פיו מן השפם? מדוע לא אמרו, שיכסה את פיו ממנו ולמטה בלא השפם? **- אמר רב חסדא** (אמורא בבלי בדור השני-השלישי)**: דלא יהוון אמרין: פומיה הוא חשש** – שלא יהיו אומרים (הרואים אותו שהוא מכסה את פיו ממנו ולמטה בלא השפם): פיו הוא חושש (מרגיש כאב בפיו, ומכסה את פיו מפני הכאב, ולא משום האבלות)**.**
 
-**"וְלֶחֶם אֲנָשִׁים לֹא תֹאכֵל"** (שם)**** – לא תאכל אוכל שאנשים מביאים להברות את האבל (סעודת הבראה שמכינים לאבל, שהאבל אינו אוכל משלו אלא אוכל משל אחרים), **- מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהקטנים הולכין אצל הגדולים** – אנשים שאינם חשובים הולכים אצל אנשים חשובים כשהם אבלים ומביאים להם אוכל, שכן יחזקאל הנביא שהיה אבל היה הגדול, והאנשים שהביאו לו אוכל היו קטנים ממנו**.** ואומרים: **ומניין שהגדולים הולכין אצל הקטנים?** – מהו המקור שלמדים ממנו, שאנשים חשובים הולכים אצל אנשים שאינם חשובים כשהם אבלים ומביאים להם אוכל? **- אמר רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**: כתיב:** – כתוב (באיסור שהטיל ה' על ירמיהו ללכת למקומות אבל): **"כִּי כֹה אָמַר י'י: אַל תָּבוֹא בֵּית מַרְזֵחַ" וגו'** (ירמיהו טז,ה)**** – בית מרזח הוא בית אבלים (המילה 'מרזח' גזורה מן השורש ר,ז,ח שמשמעו: צרח, צעק, הרם קול). ה' אמר לירמיהו הנביא שלא ילך לבית אבלים ויביא להם אוכל כמנהג שנהגו להאכיל לאבלים. ואילו לא היה ה' מטיל עליו את האיסור הזה, היה ירמיהו הולך לבית אבלים ומביא להם אוכל. מכאן שאנשים חשובים הולכים אצל אנשים שאינם חשובים כשהם אבלים ומביאים להם אוכל, שכן ירמיהו הנביא היה הגדול, והאנשים האבלים היו קטנים ממנו**.**
+**"וְלֶחֶם אֲנָשִׁים לֹא תֹאכֵל"** (שם) – לא תאכל אוכל שאנשים מביאים להברות את האבל (סעודת הבראה שמכינים לאבל, שהאבל אינו אוכל משלו אלא אוכל משל אחרים), **- מיכן** (מכאן) – מהכתוב הזה למדים, **שהקטנים הולכין אצל הגדולים** – אנשים שאינם חשובים הולכים אצל אנשים חשובים כשהם אבלים ומביאים להם אוכל, שכן יחזקאל הנביא שהיה אבל היה הגדול, והאנשים שהביאו לו אוכל היו קטנים ממנו**.** ואומרים: **ומניין שהגדולים הולכין אצל הקטנים?** – מהו המקור שלמדים ממנו, שאנשים חשובים הולכים אצל אנשים שאינם חשובים כשהם אבלים ומביאים להם אוכל? **- אמר רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**: כתיב:** – כתוב (באיסור שהטיל ה' על ירמיהו ללכת למקומות אבל): **"כִּי כֹה אָמַר י'י: אַל תָּבוֹא בֵּית מַרְזֵחַ" וגו'** (ירמיהו טז,ה) – בית מרזח הוא בית אבלים (המילה 'מרזח' גזורה מן השורש ר,ז,ח שמשמעו: צרח, צעק, הרם קול). ה' אמר לירמיהו הנביא שלא ילך לבית אבלים ויביא להם אוכל כמנהג שנהגו להאכיל לאבלים. ואילו לא היה ה' מטיל עליו את האיסור הזה, היה ירמיהו הולך לבית אבלים ומביא להם אוכל. מכאן שאנשים חשובים הולכים אצל אנשים שאינם חשובים כשהם אבלים ומביאים להם אוכל, שכן ירמיהו הנביא היה הגדול, והאנשים האבלים היו קטנים ממנו**.**
 
 ב**בבלי מועד קטן** טו,א-ב אמרו: אבל אסור בשאילת שלום, - דקאמר ליה רחמנא ליחזקאל: "האנק דום" (יחזקאל כד) (רש"י: כלומר, בדבר זה תנהג אבלות, שתדום (תשתוק) ולא תשאל לשלום. רבנו יחיאל: וכל שכן שאר אבלים).
 אבל אסור להניח תפילין, - מדקאמר ליה רחמנא ליחזקאל: "פארך (רש"י: אלו תפילין) חבוש עליך" - מכלל דכולי עלמא אסירי.
@@ -22738,7 +22738,7 @@ footnotes:
 המעשה ברבי חמא אירע כשהיה בגליל, והיו שם גם חכמים מהדרום, ולכן שאל רבי יוסי, מי החכמים ששאל להם רבי חמא, האם החכמים של הגליל (רבי יהודה הנשיא וחבריו), או החכמים של הדרום שהיו בגליל.
 
 
-ומשיבים: **אִין תימר: –** אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דהכא –** החכמים של כאן (הגליל), **- ניחא –** נוח (מובן)**; אִין תימר: –** (אבל) אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דדרומא –** החכמים של הדרום, **-** יש לשאול: **רברבייא קומוי והוא שאיל לזעירייא?! –** (החכמים) הגדולים לפניו, והוא שואל את הקטנים?! (בתמיהה, שרבי חמא היה בגליל, וחכמי הגליל היו גדולים, וחכמי הדרום שהיו בגליל היו קטנים מהם, ולכן אין לך לומר שרבי חמא שאל לחכמי הדרום אלא לחכמי הגליל)**** כמו כן, **אִין תימר: –** אם תאמר:**** החכמים ששאל להם רבי חמא הם **רבנן דהכא –** החכמים של כאן (הגליל), **- ניחא –** נוח (מובן)**; אִין תימר: –** (אבל) אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דדרומא –** החכמים של הדרום, **-** יש לשאול: **אתון** (צריך לומר כמו במקבילה בברכות: **אינון**) **שריין ואינון אסרין?! –** הם מתירים והם אוסרים?! (בתמיהה, שלפי הברייתא להלן, חכמי הדרום מתירים רחיצה לאבל, ולפי המעשה ברבי חמא, החכמים שרבי חמא שאל להם אוסרים רחיצה לאבל, ולכן אין לך לומר שרבי חמא שאל לחכמי הדרום אלא לחכמי הגליל. מכאן משמע שהדרומיים נהגו במנהגי אבלות כמנהגם בדרום אפילו כשישבו בגליל) **דתני: –** ששנוי (שנו ברייתא בענין רחיצה באבל): **מקום שנהגו לרחוץ** (במקבילה בברכות: להרחיץ) **אחר המיטה - מרחיצין –** רחיצה בימי האבלות אחרי שהוציאו את המת מביתו תלויה במנהג, ובמקום שנהגו האבלים התר ברחיצה בימי האבלות אחרי שהוציאו את המת מביתו - האבל מותר לרחוץ**, ובדרום - מרחיצין –** שבדרום (ארץ יהודה) נהגו האבלים התר ברחיצה בימי האבלות אחרי שהוציאו את המת מביתו (לאחר הוצאת המת מתחילה האבלות לכל הדברים שנאמרו באבל)**.**
+ומשיבים: **אִין תימר: –** אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דהכא –** החכמים של כאן (הגליל), **- ניחא –** נוח (מובן)**; אִין תימר: –** (אבל) אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דדרומא –** החכמים של הדרום, **-** יש לשאול: **רברבייא קומוי והוא שאיל לזעירייא?! –** (החכמים) הגדולים לפניו, והוא שואל את הקטנים?! (בתמיהה, שרבי חמא היה בגליל, וחכמי הגליל היו גדולים, וחכמי הדרום שהיו בגליל היו קטנים מהם, ולכן אין לך לומר שרבי חמא שאל לחכמי הדרום אלא לחכמי הגליל) כמו כן, **אִין תימר: –** אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דהכא –** החכמים של כאן (הגליל), **- ניחא –** נוח (מובן)**; אִין תימר: –** (אבל) אם תאמר: החכמים ששאל להם רבי חמא הם **רבנן דדרומא –** החכמים של הדרום, **-** יש לשאול: **אתון** (צריך לומר כמו במקבילה בברכות: **אינון**) **שריין ואינון אסרין?! –** הם מתירים והם אוסרים?! (בתמיהה, שלפי הברייתא להלן, חכמי הדרום מתירים רחיצה לאבל, ולפי המעשה ברבי חמא, החכמים שרבי חמא שאל להם אוסרים רחיצה לאבל, ולכן אין לך לומר שרבי חמא שאל לחכמי הדרום אלא לחכמי הגליל. מכאן משמע שהדרומיים נהגו במנהגי אבלות כמנהגם בדרום אפילו כשישבו בגליל) **דתני: –** ששנוי (שנו ברייתא בענין רחיצה באבל): **מקום שנהגו לרחוץ** (במקבילה בברכות: להרחיץ) **אחר המיטה - מרחיצין –** רחיצה בימי האבלות אחרי שהוציאו את המת מביתו תלויה במנהג, ובמקום שנהגו האבלים התר ברחיצה בימי האבלות אחרי שהוציאו את המת מביתו - האבל מותר לרחוץ**, ובדרום - מרחיצין –** שבדרום (ארץ יהודה) נהגו האבלים התר ברחיצה בימי האבלות אחרי שהוציאו את המת מביתו (לאחר הוצאת המת מתחילה האבלות לכל הדברים שנאמרו באבל)**.**
 
 רוב חכמי הדרום הידועים, שפעלו בתקופה שלאחר מרד בר כוכבא ועד שלהי תקופת התלמוד, היו מלוד, שהיתה המרכז הגדול ביהודה, והיחיד שהתקיים ברציפות כל התקופה. לאחר מרד בר כוכבא לא חזרה לוד למעמדה כמרכז החשוב בארץ כמו שהיתה לפני המרד, אף שגם לאחר המרד היתה אחד המרכזים העיקריים. רוב החכמים הבולטים בלוד למדו גם בגליל, ואף זה סימן של ירידה לעומת המצב שלפני המרד, כשחכמי הגליל למדו ברובם ביבנה או בלוד. בספרות חכמינו (בירושלמי ובמדרשים) מופיע פעמים רבות הביטוי "דרום", ובעיקר "דרומא", ובתקופה שלאחר מרד בר כוכבא כוונתו ללוד.
 אחד החכמים שפעל בלוד בדור שלאחר מרד בר כוכבא הוא רבי ביסא, אבי משפחת חכמים ידועה. דור לאחר מכן נזכר בנו, רבי חמא, וכן בר קפרא. שניהם שימשו יחד דיינים בלוד. הם למדו בגליל, אצל רבי יהודה הנשיא בבית מדרשו בציפורי. רבי חמא למד גם אצל רבי ישמעאל בר יוסי איש ציפורי, מזקני דורו של רבי יהודה הנשיא (ירושלמי נידה ב,א). הוא גלה מביתו ללמוד תורה וחזר לאחר שנים רבות לעירו (בבלי כתובות סב,ב). גלות כזו מלוד היתה רק לגליל, ששם היו מרכזי התורה בדור.
@@ -22754,7 +22754,7 @@ footnotes:
 
 ואומרים: **הדא דאת מר** (=אמר) **–** זאת (ההלכה) שאתה אומר (שאבל בימי אבלו אסור ברחיצה), **- ברחיצה שהיא של תענוג –** רק רחיצה שהיא להנאה אסורה בימי האבלות**; אבל ברחיצה שאינה של תענוג –** אלא שהיא צורך הכרחי, כגון להעביר זוהמה, או לרפואה, או שהוא איסטניס (חלש ומפונק), **- מותר –** רחיצה זו מותרת בימי האבלות**.**
 
-ואומרים: (במקבילה בברכות נוסף: **כהדא**, וכן ב"שרידי הירושלמי" (הקטע ב"שרידי הירושלמי" במועד קטן הוא מברכות ("תעודה" א, עמוד 29 הערה 40)) – כזאת (ההלכה שאמרו, שרחיצה שאינה של תענוג מותרת בימי האבלות, היא**** כמו העובדה הזאת)) **שמואל בר אבא** (אמורא ארץ ישראלי בדור השלישי) **עלו בו חטטין –** צמחו על עור גופו אבעבועות ופצעים מוגלתיים (כשהיה אבל)**. אתון ושאלון לרבי יסא: –** באו ושאלו את רבי יסא**** (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**: מהו דיסחי? –** מהו שירחץ? (האם מותר לשמואל בר אבא לרחוץ בימי אבלותו?) **- אמר לון: –** אמר להם (רבי יסא): **ואִין לא סחי** (בכתב יד רומי במקבילה: אין לא סחי, אבל במסירה שלפנינו במקבילה: דלא יסחי, וכן ב"שרידי הירושלמי")**, מיית הוא** (אפשר שיש לגרוס: אמר לון: **יסחי**, דלא (=דאין לא) סחי, מיית הוא. יש ראשונים שגרסו: אמר לון יסחי, אך גרסתם בהמשך שונה מהגרסה שלפנינו) **–** (ירחץ, ש)אם לא ירחץ (מי שעלו בו חטטים), מת הוא (מצטער הוא מאוד, ולכן מותר לו לרחוץ בימי אבלותו)**.**
+ואומרים: (במקבילה בברכות נוסף: **כהדא**, וכן ב"שרידי הירושלמי" (הקטע ב"שרידי הירושלמי" במועד קטן הוא מברכות ("תעודה" א, עמוד 29 הערה 40)) – כזאת (ההלכה שאמרו, שרחיצה שאינה של תענוג מותרת בימי האבלות, היא כמו העובדה הזאת)) **שמואל בר אבא** (אמורא ארץ ישראלי בדור השלישי) **עלו בו חטטין –** צמחו על עור גופו אבעבועות ופצעים מוגלתיים (כשהיה אבל)**. אתון ושאלון לרבי יסא: –** באו ושאלו את רבי יסא (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**: מהו דיסחי? –** מהו שירחץ? (האם מותר לשמואל בר אבא לרחוץ בימי אבלותו?) **- אמר לון: –** אמר להם (רבי יסא): **ואִין לא סחי** (בכתב יד רומי במקבילה: אין לא סחי, אבל במסירה שלפנינו במקבילה: דלא יסחי, וכן ב"שרידי הירושלמי")**, מיית הוא** (אפשר שיש לגרוס: אמר לון: **יסחי**, דלא (=דאין לא) סחי, מיית הוא. יש ראשונים שגרסו: אמר לון יסחי, אך גרסתם בהמשך שונה מהגרסה שלפנינו) **–** (ירחץ, ש)אם לא ירחץ (מי שעלו בו חטטים), מת הוא (מצטער הוא מאוד, ולכן מותר לו לרחוץ בימי אבלותו)**.**
 
 ואומרים: **אִין כיני** (=כן היא) **–** אם כך היא (שמי שעלו בו חטטים - מותר לו לרחוץ בימי אבלותו, שזו רחיצה שאינה של תענוג)**, אפילו בתשעה באב –** יהיה מותר לו לרחוץ אף בתשעה באב, אף על פי שתשעה באב אסור ברחיצה**. אִין כיני** (=כן היא) **–** אם כך היא (שמי שעלו בו חטטים - מותר לו לרחוץ בימי אבלותו, שזו רחיצה שאינה של תענוג)**, אפילו ביום הכיפורים –** יהיה מותר לו לרחוץ אף ביום הכיפורים, אף על פי שיום הכיפורים אסור ברחיצה (בירושלמי יומא ח,א ותעניות א,ו אמרו, שרחיצה שאינה של תענוג מותרת בתשעה באב וביום הכיפורים)**.**
 
@@ -22790,7 +22790,7 @@ footnotes:
 קטע זה הוא סופה של סוגיה בירושלמי יומא ותעניות בענין רחיצה בתענית ציבור, בתשעה באב וביום הכיפורים, ואינו שייך לכאן כלל.
 
 
-**תני:** – שנוי (שנו ברייתא במסכת שמחות ה,יב): **אָבֵל** (מתאבל על אחד מקרוביו שמת) **ומנודה** (מורחק מתוך הציבור, שנידוהו חכמים)**** – שהאבל בימי אבלו והמנודה בימי נידויו אסורים בנעילת הסנדל, **שהיו מהלכין בדרך** – חוץ לעיר, **- מותרין בנעילת הסנדל** – משום שאינם מתכוונים לתענוג, אלא שלא יינגפו רגליהם מחמת הדרך ויצטערו**;** אבל **לכשיבואו לעיר - יחלוצו** – יסירו את נעליהם**. וכן** (כך הוא הדבר) **בתשעה באב, וכן בתענית ציבור** (בתענית שגוזרים בית דין על הציבור)**** – שאסורים בנעילת הסנדל**.**
+**תני:** – שנוי (שנו ברייתא במסכת שמחות ה,יב): **אָבֵל** (מתאבל על אחד מקרוביו שמת) **ומנודה** (מורחק מתוך הציבור, שנידוהו חכמים) – שהאבל בימי אבלו והמנודה בימי נידויו אסורים בנעילת הסנדל, **שהיו מהלכין בדרך** – חוץ לעיר, **- מותרין בנעילת הסנדל** – משום שאינם מתכוונים לתענוג, אלא שלא יינגפו רגליהם מחמת הדרך ויצטערו**;** אבל **לכשיבואו לעיר - יחלוצו** – יסירו את נעליהם**. וכן** (כך הוא הדבר) **בתשעה באב, וכן בתענית ציבור** (בתענית שגוזרים בית דין על הציבור) – שאסורים בנעילת הסנדל**.**
 
 ברייתא זו הובאה כאן לענין אבל, אלא שכשהעתיקו אותה מיומא ומתעניות למועד קטן, טעו והתחילו להעתיק לפני תחילתה והעתיקו עימה גם את הקטע שלפניה "הורי רבי בא... הורי רבי אחא..." שאינו שייך לה כלל. וממועד קטן הועתקה הסוגיה כולה כמו שהיא לברכות.
 
@@ -22809,12 +22809,12 @@ footnotes:
 
 אומרים: **תני: –** שנוי (שנו ברייתא): **מקום שנהגו לשאול בשלום אבילים בשבת - שואלין –** שאילה בשלום אבלים בשבת תלויה במנהג, ובמקום שנהגו התר בשאילה בשלום אבלים בשבת - מותר לשאול בשלום אבל בשבת, מפני שאין אבלות בשבת**, ובדרום - שואלין –** שבדרום (ארץ יהודה) נהגו התר בשאילה בשלום אבלים בשבת**.**
 
-ואומרים: (ב"שרידי הירושלמי" ובכתב יד רומי בברכות נוסף: **כהדא:** – כזאת (ההלכה שאמרו, ששאילה בשלום אבלים בשבת תלויה במנהג, ושבדרום נהגו התר בשאילה בשלום אבלים בשבת, היא**** כמו העובדה הזאת:) **רבי הושעיה ר**ו**בא** – רבי הושעיה הגדול (מגדולי אמוראי ארץ ישראל בדור הראשון, היה מן הדרום), **אזל לחד אתר** – הלך למקום אחד**, חמא אבילייא בשובתא ושאל בון** – ראה (ניחם) אבלים בשבת ושאל בהם (שאל בשלומם)**, אמר** (במקבילה בברכות נוסף: **לון**)**:** – אמר להם (רבי הושעיה לאבלים): **אני איני יודע מנהג מקומכם** – אינני יודע האם במקומכם נוהגים התר בשאילה בשלום אבלים בשבת או לא**, אלא שלום עליכם כמנהג מקומינו** – שבמקומו של רבי הושעיה (בדרום) נהגו התר בשאילה בשלום אבלים בשבת**.**
+ואומרים: (ב"שרידי הירושלמי" ובכתב יד רומי בברכות נוסף: **כהדא:** – כזאת (ההלכה שאמרו, ששאילה בשלום אבלים בשבת תלויה במנהג, ושבדרום נהגו התר בשאילה בשלום אבלים בשבת, היא כמו העובדה הזאת:) **רבי הושעיה ר**ו**בא** – רבי הושעיה הגדול (מגדולי אמוראי ארץ ישראל בדור הראשון, היה מן הדרום), **אזל לחד אתר** – הלך למקום אחד**, חמא אבילייא בשובתא ושאל בון** – ראה (ניחם) אבלים בשבת ושאל בהם (שאל בשלומם)**, אמר** (במקבילה בברכות נוסף: **לון**)**:** – אמר להם (רבי הושעיה לאבלים): **אני איני יודע מנהג מקומכם** – אינני יודע האם במקומכם נוהגים התר בשאילה בשלום אבלים בשבת או לא**, אלא שלום עליכם כמנהג מקומינו** – שבמקומו של רבי הושעיה (בדרום) נהגו התר בשאילה בשלום אבלים בשבת**.**
 
 רבי הושעיה רבה, בנו של רבי חמא בר ביסא, היה מלוד ולמד בה, ואחר כך עבר לציפורי והיה מתלמידיו המובהקים של רבי יהודה הנשיא. לבסוף השתקע בקיסריה, עמד בראש בית מדרשה והפכה לאחד המרכזים החשובים בארץ ישראל. הוא מכנה את מנהג הדרום לשאול בשלום אבל בשבת "מנהג מקומנו", כלומר מנהג קיסריה, בניגוד לגליל ששם לא נהגו כך. מקור המנהג היה בלוד עיר הולדתו, אף על פי שרוב לימודיו היו בגליל. בירושלמי כתובות ד,טו אמרו בנוגע להבדל שבין יהודה לגליל, שבקיסריה נהגו כמנהג יהודה ("לוד וחכמיה").
 
 
-ומספרים עוד: **רבי יוסי בירבי חלפתא** (תנא בדור הרביעי, מושבו היה בציפורי, עיר בגליל התחתון) **הוה משבח בירבי** (ברבי) **מאיר** (גדול התנאים בדור הרביעי) **קומי ציפוראיי:** – היה משבח את רבי מאיר לפני הציפוריים (אנשי ציפורי): **אדם גדול, אדם קדוש, אדם צנוע** – כך אמר רבי יוסי על רבי מאיר**. חד זמן חמא אבילייא בש**ו**בתא ושאל בון** – פעם אחת ראה (ניחם רבי מאיר בציפורי) אבלים בשבת ושאל בהם (שאל בשלומם)**. - אמרין ליה:** – אמרו לו (אנשי ציפורי לרבי יוסי): **רבי, אהנו** (=אהן הוא) **דאת מתני שבחיה?** – האם זה (רבי מאיר) הוא שאתה מספר בשבחו? (שבגליל לא היו שואלים בשלום אבלים בשבת, ולכן תמהו עליו) **- אמר לון:** – אמר להם (רבי יוסי לאנשי ציפורי): **מה עבד?** (במקבילה בברכות: מה עיסקיה?)**** – מה עשה (רבי מאיר, שאתם תמהים עליו)? **- אמרו** (אמרין) **ליה:** – אמרו לו (אנשי ציפורי לרבי יוסי): **חמא אביליא בשובתא ושאל בון** – ראה (ניחם רבי מאיר) אבלים בשבת ושאל בהם (שאל בשלומם)**. - אמר לון:** – אמר להם (רבי יוסי לאנשי ציפורי): **בעיי** (בעיין) **אתון מידע מהו חייליה?** – האם רוצים אתם לדעת מה הוא כוחו (מה נימוקו של רבי מאיר במה שעשה)? **בא להודיענו שאין אבל בשבת** – רבי מאיר רצה להודיע לנו שההלכה היא שאין אבלות נוהגת בשבת, ולהלכה שאילה בשלום אבלים בשבת מותרת, ואי שאילה בשלום אבלים בשבת במקומנו אינה אלא מנהג**.**
+ומספרים עוד: **רבי יוסי בירבי חלפתא** (תנא בדור הרביעי, מושבו היה בציפורי, עיר בגליל התחתון) **הוה משבח בירבי** (ברבי) **מאיר** (גדול התנאים בדור הרביעי) **קומי ציפוראיי:** – היה משבח את רבי מאיר לפני הציפוריים (אנשי ציפורי): **אדם גדול, אדם קדוש, אדם צנוע** – כך אמר רבי יוסי על רבי מאיר**. חד זמן חמא אבילייא בש**ו**בתא ושאל בון** – פעם אחת ראה (ניחם רבי מאיר בציפורי) אבלים בשבת ושאל בהם (שאל בשלומם)**. - אמרין ליה:** – אמרו לו (אנשי ציפורי לרבי יוסי): **רבי, אהנו** (=אהן הוא) **דאת מתני שבחיה?** – האם זה (רבי מאיר) הוא שאתה מספר בשבחו? (שבגליל לא היו שואלים בשלום אבלים בשבת, ולכן תמהו עליו) **- אמר לון:** – אמר להם (רבי יוסי לאנשי ציפורי): **מה עבד?** (במקבילה בברכות: מה עיסקיה?) – מה עשה (רבי מאיר, שאתם תמהים עליו)? **- אמרו** (אמרין) **ליה:** – אמרו לו (אנשי ציפורי לרבי יוסי): **חמא אביליא בשובתא ושאל בון** – ראה (ניחם רבי מאיר) אבלים בשבת ושאל בהם (שאל בשלומם)**. - אמר לון:** – אמר להם (רבי יוסי לאנשי ציפורי): **בעיי** (בעיין) **אתון מידע מהו חייליה?** – האם רוצים אתם לדעת מה הוא כוחו (מה נימוקו של רבי מאיר במה שעשה)? **בא להודיענו שאין אבל בשבת** – רבי מאיר רצה להודיע לנו שההלכה היא שאין אבלות נוהגת בשבת, ולהלכה שאילה בשלום אבלים בשבת מותרת, ואי שאילה בשלום אבלים בשבת במקומנו אינה אלא מנהג**.**
 
 עיקר מושבו של רבי מאיר היה בטבריה. מקומו של רבי יוסי היה בציפורי, שהוגלה לשם על ידי המלכות. רבי מאיר לא נהג כמנהג הגליל אלא כמנהג יהודה, כיון שרבותיו רבי ישמעאל ורבי עקיבא שלמד אצלם היו בדרום. רבי מאיר נהג בדרכם של אנשי יהודה בעניני אבלות, ואף בשעה שהיה בגליל. בניגוד לבני הגליל, הוא שאל בשלומו של האבל אף בשבת. בעשותו כך עורר את תרעומתם של אנשי ציפורי, שאמרו זאת לרבי יוסי בן חלפתא, שניסה לשכנעם לקבל את מועמדותו של רבי מאיר לעמוד בראש בית המדרש המקומי שבעירם.
 
@@ -22824,7 +22824,7 @@ footnotes:
 בבבלי סנהדרין כג,א כינה ריש לקיש את רבי מאיר "פה קדוש".
 
 
-ואומרים: מניין שאין אבל בשבת? - **דכתיב** (במקבילה בברכות: הדא היא דכתיב)**:** – שכתוב:**** "בִּרְכַּת י'י הִיא תַעֲשִׁיר וְלֹא יוֹסִף עֶצֶב עִמָּהּ" (משלי י,כב) – ברכת ה' תביא עושר למבורך, וזה שזכה לברכת ה' לא יוסיף עצב עם הברכה, ודורשים: **"בִּרְכַּת י'י הִיא תַעֲשִׁיר" - זו ברכת שבת** – שה' בירך את השבת בבריאת העולם, שהיא תהיה מביאה עשירות לשומריה**, "וְלֹא יוֹסִף עֶצֶב עִמָּה" - זו אבילות** – שאדם מתאבל על מתו, ובשבת אין לאבל להמשיך להתאבל על המת, שאין לנהוג אבלות בשבת**,** ואין עצב אלא אבלות, **כמה דת** (=דאת) **אמר:** – כמו שאתה אומר (כמו שנאמר באבל דוד על אבשלום): **"נֶעֱצַב הַמֶּלֶךְ עַל בְּנוֹ"** (שמואל ב יט,ג)**** – דוד התאבל על מיתת בנו; הרי שעצב זו אבלות**.**
+ואומרים: מניין שאין אבל בשבת? - **דכתיב** (במקבילה בברכות: הדא היא דכתיב)**:** – שכתוב: "בִּרְכַּת י'י הִיא תַעֲשִׁיר וְלֹא יוֹסִף עֶצֶב עִמָּהּ" (משלי י,כב) – ברכת ה' תביא עושר למבורך, וזה שזכה לברכת ה' לא יוסיף עצב עם הברכה, ודורשים: **"בִּרְכַּת י'י הִיא תַעֲשִׁיר" - זו ברכת שבת** – שה' בירך את השבת בבריאת העולם, שהיא תהיה מביאה עשירות לשומריה**, "וְלֹא יוֹסִף עֶצֶב עִמָּה" - זו אבילות** – שאדם מתאבל על מתו, ובשבת אין לאבל להמשיך להתאבל על המת, שאין לנהוג אבלות בשבת**,** ואין עצב אלא אבלות, **כמה דת** (=דאת) **אמר:** – כמו שאתה אומר (כמו שנאמר באבל דוד על אבשלום): **"נֶעֱצַב הַמֶּלֶךְ עַל בְּנוֹ"** (שמואל ב יט,ג) – דוד התאבל על מיתת בנו; הרי שעצב זו אבלות**.**
 
 עד כאן המקבילה בירושלמי ברכות.
 
@@ -22869,7 +22869,7 @@ footnotes:
 
 ומספרים: **תרין בנוי דרבי** (יהודה הנשיא, בדור החמישי לתנאים) **נפקון, חד רישיה מגלי ושליח סנדלוי, וחד רישיה מכסי ולביש סנדלוי** – שני בניו של רבי (כשהיו אבלים) יצאו (חוץ לבית, ברשות הרבים או בחצר, בשבת שבתוך שבעת ימי האבלות), אחד (מבניו של רבי יצא כש)ראשו מגולה (בלי כיסוי כאבל) ומופשט (חלוץ) סנדליו (שעשה כשמואל, שבשבת האבל חייב לגלות את ראשו ואינו חייב לנעול את סנדליו), ואחד (מבניו של רבי יצא כש)ראשו מכוסה (כאבל) ולבוש (נעול) סנדליו (שעשה כרב, שבשבת האבל אינו חייב לגלות את ראשו ורשאי לנעול את סנדליו)**.**
 
-ומספרים עוד: **רבי יונה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **סלק לגבי רבי גוריון** (אמורא ארץ ישראלי בדור הרביעי)**** – עלה אצל רבי גוריון (כשהיה אבל, לביתו בשבת שבתוך שבעת ימי האבלות, כדי להראות לו פנים)**. נפק לגביה לביש סנדלוי** – יצא (רבי גוריון) אצלו (אצל רבי יונה, כשהוא) לבוש (נעול) סנדליו (כדי להראות שבשבת שבתוך שבעת ימי האבלות האבל רשאי לנעול את סנדליו)**. אמר ליה:** – אמר לו (רבי יונה לרבי גוריון): **מה** (מילת תמיהה)**, את סבר דילפינן עובדא מינך?** – וכי אתה סובר (חושב) שאנו לומדים מעשה (לומדים פסק הלכה למעשה) ממך (לנהוג כמוך בנעילת הסנדל בשבת)? **לא ילפין עובדא מן בר נש זעיר!** – אין לומדים מעשה מאדם קטן (לא חשוב שכמוך)! - רבי יונה סבר, שלא היה לו לרבי גוריון לצאת אצלו נעול סנדליו, מפני שרק אדם גדול שלומדים ממנו הלכה יש לו להראות לאחרים את הדין, אבל לא אדם פשוט.
+ומספרים עוד: **רבי יונה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **סלק לגבי רבי גוריון** (אמורא ארץ ישראלי בדור הרביעי) – עלה אצל רבי גוריון (כשהיה אבל, לביתו בשבת שבתוך שבעת ימי האבלות, כדי להראות לו פנים)**. נפק לגביה לביש סנדלוי** – יצא (רבי גוריון) אצלו (אצל רבי יונה, כשהוא) לבוש (נעול) סנדליו (כדי להראות שבשבת שבתוך שבעת ימי האבלות האבל רשאי לנעול את סנדליו)**. אמר ליה:** – אמר לו (רבי יונה לרבי גוריון): **מה** (מילת תמיהה)**, את סבר דילפינן עובדא מינך?** – וכי אתה סובר (חושב) שאנו לומדים מעשה (לומדים פסק הלכה למעשה) ממך (לנהוג כמוך בנעילת הסנדל בשבת)? **לא ילפין עובדא מן בר נש זעיר!** – אין לומדים מעשה מאדם קטן (לא חשוב שכמוך)! - רבי יונה סבר, שלא היה לו לרבי גוריון לצאת אצלו נעול סנדליו, מפני שרק אדם גדול שלומדים ממנו הלכה יש לו להראות לאחרים את הדין, אבל לא אדם פשוט.
 
 ב**בראשית רבה** ק,ז וב**בראשית רבה** (תיאודור-אלבק) כי"ו פרשה קא נאמר: אמר רב: חזרה, זקיפה - חובה; פריעה, נעילה - רשות. חזרת קרע וזקיפת המיטה - חובה; פריעת הראש ונעילת הסנדל - רשות. שמואל אמר: פריעה, חזרה, זקיפה - חובה; נעילה, תשמיש, רחיצה - רשות. פריעת הראש וחזרת קרע וזקיפת המיטה - חובה; נעילת הסנדל ותשמיש המיטה ורחיצה - רשות.
 חד תלמיד מן דשמואל שימש מיטתו, הלך ורחץ. אמר לו: להלכה אמרתי לך, שמא למעשה? איקפד עלוהי ומית.
@@ -22903,7 +22903,7 @@ footnotes:
 
 לעיל שנינו: אלו דברים שאבל אסור בהם כל שבעה... **ומלקרות בתורה**, ומלשנות מדרש, הלכות והגדות**.**
 
-אומרים: מניין שאבל אסור בתלמוד תורה? - **אמר רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**:** נאמר (לאחר אובדן רכושו ובניו של איוב): **"**וַיֵּשְׁבוּ אִתּוֹ לָאָרֶץ שִׁבְעַת יָמִים וְשִׁבְעַת לֵילוֹת **וְאֵין דֹּבֵר אֵלָיו דָּבָר"** (איוב ב,יג) – רעי איוב, שבאו אליו לנחמו, נהגו מנהג אבלים וקיימו שבעה ימים של אבלות ושתקו, ודורשים מייתור המילה "דָּבָר", **- ואפילו דבר של תורה** – רעי איוב שתקו ולא דיברו אליו אפילו דברי תורה, ומכאן שאבל אסור בתלמוד תורה**. - אמר ליה** – אמר לו (לרבי יוחנן) **רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני)**: כל גרמיה אילו תנא לא הוה מיית** [ואת אמר הכין?!]**** – כל עצמו (של המת), אילו שנה (היה לומד), לא היה מת (המת לא מת אלא בגלל שלא למד), ואתה אומר כך (שהאבל בימי אבלו לא ילמד?! (בתמיהה)) - כך תמה רבי שמעון בן לקיש על רבי יוחנן, שסבור שאבל אסור בתלמוד תורה. הרי שרבי שמעון בן לקיש סבור שאבל מותר בתלמוד תורה**.**
+אומרים: מניין שאבל אסור בתלמוד תורה? - **אמר רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**:** נאמר (לאחר אובדן רכושו ובניו של איוב): **"**וַיֵּשְׁבוּ אִתּוֹ לָאָרֶץ שִׁבְעַת יָמִים וְשִׁבְעַת לֵילוֹת **וְאֵין דֹּבֵר אֵלָיו דָּבָר"** (איוב ב,יג) – רעי איוב, שבאו אליו לנחמו, נהגו מנהג אבלים וקיימו שבעה ימים של אבלות ושתקו, ודורשים מייתור המילה "דָּבָר", **- ואפילו דבר של תורה** – רעי איוב שתקו ולא דיברו אליו אפילו דברי תורה, ומכאן שאבל אסור בתלמוד תורה**. - אמר ליה** – אמר לו (לרבי יוחנן) **רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני)**: כל גרמיה אילו תנא לא הוה מיית** [ואת אמר הכין?!] – כל עצמו (של המת), אילו שנה (היה לומד), לא היה מת (המת לא מת אלא בגלל שלא למד), ואתה אומר כך (שהאבל בימי אבלו לא ילמד?! (בתמיהה)) - כך תמה רבי שמעון בן לקיש על רבי יוחנן, שסבור שאבל אסור בתלמוד תורה. הרי שרבי שמעון בן לקיש סבור שאבל מותר בתלמוד תורה**.**
 
 שאלה בסגנון "כל עצמו..., ואת אמר הכין?!" מופיעה בירושלמי פסחים ט,ג, סוטה א,ח, בבא קמא ז,א ובבא בתרא ד,ה.
 
@@ -23007,7 +23007,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:5:22](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:5:22)
 
 
-מביאים ברייתא (במסכת שמחות בענין חובת כפיית המיטה באבלות): **מאימתי כופין את המיטות?** – ממתי חייב האבל בכפיית כל המיטות שיש לו בבית? כלומר, ממתי האבלות מתחילה? **- משיצא המת מפתח החצר** – של ביתו, כדי לקוברו, שמשעה זו האבלות מתחילה**; דברי רבי ליעזר** (בן הורקנוס, תנא בדור השני)**. ורבי יהושע** (בן חנניה, מראשי התנאים בדור השני) **אומר: משיסתם הגולל** – לאחר שנקבר המת ונסתם הקבר, שמשעה זו האבלות מתחילה**. וכשמת רבן גמליאל** (תנא בדור השני ונשיא)**, כיון שיצא מפתח החצר, אמר רבי ליעזר לתלמידים** (של בית המדרש)**: כפו את המיטות** – שעל התלמידים לנהוג אבלות על רבן גמליאל. רבי אליעזר לשיטתו, שכופים את המיטות משיצא המת**. וכשנסתם הגולל, אמר רבי יהושע לתלמידים: כפו את המיטות** – רבי יהושע לשיטתו, שכופים את המיטות משייסתם הגולל**. אמרו לו** (התלמידים לרבי יהושע)**: כבר כפינום על פי זקן** (חכם)**** – כבר כפינו את המיטות משיצא המת על פי הוראתו של רבי אליעזר**.**
+מביאים ברייתא (במסכת שמחות בענין חובת כפיית המיטה באבלות): **מאימתי כופין את המיטות?** – ממתי חייב האבל בכפיית כל המיטות שיש לו בבית? כלומר, ממתי האבלות מתחילה? **- משיצא המת מפתח החצר** – של ביתו, כדי לקוברו, שמשעה זו האבלות מתחילה**; דברי רבי ליעזר** (בן הורקנוס, תנא בדור השני)**. ורבי יהושע** (בן חנניה, מראשי התנאים בדור השני) **אומר: משיסתם הגולל** – לאחר שנקבר המת ונסתם הקבר, שמשעה זו האבלות מתחילה**. וכשמת רבן גמליאל** (תנא בדור השני ונשיא)**, כיון שיצא מפתח החצר, אמר רבי ליעזר לתלמידים** (של בית המדרש)**: כפו את המיטות** – שעל התלמידים לנהוג אבלות על רבן גמליאל. רבי אליעזר לשיטתו, שכופים את המיטות משיצא המת**. וכשנסתם הגולל, אמר רבי יהושע לתלמידים: כפו את המיטות** – רבי יהושע לשיטתו, שכופים את המיטות משייסתם הגולל**. אמרו לו** (התלמידים לרבי יהושע)**: כבר כפינום על פי זקן** (חכם) – כבר כפינו את המיטות משיצא המת על פי הוראתו של רבי אליעזר**.**
 
 אין הכוונה בברייתא זו לכפיית המיטה דווקא, אלא להתחלת דיני האבלות, אולם כיון שלא כל אדם נוהג ללכת תמיד נעול נעליים או ללא עטיפת הראש, נקטו דבר השווה בכל אדם. אבל אפשר שלא נחלקו התנאים אלא לענין כפיית המיטה ולא לשאר דברים.
 
@@ -23061,7 +23061,7 @@ footnotes:
 
 ואומרים: **איזו היא מיטה, ואיזו היא דרגש? - אמר רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**: כל שמסרגין על גופה –** אם כורכים על קרשי המיטה את החבלים שאורגים בהם את תחתית המיטה שתי וערב, **- זו היא מיטה, וכל שאין מסרגין על גופה –** אם אין כורכים על קרשי המיטה את החבלים שאורגים בהם את תחתית המיטה שתי וערב, **- זו היא דרגש.**
 
-ושואלים (על רבי ירמיה): **והא תנינן: –** והרי שנינו (משנה**** כלים טז,א): כלי עץ, מאימתי מקבלים טומאה? **המיטה והעריסה** (מיטה של תינוק) **–** גמר מלאכתם לקבלת טומאה, **- משישופם בעור הדג! –** משישפשף את קרשי המיטה והעריסה כדי להחליקם, שכן היו נוהגים להחליק את קרשי המיטה והעריסה בעור של דג; אבל קודם לכן אינן ראויות לשימוש, אף על פי שסירג אותן, לפי שהקרשים מסרטים את גופו של השוכב בהן, ולא נגמרה מלאכתן**.** ויש לשאול: **אם מסרג הוא על גופה –** אם מיטה היא זו שהוא מסרג על גופה, כמו שאמר רבי ירמיה**, לאיזה דבר הוא שפה? –** למה הוא צריך לשפשף אותה? והרי אין קרשי המיטה מסרטים את גופו של השוכב בה, שקרשי המיטה מכוסים בחבלים שמסרגים בהם את המיטה!
+ושואלים (על רבי ירמיה): **והא תנינן: –** והרי שנינו (משנה כלים טז,א): כלי עץ, מאימתי מקבלים טומאה? **המיטה והעריסה** (מיטה של תינוק) **–** גמר מלאכתם לקבלת טומאה, **- משישופם בעור הדג! –** משישפשף את קרשי המיטה והעריסה כדי להחליקם, שכן היו נוהגים להחליק את קרשי המיטה והעריסה בעור של דג; אבל קודם לכן אינן ראויות לשימוש, אף על פי שסירג אותן, לפי שהקרשים מסרטים את גופו של השוכב בהן, ולא נגמרה מלאכתן**.** ויש לשאול: **אם מסרג הוא על גופה –** אם מיטה היא זו שהוא מסרג על גופה, כמו שאמר רבי ירמיה**, לאיזה דבר הוא שפה? –** למה הוא צריך לשפשף אותה? והרי אין קרשי המיטה מסרטים את גופו של השוכב בה, שקרשי המיטה מכוסים בחבלים שמסרגים בהם את המיטה!
 
 ומשיבים: **אמר רבי לעזר** (בן פדת, אמורא בדור השני)**: תיפתר –** תתפרש (משנה זו תוסבר)**, באילין ערסתא** (במקבילה בנדרים: ערסייתא) **קיסרייתא דאית לה** (במקבילות: להון) **ניקב**י**ן –** באלה המיטות הקיסריות (של העיר קיסריה) שיש להן נקבים (בקרשי המיטה, ומכניסים בנקבים את החבלים שמסרגים בהם את המיטה. מיטה כזו הוא צריך לשפשף אותה, כיון שאין קרשי המיטה מכוסים בחבלים, ובה המשנה בכלים מדברת)**.**
 
@@ -23084,7 +23084,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:5:24](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:5:24)
 
 
-ושואלים: **ומניין לכפיית המיטות?** – מהו המקור שלמדים ממנו חובת כפיית המיטה באבלות? **-** ומשיבים: **רבי קריספי** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**:** נאמר (לאחר אובדן רכושו ובניו של איוב): **"וַיֵּשְׁבוּ אִתּוֹ לָאָרֶץ** שִׁבְעַת יָמִים וְשִׁבְעַת לֵילוֹת**"** (איוב ב,יג)**** – רעי איוב, שבאו אליו לנחמו, נהגו מנהג אבלים וישבו על הקרקע להצטער בצערו, ודורשים **- "על הארץ" אין כתוב כאן** – שאילו היה כתוב "וישבו איתו על הארץ", היה משמע שישבו על הקרקע ממש**, אלא** כתוב כאן **"וישבו אתו לארץ" - אלא** (מילה זו יתרה, ואינה במקבילה בברכות) **דבר שהוא סמוך לארץ** – שישבו על דבר שהוא סמוך לקרקע**. מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהיו ישינין על מיטות כפויות** – רעי איוב ישנו על מיטות כפויות, ששינה על מיטה כפויה היא שינה על דבר הסמוך לקרקע. מכאן שהאבל חייב לישון על מיטה כפויה בשבעת ימי האבלות, ולכן הוא חייב בכפיית המיטה**.**
+ושואלים: **ומניין לכפיית המיטות?** – מהו המקור שלמדים ממנו חובת כפיית המיטה באבלות? **-** ומשיבים: **רבי קריספי** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**:** נאמר (לאחר אובדן רכושו ובניו של איוב): **"וַיֵּשְׁבוּ אִתּוֹ לָאָרֶץ** שִׁבְעַת יָמִים וְשִׁבְעַת לֵילוֹת**"** (איוב ב,יג) – רעי איוב, שבאו אליו לנחמו, נהגו מנהג אבלים וישבו על הקרקע להצטער בצערו, ודורשים **- "על הארץ" אין כתוב כאן** – שאילו היה כתוב "וישבו איתו על הארץ", היה משמע שישבו על הקרקע ממש**, אלא** כתוב כאן **"וישבו אתו לארץ" - אלא** (מילה זו יתרה, ואינה במקבילה בברכות) **דבר שהוא סמוך לארץ** – שישבו על דבר שהוא סמוך לקרקע**. מיכן** (מכאן) – מהכתוב הזה למדים, **שהיו ישינין על מיטות כפויות** – רעי איוב ישנו על מיטות כפויות, ששינה על מיטה כפויה היא שינה על דבר הסמוך לקרקע. מכאן שהאבל חייב לישון על מיטה כפויה בשבעת ימי האבלות, ולכן הוא חייב בכפיית המיטה**.**
 
 לשון הירושלמי קשה, שבאיוב נאמר "וישבו" והם דורשים אותו על שינה. ויש לומר, שעל ידי דילוג סופרים חסר לפנינו מאמר שלם, וכך צריך לומר: **"וישבו איתו לארץ" - "על הארץ" אין כתוב כאן, אלא "וישבו איתו לארץ" - דבר שהוא סמוך לארץ. [מיכן שהיו יושבין על מיטות כפויות. "ויקם המלך ויקרע את בגדיו וישכב ארצה"** (שמואל ב יג,לא) **- "על הארץ" אין כתוב כאן, אלא "ארצה" - דבר שהוא סמוך לארץ.] מיכן שהיו ישינין על מיטות כפויות.** ובתחילה דרשו מ"וישבו לארץ" שבאיוב שיושבים על מיטות כפויות, ואחר כך דרשו מ"וישכב ארצה" שבדוד (באבלו על מיתת בנו אמנון) שישינים על מיטות כפויות ("פירושים וחידושים בירושלמי").
 
@@ -23106,7 +23106,7 @@ footnotes:
 
 **בר קפרא** (בדור המעבר בין התנאים לאמוראים) **אמר:** אמר הקב"ה לאבל: **איקונין** (מילה מיוונית: תמונה, דמות, צורה) **אחת טובה היתה לי בתוך ביתך וגרמתני לכפותה** – האדם המת שהיה בביתו של האבל היה בצלמו ובדמותו של האלוהים, שהרי האלוהים עשה את האדם בצלמו ובדמותו, והאבל בעוונותיו גרם לאלוהים להפוך את צלם דמותו ולהפילו לארץ, שכשמת המת בטלה דמות אלוהים שבו**, אף את** (אתה) **כְּפֵה מיטתך** – לכן גם האבל חייב להפוך את מיטתו ולהניחה לארץ כשמת המת, כיון שהמיטה קשורה ליצירת האדם, שהמיטה משמשת להזדווגות מינית. לפי לשון זו, כפיית המיטה היא עונש לאבל מידה כנגד מידה**.**
 
-**ואית דמפקין לישנא:** – ויש שמוציאים לשון (מציעים ניסוח אחר של הלשון שאמר בר קפרא): **יִכָּפֶה הסרסור** (מתווך. - בכתב יד רומי בברכות: (ו)יִכָּפֶה / כְּפֵה הסרסור (הסוגריים, הניקוד והלוכסן אינם בכתב היד), והוא כפל גרסה בשל חילופי גרסה, שיש שגרסו 'יכפה הסרסור' ויש שגרסו 'כפה הסרסור', ועל פי כתב יד רומי הגיה מגיה במסירה שלפנינו במקבילה בברכות)**** – כך הוא ניסוח הדברים: איקונין אחת היתה לי... ייכפה הסרסור - לכן גם תיהפך מיטתו של האבל, כיון שהמיטה היא הסרסור ביצירת האדם, שהמיטה משמשת להזדווגות מינית וכביכול מתווכת בין הקב"ה לאביו ולאימו של האדם. לפי לשון זו, כפיית המיטה היא כביכול עונש למיטה מידה כנגד מידה, שהמיטה היא כסרסור בין הקונה למוכר שנעשה על ידו מיקח והפסיד הקונה באותו מיקח, שהסרסור חייב לשלם את ההפסד**.**
+**ואית דמפקין לישנא:** – ויש שמוציאים לשון (מציעים ניסוח אחר של הלשון שאמר בר קפרא): **יִכָּפֶה הסרסור** (מתווך. - בכתב יד רומי בברכות: (ו)יִכָּפֶה / כְּפֵה הסרסור (הסוגריים, הניקוד והלוכסן אינם בכתב היד), והוא כפל גרסה בשל חילופי גרסה, שיש שגרסו 'יכפה הסרסור' ויש שגרסו 'כפה הסרסור', ועל פי כתב יד רומי הגיה מגיה במסירה שלפנינו במקבילה בברכות) – כך הוא ניסוח הדברים: איקונין אחת היתה לי... ייכפה הסרסור - לכן גם תיהפך מיטתו של האבל, כיון שהמיטה היא הסרסור ביצירת האדם, שהמיטה משמשת להזדווגות מינית וכביכול מתווכת בין הקב"ה לאביו ולאימו של האדם. לפי לשון זו, כפיית המיטה היא כביכול עונש למיטה מידה כנגד מידה, שהמיטה היא כסרסור בין הקונה למוכר שנעשה על ידו מיקח והפסיד הקונה באותו מיקח, שהסרסור חייב לשלם את ההפסד**.**
 
 ב**בבלי מועד קטן** טו,א-ב אמרו: אבל חייב בכפיית המיטה, דתני בר קפרא (רבנו יחיאל: ברייתא היא שנויה בלשון כאילו שכינה מדברת ומקוננת על בני אדם שמתים): דמות דיוקני (רש"י: "בצלם אלוהים עשה את האדם" (בראשית ט)) נתתי בכם, ובעוונותיכם הפכתיה (רבנו יחיאל: שפני המת משתנים לאחר מיתה) - יהפכו הכל מיטותיכם עליה.
 
@@ -23143,7 +23143,7 @@ footnotes:
 ב**מסכת שמחות** יא,יז שנו: האומר: איני כופה, והרי אני ישן על גבי ספסל, - אין שומעים לו, אלא אומרים לו: מצות כפייה היא.
 
 
-ואומרים: **מתניתא לא אמרה כן –** המשנה (שלהלן) לא אמרה כך (כדברי הברייתא)**, אלא** כך אמרה המשנה (סנהדרין ב,א)**: וכשמברין אותו –** כוהן גדול שמת אחד מקרוביו והוא אבל, כשמאכילים אותו את האוכל שאנשים מביאים לו (שהאבל אינו אוכל משלו אלא אוכל משל אחרים)**, כל העם מסובין על הארץ –** כל העם הבאים לנחם את הכוהן הגדול באבלו ואוכלים עימו יושבים על הארץ,**** להשתתף עימו באבלו, **והוא מיסב על הספסל –** אבל הכוהן הגדול יושב על ספסל, משום שאין כבודו לשבת בפני העם על מיטה כפויה, ולכן הוא יושב על ספסל שאין צריך לכפותו**.** ויש ללמוד מהמשנה: **בכהן גדול –** רק כוהן גדול מותר לשבת על ספסל כשהוא אבל**; הא בכהן הדיוט - לא! –** אבל כוהן הדיוט אסור לשבת על ספסל כשהוא אבל, וכל שכן שאר אדם מישראל. **וברבים –** רק בפני הרבים כוהן גדול מותר לשבת על ספסל כשהוא אבל**; הא ביחיד - לא! –** אבל כשהכוהן הגדול לבדו הוא אסור לשבת על ספסל. הרי שאבל אסור לשבת על ספסל, והוא הדין שאסור לישון על ספסל, שלא כדברי הברייתא שאמרה, שאבל מותר לישון על ספסל, אם הוא כופה את המיטה.
+ואומרים: **מתניתא לא אמרה כן –** המשנה (שלהלן) לא אמרה כך (כדברי הברייתא)**, אלא** כך אמרה המשנה (סנהדרין ב,א)**: וכשמברין אותו –** כוהן גדול שמת אחד מקרוביו והוא אבל, כשמאכילים אותו את האוכל שאנשים מביאים לו (שהאבל אינו אוכל משלו אלא אוכל משל אחרים)**, כל העם מסובין על הארץ –** כל העם הבאים לנחם את הכוהן הגדול באבלו ואוכלים עימו יושבים על הארץ, להשתתף עימו באבלו, **והוא מיסב על הספסל –** אבל הכוהן הגדול יושב על ספסל, משום שאין כבודו לשבת בפני העם על מיטה כפויה, ולכן הוא יושב על ספסל שאין צריך לכפותו**.** ויש ללמוד מהמשנה: **בכהן גדול –** רק כוהן גדול מותר לשבת על ספסל כשהוא אבל**; הא בכהן הדיוט - לא! –** אבל כוהן הדיוט אסור לשבת על ספסל כשהוא אבל, וכל שכן שאר אדם מישראל. **וברבים –** רק בפני הרבים כוהן גדול מותר לשבת על ספסל כשהוא אבל**; הא ביחיד - לא! –** אבל כשהכוהן הגדול לבדו הוא אסור לשבת על ספסל. הרי שאבל אסור לשבת על ספסל, והוא הדין שאסור לישון על ספסל, שלא כדברי הברייתא שאמרה, שאבל מותר לישון על ספסל, אם הוא כופה את המיטה.
 
 ומעירים: **ולא עבדין כן –** ואין עושים כך (העם אינם עושים כמו מה שיש ללמוד מהמשנה, אלא הם עושים כדברי הברייתא שאמרה, שאבל מותר לישון על ספסל, אם הוא כופה את המיטה, והם כופים את המיטות וישנים על ספסל)**.**
 
@@ -23186,7 +23186,7 @@ footnotes:
 
 ומספרים: **חד תלמיד מן דרבי מנא** (אמורא ארץ ישראלי בדור השני) **הורי לחד מן קריבוי דנשייא: –** תלמיד אחד מן (התלמידים) של רבי מנא הורה (פסק הלכה) לאחד מן הקרובים של הנשיא (שהיה אבל): **משהוא זוקפה –** מזמן שהאבל זוקף את המיטה בערב שבת**, שוב אינו כופה –** אין האבל כופה את המיטה עוד במוצאי שבת, שבטלה ממנו חובת כפיית המיטה**.**
 
-ואומרים: **כמה ימים היה לו? –** כמה ימים של אבלות לפני השבת היו לו לאחד מן הקרובים של הנשיא, שהורה לו התלמיד שאינו חוזר וכופה את המיטה אחר השבת? **- רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי) אמר **בשם רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**: שני ימים היה לו –** שני ימים של אבלות היו לו, שכפה את המיטה שני ימים קודם השבת; וכל שכן אם כפה את המיטה שלושה ימים או יותר קודם השבת, אבל אם כפה את המיטה יום אחד בלבד קודם השבת, חוזר וכופה אחר השבת, שלא בטלה ממנו חובת כפיית המיטה**. רבי בא** (רבי אבא, אמורא בדור השלישי) אמר **בשם רבי אמי** (אמורא ארץ ישראלי בדור השלישי)**;** וכן **רבי יעקב בר זבדי** (אמורא ארץ ישראלי בדור הרביעי)**** אמר **בשם רבי יצחק** (אמורא ארץ ישראלי בדור השני-השלישי)**: שלשה –** שלושה ימים של אבלות היו לו, שכפה את המיטה שלושה ימים קודם השבת; אבל אם כפה את המיטה יום אחד או שני ימים קודם השבת, חוזר וכופה אחר השבת**.**
+ואומרים: **כמה ימים היה לו? –** כמה ימים של אבלות לפני השבת היו לו לאחד מן הקרובים של הנשיא, שהורה לו התלמיד שאינו חוזר וכופה את המיטה אחר השבת? **- רבי יעקב בר אחא** (אמורא ארץ ישראלי בדור השלישי-הרביעי) אמר **בשם רבי יסא** (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**: שני ימים היה לו –** שני ימים של אבלות היו לו, שכפה את המיטה שני ימים קודם השבת; וכל שכן אם כפה את המיטה שלושה ימים או יותר קודם השבת, אבל אם כפה את המיטה יום אחד בלבד קודם השבת, חוזר וכופה אחר השבת, שלא בטלה ממנו חובת כפיית המיטה**. רבי בא** (רבי אבא, אמורא בדור השלישי) אמר **בשם רבי אמי** (אמורא ארץ ישראלי בדור השלישי)**;** וכן **רבי יעקב בר זבדי** (אמורא ארץ ישראלי בדור הרביעי) אמר **בשם רבי יצחק** (אמורא ארץ ישראלי בדור השני-השלישי)**: שלשה –** שלושה ימים של אבלות היו לו, שכפה את המיטה שלושה ימים קודם השבת; אבל אם כפה את המיטה יום אחד או שני ימים קודם השבת, חוזר וכופה אחר השבת**.**
 
 ומספרים: **רבי חיננא בר פפא** (אמורא ארץ ישראלי בדור השלישי) **הורי –** הורה (פסק הלכה), **[שלא** (מילה זו הושלמה לפי הענין)**] לכפותה –** שלא יחזור האבל ויכפה את המיטה אחר השבת**, אפילו יום אחד –** אפילו לא כפה את המיטה אלא יום אחד בלבד קודם השבת, שלא כדברי האמוראים לעיל**, ואיתחמי ליה: –** ונראה לו (הראו לו מן השמים בחלום את הכתוב בענין העונש לאיש האלוהים על שעבר על מצות ה'): **"יַעַן כִּי מָרִיתָ** פִּי ה' (לא שמעת בקול ה') וְלֹא שָׁמַרְתָּ אֶת הַמִּצְוָה אֲשֶׁר צִוְּךָ ה' אֱלֹהֶיךָ**"** (מלכים א יג,כא) **–** כך הראו לרבי חיננא בר פפא על שהורה שלא כהלכה**.**
 
@@ -23333,7 +23333,7 @@ footnotes:
 
 **אמר רבי שמואל בר רב יצחק** (אמורא בדור השלישי)**: יום הכיפורים שחל להיות בשבת - מראין בו פנים –** מותר לרבים להראות פנים לאבל ביום הכיפורים שחל להיות בשבת. רבי שמואל בר רב יצחק אינו חולק על הברייתא, אלא מגביל אותה ליום הכיפורים שחל להיות בחול**.**
 
-ואומרים: ההלכה שאמר רבי שמואל בר רב יצחק, שיום הכיפורים שחל להיות בשבת - מראים בו פנים, היא **כהדא:** – כזאת (כמו העובדה הזאת): **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי) **הוה ליה עובדא –** היה לו מעשה (אירע לו מקרה מוות)**. סלקון רבנן לגביה מיחמיא ליה אפין בצומא רבא –** עלו חכמים אצלו (לביתו) להראות לו פנים בצום הגדול (ביום הכיפורים, והוא חל בשבת, ועשו חכמים כדברי רבי שמואל בר רב יצחק)**. אמר לון: –** אמר להם (רבי חזקיה לחכמים): **כלום** (וכי) **אמרון** (אמרו) **אין מראין פנים לא בראש השנה ולא ביום הכיפורים לא** (שלא) **מפני התפילה?! –** וכי אמרו, שאסור להראות פנים לאבל בראש השנה וביום הכיפורים שלא מפני התפילה (אלא מפני דבר אחר)?! הרי אמרו, שאסור להראות פנים לאבל בראש השנה וביום הכיפורים רק מפני התפילה (שמאריכים בהם בתפילה, ואין להם פנאי אחרי התפילה ללכת אצל האבל לביתו כדי להראות לו פנים, אבל בשבת שאין מאריכים בה בתפילה מראים פנים).**** וכיון שאין מראים פנים ביום הכיפורים מפני התפילה, וכי **שנייא היא –** שונה היא **יום הכיפורים שחל להיות בשבת, שנייא היא –** שונה היא **יום הכיפורים שחל להיות בחול?!** (בתמיהה) **–** וכי יום הכיפורים שחל להיות בשבת ויום הכיפורים שחל להיות בחול שונים זה מזה בתפילה?! והרי בין שחל בשבת ובין שחל בחול מאריכים בו בתפילה! ולכן אף יום הכיפורים שחל להיות בשבת - אין מראים בו פנים. הרי שרבי חזקיה חלוק על רבי שמואל בר רב יצחק (על פי רמב"ן בתורת האדם)**.**
+ואומרים: ההלכה שאמר רבי שמואל בר רב יצחק, שיום הכיפורים שחל להיות בשבת - מראים בו פנים, היא **כהדא:** – כזאת (כמו העובדה הזאת): **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי) **הוה ליה עובדא –** היה לו מעשה (אירע לו מקרה מוות)**. סלקון רבנן לגביה מיחמיא ליה אפין בצומא רבא –** עלו חכמים אצלו (לביתו) להראות לו פנים בצום הגדול (ביום הכיפורים, והוא חל בשבת, ועשו חכמים כדברי רבי שמואל בר רב יצחק)**. אמר לון: –** אמר להם (רבי חזקיה לחכמים): **כלום** (וכי) **אמרון** (אמרו) **אין מראין פנים לא בראש השנה ולא ביום הכיפורים לא** (שלא) **מפני התפילה?! –** וכי אמרו, שאסור להראות פנים לאבל בראש השנה וביום הכיפורים שלא מפני התפילה (אלא מפני דבר אחר)?! הרי אמרו, שאסור להראות פנים לאבל בראש השנה וביום הכיפורים רק מפני התפילה (שמאריכים בהם בתפילה, ואין להם פנאי אחרי התפילה ללכת אצל האבל לביתו כדי להראות לו פנים, אבל בשבת שאין מאריכים בה בתפילה מראים פנים). וכיון שאין מראים פנים ביום הכיפורים מפני התפילה, וכי **שנייא היא –** שונה היא **יום הכיפורים שחל להיות בשבת, שנייא היא –** שונה היא **יום הכיפורים שחל להיות בחול?!** (בתמיהה) **–** וכי יום הכיפורים שחל להיות בשבת ויום הכיפורים שחל להיות בחול שונים זה מזה בתפילה?! והרי בין שחל בשבת ובין שחל בחול מאריכים בו בתפילה! ולכן אף יום הכיפורים שחל להיות בשבת - אין מראים בו פנים. הרי שרבי חזקיה חלוק על רבי שמואל בר רב יצחק (על פי רמב"ן בתורת האדם)**.**
 
 **צומא רבא**
 בירושלמי ובמדרשי האגדה יום הכיפורים נקרא "צומא רבא" - הצום הגדול. נראה שהוסיפו לו את הכינוי "הגדול", כדי להבחין בינו לבין צומות אחרים שנקראו אף הם בכינוי הסתמי "צום". בבבלי ראש השנה כא,א מצאנו שיום הכיפורים נקרא בארץ ישראל "יומא רבה".
@@ -23490,7 +23490,7 @@ footnotes:
 
 ואומרים: **אי זהו תלמיד חכם** (ב"שרידי הירושלמי": תלמיד חכמין) **–** מי הוא תלמיד של חכמים**?** (מי יכול להיחשב כתלמיד של חכמים?) **- חזקיה** (אמורא ארץ ישראלי בדור הראשון) **אמר: כל ששנה הלכות** (המשניות של התנאים) **ועד** (נראה שצריך לומר: **ועוד**, וכן הוא בדפוסים) **תורה –** כל ששנה הלכות, והוסף על זה תורה – כלומר, מדרש תורה (מדרשי ההלכה של התנאים שדרשו את פסוקי התורה). לדעת חזקיה, תלמיד של חכמים הוא זה ששנה הלכות בעיקר וגם שנה מדרש כתוספת**. - אמר ליה –** אמר לו (לחזקיה) **רבי יוסה** (רבי אסי, אמורא ארץ ישראלי בדור השלישי)**: הדא דת** (דאת) **אמר –** זאת (המימרה) שאתה אומר (שתלמיד של חכמים הוא זה ששנה הלכות ומדרש), **- בראשונה** (בתחילה, בימים שעברו)**; אבל עכשיו** (עתה, בזמן הזה) **- אפילו הלכות –** תלמיד של חכמים הוא אף זה ששנה הלכות בלבד בלא מדרש**.**
 
-**רבי אבהו** (אמורא ארץ ישראלי בדור השלישי)**** אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: כל שהוא מבטל עסקיו מפני משנתו –** תלמיד של חכמים הוא זה שמפסיק את עבודתו בגלל משנתו (המשניות של התנאים) שחפץ לשנות אותה**.**
+**רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: כל שהוא מבטל עסקיו מפני משנתו –** תלמיד של חכמים הוא זה שמפסיק את עבודתו בגלל משנתו (המשניות של התנאים) שחפץ לשנות אותה**.**
 
 **תני: –** שנוי (שנו ברייתא): **כל ששואלין אותו והוא משיב –** תלמיד של חכמים הוא זה ששואלים אותו הלכה במשנתו ששנה והוא יודע להשיב על ההלכה שנשאל**. - אמר רבי** (ב"שרידי הירושלמי": **רב**) **הושעיה** (אמורא בדור השלישי-הרביעי)**: כגון אנן, דרבבינן** (צריך לומר: דרב**נ**ינן) **משגחין עלינן ואנן מתיבין לון –** כגון אנו (התלמידים), שרבותינו משגיחים (נותנים דעתם) עלינו (ששואלים אותנו במשנתנו שהם שונים לנו) ואנו משיבים להם**.**
 
@@ -23569,7 +23569,7 @@ footnotes:
 
 שנינו בברייתא לעיל בענין קרעים האסורים באיחוי: הקורע **על הנשיא ועל אב בית דין ועל שמועות הרעות.**
 
-ואומרים: **מניין? –** מהו המקור שלמדים ממנו, שחובה לקרוע על הנשיא ועל אב בית דין ועל שמועות רעות? **-** נאמר (בענין אבל דויד ואנשיו על מות שאול המלך): **"וַיַּחֲזֵק דָּוִד בִּבְגָדָיו וַיִּקְרָעֵם וְגַם כָּל הָאֲנָשִׁים אֲשֶׁר אִתּוֹ, וַיִּסְפְּדוּ וַיִּבְכּוּ וַיָּצֻמוּ עַד הָעָרֶב עַל שָׁאוּל וְעַל יְהוֹנָתָן בְּנוֹ וְעַל עַם י'י וְעַל בֵּית יִשְׂרָאֵל כִּי נָפְלוּ בֶּחָרֶב"** (שמואל ב א,יא-יב),**** ומבארים את הלימוד מן הכתוב: **"על שאול" - זה הנשיא –** שהרי שאול היה מלך**, "ועל יהונתן בנו" - זה אב בית דין –** שיהונתן היה חכם וגדול בתורה**, "ועל עם י'י ועל בית ישראל כי נפלו בחרב" - אלו שמועות הרעות –** ששמעו את הבשורה הנוראה על בני ישראל שנפלו במלחמה. דויד ואנשיו קרעו עליהם את בגדיהם, ומכאן שחובה לקרוע על כל אחד מהם**.**
+ואומרים: **מניין? –** מהו המקור שלמדים ממנו, שחובה לקרוע על הנשיא ועל אב בית דין ועל שמועות רעות? **-** נאמר (בענין אבל דויד ואנשיו על מות שאול המלך): **"וַיַּחֲזֵק דָּוִד בִּבְגָדָיו וַיִּקְרָעֵם וְגַם כָּל הָאֲנָשִׁים אֲשֶׁר אִתּוֹ, וַיִּסְפְּדוּ וַיִּבְכּוּ וַיָּצֻמוּ עַד הָעָרֶב עַל שָׁאוּל וְעַל יְהוֹנָתָן בְּנוֹ וְעַל עַם י'י וְעַל בֵּית יִשְׂרָאֵל כִּי נָפְלוּ בֶּחָרֶב"** (שמואל ב א,יא-יב), ומבארים את הלימוד מן הכתוב: **"על שאול" - זה הנשיא –** שהרי שאול היה מלך**, "ועל יהונתן בנו" - זה אב בית דין –** שיהונתן היה חכם וגדול בתורה**, "ועל עם י'י ועל בית ישראל כי נפלו בחרב" - אלו שמועות הרעות –** ששמעו את הבשורה הנוראה על בני ישראל שנפלו במלחמה. דויד ואנשיו קרעו עליהם את בגדיהם, ומכאן שחובה לקרוע על כל אחד מהם**.**
 
 ב**בבלי מועד קטן** כו,א אמרו: נשיא ואב בית דין ושמועות הרעות - מנלן? - דכתיב: "ויחזק דויד בבגדיו ויקרעם וגם כל האנשים אשר איתו, ויספדו ויבכו ויצומו עד הערב על שאול ועל יהונתן בנו ועל עם ה' ועל בית ישראל כי נפלו בחרב" (שמואל ב א). "שאול" - זה נשיא (רש"י: מלך), "יהונתן" - זה אב בית דין (רש"י: שחכם היה), "על עם ה' ועל בית ישראל" - אלו שמועות הרעות. - אמר ליה רב בר שבא לרב כהנא: ואימא עד דהוו כולהו! - אמר ליה: "על" "על" הפסיק הענין (ר"ח: לומר שקורעים על כל אחד ואחד בפני עצמו. ריטב"א: איהו קריעה אחת קרע לכולם, כיון שכולם באו לו בבת אחת, וכולם סגנון אחד ושיעור אחד, אלא דייתורא ד"על" "על" הפסיק הענין, לומר כי על כל אחד מהם ראוי לקרוע).
 
@@ -23592,7 +23592,7 @@ footnotes:
 
 נאמר (בענין אבל חזקיהו המלך על דברי רבשקה): **"וַיְהִי כִּשְׁמֹעַ הַמֶּלֶךְ חִזְקִיָּהוּ (את דברי רבשקה** (מילים אלו אינן בכתוב)**) וַיִּקְרַע אֶת בְּגָדָיו"** (מלכים ב יט,א וישעיהו לז,א) **–** חזקיהו קרע את בגדיו על ששמע דברי חירוף וגידוף כלפי ה' מפי רבשקה, שנשלח אליו על ידי סנחריב מלך אשור. ומכאן שחובה לקרוע על קללת השם**.**
 
-ושואלים: **מהו לקרוע על קללת הגוי? –** האם חובה לקרוע כששומע גוי שמקלל שם שמים? **-** ומשיבים: **מאן דאמר: –** מי שאמר: **רבשקה גוי היה - קורעין –** יש ללמוד מחזקיהו, שקרע על דברי רבשקה, שחובה לקרוע כששומע גוי שמקלל שם שמים**; ומאן דאמר: –** מי שאמר:**** רבשקה **יהודי** (במקבילה: ישראל) **היה - אין קורעין –** אין ללמוד מחזקיהו, שקרע על דברי רבשקה, שחובה לקרוע כששומע גוי שמקלל שם שמים**.**
+ושואלים: **מהו לקרוע על קללת הגוי? –** האם חובה לקרוע כששומע גוי שמקלל שם שמים? **-** ומשיבים: **מאן דאמר: –** מי שאמר: **רבשקה גוי היה - קורעין –** יש ללמוד מחזקיהו, שקרע על דברי רבשקה, שחובה לקרוע כששומע גוי שמקלל שם שמים**; ומאן דאמר: –** מי שאמר: רבשקה **יהודי** (במקבילה: ישראל) **היה - אין קורעין –** אין ללמוד מחזקיהו, שקרע על דברי רבשקה, שחובה לקרוע כששומע גוי שמקלל שם שמים**.**
 
 **תני –** שנה **רבי הושעיה** (מגדולי אמוראי ארץ ישראל בדור הראשון)**: אחד ששמע קללת השם מישראל** (יהודי) **ואחד ששמע קללת השם מן הגוי –** גם זה וגם זה, **- חייב לקרוע. -** ואומרים: **מה טעם? –** מה המקור בכתוב לדבר זה? **-** נאמר (בתשובת ה' לירמיהו על תפילתו לאחר קנין השדה): **"הִנֵּה אֲנִי י'י אֱלֹהֵי כָּל בָּשָׂר הֲמִמֶּנִּי יִפָּלֵא כָּל דָּבָר"** (ירמיהו לב,כז) **–** ה', שהוא אלוהי כל בני האדם, אין דבר שלא יוכל לעשותו או שהוא נסתר ממנו. הרי שה' הוא גם אלוהי הגויים ואינו רק אלוהי ישראל, ולכן חובה לקרוע כששומע גוי שמקלל שם שמים, כשם שחובה לקרוע כששומע ישראל שמקלל שם שמים**.**
 
@@ -23602,9 +23602,9 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:9](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:9)
 
 
-ושואלים: **מהו לקרוע בזמן הזה? –** האם חובה לקרוע על קללת השם מן הגוי בזמן הזה? **-** ומשיבים: **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי)**** אמר בשם **רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**** שאמר **[**במקבילה נוסף: **בשם רבי חייה בר בא** (אמורא ארץ ישראלי בדור השלישי)**,** וכן **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי)**** אמר בשם **רבי ירמיה** שאמר**] בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: משרבו הגודפנין –** מזמן שהגויים המגדפים את שם ה' היו מרובים**, פסקו מלקרוע –** חדלו מלקרוע על קללת השם מן הגוי (במסירה שלפנינו השמיט הסופר כאן מ"רבי ירמיה" עד "רבי ירמיה" בשל דמיון המילים)**.**
+ושואלים: **מהו לקרוע בזמן הזה? –** האם חובה לקרוע על קללת השם מן הגוי בזמן הזה? **-** ומשיבים: **רבי יוסה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) אמר בשם **רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) שאמר **[**במקבילה נוסף: **בשם רבי חייה בר בא** (אמורא ארץ ישראלי בדור השלישי)**,** וכן **רבי חזקיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי ירמיה** שאמר**] בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: משרבו הגודפנין –** מזמן שהגויים המגדפים את שם ה' היו מרובים**, פסקו מלקרוע –** חדלו מלקרוע על קללת השם מן הגוי (במסירה שלפנינו השמיט הסופר כאן מ"רבי ירמיה" עד "רבי ירמיה" בשל דמיון המילים)**.**
 
-ושואלים: **מהו לקרוע על הכינויים? –** האם חובה לקרוע על קללת השם, כשהמגדף מקלל את אחד מהכינויים של ה' (כגון: רחום, חנון, ארך אפיים) ולא את השם המיוחד של ה'? (הגרסה במקבילה בסנהדרין: מהו לקרוע על הכינויים בזמן הזה?) **-** ומשיבים: **נישמעינה מן הדא:** – נלמד אותה (את ההלכה במקרה זה) מן זאת (העובדה): **רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני) **הוה מהלך באיסרטא** (באסטרטא)**** – היה מהלך ברחוב**. איזדמן ליה חד כותיי** – הזדמן לו כותי (שומרוני) אחד**, והוה מגדף והוא קרע** – והיה (הכותי) מגדף (מקלל את אחד מהכינויים של ה'), והוא (רבי שמעון בן לקיש) קורע**, מגדף והוא קרע** – (ושוב היה הכותי) מגדף, והוא (רבי שמעון בן לקיש) קורע**. נחת ליה מן חמרא ויהב ליה חד מרתוקא גו ליביה** – ירד לו (רבי שמעון בן לקיש) מן החמור, ונתן לו (לכותי) מכת אגרוף אחת בליבו**, אמר ליה:** – אמר לו (רבי שמעון בן לקיש לכותי): **רשע** (במקבילה: בר כותיי)**, אית לאימך מאנין מספקא לי?!** – וכי יש לאימך בגדים לספק (לתת די הצורך) לי (תמורת אלה שקרעתי בגללך)?! **- הדא אמרה:** – זאת אומרת (הסק מכאן (מהמעשה הזה)): **שקורעין על הכינויין –** שיש חובה לקרוע על קללת השם, כשהמגדף מקלל את אחד מהכינויים של ה', שהרי הכותי הזה גידף את אחד מהכינויים של ה', ורבי שמעון בן לקיש קרע עליו**, ושקורעין בזמן הזה –** ושיש חובה לקרוע על קללת השם מן הגוי בזמן הזה, שכן כותי דינו כגוי. רבי שמעון בן לקיש חלוק על רבי יוחנן, שאמר לעיל שאין חובה לקרוע על קללת השם מן הגוי בזמן הזה**.**
+ושואלים: **מהו לקרוע על הכינויים? –** האם חובה לקרוע על קללת השם, כשהמגדף מקלל את אחד מהכינויים של ה' (כגון: רחום, חנון, ארך אפיים) ולא את השם המיוחד של ה'? (הגרסה במקבילה בסנהדרין: מהו לקרוע על הכינויים בזמן הזה?) **-** ומשיבים: **נישמעינה מן הדא:** – נלמד אותה (את ההלכה במקרה זה) מן זאת (העובדה): **רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני) **הוה מהלך באיסרטא** (באסטרטא) – היה מהלך ברחוב**. איזדמן ליה חד כותיי** – הזדמן לו כותי (שומרוני) אחד**, והוה מגדף והוא קרע** – והיה (הכותי) מגדף (מקלל את אחד מהכינויים של ה'), והוא (רבי שמעון בן לקיש) קורע**, מגדף והוא קרע** – (ושוב היה הכותי) מגדף, והוא (רבי שמעון בן לקיש) קורע**. נחת ליה מן חמרא ויהב ליה חד מרתוקא גו ליביה** – ירד לו (רבי שמעון בן לקיש) מן החמור, ונתן לו (לכותי) מכת אגרוף אחת בליבו**, אמר ליה:** – אמר לו (רבי שמעון בן לקיש לכותי): **רשע** (במקבילה: בר כותיי)**, אית לאימך מאנין מספקא לי?!** – וכי יש לאימך בגדים לספק (לתת די הצורך) לי (תמורת אלה שקרעתי בגללך)?! **- הדא אמרה:** – זאת אומרת (הסק מכאן (מהמעשה הזה)): **שקורעין על הכינויין –** שיש חובה לקרוע על קללת השם, כשהמגדף מקלל את אחד מהכינויים של ה', שהרי הכותי הזה גידף את אחד מהכינויים של ה', ורבי שמעון בן לקיש קרע עליו**, ושקורעין בזמן הזה –** ושיש חובה לקרוע על קללת השם מן הגוי בזמן הזה, שכן כותי דינו כגוי. רבי שמעון בן לקיש חלוק על רבי יוחנן, שאמר לעיל שאין חובה לקרוע על קללת השם מן הגוי בזמן הזה**.**
 
 עד כאן המקבילה בירושלמי סנהדרין.
 
@@ -23632,7 +23632,7 @@ footnotes:
 
 שנינו בברייתא לעיל בענין קרעים האסורים באיחוי: הקורע **על שריפת התורה.**
 
-ואומרים: **מניין? –** מהו המקור שלמדים ממנו, שחובה לקרוע על שריפת התורה? **-** נאמר (בענין שריפת המגילה של ירמיהו): **"וַיְהִי כִּקְרוֹא יְהוּדִי שָׁלֹשׁ דְּלָתוֹת וְאַרְבָּעָה"** (ירמיהו לו,כג)**** – לאחר שקרא יהודי (כך היה שמו) "שלוש דלתות וארבעה" (המשך הפסוק מובא להלן)**. מהו "שלש דלתות וארבעה"?** – מה פירוש המילים הללו? - **תלת ארבע פסיקן** – שלושה ארבעה פסוקים ("דלתות" הם פסוקים, ו"שלוש דלתות וארבעה" פירושו: שלושה פסוקים והפסוק הרביעי). במגילה היו כתובות נבואות הפורענות שניבא ירמיהו. ולדברי חכמינו, המגילה היתה ספר "איכה", ויהודי קרא לפני המלך יהויקים את ארבעת הפסוקים הראשונים של ספר "איכה"**. כיון שהגיע לפסוק החמישי: "**הָיוּ צָרֶיהָ לְרֹאשׁ (לשליטים בה) אֹיְבֶיהָ שָׁלוּ (היו שלווים) **כִּי י'י הוֹגָהּ** (הביא עליה יגון) **עַל רֹב פְּשָׁעֶיהָ"** (איכה א,ה)**** – כשהגיע יהודי לפסוק החמישי של ספר "איכה" וקרא אותו לפני המלך**, מיד: "יִקְרָעֶהָ בְּתַעַר הַסֹּפֵר וְהַשְׁלֵךְ אֶל הָאֵשׁ אֲשֶׁר אֶל הָאָח** עַד תֹּם כָּל הַמְּגִלָּה עַל הָאֵשׁ אֲשֶׁר עַל הָאָח, **וְלֹא פָחֲדוּ וְלֹא קָרְעוּ אֶת בִּגְדֵיהֶם** הַמֶּלֶךְ וְכָל עֲבָדָיו הַשֹּׁמְעִים אֵת כָּל הַדְּבָרִים הָאֵלֶּה**"** (ירמיהו לו,כג-כד)**** – המלך קרע את המגילה בסכין של סופרים והשליך את הקרעים אל האש עד שנשרפה המגילה כליל, והמלך ועבדיו לא נתייראו מתוכן דברי המגילה ששמעו וגם לא קרעו את בגדיהם. הכתוב, המספר שלא קרעו את בגדיהם כשראו שנשרפה המגילה שיש בה אזכרות שם ה', בא לומר שהם היו צריכים לעשות כך (האזכרה שבפסוק החמישי היא הראשונה שבספר "איכה"). ומכאן שחובה לקרוע על שריפת התורה**.**
+ואומרים: **מניין? –** מהו המקור שלמדים ממנו, שחובה לקרוע על שריפת התורה? **-** נאמר (בענין שריפת המגילה של ירמיהו): **"וַיְהִי כִּקְרוֹא יְהוּדִי שָׁלֹשׁ דְּלָתוֹת וְאַרְבָּעָה"** (ירמיהו לו,כג) – לאחר שקרא יהודי (כך היה שמו) "שלוש דלתות וארבעה" (המשך הפסוק מובא להלן)**. מהו "שלש דלתות וארבעה"?** – מה פירוש המילים הללו? - **תלת ארבע פסיקן** – שלושה ארבעה פסוקים ("דלתות" הם פסוקים, ו"שלוש דלתות וארבעה" פירושו: שלושה פסוקים והפסוק הרביעי). במגילה היו כתובות נבואות הפורענות שניבא ירמיהו. ולדברי חכמינו, המגילה היתה ספר "איכה", ויהודי קרא לפני המלך יהויקים את ארבעת הפסוקים הראשונים של ספר "איכה"**. כיון שהגיע לפסוק החמישי: "**הָיוּ צָרֶיהָ לְרֹאשׁ (לשליטים בה) אֹיְבֶיהָ שָׁלוּ (היו שלווים) **כִּי י'י הוֹגָהּ** (הביא עליה יגון) **עַל רֹב פְּשָׁעֶיהָ"** (איכה א,ה) – כשהגיע יהודי לפסוק החמישי של ספר "איכה" וקרא אותו לפני המלך**, מיד: "יִקְרָעֶהָ בְּתַעַר הַסֹּפֵר וְהַשְׁלֵךְ אֶל הָאֵשׁ אֲשֶׁר אֶל הָאָח** עַד תֹּם כָּל הַמְּגִלָּה עַל הָאֵשׁ אֲשֶׁר עַל הָאָח, **וְלֹא פָחֲדוּ וְלֹא קָרְעוּ אֶת בִּגְדֵיהֶם** הַמֶּלֶךְ וְכָל עֲבָדָיו הַשֹּׁמְעִים אֵת כָּל הַדְּבָרִים הָאֵלֶּה**"** (ירמיהו לו,כג-כד) – המלך קרע את המגילה בסכין של סופרים והשליך את הקרעים אל האש עד שנשרפה המגילה כליל, והמלך ועבדיו לא נתייראו מתוכן דברי המגילה ששמעו וגם לא קרעו את בגדיהם. הכתוב, המספר שלא קרעו את בגדיהם כשראו שנשרפה המגילה שיש בה אזכרות שם ה', בא לומר שהם היו צריכים לעשות כך (האזכרה שבפסוק החמישי היא הראשונה שבספר "איכה"). ומכאן שחובה לקרוע על שריפת התורה**.**
 
 ב**בבלי מועד קטן** כו,א אמרו: ספר תורה שנשרף מנלן? - דכתיב: "ויהי כקרוא יהודי שלוש דלתות וארבעה (רש"י: ארבעה פסוקים) יקרעה בתער הסופר והשלך אל האש אשר אל האח" וגו' (ירמיהו לו). מאי "שלוש דלתות וארבעה"? - אמרו ליה ליהויקים: כתב ירמיה ספר קינות. - אמר להו: מה כתיב ביה? - אמרו ליה: "איכה ישבה בדד" (איכה א). - אמר להו: אנא מלכא (רש"י: ואמלכא לא כתיב כלום). - אמרו ליה: "בכו תבכה בלילה" (שם). - אמר להו: אנא מלכא. - "גלתה יהודה מעוני" (שם). - אנא מלכא. - "דרכי ציון אבלות" (שם). - אנא מלכא. - "היו צריה לראש" (שם) (רש"י: שהגוי ראש ולא אתה). - אמר להו: מאן אמרה? - "כי ה' הוגה על רוב פשעיה" (שם). - מיד קדר כל אזכרות שבה ושרפן באש. והיינו דכתיב: "ולא פחדו ולא קרעו את בגדיהם" (ירמיהו לו), מכלל דבעו למקרע. - אמר ליה רב פפא לאביי: אימר משום שמועות הרעות (רש"י: על הגלות, איבעי למקרע)! - אמר ליה: שמועות רעות בההיא שעתא מי הוו?
 
@@ -23648,7 +23648,7 @@ footnotes:
 
 ומספרים: **אמר רבי אבהו** (אמורא ארץ ישראלי בדור השלישי)**: יבא עלי** – ביטוי של שבועה שפירושו: יבוא עלי דבר רע (וקיצר בלשון השבועה, כדי שלא להוציא מפיו דבר רע על עצמו)**, אם טעמתי כלום** (משהו) **כל אותו היום** – כוונת רבי אבהו לומר, שצם ולא אכל ולא שתה כלום ביום ששמע שמת תלמיד חכם**.**
 
-ומספרים עוד: **רבי יונה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **הוה בצור** – היה בצור (עיר בגליל הלבנוני)**, שמע דדמך בריה דרבי אבהו** (ב"שרידי הירושלמי" ובירושלמי נדרים: דרבי **יוסה**)**** – שמע שנפטר בנו של רבי יוסה**. אף על גב דאכל גובנא ושתא מיא** – אף על פי שאכל גבינה ושתה מים (באותו היום ששמע שנפטר הבן)**, אסקיה צום כל ההוא יומא** – גמר (רבי יונה) אותו בצום את כל אותו היום (שלאחר ששמע שנפטר הבן, צם ולא אכל ולא שתה כלום עד סוף אותו היום)**.**
+ומספרים עוד: **רבי יונה** (מגדולי אמוראי ארץ ישראל בדור הרביעי-החמישי) **הוה בצור** – היה בצור (עיר בגליל הלבנוני)**, שמע דדמך בריה דרבי אבהו** (ב"שרידי הירושלמי" ובירושלמי נדרים: דרבי **יוסה**) – שמע שנפטר בנו של רבי יוסה**. אף על גב דאכל גובנא ושתא מיא** – אף על פי שאכל גבינה ושתה מים (באותו היום ששמע שנפטר הבן)**, אסקיה צום כל ההוא יומא** – גמר (רבי יונה) אותו בצום את כל אותו היום (שלאחר ששמע שנפטר הבן, צם ולא אכל ולא שתה כלום עד סוף אותו היום)**.**
 
 מעשה זה מובא בירושלמי נדרים ח,א. ואמרו שם, שממעשה זה יש ללמוד, שרבי יונה סבור שמתענים תענית שעות.
 
@@ -23686,7 +23686,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:12](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:12)
 
 
-**רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי חלבו** (אמורא בדור השלישי) שאמר בשם **עולא בירייא** שאמר בשם **רבי לעזר** שאמר **בשם רבי חנינה: עתיד הקב"ה לֵיעָשׂוֹת** (להיעשות) **ראש חוֹלָה** (ראש המחול, מנהל המחולות, מנצח על המחולות) **לצדיקים לעתיד לבוא –** באחרית הימים יחולל וירקוד הקב"ה עם הצדיקים, כשהוא באמצע מעגל החוגגים והצדיקים מסביבו. ראש המחול הוא המנצח על הריקודים, ומקומו במרכז העיגול, והכל רוקדים סביבו ומסתכלים בו**. - מה טעם? –** מה המקור בכתוב לדבר זה? **-** נאמר: **"שִׁיתוּ לִבְּכֶם לְחֵילָה"** (תהילים מח,יד) **–** שימו ליבכם והתבוננו בחיל (חומה) שלה (של ירושלים) – כך לפי הקרי**,** אבל **'לחולה' כתיב –** כתוב, – שימו ליבכם למחול שעתיד להיות (בספרים שלפנינו גם הכתיב הוא "לחילה". אפשר שלפני בעל הדרשה היה נוסח אחר, או שהכוונה היא: דרוש כאילו כך הוא הכתיב. ואפשר שיש לגרוס: **'לחילה' כתיב** – היה צריך להיות כתוב 'חיל**הּ**' במפיק, וכתוב 'חיל**ה**' בלא מפיק, ולכן דרשו 'חילה' במשמע: חוֹלָה)**. - והצדיקים מראין אותו באצבע –** מצביעים על הקב"ה בשעת הריקוד, **ואומרים: "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד הוּא יְנַהֲגֵנוּ עַל מוּת"** (תהילים מח,טו) **–** דרשו לשון "זה", שהוא כינוי רומז למי שמראים עליו**, -** ומבארים את המילים "על מות" בכמה דרכים (מחלוקת בספרים אם היא מילה אחת או שתי מילים, ולפי הפירושים כאן היא מילה אחת): פירוש אחד: **"עלמות" - בעלימות –** הקב"ה ינהיג אותנו (בריקוד) בחוזק ("עלמות" – עַלְמוּת (כוח עלומים))**;** פירוש שני: **"עלמות" - בזריזות –** הקב"ה ינהיג אותנו (בריקוד) בזריזות (שני הפירושים דומים)**;** פירוש שלישי: **"עלמות" - כאילין עולימתא –** הקב"ה ינהיג אותנו (בריקוד) בזריזות כמו אותן העֲלָמוֹת (נערות, נשים צעירות) המחוללות ומרקדות בזריזות ("עלמות" – עֲלָמוֹת). העלמות האלה היו משתתפות קבועות במשתה, בריקודים ובזמר**.** פירוש רביעי: [**"עלמות" -**] **תירגם עקילס** (מתרגם המקרא ליוונית)**: אתנאסירא** (בירושלמי מגילה: אתאנסייא. אתנסיא – מילה יוונית שפירושה: חיי נצח, אלמוות) **- עולם שאין בו מות –** הקב"ה ינהיג אותנו בעולם שיש בו חיים נצחיים (עקילס תרגם את המילה "עלמות" כאילו כתוב "אַלְמָוֶת" בחילוף אותיות א ו-ע)**.** פירוש חמישי: **והצדיקים מראין אותו באצבע ואומרים: "כי זה אלהים אלהינו עולם ועד הוא ינהגנו עלמות", -** (משפט זה חוזר על האמור לעיל, ונראה שהוא ייתור)**** [**"עלמות" - בשני עולמות**, (כך הוא במקבילה במדרשים)] **הוא ינהגנו** (בהעתקה ראשונה: ניהגנו) **בעולם הזה, הוא ינהגנו לעולם הבא** (בהעתקה ראשונה: לעתיד לבוא) **–** הקב"ה ינהיג אותנו בשני העולמות, העולם הזה והעולם הבא ("עלמות" – עולמות), כלומר, כשם שהוא הנהיג אותנו בעולם הזה, כך הוא ינהיג אותנו גם לעולם הבא. כך יהיו הצדיקים אומרים לעתיד לבוא (הנוסח 'הוא ניהגנו (בעבר) בעולם הזה' בהעתקה ראשונה הוא הנכון. בהעתקה שנייה נכתב 'הוא ינהגנו (בעתיד) בעולם הזה' בהשפעת הפסוק המצוטט לפני כן ובהשפעת המשך המשפט. הנוסח 'לעתיד לבוא' בהעתקה ראשונה מתאים לנוסח הדרשה בתחילתה: 'עתיד הקב"ה ליעשות ראש חולה לצדיקים לעתיד לבוא'. בהעתקה שנייה נכתב 'לעולם הבא' בהשפעת ההנגדה ל'בעולם הזה')**.**
+**רבי ברכיה** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי חלבו** (אמורא בדור השלישי) שאמר בשם **עולא בירייא** שאמר בשם **רבי לעזר** שאמר **בשם רבי חנינה: עתיד הקב"ה לֵיעָשׂוֹת** (להיעשות) **ראש חוֹלָה** (ראש המחול, מנהל המחולות, מנצח על המחולות) **לצדיקים לעתיד לבוא –** באחרית הימים יחולל וירקוד הקב"ה עם הצדיקים, כשהוא באמצע מעגל החוגגים והצדיקים מסביבו. ראש המחול הוא המנצח על הריקודים, ומקומו במרכז העיגול, והכל רוקדים סביבו ומסתכלים בו**. - מה טעם? –** מה המקור בכתוב לדבר זה? **-** נאמר: **"שִׁיתוּ לִבְּכֶם לְחֵילָה"** (תהילים מח,יד) **–** שימו ליבכם והתבוננו בחיל (חומה) שלה (של ירושלים) – כך לפי הקרי**,** אבל **'לחולה' כתיב –** כתוב, – שימו ליבכם למחול שעתיד להיות (בספרים שלפנינו גם הכתיב הוא "לחילה". אפשר שלפני בעל הדרשה היה נוסח אחר, או שהכוונה היא: דרוש כאילו כך הוא הכתיב. ואפשר שיש לגרוס: **'לחילה' כתיב** – היה צריך להיות כתוב 'חיל**הּ**' במפיק, וכתוב 'חיל**ה**' בלא מפיק, ולכן דרשו 'חילה' במשמע: חוֹלָה)**. - והצדיקים מראין אותו באצבע –** מצביעים על הקב"ה בשעת הריקוד, **ואומרים: "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד הוּא יְנַהֲגֵנוּ עַל מוּת"** (תהילים מח,טו) **–** דרשו לשון "זה", שהוא כינוי רומז למי שמראים עליו**, -** ומבארים את המילים "על מות" בכמה דרכים (מחלוקת בספרים אם היא מילה אחת או שתי מילים, ולפי הפירושים כאן היא מילה אחת): פירוש אחד: **"עלמות" - בעלימות –** הקב"ה ינהיג אותנו (בריקוד) בחוזק ("עלמות" – עַלְמוּת (כוח עלומים))**;** פירוש שני: **"עלמות" - בזריזות –** הקב"ה ינהיג אותנו (בריקוד) בזריזות (שני הפירושים דומים)**;** פירוש שלישי: **"עלמות" - כאילין עולימתא –** הקב"ה ינהיג אותנו (בריקוד) בזריזות כמו אותן העֲלָמוֹת (נערות, נשים צעירות) המחוללות ומרקדות בזריזות ("עלמות" – עֲלָמוֹת). העלמות האלה היו משתתפות קבועות במשתה, בריקודים ובזמר**.** פירוש רביעי: [**"עלמות" -**] **תירגם עקילס** (מתרגם המקרא ליוונית)**: אתנאסירא** (בירושלמי מגילה: אתאנסייא. אתנסיא – מילה יוונית שפירושה: חיי נצח, אלמוות) **- עולם שאין בו מות –** הקב"ה ינהיג אותנו בעולם שיש בו חיים נצחיים (עקילס תרגם את המילה "עלמות" כאילו כתוב "אַלְמָוֶת" בחילוף אותיות א ו-ע)**.** פירוש חמישי: **והצדיקים מראין אותו באצבע ואומרים: "כי זה אלהים אלהינו עולם ועד הוא ינהגנו עלמות", -** (משפט זה חוזר על האמור לעיל, ונראה שהוא ייתור) [**"עלמות" - בשני עולמות**, (כך הוא במקבילה במדרשים)] **הוא ינהגנו** (בהעתקה ראשונה: ניהגנו) **בעולם הזה, הוא ינהגנו לעולם הבא** (בהעתקה ראשונה: לעתיד לבוא) **–** הקב"ה ינהיג אותנו בשני העולמות, העולם הזה והעולם הבא ("עלמות" – עולמות), כלומר, כשם שהוא הנהיג אותנו בעולם הזה, כך הוא ינהיג אותנו גם לעולם הבא. כך יהיו הצדיקים אומרים לעתיד לבוא (הנוסח 'הוא ניהגנו (בעבר) בעולם הזה' בהעתקה ראשונה הוא הנכון. בהעתקה שנייה נכתב 'הוא ינהגנו (בעתיד) בעולם הזה' בהשפעת הפסוק המצוטט לפני כן ובהשפעת המשך המשפט. הנוסח 'לעתיד לבוא' בהעתקה ראשונה מתאים לנוסח הדרשה בתחילתה: 'עתיד הקב"ה ליעשות ראש חולה לצדיקים לעתיד לבוא'. בהעתקה שנייה נכתב 'לעולם הבא' בהשפעת ההנגדה ל'בעולם הזה')**.**
 
 ב**בבלי תענית** לא,א אמרו: אמר עולא ביראה אמר רבי אלעזר: עתיד הקב"ה לעשות מחול לצדיקים בגן עדן, והוא עומד באמצע, וכל אחד ואחד (מהצדיקים) מראה עליו (על הקב"ה) באצבעו, שנאמר: "ואמר ביום ההוא הנה אלוהינו זה קיוינו לו ויושיענו זה ה' קיוינו לו נגילה ונשמחה בישועתו" (ישעיהו כה,ט).
 וב**ויקרא רבה** יא,ט, ב**שיר השירים רבה** פרשה א פסוק ג וב**קהלת רבה** פרשה א פסוק יא נאמר: רבי ברכיה ורבי חלבו ועולא ביראה ורבי אלעזר בשם רבי חנינה: עתיד הקב"ה להיות ראש חולה לצדיקים לעתיד לבוא. הדא היא דכתיב: "שיתו ליבכם לחילה (תהילים מח,יד), לחולה [כתיב]. [צדיקים מכאן וצדיקים מכאן והקב"ה באמצע,] והם חלים (רוקדים) לפניו בעלמות (בזריזות, בכוח נעורים) / כעלמות ומראים עליו כאילו (כביכול (להרחקת ההגשמה)) באצבע ואומרים: "כי זה אלוהים אלוהינו עולם ועד הוא ינהגנו עלמות" (תהילים מח,טו) – בעלימות (בכוח נעורים); "עלמות" - בזריזות; "עלמות" - כאילין עולימתא, היך מה דאת אמר: "בתוך עלמות תופפות" (תהילים סח,כו); "עלמות" - תירגם עקילס: אתנסיאה (חיי נצח, אלמוות) - עולם שאין בו מוות; "עלמות" - בשני עולמות, ינהגנו בעולם הזה, ינהגנו לעולם הבא.
@@ -23703,7 +23703,7 @@ footnotes:
 
 שנינו בברייתא לעיל בענין קרעים האסורים באיחוי: הקורע **ועל ירושל**י**ם ועל בית המקדש.**
 
-ואומרים: [ב"שרידי הירושלמי" נוסף: **מניין? –** מהו המקור שלמדים ממנו, שחובה לקרוע על ירושלים ועל בית המקדש? **-**]**** נאמר (בענין רצח העולים לירושלים לאחר רצח גדליהו בן אחיקם): **"וַיָּבֹאוּ אֲנָשִׁים מִשְּׁכֶם מִשִּׁלוֹ וּמִשֹּׁמְרוֹן שְׁמֹנִים אִישׁ מְגֻלְּחֵי זָקָן וּקְרֻעֵי בְגָדִים** וּמִתְגֹּדְדִים וּמִנְחָה וּלְבוֹנָה בְּיָדָם לְהָבִיא בֵּית ה'**"** (ירמיהו מא,ה) **–** אנשים עלו לירושלים, והם גילחו והתגודדו (שרטו שריטות בבשרם, וזה היה מנהג אלילי, שדבקו בו בישראל וביהודה) וקרעו בגדיהם לאות אבל על החורבן. מכאן שחובה לקרוע על ירושלים ועל בית המקדש**.**
+ואומרים: [ב"שרידי הירושלמי" נוסף: **מניין? –** מהו המקור שלמדים ממנו, שחובה לקרוע על ירושלים ועל בית המקדש? **-**] נאמר (בענין רצח העולים לירושלים לאחר רצח גדליהו בן אחיקם): **"וַיָּבֹאוּ אֲנָשִׁים מִשְּׁכֶם מִשִּׁלוֹ וּמִשֹּׁמְרוֹן שְׁמֹנִים אִישׁ מְגֻלְּחֵי זָקָן וּקְרֻעֵי בְגָדִים** וּמִתְגֹּדְדִים וּמִנְחָה וּלְבוֹנָה בְּיָדָם לְהָבִיא בֵּית ה'**"** (ירמיהו מא,ה) **–** אנשים עלו לירושלים, והם גילחו והתגודדו (שרטו שריטות בבשרם, וזה היה מנהג אלילי, שדבקו בו בישראל וביהודה) וקרעו בגדיהם לאות אבל על החורבן. מכאן שחובה לקרוע על ירושלים ועל בית המקדש**.**
 
 מביאים ברייתא: **אחד ששמע שחרבה ירושל**י**ם ואחד הרואה את ירושל**י**ם בחורבנה –** גם זה וגם זה, **- חייב לקרוע. הרואה את ירושל**י**ם –** בחורבנה, **מן הצופים –** כל מקום סביב ירושלים שיכול לראותה משם, **- חייב לקרוע.**
 
@@ -23742,9 +23742,9 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:14](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:14)
 
 
-אומרים: **מהו להבדיל קנה שָׂפָה** (צווארון החלוק)**? –** האם האבל, כשקורע את חלוקו על המת בבית הצוואר (פתח בבגד מסביב לצוואר), צריך לקרוע גם את שפת החלוק מסביב לצוואר, כדי שיהיו שני חלקי המקום הקרוע מובדלים לשניים וייראה המקום הקרוע? (שאם אינו קורע גם את שפת החלוק מסביב לצוואר, שני חלקי המקום הקרוע נשארים מחוברים בראשם, והקרע אינו נראה) **- רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) אמר בשם **רבי חייה** (בר אבא, אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני)**:** נאמר (בענין אבל דויד ואנשיו על מות שאול המלך): **"וַיַּחֲזֵק דָּוִד בִּבְגָדָיו** וַיִּקְרָעֵם**"** (שמואל ב א,יא) **–** דויד אחז בבגדיו וקרע אותם, **- אין חזקה** (אחיזה) **פחות מטפח –** אחיזת יד היא טפח, שהרי טפח הוא מידת רוחב כף היד. מכאן יש ללמוד, שהקרע על המת צריך להיות באורך טפח לפחות, שהרי הוא אוחז את הבגד בידיו ומושך הנה והנה והבגד נקרע, ומידת הקריעה היא כמידת אחיזת היד בבגד לפחות**.** ונאמר (שם): **"וַיִּקְרָעֵם" -** אמר **רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי) **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: מיכן** (מכאן)**** – מהכתוב הזה למדים, **שהוא** (האבל) **צריך להבדיל קנה שפה –** כדי שייראה הקרע**.**
+אומרים: **מהו להבדיל קנה שָׂפָה** (צווארון החלוק)**? –** האם האבל, כשקורע את חלוקו על המת בבית הצוואר (פתח בבגד מסביב לצוואר), צריך לקרוע גם את שפת החלוק מסביב לצוואר, כדי שיהיו שני חלקי המקום הקרוע מובדלים לשניים וייראה המקום הקרוע? (שאם אינו קורע גם את שפת החלוק מסביב לצוואר, שני חלקי המקום הקרוע נשארים מחוברים בראשם, והקרע אינו נראה) **- רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) אמר בשם **רבי חייה** (בר אבא, אמורא ארץ ישראלי בדור השלישי) שאמר **בשם רבי שמעון בן לקיש** (מגדולי אמוראי ארץ ישראל בדור השני)**:** נאמר (בענין אבל דויד ואנשיו על מות שאול המלך): **"וַיַּחֲזֵק דָּוִד בִּבְגָדָיו** וַיִּקְרָעֵם**"** (שמואל ב א,יא) **–** דויד אחז בבגדיו וקרע אותם, **- אין חזקה** (אחיזה) **פחות מטפח –** אחיזת יד היא טפח, שהרי טפח הוא מידת רוחב כף היד. מכאן יש ללמוד, שהקרע על המת צריך להיות באורך טפח לפחות, שהרי הוא אוחז את הבגד בידיו ומושך הנה והנה והבגד נקרע, ומידת הקריעה היא כמידת אחיזת היד בבגד לפחות**.** ונאמר (שם): **"וַיִּקְרָעֵם" -** אמר **רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי) **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: מיכן** (מכאן) – מהכתוב הזה למדים, **שהוא** (האבל) **צריך להבדיל קנה שפה –** כדי שייראה הקרע**.**
 
-בירושלמי כאן הביאו את ההלכה שקורע טפח אגב ההלכה שמבדיל קנה שפה, כיון שלמדו את שתי ההלכות מאותו כתוב. אלא שההלכה שמבדיל קנה שפה אין ללמוד אותה מהכתוב שנאמר בדויד, אלא יש ללמוד אותה מהכתוב שנאמר באלישע (בענין עליית אליהו הנביא), כמו שאמרו בבבלי המובא להלן, ולכן אין לגרוס בירושלמי כאן את הפסוק: "ויחזק דויד בבגדיו ויקרעם", אלא יש לגרוס כאן את הפסוק הדומה לו: "**וַיַּחֲזֵק בִּבְגָדָיו וַיִּקְרָעֵם לִשְׁנַיִם קְרָעִים**" (מלכים ב ב,יב) –**** אלישע קרע את בגדיו על אליהו, ושני חלקי המקום הקרוע היו מובדלים לשניים, ומכאן שצריך להבדיל קנה שפה, כדי שייראה הקרע (מכתוב זה למדו לעיל, שחובה לקרוע על אביו ועל אימו ועל רבו שלימדו חכמה. עוד בענין הבדלת קנה שפה, ראה ירושלמי להלן ג,ח).
+בירושלמי כאן הביאו את ההלכה שקורע טפח אגב ההלכה שמבדיל קנה שפה, כיון שלמדו את שתי ההלכות מאותו כתוב. אלא שההלכה שמבדיל קנה שפה אין ללמוד אותה מהכתוב שנאמר בדויד, אלא יש ללמוד אותה מהכתוב שנאמר באלישע (בענין עליית אליהו הנביא), כמו שאמרו בבבלי המובא להלן, ולכן אין לגרוס בירושלמי כאן את הפסוק: "ויחזק דויד בבגדיו ויקרעם", אלא יש לגרוס כאן את הפסוק הדומה לו: "**וַיַּחֲזֵק בִּבְגָדָיו וַיִּקְרָעֵם לִשְׁנַיִם קְרָעִים**" (מלכים ב ב,יב) – אלישע קרע את בגדיו על אליהו, ושני חלקי המקום הקרוע היו מובדלים לשניים, ומכאן שצריך להבדיל קנה שפה, כדי שייראה הקרע (מכתוב זה למדו לעיל, שחובה לקרוע על אביו ועל אימו ועל רבו שלימדו חכמה. עוד בענין הבדלת קנה שפה, ראה ירושלמי להלן ג,ח).
 
 ב**מסכת שמחות** ט,ו שנו: על כל המתים כולם - אינו מבדיל קמי שפה, על אביו ועל אימו - מבדיל קמי שפה. רבי יהודה אומר: כל קרע שאינו מבדיל קמי שפה - הרי זה קרע של תיפלה.
 
@@ -23757,7 +23757,7 @@ footnotes:
 
 ושואלים (על דברי רבי יהודה בן תימא): **ולא דא היא קדמייתא? –** וכי לא זו היא הראשונה? (וכי זו הסיפא אינה הרישא? הרי הסיפא של דברי רבי יהודה בן תימא "ובלבד שלא יעשה של אביו ושל אימו תוספת" היא משמע הרישא של דבריו! שאם קורע על זה בפני עצמו ועל זה בפני עצמו, ממילא אינו עושה את קריעתם תוספת. ומדוע חזר על דבריו?) **-** ומשיבים: **אלא שלא יוסיף לא על של אביו ולא על של אמו –** משמע הסיפא של דברי רבי יהודה בן תימא, שאף אסור לקרוע תחילה על אביו ואימו ולהוסיף אחר כך על אותו הקרע על שאר הקרובים**.**
 
-ואומרים: **רבי חלבו** (אמורא בדור השלישי)**** אמר בשם (**ו**)**רב מתנה** (אמורא בבלי בדור השני)**** שאמר בשם **יוסי בר מנישא** (רב יוסף בריה דרב מנשיא, אמורא בבלי בדור השני)**** שאמר **בשם רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים)**: הלכה כרבי יהודה בן תימא –** שצריך לקרוע קרע אחד על אביו ואימו וקרע אחר על שאר הקרובים, ואסור לקרוע קרע אחד ולהוסיף על אותו הקרע**.**
+ואומרים: **רבי חלבו** (אמורא בדור השלישי) אמר בשם (**ו**)**רב מתנה** (אמורא בבלי בדור השני) שאמר בשם **יוסי בר מנישא** (רב יוסף בריה דרב מנשיא, אמורא בבלי בדור השני) שאמר **בשם רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים)**: הלכה כרבי יהודה בן תימא –** שצריך לקרוע קרע אחד על אביו ואימו וקרע אחר על שאר הקרובים, ואסור לקרוע קרע אחד ולהוסיף על אותו הקרע**.**
 
 ב**בבלי מועד קטן** כו,ב אמרו: תנו רבנן: מת אביו ומתה אימו ומת אחיו ומתה אחותו (רש"י: כל זאת בישרוהו בבת אחת) - קורע קרע אחד על כולם (ריטב"א: וכיון שאביו ואימו בכללם, קורע עד ליבו, ותעלה לכולם). רבי יהודה בן בתירה אומר: על כולם קרע אחד, על אביו ואימו קרע אחד (רש"י: במקום אחר שלא באותו קרע), לפי שאין מוסיפים על קרע אביו ואימו (ריטב"א: מפני שאינו נראה כמוסיף מפני אחרים אלא כמתחמם ומרבה בקריעת אביו ואימו יותר מדי כי אין לו שיעור למעלה).
 מאי טעמא? (רמב"ן בתורת האדם: דאי משום דאין מוסיפים על קרע של אביו ושל אימו, יקרע על האחרים תחילה ויוסיף על אביו ועל אימו) - אמר רב נחמן בר יצחק: לפי שאינם בתוספת (רש"י: כלומר, אין בדין שמוסיף עליהם. רמב"ן: כלומר, כשם שאין מוסיפים על קרע שלהם, כך אין קרע שלהם מתווסף על של אחרים, שאינו בדין לעשות עיקר קריעה על של אחרים, ושל אביו ושל אמו טפלה להם).
@@ -23800,7 +23800,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:15](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:15)
 
 
-מספרים: **רבי חיננא בר פפא** (אמורא ארץ ישראלי בדור השלישי) **סלק גבי רבי תנחום בירבי חייה** (אמורא ארץ ישראלי בדור השלישי) **–** עלה אצל**** רבי תנחום בירבי חייה (כשהיה אבל, לביתו בשבת שבתוך שבעת ימי האבלות, כדי להראות לו פנים)**. נפק לגביה לביש סנטיריה** (סנטוריא) **–** יצא (רבי תנחום בירבי חייה) אצלו (אצל רבי חיננא בר פפא, כשהוא) לבוש בגדי סעודה (גלימות שהיו לובשים בשעת הסעודה. מקור המילה 'סנטוריה' בלשון הרומית)**. -** ומסבירים: **מהו סנטיריה? –** כלומר, מה רצה המספר לומר בזה? **- מאנין דלא חפיתין –** בגדים שאינם חפותים (בגדים שאינם עשויים בדיוק לפי מידותיו. בגדי הסעודה לא היו חפותים לפי המידה מפני הנוחיות בשעת הסעודה). הגרסה במקבילה בבראשית רבה: **מאנין דלא בזיעין –** בגדים שאינם קרועים (שפשט רבי תנחום בירבי חייה בערב שבת את הבגדים הקרועים, ולבש בשבת בגדים שלמים)**. -** וממשיכים ומספרים: **אמר ליה: –** אמר לו (רבי חיננא בר פפא לרבי תנחום בירבי חייה): **הדא מנן לך? –** זאת מניין לך? (מניין לך שאבל מותר בשבת ללבוש בגדים אלה שאתה לבוש? שלדעתו, בשבת האבל מחזיר את הקרע שבבגדו לאחוריו, אבל אינו מחליף את בגדיו ולובש בגדים שאינם קרועים) **- אמר ליה: –** אמר לו (רבי תנחום בירבי חייה לרבי חיננא בר פפא): **הכין הוה רבי סימון רבי עבד –** כך היה רבי סימון רבי עושה (לפי המקבילה בבראשית רבה צריך לגרוס "**רבי יוחנן**" במקום "רבי סימון")**. - אמר ליה: –** אמר לו (רבי תנחום בירבי חייה לרבי חיננא בר פפא): **התפלל עלינו! –** שיש לבקש רחמים על האבל, כאמור להלן. **- אמר ליה: –** אמר לו (רבי חיננא בר פפא לרבי תנחום בירבי חייה): **יסוג תורעתך! –** ייגדר פרצתך! (הפרצה שפרץ ה' בך תיגדר (תיסתם). 'פרצה' משמעה מקום פרוץ וגם אסון. במילים אלו בא רבי חיננא בר פפא לחזק את רבי תנחום בירבי חייה ולאחל לו שלא יקרה במשפחתו אבל נוסף) – (ומדוע יש להתפלל על האבל? -) **שכל אותה השנה הדין מתוח כנגד המשפחה –** במשך אותה השנה שלאחר מות המת, ה' מחמיר בדין כלפי המשפחה של המת, ולכן יש להתפלל על אותה המשפחה שלא יארע לה מוות עוד**.**
+מספרים: **רבי חיננא בר פפא** (אמורא ארץ ישראלי בדור השלישי) **סלק גבי רבי תנחום בירבי חייה** (אמורא ארץ ישראלי בדור השלישי) **–** עלה אצל רבי תנחום בירבי חייה (כשהיה אבל, לביתו בשבת שבתוך שבעת ימי האבלות, כדי להראות לו פנים)**. נפק לגביה לביש סנטיריה** (סנטוריא) **–** יצא (רבי תנחום בירבי חייה) אצלו (אצל רבי חיננא בר פפא, כשהוא) לבוש בגדי סעודה (גלימות שהיו לובשים בשעת הסעודה. מקור המילה 'סנטוריה' בלשון הרומית)**. -** ומסבירים: **מהו סנטיריה? –** כלומר, מה רצה המספר לומר בזה? **- מאנין דלא חפיתין –** בגדים שאינם חפותים (בגדים שאינם עשויים בדיוק לפי מידותיו. בגדי הסעודה לא היו חפותים לפי המידה מפני הנוחיות בשעת הסעודה). הגרסה במקבילה בבראשית רבה: **מאנין דלא בזיעין –** בגדים שאינם קרועים (שפשט רבי תנחום בירבי חייה בערב שבת את הבגדים הקרועים, ולבש בשבת בגדים שלמים)**. -** וממשיכים ומספרים: **אמר ליה: –** אמר לו (רבי חיננא בר פפא לרבי תנחום בירבי חייה): **הדא מנן לך? –** זאת מניין לך? (מניין לך שאבל מותר בשבת ללבוש בגדים אלה שאתה לבוש? שלדעתו, בשבת האבל מחזיר את הקרע שבבגדו לאחוריו, אבל אינו מחליף את בגדיו ולובש בגדים שאינם קרועים) **- אמר ליה: –** אמר לו (רבי תנחום בירבי חייה לרבי חיננא בר פפא): **הכין הוה רבי סימון רבי עבד –** כך היה רבי סימון רבי עושה (לפי המקבילה בבראשית רבה צריך לגרוס "**רבי יוחנן**" במקום "רבי סימון")**. - אמר ליה: –** אמר לו (רבי תנחום בירבי חייה לרבי חיננא בר פפא): **התפלל עלינו! –** שיש לבקש רחמים על האבל, כאמור להלן. **- אמר ליה: –** אמר לו (רבי חיננא בר פפא לרבי תנחום בירבי חייה): **יסוג תורעתך! –** ייגדר פרצתך! (הפרצה שפרץ ה' בך תיגדר (תיסתם). 'פרצה' משמעה מקום פרוץ וגם אסון. במילים אלו בא רבי חיננא בר פפא לחזק את רבי תנחום בירבי חייה ולאחל לו שלא יקרה במשפחתו אבל נוסף) – (ומדוע יש להתפלל על האבל? -) **שכל אותה השנה הדין מתוח כנגד המשפחה –** במשך אותה השנה שלאחר מות המת, ה' מחמיר בדין כלפי המשפחה של המת, ולכן יש להתפלל על אותה המשפחה שלא יארע לה מוות עוד**.**
 
 ומביאים ראיה (שאבל צריך רחמים): **דאמר רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: כל שבעה –** בשבעת הימים לאחר מות המת, **- החרב שלופה –** חרבו של מלאך המוות שלופה בידו מתערה (נרתיק החרב) ומוכנה להרוג**; עד שלשים –** מלאחר שבעת הימים עד שלושים יום לאחר מות המת, **- היא רופפת –** החרב רופפת (נעה הנה והנה) בידו של מלאך המוות ועדיין יכולה להרוג**; לאחר שנים עשר חדש –** לאחר שנה, **- היא חוזרת לתערה –** החרב חוזרת לנרתיקה ואינה יכולה עוד להרוג. – לפי הגרסה שלפנינו, חסר במאמר זה משלושים עד שנים עשר חודש. אבל הגרסה בר"ח (בבלי מועד קטן כו,ב) היא: **כל שבעה - החרב שלופה, עד שלושים; משלושים - היא רופפת;** לאחר שנים עשר חודש - היא חוזרת לתערה. לפי זה, נשמטה בגרסה שלפנינו המילה "משלושים" בשל הדמיון למילים "עד שלושים" שלפניה, ובשל כך נשתבש הפיסוק במאמר זה**.**
 
@@ -23837,7 +23837,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:16](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:16)
 
 
-אומרים: **מניין שאבל חייב לקרוע מעומד? –** מהו המקור שלמדים ממנו, שחובה לקרוע על המת בעמידה? **- דכתיב: –** שכתוב (לאחר אובדן רכושו ובניו של איוב): **"וַיָּקָם אִיּוֹב וַיִּקְרַע אֶת מְעִלוֹ וַיָּגָז אֶת רֹאשׁוֹ"** (איוב א,כ) **–** איוב עמד וקרע את מעילו וגזז את שער ראשו לאות אבל על מות בניו. **-** אמר **רבי יודה בר פזי** (אמורא ארץ ישראלי בדור השלישי) **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: מיכן** (מכאן)**** – מהכתוב הזה למדים, **שאבל צריך לקרוע מעומד.**
+אומרים: **מניין שאבל חייב לקרוע מעומד? –** מהו המקור שלמדים ממנו, שחובה לקרוע על המת בעמידה? **- דכתיב: –** שכתוב (לאחר אובדן רכושו ובניו של איוב): **"וַיָּקָם אִיּוֹב וַיִּקְרַע אֶת מְעִלוֹ וַיָּגָז אֶת רֹאשׁוֹ"** (איוב א,כ) **–** איוב עמד וקרע את מעילו וגזז את שער ראשו לאות אבל על מות בניו. **-** אמר **רבי יודה בר פזי** (אמורא ארץ ישראלי בדור השלישי) **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: מיכן** (מכאן) – מהכתוב הזה למדים, **שאבל צריך לקרוע מעומד.**
 
 ב**ירושלמי סוטה** ה,ח וב**בראשית רבה** נז,ד אמרו (בענין איוב): רבי יוחנן אמר: מעולי גולה היה וישראל היה. לפום כן, רבי יוחנן למד ממנו הלכות אבל. - "ויקום איוב ויקרע את מעילו" (איוב א) - רבי יהודה בן פזי בשם רבי יוחנן: מיכן שאבל צריך לקרוע מעומד.
 
@@ -23899,14 +23899,14 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:17](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Moed%20Katan/r/3:7:17)
 
 
-אומרים:**** אם **אמרו לו –** לאדם**:** "**מת ראובן**" **–** שהוא קרובו**, וקרע –** עליו את בגדו**, ואחר כך –** לאחר שקרע על ראובן, **אמרו לו:** (בהעתקה שנייה נשמט מ"ואחר כך אמרו לו" עד "ואחר כך אמרו לו" בשל הדמיון, והושלם על ידי מגיהים)**** "**שמעון היה**" **–** שמעון שגם הוא קרובו היה זה שמת, ואילו ראובן לא מת, **- כבר יצא ידי קירעו –** ואינו צריך לחזור ולקרוע על שמעון, שהרי על מת קרע, אף על פי שהקריעה היתה בטעות**.** אבל אם **אמרו לו –** לאדם**:** "**מת ראובן**" **–** שהוא קרובו**, וקרע –** עליו את בגדו**, ואחר כך –** לאחר שקרע על ראובן, **אמרו לו:** "**קיים היה ומת**" **–** כשקרע עליו, עדיין היה ראובן חי, ואחר כך מת, **- אית תניי תני: –** יש תנא השונה (ברייתא): **יצא ידי קירעו –** ואינו צריך לחזור ולקרוע עליו**; אית תניי תני: –** יש תנא השונה (ברייתא): **לא יצא ידי קירעו –** וצריך לחזור ולקרוע עליו**.** ומסבירים: **מאן דאמר: –** מי שאמר: **יצא ידי קירעו - כבר קרע –** שהרי כבר קרע על ראובן**. מאן דאמר: –** מי שאמר: **לא יצא ידי קירעו - שהרי על חי קרע –** שכשקרע על ראובן, עדיין היה חי, וקריעה על חי אינה קריעה**.**
+אומרים: אם **אמרו לו –** לאדם**:** "**מת ראובן**" **–** שהוא קרובו**, וקרע –** עליו את בגדו**, ואחר כך –** לאחר שקרע על ראובן, **אמרו לו:** (בהעתקה שנייה נשמט מ"ואחר כך אמרו לו" עד "ואחר כך אמרו לו" בשל הדמיון, והושלם על ידי מגיהים) "**שמעון היה**" **–** שמעון שגם הוא קרובו היה זה שמת, ואילו ראובן לא מת, **- כבר יצא ידי קירעו –** ואינו צריך לחזור ולקרוע על שמעון, שהרי על מת קרע, אף על פי שהקריעה היתה בטעות**.** אבל אם **אמרו לו –** לאדם**:** "**מת ראובן**" **–** שהוא קרובו**, וקרע –** עליו את בגדו**, ואחר כך –** לאחר שקרע על ראובן, **אמרו לו:** "**קיים היה ומת**" **–** כשקרע עליו, עדיין היה ראובן חי, ואחר כך מת, **- אית תניי תני: –** יש תנא השונה (ברייתא): **יצא ידי קירעו –** ואינו צריך לחזור ולקרוע עליו**; אית תניי תני: –** יש תנא השונה (ברייתא): **לא יצא ידי קירעו –** וצריך לחזור ולקרוע עליו**.** ומסבירים: **מאן דאמר: –** מי שאמר: **יצא ידי קירעו - כבר קרע –** שהרי כבר קרע על ראובן**. מאן דאמר: –** מי שאמר: **לא יצא ידי קירעו - שהרי על חי קרע –** שכשקרע על ראובן, עדיין היה חי, וקריעה על חי אינה קריעה**.**
 
 כאן התחלת מקבילה בירושלמי ברכות ב,א.
 
 
 **ועוד מן הדא, דתני: –** נראה שמילים אלו יתרות, שכשהעתיקו את הברייתא להלן מברכות לכאן, העתיקו עימה גם את המילים האלו. **קרע –** על קרובו שמת, **וחזרה בו נשמה –** לאחר שקרע עליו חזרה נשמתו לגופו וחי, ואחר כך מת שוב**, אם על אתר –** אם מת תכף ומיד לאחר שחזרה בו נשמה, **- אינו צריך לקרוע –** אינו צריך לחזור ולקרוע עליו, שאינו נחשב כמי שחזר וחי, ונמצא שעל מת קרע**, אם לאחר זמן –** אם מת אחרי פרק זמן מסוים לאחר שחזרה בו נשמה, **- צריך לקרוע –** צריך לחזור ולקרוע עליו, שהוא נחשב כמי שחזר וחי, ונמצא שלא קרע על מת**.**
 
-ואומרים:**** ו**כמה הוא על אתר? –** כמה הוא שיעור הזמן הזה ששנו בברייתא? **- כדי דיבור –** בשיעור המספיק לדיבור**.** וחוזרים ואומרים:**** ו**כמה הוא כדי דיבור? –** כלומר, באיזה דיבור שיערו? **-** ומביאים מחלוקת אמוראים: **רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי)**** אמר **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: כדי שאילת שלום בין אדם לחבירו –** בשיעור המספיק לאדם לשאול בשלום חברו ולומר לו: "שלום עליך"**. אבא בר בר חנה** (רבה בר בר חנה, אמורא בדור השלישי)**** אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: כדי שאילת שלום בין הרב לתלמיד ויאמר לו:** "**שלום עליך, רבי**" **–** בשיעור המספיק לתלמיד לשאול בשלום רבו ולומר לו: "שלום עליך, רבי"**.**
+ואומרים: ו**כמה הוא על אתר? –** כמה הוא שיעור הזמן הזה ששנו בברייתא? **- כדי דיבור –** בשיעור המספיק לדיבור**.** וחוזרים ואומרים: ו**כמה הוא כדי דיבור? –** כלומר, באיזה דיבור שיערו? **-** ומביאים מחלוקת אמוראים: **רבי סימון** (אמורא ארץ ישראלי בדור השני-השלישי) אמר **בשם רבי יהושע בן לוי** (אמורא ארץ ישראלי בדור הראשון)**: כדי שאילת שלום בין אדם לחבירו –** בשיעור המספיק לאדם לשאול בשלום חברו ולומר לו: "שלום עליך"**. אבא בר בר חנה** (רבה בר בר חנה, אמורא בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: כדי שאילת שלום בין הרב לתלמיד ויאמר לו:** "**שלום עליך, רבי**" **–** בשיעור המספיק לתלמיד לשאול בשלום רבו ולומר לו: "שלום עליך, רבי"**.**
 
 מחלוקת אמוראים זו מובאת גם בירושלמי נזיר ד,א ושבועות ב,ד.
 
@@ -23950,9 +23950,9 @@ footnotes:
 
 **אמר ליה: –** אמר לו (רבי יעקב בר אידי לרבי יוחנן): **וכל עמא ידעין דרבי לעזר תלמידיה דרבי יוחנן –** ו(גם) כל העם (הכל) יודעים שרבי אלעזר תלמידו של רבי יוחנן (הכל יודעים שההלכות שהיה רבי אלעזר אומרן סתם הן ההלכות ששמע מרבי יוחנן שהיה רבו המובהק, ולכן לא היה רבי אלעזר צריך לומר אותן משמו של רבי יוחנן). – כך, על פי דברי רבי יוחנן עצמו לגבי רבי מאיר, אמר רבי יעקב בר אידי לרבי יוחנן, כדי לפייסו על שרבי אלעזר לא אמר שמועה משמו**.**
 
-(ב"שרידי הירושלמי" כאן נוסף: **אמר ליה: –** אמר לו:) - המשיך ואמר רבי יעקב בר אידי לרבי יוחנן:**** (**ו**)**מהו מיעבור קומי אדורי צלמא? –** מהו לעבור (האם מותר לעבור) לפני הצלם (פסל) אדורי (כך היה שמו, והפסל היה עומד בדרך שהיו רבי יוחנן ורבי יעקב בר אידי הולכים)? (כך הגרסה גם במקבילה בברכות ב"שרידי הירושלמי" ובכתב יד רומי. אבל הגרסה במקבילה בברכות במסירה שלפנינו: **אהדורי צילמיה** – תהלוכת צלם / צלמים (גויים נהגו לעבור בחוצות העיר בתהלוכה, ובה היה נישא צלם)) – כוונתו של רבי יעקב בר אידי בשאלה זו היתה לפייס את רבי יוחנן על שרבי אלעזר נחבא מפניו, כאמור להלן.
+(ב"שרידי הירושלמי" כאן נוסף: **אמר ליה: –** אמר לו:) - המשיך ואמר רבי יעקב בר אידי לרבי יוחנן: (**ו**)**מהו מיעבור קומי אדורי צלמא? –** מהו לעבור (האם מותר לעבור) לפני הצלם (פסל) אדורי (כך היה שמו, והפסל היה עומד בדרך שהיו רבי יוחנן ורבי יעקב בר אידי הולכים)? (כך הגרסה גם במקבילה בברכות ב"שרידי הירושלמי" ובכתב יד רומי. אבל הגרסה במקבילה בברכות במסירה שלפנינו: **אהדורי צילמיה** – תהלוכת צלם / צלמים (גויים נהגו לעבור בחוצות העיר בתהלוכה, ובה היה נישא צלם)) – כוונתו של רבי יעקב בר אידי בשאלה זו היתה לפייס את רבי יוחנן על שרבי אלעזר נחבא מפניו, כאמור להלן.
 
-**אמר** (כאן התחלת הדף השני משני הדפים האחרונים של מסכת מועד קטן שנכתבו פעמיים על ידי הסופר של כתב היד שלפנינו) **ליה: –** אמר לו (רבי יוחנן לרבי יעקב בר אידי):**** (**ו**)**מה** (מילת תמיהה)**, את פליג ליה איקר?! –** וכי אתה חולק לו (לפסל) כבוד (מכבד אותו)?! (שהנמנע מלעבור לפני הפסל - נותן לו כבוד) **עבור קומוי ואסמי עיינוי** (במקבילה בברכות וב"שרידי הירושלמי": וסמי עייניה)**! –** עבור לפניו (לפני הפסל) וסמא (עוור) את עיניו (כלומר, זלזל בכבודו)! (שהעובר לפני הפסל ואינו מכבד אותו כמנהג הגויים - מפגין לו בוז)
+**אמר** (כאן התחלת הדף השני משני הדפים האחרונים של מסכת מועד קטן שנכתבו פעמיים על ידי הסופר של כתב היד שלפנינו) **ליה: –** אמר לו (רבי יוחנן לרבי יעקב בר אידי): (**ו**)**מה** (מילת תמיהה)**, את פליג ליה איקר?! –** וכי אתה חולק לו (לפסל) כבוד (מכבד אותו)?! (שהנמנע מלעבור לפני הפסל - נותן לו כבוד) **עבור קומוי ואסמי עיינוי** (במקבילה בברכות וב"שרידי הירושלמי": וסמי עייניה)**! –** עבור לפניו (לפני הפסל) וסמא (עוור) את עיניו (כלומר, זלזל בכבודו)! (שהעובר לפני הפסל ואינו מכבד אותו כמנהג הגויים - מפגין לו בוז)
 
 **אמר ליה: –** אמר לו (רבי יעקב בר אידי לרבי יוחנן): **יאות רבי לעזר עבד לך דלא עבר קומך –** יָאוּת (היטב, יפה, כראוי) עשה לך רבי אלעזר שלא עבר לפניך (שנמנע מלעבור לפניך כדי לחלוק לך כבוד, שאילו היה עובר לפניך ולא היה שואל בשלומך מפני שנהג כבני בבל, היה מזלזל בך). – כך, על פי דברי רבי יוחנן עצמו לגבי הפסל, אמר רבי יעקב בר אידי לרבי יוחנן, כדי לפייסו על שרבי אלעזר נחבא מפניו**.**
 
@@ -23993,7 +23993,7 @@ footnotes:
 
 ושואלים: **ורבי יוחנן בעי דיימרון שמועתא מן שמיה? –** וכי רבי יוחנן רוצה שיאמרו שמועה משמו? (מדוע הקפיד רבי יוחנן על דבר זה? והרי זה נראה כיוהרה!)
 
-ומשיבים: **אף דוד ביקש עליה רחמים –** גם דויד ביקש רחמים מהקב"ה שיאמרו את שמועותיו משמו (מהטעם האמור להלן)**. אמר** (דויד לפני הקב"ה)**: "אָגוּרָה בְאָהָלְךָ עוֹלָמִים"** (תהילים סא,ה) **–** לשון בקשה: זכה אותי לגור באוהלך לעולם, **- רבי פינחס** (אמורא ארץ ישראלי בדור הרביעי)**** אמר בשם **רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי)**** שאמר **בשם רבי יוחנן: וכי עלת** (עלתה) **על לב דוד שהוא חייה** (חָיֶה (עומד לחיות)) **לעולם?! –** ולכן אין לפרש כפשוטם של דברים, שאמר דויד שהוא מבקש לגור באוהלו של הקב"ה לעולם. - **אלא כך אמר** דויד**: אזכה שיהו דבריי נאמרים** (במקבילה בברכות נוסף: **על שמי**) **בבתי כניסיות ובבתי מדרשות –** דויד ביקש מהקב"ה שיהיו אומרים את שיריו ומזמוריו ואת שמועותיו בבתי כנסיות ובבתי מדרשות (שהם אוהלו של הקב"ה) לעולם ומזכירים אותם על שמו**.**
+ומשיבים: **אף דוד ביקש עליה רחמים –** גם דויד ביקש רחמים מהקב"ה שיאמרו את שמועותיו משמו (מהטעם האמור להלן)**. אמר** (דויד לפני הקב"ה)**: "אָגוּרָה בְאָהָלְךָ עוֹלָמִים"** (תהילים סא,ה) **–** לשון בקשה: זכה אותי לגור באוהלך לעולם, **- רבי פינחס** (אמורא ארץ ישראלי בדור הרביעי) אמר בשם **רבי ירמיה** (מגדולי אמוראי ארץ ישראל בדור הרביעי) שאמר **בשם רבי יוחנן: וכי עלת** (עלתה) **על לב דוד שהוא חייה** (חָיֶה (עומד לחיות)) **לעולם?! –** ולכן אין לפרש כפשוטם של דברים, שאמר דויד שהוא מבקש לגור באוהלו של הקב"ה לעולם. - **אלא כך אמר** דויד**: אזכה שיהו דבריי נאמרים** (במקבילה בברכות נוסף: **על שמי**) **בבתי כניסיות ובבתי מדרשות –** דויד ביקש מהקב"ה שיהיו אומרים את שיריו ומזמוריו ואת שמועותיו בבתי כנסיות ובבתי מדרשות (שהם אוהלו של הקב"ה) לעולם ומזכירים אותם על שמו**.**
 
 ושואלים: **ומה אנים** (במסירה שלפנינו בהעתקה ראשונה נוסף בגיליון בידי הסופר: פי' הנייה) **ליה?** (צריך לומר כמו במקבילה בברכות וב"שרידי הירושלמי" בברכות ובכתב יד רומי: ומה **הנייא** ליה?) **–** ומה הנאה לו? (איזו תועלת יש לו כשאומרים את שמועותיו משמו?)
 
@@ -24142,7 +24142,7 @@ footnotes:
 
 מה הדבר השני שחלוק בו רבי יוחנן על רבי יהודה? -
 
-אומרים: **כיי** (=כההיא) **דתנינן תמן:** – כאותה (משנה) ששנינו שם (במסכת אחרת - הוריות ג,ה): **כהן גדול פורם מלמטן –** אם מת לו אחד מקרוביו שחייב לקרוע עליו, קורע למטה, לפי שכוהן גדול אסור לקרוע את בגדיו על מתו כדרך שבני אדם קורעים על מתיהם**, וההדיוט - מלמעלן –** כוהן הדיוט קורע על מתו למעלה, כשאר בני אדם**. -** ונחלקו אמוראים, מהו למטן ומהו למעלן? - **רבי לעזר** (בן פדת, אמורא בדור השני)**** אמר **בשם כהנא** (רב כהנא הראשון, אמורא בדור הראשון)**: למעלן - למעלן מקנה שפה –** כוהן הדיוט קורע גם את שפת החלוק מסביב לצוואר, למעלה מצווארון החלוק (מבדיל קנה שפה)**, למטן - למטן מקנה שפה –** כוהן גדול אינו קורע את שפת החלוק מסביב לצוואר, אלא קורע בבית הצוואר, למטה מצווארון החלוק (אינו מבדיל קנה שפה)**. רבי יוחנן אמר: למטן ממש –** כוהן גדול קורע בשפת בגדו למטה סמוך לרגליו, אבל אינו קורע בשפת בגדו למעלה שסביב צווארו. – דעתו של רבי יהודה (בברייתא שבמסכת שמחות), שהקורע למטה (ממש) - יצא, שזו קריעה, ולכן, לדעתו אין כוהן גדול קורע למטה (ממש), לפי שכוהן גדול אסור לקרוע את בגדיו על מתו כדרך שבני אדם קורעים על מתיהם. מכאן שלא באה דעתו של רבי יוחנן כרבי יהודה, שהרי רבי יוחנן אמר, שכוהן גדול קורע למטה (ממש), ואם כן, לדעתו הקורע למטה (ממש) - לא יצא, שאין זו קריעה, שלא כרבי יהודה**.**
+אומרים: **כיי** (=כההיא) **דתנינן תמן:** – כאותה (משנה) ששנינו שם (במסכת אחרת - הוריות ג,ה): **כהן גדול פורם מלמטן –** אם מת לו אחד מקרוביו שחייב לקרוע עליו, קורע למטה, לפי שכוהן גדול אסור לקרוע את בגדיו על מתו כדרך שבני אדם קורעים על מתיהם**, וההדיוט - מלמעלן –** כוהן הדיוט קורע על מתו למעלה, כשאר בני אדם**. -** ונחלקו אמוראים, מהו למטן ומהו למעלן? - **רבי לעזר** (בן פדת, אמורא בדור השני) אמר **בשם כהנא** (רב כהנא הראשון, אמורא בדור הראשון)**: למעלן - למעלן מקנה שפה –** כוהן הדיוט קורע גם את שפת החלוק מסביב לצוואר, למעלה מצווארון החלוק (מבדיל קנה שפה)**, למטן - למטן מקנה שפה –** כוהן גדול אינו קורע את שפת החלוק מסביב לצוואר, אלא קורע בבית הצוואר, למטה מצווארון החלוק (אינו מבדיל קנה שפה)**. רבי יוחנן אמר: למטן ממש –** כוהן גדול קורע בשפת בגדו למטה סמוך לרגליו, אבל אינו קורע בשפת בגדו למעלה שסביב צווארו. – דעתו של רבי יהודה (בברייתא שבמסכת שמחות), שהקורע למטה (ממש) - יצא, שזו קריעה, ולכן, לדעתו אין כוהן גדול קורע למטה (ממש), לפי שכוהן גדול אסור לקרוע את בגדיו על מתו כדרך שבני אדם קורעים על מתיהם. מכאן שלא באה דעתו של רבי יוחנן כרבי יהודה, שהרי רבי יוחנן אמר, שכוהן גדול קורע למטה (ממש), ואם כן, לדעתו הקורע למטה (ממש) - לא יצא, שאין זו קריעה, שלא כרבי יהודה**.**
 
 ואומרים: **ואתיא דרבי לעזר בשם כהנא –** ובאה (דעתו) של רבי אלעזר בשם כהנא (שאמר, שכוהן הדיוט קורע גם את שפת החלוק מסביב לצוואר, וכוהן גדול אינו קורע את שפת החלוק מסביב לצוואר), **כרבי יודה –** כרבי יהודה, שאמר בברייתא לעיל, שעל כל המתים האבל צריך להבדיל קנה שפה (לקרוע גם את שפת החלוק מסביב לצוואר), אבל אם לא הבדיל קנה שפה - לא יצא, שאין זו קריעה, ולכן, לדעתו כוהן הדיוט קורע למעלה מקנה שפה (מבדיל קנה שפה), אבל כוהן גדול קורע למטה מקנה שפה (אינו מבדיל קנה שפה), לפי שכוהן גדול מותר לקרוע את בגדיו על מתו שלא כדרך שבני אדם קורעים על מתיהם**.**
 
@@ -24253,7 +24253,7 @@ footnotes:
 
 מביאים ברייתא: **על כל המתים –** שמתו (מלבד אביו ואימו), **- הוא אסור בתגלחת עד שלשים –** האבל אסור לגלח את שערו עד שיעברו שלושים ימי האבלות**; על אביו ועל אמו –** שמתו, **- עד שישלח פרע או עד שיגערו בו חביריו** (במסירה שלפנינו בהעתקה ראשונה: קרוביו (אבל להלן: חביריו). וב"שרידי הירושלמי" התחיל הסופר לכתוב "חבי" והמשיך "קרוביו") **–** האבל אסור לגלח את שערו, אפילו לאחר שלושים יום, אלא אם כן יגדל שערו יותר מדי (אף שלא גערו בו חבריו) או שינזפו בו חבריו ויאמרו לו שאינו נאה בשל שערו המגודל (אף שלא שלח פרע)**.**
 
-ואומרים: (ב"שרידי הירושלמי" נוסף: **כהדא:** – כזאת (ההלכה שאמרו בענין איסור תגלחת לאבל על אביו ועל אימו היא**** כמו העובדה הזאת:)) **רבי שמואל בר אבודמי** (אמורא ארץ ישראלי בדור השישי) **דמכת אימיה קומי מועדא תמניא יומין** (ב"שרידי הירושלמי": תלתא יומין. ובתוספות ובתוספות רא"ש: תלתין יומין) **–** מתה אימו לפני המועד שמונה ימים (ובטלו ממנו גזירות שלושים, כמו ששנינו במשנה לעיל ג,ה, ואחת מגזירות שלושים היא תגלחת)**. אתא שאל לרבי מנא** (מגדולי ואחרוני האמוראים הארץ ישראלים בדור החמישי) **–** בא ושאל את רבי מנא (האם הרגל מבטל את איסור התגלחת על אימו)**. אמר ליה –** אמר לו (רבי מנא לרבי שמואל בר אבודמי)**: כל דבר שהוא תלוי בשבעה ושלשים –** גזירות שבעה (האיסורים בשבעת הימים הראשונים של האבלות) וגזירות שלושים (האיסורים בכל שלושים היום של האבלות) **- הרגל מפסיק –** אם קבר את מתו שלושה ימים קודם לרגל, בטלו ממנו גזירות שבעה; ואם קבר את מתו שמונה ימים קודם לרגל, בטלו ממנו גזירות שלושים**; ברם הכא –** אבל כאן (איסור התגלחת לאבל על אביו ועל אימו, שאינו תלוי בשלושים), **- עד שישלח פרע או עד שיגערו בו חביריו –** אין הרגל מבטל את האיסור, ולכן אסור לגלח את שערו עד שישלח פרע או עד שיגערו בו חבריו**.**
+ואומרים: (ב"שרידי הירושלמי" נוסף: **כהדא:** – כזאת (ההלכה שאמרו בענין איסור תגלחת לאבל על אביו ועל אימו היא כמו העובדה הזאת:)) **רבי שמואל בר אבודמי** (אמורא ארץ ישראלי בדור השישי) **דמכת אימיה קומי מועדא תמניא יומין** (ב"שרידי הירושלמי": תלתא יומין. ובתוספות ובתוספות רא"ש: תלתין יומין) **–** מתה אימו לפני המועד שמונה ימים (ובטלו ממנו גזירות שלושים, כמו ששנינו במשנה לעיל ג,ה, ואחת מגזירות שלושים היא תגלחת)**. אתא שאל לרבי מנא** (מגדולי ואחרוני האמוראים הארץ ישראלים בדור החמישי) **–** בא ושאל את רבי מנא (האם הרגל מבטל את איסור התגלחת על אימו)**. אמר ליה –** אמר לו (רבי מנא לרבי שמואל בר אבודמי)**: כל דבר שהוא תלוי בשבעה ושלשים –** גזירות שבעה (האיסורים בשבעת הימים הראשונים של האבלות) וגזירות שלושים (האיסורים בכל שלושים היום של האבלות) **- הרגל מפסיק –** אם קבר את מתו שלושה ימים קודם לרגל, בטלו ממנו גזירות שבעה; ואם קבר את מתו שמונה ימים קודם לרגל, בטלו ממנו גזירות שלושים**; ברם הכא –** אבל כאן (איסור התגלחת לאבל על אביו ועל אימו, שאינו תלוי בשלושים), **- עד שישלח פרע או עד שיגערו בו חביריו –** אין הרגל מבטל את האיסור, ולכן אסור לגלח את שערו עד שישלח פרע או עד שיגערו בו חבריו**.**
 
 אפשר להסביר את הדבר כך: גזירות שבעה וגזירות שלושים מחלקות את ימי האבלות לזמנים, והגזירות חלות בתחילת כל אחד מהזמנים למשך כל אותו הזמן, ולכן הרגל מבטל את הגזירות שחלו בתחילת הזמן שבו הרגל מוצא את האבל. ברם איסור התגלחת לאבל על אביו ועל אימו אינו איסור שחל בתחילת זמן מסוים למשך כל אותו הזמן, אלא הוא איסור שחל כל שעה ושעה מחדש אם לא גערו בו חבריו, ולכן אין הרגל מבטל את האיסור, כיון שאין הרגל יכול לבטל איסור שעדיין לא חל קודם הרגל.
 
@@ -24335,7 +24335,7 @@ footnotes:
 
 מביאים ברייתא (בענין אבל על אביו ועל אימו): **הרי שהיה מחליף בגדים כל שבעה –** בשבעת ימי האבלות הראשונים על אביו ועל אימו, אם החליף האבל את בגדיו שלבש האבל ביום הראשון וקרע אותם, ולבש בגדים אחרים, **- חייב לקרוע את כולן** (המילים "את כולן" יתרות, והן הועתקו לכאן מלהלן, וכן אינן ברמב"ן ובתוספות רא"ש) **–** הוא חייב לקרוע את הבגדים האחרים שהוא לבש. אבל בשבעת ימי האבלות הראשונים על שאר מתים, אם החליף האבל את בגדיו ולבש בגדים אחרים, אינו קורע את הבגדים האחרים שהוא לבש. ברייתא זו הובאה כאן, משום שהיא מלמדת הבדל בין אביו ואימו ובין שאר המתים בענין קריעה, כמו הברייתות שהובאו לעיל**.**
 
-**רבי חייה רבה –** הגדול**** (בדור המעבר שבין התנאים לאמוראים) **ורבי חמא** (בר ביסא, תנא בדור החמישי) **אבוי דרבי הושעיה –** אביו של רבי הושעיה (מגדולי אמוראי ארץ ישראל בדור הראשון), **תריהון אמרין: –** שניהם אמרו: **כולהן** (כולן) **אסורין באיחוי –** הן הבגדים שלבש האבל ביום הראשון וקרע והחליף והן הבגדים האחרים שלבש בשאר הימים של שבעת ימי האבלות וקרע - אסור לאחות אותם לעולם (שעל אביו ועל אימו - אסור לאחות לעולם, כמו שאמרו לעיל ג,ז)**.**
+**רבי חייה רבה –** הגדול (בדור המעבר שבין התנאים לאמוראים) **ורבי חמא** (בר ביסא, תנא בדור החמישי) **אבוי דרבי הושעיה –** אביו של רבי הושעיה (מגדולי אמוראי ארץ ישראל בדור הראשון), **תריהון אמרין: –** שניהם אמרו: **כולהן** (כולן) **אסורין באיחוי –** הן הבגדים שלבש האבל ביום הראשון וקרע והחליף והן הבגדים האחרים שלבש בשאר הימים של שבעת ימי האבלות וקרע - אסור לאחות אותם לעולם (שעל אביו ועל אימו - אסור לאחות לעולם, כמו שאמרו לעיל ג,ז)**.**
 
 **בר קפרא** (בדור המעבר שבין התנאים לאמוראים) **אמר: אין לך אסור באיחוי אלא יום הראשון בלבד –** רק הבגדים שלבש האבל ביום הראשון וקרע והחליף - אסור לאחות אותם לעולם, אבל הבגדים האחרים שלבש בשאר הימים של שבעת ימי האבלות וקרע - מותר לאחות אותם**.**
 
@@ -24393,7 +24393,7 @@ footnotes:
 • • •
 במשנה שבהלכה ח שנינו: אין מניחים את המיטה של נשים ברחוב לעולם, מפני הכבוד.
 
-**רבי חלבו** (אמורא בדור השלישי)**** אמר בשם **רבי בא בר זבדא** (אמורא בדור השני-השלישי)**** שאמר **בשם רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים)**: אפילו לשעה –** אין מניחים מיטת מתים של נשים ברחוב אפילו לזמן קצר**.** מניין למדים הלכה זו? - **מן הדא: –** מן זו (מן הכתוב הזה בענין מיתת מרים): **"וַתָּמָת שָׁם מִרְיָם וַתִּקָּבֵר שָׁם"** (במדבר כ,א) **–** מלשון הכתוב שכפל את המילה "שם" יש ללמוד, שמרים נקברה במקום שמתה, ולא הוליכו אותה למקום אחר, והיתה קבורתה סמוך למיתתה. מכאן שראוי לקרב את קבורתן של נשים למיתתן, שכמו שמרים נקברה סמוך למקום מיתתה, כך הנשים נקברות סמוך לזמן מיתתן, ולכן אין להשהות את קבורתן בהנחת מיטתן ברחוב**.**
+**רבי חלבו** (אמורא בדור השלישי) אמר בשם **רבי בא בר זבדא** (אמורא בדור השני-השלישי) שאמר **בשם רב** (אמורא בבלי בדור הראשון, מגדולי האמוראים)**: אפילו לשעה –** אין מניחים מיטת מתים של נשים ברחוב אפילו לזמן קצר**.** מניין למדים הלכה זו? - **מן הדא: –** מן זו (מן הכתוב הזה בענין מיתת מרים): **"וַתָּמָת שָׁם מִרְיָם וַתִּקָּבֵר שָׁם"** (במדבר כ,א) **–** מלשון הכתוב שכפל את המילה "שם" יש ללמוד, שמרים נקברה במקום שמתה, ולא הוליכו אותה למקום אחר, והיתה קבורתה סמוך למיתתה. מכאן שראוי לקרב את קבורתן של נשים למיתתן, שכמו שמרים נקברה סמוך למקום מיתתה, כך הנשים נקברות סמוך לזמן מיתתן, ולכן אין להשהות את קבורתן בהנחת מיטתן ברחוב**.**
 
 ב**מסכת שמחות** יא,ב שנו: מניחים את האיש ברחוב, ואין מניחים את האישה ברחוב.
 
@@ -24438,7 +24438,7 @@ footnotes:
 
 במשנה שנינו, שנשים בחול המועד לא מקוננות.
 
-**תני: –** שנוי (שנו ברייתא בתוספתא): **אין מוליכין חלילין לבית האבל** (שמתאבלים בו על מת, ועורכים בו הספד למת ומקוננים עליו) **–** אסור להביא בחול המועד חלילים ממקום אחר להספיד ולקונן על מת, מפני שאסור להספיד ולקונן בחול המועד (המנהג היה להשמיע צלילי קינה בחלילים בשעת הספד המת)**, אבל מוליכין חלילין לבית השמחה** (מקום שנערכת בו סעודת שמחה) **ולבית המשתה** (מקום שנערכת בו סעודת חתונה) **–** מותר להביא בחול המועד חלילים ממקום אחר לשמח חתן וכלה ואת המשתתפים בסעודה, מפני שמותר לערוך בחול המועד סעודת שמחה וסעודת חתונה (כשהיו הנישואין לפני המועד, וימי המשתה שלאחר יום הנישואין**** חלים במועד (ראה ירושלמי לעיל א,ז). בית אבל, בית משתה ובית שמחה נזכרים בקהלת ז,ב ו-ד)**.**
+**תני: –** שנוי (שנו ברייתא בתוספתא): **אין מוליכין חלילין לבית האבל** (שמתאבלים בו על מת, ועורכים בו הספד למת ומקוננים עליו) **–** אסור להביא בחול המועד חלילים ממקום אחר להספיד ולקונן על מת, מפני שאסור להספיד ולקונן בחול המועד (המנהג היה להשמיע צלילי קינה בחלילים בשעת הספד המת)**, אבל מוליכין חלילין לבית השמחה** (מקום שנערכת בו סעודת שמחה) **ולבית המשתה** (מקום שנערכת בו סעודת חתונה) **–** מותר להביא בחול המועד חלילים ממקום אחר לשמח חתן וכלה ואת המשתתפים בסעודה, מפני שמותר לערוך בחול המועד סעודת שמחה וסעודת חתונה (כשהיו הנישואין לפני המועד, וימי המשתה שלאחר יום הנישואין חלים במועד (ראה ירושלמי לעיל א,ז). בית אבל, בית משתה ובית שמחה נזכרים בקהלת ז,ב ו-ד)**.**
 
 ב**תוספתא מועד קטן** ב,יז שנו: אין מוליכים חלילים לבית האבל אלא לבית המשתה ולבית השמחה במקום שנהגו.
 

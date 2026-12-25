@@ -35,7 +35,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/2](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/2)
 
 
-מטרתו של**התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
+מטרתו של **התלמוד הירושלמי** היא ביאור המשנה, כפי שנלמדה בישיבות אמוראי ארץ ישראל (400-200 למניינם לערך).
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 3
@@ -307,10 +307,10 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/36](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/36)
 
 
-**יום טוב א
-גניזה
-מסכת ביצה פרקים א-ד
-גנזי הירושלמי, עמ' 346-370**
+**יום טוב א**
+**גניזה**
+**מסכת ביצה פרקים א-ד**
+**גנזי הירושלמי, עמ' 346-370**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 37
@@ -318,10 +318,10 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/37](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/37)
 
 
-**יום טוב ב
-גניזה
-מסכת ביצה פרק א
-גנזי הירושלמי, עמ' 371-377**
+**יום טוב ב**
+**גניזה**
+**מסכת ביצה פרק א**
+**גנזי הירושלמי, עמ' 371-377**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 38
@@ -329,10 +329,10 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/38](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/38)
 
 
-**יום טוב ג
-גניזה
-מסכת ביצה פרק ה
-גנזי הירושלמי, עמ' 378-379**
+**יום טוב ג**
+**גניזה**
+**מסכת ביצה פרק ה**
+**גנזי הירושלמי, עמ' 378-379**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 39
@@ -340,10 +340,10 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/39](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/39)
 
 
-**יום טוב ד
-לא גניזה (כתב יד אשכנזי)
-מסכת ביצה פרקים א-ב
-גנזי הירושלמי, עמ' 380-382**
+**יום טוב ד**
+**לא גניזה (כתב יד אשכנזי)**
+**מסכת ביצה פרקים א-ב**
+**גנזי הירושלמי, עמ' 380-382**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 40
@@ -1648,7 +1648,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/202](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/202)
 
 
-אסופות ח 'לישן מתניתא' (לייב מוסקוביץ)
+אסופות ח > 'לישן מתניתא' (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 203
@@ -1656,7 +1656,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/203](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/203)
 
 
-אסופות יא לדרכי שילובן של האגדות בירושלמי (לייב מוסקוביץ)
+אסופות יא > לדרכי שילובן של האגדות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 204
@@ -1664,7 +1664,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/204](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/204)
 
 
-בר אילן ל-לא מסביב ל"סידרא" (משה עסיס)
+בר אילן ל-לא > מסביב ל"סידרא" (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 205
@@ -1672,7 +1672,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/205](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/205)
 
 
-גנזי הירושלמי הערות ללשון קטעי הגניזה של התלמוד הירושלמי (שלמה נאה)
+גנזי הירושלמי > הערות ללשון קטעי הגניזה של התלמוד הירושלמי (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 206
@@ -1680,7 +1680,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/206](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/206)
 
 
-לשוננו פב 'דמדמון' ו'קיטנים' (מילה ניישטדט)
+לשוננו פב > 'דמדמון' ו'קיטנים' (מילה ניישטדט)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 207
@@ -1688,7 +1688,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/207](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/207)
 
 
-מחקרי תלמוד ג, ב 'אתא ר' פלוני' (לייב מוסקוביץ)
+מחקרי תלמוד ג, ב > 'אתא ר' פלוני' (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 208
@@ -1696,7 +1696,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/208](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/208)
 
 
-סידרא ו מניין לעירובי תבשילין מן התורה? לאופיו של מדרש ההלכה הקדום (דוד הנשקה)
+סידרא ו > מניין לעירובי תבשילין מן התורה? לאופיו של מדרש ההלכה הקדום (דוד הנשקה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 209
@@ -1704,7 +1704,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/209](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/209)
 
 
-סידרא ח 'לישני אחריני' בירושלמי (לייב מוסקוביץ)
+סידרא ח > 'לישני אחריני' בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 210
@@ -1712,7 +1712,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/210](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/210)
 
 
-ספר היובל לכבוד אלכסנדר מארכס משהו על מפרשים קדמונים לירושלמי (שאול ליברמן)
+ספר היובל לכבוד אלכסנדר מארכס > משהו על מפרשים קדמונים לירושלמי (שאול ליברמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 211
@@ -1720,7 +1720,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/211](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/211)
 
 
-קבץ על יד יב שרידי ירושלמי - כת"י אשכנזי (יעקב זוסמן)
+קבץ על יד יב > שרידי ירושלמי - כת"י אשכנזי (יעקב זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 212
@@ -1728,7 +1728,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/212](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/212)
 
 
-קתדרה 92 מסורות ארץ ישראליות ודרכן לבבל (דוד רוזנטל)
+קתדרה 92 > מסורות ארץ ישראליות ודרכן לבבל (דוד רוזנטל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 213
@@ -1736,7 +1736,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/213](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/213)
 
 
-קתדרה 139 מתקני אפייה בראי הספרות התלמודית (רפאל פרנקל)
+קתדרה 139 > מתקני אפייה בראי הספרות התלמודית (רפאל פרנקל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 214
@@ -1744,7 +1744,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/214](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/214)
 
 
-תלמוד ירושלמי (מהדורת האקדמיה ללשון העברית) מבוא (יעקב זוסמן)
+תלמוד ירושלמי (מהדורת האקדמיה ללשון העברית) > מבוא (יעקב זוסמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 215
@@ -1752,7 +1752,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/215](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/215)
 
 
-תעודה א ערכם של קטעי הגניזה לחקר התלמוד והמדרש (צבי מ' רבינוביץ)
+תעודה א > ערכם של קטעי הגניזה לחקר התלמוד והמדרש (צבי מ' רבינוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 216
@@ -1760,7 +1760,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/216](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/216)
 
 
-תרביץ כח המחלוקת הראשונה (אלימלך הלוי)
+תרביץ כח > המחלוקת הראשונה (אלימלך הלוי)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 217
@@ -1768,7 +1768,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/217](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/217)
 
 
-תרביץ מ כתובות יהודיות מן הכפר דבורה שבגולן (דן אורמן)
+תרביץ מ > כתובות יהודיות מן הכפר דבורה שבגולן (דן אורמן)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 218
@@ -1776,7 +1776,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/218](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/218)
 
 
-תרביץ ס סוגיות מוחלפות בירושלמי (לייב מוסקוביץ)
+תרביץ ס > סוגיות מוחלפות בירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 219
@@ -1784,7 +1784,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/219](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/219)
 
 
-תרביץ ס סוגיות מקבילות ומסורת נוסח הירושלמי (לייב מוסקוביץ)
+תרביץ ס > סוגיות מקבילות ומסורת נוסח הירושלמי (לייב מוסקוביץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 220
@@ -1792,7 +1792,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/220](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/220)
 
 
-תרביץ סג עגלה של קטן (יהושע שוורץ)
+תרביץ סג > עגלה של קטן (יהושע שוורץ)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 221
@@ -1800,7 +1800,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/221](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/221)
 
 
-תרביץ סה הרגל מצווה (שלמה נאה)
+תרביץ סה > הרגל מצווה (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 222
@@ -1808,7 +1808,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/222](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/222)
 
 
-תרביץ סו על שני מושגים היפוקרטיים במשנת חז"ל (שלמה נאה)
+תרביץ סו > על שני מושגים היפוקרטיים במשנת חז"ל (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 223
@@ -1816,7 +1816,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/223](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/223)
 
 
-תרביץ עא 'סתור סורגיא מן עזרתא': כ"ג במרחשוון במגילת תענית (עוזי ליבנר)
+תרביץ עא > 'סתור סורגיא מן עזרתא': כ"ג במרחשוון במגילת תענית (עוזי ליבנר)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 224
@@ -1824,7 +1824,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/224](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/224)
 
 
-תרביץ עא עריכה, מסירה ופרשנות בתלמודים: המחלוקת על אש קודחת ונכפפת (ליאורה אליאס בר-לבב)
+תרביץ עא > עריכה, מסירה ופרשנות בתלמודים: המחלוקת על אש קודחת ונכפפת (ליאורה אליאס בר-לבב)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 225
@@ -1832,7 +1832,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/225](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/225)
 
 
-תרביץ עא תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (שלמה נאה)
+תרביץ עא > תלמוד ירושלמי במהדורת האקדמיה ללשון העברית (שלמה נאה)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 226
@@ -1840,7 +1840,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/226](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/226)
 
 
-תרביץ עב 'בר פחין', 'בן פיחה' ו'בר פחתי' (אהרן עמית)
+תרביץ עב > 'בר פחין', 'בן פיחה' ו'בר פחתי' (אהרן עמית)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 227
@@ -1848,7 +1848,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/227](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/227)
 
 
-תרביץ עד 'כל מילה דלא מחוורא מסמכין לה מן אתרין סגין': ערך 'פיקרין' וערך 'פיקייליה' (אהרן עמית)
+תרביץ עד > 'כל מילה דלא מחוורא מסמכין לה מן אתרין סגין': ערך 'פיקרין' וערך 'פיקייליה' (אהרן עמית)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 228
@@ -1856,7 +1856,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/228](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/228)
 
 
-תרביץ פא עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (משה עסיס)
+תרביץ פא > עוד לבעיית עריכתה של מסכת נזיקין ירושלמי (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 229
@@ -1864,7 +1864,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/229](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/229)
 
 
-48 HUCA הגהות ופירושים בירושלמי שבת (משה עסיס)
+48 HUCA > הגהות ופירושים בירושלמי שבת (משה עסיס)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 230
@@ -1904,7 +1904,7 @@ footnotes:
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/234](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Beitzah/s/Introduction/r/234)
 
 
-**יהושע**ב"ר משה**בוך**
+**יהושע** ב"ר משה **בוך**
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Beitzah, Introduction 235
@@ -2359,7 +2359,7 @@ footnotes:
 מציעים פרשנות מצמצמת למשנה: **רבי זריקן** (רבי זריקא, אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוסי בן חנינה** (אמורא ארץ ישראלי בדור השני)**: לא שנו אלא לביעורו** – מחלוקת בית שמאי ובית הלל במשנה בשיעורו של חמץ מתייחסת רק לעניין ביעורו בחג הפסח (איסור "לא ייראה")**, הא** – אבל **לאכילה - כזית** – לעניין איסור אכילתו בחג הפסח בית שמאי מודים שגם שיעורו של חמץ שחייבים עליו הוא כזית**.**
 
 
-**רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: בין לביעורו בין לאכילה** **- כזית** – דעת בית הלל במשנה ששיעורו של שאור כשיעורו של חמץ מתייחסת הן לעניין ביעורו בחג הפסח והן לעניין איסור אכילתו**.**
+**רבי אבהו** (אמורא ארץ ישראלי בדור השלישי) אמר **בשם רבי יוחנן** (גדול אמוראי ארץ ישראל בדור השני)**: בין לביעורו בין לאכילה - כזית** – דעת בית הלל במשנה ששיעורו של שאור כשיעורו של חמץ מתייחסת הן לעניין ביעורו בחג הפסח והן לעניין איסור אכילתו**.**
 
 דברי רבי אבהו בוודאי מוסבים על בית הלל. וכדי להוציא מדעה ששאור חמור מחמץ ובשאור חייב כרת על אכילה אפילו בפחות מכזית, אמר רבי אבהו שאפילו בשאור חייב כרת רק בכזית ("הירושלמי כפשוטו", עמוד 461).
 
@@ -4323,7 +4323,7 @@ footnotes:
 לאחר החורבן נהגו יהודים לאכול בליל הפסח גדי מקולס כתחליף לקורבן פסח. חכמים התנגדו להכנת גדי מקולס לליל הפסח, מפני שהעם החשיב אותו כקורבן פסח עצמו ולא כתחליף לו. רבן גמליאל הורה להתיר לאכול גדי מקולס בליל הפסח, מפני שלדעתו ידעו שהוא רק תחליף לקורבן ואינו נחשב כקורבן עצמו. ונראה שדעתו של רבן גמליאל בטלה, ונקבעה הלכה כחכמים.
 נידוי הוא הרחקת אדם מן הציבור ובידודו במצב של השפלה וביזיון בתורת עונש או כאמצעי כפייה. האיום בנידויו של תודוס איש רומי היה בשל הצורך בשמירת הסמכות של חכמי ארץ ישראל.
 
-bמהו תוודס?b
+מהו תוודס?
 **בבלי פסחים** נג,ב: איבעיא להו: תודוס איש רומי גברא רבה הווה, או בעל אגרופים הווה? - תא שמע, דתניא: עוד זו דרש תודוס איש רומי... (תודוס דרש בדברי תורה, ומכאן שאדם גדול היה).
 רבי יוסי בר אבין אמר: מטיל מלאי לכיס של תלמידי חכמים היה (היה מכניס סחורה לקופה של תלמידי חכמים, להתעסק בה ולחלק הרווח בינו ובין תלמידי החכמים).
 

@@ -124,7 +124,7 @@ to understand a proverb, and a figure; the words of the wise, and their riddles.
 [https://torahapp.org/share/book/Proverbs/r/1:7](https://torahapp.org/share/book/Proverbs/r/1:7)
 
 
-יִרְאַ֣ת יְ֭הֹוָה רֵאשִׁ֣ית דָּ֑עַת חׇכְמָ֥ה וּ֝מוּסָ֗ר אֱוִילִ֥ים בָּֽזוּ׃{פ}
+יִרְאַ֣ת יְ֭הֹוָה רֵאשִׁ֣ית דָּ֑עַת חׇכְמָ֥ה וּ֝מוּסָ֗ר אֱוִילִ֥ים בָּֽזוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -156,7 +156,7 @@ Hear, my son, the mussar of your Father [(what the L-rd gave to Moses, written a
 [https://torahapp.org/share/book/Proverbs/r/1:9](https://torahapp.org/share/book/Proverbs/r/1:9)
 
 
-כִּ֤י**׀** לִוְיַ֤ת חֵ֓ן הֵ֬ם לְרֹאשֶׁ֑ךָ וַ֝עֲנָקִ֗ים לְגַרְגְּרֹתֶֽךָ׃
+כִּ֤י **׀** לִוְיַ֤ת חֵ֓ן הֵ֬ם לְרֹאשֶׁ֑ךָ וַ֝עֲנָקִ֗ים לְגַרְגְּרֹתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -316,7 +316,7 @@ They [(the hunters)] are lying in wait for their blood and lurking for their liv
 [https://torahapp.org/share/book/Proverbs/r/1:19](https://torahapp.org/share/book/Proverbs/r/1:19)
 
 
-כֵּ֗ן אׇ֭רְחוֹת כׇּל־בֹּ֣צֵֽעַ בָּ֑צַע אֶת־נֶ֖פֶשׁ בְּעָלָ֣יו יִקָּֽח׃{פ}
+כֵּ֗ן אׇ֭רְחוֹת כׇּל־בֹּ֣צֵֽעַ בָּ֑צַע אֶת־נֶ֖פֶשׁ בְּעָלָ֣יו יִקָּֽח׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -364,7 +364,7 @@ In the fore of [its] din, it calls out, at the entrances of the gates [(where th
 [https://torahapp.org/share/book/Proverbs/r/1:22](https://torahapp.org/share/book/Proverbs/r/1:22)
 
 
-עַד־מָתַ֣י׀פְּתָיִם֮ תְּֽאֵהֲב֫וּ־פֶ֥תִי וְלֵצִ֗ים לָ֭צוֹן חָמְד֣וּ לָהֶ֑ם וּ֝כְסִילִ֗ים יִשְׂנְאוּ־דָֽעַת׃
+עַד־מָתַ֣י ׀ פְּתָיִם֮ תְּֽאֵהֲב֫וּ־פֶ֥תִי וְלֵצִ֗ים לָ֭צוֹן חָמְד֣וּ לָהֶ֑ם וּ֝כְסִילִ֗ים יִשְׂנְאוּ־דָֽעַת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -444,7 +444,7 @@ I, likewise, will laugh at your misfortune and make mock when your fear arrives.
 [https://torahapp.org/share/book/Proverbs/r/1:27](https://torahapp.org/share/book/Proverbs/r/1:27)
 
 
-בְּבֹ֤א (כשאוה) [כְשׁוֹאָ֨ה**׀**] פַּחְדְּכֶ֗ם וְֽ֭אֵידְכֶם כְּסוּפָ֣ה יֶאֱתֶ֑ה בְּבֹ֥א עֲ֝לֵיכֶ֗ם צָרָ֥ה וְצוּקָֽה׃
+בְּבֹ֤א (כשאוה) [כְשׁוֹאָ֨ה **׀**] פַּחְדְּכֶ֗ם וְֽ֭אֵידְכֶם כְּסוּפָ֣ה יֶאֱתֶ֑ה בְּבֹ֥א עֲ֝לֵיכֶ֗ם צָרָ֥ה וְצוּקָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -540,7 +540,7 @@ For the waywardness of the simpletons will slay them, and the smugness of the fo
 [https://torahapp.org/share/book/Proverbs/r/1:33](https://torahapp.org/share/book/Proverbs/r/1:33)
 
 
-וְשֹׁמֵ֣עַֽ לִ֭י יִשְׁכׇּן־בֶּ֑טַח וְ֝שַׁאֲנַ֗ן מִפַּ֥חַד רָעָֽה׃{פ}
+וְשֹׁמֵ֣עַֽ לִ֭י יִשְׁכׇּן־בֶּ֑טַח וְ֝שַׁאֲנַ֗ן מִפַּ֥חַד רָעָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -895,7 +895,7 @@ For the just will dwell in the land [(in the world to come)], and the innocent w
 [https://torahapp.org/share/book/Proverbs/r/2:22](https://torahapp.org/share/book/Proverbs/r/2:22)
 
 
-וּ֭רְשָׁעִים מֵאֶ֣רֶץ יִכָּרֵ֑תוּ וּ֝בוֹגְדִ֗ים יִסְּח֥וּ מִמֶּֽנָּה׃{פ}
+וּ֭רְשָׁעִים מֵאֶ֣רֶץ יִכָּרֵ֑תוּ וּ֝בוֹגְדִ֗ים יִסְּח֥וּ מִמֶּֽנָּה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1058,7 +1058,7 @@ Honor the L-rd from [all] that He has bequeathed to you [(even a pleasing voice)
 [https://torahapp.org/share/book/Proverbs/r/3:10](https://torahapp.org/share/book/Proverbs/r/3:10)
 
 
-וְיִמָּלְא֣וּ אֲסָמֶ֣יךָ שָׂבָ֑ע וְ֝תִיר֗וֹשׁ יְקָבֶ֥יךָ יִפְרֹֽצוּ׃{פ}
+וְיִמָּלְא֣וּ אֲסָמֶ֣יךָ שָׂבָ֑ע וְ֝תִיר֗וֹשׁ יְקָבֶ֥יךָ יִפְרֹֽצוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1186,7 +1186,7 @@ Its ways are ways of pleasantness and all of its paths are peace.
 [https://torahapp.org/share/book/Proverbs/r/3:18](https://torahapp.org/share/book/Proverbs/r/3:18)
 
 
-עֵץ־חַיִּ֣ים הִ֭יא לַמַּחֲזִיקִ֣ים בָּ֑הּ וְֽתֹמְכֶ֥יהָ מְאֻשָּֽׁר׃{פ}
+עֵץ־חַיִּ֣ים הִ֭יא לַמַּחֲזִיקִ֣ים בָּ֑הּ וְֽתֹמְכֶ֥יהָ מְאֻשָּֽׁר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1346,7 +1346,7 @@ Do not withhold good from its owners [(i.e., if your neighbor wants to help the 
 [https://torahapp.org/share/book/Proverbs/r/3:28](https://torahapp.org/share/book/Proverbs/r/3:28)
 
 
-אַל־תֹּ֘אמַ֤ר (לרעיך) [לְרֵעֲךָ֨**׀**] לֵ֣ךְ וָ֭שׁוּב וּמָחָ֥ר אֶתֵּ֗ן וְיֵ֣שׁ אִתָּֽךְ׃
+אַל־תֹּ֘אמַ֤ר (לרעיך) [לְרֵעֲךָ֨ **׀**] לֵ֣ךְ וָ֭שׁוּב וּמָחָ֥ר אֶתֵּ֗ן וְיֵ֣שׁ אִתָּֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -1458,7 +1458,7 @@ If one follows scoffers, he [himself] will scoff with them, and if [he follows] 
 [https://torahapp.org/share/book/Proverbs/r/3:35](https://torahapp.org/share/book/Proverbs/r/3:35)
 
 
-כָּ֭בוֹד חֲכָמִ֣ים יִנְחָ֑לוּ וּ֝כְסִילִ֗ים מֵרִ֥ים קָלֽוֹן׃{פ}
+כָּ֭בוֹד חֲכָמִ֣ים יִנְחָ֑לוּ וּ֝כְסִילִ֗ים מֵרִ֥ים קָלֽוֹן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1765,7 +1765,7 @@ But the path of the righteous is as the shining light [of day], growing in brigh
 [https://torahapp.org/share/book/Proverbs/r/4:19](https://torahapp.org/share/book/Proverbs/r/4:19)
 
 
-דֶּ֣רֶךְ רְ֭שָׁעִים כָּאֲפֵלָ֑ה לֹ֥א יָ֝דְע֗וּ בַּמֶּ֥ה יִכָּשֵֽׁלוּ׃{פ}
+דֶּ֣רֶךְ רְ֭שָׁעִים כָּאֲפֵלָ֑ה לֹ֥א יָ֝דְע֗וּ בַּמֶּ֥ה יִכָּשֵֽׁלוּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1893,7 +1893,7 @@ Weigh the path of your feet [(the loss of a mitzvah against its reward; the "rew
 [https://torahapp.org/share/book/Proverbs/r/4:27](https://torahapp.org/share/book/Proverbs/r/4:27)
 
 
-אַֽל־תֵּט־יָמִ֥ין וּשְׂמֹ֑אול הָסֵ֖ר רַגְלְךָ֣ מֵרָֽע׃{פ}
+אַֽל־תֵּט־יָמִ֥ין וּשְׂמֹ֑אול הָסֵ֖ר רַגְלְךָ֣ מֵרָֽע׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -1992,7 +1992,7 @@ Her footpaths lead to death; her steps approach Sheol.
 [https://torahapp.org/share/book/Proverbs/r/5:6](https://torahapp.org/share/book/Proverbs/r/5:6)
 
 
-אֹ֣רַח חַ֭יִּים פֶּן־תְּפַלֵּ֑ס נָע֥וּ מַ֝עְגְּלֹתֶ֗יהָ לֹ֣א תֵדָֽע׃{פ}
+אֹ֣רַח חַ֭יִּים פֶּן־תְּפַלֵּ֑ס נָע֥וּ מַ֝עְגְּלֹתֶ֗יהָ לֹ֣א תֵדָֽע׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2232,7 +2232,7 @@ Why, then, my son, should you stray with a strange woman and embrace the lap of 
 [https://torahapp.org/share/book/Proverbs/r/5:21](https://torahapp.org/share/book/Proverbs/r/5:21)
 
 
-כִּ֤י נֹ֨כַח**׀** עֵינֵ֣י יְ֭הֹוָה דַּרְכֵי־אִ֑ישׁ וְֽכׇל־מַעְגְּלֹתָ֥יו מְפַלֵּֽס׃
+כִּ֤י נֹ֨כַח **׀** עֵינֵ֣י יְ֭הֹוָה דַּרְכֵי־אִ֑ישׁ וְֽכׇל־מַעְגְּלֹתָ֥יו מְפַלֵּֽס׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2264,7 +2264,7 @@ The transgressions of the wicked one will entrap him, and he will be hoisted in 
 [https://torahapp.org/share/book/Proverbs/r/5:23](https://torahapp.org/share/book/Proverbs/r/5:23)
 
 
-ה֗וּא יָ֭מוּת בְּאֵ֣ין מוּסָ֑ר וּבְרֹ֖ב אִוַּלְתּ֣וֹ יִשְׁגֶּֽה׃{פ}
+ה֗וּא יָ֭מוּת בְּאֵ֣ין מוּסָ֑ר וּבְרֹ֖ב אִוַּלְתּ֣וֹ יִשְׁגֶּֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2315,7 +2315,7 @@ if thou art snared with the words of thy mouth, caught with the sayings of thy m
 [https://torahapp.org/share/book/Proverbs/r/6:3](https://torahapp.org/share/book/Proverbs/r/6:3)
 
 
-עֲשֵׂ֨ה זֹ֥את אֵפ֪וֹא׀בְּנִ֡י וְֽהִנָּצֵ֗ל כִּ֘י־בָ֤אתָ בְכַף־רֵעֶ֑ךָ לֵ֥ךְ הִ֝תְרַפֵּ֗ס וּרְהַ֥ב רֵעֶֽיךָ׃
+עֲשֵׂ֨ה זֹ֥את אֵפ֪וֹא ׀ בְּנִ֡י וְֽהִנָּצֵ֗ל כִּ֘י־בָ֤אתָ בְכַף־רֵעֶ֑ךָ לֵ֥ךְ הִ֝תְרַפֵּ֗ס וּרְהַ֥ב רֵעֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2347,7 +2347,7 @@ Give no sleep to your eyes or slumber to your lids.
 [https://torahapp.org/share/book/Proverbs/r/6:5](https://torahapp.org/share/book/Proverbs/r/6:5)
 
 
-הִ֭נָּצֵל כִּצְבִ֣י מִיָּ֑ד וּ֝כְצִפּ֗וֹר מִיַּ֥ד יָקֽוּשׁ׃{פ}
+הִ֭נָּצֵל כִּצְבִ֣י מִיָּ֑ד וּ֝כְצִפּ֗וֹר מִיַּ֥ד יָקֽוּשׁ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2411,7 +2411,7 @@ Still, she prepares her [own] food in the summer and stores up her [own] food in
 [https://torahapp.org/share/book/Proverbs/r/6:9](https://torahapp.org/share/book/Proverbs/r/6:9)
 
 
-עַד־מָתַ֖י עָצֵ֥ל׀תִּשְׁכָּ֑ב מָ֝תַ֗י תָּק֥וּם מִשְּׁנָתֶֽךָ׃
+עַד־מָתַ֖י עָצֵ֥ל ׀ תִּשְׁכָּ֑ב מָ֝תַ֗י תָּק֥וּם מִשְּׁנָתֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2427,7 +2427,7 @@ How long will you recline, O sluggard? When will you arise from your sleep?
 [https://torahapp.org/share/book/Proverbs/r/6:10](https://torahapp.org/share/book/Proverbs/r/6:10)
 
 
-מְעַ֣ט שֵׁ֭נוֹת מְעַ֣ט תְּנוּמ֑וֹת מְעַ֓ט**׀** חִבֻּ֖ק יָדַ֣יִם לִשְׁכָּֽב׃
+מְעַ֣ט שֵׁ֭נוֹת מְעַ֣ט תְּנוּמ֑וֹת מְעַ֓ט **׀** חִבֻּ֖ק יָדַ֣יִם לִשְׁכָּֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2443,7 +2443,7 @@ A little sleep, a little slumber, a little folding of the hands to recline,
 [https://torahapp.org/share/book/Proverbs/r/6:11](https://torahapp.org/share/book/Proverbs/r/6:11)
 
 
-וּבָֽא־כִמְהַלֵּ֥ךְ רֵאשֶׁ֑ךָ וּ֝מַחְסֹרְךָ֗ כְּאִ֣ישׁ מָגֵֽן׃{פ}
+וּבָֽא־כִמְהַלֵּ֥ךְ רֵאשֶׁ֑ךָ וּ֝מַחְסֹרְךָ֗ כְּאִ֣ישׁ מָגֵֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2491,7 +2491,7 @@ He winks with his eyes, "speaks" with his feet, points with his fingers.
 [https://torahapp.org/share/book/Proverbs/r/6:14](https://torahapp.org/share/book/Proverbs/r/6:14)
 
 
-תַּ֥הְפֻּכ֨וֹת**׀** בְּלִבּ֗וֹ חֹרֵ֣שׁ רָ֣ע בְּכׇל־עֵ֑ת (מדנים) [מִדְיָנִ֥ים] יְשַׁלֵּֽחַ׃
+תַּ֥הְפֻּכ֨וֹת **׀** בְּלִבּ֗וֹ חֹרֵ֣שׁ רָ֣ע בְּכׇל־עֵ֑ת (מדנים) [מִדְיָנִ֥ים] יְשַׁלֵּֽחַ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2507,7 +2507,7 @@ There are contraries in his heart. He plots evil all the time and stirs up strif
 [https://torahapp.org/share/book/Proverbs/r/6:15](https://torahapp.org/share/book/Proverbs/r/6:15)
 
 
-עַל־כֵּ֗ן פִּ֭תְאֹם יָב֣וֹא אֵיד֑וֹ פֶּ֥תַע יִ֝שָּׁבֵ֗ר וְאֵ֣ין מַרְפֵּֽא׃{פ}
+עַל־כֵּ֗ן פִּ֭תְאֹם יָב֣וֹא אֵיד֑וֹ פֶּ֥תַע יִ֝שָּׁבֵ֗ר וְאֵ֣ין מַרְפֵּֽא׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2571,7 +2571,7 @@ A heart plotting vain thoughts, feet hastening to run to evil,
 [https://torahapp.org/share/book/Proverbs/r/6:19](https://torahapp.org/share/book/Proverbs/r/6:19)
 
 
-יָפִ֣יחַ כְּ֭זָבִים עֵ֣ד שָׁ֑קֶר וּמְשַׁלֵּ֥חַ מְ֝דָנִ֗ים בֵּ֣ין אַחִֽים׃{פ}
+יָפִ֣יחַ כְּ֭זָבִים עֵ֣ד שָׁ֑קֶר וּמְשַׁלֵּ֥חַ מְ֝דָנִ֗ים בֵּ֣ין אַחִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2619,7 +2619,7 @@ Tie them to your heart; entwine them around your throat.
 [https://torahapp.org/share/book/Proverbs/r/6:22](https://torahapp.org/share/book/Proverbs/r/6:22)
 
 
-בְּהִתְהַלֶּכְךָ֨**׀** תַּנְחֶ֬ה אֹתָ֗ךְ בְּֽ֭שׇׁכְבְּךָ תִּשְׁמֹ֣ר עָלֶ֑יךָ וַ֝הֲקִיצ֗וֹתָ הִ֣יא תְשִׂיחֶֽךָ׃
+בְּהִתְהַלֶּכְךָ֨ **׀** תַּנְחֶ֬ה אֹתָ֗ךְ בְּֽ֭שׇׁכְבְּךָ תִּשְׁמֹ֣ר עָלֶ֑יךָ וַ֝הֲקִיצ֗וֹתָ הִ֣יא תְשִׂיחֶֽךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -2683,7 +2683,7 @@ Do not lust her beauty in your heart, and let her not take you [i.e., your wisdo
 [https://torahapp.org/share/book/Proverbs/r/6:26](https://torahapp.org/share/book/Proverbs/r/6:26)
 
 
-כִּ֤י בְעַד־אִשָּׁ֥ה זוֹנָ֗ה עַֽד־כִּכַּ֫ר־לָ֥חֶם וְאֵ֥שֶׁת אִ֑ישׁ נֶ֖פֶשׁ יְקָרָ֣ה תָצֽוּד׃{פ}
+כִּ֤י בְעַד־אִשָּׁ֥ה זוֹנָ֗ה עַֽד־כִּכַּ֫ר־לָ֥חֶם וְאֵ֥שֶׁת אִ֑ישׁ נֶ֖פֶשׁ יְקָרָ֣ה תָצֽוּד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -2827,7 +2827,7 @@ For the wrath of the Strong One is aroused against him, and He will not be merci
 [https://torahapp.org/share/book/Proverbs/r/6:35](https://torahapp.org/share/book/Proverbs/r/6:35)
 
 
-לֹֽא־יִ֭שָּׂא פְּנֵ֣י כׇל־כֹּ֑פֶר וְלֹא־יֹ֝אבֶ֗ה כִּ֣י תַרְבֶּה־שֹּֽׁחַד׃{פ}
+לֹֽא־יִ֭שָּׂא פְּנֵ֣י כׇל־כֹּ֑פֶר וְלֹא־יֹ֝אבֶ֗ה כִּ֣י תַרְבֶּה־שֹּֽׁחַד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3022,7 +3022,7 @@ Moaning [in enticement] and straying [(from the path)], her feet not frequenting
 [https://torahapp.org/share/book/Proverbs/r/7:12](https://torahapp.org/share/book/Proverbs/r/7:12)
 
 
-פַּ֤עַם**׀** בַּח֗וּץ פַּ֥עַם בָּרְחֹב֑וֹת וְאֵ֖צֶל כׇּל־פִּנָּ֣ה תֶאֱרֹֽב׃
+פַּ֤עַם **׀** בַּח֗וּץ פַּ֥עַם בָּרְחֹב֑וֹת וְאֵ֖צֶל כׇּל־פִּנָּ֣ה תֶאֱרֹֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3262,7 +3262,7 @@ For she has taken many lives; the number of her victims is legion.
 [https://torahapp.org/share/book/Proverbs/r/7:27](https://torahapp.org/share/book/Proverbs/r/7:27)
 
 
-דַּרְכֵ֣י שְׁא֣וֹל בֵּיתָ֑הּ יֹ֝רְד֗וֹת אֶל־חַדְרֵי־מָֽוֶת׃{פ}
+דַּרְכֵ֣י שְׁא֣וֹל בֵּיתָ֑הּ יֹ֝רְד֗וֹת אֶל־חַדְרֵי־מָֽוֶת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3473,7 +3473,7 @@ I [Torah] am wisdom. I dwell [near] subtlety [(One who has learned Torah is subt
 [https://torahapp.org/share/book/Proverbs/r/8:13](https://torahapp.org/share/book/Proverbs/r/8:13)
 
 
-יִ֥רְאַ֣ת יְהֹוָה֮ שְֽׂנֹ֫את־רָ֥ע גֵּ֘אָ֤ה וְגָא֨וֹן**׀** וְדֶ֣רֶךְ רָ֭ע וּפִ֨י תַהְפֻּכ֬וֹת שָׂנֵֽאתִי׃
+יִ֥רְאַ֣ת יְהֹוָה֮ שְֽׂנֹ֫את־רָ֥ע גֵּ֘אָ֤ה וְגָא֨וֹן **׀** וְדֶ֣רֶךְ רָ֭ע וּפִ֨י תַהְפֻּכ֬וֹת שָׂנֵֽאתִי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3601,7 +3601,7 @@ I lead [men] in the way of righteousness, in the midst of the paths of justice.
 [https://torahapp.org/share/book/Proverbs/r/8:21](https://torahapp.org/share/book/Proverbs/r/8:21)
 
 
-לְהַנְחִ֖יל אֹהֲבַ֥י׀יֵ֑שׁ וְאֹצְרֹ֖תֵיהֶ֣ם אֲמַלֵּֽא׃
+לְהַנְחִ֖יל אֹהֲבַ֥י ׀ יֵ֑שׁ וְאֹצְרֹ֖תֵיהֶ֣ם אֲמַלֵּֽא׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3729,7 +3729,7 @@ When He strengthened the heavens above; when He fortified the basins of the dept
 [https://torahapp.org/share/book/Proverbs/r/8:29](https://torahapp.org/share/book/Proverbs/r/8:29)
 
 
-בְּשׂ֘וּמ֤וֹ לַיָּ֨ם**׀** חֻקּ֗וֹ וּ֭מַיִם לֹ֣א יַֽעַבְרוּ־פִ֑יו בְּ֝חוּק֗וֹ מ֣וֹסְדֵי אָֽרֶץ׃
+בְּשׂ֘וּמ֤וֹ לַיָּ֨ם **׀** חֻקּ֗וֹ וּ֭מַיִם לֹ֣א יַֽעַבְרוּ־פִ֑יו בְּ֝חוּק֗וֹ מ֣וֹסְדֵי אָֽרֶץ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3745,7 +3745,7 @@ When He set His statute to the sea [(at the creation, that it split in the time 
 [https://torahapp.org/share/book/Proverbs/r/8:30](https://torahapp.org/share/book/Proverbs/r/8:30)
 
 
-וָאֶהְיֶ֥ה אֶצְל֗וֹ אָ֫מ֥וֹן וָאֶהְיֶ֣ה שַׁ֭עֲשׁוּעִים י֤וֹם**׀** י֑וֹם מְשַׂחֶ֖קֶת לְפָנָ֣יו בְּכׇל־עֵֽת׃
+וָאֶהְיֶ֥ה אֶצְל֗וֹ אָ֫מ֥וֹן וָאֶהְיֶ֣ה שַׁ֭עֲשׁוּעִים י֤וֹם **׀** י֑וֹם מְשַׂחֶ֖קֶת לְפָנָ֣יו בְּכׇל־עֵֽת׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3761,7 +3761,7 @@ I was then His nursling, [His] delight, day [by] day [(two thousand years [the L
 [https://torahapp.org/share/book/Proverbs/r/8:31](https://torahapp.org/share/book/Proverbs/r/8:31)
 
 
-מְ֭שַׂחֶקֶת בְּתֵבֵ֣ל אַרְצ֑וֹ וְ֝שַׁעֲשֻׁעַ֗י אֶת־בְּנֵ֥י אָדָֽם׃{פ}
+מְ֭שַׂחֶקֶת בְּתֵבֵ֣ל אַרְצ֑וֹ וְ֝שַׁעֲשֻׁעַ֗י אֶת־בְּנֵ֥י אָדָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -3809,7 +3809,7 @@ Hear mussar, and grow wise, and do not reject [my mussar].
 [https://torahapp.org/share/book/Proverbs/r/8:34](https://torahapp.org/share/book/Proverbs/r/8:34)
 
 
-אַ֥שְֽׁרֵי־אָדָם֮ שֹׁמֵ֢עַֽ֫ לִ֥י לִשְׁקֹ֣ד עַל־דַּ֭לְתֹתַי י֤וֹם**׀** י֑וֹם לִ֝שְׁמֹ֗ר מְזוּזֹ֥ת פְּתָחָֽי׃
+אַ֥שְֽׁרֵי־אָדָם֮ שֹׁמֵ֢עַֽ֫ לִ֥י לִשְׁקֹ֣ד עַל־דַּ֭לְתֹתַי י֤וֹם **׀** י֑וֹם לִ֝שְׁמֹ֗ר מְזוּזֹ֥ת פְּתָחָֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -3956,7 +3956,7 @@ Forsake foolishness, and live; and go in the way of understanding.
 [https://torahapp.org/share/book/Proverbs/r/9:7](https://torahapp.org/share/book/Proverbs/r/9:7)
 
 
-יֹ֤סֵ֨ר**׀** לֵ֗ץ לֹקֵ֣חַֽ ל֣וֹ קָל֑וֹן וּמוֹכִ֖יחַ לְרָשָׁ֣ע מוּמֽוֹ׃
+יֹ֤סֵ֨ר **׀** לֵ֗ץ לֹקֵ֣חַֽ ל֣וֹ קָל֑וֹן וּמוֹכִ֖יחַ לְרָשָׁ֣ע מוּמֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -4132,7 +4132,7 @@ Stolen waters are sweet, and bread eaten in secret is pleasant.
 [https://torahapp.org/share/book/Proverbs/r/9:18](https://torahapp.org/share/book/Proverbs/r/9:18)
 
 
-וְֽלֹא־יָ֭דַע כִּֽי־רְפָאִ֣ים שָׁ֑ם בְּעִמְקֵ֖י שְׁא֣וֹל קְרֻאֶֽיהָ׃{פ}
+וְֽלֹא־יָ֭דַע כִּֽי־רְפָאִ֣ים שָׁ֑ם בְּעִמְקֵ֖י שְׁא֣וֹל קְרֻאֶֽיהָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -4551,7 +4551,7 @@ When the tempest passes, the wicked one is no more, but the righteous one is the
 [https://torahapp.org/share/book/Proverbs/r/10:26](https://torahapp.org/share/book/Proverbs/r/10:26)
 
 
-כַּחֹ֤מֶץ**׀** לַשִּׁנַּ֗יִם וְכֶעָשָׁ֥ן לָעֵינָ֑יִם כֵּ֥ן הֶ֝עָצֵ֗ל לְשֹׁלְחָֽיו׃
+כַּחֹ֤מֶץ **׀** לַשִּׁנַּ֗יִם וְכֶעָשָׁ֥ן לָעֵינָ֑יִם כֵּ֥ן הֶ֝עָצֵ֗ל לְשֹׁלְחָֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -6966,7 +6966,7 @@ A path of life [is readied] for the wise man above, so that his soul turn away f
 [https://torahapp.org/share/book/Proverbs/r/15:25](https://torahapp.org/share/book/Proverbs/r/15:25)
 
 
-בֵּ֣ית גֵּ֭אִים יִסַּ֥ח׀יְהֹוָ֑ה וְ֝יַצֵּ֗ב גְּב֣וּל אַלְמָנָֽה׃
+בֵּ֣ית גֵּ֭אִים יִסַּ֥ח ׀ יְהֹוָ֑ה וְ֝יַצֵּ֗ב גְּב֣וּל אַלְמָנָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7257,7 +7257,7 @@ A man's heart will consider his way [(to walk the right path)], and the L-rd wil
 [https://torahapp.org/share/book/Proverbs/r/16:10](https://torahapp.org/share/book/Proverbs/r/16:10)
 
 
-קֶ֤סֶם**׀** עַֽל־שִׂפְתֵי־מֶ֑לֶךְ בְּ֝מִשְׁפָּ֗ט לֹ֣א יִמְעַל־פִּֽיו׃
+קֶ֤סֶם **׀** עַֽל־שִׂפְתֵי־מֶ֑לֶךְ בְּ֝מִשְׁפָּ֗ט לֹ֣א יִמְעַל־פִּֽיו׃
 
 
 **The Koren Jerusalem Bible:**
@@ -7273,7 +7273,7 @@ There is a charm on the lips of a king [(a Torah sage sitting in judgment)]; his
 [https://torahapp.org/share/book/Proverbs/r/16:11](https://torahapp.org/share/book/Proverbs/r/16:11)
 
 
-פֶּ֤לֶס**׀** וּמֹאזְנֵ֣י מִ֭שְׁפָּט לַיהֹוָ֑ה מַ֝עֲשֵׂ֗הוּ כׇּל־אַבְנֵי־כִֽיס׃
+פֶּ֤לֶס **׀** וּמֹאזְנֵ֣י מִ֭שְׁפָּט לַיהֹוָ֑ה מַ֝עֲשֵׂ֗הוּ כׇּל־אַבְנֵי־כִֽיס׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8578,7 +8578,7 @@ Many court the presence of the patron, and all befriend the man of gifts.
 [https://torahapp.org/share/book/Proverbs/r/19:7](https://torahapp.org/share/book/Proverbs/r/19:7)
 
 
-כׇּ֥ל־אֲחֵי־רָ֨שׁ**׀** שְֽׂנֵאֻ֗הוּ אַ֤ף כִּ֣י מְ֭רֵעֵהוּ רָחֲק֣וּ מִמֶּ֑נּוּ מְרַדֵּ֖ף אֲמָרִ֣ים (לא) [לוֹ־]הֵֽמָּה׃
+כׇּ֥ל־אֲחֵי־רָ֨שׁ **׀** שְֽׂנֵאֻ֗הוּ אַ֤ף כִּ֣י מְ֭רֵעֵהוּ רָחֲק֣וּ מִמֶּ֑נּוּ מְרַדֵּ֖ף אֲמָרִ֣ים (לא) [לוֹ־]הֵֽמָּה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -8610,7 +8610,7 @@ One who acquires understanding loves his soul; the guarder of understanding will
 [https://torahapp.org/share/book/Proverbs/r/19:9](https://torahapp.org/share/book/Proverbs/r/19:9)
 
 
-עֵ֣ד שְׁ֭קָרִים לֹ֣א יִנָּקֶ֑ה וְיָפִ֖יחַ כְּזָבִ֣ים יֹאבֵֽד׃{פ}
+עֵ֣ד שְׁ֭קָרִים לֹ֣א יִנָּקֶ֑ה וְיָפִ֖יחַ כְּזָבִ֣ים יֹאבֵֽד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -8626,7 +8626,7 @@ The false witness will not be clean [(of Heavenly judgment)], and the spouter of
 [https://torahapp.org/share/book/Proverbs/r/19:10](https://torahapp.org/share/book/Proverbs/r/19:10)
 
 
-לֹא־נָאוֶ֣ה לִכְסִ֣יל תַּעֲנ֑וּג אַ֝֗ף כִּֽי־לְעֶ֤בֶד**׀** מְשֹׁ֬ל בְּשָׂרִֽים׃
+לֹא־נָאוֶ֣ה לִכְסִ֣יל תַּעֲנ֑וּג אַ֝֗ף כִּֽי־לְעֶ֤בֶד **׀** מְשֹׁ֬ל בְּשָׂרִֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9736,7 +9736,7 @@ Better to dwell in a wasteland than with a contentious woman in the midst of ang
 [https://torahapp.org/share/book/Proverbs/r/21:20](https://torahapp.org/share/book/Proverbs/r/21:20)
 
 
-אוֹצָ֤ר**׀** נֶחְמָ֣ד וָ֭שֶׁמֶן בִּנְוֵ֣ה חָכָ֑ם וּכְסִ֖יל אָדָ֣ם יְבַלְּעֶֽנּוּ׃
+אוֹצָ֤ר **׀** נֶחְמָ֣ד וָ֭שֶׁמֶן בִּנְוֵ֣ה חָכָ֑ם וּכְסִ֖יל אָדָ֣ם יְבַלְּעֶֽנּוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9880,7 +9880,7 @@ The deceitful witness will go lost, but the man who heeds ["You shall not testif
 [https://torahapp.org/share/book/Proverbs/r/21:29](https://torahapp.org/share/book/Proverbs/r/21:29)
 
 
-הֵעֵ֬ז אִ֣ישׁ רָשָׁ֣ע בְּפָנָ֑יו וְ֝יָשָׁ֗ר ה֤וּא**׀** (יכין דרכיו) [יָבִ֬ין דַּרְכּֽוֹ]׃
+הֵעֵ֬ז אִ֣ישׁ רָשָׁ֣ע בְּפָנָ֑יו וְ֝יָשָׁ֗ר ה֤וּא **׀** (יכין דרכיו) [יָבִ֬ין דַּרְכּֽוֹ]׃
 
 
 **The Koren Jerusalem Bible:**
@@ -9896,7 +9896,7 @@ The wicked man shows his brazenness in his wrath, but the upright one sets his p
 [https://torahapp.org/share/book/Proverbs/r/21:30](https://torahapp.org/share/book/Proverbs/r/21:30)
 
 
-אֵ֣ין חׇ֭כְמָה וְאֵ֣ין תְּבוּנָ֑ה וְאֵ֥ין עֵ֝צָ֗ה לְנֶ֣גֶד יְהֹוָֽה׃{פ}
+אֵ֣ין חׇ֭כְמָה וְאֵ֣ין תְּבוּנָ֑ה וְאֵ֥ין עֵ֝צָ֗ה לְנֶ֣גֶד יְהֹוָֽה׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -9963,7 +9963,7 @@ The rich man and the poor man meet. [If the poor man asks for food and the rich 
 [https://torahapp.org/share/book/Proverbs/r/22:3](https://torahapp.org/share/book/Proverbs/r/22:3)
 
 
-עָר֤וּם**׀** רָאָ֣ה רָעָ֣ה (ויסתר) [וְנִסְתָּ֑ר] וּ֝פְתָיִ֗ים עָבְר֥וּ וְֽנֶעֱנָֽשׁוּ׃
+עָר֤וּם **׀** רָאָ֣ה רָעָ֣ה (ויסתר) [וְנִסְתָּ֑ר] וּ֝פְתָיִ֗ים עָבְר֥וּ וְֽנֶעֱנָֽשׁוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10379,7 +10379,7 @@ Do not move back the long-standing boundary-marker, which your forefathers have 
 [https://torahapp.org/share/book/Proverbs/r/22:29](https://torahapp.org/share/book/Proverbs/r/22:29)
 
 
-חָזִ֡יתָ אִ֤ישׁ**׀** מָ֘הִ֤יר בִּמְלַאכְתּ֗וֹ לִֽפְנֵי־מְלָכִ֥ים יִתְיַצָּ֑ב בַּל־יִ֝תְיַצֵּ֗ב לִפְנֵ֥י חֲשֻׁכִּֽים׃{פ}
+חָזִ֡יתָ אִ֤ישׁ **׀** מָ֘הִ֤יר בִּמְלַאכְתּ֗וֹ לִֽפְנֵי־מְלָכִ֥ים יִתְיַצָּ֑ב בַּל־יִ֝תְיַצֵּ֗ב לִפְנֵ֥י חֲשֻׁכִּֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10462,7 +10462,7 @@ Do not weary yourself to grow rich [i.e., to amass "bundles" of learning]; forbe
 [https://torahapp.org/share/book/Proverbs/r/23:5](https://torahapp.org/share/book/Proverbs/r/23:5)
 
 
-(התעוף) [הֲתָ֤עִיף]־עֵינֶ֥יךָ בּ֗וֹ וְֽאֵ֫ינֶ֥נּוּ כִּ֤י עָשֹׂ֣ה יַעֲשֶׂה־לּ֣וֹ כְנָפַ֑יִם כְּ֝נֶ֗שֶׁר (ועיף) [יָע֥וּף] הַשָּׁמָֽיִם׃{פ}
+(התעוף) [הֲתָ֤עִיף]־עֵינֶ֥יךָ בּ֗וֹ וְֽאֵ֫ינֶ֥נּוּ כִּ֤י עָשֹׂ֣ה יַעֲשֶׂה־לּ֣וֹ כְנָפַ֑יִם כְּ֝נֶ֗שֶׁר (ועיף) [יָע֥וּף] הַשָּׁמָֽיִם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -10494,7 +10494,7 @@ Do not eat bread of the miserly, and do not lust for his delicacies.
 [https://torahapp.org/share/book/Proverbs/r/23:7](https://torahapp.org/share/book/Proverbs/r/23:7)
 
 
-כִּ֤י**׀** כְּמ֥וֹ שָׁעַ֥ר בְּנַפְשׁ֗וֹ כֶּ֫ן־ה֥וּא אֱכ֣וֹל וּ֭שְׁתֵה יֹ֣אמַר לָ֑ךְ וְ֝לִבּ֗וֹ בַּל־עִמָּֽךְ׃
+כִּ֤י **׀** כְּמ֥וֹ שָׁעַ֥ר בְּנַפְשׁ֗וֹ כֶּ֫ן־ה֥וּא אֱכ֣וֹל וּ֭שְׁתֵה יֹ֣אמַר לָ֑ךְ וְ֝לִבּ֗וֹ בַּל־עִמָּֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -10846,7 +10846,7 @@ She, too, lurks [to snatch] suddenly and multiplies traitors among men [i.e., he
 [https://torahapp.org/share/book/Proverbs/r/23:29](https://torahapp.org/share/book/Proverbs/r/23:29)
 
 
-לְמִ֨י א֥וֹי לְמִ֪י אֲב֡וֹי לְמִ֤י (מדונים) [מִדְיָנִ֨ים**׀**] לְמִ֥י שִׂ֗יחַ לְ֭מִי פְּצָעִ֣ים חִנָּ֑ם לְ֝מִ֗י חַכְלִל֥וּת עֵינָֽיִם׃
+לְמִ֨י א֥וֹי לְמִ֪י אֲב֡וֹי לְמִ֤י (מדונים) [מִדְיָנִ֨ים **׀**] לְמִ֥י שִׂ֗יחַ לְ֭מִי פְּצָעִ֣ים חִנָּ֑ם לְ֝מִ֗י חַכְלִל֥וּת עֵינָֽיִם׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11137,7 +11137,7 @@ if thou forbear to rescue those who are drawn to death, and those who are ready 
 [https://torahapp.org/share/book/Proverbs/r/24:12](https://torahapp.org/share/book/Proverbs/r/24:12)
 
 
-כִּֽי־תֹאמַ֗ר הֵן֮ לֹא־יָדַ֢עְנ֫וּ זֶ֥ה הֲֽלֹא־תֹ֘כֵ֤ן לִבּ֨וֹת**׀** הֽוּא־יָבִ֗ין וְנֹצֵ֣ר נַ֭פְשְׁךָ ה֣וּא יֵדָ֑ע וְהֵשִׁ֖יב לְאָדָ֣ם כְּפׇעֳלֽוֹ׃
+כִּֽי־תֹאמַ֗ר הֵן֮ לֹא־יָדַ֢עְנ֫וּ זֶ֥ה הֲֽלֹא־תֹ֘כֵ֤ן לִבּ֨וֹת **׀** הֽוּא־יָבִ֗ין וְנֹצֵ֣ר נַ֭פְשְׁךָ ה֣וּא יֵדָ֑ע וְהֵשִׁ֖יב לְאָדָ֣ם כְּפׇעֳלֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11169,7 +11169,7 @@ Just as honey [-food] is good, my son, and just as [you put] drippings of sweet 
 [https://torahapp.org/share/book/Proverbs/r/24:14](https://torahapp.org/share/book/Proverbs/r/24:14)
 
 
-כֵּ֤ן**׀** דְּעֶ֥ה חׇכְמָ֗ה לְנַ֫פְשֶׁ֥ךָ אִם־מָ֭צָאתָ וְיֵ֣שׁ אַחֲרִ֑ית וְ֝תִקְוָתְךָ֗ לֹ֣א תִכָּרֵֽת׃{פ}
+כֵּ֤ן **׀** דְּעֶ֥ה חׇכְמָ֗ה לְנַ֫פְשֶׁ֥ךָ אִם־מָ֭צָאתָ וְיֵ֣שׁ אַחֲרִ֑ית וְ֝תִקְוָתְךָ֗ לֹ֣א תִכָּרֵֽת׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11201,7 +11201,7 @@ Do not lurk, you evildoer, near the habitation of the righteous one [(hoping to 
 [https://torahapp.org/share/book/Proverbs/r/24:16](https://torahapp.org/share/book/Proverbs/r/24:16)
 
 
-כִּ֤י שֶׁ֨בַע**׀** יִפּ֣וֹל צַדִּ֣יק וָקָ֑ם וּ֝רְשָׁעִ֗ים יִכָּשְׁל֥וּ בְרָעָֽה׃
+כִּ֤י שֶׁ֨בַע **׀** יִפּ֣וֹל צַדִּ֣יק וָקָ֑ם וּ֝רְשָׁעִ֗ים יִכָּשְׁל֥וּ בְרָעָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11265,7 +11265,7 @@ Do not emulate evildoers; do not envy the wicked.
 [https://torahapp.org/share/book/Proverbs/r/24:20](https://torahapp.org/share/book/Proverbs/r/24:20)
 
 
-כִּ֤י**׀** לֹא־תִהְיֶ֣ה אַחֲרִ֣ית לָרָ֑ע נֵ֖ר רְשָׁעִ֣ים יִדְעָֽךְ׃
+כִּ֤י **׀** לֹא־תִהְיֶ֣ה אַחֲרִ֣ית לָרָ֑ע נֵ֖ר רְשָׁעִ֣ים יִדְעָֽךְ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11297,7 +11297,7 @@ Fear the L-rd, my son, and the king [— so long as the second does not detract 
 [https://torahapp.org/share/book/Proverbs/r/24:22](https://torahapp.org/share/book/Proverbs/r/24:22)
 
 
-כִּֽי־פִ֭תְאֹם יָק֣וּם אֵידָ֑ם וּפִ֥יד שְׁ֝נֵיהֶ֗ם מִ֣י יוֹדֵֽעַ׃{פ}
+כִּֽי־פִ֭תְאֹם יָק֣וּם אֵידָ֑ם וּפִ֥יד שְׁ֝נֵיהֶ֗ם מִ֣י יוֹדֵֽעַ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11329,7 +11329,7 @@ These things, too, [(which follow)] are intended for the wise [that sit in judgm
 [https://torahapp.org/share/book/Proverbs/r/24:24](https://torahapp.org/share/book/Proverbs/r/24:24)
 
 
-אֹ֤מֵ֨ר**׀** לְרָשָׁע֮ צַדִּ֢יק אָ֥֫תָּה יִקְּבֻ֥הוּ עַמִּ֑ים יִזְעָמ֥וּהוּ לְאֻמִּֽים׃
+אֹ֤מֵ֨ר **׀** לְרָשָׁע֮ צַדִּ֢יק אָ֥֫תָּה יִקְּבֻ֥הוּ עַמִּ֑ים יִזְעָמ֥וּהוּ לְאֻמִּֽים׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11377,7 +11377,7 @@ Like a kiss on the lips, it is when one gives a right answer.
 [https://torahapp.org/share/book/Proverbs/r/24:27](https://torahapp.org/share/book/Proverbs/r/24:27)
 
 
-הָ֘כֵ֤ן בַּח֨וּץ**׀** מְלַאכְתֶּ֗ךָ וְעַתְּדָ֣הּ בַּשָּׂדֶ֣ה לָ֑ךְ אַ֝חַ֗ר וּבָנִ֥יתָ בֵיתֶֽךָ׃{פ}
+הָ֘כֵ֤ן בַּח֨וּץ **׀** מְלַאכְתֶּ֗ךָ וְעַתְּדָ֣הּ בַּשָּׂדֶ֣ה לָ֑ךְ אַ֝חַ֗ר וּבָנִ֥יתָ בֵיתֶֽךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11409,7 +11409,7 @@ Do not offer vain testimony for your friend, that you [not] be enticed [for him]
 [https://torahapp.org/share/book/Proverbs/r/24:29](https://torahapp.org/share/book/Proverbs/r/24:29)
 
 
-אַל־תֹּאמַ֗ר כַּאֲשֶׁ֣ר עָֽשָׂה־לִ֭י כֵּ֤ן אֶֽעֱשֶׂה־לּ֑וֹ אָשִׁ֖יב לָאִ֣ישׁ כְּפׇעֳלֽוֹ׃{פ}
+אַל־תֹּאמַ֗ר כַּאֲשֶׁ֣ר עָֽשָׂה־לִ֭י כֵּ֤ן אֶֽעֱשֶׂה־לּ֑וֹ אָשִׁ֖יב לָאִ֣ישׁ כְּפׇעֳלֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11441,7 +11441,7 @@ I passed by the field of a lazy man [(one who does not review his learning)], an
 [https://torahapp.org/share/book/Proverbs/r/24:31](https://torahapp.org/share/book/Proverbs/r/24:31)
 
 
-וְהִנֵּ֨ה עָ֘לָ֤ה כֻלּ֨וֹ**׀** קִמְּשֹׂנִ֗ים כׇּסּ֣וּ פָנָ֣יו חֲרֻלִּ֑ים וְגֶ֖דֶר אֲבָנָ֣יו נֶהֱרָֽסָה׃
+וְהִנֵּ֨ה עָ֘לָ֤ה כֻלּ֨וֹ **׀** קִמְּשֹׂנִ֗ים כׇּסּ֣וּ פָנָ֣יו חֲרֻלִּ֑ים וְגֶ֖דֶר אֲבָנָ֣יו נֶהֱרָֽסָה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11473,7 +11473,7 @@ And when I saw this, I set my heart [to understand it]; and when I saw, I took i
 [https://torahapp.org/share/book/Proverbs/r/24:33](https://torahapp.org/share/book/Proverbs/r/24:33)
 
 
-מְעַ֣ט שֵׁ֭נוֹת מְעַ֣ט תְּנוּמ֑וֹת מְעַ֓ט**׀** חִבֻּ֖ק יָדַ֣יִם לִשְׁכָּֽב׃
+מְעַ֣ט שֵׁ֭נוֹת מְעַ֣ט תְּנוּמ֑וֹת מְעַ֓ט **׀** חִבֻּ֖ק יָדַ֣יִם לִשְׁכָּֽב׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11489,7 +11489,7 @@ A little sleep, a little slumber, a little folding of the hands to recline,
 [https://torahapp.org/share/book/Proverbs/r/24:34](https://torahapp.org/share/book/Proverbs/r/24:34)
 
 
-וּבָֽא־מִתְהַלֵּ֥ךְ רֵישֶׁ֑ךָ וּ֝מַחְסֹרֶ֗יךָ כְּאִ֣ישׁ מָגֵֽן׃{פ}
+וּבָֽא־מִתְהַלֵּ֥ךְ רֵישֶׁ֑ךָ וּ֝מַחְסֹרֶ֗יךָ כְּאִ֣ישׁ מָגֵֽן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11508,7 +11508,7 @@ Then your impoverishments will come as a runner, and your wants, as an armed man
 [https://torahapp.org/share/book/Proverbs/r/25:1](https://torahapp.org/share/book/Proverbs/r/25:1)
 
 
-גַּם־אֵ֭לֶּה מִשְׁלֵ֣י שְׁלֹמֹ֑ה אֲשֶׁ֥ר הֶ֝עְתִּ֗יקוּ אַנְשֵׁ֤י**׀** חִזְקִיָּ֬ה מֶלֶךְ־יְהוּדָֽה׃
+גַּם־אֵ֭לֶּה מִשְׁלֵ֣י שְׁלֹמֹ֑ה אֲשֶׁ֥ר הֶ֝עְתִּ֗יקוּ אַנְשֵׁ֤י **׀** חִזְקִיָּ֬ה מֶלֶךְ־יְהוּדָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -11700,7 +11700,7 @@ Like a golden ring among jewelry of finest gold is the reproof of a sage upon a 
 [https://torahapp.org/share/book/Proverbs/r/25:13](https://torahapp.org/share/book/Proverbs/r/25:13)
 
 
-כְּצִנַּת־שֶׁ֨לֶג**׀** בְּי֬וֹם קָצִ֗יר צִ֣יר נֶ֭אֱמָן לְשֹׁלְחָ֑יו וְנֶ֖פֶשׁ אֲדֹנָ֣יו יָשִֽׁיב׃{פ}
+כְּצִנַּת־שֶׁ֨לֶג **׀** בְּי֬וֹם קָצִ֗יר צִ֣יר נֶ֭אֱמָן לְשֹׁלְחָ֑יו וְנֶ֖פֶשׁ אֲדֹנָ֣יו יָשִֽׁיב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11812,7 +11812,7 @@ Like a broken tooth and a slipping foot is a trust [(in a friend)] that deceives
 [https://torahapp.org/share/book/Proverbs/r/25:20](https://torahapp.org/share/book/Proverbs/r/25:20)
 
 
-מַ֥עֲדֶה־בֶּ֨גֶד**׀** בְּי֣וֹם קָ֭רָה חֹ֣מֶץ עַל־נָ֑תֶר וְשָׁ֥ר בַּ֝שִּׁרִ֗ים עַ֣ל לֶב־רָֽע׃{פ}
+מַ֥עֲדֶה־בֶּ֨גֶד **׀** בְּי֣וֹם קָ֭רָה חֹ֣מֶץ עַל־נָ֑תֶר וְשָׁ֥ר בַּ֝שִּׁרִ֗ים עַ֣ל לֶב־רָֽע׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -11959,7 +11959,7 @@ A breached city without a wall is the man with no constraint to his spirit.
 [https://torahapp.org/share/book/Proverbs/r/26:1](https://torahapp.org/share/book/Proverbs/r/26:1)
 
 
-כַּשֶּׁ֤לֶג**׀** בַּקַּ֗יִץ וְכַמָּטָ֥ר בַּקָּצִ֑יר כֵּ֤ן לֹֽא־נָאוֶ֖ה לִכְסִ֣יל כָּבֽוֹד׃
+כַּשֶּׁ֤לֶג **׀** בַּקַּ֗יִץ וְכַמָּטָ֥ר בַּקָּצִ֑יר כֵּ֤ן לֹֽא־נָאוֶ֖ה לִכְסִ֣יל כָּבֽוֹד׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12279,7 +12279,7 @@ Without wood the fire goes out, and without the spouter [of slander] the strife 
 [https://torahapp.org/share/book/Proverbs/r/26:21](https://torahapp.org/share/book/Proverbs/r/26:21)
 
 
-פֶּחָ֣ם לְ֭גֶחָלִים וְעֵצִ֣ים לְאֵ֑שׁ וְאִ֥ישׁ (מדונים) [מִ֝דְיָנִ֗ים] לְחַרְחַר־רִֽיב׃{פ}
+פֶּחָ֣ם לְ֭גֶחָלִים וְעֵצִ֣ים לְאֵ֑שׁ וְאִ֥ישׁ (מדונים) [מִ֝דְיָנִ֗ים] לְחַרְחַר־רִֽיב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12582,7 +12582,7 @@ Grow wise, my son, and rejoice my heart, and I will answer my shamer in kind.
 [https://torahapp.org/share/book/Proverbs/r/27:12](https://torahapp.org/share/book/Proverbs/r/27:12)
 
 
-עָר֤וּם**׀** רָאָ֣ה רָעָ֣ה נִסְתָּ֑ר פְּ֝תָאיִ֗ם עָבְר֥וּ נֶעֱנָֽשׁוּ׃
+עָר֤וּם **׀** רָאָ֣ה רָעָ֣ה נִסְתָּ֑ר פְּ֝תָאיִ֗ם עָבְר֥וּ נֶעֱנָֽשׁוּ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12614,7 +12614,7 @@ Take [(without compunction)] the garment of him who goes security for a stranger
 [https://torahapp.org/share/book/Proverbs/r/27:14](https://torahapp.org/share/book/Proverbs/r/27:14)
 
 
-מְבָ֘רֵ֤ךְ רֵעֵ֨הוּ**׀** בְּק֣וֹל גָּ֭דוֹל בַּבֹּ֣קֶר הַשְׁכֵּ֑ים קְ֝לָלָ֗ה תֵּחָ֥שֶׁב לֽוֹ׃
+מְבָ֘רֵ֤ךְ רֵעֵ֨הוּ **׀** בְּק֣וֹל גָּ֭דוֹל בַּבֹּ֣קֶר הַשְׁכֵּ֑ים קְ֝לָלָ֗ה תֵּחָ֥שֶׁב לֽוֹ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12742,7 +12742,7 @@ The refining pot for [assaying and refining] silver, and the crucible for gold, 
 [https://torahapp.org/share/book/Proverbs/r/27:22](https://torahapp.org/share/book/Proverbs/r/27:22)
 
 
-אִ֥ם־תִּכְתּֽוֹשׁ־אֶת־הָאֱוִ֨יל**׀** בַּ֥מַּכְתֵּ֡שׁ בְּת֣וֹךְ הָ֭רִיפוֹת בַּעֱלִ֑י לֹא־תָס֥וּר מֵ֝עָלָ֗יו אִוַּלְתּֽוֹ׃{פ}
+אִ֥ם־תִּכְתּֽוֹשׁ־אֶת־הָאֱוִ֨יל **׀** בַּ֥מַּכְתֵּ֡שׁ בְּת֣וֹךְ הָ֭רִיפוֹת בַּעֱלִ֑י לֹא־תָס֥וּר מֵ֝עָלָ֗יו אִוַּלְתּֽוֹ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12822,7 +12822,7 @@ lambs shall provide thy clothing, and goats the price of a field:
 [https://torahapp.org/share/book/Proverbs/r/27:27](https://torahapp.org/share/book/Proverbs/r/27:27)
 
 
-וְדֵ֤י**׀** חֲלֵ֬ב עִזִּ֗ים לְֽ֭לַחְמְךָ לְלֶ֣חֶם בֵּיתֶ֑ךָ וְ֝חַיִּ֗ים לְנַעֲרוֹתֶֽיךָ׃
+וְדֵ֤י **׀** חֲלֵ֬ב עִזִּ֗ים לְֽ֭לַחְמְךָ לְלֶ֣חֶם בֵּיתֶ֑ךָ וְ֝חַיִּ֗ים לְנַעֲרוֹתֶֽיךָ׃
 
 
 **The Koren Jerusalem Bible:**
@@ -12889,7 +12889,7 @@ A poor man [i.e., an ignorant judge] who robs the poor [(by his haste in judgmen
 [https://torahapp.org/share/book/Proverbs/r/28:4](https://torahapp.org/share/book/Proverbs/r/28:4)
 
 
-עֹזְבֵ֣י ת֭וֹרָה יְהַלְל֣וּ רָשָׁ֑ע וְשֹׁמְרֵ֥י ת֝וֹרָ֗ה יִתְגָּ֥רוּ בָֽם׃{פ}
+עֹזְבֵ֣י ת֭וֹרָה יְהַלְל֣וּ רָשָׁ֑ע וְשֹׁמְרֵ֥י ת֝וֹרָ֗ה יִתְגָּ֥רוּ בָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -12985,7 +12985,7 @@ One who turns aside his ear from hearing [the] Torah [of another], his prayer, l
 [https://torahapp.org/share/book/Proverbs/r/28:10](https://torahapp.org/share/book/Proverbs/r/28:10)
 
 
-מַשְׁגֶּ֤ה יְשָׁרִ֨ים**׀** בְּדֶ֥רֶךְ רָ֗ע בִּשְׁחוּת֥וֹ הֽוּא־יִפּ֑וֹל וּ֝תְמִימִ֗ים יִנְחֲלוּ־טֽוֹב׃{פ}
+מַשְׁגֶּ֤ה יְשָׁרִ֨ים **׀** בְּדֶ֥רֶךְ רָ֗ע בִּשְׁחוּת֥וֹ הֽוּא־יִפּ֑וֹל וּ֝תְמִימִ֗ים יִנְחֲלוּ־טֽוֹב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13081,7 +13081,7 @@ A roaring lion and a growling bear is a wicked lord to a poor people.
 [https://torahapp.org/share/book/Proverbs/r/28:16](https://torahapp.org/share/book/Proverbs/r/28:16)
 
 
-נָגִ֗יד חֲסַ֣ר תְּ֭בוּנוֹת וְרַ֥ב מַעֲשַׁקּ֑וֹת (שנאי) [שֹׂ֥נֵא] בֶ֝֗צַע יַאֲרִ֥יךְ יָמִֽים׃{פ}
+נָגִ֗יד חֲסַ֣ר תְּ֭בוּנוֹת וְרַ֥ב מַעֲשַׁקּ֑וֹת (שנאי) [שֹׂ֥נֵא] בֶ֝֗צַע יַאֲרִ֥יךְ יָמִֽים׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13209,7 +13209,7 @@ One who reproves a man [for his sins] after Me [i.e., to follow Me] will find mo
 [https://torahapp.org/share/book/Proverbs/r/28:24](https://torahapp.org/share/book/Proverbs/r/28:24)
 
 
-גּוֹזֵ֤ל**׀** אָ֘בִ֤יו וְאִמּ֗וֹ וְאֹמֵ֥ר אֵֽין־פָּ֑שַׁע חָבֵ֥ר ה֝֗וּא לְאִ֣ישׁ מַשְׁחִֽית׃
+גּוֹזֵ֤ל **׀** אָ֘בִ֤יו וְאִמּ֗וֹ וְאֹמֵ֥ר אֵֽין־פָּ֑שַׁע חָבֵ֥ר ה֝֗וּא לְאִ֣ישׁ מַשְׁחִֽית׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13548,7 +13548,7 @@ In the increase of the wicked, offense increases, and the righteous will look on
 [https://torahapp.org/share/book/Proverbs/r/29:17](https://torahapp.org/share/book/Proverbs/r/29:17)
 
 
-יַסֵּ֣ר בִּ֭נְךָ וִינִיחֶ֑ךָ וְיִתֵּ֖ן מַעֲדַנִּ֣ים לְנַפְשֶֽׁךָ׃{פ}
+יַסֵּ֣ר בִּ֭נְךָ וִינִיחֶ֑ךָ וְיִתֵּ֖ן מַעֲדַנִּ֣ים לְנַפְשֶֽׁךָ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13708,7 +13708,7 @@ Many seek [(to have their case adjudicated)] before the ruler, but a man's judgm
 [https://torahapp.org/share/book/Proverbs/r/29:27](https://torahapp.org/share/book/Proverbs/r/29:27)
 
 
-תּוֹעֲבַ֣ת צַ֭דִּיקִים אִ֣ישׁ עָ֑וֶל וְתוֹעֲבַ֖ת רָשָׁ֣ע יְשַׁר־דָּֽרֶךְ׃{פ}
+תּוֹעֲבַ֣ת צַ֭דִּיקִים אִ֣ישׁ עָ֑וֶל וְתוֹעֲבַ֖ת רָשָׁ֣ע יְשַׁר־דָּֽרֶךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13727,7 +13727,7 @@ The abomination of the righteous is a man of wrong, and the abomination of the w
 [https://torahapp.org/share/book/Proverbs/r/30:1](https://torahapp.org/share/book/Proverbs/r/30:1)
 
 
-דִּבְרֵ֤י**׀** אָג֥וּר בִּן־יָקֶ֗ה הַמַּ֫שָּׂ֥א נְאֻ֣ם הַ֭גֶּבֶר לְאִיתִיאֵ֑ל לְאִ֖יתִיאֵ֣ל וְאֻכָֽל׃
+דִּבְרֵ֤י **׀** אָג֥וּר בִּן־יָקֶ֗ה הַמַּ֫שָּׂ֥א נְאֻ֣ם הַ֭גֶּבֶר לְאִיתִיאֵ֑ל לְאִ֖יתִיאֵ֣ל וְאֻכָֽל׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13775,7 +13775,7 @@ And I did not learn wisdom, and I [did not] know the knowledge of the holy ones 
 [https://torahapp.org/share/book/Proverbs/r/30:4](https://torahapp.org/share/book/Proverbs/r/30:4)
 
 
-מִ֤י עָלָֽה־שָׁמַ֨יִם**׀** וַיֵּרַ֡ד מִ֤י אָֽסַף־ר֨וּחַ**׀** בְּחׇפְנָ֡יו מִ֤י צָֽרַר־מַ֨יִם**׀** בַּשִּׂמְלָ֗ה מִ֭י הֵקִ֣ים כׇּל־אַפְסֵי־אָ֑רֶץ מַה־שְּׁמ֥וֹ וּמַֽה־שֶּׁם־בְּ֝נ֗וֹ כִּ֣י תֵדָֽע׃
+מִ֤י עָלָֽה־שָׁמַ֨יִם **׀** וַיֵּרַ֡ד מִ֤י אָֽסַף־ר֨וּחַ **׀** בְּחׇפְנָ֡יו מִ֤י צָֽרַר־מַ֨יִם **׀** בַּשִּׂמְלָ֗ה מִ֭י הֵקִ֣ים כׇּל־אַפְסֵי־אָ֑רֶץ מַה־שְּׁמ֥וֹ וּמַֽה־שֶּׁם־בְּ֝נ֗וֹ כִּ֣י תֵדָֽע׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13807,7 +13807,7 @@ All the words of the L-rd are refined [(He wrote nothing to no end and I should 
 [https://torahapp.org/share/book/Proverbs/r/30:6](https://torahapp.org/share/book/Proverbs/r/30:6)
 
 
-אַל־תּ֥וֹסְףְּ עַל־דְּבָרָ֑יו פֶּן־יוֹכִ֖יחַ בְּךָ֣ וְנִכְזָֽבְתָּ׃{פ}
+אַל־תּ֥וֹסְףְּ עַל־דְּבָרָ֑יו פֶּן־יוֹכִ֖יחַ בְּךָ֣ וְנִכְזָֽבְתָּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13839,7 +13839,7 @@ I ask two things of You; do not withhold [them] from me before I die.
 [https://torahapp.org/share/book/Proverbs/r/30:8](https://torahapp.org/share/book/Proverbs/r/30:8)
 
 
-שָׁ֤וְא**׀** וּֽדְבַר־כָּזָ֡ב הַרְחֵ֬ק מִמֶּ֗נִּי רֵ֣אשׁ וָ֭עֹשֶׁר אַל־תִּֽתֶּן־לִ֑י הַ֝טְרִיפֵ֗נִי לֶ֣חֶם חֻקִּֽי׃
+שָׁ֤וְא **׀** וּֽדְבַר־כָּזָ֡ב הַרְחֵ֬ק מִמֶּ֗נִּי רֵ֣אשׁ וָ֭עֹשֶׁר אַל־תִּֽתֶּן־לִ֑י הַ֝טְרִיפֵ֗נִי לֶ֣חֶם חֻקִּֽי׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13855,7 +13855,7 @@ Keep vanity and falseness far from me. Give me neither poverty nor wealth, but a
 [https://torahapp.org/share/book/Proverbs/r/30:9](https://torahapp.org/share/book/Proverbs/r/30:9)
 
 
-פֶּ֥ן־אֶשְׂבַּ֨ע**׀** וְכִחַשְׁתִּי֮ וְאָמַ֗רְתִּי מִ֥י־יְ֫הֹוָ֥ה וּפֶֽן־אִוָּרֵ֥שׁ וְגָנַ֑בְתִּי וְ֝תָפַ֗שְׂתִּי שֵׁ֣ם אֱלֹהָֽי׃{פ}
+פֶּ֥ן־אֶשְׂבַּ֨ע **׀** וְכִחַשְׁתִּי֮ וְאָמַ֗רְתִּי מִ֥י־יְ֫הֹוָ֥ה וּפֶֽן־אִוָּרֵ֥שׁ וְגָנַ֑בְתִּי וְ֝תָפַ֗שְׂתִּי שֵׁ֣ם אֱלֹהָֽי׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13935,7 +13935,7 @@ There is a generation, O how lofty are their eyes! and their eyelids are lifted 
 [https://torahapp.org/share/book/Proverbs/r/30:14](https://torahapp.org/share/book/Proverbs/r/30:14)
 
 
-דּ֤וֹר**׀** חֲרָב֣וֹת שִׁנָּיו֮ וּֽמַאֲכָל֢וֹת מְֽתַלְּעֹ֫תָ֥יו לֶאֱכֹ֣ל עֲנִיִּ֣ים מֵאֶ֑רֶץ וְ֝אֶבְיוֹנִ֗ים מֵאָדָֽם׃{פ}
+דּ֤וֹר **׀** חֲרָב֣וֹת שִׁנָּיו֮ וּֽמַאֲכָל֢וֹת מְֽתַלְּעֹ֫תָ֥יו לֶאֱכֹ֣ל עֲנִיִּ֣ים מֵאֶ֑רֶץ וְ֝אֶבְיוֹנִ֗ים מֵאָדָֽם׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -13951,7 +13951,7 @@ There is a generation, whose teeth are like swords, and their jaw teeth like kni
 [https://torahapp.org/share/book/Proverbs/r/30:15](https://torahapp.org/share/book/Proverbs/r/30:15)
 
 
-לַ֥עֲלוּקָ֨ה**׀** שְׁתֵּ֥י בָנוֹת֮ הַ֤ב**׀** הַ֥֫ב שָׁל֣וֹשׁ הֵ֭נָּה לֹ֣א תִשְׂבַּ֑עְנָה אַ֝רְבַּ֗ע לֹא־אָ֥מְרוּ הֽוֹן׃
+לַ֥עֲלוּקָ֨ה **׀** שְׁתֵּ֥י בָנוֹת֮ הַ֤ב **׀** הַ֥֫ב שָׁל֣וֹשׁ הֵ֭נָּה לֹ֣א תִשְׂבַּ֑עְנָה אַ֝רְבַּ֗ע לֹא־אָ֥מְרוּ הֽוֹן׃
 
 
 **The Koren Jerusalem Bible:**
@@ -13983,7 +13983,7 @@ Sheol [the grave], the closing up of the womb [i.e., intercourse], the land unsa
 [https://torahapp.org/share/book/Proverbs/r/30:17](https://torahapp.org/share/book/Proverbs/r/30:17)
 
 
-עַ֤יִן**׀** תִּ֥לְעַ֣ג לְאָב֮ וְתָבֻ֢ז לִֽיקְּהַ֫ת־אֵ֥ם יִקְּר֥וּהָ עֹֽרְבֵי־נַ֑חַל וְֽיֹאכְל֥וּהָ בְנֵי־נָֽשֶׁר׃{פ}
+עַ֤יִן **׀** תִּ֥לְעַ֣ג לְאָב֮ וְתָבֻ֢ז לִֽיקְּהַ֫ת־אֵ֥ם יִקְּר֥וּהָ עֹֽרְבֵי־נַ֑חַל וְֽיֹאכְל֥וּהָ בְנֵי־נָֽשֶׁר׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14015,7 +14015,7 @@ There are three [whose ways (i.e., destinations) are] hidden from me, and a four
 [https://torahapp.org/share/book/Proverbs/r/30:19](https://torahapp.org/share/book/Proverbs/r/30:19)
 
 
-דֶּ֤רֶךְ הַנֶּ֨שֶׁר**׀** בַּשָּׁמַיִם֮ דֶּ֥רֶךְ נָחָ֗שׁ עֲלֵ֫י־צ֥וּר דֶּרֶךְ־אֳנִיָּ֥ה בְלֶב־יָ֑ם וְדֶ֖רֶךְ גֶּ֣בֶר בְּעַלְמָֽה׃
+דֶּ֤רֶךְ הַנֶּ֨שֶׁר **׀** בַּשָּׁמַיִם֮ דֶּ֥רֶךְ נָחָ֗שׁ עֲלֵ֫י־צ֥וּר דֶּרֶךְ־אֳנִיָּ֥ה בְלֶב־יָ֑ם וְדֶ֖רֶךְ גֶּ֣בֶר בְּעַלְמָֽה׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14031,7 +14031,7 @@ The way of an eagle in the heavens, the way of a snake upon a stone, the way of 
 [https://torahapp.org/share/book/Proverbs/r/30:20](https://torahapp.org/share/book/Proverbs/r/30:20)
 
 
-כֵּ֤ן**׀** דֶּ֥רֶךְ אִשָּׁ֗ה מְנָ֫אָ֥פֶת אָ֭כְלָה וּמָ֣חֲתָה פִ֑יהָ וְ֝אָמְרָ֗ה לֹא־פָעַ֥לְתִּי אָֽוֶן׃{פ}
+כֵּ֤ן **׀** דֶּ֥רֶךְ אִשָּׁ֗ה מְנָ֫אָ֥פֶת אָ֭כְלָה וּמָ֣חֲתָה פִ֑יהָ וְ֝אָמְרָ֗ה לֹא־פָעַ֥לְתִּי אָֽוֶן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14079,7 +14079,7 @@ Because of a servant that attains rulership, and a scoundrel that is sated with 
 [https://torahapp.org/share/book/Proverbs/r/30:23](https://torahapp.org/share/book/Proverbs/r/30:23)
 
 
-תַּ֣חַת שְׂ֭נוּאָה כִּ֣י תִבָּעֵ֑ל וְ֝שִׁפְחָ֗ה כִּֽי־תִירַ֥שׁ גְּבִרְתָּֽהּ׃{פ}
+תַּ֣חַת שְׂ֭נוּאָה כִּ֣י תִבָּעֵ֑ל וְ֝שִׁפְחָ֗ה כִּֽי־תִירַ֥שׁ גְּבִרְתָּֽהּ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14159,7 +14159,7 @@ there is no king to the locusts, and they [yet] go out in a [single] swarm;
 [https://torahapp.org/share/book/Proverbs/r/30:28](https://torahapp.org/share/book/Proverbs/r/30:28)
 
 
-שְׂ֭מָמִית בְּיָדַ֣יִם תְּתַפֵּ֑שׂ וְ֝הִ֗יא בְּהֵ֣יכְלֵי מֶֽלֶךְ׃{פ}
+שְׂ֭מָמִית בְּיָדַ֣יִם תְּתַפֵּ֑שׂ וְ֝הִ֗יא בְּהֵ֣יכְלֵי מֶֽלֶךְ׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14239,7 +14239,7 @@ If you have sullied [i.e., demeaned] yourself, [you are destined] to ascend; and
 [https://torahapp.org/share/book/Proverbs/r/30:33](https://torahapp.org/share/book/Proverbs/r/30:33)
 
 
-כִּ֤י מִ֪יץ חָלָ֡ב י֘וֹצִ֤יא חֶמְאָ֗ה וּֽמִיץ־אַ֭ף י֣וֹצִיא דָ֑ם וּמִ֥יץ אַ֝פַּ֗יִם י֣וֹצִיא רִֽיב׃{פ}
+כִּ֤י מִ֪יץ חָלָ֡ב י֘וֹצִ֤יא חֶמְאָ֗ה וּֽמִיץ־אַ֭ף י֣וֹצִיא דָ֑ם וּמִ֥יץ אַ֝פַּ֗יִם י֣וֹצִיא רִֽיב׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14306,7 +14306,7 @@ Give not your strength to women [i.e., do not dissipate your strength.] And [con
 [https://torahapp.org/share/book/Proverbs/r/31:4](https://torahapp.org/share/book/Proverbs/r/31:4)
 
 
-אַ֤ל לַֽמְלָכִ֨ים**׀** לְֽמוֹאֵ֗ל אַ֣ל לַֽמְלָכִ֣ים שְׁתוֹ־יָ֑יִן וּ֝לְרוֹזְנִ֗ים (או) [אֵ֣י] שֵׁכָֽר׃
+אַ֤ל לַֽמְלָכִ֨ים **׀** לְֽמוֹאֵ֗ל אַ֣ל לַֽמְלָכִ֣ים שְׁתוֹ־יָ֑יִן וּ֝לְרוֹזְנִ֗ים (או) [אֵ֣י] שֵׁכָֽר׃
 
 
 **The Koren Jerusalem Bible:**
@@ -14354,7 +14354,7 @@ Give strong drink to the lost [i.e., to the wicked, who are destined to go lost]
 [https://torahapp.org/share/book/Proverbs/r/31:7](https://torahapp.org/share/book/Proverbs/r/31:7)
 
 
-יִ֭שְׁתֶּה וְיִשְׁכַּ֣ח רִישׁ֑וֹ וַ֝עֲמָל֗וֹ לֹ֣א יִזְכׇּר־עֽוֹד׃{פ}
+יִ֭שְׁתֶּה וְיִשְׁכַּ֣ח רִישׁ֑וֹ וַ֝עֲמָל֗וֹ לֹ֣א יִזְכׇּר־עֽוֹד׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14386,7 +14386,7 @@ Open your mouth for him who cannot speak [in his own defense], in [behalf of] th
 [https://torahapp.org/share/book/Proverbs/r/31:9](https://torahapp.org/share/book/Proverbs/r/31:9)
 
 
-פְּתַח־פִּ֥יךָ שְׁפׇט־צֶ֑דֶק וְ֝דִ֗ין עָנִ֥י וְאֶבְיֽוֹן׃{פ}
+פְּתַח־פִּ֥יךָ שְׁפׇט־צֶ֑דֶק וְ֝דִ֗ין עָנִ֥י וְאֶבְיֽוֹן׃ {פ}
 
 
 **The Koren Jerusalem Bible:**
@@ -14482,7 +14482,7 @@ She is like the ships of merchants; she brings her bread from afar.
 [https://torahapp.org/share/book/Proverbs/r/31:15](https://torahapp.org/share/book/Proverbs/r/31:15)
 
 
-וַתָּ֤קׇם**׀** בְּע֬וֹד לַ֗יְלָה וַתִּתֵּ֣ן טֶ֣רֶף לְבֵיתָ֑הּ וְ֝חֹ֗ק לְנַעֲרֹתֶֽיהָ׃
+וַתָּ֤קׇם **׀** בְּע֬וֹד לַ֗יְלָה וַתִּתֵּ֣ן טֶ֣רֶף לְבֵיתָ֑הּ וְ֝חֹ֗ק לְנַעֲרֹתֶֽיהָ׃
 
 
 **The Koren Jerusalem Bible:**

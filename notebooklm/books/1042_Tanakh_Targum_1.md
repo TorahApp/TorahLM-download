@@ -3703,7 +3703,7 @@ Avram lived in the land of Canaan; and Lot lived in the cities of the Plain, set
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/13:13](https://torahapp.org/share/book/Onkelos%20Genesis/r/13:13)
 
 
-וֶאֱנָשִׁין (ס"א וַאֲנָשֵׁי) דִּסְדוֹם בִּישִׁין **בְּמָמוֹנְהוֹן** וְחַיָּבִין **בִּגְוִיָּתְהוֹן** **קֳדָם** יְיָ לַחֲדָא:
+וֶאֱנָשִׁין (ס"א וַאֲנָשֵׁי) דִּסְדוֹם בִּישִׁין **בְּמָמוֹנְהוֹן** וְחַיָּבִין **בִּגְוִיָּתְהוֹן קֳדָם** יְיָ לַחֲדָא:
 
 
 The people of Sedom were wicked [*with their property*] and sinful [*with their bodies*] towards [*before*] Adonoy, exceedingly.
@@ -4405,7 +4405,7 @@ He will be a wild, uncivilized man [*rebel against people*]. His hand [will be] 
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/16:13](https://torahapp.org/share/book/Onkelos%20Genesis/r/16:13)
 
 
-**וְצַלִּיאַת** בִּשְׁמָא דַיְיָ דְּמִתְמַלֵּל עִמַּהּ **אֲמַרַת** אַתְּ הוּא אֱלָהָא דְחָזֵי **כֹלָּא אֲרֵי אֲמַרַת**הַבְרַם הָכָא (נ"י הַאַף אֲנָא) **שָׁרֵתִי חָזְיָא בָּתַר דְּאִתְגְּלִי לִי**:
+**וְצַלִּיאַת** בִּשְׁמָא דַיְיָ דְּמִתְמַלֵּל עִמַּהּ **אֲמַרַת** אַתְּ הוּא אֱלָהָא דְחָזֵי **כֹלָּא אֲרֵי אֲמַרַת** הַבְרַם הָכָא (נ"י הַאַף אֲנָא) **שָׁרֵתִי חָזְיָא בָּתַר דְּאִתְגְּלִי לִי**:
 
 
 She called [*She prayed in*] the Name Adonoy Who had spoken to her: [*She said*] You are Almighty Who sees [*everything*], for she said: Have I also seen here [a vestige] after my having seen? [*Have I also began to see here [a vestige] after it was revealed to me?*]
@@ -6439,7 +6439,7 @@ The sons of Cheis replied to Avraham saying to him,
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/23:6](https://torahapp.org/share/book/Onkelos%20Genesis/r/23:6)
 
 
-**קַבֵּל** מִנָּנָא רִבּוֹנָ**נָא** **רַב קֳדָם יְיָ** אַתְּ בֵּינָנָא בִּשְׁפַר קִבְרָנָא קְבַר יָת מִיתָךְ אֶנַּשׁ מִנָּנָא יָת קִבְרֵיהּ לָא יִמְנַע מִנָּךְ מִלְּמִקְבַּר מִיתָךְ:
+**קַבֵּל** מִנָּנָא רִבּוֹנָ**נָא רַב קֳדָם יְיָ** אַתְּ בֵּינָנָא בִּשְׁפַר קִבְרָנָא קְבַר יָת מִיתָךְ אֶנַּשׁ מִנָּנָא יָת קִבְרֵיהּ לָא יִמְנַע מִנָּךְ מִלְּמִקְבַּר מִיתָךְ:
 
 
 Hear [**Accept**] us my [**our**] master, you are a prince of God [**you are respected before God**] in our midst. Bury your dead in the choicest of our grave sites. No man among us will deny his grave site from you to bury your dead.
@@ -8486,7 +8486,7 @@ When Eisov heard his father’s words, he wailed a most loud and bitter cry, and
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/27:35](https://torahapp.org/share/book/Onkelos%20Genesis/r/27:35)
 
 
-וַאֲמַר עַל אָחוּךְ בְּ**חָכְמְתָא** **וְקַבִּיל** בִּרְכְּתָךְ:
+וַאֲמַר עַל אָחוּךְ בְּ**חָכְמְתָא וְקַבִּיל** בִּרְכְּתָךְ:
 
 
 [Yitzchok] said, Your brother came with cunning [**wisdom**] and he took [**received**] your blessing.
@@ -11370,7 +11370,7 @@ Elohim said to him. Your name is Yaakov. No longer will your name be Yaakov, but
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/35:11](https://torahapp.org/share/book/Onkelos%20Genesis/r/35:11)
 
 
-וַאֲמַר לֵיהּ יְיָ אֲנָא אֵל שַׁדַּי פּוּשׁ וּסְגֵי עַם **וְכִנְשַׁת שִׁבְטִין** יְהֵא מִנָּךְ וּמַלְכִין **דְּשַׁלִּיטִין בְּעַמְמַיָּא** **מִנָּךְ יִפְּקוּן**:
+וַאֲמַר לֵיהּ יְיָ אֲנָא אֵל שַׁדַּי פּוּשׁ וּסְגֵי עַם **וְכִנְשַׁת שִׁבְטִין** יְהֵא מִנָּךְ וּמַלְכִין **דְּשַׁלִּיטִין בְּעַמְמַיָּא מִנָּךְ יִפְּקוּן**:
 
 
 Elohim said to him, I am Almighty Shaddai. Be fruitful and increase, a nation and a community of nations [**an assembly of tribes**] will come from you, and kings [**who rule over nations**] will come out of your loins [**descend from you**].
@@ -11956,7 +11956,7 @@ Yovav died, and he was succeeded as king by Chusham from the land of the Teimani
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/36:35](https://torahapp.org/share/book/Onkelos%20Genesis/r/36:35)
 
 
-וּמִית חֻשָׁם וּמְלַךְ תְּחוֹתוֹהִי הֲדַד בַּר בְּדַד **דִּקְטִיל** **יָת מִדְיָנָאֵי** בְּחַקְלָא דְמוֹאָב וְשׁוּם קַרְתֵּיהּ עֲוִית:
+וּמִית חֻשָׁם וּמְלַךְ תְּחוֹתוֹהִי הֲדַד בַּר בְּדַד **דִּקְטִיל יָת מִדְיָנָאֵי** בְּחַקְלָא דְמוֹאָב וְשׁוּם קַרְתֵּיהּ עֲוִית:
 
 
 Chusham died, and he was succeeded as king by Hadad, son of Bedad, who attacked [**killed**] Midian [**the Midianites**] in the field of Moav, and the name of his city was Avis.
@@ -16370,7 +16370,7 @@ Yisrael said to Yoseif, Behold I am dying. [**The Word of**] Elohim will be with
 [https://torahapp.org/share/book/Onkelos%20Genesis/r/48:22](https://torahapp.org/share/book/Onkelos%20Genesis/r/48:22)
 
 
-וַאֲנָא יְהָבִית לָךְ חוּלַק חַד יַתִּיר עַל אַחָיךְ דִּי נְסֵיבִית מִידָא דֶאֱמוֹרָאָה **בִּצְלוֹתִי** **וּבְבָעוּתִי**:
+וַאֲנָא יְהָבִית לָךְ חוּלַק חַד יַתִּיר עַל אַחָיךְ דִּי נְסֵיבִית מִידָא דֶאֱמוֹרָאָה **בִּצְלוֹתִי וּבְבָעוּתִי**:
 
 
 I have given you one share more than your brothers, which I took from the hand of the Amorite with my sword [**prayer**] and with my bow [**plea**].
@@ -36707,7 +36707,7 @@ The *kohein* shall atone for him with the guilt-offering-ram before Adonoy for t
 [https://torahapp.org/share/book/Onkelos%20Leviticus/r/19:23](https://torahapp.org/share/book/Onkelos%20Leviticus/r/19:23)
 
 
-וַאֲרֵי תֵעֲלוּן לְאַרְעָא וְתִצְּבוּן כָּל אִלַּן דְּמֵיכַל **וּתְרַחֲקוּן** רָחָקָא יָת אִבֵּיהּ תְּלַת שְׁנִין יְהֵי לְכוֹן **מְרָחָק** **לַאֲבָדָא** לָא יִתְאֲכֵל:
+וַאֲרֵי תֵעֲלוּן לְאַרְעָא וְתִצְּבוּן כָּל אִלַּן דְּמֵיכַל **וּתְרַחֲקוּן** רָחָקָא יָת אִבֵּיהּ תְּלַת שְׁנִין יְהֵי לְכוֹן **מְרָחָק לַאֲבָדָא** לָא יִתְאֲכֵל:
 
 
 When you will enter the land and you will plant any food-bearing tree, you shall regard its fruit as closed off [**separated**]. [For] three years it shall be closed off [**separated**] to you [**to be destroyed**], it shall not be eaten.
@@ -44718,7 +44718,7 @@ When it rested, he would say: “Come to rest, Adonoy, [**dwell in Your glory**]
 [https://torahapp.org/share/book/Onkelos%20Numbers/r/11:1](https://torahapp.org/share/book/Onkelos%20Numbers/r/11:1)
 
 
-וַהֲוָה עַמָּא כַּד מִסְתַּקְפִין בִּישׁ **קֳדָם** יְיָ וּשְׁמִיעַ**קֳדָם יְיָ** וּתְקֵף רָגְזֵיהּ וּדְלֵקַת בְּהוֹן אֶשָּׁתָא מִן **קֳדָם** יְיָ וְשֵׁצִיאַת בִּסְיָפֵי מַשְׁרִיתָא:
+וַהֲוָה עַמָּא כַּד מִסְתַּקְפִין בִּישׁ **קֳדָם** יְיָ וּשְׁמִיעַ **קֳדָם יְיָ** וּתְקֵף רָגְזֵיהּ וּדְלֵקַת בְּהוֹן אֶשָּׁתָא מִן **קֳדָם** יְיָ וְשֵׁצִיאַת בִּסְיָפֵי מַשְׁרִיתָא:
 
 
 The people were like complainers; [it was] wicked in the ears of [**before**] Adonoy. Adonoy heard [**before Hashem it was revealed**] and His Anger flared and the fire of [**from before**] Adonoy burned among them and consumed [some] of the outcasts of the camp.
@@ -51251,7 +51251,7 @@ and one tenth [of an *eiphah*] for each of the seven lambs.
 [https://torahapp.org/share/book/Onkelos%20Numbers/r/29:6](https://torahapp.org/share/book/Onkelos%20Numbers/r/29:6)
 
 
-בַּר מֵעֲלַת יַרְחָא וּמִנְחָתַהּ וַעֲלַת תְּדִירָא וּמִנְחָתַהּ וְנִסְכֵּיהוֹן **כִּדְחָזֵי לְהוֹן** **לְאִתְקַבָּלָא בְרַעֲוָא** קֻרְבָּנָא **קֳדָם** יְיָ:
+בַּר מֵעֲלַת יַרְחָא וּמִנְחָתַהּ וַעֲלַת תְּדִירָא וּמִנְחָתַהּ וְנִסְכֵּיהוֹן **כִּדְחָזֵי לְהוֹן לְאִתְקַבָּלָא בְרַעֲוָא** קֻרְבָּנָא **קֳדָם** יְיָ:
 
 
 Aside from the [Rosh] Chodesh burnt-offering and its meal-offering, and the constant (daily) burnt-offering and its required meal-offering and libations [**appropriate for them**], for a pleasing aroma [**accepted willingly**], a fire-offering to [**before**] Adonoy.
@@ -56626,7 +56626,7 @@ Fear Adonoy, your God, and serve [**before**] Him, and swear by His name.
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/6:14](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/6:14)
 
 
-לָא תְהָכוּן בָּתַר **טַעֲוַת עַמְמַיָּא מִטַּעֲוַת** **עַמְמַיָּא** דִּי בְסַחֲרָנֵיכוֹן:
+לָא תְהָכוּן בָּתַר **טַעֲוַת עַמְמַיָּא מִטַּעֲוַת עַמְמַיָּא** דִּי בְסַחֲרָנֵיכוֹן:
 
 
 Do not follow other gods [**idols of the nations**], from the gods [**idols**] of the peoples around you.
@@ -58159,7 +58159,7 @@ When Adonoy, your God, has brought you to the land that you are coming to inheri
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/11:30](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/11:30)
 
 
-הֲלָא אִנּוּן בְּעִבְרָא דְיַרְדְּנָא אֲחוֹרֵי אֹרַח מַעֲלָנֵי שִׁמְשָׁא בְּאַרְעָא כְּנַעֲנָאָה דְּיָתֵב בְּמֵישְׁרָא לָקֳבֵל גִּלְגְּלָא **בִּסְטַר** **מֵישְׁרֵי** מֹרֶה:
+הֲלָא אִנּוּן בְּעִבְרָא דְיַרְדְּנָא אֲחוֹרֵי אֹרַח מַעֲלָנֵי שִׁמְשָׁא בְּאַרְעָא כְּנַעֲנָאָה דְּיָתֵב בְּמֵישְׁרָא לָקֳבֵל גִּלְגְּלָא **בִּסְטַר מֵישְׁרֵי** מֹרֶה:
 
 
 Are they not across the Yardein and far beyond, along the route of the sunset? In the land of the Canaanites who dwell on the Arava Plain, opposite Gilgol, next to the [**at the side of**] Moreh Plain.
@@ -60276,7 +60276,7 @@ You are not to have compassion: life for life, eye for eye, tooth for tooth, han
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/20:1](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/20:1)
 
 
-אֲרֵי תִפּוֹק **לַאֲגָחָא** **קְרָבָא** עַל בַּעֲלֵי דְבָבָךְ וְתֶחֱזֵי סוּסָוָן וּרְתִכִּין עַם סַגִּי מִנָּךְ לָא תִדְחַל מִנְּהוֹן אֲרֵי יְיָ אֱלָהָךְ **מֵימְרֵיהּ בְּסַעְדָּךְ** דְּאַסְּקָךְ מֵאַרְעָא דְמִצְרָיִם:
+אֲרֵי תִפּוֹק **לַאֲגָחָא קְרָבָא** עַל בַּעֲלֵי דְבָבָךְ וְתֶחֱזֵי סוּסָוָן וּרְתִכִּין עַם סַגִּי מִנָּךְ לָא תִדְחַל מִנְּהוֹן אֲרֵי יְיָ אֱלָהָךְ **מֵימְרֵיהּ בְּסַעְדָּךְ** דְּאַסְּקָךְ מֵאַרְעָא דְמִצְרָיִם:
 
 
 When you go to [**wage**] war against your enemy, and you see horse and chariot, people who outnumber you; do not be afraid of them, for [**the word of**] Adonoy, your God, is with you [**will aid you**], He Who brought you up from the land of Egypt.
@@ -60598,7 +60598,7 @@ Still, you must eradicate the [liability for] [**shedding**] innocent blood from
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/21:10](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/21:10)
 
 
-אֲרֵי תִפּוֹק **לַאֲגָחָא** **קְרָבָא** עַל בַּעֲלֵי דְבָבָךְ וְיִמְסְרִנּוּן יְיָ אֱלָהָךְ בִּידָךְ וְתִשְׁבֵּי שִׁבְיְהוֹן:
+אֲרֵי תִפּוֹק **לַאֲגָחָא קְרָבָא** עַל בַּעֲלֵי דְבָבָךְ וְיִמְסְרִנּוּן יְיָ אֱלָהָךְ בִּידָךְ וְתִשְׁבֵּי שִׁבְיְהוֹן:
 
 
 If you should go to [**wage**] war against your enemies, and Adonoy, your God, puts them in your hand, and you capture prisoners from them;
@@ -60719,7 +60719,7 @@ They will say to the judges of his city, ‘‘This son of ours is wayward and r
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/21:21](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/21:21)
 
 
-וְיִרְגְּמֻנֵּיהּ כָּל גַּבְרֵי קַרְתֵּיהּ בְּאַבְנַיָּא וִימוּת וּתְפַלֵּי **עָבֵד** **דְּבִישׁ** מִבֵּינָךְ וְכָל יִשְׂרָאֵל יִשְׁמְעוּן וְיִדְחֲלוּן:
+וְיִרְגְּמֻנֵּיהּ כָּל גַּבְרֵי קַרְתֵּיהּ בְּאַבְנַיָּא וִימוּת וּתְפַלֵּי **עָבֵד דְּבִישׁ** מִבֵּינָךְ וְכָל יִשְׂרָאֵל יִשְׁמְעוּן וְיִדְחֲלוּן:
 
 
 And all the men of his city will stone him with stones so that he dies, and you will eliminate the evil [**doers**] within you; and let all Yisroel hear and be fearful.
@@ -60975,7 +60975,7 @@ However, if the allegation is true; signs of the girl’s virginity were not fou
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/22:21](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/22:21)
 
 
-וְיַפְּקוּן יָת עוּלֶמְתָּא לִתְרַע בֵּית אָבוּהָא וְיִרְגְּמֻנַּהּ אֱנָשֵׁי קַרְתַּהּ בְּאַבְנַיָּא וּתְמוּת אֲרֵי עָבְדַת קְלָנָא בְּיִשְׂרָאֵל לְזַנָּאָה בֵּית אֲבוּהָא וּתְפַלֵּי **עָבֵד** **דְּבִישׁ** מִבֵּינָךְ:
+וְיַפְּקוּן יָת עוּלֶמְתָּא לִתְרַע בֵּית אָבוּהָא וְיִרְגְּמֻנַּהּ אֱנָשֵׁי קַרְתַּהּ בְּאַבְנַיָּא וּתְמוּת אֲרֵי עָבְדַת קְלָנָא בְּיִשְׂרָאֵל לְזַנָּאָה בֵּית אֲבוּהָא וּתְפַלֵּי **עָבֵד דְּבִישׁ** מִבֵּינָךְ:
 
 
 They are to take the girl out to the entrance of her father’s home and the people of her city will stone her with stones to death, because she committed a disgraceful act against Yisroel by behaving promiscuously [in] her father’s house; and you will eliminate the evil [**doer**] within you.
@@ -60986,7 +60986,7 @@ They are to take the girl out to the entrance of her father’s home and the peo
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/22:22](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/22:22)
 
 
-אֲרֵי יִשְׁתְּכַח גְּבַר דְּשָׁכֵב עִם אִתְּתָא אִתַּת גְּבַר וְיִתְקַטְּלוּן אַף תַּרְוֵיהוֹן גַּבְרָא דְּשָׁכֵב עִם אִתְּתָא וְאִתְּתָא וּתְפַלֵּי **עָבֵד** **דְּבִישׁ** מִיִּשְׂרָאֵל:
+אֲרֵי יִשְׁתְּכַח גְּבַר דְּשָׁכֵב עִם אִתְּתָא אִתַּת גְּבַר וְיִתְקַטְּלוּן אַף תַּרְוֵיהוֹן גַּבְרָא דְּשָׁכֵב עִם אִתְּתָא וְאִתְּתָא וּתְפַלֵּי **עָבֵד דְּבִישׁ** מִיִּשְׂרָאֵל:
 
 
 If a man is found having intercourse with a woman who is the wife of a man, even both of them shall die—the man who had intercourse with the woman and the woman—and you will eliminate the evil [**doer**] from Yisroel.
@@ -61008,7 +61008,7 @@ If there will be a virgin girl married to a man, and a man encounters her in the
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/22:24](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/22:24)
 
 
-וְתַפְּקוּן יָת תַּרְוֵיהוֹן לִתְרַע קַרְתָּא הַהִיא וְתִרְגְּמוּן יָתְהוֹן בְּאַבְנַיָּא וִימוּתוּן יָת עוּלֶמְתָּא עַל **עֵסַק** דִּי לָא צְוָחַת בְּקַרְתָּא וְיָת גַּבְרָא עַל **עֵסַק** דְּעַנִּי יָת אִתַּת חַבְרֵיהּ וּתְפַלֵּי **עָבֵד** **דְּבִישׁ** מִבֵּינָךְ:
+וְתַפְּקוּן יָת תַּרְוֵיהוֹן לִתְרַע קַרְתָּא הַהִיא וְתִרְגְּמוּן יָתְהוֹן בְּאַבְנַיָּא וִימוּתוּן יָת עוּלֶמְתָּא עַל **עֵסַק** דִּי לָא צְוָחַת בְּקַרְתָּא וְיָת גַּבְרָא עַל **עֵסַק** דְּעַנִּי יָת אִתַּת חַבְרֵיהּ וּתְפַלֵּי **עָבֵד דְּבִישׁ** מִבֵּינָךְ:
 
 
 You are to take them both out to the court of that city and stone them with stones to death, the girl for the fact that she did not scream in the city and the man for the fact that he oppressed the wife of his peer; and you will eliminate the evil [**doer**] within you.
@@ -61366,7 +61366,7 @@ When you [**are hired to**] enter your fellow’s standing grainstalks, you may 
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/24:1](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/24:1)
 
 
-אֲרֵי יִסַּב גְּבַר אִתְּתָא וְיִבְעֲלִנַּהּ וִיהֵי אִם לָא תַשְׁכַּח רַחֲמִין בְּעֵינוֹהִי אֲרֵי אַשְׁכַּח בַּהּ **עֲבֵרַת** **פִּתְגָּם** וְיִכְתּוֹב לַהּ גֵּט פִּטּוּרִין וִיהַב בִּידַהּ וְיִפְטְרִנַּהּ מִבֵּיתֵיהּ:
+אֲרֵי יִסַּב גְּבַר אִתְּתָא וְיִבְעֲלִנַּהּ וִיהֵי אִם לָא תַשְׁכַּח רַחֲמִין בְּעֵינוֹהִי אֲרֵי אַשְׁכַּח בַּהּ **עֲבֵרַת פִּתְגָּם** וְיִכְתּוֹב לַהּ גֵּט פִּטּוּרִין וִיהַב בִּידַהּ וְיִפְטְרִנַּהּ מִבֵּיתֵיהּ:
 
 
 If a man marries a woman and consummates with her; should she not find favor in his eyes because he found in her something lecherous [**sinful**], he is to write for her a document of severance and place [it] in her hand and send her from his home.
@@ -61432,7 +61432,7 @@ He may not secure as collateral a mortar or pestle, for his is taking life as se
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/24:7](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/24:7)
 
 
-אֲרֵי יִשְׁתְּכַח גְּבַר גָּנֵב נַפְשָׁא מֵאֲחוֹהִי מִבְּנֵי יִשְׂרָאֵל וְיִתָּגַר בֵּיהּ וִיזַבְּנִנֵּיהּ וְיִתְקְטֵל גַּנָּבָא הַהוּא וּתְפַלֵּי **עָבֵד** **דְּבִישׁ** מִבֵּינָךְ:
+אֲרֵי יִשְׁתְּכַח גְּבַר גָּנֵב נַפְשָׁא מֵאֲחוֹהִי מִבְּנֵי יִשְׂרָאֵל וְיִתָּגַר בֵּיהּ וִיזַבְּנִנֵּיהּ וְיִתְקְטֵל גַּנָּבָא הַהוּא וּתְפַלֵּי **עָבֵד דְּבִישׁ** מִבֵּינָךְ:
 
 
 If a man is apprehended having kidnaped a person from his brothers, from the descendants of Yisroel, and he exploited him and sold him; that kidnaper is to be put to death and you will eliminate the evil [**doer**] within you.
@@ -62621,7 +62621,7 @@ Adonoy will plague you with Egyptian boils and with hemorroids and with running 
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/28:28](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/28:28)
 
 
-יִמְחִנָּךְ יְיָ בְּטַפְשׁוּתָא וּבְסַמְיוּתָא **וּבְשַׁעֲמָמוּת** **לִבָּא**:
+יִמְחִנָּךְ יְיָ בְּטַפְשׁוּתָא וּבְסַמְיוּתָא **וּבְשַׁעֲמָמוּת לִבָּא**:
 
 
 Adonoy will plague you with insanity and with blindness, and with utter confusion [**in your heart**].
@@ -63262,7 +63262,7 @@ Where you observed their abominations and their loathsomeness [idols], wood and 
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/29:17](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/29:17)
 
 
-דִּילְמָא אִית בְּכוֹן גְּבַר אוֹ אִתְּתָא אוֹ **זַרְעִית** אוֹ שִׁבְטָא דִּי לִבֵּיהּ פָּנֵי יוֹמָא דֵין **מִדַּחַלְתָּא** דַּיְיָ אֱלָהָנָא לְמֵהַךְ לְמִפְלַח יָת **טַעֲוַת** **עַמְמַיָּא** הָאִנּוּן דִּילְמָא אִית בְּכוֹן **גְּבַר מְהַרְהַר חֶטְאִין אוֹ זָדוֹן**:
+דִּילְמָא אִית בְּכוֹן גְּבַר אוֹ אִתְּתָא אוֹ **זַרְעִית** אוֹ שִׁבְטָא דִּי לִבֵּיהּ פָּנֵי יוֹמָא דֵין **מִדַּחַלְתָּא** דַּיְיָ אֱלָהָנָא לְמֵהַךְ לְמִפְלַח יָת **טַעֲוַת עַמְמַיָּא** הָאִנּוּן דִּילְמָא אִית בְּכוֹן **גְּבַר מְהַרְהַר חֶטְאִין אוֹ זָדוֹן**:
 
 
 Perhaps there is among you a man or a woman or a family [**offspring**] or a tribe whose thoughts stray today from [being] with [**the fear of**] Adonoy, our God, to go serve the gods [**idols**] of those nations; lest there is within you a root producing gall and bitter fruit [**a man who imagines sin or evil**].
@@ -63361,7 +63361,7 @@ And they went and served other gods and prostrated themselves to them; gods unkn
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/29:26](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/29:26)
 
 
-**וּתְקֵף** **רָגְזָא** דַיְיָ בְּאַרְעָא הַהִיא לְאַיְתָאָה עֲלַהּ יָת כָּל לְוָטַיָּא דִּכְתִיבִין בְסִפְרָא הָדֵין:
+**וּתְקֵף רָגְזָא** דַיְיָ בְּאַרְעָא הַהִיא לְאַיְתָאָה עֲלַהּ יָת כָּל לְוָטַיָּא דִּכְתִיבִין בְסִפְרָא הָדֵין:
 
 
 And Adonoy became furious with that land, [causing Him] to bring on it the entire curse written in this book.
@@ -63606,7 +63606,7 @@ I invoke, as witnesses against you this day, heaven and earth: Life and death ha
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/30:20](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/30:20)
 
 
-לְמִרְחַם יָת יְיָ אֱלָהָךְ **לְקַבָּלָא לְמֵימְרֵיהּ** **וּלְאִתְקָרָבָא לְדַחַלְתֵּיהּ** אֲרֵי הוּא חַיָּיךְ וְאוֹרָכוּת יוֹמָיךְ לְמִתַּב עַל אַרְעָא דִּי קַיִּים יְיָ לַאֲבָהָתָךְ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב לְמִתַּן לְהוֹן:
+לְמִרְחַם יָת יְיָ אֱלָהָךְ **לְקַבָּלָא לְמֵימְרֵיהּ וּלְאִתְקָרָבָא לְדַחַלְתֵּיהּ** אֲרֵי הוּא חַיָּיךְ וְאוֹרָכוּת יוֹמָיךְ לְמִתַּב עַל אַרְעָא דִּי קַיִּים יְיָ לַאֲבָהָתָךְ לְאַבְרָהָם לְיִצְחָק וּלְיַעֲקֹב לְמִתַּן לְהוֹן:
 
 
 To love Adonoy, your God, to obey Him [**accept His word**] and to cling to [**the fear of**] Him; for He is your life and your longevity, to live on the soil that Adonoy swore to your forefathers—to Avrohom, to Yitzchok, and to Yaakov—to give them.
@@ -63986,7 +63986,7 @@ When I pronounce [**pray in**] the name of [**before**] Adonoy, give greatness t
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:4](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:4)
 
 
-תַּקִּיפָא **דְּשָׁלְמִין** **עוֹבָדוֹהִי** אֲרֵי כָּל ארְחָתֵיהּ דִּינָא אֱלָהָא מְהֵימְנָא דְּמִן **קֳדָמוֹהִי** עַוְלָה **לָא נָפֵק דְּמִן קֳדָם** זַכַּי וְקַשִּׁיט הוּא:
+תַּקִּיפָא **דְּשָׁלְמִין עוֹבָדוֹהִי** אֲרֵי כָּל ארְחָתֵיהּ דִּינָא אֱלָהָא מְהֵימְנָא דְּמִן **קֳדָמוֹהִי** עַוְלָה **לָא נָפֵק דְּמִן קֳדָם** זַכַּי וְקַשִּׁיט הוּא:
 
 
 The Almighty’s works are flawless [**perfect**], for all His ways are just; A God of faithfulness without [**from before Him**] injustice [**does not eminate from before Him**]; righteous and upright is He.
@@ -64074,7 +64074,7 @@ Like an eagle who rouses [**protects**] his nest, fluttering over his young, He 
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:12](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:12)
 
 
-יְיָ בִּלְחוֹדוֹהִי **עֲתִיד**לְאַשְׁרָיוּתְהוֹן**בְּעָלְמָא דְּהוּא עָתִיד לְאִתְחַדָּתָא** וְלָא **יִתְקַיַּם קֳדָמוֹהִי פָּלְחַן טַעֲוָן**:
+יְיָ בִּלְחוֹדוֹהִי **עֲתִיד** לְאַשְׁרָיוּתְהוֹן **בְּעָלְמָא דְּהוּא עָתִיד לְאִתְחַדָּתָא** וְלָא **יִתְקַיַּם קֳדָמוֹהִי פָּלְחַן טַעֲוָן**:
 
 
 Adonoy conducted them alone, without [opposition by] alien gods. [**Hashem alone will, in the future, place them in the world that He will renew and no idol worship will exist before Him.**]
@@ -64173,7 +64173,7 @@ He said, ‘‘I will hide [**remove**] My face [**Shechinah**] from them, I wil
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:21](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:21)
 
 
-אִנּוּן אַקְנִיאוּ **קֳדָמַי בְּלָא דַחֲלָא** אַרְגִּיזוּ **קֳדָמַי בְּפָלְחַן** **טַעֲוָן** וַאֲנָא אַקְנִנּוּן בְּלָא עַם בְּעַמָּא **טַפְשָׁא** אַרְגֵּזִנּוּן:
+אִנּוּן אַקְנִיאוּ **קֳדָמַי בְּלָא דַחֲלָא** אַרְגִּיזוּ **קֳדָמַי בְּפָלְחַן טַעֲוָן** וַאֲנָא אַקְנִנּוּן בְּלָא עַם בְּעַמָּא **טַפְשָׁא** אַרְגֵּזִנּוּן:
 
 
 They have incited [**before**] Me [**without fear**] to vengeance with a non-god—have spited [**before**] Me with their [**serving**] idols; and I will incite them with a non-people, I shall anger them with a faithless [**foolish**] nation.
@@ -64195,7 +64195,7 @@ For a fire shall blaze in My anger, that will burn till the lowest grave; it sha
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:23](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/32:23)
 
 
-אָסֵף עֲלֵיהוֹן בִּישִׁין **מַכְתָּשַׁי** **אֱשֵׁצֵי** בְהוֹן:
+אָסֵף עֲלֵיהוֹן בִּישִׁין **מַכְתָּשַׁי אֱשֵׁצֵי** בְהוֹן:
 
 
 I shall amass iniquity against them, I shall deplete my arrows [**unleash My plagues**] against them.
@@ -64627,7 +64627,7 @@ He who said of his father and his mother, ‘I did not see them,‘ and his brot
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/33:10](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/33:10)
 
 
-**כָּשְׁרִין אִלֵּין** דְּיַלְּפוּן דִּינָיךְ לְיַעֲקֹב וְאוֹרָיָתָךְ לְיִשְׂרָאֵל יְשַׁוּוּן קְטוֹרֶת **בּוּסְמִין** **קֳדָמָךְ** וּגְמִיר **לְרַעֲוָא** עַל מַדְבְּחָךְ:
+**כָּשְׁרִין אִלֵּין** דְּיַלְּפוּן דִּינָיךְ לְיַעֲקֹב וְאוֹרָיָתָךְ לְיִשְׂרָאֵל יְשַׁוּוּן קְטוֹרֶת **בּוּסְמִין קֳדָמָךְ** וּגְמִיר **לְרַעֲוָא** עַל מַדְבְּחָךְ:
 
 
 They shall [**are worthy to**] teach Your law to Yaakov and Your Torah to Yisroel; let them place [**fragrant**] incense before You and totally consumed offerings on Your altar [**willingly**];
@@ -64704,7 +64704,7 @@ And from the sweetness [**best**] of earth and its fullness, and the favor of th
 [https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/33:17](https://torahapp.org/share/book/Onkelos%20Deuteronomy/r/33:17)
 
 
-**רַבָּא דִבְנוֹהִי** זִיוָא לֵיהּ **וּגְבוּרָן דְּאִתְעֲבִידָא לֵיהּ מִקֳּדָם תָּקְפָּא**וְרוּמָא דִילֵיהּ **בִּגְבֻרְתֵּיהּ עַמְמַיָּא יִקְטֵל** כַּחֲדָא **עַד** סְיָפֵי אַרְעָא וְאִנּוּן רִבְוָתָא **דְבֵית** אֶפְרַיִם וְאִנּוּן אַלְפַיָּא **דְבֵית** מְנַשֶּׁה:
+**רַבָּא דִבְנוֹהִי** זִיוָא לֵיהּ **וּגְבוּרָן דְּאִתְעֲבִידָא לֵיהּ מִקֳּדָם תָּקְפָּא** וְרוּמָא דִילֵיהּ **בִּגְבֻרְתֵּיהּ עַמְמַיָּא יִקְטֵל** כַּחֲדָא **עַד** סְיָפֵי אַרְעָא וְאִנּוּן רִבְוָתָא **דְבֵית** אֶפְרַיִם וְאִנּוּן אַלְפַיָּא **דְבֵית** מְנַשֶּׁה:
 
 
 His firstborn ox, glory to him, and re’em’s horns are his horns, with which he will gore together peoples to the ends of the earth; and they are Ephraim’s myriads, and they are Menasheh’s thousands.’’ [**The greatness of his children will be his beauty, and the mighty things [miracles] done for him from before the Almighty and Most High, with his might he will slay nations as one to the ends of the earth. They are the myriads of the house of Ephraim and they are the thousands of the house of Menasheh.**]
@@ -75135,7 +75135,7 @@ And Jakob said to his sons, whom he called his brethren, Collect stones. And the
 וּקְרָא לֵיהּ לָבָן אוֹגַר סָהִיד וְיַעֲקב קָרָא לֵיהּ בְּלִישַׁן בֵּית קוּדְשָׁא גַלְעֵד
 
 
-And Laban called it Ogar Sahid but Jakob called it in the holy tongue, Gal-ed.
+And Laban called it Ogar Sahid but Jakob called it in the holy tongue, Gal-ed. <
 
 
 ###### Targum Jonathan on Genesis 31:48

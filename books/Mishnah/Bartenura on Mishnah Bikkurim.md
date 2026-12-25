@@ -629,7 +629,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria
 **וַאֲסוּרִים.** מַעֲשֵׂר שֵׁנִי וּבִכּוּרִים שֶׁנִּתְעָרְבוּ בְּחֻלִּין אוֹסְרִים תַּעֲרֻבְתָּן בְּכָל שֶׁהוּ, וְאֵין עוֹלִים בְּאֶחָד וּמֵאָה:
 
 
-**Are forbidden.** [If ]*maaser sheni* or *bikkurim* become mixed with *chullin*, the mixture is forbidden irrespective of the relative quantities, and [they] are not nullified if [the ratio to the *chullin* is less than] one to a hundred.
+**Are forbidden.** [If ] *maaser sheni* or *bikkurim* become mixed with *chullin*, the mixture is forbidden irrespective of the relative quantities, and [they] are not nullified if [the ratio to the *chullin* is less than] one to a hundred.
 
 
 ###### Bartenura on Mishnah Bikkurim 2:2:8

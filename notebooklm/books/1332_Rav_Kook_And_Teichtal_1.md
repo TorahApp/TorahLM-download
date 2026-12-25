@@ -7598,7 +7598,7 @@ Who will clothe pure faith in the finery fit for it? Who will place on her head 
 ההתקשרות לאיזה תוכן היא מפלסת נתיב להחיים, אם התוכן הוא נעלה ונשגב כפי מדתו יהיו נתיבות החיים ג"כ נעלים ונשגבים, ואם התוכן הוא נמוך ושפל ערך יהיו לפיהו ג"כ נתיבות החיים נמוכים ושפלי ערך. אבל נתיבות יהיו להחיים בכל מקום שיש קשר קבוע לאיזה תוכן.
 
 
-**An Exceptional Person Cannot Be Satisfied with an Unexceptional Existence**
+**An Exceptional Person Cannot Be Satisfied with an Unexceptional Existence** 
 When a person is connected to something of significance, this paves the pathway of his life. If that significance is elevated and exalted, his pathways of life will accordingly be elevated and exalted. But if that significance is low and ignoble, his pathways of life will accordingly be low and ignoble. At any rate, whenever a person has an enduring connection to some matter of significance, that will create the pathways of his life.
 
 
@@ -8678,7 +8678,7 @@ Therefore, necessity presses on this person: just as his spirit has risen to liv
 והקישור הפנימי לפרטיות הדייקנות של ארחות החיים המעשיים, שהוא עומד הכן על בסיסו בימי הקטנות, ישאר על עמדו, ועוד יותר הידור וחמדת קודש בימי הגדלות, בעת ביכור המחשבה האצילית העליונה, אשר האמת של שכר ועונש לא יהיה עוד הגורם העקרי בדחיפת החיים המוסריים, כ"א התשוקה האידיאלית, לחיים שיש בהם תוכן מדעי ומוסרי במלא מובנו.
 
 
-Then this person’s inner link to the most particular****details of the ways of his practical life—a link that stood firmly upon its foundation during his days of smallness—will remain in its place, and with even more beauty and lovely holiness during his days of greatness, as his supernal, noble thought is granted pride of place, when the principal factor in the impetus of his ethical life is no longer the truth of reward and punishment but rather an ideal yearning for a life that possesses knowledge and ethical character in its full sense.
+Then this person’s inner link to the most particular details of the ways of his practical life—a link that stood firmly upon its foundation during his days of smallness—will remain in its place, and with even more beauty and lovely holiness during his days of greatness, as his supernal, noble thought is granted pride of place, when the principal factor in the impetus of his ethical life is no longer the truth of reward and punishment but rather an ideal yearning for a life that possesses knowledge and ethical character in its full sense.
 
 
 
@@ -19021,7 +19021,7 @@ All matters of faith that are outside the faith regarding the greatness of the I
 וההסברות הם בגדר אברין דמלכא, ויש מהם שהם בגדר לבושין דמלכא, ומאן דבזע לבושין דמלכא גם הוא מרים יד ומתחייב בנפשו.
 
 
-These explanations are in the category of the “limbs of the king” or in the category of the “garments of the king” (*Tikkunei* *Zohar* 29). But even the person who tears the garments of the king raises his hand in rebellion and deserves death.
+These explanations are in the category of the “limbs of the king” or in the category of the “garments of the king” (*Tikkunei Zohar* 29). But even the person who tears the garments of the king raises his hand in rebellion and deserves death.
 
 
 ###### Shemonah Kevatzim 1:334:5
@@ -27955,7 +27955,7 @@ When the supernal wisdom is revealed in a person, no blemish can exist in his wi
 וכד אתחזיא חכמה דנא, אין ערלה כלל, ואדם הראשון נברא מהול.
 
 
-When this wisdom appears, there is no foreskin at all. Thus, “Adam was created circumcised” (*Avot* *Derebbi Natan* 2:5).
+When this wisdom appears, there is no foreskin at all. Thus, “Adam was created circumcised” (*Avot Derebbi Natan* 2:5).
 
 
 ###### Shemonah Kevatzim 1:536:3
@@ -42814,7 +42814,7 @@ However, our supernal knowledge must rise even more, and it must state with a hu
 וכתר עליון, אף על גב דאיהו אור צח אור מצוחצח, אוכם הוא לגבי עילת כל העילות, לא בחנופה, כי אם בטהרה ובגבורה אנו אומרים אומר מלא זה, כליל חכמת אמת.
 
 
-And although the supernal crown “is a pure light and a burnished light, it is black in comparison to the Cause of all causes” (*Tikkunei* *Zohar* 70). Not with sycophancy but with purity and with might do we say this, stating it fully, because that is the totality of true wisdom.
+And although the supernal crown “is a pure light and a burnished light, it is black in comparison to the Cause of all causes” (*Tikkunei Zohar* 70). Not with sycophancy but with purity and with might do we say this, stating it fully, because that is the totality of true wisdom.
 
 
 
@@ -43356,7 +43356,7 @@ A person’s will rises. His mind expands, broadens, and is filled with lights, 
 
 
 **The “I” and the All**
-“The evening prayer is its own domain” (*Tikkunei* *Zohar* 5).
+“The evening prayer is its own domain” (*Tikkunei Zohar* 5).
 
 
 ###### Shemonah Kevatzim 1:853:2
@@ -44152,7 +44152,7 @@ And even if a person experiences all that now, the future is not dimmed for him 
 המוסר האלהי אור החיים הוא מצד עצמו, לא רצועות על קרני שור מועד הוא כי אם עטרת תפארת בראשו של כל צדיק, וצדיקים יירשו ארץ.
 
 
-That ethics is the light of life itself. It is not a tether upon the horns of a dangerous ox (*Tikkunei* *Zohar*, end of *Zohar* Chadash) but “a crown of harmonious beauty” (cf. *Ezekiel* 16:12) upon the head of every righteous person (*Megillah* 15b). “And those who are righteous will inherit the earth” (*Psalms* 37:29).
+That ethics is the light of life itself. It is not a tether upon the horns of a dangerous ox (*Tikkunei Zohar*, end of *Zohar* Chadash) but “a crown of harmonious beauty” (cf. *Ezekiel* 16:12) upon the head of every righteous person (*Megillah* 15b). “And those who are righteous will inherit the earth” (*Psalms* 37:29).
 
 
 ###### Shemonah Kevatzim 1:865:17
@@ -45395,7 +45395,7 @@ If this flash of holiness of supernal pride is not yet well-arranged in the worl
 
 
 **The Holiness in Work**
-It is clear that a righteous person performs all of his deeds in a holy way, and that all of his physical actions ascend toward attaining the rectification of the world. The righteous person loves this work (cf. *Pirkei Avot* 1:10), which is on such an intrinsically high level and which “was given in a covenant, just as the Torah was given in a covenant” (*Avot* *Derebbe Natan* 11).
+It is clear that a righteous person performs all of his deeds in a holy way, and that all of his physical actions ascend toward attaining the rectification of the world. The righteous person loves this work (cf. *Pirkei Avot* 1:10), which is on such an intrinsically high level and which “was given in a covenant, just as the Torah was given in a covenant” (*Avot Derebbe Natan* 11).
 
 
 ###### Shemonah Kevatzim 1:887:2
@@ -45723,7 +45723,7 @@ That was the might of the High Priest: to exhibit *kidah*—“bowing on his fac
 ולוי אחוי קידה ואיטלע משום הטחת דברים כלפי מעלה. אבל הוה גברא רבה אריכא, ששאב מקור מחשבותיו מאורך ימים, ואורך אפים, וקידה על אפים, וחפץ בתפארת ישראל גם בגלות, ודריש כלילא שרי.
 
 
-But when “Levi demonstrated a *kidah*, he became lame,” because “he had spoken disrespectfully about God above” (*Succah* 53a). Still, Levi was “a great, tall (*aricha*)** man” (*Shabbat* 59b) who drew forth the source of his thoughts from “length (*orech*) of days” and “length (*orech*) of face,” and bowing upon his face. He desired the splendor of Israel even in the exile, and so “he taught: [A woman] may go out with a diadem [in the public domain on the Sabbath]” (ibid.).
+But when “Levi demonstrated a *kidah*, he became lame,” because “he had spoken disrespectfully about God above” (*Succah* 53a). Still, Levi was “a great, tall (*aricha*) man” (*Shabbat* 59b) who drew forth the source of his thoughts from “length (*orech*) of days” and “length (*orech*) of face,” and bowing upon his face. He desired the splendor of Israel even in the exile, and so “he taught: [A woman] may go out with a diadem [in the public domain on the Sabbath]” (ibid.).
 
 
 ###### Shemonah Kevatzim 1:892:5

@@ -3682,7 +3682,7 @@ R. Eleazar further quoted here the verse: “If thou buy an Hebrew servant, six 
 תָּא חֲזֵי, ה' נַיְיחָא הוּא דְּעִלָאֵי וְתַתָּאֵי. בְּגִין כָּךְ, ה' עִלָּאָה, ה' תַּתָּאָה. נַיְיחָא דְּעִלָּאִין, נַיְיחָא דְּתַּתָּאִין. ה' עִלָּאָה, שֶׁבַע שָׁנִים שֶׁבַע פְּעָמִים. ה' תַּתָּאָה, שֶׁבַע שָׁנִים בִּלְחוֹדַיְיהוּ. דָּא שְׁמִטָּה, וְדָא יוֹבְלָא.
 
 
-Observe that the *He*denotes rest for higher and lower-the higher *He* for the higher and the lower for the lower. The higher *He* is seven years seven times, the lower *He* is seven years only; the one is a sabbatical year, the other a Jubilee;
+Observe that the *He* denotes rest for higher and lower-the higher *He* for the higher and the lower for the lower. The higher *He* is seven years seven times, the lower *He* is seven years only; the one is a sabbatical year, the other a Jubilee;
 
 
 ###### Zohar, Behar 2:4
@@ -4600,7 +4600,7 @@ And if ye strive to establish thus the Holy Name, all those blessings from above
 תָּא חֲזֵי, הָא אוּקְמוּהָ הָכִי הוּא, דְּמִסְכְּנָא אָחִיד בֵּיהּ בְּדִינָא, וְכָל מֵיכְלַיְיהוּ בְּדִינָא הוּא, אֲתַר דְּאִקְרֵי צֶדֶק, כְּמָה דְאַתְּ אָמֵר (תהלים כב) תְּפִלָּה לְעָנִי כִי יַעֲטֹף. תְּפִלָּה, דָּא תְּפִלָּה שֶׁל יַד, וְאוֹקִימְנָא. וּמַאן דְּיָהִיב לֵיהּ צְדָקָה לְמִסְכְּנָא, הוּא עָבִיד לְעֵילָּא שְׁמָא קַדִּישָׁא שְׁלִים כְּדְקָא יָאוּת. בְּגִין דִּצְדָקָה דָּא אִילָנָא דְּחַיֵּי, וּצְדָקָה יָהִיב לְצֶדֶק. וְכַד יָהִיב לְצֶדֶק, כְּדֵין אִתְחַבָּר דָּא בְּדָא, וּשְׁמָא קַדִּישָׁא אִשְׁתְּכַח שְׁלִים. מַאן עָבִיד דָּא אִתְּעָרוּתָא (ד"א דעביד אתערותא דא) דִּלְתַּתָּא, וַדַּאי כְּאִלּוּ עָבִיד שְׁמָא קַדִּישָׁא בִּשְׁלִימוּ. כְּגַוְונָא דְּאִיהוּ עָבִיד לְתַּתָּא, הָכִי אִתְּעַר לְעֵילָּא. וְעַל דָּא כְּתִיב, (תהילים ק״ו:ג׳) אַשְׁרֵי שׁוֹמְרֵי מִשְׁפָּט עוֹשֵׂה צְדָקָה בְּכָל עֵת. עוֹשֵׂה צְדָקָה, דָּא קוּדְשָׁא בְּרִיךְ הוּא, כִּבְיָכוֹל הוּא עָבִיד לֵיהּ.
 
 
-As we know, the poor man takes hold of judgement and all his food is judgement, the place that is called *Zedek*(righteousness). Hence he that gives charity (*zedakah*) to the poor makes the Holy Name complete as it should be above, since *zedakah* is the tree of life, and when it gives to *Zedek* the Holy Name becomes complete. Hence he who sets this activity in motion from below, as it were, fully makes the Holy Name.
+As we know, the poor man takes hold of judgement and all his food is judgement, the place that is called *Zedek* (righteousness). Hence he that gives charity (*zedakah*) to the poor makes the Holy Name complete as it should be above, since *zedakah* is the tree of life, and when it gives to *Zedek* the Holy Name becomes complete. Hence he who sets this activity in motion from below, as it were, fully makes the Holy Name.
 
 
 ###### Zohar, Bechukotai 6:2
@@ -16646,7 +16646,7 @@ footnotes:
 **רעיא מהימנא** פָּרָה אֲדוּמָּה תְּמִימָה אֲשֶׁר אֵין בָּהּ מוּם וְגוֹ', אָסוּר לַחֲרוֹשׁ בְּשַׁבָּת חֲרִישָׁה דְּשׁוֹר, דְּאִתְּמַר (תהילים קכ״ט:ג׳) עַל גַּבִּי חָרְשׁוּ חוֹרְשִׁים. וּשְׁכִינְתָּא תַּתָּאָה, אִיהִי פָּרָה אֲדוּמָּה, מִסִּטְרָא דִּגְבוּרָה. תְּמִימָה מִסִּטְרָא דְּחֶסֶד, דְּאִיהוּ דַּרְגָּא דְּאַבְרָהָם, דְּאִתְּמַר בֵּיהּ (בראשית י״ז:א׳) הִתְהַלֵּךְ לְפָנַי וְהְיֵה תָּמִים. אֲשֶׁר אֵין בָּהּ מוּם, מִסִּטְרָא דְּעַמּוּדָא דְּאֶמְצָּעִיתָא. אֲשֶׁר לֹא עָלָה עָלֶיהָ עוֹל, מִסִּטְרָא דִּשְׁכִינְתָּא עִלָּאָה, דְּאִיהִי חֵירוּ. בַּאֲתָר דְּאִיהִי שַׁלְטָא, וְהַזָּר הַקָּרֵב לֵית רְשׁוּ לְסִטְרָא אַחֲרָא לְשַׁלְּטָאָה. לָא שָׂטָן, וְלָא מַשְׁחִית, וְלָא מַלְאָךְ הַמָּוְת, דְּאִינּוּן מִסִּטְרָא דְּגֵיהִנָם. (ע"כ רעיא מהימנא).
 
 
-9. **Ra'aya Meheimna (the Faithful Shepherd).**"A red heifer without defect, in which there is no blemish..." It is forbidden to plow during the Shabbat with an ox and plow, as it says, "the plowers plowed upon my back" (Tehilim 129:3), and the lower Shechinah, WHICH IS MALCHUT, is a red cow from the aspect of Gevurah. She is without defect from the aspect of Chesed, which is a level of Abraham, of whom it says, "walk before Me, and be perfect (Heb. tamim)" (Beresheet 17:1). "...In which there is no blemish..." She is from the aspect of the Central Column, WHICH IS ZEIR ANPIN THAT UNITES HER LEFT AND RIGHT. The verse continues, "and upon which never came a yoke," which is from the aspect of the higher Shechinah, which is liberty, MEANING BINAH at the location where she dominates, WHICH IS MALCHUT THAT IS COMPRISED OF EVERYTHING MENTIONED ABOVE. "And the stranger that comes near SHALL BE PUT TO DEATH." There is no authority for the Other Side to rule, not for Satan, not for the Destroyer, and not for the Angel of Death, all of which are from the side of Gehenom. End of Ra'aya Meheimna (the Faithful Shepherd).
+9. **Ra'aya Meheimna (the Faithful Shepherd).** "A red heifer without defect, in which there is no blemish..." It is forbidden to plow during the Shabbat with an ox and plow, as it says, "the plowers plowed upon my back" (Tehilim 129:3), and the lower Shechinah, WHICH IS MALCHUT, is a red cow from the aspect of Gevurah. She is without defect from the aspect of Chesed, which is a level of Abraham, of whom it says, "walk before Me, and be perfect (Heb. tamim)" (Beresheet 17:1). "...In which there is no blemish..." She is from the aspect of the Central Column, WHICH IS ZEIR ANPIN THAT UNITES HER LEFT AND RIGHT. The verse continues, "and upon which never came a yoke," which is from the aspect of the higher Shechinah, which is liberty, MEANING BINAH at the location where she dominates, WHICH IS MALCHUT THAT IS COMPRISED OF EVERYTHING MENTIONED ABOVE. "And the stranger that comes near SHALL BE PUT TO DEATH." There is no authority for the Other Side to rule, not for Satan, not for the Destroyer, and not for the Angel of Death, all of which are from the side of Gehenom. End of Ra'aya Meheimna (the Faithful Shepherd).
 
 
 ###### Zohar, Chukat 5:1
@@ -26016,7 +26016,7 @@ And the supernal Mother is *tekiyah* from the side of Avraham, *shevarim* from t
 אוּף הוּא פָּתַח וְאָמַר, (תהילים קל״א:א׳) יְיָ לֹא גָּבַהּ לִבִּי וְלֹא רָמוּ עֵינַי וְגוֹ', הַאי קְרָא אָמַר דָּוִד, בְּשַׁעֲתָא דְּהֲוָה אָזִיל עַל כֵּיף נַהֲרָא, (והוה אמר) רִבּוֹנוֹ שֶׁל עוֹלָם, כְּלוּם הֲוָה בַּר נָשׁ בְּעָלְמָא, דְּאוֹדֵי וּמְשַׁבַּח לְמָארֵיהּ כְּוָותִי. אִזְדַמְּנַת לֵיהּ צְפַרְדֵּעַ, אָמַר לֵיהּ, דָּוִד, לֹא תִּתְגָאֶה, דַּאֲנָא עֲבְדִית יַתִיר מִנָךְ, דְּמָסָרִית גּוּפָאי עַל מֵימְרָא דְּמָארִי, דִּכְתִיב (שמות ז׳:כ״ח) וְשָׁרַץ הַיְאוֹר צְפַרְדְּעִים, וְהָא אוּקְמוּהָ. וְתוּ דַּאֲנָא מְשַׁבַּח וּמְזַמֵּר לֵילְיָא וְיוֹמָא, בְּלָא שְׁכִיכוּ. בְּהַהִיא שַׁעֲתָא אָמַר דָּוִד, יְיָ לֹא גָּבַהּ לִבִּי וְלֹא רָמוּ עֵינַי. יְיָ לֹא גָּבַהּ לִבִּי. (כאן חסר)
 
 
-He also opened and said: *O Lord, my heart has not been haughty, and my eyes have not been uplifted, etc.* (Psalms 131:1). David said this verse while he was walking on the bank of the river. (And he said,) "Master of the Universe, has there ever been a person who thanked and praised his Master like Me?" A frog appeared to him; he said to him, "David, do not be haughty, for I have done more than you, for I have given over my body for the sake of my Master's word, as it is written, *The Nile shall swarm with frogs, [and they shall come up and enter your ... your ovens]*." And behold, they explained it. "Moreover, I praise and sing night and day without stop." At that time, David said, "*O Lord, my heart has not been haughty, and my eyes have not been uplifted*."*O Lord, my heart has not been haughty,* — (here there is text missing).
+He also opened and said: *O Lord, my heart has not been haughty, and my eyes have not been uplifted, etc.* (Psalms 131:1). David said this verse while he was walking on the bank of the river. (And he said,) "Master of the Universe, has there ever been a person who thanked and praised his Master like Me?" A frog appeared to him; he said to him, "David, do not be haughty, for I have done more than you, for I have given over my body for the sake of my Master's word, as it is written, *The Nile shall swarm with frogs, [and they shall come up and enter your ... your ovens]*." And behold, they explained it. "Moreover, I praise and sing night and day without stop." At that time, David said, "*O Lord, my heart has not been haughty, and my eyes have not been uplifted*." *O Lord, my heart has not been haughty,* — (here there is text missing).
 
 
 ###### Zohar, Pinchas 65:1
@@ -33253,7 +33253,7 @@ You may say that Esther has a bad reputation (by saying) that she was defiled wi
 אֲבָל רַבָּנָן, וַוי לְאִינּוּן דְּאַכְלִין תֶּבֶן תְּבֵל דְּאוֹרַיְיתָא (חמור דאורייתא דאתחשיב ח'כם מ'ופלא ו'רב ר'בנן) וְלָא יָדַע בְּסִתְרֵי דְּאוֹרַיְיתָא, אֶלָּא קַלִין וַחֲמוּרִין דְּאוֹרַיְיתָא, קָלִין תֶּבֶן דְּאוֹרַיְיתָא, חוּמְרָא דְּאוֹרַיְיתָא, חִטָּה, חֵט ה', אִילָנָא דְּטוֹב וְרָע.
 
 
-Yet sages, woe to those who eat the chaff and ears of corn of the Torah, [*whose Torah is a mixture of good and bad, like wheat and chaff*] Such a man knows nothing of the mysteries of the Torah, but only light/leniencies and weighty precepts/stringinces; the light is the chaff of the Torah, and the weighty precepts of the Torah are wheat, [*This is the secret of*] the Tree of Knowledge of Good and Evil. [*The Sages said that this tree was wheat*]
+Yet sages, woe to those who eat the chaff and ears of corn of the Torah, [*whose Torah is a mixture of good and bad, like wheat and chaff*] Such a man knows nothing of the mysteries of the Torah, but only light/leniencies and weighty precepts/stringinces; the light is the chaff of the Torah, and the weighty precepts of the Torah are wheat, [ *This is the secret of*] the Tree of Knowledge of Good and Evil. [ *The Sages said that this tree was wheat*]
 
 
 ###### Zohar, Ki Teitzei 1:4
@@ -33264,7 +33264,7 @@ Yet sages, woe to those who eat the chaff and ears of corn of the Torah, [*whose
 לֵית דַּרְכָּא דְּמַלְכָּא וּמַטְרוֹנִיתָא, לְמִרְכַּב עַל חֲמָרָא, אֶלָּא עַל סוּסְוָון. הֲדָא הוּא דִכְתִיב, (חבקוק ג׳:ח׳) כִּי תִרְכַּב עַל סוּסֶיךָ מַרְכְּבוֹתֶיךָ יְשׁוּעָה. דְּאֵין מְזַלְזְלִין בְּמַלְכוּתָא, לְמִרְכַּב מַטְרוֹנִיתָא עַל חֲמָרָא. כָּל שֶׁכֵּן מַלְכָּא, לֵית דֵּין אֲתָר הֶדְיוֹט עֶבֶד, דְּאָרְחֵיהּ לְמִרְכַּב עַל חֲמָרָא. וּבְגִין דָּא כְּתִיב בֵּיהּ בְּמָשִׁיחַ, (זכריה ט׳:ט׳) עָנִי וְרוֹכֵב עַל חֲמוֹר. עָנִי אִיהוּ תַּמָּן בְּסִימָן, עֵרוּבִין נִדָּה יְבָמוֹת, וּשְׁאַר מַתְנִיתִין בִּכְלָל. וְלָא אִתְקְרֵי תַּמָּן מֶלֶךְ, עַד דְּרָכִיב בְּסוּסְיָא דִּילֵיהּ כְּנֶסֶת יִשְׂרָאֵל.
 
 
-It is not the custom of the King and the Matron to ride a donkey (Heb. chamor), [*Meaning, the literal understanding of the Torah is referred to as Chomer, which is similar to Chamor, and is comprised of wheat and the tree of knowledge of good and evil*]. Instead they ride on horses. [*'Horses' here corresponds to the secrets and mysteries of the Torah*]. This is the meaning of, "you ride upon your horses, your chariots of salvation" (Habakuk 3:8). For Malchut is not treated lightly so as to have the Matron ride on a donkey, and even more so the King, for it is no place for commoners and servants, [*The angel Metatron is called a commoner and servant*] whose way is to ride a donkey. This is why it says of Messiah, "humble (Heb. ani), and riding upon an donkey" (Zechariah 9:9). Ani stands for the Mishnah orders of Eruvin, Nidah and Yevamot, [*Ani also means "poor"*] and the rest of the Mishnah in total. [*As long as a person does not know the mysteries of the Torah, but only knows the revealed Torah, one is "poor" in knowledge and it is like he is "riding on a donkey", which is the aspect of the Tree of Knowledge of Good and Evil. However, Hashem*] is not considered a King until He rides on His horse, which is the Congregation of Yisrael [*This is Malchut/Kingship. See Song of Songs 1:9 "I have likened you, my darling, To a mare in Pharaoh’s chariots"*].
+It is not the custom of the King and the Matron to ride a donkey (Heb. chamor), [*Meaning, the literal understanding of the Torah is referred to as Chomer, which is similar to Chamor, and is comprised of wheat and the tree of knowledge of good and evil*]. Instead they ride on horses. [*'Horses' here corresponds to the secrets and mysteries of the Torah*]. This is the meaning of, "you ride upon your horses, your chariots of salvation" (Habakuk 3:8). For Malchut is not treated lightly so as to have the Matron ride on a donkey, and even more so the King, for it is no place for commoners and servants, [*The angel Metatron is called a commoner and servant*] whose way is to ride a donkey. This is why it says of Messiah, "humble (Heb. ani), and riding upon an donkey" (Zechariah 9:9). Ani stands for the Mishnah orders of Eruvin, Nidah and Yevamot, [*Ani also means "poor"*] and the rest of the Mishnah in total. [ *As long as a person does not know the mysteries of the Torah, but only knows the revealed Torah, one is "poor" in knowledge and it is like he is "riding on a donkey", which is the aspect of the Tree of Knowledge of Good and Evil. However, Hashem*] is not considered a King until He rides on His horse, which is the Congregation of Yisrael [ *This is Malchut/Kingship. See Song of Songs 1:9 "I have likened you, my darling, To a mare in Pharaoh’s chariots"*].
 
 
 ###### Zohar, Ki Teitzei 1:5
@@ -33275,7 +33275,7 @@ It is not the custom of the King and the Matron to ride a donkey (Heb. chamor), 
 קוּדְשָׁא בְּרִיךְ הוּא כַּד אִיהוּ לְבַר מֵאַתְרֵיהּ, לָאו אִיהוּ מֶלֶךְ. וְכַד אִתְהַדָּר לְאַתְרֵיהּ, (זכריה יד) וְהָיָה יְיָ' לְמֶלֶךְ. וְהָכִי יִשְׂרָאֵל, אִתְּמַר בְּהוֹן, כָּל יִשְׂרָאֵל בְּנֵי מְלָכִים. כְּגַוְונָא דְּאַבָּא, אִינּוּן בְּנוֹי. לָאו אִינּוּן בְּנֵי מְלָכִים, עַד דִּיהַדְרוּן לְאַרְעָא דְּיִשְׂרָאֵל. וְאִי תֵּימָא דְּהֶדְיוֹט דָּא, אַף עַל גַּב דְּאִיהוּ הֶדְיוֹט לְגַבֵּי מָארֵיהּ, עָלֵיהּ אִתְּמַר, אַל תְּהִי בִּרְכַּת הֶדְיוֹט קַלָהּ בְּעֵינֶיךָ. וְהֶדְיוֹט דָּא לְגַבֵּי מַלְכָּא עֶבֶד מְטַטְרוֹן. וְאָדָם קַדְמָאָה דְּלָא נָטַר יְקָר דְּיָהֲבוּ לֵיהּ, נַחְתּוּ לֵיהּ לְמֵיכַל עִם חֲמוֹרִים (חמריה), וְאָמַר אֲנִי וַחֲמוֹרִי נֹאכַל בְּאֵבוּס אֶחָד. וְיִשָּׂשׂכָר בְּהַאי חֲמָרָא, זָכָה לְאִתְקְרֵי (בראשית מ״ט:י״ד) יִשָּׂשׂכָר חֲמוֹר גָּרֶם.
 
 
-The Holy One, blessed be He, outside His place is not a King. When He returns to His place, "Hashem shall be King" (Zechariah 14:9). It is said of Israel as well that all Israel are princes [*Literally, 'the sons of kings'*]. Like the father, so are the sons. The children are not princes until they return to the land of Israel. You may say that he is a commoner, though he is a commoner in relation to his Master, do not treat lightly a blessing from a commoner, for this commoner is the servant Metatron. The first man, who did not keep the glory he was given [*because he ate from the Tree when he was not supposed to do so*], was brought down to eat together with his donkey, and he said {to Hashem} 'I and my donkey shall eat from the same trough'. Issachar merited this donkey by being called, "Issachar is a strong donkey" (Genesis 49:14).
+The Holy One, blessed be He, outside His place is not a King. When He returns to His place, "Hashem shall be King" (Zechariah 14:9). It is said of Israel as well that all Israel are princes [*Literally, 'the sons of kings'*]. Like the father, so are the sons. The children are not princes until they return to the land of Israel. You may say that he is a commoner, though he is a commoner in relation to his Master, do not treat lightly a blessing from a commoner, for this commoner is the servant Metatron. The first man, who did not keep the glory he was given [ *because he ate from the Tree when he was not supposed to do so*], was brought down to eat together with his donkey, and he said {to Hashem} 'I and my donkey shall eat from the same trough'. Issachar merited this donkey by being called, "Issachar is a strong donkey" (Genesis 49:14).
 
 
 ###### Zohar, Ki Teitzei 1:6
@@ -33286,7 +33286,7 @@ The Holy One, blessed be He, outside His place is not a King. When He returns to
 וְרַבָּנָן מָארֵי מָתְנִיתִין, מַטְרוֹנִיתָא אִתְּמַר בָּהּ (תהילים ק״ג:י״ט) וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה, בָּתַר דְּאִתְלַבְּשָׁא בֵּיהּ אֶסְתֵּר, שְׁלִיטַת אֶסְתֵּר עַל אֲחַשְׁוֵרוֹשׁ וְאוּמָתֵיהּ. וְאִתְּמַר בְּהוּ (אסתר ט׳:ט״ז) וְהָרוֹג בְּשׂוֹנְאֵיהֶם. וְאִי תֵּימָא דְּאִתְיָיחַד עִמָּהּ. אַף עַל גַּב דַּהֲווֹ בְּבֵיתָא חֲדָא, חַס וְשָׁלוֹם. אֶלָּא, כְּגַוְונָא דְּיוֹסֵף, דְּאִתְּמַר בֵּיהּ, (בראשית ל״ט:ט״ז) וַתַּנַח בִּגְדוֹ אֶצְלָהּ, וְלָא לְבוּשׁוֹ, אֶלָּא בִּגְדוֹ, לִישָׁנָא (ישעיה כד) דְּבוֹגְדִים בָּגָדוּ.
 
 
-The sages who wrote the Mishnah {said that} it is said of the Matron, [*Matron corresponds to Malchut*], "and His kingdom מַלְכוּתוֹ rules over all" (Psalms 103:19), [*This is because she rules over the kelipot as well*]. After Esther put on {the royal apparel}, Esther ruled over Achashverosh and his people, and it is said of them, "and slew of their foes" (Esther 9:16). If you say that he {Achashverosh} mated with her, G-d forbid - though they were in the same house - {she did not mate with him}, but was like Joseph of whom it says, "And she laid up his garment בִּגְדוֹ by her" (Genesis 39:16). The word בִּגְדוֹ 'bigdo' is employed, which is derived from, "traitors have dealt treacherously בָּגָדוּ" (Isaiah 24:16). [*The 'beged' is the outer aspect, which the kelipot can attach themselves to*].
+The sages who wrote the Mishnah {said that} it is said of the Matron, [*Matron corresponds to Malchut*], "and His kingdom מַלְכוּתוֹ rules over all" (Psalms 103:19), [ *This is because she rules over the kelipot as well*]. After Esther put on {the royal apparel}, Esther ruled over Achashverosh and his people, and it is said of them, "and slew of their foes" (Esther 9:16). If you say that he {Achashverosh} mated with her, G-d forbid - though they were in the same house - {she did not mate with him}, but was like Joseph of whom it says, "And she laid up his garment בִּגְדוֹ by her" (Genesis 39:16). The word בִּגְדוֹ 'bigdo' is employed, which is derived from, "traitors have dealt treacherously בָּגָדוּ" (Isaiah 24:16). [ *The 'beged' is the outer aspect, which the kelipot can attach themselves to*].
 
 
 ###### Zohar, Ki Teitzei 1:7
@@ -33308,7 +33308,7 @@ There is a great mystery here, which is why 'Esther' is derived from mystery (He
 וְדָא בְּאִתְּתָא מֵאִילָנָא דְּטוֹב וָרָע, אֲבָל אִם הִיא מִשְׁכִינְתָּא, לֵית לָהּ שִׁנּוּי, הֲדָא הוּא דִכְתִיב, (מלאכי ג׳:ו׳) אֲנִי יְיָ' לֹא שָׁנִיתִי. אֲנִי, דָּא שְׁכִינְתָּא. וְלֵית לָהּ דְּחִילוּ מִכָּל סִטְרִין אַחֲרָנִין. הֲדָא הוּא דִכְתִיב, (ישעיהו מ׳:י״ז) כָּל הַגּוֹיִם כְּאַיִן נֶגְדּוֹ.
 
 
-This is true for a woman who comes from the aspect of the Tree of Knowledge of Good and Evil, but if she is from the Shechinah she remains unchanged. This is the meaning of, "For I am Hashem, I do not change" (Malachi 3:6). "I" is the Shechinah, who has no fear from the other sides [*i.e. the kelipot*]. This is the meaning of, "All nations before Him are as nothing" (Isaiah 40:17).
+This is true for a woman who comes from the aspect of the Tree of Knowledge of Good and Evil, but if she is from the Shechinah she remains unchanged. This is the meaning of, "For I am Hashem, I do not change" (Malachi 3:6). "I" is the Shechinah, who has no fear from the other sides [ *i.e. the kelipot*]. This is the meaning of, "All nations before Him are as nothing" (Isaiah 40:17).
 
 
 ###### Zohar, Ki Teitzei 1:9
@@ -33374,7 +33374,7 @@ Whoever is righteous but for whom things go badly, namely, he who is from the Tr
 וְאוֹרַיְיתָא דְּאִתְבְּרִיאַת (נ"א דאתייהיבת), אִתְּבָּרוּ לוּחִין דִּילָהּ, דְּאִינּוּן מְשׁוּלִים לַבְּתוּלִים. וְקוּדְשָׁא בְּרִיךְ הוּא הֲדַר יָהִיב לוֹן לְיִשְׂרָאֵל, לְנַטְרָא לָהּ, אוֹרַיְיתָא דְבְּעַל פֶּה אִתְקְרִיאַת הֲלָכָה לְמֹשֶׁה מִסִּינַי. וְחָתָן דִּידָהּ, תָּבַר בְּתוּלִים דִּילָהּ. וּמַאן דְּאַפִּיק שׁוּם בִּישׁ עָלָהּ, דְּיֵימָּא דְּהָא הַהִיא אוֹרַיְיתָא לָאו אִיהִי דָּא, דְּהָא לוּחִין דִּילָהּ אִתְּבָּרוּ. קוּדְשָׁא בְּרִיךְ הוּא יֵימָּא לֵיהּ, דְּאִיהוּ אֲבִי הַנַּעֲרָה. בַּת, דְּאִיהוּ בְּתֵיבַת בְּרֵאשִׁית, אִיהִי בְּרַתָּא דְּמַלְכָּא, קוּדְשָׁא בְּרִיךְ הוּא אָמַר וּפָרְשׂוּ הַשִּׂמְלָה, וְאִתְפַּתְחַת יְרִיעָה מִסֵפֶר תּוֹרָה, וְיֶחֶזּוּן דְּאִתְּמַר בֵּיהּ, (שמות ל״ד:א׳) פְּסָל לְךָ שְׁנֵי לוּחוֹת אֲבָנִים כָּרִאשׁוֹנִים וְכָתַבְתִּי עַל הַלּוּחוֹת אֶת הַדְּבָרִים אֲשֶׁר הָיוּ עַל הַלּוּחוֹת הָרִאשׁוֹנִים אֲשֶׁר שִׁבַּרְתָּ.
 
 
-When the Torah was given, her tablets that were likened to virginity were broken. And the Holy One, blessed be He, again gave her to Israel to keep her. And the oral Torah is called Halachah given to Moses on Sinai. And the groom of the Torah broke her virginity [*just like the first tablets were broken*]. Whoever speaks ill of her and says that Torah is not {the same as the original}, since her tablets were broken, the Holy One, blessed be He, will speak to him, who is the girl's father, that daughter who is {hinted at} in the word בְּרֵאשִׁית (In the beginning). [*בְּרֵאשִׁית is spelled with the same letters as 'Bat Roshi', the daughter of my head. The Torah is therefore*]the King's daughter. Then the Holy One, blessed be He, spoke: "And they shall spread the cloth" (Deuteronomy 22:17), and the parchment of the Torah scroll unfolds, and they shall see that it is written in it, "Hew for yourself two tablets of stone like the first, and I will write upon these tablets the words that were on the first tablets, which you did break" (Shemot 34:1).
+When the Torah was given, her tablets that were likened to virginity were broken. And the Holy One, blessed be He, again gave her to Israel to keep her. And the oral Torah is called Halachah given to Moses on Sinai. And the groom of the Torah broke her virginity [*just like the first tablets were broken*]. Whoever speaks ill of her and says that Torah is not {the same as the original}, since her tablets were broken, the Holy One, blessed be He, will speak to him, who is the girl's father, that daughter who is {hinted at} in the word בְּרֵאשִׁית (In the beginning). [ *בְּרֵאשִׁית is spelled with the same letters as 'Bat Roshi', the daughter of my head. The Torah is therefore*]the King's daughter. Then the Holy One, blessed be He, spoke: "And they shall spread the cloth" (Deuteronomy 22:17), and the parchment of the Torah scroll unfolds, and they shall see that it is written in it, "Hew for yourself two tablets of stone like the first, and I will write upon these tablets the words that were on the first tablets, which you did break" (Shemot 34:1).
 
 
 ###### Zohar, Ki Teitzei 1:15
@@ -33396,7 +33396,7 @@ Immediately Elijah rose with all the heads of the Yeshivah and they blessed him.
 פָּתַח וְאָמַר, רַעְיָא מְהֵימָנָא, הַאי כַּלָּה דִּילָךְ, קוּדְשָׁא בְּרִיךְ הוּא יָהַב לָהּ לְאַבְרָהָם לְגַדְּלָא לָהּ לְגַבָּךְ, וּבְגִין דְּאִיהוּ נָטִיר לָהּ, אִתְקְרִיאַת בְּרָתֵיהּ. הֲדָא הוּא דְאִתְּמַר, בַּת הָיְתָה לוֹ לְאַבְרָהָם וּבַכֹּל שְׁמָהּ. וּבָהּ קִיֵּים כָּל אוֹרַיְיתָא כֻּלָּהּ, וַאֲפִילּוּ עֵירוּבֵי תַּבְשִׁילִין. הֲדָא הוּא דִכְתִיב, (בראשית כ״ו:ה׳) וַיִּשְׁמוֹר מִשְׁמַרְתִּי וְגוֹ'. וְאִיהוּ הֲוָה לְגַבָּהּ אוֹמֵן, כְּגוֹן (אסתר ב׳:ז׳) וַיְהִי אוֹמֵן אֶת הֲדַסָּה. וְקוּדְשָׁא בְּרִיךְ הוּא בָּרִיךְ לֵיהּ בְּגִינָהּ, הֲדָא הוּא דִכְתִיב, (בראשית כ״ד:א׳) וַיְיָ' בֵּרַךְ אֶת אַבְרָהָם בַּכֹּל. וְגַדִּיל לָהּ מִכָּל מִדּוֹת טָבִין, וְגָמִיל לָהּ חֶסֶד, וְסָלִיק לָהּ בִּגְדּוּלָה בְּמִדַּת חֶסֶד דְּאַבְרָהָם, וַהֲוָה בֵּיתֵיהּ בְּגִינָהּ פָּתוּחַ לָרְוָוחָה, לְמִגְמַל חֶסֶד עִם כָּל בָּאֵי עוֹלָם.
 
 
-{Elijah} opened and said, 'Faithful Shepherd, the Holy One, blessed be He gave this bride of yours, [*this refers to Malchut/Kingship*] to Abraham to bring up for you. And since he kept her she is called his daughter. This is what is meant by the saying that Abraham had a daughter whose name was 'Bakol (Eng. 'in all')'. By her he observed the whole Torah even the Eruv Tavshilin (an action allowing one to cook on holiday for Shabbat). This is the meaning of, "and kept My charge" (Genesis 26:5). And he brought her up, as written, "And he brought up Hadassa" (Esther 2:7). And the Holy One, blessed be He, blessed him for her sake, as it is written, "and Hashem had blessed Abraham in all things (בַּכֹּל)" (Genesis 24:1). He brought her up with every good virtue and was charitable to her. He raised her to greatness, with the quality of kindness (Chesed) of Abraham. His house was, for her sake, wide open to do kindness to all the people of the world.
+{Elijah} opened and said, 'Faithful Shepherd, the Holy One, blessed be He gave this bride of yours, [ *this refers to Malchut/Kingship*] to Abraham to bring up for you. And since he kept her she is called his daughter. This is what is meant by the saying that Abraham had a daughter whose name was 'Bakol (Eng. 'in all')'. By her he observed the whole Torah even the Eruv Tavshilin (an action allowing one to cook on holiday for Shabbat). This is the meaning of, "and kept My charge" (Genesis 26:5). And he brought her up, as written, "And he brought up Hadassa" (Esther 2:7). And the Holy One, blessed be He, blessed him for her sake, as it is written, "and Hashem had blessed Abraham in all things (בַּכֹּל)" (Genesis 24:1). He brought her up with every good virtue and was charitable to her. He raised her to greatness, with the quality of kindness (Chesed) of Abraham. His house was, for her sake, wide open to do kindness to all the people of the world.
 
 
 ###### Zohar, Ki Teitzei 1:17
@@ -33429,7 +33429,7 @@ For that reason {it is written}, "That caused His glorious arm to go at the righ
 וּבְגִין דְּבַת דָּא, אִתְיְיהִיבַת לְיִשְׂרָאֵל, דְּאִיהִי הֲלָכָה דִּילָךְ, מִסִּטְרָא דִּשְׂמָאלָא, הֲלָכָה לְמֹשֶׁה מִסִּינַי. דְּהָא מִסִּטְרָא דִּימִינָא, ה' הֲלָכָה דִּילָךְ, מִסִּטְרָא דִּשְׁמָא דְּאַבְרָהָם. י' דְּיִצְחָק. וְכֹלָּא הֵ"י מִן אֱלֹהִים. וְאַנְתְּ וָא"ו, מָלֵא דִּילָהּ, שְׁלֵימוּת דִּילָהּ, כּוֹס מָלֵּא. בְּקַדְמִיתָא כֵּ"ס יָ"הּ, וּלְבַסּוֹף כּוֹס מָלֵּא בִּרְכַּת יְיָ'.
 
 
-Since this daughter [*i.e. Malchut*] was given to Israel, it is your Halachah from the left side, Halachah attributed to Moses from Sinai. For on the right side, your Halachah is the letter ה Hei, from the side of the name Abraham, Yud י from {the side of} Isaac. And everything is Hei Yud הֵ''י of {the name of} Elohim. And you are Vav וָא''ו, [*Moshe corresponds to Zeir Anpin, which corresponds to Vav*] which is the full spelling of {Malchut} and her perfection. {She is called} "a full cup". For at first she was the throne of Yud Hei, כֵּ''ס יָ''הּ. At the end it is a cup (Heb. כּוֹס) full of the blessing of Yud Hei Vav Hei.
+Since this daughter [ *i.e. Malchut*] was given to Israel, it is your Halachah from the left side, Halachah attributed to Moses from Sinai. For on the right side, your Halachah is the letter ה Hei, from the side of the name Abraham, Yud י from {the side of} Isaac. And everything is Hei Yud הֵ''י of {the name of} Elohim. And you are Vav וָא''ו, [ *Moshe corresponds to Zeir Anpin, which corresponds to Vav*] which is the full spelling of {Malchut} and her perfection. {She is called} "a full cup". For at first she was the throne of Yud Hei, כֵּ''ס יָ''הּ. At the end it is a cup (Heb. כּוֹס) full of the blessing of Yud Hei Vav Hei.
 
 
 ###### Zohar, Ki Teitzei 1:20
@@ -33440,7 +33440,7 @@ Since this daughter [*i.e. Malchut*] was given to Israel, it is your Halachah fr
 וּבְגִין דְּאִתְיְיהִיבַת לְיִשְׂרָאֵל עַל יְדָךְ, דְּאִינּוּן מִסִּטְרָא דְּעַמּוּדָא דְּאֶמְצָעִיתָא, אִית לְגַלָּאָה אֲמַאי אִתְיְיהִיבַת לוֹן דְּהָא וַדַּאי אַבְרָהָם הָא אִתְּמַר אֲמַאי אִתְיְיהִיבַת לֵיהּ. וְאַנְתְּ גְּמִילַת חֶסֶד עִם בְּנוֹי, כְּגַוְונָא דְּגָמִיל הוּא עִמְּךָ. לְיִצְחָק יָהַב לֵיהּ קוּדְשָׁא בְּרִיךְ הוּא לֵיהּ וּלְזַרְעֵיהּ, לְנַטְרָא (נ"א לעטרא) לָהּ מֵאִילָנָא דְּטוֹב וָרָע. וְעַבְדּוּ לָהּ כַּמָה גְּדָרִין, וַחֲתִּיכוּ לָהּ כַּמָה לְבוּשִׁין, דְּאִינּוּן לְבוּשֵׁי דַּהֲבָא, בְּכַמָּה פְּסָקוֹת. וַהֲווּ חוֹלְקִין וּמַקְשִׁין עָלַיְיהוּ עַל אִלֵּין פְּסָקוֹת, לְתַקְּנָא לָהּ בְּכַמָּה פִּרוּקִין, לְקַשֵּׁט לָהּ בְּכַמָּה מִינֵי קִשּׁוּטִין, לְשַׁבָּתוֹת וְיָמִים טוֹבִים, לְמֶהֱוֵי מְקֻשָּׁטָא לְגַבָּךְ בְּזִמְנָא דְּתֵיתֵי לְגַבָּהּ בְּפוּרְקָנָא בַּתְרַיְיתָא, דְּאִתְּמַר בָּהּ (קהלת א) מַ"ה שֶּׁ"הָיָה ה"וּא. (חסר כאן)
 
 
-And since {Malchut} was given through you to Israel, who are the Central Pillar, it behooves us to reveal why it was given them. For surely we learned why she was given to Abraham, [*He drew down the attribute of Chesed, which is synonymous with Abraham*], and you were kind (bestowing Chesed) to his children just as he was kind to you. And the Holy One, blessed be He, gave her to Isaac, to him and his descendants to keep her from the Tree of Knowledge of Good and Evil. And they made her some boundaries and cut for her some garments, golden garments with some laws. And they used to disagree and ask questions regarding these laws, to supply them with explanations, to decorate her with many decorations for Shabbat and holidays, to redeem her at the last redemption, as it says of her, "That (Heb. מַ''ה) which has been (Heb. שֶּׁ''הָיָה), it is (Heb. ה''וּא)" (Ecclesiastes 1:9) (making the initials of Moses). (The rest is missing here).
+And since {Malchut} was given through you to Israel, who are the Central Pillar, it behooves us to reveal why it was given them. For surely we learned why she was given to Abraham, [ *He drew down the attribute of Chesed, which is synonymous with Abraham*], and you were kind (bestowing Chesed) to his children just as he was kind to you. And the Holy One, blessed be He, gave her to Isaac, to him and his descendants to keep her from the Tree of Knowledge of Good and Evil. And they made her some boundaries and cut for her some garments, golden garments with some laws. And they used to disagree and ask questions regarding these laws, to supply them with explanations, to decorate her with many decorations for Shabbat and holidays, to redeem her at the last redemption, as it says of her, "That (Heb. מַ''ה) which has been (Heb. שֶּׁ''הָיָה), it is (Heb. ה''וּא)" (Ecclesiastes 1:9) (making the initials of Moses). (The rest is missing here).
 
 
 ###### Zohar, Ki Teitzei 1:21
@@ -35662,7 +35662,7 @@ O THAT THEY WERE WISE, THAT THEY UNDERSTOOD THIS. R. Jose said: ‘All the verse
 וְהָנֵי קְרָאֵי יְדִיעָאן אִינּוּן. אֲבָל בְּגִין דִּשְׁמָא דְקוּדְשָׁא בְּרִיךְ הוּא רָשִׁים בְּהַאי פַּרְשְׁתָּא, אִצְטְרִיכְנָא עַד הַשְׁתָּא. וְהָכָא הָא כְּתִיב, לוּ חָכְמוּ יַשְׂכִּילוּ זֹאת, זֹאת וַדַּאי, וְהָא בְּכַמָּה אֲתָר אוֹקִימְנָא הַאי, דְּאִי יִשְׂרָאֵל יִנְדְּעוּן הַאי, אֵיךְ זֹאת אֲחִידָא בְּדִינוֹי לְאִתְפָּרְעָא מִן חַיָּיבַיָּא, יָבִינוּ לְאַחֲרִיתָם, וְיִסְתָּמָרוּ לְמֶהֱוֵי בָּהּ. כְּמָה דִּכְתִּיב, (איוב כ׳:כ״ז) וְאֶרֶץ מִתְקוֹמָמָה לוֹ.
 
 
-That the name of the Holy One, blessed be He, however, might be inscribed in this section, we have had to wait till here, where it is indeed written, “O that they were wise, that they understood this (*zoth)”,*meaning that if Israel knew how *zoth* takes hold of judgement to punish sinners “they would consider their latter end”, and take heed to be faithful to her.
+That the name of the Holy One, blessed be He, however, might be inscribed in this section, we have had to wait till here, where it is indeed written, “O that they were wise, that they understood this (*zoth)”,* meaning that if Israel knew how *zoth* takes hold of judgement to punish sinners “they would consider their latter end”, and take heed to be faithful to her.
 
 
 ###### Zohar, Ha'Azinu 15:3
@@ -45846,7 +45846,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/1:1:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/1:1:1)
 
 
-**בשלשים ושתים נתיבות.**ב' בשלשים כמו ב' של בראשית, ופירושו ע"י ראשית חכמה יראת ה' נאצלו כחות המציאות, והם שלשים ושנים כחות הנקראים בשם אלהים. ואלו הם על סדר הפסוקים אשר בפרשה הראשונה שבפרשת בראשית. **א** בראשית ברא אלהים. **ב** ורוח אלהים מרחפת. **ג** ויאמר אלהים יהי אור. **ד** וירא אלהים את האור. **ה** ויבדל אלהים בין האור. **ו** ויקרא אלהים לאור יום. **ז** ויאמר אלהים יהי רקיע. **ח** ויעש אלהים את הרקיע. **ט** ויקרא אלהים לרקיע שמים. **י** ויאמר אלהים יקוו המים. **יא** ויקרא אלהים ליבשה ארץ. **יב** וירא אלהים כי טוב. **יג** ויאמר אלהים תדשא הארץ. **יד** וירא אלהים כי טוב. **טו** ויאמר אלהים יהי מארת. **טז** ויעש אלהים את שני המאורות. **יז** ויתן אותם אלהים ברקיע השמים. **יח** וירא אלהים כי טוב. **יט** ויאמר אלהים ישרצו המים. **כ** ויברא אלהים את התנינים. **כא** וירא אלהים כי טוב. **כב** ויברך אותם אלהים לאמר פרו ורבו. **כג** ויאמר אלהים תוצא הארץ. **כד** ויעש אלהים את חית הארץ. **כה** וירא אלהים כי טוב. **כו** ויאמר אלהים נעשה אדם. **כז** ויברא אלהים את האדם. **כח** בצלם אלהים ברא אותו. **כט** ויברך אותם אלהים. **ל** ויאמר אלהים פרו ורבו. **לא** ויאמר אלהים הנה נתתי לכם. **לב** וירא אלהים את כל אשר עשה. וכבר נודע בחכמת הפילוסופים האלהיים כי יש חומר אחד מצוי והוא נושא לכח ד' יסודות והוא הנקרא בלשון יון היולי. ומציאות החומר ההוא אינו כמציאות שאר הנמצאים, כי מציאות שאר הנמצאים הם נמצאים על אחת משתי דרכים והם מצויים בכח, ע"ד משל כמציאות השבולת בחטה, או השינים לולד בן יומו, אף שהחטה עתה אינה שבולת, ולא בן יומו בעל שינים, עתידים הם לצאת מן הכח הזה אל הפועל, וכאשר יצאו מן הכח אל הפועל סר מעליהם הכח הראשון. אבל החומר הנזכר, ר"ל ההיולי לא סר מהיות לבוש בכח ד' יסודות ולא היה זמן מן הזמנים שיעדרו כח היסודות ממנו. ולכן אמרו על החומר ההוא שאינו לא בכח ולא בפועל, אך הוא ממוצע במציאותו בין מה שבכח ובין מה שבפועל, והוא התחלת וראשית כל הנמצאים, וכל הנמצאים מכתר עליון ולמטה לא נמצאו כולם אלא מאמיתת מציאותו, ואינו עובר בדין בני חלוף ולא בדין הויה והפסד כי הוא ראשית המציאות. ונקרא בלשון הנביאים גולם שנא גלמי ראו עיניך, פי' גלם חכמה היו"ד כי הוא כעין גולם מבלי צורה אך הוא מוכן לקבל כל הצורות, ראו עיניך ועל ספרך כולם יכתבו, פירוש ספר (חכמה) וספר (תפארת) וספור (עטרת) כי החכמה ר"ל היו"ד בה יכתב ויצוייר כל מעשה עליונים ותחתונים. ימים יוצרו ולא אחד בהם, הם ששת ימי המעשה מן הבינה ולמטה שנאמר לך ה' הגדולה והגבורה והתפארת והנצח וההוד כי כל בשמים, הרי ששה שמות שפעלו בששת ימי בראשית, פי' כל אחד מאלו השמות פעל מלאכה ליום אחד וכן כולם. ולא אחד בהם, פי' ולא כתוב בא' ולו בוא"ו קרינן פי' ולא כתר עליון אחד בהם כי הוא מתיחד בהם, פי' שהכל יבא מכתר עליון ועל ידו יעשה הכל לפיכך אמר בהם ולא אמר מהם. ולהיות כל היצורים אשר עלו במחשבת כתר עליון נצטיירו בחכמת היוצר ית' ע"ד משל כצורת הבנין בבנאי כי הוא הוא הפועל והוא הוא הצורה והוא הוא התכלית. לפיכך נקראות כל הכחות המצוירות בחכמתו בשם אלהים שנאמר בראשית ברא אלהים כי בו נצטיירו כל הכחות שלשים ושנים כמספר הקו הסובב לאלכסון עשרה בקרוב. וצריך אתה לדעת ע"ד סוד הצורה נאמר כי בי"ה ה' (תפארת שבתוך הבינה) ולכן נברא צורט"ק פי' קשר הצורות כי כל הצורות שנצטיירו בעולם ממנו נצטיירו. והזהר מאד בנפשך כי אמרי הנה נצטיירו בחכמת אלהים (בינה) שלא יעלה על דעתך לומר שיש כח נפשי בעילת העילות חלילה וחס, וכל מי שיעלה בדעתו לומר דבר מכל אלה אין לו חלק באלהי ישראל ובתורתו, אבל הדברים האלה וסודותיהם כולם כבר רמזתים לך מפה אל פה. ולכן שמתי בדעתי להועילך להאיר עיניך במעט קט במה שקבלתי בסתרי הספר הקדוש הזה. וטרם שאתחיל לפתוח בפירוש משניות אלו אתחיל לפרש מענה אחד מספר איוב ובו יתבאר מבוקשנו ר"ל שלשים ושתים נתיבות וסוד היצירה וסוד חמשים שערי בינה כולם יתבארו כעניינם ובמניינם:
+**בשלשים ושתים נתיבות.** ב' בשלשים כמו ב' של בראשית, ופירושו ע"י ראשית חכמה יראת ה' נאצלו כחות המציאות, והם שלשים ושנים כחות הנקראים בשם אלהים. ואלו הם על סדר הפסוקים אשר בפרשה הראשונה שבפרשת בראשית. **א** בראשית ברא אלהים. **ב** ורוח אלהים מרחפת. **ג** ויאמר אלהים יהי אור. **ד** וירא אלהים את האור. **ה** ויבדל אלהים בין האור. **ו** ויקרא אלהים לאור יום. **ז** ויאמר אלהים יהי רקיע. **ח** ויעש אלהים את הרקיע. **ט** ויקרא אלהים לרקיע שמים. **י** ויאמר אלהים יקוו המים. **יא** ויקרא אלהים ליבשה ארץ. **יב** וירא אלהים כי טוב. **יג** ויאמר אלהים תדשא הארץ. **יד** וירא אלהים כי טוב. **טו** ויאמר אלהים יהי מארת. **טז** ויעש אלהים את שני המאורות. **יז** ויתן אותם אלהים ברקיע השמים. **יח** וירא אלהים כי טוב. **יט** ויאמר אלהים ישרצו המים. **כ** ויברא אלהים את התנינים. **כא** וירא אלהים כי טוב. **כב** ויברך אותם אלהים לאמר פרו ורבו. **כג** ויאמר אלהים תוצא הארץ. **כד** ויעש אלהים את חית הארץ. **כה** וירא אלהים כי טוב. **כו** ויאמר אלהים נעשה אדם. **כז** ויברא אלהים את האדם. **כח** בצלם אלהים ברא אותו. **כט** ויברך אותם אלהים. **ל** ויאמר אלהים פרו ורבו. **לא** ויאמר אלהים הנה נתתי לכם. **לב** וירא אלהים את כל אשר עשה. וכבר נודע בחכמת הפילוסופים האלהיים כי יש חומר אחד מצוי והוא נושא לכח ד' יסודות והוא הנקרא בלשון יון היולי. ומציאות החומר ההוא אינו כמציאות שאר הנמצאים, כי מציאות שאר הנמצאים הם נמצאים על אחת משתי דרכים והם מצויים בכח, ע"ד משל כמציאות השבולת בחטה, או השינים לולד בן יומו, אף שהחטה עתה אינה שבולת, ולא בן יומו בעל שינים, עתידים הם לצאת מן הכח הזה אל הפועל, וכאשר יצאו מן הכח אל הפועל סר מעליהם הכח הראשון. אבל החומר הנזכר, ר"ל ההיולי לא סר מהיות לבוש בכח ד' יסודות ולא היה זמן מן הזמנים שיעדרו כח היסודות ממנו. ולכן אמרו על החומר ההוא שאינו לא בכח ולא בפועל, אך הוא ממוצע במציאותו בין מה שבכח ובין מה שבפועל, והוא התחלת וראשית כל הנמצאים, וכל הנמצאים מכתר עליון ולמטה לא נמצאו כולם אלא מאמיתת מציאותו, ואינו עובר בדין בני חלוף ולא בדין הויה והפסד כי הוא ראשית המציאות. ונקרא בלשון הנביאים גולם שנא גלמי ראו עיניך, פי' גלם חכמה היו"ד כי הוא כעין גולם מבלי צורה אך הוא מוכן לקבל כל הצורות, ראו עיניך ועל ספרך כולם יכתבו, פירוש ספר (חכמה) וספר (תפארת) וספור (עטרת) כי החכמה ר"ל היו"ד בה יכתב ויצוייר כל מעשה עליונים ותחתונים. ימים יוצרו ולא אחד בהם, הם ששת ימי המעשה מן הבינה ולמטה שנאמר לך ה' הגדולה והגבורה והתפארת והנצח וההוד כי כל בשמים, הרי ששה שמות שפעלו בששת ימי בראשית, פי' כל אחד מאלו השמות פעל מלאכה ליום אחד וכן כולם. ולא אחד בהם, פי' ולא כתוב בא' ולו בוא"ו קרינן פי' ולא כתר עליון אחד בהם כי הוא מתיחד בהם, פי' שהכל יבא מכתר עליון ועל ידו יעשה הכל לפיכך אמר בהם ולא אמר מהם. ולהיות כל היצורים אשר עלו במחשבת כתר עליון נצטיירו בחכמת היוצר ית' ע"ד משל כצורת הבנין בבנאי כי הוא הוא הפועל והוא הוא הצורה והוא הוא התכלית. לפיכך נקראות כל הכחות המצוירות בחכמתו בשם אלהים שנאמר בראשית ברא אלהים כי בו נצטיירו כל הכחות שלשים ושנים כמספר הקו הסובב לאלכסון עשרה בקרוב. וצריך אתה לדעת ע"ד סוד הצורה נאמר כי בי"ה ה' (תפארת שבתוך הבינה) ולכן נברא צורט"ק פי' קשר הצורות כי כל הצורות שנצטיירו בעולם ממנו נצטיירו. והזהר מאד בנפשך כי אמרי הנה נצטיירו בחכמת אלהים (בינה) שלא יעלה על דעתך לומר שיש כח נפשי בעילת העילות חלילה וחס, וכל מי שיעלה בדעתו לומר דבר מכל אלה אין לו חלק באלהי ישראל ובתורתו, אבל הדברים האלה וסודותיהם כולם כבר רמזתים לך מפה אל פה. ולכן שמתי בדעתי להועילך להאיר עיניך במעט קט במה שקבלתי בסתרי הספר הקדוש הזה. וטרם שאתחיל לפתוח בפירוש משניות אלו אתחיל לפרש מענה אחד מספר איוב ובו יתבאר מבוקשנו ר"ל שלשים ושתים נתיבות וסוד היצירה וסוד חמשים שערי בינה כולם יתבארו כעניינם ובמניינם:
 
 
 ####### Ra'avad on Sefer Yetzirah, Introduction, The Fifty Gates of Understanding 1:2:1
@@ -45854,7 +45854,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/1:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/1:2:1)
 
 
-**אדני**שפתי תפתח ופי יגיד תהלתך. וצריך אתה לדעת כי כל ספר יצירה יתפרש על ג' דרכים. אחד מהם בעולם, ב' בשנה, ג' בנפש, וסימנם והר סיני עש"ן כולו עולם שנה נפש. ידוע הוא כי לא יתהוה איזה דבר שיזדמן מאיזה דבר שיזדמן אע"פ ששניהם תחת סוג אחד כי לא יתהוה כמות מאיכות ולא איכות מכמות וק"ו שלא יתהוה מקרה מעצם ולא עצם ממקרה אע"פ ששניהם כלולים תחת הויות המציאות וכ"ש שלא יתהוה גשם מלא גשם. וזהו ששאל הקב"ה את איוב ואמרלו איפה היית ביסדי ארץ, פי' וכי השגת את הנתיב הראשון אשר בו כח להוציא דבר גשמי מכח פשיטותו הגמורה אשר לא תשתנה לזולתו. והסוד כי עילת העילות יתחייב ממנו כתר עליון שכל פשוט בתכלית הפשיטות עד שאין בינו ובין עילתו דבר אלא שזה עילה וזה עלול. וזה השכל השכיל א"ע ואת עילתו וההפרש שיש בינו ובין עילתו, הרי ג' השגות וכל אחת מאלו ההשגות ג"כ השיגו את כל אחת ואחת. כיצד **א** השכיל א"ע. **ב** השכיל את עילתו. **ג** השכיל מה שבינו ובין עילתו. **הא'** השכיל עצמו ועילתו. וההפרש שבינו לעילתו. **הב'** השכיל עצמו ועילת עילתו וההפרש שבין עצמו לעילת עילתו. **הג'** השכיל עצם עילתו ועילת עילתו וההפרש שביניהם. הרי ט' השגות ושרש העלול הכולל הרי עשר השגות, וכל אחד יש בה ראש וסוף ותוך הרי שלשים וכח עלה וכח העלול הרי ל"ב כחות לנתיבות החכמה שהיא היו"ד מופשטים מכל חומר וצורה רק מושכלים לבד. ולפיכך ראיתי לכתוב לך הל"ב נתיבות עם חמשים שערי בינה כולם סדורים זה אחר זה ואלו הן: **א** איפה היית ביסדי ארץ. **ב** מי שם ממדיה כי תדע. **ג** או מי נטה עליה קו. **ד** על מה אדניה הטבעו. **ה** או מי ירה אבן פנתה. **ו** המימיך צוית בקר. **ז** ידעתה שחר מקומו. **ח** הבאת עד נבכי ים. **ט** ובחקר תהום התהלכת. **י** הנגלו לך שערי מות. **יא** ושערי צלמות תראה. **יב** איזה הדרך ישכן אור. **יג** וחשך איזה מקומו. **יד** הבאת אל אוצרות שלג. **טו** ואוצרות ברד תראה. **טז** איזה הדרך יחלק אור. **יז** מי פלג לשטף תעלה. **יח** ודרך לחזיז קולות. **יט** היש למטר אב. **כ** או מי הוליד אגלי טל. **כא** מבטן מי יצא הקרח. **כב** וכפור שמים מי ילדו. **כג** התקשר מעדנות כימה. **כד** או מושכות כסיל תפתח. **כה** התוציא מזרות בעתו. **כו** ועיש על בניה תנחם. **כז** הידעת חקות שמים. **כח** התרים לעב קולך. **כט** התשלח ברקים וילכו. **ל** מי שת בטוחות חכמה. **לא** או מי נתן לשכוי בינה. **לב** מי יספר שחקים בחכמה. **לג** ונבלי שמים מי ישכיב. **לד** התצוד ללביא טרף. **לה** וחית כפירים תמלא. **לו** מי יכין לעורב צידו. **לז** הידעת עת לדת יעלי סלע. **לח** חולל אילות תשמור. **לט** מי שלח פרא חפשי. **מ** ומוסרות ערוד מי פתח. **מא** היאבה ריס עבדך. **מב** התקשר רים בתלם עבותו. **מג** התבטח בו כי רב כחו. **מד** התאמין בו כי ישיב זרעך. **מה** כנף רננים נעלסה. **מו** התתן לסוס גבורה. **מז** התרעישנו כארבה. **מח** המבינתך יאבר נץ. **מט** אם על פיך יגביה נשר. **נ** התלביש צוארו רעמה:
+**אדני** שפתי תפתח ופי יגיד תהלתך. וצריך אתה לדעת כי כל ספר יצירה יתפרש על ג' דרכים. אחד מהם בעולם, ב' בשנה, ג' בנפש, וסימנם והר סיני עש"ן כולו עולם שנה נפש. ידוע הוא כי לא יתהוה איזה דבר שיזדמן מאיזה דבר שיזדמן אע"פ ששניהם תחת סוג אחד כי לא יתהוה כמות מאיכות ולא איכות מכמות וק"ו שלא יתהוה מקרה מעצם ולא עצם ממקרה אע"פ ששניהם כלולים תחת הויות המציאות וכ"ש שלא יתהוה גשם מלא גשם. וזהו ששאל הקב"ה את איוב ואמרלו איפה היית ביסדי ארץ, פי' וכי השגת את הנתיב הראשון אשר בו כח להוציא דבר גשמי מכח פשיטותו הגמורה אשר לא תשתנה לזולתו. והסוד כי עילת העילות יתחייב ממנו כתר עליון שכל פשוט בתכלית הפשיטות עד שאין בינו ובין עילתו דבר אלא שזה עילה וזה עלול. וזה השכל השכיל א"ע ואת עילתו וההפרש שיש בינו ובין עילתו, הרי ג' השגות וכל אחת מאלו ההשגות ג"כ השיגו את כל אחת ואחת. כיצד **א** השכיל א"ע. **ב** השכיל את עילתו. **ג** השכיל מה שבינו ובין עילתו. **הא'** השכיל עצמו ועילתו. וההפרש שבינו לעילתו. **הב'** השכיל עצמו ועילת עילתו וההפרש שבין עצמו לעילת עילתו. **הג'** השכיל עצם עילתו ועילת עילתו וההפרש שביניהם. הרי ט' השגות ושרש העלול הכולל הרי עשר השגות, וכל אחד יש בה ראש וסוף ותוך הרי שלשים וכח עלה וכח העלול הרי ל"ב כחות לנתיבות החכמה שהיא היו"ד מופשטים מכל חומר וצורה רק מושכלים לבד. ולפיכך ראיתי לכתוב לך הל"ב נתיבות עם חמשים שערי בינה כולם סדורים זה אחר זה ואלו הן: **א** איפה היית ביסדי ארץ. **ב** מי שם ממדיה כי תדע. **ג** או מי נטה עליה קו. **ד** על מה אדניה הטבעו. **ה** או מי ירה אבן פנתה. **ו** המימיך צוית בקר. **ז** ידעתה שחר מקומו. **ח** הבאת עד נבכי ים. **ט** ובחקר תהום התהלכת. **י** הנגלו לך שערי מות. **יא** ושערי צלמות תראה. **יב** איזה הדרך ישכן אור. **יג** וחשך איזה מקומו. **יד** הבאת אל אוצרות שלג. **טו** ואוצרות ברד תראה. **טז** איזה הדרך יחלק אור. **יז** מי פלג לשטף תעלה. **יח** ודרך לחזיז קולות. **יט** היש למטר אב. **כ** או מי הוליד אגלי טל. **כא** מבטן מי יצא הקרח. **כב** וכפור שמים מי ילדו. **כג** התקשר מעדנות כימה. **כד** או מושכות כסיל תפתח. **כה** התוציא מזרות בעתו. **כו** ועיש על בניה תנחם. **כז** הידעת חקות שמים. **כח** התרים לעב קולך. **כט** התשלח ברקים וילכו. **ל** מי שת בטוחות חכמה. **לא** או מי נתן לשכוי בינה. **לב** מי יספר שחקים בחכמה. **לג** ונבלי שמים מי ישכיב. **לד** התצוד ללביא טרף. **לה** וחית כפירים תמלא. **לו** מי יכין לעורב צידו. **לז** הידעת עת לדת יעלי סלע. **לח** חולל אילות תשמור. **לט** מי שלח פרא חפשי. **מ** ומוסרות ערוד מי פתח. **מא** היאבה ריס עבדך. **מב** התקשר רים בתלם עבותו. **מג** התבטח בו כי רב כחו. **מד** התאמין בו כי ישיב זרעך. **מה** כנף רננים נעלסה. **מו** התתן לסוס גבורה. **מז** התרעישנו כארבה. **מח** המבינתך יאבר נץ. **מט** אם על פיך יגביה נשר. **נ** התלביש צוארו רעמה:
 
 
 ####### Ra'avad on Sefer Yetzirah, Introduction, The Fifty Gates of Understanding 2:1:1
@@ -45862,7 +45862,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/2:1:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/2:1:1)
 
 
-**מי שם ממדיה.**דע כי אחר שנתבאר כי בכח איפה שהיא דרישה על מקום הענין שנאמר איפה הם רועים. ולהיות הדרישה באיוב על סיבת מציאותו וסיבת מציאות כל הנמצאים מעילת העילות וכ"ע איפה היה סיבתן כי מלת איפה היא מלה מורכבת משתי מלות אי פה אי מזה תבא שפירוש שאלה מלשון אי פה ומלת פה פירושו מלשון לינו פה הלילה.
+**מי שם ממדיה.** דע כי אחר שנתבאר כי בכח איפה שהיא דרישה על מקום הענין שנאמר איפה הם רועים. ולהיות הדרישה באיוב על סיבת מציאותו וסיבת מציאות כל הנמצאים מעילת העילות וכ"ע איפה היה סיבתן כי מלת איפה היא מלה מורכבת משתי מלות אי פה אי מזה תבא שפירוש שאלה מלשון אי פה ומלת פה פירושו מלשון לינו פה הלילה.
 
 
 ####### Ra'avad on Sefer Yetzirah, Introduction, The Fifty Gates of Understanding 2:1:2
@@ -46046,7 +46046,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/2:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/2:2:1)
 
 
-**והנה**בהקפת הנפש מן הנפשות בי"ב הויות כאשר הגיע לבית ו' חלי ולבית ח' המות וכן כולם ולפעמים יהיה לה הצלה ע"ד אם יש עליו מליץ אחד מני אלף מפני פחד ה' ומהדר גאונו, ומי שנתחייב כרת יכרת מבית חיותו, או בבית מותו, וזהו סוד בני חיי ומזוני לאו בזכותא תליא מילתא אלא במזלא תליא מילתא. וכאשר נגזר עליו גזרת מות או כרת הנה האויב שהוא בעל החוב של העבירה אשר בסיבתו יתחייב מיתה הורסין הצינורות של החיים הנמשכין מן שם המפורש אל השבטים ומן השבטים אל המשפחות ומן המשפחה אל האיש ההוא וימשכהו בכח המושך והספירות ידחוהו בכח הדוחה מעליהם אל התמורות אשר למות למות ואשר לדין לדין בני חלוף שנאמר בחליו של חזקיה אני אמרתי בדמי ימי אלכה פירוש חשבתי שבכריתות ימי אלך ונכרתי מארץ החיים אל התמורות. אלכה בשערי שאול פירוש והוא תמורת החיים ר"ל אל התמורות אשר בשאול. וכאשר קבלני השם בתשובה פוקדתי ע"י עטרת ישראל יתר שנותי וחשבתי שאכרת מן י"ה של עטרת ומן י"ה של תפארת שנאמר אמרתי לא אראה י"ה י"ה בארץ (עט') החיים (תפא') מלמד שכל המתים נכרתים מי"ה י"ה אשר בארץ (עטרת) החיים (תפארת) לא אביט אדם (תפארת) עוד עם יושבי חלד (עטרת), דורי נסע ונגלה מני כאהל רועי פירוש גלגולי הויות חיותי אשר היה ראוי לנפשי ולרוחי כבר נסע וחלף ועבר גלגולי חיותי, דורי מלשון חזרה וסבוב מלשון הדורא דכנתא שפירושו סובב. ונגלה בתחלה הייתי תחת סתר עליון בהיותי בצל שדי (עט') ושם י"ה י"ה על ראשי ועתה נגלה ונתפרסם ויצא לחוץ. מני פירוש ממני, כאהל רעי הוא דומה שר המתים שנאמר כמעט שכנה דומה נפשי כי הוא רועה הנשמות עד אשר ישלם דורם וגלגולם כדאיתא בגמ' (חגיגה ה'). קפדתי כאורג חיי, דע אהובי כי בערך שמטוה השמים נארגו שנאמר נוטה שמים כיריעה, כן הויות אשר מהם נתהוה נפש כל חי היא נארגת, והסוד כי בכלות הימים נאמר ימי קלו מני ארג ברחו לא ראו טובה. וביאור זה כי השתי יורד מכ"ע והערב מחכמ"ה בינ"ה וגדול"ה וגבור"ה ונצ"ח והו"ד, ושתי עליון תפאר"ת ותחתון עטר"ת. אמנם כאשר תמו ימי חיותו, אז יכרת מהחוטין של הארג השתי והערב זש"ה קפדתי כאורג חיי, מדלה יבצעני מיום עד לילה תשלימני, פי' מהמקום הנקרא דלה (עט') והיא עטרת יחתכני, מיום עד לילה תשלימני פירוש אתה השלמתה ומלאת ימי וכבר נשלמו. וי"מ נתחייבתי לשוב לקפוד שהוא שרץ מהשרצים בעון מה שהבאתי את הנכרים אל בית ה' (לעט') שויתי עד בקר כארי כן ישבר כל עצמותי מיום עד לילה תשלימני וכל הענינים השילום והעונש והמות והחיים בפרשה ההיא. וכן יש בתמורות י"ב מיני תמורות אע"פ שהן פשוטות שאין להם תמורות כדלקמן. מ"מ יש לך להבין כי יש י"ב מיני נפשות לישמעאלים. וכן עוד משפחות בני עשו.
+**והנה** בהקפת הנפש מן הנפשות בי"ב הויות כאשר הגיע לבית ו' חלי ולבית ח' המות וכן כולם ולפעמים יהיה לה הצלה ע"ד אם יש עליו מליץ אחד מני אלף מפני פחד ה' ומהדר גאונו, ומי שנתחייב כרת יכרת מבית חיותו, או בבית מותו, וזהו סוד בני חיי ומזוני לאו בזכותא תליא מילתא אלא במזלא תליא מילתא. וכאשר נגזר עליו גזרת מות או כרת הנה האויב שהוא בעל החוב של העבירה אשר בסיבתו יתחייב מיתה הורסין הצינורות של החיים הנמשכין מן שם המפורש אל השבטים ומן השבטים אל המשפחות ומן המשפחה אל האיש ההוא וימשכהו בכח המושך והספירות ידחוהו בכח הדוחה מעליהם אל התמורות אשר למות למות ואשר לדין לדין בני חלוף שנאמר בחליו של חזקיה אני אמרתי בדמי ימי אלכה פירוש חשבתי שבכריתות ימי אלך ונכרתי מארץ החיים אל התמורות. אלכה בשערי שאול פירוש והוא תמורת החיים ר"ל אל התמורות אשר בשאול. וכאשר קבלני השם בתשובה פוקדתי ע"י עטרת ישראל יתר שנותי וחשבתי שאכרת מן י"ה של עטרת ומן י"ה של תפארת שנאמר אמרתי לא אראה י"ה י"ה בארץ (עט') החיים (תפא') מלמד שכל המתים נכרתים מי"ה י"ה אשר בארץ (עטרת) החיים (תפארת) לא אביט אדם (תפארת) עוד עם יושבי חלד (עטרת), דורי נסע ונגלה מני כאהל רועי פירוש גלגולי הויות חיותי אשר היה ראוי לנפשי ולרוחי כבר נסע וחלף ועבר גלגולי חיותי, דורי מלשון חזרה וסבוב מלשון הדורא דכנתא שפירושו סובב. ונגלה בתחלה הייתי תחת סתר עליון בהיותי בצל שדי (עט') ושם י"ה י"ה על ראשי ועתה נגלה ונתפרסם ויצא לחוץ. מני פירוש ממני, כאהל רעי הוא דומה שר המתים שנאמר כמעט שכנה דומה נפשי כי הוא רועה הנשמות עד אשר ישלם דורם וגלגולם כדאיתא בגמ' (חגיגה ה'). קפדתי כאורג חיי, דע אהובי כי בערך שמטוה השמים נארגו שנאמר נוטה שמים כיריעה, כן הויות אשר מהם נתהוה נפש כל חי היא נארגת, והסוד כי בכלות הימים נאמר ימי קלו מני ארג ברחו לא ראו טובה. וביאור זה כי השתי יורד מכ"ע והערב מחכמ"ה בינ"ה וגדול"ה וגבור"ה ונצ"ח והו"ד, ושתי עליון תפאר"ת ותחתון עטר"ת. אמנם כאשר תמו ימי חיותו, אז יכרת מהחוטין של הארג השתי והערב זש"ה קפדתי כאורג חיי, מדלה יבצעני מיום עד לילה תשלימני, פי' מהמקום הנקרא דלה (עט') והיא עטרת יחתכני, מיום עד לילה תשלימני פירוש אתה השלמתה ומלאת ימי וכבר נשלמו. וי"מ נתחייבתי לשוב לקפוד שהוא שרץ מהשרצים בעון מה שהבאתי את הנכרים אל בית ה' (לעט') שויתי עד בקר כארי כן ישבר כל עצמותי מיום עד לילה תשלימני וכל הענינים השילום והעונש והמות והחיים בפרשה ההיא. וכן יש בתמורות י"ב מיני תמורות אע"פ שהן פשוטות שאין להם תמורות כדלקמן. מ"מ יש לך להבין כי יש י"ב מיני נפשות לישמעאלים. וכן עוד משפחות בני עשו.
 
 
 ####### Ra'avad on Sefer Yetzirah, Introduction, The Fifty Gates of Understanding 2:2:2
@@ -46086,7 +46086,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/2:3:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Fifty%20Gates%20of%20Understanding/r/2:3:1)
 
 
-**ואחרי**שבא סוד הגיהנם לידינו צריך אני לבאר בו מעט על דרך שאלה ותשובה. שאלה, מה הוא הפסד החיות וחול המות, אם תאמר שהמות הוא שכל יסודות שהורכב הנמצא מהם כל אחד ישוב ליסודו עד שישוב האש לאש והאויר לאויר והמים למים והעפר לעפר, א"כ גם בנפש צריך אתה לומר שהפסדה שתשוב ליסודה. כלפי איפה נוטה דבר זה, אדרבה אין לה תענוג ועונג לנפש יותר מזה אלא בעת שתשוב אל האלהים אשר נתנה. ולכן יש לך לדעת כי ההולכים לפרש התורה ע"ד טבע ואומרים כי השכל נדבק בשם אין זה רק היתול וגנבה שגונבים דעת בני הדת. אבל על דרך האמת כי צער החולי נדבק בדמיונו, אשר הנפש בחול עליו חום החולי מנערו. וחום החולי חוזר להיות חמר לחום האש היסודי אשר בצאת הנפש מגוף החולה תגיע ליסוד האש בכח הדמיון אשר הגיע לה מצער החולי וחומו.
+**ואחרי** שבא סוד הגיהנם לידינו צריך אני לבאר בו מעט על דרך שאלה ותשובה. שאלה, מה הוא הפסד החיות וחול המות, אם תאמר שהמות הוא שכל יסודות שהורכב הנמצא מהם כל אחד ישוב ליסודו עד שישוב האש לאש והאויר לאויר והמים למים והעפר לעפר, א"כ גם בנפש צריך אתה לומר שהפסדה שתשוב ליסודה. כלפי איפה נוטה דבר זה, אדרבה אין לה תענוג ועונג לנפש יותר מזה אלא בעת שתשוב אל האלהים אשר נתנה. ולכן יש לך לדעת כי ההולכים לפרש התורה ע"ד טבע ואומרים כי השכל נדבק בשם אין זה רק היתול וגנבה שגונבים דעת בני הדת. אבל על דרך האמת כי צער החולי נדבק בדמיונו, אשר הנפש בחול עליו חום החולי מנערו. וחום החולי חוזר להיות חמר לחום האש היסודי אשר בצאת הנפש מגוף החולה תגיע ליסוד האש בכח הדמיון אשר הגיע לה מצער החולי וחומו.
 
 
 ####### Ra'avad on Sefer Yetzirah, Introduction, The Fifty Gates of Understanding 2:3:2
@@ -46348,7 +46348,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_Introduction/r/2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_Introduction/r/2)
 
 
-**מפי**חכמים הקדמונים אשר היו מתנהגים על דרך הקבלה האמתית כמו שמצינו ל"ב נתיבות פליאות חכמה שקבלו חכמי המשנה מתוך עיקרי תורתם במשפטיהם במחלוקותם שהאבות רבותיהם היו מלאכים ידועים שלוחים מלפני המלך הקדוש יתעלה שמו כדי ללמדם ולחנכם בנתיבות החכמה הקדומה. וזהו מה שאמרו בעלי הקבלה ז"ל רבו של אדם הראשון **רזיאל** (תפארת). רבו של שם **יופיאל**. רבו של אברהם **צדקיאל**. רבו של יצחק **רפאל**. רבו של יעקב **פליאל**. רבו של יוסף **גבריאל** (יסוד). רבו של משה רבינו **מטטרון** (מלכות). רבו של אליהו **מלתיאל** (מלכות). כל אחד ואחד מאלו המלאכים היה מוסר קבלה לתלמידו בספר או בעל פה כדי להחכימו ולהעמידו על כל העתידות. וכשהוסיפו בעלי הקבלה לחקור בעצם המציאות אמרו כשעלה בדעתו בחפץ המבוקש האציל בכח שמו מעצם זה החפץ ל"ב נתיבות פליאות חכמה. וקדמונים ובעלי מחקר קראום ארחות תושיה והחכמים הקדמונים אנשי לבב הישרים והענוים אשר היו מתנהגים בהם על דרך הקבלה מתוך עיקרי תורתם במשפטיהם במחלוקותם הורונו שהאבות היו דורכים דרכים רבים כדי לעמוד על אלה הנתיבות שהן פליאות החכמה אשר מסרם **צדקיאל** (גדולה) לאברהם אבינו במסורת הברית. ואלו הן בתיקונם:
+**מפי** חכמים הקדמונים אשר היו מתנהגים על דרך הקבלה האמתית כמו שמצינו ל"ב נתיבות פליאות חכמה שקבלו חכמי המשנה מתוך עיקרי תורתם במשפטיהם במחלוקותם שהאבות רבותיהם היו מלאכים ידועים שלוחים מלפני המלך הקדוש יתעלה שמו כדי ללמדם ולחנכם בנתיבות החכמה הקדומה. וזהו מה שאמרו בעלי הקבלה ז"ל רבו של אדם הראשון **רזיאל** (תפארת). רבו של שם **יופיאל**. רבו של אברהם **צדקיאל**. רבו של יצחק **רפאל**. רבו של יעקב **פליאל**. רבו של יוסף **גבריאל** (יסוד). רבו של משה רבינו **מטטרון** (מלכות). רבו של אליהו **מלתיאל** (מלכות). כל אחד ואחד מאלו המלאכים היה מוסר קבלה לתלמידו בספר או בעל פה כדי להחכימו ולהעמידו על כל העתידות. וכשהוסיפו בעלי הקבלה לחקור בעצם המציאות אמרו כשעלה בדעתו בחפץ המבוקש האציל בכח שמו מעצם זה החפץ ל"ב נתיבות פליאות חכמה. וקדמונים ובעלי מחקר קראום ארחות תושיה והחכמים הקדמונים אנשי לבב הישרים והענוים אשר היו מתנהגים בהם על דרך הקבלה מתוך עיקרי תורתם במשפטיהם במחלוקותם הורונו שהאבות היו דורכים דרכים רבים כדי לעמוד על אלה הנתיבות שהן פליאות החכמה אשר מסרם **צדקיאל** (גדולה) לאברהם אבינו במסורת הברית. ואלו הן בתיקונם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 1
@@ -46356,7 +46356,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/1)
 
 
-**הנתיב הא'**נקרא שכל מופלא (כ"ע), והוא אור מושכל קדמון והוא כבוד ראשון אשר אין כל בריה יכולה לעמוד על מציאותו:
+**הנתיב הא'** נקרא שכל מופלא (כ"ע), והוא אור מושכל קדמון והוא כבוד ראשון אשר אין כל בריה יכולה לעמוד על מציאותו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 2
@@ -46364,7 +46364,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/2)
 
 
-**הנתיב הב'**הוא שכל מזהיר. והוא כתר הבריאה וזוהר האחדות השוה המתנשא לכל לראש והוא נקרא בפי בעלי הקבלה כבוד שני:
+**הנתיב הב'** הוא שכל מזהיר. והוא כתר הבריאה וזוהר האחדות השוה המתנשא לכל לראש והוא נקרא בפי בעלי הקבלה כבוד שני:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 3
@@ -46372,7 +46372,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/3)
 
 
-**הנתיב הג'**נקרא שכל מקודש. והוא יסוד ההכמה הקדומה הנקרא אמונה אומן ושרשיה אמן והוא אב האמונה שמכחו האמונה נאצלת:
+**הנתיב הג'** נקרא שכל מקודש. והוא יסוד ההכמה הקדומה הנקרא אמונה אומן ושרשיה אמן והוא אב האמונה שמכחו האמונה נאצלת:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 4
@@ -46380,7 +46380,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/4)
 
 
-**הנתיב הד'**נקרא שכל קבוע, ונקרא כן שממנו מתאצלים כל הכחות הרוחניות בדקות האצילות שמתאצלות אלו מאלו בכח המאציל הקדמון (כ"ע) ית':
+**הנתיב הד'** נקרא שכל קבוע, ונקרא כן שממנו מתאצלים כל הכחות הרוחניות בדקות האצילות שמתאצלות אלו מאלו בכח המאציל הקדמון (כ"ע) ית':
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 5
@@ -46388,7 +46388,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/5)
 
 
-**הנתיב הה'**נקרא שכל נשרש. ונקרא כן מפני שהוא עצם האחדות השוה והוא המיוחד בעצם הבינה הנאצלת מגדר החכמה הקדומה:
+**הנתיב הה'** נקרא שכל נשרש. ונקרא כן מפני שהוא עצם האחדות השוה והוא המיוחד בעצם הבינה הנאצלת מגדר החכמה הקדומה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 6
@@ -46396,7 +46396,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/6)
 
 
-**הנתיב הו'**נקרא שכל שפע נבדל. ונקרא כן מפני שבו מתרבה שפע האצילות והוא משפיע השפע ההוא על כל הברכות המתאחדות בעצמו:
+**הנתיב הו'** נקרא שכל שפע נבדל. ונקרא כן מפני שבו מתרבה שפע האצילות והוא משפיע השפע ההוא על כל הברכות המתאחדות בעצמו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 7
@@ -46404,7 +46404,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/7)
 
 
-**הנתיב הז'**נקרא שכל נסתר. ונקרא כן מפני שהוא זוהר מזהיר לכל הכחות השכליים הנראים בעין השכל וברעיון האמונות:
+**הנתיב הז'** נקרא שכל נסתר. ונקרא כן מפני שהוא זוהר מזהיר לכל הכחות השכליים הנראים בעין השכל וברעיון האמונות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 8
@@ -46412,7 +46412,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/8)
 
 
-**הנתיב הח'**נקרא שכל שלם. ונקרא כן מפני שהוא תכונת הקדמות אשר אין לו שרש להתיישב בו כי אם בהדרי הגדולה הנאצלים מעצם קיומו:
+**הנתיב הח'** נקרא שכל שלם. ונקרא כן מפני שהוא תכונת הקדמות אשר אין לו שרש להתיישב בו כי אם בהדרי הגדולה הנאצלים מעצם קיומו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 9
@@ -46420,7 +46420,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/9)
 
 
-**הנתיב הט'**נקרא שכל טהור. ונקרא כן מפני שהיא מטהר את הספירות ומבחין ומבהיק גזירת תבניתם ותוכן אחדותם שהן מיוחדות מבלי קצוץ ופירוד:
+**הנתיב הט'** נקרא שכל טהור. ונקרא כן מפני שהיא מטהר את הספירות ומבחין ומבהיק גזירת תבניתם ותוכן אחדותם שהן מיוחדות מבלי קצוץ ופירוד:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 10
@@ -46428,7 +46428,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/10](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/10)
 
 
-**הנתיב הי'**נקרא שכל מתנוצץ. ונקרא כן מפני שהוא מתעלה ויושב על כסא הבינה ומאיר בזוהר המאורות כולם ומשפיע שפע רבוי לשר הפנים:
+**הנתיב הי'** נקרא שכל מתנוצץ. ונקרא כן מפני שהוא מתעלה ויושב על כסא הבינה ומאיר בזוהר המאורות כולם ומשפיע שפע רבוי לשר הפנים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 11
@@ -46436,7 +46436,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/11](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/11)
 
 
-**הנתיב י"א**נקרא שכל מצוחצח. ונקרא כן מפני שהוא עצם הפרגוד המסודר בסדר המערכה והוא יחס הנתיב לעמוד בפני עילת העילות:
+**הנתיב י"א** נקרא שכל מצוחצח. ונקרא כן מפני שהוא עצם הפרגוד המסודר בסדר המערכה והוא יחס הנתיב לעמוד בפני עילת העילות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 12
@@ -46444,7 +46444,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/12)
 
 
-**הנתיב י"ב**נקרא שכל בהיר. ונקרא כן מפני שהוא עצם האופן הגדולה הנקרא חזחזית פירוש מקום מוצא חזיון החוזים במראה:
+**הנתיב י"ב** נקרא שכל בהיר. ונקרא כן מפני שהוא עצם האופן הגדולה הנקרא חזחזית פירוש מקום מוצא חזיון החוזים במראה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 13
@@ -46452,7 +46452,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/13](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/13)
 
 
-**הנתיב י"ג**נקרא שכל מנהיג האחדות. ונקרא כן מפני שהוא עצם הכבוד והוא תשלום אמתת הרוחניים האחדים:
+**הנתיב י"ג** נקרא שכל מנהיג האחדות. ונקרא כן מפני שהוא עצם הכבוד והוא תשלום אמתת הרוחניים האחדים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 14
@@ -46460,7 +46460,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/14](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/14)
 
 
-**הנתיב י"ד**נקרא שכל מאיר. ונקרא כן מפני שהוא עצם החשמל והמורה על רזי יסודות הקדש ותכונתם:
+**הנתיב י"ד** נקרא שכל מאיר. ונקרא כן מפני שהוא עצם החשמל והמורה על רזי יסודות הקדש ותכונתם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 15
@@ -46468,7 +46468,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/15](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/15)
 
 
-**הנתיב ט"ו**נקרא שכל מעמיד. ונקרא כן מפני שהוא מעמיד עצם הבריאה בערפלי טוהר ובעלי העיון אמרו כי הוא הערפל וזהו וערפל חתולתו:
+**הנתיב ט"ו** נקרא שכל מעמיד. ונקרא כן מפני שהוא מעמיד עצם הבריאה בערפלי טוהר ובעלי העיון אמרו כי הוא הערפל וזהו וערפל חתולתו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 16
@@ -46476,7 +46476,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/16](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/16)
 
 
-**הנתיב ט"ז**נקרא שכל נצחי. ונקרא כן מפני שהוא עדון הכבוד שאין כבוד למטה הימנו כמו שהוא והוא הנקרא גן עדן המוכן לחסידים:
+**הנתיב ט"ז** נקרא שכל נצחי. ונקרא כן מפני שהוא עדון הכבוד שאין כבוד למטה הימנו כמו שהוא והוא הנקרא גן עדן המוכן לחסידים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 17
@@ -46484,7 +46484,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/17](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/17)
 
 
-**הנתיב י"ז**נקרא שכל ההרגש. והוא מוכן לחסידי האמונה להתלבשם בו ברוח קדושה והוא הנקרא יסוד התפארת במעמד העליונים:
+**הנתיב י"ז** נקרא שכל ההרגש. והוא מוכן לחסידי האמונה להתלבשם בו ברוח קדושה והוא הנקרא יסוד התפארת במעמד העליונים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 18
@@ -46492,7 +46492,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/18](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/18)
 
 
-**הנתיב י"ח**נקרא שכל בית השפע, ומתוך חקירותו מושכים רז וחידה המתלוננים בצלו והדבקים בחקירת ממשותו מעילת העילות:
+**הנתיב י"ח** נקרא שכל בית השפע, ומתוך חקירותו מושכים רז וחידה המתלוננים בצלו והדבקים בחקירת ממשותו מעילת העילות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 19
@@ -46500,7 +46500,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/19](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/19)
 
 
-**הנתיב י"ט**נקרא שכל סוד הפעולות הרוחניות כלם. ונקרא כן מפני השפע המתפשט בו מן הברכה העליונה והכבוד המעולה:
+**הנתיב י"ט** נקרא שכל סוד הפעולות הרוחניות כלם. ונקרא כן מפני השפע המתפשט בו מן הברכה העליונה והכבוד המעולה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 20
@@ -46508,7 +46508,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/20](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/20)
 
 
-**הנתיב כ'**נקרא שכל הרצון. ונקרא כן מפני שהוא תכונת כל היצורים כלם ובזה השכל יודע כל מציאות החכמה הקדומה:
+**הנתיב כ'** נקרא שכל הרצון. ונקרא כן מפני שהוא תכונת כל היצורים כלם ובזה השכל יודע כל מציאות החכמה הקדומה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 21
@@ -46516,7 +46516,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/21](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/21)
 
 
-**הנתיב כ"א**נקרא שכל החפץ המבוקש. ונקרא כן מפני שהוא מקבל שפע האלהות כדי להשפיע מברכתו לכל הנמצאים כלם:
+**הנתיב כ"א** נקרא שכל החפץ המבוקש. ונקרא כן מפני שהוא מקבל שפע האלהות כדי להשפיע מברכתו לכל הנמצאים כלם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 22
@@ -46524,7 +46524,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/22](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/22)
 
 
-**הנתיב כ"ב**נקרא שכל נאמן. ונקרא כן מפני שבו מתרבים כחות הרוחניים כדי להיותם קרובים לכל המתלוננים בצלם:
+**הנתיב כ"ב** נקרא שכל נאמן. ונקרא כן מפני שבו מתרבים כחות הרוחניים כדי להיותם קרובים לכל המתלוננים בצלם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 23
@@ -46532,7 +46532,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/23](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/23)
 
 
-**הנתיב כ"ג**נקרא שכל קיים. ונקרא כן מפני שהוא כח קיום לכל הספירות:
+**הנתיב כ"ג** נקרא שכל קיים. ונקרא כן מפני שהוא כח קיום לכל הספירות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 24
@@ -46540,7 +46540,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/24](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/24)
 
 
-**הנתיב כ"ד**נקרא שכל דמיוני. ונקרא כן מפני שהוא נותן דמות לכל הדמיונים אשר נבראו בדמיונם ראויים לצביונם:
+**הנתיב כ"ד** נקרא שכל דמיוני. ונקרא כן מפני שהוא נותן דמות לכל הדמיונים אשר נבראו בדמיונם ראויים לצביונם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 25
@@ -46548,7 +46548,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/25](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/25)
 
 
-**הנתיב כ"ה**נקרא שכל נסיוני. ונקרא כן מפני שהוא הנסיון הקדמון אשר בו מנסה הבורא ית' לכל החסידים:
+**הנתיב כ"ה** נקרא שכל נסיוני. ונקרא כן מפני שהוא הנסיון הקדמון אשר בו מנסה הבורא ית' לכל החסידים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 26
@@ -46556,7 +46556,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/26](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/26)
 
 
-**הנתיב כ"ו**נקרא שכל מחודש. ונקרא כן מפני שבו מחדש הקב"ה לכל החדשים שהם מתחדשים בבריאת עולם:
+**הנתיב כ"ו** נקרא שכל מחודש. ונקרא כן מפני שבו מחדש הקב"ה לכל החדשים שהם מתחדשים בבריאת עולם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 27
@@ -46564,7 +46564,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/27](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/27)
 
 
-**הנתיב כ"ז**נקרא שכל מורגש. ונקרא כן מפני שממנו נברא שכל כל נברא מתחת גלגל העליון והרגשותם:
+**הנתיב כ"ז** נקרא שכל מורגש. ונקרא כן מפני שממנו נברא שכל כל נברא מתחת גלגל העליון והרגשותם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 28
@@ -46572,7 +46572,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/28](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/28)
 
 
-**הנתיב כ"ח**נקרא שכל מוטבע. ונקרא כן מפני שבו נשלם טבע כל נמצא מתחת גלגל החמה בשלימות:
+**הנתיב כ"ח** נקרא שכל מוטבע. ונקרא כן מפני שבו נשלם טבע כל נמצא מתחת גלגל החמה בשלימות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 29
@@ -46580,7 +46580,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/29](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/29)
 
 
-**הנתיב כ"ט**נקרא שכל מוגשם. ונקרא כן מפני שהוא מתאר כל גשם אשר יתגשם תחת תכונת כל הגלגלים בגידולם:
+**הנתיב כ"ט** נקרא שכל מוגשם. ונקרא כן מפני שהוא מתאר כל גשם אשר יתגשם תחת תכונת כל הגלגלים בגידולם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 30
@@ -46588,7 +46588,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/30](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/30)
 
 
-**הנתיב הל'**נקרא שכל כללי. ונקרא כן מפני שבו כוללים הוברי שמים במשפטיהם הכוכבים והמזלות עיונם תשלומי ידיעתם באופני גלגולם:
+**הנתיב הל'** נקרא שכל כללי. ונקרא כן מפני שבו כוללים הוברי שמים במשפטיהם הכוכבים והמזלות עיונם תשלומי ידיעתם באופני גלגולם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 31
@@ -46596,7 +46596,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/31](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/31)
 
 
-**הנתיב ל"א**נקרא שכל תמידי. ולמה נקרא כן מפני שהוא מנהיג מהלך השמש והלבנה דרך תכונתם כל אחד ואחד בגלגל הראוי לו:
+**הנתיב ל"א** נקרא שכל תמידי. ולמה נקרא כן מפני שהוא מנהיג מהלך השמש והלבנה דרך תכונתם כל אחד ואחד בגלגל הראוי לו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom 32
@@ -46604,7 +46604,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/32](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom/r/32)
 
 
-**הנתיב ל"ב**נקרא שכל נעבד. ונקרא כן מפני שהוא מתוקן לכל המשתמשים בעבודת שבעה כוכבי לכת לחבלם:
+**הנתיב ל"ב** נקרא שכל נעבד. ונקרא כן מפני שהוא מתוקן לכל המשתמשים בעבודת שבעה כוכבי לכת לחבלם:
 (זהו פירוש ל"ב נתיבות כולן כסדרן)
 
 
@@ -46617,9 +46617,9 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 
 
 אחרי שסדרתי לך שמותם של הל"ב נתיבות ראיתי לבאר לך מעט מזעיר ממה שקבלנו בביאורם בעז"ה היא יתן לי כח החכמה והבינה ללכת בדרך ה' ובל אשגה בנתיבותיו:
-**דע**כי דרך **א'**, וארח **ב'**, ושביל **ג'**, ונתיב **ד'**, ומסלול **ה'**, ומעגל **ו'**, ומשעול **ז'**, כולם שמות מונחים לנתיבות עולם ולפי שכל חקיקות הנתיבות נחקקו ככדור אטום בדמות יו"ד אטומה אשר היא גולם לכל האותיות ובה יצויירו כל האותיות וכל נתיבותיהם והיא בכל האותיות וראשיתם ואחריתם ונעלמת מכל והיא בכל בסוד מלא כל הארץ כבודו, ואיה מקום כבודו, ואת השמים ואת הארץ אני מלא. ולפי שחקיקות מורות לנו הנתיבות לחקרם על תכלית החקירה מה שאפשר לחקור ממנו, ולפיכך ראיתי לבאר לך מעט מזער מה שקבלתי בפירוש אלו הנתיבות הנזכרות: 
+**דע** כי דרך **א'**, וארח **ב'**, ושביל **ג'**, ונתיב **ד'**, ומסלול **ה'**, ומעגל **ו'**, ומשעול **ז'**, כולם שמות מונחים לנתיבות עולם ולפי שכל חקיקות הנתיבות נחקקו ככדור אטום בדמות יו"ד אטומה אשר היא גולם לכל האותיות ובה יצויירו כל האותיות וכל נתיבותיהם והיא בכל האותיות וראשיתם ואחריתם ונעלמת מכל והיא בכל בסוד מלא כל הארץ כבודו, ואיה מקום כבודו, ואת השמים ואת הארץ אני מלא. ולפי שחקיקות מורות לנו הנתיבות לחקרם על תכלית החקירה מה שאפשר לחקור ממנו, ולפיכך ראיתי לבאר לך מעט מזער מה שקבלתי בפירוש אלו הנתיבות הנזכרות: 
 
-**הנתיב הא'**נקרא שכל מופלא. פירוש מלשון כי יפלא ממך דבר, שתרגם ארי יתכסי, כאילו אמר שכל נעלם מכוסה ונסתר מכל מה שזולתו. וכשם שעילת העילות אינו מושג לכל מה שזולתו כן השכל המופלא נעלם מהשיגו זולתו. והסוד בזה כי ידוע הוא שצורת אל"ף היא צורת כל האותיות וכל הנתיבות הם בו אמנם בדרך כלל ולכן פלא אותיות אל"ף ולכן נקרא הנתיב הראשון פלא שנאמר ויקרא שמו פלא יועץ אל גבור, והנתיב הזה נקרא מושכל בעילת העילות כי אינו יוצא ממעלתו ומחיובו והוא נקרא קדמון כי הוא קדום בכל המעלות לכל הנמצאות ואין כל בריה יכולה לעמוד על מציאותו כמו שאינן יכולין לעמוד על עיקר מציאות עילת העילות, ר"ל מהותו:
+**הנתיב הא'** נקרא שכל מופלא. פירוש מלשון כי יפלא ממך דבר, שתרגם ארי יתכסי, כאילו אמר שכל נעלם מכוסה ונסתר מכל מה שזולתו. וכשם שעילת העילות אינו מושג לכל מה שזולתו כן השכל המופלא נעלם מהשיגו זולתו. והסוד בזה כי ידוע הוא שצורת אל"ף היא צורת כל האותיות וכל הנתיבות הם בו אמנם בדרך כלל ולכן פלא אותיות אל"ף ולכן נקרא הנתיב הראשון פלא שנאמר ויקרא שמו פלא יועץ אל גבור, והנתיב הזה נקרא מושכל בעילת העילות כי אינו יוצא ממעלתו ומחיובו והוא נקרא קדמון כי הוא קדום בכל המעלות לכל הנמצאות ואין כל בריה יכולה לעמוד על מציאותו כמו שאינן יכולין לעמוד על עיקר מציאות עילת העילות, ר"ל מהותו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 2
@@ -46627,7 +46627,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/2)
 
 
-**הנתיב הב'**נקרא שכל מזהיר והוא כתר הבריאה וזוהר האחדות השוה וכו'. דע כי האין (כ"ע) לא יתכן עליו מנין לא מנין אחדות ולא מנין ריבוי, כי איך יאמר אחד על מה שאינו מושג מציאותו, וכל שכן שלא יאמר אחדות וריבוי בעילת העילות כי האחדות הוא מנין איננו עצם המנויין אך הוא מקרה מן המקרים והוא בכלל הכמות הנפרד והכמות הנדבק אשר יוחס לקו ולשטח ולגוף ולמקום ולזמן. ואין הנתיב הנקרא פלא ר"ל אי"ן בעל כמות עד שיוחס לו כמות כי אין האי"ן מקבל הכמות כל שכן עילת העילות. ואילו השכל המזהיר, פירוש כי עיני כל הנמצאים נחשכו מלהסתכל בשכל המופלא. ואילו בשכל השני יש שם קצת השגה יותר ממה שיש בשכל מופלא ולכן נקרא שכל מזהיר. ונקרא עוד כתר הבריאה לפי שכבר נתבאר שלא יתהוה איזה דבר שיזדמן מאיזה דבר שיזדמן עד שלא יתהוה כמות מאיכות וכיוצא באלו וקל וחומר שלא יתהוה מקרה מעצם, וק"ו שלא יתהוה דבר מלא דבר, ר"ל מאין כמו שקבלת מפה אל פה, ולפי שיש כאן דבר להתלות הנבראים נקרא כתר הבריאה, ונקרא אחדות השוה כי הוא המקבל אחדות באמת ובו ישתוו כל הנמצאים שנאמר וחנותי את אשר אחון אע"פ שאינו ראוי, ונקרא כבוד שני כי הוא אחר הפלא והאין. וזה הנתיב נקרא מדת ההשואה:
+**הנתיב הב'** נקרא שכל מזהיר והוא כתר הבריאה וזוהר האחדות השוה וכו'. דע כי האין (כ"ע) לא יתכן עליו מנין לא מנין אחדות ולא מנין ריבוי, כי איך יאמר אחד על מה שאינו מושג מציאותו, וכל שכן שלא יאמר אחדות וריבוי בעילת העילות כי האחדות הוא מנין איננו עצם המנויין אך הוא מקרה מן המקרים והוא בכלל הכמות הנפרד והכמות הנדבק אשר יוחס לקו ולשטח ולגוף ולמקום ולזמן. ואין הנתיב הנקרא פלא ר"ל אי"ן בעל כמות עד שיוחס לו כמות כי אין האי"ן מקבל הכמות כל שכן עילת העילות. ואילו השכל המזהיר, פירוש כי עיני כל הנמצאים נחשכו מלהסתכל בשכל המופלא. ואילו בשכל השני יש שם קצת השגה יותר ממה שיש בשכל מופלא ולכן נקרא שכל מזהיר. ונקרא עוד כתר הבריאה לפי שכבר נתבאר שלא יתהוה איזה דבר שיזדמן מאיזה דבר שיזדמן עד שלא יתהוה כמות מאיכות וכיוצא באלו וקל וחומר שלא יתהוה מקרה מעצם, וק"ו שלא יתהוה דבר מלא דבר, ר"ל מאין כמו שקבלת מפה אל פה, ולפי שיש כאן דבר להתלות הנבראים נקרא כתר הבריאה, ונקרא אחדות השוה כי הוא המקבל אחדות באמת ובו ישתוו כל הנמצאים שנאמר וחנותי את אשר אחון אע"פ שאינו ראוי, ונקרא כבוד שני כי הוא אחר הפלא והאין. וזה הנתיב נקרא מדת ההשואה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 3
@@ -46635,7 +46635,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/3)
 
 
-**הנתיב הג'**נקרא שכל מקודש. והוא קדוש בכל מיני קדושות ומזומן ומוכן לקבל צורת הבינה כדרך שהחמר מזומן לקבל הצורה והוא יסוד ושרש החכמה כי ממנו תוצאות החכמה לכל הספירות כי הוא החכמה הקדומה שנאמר והחכמה מאי"ן תמצא. והחכמה הזאת נקראת אמונה אומן שנאמר ויהי ידיו אמונה והם ידיו של משה (תפארת) לכוין בעשר אצבעות ידיו להוריד כח מאי"ן אל האמונה (עטרת) להתחכם ולהשפיל סמא"ל שרו של עשו ר"ל עמלק, וזה הנתיב היה באמונה עם הנתיב של הפלא, ולפיכך אמרו בב"ר אמון מכוסה אמון מוצנע, ועיין שם אמון נסתר אמון פדגוג, וזה הנתיב נקרא אומן כאשר ישא האומן את היונק (עטרת) ועיין בב"ר. וזה הנתיב נקרא אומן כי היא כלי אומנותו של הקב"ה, ר"ל בינה שנאמר ה' בחכמה יסד ארץ (עטרת) כונן שמים (תפארת) בתבונה (בינה) ואומר בראשית (חכמה) ברא אלהים (בינה) וזה הנתיב נקרא אב האמונה (עטרת) כי ממנו האמונה נאצלת. והבן זה:
+**הנתיב הג'** נקרא שכל מקודש. והוא קדוש בכל מיני קדושות ומזומן ומוכן לקבל צורת הבינה כדרך שהחמר מזומן לקבל הצורה והוא יסוד ושרש החכמה כי ממנו תוצאות החכמה לכל הספירות כי הוא החכמה הקדומה שנאמר והחכמה מאי"ן תמצא. והחכמה הזאת נקראת אמונה אומן שנאמר ויהי ידיו אמונה והם ידיו של משה (תפארת) לכוין בעשר אצבעות ידיו להוריד כח מאי"ן אל האמונה (עטרת) להתחכם ולהשפיל סמא"ל שרו של עשו ר"ל עמלק, וזה הנתיב היה באמונה עם הנתיב של הפלא, ולפיכך אמרו בב"ר אמון מכוסה אמון מוצנע, ועיין שם אמון נסתר אמון פדגוג, וזה הנתיב נקרא אומן כאשר ישא האומן את היונק (עטרת) ועיין בב"ר. וזה הנתיב נקרא אומן כי היא כלי אומנותו של הקב"ה, ר"ל בינה שנאמר ה' בחכמה יסד ארץ (עטרת) כונן שמים (תפארת) בתבונה (בינה) ואומר בראשית (חכמה) ברא אלהים (בינה) וזה הנתיב נקרא אב האמונה (עטרת) כי ממנו האמונה נאצלת. והבן זה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 4
@@ -46643,7 +46643,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/4)
 
 
-**הנתיב הד'**נקרא שכל קבוע ונקרא כן לפי שממנו מתאצלים כל הכחות כי כל הכחות בו הן קבועים וכמסמרות נטועים ולפיכך נתאצלו ממנו כל הכחות הרוחניים בדקות האצילות כדרך שצורת הבנין בבנאי בדקות ציורו ולפיכך כל צורות הבנין אשר בבנין כולן מתאצלות מכחות הציורים אשר בבנאי כל מין ממינו ולא מזולתו. והמשל בזה כי צורת בנין החלון אשר בציור הבנאי הוא סבה לחלון הנמצא בפועל, אמנם אין חלון אשר בציור הבנאי סיבה לעוף המצוייר בכותל הבית אין ציור החלון בציור העוף, ולכך אמרו שמתאצלות אלו מאלו פי' המין ממינו בציור, ציו"ר בגימטריא שא"ה כי כשם שהעדר הוא העדר לצורה שעברה כן העדר הוא סבה להויה. והנה הנתיב הזה בכח קדמון שהוא הנתיב הראשון הוא מאציל כל מיני האצילות:
+**הנתיב הד'** נקרא שכל קבוע ונקרא כן לפי שממנו מתאצלים כל הכחות כי כל הכחות בו הן קבועים וכמסמרות נטועים ולפיכך נתאצלו ממנו כל הכחות הרוחניים בדקות האצילות כדרך שצורת הבנין בבנאי בדקות ציורו ולפיכך כל צורות הבנין אשר בבנין כולן מתאצלות מכחות הציורים אשר בבנאי כל מין ממינו ולא מזולתו. והמשל בזה כי צורת בנין החלון אשר בציור הבנאי הוא סבה לחלון הנמצא בפועל, אמנם אין חלון אשר בציור הבנאי סיבה לעוף המצוייר בכותל הבית אין ציור החלון בציור העוף, ולכך אמרו שמתאצלות אלו מאלו פי' המין ממינו בציור, ציו"ר בגימטריא שא"ה כי כשם שהעדר הוא העדר לצורה שעברה כן העדר הוא סבה להויה. והנה הנתיב הזה בכח קדמון שהוא הנתיב הראשון הוא מאציל כל מיני האצילות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 5
@@ -46651,7 +46651,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/5)
 
 
-**הנתיב הה'**נקרא שכל נשרש ונקרא כן מפני שהוא עצם אחדות השוה. כי בו ישתוו כל הנאצלים ממנו ולמטה. ויש הפרש בין זה הנתיב ובין הנתיב הב' אשר הוא זוהר האחדו"ת השו"ה כי הוא התפתחות נשיאות הנמצאים באחדות השוה עד שאין הפרש לו בין לשמאל בין לימין כי הוא חונן ומיטיב אפי' לרשעים כמו שפירשנו לעיל אבל הנתיב הה' דברים המתפשטים ממנו לימין ולשמאל ולפנים ולאחור ולדין ולרחמים כולן נשרשו משרש אחד פשוט ושוה בנתיב הב'. והמשל בזה לשמש שמתכת השעוה ומקפאת ומקרשת הטיט בכח אחדות פשוטה שבו לא שנבין מכאן כי בשמש כחות שונים כח מיבש וכח מתיך או שיהיה בשמש איכות ההתכה או היובש חלילה וחס, אבל השמש למעלה מן היסודות וכל שכן שהיא למעלה מן האיכות ליסודות, אמנם בכח אחד שבשמש מיבש ואותו הכח בהיותו בשמש הוא כח פשוט בלי כח יסוד ובלי שום איכות ושום שינוי, כך יש להבין בנתיב הה' שבו אחדות שוה אשר ממנה יתפשטו בני חלוף ותמורה ושינוי. ויש לך לקחת דמיון ההבדל בין הנתיב הה' לנתיב הב' כי הנתיב הב' דומה לנפש והנתיב הה' לזריחה בפי' אחדות השוה:
+**הנתיב הה'** נקרא שכל נשרש ונקרא כן מפני שהוא עצם אחדות השוה. כי בו ישתוו כל הנאצלים ממנו ולמטה. ויש הפרש בין זה הנתיב ובין הנתיב הב' אשר הוא זוהר האחדו"ת השו"ה כי הוא התפתחות נשיאות הנמצאים באחדות השוה עד שאין הפרש לו בין לשמאל בין לימין כי הוא חונן ומיטיב אפי' לרשעים כמו שפירשנו לעיל אבל הנתיב הה' דברים המתפשטים ממנו לימין ולשמאל ולפנים ולאחור ולדין ולרחמים כולן נשרשו משרש אחד פשוט ושוה בנתיב הב'. והמשל בזה לשמש שמתכת השעוה ומקפאת ומקרשת הטיט בכח אחדות פשוטה שבו לא שנבין מכאן כי בשמש כחות שונים כח מיבש וכח מתיך או שיהיה בשמש איכות ההתכה או היובש חלילה וחס, אבל השמש למעלה מן היסודות וכל שכן שהיא למעלה מן האיכות ליסודות, אמנם בכח אחד שבשמש מיבש ואותו הכח בהיותו בשמש הוא כח פשוט בלי כח יסוד ובלי שום איכות ושום שינוי, כך יש להבין בנתיב הה' שבו אחדות שוה אשר ממנה יתפשטו בני חלוף ותמורה ושינוי. ויש לך לקחת דמיון ההבדל בין הנתיב הה' לנתיב הב' כי הנתיב הב' דומה לנפש והנתיב הה' לזריחה בפי' אחדות השוה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 6
@@ -46659,7 +46659,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/6)
 
 
-**הנתיב הו'**נקרא שפע נבדל. ידוע הוא כי שפע מלשון נזילה וריבוי שנאמר ושפעת מים תכסך, ופי' רבוי נזילת מים. והנה הנזילה והרבוי אשר נוזל מן הנתיב הו' בערך שאור החמה ממנה ישפע וינזל אורה אל הלבנה ועוד ישפע מן החמה אורה על כל הנמצאות. כן מן הנתיב הו' ישפע ממנו שפע נבדל ונפרש מן הנתיב הו' עד הבריכות והמקורות המתאחדות בעצם הנתיב הו':
+**הנתיב הו'** נקרא שפע נבדל. ידוע הוא כי שפע מלשון נזילה וריבוי שנאמר ושפעת מים תכסך, ופי' רבוי נזילת מים. והנה הנזילה והרבוי אשר נוזל מן הנתיב הו' בערך שאור החמה ממנה ישפע וינזל אורה אל הלבנה ועוד ישפע מן החמה אורה על כל הנמצאות. כן מן הנתיב הו' ישפע ממנו שפע נבדל ונפרש מן הנתיב הו' עד הבריכות והמקורות המתאחדות בעצם הנתיב הו':
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 7
@@ -46683,7 +46683,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/9)
 
 
-**הנתיב הט'**נקרא שכל טהור. ונקרא כן מפני שהוא מטהר ומבהיק גזירת תבנית הספירות מאשר יעלה עליהם שום חלודה מנגד התמורות אזי הוא מבהיק ומצחצח ומטהר ומנקה גזרת תבניתם ומסלק מהם התמורות ולפיכך הוא מבין האחדות כדי ליחד בלי קיצוץ ופירוד:
+**הנתיב הט'** נקרא שכל טהור. ונקרא כן מפני שהוא מטהר ומבהיק גזירת תבנית הספירות מאשר יעלה עליהם שום חלודה מנגד התמורות אזי הוא מבהיק ומצחצח ומטהר ומנקה גזרת תבניתם ומסלק מהם התמורות ולפיכך הוא מבין האחדות כדי ליחד בלי קיצוץ ופירוד:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 10
@@ -46691,7 +46691,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/10](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/10)
 
 
-**הנתיב הי'**נקרא שכל מתנוצץ. ונקרא כן לפי שזה השכל מתעלה ויושב בכסא הבינה בה"א עליונה ומשלח מאורו אל התפארת ועטרת ואל כל המאורות ומשפיע שפע ברבוי לשר הפנים ונקרא מתנוצץ על שם שמקבל ניצוצי הזוהר מן הבינה:
+**הנתיב הי'** נקרא שכל מתנוצץ. ונקרא כן לפי שזה השכל מתעלה ויושב בכסא הבינה בה"א עליונה ומשלח מאורו אל התפארת ועטרת ואל כל המאורות ומשפיע שפע ברבוי לשר הפנים ונקרא מתנוצץ על שם שמקבל ניצוצי הזוהר מן הבינה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 11
@@ -46699,7 +46699,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/11](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/11)
 
 
-**הנתיב הי"א**נקרא שכל מצוחצח. ונקרא כן מפני שהוא עצם הפרגוד ר"ל הפרוכת המסודר בסדר המערכה של הנתיבות העליונות ושל הנתיבות שלמטה ויחס הנתיבות לעמוד מפני עילת העילות כמו שאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים. ואל יבא בכל עת אל הקדש מבית לפרוכת. הפרגוד, בגימ' חצר. וכנגד הפרגוד היה חצר הכבד בחי המבדיל בין כלי הנשמה ובין כלי המאכל:
+**הנתיב הי"א** נקרא שכל מצוחצח. ונקרא כן מפני שהוא עצם הפרגוד ר"ל הפרוכת המסודר בסדר המערכה של הנתיבות העליונות ושל הנתיבות שלמטה ויחס הנתיבות לעמוד מפני עילת העילות כמו שאמר והבדילה הפרוכת לכם בין הקדש ובין קדש הקדשים. ואל יבא בכל עת אל הקדש מבית לפרוכת. הפרגוד, בגימ' חצר. וכנגד הפרגוד היה חצר הכבד בחי המבדיל בין כלי הנשמה ובין כלי המאכל:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 12
@@ -46707,7 +46707,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/12)
 
 
-**הנתיב הי"ב**נקרא שכל בהיר. ונקרא כן מפני שהוא המראה אשר כל חוזים, ר"ל יורדי המרכבה והנביאים, חוזים בו. ונקרא אופן הגדולה לפי שבמראה כלולים עליונים ותחתונים וכל הנמצאים. וזהו סוד בהיר הוא בשחקים ונקרא חזחזית על שם מחזה שדי יחזה:
+**הנתיב הי"ב** נקרא שכל בהיר. ונקרא כן מפני שהוא המראה אשר כל חוזים, ר"ל יורדי המרכבה והנביאים, חוזים בו. ונקרא אופן הגדולה לפי שבמראה כלולים עליונים ותחתונים וכל הנמצאים. וזהו סוד בהיר הוא בשחקים ונקרא חזחזית על שם מחזה שדי יחזה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 13
@@ -46715,7 +46715,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/13](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/13)
 
 
-**הנתיב הי"ג**נקרא שכל מנהיג באחדות והוא עצם הכבוד המקבל מכל הנתיבות והוא תשלום וסיום אמתת הרוחניים האחדים המיוחדים באחדות עליון. נמצאת אומר שכל המתיחד מתיחדים ע"י נתיב זה הי"ג ולפיכך אח"ד בגימטריא י"ג:
+**הנתיב הי"ג** נקרא שכל מנהיג באחדות והוא עצם הכבוד המקבל מכל הנתיבות והוא תשלום וסיום אמתת הרוחניים האחדים המיוחדים באחדות עליון. נמצאת אומר שכל המתיחד מתיחדים ע"י נתיב זה הי"ג ולפיכך אח"ד בגימטריא י"ג:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 14
@@ -46723,7 +46723,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/14](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/14)
 
 
-**הנתיב הי"ד**נקרא שכל המאיר. ונקרא כן לפי שהוא מורה על רזים וסתרי עליון לכל המתפרשים ממנו ומאיר עיניהם בסתרי הדת והוא עצם החשמ"ל (עט') אשר בידו כל סתרי מעלה והוא מגלה סוד הקדש ותכונתם, ר"ל סוד הקדש שהוא כ"ע ותכונת הקדש וכ"ע:
+**הנתיב הי"ד** נקרא שכל המאיר. ונקרא כן לפי שהוא מורה על רזים וסתרי עליון לכל המתפרשים ממנו ומאיר עיניהם בסתרי הדת והוא עצם החשמ"ל (עט') אשר בידו כל סתרי מעלה והוא מגלה סוד הקדש ותכונתם, ר"ל סוד הקדש שהוא כ"ע ותכונת הקדש וכ"ע:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 15
@@ -46731,7 +46731,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/15](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/15)
 
 
-**הנתיב הט"ו**נקרא שכל מעמיד. ונקרא כן מפני שהוא מעמיד עצם הבריאה (עטרת) בערפלי טוהר (תפארת), פי' הנתיב הזה הוא מקריש את הערפל ומעמידו עד שיהיה ראוי לקבל חקיקות הצורות העליונות מכל הנבראים ואלולא חיזוק הערפל על ידי זה הנתיב לא היה באפשרות הערפל לקבל ציור הנבראים ועליו נאמר בשומי ענן לבושו וערפל חתולתו:
+**הנתיב הט"ו** נקרא שכל מעמיד. ונקרא כן מפני שהוא מעמיד עצם הבריאה (עטרת) בערפלי טוהר (תפארת), פי' הנתיב הזה הוא מקריש את הערפל ומעמידו עד שיהיה ראוי לקבל חקיקות הצורות העליונות מכל הנבראים ואלולא חיזוק הערפל על ידי זה הנתיב לא היה באפשרות הערפל לקבל ציור הנבראים ועליו נאמר בשומי ענן לבושו וערפל חתולתו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 16
@@ -46739,7 +46739,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/16](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/16)
 
 
-**הנתיב הט"ז**נקרא שכל נצחי. לפי שהוא מוכן לכל מי שמנצח את יצרו ותמורתו והוא עדון של הכבוד (עטרת) כי בזה הנתיב תקבל העטרה תענוג ועדון על מצות ה' והוא הנקרא גן עדן המוכן לחסידים אשר בעטרת:
+**הנתיב הט"ז** נקרא שכל נצחי. לפי שהוא מוכן לכל מי שמנצח את יצרו ותמורתו והוא עדון של הכבוד (עטרת) כי בזה הנתיב תקבל העטרה תענוג ועדון על מצות ה' והוא הנקרא גן עדן המוכן לחסידים אשר בעטרת:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 17
@@ -46747,7 +46747,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/17](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/17)
 
 
-**הנתיב הי"ז**נקרא שכל ההרגש. דע כי בכח התפארת כל הצורות אשר נמצאים בשמים ממעל והארץ מתחת ובים וביבשה. ולפיכך כל הנפשות המתעלות מעילוי לעילוי כשיגיעו להיותם צרורות בצרור החיים (תפארת) אזי אותם חסידי האמונה (עטרת) יתלבשו באחד מן בעלי ההרגש אשר בתפארת ברוח הקדושה אשר שם בסוד המלבוש אזי הוא בחשמל והבן זה:
+**הנתיב הי"ז** נקרא שכל ההרגש. דע כי בכח התפארת כל הצורות אשר נמצאים בשמים ממעל והארץ מתחת ובים וביבשה. ולפיכך כל הנפשות המתעלות מעילוי לעילוי כשיגיעו להיותם צרורות בצרור החיים (תפארת) אזי אותם חסידי האמונה (עטרת) יתלבשו באחד מן בעלי ההרגש אשר בתפארת ברוח הקדושה אשר שם בסוד המלבוש אזי הוא בחשמל והבן זה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 18
@@ -46755,7 +46755,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/18](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/18)
 
 
-**הנתיב הי"ח**נקרא שכל בית השפע. ונקרא כן מפני שהמסתכלים בזה יכולים למשוך ממנו רז וחידה וכן יכולין למשוך ממנו כל המתלוננים בצלו או בחקירת ממשותו כל הדבקים בו יכולין למשוך רז וחידה מעילת העילות. ויש הבדל בין נתיב זה לנתיב הו' כי נתיב הו' נקרא שפע נבדל לפי שממנו ישפע שפע נבדל על כל המקורות להחיות למקבלים שפעו אבל זה הנתיב הוא שפע לענין לימוד והבנה וחכמה מעילת העילות ולא מענין פרנסה:
+**הנתיב הי"ח** נקרא שכל בית השפע. ונקרא כן מפני שהמסתכלים בזה יכולים למשוך ממנו רז וחידה וכן יכולין למשוך ממנו כל המתלוננים בצלו או בחקירת ממשותו כל הדבקים בו יכולין למשוך רז וחידה מעילת העילות. ויש הבדל בין נתיב זה לנתיב הו' כי נתיב הו' נקרא שפע נבדל לפי שממנו ישפע שפע נבדל על כל המקורות להחיות למקבלים שפעו אבל זה הנתיב הוא שפע לענין לימוד והבנה וחכמה מעילת העילות ולא מענין פרנסה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 19
@@ -46763,7 +46763,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/19](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/19)
 
 
-**הנתיב הי"ט**נקרא שכל סוד הפעולות. ונקרא כן לפי שעל ידי נתיב זה מתפעלת השפע היורדת מן הברכה העליונה ר"ל מכ"ע אל כל הספירות. והנה הנתיב הזה על ידו יתחלק השפע לכל צבאי הספירות:
+**הנתיב הי"ט** נקרא שכל סוד הפעולות. ונקרא כן לפי שעל ידי נתיב זה מתפעלת השפע היורדת מן הברכה העליונה ר"ל מכ"ע אל כל הספירות. והנה הנתיב הזה על ידו יתחלק השפע לכל צבאי הספירות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 20
@@ -46771,7 +46771,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/20](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/20)
 
 
-**הנתיב הכ'**נקרא שכל הרצון. ונקרא כן מפני שבזה הנתיב תכונת כל היצורים אשר בחכמה ועל ידי זה השכל יודע כל מציאות החכמה הקדומה ר"ל העליונה. ויש הבדל בין זה הנתיב לנתיב הי"ד כי הי"ד מאיר בסוד כ"ע וזה מודיע סתרי החכמה:
+**הנתיב הכ'** נקרא שכל הרצון. ונקרא כן מפני שבזה הנתיב תכונת כל היצורים אשר בחכמה ועל ידי זה השכל יודע כל מציאות החכמה הקדומה ר"ל העליונה. ויש הבדל בין זה הנתיב לנתיב הי"ד כי הי"ד מאיר בסוד כ"ע וזה מודיע סתרי החכמה:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 21
@@ -46779,7 +46779,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/21](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/21)
 
 
-**הנתיב הכ"א**נקרא שכל החפץ המבוקש. ונקרא כן מפני שעל ידי זה הנתיב מקבלים כל הנבראים שפע שהוא מקבל מכ"ע כדי להשפיע ממנו לכולם:
+**הנתיב הכ"א** נקרא שכל החפץ המבוקש. ונקרא כן מפני שעל ידי זה הנתיב מקבלים כל הנבראים שפע שהוא מקבל מכ"ע כדי להשפיע ממנו לכולם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 22
@@ -46787,7 +46787,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/22](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/22)
 
 
-**הנתיב הכ"ב**נקרא שכל נאמן. כי בידו נפקדים שכלים רוחניים ומתגדלים על ידו כדי להיות קרובים למתלוננים בצל השם ועל ידי כך תתעלה מעילוי לעילוי:
+**הנתיב הכ"ב** נקרא שכל נאמן. כי בידו נפקדים שכלים רוחניים ומתגדלים על ידו כדי להיות קרובים למתלוננים בצל השם ועל ידי כך תתעלה מעילוי לעילוי:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 23
@@ -46795,7 +46795,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/23](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/23)
 
 
-**הנתיב הכ"ג**נקרא שכל קיים. מפני שע"י זה הנתיב יבא כח קיום לכל הספירות להלבישם מרוח קדושתו ולפי שזה הנתיב מקיים כל הספירות לכן נקרא שכל קיים:
+**הנתיב הכ"ג** נקרא שכל קיים. מפני שע"י זה הנתיב יבא כח קיום לכל הספירות להלבישם מרוח קדושתו ולפי שזה הנתיב מקיים כל הספירות לכן נקרא שכל קיים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 24
@@ -46803,7 +46803,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/24](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/24)
 
 
-**הנתיב הכ"ד**נקרא שכל דמיוני. ונקרא כן לפי שהוא נותן דמות וצורה לכל הדמיונים אשר נבראו בדמיונם לפי צביונם בדין בני חלוף לכל מיני דומם ולכל מיני צומח ולכל מיני החי ולכל מיני המשכיל לכל אשר בים וביבשה ולכל צבא השמים ולכל הנמצאים לכולם נתן לאיש חלופות שמלות כראוי לו:
+**הנתיב הכ"ד** נקרא שכל דמיוני. ונקרא כן לפי שהוא נותן דמות וצורה לכל הדמיונים אשר נבראו בדמיונם לפי צביונם בדין בני חלוף לכל מיני דומם ולכל מיני צומח ולכל מיני החי ולכל מיני המשכיל לכל אשר בים וביבשה ולכל צבא השמים ולכל הנמצאים לכולם נתן לאיש חלופות שמלות כראוי לו:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 25
@@ -46811,7 +46811,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/25](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/25)
 
 
-**הנתיב הכ"ה**נקרא כח נסיוני. כי בו מנסה השם לכל הנמצאים:
+**הנתיב הכ"ה** נקרא כח נסיוני. כי בו מנסה השם לכל הנמצאים:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 26
@@ -46819,7 +46819,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/26](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/26)
 
 
-**הנתיב הכ"ו**נקרא שכל מחודש. מפני שבזה השכל מחדש הבורא לכל החדשים המתחדשים בבריאת העולם והוא יוצא מן הכח אל הפועל ונקרא אל"ד:
+**הנתיב הכ"ו** נקרא שכל מחודש. מפני שבזה השכל מחדש הבורא לכל החדשים המתחדשים בבריאת העולם והוא יוצא מן הכח אל הפועל ונקרא אל"ד:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 27
@@ -46827,7 +46827,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/27](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/27)
 
 
-**הנתיב הכ"ז**נקרא שכל מורגש. והוא חומר שממנו נבראו כל הנבראים מתחת גלגל העליון והרגשותם:
+**הנתיב הכ"ז** נקרא שכל מורגש. והוא חומר שממנו נבראו כל הנבראים מתחת גלגל העליון והרגשותם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 28
@@ -46835,7 +46835,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/28](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/28)
 
 
-**הנתיב הכ"ח**נקרא שכל מוטבע. מפני שבו נשלם טבע כל נמצא מתחת גלגל החמה בשלמות שהוא הטבע ונקרא אי"ע, בגימטריא טבע:
+**הנתיב הכ"ח** נקרא שכל מוטבע. מפני שבו נשלם טבע כל נמצא מתחת גלגל החמה בשלמות שהוא הטבע ונקרא אי"ע, בגימטריא טבע:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 29
@@ -46843,7 +46843,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/29](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/29)
 
 
-**הנתיב הכ"ט**נקרא שכל מוגשם. לפי שכל גשם שמתחת כל הגלגלים והמזלות אשר יתגשמו הוא מתארם בגדלם ובגבולם:
+**הנתיב הכ"ט** נקרא שכל מוגשם. לפי שכל גשם שמתחת כל הגלגלים והמזלות אשר יתגשמו הוא מתארם בגדלם ובגבולם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 30
@@ -46851,7 +46851,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/30](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/30)
 
 
-**הנתיב הל'**נקרא שכל כללי. כי הוא כולל כחות כל הגלגלים והמזלות והצורות ומשפטיהם:
+**הנתיב הל'** נקרא שכל כללי. כי הוא כולל כחות כל הגלגלים והמזלות והצורות ומשפטיהם:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 31
@@ -46859,7 +46859,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/31](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/31)
 
 
-**הנתיב הל"א**נקרא שכל תמידי. כי הוא המנהיג השמש והירח ושאר הכוכבים והצורות כל אחד מהם בגלגלו ונותן לכל הנבראים ממערכתם אל המזלות והצורות:
+**הנתיב הל"א** נקרא שכל תמידי. כי הוא המנהיג השמש והירח ושאר הכוכבים והצורות כל אחד מהם בגלגלו ונותן לכל הנבראים ממערכתם אל המזלות והצורות:
 
 
 ###### Ra'avad on Sefer Yetzirah, Introduction, The Thirty Two Paths of Wisdom, The Thirty Two Paths Explained 32
@@ -46867,7 +46867,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/32](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/s/Introduction,_The%20Thirty%20Two%20Paths%20of%20Wisdom,_The%20Thirty%20Two%20Paths%20Explained/r/32)
 
 
-**הנתיב הל"ב**נקרא שכל נעבד. לחבל לעובד לכוכבים ולמזלות ולע"ז:
+**הנתיב הל"ב** נקרא שכל נעבד. לחבל לעובד לכוכבים ולמזלות ולע"ז:
  תמו ל"ב נתיבות ופירושם בעזה"י ויתעלה:
 
 
@@ -46882,7 +46882,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:1:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:1:1)
 
 
-**בשלשים ושתים נתיבות פליאות חכמה.**צריך אתה לדעת שכל מה שברא הקב"ה בעולמו כנגדו ברא באדם שנאמר נעשה אדם בצלמנו כדמותנו וכל זה כדי שיתבונן מתוך הנגלה את סתרי החכמה, שנאמר ואחר עורי נקפו זאת ומבשרי אחזה אלוה, פירוש האיברים אשר נסדרו אחר עורי ונחקקו זאת ר"ל העטרה עד שכל פרטיה וכלליה נחקקו באדם, ולכן ומבשרי אחזה אלוה. וכבר ביארנו לעיל שהיו"ד היא גולם בלי צורה והיא החכמה, גל"ם בגימטריא חכמה. ולכך כשם שהחכמה העליונה היא ראשית כל הנמצאים ואחרית הכל והיא בכל ונעלמת מכל ואי אפשר שימצא בלעדיה דבר מן הדברים, כן היו"ד היא ראשית כל האותיות ואחריתן ונעלמת בהן וא"א להמצא בלעדיה אות מאותיות הקודש, ודמיונה באדם הראש שנאמר דמות כמראה אדם עליו מלמעלה. וכשם שהגולם הוא מקבל כל מיני צורות כך היו"ד הגולם האטום מקבל כל מיני חקיקות, וכשם שהגולם ראשית קבולו הם ד' מקומות לד' איכיות כן היו"ד הזה קבלה ד' מקומות כנגד ד' איכיות, וכשם שהגולם הזה מקיף לו מחוץ לרקיע כעין הקרח הנורא כן היו"ד הזה מקיף לו שמלה דקה למאד והוא לבוש וחשמל לכל הנמצאים, וכן באדם מקיף לד' איכיות אשר במוחו בד' חדרי מרכבתו שמלה דקה למאד ובה מונח המוח, וזהו סוד שני קרומים יש למוח שבראש, העליון שבהם דבוק לעצם הגלגולת, והב' סמוך למוח, וכנגדו ביו"ד העליון רקיע נעלם. וכשם שהגולם אשר מלמטה לרקיע של מטה לא יהיה לו קיום זולת הרקיע הדבק בו, כך אין קיום לאדם ולא לכל כחות המוח זולת הדוק והשמלה אשר מקפת ודבקה למוח, ולפיכך אם ניקב התחתון טריפה. וכשם שיש ממעל לרקיע אשר על ראשי החיות כמראה אבן ספי"ר דמות כסא, כן בין אלו שני הקרומים יש שם ליחה זכה ודקה למאד עד שהיא ממוצעת בין אויר למים, כי אינה אויר ממש ולא ליחה ממש, והיא דוגמא לרוח אלהים (בינה) מרחפת על פני המים (חסד שבעטרה), והיא ספירית ר"ל שהיא כוללת כל המראות ובעצמה אין לה צורה והיא ראויה לקבל כל צורה. והוא כעין כסא לסוד החיה אשר שוכנת על הכסא ההוא שנאמר וממעל לרקיע אשר על ראשם כמראה אבן ספיר דמות כסא ודמות כמראה אדם עליו מלמעלה והוא החיה (בעטרה) הנזכרת:
+**בשלשים ושתים נתיבות פליאות חכמה.** צריך אתה לדעת שכל מה שברא הקב"ה בעולמו כנגדו ברא באדם שנאמר נעשה אדם בצלמנו כדמותנו וכל זה כדי שיתבונן מתוך הנגלה את סתרי החכמה, שנאמר ואחר עורי נקפו זאת ומבשרי אחזה אלוה, פירוש האיברים אשר נסדרו אחר עורי ונחקקו זאת ר"ל העטרה עד שכל פרטיה וכלליה נחקקו באדם, ולכן ומבשרי אחזה אלוה. וכבר ביארנו לעיל שהיו"ד היא גולם בלי צורה והיא החכמה, גל"ם בגימטריא חכמה. ולכך כשם שהחכמה העליונה היא ראשית כל הנמצאים ואחרית הכל והיא בכל ונעלמת מכל ואי אפשר שימצא בלעדיה דבר מן הדברים, כן היו"ד היא ראשית כל האותיות ואחריתן ונעלמת בהן וא"א להמצא בלעדיה אות מאותיות הקודש, ודמיונה באדם הראש שנאמר דמות כמראה אדם עליו מלמעלה. וכשם שהגולם הוא מקבל כל מיני צורות כך היו"ד הגולם האטום מקבל כל מיני חקיקות, וכשם שהגולם ראשית קבולו הם ד' מקומות לד' איכיות כן היו"ד הזה קבלה ד' מקומות כנגד ד' איכיות, וכשם שהגולם הזה מקיף לו מחוץ לרקיע כעין הקרח הנורא כן היו"ד הזה מקיף לו שמלה דקה למאד והוא לבוש וחשמל לכל הנמצאים, וכן באדם מקיף לד' איכיות אשר במוחו בד' חדרי מרכבתו שמלה דקה למאד ובה מונח המוח, וזהו סוד שני קרומים יש למוח שבראש, העליון שבהם דבוק לעצם הגלגולת, והב' סמוך למוח, וכנגדו ביו"ד העליון רקיע נעלם. וכשם שהגולם אשר מלמטה לרקיע של מטה לא יהיה לו קיום זולת הרקיע הדבק בו, כך אין קיום לאדם ולא לכל כחות המוח זולת הדוק והשמלה אשר מקפת ודבקה למוח, ולפיכך אם ניקב התחתון טריפה. וכשם שיש ממעל לרקיע אשר על ראשי החיות כמראה אבן ספי"ר דמות כסא, כן בין אלו שני הקרומים יש שם ליחה זכה ודקה למאד עד שהיא ממוצעת בין אויר למים, כי אינה אויר ממש ולא ליחה ממש, והיא דוגמא לרוח אלהים (בינה) מרחפת על פני המים (חסד שבעטרה), והיא ספירית ר"ל שהיא כוללת כל המראות ובעצמה אין לה צורה והיא ראויה לקבל כל צורה. והוא כעין כסא לסוד החיה אשר שוכנת על הכסא ההוא שנאמר וממעל לרקיע אשר על ראשם כמראה אבן ספיר דמות כסא ודמות כמראה אדם עליו מלמעלה והוא החיה (בעטרה) הנזכרת:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:1:2
@@ -47053,7 +47053,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:2:1)
 
 
-**עשר ספירות בלי מה ועשרים ושתים אותיות שלש אמות שבע כפולות שתים עשרה פשוטות.**וצא"ל כי כל זה הספר מסודר על שלשה דרכים, בעולם ובשנה ובנפש, ולפי שבמשנה הראשונה הזכיר שם צרכי סדר העולם, הזכיר כאן צרכי סדר השנה. וכן כל הספר הזה, ומ"מ בכל משנה ומשנה מהם רומז אל ג' סדרים אלו. אמר עשר ספירות בלי מה, רמז אל היו"ד העליונה אשר היא מקפת לכל ההויות אשר נבראו ביש מאין שמיד נבדלו עשרה רקיעים זה מזה באמצעות היו"ד אשר הוא נאצל מבלי מה ר"ל מכ"ע שאין לו מהות אמנם היו"ד יש לו מהות ולכן נקרא חכמה כלומר חך אמר מה, וכל מה שנזכר בתורה ובנביאים ובכתובים רומזים אל החכמה שנאמר מה רבו מעשיך ה' כולם בחכמה עשית מלאה הארץ קנינך לרמוז אל כל הויות שהן מצויירות בחכמה כמו שרמזנו לעיל. אבל כ"ע הנקראת אין נקרא בלי מה, וי"מ בלי מה מלשון עדיו לבלום שפי' סתימת פה שאין רשות לדבר ולא להרהר, ואחר שהובדלו הרקיעים זה מזה כעין עשרה עגולים זה בתוך זה ונשאר באמצעיתם כדור אטום דמות יו"ד ודמות ארץ החיים, וקראם ספירות להיותם זכים ובהירים כמראה אבן ספיר דמות כסא.
+**עשר ספירות בלי מה ועשרים ושתים אותיות שלש אמות שבע כפולות שתים עשרה פשוטות.** וצא"ל כי כל זה הספר מסודר על שלשה דרכים, בעולם ובשנה ובנפש, ולפי שבמשנה הראשונה הזכיר שם צרכי סדר העולם, הזכיר כאן צרכי סדר השנה. וכן כל הספר הזה, ומ"מ בכל משנה ומשנה מהם רומז אל ג' סדרים אלו. אמר עשר ספירות בלי מה, רמז אל היו"ד העליונה אשר היא מקפת לכל ההויות אשר נבראו ביש מאין שמיד נבדלו עשרה רקיעים זה מזה באמצעות היו"ד אשר הוא נאצל מבלי מה ר"ל מכ"ע שאין לו מהות אמנם היו"ד יש לו מהות ולכן נקרא חכמה כלומר חך אמר מה, וכל מה שנזכר בתורה ובנביאים ובכתובים רומזים אל החכמה שנאמר מה רבו מעשיך ה' כולם בחכמה עשית מלאה הארץ קנינך לרמוז אל כל הויות שהן מצויירות בחכמה כמו שרמזנו לעיל. אבל כ"ע הנקראת אין נקרא בלי מה, וי"מ בלי מה מלשון עדיו לבלום שפי' סתימת פה שאין רשות לדבר ולא להרהר, ואחר שהובדלו הרקיעים זה מזה כעין עשרה עגולים זה בתוך זה ונשאר באמצעיתם כדור אטום דמות יו"ד ודמות ארץ החיים, וקראם ספירות להיותם זכים ובהירים כמראה אבן ספיר דמות כסא.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:2:2
@@ -47061,7 +47061,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:2:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:2:2)
 
 
-והנה מכאן יש לך להבין שכל מה שפירשתי לעיל מענין החקיקות אשר בחכמה כולם נצטיירו ונחקקו בכל רקיע ורקיע מאלו הספירות, והנה בכל אחד מהם נתיבות ושמות ואותיות וספרים, וזהו ציורן: וצריך אתה לדעת כי כשם שדמות הרקיעים רקיע עליון המקיף כדורו כעין יו"ד אטומה הנה נבדלו באמצעיתו רקיעים אשר כלל מספרם עשר אע"פ שאין להם סוף כי כל אחד מהם מתפשט לעשרה וכל ענפיהם לעשרה וכן עד סוף כי אין מספר כלול כעשרה כמו שבארנו לעיל וכן כח בתבנית האותיות וע"כ אל תתמה אם פעמים ירמוז הפסוק או המשנה צורת עגולה ופעמים אל צורת אדם ופעמים אל צורת השמש ופעמים אל צורת ארץ או הרים או אילנות עגולים כי ספירותיהם עגולים כדורים ולא שטוחות וכן כל בריה ובריה מעין דמיון נשמה וכן עשבים או אריה או שור או נשר או לויתן או דג או גויה או רוח וכיוצא בהם כל אחד ואחד לפי חקירתו בצורה הכוללת הוא מדבר ולכל אחד מהן הויות או על דמות תבניתו שנאמר כל הנקרא בשמי ולכבודי בראתיו והבן זה מאד וזה סוד מה שהיה כבר נקרא שמו ונודע אשר הוא אדם יצרתיו אף עשיתיו ועל זה הסוד יקרא השי"ת בכל אחד ואחד משמות היצורים שנאמר אריה שאג מי לא יירא הוי"ה אלהים דבר מי לא ינבא. ואלו יס"ב כולם חיים מתנועעים תנועה סבובית ובכל אחד ואחד מהם נפשו שבה יתנועע ושכלו וציורו וחשוקו ובאלו החקיקות שבהם ר"ל הנתיבות מתוכן יתנוצץ אורות אשר צבעם שונות זו מזו. ומהם נברא מאור אחד שנאמר ויאמר אלהים יהי אור ויהי אור והוא שמש ומגן הוי"ה צבאות והוא כולל כל הצבעים והוא האור ששמש בז' ימ"ב וזהו סוד והיה לך ה' לאור עולם והמקיף שהוא היו"ד הוא החשמ"ל וכולם מסודרים ע"פ כ"ב אותיות כל פרט ופרט של כל מין ומין ממיני הנמצאות, ואלו הכ"ב אותיות בסוד אלף אלפין ורבו רבבן שפירשתי לעיל הם בכל גלגל וגלגל ובין כל אות ואות מהם הבדל והאותיות חיות ורצות ושבות ופורחות מדרכי הנתיבות ועולות עד לאין סוף. ומתוך כך עלייתן וחזרת הקפי הרקיעים נהיו מן המחיצות המבדילות בין אות לאות מצורות האותיות עד שיצאו ועלו ופרחו שנאמר והחיות רצו"א ושו"ב בגימ' תרי"א מצות כי הם על ידם. והיו הגלגלים חלולים ונתנועעו אותיות בתוך אותיות עד שנצטרפו מהן כל לשון וכל דבור וכל תרי"ג מצות והיא התורה שקדמה לעולם (בינה) והיא שמו של הקב"ה כי אין בה הפסק וצירוף גשמי כי כולם קדושים ובתוכם הוי"ה ואין לזה כח יותר מזה ולפיכך ארז"ל כי ותמנע היתה פלגש קדושתו כקדושת שמע ישראל כי כולם בשם ה' יכנו. **ואמר שלש אמות,**פירוש אמות יסודות ואמר כי שרשי היסודות הם ג' כי הארץ מורכבת מאמ"ש ואינה יסוד פשוט וכן ראוי כי כשם שסבת הוי"ה משלש והם ההעדר וההויה והנושא אל שניהם והם שני הפכים כן כל המורכבים צריכים שיהיו משני הפכים והם האש והמים והרוח נושא לאש מצד חומו ונושא למים מצד לחותו.
+והנה מכאן יש לך להבין שכל מה שפירשתי לעיל מענין החקיקות אשר בחכמה כולם נצטיירו ונחקקו בכל רקיע ורקיע מאלו הספירות, והנה בכל אחד מהם נתיבות ושמות ואותיות וספרים, וזהו ציורן: וצריך אתה לדעת כי כשם שדמות הרקיעים רקיע עליון המקיף כדורו כעין יו"ד אטומה הנה נבדלו באמצעיתו רקיעים אשר כלל מספרם עשר אע"פ שאין להם סוף כי כל אחד מהם מתפשט לעשרה וכל ענפיהם לעשרה וכן עד סוף כי אין מספר כלול כעשרה כמו שבארנו לעיל וכן כח בתבנית האותיות וע"כ אל תתמה אם פעמים ירמוז הפסוק או המשנה צורת עגולה ופעמים אל צורת אדם ופעמים אל צורת השמש ופעמים אל צורת ארץ או הרים או אילנות עגולים כי ספירותיהם עגולים כדורים ולא שטוחות וכן כל בריה ובריה מעין דמיון נשמה וכן עשבים או אריה או שור או נשר או לויתן או דג או גויה או רוח וכיוצא בהם כל אחד ואחד לפי חקירתו בצורה הכוללת הוא מדבר ולכל אחד מהן הויות או על דמות תבניתו שנאמר כל הנקרא בשמי ולכבודי בראתיו והבן זה מאד וזה סוד מה שהיה כבר נקרא שמו ונודע אשר הוא אדם יצרתיו אף עשיתיו ועל זה הסוד יקרא השי"ת בכל אחד ואחד משמות היצורים שנאמר אריה שאג מי לא יירא הוי"ה אלהים דבר מי לא ינבא. ואלו יס"ב כולם חיים מתנועעים תנועה סבובית ובכל אחד ואחד מהם נפשו שבה יתנועע ושכלו וציורו וחשוקו ובאלו החקיקות שבהם ר"ל הנתיבות מתוכן יתנוצץ אורות אשר צבעם שונות זו מזו. ומהם נברא מאור אחד שנאמר ויאמר אלהים יהי אור ויהי אור והוא שמש ומגן הוי"ה צבאות והוא כולל כל הצבעים והוא האור ששמש בז' ימ"ב וזהו סוד והיה לך ה' לאור עולם והמקיף שהוא היו"ד הוא החשמ"ל וכולם מסודרים ע"פ כ"ב אותיות כל פרט ופרט של כל מין ומין ממיני הנמצאות, ואלו הכ"ב אותיות בסוד אלף אלפין ורבו רבבן שפירשתי לעיל הם בכל גלגל וגלגל ובין כל אות ואות מהם הבדל והאותיות חיות ורצות ושבות ופורחות מדרכי הנתיבות ועולות עד לאין סוף. ומתוך כך עלייתן וחזרת הקפי הרקיעים נהיו מן המחיצות המבדילות בין אות לאות מצורות האותיות עד שיצאו ועלו ופרחו שנאמר והחיות רצו"א ושו"ב בגימ' תרי"א מצות כי הם על ידם. והיו הגלגלים חלולים ונתנועעו אותיות בתוך אותיות עד שנצטרפו מהן כל לשון וכל דבור וכל תרי"ג מצות והיא התורה שקדמה לעולם (בינה) והיא שמו של הקב"ה כי אין בה הפסק וצירוף גשמי כי כולם קדושים ובתוכם הוי"ה ואין לזה כח יותר מזה ולפיכך ארז"ל כי ותמנע היתה פלגש קדושתו כקדושת שמע ישראל כי כולם בשם ה' יכנו. **ואמר שלש אמות,** פירוש אמות יסודות ואמר כי שרשי היסודות הם ג' כי הארץ מורכבת מאמ"ש ואינה יסוד פשוט וכן ראוי כי כשם שסבת הוי"ה משלש והם ההעדר וההויה והנושא אל שניהם והם שני הפכים כן כל המורכבים צריכים שיהיו משני הפכים והם האש והמים והרוח נושא לאש מצד חומו ונושא למים מצד לחותו.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:2:3
@@ -47101,7 +47101,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:2:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:2:7)
 
 
-**שבע כפולות.**פי' מספר שבע נולד מאמ"ש כי האויר יש בו כח מים ואש והמים יש בהן כח אויר ואש והאש יש בו כח מים ואויר, וקבוץ הכל הרי שבע כפולות. ולפי שהן כפולות בדבר ובתמורה נקראו כפולות: **ואלו הן הדברים ותמורתן:**
+**שבע כפולות.** פי' מספר שבע נולד מאמ"ש כי האויר יש בו כח מים ואש והמים יש בהן כח אויר ואש והאש יש בו כח מים ואויר, וקבוץ הכל הרי שבע כפולות. ולפי שהן כפולות בדבר ובתמורה נקראו כפולות: **ואלו הן הדברים ותמורתן:**
 
 
 ###### Ra'avad on Sefer Yetzirah 1:2:8
@@ -47376,7 +47376,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:1)
 
 
-**עשר ספירות בלי מה.**פי' אחר שסדר בדרך כלל במשנה א' ל"ב נתיבות לכל הנמצאים בעולם שנה ונפש וסדר אח"כ יס"ב משנה שניה בשנה, חקר וסדר במשנה הג' בנפש ואמר שגם חלקי הנפש אשר הם בכל בע"ח הן בעליונים הן בתחתונים הן בכל הנמצאים שרש סבתם הם י"ס ומהם יו"ד עצמים שמהם יתהוו כל הנמצאות. והמשל בזה במציאות בע"ח ידוע כי האיברים המורכבים שבו יהיו מן האיברים הפשוטים ומספר האיברים הפשוטים אשר כל האיברים הורכבו מהם עשר במספר יס"ב, ואלה שמותם, העצמות **א'**, והסחום **ב'**, והעצבים **ג'**, והעצלים **ד'**, וגידים הדופקים **ה'**, וגידים שאינם דופקים **ו'**, והבשר **ז'**, והשומן **ח'**, והמוח **ט'**, והקשורים **י'**. וצא"ל שכל אלו עשרה יסודות הפשוטים כולם נתהוו מכח אמ"ש אשר באדם, ובאור זה כי המים אשר בכח הטיפה בה כח האש והקרישה ואת אשר יבשה ביותר חזר להיות לעצמות והרוח שבטיפה חקק נתיבות וחלולין של עצמות בדרך שנתקשו המים וחזרו להיות רקיעים אשר הם חזקים כראי מוצק ואשר צף וסר מהיותו עצם לרוב הלחות שבו יותר מביסוד אשר חזר לעצם חזר ולבש צורת הסחוס אשר הוא רך מן העצמות וקשה מן הבשר והוא ממוצע בין העצמות והעצבים כי העצב רך מן הסחוס כי טבעו הוא לא מטבע העצם ומטבע הסחוס, העצלים הם יותר רכים מן העצבים והם מתחברים עם העצבים של פרקים בדוק שעל גב שעליהם וגידים דופקים, וגידים בלתי דופקים הם יותר רכים מן הגידים הדופקים לפי שבהם הדם משתלח מן הכבד לכל האיברים, והבשר ממוצע בין הגידים הדופקים לשומן, והשומן ממוצע בין הבשר למוח. והמוח ממוצע בין הבשר לקשורים וכל זה יתפעל בכח אמ"ש בזרע, נמצא שנקודת הטפה הדומה לגולם יו"ד בתחלת יצירתה בדם מתחלקת בכח האויר שבה לעשרה חלקים והם האיברים הפשוטים שהזכרנו כמו שהיו"ד נחלקת ליו"ד ספירות וכשם שמן האיברים הפשוטים מתרכבים האיברים המורכבים כן מהחלקים הפשוטים אשר בי"ס נתרכב מהם כל הנמצאים לאורך ולרוחב ולעובי ולראש וסוף ואמצע לכל אחד מהם ולכולל. וכשם שאמ"ש הוא סבת זריעת הטיפה כי מן האש יתחמם המתחמם והאויר יעורר והמים יודחו בכח חום והאויר, כן כח אמ"ש פועל בכל אחד מהאיברים הפשוטים ובכל אחד מהאיברים המורכבים ומתוך כך יתמזגו האיברים הפשוטים ויבדלו זה מעל זה. ואל יעלה על דעתך באמרי איברים פשוטים שלא יהיו מורכבים מאמ"ש כי זהו כשם שהאיברים הפשוטים באדם הם מורכבים באדם מד' ליחות, והם ליחה לבנה, ליחה אדומה, ליחה שחורה, ליחה ירוקה, כן הוא בעצם הספירות אע"פ שכל גלגל מגלגלי הספירות הם פשוטות מ"מ א"א שלא יהיה בהם כח אמ"ש כדלקמן שמים נבראו מאש וכו' אמנם לערך צבא השמים אשר נבראו מהן והורכבו מהן השמים נקראו פשוטים זהו ששנינו יס"ב במספר עשר אצבעות. וצא"ל שכשם שכל אבר מהאיברים המורכבים א"א להם מבלתי שיהיו מורכבים ממקצת אלו היו"ד איברים הפשוטים או מכולם כן ביס"ב הנמצאות אשר בהן מן המורכבות כולם נתרכבו מכח י"ס הפשוטים אשר זכרנו, כי כל אשר בגלגלי הספירות כולם נתרכבו מכחות הפשוטים אשר בגלגלים. ודוגמא זה עשר אצבעות וכל אצבע מהם מג' פרקים הרי ל' פרקים ושני פרקי היד הרי ל"ב נתיבות שבהם יעשה כל מלאכה וכל פרק מהם כלול מעשר איברים הפשוטים שהרי יש בכל אבר ואבר מהם, עצמות **א'**, וסחוסים **ב'**, ועצלים **ג'**, ועצבים **ד'**, וגידים הדופקים **ה'**, וגידים בלתי דופקים **ו'**, ובשר **ז'**, ושומן **ח'**, ומוח **ט'**, וקשורים **י'**, וכנגדן ברגלים עשר אצבעות, כן ל"ב פרקים כנגד עולם עליון ועולם תחתון הן. וכשם שעל ידי האיברים הפשוטים מתקשרים כל איברי האדם להיות לגוף ולבשר אחד עד שיהיה הרגש אחד מהם מתפשט בכל האיברים ידיעת ההרגש כן ג"כ בי' ספירות על ידי הפשוטים והצינורות והנתיבות מתיחדים ונאחזים כולם להיות אחד וזהו סוד שאמר איוב ואחר עורי נקפו זאת ומבשרי אחזה אלוה, ונאמר כי בצלם אלהים עשה את האדם. ולפי שהידים עסקניות הן למשמש כל מקום ולפיכך נצטוינו ורחצו אהרן ובניו ממנו את ידיהם ואת רגליהם כדי לטהרם מהיסח הדעת כי סילוק הדעת פוסל בידים לאכל לחם שנאמר ככה יאכלו בני ישראל את לחמם טמא בגוים, והבן זה. וכל שכן בבואם אל אהל מועד (עט') או בגשתם אל המזבח. ולפיכך מים בקומו מן המטה שחרית המבטלן אוחזתו שבת פירשו רז"ל רוח ביטול האיברים כי יסתלק ממנו רוח אלהים חיים וחל עליו רוח מתים ולפיכך לא ישליכום במקום מדרך בני אדם כי רוח המתים השוכנת על בני אדם בהיותם ישנים אזי הם דומים למתים ולפיכך לא יקבל אדם מים אלא ממי שכבר נטל ונסתלק ממנו רוח המתים ולפיכך אמרו רז"ל המזלזל בנטילת ידים סופו לבא לידי עניות כי עני חשוב כמת והמת נקרא עני ורש שנאמר לועג לרש חרף עושהו *[עי' ברכות יח.]. ולפיכך מים שלפני הסעודה צריכין כלי עליון רמז לכלי עליון הטהור הנקרא כיור (חסד) ואין צריך לכלי תחתון כי לא שרה עליהם רוח טומאה, אבל ידים מלוכלכות שורה עליהן רוח טומאה, ולכן מים אחרונים צריכין כלי תחתון (עט') כדי לקבלן שלא יעברו עליהן בני אדם וכל ראוי לגבי המזבח (עטרת) צריך מים כי בו תהיה קנאה לתמורות ולפיכך והיה כאשר ירים משה ידו וגבר ישראל (תפ'). תימה גדול למה אמר ידו ולא אמר ידיו והלא אמר ויהי ידיו אמונה עד בוא השמש (תפ') כי אין נשיאות כפים בלילה. אלא מכאן אמרו (בס' הבהיר) שאסור לו לאדם להיות ידיו פרושות לשמים ג' שעות ולפיכך הרים יד ימין כדי להשפיל כח יד שמאל של עשו הבא מיצחק ולא אוכל לבאר. ולכיכך ברכת כהנים בנשיאות כפים כמספר עשר אצבעות כמספר עשרת הדברים, והנה ישראל (ת"ת) נושא כפיו בעשור לחודש השביעי ואזי הוא יום סליחה וכפרה לכל שבי פשע, וביום עשירי בניסן הוא מקחו של קרבן פסח שנאמר בעשור לחדש הזה ויקחו להם איש שה לבית אבות, והוא סימן גאולה ולעשות שפטים באלהי העמים, ובעשירי באב נשא ידיו עמלק וכן בי' טבת. והבן זה כי ט' באב ותעניתו היה ראוי להיותו בעשירי, ועיין בגמרא דתענית:
+**עשר ספירות בלי מה.** פי' אחר שסדר בדרך כלל במשנה א' ל"ב נתיבות לכל הנמצאים בעולם שנה ונפש וסדר אח"כ יס"ב משנה שניה בשנה, חקר וסדר במשנה הג' בנפש ואמר שגם חלקי הנפש אשר הם בכל בע"ח הן בעליונים הן בתחתונים הן בכל הנמצאים שרש סבתם הם י"ס ומהם יו"ד עצמים שמהם יתהוו כל הנמצאות. והמשל בזה במציאות בע"ח ידוע כי האיברים המורכבים שבו יהיו מן האיברים הפשוטים ומספר האיברים הפשוטים אשר כל האיברים הורכבו מהם עשר במספר יס"ב, ואלה שמותם, העצמות **א'**, והסחום **ב'**, והעצבים **ג'**, והעצלים **ד'**, וגידים הדופקים **ה'**, וגידים שאינם דופקים **ו'**, והבשר **ז'**, והשומן **ח'**, והמוח **ט'**, והקשורים **י'**. וצא"ל שכל אלו עשרה יסודות הפשוטים כולם נתהוו מכח אמ"ש אשר באדם, ובאור זה כי המים אשר בכח הטיפה בה כח האש והקרישה ואת אשר יבשה ביותר חזר להיות לעצמות והרוח שבטיפה חקק נתיבות וחלולין של עצמות בדרך שנתקשו המים וחזרו להיות רקיעים אשר הם חזקים כראי מוצק ואשר צף וסר מהיותו עצם לרוב הלחות שבו יותר מביסוד אשר חזר לעצם חזר ולבש צורת הסחוס אשר הוא רך מן העצמות וקשה מן הבשר והוא ממוצע בין העצמות והעצבים כי העצב רך מן הסחוס כי טבעו הוא לא מטבע העצם ומטבע הסחוס, העצלים הם יותר רכים מן העצבים והם מתחברים עם העצבים של פרקים בדוק שעל גב שעליהם וגידים דופקים, וגידים בלתי דופקים הם יותר רכים מן הגידים הדופקים לפי שבהם הדם משתלח מן הכבד לכל האיברים, והבשר ממוצע בין הגידים הדופקים לשומן, והשומן ממוצע בין הבשר למוח. והמוח ממוצע בין הבשר לקשורים וכל זה יתפעל בכח אמ"ש בזרע, נמצא שנקודת הטפה הדומה לגולם יו"ד בתחלת יצירתה בדם מתחלקת בכח האויר שבה לעשרה חלקים והם האיברים הפשוטים שהזכרנו כמו שהיו"ד נחלקת ליו"ד ספירות וכשם שמן האיברים הפשוטים מתרכבים האיברים המורכבים כן מהחלקים הפשוטים אשר בי"ס נתרכב מהם כל הנמצאים לאורך ולרוחב ולעובי ולראש וסוף ואמצע לכל אחד מהם ולכולל. וכשם שאמ"ש הוא סבת זריעת הטיפה כי מן האש יתחמם המתחמם והאויר יעורר והמים יודחו בכח חום והאויר, כן כח אמ"ש פועל בכל אחד מהאיברים הפשוטים ובכל אחד מהאיברים המורכבים ומתוך כך יתמזגו האיברים הפשוטים ויבדלו זה מעל זה. ואל יעלה על דעתך באמרי איברים פשוטים שלא יהיו מורכבים מאמ"ש כי זהו כשם שהאיברים הפשוטים באדם הם מורכבים באדם מד' ליחות, והם ליחה לבנה, ליחה אדומה, ליחה שחורה, ליחה ירוקה, כן הוא בעצם הספירות אע"פ שכל גלגל מגלגלי הספירות הם פשוטות מ"מ א"א שלא יהיה בהם כח אמ"ש כדלקמן שמים נבראו מאש וכו' אמנם לערך צבא השמים אשר נבראו מהן והורכבו מהן השמים נקראו פשוטים זהו ששנינו יס"ב במספר עשר אצבעות. וצא"ל שכשם שכל אבר מהאיברים המורכבים א"א להם מבלתי שיהיו מורכבים ממקצת אלו היו"ד איברים הפשוטים או מכולם כן ביס"ב הנמצאות אשר בהן מן המורכבות כולם נתרכבו מכח י"ס הפשוטים אשר זכרנו, כי כל אשר בגלגלי הספירות כולם נתרכבו מכחות הפשוטים אשר בגלגלים. ודוגמא זה עשר אצבעות וכל אצבע מהם מג' פרקים הרי ל' פרקים ושני פרקי היד הרי ל"ב נתיבות שבהם יעשה כל מלאכה וכל פרק מהם כלול מעשר איברים הפשוטים שהרי יש בכל אבר ואבר מהם, עצמות **א'**, וסחוסים **ב'**, ועצלים **ג'**, ועצבים **ד'**, וגידים הדופקים **ה'**, וגידים בלתי דופקים **ו'**, ובשר **ז'**, ושומן **ח'**, ומוח **ט'**, וקשורים **י'**, וכנגדן ברגלים עשר אצבעות, כן ל"ב פרקים כנגד עולם עליון ועולם תחתון הן. וכשם שעל ידי האיברים הפשוטים מתקשרים כל איברי האדם להיות לגוף ולבשר אחד עד שיהיה הרגש אחד מהם מתפשט בכל האיברים ידיעת ההרגש כן ג"כ בי' ספירות על ידי הפשוטים והצינורות והנתיבות מתיחדים ונאחזים כולם להיות אחד וזהו סוד שאמר איוב ואחר עורי נקפו זאת ומבשרי אחזה אלוה, ונאמר כי בצלם אלהים עשה את האדם. ולפי שהידים עסקניות הן למשמש כל מקום ולפיכך נצטוינו ורחצו אהרן ובניו ממנו את ידיהם ואת רגליהם כדי לטהרם מהיסח הדעת כי סילוק הדעת פוסל בידים לאכל לחם שנאמר ככה יאכלו בני ישראל את לחמם טמא בגוים, והבן זה. וכל שכן בבואם אל אהל מועד (עט') או בגשתם אל המזבח. ולפיכך מים בקומו מן המטה שחרית המבטלן אוחזתו שבת פירשו רז"ל רוח ביטול האיברים כי יסתלק ממנו רוח אלהים חיים וחל עליו רוח מתים ולפיכך לא ישליכום במקום מדרך בני אדם כי רוח המתים השוכנת על בני אדם בהיותם ישנים אזי הם דומים למתים ולפיכך לא יקבל אדם מים אלא ממי שכבר נטל ונסתלק ממנו רוח המתים ולפיכך אמרו רז"ל המזלזל בנטילת ידים סופו לבא לידי עניות כי עני חשוב כמת והמת נקרא עני ורש שנאמר לועג לרש חרף עושהו *[עי' ברכות יח.]. ולפיכך מים שלפני הסעודה צריכין כלי עליון רמז לכלי עליון הטהור הנקרא כיור (חסד) ואין צריך לכלי תחתון כי לא שרה עליהם רוח טומאה, אבל ידים מלוכלכות שורה עליהן רוח טומאה, ולכן מים אחרונים צריכין כלי תחתון (עט') כדי לקבלן שלא יעברו עליהן בני אדם וכל ראוי לגבי המזבח (עטרת) צריך מים כי בו תהיה קנאה לתמורות ולפיכך והיה כאשר ירים משה ידו וגבר ישראל (תפ'). תימה גדול למה אמר ידו ולא אמר ידיו והלא אמר ויהי ידיו אמונה עד בוא השמש (תפ') כי אין נשיאות כפים בלילה. אלא מכאן אמרו (בס' הבהיר) שאסור לו לאדם להיות ידיו פרושות לשמים ג' שעות ולפיכך הרים יד ימין כדי להשפיל כח יד שמאל של עשו הבא מיצחק ולא אוכל לבאר. ולכיכך ברכת כהנים בנשיאות כפים כמספר עשר אצבעות כמספר עשרת הדברים, והנה ישראל (ת"ת) נושא כפיו בעשור לחודש השביעי ואזי הוא יום סליחה וכפרה לכל שבי פשע, וביום עשירי בניסן הוא מקחו של קרבן פסח שנאמר בעשור לחדש הזה ויקחו להם איש שה לבית אבות, והוא סימן גאולה ולעשות שפטים באלהי העמים, ובעשירי באב נשא ידיו עמלק וכן בי' טבת. והבן זה כי ט' באב ותעניתו היה ראוי להיותו בעשירי, ועיין בגמרא דתענית:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:3:2
@@ -47384,7 +47384,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:2)
 
 
-**יס"ב כמספר עשר אצבעות**שנאמר כי אראה שמיך מעשה אצבעותיך ירח וכוכבים אשר כוננת א"כ יראה כי גלגלי הספירות הם עשר והם מעשה של עשר אצבעות ומה שנאמר וימיני טפחה שמים שיראה כאילו בטפח נעשו ואומר ושמים בזרת תכן ואומר ומעשה ידיך שמים שיראה כאילו בשתי ידים נעשו. האמת הוא כי יש שמים לשמים וכל אחד מהם לפי מעלתו.
+**יס"ב כמספר עשר אצבעות** שנאמר כי אראה שמיך מעשה אצבעותיך ירח וכוכבים אשר כוננת א"כ יראה כי גלגלי הספירות הם עשר והם מעשה של עשר אצבעות ומה שנאמר וימיני טפחה שמים שיראה כאילו בטפח נעשו ואומר ושמים בזרת תכן ואומר ומעשה ידיך שמים שיראה כאילו בשתי ידים נעשו. האמת הוא כי יש שמים לשמים וכל אחד מהם לפי מעלתו.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:3:3
@@ -47400,7 +47400,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:4)
 
 
-**חמש כנגד חמש.**הם חמש ספירות עליונות והם כח"ב ג"ג כנגד ת"ת נהי"מ כי אלו העליונות כמו הנפש והתחתונים כעין גשם כדי לקבל כח עליון. וי"מ חמש כנגד חמש כתר **א'** חכמה **ב'** חסד **ג'** ת"ת **ד'** נצח **ה'**, כנגד חמש בג"ה י"מ ובין כח"ב ג"ג בינה מכרעת שהיא הלשון. ובין חמש שלמטה שהם תפארת נצח הוד יסוד מלכות יסוד הברית מכריע בין נצח והוד כי הוא מקבל משניהם ולפיכך (השני) [אצ"ל המשיל] הנה הבינה שהיא כעין הלשון בפה שמוציאה מה שעלה במחשבה כן הבינה מכרעת בין עולם אשר ממעל לו ובין עולם אשר מתחת לו כי היא מקבלת מלמעלה ומשפעת למטה אבל לפי סדר הספירות ר"ל גלגלי המרכבה כי עשר גלגלים של גלגל הבינה מכריע ביניהם בין עולם הגלגלים העליונים אשר לא ייוחס אליהם צד גשמות כל עיקר, כן צד הבינה היא ממוצעת בין עולם השכלים ובין עולם כחי הגשם כן הלשון הוא ממוצע ר"ל בדיבורו בין עולם השכלים ר"ל המחשבה והחכמה אשר עוררוהו לדבר כדי להביא הנחשב מתהו אל ממש כדרך שכ"ע וחכמה מעוררים הבינה ליצירה, וכן בענין היסוד כי הוא ממוצע בין עולם המושכל ובין עולם המוטבע והם מעוררים את היסוד להוציא ההתעוררות לפועל כדרך שההרהור נולד באדם מכח הראיה והמחשבה ומתוך כך יתעורר הכלי המיוחד ויתמלא מרוח אלהים חיים להוציא את ההרהור לפועל מתהו אל ממש ולעשות אינו ישנו. ואל תתמה בהיות כח אחד בעצמו פעמים נקרא בשם גשם ופעמים בשם שכל כי מלת גשם ושכל נאמר בהצטרף והמשל בזה כי השמים בעלי הכוכבים הנפרדים נקראים שכלים כנגד היסודות ומה שהורכב מהם ונקראים גשמים גמורים בערך השכלים:
+**חמש כנגד חמש.** הם חמש ספירות עליונות והם כח"ב ג"ג כנגד ת"ת נהי"מ כי אלו העליונות כמו הנפש והתחתונים כעין גשם כדי לקבל כח עליון. וי"מ חמש כנגד חמש כתר **א'** חכמה **ב'** חסד **ג'** ת"ת **ד'** נצח **ה'**, כנגד חמש בג"ה י"מ ובין כח"ב ג"ג בינה מכרעת שהיא הלשון. ובין חמש שלמטה שהם תפארת נצח הוד יסוד מלכות יסוד הברית מכריע בין נצח והוד כי הוא מקבל משניהם ולפיכך (השני) [אצ"ל המשיל] הנה הבינה שהיא כעין הלשון בפה שמוציאה מה שעלה במחשבה כן הבינה מכרעת בין עולם אשר ממעל לו ובין עולם אשר מתחת לו כי היא מקבלת מלמעלה ומשפעת למטה אבל לפי סדר הספירות ר"ל גלגלי המרכבה כי עשר גלגלים של גלגל הבינה מכריע ביניהם בין עולם הגלגלים העליונים אשר לא ייוחס אליהם צד גשמות כל עיקר, כן צד הבינה היא ממוצעת בין עולם השכלים ובין עולם כחי הגשם כן הלשון הוא ממוצע ר"ל בדיבורו בין עולם השכלים ר"ל המחשבה והחכמה אשר עוררוהו לדבר כדי להביא הנחשב מתהו אל ממש כדרך שכ"ע וחכמה מעוררים הבינה ליצירה, וכן בענין היסוד כי הוא ממוצע בין עולם המושכל ובין עולם המוטבע והם מעוררים את היסוד להוציא ההתעוררות לפועל כדרך שההרהור נולד באדם מכח הראיה והמחשבה ומתוך כך יתעורר הכלי המיוחד ויתמלא מרוח אלהים חיים להוציא את ההרהור לפועל מתהו אל ממש ולעשות אינו ישנו. ואל תתמה בהיות כח אחד בעצמו פעמים נקרא בשם גשם ופעמים בשם שכל כי מלת גשם ושכל נאמר בהצטרף והמשל בזה כי השמים בעלי הכוכבים הנפרדים נקראים שכלים כנגד היסודות ומה שהורכב מהם ונקראים גשמים גמורים בערך השכלים:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:3:5
@@ -47408,7 +47408,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:5)
 
 
-**יס"ב במספר י' אצבעות.**הנה בחושים שהם ראיה שמיעה ריח לעיטה משוש כנגדם בדמיון כח אלו הה' חושים כי אדם ידמה ראיה שמיעה ריח לעיטה משוש גם בחלום.
+**יס"ב במספר י' אצבעות.** הנה בחושים שהם ראיה שמיעה ריח לעיטה משוש כנגדם בדמיון כח אלו הה' חושים כי אדם ידמה ראיה שמיעה ריח לעיטה משוש גם בחלום.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:3:6
@@ -47432,7 +47432,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:3:8)
 
 
-**במספר עשר אצבעות.**אע"פ שיש בנבראים מי שאצבעותיו יתרים כד"א ואצבעות ידיו ואצבעות רגליו שש ושש אין עיקרו אלא עשר כי הוא כולל כל הקדושות וכל המספרים, ולהיות אדם נעשה בצלם אלהים להיות למשכן לו שנאמר ואחר עורי נקפו זאת ומבשרי אחזה אלוה אם כן יש לך להבין מזה כשם שה' אצבעות מימין וה' אצבעות משמאל כולם מתפצלים מן האמצע שהוא הלב (תפארת) כי הוא תחלת היצירה וממנו משתלחים האיברים לכל צד ליד ימין ושמאל כד"א וברית יחיד מכוונת באמצע ר"ל בלב כי הוא שרש לכל המתפצלים כן ביס"ב אע"פ שיראה התפצלותם לכח רבים אין הרבים רבים אלא מכח אחד הגמור ר"ל תפארת וכנגד זה תמצא שכל האצבעות חוזרים להיות לכף אחת בימין ולכף אחת בשמאל ושתי הכפות לשתי זרועות ושתי זרועות מתיחדות ללב וכן ברגלים הנה האמצע ושרש שתי הרגלים מעידים על יחוד עולם עליון ועל יחוד עולם תחתון ולהיות הפה דוגמת יו"ד חקוקה ובו קשורים כ"ב אותיות מיוחדות בלשון ובו נבראת הבריה כמו שאמרו רז"ל רבא ברא גברא וכן במילה דוגמת יו"ד ובו מצטייר עובר הנעשה בתמונת כל היצורים באמ"ש בג"ד כפר"ת הו"ז חט"י לנ"ס עצ"ק והלשון דוגמת ו' וכן הצינורות שלמטה ולא אוכל לבאר אלא שהתשעה לזכר ועשר עם הנקבה והמשכיל ידום. ולכן נאמר במלת לשון שבו קשור הכל ובמלת המעור שבו קשור הכל והבן זה. ופירוש ענין אמרו וברית יחיד מכוונת באמצע רומז אל היות הספירות כולם מעורבות מאמ"ש וטבעיהם ולפיכך פעמים נהפכת מדת הרחמים לדין ופעמים מדת הדין לרחמים ואין בכל הספירות פשוט גמור רק כ"ע שאם יהיה החסד רק בטבע המים לבד א"א לה ליהפך למדת הדין וכן אילו יהיה מדת הגבורה מיוחדת לאש בלבד אי אפשר לה ליהפך למדת הרחמים כי המים הפך האש וגדר ההפכים הם שני דברים אשר הם בתכלית הריחוק במציאות וכל אחד מהם בקצה האחרון מן האחר ולא יהיו בנושא אחד ברגע אחד ולכן מחוייב להיות כח האש יש בו כח מים וכח מים יש בו כח האש. ולפיכך שנינו וברית יחיד בספירות ר"ל היות שתי התמורות מתיחדות בכח אחד ר"ל בתפארת אשר הוא אמצע בין הגדולה והגבורה לעד כי אינם שני הפכים. וכן הלשון המכריע בין עולם העליון ובין עולם התחתון לעד כי אינם שני הפכים כי הלשון (בינה) מקבל ומשפיע וכן היסוד מכריע בין נצח והוד להודיע שאינם שני הפכים. וכן המלכות מקבלת מכולם להודיע יסוד אלהינו ית' וית', ויהיה פירוש מכוונת מסודרת, וי"מ מכוונת מלשון וכוין פתיחין ליה בעליתיה, פירוש חלונות וצנורות. ואמנם אמרו מכוונת ל' נקבה ולא אמר מכוון רומז אל סוד העטרת שכשם שיש יחוד בין יסודי אמ"ש שבי"ס כן יש יחוד בין אמ"ש שבעטרה ואמר שיחודה תהיה באמצע ר"ל תפארת ובמלא הלשון ר"ל בדבור הנאצל בלשון ר"ל בבינה, וענין מלה מלשון דבור כדתנן קול ורוח ודיבור זהו רוח הקדש ורומז אל החכמה כמד"א כי אין מלה בלשוני (כ"ע חכמה בינה) ואומר כי יחוד הה"א אחרונה עד תפארת בינה וחכמה וכ"ע בכללה ר"ל יו"ד ה"א ו"ו עד כל אלו המעלות מתיחדת העטרה ולכן אמר מכוונת ולא אמר מכוון. ואמר ובמלת המעור יש מפרשים שגם כן הוא רומז אל הדיבור אשר נאצל מיסוד אל העטרת אמנם אין לשון מעור נופל על דבור. ולכן י"מ ובמילת המעור מלשון וימל אברהם, ופירוש במילה אשר במעור כי כאשר יחתוך מן המעור שהוא הברית הערלה והן התמורות אזי ברית יחיד עטרת ביסוד ותפארת מכוונת ויהי מעור מלשון מעורה בטרפשין, פירוש מחובר וקשור. ולהיות היסוד קשור בקשר העטרה וכן העטרת קשורה בברית ה' נקרא מעור.
+**במספר עשר אצבעות.** אע"פ שיש בנבראים מי שאצבעותיו יתרים כד"א ואצבעות ידיו ואצבעות רגליו שש ושש אין עיקרו אלא עשר כי הוא כולל כל הקדושות וכל המספרים, ולהיות אדם נעשה בצלם אלהים להיות למשכן לו שנאמר ואחר עורי נקפו זאת ומבשרי אחזה אלוה אם כן יש לך להבין מזה כשם שה' אצבעות מימין וה' אצבעות משמאל כולם מתפצלים מן האמצע שהוא הלב (תפארת) כי הוא תחלת היצירה וממנו משתלחים האיברים לכל צד ליד ימין ושמאל כד"א וברית יחיד מכוונת באמצע ר"ל בלב כי הוא שרש לכל המתפצלים כן ביס"ב אע"פ שיראה התפצלותם לכח רבים אין הרבים רבים אלא מכח אחד הגמור ר"ל תפארת וכנגד זה תמצא שכל האצבעות חוזרים להיות לכף אחת בימין ולכף אחת בשמאל ושתי הכפות לשתי זרועות ושתי זרועות מתיחדות ללב וכן ברגלים הנה האמצע ושרש שתי הרגלים מעידים על יחוד עולם עליון ועל יחוד עולם תחתון ולהיות הפה דוגמת יו"ד חקוקה ובו קשורים כ"ב אותיות מיוחדות בלשון ובו נבראת הבריה כמו שאמרו רז"ל רבא ברא גברא וכן במילה דוגמת יו"ד ובו מצטייר עובר הנעשה בתמונת כל היצורים באמ"ש בג"ד כפר"ת הו"ז חט"י לנ"ס עצ"ק והלשון דוגמת ו' וכן הצינורות שלמטה ולא אוכל לבאר אלא שהתשעה לזכר ועשר עם הנקבה והמשכיל ידום. ולכן נאמר במלת לשון שבו קשור הכל ובמלת המעור שבו קשור הכל והבן זה. ופירוש ענין אמרו וברית יחיד מכוונת באמצע רומז אל היות הספירות כולם מעורבות מאמ"ש וטבעיהם ולפיכך פעמים נהפכת מדת הרחמים לדין ופעמים מדת הדין לרחמים ואין בכל הספירות פשוט גמור רק כ"ע שאם יהיה החסד רק בטבע המים לבד א"א לה ליהפך למדת הדין וכן אילו יהיה מדת הגבורה מיוחדת לאש בלבד אי אפשר לה ליהפך למדת הרחמים כי המים הפך האש וגדר ההפכים הם שני דברים אשר הם בתכלית הריחוק במציאות וכל אחד מהם בקצה האחרון מן האחר ולא יהיו בנושא אחד ברגע אחד ולכן מחוייב להיות כח האש יש בו כח מים וכח מים יש בו כח האש. ולפיכך שנינו וברית יחיד בספירות ר"ל היות שתי התמורות מתיחדות בכח אחד ר"ל בתפארת אשר הוא אמצע בין הגדולה והגבורה לעד כי אינם שני הפכים. וכן הלשון המכריע בין עולם העליון ובין עולם התחתון לעד כי אינם שני הפכים כי הלשון (בינה) מקבל ומשפיע וכן היסוד מכריע בין נצח והוד להודיע שאינם שני הפכים. וכן המלכות מקבלת מכולם להודיע יסוד אלהינו ית' וית', ויהיה פירוש מכוונת מסודרת, וי"מ מכוונת מלשון וכוין פתיחין ליה בעליתיה, פירוש חלונות וצנורות. ואמנם אמרו מכוונת ל' נקבה ולא אמר מכוון רומז אל סוד העטרת שכשם שיש יחוד בין יסודי אמ"ש שבי"ס כן יש יחוד בין אמ"ש שבעטרה ואמר שיחודה תהיה באמצע ר"ל תפארת ובמלא הלשון ר"ל בדבור הנאצל בלשון ר"ל בבינה, וענין מלה מלשון דבור כדתנן קול ורוח ודיבור זהו רוח הקדש ורומז אל החכמה כמד"א כי אין מלה בלשוני (כ"ע חכמה בינה) ואומר כי יחוד הה"א אחרונה עד תפארת בינה וחכמה וכ"ע בכללה ר"ל יו"ד ה"א ו"ו עד כל אלו המעלות מתיחדת העטרה ולכן אמר מכוונת ולא אמר מכוון. ואמר ובמלת המעור יש מפרשים שגם כן הוא רומז אל הדיבור אשר נאצל מיסוד אל העטרת אמנם אין לשון מעור נופל על דבור. ולכן י"מ ובמילת המעור מלשון וימל אברהם, ופירוש במילה אשר במעור כי כאשר יחתוך מן המעור שהוא הברית הערלה והן התמורות אזי ברית יחיד עטרת ביסוד ותפארת מכוונת ויהי מעור מלשון מעורה בטרפשין, פירוש מחובר וקשור. ולהיות היסוד קשור בקשר העטרה וכן העטרת קשורה בברית ה' נקרא מעור.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:3:9
@@ -47459,7 +47459,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:1)
 
 
-**יס"ב עשר ולא תשע עשר ולא אחת עשרה.**פירוש אחר שפירש לך יס"ב בעולם וכן בשנה וכן בנפש, חזר ופירש לך שעליהם אין להוסיף וממנו אין לגרוע אע"פ שיש בנבראים פחות מיו"ד אצבעות או יתר על יו"ד אצבעות אמר לך שאין עיקרן אלא יו"ד. ובא להזהירך על כ"ע אע"פ שאינו מושג לפיכך נקרא אין מ"מ מציאות יש בו לעצמו ולפיכך אמר עשר ולא תשע שלא תאמר אחר שכ"ע אינו מושג כמו עילת העילות שמא חס ושלום לא יהיה כ"ע [במספר] לכך אמר עשר ולא תשע שלא להוציא כ"ע מן הספירות. וכן בא להזהירך אחר שכל הספירות נשלמו ביסוד ואין בעטרת דבר מחודש אם כן שמא ח"ו תאמר תשע ספירות הן ולא עשר לפיכך אמר עשר ולא תשע שאין להפריד כ"ע מן הספירות ולא עטרה מן הספירות אע"פ שאין בה רק צורת תבנית תשע ספירות שעליה כי כל המספרים נכללים בעשר:
+**יס"ב עשר ולא תשע עשר ולא אחת עשרה.** פירוש אחר שפירש לך יס"ב בעולם וכן בשנה וכן בנפש, חזר ופירש לך שעליהם אין להוסיף וממנו אין לגרוע אע"פ שיש בנבראים פחות מיו"ד אצבעות או יתר על יו"ד אצבעות אמר לך שאין עיקרן אלא יו"ד. ובא להזהירך על כ"ע אע"פ שאינו מושג לפיכך נקרא אין מ"מ מציאות יש בו לעצמו ולפיכך אמר עשר ולא תשע שלא תאמר אחר שכ"ע אינו מושג כמו עילת העילות שמא חס ושלום לא יהיה כ"ע [במספר] לכך אמר עשר ולא תשע שלא להוציא כ"ע מן הספירות. וכן בא להזהירך אחר שכל הספירות נשלמו ביסוד ואין בעטרת דבר מחודש אם כן שמא ח"ו תאמר תשע ספירות הן ולא עשר לפיכך אמר עשר ולא תשע שאין להפריד כ"ע מן הספירות ולא עטרה מן הספירות אע"פ שאין בה רק צורת תבנית תשע ספירות שעליה כי כל המספרים נכללים בעשר:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:2
@@ -47467,7 +47467,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:2)
 
 
-**עשר ולא אחת עשרה.**בא להזהירך שלא תעלה על דעתך לומר כמו שכ"ע אע"פ שאינו מושג הוא בכלל הספירות כן ג"כ עילת העילות אע"פ שאינו מושג יהיה בכלל הספירות ולכן אמר עשר ולא י"א שלא תמנה עילת העילות בכלל הספירות:
+**עשר ולא אחת עשרה.** בא להזהירך שלא תעלה על דעתך לומר כמו שכ"ע אע"פ שאינו מושג הוא בכלל הספירות כן ג"כ עילת העילות אע"פ שאינו מושג יהיה בכלל הספירות ולכן אמר עשר ולא י"א שלא תמנה עילת העילות בכלל הספירות:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:3
@@ -47475,7 +47475,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:3)
 
 
-**ואמר הבן בחכמה,**אמר כשתסתכל ביו"ד (חכמה) וקוצו (כ"ע) צריך אתה לחקור מכח היו"ד אל תכלית איך הבינה שהיא ה"א עליונה נחקקת בכח היו"ד (החכמה) ואיך היא וכל אצילותיה נפעלות מכח החכמה. ולכן לא אמר חכם בחכמה אלא הבן בחכמה פירוש המשך משך הבינה מן החכמה כי רוח אלהים (בינה):
+**ואמר הבן בחכמה,** אמר כשתסתכל ביו"ד (חכמה) וקוצו (כ"ע) צריך אתה לחקור מכח היו"ד אל תכלית איך הבינה שהיא ה"א עליונה נחקקת בכח היו"ד (החכמה) ואיך היא וכל אצילותיה נפעלות מכח החכמה. ולכן לא אמר חכם בחכמה אלא הבן בחכמה פירוש המשך משך הבינה מן החכמה כי רוח אלהים (בינה):
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:4
@@ -47483,7 +47483,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:4)
 
 
-**וחכם בבינה.**פירוש וכאשר [הגעת לדעת] בכח ה"א העליונה שרשה שאתה חייב להודות שכל כחות אשר בבינה המצואים בעיניך בבינה שכולם באו לבינה מן החכמה ולכן לא אמר הבן בבינה אלא וחכם בבינה, וסוד הבן בחכמה שנאמר להקשיב לחכמה אזניך תטה לבך לתבונה, פירוש בהסתכלך בחכמה מתוכה בעצמך תטה לבך לתבונה לידע מאי זה מקור שבחכמה הבינה נובעת. ואומר אשרי אדם מצא חכמה ואדם יפיק תבונה, פירוש מוציא תבונה מתוך החכמה, ואומר ראשית חכמה קנה חכמה ובכל קנינך קנה בינה. וחכם בבינה שנאמר בשפתי נבון תמצא חכמה ושבט לגו חסר לב:
+**וחכם בבינה.** פירוש וכאשר [הגעת לדעת] בכח ה"א העליונה שרשה שאתה חייב להודות שכל כחות אשר בבינה המצואים בעיניך בבינה שכולם באו לבינה מן החכמה ולכן לא אמר הבן בבינה אלא וחכם בבינה, וסוד הבן בחכמה שנאמר להקשיב לחכמה אזניך תטה לבך לתבונה, פירוש בהסתכלך בחכמה מתוכה בעצמך תטה לבך לתבונה לידע מאי זה מקור שבחכמה הבינה נובעת. ואומר אשרי אדם מצא חכמה ואדם יפיק תבונה, פירוש מוציא תבונה מתוך החכמה, ואומר ראשית חכמה קנה חכמה ובכל קנינך קנה בינה. וחכם בבינה שנאמר בשפתי נבון תמצא חכמה ושבט לגו חסר לב:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:5
@@ -47491,7 +47491,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:5)
 
 
-**בחון בהם.**פירוש כאשר אתה מתעסק בחכמה ובבינה, בחון, כלומר יש לך לבחון ולזקק ולעמוד על תכלית ושרש של גדולה וגבורה כיצד היה שרשם בחכמה ובבינה כי הבחינה והצירוף משמעות אחד להם והוא לזקק ולברר שנאמר וצרפתים כצרוף את הכסף (חסד) ובחנתים כבחון את הזהב. ולפיכך אמר בחון בהם, פירוש באצילות הנמשך לחכמה ובינה, והן הגדולה והגבורה איך היה שרשם בחכמה ובינה:
+**בחון בהם.** פירוש כאשר אתה מתעסק בחכמה ובבינה, בחון, כלומר יש לך לבחון ולזקק ולעמוד על תכלית ושרש של גדולה וגבורה כיצד היה שרשם בחכמה ובבינה כי הבחינה והצירוף משמעות אחד להם והוא לזקק ולברר שנאמר וצרפתים כצרוף את הכסף (חסד) ובחנתים כבחון את הזהב. ולפיכך אמר בחון בהם, פירוש באצילות הנמשך לחכמה ובינה, והן הגדולה והגבורה איך היה שרשם בחכמה ובינה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:6
@@ -47499,7 +47499,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:6)
 
 
-**וחקור מהם.**פירוש כאשר הגעת לדעת שרשי הגדולה והגבורה בחכמה ובינה עוד חייב אתה לחקור מן הגדולה והגבורה אשר השגת בחכמה איך היו הנצח וההוד בכח החכמה והבינה עד שהיו ראויים לצאת מכח גדולה וגבורה שבהם, ולכן אמר וחקור מהם ולא אמר וחקור בהם כמו שאמר בחון בהם:
+**וחקור מהם.** פירוש כאשר הגעת לדעת שרשי הגדולה והגבורה בחכמה ובינה עוד חייב אתה לחקור מן הגדולה והגבורה אשר השגת בחכמה איך היו הנצח וההוד בכח החכמה והבינה עד שהיו ראויים לצאת מכח גדולה וגבורה שבהם, ולכן אמר וחקור מהם ולא אמר וחקור בהם כמו שאמר בחון בהם:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:7
@@ -47507,7 +47507,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:7)
 
 
-**העמד דבר על בוריו.**פי' דבר שנאמר לפניו ילך דבר ונאמר נכבדות מדובר בך שהוא מלשון כבוד (עטרת) שנאמר אז דברת בחזון לחסידך וצוה אותך כשתגיע לכל אלו המעלות אזי יש לך להסתכל בעטרת שבחכמה ולידע מקורה ולהעמידה על משענתו ר"ל יסוד כי תרגום של משענתו בוריו:
+**העמד דבר על בוריו.** פי' דבר שנאמר לפניו ילך דבר ונאמר נכבדות מדובר בך שהוא מלשון כבוד (עטרת) שנאמר אז דברת בחזון לחסידך וצוה אותך כשתגיע לכל אלו המעלות אזי יש לך להסתכל בעטרת שבחכמה ולידע מקורה ולהעמידה על משענתו ר"ל יסוד כי תרגום של משענתו בוריו:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:8
@@ -47515,7 +47515,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:8)
 
 
-**והשב יוצר על מכונו.**פירוש תן לרחמים (ת"ת) הנקרא יוצר כח תשובה (בינה) מכונו אלו נו"ה, וכל אלו המעלות בכחות החכמה והבינה. ועל הנפש אמר **יס"ב עשר ולא תשע**פי' שלא תוציא הגודל מכלל האצבעות כיון שאינו עומד בשורת שאר האצבעות הרי חסרו ממספר עשר בא להזהירך שעשר אצבעות הן ואין חסר במספר עשר בנפש. **עשר ולא י"א**שלא תאמר ששני המכריעין יעלו במספר י"א בעליונים עם הלשון וי"א בתחתונים פירוש עם המעור לכן הזהירך ואמר עשר ולא אחד עשר. וי"מ עשר ולא תשע ידענו כי גודל היד אינו עומד בכלל שורת האצבעות וגודל של הרגלים הוא עומד בכלל שורת האצבעות שמא תאמר שגודל של יד שאינו עומד בסדר האצבעות שאין במספר אצבעות היד והרגל רק תשע בא להזהירך עשר ולא תשע בצד ימין ר"ל ביד ימין וברגל ימין, עשר ולא תשע ביד שמאל וברגל שמאל. עשר ולא י"א שלא תאמר שהלשון מצטרף עם האצבעות ויהיו י"א או שהמעור מצטרף עם האצבעות ויהיו י"א לכך נאמר עשר ולא י"א. יס"ב כמספר עשר אצבעות עשר ולא י"א. וצא"ל כי מספר י"ס כמו שהם בעולם וכמו שהם בנפש כך בשנה. וי"ס של עולם הם י' גלגלי המרכבה וי"ס שבנפש הם י' איברים פשוטים או י' אצבעות. וי"ס שבשנה לא נתפרש בכל ס"י מהותם וענינם. וצא"ל שהשנה היא הזמן והזמן הוא עיון בתנועה סבובית בקדימה ואיחור ומספרה. והמספר ישוער לפי תנועת הגלגלים עשרה וכל אחד מהם יש לו תנועה מיוחדת לפיכך תשוער השנה והזמן בכל גלגל וספירת תנועתה. והמשל בזה הנה הלבנה שנה שלה הוא בשנותה להקיף הגלגל וזמן הקפתה בכל הגלגל כ"ז ימים כ"א שעות רל"ד חלקים ושנת החמה שס"ה ימים ו' שעות, וכן בכל גלגל וגלגל וכן בכל גלגלי המרכבה לפיכך נמצא ג"כ יס"ב בשנה. י' ולא ט' שלא תאמר כיון שהתנועה לכ"ע אינה מובנת ולא נודע אם שייך בה תנועה אם לאו שמא תאמר ח"ו שאין שייך בו מספר כל עיקר ויהיו ט' ספירות בשנה לבד לפיכך אמר עשר ולא תשע, ושמא תאמר כמו שכ"ע שאינו מושג בכלל מספר כן ג"כ עילת העילות יהיה בכלל מספר ויהיו י"א ח"ו ולפיכך אמר י' ולא י"א. **הבן בחכמה**לא אמר חכם בכ"ע לפי שהמחשבה אסורה להרהר שם הן בעולם הן בשנה הן בנפש שנאמר במופלא ממך אל תדרוש. וארז"ל מקצה השמים ועד קצה השמים אתה שואל ואי אתה שואל מה למעלה (כ"ע) מה למטה (שבעט') מה לפנים מה לאחור:
+**והשב יוצר על מכונו.** פירוש תן לרחמים (ת"ת) הנקרא יוצר כח תשובה (בינה) מכונו אלו נו"ה, וכל אלו המעלות בכחות החכמה והבינה. ועל הנפש אמר **יס"ב עשר ולא תשע** פי' שלא תוציא הגודל מכלל האצבעות כיון שאינו עומד בשורת שאר האצבעות הרי חסרו ממספר עשר בא להזהירך שעשר אצבעות הן ואין חסר במספר עשר בנפש. **עשר ולא י"א** שלא תאמר ששני המכריעין יעלו במספר י"א בעליונים עם הלשון וי"א בתחתונים פירוש עם המעור לכן הזהירך ואמר עשר ולא אחד עשר. וי"מ עשר ולא תשע ידענו כי גודל היד אינו עומד בכלל שורת האצבעות וגודל של הרגלים הוא עומד בכלל שורת האצבעות שמא תאמר שגודל של יד שאינו עומד בסדר האצבעות שאין במספר אצבעות היד והרגל רק תשע בא להזהירך עשר ולא תשע בצד ימין ר"ל ביד ימין וברגל ימין, עשר ולא תשע ביד שמאל וברגל שמאל. עשר ולא י"א שלא תאמר שהלשון מצטרף עם האצבעות ויהיו י"א או שהמעור מצטרף עם האצבעות ויהיו י"א לכך נאמר עשר ולא י"א. יס"ב כמספר עשר אצבעות עשר ולא י"א. וצא"ל כי מספר י"ס כמו שהם בעולם וכמו שהם בנפש כך בשנה. וי"ס של עולם הם י' גלגלי המרכבה וי"ס שבנפש הם י' איברים פשוטים או י' אצבעות. וי"ס שבשנה לא נתפרש בכל ס"י מהותם וענינם. וצא"ל שהשנה היא הזמן והזמן הוא עיון בתנועה סבובית בקדימה ואיחור ומספרה. והמספר ישוער לפי תנועת הגלגלים עשרה וכל אחד מהם יש לו תנועה מיוחדת לפיכך תשוער השנה והזמן בכל גלגל וספירת תנועתה. והמשל בזה הנה הלבנה שנה שלה הוא בשנותה להקיף הגלגל וזמן הקפתה בכל הגלגל כ"ז ימים כ"א שעות רל"ד חלקים ושנת החמה שס"ה ימים ו' שעות, וכן בכל גלגל וגלגל וכן בכל גלגלי המרכבה לפיכך נמצא ג"כ יס"ב בשנה. י' ולא ט' שלא תאמר כיון שהתנועה לכ"ע אינה מובנת ולא נודע אם שייך בה תנועה אם לאו שמא תאמר ח"ו שאין שייך בו מספר כל עיקר ויהיו ט' ספירות בשנה לבד לפיכך אמר עשר ולא תשע, ושמא תאמר כמו שכ"ע שאינו מושג בכלל מספר כן ג"כ עילת העילות יהיה בכלל מספר ויהיו י"א ח"ו ולפיכך אמר י' ולא י"א. **הבן בחכמה** לא אמר חכם בכ"ע לפי שהמחשבה אסורה להרהר שם הן בעולם הן בשנה הן בנפש שנאמר במופלא ממך אל תדרוש. וארז"ל מקצה השמים ועד קצה השמים אתה שואל ואי אתה שואל מה למעלה (כ"ע) מה למטה (שבעט') מה לפנים מה לאחור:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:9
@@ -47523,7 +47523,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:9)
 
 
-**והבן בחכמה.**בענין סוד הנפש. כבר ידענו כי המוח נחלק לג' חלקים המוקדם שקרוב למצח הוא בתכלית הרכות ובו יתדמו כל הדברים ובו יראו החלומות. והמוח אשר כנגד אמצעות בו יהיה כח השכלי ובו ישכיל ויקנה חכמות ובו יקנה כל המלאכות ובו כח המחשבי. והמוח שבאחורי הראש בו יהיה כח הזכרון והשמירה. והרוח הנפשיי אשר בין קרומי המוח הוא הנותן הדמיון והמחשבה.
+**והבן בחכמה.** בענין סוד הנפש. כבר ידענו כי המוח נחלק לג' חלקים המוקדם שקרוב למצח הוא בתכלית הרכות ובו יתדמו כל הדברים ובו יראו החלומות. והמוח אשר כנגד אמצעות בו יהיה כח השכלי ובו ישכיל ויקנה חכמות ובו יקנה כל המלאכות ובו כח המחשבי. והמוח שבאחורי הראש בו יהיה כח הזכרון והשמירה. והרוח הנפשיי אשר בין קרומי המוח הוא הנותן הדמיון והמחשבה.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:10
@@ -47539,7 +47539,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:11](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:11)
 
 
-**הבן בחכמה.**ולא אמר חכם בשכל לפי שהשכל מובדל ולא יצוייר בו שום כח מכחות הגשם אמנם כל כחות הגשמיים הנמצאים בנפש כולם יצויירו טרם עשייתן בחכמה. חכם בבינה וכל אלו התשעה כחות כלן נמצאות בכח הבינה אשר היא אמצעית בהן במוח:
+**הבן בחכמה.** ולא אמר חכם בשכל לפי שהשכל מובדל ולא יצוייר בו שום כח מכחות הגשם אמנם כל כחות הגשמיים הנמצאים בנפש כולם יצויירו טרם עשייתן בחכמה. חכם בבינה וכל אלו התשעה כחות כלן נמצאות בכח הבינה אשר היא אמצעית בהן במוח:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:12
@@ -47547,7 +47547,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:12)
 
 
-**בחון בהם.**פירוש יש לך לבחון כי הראיה והשמיעה והריח והטעם והמישוש והרצון אע"פ שהן פעולות שונות זו מזו כולן יוצאות ונובעות מכח החכמה והבינה שבאדם והם עצמם מכח עליון שהוא כח אחד ולפיכך כולם מכח אחד. ולפיכך יתדמו כל אלו המלאכות בחלום בחזיון לילה מבלי האיברים הנושאים להם:
+**בחון בהם.** פירוש יש לך לבחון כי הראיה והשמיעה והריח והטעם והמישוש והרצון אע"פ שהן פעולות שונות זו מזו כולן יוצאות ונובעות מכח החכמה והבינה שבאדם והם עצמם מכח עליון שהוא כח אחד ולפיכך כולם מכח אחד. ולפיכך יתדמו כל אלו המלאכות בחלום בחזיון לילה מבלי האיברים הנושאים להם:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:13
@@ -47555,7 +47555,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:13](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:13)
 
 
-**וחקור מהם.**פירוש אע"פ שיתפשטו כל אחד מהם לכלי המיוחד לו כמו הראיה לעינים והשמיעה לאזנים ואע"פ שאין ראיה לאזנים ואין שמיעה לעינים יש לך לחקור ולדעת שאלו החלוקים אינן מצד הכח הפשוט אלא מצד הכלים ולפיכך נאמר בכמה מקומות תמורות שמותיהן זה במקום זה כמו שנאמר ראה ריח בני. וכל העם רואים את הקולות:
+**וחקור מהם.** פירוש אע"פ שיתפשטו כל אחד מהם לכלי המיוחד לו כמו הראיה לעינים והשמיעה לאזנים ואע"פ שאין ראיה לאזנים ואין שמיעה לעינים יש לך לחקור ולדעת שאלו החלוקים אינן מצד הכח הפשוט אלא מצד הכלים ולפיכך נאמר בכמה מקומות תמורות שמותיהן זה במקום זה כמו שנאמר ראה ריח בני. וכל העם רואים את הקולות:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:14
@@ -47563,7 +47563,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:14](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:14)
 
 
-**והעמד דבר על בוריו.**פירוש כל פעולה ופעולה מפעולות הנפש צריך אתה להעמידה על שרש מציאותה בכח העליון אשר בנפש:
+**והעמד דבר על בוריו.** פירוש כל פעולה ופעולה מפעולות הנפש צריך אתה להעמידה על שרש מציאותה בכח העליון אשר בנפש:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:15
@@ -47571,7 +47571,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:15](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:15)
 
 
-**והשב יוצר על מכונו.**פירוש מתוך הנפש תוכל להבחין איך יוצר הכל (תפארת) פועל בכל המכונות ומשלח לכל אחד מהם כחותיו:
+**והשב יוצר על מכונו.** פירוש מתוך הנפש תוכל להבחין איך יוצר הכל (תפארת) פועל בכל המכונות ומשלח לכל אחד מהם כחותיו:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:16
@@ -47579,7 +47579,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:16](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:16)
 
 
-**עשר ספירות בלימה עשר ולא תשע.**פירוש הנה אם נסדר חלקי צד הימין של [בעל] הנפש וחלקי שמאל של בעל הנפש הנה בזרוע הימנית והרגל הימנית יש בהם עשר אצבעות ולא תשע שלא תוציא גודל היד שאינו עומד בסדר האצבעות מן המספר ויש בהם ששה פרקים ועם הגוף של צד ימין ז' וברית מילה מכרעת יסוד מכריע בין שלשה עליונים לשלשה תחתונים ובין חמשה אצבעות עליונות לחמשה שלמטה ונקרא גם כן אצבע כמו שאמרו רז"ל לא כל האצבעות שוות. ולפיכך י' ולא י"א ולא ז' ולא ו' ולא ג' ולא ב' והם יד ורגל והברית י"ב ולא י"ג והם ששה פרקים של יד ורגל ימין ששה פרקים של יד ורגל שמאל:
+**עשר ספירות בלימה עשר ולא תשע.** פירוש הנה אם נסדר חלקי צד הימין של [בעל] הנפש וחלקי שמאל של בעל הנפש הנה בזרוע הימנית והרגל הימנית יש בהם עשר אצבעות ולא תשע שלא תוציא גודל היד שאינו עומד בסדר האצבעות מן המספר ויש בהם ששה פרקים ועם הגוף של צד ימין ז' וברית מילה מכרעת יסוד מכריע בין שלשה עליונים לשלשה תחתונים ובין חמשה אצבעות עליונות לחמשה שלמטה ונקרא גם כן אצבע כמו שאמרו רז"ל לא כל האצבעות שוות. ולפיכך י' ולא י"א ולא ז' ולא ו' ולא ג' ולא ב' והם יד ורגל והברית י"ב ולא י"ג והם ששה פרקים של יד ורגל ימין ששה פרקים של יד ורגל שמאל:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:4:17
@@ -47587,7 +47587,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:17](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:4:17)
 
 
-**הבן בחכמה.**כי הבינה מכרעת בין כתר עליון וחכמה כי היא מקבלת משתיהן, וחכם בבינה כי החכמה מקבלת מצד מכתר עליון ומשפעת מצד לבינה כן גם כן בנפש יש חלקים שמקבלים ויש מהן שמשפיעים ויש מהן שיחשבו למספר אמ"ש ר"ל שלש ונחשבו ג"כ למספר בג"ד כפר"ת ר"ל למספר ז' ויחשבו גם כן למספר הו"ז חט"י לנ"ס עצ"ק וכל אלו להעמיד דבר על בוריו ולהושיב יוצר על מכונו:
+**הבן בחכמה.** כי הבינה מכרעת בין כתר עליון וחכמה כי היא מקבלת משתיהן, וחכם בבינה כי החכמה מקבלת מצד מכתר עליון ומשפעת מצד לבינה כן גם כן בנפש יש חלקים שמקבלים ויש מהן שמשפיעים ויש מהן שיחשבו למספר אמ"ש ר"ל שלש ונחשבו ג"כ למספר בג"ד כפר"ת ר"ל למספר ז' ויחשבו גם כן למספר הו"ז חט"י לנ"ס עצ"ק וכל אלו להעמיד דבר על בוריו ולהושיב יוצר על מכונו:
 
 
 
@@ -47598,7 +47598,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:1)
 
 
-**עשר ספירות בלימה מדתן עשר שאין להם סוף.**בא לומר אע"פ שנתן בהם שיעור במספר עשר אותו שיעור שנתן להם אין לו סוף ולא תכלית לפי שמספר עשר הוא כולל כל המספרים ובלי ספק כן ההווים והנפסדים אשר אין להם סוף כולם מתגלגלים באלו המספרים ולפי שיש ענפים לכל אחד מי"ס וענפים לענפים שנאמר היש מספר לגדודיו וכולם נכללו בכלל עשר ולפיכך אמר עשר שאין להם סוף, ולפי שהמוטבע (עטרת) מן המורגש (תפארת) והמורגש מן המושכל (בינה) והמושכל מן הנעלם והנעלם אין לו סוף ולפיכך אמר עשר שאין להם סוף כי אין סוף שהוא עילת העילות מתיחד בכולם וממנו הם משתלשלים כי כל מה שיתעלה העיון ממדרגה למדרגה תהיה המדרגה העליונה יותר דקה ממדרגה שלמטה הימנה כך עולה ומתדקדק עד אין סוף. ולפי שעילת העילות לא יקרב ולא ירחק לדבר מן הדברים אך הוא שוה בכל י"ס ולפיכך אמר עשר שאין להם סוף:
+**עשר ספירות בלימה מדתן עשר שאין להם סוף.** בא לומר אע"פ שנתן בהם שיעור במספר עשר אותו שיעור שנתן להם אין לו סוף ולא תכלית לפי שמספר עשר הוא כולל כל המספרים ובלי ספק כן ההווים והנפסדים אשר אין להם סוף כולם מתגלגלים באלו המספרים ולפי שיש ענפים לכל אחד מי"ס וענפים לענפים שנאמר היש מספר לגדודיו וכולם נכללו בכלל עשר ולפיכך אמר עשר שאין להם סוף, ולפי שהמוטבע (עטרת) מן המורגש (תפארת) והמורגש מן המושכל (בינה) והמושכל מן הנעלם והנעלם אין לו סוף ולפיכך אמר עשר שאין להם סוף כי אין סוף שהוא עילת העילות מתיחד בכולם וממנו הם משתלשלים כי כל מה שיתעלה העיון ממדרגה למדרגה תהיה המדרגה העליונה יותר דקה ממדרגה שלמטה הימנה כך עולה ומתדקדק עד אין סוף. ולפי שעילת העילות לא יקרב ולא ירחק לדבר מן הדברים אך הוא שוה בכל י"ס ולפיכך אמר עשר שאין להם סוף:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:2
@@ -47606,7 +47606,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:2)
 
 
-**עומק ראשית.**פירוש ראשית היא החכמה שנאמר ראשית חכמה יראת ה' כי היא ראשית כל הנמצאים והיא (כביכול) כעין החומר לצורה וכעין הנקודה שהיא אות יו"ד שהיא ראשית כל האותיות וזהו סוד אני ראשון וראוי שיקרא ראשון כי הוא יש מאין ובישות יהיה ראשית מספר כי לא יתפש מספר בסוד אין ולפי שראשית ואחרית יפלו בגדר השיעור הוצרך לומר לך שלא תאמר עליו שיעור ממש ולפיכך אמר עומק, פירוש העומק של ראשית אין לו שיעור. וכן לכל אחד ואחד מאלו י' עומקים כל אחד מהם אין דבק בהם, כי כל העומקים נמשכו מהמחשבה העליונה שנאמר מאד עמקו מחשבותיך והמחשבה אין לה סוף לכן כל העמקים אין להם סוף, ולפי שהזכיר עשרה שאין להם סוף שהוא רמז לעשרה גלגלי המרכבה אשר בחכמה הזכיר כנגדם י' עמקים לכל ארץ וארץ אשר בכל גלגל וגלגל שנאמר שמים (תפא') לרום וארץ (עט') לעומק. וידוע שהעיגול אין לו ראשית ואחרית מצד עיגולו אמנם מצד תכלית גשמו, וכן השכלים הנפרדים והי"ס לא יאמר בהם ראשית ואחרית כי הראשית והאחרית בסוג הכמה ומה שאין לו כמה לא יאמר עליו ראשית ואחרית וזהו סוד עומק ראשית, אמנם היותו ית' ראשית וסבה לכל הנמצאים כדרך שהצורה סבה לכל הנמצאים כן החכמה ראשית לכל הנמצאים שנאמר מה רבו מעשיך ה' כלם בחכמה עשית מלאה הארץ קניניך. ועומק אחרית שנאמר ואני אחרון רומז אל סוד היובלים (הבינה) ולפיכך וספרת לך שבע שבתות שנים שבע שנים שבע פעמים ולפיכך השביעי קדש בימים כמו יום שבת (בינה) ובחדשים ניסן ותשרי ובשנים שמטה ויובלות ובאלפים שיתא אלפי שנין הוו עלמא וחד חרוב, וי"א ותרי חרוב. וברקיעים ערבות, ובארצות ארץ ישראל, ובשנות האדם ששים שנה, הרי שש עשרות ועשר השביעי קדש לה'. ובכוכבים שבתי (בינה). וסוד חמשים יום לעומר וחמשים שבועות בשנה י"ס הבינה אחרית הכל בכל השמטות והיובלים ולפיכך בן ארבעים לבינה כי היא בסוף השמטה הששית וכן בן חמשים לעצה (בינה) כי היא בסוף השמטה השביעית וכללו של דבר שם הוא ראשית ותכלית כל הנמצאים וכל המחודשים ממנה באו ואליה ישובו. ועומק כבר פירשנו בו לעיל:
+**עומק ראשית.** פירוש ראשית היא החכמה שנאמר ראשית חכמה יראת ה' כי היא ראשית כל הנמצאים והיא (כביכול) כעין החומר לצורה וכעין הנקודה שהיא אות יו"ד שהיא ראשית כל האותיות וזהו סוד אני ראשון וראוי שיקרא ראשון כי הוא יש מאין ובישות יהיה ראשית מספר כי לא יתפש מספר בסוד אין ולפי שראשית ואחרית יפלו בגדר השיעור הוצרך לומר לך שלא תאמר עליו שיעור ממש ולפיכך אמר עומק, פירוש העומק של ראשית אין לו שיעור. וכן לכל אחד ואחד מאלו י' עומקים כל אחד מהם אין דבק בהם, כי כל העומקים נמשכו מהמחשבה העליונה שנאמר מאד עמקו מחשבותיך והמחשבה אין לה סוף לכן כל העמקים אין להם סוף, ולפי שהזכיר עשרה שאין להם סוף שהוא רמז לעשרה גלגלי המרכבה אשר בחכמה הזכיר כנגדם י' עמקים לכל ארץ וארץ אשר בכל גלגל וגלגל שנאמר שמים (תפא') לרום וארץ (עט') לעומק. וידוע שהעיגול אין לו ראשית ואחרית מצד עיגולו אמנם מצד תכלית גשמו, וכן השכלים הנפרדים והי"ס לא יאמר בהם ראשית ואחרית כי הראשית והאחרית בסוג הכמה ומה שאין לו כמה לא יאמר עליו ראשית ואחרית וזהו סוד עומק ראשית, אמנם היותו ית' ראשית וסבה לכל הנמצאים כדרך שהצורה סבה לכל הנמצאים כן החכמה ראשית לכל הנמצאים שנאמר מה רבו מעשיך ה' כלם בחכמה עשית מלאה הארץ קניניך. ועומק אחרית שנאמר ואני אחרון רומז אל סוד היובלים (הבינה) ולפיכך וספרת לך שבע שבתות שנים שבע שנים שבע פעמים ולפיכך השביעי קדש בימים כמו יום שבת (בינה) ובחדשים ניסן ותשרי ובשנים שמטה ויובלות ובאלפים שיתא אלפי שנין הוו עלמא וחד חרוב, וי"א ותרי חרוב. וברקיעים ערבות, ובארצות ארץ ישראל, ובשנות האדם ששים שנה, הרי שש עשרות ועשר השביעי קדש לה'. ובכוכבים שבתי (בינה). וסוד חמשים יום לעומר וחמשים שבועות בשנה י"ס הבינה אחרית הכל בכל השמטות והיובלים ולפיכך בן ארבעים לבינה כי היא בסוף השמטה הששית וכן בן חמשים לעצה (בינה) כי היא בסוף השמטה השביעית וכללו של דבר שם הוא ראשית ותכלית כל הנמצאים וכל המחודשים ממנה באו ואליה ישובו. ועומק כבר פירשנו בו לעיל:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:3
@@ -47614,7 +47614,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:3)
 
 
-**עומק טוב**(חסד) כי טוב ה' לכל ומטיב בחסדו אפילו לרשעים לבלתי ידח ממנו נדח ע"ד הויה והפסד ואחרי שנברא יש מאין שוב לא יתהוה דבר מלא דבר ולא יפסד דבר אל לא דבר ולא יתהוה איזה דבר שיזדמן מאי זה דבר שיזדמן אלא א"כ יהיה קצת יחוס ביניהם. ולפי שמין האדם ואישו משותף מכל הנמצאות לפיכך יתחלף לכל מיני ואישי הנמצאות שנאמר נעשה אדם בצלמנו כדמותנו, ועיין בפ' בראשית ושם פירשתיו, ולא אדם בלבד אלא כל נפש וצומח וכל דומם וכל מיני הנמצאות המחודשות, והזכיר עומק וכבר פירשתי לעיל מהות העומק:
+**עומק טוב** (חסד) כי טוב ה' לכל ומטיב בחסדו אפילו לרשעים לבלתי ידח ממנו נדח ע"ד הויה והפסד ואחרי שנברא יש מאין שוב לא יתהוה דבר מלא דבר ולא יפסד דבר אל לא דבר ולא יתהוה איזה דבר שיזדמן מאי זה דבר שיזדמן אלא א"כ יהיה קצת יחוס ביניהם. ולפי שמין האדם ואישו משותף מכל הנמצאות לפיכך יתחלף לכל מיני ואישי הנמצאות שנאמר נעשה אדם בצלמנו כדמותנו, ועיין בפ' בראשית ושם פירשתיו, ולא אדם בלבד אלא כל נפש וצומח וכל דומם וכל מיני הנמצאות המחודשות, והזכיר עומק וכבר פירשתי לעיל מהות העומק:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:4
@@ -47622,7 +47622,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:4)
 
 
-**ועומק רע.**פירוש תמורת הטוב כי אין טוב ניכר אלא מן הפכו לפי שהמדה ההיא נוקמת מהרשעים נקרא רע (גבורה) כי על ידו יהיו טובים. ורע שם מונח לגבורה שנאמר יריע אף יצריח על אויביו יתגבר והסוד למה הרעות לעם זה למה זה שלחתני ונאמר וירע בעיני ה' אשר עשה והסוד ובעיני משה רע. כי היו הצורות אליו כדמות דם שנאמר ברעה הוציאם להרוג אותם בהרים ארז"ל בפסוק ראו כי רעה נגד פניכם כוכב ששמו רעה והוא כוכב מאדים המקבל מצד הדין ולו החרב והאש והסוד כי ה' אלהיך אש אוכלה הוא אל קנא. וצא"ל שכשם שהאש הוא מכלה וסבה להפסיד כן הוא סבה להויה כי על ידי האש יתבשלו ויתמזגו היסודות והוא אחד מיסודות אמ"ש, וכן הטוב אשר הוא מקול ה' על המים כשם שהוא סבה להויה כן הוא סבה להפסיד והסוד ענין המבול מים לשחת כל בשר. ורוח ה' בכח בינתו מכרעת מלמעלה. עומק רום עד אין סוף רומז לכ"ע.
+**ועומק רע.** פירוש תמורת הטוב כי אין טוב ניכר אלא מן הפכו לפי שהמדה ההיא נוקמת מהרשעים נקרא רע (גבורה) כי על ידו יהיו טובים. ורע שם מונח לגבורה שנאמר יריע אף יצריח על אויביו יתגבר והסוד למה הרעות לעם זה למה זה שלחתני ונאמר וירע בעיני ה' אשר עשה והסוד ובעיני משה רע. כי היו הצורות אליו כדמות דם שנאמר ברעה הוציאם להרוג אותם בהרים ארז"ל בפסוק ראו כי רעה נגד פניכם כוכב ששמו רעה והוא כוכב מאדים המקבל מצד הדין ולו החרב והאש והסוד כי ה' אלהיך אש אוכלה הוא אל קנא. וצא"ל שכשם שהאש הוא מכלה וסבה להפסיד כן הוא סבה להויה כי על ידי האש יתבשלו ויתמזגו היסודות והוא אחד מיסודות אמ"ש, וכן הטוב אשר הוא מקול ה' על המים כשם שהוא סבה להויה כן הוא סבה להפסיד והסוד ענין המבול מים לשחת כל בשר. ורוח ה' בכח בינתו מכרעת מלמעלה. עומק רום עד אין סוף רומז לכ"ע.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:5
@@ -47638,7 +47638,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:6)
 
 
-**ועומק תחת.**רומז אל העטרה לפי שהיא למטה מכל הספירות הט'. והסוד התחת אלהים אנכי ובזה העומק יתרקמו כל היצורים שנאמר רקמתי בתחתיות ארץ (עטרת):
+**ועומק תחת.** רומז אל העטרה לפי שהיא למטה מכל הספירות הט'. והסוד התחת אלהים אנכי ובזה העומק יתרקמו כל היצורים שנאמר רקמתי בתחתיות ארץ (עטרת):
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:7
@@ -47646,7 +47646,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:7)
 
 
-**עומק מזרח.**(תפארת) צא"ל כי מעגולי גלגלי המרכבה יש מרכבות מרובעות כדאיתא בספר הבהיר עיגולא בגו ריבועא רהיט ריבועא בגו עיגולא לא רהיט. ולפיכך יצויירו ויסומנו ד' רוחות העולה כמו שאמרנו.
+**עומק מזרח.** (תפארת) צא"ל כי מעגולי גלגלי המרכבה יש מרכבות מרובעות כדאיתא בספר הבהיר עיגולא בגו ריבועא רהיט ריבועא בגו עיגולא לא רהיט. ולפיכך יצויירו ויסומנו ד' רוחות העולה כמו שאמרנו.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:8
@@ -47662,7 +47662,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:9)
 
 
-והנה עומק מזרח הוא תפארת י"י, **עומק מערב**פירוש יסוד כדאמרו רז"ל במסכת חגיגה בפ' בתרא שכינה במערב כי ביסוד מתערבים כל הכחות. **עומק צפון**כח הוד שנאמר מצפון זהב יאתה על אלוה נורא הוד. **עומק דרום**זה נצח שנאמר נעימות בימינך נצח, והזכיר כאן עשר עמקים לומר לך שכולם שוים בעומק אחדות השוה וזהו סוד ממעמקים קראתיך ה' וכל לשון עומק הנזכר בתורה בנביאים ובכתובים:
+והנה עומק מזרח הוא תפארת י"י, **עומק מערב** פירוש יסוד כדאמרו רז"ל במסכת חגיגה בפ' בתרא שכינה במערב כי ביסוד מתערבים כל הכחות. **עומק צפון** כח הוד שנאמר מצפון זהב יאתה על אלוה נורא הוד. **עומק דרום** זה נצח שנאמר נעימות בימינך נצח, והזכיר כאן עשר עמקים לומר לך שכולם שוים בעומק אחדות השוה וזהו סוד ממעמקים קראתיך ה' וכל לשון עומק הנזכר בתורה בנביאים ובכתובים:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:10
@@ -47670,7 +47670,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:10](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:10)
 
 
-**אדון <b>א'** יחיד **ב'** אל **ג'** מלך **ד'** נאמן **ה'** מושל **ו'** בכולן, </b>הזכיר ו' שמות כנגד ו' קצוות המקבלות מו' עומקים והם הגדולה (אדון) והגבורה (יחיד) תפארת (אל) נצח (מלך) הוד (נאמן) ויסוד (מושל).
+**אדון א'** יחיד **ב'** אל **ג'** מלך **ד'** נאמן **ה'** מושל **ו'** בכולן, הזכיר ו' שמות כנגד ו' קצוות המקבלות מו' עומקים והם הגדולה (אדון) והגבורה (יחיד) תפארת (אל) נצח (מלך) הוד (נאמן) ויסוד (מושל).
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:11
@@ -47678,7 +47678,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:11](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:11)
 
 
-**מושל בכלן,**פי' בכל העומקים הנשפעים:
+**מושל בכלן,** פי' בכל העומקים הנשפעים:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:12
@@ -47686,7 +47686,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:12)
 
 
-**ממעון קדשו,**פירוש מבינה (ממעון) וחכמה (קדשו), ובוא"ו של קדשו שהוא לנסתר ונעלם רומז אל כ"ע ונקרא מעון כי הוא מעונו של עולם שנאמר מעונה אלהי קדם ואומר ה' מעון אתה היית לנו:
+**ממעון קדשו,** פירוש מבינה (ממעון) וחכמה (קדשו), ובוא"ו של קדשו שהוא לנסתר ונעלם רומז אל כ"ע ונקרא מעון כי הוא מעונו של עולם שנאמר מעונה אלהי קדם ואומר ה' מעון אתה היית לנו:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:5:13
@@ -47694,7 +47694,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:13](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:5:13)
 
 
-**עד ועדי עד.**פירוש עד הבינה שוכן עד. ועדי עד, ועדי, פירוש תפארת עם ו' ספירות שבכללה עד, פירוש עטרת כד"א שוכן עד:
+**עד ועדי עד.** פירוש עד הבינה שוכן עד. ועדי עד, ועדי, פירוש תפארת עם ו' ספירות שבכללה עד, פירוש עטרת כד"א שוכן עד:
 
 
 
@@ -47705,7 +47705,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:1)
 
 
-**יס"ב צפייתן כמראה הבזק.**י"מ צפייתן הצפייה שהספירות צופות ומביטות זו בזו הצפייה ההיא כמראה הבזק כאור שיוצא מבין החרסים ופירוש אילו תקח חרס נקוב נקבים נקבים דקים על פני כולו ותכסה בו האש ותנפח במפוח באש עד שיתלהב ימשכו מנתיבות הנקבים אשר בכל נקב ונקב שבחרס חוטין שלהביות צבועות בכל מיני צבעים עולים ויורדים בנתיבות הנקבים כן צפיית החיות [עולה] בנתיבות אל החיות אשר למעלה מהן כי יש כסא לכסא וכבוד לכבוד הנה בצפייתם ישלחו ניצוצי זוהר בחשמל מיני צבעים ומתוך פחדם מהסתכל בשכינה מיד הם רצים ושבים מהסתכל כמראה הבזק שהוא נגלה ונעלם כהרף עין או כחוטין שעולים ויורדים כהרף עין. מכאן אמרו בעלי הסוד אם תראה אדם שמביט בך ומיד מביט לארץ וחוזר ומביט בך ומביט בארץ דע כי הוא מפחד ממך, ואם עינו לא סר מעליך ואינו מביט בארץ דע כי הוא מבזה אותך בלבו, ועל דרך זה נאמר כי לא יראני האדם וחי, וארז"ל אפילו חיות הקדש. וזהו סוד צפייתן כמראה הבזק. ד"א צפייתן מראיהן ר"ל צבעיהן כמראה הבזק. והבזק יתחלף לפי מראה האש אם האש לבנה בזק שלה לבנה ואם שחורה בזק שלה שחור ואם תכלת בזק שלה תכלת ואם צחה כשלג בזק שלה כשלג ואם ירוקה בזק שלה ירוק ואם אדום בזק שלה אדום וכן הדין בשאר מיני צבעים והתערובות אשר לי"ס. וי"מ צפייתן כמראה הבזק כשבא הנביא או המייחד להסתכל באורות הקדושות האלו ידע כי פעמים יתנוצצו אליו עד שידמה לו כאילו הוא כמראה הבזק ומיד יתעלמו ועוד יתנוצצו ועוד יתעלמו:
+**יס"ב צפייתן כמראה הבזק.** י"מ צפייתן הצפייה שהספירות צופות ומביטות זו בזו הצפייה ההיא כמראה הבזק כאור שיוצא מבין החרסים ופירוש אילו תקח חרס נקוב נקבים נקבים דקים על פני כולו ותכסה בו האש ותנפח במפוח באש עד שיתלהב ימשכו מנתיבות הנקבים אשר בכל נקב ונקב שבחרס חוטין שלהביות צבועות בכל מיני צבעים עולים ויורדים בנתיבות הנקבים כן צפיית החיות [עולה] בנתיבות אל החיות אשר למעלה מהן כי יש כסא לכסא וכבוד לכבוד הנה בצפייתם ישלחו ניצוצי זוהר בחשמל מיני צבעים ומתוך פחדם מהסתכל בשכינה מיד הם רצים ושבים מהסתכל כמראה הבזק שהוא נגלה ונעלם כהרף עין או כחוטין שעולים ויורדים כהרף עין. מכאן אמרו בעלי הסוד אם תראה אדם שמביט בך ומיד מביט לארץ וחוזר ומביט בך ומביט בארץ דע כי הוא מפחד ממך, ואם עינו לא סר מעליך ואינו מביט בארץ דע כי הוא מבזה אותך בלבו, ועל דרך זה נאמר כי לא יראני האדם וחי, וארז"ל אפילו חיות הקדש. וזהו סוד צפייתן כמראה הבזק. ד"א צפייתן מראיהן ר"ל צבעיהן כמראה הבזק. והבזק יתחלף לפי מראה האש אם האש לבנה בזק שלה לבנה ואם שחורה בזק שלה שחור ואם תכלת בזק שלה תכלת ואם צחה כשלג בזק שלה כשלג ואם ירוקה בזק שלה ירוק ואם אדום בזק שלה אדום וכן הדין בשאר מיני צבעים והתערובות אשר לי"ס. וי"מ צפייתן כמראה הבזק כשבא הנביא או המייחד להסתכל באורות הקדושות האלו ידע כי פעמים יתנוצצו אליו עד שידמה לו כאילו הוא כמראה הבזק ומיד יתעלמו ועוד יתנוצצו ועוד יתעלמו:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:6:2
@@ -47713,7 +47713,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:2)
 
 
-**ותכליתן אין להם קץ.**פירוש כבר ידעת שכל שני צבעים כמו על דרך משל הלבן והשחור כאשר ימשח [הלבן] מצד אחד וימשח השחור אצלו יהיה הצבע המחבר בין שניהם מעורב מלובן ושחרות לפיכך אינו לבן ממש ולא שחור ממש לפיכך אמר תכליתן של הספירות והצבעים אין להם קץ כי האמצעי כלול משניהם. **ותכליתן אין להם קץ,**בא לומר אע"פ שיש מספר כולל להם והם עשר אותו מנין שיש להם הוא כולל כל הפרטים וכל הכללים ולפיכך כשם שאמרנו בעמקי המחשבה שעשר ספירות בלי מה אשר במחשבת כ"ע וחכמה אין להם סוף מכח עילת העילות אשר הוא כח להם כן יס"ב הנמשכות מן הבינה אל העולם אע"פ שיש למספרם גבול ידוע והוא עשר אותו הגבול אין לתכליתו קץ כי כל המספרים כלולים בעשר הן הפרטים והן הכללים. וכיון שכן הוא נמצא שכ"ע וחכמה ובינה הן נמשכין לתכליתן. וכיון שלהן אין קץ כי הם נמשכים עד אין סוף עילת העילות אם כן גם לעולם שמבינה ולמטה אין לו קץ. ושם הבדל והפרש בין משנה זו למשנה של מעלה במה שאמר למעלה אין להם סוף לרמוז עילת העילות ואילו במשנה זו אמר אין להם קץ כי זה רומז אל כ"ע:
+**ותכליתן אין להם קץ.** פירוש כבר ידעת שכל שני צבעים כמו על דרך משל הלבן והשחור כאשר ימשח [הלבן] מצד אחד וימשח השחור אצלו יהיה הצבע המחבר בין שניהם מעורב מלובן ושחרות לפיכך אינו לבן ממש ולא שחור ממש לפיכך אמר תכליתן של הספירות והצבעים אין להם קץ כי האמצעי כלול משניהם. **ותכליתן אין להם קץ,** בא לומר אע"פ שיש מספר כולל להם והם עשר אותו מנין שיש להם הוא כולל כל הפרטים וכל הכללים ולפיכך כשם שאמרנו בעמקי המחשבה שעשר ספירות בלי מה אשר במחשבת כ"ע וחכמה אין להם סוף מכח עילת העילות אשר הוא כח להם כן יס"ב הנמשכות מן הבינה אל העולם אע"פ שיש למספרם גבול ידוע והוא עשר אותו הגבול אין לתכליתו קץ כי כל המספרים כלולים בעשר הן הפרטים והן הכללים. וכיון שכן הוא נמצא שכ"ע וחכמה ובינה הן נמשכין לתכליתן. וכיון שלהן אין קץ כי הם נמשכים עד אין סוף עילת העילות אם כן גם לעולם שמבינה ולמטה אין לו קץ. ושם הבדל והפרש בין משנה זו למשנה של מעלה במה שאמר למעלה אין להם סוף לרמוז עילת העילות ואילו במשנה זו אמר אין להם קץ כי זה רומז אל כ"ע:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:6:3
@@ -47721,7 +47721,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:3)
 
 
-**דברו בהן ברצוא ושוב.**פירוש כי הספירות אשר הם בכלל התפארת הנקרא דבר כל ספירה וספירה מהם היא אחוזה ברצוא ושוב, ופירוש רצוא חכמה, ופירוש ושוב בינה, מלשון רצון ותשובה, ובערך שהזכיר עשרה עומקים במשנה שלפני זאת כך יש לך לתת עשר רצוא ושוב לי"ס שבתפארת וכן לכל מה שבכללה וכן יש לך להבין ברצוא ושוב לכל אחת ואחת מי"ס שבתפארת בפירוש רצוא ושוב כל מה שפי' בו לעיל:
+**דברו בהן ברצוא ושוב.** פירוש כי הספירות אשר הם בכלל התפארת הנקרא דבר כל ספירה וספירה מהם היא אחוזה ברצוא ושוב, ופירוש רצוא חכמה, ופירוש ושוב בינה, מלשון רצון ותשובה, ובערך שהזכיר עשרה עומקים במשנה שלפני זאת כך יש לך לתת עשר רצוא ושוב לי"ס שבתפארת וכן לכל מה שבכללה וכן יש לך להבין ברצוא ושוב לכל אחת ואחת מי"ס שבתפארת בפירוש רצוא ושוב כל מה שפי' בו לעיל:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:6:4
@@ -47729,7 +47729,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:4)
 
 
-**ולמאמרו כסופה ירדופו.**פירוש ולעטרה הנקרא מאמר יש לך להבין כי בערך שיש רצוא ושוב בתפארת ובכל פרטיה כן יש דוגמת רצוא ושוב בכל כללי העטרה ובכל פרטי העטרה, והרצוא הוא סופה ושוב הוא ירדופו שנאמר בסופה ובסערה דרכו והוא רוח חזק מרוץ ושוב. וי"מ ולמאמרו כסופה ירדופו פירוש הדבור (תפ') והמאמר (הע') ירדופו להשיג יוצר בראשית ר"ל בינה:
+**ולמאמרו כסופה ירדופו.** פירוש ולעטרה הנקרא מאמר יש לך להבין כי בערך שיש רצוא ושוב בתפארת ובכל פרטיה כן יש דוגמת רצוא ושוב בכל כללי העטרה ובכל פרטי העטרה, והרצוא הוא סופה ושוב הוא ירדופו שנאמר בסופה ובסערה דרכו והוא רוח חזק מרוץ ושוב. וי"מ ולמאמרו כסופה ירדופו פירוש הדבור (תפ') והמאמר (הע') ירדופו להשיג יוצר בראשית ר"ל בינה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:6:5
@@ -47737,7 +47737,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:5)
 
 
-**ולפני כסאו.**פי' ואל המעלות אשר הם פני כסאו של הבינה כי כסא של בינה הוא וא"ו ה"א (ת"ת ועט') ופני כסאו הם כ"ע וחכמה. **הם משתחוים**פי' הדבור (תפארת) והמאמר (עטרת) משתחוים אל כ"ע וחכמה להוריד משם השפע על הנמצאים ולהורות (לו) כי כולם נתהוו ממנו כמו שאמר במשנה שלמעלה מושל בכולן ממעון קדשו ועד עדי עד. ד"א דברו בהן ברצוא ושוב פי' כשתדבר ותשלח מחשבותיך בהשגת הספירות יש לך רשות לדבר בהם. אמנם ברצוא ושוב כאשר תגיע לחכמה שוב מן החכמה אל הבינה וקבל באמנה כ"ע ועלת העלות ואל תשלח מחשבותיך בכ"ע ובעלת העלות כי המחשבה אסורה להרהר שם, אמנם למאמרו של כ"ע ר"ל עטרה של כ"ע כסופה ירדופו להשיגה ולהרהר בה ולפני כסאו (כ"ע) הן משתחוים החיצון אל הפנימי וכל הממשלות זש"ה אתה הוא (חכמה בינה) ה' לבדך אתה עשית את השמים (תפארת) שמי (בינה) השמים (תפארת) וכל צבאם (קצוות) הארץ וכל אשר עליה הימים וכל אשר בהם ואתה מחיה את כלם וצבא השמים לך (בינה) משתחוים (חכמה וכ"ע):
+**ולפני כסאו.** פי' ואל המעלות אשר הם פני כסאו של הבינה כי כסא של בינה הוא וא"ו ה"א (ת"ת ועט') ופני כסאו הם כ"ע וחכמה. **הם משתחוים** פי' הדבור (תפארת) והמאמר (עטרת) משתחוים אל כ"ע וחכמה להוריד משם השפע על הנמצאים ולהורות (לו) כי כולם נתהוו ממנו כמו שאמר במשנה שלמעלה מושל בכולן ממעון קדשו ועד עדי עד. ד"א דברו בהן ברצוא ושוב פי' כשתדבר ותשלח מחשבותיך בהשגת הספירות יש לך רשות לדבר בהם. אמנם ברצוא ושוב כאשר תגיע לחכמה שוב מן החכמה אל הבינה וקבל באמנה כ"ע ועלת העלות ואל תשלח מחשבותיך בכ"ע ובעלת העלות כי המחשבה אסורה להרהר שם, אמנם למאמרו של כ"ע ר"ל עטרה של כ"ע כסופה ירדופו להשיגה ולהרהר בה ולפני כסאו (כ"ע) הן משתחוים החיצון אל הפנימי וכל הממשלות זש"ה אתה הוא (חכמה בינה) ה' לבדך אתה עשית את השמים (תפארת) שמי (בינה) השמים (תפארת) וכל צבאם (קצוות) הארץ וכל אשר עליה הימים וכל אשר בהם ואתה מחיה את כלם וצבא השמים לך (בינה) משתחוים (חכמה וכ"ע):
 
 
 ###### Ra'avad on Sefer Yetzirah 1:6:6
@@ -47745,7 +47745,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:6:6)
 
 
-**יס"ב צפייתן כמראה הבזק ותכליתן אין להם קץ.**אם תאמר מציאות גשם אחד אין לו תכלית שקר ואיך יאמר ותכליתם אין להם קץ. יש לומר כי כל גשם מצד היותו גשם בהכרח יש לו מציאות מכל מקום מדרך המציאות הוא להיות ענין ממוצע בין שני הפכים. והמשל בזה האויר שהוא חם ולח מצד חומו יתחבר לאש ומצד לחותו יתחבר למים והאויר הוא ממוצע בין המים ובין האש שהם שני הפכיים. וכן בענין השכליים והגופים יש מין ממיני הנמצאות אשר הם ממוצעים בין הגשם ובין השכל, הלא תראה לפילוסופים אומרים שכל הוה ונפסד הוא גשם ומה שאינו הוה ונפסד אינו גשם. ולפיכך פסקו לפי דמיונם המשקר בגלגלים אלו הנפרדים שאינם גשם ולא יאמר עליהם גשם כי אם בשיתוף השם בלבד כל שכן בענין שמו הנכבד והנורא ובעניינים שיהיו ממוצעים בין גשם לשכל ומצד היותם ממוצעים יהיו מחוברים בגשמיים ובשכליים וכ"ע ומצד זה לא ישיגם שיעור וזהו ותכליתן אין להם קץ:
+**יס"ב צפייתן כמראה הבזק ותכליתן אין להם קץ.** אם תאמר מציאות גשם אחד אין לו תכלית שקר ואיך יאמר ותכליתם אין להם קץ. יש לומר כי כל גשם מצד היותו גשם בהכרח יש לו מציאות מכל מקום מדרך המציאות הוא להיות ענין ממוצע בין שני הפכים. והמשל בזה האויר שהוא חם ולח מצד חומו יתחבר לאש ומצד לחותו יתחבר למים והאויר הוא ממוצע בין המים ובין האש שהם שני הפכיים. וכן בענין השכליים והגופים יש מין ממיני הנמצאות אשר הם ממוצעים בין הגשם ובין השכל, הלא תראה לפילוסופים אומרים שכל הוה ונפסד הוא גשם ומה שאינו הוה ונפסד אינו גשם. ולפיכך פסקו לפי דמיונם המשקר בגלגלים אלו הנפרדים שאינם גשם ולא יאמר עליהם גשם כי אם בשיתוף השם בלבד כל שכן בענין שמו הנכבד והנורא ובעניינים שיהיו ממוצעים בין גשם לשכל ומצד היותם ממוצעים יהיו מחוברים בגשמיים ובשכליים וכ"ע ומצד זה לא ישיגם שיעור וזהו ותכליתן אין להם קץ:
 
 
 
@@ -47756,7 +47756,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:1)
 
 
-**יס"ב נעוץ סופן בתחלתן.**פי' סופן הוא כ"ע כי כ"ע נקרא סוף ועילת העלות נקרא א"ס, ואחר שהזהירך ואמר שאסור לשלוח המחשבה בכ"ע חזר והזהירך ואמר שחייב אתה לנעוץ ולקשור וליטע כ"ע בתחילת המציאות שהוא יש מאין ולהודיע שכל מטעי החכמה כולם לוקחו מקדם ונוטעו בעדן החכמה:
+**יס"ב נעוץ סופן בתחלתן.** פי' סופן הוא כ"ע כי כ"ע נקרא סוף ועילת העלות נקרא א"ס, ואחר שהזהירך ואמר שאסור לשלוח המחשבה בכ"ע חזר והזהירך ואמר שחייב אתה לנעוץ ולקשור וליטע כ"ע בתחילת המציאות שהוא יש מאין ולהודיע שכל מטעי החכמה כולם לוקחו מקדם ונוטעו בעדן החכמה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:7:2
@@ -47764,7 +47764,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:2)
 
 
-**ותחלתן.**של הספירות ממטה למעלה והוא עטרת, **בסופן**שהוא סוף הימים מלמעלה למטה. והזהירך ואמר **כשלהבת**כשם שאי אפשר להמצא שלהבת בלי גחלת כך אי אפשר מציאות החכמה מבלי כ"ע וכך אי אפשר מציאות העטרה מבלי יסוד הספירות שעליו אלא כשלהבת קשורה בגחלת בגימ' אמת ובגימ' אהי"ה [פעמים אהי"ה].
+**ותחלתן.** של הספירות ממטה למעלה והוא עטרת, **בסופן** שהוא סוף הימים מלמעלה למטה. והזהירך ואמר **כשלהבת** כשם שאי אפשר להמצא שלהבת בלי גחלת כך אי אפשר מציאות החכמה מבלי כ"ע וכך אי אפשר מציאות העטרה מבלי יסוד הספירות שעליו אלא כשלהבת קשורה בגחלת בגימ' אמת ובגימ' אהי"ה [פעמים אהי"ה].
 
 
 ###### Ra'avad on Sefer Yetzirah 1:7:3
@@ -47780,7 +47780,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:4)
 
 
-**שאדון יחיד ואין לו שני.**פירוש היותי מזהירך לנעוץ סופן בתחלתן ותחלתן בסופן, לפי שכ"ע הוא יחיד בהכרח באותו כח אשר נתיחד בו ואין לו לכ"ע כח שניות, כערך שעילת העילות אין שייך בו לומר לא מספר אחדות ולא ריבוי ולא מציאות והפרד ולא מקום וגבול כן הדין בכ"ע כי אין בינו לבין כח סבתו רק שזה עילה וזה עלול. וכיון שכ"ע הוא יחיד לפיכך חייב אתה להזהר בקשר היחוד. ואין לו שני פירוש ואין שייך בו שניות כל עיקר. וי"מ שאדון (חכמה) יחיד (בינה) ואין (כ"ע) לו (עילת העילות) כי הבינה מקבלת יחוד החכמה כי החכמה בבינה יחידה. וכ"ע הנקרא אין, לו פי' לעילת העילות שני למציאות כי הוא סיבת מציאותו בסבה פשוטה:
+**שאדון יחיד ואין לו שני.** פירוש היותי מזהירך לנעוץ סופן בתחלתן ותחלתן בסופן, לפי שכ"ע הוא יחיד בהכרח באותו כח אשר נתיחד בו ואין לו לכ"ע כח שניות, כערך שעילת העילות אין שייך בו לומר לא מספר אחדות ולא ריבוי ולא מציאות והפרד ולא מקום וגבול כן הדין בכ"ע כי אין בינו לבין כח סבתו רק שזה עילה וזה עלול. וכיון שכ"ע הוא יחיד לפיכך חייב אתה להזהר בקשר היחוד. ואין לו שני פירוש ואין שייך בו שניות כל עיקר. וי"מ שאדון (חכמה) יחיד (בינה) ואין (כ"ע) לו (עילת העילות) כי הבינה מקבלת יחוד החכמה כי החכמה בבינה יחידה. וכ"ע הנקרא אין, לו פי' לעילת העילות שני למציאות כי הוא סיבת מציאותו בסבה פשוטה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:7:5
@@ -47788,7 +47788,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:5)
 
 
-**ולפני אחד מה אתה סופר.**פי' כי שם מספר לא יפול אלא על דבר שיש לו ישות ולא על דבר אין, אלא שהוא השואת הכל ולפיכך יקרא אחד מצד זה:
+**ולפני אחד מה אתה סופר.** פי' כי שם מספר לא יפול אלא על דבר שיש לו ישות ולא על דבר אין, אלא שהוא השואת הכל ולפיכך יקרא אחד מצד זה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:7:6
@@ -47796,7 +47796,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:7:6)
 
 
-**ולפני אחד מה אתה סופר.**אחרי שאפילו מספר אחד לא יתכן לומר אפי' על כ"ע אלא מצד שהוא ההשוואה הגמורה ולא מצד שיעור ומספר שהוא בכלל הכמה אם כן איזה דבר או מלה תהא ראויה להאמר על עילת העילות. אמנם אמרי השוואה על כ"ע אין ענין ההשוואה הנאמר ענין מענייני האיכות כי האיכות לא יפול אלא בגשם והוא ג"כ מקרה אמנם הוא השוואת השגת השכליים אשר לא יתרבה ברבות שכלו בהן. ויש הפרש בין אחד ויחיד ומיוחד, כשכח הפועל פועל בשני תמורות נקרא מיוחד. והתמורות הם כמו בענין קריעת ים סוף שהוא מטביע לשונאיו ומציל לאוהביו בכח מיוחד שבו. וכאשר יפעול באחד מן התמורות יקרא יחיד בפעולה ההיא. וכשהוא פועל בכח השוואה הגמורה בסוד וחנותי את אשר אחון אע"פ שאינו הגון ורחמתי את אשר ארחם אע"פ שאינו ראוי. כגון כל ישראל מומרים ומחל להם נקרא אחד. וכשם שטרם שימנה האחד שהוא שורש ויסוד לכל חשבון והוא בא בכפלו כי השנים הם שני פעמים אחד ואילו לא היה אחד לא ימצאו שאר המספרים כי הוא קודם לכל המספרים בטבע. ולפיכך אמר אילו לא היה [אחד היה] נמנע כל מספר, ואחד נאמר על כתר עליון. א"כ בעילת העילות אין שייך לומר לא מספר ולא שיעור. וי"מ יס"ב בנפש נעוץ סופן בתחילתן כשם שסיבתו של האדם הוא המחשבה ר"ל ההרהור כי מן ההרהור נתעורר הרוח ופעל פעולתו בכח אמ"ש עד שהוציא הגולם בטיפה בצורת יו"ד ובו רוח חיים וממנו נפעלו כל חלקיו וסדריו ואתה רואה שסיבת כל פעולותיו היתה במחשבה כי אתה נועץ כל פרטי יצירותיו בכלל המחשבה שקדמה למעשה. כן אתה חייב לנעוץ כל הנמצאים בתחלת מחשבת כ"ע. וכשם שהשלהבת אי אפשר להמצא בלי גחלת. כך א"א להמצא נמצא מעילת העילות זולת המחשבה העליונה הפשוטה. ומכאן יש לך להבין שאדון יחיד פועל כל הפעולות בהשוואתו מבלי מה שישתנה כי ממנו יקחו כל הפועלים והוא סבה לכל המפעלים ואין לו שני ביחס המפעלים כי עילת העילות לא יתיחסו אליו המפעלים להתעלמותו מהן כמו שהמחשבה אין לה סבה מניעה ממעל לה. וי"מ מכאן יש לך להבין שאדון (בינה) יחיד אין לו שני פירוש חכמה וכ"ע ולפני אחד (כ"ע) מה אתה סופר. וי"מ יס"ב נעוץ סופן בתחלתן בשנה כי כל תנועה תשתלשל אליו והנה עשרה מיני תנועות שונות זו מזו כולם מכח אחד שהוא בינה נבעו ולפיכך אמר נעוץ סוף התנועות ושינוי מספריהם בתחילתן כי מתוך השכלותיו יתחייב לכל אחד מהם תנועה בפני עצמה. ואמנם בסבת כ"ע באחדות השוה אין בו שינוי כל עיקר כשלהבת המתייחדת בגחלת ויש בה כמה מראות ואל מקום אשר יהיה שם הרוח ללכת תנוע השלהבת לאחד מן הקצוות ואין זה בסבת הגחלת, כי אדון יחיד הוא ולא ישתלשל ממנו אלא תנועה יחידה פשוטה ואין לו שני שיתחייב תנועה הפכית לו. ולפני אחד. שהוא עילת העילות שאין שייך לומר עליו מספר נמצא שהוא לפני אחד כי האחד שהוא כ"ע הוא יסוד לכל מספר. מה אתה סופר. פי' אין לך כח להביאו במספר איך הוא שהוא סבה לכל הסבות:
+**ולפני אחד מה אתה סופר.** אחרי שאפילו מספר אחד לא יתכן לומר אפי' על כ"ע אלא מצד שהוא ההשוואה הגמורה ולא מצד שיעור ומספר שהוא בכלל הכמה אם כן איזה דבר או מלה תהא ראויה להאמר על עילת העילות. אמנם אמרי השוואה על כ"ע אין ענין ההשוואה הנאמר ענין מענייני האיכות כי האיכות לא יפול אלא בגשם והוא ג"כ מקרה אמנם הוא השוואת השגת השכליים אשר לא יתרבה ברבות שכלו בהן. ויש הפרש בין אחד ויחיד ומיוחד, כשכח הפועל פועל בשני תמורות נקרא מיוחד. והתמורות הם כמו בענין קריעת ים סוף שהוא מטביע לשונאיו ומציל לאוהביו בכח מיוחד שבו. וכאשר יפעול באחד מן התמורות יקרא יחיד בפעולה ההיא. וכשהוא פועל בכח השוואה הגמורה בסוד וחנותי את אשר אחון אע"פ שאינו הגון ורחמתי את אשר ארחם אע"פ שאינו ראוי. כגון כל ישראל מומרים ומחל להם נקרא אחד. וכשם שטרם שימנה האחד שהוא שורש ויסוד לכל חשבון והוא בא בכפלו כי השנים הם שני פעמים אחד ואילו לא היה אחד לא ימצאו שאר המספרים כי הוא קודם לכל המספרים בטבע. ולפיכך אמר אילו לא היה [אחד היה] נמנע כל מספר, ואחד נאמר על כתר עליון. א"כ בעילת העילות אין שייך לומר לא מספר ולא שיעור. וי"מ יס"ב בנפש נעוץ סופן בתחילתן כשם שסיבתו של האדם הוא המחשבה ר"ל ההרהור כי מן ההרהור נתעורר הרוח ופעל פעולתו בכח אמ"ש עד שהוציא הגולם בטיפה בצורת יו"ד ובו רוח חיים וממנו נפעלו כל חלקיו וסדריו ואתה רואה שסיבת כל פעולותיו היתה במחשבה כי אתה נועץ כל פרטי יצירותיו בכלל המחשבה שקדמה למעשה. כן אתה חייב לנעוץ כל הנמצאים בתחלת מחשבת כ"ע. וכשם שהשלהבת אי אפשר להמצא בלי גחלת. כך א"א להמצא נמצא מעילת העילות זולת המחשבה העליונה הפשוטה. ומכאן יש לך להבין שאדון יחיד פועל כל הפעולות בהשוואתו מבלי מה שישתנה כי ממנו יקחו כל הפועלים והוא סבה לכל המפעלים ואין לו שני ביחס המפעלים כי עילת העילות לא יתיחסו אליו המפעלים להתעלמותו מהן כמו שהמחשבה אין לה סבה מניעה ממעל לה. וי"מ מכאן יש לך להבין שאדון (בינה) יחיד אין לו שני פירוש חכמה וכ"ע ולפני אחד (כ"ע) מה אתה סופר. וי"מ יס"ב נעוץ סופן בתחלתן בשנה כי כל תנועה תשתלשל אליו והנה עשרה מיני תנועות שונות זו מזו כולם מכח אחד שהוא בינה נבעו ולפיכך אמר נעוץ סוף התנועות ושינוי מספריהם בתחילתן כי מתוך השכלותיו יתחייב לכל אחד מהם תנועה בפני עצמה. ואמנם בסבת כ"ע באחדות השוה אין בו שינוי כל עיקר כשלהבת המתייחדת בגחלת ויש בה כמה מראות ואל מקום אשר יהיה שם הרוח ללכת תנוע השלהבת לאחד מן הקצוות ואין זה בסבת הגחלת, כי אדון יחיד הוא ולא ישתלשל ממנו אלא תנועה יחידה פשוטה ואין לו שני שיתחייב תנועה הפכית לו. ולפני אחד. שהוא עילת העילות שאין שייך לומר עליו מספר נמצא שהוא לפני אחד כי האחד שהוא כ"ע הוא יסוד לכל מספר. מה אתה סופר. פי' אין לך כח להביאו במספר איך הוא שהוא סבה לכל הסבות:
 
 
 
@@ -47807,7 +47807,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:1)
 
 
-**יס"ב בלום פיך מלדבר.**בענין הנפש צריך אתה לנעוץ סוף עשייתו של אדם בתחילתו שהוא המחשבה וכו' פירש במשנה שלפני זאת. וא"ת איך יצויירו במחשבה הטהורה דברים כאלו והלא היא פשוטה או נלמד ממנו ראיה והיקש ח"ו על עילת העילות. לכן עניינו בלום פיך מלדבר. פירוש כאשר תשלשל כל פרטי הנמצאות בנפש עד מקום הדבור שהוא התפארת כי עד כאן נתן רשות לדבר שמכאן והלאה אי אתה רשאי לדבר ליתן דמיון לנסתם מן הנגלה כי אם עדיך ותפארתך לבלום ולסתום את פיך. וחייב אתה גם כן להסיר ולסתום לבך מלדמות מן הדעת אל המחשבה (כ"ע) הנקרא הרהור וזה לבך מלהרהר:
+**יס"ב בלום פיך מלדבר.** בענין הנפש צריך אתה לנעוץ סוף עשייתו של אדם בתחילתו שהוא המחשבה וכו' פירש במשנה שלפני זאת. וא"ת איך יצויירו במחשבה הטהורה דברים כאלו והלא היא פשוטה או נלמד ממנו ראיה והיקש ח"ו על עילת העילות. לכן עניינו בלום פיך מלדבר. פירוש כאשר תשלשל כל פרטי הנמצאות בנפש עד מקום הדבור שהוא התפארת כי עד כאן נתן רשות לדבר שמכאן והלאה אי אתה רשאי לדבר ליתן דמיון לנסתם מן הנגלה כי אם עדיך ותפארתך לבלום ולסתום את פיך. וחייב אתה גם כן להסיר ולסתום לבך מלדמות מן הדעת אל המחשבה (כ"ע) הנקרא הרהור וזה לבך מלהרהר:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:8:2
@@ -47815,7 +47815,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:2)
 
 
-**ואם רץ לבך.**לדמות הנעלם (חכמה) אל הדעת:
+**ואם רץ לבך.** לדמות הנעלם (חכמה) אל הדעת:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:8:3
@@ -47823,7 +47823,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:3)
 
 
-**שוב למקום.**פירוש הכנס בבינתך ומשם תרד אל המקום אשר הוא הדעת (תפארת) כי בו ניתן רשות לפה לדבר וללב להרהר:
+**שוב למקום.** פירוש הכנס בבינתך ומשם תרד אל המקום אשר הוא הדעת (תפארת) כי בו ניתן רשות לפה לדבר וללב להרהר:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:8:4
@@ -47831,7 +47831,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:4)
 
 
-**שלכך נאמר.**(נאמר) אפילו בחיות הקדש והחיות רצוא (חכמה) ושוב (בינה) ר"ל ששבים מן הבינה אל הדעת (תפארת):
+**שלכך נאמר.** (נאמר) אפילו בחיות הקדש והחיות רצוא (חכמה) ושוב (בינה) ר"ל ששבים מן הבינה אל הדעת (תפארת):
 
 
 ###### Ra'avad on Sefer Yetzirah 1:8:5
@@ -47839,7 +47839,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:8:5)
 
 
-**ועל דבר זה נכרת ברית.**פי' נחקקו אלו שש צורות הנשפעות מברית יסוד עולם בצלם העליונים כדי להסתכל בהם ולא בנעלם מן הדעת כי אם יתאמץ החוקר לחקור על מה שאין בדעתו יכולת להשיג אל יעלה על דעתו שלא יוכל על הנמנע לבד אלא אף מה שהיה בכחו מטרם לכן להשיגו יחלש ולא יוכל עליו. והמשל בזה הסבל שיש בכחו לישא שני ככרים ולא עוד, אם יתאמץ וירצה להוסיף על משאו חצי ככר יחלש ולא יוכל לישא אפילו שנים ככרים שהיה בכחו לישא בתחלה:
+**ועל דבר זה נכרת ברית.** פי' נחקקו אלו שש צורות הנשפעות מברית יסוד עולם בצלם העליונים כדי להסתכל בהם ולא בנעלם מן הדעת כי אם יתאמץ החוקר לחקור על מה שאין בדעתו יכולת להשיג אל יעלה על דעתו שלא יוכל על הנמנע לבד אלא אף מה שהיה בכחו מטרם לכן להשיגו יחלש ולא יוכל עליו. והמשל בזה הסבל שיש בכחו לישא שני ככרים ולא עוד, אם יתאמץ וירצה להוסיף על משאו חצי ככר יחלש ולא יוכל לישא אפילו שנים ככרים שהיה בכחו לישא בתחלה:
 
 
 
@@ -47858,7 +47858,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:9:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:9:2)
 
 
-**אמר אחת רוח אלהים חיים.**דע כי שם אחת מונח לעטרת שנאמר ובאחת יבערו ויכסלו. ולפיכך כהן גדול מונה ביוה"כ אחת אחת ואחת אחת ושתים אחת ושלש אחת וארבע אחת וחמש אחת ושש אחת ושבע לפי שצריך ליחד כהן גדול העטרת עם כל אחת ואחת מהספירות. פי' אחת אחת ואחת, אחת רומז לכ"ע הנקרא אחת מכח אחדותו הפשוטה לפי שהוא מאחד ומחבר ומשוה הרשע לצדיק במחילה וסליחה הה"ד וחנותי את אשר אחון אע"פ שאינו ראוי. ולפי שהוצרך התנא להתחיל ביש מאין ולכן התחיל בעטרת של חכמה העליונה הנקראת אחת. ואחת רומז לתפארת לפי שהוא מאחד וקושר ואוחז בין עליונים ותחתונים ומחבר האהל להיות אחד וזהו סוד והבריח התיכון מבריח מן הקצה אל הקצה, אחת רומז לעטרת ר"ל לפי שהיא מקבלת כל המראות והצבעים מעולם העליון ויתועדו שם כלם כאחד לפיכך ברוך מכ"ע שהמלכות אין לה אור מעצמה, על זה צריך גם כן כשהוא מיחד היחוד ביום הכפורים לפני ולפנים צריך ליחד העטרת עם כל אחת ואחת מהמדות והם הספירות. וזהו סדר היחוד, בתחלה הוא מיחד ומחבר ראש וסוף ואמצע כי הם נקראים [אחת] כ"ע ותפארת ועטרת שהן שלש נקודות כעין שור"ק, והוא הקבוץ שפתים שאנו אומרים, כי האשכנזים קוראים לקבוץ שפתים שלנו שורק, אחת ושתים. ואמר רוח אלהים חיים. פירוש רוח הנמשך מהכח הנקרא אלהים חיים והוא כ"ע כי ממנו תוצאות חיים לכל הנמצאים.
+**אמר אחת רוח אלהים חיים.** דע כי שם אחת מונח לעטרת שנאמר ובאחת יבערו ויכסלו. ולפיכך כהן גדול מונה ביוה"כ אחת אחת ואחת אחת ושתים אחת ושלש אחת וארבע אחת וחמש אחת ושש אחת ושבע לפי שצריך ליחד כהן גדול העטרת עם כל אחת ואחת מהספירות. פי' אחת אחת ואחת, אחת רומז לכ"ע הנקרא אחת מכח אחדותו הפשוטה לפי שהוא מאחד ומחבר ומשוה הרשע לצדיק במחילה וסליחה הה"ד וחנותי את אשר אחון אע"פ שאינו ראוי. ולפי שהוצרך התנא להתחיל ביש מאין ולכן התחיל בעטרת של חכמה העליונה הנקראת אחת. ואחת רומז לתפארת לפי שהוא מאחד וקושר ואוחז בין עליונים ותחתונים ומחבר האהל להיות אחד וזהו סוד והבריח התיכון מבריח מן הקצה אל הקצה, אחת רומז לעטרת ר"ל לפי שהיא מקבלת כל המראות והצבעים מעולם העליון ויתועדו שם כלם כאחד לפיכך ברוך מכ"ע שהמלכות אין לה אור מעצמה, על זה צריך גם כן כשהוא מיחד היחוד ביום הכפורים לפני ולפנים צריך ליחד העטרת עם כל אחת ואחת מהמדות והם הספירות. וזהו סדר היחוד, בתחלה הוא מיחד ומחבר ראש וסוף ואמצע כי הם נקראים [אחת] כ"ע ותפארת ועטרת שהן שלש נקודות כעין שור"ק, והוא הקבוץ שפתים שאנו אומרים, כי האשכנזים קוראים לקבוץ שפתים שלנו שורק, אחת ושתים. ואמר רוח אלהים חיים. פירוש רוח הנמשך מהכח הנקרא אלהים חיים והוא כ"ע כי ממנו תוצאות חיים לכל הנמצאים.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:9:3
@@ -47882,7 +47882,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:9:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:9:5)
 
 
-**קול ורוח ודבור.**דע כי קנה הגרגרת בו יהיה הרוח כי הריאה שואבת הרוח וממלאה את כל הגוף מרוח הנשאב והנה הקנה הוא נתיב להכניס הרוח בריאה, והנה הרוח האמצעי אשר בקנה יקרא רוח והרוח אשר הוא דבק בדופני טבעת הקנה ונגרר על טבעת הוא יקרא קול כי הוא המשמיע הקול. וחתוך האותיות באויר היוצא בדרך הנתיבות ר"ל הצינורות נקרא דבור. ולמדנו מכאן כי בכל צינור וצינור יש בו המקומות לכלי הדבור כי הקנה דומה לצינור.
+**קול ורוח ודבור.** דע כי קנה הגרגרת בו יהיה הרוח כי הריאה שואבת הרוח וממלאה את כל הגוף מרוח הנשאב והנה הקנה הוא נתיב להכניס הרוח בריאה, והנה הרוח האמצעי אשר בקנה יקרא רוח והרוח אשר הוא דבק בדופני טבעת הקנה ונגרר על טבעת הוא יקרא קול כי הוא המשמיע הקול. וחתוך האותיות באויר היוצא בדרך הנתיבות ר"ל הצינורות נקרא דבור. ולמדנו מכאן כי בכל צינור וצינור יש בו המקומות לכלי הדבור כי הקנה דומה לצינור.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:9:6
@@ -47898,7 +47898,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:9:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:9:7)
 
 
-**ושם לאלו לקול ולרוח ולדיבור. רוח הקדש.**רוח בגי' האר"ח, דבר בגי' רא"ה, קל בגי' נמ"ם, ולפי שהספירה הראשונה דקה ואינה מקבלת ציור וחקיקה אך במחשבה וחכמה ולכן לא אמר בה חקיקה:
+**ושם לאלו לקול ולרוח ולדיבור. רוח הקדש.** רוח בגי' האר"ח, דבר בגי' רא"ה, קל בגי' נמ"ם, ולפי שהספירה הראשונה דקה ואינה מקבלת ציור וחקיקה אך במחשבה וחכמה ולכן לא אמר בה חקיקה:
 
 
 
@@ -47909,7 +47909,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:1)
 
 
-**שתים רוח מרוח.**פירוש הספירה השנית והיא שתים כי היא כוללת העליונה עמה והיא רוח גס מרוח הדק כי כל מה שישתלשל מעילה לעילה הוא מתעבה והולך ועל דרך משל הגלגלים הנפרדים דקים והאש גסה מהם והרוח גסה ממנה והמים גסים מהם והעפר גס מכולם:
+**שתים רוח מרוח.** פירוש הספירה השנית והיא שתים כי היא כוללת העליונה עמה והיא רוח גס מרוח הדק כי כל מה שישתלשל מעילה לעילה הוא מתעבה והולך ועל דרך משל הגלגלים הנפרדים דקים והאש גסה מהם והרוח גסה ממנה והמים גסים מהם והעפר גס מכולם:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:10:2
@@ -47917,7 +47917,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:2)
 
 
-**ואמר חקק.**לפי דקותו, ולפי גסותו אמר חצב בה, כ"ב אותיות של התורה והם נחקקו בסבוב הגלגל א' אחר א' עד אמצעיתו ר"ל המרכז והה"ד אלף אלפין ישמשוניה ורבוא רבבן קדמוהי יקומון והם מתגלגלין ומצטרפין ולכן היא כוללת התורה שקדמה וכל המצות וכל השמות וכל הלשונות וזהו שמו של הב"ה ית' והם יסוד ושורש לכל הנמצאים כד"א ואמלא אותו רוח אלהים בחכמה ובתבונה ובדעת ובכל מלאכה וארז"ל שיודע היה בצלאל לצרף אותיות שבהם נבראו שמים וארץ והסוד כי יוצר הכל הוא.
+**ואמר חקק.** לפי דקותו, ולפי גסותו אמר חצב בה, כ"ב אותיות של התורה והם נחקקו בסבוב הגלגל א' אחר א' עד אמצעיתו ר"ל המרכז והה"ד אלף אלפין ישמשוניה ורבוא רבבן קדמוהי יקומון והם מתגלגלין ומצטרפין ולכן היא כוללת התורה שקדמה וכל המצות וכל השמות וכל הלשונות וזהו שמו של הב"ה ית' והם יסוד ושורש לכל הנמצאים כד"א ואמלא אותו רוח אלהים בחכמה ובתבונה ובדעת ובכל מלאכה וארז"ל שיודע היה בצלאל לצרף אותיות שבהם נבראו שמים וארץ והסוד כי יוצר הכל הוא.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:10:3
@@ -47925,7 +47925,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:3)
 
 
-**ואמר שלש אמות**כד"א כי אם לבינה תקרא אל תקרי אם אלא אֵם ונקראו אמות כי כשם שהאם היא אם לכל הנולדים ממנה כך הם אלו ג' אמות הם אמות לכל הנמצאות והם שרש אויר ומים ואש הנזכרים במשניות שאחרי כן.
+**ואמר שלש אמות** כד"א כי אם לבינה תקרא אל תקרי אם אלא אֵם ונקראו אמות כי כשם שהאם היא אם לכל הנולדים ממנה כך הם אלו ג' אמות הם אמות לכל הנמצאות והם שרש אויר ומים ואש הנזכרים במשניות שאחרי כן.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:10:4
@@ -47933,7 +47933,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:4)
 
 
-**ושבע כפולות,**בדבר ובתמורה.
+**ושבע כפולות,** בדבר ובתמורה.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:10:5
@@ -47941,7 +47941,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:5)
 
 
-**וי"ב פשוטות.**בא לומר לך שכל יסוד וכל כפול וכל תמורה כולם מקבלים מן הבינה הנקראת רוח מרוח ונקראת מ"י שנאמר את מי נועץ ויבינהו ואמר מ"י תכן את רוח ה' רוח ה' ממש והם חכמה ובינה והבן זה:
+**וי"ב פשוטות.** בא לומר לך שכל יסוד וכל כפול וכל תמורה כולם מקבלים מן הבינה הנקראת רוח מרוח ונקראת מ"י שנאמר את מי נועץ ויבינהו ואמר מ"י תכן את רוח ה' רוח ה' ממש והם חכמה ובינה והבן זה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:10:6
@@ -47949,7 +47949,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:10:6)
 
 
-**ורוח אחת מהן.**הנה נתבאר לך שיש אותיות של רוח והם אותיות של רוח הקדש לכן נקרא לשון הקדש מה שלא נקראת כן שום לשון מע' לשונות ולפי שהוא נמשך ונאצל ממקור הקדש. ואל תאשים אם ממקצת החכמים יש שנתנו טעם להיותו נקרא לשון הקדש להיות איברי התשמיש כולם מושאלים לו ולא תמצא שם מונח לכלי הערוה בלשון הקדש, כלל לפי שמצאנו כמה שמות בלשון הקדש שאינם על דרך איברי הערוה והם ג"כ מושאלים ואפשר שמצאנו ג"כ באיברי הערוה שהוא שם מונח בהנחה ראשונה ולפיכך לא רצינו להשיב עליהם אמנם ניכרים דברי האמת. ומה שההבילו המהבילים ואמרו כשיתעורר אדם לדברי שיר שזהו רוח הקדש, ח"ו שיהיה שיכוין לזה הר"מ ז"ל ומי קם בגאונים כמוהו אמנם כל דבריו בראשי פרקים מובנים למי שקבל סודותיו מפה אל פה ועל זה האותיות יוצאות בדרכי הנתיבות בדרכי הנינון וזהו סוד טעמי התורה לפי שהם נכנסים ויוצאים בקול השיר והסוד בזה פעמון זהב ורמון כשהיה כהן גדול נכנס לפני לפנים כדי שישמעו קולו. ומזה תוכל להבין סוד רוח הקדש ששורה על הנביאים בדרך ניגון כדי שישמחהו הה"ד ועתה קחו לי מנגן לפי שזה הרוח נאצל מן כ"ע בדרך הנתיב הארוך עד שיגיע לתפארת הנקרא רוח וזהו סוד הנבואה שנאצלת מן התפארת אל העטרה וזהו סוד פה אל פה. ואותן האותיות הן עצמם הנתיבות, ואמנם אמר ורוח אחת מהם, בא לומר לך כמו ששי"ן של תפילין הוא עצמו העור והוא בעצמו השי"ן ואין הפרש ביניהם כך אותו רוח בעצמו הוא האותיות והם בעצמם רוח הקדש הוא יבא ממקום הקדש הנקרא כ"ע שהוא קדש קדשים ובכלל זה כל דומם וצומח וחי ומדבר וכל הנמצא מעילת העילות וכ"ע וחכמה כולם באו מאותו רוח וההבל היוצא דרך אותו הנתיב הנמשך מכתר עליון אל התפארת:
+**ורוח אחת מהן.** הנה נתבאר לך שיש אותיות של רוח והם אותיות של רוח הקדש לכן נקרא לשון הקדש מה שלא נקראת כן שום לשון מע' לשונות ולפי שהוא נמשך ונאצל ממקור הקדש. ואל תאשים אם ממקצת החכמים יש שנתנו טעם להיותו נקרא לשון הקדש להיות איברי התשמיש כולם מושאלים לו ולא תמצא שם מונח לכלי הערוה בלשון הקדש, כלל לפי שמצאנו כמה שמות בלשון הקדש שאינם על דרך איברי הערוה והם ג"כ מושאלים ואפשר שמצאנו ג"כ באיברי הערוה שהוא שם מונח בהנחה ראשונה ולפיכך לא רצינו להשיב עליהם אמנם ניכרים דברי האמת. ומה שההבילו המהבילים ואמרו כשיתעורר אדם לדברי שיר שזהו רוח הקדש, ח"ו שיהיה שיכוין לזה הר"מ ז"ל ומי קם בגאונים כמוהו אמנם כל דבריו בראשי פרקים מובנים למי שקבל סודותיו מפה אל פה ועל זה האותיות יוצאות בדרכי הנתיבות בדרכי הנינון וזהו סוד טעמי התורה לפי שהם נכנסים ויוצאים בקול השיר והסוד בזה פעמון זהב ורמון כשהיה כהן גדול נכנס לפני לפנים כדי שישמעו קולו. ומזה תוכל להבין סוד רוח הקדש ששורה על הנביאים בדרך ניגון כדי שישמחהו הה"ד ועתה קחו לי מנגן לפי שזה הרוח נאצל מן כ"ע בדרך הנתיב הארוך עד שיגיע לתפארת הנקרא רוח וזהו סוד הנבואה שנאצלת מן התפארת אל העטרה וזהו סוד פה אל פה. ואותן האותיות הן עצמם הנתיבות, ואמנם אמר ורוח אחת מהם, בא לומר לך כמו ששי"ן של תפילין הוא עצמו העור והוא בעצמו השי"ן ואין הפרש ביניהם כך אותו רוח בעצמו הוא האותיות והם בעצמם רוח הקדש הוא יבא ממקום הקדש הנקרא כ"ע שהוא קדש קדשים ובכלל זה כל דומם וצומח וחי ומדבר וכל הנמצא מעילת העילות וכ"ע וחכמה כולם באו מאותו רוח וההבל היוצא דרך אותו הנתיב הנמשך מכתר עליון אל התפארת:
 
 
 
@@ -47960,7 +47960,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:1)
 
 
-**שלש מים מרוח.**כד"א ישב רוחו יזלו מים והם מי החסד שנאמר ורוח אלהים מרחפת על פני המים ואחר שהקריש המים והקפיאם והחזיקם עד שחזרו להיות כעין ספיר ורקיעים אחר כך חצב בהם תהו הוא קו ירוק שמקיף את העולם וזהו הקו הוא (הקו) המבדיל בין העליונים והתחתונים ואותן המים שיוצאים מכח הבינה דרך הנתיב עד הגבורה ומכח האש שבו מקפיאן ומקרישן ובמעשה בראשית רבה תהו דומה לג' ראשי השור פירוש לפני אדם ופני אריה ופני נשר והנה בכללן כל המציאות ר"ל מעולם ושנה ונפש ואפשר שלפי מיעוט התבוננות הנבראים במעשים אשר בתהו ההוא קראם תהו מלשון תוהא ומשתומם מלשון התלמוד תהי בה פלוני ואפשר שנקרא תהו ע"ש שחזרו לתהו או לדבר אחר ועוד נבאר במקומו בעז"ה. מכאן יש לך להבין כי מלת תהו הנאמר כאן איננה על השממה ולא על רקנות ולא על חרבה אלא על הויות דקות רשומות בגולם החכמה אשר אין שם ולא מלה נתפש בהם וכ"ש שהדיבור לא יתפוש באותן ההויות ולפי שלא יתפש לא שם ולא מלה לכן נקרא בלשון תימה ונקרא מהשללה בגי' תהו:
+**שלש מים מרוח.** כד"א ישב רוחו יזלו מים והם מי החסד שנאמר ורוח אלהים מרחפת על פני המים ואחר שהקריש המים והקפיאם והחזיקם עד שחזרו להיות כעין ספיר ורקיעים אחר כך חצב בהם תהו הוא קו ירוק שמקיף את העולם וזהו הקו הוא (הקו) המבדיל בין העליונים והתחתונים ואותן המים שיוצאים מכח הבינה דרך הנתיב עד הגבורה ומכח האש שבו מקפיאן ומקרישן ובמעשה בראשית רבה תהו דומה לג' ראשי השור פירוש לפני אדם ופני אריה ופני נשר והנה בכללן כל המציאות ר"ל מעולם ושנה ונפש ואפשר שלפי מיעוט התבוננות הנבראים במעשים אשר בתהו ההוא קראם תהו מלשון תוהא ומשתומם מלשון התלמוד תהי בה פלוני ואפשר שנקרא תהו ע"ש שחזרו לתהו או לדבר אחר ועוד נבאר במקומו בעז"ה. מכאן יש לך להבין כי מלת תהו הנאמר כאן איננה על השממה ולא על רקנות ולא על חרבה אלא על הויות דקות רשומות בגולם החכמה אשר אין שם ולא מלה נתפש בהם וכ"ש שהדיבור לא יתפוש באותן ההויות ולפי שלא יתפש לא שם ולא מלה לכן נקרא בלשון תימה ונקרא מהשללה בגי' תהו:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:2
@@ -47968,7 +47968,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:2)
 
 
-**ובהו.**אלו אבנים מפולמות שמהם מים נובעין לעולם ופירוש מפולמות מלשון לפלמוני המדבר הוא מלה מורכבת מפלוני אלמוני ופי' אבנים סתומות ונעלמות מלשון אלם אשר לא ידובר בהם, והם ג"כ הויות נעלמות אך לא כמו הראשונות בשם תהו כי ההויות של תהו נעלמות מצד עצמן ומצד משיגן. אמנם ההויות של בהו אע"פ שלא נעלמו מצד עצמן כי כבר נלבשו בצורה מ"מ אין כח במשיגן לקרות להם שם אך יאלם פיו ולפי שבהו מורה על התלבשות הצורה בחומר לכך נקרא בהו מלשון בו הוא. ואל תתמה על היות אות וי"ו של בו נבלע כי הנה כמוהו לא תוכל עשהו שהוא מורכב ממלת עשה וממלת הוא והנה ה"א של עשה נבלעת. אמנם ההויות של תהו וההויות של בהו אשר לבשו צורת כל הנמצאות אשר להם צורה והנה חזר וחקק הויות של תהו וחזר וחקק הויות של בהו. ואם תאמר אחרי שהמשנה הזאת מדברת בחסדי ה' והיא הגדולה אם כן איך יקרא להויות הרשומות בה תהו ר"ל הויות נעלמות והנה אפילו הבינה היא נקראת צורה ובהו והחכמה העליונה תהו ואיך יחזור ויקרא להויות החסד תהו ובהו. יש להשיב אע"פ שהחכמה העליונה נקרא תהו ובינה נקרא בהו כי כבר הגיע קצת ציור ליצורי הבינה בהם מ"מ ביצורי החסד נתעלמו כל מציאות החכמה והבינה עד שיתדמו מעשה החסד מעין תמונת החכמה לתהו ומעין תמונת הבינה לבהו:
+**ובהו.** אלו אבנים מפולמות שמהם מים נובעין לעולם ופירוש מפולמות מלשון לפלמוני המדבר הוא מלה מורכבת מפלוני אלמוני ופי' אבנים סתומות ונעלמות מלשון אלם אשר לא ידובר בהם, והם ג"כ הויות נעלמות אך לא כמו הראשונות בשם תהו כי ההויות של תהו נעלמות מצד עצמן ומצד משיגן. אמנם ההויות של בהו אע"פ שלא נעלמו מצד עצמן כי כבר נלבשו בצורה מ"מ אין כח במשיגן לקרות להם שם אך יאלם פיו ולפי שבהו מורה על התלבשות הצורה בחומר לכך נקרא בהו מלשון בו הוא. ואל תתמה על היות אות וי"ו של בו נבלע כי הנה כמוהו לא תוכל עשהו שהוא מורכב ממלת עשה וממלת הוא והנה ה"א של עשה נבלעת. אמנם ההויות של תהו וההויות של בהו אשר לבשו צורת כל הנמצאות אשר להם צורה והנה חזר וחקק הויות של תהו וחזר וחקק הויות של בהו. ואם תאמר אחרי שהמשנה הזאת מדברת בחסדי ה' והיא הגדולה אם כן איך יקרא להויות הרשומות בה תהו ר"ל הויות נעלמות והנה אפילו הבינה היא נקראת צורה ובהו והחכמה העליונה תהו ואיך יחזור ויקרא להויות החסד תהו ובהו. יש להשיב אע"פ שהחכמה העליונה נקרא תהו ובינה נקרא בהו כי כבר הגיע קצת ציור ליצורי הבינה בהם מ"מ ביצורי החסד נתעלמו כל מציאות החכמה והבינה עד שיתדמו מעשה החסד מעין תמונת החכמה לתהו ומעין תמונת הבינה לבהו:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:3
@@ -47976,7 +47976,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:3)
 
 
-**רפש וטיט.**והזכיר חקק כנגד תהו שהוא דק בתכלית הדקות כי הוא יש מאין וחציבה כנגד בהו כי היא מקבלת החציבות והוא הפרד חלקי הנחצב זה מזה, ואחר חקיקת וחציבת התהו והבהו רצה לומר כל הנמצאות שנרשמו בהם אמר רפש וטיט כי העפר והמים בעוד שהם לחים ואין שם רק קרישה לבד יקרא רפש והוא כעין ספיר וצלול, וכשעוביו נוטה ליובש נקרא טיט עם צלילתו. ובאר בזה שאחר שהבדיל מקצת המים למעלה וחקק תהו ובהו מן מקצת המים אשר הובדלו להיות למטה אשר הם שמרים של המים העליונים אותם הקפיא עד שחזרו לרפש וטיט כדי לחקק במרכז העליונים שהוא הי' הפנימיות לגלגל המים הקפיאן והקרישן:
+**רפש וטיט.** והזכיר חקק כנגד תהו שהוא דק בתכלית הדקות כי הוא יש מאין וחציבה כנגד בהו כי היא מקבלת החציבות והוא הפרד חלקי הנחצב זה מזה, ואחר חקיקת וחציבת התהו והבהו רצה לומר כל הנמצאות שנרשמו בהם אמר רפש וטיט כי העפר והמים בעוד שהם לחים ואין שם רק קרישה לבד יקרא רפש והוא כעין ספיר וצלול, וכשעוביו נוטה ליובש נקרא טיט עם צלילתו. ובאר בזה שאחר שהבדיל מקצת המים למעלה וחקק תהו ובהו מן מקצת המים אשר הובדלו להיות למטה אשר הם שמרים של המים העליונים אותם הקפיא עד שחזרו לרפש וטיט כדי לחקק במרכז העליונים שהוא הי' הפנימיות לגלגל המים הקפיאן והקרישן:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:4
@@ -47984,7 +47984,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:4)
 
 
-**וחקקן כמין ערוגה.**פי' חקק ברפש וטיט הטהור הנזכר כמין ערוגת הבושם. זהו סוד לחייו כערוגת הבושם והתלמים אשר החורש חורש לעשות ערוגות והתלמים לזרוע שם זרע וליטע שם אילנות ושרשים מקדם והערוגות האלו הם נתיבות הנמצאים אשר בארץ ה' מעין דוגמא של מעלה של כל מרכבה ומרכבה.
+**וחקקן כמין ערוגה.** פי' חקק ברפש וטיט הטהור הנזכר כמין ערוגת הבושם. זהו סוד לחייו כערוגת הבושם והתלמים אשר החורש חורש לעשות ערוגות והתלמים לזרוע שם זרע וליטע שם אילנות ושרשים מקדם והערוגות האלו הם נתיבות הנמצאים אשר בארץ ה' מעין דוגמא של מעלה של כל מרכבה ומרכבה.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:5
@@ -48008,7 +48008,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:7)
 
 
-**והציבן כמין חומה וסככן כמין מעזיבה.**הזכיר כאן ג' מעלות והן ערוגה וחומה ומעזיבה כן תמצא אותיות יש מהן שחקיקת נתיבתן דומה לערוגה כמו ה' ח' וב' וכיוצא בהן:
+**והציבן כמין חומה וסככן כמין מעזיבה.** הזכיר כאן ג' מעלות והן ערוגה וחומה ומעזיבה כן תמצא אותיות יש מהן שחקיקת נתיבתן דומה לערוגה כמו ה' ח' וב' וכיוצא בהן:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:8
@@ -48016,7 +48016,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:8)
 
 
-**הציבן כמין חומה.**שמסבבת אשר בה כעין מ"ם סתומה וסמ"ך שהן מוקפות מכל צד:
+**הציבן כמין חומה.** שמסבבת אשר בה כעין מ"ם סתומה וסמ"ך שהן מוקפות מכל צד:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:9
@@ -48024,7 +48024,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:9)
 
 
-**וסככן כמין מעזיבה.**פירוש מעזיבה הוא הטיט והסיד שבונין על גבי העלייה כי בניין העליה בקרשים ועצים נקרא תקרה והבנין מעל הקרשים והעצים ר"ל בנין הסיד הוא המעזיבה, כן יש אותיות מקבלות כעין ערוגות כמו ש' וט' ויש אותיות משפיעות כמו ב' ה' וח' וכיוצא בהן ויש מהן דומות כאבני הבנין כמו הו' והז' והנו"ן הפשוטה ויש מהן מסוכסכות כמו הר' והכ' וכיוצא בהן, כן קבלנו בפירוש משנה זו. אמנם מה שנ"ל באלו ג' מלות ערוגה וחומה ומעזיבה הוא זה, כי בחקיקת צורת אות אחר אות עד המרכז בלי ספק בהבדל חלקי האותיות בגשמן מעל הגולם ישאר כעין גולם חלל צינורות האות הנחקק והצורה ההיא ככדור אטום היו"ד העליונה נקרא נתיב ובכדור הארץ ר"ל ברפש וטיט יקרא ערוגה:
+**וסככן כמין מעזיבה.** פירוש מעזיבה הוא הטיט והסיד שבונין על גבי העלייה כי בניין העליה בקרשים ועצים נקרא תקרה והבנין מעל הקרשים והעצים ר"ל בנין הסיד הוא המעזיבה, כן יש אותיות מקבלות כעין ערוגות כמו ש' וט' ויש אותיות משפיעות כמו ב' ה' וח' וכיוצא בהן ויש מהן דומות כאבני הבנין כמו הו' והז' והנו"ן הפשוטה ויש מהן מסוכסכות כמו הר' והכ' וכיוצא בהן, כן קבלנו בפירוש משנה זו. אמנם מה שנ"ל באלו ג' מלות ערוגה וחומה ומעזיבה הוא זה, כי בחקיקת צורת אות אחר אות עד המרכז בלי ספק בהבדל חלקי האותיות בגשמן מעל הגולם ישאר כעין גולם חלל צינורות האות הנחקק והצורה ההיא ככדור אטום היו"ד העליונה נקרא נתיב ובכדור הארץ ר"ל ברפש וטיט יקרא ערוגה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:10
@@ -48032,7 +48032,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:10](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:10)
 
 
-**ואחר כן הציבן כמין חומה,**פי' אחר שחקק כל אות ואות עד מרכזו ובלי ספק יש מחיצה וכותל בין כל אות ואות שבצדו ולפיכך הוצרך לומר לך שהסיר המחיצות והציבן לכל האותיות בעיגול בלי הפסק בין כל אות ואות שבצדו וכמין חומה שאין הפסק בין חלקיה ואחר כן סככן וכסה את הנתיבות של האותיות ברקיע שהקיפן כמין מעזיבה שבונין על העלייה כן בנה ממעל לכל אות ואות מעזיבה שלו.
+**ואחר כן הציבן כמין חומה,** פי' אחר שחקק כל אות ואות עד מרכזו ובלי ספק יש מחיצה וכותל בין כל אות ואות שבצדו ולפיכך הוצרך לומר לך שהסיר המחיצות והציבן לכל האותיות בעיגול בלי הפסק בין כל אות ואות שבצדו וכמין חומה שאין הפסק בין חלקיה ואחר כן סככן וכסה את הנתיבות של האותיות ברקיע שהקיפן כמין מעזיבה שבונין על העלייה כן בנה ממעל לכל אות ואות מעזיבה שלו.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:11:11
@@ -48048,7 +48048,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:11:12)
 
 
-**תהו <b>א'** ובהו **ב'** ורפש **ג'** וטיט **ד'**. </b>הזכיר כאן אלו ד' ענינים כנגד כל הנמצאים אשר נמצאו בי"ס בשם יו"ד ה"א וא"ו ה"א ויחס היו"ד לתהו והה"א והוא"ו לבהו ואמר כי הת"ת והעטרת יקראו ארץ אחר שנתיבשה מן המים של החסד שנאמר ויקרא אלהים ליבשה ארץ וכל זמן שהיו לחים נקרא הת"ת והעט' רפש וטיט. ולפיכך המציא כל יצורי התפארת והעטרת באלו ד' יסודות, יש מהן שעשאן כמין ערוגה ויש מהן שעשאן כמין חומה כי ערים גדולות ובצורות בשמים ובכל שר ושר גורל וחלק לכל מעלה ומעלה וכן לכל היכל והיכל כמו שפירש בספר היכלות שנאמר הבונה בשמים מעלותיו ואגודתו על ארץ (עטרת) יסדה. וזהו סוד לחייו כערוגת הבושם וזהו סוד עיר ה' צבאות, וזהו סוד ירושלים של מעלה וזהו סוד עיר ומגדל שרצו לבנות בני דור הפלגה לפי שהם כיוונו לקצץ בנטיעות ולבנות ולתקן כח המגדל וליחדו לאלוה ולהפסיק שאר המדות העליונות והרבה סודות התורה יתבארו בסוד זה. ובלי ספק אין זה כי אם בית אלהים וזה שער השמים ובית ה' והיכלו וסוכה תהיה לצל יומם מחורב, ועיין בספר ישעיה:
+**תהו א'** ובהו **ב'** ורפש **ג'** וטיט **ד'**. הזכיר כאן אלו ד' ענינים כנגד כל הנמצאים אשר נמצאו בי"ס בשם יו"ד ה"א וא"ו ה"א ויחס היו"ד לתהו והה"א והוא"ו לבהו ואמר כי הת"ת והעטרת יקראו ארץ אחר שנתיבשה מן המים של החסד שנאמר ויקרא אלהים ליבשה ארץ וכל זמן שהיו לחים נקרא הת"ת והעט' רפש וטיט. ולפיכך המציא כל יצורי התפארת והעטרת באלו ד' יסודות, יש מהן שעשאן כמין ערוגה ויש מהן שעשאן כמין חומה כי ערים גדולות ובצורות בשמים ובכל שר ושר גורל וחלק לכל מעלה ומעלה וכן לכל היכל והיכל כמו שפירש בספר היכלות שנאמר הבונה בשמים מעלותיו ואגודתו על ארץ (עטרת) יסדה. וזהו סוד לחייו כערוגת הבושם וזהו סוד עיר ה' צבאות, וזהו סוד ירושלים של מעלה וזהו סוד עיר ומגדל שרצו לבנות בני דור הפלגה לפי שהם כיוונו לקצץ בנטיעות ולבנות ולתקן כח המגדל וליחדו לאלוה ולהפסיק שאר המדות העליונות והרבה סודות התורה יתבארו בסוד זה. ובלי ספק אין זה כי אם בית אלהים וזה שער השמים ובית ה' והיכלו וסוכה תהיה לצל יומם מחורב, ועיין בספר ישעיה:
 
 
 
@@ -48059,7 +48059,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:1)
 
 
-**ארבע אש ממים.**שנאמר מים תבעה אש ואמרו (במ"ר) מים הרו וילדו אפילה.
+**ארבע אש ממים.** שנאמר מים תבעה אש ואמרו (במ"ר) מים הרו וילדו אפילה.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:12:2
@@ -48075,7 +48075,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:3)
 
 
-**חקק וחצב בה.**ר"ל בהאש:
+**חקק וחצב בה.** ר"ל בהאש:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:12:4
@@ -48083,7 +48083,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:4)
 
 
-**כסא הכבוד.**והיא מד' חיות הקדש ובהם פני אדם פני אריה פני שור פני נשר ובכללן כל חי כל אחד ואחד לפי מעלתו ועשר כתות של מלאכים כל אחת מהן על דמות החיות ואלו הן חיות הקדש ואופנים ואראלים וחשמלים ושרפים ומלאכים ואלים ובני אלים וכרובים ואישים. ואמנם מעלותם הזכרתי במעשה בראשית והיכלות ועיין שם:
+**כסא הכבוד.** והיא מד' חיות הקדש ובהם פני אדם פני אריה פני שור פני נשר ובכללן כל חי כל אחד ואחד לפי מעלתו ועשר כתות של מלאכים כל אחת מהן על דמות החיות ואלו הן חיות הקדש ואופנים ואראלים וחשמלים ושרפים ומלאכים ואלים ובני אלים וכרובים ואישים. ואמנם מעלותם הזכרתי במעשה בראשית והיכלות ועיין שם:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:12:5
@@ -48091,7 +48091,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:5)
 
 
-**ומשלשתן יסד מעונו.**פירוש מאמ"ש:
+**ומשלשתן יסד מעונו.** פירוש מאמ"ש:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:12:6
@@ -48099,7 +48099,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:6)
 
 
-**שנאמר עושה מלאכיו רוחות משרתיו אש לוהט**פירוש כי מן המזמור הזה יתבאר כי כח אמ"ש בהם יסד מעונו וכל הנמצאים אשר בו. ארבע אש ממים חקק וחצב בה. ר"ל באש של מעלה ובאש של מטה כל הבריות עם כסא הכבוד אמנם הוא דמות כסא העליון ולא עצמותו. והאופנים הן כעין אופני העגלה ר"ל זר מקיף מתחת לכסא ואינו כמו הרקיע שהוא כדור מקיף ואופנים בגימ' פז"ק והוא נחלק לי"ב שבטי י"ה ופשוטו מלשון פנים כי האופנים כוללים כל הפנים. וצריך אתה לדעת כי שם אראלים מורכב מן ארי ומן אלים מכח החסד הנקרא אל וממנו אלים ובני אלים ומן הגבורה אריה כי לאריה נתן כח וגבורה אריה בגימטריא גבורה כמו שאמרו רז"ל וגבור כארי, ואל תתמה ממה שאמר פני אריה אל הימין כי כל היצירות בכח כל אחד מי"ס אמנם שרשם עיקר באחד מהם, א"כ אראלים לתפארת וחשמלים לחכמה וכרובים לת"ת ועטרת כי פני אדם להם, ושרפים לגבורה כי משם שריפת כל שריפה כי הוא אש אוכלה, וחיות מכח חיה כ"ע, וכבר פירשתי בו בספר בראשית טעמים אחרים והחזיק בשניהם טוב אשר תאחז בזה וגם מזה אל תנח ידך. וזה הכלל יהיה בידך. כל הנמצאות אשר בי"ס כולם מסודרים בחיבורי אותיות הן דומם הן צומח הן חי הן מדבר וכל אחד בתבנית חותמו אשר לו הנה והבן זה כי הוא רמז אל האמת שנאמר נעשה אדם בצלמנו כדמותנו ונאמר **י**שמח**ו** **ה**שמי**ם** **ו**תג**ל** **ה**אר**ץ** ראשי תיבות ידוד וס"ת צלמו, וזהו שארז"ל שם מלא על עולם מלא:
+**שנאמר עושה מלאכיו רוחות משרתיו אש לוהט** פירוש כי מן המזמור הזה יתבאר כי כח אמ"ש בהם יסד מעונו וכל הנמצאים אשר בו. ארבע אש ממים חקק וחצב בה. ר"ל באש של מעלה ובאש של מטה כל הבריות עם כסא הכבוד אמנם הוא דמות כסא העליון ולא עצמותו. והאופנים הן כעין אופני העגלה ר"ל זר מקיף מתחת לכסא ואינו כמו הרקיע שהוא כדור מקיף ואופנים בגימ' פז"ק והוא נחלק לי"ב שבטי י"ה ופשוטו מלשון פנים כי האופנים כוללים כל הפנים. וצריך אתה לדעת כי שם אראלים מורכב מן ארי ומן אלים מכח החסד הנקרא אל וממנו אלים ובני אלים ומן הגבורה אריה כי לאריה נתן כח וגבורה אריה בגימטריא גבורה כמו שאמרו רז"ל וגבור כארי, ואל תתמה ממה שאמר פני אריה אל הימין כי כל היצירות בכח כל אחד מי"ס אמנם שרשם עיקר באחד מהם, א"כ אראלים לתפארת וחשמלים לחכמה וכרובים לת"ת ועטרת כי פני אדם להם, ושרפים לגבורה כי משם שריפת כל שריפה כי הוא אש אוכלה, וחיות מכח חיה כ"ע, וכבר פירשתי בו בספר בראשית טעמים אחרים והחזיק בשניהם טוב אשר תאחז בזה וגם מזה אל תנח ידך. וזה הכלל יהיה בידך. כל הנמצאות אשר בי"ס כולם מסודרים בחיבורי אותיות הן דומם הן צומח הן חי הן מדבר וכל אחד בתבנית חותמו אשר לו הנה והבן זה כי הוא רמז אל האמת שנאמר נעשה אדם בצלמנו כדמותנו ונאמר **י**שמח**ו ה**שמי**ם ו**תג**ל ה**אר**ץ** ראשי תיבות ידוד וס"ת צלמו, וזהו שארז"ל שם מלא על עולם מלא:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:12:7
@@ -48107,7 +48107,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:12:7)
 
 
-**ומשלשתן.**פירוש אמ"ש יסד מעונו וכל אשר בו:
+**ומשלשתן.** פירוש אמ"ש יסד מעונו וכל אשר בו:
 
 
 
@@ -48126,7 +48126,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:2)
 
 
-**אמר חמש בג' אותיות מן הפשוטות חתם רום.**פירוש פשוטות הם אותיות הו"ז חט"י לנ"ס עצ"ק והנה בחר מהם ג' אותיות והם אותיות יו"ד ה"א וא"ו והשלים בקוצו של יו"ד עומק כי חתם פי' השלים מלשון אתה חותם תכנית ואע"פ כי באלו האותיות הוא תשלום כל הנמצאים כמו שפי' כבר כי היו"ד לחכמה והה"א לבינה והוא"ו לוא"ו קצוות התפארת וה"א אחרונה לעטרת. מ"מ יש לך להבין כי אלו הן במקיפין ר"ל בגלגלי הספירות אמנם בתשלום וקשר תכלית הספירה העליונה בראשיתה ותחלתה של ספירה הקרובה כי חותם יאמר ג"כ על הקשר העליונה כמו שארז"ל חותמות שבקרקע מתיר אבל לא מפקיע ולא חותך ושבכלים מתיר ומפקיע וחותך, פירוש חותמות קשרים, והנה התשלום של ספירות הוא יה"ו והוא בעצמו הקשר אשר בינו לשאר כל הנמצאים. והמשל בזה באדם כי האדם יש בו שכל מן העליונים והוא תשלום העליונים רוצה לומר השכליים והוא ראשית לכל הנמצאים מתחת גלגל הירח בסוד הגלגול כי על ידו ירדו השכלים ועל ידו יתעלו שאר הנמצאות אשר מתחת לזירו ולסיבובו. ואמרי הנה ראשית המציאות אל תטעה לומר שהוא הנברא הראשון כי ידוע הוא כי ביום ו' נשלמת הבריאה אמנם אינני בפירושו כי ריש לקיש ע"ה גלה סוד זה בפסוק ורוח אלהים מרחפת ועיין בבראשית רבה.
+**אמר חמש בג' אותיות מן הפשוטות חתם רום.** פירוש פשוטות הם אותיות הו"ז חט"י לנ"ס עצ"ק והנה בחר מהם ג' אותיות והם אותיות יו"ד ה"א וא"ו והשלים בקוצו של יו"ד עומק כי חתם פי' השלים מלשון אתה חותם תכנית ואע"פ כי באלו האותיות הוא תשלום כל הנמצאים כמו שפי' כבר כי היו"ד לחכמה והה"א לבינה והוא"ו לוא"ו קצוות התפארת וה"א אחרונה לעטרת. מ"מ יש לך להבין כי אלו הן במקיפין ר"ל בגלגלי הספירות אמנם בתשלום וקשר תכלית הספירה העליונה בראשיתה ותחלתה של ספירה הקרובה כי חותם יאמר ג"כ על הקשר העליונה כמו שארז"ל חותמות שבקרקע מתיר אבל לא מפקיע ולא חותך ושבכלים מתיר ומפקיע וחותך, פירוש חותמות קשרים, והנה התשלום של ספירות הוא יה"ו והוא בעצמו הקשר אשר בינו לשאר כל הנמצאים. והמשל בזה באדם כי האדם יש בו שכל מן העליונים והוא תשלום העליונים רוצה לומר השכליים והוא ראשית לכל הנמצאים מתחת גלגל הירח בסוד הגלגול כי על ידו ירדו השכלים ועל ידו יתעלו שאר הנמצאות אשר מתחת לזירו ולסיבובו. ואמרי הנה ראשית המציאות אל תטעה לומר שהוא הנברא הראשון כי ידוע הוא כי ביום ו' נשלמת הבריאה אמנם אינני בפירושו כי ריש לקיש ע"ה גלה סוד זה בפסוק ורוח אלהים מרחפת ועיין בבראשית רבה.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:13:3
@@ -48142,7 +48142,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:4)
 
 
-**שש פנה למטה וחתמו ביו"ה,**פירוש בחכמה ובדעת ובתבונה חתם והשלים את עומק תחת שהוא עטרת.
+**שש פנה למטה וחתמו ביו"ה,** פירוש בחכמה ובדעת ובתבונה חתם והשלים את עומק תחת שהוא עטרת.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:13:5
@@ -48150,7 +48150,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:5)
 
 
-**שבע פנה לפניו וחתמו בהו"י.**פירוש למזרח והיא תפארת והשלימו בתבונה ובדעת ובחכמה:
+**שבע פנה לפניו וחתמו בהו"י.** פירוש למזרח והיא תפארת והשלימו בתבונה ובדעת ובחכמה:
 
 
 ###### Ra'avad on Sefer Yetzirah 1:13:6
@@ -48158,7 +48158,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:6)
 
 
-**שמנה פנה לאחריו וחתמו בהי"ו.**פירוש לאחריו הוא מערב והוא יסוד וחתמו בתבונה ובחכמה ובדעת.
+**שמנה פנה לאחריו וחתמו בהי"ו.** פירוש לאחריו הוא מערב והוא יסוד וחתמו בתבונה ובחכמה ובדעת.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:13:7
@@ -48166,7 +48166,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:7)
 
 
-**תשעה חתם דרום ופנה לימינו וחתמו בוי"ה.**פירוש לימינו נצח שנאמר נעימות בימינך נצח. וחתמו בדעת ובחכמה ובבינה.
+**תשעה חתם דרום ופנה לימינו וחתמו בוי"ה.** פירוש לימינו נצח שנאמר נעימות בימינך נצח. וחתמו בדעת ובחכמה ובבינה.
 
 
 ###### Ra'avad on Sefer Yetzirah 1:13:8
@@ -48174,7 +48174,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:13:8)
 
 
-**עשר חתם צפון ופנה לשמאלו וחתמו בוה"י.**פירוש לשמאלו הוד וחתמו בדעת ובתבונה ובחכמה. ומה שהזכיר היו"ד עומקים תחלה ואחר כך הזכיר מעלה ומטה פנים ואחור ימין ושמאל לפי שכל הנמצאות כולם נקשרים באלו היו"ד עומקים וכל שיש לו מעלה ומטה פנים ואחור ימין ושמאל כולם נקשרו באלו היו"ד עומקים. וסוד פנה שהזכיר פירוש מלשון יסוד שנאמר אבן מאסו הבונים היתה לראש פנה. ר"ל במלת פנה ששם שרש ויסוד לכל הנמצאות בכלל הרו"ם וחתם אותם בשם יה"ו וכן לכל שאר הקצוות בכל אחד ואחד שם בו שרש ויסוד וחתמו בשמו המיוחד להשלימו. וי"מ מלשון המפנה מזוית לזוית פי' חתם המשך המציאות אשר היה ראוי להמשיך לאין קץ ותכלה וזהו סוד אני אל שדי אני הוא שאמרתי לעולמי די בסוד גבול ת"ק שנה שהוא נעלמו של שי"ן דל"ת יו"ד. וי"מ פנה מלשון ויתיצבו פנות כל העם פירוש שרי כל העם. ור"ל ששם כח לכל אחד מן הששה קצוות לקבל כל המעלות כמו עטרה לכ"ע וכמו חכמת שלמה לחכמת אלהים וכמו תבונה לבינה וחסד לחסד העליון ומדת הדין של מטה למדת הדין של מעלה, וכמו לבנה לשמש וכמו בת זוג של נצח ובת זוג של יסוד. וי"מ פנה מלשון פנים כי שם פנים לכל אחד מהוא"ו קצוות:
+**עשר חתם צפון ופנה לשמאלו וחתמו בוה"י.** פירוש לשמאלו הוד וחתמו בדעת ובתבונה ובחכמה. ומה שהזכיר היו"ד עומקים תחלה ואחר כך הזכיר מעלה ומטה פנים ואחור ימין ושמאל לפי שכל הנמצאות כולם נקשרים באלו היו"ד עומקים וכל שיש לו מעלה ומטה פנים ואחור ימין ושמאל כולם נקשרו באלו היו"ד עומקים. וסוד פנה שהזכיר פירוש מלשון יסוד שנאמר אבן מאסו הבונים היתה לראש פנה. ר"ל במלת פנה ששם שרש ויסוד לכל הנמצאות בכלל הרו"ם וחתם אותם בשם יה"ו וכן לכל שאר הקצוות בכל אחד ואחד שם בו שרש ויסוד וחתמו בשמו המיוחד להשלימו. וי"מ מלשון המפנה מזוית לזוית פי' חתם המשך המציאות אשר היה ראוי להמשיך לאין קץ ותכלה וזהו סוד אני אל שדי אני הוא שאמרתי לעולמי די בסוד גבול ת"ק שנה שהוא נעלמו של שי"ן דל"ת יו"ד. וי"מ פנה מלשון ויתיצבו פנות כל העם פירוש שרי כל העם. ור"ל ששם כח לכל אחד מן הששה קצוות לקבל כל המעלות כמו עטרה לכ"ע וכמו חכמת שלמה לחכמת אלהים וכמו תבונה לבינה וחסד לחסד העליון ומדת הדין של מטה למדת הדין של מעלה, וכמו לבנה לשמש וכמו בת זוג של נצח ובת זוג של יסוד. וי"מ פנה מלשון פנים כי שם פנים לכל אחד מהוא"ו קצוות:
 
 
 
@@ -48185,7 +48185,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:14:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/1:14:1)
 
 
-**יס"ב, רוח אלהים חיים (חכמה) ורוח מרוח (בינה) מים (חסד) ואש (גבורה) רום (כ"ע) תחת (עט') מזרח (ת"ת) ומערב (יסוד) צפון (הוד) ודרום (נצח),**והזכיר משנה זו להודיע שכשם שכל עצמי הספירות נמצאות בעמקי המחשבה כך הם נמצאות בעצמי הספירות:
+**יס"ב, רוח אלהים חיים (חכמה) ורוח מרוח (בינה) מים (חסד) ואש (גבורה) רום (כ"ע) תחת (עט') מזרח (ת"ת) ומערב (יסוד) צפון (הוד) ודרום (נצח),** והזכיר משנה זו להודיע שכשם שכל עצמי הספירות נמצאות בעמקי המחשבה כך הם נמצאות בעצמי הספירות:
 
 
 
@@ -48199,7 +48199,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:1)
 
 
-**עשרים ושתים אותיות יסוד.**פירוש אחר שביאר בפ"א מהות הנתיבות וחקיקתן ומהות הספירות ודוגמתן בעולם בשנה ונפש ויחודן והעלמתן ועצמותן חזר ופירש לך בפרק זה האיך משתלשלים האצילות מהם. ולכן אמר יסוד כי הם יסוד לכל הנמצאים. ואמר כי הג' אמות אשר הם אם ויסוד לכל הנמצאים לפי שכל הנמצאות נמצאו מהם. ומה שבעצמי הספירות נקראו אמות מלשון כי אם לבינה תקרא נקרא למטה מהם יסודות. ואמנם גם הכפולות והפשוטות מן האמות נמצאו. והמשל בזה הנה חכמי הרופאים כינו לאיברי האדם על שם היסודות עד שכנו המוח בשם הליחה הלבנה, וכנו לטחול בשם השחורה ולכבד הדם ולמרה שבכבד הירוקה כנגד אש עפר רוח ומים. ואיני סבור שיחשוב שום אדם ממי שחננו השי"ת שכל מי שיחשוב שהמוח הוא הליחה לבדה או [המרה מן] הירוקה לבד או הכבד מן הדם לבד או הטחול מהשחורה לבד. אמנם כל אחד מהם מורכב מכולן וכן הדין בכל איברי האדם וכן הדין בעצמי הכפולות והפשוטות שיסודן אמ"ש. אמנם נקראו פשוטות לערך מה שמורכב מהם או לפי שאין להם תמורות. ויש לך לדעת כי לשון פשוטות יאמר על כמה פנים. האחד מהם מלשון ופשט את בגדיו כי הוא מחליף בגדי השלחים בשלח וכולם בדרך חסד ורחמים מעילוי לעילוי, והשני [מלשון] אל פשטתם היום שפירושו שמתפשטים ונמשכים והולכים עדי עד ועיין בספר הבהיר. ומלת כפולות מלשון בכפל רסנו מי יבא כי הוא כפול מזכר ונקבה ומדבור ומתמורה. ולפי שיש מן הי"ס אשר הם עגולים וכדורים כעין גלגל ויש מהם כענפים המתפשטים מהשרש. והמשל בזה גלגל ההיקף בגלגלים ויש מהם ענפים לענפים המשל בזה האילן שיש לו ענפים וענפים לענפים וענפי ענפי ענפים לענפים ויש לו עלין ופרחים ופירות כן עץ החיים הנקרא אדנ"י הוי"ה אהי"ה יש לו שרש שממנו נובע מקור להוציא כל הנמצאים ממנו. ובלי ספק שהמקור הנובע ממנו לעליונים הוא מעצם המקור. אמנם הנתיב אשר ממנו נובע לתחתונים נבדל מהנתיב אשר ממנו נובע לעליונים. וכן לכל מין ומין יש לו נתיב בפ"ע, יש מהנתיבות ההם והענפים ההם אשר נמשכים אליו לצד זכות ולהפך בזכות הנמצא ולהעלותו מעילוי לעילוי להשיבו אל אביו (בינה), וכיוצא באלו הנתיבות הנמשכות אליו מן החסד להעלותו אל אביו כן יש נתיבות הנמשכות אליו מצד הדין והחובה להשליכו הבורה אשר הוא מלא נחשים ועקרבים וכל מיני הפסד, נמצאת אומר שמקור ההויה וההפסד המתחלפות בכל הנמצאות כולם נובעות אליהן ר"ל אל כל מין ומין מן הזכות אשר לו בעליונים ר"ל מחסדי ה' ומהחובה אשר לו מהשם מצד הדין. וע"פ הזכות והחובה יתהוה ויפסד ויתחלף בדין בני חלוף ר"ל להיות פושט צורה ולובש צורה, ולהיות השי"ת פועל בכפים האלה כל פעולותיו נאמר נשא לבבנו אל כפים אל אל (חסד) בשמים (ת"ת) וכמו שיש כף ידים כך יש כפות רגלים. והסוד של כף זכות ושכותי כפי עליך עד עברי.
+**עשרים ושתים אותיות יסוד.** פירוש אחר שביאר בפ"א מהות הנתיבות וחקיקתן ומהות הספירות ודוגמתן בעולם בשנה ונפש ויחודן והעלמתן ועצמותן חזר ופירש לך בפרק זה האיך משתלשלים האצילות מהם. ולכן אמר יסוד כי הם יסוד לכל הנמצאים. ואמר כי הג' אמות אשר הם אם ויסוד לכל הנמצאים לפי שכל הנמצאות נמצאו מהם. ומה שבעצמי הספירות נקראו אמות מלשון כי אם לבינה תקרא נקרא למטה מהם יסודות. ואמנם גם הכפולות והפשוטות מן האמות נמצאו. והמשל בזה הנה חכמי הרופאים כינו לאיברי האדם על שם היסודות עד שכנו המוח בשם הליחה הלבנה, וכנו לטחול בשם השחורה ולכבד הדם ולמרה שבכבד הירוקה כנגד אש עפר רוח ומים. ואיני סבור שיחשוב שום אדם ממי שחננו השי"ת שכל מי שיחשוב שהמוח הוא הליחה לבדה או [המרה מן] הירוקה לבד או הכבד מן הדם לבד או הטחול מהשחורה לבד. אמנם כל אחד מהם מורכב מכולן וכן הדין בכל איברי האדם וכן הדין בעצמי הכפולות והפשוטות שיסודן אמ"ש. אמנם נקראו פשוטות לערך מה שמורכב מהם או לפי שאין להם תמורות. ויש לך לדעת כי לשון פשוטות יאמר על כמה פנים. האחד מהם מלשון ופשט את בגדיו כי הוא מחליף בגדי השלחים בשלח וכולם בדרך חסד ורחמים מעילוי לעילוי, והשני [מלשון] אל פשטתם היום שפירושו שמתפשטים ונמשכים והולכים עדי עד ועיין בספר הבהיר. ומלת כפולות מלשון בכפל רסנו מי יבא כי הוא כפול מזכר ונקבה ומדבור ומתמורה. ולפי שיש מן הי"ס אשר הם עגולים וכדורים כעין גלגל ויש מהם כענפים המתפשטים מהשרש. והמשל בזה גלגל ההיקף בגלגלים ויש מהם ענפים לענפים המשל בזה האילן שיש לו ענפים וענפים לענפים וענפי ענפי ענפים לענפים ויש לו עלין ופרחים ופירות כן עץ החיים הנקרא אדנ"י הוי"ה אהי"ה יש לו שרש שממנו נובע מקור להוציא כל הנמצאים ממנו. ובלי ספק שהמקור הנובע ממנו לעליונים הוא מעצם המקור. אמנם הנתיב אשר ממנו נובע לתחתונים נבדל מהנתיב אשר ממנו נובע לעליונים. וכן לכל מין ומין יש לו נתיב בפ"ע, יש מהנתיבות ההם והענפים ההם אשר נמשכים אליו לצד זכות ולהפך בזכות הנמצא ולהעלותו מעילוי לעילוי להשיבו אל אביו (בינה), וכיוצא באלו הנתיבות הנמשכות אליו מן החסד להעלותו אל אביו כן יש נתיבות הנמשכות אליו מצד הדין והחובה להשליכו הבורה אשר הוא מלא נחשים ועקרבים וכל מיני הפסד, נמצאת אומר שמקור ההויה וההפסד המתחלפות בכל הנמצאות כולם נובעות אליהן ר"ל אל כל מין ומין מן הזכות אשר לו בעליונים ר"ל מחסדי ה' ומהחובה אשר לו מהשם מצד הדין. וע"פ הזכות והחובה יתהוה ויפסד ויתחלף בדין בני חלוף ר"ל להיות פושט צורה ולובש צורה, ולהיות השי"ת פועל בכפים האלה כל פעולותיו נאמר נשא לבבנו אל כפים אל אל (חסד) בשמים (ת"ת) וכמו שיש כף ידים כך יש כפות רגלים. והסוד של כף זכות ושכותי כפי עליך עד עברי.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:1:2
@@ -48223,7 +48223,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:4)
 
 
-**כף זכות וכף חובה.**צא"ל כשם שאנו מצווים לעבוד יוצרנו בתרי"ג מצות כך כל אחת ואחת מהי"ס מצווה לעבוד את יוצר הכל ויתנשא המלך לעדי עד. וז"ס שאנו אומרים אשר קדשנו במצותיו כי המצות ניתנו מן העולם ועד העולם וזהו סוד מנין שהקב"ה מניח תפילין. וז"ס שארז"ל מנין שהקב"ה מתפלל שנאמר ושמחתים בבית תפלתי. ונאמר נשבע ה' בימינו ובזרוע עוזו אלו תפילין. וכן תמצא בכמה מקומות שהקב"ה עוסק בתורה. וכן אם תדקדק בדברי רז"ל ובדברי הנביאים ע"ה תמצא זה מבואר מאד וכן נקראת תורת ה' וכן תמצא בכמה מקומות תורת מלאכי השרת כמו שארז"ל בפסוק אשר תנה הודך על השמים בענין מ"ת ולפיכך יש במלאכים ג"כ עונש וגמול ודחייה קל"ח שנים והם המלאכים שבאו להפוך סדום מפני שגלו סודו של הקב"ה ואמרו כי משחיתים אנחנו נדחו ממחיצתם מאז עד סולם יעקב אבינו והנה מלאכי אלהים וגו' שזמן זה תמצאהו קל"ח שנים ועיין בב"ר, מכאן אתה למד שכף זכות וכף חובה פשוטות לעליונים ולתחתונים והכל לפי הדין. כף זכות וכף חובה שארז"ל עבר אדם עבירה אוי לו שהכריע עצמו ואת כל העולם כלו לכף חובה, עשה מצוה אחת אשריו שהכריע עצמו ואת כל העולם כלו לכף זכות:
+**כף זכות וכף חובה.** צא"ל כשם שאנו מצווים לעבוד יוצרנו בתרי"ג מצות כך כל אחת ואחת מהי"ס מצווה לעבוד את יוצר הכל ויתנשא המלך לעדי עד. וז"ס שאנו אומרים אשר קדשנו במצותיו כי המצות ניתנו מן העולם ועד העולם וזהו סוד מנין שהקב"ה מניח תפילין. וז"ס שארז"ל מנין שהקב"ה מתפלל שנאמר ושמחתים בבית תפלתי. ונאמר נשבע ה' בימינו ובזרוע עוזו אלו תפילין. וכן תמצא בכמה מקומות שהקב"ה עוסק בתורה. וכן אם תדקדק בדברי רז"ל ובדברי הנביאים ע"ה תמצא זה מבואר מאד וכן נקראת תורת ה' וכן תמצא בכמה מקומות תורת מלאכי השרת כמו שארז"ל בפסוק אשר תנה הודך על השמים בענין מ"ת ולפיכך יש במלאכים ג"כ עונש וגמול ודחייה קל"ח שנים והם המלאכים שבאו להפוך סדום מפני שגלו סודו של הקב"ה ואמרו כי משחיתים אנחנו נדחו ממחיצתם מאז עד סולם יעקב אבינו והנה מלאכי אלהים וגו' שזמן זה תמצאהו קל"ח שנים ועיין בב"ר, מכאן אתה למד שכף זכות וכף חובה פשוטות לעליונים ולתחתונים והכל לפי הדין. כף זכות וכף חובה שארז"ל עבר אדם עבירה אוי לו שהכריע עצמו ואת כל העולם כלו לכף חובה, עשה מצוה אחת אשריו שהכריע עצמו ואת כל העולם כלו לכף זכות:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:1:5
@@ -48231,7 +48231,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:5)
 
 
-**ולשון חק מכריע בינתים.**פירוש כל צבא השמים עומדים עליו מימינו לזכות מצד החסד ומשמאלו לחובה מצד הדין אלו מלמדים חובה ואלו מלמדים זכות שנאמר אם יש עליו מלאך מליץ אחד מני אלף וגו' ויחננו ויאמר פדעהו מרדת שחת מצאתי כפר:
+**ולשון חק מכריע בינתים.** פירוש כל צבא השמים עומדים עליו מימינו לזכות מצד החסד ומשמאלו לחובה מצד הדין אלו מלמדים חובה ואלו מלמדים זכות שנאמר אם יש עליו מלאך מליץ אחד מני אלף וגו' ויחננו ויאמר פדעהו מרדת שחת מצאתי כפר:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:1:6
@@ -48239,7 +48239,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:6)
 
 
-**ולשון חק.**פירוש הבינה שהיא מרוח אלהים היא מכרעת בין האש ובין המים שנאמר המשל (חסד) ופחד (גבורה) עמו עושה שלום במרומיו. ומ"ש לשון ולא אמר רוח מכריע בינתים שכן דרך הרוח להכריע בין האש ובין המים לפי שרצה לכלול במלת לשון עולם שנה נפש כי יש לשון ים בעולם ובשנה ובנפש לשון החי.
+**ולשון חק.** פירוש הבינה שהיא מרוח אלהים היא מכרעת בין האש ובין המים שנאמר המשל (חסד) ופחד (גבורה) עמו עושה שלום במרומיו. ומ"ש לשון ולא אמר רוח מכריע בינתים שכן דרך הרוח להכריע בין האש ובין המים לפי שרצה לכלול במלת לשון עולם שנה נפש כי יש לשון ים בעולם ובשנה ובנפש לשון החי.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:1:7
@@ -48255,7 +48255,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:8)
 
 
-**שלש אמות מ"ם דוממת.**פירוש קול דממה דקה וסוד נאמן רוח מכסה דבר מצד טבע החסד שהיא שוקטת וכחה ביסוד המים ומנהיג בנחת לבריותיו ודוגמתו בעולם העליון זש"ה לך דומיה תהלה. וכל לשון דממה רומז אל החסד, ושי"ן שהוא של אש משמעת קול המיה וצעקה ושריקה וידוע הוא כי הסערה הוא מצד המיית הרוח וחבור שתי המדות יקים סערה לדממה, דממה וקול אשמע. ונאמר מצד הדין ישרוק ה' לזבוב וזבוב הוא אלהי עקרון, והבן זה:
+**שלש אמות מ"ם דוממת.** פירוש קול דממה דקה וסוד נאמן רוח מכסה דבר מצד טבע החסד שהיא שוקטת וכחה ביסוד המים ומנהיג בנחת לבריותיו ודוגמתו בעולם העליון זש"ה לך דומיה תהלה. וכל לשון דממה רומז אל החסד, ושי"ן שהוא של אש משמעת קול המיה וצעקה ושריקה וידוע הוא כי הסערה הוא מצד המיית הרוח וחבור שתי המדות יקים סערה לדממה, דממה וקול אשמע. ונאמר מצד הדין ישרוק ה' לזבוב וזבוב הוא אלהי עקרון, והבן זה:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:1:9
@@ -48263,7 +48263,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:1:9)
 
 
-**אל"ף חק מכריע בינתים.**פירוש כ"ע נקרא אל"ף חק וכשם שהבינה מכרעת בין זכות וחובה כן כ"ע מכריע בין דממה ושריקה. ורומז אל הצינורות היורדות מכ"ע אל החסד והגבורה ואל האמצע להכריע:
+**אל"ף חק מכריע בינתים.** פירוש כ"ע נקרא אל"ף חק וכשם שהבינה מכרעת בין זכות וחובה כן כ"ע מכריע בין דממה ושריקה. ורומז אל הצינורות היורדות מכ"ע אל החסד והגבורה ואל האמצע להכריע:
 
 
 
@@ -48274,7 +48274,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:1)
 
 
-**עשרים ושתים אותיות יסוד.**פירוש הם יסוד ושרש לכל הנמצאות:
+**עשרים ושתים אותיות יסוד.** פירוש הם יסוד ושרש לכל הנמצאות:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:2:2
@@ -48282,7 +48282,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:2)
 
 
-**חקקן.**באויר ובמים ובאש כמו שביארתי לעיל:
+**חקקן.** באויר ובמים ובאש כמו שביארתי לעיל:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:2:3
@@ -48290,7 +48290,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:3)
 
 
-**חצבן.**פירוש הפריד חלקי כל אות ואות עד שנשלמה צורת כל אות ואות של כ"ב אותיות הן באויר הן במים הן באש, וחקקן בתהום שנאמר בחקו חוג על פני תהום וחקקן בשמים שנאמר הידעת חוקות שמים וחקקן בארץ שנאמר בחקו מוסדי ארץ. וחצבן בכל אחד מאמ"ש אותיות הקדש שבהם באש שנאמר קול ה' חוצב להבות אש, ובמים נאמר קול ה' על המים, ובאויר נאמר קול ה' יחולל אילות פירוש מלשון חללו של עולם, ועיין בספר הבהיר בפירוש מזמור זה:
+**חצבן.** פירוש הפריד חלקי כל אות ואות עד שנשלמה צורת כל אות ואות של כ"ב אותיות הן באויר הן במים הן באש, וחקקן בתהום שנאמר בחקו חוג על פני תהום וחקקן בשמים שנאמר הידעת חוקות שמים וחקקן בארץ שנאמר בחקו מוסדי ארץ. וחצבן בכל אחד מאמ"ש אותיות הקדש שבהם באש שנאמר קול ה' חוצב להבות אש, ובמים נאמר קול ה' על המים, ובאויר נאמר קול ה' יחולל אילות פירוש מלשון חללו של עולם, ועיין בספר הבהיר בפירוש מזמור זה:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:2:4
@@ -48298,7 +48298,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:4)
 
 
-**שקלן.**פירוש אחר שנתהוו האותיות סדרן במדה ובמשורה מי ראוי להיות ראש בכל רמ"ח איברים ושס"ה גידים מי יהיה קבוע ומתנועע כי יש בהם רוח חיים כי עץ חיים היא למחזיקים בהם והם מרוח אלהים חיים. וזש"ה מי מדד בשעלו מים פירוש לצורך בריות שבמים העשויות באותיות הקדש, ושמים בזרת תכן אותיותיהם לכל צבא השמים העליונים, וכל בשליש עפר הארץ פירוש לכל יצורי תבל הן דומם צומח חי מדבר, ושקל בפלס הרים אלו אותיות הקדש שהם הורים ואמות לעולם ומלואו, וגבעות במאזנים פירוש מי תכן את רוח ה' ואיש עצתו יודיענו:
+**שקלן.** פירוש אחר שנתהוו האותיות סדרן במדה ובמשורה מי ראוי להיות ראש בכל רמ"ח איברים ושס"ה גידים מי יהיה קבוע ומתנועע כי יש בהם רוח חיים כי עץ חיים היא למחזיקים בהם והם מרוח אלהים חיים. וזש"ה מי מדד בשעלו מים פירוש לצורך בריות שבמים העשויות באותיות הקדש, ושמים בזרת תכן אותיותיהם לכל צבא השמים העליונים, וכל בשליש עפר הארץ פירוש לכל יצורי תבל הן דומם צומח חי מדבר, ושקל בפלס הרים אלו אותיות הקדש שהם הורים ואמות לעולם ומלואו, וגבעות במאזנים פירוש מי תכן את רוח ה' ואיש עצתו יודיענו:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:2:5
@@ -48306,7 +48306,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:5)
 
 
-**והמירן,**זה שהיה ראש להיות סוף בסוד הגלגול ברוח כי אל מקום אשר יהיה שמה הרוח ללכת ילכו לא יסבו בלכתן. והמירן מגריעות לעלוי ומעלוי לגריעות מימין לשמאל ומשמאל לימין ממעלה למטה ומלמטה למעלה מלפנים לאחור ומאחור לפנים. והמירן מהיפך אל ההפך:
+**והמירן,** זה שהיה ראש להיות סוף בסוד הגלגול ברוח כי אל מקום אשר יהיה שמה הרוח ללכת ילכו לא יסבו בלכתן. והמירן מגריעות לעלוי ומעלוי לגריעות מימין לשמאל ומשמאל לימין ממעלה למטה ומלמטה למעלה מלפנים לאחור ומאחור לפנים. והמירן מהיפך אל ההפך:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:2:6
@@ -48314,7 +48314,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:6)
 
 
-**וצרפן,**פירוש בצורה כל מין ומין בצורתו ר"ל באותיות ופירושו חברן:
+**וצרפן,** פירוש בצורה כל מין ומין בצורתו ר"ל באותיות ופירושו חברן:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:2:7
@@ -48322,7 +48322,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:2:7)
 
 
-**וצר בהן כל היצור,**פירוש מדת הכל שהיא כוללת כל הנפשות וכל הנמצאות בתבנותם באיכיותיהם וכח חומר פשוט מוסכם לכל שמיטה ושמיטה שיתפעל ממנו פעולות ידועות למקובלים באמת:
+**וצר בהן כל היצור,** פירוש מדת הכל שהיא כוללת כל הנפשות וכל הנמצאות בתבנותם באיכיותיהם וכח חומר פשוט מוסכם לכל שמיטה ושמיטה שיתפעל ממנו פעולות ידועות למקובלים באמת:
 
 
 
@@ -48333,7 +48333,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:3:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:3:1)
 
 
-**עשרים ושתים אותיות יסוד**לכל דבור ומעשה פירוש בנפש:
+**עשרים ושתים אותיות יסוד** לכל דבור ומעשה פירוש בנפש:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:3:2
@@ -48341,7 +48341,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:3:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:3:2)
 
 
-**חקקן בקול וחצבן ברוח וקבען בפה.**דע כי הקנה מתמלא מרוח הנשאב בדרך הריאה והרוח הדבק בדופני טבעות של הקנה והרוח הדופק על הטבעות ונגרר מטבעת לטבעת ועולה בטבעות ויורד בחוליא ועולה בטבעות הוא הוא המשמיע קול בפי האדם העליון ובאדם והרוח האמצעי אשר איננו נגרר בטבעות נקרא רוח והרוח המשתלח אל הפה ומתחלק ונחתך בה' איברים והם בגרון ובלשון ובחיך ובשינים ובשפה הוא הנקרא דיבור. וכל האותיות נחלקו לה' חלקים וכל חלק מהם ניתן לו כלי להניעם. כלי המיוחד לאותיות אחה"ע כלי שלהם הוא משך הרוח בגרון לבד ר"ל בבית הבליעה, והם רוחניים למאד לפיכך נבחר מהם הה' לשמו הגדול וה' בקריאתו מושך הא' עמה כמו ה"א ומושך יו"ד עמה כמו ה"י לפיכך נבחרו אלו לשמו הנעלם ר"ל אהי"ה. והופקדו אותיות בומ"ף לשפתים, ולפי שהגיון הוא"ו פעמים הוא יבא בחול"ם והוא אז רוחני בלתי שימוש כלי השפה לפיכך נבחר עם שאר שתי אותיות לשמו המפורש. והופקדו אותיות גיכ"ק לחי"ך, ולפי שהיו"ד הוא כעין גולם בלי צורה והיא בכל ונסתרה מכל לפיכך הושמה בראש השם המפורש, ולפי שהיא ראשית הכל ואחרית הכל, לפיכך נתנה בראש של הנכתב ובאחרית הנקרא, כי הוא ראשון והוא אחרון. והופקדו אותיות דטלנ"ת בלשון, ולפי שהדל"ת היא כעין מעזיבה ותקרה שנתנה בקצה שלה הימנית על עמוד אחד לבד ואמצעות התקרה וצדה השמאלי אין לה על מה להשען והיא עומדת ברוח אלהים חיים לפיכך נקרא ד"ל ואם דל הוא ואין ידו משגת לעמוד השני. וידוע הוא שאות הנו"ן עקומה היא דל"ת הפוכה כזה אלא שזה תקרתו מלמעלה ונו"ן עשה תקרתו לאסקופה ולכן נתחברו שניהם לספירת העטרה והוא ד"ן את כל העולם בכח שבה וזהו סוד אדנ"י. כן הלשון שהוא הבינה יונקת מכח אל"ף של כ"ע ויו"ד של חכמה ודנה את כל העולם כולו בסוד צדק צדק תרדוף צדק עליון (בינה) וצדק תחתון (עטרת) [למען תחיה] בכח חיים (כ"ע) וירשת את הארץ (עט'). ועיין בספר הבהיר. והופקדו זסשר"ץ לשינים. ולפי שהשי"ן יש לה ג' ראשים והוא כעין בית קבול ר"ל (טי"ת) [עט'] המוכנת לקבל בה כח עליון ר"ל ג' ראשים של ג' אותיות השם והם יו"ד ה"א וא"ו כן העטרה מקבלת מכל הספירות שעליה, ולפיכך שמוה בראש שד"י. ואות דל"ת ויו"ד כבר פירשתי לעיל, ואותיות צד"י ותי"ו אשר בצבאות כבר פירשו בו רז"ל אות הוא בצבא שלו כי כל הצבאות נראות בה ר"ל בעטרת. וצד"י הוא צדיק יסוד עולם ותי"ו הוא תפארת במקדשו. והושם למ"ד מן אותיות דטלנ"ת בשם אל כי זו הוא עולה ממעל לכל האותיות עד א' של כ"ע. ולכן מורה על כח שנאמר יש לאל ידי פירוש כח ועוצם. והושמו זסצר"ש בשינים ר"ל בל"ב נתיבות שבפה אשר בראש שכללו כעין יו"ד אטומה כי נתיבותיו נעלמו. ויש להבין מזו המשנה פני אדם ודבורו:
+**חקקן בקול וחצבן ברוח וקבען בפה.** דע כי הקנה מתמלא מרוח הנשאב בדרך הריאה והרוח הדבק בדופני טבעות של הקנה והרוח הדופק על הטבעות ונגרר מטבעת לטבעת ועולה בטבעות ויורד בחוליא ועולה בטבעות הוא הוא המשמיע קול בפי האדם העליון ובאדם והרוח האמצעי אשר איננו נגרר בטבעות נקרא רוח והרוח המשתלח אל הפה ומתחלק ונחתך בה' איברים והם בגרון ובלשון ובחיך ובשינים ובשפה הוא הנקרא דיבור. וכל האותיות נחלקו לה' חלקים וכל חלק מהם ניתן לו כלי להניעם. כלי המיוחד לאותיות אחה"ע כלי שלהם הוא משך הרוח בגרון לבד ר"ל בבית הבליעה, והם רוחניים למאד לפיכך נבחר מהם הה' לשמו הגדול וה' בקריאתו מושך הא' עמה כמו ה"א ומושך יו"ד עמה כמו ה"י לפיכך נבחרו אלו לשמו הנעלם ר"ל אהי"ה. והופקדו אותיות בומ"ף לשפתים, ולפי שהגיון הוא"ו פעמים הוא יבא בחול"ם והוא אז רוחני בלתי שימוש כלי השפה לפיכך נבחר עם שאר שתי אותיות לשמו המפורש. והופקדו אותיות גיכ"ק לחי"ך, ולפי שהיו"ד הוא כעין גולם בלי צורה והיא בכל ונסתרה מכל לפיכך הושמה בראש השם המפורש, ולפי שהיא ראשית הכל ואחרית הכל, לפיכך נתנה בראש של הנכתב ובאחרית הנקרא, כי הוא ראשון והוא אחרון. והופקדו אותיות דטלנ"ת בלשון, ולפי שהדל"ת היא כעין מעזיבה ותקרה שנתנה בקצה שלה הימנית על עמוד אחד לבד ואמצעות התקרה וצדה השמאלי אין לה על מה להשען והיא עומדת ברוח אלהים חיים לפיכך נקרא ד"ל ואם דל הוא ואין ידו משגת לעמוד השני. וידוע הוא שאות הנו"ן עקומה היא דל"ת הפוכה כזה אלא שזה תקרתו מלמעלה ונו"ן עשה תקרתו לאסקופה ולכן נתחברו שניהם לספירת העטרה והוא ד"ן את כל העולם בכח שבה וזהו סוד אדנ"י. כן הלשון שהוא הבינה יונקת מכח אל"ף של כ"ע ויו"ד של חכמה ודנה את כל העולם כולו בסוד צדק צדק תרדוף צדק עליון (בינה) וצדק תחתון (עטרת) [למען תחיה] בכח חיים (כ"ע) וירשת את הארץ (עט'). ועיין בספר הבהיר. והופקדו זסשר"ץ לשינים. ולפי שהשי"ן יש לה ג' ראשים והוא כעין בית קבול ר"ל (טי"ת) [עט'] המוכנת לקבל בה כח עליון ר"ל ג' ראשים של ג' אותיות השם והם יו"ד ה"א וא"ו כן העטרה מקבלת מכל הספירות שעליה, ולפיכך שמוה בראש שד"י. ואות דל"ת ויו"ד כבר פירשתי לעיל, ואותיות צד"י ותי"ו אשר בצבאות כבר פירשו בו רז"ל אות הוא בצבא שלו כי כל הצבאות נראות בה ר"ל בעטרת. וצד"י הוא צדיק יסוד עולם ותי"ו הוא תפארת במקדשו. והושם למ"ד מן אותיות דטלנ"ת בשם אל כי זו הוא עולה ממעל לכל האותיות עד א' של כ"ע. ולכן מורה על כח שנאמר יש לאל ידי פירוש כח ועוצם. והושמו זסצר"ש בשינים ר"ל בל"ב נתיבות שבפה אשר בראש שכללו כעין יו"ד אטומה כי נתיבותיו נעלמו. ויש להבין מזו המשנה פני אדם ודבורו:
 
 
 
@@ -48352,7 +48352,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:4:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:4:1)
 
 
-**כ"ב אותיות יסוד קבועות בגלגלי הספירות**אות לפנים מאות עד המרכז, ואמר כי יש אותיות ממש בולטות העשויות בחקיקות מסביב עד שעצם האות עומד בו בעצמו, והנה חקיקת הירכות אשר מסביב לגופי האותיות הוא ששנינו חקקן כמין ערוגה, כי בערך שהחורש בתלם חורש וחופר מצד אחד עד שצד אחד שבצדו עולה כן היתה החקיקה מסביב לאותיות עד שגופי האותיות מעצמם היו, ואח"כ לקח האותיות והעמידם כזר זה אחר זה כעין חומה שמסודרת באבן אצל אבן כן אבני האותיות אשר נחצבו מגופי הגלגל העמידם זה אצל זה עד שהקיפם את כל הזר של הרקיע כמין החומה וזהו סוד קבועות בגלגל, סככן כמין מעזיבה, פירוש סכך נתיבות של האותיות כי הנתיבות אשר נחצבו ממנו האותיות הנתיבות ההם הם עוברות עוביו של הגלגל ועובי הגלגל הוא מהלך ת"ק שנה כדאיתא בב"ר ובפ' אין דורשין, והנה סכך על הנתיבה הוא כמין מעזיבה.
+**כ"ב אותיות יסוד קבועות בגלגלי הספירות** אות לפנים מאות עד המרכז, ואמר כי יש אותיות ממש בולטות העשויות בחקיקות מסביב עד שעצם האות עומד בו בעצמו, והנה חקיקת הירכות אשר מסביב לגופי האותיות הוא ששנינו חקקן כמין ערוגה, כי בערך שהחורש בתלם חורש וחופר מצד אחד עד שצד אחד שבצדו עולה כן היתה החקיקה מסביב לאותיות עד שגופי האותיות מעצמם היו, ואח"כ לקח האותיות והעמידם כזר זה אחר זה כעין חומה שמסודרת באבן אצל אבן כן אבני האותיות אשר נחצבו מגופי הגלגל העמידם זה אצל זה עד שהקיפם את כל הזר של הרקיע כמין החומה וזהו סוד קבועות בגלגל, סככן כמין מעזיבה, פירוש סכך נתיבות של האותיות כי הנתיבות אשר נחצבו ממנו האותיות הנתיבות ההם הם עוברות עוביו של הגלגל ועובי הגלגל הוא מהלך ת"ק שנה כדאיתא בב"ר ובפ' אין דורשין, והנה סכך על הנתיבה הוא כמין מעזיבה.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:4:2
@@ -48368,7 +48368,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:4:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:4:3)
 
 
-**וחוזר הגלגל.**פירוש הגלגל חוזר ומקיף והאותיות קבועות ואינן זזות ממקומן אותן האותיות אשר הציבן כמין חומה וקבען בגלגל חוזר גלגל מצד החסד לבריאתו **ואחור**מצד הדין והגבורה לסתור ולהחריב וכל פנים מצד הרחמים ואחור מצד הדין שלמטה, וכן ארז"ל שותף מדה"ר עם מדה"ד וברא את העולם.
+**וחוזר הגלגל.** פירוש הגלגל חוזר ומקיף והאותיות קבועות ואינן זזות ממקומן אותן האותיות אשר הציבן כמין חומה וקבען בגלגל חוזר גלגל מצד החסד לבריאתו **ואחור** מצד הדין והגבורה לסתור ולהחריב וכל פנים מצד הרחמים ואחור מצד הדין שלמטה, וכן ארז"ל שותף מדה"ר עם מדה"ד וברא את העולם.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:4:4
@@ -48392,7 +48392,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:4:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:4:6)
 
 
-**וסימן לדבר,**של תמורה ושינוי והפך יולד מכח שינוי סדרי הגיון האותיות, כי הנה אותיות ענג הן אותיות נגע ונגע הוא צער ואין בטובה (חסד) למעלה מענג ואין ברעה (דין) למטה מנגע. וכולם אותיות אחדים הם אלא בשינוי סדרם ישתנה ענינם מרעה לטובה, מכאן יש להבין כי אותיות הפנים ואותיות אשר לאחור אחדים הם אלא שסדרי האותיות אשר לאחור הפוכים בסדרם מסדרי האותיות אשר לרחמים:
+**וסימן לדבר,** של תמורה ושינוי והפך יולד מכח שינוי סדרי הגיון האותיות, כי הנה אותיות ענג הן אותיות נגע ונגע הוא צער ואין בטובה (חסד) למעלה מענג ואין ברעה (דין) למטה מנגע. וכולם אותיות אחדים הם אלא בשינוי סדרם ישתנה ענינם מרעה לטובה, מכאן יש להבין כי אותיות הפנים ואותיות אשר לאחור אחדים הם אלא שסדרי האותיות אשר לאחור הפוכים בסדרם מסדרי האותיות אשר לרחמים:
 
 
 
@@ -48403,7 +48403,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:1)
 
 
-**כיצד שקלן והמירן כו' אל"ף עם כולם.**פירוש כי אלפ"א בית"א הראשונה מתחלת באל"ף על סדר אב"ג דה"ו ז"ח ט"י כלמ"נ ס"ע פצ"ק רש"ת הרי א' עם ב' ושאר כל האותיות עמהם. ואח"כ ידלג אות א' ויבא א' עם ג' וי"א אותיות בדילוג אחת אחת עמהם, ואח"כ יתחיל בא' וידלג ב' אותיות וכלם עמהם, ואח"כ ידלג ג' ואח"כ ידלג ה' ואח"כ ו' ואח"כ ז' ואח"כ ח' ואח"כ ט' ואח"כ י' ואח"כ י"א ואח"כ י"ב ואח"כ י"ג ואח"כ י"ד ואח"כ ט"ו ואח"כ ט"ז ואח"כ י"ז ואח"כ י"ח ואח"כ י"ט ואח"כ כ' ישאר א"ל באמצע בצירוף א' עם כולם. ואח"כ יסדר שישליך הא' לבסוף זה שהיה ראש להיותו סוף כזה, בג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א', וידלג ע"פ סדר ראשון וישאר באמצע ב"ם ויו"ד אלפ"א ביתו"ת מלמעלה ויו"ד מלמטה. ואח"כ יסדר ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א"ב, וידלג כאשר בתחלה וישאר ג"ן באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ד"ה ו"ז ח"ט י"כ ל"מ נ"ס ע"פ צ"ק רש"ת אב"ג, וידלג כאשר בתחלה ויעלה ד"ס באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת אבג"ד, וידלג כאשר בתחלה וישאר ה"ע באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ו"ז ח"ט י"כ ל"מ נ"ס ע"פ צ"ק רש"ת אבגד"ה, וידלג כאשר בתחלה וישאר ו"ף באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת אבגדה"ו, וידלג כאשר בתחלה ויעלה ז"ץ באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ח"ט י"כ ל"מ נ"ס ע"פ צ"ק רש"ת אב"ג ד"ה ו"ז, וידלג כאשר בתחלה ויעלה ח"ק באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח, וידלג כאשר בתחלה וישאר ט"ר באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר י"כ ל"מ נ"ס ע"פ צ"ק רש"ת א"ב ג"ד ה"ו זח"ט, וידלג כאשר בתחלה ויעלה י"ש באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י, וידלג כאשר בתחלה ויעלה כ"ת באמצע ויו"ד מלמעלה ויו"ד מלמטה. ע"כ סדר אשר לפנים. מכאן ולהלאה רל"א שערים אשר לאחור. (ואח"כ) ויסדר ל"מ נ"ס עפ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח טי"כ ויבא ל"א באמצע ויו"ד למעלה ויו"ד למטה. ואח"כ יסדר מ"נ ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל, ויבא מ"ב באמצע ויו"ד למעלה ויו"ד למטה. ואח"כ יסדר נ"ס ע"פ צ"ק רש"ת א"ב ג"ד ה"ו ז"ח ט"י כל"מ, ויבא נ"ג באמצע. ואח"כ יסדר ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ, ויבא ס"ד באמצע. ואח"כ יסדר ע"פ צ"ק רש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מנ"ס, ויבא ע"ה באמצע. ואח"כ יסדר פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע, ויבא פ"ו באמצע. ואח"כ יסדר צ"ק רש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ סע"פ, ויבא צ"ז באמצע. ואח"כ יסדר ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ, ויבא ק"ח באמצע. ואח"כ יסדר רש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פצ"ק, ויבא ר"ט באמצע. ואח"כ יסדר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר, ויבא ש"י באמצע. ואח"כ יסדר ת"א ב"ג ד"ה ו"ז ח"ט י"כ ל"מ נ"ס ע"פ צ"ק ר"ש, ויבא ת"ך באמצע. ואלו הן הרל"א שערים של אחור והם הופכים את הבריאה לקדמותה כי הם מצד הדין, והראשונים להויה וסימנם יוצר הכל הו**א** ה' צבאות שמו, והאחרונים להפסד. וצא"ל כי בכל אלפ"א בית"א ואלפ"א בית"א צריך שיבא סדור הדלוג כמו שבארתי בא', ולפיכך יבאו יו"ד אלפ"א ביתו"ת ממעל למרכז ויו"ד מלמטה והמרכז באמצע, וכל אלפ"א בית"א מאלו של מעלה למרכז ושלמטה ממרכז הם מכ"ב אותיות ונמצא שמספר כולם רל"א שערים לבנין, כי י"א פעמים עשרים הם ר"כ וי"א מרכזים הרי רל"א לבנין וכן לסתירה.
+**כיצד שקלן והמירן כו' אל"ף עם כולם.** פירוש כי אלפ"א בית"א הראשונה מתחלת באל"ף על סדר אב"ג דה"ו ז"ח ט"י כלמ"נ ס"ע פצ"ק רש"ת הרי א' עם ב' ושאר כל האותיות עמהם. ואח"כ ידלג אות א' ויבא א' עם ג' וי"א אותיות בדילוג אחת אחת עמהם, ואח"כ יתחיל בא' וידלג ב' אותיות וכלם עמהם, ואח"כ ידלג ג' ואח"כ ידלג ה' ואח"כ ו' ואח"כ ז' ואח"כ ח' ואח"כ ט' ואח"כ י' ואח"כ י"א ואח"כ י"ב ואח"כ י"ג ואח"כ י"ד ואח"כ ט"ו ואח"כ ט"ז ואח"כ י"ז ואח"כ י"ח ואח"כ י"ט ואח"כ כ' ישאר א"ל באמצע בצירוף א' עם כולם. ואח"כ יסדר שישליך הא' לבסוף זה שהיה ראש להיותו סוף כזה, בג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א', וידלג ע"פ סדר ראשון וישאר באמצע ב"ם ויו"ד אלפ"א ביתו"ת מלמעלה ויו"ד מלמטה. ואח"כ יסדר ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א"ב, וידלג כאשר בתחלה וישאר ג"ן באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ד"ה ו"ז ח"ט י"כ ל"מ נ"ס ע"פ צ"ק רש"ת אב"ג, וידלג כאשר בתחלה ויעלה ד"ס באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת אבג"ד, וידלג כאשר בתחלה וישאר ה"ע באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ו"ז ח"ט י"כ ל"מ נ"ס ע"פ צ"ק רש"ת אבגד"ה, וידלג כאשר בתחלה וישאר ו"ף באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת אבגדה"ו, וידלג כאשר בתחלה ויעלה ז"ץ באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ח"ט י"כ ל"מ נ"ס ע"פ צ"ק רש"ת אב"ג ד"ה ו"ז, וידלג כאשר בתחלה ויעלה ח"ק באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר ט"י כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח, וידלג כאשר בתחלה וישאר ט"ר באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר י"כ ל"מ נ"ס ע"פ צ"ק רש"ת א"ב ג"ד ה"ו זח"ט, וידלג כאשר בתחלה ויעלה י"ש באמצע ויו"ד מלמעלה ויו"ד מלמטה. ואח"כ יסדר כ"ל מ"נ ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י, וידלג כאשר בתחלה ויעלה כ"ת באמצע ויו"ד מלמעלה ויו"ד מלמטה. ע"כ סדר אשר לפנים. מכאן ולהלאה רל"א שערים אשר לאחור. (ואח"כ) ויסדר ל"מ נ"ס עפ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח טי"כ ויבא ל"א באמצע ויו"ד למעלה ויו"ד למטה. ואח"כ יסדר מ"נ ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל, ויבא מ"ב באמצע ויו"ד למעלה ויו"ד למטה. ואח"כ יסדר נ"ס ע"פ צ"ק רש"ת א"ב ג"ד ה"ו ז"ח ט"י כל"מ, ויבא נ"ג באמצע. ואח"כ יסדר ס"ע פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ, ויבא ס"ד באמצע. ואח"כ יסדר ע"פ צ"ק רש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מנ"ס, ויבא ע"ה באמצע. ואח"כ יסדר פ"צ ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע, ויבא פ"ו באמצע. ואח"כ יסדר צ"ק רש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ סע"פ, ויבא צ"ז באמצע. ואח"כ יסדר ק"ר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ, ויבא ק"ח באמצע. ואח"כ יסדר רש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פצ"ק, ויבא ר"ט באמצע. ואח"כ יסדר ש"ת א"ב ג"ד ה"ו ז"ח ט"י כ"ל מ"נ ס"ע פ"צ ק"ר, ויבא ש"י באמצע. ואח"כ יסדר ת"א ב"ג ד"ה ו"ז ח"ט י"כ ל"מ נ"ס ע"פ צ"ק ר"ש, ויבא ת"ך באמצע. ואלו הן הרל"א שערים של אחור והם הופכים את הבריאה לקדמותה כי הם מצד הדין, והראשונים להויה וסימנם יוצר הכל הו**א** ה' צבאות שמו, והאחרונים להפסד. וצא"ל כי בכל אלפ"א בית"א ואלפ"א בית"א צריך שיבא סדור הדלוג כמו שבארתי בא', ולפיכך יבאו יו"ד אלפ"א ביתו"ת ממעל למרכז ויו"ד מלמטה והמרכז באמצע, וכל אלפ"א בית"א מאלו של מעלה למרכז ושלמטה ממרכז הם מכ"ב אותיות ונמצא שמספר כולם רל"א שערים לבנין, כי י"א פעמים עשרים הם ר"כ וי"א מרכזים הרי רל"א לבנין וכן לסתירה.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:5:2
@@ -48419,7 +48419,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:3)
 
 
-**וחוזרת חלילה**ברל"א שערים. והטעם ליציאת הרל"א שערים וכל לשון בגלגול אלפי ביתות, לפי שאם תעשה עד"מ עשרים ושנים עיגולים זה בתוך זה, ויהיה בכל א' מהם כ"ב אותיות אז תראה בעיניך איך כל הדבורים והלשונות יצטרפו מתוך גלגולם ברל"א שערים. וי"א רכ"א ומביאים ראיה מדרז"ל במסכת יומא כוס דדוד מחזיק מאתן ועשרים וחד לוגא שנאמר כוסי רוי"ה בגימ' הכי הוו. ואין ביניהם חילוק אלא למ"ד רכ"א מונה מרכזיהם א' ולמ"ד רל"א מונה מרכזיהן י"א:
+**וחוזרת חלילה** ברל"א שערים. והטעם ליציאת הרל"א שערים וכל לשון בגלגול אלפי ביתות, לפי שאם תעשה עד"מ עשרים ושנים עיגולים זה בתוך זה, ויהיה בכל א' מהם כ"ב אותיות אז תראה בעיניך איך כל הדבורים והלשונות יצטרפו מתוך גלגולם ברל"א שערים. וי"א רכ"א ומביאים ראיה מדרז"ל במסכת יומא כוס דדוד מחזיק מאתן ועשרים וחד לוגא שנאמר כוסי רוי"ה בגימ' הכי הוו. ואין ביניהם חילוק אלא למ"ד רכ"א מונה מרכזיהם א' ולמ"ד רל"א מונה מרכזיהן י"א:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:5:4
@@ -48427,7 +48427,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:4)
 
 
-**נמצא כל הדבור וכל היצור יוצא מהן.**פירוש מן האותיות כי האותיות הם חיות רצות ושבות ברוח הקדש שבהם ויוצאות דרך מקומות החמשה אשר בחשמ"ל.
+**נמצא כל הדבור וכל היצור יוצא מהן.** פירוש מן האותיות כי האותיות הם חיות רצות ושבות ברוח הקדש שבהם ויוצאות דרך מקומות החמשה אשר בחשמ"ל.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:5:5
@@ -48443,7 +48443,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:5:6)
 
 
-**ונמצא כל היצור יוצא בשם אחד.**פירוש בשם יו"ד ה"א וא"ו ה"א אשר מצטרף עם כל אות ואות שיש ברל"א שערים קד"ם פעמים, ל"ו עם היו"ד ול"ו פעמים עם ה"א ול"ו פעמים עם וא"ו ול"ו פעמים עם ה"א הרי קד"ם פעמים עם א' וכן עם כל או"א מכ"ב אותיות נמצא קד"ם פעמים כ"ב יעלו חוא"ג (פירוש הן יחידות עשירות מאות אלפים והן ג' אלפים וקס"ח) [דבר זה נשאל מהגר"א ז"ל ופירש הכוונה שהוא כאילו היה כתוב באותיות ציפערין 3168 כמ"ש במוסגר] אותיות בכ"ב אותיות בלבד, וחשוב שלשת אלפים מאה וששים ואחת פעמים רל"א יעלו מספרם שבע מאות ושלשים ואחד אלף שמונה מאות ושמונה:
+**ונמצא כל היצור יוצא בשם אחד.** פירוש בשם יו"ד ה"א וא"ו ה"א אשר מצטרף עם כל אות ואות שיש ברל"א שערים קד"ם פעמים, ל"ו עם היו"ד ול"ו פעמים עם ה"א ול"ו פעמים עם וא"ו ול"ו פעמים עם ה"א הרי קד"ם פעמים עם א' וכן עם כל או"א מכ"ב אותיות נמצא קד"ם פעמים כ"ב יעלו חוא"ג (פירוש הן יחידות עשירות מאות אלפים והן ג' אלפים וקס"ח) [דבר זה נשאל מהגר"א ז"ל ופירש הכוונה שהוא כאילו היה כתוב באותיות ציפערין 3168 כמ"ש במוסגר] אותיות בכ"ב אותיות בלבד, וחשוב שלשת אלפים מאה וששים ואחת פעמים רל"א יעלו מספרם שבע מאות ושלשים ואחד אלף שמונה מאות ושמונה:
 
 
 
@@ -48454,7 +48454,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:1)
 
 
-**ובאלו שמותיו [יצר מתהו] ממש.**פירוש לממשות של היצירה כי הלביש צורה לדבר תהו:
+**ובאלו שמותיו [יצר מתהו] ממש.** פירוש לממשות של היצירה כי הלביש צורה לדבר תהו:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:6:2
@@ -48462,7 +48462,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:2)
 
 
-**ועשה אינו ישנו.**ואצילות הנמשך מאין שאין לו צורה ודמיון והשכל אלא כל חכמות הבריות נאספו מלידע מהו.
+**ועשה אינו ישנו.** ואצילות הנמשך מאין שאין לו צורה ודמיון והשכל אלא כל חכמות הבריות נאספו מלידע מהו.
 
 
 ###### Ra'avad on Sefer Yetzirah 2:6:3
@@ -48478,7 +48478,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:4)
 
 
-**וחצב עמודים גדולים.**והוא שנאמר בהם חצבה עמודיה שבעה והם הנזכרים בפסוק לך ה' הגדולה וגו' וקראם גדולים להיות ראשיתם גדולה:
+**וחצב עמודים גדולים.** והוא שנאמר בהם חצבה עמודיה שבעה והם הנזכרים בפסוק לך ה' הגדולה וגו' וקראם גדולים להיות ראשיתם גדולה:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:6:5
@@ -48486,7 +48486,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:5)
 
 
-**מאויר שאינו נתפס.**פירוש מרוח אלהים (בינה) חיים (חכמה) יש בהם שש מאות ועשרים עמודי אור וכל עמוד ועמוד הוא עמוד ויסוד לעולם שנאמר וצדיק יסוד עולם. וגם נתן בהם כח להיות כל אחד מהם צופה ומסתכל בחכמה העליונה ההויו"ת:
+**מאויר שאינו נתפס.** פירוש מרוח אלהים (בינה) חיים (חכמה) יש בהם שש מאות ועשרים עמודי אור וכל עמוד ועמוד הוא עמוד ויסוד לעולם שנאמר וצדיק יסוד עולם. וגם נתן בהם כח להיות כל אחד מהם צופה ומסתכל בחכמה העליונה ההויו"ת:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:6:6
@@ -48494,7 +48494,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:6)
 
 
-**וממיר.**האותיות כ"ב אותיות עד רל"א שערים לכל מין ומין וע"י כך עושה בתחלה בשם לפי שכל פעולות העליונות נפעלו בו' קצוות מגדולה ולמטה. והעטרת שהיא שם ה' ר"ל של תפארת והיא שם אחד היא פועלת כל מעשה וחדוש ע"י אותיות הללו:
+**וממיר.** האותיות כ"ב אותיות עד רל"א שערים לכל מין ומין וע"י כך עושה בתחלה בשם לפי שכל פעולות העליונות נפעלו בו' קצוות מגדולה ולמטה. והעטרת שהיא שם ה' ר"ל של תפארת והיא שם אחד היא פועלת כל מעשה וחדוש ע"י אותיות הללו:
 
 
 ###### Ra'avad on Sefer Yetzirah 2:6:7
@@ -48502,7 +48502,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/2:6:7)
 
 
-**וסימן לדבר.**יחוד ה' כי הנה כ"ב חפצים והם יו"ד אצבעות ידים ויו"ד אצבעות רגלים ושם יד ושם רגל הרי כ"ב בגוף אחד. אע"פ שהידים מתפצלים אחת לימין ואחת לשמאל וכן הרגלים אחת לימין ואחת לשמאל מ"מ הם נובעים מגוף אחד כן בעולם וכן בשנה. וכן בשם ית' שכל כחותיו מתאצלים מאחדותו הפשוטה ית'. וי"מ כ"ב חפצים בגוף אחד הם כ"ב אותיות אשר נחצבו בכדור אחד שהם היו"ד:
+**וסימן לדבר.** יחוד ה' כי הנה כ"ב חפצים והם יו"ד אצבעות ידים ויו"ד אצבעות רגלים ושם יד ושם רגל הרי כ"ב בגוף אחד. אע"פ שהידים מתפצלים אחת לימין ואחת לשמאל וכן הרגלים אחת לימין ואחת לשמאל מ"מ הם נובעים מגוף אחד כן בעולם וכן בשנה. וכן בשם ית' שכל כחותיו מתאצלים מאחדותו הפשוטה ית'. וי"מ כ"ב חפצים בגוף אחד הם כ"ב אותיות אשר נחצבו בכדור אחד שהם היו"ד:
 
 
 
@@ -48532,7 +48532,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:1:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:1:3)
 
 
-**ולשון חוק מכריע בינתים.**פירוש בינה ותפארת במקבלי מצות כשם שיש כף זכות וכף חובה במשפטיו המגיעים אלינו כך יש כף זכות וכף חובה בשרי מרום שנאמר יפקוד ה' על צבא המרום במרום ועל מלכי האדמה על האדמה, ונאמר והוא מהשנא עידניא וזמניא מהעדא מלכין וגו':
+**ולשון חוק מכריע בינתים.** פירוש בינה ותפארת במקבלי מצות כשם שיש כף זכות וכף חובה במשפטיו המגיעים אלינו כך יש כף זכות וכף חובה בשרי מרום שנאמר יפקוד ה' על צבא המרום במרום ועל מלכי האדמה על האדמה, ונאמר והוא מהשנא עידניא וזמניא מהעדא מלכין וגו':
 
 
 
@@ -48543,7 +48543,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:1)
 
 
-**שלש אמות אמ"ש סוד גדול מופלא ומכוסה.**פירוש כשנבא לחקור איך נאצלו שני הפכים כמו אש ומים מכח פשוט נמצא שהדעות נלאו מהשיג סבה זו. ולפיכך קראו סוד פירוש דבר נעלם:
+**שלש אמות אמ"ש סוד גדול מופלא ומכוסה.** פירוש כשנבא לחקור איך נאצלו שני הפכים כמו אש ומים מכח פשוט נמצא שהדעות נלאו מהשיג סבה זו. ולפיכך קראו סוד פירוש דבר נעלם:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:2:2
@@ -48551,7 +48551,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:2)
 
 
-**גדול מגדולה ומופלא מגבורה ומכוסה מבינה.**פירוש אפילו ג"ג ובינה נעלם מהם אמתת סבת ההפכים איך היו בכ"ע באחדות השוה:
+**גדול מגדולה ומופלא מגבורה ומכוסה מבינה.** פירוש אפילו ג"ג ובינה נעלם מהם אמתת סבת ההפכים איך היו בכ"ע באחדות השוה:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:2:3
@@ -48559,7 +48559,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:3)
 
 
-**וחתום בשש טבעות.**פירוש שש טבעות הם ששה קצוות שנחתמו בששה שמות אלו הן יה"ו יו"ה הי"ו הו"י וי"ה וה"י כמו שפי' בפ"א ושש הויות אלו הן מקורות לששה סדרים של אמ"ש אש"ם מש"א מא"ש שא"מ שמ"א ונקראו טבעות כי בטבעת המלך נחתם ונגמר ונתכסה ונעלם מה שרצה להעלימו ונשלם מה שרצה להשלימו. ולפי שכל (אלו) הטבעות אשר בכל בעלי הטבע מאשר במציאות כולם מוטבעים בטבעות הללו על כן נקראו ג"כ טבעות, והנה יו"ד מן יה"ו כנגד א' מאמ"ש והוא שרש לאויר כד"א רוח אלהים בחכמה כמו ששנינו אחת רוח אלהים חיים. וה' מן יה"ו כנגד מ"ם מאמ"ש והוא מים מרוח, וא"ו מן יה"ו כנגד שי"ן מאמ"ש והוא כנגד אש ממים.
+**וחתום בשש טבעות.** פירוש שש טבעות הם ששה קצוות שנחתמו בששה שמות אלו הן יה"ו יו"ה הי"ו הו"י וי"ה וה"י כמו שפי' בפ"א ושש הויות אלו הן מקורות לששה סדרים של אמ"ש אש"ם מש"א מא"ש שא"מ שמ"א ונקראו טבעות כי בטבעת המלך נחתם ונגמר ונתכסה ונעלם מה שרצה להעלימו ונשלם מה שרצה להשלימו. ולפי שכל (אלו) הטבעות אשר בכל בעלי הטבע מאשר במציאות כולם מוטבעים בטבעות הללו על כן נקראו ג"כ טבעות, והנה יו"ד מן יה"ו כנגד א' מאמ"ש והוא שרש לאויר כד"א רוח אלהים בחכמה כמו ששנינו אחת רוח אלהים חיים. וה' מן יה"ו כנגד מ"ם מאמ"ש והוא מים מרוח, וא"ו מן יה"ו כנגד שי"ן מאמ"ש והוא כנגד אש ממים.
 
 
 ###### Ra'avad on Sefer Yetzirah 3:2:4
@@ -48583,7 +48583,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:6)
 
 
-**יסודן אויר מים אש.**כי בחקיקת הא' נתהוה אויר בעולם ובשנה ובנפש. ובחקיקת המ"ם ובחציבותו בסלע יצא לו מעין מים חיים הרי רוח אלהים חיים מרחפת על פני המים. ובחקיקת השי"ן יצא אש ממים שנאמר מים תבעה אש:
+**יסודן אויר מים אש.** כי בחקיקת הא' נתהוה אויר בעולם ובשנה ובנפש. ובחקיקת המ"ם ובחציבותו בסלע יצא לו מעין מים חיים הרי רוח אלהים חיים מרחפת על פני המים. ובחקיקת השי"ן יצא אש ממים שנאמר מים תבעה אש:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:2:7
@@ -48591,7 +48591,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:2:7)
 
 
-**ומהם נולדו אבות**כשם ששם יה"ו סבה לשלש הויות אותיות אמ"ש כן שלש אמות סבה לכל אויר מים אש אשר במציאות מלמטה מהן. אמנם כל מה שבתורת הספירות נקרא אמות ומה שלמטה מהן נקראו אבות כדאמרו רז"ל האבות הן הן המרכבה וכשם שאמ"ש הן יסוד לכל הספירות שנמצאו מהן כן האבות הם סבות ויסודות לכל הנמצאים מהם.
+**ומהם נולדו אבות** כשם ששם יה"ו סבה לשלש הויות אותיות אמ"ש כן שלש אמות סבה לכל אויר מים אש אשר במציאות מלמטה מהן. אמנם כל מה שבתורת הספירות נקרא אמות ומה שלמטה מהן נקראו אבות כדאמרו רז"ל האבות הן הן המרכבה וכשם שאמ"ש הן יסוד לכל הספירות שנמצאו מהן כן האבות הם סבות ויסודות לכל הנמצאים מהם.
 
 
 ###### Ra'avad on Sefer Yetzirah 3:2:8
@@ -48610,7 +48610,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:3:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:3:1)
 
 
-**ג' אמות אמ"ש בעולם אויר מים אש. שמים נבראו מאש וארץ נבראת ממים ואויר נברא מרוח מכריע בינתים.**ק"ק ממה שארז"ל שמים אש ומים.
+**ג' אמות אמ"ש בעולם אויר מים אש. שמים נבראו מאש וארץ נבראת ממים ואויר נברא מרוח מכריע בינתים.** ק"ק ממה שארז"ל שמים אש ומים.
 
 
 ###### Ra'avad on Sefer Yetzirah 3:3:2
@@ -48626,7 +48626,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:3:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:3:3)
 
 
-**וארץ נבראת ממים.**שנאמר יקוו המים מתחת השמים וגו' ונאמר כי לשלג יאמר הוא ארץ. ואויר נברא מרוח שנאמר כי הנה יוצר הרים ובורא רוח, **והנה האויר מכריע בין האש ובין המים.**וק"ק אחר שאמ"ש הן יסודות לשמים ולארץ ולרוח והן בעצמם מן הנחקקים בגלגל כי הן מאותיות כ"ב והחקיקה בהכרח לאחר מציאות השמים אשר יקבלו החקיקה. וי"ל כי עצם הרקיעים הראשונים אשר קבלו החקיקות הם הם בעצמם הצורה והם סבות לאמ"ש ומהם נמצאי כל שאר השמים והארץ והאויר וכל צבאם והבן זה. ואל זה הסוד רומז בהזכירו שש טבעות ומהם יצא אש רוח ומים והבן במשנה שלישית של זה הפרק:
+**וארץ נבראת ממים.** שנאמר יקוו המים מתחת השמים וגו' ונאמר כי לשלג יאמר הוא ארץ. ואויר נברא מרוח שנאמר כי הנה יוצר הרים ובורא רוח, **והנה האויר מכריע בין האש ובין המים.** וק"ק אחר שאמ"ש הן יסודות לשמים ולארץ ולרוח והן בעצמם מן הנחקקים בגלגל כי הן מאותיות כ"ב והחקיקה בהכרח לאחר מציאות השמים אשר יקבלו החקיקה. וי"ל כי עצם הרקיעים הראשונים אשר קבלו החקיקות הם הם בעצמם הצורה והם סבות לאמ"ש ומהם נמצאי כל שאר השמים והארץ והאויר וכל צבאם והבן זה. ואל זה הסוד רומז בהזכירו שש טבעות ומהם יצא אש רוח ומים והבן במשנה שלישית של זה הפרק:
 
 
 
@@ -48637,7 +48637,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:4:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:4:1)
 
 
-**שלש אמות אמ"ש בשנה קור נברא ממים וחום מאש ורויה מרוח מכריע בינתים.**קור וחום רויה מכריע בינתים קיץ וחורף ורויה מכריע ביניהם כי יש שני זמנים של רויה והם ימי ניסן וימי תשרי.
+**שלש אמות אמ"ש בשנה קור נברא ממים וחום מאש ורויה מרוח מכריע בינתים.** קור וחום רויה מכריע בינתים קיץ וחורף ורויה מכריע ביניהם כי יש שני זמנים של רויה והם ימי ניסן וימי תשרי.
 
 
 ###### Ra'avad on Sefer Yetzirah 3:4:2
@@ -48656,7 +48656,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:1)
 
 
-**שלש אמות אמ"ש חקקן.**בכח החכמה הן באויר הן במים הן באש והמציא מהן יסודות ושרש בעולם ובשנה ובנפש. **וכן חצבן**בכח הבינה הן באויר הן במים הן באש והמציא מהן יסודות ושרש בעולם ובשנה ובנפש:
+**שלש אמות אמ"ש חקקן.** בכח החכמה הן באויר הן במים הן באש והמציא מהן יסודות ושרש בעולם ובשנה ובנפש. **וכן חצבן** בכח הבינה הן באויר הן במים הן באש והמציא מהן יסודות ושרש בעולם ובשנה ובנפש:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:5:2
@@ -48664,7 +48664,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:2)
 
 
-**צרפן.**פירוש חבר ההויו"ת אשר נתיסדו באויר ומים ואש:
+**צרפן.** פירוש חבר ההויו"ת אשר נתיסדו באויר ומים ואש:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:5:3
@@ -48672,7 +48672,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:3)
 
 
-**שקלן.**האותיות שבהן מי יעלה בתחלה:
+**שקלן.** האותיות שבהן מי יעלה בתחלה:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:5:4
@@ -48680,7 +48680,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:4)
 
 
-**והמירן.**זה שהיה סוף להיות ראש וזה שהיה ראש להיות סוף. וי"מ צרפן בשם של יו"ד ה"א וא"ו ה"א כמו שרמזתי לעיל:
+**והמירן.** זה שהיה סוף להיות ראש וזה שהיה ראש להיות סוף. וי"מ צרפן בשם של יו"ד ה"א וא"ו ה"א כמו שרמזתי לעיל:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:5:5
@@ -48688,7 +48688,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:5:5)
 
 
-**וצר בהם ג' אמות בעולם וג' אמות בשנה וג' אמות בנפש זכר ונקבה.**פירוש כשם שיש זכר ונקבה בנפש כן יש סוד זכר ונקבה בשנה עד שתמצא שיחסו החוזים ו' מזלות לזכרים ו' מזלות לנקבות. ומזלות הזכרים אלו הן, טלה שור אריה מאזנים קשת דלי, ואלו הן הנקבות תאומים סרטן בתולה עקרב גדי דגים, ופירוש נקבות כי מכחם יולדו הנקבות בדומם וצומח וחי ומדבר, וכנגדם ו' הויו"ת זכרים ו' הויו"ת נקבות, וכן חלקו את ז' כוכבי לכת קצת לזכרים וקצת לנקבות, וכן היא השנה והזמן קצתו מורה ומוליד זכר וקצתו נקבות, וכן הרוחות קצתם זכרים וקצתם נקבות. וכן יתחלפו הזכרים לנקבות והנקבות לזכרים לפי ערך הד' רבעים שהן מקיפין בו ולפי היום והלילה. ומכאן נתבונן כי כל אלו הכחות כולם נשפעו לכוכבים ולמזלות וליום ולילה ולרבעים משם של ההויו"ת ושם של מ"ב כאשר רמזתי בו לעיל:
+**וצר בהם ג' אמות בעולם וג' אמות בשנה וג' אמות בנפש זכר ונקבה.** פירוש כשם שיש זכר ונקבה בנפש כן יש סוד זכר ונקבה בשנה עד שתמצא שיחסו החוזים ו' מזלות לזכרים ו' מזלות לנקבות. ומזלות הזכרים אלו הן, טלה שור אריה מאזנים קשת דלי, ואלו הן הנקבות תאומים סרטן בתולה עקרב גדי דגים, ופירוש נקבות כי מכחם יולדו הנקבות בדומם וצומח וחי ומדבר, וכנגדם ו' הויו"ת זכרים ו' הויו"ת נקבות, וכן חלקו את ז' כוכבי לכת קצת לזכרים וקצת לנקבות, וכן היא השנה והזמן קצתו מורה ומוליד זכר וקצתו נקבות, וכן הרוחות קצתם זכרים וקצתם נקבות. וכן יתחלפו הזכרים לנקבות והנקבות לזכרים לפי ערך הד' רבעים שהן מקיפין בו ולפי היום והלילה. ומכאן נתבונן כי כל אלו הכחות כולם נשפעו לכוכבים ולמזלות וליום ולילה ולרבעים משם של ההויו"ת ושם של מ"ב כאשר רמזתי בו לעיל:
 
 
 
@@ -48699,7 +48699,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:6:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:6:1)
 
 
-**המליך אות אל"ף.**ר"ל במה שעלה בתחלה בכח מלך (בינה) מלכי המלכים (עטרת):
+**המליך אות אל"ף.** ר"ל במה שעלה בתחלה בכח מלך (בינה) מלכי המלכים (עטרת):
 
 
 ###### Ra'avad on Sefer Yetzirah 3:6:2
@@ -48715,7 +48715,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:6:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:6:3)
 
 
-**ורויה בשנה.**הוא רוח האויר האמצעי המתפשט מן י"ב הויו"ת כשהוא ממוצע שאינו לא קר ולא חם:
+**ורויה בשנה.** הוא רוח האויר האמצעי המתפשט מן י"ב הויו"ת כשהוא ממוצע שאינו לא קר ולא חם:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:6:4
@@ -48723,7 +48723,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:6:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:6:4)
 
 
-**וגויה בנפש.**פירוש גויה מלשון מן גו יגורשו, שפירושו מתוך וכן תרגום של תוך גו. וכל אותו רוח חיים אשר בנפש כל חי בעליונים ובתחתונים שרשו הוא מא' של אמ"ש. וצא"ל שאלו שלש מלות עולם שנה ונפש יתפרשו בדרך כלל. עולם על בינה ומה שלמעלה הימנה כי הוא עולם עליון. שנה על תפארת כי בה י"ב הויו"ת ובה יהיה קבוע חדשים וזמנים. ונפש על המלכות כי בידה נפש כל חי. ויתפרש ג"כ על דרך הפרט, עולם על גלגלי המרכבה וארצות המרכבה ואוירם, ושנה על בינת יצורי המרכבה בחזרת וסיבובי המרכבות על ראשם וספירת זמן עלייתם וירידתם וסבובם והשתנות אוירם יקרא שנה מלשון שינוי והתחלפות היצורים בהם לפי מערכות ההויו"ת כי לכל הוי"ה והוי"ה טבע ידוע מאמ"ש ומכל ל"ב נתיבות ומכל נ' שערי בינה. ויתחלפו טבעיהם לפי מקומם או התקרבותם אל מי שמנגד לטבעם או לפי שם בן מ"ב כאשר רמזתי לעיל. ולפי שכל הצורות מדומם וצומח וחי ומדבר כולם כלולים בהויו"ת וכולם כלולים בעולם ובשנה ובנפש, לפיכך יאמר יצירה על הימים שנאמר ימים יוצרו ולא אחד בהם. ועל דרך זה כל מה שייוחס לעולם ייוחס לשנה ולנפש:
+**וגויה בנפש.** פירוש גויה מלשון מן גו יגורשו, שפירושו מתוך וכן תרגום של תוך גו. וכל אותו רוח חיים אשר בנפש כל חי בעליונים ובתחתונים שרשו הוא מא' של אמ"ש. וצא"ל שאלו שלש מלות עולם שנה ונפש יתפרשו בדרך כלל. עולם על בינה ומה שלמעלה הימנה כי הוא עולם עליון. שנה על תפארת כי בה י"ב הויו"ת ובה יהיה קבוע חדשים וזמנים. ונפש על המלכות כי בידה נפש כל חי. ויתפרש ג"כ על דרך הפרט, עולם על גלגלי המרכבה וארצות המרכבה ואוירם, ושנה על בינת יצורי המרכבה בחזרת וסיבובי המרכבות על ראשם וספירת זמן עלייתם וירידתם וסבובם והשתנות אוירם יקרא שנה מלשון שינוי והתחלפות היצורים בהם לפי מערכות ההויו"ת כי לכל הוי"ה והוי"ה טבע ידוע מאמ"ש ומכל ל"ב נתיבות ומכל נ' שערי בינה. ויתחלפו טבעיהם לפי מקומם או התקרבותם אל מי שמנגד לטבעם או לפי שם בן מ"ב כאשר רמזתי לעיל. ולפי שכל הצורות מדומם וצומח וחי ומדבר כולם כלולים בהויו"ת וכולם כלולים בעולם ובשנה ובנפש, לפיכך יאמר יצירה על הימים שנאמר ימים יוצרו ולא אחד בהם. ועל דרך זה כל מה שייוחס לעולם ייוחס לשנה ולנפש:
 
 
 
@@ -48734,7 +48734,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:1)
 
 
-**המליך אות מ"ם.**במה שהעלהו בתחלה בכח בינה:
+**המליך אות מ"ם.** במה שהעלהו בתחלה בכח בינה:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:7:2
@@ -48742,7 +48742,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:2)
 
 
-**וקשר לו כתר.**פירוש קשר אות המ"ם ברוח אלהים חיים הנקרא כ"ע והגיע למ"ם כח מכ"ע:
+**וקשר לו כתר.** פירוש קשר אות המ"ם ברוח אלהים חיים הנקרא כ"ע והגיע למ"ם כח מכ"ע:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:7:3
@@ -48750,7 +48750,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:3)
 
 
-**וצר בו ארץ בעולם.**פירוש בגלגל מפנימי נקרא ארץ מצד גבנינותו לעומת הגלגל שעליו.
+**וצר בו ארץ בעולם.** פירוש בגלגל מפנימי נקרא ארץ מצד גבנינותו לעומת הגלגל שעליו.
 
 
 ###### Ra'avad on Sefer Yetzirah 3:7:4
@@ -48766,7 +48766,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:5)
 
 
-**וקור בשנה.**פירוש צר מכח המ"ם טבע הקור בי"ב הויו"ת כאשר יעלו יתעורר מהם הקור מכח תפארת המ"ם הבא מכ"ע:
+**וקור בשנה.** פירוש צר מכח המ"ם טבע הקור בי"ב הויו"ת כאשר יעלו יתעורר מהם הקור מכח תפארת המ"ם הבא מכ"ע:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:7:6
@@ -48774,7 +48774,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:7:6)
 
 
-**ופרי בטן בנפש.**פירוש כח הזרע אשר בכל חי הוא מכח מים חיים שבחי, כן הקור איננו הקור אשר הוא חלק מגדר סבת המות שהוא קר ויבש ואשר בסבתו יעדרו חיי כל חי. אמנם הקור הזה הוא בסוד מים קרים על נפש עיפה. והסוד אותי עזבו מקור מים חיים, וזה הקור הוא במקום גשם נדבות ובמקום טל של תחיית המתים. ופי' פרי בטן נוהג בעליונים בסוד בנים אתם לה' אלהיכם:
+**ופרי בטן בנפש.** פירוש כח הזרע אשר בכל חי הוא מכח מים חיים שבחי, כן הקור איננו הקור אשר הוא חלק מגדר סבת המות שהוא קר ויבש ואשר בסבתו יעדרו חיי כל חי. אמנם הקור הזה הוא בסוד מים קרים על נפש עיפה. והסוד אותי עזבו מקור מים חיים, וזה הקור הוא במקום גשם נדבות ובמקום טל של תחיית המתים. ופי' פרי בטן נוהג בעליונים בסוד בנים אתם לה' אלהיכם:
 
 
 
@@ -48785,7 +48785,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:8:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:8:1)
 
 
-**המליך אות השי"ן וקשר לו כתר.**במה שהעלהו בתחלה בכח בינה וקשר אות השי"ן ברוח אלהים חיים הנקרא כ"ע והגיע לשי"ן מכח כ"ע כח:
+**המליך אות השי"ן וקשר לו כתר.** במה שהעלהו בתחלה בכח בינה וקשר אות השי"ן ברוח אלהים חיים הנקרא כ"ע והגיע לשי"ן מכח כ"ע כח:
 
 
 ###### Ra'avad on Sefer Yetzirah 3:8:2
@@ -48793,7 +48793,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:8:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/3:8:2)
 
 
-**וצר בו שמים בעולם.**פירוש קערורית השמים מאש. וכן ראוי כי מצד המים אשר מעל השמים יתפעל גבנונית השמים לקבל קור המים מהם ומן האש אשר בטבע קערורית השמים יתפעל יסוד האש.
+**וצר בו שמים בעולם.** פירוש קערורית השמים מאש. וכן ראוי כי מצד המים אשר מעל השמים יתפעל גבנונית השמים לקבל קור המים מהם ומן האש אשר בטבע קערורית השמים יתפעל יסוד האש.
 
 
 ###### Ra'avad on Sefer Yetzirah 3:8:3
@@ -48815,7 +48815,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:1)
 
 
-**שבע כפולות בג"ד כפר"ת מתנהגות בשתי לשונות ב"ב ג"ג ד"ד כ"כ פ"פ ר"ר ת"ת. רך וקשה גבור וחלש.**דאהב"ז כי הגיוני האותיות כאשר יתגלגלו בחשמ"ל עד שיוצא בקול ורוח ודבור ברוח אלהים כאשר פי', וכאשר יטו האותיות לצד הגבורה יתגבר הרוח בכלי של האות להדגישו בכח גבורת השם המניעו. ופעמים ירפה הרוח בקול דממה וירפה האות מהדגישו בכח חסדו המתנהגת בנחת עם כל היצורים כי רוח אלהים מרחפת על פני המים בנחת ולא ברעש ולא בהמיה. ורוח המנהג האותיות האלו מתחלק לימין ולשמאל לחסד ולגבורה לת"ת ולנצח ולהוד וליסוד והמלכות בכללן, ויש לך לדעת כי כל משפטי העליונים ותחתונים הם כולם בסוד אלו ג' שמות והם אל אלהים הוי"ה, כי אל מצד החסד פותח בזכות, אלהים מחייב, וידו"ד מכריע, והלכה כדברי המכריע. אמנם בכל אחד מאלו יש בהם ז' כפולות ותמורות, ולפיכך מתנהגות בשתי לשונות לחיים ולמות לטוב ורע ודעת הוי"ה אינה דעת שלישית כי אינה מוספת בעצמותה דבר מה שאינו בכלל אל אלהים. אמנם היא פוסקת הדין במקצת דבריו של אל ובמקצת דברי אלהים, לפיכך יקרא שלום ותמורתו מלחמה. ויש ממנו פנימיות והיא ה' איש מלחמה, ויש ממנו תמורה שנאמר מלחמה לה' בעמלק והבן זה. ובדברי רז"ל אילו נאמר מלחמת ה' בעמלק הוה משמע שהשם נלחם בעמלק ועכשיו שנאמר מלחמה לה' מלמד שאין השם שלם ואין הכסא שלם שנאמר כי יד על כס יה עד שימחה זרעו של עמלק. רך מצד החסד, קשה מצד הגבורה, גבור מצד התפארת, חלש מצד העטרה כי החולשה בנקבות. שבע כפולות יסודן, חיים **א'**, ושלום **ב'**, וחכמה **ג'**, ועושר **ד'**, וחן **ה'**, וזרע **ו'**, וממשלה **ז'**. **הנה ענין החיים**הוא נמשך ממקור החיים והוא חיי כל חי והוא חי העולמים, וממנו חיי הספירות וכל מיניהם, וממנו חיי הרקיעים והשמים והארץ עד שאפילו הארץ ההיא נקראת חיים והיא ארץ החיים, וממנו חיי הדומם והצומח והחי והמדבר והמלאך ומים חיים וכל אשר נשמת רוח חיים באפיו. **ותמורתו המות**וממנו שערי המות ושערי צלמות. ועל דבר החיים והמות נאמר עת לפרוץ לבנות בענין השמטות וחדושם, ועת להרוג ועת לרפוא, כי ההריגה היא השחתת הכלי המקבל החיים, ולרפוא הוא תיקון הכלי המקבל החיים, וכל חיי כל חי נמשך מכח הבינה כי הוא אלהים חיים ומלך עולם. **שלום**ארז"ל שמו של הקב"ה שלום שנאמר ויקרא לו ה' שלום. והוא אחד מג' דברים שהעולם עומד עליהם על הדין ועל האמת ועל השלום. והשלום הוא המכריע בין מדת החסד ומדת הדין. ועת מלחמה שהשי"ת משתמש בסוד ה' איש מלחמה כגון בים ובתמורות ויצא ה' ונלחם בגוים ההם. ועת שלום שהשם ית' משתמש בשלום שנאמר ישא ה' פניו (עט') אליך, וישם לך (ישראל) שלום (יסוד). ויש מלחמה פנימית ויש מלחמה נכרית שנאמר אני שלום וכי אדבר המה למלחמה, ועת לאהוב בתורת שלום ועת לשנוא בתמורות בתורת מלחמה.
+**שבע כפולות בג"ד כפר"ת מתנהגות בשתי לשונות ב"ב ג"ג ד"ד כ"כ פ"פ ר"ר ת"ת. רך וקשה גבור וחלש.** דאהב"ז כי הגיוני האותיות כאשר יתגלגלו בחשמ"ל עד שיוצא בקול ורוח ודבור ברוח אלהים כאשר פי', וכאשר יטו האותיות לצד הגבורה יתגבר הרוח בכלי של האות להדגישו בכח גבורת השם המניעו. ופעמים ירפה הרוח בקול דממה וירפה האות מהדגישו בכח חסדו המתנהגת בנחת עם כל היצורים כי רוח אלהים מרחפת על פני המים בנחת ולא ברעש ולא בהמיה. ורוח המנהג האותיות האלו מתחלק לימין ולשמאל לחסד ולגבורה לת"ת ולנצח ולהוד וליסוד והמלכות בכללן, ויש לך לדעת כי כל משפטי העליונים ותחתונים הם כולם בסוד אלו ג' שמות והם אל אלהים הוי"ה, כי אל מצד החסד פותח בזכות, אלהים מחייב, וידו"ד מכריע, והלכה כדברי המכריע. אמנם בכל אחד מאלו יש בהם ז' כפולות ותמורות, ולפיכך מתנהגות בשתי לשונות לחיים ולמות לטוב ורע ודעת הוי"ה אינה דעת שלישית כי אינה מוספת בעצמותה דבר מה שאינו בכלל אל אלהים. אמנם היא פוסקת הדין במקצת דבריו של אל ובמקצת דברי אלהים, לפיכך יקרא שלום ותמורתו מלחמה. ויש ממנו פנימיות והיא ה' איש מלחמה, ויש ממנו תמורה שנאמר מלחמה לה' בעמלק והבן זה. ובדברי רז"ל אילו נאמר מלחמת ה' בעמלק הוה משמע שהשם נלחם בעמלק ועכשיו שנאמר מלחמה לה' מלמד שאין השם שלם ואין הכסא שלם שנאמר כי יד על כס יה עד שימחה זרעו של עמלק. רך מצד החסד, קשה מצד הגבורה, גבור מצד התפארת, חלש מצד העטרה כי החולשה בנקבות. שבע כפולות יסודן, חיים **א'**, ושלום **ב'**, וחכמה **ג'**, ועושר **ד'**, וחן **ה'**, וזרע **ו'**, וממשלה **ז'**. **הנה ענין החיים** הוא נמשך ממקור החיים והוא חיי כל חי והוא חי העולמים, וממנו חיי הספירות וכל מיניהם, וממנו חיי הרקיעים והשמים והארץ עד שאפילו הארץ ההיא נקראת חיים והיא ארץ החיים, וממנו חיי הדומם והצומח והחי והמדבר והמלאך ומים חיים וכל אשר נשמת רוח חיים באפיו. **ותמורתו המות** וממנו שערי המות ושערי צלמות. ועל דבר החיים והמות נאמר עת לפרוץ לבנות בענין השמטות וחדושם, ועת להרוג ועת לרפוא, כי ההריגה היא השחתת הכלי המקבל החיים, ולרפוא הוא תיקון הכלי המקבל החיים, וכל חיי כל חי נמשך מכח הבינה כי הוא אלהים חיים ומלך עולם. **שלום** ארז"ל שמו של הקב"ה שלום שנאמר ויקרא לו ה' שלום. והוא אחד מג' דברים שהעולם עומד עליהם על הדין ועל האמת ועל השלום. והשלום הוא המכריע בין מדת החסד ומדת הדין. ועת מלחמה שהשי"ת משתמש בסוד ה' איש מלחמה כגון בים ובתמורות ויצא ה' ונלחם בגוים ההם. ועת שלום שהשם ית' משתמש בשלום שנאמר ישא ה' פניו (עט') אליך, וישם לך (ישראל) שלום (יסוד). ויש מלחמה פנימית ויש מלחמה נכרית שנאמר אני שלום וכי אדבר המה למלחמה, ועת לאהוב בתורת שלום ועת לשנוא בתמורות בתורת מלחמה.
 
 
 ###### Ra'avad on Sefer Yetzirah 4:1:2
@@ -48823,7 +48823,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:2)
 
 
-ודע כי האהבה היא מצד החסד והשלום, והשנאה מצד הדין והמלחמה, ושלום הוא יסוד עולם כי עליו העולם עומד כי השלום שהוא יסוד המכריע בין חסד ודין וימין ושמאל פנים ואחור. **חכמה,**שנאמר גם אויל מחריש חכם יחשב. וזס"ה עת לחשות בסוד החכמה כי היא קול דממה דקה. ועת לדבר בסוד אולת כי קול כסיל ברוב דברים, ועת לתפור הקרעים בסוד החכמה, ועת לקרוע בסוד אולת כדארז"ל איזהו שוטה זה המקרע כסותו, והתפירה שייך בבגדים. וכן בחלקי האדם המשתלחים, ועת לקרוע מצד האולת. **עושר,**עת כנוס אבנים והוא להכניס עושר ואבנים יקרות כד"א בתוך אבני אש התהלכת, ומצפון זהב יאתה והוא העושר. **עוני**עת להשליך אבנים פירוש להשליך מחיתו, עת לבקש אחר העושר והמחיה, ועת לאבד כי העוני והעושר מצד הגבורה שנאמר מצפון זהב יאתה. **חן,**שנאמר עת לחבוק מצד החן של הזיווג, ועת לרחוק מחבק מצד הכיעור, עת לשמור מצד החן והתפארת שעל דבר הנשמר. ועת להשליך מצד הכיעור ובו סוד הגירושין. **זרע,**עת ללדת מצד החסד (נצח) שהוא גלגול הנפשות, ועת למות מצד השממה. ועת לטעת הנפשות כי האדם עץ השדה מצד נצח, ועת לעקור נטוע מארץ החיים מצד השממה. **ממשלה,**עת רקוד מצד הממשלה, ועת ספוד מצד עבדות, ועת לבכות מצד עבדות, ועת לשחוק מצד הממשלה כמו שפירשנו לעיל. ועל שבע תמורות החיצונות נאמר שש הנה שנא ה' ושבע תועבת נפשו, עינים רמות לשון שקר וידים שופכות דם נקי לב חורש מחשבות און רגלים ממהרות לרוץ לרעה יפיח כזבים עד שקר ומשלח מדנים בין אחים.
+ודע כי האהבה היא מצד החסד והשלום, והשנאה מצד הדין והמלחמה, ושלום הוא יסוד עולם כי עליו העולם עומד כי השלום שהוא יסוד המכריע בין חסד ודין וימין ושמאל פנים ואחור. **חכמה,** שנאמר גם אויל מחריש חכם יחשב. וזס"ה עת לחשות בסוד החכמה כי היא קול דממה דקה. ועת לדבר בסוד אולת כי קול כסיל ברוב דברים, ועת לתפור הקרעים בסוד החכמה, ועת לקרוע בסוד אולת כדארז"ל איזהו שוטה זה המקרע כסותו, והתפירה שייך בבגדים. וכן בחלקי האדם המשתלחים, ועת לקרוע מצד האולת. **עושר,** עת כנוס אבנים והוא להכניס עושר ואבנים יקרות כד"א בתוך אבני אש התהלכת, ומצפון זהב יאתה והוא העושר. **עוני** עת להשליך אבנים פירוש להשליך מחיתו, עת לבקש אחר העושר והמחיה, ועת לאבד כי העוני והעושר מצד הגבורה שנאמר מצפון זהב יאתה. **חן,** שנאמר עת לחבוק מצד החן של הזיווג, ועת לרחוק מחבק מצד הכיעור, עת לשמור מצד החן והתפארת שעל דבר הנשמר. ועת להשליך מצד הכיעור ובו סוד הגירושין. **זרע,** עת ללדת מצד החסד (נצח) שהוא גלגול הנפשות, ועת למות מצד השממה. ועת לטעת הנפשות כי האדם עץ השדה מצד נצח, ועת לעקור נטוע מארץ החיים מצד השממה. **ממשלה,** עת רקוד מצד הממשלה, ועת ספוד מצד עבדות, ועת לבכות מצד עבדות, ועת לשחוק מצד הממשלה כמו שפירשנו לעיל. ועל שבע תמורות החיצונות נאמר שש הנה שנא ה' ושבע תועבת נפשו, עינים רמות לשון שקר וידים שופכות דם נקי לב חורש מחשבות און רגלים ממהרות לרוץ לרעה יפיח כזבים עד שקר ומשלח מדנים בין אחים.
 
 
 ###### Ra'avad on Sefer Yetzirah 4:1:3
@@ -48839,7 +48839,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:4)
 
 
-**תמורת עושר עוני,**דכתיב רש עושה כף רמיה ויד חרוצים תעשיר. בן חכם (יסוד) ישמח אב ובן כסיל תוגת אמו:
+**תמורת עושר עוני,** דכתיב רש עושה כף רמיה ויד חרוצים תעשיר. בן חכם (יסוד) ישמח אב ובן כסיל תוגת אמו:
 
 
 ###### Ra'avad on Sefer Yetzirah 4:1:5
@@ -48847,7 +48847,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:1:5)
 
 
-**תמורת חכמה כסילות ואולת.**בן מביש תמורת יסוד. תמורת ברכה חמס, חכם לב יקח מצות, פי' מן התפארת ואויל שהוא תמורת חכם שפתים ילבט, פי' יכשל ויתעוית. תמורת עושר עוני שנאמר הון עשיר קרית עוזו ומחתת דלים רישם. מאזני מרמה תועבת ה' ואבן שלימה רצונו. תמורת זדון קלון של צדיק וכבוד. חנף תמורת צדיק גומל נפשו איש חסד פי' שעתיד להתגלגל בדין בני חלוף בגבול הבא על הערוה שנאמר בה חסד הוא. תמורת אור חשך. אמנם כפרת העון יהיה בחסד ואמת ר"ל באל ידו"ד שנאמר בחסד ואמת יכופר עון וביראת ה' סור מרע: שבע כפולות בג"ד כפר"ת בדבור ובתמורה. ידוע כי כל משפטי השם הם על ידי י"ב הויו"ת ושלש שמות כי בידם כל המשפטים בסוד אל אלהים ה'. ידוע הוא כי ששה מי"ב הויו"ת יהיו תמיד מלמעלה לארץ החיים וששה מלמטה. והנה הוי"ה א' הממונה לחיים הז' להוי"ה ההיא ממונה למות. והוי"ה השניה הממונה על העושר הח' שהיא ז' לב' ממונה על העניות, הוי"ה הג' הממונה על החכמה הז' לה שהיא הט' ממונה על האולת, הוי"ה הד' הממונה על החן הז' לה שהיא היו"ד היא ממונה על הכיעור. והחוזים הופכים אלו הבתים הד' על הכיעור והי' על החן, הה' הממונה על הזרע הז' לה ממונה על השממה, הוי"ה הו' הממונה על הממשלה והז' לה ממונה על העבדות. והפילוסופים הופכים אלו שני בתים ואומרים כי הוי"ה הי' לממשלה והו' לעבדות והי"א לאוהבים ולחן. וכל דומם וצומח וחי ומדבר ויסודות וגלגלים ומלאכי מרום כולם מקבלים כחות מי"ב הויו"ת איש על מטהו ואיש על דגלו לצבאותם, וע"י כן יש כח ודרך לנביאי ידו"ד:
+**תמורת חכמה כסילות ואולת.** בן מביש תמורת יסוד. תמורת ברכה חמס, חכם לב יקח מצות, פי' מן התפארת ואויל שהוא תמורת חכם שפתים ילבט, פי' יכשל ויתעוית. תמורת עושר עוני שנאמר הון עשיר קרית עוזו ומחתת דלים רישם. מאזני מרמה תועבת ה' ואבן שלימה רצונו. תמורת זדון קלון של צדיק וכבוד. חנף תמורת צדיק גומל נפשו איש חסד פי' שעתיד להתגלגל בדין בני חלוף בגבול הבא על הערוה שנאמר בה חסד הוא. תמורת אור חשך. אמנם כפרת העון יהיה בחסד ואמת ר"ל באל ידו"ד שנאמר בחסד ואמת יכופר עון וביראת ה' סור מרע: שבע כפולות בג"ד כפר"ת בדבור ובתמורה. ידוע כי כל משפטי השם הם על ידי י"ב הויו"ת ושלש שמות כי בידם כל המשפטים בסוד אל אלהים ה'. ידוע הוא כי ששה מי"ב הויו"ת יהיו תמיד מלמעלה לארץ החיים וששה מלמטה. והנה הוי"ה א' הממונה לחיים הז' להוי"ה ההיא ממונה למות. והוי"ה השניה הממונה על העושר הח' שהיא ז' לב' ממונה על העניות, הוי"ה הג' הממונה על החכמה הז' לה שהיא הט' ממונה על האולת, הוי"ה הד' הממונה על החן הז' לה שהיא היו"ד היא ממונה על הכיעור. והחוזים הופכים אלו הבתים הד' על הכיעור והי' על החן, הה' הממונה על הזרע הז' לה ממונה על השממה, הוי"ה הו' הממונה על הממשלה והז' לה ממונה על העבדות. והפילוסופים הופכים אלו שני בתים ואומרים כי הוי"ה הי' לממשלה והו' לעבדות והי"א לאוהבים ולחן. וכל דומם וצומח וחי ומדבר ויסודות וגלגלים ומלאכי מרום כולם מקבלים כחות מי"ב הויו"ת איש על מטהו ואיש על דגלו לצבאותם, וע"י כן יש כח ודרך לנביאי ידו"ד:
 
 
 
@@ -48858,7 +48858,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:2:1)
 
 
-**שבע כפולות בג"ד כפר"ת כו' שבע ולא שש.**שלא להוציא העטרה מכלל ז' כפולות:
+**שבע כפולות בג"ד כפר"ת כו' שבע ולא שש.** שלא להוציא העטרה מכלל ז' כפולות:
 
 
 ###### Ra'avad on Sefer Yetzirah 4:2:2
@@ -48866,7 +48866,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:2:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:2:2)
 
 
-**ז' ולא שמונה.**שלא לכלול את הבינה בכלל הכפולות כי אין תמורה לעצם הבינה ואע"פ שיש תמורה לדוגמתו של מעלה אשר בוא"ו קצוות הם שיש להם תמורה ולא לג' עליונות:
+**ז' ולא שמונה.** שלא לכלול את הבינה בכלל הכפולות כי אין תמורה לעצם הבינה ואע"פ שיש תמורה לדוגמתו של מעלה אשר בוא"ו קצוות הם שיש להם תמורה ולא לג' עליונות:
 
 
 ###### Ra'avad on Sefer Yetzirah 4:2:3
@@ -48874,7 +48874,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:2:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:2:3)
 
 
-**בחון בהם**בג"ג. **וחקור מהם**במשך הנמשך מהם והם נצח והוד. **והעמד דבר**(עטרת) **על בוריו**(יסוד), **והשב יוצר**(ת"ת), **על מכונו**שהם נו"ה. וי"מ תן לרחמים (ת"ת) כח תשובה בינה:
+**בחון בהם** בג"ג. **וחקור מהם** במשך הנמשך מהם והם נצח והוד. **והעמד דבר** (עטרת) **על בוריו** (יסוד), **והשב יוצר** (ת"ת), **על מכונו** שהם נו"ה. וי"מ תן לרחמים (ת"ת) כח תשובה בינה:
 
 
 
@@ -48885,7 +48885,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:3:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:3:1)
 
 
-**שבע כפולות בג"ד כפר"ת כו' מעלה ומטה ימין ושמאל פנים ואחור והיכל הקדש מכוון באמצע.**פי' כל גוף וכל נמצא לא ימלט מוא"ו קצוות אלו. אמנם מרכז כולם הוא היכל הקדש שהוא מכוון ומסודר כנגד כל מה שבשמים. וארז"ל מכון לשבתך פעלת ה' שבית המקדש של מטה מכוון כנגד בית המקדש של מעלה. ואמרו רז"ל בבית המקדש מיכאל כה"ג בשמים ומקריב נפשותיהן של צדיקים, והבן זה בסוד אדם כי יקריב מכם קרבן לה' מכם ממש. וי"מ היכל הקדש (עטרת) מכוון באמצע (ת"ת) כי הוא נושא את כולם. ועל משנה זו היא קבלת רז"ל ליחד השם מעלה ומטה ובד' רוחות, והוא באמצען, אמנם המקבלים הם ביו"ד עומקים שפיר' בפ"א:
+**שבע כפולות בג"ד כפר"ת כו' מעלה ומטה ימין ושמאל פנים ואחור והיכל הקדש מכוון באמצע.** פי' כל גוף וכל נמצא לא ימלט מוא"ו קצוות אלו. אמנם מרכז כולם הוא היכל הקדש שהוא מכוון ומסודר כנגד כל מה שבשמים. וארז"ל מכון לשבתך פעלת ה' שבית המקדש של מטה מכוון כנגד בית המקדש של מעלה. ואמרו רז"ל בבית המקדש מיכאל כה"ג בשמים ומקריב נפשותיהן של צדיקים, והבן זה בסוד אדם כי יקריב מכם קרבן לה' מכם ממש. וי"מ היכל הקדש (עטרת) מכוון באמצע (ת"ת) כי הוא נושא את כולם. ועל משנה זו היא קבלת רז"ל ליחד השם מעלה ומטה ובד' רוחות, והוא באמצען, אמנם המקבלים הם ביו"ד עומקים שפיר' בפ"א:
 
 
 
@@ -48896,7 +48896,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:4:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:4:1)
 
 
-**שבע כפולות בג"ד כפר"ת חקקן חצבן שקלן צרפן המירן.**חקקן בחכמה, חצבן בבינה, שקלן בכח חסד, צרפן בכח גבורה, המירן בכח תפארת. ביאור אחר שנחקקו האותיות אלו בחכמה ואחר שחצבן בבינה והפריש חלקי האותיות אלו מעל אלו ואחר ששקלן מי יעלה ומי ירד בעיגול ואחר שצרפן וחברן בהגיון דבור שנאמר בדבר ה' שמים נעשו וברוח פיו כל צבאם. ואומר כי הוא אמר ויהי. והמירן זה שהיה ראש להיות סוף וזה שהיה סוף להיות ראש, וצר בהם כוכבים בעולם וימים בשנה ושערים בנפש. כוכבים פי', מהם מקבלים ז' כוכבי לכת ומהם בא הכח והשמוש בשבעת ימים ומהם מקבלים שבע שערים שבאדם:
+**שבע כפולות בג"ד כפר"ת חקקן חצבן שקלן צרפן המירן.** חקקן בחכמה, חצבן בבינה, שקלן בכח חסד, צרפן בכח גבורה, המירן בכח תפארת. ביאור אחר שנחקקו האותיות אלו בחכמה ואחר שחצבן בבינה והפריש חלקי האותיות אלו מעל אלו ואחר ששקלן מי יעלה ומי ירד בעיגול ואחר שצרפן וחברן בהגיון דבור שנאמר בדבר ה' שמים נעשו וברוח פיו כל צבאם. ואומר כי הוא אמר ויהי. והמירן זה שהיה ראש להיות סוף וזה שהיה סוף להיות ראש, וצר בהם כוכבים בעולם וימים בשנה ושערים בנפש. כוכבים פי', מהם מקבלים ז' כוכבי לכת ומהם בא הכח והשמוש בשבעת ימים ומהם מקבלים שבע שערים שבאדם:
 
 
 ###### Ra'avad on Sefer Yetzirah 4:4:2
@@ -48947,7 +48947,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:5:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:5:1)
 
 
-**כיצד המליך אות ב' בחיים וקשר לו כתר וצר בו שבתי בעולם ויום ראשון בשנה ועין ימין בנפש,**ר"ל שהעלה את הבי"ת להיות ראש בכח כ"ע ושם בו כח החכמה וצר בו כוכב שבתי אשר מתחת לשם אבגית"ץ והוא הוא אשר מסר חכמה לשבתאי אע"פ ששבתי הוא כוכב על חרבן בסוד השמטות יש בו כח החכמה. וטעם להיותו ממונה על חרבן לפי שאינו חפץ בענין מענייני הגוף לפיכך מחריבן ואינו משגיח בהם ולא בקשוטן אלא על השכלים הפשוטים ועל השגת השם ית' ועל השגת השביעיות. וממנו כח המניע לשדים המבטלים איברי האדם כמו הנכפים ובעלי הפליגה הקטן והגדול וחסרי הדעת. וא"ת אם הוא ממונה על החכמה א"כ איך יצאו ממנו חסרי הדעת. ביאור, חסרי הדעת בעניני העולם הזה אמנם נוסף בהם כח נבואיי כמו שארז"ל מיום שחרב בית המקדש ניתנה נבואה לשוטים ולתינוק ולתינוקת ועיין במסכת בבא בתרא. וזהו סוד היותו ממונה על החלאים והמות בית הסוהר והדלות והקלון והחרפה מזה העולם ועל כל עיכוב, ולהיות בו החכמה הוא ממונה על הדינים ועל הבניינים בהצטרפו עם שם הוי"ה המורה על חידוש השמטות, ולהיותו נסתר מורה על כל דבר נסתר כמו הקרקעות והמטמונות. ולהיותו בשביעי אחרית כל הכוכבים מורה על אחרית כל דבר ועל הזקנים, ולהיותו ממונה על החכמות והדעות ממונה על היהודים לפיכך הם בצרה בזה העולם. וממונה על העבדים בארצות הכושים. ולהיותו בשמטה מבטל כל. העסקים ומלאכות. ולהיותו מסולק מן זה העולם מורה על הדאגה ועל טינופי בני אדם במעשיהם ובבגדיהם ובדבורם ויגיד על דבר שחור וירידה ממעלת הכבוד והגדולה ולו הם המוכסים והפקידים. ויורה על ספנים והמיית הים ואבידה. ויורה על חטה ושעורה ועל אבני דומם, ויורה על עצות רעות ועל חשד, ויורה על עומק המחשבות ועל עצלות ועל חשך ועל שוחות וקברות מתים, ויורה על מחנות גדולות ועל מחנות אויבים ועל השלוחים ועל הספינות ועל תנורים וריחים ואשפות ועל הרדופים במלחמה ועל האסירים ועל הגנבים ועל סותרי בתים ועל חכמת הכשפים ולדעת העתידות ועל השפלות וזול בסחורה ועל החרטה ועל שהוא מאמין בפיו ואינו מאמין בלבו ועל חנף והרמאות וחרבן מדבר יערים והרים ופרידה ורעב ועינוי ומבקשי פת לחם ועל מיתת החולים והעבדים והשמועות הרעות והיאוש ועל פסחים ועל עורים וכופרים ועל תוחלת ממושכה ועל תנאים ועל המשכון: 
+**כיצד המליך אות ב' בחיים וקשר לו כתר וצר בו שבתי בעולם ויום ראשון בשנה ועין ימין בנפש,** ר"ל שהעלה את הבי"ת להיות ראש בכח כ"ע ושם בו כח החכמה וצר בו כוכב שבתי אשר מתחת לשם אבגית"ץ והוא הוא אשר מסר חכמה לשבתאי אע"פ ששבתי הוא כוכב על חרבן בסוד השמטות יש בו כח החכמה. וטעם להיותו ממונה על חרבן לפי שאינו חפץ בענין מענייני הגוף לפיכך מחריבן ואינו משגיח בהם ולא בקשוטן אלא על השכלים הפשוטים ועל השגת השם ית' ועל השגת השביעיות. וממנו כח המניע לשדים המבטלים איברי האדם כמו הנכפים ובעלי הפליגה הקטן והגדול וחסרי הדעת. וא"ת אם הוא ממונה על החכמה א"כ איך יצאו ממנו חסרי הדעת. ביאור, חסרי הדעת בעניני העולם הזה אמנם נוסף בהם כח נבואיי כמו שארז"ל מיום שחרב בית המקדש ניתנה נבואה לשוטים ולתינוק ולתינוקת ועיין במסכת בבא בתרא. וזהו סוד היותו ממונה על החלאים והמות בית הסוהר והדלות והקלון והחרפה מזה העולם ועל כל עיכוב, ולהיות בו החכמה הוא ממונה על הדינים ועל הבניינים בהצטרפו עם שם הוי"ה המורה על חידוש השמטות, ולהיותו נסתר מורה על כל דבר נסתר כמו הקרקעות והמטמונות. ולהיותו בשביעי אחרית כל הכוכבים מורה על אחרית כל דבר ועל הזקנים, ולהיותו ממונה על החכמות והדעות ממונה על היהודים לפיכך הם בצרה בזה העולם. וממונה על העבדים בארצות הכושים. ולהיותו בשמטה מבטל כל. העסקים ומלאכות. ולהיותו מסולק מן זה העולם מורה על הדאגה ועל טינופי בני אדם במעשיהם ובבגדיהם ובדבורם ויגיד על דבר שחור וירידה ממעלת הכבוד והגדולה ולו הם המוכסים והפקידים. ויורה על ספנים והמיית הים ואבידה. ויורה על חטה ושעורה ועל אבני דומם, ויורה על עצות רעות ועל חשד, ויורה על עומק המחשבות ועל עצלות ועל חשך ועל שוחות וקברות מתים, ויורה על מחנות גדולות ועל מחנות אויבים ועל השלוחים ועל הספינות ועל תנורים וריחים ואשפות ועל הרדופים במלחמה ועל האסירים ועל הגנבים ועל סותרי בתים ועל חכמת הכשפים ולדעת העתידות ועל השפלות וזול בסחורה ועל החרטה ועל שהוא מאמין בפיו ואינו מאמין בלבו ועל חנף והרמאות וחרבן מדבר יערים והרים ופרידה ורעב ועינוי ומבקשי פת לחם ועל מיתת החולים והעבדים והשמועות הרעות והיאוש ועל פסחים ועל עורים וכופרים ועל תוחלת ממושכה ועל תנאים ועל המשכון: 
  אמנם היותו ממונה על המות הוא בסוד השמיטות. וידוע כי החלאים הוא השתנות המזגים לפיכך בסודו סוד החלאים כי הוא משנה ומחליף בדין בני חלוף כל העניינים הנמצאים ומחסרם לפי שחסרון הממון וחסרון הכבוד ברשותו. ולהיות תנועתו באיחור מורה על כל עיכוב, ולהיותו עליון לז' כוכבים מורה על הדינים. ובהצטרפו בשם ההוי"ה מורה התחדשות ההויות והבניינים, ולאיחור תנועתו מורה על כל דבר כבד בלתי מתנועע כמו הקרקעות וכל דבר שנסתר ועל כל מטמון וחפירות ובורות ושיחין ומערות וקברות. ולהיותו אחרית הז' כוכבים מורה על כל דבר אחרית וסוף כל דבר וזקנה. וידוע כי הבינה הוא ז' ממטה ולמעלה ומקבלת מן החכמה וכ"ע ולפיכך הוא ממונה על החכמה ועל ישראל והבינה יהב חכמתא לחכימין ומנדעא לידעי בינה והוא גלא עמיקתא ומסתרתא ידע מה בחשוכא ונהורא עמיה שרא, והוא מהעדה מלכין ומהקם מלכין. ולהיותו מסתכל בידיעות העליון לא ירגיש בבזיונות ובגנות ובטינופים במעשים ובדבור. ולהיותו מורה על כובד מורה על הבדל ועל כל דבר שחור ועל מרה שחורה ועל אבני דומם וחשך ואפלה ועלטה ועל חותרי בתים ועל גנבים ושפלות וחרטה ועל מי שסר לאחור מדברו ואינו מקיים וחרבן ומדבר ושממה ויערים והרים ופרידה ושמועות רעות וכל זה לפי שאינו משים השגחתו רק לשכלים של מעלה ממנו ולפיכך הוא מורה על עמקי המחשבות והחכמות. זה הכלל כל מלאכה שתשוב לפעמים לאחור כמו הספינות פעם תלך ופעם תעמוד ופעם תשוב לאחור וכן התנורים פעם יחם ופעם ישוב לאחור ויקרר וכיוצא באלו הוא ממונה עליהם. ולפי שהוא ממונה על ההתמדה לפיכך כשיגיע עלייתו לא ירד עולמית שנאמר ונחה עליו רוח ה' רוח חכמה ובינה, והוא סוד משיח ה'. ולהיות הבינה משותפת מכל שכל ואצילות ושש קצוות לפיכך יש בו שני מיני פעולות, בעת שמתדבק בעליונים הנה חרבן למטה ובעת שמתדבק בשש קצוות מתחדש כל טוב שבענינים. לפיכך כל עלייתן של ישראל אינו רק במצות בהמשיך אליהם כח הבינה. ולפיכך נצחונם בלי חרב ובלי חנית ובלי כלי מלחמה כי לא בחרב ולא בחנית יושיע ה' (בינה). ובזמן שמסתלקים מן המצות מיד מסתלק מהם הבינה וירדו עד תכלית הירידה, וזהו סוד אם בחקותי תלכו וסוד כל התוכחות:
 
 
@@ -48959,7 +48959,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:6:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:6:1)
 
 
-**המליך אות ג' וקשר לו כתר וצר בו צדק בעולם יום שני בשנה ועין שמאל בנפש,**ר"ל שהעלה אות ג' להיות ראש בכח כ"ע וחכמה ושם בו כח שלום מכח החסד וסגל בו על החסד ויושר וצדק וענוה ומעשים טובים ושם טוב ובעל דין של חסד ואנשי שם ונאמן וחכמת התורה שנאמר ותורת חסד על לשונה. והסתירות בדין בני חלוף ומקח ומשא ומתן והצלחה בכל עסק וריוח והעושר כי לו הכסף ותקוה טובה של חסד והחדוה והנישואין, ומורה על הריון בכח סוד הגלגול והבנים המצליחים כי הם הנפשות המושלחים. ולו השלום והשלוה והבטחון מכל פחד ועוזר בחסדו ואוהב הנאמנים וישובים טובים ובתים נאים כי הוא תחלת הבריאה והיכלי מלכות ועבודת מלך מלכי המלכים הקב"ה (ר"ל בינה), ומציאות חן וחסד ומליץ ביושר ונוטה לצד חסד ופותח בזכות וברכת הארץ (עטרת) ורוב תבואה ושלום העיר וחברת האוהבים ורפואת החולים כי הוא רופא חולים ושלום האסירים והחבושים בדין בני חלוף וצאתם מבית הסוהר על ידי חסד ומליצים טובים ועל ידי מלכי אמת ושופטי צדק. בדולח אליו נמצאים כי הוא כמראה אבן ספיר, והשגת כל חפץ. ולו מן האנשים הנכבדים ונשואי הפנים והחזנים בבתי כנסיות ומושב החסידים ותפלות ותחנונים ובתי המתבודדים לעבודת השם, ויורה על היוקר בסחורות גם בחטה ויורה על יועצי המלכות והשותפין:
+**המליך אות ג' וקשר לו כתר וצר בו צדק בעולם יום שני בשנה ועין שמאל בנפש,** ר"ל שהעלה אות ג' להיות ראש בכח כ"ע וחכמה ושם בו כח שלום מכח החסד וסגל בו על החסד ויושר וצדק וענוה ומעשים טובים ושם טוב ובעל דין של חסד ואנשי שם ונאמן וחכמת התורה שנאמר ותורת חסד על לשונה. והסתירות בדין בני חלוף ומקח ומשא ומתן והצלחה בכל עסק וריוח והעושר כי לו הכסף ותקוה טובה של חסד והחדוה והנישואין, ומורה על הריון בכח סוד הגלגול והבנים המצליחים כי הם הנפשות המושלחים. ולו השלום והשלוה והבטחון מכל פחד ועוזר בחסדו ואוהב הנאמנים וישובים טובים ובתים נאים כי הוא תחלת הבריאה והיכלי מלכות ועבודת מלך מלכי המלכים הקב"ה (ר"ל בינה), ומציאות חן וחסד ומליץ ביושר ונוטה לצד חסד ופותח בזכות וברכת הארץ (עטרת) ורוב תבואה ושלום העיר וחברת האוהבים ורפואת החולים כי הוא רופא חולים ושלום האסירים והחבושים בדין בני חלוף וצאתם מבית הסוהר על ידי חסד ומליצים טובים ועל ידי מלכי אמת ושופטי צדק. בדולח אליו נמצאים כי הוא כמראה אבן ספיר, והשגת כל חפץ. ולו מן האנשים הנכבדים ונשואי הפנים והחזנים בבתי כנסיות ומושב החסידים ותפלות ותחנונים ובתי המתבודדים לעבודת השם, ויורה על היוקר בסחורות גם בחטה ויורה על יועצי המלכות והשותפין:
 
 
 
@@ -48970,7 +48970,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:7:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:7:1)
 
 
-**המליך אות ד' וקשר לו כתר וצר בו מאדים בעולם ויום ג' בשנה ואזן ימין בנפש.**והוא מורה על אמיץ לב וקשה ערף ואכזריות ועל החמה והכעס והרציחות והמלחמות כי כן משפטי הגבורה ועל שרי החיל ועל שופכי דמים דם חיה ודם אדם וכל מלאכה אשר יבא באש מיוחס לו כי לו האש הגדולה. ולו הזהב והפנינים האדומים וכל דבר אדום. ועל ביטול החפצים ועיכוב בהשתתפו עם בינה. ולו כל מיני פחד ולו השכרות ובית הבישול. ולו הבשר והדם והתבלין והיין אדום ומעורר מצד הדין על הביאה ותשמיש ודם בתולים ואליו איסור נדה שיחזר מתוך חומו אחרי הזיוג, ולו הקנאה והשנאה, ולו הדם אשר הוא הנפש וחיותו של אדם ולו החום הטבעי. ומורה על לסטים מצד החיצונים ועל הרוגי חרב והפצעים. ולו המרקחות החמות ורפואות ורופא של נגעים ובעלי הכוויות, ולו המטונפות כדם לידה. ודם ברית מילה, ולו מן החלאים הקדחות ולו העבדים הבורחים כי לא יוכלו לסבול את כעסו, ולו כל מיני עונש, ולו המלקיות וכרת ולו בריות משונות המפחידות ולו הבצורת מפני יובשו ולו החום, ולו הכופרים בדת מצד התמורות ולו כעס המלכים ואליו לנקום משבועות שוא ולנקום על עדי שקר ותקוה מכזבת. ואליו יתיחסו בעלי השגעון מכח אבוד הדעת, ולו הנפילה ממקום גבוה ולו אש וגפרית ומשרפות מים ומקום שחיטות הצאן לפיכך שחיטתן בצפון. ומלחמה ותנור ומרחץ ועקרב וחיות רעות ומשמרה שניה כלבים צועקים והזאבים ובגדים אדומים, ולו משקים החדים:
+**המליך אות ד' וקשר לו כתר וצר בו מאדים בעולם ויום ג' בשנה ואזן ימין בנפש.** והוא מורה על אמיץ לב וקשה ערף ואכזריות ועל החמה והכעס והרציחות והמלחמות כי כן משפטי הגבורה ועל שרי החיל ועל שופכי דמים דם חיה ודם אדם וכל מלאכה אשר יבא באש מיוחס לו כי לו האש הגדולה. ולו הזהב והפנינים האדומים וכל דבר אדום. ועל ביטול החפצים ועיכוב בהשתתפו עם בינה. ולו כל מיני פחד ולו השכרות ובית הבישול. ולו הבשר והדם והתבלין והיין אדום ומעורר מצד הדין על הביאה ותשמיש ודם בתולים ואליו איסור נדה שיחזר מתוך חומו אחרי הזיוג, ולו הקנאה והשנאה, ולו הדם אשר הוא הנפש וחיותו של אדם ולו החום הטבעי. ומורה על לסטים מצד החיצונים ועל הרוגי חרב והפצעים. ולו המרקחות החמות ורפואות ורופא של נגעים ובעלי הכוויות, ולו המטונפות כדם לידה. ודם ברית מילה, ולו מן החלאים הקדחות ולו העבדים הבורחים כי לא יוכלו לסבול את כעסו, ולו כל מיני עונש, ולו המלקיות וכרת ולו בריות משונות המפחידות ולו הבצורת מפני יובשו ולו החום, ולו הכופרים בדת מצד התמורות ולו כעס המלכים ואליו לנקום משבועות שוא ולנקום על עדי שקר ותקוה מכזבת. ואליו יתיחסו בעלי השגעון מכח אבוד הדעת, ולו הנפילה ממקום גבוה ולו אש וגפרית ומשרפות מים ומקום שחיטות הצאן לפיכך שחיטתן בצפון. ומלחמה ותנור ומרחץ ועקרב וחיות רעות ומשמרה שניה כלבים צועקים והזאבים ובגדים אדומים, ולו משקים החדים:
 
 
 
@@ -48981,7 +48981,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:8:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:8:1)
 
 
-**המליך אות כ' וקשר לו כתר וצר בו חמה בעולם יום רביעי בשבת בשנה ואזן שמאל בנפש.**ולו החן (תפארת) הכבוד (עטרת) והמלוכה ויחוד השם מבואר בנכתב ובנקרא ומורה על אורות הנעלמות, ועבודת המלכים כי הוא משרת לבינה. ועל חברת בעלי חסד וחסידים, וזה מבואר. ועל חכמת הטבע מבואר מאד כי הוא קבוץ אמ"ש ועל עושר מצד ימין כסף ומשמאלו זהב והצלחה וכל אשר הוא עושה ה' מצליח בידו, ולו הכח מצד הגבורה ורוב עוזרים מצד היחוד ואליו יגיע כל מסחר כסף וזהב ומכל אשר תצמח האדמה, ובו כל אבן יקרה וי"ב אבנים של חושן המשפט ואבני האפוד. ומצד שהוא מקבל מגבורה יגיד על היזק ויגיעה בעסקים ואיבה מן השרים. ולפי שהוא משלים בין האש והמים לפיכך מגיד על שלום מפחד ושלוה ובריאות. וליסע ביבשה טובה מאד אמנם ליסע בים ובכל מיני מים רעה כי כל חיות הארץ (ת"ת) אין להם קיום במים לבדם. והוא מכניע האויבים בכח הגבורה וידו בערף אויביו ומבקשי רעתו. ויעיד על שילוח עבדים לחפשי בסוד השמיטה ועל יציאת האסיר מבית הסוהר בדין בני חלוף וכן היושבים במצור יסיר מעליהם אויב כי שמש ומגן ה' צבאות עליהם, וישיב רצון בני אדם, וימציא חן בעיני אלהים ואדם. ויעיד על הגאוה והנדיבות, ובו יתרפאו החולים כי הוא ממוצע בין חם ולח וקר ויבש:
+**המליך אות כ' וקשר לו כתר וצר בו חמה בעולם יום רביעי בשבת בשנה ואזן שמאל בנפש.** ולו החן (תפארת) הכבוד (עטרת) והמלוכה ויחוד השם מבואר בנכתב ובנקרא ומורה על אורות הנעלמות, ועבודת המלכים כי הוא משרת לבינה. ועל חברת בעלי חסד וחסידים, וזה מבואר. ועל חכמת הטבע מבואר מאד כי הוא קבוץ אמ"ש ועל עושר מצד ימין כסף ומשמאלו זהב והצלחה וכל אשר הוא עושה ה' מצליח בידו, ולו הכח מצד הגבורה ורוב עוזרים מצד היחוד ואליו יגיע כל מסחר כסף וזהב ומכל אשר תצמח האדמה, ובו כל אבן יקרה וי"ב אבנים של חושן המשפט ואבני האפוד. ומצד שהוא מקבל מגבורה יגיד על היזק ויגיעה בעסקים ואיבה מן השרים. ולפי שהוא משלים בין האש והמים לפיכך מגיד על שלום מפחד ושלוה ובריאות. וליסע ביבשה טובה מאד אמנם ליסע בים ובכל מיני מים רעה כי כל חיות הארץ (ת"ת) אין להם קיום במים לבדם. והוא מכניע האויבים בכח הגבורה וידו בערף אויביו ומבקשי רעתו. ויעיד על שילוח עבדים לחפשי בסוד השמיטה ועל יציאת האסיר מבית הסוהר בדין בני חלוף וכן היושבים במצור יסיר מעליהם אויב כי שמש ומגן ה' צבאות עליהם, וישיב רצון בני אדם, וימציא חן בעיני אלהים ואדם. ויעיד על הגאוה והנדיבות, ובו יתרפאו החולים כי הוא ממוצע בין חם ולח וקר ויבש:
 
 
 
@@ -48992,7 +48992,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:9:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:9:1)
 
 
-**המליך אות פ' וקשר לו כתר וצר בו נוגה בעולם.**מכח חק"ב טנ"ע
+**המליך אות פ' וקשר לו כתר וצר בו נוגה בעולם.** מכח חק"ב טנ"ע
 
 
 ###### Ra'avad on Sefer Yetzirah 4:9:2
@@ -49000,7 +49000,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:9:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:9:2)
 
 
-**ויום חמישי בשבת בשנה ונחיר ימין בנפש.**ושם בכחו הזרע והזיווג וחן של נשים וחן של יופי והשגת חפציו בנשים שנא' וימינו תחבקני וכתיב נעימות בימינך נצח. ושלום מפחד מכח התפארת הבא אליו. ויש לו עוזרים מצד החסד, ואוהבים מצד התפארת ומבקשים טובתו. ויש לו חשק בנשים (עטרת) והתשמיש וחשק בכלי השיר והשמחה והאירוסין וכלי התכשיטין והגנים ופרדסים וכל מיני הנאה. ומורה על הנאות הבאות מצד החסד אל העטרה ושלום האויבים כי הוא המנצח ומתוך שהוא מקבל מצד הגבורה מראהו כזהב המעורב בכסף לבן, ויעיד על הצורפים ועל משי ורקמה ומיני ציורים, וכל תענוג ושלוה. ולו השמיעה ובשורה טובה מצד הטוב וגמילות חסדים ורחמנות ונדבה ועזרה ובתים יפים ושכיות החמדה, ולו כח ההריון כי בו רוח חיים וחם ולח ונוטה ללחות, ולו הבחורים וילדות בנים ובנות. ולו צבע צהוב נוטה מעט לאודם לפי שצינור הגבורה מתערב בו כל מיני פתוך, ומעשה נחמד יוחס לו. ולו קבוץ נשים לטוב. ופעמים מצד הדין לרע, וממנו מגדלות מרקחים והרי בשמים וריח טוב וכל תכשיטי הנשים וסחורה, ולפעמים מריבה מצד האש:
+**ויום חמישי בשבת בשנה ונחיר ימין בנפש.** ושם בכחו הזרע והזיווג וחן של נשים וחן של יופי והשגת חפציו בנשים שנא' וימינו תחבקני וכתיב נעימות בימינך נצח. ושלום מפחד מכח התפארת הבא אליו. ויש לו עוזרים מצד החסד, ואוהבים מצד התפארת ומבקשים טובתו. ויש לו חשק בנשים (עטרת) והתשמיש וחשק בכלי השיר והשמחה והאירוסין וכלי התכשיטין והגנים ופרדסים וכל מיני הנאה. ומורה על הנאות הבאות מצד החסד אל העטרה ושלום האויבים כי הוא המנצח ומתוך שהוא מקבל מצד הגבורה מראהו כזהב המעורב בכסף לבן, ויעיד על הצורפים ועל משי ורקמה ומיני ציורים, וכל תענוג ושלוה. ולו השמיעה ובשורה טובה מצד הטוב וגמילות חסדים ורחמנות ונדבה ועזרה ובתים יפים ושכיות החמדה, ולו כח ההריון כי בו רוח חיים וחם ולח ונוטה ללחות, ולו הבחורים וילדות בנים ובנות. ולו צבע צהוב נוטה מעט לאודם לפי שצינור הגבורה מתערב בו כל מיני פתוך, ומעשה נחמד יוחס לו. ולו קבוץ נשים לטוב. ופעמים מצד הדין לרע, וממנו מגדלות מרקחים והרי בשמים וריח טוב וכל תכשיטי הנשים וסחורה, ולפעמים מריבה מצד האש:
 
 
 
@@ -49011,7 +49011,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:10:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:10:1)
 
 
-**המליך אות ר' (בחכמה) וקשר לו כתר וצר בו כוכב בעולם**מכח יג"ל פז"ק
+**המליך אות ר' (בחכמה) וקשר לו כתר וצר בו כוכב בעולם** מכח יג"ל פז"ק
 
 
 ###### Ra'avad on Sefer Yetzirah 4:10:2
@@ -49019,7 +49019,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:10:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:10:2)
 
 
-**ויום ששי בשנה ונחיר שמאל בנפש,**ולו הספרים והחכמה והכתיבה מתורה שבכתב (ת"ת) והשכל והדבור והעצה והסברה, ולפי שיש לו צינור מצד הגבורה יש לו כח מריבות והוא משתתף. ולו כל מיני אומניות כי הוא ההוד. ולכן יתחבר עם כל אדם. ולו מלאכת הציור והרקמה והכתיבה. והוא מחבר האויבים אם לשלום מצד התפארת, אם למלחמה מצד האש. ופעמים יגיע לו שיבוש לרוב חומו וכעסו, ולו הערמה כי הוא מלומד מלחמה מצד הגבורה ויש לו מתק שפתים מצד הת"ת ויש לו מיני שחוק וניגון מכח החום הטבעי של הגבורה ויש בו רבוי דברים מכח האש והתפארת. ויש בו המון בני אדם מצד י"ב שבטי ישראל הבאים אליו מכח התפארת ומחלוקת מכח האש בחכמתו, ולפי שהוא נלחם עם אויבי השי"ת צריך להיות לו כח כדי לשבש דעתם בדברים ובכל ענין והוא עובד למלך התפארת כי הוא כותב גזירתם והוא מורה על תנאי כפול. ולו התחנונים והתפלות כי ממנו ישתלשלו. והוא כמו שליח ציבור ומתפלל בעד לישראל ובני המלכות, ואליו יבאו שמועות שקר מצד התמורות. אמנם גם נצח ישראל לא ישקר ולא ינחם וכו':
+**ויום ששי בשנה ונחיר שמאל בנפש,** ולו הספרים והחכמה והכתיבה מתורה שבכתב (ת"ת) והשכל והדבור והעצה והסברה, ולפי שיש לו צינור מצד הגבורה יש לו כח מריבות והוא משתתף. ולו כל מיני אומניות כי הוא ההוד. ולכן יתחבר עם כל אדם. ולו מלאכת הציור והרקמה והכתיבה. והוא מחבר האויבים אם לשלום מצד התפארת, אם למלחמה מצד האש. ופעמים יגיע לו שיבוש לרוב חומו וכעסו, ולו הערמה כי הוא מלומד מלחמה מצד הגבורה ויש לו מתק שפתים מצד הת"ת ויש לו מיני שחוק וניגון מכח החום הטבעי של הגבורה ויש בו רבוי דברים מכח האש והתפארת. ויש בו המון בני אדם מצד י"ב שבטי ישראל הבאים אליו מכח התפארת ומחלוקת מכח האש בחכמתו, ולפי שהוא נלחם עם אויבי השי"ת צריך להיות לו כח כדי לשבש דעתם בדברים ובכל ענין והוא עובד למלך התפארת כי הוא כותב גזירתם והוא מורה על תנאי כפול. ולו התחנונים והתפלות כי ממנו ישתלשלו. והוא כמו שליח ציבור ומתפלל בעד לישראל ובני המלכות, ואליו יבאו שמועות שקר מצד התמורות. אמנם גם נצח ישראל לא ישקר ולא ינחם וכו':
 
 
 
@@ -49030,7 +49030,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:11:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:11:1)
 
 
-**המליך אות ת'**(בממשלה)
+**המליך אות ת'** (בממשלה)
 
 
 ###### Ra'avad on Sefer Yetzirah 4:11:2
@@ -49038,7 +49038,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:11:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:11:2)
 
 
-**וקשר לו כתר וצר בו לבנה בעולם**מכח שק"ו צי"ת עם יסודי עולם
+**וקשר לו כתר וצר בו לבנה בעולם** מכח שק"ו צי"ת עם יסודי עולם
 
 
 ###### Ra'avad on Sefer Yetzirah 4:11:3
@@ -49046,7 +49046,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:11:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:11:3)
 
 
-**ויום שבת בשנה ופה בנפש.**ושם בו כח ההילוך והנסיעה והחברה והליכה בים החכמה (עטרת) וקיבוץ עם כי שם יתקבצו כל המראות העליונות, ולהיות צורות העטרה כנועים לצורות עליונות בסוד וכבשה לפיכך יורה על הכניעה ובקשת רצון העליונים. ולהיותה מתפשטת תורה על הנדוד ומיעוט מנוחה. ולהיותה מתקרבת ופעם מתרחקת תורה פעמים על הגאולה ופעמים על הגלות אמנם תשיג חפציה. ולה הבשורות והכתבים מתפארת ולה שלוחים ומליצי יושר (יסוד). ולהיותה פעמים בכבוי אורה תורה על חלאים מסוכנים ובכיה. ותורהלפעמי' על תכריכי המת בסוד המלבוש בדין השלח. ופעמים על בריאות לפי התחברותו לחיים (ימין) או למות (שמאל). ולה הגשם מן חסדו אשר בשמים. והשלג והברד והנחלים והימים ושקתות המים ולה גם הגנים והפרדסים כי הוא ג"ע ממש. ולה השררה כי היא מלכות. ולה עבודת המלך, ולה המלחמה (עטרת) ושלום (יסוד) ולה עוברי המים (חסד) ולה הקור והסחורות כי לה יובילו ע' מלכים שי ומנחה לה'. ולה הקור מחסד והסחורות מתפארת ולה המריבה מאש והשמחה (עטרת) והכבוד (ת"ת).
+**ויום שבת בשנה ופה בנפש.** ושם בו כח ההילוך והנסיעה והחברה והליכה בים החכמה (עטרת) וקיבוץ עם כי שם יתקבצו כל המראות העליונות, ולהיות צורות העטרה כנועים לצורות עליונות בסוד וכבשה לפיכך יורה על הכניעה ובקשת רצון העליונים. ולהיותה מתפשטת תורה על הנדוד ומיעוט מנוחה. ולהיותה מתקרבת ופעם מתרחקת תורה פעמים על הגאולה ופעמים על הגלות אמנם תשיג חפציה. ולה הבשורות והכתבים מתפארת ולה שלוחים ומליצי יושר (יסוד). ולהיותה פעמים בכבוי אורה תורה על חלאים מסוכנים ובכיה. ותורהלפעמי' על תכריכי המת בסוד המלבוש בדין השלח. ופעמים על בריאות לפי התחברותו לחיים (ימין) או למות (שמאל). ולה הגשם מן חסדו אשר בשמים. והשלג והברד והנחלים והימים ושקתות המים ולה גם הגנים והפרדסים כי הוא ג"ע ממש. ולה השררה כי היא מלכות. ולה עבודת המלך, ולה המלחמה (עטרת) ושלום (יסוד) ולה עוברי המים (חסד) ולה הקור והסחורות כי לה יובילו ע' מלכים שי ומנחה לה'. ולה הקור מחסד והסחורות מתפארת ולה המריבה מאש והשמחה (עטרת) והכבוד (ת"ת).
 
 
 ###### Ra'avad on Sefer Yetzirah 4:11:4
@@ -49129,7 +49129,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:12:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:12:1)
 
 
-**שתי אבנים בונות שני בתים שלש בונות ששה בתים, ד' אבנים בונות כ"ד, חמש בונות מאה ועשרים בתים, שש אבנים שבע מאות ועשרים, שבע אבנים בונות חמשת אלפים וארבעים בתים.**פירוש אבנים אותיות, וכן נאמר בתוך אבני אש התהלכת שפירוש מלאכים. וכתיב משם רועה אבן ישראל, ונקראו האותיות אבן כי בערך שהאבן נחצב מסלע כן האותיות נחקקו ונחצבו משם ה' סלעי וצורי. ולפי שהבתים והעיירות נבנים מאבנים לפיכך נקרא בנין אבנים בתים. ובלי ספק שיש לו כתלים ותקרה ומעזיבה שביארנו לעיל. ולפי שכל הבריות הם כעין בתים כי האדם כתליו הצלעות ופנימיותו חלל גופו כעין בית. וכן הראש חלל שבראשו כעין בית וכן בכל חי וכן בכל דומם אע"פ שנראה לך שהוא אטום אינו כן אלא בתים יש לו, וכן בכל צומח וכן העולם בכללו וכן בכוכבים וכן באותיות וכן בי"ס, ולפי שלא יולד תולדה אלא מזכר ונקבה ולכן לא יתכן להיות מאבן אחד בנין כלל. והא לך סדר כפילתן הנה סדרתי לך מאותיות בג"ד כפר"ת סב"ז *[עיין לעיל שולי דף מ"ג. ותבין] צירופים ובכלם אחת עולה בתחלה הרי ז' פעמים סב"ז צירופים יעלה מספר כולם ארבעים וחמשה אלפים. כיצד כאשר המלכת ב' בראש יעלו סב"ז. ועם סדר גד"כ פרת"ב ג' בראש סב"ז. ועם סדר, דכפ"ר תב"ג סב"ז, ועם סדר כפר"ת בג"ד, סב"ז, ועס סדר פר"ת בגד"כ, סב"ז. ועם סדר תבג"ד כפ"ר, סב"ז. הרי ס"ד ס"ה *[עי' לעיל דף מ"ג ע"א ותבין]. כי במלוך ב' יעלו סב"ז, ובמלוך ג' יעלו סב"ז, ובמלוך ד' יעלו סב"ז, ובמלוך כ' יעלו סב"ז, ובמלוך פ' יעלו סב"ז, ובמלוך ר' יעלו סב"ז, ובמלוך ת' יעלו סב"ז. הרי שיתא אלפי הוי עלמא וחד חריב. וזה שער לשמטות ויובלות וסוד ז' ימים של שבוע, ושבעה שבועות שהם מ"ט יום שבין פסח לעצרת, וז' חדשים ממועד פסח למועד סכות. וסוד נ' שבועות שבשנה ונ"ג פרשיות שבתורה והם על סוד שמטות ויובלים:
+**שתי אבנים בונות שני בתים שלש בונות ששה בתים, ד' אבנים בונות כ"ד, חמש בונות מאה ועשרים בתים, שש אבנים שבע מאות ועשרים, שבע אבנים בונות חמשת אלפים וארבעים בתים.** פירוש אבנים אותיות, וכן נאמר בתוך אבני אש התהלכת שפירוש מלאכים. וכתיב משם רועה אבן ישראל, ונקראו האותיות אבן כי בערך שהאבן נחצב מסלע כן האותיות נחקקו ונחצבו משם ה' סלעי וצורי. ולפי שהבתים והעיירות נבנים מאבנים לפיכך נקרא בנין אבנים בתים. ובלי ספק שיש לו כתלים ותקרה ומעזיבה שביארנו לעיל. ולפי שכל הבריות הם כעין בתים כי האדם כתליו הצלעות ופנימיותו חלל גופו כעין בית. וכן הראש חלל שבראשו כעין בית וכן בכל חי וכן בכל דומם אע"פ שנראה לך שהוא אטום אינו כן אלא בתים יש לו, וכן בכל צומח וכן העולם בכללו וכן בכוכבים וכן באותיות וכן בי"ס, ולפי שלא יולד תולדה אלא מזכר ונקבה ולכן לא יתכן להיות מאבן אחד בנין כלל. והא לך סדר כפילתן הנה סדרתי לך מאותיות בג"ד כפר"ת סב"ז *[עיין לעיל שולי דף מ"ג. ותבין] צירופים ובכלם אחת עולה בתחלה הרי ז' פעמים סב"ז צירופים יעלה מספר כולם ארבעים וחמשה אלפים. כיצד כאשר המלכת ב' בראש יעלו סב"ז. ועם סדר גד"כ פרת"ב ג' בראש סב"ז. ועם סדר, דכפ"ר תב"ג סב"ז, ועם סדר כפר"ת בג"ד, סב"ז, ועס סדר פר"ת בגד"כ, סב"ז. ועם סדר תבג"ד כפ"ר, סב"ז. הרי ס"ד ס"ה *[עי' לעיל דף מ"ג ע"א ותבין]. כי במלוך ב' יעלו סב"ז, ובמלוך ג' יעלו סב"ז, ובמלוך ד' יעלו סב"ז, ובמלוך כ' יעלו סב"ז, ובמלוך פ' יעלו סב"ז, ובמלוך ר' יעלו סב"ז, ובמלוך ת' יעלו סב"ז. הרי שיתא אלפי הוי עלמא וחד חריב. וזה שער לשמטות ויובלות וסוד ז' ימים של שבוע, ושבעה שבועות שהם מ"ט יום שבין פסח לעצרת, וז' חדשים ממועד פסח למועד סכות. וסוד נ' שבועות שבשנה ונ"ג פרשיות שבתורה והם על סוד שמטות ויובלים:
 
 
 ###### Ra'avad on Sefer Yetzirah 4:12:2
@@ -49137,7 +49137,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:12:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/4:12:2)
 
 
-**ואלו הן שבעת ימים ז' ימי בראשית,**בא להודיעך כשם שיש ז' ימים למטה כן יש ימים ושבועות וחדשים ושנים ושמטות ויובלים כלפי מעלה. וזהו סוד העבור של חדשים וסוד שבת לה' אלהיך והוא יום ה' הגדול והנורא. ועיין בפרשת בראשית ושם ביארתי סוד זה:
+**ואלו הן שבעת ימים ז' ימי בראשית,** בא להודיעך כשם שיש ז' ימים למטה כן יש ימים ושבועות וחדשים ושנים ושמטות ויובלים כלפי מעלה. וזהו סוד העבור של חדשים וסוד שבת לה' אלהיך והוא יום ה' הגדול והנורא. ועיין בפרשת בראשית ושם ביארתי סוד זה:
 
 
 
@@ -49175,7 +49175,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:1:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:1:4)
 
 
-**שנים עשר פשוטות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק מדתן י"ב גבולי אלכסון, גבול מזרחית צפונית, גבול מזרחית דרומית, גבול מזרחית רומית, גבול מזרחית תחתית וכו' גבול מערבית תחתית, גבול צפונית רומית, גבול צפונית תחתית, גבול דרומית רומית, גבול דרומית תחתית,**אבל אין למנות בצפון או בדרום צפונית מזרחית צפונית מערבית או דרומית מזרחית דרומית מערבית כי כבר מנית אותם בכלל מזרח ומערב. ופירוש אלו שנים עשר גבולי אלכסונות הנה פירשתי לך בספר היכלות וע"ש ותמצאם מסודרים:
+**שנים עשר פשוטות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק מדתן י"ב גבולי אלכסון, גבול מזרחית צפונית, גבול מזרחית דרומית, גבול מזרחית רומית, גבול מזרחית תחתית וכו' גבול מערבית תחתית, גבול צפונית רומית, גבול צפונית תחתית, גבול דרומית רומית, גבול דרומית תחתית,** אבל אין למנות בצפון או בדרום צפונית מזרחית צפונית מערבית או דרומית מזרחית דרומית מערבית כי כבר מנית אותם בכלל מזרח ומערב. ופירוש אלו שנים עשר גבולי אלכסונות הנה פירשתי לך בספר היכלות וע"ש ותמצאם מסודרים:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:1:5
@@ -49183,7 +49183,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:1:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:1:5)
 
 
-**ומרחיבים אלו י"ב גבולי אלכסונות והולכין עדי עד.**פירוש מתחלת הבנין עד סופו:
+**ומרחיבים אלו י"ב גבולי אלכסונות והולכין עדי עד.** פירוש מתחלת הבנין עד סופו:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:1:6
@@ -49191,7 +49191,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:1:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:1:6)
 
 
-**והן הן זרועות עולם**שנאמר מעונה אלהי קדם וגו' מלמד שהשמים וכל צבאם תלויים בזרוע ימינו. שהוא החסד, וי"ב הויו"ת וששה גבולי אלכסנותיו מקיפין לתפארת מצד ימין. מלמד שהארץ וכל צבאיה תלוין בזרוע שמאלו של הקב"ה והוא הגבורה, וי"ב הוויותי"ו וששה גבולי אלכסונות המקיפין לעטרת מצד שמאל. וכל פמליא של מעלה ושל מטה עוברים בי"ב אלו גבולי אלכסונות כי האותיות מרובעות והנקודות עגולות. ולפיכך יתגלגלו הנקודות באותיות והם חיותם כמו הנשמה חיות לגוף:
+**והן הן זרועות עולם** שנאמר מעונה אלהי קדם וגו' מלמד שהשמים וכל צבאם תלויים בזרוע ימינו. שהוא החסד, וי"ב הויו"ת וששה גבולי אלכסנותיו מקיפין לתפארת מצד ימין. מלמד שהארץ וכל צבאיה תלוין בזרוע שמאלו של הקב"ה והוא הגבורה, וי"ב הוויותי"ו וששה גבולי אלכסונות המקיפין לעטרת מצד שמאל. וכל פמליא של מעלה ושל מטה עוברים בי"ב אלו גבולי אלכסונות כי האותיות מרובעות והנקודות עגולות. ולפיכך יתגלגלו הנקודות באותיות והם חיותם כמו הנשמה חיות לגוף:
 
 
 
@@ -49202,7 +49202,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:1)
 
 
-**י"ב פשוטות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק חקקן חצבן צרפן שקלן המירן.**כבר פירשנו אלו ה' מלות לעיל:
+**י"ב פשוטות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק חקקן חצבן צרפן שקלן המירן.** כבר פירשנו אלו ה' מלות לעיל:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:2
@@ -49210,7 +49210,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:2)
 
 
-**וצר בהם י"ב מזלות בעולם טש"ת סא"ב מע"ק גד"ד. י"ב חדשים בשנה נא"ס תא"א תח"כ טש"א. וי"ב מנהיגים בנפש. אלו הן שתי ידים שתי רגלים שתי כליות טחול כבד מרה המסס קיבה וקרקבן.**הנה בשתי ידים ובשתי רגלים כלולים י"ב הויו"ת ול"ב נתיבות בכל אחד מהם. ובשתי כליות יש בכל אחד י"ב צינורות טבעם משרש אחד מריקים מהם השפע אל אות ברית קדש. והוא ח"י עולמות על ידי י"ב הויו"ת אלו:
+**וצר בהם י"ב מזלות בעולם טש"ת סא"ב מע"ק גד"ד. י"ב חדשים בשנה נא"ס תא"א תח"כ טש"א. וי"ב מנהיגים בנפש. אלו הן שתי ידים שתי רגלים שתי כליות טחול כבד מרה המסס קיבה וקרקבן.** הנה בשתי ידים ובשתי רגלים כלולים י"ב הויו"ת ול"ב נתיבות בכל אחד מהם. ובשתי כליות יש בכל אחד י"ב צינורות טבעם משרש אחד מריקים מהם השפע אל אות ברית קדש. והוא ח"י עולמות על ידי י"ב הויו"ת אלו:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:3
@@ -49218,7 +49218,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:3)
 
 
-**המליך אות ה' וקשר לו כתר וצר בו טלה בעולם וניסן בשנה ויד ימין בנפש.**פירוש המליך וקשר לו כתר בראשו כבר פירשתי לעיל ולפיכך אינני צריך לחזור ולפרשו. אמנם מכח הה' נובע מבוע להמציא כח הוי"ה של טלה (וטלה) שהם הויו"ת מקובצות על פי צורת טלה, וכן בכל י"ב מזלות וכל אשר בארץ הן כולן מן ההויו"ת מצויירות כפי קבוצת דמותם, ונקראים אלו שלמטה בשם עליון בכח ה':
+**המליך אות ה' וקשר לו כתר וצר בו טלה בעולם וניסן בשנה ויד ימין בנפש.** פירוש המליך וקשר לו כתר בראשו כבר פירשתי לעיל ולפיכך אינני צריך לחזור ולפרשו. אמנם מכח הה' נובע מבוע להמציא כח הוי"ה של טלה (וטלה) שהם הויו"ת מקובצות על פי צורת טלה, וכן בכל י"ב מזלות וכל אשר בארץ הן כולן מן ההויו"ת מצויירות כפי קבוצת דמותם, ונקראים אלו שלמטה בשם עליון בכח ה':
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:4
@@ -49226,7 +49226,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:4)
 
 
-**וניסן בשנה.**כי כל זמן קבלת הירח העליון מאותה ההוי"ה יקראו הימים ההם ניסן שנאמר בחדש הראשון (לצאת בני ישראל מארץ מצרים), הוא חדש ניסן:
+**וניסן בשנה.** כי כל זמן קבלת הירח העליון מאותה ההוי"ה יקראו הימים ההם ניסן שנאמר בחדש הראשון (לצאת בני ישראל מארץ מצרים), הוא חדש ניסן:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:5
@@ -49234,7 +49234,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:5)
 
 
-**המליך אות ו' וקשר לו כתר וצר בו שור בעולם ואייר בשנה ויד שמאל בנפש.**הנה השור ר"ל פני שור בכח ו' של ה"ו ז"ח ט"י ל"נ ס"ע צ"ק ובו יד שמאל כי פני השור מהשמאל לארבעתן, ובשנה חדש אייר:
+**המליך אות ו' וקשר לו כתר וצר בו שור בעולם ואייר בשנה ויד שמאל בנפש.** הנה השור ר"ל פני שור בכח ו' של ה"ו ז"ח ט"י ל"נ ס"ע צ"ק ובו יד שמאל כי פני השור מהשמאל לארבעתן, ובשנה חדש אייר:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:6
@@ -49242,7 +49242,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:6)
 
 
-**המליך אות ז' וקשר לו כתר וצר בו תאומים בעולם וסיון בשנה ורגל ימין בנפש.**ותאומים כעין דו פרצופין זכר ונקבה מחוברין וסוד תאומי צביה מכח אות ז' ולו רגל ימין והחכמה ולפיכך נתנה בחדש ההוא ובהוי"ה ההיא התורה לישראל שנאמר בחדש השלישי וגו' ולא בצורות זולת תאומים כי השכל והחכמה והבינה והדעת נתן לבן אדם לבד:
+**המליך אות ז' וקשר לו כתר וצר בו תאומים בעולם וסיון בשנה ורגל ימין בנפש.** ותאומים כעין דו פרצופין זכר ונקבה מחוברין וסוד תאומי צביה מכח אות ז' ולו רגל ימין והחכמה ולפיכך נתנה בחדש ההוא ובהוי"ה ההיא התורה לישראל שנאמר בחדש השלישי וגו' ולא בצורות זולת תאומים כי השכל והחכמה והבינה והדעת נתן לבן אדם לבד:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:7
@@ -49250,7 +49250,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:7)
 
 
-**המליך אות ח' וקשר לו כתר וצר בו סרטן בעולם ותמוז בשנה ורגל שמאל בנפש.**כל אלו נאצל מאות ח' כי חיות הנה. שבריה זו גדילה במים, ויש מים טובים ורעים, של שמחה דמעתה מאירה את העינים. ושל בכיה דמעתה מכהה את העינים והסוד נשים מבכות את התמוז, ולו רגל שמאל בנפש ההולך באחרונה:
+**המליך אות ח' וקשר לו כתר וצר בו סרטן בעולם ותמוז בשנה ורגל שמאל בנפש.** כל אלו נאצל מאות ח' כי חיות הנה. שבריה זו גדילה במים, ויש מים טובים ורעים, של שמחה דמעתה מאירה את העינים. ושל בכיה דמעתה מכהה את העינים והסוד נשים מבכות את התמוז, ולו רגל שמאל בנפש ההולך באחרונה:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:8
@@ -49258,7 +49258,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:8)
 
 
-**המליך אות ט' וקשר לו כתר וצר בו אריה בעולם ואב בשנה וכוליא ימין בנפש.**והנה פני אריה מהימין בכח ט', לו כח הסוס וגבורתו שהוא ימיני, לפיכך אריה בגימ' גבורה. ולפיכך יצאת אש בחדשו מן השמים ושרפה את בית ה' בחודש אב. ונתבטלה עצת ישראל הקדש הבא מצד נצח ישראל ולו הכוליא הימין:
+**המליך אות ט' וקשר לו כתר וצר בו אריה בעולם ואב בשנה וכוליא ימין בנפש.** והנה פני אריה מהימין בכח ט', לו כח הסוס וגבורתו שהוא ימיני, לפיכך אריה בגימ' גבורה. ולפיכך יצאת אש בחדשו מן השמים ושרפה את בית ה' בחודש אב. ונתבטלה עצת ישראל הקדש הבא מצד נצח ישראל ולו הכוליא הימין:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:9
@@ -49266,7 +49266,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:9)
 
 
-**המליך אות י' וקשר לו כתר וצר בו בתולה בעולם ואלול בשנה וכוליא שמאל בנפש.**ידוע הוא כי בתולה היא צורת נקבה ולה פני אדם אמנם אין לה דעת שלימה כזכר כי נשים דעתן קלות והתאוה מתגברת בהן מצד הכוליא השמאלית ולפיכך תש כח החמה בחדש אלול, והגיע ליובש:
+**המליך אות י' וקשר לו כתר וצר בו בתולה בעולם ואלול בשנה וכוליא שמאל בנפש.** ידוע הוא כי בתולה היא צורת נקבה ולה פני אדם אמנם אין לה דעת שלימה כזכר כי נשים דעתן קלות והתאוה מתגברת בהן מצד הכוליא השמאלית ולפיכך תש כח החמה בחדש אלול, והגיע ליובש:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:10
@@ -49274,7 +49274,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:10](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:10)
 
 
-**המליך אות ל' וקשר לו כתר וצר בו מאזנים בעולם**והוא ג"כ פני אדם ובידו מאזני צדק ואבני צדק והוא ממוצע בין חם ולח וקר ויבש. אך הוא נוטה ליובש כמו הכבד שהוא משכן לדם ונוטה ליובש להיות מרירה תלויה בו. ולפיכך זמנו (תשרי) רויה ממוצע בין חום לקור ולח ויבש וכנגדו כבד בנפש:
+**המליך אות ל' וקשר לו כתר וצר בו מאזנים בעולם** והוא ג"כ פני אדם ובידו מאזני צדק ואבני צדק והוא ממוצע בין חם ולח וקר ויבש. אך הוא נוטה ליובש כמו הכבד שהוא משכן לדם ונוטה ליובש להיות מרירה תלויה בו. ולפיכך זמנו (תשרי) רויה ממוצע בין חום לקור ולח ויבש וכנגדו כבד בנפש:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:11
@@ -49282,7 +49282,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:11](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:11)
 
 
-**המליך אות נ' וקשר לו כתר וצר בו עקרב בעולם ומרחשון בשנה וטחול בנפש.**כי צורת עקרב ראש בשרצים הפך הנחש והולך לאחור ולא לפנים והוא קר ולח קצת ביחוסו אל אריה אבל טבעו קר ויבש כמו הטחול ובו קדחת רביעית לשבים מאחרי ה', ולפיכך יתעוררו בו הקדחת:
+**המליך אות נ' וקשר לו כתר וצר בו עקרב בעולם ומרחשון בשנה וטחול בנפש.** כי צורת עקרב ראש בשרצים הפך הנחש והולך לאחור ולא לפנים והוא קר ולח קצת ביחוסו אל אריה אבל טבעו קר ויבש כמו הטחול ובו קדחת רביעית לשבים מאחרי ה', ולפיכך יתעוררו בו הקדחת:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:12
@@ -49290,7 +49290,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:12)
 
 
-**המליך אות ס' וקשר לו כתר וצר בו קשת בעולם**ובו כח האש כי הוא חם ויבש כאש
+**המליך אות ס' וקשר לו כתר וצר בו קשת בעולם** ובו כח האש כי הוא חם ויבש כאש
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:13
@@ -49298,7 +49298,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:13](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:13)
 
 
-**וכסליו בשנה**כי אז יתיבשו מקום מקורות העולם.
+**וכסליו בשנה** כי אז יתיבשו מקום מקורות העולם.
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:14
@@ -49306,7 +49306,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:14](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:14)
 
 
-**ומרה בנפש,**כי בו יסוד האש שבטבע האדם:
+**ומרה בנפש,** כי בו יסוד האש שבטבע האדם:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:15
@@ -49314,7 +49314,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:15](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:15)
 
 
-**המליך אות ע' וקשר לו כתר וצר בו גדי בעולם וטבת בשנה והמסס בנפש**וטבעו קר ויבש כעפר ושעירים ירקדו שם. ואת עורות גדיי העזים הלבישה על ידיו. וכן זמנו קר ויבש, ואליו הקיבה שבכחו מקריש ומיבש ומחזיר המים לקרח הנורא:
+**המליך אות ע' וקשר לו כתר וצר בו גדי בעולם וטבת בשנה והמסס בנפש** וטבעו קר ויבש כעפר ושעירים ירקדו שם. ואת עורות גדיי העזים הלבישה על ידיו. וכן זמנו קר ויבש, ואליו הקיבה שבכחו מקריש ומיבש ומחזיר המים לקרח הנורא:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:16
@@ -49322,7 +49322,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:16](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:16)
 
 
-**המליך אות צ' וקשר לו כתר וצר בו דלי**ולו פני אדם בעולם הממונה על כח רוחני כי בידו נפש,
+**המליך אות צ' וקשר לו כתר וצר בו דלי** ולו פני אדם בעולם הממונה על כח רוחני כי בידו נפש,
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:17
@@ -49330,7 +49330,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:17](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:17)
 
 
-**ושבט בשנה והמסס בנפש**כי בו יולדו רוחות אשר בנפש לטוב ולרע:
+**ושבט בשנה והמסס בנפש** כי בו יולדו רוחות אשר בנפש לטוב ולרע:
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:18
@@ -49338,7 +49338,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:18](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:18)
 
 
-**המליך אות ק' וקשר לו כתר וצר בו דגים בעולם**ולו כח המים
+**המליך אות ק' וקשר לו כתר וצר בו דגים בעולם** ולו כח המים
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:19
@@ -49346,7 +49346,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:19](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:2:19)
 
 
-**ואדר בשנה וקרקבן או אצטומכא בנפש,**כי בו יטחן ויתדקדק המאכל כדרך שהמים ממסים את העפר ואחר כן משלח המציצה ממנו אל הכבד ומתבשל שם ומשם משקה כל האיברים: עשאן כמין מריבה טא"ק אש. שב"ג עפר. תמ"ד רוח. סע"ד מים. סע"ד מריבים עם טא"ק ותמ"ד עם שב"ג, אלה מזכין ואלו מחייבין, אלה מחיים ואלה ממיתים, אלה חמים ולחים ואלה קרים ויבשים, אלה עולים ואלה יורדים, אלה לחיים ואלה למות, אלה לעושר ואלה לעוני, אלה לקרב ואלה לרחק, אלה לאחרית ואלה לראשית, אלה לשפלות ואלה לרוממות, אלה לכבוד ואלה לבזיון, אלה לעבדות ואלה לאדנות, אלה לזיווג ואלה לגירושין, אלה לדרכים ואלה לישוב, אלה למלכות ואלה לעבדות, אלה לאהבה ואלה לשנאה, אלה לנקימה ואלה למחילה, אלה לגרות ואלה לספינות *[לשון חשיבות].
+**ואדר בשנה וקרקבן או אצטומכא בנפש,** כי בו יטחן ויתדקדק המאכל כדרך שהמים ממסים את העפר ואחר כן משלח המציצה ממנו אל הכבד ומתבשל שם ומשם משקה כל האיברים: עשאן כמין מריבה טא"ק אש. שב"ג עפר. תמ"ד רוח. סע"ד מים. סע"ד מריבים עם טא"ק ותמ"ד עם שב"ג, אלה מזכין ואלו מחייבין, אלה מחיים ואלה ממיתים, אלה חמים ולחים ואלה קרים ויבשים, אלה עולים ואלה יורדים, אלה לחיים ואלה למות, אלה לעושר ואלה לעוני, אלה לקרב ואלה לרחק, אלה לאחרית ואלה לראשית, אלה לשפלות ואלה לרוממות, אלה לכבוד ואלה לבזיון, אלה לעבדות ואלה לאדנות, אלה לזיווג ואלה לגירושין, אלה לדרכים ואלה לישוב, אלה למלכות ואלה לעבדות, אלה לאהבה ואלה לשנאה, אלה לנקימה ואלה למחילה, אלה לגרות ואלה לספינות *[לשון חשיבות].
 
 
 ###### Ra'avad on Sefer Yetzirah 5:2:20
@@ -49384,7 +49384,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:4:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/5:4:1)
 
 
-**אלו הם כ"ב אותיות שבהם חקק י"ה ידו"ד צבאות אלהים חיים אלהי ישראל רם ונשא שוכן עד וקדוש שמו, מרום וקדוש הוא.**פירוש זאת המשנה כפירוש משנת פרק ראשון אלא שכאן הוא מבאר איך העשר ספירות בלתי הנפרדים והנבדלים וכל מה שנמצאו מן הנפרדים כמו שנאמר את השמים ואת הארץ אני מלא:
+**אלו הם כ"ב אותיות שבהם חקק י"ה ידו"ד צבאות אלהים חיים אלהי ישראל רם ונשא שוכן עד וקדוש שמו, מרום וקדוש הוא.** פירוש זאת המשנה כפירוש משנת פרק ראשון אלא שכאן הוא מבאר איך העשר ספירות בלתי הנפרדים והנבדלים וכל מה שנמצאו מן הנפרדים כמו שנאמר את השמים ואת הארץ אני מלא:
 
 
 
@@ -49398,7 +49398,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:1)
 
 
-**שלש אבות.**פירוש אמ"ש שבכח המרכבות ועולם של כל אחד ואחד ממיני המלאכים ותולדותיהן של אמ"ש הנשפע מן הספירות אל המרכבות ומן המרכבות אל המלאכים ומן המלאכים אל השכלים ומן השכלים אל הגלגלים והכוכבים ומהם אל עולם השפל, וז' כוכבים הנשפעים מן שבע כפולות אל כל כת וכת שהזכרנו ומהם אל עולם השפל וקרא לכל הנולדים משבע כפולות צבאות הכוכבים וי"ב גבולי אלכסון בכל כת וכת שהזכרנו:
+**שלש אבות.** פירוש אמ"ש שבכח המרכבות ועולם של כל אחד ואחד ממיני המלאכים ותולדותיהן של אמ"ש הנשפע מן הספירות אל המרכבות ומן המרכבות אל המלאכים ומן המלאכים אל השכלים ומן השכלים אל הגלגלים והכוכבים ומהם אל עולם השפל, וז' כוכבים הנשפעים מן שבע כפולות אל כל כת וכת שהזכרנו ומהם אל עולם השפל וקרא לכל הנולדים משבע כפולות צבאות הכוכבים וי"ב גבולי אלכסון בכל כת וכת שהזכרנו:
 
 
 ###### Ra'avad on Sefer Yetzirah 6:1:2
@@ -49406,7 +49406,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:2)
 
 
-**וראיה לדבר עדים נאמנים עולם ושנה ונפש.**כי כל מה שיש בנפש תמצא בשנה ובעולם וכן בכל אחת מהם, הנה העדים נאמנים שמקור, אחד לכולן כי חוק י"ב וז' וג' פקידים בתלי (בינה) גלגל (ת"ת) ולב (עטרת) הנה מי"ב יעלו ל"ו וכן בלב ל"ו הרי ע"ב וסי' לולב ל"ו ל"ב וכן בתלי בגלגל וכן בלב הרי רי"ו וכן ג' הרי ט' וכן בסוד ז'.
+**וראיה לדבר עדים נאמנים עולם ושנה ונפש.** כי כל מה שיש בנפש תמצא בשנה ובעולם וכן בכל אחת מהם, הנה העדים נאמנים שמקור, אחד לכולן כי חוק י"ב וז' וג' פקידים בתלי (בינה) גלגל (ת"ת) ולב (עטרת) הנה מי"ב יעלו ל"ו וכן בלב ל"ו הרי ע"ב וסי' לולב ל"ו ל"ב וכן בתלי בגלגל וכן בלב הרי רי"ו וכן ג' הרי ט' וכן בסוד ז'.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:1:3
@@ -49414,7 +49414,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:3)
 
 
-**סוד הג' אמ"ש אש מים רוח, אש למעלה מים למטה, ורוח חוק מכריע בין האש והמים,**כי כן מחוייב לעשות שנאמר תתהפך כחומר חותם.
+**סוד הג' אמ"ש אש מים רוח, אש למעלה מים למטה, ורוח חוק מכריע בין האש והמים,** כי כן מחוייב לעשות שנאמר תתהפך כחומר חותם.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:1:4
@@ -49422,7 +49422,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:4)
 
 
-**וסימן לדבר האש נושא את המים,**כי האש שואבת המים.
+**וסימן לדבר האש נושא את המים,** כי האש שואבת המים.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:1:5
@@ -49441,7 +49441,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:1)
 
 
-**תלי בעולם כמלך על כסאו.**שאינו מתפעל לדבר מן הדברים:
+**תלי בעולם כמלך על כסאו.** שאינו מתפעל לדבר מן הדברים:
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:2
@@ -49449,7 +49449,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:2)
 
 
-**גלגל בשנה כמלך במדינה.**שמתעסק במשפטי המדינה (עטרת).
+**גלגל בשנה כמלך במדינה.** שמתעסק במשפטי המדינה (עטרת).
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:3
@@ -49457,7 +49457,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:3)
 
 
-**לב בנפש כמלך**הנלחם עם אויביו או להרוג כו' או לסבול כן ראוי לאדם לקבל עול מלכות שמים.
+**לב בנפש כמלך** הנלחם עם אויביו או להרוג כו' או לסבול כן ראוי לאדם לקבל עול מלכות שמים.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:4
@@ -49465,7 +49465,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:4)
 
 
-**כי גם את זה לעומת זה עשה האלהים**(בינה),
+**כי גם את זה לעומת זה עשה האלהים** (בינה),
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:5
@@ -49473,7 +49473,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:5)
 
 
-**טוב**(חס),
+**טוב** (חס),
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:6
@@ -49481,7 +49481,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:6)
 
 
-**לעומת רע**(דין),
+**לעומת רע** (דין),
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:7
@@ -49489,7 +49489,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:7](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:7)
 
 
-**טוב מטוב**נצח וצד דין הת"ת מחסד.
+**טוב מטוב** נצח וצד דין הת"ת מחסד.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:8
@@ -49497,7 +49497,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:8](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:8)
 
 
-**ורע מרע**מצד שמאל התפארת והוא מדין. וי"מ טוב הם הפנימים מטוב, ורע הם התמורות מרע מצד הדין.
+**ורע מרע** מצד שמאל התפארת והוא מדין. וי"מ טוב הם הפנימים מטוב, ורע הם התמורות מרע מצד הדין.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:9
@@ -49505,7 +49505,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:9](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:9)
 
 
-**הטוב מבחין את הרע,**כי ממנו יצא הדין והוא יודעו לפיכך פותחין בדיני נפשות לזכות ולא לחובה.
+**הטוב מבחין את הרע,** כי ממנו יצא הדין והוא יודעו לפיכך פותחין בדיני נפשות לזכות ולא לחובה.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:10
@@ -49513,7 +49513,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:10](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:10)
 
 
-**והרע מבחין את הטוב,**כי כל דין יהיה על פי אל אלהים הוי"ה כמו שפירשתי לעיל. אלו מזכין ואלו מחייבין וי"י מכריע והלכה כדברי המכריע.
+**והרע מבחין את הטוב,** כי כל דין יהיה על פי אל אלהים הוי"ה כמו שפירשתי לעיל. אלו מזכין ואלו מחייבין וי"י מכריע והלכה כדברי המכריע.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:11
@@ -49521,7 +49521,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:11](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:11)
 
 
-**טובה**מצד החסד.
+**טובה** מצד החסד.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:12
@@ -49529,7 +49529,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:12](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:12)
 
 
-**שמורה כו',**כי צדיק וישר הוא.
+**שמורה כו',** כי צדיק וישר הוא.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:2:13
@@ -49537,7 +49537,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:13](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:2:13)
 
 
-**ורעה לרעים,**כי אל אמונה ואין עול:
+**ורעה לרעים,** כי אל אמונה ואין עול:
 
 
 
@@ -49548,7 +49548,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:3:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:3:1)
 
 
-**ג' כל אחד לבדו עומד.**להעיד על כח יחוד השי"ת, כיצד,
+**ג' כל אחד לבדו עומד.** להעיד על כח יחוד השי"ת, כיצד,
 
 
 ###### Ra'avad on Sefer Yetzirah 6:3:2
@@ -49556,7 +49556,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:3:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:3:2)
 
 
-**שבעה חולקים שלשה מול שלשה וחק מכריע בינתים,**שלשה אמות אחד מזכה וא' מחייב וא' מכריע בינתים,
+**שבעה חולקים שלשה מול שלשה וחק מכריע בינתים,** שלשה אמות אחד מזכה וא' מחייב וא' מכריע בינתים,
 
 
 ###### Ra'avad on Sefer Yetzirah 6:3:3
@@ -49564,7 +49564,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:3:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:3:3)
 
 
-**שנים עשר עומדים במלחמה שלשה מחיים ושלשה ממיתים ושלשה אוהבים הלב והפה והאזנים ושלשה שונאים הכבד והמרה והלשון. ואל מלך נאמן מושל בכולן,**בעשר ספירות ובכל העולמים:
+**שנים עשר עומדים במלחמה שלשה מחיים ושלשה ממיתים ושלשה אוהבים הלב והפה והאזנים ושלשה שונאים הכבד והמרה והלשון. ואל מלך נאמן מושל בכולן,** בעשר ספירות ובכל העולמים:
 
 
 
@@ -49575,7 +49575,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:1](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:1)
 
 
-**וכיון שצפה א"א והביט וראה וחקר והבין וחקק וחצב וצרף וצר ועלתה בידו.**פי' שחקר בחקירה אחר חקירה עד שעלה בידו כי יש נמצאים נעלמות והן י"ס והתחיל לבחון זה עד שחקק בחכמתו וחצב בבינתו אותיות הקודש. וצרף ועלתה בידו הבריאה שנאמר את הנפש אשר עשו בחרן מלמד שנתעסק אברהם אבינו ע"ה בצירוף האותיות של ס"י, כדארז"ל רבא ברא גברא שדריה לקמיה דר' זירא הוי משתעי בהדיה ולא אתיב ליה אמר האי מן חבריא הוא תוב לעפרך. ואמרו רז"ל ואמלא אותו רוח אלהים יודע היה בצלאל לצרף אותיות שבהם נבראו שמים וארץ. **וכאשר עלתה**(עטרת) **בידו נגלה עליו אדון**(יסוד) **הכל וקראו אוהבו**כי נחקק י"ס בצורתו **וכרת לו ולזרעו ברית**(יסוד) **עולם**(עטרת) שנאמר והאמין בה' (ת"ת) ויחשבה לו צדקה.
+**וכיון שצפה א"א והביט וראה וחקר והבין וחקק וחצב וצרף וצר ועלתה בידו.** פי' שחקר בחקירה אחר חקירה עד שעלה בידו כי יש נמצאים נעלמות והן י"ס והתחיל לבחון זה עד שחקק בחכמתו וחצב בבינתו אותיות הקודש. וצרף ועלתה בידו הבריאה שנאמר את הנפש אשר עשו בחרן מלמד שנתעסק אברהם אבינו ע"ה בצירוף האותיות של ס"י, כדארז"ל רבא ברא גברא שדריה לקמיה דר' זירא הוי משתעי בהדיה ולא אתיב ליה אמר האי מן חבריא הוא תוב לעפרך. ואמרו רז"ל ואמלא אותו רוח אלהים יודע היה בצלאל לצרף אותיות שבהם נבראו שמים וארץ. **וכאשר עלתה** (עטרת) **בידו נגלה עליו אדון** (יסוד) **הכל וקראו אוהבו** כי נחקק י"ס בצורתו **וכרת לו ולזרעו ברית** (יסוד) **עולם** (עטרת) שנאמר והאמין בה' (ת"ת) ויחשבה לו צדקה.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:4:2
@@ -49583,7 +49583,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:2](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:2)
 
 
-**וכרת לו ברית בין עשר אצבעות רגליו במילה באות ברית קדש. ובין עשר אצבעות ידיו והוא ברית הלשון**ר"ל (בינה) שהשפיע לצורתו בשמים ממעל ובארץ מתחת וגלה לו את סודו מצד הנבואה כפי מה שנתחכם מעצמו ולפיכך שכן עליו כבוד (עט') ה' (ת"ת).
+**וכרת לו ברית בין עשר אצבעות רגליו במילה באות ברית קדש. ובין עשר אצבעות ידיו והוא ברית הלשון** ר"ל (בינה) שהשפיע לצורתו בשמים ממעל ובארץ מתחת וגלה לו את סודו מצד הנבואה כפי מה שנתחכם מעצמו ולפיכך שכן עליו כבוד (עט') ה' (ת"ת).
 
 
 ###### Ra'avad on Sefer Yetzirah 6:4:3
@@ -49591,7 +49591,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:3](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:3)
 
 
-**משכן במים**(חסד) פירוש לאותיות הקודש.
+**משכן במים** (חסד) פירוש לאותיות הקודש.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:4:4
@@ -49599,7 +49599,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:4](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:4)
 
 
-**דלקן באש**(גבורה).
+**דלקן באש** (גבורה).
 
 
 ###### Ra'avad on Sefer Yetzirah 6:4:5
@@ -49607,7 +49607,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:5)
 
 
-**רעשן ברוח,**הרי אמ"ש של הנבואה שהשפיע השם על אברהם אבינו ע"ה.
+**רעשן ברוח,** הרי אמ"ש של הנבואה שהשפיע השם על אברהם אבינו ע"ה.
 
 
 ###### Ra'avad on Sefer Yetzirah 6:4:6
@@ -49615,7 +49615,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:6](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:4:6)
 
 
-**בערן בשבעה,**הוא שבע כפולות של הנבואה שהשפיע השם ית' על אברהם אבינו ע"ה:
+**בערן בשבעה,** הוא שבע כפולות של הנבואה שהשפיע השם ית' על אברהם אבינו ע"ה:
 
 
 ###### Ra'avad on Sefer Yetzirah 6:4:7
@@ -49660,7 +49660,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:1)
 
 
-**בשלשים ושתים וכו'.**פי' יו"ד ספירות וכ"ב אותיות ולקמן מפרש להו ליו"ד ספירות בפרק זה:
+**בשלשים ושתים וכו'.** פי' יו"ד ספירות וכ"ב אותיות ולקמן מפרש להו ליו"ד ספירות בפרק זה:
 
 
 ###### Rasag on Sefer Yetzirah 1:1:2
@@ -49668,7 +49668,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:2)
 
 
-**חקק י"ה ה' צבאות אלהי ישראל אלהים חיים וכו'.**פר"ס השמות האלה י"ה ידו"ד, בי"ה ידו"ד בשני שמות אלו ברא ב' עולמות שנאמר כי בי"ה ה' צור עולמים צר עולמים שנים העוה"ז והעוה"ב, כי שמו אותו ג' שמות הו"ה הי"ה יהי"ה משמע ג' לשונות להבא ולשעבר והוה כנגד ג"פ ק' ק' ק'. וכן תקנו חכמים לומר בסדר קדושה קדיש בשמי מרומא וגו' כמו שמפורש במשנת מרכבה פרש"ז עליו עננו שברא לוילון ומעון להללו ולשבחו שם. קדיש על ארעא עובד גבורתיה הם הנסים שעושה לנו בכל יום וזהו שאנו אומרים בכל יום וקדש את שמך בעולמך על מקדישי שמך:
+**חקק י"ה ה' צבאות אלהי ישראל אלהים חיים וכו'.** פר"ס השמות האלה י"ה ידו"ד, בי"ה ידו"ד בשני שמות אלו ברא ב' עולמות שנאמר כי בי"ה ה' צור עולמים צר עולמים שנים העוה"ז והעוה"ב, כי שמו אותו ג' שמות הו"ה הי"ה יהי"ה משמע ג' לשונות להבא ולשעבר והוה כנגד ג"פ ק' ק' ק'. וכן תקנו חכמים לומר בסדר קדושה קדיש בשמי מרומא וגו' כמו שמפורש במשנת מרכבה פרש"ז עליו עננו שברא לוילון ומעון להללו ולשבחו שם. קדיש על ארעא עובד גבורתיה הם הנסים שעושה לנו בכל יום וזהו שאנו אומרים בכל יום וקדש את שמך בעולמך על מקדישי שמך:
 
 
 ###### Rasag on Sefer Yetzirah 1:1:3
@@ -49676,7 +49676,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:3)
 
 
-**צבאות.**כלומר אות הוא בצבאותיו שאין כל צבאותיו יכולין לראותו רק באות שלו כלומר בכרוב המיוחד שברא לאות על כסאו להיות שם מהלל, ישראל שר הוא על עמו ישראל (בפני) אלהים חיים המחיה את כל החיים. ושלשה נקראים חיים האלהים והמים ועץ החיים. אל שהוא חזק ואמיץ למקשים ערפם נגדו ליפרע מהם, ומיהו אינו כמלאך שנאמר בו כי לא ישא לפשעכם אך הוא רחום וחנון. שדי, שאמר לעולם די. רם, שהוא יושב ברומו של עולם. נשא, שהוא נשא על כל נשאים נשא בכבוד וגודל ותפארת והוא נושא וסובל כל בזרועו בכח גבורתו מעלה ומטה. דרך נושאים הם למטה ומשאם למעלה אבל הקב"ה הוא למעלה ונושא למטה בתליית דברו והוא למעלה שנאמר נוטה צפון על תהו תולה ארץ על בלימה. שוכן עד, שמלכותו עדי עד בלי סוף ותכלית. וקדוש שמו, שהוא קדוש וכל משרתיו הקדושים אליו אומרים קדוש קדוש קדוש. בשלשה ספרים, פר"ס ג' מיני ספירות אמ"ש אחת, והן שלש אמות כדפי', ז' כפולות שתים, י"ב פשוטות שלישית:
+**צבאות.** כלומר אות הוא בצבאותיו שאין כל צבאותיו יכולין לראותו רק באות שלו כלומר בכרוב המיוחד שברא לאות על כסאו להיות שם מהלל, ישראל שר הוא על עמו ישראל (בפני) אלהים חיים המחיה את כל החיים. ושלשה נקראים חיים האלהים והמים ועץ החיים. אל שהוא חזק ואמיץ למקשים ערפם נגדו ליפרע מהם, ומיהו אינו כמלאך שנאמר בו כי לא ישא לפשעכם אך הוא רחום וחנון. שדי, שאמר לעולם די. רם, שהוא יושב ברומו של עולם. נשא, שהוא נשא על כל נשאים נשא בכבוד וגודל ותפארת והוא נושא וסובל כל בזרועו בכח גבורתו מעלה ומטה. דרך נושאים הם למטה ומשאם למעלה אבל הקב"ה הוא למעלה ונושא למטה בתליית דברו והוא למעלה שנאמר נוטה צפון על תהו תולה ארץ על בלימה. שוכן עד, שמלכותו עדי עד בלי סוף ותכלית. וקדוש שמו, שהוא קדוש וכל משרתיו הקדושים אליו אומרים קדוש קדוש קדוש. בשלשה ספרים, פר"ס ג' מיני ספירות אמ"ש אחת, והן שלש אמות כדפי', ז' כפולות שתים, י"ב פשוטות שלישית:
 
 
 ###### Rasag on Sefer Yetzirah 1:1:4
@@ -49684,7 +49684,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:4](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:1:4)
 
 
-**והגי' בספר וספר וספור.**בספר כיצד לשון מנין שכל האותיות נעשו במנין. כגון אי"ק בכ"ר גל"ש. א' עשירית לי'. י' עשירית לק'. וכן בכ"ר גל"ש. וכן אב"ג טול אחד מן הג' שהיא האות השלישית ושים על אות ראשונה ונעשו שלשתן ג' פעמים ב' ב' ב'. וכן בג"ד שים אחד מן הד' על הב' ונעשו ג' ג' ג'. אי נמי האות האמצעית מן הג' אותיות היא שליש מג' האותיות רצופות וכן כלם. ספר, היא הכתיבה שעשה צורת האותיות שאינן דומות זו לזו בכתיבתם וכן אפרש לקמן. המליך, היינו כתב האותיות ופר"ס המליך פי' הקדים:
+**והגי' בספר וספר וספור.** בספר כיצד לשון מנין שכל האותיות נעשו במנין. כגון אי"ק בכ"ר גל"ש. א' עשירית לי'. י' עשירית לק'. וכן בכ"ר גל"ש. וכן אב"ג טול אחד מן הג' שהיא האות השלישית ושים על אות ראשונה ונעשו שלשתן ג' פעמים ב' ב' ב'. וכן בג"ד שים אחד מן הד' על הב' ונעשו ג' ג' ג'. אי נמי האות האמצעית מן הג' אותיות היא שליש מג' האותיות רצופות וכן כלם. ספר, היא הכתיבה שעשה צורת האותיות שאינן דומות זו לזו בכתיבתם וכן אפרש לקמן. המליך, היינו כתב האותיות ופר"ס המליך פי' הקדים:
 
 
 
@@ -49695,7 +49695,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:2:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:2:1)
 
 
-**עשר ספירות בלי מה ועשרים ושתים אותיות יסוד שלש אמות.**פר"ס עיקר היצירה היא מאותן הג' אותיות שכל היצירות נבראו מאויר (רוח) ומים ואש. ואמות הוא מלשון כי אם לבינה תקרא שהוא לשון עיקר. ולקמן אפרש להו היאך ברא כל היצירות בכל אחד:
+**עשר ספירות בלי מה ועשרים ושתים אותיות יסוד שלש אמות.** פר"ס עיקר היצירה היא מאותן הג' אותיות שכל היצירות נבראו מאויר (רוח) ומים ואש. ואמות הוא מלשון כי אם לבינה תקרא שהוא לשון עיקר. ולקמן אפרש להו היאך ברא כל היצירות בכל אחד:
 
 
 
@@ -49706,7 +49706,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:3:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:3:1)
 
 
-**עשר ספירות בלי מה וכו'.**פר"ס עשר ספירות כמפרש לקמן שהן בלימה כלומר בלום פיך מלדבר ולבך מלהרהר:
+**עשר ספירות בלי מה וכו'.** פר"ס עשר ספירות כמפרש לקמן שהן בלימה כלומר בלום פיך מלדבר ולבך מלהרהר:
 
 
 **Ten spheres without anything, etc.:** Rav Saadia explained, ten spheres - as explained above - which are restrained. This means to say, restrain your mouth from speaking and your heart (mind) from pondering.
@@ -49717,7 +49717,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:3:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:3:2)
 
 
-**כנגד מספר עשר אצבעות אדם חמש כנגד חמש,**ה' אצבעות רגל אחד כנגד ה' אצבעות רגל שני. וכן אצבעות הידים מכוונים חמש כנגד חמש וברית מילה המעור בין עשר אצבעות הרגלים. וכן הלב והלשון בין אצבעות הידים להזכיר האדם ולהזהירו על עשר הספירות שפירש למעלה שיהיו בלימה כלומר בלום לשונך מלדבר ולבך מלהרהר בהם וזהו במלת לשון דבור והל' נדגשה לשון מלה, ובמלת המעור הל' נרפית לשון מילה, והוא הברית להזכיר האדם ולהזהירו על מלת הלשון בעשר ספירות האמורות מלדבר מה היה קודם הספירות ומה יהיה אחריהן. וכן בלום לבך מלהרהר בהן בעשר ספירות היאך בראן ויצרן ועשאן:
+**כנגד מספר עשר אצבעות אדם חמש כנגד חמש,** ה' אצבעות רגל אחד כנגד ה' אצבעות רגל שני. וכן אצבעות הידים מכוונים חמש כנגד חמש וברית מילה המעור בין עשר אצבעות הרגלים. וכן הלב והלשון בין אצבעות הידים להזכיר האדם ולהזהירו על עשר הספירות שפירש למעלה שיהיו בלימה כלומר בלום לשונך מלדבר ולבך מלהרהר בהם וזהו במלת לשון דבור והל' נדגשה לשון מלה, ובמלת המעור הל' נרפית לשון מילה, והוא הברית להזכיר האדם ולהזהירו על מלת הלשון בעשר ספירות האמורות מלדבר מה היה קודם הספירות ומה יהיה אחריהן. וכן בלום לבך מלהרהר בהן בעשר ספירות היאך בראן ויצרן ועשאן:
 
 
 **Corresponding to the ten fingers of a man, five parallel to five:** Five toes on one foot parallel to the five toes on the other foot. And likewise the fingers of the hands are parallel, five parallel to five; with the circumcision of the nakedness between the toes of the feet; and likewise the heart and the tongue between the fingers of the hands. This is to remind a person and to warn him about the ten spheres, which he explained above are to be restrained - meaning restrain your mouth from speaking and your heart from pondering about them. And this is [the meaning of] "with the *milah* of the tongue," speech. And the [letter] *lamed* is accented - it is the expression, word. "And with the *milah* of the nakedness, the [letter] *lamed* is subdued - it is the expression, circumcision. And that is the covenant [of circumcision]. This is to remind a person and to warn him about the word of the mouth concerning the ten mentioned spheres and what was before the spheres and what will be after them. And likewise restrain your heart from pondering about them; how He created, formed and made them.
@@ -49731,7 +49731,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:4:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:4:1)
 
 
-**עשר ולא תשע וכו'.**כלומר לכך בראן עשר ספירות ולא פחות במנין תשע ולא יותר במנין י"א להבין בבינה ובחכמה שהן בלימת פיו ולשונו כמו מנין העשרה החוזר לתחלתן לי"א ולא ליו"ד שהרי מונין י"א י"ב י"ג. וכן לאחר כל העשיריות כן עשרים מונים כ"א כ"ב וכן ל"א ל"ב ומ' כך כשיעלה:
+**עשר ולא תשע וכו'.** כלומר לכך בראן עשר ספירות ולא פחות במנין תשע ולא יותר במנין י"א להבין בבינה ובחכמה שהן בלימת פיו ולשונו כמו מנין העשרה החוזר לתחלתן לי"א ולא ליו"ד שהרי מונין י"א י"ב י"ג. וכן לאחר כל העשיריות כן עשרים מונים כ"א כ"ב וכן ל"א ל"ב ומ' כך כשיעלה:
 
 
 
@@ -49742,7 +49742,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:5:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:5:1)
 
 
-**עומק כו'.**לכך נברא ביו"ד ספירות לבלום מלהעמיק עצה בי' עמקים אלו אם יהיה ראשית או אם יהיה אחרית במה יוכל להיות לו טוב בג"ע מטובה שיהיה לו אם יעשה עבירה או מה יוכל להיות לו רעה בגיהנם מן הרעה שיהיה לו אם יעשה מצוה ומה למעלה מן המעון ומה למטה מן התהום ומה מכותל מזרחי ולהלן וכן מכל ארבע רוחות ולהלן. חמש פעמים [*) אצ"ל עשר פעמים, ואולי ר"ל שהם כפולים (ש"ל):] עומק גרסינן בבבא זו כנגד עשר ספירות לבלום בהן אך דע בלבך כי הקב"ה הוא אדון הכל לכן שמו בלשון אדני והוא אל מלך נאמן ומושל בכולן:
+**עומק כו'.** לכך נברא ביו"ד ספירות לבלום מלהעמיק עצה בי' עמקים אלו אם יהיה ראשית או אם יהיה אחרית במה יוכל להיות לו טוב בג"ע מטובה שיהיה לו אם יעשה עבירה או מה יוכל להיות לו רעה בגיהנם מן הרעה שיהיה לו אם יעשה מצוה ומה למעלה מן המעון ומה למטה מן התהום ומה מכותל מזרחי ולהלן וכן מכל ארבע רוחות ולהלן. חמש פעמים [*) אצ"ל עשר פעמים, ואולי ר"ל שהם כפולים (ש"ל):] עומק גרסינן בבבא זו כנגד עשר ספירות לבלום בהן אך דע בלבך כי הקב"ה הוא אדון הכל לכן שמו בלשון אדני והוא אל מלך נאמן ומושל בכולן:
 
 
 
@@ -49753,7 +49753,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:6:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:6:1)
 
 
-**עשר ספירות בלימה צפייתן כמראה הבזק.**שהם צופים לכרוב המיוחד ומכסים פניהם מאימתן בכל פעם ופעם כן נמי כשתדבר ביו"ד ספירות תהיה אימתן עליך:
+**עשר ספירות בלימה צפייתן כמראה הבזק.** שהם צופים לכרוב המיוחד ומכסים פניהם מאימתן בכל פעם ופעם כן נמי כשתדבר ביו"ד ספירות תהיה אימתן עליך:
 
 
 ###### Rasag on Sefer Yetzirah 1:6:2
@@ -49761,7 +49761,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:6:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:6:2)
 
 
-**ודברו בהן ברצוא ושוב וכו'**רצה וממהרת לאחר ההלול לשוב למקומה וכן למאמרן של י"ס כסופה הממהרת ללכת אחרי הרוח הרודפה כן יאבדו וירדפו המהרהר והמדבר באותן י"ס:
+**ודברו בהן ברצוא ושוב וכו'** רצה וממהרת לאחר ההלול לשוב למקומה וכן למאמרן של י"ס כסופה הממהרת ללכת אחרי הרוח הרודפה כן יאבדו וירדפו המהרהר והמדבר באותן י"ס:
 
 
 ###### Rasag on Sefer Yetzirah 1:6:3
@@ -49769,7 +49769,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:6:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:6:3)
 
 
-**ולפני כסאו הם משתחוים וכו'.**פי' ר"ס העוסק בס"י זה ובמשנה זו חובה עליו להשתחות ליוצר כל ולאמר רוממו ה' אלהינו והשתחוו וכו' כמו שמראה הבזקין משתחוין:
+**ולפני כסאו הם משתחוים וכו'.** פי' ר"ס העוסק בס"י זה ובמשנה זו חובה עליו להשתחות ליוצר כל ולאמר רוממו ה' אלהינו והשתחוו וכו' כמו שמראה הבזקין משתחוין:
 
 
 
@@ -49780,7 +49780,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:7:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:7:1)
 
 
-**יס"ב נעוץ סופן בתחלתן.**פר"ס כדבר הנעוץ סופו בתחלתו שאין לו ראש וסוף כך לא תהרהר בלבך בסוף ובתחלת הי"ס:
+**יס"ב נעוץ סופן בתחלתן.** פר"ס כדבר הנעוץ סופו בתחלתו שאין לו ראש וסוף כך לא תהרהר בלבך בסוף ובתחלת הי"ס:
 
 
 ###### Rasag on Sefer Yetzirah 1:7:2
@@ -49788,7 +49788,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:7:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:7:2)
 
 
-**כשלהבת קשורה בגחלת.**פר"ס כשלהבת כמו שהשלהבת בין רחבה בין קצרה קשורה בגחלת כך דע שאדון יחיד ואין לו שני והכל קשור ותלוי עליו בזרוע עוזו:
+**כשלהבת קשורה בגחלת.** פר"ס כשלהבת כמו שהשלהבת בין רחבה בין קצרה קשורה בגחלת כך דע שאדון יחיד ואין לו שני והכל קשור ותלוי עליו בזרוע עוזו:
 
 
 ###### Rasag on Sefer Yetzirah 1:7:3
@@ -49796,7 +49796,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:7:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:7:3)
 
 
-**ולפני אחד מה אתה סופר.**פר"ס כשם שאין קודם לאחד כך אין קודם ליחיד בעולמו ולכך השווה כל הספירות למנין:
+**ולפני אחד מה אתה סופר.** פר"ס כשם שאין קודם לאחד כך אין קודם ליחיד בעולמו ולכך השווה כל הספירות למנין:
 
 
 
@@ -49807,7 +49807,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:1)
 
 
-**ולבך להרהר**שוב וחזור לתחלת דבר לי' ספירות, והעמיד דבר על בוריו [אולי כן היה בגירסתו]. כלומר על אמיתת הדבר שנתן ברית לבלום העשר ספירות:
+**ולבך להרהר** שוב וחזור לתחלת דבר לי' ספירות, והעמיד דבר על בוריו [אולי כן היה בגירסתו]. כלומר על אמיתת הדבר שנתן ברית לבלום העשר ספירות:
 
 
 ###### Rasag on Sefer Yetzirah 1:8:2
@@ -49815,7 +49815,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:2)
 
 
-**והשב יוצר על מכונו**[ אולי כן היה בגירסתו]. פר"ס אע"פ שברא הכסא והכרוב המיוחד לא אצל מכבודו ולא השרה שכינתו עליהם עד שבת בראשית לאחר שנבראו כל מעשיו בע"ס, וזהו שיסדו רבותינו וביום השביעי נתעלה וישב על כסא כבודו:
+**והשב יוצר על מכונו** [ אולי כן היה בגירסתו]. פר"ס אע"פ שברא הכסא והכרוב המיוחד לא אצל מכבודו ולא השרה שכינתו עליהם עד שבת בראשית לאחר שנבראו כל מעשיו בע"ס, וזהו שיסדו רבותינו וביום השביעי נתעלה וישב על כסא כבודו:
 
 
 ###### Rasag on Sefer Yetzirah 1:8:3
@@ -49823,7 +49823,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:3)
 
 
-**ואם רץ לבך שוב למקום כו'.**פר"ס אם ירוץ לבך ותקף עליך יצרך להרהר ולידע שוב אל המקום לתחלת הדבר, ולכך נאמר בהן לעיל לדבר בהן ברצוא ושוב:
+**ואם רץ לבך שוב למקום כו'.** פר"ס אם ירוץ לבך ותקף עליך יצרך להרהר ולידע שוב אל המקום לתחלת הדבר, ולכך נאמר בהן לעיל לדבר בהן ברצוא ושוב:
 
 
 ###### Rasag on Sefer Yetzirah 1:8:4
@@ -49831,7 +49831,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:4](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:8:4)
 
 
-**ועל דבר זה נכרת ברית.**כלומר להבין בדבר זה לבלום ביו"ד ספירות נכרת ברית מילה בין יו"ד אצבעות הרגלים וביום שנתן מילה לא"א ע"ה נשנית לו משנה זו וכרת עמו ברית שלא להרהר ולדבר אך לבלום ולכך עשה משתה גדול כאדם העושה משתה ביום המילה והברית:
+**ועל דבר זה נכרת ברית.** כלומר להבין בדבר זה לבלום ביו"ד ספירות נכרת ברית מילה בין יו"ד אצבעות הרגלים וביום שנתן מילה לא"א ע"ה נשנית לו משנה זו וכרת עמו ברית שלא להרהר ולדבר אך לבלום ולכך עשה משתה גדול כאדם העושה משתה ביום המילה והברית:
 
 
 
@@ -49842,7 +49842,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:9:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:9:1)
 
 
-**יס"ב אחת רוח אלהים חיים.**שהוא קול ורוח ודבור בלי דמות ובלא צורה לראשיתן אין חקר ולאחריתן אין תכלית ומשם אצל כבודו על הכרוב המיוחד על כסא הכבוד, ולקמן אפרשנו בעזרת הצור ברוך הוא:
+**יס"ב אחת רוח אלהים חיים.** שהוא קול ורוח ודבור בלי דמות ובלא צורה לראשיתן אין חקר ולאחריתן אין תכלית ומשם אצל כבודו על הכרוב המיוחד על כסא הכבוד, ולקמן אפרשנו בעזרת הצור ברוך הוא:
 
 
 
@@ -49853,7 +49853,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:10:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:10:1)
 
 
-**שתים רוח מרוח.**הרוח שברא מרוחו כ"ב אותיות כמוהו בלא יסוד בלא רוח בלא חכמה להשכיל האוזן ככלי זכוכית העשוי בנפיחה כך האותיות נעשו מרוח הקב"ה ואמר באמירתן וברא עולמו ואף תוכל לברוא בריאה בכח אמירת האלפא ביתות, ולקמן אפרש כיצד:
+**שתים רוח מרוח.** הרוח שברא מרוחו כ"ב אותיות כמוהו בלא יסוד בלא רוח בלא חכמה להשכיל האוזן ככלי זכוכית העשוי בנפיחה כך האותיות נעשו מרוח הקב"ה ואמר באמירתן וברא עולמו ואף תוכל לברוא בריאה בכח אמירת האלפא ביתות, ולקמן אפרש כיצד:
 
 
 
@@ -49864,7 +49864,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:11:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:11:1)
 
 
-**שלש מים מרוח.**כלומר מרוח פיו נבראו המים כביכול בשר ודם יכול לעשות כן שמתלחלח הבל רוח פיו ונעשו מים, כך הקב"ה נפח והוציא מים מלחלוח רוחו עד אין חקר ומספר ומאותן המים חצב תהו ובהו, פיר"ס תהו זה קו ירוק המקיף את כל העולם כלו, ובהו זה חשך שנברא סביב העולם קודם עלות השחר וע"כ נקרא כן על כי עולה אותו השחור ויבא אור וזכר לדבר ונטה עליה קו תהו ואבני בהו. אלו אבנים מפולמות המשוקעות בתהום. ומהם המים זבים ויוצאים לעולם והמים ההם שהוציא מלחלוח רוח הקדש לכן תלאם באויר בחללו של עולם במאמר קדוש כמו שרוח עומד בחללו של עולם שנאמר ובין המים אשר מעל לרקיע על לא נאמר אלא מעל ונתן באותן מים מסו להקרישן פרזוור"א בלעז ובמקצתן נטה ארץ בארבע רוחות, פרש מהן ומתחן למעלה מזרח מערב צפוי ודרום והעביר אשו הגדולה ליבש אותן המים שנטה ומתח בהן את הארץ לארבע רוחותיה ובחום האש שהיה חזק יותר במקום אחד מבמקום אחר בכך נעשו מהם אבנים ירוקות מהם אדומות מהם שחורות מהם לבנות. וכן בו"ד יוכל לבשל כ"כ מים עד שיעשה השאר מחמת הרתוח דבר קשה כאבן וכן נראה דלכך יוצא האש מן האבנים. ולפי שהארץ נעשית מן המים לכך אפרש לקמן שתולדות הארץ מים ומאותן המים קודם העברת האש לאחר ההקפאה שנתן בהם כדפרישית נעשו טיט ורפש וכיצד קצב מן המים רפש וטיט הקפיא אש ומים ונעשו טיט ורפש והוקרשו ונעשה אדמה. הא למדת כי חלק הקב"ה את המים לג' חלקים, חלק אחד הקפיא ונעשה ממנו ארץ, וחלק ב' אצל ונעשה שמים וכל צבאם שהוציא אש ומים ולקמן אפרש לה, וחלק ג' הם המים העליונים ומים התחתונים שנאמר מי מדד בשעלו מים ושמים בזרת תכן וכל בשליש עפר הארץ:
+**שלש מים מרוח.** כלומר מרוח פיו נבראו המים כביכול בשר ודם יכול לעשות כן שמתלחלח הבל רוח פיו ונעשו מים, כך הקב"ה נפח והוציא מים מלחלוח רוחו עד אין חקר ומספר ומאותן המים חצב תהו ובהו, פיר"ס תהו זה קו ירוק המקיף את כל העולם כלו, ובהו זה חשך שנברא סביב העולם קודם עלות השחר וע"כ נקרא כן על כי עולה אותו השחור ויבא אור וזכר לדבר ונטה עליה קו תהו ואבני בהו. אלו אבנים מפולמות המשוקעות בתהום. ומהם המים זבים ויוצאים לעולם והמים ההם שהוציא מלחלוח רוח הקדש לכן תלאם באויר בחללו של עולם במאמר קדוש כמו שרוח עומד בחללו של עולם שנאמר ובין המים אשר מעל לרקיע על לא נאמר אלא מעל ונתן באותן מים מסו להקרישן פרזוור"א בלעז ובמקצתן נטה ארץ בארבע רוחות, פרש מהן ומתחן למעלה מזרח מערב צפוי ודרום והעביר אשו הגדולה ליבש אותן המים שנטה ומתח בהן את הארץ לארבע רוחותיה ובחום האש שהיה חזק יותר במקום אחד מבמקום אחר בכך נעשו מהם אבנים ירוקות מהם אדומות מהם שחורות מהם לבנות. וכן בו"ד יוכל לבשל כ"כ מים עד שיעשה השאר מחמת הרתוח דבר קשה כאבן וכן נראה דלכך יוצא האש מן האבנים. ולפי שהארץ נעשית מן המים לכך אפרש לקמן שתולדות הארץ מים ומאותן המים קודם העברת האש לאחר ההקפאה שנתן בהם כדפרישית נעשו טיט ורפש וכיצד קצב מן המים רפש וטיט הקפיא אש ומים ונעשו טיט ורפש והוקרשו ונעשה אדמה. הא למדת כי חלק הקב"ה את המים לג' חלקים, חלק אחד הקפיא ונעשה ממנו ארץ, וחלק ב' אצל ונעשה שמים וכל צבאם שהוציא אש ומים ולקמן אפרש לה, וחלק ג' הם המים העליונים ומים התחתונים שנאמר מי מדד בשעלו מים ושמים בזרת תכן וכל בשליש עפר הארץ:
 
 
 
@@ -49875,7 +49875,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:12:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/1:12:1)
 
 
-**ארבע אש ממים.**שהוציא מחלק השלישי של מים אש כיצד לאחר שתלאם באויר הגיה זוהר מזוהרו הטוב והנורא וזיהר במים ומכח אותו הזוהר יצא האש ואל תתמה איך יוציא האש מן המים שהרי בדעת בני אדם המועטת ניתן לעשות כך ולהוציא אש ממים כיצד מביא כלי זכוכית טהור מאותו זכוכית הנקרא ברי"ק בלעז וממלאו מים ונותנו בשמש בירח תמוז שכחה של חמה מתגבר ונעורת של פשתים סביב לכלי הזכוכית ויוצא אש מן המים אשר בזכוכית. ופיר"ס שמשים איסקא יוצאת בניצוצות היוצאות מן הכלי ומבעיר, ומאותו אש היוצא מן חלק שלישי מן המים ברא שמים ומלאכים וחיות ואופנים וכסא הכבוד וכל צבא מרום מלבד הכרוב המיוחד שבראו מאשו הגדולה. אך שאר צבאות מרום לא רצה לבראות מאשו הגדולה שמא יעמם אשם לאשו הגדולה כי אש אוכלה הוא. ורבותינו פירשו [יומא כ"א ע"ב, ע"ש] דשש אשות הן ואשו של הקב"ה אוכלה אש ובשעה שאמרו המלאכים מה אנוש כי תזכרנו וגו' הושיט הקב"ה בהם אצבעו הקטנה ושרפם וזש"ה כי ה' אלהיך אל קנא אש אוכלה הוא והיצירה של צבא מרום היו מג' התולדות אש ומים ורוח שנאמר עושה מלאכיו רוחות משרתיו אש לוהט. היינו דתנינן ומשלשתן יסד מעונו ולכן נקרא שמים שהיו מאש וממים, וגם לכך תולדות שמים אש שהאש עולה למעלה, וראיה לדבר שהרי כשתשים הקדרה על האש תהיה מבושלת יותר בקל מבזמן שהאש אצל הקדרה א"כ כח האש עולה תמיד. ושש ספירות הנותרות עוד לקמן אפרש להו שחתם בהם ששה קצוות הארץ בששה מינים שחלק בשמו הגדול של ג' אותיות יה"ו יו"ה הי"ו הו"י וי"ה וה"י. ופ"ר בספר צח ואשור אפרש שש ספירות הנותרות ה' עולמות וחתימת הקצוות הששית ואלו הן ה' עולמות, עולם הטרני, עולם הרברבנות, עולם המדע, עולם היצירה, עולם הנפש. ופירשו רבותינו עולם הטרני הוא לשון מהלל, ויש מפרשים לשון השתחויה כלומר שכבוד הקב"ה מלא כל העולם קול רוח ודבור ואם אין מקום להללו ולשבחו אנה ישבחוהו עליונים לכך ברא מעון וכסא וכרוב המיוחד על כסא כבודו יושב והזהיר מזוהר כסא כבודו מצד מערב שאין ענן פרוס לאותו צד, ובספר משנת מרכבה מפרש לה וזש"ה ויעש אלהים את הרקיע וגו' היינו מעון מיוחד ברקיע. עולם הרברבנות פ"ר הם המלאכים וחיות הקודש והאופנים. עולם המדע הוא נפש הבהמית כבהמה המכרת את קונה כך נראה באדם במרה והיא אדומה. עולם היצירה הוא שכר גיהנם ושכר ג"ע. עולם הנפש היא הנשמה שהיא מן העליונים ולכל חטא שאדם חוטא מתלכלכת בדעת הבהמי שבתוכו נעשית אדמה ונותנת דין למה נטתה ללכת אחרי דעת הבהמי שבתוכו, וזש"ה אם יהיו חטאיכם כשנים כשלג ילבינו וכתיב נכתם עונך לפני ואותה הנשמה נעשית מרוח אלהים שנאמר ויפח באפיו נשמת חיים וכך כל הנשמות יחדיו נעשו מרו"פ ובירר להן מקום לכל הנשמות אומה אומה לבדה ופירש להם אם ירצו לקבל התורה ולא רצו שום נשמות לקבלה לבד נשמתן של ישראל, וזש"ה וזרח משעיר למו הופיע מהר פארן ואתא מרבבות קדש וגו', ופירשו רבותינו דבנשמותן מיירי קרא ונשבעו יחד ג' הריעים גוף ונשמה ורוח הבהמי שלא יניחו זה את זה לכך כשהאדם ישן יוצאת נשמתו לחוץ וחוזרת דרך נחיריו והנה היא סמוכה לגופו וערה לפניו וכשהאדם רוצה להקיץ משנתו היא מעוררתו וכשהוא מקיץ בבהלה כשמקיצין אותו הנשמה ממהרת להכירו ולהכנס בתוך נחיריו ולכך אדם כשמקיץ משנתו בפתע פתאום הוא מתבהל ועי"כ שהנשמה יוצאת ומשוטטת אנה ואנה באים חלומות כי הולכת בדרך רחוק וחוזרת ומגדת לריעיה מה שמצאה ושראתה:
+**ארבע אש ממים.** שהוציא מחלק השלישי של מים אש כיצד לאחר שתלאם באויר הגיה זוהר מזוהרו הטוב והנורא וזיהר במים ומכח אותו הזוהר יצא האש ואל תתמה איך יוציא האש מן המים שהרי בדעת בני אדם המועטת ניתן לעשות כך ולהוציא אש ממים כיצד מביא כלי זכוכית טהור מאותו זכוכית הנקרא ברי"ק בלעז וממלאו מים ונותנו בשמש בירח תמוז שכחה של חמה מתגבר ונעורת של פשתים סביב לכלי הזכוכית ויוצא אש מן המים אשר בזכוכית. ופיר"ס שמשים איסקא יוצאת בניצוצות היוצאות מן הכלי ומבעיר, ומאותו אש היוצא מן חלק שלישי מן המים ברא שמים ומלאכים וחיות ואופנים וכסא הכבוד וכל צבא מרום מלבד הכרוב המיוחד שבראו מאשו הגדולה. אך שאר צבאות מרום לא רצה לבראות מאשו הגדולה שמא יעמם אשם לאשו הגדולה כי אש אוכלה הוא. ורבותינו פירשו [יומא כ"א ע"ב, ע"ש] דשש אשות הן ואשו של הקב"ה אוכלה אש ובשעה שאמרו המלאכים מה אנוש כי תזכרנו וגו' הושיט הקב"ה בהם אצבעו הקטנה ושרפם וזש"ה כי ה' אלהיך אל קנא אש אוכלה הוא והיצירה של צבא מרום היו מג' התולדות אש ומים ורוח שנאמר עושה מלאכיו רוחות משרתיו אש לוהט. היינו דתנינן ומשלשתן יסד מעונו ולכן נקרא שמים שהיו מאש וממים, וגם לכך תולדות שמים אש שהאש עולה למעלה, וראיה לדבר שהרי כשתשים הקדרה על האש תהיה מבושלת יותר בקל מבזמן שהאש אצל הקדרה א"כ כח האש עולה תמיד. ושש ספירות הנותרות עוד לקמן אפרש להו שחתם בהם ששה קצוות הארץ בששה מינים שחלק בשמו הגדול של ג' אותיות יה"ו יו"ה הי"ו הו"י וי"ה וה"י. ופ"ר בספר צח ואשור אפרש שש ספירות הנותרות ה' עולמות וחתימת הקצוות הששית ואלו הן ה' עולמות, עולם הטרני, עולם הרברבנות, עולם המדע, עולם היצירה, עולם הנפש. ופירשו רבותינו עולם הטרני הוא לשון מהלל, ויש מפרשים לשון השתחויה כלומר שכבוד הקב"ה מלא כל העולם קול רוח ודבור ואם אין מקום להללו ולשבחו אנה ישבחוהו עליונים לכך ברא מעון וכסא וכרוב המיוחד על כסא כבודו יושב והזהיר מזוהר כסא כבודו מצד מערב שאין ענן פרוס לאותו צד, ובספר משנת מרכבה מפרש לה וזש"ה ויעש אלהים את הרקיע וגו' היינו מעון מיוחד ברקיע. עולם הרברבנות פ"ר הם המלאכים וחיות הקודש והאופנים. עולם המדע הוא נפש הבהמית כבהמה המכרת את קונה כך נראה באדם במרה והיא אדומה. עולם היצירה הוא שכר גיהנם ושכר ג"ע. עולם הנפש היא הנשמה שהיא מן העליונים ולכל חטא שאדם חוטא מתלכלכת בדעת הבהמי שבתוכו נעשית אדמה ונותנת דין למה נטתה ללכת אחרי דעת הבהמי שבתוכו, וזש"ה אם יהיו חטאיכם כשנים כשלג ילבינו וכתיב נכתם עונך לפני ואותה הנשמה נעשית מרוח אלהים שנאמר ויפח באפיו נשמת חיים וכך כל הנשמות יחדיו נעשו מרו"פ ובירר להן מקום לכל הנשמות אומה אומה לבדה ופירש להם אם ירצו לקבל התורה ולא רצו שום נשמות לקבלה לבד נשמתן של ישראל, וזש"ה וזרח משעיר למו הופיע מהר פארן ואתא מרבבות קדש וגו', ופירשו רבותינו דבנשמותן מיירי קרא ונשבעו יחד ג' הריעים גוף ונשמה ורוח הבהמי שלא יניחו זה את זה לכך כשהאדם ישן יוצאת נשמתו לחוץ וחוזרת דרך נחיריו והנה היא סמוכה לגופו וערה לפניו וכשהאדם רוצה להקיץ משנתו היא מעוררתו וכשהוא מקיץ בבהלה כשמקיצין אותו הנשמה ממהרת להכירו ולהכנס בתוך נחיריו ולכך אדם כשמקיץ משנתו בפתע פתאום הוא מתבהל ועי"כ שהנשמה יוצאת ומשוטטת אנה ואנה באים חלומות כי הולכת בדרך רחוק וחוזרת ומגדת לריעיה מה שמצאה ושראתה:
 
 
 
@@ -49889,7 +49889,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:1:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:1:1)
 
 
-**עשרים ושתים וכו' יסוד שלש אמות,**כדפרישית לעיל בסמוך בפ' א':
+**עשרים ושתים וכו' יסוד שלש אמות,** כדפרישית לעיל בסמוך בפ' א':
 
 
 ###### Rasag on Sefer Yetzirah 2:1:2
@@ -49897,7 +49897,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:1:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:1:2)
 
 
-**אמות.**לשון עיקר התולדות:
+**אמות.** לשון עיקר התולדות:
 
 
 ###### Rasag on Sefer Yetzirah 2:1:3
@@ -49905,7 +49905,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:1:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:1:3)
 
 
-**יסודן כף זכות וכף חובה.**פר"ס נשמה היא מתולדת אש והיא התולדה של אש יצר טוב מאד והיא חמה ולחה כי היא בדם ולכך תולדות דם חם ולח, ויצה"ר נברא בטבע קר ולח שהוא תולדות המים, ולכך אדם שתולדתו הוא קר ויבש דרכו להיות צדיק גמור, ומי שתולדתו ממים שהוא קר ולח דינו להיות רשע גמור, ומי שתולדתו מאויר שהרוח שהוא כדבר הנלוש ומעורב וממוצע בינתים שדומה קצת לאש וקצת למים דינו להיות בינוני, וזהו כף זכות וכף חובה ולשון. ולשון פי' רבינו דבר הנלוש, ומי שתולדתו אש שהוא בשוה ביצר טוב אין נוטל שכר כמי שתולדתו מים ודינו להיות רשע גמור וכופה את יצרו. מעשה במיאינצ"א באיש אחד ושמו סוקרא"ט הגלילי שהבין בספר זה והיה מבחין בצורת האדם ובמעשיו כשרואה את דמות צורתו להודיעו מה מעשיו, ואמר סוקרא"ט [על צדיק אחד] שהוא גנב ורוצח ונואף, חזרו וספרו לאותו צדיק מה שאמר עליו אמר אותו צדיק ודאי הוא חכם גדול ובקי בצורות כי יש לי טורח גדול לכוף את יצרי המתגבר עלי מאד מאד:
+**יסודן כף זכות וכף חובה.** פר"ס נשמה היא מתולדת אש והיא התולדה של אש יצר טוב מאד והיא חמה ולחה כי היא בדם ולכך תולדות דם חם ולח, ויצה"ר נברא בטבע קר ולח שהוא תולדות המים, ולכך אדם שתולדתו הוא קר ויבש דרכו להיות צדיק גמור, ומי שתולדתו ממים שהוא קר ולח דינו להיות רשע גמור, ומי שתולדתו מאויר שהרוח שהוא כדבר הנלוש ומעורב וממוצע בינתים שדומה קצת לאש וקצת למים דינו להיות בינוני, וזהו כף זכות וכף חובה ולשון. ולשון פי' רבינו דבר הנלוש, ומי שתולדתו אש שהוא בשוה ביצר טוב אין נוטל שכר כמי שתולדתו מים ודינו להיות רשע גמור וכופה את יצרו. מעשה במיאינצ"א באיש אחד ושמו סוקרא"ט הגלילי שהבין בספר זה והיה מבחין בצורת האדם ובמעשיו כשרואה את דמות צורתו להודיעו מה מעשיו, ואמר סוקרא"ט [על צדיק אחד] שהוא גנב ורוצח ונואף, חזרו וספרו לאותו צדיק מה שאמר עליו אמר אותו צדיק ודאי הוא חכם גדול ובקי בצורות כי יש לי טורח גדול לכוף את יצרי המתגבר עלי מאד מאד:
 
 
 
@@ -49916,7 +49916,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:2:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:2:1)
 
 
-**חקקן.**פירוש עשה מהן דמות כתיבתן ובדרש דריש האותיות וצורתן למה כדאיתא בפרק הבונה:
+**חקקן.** פירוש עשה מהן דמות כתיבתן ובדרש דריש האותיות וצורתן למה כדאיתא בפרק הבונה:
 
 
 ###### Rasag on Sefer Yetzirah 2:2:2
@@ -49924,7 +49924,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:2:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:2:2)
 
 
-**חצבן.**פי' ר"ס שעשה מהן נשמה ומפעילות וגופניות, אותיות הו"י הן הנשמה שאין שום דבור והברה בלתן, כלומר נוטריקון הבא מאותיות הו"י אָה אוּ אִי ונוטריקון אֶה אֵי אוֹ יוצא מן הה' העשויה כמין פתח גג העליון, וסוף רגל דופן ימין ורגל שמאל הוא כמין ציר"י, ורגל ימיני באורך הוא כמין וֹ כזה ולכן משמשת לפעמים להברת אָה כמו עשה בנה קנה, ולפעמים להברת אֶה כמו תעשה יבנה ודומיהן, ולפעמים להברת אֹה כמו ראה ראינו, ולכך עשאן נשמה לפי שהן שמו של הקב"ה, ומן מפעילות הם, א"ב (ד') כ"ל מ"ן ש"ת, א' אעשה, (ד' דהא), כ' כעשות, ל' לעשות, מ' מעשות, וכן כולם מפעילות הן, גופניות כגון ח"ט גז"ע ק"צ ספ"ר, לכך עשה ט' מפעילות כנגד ז' כפולות ושתי אותיות של שם י"ה וי' גופניות כנגד י"ס. שקלן עשה האלפ"א ביתו"ת במשקל אחד כולן במנין אחד שכל ג' אותיות ג"פ כמנין האמצעות כדפי' בפ"ק. המירן בתחלה א' קודמת ואח"כ ב' ואח"כ ג' כדאיתא במנין אלפ"א ביתו"ת היוצרת בכח אמירה שנתן להם הקב"ה ולקמן אפרש לה. וצרפן באות הקודמת חבר כל שאר האותיות ולעשות באותיות כן שעשע הקב"ה בהן אלפים שנה קודם שנתנה:
+**חצבן.** פי' ר"ס שעשה מהן נשמה ומפעילות וגופניות, אותיות הו"י הן הנשמה שאין שום דבור והברה בלתן, כלומר נוטריקון הבא מאותיות הו"י אָה אוּ אִי ונוטריקון אֶה אֵי אוֹ יוצא מן הה' העשויה כמין פתח גג העליון, וסוף רגל דופן ימין ורגל שמאל הוא כמין ציר"י, ורגל ימיני באורך הוא כמין וֹ כזה ולכן משמשת לפעמים להברת אָה כמו עשה בנה קנה, ולפעמים להברת אֶה כמו תעשה יבנה ודומיהן, ולפעמים להברת אֹה כמו ראה ראינו, ולכך עשאן נשמה לפי שהן שמו של הקב"ה, ומן מפעילות הם, א"ב (ד') כ"ל מ"ן ש"ת, א' אעשה, (ד' דהא), כ' כעשות, ל' לעשות, מ' מעשות, וכן כולם מפעילות הן, גופניות כגון ח"ט גז"ע ק"צ ספ"ר, לכך עשה ט' מפעילות כנגד ז' כפולות ושתי אותיות של שם י"ה וי' גופניות כנגד י"ס. שקלן עשה האלפ"א ביתו"ת במשקל אחד כולן במנין אחד שכל ג' אותיות ג"פ כמנין האמצעות כדפי' בפ"ק. המירן בתחלה א' קודמת ואח"כ ב' ואח"כ ג' כדאיתא במנין אלפ"א ביתו"ת היוצרת בכח אמירה שנתן להם הקב"ה ולקמן אפרש לה. וצרפן באות הקודמת חבר כל שאר האותיות ולעשות באותיות כן שעשע הקב"ה בהן אלפים שנה קודם שנתנה:
 
 
 
@@ -49935,7 +49935,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:3:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:3:1)
 
 
-**מקומות.**פיר"ס אחה"ע בסוף הגרון. בומ"ף בשפה. גיכ"ק בשליש הלשון. דטלנ"ת בראש הלשון. זסשר"ץ בין השינים ובלשון נמוכה:
+**מקומות.** פיר"ס אחה"ע בסוף הגרון. בומ"ף בשפה. גיכ"ק בשליש הלשון. דטלנ"ת בראש הלשון. זסשר"ץ בין השינים ובלשון נמוכה:
 
 
 
@@ -49946,7 +49946,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:4:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:4:1)
 
 
-**עשרים ושתים וכו' בגלגל רל"א.**פי' מיוסדות כולם לעשות יצירה (הומוקולוס) שעושין גלגל ועיגול סביב הבריאה ומהלכין סביב העיגול ואומרין האלפ"א ביתו"ת רל"א שהרי יש בא' כ"ב אלפ"א ביתו"ת וכתבתים מן הצד וכן בב' וכן בכל האותיות סך הכל כ"ב פעמים הרי תס"ב ואינו מונה במשנתנו רק רל"א לפי שיש זוגות חציין דומות זו לזו כך פיר"ס. וסדר אמירת האלפ"א ביתו"ת סידר לנו בא' והמבין יבין לעשות כן בשאר האותיות, וכן כנגד (המפעילות) [הגופניות] ק"ץ גז"ע ח"ט ספ"ר שהם י' וי' פעמים כ"ב סך מניינן רכ"א:
+**עשרים ושתים וכו' בגלגל רל"א.** פי' מיוסדות כולם לעשות יצירה (הומוקולוס) שעושין גלגל ועיגול סביב הבריאה ומהלכין סביב העיגול ואומרין האלפ"א ביתו"ת רל"א שהרי יש בא' כ"ב אלפ"א ביתו"ת וכתבתים מן הצד וכן בב' וכן בכל האותיות סך הכל כ"ב פעמים הרי תס"ב ואינו מונה במשנתנו רק רל"א לפי שיש זוגות חציין דומות זו לזו כך פיר"ס. וסדר אמירת האלפ"א ביתו"ת סידר לנו בא' והמבין יבין לעשות כן בשאר האותיות, וכן כנגד (המפעילות) [הגופניות] ק"ץ גז"ע ח"ט ספ"ר שהם י' וי' פעמים כ"ב סך מניינן רכ"א:
 
 
 ###### Rasag on Sefer Yetzirah 2:4:2
@@ -49954,7 +49954,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:4:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:4:2)
 
 
-**וחוזר גלגל פנים ואחור,**פיר"ס פעמים מקדים א' לב' ופעמים מקדים ב' לא'. וכן לקמן פירש ז' כפולות, פר"ס המליך בג"ד כפר"ת וכו' ואח"כ המליך גב"ד כפר"ת וכו' וכן י"ב פשוטות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק. וי"מ חוזר הגלגל פנים ואחור שנתן הבורא כח לאותיות שאדם בורא ברייתו מקרקע בתולה מגבלו וקוברו בקרקע ועושה עגול וגלגל סביב הבריאה ואומר בכל היקף והיקף אלפ"א בית"א אחת וכן ג' ד' תס"ב פעמים ואם הולך לפנים הבריאה עולה בחיים על יד כח אמירת האותיות שנתן בהם הקב"ה כח, ואם ירצה לסתור מה שברא חוזר לאחוריו סביב באמירת האותיות ותשקע מאליה הבריה ותמות, וכן אירע מעשה לפני ריב"א ותלמידיו שעסקו בספר יצירה ורצו לבראות בריה וטעו בהליכתן והלכו לאחוריהן עד שנשתקעו בארץ עד טבורן בכח האותיות ולא היו יכולין לצאת וצעקו והקול נשמע לפני ריב"א ואמר להם אמרו האותיות מאלפ"א ביתו"ת ותלכו לפנים כמו שהלכתם לאחור וכן עשו ויצאו:
+**וחוזר גלגל פנים ואחור,** פיר"ס פעמים מקדים א' לב' ופעמים מקדים ב' לא'. וכן לקמן פירש ז' כפולות, פר"ס המליך בג"ד כפר"ת וכו' ואח"כ המליך גב"ד כפר"ת וכו' וכן י"ב פשוטות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק. וי"מ חוזר הגלגל פנים ואחור שנתן הבורא כח לאותיות שאדם בורא ברייתו מקרקע בתולה מגבלו וקוברו בקרקע ועושה עגול וגלגל סביב הבריאה ואומר בכל היקף והיקף אלפ"א בית"א אחת וכן ג' ד' תס"ב פעמים ואם הולך לפנים הבריאה עולה בחיים על יד כח אמירת האותיות שנתן בהם הקב"ה כח, ואם ירצה לסתור מה שברא חוזר לאחוריו סביב באמירת האותיות ותשקע מאליה הבריה ותמות, וכן אירע מעשה לפני ריב"א ותלמידיו שעסקו בספר יצירה ורצו לבראות בריה וטעו בהליכתן והלכו לאחוריהן עד שנשתקעו בארץ עד טבורן בכח האותיות ולא היו יכולין לצאת וצעקו והקול נשמע לפני ריב"א ואמר להם אמרו האותיות מאלפ"א ביתו"ת ותלכו לפנים כמו שהלכתם לאחור וכן עשו ויצאו:
 
 
 ###### Rasag on Sefer Yetzirah 2:4:3
@@ -49962,7 +49962,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:4:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:4:3)
 
 
-**וזה סימן אם לטובה וכו',**פיר"ס שאותיות ענג הפוכות מאותיות נגע, כך באמירתו לפנים יוצאה צורה ובחזרתו לאחור בכל עת תשקע הצורה בארץ, ופיר"ס וז"ל אם תתן דעתך בזה הספר לטובה להרבות עלוי המקום מענג ואם לרעה מנגע כי אין רעה מנגע:
+**וזה סימן אם לטובה וכו',** פיר"ס שאותיות ענג הפוכות מאותיות נגע, כך באמירתו לפנים יוצאה צורה ובחזרתו לאחור בכל עת תשקע הצורה בארץ, ופיר"ס וז"ל אם תתן דעתך בזה הספר לטובה להרבות עלוי המקום מענג ואם לרעה מנגע כי אין רעה מנגע:
 
 
 
@@ -49973,7 +49973,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:1)
 
 
-**כיצד שקלן.**פירש ר"ס עשאן במשקל חציין של אותיות, וחציין ראשונה קודם לל' כולן טובות ואחר למ"ד כולן רעות:
+**כיצד שקלן.** פירש ר"ס עשאן במשקל חציין של אותיות, וחציין ראשונה קודם לל' כולן טובות ואחר למ"ד כולן רעות:
 
 
 ###### Rasag on Sefer Yetzirah 2:5:2
@@ -49981,7 +49981,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:2)
 
 
-**והמירן א' עם כולן.**פר"ס כשעשה אלפ"א ביתו"ת היוצרות נתן בתחילה אלפ"א ביתו"ת, א' עם כל האותיות כלומר בתחלה א"ב ב"ג ג"ד ד"ה ה"ו וכו' ומסיימת ת"א, ובשניה מתחלת א"ג ב"ד ג"ה וכו' ומסיימת ת"ב. וכתבתי בסימן, ראשונות נכתבות עם סדר א"ב, וזה, עשה אלפ"א בית"א א"ת ב"ש, ואח"כ א"ט ב"ח וכו' ואחרונה א"ל ב"ת וכו' וקבל מרבו שאומרים א"ל ב"ת קודם, לכן אחר א"ב הנכתבה א"ב ב"ג כתבתיה וכו'. וכן ב' עם כולן, כשהמליך הב' לעשות אלפ"א בית"א ב"ת ג"ש ד"ר ה"ק וכו' ומסתיימא ל"א נתן ב' בתחלת כל האותיות בתחלת אלפ"א ביתו"ת כגון ב"א וכו' ואחריו ב"ד ואחריו ב"ה וכו' וכן כולן. ומאותן האלפ"א ביתו"ת יוצאות האלפ"א ביתו"ת הנזכרות שהמליך עליהן ב' כדפירשתי והמבין יבין לעשות מכל האלפ"א ביתו"ת כמו שעשיתי וכתבתי באות הא':
+**והמירן א' עם כולן.** פר"ס כשעשה אלפ"א ביתו"ת היוצרות נתן בתחילה אלפ"א ביתו"ת, א' עם כל האותיות כלומר בתחלה א"ב ב"ג ג"ד ד"ה ה"ו וכו' ומסיימת ת"א, ובשניה מתחלת א"ג ב"ד ג"ה וכו' ומסיימת ת"ב. וכתבתי בסימן, ראשונות נכתבות עם סדר א"ב, וזה, עשה אלפ"א בית"א א"ת ב"ש, ואח"כ א"ט ב"ח וכו' ואחרונה א"ל ב"ת וכו' וקבל מרבו שאומרים א"ל ב"ת קודם, לכן אחר א"ב הנכתבה א"ב ב"ג כתבתיה וכו'. וכן ב' עם כולן, כשהמליך הב' לעשות אלפ"א בית"א ב"ת ג"ש ד"ר ה"ק וכו' ומסתיימא ל"א נתן ב' בתחלת כל האותיות בתחלת אלפ"א ביתו"ת כגון ב"א וכו' ואחריו ב"ד ואחריו ב"ה וכו' וכן כולן. ומאותן האלפ"א ביתו"ת יוצאות האלפ"א ביתו"ת הנזכרות שהמליך עליהן ב' כדפירשתי והמבין יבין לעשות מכל האלפ"א ביתו"ת כמו שעשיתי וכתבתי באות הא':
 
 
 ###### Rasag on Sefer Yetzirah 2:5:3
@@ -49989,7 +49989,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:3)
 
 
-**חוזרת חלילה.**פר"ס לשון מחול כלומר שהולך כבמחול כשרוצה לבראות, וחוזרת לקדמותה על החזרת המחול, ושמעתי כי אבן עזרא ברא בריה לפני ר"ת ואמר ראו מה שנתן הקב"ה באותיות הקדושות ואמר חזור (פנים) לאחור וחזרה לקדמותה:
+**חוזרת חלילה.** פר"ס לשון מחול כלומר שהולך כבמחול כשרוצה לבראות, וחוזרת לקדמותה על החזרת המחול, ושמעתי כי אבן עזרא ברא בריה לפני ר"ת ואמר ראו מה שנתן הקב"ה באותיות הקדושות ואמר חזור (פנים) לאחור וחזרה לקדמותה:
 
 
 ###### Rasag on Sefer Yetzirah 2:5:4
@@ -49997,7 +49997,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:4](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:5:4)
 
 
-**כל הדבור, היוצא מהם.**פר"ס שאין שום דבור אלא בהברת האותיות א"ה א"י א"ו והן יוצאות מאותיות הו"י שהן נשמה כדפירשתי לעיל. ולכן יש להן ולאמירתן כח מאת הבורא ית' לעשות היצור ולתת לה חיות ונשמה וזהו ששנינו ונמצא כל היצור יוצא בשם אחד. וי"מ (פר"ס) שבכל מעשה בראשית שנאמר יהי אור יהי רקיע שזהו שם אחד של הקב"ה יהי:
+**כל הדבור, היוצא מהם.** פר"ס שאין שום דבור אלא בהברת האותיות א"ה א"י א"ו והן יוצאות מאותיות הו"י שהן נשמה כדפירשתי לעיל. ולכן יש להן ולאמירתן כח מאת הבורא ית' לעשות היצור ולתת לה חיות ונשמה וזהו ששנינו ונמצא כל היצור יוצא בשם אחד. וי"מ (פר"ס) שבכל מעשה בראשית שנאמר יהי אור יהי רקיע שזהו שם אחד של הקב"ה יהי:
 
 
 
@@ -50008,7 +50008,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:6:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:6:1)
 
 
-**ה"ג יצר ממש מתהו.**פיר"ס שיצר מרוח שהוא תהו מים וממים אש ומהם נעשו עמודי ארץ ושמים וכל צבאם. וי"מ שיצר בריותיו ונתן בהם חיות בהבל אמירת האותיות שהוא תהו בלי ממשות:
+**ה"ג יצר ממש מתהו.** פיר"ס שיצר מרוח שהוא תהו מים וממים אש ומהם נעשו עמודי ארץ ושמים וכל צבאם. וי"מ שיצר בריותיו ונתן בהם חיות בהבל אמירת האותיות שהוא תהו בלי ממשות:
 
 
 ###### Rasag on Sefer Yetzirah 2:6:2
@@ -50016,7 +50016,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:6:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:6:2)
 
 
-**ועשה עמודים גדולים מאויר שאינו נתפס,**שנאמר תולה ארץ על בלי מה. פיר"ס על יו"ד ספירות שהם בלימה. ולשון צופה ומימר, פיר"ס שצופה הקב"ה איזה מהן יעשה מפעילות וגופניות. וממיר מה ישתמעון בהשתנות תמורתן של אותיות שקרא לארץ ארץ, וכן לכל בריותיו ברייתם תמורים ומשונים זה מזה באותיות איך שהם:
+**ועשה עמודים גדולים מאויר שאינו נתפס,** שנאמר תולה ארץ על בלי מה. פיר"ס על יו"ד ספירות שהם בלימה. ולשון צופה ומימר, פיר"ס שצופה הקב"ה איזה מהן יעשה מפעילות וגופניות. וממיר מה ישתמעון בהשתנות תמורתן של אותיות שקרא לארץ ארץ, וכן לכל בריותיו ברייתם תמורים ומשונים זה מזה באותיות איך שהם:
 
 
 ###### Rasag on Sefer Yetzirah 2:6:3
@@ -50024,7 +50024,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:6:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/2:6:3)
 
 
-**וסימן לדבר כ"ב חפצים וגוף אחד,**פיר"ס סימן לדבר שהכל בראם שעולה אותיות שתי שמותיו אהי"ה הוי"ה ושנוי אותיות של אלו הן א"י ה"ו וגימ' שלהן כ"ב כנגד כ"ב אותיות, וכנגד כל החפצים שבעולם שהן כ"ב, ג' ז' וי"ב סך כ"ב בעולם בשנה בנפש, ג' ראש בטן וגויה ז' שערים בראש וי"ב מנהיגים, וכן ג' בתלי וז' כוכבים וי"ב מזלות, וכן שנה קור וחום ורויה וז' ימים וי"ב חדשים. וזהו סימן מן הבורא שאותיות שלו עולין כ"ב, וברא כל אלו החפצים שהם כ"ב, ולקמן מפרש להו כל החפצים שהם כ"ב כל אחד על דגלו ועל מקומו:
+**וסימן לדבר כ"ב חפצים וגוף אחד,** פיר"ס סימן לדבר שהכל בראם שעולה אותיות שתי שמותיו אהי"ה הוי"ה ושנוי אותיות של אלו הן א"י ה"ו וגימ' שלהן כ"ב כנגד כ"ב אותיות, וכנגד כל החפצים שבעולם שהן כ"ב, ג' ז' וי"ב סך כ"ב בעולם בשנה בנפש, ג' ראש בטן וגויה ז' שערים בראש וי"ב מנהיגים, וכן ג' בתלי וז' כוכבים וי"ב מזלות, וכן שנה קור וחום ורויה וז' ימים וי"ב חדשים. וזהו סימן מן הבורא שאותיות שלו עולין כ"ב, וברא כל אלו החפצים שהם כ"ב, ולקמן מפרש להו כל החפצים שהם כ"ב כל אחד על דגלו ועל מקומו:
 
 
 
@@ -50038,7 +50038,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:1:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:1:1)
 
 
-**שלש אמות.**פיר' לעיל שלכך קראן אמות שהן עיקר תולדות שמו"א:
+**שלש אמות.** פיר' לעיל שלכך קראן אמות שהן עיקר תולדות שמו"א:
 
 
 ###### Rasag on Sefer Yetzirah 3:1:2
@@ -50046,7 +50046,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:1:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:1:2)
 
 
-**זכות.**פי' לעיל:
+**זכות.** פי' לעיל:
 
 
 ###### Rasag on Sefer Yetzirah 3:1:3
@@ -50054,7 +50054,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:1:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:1:3)
 
 
-**לשון.**דבר הנילוש והמעורב:
+**לשון.** דבר הנילוש והמעורב:
 
 
 
@@ -50065,7 +50065,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:1)
 
 
-**שלש אמות אמ"ש סוד גדול ומופלא.**פיר"ס אמ"ש הוא שם גדול ב"ה ובו יכולין להשתמש באמירתו וללכת יחף על האש:
+**שלש אמות אמ"ש סוד גדול ומופלא.** פיר"ס אמ"ש הוא שם גדול ב"ה ובו יכולין להשתמש באמירתו וללכת יחף על האש:
 
 
 ###### Rasag on Sefer Yetzirah 3:2:2
@@ -50073,7 +50073,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:2)
 
 
-**וחתום בשש טבעות.**פיר"ס שלש של אמ"ש מתחלק לששה פנים ובסמוך אפרש להו:
+**וחתום בשש טבעות.** פיר"ס שלש של אמ"ש מתחלק לששה פנים ובסמוך אפרש להו:
 
 
 ###### Rasag on Sefer Yetzirah 3:2:3
@@ -50081,7 +50081,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:3)
 
 
-**יוצאים אש ומים.**פי' בפ"ב כשאמר שי"ן שרקה ועלתה למעלה וכשאמר מ"ם דממו מים למטה ושקע הרוח בינתים ולו קצת מתולדות האש שהוא חם וקצת מתולדות המים שהוא קר.
+**יוצאים אש ומים.** פי' בפ"ב כשאמר שי"ן שרקה ועלתה למעלה וכשאמר מ"ם דממו מים למטה ושקע הרוח בינתים ולו קצת מתולדות האש שהוא חם וקצת מתולדות המים שהוא קר.
 
 
 ###### Rasag on Sefer Yetzirah 3:2:4
@@ -50089,7 +50089,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:4](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:4)
 
 
-**ה"ג ומחותל בהן זכר ונקבה.**ופיר"ס אש שהוא זכר עולה למעלה לעולם וגם חומו יותר למעלה מלמטה וסימן לדבר קדרה על האש ומים נקבה ויורדין למטה ולכן כשהמים בתוך הענן שהוא של אש ומתאוה הענן לעלות כדרך תולדות האש והמים מתאוין לרדת כדרך תולדות נקבה, ואז הרוח שהוא ממוצע בינתים ומחותל בו זכר ונקבה מעלה אותם לעננים בע"כ של מים למעלה עד לרקיע. ואך לעולם אין הרוח למעלה מעננים. וע"ז פר"ס מה שאנו שומעים ברקים ורעמים היינו מצפייתן של הקב"ה נראו הברקים ומצוה את הרוחות להוליך את העננים ומשמיעים קול כקול שבט המכה על האויר והומה ואינו נראה. ולעולם אין צפייתן אלא בקיץ שהבורא ית' צופה ומביט אל הארץ ומרחם עליה מפני שהיא תאבה למים לפיכך לעולם לא יהיו בימות הגשמים לא רעמים ולא ברקים.
+**ה"ג ומחותל בהן זכר ונקבה.** ופיר"ס אש שהוא זכר עולה למעלה לעולם וגם חומו יותר למעלה מלמטה וסימן לדבר קדרה על האש ומים נקבה ויורדין למטה ולכן כשהמים בתוך הענן שהוא של אש ומתאוה הענן לעלות כדרך תולדות האש והמים מתאוין לרדת כדרך תולדות נקבה, ואז הרוח שהוא ממוצע בינתים ומחותל בו זכר ונקבה מעלה אותם לעננים בע"כ של מים למעלה עד לרקיע. ואך לעולם אין הרוח למעלה מעננים. וע"ז פר"ס מה שאנו שומעים ברקים ורעמים היינו מצפייתן של הקב"ה נראו הברקים ומצוה את הרוחות להוליך את העננים ומשמיעים קול כקול שבט המכה על האויר והומה ואינו נראה. ולעולם אין צפייתן אלא בקיץ שהבורא ית' צופה ומביט אל הארץ ומרחם עליה מפני שהיא תאבה למים לפיכך לעולם לא יהיו בימות הגשמים לא רעמים ולא ברקים.
 
 
 ###### Rasag on Sefer Yetzirah 3:2:5
@@ -50097,7 +50097,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:5](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:2:5)
 
 
-**ויס"ג מתחלקים זכר ונקבה,**ופיר' כל דבר שבעולם בין כוכבים בין מזלות בין כל דבר בעולם ובריות בארץ ובימים זכרים ונקבות הם וכן כל הפירות והצמחים:
+**ויס"ג מתחלקים זכר ונקבה,** ופיר' כל דבר שבעולם בין כוכבים בין מזלות בין כל דבר בעולם ובריות בארץ ובימים זכרים ונקבות הם וכן כל הפירות והצמחים:
 
 
 
@@ -50108,7 +50108,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:3:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:3:1)
 
 
-**שלש אמות הן שמים נבראו תחלה מאש.**פיר"ס מאש שיצא מן המים כמו שמפרש בפ"ק, אויר נברא מרוח. מרוח אלהים חיים נעשה רוח שהוא אויר:
+**שלש אמות הן שמים נבראו תחלה מאש.** פיר"ס מאש שיצא מן המים כמו שמפרש בפ"ק, אויר נברא מרוח. מרוח אלהים חיים נעשה רוח שהוא אויר:
 
 
 ###### Rasag on Sefer Yetzirah 3:3:2
@@ -50116,7 +50116,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:3:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:3:2)
 
 
-**בינתים בין האש ובין המים,**ויש לו משתי תולדותיהן שהוא חם ולח:
+**בינתים בין האש ובין המים,** ויש לו משתי תולדותיהן שהוא חם ולח:
 
 
 ###### Rasag on Sefer Yetzirah 3:3:3
@@ -50124,7 +50124,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:3:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:3:3)
 
 
-**בנפש ראש נברא.**מאש נקל להבין שכשתכסה עיניך שלא יבא עליו אויר והוא נסתם ותזיז אותן דומה לך שיש אש בתוכן במראיתן, בטן ממים והוא קר ממאכל וממשתה של גויה:
+**בנפש ראש נברא.** מאש נקל להבין שכשתכסה עיניך שלא יבא עליו אויר והוא נסתם ותזיז אותן דומה לך שיש אש בתוכן במראיתן, בטן ממים והוא קר ממאכל וממשתה של גויה:
 
 
 
@@ -50135,7 +50135,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:1)
 
 
-**שלש אמות חקקן.**פי' לעיל עשה דמות צורתן:
+**שלש אמות חקקן.** פי' לעיל עשה דמות צורתן:
 
 
 ###### Rasag on Sefer Yetzirah 3:5:2
@@ -50143,7 +50143,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:2)
 
 
-**חצבן**באמירתן,
+**חצבן** באמירתן,
 
 
 ###### Rasag on Sefer Yetzirah 3:5:3
@@ -50151,7 +50151,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:3)
 
 
-**וצרפן.**שהמליך פעמים שי"ן קודמת ופעמים מ' ופעמים א':
+**וצרפן.** שהמליך פעמים שי"ן קודמת ופעמים מ' ופעמים א':
 
 
 ###### Rasag on Sefer Yetzirah 3:5:4
@@ -50159,7 +50159,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:4](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:5:4)
 
 
-**וצר בהן.**ע"י הצירוף באמירתן שלש בעולם ושלש בשנה ושלש בנפש ומפרש והולך כיצד המליך אות א' וכו':
+**וצר בהן.** ע"י הצירוף באמירתן שלש בעולם ושלש בשנה ושלש בנפש ומפרש והולך כיצד המליך אות א' וכו':
 
 
 
@@ -50170,7 +50170,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:6:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:6:1)
 
 
-**כיצד המליך אות א' ברוח וקשר לו כתר.**פיר"ס שהמליכה והושיבה בראש תיבתן:
+**כיצד המליך אות א' ברוח וקשר לו כתר.** פיר"ס שהמליכה והושיבה בראש תיבתן:
 
 
 ###### Rasag on Sefer Yetzirah 3:6:2
@@ -50178,7 +50178,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:6:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:6:2)
 
 
-**וצרפן זה עם זה.**שחבר האותיות זו בזו, ובצד הא' אמ"ש, והשני אש"ם, וכן המליך מ"ם ושי"ן:
+**וצרפן זה עם זה.** שחבר האותיות זו בזו, ובצד הא' אמ"ש, והשני אש"ם, וכן המליך מ"ם ושי"ן:
 
 
 ###### Rasag on Sefer Yetzirah 3:6:3
@@ -50186,7 +50186,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:6:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/3:6:3)
 
 
-**זכר ונקבה.**פיר"ס דע לך כי יש אויר בעולם מוליד ומצמיח זכרים, וגם יש מצמיח נקבות בין בפירות בין בבריות, ויש רויה בשנה מולדת ומפרה בין זכרים בין נקבות. וכן בעולם כשהשי"ן בתחלת התיבה ואין מ"ם סמוכה לה בסופה זכר, ושש טבעות האמור למעלה אלו הן אמ"ש אש"ם מא"ש מש"א שמ"א שא"ם:
+**זכר ונקבה.** פיר"ס דע לך כי יש אויר בעולם מוליד ומצמיח זכרים, וגם יש מצמיח נקבות בין בפירות בין בבריות, ויש רויה בשנה מולדת ומפרה בין זכרים בין נקבות. וכן בעולם כשהשי"ן בתחלת התיבה ואין מ"ם סמוכה לה בסופה זכר, ושש טבעות האמור למעלה אלו הן אמ"ש אש"ם מא"ש מש"א שמ"א שא"ם:
 
 
 
@@ -50200,7 +50200,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:1:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:1:1)
 
 
-**שבע כפולות בג"ד כפר"ת.**פיר"ס לכך נקראו כפולות לפי שפעמים הן דגושות ופעמים הן רפויות ולפי שיש בהן תמורות נתיסדו בהן דברים שיש להן תמורות ובדגשות נבראו הדברים החזקים כגון חיים שלום עושר זרע חן ממשלה חכמה וברפויות נבראו תמורתן שהן לשון קל. ופיר"ס שהן ותמורתן באין ע"י שברא בז' כפולות ז' כוכבים ששמם שצ"ם חנכ"ל ולקמן מפרש להו והן גלגל שלהן תחת התל"י שהוא כמין עקרב וכמין נחש עקלתון ונברא משלש אמות אש ומים ורוח, כי עשה לו הקב"ה ראש וזנב ונטהו ברקיע רביעי במעון החמה והעוקל שלו באמצעו, ולקמן בעז"ה אפרשנו על תלי בעולם כמלך על כסאו וכל הכוכבים והמזלות אדוקים בו והוא נתמנה מלך לנהגם בין בטוב בין ברע והוא המכהה אורן של כוכבים ומוליך ומביא הכל ממזרח למערב וממערב למזרח, והוא המחזר הכוכבים לאחור. והוא המיישרן הלוך ישר ועל ידו מתגלגלים הז' כוכבים שהם שצ"מ חנכ"ל וכן שנינו לקמן שלשה ע"ג שבעה, ולכל אחד מן הז' כוכבים יש להן חבורה בכוכבים וחכמי המזלות מכירין אותן, והז' כוכבים מושלין על הי"ב מזלות וכן שנינו לקמן שבעה ע"ג שנים עשר, והז' כוכבים וגלגליהן מאחרין גלגולם כנגד י"ב מזלות וגלגוליהם משל לשני גלגלים הנתונין זב"ז א' גלגל קטן שיש לו ז' ירכים ואחד גלגל גדול שיש לו י"ב ובהקיפן גלגל של ז' ניקף עם גלגל י"ב בשוה. והי"ב מזלות תהלוכם שוה אך הז' כוכבים אין תהלוכם שוה לפי שיש לכוכב א' כדור גדול המחברו ופעמים שמהלך כוכב טוב כנגד מזל רע ונעשה תמורה ורע הוא ופעמים שמקצת כוכב תהלוכו במזל טוב ומקצתו האחר במזל רע ולאדם שיהיה לו אותו מזל יהיה לו בראשונה טוב ולאחריתו רע ואם להפך להפך, ואם שני כוכבים יתחילו בבית אחד והם להקניט זה כנגד זה כגון חיים ומות יהיה האדם חולה, ובכך חכמי המזלות יודעים כמה פעמים יהיו חולים ומתי ימותו, ואעפ"כ אדון יחיד אמ"נ מושל בכולן וממלט אותן ע"י תפלה ותשובה ואין הכל תלוי במזלות וכן ארז"ל אין מזל לישראל:
+**שבע כפולות בג"ד כפר"ת.** פיר"ס לכך נקראו כפולות לפי שפעמים הן דגושות ופעמים הן רפויות ולפי שיש בהן תמורות נתיסדו בהן דברים שיש להן תמורות ובדגשות נבראו הדברים החזקים כגון חיים שלום עושר זרע חן ממשלה חכמה וברפויות נבראו תמורתן שהן לשון קל. ופיר"ס שהן ותמורתן באין ע"י שברא בז' כפולות ז' כוכבים ששמם שצ"ם חנכ"ל ולקמן מפרש להו והן גלגל שלהן תחת התל"י שהוא כמין עקרב וכמין נחש עקלתון ונברא משלש אמות אש ומים ורוח, כי עשה לו הקב"ה ראש וזנב ונטהו ברקיע רביעי במעון החמה והעוקל שלו באמצעו, ולקמן בעז"ה אפרשנו על תלי בעולם כמלך על כסאו וכל הכוכבים והמזלות אדוקים בו והוא נתמנה מלך לנהגם בין בטוב בין ברע והוא המכהה אורן של כוכבים ומוליך ומביא הכל ממזרח למערב וממערב למזרח, והוא המחזר הכוכבים לאחור. והוא המיישרן הלוך ישר ועל ידו מתגלגלים הז' כוכבים שהם שצ"מ חנכ"ל וכן שנינו לקמן שלשה ע"ג שבעה, ולכל אחד מן הז' כוכבים יש להן חבורה בכוכבים וחכמי המזלות מכירין אותן, והז' כוכבים מושלין על הי"ב מזלות וכן שנינו לקמן שבעה ע"ג שנים עשר, והז' כוכבים וגלגליהן מאחרין גלגולם כנגד י"ב מזלות וגלגוליהם משל לשני גלגלים הנתונין זב"ז א' גלגל קטן שיש לו ז' ירכים ואחד גלגל גדול שיש לו י"ב ובהקיפן גלגל של ז' ניקף עם גלגל י"ב בשוה. והי"ב מזלות תהלוכם שוה אך הז' כוכבים אין תהלוכם שוה לפי שיש לכוכב א' כדור גדול המחברו ופעמים שמהלך כוכב טוב כנגד מזל רע ונעשה תמורה ורע הוא ופעמים שמקצת כוכב תהלוכו במזל טוב ומקצתו האחר במזל רע ולאדם שיהיה לו אותו מזל יהיה לו בראשונה טוב ולאחריתו רע ואם להפך להפך, ואם שני כוכבים יתחילו בבית אחד והם להקניט זה כנגד זה כגון חיים ומות יהיה האדם חולה, ובכך חכמי המזלות יודעים כמה פעמים יהיו חולים ומתי ימותו, ואעפ"כ אדון יחיד אמ"נ מושל בכולן וממלט אותן ע"י תפלה ותשובה ואין הכל תלוי במזלות וכן ארז"ל אין מזל לישראל:
 
 
 
@@ -50211,7 +50211,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:2:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:2:1)
 
 
-**כפולות כו' שבע ולא שש.**פיר"ס דפירושו כנגד ז' קצוות ד' רוחות ולמעלה ולמטה והיכל הקדש באמצע. ופיר"ס ה"ג שבע ולא שש שש צלעות לששה סדרים והיכל וכו' וה"פ לכך בראו בז' ולא בו' כנגד שש צלעות שהן ו' עמודים שהן ממים ואויר שאינו נתפס והעמודים הם שנים למזרח ושנים למערב ואחד לדרום ואחד לצפון. ובין העמודים ו' הפסקות והם קרואים סדרים ובצפון ובדרום יש עמודים הנקראים קוטבי צפון וקוטבי דרום והסדר של הגלגל בתוך תוכו ומתגלגל תוכו ממזרח למערב לעולם. ולכן הז' אשר בסדר אינם זזים לעולם חוץ מן הקוטב. ולכך עגלה נראית תמיד בצפון ועקרב בדרום. אך הי"ב מזלות שהן בין מזרח למערב משתנים שהם מתגלגלים לעולם ממזרח למערב ולכך מים שהן במערב הגלגל מוליכם למזרח. ועל כן כל הנהרות והמעיינות נובעים ממזרח והולכים למערב אל הים. ומשם הם שבים ללכת. וכן התהום ע"י הגלגל. ואותן שש הצלעות עם סדריהן למטה הן המקיפין את התהום כי העולם ככפה והגלגל אינו זז ממקומו כי הוא העולם עומד תמיד והגלגל שבקוטב צפון ודרום העגלה לצד צפוני לעולם ואינו זז כדפירשתי: והנה תצייר צלעות וסדרים קוטב צפון ודרום ותלי אשר על שבע כוכבים שהם שצ"ם חנכ"ל, ועל כי העולם אינו בנוי אלא מחציו ולצד צפוני ולכך העגלה אשר בצפון נראית לנו והעקרב אינו נראה לעולם וחכמי המזלות אינן מכירין את העגלה. והחמה בקיץ מקפת מקרן מזרחית צפונית דרך חצי העולם שהוא פאת מואב עד קרן מערבית צפונית ובחורף הוא מושך קצת לצד הדרום עד העליה השביעית שהיא עקרב ולכך הקור והשלג נתון בצפוני שנאמר וממזרים קרה. ובקיץ שהחמה משוכה לצד צפוני מתחמם העולם, ובחורף שמושכת החמה לצד דרומי קור בעולם הבנוי בצפוני, ופיר"ס דלכך העולם בנוי לצד צפון לפי שאין שום בריה יכולה לעמוד לצד דרומי מפני רב החום שבו ראש התלי שהוא של אש כמו שאפרש לקמן. ובחצי של עולם הוא פאתי מואב. ויש שם בור עמוק ביותר ואבן גדולה סמוכה לו והיא גדולה ביותר. ובתקופת תמוז בחצי היום שהחמה בראש כל אדם אין שום צל בשולי הבור ולא סביב לאבן. ומפאתי מואב לסוף העולם יש שבע ראות עין, ופיר"ס דאקרי ראות עין כוכב רחוק הנראה לו, וראיה ראשונה מפאתי מואב עד ערביא, שניה לספרד, (שלישית רביעית ששית חסר כאן). חמישית בארץ האיים בעיר גינשישטר"א. שביעית עגלה שהיא בצפון ובסופו. והיכל הקדש בתוך נושא את כולן. פיר"ס (אותו) בציור עגול, המצוייר הוא גלגל עולם וצלעותיו וסדריו נתונים בתהום מכל צד וא"כ אמציעתו הוא העליון והוא בנוי שרפרף ע"ג שרפרף עד למעלה. וכשהקב"ה מתרצה בתפלת עבדיו ממיך שכינתו לשרפרף התחתון וכשהוא קץ בהם בפשעם עולה לשרפרף העליון שנאמר ועליה למרום שובה ומשם הוא נושא את כולם שלא כדרך הנשאים, ולשבר האוזן כתבתי זה. ואל תתמה שהעולם בנוי כאגנא, בשר ודם כשעושה כפה באבן העליון הוא המפתח ומסדיק כל הכפה כך להבדיל אלף אלפים היכל שהוא מאמרו ומרום על כל כפות העולם מחזקת את כל העולם ומשאו [*כ"ה בנ"י] בשכמל"ו בכי"מ. במשנה בספר מרכבה מפרש ברוך כבודו של בורא ממקומו שהוא זורח על כרוב המיוחד מצד מערבי שאין שם פרשז ענן:
+**כפולות כו' שבע ולא שש.** פיר"ס דפירושו כנגד ז' קצוות ד' רוחות ולמעלה ולמטה והיכל הקדש באמצע. ופיר"ס ה"ג שבע ולא שש שש צלעות לששה סדרים והיכל וכו' וה"פ לכך בראו בז' ולא בו' כנגד שש צלעות שהן ו' עמודים שהן ממים ואויר שאינו נתפס והעמודים הם שנים למזרח ושנים למערב ואחד לדרום ואחד לצפון. ובין העמודים ו' הפסקות והם קרואים סדרים ובצפון ובדרום יש עמודים הנקראים קוטבי צפון וקוטבי דרום והסדר של הגלגל בתוך תוכו ומתגלגל תוכו ממזרח למערב לעולם. ולכן הז' אשר בסדר אינם זזים לעולם חוץ מן הקוטב. ולכך עגלה נראית תמיד בצפון ועקרב בדרום. אך הי"ב מזלות שהן בין מזרח למערב משתנים שהם מתגלגלים לעולם ממזרח למערב ולכך מים שהן במערב הגלגל מוליכם למזרח. ועל כן כל הנהרות והמעיינות נובעים ממזרח והולכים למערב אל הים. ומשם הם שבים ללכת. וכן התהום ע"י הגלגל. ואותן שש הצלעות עם סדריהן למטה הן המקיפין את התהום כי העולם ככפה והגלגל אינו זז ממקומו כי הוא העולם עומד תמיד והגלגל שבקוטב צפון ודרום העגלה לצד צפוני לעולם ואינו זז כדפירשתי: והנה תצייר צלעות וסדרים קוטב צפון ודרום ותלי אשר על שבע כוכבים שהם שצ"ם חנכ"ל, ועל כי העולם אינו בנוי אלא מחציו ולצד צפוני ולכך העגלה אשר בצפון נראית לנו והעקרב אינו נראה לעולם וחכמי המזלות אינן מכירין את העגלה. והחמה בקיץ מקפת מקרן מזרחית צפונית דרך חצי העולם שהוא פאת מואב עד קרן מערבית צפונית ובחורף הוא מושך קצת לצד הדרום עד העליה השביעית שהיא עקרב ולכך הקור והשלג נתון בצפוני שנאמר וממזרים קרה. ובקיץ שהחמה משוכה לצד צפוני מתחמם העולם, ובחורף שמושכת החמה לצד דרומי קור בעולם הבנוי בצפוני, ופיר"ס דלכך העולם בנוי לצד צפון לפי שאין שום בריה יכולה לעמוד לצד דרומי מפני רב החום שבו ראש התלי שהוא של אש כמו שאפרש לקמן. ובחצי של עולם הוא פאתי מואב. ויש שם בור עמוק ביותר ואבן גדולה סמוכה לו והיא גדולה ביותר. ובתקופת תמוז בחצי היום שהחמה בראש כל אדם אין שום צל בשולי הבור ולא סביב לאבן. ומפאתי מואב לסוף העולם יש שבע ראות עין, ופיר"ס דאקרי ראות עין כוכב רחוק הנראה לו, וראיה ראשונה מפאתי מואב עד ערביא, שניה לספרד, (שלישית רביעית ששית חסר כאן). חמישית בארץ האיים בעיר גינשישטר"א. שביעית עגלה שהיא בצפון ובסופו. והיכל הקדש בתוך נושא את כולן. פיר"ס (אותו) בציור עגול, המצוייר הוא גלגל עולם וצלעותיו וסדריו נתונים בתהום מכל צד וא"כ אמציעתו הוא העליון והוא בנוי שרפרף ע"ג שרפרף עד למעלה. וכשהקב"ה מתרצה בתפלת עבדיו ממיך שכינתו לשרפרף התחתון וכשהוא קץ בהם בפשעם עולה לשרפרף העליון שנאמר ועליה למרום שובה ומשם הוא נושא את כולם שלא כדרך הנשאים, ולשבר האוזן כתבתי זה. ואל תתמה שהעולם בנוי כאגנא, בשר ודם כשעושה כפה באבן העליון הוא המפתח ומסדיק כל הכפה כך להבדיל אלף אלפים היכל שהוא מאמרו ומרום על כל כפות העולם מחזקת את כל העולם ומשאו [*כ"ה בנ"י] בשכמל"ו בכי"מ. במשנה בספר מרכבה מפרש ברוך כבודו של בורא ממקומו שהוא זורח על כרוב המיוחד מצד מערבי שאין שם פרשז ענן:
 
 
 
@@ -50222,7 +50222,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:4:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:4:1)
 
 
-**ז' כפולות חקקן.**פיר' לעיל עשה דמות צורתן.
+**ז' כפולות חקקן.** פיר' לעיל עשה דמות צורתן.
 
 
 ###### Rasag on Sefer Yetzirah 4:4:2
@@ -50230,7 +50230,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:4:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:4:2)
 
 
-**חצבן**באמירתו. צרפן פעמים הקדים זו פעמים הקדים זו ולקמן מפרש לה. המירן פעמים דגושות פעמים רפויות לצור בהן וליסד התמורות כדפירשתי, וצר בהם כוכבים בעולם לקמן מפרש לה חנכ"ל שצ"ם. וימים בשנה ז' ימי השבוע:
+**חצבן** באמירתו. צרפן פעמים הקדים זו פעמים הקדים זו ולקמן מפרש לה. המירן פעמים דגושות פעמים רפויות לצור בהן וליסד התמורות כדפירשתי, וצר בהם כוכבים בעולם לקמן מפרש לה חנכ"ל שצ"ם. וימים בשנה ז' ימי השבוע:
 
 
 ###### Rasag on Sefer Yetzirah 4:4:3
@@ -50257,7 +50257,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:5:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:5:1)
 
 
-**פיר"ס כיצד כו' המירן וצר בהם.**המליך אות ב' וקשר לה כתר וצרף האותיות זו בזו ועשאן דבור אחד ובנהו בג"ד כפר"ת וצר בו שבתאי בעולם, ושבת בשנה, פה בנפש, ומות ותמורתו חיים:
+**פיר"ס כיצד כו' המירן וצר בהם.** המליך אות ב' וקשר לה כתר וצרף האותיות זו בזו ועשאן דבור אחד ובנהו בג"ד כפר"ת וצר בו שבתאי בעולם, ושבת בשנה, פה בנפש, ומות ותמורתו חיים:
 
 
 
@@ -50268,7 +50268,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:6:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:6:1)
 
 
-**המליך אות ג' וקשר לו כתר**וצרף האותיות זו בזו ועשאן דבור אחד ובנהו גב"ד כפר"ת וצר בו צדק בעולם וא' בשבת בשנה, ועין ימין בנפש, ושלום ותמורתו מלחמה:
+**המליך אות ג' וקשר לו כתר** וצרף האותיות זו בזו ועשאן דבור אחד ובנהו גב"ד כפר"ת וצר בו צדק בעולם וא' בשבת בשנה, ועין ימין בנפש, ושלום ותמורתו מלחמה:
 
 
 
@@ -50279,7 +50279,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:7:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:7:1)
 
 
-**המליך אות ד' וקשר לו כתר**וצרף האותיות זו בזו ועשאן דבור אחד. ובנהו דג"ב כפר"ת וצר בו מאדים בעולם וב' בשבת בשנה ועין שמאל בנפש וחכמה ותמורתה אולת:
+**המליך אות ד' וקשר לו כתר** וצרף האותיות זו בזו ועשאן דבור אחד. ובנהו דג"ב כפר"ת וצר בו מאדים בעולם וב' בשבת בשנה ועין שמאל בנפש וחכמה ותמורתה אולת:
 
 
 
@@ -50290,7 +50290,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:8:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:8:1)
 
 
-**המליך אות כ' וקשר לו וכו'**ובנהו כפרית בג"ד וצר בו חמה בעולם וג' בשבת בשנה ואף ימין בנפש. ועושר ותמורתו עוני:
+**המליך אות כ' וקשר לו וכו'** ובנהו כפרית בג"ד וצר בו חמה בעולם וג' בשבת בשנה ואף ימין בנפש. ועושר ותמורתו עוני:
 
 
 
@@ -50301,7 +50301,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:9:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:9:1)
 
 
-**המליך אות פ' וכו'**ובנהו פר"ת בגד"כ וצר בו נגה בעולם וד' בשבת בשנה ואף שמאל בנפש. וזרע ותמורתו שממה:
+**המליך אות פ' וכו'** ובנהו פר"ת בגד"כ וצר בו נגה בעולם וד' בשבת בשנה ואף שמאל בנפש. וזרע ותמורתו שממה:
 
 
 
@@ -50312,7 +50312,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:10:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:10:1)
 
 
-**המליך אות ר' וכו'**ובנהו רתב"ג דכ"פ וצר בו כוכב בעולם. וה' בשבת בשנה, ואזן ימין בנפש וחן ותמורתו כיעור:
+**המליך אות ר' וכו'** ובנהו רתב"ג דכ"פ וצר בו כוכב בעולם. וה' בשבת בשנה, ואזן ימין בנפש וחן ותמורתו כיעור:
 
 
 
@@ -50323,7 +50323,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:11:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/4:11:1)
 
 
-**המליך אות ת' וכו'**ובנהו תב"ג דכפ"ר וצר בו לבנה בעולם וו' בשבת בשנה ואזן שמאל בנפש וממשלה ותמורתה עבדות, החצה אלהים [*כ"ה בנ"י בדפוס מנטובה, בסוף ס"י] את ג' העדים ההמה והעיד כי הוא אלהים חיים ואין זולתו, עולם בפני עצמו, שנה בפני עצמה, נפש בפני עצמה, ושלשתן מעידין כי הוא אחד ואין לו שני ואין עוד מלבדו ב"ה וב"ש ית':
+**המליך אות ת' וכו'** ובנהו תב"ג דכפ"ר וצר בו לבנה בעולם וו' בשבת בשנה ואזן שמאל בנפש וממשלה ותמורתה עבדות, החצה אלהים [*כ"ה בנ"י בדפוס מנטובה, בסוף ס"י] את ג' העדים ההמה והעיד כי הוא אלהים חיים ואין זולתו, עולם בפני עצמו, שנה בפני עצמה, נפש בפני עצמה, ושלשתן מעידין כי הוא אחד ואין לו שני ואין עוד מלבדו ב"ה וב"ש ית':
 
 
 
@@ -50337,7 +50337,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:1:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:1:1)
 
 
-**שתים עשרה אותיות פשוטות.**פירש ר"ס לכך נקראו פשוטות ולא כפולות לפי כשהן לבדן אינן לא רפויות ולא דגושות, ומיהו כשיתחברו עם אותיות אחרות יש בהן דגושות ורפויות, ועל כן יש להם תמורות כמו בג"ד כפר"ת. ואלו הן תמורותיהן תמורות ראיה עורון, תמורות שמיעה חרשות, תמורות ריחה תחרות, תמורות שיחה אלמות, תמורות לעיטה רעבון, תמורת תשמיש סרוס, תמורות מעשה מנוחה, תמורות הלוך חגרות, תמורות רחמים רוגז, תמורות שחוק כעס, תמורות הרהור עצה, תמורות יגון שמחה, תמורות שינה עירות:
+**שתים עשרה אותיות פשוטות.** פירש ר"ס לכך נקראו פשוטות ולא כפולות לפי כשהן לבדן אינן לא רפויות ולא דגושות, ומיהו כשיתחברו עם אותיות אחרות יש בהן דגושות ורפויות, ועל כן יש להם תמורות כמו בג"ד כפר"ת. ואלו הן תמורותיהן תמורות ראיה עורון, תמורות שמיעה חרשות, תמורות ריחה תחרות, תמורות שיחה אלמות, תמורות לעיטה רעבון, תמורת תשמיש סרוס, תמורות מעשה מנוחה, תמורות הלוך חגרות, תמורות רחמים רוגז, תמורות שחוק כעס, תמורות הרהור עצה, תמורות יגון שמחה, תמורות שינה עירות:
 
 
 ###### Rasag on Sefer Yetzirah 5:1:2
@@ -50345,7 +50345,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:1:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:1:2)
 
 
-**ה"ו ז"ח ט"י ל"נ ס"ע צ"ק.**פיר"ס כנגד גלות מצרים על כי י"ב המזלות שנבראו מי"ב אותיות פשוטות גימ' ה"ו ז"ח ט"י ל"נ ס"ע צ"ק. כך היה ישובה של מצרים, כיצד בדור הפלגה נבנית חברון וכתיב וחברון שבע שנים נבנתה לפני צוען מצרים ואע"פ שדרשו רבותינו דרשה נכונה אין מקרא יוצא מידי פשוטו, ומדור הפלגה עד שלקו מצרים היו תנ"ב שנה הסר ז' מתנ"ב וישאר תמ"ה נמצא ישובה של מצרים היה תמ"ה שנים וכך עולה גימ' ה"ו ז"ח ט"י ל"נ ס"ע צ"ק, ועל פי דינם נקראו המזלות בשמות ה"ו טלה שור. נוצר בהם ובמהלכם, טלה שור אלו יצחק ואברהם, ז' יעקב שהיה זן י"ב שבטים ונזונו מיוסף ונזדמן בשכם והציל בניו ובנותיו ועבדיו ואמהותיו תאומים כנגד יעקב שנעשה תאום לעשו שגלה למצרים. ח' סרטן גלות מצרים סרטן היא חיה גדילה במים נוצרה לרפואה עורו לנוי בשולי בגדי מלכים וכנוי סרטן לאור"א בלעז מה מעשיו בים עובר לשאת במשאות במים על גבו לשאר סרטנים, ולא נמצא דבר זה לשאר חיה ובהמה. ט' אריה פרעה טורף כאריה וטיאט כל השבטים להאבידם ולכלותם. י' בתולה מחללת בת יהודה בתולת ישראל ואראה והנה עתה עת דודים. ל' מאזנים לידון הבתולה מן האריה. נ' שלט וגדל עצמו לשון צר ואמר מי השם. עקרב כעקרב העוקץ בעצמו. ס' מזל קשת הוא פרעה שסבב את ישראל על הים לירות חץ מן קשתו כד"א אמר אויב. ע' אהרן ומזלו גדי ע"ש גדי עזים. צ' ע"ש ישראל שצדו ועשו מצרים כמצודה שאין בה דגים דכתיב וינצלו את מצרים ודלו בהם כמו בדלי, ק' ניתן למאכל לקופין וגם לדגים זש"ה תתנהו מאכל לעם לציים, אלו י"ב שבטים לכך נדונו בי"ב מזלות שנאמר כי לא שלם עון האמרי עד הנה. פיר"ס לא נתמלא סאתם עד מלאת האותיות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק. שתים עשרה פשוטות י"ב גבולי אלכסון מפוצלין לו' סדרים ומפסיק וכו'. פיר"ס י"ב יש בין העמודים ובין הסדרים בתהום המעמידים העולם ואותן העמודים הן ממים כדפירשנו ולמטה מקו ירוק המקיף את התהום, ואותן י"ב בין העמודים ובין סדרים נבראו בי"ב אותיות פשוטות ולכך שנינו גבול מקצעות למזרח ולמערב לצפון ולדרום לארבע מקצעות כאשר פירשתי בספר זה, כי הששה עמודים הם ד' למזרח ולמערב ב' לצפון ולדרום ב' ובהם קוטבי צפון ודרום. רומית פירוש למעלה מקו הירוק ס' אמות והן הם הויו"ת העולם:
+**ה"ו ז"ח ט"י ל"נ ס"ע צ"ק.** פיר"ס כנגד גלות מצרים על כי י"ב המזלות שנבראו מי"ב אותיות פשוטות גימ' ה"ו ז"ח ט"י ל"נ ס"ע צ"ק. כך היה ישובה של מצרים, כיצד בדור הפלגה נבנית חברון וכתיב וחברון שבע שנים נבנתה לפני צוען מצרים ואע"פ שדרשו רבותינו דרשה נכונה אין מקרא יוצא מידי פשוטו, ומדור הפלגה עד שלקו מצרים היו תנ"ב שנה הסר ז' מתנ"ב וישאר תמ"ה נמצא ישובה של מצרים היה תמ"ה שנים וכך עולה גימ' ה"ו ז"ח ט"י ל"נ ס"ע צ"ק, ועל פי דינם נקראו המזלות בשמות ה"ו טלה שור. נוצר בהם ובמהלכם, טלה שור אלו יצחק ואברהם, ז' יעקב שהיה זן י"ב שבטים ונזונו מיוסף ונזדמן בשכם והציל בניו ובנותיו ועבדיו ואמהותיו תאומים כנגד יעקב שנעשה תאום לעשו שגלה למצרים. ח' סרטן גלות מצרים סרטן היא חיה גדילה במים נוצרה לרפואה עורו לנוי בשולי בגדי מלכים וכנוי סרטן לאור"א בלעז מה מעשיו בים עובר לשאת במשאות במים על גבו לשאר סרטנים, ולא נמצא דבר זה לשאר חיה ובהמה. ט' אריה פרעה טורף כאריה וטיאט כל השבטים להאבידם ולכלותם. י' בתולה מחללת בת יהודה בתולת ישראל ואראה והנה עתה עת דודים. ל' מאזנים לידון הבתולה מן האריה. נ' שלט וגדל עצמו לשון צר ואמר מי השם. עקרב כעקרב העוקץ בעצמו. ס' מזל קשת הוא פרעה שסבב את ישראל על הים לירות חץ מן קשתו כד"א אמר אויב. ע' אהרן ומזלו גדי ע"ש גדי עזים. צ' ע"ש ישראל שצדו ועשו מצרים כמצודה שאין בה דגים דכתיב וינצלו את מצרים ודלו בהם כמו בדלי, ק' ניתן למאכל לקופין וגם לדגים זש"ה תתנהו מאכל לעם לציים, אלו י"ב שבטים לכך נדונו בי"ב מזלות שנאמר כי לא שלם עון האמרי עד הנה. פיר"ס לא נתמלא סאתם עד מלאת האותיות ה"ו ז"ח ט"י ל"נ ס"ע צ"ק. שתים עשרה פשוטות י"ב גבולי אלכסון מפוצלין לו' סדרים ומפסיק וכו'. פיר"ס י"ב יש בין העמודים ובין הסדרים בתהום המעמידים העולם ואותן העמודים הן ממים כדפירשנו ולמטה מקו ירוק המקיף את התהום, ואותן י"ב בין העמודים ובין סדרים נבראו בי"ב אותיות פשוטות ולכך שנינו גבול מקצעות למזרח ולמערב לצפון ולדרום לארבע מקצעות כאשר פירשתי בספר זה, כי הששה עמודים הם ד' למזרח ולמערב ב' לצפון ולדרום ב' ובהם קוטבי צפון ודרום. רומית פירוש למעלה מקו הירוק ס' אמות והן הם הויו"ת העולם:
 
 
 
@@ -50356,7 +50356,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:1](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:1)
 
 
-**י"ב פשוטות חקקן.**פי' לעיל עשה דמות צורתן:
+**י"ב פשוטות חקקן.** פי' לעיל עשה דמות צורתן:
 
 
 ###### Rasag on Sefer Yetzirah 5:2:2
@@ -50364,7 +50364,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:2](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:2)
 
 
-**חצבן.**בפה:
+**חצבן.** בפה:
 
 
 ###### Rasag on Sefer Yetzirah 5:2:3
@@ -50372,7 +50372,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:3](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:3)
 
 
-**וצרפן.**פעמים הקדים זו פעמים הקדים זו:
+**וצרפן.** פעמים הקדים זו פעמים הקדים זו:
 
 
 ###### Rasag on Sefer Yetzirah 5:2:4
@@ -50380,7 +50380,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:4](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:4)
 
 
-**שקלן.**לא פי' אמאי גרסינן שקלן בי"ב פשוטות ולא בג' אמות ולא בז' כפולות, ולפי' ר"ס דפי' דנעשו לגימ' דגלות מצרים ניחא:
+**שקלן.** לא פי' אמאי גרסינן שקלן בי"ב פשוטות ולא בג' אמות ולא בז' כפולות, ולפי' ר"ס דפי' דנעשו לגימ' דגלות מצרים ניחא:
 
 
 ###### Rasag on Sefer Yetzirah 5:2:5
@@ -50388,7 +50388,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:5](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:5)
 
 
-**המירן.**פיר"ס דיש תמורה לי"ב פשוטות כמו לז' כפולות לפי שפעמים בחיבור אותיות אחרות פעמים נדגשות ופעמים רפויות:
+**המירן.** פיר"ס דיש תמורה לי"ב פשוטות כמו לז' כפולות לפי שפעמים בחיבור אותיות אחרות פעמים נדגשות ופעמים רפויות:
 
 
 ###### Rasag on Sefer Yetzirah 5:2:6
@@ -50412,7 +50412,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:8](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:8)
 
 
-**המליך אות ו'**בראש וק' בסוף ובנהו ו"ה ז"ח ט"י ל"נ ס"ע צ"ק וצר בו שור בעולם ואייר בשנה ומרה מנהגת את הנפש.
+**המליך אות ו'** בראש וק' בסוף ובנהו ו"ה ז"ח ט"י ל"נ ס"ע צ"ק וצר בו שור בעולם ואייר בשנה ומרה מנהגת את הנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:9
@@ -50420,7 +50420,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:9](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:9)
 
 
-**המליך אות ז'**בראש וק' בסוף ובנהו ז"ו ה"ח ט"י ל"נ ס"ע צ"ק וצר בו תאומים בעולם וסיון בשנה וטחול מנהיג בנפש.
+**המליך אות ז'** בראש וק' בסוף ובנהו ז"ו ה"ח ט"י ל"נ ס"ע צ"ק וצר בו תאומים בעולם וסיון בשנה וטחול מנהיג בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:10
@@ -50428,7 +50428,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:10](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:10)
 
 
-**המליך אות ח'**בראש וק' בסוף ובנהו ח"ז ו"ה ט"י ל"נ ס"ע צ"ק וצר בו סרטן בעולם ותמוז בשנה המסס מנהיג את הנפש.
+**המליך אות ח'** בראש וק' בסוף ובנהו ח"ז ו"ה ט"י ל"נ ס"ע צ"ק וצר בו סרטן בעולם ותמוז בשנה המסס מנהיג את הנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:11
@@ -50436,7 +50436,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:11](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:11)
 
 
-**המליך אות ט'**בראש וק' בסוף ובנהו ט"ח ז"ו ה"י ל"נ ס"ע צ"ק וצר בו אריה בעולם אב בשנה וכוליא הימנית מנהיג בנפש.
+**המליך אות ט'** בראש וק' בסוף ובנהו ט"ח ז"ו ה"י ל"נ ס"ע צ"ק וצר בו אריה בעולם אב בשנה וכוליא הימנית מנהיג בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:12
@@ -50444,7 +50444,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:12](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:12)
 
 
-**המליך אות י'**בראש וק' בסוף ובנהו י"ט ח"ז ו"ה ל"נ ס"ע צ"ק וצר בו בתולה בעולם ואלול בשנה וכוליא שמאלית בנפש.
+**המליך אות י'** בראש וק' בסוף ובנהו י"ט ח"ז ו"ה ל"נ ס"ע צ"ק וצר בו בתולה בעולם ואלול בשנה וכוליא שמאלית בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:13
@@ -50452,7 +50452,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:13](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:13)
 
 
-**המליך אות ל'**בראש וק' בסוף ובנהו ל"י ט"ח ז"ו ה"נ ס"ע צ"ק וצר בו מאזנים בעולם ותשרי בשנה והושט בנפש.
+**המליך אות ל'** בראש וק' בסוף ובנהו ל"י ט"ח ז"ו ה"נ ס"ע צ"ק וצר בו מאזנים בעולם ותשרי בשנה והושט בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:14
@@ -50460,7 +50460,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:14](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:14)
 
 
-**המליך אות נ'**בראש וק' בסוף ובנהו נ"ל י"ט ח"ז ו"ה ס"ע צ"ק וצר בו עקרב בעולם ומרחשון בשנה ובטן בנפש.
+**המליך אות נ'** בראש וק' בסוף ובנהו נ"ל י"ט ח"ז ו"ה ס"ע צ"ק וצר בו עקרב בעולם ומרחשון בשנה ובטן בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:15
@@ -50468,7 +50468,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:15](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:15)
 
 
-**המליך אות ס'**בראש וק' בסוף ובנהו ס"נ ל"י ט"ח ז"ו ה"ע צ"ק וצר בו קשת בעולם וכסלו בשנה ויד ימין בנפש.
+**המליך אות ס'** בראש וק' בסוף ובנהו ס"נ ל"י ט"ח ז"ו ה"ע צ"ק וצר בו קשת בעולם וכסלו בשנה ויד ימין בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:16
@@ -50476,7 +50476,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:16](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:16)
 
 
-**המליך אות ע'**בראש וק' בסוף ובנהו ע"ס נ"ל י"ט ח"ז ו"ה צ"ק וצר בו גדי בעולם וטבת בשנה ויד שמאל בנפש.
+**המליך אות ע'** בראש וק' בסוף ובנהו ע"ס נ"ל י"ט ח"ז ו"ה צ"ק וצר בו גדי בעולם וטבת בשנה ויד שמאל בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:17
@@ -50484,7 +50484,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:17](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:17)
 
 
-**המליך אות צ'**בראש וק' בסוף ובנהו צ"ע ס"נ ל"י ט"ח ז"ו ה"ק וצר בו דלי בעולם ושבט בשנה ורגל ימין בנפש.
+**המליך אות צ'** בראש וק' בסוף ובנהו צ"ע ס"נ ל"י ט"ח ז"ו ה"ק וצר בו דלי בעולם ושבט בשנה ורגל ימין בנפש.
 
 
 ###### Rasag on Sefer Yetzirah 5:2:18
@@ -50492,7 +50492,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:18](https://torahapp.org/share/book/Rasag%20on%20Sefer%20Yetzirah/r/5:2:18)
 
 
-**המליך אות ק'**בראש וה' בסוף ובנהו ק"צ ע"ס נ"ל י"ט ח"ז ו"ה וצר בו דגים בעולם ואדר בשנה ורגל שמאל בנפש. ופיר"ס י"ב מנהיגים כל אחד כפי עבודתו, המוח הוא העליון וכחו חם ולח ונשמת אלהים חיים שוכן בין שני קרומין ולכך ימות האדם כשניקב אחד מן הקרומים והנשמה חמה ויבשה והמוח כפתילה בתוך הנר ומושכת אליה לחלוחית העולה מן הריאה אל הראש על המוח לחות הבא לו ממנה והיא נקשרת בחום המוח והדם ושניהם מעמידים שלהבת הנשמה שהיא כנר הדולקת שנאמר נר אלהים נשמת אדם חופש כל חדרי בטן ולולא קרות הקור העולה מן הריאה אל הראש האש שורפת מיד המוח ולולא חמימות המוח לחלוחית קור הריאה שהיא כמים מכבה את הנשמה שהיא כאש, ולכך אדם נטרד דעתו כשאינו אוכל ואין קרות הקור מעמדת את המוח והנשמה דולקת את אורה על הלב ועל הכליות, והחכמה והתבונה בלב. הריאה חובקת את הלב כאדם המחבק את אהובתו וקורתה מקררת את הלב ולבתו וחומו המלהיבים אותו בלבת מרה האדומה, נמצא הריאה אוהבת הלב והמוח, (הלב) והלשון וחיך הגרון ושן ושפה מליצי רעיוני הלב, הכבד מכין מאכל הלב ושולח אליו ארוחתו, מרה האדומה היא אש הגוף ותנורו וכירתו ומבשלת אכילתו, והמסס הוא היורה קאדייד"א בלעז נתונה על האש שהיא המרה האדומה ולכך כשאין מאכל בתוכה נעשית כמחבת הנתונה על האש בלי מאכל שנשרף הכל ומתוך כך אדם המתענה מתעלף וכשיש מאכל תוך המסס או משקה נעשית כרוב מים הנשפכין על האש ומכבין אותו, ולכך אדם חולה מרוב מאכל ומשתה. הקרקבן טוחן ומבשל שנית. הקיבה היא שפחת האהל ומבררת מהן מאכל לשפחות לחלאת', ושולחת את החלאה אל בני המעים ולפי הטבעת שקורין בלעז טבחיא להוציא חוצה, וסלת המאכל מכינה ושולחת אל הכבד. והכבד מחלק הארוחה לארבעה. הסולת ללב ונהפך לדם חם ולח והלב מחלק לכל עבדיו לרוח חיים ולכל הדפקים העליונים והתחתונים. השנית שואבת הרוח עם עשן המסס והאויר הנשאף בריאה מתערב עם ליחת הריאה והעשן ועולין יחד הרוח והעשן אל האש אל שני נקבים קטנים היורדים מן החוטים אל ערלת הגרון והם ד' נקבים, בערלת הגרון ב' וב' דבוקים אליה בתוך החיך. ודע כי כן הוא שהרי נגררים מן החוטם דרך הפה וגם כשתקפוץ פיך תוציא הבל דרך האף, וגם נמי דרך אותן נקבים מעלה רוח וליחה ועשן אל המוח דרך אותן נקבים להחזיר המוח בליח פן ישרף בלבת הנשמה. השלישית למרה, הרביעי לטחול, וחום הכליות מעורר תאות משכב דודים, (י"ח מנויים) והם ב' תאים וראש אחד מעורר תאוה לראש המעור ושרשו בכליות, והטחול היא מרה שחורה קרה ויבשה ונדבק הטחול להמסס לקרר חום המאכל קצת פן ישרף בחום מרה האדומה החמה והיבשה ומן האדומה יקיא הכבד להוריד לקיבה ולמעים דקים ולצרצור שהוא פי הטבעת והיא הצואה. הנבל קשורה תחת תאות הוצאת השתן, והנבל כלו סתום לבד בהוצאת השתן והוא שואב ומוצץ מן הכל את תעלת המים היוצאים ממצוי הדם עם שאר הטבעים ולכן נצבעו ד' הטבעים הדם. אדום חם ולח, המרה אדומה חמה ויבשה הריאה ליחתה קרה ולחה, המרה האחרת שחורה קרה ויבשה ולכן כשהאדם ממוסך מן ד' תולדות והוא בריא היטב צבע השתן אדום שחור מראה פטמת אתרוג ואם הוא משתנה שהוא רבה על רעיו אז צריך לתת לו דבר הממעטו וזה תחלת דין השתן איך משתנים ד' טבעים ובכאן באים עלילות התחלואים, דע כי הם באים וגדלים ע"י ד' העתים וע"י המאכלים הנאכלים. והעתים משתנים לד' הטבעים מועד האביב הוא חם ולח ובו ימשול הדם לצאת מגבוליו ולהתגאות על ג' היסודות, מועד הקיץ הוא חם ויבש ובו תמשול מרה האדומה לצאת מגדולה להתגאות על רעיה, מועד החורף הוא קר ולח ובו תמשול הליחה להתגבר על רעיה. אם יהיו ד' זמנים אלו שווין ומוסכמים בטבעם בימי שמש ובימי גשם ורוח בדינם ובמשפטם גם מוסדות טבעי הגוף יהיו שמנים ובריאים בטבעם ואם לא ישוו זמני השנה כמו אם ימשך זמן הקור בתקופת ניסן הוא מועד האביב אז תגדל הליחה ולא יתחזק הדם בכחו בזמנו, ואם תהיה תקופת הקיץ רבה בחום ויובש לפניה או לאחריה אז תגדל האדומה להלהיב הדם בחומה וייבש וישפל כח הליחה ויתערב יבשות השחורה עם יובש האדומה להשפלת טבע אדם הנקל מכל חולי הגוף כי יחלה גם בדעת ביובש המוח ותפרח הדעת ממקומות מחבואם כי חדל מקום הוא ותשכון הנשמה על המוח בחומו ביובשו כאשר תפרח שלהבת הפתילה בכלות השמן מהנר ויתערב חום השחורה באדומה לעלות אל הראש וידבר בבלי דעת. ואם תהיה תקופת החום ומשפטה בקור ויובש אז תתגדל השחורה למיני נגעים וישפל הדם ותעזור הליחה להשחית ויתערב שם גם יובש האדמה. ואם תגדל תקופת ניסן הוא החום בחומו אז יגדל הדם וראוי להריקו ולהקיזו פן תכבד ידו על שאר היסודות לעורר הנגעים. הנה פרשתי י"ב מנהיגים לנפש לשון רבותי, ופיר"ס ואע"פ שיצר טלה וניסן באות אחת אין טלה מושל בכל חודש ניסן אלא מתקופת ניסן עד ל"י תק"ס ל' יום י' שעות תק"ס חלקים שהם חצי שעה וכן שור אחריו וכן תאומים אחריו ומשלימים בצ"א יום וז' שעות ומחצה סך העולה ג"פ ל"י תק"ס, ובתקופת תמוז מתחיל סרטן ואחריו אריה ואחריו בתולה וכן מאזנים עקרב קשת לתקופת תשרי וכן גדי דלי דגים לתקופת טבת לא פחות ולא יותר. וקבלה הוא בידינו כי אין תקופה עוברת חברתה כי אם חצי כוכב ולא תחזור עוד לכוכבה עד ז' שנים, וחדשי חמה עובר על חבירו כוכב אחד ותשצ"ג חלקים, והשנה חוזרת חלילה לכוכבה (י"ד תשרי), ושנה מעוברת עוברת חברתה שעה א' ותקפ"ט חלקים וחדשי הלבנה עובר על חבירו מזל אחד חסר שעה אחת תר"י חלקים ז' דקים י' נקודים ט"ו חריפות וג' רבעים, ולשנה פשוטה י"א מזלות וי"ט חלקי מזל וב' שלישי חלק ול"ז חלקים ב' דקים י"א נקודים י"ג חריפות וחצי נמצא חוזר לאחוריה י' מעלות וקרוב לשליש מעלה. ושנה מעוברת י"ט מעלות חסר ה' שתות וי"ד דקים ג' נקודים ה' חריפות ורביע חרף (באלו הם רעים', ואלו י"ב המזלות אם יארעו באלו הכוכבים רעים הם. זה הכלל בידך אש ועפר שונאים, אש ורוח אוהבים, אש ומים שונאים, עפר ומים אהובים, עפר ורוח שונאים, אש ואש אוהבים:
+**המליך אות ק'** בראש וה' בסוף ובנהו ק"צ ע"ס נ"ל י"ט ח"ז ו"ה וצר בו דגים בעולם ואדר בשנה ורגל שמאל בנפש. ופיר"ס י"ב מנהיגים כל אחד כפי עבודתו, המוח הוא העליון וכחו חם ולח ונשמת אלהים חיים שוכן בין שני קרומין ולכך ימות האדם כשניקב אחד מן הקרומים והנשמה חמה ויבשה והמוח כפתילה בתוך הנר ומושכת אליה לחלוחית העולה מן הריאה אל הראש על המוח לחות הבא לו ממנה והיא נקשרת בחום המוח והדם ושניהם מעמידים שלהבת הנשמה שהיא כנר הדולקת שנאמר נר אלהים נשמת אדם חופש כל חדרי בטן ולולא קרות הקור העולה מן הריאה אל הראש האש שורפת מיד המוח ולולא חמימות המוח לחלוחית קור הריאה שהיא כמים מכבה את הנשמה שהיא כאש, ולכך אדם נטרד דעתו כשאינו אוכל ואין קרות הקור מעמדת את המוח והנשמה דולקת את אורה על הלב ועל הכליות, והחכמה והתבונה בלב. הריאה חובקת את הלב כאדם המחבק את אהובתו וקורתה מקררת את הלב ולבתו וחומו המלהיבים אותו בלבת מרה האדומה, נמצא הריאה אוהבת הלב והמוח, (הלב) והלשון וחיך הגרון ושן ושפה מליצי רעיוני הלב, הכבד מכין מאכל הלב ושולח אליו ארוחתו, מרה האדומה היא אש הגוף ותנורו וכירתו ומבשלת אכילתו, והמסס הוא היורה קאדייד"א בלעז נתונה על האש שהיא המרה האדומה ולכך כשאין מאכל בתוכה נעשית כמחבת הנתונה על האש בלי מאכל שנשרף הכל ומתוך כך אדם המתענה מתעלף וכשיש מאכל תוך המסס או משקה נעשית כרוב מים הנשפכין על האש ומכבין אותו, ולכך אדם חולה מרוב מאכל ומשתה. הקרקבן טוחן ומבשל שנית. הקיבה היא שפחת האהל ומבררת מהן מאכל לשפחות לחלאת', ושולחת את החלאה אל בני המעים ולפי הטבעת שקורין בלעז טבחיא להוציא חוצה, וסלת המאכל מכינה ושולחת אל הכבד. והכבד מחלק הארוחה לארבעה. הסולת ללב ונהפך לדם חם ולח והלב מחלק לכל עבדיו לרוח חיים ולכל הדפקים העליונים והתחתונים. השנית שואבת הרוח עם עשן המסס והאויר הנשאף בריאה מתערב עם ליחת הריאה והעשן ועולין יחד הרוח והעשן אל האש אל שני נקבים קטנים היורדים מן החוטים אל ערלת הגרון והם ד' נקבים, בערלת הגרון ב' וב' דבוקים אליה בתוך החיך. ודע כי כן הוא שהרי נגררים מן החוטם דרך הפה וגם כשתקפוץ פיך תוציא הבל דרך האף, וגם נמי דרך אותן נקבים מעלה רוח וליחה ועשן אל המוח דרך אותן נקבים להחזיר המוח בליח פן ישרף בלבת הנשמה. השלישית למרה, הרביעי לטחול, וחום הכליות מעורר תאות משכב דודים, (י"ח מנויים) והם ב' תאים וראש אחד מעורר תאוה לראש המעור ושרשו בכליות, והטחול היא מרה שחורה קרה ויבשה ונדבק הטחול להמסס לקרר חום המאכל קצת פן ישרף בחום מרה האדומה החמה והיבשה ומן האדומה יקיא הכבד להוריד לקיבה ולמעים דקים ולצרצור שהוא פי הטבעת והיא הצואה. הנבל קשורה תחת תאות הוצאת השתן, והנבל כלו סתום לבד בהוצאת השתן והוא שואב ומוצץ מן הכל את תעלת המים היוצאים ממצוי הדם עם שאר הטבעים ולכן נצבעו ד' הטבעים הדם. אדום חם ולח, המרה אדומה חמה ויבשה הריאה ליחתה קרה ולחה, המרה האחרת שחורה קרה ויבשה ולכן כשהאדם ממוסך מן ד' תולדות והוא בריא היטב צבע השתן אדום שחור מראה פטמת אתרוג ואם הוא משתנה שהוא רבה על רעיו אז צריך לתת לו דבר הממעטו וזה תחלת דין השתן איך משתנים ד' טבעים ובכאן באים עלילות התחלואים, דע כי הם באים וגדלים ע"י ד' העתים וע"י המאכלים הנאכלים. והעתים משתנים לד' הטבעים מועד האביב הוא חם ולח ובו ימשול הדם לצאת מגבוליו ולהתגאות על ג' היסודות, מועד הקיץ הוא חם ויבש ובו תמשול מרה האדומה לצאת מגדולה להתגאות על רעיה, מועד החורף הוא קר ולח ובו תמשול הליחה להתגבר על רעיה. אם יהיו ד' זמנים אלו שווין ומוסכמים בטבעם בימי שמש ובימי גשם ורוח בדינם ובמשפטם גם מוסדות טבעי הגוף יהיו שמנים ובריאים בטבעם ואם לא ישוו זמני השנה כמו אם ימשך זמן הקור בתקופת ניסן הוא מועד האביב אז תגדל הליחה ולא יתחזק הדם בכחו בזמנו, ואם תהיה תקופת הקיץ רבה בחום ויובש לפניה או לאחריה אז תגדל האדומה להלהיב הדם בחומה וייבש וישפל כח הליחה ויתערב יבשות השחורה עם יובש האדומה להשפלת טבע אדם הנקל מכל חולי הגוף כי יחלה גם בדעת ביובש המוח ותפרח הדעת ממקומות מחבואם כי חדל מקום הוא ותשכון הנשמה על המוח בחומו ביובשו כאשר תפרח שלהבת הפתילה בכלות השמן מהנר ויתערב חום השחורה באדומה לעלות אל הראש וידבר בבלי דעת. ואם תהיה תקופת החום ומשפטה בקור ויובש אז תתגדל השחורה למיני נגעים וישפל הדם ותעזור הליחה להשחית ויתערב שם גם יובש האדמה. ואם תגדל תקופת ניסן הוא החום בחומו אז יגדל הדם וראוי להריקו ולהקיזו פן תכבד ידו על שאר היסודות לעורר הנגעים. הנה פרשתי י"ב מנהיגים לנפש לשון רבותי, ופיר"ס ואע"פ שיצר טלה וניסן באות אחת אין טלה מושל בכל חודש ניסן אלא מתקופת ניסן עד ל"י תק"ס ל' יום י' שעות תק"ס חלקים שהם חצי שעה וכן שור אחריו וכן תאומים אחריו ומשלימים בצ"א יום וז' שעות ומחצה סך העולה ג"פ ל"י תק"ס, ובתקופת תמוז מתחיל סרטן ואחריו אריה ואחריו בתולה וכן מאזנים עקרב קשת לתקופת תשרי וכן גדי דלי דגים לתקופת טבת לא פחות ולא יותר. וקבלה הוא בידינו כי אין תקופה עוברת חברתה כי אם חצי כוכב ולא תחזור עוד לכוכבה עד ז' שנים, וחדשי חמה עובר על חבירו כוכב אחד ותשצ"ג חלקים, והשנה חוזרת חלילה לכוכבה (י"ד תשרי), ושנה מעוברת עוברת חברתה שעה א' ותקפ"ט חלקים וחדשי הלבנה עובר על חבירו מזל אחד חסר שעה אחת תר"י חלקים ז' דקים י' נקודים ט"ו חריפות וג' רבעים, ולשנה פשוטה י"א מזלות וי"ט חלקי מזל וב' שלישי חלק ול"ז חלקים ב' דקים י"א נקודים י"ג חריפות וחצי נמצא חוזר לאחוריה י' מעלות וקרוב לשליש מעלה. ושנה מעוברת י"ט מעלות חסר ה' שתות וי"ד דקים ג' נקודים ה' חריפות ורביע חרף (באלו הם רעים', ואלו י"ב המזלות אם יארעו באלו הכוכבים רעים הם. זה הכלל בידך אש ועפר שונאים, אש ורוח אוהבים, אש ומים שונאים, עפר ומים אהובים, עפר ורוח שונאים, אש ואש אוהבים:
 
 
 ###### Rasag on Sefer Yetzirah 5:2:20
@@ -50537,7 +50537,7 @@ Version (En): Sefaria Community Translation (Segments: 4)
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:1)
 
 
-**בשלשים ושתים וכו'.**פירוש בב' רמז אין סוף כי בכח א"ס מציאות רום מעלה שממנה אצילות החכמה ומן החכמה ל"ב נתיבות נעלמות. ולפי שהן נמשכות בחכמה מרום מעלה מא"ס נקראים פליאות מלשון כי יפלא דמתרגמינן ארי יתכסי. ולפי שיש הפרש בין נתיב לנתיב נקראים כמו כן פלאות שהוא מלשון כי יפליא לנדור שהוא מלשון הפרשה. וכל נתיב ונתיב ימשוך מן החכמה עד שהוא מגיע להראות כל נתיב ונתיב בבינה כד"א ומשך חכמה מפנינים:
+**בשלשים ושתים וכו'.** פירוש בב' רמז אין סוף כי בכח א"ס מציאות רום מעלה שממנה אצילות החכמה ומן החכמה ל"ב נתיבות נעלמות. ולפי שהן נמשכות בחכמה מרום מעלה מא"ס נקראים פליאות מלשון כי יפלא דמתרגמינן ארי יתכסי. ולפי שיש הפרש בין נתיב לנתיב נקראים כמו כן פלאות שהוא מלשון כי יפליא לנדור שהוא מלשון הפרשה. וכל נתיב ונתיב ימשוך מן החכמה עד שהוא מגיע להראות כל נתיב ונתיב בבינה כד"א ומשך חכמה מפנינים:
 
 
 In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there is the essence of endlessness, for in the power of Ain Sof exists the supreme elevation, from which emanates the emanation of wisdom. From wisdom, thirty-two hidden paths are derived. Since they are drawn from wisdom in the supreme elevation of Ain Sof, they are called "wonders," from the term "כי יפלא" (ki yiphlah), meaning "it will wonder," as we translate, "ארי יתכסי" (ari yitkassei). And because there is a difference between one path and another, they are also called wonders, which comes from the term "כי יפליא" (ki yiphli), meaning "it will wonderfully differ," derived from the word "הפרשה" (haparshah), meaning "distinction." And each path will draw from wisdom until it reaches to show every path and path in understanding, as it is stated. "And the extension of wisdom is from pearls."
@@ -50548,7 +50548,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:2)
 
 
-**חקק וכו'.**כח עלת העלות אין סוף שממנו הכתר העליון רום מעלה והחכמה חקק והמציא כח סבה שנקראת יו"ד ה"א שהוא בכח הויות, ומכח בינה המציא כל הבנין שהוא נקרא דעת:
+**חקק וכו'.** כח עלת העלות אין סוף שממנו הכתר העליון רום מעלה והחכמה חקק והמציא כח סבה שנקראת יו"ד ה"א שהוא בכח הויות, ומכח בינה המציא כל הבנין שהוא נקרא דעת:
 
 
 "Engraving"... The power of the ascent of ascents is endless, from which comes the supreme crown of elevation. Wisdom engraves and creates the power of cause, which is called Yud Hei (יו"ד ה"א), which is in the power of existence. And from the power of understanding, He created all the structure, which is called Da'at (דעת).
@@ -50559,7 +50559,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:3)
 
 
-**בשלשה ספרים.**בשלשה שמות הנקראים מהותו של שם שהם כלולים בו:
+**בשלשה ספרים.** בשלשה שמות הנקראים מהותו של שם שהם כלולים בו:
 
 
 "In three books." In the three names that are called by its essence of the name, as they are all included in it.
@@ -50570,7 +50570,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:1:4)
 
 
-**בספר וספר וספור.**ג' אותיות של שם יו"ד ה"א וא"ו שהכל כלול בו עד אין סוף מתיחד מאמצעות המהוה שהוא א"ס. ורמז לשלשתם כי ביה י"י צור עולמים, בי"ה שלשים ושתים כשתהפך שתי אותיות של י"ה *[ר"ל י"פ ה' ה"פ י' וב' אותיות י"ה. (ש"ל)]:
+**בספר וספר וספור.** ג' אותיות של שם יו"ד ה"א וא"ו שהכל כלול בו עד אין סוף מתיחד מאמצעות המהוה שהוא א"ס. ורמז לשלשתם כי ביה י"י צור עולמים, בי"ה שלשים ושתים כשתהפך שתי אותיות של י"ה *[ר"ל י"פ ה' ה"פ י' וב' אותיות י"ה. (ש"ל)]:
 
 
 "In a book and recounting." Three letters of the name Yud Hei Vav (יו"ד ה"א וא"ו), in which everything is included in it until endlessness, singled out from the emanations of the Creator, who is Ain Sof. And it hints to all three because through it, the Lord, who is the foundation of the worlds, in Yud Hei (י"ה), thirty-two, when the two letters of Yud Hei (י"ה) are reversed, [meaning "י"פ ה' ה"פ י' and two letters Yud Hei (י"ה)].
@@ -50584,7 +50584,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:2:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:2:1)
 
 
-**עשר ספירות.**פירוש שלשים ושתים נתיבות שהם ט"ז לעליונים וט"ז לתחתונים נכללות בעשר. ונקראו ספירות שהם כח לכל הנגדר בגדר עשר:
+**עשר ספירות.** פירוש שלשים ושתים נתיבות שהם ט"ז לעליונים וט"ז לתחתונים נכללות בעשר. ונקראו ספירות שהם כח לכל הנגדר בגדר עשר:
 
 
 ###### Ramban on Sefer Yetzirah 1:2:2
@@ -50592,7 +50592,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:2:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:2:2)
 
 
-**בלי מה.**לפי שהם פתח אין סוף שאין לאל חקר אין לו מהות והוא בלימה נקראות בלימה:
+**בלי מה.** לפי שהם פתח אין סוף שאין לאל חקר אין לו מהות והוא בלימה נקראות בלימה:
 
 
 ###### Ramban on Sefer Yetzirah 1:2:3
@@ -50600,7 +50600,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:2:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:2:3)
 
 
-**ועשרים ושתים וכו'.**פירוש יש בכלל העשר כ"ב הנחלקים לג' חלקים שהם שלש אמות, שבע כפולות, וי"ב פשוטות, ועל דרך ל"ב נתיבות כ"ב אותיות והכל נכלל בעשר:
+**ועשרים ושתים וכו'.** פירוש יש בכלל העשר כ"ב הנחלקים לג' חלקים שהם שלש אמות, שבע כפולות, וי"ב פשוטות, ועל דרך ל"ב נתיבות כ"ב אותיות והכל נכלל בעשר:
 
 
 
@@ -50619,7 +50619,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:3:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:3:2)
 
 
-**וברית יחיד.**הלשון דוגמת עשר והוא המכריע בין עשר אצבעות הידים. ובו כלולים כ"ב אותיות ויש בו כח עשר אצבעות וזהו שאמר שהברית מכוון בלשון, וזהו שאמר כמלת לשון וכמלת המעור שיש בו אות ברית קודש, ומכריע בין י' אצבעות הרגלים ומוליד תולדה שהיא מצטיירת בעשרים [ושתים] אותיות ע"כ יש לך להתבונן מן הגלוי על הנסתר:
+**וברית יחיד.** הלשון דוגמת עשר והוא המכריע בין עשר אצבעות הידים. ובו כלולים כ"ב אותיות ויש בו כח עשר אצבעות וזהו שאמר שהברית מכוון בלשון, וזהו שאמר כמלת לשון וכמלת המעור שיש בו אות ברית קודש, ומכריע בין י' אצבעות הרגלים ומוליד תולדה שהיא מצטיירת בעשרים [ושתים] אותיות ע"כ יש לך להתבונן מן הגלוי על הנסתר:
 
 
 
@@ -50630,7 +50630,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:1)
 
 
-**עשר ולא תשע.**אחר שפירש מהם מספר עשר אצבעות חזר ופירש שאע"פ שיש בנבראים אדם שהוא בפחות מעשר ויתר על עשר כד"א אצבעות ידיו ואצבעות רגליו שש ושש ואעפ"כ אין עיקרם אלא עשר לא פחות ולא יותר. עשר ולא תשע לפי שהתשע כח העצם שיש בו אורך ורוחב ועובי שהם ט' אמר ולא תשע כי צריך אתה לחשוב גדר המקום המתייחד עמהם ועל כן הם עשר, כי אין להפריד החכמה מן הכתר עליון כשתמנה מלמטה למעלה וכשתמנה מלמעלה למטה אין להפריד צדק מן הבנין. כי בין מלמטה למעלה ומלמעלה למטה הם עשר:
+**עשר ולא תשע.** אחר שפירש מהם מספר עשר אצבעות חזר ופירש שאע"פ שיש בנבראים אדם שהוא בפחות מעשר ויתר על עשר כד"א אצבעות ידיו ואצבעות רגליו שש ושש ואעפ"כ אין עיקרם אלא עשר לא פחות ולא יותר. עשר ולא תשע לפי שהתשע כח העצם שיש בו אורך ורוחב ועובי שהם ט' אמר ולא תשע כי צריך אתה לחשוב גדר המקום המתייחד עמהם ועל כן הם עשר, כי אין להפריד החכמה מן הכתר עליון כשתמנה מלמטה למעלה וכשתמנה מלמעלה למטה אין להפריד צדק מן הבנין. כי בין מלמטה למעלה ומלמעלה למטה הם עשר:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:2
@@ -50638,7 +50638,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:2)
 
 
-**ולא אחד עשר.**שלא תמנה אין סוף בספירה שאינו נכלל בספור אע"פ שרום מעלה אינו מושג אנו מונים בכל הספירות שהוא אע"פ שאינו מושג כח המציאות יש בו ולזה הוא שוה להם:
+**ולא אחד עשר.** שלא תמנה אין סוף בספירה שאינו נכלל בספור אע"פ שרום מעלה אינו מושג אנו מונים בכל הספירות שהוא אע"פ שאינו מושג כח המציאות יש בו ולזה הוא שוה להם:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:3
@@ -50646,7 +50646,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:3)
 
 
-**הבן בחכמה.**פי' במשניות ראשונות הזכיר חכמה ובינה ודעת, וכאן הזכיר שאין לפחות ולא להוסיף על עשר לא בחכמה ולא בבינה ולא בדעת ולכך אמר הבן בחכמה פירוש כח עשר של בינה שהוא בחכמה המשך אותו המשך מרום מעלה בחכמה כדי שימשך ממנה אל הבינה:
+**הבן בחכמה.** פי' במשניות ראשונות הזכיר חכמה ובינה ודעת, וכאן הזכיר שאין לפחות ולא להוסיף על עשר לא בחכמה ולא בבינה ולא בדעת ולכך אמר הבן בחכמה פירוש כח עשר של בינה שהוא בחכמה המשך אותו המשך מרום מעלה בחכמה כדי שימשך ממנה אל הבינה:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:4
@@ -50654,7 +50654,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:4)
 
 
-**וחכם בבינה.**אותו המשך הנמשך בחכמה כשימשך בבינה תן לו כח חכמה כדי ליחד זה בזה וזה בזה. ולכך לא אמר בלשונו הבן בבינה וחכם בחכמה כדי שלא להפריד ביניהם:
+**וחכם בבינה.** אותו המשך הנמשך בחכמה כשימשך בבינה תן לו כח חכמה כדי ליחד זה בזה וזה בזה. ולכך לא אמר בלשונו הבן בבינה וחכם בחכמה כדי שלא להפריד ביניהם:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:5
@@ -50662,7 +50662,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:5)
 
 
-**בחון בהם.**פי' בחכמה ובבינה ובמשך הנמשך מהם:
+**בחון בהם.** פי' בחכמה ובבינה ובמשך הנמשך מהם:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:6
@@ -50670,7 +50670,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:6](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:6)
 
 
-**וחקור מהם.**פירוש מן הגדולה והגבורה ומן הבנין שהוא נקרא דעת שהוא בנוי מהם:
+**וחקור מהם.** פירוש מן הגדולה והגבורה ומן הבנין שהוא נקרא דעת שהוא בנוי מהם:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:7
@@ -50678,7 +50678,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:7](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:7)
 
 
-**והעמד דבר על בוריו.**פירוש דבר צדק ולפי שהוא סוף העמד הסוף ותקשרנו בתחילתו שהוא נקרא בוריו. ולכך נאמר בוריו. וכל שאר הדברים נקרא בוריו לפי שמהם כחו. ולשון בוריו משענתו רמז לצדיק יסוד עולם:
+**והעמד דבר על בוריו.** פירוש דבר צדק ולפי שהוא סוף העמד הסוף ותקשרנו בתחילתו שהוא נקרא בוריו. ולכך נאמר בוריו. וכל שאר הדברים נקרא בוריו לפי שמהם כחו. ולשון בוריו משענתו רמז לצדיק יסוד עולם:
 
 
 ###### Ramban on Sefer Yetzirah 1:4:8
@@ -50686,7 +50686,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:8](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:4:8)
 
 
-**והשב יוצר על מכונו.**פירוש תן לרחמים כח תשובה על מכונו זהו נצח והוד, וכל כח המכינו על כנו קרוי כן:
+**והשב יוצר על מכונו.** פירוש תן לרחמים כח תשובה על מכונו זהו נצח והוד, וכל כח המכינו על כנו קרוי כן:
 
 
 
@@ -50697,7 +50697,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:5:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:5:1)
 
 
-**ע"ס וכו'.**במשנה זו הזכיר שהכל מאין סוף ואע"פ שהדברים יש להם שיעור ומדה והם עשר, אותה מדה שיש להם אין לה סוף כי המוטבע מן המורגש והמורגש מן המושכל והמושכל מרום הנעלם והנעלם אין לו סוף א"כ אפילו המורגש והמושכל והמוטבע אין לו סוף ולכך נעשו המדות ההם כדי להתבונן בהם באין סוף:
+**ע"ס וכו'.** במשנה זו הזכיר שהכל מאין סוף ואע"פ שהדברים יש להם שיעור ומדה והם עשר, אותה מדה שיש להם אין לה סוף כי המוטבע מן המורגש והמורגש מן המושכל והמושכל מרום הנעלם והנעלם אין לו סוף א"כ אפילו המורגש והמושכל והמוטבע אין לו סוף ולכך נעשו המדות ההם כדי להתבונן בהם באין סוף:
 
 
 ###### Ramban on Sefer Yetzirah 1:5:2
@@ -50705,7 +50705,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:5:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:5:2)
 
 
-**עומק וכו'.**עשרה עומקים מזכיר כאן כדכתיב עמוק עמוק מי ימצאנו וכל העמקים שוים בהשואה אחת אע"פ שהם מתפרשים כל אתד ואחד לדרכו כולן שוים בסופן [זה] לעומק ראשית שהוא חכמה וזה לעומק אחרית שהוא בינה. וזה לעומק טוב שהוא חסד. וזה לעומק רע שהוא פחד. וכנגד ארבעתן ד' יסודות שהם נבראים מיושרים מהם. ואח"כ מזכיר עומק שש קצוות שאין לפחות מהם לכל דבר שיש לו קומה. עומק רום כל עומק ועומק מכח רום מעלה ואחר שהזכיר כחו בנסתר שזהו העומק הוצרך להזכיר הכח שיש לו בנראה שהרי כל מדה ומדה הזכיר שיש לה כח בנראה [רום] הוא צד העליון שכתוב בו ראש דברך אמת שהוא עליון בששה קצוות והכח אשר הוא למטה הוא הנקרא תחת כד"א התחת אלהים אנכי. מזרח תפארת. מערב יסוד. צפון ודרום זהו נצח והוד:
+**עומק וכו'.** עשרה עומקים מזכיר כאן כדכתיב עמוק עמוק מי ימצאנו וכל העמקים שוים בהשואה אחת אע"פ שהם מתפרשים כל אתד ואחד לדרכו כולן שוים בסופן [זה] לעומק ראשית שהוא חכמה וזה לעומק אחרית שהוא בינה. וזה לעומק טוב שהוא חסד. וזה לעומק רע שהוא פחד. וכנגד ארבעתן ד' יסודות שהם נבראים מיושרים מהם. ואח"כ מזכיר עומק שש קצוות שאין לפחות מהם לכל דבר שיש לו קומה. עומק רום כל עומק ועומק מכח רום מעלה ואחר שהזכיר כחו בנסתר שזהו העומק הוצרך להזכיר הכח שיש לו בנראה שהרי כל מדה ומדה הזכיר שיש לה כח בנראה [רום] הוא צד העליון שכתוב בו ראש דברך אמת שהוא עליון בששה קצוות והכח אשר הוא למטה הוא הנקרא תחת כד"א התחת אלהים אנכי. מזרח תפארת. מערב יסוד. צפון ודרום זהו נצח והוד:
 
 
 ###### Ramban on Sefer Yetzirah 1:5:3
@@ -50713,7 +50713,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:5:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:5:3)
 
 
-**ואדון יחיד,**אחר שהזכיר עשר גבולין בששה קצוות הזכיר כנגדן ו' שמות אלו, הם אדון המתואר באין סוף מושל בכולן בכח יחודו ממעון קדשו נקרא גדולה גבורה תפארת כד"א מעונה אלהי קדם ועד עדי עד מתחלת הבנין ועד סופו שהוא צדק ונקרא עד כד"א שוכן עד:
+**ואדון יחיד,** אחר שהזכיר עשר גבולין בששה קצוות הזכיר כנגדן ו' שמות אלו, הם אדון המתואר באין סוף מושל בכולן בכח יחודו ממעון קדשו נקרא גדולה גבורה תפארת כד"א מעונה אלהי קדם ועד עדי עד מתחלת הבנין ועד סופו שהוא צדק ונקרא עד כד"א שוכן עד:
 
 
 
@@ -50724,7 +50724,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:1)
 
 
-**יס"ב צפייתן.**הצפייה שאדם צופה בהן:
+**יס"ב צפייתן.** הצפייה שאדם צופה בהן:
 
 
 ###### Ramban on Sefer Yetzirah 1:6:2
@@ -50732,7 +50732,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:2)
 
 
-**כמראה הבזק.**מראה לא נאמר אלא כמראה וכן וארא כעין שאינו אלא דמיון להקרב הדבר לדעת החוקר. הבזק כזה שהוא בוזק גפת בכירה:
+**כמראה הבזק.** מראה לא נאמר אלא כמראה וכן וארא כעין שאינו אלא דמיון להקרב הדבר לדעת החוקר. הבזק כזה שהוא בוזק גפת בכירה:
 
 
 ###### Ramban on Sefer Yetzirah 1:6:3
@@ -50740,7 +50740,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:3)
 
 
-**ותכליתן.**מה שנכלל בהן הבזק בזה שהוא אין קץ לתכליתן קץ כל דבר קצוב שיש לו מדה נאמר בו קץ וכל דבר שאין לו מדה נאמר בו א"ס:
+**ותכליתן.** מה שנכלל בהן הבזק בזה שהוא אין קץ לתכליתן קץ כל דבר קצוב שיש לו מדה נאמר בו קץ וכל דבר שאין לו מדה נאמר בו א"ס:
 
 
 ###### Ramban on Sefer Yetzirah 1:6:4
@@ -50748,7 +50748,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:4)
 
 
-**ודברו בהם ברצוא ושוב.**פי' המוטבע מתעלה בצפייתן להסתכל במורגש והמורגש במושכל והמושכל בנעלם ובכל אחד ואחד מהם הקו האמצעי קרוי דברו שהוא אמצעי בהם והוא מתעלה לקבל משך החסד הרצון במהירות יתירה ברצוא ושוב: פירוש המקבלים מצדק העטרה כמו כן כסופה ירדופו:
+**ודברו בהם ברצוא ושוב.** פי' המוטבע מתעלה בצפייתן להסתכל במורגש והמורגש במושכל והמושכל בנעלם ובכל אחד ואחד מהם הקו האמצעי קרוי דברו שהוא אמצעי בהם והוא מתעלה לקבל משך החסד הרצון במהירות יתירה ברצוא ושוב: פירוש המקבלים מצדק העטרה כמו כן כסופה ירדופו:
 
 
 ###### Ramban on Sefer Yetzirah 1:6:5
@@ -50756,7 +50756,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:6:5)
 
 
-**ולפני כסאו הם משתחוים.**החיצון אל הפנים. פ"א צפייתן הצפיה הוא הכח הנמשך מלמעלה למטה ואותו כח נקרא צפייה שזו צופה בזו כדי לקבל דברו. ואותו כח הנמשך מן הדבר אל המאמר הוא נמשל לסופה, כלומר שהדברים ממשיכים הכח אל המאמר במהירות יתירה והדבר והמאמר לפני כסאו פירוש לאין סוף הם משתחוים:
+**ולפני כסאו הם משתחוים.** החיצון אל הפנים. פ"א צפייתן הצפיה הוא הכח הנמשך מלמעלה למטה ואותו כח נקרא צפייה שזו צופה בזו כדי לקבל דברו. ואותו כח הנמשך מן הדבר אל המאמר הוא נמשל לסופה, כלומר שהדברים ממשיכים הכח אל המאמר במהירות יתירה והדבר והמאמר לפני כסאו פירוש לאין סוף הם משתחוים:
 
 
 
@@ -50767,7 +50767,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:7:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:7:1)
 
 
-**נעוץ.**פי' אע"פ שהדברים נחלקים בחכמה ובתבונה ובדעת אין הפרש ביניהם שהסוף קשור בתחלתו וההתחלה בסוף והאמצע כלול מהן וסימן לדבר שלהבת וגחלת וזיק כד"א רשפיה רשפי אש שלהבת יה. כלומר שהכל מתיחד כלהב אש המתיחד בגוונין וכולן שוים בעיקר אחד:
+**נעוץ.** פי' אע"פ שהדברים נחלקים בחכמה ובתבונה ובדעת אין הפרש ביניהם שהסוף קשור בתחלתו וההתחלה בסוף והאמצע כלול מהן וסימן לדבר שלהבת וגחלת וזיק כד"א רשפיה רשפי אש שלהבת יה. כלומר שהכל מתיחד כלהב אש המתיחד בגוונין וכולן שוים בעיקר אחד:
 
 
 ###### Ramban on Sefer Yetzirah 1:7:2
@@ -50775,7 +50775,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:7:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:7:2)
 
 
-**שאדון יחיד וכו'.**שאדון בענין שככה לו שהוא רמז לאין סוף. אדון שם המיוחד ולפי שהוא שוה לכל והכל מתאחד בהשוואתו נקרא אדון יחיד, ואין לו שני אע"פ שממנו כח שניות אין לו שני שהכל שוה בו:
+**שאדון יחיד וכו'.** שאדון בענין שככה לו שהוא רמז לאין סוף. אדון שם המיוחד ולפי שהוא שוה לכל והכל מתאחד בהשוואתו נקרא אדון יחיד, ואין לו שני אע"פ שממנו כח שניות אין לו שני שהכל שוה בו:
 
 
 ###### Ramban on Sefer Yetzirah 1:7:3
@@ -50783,7 +50783,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:7:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:7:3)
 
 
-**ולפני אחד מה אתה סופר.**יש הפרש בין אחד ויחיד ומיוחד. שם המתפרש כשהוא מתיחד לפעול בכח אחד נקרא מיוחד. וכשהוא מתחלק לפעול פעולתו כל חלק שממנו נקרא יחיד. וכשהוא בהשוואה אחת נקרא אחד. מה אתה סופר לפי שהאחד וכח שלפניו השוואה גמורה אין מספר לפני אחד שאין מספר אלא מאחד שיש בו אלהות:
+**ולפני אחד מה אתה סופר.** יש הפרש בין אחד ויחיד ומיוחד. שם המתפרש כשהוא מתיחד לפעול בכח אחד נקרא מיוחד. וכשהוא מתחלק לפעול פעולתו כל חלק שממנו נקרא יחיד. וכשהוא בהשוואה אחת נקרא אחד. מה אתה סופר לפי שהאחד וכח שלפניו השוואה גמורה אין מספר לפני אחד שאין מספר אלא מאחד שיש בו אלהות:
 
 
 
@@ -50794,7 +50794,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:1)
 
 
-**בלום.**פי' כמו עדיו לבלום וכמ"ש אין דורשין וכו' ואף במה שהורשית להתבונן אל תתן את פיך לחטיא את בשרך משום שנאמר כבוד אלהים הסתר דבר. וכמו שאמרו כל שלא חס על כבוד קונו כו':
+**בלום.** פי' כמו עדיו לבלום וכמ"ש אין דורשין וכו' ואף במה שהורשית להתבונן אל תתן את פיך לחטיא את בשרך משום שנאמר כבוד אלהים הסתר דבר. וכמו שאמרו כל שלא חס על כבוד קונו כו':
 
 
 ###### Ramban on Sefer Yetzirah 1:8:2
@@ -50802,7 +50802,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:2)
 
 
-**ולבך מלהרהר.**שלא לדמות הנסתר לגלוי:
+**ולבך מלהרהר.** שלא לדמות הנסתר לגלוי:
 
 
 ###### Ramban on Sefer Yetzirah 1:8:3
@@ -50810,7 +50810,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:3)
 
 
-**ואם רץ לבך.**כדי לדמות:
+**ואם רץ לבך.** כדי לדמות:
 
 
 ###### Ramban on Sefer Yetzirah 1:8:4
@@ -50818,7 +50818,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:4)
 
 
-**שוב למקום.**לדבר המושג שאתה רשאי להרהר בו:
+**שוב למקום.** לדבר המושג שאתה רשאי להרהר בו:
 
 
 ###### Ramban on Sefer Yetzirah 1:8:5
@@ -50826,7 +50826,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:8:5)
 
 
-**ועל דבר זה נכרת ברית.**ולכך נגלה הדבר כדי שיהא כח להסתכל לדבר בו ולהרהר ולא במופלא ממנו, כי מכח הדבר שהוא נקרא ברית שהוא מייחד התמורות בכח אחד יכול להכיר שאין הנסתר אלא האחדות גמורה:
+**ועל דבר זה נכרת ברית.** ולכך נגלה הדבר כדי שיהא כח להסתכל לדבר בו ולהרהר ולא במופלא ממנו, כי מכח הדבר שהוא נקרא ברית שהוא מייחד התמורות בכח אחד יכול להכיר שאין הנסתר אלא האחדות גמורה:
 
 
 
@@ -50845,7 +50845,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:9:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:9:2)
 
 
-**אחת רוח.**לא הזכיר רום מעלה עד חמש להודיע שאין התחלת ישות אלא מחכמה שהוא נקרא אחת וכח רום נמשך בה מדבר לדבר עד שהוא מגיע להיות מספר חמש:
+**אחת רוח.** לא הזכיר רום מעלה עד חמש להודיע שאין התחלת ישות אלא מחכמה שהוא נקרא אחת וכח רום נמשך בה מדבר לדבר עד שהוא מגיע להיות מספר חמש:
 
 
 ###### Ramban on Sefer Yetzirah 1:9:3
@@ -50853,7 +50853,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:9:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:9:3)
 
 
-**רוח.**היא חכמה כדכתיב רוח אלהים והיא נקראת חיים כדכתיב והחכמה תחיה בעליה. ולפי שהכל מכח חכמה כדכתיב כולם בחכמה עשית הזכיר כאן ואמר ברוך ומבורך שמו של חי העולמים. ברוך מכח רוס. ומבורך מכח צדק. שמו. לפי ששם תשומות הברכה והחיים יקרא חי העולמים שהוא חי ויש בו להחיות העולמים והדברים העליונים שהם מכח העולם נקרא עולמים:
+**רוח.** היא חכמה כדכתיב רוח אלהים והיא נקראת חיים כדכתיב והחכמה תחיה בעליה. ולפי שהכל מכח חכמה כדכתיב כולם בחכמה עשית הזכיר כאן ואמר ברוך ומבורך שמו של חי העולמים. ברוך מכח רוס. ומבורך מכח צדק. שמו. לפי ששם תשומות הברכה והחיים יקרא חי העולמים שהוא חי ויש בו להחיות העולמים והדברים העליונים שהם מכח העולם נקרא עולמים:
 
 
 ###### Ramban on Sefer Yetzirah 1:9:4
@@ -50861,7 +50861,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:9:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:9:4)
 
 
-**קול רוח ודבור.**אחר שהזכיר שהספירה הראשונה נקרא רוח אמר שאותו רוח יש בו שלשה קולות הרוח שהוא נקרא קול ואמצעיתו שהוא מרחיב והולך נקרא רוח, וחתוך חלקיו שהוא מתחלק באותיות נקרא דבור. ואפילו הקול ואפילו הדבור נקרא רוח כמו שהוא מפרש, וזהו רוח הקדש שהקדש הוא הכח של רום המזדמן לקבל מא"ס וממנו הרוח שהוא נקרא רוה"ק שממנו אותיות הקדש ולשון הקודש:
+**קול רוח ודבור.** אחר שהזכיר שהספירה הראשונה נקרא רוח אמר שאותו רוח יש בו שלשה קולות הרוח שהוא נקרא קול ואמצעיתו שהוא מרחיב והולך נקרא רוח, וחתוך חלקיו שהוא מתחלק באותיות נקרא דבור. ואפילו הקול ואפילו הדבור נקרא רוח כמו שהוא מפרש, וזהו רוח הקדש שהקדש הוא הכח של רום המזדמן לקבל מא"ס וממנו הרוח שהוא נקרא רוה"ק שממנו אותיות הקדש ולשון הקודש:
 
 
 
@@ -50872,7 +50872,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:1)
 
 
-**רוח מרוח.**פי' כאשר נאצל ריח מריח ונר מנר כן נאצל רוח מרוח ויש רוח שאינו נתפש ויש רוח נתפש והנתפש בשאינו נתפש והגס בא מן הדק ממנו:
+**רוח מרוח.** פי' כאשר נאצל ריח מריח ונר מנר כן נאצל רוח מרוח ויש רוח שאינו נתפש ויש רוח נתפש והנתפש בשאינו נתפש והגס בא מן הדק ממנו:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:2
@@ -50880,7 +50880,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:2)
 
 
-**חקק וחצב בה.**רוח ראשון שהוא דק ואין בו כי אם רשימה דקה והנתפש יש לומר בו חקיקה ולפי גסותו יש לומר בו חציבה שהוא חוצב ומחלק חלקי הרוח ובמה באותיותיו:
+**חקק וחצב בה.** רוח ראשון שהוא דק ואין בו כי אם רשימה דקה והנתפש יש לומר בו חקיקה ולפי גסותו יש לומר בו חציבה שהוא חוצב ומחלק חלקי הרוח ובמה באותיותיו:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:3
@@ -50888,7 +50888,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:3)
 
 
-**כ"ב אותיות.**כנגד י' אצבעות ידים ורגלים ושני מכריעים:
+**כ"ב אותיות.** כנגד י' אצבעות ידים ורגלים ושני מכריעים:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:4
@@ -50896,7 +50896,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:4)
 
 
-**יסוד.**יסוד הבנין הבנוי מהם אע"פ שהבנין בגלגול אותיות שהוא עולה לרל"א שערים אין עיקרן אלא אלו:
+**יסוד.** יסוד הבנין הבנוי מהם אע"פ שהבנין בגלגול אותיות שהוא עולה לרל"א שערים אין עיקרן אלא אלו:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:5
@@ -50904,7 +50904,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:5)
 
 
-**שלש אמות.**הם בינה חסד ופחד והכל מתאחד ולפי שהאחד יש ממנו כח שלא נחלקו האמות לשלש שהשלישי מכריע להודיע שאין השנים אלא כח אחד ובהכפל השלש הם שש והאחד מכריע והם שבע:
+**שלש אמות.** הם בינה חסד ופחד והכל מתאחד ולפי שהאחד יש ממנו כח שלא נחלקו האמות לשלש שהשלישי מכריע להודיע שאין השנים אלא כח אחד ובהכפל השלש הם שש והאחד מכריע והם שבע:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:6
@@ -50912,7 +50912,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:6](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:6)
 
 
-**שבע כפולות.**הג' בכלל הז' שיש באויר כח מים ואש ויש במים כח אויר ואש ויש באש כח מים ואויר ולפי שיש בהם כח כפול נכללו בשבע כפולות:
+**שבע כפולות.** הג' בכלל הז' שיש באויר כח מים ואש ויש במים כח אויר ואש ויש באש כח מים ואויר ולפי שיש בהם כח כפול נכללו בשבע כפולות:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:7
@@ -50920,7 +50920,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:7](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:7)
 
 
-**ושתים עשרה פשוטות.**כלומר כח כולם בכח בינה ולא תאמר שהם דבר חלוק מן הבינה אלא הם הבינה:
+**ושתים עשרה פשוטות.** כלומר כח כולם בכח בינה ולא תאמר שהם דבר חלוק מן הבינה אלא הם הבינה:
 
 
 ###### Ramban on Sefer Yetzirah 1:10:8
@@ -50928,7 +50928,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:8](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:10:8)
 
 
-**ורוח אחת מהן.**כשי"ן של תפילין שהאות בולטת מן [העור] ואינה אלא [עור]:
+**ורוח אחת מהן.** כשי"ן של תפילין שהאות בולטת מן [העור] ואינה אלא [עור]:
 
 
 
@@ -50939,7 +50939,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:11:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:11:1)
 
 
-**מים מרוח.**פי' כל כח וכח הראוי להתפשט מדבר לדבר הוא בכח רום מעלה ומשם מתפשט לכח שני ומה שנק' בכח ראשון נתיבות נקרא בכח שני ספירות ובכח שלישי אותיות ובאותן האותיות חצב בהן תהו שזהו כח ההויות שאין בהן רשימה ובהו כח ההויות שיש בהם רשימה:
+**מים מרוח.** פי' כל כח וכח הראוי להתפשט מדבר לדבר הוא בכח רום מעלה ומשם מתפשט לכח שני ומה שנק' בכח ראשון נתיבות נקרא בכח שני ספירות ובכח שלישי אותיות ובאותן האותיות חצב בהן תהו שזהו כח ההויות שאין בהן רשימה ובהו כח ההויות שיש בהם רשימה:
 
 
 ###### Ramban on Sefer Yetzirah 1:11:2
@@ -50947,7 +50947,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:11:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:11:2)
 
 
-**רפש וטיט.**עכירות המים קרוי רפש ועביו קרוי טיט, וכל זה נמשך במים מכח הרוח. חקקן כמין ערוגה. חקק התהו והבהו כמין ערוגה, כלומר חקק בהן נתיבות כמין ערוגה שהמים מתפשטין בה:
+**רפש וטיט.** עכירות המים קרוי רפש ועביו קרוי טיט, וכל זה נמשך במים מכח הרוח. חקקן כמין ערוגה. חקק התהו והבהו כמין ערוגה, כלומר חקק בהן נתיבות כמין ערוגה שהמים מתפשטין בה:
 
 
 ###### Ramban on Sefer Yetzirah 1:11:3
@@ -50955,7 +50955,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:11:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:11:3)
 
 
-**הציבן.**לרפש וטיט ולאותיות כמין חומה. ערוגה וחומה ומעזיבה. האחת מקבלת וזה מגין וזה סוכך וכן האותיות יש מהן מקבלות ויש מהן מתקבלות ויש מהן זקופות כמין חומה:
+**הציבן.** לרפש וטיט ולאותיות כמין חומה. ערוגה וחומה ומעזיבה. האחת מקבלת וזה מגין וזה סוכך וכן האותיות יש מהן מקבלות ויש מהן מתקבלות ויש מהן זקופות כמין חומה:
 
 
 
@@ -50966,7 +50966,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:12:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:12:1)
 
 
-**ארבע אש ממים.**פי' כח הגבורה הנמשך מן החסד נמשל לאש שהוא ממים ומכח האש חצב הכסא הכבוד ושאר הבנין:
+**ארבע אש ממים.** פי' כח הגבורה הנמשך מן החסד נמשל לאש שהוא ממים ומכח האש חצב הכסא הכבוד ושאר הבנין:
 
 
 ###### Ramban on Sefer Yetzirah 1:12:2
@@ -50974,7 +50974,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:12:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:12:2)
 
 
-**ומשלשתם.**מרוח ומים ואש:
+**ומשלשתם.** מרוח ומים ואש:
 
 
 ###### Ramban on Sefer Yetzirah 1:12:3
@@ -50982,7 +50982,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:12:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:12:3)
 
 
-**יסד מעונו.**פירוש הבנין וכל הרקיעים:
+**יסד מעונו.** פירוש הבנין וכל הרקיעים:
 
 
 
@@ -50993,7 +50993,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:1)
 
 
-**רום.**ביו"ד חתם בכח אותיות של אמ"ש ואחר שחתם ביו"ד כח שלש חזר וקבע כל אות ואות מהם באות מן השם שהוא נקרא שמו הגדול:
+**רום.** ביו"ד חתם בכח אותיות של אמ"ש ואחר שחתם ביו"ד כח שלש חזר וקבע כל אות ואות מהם באות מן השם שהוא נקרא שמו הגדול:
 
 
 ###### Ramban on Sefer Yetzirah 1:13:2
@@ -51001,7 +51001,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:2)
 
 
-**ופנה למעלה.**פירוש לרום מעלה שהוא צד העליון משש קצוות וחתמו ביו"ד ה"א וא"ו כלומר בחכמ"ה ובתבונ"ה ובדע"ת. ואותיות הללו כנגדן כח אמ"ש והן נקראין טבעות:
+**ופנה למעלה.** פירוש לרום מעלה שהוא צד העליון משש קצוות וחתמו ביו"ד ה"א וא"ו כלומר בחכמ"ה ובתבונ"ה ובדע"ת. ואותיות הללו כנגדן כח אמ"ש והן נקראין טבעות:
 
 
 ###### Ramban on Sefer Yetzirah 1:13:3
@@ -51009,7 +51009,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:3)
 
 
-**שש חתם תחת ופנה למטה וחתמו ביו"ה.**פירוש תחת צדק שהוא חתם בחכמה בדעת ובינה וכנגדם כח אש"מ:
+**שש חתם תחת ופנה למטה וחתמו ביו"ה.** פירוש תחת צדק שהוא חתם בחכמה בדעת ובינה וכנגדם כח אש"מ:
 
 
 ###### Ramban on Sefer Yetzirah 1:13:4
@@ -51017,7 +51017,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:4)
 
 
-**שביעית חתם מזרח ופנה לפניו וחתם בהי"ו.**מזרח זהו תפארת שהוא חתום בבינה בחכמה ובדעת וכנגדן מא"ש:
+**שביעית חתם מזרח ופנה לפניו וחתם בהי"ו.** מזרח זהו תפארת שהוא חתום בבינה בחכמה ובדעת וכנגדן מא"ש:
 
 
 ###### Ramban on Sefer Yetzirah 1:13:5
@@ -51025,7 +51025,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:5)
 
 
-**שמינית חתם מערב ופנה לאחריו וחתמו בהו"י.**מערב זהו יסוד שהוא חתם בבינה ובדעת ובחכמה וכנגדו מש"א:
+**שמינית חתם מערב ופנה לאחריו וחתמו בהו"י.** מערב זהו יסוד שהוא חתם בבינה ובדעת ובחכמה וכנגדו מש"א:
 
 
 ###### Ramban on Sefer Yetzirah 1:13:6
@@ -51033,7 +51033,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:6](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:6)
 
 
-**תשיעית חתם דרום ופנה לימינו וחתמו בוי"ה.**דרום זהו נצח שהוא חתם בדעת וחכמה ובינה וכנגדם שא"מ:
+**תשיעית חתם דרום ופנה לימינו וחתמו בוי"ה.** דרום זהו נצח שהוא חתם בדעת וחכמה ובינה וכנגדם שא"מ:
 
 
 ###### Ramban on Sefer Yetzirah 1:13:7
@@ -51041,7 +51041,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:7](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/1:13:7)
 
 
-**עשירית חתם צפון ופנה לשמאל וחתמו בוה"י.**צפון זהו הוד שהוא בדעת בבינה ובחכמה וכנגדן שמ"א:
+**עשירית חתם צפון ופנה לשמאל וחתמו בוה"י.** צפון זהו הוד שהוא בדעת בבינה ובחכמה וכנגדן שמ"א:
 
 
 
@@ -51074,7 +51074,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:1:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:1:2)
 
 
-**כף זכות כף חובה.**זכות חסד חובה גבורה ולשון כף כמשמעו כדרז"ל אשרי מי שמכריע עצמו לכף זכות, כענין שכתוב הן על כפים חקותיך, על כפים כסה אור:
+**כף זכות כף חובה.** זכות חסד חובה גבורה ולשון כף כמשמעו כדרז"ל אשרי מי שמכריע עצמו לכף זכות, כענין שכתוב הן על כפים חקותיך, על כפים כסה אור:
 
 
 ###### Ramban on Sefer Yetzirah 2:1:3
@@ -51082,7 +51082,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:1:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:1:3)
 
 
-**ולשון חק מכריע בינתים.**בין כף זכות לכף חובה:
+**ולשון חק מכריע בינתים.** בין כף זכות לכף חובה:
 
 
 
@@ -51093,7 +51093,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:1)
 
 
-**חקקן.**כל אות ואות שבה חקק:
+**חקקן.** כל אות ואות שבה חקק:
 
 
 ###### Ramban on Sefer Yetzirah 2:2:2
@@ -51101,7 +51101,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:2)
 
 
-**וחצבן.**שהוא חוצב להפריד זו מזו:
+**וחצבן.** שהוא חוצב להפריד זו מזו:
 
 
 ###### Ramban on Sefer Yetzirah 2:2:3
@@ -51109,7 +51109,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:3)
 
 
-**שקלן.**כדכתיב לעשות לרוח משקל שקל חלקי הרוח:
+**שקלן.** כדכתיב לעשות לרוח משקל שקל חלקי הרוח:
 
 
 ###### Ramban on Sefer Yetzirah 2:2:4
@@ -51117,7 +51117,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:4)
 
 
-**והמירן.**זו בזו כמו שאמר זכר באמ"ש ונקבה באש"ם:
+**והמירן.** זו בזו כמו שאמר זכר באמ"ש ונקבה באש"ם:
 
 
 ###### Ramban on Sefer Yetzirah 2:2:5
@@ -51125,7 +51125,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:5)
 
 
-**צרפן.**זיווגם אות עם אות:
+**צרפן.** זיווגם אות עם אות:
 
 
 ###### Ramban on Sefer Yetzirah 2:2:6
@@ -51133,7 +51133,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:6](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:6)
 
 
-**וצר בהן ציור נפש כל היצור.**רוחות ונשמות שהן בעולם:
+**וצר בהן ציור נפש כל היצור.** רוחות ונשמות שהן בעולם:
 
 
 ###### Ramban on Sefer Yetzirah 2:2:7
@@ -51141,7 +51141,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:7](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:2:7)
 
 
-**העתיד לצור.**העתידות להצטייר ולהתחדש:
+**העתיד לצור.** העתידות להצטייר ולהתחדש:
 
 
 
@@ -51152,7 +51152,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:3:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:3:1)
 
 
-**בקול.**דקות הרוח האמצעי והאות חצב בו. והפה הוא הנקרא דבור והאותיות קבועות בו בחמשה בגרון ובשפה ובחך ובלשון ובשינים. והקול והרוח והדבור שהאותיות חקוקות וחצובות וקבועות בו נקרא רוח הקדש:
+**בקול.** דקות הרוח האמצעי והאות חצב בו. והפה הוא הנקרא דבור והאותיות קבועות בו בחמשה בגרון ובשפה ובחך ובלשון ובשינים. והקול והרוח והדבור שהאותיות חקוקות וחצובות וקבועות בו נקרא רוח הקדש:
 
 
 
@@ -51163,7 +51163,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:4:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:4:1)
 
 
-**בגלגל.**בנין האותיות שהוא מתגלגל קרוי גלגל:
+**בגלגל.** בנין האותיות שהוא מתגלגל קרוי גלגל:
 
 
 ###### Ramban on Sefer Yetzirah 2:4:2
@@ -51171,7 +51171,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:4:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:4:2)
 
 
-**ברל"א שערים.**מספר האלפ"א בית"א תס"ב לפי שאין שער פחות מב' והם רל"א שערים כי בהצטרף אל"ף עם כל אחת ואחת הם כ"ג וכ"ג פעמים כ"ג יהיו שבע מאות וששים ובשוב הסוף לתחלתו הם ארבע מאות וששים ושנים פנים ואחור פנים זה רחמים אחור זה הדין. וסימן לדבר סימן זה לכל הנבראים מעילוי לגריעות ומגריעות לעילוי, כדי להשוות מדותיהן בדרך האחדות שהן עיקר השוואתן. ענג ונגע, הן הן האותיות, ואותיות אלו סימן לשאר האותיות שהן מתגלגלות ע"ד זה:
+**ברל"א שערים.** מספר האלפ"א בית"א תס"ב לפי שאין שער פחות מב' והם רל"א שערים כי בהצטרף אל"ף עם כל אחת ואחת הם כ"ג וכ"ג פעמים כ"ג יהיו שבע מאות וששים ובשוב הסוף לתחלתו הם ארבע מאות וששים ושנים פנים ואחור פנים זה רחמים אחור זה הדין. וסימן לדבר סימן זה לכל הנבראים מעילוי לגריעות ומגריעות לעילוי, כדי להשוות מדותיהן בדרך האחדות שהן עיקר השוואתן. ענג ונגע, הן הן האותיות, ואותיות אלו סימן לשאר האותיות שהן מתגלגלות ע"ד זה:
 
 
 
@@ -51182,7 +51182,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:5:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:5:1)
 
 
-**כיצד שקלן,**זו כנגד זו, ראשונה עשרים ושתים אותיות, שניה אחד עשר וכן כולם, וכשהוא מדלג אות מצד ימין מדלג כנגדה משמאל. כיצד המירן אותיות שהן כסדרן לבנות שלא כסדרן לסתור:
+**כיצד שקלן,** זו כנגד זו, ראשונה עשרים ושתים אותיות, שניה אחד עשר וכן כולם, וכשהוא מדלג אות מצד ימין מדלג כנגדה משמאל. כיצד המירן אותיות שהן כסדרן לבנות שלא כסדרן לסתור:
 
 
 ###### Ramban on Sefer Yetzirah 2:5:2
@@ -51190,7 +51190,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:5:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:5:2)
 
 
-**כל היצור.**כל מי שיש לו צורה אע"פ שאין לו דבור. וכל הדבור למי שיש לו דבור וכל מה שהאדם יכול להוציא בדבור נצטייר באותיות:
+**כל היצור.** כל מי שיש לו צורה אע"פ שאין לו דבור. וכל הדבור למי שיש לו דבור וכל מה שהאדם יכול להוציא בדבור נצטייר באותיות:
 
 
 ###### Ramban on Sefer Yetzirah 2:5:3
@@ -51198,7 +51198,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:5:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:5:3)
 
 
-**יוצא בשם אחד.**הם רל"א שערים שהשם מתגלגל בהם והן בשם ונקראו שם אחד:
+**יוצא בשם אחד.** הם רל"א שערים שהשם מתגלגל בהם והן בשם ונקראו שם אחד:
 
 
 
@@ -51209,7 +51209,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:1)
 
 
-**יצר מתהו.**עומק התשובה צייר ממנו צורות של ממש: ועשה אינו ישנו. ואחר שצייר הביאם למעשה ניכר ונראה שמה שהיה אינו שלא היה בו ממש עשה ממנו ישנו:
+**יצר מתהו.** עומק התשובה צייר ממנו צורות של ממש: ועשה אינו ישנו. ואחר שצייר הביאם למעשה ניכר ונראה שמה שהיה אינו שלא היה בו ממש עשה ממנו ישנו:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:2
@@ -51217,7 +51217,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:2)
 
 
-**וחצב עמודים.**דברים עליונים שהכל עומד ונסמך בהם. וקראם עמודים גדולים שהם מכח הגדולה מאויר שהיא פנימיות קול ורוח ודבור:
+**וחצב עמודים.** דברים עליונים שהכל עומד ונסמך בהם. וקראם עמודים גדולים שהם מכח הגדולה מאויר שהיא פנימיות קול ורוח ודבור:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:3
@@ -51225,7 +51225,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:3)
 
 
-**שאינו נתפש.**יש באדם אויר שאינו נתפש כמו חבית סתומה ואדם בתוכה שאינו יכול להכניס בו רוח ורוחו יוצא משם:
+**שאינו נתפש.** יש באדם אויר שאינו נתפש כמו חבית סתומה ואדם בתוכה שאינו יכול להכניס בו רוח ורוחו יוצא משם:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:4
@@ -51233,7 +51233,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:4)
 
 
-**צופה.**מראשית עד אחרית מי ראוי להיות ראש ומי ראוי להיות סוף:
+**צופה.** מראשית עד אחרית מי ראוי להיות ראש ומי ראוי להיות סוף:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:5
@@ -51241,7 +51241,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:5)
 
 
-**וממיר.**זה שהיה ראש להיות סוף וזה שהיה סוף להיות ראש כדי להשוות רם ושפל ובינוני:
+**וממיר.** זה שהיה ראש להיות סוף וזה שהיה סוף להיות ראש כדי להשוות רם ושפל ובינוני:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:6
@@ -51249,7 +51249,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:6](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:6)
 
 
-**עושה את כל היצור.**ובדרך זה גומר המעשים הטבעיים והצוריים והמורגשים וכל הדברים השפלים:
+**עושה את כל היצור.** ובדרך זה גומר המעשים הטבעיים והצוריים והמורגשים וכל הדברים השפלים:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:7
@@ -51257,7 +51257,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:7](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:7)
 
 
-**שם אחד.**שאין כח המוטבע אלא מן המורגש ואין כח המורגש אלא מן המושכל והכל עיקר אחד. שם אחד. בשם אחד אינו אומר אלא שם אחד. בעת שהזכיר התחלת ברייתן הזכיר שהיה בשם אחד, וכשמזכיר תמורתם הזכיר שם אחד, ופירוש שם כד"א הנה שם ה' בא ממרחק:
+**שם אחד.** שאין כח המוטבע אלא מן המורגש ואין כח המורגש אלא מן המושכל והכל עיקר אחד. שם אחד. בשם אחד אינו אומר אלא שם אחד. בעת שהזכיר התחלת ברייתן הזכיר שהיה בשם אחד, וכשמזכיר תמורתם הזכיר שם אחד, ופירוש שם כד"א הנה שם ה' בא ממרחק:
 
 
 ###### Ramban on Sefer Yetzirah 2:6:8
@@ -51265,7 +51265,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:8](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/2:6:8)
 
 
-**וסימן לדבר עשרים וכו'.**סימן לדבר שהאחד יסוד רבים ואין הדברים חוץ מן האחד. עשרים ושתים. פירוש עשרים אצבעות ידים ורגלים והלשון והמעור המכריעים שהם גוף אחד. ואמר לשון חפצים כדי לכלול המוטבע והמורגש במלת חפץ שהוא שוה להם ולפיכך כשהאחד לוקה כולן לוקין:
+**וסימן לדבר עשרים וכו'.** סימן לדבר שהאחד יסוד רבים ואין הדברים חוץ מן האחד. עשרים ושתים. פירוש עשרים אצבעות ידים ורגלים והלשון והמעור המכריעים שהם גוף אחד. ואמר לשון חפצים כדי לכלול המוטבע והמורגש במלת חפץ שהוא שוה להם ולפיכך כשהאחד לוקה כולן לוקין:
 
 
 
@@ -51279,7 +51279,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:1:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:1:1)
 
 
-**אל"ף חק.**פירוש כ"ע כשהתפארת הנקרא חוק מתעלה עד כתר עליון הנקרא אל"ף הוא הנקרא אל"ף חוק וכשאינו מתעלה התפארת למעלה נקרא לשון חוק והוא אמצעי ומכריע ימין ושמאל ובינתים:
+**אל"ף חק.** פירוש כ"ע כשהתפארת הנקרא חוק מתעלה עד כתר עליון הנקרא אל"ף הוא הנקרא אל"ף חוק וכשאינו מתעלה התפארת למעלה נקרא לשון חוק והוא אמצעי ומכריע ימין ושמאל ובינתים:
 
 
 ###### Ramban on Sefer Yetzirah 3:1:2
@@ -51287,7 +51287,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:1:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:1:2)
 
 
-**ושלש אמות.**נקראו אמות מפני שהם יסוד לכל זכות ולכל חובה ולכל הכרע:
+**ושלש אמות.** נקראו אמות מפני שהם יסוד לכל זכות ולכל חובה ולכל הכרע:
 
 
 
@@ -51298,7 +51298,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:1)
 
 
-**סוד גדול.**מכח הגדולה:
+**סוד גדול.** מכח הגדולה:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:2
@@ -51306,7 +51306,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:2)
 
 
-**מופלא.**שהוא מכח התשובה ומתעלה עד כתר עליון:
+**מופלא.** שהוא מכח התשובה ומתעלה עד כתר עליון:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:3
@@ -51314,7 +51314,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:3)
 
 
-**ומכוסה.**בכח גבורה:
+**ומכוסה.** בכח גבורה:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:4
@@ -51322,7 +51322,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:4](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:4)
 
 
-**וחתום בשש טבעות.**ששה קצוות שהן ששה חותמות בשלש אותיות של שם שבהם אותיות אמ"ש כמו שפירשנו בענין חתם רום ביו"ה ושלש אמות וקבען בשעו הגדול. ושלש אלו של אמ"ש ושלש של שם נקראים שש טבעות שהכל חתום בהם כאדם החותם בחותם של טבעת:
+**וחתום בשש טבעות.** ששה קצוות שהן ששה חותמות בשלש אותיות של שם שבהם אותיות אמ"ש כמו שפירשנו בענין חתם רום ביו"ה ושלש אמות וקבען בשעו הגדול. ושלש אלו של אמ"ש ושלש של שם נקראים שש טבעות שהכל חתום בהם כאדם החותם בחותם של טבעת:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:5
@@ -51330,7 +51330,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:5](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:5)
 
 
-**וממנו.**מן היסוד הנזכר:
+**וממנו.** מן היסוד הנזכר:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:6
@@ -51338,7 +51338,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:6](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:6)
 
 
-**ומתחלקים.**פירוש מתחלקים לחלקים שמפרש והולך:
+**ומתחלקים.** פירוש מתחלקים לחלקים שמפרש והולך:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:7
@@ -51346,7 +51346,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:7](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:7)
 
 
-**זכר באמ"ש. ונקבה באש"ס.**ויש לומר סוד גדול זה יסוד: שלש אמות אמ"ש מ"ם דוממת שי"ן שורקת בקול להב אש ואל"ף חוק (אויר) שהוא ת"ת שהוא כלול מהם:
+**זכר באמ"ש. ונקבה באש"ס.** ויש לומר סוד גדול זה יסוד: שלש אמות אמ"ש מ"ם דוממת שי"ן שורקת בקול להב אש ואל"ף חוק (אויר) שהוא ת"ת שהוא כלול מהם:
 
 
 ###### Ramban on Sefer Yetzirah 3:2:8
@@ -51354,7 +51354,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:8](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:2:8)
 
 
-**שלש אמות אמ"ש ומהן נבראו שלשה אבות שמהם נבראו הכל.**פירוש שכחות הנאצלות אבות לכח הנפרד שהם בעולם השפל לכך [אמר] נבראו [כן היתה הנוסחא לפניו] לשון בריאה ולא אצילות: שלש אמות אמ"ש
+**שלש אמות אמ"ש ומהן נבראו שלשה אבות שמהם נבראו הכל.** פירוש שכחות הנאצלות אבות לכח הנפרד שהם בעולם השפל לכך [אמר] נבראו [כן היתה הנוסחא לפניו] לשון בריאה ולא אצילות: שלש אמות אמ"ש
 
 
 
@@ -51365,7 +51365,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:3:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:3:1)
 
 
-**שלש אמות כו' וארץ ממים.**פי' מעכירות המים נעשה שלג והשלג חזר להיות ארץ כד"א כי לשלג יאמר הוא ארץ. והרוח מכריע בין האש והמים וממנו נברא האויר שהוא בעולם, המזלות שהם שבעה כוכבי לכת ושנים עשר מזלות:
+**שלש אמות כו' וארץ ממים.** פי' מעכירות המים נעשה שלג והשלג חזר להיות ארץ כד"א כי לשלג יאמר הוא ארץ. והרוח מכריע בין האש והמים וממנו נברא האויר שהוא בעולם, המזלות שהם שבעה כוכבי לכת ושנים עשר מזלות:
 
 
 
@@ -51384,7 +51384,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:4:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:4:2)
 
 
-**בנפש.**זה הגוף כי בהתחדש אור חדש במזלות ובהתחדש צמחי האדמה בשנה כן יתחדשו תולדות הנפש כי בעלי חיים הנולדים בשנה זו אינם דומים לבעלי חיים של השנה אחרת על כן אמרו אין מעשרין משנה זו על של חברתה. ולפי שהאש אחרון ומים ורוח למעלה, היא תחלה למטה, ועוד שאם היה הרוח למטה תחלה לא היה הנפש עומדת כי הרוח מנשאה, ויש בנפש אש ומים ורוח וז' נקבי הראש וי"ב מנהיגים כנגד אמות וכפולות ופשוטות:
+**בנפש.** זה הגוף כי בהתחדש אור חדש במזלות ובהתחדש צמחי האדמה בשנה כן יתחדשו תולדות הנפש כי בעלי חיים הנולדים בשנה זו אינם דומים לבעלי חיים של השנה אחרת על כן אמרו אין מעשרין משנה זו על של חברתה. ולפי שהאש אחרון ומים ורוח למעלה, היא תחלה למטה, ועוד שאם היה הרוח למטה תחלה לא היה הנפש עומדת כי הרוח מנשאה, ויש בנפש אש ומים ורוח וז' נקבי הראש וי"ב מנהיגים כנגד אמות וכפולות ופשוטות:
 
 
 ###### Ramban on Sefer Yetzirah 3:4:3
@@ -51392,7 +51392,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:4:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:4:3)
 
 
-**וגויה מרוח.**ראש הגויה והיא מרוח לדחות הטפה המצטיירת בכח הרוח:
+**וגויה מרוח.** ראש הגויה והיא מרוח לדחות הטפה המצטיירת בכח הרוח:
 
 
 
@@ -51403,7 +51403,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:5:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:5:1)
 
 
-**חקקן כו'.**חוזר לפרש בהן חקיקה וחציבה וזווגם ולהודיענו כי כולם בעולם וכולם בשנה וכולם בנפש זה בלא זה וזה עם זה:
+**חקקן כו'.** חוזר לפרש בהן חקיקה וחציבה וזווגם ולהודיענו כי כולם בעולם וכולם בשנה וכולם בנפש זה בלא זה וזה עם זה:
 
 
 
@@ -51425,7 +51425,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:7:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:7:1)
 
 
-**ארץ בעולם.**שיש בו עפר זכר ואדמה נקבה:
+**ארץ בעולם.** שיש בו עפר זכר ואדמה נקבה:
 
 
 ###### Ramban on Sefer Yetzirah 3:7:2
@@ -51433,7 +51433,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:7:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:7:2)
 
 
-**וקור בשנה.**שיש בה פירות זכרים ונקבות הבאים ע"י הקור:
+**וקור בשנה.** שיש בה פירות זכרים ונקבות הבאים ע"י הקור:
 
 
 ###### Ramban on Sefer Yetzirah 3:7:3
@@ -51441,7 +51441,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:7:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:7:3)
 
 
-**ופרי בטן בנפש.**התולדות שהיא בגוף האדם המוליד זכר ונקבה:
+**ופרי בטן בנפש.** התולדות שהיא בגוף האדם המוליד זכר ונקבה:
 
 
 
@@ -51452,7 +51452,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:8:1](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:8:1)
 
 
-**שמים בעולם.**העליון שנברא מאש:
+**שמים בעולם.** העליון שנברא מאש:
 
 
 ###### Ramban on Sefer Yetzirah 3:8:2
@@ -51460,7 +51460,7 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:8:2](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:8:2)
 
 
-**וחום בשנה.**כדכתיב ממגד תבואות שמש שהפירות מתקיימים ע"י החום:
+**וחום בשנה.** כדכתיב ממגד תבואות שמש שהפירות מתקיימים ע"י החום:
 
 
 ###### Ramban on Sefer Yetzirah 3:8:3
@@ -51468,5 +51468,5 @@ In thirty-two... Explanation: In the two letters, Ain Sof (the Infinite), there 
 [https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:8:3](https://torahapp.org/share/book/Ramban%20on%20Sefer%20Yetzirah/r/3:8:3)
 
 
-**וראש זכר ונקבה.**נברא מאש:
+**וראש זכר ונקבה.** נברא מאש:
 

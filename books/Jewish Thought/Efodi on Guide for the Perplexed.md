@@ -518,7 +518,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Efodi%20on%20Guide%20for%20the%20Perplexed/s/Part%201/r/1:1](https://torahapp.org/share/book/Efodi%20on%20Guide%20for%20the%20Perplexed/s/Part%201/r/1:1)
 
 
-**ויבא גוי צדיק שומר אמונים.** ר"ל גוי צדיק שומר האמת במה שהוא אמת כי לו לבדו יאות ולא לאחרים, וכדומה בהתחלה הראשונה כמו שכבר קדם: ****
+**ויבא גוי צדיק שומר אמונים.** ר"ל גוי צדיק שומר האמת במה שהוא אמת כי לו לבדו יאות ולא לאחרים, וכדומה בהתחלה הראשונה כמו שכבר קדם:
 
 
 ###### Efodi on Guide for the Perplexed, Part 1 1:2

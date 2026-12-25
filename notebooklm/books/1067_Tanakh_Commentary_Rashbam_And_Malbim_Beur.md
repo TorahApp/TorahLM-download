@@ -40331,7 +40331,7 @@ Version (En): Sefaria Community Translation (Segments: 7)
 [https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Isaiah/r/27:10:1](https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Isaiah/r/27:10:1)
 
 
-**נוה.**עקר הוראתו על נאות דשא גנות ופרדסים כמו שכתוב לקחתיך מן הנוה מאחרי הצאן, ומשם הושאל לנאות אדם הכולל גם הגנות שהם סביב למשכנו ומשלח מורה על ההפקר וגם מורה על התפשטות של ענפים לכל עבר, שלוחותיך נטשו. ובא פה על שתי הכונות, לפי המליצה והנמשל :
+**נוה.** עקר הוראתו על נאות דשא גנות ופרדסים כמו שכתוב לקחתיך מן הנוה מאחרי הצאן, ומשם הושאל לנאות אדם הכולל גם הגנות שהם סביב למשכנו ומשלח מורה על ההפקר וגם מורה על התפשטות של ענפים לכל עבר, שלוחותיך נטשו. ובא פה על שתי הכונות, לפי המליצה והנמשל :
 
 
 ###### Malbim Beur Hamilot on Isaiah 27:10:2
@@ -86317,7 +86317,7 @@ Version (He): Malbim on Proverbs--Wikisource (Segments: 621, License: Public Dom
 [https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Proverbs/r/7:12:1](https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Proverbs/r/7:12:1)
 
 
-**חוץ** **רחובות** - ע' לעיל (א' כ'):
+**חוץ רחובות** - ע' לעיל (א' כ'):
 
 
 

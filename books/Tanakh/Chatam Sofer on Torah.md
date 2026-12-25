@@ -26284,7 +26284,7 @@ Moses took the men who were designated by name. This is because they were alread
 [https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/16](https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/16)
 
 
-**הנכנס לשנת מרחם <b>משחר לך** טל ילדותך לפ"ק.</b>
+**הנכנס לשנת מרחם משחר לך** טל ילדותך לפ"ק.
 
 
 ###### Chatam Sofer on Torah, Vayeilech 17
@@ -26348,7 +26348,7 @@ Moses took the men who were designated by name. This is because they were alread
 [https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/24](https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/24)
 
 
-**<b>וא**תם **ת**היו **ל**י **מ**מלכת **כ**הנים וגוי **ק**דוש לפ"ק.</b>
+**וא**תם **ת**היו **ל**י **מ**מלכת **כ**הנים וגוי **ק**דוש לפ"ק.
 
 
 ###### Chatam Sofer on Torah, Vayeilech 25
@@ -26412,7 +26412,7 @@ Moses took the men who were designated by name. This is because they were alread
 [https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/32](https://torahapp.org/share/book/Chatam%20Sofer%20on%20Torah/s/Vayeilech/r/32)
 
 
-**מה שחנני הי"ת ר"ה שנת <b>ש"ש** אנכי על אמרתך.</b>
+**מה שחנני הי"ת ר"ה שנת ש"ש** אנכי על אמרתך.
 
 
 ###### Chatam Sofer on Torah, Vayeilech 33

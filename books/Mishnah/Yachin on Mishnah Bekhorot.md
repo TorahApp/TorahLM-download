@@ -5724,8 +5724,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 564, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bekhorot/r/8:63:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Bekhorot/r/8:63:1)
 
 
-****
- ר"ל עד שיאמרו לו להבן שצוה אביו בשעת מיתתו לומר להבן שלא נפדה. וא"צ עדות גמורה על זה:
+ר"ל עד שיאמרו לו להבן שצוה אביו בשעת מיתתו לומר להבן שלא נפדה. וא"צ עדות גמורה על זה:
 
 
 

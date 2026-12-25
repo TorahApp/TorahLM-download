@@ -7199,8 +7199,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 599, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Ketubot/r/13:43:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Ketubot/r/13:43:1)
 
 
-****
- דאפילו לעבד עברי יוכל להכריח לעלות, ואפילו לעבד כנעני לא יוכל להכריח שיצא:
+דאפילו לעבד עברי יוכל להכריח לעלות, ואפילו לעבד כנעני לא יוכל להכריח שיצא:
 
 
 

@@ -27,10 +27,10 @@ Version (He): Hon Ashir, Amsterdam, 1731 (Segments: 99, License: Public Domain)
 [https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Bava%20Kamma/r/1:1:1](https://torahapp.org/share/book/Hon%20Ashir%20on%20Mishnah%20Bava%20Kamma/r/1:1:1)
 
 
-**בְּשׁוֹק יָמִין כְּמֹשֶה תַּחֲרוֹק שֵׁן 
-יְשׁוּעוֹת מִנְּזִיקִין תֶּחֱזֶה סָבִיב 
-אֲשֶׁר נֶצַח לְמוּלָךְ עֵר וְגַם יָשֵׁן 
-יְדֹוָד עִם צְבָאוֹת רוּם כְּבֵן חָבִיב**
+**בְּשׁוֹק יָמִין כְּמֹשֶה תַּחֲרוֹק שֵׁן** 
+**יְשׁוּעוֹת מִנְּזִיקִין תֶּחֱזֶה סָבִיב** 
+**אֲשֶׁר נֶצַח לְמוּלָךְ עֵר וְגַם יָשֵׁן** 
+**יְדֹוָד עִם צְבָאוֹת רוּם כְּבֵן חָבִיב**
 
 
 ###### Hon Ashir on Mishnah Bava Kamma 1:1:2

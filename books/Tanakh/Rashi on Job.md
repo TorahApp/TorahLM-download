@@ -16464,8 +16464,8 @@ but the wind comes and clears them away, makes them pass away, and no rain falls
 [https://torahapp.org/share/book/Rashi%20on%20Job/r/38:1:1](https://torahapp.org/share/book/Rashi%20on%20Job/r/38:1:1)
 
 
-**(מענה מן הסערה): 
-מִן הַסְּעָרָה:** מְנֵה שְׂעָרוֹת שֶׁלְּךָ, וַאֲשִׁיבְךָ דְּבָרִים כְּנֶגְדָּן. מִן הַסְּעָרָה שֶׁחֵרַפְתַּנִי ״אֲשֶׁר בַּסְּעָרָה יְשׁוּפֵנִי״ (איוב ט:יז) – מִמֶּנָּה אָשִׁיב לְךָ, כַּאֲשֶׁר תִּשְׁמַע בְּסוֹף הָעִנְיָן: ״מִי פִלַּג לַשֶּׁטֶף תְּעָלָה״ (איוב לח:כה) – גּוּמָא לְכָל שֵׂעָר. דָּבָר אַחֵר: בַּסְּעָרָה הִכָּהוּ, בַּסְּעָרָה רִפְּאָהוּ. כִּדְמְפָרֵשׁ בְּסִפְרֵי (ילקוט שמעוני תורה רלה):
+**(מענה מן הסערה):** 
+**מִן הַסְּעָרָה:** מְנֵה שְׂעָרוֹת שֶׁלְּךָ, וַאֲשִׁיבְךָ דְּבָרִים כְּנֶגְדָּן. מִן הַסְּעָרָה שֶׁחֵרַפְתַּנִי ״אֲשֶׁר בַּסְּעָרָה יְשׁוּפֵנִי״ (איוב ט:יז) – מִמֶּנָּה אָשִׁיב לְךָ, כַּאֲשֶׁר תִּשְׁמַע בְּסוֹף הָעִנְיָן: ״מִי פִלַּג לַשֶּׁטֶף תְּעָלָה״ (איוב לח:כה) – גּוּמָא לְכָל שֵׂעָר. דָּבָר אַחֵר: בַּסְּעָרָה הִכָּהוּ, בַּסְּעָרָה רִפְּאָהוּ. כִּדְמְפָרֵשׁ בְּסִפְרֵי (ילקוט שמעוני תורה רלה):
 
 
 **from the tempest** Heb. מן הסערה. Count your hairs and I will give you as many answers. From the tempest with which you reproached Me (above 9:17), “He Who would crush me with a tempest,” I will answer you, as you will hear at the end of the chapter (verse 25), “Who has separated a place for the hair?” a shaft for every hair. Another explanation: With a tempest He afflicted him, and with a tempest He healed him, as is explained in Sifrei(?).

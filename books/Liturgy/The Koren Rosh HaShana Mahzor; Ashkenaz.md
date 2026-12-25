@@ -353,7 +353,7 @@ happy are the people whose God is the Lord.
 
 
 A song of praise by David.
-I will exalt You, my God, the King, and bless Your name for ever and all time. Every day I will bless You, and praise Your name for ever and all time. Great is the Lord and greatly to be praised; His greatness is unfathomable. One generation will praise Your works to the next, and tell of Your mighty deeds. On the glorious splendor of Your majesty I will meditate, and on the acts of Your wonders. They shall talk of the power of Your awesome deeds, and I will tell of Your greatness. They shall recite the record of Your great goodness, and sing with joy of Your righteousness. The Lord is gracious and compassionate, slow to anger and great in loving-kindness. The Lord is good to all, and His compassion extends to all His works. All Your works shall thank You, Lord, and Your devoted ones shall bless You. They shall talk of the glory of Your kingship, and speak of Your might. To make known to mankind His mighty deeds and the glorious majesty of His kingship. Your kingdom is an everlasting kingdom, and Your reign is for all generations. The Lord supports all who fall, and raises all who are bowed down. All raise their eyes to You in hope, and You give them their food in due season. You open Your hand, and satisfy every living thing with favor. The Lord is righteous in all His ways, and kind in all He does. The Lord is close to all who call on Him, to all who call on Him in truth. He fulfills the will of those who revere Him; He hears their cry and saves them. The Lord guards all who love Him, but all the wicked He will destroy. **** My mouth shall speak the praise of the Lord, and all creatures shall bless His holy name for ever and all time.
+I will exalt You, my God, the King, and bless Your name for ever and all time. Every day I will bless You, and praise Your name for ever and all time. Great is the Lord and greatly to be praised; His greatness is unfathomable. One generation will praise Your works to the next, and tell of Your mighty deeds. On the glorious splendor of Your majesty I will meditate, and on the acts of Your wonders. They shall talk of the power of Your awesome deeds, and I will tell of Your greatness. They shall recite the record of Your great goodness, and sing with joy of Your righteousness. The Lord is gracious and compassionate, slow to anger and great in loving-kindness. The Lord is good to all, and His compassion extends to all His works. All Your works shall thank You, Lord, and Your devoted ones shall bless You. They shall talk of the glory of Your kingship, and speak of Your might. To make known to mankind His mighty deeds and the glorious majesty of His kingship. Your kingdom is an everlasting kingdom, and Your reign is for all generations. The Lord supports all who fall, and raises all who are bowed down. All raise their eyes to You in hope, and You give them their food in due season. You open Your hand, and satisfy every living thing with favor. The Lord is righteous in all His ways, and kind in all He does. The Lord is close to all who call on Him, to all who call on Him in truth. He fulfills the will of those who revere Him; He hears their cry and saves them. The Lord guards all who love Him, but all the wicked He will destroy. My mouth shall speak the praise of the Lord, and all creatures shall bless His holy name for ever and all time.
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, Minha for Erev Rosh HaShana 3
@@ -12489,7 +12489,7 @@ who has not made me a slave.
 
 
 בָּרוּךְ אַתָּה יהוה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם
-** שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / ** שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
+ שֶׁלֹּא עָשַֽׂנִי אִשָּׁה. / שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ.
 
 
 Blessed are You, LORD our God, King of the Universe,
@@ -12854,7 +12854,7 @@ say twice each day –
 [https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/Shaharit,_Accepting%20the%20Sovereignty%20of%20Heaven/r/7](https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/Shaharit,_Accepting%20the%20Sovereignty%20of%20Heaven/r/7)
 
 
-*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.<small/>
+*Quietly:* בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.
 
 
 *Quietly:* Blessed be the name of His glorious kingdom for ever and all time.
@@ -14961,7 +14961,7 @@ Lights from obscurity – He spoke and they became.
 מָלְאָה הָאָֽרֶץ קִנְיָנֶֽךָ׃
 הַמֶּֽלֶךְ הַמְרוֹמָם לְבַדּוֹ מֵאָז
 הַמְשֻׁבָּח וְהַמְפֹאָר וְהַמִּתְנַשֵּׂא מִימוֹת עוֹלָם.
-אֱלֹהֵי עוֹלָם<b>בְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ
+אֱלֹהֵי עוֹלָםבְּרַחֲמֶֽיךָ הָרַבִּים רַחֵם עָלֵֽינוּ
 אֲדוֹן עֻזֵּֽנוּ, צוּר מִשְׂגַּבֵּֽנוּ
 מָגֵן יִשְׁעֵֽנוּ, מִשְׂגָּב בַּעֲדֵֽנוּ.
 אֵל בָּרוּךְ גְּדוֹל דֵּעָה
@@ -21501,8 +21501,8 @@ through Your servant Moses, by Your own word, as it is said:
 *בשבת:*
 
 
-*On
-Shabbat:*
+*On*
+*Shabbat:*
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, First Day, Musaf 31
@@ -24431,8 +24431,8 @@ through Your servant Moses, by Your own word, as it is said:
 *בשבת:*
 
 
-*On
-Shabbat:*
+*On*
+*Shabbat:*
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, First Day, Leader's Repetition for Musaf 156
@@ -27486,8 +27486,8 @@ and the fruit of the vine.
 [https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/First%20Day,_Kiddush%20and%20Al%20HaMihya/r/34](https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/First%20Day,_Kiddush%20and%20Al%20HaMihya/r/34)
 
 
-**If the wine is from*ארץ ישראל*, then substitute*גַפְנָהּ*for*הַגָּֽפֶן*.
-**If the fruit is from*ארץ ישראל*, then substitute*פֵּרוֹתֶֽיהָ*for*הַפֵּרוֹת.
+**If the wine is from* ארץ ישראל*, then substitute* גַפְנָהּ *for* הַגָּֽפֶן*.*
+***If the fruit is from* ארץ ישראל*, then substitute* פֵּרוֹתֶֽיהָ *for* הַפֵּרוֹת.
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, First Day, Kiddush and Al HaMihya 35
@@ -38167,8 +38167,8 @@ and the fruit of the vine.
 [https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/Second%20Day,_Kiddush%20and%20Al%20HaMihya/r/30](https://torahapp.org/share/book/The%20Koren%20Rosh%20HaShana%20Mahzor%3B%20Ashkenaz/s/Second%20Day,_Kiddush%20and%20Al%20HaMihya/r/30)
 
 
-**If the wine is from*ארץ ישראל*, then substitute*גַפְנָהּ*for*הַגָּֽפֶן*.
-**If the fruit is from*ארץ ישראל*, then substitute*פֵּרוֹתֶֽיהָ*for*הַפֵּרוֹת.
+**If the wine is from* ארץ ישראל*, then substitute* גַפְנָהּ *for* הַגָּֽפֶן*.*
+***If the fruit is from* ארץ ישראל*, then substitute* פֵּרוֹתֶֽיהָ *for* הַפֵּרוֹת.
 
 
 ###### The Koren Rosh HaShana Mahzor; Ashkenaz, Second Day, Kiddush and Al HaMihya 31

@@ -860,7 +860,7 @@ footnotes:
 [https://torahapp.org/share/book/Tosefta%20Peah/r/4:10](https://torahapp.org/share/book/Tosefta%20Peah/r/4:10)
 
 
-עני שנתן פרוטה לקופה ופרוסה לתמחוי מקבלין אותה ממנו אם לא נתן אין מחייבין אותו ליתן [נתנו לו חדשים והחזיר להן שחקים מקבלין אותה ממנו אם לא נתן אין מחייבין אותו ליתן] היה משתמש בכלי מילת נותנין לו כלי מילת מטה נותנין לו מטה עיסה נותנין לו כלי עיסה פת נותנין לו פת להאכילו בתוך פיו מאכילין לו בתוך פיו שנא' (דברים ט״ו:ח׳) די מחסורו אשר יחסר לו אפי' עבד אפי' סוס לו זו אשה שנא' (בראשית ב׳:י״ח) אעשה לו עזר כנגדו מעשה בהלל הזקן שנתן לעני בן טובים סוס שהיה מתעמל בו ועבד שהיה משמשו שוב מעשה באנשי הגליל שהיו מעלין לזקן אחד ליטרא [אחת] בשר ציפורי בכל יום.
+עני שנתן פרוטה לקופה ופרוסה לתמחוי מקבלין אותה ממנו אם לא נתן אין מחייבין אותו ליתן [נתנו לו חדשים והחזיר להן שחקים מקבלין אותה ממנו אם לא נתן אין מחייבין אותו ליתן] היה משתמש בכלי מילת נותנין לו כלי מילת מטה נותנין לו מטה עיסה נותנין לו (כלי) עיסה פת נותנין לו פת להאכילו בתוך פיו מאכילין לו בתוך פיו שנא' (דברים ט״ו:ח׳) די מחסורו אשר יחסר לו אפי' עבד אפי' סוס לו זו אשה שנא' (בראשית ב׳:י״ח) אעשה לו עזר כנגדו מעשה בהלל הזקן שנתן לעני בן טובים סוס שהיה מתעמל בו ועבד שהיה משמשו שוב מעשה באנשי הגליל שהיו מעלין לזקן אחד ליטרא [אחת] בשר ציפורי בכל יום.
 
 
 A poor person who gave a perutah (a small copper coin) to the communal fund and a piece of bread to the charity plate, we accept it from him. If he doesn't give, we don't require him to give. [If] they gave him new [clothes] and he returned to them [worn out] clothes, we accept it from him. If he didn't give [anything], we do not require him to give. [If] he was used to silk clothes, we give him silk clothes (cf. Y. Peah VIII.7.5). [If he was accustomed to having] a *ma'ah*¹, we give him a *ma'ah*; [similarly, if he is accustomed to having] dough, we give him dough, bread we give him bread, to be fed inside his mouth we feed him inside his mouth, as it says (Deut. 15:8), "[pledge to him] sufficient for his lack that is lacking to him (לו)." Even a slave, even a horse. "To him (לו)" -- this [refers to] a wife, as it says (Gen. 2:18), "I will make for him (לו) a help-mate opposite him." It so happened with Hillel the Elder, he obtained for a poor person of noble descent a horse upon which to ride and a servant to run in front of him.² And moreover, it so happened with the people of the Galilee that they would bring a Sepphoris pound of meat to one old man every day.³
@@ -938,7 +938,7 @@ Charity collectors may not spread out from each other [each one collecting in a 
 [https://torahapp.org/share/book/Tosefta%20Peah/r/4:16](https://torahapp.org/share/book/Tosefta%20Peah/r/4:16)
 
 
-מעשר עני [שני] אין פורעין ממנו מלוה וחוב ואין משלמין ממנו את הגמולים ואין פודין בו שבוים ואין עושין בו שושבינות ואין נותנין ממנו דבר לצדקה אבל משלחין ממנו דבר של גמילות חסדים וצריך להודיע ונותנין אותו לחבר עיר בטובה.
+מעשר (עני) [שני] אין פורעין ממנו מלוה וחוב ואין משלמין ממנו את הגמולים ואין פודין בו שבוים ואין עושין בו שושבינות ואין נותנין ממנו דבר לצדקה אבל משלחין ממנו דבר של גמילות חסדים וצריך להודיע ונותנין אותו לחבר עיר בטובה.
 
 
 [With respect to] the poor person's tithe [alt., "second tithe"], we do not pay back a loan or a debt from it, and we do not compensate [others for their good] deeds from it, and we do not redeem captives with it, and we do not make wedding gifts from it, and we do not give from it as an act of charity. However, we may send it as an act of lovingkindness, [as long as we] inform [the person that it is from tithes], and we may give it to a *chaver* of the town as a favor.

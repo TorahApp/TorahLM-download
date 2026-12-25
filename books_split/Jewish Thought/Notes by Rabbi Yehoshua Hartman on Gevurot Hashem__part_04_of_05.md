@@ -1441,7 +1441,7 @@ Version (He):  Gevurot Hashem, with footnotes and annotations by Rabbi Yehoshua 
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Gevurot%20Hashem/r/53:178](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Gevurot%20Hashem/r/53:178)
 
 
-(178) פירוש - בודאי אומרים לבן החכם את התשובה הנאמרת בתורה, ורק בנוסף לכך אומרים לו את כל הלכות פסח. והתורה השיבה כפי מה שמתחייב מהשאלה ["התשובה שצריך להשיב"], ובעל ההגדה מוסיף על כך. וכן הריטב"א ביאר שאומרים לחכם את כל הלכות פסח, ובכלל זה גם את התשובה האמורה בתורה.
+(178) <>פירוש - בודאי אומרים לבן החכם את התשובה הנאמרת בתורה, ורק בנוסף לכך אומרים לו את כל הלכות פסח. והתורה השיבה כפי מה שמתחייב מהשאלה ["התשובה שצריך להשיב"], ובעל ההגדה מוסיף על כך. וכן הריטב"א ביאר שאומרים לחכם את כל הלכות פסח, ובכלל זה גם את התשובה האמורה בתורה.
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Gevurot Hashem 53:179
@@ -8053,7 +8053,7 @@ Version (He):  Gevurot Hashem, with footnotes and annotations by Rabbi Yehoshua 
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Gevurot%20Hashem/r/57:152](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Gevurot%20Hashem/r/57:152)
 
 
-(152) למעלה פל"ב [תקסד.] הזכיר ענין זה בקיצור. אך למעלה פנ"ו [לאחר ציון 40] האריך בזה טובא.
+(152) <>למעלה פל"ב [תקסד.] הזכיר ענין זה בקיצור. אך למעלה פנ"ו [לאחר ציון 40] האריך בזה טובא.
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Gevurot Hashem 57:153

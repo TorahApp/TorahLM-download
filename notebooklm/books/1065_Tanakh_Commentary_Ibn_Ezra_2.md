@@ -17532,7 +17532,7 @@ footnotes:
 **כי תקנה.** אומר לך כלל לפני שאחל לפרש, כי כל משפט או מצוה כל אחד עומד בפני עצמו ואם יכולנו למצוא טעם למה דבק זה המשפט אל זה, או זאת המצוה אל זאת, נדבק בכל יכולתנו ואם לא יכולנו נחשוב כי החסרון בא מחוסר דעתינו, ואין לאדם בעולם יותר קשה עליו מהיותו ברשות אדם כמוהו, על כן החל משפט העבד וקדמונינו אמרו כי עבד עברי הוא ישראל וככה וכי ימכור איש את בתו לאמה (פ' ז) רק וכי יכה איש את שן עבדו (למטה פ' כו) הוא כנעני וככה וכי יכה איש את עבדו (שם פ' כ), וככה אם עבד יגח השור (שם פ' לב), והנה אמרו, כי ונמכר בגנבתו (למטה כב ב) הוא ישראל, והחולקים עליהם אמרו כי עבד עברי אינו ישראל רק הוא ממשפחת אברהם וככה הבת, וכל העבדים הנזכרים אחר כן דרך אחד לכל, וראייתם דבר האשה וילדיה, כי אמרו כי המשפחה תלויה באב ועוד, ועבדו לעולם (פ' ו) כי הם אומרים כל ימיו, והיה עליהם קשה שיהיה ישראל נרצע ועתה נחפש המלות כמשמעם, אם עבד עברי אינו ישראל, למה אמר הכתוב, כי ימכר לך אחיך העברי (דבר' טו יב) והלא ידענו כי משמע לא תשנא את אחיך בלבבך (ויקרא יט יז) ישראל וככה בין איש ובין אחיו ובין גרו (דבר' א טז), ורבים ככה, והנה אין ספק כי פי' אברם העברי שהוא מבני עבר עליו כתיב אבי כל בני עבר (ברא' י כא) הפך וחם הוא אבי כנען (שם ט יח) או נקרא עברי בעבור שבא מעבר הנהר אעפ"י שהיה ראוי להיות עברי נהרי, ונחשוב כי הכתוב תפש דרך קצרה, בעבור שמצאנו ואקח את אביכם את אברהם מעבר הנהר (יהושע כד ג) והנה גם נקראו העברים שהם ישראל, כי ראינו שאמר משה לפרעה כה אמר ה' אלהי ישראל (למעלה ה, א) וכאשר שאל פרעה מי הוא זה השם אז השיבו ה' אלהי העברים (שם פ' ג), והנה אלהי העברים כמו אלהי ישראל והנה אם ישראל נקראו עברים בעבור שהם מיוחסים אל עבר ישתתפו עמנו בני ישמעאל ובני קטורה ובני עשו ואנחנו לא מצאנו קורא אחיך רק אדום לבדו שהיה בבטן אחד עם יעקב, גם לא תמצא בכתוב שיזכיר עשו שהוא אחינו במצות רק בדבר השליחות וכמוהו, לא תתעב אדומי כי אחיך הוא (דבר' כג ח) אחר שהזכיר אדומי, וככה על רדפו בחרב אחיו (עמוס א יא), הנה בכל המקרא לא מצאנו מלת עברי כי אם על בני יעקב, וכתוב, ושם אתנו נער עברי (ברא' מא יב), לאכול את העברים לחם (שם מג לב), מכה איש עברי (למעלה ב יא), שני אנשים עברים נצים (שם שם), ויונה אמר עברי אנכי (יונה א ט), כי הם שאלוהו, אי מזה עם אתה (שם שם ח) ואם המלה היתה כוללת עמים רבים, עוד לא השיב מאי זה עם הוא, וכתוב, פן תעבדון לעברים (ש"א ד ט) והעברים היו לפלשתים (שם יד כא), ובירמיה כתוב, לשלח איש את עבדו וגו' העברי והעבריה (ירמיה לד ט), ובסוף פירש, לבלתי עבוד בם ביהודי אחיהו איש (שם) וידוע כי אדומי לא יקרא יהודי, והחולקים אמרו, והנה כתוב, ורבים מעמי הארץ מתיהדים (אסתר ח יז) ואינם מישראל, וזה עורון, כי לפי דעתם אם פי' שהיו מתיחסים אל יהודה או ששבו לתורת יהודה, היה ראוי להיותו לבלתי עבד בם במתיהד אחיהו ועל דרך זה היה ראוי להיות עברי מתעבר, והאומר זה, מתעבר על ריב לא לו (משלי כו, יז) והנה התברר כי דברי קדמונינו נכונים, כי עליהם נסמוך בכל המצות כאשר קבלום מאבותיהם ועוד איך יעלה על לב אדם כי הישמעאלי והאדומי יעבוד שש שנים, והישראלי עד שנת היובל:
 
 
-IF THOU BUY. Before I begin to explain¹¹ let me give you a general rule. Each ordinance or commandment¹² is an independent unit. If we are able to find a reason that two ordinances or commandments are connected to each other, then we will expend all of our efforts to connect them. If we are not able to do so, we will conclude that the reason this cannot be done is our intellectual deficiency.¹³ There is nothing in the world more difficult for a human being to bear than to be under the control of another person like himself. Scripture therefore began¹⁴ with the law of the Hebrew servant. Our sages said that the Hebrew servant¹⁵ is an Israelite. The same applies to *And if a man sell his daughter to be a maid-servant* (v. 7).¹⁶ However, our sages maintain that *And if a man smite the eye of his bondmen* (v. 26) refers to a Canaanite.¹⁷ Similarly, *If the ox gore a bondman* (v. 32).¹⁸ And they said that *then he shall be sold for his theft* (Ex. 22:2) refers to an Israelite. Those who dispute with our sages say that the Hebrew slave¹⁹ is not an Israelite but rather someone of Abraham’s family.²⁰ The same is true of the daughter sold into slavery²¹ and of all the slaves mentioned afterwards. They are to be understood in the same way.²² Their proof is from *the wife and her children* (v. 4),²³ for they say that family identity is established by the father.²⁴ They offer additional proof from *and he shall serve him for ever* (v. 6), for they say that the latter means all of the slave’s life.²⁵ It was difficult for them to accept that an Israelite would have his ear pierced.²⁶ Let us now seek the plain meaning of the words.²⁷ If the Hebrew slave is not an Israelite, then why did Scripture state, *If thy brother, a Hebrew man…be sold unto thee*²⁸ (Deut. 15:12)? Do we not know that brother in *Thou shalt not hate thy brother in thy heart* (Lev. 19:17) means an Israelite? It is the same case with *between a man and his brother, and the stranger that is with him* (Deut. 1:16).²⁹ There are many such cases. Now there is no doubt that the meaning of *Abram the Hebrew* (Gen. 14:13) is: Abram of the children of Eber, about whom Scripture says *avi kol bene ever*, (the father of all the children of Eber) (Gen. 10:21),³⁰ in contrast to *and Ham is the father of Canaan* (Gen. 9:18). On the other hand, it is possible that Abram was called the Hebrew because he came from beyond the river,³¹ although in this case the term used should have been *ivri nahari* ³² rather than *ivri*. Let us assume that Scripture was being brief,³³ because we find that the Bible states, *And I took your father Abraham from beyond the River* (me-ever ha-nahar) (Josh. 24:3).³⁴ The Hebrews are also called Israelites, for we see that Moses told Pharaoh, *Thus saith the Lord, the God of Israel* (Ex. 5:1). However, when Pharaoh asked Moses, “Who is this God?”³⁵ Moses answered him, *The God of the Hebrews* (*Ibid*.). The God of the Hebrews thus means the same as the God of Israel. Now if the Israelites are called Hebrews because they are related to Eber, then the children of Ishmael and the children of Keturah³⁶ and the children of Esau should be joined to us. However, we do not find Scripture referring to any people as our brothers except for Edom,³⁷ who shared one womb with Jacob.³⁸ We also do not find Scripture referring to Esau³⁹ as our brother in commandments.⁴⁰ We find him referred to as a brother only in the account of the messengers.⁴¹ The same applies to *Thou shalt not abhor an Edomite, for he is thy brother* (Deut. 23:8)⁴² wherein Scripture mentions *he is thy brother* after first mentioning the term *Edomite*.⁴³ The same is true of *Because he*⁴⁴*did pursue his brother*⁴⁵ *with the sword* (Amos 1:11).⁴⁶ Now we do not find in all of Scripture the word Hebrew employed except in regard to the children of Jacob. Scripture thus states: *And there was with us there a young man, a Hebrew* (Gen. 41:12); *because the Egyptians might not eat bread with the Hebrews* (Gen. 43:32); *an Egyptian smiting a Hebrew* (Ex. 2:11); *two men of the Hebrews were striving together* (Ex. 2:13). Jonah said, *I am a Hebrew* (Jonah 1:9) because he was asked, *and of what people art thou* (Jonah v. 1:8). If the term Hebrew had referred to many nations, Jonah would not yet have told them of what people he was.⁴⁷ Scripture also states, *that ye be not servants unto the Hebrews* (I Sam. 4:9);⁴⁸ *Now the Hebrews*⁴⁹ *that were with the Philistines* (I Sam. 14:21). The book of Jeremiah states: *that every man should let his man-servant, and every man his maid-servant, being a Hebrew man or a Hebrew woman, go free* (Jer. 34:9). The latter closes by explaining, *that none should make bondmen of them, even of a Jew his brother* (*Ibid*.). Now it is known that an Edomite is not called a Jew.⁵⁰ Those who disagree with our sages say, look, it is written: *And many from among the peoples of the land became Jews* (mityahadim) (Esther 8:17)⁵¹ in reference to those who were not Jews. This is blindness. For according to their opinion, whether the meaning of the word *mityahadim* (became Jews) is that they claimed to be Jews or that *mityahadim* means they accepted Judaism,⁵² Scripture should have read, “even of one of his brothers who became Jewish.”⁵³ Furthermore, the word *mitabber* (becoming a Hebrew)⁵⁴ should be formed from the word *ivri* according to this interpretation.⁵⁵ One who says this, *meddleth* (mitabber) *with strife not his own* (Prov. 26:17).⁵⁶ It has thus been clearly shown that the words of our sages are correct. We will rely upon them with regard to all of the commandments in accordance with their tradition, which they received from their fathers. Furthermore, how can one think that an Ishmaelite and an Edomite shall serve for six years⁵⁷ and an Israelite until the year of jubilee.⁵⁸
+IF THOU BUY. Before I begin to explain¹¹ let me give you a general rule. Each ordinance or commandment¹² is an independent unit. If we are able to find a reason that two ordinances or commandments are connected to each other, then we will expend all of our efforts to connect them. If we are not able to do so, we will conclude that the reason this cannot be done is our intellectual deficiency.¹³ There is nothing in the world more difficult for a human being to bear than to be under the control of another person like himself. Scripture therefore began¹⁴ with the law of the Hebrew servant. Our sages said that the Hebrew servant¹⁵ is an Israelite. The same applies to *And if a man sell his daughter to be a maid-servant* (v. 7).¹⁶ However, our sages maintain that *And if a man smite the eye of his bondmen* (v. 26) refers to a Canaanite.¹⁷ Similarly, *If the ox gore a bondman* (v. 32).¹⁸ And they said that *then he shall be sold for his theft* (Ex. 22:2) refers to an Israelite. Those who dispute with our sages say that the Hebrew slave¹⁹ is not an Israelite but rather someone of Abraham’s family.²⁰ The same is true of the daughter sold into slavery²¹ and of all the slaves mentioned afterwards. They are to be understood in the same way.²² Their proof is from *the wife and her children* (v. 4),²³ for they say that family identity is established by the father.²⁴ They offer additional proof from *and he shall serve him for ever* (v. 6), for they say that the latter means all of the slave’s life.²⁵ It was difficult for them to accept that an Israelite would have his ear pierced.²⁶ Let us now seek the plain meaning of the words.²⁷ If the Hebrew slave is not an Israelite, then why did Scripture state, *If thy brother, a Hebrew man…be sold unto thee*²⁸ (Deut. 15:12)? Do we not know that brother in *Thou shalt not hate thy brother in thy heart* (Lev. 19:17) means an Israelite? It is the same case with *between a man and his brother, and the stranger that is with him* (Deut. 1:16).²⁹ There are many such cases. Now there is no doubt that the meaning of *Abram the Hebrew* (Gen. 14:13) is: Abram of the children of Eber, about whom Scripture says *avi kol bene ever*, (the father of all the children of Eber) (Gen. 10:21),³⁰ in contrast to *and Ham is the father of Canaan* (Gen. 9:18). On the other hand, it is possible that Abram was called the Hebrew because he came from beyond the river,³¹ although in this case the term used should have been *ivri nahari* ³² rather than *ivri*. Let us assume that Scripture was being brief,³³ because we find that the Bible states, *And I took your father Abraham from beyond the River* (me-ever ha-nahar) (Josh. 24:3).³⁴ The Hebrews are also called Israelites, for we see that Moses told Pharaoh, *Thus saith the Lord, the God of Israel* (Ex. 5:1). However, when Pharaoh asked Moses, “Who is this God?”³⁵ Moses answered him, *The God of the Hebrews* (*Ibid*.). The God of the Hebrews thus means the same as the God of Israel. Now if the Israelites are called Hebrews because they are related to Eber, then the children of Ishmael and the children of Keturah³⁶ and the children of Esau should be joined to us. However, we do not find Scripture referring to any people as our brothers except for Edom,³⁷ who shared one womb with Jacob.³⁸ We also do not find Scripture referring to Esau³⁹ as our brother in commandments.⁴⁰ We find him referred to as a brother only in the account of the messengers.⁴¹ The same applies to *Thou shalt not abhor an Edomite, for he is thy brother* (Deut. 23:8)⁴² wherein Scripture mentions *he is thy brother* after first mentioning the term *Edomite*.⁴³ The same is true of *Because he*⁴⁴ *did pursue his brother*⁴⁵ *with the sword* (Amos 1:11).⁴⁶ Now we do not find in all of Scripture the word Hebrew employed except in regard to the children of Jacob. Scripture thus states: *And there was with us there a young man, a Hebrew* (Gen. 41:12); *because the Egyptians might not eat bread with the Hebrews* (Gen. 43:32); *an Egyptian smiting a Hebrew* (Ex. 2:11); *two men of the Hebrews were striving together* (Ex. 2:13). Jonah said, *I am a Hebrew* (Jonah 1:9) because he was asked, *and of what people art thou* (Jonah v. 1:8). If the term Hebrew had referred to many nations, Jonah would not yet have told them of what people he was.⁴⁷ Scripture also states, *that ye be not servants unto the Hebrews* (I Sam. 4:9);⁴⁸ *Now the Hebrews*⁴⁹ *that were with the Philistines* (I Sam. 14:21). The book of Jeremiah states: *that every man should let his man-servant, and every man his maid-servant, being a Hebrew man or a Hebrew woman, go free* (Jer. 34:9). The latter closes by explaining, *that none should make bondmen of them, even of a Jew his brother* (*Ibid*.). Now it is known that an Edomite is not called a Jew.⁵⁰ Those who disagree with our sages say, look, it is written: *And many from among the peoples of the land became Jews* (mityahadim) (Esther 8:17)⁵¹ in reference to those who were not Jews. This is blindness. For according to their opinion, whether the meaning of the word *mityahadim* (became Jews) is that they claimed to be Jews or that *mityahadim* means they accepted Judaism,⁵² Scripture should have read, “even of one of his brothers who became Jewish.”⁵³ Furthermore, the word *mitabber* (becoming a Hebrew)⁵⁴ should be formed from the word *ivri* according to this interpretation.⁵⁵ One who says this, *meddleth* (mitabber) *with strife not his own* (Prov. 26:17).⁵⁶ It has thus been clearly shown that the words of our sages are correct. We will rely upon them with regard to all of the commandments in accordance with their tradition, which they received from their fathers. Furthermore, how can one think that an Ishmaelite and an Edomite shall serve for six years⁵⁷ and an Israelite until the year of jubilee.⁵⁸
 
 footnotes:
 ¹¹ The ordinances.
@@ -19499,7 +19499,7 @@ footnotes:
 **שׁור אויבךָ.** בחירק תחת היו"ד והוא פועל כי מלת ואָיַבְתִי (פ' כב) מהפעלים היוצאים והטעם אְעפ"י שתדע שהוא אויבך, וככה שונאך ונאמר אויבך כי נכון לדבר ככה, גם כן שונאך אולי באה זו הפרשה אם היה השור והחמור של עני יהיה שכרך הרבה מאוד שעשית מצות השם, וגם גמילות חסד עם עני:
 
 
-THINE ENEMY’S OX. *Oyivkha* (thine enemy’s) is spelled with a *chirik* beneath the *yod*.¹⁹*Oyivkha* is a verb,²⁰ for the word *ve-ayavti* ²¹ (then I will be an enemy) (v. 22) is a transitive verb.²² Its meaning is, even though you know that he is your enemy.²³ The same is true of the word *sona’akha* (him that hateth thee) (v. 5).²⁴ Scripture uses the term *oyivkha*²⁵ because it is proper usage.²⁶ This is also the case with *sona’akha*.²⁷ It is possible that this section²⁸ was written because if the ox and the ass belong to a poor person, then the reward for returning them is very great. One observes God’s law and one also acts kindly with the poor.
+THINE ENEMY’S OX. *Oyivkha* (thine enemy’s) is spelled with a *chirik* beneath the *yod*.¹⁹ *Oyivkha* is a verb,²⁰ for the word *ve-ayavti* ²¹ (then I will be an enemy) (v. 22) is a transitive verb.²² Its meaning is, even though you know that he is your enemy.²³ The same is true of the word *sona’akha* (him that hateth thee) (v. 5).²⁴ Scripture uses the term *oyivkha*²⁵ because it is proper usage.²⁶ This is also the case with *sona’akha*.²⁷ It is possible that this section²⁸ was written because if the ox and the ass belong to a poor person, then the reward for returning them is very great. One observes God’s law and one also acts kindly with the poor.
 
 footnotes:
 ¹⁹ And is thus irregular. For the tzere beneath the second stem letter usually changes to a segol when a word is combined with a pronominal suffix. Since oyivkha is a combination of the word oyev plus the pronominal suffix kha, we would expect Scripture to read oyevkha rather then oyivkha.
@@ -19550,7 +19550,7 @@ footnotes:
 **לא תטה.** עם הדיין ידבר וכמוהו לפני ה' אלהיך תאכלנו (דבר' טו כ) הראוי לאכול כאילו הוא מדבר עם כהן ויבדילנו מכל ישראל שידבר עמהם, והאומר כי הוא בכור עדר, הבל הוא:
 
 
-THOU SHALT NOT WREST THE JUDGMENT OF THY POOR. This is directed to judges.³⁸ *Thou shalt eat it*³⁹*before the Lord thy God* (Deut. 15:20) similarly refers to the one who is fit to eat it.⁴⁰ Scripture, as it were, separates the *kohen* from the Israelites and addresses him.⁴¹ The person who says⁴² that the reference⁴³ is to the first-born of the flock⁴⁴ speaks nonsense.
+THOU SHALT NOT WREST THE JUDGMENT OF THY POOR. This is directed to judges.³⁸ *Thou shalt eat it*³⁹ *before the Lord thy God* (Deut. 15:20) similarly refers to the one who is fit to eat it.⁴⁰ Scripture, as it were, separates the *kohen* from the Israelites and addresses him.⁴¹ The person who says⁴² that the reference⁴³ is to the first-born of the flock⁴⁴ speaks nonsense.
 
 footnotes:
 ³⁸ Even though it appears that only Israel is being addressed.
@@ -19732,7 +19732,7 @@ AND IN ALL THINGS THAT I HAVE SAID UNTO YOU TAKE YE HEED. Scripture now mentions
 **שלש רגלים.** פעמים, לי לבדי תהיה עבד שתעבוד שלש רגלים בשנה, ותבא לפני כעבד שיביא דורון לאדונו על כן כתוב אחריו את פני האדון ה' (פ' יז) כמו לפני האדון ה', וכן ולא יראו פני ריקם (פ' טו) והזכיר זה בעבור כי יש ימים ידועים הולכים עו"ג להבליהם, על כן כתוב תחוג לי לבד:
 
 
-[THREE TIMES.] The meaning of *regalim*⁶⁰ is times. You shall serve only Me. You shall serve Me three times a year by coming before Me like a servant who comes before his master to bring him a gift. Scripture therefore afterwards reads, *el*⁶¹*pene ha-adon Adonai* (v. 17),⁶² the meaning of which is, *before the Lord*⁶³ *God* (v. 17). *And none shall appear before Me empty* (v. 15) is similar.⁶⁴ Scripture mentions this because pagans go to worship their vanities on specific days.⁶⁵ Scripture therefore reads, *thou shalt keep a feast unto Me*, the meaning of which is, only unto Me.
+[THREE TIMES.] The meaning of *regalim*⁶⁰ is times. You shall serve only Me. You shall serve Me three times a year by coming before Me like a servant who comes before his master to bring him a gift. Scripture therefore afterwards reads, *el*⁶¹ *pene ha-adon Adonai* (v. 17),⁶² the meaning of which is, *before the Lord*⁶³ *God* (v. 17). *And none shall appear before Me empty* (v. 15) is similar.⁶⁴ Scripture mentions this because pagans go to worship their vanities on specific days.⁶⁵ Scripture therefore reads, *thou shalt keep a feast unto Me*, the meaning of which is, only unto Me.
 
 footnotes:
 ⁶⁰ The word regel means a foot. Hence I.E.’s comment.
@@ -20200,7 +20200,7 @@ footnotes:
 **ועבדתם.** הטעם לא תעבדו רק השם שהוציאכם מבית עבדים, והביאכם אל ארץ הגוים שעבדו אלהים אחרים, ולא יוכלו להצילם מידכם, ועבודת השם היא לעשות כל אשר צוה לאהבה אותו ולדבקה בו, ולהשבע בשמו, ולהתפלל אליו, ולזבוח לפניו תמידין ומוספין, ולכבדו בתת המעשרות, הנה שכרו אתו, והם ד' דברים בעולם הזה הא' וברך את לחמך ואת מימך, והב' והסירותי מחלה מקרבך, והג' לא תהיה משכלה ועקרה בארצך, והד' את מספר ימיך אמלא, והנה כל אלה בגוף האדם, ועוד כי הפך אלה הברכות אעשה בכל אויביך, והוא את אימתי וגם את הצרעה:
 
 
-AND YE SHALL SERVE THE LORD…HE WILL BLESS THY BREAD AND THY WATER. Its meaning is, you shall serve only the Lord who took you out of the house of bondage and brought you to the land of nations which served other gods who were not able to save them from your hands. Serving God is defined as doing all that the Lord has commanded, namely, to love the Lord, to cleave unto Him, to swear by His name, to pray to Him, to sacrifice the daily and the additional offerings unto Him and to honor Him by giving tithes. One who does the above has his reward with him.¹⁹¹ The latter consists of the following four things¹⁹² which he will receive in this world. One, *And He* (God) *will bless thy bread and thy water*. Two, *I* (God) *will take sickness away from the midst of thee*. Three, *None shall miscarry, nor be barren, in thy land* (v. 26). Four, *The number of thy days I* (God) *will fulfill* (*Ibid*.). Now all of these rewards pertain to the body. In addition, God will do the reverse of these blessings to your enemies; namely, *I will send* *My terror before thee* (v. 27); *And I will send the hornet before thee* (v. 28).
+AND YE SHALL SERVE THE LORD…HE WILL BLESS THY BREAD AND THY WATER. Its meaning is, you shall serve only the Lord who took you out of the house of bondage and brought you to the land of nations which served other gods who were not able to save them from your hands. Serving God is defined as doing all that the Lord has commanded, namely, to love the Lord, to cleave unto Him, to swear by His name, to pray to Him, to sacrifice the daily and the additional offerings unto Him and to honor Him by giving tithes. One who does the above has his reward with him.¹⁹¹ The latter consists of the following four things¹⁹² which he will receive in this world. One, *And He* (God) *will bless thy bread and thy water*. Two, *I* (God) *will take sickness away from the midst of thee*. Three, *None shall miscarry, nor be barren, in thy land* (v. 26). Four, *The number of thy days I* (God) *will fulfill* (*Ibid*.). Now all of these rewards pertain to the body. In addition, God will do the reverse of these blessings to your enemies; namely, *I will send My terror before thee* (v. 27); *And I will send the hornet before thee* (v. 28).
 
 footnotes:
 ¹⁹¹ Is assured of his reward.
@@ -21107,7 +21107,7 @@ footnotes:
 **ושש.** הוא הבד מין ממיני פשתים ימצא במצרים לבדו, רק הוא לבן ואינו צבוע, שש ורקמה ממצרים (יחז' כז ז) והגאון תרגמו בלשון ערבי עושר, וידוע הוא עד היום:
 
 
-AND FINE LINEN. *Shesh* refers to linen, which is a type of flax that is found only in Egypt. It comes only in white and is not dyed. We thus read, *Of fine linen* (shesh) *and richly woven work*³³*from Egypt* (Ezek. 27:7).³⁴ The Gaon translated *shesh* as *osher* in Arabic. This material is in existence until this very day.
+AND FINE LINEN. *Shesh* refers to linen, which is a type of flax that is found only in Egypt. It comes only in white and is not dyed. We thus read, *Of fine linen* (shesh) *and richly woven work*³³ *from Egypt* (Ezek. 27:7).³⁴ The Gaon translated *shesh* as *osher* in Arabic. This material is in existence until this very day.
 
 footnotes:
 ³³ Ezekiel reads, with richly woven work. If not a scribal error, then I.E. quoted from memory and erred.
@@ -23299,7 +23299,7 @@ footnotes:
 **ומלת שרשרות.** כפול העי"ן, ואם לא יכפלוהו שוה, הוא שרשת גבלת (פ' כב), ולפרש בלשון הקדש מלת גבלות, ומלות רבות, במעשה החשן, גם מלת חשן קשה:
 
 
-CHAINS. The middle root letter has been doubled in *sharsherot* (chains).¹³⁴ However, the word has the same meaning when the middle root letter is not doubled. Compare, *sharshot*¹³⁵*gavlut* (plaited chains) (v. 22). It is very difficult to explain the meaning of *gavlut* (plaited) in Hebrew.¹³⁶ The same applies to many of the words employed by Scripture that refer to the making of the breastplate as well as to the word *choshen* (breastplate) itself.
+CHAINS. The middle root letter has been doubled in *sharsherot* (chains).¹³⁴ However, the word has the same meaning when the middle root letter is not doubled. Compare, *sharshot*¹³⁵ *gavlut* (plaited chains) (v. 22). It is very difficult to explain the meaning of *gavlut* (plaited) in Hebrew.¹³⁶ The same applies to many of the words employed by Scripture that refer to the making of the breastplate as well as to the word *choshen* (breastplate) itself.
 
 footnotes:
 ¹³⁴ The original root of sharsherot is shin, resh, shin. However, the resh was doubled and a new quadriliteral root, shin, resh, shin, resh, formed. The latter is the root of sharsherot.
@@ -37323,7 +37323,7 @@ Version (He): Ibn Ezra on Habakkuk -- Daat (Segments: 140, License: Public Domai
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:2:1)
 
 
-**<b>ה'** טעם שמעתי שמעך</b> שהודיעו השם דבר הרעב.
+**ה'** טעם שמעתי שמעך שהודיעו השם דבר הרעב.
 
 
 ###### Ibn Ezra on Habakkuk 3:2:2
@@ -37617,7 +37617,7 @@ Version (He): Ibn Ezra on Habakkuk -- Daat (Segments: 140, License: Public Domai
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:12:1)
 
 
-**<b>בזעם** הטעם כאשר תזעם על הים ועל הנהרים, ככה כאשר תצעד בזעם אל הארץ</b> מיד תדוש גוים.
+**בזעם** הטעם כאשר תזעם על הים ועל הנהרים, ככה כאשר תצעד בזעם אל הארץ מיד תדוש גוים.
 
 
 
@@ -37671,7 +37671,7 @@ Version (He): Ibn Ezra on Habakkuk -- Daat (Segments: 140, License: Public Domai
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Habakkuk/r/3:14:2)
 
 
-**<b>במטיו** על הרשע לבדו נקבת ראשו, שהוא ראשו ומלך על פרזיו, והנה עתה יסערו</b> יתנועעו כמו: ואסערם.
+**במטיו** על הרשע לבדו נקבת ראשו, שהוא ראשו ומלך על פרזיו, והנה עתה יסערו יתנועעו כמו: ואסערם.
 
 
 ###### Ibn Ezra on Habakkuk 3:14:3
@@ -40128,7 +40128,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/2:37:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/2:37:2)
 
 
-**לא קרבת כל.** **יד.** מקום כמו יד הירדן:
+**לא קרבת כל. יד.** מקום כמו יד הירדן:
 
 
 ALL THE SIDE. The word *yad* (side) means place.³⁹ Compare, *yad* (side) in *by the side of the Jordan* (Num. 13:29).
@@ -40960,7 +40960,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/4:32:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/4:32:1)
 
 
-**כי שאל נא.** **לימים.** שאל עתה:
+**כי שאל נא. לימים.** שאל עתה:
 
 
 FOR ASK NOW OF THE DAYS PAST. *She’al na* means ask now.⁶⁵
@@ -43144,7 +43144,7 @@ AND I TOOK YOUR SIN. The calf is referred to by the term sin. Hence Moses goes o
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:21:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:21:2)
 
 
-**ואכת.** **לעפר.** דק כעפר הארץ:
+**ואכת. לעפר.** דק כעפר הארץ:
 
 
 AND BEAT IT. Into fine dust like the dust of the ground.¹⁴
@@ -43206,7 +43206,7 @@ YE BELIEVED HIM NOT. In your hearts.
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:23:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/9:23:2)
 
 
-**ולא שמעתם**במעשה ושב לבאר התפלה שהתפלל:
+**ולא שמעתם** במעשה ושב לבאר התפלה שהתפלל:
 
 
 NOR HEARKENED. In deed. Moses then goes back to describe the prayer which he offered.³³
@@ -47882,7 +47882,7 @@ AND IF IT WILL MAKE NO PEACE. The meaning of *tashlim* is, it will make peace.
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/20:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/20:15:1)
 
 
-**הרחו****קות ממך.** שאינם משבעה גוים:
+**הרחוקות ממך.** שאינם משבעה גוים:
 
 
 WHICH ARE VERY FAR OFF FROM THEE. Who are not of the seven nations.
@@ -48587,7 +48587,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/21:16:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/21:16:3)
 
 
-וטעם **לא יוכל.** **כחבריו**:
+וטעם **לא יוכל. כחבריו**:
 
 
 [THAT HE MAY NOT.] *Lo yukhal* (that he may not) is to be understood like its counterparts.⁷¹
@@ -49723,7 +49723,7 @@ WHEN THOU SHALT VOW A VOW. This law follows because Scripture mentioned *for any
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/23:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/23:22:2)
 
 
-**כי ד****רוש ידרשנו.** משל כבני אדם שיבקש מה שנדרת:
+**כי דרוש ידרשנו.** משל כבני אדם שיבקש מה שנדרת:
 
 
 FOR THE LORD THY GOD WILL SURELY REQUIRE IT. This is a metaphoric statement. God will act like a person.⁷⁶ He will demand what you vowed.
@@ -53138,7 +53138,7 @@ YE ARE STANDING THIS DAY. Around the ark.
 **ראשיכם.** כמו האלה' שרה אמו והנבוא' עודד הנביא וכן הוא ראשיכ' שהם ראשי שבטיכ' כמו ונירם. והטעם כי הנשיאי' סמוכים ואחריה' הזקני' ואחריה' השוטרים ואחריה' כל איש ישראל הזכרי' ואחריה' הטף בזכרי' ואחריה' הנשים ואחריה' הגרים:
 
 
-YOUR HEADS. *Roshekhem* (your heads) is similar *to ha**ohelah* (the tent) in *into the tent Sarah his mother* (Gen. 24:67)¹⁷ and *even the prophecy, Odad the prophet*¹⁸ (II Chron. 15:8).¹⁹ *Roshekhem shivtekhem* (your heads, your tribes) is to be interpreted as your heads, who are the heads of your tribes.²⁰ *Roshekhem* (your heads) is like the word *va-niram* (we have shot at them) (Num. 21:30).²¹ The word is to be so interpreted for the princes²² were closest to the ark.²³ After them came the elders, followed by the officers, after whom came all the men of Israel, that is, the males, followed by the male little ones, after whom came the women, followed by the strangers.
+YOUR HEADS. *Roshekhem* (your heads) is similar *to haohelah* (the tent) in *into the tent Sarah his mother* (Gen. 24:67)¹⁷ and *even the prophecy, Odad the prophet*¹⁸ (II Chron. 15:8).¹⁹ *Roshekhem shivtekhem* (your heads, your tribes) is to be interpreted as your heads, who are the heads of your tribes.²⁰ *Roshekhem* (your heads) is like the word *va-niram* (we have shot at them) (Num. 21:30).²¹ The word is to be so interpreted for the princes²² were closest to the ark.²³ After them came the elders, followed by the officers, after whom came all the men of Israel, that is, the males, followed by the male little ones, after whom came the women, followed by the strangers.
 
 footnotes:
 ¹⁷ Translated literally. According to I. E. into the tent Sarah his mother is short for into the tent, the tent of Sarah his mother. Similarly, your heads is short for your heads the heads of. See I.E. on Gen. 24:67 (Vol. 1, p. 243).
@@ -55604,7 +55604,7 @@ footnotes:
 **צור ילדך תשי.** דבר הנביא ותמה איך שכחת אשר ילדך ועבדת חדשים גם זה צור ילדך כמו הביטו אל צור חוצבתם כאילו ממנו היה כי הכל בגבורת השם כמו רוקע הארץ מאתי והתימ' מתועי לב בעבור אני היום ילדתיך ושכחו זה הכתוב:
 
 
-OF THE ROCK THAT BEGOT THEE THOU WAST UNMINDFUL. These are the words of the prophet.²⁰¹ He wonders: How did you forget the One who begot you? You served new gods. Also, this clause,²⁰² *the* *rock that begot thee*, is similar *to Look unto the rock whence ye were hewn* (Is. 51:1). Israel, as it were, came from God, for everything comes from God’s might.²⁰³ Compare, *That spread the earth by Myself* (Is. 44:24). One must be amazed by those who err in their hearts²⁰⁴ because Scripture states, *This day have I begotten thee* (Ps. 2:7).²⁰⁵ They have forgotten this verse.²⁰⁶
+OF THE ROCK THAT BEGOT THEE THOU WAST UNMINDFUL. These are the words of the prophet.²⁰¹ He wonders: How did you forget the One who begot you? You served new gods. Also, this clause,²⁰² *the rock that begot thee*, is similar *to Look unto the rock whence ye were hewn* (Is. 51:1). Israel, as it were, came from God, for everything comes from God’s might.²⁰³ Compare, *That spread the earth by Myself* (Is. 44:24). One must be amazed by those who err in their hearts²⁰⁴ because Scripture states, *This day have I begotten thee* (Ps. 2:7).²⁰⁵ They have forgotten this verse.²⁰⁶
 
 footnotes:
 ²⁰¹ Moses.
@@ -56065,7 +56065,7 @@ footnotes:
 **אפאיהם.** יש אומרים שהם שלש מלות והנכון שאין לו ריע וטעמו כמו אשחיתם בעבור שיש אחריו אשביתה מאנוש זכרם והנה כולם ימותו ואילו הי' כדעת המדקדקים שהטעם אפיצם בכל פאה לא ידבק הטעם. ויש אומרים אחריבם באפי והנה טעמו אכריתם כמו אשביתם ויבא הטעם כפול וזה נכון לולי אל״‎ף אפיהם שהיה ראוי להיות אנפיהם והטעם אאנף בם והראשון נכון:
 
 
-I WOULD MAKE AN END OF THEM. Some say that the word *afehem* (I would make an end of them) is a combination of three words.²⁶⁶ Actually, it has no neighbor.²⁶⁷ Its meaning is, I will destroy them, for Scripture states afterwards, *I would make their memory cease from among* *m*en. Look, all of them will die.²⁶⁸ If the grammarians²⁶⁹ who say that *afehem* means I will scatter them to all the corners are right,²⁷⁰ then the idea expressed by the first part of the verse is not to be connected to that of the second.²⁷¹ Some say that the meaning of *afehem* is, I will destroy them in my anger.²⁷² Behold, the meaning of *afehem* is,²⁷³ I will destroy them.²⁷⁴ *Afehem* is similar in meaning to *ashbitah* (I would make…cease). Scripture repeats itself.²⁷⁵ This interpretation²⁷⁶ would be correct were it not for the *alef* of *afehem*,²⁷⁷ for the word should have read *anfehem*,²⁷⁸ meaning I will be angry at them. The first interpretation²⁷⁹ is correct.
+I WOULD MAKE AN END OF THEM. Some say that the word *afehem* (I would make an end of them) is a combination of three words.²⁶⁶ Actually, it has no neighbor.²⁶⁷ Its meaning is, I will destroy them, for Scripture states afterwards, *I would make their memory cease from among m*en. Look, all of them will die.²⁶⁸ If the grammarians²⁶⁹ who say that *afehem* means I will scatter them to all the corners are right,²⁷⁰ then the idea expressed by the first part of the verse is not to be connected to that of the second.²⁷¹ Some say that the meaning of *afehem* is, I will destroy them in my anger.²⁷² Behold, the meaning of *afehem* is,²⁷³ I will destroy them.²⁷⁴ *Afehem* is similar in meaning to *ashbitah* (I would make…cease). Scripture repeats itself.²⁷⁵ This interpretation²⁷⁶ would be correct were it not for the *alef* of *afehem*,²⁷⁷ for the word should have read *anfehem*,²⁷⁸ meaning I will be angry at them. The first interpretation²⁷⁹ is correct.
 
 footnotes:
 ²⁶⁶ Af ey hem, i.e. (anger, where, they), I said in my anger I will make them, as it were, not existent. So Rashi, based on the Sifre.
@@ -56587,7 +56587,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/32:38:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/32:38:3)
 
 
-**ויעז****רוכם.** כמו ברכנוכ' ואם תאמרו שהוא אחד יסתירכם מהצרות הבאות:
+**ויעזרוכם.** כמו ברכנוכ' ואם תאמרו שהוא אחד יסתירכם מהצרות הבאות:
 
 
 AND HELP YOU. *Ve-yazrukhem* (and help you) is similar to *berakhnukhem* (we bless you) (Ps. 119:26).³⁵⁶ If you³⁵⁷ say that the Lord alone is God³⁵⁸ then let Him³⁵⁹ protect you from the coming troubles.³⁶⁰
@@ -58455,7 +58455,7 @@ footnotes:
 [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/34:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Deuteronomy/r/34:9:1)
 
 
-**מלא** **רוח חכמה.** היא דוח ה' והעד כי סמך משה את ידיו עליו כי לא ימצא כמותו בישראל שישען עליו:
+**מלא רוח חכמה.** היא דוח ה' והעד כי סמך משה את ידיו עליו כי לא ימצא כמותו בישראל שישען עליו:
 
 
 WAS FULL OF THE SPIRIT OF WISDOM. The reference is to the spirit of the Lord.³³ *For Moses had laid his hands upon him* is proof of this,³⁴ for there was not found in Israel one such as Joshua for Moses to lean on.³⁵

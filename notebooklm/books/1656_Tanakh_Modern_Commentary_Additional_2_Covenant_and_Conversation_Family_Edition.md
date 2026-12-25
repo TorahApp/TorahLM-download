@@ -47,7 +47,7 @@ footnotes:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/3)
 
 
-Early on in *A Letter in the Scroll*,²**arguably the book in which Rabbi Sacks *zt”l* most clearly articulated his philosophy of Judaism, he wrote about the value of education in Judaism and Jewish civilisation. This theme permeated his work across the many mediums through which he impacted the world, from books to *parasha*commentary, from his frequent articles and broadcasts in the media to his speeches in the House of Lords. It was clear to him that “for Jews, education is not just what we know. It’s *who we are*.”³
+Early on in *A Letter in the Scroll*,² arguably the book in which Rabbi Sacks *zt”l* most clearly articulated his philosophy of Judaism, he wrote about the value of education in Judaism and Jewish civilisation. This theme permeated his work across the many mediums through which he impacted the world, from books to *parasha* commentary, from his frequent articles and broadcasts in the media to his speeches in the House of Lords. It was clear to him that “for Jews, education is not just what we know. It’s *who we are*.”³
 
 footnotes:
 ² Published in the United Kingdom under the title Radical Then, Radical Now.
@@ -67,7 +67,7 @@ But if you look closely, you will notice how he places this responsibility not s
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/5)
 
 
-To launch the first annual *Communities in Conversation*initiative, marking Rabbi Sacks’s *yahrzeit*, his daughter, Gila Sacks, said of her father:
+To launch the first annual *Communities in Conversation* initiative, marking Rabbi Sacks’s *yahrzeit*, his daughter, Gila Sacks, said of her father:
 
 
 ###### Covenant and Conversation Family Edition, Introduction 6
@@ -99,7 +99,7 @@ This captures the pedagogical vision behind the *Family Editions* – a resource
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/9](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/9)
 
 
-In 2007 Rabbi Sacks embarked on an ambitious new project – to write an essay on the weekly *parasha* every week, to be disseminated around the world. He called this *Covenant Conversation*, and he continued the project through many more *parasha*cycles, until the end of his life. The brilliance of these essays was the way Rabbi Sacks found complex ideas of Jewish thought expressed in the week’s Torah reading, articulated them and made them relevant to our lives today, enriching our understanding of them through contemporary wisdom (what he would later come to term *ĥokhma* – science, including the social sciences, as well as popular culture). In writing these essays in beautiful and elegant language which was nevertheless accessible to all (including non-Jews), he elevated style to the level of substance. As an educator and a parent, for many years I believed that these simple yet sophisticated essays could be adapted for a younger audience, and on several occasions I used them in my own classroom with middle and high school students.
+In 2007 Rabbi Sacks embarked on an ambitious new project – to write an essay on the weekly *parasha* every week, to be disseminated around the world. He called this *Covenant & Conversation*, and he continued the project through many more *parasha* cycles, until the end of his life. The brilliance of these essays was the way Rabbi Sacks found complex ideas of Jewish thought expressed in the week’s Torah reading, articulated them and made them relevant to our lives today, enriching our understanding of them through contemporary wisdom (what he would later come to term *ĥokhma* – science, including the social sciences, as well as popular culture). In writing these essays in beautiful and elegant language which was nevertheless accessible to all (including non-Jews), he elevated style to the level of substance. As an educator and a parent, for many years I believed that these simple yet sophisticated essays could be adapted for a younger audience, and on several occasions I used them in my own classroom with middle and high school students.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 10
@@ -107,7 +107,7 @@ In 2007 Rabbi Sacks embarked on an ambitious new project – to write an essay o
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/10)
 
 
-In 2016 Rabbi Sacks and his team intensified their investment in resources to help Jewish educators in their work. I was privileged to be part of this initiative, and one of the projects we worked on together was two cycles of *Covenant Conversation Family Edition*, and thereafter a cycle based on a similar approach focusing on the festivals, which we called *Ceremony Celebration Family Edition*. Rabbi Sacks passed away between the release of the Sukkot and Ĥanukka editions, on the twentieth of Marĥeshvan 5781. We completed the cycle, and the team at The Rabbi Sacks Legacy has been dedicated to bringing the Torah of Rabbi Sacks to as wide an audience as possible ever since.
+In 2016 Rabbi Sacks and his team intensified their investment in resources to help Jewish educators in their work. I was privileged to be part of this initiative, and one of the projects we worked on together was two cycles of *Covenant & Conversation Family Edition*, and thereafter a cycle based on a similar approach focusing on the festivals, which we called *Ceremony & Celebration Family Edition*. Rabbi Sacks passed away between the release of the Sukkot and Ĥanukka editions, on the twentieth of Marĥeshvan 5781. We completed the cycle, and the team at The Rabbi Sacks Legacy has been dedicated to bringing the Torah of Rabbi Sacks to as wide an audience as possible ever since.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 11
@@ -123,7 +123,7 @@ In 2016 Rabbi Sacks and his team intensified their investment in resources to he
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/12](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/12)
 
 
-In order to make the ideas contained in the main edition of the *Covenant Conversation* essay accessible for younger audiences and families of various ages sitting around the Shabbat table, we divided the ideas into manageable segments, each for a progressively older developmental age. The sections found in the *Covenant Conversation Family Edition* are as follows:
+In order to make the ideas contained in the main edition of the *Covenant & Conversation* essay accessible for younger audiences and families of various ages sitting around the Shabbat table, we divided the ideas into manageable segments, each for a progressively older developmental age. The sections found in the *Covenant & Conversation Family Edition* are as follows:
 
 
 ###### Covenant and Conversation Family Edition, Introduction 13
@@ -139,7 +139,7 @@ In order to make the ideas contained in the main edition of the *Covenant Conver
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/14)
 
 
-**THE CORE IDEA****presents a key thought extracted from the main essay, with the language adapted to be more accessible to a younger audience (middle school age) as well as older teenagers and adults.
+**THE CORE IDEA** presents a key thought extracted from the main essay, with the language adapted to be more accessible to a younger audience (middle school age) as well as older teenagers and adults.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 15
@@ -147,7 +147,7 @@ In order to make the ideas contained in the main edition of the *Covenant Conver
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/15)
 
 
-**IT ONCE HAPPENED** is a story****that illustrates or complements the ideas found in *The Core Idea*and the *Thinking More Deeply*sections. These stories are appropriate for all ages.
+**IT ONCE HAPPENED** is a story that illustrates or complements the ideas found in *The Core Idea* and the *Thinking More Deeply* sections. These stories are appropriate for all ages.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 16
@@ -155,7 +155,7 @@ In order to make the ideas contained in the main edition of the *Covenant Conver
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/16)
 
 
-**THINKING MORE DEEPLY** presents the remainder of the *Covenant Conversation*main essay (sometimes in edited form and with specific words replaced with language that teens will be more comfortable with) and would be appropriate for older teenagers and adults. This section does not stand alone, but should be read together with *The Core Idea*.
+**THINKING MORE DEEPLY** presents the remainder of the *Covenant & Conversation* main essay (sometimes in edited form and with specific words replaced with language that teens will be more comfortable with) and would be appropriate for older teenagers and adults. This section does not stand alone, but should be read together with *The Core Idea*.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 17
@@ -163,7 +163,7 @@ In order to make the ideas contained in the main edition of the *Covenant Conver
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/17](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/17)
 
 
-These sections are all followed by **QUESTIONS TO PONDER**which are designed to be used for reflection and conversation around the texts and ideas found in them. Suggested answers to these questions are found in an **EDUCATIONAL COMPANION TO THE QUESTIONS** at the end of each chapter.
+These sections are all followed by **QUESTIONS TO PONDER** which are designed to be used for reflection and conversation around the texts and ideas found in them. Suggested answers to these questions are found in an **EDUCATIONAL COMPANION TO THE QUESTIONS** at the end of each chapter.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 18
@@ -171,7 +171,7 @@ These sections are all followed by **QUESTIONS TO PONDER**which are designed to 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/18](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/18)
 
 
-**FROM THE THOUGHT OF RABBI SACKS** presents a short quote from somewhere in the canon of writings of Rabbi Sacks that connects to and enriches our understanding of the ideas contained in the Covenant Conversation Family Edition.
+**FROM THE THOUGHT OF RABBI SACKS** presents a short quote from somewhere in the canon of writings of Rabbi Sacks that connects to and enriches our understanding of the ideas contained in the Covenant & Conversation Family Edition.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 19
@@ -179,7 +179,7 @@ These sections are all followed by **QUESTIONS TO PONDER**which are designed to 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/19](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/19)
 
 
-**AROUND THE SHABBAT TABLE** provides three questions that families can discuss on the *parasha* together. They are normally based on Rabbi Sacks’s understanding of the *parasha* as presented in the *Covenant Conversation* essay. Whether those around the table have read the main essay, or the *Family Edition*, all will be able to use these questions as a basis for conversation about the ideas.
+**AROUND THE SHABBAT TABLE** provides three questions that families can discuss on the *parasha* together. They are normally based on Rabbi Sacks’s understanding of the *parasha* as presented in the *Covenant & Conversation* essay. Whether those around the table have read the main essay, or the *Family Edition*, all will be able to use these questions as a basis for conversation about the ideas.
 
 
 ###### Covenant and Conversation Family Edition, Introduction 20
@@ -195,7 +195,7 @@ These sections are all followed by **QUESTIONS TO PONDER**which are designed to 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/21](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/21)
 
 
-When *Covenant Conversation* *Family Edition* was launched for 5779 (in October 2018), and again when the *Ceremony Celebration Family Edition* was launched for 5781 (September 2020), Rabbi Sacks made videos to explain the vision behind the projects. Here are excerpts from these transcripts:
+When *Covenant & Conversation Family Edition* was launched for 5779 (in October 2018), and again when the *Ceremony & Celebration Family Edition* was launched for 5781 (September 2020), Rabbi Sacks made videos to explain the vision behind the projects. Here are excerpts from these transcripts:
 
 
 ###### Covenant and Conversation Family Edition, Introduction 22
@@ -203,11 +203,11 @@ When *Covenant Conversation* *Family Edition* was launched for 5779 (in October 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/22](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/22)
 
 
-*I have called these essays Covenant Conversation because this for me is the essence of what Torah learning is –* *throughout the ages and for us now. The text of the Torah is our covenant with God; the interpretation of this text has been the subject of an ongoing conversation that began at Sinai and has never ceased. Every age has added its commentaries, and so must ours. That is what I have tried to do each week through my Covenant Conversation essays.*
-*That is why I am so excited by the new Family Edition of Covenant Conversation. The Family Edition is an accompanying resource which will take the core ideas from the main Covenant Conversation essay for each parasha, and present them in a simpler fashion, as a way of engaging older children and teenagers.*
+*I have called these essays Covenant & Conversation because this for me is the essence of what Torah learning is – throughout the ages and for us now. The text of the Torah is our covenant with God; the interpretation of this text has been the subject of an ongoing conversation that began at Sinai and has never ceased. Every age has added its commentaries, and so must ours. That is what I have tried to do each week through my Covenant & Conversation essays.*
+*That is why I am so excited by the new Family Edition of Covenant & Conversation. The Family Edition is an accompanying resource which will take the core ideas from the main Covenant & Conversation essay for each parasha, and present them in a simpler fashion, as a way of engaging older children and teenagers.*
 *We hope you’ll find this a useful resource to deepen your understanding of the covenant of our Torah, but of equal importance to engage in a meaningful conversation about our Torah with our children and the next generation. Participating in that conversation, and encouraging your children to participate with you, is a major part of what it is to be a Jew, because we are the people who never stopped learning the Book of Life, our most precious gift from the God of Life. There is nothing more beautiful or life affirming than learning Torah with your children. Give them the space not only to be your students, but also to be your teachers, and they will grow tall. That’s how we can truly secure the Jewish future.*
 *A framework for engaging with these ideas and enhancing discussion around the Shabbat table. That is what the Shabbat table is really all about.*
-*The Ceremony Celebration Family Edition is a resource for families based around the ĥagim, which form such crucial aspects and key moments and educational opportunities throughout the year. This is a wonderful way of starting and sustaining a conversation with your children, and that is something through which you will grow and they will grow. Jewish education has always been based around three institutions: the school, the shul, and the home, and all three are important.*
+*The Ceremony & Celebration Family Edition is a resource for families based around the ĥagim, which form such crucial aspects and key moments and educational opportunities throughout the year. This is a wonderful way of starting and sustaining a conversation with your children, and that is something through which you will grow and they will grow. Jewish education has always been based around three institutions: the school, the shul, and the home, and all three are important.*
 
 
 ###### Covenant and Conversation Family Edition, Introduction 23
@@ -255,7 +255,7 @@ Finally, to my family, for their love, support, and inspiration. Our Shabbat tab
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/28](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Introduction/r/28)
 
 
-The last word goes to my teacher and Rav, Rabbi Lord Jonathan Sacks *zt”l*. Not a day goes past without a sense of feeling bereft without you to lead and inspire us. Your commitment and passion to bring your ideas to young people and your belief in my ability to help you to do it gives me the strength to continue with this endeavour. The *Covenant Conversation*essay that was sent around the world for the Shabbat that fell during the *shiva*, entitled *Beginning the Journey*, explored Avraham's faith in the covenant and the promises from God, despite only experiencing the very beginning of their fulfilment in his lifetime. The essay concludes with these words:
+The last word goes to my teacher and Rav, Rabbi Lord Jonathan Sacks *zt”l*. Not a day goes past without a sense of feeling bereft without you to lead and inspire us. Your commitment and passion to bring your ideas to young people and your belief in my ability to help you to do it gives me the strength to continue with this endeavour. The *Covenant & Conversation* essay that was sent around the world for the Shabbat that fell during the *shiva*, entitled *Beginning the Journey*, explored Avraham's faith in the covenant and the promises from God, despite only experiencing the very beginning of their fulfilment in his lifetime. The essay concludes with these words:
 
 
 ###### Covenant and Conversation Family Edition, Introduction 29
@@ -406,7 +406,7 @@ Only *after* the man has given his wife a proper name do we find the Torah refer
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_I%3B%20The%20Genesis%20of%20Love/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_I%3B%20The%20Genesis%20of%20Love/r/7)
 
 
-*2. When do we use the name* Elokim*for God and when do we use* Hashem*?*
+*2. When do we use the name* Elokim *for God and when do we use* Hashem*?*
 
 
 ###### Covenant and Conversation Family Edition, Bereshit, I; The Genesis of Love 8
@@ -773,7 +773,7 @@ Our *parasha* is the first in the Torah, so we haven’t seen or learned much ab
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_II%3B%20The%20Three%20Stages%20of%20Creation/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_II%3B%20The%20Three%20Stages%20of%20Creation/r/8)
 
 
-*When he examined Rembrandt’s paintings it reminded him of the rabbinic statement about the light created on the first day of creation –* “When God created the light [on the first day], it was so strong and luminous that it was possible to see from one end of the world to the other. And God feared that the wicked would make use of it [for destructive purposes]. What did He do? He hid it for the righteous in the world to come. But from time to time there are great men whom God blesses with a vision of that hidden light.” *Rabbi Kook believed that Rembrandt was one of those great men who could perceive the or* ganuz*(hidden light), and he presented that light in his paintings.*
+*When he examined Rembrandt’s paintings it reminded him of the rabbinic statement about the light created on the first day of creation –* “When God created the light [on the first day], it was so strong and luminous that it was possible to see from one end of the world to the other. And God feared that the wicked would make use of it [for destructive purposes]. What did He do? He hid it for the righteous in the world to come. But from time to time there are great men whom God blesses with a vision of that hidden light.” *Rabbi Kook believed that Rembrandt was one of those great men who could perceive the or* ganuz *(hidden light), and he presented that light in his paintings.*
 
 
 ###### Covenant and Conversation Family Edition, Bereshit, II; The Three Stages of Creation 9
@@ -781,7 +781,7 @@ Our *parasha* is the first in the Torah, so we haven’t seen or learned much ab
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_II%3B%20The%20Three%20Stages%20of%20Creation/r/9](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_II%3B%20The%20Three%20Stages%20of%20Creation/r/9)
 
 
-*What is equally puzzling and wonderful about Rembrandt’s paintings is that he makes no attempt to beautify or idealise his subjects. Yet the light radiates from the ordinary people in his paintings. Rembrandt’s brilliance is his ability to convey the beauty of ordinary people. The light that shines from them is, simply, their humanity. Their* tzelem Elokim*(image of God)*.
+*What is equally puzzling and wonderful about Rembrandt’s paintings is that he makes no attempt to beautify or idealise his subjects. Yet the light radiates from the ordinary people in his paintings. Rembrandt’s brilliance is his ability to convey the beauty of ordinary people. The light that shines from them is, simply, their humanity. Their* tzelem Elokim *(image of God)*.
 
 
 ###### Covenant and Conversation Family Edition, Bereshit, II; The Three Stages of Creation 10
@@ -903,7 +903,7 @@ By stating that not just the king, but everyone, is in the image of God, the Bib
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_II%3B%20The%20Three%20Stages%20of%20Creation/r/24](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bereshit,_II%3B%20The%20Three%20Stages%20of%20Creation/r/24)
 
 
-*2. In this* Covenant Conversation *essay, Rabbi Sacks challenges us to see the good in creation (the third stage of creation). How does the belief in all people being created in the “*image of God*” help us to do that?*
+*2. In this* Covenant & Conversation *essay, Rabbi Sacks challenges us to see the good in creation (the third stage of creation). How does the belief in all people being created in the “*image of God*” help us to do that?*
 
 
 ###### Covenant and Conversation Family Edition, Bereshit, II; The Three Stages of Creation 25
@@ -1226,7 +1226,7 @@ The more we understand the way the world is, the more we understand why the Tora
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_I%3B%20The%20Light%20In%20The%20Ark/r/19](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_I%3B%20The%20Light%20In%20The%20Ark/r/19)
 
 
-This view, articulated by Rambam, was developed in the modern age in a variety of forms. Devotees of Rabbi Samson Raphael Hirsch called it *Torah* *im derekh eretz*, “Torah with general culture.” In Yeshiva University it came to be known as *Torah u-Madda*, “Torah and science.” Together with the late Rabbi Aharon Lichtenstein *zt”l*, I prefer the phrase *Torah veḥokhma*, “Torah and wisdom,” because wisdom is a biblical category.
+This view, articulated by Rambam, was developed in the modern age in a variety of forms. Devotees of Rabbi Samson Raphael Hirsch called it *Torah im derekh eretz*, “Torah with general culture.” In Yeshiva University it came to be known as *Torah u-Madda*, “Torah and science.” Together with the late Rabbi Aharon Lichtenstein *zt”l*, I prefer the phrase *Torah veḥokhma*, “Torah and wisdom,” because wisdom is a biblical category.
 
 
 ###### Covenant and Conversation Family Edition, Noach, I; The Light In The Ark 20
@@ -1384,7 +1384,7 @@ Knowledge and light are often used interchangeably. The English words “illumin
 
 
 ***THINKING MORE DEEPLY***
-Rabbi Sacks writing in his weekly *Covenant Conversation* is a great example of a thinker who regularly uses secular knowledge to help understand the values and themes contained in the Torah. This *Covenant Conversation* essay has one such example, when Rabbi Sacks quotes David Epstein’s book *Range* to help him explain the point he is making. This question encourages those participating to find personal instances when experiences, lessons learned from wider reading, media, education, news, and other times in our lives have shown us something that helped us to better understand the Torah and the world.
+Rabbi Sacks writing in his weekly *Covenant & Conversation* is a great example of a thinker who regularly uses secular knowledge to help understand the values and themes contained in the Torah. This *Covenant & Conversation* essay has one such example, when Rabbi Sacks quotes David Epstein’s book *Range* to help him explain the point he is making. This question encourages those participating to find personal instances when experiences, lessons learned from wider reading, media, education, news, and other times in our lives have shown us something that helped us to better understand the Torah and the world.
 
 
 ###### Covenant and Conversation Family Edition, Noach, I; The Light In The Ark 39
@@ -1608,7 +1608,7 @@ The third story, that of Noaḥ, also has responsibility at its core. Noaḥ is 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_II%3B%20A%20Drama%20in%20Four%20Acts/r/24](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_II%3B%20A%20Drama%20in%20Four%20Acts/r/24)
 
 
-The fourth is the story of the Tower of Bavel. What was the sin of its builders? The story of Bavel is a drama about the two key words of the first sentence of the Torah:*“In the beginning God created heaven and earth.”* Heaven is the domain of God; earth is the domain of man. By attempting to build a tower that would “*reach heaven*,” the builders of Bavel were men trying to be like gods. What does this have to do with responsibility?
+The fourth is the story of the Tower of Bavel. What was the sin of its builders? The story of Bavel is a drama about the two key words of the first sentence of the Torah: *“In the beginning God created heaven and earth.”* Heaven is the domain of God; earth is the domain of man. By attempting to build a tower that would “*reach heaven*,” the builders of Bavel were men trying to be like gods. What does this have to do with responsibility?
 
 
 ###### Covenant and Conversation Family Edition, Noach, II; A Drama in Four Acts 25
@@ -1681,7 +1681,7 @@ Jews were and are still called on to be the voice of hope in the conversation of
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_II%3B%20A%20Drama%20in%20Four%20Acts/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_II%3B%20A%20Drama%20in%20Four%20Acts/r/33)
 
 
-*2. How does this text connect to the ideas about responsibility found in this* Covenant Conversation *essay?*
+*2. How does this text connect to the ideas about responsibility found in this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Noach, II; A Drama in Four Acts 34
@@ -1731,7 +1731,7 @@ Responsibility. Each of the four stories revolves around a different kind of res
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_II%3B%20A%20Drama%20in%20Four%20Acts/r/39](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Noach,_II%3B%20A%20Drama%20in%20Four%20Acts/r/39)
 
 
-Each story focuses on a different type of responsibility, which Rabbi Sacks suggests (in the main *Covenant Conversation* essay, “A Drama in Four Acts”) is similar to the four developmental stages of a child as they develop and mature. These are: (a) personal responsibility; (b) moral responsibility; (c) collective responsibility; and (d) ontological responsibility.
+Each story focuses on a different type of responsibility, which Rabbi Sacks suggests (in the main *Covenant & Conversation* essay, “A Drama in Four Acts”) is similar to the four developmental stages of a child as they develop and mature. These are: (a) personal responsibility; (b) moral responsibility; (c) collective responsibility; and (d) ontological responsibility.
 
 
 ###### Covenant and Conversation Family Edition, Noach, II; A Drama in Four Acts 40
@@ -1765,7 +1765,7 @@ Encourage your child/student to think of a time in the coming week when they wil
 
 
 ***FROM THE THOUGHT OF RABBI SACKS***
-The Torah itself (both the*Ḥumash* and the rest of Tanakh) tells a story, with many twists in the plot. Although some argue (Rabbi Sacks among them – see his book *Future Tense*) that the Torah is unique as a genre that does not come to closure and lacks a conclusion or the fulfilment of the narrative, it still progresses in the direction of a conclusion. This conclusion could be living as a nation safely and comfortably in our own land, worshipping God, or it could be a future Messianic age of world peace, or perhaps something else. But whatever our final destination is, the Torah as a philosophical text is built around the premise that the future will be different, and better, than the past. This concept exists in Jewish philosophy and theology as well. The Messianic concept, and the imperative of *tikkun olam* (mending the world), suggest that for Jews and Judaism, things can and will be better in the future, if we work hard enough to make it that way. The concept of *teshuva* (repentance) means we always have the possibility to make ourselves and the world better. Other systems of thought disagree with this and believe in fatalism. Destiny cannot be changed, and we are set to play out specific narratives, predetermined either by “the gods” (Greek mythology) or our genes (some evolutionary scientists) or our early childhood experiences (Freudian psychology). Judaism challenges this way of looking at the world.
+The Torah itself (both the *Ḥumash* and the rest of Tanakh) tells a story, with many twists in the plot. Although some argue (Rabbi Sacks among them – see his book *Future Tense*) that the Torah is unique as a genre that does not come to closure and lacks a conclusion or the fulfilment of the narrative, it still progresses in the direction of a conclusion. This conclusion could be living as a nation safely and comfortably in our own land, worshipping God, or it could be a future Messianic age of world peace, or perhaps something else. But whatever our final destination is, the Torah as a philosophical text is built around the premise that the future will be different, and better, than the past. This concept exists in Jewish philosophy and theology as well. The Messianic concept, and the imperative of *tikkun olam* (mending the world), suggest that for Jews and Judaism, things can and will be better in the future, if we work hard enough to make it that way. The concept of *teshuva* (repentance) means we always have the possibility to make ourselves and the world better. Other systems of thought disagree with this and believe in fatalism. Destiny cannot be changed, and we are set to play out specific narratives, predetermined either by “the gods” (Greek mythology) or our genes (some evolutionary scientists) or our early childhood experiences (Freudian psychology). Judaism challenges this way of looking at the world.
 
 
 ###### Covenant and Conversation Family Edition, Noach, II; A Drama in Four Acts 44
@@ -2110,7 +2110,7 @@ Who has to put out the fire? How?
 
 
 ***IN A NUTSHELL***
-Although the Torah does not give us any details about Avraham’s early life before he was chosen, we can answer this question retroactively by searching through the many stories about his life after he received the call from God. There are so many directions to be taken, but if we were to focus on just the themes explored in this *Covenant Conversation* essay, then the stories when Avraham challenged his father about idol worship (we see this in the midrash), and argued with God to save Sedom and Amora, and the *Akeida* (Binding of Yitzḥak) are good places to start. Avraham was also known for his *ḥesed* (kindness) and hospitality, as well as his commitment to education. These are all indicators of the qualities God saw in Avraham when He chose him.
+Although the Torah does not give us any details about Avraham’s early life before he was chosen, we can answer this question retroactively by searching through the many stories about his life after he received the call from God. There are so many directions to be taken, but if we were to focus on just the themes explored in this *Covenant & Conversation* essay, then the stories when Avraham challenged his father about idol worship (we see this in the midrash), and argued with God to save Sedom and Amora, and the *Akeida* (Binding of Yitzḥak) are good places to start. Avraham was also known for his *ḥesed* (kindness) and hospitality, as well as his commitment to education. These are all indicators of the qualities God saw in Avraham when He chose him.
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, I; A Palace In Flames 32
@@ -2186,7 +2186,7 @@ The three approaches are:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_I%3B%20A%20Palace%20In%20Flames/r/40](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_I%3B%20A%20Palace%20In%20Flames/r/40)
 
 
-*Avraham, God’s partner in the task of* tikkun olam*(fixing the world)*
+*Avraham, God’s partner in the task of* tikkun olam *(fixing the world)*
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, I; A Palace In Flames 41
@@ -2271,7 +2271,7 @@ Our *parasha* begins with the puzzling words *lekh lekha* as God commands Avraha
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_II%3B%20Four%20Dimensions%20of%20the%20Journey/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_II%3B%20Four%20Dimensions%20of%20the%20Journey/r/8)
 
 
-*2. Which of the four interpretations of the words* Lekh lekha*do you like most?*
+*2. Which of the four interpretations of the words* Lekh lekha *do you like most?*
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, II; Four Dimensions of the Journey 9
@@ -2288,7 +2288,7 @@ Our *parasha* begins with the puzzling words *lekh lekha* as God commands Avraha
 
 
 ***It Once Happened…***
-*When Reb Zusha of Hanipol was lying on his deathbed, surrounded by his Hasidim, he began to softly weep. His students also began to cry and through their tears they called out: “Reb Zusha, Reb Zusha, why do you weep? You are about to meet your Creator and be welcomed home into* shamayim*(heaven) as a* tzaddik*(righteous man).”*
+*When Reb Zusha of Hanipol was lying on his deathbed, surrounded by his Hasidim, he began to softly weep. His students also began to cry and through their tears they called out: “Reb Zusha, Reb Zusha, why do you weep? You are about to meet your Creator and be welcomed home into* shamayim *(heaven) as a* tzaddik *(righteous man).”*
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, II; Four Dimensions of the Journey 11
@@ -2403,7 +2403,7 @@ What are the things that make us who we are? Did God ask Avraham to move away fr
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_II%3B%20Four%20Dimensions%20of%20the%20Journey/r/24](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_II%3B%20Four%20Dimensions%20of%20the%20Journey/r/24)
 
 
-The journey Avraham took was from the most developed society at that time (Mesopotamia) to an underdeveloped obscure part of the world (Canaan). Having read this *Covenant Conversation* essay, can you suggest a message we can learn from this journey?
+The journey Avraham took was from the most developed society at that time (Mesopotamia) to an underdeveloped obscure part of the world (Canaan). Having read this *Covenant & Conversation* essay, can you suggest a message we can learn from this journey?
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, II; Four Dimensions of the Journey 25
@@ -2428,7 +2428,7 @@ Do you think Judaism is counter-cultural today? Can you give examples of how?
 
 
 ***THE CORE IDEA***
-Each of the four interpretations assumes there is some benefit in Avraham leaving his birthplace (the command is not just for its own sake but rather has some benefit to it). This could be of direct benefit to Avraham himself (interpretations 1 and 3) or to the world (interpretation 2). The final interpretation seems like it is to benefit both Avraham and God, who will have a stronger relationship through the result of the journey (interpretation 4), but in fact the final message of this *Covenant Conversation* essay is that Avraham going “by himself” will ultimately be for the benefit of the world.
+Each of the four interpretations assumes there is some benefit in Avraham leaving his birthplace (the command is not just for its own sake but rather has some benefit to it). This could be of direct benefit to Avraham himself (interpretations 1 and 3) or to the world (interpretation 2). The final interpretation seems like it is to benefit both Avraham and God, who will have a stronger relationship through the result of the journey (interpretation 4), but in fact the final message of this *Covenant & Conversation* essay is that Avraham going “by himself” will ultimately be for the benefit of the world.
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, II; Four Dimensions of the Journey 28
@@ -2436,7 +2436,7 @@ Each of the four interpretations assumes there is some benefit in Avraham leavin
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_II%3B%20Four%20Dimensions%20of%20the%20Journey/r/28](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Lech%20Lecha,_II%3B%20Four%20Dimensions%20of%20the%20Journey/r/28)
 
 
-Each one has something to teach us. The final interpretation is Rabbi Sacks’s own, and the message of this *Covenant Conversation* essay is based on it.
+Each one has something to teach us. The final interpretation is Rabbi Sacks’s own, and the message of this *Covenant & Conversation* essay is based on it.
 
 
 ###### Covenant and Conversation Family Edition, Lech Lecha, II; Four Dimensions of the Journey 29
@@ -2550,7 +2550,7 @@ The baby promised to Avraham and Sara is born and they name him Yitzḥak. At th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_In%20a%20Nutshell/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_In%20a%20Nutshell/r/5)
 
 
-*Where in this* parasha*can we see examples of Avraham’s faith in God?*
+*Where in this* parasha *can we see examples of Avraham’s faith in God?*
 
 
 
@@ -2676,7 +2676,7 @@ The trial was therefore *not* to see whether Avraham had the courage to sacrific
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_I%3B%20Negative%20Capability/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_I%3B%20Negative%20Capability/r/15)
 
 
-*2. Who do Yisrael and Tziyona represent? What is the connection between this story and the message of this* Covenant Conversation*essay?*
+*2. Who do Yisrael and Tziyona represent? What is the connection between this story and the message of this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Vayera, I; Negative Capability 16
@@ -2920,7 +2920,7 @@ Who do you think has stronger faith, someone who believes without question, or s
 
 
 ***IN A NUTSHELL***
-When considering this question with children, a good starting place is to ask what exactly faith is. This could refer to a general belief in God or a more specific belief that God will fulfil His promises. This latter approach fits with the message of this *Covenant Conversation* essay – that faith is the courage to live with uncertainty, and this frames the stories in the *parasha*. Examples of Avraham’s faith despite uncertainty are the tests that God gave to Avraham (there are ten), the ultimate of which is the *Akeida* (the Binding of Yitzḥak).
+When considering this question with children, a good starting place is to ask what exactly faith is. This could refer to a general belief in God or a more specific belief that God will fulfil His promises. This latter approach fits with the message of this *Covenant & Conversation* essay – that faith is the courage to live with uncertainty, and this frames the stories in the *parasha*. Examples of Avraham’s faith despite uncertainty are the tests that God gave to Avraham (there are ten), the ultimate of which is the *Akeida* (the Binding of Yitzḥak).
 
 
 ###### Covenant and Conversation Family Edition, Vayera, I; Negative Capability 46
@@ -2980,7 +2980,7 @@ If God has perfect knowledge (omniscience), He knew the outcome of each test any
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_I%3B%20Negative%20Capability/r/52](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_I%3B%20Negative%20Capability/r/52)
 
 
-All of the approaches explored in this *Covenant Conversation* essay are valuable lessons and messages. Rabbi Sacks expresses his discomfort with the classical approaches to this challenging story, and explains the source of his discomfort. However, he does not delegitimise these approaches. As he mentions at the outset, he has tried to find alternative interpretations in past editions of *Covenant Conversation*. In this essay, the approach he shares – that the test is to see if Avraham has the courage of faith in the face of uncertainty – is a novel one. Perhaps the people around your Shabbat table have their own ideas.
+All of the approaches explored in this *Covenant & Conversation* essay are valuable lessons and messages. Rabbi Sacks expresses his discomfort with the classical approaches to this challenging story, and explains the source of his discomfort. However, he does not delegitimise these approaches. As he mentions at the outset, he has tried to find alternative interpretations in past editions of *Covenant & Conversation*. In this essay, the approach he shares – that the test is to see if Avraham has the courage of faith in the face of uncertainty – is a novel one. Perhaps the people around your Shabbat table have their own ideas.
 
 
 ###### Covenant and Conversation Family Edition, Vayera, I; Negative Capability 53
@@ -3252,7 +3252,7 @@ Avraham and Sara were chosen because of their *ḥesed* to others. Rut became th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_II%3B%20God%20and%20Strangers/r/32](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_II%3B%20God%20and%20Strangers/r/32)
 
 
-**Ten Paths to God – *Chessed:* *Love as Compassion*, 3**
+**Ten Paths to God – *Chessed: Love as Compassion*, 3**
 
 
 ###### Covenant and Conversation Family Edition, Vayera, II; God and Strangers 33
@@ -3268,7 +3268,7 @@ Avraham and Sara were chosen because of their *ḥesed* to others. Rut became th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_II%3B%20God%20and%20Strangers/r/34](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_II%3B%20God%20and%20Strangers/r/34)
 
 
-*1. What is the difference between* tzedaka*and* ḥesed*?*
+*1. What is the difference between* tzedaka *and* ḥesed*?*
 
 
 ###### Covenant and Conversation Family Edition, Vayera, II; God and Strangers 35
@@ -3318,7 +3318,7 @@ According to Rabbi Sacks, there is a central philosophical message contained in 
 
 
 ***THE CORE IDEA***
-This is an open question, with no correct or incorrect answers. All three approaches are legitimate, despite Rabbi Sacks presenting the third one as the position of Jewish tradition (as proven by the halakhic status of the term *Adonai –* see *Thinking More Deeply*). The educational message of the third approach is a very strong one, and the basis of the message of this *Covenant Conversation* essay. But as Rabbi Sacks admits, the first approach is perhaps the easiest one to read into the text, and this could equally be argued for Rambam’s approach.
+This is an open question, with no correct or incorrect answers. All three approaches are legitimate, despite Rabbi Sacks presenting the third one as the position of Jewish tradition (as proven by the halakhic status of the term *Adonai –* see *Thinking More Deeply*). The educational message of the third approach is a very strong one, and the basis of the message of this *Covenant & Conversation* essay. But as Rabbi Sacks admits, the first approach is perhaps the easiest one to read into the text, and this could equally be argued for Rambam’s approach.
 
 
 ###### Covenant and Conversation Family Edition, Vayera, II; God and Strangers 41
@@ -3368,7 +3368,7 @@ A powerful aspect of the *ḥesed* Ari showed to the Arab family is that Ari saw
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_II%3B%20God%20and%20Strangers/r/46](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayera,_II%3B%20God%20and%20Strangers/r/46)
 
 
-Avraham’s central quality was*ḥesed* and he was chosen to be the progenitor of the Jewish people. He can be considered a primary role model for the Jewish people, and perhaps just as his defining quality was *ḥesed,* so the core value of Judaism, and the defining quality of the Jewish people, is and should be *ḥesed*.
+Avraham’s central quality was *ḥesed* and he was chosen to be the progenitor of the Jewish people. He can be considered a primary role model for the Jewish people, and perhaps just as his defining quality was *ḥesed,* so the core value of Judaism, and the defining quality of the Jewish people, is and should be *ḥesed*.
 
 
 ###### Covenant and Conversation Family Edition, Vayera, II; God and Strangers 47
@@ -3797,7 +3797,7 @@ Every life has meaning, because every human being is unique and has a unique con
 
 
 ***THINKING MORE DEEPLY***
-It is never too early to begin thinking about the purpose of our lives, what we hope to achieve and contribute to the world, and what God expects of us. Reflecting on whether a sense of this helps to overcome challenges in life is a complex conversation with no right and wrong answers, but the message of this *Covenant Conversation* essay, and the writings of people such as Viktor Frankl and Edith Eger, is that it can.
+It is never too early to begin thinking about the purpose of our lives, what we hope to achieve and contribute to the world, and what God expects of us. Reflecting on whether a sense of this helps to overcome challenges in life is a complex conversation with no right and wrong answers, but the message of this *Covenant & Conversation* essay, and the writings of people such as Viktor Frankl and Edith Eger, is that it can.
 
 
 ###### Covenant and Conversation Family Edition, Chayei Sarah, I; To Have a Why 44
@@ -3814,7 +3814,7 @@ Having a “Why” in your life means having a purpose for living, knowing that 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_I%3B%20To%20Have%20a%20Why/r/45](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_I%3B%20To%20Have%20a%20Why/r/45)
 
 
-According to Edith Eger,*victimisation* is what happens to you and *victimhood* is a way you may respond to what happens to you. Victimisation comes from the outside – the suffering of some kind of affliction or calamity or abuse, caused by circumstances or people or institutions over which you have little or no control. Victimhood comes from the inside. Only you can make yourself a victim. We become victims not because of what happens to us, but when we choose to hold on to our victimisation.
+According to Edith Eger, *victimisation* is what happens to you and *victimhood* is a way you may respond to what happens to you. Victimisation comes from the outside – the suffering of some kind of affliction or calamity or abuse, caused by circumstances or people or institutions over which you have little or no control. Victimhood comes from the inside. Only you can make yourself a victim. We become victims not because of what happens to us, but when we choose to hold on to our victimisation.
 
 
 ###### Covenant and Conversation Family Edition, Chayei Sarah, I; To Have a Why 46
@@ -3884,7 +3884,7 @@ There is a midrash in *Pirkei DeRabbi Eliezer* which may shed some light on this
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/7)
 
 
-*Maher Ibrahim, an Arab nurse in the hospital, had been treating him since he was hospitalised, and as with all his patients, he felt deep compassion and care towards him. He knew the man would wish to say the* Shema*before he passed away, but had no one by his side who could help him do this. So Maher did it himself.*
+*Maher Ibrahim, an Arab nurse in the hospital, had been treating him since he was hospitalised, and as with all his patients, he felt deep compassion and care towards him. He knew the man would wish to say the* Shema *before he passed away, but had no one by his side who could help him do this. So Maher did it himself.*
 
 
 ###### Covenant and Conversation Family Edition, Chayei Sarah, II; On Judaism and Islam 8
@@ -3892,7 +3892,7 @@ There is a midrash in *Pirkei DeRabbi Eliezer* which may shed some light on this
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/8)
 
 
-*“I knew he was a religious man and it was important to him that his family pray with him,” Ibrahim, who was raised Muslim, said later when interviewed by the press. “I don’t know the entire prayer exactly, but I knew how important it was that he hear the words ‘*Shema Yisrael*.’ We knew him and his family. We were fond of him. We prayed with him, for his own sake and his family.” Ibrahim added, “It was clear to me that he wanted us to recite the* Shema*prayer for him. We have one God.”*
+*“I knew he was a religious man and it was important to him that his family pray with him,” Ibrahim, who was raised Muslim, said later when interviewed by the press. “I don’t know the entire prayer exactly, but I knew how important it was that he hear the words ‘*Shema Yisrael*.’ We knew him and his family. We were fond of him. We prayed with him, for his own sake and his family.” Ibrahim added, “It was clear to me that he wanted us to recite the* Shema *prayer for him. We have one God.”*
 
 
 ###### Covenant and Conversation Family Edition, Chayei Sarah, II; On Judaism and Islam 9
@@ -3932,7 +3932,7 @@ There is a midrash in *Pirkei DeRabbi Eliezer* which may shed some light on this
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/13)
 
 
-*2. How do the message of this story and the message of the* Covenant Conversation*essay complement each other?*
+*2. How do the message of this story and the message of the* Covenant & Conversation *essay complement each other?*
 
 
 ###### Covenant and Conversation Family Edition, Chayei Sarah, II; On Judaism and Islam 14
@@ -3997,7 +3997,7 @@ This also explains the second question: Who was Ketura? The Sages tell us she wa
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/21](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Chayei%20Sarah,_II%3B%20On%20Judaism%20and%20Islam/r/21)
 
 
-In that midrash in *Pirkei DeRabbi Eliezer*, the name of Yishmael’s second wife, Fatimah, is highly significant. In the Koran, Fatimah is the daughter of Mohammad. *Pirkei DeRabbi Eliezer* is making an explicit, and positive, reference to Islam. The hidden story of*Ḥayei Sara* has immense consequence for our time. Jews and Muslims both trace their descent from Avraham – Jews through Yitzḥak, Muslims through Yishmael.
+In that midrash in *Pirkei DeRabbi Eliezer*, the name of Yishmael’s second wife, Fatimah, is highly significant. In the Koran, Fatimah is the daughter of Mohammad. *Pirkei DeRabbi Eliezer* is making an explicit, and positive, reference to Islam. The hidden story of *Ḥayei Sara* has immense consequence for our time. Jews and Muslims both trace their descent from Avraham – Jews through Yitzḥak, Muslims through Yishmael.
 
 
 ###### Covenant and Conversation Family Edition, Chayei Sarah, II; On Judaism and Islam 22
@@ -4490,7 +4490,7 @@ Love is the energy God has planted in the human heart, redeeming us from narciss
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Toldot,_I%3B%20Yitzhak%20and%20Esav/r/30](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Toldot,_I%3B%20Yitzhak%20and%20Esav/r/30)
 
 
-***Ceremony Celebration***, **Pesaḥ**, **225**
+***Ceremony & Celebration***, **Pesaḥ**, **225**
 
 
 ###### Covenant and Conversation Family Edition, Toldot, I; Yitzhak and Esav 31
@@ -4710,7 +4710,7 @@ Yitzḥak represents the faith of persistence, the courage of continuity. He was
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Toldot,_II%3B%20The%20Courage%20of%20Persistence/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Toldot,_II%3B%20The%20Courage%20of%20Persistence/r/13)
 
 
-*2. What connection can you see between this story and* The Core Idea*above?*
+*2. What connection can you see between this story and* The Core Idea *above?*
 
 
 ###### Covenant and Conversation Family Edition, Toldot, II; The Courage of Persistence 14
@@ -4941,7 +4941,7 @@ Middle-child syndrome is when middle children feel excluded, ignored, or even ne
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Toldot,_II%3B%20The%20Courage%20of%20Persistence/r/41](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Toldot,_II%3B%20The%20Courage%20of%20Persistence/r/41)
 
 
-There is a dignity and perhaps courage in continuing a legacy. This *Covenant Conversation* essay extends that to Yitzḥak, and in your discussion you can find other examples from life to do the same.
+There is a dignity and perhaps courage in continuing a legacy. This *Covenant & Conversation* essay extends that to Yitzḥak, and in your discussion you can find other examples from life to do the same.
 
 
 ###### Covenant and Conversation Family Edition, Toldot, II; The Courage of Persistence 42
@@ -5090,7 +5090,7 @@ In this respect, Yaakov’s experience was closer to the Exodus than that of Avr
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/11](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/11)
 
 
-*“Well, Spira,” said the* maskil*to the Rebbe, “it looks like we’ve reached our end.”*
+*“Well, Spira,” said the* maskil *to the Rebbe, “it looks like we’ve reached our end.”*
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, I; Lavan the Aramean 12
@@ -5106,7 +5106,7 @@ In this respect, Yaakov’s experience was closer to the Exodus than that of Avr
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/13)
 
 
-*They opened their eyes, shocked that they had leapt safely to the other side. The man turned to the Rebbe and exclaimed, “Rebbe, we’re alive, we’re alive because of you! There must be a God! How did you do it, Rebbe?” The Rebbe replied, “I had* zekhut avot *(ancestral merit). I held onto the* bekeshe*(hasidic coat) of my father and his father and all of my ancestors. “But tell me,” the Rebbe asked the man, “how did you reach the other side?”*
+*They opened their eyes, shocked that they had leapt safely to the other side. The man turned to the Rebbe and exclaimed, “Rebbe, we’re alive, we’re alive because of you! There must be a God! How did you do it, Rebbe?” The Rebbe replied, “I had* zekhut avot *(ancestral merit). I held onto the* bekeshe *(hasidic coat) of my father and his father and all of my ancestors. “But tell me,” the Rebbe asked the man, “how did you reach the other side?”*
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, I; Lavan the Aramean 14
@@ -5138,7 +5138,7 @@ In this respect, Yaakov’s experience was closer to the Exodus than that of Avr
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/17](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/17)
 
 
-*1. How is* zekhut avot *(ancestral merit) connected to* Maase avot siman lebanim*(What happened to the parents is a sign for the children)?*
+*1. How is* zekhut avot *(ancestral merit) connected to* Maase avot siman lebanim *(What happened to the parents is a sign for the children)?*
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, I; Lavan the Aramean 18
@@ -5299,7 +5299,7 @@ This interpretation of *Arami oved avi* is not the plain sense. But the plain se
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/37](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/37)
 
 
-*How does* Maase avot siman lebanim*help us to face our future?*
+*How does* Maase avot siman lebanim *help us to face our future?*
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, I; Lavan the Aramean 38
@@ -5392,7 +5392,7 @@ There are themes that repeat themselves throughout Jewish history. These include
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/48](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_I%3B%20Lavan%20the%20Aramean/r/48)
 
 
-Newton said this in reference to scientific knowledge and progress. Every generation makes scientific discoveries and technological advances, but they do so based on the knowledge and understanding of the previous generations. The concepts of *zekhut avot* and*Maase avot siman lebanim* are the spiritual equivalent of this. Our relationship with God and the role He plays in our national story has its foundation in His relationship with our ancestors.
+Newton said this in reference to scientific knowledge and progress. Every generation makes scientific discoveries and technological advances, but they do so based on the knowledge and understanding of the previous generations. The concepts of *zekhut avot* and *Maase avot siman lebanim* are the spiritual equivalent of this. Our relationship with God and the role He plays in our national story has its foundation in His relationship with our ancestors.
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, I; Lavan the Aramean 49
@@ -5496,7 +5496,7 @@ To this, Rabbi Pinchas Horowitz (*Panim Yafot*) gave a magnificent answer. How, 
 
 
 ***It Once Happened…***
-*The hasidic master Rabbi Simcha Bunim of Peschischa used to say to his students: “Everyone must have two pockets, with a note in each pocket, so that he or she can reach into the one or the other, depending on the need. When feeling low, discouraged, or disconsolate, one should reach into the right pocket and, there, find the words:* For my sake was the world created.*But when feeling high and mighty one should reach into the left pocket and find the words:* I am but dust and ashes.”
+*The hasidic master Rabbi Simcha Bunim of Peschischa used to say to his students: “Everyone must have two pockets, with a note in each pocket, so that he or she can reach into the one or the other, depending on the need. When feeling low, discouraged, or disconsolate, one should reach into the right pocket and, there, find the words:* For my sake was the world created. *But when feeling high and mighty one should reach into the left pocket and find the words:* I am but dust and ashes.”
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, II; When the "I" Is Silent 9
@@ -5512,7 +5512,7 @@ To this, Rabbi Pinchas Horowitz (*Panim Yafot*) gave a magnificent answer. How, 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/10)
 
 
-*1. What is the message of this story? How is it connected to* The Core Idea*above?*
+*1. What is the message of this story? How is it connected to* The Core Idea *above?*
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, II; When the "I" Is Silent 11
@@ -5618,7 +5618,7 @@ In prayer God becomes not a theory but a Presence, not a fact but a mode of rela
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/23](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/23)
 
 
-**Ten Paths to God –*Prayer: Speaking to God,*** 4
+**Ten Paths to God – *Prayer: Speaking to God,*** 4
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, II; When the "I" Is Silent 24
@@ -5634,7 +5634,7 @@ In prayer God becomes not a theory but a Presence, not a fact but a mode of rela
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/25)
 
 
-*1. Using this source as well as the ideas contained in the*Covenant Conversation*essay, how many themes and processes can you identify behind the act of praying?*
+*1. Using this source as well as the ideas contained in the* Covenant & Conversation *essay, how many themes and processes can you identify behind the act of praying?*
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, II; When the "I" Is Silent 26
@@ -5684,7 +5684,7 @@ What is the linguistic message behind the grammatical form of the verb “to pra
 
 
 ***THE CORE IDEA***
-This question is describing a condition called “flow,” where you become so engrossed in an activity, you lose a sense of yourself, sometimes momentarily, and sometimes for longer periods of time. This could be while reading a book, watching a movie, or listening to music, or during a more creative activity such as writing, building, or playing music. The idea behind the question is to allow the reader to tap into an experience where they had a short period of self-negation. This will help them connect to the core idea from the *Covenant Conversation* essay.
+This question is describing a condition called “flow,” where you become so engrossed in an activity, you lose a sense of yourself, sometimes momentarily, and sometimes for longer periods of time. This could be while reading a book, watching a movie, or listening to music, or during a more creative activity such as writing, building, or playing music. The idea behind the question is to allow the reader to tap into an experience where they had a short period of self-negation. This will help them connect to the core idea from the *Covenant & Conversation* essay.
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, II; When the "I" Is Silent 32
@@ -5700,7 +5700,7 @@ Yom Kippur has five prohibitions, designed to limit the sense of self (and self-
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeitze,_II%3B%20When%20the%20%22I%22%20Is%20Silent/r/33)
 
 
-It is human nature to be concerned with and focused on oneself, to the exclusion of other people, the world in general, or God. God transcends our small and finite lives, so focusing on oneself is a barrier to connecting to the infinite and transcendental Divine. Having said that, *tefilla* (Jewish prayer) is a realistic and healthy balance between these two poles. Much of prayer, especially during the weekday *Amida* (the standing prayer at the core of all three daily prayer services) focuses on our individual, national, and universal needs. Judaism represents a balance between our own needs and concerns and the infinite divine, as will be seen further on in this *Covenant Conversation* essay.
+It is human nature to be concerned with and focused on oneself, to the exclusion of other people, the world in general, or God. God transcends our small and finite lives, so focusing on oneself is a barrier to connecting to the infinite and transcendental Divine. Having said that, *tefilla* (Jewish prayer) is a realistic and healthy balance between these two poles. Much of prayer, especially during the weekday *Amida* (the standing prayer at the core of all three daily prayer services) focuses on our individual, national, and universal needs. Judaism represents a balance between our own needs and concerns and the infinite divine, as will be seen further on in this *Covenant & Conversation* essay.
 
 
 ###### Covenant and Conversation Family Edition, Vayeitze, II; When the "I" Is Silent 34
@@ -5835,7 +5835,7 @@ After his wrestling match with the angel, Yaakov was told: “*No longer will yo
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayishlach,_I%3B%20No%20Longer%20Shall%20You%20Be%20Called%20Yaakov/r/2](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayishlach,_I%3B%20No%20Longer%20Shall%20You%20Be%20Called%20Yaakov/r/2)
 
 
-This is not an adjustment of an existing name by the change or addition of a letter, like when God changed Avram’s name to Avraham, or Sarai’s to Sara. It is an entirely new name, as if to say that this will be a complete change of character. It is therefore puzzling that having said twice that his name will no longer be Yaakov,*the Torah continues to call him Yaakov*. God Himself does so. So do we, every time we pray to the God of Avraham, Yitzḥak, and Yaakov. How can this be when the Torah twice tells us that his name will no longer be Yaakov?
+This is not an adjustment of an existing name by the change or addition of a letter, like when God changed Avram’s name to Avraham, or Sarai’s to Sara. It is an entirely new name, as if to say that this will be a complete change of character. It is therefore puzzling that having said twice that his name will no longer be Yaakov, *the Torah continues to call him Yaakov*. God Himself does so. So do we, every time we pray to the God of Avraham, Yitzḥak, and Yaakov. How can this be when the Torah twice tells us that his name will no longer be Yaakov?
 
 
 ###### Covenant and Conversation Family Edition, Vayishlach, I; No Longer Shall You Be Called Yaakov 3
@@ -6005,7 +6005,7 @@ Yaakov was the man who wanted to be Esav. Why so? Because Esav, the firstborn, h
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayishlach,_I%3B%20No%20Longer%20Shall%20You%20Be%20Called%20Yaakov/r/23](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayishlach,_I%3B%20No%20Longer%20Shall%20You%20Be%20Called%20Yaakov/r/23)
 
 
-All that changed in the great wrestling match between Yaakov and the angel. That was when he was told that his name would now be Yisrael. The stated explanation of this name is “For you have wrestled with God and with man and have prevailed.” It also resonates with two other senses. The root letters in the name *Yisrael* are*sar* which means “prince, royalty.” *Yashar* means “upright.” Both of these are in sharp contrast with the name “Yaakov,” from *ekev*, so named because he was one who “holds onto his brother’s heel.”
+All that changed in the great wrestling match between Yaakov and the angel. That was when he was told that his name would now be Yisrael. The stated explanation of this name is “For you have wrestled with God and with man and have prevailed.” It also resonates with two other senses. The root letters in the name *Yisrael* are *sar* which means “prince, royalty.” *Yashar* means “upright.” Both of these are in sharp contrast with the name “Yaakov,” from *ekev*, so named because he was one who “holds onto his brother’s heel.”
 
 
 ###### Covenant and Conversation Family Edition, Vayishlach, I; No Longer Shall You Be Called Yaakov 24
@@ -6896,7 +6896,7 @@ None of us has all the gifts, but each of us has some. We all count; we each hav
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeshev,_I%3B%20The%20Angel%20Who%20Did%20Not%20Know%20He%20Was%20an%20Angel/r/36](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeshev,_I%3B%20The%20Angel%20Who%20Did%20Not%20Know%20He%20Was%20an%20Angel/r/36)
 
 
-**Ten Paths to God*–* *Identity: On Being a Jew,*** 3
+**Ten Paths to God *– Identity: On Being a Jew,*** 3
 
 
 ###### Covenant and Conversation Family Edition, Vayeshev, I; The Angel Who Did Not Know He Was an Angel 37
@@ -7059,7 +7059,7 @@ A midrash gives a remarkable explanation. “One can be comforted for one who is
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeshev,_II%3B%20Refusing%20Comfort,%20Keeping%20Hope/r/6](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeshev,_II%3B%20Refusing%20Comfort,%20Keeping%20Hope/r/6)
 
 
-*1. Why do you think Judaism has specific time periods for different levels of mourning, such as* shiva*(the first week after the death of a loved one),* sheloshim*(the first thirty-day period of mourning), and the completion of the first year?*
+*1. Why do you think Judaism has specific time periods for different levels of mourning, such as* shiva *(the first week after the death of a loved one),* sheloshim *(the first thirty-day period of mourning), and the completion of the first year?*
 
 
 ###### Covenant and Conversation Family Edition, Vayeshev, II; Refusing Comfort, Keeping Hope 7
@@ -7733,7 +7733,7 @@ The simple answer to this question is Pharaoh. Pharaoh gave him the authority wh
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_I%3B%20Yosef%20and%20the%20Risks%20of%20Power/r/36](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_I%3B%20Yosef%20and%20the%20Risks%20of%20Power/r/36)
 
 
-This is the subject of this *Covenant Conversation* essay, and a full evaluation is explored in the *Thinking More Deeply* section. At the beginning it seems that Yosef was a highly competent and deeply thoughtful leader. It is also possible to say that his loyalty and full commitment is to his new country and its leader. If we look further into Rabbi Sacks’s interpretation in this essay, we will see that this was at the expense of its people, and arguably without engaging the core values of compassion and morality.
+This is the subject of this *Covenant & Conversation* essay, and a full evaluation is explored in the *Thinking More Deeply* section. At the beginning it seems that Yosef was a highly competent and deeply thoughtful leader. It is also possible to say that his loyalty and full commitment is to his new country and its leader. If we look further into Rabbi Sacks’s interpretation in this essay, we will see that this was at the expense of its people, and arguably without engaging the core values of compassion and morality.
 
 
 ###### Covenant and Conversation Family Edition, Miketz, I; Yosef and the Risks of Power 37
@@ -7853,7 +7853,7 @@ The ancients worshipped forces of nature, which they personified as gods. Each w
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_II%3B%20The%20Universal%20and%20the%20Particular/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_II%3B%20The%20Universal%20and%20the%20Particular/r/8)
 
 
-*2. Do you find it easier or harder to relate to*Hashem, *the personal God, with whom you can speak and have a relationship?*
+*2. Do you find it easier or harder to relate to* Hashem, *the personal God, with whom you can speak and have a relationship?*
 
 
 ###### Covenant and Conversation Family Edition, Miketz, II; The Universal and the Particular 9
@@ -7861,7 +7861,7 @@ The ancients worshipped forces of nature, which they personified as gods. Each w
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_II%3B%20The%20Universal%20and%20the%20Particular/r/9](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_II%3B%20The%20Universal%20and%20the%20Particular/r/9)
 
 
-*3. Can you think of examples from your own life of times when you have connected to the aspects of God that we are referring to as* Elokim*and* Hashem?
+*3. Can you think of examples from your own life of times when you have connected to the aspects of God that we are referring to as* Elokim *and* Hashem?
 
 
 ###### Covenant and Conversation Family Edition, Miketz, II; The Universal and the Particular 10
@@ -7902,7 +7902,7 @@ The ancients worshipped forces of nature, which they personified as gods. Each w
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_II%3B%20The%20Universal%20and%20the%20Particular/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Miketz,_II%3B%20The%20Universal%20and%20the%20Particular/r/14)
 
 
-*1. In* The Core Idea*, we saw two aspects of God, represented by two different names,* Elokim*and* Hashem*. Which of those do you see in this story?*
+*1. In* The Core Idea*, we saw two aspects of God, represented by two different names,* Elokim *and* Hashem*. Which of those do you see in this story?*
 
 
 ###### Covenant and Conversation Family Edition, Miketz, II; The Universal and the Particular 15
@@ -8290,7 +8290,7 @@ Which means: We do not understand what is happening to us now until we can look 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayigash,_I%3B%20The%20Future%20of%20the%20Past/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayigash,_I%3B%20The%20Future%20of%20the%20Past/r/15)
 
 
-*During his stay, Rabbi Sudak also met a local**** Gander resident called Ed Brake, an elderly man who, hearing a rabbi was on the island, wanted to share his story. He was Jewish but had hidden his identity for decades – Brake was born in Nazi Germany and his parents had saved him and his brother by finding a British family to care for them. (Later, when Rabbi Sudak finally reached home again, he sent Ed Brake a kippa, tallit, and siddur, and later learned from his son that before he died, he had asked to be buried with these sacred Jewish items.)*
+*During his stay, Rabbi Sudak also met a local Gander resident called Ed Brake, an elderly man who, hearing a rabbi was on the island, wanted to share his story. He was Jewish but had hidden his identity for decades – Brake was born in Nazi Germany and his parents had saved him and his brother by finding a British family to care for them. (Later, when Rabbi Sudak finally reached home again, he sent Ed Brake a kippa, tallit, and siddur, and later learned from his son that before he died, he had asked to be buried with these sacred Jewish items.)*
 
 
 ###### Covenant and Conversation Family Edition, Vayigash, I; The Future of the Past 16
@@ -8927,7 +8927,7 @@ These could include the power of parental love, the importance of communication,
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayigash,_II%3B%20Does%20My%20Father%20Love%20Me%3F/r/45](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayigash,_II%3B%20Does%20My%20Father%20Love%20Me%3F/r/45)
 
 
-The book of Bereshit explores the human condition, from the universal themes of creation and humanity earlier in the book, to the narrower themes of familial relationships later on in the narrative. The parent-child relationship is central to the human condition, and the Torah wants to present it in an honest way and provide models for us. Rabbi Sacks also suggests at the end of this *Covenant Conversation* essay that this relationship can be seen as a model for our relationship with God. We certainly believe that God’s love for us is unconditional, in a way that we hope the parental love in our lives is also.
+The book of Bereshit explores the human condition, from the universal themes of creation and humanity earlier in the book, to the narrower themes of familial relationships later on in the narrative. The parent-child relationship is central to the human condition, and the Torah wants to present it in an honest way and provide models for us. Rabbi Sacks also suggests at the end of this *Covenant & Conversation* essay that this relationship can be seen as a model for our relationship with God. We certainly believe that God’s love for us is unconditional, in a way that we hope the parental love in our lives is also.
 
 
 
@@ -9490,7 +9490,7 @@ So in the case of Yosef, many positive things happened once he had been brought 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayechi,_II%3B%20Transforming%20the%20Story/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayechi,_II%3B%20Transforming%20the%20Story/r/14)
 
 
-*1. How does Reish Lakish show in his own life that* teshuva*can redeem previous actions, making them a source of future good?*
+*1. How does Reish Lakish show in his own life that* teshuva *can redeem previous actions, making them a source of future good?*
 
 
 ###### Covenant and Conversation Family Edition, Vayechi, II; Transforming the Story 15
@@ -9580,7 +9580,7 @@ That too was the profound philosophical-spiritual truth Yosef conveyed to his br
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayechi,_II%3B%20Transforming%20the%20Story/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayechi,_II%3B%20Transforming%20the%20Story/r/25)
 
 
-***Ceremony Celebration, Rosh HaShana,* 19–20**
+***Ceremony & Celebration, Rosh HaShana,* 19–20**
 
 
 ###### Covenant and Conversation Family Edition, Vayechi, II; Transforming the Story 26
@@ -9646,7 +9646,7 @@ Why do you think the book of Bereshit ends with this story (hint: the connection
 
 
 ***THE CORE IDEA***
-The motivation behind an act is important for the individual and their moral and spiritual growth and journey. Unintentional acts produce bad outcomes all the time in life, and the knowledge that these acts were unintended helps those impacted by them to move on. However, when it comes to the way our acts impact others, the claim that this was an unintended outcome of the act may well not be enough. In these instances, the outcome is what is important, and this must be kept in mind when decisions are made (risk assessment of the potential negative outcomes of any act/decision) and especially when it comes to addressing bad things that we have caused.*Teshuva* is a process that only focuses on the person who has brought the bad outcome about. It does not help the victim of their actions. Asking for forgiveness, and redressing injustices that have come about from our actions, is the only way to address the situation we have caused to others.
+The motivation behind an act is important for the individual and their moral and spiritual growth and journey. Unintentional acts produce bad outcomes all the time in life, and the knowledge that these acts were unintended helps those impacted by them to move on. However, when it comes to the way our acts impact others, the claim that this was an unintended outcome of the act may well not be enough. In these instances, the outcome is what is important, and this must be kept in mind when decisions are made (risk assessment of the potential negative outcomes of any act/decision) and especially when it comes to addressing bad things that we have caused. *Teshuva* is a process that only focuses on the person who has brought the bad outcome about. It does not help the victim of their actions. Asking for forgiveness, and redressing injustices that have come about from our actions, is the only way to address the situation we have caused to others.
 
 
 ###### Covenant and Conversation Family Edition, Vayechi, II; Transforming the Story 34
@@ -9721,7 +9721,7 @@ While it is only the future that we can shape, going forwards, we can also refle
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayechi,_II%3B%20Transforming%20the%20Story/r/42](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayechi,_II%3B%20Transforming%20the%20Story/r/42)
 
 
-This is best understood from the final paragraph of the main edition of *Covenant Conversation Genesis*:
+This is best understood from the final paragraph of the main edition of *Covenant & Conversation Genesis*:
 
 
 ###### Covenant and Conversation Family Edition, Vayechi, II; Transforming the Story 43
@@ -9910,7 +9910,7 @@ It means “I will be what, where, or how I will be.” What is important here (
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shemot,_I%3B%20Faith%20in%20the%20Future/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shemot,_I%3B%20Faith%20in%20the%20Future/r/14)
 
 
-*1. Why didn’t Rabbi Yoḥanan* *ben Zakkai ask Vespasian to save Jerusalem?*
+*1. Why didn’t Rabbi Yoḥanan ben Zakkai ask Vespasian to save Jerusalem?*
 
 
 ###### Covenant and Conversation Family Edition, Shemot, I; Faith in the Future 15
@@ -10114,7 +10114,7 @@ What support for the idea that God is the “God of the future tense” can you 
 
 
 ***IN A NUTSHELL***
-The people may well have lost all hope of salvation and freedom before Moshe arrived. When he finally arrived and interceded on their behalf, Pharaoh’s response was to make the work harder for the Israelites. At this point, it must have been hard to find hope in their hearts and belief that Moshe could ultimately succeed. Under these extreme circumstances, it is easy to understand how a people can despair. But the message of this *Covenant Conversation* essay is to find faith that the future will be better, and that God will intercede on our behalf in history. This faith is a core idea in Judaism.
+The people may well have lost all hope of salvation and freedom before Moshe arrived. When he finally arrived and interceded on their behalf, Pharaoh’s response was to make the work harder for the Israelites. At this point, it must have been hard to find hope in their hearts and belief that Moshe could ultimately succeed. Under these extreme circumstances, it is easy to understand how a people can despair. But the message of this *Covenant & Conversation* essay is to find faith that the future will be better, and that God will intercede on our behalf in history. This faith is a core idea in Judaism.
 
 
 ###### Covenant and Conversation Family Edition, Shemot, I; Faith in the Future 40
@@ -10639,7 +10639,7 @@ Look carefully in *Vaera*, and you will see that Pharaoh was the one hardening h
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vaera,_I%3B%20The%20Weighing%20of%20the%20Heart/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vaera,_I%3B%20The%20Weighing%20of%20the%20Heart/r/5)
 
 
-Rashi says that the hardening of Pharaoh’s heart for the final five plagues was a *punishment* *for the first five*, when it was Pharaoh’s own obstinacy that led him to refuse to let the people go.
+Rashi says that the hardening of Pharaoh’s heart for the final five plagues was a *punishment for the first five*, when it was Pharaoh’s own obstinacy that led him to refuse to let the people go.
 
 
 ###### Covenant and Conversation Family Edition, Vaera, I; The Weighing of the Heart 6
@@ -11306,7 +11306,7 @@ Do you think this is a controversial or radical idea?
 
 
 ***THE CORE IDEA***
-There are no definitive answers to this question, but if one believes in the God who acts in history, then it is reasonable to presume that there has to be some meaning behind the national narrative of the Jewish people. Various Jewish thinkers have suggested rationales in answer to this question (too many to summarise here). However, in the context of the message of this *Covenant Conversation* essay, we might postulate that the nature of the situation the Israelites found themselves in before God intervened to fulfil the covenant He had made with the forefathers highlights the magnificence of God acting in history, in order to clearly emphasise this message.
+There are no definitive answers to this question, but if one believes in the God who acts in history, then it is reasonable to presume that there has to be some meaning behind the national narrative of the Jewish people. Various Jewish thinkers have suggested rationales in answer to this question (too many to summarise here). However, in the context of the message of this *Covenant & Conversation* essay, we might postulate that the nature of the situation the Israelites found themselves in before God intervened to fulfil the covenant He had made with the forefathers highlights the magnificence of God acting in history, in order to clearly emphasise this message.
 
 
 ###### Covenant and Conversation Family Edition, Vaera, II; The God Who Acts in History 36
@@ -11457,7 +11457,7 @@ Storytelling has always been central to the Jewish tradition. But what is truly 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/4)
 
 
-2.**** *On that day tell your child*, “I do this because of what the Lord did for me when I came out of Egypt” (Shemot 13:8).
+2. *On that day tell your child*, “I do this because of what the Lord did for me when I came out of Egypt” (Shemot 13:8).
 
 
 ###### Covenant and Conversation Family Edition, Bo, I; Writing My Own Chapter 5
@@ -11465,7 +11465,7 @@ Storytelling has always been central to the Jewish tradition. But what is truly 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bo,_I%3B%20Writing%20My%20Own%20Chapter/r/5)
 
 
-3.**** In days to come, when your child asks you, “What does this mean?” *say*, “With a mighty hand the Lord brought us out of Egypt, out of the land of slavery” (Shemot 13:14).
+3. In days to come, when your child asks you, “What does this mean?” *say*, “With a mighty hand the Lord brought us out of Egypt, out of the land of slavery” (Shemot 13:14).
 
 
 ###### Covenant and Conversation Family Edition, Bo, I; Writing My Own Chapter 6
@@ -12060,7 +12060,7 @@ Do you think there is a similar phenomenon in modern times of leaders who think 
 
 
 ***THE CORE IDEA***
-The plagues had multifaceted functions that can be understood on three levels. On a basic level, they were designed to liberate the Israelites. But it is often asked why God didn’t do this in a simpler, less dramatic way (or in fact, why did He allow or orchestrate their enslavement in the first place)? The basic premise of this *Covenant Conversation* essay is that the Exodus narrative in general and the plagues in particular were designed with another objective in mind. This could be the punishment of Pharaoh and the Egyptian people who were complicit in the Israelite enslavement. In which case, the third level of God’s agenda in the story is the re-education of the Egyptian people (a regional superpower in the world) and the nations of the world, then and throughout history. In a nutshell, they were designed to show the inherent flaws in a hierarchical society built on the back of an oppressed minority, and to show the way towards building an ideal ethical society based on the core values of the Torah of liberty and equality for all.
+The plagues had multifaceted functions that can be understood on three levels. On a basic level, they were designed to liberate the Israelites. But it is often asked why God didn’t do this in a simpler, less dramatic way (or in fact, why did He allow or orchestrate their enslavement in the first place)? The basic premise of this *Covenant & Conversation* essay is that the Exodus narrative in general and the plagues in particular were designed with another objective in mind. This could be the punishment of Pharaoh and the Egyptian people who were complicit in the Israelite enslavement. In which case, the third level of God’s agenda in the story is the re-education of the Egyptian people (a regional superpower in the world) and the nations of the world, then and throughout history. In a nutshell, they were designed to show the inherent flaws in a hierarchical society built on the back of an oppressed minority, and to show the way towards building an ideal ethical society based on the core values of the Torah of liberty and equality for all.
 
 
 ###### Covenant and Conversation Family Edition, Bo, II; Against Their Gods 32
@@ -12316,7 +12316,7 @@ Furthermore, once they had crossed the sea, the people knew that there was no wa
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beshalach,_I%3B%20Crossing%20the%20Sea/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beshalach,_I%3B%20Crossing%20the%20Sea/r/15)
 
 
-*Tomorrow I start my first real job. Tomorrow I start life as an adult. I’ve never liked change, and I am petrified! But my parents are right. I have got this. No more looking back –* *onwards!*
+*Tomorrow I start my first real job. Tomorrow I start life as an adult. I’ve never liked change, and I am petrified! But my parents are right. I have got this. No more looking back – onwards!*
 
 
 ###### Covenant and Conversation Family Edition, Beshalach, I; Crossing the Sea 16
@@ -12421,7 +12421,7 @@ Sixth: Our *parasha* ends with another battle, against the Amalekites. But this 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beshalach,_I%3B%20Crossing%20the%20Sea/r/28](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beshalach,_I%3B%20Crossing%20the%20Sea/r/28)
 
 
-*So why the sudden change between the opening of our* parasha*and its close*? In the opening, God is protective and miracle-working. At the close, God is more concealed. He does not fight the battle against the Amalekites; He gives the Israelites the strength to do so themselves. In the opening, the Israelites, seeing the pursuing Egyptians, panic and say that they should never have left Egypt. By the close, attacked by the Amalekites, they fight and win.
+*So why the sudden change between the opening of our* parasha *and its close*? In the opening, God is protective and miracle-working. At the close, God is more concealed. He does not fight the battle against the Amalekites; He gives the Israelites the strength to do so themselves. In the opening, the Israelites, seeing the pursuing Egyptians, panic and say that they should never have left Egypt. By the close, attacked by the Amalekites, they fight and win.
 
 
 ###### Covenant and Conversation Family Edition, Beshalach, I; Crossing the Sea 29
@@ -12714,7 +12714,7 @@ We have here two ways of seeing the same events: one natural, the other supernat
 
 
 ***IT ONCE HAPPENED…***
-*During Israel’s War of Independence in 1948 a famous miracle occurred in the Arizal’s synagogue in the holy city of Tzefat. The synagogue was full of people while the battle for the city was going on around them outside. During the tefilla, a bomb exploded just outside the synagogue, spraying debris everywhere, including into the synagogue. Miraculously, just as the worshippers by the* bima*bowed their heads for the blessing of Modim, a piece of metal flew directly above their heads, and lodged itself in the* bima*. Bowing their heads saved their lives. The hole it made can still be seen today, reminding visitors of this miracle, and the need to thank God.*
+*During Israel’s War of Independence in 1948 a famous miracle occurred in the Arizal’s synagogue in the holy city of Tzefat. The synagogue was full of people while the battle for the city was going on around them outside. During the tefilla, a bomb exploded just outside the synagogue, spraying debris everywhere, including into the synagogue. Miraculously, just as the worshippers by the* bima *bowed their heads for the blessing of Modim, a piece of metal flew directly above their heads, and lodged itself in the* bima*. Bowing their heads saved their lives. The hole it made can still be seen today, reminding visitors of this miracle, and the need to thank God.*
 
 
 ###### Covenant and Conversation Family Edition, Beshalach, II; The Divided Sea; Natural or Supernatural 11
@@ -13110,7 +13110,7 @@ It is possible that an even more important point is being made. The Torah is sig
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_I%3B%20Particular%20Paths%20to%20a%20Universal%20God/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_I%3B%20Particular%20Paths%20to%20a%20Universal%20God/r/10)
 
 
-*One such place is the hospital ward in a children’s hospital in Israel. Especially on the seventh floor. Take a look around you. So many different kinds of people. So different from you. So many different languages contributing to the hubbub. Hebrew, Arabic, Russian, Amharic, French, English. So many different shades of skin colour, sitting right there alongside your own. So many different cultures and religious communities in that waiting room with you. Jews from lands so far away…Morocco, the Ukraine, Yemen, Ethiopia, France, and Britain. Are they really all from the same nation? Maybe they feel that way when they look at the others they share the room with –* *Muslim Arabs from Haifa, Christian Arabs from Nazareth, Druze Arabs from a village in the Galil, a refugee family from Eritrea.*
+*One such place is the hospital ward in a children’s hospital in Israel. Especially on the seventh floor. Take a look around you. So many different kinds of people. So different from you. So many different languages contributing to the hubbub. Hebrew, Arabic, Russian, Amharic, French, English. So many different shades of skin colour, sitting right there alongside your own. So many different cultures and religious communities in that waiting room with you. Jews from lands so far away…Morocco, the Ukraine, Yemen, Ethiopia, France, and Britain. Are they really all from the same nation? Maybe they feel that way when they look at the others they share the room with – Muslim Arabs from Haifa, Christian Arabs from Nazareth, Druze Arabs from a village in the Galil, a refugee family from Eritrea.*
 
 
 ###### Covenant and Conversation Family Edition, Yitro, I; Particular Paths to a Universal God 11
@@ -13484,7 +13484,7 @@ Many historians studying the history of the politics of freedom trace this idea 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_II%3B%20Mount%20Sinai%20and%20the%20Birth%20of%20Freedom/r/9](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_II%3B%20Mount%20Sinai%20and%20the%20Birth%20of%20Freedom/r/9)
 
 
-*By 2009 her experiences had received global attention and she was approached by the* New York Times*to be featured in a documentary. That same year, the documentary was released and gained international coverage. It was revealed that Malala was the student behind the BBC blog and her profile in Pakistan grew, and in 2011, she was awarded Pakistan’s National Youth Peace Prize. But the Taliban were not happy about Malala’s activism, and began to send death threats. They published warnings in the newspapers and slipped menacing notes under the door of her home.*
+*By 2009 her experiences had received global attention and she was approached by the* New York Times *to be featured in a documentary. That same year, the documentary was released and gained international coverage. It was revealed that Malala was the student behind the BBC blog and her profile in Pakistan grew, and in 2011, she was awarded Pakistan’s National Youth Peace Prize. But the Taliban were not happy about Malala’s activism, and began to send death threats. They published warnings in the newspapers and slipped menacing notes under the door of her home.*
 
 
 ###### Covenant and Conversation Family Edition, Yitro, II; Mount Sinai and the Birth of Freedom 10
@@ -13524,7 +13524,7 @@ Many historians studying the history of the politics of freedom trace this idea 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_II%3B%20Mount%20Sinai%20and%20the%20Birth%20of%20Freedom/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_II%3B%20Mount%20Sinai%20and%20the%20Birth%20of%20Freedom/r/14)
 
 
-*2. How is the story of Malala connected to the message of* The Core Idea *in this* Covenant Conversation*essay?*
+*2. How is the story of Malala connected to the message of* The Core Idea *in this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Yitro, II; Mount Sinai and the Birth of Freedom 15
@@ -13614,7 +13614,7 @@ The broad principles driving this elaborate structure, traditionally enumerated 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_II%3B%20Mount%20Sinai%20and%20the%20Birth%20of%20Freedom/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Yitro,_II%3B%20Mount%20Sinai%20and%20the%20Birth%20of%20Freedom/r/25)
 
 
-*1. How does this quote relate to the message of the* Covenant Conversation *essay?*
+*1. How does this quote relate to the message of the* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Yitro, II; Mount Sinai and the Birth of Freedom 26
@@ -13871,7 +13871,7 @@ Staying with this interpretation, we may be able to hear another important idea 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Mishpatim,_I%3B%20We%20Will%20Do%20and%20We%20Will%20Hear/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Mishpatim,_I%3B%20We%20Will%20Do%20and%20We%20Will%20Hear/r/10)
 
 
-3. Then [Moshe] took the Book of the Covenant and read it to the people. They responded, “We will do and hear (*naase* *venishma*) everything the Lord has said” (Shemot 24:7).
+3. Then [Moshe] took the Book of the Covenant and read it to the people. They responded, “We will do and hear (*naase venishma*) everything the Lord has said” (Shemot 24:7).
 
 
 ###### Covenant and Conversation Family Edition, Mishpatim, I; We Will Do and We Will Hear 11
@@ -13879,7 +13879,7 @@ Staying with this interpretation, we may be able to hear another important idea 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Mishpatim,_I%3B%20We%20Will%20Do%20and%20We%20Will%20Hear/r/11](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Mishpatim,_I%3B%20We%20Will%20Do%20and%20We%20Will%20Hear/r/11)
 
 
-Only the third of these contains the entire phrase “*naase* *venishma*.” And only the third has no*statement about the people’s unanimity*. Notice how the first two emphasise that the people were as one: the people “responded together” and “responded with one voice.”
+Only the third of these contains the entire phrase “*naase venishma*.” And only the third has no *statement about the people’s unanimity*. Notice how the first two emphasise that the people were as one: the people “responded together” and “responded with one voice.”
 
 
 ###### Covenant and Conversation Family Edition, Mishpatim, I; We Will Do and We Will Hear 12
@@ -14116,7 +14116,7 @@ What are the basic faith statements we must believe in, and where is there room 
 
 
 ***IN A NUTSHELL***
-The basic understanding of these words (before delving into a deeper level of understanding, explored in the rest of the *Covenant Conversation* essay) is that *naase* means we will do everything God asks of us, and we agree to this before we even hear the details of the laws in the Torah – *nishma*. By making these promises as a group, rather than saying “We’ll read the laws first and only then agree to them if we like them,” they were showing their *emuna*, their faith in God. Normally we are taught to read a contract carefully before signing it. To make a legal agreement, you must fully trust the person who drew up the contract, and trust yourself to be able to meet all the conditions. The people stood at Mount Sinai and made a declaration of faith.
+The basic understanding of these words (before delving into a deeper level of understanding, explored in the rest of the *Covenant & Conversation* essay) is that *naase* means we will do everything God asks of us, and we agree to this before we even hear the details of the laws in the Torah – *nishma*. By making these promises as a group, rather than saying “We’ll read the laws first and only then agree to them if we like them,” they were showing their *emuna*, their faith in God. Normally we are taught to read a contract carefully before signing it. To make a legal agreement, you must fully trust the person who drew up the contract, and trust yourself to be able to meet all the conditions. The people stood at Mount Sinai and made a declaration of faith.
 
 
 ###### Covenant and Conversation Family Edition, Mishpatim, I; We Will Do and We Will Hear 41
@@ -14168,7 +14168,7 @@ The reality of Jewish society today is that we do not have a normative consensus
 
 
 ***AROUND THE SHABBAT TABLE***
-Take a look at the different approaches presented in this *Covenant Conversation* essay and decide which speaks to you the most. Rabbi Sacks explores and expands upon the opinion of Rabbi Isaac Arama, but that is not to say that it is a more legitimate interpretation than the others presented here.
+Take a look at the different approaches presented in this *Covenant & Conversation* essay and decide which speaks to you the most. Rabbi Sacks explores and expands upon the opinion of Rabbi Isaac Arama, but that is not to say that it is a more legitimate interpretation than the others presented here.
 
 
 ###### Covenant and Conversation Family Edition, Mishpatim, I; We Will Do and We Will Hear 47
@@ -14604,7 +14604,7 @@ The sections of the *Mishkan* discussed in this *parasha* include the ark for th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_In%20a%20Nutshell/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_In%20a%20Nutshell/r/5)
 
 
-*Why do you think it was important that the Israelites paid for the building of the* Mishkan*themselves?*
+*Why do you think it was important that the Israelites paid for the building of the* Mishkan *themselves?*
 
 
 
@@ -14928,7 +14928,7 @@ As babies we are entirely dependent on others to survive. We cry to demand feedi
 
 
 ***IT ONCE HAPPENED…***
-The Rebbe spent his time and effort providing for the needs of the poor woman. He performed the mitzva of *tzedaka*. Although this mitzva is normally a financial contribution, time is also a financial resource and is valuable, and volunteering time can also fall under this mitzva. This is also an example of the broader mitzva of *ḥesed* (kindness) or *gemilut ḥasadim* (acts of loving-kindness). While the message of the *Covenant Conversation* essay focuses on the *teruma* (donation) of the Israelites to building the *Mishkan*, the value is the same when it is giving of personal time and effort rather than just money.
+The Rebbe spent his time and effort providing for the needs of the poor woman. He performed the mitzva of *tzedaka*. Although this mitzva is normally a financial contribution, time is also a financial resource and is valuable, and volunteering time can also fall under this mitzva. This is also an example of the broader mitzva of *ḥesed* (kindness) or *gemilut ḥasadim* (acts of loving-kindness). While the message of the *Covenant & Conversation* essay focuses on the *teruma* (donation) of the Israelites to building the *Mishkan*, the value is the same when it is giving of personal time and effort rather than just money.
 
 
 ###### Covenant and Conversation Family Edition, Terumah, I; What Do We Receive When We Give? 40
@@ -15031,7 +15031,7 @@ We tend to forget how profound the concept of a synagogue was. Professor M. Ster
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_II%3B%20A%20Portable%20Home/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_II%3B%20A%20Portable%20Home/r/7)
 
 
-*1. What is the difference between the Temple in Jerusalem and your*beit knesset?
+*1. What is the difference between the Temple in Jerusalem and your* beit knesset?
 
 
 ###### Covenant and Conversation Family Edition, Terumah, II; A Portable Home 8
@@ -15096,7 +15096,7 @@ We tend to forget how profound the concept of a synagogue was. Professor M. Ster
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_II%3B%20A%20Portable%20Home/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_II%3B%20A%20Portable%20Home/r/15)
 
 
-*1. Do you think the* beit knesset*should be solemn and magnificent or intimate and lively? Which of these descriptions is most like your synagogue?*
+*1. Do you think the* beit knesset *should be solemn and magnificent or intimate and lively? Which of these descriptions is most like your synagogue?*
 
 
 ###### Covenant and Conversation Family Edition, Terumah, II; A Portable Home 16
@@ -15178,7 +15178,7 @@ After the destruction of the Second Temple Jews lived by an ancient and fundamen
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_II%3B%20A%20Portable%20Home/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Terumah,_II%3B%20A%20Portable%20Home/r/25)
 
 
-*1. If God “does not live in buildings but in the human heart,” then why build a*Mishkan, *Temple, or synagogue?*
+*1. If God “does not live in buildings but in the human heart,” then why build a* Mishkan, *Temple, or synagogue?*
 
 
 ###### Covenant and Conversation Family Edition, Terumah, II; A Portable Home 26
@@ -15350,7 +15350,7 @@ There are also some extra details about the *Mishkan* itself.
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_In%20a%20Nutshell/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_In%20a%20Nutshell/r/5)
 
 
-*Why do you think the Torah goes into so much detail about the* Mishkan*and the priests’ role there when we don’t have a* Mishkan *or a Temple today?*
+*Why do you think the Torah goes into so much detail about the* Mishkan *and the priests’ role there when we don’t have a* Mishkan *or a Temple today?*
 
 
 
@@ -15419,7 +15419,7 @@ The clue as to why these were made to be visually beautiful clothes is in the st
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_I%3B%20Dressing%20to%20Impress/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_I%3B%20Dressing%20to%20Impress/r/8)
 
 
-*1. Why do we need a physical framework like a*Mishkan *or a Temple (or even a synagogue) to worship God?*
+*1. Why do we need a physical framework like a* Mishkan *or a Temple (or even a synagogue) to worship God?*
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, I; Dressing to Impress 9
@@ -15638,7 +15638,7 @@ Art in Hebrew – *omanut* – has a semantic connection with emuna, “faith”
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_I%3B%20Dressing%20to%20Impress/r/35](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_I%3B%20Dressing%20to%20Impress/r/35)
 
 
-**“God’s Shadow,” *Covenant Conversation: Exodus*, *Vayak’hel***
+**“God’s Shadow,” *Covenant & Conversation: Exodus*, *Vayak’hel***
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, I; Dressing to Impress 36
@@ -15680,7 +15680,7 @@ What is Judaism’s approach to physical beauty?
 
 
 ***IN A NUTSHELL***
-There are two main approaches to this question. The first is that we believe that when *Mashiaḥ* comes, the Temple will be rebuilt, and the Temple service will be reinstated. All the details given in the Torah here and in other places will one day become of practical use once again. The second approach is that all these details remind us that God created a home for humanity here on earth, and we as a people spend a lot of time learning the details and putting care into making a home for His Presence, constructing first a *Mishkan*, then a *Beit HaMikdash*, and finally, all the synagogues that are painstakingly built by communities around the world today. Everything in the Torah is there to teach us important lessons. This *Covenant Conversation* essay is an example of an important lesson learned from the details of the priestly garments.
+There are two main approaches to this question. The first is that we believe that when *Mashiaḥ* comes, the Temple will be rebuilt, and the Temple service will be reinstated. All the details given in the Torah here and in other places will one day become of practical use once again. The second approach is that all these details remind us that God created a home for humanity here on earth, and we as a people spend a lot of time learning the details and putting care into making a home for His Presence, constructing first a *Mishkan*, then a *Beit HaMikdash*, and finally, all the synagogues that are painstakingly built by communities around the world today. Everything in the Torah is there to teach us important lessons. This *Covenant & Conversation* essay is an example of an important lesson learned from the details of the priestly garments.
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, I; Dressing to Impress 41
@@ -15706,7 +15706,7 @@ The way people dress can contribute to, or even create the atmosphere around the
 
 
 ***IT ONCE HAPPENED…***
-The narrator of this piece spends lot of time thinking through which clothes to take to camp. In the end, the clothes chosen were ones that expressed identity, gave confidence, and felt special. The link between this story and the message of the *Covenant Conversation* essay is that just as the priestly garments were important for the state of mind of the *kohanim* who wore them, and for those who watched the service, so too the clothes we choose to wear affect us and send a message, even if it is subconscious and subtle, to those around us.
+The narrator of this piece spends lot of time thinking through which clothes to take to camp. In the end, the clothes chosen were ones that expressed identity, gave confidence, and felt special. The link between this story and the message of the *Covenant & Conversation* essay is that just as the priestly garments were important for the state of mind of the *kohanim* who wore them, and for those who watched the service, so too the clothes we choose to wear affect us and send a message, even if it is subconscious and subtle, to those around us.
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, I; Dressing to Impress 44
@@ -15732,7 +15732,7 @@ We do this by investing in the physical aspects of our worship, such as our syna
 
 
 ***AROUND THE SHABBAT TABLE***
-Judaism is concerned with inner truth. Clothes have to do with surface, not depth; with the outward, not the inward; with appearance rather than truth. The Hebrew for “garment,” *b-g-d*, also means “betrayal,” and this *Covenant Conversation* essay lists several examples of clothing in biblical stories being used for deception and betrayal.
+Judaism is concerned with inner truth. Clothes have to do with surface, not depth; with the outward, not the inward; with appearance rather than truth. The Hebrew for “garment,” *b-g-d*, also means “betrayal,” and this *Covenant & Conversation* essay lists several examples of clothing in biblical stories being used for deception and betrayal.
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, I; Dressing to Impress 47
@@ -15801,7 +15801,7 @@ There is a debate in the Talmud about the lasting impact of that moment when Mos
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_II%3B%20Brothers%3B%20A%20Drama%20in%20Five%20Acts/r/6](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tetzaveh,_II%3B%20Brothers%3B%20A%20Drama%20in%20Five%20Acts/r/6)
 
 
-*1. Do you think Moshe’s name was removed from this* parasha*for his benefit, or for Aharon’s benefit?*
+*1. Do you think Moshe’s name was removed from this* parasha *for his benefit, or for Aharon’s benefit?*
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, II; Brothers; A Drama in Five Acts 7
@@ -16096,7 +16096,7 @@ While brotherly love is a natural and beautiful thing that exists everywhere, th
 
 
 ***FROM THE THOUGHT OF RABBI SACKS***
-Rabbi Sacks suggests in *Not in God’s Name* that we can understand the tension between Judaism and its daughter religions (Christianity and Islam) through the prism of sibling rivalry, and this can be learned from the strained relationships between Yitzḥak and Yishmael, and between Yaakov and Esav. In this *Covenant Conversation* essay he also suggests that all the sibling relationships in the book of Bereshit are models for our own relationships. Each one complex and at times difficult, yet each one came to reconciliation in the end. The ultimate sibling relationship is between Moshe and Aharon – no tensions, only love. This is the ideal to strive for.
+Rabbi Sacks suggests in *Not in God’s Name* that we can understand the tension between Judaism and its daughter religions (Christianity and Islam) through the prism of sibling rivalry, and this can be learned from the strained relationships between Yitzḥak and Yishmael, and between Yaakov and Esav. In this *Covenant & Conversation* essay he also suggests that all the sibling relationships in the book of Bereshit are models for our own relationships. Each one complex and at times difficult, yet each one came to reconciliation in the end. The ultimate sibling relationship is between Moshe and Aharon – no tensions, only love. This is the ideal to strive for.
 
 
 ###### Covenant and Conversation Family Edition, Tetzaveh, II; Brothers; A Drama in Five Acts 43
@@ -16189,7 +16189,7 @@ There is a strong connection between this *parasha* and Yom Kippur. Less than si
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/2](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/2)
 
 
-Moshe’s prayers, as recorded in the Torah, are brave. But the Midrash makes them more courageous still. The text introducing Moshe’s prayer begins with the Hebrew words “*Vayeḥal* *Moshe*” (Shemot 32:11). Normally this is translated as “Moshe besought, implored, entreated, pleaded, or attempted to pacify” God. However, *the same verb is used in the context of annulling or breaking a vow* (Bemidbar 30:3). On this basis the Sages suggest something truly remarkable:
+Moshe’s prayers, as recorded in the Torah, are brave. But the Midrash makes them more courageous still. The text introducing Moshe’s prayer begins with the Hebrew words “*Vayeḥal Moshe*” (Shemot 32:11). Normally this is translated as “Moshe besought, implored, entreated, pleaded, or attempted to pacify” God. However, *the same verb is used in the context of annulling or breaking a vow* (Bemidbar 30:3). On this basis the Sages suggest something truly remarkable:
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, I; Moshe Annuls a Vow 3
@@ -16197,7 +16197,7 @@ Moshe’s prayers, as recorded in the Torah, are brave. But the Midrash makes th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/3)
 
 
-“*Vayeḥal* *Moshe*” means “Moshe *cleared God of His vow*.” When the Israelites made the Golden Calf, Moshe asked God to forgive them, but God said, “I have already taken an oath that *whoever sacrifices to any god other than the Lord must be punished* (Shemot 22:19). I cannot withdraw what I have said.” Moshe replied, “Lord of the universe, You have given me the power to cancel oaths, for You taught me that one who takes an oath cannot break their word, but a scholar can release them from the promise. I hereby release You from Your vow” (abridged from Shemot Rabba 43:4).
+“*Vayeḥal Moshe*” means “Moshe *cleared God of His vow*.” When the Israelites made the Golden Calf, Moshe asked God to forgive them, but God said, “I have already taken an oath that *whoever sacrifices to any god other than the Lord must be punished* (Shemot 22:19). I cannot withdraw what I have said.” Moshe replied, “Lord of the universe, You have given me the power to cancel oaths, for You taught me that one who takes an oath cannot break their word, but a scholar can release them from the promise. I hereby release You from Your vow” (abridged from Shemot Rabba 43:4).
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, I; Moshe Annuls a Vow 4
@@ -16262,7 +16262,7 @@ According to the Sages, the original act of divine forgiveness on which Yom Kipp
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/11](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/11)
 
 
-*1. What do you think is the power of* Kol Nidrei*and Yom Kippur and how this experience had such an impact for him?*
+*1. What do you think is the power of* Kol Nidrei *and Yom Kippur and how this experience had such an impact for him?*
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, I; Moshe Annuls a Vow 12
@@ -16270,7 +16270,7 @@ According to the Sages, the original act of divine forgiveness on which Yom Kipp
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/12](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/12)
 
 
-*2. Is this similar to the experience of the “secret Jews” of Spain and Portugal, who came once a year on* Kol Nidrei*to annul their vows (see* Thinking More Deeply*)?*
+*2. Is this similar to the experience of the “secret Jews” of Spain and Portugal, who came once a year on* Kol Nidrei *to annul their vows (see* Thinking More Deeply*)?*
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, I; Moshe Annuls a Vow 13
@@ -16424,7 +16424,7 @@ Law without love is harsh, but love without law is anarchy and eventually turns 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_I%3B%20Moshe%20Annuls%20a%20Vow/r/31)
 
 
-***Ceremony Celebration*, Yom Kippur, 74**
+***Ceremony & Celebration*, Yom Kippur, 74**
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, I; Moshe Annuls a Vow 32
@@ -16790,7 +16790,7 @@ When I stand today in Jerusalem, or in a Jewish school, or see a Jewish couple u
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_II%3B%20A%20Stiff%20Necked%20People/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_II%3B%20A%20Stiff%20Necked%20People/r/31)
 
 
-*2. How is this text connected to the ideas in the rest of the*Covenant Conversation *essay?*
+*2. How is this text connected to the ideas in the rest of the* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, II; A Stiff Necked People 32
@@ -16815,7 +16815,7 @@ Why did the midrash suggest that the Purim story was the time when the Jews fina
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_II%3B%20A%20Stiff%20Necked%20People/r/34](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tisa,_II%3B%20A%20Stiff%20Necked%20People/r/34)
 
 
-How do the stories of Purim and modern Jewish history illustrate the main idea of this *Covenant Conversation* essay (as expressed by Rabbi Yitzchak Nissenbaum)?
+How do the stories of Purim and modern Jewish history illustrate the main idea of this *Covenant & Conversation* essay (as expressed by Rabbi Yitzchak Nissenbaum)?
 
 
 ###### Covenant and Conversation Family Edition, Ki Tisa, II; A Stiff Necked People 35
@@ -16930,7 +16930,7 @@ After the sin of the Golden Calf, Moshe gathers the people together and teaches 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayakhel,_In%20a%20Nutshell/r/2](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayakhel,_In%20a%20Nutshell/r/2)
 
 
-Previously, in *Parashat Teruma*, we read the instructions for building the *Mishkan*, and now in *Parashat* *Vayak’hel* the people follow the instructions and the *Mishkan* is actually built. The people give generous donations for the making of it, and we read about Betzalel and Oholiav, the chief architects and craftsmen, creating its various parts and making them beautiful.
+Previously, in *Parashat Teruma*, we read the instructions for building the *Mishkan*, and now in *Parashat Vayak’hel* the people follow the instructions and the *Mishkan* is actually built. The people give generous donations for the making of it, and we read about Betzalel and Oholiav, the chief architects and craftsmen, creating its various parts and making them beautiful.
 
 
 ###### Covenant and Conversation Family Edition, Vayakhel, In a Nutshell 3
@@ -17252,7 +17252,7 @@ Why do you think these two phenomena have the same Hebrew root (*k-h-l*)? Is the
 
 
 ***IN A NUTSHELL***
-In the next *parasha*, *Pekudei*, Rabbi Sacks connects Shabbat and the *Mishkan* as holy time (Shabbat) and holy space (the *Mishkan,* or the synagogue today); both are institutions where we can rest and take respite from the chaos of the world and connect to Hashem. The Rabbis in the Talmud connect Shabbat and the *Mishkan* and learn the categories of “work” (*melakha*) forbidden on Shabbat from the creative acts of work that contributed to the building of the *Mishkan*. But in this *Covenant Conversation* essay, Rabbi Sacks speaks about community and working as a team. The *Mishkan* was a project that brought the people together in teamwork, and Shabbat brings families and communities together each week also.
+In the next *parasha*, *Pekudei*, Rabbi Sacks connects Shabbat and the *Mishkan* as holy time (Shabbat) and holy space (the *Mishkan,* or the synagogue today); both are institutions where we can rest and take respite from the chaos of the world and connect to Hashem. The Rabbis in the Talmud connect Shabbat and the *Mishkan* and learn the categories of “work” (*melakha*) forbidden on Shabbat from the creative acts of work that contributed to the building of the *Mishkan*. But in this *Covenant & Conversation* essay, Rabbi Sacks speaks about community and working as a team. The *Mishkan* was a project that brought the people together in teamwork, and Shabbat brings families and communities together each week also.
 
 
 ###### Covenant and Conversation Family Edition, Vayakhel, I; Communities and Crowds 38
@@ -17552,7 +17552,7 @@ The Greeks, and many in the Western world who inherited their tradition, believe
 
 
 ***FROM THE THOUGHT OF RABBI SACKS***
-Judaism also recognises a dual epistemology. There are two ways of knowing. One is called*ḥokhma*, “wisdom,” the other is Torah, “teaching, instruction, law, guidance.” The difference was stated clearly by the Sages: “If you are told that there is wisdom among the nations, believe it. If you are told there is Torah among the nations, do not believe it” (Eikha Rabba 17).
+Judaism also recognises a dual epistemology. There are two ways of knowing. One is called *ḥokhma*, “wisdom,” the other is Torah, “teaching, instruction, law, guidance.” The difference was stated clearly by the Sages: “If you are told that there is wisdom among the nations, believe it. If you are told there is Torah among the nations, do not believe it” (Eikha Rabba 17).
 
 
 ###### Covenant and Conversation Family Edition, Vayakhel, II; The Beauty of Holiness or the Holiness of Beauty 29
@@ -18091,7 +18091,7 @@ There is another reality. **I believe that sacred time, Shabbat, and sacred spac
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pekudei,_I%3B%20The%20Blessed%20Power%20of%20Order/r/40](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pekudei,_I%3B%20The%20Blessed%20Power%20of%20Order/r/40)
 
 
-*What do Shabbat and the* Mishkan*have in common here?*
+*What do Shabbat and the* Mishkan *have in common here?*
 
 
 ###### Covenant and Conversation Family Edition, Pekudei, I; The Blessed Power of Order 41
@@ -18150,7 +18150,7 @@ How can we make order from chaos in our lives and in the world as a whole?
 
 
 ***IN A NUTSHELL***
-The Torah cares about our contributions. It focuses on the details to show the people in a good light, noting how generously they gave and how committed to this national project they were – it was important to them to actively help to build a Sanctuary for the worship of God. This was clearly in contrast with their behaviour surrounding the Golden Calf incident. God is interested in a partnership in redeeming the world, and if the *Mishkan* represents order in the world as an antidote to the chaos created by humankind (as Rabbi Sacks argues in this *Covenant Conversation* essay) then it is important that the people partner in its creation, and this was their contribution.
+The Torah cares about our contributions. It focuses on the details to show the people in a good light, noting how generously they gave and how committed to this national project they were – it was important to them to actively help to build a Sanctuary for the worship of God. This was clearly in contrast with their behaviour surrounding the Golden Calf incident. God is interested in a partnership in redeeming the world, and if the *Mishkan* represents order in the world as an antidote to the chaos created by humankind (as Rabbi Sacks argues in this *Covenant & Conversation* essay) then it is important that the people partner in its creation, and this was their contribution.
 
 
 ###### Covenant and Conversation Family Edition, Pekudei, I; The Blessed Power of Order 48
@@ -18167,7 +18167,7 @@ The question here is, why does the Torah pause the narrative (which should conti
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pekudei,_I%3B%20The%20Blessed%20Power%20of%20Order/r/49](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pekudei,_I%3B%20The%20Blessed%20Power%20of%20Order/r/49)
 
 
-The fact that God is not the main actor in this section of the Torah makes sense if the *Mishkan* is a *tikkun* for the Golden Calf (the people need to fix the mess they have created) and this also is an appropriate approach in the context of the message of this *Covenant Conversation* essay, which suggests that it is humankind who creates chaos, and the *Mishkan* represents the order necessary to fix this. It is fitting that it is the people who create the order that is a response to the chaos they have created.
+The fact that God is not the main actor in this section of the Torah makes sense if the *Mishkan* is a *tikkun* for the Golden Calf (the people need to fix the mess they have created) and this also is an appropriate approach in the context of the message of this *Covenant & Conversation* essay, which suggests that it is humankind who creates chaos, and the *Mishkan* represents the order necessary to fix this. It is fitting that it is the people who create the order that is a response to the chaos they have created.
 
 
 ###### Covenant and Conversation Family Edition, Pekudei, I; The Blessed Power of Order 50
@@ -18401,7 +18401,7 @@ The idea that a Jewish community could exist without a network of charitable pro
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pekudei,_II%3B%20On%20Jewish%20Character/r/22](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pekudei,_II%3B%20On%20Jewish%20Character/r/22)
 
 
-*“We are obligated to be more scrupulous in fulfilling the commandment of* tzedaka*than any other positive commandment because* tzedaka*is the sign of the righteous person, a descendant of Avraham our father, as it is said, ‘For I know him, that he will command his children…to do* tzedaka*’…. If someone is cruel and does not show mercy, there are sufficient grounds to suspect his lineage…. Whoever refuses to give charity is called ‘*belial*,’ the same term which is applied to idol worshippers* (*Hilkhot Mattenot Aniyim* 10:1–3).
+*“We are obligated to be more scrupulous in fulfilling the commandment of* tzedaka *than any other positive commandment because* tzedaka *is the sign of the righteous person, a descendant of Avraham our father, as it is said, ‘For I know him, that he will command his children…to do* tzedaka*’…. If someone is cruel and does not show mercy, there are sufficient grounds to suspect his lineage…. Whoever refuses to give charity is called ‘*belial*,’ the same term which is applied to idol worshippers* (*Hilkhot Mattenot Aniyim* 10:1–3).
 
 
 ###### Covenant and Conversation Family Edition, Pekudei, II; On Jewish Character 23
@@ -18756,7 +18756,7 @@ They were not criticising the institution of sacrifices. They were criticising s
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_I%3B%20The%20Prophetic%20View%20of%20Sacrifice/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_I%3B%20The%20Prophetic%20View%20of%20Sacrifice/r/14)
 
 
-*When asked why he made this decision, he answered that as a religious Jew, he was following the rule: “You are not permitted to oppress the working man because he’s poor and needy amongst your brethren and amongst the non-Jews in your community.” However, he went far beyond what the* halakha*required of him (and in fact this decision led to business difficulties for this textile mill) and in so doing he made a tremendous* kiddush Hashem *(sanctifying God’s name). Aaron from then on became known as “the mensch of Malden Mills.”*
+*When asked why he made this decision, he answered that as a religious Jew, he was following the rule: “You are not permitted to oppress the working man because he’s poor and needy amongst your brethren and amongst the non-Jews in your community.” However, he went far beyond what the* halakha *required of him (and in fact this decision led to business difficulties for this textile mill) and in so doing he made a tremendous* kiddush Hashem *(sanctifying God’s name). Aaron from then on became known as “the mensch of Malden Mills.”*
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, I; The Prophetic View of Sacrifice 15
@@ -18845,7 +18845,7 @@ To serve God is to serve humanity. That was the point made memorably by Mikha: �
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_I%3B%20The%20Prophetic%20View%20of%20Sacrifice/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_I%3B%20The%20Prophetic%20View%20of%20Sacrifice/r/25)
 
 
-Rambam said essentially the same at the end of *The* *Guide for the Perplexed* (III:54). He quotes Yirmeyahu: “‘Only in this should one glory: that they have the understanding to know Me, that I am the Lord, who exercises kindness, justice, and righteousness on earth, for in these I delight,’ says the Lord” (Yirmeya 9:23). To know God is to know what it is to act with kindness, justice, and righteousness.
+Rambam said essentially the same at the end of *The Guide for the Perplexed* (III:54). He quotes Yirmeyahu: “‘Only in this should one glory: that they have the understanding to know Me, that I am the Lord, who exercises kindness, justice, and righteousness on earth, for in these I delight,’ says the Lord” (Yirmeya 9:23). To know God is to know what it is to act with kindness, justice, and righteousness.
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, I; The Prophetic View of Sacrifice 26
@@ -18919,7 +18919,7 @@ What are the dangers of this form of worship (as highlighted by the prophets)?
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_I%3B%20The%20Prophetic%20View%20of%20Sacrifice/r/34](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_I%3B%20The%20Prophetic%20View%20of%20Sacrifice/r/34)
 
 
-What should be the focus of our worship of God (according to this *Covenant Conversation* essay)?
+What should be the focus of our worship of God (according to this *Covenant & Conversation* essay)?
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, I; The Prophetic View of Sacrifice 35
@@ -18979,7 +18979,7 @@ While the halakha (and civil law) did not require him to go to these lengths, he
 
 
 ***THINKING MORE DEEPLY***
-We are reluctant to answer this question and to elevate one type of mitzva above another. However, the message of this *Covenant Conversation* essay is that loving and honouring our fellow humans is in fact loving and honouring God. Interpersonal mitzvot have an added dimension of being a service of God as well.
+We are reluctant to answer this question and to elevate one type of mitzva above another. However, the message of this *Covenant & Conversation* essay is that loving and honouring our fellow humans is in fact loving and honouring God. Interpersonal mitzvot have an added dimension of being a service of God as well.
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, I; The Prophetic View of Sacrifice 42
@@ -19114,7 +19114,7 @@ When we see a wrong to be righted, a sickness to be healed, a need to be met, an
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_II%3B%20The%20Pursuit%20of%20Meaning/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_II%3B%20The%20Pursuit%20of%20Meaning/r/13)
 
 
-*1. Where in this story can you see the message contained in*The Core Idea?
+*1. Where in this story can you see the message contained in* The Core Idea?
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, II; The Pursuit of Meaning 14
@@ -19122,8 +19122,8 @@ When we see a wrong to be righted, a sickness to be healed, a need to be met, an
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_II%3B%20The%20Pursuit%20of%20Meaning/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayikra,_II%3B%20The%20Pursuit%20of%20Meaning/r/14)
 
 
-*2. In*Thinking More Deeply*below, we see the idea that “each of us is unique.... There are things only we can
-do.... For each of us God has a task.” How did Chava Lehman incorporate this idea into her work?*
+*2. In* Thinking More Deeply *below, we see the idea that “each of us is unique.... There are things only we can*
+*do.... For each of us God has a task.” How did Chava Lehman incorporate this idea into her work?*
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, II; The Pursuit of Meaning 15
@@ -19409,7 +19409,7 @@ Chava Lehman could see the potential in everyone. She believed that despite the 
 
 
 ***FROM THE THOUGHT OF RABBI SACKS***
-The journey of discovery to find one’s calling is a personal and unique process for each person. But inspiring people who have wisdom to share can help us with that process. While every one of these can become a catalyst for this process, the first three and the final one are particularly relevant. Rabbi Sacks himself decided to use the third one, “That where what we want to do meets what needs to be done, that is where God wants us to be,” as the conclusion to this *Covenant Conversation* essay.
+The journey of discovery to find one’s calling is a personal and unique process for each person. But inspiring people who have wisdom to share can help us with that process. While every one of these can become a catalyst for this process, the first three and the final one are particularly relevant. Rabbi Sacks himself decided to use the third one, “That where what we want to do meets what needs to be done, that is where God wants us to be,” as the conclusion to this *Covenant & Conversation* essay.
 
 
 ###### Covenant and Conversation Family Edition, Vayikra, II; The Pursuit of Meaning 50
@@ -19481,7 +19481,7 @@ The laws of the burnt and grain offerings, sin and guilt offerings, and peace of
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_In%20a%20Nutshell/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_In%20a%20Nutshell/r/4)
 
 
-*The root of the word for sacrifice* (korban)*means “to come close.” How do you think bringing God a sacrifice brings us closer to Him?*
+*The root of the word for sacrifice* (korban) *means “to come close.” How do you think bringing God a sacrifice brings us closer to Him?*
 
 
 
@@ -19575,7 +19575,7 @@ The Torah contains the details of *how* to do this, but only the *haftara* tells
 
 
 ***IT ONCE HAPPENED…***
-From the screenplay of the film of**** *Dead Poets Society:*
+From the screenplay of the film of *Dead Poets Society:*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 12
@@ -19583,7 +19583,7 @@ From the screenplay of the film of**** *Dead Poets Society:*
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/12](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/12)
 
 
-***Mr. Keating****: Gentlemen, open your texts to page 21 of the introduction. Mr. Perry, will you read the opening paragraph of the preface, entitled “Understanding Poetry”?*****
+***Mr. Keating**: Gentlemen, open your texts to page 21 of the introduction. Mr. Perry, will you read the opening paragraph of the preface, entitled “Understanding Poetry”?*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 13
@@ -19591,7 +19591,7 @@ From the screenplay of the film of**** *Dead Poets Society:*
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/13)
 
 
-***Perry****: “‘Understanding Poetry,’ by Dr. J. Evans Pritchard, Ph.D. To fully understand poetry, we must first be fluent with its meter, rhyme, and figures of speech. Then ask two questions: one, how artfully has the objective of the poem been rendered, and two, how important is that objective? Question one rates the poem’s perfection; question two rates its importance. And once these questions have been answered, determining a poem’s greatness becomes a relatively simple matter.*****
+***Perry**: “‘Understanding Poetry,’ by Dr. J. Evans Pritchard, Ph.D. To fully understand poetry, we must first be fluent with its meter, rhyme, and figures of speech. Then ask two questions: one, how artfully has the objective of the poem been rendered, and two, how important is that objective? Question one rates the poem’s perfection; question two rates its importance. And once these questions have been answered, determining a poem’s greatness becomes a relatively simple matter.*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 14
@@ -19607,7 +19607,7 @@ From the screenplay of the film of**** *Dead Poets Society:*
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/15](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/15)
 
 
-***Mr. Keating****: Now I want you to rip out that page. Go on, rip out the entire page. You heard me, rip it out. Rip it out! Rip! Be gone, J. Evans Pritchard, Ph.D. Rip. Shred. Tear. Rip it out!*****
+***Mr. Keating**: Now I want you to rip out that page. Go on, rip out the entire page. You heard me, rip it out. Rip it out! Rip! Be gone, J. Evans Pritchard, Ph.D. Rip. Shred. Tear. Rip it out!*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 16
@@ -19736,7 +19736,7 @@ Put priestly and prophetic voices together and we see that ritual is a training 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_I%3B%20Left%20and%20Right%20Brain%20Judaism/r/31)
 
 
-*What is the difference between left-brain and right-brain thinking, and what does this have to do with the priestly voice in the* parasha*and the prophetic voice in the* haftara*?*
+*What is the difference between left-brain and right-brain thinking, and what does this have to do with the priestly voice in the* parasha *and the prophetic voice in the* haftara*?*
 
 
 ###### Covenant and Conversation Family Edition, Tzav, I; Left and Right Brain Judaism 32
@@ -20119,7 +20119,7 @@ My joke about God supporting Manchester United has a serious point. What if the 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_II%3B%20Blood,%20Idolatry,%20and%20War/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tzav,_II%3B%20Blood,%20Idolatry,%20and%20War/r/31)
 
 
-**“Credo,”*The Times*, June 10, 2006**
+**“Credo,” *The Times*, June 10, 2006**
 
 
 ###### Covenant and Conversation Family Edition, Tzav, II; Blood, Idolatry, and War 32
@@ -20647,7 +20647,7 @@ The complex laws of Judaism are designed to prevent this from happening, and Nad
 
 
 ***IT ONCE HAPPENED…***
-Rabbi Sacks concludes this*Covenant Conversation* essay with the belief that we need to recover a sense of our limits. Humanity has lost their perspective on what is important in life, in our constant drive to build and develop our world and create more wealth. We have been arrogant and demonstrated hubris, as we progressed as a human race, believing technology and science could solve every problem and challenge. Our progress as a species has been magnificent, but it has sometimes been at the expense of our core values and we have lost a sense of the important things in life. The pandemic forced us to withdraw from the relentless race and helped us to take stock. In many ways, the world is healing itself (less pollution, for example), as humanity withdraws from it to some degree. While this may be temporary, we hope that the lessons we are learning will not be.
+Rabbi Sacks concludes this *Covenant & Conversation* essay with the belief that we need to recover a sense of our limits. Humanity has lost their perspective on what is important in life, in our constant drive to build and develop our world and create more wealth. We have been arrogant and demonstrated hubris, as we progressed as a human race, believing technology and science could solve every problem and challenge. Our progress as a species has been magnificent, but it has sometimes been at the expense of our core values and we have lost a sense of the important things in life. The pandemic forced us to withdraw from the relentless race and helped us to take stock. In many ways, the world is healing itself (less pollution, for example), as humanity withdraws from it to some degree. While this may be temporary, we hope that the lessons we are learning will not be.
 
 
 ###### Covenant and Conversation Family Edition, Shmini, I; Limits 42
@@ -20766,8 +20766,8 @@ The psychology behind these two conversations is fascinating. Moshe tries to com
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shmini,_II%3B%20Between%20Hope%20and%20Humanity/r/9](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shmini,_II%3B%20Between%20Hope%20and%20Humanity/r/9)
 
 
-*1. Were the words of Moshe to Aharon (regarding the death of his sons) inappropriate? If not, then was 
-Aharon wrong to refuse to be consoled by them?*
+*1. Were the words of Moshe to Aharon (regarding the death of his sons) inappropriate? If not, then was* 
+*Aharon wrong to refuse to be consoled by them?*
 
 
 ###### Covenant and Conversation Family Edition, Shmini, II; Between Hope and Humanity 10
@@ -20890,7 +20890,7 @@ I had expected that trauma would turn the survivors inward, making them suspicio
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shmini,_II%3B%20Between%20Hope%20and%20Humanity/r/24](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shmini,_II%3B%20Between%20Hope%20and%20Humanity/r/24)
 
 
-*1. How does this passage sum up the message contained in this* Covenant Conversation *essay?*
+*1. How does this passage sum up the message contained in this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Shmini, II; Between Hope and Humanity 25
@@ -21213,7 +21213,7 @@ Rambam, on the basis of rabbinic traditions, gives a brilliant account of why *t
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_I%3B%20Othello,%20Twitter,%20and%20Mildewed%20Walls/r/18](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_I%3B%20Othello,%20Twitter,%20and%20Mildewed%20Walls/r/18)
 
 
-*“It* [tzaraat]*was a sign and wonder among the Israelites to warn them against slanderous speaking. For if a man uttered slander, the walls of his house would suffer a change. If he repented, the house would again become clean. But if he continued in his wickedness until the house was torn down, leather objects in his house on which he sat or laid would suffer a change. If he repented, they would again become clean. But if he continued in his wickedness until they were burned, the garments which he wore would suffer a change. If he repented, they would again become clean. But if he continued in his wickedness until they were burned, his skin would suffer a change and he would become infected by* tzaraat*and be set apart and alone until he no more engaged in the conversation of the wicked which is scoffing and slander”* (*Hilkhot Tumat Tzaraat* 16:10).
+*“It* [tzaraat] *was a sign and wonder among the Israelites to warn them against slanderous speaking. For if a man uttered slander, the walls of his house would suffer a change. If he repented, the house would again become clean. But if he continued in his wickedness until the house was torn down, leather objects in his house on which he sat or laid would suffer a change. If he repented, they would again become clean. But if he continued in his wickedness until they were burned, the garments which he wore would suffer a change. If he repented, they would again become clean. But if he continued in his wickedness until they were burned, his skin would suffer a change and he would become infected by* tzaraat *and be set apart and alone until he no more engaged in the conversation of the wicked which is scoffing and slander”* (*Hilkhot Tumat Tzaraat* 16:10).
 
 
 ###### Covenant and Conversation Family Edition, Tazria, I; Othello, Twitter, and Mildewed Walls 19
@@ -21293,7 +21293,7 @@ WikiLeaks and other examples of whistleblowers often in the news aim at being to
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_I%3B%20Othello,%20Twitter,%20and%20Mildewed%20Walls/r/28](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_I%3B%20Othello,%20Twitter,%20and%20Mildewed%20Walls/r/28)
 
 
-*What can we learn from this message for our world, where social media is so ever-present (see* From the Thought of Rabbi Sacks*below)?*
+*What can we learn from this message for our world, where social media is so ever-present (see* From the Thought of Rabbi Sacks *below)?*
 
 
 ###### Covenant and Conversation Family Edition, Tazria, I; Othello, Twitter, and Mildewed Walls 29
@@ -21428,7 +21428,7 @@ Destructive speech can destroy lives and lead to a cycle of hate and devastation
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_I%3B%20Othello,%20Twitter,%20and%20Mildewed%20Walls/r/44](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_I%3B%20Othello,%20Twitter,%20and%20Mildewed%20Walls/r/44)
 
 
-*Tzaraat* is an example of a *midda kenegged midda* (measure for measure) approach to punishment. *Lashon* *hara* is spoken in whispers behind backs, but the punishment for it is highly public and impossible to cover up.
+*Tzaraat* is an example of a *midda kenegged midda* (measure for measure) approach to punishment. *Lashon hara* is spoken in whispers behind backs, but the punishment for it is highly public and impossible to cover up.
 
 
 
@@ -21594,7 +21594,7 @@ The angels were against the creation of humankind because they knew what humans 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_II%3B%20The%20Sacrifices%20of%20Childbirth/r/20](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_II%3B%20The%20Sacrifices%20of%20Childbirth/r/20)
 
 
-*2. Can you find the message of both* The Core Idea*and* Thinking More Deeply*in this story?*
+*2. Can you find the message of both* The Core Idea *and* Thinking More Deeply *in this story?*
 
 
 ###### Covenant and Conversation Family Edition, Tazria, II; The Sacrifices of Childbirth 21
@@ -21700,7 +21700,7 @@ This is also what the Bible means when it speaks of God as a parent. God is a no
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_II%3B%20The%20Sacrifices%20of%20Childbirth/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Tazria,_II%3B%20The%20Sacrifices%20of%20Childbirth/r/33)
 
 
-*1. How does this passage sum up the message contained in this* Covenant Conversation*essay?*
+*1. How does this passage sum up the message contained in this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Tazria, II; The Sacrifices of Childbirth 34
@@ -21856,7 +21856,7 @@ Rabbi Sacks mentions several examples of how this message is expressed in the bi
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_In%20a%20Nutshell/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_In%20a%20Nutshell/r/3)
 
 
-*The phenomenon of* tzaraat*no longer exists as far as we know. Why is it still important to learn about it in the Torah?*
+*The phenomenon of* tzaraat *no longer exists as far as we know. Why is it still important to learn about it in the Torah?*
 
 
 
@@ -21942,7 +21942,7 @@ In our day and age, social media has become a place overflowing with hateful spe
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/10)
 
 
-*So we wanted to say thank you. Not just because you are doing your job but because you give everyone a sense of peace. You are keeping the streets clean and safe. You are doing an amazing job by coming to work. We cannot live in a safe, clean city without you!**** So thank you! Like our police and medical teams, you are also superheroes!*
+*So we wanted to say thank you. Not just because you are doing your job but because you give everyone a sense of peace. You are keeping the streets clean and safe. You are doing an amazing job by coming to work. We cannot live in a safe, clean city without you! So thank you! Like our police and medical teams, you are also superheroes!*
 
 
 ###### Covenant and Conversation Family Edition, Metzora, I; Words That Heal 11
@@ -22127,7 +22127,7 @@ This entire issue of speech and its impact on people has become massively amplif
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/33)
 
 
-*A Beautiful Day in the Neighborhood* offers a fascinating commentary on an ancient debate in Judaism, one discussed by Rambam in the sixth of his *Eight Chapters*, as to which is greater, the*ḥasid*, the saint, the person who is naturally good, or *hamoshel benafsho*, one who is not naturally saintly at all but who practises self-restraint and suppresses the negative elements in their character. It is precisely this question, whose answer is not obvious, that gives the film its edge.
+*A Beautiful Day in the Neighborhood* offers a fascinating commentary on an ancient debate in Judaism, one discussed by Rambam in the sixth of his *Eight Chapters*, as to which is greater, the *ḥasid*, the saint, the person who is naturally good, or *hamoshel benafsho*, one who is not naturally saintly at all but who practises self-restraint and suppresses the negative elements in their character. It is precisely this question, whose answer is not obvious, that gives the film its edge.
 
 
 ###### Covenant and Conversation Family Edition, Metzora, I; Words That Heal 34
@@ -22135,7 +22135,7 @@ This entire issue of speech and its impact on people has become massively amplif
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/34](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/34)
 
 
-**I believe we need the laws of *lashon hara* now more than almost ever before.** Social media is awash with hate. The language of politics has become *ad hominem* and vile. We seem to have forgotten the messages that *Tazria* and *Metzora* teach: that**evil speech is a plague. It destroys relationships, rides roughshod over people’s feelings, debases the public square, turns politics into a jousting match between competing egos, and defiles all that is sacred about our common life. It need not be like this.**
+**I believe we need the laws of *lashon hara* now more than almost ever before.** Social media is awash with hate. The language of politics has become *ad hominem* and vile. We seem to have forgotten the messages that *Tazria* and *Metzora* teach: that **evil speech is a plague. It destroys relationships, rides roughshod over people’s feelings, debases the public square, turns politics into a jousting match between competing egos, and defiles all that is sacred about our common life. It need not be like this.**
 
 
 ###### Covenant and Conversation Family Edition, Metzora, I; Words That Heal 35
@@ -22159,7 +22159,7 @@ This entire issue of speech and its impact on people has become massively amplif
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/37](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/37)
 
 
-*Why is the message of* tzaraat*more relevant than ever today?*
+*Why is the message of* tzaraat *more relevant than ever today?*
 
 
 ###### Covenant and Conversation Family Edition, Metzora, I; Words That Heal 38
@@ -22176,7 +22176,7 @@ This is an extraordinary moment for the world, when a virus is sweeping across h
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/39](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_I%3B%20Words%20That%20Heal/r/39)
 
 
-**An online *shiur* on*Vayak’hel-Pekudei,* 5780**
+**An online *shiur* on *Vayak’hel-Pekudei,* 5780**
 
 
 ###### Covenant and Conversation Family Edition, Metzora, I; Words That Heal 40
@@ -22501,7 +22501,7 @@ Judaism emerged as an answer to a series of questions: How can finite human bein
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_II%3B%20The%20Power%20of%20Speech/r/26](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Metzora,_II%3B%20The%20Power%20of%20Speech/r/26)
 
 
-The answer is: through words, words that communicate, words that bind, words that honour the Divine Other and the human other. *Lashon* *hara*, “evil speech,” by poisoning language, destroys the very basis of the Judaic vision. When we speak disparagingly of others, we diminish them, we diminish ourselves, and we damage the very ecology of freedom.
+The answer is: through words, words that communicate, words that bind, words that honour the Divine Other and the human other. *Lashon hara*, “evil speech,” by poisoning language, destroys the very basis of the Judaic vision. When we speak disparagingly of others, we diminish them, we diminish ourselves, and we damage the very ecology of freedom.
 
 
 ###### Covenant and Conversation Family Edition, Metzora, II; The Power of Speech 27
@@ -22823,7 +22823,7 @@ But sexual offences have nothing to do with the land. They are *mitzvot hateluyo
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Achrei%20Mot,_I%3B%20Holy%20People,%20Holy%20Land/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Achrei%20Mot,_I%3B%20Holy%20People,%20Holy%20Land/r/13)
 
 
-*In his message to mark the first* yahrtzeit*of Rabbi Lord Sacks, President Herzog said, “Few figures in our history have shaped our global Jewish conversation as much as Rabbi Lord Jonathan Sacks,* zt”l*. His call for a Judaism engaged with the world, his appeal to respect the dignity of difference, his cry to heal the fractured world, all these have inspired me personally and so many Jews all around the world.”*
+*In his message to mark the first* yahrtzeit *of Rabbi Lord Sacks, President Herzog said, “Few figures in our history have shaped our global Jewish conversation as much as Rabbi Lord Jonathan Sacks,* zt”l*. His call for a Judaism engaged with the world, his appeal to respect the dignity of difference, his cry to heal the fractured world, all these have inspired me personally and so many Jews all around the world.”*
 
 
 ###### Covenant and Conversation Family Edition, Achrei Mot, I; Holy People, Holy Land 14
@@ -23091,7 +23091,7 @@ They can as individuals, modelling in an individual and personal way the values 
 
 
 **II. Thinking Fast and Slow**
-***THE CORE IDEA***
+ ***THE CORE IDEA***
 The central element of the Yom Kippur service, described in this *parasha*, is quite a mystery. There are two goats, identical in appearance, over which the high priest cast lots, sacrificing one as a sin offering and sending the other, the “scapegoat,” into the wilderness to die. Why must they be identical? And why cast lots (*goralot*) over them? Presumably, these elements were designed to inspire feelings of awe and repentance in the crowds that packed the Temple on the holiest day of the year, but how and in what way?
 
 
@@ -23213,7 +23213,7 @@ This story is based on the midrash found in *Bereshit Rabba* 63:6.
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Achrei%20Mot,_II%3B%20Thinking%20Fast%20and%20Slow/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Achrei%20Mot,_II%3B%20Thinking%20Fast%20and%20Slow/r/16)
 
 
-*1. What do you think the message of this midrash is? How is it connected to the message of this* Covenant Conversation*essay?*
+*1. What do you think the message of this midrash is? How is it connected to the message of this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Achrei Mot, II; Thinking Fast and Slow 17
@@ -23394,7 +23394,7 @@ While every person is no doubt more like one or the other of these two personali
 
 
 ***IT ONCE HAPPENED…***
-This famous midrash (quoted by Rashi on Bereshit 25:22) suggests that Yaakov and his descendants are inherently good, and holy, and interested in the Torah, and deeply inclined to connect to God through study and prayer, whereas Esav and his descendants have an inclination towards idolatry and, perhaps it even implies, evildoing (which is often central to pagan religions). The message of the *Covenant Conversation* essay also suggests that Yaakov and Esav have inherent inclinations within their personalities, but less related to good and evil and more related to the way they think and approach the world.
+This famous midrash (quoted by Rashi on Bereshit 25:22) suggests that Yaakov and his descendants are inherently good, and holy, and interested in the Torah, and deeply inclined to connect to God through study and prayer, whereas Esav and his descendants have an inclination towards idolatry and, perhaps it even implies, evildoing (which is often central to pagan religions). The message of the *Covenant & Conversation* essay also suggests that Yaakov and Esav have inherent inclinations within their personalities, but less related to good and evil and more related to the way they think and approach the world.
 
 
 ###### Covenant and Conversation Family Edition, Achrei Mot, II; Thinking Fast and Slow 39
@@ -23444,7 +23444,7 @@ Rabbinic texts often present Esav as an evil person. Perhaps the socio-historic 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Achrei%20Mot,_II%3B%20Thinking%20Fast%20and%20Slow/r/44](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Achrei%20Mot,_II%3B%20Thinking%20Fast%20and%20Slow/r/44)
 
 
-This can be summed up in the last paragraph of this *Covenant Conversation* essay: “Who am I? That is the question Yom Kippur forces us to ask. To be Yaakov, we have to release and relinquish the Esav within us, the impulsiveness that can lead us to sell our birthright for a bowl of soup, losing eternity in the pursuit of desire.”
+This can be summed up in the last paragraph of this *Covenant & Conversation* essay: “Who am I? That is the question Yom Kippur forces us to ask. To be Yaakov, we have to release and relinquish the Esav within us, the impulsiveness that can lead us to sell our birthright for a bowl of soup, losing eternity in the pursuit of desire.”
 
 
 
@@ -23770,7 +23770,7 @@ Love your neighbour. Love the stranger. Hear the cry of the otherwise unheard. L
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_I%3B%20Made%20with%20Love/r/36](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_I%3B%20Made%20with%20Love/r/36)
 
 
-**“Introduction,”*x***
+**“Introduction,” *x***
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, I; Made with Love 37
@@ -23958,7 +23958,7 @@ This is a radical idea. It is the democratisation of holiness. Just as in a demo
 
 
 ***IT ONCE HAPPENED…***
-*One Yom Kippur, a young boy who could not read came to the synagogue of the Baal Shem Tov with his father. They were desperately poor and his father could not afford to send the boy to school. He could not even read the siddur or follow the prayers. But the boy had a deep desire to join the community in their prayers and so accompanied his father to* shul*anyway. He sat down next to his father and closed his eyes tight, and whispered to Hashem, “I don’t know the prayers. All I know is the letters of the* Alef-Beit *that my father taught me. Please take the letters and turn them into the right words, to say what I feel in my heart.”*
+*One Yom Kippur, a young boy who could not read came to the synagogue of the Baal Shem Tov with his father. They were desperately poor and his father could not afford to send the boy to school. He could not even read the siddur or follow the prayers. But the boy had a deep desire to join the community in their prayers and so accompanied his father to* shul *anyway. He sat down next to his father and closed his eyes tight, and whispered to Hashem, “I don’t know the prayers. All I know is the letters of the* Alef-Beit *that my father taught me. Please take the letters and turn them into the right words, to say what I feel in my heart.”*
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, II; From Priest to People 10
@@ -23982,7 +23982,7 @@ This is a radical idea. It is the democratisation of holiness. Just as in a demo
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/12](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/12)
 
 
-*1. What do you think the message of this story is? How is it connected to the message of this* Covenant Conversation*essay?*
+*1. What do you think the message of this story is? How is it connected to the message of this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, II; From Priest to People 13
@@ -24055,7 +24055,7 @@ What is truly remarkable, however, is what happened after the biblical era and t
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/21](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/21)
 
 
-Torah study, once the speciality of the priesthood, became the right and obligation of everyone. Not everyone could wear the official crown of priesthood, but everyone could wear the crown of Torah. A *mamzer talmid ḥakham*, a Torah scholar of illegitimate birth, say the Sages, is greater than an*am haaretz kohen gadol,* an ignorant high priest. Out of the devastating tragedy of the loss of the Temple, the Sages created a religious and social order that came closer to the ideal of the people as “a kingdom of priests and a holy nation” than had ever previously been realised. But the first clue is to be found much earlier, in the opening of Vayikra 19: “Speak to the entire assembly of Israel and say to them, ‘Be holy because I, the Lord, your God, am holy.’”
+Torah study, once the speciality of the priesthood, became the right and obligation of everyone. Not everyone could wear the official crown of priesthood, but everyone could wear the crown of Torah. A *mamzer talmid ḥakham*, a Torah scholar of illegitimate birth, say the Sages, is greater than an *am haaretz kohen gadol,* an ignorant high priest. Out of the devastating tragedy of the loss of the Temple, the Sages created a religious and social order that came closer to the ideal of the people as “a kingdom of priests and a holy nation” than had ever previously been realised. But the first clue is to be found much earlier, in the opening of Vayikra 19: “Speak to the entire assembly of Israel and say to them, ‘Be holy because I, the Lord, your God, am holy.’”
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, II; From Priest to People 22
@@ -24146,7 +24146,7 @@ Do you think that to be equal, everyone needs to have equal wealth?
 
 
 ***THE CORE IDEA***
-Holiness means to be separated and elevated. The root of the Hebrew word *k-d-sh* literally means “separated.” The message of this *Covenant Conversation* essay is that all people can be holy in their everyday lives, through separating themselves and their actions, elevating them to a higher good, connecting them to the Divine. Our lives can be holy in the way we dress, plant our fields, carry out justice, conduct our business, and the way we protect and care for the weak in our community and society at large. We can also be holy in the way we interact with our friends and family, conduct ourselves at work or in school, and how we behave when we walk down the street or when we play sports.
+Holiness means to be separated and elevated. The root of the Hebrew word *k-d-sh* literally means “separated.” The message of this *Covenant & Conversation* essay is that all people can be holy in their everyday lives, through separating themselves and their actions, elevating them to a higher good, connecting them to the Divine. Our lives can be holy in the way we dress, plant our fields, carry out justice, conduct our business, and the way we protect and care for the weak in our community and society at large. We can also be holy in the way we interact with our friends and family, conduct ourselves at work or in school, and how we behave when we walk down the street or when we play sports.
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, II; From Priest to People 33
@@ -24179,7 +24179,7 @@ Despite this little boy being very young, uneducated, and unfamiliar with the pr
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/36](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/36)
 
 
-The answer to this question should be yes. The message of the *Covenant Conversation* essay, and the story, is that every single person, no matter their age or education or experience, can approach and connect to God, and regular Torah study and daily prayers are one important way to practise and strengthen our connection to Him. Also see *Around the Shabbat Table*, answer 2.
+The answer to this question should be yes. The message of the *Covenant & Conversation* essay, and the story, is that every single person, no matter their age or education or experience, can approach and connect to God, and regular Torah study and daily prayers are one important way to practise and strengthen our connection to Him. Also see *Around the Shabbat Table*, answer 2.
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, II; From Priest to People 37
@@ -24196,7 +24196,7 @@ Socialism (especially communism as a political system based on the values of soc
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/38](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Kedoshim,_II%3B%20From%20Priest%20to%20People/r/38)
 
 
-Judaism approaches this in both philosophical and practical ways. The message of this *Covenant Conversation* essay is an example – all people are considered equal when it comes to holiness and standing in the eyes of God. All humans are created in the image of God, and this is the source of the “inalienable rights” they have to dignity in society. However, philosophies and ideas are never enough to protect values in society in a practical way. So Judaism protects this core value in its ethical code on which society must be built – such as the laws of charity and business, as well as other civil and social laws, such as the laws of slander and the protection of the weak in society.
+Judaism approaches this in both philosophical and practical ways. The message of this *Covenant & Conversation* essay is an example – all people are considered equal when it comes to holiness and standing in the eyes of God. All humans are created in the image of God, and this is the source of the “inalienable rights” they have to dignity in society. However, philosophies and ideas are never enough to protect values in society in a practical way. So Judaism protects this core value in its ethical code on which society must be built – such as the laws of charity and business, as well as other civil and social laws, such as the laws of slander and the protection of the weak in society.
 
 
 ###### Covenant and Conversation Family Edition, Kedoshim, II; From Priest to People 39
@@ -24451,7 +24451,7 @@ Rabbi Akiva dissents from Rabbi Eliezer’s view and says that a sukka is what i
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_I%3B%20Radical%20Uncertainty/r/21](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_I%3B%20Radical%20Uncertainty/r/21)
 
 
-If a sukka represents the Clouds of Glory – the view of Rabbi Eliezer – then it celebrates God’s miracle. If it represents nothing other than a sukka itself – Rabbi Akiva’s view – then it celebrates the *human* *miracle of faith*.
+If a sukka represents the Clouds of Glory – the view of Rabbi Eliezer – then it celebrates God’s miracle. If it represents nothing other than a sukka itself – Rabbi Akiva’s view – then it celebrates the *human miracle of faith*.
 
 
 ###### Covenant and Conversation Family Edition, Emor, I; Radical Uncertainty 22
@@ -24580,7 +24580,7 @@ Faith is not certainty. It is the courage to live with uncertainty. It is not kn
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_I%3B%20Radical%20Uncertainty/r/37](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_I%3B%20Radical%20Uncertainty/r/37)
 
 
-**Ten Paths to God*– Faith: Love as Loyalty,* 3**
+**Ten Paths to God *– Faith: Love as Loyalty,* 3**
 
 
 ###### Covenant and Conversation Family Edition, Emor, I; Radical Uncertainty 38
@@ -24622,7 +24622,7 @@ What message do you think the festival of Sukkot has for us, now, in uncertain t
 
 
 ***IN A NUTSHELL***
-Pesaḥ commemorates the Exodus from Egypt and the barley harvest. Shavuot celebrates the giving of the Torah and the wheat harvest. Sukkot recalls the forty years spent dwelling in booths in the wilderness, and the ingathering of the crops at the end of the harvest season. Sukkot is the odd one out here because it is not linked to a miracle-based event in history. This is explored further in this *Covenant Conversation* essay.
+Pesaḥ commemorates the Exodus from Egypt and the barley harvest. Shavuot celebrates the giving of the Torah and the wheat harvest. Sukkot recalls the forty years spent dwelling in booths in the wilderness, and the ingathering of the crops at the end of the harvest season. Sukkot is the odd one out here because it is not linked to a miracle-based event in history. This is explored further in this *Covenant & Conversation* essay.
 
 
 ###### Covenant and Conversation Family Edition, Emor, I; Radical Uncertainty 43
@@ -24719,7 +24719,7 @@ Shabbat is none of these things. It has no fixed date on the calendar. It is not
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_II%3B%20Three%20Versions%20of%20Shabbat/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_II%3B%20Three%20Versions%20of%20Shabbat/r/3)
 
 
-This strange way of describing Shabbat can be understood better if we look at the context in which it appears, in the chapters of the Torah that speak about holiness (Vayikra 18–27). The radical claim made in these chapters is that holiness, a term normally reserved for God, can be acquired by human beings when they act like God. The festivals are to Shabbat like the Sanctuary is to the universe. Both are humanly constructed versions of something holy created by God. By inviting human beings to create a Sanctuary and fix the monthly and yearly calendar, God gives us the dignity of a holiness we can acquire actively as co-creators with God, not just receive passively as a gift. When they appear in Vayikra,*mikra kodesh* and*mo’ed* have an extra meaning that they do not have in other places because they hint at the opening verse of the book: “He called (*Vayikra*) to Moshe, and the Lord spoke to him in the Tent of Meeting (*Ohel Mo’ed*), saying…” (Vayikra 1:1). The focus is on *mikra* as “call” and *mo’ed* as “meeting.” When the Torah uses these words uniquely in this chapter to apply to Shabbat as well as the festivals, it is focusing on the encounter between God and humanity in the arena of time. Whether it is God’s call to us or ours to Him, whether God initiates the meeting or we do, holy time becomes a still point in the turning world when lover and beloved, Creator and creation, “make time” for one another and know one another in the special form of knowledge we call love.
+This strange way of describing Shabbat can be understood better if we look at the context in which it appears, in the chapters of the Torah that speak about holiness (Vayikra 18–27). The radical claim made in these chapters is that holiness, a term normally reserved for God, can be acquired by human beings when they act like God. The festivals are to Shabbat like the Sanctuary is to the universe. Both are humanly constructed versions of something holy created by God. By inviting human beings to create a Sanctuary and fix the monthly and yearly calendar, God gives us the dignity of a holiness we can acquire actively as co-creators with God, not just receive passively as a gift. When they appear in Vayikra, *mikra kodesh* and *mo’ed* have an extra meaning that they do not have in other places because they hint at the opening verse of the book: “He called (*Vayikra*) to Moshe, and the Lord spoke to him in the Tent of Meeting (*Ohel Mo’ed*), saying…” (Vayikra 1:1). The focus is on *mikra* as “call” and *mo’ed* as “meeting.” When the Torah uses these words uniquely in this chapter to apply to Shabbat as well as the festivals, it is focusing on the encounter between God and humanity in the arena of time. Whether it is God’s call to us or ours to Him, whether God initiates the meeting or we do, holy time becomes a still point in the turning world when lover and beloved, Creator and creation, “make time” for one another and know one another in the special form of knowledge we call love.
 
 
 ###### Covenant and Conversation Family Edition, Emor, II; Three Versions of Shabbat 4
@@ -24760,7 +24760,7 @@ This strange way of describing Shabbat can be understood better if we look at th
 
 
 ***IT ONCE HAPPENED…***
-*Rabbi Joseph D. Soloveitchik once said: On Yom Tov each Jew was commanded to come close to the* Shekhina*(Divine Presence); this is the mitzva of* aliya laregel*, the festival pilgrimage. A Jew would step out from his home and walk to Jerusalem in search of the* Shekhina*. But Yom Tov is not the home of the* Shekhina*. The Torah did not tell a Jew to make a pilgrimage to Jerusalem on Shabbat, because there is no need. On Shabbat the* Shekhina*knocks on our door. All we have to do is let Her in!*
+*Rabbi Joseph D. Soloveitchik once said: On Yom Tov each Jew was commanded to come close to the* Shekhina *(Divine Presence); this is the mitzva of* aliya laregel*, the festival pilgrimage. A Jew would step out from his home and walk to Jerusalem in search of the* Shekhina*. But Yom Tov is not the home of the* Shekhina*. The Torah did not tell a Jew to make a pilgrimage to Jerusalem on Shabbat, because there is no need. On Shabbat the* Shekhina *knocks on our door. All we have to do is let Her in!*
 
 
 ###### Covenant and Conversation Family Edition, Emor, II; Three Versions of Shabbat 9
@@ -24849,7 +24849,7 @@ We now understand why the Torah contains three distinct accounts of Shabbat. The
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_II%3B%20Three%20Versions%20of%20Shabbat/r/19](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_II%3B%20Three%20Versions%20of%20Shabbat/r/19)
 
 
-In revelation, God calls to the people. That is why the middle book of the Torah, which more than any other represents *Torat Kohanim*, “the law of the priests,” begins with the word “*Vayikra*,” “And He called.” It is also why Shabbat is, uniquely here, included in the days “which you shall proclaim (*tikre’u*) as sacred convocations (*mikra’ei* *kodesh*),” with the double emphasis on the verb *k-r-a,* “to call.” Shabbat is the day in which, in the stillness of rest and the silence of the soul, we hear the *Vayikra* of God.
+In revelation, God calls to the people. That is why the middle book of the Torah, which more than any other represents *Torat Kohanim*, “the law of the priests,” begins with the word “*Vayikra*,” “And He called.” It is also why Shabbat is, uniquely here, included in the days “which you shall proclaim (*tikre’u*) as sacred convocations (*mikra’ei kodesh*),” with the double emphasis on the verb *k-r-a,* “to call.” Shabbat is the day in which, in the stillness of rest and the silence of the soul, we hear the *Vayikra* of God.
 
 
 ###### Covenant and Conversation Family Edition, Emor, II; Three Versions of Shabbat 20
@@ -24948,7 +24948,7 @@ The cycle of the week, culminating with Shabbat, was something created by God du
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_II%3B%20Three%20Versions%20of%20Shabbat/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Emor,_II%3B%20Three%20Versions%20of%20Shabbat/r/31)
 
 
-This radical idea (discussed in “From Priest to People,” the *Covenant Conversation* essay for *Parashat Kedoshim*) is the message of the book of Vayikra and the Torah as a whole. We can be holy by acting in a manner similar to God. We achieve this by observing the mitzvot. In fact, the Torah tells us that all of humankind are created in the image of God (Bereshit 1:26–27) and have the potential for holiness.
+This radical idea (discussed in “From Priest to People,” the *Covenant & Conversation* essay for *Parashat Kedoshim*) is the message of the book of Vayikra and the Torah as a whole. We can be holy by acting in a manner similar to God. We achieve this by observing the mitzvot. In fact, the Torah tells us that all of humankind are created in the image of God (Bereshit 1:26–27) and have the potential for holiness.
 
 
 ###### Covenant and Conversation Family Edition, Emor, II; Three Versions of Shabbat 32
@@ -25660,7 +25660,7 @@ The supreme expression of the American faith was the Declaration of Independence
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Behar,_II%3B%20Evolution%20or%20Revolution%3F/r/27](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Behar,_II%3B%20Evolution%20or%20Revolution%3F/r/27)
 
 
-*2. Do you think there is a connection between slavery and racism? How can the ideas explored in this* Covenant Conversation*essay address racism in society today?*
+*2. Do you think there is a connection between slavery and racism? How can the ideas explored in this* Covenant & Conversation *essay address racism in society today?*
 
 
 ###### Covenant and Conversation Family Edition, Behar, II; Evolution or Revolution? 28
@@ -25702,7 +25702,7 @@ The Torah had zero tolerance for idolatry. Why not for slavery also?
 
 
 ***THE CORE IDEA***
-The language Rabbi Sacks uses in the *Covenant Conversation* essay leaves us with no doubt. “Slavery is wrong. It is an assault on the human condition. To be ‘in the image of God’ means to be summoned to a life of freedom. The very idea of the sovereignty of God means that He alone has claim to the service of humankind. Those who are God’s servants may not be slaves to anyone else.” This leaves us with the question, which he explores here, why does the Torah not abolish slavery completely?
+The language Rabbi Sacks uses in the *Covenant & Conversation* essay leaves us with no doubt. “Slavery is wrong. It is an assault on the human condition. To be ‘in the image of God’ means to be summoned to a life of freedom. The very idea of the sovereignty of God means that He alone has claim to the service of humankind. Those who are God’s servants may not be slaves to anyone else.” This leaves us with the question, which he explores here, why does the Torah not abolish slavery completely?
 
 
 ###### Covenant and Conversation Family Edition, Behar, II; Evolution or Revolution? 33
@@ -25710,7 +25710,7 @@ The language Rabbi Sacks uses in the *Covenant Conversation* essay leaves us wit
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Behar,_II%3B%20Evolution%20or%20Revolution%3F/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Behar,_II%3B%20Evolution%20or%20Revolution%3F/r/33)
 
 
-History seems to support Rambam’s approach. Take American society as an example. While America was founded in 1776 on the lofty goals of dignity and freedom for all men (see *From the* *Thought of Rabbi Sacks*), slavery was only abolished after the Civil War (1861–1865), women were only granted the right to vote in 1920, Native Americans were only granted citizenship and voting rights in 1924, and protection of voter registration and voting for racial minorities (allowing non-whites full voting rights) was only legislated in 1965. Many would argue that to this day, there is still unacceptable racism in American society.
+History seems to support Rambam’s approach. Take American society as an example. While America was founded in 1776 on the lofty goals of dignity and freedom for all men (see *From the Thought of Rabbi Sacks*), slavery was only abolished after the Civil War (1861–1865), women were only granted the right to vote in 1920, Native Americans were only granted citizenship and voting rights in 1924, and protection of voter registration and voting for racial minorities (allowing non-whites full voting rights) was only legislated in 1965. Many would argue that to this day, there is still unacceptable racism in American society.
 
 
 ###### Covenant and Conversation Family Edition, Behar, II; Evolution or Revolution? 34
@@ -25808,7 +25808,7 @@ Idolatry is one of the three cardinal sins in Judaism, for which one must even s
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bechukotai,_In%20a%20Nutshell/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bechukotai,_In%20a%20Nutshell/r/3)
 
 
-*How can this* parasha*give us hope?*
+*How can this* parasha *give us hope?*
 
 
 
@@ -26430,7 +26430,7 @@ The deepest difference between linear and covenantal time is that whereas the fi
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bechukotai,_II%3B%20The%20Birth%20of%20Hope/r/30](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bechukotai,_II%3B%20The%20Birth%20of%20Hope/r/30)
 
 
-*1. What is* covenantal time*and how does it lead to hope?*
+*1. What is* covenantal time *and how does it lead to hope?*
 
 
 ###### Covenant and Conversation Family Edition, Bechukotai, II; The Birth of Hope 31
@@ -26602,7 +26602,7 @@ The duties of the priestly family of Kehat (Moshe, Aharon, and Miriam’s family
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_In%20a%20Nutshell/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_In%20a%20Nutshell/r/5)
 
 
-*Why do you think the Torah gives us so many details about life in the* midbar*(the desert)?*
+*Why do you think the Torah gives us so many details about life in the* midbar *(the desert)?*
 
 
 
@@ -26948,7 +26948,7 @@ While one might think that life in the desert is not relevant to us in the twent
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_I%3B%20Egalitarian%20Society,%20Jewish%20Style/r/42](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_I%3B%20Egalitarian%20Society,%20Jewish%20Style/r/42)
 
 
-the structure of life, and the stories that happened to the people during this time. These lessons are timeless and relevant to every generation. They are expressions of Torah values that our lives today must also be based on. The concept of the Torah as an educational text connects to the theme of this *Covenant Conversation* essay, which is the importance of education as a value.
+the structure of life, and the stories that happened to the people during this time. These lessons are timeless and relevant to every generation. They are expressions of Torah values that our lives today must also be based on. The concept of the Torah as an educational text connects to the theme of this *Covenant & Conversation* essay, which is the importance of education as a value.
 
 
 ###### Covenant and Conversation Family Edition, Bamidbar, I; Egalitarian Society, Jewish Style 43
@@ -27037,7 +27037,7 @@ Equality of all people was a central core value of Judaism from its inception. A
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/2](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/2)
 
 
-The answer lies in the phrase the Torah uses to describe the act of counting: “*se’u* *et* *rosh*,” literally, to “lift the head.” This is a strange, indirect expression. Biblical Hebrew contains many verbs meaning “to count”: *limnot*, *lifkod*, *lispor*, *laḥshov*. Why does the Torah not use one of these words, choosing instead the roundabout expression, “lift the heads” of the people?
+The answer lies in the phrase the Torah uses to describe the act of counting: “*se’u et rosh*,” literally, to “lift the head.” This is a strange, indirect expression. Biblical Hebrew contains many verbs meaning “to count”: *limnot*, *lifkod*, *lispor*, *laḥshov*. Why does the Torah not use one of these words, choosing instead the roundabout expression, “lift the heads” of the people?
 
 
 ###### Covenant and Conversation Family Edition, Bamidbar, II; Leading a Nation of Individuals 3
@@ -27110,7 +27110,7 @@ There is therefore a danger, when counting a nation, that each individual will f
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/11](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/11)
 
 
-*Marie Nahmias, affectionately called Mamo (“mother” in Tunisian- accented French) by all who know her, spent her youth hiding from Nazis during the German occupation of Tunisia. She was then forced to flee from Arab pogroms against the Jews of Tunisia, and so she arrived in Israel as a young woman with no money or prospects. She lived a life of poverty in those early years, forced to reside in* maabarot*(tented camps), as the government desperately tried to develop enough housing to meet the needs of the hundreds of thousands of Jewish refugees who were arriving. She settled in the northern town of Afula, married and raised eight children there, and struggled to make ends meet.*
+*Marie Nahmias, affectionately called Mamo (“mother” in Tunisian- accented French) by all who know her, spent her youth hiding from Nazis during the German occupation of Tunisia. She was then forced to flee from Arab pogroms against the Jews of Tunisia, and so she arrived in Israel as a young woman with no money or prospects. She lived a life of poverty in those early years, forced to reside in* maabarot *(tented camps), as the government desperately tried to develop enough housing to meet the needs of the hundreds of thousands of Jewish refugees who were arriving. She settled in the northern town of Afula, married and raised eight children there, and struggled to make ends meet.*
 
 
 ###### Covenant and Conversation Family Edition, Bamidbar, II; Leading a Nation of Individuals 12
@@ -27150,7 +27150,7 @@ There is therefore a danger, when counting a nation, that each individual will f
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/16)
 
 
-*1. How does the life of Mamo embody the value of the message of this*Covenant Conversation*essay?*
+*1. How does the life of Mamo embody the value of the message of this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Bamidbar, II; Leading a Nation of Individuals 17
@@ -27240,7 +27240,7 @@ Judaism is about the miracle of unity that celebrates diversity.
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/27](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Bamidbar,_II%3B%20Leading%20a%20Nation%20of%20Individuals/r/27)
 
 
-*1. What does Rabbi Sacks mean by the term “the dignity of difference” and how is this connected to this* Covenant Conversation*essay?*
+*1. What does Rabbi Sacks mean by the term “the dignity of difference” and how is this connected to this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Bamidbar, II; Leading a Nation of Individuals 28
@@ -27683,7 +27683,7 @@ Hence our answers to the questions: Why the *kohanim*? Because their ethic empha
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_I%3B%20The%20Ethic%20of%20Love/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_I%3B%20The%20Ethic%20of%20Love/r/33)
 
 
-*Why did God choose the* kohanim*to be the ones to deliver His blessing to the people?*
+*Why did God choose the* kohanim *to be the ones to deliver His blessing to the people?*
 
 
 ###### Covenant and Conversation Family Edition, Nasso, I; The Ethic of Love 34
@@ -27871,7 +27871,7 @@ The contradiction is this: Judaism strongly believes that God can be found in th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_II%3B%20Sages%20and%20Saints/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_II%3B%20Sages%20and%20Saints/r/7)
 
 
-*1. Why do you think a person might wish to voluntarily abstain from these things and become a*nazir?
+*1. Why do you think a person might wish to voluntarily abstain from these things and become a* nazir?
 
 
 ###### Covenant and Conversation Family Edition, Nasso, II; Sages and Saints 8
@@ -27944,7 +27944,7 @@ Rambam lived a life of contrasts. We know from his writings that he longed for s
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_II%3B%20Sages%20and%20Saints/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_II%3B%20Sages%20and%20Saints/r/16)
 
 
-*2. In* Thinking More Deeply*below we see that Rambam had both a positive and negative view of the nazir. Can you see these reflected in his lifestyle?*
+*2. In* Thinking More Deeply *below we see that Rambam had both a positive and negative view of the nazir. Can you see these reflected in his lifestyle?*
 
 
 ###### Covenant and Conversation Family Edition, Nasso, II; Sages and Saints 17
@@ -28074,7 +28074,7 @@ In the light of this we begin to understand the moral force of monotheism. The b
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_II%3B%20Sages%20and%20Saints/r/32](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nasso,_II%3B%20Sages%20and%20Saints/r/32)
 
 
-*1. Did the* nazir*believe in a form of dualism?*
+*1. Did the* nazir *believe in a form of dualism?*
 
 
 ###### Covenant and Conversation Family Edition, Nasso, II; Sages and Saints 33
@@ -28261,7 +28261,7 @@ In the last scene of the *parasha*, Moshe’s own sister and brother speak *lash
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_In%20a%20Nutshell/r/6](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_In%20a%20Nutshell/r/6)
 
 
-*Why do you think Miriam’s punishment for speaking* lashon hara*was isolation?*
+*Why do you think Miriam’s punishment for speaking* lashon hara *was isolation?*
 
 
 
@@ -28298,7 +28298,7 @@ Then comes a big anti-climax. The people start complaining. Soon we read:
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/4)
 
 
-*“The rabble with them began to crave other food, and again the Israelites started wailing and said, ‘If only we had meat to eat! We remember the fish we ate in Egypt at no cost* –**** *also the cucumbers, melons, leeks, onions, and garlic. But now we have lost our appetite; we never see anything but this manna!’”* (Bemidbar 11:4–6).
+*“The rabble with them began to crave other food, and again the Israelites started wailing and said, ‘If only we had meat to eat! We remember the fish we ate in Egypt at no cost* – *also the cucumbers, melons, leeks, onions, and garlic. But now we have lost our appetite; we never see anything but this manna!’”* (Bemidbar 11:4–6).
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, I; Loneliness and Faith 5
@@ -28322,7 +28322,7 @@ There was something monstrous about this behaviour of the people and it caused M
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_I%3B%20Loneliness%20and%20Faith/r/7)
 
 
-*“He asked the Lord, ‘Why have You brought this trouble on Your servant? What have I done to displease You that You put the burden of all these people on me? Did I conceive all these people? Did I give birth to them?…**** I cannot carry all these people by myself; the burden is too heavy for me. If this is how You are going to treat me, please go ahead and kill me* –**** *if I have found favour in Your eyes* –**** *and do not let me face my own ruin’”* (Bemidbar 11:11–15).
+*“He asked the Lord, ‘Why have You brought this trouble on Your servant? What have I done to displease You that You put the burden of all these people on me? Did I conceive all these people? Did I give birth to them?… I cannot carry all these people by myself; the burden is too heavy for me. If this is how You are going to treat me, please go ahead and kill me* – *if I have found favour in Your eyes* – *and do not let me face my own ruin’”* (Bemidbar 11:11–15).
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, I; Loneliness and Faith 8
@@ -28371,7 +28371,7 @@ But what we must also remember is that it was this loneliness that allowed Moshe
 
 
 ***IT ONCE HAPPENED…***
-*Sometimes, in times of crisis, a sense of helplessness sets in. This feeling ran deep for so many during the Covid-19 pandemic, as millions of people around the globe were forced to isolate themselves in their own homes. Thomas Moore, a ninety-nine-year-old former British Army officer (popularly known as Captain Tom) was desperate to do something to help, despite being forced into quarantine in his home. So he decided to raise much-needed funds for NHS Charities Together* *which supports the National Health Service and its heroic medical teams who were risking their lives every day to look after the people of Britain. He set up a fundraising page online.*
+*Sometimes, in times of crisis, a sense of helplessness sets in. This feeling ran deep for so many during the Covid-19 pandemic, as millions of people around the globe were forced to isolate themselves in their own homes. Thomas Moore, a ninety-nine-year-old former British Army officer (popularly known as Captain Tom) was desperate to do something to help, despite being forced into quarantine in his home. So he decided to raise much-needed funds for NHS Charities Together which supports the National Health Service and its heroic medical teams who were risking their lives every day to look after the people of Britain. He set up a fundraising page online.*
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, I; Loneliness and Faith 14
@@ -28591,7 +28591,7 @@ What opportunities for spiritual and moral growth have you had during periods of
 
 
 ***IN A NUTSHELL***
-Speaking *lashon hara* attacks the core foundation of community – trust. So, for a certain amount of time, the guilty party must separate themselves from the community and go into isolation. They must spend time reflecting on their place in the community, and how they can redeem themselves and contribute positively going forwards. This is somewhat connected to the main message of this *Covenant Conversation* essay, which suggests that time in isolation can lead to spiritual and moral growth.
+Speaking *lashon hara* attacks the core foundation of community – trust. So, for a certain amount of time, the guilty party must separate themselves from the community and go into isolation. They must spend time reflecting on their place in the community, and how they can redeem themselves and contribute positively going forwards. This is somewhat connected to the main message of this *Covenant & Conversation* essay, which suggests that time in isolation can lead to spiritual and moral growth.
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, I; Loneliness and Faith 41
@@ -28720,7 +28720,7 @@ These are two different ways of existing and relating to the world. A camp is br
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_II%3B%20Camp%20and%20Congregation/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_II%3B%20Camp%20and%20Congregation/r/7)
 
 
-*1. Do the Jewish people more resemble a* maḥaneh*or an* edah*?*
+*1. Do the Jewish people more resemble a* maḥaneh *or an* edah*?*
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, II; Camp and Congregation 8
@@ -28777,7 +28777,7 @@ These are two different ways of existing and relating to the world. A camp is br
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_II%3B%20Camp%20and%20Congregation/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Beha%27alotcha,_II%3B%20Camp%20and%20Congregation/r/14)
 
 
-*1. Where in Rabbi Soloveitchik’s own life can you see his experience of the dual nature of the Jewish people as both* maĥaneh*and*edah?
+*1. Where in Rabbi Soloveitchik’s own life can you see his experience of the dual nature of the Jewish people as both* maĥaneh *and* edah?
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, II; Camp and Congregation 15
@@ -29000,7 +29000,7 @@ When the Israelites entered the covenant of Sinai, they became an *edah* and a c
 
 
 ***AROUND THE SHABBAT TABLE***
-There are more than likely both aspects of *maḥaneh* and *edah* in all societies. But in the *Covenant Conversation* essay “Camp and Congregation,” Rabbi Sacks suggests that America and the Jewish people are perhaps the only two examples of nations created from the outset as communities of faith.
+There are more than likely both aspects of *maḥaneh* and *edah* in all societies. But in the *Covenant & Conversation* essay “Camp and Congregation,” Rabbi Sacks suggests that America and the Jewish people are perhaps the only two examples of nations created from the outset as communities of faith.
 
 
 ###### Covenant and Conversation Family Edition, Beha'alotcha, II; Camp and Congregation 42
@@ -30056,7 +30056,7 @@ That is why the Sages contrasted Koraḥ and his fellow rebels with the schools 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Korach,_I%3B%20How%20Not%20to%20Argue/r/27](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Korach,_I%3B%20How%20Not%20to%20Argue/r/27)
 
 
-This is a beautiful portrait of the rabbinic ideal: we learn by listening to the views of our opponents, at times even before our own. **I believe that what is happening at universities, turning the pursuit of truth into the pursuit of power, silencing, demonising, and no-platforming those with whom people disagree, is the Koraḥ phenomenon of our time, and it is very dangerous indeed.** **An old Latin motto says that to secure justice, *audi alteram partem*, “Listen to the other side.” It is through listening to the other side that we walk the path to truth.**
+This is a beautiful portrait of the rabbinic ideal: we learn by listening to the views of our opponents, at times even before our own. **I believe that what is happening at universities, turning the pursuit of truth into the pursuit of power, silencing, demonising, and no-platforming those with whom people disagree, is the Koraḥ phenomenon of our time, and it is very dangerous indeed. An old Latin motto says that to secure justice, *audi alteram partem*, “Listen to the other side.” It is through listening to the other side that we walk the path to truth.**
 
 
 ###### Covenant and Conversation Family Edition, Korach, I; How Not to Argue 28
@@ -31498,7 +31498,7 @@ There are a lot of questions raised here. In essence, we are asking: what did th
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Balak,_I%3B%20The%20Hidden%20Meaning%20of%20the%20Bilam%20Story/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Balak,_I%3B%20The%20Hidden%20Meaning%20of%20the%20Bilam%20Story/r/13)
 
 
-*2. Before you look at the answer (found in*Thinking More Deeply*), what do you think the message of this story is?*
+*2. Before you look at the answer (found in* Thinking More Deeply*), what do you think the message of this story is?*
 
 
 ###### Covenant and Conversation Family Edition, Balak, I; The Hidden Meaning of the Bilam Story 14
@@ -31644,7 +31644,7 @@ Where in the Torah does God express this love? *In the blessings of Bilam*. That
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Balak,_I%3B%20The%20Hidden%20Meaning%20of%20the%20Bilam%20Story/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Balak,_I%3B%20The%20Hidden%20Meaning%20of%20the%20Bilam%20Story/r/31)
 
 
-Bilam is the most unlikely vehicle for God’s blessings. But that is God’s way. He chose an aged, infertile couple to be the grandparents of the Jewish people. He chose a man who couldn’t speak to be His voice. He chose Bilam, who hated Israel, to be the messenger of His love. Moshe explains: “The Lord your God would not listen to Bilam but turned the curse into a blessing for you, *because the Lord* *your God loves you*.”
+Bilam is the most unlikely vehicle for God’s blessings. But that is God’s way. He chose an aged, infertile couple to be the grandparents of the Jewish people. He chose a man who couldn’t speak to be His voice. He chose Bilam, who hated Israel, to be the messenger of His love. Moshe explains: “The Lord your God would not listen to Bilam but turned the curse into a blessing for you, *because the Lord your God loves you*.”
 
 
 ###### Covenant and Conversation Family Edition, Balak, I; The Hidden Meaning of the Bilam Story 32
@@ -31736,7 +31736,7 @@ Hatred of people who are different from ourselves is unfortunately very common. 
 
 
 ***THE CORE IDEA***
-The Torah is not a history textbook. Neither is it a book of laws or a philosophical treatise. The Torah is all of these and none of these. It does not present a comprehensive account of this period of Jewish history, and its aim is not merely to teach us what happened. We cannot guess why God chose to include some historical narratives in the Torah and leave others out (for example, much of the forty years of wandering in the desert is not presented in the Torah at all). Each narrative included is there to teach a moral truth of some sort. The subject of this *Covenant Conversation* essay is the moral truth behind the story of Bilam and Balak, and why this story was included in the Torah.
+The Torah is not a history textbook. Neither is it a book of laws or a philosophical treatise. The Torah is all of these and none of these. It does not present a comprehensive account of this period of Jewish history, and its aim is not merely to teach us what happened. We cannot guess why God chose to include some historical narratives in the Torah and leave others out (for example, much of the forty years of wandering in the desert is not presented in the Torah at all). Each narrative included is there to teach a moral truth of some sort. The subject of this *Covenant & Conversation* essay is the moral truth behind the story of Bilam and Balak, and why this story was included in the Torah.
 
 
 ###### Covenant and Conversation Family Edition, Balak, I; The Hidden Meaning of the Bilam Story 43
@@ -32003,7 +32003,7 @@ To be a Jew is to continue the journey our ancestors began, to build a world tha
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Balak,_II%3B%20Not%20Reckoned%20Among%20the%20Nations/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Balak,_II%3B%20Not%20Reckoned%20Among%20the%20Nations/r/25)
 
 
-**Ten Paths to God*– Identity: On Being a Jew,* 3**
+**Ten Paths to God *– Identity: On Being a Jew,* 3**
 
 
 ###### Covenant and Conversation Family Edition, Balak, II; Not Reckoned Among the Nations 26
@@ -32261,7 +32261,7 @@ But God was pleased with Pinḥas, so why do the Rabbis criticise his actions? H
 
 
 ***IT ONCE HAPPENED…***
-*Together with his government, the authoritarian leader made many decisions that imposed hardships on the citizens of his country* *for years. He enforced a curfew on the nation, controlling the hours when people could move around freely. He rationed food, limiting families to the basic foodstuffs, much less than they were used to. He enlisted every man who was able to fight, young and old alike, into the army. Ultimately, he sent thousands to their death.*
+*Together with his government, the authoritarian leader made many decisions that imposed hardships on the citizens of his country for years. He enforced a curfew on the nation, controlling the hours when people could move around freely. He rationed food, limiting families to the basic foodstuffs, much less than they were used to. He enlisted every man who was able to fight, young and old alike, into the army. Ultimately, he sent thousands to their death.*
 
 
 ###### Covenant and Conversation Family Edition, Pinchas, I; Moral vs; Political Decisions 10
@@ -32515,7 +32515,7 @@ The story is intentionally written ambiguously, allowing the reader to, at first
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pinchas,_I%3B%20Moral%20vs%3B%20Political%20Decisions/r/40](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pinchas,_I%3B%20Moral%20vs%3B%20Political%20Decisions/r/40)
 
 
-Now that we know that the story is about Winston Churchill, who led the battle against the despotic Hitler and the evil of Nazism, saving the free world, we can see that these acts caused necessary hardships in order to ensure the greater long-term good for the British people and for the world. This connects to the message of the *Covenant Conversation* essay in the following way: The decisions Churchill took, if he were an individual, would have been morally wrong. It was unjust to cause suffering to the British people in this way. However, these were difficult political decisions taken by a government on behalf of its citizens, in order to protect them.
+Now that we know that the story is about Winston Churchill, who led the battle against the despotic Hitler and the evil of Nazism, saving the free world, we can see that these acts caused necessary hardships in order to ensure the greater long-term good for the British people and for the world. This connects to the message of the *Covenant & Conversation* essay in the following way: The decisions Churchill took, if he were an individual, would have been morally wrong. It was unjust to cause suffering to the British people in this way. However, these were difficult political decisions taken by a government on behalf of its citizens, in order to protect them.
 
 
 ###### Covenant and Conversation Family Edition, Pinchas, I; Moral vs; Political Decisions 41
@@ -32869,7 +32869,7 @@ As H. G. Wells noted in his *Outline of History*, “The Jewish religion, becaus
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pinchas,_II%3B%20The%20Crown%20All%20Can%20Wear/r/39](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pinchas,_II%3B%20The%20Crown%20All%20Can%20Wear/r/39)
 
 
-***Ceremony Celebration*, 279**
+***Ceremony & Celebration*, 279**
 
 
 ###### Covenant and Conversation Family Edition, Pinchas, II; The Crown All Can Wear 40
@@ -32885,7 +32885,7 @@ As H. G. Wells noted in his *Outline of History*, “The Jewish religion, becaus
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pinchas,_II%3B%20The%20Crown%20All%20Can%20Wear/r/41](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Pinchas,_II%3B%20The%20Crown%20All%20Can%20Wear/r/41)
 
 
-*1. What is the link between Ezra and Neḥemya and Shimon Ben Shetaḥ, and how does it connect to Judaism’s egalitarian tradition explored in this* Covenant Conversation*essay?*
+*1. What is the link between Ezra and Neḥemya and Shimon Ben Shetaḥ, and how does it connect to Judaism’s egalitarian tradition explored in this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Pinchas, II; The Crown All Can Wear 42
@@ -33049,7 +33049,7 @@ Two tribes, Reuven and Gad, together with half the tribe of Menashe, then ask pe
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_In%20a%20Nutshell/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_In%20a%20Nutshell/r/4)
 
 
-*Why is Moshe disappointed by the request of these tribes and what might it have to do with the other subject of the* parasha*(vows and oaths)?*
+*Why is Moshe disappointed by the request of these tribes and what might it have to do with the other subject of the* parasha *(vows and oaths)?*
 
 
 
@@ -33183,7 +33183,7 @@ But there is a deeper reason. The Israelites were nearing the land. They were ab
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_I%3B%20Keeping%20Our%20Word/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_I%3B%20Keeping%20Our%20Word/r/16)
 
 
-*2. How does marriage as a commitment connect to the message of this Covenant Conversation essay?*
+*2. How does marriage as a commitment connect to the message of this Covenant & Conversation essay?*
 
 
 ###### Covenant and Conversation Family Edition, Matot, I; Keeping Our Word 17
@@ -33453,7 +33453,7 @@ The commitment of marriage is ultimately just words. The couple pledge to each o
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_I%3B%20Keeping%20Our%20Word/r/49](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_I%3B%20Keeping%20Our%20Word/r/49)
 
 
-In the words of Rabbi Sacks from this *Covenant Conversation* essay, “Words create moral obligations, and moral obligations, undertaken responsibly and honoured faithfully, create the possibility of a free society.” While he is not referring to marriage, but rather vows and oaths in particular and commitment and trust in general, marriage is an example of a moral obligation taken with words. A free and just society is built on words that lead to trust and commitment, just as a marriage is.
+In the words of Rabbi Sacks from this *Covenant & Conversation* essay, “Words create moral obligations, and moral obligations, undertaken responsibly and honoured faithfully, create the possibility of a free society.” While he is not referring to marriage, but rather vows and oaths in particular and commitment and trust in general, marriage is an example of a moral obligation taken with words. A free and just society is built on words that lead to trust and commitment, just as a marriage is.
 
 
 ###### Covenant and Conversation Family Edition, Matot, I; Keeping Our Word 50
@@ -33621,7 +33621,7 @@ The arrangement of the nouns is crucial. The men of Reuven and Gad put property 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_II%3B%20Priorities/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Matot,_II%3B%20Priorities/r/16)
 
 
-*2. How is this story connected to the message of the* Covenant Conversation*essay (see also* Thinking More Deeply*)?*
+*2. How is this story connected to the message of the* Covenant & Conversation *essay (see also* Thinking More Deeply*)?*
 
 
 ###### Covenant and Conversation Family Edition, Matot, II; Priorities 17
@@ -33961,7 +33961,7 @@ Note that this is a halakhic ruling, containing an important message. Judaism ap
 
 
 ***IT ONCE HAPPENED…***
-*Rabbi Nachum Rabinovitch, zt”l, achieved much in the world of Torah education. He was a community rabbi in South Carolina and Toronto, principal of Jews’ College in London, and rosh yeshiva of Yeshivat Birkat Moshe in Israel. He was also a world-renowned* posek*of halakha and wrote many responsa. His knowledge of the entire rabbinic literature was comprehensive, and yet he was also well known for his mastery over almost every secular discipline, especially the sciences.*
+*Rabbi Nachum Rabinovitch, zt”l, achieved much in the world of Torah education. He was a community rabbi in South Carolina and Toronto, principal of Jews’ College in London, and rosh yeshiva of Yeshivat Birkat Moshe in Israel. He was also a world-renowned* posek *of halakha and wrote many responsa. His knowledge of the entire rabbinic literature was comprehensive, and yet he was also well known for his mastery over almost every secular discipline, especially the sciences.*
 
 
 ###### Covenant and Conversation Family Edition, Masei, I; My Teacher; In Memoriam 10
@@ -34001,7 +34001,7 @@ Note that this is a halakhic ruling, containing an important message. Judaism ap
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_I%3B%20My%20Teacher%3B%20In%20Memoriam/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_I%3B%20My%20Teacher%3B%20In%20Memoriam/r/14)
 
 
-*1. Why do you think Rav Rabinovitch was happy teaching young children the* Alef-Beit*when he knew so much more?*
+*1. Why do you think Rav Rabinovitch was happy teaching young children the* Alef-Beit *when he knew so much more?*
 
 
 ###### Covenant and Conversation Family Edition, Masei, I; My Teacher; In Memoriam 15
@@ -34026,7 +34026,7 @@ There are moments when divine providence touches you on the shoulder and makes y
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_I%3B%20My%20Teacher%3B%20In%20Memoriam/r/17](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_I%3B%20My%20Teacher%3B%20In%20Memoriam/r/17)
 
 
-For technical reasons, I have to write my essays for the *Covenant Conversation* series many weeks in advance. I had come to *Mattot-Masei*, and had decided to write about the cities of refuge, but I wasn’t sure which aspect to focus on. Suddenly, overwhelmingly, I felt an instinct to write about one very unusual law: *If a student was exiled to a city of refuge, his teacher was exiled with him (*see*The Core Idea).*
+For technical reasons, I have to write my essays for the *Covenant & Conversation* series many weeks in advance. I had come to *Mattot-Masei*, and had decided to write about the cities of refuge, but I wasn’t sure which aspect to focus on. Suddenly, overwhelmingly, I felt an instinct to write about one very unusual law: *If a student was exiled to a city of refuge, his teacher was exiled with him (*see *The Core Idea).*
 
 
 ###### Covenant and Conversation Family Edition, Masei, I; My Teacher; In Memoriam 18
@@ -34257,7 +34257,7 @@ Learning Torah is a basic requirement for every Jew. Rambam says that a teacher 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_I%3B%20My%20Teacher%3B%20In%20Memoriam/r/45](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_I%3B%20My%20Teacher%3B%20In%20Memoriam/r/45)
 
 
-Rabbi Sacks shares with us many things that he learned from his teacher in this *Covenant Conversation* essay. These include the breadth of his Torah and secular knowledge, intellectual rigour, utilising every moment life offers us, practical rabbinical skills, ethical values, and perhaps most critical was that he taught him the importance of teachers, and of teaching Torah whenever you can.
+Rabbi Sacks shares with us many things that he learned from his teacher in this *Covenant & Conversation* essay. These include the breadth of his Torah and secular knowledge, intellectual rigour, utilising every moment life offers us, practical rabbinical skills, ethical values, and perhaps most critical was that he taught him the importance of teachers, and of teaching Torah whenever you can.
 
 
 ###### Covenant and Conversation Family Edition, Masei, I; My Teacher; In Memoriam 46
@@ -34415,7 +34415,7 @@ Yehudah Halevi and Ramban both describe what we might call mystical geography. T
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_II%3B%20The%20Religious%20Significance%20of%20Israel/r/18](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Masei,_II%3B%20The%20Religious%20Significance%20of%20Israel/r/18)
 
 
-*1. How does this story describe the unique nature of the land of Israel? How does this compare to the explanations found in* The Core Idea*and* Thinking More Deeply*?*
+*1. How does this story describe the unique nature of the land of Israel? How does this compare to the explanations found in* The Core Idea *and* Thinking More Deeply*?*
 
 
 ###### Covenant and Conversation Family Edition, Masei, II; The Religious Significance of Israel 19
@@ -34689,7 +34689,7 @@ Then he moves on to more recent events, retelling the stories of their battles a
 
 
 **I. The First Follower**
-***THE CORE IDEA***
+ ***THE CORE IDEA***
 In the last month of his life, Moshe gathered the people and taught them the laws they were to keep and reminded them of their history since the Exodus. The book of Devarim is a record of these speeches to them. Almost immediately he retells the episode of the spies, as this is the main reason the people’s parents were not allowed to enter the land. He wanted the new generation to learn the lesson of that episode and carry it with them always. They needed faith and courage. Perhaps that has always been part of what it means to be a Jew.
 
 
@@ -34795,7 +34795,7 @@ Which brings us to our **third question**: Why does Moshe seem to now blame the 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Devarim,_I%3B%20The%20First%20Follower/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Devarim,_I%3B%20The%20First%20Follower/r/14)
 
 
-*Ilana consulted with David, her* segan*(assistant head of camp), and then she decided to open this up to the team of madrikhim. As a team they discussed ideas, weighing the pros and cons of each suggested approach, and thinking through which best reflected the values that were at the heart of the camp.*
+*Ilana consulted with David, her* segan *(assistant head of camp), and then she decided to open this up to the team of madrikhim. As a team they discussed ideas, weighing the pros and cons of each suggested approach, and thinking through which best reflected the values that were at the heart of the camp.*
 
 
 ###### Covenant and Conversation Family Edition, Devarim, I; The First Follower 15
@@ -35160,7 +35160,7 @@ That is how Devarim begins – “Moshe began to explain this law” (1:5). The 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Devarim,_II%3B%20The%20Teacher%20as%20Hero/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Devarim,_II%3B%20The%20Teacher%20as%20Hero/r/8)
 
 
-*2. Why do you think Moshe is known to us as* Moshe Rabbeinu,*“Moshe our teacher,” rather than as any of the other roles he played?*
+*2. Why do you think Moshe is known to us as* Moshe Rabbeinu, *“Moshe our teacher,” rather than as any of the other roles he played?*
 
 
 ###### Covenant and Conversation Family Edition, Devarim, II; The Teacher as Hero 9
@@ -35645,7 +35645,7 @@ This law is not about land ownership as such. In general, a landowner has the ri
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vaetchanan,_I%3B%20The%20Infinite%20Game/r/17](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vaetchanan,_I%3B%20The%20Infinite%20Game/r/17)
 
 
-*“Exactly,” said his father with a smile. “This is just what Hashem is asking of us. Not only to keep the rules, which are the mitzvot, but also to always do ‘the right thing,’ which sometimes requires more. In the end Arsenal did do the right thing. The team and their manager Arsène**** Wenger were upset by the misunderstanding, and wanted to play the game under fairer conditions, so they offered a rematch. This had never happened in the history of the FA Cup. And Arsenal won the rematch and progressed to the next round, although sadly they lost in the semi-final, so this year’s team has already gone one better. Let’s hope they win it for you on your bar mitzva!”*
+*“Exactly,” said his father with a smile. “This is just what Hashem is asking of us. Not only to keep the rules, which are the mitzvot, but also to always do ‘the right thing,’ which sometimes requires more. In the end Arsenal did do the right thing. The team and their manager Arsène Wenger were upset by the misunderstanding, and wanted to play the game under fairer conditions, so they offered a rematch. This had never happened in the history of the FA Cup. And Arsenal won the rematch and progressed to the next round, although sadly they lost in the semi-final, so this year’s team has already gone one better. Let’s hope they win it for you on your bar mitzva!”*
 
 
 ###### Covenant and Conversation Family Edition, Vaetchanan, I; The Infinite Game 18
@@ -35833,7 +35833,7 @@ Why does the Torah need to add the extra command to “do what is right”?
 
 
 ***IN A NUTSHELL***
-This question reflects an age-old debate – do we need to have the correct focus and intention when we perform mitzvot? Or is just fulfilling the act of the mitzva enough? Which is primary in Judaism, belief or practice? The context of the *Shema* in our *parasha*, included immediately after the Ten Commandments, seems to suggest that loving (and obviously believing in) God is important when practising mitzvot. This connects to the message of the *Covenant Conversation* essay. The morality that is expected beyond practice – going beyond the letter of the law – is more likely to come from the motivation of love of God than commitment to following the laws of Judaism for their own sake.
+This question reflects an age-old debate – do we need to have the correct focus and intention when we perform mitzvot? Or is just fulfilling the act of the mitzva enough? Which is primary in Judaism, belief or practice? The context of the *Shema* in our *parasha*, included immediately after the Ten Commandments, seems to suggest that loving (and obviously believing in) God is important when practising mitzvot. This connects to the message of the *Covenant & Conversation* essay. The morality that is expected beyond practice – going beyond the letter of the law – is more likely to come from the motivation of love of God than commitment to following the laws of Judaism for their own sake.
 
 
 ###### Covenant and Conversation Family Edition, Vaetchanan, I; The Infinite Game 41
@@ -36342,7 +36342,7 @@ The phrase is strange. The relationship between God and Israel is defined by the
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/3](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/3)
 
 
-A covenant is essentially mutual. Two people or two groups promise something to one another and enter into this mutual agreement, the covenant. This is how it was defined by God at Mount Sinai: “Now if you obey Me fully and keep My covenant, then out of all nations you will be My treasured possession, for all the earth is Mine” (Shemot 19:5). This means:*If* you are My people, I will be your God. *If* you serve Me, I will bless you. Every covenant has an “if-then” quality to it.
+A covenant is essentially mutual. Two people or two groups promise something to one another and enter into this mutual agreement, the covenant. This is how it was defined by God at Mount Sinai: “Now if you obey Me fully and keep My covenant, then out of all nations you will be My treasured possession, for all the earth is Mine” (Shemot 19:5). This means: *If* you are My people, I will be your God. *If* you serve Me, I will bless you. Every covenant has an “if-then” quality to it.
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 4
@@ -36374,7 +36374,7 @@ A covenant is essentially mutual. Two people or two groups promise something to 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/7)
 
 
-*2. Why does God show* ḥesed*in cases where it is undeserved?*
+*2. Why does God show* ḥesed *in cases where it is undeserved?*
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 8
@@ -36447,7 +36447,7 @@ A covenant is essentially mutual. Two people or two groups promise something to 
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/16)
 
 
-*2. Why was* ḥesed*so important during the time of Covid-19?*
+*2. Why was* ḥesed *so important during the time of Covid-19?*
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 17
@@ -36552,7 +36552,7 @@ That is covenant. *Ḥesed*, in contrast, has no “if-then” quality. It is gi
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/29](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/29)
 
 
-The verses in our *parasha* *sound* conditional: “If you pay attention to these laws…then the Lord your God will keep the *brit* and the *ḥesed*.” This suggests that we will be shown *ḥesed* if we deserve it, but if not, not. But it isn’t so. At the end of the curses in *Beḥukotai*, God says: “Yet in spite of this, when they are in the land of their enemies,*I will not reject them* *or abhor them so as to destroy them completely, breaking My covenant with them*: I am the Lord their God.”
+The verses in our *parasha sound* conditional: “If you pay attention to these laws…then the Lord your God will keep the *brit* and the *ḥesed*.” This suggests that we will be shown *ḥesed* if we deserve it, but if not, not. But it isn’t so. At the end of the curses in *Beḥukotai*, God says: “Yet in spite of this, when they are in the land of their enemies, *I will not reject them or abhor them so as to destroy them completely, breaking My covenant with them*: I am the Lord their God.”
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 30
@@ -36568,7 +36568,7 @@ God will never break the covenant, even if we do, because of His *ḥesed*. Tana
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/31](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/31)
 
 
-**I believe that *ḥesed* is the highest achievement of the moral life.** It is what Rut did for Naomi, and Boaz for Rut, and from that kindness came David, Israel’s greatest king.**** Reciprocal altruism – I do this for you, and you do this for me – is universal among social animals. *Ḥesed* is not. In *ḥesed* God created the universe. **In *ḥesed* we create moments of moral beauty that bring joy and hope where there was darkness and despair.**
+**I believe that *ḥesed* is the highest achievement of the moral life.** It is what Rut did for Naomi, and Boaz for Rut, and from that kindness came David, Israel’s greatest king. Reciprocal altruism – I do this for you, and you do this for me – is universal among social animals. *Ḥesed* is not. In *ḥesed* God created the universe. **In *ḥesed* we create moments of moral beauty that bring joy and hope where there was darkness and despair.**
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 32
@@ -36584,7 +36584,7 @@ God will never break the covenant, even if we do, because of His *ḥesed*. Tana
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/33](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_I%3B%20The%20Covenant%20and%20the%20Love/r/33)
 
 
-*Why is* ḥesed*a higher moral value than* mishpat*(law) or* tzedaka*(justice)?*
+*Why is* ḥesed *a higher moral value than* mishpat *(law) or* tzedaka *(justice)?*
 
 
 ###### Covenant and Conversation Family Edition, Eikev, I; The Covenant and the Love 34
@@ -37132,7 +37132,7 @@ While it is important to have faith in God and show gratitude for the role He pl
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_II%3B%20The%20Politics%20of%20Memory/r/51](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Eikev,_II%3B%20The%20Politics%20of%20Memory/r/51)
 
 
-From the ideas contained in this *Covenant Conversation* essay, there can be two possible approaches to this question. Firstly, this could be because the Jewish people have never really had a period of quiet tranquility when they have been left to “forget God” and mistakenly credit their success to themselves only. They therefore avoided the risk that this would have led to arrogance and moral decay, which proved to be the downfall of so many nations throughout history. Even in a post-Holocaust world where a Jewish state exists, antisemitism still exists across the world (and only seems to be increasing in our generation), and the State of Israel itself is still fighting an existential war for its own survival. Alternatively, it can be argued that Judaism has been deeply effective at maintaining its own continuity through a cultural and religious focus on education and the transmission of national values and identity.
+From the ideas contained in this *Covenant & Conversation* essay, there can be two possible approaches to this question. Firstly, this could be because the Jewish people have never really had a period of quiet tranquility when they have been left to “forget God” and mistakenly credit their success to themselves only. They therefore avoided the risk that this would have led to arrogance and moral decay, which proved to be the downfall of so many nations throughout history. Even in a post-Holocaust world where a Jewish state exists, antisemitism still exists across the world (and only seems to be increasing in our generation), and the State of Israel itself is still fighting an existential war for its own survival. Alternatively, it can be argued that Judaism has been deeply effective at maintaining its own continuity through a cultural and religious focus on education and the transmission of national values and identity.
 
 
 
@@ -37273,7 +37273,7 @@ The good society does not just happen. Nor is it created by the market (how we s
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_I%3B%20The%20Good%20Society/r/11](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_I%3B%20The%20Good%20Society/r/11)
 
 
-*This group of people is just one example of the spirit of volunteerism in Israeli society, especially during these trying times. Other age groups such as teenagers and retired people have also given of their time and energy to look after the most vulnerable in society. This is a very positive sign of the moral health of Israeli society, proving the values of* ḥesed*and volunteerism are important national values.*
+*This group of people is just one example of the spirit of volunteerism in Israeli society, especially during these trying times. Other age groups such as teenagers and retired people have also given of their time and energy to look after the most vulnerable in society. This is a very positive sign of the moral health of Israeli society, proving the values of* ḥesed *and volunteerism are important national values.*
 
 
 ###### Covenant and Conversation Family Edition, Re'eh, I; The Good Society 12
@@ -37646,7 +37646,7 @@ Each time the word *simḥa* is used in *Parashat Re’eh* it refers to a commun
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/13](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/13)
 
 
-*1. What do all seven occurrences of the word* simĥa*in this* parasha *have in common?*
+*1. What do all seven occurrences of the word* simĥa *in this* parasha *have in common?*
 
 
 ###### Covenant and Conversation Family Edition, Re'eh, II; Collective Joy 14
@@ -37695,7 +37695,7 @@ Each time the word *simḥa* is used in *Parashat Re’eh* it refers to a commun
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/19](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/19)
 
 
-*Only one week later did he really understand the lesson to be learned. As Gilad and the rest of their friends lifted him up on a chair, dancing and singing in joy and celebration, he realised that true joy is the* simḥa*that we share together. That day on the football pitch, only he had felt joy, while his teammates were despondent about their loss. Today, on his bar mitzva day, everyone was a winner!*
+*Only one week later did he really understand the lesson to be learned. As Gilad and the rest of their friends lifted him up on a chair, dancing and singing in joy and celebration, he realised that true joy is the* simḥa *that we share together. That day on the football pitch, only he had felt joy, while his teammates were despondent about their loss. Today, on his bar mitzva day, everyone was a winner!*
 
 
 ###### Covenant and Conversation Family Edition, Re'eh, II; Collective Joy 20
@@ -37825,7 +37825,7 @@ If there is one thing I have heard more often than any other from those who spen
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/35](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/35)
 
 
-*1. How is the definition of* simḥa*found in this quote subtly different from the definition used in the* Covenant Conversation*essay?*
+*1. How is the definition of* simḥa *found in this quote subtly different from the definition used in the* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Re'eh, II; Collective Joy 36
@@ -37833,7 +37833,7 @@ If there is one thing I have heard more often than any other from those who spen
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/36](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/36)
 
 
-*2. How does this new definition connect to the message of the* Covenant Conversation *essay?*
+*2. How does this new definition connect to the message of the* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Re'eh, II; Collective Joy 37
@@ -37849,7 +37849,7 @@ If there is one thing I have heard more often than any other from those who spen
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/38](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Re%27eh,_II%3B%20Collective%20Joy/r/38)
 
 
-1. Why do you think Jerusalem and the Temple (or Sanctuary) features in each of the seven mitzvot that require joy in this*parasha*?
+1. Why do you think Jerusalem and the Temple (or Sanctuary) features in each of the seven mitzvot that require joy in this *parasha*?
 
 
 ###### Covenant and Conversation Family Edition, Re'eh, II; Collective Joy 39
@@ -37996,7 +37996,7 @@ Moshe then warns the people to avoid magic, witchcraft, and false prophets. Lyin
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_In%20a%20Nutshell/r/4](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_In%20a%20Nutshell/r/4)
 
 
-*Which of the types of biblical leaders in the* parasha*do we still have today? Do we have any other kinds of religious leaders not included here?*
+*Which of the types of biblical leaders in the* parasha *do we still have today? Do we have any other kinds of religious leaders not included here?*
 
 
 
@@ -38115,7 +38115,7 @@ One opinion stated in the Talmud (Bava Batra 12a) is that the Sages became the s
 
 
 ***THINKING MORE DEEPLY***
-The notion that the Sages are the successors to the prophets is seriously interesting. The early judges in Israel were *kohanim*. When Moshe blessed the people at the end of his life, he said of the tribe of Levi, “They shall teach Your laws to Yaakov and Your instructions to Israel” (Devarim 33:10). When Ezra taught Torah to the Israelites, he positioned Levites among the people to explain what was being said. All this suggests that when the Sages – teachers and masters of Jewish law – traced their intellectual-spiritual lineage, they should have done so by seeing themselves as heirs of the *kohanim* and *Levi’im*. But they did not do so. We see this from the famous mishna that opens *Pirkei Avot*: “Moshe received the Torah at Sinai and handed it on to Yehoshua, Yehoshua to the elders, and the elders*to the prophets, and the prophets to* *the Men of the Great Assembly.*”
+The notion that the Sages are the successors to the prophets is seriously interesting. The early judges in Israel were *kohanim*. When Moshe blessed the people at the end of his life, he said of the tribe of Levi, “They shall teach Your laws to Yaakov and Your instructions to Israel” (Devarim 33:10). When Ezra taught Torah to the Israelites, he positioned Levites among the people to explain what was being said. All this suggests that when the Sages – teachers and masters of Jewish law – traced their intellectual-spiritual lineage, they should have done so by seeing themselves as heirs of the *kohanim* and *Levi’im*. But they did not do so. We see this from the famous mishna that opens *Pirkei Avot*: “Moshe received the Torah at Sinai and handed it on to Yehoshua, Yehoshua to the elders, and the elders *to the prophets, and the prophets to the Men of the Great Assembly.*”
 
 
 ###### Covenant and Conversation Family Edition, Shoftim, I; A Sage Is Greater Than a Prophet 15
@@ -38260,7 +38260,7 @@ Judaism’s genius was to take high ideals and translate them into life’s simp
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_I%3B%20A%20Sage%20Is%20Greater%20Than%20a%20Prophet/r/32](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_I%3B%20A%20Sage%20Is%20Greater%20Than%20a%20Prophet/r/32)
 
 
-Ten Paths to God***– Mitzvot: Responding to God, 3***
+Ten Paths to God ***– Mitzvot: Responding to God, 3***
 
 
 ###### Covenant and Conversation Family Edition, Shoftim, I; A Sage Is Greater Than a Prophet 33
@@ -38415,7 +38415,7 @@ War is, the Torah implies, inevitably destructive. That is why Judaism’s highe
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_II%3B%20The%20Ecological%20Imperative/r/5](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_II%3B%20The%20Ecological%20Imperative/r/5)
 
 
-The Sages saw in this command something more than a detail in the laws of war. They saw it as a *binyan* *av*, a specific example that explains a wider general principle. They called this the rule of *bal* *tashḥit*, the prohibition against needless destruction of any kind. This is how Rambam summarises it: “Not only does this apply to trees, but also whoever breaks vessels or tears garments, destroys a building, blocks a wellspring of water, or destructively wastes food transgresses the command of *bal* *tashḥit*.” This is the halakhic basis of an ethic of ecological responsibility (our role of caring for the world and for the environment).
+The Sages saw in this command something more than a detail in the laws of war. They saw it as a *binyan av*, a specific example that explains a wider general principle. They called this the rule of *bal tashḥit*, the prohibition against needless destruction of any kind. This is how Rambam summarises it: “Not only does this apply to trees, but also whoever breaks vessels or tears garments, destroys a building, blocks a wellspring of water, or destructively wastes food transgresses the command of *bal tashḥit*.” This is the halakhic basis of an ethic of ecological responsibility (our role of caring for the world and for the environment).
 
 
 ###### Covenant and Conversation Family Edition, Shoftim, II; The Ecological Imperative 6
@@ -38439,7 +38439,7 @@ The Sages saw in this command something more than a detail in the laws of war. T
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_II%3B%20The%20Ecological%20Imperative/r/8](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_II%3B%20The%20Ecological%20Imperative/r/8)
 
 
-*2. What is the specific example in the* parasha*of* bal tashḥit *(the prohibition to needlessly destroy) and what is the broader value in this mitzva?*
+*2. What is the specific example in the* parasha *of* bal tashḥit *(the prohibition to needlessly destroy) and what is the broader value in this mitzva?*
 
 
 ###### Covenant and Conversation Family Edition, Shoftim, II; The Ecological Imperative 9
@@ -38675,7 +38675,7 @@ Apart from *bal tashḥit*, what other mitzvot are based on the value of environ
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_II%3B%20The%20Ecological%20Imperative/r/37](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Shoftim,_II%3B%20The%20Ecological%20Imperative/r/37)
 
 
-How will you take on board the message contained in this *Covenant Conversation* essay in a practical way this coming week?
+How will you take on board the message contained in this *Covenant & Conversation* essay in a practical way this coming week?
 
 
 ###### Covenant and Conversation Family Edition, Shoftim, II; The Ecological Imperative 38
@@ -39094,7 +39094,7 @@ A seemingly minor law about inheritance is in fact a major statement of Jewish v
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_I%3B%20Does%20Love%20Conquer%20All%3F/r/35](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_I%3B%20Does%20Love%20Conquer%20All%3F/r/35)
 
 
-**Ten Paths to God*– Tzedakah: Love as Justice*, 3**
+**Ten Paths to God *– Tzedakah: Love as Justice*, 3**
 
 
 ###### Covenant and Conversation Family Edition, Ki Teitzei, I; Does Love Conquer All? 36
@@ -39257,7 +39257,7 @@ Another law is: “*Do not muzzle an ox when it is treading grain*” (Devarim 2
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_II%3B%20Animal%20Welfare/r/6](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_II%3B%20Animal%20Welfare/r/6)
 
 
-*1. How do the mitzvot mentioned in the* parasha*show an ethical concern for animals?*
+*1. How do the mitzvot mentioned in the* parasha *show an ethical concern for animals?*
 
 
 ###### Covenant and Conversation Family Edition, Ki Teitzei, II; Animal Welfare 7
@@ -39265,7 +39265,7 @@ Another law is: “*Do not muzzle an ox when it is treading grain*” (Devarim 2
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_II%3B%20Animal%20Welfare/r/7](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_II%3B%20Animal%20Welfare/r/7)
 
 
-*2. Why do you think these mitzvot are in a*parasha*that talks mainly about human relationships?*
+*2. Why do you think these mitzvot are in a* parasha *that talks mainly about human relationships?*
 
 
 ###### Covenant and Conversation Family Edition, Ki Teitzei, II; Animal Welfare 8
@@ -39673,7 +39673,7 @@ While each person may be intellectually and spiritually attracted to one of thes
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_II%3B%20Animal%20Welfare/r/57](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Teitzei,_II%3B%20Animal%20Welfare/r/57)
 
 
-In the first chapter of Bereshit, the Torah commands humankind to “subdue” and “conquer” the world and its resources, including animals. This means that humans are allowed to eat animals for nutrition, and use other aspects of them as a resource (such as their fur or skin for clothing). However, in the second chapter of Bereshit, the Torah commands humankind to “serve” and “protect” the world. In the *Covenant Conversation* essay on *Parashat Shofetim*, Rabbi Sacks suggests that this means ecological conservation and protection. A balance between these two approaches leads us to maintaining sustainable development. Our ethical approach to animals is the same. We are permitted to use animals for our own benefit, but only in an ethically responsible way, and this includes avoiding cruelty.
+In the first chapter of Bereshit, the Torah commands humankind to “subdue” and “conquer” the world and its resources, including animals. This means that humans are allowed to eat animals for nutrition, and use other aspects of them as a resource (such as their fur or skin for clothing). However, in the second chapter of Bereshit, the Torah commands humankind to “serve” and “protect” the world. In the *Covenant & Conversation* essay on *Parashat Shofetim*, Rabbi Sacks suggests that this means ecological conservation and protection. A balance between these two approaches leads us to maintaining sustainable development. Our ethical approach to animals is the same. We are permitted to use animals for our own benefit, but only in an ethically responsible way, and this includes avoiding cruelty.
 
 
 
@@ -39919,7 +39919,7 @@ During our first Coronavirus lockdown, there was one question I was asked more t
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tavo,_I%3B%20Be%20Silent%20and%20Listen/r/24](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ki%20Tavo,_I%3B%20Be%20Silent%20and%20Listen/r/24)
 
 
-My answer was: This is indeed a terrible privation. There is no point in minimising the loss. As Rabbi Judah Halevi said in *The* *Kuzari*, individual prayer is like protecting yourself by building a wall around your house. Collective prayer is like joining with others to maintain the wall around the city. The wall around the city protects everyone, not just me. Besides which, when I pray for myself, I may pray selfishly, asking for something that may directly benefit me but might also be harmful to others. If I sell ice cream, I want the sun to shine, but if I sell umbrellas, I want the rain to fall. Praying together, we seek the common good, not just personal help.
+My answer was: This is indeed a terrible privation. There is no point in minimising the loss. As Rabbi Judah Halevi said in *The Kuzari*, individual prayer is like protecting yourself by building a wall around your house. Collective prayer is like joining with others to maintain the wall around the city. The wall around the city protects everyone, not just me. Besides which, when I pray for myself, I may pray selfishly, asking for something that may directly benefit me but might also be harmful to others. If I sell ice cream, I want the sun to shine, but if I sell umbrellas, I want the rain to fall. Praying together, we seek the common good, not just personal help.
 
 
 ###### Covenant and Conversation Family Edition, Ki Tavo, I; Be Silent and Listen 25
@@ -40026,7 +40026,7 @@ How and why is Judaism a “civilisation of the ear”?
 
 
 ***IN A NUTSHELL***
-Until this point the Israelites had continual communication with God, through Moshe. All their needs and concerns were directly addressed. The covenant of the Torah represents the relationship they will have once they enter the land of Israel, when they will transition to a new stage of independence and “normalisation.” Now is the time to remind them and renew their commitment to this covenant. The message of this *Covenant Conversation* essay adds another dimension to this need, at this moment in history. From now on, the Israelites will have to stop and intentionally listen to feel and hear God. So Moshe was giving them one last reminder of the future relationship that will be established once they enter the land, before their relationship with God would become solely their own responsibility.
+Until this point the Israelites had continual communication with God, through Moshe. All their needs and concerns were directly addressed. The covenant of the Torah represents the relationship they will have once they enter the land of Israel, when they will transition to a new stage of independence and “normalisation.” Now is the time to remind them and renew their commitment to this covenant. The message of this *Covenant & Conversation* essay adds another dimension to this need, at this moment in history. From now on, the Israelites will have to stop and intentionally listen to feel and hear God. So Moshe was giving them one last reminder of the future relationship that will be established once they enter the land, before their relationship with God would become solely their own responsibility.
 
 
 ###### Covenant and Conversation Family Edition, Ki Tavo, I; Be Silent and Listen 38
@@ -40809,7 +40809,7 @@ The people of whom God Himself said, “My child, My firstborn, Israel” (Shemo
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nitzavim,_I%3B%20Why%20Be%20Jewish%3F/r/37](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Nitzavim,_I%3B%20Why%20Be%20Jewish%3F/r/37)
 
 
-We are part of a story that began long before we were born and will continue long after we are no longer here, and the question for all of us is: Will we continue the story? The hopes of a hundred generations of our ancestors rest on our willingness to do so. Deep in our collective memory the words of Moshe continue to resonate. “It *is not with you alone* that I am making this sworn covenant, but with…*whoever is not here* with us today.”**** That means us. **I believe we are each a key player in this story. We can live it. We can abandon it. But it is a choice we cannot avoid, and it has immense consequences. The future of the covenant rests with us.**
+We are part of a story that began long before we were born and will continue long after we are no longer here, and the question for all of us is: Will we continue the story? The hopes of a hundred generations of our ancestors rest on our willingness to do so. Deep in our collective memory the words of Moshe continue to resonate. “It *is not with you alone* that I am making this sworn covenant, but with…*whoever is not here* with us today.” That means us. **I believe we are each a key player in this story. We can live it. We can abandon it. But it is a choice we cannot avoid, and it has immense consequences. The future of the covenant rests with us.**
 
 
 ###### Covenant and Conversation Family Edition, Nitzavim, I; Why Be Jewish? 38
@@ -41880,7 +41880,7 @@ Judaism is the story of the love between a people and a book, the Book of Books.
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeilech,_II%3B%20The%20Torah%20as%20God%27s%20Song/r/16](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Vayeilech,_II%3B%20The%20Torah%20as%20God%27s%20Song/r/16)
 
 
-*1. Why was the* sefer Torah*so important to Joseph? What did it represent to him?*
+*1. Why was the* sefer Torah *so important to Joseph? What did it represent to him?*
 
 
 ###### Covenant and Conversation Family Edition, Vayeilech, II; The Torah as God's Song 17
@@ -42203,7 +42203,7 @@ We see the same idea in the High Holy Days of Rosh HaShana and Yom Kippur. This 
 
 **I. The Arc of the Moral Universe**
 ***THE CORE IDEA***
-In poetic language, Moshe breaks into song, putting both power and passion into his final speech to the Israelites. The main message of this final, musical speech is the idea known as*tzidduk hadin*, defending God’s justice. The way Moshe puts it is this:
+In poetic language, Moshe breaks into song, putting both power and passion into his final speech to the Israelites. The main message of this final, musical speech is the idea known as *tzidduk hadin*, defending God’s justice. The way Moshe puts it is this:
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, I; The Arc of the Moral Universe 2
@@ -42341,7 +42341,7 @@ After delivering his philosophical message to the Israelites, Moshe moved into t
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_I%3B%20The%20Arc%20of%20the%20Moral%20Universe/r/18](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_I%3B%20The%20Arc%20of%20the%20Moral%20Universe/r/18)
 
 
-This, the first use of the word *Yeshurun* in the Torah – from the root*yashar*, upright – is deliberately ironic. Israel once knew what it was to be upright, but it will be led astray by a combination of affluence, security, and assimilation to the ways of its neighbours. It will betray the terms of the covenant, and when that happens it will find that God is no longer with it. It will discover that history is a vicious wolf. Separated from the source of its strength, it will be overpowered by its enemies. All that the nation once enjoyed will be lost. This is a stark and terrifying message.
+This, the first use of the word *Yeshurun* in the Torah – from the root *yashar*, upright – is deliberately ironic. Israel once knew what it was to be upright, but it will be led astray by a combination of affluence, security, and assimilation to the ways of its neighbours. It will betray the terms of the covenant, and when that happens it will find that God is no longer with it. It will discover that history is a vicious wolf. Separated from the source of its strength, it will be overpowered by its enemies. All that the nation once enjoyed will be lost. This is a stark and terrifying message.
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, I; The Arc of the Moral Universe 19
@@ -42397,7 +42397,7 @@ It is a difficult belief, this commitment to seeing justice in history under the
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_I%3B%20The%20Arc%20of%20the%20Moral%20Universe/r/25](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_I%3B%20The%20Arc%20of%20the%20Moral%20Universe/r/25)
 
 
-The second, about which I write in *Not in God’s Name*, is dualism, the idea that evil comes not from God but from an independent force: Satan, the Devil, the Antichrist, Lucifer, the Prince of Darkness, and the many other names given to the force that is not God but is opposed to Him and those who worship Him. This idea, which has surfaced in sectarian forms in each of the Abrahamic monotheisms, as well as in modern, secular totalitarianisms, is one of the most dangerous in all of history. It divides humanity into the unshakeably good and the irredeemably evil, giving rise to a long history of bloodshed and barbarism of the kind we see being enacted today in many parts of the world in the name of holy war against the greater and lesser Satan. This is dualism, not monotheism, and the Sages, who called it*shetei reshuyot*, two powers or domains, were right to reject it utterly.
+The second, about which I write in *Not in God’s Name*, is dualism, the idea that evil comes not from God but from an independent force: Satan, the Devil, the Antichrist, Lucifer, the Prince of Darkness, and the many other names given to the force that is not God but is opposed to Him and those who worship Him. This idea, which has surfaced in sectarian forms in each of the Abrahamic monotheisms, as well as in modern, secular totalitarianisms, is one of the most dangerous in all of history. It divides humanity into the unshakeably good and the irredeemably evil, giving rise to a long history of bloodshed and barbarism of the kind we see being enacted today in many parts of the world in the name of holy war against the greater and lesser Satan. This is dualism, not monotheism, and the Sages, who called it *shetei reshuyot*, two powers or domains, were right to reject it utterly.
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, I; The Arc of the Moral Universe 26
@@ -42714,7 +42714,7 @@ There is only one Torah, yet it has many effects. It gives rise to different kin
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_II%3B%20Let%20My%20Teaching%20Drop%20as%20Rain/r/18](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_II%3B%20Let%20My%20Teaching%20Drop%20as%20Rain/r/18)
 
 
-**Adapted from*The Best Robot* by Pablo Pedro Sacristan**
+**Adapted from *The Best Robot* by Pablo Pedro Sacristan**
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, II; Let My Teaching Drop as Rain 19
@@ -42908,7 +42908,7 @@ The wisest is not one who knows himself wiser than others: he is one who knows a
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_II%3B%20Let%20My%20Teaching%20Drop%20as%20Rain/r/42](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_II%3B%20Let%20My%20Teaching%20Drop%20as%20Rain/r/42)
 
 
-*1. How are these ideas from Rabbi Sacks, Rav Kook, and the Sages in* Pirkei Avot*connected to the message of this* Covenant Conversation*essay?*
+*1. How are these ideas from Rabbi Sacks, Rav Kook, and the Sages in* Pirkei Avot *connected to the message of this* Covenant & Conversation *essay?*
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, II; Let My Teaching Drop as Rain 43
@@ -42958,7 +42958,7 @@ How could it be that every person who heard the same words of Torah on Mount Sin
 
 
 ***THE CORE IDEA***
-The Torah is like rain in two ways. Just as rain makes things grow, so the Torah makes us grow as people. Secondly, the core message of this *Covenant Conversation* essay is that just as rain helps a diverse range of vegetation grow, so the Torah, despite being a finite and specific set of words and wisdom, can resonate for and develop many diverse people. There is only one Torah, yet it has multiple effects. It gives rise to different kinds of teachings and different sorts of virtue.
+The Torah is like rain in two ways. Just as rain makes things grow, so the Torah makes us grow as people. Secondly, the core message of this *Covenant & Conversation* essay is that just as rain helps a diverse range of vegetation grow, so the Torah, despite being a finite and specific set of words and wisdom, can resonate for and develop many diverse people. There is only one Torah, yet it has multiple effects. It gives rise to different kinds of teachings and different sorts of virtue.
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, II; Let My Teaching Drop as Rain 49
@@ -42991,7 +42991,7 @@ XR-27 found it boring when everyone was the same. But more than that, she lost h
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_II%3B%20Let%20My%20Teaching%20Drop%20as%20Rain/r/52](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/Ha%27Azinu,_II%3B%20Let%20My%20Teaching%20Drop%20as%20Rain/r/52)
 
 
-See also the story of Zusha that we explored in the *Covenant Conversation* essay entitled “Four Dimensions of the Journey” for *Lekh Lekha.* If you can embrace your differences and hone your talents, you will be on your way to living your own inner truth to become the best you possibly can. And in the words of Rabbi Sacks, “where what you want to do meets what needs to be done, that is where God wants you to be.”
+See also the story of Zusha that we explored in the *Covenant & Conversation* essay entitled “Four Dimensions of the Journey” for *Lekh Lekha.* If you can embrace your differences and hone your talents, you will be on your way to living your own inner truth to become the best you possibly can. And in the words of Rabbi Sacks, “where what you want to do meets what needs to be done, that is where God wants you to be.”
 
 
 ###### Covenant and Conversation Family Edition, Ha'Azinu, II; Let My Teaching Drop as Rain 53
@@ -43126,7 +43126,7 @@ Likewise, the prologue to Moshe’s blessing in *Vezot Haberakha*: “This is th
 
 
 ***IT ONCE HAPPENED…***
-This final chapter of *Covenant Conversation Family Edition* is the only one written after the death of Rabbi Sacks, *zt”l*. In most of the *Covenant Conversation* essays that Rabbi Sacks wrote for *Vezot Haberakha*, including this one, he focused in some way on the life of Moshe as the greatest Jewish leader in history. When reading his words, it is uncanny how applicable they sound to himself. Of course this was not his intention, but it is hard for us not to read them in this way, especially now that he is no longer with us. In this last *It Once Happened*, we will briefly tell the story of Rabbi Sacks’s life, with a focus on his leadership as an educator, and the similarity to his presentation of Moshe as a leader and educator in this *Covenant Conversation* essay will be clear.
+This final chapter of *Covenant & Conversation Family Edition* is the only one written after the death of Rabbi Sacks, *zt”l*. In most of the *Covenant & Conversation* essays that Rabbi Sacks wrote for *Vezot Haberakha*, including this one, he focused in some way on the life of Moshe as the greatest Jewish leader in history. When reading his words, it is uncanny how applicable they sound to himself. Of course this was not his intention, but it is hard for us not to read them in this way, especially now that he is no longer with us. In this last *It Once Happened*, we will briefly tell the story of Rabbi Sacks’s life, with a focus on his leadership as an educator, and the similarity to his presentation of Moshe as a leader and educator in this *Covenant & Conversation* essay will be clear.
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, I; The Inheritance That Belongs to All 7
@@ -43158,7 +43158,7 @@ This final chapter of *Covenant Conversation Family Edition* is the only one wri
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/10](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/10)
 
 
-*The following summer, he travelled to America to meet with the leading rabbis of the generation. Two great rabbis had a particularly important influence on him, as he would later say: “The Lubavitcher Rebbe challenged me to lead and Rabbi Soloveitchik challenged me to think!” From this moment on, he felt the calling of the rabbinate, and while continuing his academic studies, graduating in 1969 and receiving his PhD from Kings College in 1981, he also pursued rabbinic studies, receiving* semikha*in 1976, and accepting his first rabbinic position as rabbi of Golders Green Synagogue in 1978.*
+*The following summer, he travelled to America to meet with the leading rabbis of the generation. Two great rabbis had a particularly important influence on him, as he would later say: “The Lubavitcher Rebbe challenged me to lead and Rabbi Soloveitchik challenged me to think!” From this moment on, he felt the calling of the rabbinate, and while continuing his academic studies, graduating in 1969 and receiving his PhD from Kings College in 1981, he also pursued rabbinic studies, receiving* semikha *in 1976, and accepting his first rabbinic position as rabbi of Golders Green Synagogue in 1978.*
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, I; The Inheritance That Belongs to All 11
@@ -43190,7 +43190,7 @@ This final chapter of *Covenant Conversation Family Edition* is the only one wri
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/14](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/14)
 
 
-*He became an erudite and inspiring speaker, mesmerising Jewish and non-Jewish audiences across the world. He wrote one book a year from the time he turned forty, completing over thirty-five books, some intellectual, challenging, and stimulating, read by politicians and global religious leaders, others on the weekly* parasha*or prayer, read in* shuls*around the world, and others that simply tell the stories of people he had met who had inspired him in his life. Something for everyone.*
+*He became an erudite and inspiring speaker, mesmerising Jewish and non-Jewish audiences across the world. He wrote one book a year from the time he turned forty, completing over thirty-five books, some intellectual, challenging, and stimulating, read by politicians and global religious leaders, others on the weekly* parasha *or prayer, read in* shuls *around the world, and others that simply tell the stories of people he had met who had inspired him in his life. Something for everyone.*
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, I; The Inheritance That Belongs to All 15
@@ -43230,7 +43230,7 @@ This final chapter of *Covenant Conversation Family Edition* is the only one wri
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/19](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/19)
 
 
-*In recent years, he focused much of his energies on supporting educators to help them teach his Torah to a younger generation. Thus was born the* Ten Paths to God *curriculum, and the family editions of* Covenant Conversation *and* Ceremony Celebration*. These resources will be part of his enduring legacy. Together with your support, we will continue to create resources to help spread his teachings further and wider afield, as we know he would wish.*
+*In recent years, he focused much of his energies on supporting educators to help them teach his Torah to a younger generation. Thus was born the* Ten Paths to God *curriculum, and the family editions of* Covenant & Conversation *and* Ceremony & Celebration*. These resources will be part of his enduring legacy. Together with your support, we will continue to create resources to help spread his teachings further and wider afield, as we know he would wish.*
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, I; The Inheritance That Belongs to All 20
@@ -43439,7 +43439,7 @@ Not until modern times did this idea of universal education spread beyond Judais
 [https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/45](https://torahapp.org/share/book/Covenant%20and%20Conversation%20Family%20Edition/s/V%27Zot%20HaBerachah,_I%3B%20The%20Inheritance%20That%20Belongs%20to%20All/r/45)
 
 
-**I believe that one of the most profound ideas in all of history is that education is the key to human dignity and should be equally available to all. It was born in those powerful words of *Parashat Vezot******Haberakha*****: “Moshe commanded us the Torah, an inheritance of the congregation of Yaakov.”**
+**I believe that one of the most profound ideas in all of history is that education is the key to human dignity and should be equally available to all. It was born in those powerful words of *Parashat Vezot Haberakha*: “Moshe commanded us the Torah, an inheritance of the congregation of Yaakov.”**
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, I; The Inheritance That Belongs to All 46
@@ -43548,7 +43548,7 @@ In other societies, education was not always open and equally accessible to all.
 
 
 ***IT ONCE HAPPENED…***
-There are many comparisons, and the more we read about Moshe’s leadership (especially through the eyes of Rabbi Sacks, which can be seen in many of his *Covenant Conversation* essays, especially from the cycle entitled *Lessons in Leadership*, also published in book form by Maggid Books) the more we realise that Rabbi Sacks modelled his own leadership on Moshe. He dedicated his life to serving the Jewish people in the same way Moshe did, and he shared the same leadership values as Moshe. The leadership value displayed by Moshe in this *parasha*, universal education, is a case in point. This was a core value for Rabbi Sacks, who built his leadership career around it.
+There are many comparisons, and the more we read about Moshe’s leadership (especially through the eyes of Rabbi Sacks, which can be seen in many of his *Covenant & Conversation* essays, especially from the cycle entitled *Lessons in Leadership*, also published in book form by Maggid Books) the more we realise that Rabbi Sacks modelled his own leadership on Moshe. He dedicated his life to serving the Jewish people in the same way Moshe did, and he shared the same leadership values as Moshe. The leadership value displayed by Moshe in this *parasha*, universal education, is a case in point. This was a core value for Rabbi Sacks, who built his leadership career around it.
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, I; The Inheritance That Belongs to All 59
@@ -43676,7 +43676,7 @@ This, from a literary point of view, is odd. But it is not accidental. In the To
 
 
 ***IT ONCE HAPPENED…***
-In this last essay of *Covenant Conversation Family Edition*, for the *It Once Happened* section, it is your turn to write the story – the story of you.
+In this last essay of *Covenant & Conversation Family Edition*, for the *It Once Happened* section, it is your turn to write the story – the story of you.
 
 
 ###### Covenant and Conversation Family Edition, V'Zot HaBerachah, II; End Without an Ending 11

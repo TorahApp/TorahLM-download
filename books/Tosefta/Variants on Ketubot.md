@@ -27,7 +27,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:1)
 
 
-**ניסית**| א נישאת ד נשאת.
+**ניסית** | א נישאת ד נשאת.
 
 
 ###### Variants on Ketubot 1:1:2
@@ -35,7 +35,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:2)
 
 
-**ליום**| ד ליו'.
+**ליום** | ד ליו'.
 
 
 ###### Variants on Ketubot 1:1:3
@@ -43,7 +43,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:3)
 
 
-**לו**| ד לה.
+**לו** | ד לה.
 
 
 ###### Variants on Ketubot 1:1:4
@@ -51,7 +51,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:4)
 
 
-**בתולים**| ד בתולי'.
+**בתולים** | ד בתולי'.
 
 
 ###### Variants on Ketubot 1:1:5
@@ -59,7 +59,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:5)
 
 
-**משכים**| ד משכי'.
+**משכים** | ד משכי'.
 
 
 ###### Variants on Ketubot 1:1:6
@@ -67,7 +67,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:6)
 
 
-**תנשא**| ד תנש' א תינשא.
+**תנשא** | ד תנש' א תינשא.
 
 
 ###### Variants on Ketubot 1:1:7
@@ -75,7 +75,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:7)
 
 
-**לאחר שבת**| ד באחד בשב'.
+**לאחר שבת** | ד באחד בשב'.
 
 
 ###### Variants on Ketubot 1:1:8
@@ -83,7 +83,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:8)
 
 
-**שמתקין**| ד שמתקי'.
+**שמתקין** | ד שמתקי'.
 
 
 ###### Variants on Ketubot 1:1:9
@@ -91,7 +91,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:9)
 
 
-**צרכיו**| א צורכיו.
+**צרכיו** | א צורכיו.
 
 
 ###### Variants on Ketubot 1:1:10
@@ -99,7 +99,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:10)
 
 
-**התקינו2 - אותה**| א נהגו לעשות.
+**התקינו2 - אותה** | א נהגו לעשות.
 
 
 ###### Variants on Ketubot 1:1:11
@@ -107,7 +107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:11)
 
 
-**אותה**| ד ח'.
+**אותה** | ד ח'.
 
 
 ###### Variants on Ketubot 1:1:12
@@ -115,7 +115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:12)
 
 
-**בשלישי**| כ"ה ד. א [ליום] השלישי ב בחמשי.
+**בשלישי** | כ"ה ד. א [ליום] השלישי ב בחמשי.
 
 
 ###### Variants on Ketubot 1:1:13
@@ -123,7 +123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:13)
 
 
-**בידן**| א בידם.
+**בידן** | א בידם.
 
 
 ###### Variants on Ketubot 1:1:14
@@ -131,7 +131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:14)
 
 
-**רצה**| כ"ה ד. א [אם] רצה ב רצת.
+**רצה** | כ"ה ד. א [אם] רצה ב רצת.
 
 
 ###### Variants on Ketubot 1:1:15
@@ -139,7 +139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:15)
 
 
-**לישא**| א לעשות.
+**לישא** | א לעשות.
 
 
 ###### Variants on Ketubot 1:1:16
@@ -147,7 +147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:16)
 
 
-**בשיני**| ד בשני א [ביום] השיני.
+**בשיני** | ד בשני א [ביום] השיני.
 
 
 ###### Variants on Ketubot 1:1:17
@@ -155,7 +155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:17)
 
 
-**אונס**| א האונס.
+**אונס** | א האונס.
 
 
 ###### Variants on Ketubot 1:1:18
@@ -163,7 +163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:18)
 
 
-**מותר**| א ד [הרי זה] מותר.
+**מותר** | א ד [הרי זה] מותר.
 
 
 ###### Variants on Ketubot 1:1:19
@@ -171,7 +171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:19)
 
 
-**מפני מה**| א ח'.
+**מפני מה** | א ח'.
 
 
 ###### Variants on Ketubot 1:1:20
@@ -179,7 +179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:20)
 
 
-**לילי**| א בלילי.
+**לילי** | א בלילי.
 
 
 ###### Variants on Ketubot 1:1:21
@@ -187,7 +187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:21)
 
 
-**תחלה**| א תחילה.
+**תחלה** | א תחילה.
 
 
 ###### Variants on Ketubot 1:1:22
@@ -195,7 +195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:22)
 
 
-**שהוא עושה**| א שעושה [בה].
+**שהוא עושה** | א שעושה [בה].
 
 
 ###### Variants on Ketubot 1:1:23
@@ -203,7 +203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:23)
 
 
-**החמשי**| א ד החמישי.
+**החמשי** | א ד החמישי.
 
 
 ###### Variants on Ketubot 1:1:24
@@ -211,7 +211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:24)
 
 
-**אותה**| ד אות'.
+**אותה** | ד אות'.
 
 
 ###### Variants on Ketubot 1:1:25
@@ -219,7 +219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:25)
 
 
-**השבת מניחה**| ד השב' מניח'.
+**השבת מניחה** | ד השב' מניח'.
 
 
 ###### Variants on Ketubot 1:1:26
@@ -227,7 +227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:26)
 
 
-**שיהא נושא אותה**| ד שיה' נוש' אות'.
+**שיהא נושא אותה** | ד שיה' נוש' אות'.
 
 
 ###### Variants on Ketubot 1:1:27
@@ -235,7 +235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:27)
 
 
-**בחמשי**| א ד בחמישי.
+**בחמשי** | א ד בחמישי.
 
 
 ###### Variants on Ketubot 1:1:28
@@ -243,7 +243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:28)
 
 
-**שיהא - ימים**| ד שיהא בט' ג' ימי'. א ח'.
+**שיהא - ימים** | ד שיהא בט' ג' ימי'. א ח'.
 
 
 ###### Variants on Ketubot 1:1:29
@@ -251,7 +251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:29)
 
 
-**חמישי**| ד חמשי.
+**חמישי** | ד חמשי.
 
 
 ###### Variants on Ketubot 1:1:30
@@ -259,7 +259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:30)
 
 
-**בשבת**| א ד ח'.
+**בשבת** | א ד ח'.
 
 
 ###### Variants on Ketubot 1:1:31
@@ -267,7 +267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:31)
 
 
-**וערב**| א ערב.
+**וערב** | א ערב.
 
 
 ###### Variants on Ketubot 1:1:32
@@ -275,7 +275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:32)
 
 
-**בטילה**| ד בטלה.
+**בטילה** | ד בטלה.
 
 
 ###### Variants on Ketubot 1:1:33
@@ -283,7 +283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:33)
 
 
-**עמה**| א עימה.
+**עמה** | א עימה.
 
 
 ###### Variants on Ketubot 1:1:34
@@ -291,7 +291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:1:34)
 
 
-**שלשה**| ד ג'.
+**שלשה** | ד ג'.
 
 
 
@@ -302,7 +302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:1)
 
 
-**גדול הבא**| א הגדול שבא.
+**גדול הבא** | א הגדול שבא.
 
 
 ###### Variants on Ketubot 1:2:2
@@ -310,7 +310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:2)
 
 
-**הבא2**| א ד שבא.
+**הבא2** | א ד שבא.
 
 
 ###### Variants on Ketubot 1:2:3
@@ -318,7 +318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:3)
 
 
-**כתובתן**| א ד כתובתה.
+**כתובתן** | א ד כתובתה.
 
 
 ###### Variants on Ketubot 1:2:4
@@ -326,7 +326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:4)
 
 
-**מאחר**| ד ח'.
+**מאחר** | ד ח'.
 
 
 ###### Variants on Ketubot 1:2:5
@@ -334,7 +334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:5)
 
 
-**משום - ואי זהו קטן**| ד משום רבי... אומר איזהו קטן ואיזו היא קטנה א איזהי קטן ואיזה (והוגה: ואיזו) היא קטנה משום ר' יהודה בן אגרא אמרו.
+**משום - ואי זהו קטן** | ד משום רבי... אומר איזהו קטן ואיזו היא קטנה א איזהי קטן ואיזה (והוגה: ואיזו) היא קטנה משום ר' יהודה בן אגרא אמרו.
 
 
 ###### Variants on Ketubot 1:2:6
@@ -342,7 +342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:6)
 
 
-**פחות**| ד פחו'.
+**פחות** | ד פחו'.
 
 
 ###### Variants on Ketubot 1:2:7
@@ -350,7 +350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:7)
 
 
-**קטנה**| א וקטנה.
+**קטנה** | א וקטנה.
 
 
 ###### Variants on Ketubot 1:2:8
@@ -358,7 +358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:2:8)
 
 
-**בבית**| א ד בית.
+**בבית** | א ד בית.
 
 
 
@@ -369,7 +369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:1)
 
 
-**פקח**| א פיקח.
+**פקח** | א פיקח.
 
 
 ###### Variants on Ketubot 1:3:2
@@ -377,7 +377,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:2)
 
 
-**כתובתן**| א כתובתה.
+**כתובתן** | א כתובתה.
 
 
 ###### Variants on Ketubot 1:3:3
@@ -385,7 +385,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:3)
 
 
-**שרוצה - הנכסים**| א שרצה לזוק לה נכסיו.
+**שרוצה - הנכסים** | א שרצה לזוק לה נכסיו.
 
 
 ###### Variants on Ketubot 1:3:4
@@ -393,7 +393,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:4)
 
 
-**פקחת**| א פיקחת.
+**פקחת** | א פיקחת.
 
 
 ###### Variants on Ketubot 1:3:5
@@ -401,7 +401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:5)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 1:3:6
@@ -409,7 +409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:6)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 1:3:7
@@ -417,7 +417,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:7)
 
 
-**נותנין**| א נותן.
+**נותנין** | א נותן.
 
 
 ###### Variants on Ketubot 1:3:8
@@ -425,7 +425,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:8)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 1:3:9
@@ -433,7 +433,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:9)
 
 
-**כתובה**| ד כתוב'.
+**כתובה** | ד כתוב'.
 
 
 ###### Variants on Ketubot 1:3:10
@@ -441,7 +441,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:10)
 
 
-**נותנין כתובה**| ד נותני' כתוב'.
+**נותנין כתובה** | ד נותני' כתוב'.
 
 
 ###### Variants on Ketubot 1:3:11
@@ -449,7 +449,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:11)
 
 
-**הנכרית**| א נכרית.
+**הנכרית** | א נכרית.
 
 
 ###### Variants on Ketubot 1:3:12
@@ -457,7 +457,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:12)
 
 
-**אע"פ**| ד אף על פי א ואף על פי.
+**אע"פ** | ד אף על פי א ואף על פי.
 
 
 ###### Variants on Ketubot 1:3:13
@@ -465,7 +465,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:13)
 
 
-**נכרית**| א נוכרית.
+**נכרית** | א נוכרית.
 
 
 ###### Variants on Ketubot 1:3:14
@@ -473,7 +473,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:14)
 
 
-**רצה**| א רצו.
+**רצה** | א רצו.
 
 
 ###### Variants on Ketubot 1:3:15
@@ -481,7 +481,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:15)
 
 
-**נותן**| א נותנין.
+**נותן** | א נותנין.
 
 
 ###### Variants on Ketubot 1:3:16
@@ -489,7 +489,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:16)
 
 
-**ואילונית**| א ואיילונית.
+**ואילונית** | א ואיילונית.
 
 
 ###### Variants on Ketubot 1:3:17
@@ -497,7 +497,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:17)
 
 
-**נשאת**| א נשאה.
+**נשאת** | א נשאה.
 
 
 ###### Variants on Ketubot 1:3:18
@@ -505,7 +505,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:18)
 
 
-**כשירה**| ד כשרה.
+**כשירה** | ד כשרה.
 
 
 ###### Variants on Ketubot 1:3:19
@@ -513,7 +513,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:19)
 
 
-**אילונית**| א [זו] איילונית.
+**אילונית** | א [זו] איילונית.
 
 
 ###### Variants on Ketubot 1:3:20
@@ -521,7 +521,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:20)
 
 
-**להן**| ד לה.
+**להן** | ד לה.
 
 
 ###### Variants on Ketubot 1:3:21
@@ -529,7 +529,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:21)
 
 
-**רצה**| א רצו.
+**רצה** | א רצו.
 
 
 ###### Variants on Ketubot 1:3:22
@@ -537,7 +537,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:22)
 
 
-**הבא על**| א ח'.
+**הבא על** | א ח'.
 
 
 ###### Variants on Ketubot 1:3:23
@@ -545,7 +545,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:23)
 
 
-**ועל השוטה - מוכת**| א והשוטה בוגרת ומוכת.
+**ועל השוטה - מוכת** | א והשוטה בוגרת ומוכת.
 
 
 ###### Variants on Ketubot 1:3:24
@@ -553,7 +553,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:24)
 
 
-**אין - בתולים**| אי' לה טענ' בתולין.
+**אין - בתולים** | אי' לה טענ' בתולין.
 
 
 ###### Variants on Ketubot 1:3:25
@@ -561,7 +561,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:25)
 
 
-**ואילונית**| א ואיילונית.
+**ואילונית** | א ואיילונית.
 
 
 ###### Variants on Ketubot 1:3:26
@@ -569,7 +569,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:26)
 
 
-**בתולים**| ד בתולין.
+**בתולים** | ד בתולין.
 
 
 ###### Variants on Ketubot 1:3:27
@@ -577,7 +577,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:27)
 
 
-**סמכוס**| א ד סומכוס.
+**סמכוס** | א ד סומכוס.
 
 
 ###### Variants on Ketubot 1:3:28
@@ -585,7 +585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:28)
 
 
-**אמ'**| ד אמר א אומ'.
+**אמ'** | ד אמר א אומ'.
 
 
 ###### Variants on Ketubot 1:3:29
@@ -593,7 +593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:29)
 
 
-**משם**| א ד משום.
+**משם** | א ד משום.
 
 
 ###### Variants on Ketubot 1:3:30
@@ -601,7 +601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:30)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 1:3:31
@@ -609,7 +609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:31)
 
 
-**סומה**| א ד סומא.
+**סומה** | א ד סומא.
 
 
 ###### Variants on Ketubot 1:3:32
@@ -617,7 +617,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:3:32)
 
 
-**בתולים**| ד בתולין.
+**בתולים** | ד בתולין.
 
 
 
@@ -628,7 +628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:1)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Ketubot 1:4:2
@@ -636,7 +636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 1:4:3
@@ -644,7 +644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:3)
 
 
-**בראשונה**| א ח'.
+**בראשונה** | א ח'.
 
 
 ###### Variants on Ketubot 1:4:4
@@ -652,7 +652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:4)
 
 
-**מפשפשין... מיחדי'...**| א מיחדין... מפשפשין...
+**מפשפשין... מיחדי'...** | א מיחדין... מפשפשין...
 
 
 ###### Variants on Ketubot 1:4:5
@@ -660,7 +660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:5)
 
 
-**החופה ואת**| א ד ח'.
+**החופה ואת** | א ד ח'.
 
 
 ###### Variants on Ketubot 1:4:6
@@ -668,7 +668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:6)
 
 
-**שלשה ימים**| א שעה אחת.
+**שלשה ימים** | א שעה אחת.
 
 
 ###### Variants on Ketubot 1:4:7
@@ -676,7 +676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:7)
 
 
-**קודם**| א קודם [שיכנס].
+**קודם** | א קודם [שיכנס].
 
 
 ###### Variants on Ketubot 1:4:8
@@ -684,7 +684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:8)
 
 
-**ובגליל - לחופה**| ח' ב (והושלם עפ"י א ד).
+**ובגליל - לחופה** | ח' ב (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 1:4:9
@@ -692,7 +692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:9)
 
 
-**קודם לחופה**| ד קודם לחופ'. א ח'.
+**קודם לחופה** | ד קודם לחופ'. א ח'.
 
 
 ###### Variants on Ketubot 1:4:10
@@ -700,7 +700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:10)
 
 
-**בראשונה**| א ח'.
+**בראשונה** | א ח'.
 
 
 ###### Variants on Ketubot 1:4:11
@@ -708,7 +708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:11)
 
 
-**מעמידין**| ד מעמידי'.
+**מעמידין** | ד מעמידי'.
 
 
 ###### Variants on Ketubot 1:4:12
@@ -716,7 +716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:12)
 
 
-**שושבינין שנים**| א ד שני שושבינין.
+**שושבינין שנים** | א ד שני שושבינין.
 
 
 ###### Variants on Ketubot 1:4:13
@@ -724,7 +724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:13)
 
 
-**כלה**| א ד [בית] כלה.
+**כלה** | א ד [בית] כלה.
 
 
 ###### Variants on Ketubot 1:4:14
@@ -732,7 +732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:14)
 
 
-**ואע"פ כן**| ד ואעפ"כ א אף על פי כן.
+**ואע"פ כן** | ד ואעפ"כ א אף על פי כן.
 
 
 ###### Variants on Ketubot 1:4:15
@@ -740,7 +740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:15)
 
 
-**בראשונה**| א ח'.
+**בראשונה** | א ח'.
 
 
 ###### Variants on Ketubot 1:4:16
@@ -748,7 +748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:16)
 
 
-**שושבינין**| א [שני] שושבינין.
+**שושבינין** | א [שני] שושבינין.
 
 
 ###### Variants on Ketubot 1:4:17
@@ -756,7 +756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:17)
 
 
-**ישנין במקום**| א ישינים מקום.
+**ישנין במקום** | א ישינים מקום.
 
 
 ###### Variants on Ketubot 1:4:18
@@ -764,7 +764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:18)
 
 
-**ישינין**| ד ישנין.
+**ישינין** | ד ישנין.
 
 
 ###### Variants on Ketubot 1:4:19
@@ -772,7 +772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:19)
 
 
-**זה אינו**| א הזה אין.
+**זה אינו** | א הזה אין.
 
 
 ###### Variants on Ketubot 1:4:20
@@ -780,7 +780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:20)
 
 
-**טענת בתולים**| ד טענ' בתולין [בספ' אחר כנסה הראשון לשם נשואי' אף על פי שלא נסתרה אם יש עדים שנתיחדה עמו כדי בעילה].
+**טענת בתולים** | ד טענ' בתולין [בספ' אחר כנסה הראשון לשם נשואי' אף על פי שלא נסתרה אם יש עדים שנתיחדה עמו כדי בעילה].
 
 
 ###### Variants on Ketubot 1:4:21
@@ -788,7 +788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:21)
 
 
-**כנסה**| א כנסה [הראשון].
+**כנסה** | א כנסה [הראשון].
 
 
 ###### Variants on Ketubot 1:4:22
@@ -796,7 +796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:22)
 
 
-**בחזקת - אילונית**| ד בחזקת שהיא כשר' ונמצאת אילוני' א לשום נישואין.
+**בחזקת - אילונית** | ד בחזקת שהיא כשר' ונמצאת אילוני' א לשום נישואין.
 
 
 ###### Variants on Ketubot 1:4:23
@@ -804,7 +804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:23)
 
 
-**אע"פ שנסתרה**| א ד אף על פי ש[לא] נסתרה.
+**אע"פ שנסתרה** | א ד אף על פי ש[לא] נסתרה.
 
 
 ###### Variants on Ketubot 1:4:24
@@ -812,7 +812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:24)
 
 
-**ויש**| א אם יש.
+**ויש** | א אם יש.
 
 
 ###### Variants on Ketubot 1:4:25
@@ -820,7 +820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:25)
 
 
-**שלא נתיחדה**| ד שלא נתייחדה א שנתייחדה.
+**שלא נתיחדה** | ד שלא נתייחדה א שנתייחדה.
 
 
 ###### Variants on Ketubot 1:4:26
@@ -828,7 +828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:26)
 
 
-**השיני**| ד השני.
+**השיני** | ד השני.
 
 
 ###### Variants on Ketubot 1:4:27
@@ -836,7 +836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:27)
 
 
-**לטעון**| ד לטעו'.
+**לטעון** | ד לטעו'.
 
 
 ###### Variants on Ketubot 1:4:28
@@ -844,7 +844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:28)
 
 
-**בתולים**| ד בתולין (ב"פ).
+**בתולים** | ד בתולין (ב"פ).
 
 
 ###### Variants on Ketubot 1:4:29
@@ -852,7 +852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:29)
 
 
-**עליו**| ד ח'.
+**עליו** | ד ח'.
 
 
 ###### Variants on Ketubot 1:4:30
@@ -860,7 +860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:30)
 
 
-**שלשים**| א ד [כל] שלשים.
+**שלשים** | א ד [כל] שלשים.
 
 
 ###### Variants on Ketubot 1:4:31
@@ -868,7 +868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:31)
 
 
-**ר'**| ד רבי (ב"פ).
+**ר'** | ד רבי (ב"פ).
 
 
 ###### Variants on Ketubot 1:4:32
@@ -876,7 +876,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:32)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 1:4:33
@@ -884,7 +884,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:33)
 
 
-**אומ'**| א או' ד אומר.
+**אומ'** | א או' ד אומר.
 
 
 ###### Variants on Ketubot 1:4:34
@@ -892,7 +892,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:34)
 
 
-**אם**| א ח'.
+**אם** | א ח'.
 
 
 ###### Variants on Ketubot 1:4:35
@@ -900,7 +900,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:35)
 
 
-**אפי'**| א אפילו ד אפלו.
+**אפי'** | א אפילו ד אפלו.
 
 
 ###### Variants on Ketubot 1:4:36
@@ -908,7 +908,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:4:36)
 
 
-**שלשים**| א שלשים [יום].
+**שלשים** | א שלשים [יום].
 
 
 
@@ -919,7 +919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:1)
 
 
-**הוא**| כ"ה ד. ב היא. א ח'.
+**הוא** | כ"ה ד. ב היא. א ח'.
 
 
 ###### Variants on Ketubot 1:5:2
@@ -927,7 +927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:2)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Ketubot 1:5:3
@@ -935,7 +935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:3)
 
 
-**הוא**| כ"ה ד. ב היא. א ח'.
+**הוא** | כ"ה ד. ב היא. א ח'.
 
 
 ###### Variants on Ketubot 1:5:4
@@ -943,7 +943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:4)
 
 
-**וכתובתה... זוז**| א ונותן... זוז וכתובתה קיימת.
+**וכתובתה... זוז** | א ונותן... זוז וכתובתה קיימת.
 
 
 ###### Variants on Ketubot 1:5:5
@@ -951,7 +951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:5)
 
 
-**אמ'**| א ד אמר.
+**אמ'** | א ד אמר.
 
 
 ###### Variants on Ketubot 1:5:6
@@ -959,7 +959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:6)
 
 
-**לעידים**| א ד לעדים.
+**לעידים** | א ד לעדים.
 
 
 ###### Variants on Ketubot 1:5:7
@@ -967,7 +967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:7)
 
 
-**מאיליהן**| ד מאליהן.
+**מאיליהן** | ד מאליהן.
 
 
 ###### Variants on Ketubot 1:5:8
@@ -975,7 +975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:8)
 
 
-**אין**| א ח'.
+**אין** | א ח'.
 
 
 ###### Variants on Ketubot 1:5:9
@@ -983,7 +983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:9)
 
 
-**ומשבגרה**| א משבגרה.
+**ומשבגרה** | א משבגרה.
 
 
 ###### Variants on Ketubot 1:5:10
@@ -991,7 +991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:10)
 
 
-**הוציא**| א יצא.
+**הוציא** | א יצא.
 
 
 ###### Variants on Ketubot 1:5:11
@@ -999,7 +999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:11)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Ketubot 1:5:12
@@ -1007,7 +1007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:12)
 
 
-**ואין**| א ואינו.
+**ואין** | א ואינו.
 
 
 ###### Variants on Ketubot 1:5:13
@@ -1015,7 +1015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:13)
 
 
-**והיא**| א היא.
+**והיא** | א היא.
 
 
 ###### Variants on Ketubot 1:5:14
@@ -1023,7 +1023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:5:14)
 
 
-**וזוממיה**| ד וזוממי'.
+**וזוממיה** | ד וזוממי'.
 
 
 
@@ -1034,7 +1034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:1)
 
 
-**אמרו לה**| א ד ח'.
+**אמרו לה** | א ד ח'.
 
 
 ###### Variants on Ketubot 1:6:2
@@ -1042,7 +1042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:2)
 
 
-**פל'**| ד פלו' א פלוני.
+**פל'** | ד פלו' א פלוני.
 
 
 ###### Variants on Ketubot 1:6:3
@@ -1050,7 +1050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:3)
 
 
-**וכהן**| ד כהן.
+**וכהן** | ד כהן.
 
 
 ###### Variants on Ketubot 1:6:4
@@ -1058,7 +1058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:4)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 1:6:5
@@ -1066,7 +1066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:5)
 
 
-**ור'**| ד ורבי.
+**ור'** | ד ורבי.
 
 
 ###### Variants on Ketubot 1:6:6
@@ -1074,7 +1074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:6)
 
 
-**ליעזר**| א ד אליעזר.
+**ליעזר** | א ד אליעזר.
 
 
 ###### Variants on Ketubot 1:6:7
@@ -1082,7 +1082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:7)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 1:6:8
@@ -1090,7 +1090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:8)
 
 
-**שהיא עדות**| ד שהוא עדות א שהעדות.
+**שהיא עדות** | ד שהוא עדות א שהעדות.
 
 
 ###### Variants on Ketubot 1:6:9
@@ -1098,7 +1098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:9)
 
 
-**כשירה**| ד כשרה.
+**כשירה** | ד כשרה.
 
 
 ###### Variants on Ketubot 1:6:10
@@ -1106,7 +1106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:10)
 
 
-**ר'**| ד רבי א ור'.
+**ר'** | ד רבי א ור'.
 
 
 ###### Variants on Ketubot 1:6:11
@@ -1114,7 +1114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:11)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Ketubot 1:6:12
@@ -1122,7 +1122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:12)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 1:6:13
@@ -1130,7 +1130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:13)
 
 
-**ר2**| ד רבי.
+**ר2** | ד רבי.
 
 
 ###### Variants on Ketubot 1:6:14
@@ -1138,7 +1138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:14)
 
 
-**בשבויה**| ב בשבויה [לא אם אמרתם בשבויה].
+**בשבויה** | ב בשבויה [לא אם אמרתם בשבויה].
 
 
 ###### Variants on Ketubot 1:6:15
@@ -1146,7 +1146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:15)
 
 
-**שנשבית**| א ח'.
+**שנשבית** | א ח'.
 
 
 ###### Variants on Ketubot 1:6:16
@@ -1154,7 +1154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:16)
 
 
-**לבין הגוים**| א ד ח'.
+**לבין הגוים** | א ד ח'.
 
 
 ###### Variants on Ketubot 1:6:17
@@ -1162,7 +1162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:17)
 
 
-**שיש... שנשבית**| ד ח'.
+**שיש... שנשבית** | ד ח'.
 
 
 ###### Variants on Ketubot 1:6:18
@@ -1170,7 +1170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:18)
 
 
-**אומר'**| א ד אומרת.
+**אומר'** | א ד אומרת.
 
 
 ###### Variants on Ketubot 1:6:19
@@ -1178,7 +1178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:19)
 
 
-**שאין**| א ד שאינה.
+**שאין** | א ד שאינה.
 
 
 ###### Variants on Ketubot 1:6:20
@@ -1186,7 +1186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:20)
 
 
-**אמרתם**| א אמרת.
+**אמרתם** | א אמרת.
 
 
 ###### Variants on Ketubot 1:6:21
@@ -1194,7 +1194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:21)
 
 
-**בשבויה**| ד בשבויה [שנשבית לבין הגוי'].
+**בשבויה** | ד בשבויה [שנשבית לבין הגוי'].
 
 
 ###### Variants on Ketubot 1:6:22
@@ -1202,7 +1202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:22)
 
 
-**עדים**| ד עדי'.
+**עדים** | ד עדי'.
 
 
 ###### Variants on Ketubot 1:6:23
@@ -1210,7 +1210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:23)
 
 
-**תאמר**| ד תאמ'.
+**תאמר** | ד תאמ'.
 
 
 ###### Variants on Ketubot 1:6:24
@@ -1218,7 +1218,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:24)
 
 
-**להם**| א להן.
+**להם** | א להן.
 
 
 ###### Variants on Ketubot 1:6:25
@@ -1226,7 +1226,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:25)
 
 
-**וכי**| א ח'.
+**וכי** | א ח'.
 
 
 ###### Variants on Ketubot 1:6:26
@@ -1234,7 +1234,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:26)
 
 
-**כריסה בין שיניה**| ד כרסה בין שניה.
+**כריסה בין שיניה** | ד כרסה בין שניה.
 
 
 ###### Variants on Ketubot 1:6:27
@@ -1242,7 +1242,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:27)
 
 
-**שגוים**| א ד שהגוים.
+**שגוים** | א ד שהגוים.
 
 
 ###### Variants on Ketubot 1:6:28
@@ -1250,7 +1250,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:28)
 
 
-**עריות**| א העריות ד העריו'.
+**עריות** | א העריות ד העריו'.
 
 
 ###### Variants on Ketubot 1:6:29
@@ -1258,7 +1258,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:29)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Ketubot 1:6:30
@@ -1266,7 +1266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:30)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 1:6:31
@@ -1274,7 +1274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:31)
 
 
-**אין**| א [והלא אמרו] אין.
+**אין** | א [והלא אמרו] אין.
 
 
 ###### Variants on Ketubot 1:6:32
@@ -1282,7 +1282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:32)
 
 
-**אפטרופוס**| א אפיטרופוס ד אפוטרופוס.
+**אפטרופוס** | א אפיטרופוס ד אפוטרופוס.
 
 
 ###### Variants on Ketubot 1:6:33
@@ -1290,7 +1290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:33)
 
 
-**לעריות**| כ"ה א ד. ב לעידות.
+**לעריות** | כ"ה א ד. ב לעידות.
 
 
 ###### Variants on Ketubot 1:6:34
@@ -1298,7 +1298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:34)
 
 
-**במי - אמורים**| א במה... ד בד"א.
+**במי - אמורים** | א במה... ד בד"א.
 
 
 ###### Variants on Ketubot 1:6:35
@@ -1306,7 +1306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:35)
 
 
-**שבגופה**| ד שבגופ'.
+**שבגופה** | ד שבגופ'.
 
 
 ###### Variants on Ketubot 1:6:36
@@ -1314,7 +1314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:36)
 
 
-**בולד**| א בוולד.
+**בולד** | א בוולד.
 
 
 ###### Variants on Ketubot 1:6:37
@@ -1322,7 +1322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:37)
 
 
-**מודים**| ד מודי'.
+**מודים** | ד מודי'.
 
 
 ###### Variants on Ketubot 1:6:38
@@ -1330,7 +1330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/1:6:38)
 
 
-**שהוא שתוקי**| א ששתוקי.
+**שהוא שתוקי** | א ששתוקי.
 
 
 
@@ -1344,7 +1344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:1)
 
 
-**עדים**| א העדים.
+**עדים** | א העדים.
 
 
 ###### Variants on Ketubot 2:1:2
@@ -1352,7 +1352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:2)
 
 
-**אנו**| ד אנחנו.
+**אנו** | ד אנחנו.
 
 
 ###### Variants on Ketubot 2:1:3
@@ -1360,7 +1360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:3)
 
 
-**בפלני**| ד בפלוני א ב[איש] פלוני.
+**בפלני** | ד בפלוני א ב[איש] פלוני.
 
 
 ###### Variants on Ketubot 2:1:4
@@ -1368,7 +1368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:4)
 
 
-**שהוא**| ד שהו'.
+**שהוא** | ד שהו'.
 
 
 ###### Variants on Ketubot 2:1:5
@@ -1376,7 +1376,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:5)
 
 
-**גרושה**| ד גרוש'.
+**גרושה** | ד גרוש'.
 
 
 ###### Variants on Ketubot 2:1:6
@@ -1384,7 +1384,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:6)
 
 
-**כותי**| א ח'.
+**כותי** | א ח'.
 
 
 ###### Variants on Ketubot 2:1:7
@@ -1392,7 +1392,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:7)
 
 
-**וממזר**| א ממזר.
+**וממזר** | א ממזר.
 
 
 ###### Variants on Ketubot 2:1:8
@@ -1400,7 +1400,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:8)
 
 
-**עדותן**| ד עדות'.
+**עדותן** | ד עדות'.
 
 
 ###### Variants on Ketubot 2:1:9
@@ -1408,7 +1408,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:9)
 
 
-**בבית דין**| א ח'.
+**בבית דין** | א ח'.
 
 
 ###### Variants on Ketubot 2:1:10
@@ -1416,7 +1416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:10)
 
 
-**אמרו בדאין**| א ואמרו מבודין.
+**אמרו בדאין** | א ואמרו מבודין.
 
 
 ###### Variants on Ketubot 2:1:11
@@ -1424,7 +1424,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:11)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 2:1:12
@@ -1432,7 +1432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:12)
 
 
-**בבית דין**| א ח'.
+**בבית דין** | א ח'.
 
 
 ###### Variants on Ketubot 2:1:13
@@ -1440,7 +1440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:13)
 
 
-**אמרו בדאין**| א ואמרו מבודין.
+**אמרו בדאין** | א ואמרו מבודין.
 
 
 ###### Variants on Ketubot 2:1:14
@@ -1448,7 +1448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:14)
 
 
-**זהו**| א זה הוא.
+**זהו** | א זה הוא.
 
 
 ###### Variants on Ketubot 2:1:15
@@ -1456,7 +1456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:15)
 
 
-**עדים**| א שהעדים.
+**עדים** | א שהעדים.
 
 
 ###### Variants on Ketubot 2:1:16
@@ -1464,7 +1464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:16)
 
 
-**לרחק**| א ולרחק.
+**לרחק** | א ולרחק.
 
 
 ###### Variants on Ketubot 2:1:17
@@ -1472,7 +1472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:17)
 
 
-**לאסור - ולחייב**| א לאיסור ולהיתיר לפיטור ולחובה.
+**לאסור - ולחייב** | א לאיסור ולהיתיר לפיטור ולחובה.
 
 
 ###### Variants on Ketubot 2:1:18
@@ -1480,7 +1480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:18)
 
 
-**בבית דין**| א ח'.
+**בבית דין** | א ח'.
 
 
 ###### Variants on Ketubot 2:1:19
@@ -1488,7 +1488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:19)
 
 
-**אמרו בדאין**| א ואמרו מבודין.
+**אמרו בדאין** | א ואמרו מבודין.
 
 
 ###### Variants on Ketubot 2:1:20
@@ -1496,7 +1496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:20)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 2:1:21
@@ -1504,7 +1504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:21)
 
 
-**משנחקרה עדותן**| ד משנחקר' עדות'.
+**משנחקרה עדותן** | ד משנחקר' עדות'.
 
 
 ###### Variants on Ketubot 2:1:22
@@ -1512,7 +1512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:22)
 
 
-**בבית דין**| ד בב"ד. א ח'.
+**בבית דין** | ד בב"ד. א ח'.
 
 
 ###### Variants on Ketubot 2:1:23
@@ -1520,7 +1520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:23)
 
 
-**אמרו בדאין**| א ואמרו מבודין.
+**אמרו בדאין** | א ואמרו מבודין.
 
 
 ###### Variants on Ketubot 2:1:24
@@ -1528,7 +1528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:24)
 
 
-**אין**| ד אינן.
+**אין** | ד אינן.
 
 
 ###### Variants on Ketubot 2:1:25
@@ -1536,7 +1536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:25)
 
 
-**יפה כח**| א ייפה כוח.
+**יפה כח** | א ייפה כוח.
 
 
 ###### Variants on Ketubot 2:1:26
@@ -1544,7 +1544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:26)
 
 
-**שטר**| א השטר.
+**שטר** | א השטר.
 
 
 ###### Variants on Ketubot 2:1:27
@@ -1552,7 +1552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:27)
 
 
-**וכח**| א וכוח.
+**וכח** | א וכוח.
 
 
 ###### Variants on Ketubot 2:1:28
@@ -1560,7 +1560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:28)
 
 
-**מכח שטר**| א מכוח השטר.
+**מכח שטר** | א מכוח השטר.
 
 
 ###### Variants on Ketubot 2:1:29
@@ -1568,7 +1568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:29)
 
 
-**יפה כח שטר**| א ח'.
+**יפה כח שטר** | א ח'.
 
 
 ###### Variants on Ketubot 2:1:30
@@ -1576,7 +1576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:30)
 
 
-**שהשטר**| ד שהשט'.
+**שהשטר** | ד שהשט'.
 
 
 ###### Variants on Ketubot 2:1:31
@@ -1584,7 +1584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:31)
 
 
-**אשה**| א [את] האשה.
+**אשה** | א [את] האשה.
 
 
 ###### Variants on Ketubot 2:1:32
@@ -1592,7 +1592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:32)
 
 
-**מיד בעלה**| א ד מבעלה.
+**מיד בעלה** | א ד מבעלה.
 
 
 ###### Variants on Ketubot 2:1:33
@@ -1600,7 +1600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:33)
 
 
-**שאין**| ד שאי'.
+**שאין** | ד שאי'.
 
 
 ###### Variants on Ketubot 2:1:34
@@ -1608,7 +1608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:34)
 
 
-**יפה כח**| א ייפה כוח.
+**יפה כח** | א ייפה כוח.
 
 
 ###### Variants on Ketubot 2:1:35
@@ -1616,7 +1616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:35)
 
 
-**עדים**| ד עדי'.
+**עדים** | ד עדי'.
 
 
 ###### Variants on Ketubot 2:1:36
@@ -1624,7 +1624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:36)
 
 
-**פל'**| א ד פלוני.
+**פל'** | א ד פלוני.
 
 
 ###### Variants on Ketubot 2:1:37
@@ -1632,7 +1632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:37)
 
 
-**תנשא**| א תינשא.
+**תנשא** | א תינשא.
 
 
 ###### Variants on Ketubot 2:1:38
@@ -1640,7 +1640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:38)
 
 
-**כתב**| א ד כתוב.
+**כתב** | א ד כתוב.
 
 
 ###### Variants on Ketubot 2:1:39
@@ -1648,7 +1648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:39)
 
 
-**פל'**| א ג ד פלוני.
+**פל'** | א ג ד פלוני.
 
 
 ###### Variants on Ketubot 2:1:40
@@ -1656,7 +1656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:40)
 
 
-**תנשא**| א תינשא.
+**תנשא** | א תינשא.
 
 
 ###### Variants on Ketubot 2:1:41
@@ -1664,7 +1664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:41)
 
 
-**בשטר2**| ד בשט'.
+**בשטר2** | ד בשט'.
 
 
 ###### Variants on Ketubot 2:1:42
@@ -1672,7 +1672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:42)
 
 
-**תנשא**| א ג תינשא.
+**תנשא** | א ג תינשא.
 
 
 ###### Variants on Ketubot 2:1:43
@@ -1680,7 +1680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:43)
 
 
-**אדן**| א ד אדם.
+**אדן** | א ד אדם.
 
 
 ###### Variants on Ketubot 2:1:44
@@ -1688,7 +1688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:44)
 
 
-**והולך**| ד ח'.
+**והולך** | ד ח'.
 
 
 ###### Variants on Ketubot 2:1:45
@@ -1696,7 +1696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:45)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 2:1:46
@@ -1704,7 +1704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:46)
 
 
-**שנה**| ג שנים.
+**שנה** | ג שנים.
 
 
 ###### Variants on Ketubot 2:1:47
@@ -1712,7 +1712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:47)
 
 
-**יפה כח**| א ייפה כוח.
+**יפה כח** | א ייפה כוח.
 
 
 ###### Variants on Ketubot 2:1:48
@@ -1720,7 +1720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:48)
 
 
-**שטר - שטר**| א בשטר מכוח הכסף וכוח הכסף מכוח השטר.
+**שטר - שטר** | א בשטר מכוח הכסף וכוח הכסף מכוח השטר.
 
 
 ###### Variants on Ketubot 2:1:49
@@ -1728,7 +1728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:49)
 
 
-**שהשטר**| ד שהשט'.
+**שהשטר** | ד שהשט'.
 
 
 ###### Variants on Ketubot 2:1:50
@@ -1736,7 +1736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:50)
 
 
-**מנכסים**| ד מנכסי'.
+**מנכסים** | ד מנכסי'.
 
 
 ###### Variants on Ketubot 2:1:51
@@ -1744,7 +1744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:51)
 
 
-**משועבדין**| א משועבדים.
+**משועבדין** | א משועבדים.
 
 
 ###### Variants on Ketubot 2:1:52
@@ -1752,7 +1752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:52)
 
 
-**יפה**| א ייפה.
+**יפה** | א ייפה.
 
 
 ###### Variants on Ketubot 2:1:53
@@ -1760,7 +1760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:53)
 
 
-**החרמין**| א החרמים.
+**החרמין** | א החרמים.
 
 
 ###### Variants on Ketubot 2:1:54
@@ -1768,7 +1768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:54](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:54)
 
 
-**ההקדשות**| א ההקדישות.
+**ההקדשות** | א ההקדישות.
 
 
 ###### Variants on Ketubot 2:1:55
@@ -1776,7 +1776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:55](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:55)
 
 
-**שני**| א שיני.
+**שני** | א שיני.
 
 
 ###### Variants on Ketubot 2:1:56
@@ -1784,7 +1784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:56](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:56)
 
 
-**יפה - שטר וכסף2**| א ייפה כוח השטר והכסף מכוח חזקה וכוח חזקה מכוח השטר והכסף.
+**יפה - שטר וכסף2** | א ייפה כוח השטר והכסף מכוח חזקה וכוח חזקה מכוח השטר והכסף.
 
 
 ###### Variants on Ketubot 2:1:57
@@ -1792,7 +1792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:57](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:57)
 
 
-**יפה - וכסף**| א ח'.
+**יפה - וכסף** | א ח'.
 
 
 ###### Variants on Ketubot 2:1:58
@@ -1800,7 +1800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:58](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:58)
 
 
-**ששטר וכסף**| א שהשטר והכסף.
+**ששטר וכסף** | א שהשטר והכסף.
 
 
 ###### Variants on Ketubot 2:1:59
@@ -1808,7 +1808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:59](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:59)
 
 
-**קונין**| ד קוני'.
+**קונין** | ד קוני'.
 
 
 ###### Variants on Ketubot 2:1:60
@@ -1816,7 +1816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:60](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:60)
 
 
-**עבד**| א בעבד.
+**עבד** | א בעבד.
 
 
 ###### Variants on Ketubot 2:1:61
@@ -1824,7 +1824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:61](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:61)
 
 
-**שאין**| ד שאי'.
+**שאין** | ד שאי'.
 
 
 ###### Variants on Ketubot 2:1:62
@@ -1832,7 +1832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:62](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:62)
 
 
-**יפה כח**| א ייפה כוח.
+**יפה כח** | א ייפה כוח.
 
 
 ###### Variants on Ketubot 2:1:63
@@ -1840,7 +1840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:63](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:63)
 
 
-**מכר לו**| ד מכ' א קנה.
+**מכר לו** | ד מכ' א קנה.
 
 
 ###### Variants on Ketubot 2:1:64
@@ -1848,7 +1848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:64](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:64)
 
 
-**באחת**| א ד באחד.
+**באחת** | א ד באחד.
 
 
 ###### Variants on Ketubot 2:1:65
@@ -1856,7 +1856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:65](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:65)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Ketubot 2:1:66
@@ -1864,7 +1864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:66](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:66)
 
 
-**קנה את**| א החזיק.
+**קנה את** | א החזיק.
 
 
 ###### Variants on Ketubot 2:1:67
@@ -1872,7 +1872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:67](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:67)
 
 
-**כולן**| ד כולם א בכולן.
+**כולן** | ד כולם א בכולן.
 
 
 ###### Variants on Ketubot 2:1:68
@@ -1880,7 +1880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:68](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:68)
 
 
-**לו**| א לו [דמים].
+**לו** | א לו [דמים].
 
 
 ###### Variants on Ketubot 2:1:69
@@ -1888,7 +1888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:69](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:69)
 
 
-**אחת מהן**| א אחד מהם.
+**אחת מהן** | א אחד מהם.
 
 
 ###### Variants on Ketubot 2:1:70
@@ -1896,7 +1896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:70](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:1:70)
 
 
-**כתב לו**| א נתן לו [שטר].
+**כתב לו** | א נתן לו [שטר].
 
 
 
@@ -1907,7 +1907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:1)
 
 
-**וחצי**| ד חצי.
+**וחצי** | ד חצי.
 
 
 ###### Variants on Ketubot 2:2:2
@@ -1915,7 +1915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:2)
 
 
-**כפל**| ד [כסף] כפל.
+**כפל** | ד [כסף] כפל.
 
 
 ###### Variants on Ketubot 2:2:3
@@ -1923,7 +1923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:3)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 2:2:4
@@ -1931,7 +1931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:4)
 
 
-**שאינן**| ד שאין.
+**שאינן** | ד שאין.
 
 
 ###### Variants on Ketubot 2:2:5
@@ -1939,7 +1939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:5)
 
 
-**כתובין**| א ד כותבין.
+**כתובין** | א ד כותבין.
 
 
 ###### Variants on Ketubot 2:2:6
@@ -1947,7 +1947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:6)
 
 
-**גובין**| א גובה.
+**גובין** | א גובה.
 
 
 ###### Variants on Ketubot 2:2:7
@@ -1955,7 +1955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:7)
 
 
-**מנכסים**| ד מנכסי'.
+**מנכסים** | ד מנכסי'.
 
 
 ###### Variants on Ketubot 2:2:8
@@ -1963,7 +1963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:8)
 
 
-**משועבדין**| ד משועבדי' א משועבדים.
+**משועבדין** | ד משועבדי' א משועבדים.
 
 
 ###### Variants on Ketubot 2:2:9
@@ -1971,7 +1971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:9)
 
 
-**ואמרה**| ד ואמר'.
+**ואמרה** | ד ואמר'.
 
 
 ###### Variants on Ketubot 2:2:10
@@ -1979,7 +1979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:10)
 
 
-**נאמנת**| ד נאמנ'.
+**נאמנת** | ד נאמנ'.
 
 
 ###### Variants on Ketubot 2:2:11
@@ -1987,7 +1987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:11)
 
 
-**שהתיר**| א שהיתיר.
+**שהתיר** | א שהיתיר.
 
 
 ###### Variants on Ketubot 2:2:12
@@ -1995,7 +1995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:12)
 
 
-**נשביתי**| ד נשבית א נשבית [אני] (ונמחק).
+**נשביתי** | ד נשבית א נשבית [אני] (ונמחק).
 
 
 ###### Variants on Ketubot 2:2:13
@@ -2003,7 +2003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:13)
 
 
-**ויש**| א יש.
+**ויש** | א יש.
 
 
 ###### Variants on Ketubot 2:2:14
@@ -2011,7 +2011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:14)
 
 
-**שטהורה אני**| א שאני טהורה.
+**שטהורה אני** | א שאני טהורה.
 
 
 ###### Variants on Ketubot 2:2:15
@@ -2019,7 +2019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:15)
 
 
-**אומרי'**| א ד אומרין.
+**אומרי'** | א ד אומרין.
 
 
 ###### Variants on Ketubot 2:2:16
@@ -2027,7 +2027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:16)
 
 
-**נמתין עד**| א ח'.
+**נמתין עד** | א ח'.
 
 
 ###### Variants on Ketubot 2:2:17
@@ -2035,7 +2035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:17)
 
 
-**שיבאו**| ד שיבואו א יבואו.
+**שיבאו** | ד שיבואו א יבואו.
 
 
 ###### Variants on Ketubot 2:2:18
@@ -2043,7 +2043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:18)
 
 
-**אם**| א ח'.
+**אם** | א ח'.
 
 
 ###### Variants on Ketubot 2:2:19
@@ -2051,7 +2051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:19)
 
 
-**משהותרה**| ד משהותר' א מי שהותרה.
+**משהותרה** | ד משהותר' א מי שהותרה.
 
 
 ###### Variants on Ketubot 2:2:20
@@ -2059,7 +2059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:20)
 
 
-**באו**| א ובאו.
+**באו** | א ובאו.
 
 
 ###### Variants on Ketubot 2:2:21
@@ -2067,7 +2067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:21)
 
 
-**ואמרו**| ד ויאמרו א ואמרה.
+**ואמרו** | ד ויאמרו א ואמרה.
 
 
 ###### Variants on Ketubot 2:2:22
@@ -2075,7 +2075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:22)
 
 
-**נשבית**| א נישבית.
+**נשבית** | א נישבית.
 
 
 ###### Variants on Ketubot 2:2:23
@@ -2083,7 +2083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:23)
 
 
-**תנשא**| א תינשא.
+**תנשא** | א תינשא.
 
 
 ###### Variants on Ketubot 2:2:24
@@ -2091,7 +2091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:24)
 
 
-**נשביתי - תצא**| א ד ח'.
+**נשביתי - תצא** | א ד ח'.
 
 
 ###### Variants on Ketubot 2:2:25
@@ -2099,7 +2099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:25)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 2:2:26
@@ -2107,7 +2107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:26)
 
 
-**אומ'1**| א ד אומר.
+**אומ'1** | א ד אומר.
 
 
 ###### Variants on Ketubot 2:2:27
@@ -2115,7 +2115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:27)
 
 
-**אומ'2**| ד אומר.
+**אומ'2** | ד אומר.
 
 
 ###### Variants on Ketubot 2:2:28
@@ -2123,7 +2123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:28)
 
 
-**וטהורה**| ד וטהור'.
+**וטהורה** | ד וטהור'.
 
 
 ###### Variants on Ketubot 2:2:29
@@ -2131,7 +2131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:29)
 
 
-**היא**| ד ח'.
+**היא** | ד ח'.
 
 
 ###### Variants on Ketubot 2:2:30
@@ -2139,7 +2139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:30)
 
 
-**אומרת**| ד אומר.
+**אומרת** | ד אומר.
 
 
 ###### Variants on Ketubot 2:2:31
@@ -2147,7 +2147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:31)
 
 
-**וטמאה**| ד וטמא' א וטמיאה.
+**וטמאה** | ד וטמא' א וטמיאה.
 
 
 ###### Variants on Ketubot 2:2:32
@@ -2155,7 +2155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:32)
 
 
-**וטהורה - תנשא**| ג... וטמאה היא אין משיאין...
+**וטהורה - תנשא** | ג... וטמאה היא אין משיאין...
 
 
 ###### Variants on Ketubot 2:2:33
@@ -2163,7 +2163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:33)
 
 
-**תנשא**| א תינשא.
+**תנשא** | א תינשא.
 
 
 ###### Variants on Ketubot 2:2:34
@@ -2171,7 +2171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:34)
 
 
-**נשאת**| א נישאת.
+**נשאת** | א נישאת.
 
 
 ###### Variants on Ketubot 2:2:35
@@ -2179,7 +2179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:35)
 
 
-**שנשבו**| א שנישבו.
+**שנשבו** | א שנישבו.
 
 
 ###### Variants on Ketubot 2:2:36
@@ -2187,7 +2187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:36)
 
 
-**וחבירתי**| א ד וחברתי.
+**וחבירתי** | א ד וחברתי.
 
 
 ###### Variants on Ketubot 2:2:37
@@ -2195,7 +2195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:37)
 
 
-**אני1 - נאמנת3**| א ח'.
+**אני1 - נאמנת3** | א ח'.
 
 
 ###### Variants on Ketubot 2:2:38
@@ -2203,7 +2203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:38)
 
 
-**טהורה וחבירתי**| ד טהור' וחברתי.
+**טהורה וחבירתי** | ד טהור' וחברתי.
 
 
 ###### Variants on Ketubot 2:2:39
@@ -2211,7 +2211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:39)
 
 
-**אין**| ד אינה.
+**אין** | ד אינה.
 
 
 ###### Variants on Ketubot 2:2:40
@@ -2219,7 +2219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:40)
 
 
-**חברתה**| ד חברת'.
+**חברתה** | ד חברת'.
 
 
 ###### Variants on Ketubot 2:2:41
@@ -2227,7 +2227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:41)
 
 
-**ואין**| א ואינה.
+**ואין** | א ואינה.
 
 
 ###### Variants on Ketubot 2:2:42
@@ -2235,7 +2235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:42)
 
 
-**וכן**| ד וכ'.
+**וכן** | ד וכ'.
 
 
 ###### Variants on Ketubot 2:2:43
@@ -2243,7 +2243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:43)
 
 
-**אנשים**| ד אנשים [שנשבו].
+**אנשים** | ד אנשים [שנשבו].
 
 
 ###### Variants on Ketubot 2:2:44
@@ -2251,7 +2251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:44)
 
 
-**או'**| ג אומ' ד אומר.
+**או'** | ג אומ' ד אומר.
 
 
 ###### Variants on Ketubot 2:2:45
@@ -2259,7 +2259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:45)
 
 
-**חברי**| א חבירי.
+**חברי** | א חבירי.
 
 
 ###### Variants on Ketubot 2:2:46
@@ -2267,7 +2267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:46)
 
 
-**חברי כהן**| ג כהן אני.
+**חברי כהן** | ג כהן אני.
 
 
 ###### Variants on Ketubot 2:2:47
@@ -2275,7 +2275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:47)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 2:2:48
@@ -2283,7 +2283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:48)
 
 
-**חברי**| א חבירי.
+**חברי** | א חבירי.
 
 
 ###### Variants on Ketubot 2:2:49
@@ -2291,7 +2291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:49)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 2:2:50
@@ -2299,7 +2299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:50)
 
 
-**אין**| א אינן.
+**אין** | א אינן.
 
 
 ###### Variants on Ketubot 2:2:51
@@ -2307,7 +2307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:51)
 
 
-**שיהו**| ג שיהיו.
+**שיהו** | ג שיהיו.
 
 
 ###### Variants on Ketubot 2:2:52
@@ -2315,7 +2315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:52)
 
 
-**כדי שיהו**| ד כדי שיהיו. ג ח'.
+**כדי שיהו** | ד כדי שיהיו. ג ח'.
 
 
 ###### Variants on Ketubot 2:2:53
@@ -2323,7 +2323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:53)
 
 
-**ר' - לזה2**| א ח'.
+**ר' - לזה2** | א ח'.
 
 
 ###### Variants on Ketubot 2:2:54
@@ -2331,7 +2331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:54](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:54)
 
 
-**או'**| ג אומ' ד אומר.
+**או'** | ג אומ' ד אומר.
 
 
 ###### Variants on Ketubot 2:2:55
@@ -2339,7 +2339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:55](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:55)
 
 
-**אף**| ג ח'.
+**אף** | ג ח'.
 
 
 ###### Variants on Ketubot 2:2:56
@@ -2347,7 +2347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:56](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:56)
 
 
-**אין**| ג ח' (והושלם בין השיטין).
+**אין** | ג ח' (והושלם בין השיטין).
 
 
 ###### Variants on Ketubot 2:2:57
@@ -2355,7 +2355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:57](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:57)
 
 
-**להם**| ד להן.
+**להם** | ד להן.
 
 
 ###### Variants on Ketubot 2:2:58
@@ -2363,7 +2363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:58](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:58)
 
 
-**שיהו**| ג שיהיו [שלשה] ד שיהו [שלשה כדי שיהו].
+**שיהו** | ג שיהיו [שלשה] ד שיהו [שלשה כדי שיהו].
 
 
 ###### Variants on Ketubot 2:2:59
@@ -2371,7 +2371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:59](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:2:59)
 
 
-**לזה**| ג על זה (ב"פ).
+**לזה** | ג על זה (ב"פ).
 
 
 
@@ -2382,7 +2382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:1)
 
 
-**לוים**| א וללויה ג ללויה.
+**לוים** | א וללויה ג ללויה.
 
 
 ###### Variants on Ketubot 2:3:2
@@ -2390,7 +2390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:2)
 
 
-**וישראל**| א ולישר' ג וליש' ד וישראלים.
+**וישראל** | א ולישר' ג וליש' ד וישראלים.
 
 
 ###### Variants on Ketubot 2:3:3
@@ -2398,7 +2398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:3)
 
 
-**אבל אין**| ג ואין.
+**אבל אין** | ג ואין.
 
 
 ###### Variants on Ketubot 2:3:4
@@ -2406,7 +2406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:4)
 
 
-**מורידין**| ד מורידי'.
+**מורידין** | ד מורידי'.
 
 
 ###### Variants on Ketubot 2:3:5
@@ -2414,7 +2414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:5)
 
 
-**ר' יהודה - שנים2**| ג ח'.
+**ר' יהודה - שנים2** | ג ח'.
 
 
 ###### Variants on Ketubot 2:3:6
@@ -2422,7 +2422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:6)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 2:3:7
@@ -2430,7 +2430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:7)
 
 
-**שאין**| ד שאי'.
+**שאין** | ד שאי'.
 
 
 ###### Variants on Ketubot 2:3:8
@@ -2438,7 +2438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 2:3:9
@@ -2446,7 +2446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:9)
 
 
-**לעזר**| א ג ד אלעזר.
+**לעזר** | א ג ד אלעזר.
 
 
 ###### Variants on Ketubot 2:3:10
@@ -2454,7 +2454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:10)
 
 
-**אימתי**| ג אם תאמר.
+**אימתי** | ג אם תאמר.
 
 
 ###### Variants on Ketubot 2:3:11
@@ -2462,7 +2462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:11)
 
 
-**בזמן**| א ג במקום.
+**בזמן** | א ג במקום.
 
 
 ###### Variants on Ketubot 2:3:12
@@ -2470,7 +2470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:12)
 
 
-**שיש**| א שיש [שם].
+**שיש** | א שיש [שם].
 
 
 ###### Variants on Ketubot 2:3:13
@@ -2478,7 +2478,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:13)
 
 
-**בזמן**| א ג במקום.
+**בזמן** | א ג במקום.
 
 
 ###### Variants on Ketubot 2:3:14
@@ -2486,7 +2486,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:14)
 
 
-**שאין**| א שאין [שם].
+**שאין** | א שאין [שם].
 
 
 ###### Variants on Ketubot 2:3:15
@@ -2494,7 +2494,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:15)
 
 
-**היאך**| ד איזהו ג אי זהוא א איזה הוא.
+**היאך** | ד איזהו ג אי זהוא א איזה הוא.
 
 
 ###### Variants on Ketubot 2:3:16
@@ -2502,7 +2502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:16)
 
 
-**פל'**| ד פלני א ג פלוני.
+**פל'** | ד פלני א ג פלוני.
 
 
 ###### Variants on Ketubot 2:3:17
@@ -2510,7 +2510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:17)
 
 
-**שלא נשא כפיו**| א ג ח'.
+**שלא נשא כפיו** | א ג ח'.
 
 
 ###### Variants on Ketubot 2:3:18
@@ -2518,7 +2518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:18)
 
 
-**מעולם**| ד מימיו. א ג ח'.
+**מעולם** | ד מימיו. א ג ח'.
 
 
 ###### Variants on Ketubot 2:3:19
@@ -2526,7 +2526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:19)
 
 
-**חלקו**| ג חלק ד כפיו.
+**חלקו** | ג חלק ד כפיו.
 
 
 ###### Variants on Ketubot 2:3:20
@@ -2534,7 +2534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:20)
 
 
-**מימיו**| א ג מימיו [ושלא נשא (ג ולא נשא...) כפיו מימיו].
+**מימיו** | א ג מימיו [ושלא נשא (ג ולא נשא...) כפיו מימיו].
 
 
 ###### Variants on Ketubot 2:3:21
@@ -2542,7 +2542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:21)
 
 
-**אין זה**| א איזה (והוגה בגליון).
+**אין זה** | א איזה (והוגה בגליון).
 
 
 ###### Variants on Ketubot 2:3:22
@@ -2550,7 +2550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:22)
 
 
-**כותי**| א ג ח'.
+**כותי** | א ג ח'.
 
 
 ###### Variants on Ketubot 2:3:23
@@ -2558,7 +2558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:23)
 
 
-**וממזר**| א ג ממזר.
+**וממזר** | א ג ממזר.
 
 
 ###### Variants on Ketubot 2:3:24
@@ -2566,7 +2566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:24)
 
 
-**ר'**| ד רב' א רבי.
+**ר'** | ד רב' א רבי.
 
 
 ###### Variants on Ketubot 2:3:25
@@ -2574,7 +2574,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:25)
 
 
-**ר' יוסי-עד אחד**| ב ח' (והושלם עפ"י א ד).
+**ר' יוסי-עד אחד** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 2:3:26
@@ -2582,7 +2582,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:26)
 
 
-**ר'2**| ד רבי.
+**ר'2** | ד רבי.
 
 
 ###### Variants on Ketubot 2:3:27
@@ -2590,7 +2590,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:27)
 
 
-**לכהונה**| א ללויה.
+**לכהונה** | א ללויה.
 
 
 ###### Variants on Ketubot 2:3:28
@@ -2598,7 +2598,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:28)
 
 
-**נפלה**| א ונפלה.
+**נפלה** | א ונפלה.
 
 
 ###### Variants on Ketubot 2:3:29
@@ -2606,7 +2606,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:29)
 
 
-**חלזון**| א ד חלזה.
+**חלזון** | א ד חלזה.
 
 
 ###### Variants on Ketubot 2:3:30
@@ -2614,7 +2614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:30)
 
 
-**אמ'**| ד אמר א אמ' [להן].
+**אמ'** | ד אמר א אמ' [להן].
 
 
 ###### Variants on Ketubot 2:3:31
@@ -2622,7 +2622,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:31)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 2:3:32
@@ -2630,7 +2630,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:32)
 
 
-**חלזון**| ד חלזה א הלזה.
+**חלזון** | ד חלזה א הלזה.
 
 
 ###### Variants on Ketubot 2:3:33
@@ -2638,7 +2638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:33)
 
 
-**ראיה**| א ראויה.
+**ראיה** | א ראויה.
 
 
 ###### Variants on Ketubot 2:3:34
@@ -2646,7 +2646,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:34)
 
 
-**כל**| א כל [מי].
+**כל** | א כל [מי].
 
 
 ###### Variants on Ketubot 2:3:35
@@ -2654,7 +2654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:35)
 
 
-**יבוא**| ד יבא.
+**יבוא** | ד יבא.
 
 
 ###### Variants on Ketubot 2:3:36
@@ -2662,7 +2662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:36)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 2:3:37
@@ -2670,7 +2670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:37)
 
 
-**או'**| א אומ' ד אמר.
+**או'** | א אומ' ד אמר.
 
 
 ###### Variants on Ketubot 2:3:38
@@ -2678,7 +2678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:38)
 
 
-**משם**| א משום.
+**משם** | א משום.
 
 
 ###### Variants on Ketubot 2:3:39
@@ -2686,7 +2686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:39)
 
 
-**ר'**| א ח'.
+**ר'** | א ח'.
 
 
 ###### Variants on Ketubot 2:3:40
@@ -2694,7 +2694,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:40)
 
 
-**שמעון2**| ד שמעו'.
+**שמעון2** | ד שמעו'.
 
 
 ###### Variants on Ketubot 2:3:41
@@ -2702,7 +2702,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:41)
 
 
-**מעלין**| ד מעלי'.
+**מעלין** | ד מעלי'.
 
 
 ###### Variants on Ketubot 2:3:42
@@ -2710,7 +2710,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:42)
 
 
-**ולא - אלא**| ג ח'.
+**ולא - אלא** | ג ח'.
 
 
 ###### Variants on Ketubot 2:3:43
@@ -2718,7 +2718,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:43)
 
 
-**לא כשתבא**| א ולא שתבוא.
+**לא כשתבא** | א ולא שתבוא.
 
 
 ###### Variants on Ketubot 2:3:44
@@ -2726,7 +2726,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:44)
 
 
-**כשתאמר**| ד לכשתאמר א שתאמר.
+**כשתאמר** | ד לכשתאמר א שתאמר.
 
 
 ###### Variants on Ketubot 2:3:45
@@ -2734,7 +2734,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:45)
 
 
-**יתנו**| ג ויתנו.
+**יתנו** | ג ויתנו.
 
 
 ###### Variants on Ketubot 2:3:46
@@ -2742,7 +2742,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/2:3:46)
 
 
-**לו**| כ"ה א ג ד. ב לה.
+**לו** | כ"ה א ג ד. ב לה.
 
 
 
@@ -2756,7 +2756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:1)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Ketubot 3:1:2
@@ -2764,7 +2764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:2)
 
 
-**ובסוריא**| א בסוריא.
+**ובסוריא** | א בסוריא.
 
 
 ###### Variants on Ketubot 3:1:3
@@ -2772,7 +2772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:3)
 
 
-**עד**| ד ועד.
+**עד** | ד ועד.
 
 
 ###### Variants on Ketubot 3:1:4
@@ -2780,7 +2780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:4)
 
 
-**ששלוחי**| ג [שיהו] שלוחי א ששליח.
+**ששלוחי** | ג [שיהו] שלוחי א ששליח.
 
 
 ###### Variants on Ketubot 3:1:5
@@ -2788,7 +2788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:5)
 
 
-**ראש חדש**| ד ר"ח א ראש החודש.
+**ראש חדש** | ד ר"ח א ראש החודש.
 
 
 ###### Variants on Ketubot 3:1:6
@@ -2796,7 +2796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:6)
 
 
-**מגיעין**| ד מגיעי' א מגיע.
+**מגיעין** | ד מגיעי' א מגיע.
 
 
 ###### Variants on Ketubot 3:1:7
@@ -2804,7 +2804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:7)
 
 
-**בבל**| ד ובבל.
+**בבל** | ד ובבל.
 
 
 ###### Variants on Ketubot 3:1:8
@@ -2812,7 +2812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:8)
 
 
-**כסוריא**| כ"ה א ד. ב בסוריא.
+**כסוריא** | כ"ה א ד. ב בסוריא.
 
 
 ###### Variants on Ketubot 3:1:9
@@ -2820,7 +2820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:9)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Ketubot 3:1:10
@@ -2828,7 +2828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:10)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 3:1:11
@@ -2836,7 +2836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:11)
 
 
-**מפני שהיה**| א כשהיו.
+**מפני שהיה** | א כשהיו.
 
 
 ###### Variants on Ketubot 3:1:12
@@ -2844,7 +2844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:12)
 
 
-**בית דין שם**| א שם בית דין.
+**בית דין שם** | א שם בית דין.
 
 
 ###### Variants on Ketubot 3:1:13
@@ -2852,7 +2852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:13)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 3:1:14
@@ -2860,7 +2860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:14)
 
 
-**ראשון**| ד ראשו'.
+**ראשון** | ד ראשו'.
 
 
 ###### Variants on Ketubot 3:1:15
@@ -2868,7 +2868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:15)
 
 
-**ללויה**| א לכהונה.
+**ללויה** | א לכהונה.
 
 
 ###### Variants on Ketubot 3:1:16
@@ -2876,7 +2876,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:1:16)
 
 
-**והחולק**| ד והחלק.
+**והחולק** | ד והחלק.
 
 
 
@@ -2887,7 +2887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:1)
 
 
-**אפי'**| א ד אפילו (ב"פ).
+**אפי'** | א ד אפילו (ב"פ).
 
 
 ###### Variants on Ketubot 3:2:2
@@ -2895,7 +2895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:2)
 
 
-**ומבעלה**| א ובעלה.
+**ומבעלה** | א ובעלה.
 
 
 ###### Variants on Ketubot 3:2:3
@@ -2903,7 +2903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:3)
 
 
-**ידי**| א פי.
+**ידי** | א פי.
 
 
 ###### Variants on Ketubot 3:2:4
@@ -2911,7 +2911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:4)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 3:2:5
@@ -2919,7 +2919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:5)
 
 
-**עד**| א ד ועד.
+**עד** | א ד ועד.
 
 
 ###### Variants on Ketubot 3:2:6
@@ -2927,7 +2927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:6)
 
 
-**שיצאו**| א שיצאו [אמרו לו אין אדם מעיד על פי עצמו].
+**שיצאו** | א שיצאו [אמרו לו אין אדם מעיד על פי עצמו].
 
 
 ###### Variants on Ketubot 3:2:7
@@ -2935,7 +2935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:7)
 
 
-**ואע"פ**| א אף על פי.
+**ואע"פ** | א אף על פי.
 
 
 ###### Variants on Ketubot 3:2:8
@@ -2943,7 +2943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:8)
 
 
-**ייחד**| ד יחד.
+**ייחד** | ד יחד.
 
 
 ###### Variants on Ketubot 3:2:9
@@ -2951,7 +2951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:9)
 
 
-**היתה**| א והיתה.
+**היתה** | א והיתה.
 
 
 ###### Variants on Ketubot 3:2:10
@@ -2959,7 +2959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:2:10)
 
 
-**ולא נתיחדה עמו**| א לא נתייחד עימה.
+**ולא נתיחדה עמו** | א לא נתייחד עימה.
 
 
 
@@ -2970,7 +2970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:1)
 
 
-**שאמ'**| ד שאמר א אמ'.
+**שאמ'** | ד שאמר א אמ'.
 
 
 ###### Variants on Ketubot 3:3:2
@@ -2978,7 +2978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:2)
 
 
-**אבא**| א אבה.
+**אבא** | א אבה.
 
 
 ###### Variants on Ketubot 3:3:3
@@ -2986,7 +2986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:3)
 
 
-**ומשפחה**| ד ומשפח'.
+**ומשפחה** | ד ומשפח'.
 
 
 ###### Variants on Ketubot 3:3:4
@@ -2994,7 +2994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:4)
 
 
-**טהור'**| א ד טהורה.
+**טהור'** | א ד טהורה.
 
 
 ###### Variants on Ketubot 3:3:5
@@ -3002,7 +3002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:5)
 
 
-**שאכלנו-של**| א ושאכלנו בקצצה שבין פלוני.
+**שאכלנו-של** | א ושאכלנו בקצצה שבין פלוני.
 
 
 ###### Variants on Ketubot 3:3:6
@@ -3010,7 +3010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:6)
 
 
-**פלנית**| ד פלוני' א לפלוני.
+**פלנית** | ד פלוני' א לפלוני.
 
 
 ###### Variants on Ketubot 3:3:7
@@ -3018,7 +3018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:7)
 
 
-**ושאמ'**| ד ושאמר.
+**ושאמ'** | ד ושאמר.
 
 
 ###### Variants on Ketubot 3:3:8
@@ -3026,7 +3026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:8)
 
 
-**לו**| א ח'.
+**לו** | א ח'.
 
 
 ###### Variants on Ketubot 3:3:9
@@ -3034,7 +3034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:9)
 
 
-**רבו**| א ר'.
+**רבו** | א ר'.
 
 
 ###### Variants on Ketubot 3:3:10
@@ -3042,7 +3042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:10)
 
 
-**לפל'**| א ד לפלוני.
+**לפל'** | א ד לפלוני.
 
 
 ###### Variants on Ketubot 3:3:11
@@ -3050,7 +3050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:11)
 
 
-**תרומות**| א ד תרומה.
+**תרומות** | א ד תרומה.
 
 
 ###### Variants on Ketubot 3:3:12
@@ -3058,7 +3058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:12)
 
 
-**לפלני**| א ד לפלוני.
+**לפלני** | א ד לפלוני.
 
 
 ###### Variants on Ketubot 3:3:13
@@ -3066,7 +3066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:13)
 
 
-**נאמנין**| א נאמן.
+**נאמנין** | א נאמן.
 
 
 ###### Variants on Ketubot 3:3:14
@@ -3074,7 +3074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:14)
 
 
-**או שהיו אחרים**| א את שאחרים.
+**או שהיו אחרים** | א את שאחרים.
 
 
 ###### Variants on Ketubot 3:3:15
@@ -3082,7 +3082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:15)
 
 
-**מוליכין**| ד מוליכים.
+**מוליכין** | ד מוליכים.
 
 
 ###### Variants on Ketubot 3:3:16
@@ -3090,7 +3090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:16)
 
 
-**אין**| א ד ח'.
+**אין** | א ד ח'.
 
 
 ###### Variants on Ketubot 3:3:17
@@ -3098,7 +3098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:17)
 
 
-**נאמנין**| א נאמן.
+**נאמנין** | א נאמן.
 
 
 ###### Variants on Ketubot 3:3:18
@@ -3106,7 +3106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:18)
 
 
-**אבל אם**| א ח'.
+**אבל אם** | א ח'.
 
 
 ###### Variants on Ketubot 3:3:19
@@ -3114,7 +3114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:19)
 
 
-**הרי- נאמנין**| א פסול.
+**הרי- נאמנין** | א פסול.
 
 
 ###### Variants on Ketubot 3:3:20
@@ -3122,7 +3122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:20)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 3:3:21
@@ -3130,7 +3130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:21)
 
 
-**אין נאמנין2**| א [אבל] אין נאמן. ד ח'.
+**אין נאמנין2** | א [אבל] אין נאמן. ד ח'.
 
 
 ###### Variants on Ketubot 3:3:22
@@ -3138,7 +3138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:22)
 
 
-**הייתי**| ד היתי.
+**הייתי** | ד היתי.
 
 
 ###### Variants on Ketubot 3:3:23
@@ -3146,7 +3146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:23)
 
 
-**בפלני**| א ד בפלוני.
+**בפלני** | א ד בפלוני.
 
 
 ###### Variants on Ketubot 3:3:24
@@ -3154,7 +3154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:24)
 
 
-**לפלנית**| ד לפלונית א לפלוני.
+**לפלנית** | ד לפלונית א לפלוני.
 
 
 ###### Variants on Ketubot 3:3:25
@@ -3162,7 +3162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:25)
 
 
-**פל'**| א ד פלונית.
+**פל'** | א ד פלונית.
 
 
 ###### Variants on Ketubot 3:3:26
@@ -3170,7 +3170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:26)
 
 
-**פלני**| ד פלוני א פלונית.
+**פלני** | ד פלוני א פלונית.
 
 
 ###### Variants on Ketubot 3:3:27
@@ -3178,7 +3178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:27)
 
 
-**ר'**| א ור'.
+**ר'** | א ור'.
 
 
 ###### Variants on Ketubot 3:3:28
@@ -3186,7 +3186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:28)
 
 
-**יוחנן**| ד יוחנ'.
+**יוחנן** | ד יוחנ'.
 
 
 ###### Variants on Ketubot 3:3:29
@@ -3194,7 +3194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:29)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 3:3:30
@@ -3202,7 +3202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:30)
 
 
-**נאמנין**| א נאמן.
+**נאמנין** | א נאמן.
 
 
 ###### Variants on Ketubot 3:3:31
@@ -3210,7 +3210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:31)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Ketubot 3:3:32
@@ -3218,7 +3218,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:32)
 
 
-**ברוקה2**| א ברוקא.
+**ברוקה2** | א ברוקא.
 
 
 ###### Variants on Ketubot 3:3:33
@@ -3226,7 +3226,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:33)
 
 
-**או קטן**| א וקטן. ג ח'.
+**או קטן** | א וקטן. ג ח'.
 
 
 ###### Variants on Ketubot 3:3:34
@@ -3234,7 +3234,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:34)
 
 
-**לומ'**| א ד לומר.
+**לומ'** | א ד לומר.
 
 
 ###### Variants on Ketubot 3:3:35
@@ -3242,7 +3242,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:35)
 
 
-**מיכן**| ד מכא'.
+**מיכן** | ד מכא'.
 
 
 ###### Variants on Ketubot 3:3:36
@@ -3250,7 +3250,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:36)
 
 
-**זה**| א זה [ומהלך בתוך שדהו ונוטל את נחילו אם הזיק משלם מה שהזיק].
+**זה** | א זה [ומהלך בתוך שדהו ונוטל את נחילו אם הזיק משלם מה שהזיק].
 
 
 ###### Variants on Ketubot 3:3:37
@@ -3258,7 +3258,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:37)
 
 
-**במי - אמורים**| ד בד"א א אימתי.
+**במי - אמורים** | ד בד"א א אימתי.
 
 
 ###### Variants on Ketubot 3:3:38
@@ -3266,7 +3266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:38)
 
 
-**נאמנין**| ד נאמני'.
+**נאמנין** | ד נאמני'.
 
 
 ###### Variants on Ketubot 3:3:39
@@ -3274,7 +3274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:39)
 
 
-**אלא**| א ח'.
+**אלא** | א ח'.
 
 
 ###### Variants on Ketubot 3:3:40
@@ -3282,7 +3282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:40)
 
 
-**מתוך הפיתוי**| ד מתו' הפתוי.
+**מתוך הפיתוי** | ד מתו' הפתוי.
 
 
 ###### Variants on Ketubot 3:3:41
@@ -3290,7 +3290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:3:41)
 
 
-**ומתוך**| א [אלא] מתוך.
+**ומתוך** | א [אלא] מתוך.
 
 
 
@@ -3301,7 +3301,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:1)
 
 
-**נשים**| א ח'.
+**נשים** | א ח'.
 
 
 ###### Variants on Ketubot 3:4:2
@@ -3309,7 +3309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:2)
 
 
-**אחד עבדים**| א העבדים.
+**אחד עבדים** | א העבדים.
 
 
 ###### Variants on Ketubot 3:4:3
@@ -3317,7 +3317,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:3)
 
 
-**ואחד קטנים**| א ואחד הקטנים ג וקטנים.
+**ואחד קטנים** | א ואחד הקטנים ג וקטנים.
 
 
 ###### Variants on Ketubot 3:4:4
@@ -3325,7 +3325,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:4)
 
 
-**נאמנין**| ד נאמני'.
+**נאמנין** | ד נאמני'.
 
 
 ###### Variants on Ketubot 3:4:5
@@ -3333,7 +3333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:5)
 
 
-**לומ'**| א ד לומר.
+**לומ'** | א ד לומר.
 
 
 ###### Variants on Ketubot 3:4:6
@@ -3341,7 +3341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:6)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 3:4:7
@@ -3349,7 +3349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:7)
 
 
-**שנשבית**| ג שנישבת.
+**שנשבית** | ג שנישבת.
 
 
 ###### Variants on Ketubot 3:4:8
@@ -3357,7 +3357,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:8)
 
 
-**אפי'**| ד אפילו א ואפילו.
+**אפי'** | ד אפילו א ואפילו.
 
 
 ###### Variants on Ketubot 3:4:9
@@ -3365,7 +3365,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:9)
 
 
-**היא**| א ג ח'.
+**היא** | א ג ח'.
 
 
 ###### Variants on Ketubot 3:4:10
@@ -3373,7 +3373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:4:10)
 
 
-**קיימת**| א ג מאתים.
+**קיימת** | א ג מאתים.
 
 
 
@@ -3384,7 +3384,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:1)
 
 
-**החרשת**| ג חרשת.
+**החרשת** | ג חרשת.
 
 
 ###### Variants on Ketubot 3:5:2
@@ -3392,7 +3392,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:2)
 
 
-**ועל השוטה**| ג וש...
+**ועל השוטה** | ג וש...
 
 
 ###### Variants on Ketubot 3:5:3
@@ -3400,7 +3400,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:3)
 
 
-**בוגרת**| א הבוגרת.
+**בוגרת** | א הבוגרת.
 
 
 ###### Variants on Ketubot 3:5:4
@@ -3408,7 +3408,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:4)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 3:5:5
@@ -3416,7 +3416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:5)
 
 
-**סומה**| ד סומא א [על] הסומא ג [על] המפותה.
+**סומה** | ד סומא א [על] הסומא ג [על] המפותה.
 
 
 ###### Variants on Ketubot 3:5:6
@@ -3424,7 +3424,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:6)
 
 
-**ואילונית**| א ג ו[על] אילונית.
+**ואילונית** | א ג ו[על] אילונית.
 
 
 ###### Variants on Ketubot 3:5:7
@@ -3432,7 +3432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:7)
 
 
-**ר' נחוניא - קנס**| ב ח' (והושלם עפ"י א ד). ג ר נח... (כחמש תיבות) ס.
+**ר' נחוניא - קנס** | ב ח' (והושלם עפ"י א ד). ג ר נח... (כחמש תיבות) ס.
 
 
 ###### Variants on Ketubot 3:5:8
@@ -3440,7 +3440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:8)
 
 
-**אומר**| א אומ'.
+**אומר** | א אומ'.
 
 
 ###### Variants on Ketubot 3:5:9
@@ -3448,7 +3448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:9)
 
 
-**אחו'**| א אחות (ב"פ).
+**אחו'** | א אחות (ב"פ).
 
 
 ###### Variants on Ketubot 3:5:10
@@ -3456,7 +3456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:10)
 
 
-**הנדה**| א הנידה.
+**הנדה** | א הנידה.
 
 
 ###### Variants on Ketubot 3:5:11
@@ -3464,7 +3464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:11)
 
 
-**אין**| ד אי'.
+**אין** | ד אי'.
 
 
 ###### Variants on Ketubot 3:5:12
@@ -3472,7 +3472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:12)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 3:5:13
@@ -3480,7 +3480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:13)
 
 
-**הכפורים**| א ג הכיפורים.
+**הכפורים** | א ג הכיפורים.
 
 
 ###### Variants on Ketubot 3:5:14
@@ -3488,7 +3488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:5:14)
 
 
-**הוא**| ד היא.
+**הוא** | ד היא.
 
 
 
@@ -3499,7 +3499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:1)
 
 
-**אחד-המפתה**| א ח'.
+**אחד-המפתה** | א ח'.
 
 
 ###### Variants on Ketubot 3:6:2
@@ -3507,7 +3507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:2)
 
 
-**אונס**| א האונס (ב"פ).
+**אונס** | א האונס (ב"פ).
 
 
 ###### Variants on Ketubot 3:6:3
@@ -3515,7 +3515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:3)
 
 
-**את הצער**| ג צער.
+**את הצער** | ג צער.
 
 
 ###### Variants on Ketubot 3:6:4
@@ -3523,7 +3523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:4)
 
 
-**מפתה**| ג ומפתה א [והאונס] (ונמחק ע"י קוים זקופים בראש התיבה ובסופה) והמפתה.
+**מפתה** | ג ומפתה א [והאונס] (ונמחק ע"י קוים זקופים בראש התיבה ובסופה) והמפתה.
 
 
 ###### Variants on Ketubot 3:6:5
@@ -3531,7 +3531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:5)
 
 
-**אינו**| א ג אין.
+**אינו** | א ג אין.
 
 
 ###### Variants on Ketubot 3:6:6
@@ -3539,7 +3539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:6)
 
 
-**נותן**| ד נות'.
+**נותן** | ד נות'.
 
 
 ###### Variants on Ketubot 3:6:7
@@ -3547,7 +3547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:7)
 
 
-**את הצער**| ג ח'.
+**את הצער** | ג ח'.
 
 
 ###### Variants on Ketubot 3:6:8
@@ -3555,7 +3555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:8)
 
 
-**שמעון**| א שמע' ד שמעו'.
+**שמעון** | א שמע' ד שמעו'.
 
 
 ###### Variants on Ketubot 3:6:9
@@ -3563,7 +3563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:9)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 3:6:10
@@ -3571,7 +3571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:10)
 
 
-**נותנין**| ד נותני'.
+**נותנין** | ד נותני'.
 
 
 ###### Variants on Ketubot 3:6:11
@@ -3579,7 +3579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:11)
 
 
-**את הצער**| ד הצער ג צער.
+**את הצער** | ד הצער ג צער.
 
 
 ###### Variants on Ketubot 3:6:12
@@ -3587,7 +3587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:12)
 
 
-**שסופן לכך**| ג שסופה להצטער.
+**שסופן לכך** | ג שסופה להצטער.
 
 
 ###### Variants on Ketubot 3:6:13
@@ -3595,7 +3595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:13)
 
 
-**אמרו**| ג אמ'.
+**אמרו** | ג אמ'.
 
 
 ###### Variants on Ketubot 3:6:14
@@ -3603,7 +3603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:14)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Ketubot 3:6:15
@@ -3611,7 +3611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:15)
 
 
-**הנבעלת**| ד נבעלת.
+**הנבעלת** | ד נבעלת.
 
 
 ###### Variants on Ketubot 3:6:16
@@ -3619,7 +3619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:16)
 
 
-**ברצון - ברצון**| ג באונס לנבעלת ברצון.
+**ברצון - ברצון** | ג באונס לנבעלת ברצון.
 
 
 ###### Variants on Ketubot 3:6:17
@@ -3627,7 +3627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:17)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 3:6:18
@@ -3635,7 +3635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:18)
 
 
-**שאמרו**| ג שאמ'.
+**שאמרו** | ג שאמ'.
 
 
 ###### Variants on Ketubot 3:6:19
@@ -3643,7 +3643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:19)
 
 
-**אונס**| א ג האונס.
+**אונס** | א ג האונס.
 
 
 ###### Variants on Ketubot 3:6:20
@@ -3651,7 +3651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:20)
 
 
-**נותן**| ד נות'.
+**נותן** | ד נות'.
 
 
 ###### Variants on Ketubot 3:6:21
@@ -3659,7 +3659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:21)
 
 
-**אבל**| כ"ה א ג. ב אף. ד ח'.
+**אבל** | כ"ה א ג. ב אף. ד ח'.
 
 
 ###### Variants on Ketubot 3:6:22
@@ -3667,7 +3667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:22)
 
 
-**לכשיוציא**| א ג כשיוציא ב לכשיוציא [נותן בושתה ופגמה מיד מה בין נותן].
+**לכשיוציא** | א ג כשיוציא ב לכשיוציא [נותן בושתה ופגמה מיד מה בין נותן].
 
 
 ###### Variants on Ketubot 3:6:23
@@ -3675,7 +3675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:23)
 
 
-**אין**| כ"ה א ג. ד אי' ב לאין.
+**אין** | כ"ה א ג. ד אי' ב לאין.
 
 
 ###### Variants on Ketubot 3:6:24
@@ -3683,7 +3683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:24)
 
 
-**יוסה**| א ג ד יוסי.
+**יוסה** | א ג ד יוסי.
 
 
 ###### Variants on Ketubot 3:6:25
@@ -3691,7 +3691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:25)
 
 
-**בי ר'**| א ג ד בר'.
+**בי ר'** | א ג ד בר'.
 
 
 ###### Variants on Ketubot 3:6:26
@@ -3699,7 +3699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:26)
 
 
-**אומ'**| א או' ד אומר.
+**אומ'** | א או' ד אומר.
 
 
 ###### Variants on Ketubot 3:6:27
@@ -3707,7 +3707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:27)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 3:6:28
@@ -3715,7 +3715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:28)
 
 
-**מפתה - נותן**| א המפתה כשיוציא.
+**מפתה - נותן** | א המפתה כשיוציא.
 
 
 ###### Variants on Ketubot 3:6:29
@@ -3723,7 +3723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:29)
 
 
-**נותן2**| א הנותן.
+**נותן2** | א הנותן.
 
 
 ###### Variants on Ketubot 3:6:30
@@ -3731,7 +3731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:30)
 
 
-**לאחר**| א אחר.
+**לאחר** | א אחר.
 
 
 ###### Variants on Ketubot 3:6:31
@@ -3739,7 +3739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:31)
 
 
-**נותן3**| א שהנותן.
+**נותן3** | א שהנותן.
 
 
 ###### Variants on Ketubot 3:6:32
@@ -3747,7 +3747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:32)
 
 
-**יורשה**| ב יורשה [אם מתה] (ונוקד למחיקה).
+**יורשה** | ב יורשה [אם מתה] (ונוקד למחיקה).
 
 
 ###### Variants on Ketubot 3:6:33
@@ -3755,7 +3755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:33)
 
 
-**נותן**| ד נות' א והנותן.
+**נותן** | ד נות' א והנותן.
 
 
 ###### Variants on Ketubot 3:6:34
@@ -3763,7 +3763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:6:34)
 
 
-**זמן**| ד זמ'.
+**זמן** | ד זמ'.
 
 
 
@@ -3774,7 +3774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:1)
 
 
-**המוציא**| ד המוצי'.
+**המוציא** | ד המוצי'.
 
 
 ###### Variants on Ketubot 3:7:2
@@ -3782,7 +3782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:2)
 
 
-**שם רע**| כ"ה א ד. ב ח'.
+**שם רע** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Ketubot 3:7:3
@@ -3790,7 +3790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:3)
 
 
-**כהנים**| ד כהני'.
+**כהנים** | ד כהני'.
 
 
 ###### Variants on Ketubot 3:7:4
@@ -3798,7 +3798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:4)
 
 
-**ארבעים**| א [את] הארבעים.
+**ארבעים** | א [את] הארבעים.
 
 
 ###### Variants on Ketubot 3:7:5
@@ -3806,7 +3806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:5)
 
 
-**בין אביה יכולין**| א ובין אביה יכולה.
+**בין אביה יכולין** | א ובין אביה יכולה.
 
 
 ###### Variants on Ketubot 3:7:6
@@ -3814,7 +3814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:6)
 
 
-**ואם**| פ אם.
+**ואם** | פ אם.
 
 
 ###### Variants on Ketubot 3:7:7
@@ -3822,7 +3822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:7)
 
 
-**ואם-אביה**| א ח'. ד נ'. וגו'.
+**ואם-אביה** | א ח'. ד נ'. וגו'.
 
 
 ###### Variants on Ketubot 3:7:8
@@ -3830,7 +3830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:8)
 
 
-**ואומ'**| ד ואומר. א ח'.
+**ואומ'** | ד ואומר. א ח'.
 
 
 ###### Variants on Ketubot 3:7:9
@@ -3838,7 +3838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:9)
 
 
-**מדעתה**| א ד ח'.
+**מדעתה** | א ד ח'.
 
 
 ###### Variants on Ketubot 3:7:10
@@ -3846,7 +3846,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:10)
 
 
-**לו אתה**| א [דבר אחר ולו תהיה לאשה] לו את.
+**לו אתה** | א [דבר אחר ולו תהיה לאשה] לו את.
 
 
 ###### Variants on Ketubot 3:7:11
@@ -3854,7 +3854,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:7:11)
 
 
-**ואי**| א ואין.
+**ואי** | א ואין.
 
 
 
@@ -3865,7 +3865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:1)
 
 
-**מבת**| ד מב'.
+**מבת** | ד מב'.
 
 
 ###### Variants on Ketubot 3:8:2
@@ -3873,7 +3873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:2)
 
 
-**אחד**| ד א'.
+**אחד** | ד א'.
 
 
 ###### Variants on Ketubot 3:8:3
@@ -3881,7 +3881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:3)
 
 
-**קנס**| א ד קנס [משתביא שתי שערות ועד שתיבגר (שתבגור ד) יש לה קנס ואין לה מכר].
+**קנס** | א ד קנס [משתביא שתי שערות ועד שתיבגר (שתבגור ד) יש לה קנס ואין לה מכר].
 
 
 ###### Variants on Ketubot 3:8:4
@@ -3889,7 +3889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:4)
 
 
-**ר' מאיר**| ד ר"מ.
+**ר' מאיר** | ד ר"מ.
 
 
 ###### Variants on Ketubot 3:8:5
@@ -3897,7 +3897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:5)
 
 
-**שהיה ר' מאיר**| ד שהיה ר"מ ג שר' מאיר.
+**שהיה ר' מאיר** | ד שהיה ר"מ ג שר' מאיר.
 
 
 ###### Variants on Ketubot 3:8:6
@@ -3905,7 +3905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:6)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 3:8:7
@@ -3913,7 +3913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:7)
 
 
-**מכר אין קנס**| ד קנס אי' מכר.
+**מכר אין קנס** | ד קנס אי' מכר.
 
 
 ###### Variants on Ketubot 3:8:8
@@ -3921,7 +3921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:8)
 
 
-**וכל**| א וכל [מקום] ד וכל [מקו'].
+**וכל** | א וכל [מקום] ד וכל [מקו'].
 
 
 ###### Variants on Ketubot 3:8:9
@@ -3929,7 +3929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:9)
 
 
-**קנס אין מכר**| ד מכר אין קנס.
+**קנס אין מכר** | ד מכר אין קנס.
 
 
 ###### Variants on Ketubot 3:8:10
@@ -3937,7 +3937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:10)
 
 
-**אומ'**| ד אומרי'.
+**אומ'** | ד אומרי'.
 
 
 ###### Variants on Ketubot 3:8:11
@@ -3945,7 +3945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/3:8:11)
 
 
-**שתבגור**| א שתיבגר.
+**שתבגור** | א שתיבגר.
 
 
 
@@ -3959,7 +3959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:1)
 
 
-**יפה**| א ייפה.
+**יפה** | א ייפה.
 
 
 ###### Variants on Ketubot 4:1:2
@@ -3967,7 +3967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:2)
 
 
-**כח**| א כוח.
+**כח** | א כוח.
 
 
 ###### Variants on Ketubot 4:1:3
@@ -3975,7 +3975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:3)
 
 
-**הבעל... האב**| א האב... הבעל.
+**הבעל... האב** | א האב... הבעל.
 
 
 ###### Variants on Ketubot 4:1:4
@@ -3983,7 +3983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:4)
 
 
-**וכח**| א וכוח.
+**וכח** | א וכוח.
 
 
 ###### Variants on Ketubot 4:1:5
@@ -3991,7 +3991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:5)
 
 
-**האב... הבעל**| א הבעל... האב.
+**האב... הבעל** | א הבעל... האב.
 
 
 ###### Variants on Ketubot 4:1:6
@@ -3999,7 +3999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:6)
 
 
-**הבעל2**| ד הבע'.
+**הבעל2** | ד הבע'.
 
 
 ###### Variants on Ketubot 4:1:7
@@ -4007,7 +4007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:7)
 
 
-**יפה כח הבעל2**| א ח'.
+**יפה כח הבעל2** | א ח'.
 
 
 ###### Variants on Ketubot 4:1:8
@@ -4015,7 +4015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:8)
 
 
-**שהבעל**| א שבעל.
+**שהבעל** | א שבעל.
 
 
 ###### Variants on Ketubot 4:1:9
@@ -4023,7 +4023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:9)
 
 
-**אוכל - שהבעל**| ב ח' (והושלם עפ"י א ד).
+**אוכל - שהבעל** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 4:1:10
@@ -4031,7 +4031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:10)
 
 
-**פירות**| א פירות [ירושתה].
+**פירות** | א פירות [ירושתה].
 
 
 ###### Variants on Ketubot 4:1:11
@@ -4039,7 +4039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:11)
 
 
-**שאי'**| א שאין.
+**שאי'** | א שאין.
 
 
 ###### Variants on Ketubot 4:1:12
@@ -4047,7 +4047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:1:12)
 
 
-**באב**| א באב [ר' יוסי בד' יהודה אומ' אף האב].
+**באב** | א באב [ר' יוסי בד' יהודה אומ' אף האב].
 
 
 
@@ -4058,7 +4058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:1)
 
 
-**יפה**| א ייפה.
+**יפה** | א ייפה.
 
 
 ###### Variants on Ketubot 4:2:2
@@ -4066,7 +4066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:2)
 
 
-**שהבעל**| ד שהבע'.
+**שהבעל** | ד שהבע'.
 
 
 ###### Variants on Ketubot 4:2:3
@@ -4074,7 +4074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:3)
 
 
-**בפרקונה**| א ובפירקונה.
+**בפרקונה** | א ובפירקונה.
 
 
 ###### Variants on Ketubot 4:2:4
@@ -4082,7 +4082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:4)
 
 
-**ובקבורתה**| ד ובקבורת'.
+**ובקבורתה** | ד ובקבורת'.
 
 
 ###### Variants on Ketubot 4:2:5
@@ -4090,7 +4090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:2:5)
 
 
-**מה**| א מה [שמפני] (וסומן למחיקה).
+**מה** | א מה [שמפני] (וסומן למחיקה).
 
 
 
@@ -4101,7 +4101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:1)
 
 
-**ייפה**| ד יפה.
+**ייפה** | ד יפה.
 
 
 ###### Variants on Ketubot 4:3:2
@@ -4109,7 +4109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:2)
 
 
-**אשה**| א האשה.
+**אשה** | א האשה.
 
 
 ###### Variants on Ketubot 4:3:3
@@ -4117,7 +4117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:3)
 
 
-**יבמה**| א היבמה.
+**יבמה** | א היבמה.
 
 
 ###### Variants on Ketubot 4:3:4
@@ -4125,7 +4125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:4)
 
 
-**וכח**| א וכוח.
+**וכח** | א וכוח.
 
 
 ###### Variants on Ketubot 4:3:5
@@ -4133,7 +4133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:5)
 
 
-**יפה**| א ייפה.
+**יפה** | א ייפה.
 
 
 ###### Variants on Ketubot 4:3:6
@@ -4141,7 +4141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:6)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 4:3:7
@@ -4149,7 +4149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:7)
 
 
-**ייפה**| ד יפה.
+**ייפה** | ד יפה.
 
 
 ###### Variants on Ketubot 4:3:8
@@ -4157,7 +4157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:8)
 
 
-**יבמה**| ד יבמ'.
+**יבמה** | ד יבמ'.
 
 
 ###### Variants on Ketubot 4:3:9
@@ -4165,7 +4165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:9)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 4:3:10
@@ -4173,7 +4173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:10)
 
 
-**היא**| ד ח'.
+**היא** | ד ח'.
 
 
 ###### Variants on Ketubot 4:3:11
@@ -4181,7 +4181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:3:11)
 
 
-**שאין**| ד שאי'.
+**שאין** | ד שאי'.
 
 
 
@@ -4192,7 +4192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:1)
 
 
-**שלוחיה או עם**| א ח'.
+**שלוחיה או עם** | א ח'.
 
 
 ###### Variants on Ketubot 4:4:2
@@ -4200,7 +4200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:2)
 
 
-**או שהלכו**| א הלכו.
+**או שהלכו** | א הלכו.
 
 
 ###### Variants on Ketubot 4:4:3
@@ -4208,7 +4208,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:3)
 
 
-**היתה**| א [או] שהיתה.
+**היתה** | א [או] שהיתה.
 
 
 ###### Variants on Ketubot 4:4:4
@@ -4216,7 +4216,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:4)
 
 
-**ונכנסה ולנה**| א נכנסה ללון.
+**ונכנסה ולנה** | א נכנסה ללון.
 
 
 ###### Variants on Ketubot 4:4:5
@@ -4224,7 +4224,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:5)
 
 
-**שנכנס**| א שנכנסה.
+**שנכנס** | א שנכנסה.
 
 
 ###### Variants on Ketubot 4:4:6
@@ -4232,7 +4232,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:6)
 
 
-**לחופה**| ד לחופ'.
+**לחופה** | ד לחופ'.
 
 
 ###### Variants on Ketubot 4:4:7
@@ -4240,7 +4240,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:7)
 
 
-**לשם**| א לשום.
+**לשם** | א לשום.
 
 
 ###### Variants on Ketubot 4:4:8
@@ -4248,7 +4248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:8)
 
 
-**ומתה**| א ומתו.
+**ומתה** | א ומתו.
 
 
 ###### Variants on Ketubot 4:4:9
@@ -4256,7 +4256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:9)
 
 
-**אע"פ**| ד אעפ"י א אף על פי.
+**אע"פ** | ד אעפ"י א אף על פי.
 
 
 ###### Variants on Ketubot 4:4:10
@@ -4264,7 +4264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:10)
 
 
-**או שמסרו**| א מסרו.
+**או שמסרו** | א מסרו.
 
 
 ###### Variants on Ketubot 4:4:11
@@ -4272,7 +4272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:11)
 
 
-**או2**| ד ח'.
+**או2** | ד ח'.
 
 
 ###### Variants on Ketubot 4:4:12
@@ -4280,7 +4280,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:12)
 
 
-**היתה לה**| א שהיתה לו.
+**היתה לה** | א שהיתה לו.
 
 
 ###### Variants on Ketubot 4:4:13
@@ -4288,7 +4288,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:13)
 
 
-**ונכנסה**| א נכנסה.
+**ונכנסה** | א נכנסה.
 
 
 ###### Variants on Ketubot 4:4:14
@@ -4296,7 +4296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:14)
 
 
-**ולנה - שנכנסה**| א ח'.
+**ולנה - שנכנסה** | א ח'.
 
 
 ###### Variants on Ketubot 4:4:15
@@ -4304,7 +4304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:15)
 
 
-**לשם**| א לשום.
+**לשם** | א לשום.
 
 
 ###### Variants on Ketubot 4:4:16
@@ -4312,7 +4312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:16)
 
 
-**ומתה**| א ומתו.
+**ומתה** | א ומתו.
 
 
 ###### Variants on Ketubot 4:4:17
@@ -4320,7 +4320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:17)
 
 
-**אע"פ**| ד אעפ"י א אף על פי.
+**אע"פ** | ד אעפ"י א אף על פי.
 
 
 ###### Variants on Ketubot 4:4:18
@@ -4328,7 +4328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:18)
 
 
-**במי**| א ד במה.
+**במי** | א ד במה.
 
 
 ###### Variants on Ketubot 4:4:19
@@ -4336,7 +4336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:19)
 
 
-**אמורים**| ד אמו'.
+**אמורים** | ד אמו'.
 
 
 ###### Variants on Ketubot 4:4:20
@@ -4344,7 +4344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:20)
 
 
-**בכתובתה-ד"א**| ב ח' (והושלם עפ"י א ד).
+**בכתובתה-ד"א** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 4:4:21
@@ -4352,7 +4352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:21)
 
 
-**אין**| א אינה.
+**אין** | א אינה.
 
 
 ###### Variants on Ketubot 4:4:22
@@ -4360,7 +4360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:22)
 
 
-**בתרומה**| א ח'.
+**בתרומה** | א ח'.
 
 
 ###### Variants on Ketubot 4:4:23
@@ -4368,7 +4368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:4:23)
 
 
-**שתכנס**| א שתיכנס.
+**שתכנס** | א שתיכנס.
 
 
 
@@ -4379,7 +4379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:1)
 
 
-**אין**| א ח'.
+**אין** | א ח'.
 
 
 ###### Variants on Ketubot 4:5:2
@@ -4387,7 +4387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:2)
 
 
-**ד"א**| א דבר' אמו'.
+**ד"א** | א דבר' אמו'.
 
 
 ###### Variants on Ketubot 4:5:3
@@ -4395,7 +4395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:3)
 
 
-**בשבוית**| א בשבוי (ב"פ) ג בשבויות.
+**בשבוית** | א בשבוי (ב"פ) ג בשבויות.
 
 
 ###### Variants on Ketubot 4:5:4
@@ -4403,7 +4403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:4)
 
 
-**יוציא**| א ח'.
+**יוציא** | א ח'.
 
 
 ###### Variants on Ketubot 4:5:5
@@ -4411,7 +4411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:5)
 
 
-**ויתן**| א ג נותן.
+**ויתן** | א ג נותן.
 
 
 ###### Variants on Ketubot 4:5:6
@@ -4419,7 +4419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:6)
 
 
-**לאחר**| ד לאח'.
+**לאחר** | ד לאח'.
 
 
 ###### Variants on Ketubot 4:5:7
@@ -4427,7 +4427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:7)
 
 
-**יבמין**| כ"ה ד. א היבמין. ב ח'.
+**יבמין** | כ"ה ד. א היבמין. ב ח'.
 
 
 ###### Variants on Ketubot 4:5:8
@@ -4435,7 +4435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:8)
 
 
-**אפי'**| א ד [אלא] אפילו.
+**אפי'** | א ד [אלא] אפילו.
 
 
 ###### Variants on Ketubot 4:5:9
@@ -4443,7 +4443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:9)
 
 
-**ולאחר מיכן**| ד ולאח' כן.
+**ולאחר מיכן** | ד ולאח' כן.
 
 
 ###### Variants on Ketubot 4:5:10
@@ -4451,7 +4451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:10)
 
 
-**יבמין**| א היבמין.
+**יבמין** | א היבמין.
 
 
 ###### Variants on Ketubot 4:5:11
@@ -4459,7 +4459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:11)
 
 
-**ניזונת**| ד נזונת.
+**ניזונת** | ד נזונת.
 
 
 ###### Variants on Ketubot 4:5:12
@@ -4467,7 +4467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:12)
 
 
-**מנכסיו**| ב מנכסיו [היתה נזונת מנכסיו] (ונוקד למחיקה).
+**מנכסיו** | ב מנכסיו [היתה נזונת מנכסיו] (ונוקד למחיקה).
 
 
 ###### Variants on Ketubot 4:5:13
@@ -4475,7 +4475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:13)
 
 
-**וצריכה**| א צריכה.
+**וצריכה** | א צריכה.
 
 
 ###### Variants on Ketubot 4:5:14
@@ -4483,7 +4483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:14)
 
 
-**הרי-אומר**| ב ח' (והושלם עפ"י א ד).
+**הרי-אומר** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 4:5:15
@@ -4491,7 +4491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:15)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Ketubot 4:5:16
@@ -4499,7 +4499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:16)
 
 
-**בן גמליאל**| א בן גמל'. ג ח'.
+**בן גמליאל** | א בן גמל'. ג ח'.
 
 
 ###### Variants on Ketubot 4:5:17
@@ -4507,7 +4507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:17)
 
 
-**אומר**| א ג אומ'.
+**אומר** | א ג אומ'.
 
 
 ###### Variants on Ketubot 4:5:18
@@ -4515,7 +4515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:18)
 
 
-**קצבה**| א קיצבה (ב"פ).
+**קצבה** | א קיצבה (ב"פ).
 
 
 ###### Variants on Ketubot 4:5:19
@@ -4523,7 +4523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:19)
 
 
-**מתרפא מכתובתה**| א מתרפאת בכתובתה ד ונתרפא מכתובת'.
+**מתרפא מכתובתה** | א מתרפאת בכתובתה ד ונתרפא מכתובת'.
 
 
 ###### Variants on Ketubot 4:5:20
@@ -4531,7 +4531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:20)
 
 
-**היו**| א הרי [לו].
+**היו** | א הרי [לו].
 
 
 ###### Variants on Ketubot 4:5:21
@@ -4539,7 +4539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:21)
 
 
-**בצרות**| ד בצורת.
+**בצרות** | ד בצורת.
 
 
 ###### Variants on Ketubot 4:5:22
@@ -4547,7 +4547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:22)
 
 
-**אמ'**| א ואמ' ד ואמר.
+**אמ'** | א ואמ' ד ואמר.
 
 
 ###### Variants on Ketubot 4:5:23
@@ -4555,7 +4555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:23)
 
 
-**טלי**| א הרי.
+**טלי** | א הרי.
 
 
 ###### Variants on Ketubot 4:5:24
@@ -4563,7 +4563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:24)
 
 
-**גיטיך**| ד גיטי'.
+**גיטיך** | ד גיטי'.
 
 
 ###### Variants on Ketubot 4:5:25
@@ -4571,7 +4571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:25)
 
 
-**צאי**| א לכי ג ולכי.
+**צאי** | א לכי ג ולכי.
 
 
 ###### Variants on Ketubot 4:5:26
@@ -4579,7 +4579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:26)
 
 
-**ופרנסי**| ג פרנסי.
+**ופרנסי** | ג פרנסי.
 
 
 ###### Variants on Ketubot 4:5:27
@@ -4587,7 +4587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:27)
 
 
-**הרשות**| ד הרשו'.
+**הרשות** | ד הרשו'.
 
 
 ###### Variants on Ketubot 4:5:28
@@ -4595,7 +4595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:5:28)
 
 
-**בו**| א ג ד בידו.
+**בו** | א ג ד בידו.
 
 
 
@@ -4606,7 +4606,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:1)
 
 
-**לא- תורה**| ג ח'.
+**לא- תורה** | ג ח'.
 
 
 ###### Variants on Ketubot 4:6:2
@@ -4614,7 +4614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:2)
 
 
-**דיכרין**| א דוכרין.
+**דיכרין** | א דוכרין.
 
 
 ###### Variants on Ketubot 4:6:3
@@ -4622,7 +4622,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:3)
 
 
-**דיהויין**| א דהויין ד דייהון.
+**דיהויין** | א דהויין ד דייהון.
 
 
 ###### Variants on Ketubot 4:6:4
@@ -4630,7 +4630,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:4)
 
 
-**ליכי מינאי**| ד ליך מנאי.
+**ליכי מינאי** | ד ליך מנאי.
 
 
 ###### Variants on Ketubot 4:6:5
@@ -4638,7 +4638,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:5)
 
 
-**אינון**| א אינוון.
+**אינון** | א אינוון.
 
 
 ###### Variants on Ketubot 4:6:6
@@ -4646,7 +4646,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:6)
 
 
-**ירתין**| א ד ירתון.
+**ירתין** | א ד ירתון.
 
 
 ###### Variants on Ketubot 4:6:7
@@ -4654,7 +4654,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:7)
 
 
-**יתר**| ד יתיר א יותר.
+**יתר** | ד יתיר א יותר.
 
 
 ###### Variants on Ketubot 4:6:8
@@ -4662,7 +4662,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:8)
 
 
-**חולקהון**| ד חולקיהון.
+**חולקהון** | ד חולקיהון.
 
 
 ###### Variants on Ketubot 4:6:9
@@ -4670,7 +4670,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:9)
 
 
-**די עם**| א דעים ד דעם.
+**די עם** | א דעים ד דעם.
 
 
 ###### Variants on Ketubot 4:6:10
@@ -4678,7 +4678,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:10)
 
 
-**אחיהון**| א אחוהון.
+**אחיהון** | א אחוהון.
 
 
 ###### Variants on Ketubot 4:6:11
@@ -4686,7 +4686,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:11)
 
 
-**תניי**| א ד תנאי.
+**תניי** | א ד תנאי.
 
 
 ###### Variants on Ketubot 4:6:12
@@ -4694,7 +4694,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:12)
 
 
-**הארצות**| א ארצות.
+**הארצות** | א ארצות.
 
 
 ###### Variants on Ketubot 4:6:13
@@ -4702,7 +4702,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:13)
 
 
-**היו כותבין**| ד כותבי'.
+**היו כותבין** | ד כותבי'.
 
 
 ###### Variants on Ketubot 4:6:14
@@ -4710,7 +4710,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:6:14)
 
 
-**ירושלם**| ד ירושלי'.
+**ירושלם** | ד ירושלי'.
 
 
 
@@ -4721,7 +4721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:1)
 
 
-**אשה**| א ד אשה [ופוסק עמה].
+**אשה** | א ד אשה [ופוסק עמה].
 
 
 ###### Variants on Ketubot 4:7:2
@@ -4729,7 +4729,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:2)
 
 
-**שפוסק**| א [שאדם נושא אשה] ופוסק.
+**שפוסק** | א [שאדם נושא אשה] ופוסק.
 
 
 ###### Variants on Ketubot 4:7:3
@@ -4737,7 +4737,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:3)
 
 
-**עמה**| א ד עמה [על מנת].
+**עמה** | א ד עמה [על מנת].
 
 
 ###### Variants on Ketubot 4:7:4
@@ -4745,7 +4745,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:4)
 
 
-**מעשה**| א ומעשה.
+**מעשה** | א ומעשה.
 
 
 ###### Variants on Ketubot 4:7:5
@@ -4753,7 +4753,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:5)
 
 
-**ביהושע**| ג בר'...
+**ביהושע** | ג בר'...
 
 
 ###### Variants on Ketubot 4:7:6
@@ -4761,7 +4761,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:6)
 
 
-**בנו של**| א בן.
+**בנו של** | א בן.
 
 
 ###### Variants on Ketubot 4:7:7
@@ -4769,7 +4769,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:7)
 
 
-**עקיבא**| ד עקי' ג עקיבה.
+**עקיבא** | ד עקי' ג עקיבה.
 
 
 ###### Variants on Ketubot 4:7:8
@@ -4777,7 +4777,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:8)
 
 
-**עמה**| ג עימה.
+**עמה** | ג עימה.
 
 
 ###### Variants on Ketubot 4:7:9
@@ -4785,7 +4785,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:9)
 
 
-**על מנת**| א ג ח'.
+**על מנת** | א ג ח'.
 
 
 ###### Variants on Ketubot 4:7:10
@@ -4793,7 +4793,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:10)
 
 
-**זנתו**| ג זנה אותו.
+**זנתו** | ג זנה אותו.
 
 
 ###### Variants on Ketubot 4:7:11
@@ -4801,7 +4801,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:11)
 
 
-**ומפרנסתו**| א ג ח'.
+**ומפרנסתו** | א ג ח'.
 
 
 ###### Variants on Ketubot 4:7:12
@@ -4809,7 +4809,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:12)
 
 
-**ומלמדתו**| ד ומלמדת ג ומלמדת אותו.
+**ומלמדתו** | ד ומלמדת ג ומלמדת אותו.
 
 
 ###### Variants on Ketubot 4:7:13
@@ -4817,7 +4817,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:13)
 
 
-**היו**| א ג וכשהיו.
+**היו** | א ג וכשהיו.
 
 
 ###### Variants on Ketubot 4:7:14
@@ -4825,7 +4825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:14)
 
 
-**בצרות**| ד בצורת.
+**בצרות** | ד בצורת.
 
 
 ###### Variants on Ketubot 4:7:15
@@ -4833,7 +4833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:15)
 
 
-**עמדו וחלקו**| ג היו.
+**עמדו וחלקו** | ג היו.
 
 
 ###### Variants on Ketubot 4:7:16
@@ -4841,7 +4841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:16)
 
 
-**התחילה**| ג כתחילה.
+**התחילה** | ג כתחילה.
 
 
 ###### Variants on Ketubot 4:7:17
@@ -4849,7 +4849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:17)
 
 
-**לחכמים**| ג חכמים.
+**לחכמים** | ג חכמים.
 
 
 ###### Variants on Ketubot 4:7:18
@@ -4857,7 +4857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:18)
 
 
-**וכשבא**| א וכשבאו ג כשבאו.
+**וכשבא** | א וכשבאו ג כשבאו.
 
 
 ###### Variants on Ketubot 4:7:19
@@ -4865,7 +4865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:19)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 4:7:20
@@ -4873,7 +4873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:20)
 
 
-**להם**| א ג להן.
+**להם** | א ג להן.
 
 
 ###### Variants on Ketubot 4:7:21
@@ -4881,7 +4881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:21)
 
 
-**נאמנת**| ד נאמנ'.
+**נאמנת** | ד נאמנ'.
 
 
 ###### Variants on Ketubot 4:7:22
@@ -4889,7 +4889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:22)
 
 
-**יתר**| א יותר. ג ח'.
+**יתר** | א יותר. ג ח'.
 
 
 ###### Variants on Ketubot 4:7:23
@@ -4897,7 +4897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:23)
 
 
-**אמרה**| ד אמר' ג אמ'.
+**אמרה** | ד אמר' ג אמ'.
 
 
 ###### Variants on Ketubot 4:7:24
@@ -4905,7 +4905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:24)
 
 
-**להם**| א ג להן.
+**להם** | א ג להן.
 
 
 ###### Variants on Ketubot 4:7:25
@@ -4913,7 +4913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:25)
 
 
-**ודיי**| א ג ד ודאי.
+**ודיי** | א ג ד ודאי.
 
 
 ###### Variants on Ketubot 4:7:26
@@ -4921,7 +4921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:26)
 
 
-**התנה**| א ג היתנה.
+**התנה** | א ג היתנה.
 
 
 ###### Variants on Ketubot 4:7:27
@@ -4929,7 +4929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:27)
 
 
-**עמי**| ג עימי.
+**עמי** | ג עימי.
 
 
 ###### Variants on Ketubot 4:7:28
@@ -4937,7 +4937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:28)
 
 
-**אמרו**| ג אמ'.
+**אמרו** | ג אמ'.
 
 
 ###### Variants on Ketubot 4:7:29
@@ -4945,7 +4945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:29)
 
 
-**חכמים**| ד חכמי' א חכמ'.
+**חכמים** | ד חכמי' א חכמ'.
 
 
 ###### Variants on Ketubot 4:7:30
@@ -4953,7 +4953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:7:30)
 
 
-**אחר הקיצה**| א לאחר הקיצא.
+**אחר הקיצה** | א לאחר הקיצא.
 
 
 
@@ -4964,7 +4964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:1)
 
 
-**לומר**| ג לומ'.
+**לומר** | ג לומ'.
 
 
 ###### Variants on Ketubot 4:8:2
@@ -4972,7 +4972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 4:8:3
@@ -4980,7 +4980,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:3)
 
 
-**ברוקה**| א ברוקא.
+**ברוקה** | א ברוקא.
 
 
 ###### Variants on Ketubot 4:8:4
@@ -4988,7 +4988,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:8:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 
@@ -4999,7 +4999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:1)
 
 
-**הלל**| א ג הילל.
+**הלל** | א ג הילל.
 
 
 ###### Variants on Ketubot 4:9:2
@@ -5007,7 +5007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:2)
 
 
-**אחר**| ד אח' א ואחר.
+**אחר** | ד אח' א ואחר.
 
 
 ###### Variants on Ketubot 4:9:3
@@ -5015,7 +5015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:3)
 
 
-**וחוטפה מן השוק**| א מן השוק וחוטפה.
+**וחוטפה מן השוק** | א מן השוק וחוטפה.
 
 
 ###### Variants on Ketubot 4:9:4
@@ -5023,7 +5023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:4)
 
 
-**חכמים**| ד חכמי'.
+**חכמים** | ד חכמי'.
 
 
 ###### Variants on Ketubot 4:9:5
@@ -5031,7 +5031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:5)
 
 
-**בקשו**| א וביקשו.
+**בקשו** | א וביקשו.
 
 
 ###### Variants on Ketubot 4:9:6
@@ -5039,7 +5039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:6)
 
 
-**לעשות**| ד לעשו'.
+**לעשות** | ד לעשו'.
 
 
 ###### Variants on Ketubot 4:9:7
@@ -5047,7 +5047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:7)
 
 
-**בניהן ממזרין**| א בניהם ממזרים.
+**בניהן ממזרין** | א בניהם ממזרים.
 
 
 ###### Variants on Ketubot 4:9:8
@@ -5055,7 +5055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 4:9:9
@@ -5063,7 +5063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:9)
 
 
-**הלל הזקן**| א ח'.
+**הלל הזקן** | א ח'.
 
 
 ###### Variants on Ketubot 4:9:10
@@ -5071,7 +5071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:10)
 
 
-**כתובת**| ד כתובו'.
+**כתובת** | ד כתובו'.
 
 
 ###### Variants on Ketubot 4:9:11
@@ -5079,7 +5079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:11)
 
 
-**אמותיכם**| א אימותיכם ד אמותיכן.
+**אמותיכם** | א אימותיכם ד אמותיכן.
 
 
 ###### Variants on Ketubot 4:9:12
@@ -5087,7 +5087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:12)
 
 
-**כשתכנסי**| א כשתיכנסי ד משתכנסי.
+**כשתכנסי** | א כשתיכנסי ד משתכנסי.
 
 
 ###### Variants on Ketubot 4:9:13
@@ -5095,7 +5095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:9:13)
 
 
-**תהוי לי לאנתו**| א תהא לי לאינתו.
+**תהוי לי לאנתו** | א תהא לי לאינתו.
 
 
 
@@ -5106,7 +5106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:1)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 4:10:2
@@ -5114,7 +5114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:2)
 
 
-**מחבירו**| ד מחברו.
+**מחבירו** | ד מחברו.
 
 
 ###### Variants on Ketubot 4:10:3
@@ -5122,7 +5122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:3)
 
 
-**ומשזכה**| א משזכה.
+**ומשזכה** | א משזכה.
 
 
 ###### Variants on Ketubot 4:10:4
@@ -5130,7 +5130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:4)
 
 
-**הבירה**| כ"ה א ד. ב הכירה.
+**הבירה** | כ"ה א ד. ב הכירה.
 
 
 ###### Variants on Ketubot 4:10:5
@@ -5138,7 +5138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:5)
 
 
-**לעשות**| א ליעשות.
+**לעשות** | א ליעשות.
 
 
 ###### Variants on Ketubot 4:10:6
@@ -5146,7 +5146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:6)
 
 
-**ונותן לו**| א ח'.
+**ונותן לו** | א ח'.
 
 
 ###### Variants on Ketubot 4:10:7
@@ -5154,7 +5154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:7)
 
 
-**כותב לו**| א כתב לה.
+**כותב לו** | א כתב לה.
 
 
 ###### Variants on Ketubot 4:10:8
@@ -5162,7 +5162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:8)
 
 
-**אעביד**| א איעביד ד אעבוד.
+**אעביד** | א איעביד ד אעבוד.
 
 
 ###### Variants on Ketubot 4:10:9
@@ -5170,7 +5170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:9)
 
 
-**אשלם**| א אשלים ד אישלם.
+**אשלם** | א אשלים ד אישלם.
 
 
 ###### Variants on Ketubot 4:10:10
@@ -5178,7 +5178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:10:10)
 
 
-**במיטבא**| ג במי טבא.
+**במיטבא** | ג במי טבא.
 
 
 
@@ -5189,7 +5189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:1)
 
 
-**ר' יהודה**| ד רבי יהושע.
+**ר' יהודה** | ד רבי יהושע.
 
 
 ###### Variants on Ketubot 4:11:2
@@ -5197,7 +5197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:2)
 
 
-**מביא אדם**| א המביא אדם (ונוקד על אדם לסימן מחיקה) [קרבן].
+**מביא אדם** | א המביא אדם (ונוקד על אדם לסימן מחיקה) [קרבן].
 
 
 ###### Variants on Ketubot 4:11:3
@@ -5205,7 +5205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:3)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 4:11:4
@@ -5213,7 +5213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:4)
 
 
-**את החלב**| ג חלב.
+**את החלב** | ג חלב.
 
 
 ###### Variants on Ketubot 4:11:5
@@ -5221,7 +5221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:5)
 
 
-**ואפי'**| ד ואפילו א אפילו. ג ח'.
+**ואפי'** | ד ואפילו א אפילו. ג ח'.
 
 
 ###### Variants on Ketubot 4:11:6
@@ -5229,7 +5229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:6)
 
 
-**חללה**| א חיללה ג וחי...
+**חללה** | א חיללה ג וחי...
 
 
 ###### Variants on Ketubot 4:11:7
@@ -5237,7 +5237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:7)
 
 
-**שכך**| א שכך [הוא].
+**שכך** | א שכך [הוא].
 
 
 ###### Variants on Ketubot 4:11:8
@@ -5245,7 +5245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:8)
 
 
-**ואחרי**| א אוחרן.
+**ואחרי** | א אוחרן.
 
 
 ###### Variants on Ketubot 4:11:9
@@ -5253,7 +5253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:9)
 
 
-**די איתאי**| ב אתאי (ובין השורות תלויה יו"ד בין אל"ף לתי"ו) א דאית ד דאיתיאי.
+**די איתאי** | ב אתאי (ובין השורות תלויה יו"ד בין אל"ף לתי"ו) א דאית ד דאיתיאי.
 
 
 ###### Variants on Ketubot 4:11:10
@@ -5261,7 +5261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:10)
 
 
-**עליי**| א ד עלאי.
+**עליי** | א ד עלאי.
 
 
 ###### Variants on Ketubot 4:11:11
@@ -5269,7 +5269,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:11)
 
 
-**שברה1**| א שברה [לי מקצת כתובתה לי אוחרן דלא אית ליך עלאי מן קדמת דנא שברה].
+**שברה1** | א שברה [לי מקצת כתובתה לי אוחרן דלא אית ליך עלאי מן קדמת דנא שברה].
 
 
 ###### Variants on Ketubot 4:11:12
@@ -5277,7 +5277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:12)
 
 
-**כתובתה**| ד כתובתה [לו].
+**כתובתה** | ד כתובתה [לו].
 
 
 ###### Variants on Ketubot 4:11:13
@@ -5285,7 +5285,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:13)
 
 
-**על**| ד את.
+**על** | ד את.
 
 
 ###### Variants on Ketubot 4:11:14
@@ -5293,7 +5293,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:14)
 
 
-**אחרי**| א אוחרן.
+**אחרי** | א אוחרן.
 
 
 ###### Variants on Ketubot 4:11:15
@@ -5301,7 +5301,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:15)
 
 
-**די איתאי**| ד דאיתאי א דאית.
+**די איתאי** | ד דאיתאי א דאית.
 
 
 ###### Variants on Ketubot 4:11:16
@@ -5309,7 +5309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:11:16)
 
 
-**עליי**| א ד עלאי.
+**עליי** | א ד עלאי.
 
 
 
@@ -5320,7 +5320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:1)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 4:12:2
@@ -5328,7 +5328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:2)
 
 
-**קרחא**| ד קרחה.
+**קרחא** | ד קרחה.
 
 
 ###### Variants on Ketubot 4:12:3
@@ -5336,7 +5336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:3)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Ketubot 4:12:4
@@ -5344,7 +5344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:4)
 
 
-**ימשכננו**| ד ימשכנו.
+**ימשכננו** | ד ימשכנו.
 
 
 ###### Variants on Ketubot 4:12:5
@@ -5352,7 +5352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:5)
 
 
-**שכך**| א שכך [הוא].
+**שכך** | א שכך [הוא].
 
 
 ###### Variants on Ketubot 4:12:6
@@ -5360,7 +5360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:6)
 
 
-**לו**| ד לי.
+**לו** | ד לי.
 
 
 ###### Variants on Ketubot 4:12:7
@@ -5368,7 +5368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:7)
 
 
-**תשלמתא מנכסיא**| א תשלומתא מניכסיא.
+**תשלמתא מנכסיא** | א תשלומתא מניכסיא.
 
 
 ###### Variants on Ketubot 4:12:8
@@ -5376,7 +5376,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:12:8)
 
 
-**מנכסיא2**| א ומניכסיא.
+**מנכסיא2** | א ומניכסיא.
 
 
 
@@ -5387,7 +5387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:1)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 4:13:2
@@ -5395,7 +5395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:2)
 
 
-**שגובין**| א שכותבין.
+**שגובין** | א שכותבין.
 
 
 ###### Variants on Ketubot 4:13:3
@@ -5403,7 +5403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:3)
 
 
-**גובין אותה**| א גובה.
+**גובין אותה** | א גובה.
 
 
 ###### Variants on Ketubot 4:13:4
@@ -5411,7 +5411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:4)
 
 
-**ואין**| ד אין.
+**ואין** | ד אין.
 
 
 ###### Variants on Ketubot 4:13:5
@@ -5419,7 +5419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:5)
 
 
-**גובין2**| א גובה ב גובין [אותה] (ונוקד למחיקה).
+**גובין2** | א גובה ב גובין [אותה] (ונוקד למחיקה).
 
 
 ###### Variants on Ketubot 4:13:6
@@ -5427,7 +5427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:6)
 
 
-**את**| א ח'.
+**את** | א ח'.
 
 
 ###### Variants on Ketubot 4:13:7
@@ -5435,7 +5435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:7)
 
 
-**הכתובה**| ד הכתוב' א כתובה.
+**הכתובה** | ד הכתוב' א כתובה.
 
 
 ###### Variants on Ketubot 4:13:8
@@ -5443,7 +5443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:8)
 
 
-**את הכתובה**| א כתובה.
+**את הכתובה** | א כתובה.
 
 
 ###### Variants on Ketubot 4:13:9
@@ -5451,7 +5451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:13:9)
 
 
-**אין גובין**| א איגו גובה.
+**אין גובין** | א איגו גובה.
 
 
 
@@ -5462,7 +5462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:1)
 
 
-**שם**| ד ח'.
+**שם** | ד ח'.
 
 
 ###### Variants on Ketubot 4:14:2
@@ -5470,7 +5470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:2)
 
 
-**גובין**| א גובה.
+**גובין** | א גובה.
 
 
 ###### Variants on Ketubot 4:14:3
@@ -5478,7 +5478,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:3)
 
 
-**גובין**| א גובה.
+**גובין** | א גובה.
 
 
 ###### Variants on Ketubot 4:14:4
@@ -5486,7 +5486,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:4)
 
 
-**עשה**| ד עש'.
+**עשה** | ד עש'.
 
 
 ###### Variants on Ketubot 4:14:5
@@ -5494,7 +5494,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:5)
 
 
-**האב**| א לה.
+**האב** | א לה.
 
 
 ###### Variants on Ketubot 4:14:6
@@ -5502,7 +5502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:6)
 
 
-**הפותיקי**| ד אפותיקי.
+**הפותיקי** | ד אפותיקי.
 
 
 ###### Variants on Ketubot 4:14:7
@@ -5510,7 +5510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:7)
 
 
-**לכתובת כלתו**| ד לכתוב' כלתו א לכתובתה.
+**לכתובת כלתו** | ד לכתוב' כלתו א לכתובתה.
 
 
 ###### Variants on Ketubot 4:14:8
@@ -5518,7 +5518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:8)
 
 
-**גובין**| ד גובי'.
+**גובין** | ד גובי'.
 
 
 ###### Variants on Ketubot 4:14:9
@@ -5526,7 +5526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:9)
 
 
-**שיצא**| א שהלך [בנו].
+**שיצא** | א שהלך [בנו].
 
 
 ###### Variants on Ketubot 4:14:10
@@ -5534,7 +5534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:10)
 
 
-**אמרו**| ד ואמרו א [ובאו] ואמרו.
+**אמרו** | ד ואמרו א [ובאו] ואמרו.
 
 
 ###### Variants on Ketubot 4:14:11
@@ -5542,7 +5542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:11)
 
 
-**בנך**| א בנו.
+**בנך** | א בנו.
 
 
 ###### Variants on Ketubot 4:14:12
@@ -5550,7 +5550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:12)
 
 
-**עמד**| א ד ועמד.
+**עמד** | א ד ועמד.
 
 
 ###### Variants on Ketubot 4:14:13
@@ -5558,7 +5558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:13)
 
 
-**וכתב**| ד וכת'.
+**וכתב** | ד וכת'.
 
 
 ###### Variants on Ketubot 4:14:14
@@ -5566,7 +5566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:14)
 
 
-**כל**| א ח'.
+**כל** | א ח'.
 
 
 ###### Variants on Ketubot 4:14:15
@@ -5574,7 +5574,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:15)
 
 
-**במתנה**| ד במתנ' א במתנה [לאחר].
+**במתנה** | ד במתנ' א במתנה [לאחר].
 
 
 ###### Variants on Ketubot 4:14:16
@@ -5582,7 +5582,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:16)
 
 
-**נודע**| כ"ה ד. ב ח'.
+**נודע** | כ"ה ד. ב ח'.
 
 
 ###### Variants on Ketubot 4:14:17
@@ -5590,7 +5590,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:17)
 
 
-**נודע שבנו קיים**| א בא בנו.
+**נודע שבנו קיים** | א בא בנו.
 
 
 ###### Variants on Ketubot 4:14:18
@@ -5598,7 +5598,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:18)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 4:14:19
@@ -5606,7 +5606,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:19)
 
 
-**שאילו**| ד שאלו.
+**שאילו** | ד שאלו.
 
 
 ###### Variants on Ketubot 4:14:20
@@ -5614,7 +5614,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:14:20)
 
 
-**נותן**| ד נות' א כותבן.
+**נותן** | ד נות' א כותבן.
 
 
 
@@ -5625,7 +5625,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:1)
 
 
-**ומוטל**| ד ומוט' א מוטל.
+**ומוטל** | ד ומוט' א מוטל.
 
 
 ###### Variants on Ketubot 4:15:2
@@ -5633,7 +5633,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:2)
 
 
-**במטה**| א במיטה.
+**במטה** | א במיטה.
 
 
 ###### Variants on Ketubot 4:15:3
@@ -5641,7 +5641,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:3)
 
 
-**אמ' להם**| ד אמר לה. א ח'.
+**אמ' להם** | ד אמר לה. א ח'.
 
 
 ###### Variants on Ketubot 4:15:4
@@ -5649,7 +5649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:4)
 
 
-**דמיתי**| א דימיתי.
+**דמיתי** | א דימיתי.
 
 
 ###### Variants on Ketubot 4:15:5
@@ -5657,7 +5657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:5)
 
 
-**עכשיו**| א ועכשיו.
+**עכשיו** | א ועכשיו.
 
 
 ###### Variants on Ketubot 4:15:6
@@ -5665,7 +5665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:6)
 
 
-**לי**| כ"ה א ד. ב לו.
+**לי** | כ"ה א ד. ב לו.
 
 
 ###### Variants on Ketubot 4:15:7
@@ -5673,7 +5673,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:7)
 
 
-**נכסיי**| ד נכסי.
+**נכסיי** | ד נכסי.
 
 
 ###### Variants on Ketubot 4:15:8
@@ -5681,7 +5681,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:8)
 
 
-**לפל'**| א ד לפלוני.
+**לפל'** | א ד לפלוני.
 
 
 ###### Variants on Ketubot 4:15:9
@@ -5689,7 +5689,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:9)
 
 
-**ואחר כך**| ד ואח"כ.
+**ואחר כך** | ד ואח"כ.
 
 
 ###### Variants on Ketubot 4:15:10
@@ -5697,7 +5697,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:10)
 
 
-**במטה**| א במיטה.
+**במטה** | א במיטה.
 
 
 ###### Variants on Ketubot 4:15:11
@@ -5705,7 +5705,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:11)
 
 
-**אמרו**| ג אמ'.
+**אמרו** | ג אמ'.
 
 
 ###### Variants on Ketubot 4:15:12
@@ -5713,7 +5713,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:12)
 
 
-**נכסיך**| ד נכסי'.
+**נכסיך** | ד נכסי'.
 
 
 ###### Variants on Ketubot 4:15:13
@@ -5721,7 +5721,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:13)
 
 
-**להם**| א להן.
+**להם** | א להן.
 
 
 ###### Variants on Ketubot 4:15:14
@@ -5729,7 +5729,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:14)
 
 
-**דמיתי**| א דימיתי.
+**דמיתי** | א דימיתי.
 
 
 ###### Variants on Ketubot 4:15:15
@@ -5737,7 +5737,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:15)
 
 
-**עכשיו**| א ועכשיו.
+**עכשיו** | א ועכשיו.
 
 
 ###### Variants on Ketubot 4:15:16
@@ -5745,7 +5745,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:16)
 
 
-**נכסיי**| ד נכסי.
+**נכסיי** | ד נכסי.
 
 
 ###### Variants on Ketubot 4:15:17
@@ -5753,7 +5753,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:17)
 
 
-**לפל'**| ד לפלו' א לפלוני.
+**לפל'** | ד לפלו' א לפלוני.
 
 
 ###### Variants on Ketubot 4:15:18
@@ -5761,7 +5761,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:18)
 
 
-**ואחר כך**| א ואחרכך ד ואח"כ.
+**ואחר כך** | א ואחרכך ד ואח"כ.
 
 
 ###### Variants on Ketubot 4:15:19
@@ -5769,7 +5769,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:19)
 
 
-**מעוברת**| ד מעובר'.
+**מעוברת** | ד מעובר'.
 
 
 ###### Variants on Ketubot 4:15:20
@@ -5777,7 +5777,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:15:20)
 
 
-**כלום**| ד כלו'.
+**כלום** | ד כלו'.
 
 
 
@@ -5788,7 +5788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:1)
 
 
-**ובזבזו**| א וביזבזו.
+**ובזבזו** | א וביזבזו.
 
 
 ###### Variants on Ketubot 4:16:2
@@ -5796,7 +5796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:2)
 
 
-**ישראל**| ד ישר'.
+**ישראל** | ד ישר'.
 
 
 ###### Variants on Ketubot 4:16:3
@@ -5804,7 +5804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:3)
 
 
-**ואחר כך נודע**| ד ואח"כ נוד'.
+**ואחר כך נודע** | ד ואח"כ נוד'.
 
 
 ###### Variants on Ketubot 4:16:4
@@ -5812,7 +5812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:4)
 
 
-**בנים**| א בנים [במדינת הים] ד בני' [במ"ה].
+**בנים** | א בנים [במדינת הים] ד בני' [במ"ה].
 
 
 ###### Variants on Ketubot 4:16:5
@@ -5820,7 +5820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:5)
 
 
-**ושאשתו**| א [או שהיתה] אשתו.
+**ושאשתו** | א [או שהיתה] אשתו.
 
 
 ###### Variants on Ketubot 4:16:6
@@ -5828,7 +5828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:6)
 
 
-**כולם**| א ח'.
+**כולם** | א ח'.
 
 
 ###### Variants on Ketubot 4:16:7
@@ -5836,7 +5836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:7)
 
 
-**הכל**| א [את] הכל.
+**הכל** | א [את] הכל.
 
 
 ###### Variants on Ketubot 4:16:8
@@ -5844,7 +5844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:8)
 
 
-**בניו**| ג הבנים.
+**בניו** | ג הבנים.
 
 
 ###### Variants on Ketubot 4:16:9
@@ -5852,7 +5852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:9)
 
 
-**והפילה**| א [או] שהיפילה ג [או] שהפילה.
+**והפילה** | א [או] שהיפילה ג [או] שהפילה.
 
 
 ###### Variants on Ketubot 4:16:10
@@ -5860,7 +5860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:10)
 
 
-**המחזיק**| ד מחזיק.
+**המחזיק** | ד מחזיק.
 
 
 ###### Variants on Ketubot 4:16:11
@@ -5868,7 +5868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:11)
 
 
-**בשניה**| א בשנייה ד בשניי'.
+**בשניה** | א בשנייה ד בשניי'.
 
 
 ###### Variants on Ketubot 4:16:12
@@ -5876,7 +5876,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:12)
 
 
-**זכה**| ד זכ'.
+**זכה** | ד זכ'.
 
 
 ###### Variants on Ketubot 4:16:13
@@ -5884,7 +5884,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:16:13)
 
 
-**בראשונה**| ד בראשונ'.
+**בראשונה** | ד בראשונ'.
 
 
 
@@ -5895,7 +5895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:1)
 
 
-**הבנות**| ד הבנו'.
+**הבנות** | ד הבנו'.
 
 
 ###### Variants on Ketubot 4:17:2
@@ -5903,7 +5903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:2)
 
 
-**בין**| א ח'.
+**בין** | א ח'.
 
 
 ###### Variants on Ketubot 4:17:3
@@ -5911,7 +5911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:3)
 
 
-**שניסו**| ד שנישאו א ג נישאו.
+**שניסו** | ד שנישאו א ג נישאו.
 
 
 ###### Variants on Ketubot 4:17:4
@@ -5919,7 +5919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:4)
 
 
-**ובין**| א ג בין.
+**ובין** | א ג בין.
 
 
 ###### Variants on Ketubot 4:17:5
@@ -5927,7 +5927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:5)
 
 
-**ניסו**| א ד נישאו.
+**ניסו** | א ד נישאו.
 
 
 ###### Variants on Ketubot 4:17:6
@@ -5935,7 +5935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:6)
 
 
-**אבדו (ב"פ)**| א איבדה (ונוקד לשם הגהה: איבדֻה).
+**אבדו (ב"פ)** | א איבדה (ונוקד לשם הגהה: איבדֻה).
 
 
 ###### Variants on Ketubot 4:17:7
@@ -5943,7 +5943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:7)
 
 
-**מזונותיהן**| ד מזונתיה'.
+**מזונותיהן** | ד מזונתיה'.
 
 
 ###### Variants on Ketubot 4:17:8
@@ -5951,7 +5951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:8)
 
 
-**פרנסתן**| ג פרנסן.
+**פרנסתן** | ג פרנסן.
 
 
 ###### Variants on Ketubot 4:17:9
@@ -5959,7 +5959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:9)
 
 
-**ר' שמעון**| ד ר"ש ג ר' יהושע.
+**ר' שמעון** | ד ר"ש ג ר' יהושע.
 
 
 ###### Variants on Ketubot 4:17:10
@@ -5967,7 +5967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:10)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Ketubot 4:17:11
@@ -5975,7 +5975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:11)
 
 
-**אומ'**| א ד או'.
+**אומ'** | א ד או'.
 
 
 ###### Variants on Ketubot 4:17:12
@@ -5983,7 +5983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:12)
 
 
-**אף**| א ח'.
+**אף** | א ח'.
 
 
 ###### Variants on Ketubot 4:17:13
@@ -5991,7 +5991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:13)
 
 
-**אבדו**| א איבדו.
+**אבדו** | א איבדו.
 
 
 ###### Variants on Ketubot 4:17:14
@@ -5999,7 +5999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:14)
 
 
-**את**| א ד ח'.
+**את** | א ד ח'.
 
 
 ###### Variants on Ketubot 4:17:15
@@ -6007,7 +6007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:15)
 
 
-**הן**| ד ח'.
+**הן** | ד ח'.
 
 
 ###### Variants on Ketubot 4:17:16
@@ -6015,7 +6015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:16)
 
 
-**בעלים**| ד בעלי' ג בעלין.
+**בעלים** | ד בעלי' ג בעלין.
 
 
 ###### Variants on Ketubot 4:17:17
@@ -6023,7 +6023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:17)
 
 
-**להן**| א ח'.
+**להן** | א ח'.
 
 
 ###### Variants on Ketubot 4:17:18
@@ -6031,7 +6031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:17:18)
 
 
-**פרנסתן**| ד פרנסת'.
+**פרנסתן** | ד פרנסת'.
 
 
 
@@ -6042,7 +6042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:1)
 
 
-**נכסים**| ג נכסין.
+**נכסים** | ג נכסין.
 
 
 ###### Variants on Ketubot 4:18:2
@@ -6050,7 +6050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:2)
 
 
-**להן**| א להם (ב"פ).
+**להן** | א להם (ב"פ).
 
 
 ###### Variants on Ketubot 4:18:3
@@ -6058,7 +6058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:3)
 
 
-**למזון**| ד למזו' ג מזון.
+**למזון** | ד למזו' ג מזון.
 
 
 ###### Variants on Ketubot 4:18:4
@@ -6066,7 +6066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:4)
 
 
-**האשה**| א ג אשה.
+**האשה** | א ג אשה.
 
 
 ###### Variants on Ketubot 4:18:5
@@ -6074,7 +6074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:5)
 
 
-**והבנות**| ג ובנות. א ח'.
+**והבנות** | ג ובנות. א ח'.
 
 
 ###### Variants on Ketubot 4:18:6
@@ -6082,7 +6082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:6)
 
 
-**ר'**| ד ר' [יוסי].
+**ר'** | ד ר' [יוסי].
 
 
 ###### Variants on Ketubot 4:18:7
@@ -6090,7 +6090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:7)
 
 
-**לעזר**| ד אליעזר א ג שמעון.
+**לעזר** | ד אליעזר א ג שמעון.
 
 
 ###### Variants on Ketubot 4:18:8
@@ -6098,7 +6098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:8)
 
 
-**בי ר' שמעון**| ד בר"ש א ג בן אלעזר.
+**בי ר' שמעון** | ד בר"ש א ג בן אלעזר.
 
 
 ###### Variants on Ketubot 4:18:9
@@ -6106,7 +6106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:9)
 
 
-**אומ'**| ג ד אומר.
+**אומ'** | ג ד אומר.
 
 
 ###### Variants on Ketubot 4:18:10
@@ -6114,7 +6114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:10)
 
 
-**נכסים**| ג נכסין.
+**נכסים** | ג נכסין.
 
 
 ###### Variants on Ketubot 4:18:11
@@ -6122,7 +6122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:11)
 
 
-**בנים**| ג בבנים.
+**בנים** | ג בבנים.
 
 
 ###### Variants on Ketubot 4:18:12
@@ -6130,7 +6130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:12)
 
 
-**מוציאין**| ד מוצאין.
+**מוציאין** | ד מוצאין.
 
 
 ###### Variants on Ketubot 4:18:13
@@ -6138,7 +6138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:13)
 
 
-**מידי בנים**| א מיד הבנים ג מבנים.
+**מידי בנים** | א מיד הבנים ג מבנים.
 
 
 ###### Variants on Ketubot 4:18:14
@@ -6146,7 +6146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:14)
 
 
-**מידי**| א ג מיד.
+**מידי** | א ג מיד.
 
 
 ###### Variants on Ketubot 4:18:15
@@ -6154,7 +6154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:15)
 
 
-**בנות**| א הבנות.
+**בנות** | א הבנות.
 
 
 ###### Variants on Ketubot 4:18:16
@@ -6162,7 +6162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:16)
 
 
-**ובנות**| א בנות ג ובנים.
+**ובנות** | א בנות ג ובנים.
 
 
 ###### Variants on Ketubot 4:18:17
@@ -6170,7 +6170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:17)
 
 
-**מידי (ו"פ)**| א מיד ג מן.
+**מידי (ו"פ)** | א מיד ג מן.
 
 
 ###### Variants on Ketubot 4:18:18
@@ -6178,7 +6178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:18)
 
 
-**בנים**| א ג הבנים.
+**בנים** | א ג הבנים.
 
 
 ###### Variants on Ketubot 4:18:19
@@ -6186,7 +6186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:19)
 
 
-**בנים1**| ג [מן] הבנים.
+**בנים1** | ג [מן] הבנים.
 
 
 ###### Variants on Ketubot 4:18:20
@@ -6194,7 +6194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:20)
 
 
-**בנות**| א ג הבנות.
+**בנות** | א ג הבנות.
 
 
 ###### Variants on Ketubot 4:18:21
@@ -6202,7 +6202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:21)
 
 
-**נכסים שאין**| א ג ושאין.
+**נכסים שאין** | א ג ושאין.
 
 
 ###### Variants on Ketubot 4:18:22
@@ -6210,7 +6210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:22)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 4:18:23
@@ -6218,7 +6218,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:23)
 
 
-**בנים3**| א ג הבנים.
+**בנים3** | א ג הבנים.
 
 
 ###### Variants on Ketubot 4:18:24
@@ -6226,7 +6226,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:24)
 
 
-**בנות1**| א הבנות ג הבנים.
+**בנות1** | א הבנות ג הבנים.
 
 
 ###### Variants on Ketubot 4:18:25
@@ -6234,7 +6234,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:25)
 
 
-**בנות2**| א ג הבנות.
+**בנות2** | א ג הבנות.
 
 
 ###### Variants on Ketubot 4:18:26
@@ -6242,7 +6242,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:26)
 
 
-**בנות3**| ג הבנות.
+**בנות3** | ג הבנות.
 
 
 ###### Variants on Ketubot 4:18:27
@@ -6250,7 +6250,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:27)
 
 
-**בנים**| א ג הבנים.
+**בנים** | א ג הבנים.
 
 
 ###### Variants on Ketubot 4:18:28
@@ -6258,7 +6258,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:28)
 
 
-**ששעבד**| א ששיעבד ג ששעבדה.
+**ששעבד** | א ששיעבד ג ששעבדה.
 
 
 ###### Variants on Ketubot 4:18:29
@@ -6266,7 +6266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:29)
 
 
-**האב**| א ג אב.
+**האב** | א ג אב.
 
 
 ###### Variants on Ketubot 4:18:30
@@ -6274,7 +6274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:30)
 
 
-**בין2**| א ובין.
+**בין2** | א ובין.
 
 
 ###### Variants on Ketubot 4:18:31
@@ -6282,7 +6282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:31)
 
 
-**ששעבדו**| א ששיעבדו.
+**ששעבדו** | א ששיעבדו.
 
 
 ###### Variants on Ketubot 4:18:32
@@ -6290,7 +6290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:32)
 
 
-**יורשין**| א היורשין.
+**יורשין** | א היורשין.
 
 
 ###### Variants on Ketubot 4:18:33
@@ -6298,7 +6298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:33)
 
 
-**לאחר**| ג אחר.
+**לאחר** | ג אחר.
 
 
 ###### Variants on Ketubot 4:18:34
@@ -6306,7 +6306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:34)
 
 
-**אביהן**| א אביהם.
+**אביהן** | א אביהם.
 
 
 ###### Variants on Ketubot 4:18:35
@@ -6314,7 +6314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:35)
 
 
-**נפרעין**| ד נפרעי'.
+**נפרעין** | ד נפרעי'.
 
 
 ###### Variants on Ketubot 4:18:36
@@ -6322,7 +6322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:36)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 ###### Variants on Ketubot 4:18:37
@@ -6330,7 +6330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:37)
 
 
-**לענין**| א לעינין ד לעניין.
+**לענין** | א לעינין ד לעניין.
 
 
 ###### Variants on Ketubot 4:18:38
@@ -6338,7 +6338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/4:18:38)
 
 
-**מהן**| א מהם.
+**מהן** | א מהם.
 
 
 
@@ -6352,7 +6352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:1)
 
 
-**הבגר**| ד הבגרת.
+**הבגר** | ד הבגרת.
 
 
 ###### Variants on Ketubot 5:1:2
@@ -6360,7 +6360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:2)
 
 
-**בתביעה**| א כתביעה.
+**בתביעה** | א כתביעה.
 
 
 ###### Variants on Ketubot 5:1:3
@@ -6368,7 +6368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:3)
 
 
-**נותנין**| ד נותני'.
+**נותנין** | ד נותני'.
 
 
 ###### Variants on Ketubot 5:1:4
@@ -6376,7 +6376,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:4)
 
 
-**חדש**| א חודש.
+**חדש** | א חודש.
 
 
 ###### Variants on Ketubot 5:1:5
@@ -6384,7 +6384,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:5)
 
 
-**היתה**| ד הית'.
+**היתה** | ד הית'.
 
 
 ###### Variants on Ketubot 5:1:6
@@ -6392,7 +6392,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:6)
 
 
-**בין**| א ובין.
+**בין** | א ובין.
 
 
 ###### Variants on Ketubot 5:1:7
@@ -6400,7 +6400,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:7)
 
 
-**ר' טרפון**| ד רבי טרפו'.
+**ר' טרפון** | ד רבי טרפו'.
 
 
 ###### Variants on Ketubot 5:1:8
@@ -6408,7 +6408,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:8)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 5:1:9
@@ -6416,7 +6416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:9)
 
 
-**נותנין**| ד שנותנין.
+**נותנין** | ד שנותנין.
 
 
 ###### Variants on Ketubot 5:1:10
@@ -6424,7 +6424,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:10)
 
 
-**במי**| א ד במה.
+**במי** | א ד במה.
 
 
 ###### Variants on Ketubot 5:1:11
@@ -6432,7 +6432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:11)
 
 
-**אמורי'**| א ד אמורים.
+**אמורי'** | א ד אמורים.
 
 
 ###### Variants on Ketubot 5:1:12
@@ -6440,7 +6440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:12)
 
 
-**הנשואין**| א ד הנישואין.
+**הנשואין** | א ד הנישואין.
 
 
 ###### Variants on Ketubot 5:1:13
@@ -6448,7 +6448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:13)
 
 
-**במי דברים אמורים**| א במה דבר' אמורי' ד בד"א.
+**במי דברים אמורים** | א במה דבר' אמורי' ד בד"א.
 
 
 ###### Variants on Ketubot 5:1:14
@@ -6456,7 +6456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:14)
 
 
-**בבת**| א בת. **ישראל**| א ישר'.
+**בבת** | א בת. **ישראל** | א ישר'.
 
 
 ###### Variants on Ketubot 5:1:15
@@ -6464,7 +6464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:15)
 
 
-**כל מזונותיה**| א הכל מזונות.
+**כל מזונותיה** | א הכל מזונות.
 
 
 ###### Variants on Ketubot 5:1:16
@@ -6472,7 +6472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:16)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 5:1:17
@@ -6480,7 +6480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:17)
 
 
-**בתירה**| ד בתירא א פתירא.
+**בתירה** | ד בתירא א פתירא.
 
 
 ###### Variants on Ketubot 5:1:18
@@ -6488,7 +6488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:18)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 5:1:19
@@ -6496,7 +6496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:19)
 
 
-**שתי**| ד ב' א [נותנין לה] שתי.
+**שתי** | ד ב' א [נותנין לה] שתי.
 
 
 ###### Variants on Ketubot 5:1:20
@@ -6504,7 +6504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:20)
 
 
-**תרומה**| א [של] תרומה.
+**תרומה** | א [של] תרומה.
 
 
 ###### Variants on Ketubot 5:1:21
@@ -6512,7 +6512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:21)
 
 
-**ואחת**| ד וא'.
+**ואחת** | ד וא'.
 
 
 ###### Variants on Ketubot 5:1:22
@@ -6520,7 +6520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:22)
 
 
-**חולין**| א [של] חולין.
+**חולין** | א [של] חולין.
 
 
 ###### Variants on Ketubot 5:1:23
@@ -6528,7 +6528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:23)
 
 
-**יהוד'**| א ד יהודה.
+**יהוד'** | א ד יהודה.
 
 
 ###### Variants on Ketubot 5:1:24
@@ -6536,7 +6536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:24)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 5:1:25
@@ -6544,7 +6544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:25)
 
 
-**מוכרת את התרומה**| א מוכר תרומה.
+**מוכרת את התרומה** | א מוכר תרומה.
 
 
 ###### Variants on Ketubot 5:1:26
@@ -6552,7 +6552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:26)
 
 
-**ולוקחת**| א ד ולוקח.
+**ולוקחת** | א ד ולוקח.
 
 
 ###### Variants on Ketubot 5:1:27
@@ -6560,7 +6560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:27)
 
 
-**רבן-גמליאל**| ג רשב"ג.
+**רבן-גמליאל** | ג רשב"ג.
 
 
 ###### Variants on Ketubot 5:1:28
@@ -6568,7 +6568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:28)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 5:1:29
@@ -6576,7 +6576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:29)
 
 
-**או'**| א ג אומ' ד אומר.
+**או'** | א ג אומ' ד אומר.
 
 
 ###### Variants on Ketubot 5:1:30
@@ -6584,7 +6584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:30)
 
 
-**שהוזכרו**| א שנזכרו.
+**שהוזכרו** | א שנזכרו.
 
 
 ###### Variants on Ketubot 5:1:31
@@ -6592,7 +6592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:31)
 
 
-**נותן**| א נותנין [לה].
+**נותן** | א נותנין [לה].
 
 
 ###### Variants on Ketubot 5:1:32
@@ -6600,7 +6600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:32)
 
 
-**חולין**| ד חולי' א בחולין.
+**חולין** | ד חולי' א בחולין.
 
 
 ###### Variants on Ketubot 5:1:33
@@ -6608,7 +6608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:33)
 
 
-**משנה**| א משנת.
+**משנה** | א משנת.
 
 
 ###### Variants on Ketubot 5:1:34
@@ -6616,7 +6616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:34)
 
 
-**האשה**| א ח'.
+**האשה** | א ח'.
 
 
 ###### Variants on Ketubot 5:1:35
@@ -6624,7 +6624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:35)
 
 
-**בת ישראל**| א בת ישר'. ד ח'.
+**בת ישראל** | א בת ישר'. ד ח'.
 
 
 ###### Variants on Ketubot 5:1:36
@@ -6632,7 +6632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:36)
 
 
-**שתכנס**| א שתיכנס.
+**שתכנס** | א שתיכנס.
 
 
 ###### Variants on Ketubot 5:1:37
@@ -6640,7 +6640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:37)
 
 
-**שתיבעל**| ג ד שתבעל.
+**שתיבעל** | ג ד שתבעל.
 
 
 ###### Variants on Ketubot 5:1:38
@@ -6648,7 +6648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:38)
 
 
-**אם מתה בעלה יורשה**| א ח'.
+**אם מתה בעלה יורשה** | א ח'.
 
 
 ###### Variants on Ketubot 5:1:39
@@ -6656,7 +6656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:39)
 
 
-**אמ'**| ד אמר. א ח'.
+**אמ'** | ד אמר. א ח'.
 
 
 ###### Variants on Ketubot 5:1:40
@@ -6664,7 +6664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:40)
 
 
-**בן נפח**| כ"ה א ד. ב בן [בן] נפח.
+**בן נפח** | כ"ה א ד. ב בן [בן] נפח.
 
 
 ###### Variants on Ketubot 5:1:41
@@ -6672,7 +6672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:41)
 
 
-**משם**| א [אומ'] משום.
+**משם** | א [אומ'] משום.
 
 
 ###### Variants on Ketubot 5:1:42
@@ -6680,7 +6680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:42)
 
 
-**ליעזר**| א ד אליעזר.
+**ליעזר** | א ד אליעזר.
 
 
 ###### Variants on Ketubot 5:1:43
@@ -6688,7 +6688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:43)
 
 
-**בר'**| ד ברבי.
+**בר'** | ד ברבי.
 
 
 ###### Variants on Ketubot 5:1:44
@@ -6696,7 +6696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:44)
 
 
-**שקידש**| ד שקדש.
+**שקידש** | ד שקדש.
 
 
 ###### Variants on Ketubot 5:1:45
@@ -6704,7 +6704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:45)
 
 
-**שלש**| ד ג'.
+**שלש** | ד ג'.
 
 
 ###### Variants on Ketubot 5:1:46
@@ -6712,7 +6712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:46)
 
 
-**נשים**| א נשים [בשני בצרות].
+**נשים** | א נשים [בשני בצרות].
 
 
 ###### Variants on Ketubot 5:1:47
@@ -6720,7 +6720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:47)
 
 
-**להאכילן**| א והאכילן.
+**להאכילן** | א והאכילן.
 
 
 ###### Variants on Ketubot 5:1:48
@@ -6728,7 +6728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:48)
 
 
-**בגבג**| ד בג בג.
+**בגבג** | ד בג בג.
 
 
 ###### Variants on Ketubot 5:1:49
@@ -6736,7 +6736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:49)
 
 
-**יהודה**| א יהוד'.
+**יהודה** | א יהוד'.
 
 
 ###### Variants on Ketubot 5:1:50
@@ -6744,7 +6744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:50)
 
 
-**בתירה**| א בתירא.
+**בתירה** | א בתירא.
 
 
 ###### Variants on Ketubot 5:1:51
@@ -6752,7 +6752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:51)
 
 
-**לנציבין**| ד לנציבי'.
+**לנציבין** | ד לנציבי'.
 
 
 ###### Variants on Ketubot 5:1:52
@@ -6760,7 +6760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:52)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 5:1:53
@@ -6768,7 +6768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:53)
 
 
-**שאתה**| א שהייתה.
+**שאתה** | א שהייתה.
 
 
 ###### Variants on Ketubot 5:1:54
@@ -6776,7 +6776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:54](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:54)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 5:1:55
@@ -6784,7 +6784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:55](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:55)
 
 
-**ארוסה**| א ד ח'.
+**ארוסה** | א ד ח'.
 
 
 ###### Variants on Ketubot 5:1:56
@@ -6792,7 +6792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:56](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:56)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Ketubot 5:1:57
@@ -6800,7 +6800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:57](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:57)
 
 
-**המאורסת**| א מאורסת.
+**המאורסת** | א מאורסת.
 
 
 ###### Variants on Ketubot 5:1:58
@@ -6808,7 +6808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:58](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:58)
 
 
-**ואמ' לו**| ד ואמר לו. א ח'.
+**ואמ' לו** | ד ואמר לו. א ח'.
 
 
 ###### Variants on Ketubot 5:1:59
@@ -6816,7 +6816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:59](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:59)
 
 
-**שאתה**| ד שאת'.
+**שאתה** | ד שאת'.
 
 
 ###### Variants on Ketubot 5:1:60
@@ -6824,7 +6824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:60](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:60)
 
 
-**בקי**| א בקיא.
+**בקי** | א בקיא.
 
 
 ###### Variants on Ketubot 5:1:61
@@ -6832,7 +6832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:61](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:61)
 
 
-**תורה**| ד תור'.
+**תורה** | ד תור'.
 
 
 ###### Variants on Ketubot 5:1:62
@@ -6840,7 +6840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:62](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:62)
 
 
-**לדון**| א לדין.
+**לדון** | א לדין.
 
 
 ###### Variants on Ketubot 5:1:63
@@ -6848,7 +6848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:63](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:63)
 
 
-**קל וחומר**| ד ק"ו.
+**קל וחומר** | ד ק"ו.
 
 
 ###### Variants on Ketubot 5:1:64
@@ -6856,7 +6856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:64](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:64)
 
 
-**ומה**| א ומה [אם].
+**ומה** | א ומה [אם].
 
 
 ###### Variants on Ketubot 5:1:65
@@ -6864,7 +6864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:65](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:65)
 
 
-**כנענית**| ד כנעני'.
+**כנענית** | ד כנעני'.
 
 
 ###### Variants on Ketubot 5:1:66
@@ -6872,7 +6872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:66](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:66)
 
 
-**ביאתה**| א ביאה.
+**ביאתה** | א ביאה.
 
 
 ###### Variants on Ketubot 5:1:67
@@ -6880,7 +6880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:67](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:67)
 
 
-**לאכול**| א להאכיל.
+**לאכול** | א להאכיל.
 
 
 ###### Variants on Ketubot 5:1:68
@@ -6888,7 +6888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:68](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:68)
 
 
-**להאכילה**| א להאכיל.
+**להאכילה** | א להאכיל.
 
 
 ###### Variants on Ketubot 5:1:69
@@ -6896,7 +6896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:69](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:69)
 
 
-**ישר'**| א ד ישראל.
+**ישר'** | א ד ישראל.
 
 
 ###### Variants on Ketubot 5:1:70
@@ -6904,7 +6904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:70](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:70)
 
 
-**להאכילה**| א להאכיל.
+**להאכילה** | א להאכיל.
 
 
 ###### Variants on Ketubot 5:1:71
@@ -6912,7 +6912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:71](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:71)
 
 
-**דין הוא**| ד אינו דין.
+**דין הוא** | ד אינו דין.
 
 
 ###### Variants on Ketubot 5:1:72
@@ -6920,7 +6920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:72](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:72)
 
 
-**להאכיל'**| א ד להאכילה.
+**להאכיל'** | א ד להאכילה.
 
 
 ###### Variants on Ketubot 5:1:73
@@ -6928,7 +6928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:73](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:73)
 
 
-**אין - ישראל**| א שאין האשה.
+**אין - ישראל** | א שאין האשה.
 
 
 ###### Variants on Ketubot 5:1:74
@@ -6936,7 +6936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:74](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:74)
 
 
-**בתרומ'**| א ד בתרומה.
+**בתרומ'** | א ד בתרומה.
 
 
 ###### Variants on Ketubot 5:1:75
@@ -6944,7 +6944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:75](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:1:75)
 
 
-**שתכנס**| א שתיכנס.
+**שתכנס** | א שתיכנס.
 
 
 
@@ -6955,7 +6955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:1)
 
 
-**מה היא**| ג מהו.
+**מה היא** | ג מהו.
 
 
 ###### Variants on Ketubot 5:2:2
@@ -6963,7 +6963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:2)
 
 
-**יבמין**| א היבמין.
+**יבמין** | א היבמין.
 
 
 ###### Variants on Ketubot 5:2:3
@@ -6971,7 +6971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:3)
 
 
-**אין**| ג לא נתחייבו...
+**אין** | ג לא נתחייבו...
 
 
 ###### Variants on Ketubot 5:2:4
@@ -6979,7 +6979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:4)
 
 
-**יבמין**| א היבמין.
+**יבמין** | א היבמין.
 
 
 ###### Variants on Ketubot 5:2:5
@@ -6987,7 +6987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:5)
 
 
-**חייבין**| ד חייבי'.
+**חייבין** | ד חייבי'.
 
 
 ###### Variants on Ketubot 5:2:6
@@ -6995,7 +6995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:6)
 
 
-**נזונת**| א ניזונת.
+**נזונת** | א ניזונת.
 
 
 ###### Variants on Ketubot 5:2:7
@@ -7003,7 +7003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:7)
 
 
-**הרי הן**| א ג מעשה ידיה.
+**הרי הן** | א ג מעשה ידיה.
 
 
 ###### Variants on Ketubot 5:2:8
@@ -7011,7 +7011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:8)
 
 
-**שלהן**| ג משלהן.
+**שלהן** | ג משלהן.
 
 
 ###### Variants on Ketubot 5:2:9
@@ -7019,7 +7019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:9)
 
 
-**ואם לאו**| א משל עצמה ג משל...
+**ואם לאו** | א משל עצמה ג משל...
 
 
 ###### Variants on Ketubot 5:2:10
@@ -7027,7 +7027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:10)
 
 
-**הרי הן**| א מעשה ידיה.
+**הרי הן** | א מעשה ידיה.
 
 
 ###### Variants on Ketubot 5:2:11
@@ -7035,7 +7035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:11)
 
 
-**עצמה**| ד עצמ'.
+**עצמה** | ד עצמ'.
 
 
 ###### Variants on Ketubot 5:2:12
@@ -7043,7 +7043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:12)
 
 
-**ירושתה-עצמה**| ב ח' (והושלם עפ"י א).
+**ירושתה-עצמה** | ב ח' (והושלם עפ"י א).
 
 
 ###### Variants on Ketubot 5:2:13
@@ -7051,7 +7051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:13)
 
 
-**ירושתה ומציאתה**| ד ח'.
+**ירושתה ומציאתה** | ד ח'.
 
 
 ###### Variants on Ketubot 5:2:14
@@ -7059,7 +7059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:14)
 
 
-**ובין**| ד ובי'.
+**ובין** | ד ובי'.
 
 
 ###### Variants on Ketubot 5:2:15
@@ -7067,7 +7067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:15)
 
 
-**הרי הן**| ג הרי היא. ד ח'.
+**הרי הן** | ג הרי היא. ד ח'.
 
 
 ###### Variants on Ketubot 5:2:16
@@ -7075,7 +7075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:2:16)
 
 
-**של עצמה**| ד של עצמ' ג לעצמה.
+**של עצמה** | ד של עצמ' ג לעצמה.
 
 
 
@@ -7086,7 +7086,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:3:1)
 
 
-**המקדיש מעשה**| ד המקדי' מעש'.
+**המקדיש מעשה** | ד המקדי' מעש'.
 
 
 ###### Variants on Ketubot 5:3:2
@@ -7094,7 +7094,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:3:2)
 
 
-**מתוכן**| א ג מתוכה.
+**מתוכן** | א ג מתוכה.
 
 
 ###### Variants on Ketubot 5:3:3
@@ -7102,7 +7102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:3:3)
 
 
-**הקדש**| א הקדיש.
+**הקדש** | א הקדיש.
 
 
 
@@ -7113,7 +7113,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:1)
 
 
-**שהאשה**| כ"ה א ד. ב שאשה (והוגה: שהאשה).
+**שהאשה** | כ"ה א ד. ב שאשה (והוגה: שהאשה).
 
 
 ###### Variants on Ketubot 5:4:2
@@ -7121,7 +7121,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:2)
 
 
-**שבעה**| ד ז'.
+**שבעה** | ד ז'.
 
 
 ###### Variants on Ketubot 5:4:3
@@ -7129,7 +7129,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:3)
 
 
-**מלאכות**| ד מלאכה.
+**מלאכות** | ד מלאכה.
 
 
 ###### Variants on Ketubot 5:4:4
@@ -7137,7 +7137,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:4)
 
 
-**מנו**| ג מנו [שהיא עושה לבעלה].
+**מנו** | ג מנו [שהיא עושה לבעלה].
 
 
 ###### Variants on Ketubot 5:4:5
@@ -7145,7 +7145,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:5)
 
 
-**ושאר**| א ג והשאר.
+**ושאר** | א ג והשאר.
 
 
 ###### Variants on Ketubot 5:4:6
@@ -7153,7 +7153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:6)
 
 
-**הוצרכו**| א צרכו.
+**הוצרכו** | א צרכו.
 
 
 ###### Variants on Ketubot 5:4:7
@@ -7161,7 +7161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:7)
 
 
-**לימנות**| ד לימנו' א להימנות.
+**לימנות** | ד לימנו' א להימנות.
 
 
 ###### Variants on Ketubot 5:4:8
@@ -7169,7 +7169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:8)
 
 
-**הכניסה - מכבסת**| ב ד ח' (והושלם עפ"י א ג).
+**הכניסה - מכבסת** | ב ד ח' (והושלם עפ"י א ג).
 
 
 ###### Variants on Ketubot 5:4:9
@@ -7177,7 +7177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:9)
 
 
-**ובין**| ג בין.
+**ובין** | ג בין.
 
 
 ###### Variants on Ketubot 5:4:10
@@ -7185,7 +7185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:10)
 
 
-**כופה - בהמתו**| א ג ח' (וישנו להלן).
+**כופה - בהמתו** | א ג ח' (וישנו להלן).
 
 
 ###### Variants on Ketubot 5:4:11
@@ -7193,7 +7193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:11)
 
 
-**שנהגו שלא לעשות**| ד שלא נהגו.
+**שנהגו שלא לעשות** | ד שלא נהגו.
 
 
 ###### Variants on Ketubot 5:4:12
@@ -7201,7 +7201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:12)
 
 
-**אחת**| ד אחד.
+**אחת** | ד אחד.
 
 
 ###### Variants on Ketubot 5:4:13
@@ -7209,7 +7209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:13)
 
 
-**אילו**| ג ד אלו.
+**אילו** | ג ד אלו.
 
 
 ###### Variants on Ketubot 5:4:14
@@ -7217,7 +7217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:14)
 
 
-**אינו**| א ג אין.
+**אינו** | א ג אין.
 
 
 ###### Variants on Ketubot 5:4:15
@@ -7225,7 +7225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:15)
 
 
-**לכופה**| א ג לכופה [אין (ג ואין) כופה לעשות לבנו ולבנה (ג ולבתו) לאחיו ולאחיה ולהטיל לפני בהמתו].
+**לכופה** | א ג לכופה [אין (ג ואין) כופה לעשות לבנו ולבנה (ג ולבתו) לאחיו ולאחיה ולהטיל לפני בהמתו].
 
 
 ###### Variants on Ketubot 5:4:16
@@ -7233,7 +7233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:16)
 
 
-**ר' יהודה או'**| א אמ' ר' יהודה.
+**ר' יהודה או'** | א אמ' ר' יהודה.
 
 
 ###### Variants on Ketubot 5:4:17
@@ -7241,7 +7241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:17)
 
 
-**או'**| ד אומר ג אמר.
+**או'** | ד אומר ג אמר.
 
 
 ###### Variants on Ketubot 5:4:18
@@ -7249,7 +7249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:18)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Ketubot 5:4:19
@@ -7257,7 +7257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:19)
 
 
-**פשתן**| א בפשתן.
+**פשתן** | א בפשתן.
 
 
 ###### Variants on Ketubot 5:4:20
@@ -7265,7 +7265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:4:20)
 
 
-**מפני שמסריח**| ג שהפשתן מסריח.
+**מפני שמסריח** | ג שהפשתן מסריח.
 
 
 
@@ -7276,7 +7276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:1)
 
 
-**שלא להניק**| א מלהניק.
+**שלא להניק** | א מלהניק.
 
 
 ###### Variants on Ketubot 5:5:2
@@ -7284,7 +7284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:2)
 
 
-**בית שמיי**| ד ב"ש א ג בית שמאי.
+**בית שמיי** | ד ב"ש א ג בית שמאי.
 
 
 ###### Variants on Ketubot 5:5:3
@@ -7292,7 +7292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:3)
 
 
-**או'**| א ג אומ' ד אומרים.
+**או'** | א ג אומ' ד אומרים.
 
 
 ###### Variants on Ketubot 5:5:4
@@ -7300,7 +7300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:4)
 
 
-**את דדיה**| ג דד.
+**את דדיה** | ג דד.
 
 
 ###### Variants on Ketubot 5:5:5
@@ -7308,7 +7308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:5)
 
 
-**מפיו**| א ד ח'.
+**מפיו** | א ד ח'.
 
 
 ###### Variants on Ketubot 5:5:6
@@ -7316,7 +7316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:6)
 
 
-**ובית הלל**| א ובית הילל ד וב"ה.
+**ובית הלל** | א ובית הילל ד וב"ה.
 
 
 ###### Variants on Ketubot 5:5:7
@@ -7324,7 +7324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:7)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 5:5:8
@@ -7332,7 +7332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:8)
 
 
-**להניק**| ד ח'.
+**להניק** | ד ח'.
 
 
 ###### Variants on Ketubot 5:5:9
@@ -7340,7 +7340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:9)
 
 
-**כופין**| א כופה.
+**כופין** | א כופה.
 
 
 ###### Variants on Ketubot 5:5:10
@@ -7348,7 +7348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:10)
 
 
-**נותנין**| א [כופה אותה להניק] ונותנין.
+**נותנין** | א [כופה אותה להניק] ונותנין.
 
 
 ###### Variants on Ketubot 5:5:11
@@ -7356,7 +7356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:11)
 
 
-**ומניקתו**| א מניקה.
+**ומניקתו** | א מניקה.
 
 
 ###### Variants on Ketubot 5:5:12
@@ -7364,7 +7364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:12)
 
 
-**הסכנה**| א סכנת [נפשות].
+**הסכנה** | א סכנת [נפשות].
 
 
 ###### Variants on Ketubot 5:5:13
@@ -7372,7 +7372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:13)
 
 
-**להניק**| ד שתניק.
+**להניק** | ד שתניק.
 
 
 ###### Variants on Ketubot 5:5:14
@@ -7380,7 +7380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:14)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Ketubot 5:5:15
@@ -7388,7 +7388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:5:15)
 
 
-**שתינק**| א ד שתניק.
+**שתינק** | א ד שתניק.
 
 
 
@@ -7399,7 +7399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:1)
 
 
-**המטה**| א המיטה.
+**המטה** | א המיטה.
 
 
 ###### Variants on Ketubot 5:6:2
@@ -7407,7 +7407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:2)
 
 
-**בית שמיי**| א בית שמי ד ב"ש.
+**בית שמיי** | א בית שמי ד ב"ש.
 
 
 ###### Variants on Ketubot 5:6:3
@@ -7415,7 +7415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:3)
 
 
-**או'**| א אומ' ד אומרים.
+**או'** | א אומ' ד אומרים.
 
 
 ###### Variants on Ketubot 5:6:4
@@ -7423,7 +7423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:4)
 
 
-**כלדת**| ד כלידת א כיולדת.
+**כלדת** | ד כלידת א כיולדת.
 
 
 ###### Variants on Ketubot 5:6:5
@@ -7431,7 +7431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:5)
 
 
-**נקבה**| א נקיבה.
+**נקבה** | א נקיבה.
 
 
 ###### Variants on Ketubot 5:6:6
@@ -7439,7 +7439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:6)
 
 
-**בית הלל**| א ובית הילל ד ב"ה.
+**בית הלל** | א ובית הילל ד ב"ה.
 
 
 ###### Variants on Ketubot 5:6:7
@@ -7447,7 +7447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:7)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 5:6:8
@@ -7455,7 +7455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:8)
 
 
-**אחת**| ד אחד.
+**אחת** | ד אחד.
 
 
 ###### Variants on Ketubot 5:6:9
@@ -7463,7 +7463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:9)
 
 
-**כלדת**| ד כלידת א כיולדת.
+**כלדת** | ד כלידת א כיולדת.
 
 
 ###### Variants on Ketubot 5:6:10
@@ -7471,7 +7471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:10)
 
 
-**נדתה**| א נידתה.
+**נדתה** | א נידתה.
 
 
 ###### Variants on Ketubot 5:6:11
@@ -7479,7 +7479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:11)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 5:6:12
@@ -7487,7 +7487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:12)
 
 
-**הפועלין**| א ד הפועלים.
+**הפועלין** | א ד הפועלים.
 
 
 ###### Variants on Ketubot 5:6:13
@@ -7495,7 +7495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:13)
 
 
-**אחרת**| ד אחת.
+**אחרת** | ד אחת.
 
 
 ###### Variants on Ketubot 5:6:14
@@ -7503,7 +7503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:14)
 
 
-**החמרים**| ד החמרי' א החמרין.
+**החמרים** | ד החמרי' א החמרין.
 
 
 ###### Variants on Ketubot 5:6:15
@@ -7511,7 +7511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:15)
 
 
-**הגמלים - חדשים**| א ג ח'.
+**הגמלים - חדשים** | א ג ח'.
 
 
 ###### Variants on Ketubot 5:6:16
@@ -7519,7 +7519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:16)
 
 
-**הגמלים**| ד הגמלין.
+**הגמלים** | ד הגמלין.
 
 
 ###### Variants on Ketubot 5:6:17
@@ -7527,7 +7527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:6:17)
 
 
-**לשלשים**| ד לשלושים.
+**לשלשים** | ד לשלושים.
 
 
 
@@ -7538,7 +7538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:1)
 
 
-**וכו'**| ד פוחתין לה מכתובתה שבעה דינרי' בשבת ר' יהודה אומר שבעה טרפעקי. א ח'.
+**וכו'** | ד פוחתין לה מכתובתה שבעה דינרי' בשבת ר' יהודה אומר שבעה טרפעקי. א ח'.
 
 
 ###### Variants on Ketubot 5:7:2
@@ -7546,7 +7546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:2)
 
 
-**שיהו**| א ח'.
+**שיהו** | א ח'.
 
 
 ###### Variants on Ketubot 5:7:3
@@ -7554,7 +7554,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:3)
 
 
-**בית דין**| א ד ח' (וכן נוקד ב לסימן מחיקה).
+**בית דין** | א ד ח' (וכן נוקד ב לסימן מחיקה).
 
 
 ###### Variants on Ketubot 5:7:4
@@ -7562,7 +7562,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:4)
 
 
-**מתרין**| א שמתרין.
+**מתרין** | א שמתרין.
 
 
 ###### Variants on Ketubot 5:7:5
@@ -7570,7 +7570,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:5)
 
 
-**וחמש**| א ג ח'.
+**וחמש** | א ג ח'.
 
 
 ###### Variants on Ketubot 5:7:6
@@ -7578,7 +7578,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:6)
 
 
-**זו2**| א זו [וזו אחר זו].
+**זו2** | א זו [וזו אחר זו].
 
 
 ###### Variants on Ketubot 5:7:7
@@ -7586,7 +7586,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:7)
 
 
-**פעמים**| א פעם אחת.
+**פעמים** | א פעם אחת.
 
 
 ###### Variants on Ketubot 5:7:8
@@ -7594,7 +7594,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:8)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 5:7:9
@@ -7602,7 +7602,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:9)
 
 
-**כן**| א [כין] (ונמחק) כן.
+**כן** | א [כין] (ונמחק) כן.
 
 
 ###### Variants on Ketubot 5:7:10
@@ -7610,7 +7610,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:10)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 5:7:11
@@ -7618,7 +7618,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:11)
 
 
-**אבדה**| א איבדה.
+**אבדה** | א איבדה.
 
 
 ###### Variants on Ketubot 5:7:12
@@ -7626,7 +7626,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:12)
 
 
-**את**| ד ח'.
+**את** | ד ח'.
 
 
 ###### Variants on Ketubot 5:7:13
@@ -7634,7 +7634,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:13)
 
 
-**אחת**| ד אח'.
+**אחת** | ד אח'.
 
 
 ###### Variants on Ketubot 5:7:14
@@ -7642,7 +7642,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:14)
 
 
-**ארוסה**| א ד ארוסה [ואחת נשואה].
+**ארוסה** | א ד ארוסה [ואחת נשואה].
 
 
 ###### Variants on Ketubot 5:7:15
@@ -7650,7 +7650,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:15)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 5:7:16
@@ -7658,7 +7658,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:16)
 
 
-**נדה**| א נידה.
+**נדה** | א נידה.
 
 
 ###### Variants on Ketubot 5:7:17
@@ -7666,7 +7666,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:7:17)
 
 
-**ואפי'**| א ד ואפילו.
+**ואפי'** | א ד ואפילו.
 
 
 
@@ -7677,7 +7677,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:1)
 
 
-**המשרא**| א ד המשרה.
+**המשרא** | א ד המשרה.
 
 
 ###### Variants on Ketubot 5:8:2
@@ -7685,7 +7685,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:2)
 
 
-**שליש**| ד שליש [לא יפחו' לה מקביים חטין או מארבע קבין שעורם].
+**שליש** | ד שליש [לא יפחו' לה מקביים חטין או מארבע קבין שעורם].
 
 
 ###### Variants on Ketubot 5:8:3
@@ -7693,7 +7693,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:3)
 
 
-**כולם**| א כולן ד וכולם.
+**כולם** | א כולן ד וכולם.
 
 
 ###### Variants on Ketubot 5:8:4
@@ -7701,7 +7701,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:4)
 
 
-**במדה**| א במידה.
+**במדה** | א במידה.
 
 
 ###### Variants on Ketubot 5:8:5
@@ -7709,7 +7709,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:5)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 5:8:6
@@ -7717,7 +7717,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:6)
 
 
-**נדה**| א נידה.
+**נדה** | א נידה.
 
 
 ###### Variants on Ketubot 5:8:7
@@ -7725,7 +7725,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:7)
 
 
-**ואפי' (ב"פ)**| ד ואפילו א אפילו.
+**ואפי' (ב"פ)** | ד ואפילו א אפילו.
 
 
 ###### Variants on Ketubot 5:8:8
@@ -7733,7 +7733,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:8)
 
 
-**נתן**| ד נותן א נותנין.
+**נתן** | ד נותן א נותנין.
 
 
 ###### Variants on Ketubot 5:8:9
@@ -7741,7 +7741,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:9)
 
 
-**לה**| ד ח'.
+**לה** | ד ח'.
 
 
 ###### Variants on Ketubot 5:8:10
@@ -7749,7 +7749,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:10)
 
 
-**וקדירה**| ד וקדרה.
+**וקדירה** | ד וקדרה.
 
 
 ###### Variants on Ketubot 5:8:11
@@ -7757,7 +7757,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:11)
 
 
-**נשותיהן**| ד נשותהין.
+**נשותיהן** | ד נשותהין.
 
 
 ###### Variants on Ketubot 5:8:12
@@ -7765,7 +7765,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:12)
 
 
-**ישנות**| א ישינות.
+**ישנות** | א ישינות.
 
 
 ###### Variants on Ketubot 5:8:13
@@ -7773,7 +7773,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:8:13)
 
 
-**כר**| א הכר.
+**כר** | א הכר.
 
 
 
@@ -7784,7 +7784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:1)
 
 
-**מזונות - שלה**| א בלאות שלה ומותר מזונות שלו.
+**מזונות - שלה** | א בלאות שלה ומותר מזונות שלו.
 
 
 ###### Variants on Ketubot 5:9:2
@@ -7792,7 +7792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:2)
 
 
-**אין**| א אינה.
+**אין** | א אינה.
 
 
 ###### Variants on Ketubot 5:9:3
@@ -7800,7 +7800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:3)
 
 
-**מעשה**| א ומעשה.
+**מעשה** | א ומעשה.
 
 
 ###### Variants on Ketubot 5:9:4
@@ -7808,7 +7808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:4)
 
 
-**נקדמון**| א ד נקדימון.
+**נקדמון** | א ד נקדימון.
 
 
 ###### Variants on Ketubot 5:9:5
@@ -7816,7 +7816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:5)
 
 
-**גוריון**| ד גריון.
+**גוריון** | ד גריון.
 
 
 ###### Variants on Ketubot 5:9:6
@@ -7824,7 +7824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:6)
 
 
-**בכל יום**| א ח'.
+**בכל יום** | א ח'.
 
 
 ###### Variants on Ketubot 5:9:7
@@ -7832,7 +7832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:7)
 
 
-**בשמים**| א בשמים [של יום].
+**בשמים** | א בשמים [של יום].
 
 
 ###### Variants on Ketubot 5:9:8
@@ -7840,7 +7840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:8)
 
 
-**ולא-יבם**| א ושומרת יבם היתה.
+**ולא-יבם** | א ושומרת יבם היתה.
 
 
 ###### Variants on Ketubot 5:9:9
@@ -7848,7 +7848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:9)
 
 
-**היתה**| ב ד היה.
+**היתה** | ב ד היה.
 
 
 ###### Variants on Ketubot 5:9:10
@@ -7856,7 +7856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:10)
 
 
-**אף היא קיללה**| ד אף היא קללה [אות']. א ח'.
+**אף היא קיללה** | ד אף היא קללה [אות']. א ח'.
 
 
 ###### Variants on Ketubot 5:9:11
@@ -7864,7 +7864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:11)
 
 
-**ואמ'**| ד אמר' א אמרה.
+**ואמ'** | ד אמר' א אמרה.
 
 
 ###### Variants on Ketubot 5:9:12
@@ -7872,7 +7872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:9:12)
 
 
-**לבנותיכם**| ד לבנותיכ'.
+**לבנותיכם** | ד לבנותיכ'.
 
 
 
@@ -7883,7 +7883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 5:10:2
@@ -7891,7 +7891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:2)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Ketubot 5:10:3
@@ -7899,7 +7899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:3)
 
 
-**אם לא ראיתיה**| א שראיתיה.
+**אם לא ראיתיה** | א שראיתיה.
 
 
 ###### Variants on Ketubot 5:10:4
@@ -7907,7 +7907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:4)
 
 
-**קראתי**| א וקראתי.
+**קראתי** | א וקראתי.
 
 
 ###### Variants on Ketubot 5:10:5
@@ -7915,7 +7915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:5)
 
 
-**המקרא**| א [את] המקרא ד מקר'.
+**המקרא** | א [את] המקרא ד מקר'.
 
 
 ###### Variants on Ketubot 5:10:6
@@ -7923,7 +7923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:6)
 
 
-**בנשים**| ד בנשי'.
+**בנשים** | ד בנשי'.
 
 
 ###### Variants on Ketubot 5:10:7
@@ -7931,7 +7931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/5:10:7)
 
 
-**וגו'**| א ח'.
+**וגו'** | א ח'.
 
 
 
@@ -7945,7 +7945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:1)
 
 
-**הבנים יירשו**| ד הבני' ירשו.
+**הבנים יירשו** | ד הבני' ירשו.
 
 
 ###### Variants on Ketubot 6:1:2
@@ -7953,7 +7953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:2)
 
 
-**ניזונות**| ד ניזונו' ג יזונו.
+**ניזונות** | ד ניזונו' ג יזונו.
 
 
 ###### Variants on Ketubot 6:1:3
@@ -7961,7 +7961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:3)
 
 
-**ומתפרנסות**| ד ומתפרנסו' א ומפרנסות ג ויתפרנסו.
+**ומתפרנסות** | ד ומתפרנסו' א ומפרנסות ג ויתפרנסו.
 
 
 ###### Variants on Ketubot 6:1:4
@@ -7969,7 +7969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:4)
 
 
-**אומ'**| א ד אומרין.
+**אומ'** | א ד אומרין.
 
 
 ###### Variants on Ketubot 6:1:5
@@ -7977,7 +7977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:5)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 6:1:6
@@ -7985,7 +7985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:6)
 
 
-**אביהן**| א אביהם.
+**אביהן** | א אביהם.
 
 
 ###### Variants on Ketubot 6:1:7
@@ -7993,7 +7993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:7)
 
 
-**נותן**| א [היה] נותן ג [כך היה] נותן.
+**נותן** | א [היה] נותן ג [כך היה] נותן.
 
 
 ###### Variants on Ketubot 6:1:8
@@ -8001,7 +8001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:8)
 
 
-**להם**| ד להן.
+**להם** | ד להן.
 
 
 ###### Variants on Ketubot 6:1:9
@@ -8009,7 +8009,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:9)
 
 
-**כך וכך**| ג ח'.
+**כך וכך** | ג ח'.
 
 
 ###### Variants on Ketubot 6:1:10
@@ -8017,7 +8017,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:10)
 
 
-**רואין**| ד רואים.
+**רואין** | ד רואים.
 
 
 ###### Variants on Ketubot 6:1:11
@@ -8025,7 +8025,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:11)
 
 
-**הוא**| א ח'.
+**הוא** | א ח'.
 
 
 ###### Variants on Ketubot 6:1:12
@@ -8033,7 +8033,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:12)
 
 
-**אביהן קיים**| א ד אביהם.
+**אביהן קיים** | א ד אביהם.
 
 
 ###### Variants on Ketubot 6:1:13
@@ -8041,7 +8041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:13)
 
 
-**ונותנין**| ד ונותנים א נותן.
+**ונותנין** | ד ונותנים א נותן.
 
 
 ###### Variants on Ketubot 6:1:14
@@ -8049,7 +8049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:1:14)
 
 
-**להן**| א ד להם.
+**להן** | א ד להם.
 
 
 
@@ -8060,7 +8060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:1)
 
 
-**ומתפרנסות**| א ומפרנסות.
+**ומתפרנסות** | א ומפרנסות.
 
 
 ###### Variants on Ketubot 6:2:2
@@ -8068,7 +8068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:2)
 
 
-**אין**| ד אי'.
+**אין** | ד אי'.
 
 
 ###### Variants on Ketubot 6:2:3
@@ -8076,7 +8076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:3)
 
 
-**אומ'**| א אומרין ד אומרים.
+**אומ'** | א אומרין ד אומרים.
 
 
 ###### Variants on Ketubot 6:2:4
@@ -8084,7 +8084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:4)
 
 
-**היה**| ג [כך] היה.
+**היה** | ג [כך] היה.
 
 
 ###### Variants on Ketubot 6:2:5
@@ -8092,7 +8092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:5)
 
 
-**להם**| א ד להן.
+**להם** | א ד להן.
 
 
 ###### Variants on Ketubot 6:2:6
@@ -8100,7 +8100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:6)
 
 
-**שכנגדן**| א [את] שכנגדן.
+**שכנגדן** | א [את] שכנגדן.
 
 
 ###### Variants on Ketubot 6:2:7
@@ -8108,7 +8108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:7)
 
 
-**היאך**| א ח'.
+**היאך** | א ח'.
 
 
 ###### Variants on Ketubot 6:2:8
@@ -8116,7 +8116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:2:8)
 
 
-**ונותנין להן**| א ונותן להם.
+**ונותנין להן** | א ונותן להם.
 
 
 
@@ -8127,7 +8127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:1)
 
 
-**רבי אומר כל**| כ"ה ד. א ר' אומ' כל. ב ח'.
+**רבי אומר כל** | כ"ה ד. א ר' אומ' כל. ב ח'.
 
 
 ###### Variants on Ketubot 6:3:2
@@ -8135,7 +8135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:2)
 
 
-**ואחת**| כ"ה א ד. ב ואחד.
+**ואחת** | כ"ה א ד. ב ואחד.
 
 
 ###### Variants on Ketubot 6:3:3
@@ -8143,7 +8143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 6:3:4
@@ -8151,7 +8151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:4)
 
 
-**את**| א ח'.
+**את** | א ח'.
 
 
 ###### Variants on Ketubot 6:3:5
@@ -8159,7 +8159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:5)
 
 
-**הבת**| א ד בת.
+**הבת** | א ד בת.
 
 
 ###### Variants on Ketubot 6:3:6
@@ -8167,7 +8167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:6)
 
 
-**הראשונה**| א ראשונה.
+**הראשונה** | א ראשונה.
 
 
 ###### Variants on Ketubot 6:3:7
@@ -8175,7 +8175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:7)
 
 
-**ינתן**| ג יינתן.
+**ינתן** | ג יינתן.
 
 
 ###### Variants on Ketubot 6:3:8
@@ -8183,7 +8183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:8)
 
 
-**לשנייה**| ד לשניה.
+**לשנייה** | ד לשניה.
 
 
 ###### Variants on Ketubot 6:3:9
@@ -8191,7 +8191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:9)
 
 
-**שניתן**| א ג ד שנתן.
+**שניתן** | א ג ד שנתן.
 
 
 ###### Variants on Ketubot 6:3:10
@@ -8199,7 +8199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:10)
 
 
-**יש**| א יש [כאן].
+**יש** | א יש [כאן].
 
 
 ###### Variants on Ketubot 6:3:11
@@ -8207,7 +8207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:11)
 
 
-**את**| א ח'.
+**את** | א ח'.
 
 
 ###### Variants on Ketubot 6:3:12
@@ -8215,7 +8215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:12)
 
 
-**ונוטל**| א ונוטל [אחריה].
+**ונוטל** | א ונוטל [אחריה].
 
 
 ###### Variants on Ketubot 6:3:13
@@ -8223,7 +8223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:13)
 
 
-**מעות**| ד מעותיו.
+**מעות** | ד מעותיו.
 
 
 ###### Variants on Ketubot 6:3:14
@@ -8231,7 +8231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:14)
 
 
-**ויש**| א יש [כאן]. ד ח'.
+**ויש** | א יש [כאן]. ד ח'.
 
 
 ###### Variants on Ketubot 6:3:15
@@ -8239,7 +8239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:15)
 
 
-**את**| א ח'.
+**את** | א ח'.
 
 
 ###### Variants on Ketubot 6:3:16
@@ -8247,7 +8247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:3:16)
 
 
-**אחריה**| ג ח'.
+**אחריה** | ג ח'.
 
 
 
@@ -8258,7 +8258,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:1)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 6:4:2
@@ -8266,7 +8266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:2)
 
 
-**סתם**| ג ח'.
+**סתם** | ג ח'.
 
 
 ###### Variants on Ketubot 6:4:3
@@ -8274,7 +8274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:3)
 
 
-**לה**| ג לו [פחות].
+**לה** | ג לו [פחות].
 
 
 ###### Variants on Ketubot 6:4:4
@@ -8282,7 +8282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:4)
 
 
-**שבראשונה**| א בראשונה.
+**שבראשונה** | א בראשונה.
 
 
 ###### Variants on Ketubot 6:4:5
@@ -8290,7 +8290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:5)
 
 
-**לה בהן**| ד בה.
+**לה בהן** | ד בה.
 
 
 ###### Variants on Ketubot 6:4:6
@@ -8298,7 +8298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:4:6)
 
 
-**צרכה**| ד צרכ' א צורכיה ג צרכיהן.
+**צרכה** | ד צרכ' א צורכיה ג צרכיהן.
 
 
 
@@ -8309,7 +8309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:1)
 
 
-**שתי**| ד ב' א שני.
+**שתי** | ד ב' א שני.
 
 
 ###### Variants on Ketubot 6:5:2
@@ -8317,7 +8317,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:2)
 
 
-**נעשית**| ג נעשת ד נעשות.
+**נעשית** | ג נעשת ד נעשות.
 
 
 ###### Variants on Ketubot 6:5:3
@@ -8325,7 +8325,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:3)
 
 
-**ששה**| א מששה ג משתי.
+**ששה** | א מששה ג משתי.
 
 
 ###### Variants on Ketubot 6:5:4
@@ -8333,7 +8333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:4)
 
 
-**דינרין**| א ג דינרים.
+**דינרין** | א ג דינרים.
 
 
 ###### Variants on Ketubot 6:5:5
@@ -8341,7 +8341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:5)
 
 
-**פוסק2**| ג [הוא] פוסק. א ח'.
+**פוסק2** | ג [הוא] פוסק. א ח'.
 
 
 ###### Variants on Ketubot 6:5:6
@@ -8349,7 +8349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:6)
 
 
-**מחומש**| א ג ד חומש.
+**מחומש** | א ג ד חומש.
 
 
 ###### Variants on Ketubot 6:5:7
@@ -8357,7 +8357,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:7)
 
 
-**ממאתים**| ד ממאתי'.
+**ממאתים** | ד ממאתי'.
 
 
 ###### Variants on Ketubot 6:5:8
@@ -8365,7 +8365,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:8)
 
 
-**ומנה לאלמנה**| ג ולאלמנה מנה.
+**ומנה לאלמנה** | ג ולאלמנה מנה.
 
 
 ###### Variants on Ketubot 6:5:9
@@ -8373,7 +8373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:9)
 
 
-**הרי זהב**| ג ח'.
+**הרי זהב** | ג ח'.
 
 
 ###### Variants on Ketubot 6:5:10
@@ -8381,7 +8381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:10)
 
 
-**דינרי**| א ג ודינרי.
+**דינרי** | א ג ודינרי.
 
 
 ###### Variants on Ketubot 6:5:11
@@ -8389,7 +8389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:11)
 
 
-**זהב4**| א ג ד הן.
+**זהב4** | א ג ד הן.
 
 
 ###### Variants on Ketubot 6:5:12
@@ -8397,7 +8397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:12)
 
 
-**ככספים**| ג ככספין.
+**ככספים** | ג ככספין.
 
 
 ###### Variants on Ketubot 6:5:13
@@ -8405,7 +8405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:13)
 
 
-**אמ'**| ד אמר. ג ח'.
+**אמ'** | ד אמר. ג ח'.
 
 
 ###### Variants on Ketubot 6:5:14
@@ -8413,7 +8413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:14)
 
 
-**רבן**| ד רבינו.
+**רבן** | ד רבינו.
 
 
 ###### Variants on Ketubot 6:5:15
@@ -8421,7 +8421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:15)
 
 
-**שמעון בן גמליאל**| ד שב"ג ג נ'. אומ'.
+**שמעון בן גמליאל** | ד שב"ג ג נ'. אומ'.
 
 
 ###### Variants on Ketubot 6:5:16
@@ -8429,7 +8429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:16)
 
 
-**וכן הוא דבר**| א כן הדבר. ג ח'.
+**וכן הוא דבר** | א כן הדבר. ג ח'.
 
 
 ###### Variants on Ketubot 6:5:17
@@ -8437,7 +8437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:17)
 
 
-**שלא**| ג ח'.
+**שלא** | ג ח'.
 
 
 ###### Variants on Ketubot 6:5:18
@@ -8445,7 +8445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:18)
 
 
-**לפרוט**| כ"ה א ג ד. ב לפרוס.
+**לפרוט** | כ"ה א ג ד. ב לפרוס.
 
 
 ###### Variants on Ketubot 6:5:19
@@ -8453,7 +8453,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:19)
 
 
-**מניחן**| א ג [אלא] מונחין.
+**מניחן** | א ג [אלא] מונחין.
 
 
 ###### Variants on Ketubot 6:5:20
@@ -8461,7 +8461,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:20)
 
 
-**והזהב**| א ג [ודינרי] זהב.
+**והזהב** | א ג [ודינרי] זהב.
 
 
 ###### Variants on Ketubot 6:5:21
@@ -8469,7 +8469,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:21)
 
 
-**הוא**| א ג הן.
+**הוא** | א ג הן.
 
 
 ###### Variants on Ketubot 6:5:22
@@ -8477,7 +8477,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:22)
 
 
-**בין2**| א ג ובין.
+**בין2** | א ג ובין.
 
 
 ###### Variants on Ketubot 6:5:23
@@ -8485,7 +8485,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:23)
 
 
-**לי**| ד ח'.
+**לי** | ד ח'.
 
 
 ###### Variants on Ketubot 6:5:24
@@ -8493,7 +8493,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:24)
 
 
-**והוא**| א ו[כן] הוא.
+**והוא** | א ו[כן] הוא.
 
 
 ###### Variants on Ketubot 6:5:25
@@ -8501,7 +8501,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:25)
 
 
-**לה טלי**| ד לו עלי.
+**לה טלי** | ד לו עלי.
 
 
 ###### Variants on Ketubot 6:5:26
@@ -8509,7 +8509,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:26)
 
 
-**כספך**| א כספיך.
+**כספך** | א כספיך.
 
 
 ###### Variants on Ketubot 6:5:27
@@ -8517,7 +8517,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:27)
 
 
-**כל**| א ד ח'.
+**כל** | א ד ח'.
 
 
 ###### Variants on Ketubot 6:5:28
@@ -8525,7 +8525,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:28)
 
 
-**שכתב**| א שכתוב.
+**שכתב** | א שכתוב.
 
 
 ###### Variants on Ketubot 6:5:29
@@ -8533,7 +8533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:5:29)
 
 
-**בכתובתה**| א ח'.
+**בכתובתה** | א ח'.
 
 
 
@@ -8544,7 +8544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:1)
 
 
-**לעשות**| ד נעשות.
+**לעשות** | ד נעשות.
 
 
 ###### Variants on Ketubot 6:6:2
@@ -8552,7 +8552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:2)
 
 
-**ששה**| א מששה.
+**ששה** | א מששה.
 
 
 ###### Variants on Ketubot 6:6:3
@@ -8560,7 +8560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:3)
 
 
-**דינר**| ד דינרין.
+**דינר** | ד דינרין.
 
 
 ###### Variants on Ketubot 6:6:4
@@ -8568,7 +8568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:4)
 
 
-**חתן**| א החתן.
+**חתן** | א החתן.
 
 
 ###### Variants on Ketubot 6:6:5
@@ -8576,7 +8576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:5)
 
 
-**עשרה**| ד י'.
+**עשרה** | ד י'.
 
 
 ###### Variants on Ketubot 6:6:6
@@ -8584,7 +8584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:6)
 
 
-**דינרין**| ד דינרים א דינר.
+**דינרין** | ד דינרים א דינר.
 
 
 ###### Variants on Ketubot 6:6:7
@@ -8592,7 +8592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:7)
 
 
-**למנה**| א ח'.
+**למנה** | א ח'.
 
 
 ###### Variants on Ketubot 6:6:8
@@ -8600,7 +8600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:8)
 
 
-**בשמים**| א בסמים.
+**בשמים** | א בסמים.
 
 
 ###### Variants on Ketubot 6:6:9
@@ -8608,7 +8608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:9)
 
 
-**אמ' ר'**| ד אמר רב.
+**אמ' ר'** | ד אמר רב.
 
 
 ###### Variants on Ketubot 6:6:10
@@ -8616,7 +8616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:10)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 6:6:11
@@ -8624,7 +8624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:11)
 
 
-**וכן**| א כן.
+**וכן** | א כן.
 
 
 ###### Variants on Ketubot 6:6:12
@@ -8632,7 +8632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:12)
 
 
-**השום**| א ד ח'.
+**השום** | א ד ח'.
 
 
 ###### Variants on Ketubot 6:6:13
@@ -8640,7 +8640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:13)
 
 
-**הלכה**| ד כל.
+**הלכה** | ד כל.
 
 
 ###### Variants on Ketubot 6:6:14
@@ -8648,7 +8648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:14)
 
 
-**פסקה**| ד פסק'.
+**פסקה** | ד פסק'.
 
 
 ###### Variants on Ketubot 6:6:15
@@ -8656,7 +8656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:15)
 
 
-**בכתובתה**| א בכתובה.
+**בכתובתה** | א בכתובה.
 
 
 ###### Variants on Ketubot 6:6:16
@@ -8664,7 +8664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:16)
 
 
-**שכתב**| א ד שכתוב.
+**שכתב** | א ד שכתוב.
 
 
 ###### Variants on Ketubot 6:6:17
@@ -8672,7 +8672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:17)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Ketubot 6:6:18
@@ -8680,7 +8680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:18)
 
 
-**כנגדן**| ג כנגדו.
+**כנגדן** | ג כנגדו.
 
 
 ###### Variants on Ketubot 6:6:19
@@ -8688,7 +8688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:19)
 
 
-**שלשה דינרין**| א ששה דינרים.
+**שלשה דינרין** | א ששה דינרים.
 
 
 ###### Variants on Ketubot 6:6:20
@@ -8696,7 +8696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:20)
 
 
-**פסקה - בכתובת'**| ב הכניסה לו אלף דינר בכתובתה וכתב לה שדה משנים עשר מנה (והוגה עפ"י א ד).
+**פסקה - בכתובת'** | ב הכניסה לו אלף דינר בכתובתה וכתב לה שדה משנים עשר מנה (והוגה עפ"י א ד).
 
 
 ###### Variants on Ketubot 6:6:21
@@ -8704,7 +8704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:21)
 
 
-**לו**| ד לה.
+**לו** | ד לה.
 
 
 ###### Variants on Ketubot 6:6:22
@@ -8712,7 +8712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:22)
 
 
-**כת'**| א כתב.
+**כת'** | א כתב.
 
 
 ###### Variants on Ketubot 6:6:23
@@ -8720,7 +8720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:23)
 
 
-**בכתובת'**| א בכתובתה.
+**בכתובת'** | א בכתובתה.
 
 
 ###### Variants on Ketubot 6:6:24
@@ -8728,7 +8728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:24)
 
 
-**שכתב**| ד שכתו'.
+**שכתב** | ד שכתו'.
 
 
 ###### Variants on Ketubot 6:6:25
@@ -8736,7 +8736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:25)
 
 
-**ואם**| א ד אם.
+**ואם** | א ד אם.
 
 
 ###### Variants on Ketubot 6:6:26
@@ -8744,7 +8744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:26)
 
 
-**לאו**| ב לאו [יפחות] (ונמחק).
+**לאו** | ב לאו [יפחות] (ונמחק).
 
 
 ###### Variants on Ketubot 6:6:27
@@ -8752,7 +8752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:27)
 
 
-**גורעת**| א גורע.
+**גורעת** | א גורע.
 
 
 ###### Variants on Ketubot 6:6:28
@@ -8760,7 +8760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:28)
 
 
-**דינרין**| א דינרים.
+**דינרין** | א דינרים.
 
 
 ###### Variants on Ketubot 6:6:29
@@ -8768,7 +8768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:29)
 
 
-**סלע וסלע**| א שקל ושקל.
+**סלע וסלע** | א שקל ושקל.
 
 
 ###### Variants on Ketubot 6:6:30
@@ -8776,7 +8776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:30)
 
 
-**הכניסה**| א [פסקה] להכניס.
+**הכניסה** | א [פסקה] להכניס.
 
 
 ###### Variants on Ketubot 6:6:31
@@ -8784,7 +8784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:31)
 
 
-**שדה**| ד שום.
+**שדה** | ד שום.
 
 
 ###### Variants on Ketubot 6:6:32
@@ -8792,7 +8792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:32)
 
 
-**משנים**| א בשנים.
+**משנים** | א בשנים.
 
 
 ###### Variants on Ketubot 6:6:33
@@ -8800,7 +8800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:33)
 
 
-**עשת**| א ד עשתה.
+**עשת** | א ד עשתה.
 
 
 ###### Variants on Ketubot 6:6:34
@@ -8808,7 +8808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:34)
 
 
-**שכתב**| ד שכתוב.
+**שכתב** | ד שכתוב.
 
 
 ###### Variants on Ketubot 6:6:35
@@ -8816,7 +8816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:6:35)
 
 
-**לבתולה ממאתים**| א ממאתים לבתולה.
+**לבתולה ממאתים** | א ממאתים לבתולה.
 
 
 
@@ -8827,7 +8827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:1)
 
 
-**בתו**| כ"ה ד. א בתו [סתם] ב אשתו.
+**בתו** | כ"ה ד. א בתו [סתם] ב אשתו.
 
 
 ###### Variants on Ketubot 6:7:2
@@ -8835,7 +8835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:2)
 
 
-**שיעמוד**| א שיעמד.
+**שיעמוד** | א שיעמד.
 
 
 ###### Variants on Ketubot 6:7:3
@@ -8843,7 +8843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:3)
 
 
-**וילבישנה**| א וילבשנו.
+**וילבישנה** | א וילבשנו.
 
 
 ###### Variants on Ketubot 6:7:4
@@ -8851,7 +8851,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:4)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 6:7:5
@@ -8859,7 +8859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:5)
 
 
-**יעמוד**| א יעמד.
+**יעמוד** | א יעמד.
 
 
 ###### Variants on Ketubot 6:7:6
@@ -8867,7 +8867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:6)
 
 
-**וילבישנה**| א וילבישנו.
+**וילבישנה** | א וילבישנו.
 
 
 ###### Variants on Ketubot 6:7:7
@@ -8875,7 +8875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:7)
 
 
-**המשיאין**| א המשיא.
+**המשיאין** | א המשיא.
 
 
 ###### Variants on Ketubot 6:7:8
@@ -8883,7 +8883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:7:8)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 
@@ -8894,7 +8894,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:1)
 
 
-**שהשיאתה**| ד שהשיאת'.
+**שהשיאתה** | ד שהשיאת'.
 
 
 ###### Variants on Ketubot 6:8:2
@@ -8902,7 +8902,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:2)
 
 
-**מאה**| א במאה.
+**מאה** | א במאה.
 
 
 ###### Variants on Ketubot 6:8:3
@@ -8910,7 +8910,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:3)
 
 
-**חמשים**| ד חמשי' א בחמשים.
+**חמשים** | ד חמשי' א בחמשים.
 
 
 ###### Variants on Ketubot 6:8:4
@@ -8918,7 +8918,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:4)
 
 
-**אע"פ**| א ד אף על פי.
+**אע"פ** | א ד אף על פי.
 
 
 ###### Variants on Ketubot 6:8:5
@@ -8926,7 +8926,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:5)
 
 
-**אין**| ד אי'.
+**אין** | ד אי'.
 
 
 ###### Variants on Ketubot 6:8:6
@@ -8934,7 +8934,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:6)
 
 
-**עמה**| א עמכם.
+**עמה** | א עמכם.
 
 
 ###### Variants on Ketubot 6:8:7
@@ -8942,7 +8942,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:7)
 
 
-**כשתגדיל**| ד כשתגדי' א משתגדיל ג לכשתגדיל.
+**כשתגדיל** | ד כשתגדי' א משתגדיל ג לכשתגדיל.
 
 
 ###### Variants on Ketubot 6:8:8
@@ -8950,7 +8950,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:8)
 
 
-**מידן**| ד מיד'.
+**מידן** | ד מיד'.
 
 
 ###### Variants on Ketubot 6:8:9
@@ -8958,7 +8958,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:9)
 
 
-**להנתן**| א לינתן.
+**להנתן** | א לינתן.
 
 
 ###### Variants on Ketubot 6:8:10
@@ -8966,7 +8966,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:10)
 
 
-**שמבקשין להתפרנס**| א צריכין פרנסה.
+**שמבקשין להתפרנס** | א צריכין פרנסה.
 
 
 ###### Variants on Ketubot 6:8:11
@@ -8974,7 +8974,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:11)
 
 
-**תחלה**| א תחילה. ד ח'.
+**תחלה** | א תחילה. ד ח'.
 
 
 ###### Variants on Ketubot 6:8:12
@@ -8982,7 +8982,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:12)
 
 
-**ואחר כך**| א ואחרכך.
+**ואחר כך** | א ואחרכך.
 
 
 ###### Variants on Ketubot 6:8:13
@@ -8990,7 +8990,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:13)
 
 
-**לחזר**| ד לחזור (ב"פ).
+**לחזר** | ד לחזור (ב"פ).
 
 
 ###### Variants on Ketubot 6:8:14
@@ -8998,7 +8998,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:14)
 
 
-**מכל**| א ד בכל (ב"פ).
+**מכל** | א ד בכל (ב"פ).
 
 
 ###### Variants on Ketubot 6:8:15
@@ -9006,7 +9006,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:15)
 
 
-**ואין-מקום**| ג יתומה אין דרכה לחזר.
+**ואין-מקום** | ג יתומה אין דרכה לחזר.
 
 
 ###### Variants on Ketubot 6:8:16
@@ -9014,7 +9014,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:16)
 
 
-**היתומה**| א האשה ד יתומה.
+**היתומה** | א האשה ד יתומה.
 
 
 ###### Variants on Ketubot 6:8:17
@@ -9022,7 +9022,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:17)
 
 
-**שמבקשין**| א מבקשין.
+**שמבקשין** | א מבקשין.
 
 
 ###### Variants on Ketubot 6:8:18
@@ -9030,7 +9030,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:18)
 
 
-**תחלה**| ד תחילה. א ח'.
+**תחלה** | ד תחילה. א ח'.
 
 
 ###### Variants on Ketubot 6:8:19
@@ -9038,7 +9038,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:19)
 
 
-**היתום מפני**| ג היתומה שדרכה.
+**היתום מפני** | ג היתומה שדרכה.
 
 
 ###### Variants on Ketubot 6:8:20
@@ -9046,7 +9046,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:20)
 
 
-**יותר מן**| א [מרובה] יותר משל ד יתר [מבושתו] של.
+**יותר מן** | א [מרובה] יותר משל ד יתר [מבושתו] של.
 
 
 ###### Variants on Ketubot 6:8:21
@@ -9054,7 +9054,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:21)
 
 
-**האיש**| א איש ד האי.
+**האיש** | א איש ד האי.
 
 
 ###### Variants on Ketubot 6:8:22
@@ -9062,7 +9062,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:22)
 
 
-**שמבקש**| א מבקש.
+**שמבקש** | א מבקש.
 
 
 ###### Variants on Ketubot 6:8:23
@@ -9070,7 +9070,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:23)
 
 
-**לישא**| ג לימות.
+**לישא** | ג לימות.
 
 
 ###### Variants on Ketubot 6:8:24
@@ -9078,7 +9078,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:24)
 
 
-**מטה**| א ג מיטה.
+**מטה** | א ג מיטה.
 
 
 ###### Variants on Ketubot 6:8:25
@@ -9086,7 +9086,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:25)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Ketubot 6:8:26
@@ -9094,7 +9094,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:26)
 
 
-**אפי' עבד - אשה**| א ח'.
+**אפי' עבד - אשה** | א ח'.
 
 
 ###### Variants on Ketubot 6:8:27
@@ -9102,7 +9102,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:27)
 
 
-**אפי'1**| ד אפילו ג ואפילו.
+**אפי'1** | ד אפילו ג ואפילו.
 
 
 ###### Variants on Ketubot 6:8:28
@@ -9110,7 +9110,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:28)
 
 
-**אפי'2**| ד אפילו.
+**אפי'2** | ד אפילו.
 
 
 ###### Variants on Ketubot 6:8:29
@@ -9118,7 +9118,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:29)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Ketubot 6:8:30
@@ -9126,7 +9126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:30)
 
 
-**שנ' להלן**| א ולהלן הוא אומ'.
+**שנ' להלן** | א ולהלן הוא אומ'.
 
 
 ###### Variants on Ketubot 6:8:31
@@ -9134,7 +9134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:31)
 
 
-**אמור**| א ג האמור (ב"פ).
+**אמור** | א ג האמור (ב"פ).
 
 
 ###### Variants on Ketubot 6:8:32
@@ -9142,7 +9142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:32)
 
 
-**להלן**| ג כן.
+**להלן** | ג כן.
 
 
 ###### Variants on Ketubot 6:8:33
@@ -9150,7 +9150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:33)
 
 
-**זו**| א ג ד ח'.
+**זו** | א ג ד ח'.
 
 
 ###### Variants on Ketubot 6:8:34
@@ -9158,7 +9158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:8:34)
 
 
-**כן**| א ד כאן ג להלן.
+**כן** | א ד כאן ג להלן.
 
 
 
@@ -9169,7 +9169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:1)
 
 
-**מעות**| ג מעותיו.
+**מעות** | ג מעותיו.
 
 
 ###### Variants on Ketubot 6:9:2
@@ -9177,7 +9177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:2)
 
 
-**לחתנו**| א לחותנו.
+**לחתנו** | א לחותנו.
 
 
 ###### Variants on Ketubot 6:9:3
@@ -9185,7 +9185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:3)
 
 
-**ליקח**| ג לקח.
+**ליקח** | ג לקח.
 
 
 ###### Variants on Ketubot 6:9:4
@@ -9193,7 +9193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:4)
 
 
-**בהן**| א בהם.
+**בהן** | א בהם.
 
 
 ###### Variants on Ketubot 6:9:5
@@ -9201,7 +9201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:5)
 
 
-**והיא**| א היא.
+**והיא** | א היא.
 
 
 ###### Variants on Ketubot 6:9:6
@@ -9209,7 +9209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:6)
 
 
-**ינתנו**| ב ח' (והושלם עפ"י א ג ד).
+**ינתנו** | ב ח' (והושלם עפ"י א ג ד).
 
 
 ###### Variants on Ketubot 6:9:7
@@ -9217,7 +9217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:7)
 
 
-**האירוסין**| ד הארוסין.
+**האירוסין** | ד הארוסין.
 
 
 ###### Variants on Ketubot 6:9:8
@@ -9225,7 +9225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:8)
 
 
-**מה שהושלש בידו**| ג שלישותו.
+**מה שהושלש בידו** | ג שלישותו.
 
 
 ###### Variants on Ketubot 6:9:9
@@ -9233,7 +9233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:9)
 
 
-**הנשואין**| א ג ד הנישואין.
+**הנשואין** | א ג ד הנישואין.
 
 
 ###### Variants on Ketubot 6:9:10
@@ -9241,7 +9241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:10)
 
 
-**בידה**| ג ד בידו.
+**בידה** | ג ד בידו.
 
 
 ###### Variants on Ketubot 6:9:11
@@ -9249,7 +9249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:11)
 
 
-**ר'**| ד רבי (ב"פ).
+**ר'** | ד רבי (ב"פ).
 
 
 ###### Variants on Ketubot 6:9:12
@@ -9257,7 +9257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:12)
 
 
-**מאי'**| א ג ד מאיר.
+**מאי'** | א ג ד מאיר.
 
 
 ###### Variants on Ketubot 6:9:13
@@ -9265,7 +9265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:13)
 
 
-**יוסה**| א ג ד יוסי.
+**יוסה** | א ג ד יוסי.
 
 
 ###### Variants on Ketubot 6:9:14
@@ -9273,7 +9273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:14)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 6:9:15
@@ -9281,7 +9281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:15)
 
 
-**(מן-גדולה)**| א ג ד ח'.
+**(מן-גדולה)** | א ג ד ח'.
 
 
 ###### Variants on Ketubot 6:9:16
@@ -9289,7 +9289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:16)
 
 
-**בין1**| כ"ה א ד. ב ח' (והושלם בגליון).
+**בין1** | כ"ה א ד. ב ח' (והושלם בגליון).
 
 
 ###### Variants on Ketubot 6:9:17
@@ -9297,7 +9297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:17)
 
 
-**האירוסין**| ד הארוסי'.
+**האירוסין** | ד הארוסי'.
 
 
 ###### Variants on Ketubot 6:9:18
@@ -9305,7 +9305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:18)
 
 
-**בין2**| א ובין.
+**בין2** | א ובין.
 
 
 ###### Variants on Ketubot 6:9:19
@@ -9313,7 +9313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:19)
 
 
-**מן הנשואין**| א ג מן הגישואין ד הנישואי'.
+**מן הנשואין** | א ג מן הגישואין ד הנישואי'.
 
 
 ###### Variants on Ketubot 6:9:20
@@ -9321,7 +9321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:9:20)
 
 
-**מה שהושלש בידו**| א ג שלישותו ד שלישיתו א ד נ'. [אם היתה גדולה מן האירוסין (ד הארוסין) יעשה שליש שלישותו (ד שלישיתו) מן הנישואין (ד הנשואי') הרשות בידה].
+**מה שהושלש בידו** | א ג שלישותו ד שלישיתו א ד נ'. [אם היתה גדולה מן האירוסין (ד הארוסין) יעשה שליש שלישותו (ד שלישיתו) מן הנישואין (ד הנשואי') הרשות בידה].
 
 
 
@@ -9332,7 +9332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:1)
 
 
-**האומ'**| א ד האומר.
+**האומ'** | א ד האומר.
 
 
 ###### Variants on Ketubot 6:10:2
@@ -9340,7 +9340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:2)
 
 
-**מנכסי**| א מנכסיי. ג ח'.
+**מנכסי** | א מנכסיי. ג ח'.
 
 
 ###### Variants on Ketubot 6:10:3
@@ -9348,7 +9348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:3)
 
 
-**לבני**| א לבניי.
+**לבני** | א לבניי.
 
 
 ###### Variants on Ketubot 6:10:4
@@ -9356,7 +9356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:4)
 
 
-**והן**| א והם.
+**והן** | א והם.
 
 
 ###### Variants on Ketubot 6:10:5
@@ -9364,7 +9364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:5)
 
 
-**ליטול**| ג ליתן [להן].
+**ליטול** | ג ליתן [להן].
 
 
 ###### Variants on Ketubot 6:10:6
@@ -9372,7 +9372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:6)
 
 
-**נותנין להם סלע**| ג ח'.
+**נותנין להם סלע** | ג ח'.
 
 
 ###### Variants on Ketubot 6:10:7
@@ -9380,7 +9380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:7)
 
 
-**ואם אמ'**| א ג ד ח'.
+**ואם אמ'** | א ג ד ח'.
 
 
 ###### Variants on Ketubot 6:10:8
@@ -9388,7 +9388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:8)
 
 
-**להם2**| ג להן.
+**להם2** | ג להן.
 
 
 ###### Variants on Ketubot 6:10:9
@@ -9396,7 +9396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:9)
 
 
-**שקל**| ד שק'.
+**שקל** | ד שק'.
 
 
 ###### Variants on Ketubot 6:10:10
@@ -9404,7 +9404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:10)
 
 
-**נותנין**| ד נותני'.
+**נותנין** | ד נותני'.
 
 
 ###### Variants on Ketubot 6:10:11
@@ -9412,7 +9412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:11)
 
 
-**להם**| ד ח'.
+**להם** | ד ח'.
 
 
 ###### Variants on Ketubot 6:10:12
@@ -9420,7 +9420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:12)
 
 
-**שקל**| ד שק'.
+**שקל** | ד שק'.
 
 
 ###### Variants on Ketubot 6:10:13
@@ -9428,7 +9428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:13)
 
 
-**אמ'**| א ג ד [אם] אמ'.
+**אמ'** | א ג ד [אם] אמ'.
 
 
 ###### Variants on Ketubot 6:10:14
@@ -9436,7 +9436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:14)
 
 
-**מתו**| ג ד מתי.
+**מתו** | ג ד מתי.
 
 
 ###### Variants on Ketubot 6:10:15
@@ -9444,7 +9444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:15)
 
 
-**יירשוני**| א ד ירשוני.
+**יירשוני** | א ד ירשוני.
 
 
 ###### Variants on Ketubot 6:10:16
@@ -9452,7 +9452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:16)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Ketubot 6:10:17
@@ -9460,7 +9460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:17)
 
 
-**בין1 - והבנות**| ג ח'.
+**בין1 - והבנות** | ג ח'.
 
 
 ###### Variants on Ketubot 6:10:18
@@ -9468,7 +9468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:18)
 
 
-**שאמ'2**| ד שאמר.
+**שאמ'2** | ד שאמר.
 
 
 ###### Variants on Ketubot 6:10:19
@@ -9476,7 +9476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:19)
 
 
-**נותנין**| ד נותני'.
+**נותנין** | ד נותני'.
 
 
 ###### Variants on Ketubot 6:10:20
@@ -9484,7 +9484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:20)
 
 
-**האשה**| א ד אשה.
+**האשה** | א ד אשה.
 
 
 ###### Variants on Ketubot 6:10:21
@@ -9492,7 +9492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:21)
 
 
-**והבנות**| ד ובנות.
+**והבנות** | ד ובנות.
 
 
 ###### Variants on Ketubot 6:10:22
@@ -9500,7 +9500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:22)
 
 
-**שאמ'**| ד שאמר ג אמ'.
+**שאמ'** | ד שאמר ג אמ'.
 
 
 ###### Variants on Ketubot 6:10:23
@@ -9508,7 +9508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:23)
 
 
-**תנו**| א תינו.
+**תנו** | א תינו.
 
 
 ###### Variants on Ketubot 6:10:24
@@ -9516,7 +9516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:24)
 
 
-**בין**| א ד ובין.
+**בין** | א ד ובין.
 
 
 ###### Variants on Ketubot 6:10:25
@@ -9524,7 +9524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:25)
 
 
-**שאמ'**| א ד שאמר.
+**שאמ'** | א ד שאמר.
 
 
 ###### Variants on Ketubot 6:10:26
@@ -9532,7 +9532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:26)
 
 
-**שאמ' אל תתנו**| ג שלא אמ' תנו.
+**שאמ' אל תתנו** | ג שלא אמ' תנו.
 
 
 ###### Variants on Ketubot 6:10:27
@@ -9540,7 +9540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:27)
 
 
-**להן**| א ד להם.
+**להן** | א ד להם.
 
 
 ###### Variants on Ketubot 6:10:28
@@ -9548,7 +9548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:28)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Ketubot 6:10:29
@@ -9556,7 +9556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:29)
 
 
-**מאיר**| ד [ר'] מאיר.
+**מאיר** | ד [ר'] מאיר.
 
 
 ###### Variants on Ketubot 6:10:30
@@ -9564,7 +9564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:30)
 
 
-**אומ'2**| ד אומר ג מאיר.
+**אומ'2** | ד אומר ג מאיר.
 
 
 ###### Variants on Ketubot 6:10:31
@@ -9572,7 +9572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:31)
 
 
-**האומ'**| א ד האומר ג אמ'.
+**האומ'** | א ד האומר ג אמ'.
 
 
 ###### Variants on Ketubot 6:10:32
@@ -9580,7 +9580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:32)
 
 
-**מנכסי**| א מנכסיי. ג ח'.
+**מנכסי** | א מנכסיי. ג ח'.
 
 
 ###### Variants on Ketubot 6:10:33
@@ -9588,7 +9588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:33)
 
 
-**לבני**| א לבניי.
+**לבני** | א לבניי.
 
 
 ###### Variants on Ketubot 6:10:34
@@ -9596,7 +9596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:34)
 
 
-**ליטול**| ג ליתן [להן].
+**ליטול** | ג ליתן [להן].
 
 
 ###### Variants on Ketubot 6:10:35
@@ -9604,7 +9604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:35)
 
 
-**להן**| א ד להם.
+**להן** | א ד להם.
 
 
 ###### Variants on Ketubot 6:10:36
@@ -9612,7 +9612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:36)
 
 
-**מתפרנסין**| ד מתפנסין.
+**מתפרנסין** | ד מתפנסין.
 
 
 ###### Variants on Ketubot 6:10:37
@@ -9620,7 +9620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:37)
 
 
-**וחכמים**| א ג וחכמ'.
+**וחכמים** | א ג וחכמ'.
 
 
 ###### Variants on Ketubot 6:10:38
@@ -9628,7 +9628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:38)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 6:10:39
@@ -9636,7 +9636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:39)
 
 
-**ניזונין**| א ניזונים.
+**ניזונין** | א ניזונים.
 
 
 ###### Variants on Ketubot 6:10:40
@@ -9644,7 +9644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:40)
 
 
-**נכסים**| א הנכסים ד נכסיו.
+**נכסים** | א הנכסים ד נכסיו.
 
 
 ###### Variants on Ketubot 6:10:41
@@ -9652,7 +9652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/6:10:41)
 
 
-**ואחר כך**| ד והשאר.
+**ואחר כך** | ד והשאר.
 
 
 
@@ -9666,7 +9666,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:1)
 
 
-**יעמד**| א יעמיד ד יעמוד.
+**יעמד** | א יעמיד ד יעמוד.
 
 
 ###### Variants on Ketubot 7:1:2
@@ -9674,7 +9674,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:2)
 
 
-**פרנס**| ד פרנ'.
+**פרנס** | ד פרנ'.
 
 
 ###### Variants on Ketubot 7:1:3
@@ -9682,7 +9682,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:3)
 
 
-**ובכהנת**| א בכהנת ב ובכהנת [שלשים יום יעמד פרנס ובכהנת].
+**ובכהנת** | א בכהנת ב ובכהנת [שלשים יום יעמד פרנס ובכהנת].
 
 
 ###### Variants on Ketubot 7:1:4
@@ -9690,7 +9690,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:4)
 
 
-**ר'**| ד רבי (ב"פ).
+**ר'** | ד רבי (ב"פ).
 
 
 ###### Variants on Ketubot 7:1:5
@@ -9698,7 +9698,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:5)
 
 
-**יהודה אומ'**| ד יהושע אומר.
+**יהודה אומ'** | ד יהושע אומר.
 
 
 ###### Variants on Ketubot 7:1:6
@@ -9706,7 +9706,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:6)
 
 
-**בישראל חדש**| א בישראלית חודש.
+**בישראל חדש** | א בישראלית חודש.
 
 
 ###### Variants on Ketubot 7:1:7
@@ -9714,7 +9714,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:7)
 
 
-**ובכהנת - כתובה**| ד ח'.
+**ובכהנת - כתובה** | ד ח'.
 
 
 ###### Variants on Ketubot 7:1:8
@@ -9722,7 +9722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:1:8)
 
 
-**שלשה**| א ושלשה.
+**שלשה** | א ושלשה.
 
 
 
@@ -9733,7 +9733,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:1)
 
 
-**הדירה**| א הידירה (וכן להלן כ"פ).
+**הדירה** | א הידירה (וכן להלן כ"פ).
 
 
 ###### Variants on Ketubot 7:2:2
@@ -9741,7 +9741,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:2)
 
 
-**תטעום**| ג תטעם.
+**תטעום** | ג תטעם.
 
 
 ###### Variants on Ketubot 7:2:3
@@ -9749,7 +9749,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:3)
 
 
-**אחד**| א באחד. ג ח'.
+**אחד** | א באחד. ג ח'.
 
 
 ###### Variants on Ketubot 7:2:4
@@ -9757,7 +9757,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:4)
 
 
-**המינין**| א הפירות.
+**המינין** | א הפירות.
 
 
 ###### Variants on Ketubot 7:2:5
@@ -9765,7 +9765,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:5)
 
 
-**רע ובין**| כ"ה א. ד רע בין ב רעיבין.
+**רע ובין** | כ"ה א. ד רע בין ב רעיבין.
 
 
 ###### Variants on Ketubot 7:2:6
@@ -9773,7 +9773,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:6)
 
 
-**אפי'**| א אפילו ד אפילי.
+**אפי'** | א אפילו ד אפילי.
 
 
 ###### Variants on Ketubot 7:2:7
@@ -9781,7 +9781,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:7)
 
 
-**כל ימיה**| א ג מימיה.
+**כל ימיה** | א ג מימיה.
 
 
 ###### Variants on Ketubot 7:2:8
@@ -9789,7 +9789,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:8)
 
 
-**אמ' ר' יהודה**| ד אמר רבי יהודה א ר' יהודה אומ'.
+**אמ' ר' יהודה** | ד אמר רבי יהודה א ר' יהודה אומ'.
 
 
 ###### Variants on Ketubot 7:2:9
@@ -9797,7 +9797,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:9)
 
 
-**רוצות**| א רצו.
+**רוצות** | א רצו.
 
 
 ###### Variants on Ketubot 7:2:10
@@ -9805,7 +9805,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:10)
 
 
-**לטעום**| א תטעום [טעם].
+**לטעום** | א תטעום [טעם].
 
 
 ###### Variants on Ketubot 7:2:11
@@ -9813,7 +9813,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:11)
 
 
-**ופירות**| ג... הפירות.
+**ופירות** | ג... הפירות.
 
 
 ###### Variants on Ketubot 7:2:12
@@ -9821,7 +9821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:12)
 
 
-**יום-בעליהן**| א מתחת בעליהן יום אחד.
+**יום-בעליהן** | א מתחת בעליהן יום אחד.
 
 
 ###### Variants on Ketubot 7:2:13
@@ -9829,7 +9829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:2:13)
 
 
-**מתחת**| ד מתח'.
+**מתחת** | ד מתח'.
 
 
 
@@ -9840,7 +9840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:1)
 
 
-**הדירה**| א הידירה.
+**הדירה** | א הידירה.
 
 
 ###### Variants on Ketubot 7:3:2
@@ -9848,7 +9848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:2)
 
 
-**מכל**| א מן.
+**מכל** | א מן.
 
 
 ###### Variants on Ketubot 7:3:3
@@ -9856,7 +9856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:3)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 7:3:4
@@ -9864,7 +9864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:4)
 
 
-**זקנה**| א זקינה (ב"פ).
+**זקנה** | א זקינה (ב"פ).
 
 
 ###### Variants on Ketubot 7:3:5
@@ -9872,7 +9872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:5)
 
 
-**אפי'2**| א אפילו.
+**אפי'2** | א אפילו.
 
 
 ###### Variants on Ketubot 7:3:6
@@ -9880,7 +9880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:6)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 7:3:7
@@ -9888,7 +9888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:7)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 7:3:8
@@ -9896,7 +9896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:8)
 
 
-**אומ'**| ד אומר ב אומ' [או'].
+**אומ'** | ד אומר ב אומ' [או'].
 
 
 ###### Variants on Ketubot 7:3:9
@@ -9904,7 +9904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:9)
 
 
-**קצבה**| א קיצבה.
+**קצבה** | א קיצבה.
 
 
 ###### Variants on Ketubot 7:3:10
@@ -9912,7 +9912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:10)
 
 
-**שלשים**| ד שלושים.
+**שלשים** | ד שלושים.
 
 
 ###### Variants on Ketubot 7:3:11
@@ -9920,7 +9920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:3:11)
 
 
-**יום**| א ח'.
+**יום** | א ח'.
 
 
 
@@ -9931,7 +9931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:1)
 
 
-**הדירה**| א הידירה.
+**הדירה** | א הידירה.
 
 
 ###### Variants on Ketubot 7:4:2
@@ -9939,7 +9939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:2)
 
 
-**להשאיל**| א תשאיל.
+**להשאיל** | א תשאיל.
 
 
 ###### Variants on Ketubot 7:4:3
@@ -9947,7 +9947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:3)
 
 
-**רחים**| א ריחים ד ריחיים.
+**רחים** | א ריחים ד ריחיים.
 
 
 ###### Variants on Ketubot 7:4:4
@@ -9955,7 +9955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:4)
 
 
-**יוציא-ותנור**| ב ח' (והושלם עפ"י ד).
+**יוציא-ותנור** | ב ח' (והושלם עפ"י ד).
 
 
 ###### Variants on Ketubot 7:4:5
@@ -9963,7 +9963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:5)
 
 
-**בשכינותיה**| א בפני שכנותיה.
+**בשכינותיה** | א בפני שכנותיה.
 
 
 ###### Variants on Ketubot 7:4:6
@@ -9971,7 +9971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:6)
 
 
-**וכן היא שנדרה**| א היא נדרה.
+**וכן היא שנדרה** | א היא נדרה.
 
 
 ###### Variants on Ketubot 7:4:7
@@ -9979,7 +9979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:7)
 
 
-**להשאיל**| א תשאיל.
+**להשאיל** | א תשאיל.
 
 
 ###### Variants on Ketubot 7:4:8
@@ -9987,7 +9987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:8)
 
 
-**וכבר' רחיים**| א וכברה ריחים.
+**וכבר' רחיים** | א וכברה ריחים.
 
 
 ###### Variants on Ketubot 7:4:9
@@ -9995,7 +9995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:9)
 
 
-**תצא שלא בכתובה**| א יוציא ויתן כתובה.
+**תצא שלא בכתובה** | א יוציא ויתן כתובה.
 
 
 ###### Variants on Ketubot 7:4:10
@@ -10003,7 +10003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:4:10)
 
 
-**בשכונתו**| א בפני שכיניו.
+**בשכונתו** | א בפני שכיניו.
 
 
 
@@ -10014,7 +10014,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:5:1)
 
 
-**הדירה**| א הידירה.
+**הדירה** | א הידירה.
 
 
 ###### Variants on Ketubot 7:5:2
@@ -10022,7 +10022,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:5:2)
 
 
-**בריא**| א ביריא ד בריה ג ברייה.
+**בריא** | א ביריא ד בריה ג ברייה.
 
 
 
@@ -10033,7 +10033,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:1)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 7:6:2
@@ -10041,7 +10041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:2)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 7:6:3
@@ -10049,7 +10049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:3)
 
 
-**מה - לבו**| א ח'.
+**מה - לבו** | א ח'.
 
 
 ###### Variants on Ketubot 7:6:4
@@ -10057,7 +10057,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:4)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Ketubot 7:6:5
@@ -10065,7 +10065,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:5)
 
 
-**עביד**| א עיביד ד עבד.
+**עביד** | א עיביד ד עבד.
 
 
 ###### Variants on Ketubot 7:6:6
@@ -10073,7 +10073,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:6)
 
 
-**לוי**| א ולוי.
+**לוי** | א ולוי.
 
 
 ###### Variants on Ketubot 7:6:7
@@ -10081,7 +10081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:7)
 
 
-**דילוון לך**| א דילוונך.
+**דילוון לך** | א דילוונך.
 
 
 ###### Variants on Ketubot 7:6:8
@@ -10089,7 +10089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:8)
 
 
-**דיקברונך שנ'**| ג דקברינך שנא'.
+**דיקברונך שנ'** | ג דקברינך שנא'.
 
 
 ###### Variants on Ketubot 7:6:9
@@ -10097,7 +10097,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:9)
 
 
-**שנ'-וגו'**| א ח'.
+**שנ'-וגו'** | א ח'.
 
 
 ###### Variants on Ketubot 7:6:10
@@ -10105,7 +10105,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:10)
 
 
-**ללכת**| ג ד [טוב] ללכת.
+**ללכת** | ג ד [טוב] ללכת.
 
 
 ###### Variants on Ketubot 7:6:11
@@ -10113,7 +10113,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:11)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Ketubot 7:6:12
@@ -10121,7 +10121,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:12)
 
 
-**הדירה**| א הידירה.
+**הדירה** | א הידירה.
 
 
 ###### Variants on Ketubot 7:6:13
@@ -10129,7 +10129,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:13)
 
 
-**תבשילה**| ג אכילה.
+**תבשילה** | ג אכילה.
 
 
 ###### Variants on Ketubot 7:6:14
@@ -10137,7 +10137,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:14)
 
 
-**ומערה**| א או מערה.
+**ומערה** | א או מערה.
 
 
 ###### Variants on Ketubot 7:6:15
@@ -10145,7 +10145,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:15)
 
 
-**לאשפות**| ד לאשפו' א לאישפה.
+**לאשפות** | ד לאשפו' א לאישפה.
 
 
 ###### Variants on Ketubot 7:6:16
@@ -10153,7 +10153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:16)
 
 
-**ושתאמר**| א או שתאמר.
+**ושתאמר** | א או שתאמר.
 
 
 ###### Variants on Ketubot 7:6:17
@@ -10161,7 +10161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:17)
 
 
-**נהג**| א ניהג.
+**נהג** | א ניהג.
 
 
 ###### Variants on Ketubot 7:6:18
@@ -10169,7 +10169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:18)
 
 
-**עמה**| ג בה.
+**עמה** | ג בה.
 
 
 ###### Variants on Ketubot 7:6:19
@@ -10177,7 +10177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:19)
 
 
-**שיוצא'**| א שיוצאה ד יוצאה.
+**שיוצא'** | א שיוצאה ד יוצאה.
 
 
 ###### Variants on Ketubot 7:6:20
@@ -10185,7 +10185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:20)
 
 
-**וראשה**| א ראשה.
+**וראשה** | א ראשה.
 
 
 ###### Variants on Ketubot 7:6:21
@@ -10193,7 +10193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:21)
 
 
-**יוצא**| ד יוצאה א ויצאו.
+**יוצא** | ד יוצאה א ויצאו.
 
 
 ###### Variants on Ketubot 7:6:22
@@ -10201,7 +10201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:22)
 
 
-**ובגדיה**| א צדדיה.
+**ובגדיה** | א צדדיה.
 
 
 ###### Variants on Ketubot 7:6:23
@@ -10209,7 +10209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:23)
 
 
-**פרומים**| ג פרועים.
+**פרומים** | ג פרועים.
 
 
 ###### Variants on Ketubot 7:6:24
@@ -10217,7 +10217,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:24)
 
 
-**ולבה**| א ליבה ג לבה.
+**ולבה** | א ליבה ג לבה.
 
 
 ###### Variants on Ketubot 7:6:25
@@ -10225,7 +10225,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:25)
 
 
-**ובשפחותיה**| א ג ח'.
+**ובשפחותיה** | א ג ח'.
 
 
 ###### Variants on Ketubot 7:6:26
@@ -10233,7 +10233,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:26)
 
 
-**בשכנותיה**| ד ובשכינותיה א [וליבה גס] בשכיניה ג גס...
+**בשכנותיה** | ד ובשכינותיה א [וליבה גס] בשכיניה ג גס...
 
 
 ###### Variants on Ketubot 7:6:27
@@ -10241,7 +10241,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:27)
 
 
-**יוצא**| ד יוצאה. א ח'.
+**יוצא** | ד יוצאה. א ח'.
 
 
 ###### Variants on Ketubot 7:6:28
@@ -10249,7 +10249,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:28)
 
 
-**רוחצת**| א ורוחצת.
+**רוחצת** | א ורוחצת.
 
 
 ###### Variants on Ketubot 7:6:29
@@ -10257,7 +10257,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:29)
 
 
-**ומרחצת**| ד ומרחצ'. א ח'.
+**ומרחצת** | ד ומרחצ'. א ח'.
 
 
 ###### Variants on Ketubot 7:6:30
@@ -10265,7 +10265,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:30)
 
 
-**במרחץ**| ד במרח'.
+**במרחץ** | ד במרח'.
 
 
 ###### Variants on Ketubot 7:6:31
@@ -10273,7 +10273,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:31)
 
 
-**כל**| ג בני.
+**כל** | ג בני.
 
 
 ###### Variants on Ketubot 7:6:32
@@ -10281,7 +10281,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:32)
 
 
-**שלא בכתובה**| א בלא כתובה.
+**שלא בכתובה** | א בלא כתובה.
 
 
 ###### Variants on Ketubot 7:6:33
@@ -10289,7 +10289,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:33)
 
 
-**ר' - להדירה**| ב ח' (והושלם עפ"י א ג).
+**ר' - להדירה** | ב ח' (והושלם עפ"י א ג).
 
 
 ###### Variants on Ketubot 7:6:34
@@ -10297,7 +10297,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:34)
 
 
-**ר' מאיר אומ'**| ד רבי יהודה אומר.
+**ר' מאיר אומ'** | ד רבי יהודה אומר.
 
 
 ###### Variants on Ketubot 7:6:35
@@ -10305,7 +10305,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:35)
 
 
-**אם**| ד אם [היה].
+**אם** | ד אם [היה].
 
 
 ###### Variants on Ketubot 7:6:36
@@ -10313,7 +10313,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:36)
 
 
-**להדירה**| ד וידירה.
+**להדירה** | ד וידירה.
 
 
 ###### Variants on Ketubot 7:6:37
@@ -10321,7 +10321,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:37)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 7:6:38
@@ -10329,7 +10329,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:38)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 7:6:39
@@ -10337,7 +10337,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:39)
 
 
-**היה**| א ג ח'.
+**היה** | א ג ח'.
 
 
 ###### Variants on Ketubot 7:6:40
@@ -10345,7 +10345,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:40)
 
 
-**שאינה**| ג שאין.
+**שאינה** | ג שאין.
 
 
 ###### Variants on Ketubot 7:6:41
@@ -10353,7 +10353,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:41)
 
 
-**קוצה**| ג קצה.
+**קוצה** | ג קצה.
 
 
 ###### Variants on Ketubot 7:6:42
@@ -10361,7 +10361,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:42)
 
 
-**לה**| ג ח'.
+**לה** | ג ח'.
 
 
 ###### Variants on Ketubot 7:6:43
@@ -10369,7 +10369,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:6:43)
 
 
-**יוציא ויתקן אחריה**| א יתקן אחריה. ג ח'.
+**יוציא ויתקן אחריה** | א יתקן אחריה. ג ח'.
 
 
 
@@ -10380,7 +10380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:1)
 
 
-**אי זו**| א ד איזו.
+**אי זו** | א ד איזו.
 
 
 ###### Variants on Ketubot 7:7:2
@@ -10388,7 +10388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:2)
 
 
-**כל שמדברת בביתה**| א ג המדברת בתוך ביתה.
+**כל שמדברת בביתה** | א ג המדברת בתוך ביתה.
 
 
 ###### Variants on Ketubot 7:7:3
@@ -10396,7 +10396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:3)
 
 
-**את**| א ג ח'.
+**את** | א ג ח'.
 
 
 ###### Variants on Ketubot 7:7:4
@@ -10404,7 +10404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:4)
 
 
-**כל אילו**| ג ד כל אלו. א ח'.
+**כל אילו** | ג ד כל אלו. א ח'.
 
 
 ###### Variants on Ketubot 7:7:5
@@ -10412,7 +10412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:5)
 
 
-**נשים שעברו על**| ג שעוברות.
+**נשים שעברו על** | ג שעוברות.
 
 
 ###### Variants on Ketubot 7:7:6
@@ -10420,7 +10420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:6)
 
 
-**צריכות**| א [כל אילו שאמרו] צריכות.
+**צריכות** | א [כל אילו שאמרו] צריכות.
 
 
 ###### Variants on Ketubot 7:7:7
@@ -10428,7 +10428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:7)
 
 
-**שלא - ויתן**| ג בלא כתובה ואם היתרו בהן יוצאות בלא.
+**שלא - ויתן** | ג בלא כתובה ואם היתרו בהן יוצאות בלא.
 
 
 ###### Variants on Ketubot 7:7:8
@@ -10436,7 +10436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:8)
 
 
-**בכתובה**| ד בכתוב'.
+**בכתובה** | ד בכתוב'.
 
 
 ###### Variants on Ketubot 7:7:9
@@ -10444,7 +10444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:9)
 
 
-**התרה**| א ד היתרה.
+**התרה** | א ד היתרה.
 
 
 ###### Variants on Ketubot 7:7:10
@@ -10452,7 +10452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:10)
 
 
-**(כל- כתובה)**| א ג ח'.
+**(כל- כתובה)** | א ג ח'.
 
 
 ###### Variants on Ketubot 7:7:11
@@ -10460,7 +10460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:11)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 7:7:12
@@ -10468,7 +10468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:12)
 
 
-**אין**| א ג ואין.
+**אין** | א ג ואין.
 
 
 ###### Variants on Ketubot 7:7:13
@@ -10476,7 +10476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:13)
 
 
-**לומ'**| א לומר.
+**לומ'** | א לומר.
 
 
 ###### Variants on Ketubot 7:7:14
@@ -10484,7 +10484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:14)
 
 
-**מאתים**| ד מאתי'.
+**מאתים** | ד מאתי'.
 
 
 ###### Variants on Ketubot 7:7:15
@@ -10492,7 +10492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:15)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 7:7:16
@@ -10500,7 +10500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:16)
 
 
-**אפי'**| א ד אפילו ג אפי' [היתה].
+**אפי'** | א ד אפילו ג אפי' [היתה].
 
 
 ###### Variants on Ketubot 7:7:17
@@ -10508,7 +10508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:17)
 
 
-**את**| ג ח'.
+**את** | ג ח'.
 
 
 ###### Variants on Ketubot 7:7:18
@@ -10516,7 +10516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:18)
 
 
-**בלאיות**| א ג בלאות.
+**בלאיות** | א ג בלאות.
 
 
 ###### Variants on Ketubot 7:7:19
@@ -10524,7 +10524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:7:19)
 
 
-**שמוצא**| א ד שמוצאה ג שמוציא.
+**שמוצא** | א ד שמוצאה ג שמוציא.
 
 
 
@@ -10535,7 +10535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:1)
 
 
-**לה**| א ג עליה.
+**לה** | א ג עליה.
 
 
 ###### Variants on Ketubot 7:8:2
@@ -10543,7 +10543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:2)
 
 
-**ונמצאו**| ג ונמצאת.
+**ונמצאו** | ג ונמצאת.
 
 
 ###### Variants on Ketubot 7:8:3
@@ -10551,7 +10551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:3)
 
 
-**מקודשת**| ד מקוד'.
+**מקודשת** | ד מקוד'.
 
 
 ###### Variants on Ketubot 7:8:4
@@ -10559,7 +10559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:4)
 
 
-**חכם**| ג בעלה.
+**חכם** | ג בעלה.
 
 
 ###### Variants on Ketubot 7:8:5
@@ -10567,7 +10567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:5)
 
 
-**והתיר**| א והיתיר.
+**והתיר** | א והיתיר.
 
 
 ###### Variants on Ketubot 7:8:6
@@ -10575,7 +10575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:6)
 
 
-**את נדרה**| א ג ח'.
+**את נדרה** | א ג ח'.
 
 
 ###### Variants on Ketubot 7:8:7
@@ -10583,7 +10583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:7)
 
 
-**הרי זו**| ג ח'.
+**הרי זו** | ג ח'.
 
 
 ###### Variants on Ketubot 7:8:8
@@ -10591,7 +10591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:8)
 
 
-**מקודשת**| ד מקודש'.
+**מקודשת** | ד מקודש'.
 
 
 ###### Variants on Ketubot 7:8:9
@@ -10599,7 +10599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:9)
 
 
-**שלא**| ג בלא.
+**שלא** | ג בלא.
 
 
 ###### Variants on Ketubot 7:8:10
@@ -10607,7 +10607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:10)
 
 
-**בכתובה**| א בכתובתה.
+**בכתובה** | א בכתובתה.
 
 
 ###### Variants on Ketubot 7:8:11
@@ -10615,7 +10615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:11)
 
 
-**והתיר**| ד והתיר [לה] א והיתיר [לה].
+**והתיר** | ד והתיר [לה] א והיתיר [לה].
 
 
 ###### Variants on Ketubot 7:8:12
@@ -10623,7 +10623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:12)
 
 
-**שאין**| ד שאי'.
+**שאין** | ד שאי'.
 
 
 ###### Variants on Ketubot 7:8:13
@@ -10631,7 +10631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:13)
 
 
-**ונמצאו בה מומין**| א ד ח'.
+**ונמצאו בה מומין** | א ד ח'.
 
 
 ###### Variants on Ketubot 7:8:14
@@ -10639,7 +10639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:14)
 
 
-**אינה מקודשת**| כ"ה א ד (ד מקוד'). ב תצא שלא בכתובה.
+**אינה מקודשת** | כ"ה א ד (ד מקוד'). ב תצא שלא בכתובה.
 
 
 ###### Variants on Ketubot 7:8:15
@@ -10647,7 +10647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:15)
 
 
-**(אע"פ ש)הלכה**| א ד הלכה.
+**(אע"פ ש)הלכה** | א ד הלכה.
 
 
 ###### Variants on Ketubot 7:8:16
@@ -10655,7 +10655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:16)
 
 
-**רופא-זו**| א הרופא וריפא אותה אינה.
+**רופא-זו** | א הרופא וריפא אותה אינה.
 
 
 ###### Variants on Ketubot 7:8:17
@@ -10663,7 +10663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:17)
 
 
-**תצא שלא בכתובה**| א אינה מקודשת.
+**תצא שלא בכתובה** | א אינה מקודשת.
 
 
 ###### Variants on Ketubot 7:8:18
@@ -10671,7 +10671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:18)
 
 
-**אע"פ - בכתובה**| ד ח'.
+**אע"פ - בכתובה** | ד ח'.
 
 
 ###### Variants on Ketubot 7:8:19
@@ -10679,7 +10679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:19)
 
 
-**אע"פ**| א אף על פי.
+**אע"פ** | א אף על פי.
 
 
 ###### Variants on Ketubot 7:8:20
@@ -10687,7 +10687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:20)
 
 
-**וריפאה**| א וריפא אותה.
+**וריפאה** | א וריפא אותה.
 
 
 ###### Variants on Ketubot 7:8:21
@@ -10695,7 +10695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:21)
 
 
-**שלא בכתובה**| א בלא כתובה.
+**שלא בכתובה** | א בלא כתובה.
 
 
 ###### Variants on Ketubot 7:8:22
@@ -10703,7 +10703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:22)
 
 
-**באילו - נדרה**| ד באלו נדרי' אמ' כגון שנדרה.
+**באילו - נדרה** | ד באלו נדרי' אמ' כגון שנדרה.
 
 
 ###### Variants on Ketubot 7:8:23
@@ -10711,7 +10711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:23)
 
 
-**כגון**| א ח'.
+**כגון** | א ח'.
 
 
 ###### Variants on Ketubot 7:8:24
@@ -10719,7 +10719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:24)
 
 
-**לוכל**| א ד לאכול.
+**לוכל** | א ד לאכול.
 
 
 ###### Variants on Ketubot 7:8:25
@@ -10727,7 +10727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:25)
 
 
-**לשתות**| ד לשתו'.
+**לשתות** | ד לשתו'.
 
 
 ###### Variants on Ketubot 7:8:26
@@ -10735,7 +10735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:8:26)
 
 
-**ללבוש**| א תלבש.
+**ללבוש** | א תלבש.
 
 
 
@@ -10746,7 +10746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:1)
 
 
-**המומין הפוסלין**| א מומין שפסלו.
+**המומין הפוסלין** | א מומין שפסלו.
 
 
 ###### Variants on Ketubot 7:9:2
@@ -10754,7 +10754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:2)
 
 
-**פוסלין**| ד פוסלי'.
+**פוסלין** | ד פוסלי'.
 
 
 ###### Variants on Ketubot 7:9:3
@@ -10762,7 +10762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:3)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 7:9:4
@@ -10770,7 +10770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:4)
 
 
-**עליהן**| א עליהם ב [על כן] (ונוקד למחיקה) עליהן.
+**עליהן** | א עליהם ב [על כן] (ונוקד למחיקה) עליהן.
 
 
 ###### Variants on Ketubot 7:9:5
@@ -10778,7 +10778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:5)
 
 
-**הנשים**| א נשים.
+**הנשים** | א נשים.
 
 
 ###### Variants on Ketubot 7:9:6
@@ -10786,7 +10786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:6)
 
 
-**ושומה**| א ד ושומא.
+**ושומה** | א ד ושומא.
 
 
 ###### Variants on Ketubot 7:9:7
@@ -10794,7 +10794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:7)
 
 
-**שאין לה**| א שאין עליה ג... אף עלי'ה.
+**שאין לה** | א שאין עליה ג... אף עלי'ה.
 
 
 ###### Variants on Ketubot 7:9:8
@@ -10802,7 +10802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:9:8)
 
 
-**שער**| א שיער.
+**שער** | א שיער.
 
 
 
@@ -10813,7 +10813,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:1)
 
 
-**האומר לחבירו**| א אמ' לו.
+**האומר לחבירו** | א אמ' לו.
 
 
 ###### Variants on Ketubot 7:10:2
@@ -10821,7 +10821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:2)
 
 
-**מנת**| ד מנ'.
+**מנת** | ד מנ'.
 
 
 ###### Variants on Ketubot 7:10:3
@@ -10829,7 +10829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:3)
 
 
-**בתי זאת**| ד בתי זו. א ח'.
+**בתי זאת** | ד בתי זו. א ח'.
 
 
 ###### Variants on Ketubot 7:10:4
@@ -10837,7 +10837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:4)
 
 
-**חולה - משוממת היא**| א שוטה היא שעמומית היא חולה היא נכפית היא [אם א' לו אותו המום ומום אחר עמו אין זה מקח טעות].
+**חולה - משוממת היא** | א שוטה היא שעמומית היא חולה היא נכפית היא [אם א' לו אותו המום ומום אחר עמו אין זה מקח טעות].
 
 
 ###### Variants on Ketubot 7:10:5
@@ -10845,7 +10845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:5)
 
 
-**נכפית**| ג נכפת.
+**נכפית** | ג נכפת.
 
 
 ###### Variants on Ketubot 7:10:6
@@ -10853,7 +10853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:6)
 
 
-**אחר וסנפו**| ד אחד [מהן] וסנפה.
+**אחר וסנפו** | ד אחד [מהן] וסנפה.
 
 
 ###### Variants on Ketubot 7:10:7
@@ -10861,7 +10861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:7)
 
 
-**זו**| א ד זה.
+**זו** | א ד זה.
 
 
 ###### Variants on Ketubot 7:10:8
@@ -10869,7 +10869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:8)
 
 
-**המומין**| ד מומין.
+**המומין** | ד מומין.
 
 
 ###### Variants on Ketubot 7:10:9
@@ -10877,7 +10877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:9)
 
 
-**המומין - טעות**| א ח'.
+**המומין - טעות** | א ח'.
 
 
 ###### Variants on Ketubot 7:10:10
@@ -10885,7 +10885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:10)
 
 
-**מודי'**| ד מודים א ומודה.
+**מודי'** | ד מודים א ומודה.
 
 
 ###### Variants on Ketubot 7:10:11
@@ -10893,7 +10893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:11)
 
 
-**חכמים לר' מאיר**| א ר' מאיר.
+**חכמים לר' מאיר** | א ר' מאיר.
 
 
 ###### Variants on Ketubot 7:10:12
@@ -10901,7 +10901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:12)
 
 
-**לר'**| ד לרבי.
+**לר'** | ד לרבי.
 
 
 ###### Variants on Ketubot 7:10:13
@@ -10909,7 +10909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:13)
 
 
-**שדרכן**| א שדירכה.
+**שדרכן** | א שדירכה.
 
 
 ###### Variants on Ketubot 7:10:14
@@ -10917,7 +10917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:14)
 
 
-**לולד**| א ד ליולד.
+**לולד** | א ד ליולד.
 
 
 ###### Variants on Ketubot 7:10:15
@@ -10925,7 +10925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:15)
 
 
-**שאע"פ - אביה**| א שאפילו היא בבית בעלה שאביה.
+**שאע"פ - אביה** | א שאפילו היא בבית בעלה שאביה.
 
 
 ###### Variants on Ketubot 7:10:16
@@ -10933,7 +10933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:16)
 
 
-**בה**| א נמחק "בה" והוגה "בו".
+**בה** | א נמחק "בה" והוגה "בו".
 
 
 ###### Variants on Ketubot 7:10:17
@@ -10941,7 +10941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:17)
 
 
-**ונדרים**| א או נדרים.
+**ונדרים** | א או נדרים.
 
 
 ###### Variants on Ketubot 7:10:18
@@ -10949,7 +10949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:18)
 
 
-**רבן-אומ'**| ד רשב"ג אומר.
+**רבן-אומ'** | ד רשב"ג אומר.
 
 
 ###### Variants on Ketubot 7:10:19
@@ -10957,7 +10957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:19)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 7:10:20
@@ -10965,7 +10965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:20)
 
 
-**מאחת מרגליו**| ד באחת מרגליו א ברגלו אחת.
+**מאחת מרגליו** | ד באחת מרגליו א ברגלו אחת.
 
 
 ###### Variants on Ketubot 7:10:21
@@ -10973,7 +10973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:21)
 
 
-**וסומא**| ד או סומא א או [שהיה] סומא.
+**וסומא** | ד או סומא א או [שהיה] סומא.
 
 
 ###### Variants on Ketubot 7:10:22
@@ -10981,7 +10981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:22)
 
 
-**גדולים**| ד גדולין.
+**גדולים** | ד גדולין.
 
 
 ###### Variants on Ketubot 7:10:23
@@ -10989,7 +10989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:10:23)
 
 
-**ויוציא**| א ד יוציא.
+**ויוציא** | א ד יוציא.
 
 
 
@@ -11000,7 +11000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:1)
 
 
-**אי זהו**| ד איזהו א איזה הוא.
+**אי זהו** | ד איזהו א איזה הוא.
 
 
 ###### Variants on Ketubot 7:11:2
@@ -11008,7 +11008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:2)
 
 
-**מקמיץ**| ד מקמץ א המקמץ.
+**מקמיץ** | ד מקמץ א המקמץ.
 
 
 ###### Variants on Ketubot 7:11:3
@@ -11016,7 +11016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:3)
 
 
-**בורסי**| א הבורסי.
+**בורסי** | א הבורסי.
 
 
 ###### Variants on Ketubot 7:11:4
@@ -11024,7 +11024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:4)
 
 
-**או'**| א אומ' ד אומרי'.
+**או'** | א אומ' ד אומרי'.
 
 
 ###### Variants on Ketubot 7:11:5
@@ -11032,7 +11032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:5)
 
 
-**זה**| א ח'.
+**זה** | א ח'.
 
 
 ###### Variants on Ketubot 7:11:6
@@ -11040,7 +11040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:6)
 
 
-**צואה**| א [את] הצואה.
+**צואה** | א [את] הצואה.
 
 
 ###### Variants on Ketubot 7:11:7
@@ -11048,7 +11048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:7)
 
 
-**מצרף**| א צורף.
+**מצרף** | א צורף.
 
 
 ###### Variants on Ketubot 7:11:8
@@ -11056,7 +11056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:8)
 
 
-**המתיך**| ד המתיך [נחושת] א מתיך [נחשת].
+**המתיך** | ד המתיך [נחושת] א מתיך [נחשת].
 
 
 ###### Variants on Ketubot 7:11:9
@@ -11064,7 +11064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:9)
 
 
-**ר' יוסה- יהודה**| ד רבי יוסה בר' יהודה [אומר]. א ח'.
+**ר' יוסה- יהודה** | ד רבי יוסה בר' יהודה [אומר]. א ח'.
 
 
 ###### Variants on Ketubot 7:11:10
@@ -11072,7 +11072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:10)
 
 
-**פלפס**| ד פליפוס א פוליפוס.
+**פלפס** | ד פליפוס א פוליפוס.
 
 
 ###### Variants on Ketubot 7:11:11
@@ -11080,7 +11080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:11)
 
 
-**אימתי**| א [ר' יוסי בר' יהודה אומ' מקמץ וצורף נחשת ובורסי] אימתי.
+**אימתי** | א [ר' יוסי בר' יהודה אומ' מקמץ וצורף נחשת ובורסי] אימתי.
 
 
 ###### Variants on Ketubot 7:11:12
@@ -11088,7 +11088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:12)
 
 
-**שניהן**| א ד שניהם.
+**שניהן** | א ד שניהם.
 
 
 ###### Variants on Ketubot 7:11:13
@@ -11096,7 +11096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:13)
 
 
-**מוכי**| ד מוכה א ומוכה.
+**מוכי** | ד מוכה א ומוכה.
 
 
 ###### Variants on Ketubot 7:11:14
@@ -11104,7 +11104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:14)
 
 
-**אע"פ**| ד אף ע"פ א אף על פי.
+**אע"פ** | ד אף ע"פ א אף על פי.
 
 
 ###### Variants on Ketubot 7:11:15
@@ -11112,7 +11112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:15)
 
 
-**רוצין**| ד רוצים.
+**רוצין** | ד רוצים.
 
 
 ###### Variants on Ketubot 7:11:16
@@ -11120,7 +11120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:16)
 
 
-**אמ' - גמליאל**| ד אמ' רשב"ג.
+**אמ' - גמליאל** | ד אמ' רשב"ג.
 
 
 ###### Variants on Ketubot 7:11:17
@@ -11128,7 +11128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:17)
 
 
-**מצאנו**| ד מצאני. א מצאתי.
+**מצאנו** | ד מצאני. א מצאתי.
 
 
 ###### Variants on Ketubot 7:11:18
@@ -11136,7 +11136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:18)
 
 
-**סמוך לציפורי**| ד סמוך לצפורי א בציפורי.
+**סמוך לציפורי** | ד סמוך לצפורי א בציפורי.
 
 
 ###### Variants on Ketubot 7:11:19
@@ -11144,7 +11144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:19)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Ketubot 7:11:20
@@ -11152,7 +11152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:20)
 
 
-**עשרים וארבעה**| כ"ה א. ד כ"ד ב עשרים.
+**עשרים וארבעה** | כ"ה א. ד כ"ד ב עשרים.
 
 
 ###### Variants on Ketubot 7:11:21
@@ -11160,7 +11160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:21)
 
 
-**מוכי**| א מוכת. ד ח'.
+**מוכי** | א מוכת. ד ח'.
 
 
 ###### Variants on Ketubot 7:11:22
@@ -11168,7 +11168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:22)
 
 
-**ואין לך**| א ח'.
+**ואין לך** | א ח'.
 
 
 ###### Variants on Ketubot 7:11:23
@@ -11176,7 +11176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/7:11:23)
 
 
-**בעלי**| א לבעלי ג בעל.
+**בעלי** | א לבעלי ג בעל.
 
 
 
@@ -11190,7 +11190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:1)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 8:1:2
@@ -11198,7 +11198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:2)
 
 
-**אמרו**| ג אמ'.
+**אמרו** | ג אמ'.
 
 
 ###### Variants on Ketubot 8:1:3
@@ -11206,7 +11206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:3)
 
 
-**רבן גמליאל**| ד ר"ג.
+**רבן גמליאל** | ד ר"ג.
 
 
 ###### Variants on Ketubot 8:1:4
@@ -11214,7 +11214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:4)
 
 
-**הואיל**| ד הואי'.
+**הואיל** | ד הואי'.
 
 
 ###### Variants on Ketubot 8:1:5
@@ -11222,7 +11222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:5)
 
 
-**וארוסה**| א ארוסה.
+**וארוסה** | א ארוסה.
 
 
 ###### Variants on Ketubot 8:1:6
@@ -11230,7 +11230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:6)
 
 
-**מוכרה**| ד מיכרה א מכרה.
+**מוכרה** | ד מיכרה א מכרה.
 
 
 ###### Variants on Ketubot 8:1:7
@@ -11238,7 +11238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:7)
 
 
-**זו2**| ד זה.
+**זו2** | ד זה.
 
 
 ###### Variants on Ketubot 8:1:8
@@ -11246,7 +11246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:8)
 
 
-**מוכרה**| ד מיכרה. א ח'.
+**מוכרה** | ד מיכרה. א ח'.
 
 
 ###### Variants on Ketubot 8:1:9
@@ -11254,7 +11254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:9)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 8:1:10
@@ -11262,7 +11262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:10)
 
 
-**אנו בושין**| ג [אין] בושין אנו.
+**אנו בושין** | ג [אין] בושין אנו.
 
 
 ###### Variants on Ketubot 8:1:11
@@ -11270,7 +11270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:11)
 
 
-**בושין**| ד בושי' א בושים.
+**בושין** | ד בושי' א בושים.
 
 
 ###### Variants on Ketubot 8:1:12
@@ -11278,7 +11278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:12)
 
 
-**שאתם מגלגלין**| ג שמגלגלין.
+**שאתם מגלגלין** | ג שמגלגלין.
 
 
 ###### Variants on Ketubot 8:1:13
@@ -11286,7 +11286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:13)
 
 
-**עלינו**| א ח'.
+**עלינו** | א ח'.
 
 
 ###### Variants on Ketubot 8:1:14
@@ -11294,7 +11294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:14)
 
 
-**אמ' ר'**| ד א"ר.
+**אמ' ר'** | ד א"ר.
 
 
 ###### Variants on Ketubot 8:1:15
@@ -11302,7 +11302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:15)
 
 
-**חנינא**| א ד חנניא.
+**חנינא** | א ד חנניא.
 
 
 ###### Variants on Ketubot 8:1:16
@@ -11310,7 +11310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:16)
 
 
-**רבן גמלי'**| ד ר"ג א ג רבן גמליאל [לחכמים].
+**רבן גמלי'** | ד ר"ג א ג רבן גמליאל [לחכמים].
 
 
 ###### Variants on Ketubot 8:1:17
@@ -11318,7 +11318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:17)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 8:1:18
@@ -11326,7 +11326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:18)
 
 
-**שהוא**| ד שהו' א שבעלה.
+**שהוא** | ד שהו' א שבעלה.
 
 
 ###### Variants on Ketubot 8:1:19
@@ -11334,7 +11334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:19)
 
 
-**זכיי**| א ג ד זכאי.
+**זכיי** | א ג ד זכאי.
 
 
 ###### Variants on Ketubot 8:1:20
@@ -11342,7 +11342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:20)
 
 
-**ובמעשה**| א ובמעשי (ב"פ).
+**ובמעשה** | א ובמעשי (ב"פ).
 
 
 ###### Variants on Ketubot 8:1:21
@@ -11350,7 +11350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:21)
 
 
-**ובהפר**| ג ובהפרת.
+**ובהפר** | ג ובהפרת.
 
 
 ###### Variants on Ketubot 8:1:22
@@ -11358,7 +11358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:22)
 
 
-**זכיי**| א ד זכאי.
+**זכיי** | א ד זכאי.
 
 
 ###### Variants on Ketubot 8:1:23
@@ -11366,7 +11366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:23)
 
 
-**ובהפר**| ג ובהפ'.
+**ובהפר** | ג ובהפ'.
 
 
 ###### Variants on Ketubot 8:1:24
@@ -11374,7 +11374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:24)
 
 
-**אמרו**| ג אמ'.
+**אמרו** | ג אמ'.
 
 
 ###### Variants on Ketubot 8:1:25
@@ -11382,7 +11382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:25)
 
 
-**נכסים**| א ח'.
+**נכסים** | א ח'.
 
 
 ###### Variants on Ketubot 8:1:26
@@ -11390,7 +11390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:26)
 
 
-**נשאת ונשאת**| א נישאת ונישאת. א ד נ'. [מהו].
+**נשאת ונשאת** | א נישאת ונישאת. א ד נ'. [מהו].
 
 
 ###### Variants on Ketubot 8:1:27
@@ -11398,7 +11398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:27)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 8:1:28
@@ -11406,7 +11406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:28)
 
 
-**להם**| א להן.
+**להם** | א להן.
 
 
 ###### Variants on Ketubot 8:1:29
@@ -11414,7 +11414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:29)
 
 
-**אם**| א שאם.
+**אם** | א שאם.
 
 
 ###### Variants on Ketubot 8:1:30
@@ -11422,7 +11422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:30)
 
 
-**וזו אשתו**| כ"ה א ד. ב ח'.
+**וזו אשתו** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Ketubot 8:1:31
@@ -11430,7 +11430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:31)
 
 
-**מכרה1**| ד מכר'.
+**מכרה1** | ד מכר'.
 
 
 ###### Variants on Ketubot 8:1:32
@@ -11438,7 +11438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:32)
 
 
-**להם בחדשים אנו בושים**| ג להן בחדשי' [אין] אנו בושין.
+**להם בחדשים אנו בושים** | ג להן בחדשי' [אין] אנו בושין.
 
 
 ###### Variants on Ketubot 8:1:33
@@ -11446,7 +11446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:33)
 
 
-**מגלגלין**| ד מגלגלים [להביא].
+**מגלגלין** | ד מגלגלים [להביא].
 
 
 ###### Variants on Ketubot 8:1:34
@@ -11454,7 +11454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:34)
 
 
-**ורבותינו**| ד ורבותי'.
+**ורבותינו** | ד ורבותי'.
 
 
 ###### Variants on Ketubot 8:1:35
@@ -11462,7 +11462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:35)
 
 
-**ונמנו**| א ונימנו.
+**ונמנו** | א ונימנו.
 
 
 ###### Variants on Ketubot 8:1:36
@@ -11470,7 +11470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:36)
 
 
-**בנכסים**| א ג על נכסים.
+**בנכסים** | א ג על נכסים.
 
 
 ###### Variants on Ketubot 8:1:37
@@ -11478,7 +11478,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:37)
 
 
-**נשאת- מכרה**| א נישאת ונישאת שמכרה.
+**נשאת- מכרה** | א נישאת ונישאת שמכרה.
 
 
 ###### Variants on Ketubot 8:1:38
@@ -11486,7 +11486,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:38)
 
 
-**מכרה**| ד מכר'.
+**מכרה** | ד מכר'.
 
 
 ###### Variants on Ketubot 8:1:39
@@ -11494,7 +11494,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:39)
 
 
-**בטל**| א ג קיים.
+**בטל** | א ג קיים.
 
 
 ###### Variants on Ketubot 8:1:40
@@ -11502,7 +11502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:40)
 
 
-**נכסין**| א ג נכסים.
+**נכסין** | א ג נכסים.
 
 
 ###### Variants on Ketubot 8:1:41
@@ -11510,7 +11510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:41)
 
 
-**לנכסין**| א ג לנכסים.
+**לנכסין** | א ג לנכסים.
 
 
 ###### Variants on Ketubot 8:1:42
@@ -11518,7 +11518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:42)
 
 
-**נכסין**| א ג נכסים.
+**נכסין** | א ג נכסים.
 
 
 ###### Variants on Ketubot 8:1:43
@@ -11526,7 +11526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:43)
 
 
-**הידועין**| ג ידועים.
+**הידועין** | ג ידועים.
 
 
 ###### Variants on Ketubot 8:1:44
@@ -11534,7 +11534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:44)
 
 
-**תמכור**| ג ימכור.
+**תמכור** | ג ימכור.
 
 
 ###### Variants on Ketubot 8:1:45
@@ -11542,7 +11542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:45)
 
 
-**אם-נשא'**| א שעל מנת כן נשאה שאם מכרה ונתנה בטל ג ואם מכר קיים שעל מנת כן נשאה.
+**אם-נשא'** | א שעל מנת כן נשאה שאם מכרה ונתנה בטל ג ואם מכר קיים שעל מנת כן נשאה.
 
 
 ###### Variants on Ketubot 8:1:46
@@ -11550,7 +11550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:46)
 
 
-**אם**| ד ואם.
+**אם** | ד ואם.
 
 
 ###### Variants on Ketubot 8:1:47
@@ -11558,7 +11558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:47)
 
 
-**בטל**| ד [מכרה] בטל.
+**בטל** | ד [מכרה] בטל.
 
 
 ###### Variants on Ketubot 8:1:48
@@ -11566,7 +11566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:48)
 
 
-**נשא'**| ג ד נשאה.
+**נשא'** | ג ד נשאה.
 
 
 ###### Variants on Ketubot 8:1:49
@@ -11574,7 +11574,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:49)
 
 
-**לא**| א ח'.
+**לא** | א ח'.
 
 
 ###### Variants on Ketubot 8:1:50
@@ -11582,7 +11582,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:50)
 
 
-**תמכור**| ג תמכר.
+**תמכור** | ג תמכר.
 
 
 ###### Variants on Ketubot 8:1:51
@@ -11590,7 +11590,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:51)
 
 
-**ואם**| א שאם.
+**ואם** | א שאם.
 
 
 ###### Variants on Ketubot 8:1:52
@@ -11598,7 +11598,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:52)
 
 
-**מכרה ונתנה**| ג מכר.
+**מכרה ונתנה** | ג מכר.
 
 
 ###### Variants on Ketubot 8:1:53
@@ -11606,7 +11606,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:1:53)
 
 
-**שעל-קיימה**| א ג ד ח'.
+**שעל-קיימה** | א ג ד ח'.
 
 
 
@@ -11617,7 +11617,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:2:1)
 
 
-**ונתן**| א ונתן [בה].
+**ונתן** | א ונתן [בה].
 
 
 ###### Variants on Ketubot 8:2:2
@@ -11625,7 +11625,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:2:2)
 
 
-**שהוא**| ד שהו' ג שהן.
+**שהוא** | ד שהו' ג שהן.
 
 
 
@@ -11636,7 +11636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:1)
 
 
-**שבויין**| ד שבויי' א שבויים.
+**שבויין** | ד שבויי' א שבויים.
 
 
 ###### Variants on Ketubot 8:3:2
@@ -11644,7 +11644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:2)
 
 
-**ושמע - ונשבר**| ג ח'.
+**ושמע - ונשבר** | ג ח'.
 
 
 ###### Variants on Ketubot 8:3:3
@@ -11652,7 +11652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:3)
 
 
-**בהן ממשמשין**| א בהם שממשמשין.
+**בהן ממשמשין** | א בהם שממשמשין.
 
 
 ###### Variants on Ketubot 8:3:4
@@ -11660,7 +11660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:4)
 
 
-**הקרק'**| א ד הקרקע.
+**הקרק'** | א ד הקרקע.
 
 
 ###### Variants on Ketubot 8:3:5
@@ -11668,7 +11668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:5)
 
 
-**אילו**| ד אלו ג ואלו.
+**אילו** | ד אלו ג ואלו.
 
 
 ###### Variants on Ketubot 8:3:6
@@ -11676,7 +11676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:6)
 
 
-**נכסי**| א ניכסי.
+**נכסי** | א ניכסי.
 
 
 ###### Variants on Ketubot 8:3:7
@@ -11684,7 +11684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:7)
 
 
-**שבוין**| ג ד שבויין א שבויים.
+**שבוין** | ג ד שבויין א שבויים.
 
 
 ###### Variants on Ketubot 8:3:8
@@ -11692,7 +11692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:8)
 
 
-**למדינת הים**| ד למ"ה.
+**למדינת הים** | ד למ"ה.
 
 
 ###### Variants on Ketubot 8:3:9
@@ -11700,7 +11700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:9)
 
 
-**ושמע**| ד ושמ'.
+**ושמע** | ד ושמ'.
 
 
 ###### Variants on Ketubot 8:3:10
@@ -11708,7 +11708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:10)
 
 
-**בהן שמתו**| א בהם שממשמשין ובאין ג שהן באין.
+**בהן שמתו** | א בהם שממשמשין ובאין ג שהן באין.
 
 
 ###### Variants on Ketubot 8:3:11
@@ -11716,7 +11716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:11)
 
 
-**אילו**| ג ד אלו.
+**אילו** | ג ד אלו.
 
 
 ###### Variants on Ketubot 8:3:12
@@ -11724,7 +11724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:12)
 
 
-**נכסי**| א ניכסי.
+**נכסי** | א ניכסי.
 
 
 ###### Variants on Ketubot 8:3:13
@@ -11732,7 +11732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:13)
 
 
-**נטושין**| ד נטושי'.
+**נטושין** | ד נטושי'.
 
 
 ###### Variants on Ketubot 8:3:14
@@ -11740,7 +11740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:14)
 
 
-**רבן - אומ'**| ד רשב"ג אומר א אמ' רבן שמעון בן גמל'.
+**רבן - אומ'** | ד רשב"ג אומר א אמ' רבן שמעון בן גמל'.
 
 
 ###### Variants on Ketubot 8:3:15
@@ -11748,7 +11748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:15)
 
 
-**שהנטושין כשבוין**| ד שהנטושי' כשבויין א שהנטושים כשבויים.
+**שהנטושין כשבוין** | ד שהנטושי' כשבויין א שהנטושים כשבויים.
 
 
 ###### Variants on Ketubot 8:3:16
@@ -11756,7 +11756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:16)
 
 
-**מידן**| א ד מידו.
+**מידן** | א ד מידו.
 
 
 ###### Variants on Ketubot 8:3:17
@@ -11764,7 +11764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:17)
 
 
-**כעריס**| א כאריס ד בעדית.
+**כעריס** | א כאריס ד בעדית.
 
 
 ###### Variants on Ketubot 8:3:18
@@ -11772,7 +11772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:18)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 8:3:19
@@ -11780,7 +11780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:19)
 
 
-**שלא**| א ד שאינו.
+**שלא** | א ד שאינו.
 
 
 ###### Variants on Ketubot 8:3:20
@@ -11788,7 +11788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:20)
 
 
-**היכן**| ד מהיכן.
+**היכן** | ד מהיכן.
 
 
 ###### Variants on Ketubot 8:3:21
@@ -11796,7 +11796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:3:21)
 
 
-**הן**| א הם.
+**הן** | א הם.
 
 
 
@@ -11807,7 +11807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:1)
 
 
-**הגנב**| א גנב.
+**הגנב** | א גנב.
 
 
 ###### Variants on Ketubot 8:4:2
@@ -11815,7 +11815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:2)
 
 
-**והגזלן**| א ח'.
+**והגזלן** | א ח'.
 
 
 ###### Variants on Ketubot 8:4:3
@@ -11823,7 +11823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:3)
 
 
-**הגזלן**| א גזלן.
+**הגזלן** | א גזלן.
 
 
 ###### Variants on Ketubot 8:4:4
@@ -11831,7 +11831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:4)
 
 
-**הירדן-נת'**| ב ח' (והושלם עפ"י א ד).
+**הירדן-נת'** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 8:4:5
@@ -11839,7 +11839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:5)
 
 
-**הירדן**| א ירדן.
+**הירדן** | א ירדן.
 
 
 ###### Variants on Ketubot 8:4:6
@@ -11847,7 +11847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:6)
 
 
-**נת'**| א נתן.
+**נת'** | א נתן.
 
 
 ###### Variants on Ketubot 8:4:7
@@ -11855,7 +11855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:7)
 
 
-**ואבנים**| ד ואבני' א אבנים.
+**ואבנים** | ד ואבני' א אבנים.
 
 
 ###### Variants on Ketubot 8:4:8
@@ -11863,7 +11863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:8)
 
 
-**מזה**| ד [נטל] מזה.
+**מזה** | ד [נטל] מזה.
 
 
 ###### Variants on Ketubot 8:4:9
@@ -11871,7 +11871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:9)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 8:4:10
@@ -11879,7 +11879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:10)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Ketubot 8:4:11
@@ -11887,7 +11887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:11)
 
 
-**אחריהן**| א ג אחריהם.
+**אחריהן** | א ג אחריהם.
 
 
 ###### Variants on Ketubot 8:4:12
@@ -11895,7 +11895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:4:12)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 
@@ -11906,7 +11906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:1)
 
 
-**לבנו**| א ג לבניו.
+**לבנו** | א ג לבניו.
 
 
 ###### Variants on Ketubot 8:5:2
@@ -11914,7 +11914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:2)
 
 
-**לו**| א ד ח'.
+**לו** | א ד ח'.
 
 
 ###### Variants on Ketubot 8:5:3
@@ -11922,7 +11922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:3)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 8:5:4
@@ -11930,7 +11930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:4)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 8:5:5
@@ -11938,7 +11938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:5)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 8:5:6
@@ -11946,7 +11946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:6)
 
 
-**אף**| א ח'.
+**אף** | א ח'.
 
 
 ###### Variants on Ketubot 8:5:7
@@ -11954,7 +11954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:7)
 
 
-**וחזר**| א [וקנה] (ונוקד למחיקה) וחזר.
+**וחזר** | א [וקנה] (ונוקד למחיקה) וחזר.
 
 
 ###### Variants on Ketubot 8:5:8
@@ -11962,7 +11962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:8)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Ketubot 8:5:9
@@ -11970,7 +11970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:9)
 
 
-**מתנה ראשונה**| א המתנה.
+**מתנה ראשונה** | א המתנה.
 
 
 ###### Variants on Ketubot 8:5:10
@@ -11978,7 +11978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:10)
 
 
-**אילו**| א ד הוא.
+**אילו** | א ד הוא.
 
 
 ###### Variants on Ketubot 8:5:11
@@ -11986,7 +11986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:11)
 
 
-**יורשין**| ד יורשי' א יורשים.
+**יורשין** | ד יורשי' א יורשים.
 
 
 ###### Variants on Ketubot 8:5:12
@@ -11994,7 +11994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:12)
 
 
-**או שמת**| א ומת.
+**או שמת** | א ומת.
 
 
 ###### Variants on Ketubot 8:5:13
@@ -12002,7 +12002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:13)
 
 
-**שם**| א ח'.
+**שם** | א ח'.
 
 
 ###### Variants on Ketubot 8:5:14
@@ -12010,7 +12010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:14)
 
 
-**נכסין**| א ד נכסים.
+**נכסין** | א ד נכסים.
 
 
 ###### Variants on Ketubot 8:5:15
@@ -12018,7 +12018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:15)
 
 
-**מחוברין**| ד מחוברי'.
+**מחוברין** | ד מחוברי'.
 
 
 ###### Variants on Ketubot 8:5:16
@@ -12026,7 +12026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:5:16)
 
 
-**בקרקע**| א ח' (והושלם בגליון: לקרקע).
+**בקרקע** | א ח' (והושלם בגליון: לקרקע).
 
 
 
@@ -12037,7 +12037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:6:1)
 
 
-**והיא**| א והוא.
+**והיא** | א והוא.
 
 
 ###### Variants on Ketubot 8:6:2
@@ -12045,7 +12045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:6:2)
 
 
-**או בית האילן**| א ובית האילנות.
+**או בית האילן** | א ובית האילנות.
 
 
 ###### Variants on Ketubot 8:6:3
@@ -12053,7 +12053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:6:3)
 
 
-**בקרקע**| א לקרקע.
+**בקרקע** | א לקרקע.
 
 
 
@@ -12064,7 +12064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:1)
 
 
-**השמטה**| א ד השמיטה.
+**השמטה** | א ד השמיטה.
 
 
 ###### Variants on Ketubot 8:7:2
@@ -12072,7 +12072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:2)
 
 
-**בקרקע**| א לקרקע.
+**בקרקע** | א לקרקע.
 
 
 ###### Variants on Ketubot 8:7:3
@@ -12080,7 +12080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:3)
 
 
-**המקבל-לו**| כ"ה א. ב ד ח'.
+**המקבל-לו** | כ"ה א. ב ד ח'.
 
 
 ###### Variants on Ketubot 8:7:4
@@ -12088,7 +12088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:7:4)
 
 
-**כעריס**| א כאריס ד בערית ב כעריס (?).
+**כעריס** | א כאריס ד בערית ב כעריס (?).
 
 
 
@@ -12099,7 +12099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:1)
 
 
-**לחורבתו**| ד לחרבתו.
+**לחורבתו** | ד לחרבתו.
 
 
 ###### Variants on Ketubot 8:8:2
@@ -12107,7 +12107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:2)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Ketubot 8:8:3
@@ -12115,7 +12115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:3)
 
 
-**ובנאה**| א ובנאו.
+**ובנאה** | א ובנאו.
 
 
 ###### Variants on Ketubot 8:8:4
@@ -12123,7 +12123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 8:8:5
@@ -12131,7 +12131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:5)
 
 
-**תן לי**| א תנו.
+**תן לי** | א תנו.
 
 
 ###### Variants on Ketubot 8:8:6
@@ -12139,7 +12139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:6)
 
 
-**עציי**| א עיציי ד עצי.
+**עציי** | א עיציי ד עצי.
 
 
 ###### Variants on Ketubot 8:8:7
@@ -12147,7 +12147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:7)
 
 
-**ואבני**| א ג ואבניי.
+**ואבני** | א ג ואבניי.
 
 
 ###### Variants on Ketubot 8:8:8
@@ -12155,7 +12155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:8:8)
 
 
-**לו**| א לו [רבן שמעון בן גמל' אומ' בית שמאי אומ' הרשות בידו ובית הילל אומ' אין שומעין לו] ג... [אומ' הרשות בידו ובית הלל אומ' אין שומעין לו].
+**לו** | א לו [רבן שמעון בן גמל' אומ' בית שמאי אומ' הרשות בידו ובית הילל אומ' אין שומעין לו] ג... [אומ' הרשות בידו ובית הלל אומ' אין שומעין לו].
 
 
 
@@ -12166,7 +12166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:1)
 
 
-**היורד - לו**| ד ח'.
+**היורד - לו** | ד ח'.
 
 
 ###### Variants on Ketubot 8:9:2
@@ -12174,7 +12174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:2)
 
 
-**לחרבתו**| א לחורבתו.
+**לחרבתו** | א לחורבתו.
 
 
 ###### Variants on Ketubot 8:9:3
@@ -12182,7 +12182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:3)
 
 
-**ובנאה**| א ובנאו.
+**ובנאה** | א ובנאו.
 
 
 ###### Variants on Ketubot 8:9:4
@@ -12190,7 +12190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:4)
 
 
-**שמין-ברשות**| ג ח'.
+**שמין-ברשות** | ג ח'.
 
 
 ###### Variants on Ketubot 8:9:5
@@ -12198,7 +12198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:5)
 
 
-**ברשות2**| א [היורד] ברשות.
+**ברשות2** | א [היורד] ברשות.
 
 
 ###### Variants on Ketubot 8:9:6
@@ -12206,7 +12206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:6)
 
 
-**ברשות2 - העליונה**| ד ח'.
+**ברשות2 - העליונה** | ד ח'.
 
 
 ###### Variants on Ketubot 8:9:7
@@ -12214,7 +12214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:7)
 
 
-**ידו על התחתונה**| א ידו על העליונה. ג ח'.
+**ידו על התחתונה** | א ידו על העליונה. ג ח'.
 
 
 ###### Variants on Ketubot 8:9:8
@@ -12222,7 +12222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:8)
 
 
-**אם**| ג אם [היה].
+**אם** | ג אם [היה].
 
 
 ###### Variants on Ketubot 8:9:9
@@ -12230,7 +12230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:9)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 8:9:10
@@ -12238,7 +12238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:10)
 
 
-**ההוצאה**| א ג השבח.
+**ההוצאה** | א ג השבח.
 
 
 ###### Variants on Ketubot 8:9:11
@@ -12246,7 +12246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:11)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Ketubot 8:9:12
@@ -12254,7 +12254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:12)
 
 
-**הוצאה**| ג ההוצאה.
+**הוצאה** | ג ההוצאה.
 
 
 ###### Variants on Ketubot 8:9:13
@@ -12262,7 +12262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:13)
 
 
-**יתירה**| ד יתרה.
+**יתירה** | ד יתרה.
 
 
 ###### Variants on Ketubot 8:9:14
@@ -12270,7 +12270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/8:9:14)
 
 
-**השבח2**| א ההוצאה ג... צאה.
+**השבח2** | א ההוצאה ג... צאה.
 
 
 
@@ -12284,7 +12284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:1)
 
 
-**אפי' הניח**| ד אפילו הניח א ג והניח.
+**אפי' הניח** | ד אפילו הניח א ג והניח.
 
 
 ###### Variants on Ketubot 9:1:2
@@ -12292,7 +12292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:2)
 
 
-**נכסים**| ג כספים.
+**נכסים** | ג כספים.
 
 
 ###### Variants on Ketubot 9:1:3
@@ -12300,7 +12300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:3)
 
 
-**של**| ג שווה.
+**של** | ג שווה.
 
 
 ###### Variants on Ketubot 9:1:4
@@ -12308,7 +12308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:4)
 
 
-**ואין - מנה**| ד ח'.
+**ואין - מנה** | ד ח'.
 
 
 ###### Variants on Ketubot 9:1:5
@@ -12316,7 +12316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:5)
 
 
-**נכסים**| א ג נכסיו.
+**נכסים** | א ג נכסיו.
 
 
 ###### Variants on Ketubot 9:1:6
@@ -12324,7 +12324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:6)
 
 
-**לכתובתה**| א לכתובה.
+**לכתובתה** | א לכתובה.
 
 
 ###### Variants on Ketubot 9:1:7
@@ -12332,7 +12332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:7)
 
 
-**יעשה**| א עושה.
+**יעשה** | א עושה.
 
 
 ###### Variants on Ketubot 9:1:8
@@ -12340,7 +12340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:8)
 
 
-**כונסה**| ד כונס'.
+**כונסה** | ד כונס'.
 
 
 ###### Variants on Ketubot 9:1:9
@@ -12348,7 +12348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:9)
 
 
-**ושוברת**| א ג [והיא] שוברת.
+**ושוברת** | א ג [והיא] שוברת.
 
 
 ###### Variants on Ketubot 9:1:10
@@ -12356,7 +12356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:10)
 
 
-**על**| ג ח'.
+**על** | ג ח'.
 
 
 ###### Variants on Ketubot 9:1:11
@@ -12364,7 +12364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:11)
 
 
-**אחיו**| א [לו] אחיו.
+**אחיו** | א [לו] אחיו.
 
 
 ###### Variants on Ketubot 9:1:12
@@ -12372,7 +12372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:12)
 
 
-**או**| ג ח'.
+**או** | ג ח'.
 
 
 ###### Variants on Ketubot 9:1:13
@@ -12380,7 +12380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:13)
 
 
-**מעות2**| ד מעו'.
+**מעות2** | ד מעו'.
 
 
 ###### Variants on Ketubot 9:1:14
@@ -12388,7 +12388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:14)
 
 
-**יאמר**| ד יאמ'.
+**יאמר** | ד יאמ'.
 
 
 ###### Variants on Ketubot 9:1:15
@@ -12396,7 +12396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:15)
 
 
-**שאני**| א ג ואני.
+**שאני** | א ג ואני.
 
 
 ###### Variants on Ketubot 9:1:16
@@ -12404,7 +12404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:16)
 
 
-**החזקתי**| ג התחזקתי.
+**החזקתי** | ג התחזקתי.
 
 
 ###### Variants on Ketubot 9:1:17
@@ -12412,7 +12412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:17)
 
 
-**מוציאין**| ד מוציאי'.
+**מוציאין** | ד מוציאי'.
 
 
 ###### Variants on Ketubot 9:1:18
@@ -12420,7 +12420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:18)
 
 
-**וילקח**| א ילקח ג ויקח.
+**וילקח** | א ילקח ג ויקח.
 
 
 ###### Variants on Ketubot 9:1:19
@@ -12428,7 +12428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:19)
 
 
-**קרקע**| ג קרקעות.
+**קרקע** | ג קרקעות.
 
 
 ###### Variants on Ketubot 9:1:20
@@ -12436,7 +12436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:20)
 
 
-**והוא אוכל**| ג ויאכל.
+**והוא אוכל** | ג ויאכל.
 
 
 ###### Variants on Ketubot 9:1:21
@@ -12444,7 +12444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:1:21)
 
 
-**פירות**| ד פירו'.
+**פירות** | ד פירו'.
 
 
 
@@ -12455,7 +12455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:1)
 
 
-**מפני בעלה**| א מבעלה ג לבעלה.
+**מפני בעלה** | א מבעלה ג לבעלה.
 
 
 ###### Variants on Ketubot 9:2:2
@@ -12463,7 +12463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:2)
 
 
-**כותבתן**| א כותבן ג כותבת ד כתובתן.
+**כותבתן** | א כותבן ג כותבת ד כתובתן.
 
 
 ###### Variants on Ketubot 9:2:3
@@ -12471,7 +12471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:3)
 
 
-**בטפיח**| ד בטפוס ג פסטם א שטר פסיס (והוגה: פסטיס).
+**בטפיח** | ד בטפוס ג פסטם א שטר פסיס (והוגה: פסטיס).
 
 
 ###### Variants on Ketubot 9:2:4
@@ -12479,7 +12479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:4)
 
 
-**רבן-גמליאל**| ד רשב"ג.
+**רבן-גמליאל** | ד רשב"ג.
 
 
 ###### Variants on Ketubot 9:2:5
@@ -12487,7 +12487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:5)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 9:2:6
@@ -12495,7 +12495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:6)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Ketubot 9:2:7
@@ -12503,7 +12503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:7)
 
 
-**או'**| א ג ד אומ'.
+**או'** | א ג ד אומ'.
 
 
 ###### Variants on Ketubot 9:2:8
@@ -12511,7 +12511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:8)
 
 
-**מצחק**| א מסחק ג משחק.
+**מצחק** | א מסחק ג משחק.
 
 
 ###### Variants on Ketubot 9:2:9
@@ -12519,7 +12519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:9)
 
 
-**בה**| ג לה.
+**בה** | ג לה.
 
 
 ###### Variants on Ketubot 9:2:10
@@ -12527,7 +12527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:10)
 
 
-**כותבתן**| ד כתבתן.
+**כותבתן** | ד כתבתן.
 
 
 ###### Variants on Ketubot 9:2:11
@@ -12535,7 +12535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:11)
 
 
-**מהיום**| א מן היום.
+**מהיום** | א מן היום.
 
 
 ###### Variants on Ketubot 9:2:12
@@ -12543,7 +12543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:12)
 
 
-**שעה**| ג ח'.
+**שעה** | ג ח'.
 
 
 ###### Variants on Ketubot 9:2:13
@@ -12551,7 +12551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:13)
 
 
-**או'**| א ג אומ' ד אומר.
+**או'** | א ג אומ' ד אומר.
 
 
 ###### Variants on Ketubot 9:2:14
@@ -12559,7 +12559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:14)
 
 
-**אוכל**| א ד [הוא] אוכל.
+**אוכל** | א ד [הוא] אוכל.
 
 
 ###### Variants on Ketubot 9:2:15
@@ -12567,7 +12567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:15)
 
 
-**פירי**| א פירות (והוגה. פירי). ג ח'.
+**פירי** | א פירות (והוגה. פירי). ג ח'.
 
 
 ###### Variants on Ketubot 9:2:16
@@ -12575,7 +12575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:16)
 
 
-**כיצד- פירות**| ד ח'.
+**כיצד- פירות** | ד ח'.
 
 
 ###### Variants on Ketubot 9:2:17
@@ -12583,7 +12583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:17)
 
 
-**(אוכל)**| א ח'.
+**(אוכל)** | א ח'.
 
 
 ###### Variants on Ketubot 9:2:18
@@ -12591,7 +12591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:18)
 
 
-**וילקח**| א ילקח.
+**וילקח** | א ילקח.
 
 
 ###### Variants on Ketubot 9:2:19
@@ -12599,7 +12599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:19)
 
 
-**והוא אוכל**| א ואוכל.
+**והוא אוכל** | א ואוכל.
 
 
 ###### Variants on Ketubot 9:2:20
@@ -12607,7 +12607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:20)
 
 
-**רבן - גמליאל**| א רבן שמע' בן גמל' ד רשב"ג.
+**רבן - גמליאל** | א רבן שמע' בן גמל' ד רשב"ג.
 
 
 ###### Variants on Ketubot 9:2:21
@@ -12615,7 +12615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:21)
 
 
-**ור'**| א ור' [ישמע' בנו של ר'] ד ור' [ישמעאל בן ר'].
+**ור'** | א ור' [ישמע' בנו של ר'] ד ור' [ישמעאל בן ר'].
 
 
 ###### Variants on Ketubot 9:2:22
@@ -12623,7 +12623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:22)
 
 
-**ברוקה**| א ברוקא [ור' יהושע בן קרחא].
+**ברוקה** | א ברוקא [ור' יהושע בן קרחא].
 
 
 ###### Variants on Ketubot 9:2:23
@@ -12631,7 +12631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:23)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Ketubot 9:2:24
@@ -12639,7 +12639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:24)
 
 
-**שהתנה**| א שהיתנה.
+**שהתנה** | א שהיתנה.
 
 
 ###### Variants on Ketubot 9:2:25
@@ -12647,7 +12647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:25)
 
 
-**שכת'**| א ד שכתוב (ב"פ).
+**שכת'** | א ד שכתוב (ב"פ).
 
 
 ###### Variants on Ketubot 9:2:26
@@ -12655,7 +12655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:2:26)
 
 
-**בתורה**| ד בתור'.
+**בתורה** | ד בתור'.
 
 
 
@@ -12666,7 +12666,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:1)
 
 
-**נכסים**| ד נכסין.
+**נכסים** | ד נכסין.
 
 
 ###### Variants on Ketubot 9:3:2
@@ -12674,7 +12674,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:2)
 
 
-**ומטלטלין ויצתה עליו**| א מטלטלין יצאת עליהן.
+**ומטלטלין ויצתה עליו** | א מטלטלין יצאת עליהן.
 
 
 ###### Variants on Ketubot 9:3:3
@@ -12682,7 +12682,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:3)
 
 
-**כתובת**| ד כתוב'.
+**כתובת** | ד כתוב'.
 
 
 ###### Variants on Ketubot 9:3:4
@@ -12690,7 +12690,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:4)
 
 
-**הקודם**| ד הקוד'.
+**הקודם** | ד הקוד'.
 
 
 ###### Variants on Ketubot 9:3:5
@@ -12698,7 +12698,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:5)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 9:3:6
@@ -12706,7 +12706,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:6)
 
 
-**יורשין**| א ח'.
+**יורשין** | א ח'.
 
 
 ###### Variants on Ketubot 9:3:7
@@ -12714,7 +12714,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:7)
 
 
-**ברשותה**| ב [בירושתה] (ונוקד למחיקה) ברשותה.
+**ברשותה** | ב [בירושתה] (ונוקד למחיקה) ברשותה.
 
 
 ###### Variants on Ketubot 9:3:8
@@ -12722,7 +12722,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:8)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 9:3:9
@@ -12730,7 +12730,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:9)
 
 
-**או נתנה להן**| ד או שנתנה להן א כל שנתנה להם.
+**או נתנה להן** | ד או שנתנה להן א כל שנתנה להם.
 
 
 ###### Variants on Ketubot 9:3:10
@@ -12738,7 +12738,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:10)
 
 
-**ושבועה**| ד ושבוע'.
+**ושבועה** | ד ושבוע'.
 
 
 ###### Variants on Ketubot 9:3:11
@@ -12746,7 +12746,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:11)
 
 
-**היורשין**| א יורשין.
+**היורשין** | א יורשין.
 
 
 ###### Variants on Ketubot 9:3:12
@@ -12754,7 +12754,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:12)
 
 
-**יכולין להשביעה**| א משביעין אותה ג משביע'...
+**יכולין להשביעה** | א משביעין אותה ג משביע'...
 
 
 ###### Variants on Ketubot 9:3:13
@@ -12762,7 +12762,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:13)
 
 
-**להשביעה**| ד להשביע'.
+**להשביעה** | ד להשביע'.
 
 
 ###### Variants on Ketubot 9:3:14
@@ -12770,7 +12770,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:14)
 
 
-**לאחר מיתת**| א ד בחיי.
+**לאחר מיתת** | א ד בחיי.
 
 
 ###### Variants on Ketubot 9:3:15
@@ -12778,7 +12778,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:15)
 
 
-**במי**| א ד במה.
+**במי** | א ד במה.
 
 
 ###### Variants on Ketubot 9:3:16
@@ -12786,7 +12786,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:16)
 
 
-**דברים אמורי'**| א דברים אמורים ד ד"א.
+**דברים אמורי'** | א דברים אמורים ד ד"א.
 
 
 ###### Variants on Ketubot 9:3:17
@@ -12794,7 +12794,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:17)
 
 
-**אם**| א ח'.
+**אם** | א ח'.
 
 
 ###### Variants on Ketubot 9:3:18
@@ -12802,7 +12802,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:18)
 
 
-**אפלו**| ד אפילו.
+**אפלו** | ד אפילו.
 
 
 ###### Variants on Ketubot 9:3:19
@@ -12810,7 +12810,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:19)
 
 
-**אפלו - עליך**| א ג ח'.
+**אפלו - עליך** | א ג ח'.
 
 
 ###### Variants on Ketubot 9:3:20
@@ -12818,7 +12818,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:20)
 
 
-**היורשין**| ג היורשי' א יורשין.
+**היורשין** | ג היורשי' א יורשין.
 
 
 ###### Variants on Ketubot 9:3:21
@@ -12826,7 +12826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:21)
 
 
-**יכולין להשביעה**| א משביעין אותה.
+**יכולין להשביעה** | א משביעין אותה.
 
 
 ###### Variants on Ketubot 9:3:22
@@ -12834,7 +12834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:22)
 
 
-**בהן**| א ד בהם.
+**בהן** | א ד בהם.
 
 
 ###### Variants on Ketubot 9:3:23
@@ -12842,7 +12842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:23)
 
 
-**בעלה**| א בעלה [אפילו כתב לה נדר ושבועה אין לי עלייך].
+**בעלה** | א בעלה [אפילו כתב לה נדר ושבועה אין לי עלייך].
 
 
 ###### Variants on Ketubot 9:3:24
@@ -12850,7 +12850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:24)
 
 
-**אין**| א [לעולם] אין.
+**אין** | א [לעולם] אין.
 
 
 ###### Variants on Ketubot 9:3:25
@@ -12858,7 +12858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:25)
 
 
-**חנונית**| א ד חנוונית.
+**חנונית** | א ד חנוונית.
 
 
 ###### Variants on Ketubot 9:3:26
@@ -12866,7 +12866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:26)
 
 
-**עד2**| א ח'.
+**עד2** | א ח'.
 
 
 ###### Variants on Ketubot 9:3:27
@@ -12874,7 +12874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:27)
 
 
-**אפטרופיא**| א אפיטרופיא ד אפוטרופוס.
+**אפטרופיא** | א אפיטרופיא ד אפוטרופוס.
 
 
 ###### Variants on Ketubot 9:3:28
@@ -12882,7 +12882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:28)
 
 
-**יורשין - כתובתה**| ד ח'.
+**יורשין - כתובתה** | ד ח'.
 
 
 ###### Variants on Ketubot 9:3:29
@@ -12890,7 +12890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:29)
 
 
-**תובע'**| א תובעת.
+**תובע'** | א תובעת.
 
 
 ###### Variants on Ketubot 9:3:30
@@ -12898,7 +12898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:30)
 
 
-**היורשין**| א יורשין (ב"פ).
+**היורשין** | א יורשין (ב"פ).
 
 
 ###### Variants on Ketubot 9:3:31
@@ -12906,7 +12906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:31)
 
 
-**משביעין אותה**| ד [יכולין להשביעה בדברים שנשתמשה בהן לאחר מית' בעלה אין האיש משביע את אשתו עד שיושיבנה חנוונית או עד שתיעשנה אפוטרופיא האשה כל זמן שתובעת כתובתה אין היורשין] משביעין אותה.
+**משביעין אותה** | ד [יכולין להשביעה בדברים שנשתמשה בהן לאחר מית' בעלה אין האיש משביע את אשתו עד שיושיבנה חנוונית או עד שתיעשנה אפוטרופיא האשה כל זמן שתובעת כתובתה אין היורשין] משביעין אותה.
 
 
 ###### Variants on Ketubot 9:3:32
@@ -12914,7 +12914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:32)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 9:3:33
@@ -12922,7 +12922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:33)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Ketubot 9:3:34
@@ -12930,7 +12930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:34)
 
 
-**או'**| א אומ' ד אומרים.
+**או'** | א אומ' ד אומרים.
 
 
 ###### Variants on Ketubot 9:3:35
@@ -12938,7 +12938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:35)
 
 
-**עריס... שותף...**| (א מקדים שותף לעריס).
+**עריס... שותף...** | (א מקדים שותף לעריס).
 
 
 ###### Variants on Ketubot 9:3:36
@@ -12946,7 +12946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:36)
 
 
-**עריס**| א ד אריס.
+**עריס** | א ד אריס.
 
 
 ###### Variants on Ketubot 9:3:37
@@ -12954,7 +12954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:37)
 
 
-**שהוא עריס**| ד שהוא אריס א שאריס.
+**שהוא עריס** | ד שהוא אריס א שאריס.
 
 
 ###### Variants on Ketubot 9:3:38
@@ -12962,7 +12962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:38)
 
 
-**יצאו**| א יוצא.
+**יצאו** | א יוצא.
 
 
 ###### Variants on Ketubot 9:3:39
@@ -12970,7 +12970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:39)
 
 
-**מעריסותו**| א ד מאריסותו.
+**מעריסותו** | א ד מאריסותו.
 
 
 ###### Variants on Ketubot 9:3:40
@@ -12978,7 +12978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:40)
 
 
-**כאחד מכל**| א ככל ד כאחד מבני.
+**כאחד מכל** | א ככל ד כאחד מבני.
 
 
 ###### Variants on Ketubot 9:3:41
@@ -12986,7 +12986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:41)
 
 
-**שהוא שותף יצא**| א ששותף יוצא.
+**שהוא שותף יצא** | א ששותף יוצא.
 
 
 ###### Variants on Ketubot 9:3:42
@@ -12994,7 +12994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:42)
 
 
-**אפטרופוס**| א אפיטרופוס ד אפוטרופוס.
+**אפטרופוס** | א אפיטרופוס ד אפוטרופוס.
 
 
 ###### Variants on Ketubot 9:3:43
@@ -13002,7 +13002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:43)
 
 
-**שהוא אפטרופוס**| ד שהוא אפוטרופוס א שאפיטרופוס.
+**שהוא אפטרופוס** | ד שהוא אפוטרופוס א שאפיטרופוס.
 
 
 ###### Variants on Ketubot 9:3:44
@@ -13010,7 +13010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:44)
 
 
-**יצא**| א יוצא.
+**יצא** | א יוצא.
 
 
 ###### Variants on Ketubot 9:3:45
@@ -13018,7 +13018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:45)
 
 
-**מאפטרופסותו**| א מאפיטרופסותו ד מאפטרופיסתו.
+**מאפטרופסותו** | א מאפיטרופסותו ד מאפטרופיסתו.
 
 
 ###### Variants on Ketubot 9:3:46
@@ -13026,7 +13026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:46)
 
 
-**כשאר**| א ד כאחד.
+**כשאר** | א ד כאחד.
 
 
 ###### Variants on Ketubot 9:3:47
@@ -13034,7 +13034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:47)
 
 
-**כל**| א ד מכל.
+**כל** | א ד מכל.
 
 
 ###### Variants on Ketubot 9:3:48
@@ -13042,7 +13042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:48)
 
 
-**שאמרו**| א ח'.
+**שאמרו** | א ח'.
 
 
 ###### Variants on Ketubot 9:3:49
@@ -13050,7 +13050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:49)
 
 
-**מכניס**| א כונס.
+**מכניס** | א כונס.
 
 
 ###### Variants on Ketubot 9:3:50
@@ -13058,7 +13058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:50)
 
 
-**ומוציא**| ד ומוצי'.
+**ומוציא** | ד ומוצי'.
 
 
 ###### Variants on Ketubot 9:3:51
@@ -13066,7 +13066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:51)
 
 
-**פועלין**| א פועלים (ב"פ).
+**פועלין** | א פועלים (ב"פ).
 
 
 ###### Variants on Ketubot 9:3:52
@@ -13074,7 +13074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:52)
 
 
-**פועלין2**| ג פועלי'.
+**פועלין2** | ג פועלי'.
 
 
 ###### Variants on Ketubot 9:3:53
@@ -13082,7 +13082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:53)
 
 
-**לוה**| א לוקח.
+**לוה** | א לוקח.
 
 
 ###### Variants on Ketubot 9:3:54
@@ -13090,7 +13090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:54](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:54)
 
 
-**ממנו בערב**| א ג הימנו ערב.
+**ממנו בערב** | א ג הימנו ערב.
 
 
 ###### Variants on Ketubot 9:3:55
@@ -13098,7 +13098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:55](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:55)
 
 
-**ושביעית**| ד ח'.
+**ושביעית** | ד ח'.
 
 
 ###### Variants on Ketubot 9:3:56
@@ -13106,7 +13106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:56](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:56)
 
 
-**ומוצאי**| א למוצאי ג ולמוצאי.
+**ומוצאי** | א למוצאי ג ולמוצאי.
 
 
 ###### Variants on Ketubot 9:3:57
@@ -13114,7 +13114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:57](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:57)
 
 
-**שביעית**| ד שביעית [שביעית].
+**שביעית** | ד שביעית [שביעית].
 
 
 ###### Variants on Ketubot 9:3:58
@@ -13122,7 +13122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:58](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:58)
 
 
-**עריס**| א ג ד אריס.
+**עריס** | א ג ד אריס.
 
 
 ###### Variants on Ketubot 9:3:59
@@ -13130,7 +13130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:59](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:59)
 
 
-**פטור**| ד פוטר.
+**פטור** | ד פוטר.
 
 
 ###### Variants on Ketubot 9:3:60
@@ -13138,7 +13138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:60](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:60)
 
 
-**שותף או2**| א ח'.
+**שותף או2** | א ח'.
 
 
 ###### Variants on Ketubot 9:3:61
@@ -13146,7 +13146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:61](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:61)
 
 
-**עריס**| א ד אריס.
+**עריס** | א ד אריס.
 
 
 ###### Variants on Ketubot 9:3:62
@@ -13154,7 +13154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:62](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:62)
 
 
-**בערב**| א ערב.
+**בערב** | א ערב.
 
 
 ###### Variants on Ketubot 9:3:63
@@ -13162,7 +13162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:63](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:63)
 
 
-**ושביעית**| ד ולשביעית. א ח'.
+**ושביעית** | ד ולשביעית. א ח'.
 
 
 ###### Variants on Ketubot 9:3:64
@@ -13170,7 +13170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:64](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:3:64)
 
 
-**חזר ולוה**| ג חוזר ולווה א לוה.
+**חזר ולוה** | ג חוזר ולווה א לוה.
 
 
 
@@ -13181,7 +13181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:1)
 
 
-**אמ' - כתובתיך**| א ג ח'.
+**אמ' - כתובתיך** | א ג ח'.
 
 
 ###### Variants on Ketubot 9:4:2
@@ -13189,7 +13189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:2)
 
 
-**והיא**| א היא.
+**והיא** | א היא.
 
 
 ###### Variants on Ketubot 9:4:3
@@ -13197,7 +13197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:3)
 
 
-**לא**| א ג ח'.
+**לא** | א ג ח'.
 
 
 ###### Variants on Ketubot 9:4:4
@@ -13205,7 +13205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:4)
 
 
-**התקבלתי**| ג נתקבלתי.
+**התקבלתי** | ג נתקבלתי.
 
 
 ###### Variants on Ketubot 9:4:5
@@ -13213,7 +13213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:5)
 
 
-**ואינה אלא מנה**| א מהן מנה ג מהן אינה.
+**ואינה אלא מנה** | א מהן מנה ג מהן אינה.
 
 
 ###### Variants on Ketubot 9:4:6
@@ -13221,7 +13221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:6)
 
 
-**משועבדין**| א משועבדים.
+**משועבדין** | א משועבדים.
 
 
 ###### Variants on Ketubot 9:4:7
@@ -13229,7 +13229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:7)
 
 
-**צריך**| ג צורך.
+**צריך** | ג צורך.
 
 
 ###### Variants on Ketubot 9:4:8
@@ -13237,7 +13237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:8)
 
 
-**לאחר**| א אחר.
+**לאחר** | א אחר.
 
 
 ###### Variants on Ketubot 9:4:9
@@ -13245,7 +13245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:9)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 9:4:10
@@ -13253,7 +13253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:10)
 
 
-**יתומין**| א ד יתומים.
+**יתומין** | א ד יתומים.
 
 
 ###### Variants on Ketubot 9:4:11
@@ -13261,7 +13261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:11)
 
 
-**צריך**| ג צורך.
+**צריך** | ג צורך.
 
 
 ###### Variants on Ketubot 9:4:12
@@ -13269,7 +13269,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:12)
 
 
-**לומ'**| א ג ד לומר.
+**לומ'** | א ג ד לומר.
 
 
 ###### Variants on Ketubot 9:4:13
@@ -13277,7 +13277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:13)
 
 
-**מן**| ג ח'.
+**מן** | ג ח'.
 
 
 ###### Variants on Ketubot 9:4:14
@@ -13285,7 +13285,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:4:14)
 
 
-**אפי'**| א ג ד אפילו.
+**אפי'** | א ג ד אפילו.
 
 
 
@@ -13296,7 +13296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:1)
 
 
-**עמה**| ג עמו.
+**עמה** | ג עמו.
 
 
 ###### Variants on Ketubot 9:5:2
@@ -13304,7 +13304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:2)
 
 
-**ואלמנה**| א [ואפילו] (ונוקד למחיקה) ואלמנה.
+**ואלמנה** | א [ואפילו] (ונוקד למחיקה) ואלמנה.
 
 
 ###### Variants on Ketubot 9:5:3
@@ -13312,7 +13312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:3)
 
 
-**אין**| א אינה.
+**אין** | א אינה.
 
 
 ###### Variants on Ketubot 9:5:4
@@ -13320,7 +13320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:4)
 
 
-**שהיא אומרת**| א שאומרת.
+**שהיא אומרת** | א שאומרת.
 
 
 ###### Variants on Ketubot 9:5:5
@@ -13328,7 +13328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:5:5)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 
@@ -13339,7 +13339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:1)
 
 
-**אומ'2**| א אומרין ד אומרי'.
+**אומ'2** | א אומרין ד אומרי'.
 
 
 ###### Variants on Ketubot 9:6:2
@@ -13347,7 +13347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:2)
 
 
-**כתובה**| ג כתובתה.
+**כתובה** | ג כתובתה.
 
 
 ###### Variants on Ketubot 9:6:3
@@ -13355,7 +13355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:3)
 
 
-**עמה גט**| א עמו גט ג גט עמה.
+**עמה גט** | א עמו גט ג גט עמה.
 
 
 ###### Variants on Ketubot 9:6:4
@@ -13363,7 +13363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:4)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 9:6:5
@@ -13371,7 +13371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:5)
 
 
-**וחכמים**| א וחכמ'.
+**וחכמים** | א וחכמ'.
 
 
 ###### Variants on Ketubot 9:6:6
@@ -13379,7 +13379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:6)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 9:6:7
@@ -13387,7 +13387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:7)
 
 
-**בה**| א ג ד בו.
+**בה** | א ג ד בו.
 
 
 ###### Variants on Ketubot 9:6:8
@@ -13395,7 +13395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:8)
 
 
-**וגט**| א גט.
+**וגט** | א גט.
 
 
 ###### Variants on Ketubot 9:6:9
@@ -13403,7 +13403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:9)
 
 
-**ומיתה**| ד ומית' ג ומתה א מיתה.
+**ומיתה** | ד ומית' ג ומתה א מיתה.
 
 
 ###### Variants on Ketubot 9:6:10
@@ -13411,7 +13411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:10)
 
 
-**וכתובה**| ד וכתוב'.
+**וכתובה** | ד וכתוב'.
 
 
 ###### Variants on Ketubot 9:6:11
@@ -13419,7 +13419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:11)
 
 
-**ומיתה**| ג ומתה.
+**ומיתה** | ג ומתה.
 
 
 ###### Variants on Ketubot 9:6:12
@@ -13427,7 +13427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:12)
 
 
-**קודם**| א קדם.
+**קודם** | א קדם.
 
 
 ###### Variants on Ketubot 9:6:13
@@ -13435,7 +13435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:13)
 
 
-**לכתובה**| כ"ה ג. א ד ב את המיתה.
+**לכתובה** | כ"ה ג. א ד ב את המיתה.
 
 
 ###### Variants on Ketubot 9:6:14
@@ -13443,7 +13443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:14)
 
 
-**אם2**| ג ואם.
+**אם2** | ג ואם.
 
 
 ###### Variants on Ketubot 9:6:15
@@ -13451,7 +13451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:15)
 
 
-**כתובה - הגט**| א ג לאו.
+**כתובה - הגט** | א ג לאו.
 
 
 ###### Variants on Ketubot 9:6:16
@@ -13459,7 +13459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:16)
 
 
-**אינה**| ג אין.
+**אינה** | ג אין.
 
 
 ###### Variants on Ketubot 9:6:17
@@ -13467,7 +13467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:17)
 
 
-**שהמגרש**| ג המגרש.
+**שהמגרש** | ג המגרש.
 
 
 ###### Variants on Ketubot 9:6:18
@@ -13475,7 +13475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:18)
 
 
-**כתובה2**| ג כתובתה.
+**כתובה2** | ג כתובתה.
 
 
 ###### Variants on Ketubot 9:6:19
@@ -13483,7 +13483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:19)
 
 
-**הראשונה**| ד ראשונה.
+**הראשונה** | ד ראשונה.
 
 
 ###### Variants on Ketubot 9:6:20
@@ -13491,7 +13491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:6:20)
 
 
-**החזירה**| ד החזיר' א מחזירה.
+**החזירה** | ד החזיר' א מחזירה.
 
 
 
@@ -13502,7 +13502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:1)
 
 
-**שכרה-מנה**| ב ד ח' (והושלם עפ"י א).
+**שכרה-מנה** | ב ד ח' (והושלם עפ"י א).
 
 
 ###### Variants on Ketubot 9:7:2
@@ -13510,7 +13510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:2)
 
 
-**חידש**| ד חדש.
+**חידש** | ד חדש.
 
 
 ###### Variants on Ketubot 9:7:3
@@ -13518,7 +13518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:3)
 
 
-**שחידש**| ד שחדש.
+**שחידש** | ד שחדש.
 
 
 ###### Variants on Ketubot 9:7:4
@@ -13526,7 +13526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:4)
 
 
-**קטן...גר...**| (א מקדים גר לקטן).
+**קטן...גר...** | (א מקדים גר לקטן).
 
 
 ###### Variants on Ketubot 9:7:5
@@ -13534,7 +13534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:5)
 
 
-**שהשיאו**| א שהישיאו.
+**שהשיאו** | א שהישיאו.
 
 
 ###### Variants on Ketubot 9:7:6
@@ -13542,7 +13542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:6)
 
 
-**שעל - קיימה**| ד ומת נוטלת כתובתה מנה. א ח'.
+**שעל - קיימה** | ד ומת נוטלת כתובתה מנה. א ח'.
 
 
 ###### Variants on Ketubot 9:7:7
@@ -13550,7 +13550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:7)
 
 
-**ואם חידש**| ד אם חדש.
+**ואם חידש** | ד אם חדש.
 
 
 ###### Variants on Ketubot 9:7:8
@@ -13558,7 +13558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:8)
 
 
-**שחידש**| ד שחדש.
+**שחידש** | ד שחדש.
 
 
 ###### Variants on Ketubot 9:7:9
@@ -13566,7 +13566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:9)
 
 
-**וכן**| א ח'.
+**וכן** | א ח'.
 
 
 ###### Variants on Ketubot 9:7:10
@@ -13574,7 +13574,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:10)
 
 
-**ואשתו**| ד אשתו.
+**ואשתו** | ד אשתו.
 
 
 ###### Variants on Ketubot 9:7:11
@@ -13582,7 +13582,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:11)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Ketubot 9:7:12
@@ -13590,7 +13590,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:12)
 
 
-**חידש**| ד חדש.
+**חידש** | ד חדש.
 
 
 ###### Variants on Ketubot 9:7:13
@@ -13598,7 +13598,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/9:7:13)
 
 
-**שחידש**| ד שחדש.
+**שחידש** | ד שחדש.
 
 
 
@@ -13612,7 +13612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:1)
 
 
-**נשוי**| א נשאוי ד נשוי'.
+**נשוי** | א נשאוי ד נשוי'.
 
 
 ###### Variants on Ketubot 10:1:2
@@ -13620,7 +13620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:2)
 
 
-**שתי**| ד ח'.
+**שתי** | ד ח'.
 
 
 ###### Variants on Ketubot 10:1:3
@@ -13628,7 +13628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:3)
 
 
-**הראשונה**| ד הראשונ'.
+**הראשונה** | ד הראשונ'.
 
 
 ###### Variants on Ketubot 10:1:4
@@ -13636,7 +13636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:4)
 
 
-**לשנייה**| ד לשניה.
+**לשנייה** | ד לשניה.
 
 
 ###### Variants on Ketubot 10:1:5
@@ -13644,7 +13644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:5)
 
 
-**ויורשי**| א יורשי.
+**ויורשי** | א יורשי.
 
 
 ###### Variants on Ketubot 10:1:6
@@ -13652,7 +13652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:6)
 
 
-**קודמין**| ד קודמי'.
+**קודמין** | ד קודמי'.
 
 
 ###### Variants on Ketubot 10:1:7
@@ -13660,7 +13660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:7)
 
 
-**שנייה**| ד שניה.
+**שנייה** | ד שניה.
 
 
 ###### Variants on Ketubot 10:1:8
@@ -13668,7 +13668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:8)
 
 
-**וחידש**| ד וחדש.
+**וחידש** | ד וחדש.
 
 
 ###### Variants on Ketubot 10:1:9
@@ -13676,7 +13676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:9)
 
 
-**כתובת**| א כתובה. ד ח'.
+**כתובת** | א כתובה. ד ח'.
 
 
 ###### Variants on Ketubot 10:1:10
@@ -13684,7 +13684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:10)
 
 
-**ראשונה**| א הראשונה.
+**ראשונה** | א הראשונה.
 
 
 ###### Variants on Ketubot 10:1:11
@@ -13692,7 +13692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:11)
 
 
-**לשניה**| א ד לשנייה.
+**לשניה** | א ד לשנייה.
 
 
 ###### Variants on Ketubot 10:1:12
@@ -13700,7 +13700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:12)
 
 
-**ויורשיה**| א וליורשיה.
+**ויורשיה** | א וליורשיה.
 
 
 ###### Variants on Ketubot 10:1:13
@@ -13708,7 +13708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:13)
 
 
-**שניה**| א שנייה. ד ה'.
+**שניה** | א שנייה. ד ה'.
 
 
 ###### Variants on Ketubot 10:1:14
@@ -13716,7 +13716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:14)
 
 
-**ויורשיה2**| ד ח'.
+**ויורשיה2** | ד ח'.
 
 
 ###### Variants on Ketubot 10:1:15
@@ -13724,7 +13724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:15)
 
 
-**שניה**| א שנייה.
+**שניה** | א שנייה.
 
 
 ###### Variants on Ketubot 10:1:16
@@ -13732,7 +13732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:16)
 
 
-**במי**| א ג במה.
+**במי** | א ג במה.
 
 
 ###### Variants on Ketubot 10:1:17
@@ -13740,7 +13740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:17)
 
 
-**במי דברים אמורים**| ד בד"א א... אמור'.
+**במי דברים אמורים** | ד בד"א א... אמור'.
 
 
 ###### Variants on Ketubot 10:1:18
@@ -13748,7 +13748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:18)
 
 
-**את**| א ח' (ב"פ).
+**את** | א ח' (ב"פ).
 
 
 ###### Variants on Ketubot 10:1:19
@@ -13756,7 +13756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:19)
 
 
-**השניה**| א שנייה.
+**השניה** | א שנייה.
 
 
 ###### Variants on Ketubot 10:1:20
@@ -13764,7 +13764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:20)
 
 
-**והיה**| א היה.
+**והיה** | א היה.
 
 
 ###### Variants on Ketubot 10:1:21
@@ -13772,7 +13772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:21)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 10:1:22
@@ -13780,7 +13780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:22)
 
 
-**אילו**| ג ד אלו.
+**אילו** | ג ד אלו.
 
 
 ###### Variants on Ketubot 10:1:23
@@ -13788,7 +13788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:23)
 
 
-**אמן**| א אימן (ב"פ).
+**אמן** | א אימן (ב"פ).
 
 
 ###### Variants on Ketubot 10:1:24
@@ -13796,7 +13796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:24)
 
 
-**ואילו**| ד ואלו.
+**ואילו** | ד ואלו.
 
 
 ###### Variants on Ketubot 10:1:25
@@ -13804,7 +13804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:25)
 
 
-**כתובת2**| ד כתוב'.
+**כתובת2** | ד כתוב'.
 
 
 ###### Variants on Ketubot 10:1:26
@@ -13812,7 +13812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:26)
 
 
-**ושאר חולקין ואם**| א ח'.
+**ושאר חולקין ואם** | א ח'.
 
 
 ###### Variants on Ketubot 10:1:27
@@ -13820,7 +13820,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:27)
 
 
-**יתר**| א יותר.
+**יתר** | א יותר.
 
 
 ###### Variants on Ketubot 10:1:28
@@ -13828,7 +13828,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:28)
 
 
-**שניה**| א ג שנייה.
+**שניה** | א ג שנייה.
 
 
 ###### Variants on Ketubot 10:1:29
@@ -13836,7 +13836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:29)
 
 
-**כתובת**| ד כתוב'.
+**כתובת** | ד כתוב'.
 
 
 ###### Variants on Ketubot 10:1:30
@@ -13844,7 +13844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:1:30)
 
 
-**אמן**| א אימן.
+**אמן** | א אימן.
 
 
 
@@ -13855,7 +13855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:1)
 
 
-**וקודמין**| ד וקודמי' א [הן] קודמין.
+**וקודמין** | ד וקודמי' א [הן] קודמין.
 
 
 ###### Variants on Ketubot 10:2:2
@@ -13863,7 +13863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:2)
 
 
-**לכל**| א לכל [אדם].
+**לכל** | א לכל [אדם].
 
 
 ###### Variants on Ketubot 10:2:3
@@ -13871,7 +13871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:3)
 
 
-**להן**| א להם.
+**להן** | א להם.
 
 
 ###### Variants on Ketubot 10:2:4
@@ -13879,7 +13879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:4)
 
 
-**ואני**| ב [ואם] (ונוקד למחיקה) ואני.
+**ואני** | ב [ואם] (ונוקד למחיקה) ואני.
 
 
 ###### Variants on Ketubot 10:2:5
@@ -13887,7 +13887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:5)
 
 
-**זן**| כ"ה א. ד אזון. ב ח'.
+**זן** | כ"ה א. ד אזון. ב ח'.
 
 
 ###### Variants on Ketubot 10:2:6
@@ -13895,7 +13895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:6)
 
 
-**אתכם**| א לכם.
+**אתכם** | א לכם.
 
 
 ###### Variants on Ketubot 10:2:7
@@ -13903,7 +13903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:7)
 
 
-**אלא**| א אלא [הם].
+**אלא** | א אלא [הם].
 
 
 ###### Variants on Ketubot 10:2:8
@@ -13919,7 +13919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:9)
 
 
-**ושברה**| א ושכרה.
+**ושברה** | א ושכרה.
 
 
 ###### Variants on Ketubot 10:2:10
@@ -13927,7 +13927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:10)
 
 
-**לא כל**| כ"ה א. ד לאכול ב לאכל.
+**לא כל** | כ"ה א. ד לאכול ב לאכל.
 
 
 ###### Variants on Ketubot 10:2:11
@@ -13935,7 +13935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:2:11)
 
 
-**שזכין**| ד שזכי'.
+**שזכין** | ד שזכי'.
 
 
 
@@ -13946,7 +13946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:1)
 
 
-**נזונת**| א ד ניזונת.
+**נזונת** | א ד ניזונת.
 
 
 ###### Variants on Ketubot 10:3:2
@@ -13954,7 +13954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:2)
 
 
-**כתובה**| א ד כתובתה.
+**כתובה** | א ד כתובתה.
 
 
 ###### Variants on Ketubot 10:3:3
@@ -13962,7 +13962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:3)
 
 
-**גרשני**| א גירשני.
+**גרשני** | א גירשני.
 
 
 ###### Variants on Ketubot 10:3:4
@@ -13970,7 +13970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:4)
 
 
-**כתובה**| א ד כתובתה.
+**כתובה** | א ד כתובתה.
 
 
 ###### Variants on Ketubot 10:3:5
@@ -13978,7 +13978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:5)
 
 
-**מיתה**| ד מית'.
+**מיתה** | ד מית'.
 
 
 ###### Variants on Ketubot 10:3:6
@@ -13986,7 +13986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:6)
 
 
-**במיתה**| ד במית' א שהמיתה.
+**במיתה** | ד במית' א שהמיתה.
 
 
 ###### Variants on Ketubot 10:3:7
@@ -13994,7 +13994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:7)
 
 
-**אין**| א אינה.
+**אין** | א אינה.
 
 
 ###### Variants on Ketubot 10:3:8
@@ -14002,7 +14002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:8)
 
 
-**יכול'**| א ד יכולה.
+**יכול'** | א ד יכולה.
 
 
 ###### Variants on Ketubot 10:3:9
@@ -14010,7 +14010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:9)
 
 
-**להכחיש**| א להכחישו (ב"פ).
+**להכחיש** | א להכחישו (ב"פ).
 
 
 ###### Variants on Ketubot 10:3:10
@@ -14018,7 +14018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:10)
 
 
-**ובגרושין**| א ד ובגירושין.
+**ובגרושין** | א ד ובגירושין.
 
 
 ###### Variants on Ketubot 10:3:11
@@ -14026,7 +14026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:3:11)
 
 
-**ושתאמר**| א שתאמר.
+**ושתאמר** | א שתאמר.
 
 
 
@@ -14037,7 +14037,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:1)
 
 
-**ונגנבו**| א ונגנב.
+**ונגנבו** | א ונגנב.
 
 
 ###### Variants on Ketubot 10:4:2
@@ -14045,7 +14045,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:2)
 
 
-**מהן**| א הימנו ג.. מנו.
+**מהן** | א הימנו ג.. מנו.
 
 
 ###### Variants on Ketubot 10:4:3
@@ -14053,7 +14053,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:3)
 
 
-**מביאין**| ד מביאי'.
+**מביאין** | ד מביאי'.
 
 
 ###### Variants on Ketubot 10:4:4
@@ -14061,7 +14061,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:4)
 
 
-**השאר**| ג [את] השאר.
+**השאר** | ג [את] השאר.
 
 
 ###### Variants on Ketubot 10:4:5
@@ -14069,7 +14069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:5)
 
 
-**וחולקין**| ד וחולקי'.
+**וחולקין** | ד וחולקי'.
 
 
 ###### Variants on Ketubot 10:4:6
@@ -14077,7 +14077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:6)
 
 
-**מנה**| א במנה.
+**מנה** | א במנה.
 
 
 ###### Variants on Ketubot 10:4:7
@@ -14085,7 +14085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:7)
 
 
-**מאתים**| ד מאתי' א במאתים.
+**מאתים** | ד מאתי' א במאתים.
 
 
 ###### Variants on Ketubot 10:4:8
@@ -14093,7 +14093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:8)
 
 
-**ועשו פרקמטיא**| א [אם] עשו בפרקמטיא.
+**ועשו פרקמטיא** | א [אם] עשו בפרקמטיא.
 
 
 ###### Variants on Ketubot 10:4:9
@@ -14101,7 +14101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:9)
 
 
-**שכר**| א השכר ד שכרו ג השאר.
+**שכר** | א השכר ד שכרו ג השאר.
 
 
 ###### Variants on Ketubot 10:4:10
@@ -14109,7 +14109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:10)
 
 
-**לאמצע**| ד לאמצ'.
+**לאמצע** | ד לאמצ'.
 
 
 ###### Variants on Ketubot 10:4:11
@@ -14117,7 +14117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:11)
 
 
-**ולקח זה בשלו**| א ח'.
+**ולקח זה בשלו** | א ח'.
 
 
 ###### Variants on Ketubot 10:4:12
@@ -14125,7 +14125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:12)
 
 
-**נוטל1**| ד נוט'.
+**נוטל1** | ד נוט'.
 
 
 ###### Variants on Ketubot 10:4:13
@@ -14133,7 +14133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:13)
 
 
-**עליהן**| א עליו.
+**עליהן** | א עליו.
 
 
 ###### Variants on Ketubot 10:4:14
@@ -14141,7 +14141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:14)
 
 
-**שלשה שטרות**| ד ג' שטרו'.
+**שלשה שטרות** | ד ג' שטרו'.
 
 
 ###### Variants on Ketubot 10:4:15
@@ -14149,7 +14149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:15)
 
 
-**הראשון**| א ראשון.
+**הראשון** | א ראשון.
 
 
 ###### Variants on Ketubot 10:4:16
@@ -14157,7 +14157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:16)
 
 
-**לשיני**| ד לשני.
+**לשיני** | ד לשני.
 
 
 ###### Variants on Ketubot 10:4:17
@@ -14165,7 +14165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:17)
 
 
-**והשיני**| א ושיני ד והשני.
+**והשיני** | א ושיני ד והשני.
 
 
 ###### Variants on Ketubot 10:4:18
@@ -14173,7 +14173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:18)
 
 
-**נשבע2**| א ג ח'.
+**נשבע2** | א ג ח'.
 
 
 ###### Variants on Ketubot 10:4:19
@@ -14181,7 +14181,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:19)
 
 
-**רצה**| ג [אם] רצה.
+**רצה** | ג [אם] רצה.
 
 
 ###### Variants on Ketubot 10:4:20
@@ -14189,7 +14189,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:20)
 
 
-**שיני**| ד שני ג ה...
+**שיני** | ד שני ג ה...
 
 
 ###### Variants on Ketubot 10:4:21
@@ -14197,7 +14197,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:21)
 
 
-**שלישי יכול**| ג [רשות בידו] יכול השלישי.
+**שלישי יכול** | ג [רשות בידו] יכול השלישי.
 
 
 ###### Variants on Ketubot 10:4:22
@@ -14205,7 +14205,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:22)
 
 
-**מאחד**| כ"ה א ג ד. ב מאחר.
+**מאחד** | כ"ה א ג ד. ב מאחר.
 
 
 ###### Variants on Ketubot 10:4:23
@@ -14213,7 +14213,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:23)
 
 
-**לשנים**| ד לב'.
+**לשנים** | ד לב'.
 
 
 ###### Variants on Ketubot 10:4:24
@@ -14221,7 +14221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:24)
 
 
-**וכתב**| ג וכתב [בו].
+**וכתב** | ג וכתב [בו].
 
 
 ###### Variants on Ketubot 10:4:25
@@ -14229,7 +14229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:25)
 
 
-**חוב**| ד החוב.
+**חוב** | ד החוב.
 
 
 ###### Variants on Ketubot 10:4:26
@@ -14237,7 +14237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:26)
 
 
-**לשיני**| ד לשני. ג ח'.
+**לשיני** | ד לשני. ג ח'.
 
 
 ###### Variants on Ketubot 10:4:27
@@ -14245,7 +14245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:27)
 
 
-**ודברים**| ד ודברי'.
+**ודברים** | ד ודברי'.
 
 
 ###### Variants on Ketubot 10:4:28
@@ -14253,7 +14253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:28)
 
 
-**עמך**| ג עימך א עמכם.
+**עמך** | ג עימך א עמכם.
 
 
 ###### Variants on Ketubot 10:4:29
@@ -14261,7 +14261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:29)
 
 
-**השיני**| ד השני.
+**השיני** | ד השני.
 
 
 ###### Variants on Ketubot 10:4:30
@@ -14269,7 +14269,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:30)
 
 
-**לגבות**| א ד לגבות [מן הראשון (ד הראשו')] ג... [הראשון].
+**לגבות** | א ד לגבות [מן הראשון (ד הראשו')] ג... [הראשון].
 
 
 ###### Variants on Ketubot 10:4:31
@@ -14277,7 +14277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:31)
 
 
-**לגבות**| ד לגבו'.
+**לגבות** | ד לגבו'.
 
 
 ###### Variants on Ketubot 10:4:32
@@ -14285,7 +14285,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:32)
 
 
-**ובזבזו**| א וביזבזו ג ובזזו.
+**ובזבזו** | א וביזבזו ג ובזזו.
 
 
 ###### Variants on Ketubot 10:4:33
@@ -14293,7 +14293,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:33)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Ketubot 10:4:34
@@ -14301,7 +14301,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:34)
 
 
-**ויצתה**| ג ויצאת א יצאת.
+**ויצתה** | ג ויצאת א יצאת.
 
 
 ###### Variants on Ketubot 10:4:35
@@ -14309,7 +14309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:35)
 
 
-**עליו**| א ג עליהן.
+**עליו** | א ג עליהן.
 
 
 ###### Variants on Ketubot 10:4:36
@@ -14317,7 +14317,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:36)
 
 
-**כתובת**| ד כתוב'.
+**כתובת** | ד כתוב'.
 
 
 ###### Variants on Ketubot 10:4:37
@@ -14325,7 +14325,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:37)
 
 
-**ובעל חוב**| ד וב"ח.
+**ובעל חוב** | ד וב"ח.
 
 
 ###### Variants on Ketubot 10:4:38
@@ -14333,7 +14333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:38)
 
 
-**שבהן**| א ח'.
+**שבהן** | א ח'.
 
 
 ###### Variants on Ketubot 10:4:39
@@ -14341,7 +14341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/10:4:39)
 
 
-**להן**| א בהן (ב"פ).
+**להן** | א בהן (ב"פ).
 
 
 
@@ -14355,7 +14355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:1)
 
 
-**והיורשים**| ג והיורשין א יורשין.
+**והיורשים** | ג והיורשין א יורשין.
 
 
 ###### Variants on Ketubot 11:1:2
@@ -14363,7 +14363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:2)
 
 
-**אומ'**| א אומרין ד אומרים ג אמ'.
+**אומ'** | א אומרין ד אומרים ג אמ'.
 
 
 ###### Variants on Ketubot 11:1:3
@@ -14371,7 +14371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:3)
 
 
-**התקבלת**| ג טלי.
+**התקבלת** | ג טלי.
 
 
 ###### Variants on Ketubot 11:1:4
@@ -14379,7 +14379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:4)
 
 
-**נשאת**| א ג נישאת.
+**נשאת** | א ג נישאת.
 
 
 ###### Variants on Ketubot 11:1:5
@@ -14387,7 +14387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:5)
 
 
-**הן צריכין**| כ"ה א ג. ב ד היא צריכה.
+**הן צריכין** | כ"ה א ג. ב ד היא צריכה.
 
 
 ###### Variants on Ketubot 11:1:6
@@ -14395,7 +14395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:6)
 
 
-**להביא**| ב [להמתין] (ונוקד למחיקה) להביא.
+**להביא** | ב [להמתין] (ונוקד למחיקה) להביא.
 
 
 ###### Variants on Ketubot 11:1:7
@@ -14403,7 +14403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:7)
 
 
-**ראיה**| ג ראייה.
+**ראיה** | ג ראייה.
 
 
 ###### Variants on Ketubot 11:1:8
@@ -14411,7 +14411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:8)
 
 
-**שנתקבלה**| כ"ה א (וראשונים). ב ד [שלא] נתקבלה. ג ח'.
+**שנתקבלה** | כ"ה א (וראשונים). ב ד [שלא] נתקבלה. ג ח'.
 
 
 ###### Variants on Ketubot 11:1:9
@@ -14419,7 +14419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:9)
 
 
-**כתובתה**| ג ח'.
+**כתובתה** | ג ח'.
 
 
 ###### Variants on Ketubot 11:1:10
@@ -14427,7 +14427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:10)
 
 
-**משנשאת**| א ג משנישאת.
+**משנשאת** | א ג משנישאת.
 
 
 ###### Variants on Ketubot 11:1:11
@@ -14435,7 +14435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:11)
 
 
-**צריכה**| כ"ה א. ג [היא] צריכה ב צריכין הן ד צריכי' הן.
+**צריכה** | כ"ה א. ג [היא] צריכה ב צריכין הן ד צריכי' הן.
 
 
 ###### Variants on Ketubot 11:1:12
@@ -14443,7 +14443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:12)
 
 
-**ראיה**| ג ראייה.
+**ראיה** | ג ראייה.
 
 
 ###### Variants on Ketubot 11:1:13
@@ -14451,7 +14451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:13)
 
 
-**שלא נתקבלה**| כ"ה א (וראשונים). ב ד שנתקבלה. ג ח'.
+**שלא נתקבלה** | כ"ה א (וראשונים). ב ד שנתקבלה. ג ח'.
 
 
 ###### Variants on Ketubot 11:1:14
@@ -14459,7 +14459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:14)
 
 
-**כתובתה**| ג ה'.
+**כתובתה** | ג ה'.
 
 
 ###### Variants on Ketubot 11:1:15
@@ -14467,7 +14467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:15)
 
 
-**משכנה**| א ג מישכנה.
+**משכנה** | א ג מישכנה.
 
 
 ###### Variants on Ketubot 11:1:16
@@ -14475,7 +14475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:16)
 
 
-**עשת**| א העושה [את] ג עשתה.
+**עשת** | א העושה [את] ג עשתה.
 
 
 ###### Variants on Ketubot 11:1:17
@@ -14483,7 +14483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:17)
 
 
-**הפותיקי**| ג ד אפותיקי.
+**הפותיקי** | ג ד אפותיקי.
 
 
 ###### Variants on Ketubot 11:1:18
@@ -14491,7 +14491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:18)
 
 
-**אבדה**| א ג איבדה.
+**אבדה** | א ג איבדה.
 
 
 ###### Variants on Ketubot 11:1:19
@@ -14499,7 +14499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:19)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Ketubot 11:1:20
@@ -14507,7 +14507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:20)
 
 
-**או'**| א ג אומ' ד אומר.
+**או'** | א ג אומ' ד אומר.
 
 
 ###### Variants on Ketubot 11:1:21
@@ -14515,7 +14515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:21)
 
 
-**אפי'**| א ד אפילו (ב"פ).
+**אפי'** | א ד אפילו (ב"פ).
 
 
 ###### Variants on Ketubot 11:1:22
@@ -14523,7 +14523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:22)
 
 
-**אפי' משכנה**| ג ומשכנה.
+**אפי' משכנה** | ג ומשכנה.
 
 
 ###### Variants on Ketubot 11:1:23
@@ -14531,7 +14531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:23)
 
 
-**משכנה**| א מישכינה.
+**משכנה** | א מישכינה.
 
 
 ###### Variants on Ketubot 11:1:24
@@ -14539,7 +14539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:24)
 
 
-**אפי' - הפותיקי**| ג ח'.
+**אפי' - הפותיקי** | ג ח'.
 
 
 ###### Variants on Ketubot 11:1:25
@@ -14547,7 +14547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:25)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 11:1:26
@@ -14555,7 +14555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:26)
 
 
-**עשת מקצת כתובתה**| א עשתה מקצתה.
+**עשת מקצת כתובתה** | א עשתה מקצתה.
 
 
 ###### Variants on Ketubot 11:1:27
@@ -14563,7 +14563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:27)
 
 
-**הפותיקי**| ד אפותיקי.
+**הפותיקי** | ד אפותיקי.
 
 
 ###### Variants on Ketubot 11:1:28
@@ -14571,7 +14571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:28)
 
 
-**אבדה**| א איבדה.
+**אבדה** | א איבדה.
 
 
 ###### Variants on Ketubot 11:1:29
@@ -14579,7 +14579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:29)
 
 
-**אין**| ג ואין ד ואי'.
+**אין** | ג ואין ד ואי'.
 
 
 ###### Variants on Ketubot 11:1:30
@@ -14587,7 +14587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:30)
 
 
-**צריך**| ג צורך.
+**צריך** | ג צורך.
 
 
 ###### Variants on Ketubot 11:1:31
@@ -14595,7 +14595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:31)
 
 
-**לאחר**| א ג אחר.
+**לאחר** | א ג אחר.
 
 
 ###### Variants on Ketubot 11:1:32
@@ -14603,7 +14603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:32)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 11:1:33
@@ -14611,7 +14611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:33)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Ketubot 11:1:34
@@ -14619,7 +14619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:34)
 
 
-**ואילו**| א אילו ד אלו.
+**ואילו** | א אילו ד אלו.
 
 
 ###### Variants on Ketubot 11:1:35
@@ -14627,7 +14627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:35)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 11:1:36
@@ -14635,7 +14635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:36)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 11:1:37
@@ -14643,7 +14643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:37)
 
 
-**וכותבת**| א ד ח'.
+**וכותבת** | א ד ח'.
 
 
 ###### Variants on Ketubot 11:1:38
@@ -14651,7 +14651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:38)
 
 
-**לכך**| ד ולכך א וכך.
+**לכך** | ד ולכך א וכך.
 
 
 ###### Variants on Ketubot 11:1:39
@@ -14659,7 +14659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:39)
 
 
-**כוחה**| ד כחה.
+**כוחה** | ד כחה.
 
 
 ###### Variants on Ketubot 11:1:40
@@ -14667,7 +14667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:40)
 
 
-**יורשיה**| א יורשים.
+**יורשיה** | א יורשים.
 
 
 ###### Variants on Ketubot 11:1:41
@@ -14675,7 +14675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:41)
 
 
-**ברשותה**| ד ברשות'.
+**ברשותה** | ד ברשות'.
 
 
 ###### Variants on Ketubot 11:1:42
@@ -14683,7 +14683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:42)
 
 
-**ר' שמעון אומ'**| ד ר"ש אומר.
+**ר' שמעון אומ'** | ד ר"ש אומר.
 
 
 ###### Variants on Ketubot 11:1:43
@@ -14691,7 +14691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:43)
 
 
-**אלמנה - ר"ש**| ב ח' (והושלם עפ"י א ד).
+**אלמנה - ר"ש** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 11:1:44
@@ -14699,7 +14699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:44)
 
 
-**בבי'**| א בבית.
+**בבי'** | א בבית.
 
 
 ###### Variants on Ketubot 11:1:45
@@ -14707,7 +14707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:45)
 
 
-**יורשיה**| א היורשין.
+**יורשיה** | א היורשין.
 
 
 ###### Variants on Ketubot 11:1:46
@@ -14715,7 +14715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:46)
 
 
-**ברשות'**| א ברשותה.
+**ברשות'** | א ברשותה.
 
 
 ###### Variants on Ketubot 11:1:47
@@ -14723,7 +14723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:47)
 
 
-**אמר ר"ש**| א אמ' ר' שמעון.
+**אמר ר"ש** | א אמ' ר' שמעון.
 
 
 ###### Variants on Ketubot 11:1:48
@@ -14731,7 +14731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:48)
 
 
-**דין**| ד די'.
+**דין** | ד די'.
 
 
 ###### Variants on Ketubot 11:1:49
@@ -14739,7 +14739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:49)
 
 
-**ליפות**| א לייפות.
+**ליפות** | א לייפות.
 
 
 ###### Variants on Ketubot 11:1:50
@@ -14747,7 +14747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:50)
 
 
-**כחן**| א ד כוחן.
+**כחן** | א ד כוחן.
 
 
 ###### Variants on Ketubot 11:1:51
@@ -14755,7 +14755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:51)
 
 
-**יתומין**| א ד יתומים.
+**יתומין** | א ד יתומים.
 
 
 ###### Variants on Ketubot 11:1:52
@@ -14763,7 +14763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:52)
 
 
-**תבזבז**| א לבזבז.
+**תבזבז** | א לבזבז.
 
 
 ###### Variants on Ketubot 11:1:53
@@ -14771,7 +14771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:53)
 
 
-**נכסיהם ירדה**| ד נכסיה' ירד'.
+**נכסיהם ירדה** | ד נכסיה' ירד'.
 
 
 ###### Variants on Ketubot 11:1:54
@@ -14779,7 +14779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:54](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:54)
 
 
-**העשויה**| א עשויה.
+**העשויה** | א עשויה.
 
 
 ###### Variants on Ketubot 11:1:55
@@ -14787,7 +14787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:55](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:55)
 
 
-**הפותיקי**| ד אפותיקי.
+**הפותיקי** | ד אפותיקי.
 
 
 ###### Variants on Ketubot 11:1:56
@@ -14795,7 +14795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:56](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:56)
 
 
-**ואכלה**| א אכלה.
+**ואכלה** | א אכלה.
 
 
 ###### Variants on Ketubot 11:1:57
@@ -14803,7 +14803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:57](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:57)
 
 
-**והוציאוה**| א ד והוציאה.
+**והוציאוה** | א ד והוציאה.
 
 
 ###### Variants on Ketubot 11:1:58
@@ -14811,7 +14811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:58](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:58)
 
 
-**ושמין**| ד ושמי' א מחשבין.
+**ושמין** | ד ושמי' א מחשבין.
 
 
 ###### Variants on Ketubot 11:1:59
@@ -14819,7 +14819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:59](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:1:59)
 
 
-**לה**| ד לזו.
+**לה** | ד לזו.
 
 
 
@@ -14830,7 +14830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:1)
 
 
-**שלשה**| ד ג'.
+**שלשה** | ד ג'.
 
 
 ###### Variants on Ketubot 11:2:2
@@ -14838,7 +14838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:2)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 11:2:3
@@ -14846,7 +14846,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:3)
 
 
-**אומ'**| ד אומרי'.
+**אומ'** | ד אומרי'.
 
 
 ###### Variants on Ketubot 11:2:4
@@ -14854,7 +14854,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:4)
 
 
-**או'2**| א ד אומ'.
+**או'2** | א ד אומ'.
 
 
 ###### Variants on Ketubot 11:2:5
@@ -14862,7 +14862,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:5)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 11:2:6
@@ -14870,7 +14870,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:6)
 
 
-**אומ'2**| ד אומר (ב"פ).
+**אומ'2** | ד אומר (ב"פ).
 
 
 ###### Variants on Ketubot 11:2:7
@@ -14878,7 +14878,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:7)
 
 
-**ואחד**| א ושנים.
+**ואחד** | א ושנים.
 
 
 ###### Variants on Ketubot 11:2:8
@@ -14886,7 +14886,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:8)
 
 
-**אומ'1**| ד אומר.
+**אומ'1** | ד אומר.
 
 
 ###### Variants on Ketubot 11:2:9
@@ -14894,7 +14894,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:9)
 
 
-**במנה**| א מנה.
+**במנה** | א מנה.
 
 
 ###### Variants on Ketubot 11:2:10
@@ -14902,7 +14902,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:10)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Ketubot 11:2:11
@@ -14910,7 +14910,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:11)
 
 
-**אומ'2**| א או' ד אומר.
+**אומ'2** | א או' ד אומר.
 
 
 ###### Variants on Ketubot 11:2:12
@@ -14918,7 +14918,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:12)
 
 
-**אותו**| א אותה.
+**אותו** | א אותה.
 
 
 ###### Variants on Ketubot 11:2:13
@@ -14926,7 +14926,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:13)
 
 
-**תשעים**| ד צ'.
+**תשעים** | ד צ'.
 
 
 ###### Variants on Ketubot 11:2:14
@@ -14934,7 +14934,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:14)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 11:2:15
@@ -14942,7 +14942,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:15)
 
 
-**אותו שומה ביניהן**| א אותה שומא.
+**אותו שומה ביניהן** | א אותה שומא.
 
 
 ###### Variants on Ketubot 11:2:16
@@ -14950,7 +14950,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:2:16)
 
 
-**אותן**| א אותה.
+**אותן** | א אותה.
 
 
 
@@ -14961,7 +14961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:1)
 
 
-**אי זו**| א ד איזו.
+**אי זו** | א ד איזו.
 
 
 ###### Variants on Ketubot 11:3:2
@@ -14969,7 +14969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:2)
 
 
-**איגרת בקורת**| א איגורת ביקורת.
+**איגרת בקורת** | א איגורת ביקורת.
 
 
 ###### Variants on Ketubot 11:3:3
@@ -14977,7 +14977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:3)
 
 
-**שלשים**| ד ל'.
+**שלשים** | ד ל'.
 
 
 ###### Variants on Ketubot 11:3:4
@@ -14985,7 +14985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:4)
 
 
-**הקדש ששים**| ד ההקדש ס'.
+**הקדש ששים** | ד ההקדש ס'.
 
 
 ###### Variants on Ketubot 11:3:5
@@ -14993,7 +14993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:5)
 
 
-**מכרו**| א [אפילו] מכרה ד [אפי'] מכרו.
+**מכרו** | א [אפילו] מכרה ד [אפי'] מכרו.
 
 
 ###### Variants on Ketubot 11:3:6
@@ -15001,7 +15001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:6)
 
 
-**שוה**| א ח'.
+**שוה** | א ח'.
 
 
 ###### Variants on Ketubot 11:3:7
@@ -15009,7 +15009,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:7)
 
 
-**במאתים**| ד בר'.
+**במאתים** | ד בר'.
 
 
 ###### Variants on Ketubot 11:3:8
@@ -15017,7 +15017,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:8)
 
 
-**שוה2**| א שווה.
+**שוה2** | א שווה.
 
 
 ###### Variants on Ketubot 11:3:9
@@ -15025,7 +15025,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:9)
 
 
-**מאתים**| ד מאתי'.
+**מאתים** | ד מאתי'.
 
 
 ###### Variants on Ketubot 11:3:10
@@ -15033,7 +15033,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:10)
 
 
-**מכרו**| ד מכר' א מיכרה.
+**מכרו** | ד מכר' א מיכרה.
 
 
 ###### Variants on Ketubot 11:3:11
@@ -15041,7 +15041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:11)
 
 
-**רבן-גמליאל**| ד רשב"ג.
+**רבן-גמליאל** | ד רשב"ג.
 
 
 ###### Variants on Ketubot 11:3:12
@@ -15049,7 +15049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:12)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 11:3:13
@@ -15057,7 +15057,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:13)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 11:3:14
@@ -15065,7 +15065,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:14)
 
 
-**שום**| א [אף] שום.
+**שום** | א [אף] שום.
 
 
 ###### Variants on Ketubot 11:3:15
@@ -15073,7 +15073,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:15)
 
 
-**הדיינין**| ד הדיינים א [היתומים] (ונוקד למחיקה) הדיינין.
+**הדיינין** | ד הדיינים א [היתומים] (ונוקד למחיקה) הדיינין.
 
 
 ###### Variants on Ketubot 11:3:16
@@ -15081,7 +15081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:16)
 
 
-**שפחת**| א שפיחת.
+**שפחת** | א שפיחת.
 
 
 ###### Variants on Ketubot 11:3:17
@@ -15089,7 +15089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:17)
 
 
-**הותיר**| ד הותירו.
+**הותיר** | ד הותירו.
 
 
 ###### Variants on Ketubot 11:3:18
@@ -15097,7 +15097,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:18)
 
 
-**מכרן**| א ד מיכרן.
+**מכרן** | א ד מיכרן.
 
 
 ###### Variants on Ketubot 11:3:19
@@ -15105,7 +15105,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:19)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Ketubot 11:3:20
@@ -15113,7 +15113,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:20)
 
 
-**אומרת**| ד אומר.
+**אומרת** | ד אומר.
 
 
 ###### Variants on Ketubot 11:3:21
@@ -15121,7 +15121,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:21)
 
 
-**ליורשין**| א ליורשים.
+**ליורשין** | א ליורשים.
 
 
 ###### Variants on Ketubot 11:3:22
@@ -15129,7 +15129,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:22)
 
 
-**מכרה**| א ד מיכרה.
+**מכרה** | א ד מיכרה.
 
 
 ###### Variants on Ketubot 11:3:23
@@ -15137,7 +15137,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:23)
 
 
-**רבן - גמליאל**| ד רשב"ג.
+**רבן - גמליאל** | ד רשב"ג.
 
 
 ###### Variants on Ketubot 11:3:24
@@ -15145,7 +15145,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:24)
 
 
-**גמליאל**| א גמל'.
+**גמליאל** | א גמל'.
 
 
 ###### Variants on Ketubot 11:3:25
@@ -15153,7 +15153,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:25)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 11:3:26
@@ -15161,7 +15161,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:26)
 
 
-**לעולם**| ד ח'.
+**לעולם** | ד ח'.
 
 
 ###### Variants on Ketubot 11:3:27
@@ -15169,7 +15169,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:27)
 
 
-**מכרה**| א מיכרה.
+**מכרה** | א מיכרה.
 
 
 ###### Variants on Ketubot 11:3:28
@@ -15177,7 +15177,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:28)
 
 
-**ליורשין**| א ד ליורשים.
+**ליורשין** | א ד ליורשים.
 
 
 ###### Variants on Ketubot 11:3:29
@@ -15185,7 +15185,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:29)
 
 
-**או**| א אם.
+**או** | א אם.
 
 
 ###### Variants on Ketubot 11:3:30
@@ -15193,7 +15193,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:30)
 
 
-**הותירה**| כ"ה א ד. ב הותרה (והוגה: הותירה).
+**הותירה** | כ"ה א ד. ב הותרה (והוגה: הותירה).
 
 
 ###### Variants on Ketubot 11:3:31
@@ -15201,7 +15201,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:31)
 
 
-**אלא**| ד ח'.
+**אלא** | ד ח'.
 
 
 ###### Variants on Ketubot 11:3:32
@@ -15209,7 +15209,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:3:32)
 
 
-**כשער**| א בשאר.
+**כשער** | א בשאר.
 
 
 
@@ -15220,7 +15220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:1)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 11:4:2
@@ -15228,7 +15228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:2)
 
 
-**ליעזר**| ג ד אליעזר א אליע'.
+**ליעזר** | ג ד אליעזר א אליע'.
 
 
 ###### Variants on Ketubot 11:4:3
@@ -15236,7 +15236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:3)
 
 
-**או'**| א ג אומ' ד אומר.
+**או'** | א ג אומ' ד אומר.
 
 
 ###### Variants on Ketubot 11:4:4
@@ -15244,7 +15244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:4)
 
 
-**בלאות - לה**| ד ח'.
+**בלאות - לה** | ד ח'.
 
 
 ###### Variants on Ketubot 11:4:5
@@ -15252,7 +15252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:5)
 
 
-**משם ר' ליעזר**| א משום ר' אליעזר.
+**משם ר' ליעזר** | א משום ר' אליעזר.
 
 
 ###### Variants on Ketubot 11:4:6
@@ -15260,7 +15260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:6)
 
 
-**בן**| כ"ה א ד. ב בין (ונוקדה היו"ד למחיקה).
+**בן** | כ"ה א ד. ב בין (ונוקדה היו"ד למחיקה).
 
 
 ###### Variants on Ketubot 11:4:7
@@ -15268,7 +15268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:7)
 
 
-**אמו אומר'**| א ד ואמו אומרת.
+**אמו אומר'** | א ד ואמו אומרת.
 
 
 ###### Variants on Ketubot 11:4:8
@@ -15276,7 +15276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:8)
 
 
-**יתגדל**| א התגדל (ב"פ).
+**יתגדל** | א התגדל (ב"פ).
 
 
 ###### Variants on Ketubot 11:4:9
@@ -15284,7 +15284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:9)
 
 
-**ויורשין אומ'**| ד ויורשים אומרים א היורשין אומרין [לה].
+**ויורשין אומ'** | ד ויורשים אומרים א היורשין אומרין [לה].
 
 
 ###### Variants on Ketubot 11:4:10
@@ -15292,7 +15292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:10)
 
 
-**אצלינו**| כ"ה א ד. ב ח'.
+**אצלינו** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Ketubot 11:4:11
@@ -15300,7 +15300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:11)
 
 
-**מניחין**| א כופין.
+**מניחין** | א כופין.
 
 
 ###### Variants on Ketubot 11:4:12
@@ -15308,7 +15308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:12)
 
 
-**להתגדל**| א שיתגדל.
+**להתגדל** | א שיתגדל.
 
 
 ###### Variants on Ketubot 11:4:13
@@ -15316,7 +15316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:13)
 
 
-**אצל**| כ"ה א ג ד. ב אלא.
+**אצל** | כ"ה א ג ד. ב אלא.
 
 
 ###### Variants on Ketubot 11:4:14
@@ -15324,7 +15324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:14)
 
 
-**שראוי**| א הראוי.
+**שראוי** | א הראוי.
 
 
 ###### Variants on Ketubot 11:4:15
@@ -15332,7 +15332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:15)
 
 
-**בערבי**| א בערב ד ערב.
+**בערבי** | א בערב ד ערב.
 
 
 ###### Variants on Ketubot 11:4:16
@@ -15340,7 +15340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:4:16)
 
 
-**פסחים**| א הפסח.
+**פסחים** | א הפסח.
 
 
 
@@ -15351,7 +15351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:1)
 
 
-**בבתים**| ד בבתי'.
+**בבתים** | ד בבתי'.
 
 
 ###### Variants on Ketubot 11:5:2
@@ -15359,7 +15359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:2)
 
 
-**כדרך**| א ח'.
+**כדרך** | א ח'.
 
 
 ###### Variants on Ketubot 11:5:3
@@ -15367,7 +15367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:3)
 
 
-**בעבדי'**| א ג בעבדים.
+**בעבדי'** | א ג בעבדים.
 
 
 ###### Variants on Ketubot 11:5:4
@@ -15375,7 +15375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:4)
 
 
-**בכלי כסף בכלי זהב**| ג ובכלי זהב וכסף.
+**בכלי כסף בכלי זהב** | ג ובכלי זהב וכסף.
 
 
 ###### Variants on Ketubot 11:5:5
@@ -15383,7 +15383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:5)
 
 
-**בכלי2**| א וכלי.
+**בכלי2** | א וכלי.
 
 
 ###### Variants on Ketubot 11:5:6
@@ -15391,7 +15391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:6)
 
 
-**כדרך שמשתמשת**| ד כדר' שנשתמש' א שנשתמשה.
+**כדרך שמשתמשת** | ד כדר' שנשתמש' א שנשתמשה.
 
 
 ###### Variants on Ketubot 11:5:7
@@ -15399,7 +15399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:7)
 
 
-**כותב**| א [הוא] כותב.
+**כותב** | א [הוא] כותב.
 
 
 ###### Variants on Ketubot 11:5:8
@@ -15407,7 +15407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:8)
 
 
-**יתבה**| א ד יתבא ג יתבית.
+**יתבה** | א ד יתבא ג יתבית.
 
 
 ###### Variants on Ketubot 11:5:9
@@ -15415,7 +15415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:9)
 
 
-**ותתזני**| ד ומתזני א ומיתזנא ג ומיתזנת.
+**ותתזני** | ד ומתזני א ומיתזנא ג ומיתזנת.
 
 
 ###### Variants on Ketubot 11:5:10
@@ -15423,7 +15423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:10)
 
 
-**מנכסאי**| א מניכסאי ג מנכסיי ד מנכסי.
+**מנכסאי** | א מניכסאי ג מנכסיי ד מנכסי.
 
 
 ###### Variants on Ketubot 11:5:11
@@ -15431,7 +15431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:11)
 
 
-**יומי**| ג ימי.
+**יומי** | ג ימי.
 
 
 ###### Variants on Ketubot 11:5:12
@@ -15439,7 +15439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:5:12)
 
 
-**מיגד אלמנותיך**| ד מגר ארמלותיך.
+**מיגד אלמנותיך** | ד מגר ארמלותיך.
 
 
 
@@ -15450,7 +15450,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:1)
 
 
-**האומ'**| א האו' ד האומר.
+**האומ'** | א האו' ד האומר.
 
 
 ###### Variants on Ketubot 11:6:2
@@ -15458,7 +15458,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:2)
 
 
-**ארמלות**| א אלמנות ג אלמנותי.
+**ארמלות** | א אלמנות ג אלמנותי.
 
 
 ###### Variants on Ketubot 11:6:3
@@ -15466,7 +15466,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:3)
 
 
-**לפלני**| א ג ד לפלוני.
+**לפלני** | א ג ד לפלוני.
 
 
 ###### Variants on Ketubot 11:6:4
@@ -15474,7 +15474,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:4)
 
 
-**ונפל**| ג ונפל [ה..ת].
+**ונפל** | ג ונפל [ה..ת].
 
 
 ###### Variants on Ketubot 11:6:5
@@ -15482,7 +15482,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:5)
 
 
-**האומר**| א ד ח'.
+**האומר** | א ד ח'.
 
 
 ###### Variants on Ketubot 11:6:6
@@ -15490,7 +15490,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:6)
 
 
-**האומר -לבנות**| ג ח'.
+**האומר -לבנות** | ג ח'.
 
 
 ###### Variants on Ketubot 11:6:7
@@ -15498,7 +15498,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:7)
 
 
-**ארמלות**| א אלמנות.
+**ארמלות** | א אלמנות.
 
 
 ###### Variants on Ketubot 11:6:8
@@ -15506,7 +15506,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:8)
 
 
-**לפל'**| א ד לפלוני.
+**לפל'** | א ד לפלוני.
 
 
 ###### Variants on Ketubot 11:6:9
@@ -15514,7 +15514,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:9)
 
 
-**בו**| א ד בו [ונפל].
+**בו** | א ד בו [ונפל].
 
 
 ###### Variants on Ketubot 11:6:10
@@ -15522,7 +15522,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:6:10)
 
 
-**היורשין**| ד היורשים.
+**היורשין** | ד היורשים.
 
 
 
@@ -15533,7 +15533,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:1)
 
 
-**האומ'**| ד האומר.
+**האומ'** | ד האומר.
 
 
 ###### Variants on Ketubot 11:7:2
@@ -15541,7 +15541,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:2)
 
 
-**ארמלות**| א אלמנות ד אלמנו'.
+**ארמלות** | א אלמנות ד אלמנו'.
 
 
 ###### Variants on Ketubot 11:7:3
@@ -15549,7 +15549,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:3)
 
 
-**קבלה**| א ג קיבלה.
+**קבלה** | א ג קיבלה.
 
 
 ###### Variants on Ketubot 11:7:4
@@ -15557,7 +15557,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:4)
 
 
-**לישב**| א ג שתשב.
+**לישב** | א ג שתשב.
 
 
 ###### Variants on Ketubot 11:7:5
@@ -15565,7 +15565,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:5)
 
 
-**בתוכו**| ג בביתו.
+**בתוכו** | ג בביתו.
 
 
 ###### Variants on Ketubot 11:7:6
@@ -15573,7 +15573,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:6)
 
 
-**ויכולין**| א יכולין.
+**ויכולין** | א יכולין.
 
 
 ###### Variants on Ketubot 11:7:7
@@ -15581,7 +15581,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:7:7)
 
 
-**יורשין**| א ג היורשין.
+**יורשין** | א ג היורשין.
 
 
 
@@ -15592,7 +15592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:1)
 
 
-**גבי**| א ג ח'.
+**גבי** | א ג ח'.
 
 
 ###### Variants on Ketubot 11:8:2
@@ -15600,7 +15600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:2)
 
 
-**חבלה**| א ד חבילה (ב"פ) ג החבילה.
+**חבלה** | א ד חבילה (ב"פ) ג החבילה.
 
 
 ###### Variants on Ketubot 11:8:3
@@ -15608,7 +15608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:3)
 
 
-**ואבדה חבלה**| ג ח'.
+**ואבדה חבלה** | ג ח'.
 
 
 ###### Variants on Ketubot 11:8:4
@@ -15616,7 +15616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:4)
 
 
-**אם**| ג ואם.
+**אם** | ג ואם.
 
 
 ###### Variants on Ketubot 11:8:5
@@ -15624,7 +15624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:5)
 
 
-**אמ' - מנת**| ד אמר לה ע"מ.
+**אמ' - מנת** | ד אמר לה ע"מ.
 
 
 ###### Variants on Ketubot 11:8:6
@@ -15632,7 +15632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:6)
 
 
-**פרעון**| א ג ד פירעון.
+**פרעון** | א ג ד פירעון.
 
 
 ###### Variants on Ketubot 11:8:7
@@ -15640,7 +15640,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:7)
 
 
-**מזו**| א ד מזה.
+**מזו** | א ד מזה.
 
 
 ###### Variants on Ketubot 11:8:8
@@ -15648,7 +15648,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:8)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 ###### Variants on Ketubot 11:8:9
@@ -15656,7 +15656,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:9)
 
 
-**גובה**| ג גובין.
+**גובה** | ג גובין.
 
 
 ###### Variants on Ketubot 11:8:10
@@ -15664,7 +15664,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:10)
 
 
-**שדהו**| א ג ד שדה.
+**שדהו** | א ג ד שדה.
 
 
 ###### Variants on Ketubot 11:8:11
@@ -15672,7 +15672,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:11)
 
 
-**הפותיקי**| ג ד אפותיקי.
+**הפותיקי** | ג ד אפותיקי.
 
 
 ###### Variants on Ketubot 11:8:12
@@ -15680,7 +15680,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:12)
 
 
-**לכתובת**| ד לכתוב'.
+**לכתובת** | ד לכתוב'.
 
 
 ###### Variants on Ketubot 11:8:13
@@ -15688,7 +15688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:13)
 
 
-**אשתו**| א ד אשה.
+**אשתו** | א ד אשה.
 
 
 ###### Variants on Ketubot 11:8:14
@@ -15696,7 +15696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:14)
 
 
-**אם**| ג ואם.
+**אם** | ג ואם.
 
 
 ###### Variants on Ketubot 11:8:15
@@ -15704,7 +15704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:15)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 11:8:16
@@ -15712,7 +15712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:16)
 
 
-**על מנת שאין**| ד ע"מ שאין ג אין.
+**על מנת שאין** | ד ע"מ שאין ג אין.
 
 
 ###### Variants on Ketubot 11:8:17
@@ -15720,7 +15720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:17)
 
 
-**לך**| א לה.
+**לך** | א לה.
 
 
 ###### Variants on Ketubot 11:8:18
@@ -15728,7 +15728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:18)
 
 
-**פרעון**| א ג ד פירעון.
+**פרעון** | א ג ד פירעון.
 
 
 ###### Variants on Ketubot 11:8:19
@@ -15736,7 +15736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:19)
 
 
-**מזו**| ד מזה א ממנה.
+**מזו** | ד מזה א ממנה.
 
 
 ###### Variants on Ketubot 11:8:20
@@ -15744,7 +15744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/11:8:20)
 
 
-**אין**| א אינו.
+**אין** | א אינו.
 
 
 
@@ -15758,7 +15758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:1)
 
 
-**כשהיתה**| א שהיתה ג היתה.
+**כשהיתה** | א שהיתה ג היתה.
 
 
 ###### Variants on Ketubot 12:1:2
@@ -15766,7 +15766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:2)
 
 
-**היתה**| א והיתה.
+**היתה** | א והיתה.
 
 
 ###### Variants on Ketubot 12:1:3
@@ -15774,7 +15774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:3)
 
 
-**להוציאה**| ג לא הוציאה.
+**להוציאה** | ג לא הוציאה.
 
 
 ###### Variants on Ketubot 12:1:4
@@ -15782,7 +15782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:4)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Ketubot 12:1:5
@@ -15790,7 +15790,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:5)
 
 
-**כתובתה**| ד כתובת'.
+**כתובתה** | ד כתובת'.
 
 
 ###### Variants on Ketubot 12:1:6
@@ -15798,7 +15798,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:6)
 
 
-**וכותב**| א [והיה] כותב.
+**וכותב** | א [והיה] כותב.
 
 
 ###### Variants on Ketubot 12:1:7
@@ -15806,7 +15806,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:7)
 
 
-**כל**| כ"ה א ד. ב ח' (וסומן להגהה, וההגהה חסרה).
+**כל** | כ"ה א ד. ב ח' (וסומן להגהה, וההגהה חסרה).
 
 
 ###### Variants on Ketubot 12:1:8
@@ -15814,7 +15814,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:8)
 
 
-**נכסין**| ד נכסים א נכסיי.
+**נכסין** | ד נכסים א נכסיי.
 
 
 ###### Variants on Ketubot 12:1:9
@@ -15822,7 +15822,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:9)
 
 
-**די איתאי**| א ד דאית.
+**די איתאי** | א ד דאית.
 
 
 ###### Variants on Ketubot 12:1:10
@@ -15830,7 +15830,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:10)
 
 
-**ומערבין**| א וערבאין.
+**ומערבין** | א וערבאין.
 
 
 ###### Variants on Ketubot 12:1:11
@@ -15838,7 +15838,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:1:11)
 
 
-**לכתובתיך דא**| א לכסף כתובתיך.
+**לכתובתיך דא** | א לכסף כתובתיך.
 
 
 
@@ -15849,7 +15849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:1)
 
 
-**תיקון**| ד תיקו'.
+**תיקון** | ד תיקו'.
 
 
 ###### Variants on Ketubot 12:2:2
@@ -15857,7 +15857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:2)
 
 
-**אמ'**| א א' ד אמר.
+**אמ'** | א א' ד אמר.
 
 
 ###### Variants on Ketubot 12:2:3
@@ -15865,7 +15865,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:3)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 12:2:4
@@ -15873,7 +15873,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:4)
 
 
-**אלא**| א ח'.
+**אלא** | א ח'.
 
 
 ###### Variants on Ketubot 12:2:5
@@ -15881,7 +15881,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:5)
 
 
-**קצבה**| א קיצבה.
+**קצבה** | א קיצבה.
 
 
 ###### Variants on Ketubot 12:2:6
@@ -15889,7 +15889,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:6)
 
 
-**הנזקין**| א ד הניזקין.
+**הנזקין** | א ד הניזקין.
 
 
 ###### Variants on Ketubot 12:2:7
@@ -15897,7 +15897,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:7)
 
 
-**להן**| ד לה.
+**להן** | ד לה.
 
 
 ###### Variants on Ketubot 12:2:8
@@ -15905,7 +15905,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:8)
 
 
-**ומפני החמסנין**| א והחמסנין.
+**ומפני החמסנין** | א והחמסנין.
 
 
 ###### Variants on Ketubot 12:2:9
@@ -15913,7 +15913,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:9)
 
 
-**שיהא**| א [כדי] שיהא.
+**שיהא** | א [כדי] שיהא.
 
 
 ###### Variants on Ketubot 12:2:10
@@ -15921,7 +15921,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:10)
 
 
-**כל-אומ'**| ג... אדם.
+**כל-אומ'** | ג... אדם.
 
 
 ###### Variants on Ketubot 12:2:11
@@ -15929,7 +15929,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:11)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 12:2:12
@@ -15937,7 +15937,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:12)
 
 
-**מפני מה**| א ג למה.
+**מפני מה** | א ג למה.
 
 
 ###### Variants on Ketubot 12:2:13
@@ -15945,7 +15945,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:13)
 
 
-**ומפני מה**| ד מפני מה א למה.
+**ומפני מה** | ד מפני מה א למה.
 
 
 ###### Variants on Ketubot 12:2:14
@@ -15953,7 +15953,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:14)
 
 
-**שלמחר**| כ"ה ד. א למחר ב [שהרי] (ונוקד למחיקה) למחר.
+**שלמחר** | כ"ה ד. א למחר ב [שהרי] (ונוקד למחיקה) למחר.
 
 
 ###### Variants on Ketubot 12:2:15
@@ -15961,7 +15961,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:15)
 
 
-**הרי**| א ח'.
+**הרי** | א ח'.
 
 
 ###### Variants on Ketubot 12:2:16
@@ -15969,7 +15969,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:16)
 
 
-**שמין**| ד שמין [לו].
+**שמין** | ד שמין [לו].
 
 
 ###### Variants on Ketubot 12:2:17
@@ -15977,7 +15977,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:17)
 
 
-**סמכו**| ד וסמכו.
+**סמכו** | ד וסמכו.
 
 
 ###### Variants on Ketubot 12:2:18
@@ -15985,7 +15985,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:18)
 
 
-**מיטב**| א [שנ'] מיטב ג שנא'...
+**מיטב** | א [שנ'] מיטב ג שנא'...
 
 
 ###### Variants on Ketubot 12:2:19
@@ -15993,7 +15993,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:19)
 
 
-**עיניו**| ד עינו.
+**עיניו** | ד עינו.
 
 
 ###### Variants on Ketubot 12:2:20
@@ -16001,7 +16001,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:20)
 
 
-**בתוך שדה**| ד בתו' שדה א בשדה.
+**בתוך שדה** | ד בתו' שדה א בשדה.
 
 
 ###### Variants on Ketubot 12:2:21
@@ -16009,7 +16009,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:21)
 
 
-**בתוך חצר חבירו**| א ובחצר אחרים.
+**בתוך חצר חבירו** | א ובחצר אחרים.
 
 
 ###### Variants on Ketubot 12:2:22
@@ -16017,7 +16017,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:22)
 
 
-**ומלוה**| א מלוה.
+**ומלוה** | א מלוה.
 
 
 ###### Variants on Ketubot 12:2:23
@@ -16025,7 +16025,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:23)
 
 
-**אותו**| ג לו.
+**אותו** | ג לו.
 
 
 ###### Variants on Ketubot 12:2:24
@@ -16033,7 +16033,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:24)
 
 
-**עליו**| ד עליה. א ג ח'.
+**עליו** | ד עליה. א ג ח'.
 
 
 ###### Variants on Ketubot 12:2:25
@@ -16041,7 +16041,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:25)
 
 
-**וקופץ**| א קופץ.
+**וקופץ** | א קופץ.
 
 
 ###### Variants on Ketubot 12:2:26
@@ -16049,7 +16049,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:26)
 
 
-**לה**| א לו.
+**לה** | א לו.
 
 
 ###### Variants on Ketubot 12:2:27
@@ -16057,7 +16057,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:27)
 
 
-**שלא**| א [אלא] שלא.
+**שלא** | א [אלא] שלא.
 
 
 ###### Variants on Ketubot 12:2:28
@@ -16065,7 +16065,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:28)
 
 
-**דרך**| א ח'.
+**דרך** | א ח'.
 
 
 ###### Variants on Ketubot 12:2:29
@@ -16073,7 +16073,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:29)
 
 
-**לוין**| א הלווין.
+**לוין** | א הלווין.
 
 
 ###### Variants on Ketubot 12:2:30
@@ -16081,7 +16081,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:30)
 
 
-**שלא יהא אדם**| א שלמחר יהו.
+**שלא יהא אדם** | א שלמחר יהו.
 
 
 ###### Variants on Ketubot 12:2:31
@@ -16089,7 +16089,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:31)
 
 
-**ללות**| א ללוות.
+**ללות** | א ללוות.
 
 
 ###### Variants on Ketubot 12:2:32
@@ -16097,7 +16097,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:2:32)
 
 
-**מלוהו**| א מלוה לו.
+**מלוהו** | א מלוה לו.
 
 
 
@@ -16108,7 +16108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:1)
 
 
-**ר'**| א ד ח'.
+**ר'** | א ד ח'.
 
 
 ###### Variants on Ketubot 12:3:2
@@ -16116,7 +16116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:2)
 
 
-**אומ'**| א א' ד שאמר.
+**אומ'** | א א' ד שאמר.
 
 
 ###### Variants on Ketubot 12:3:3
@@ -16124,7 +16124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:3)
 
 
-**משם**| א ח'.
+**משם** | א ח'.
 
 
 ###### Variants on Ketubot 12:3:4
@@ -16132,7 +16132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:4)
 
 
-**שמעון**| א שמע'.
+**שמעון** | א שמע'.
 
 
 ###### Variants on Ketubot 12:3:5
@@ -16140,7 +16140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:5)
 
 
-**יתר ממה**| א שיותר.
+**יתר ממה** | א שיותר.
 
 
 ###### Variants on Ketubot 12:3:6
@@ -16148,7 +16148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:6)
 
 
-**לינשא**| א להינשא.
+**לינשא** | א להינשא.
 
 
 ###### Variants on Ketubot 12:3:7
@@ -16156,7 +16156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:7)
 
 
-**יתר**| ד [מרובה] יתר א מרובה.
+**יתר** | ד [מרובה] יתר א מרובה.
 
 
 ###### Variants on Ketubot 12:3:8
@@ -16164,7 +16164,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:8)
 
 
-**מן האיש**| א משל איש.
+**מן האיש** | א משל איש.
 
 
 ###### Variants on Ketubot 12:3:9
@@ -16172,7 +16172,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:9)
 
 
-**יוצאה**| ד יוצא.
+**יוצאה** | ד יוצא.
 
 
 ###### Variants on Ketubot 12:3:10
@@ -16180,7 +16180,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:10)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Ketubot 12:3:11
@@ -16188,7 +16188,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:11)
 
 
-**עידית**| ד עדית.
+**עידית** | ד עדית.
 
 
 ###### Variants on Ketubot 12:3:12
@@ -16196,7 +16196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:12)
 
 
-**העידית**| ד העדית.
+**העידית** | ד העדית.
 
 
 ###### Variants on Ketubot 12:3:13
@@ -16204,7 +16204,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:13)
 
 
-**זבורית**| א ד זיבורית.
+**זבורית** | א ד זיבורית.
 
 
 ###### Variants on Ketubot 12:3:14
@@ -16212,7 +16212,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:14)
 
 
-**ובינונית**| א ובינונית [וזיבורית].
+**ובינונית** | א ובינונית [וזיבורית].
 
 
 ###### Variants on Ketubot 12:3:15
@@ -16220,7 +16220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:15)
 
 
-**הנזקין**| א ד הניזקין.
+**הנזקין** | א ד הניזקין.
 
 
 ###### Variants on Ketubot 12:3:16
@@ -16228,7 +16228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:16)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Ketubot 12:3:17
@@ -16236,7 +16236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:17)
 
 
-**בעדי'**| א ד בעידית.
+**בעדי'** | א ד בעידית.
 
 
 ###### Variants on Ketubot 12:3:18
@@ -16244,7 +16244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:18)
 
 
-**בעל חוב**| א ובעל חוב [בבינונית].
+**בעל חוב** | א ובעל חוב [בבינונית].
 
 
 ###### Variants on Ketubot 12:3:19
@@ -16252,7 +16252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:19)
 
 
-**בבינונית**| א בזיבורית.
+**בבינונית** | א בזיבורית.
 
 
 ###### Variants on Ketubot 12:3:20
@@ -16260,7 +16260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:20)
 
 
-**עידית - בזיבורית**| א ח'.
+**עידית - בזיבורית** | א ח'.
 
 
 ###### Variants on Ketubot 12:3:21
@@ -16268,7 +16268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:21)
 
 
-**הנזקין**| ד הניזקין.
+**הנזקין** | ד הניזקין.
 
 
 ###### Variants on Ketubot 12:3:22
@@ -16276,7 +16276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:22)
 
 
-**שמין**| ד שמי'.
+**שמין** | ד שמי'.
 
 
 ###### Variants on Ketubot 12:3:23
@@ -16284,7 +16284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:23)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Ketubot 12:3:24
@@ -16292,7 +16292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:24)
 
 
-**הנזקין**| א ד הניזקין.
+**הנזקין** | א ד הניזקין.
 
 
 ###### Variants on Ketubot 12:3:25
@@ -16300,7 +16300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:25)
 
 
-**ובעל חוב**| ד וב"ח.
+**ובעל חוב** | ד וב"ח.
 
 
 ###### Variants on Ketubot 12:3:26
@@ -16308,7 +16308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:26)
 
 
-**לאחד**| א להם.
+**לאחד** | א להם.
 
 
 ###### Variants on Ketubot 12:3:27
@@ -16316,7 +16316,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:27)
 
 
-**ונכנסו**| א נכנסו.
+**ונכנסו** | א נכנסו.
 
 
 ###### Variants on Ketubot 12:3:28
@@ -16324,7 +16324,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:28)
 
 
-**הנזקין**| א ד הניזקין.
+**הנזקין** | א ד הניזקין.
 
 
 ###### Variants on Ketubot 12:3:29
@@ -16332,7 +16332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:29)
 
 
-**בעל**| א ובעל.
+**בעל** | א ובעל.
 
 
 ###### Variants on Ketubot 12:3:30
@@ -16340,7 +16340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:30)
 
 
-**אחר זה**| א אחר זה [וזה אחר זה].
+**אחר זה** | א אחר זה [וזה אחר זה].
 
 
 ###### Variants on Ketubot 12:3:31
@@ -16348,7 +16348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:31)
 
 
-**אפי'**| א ג אפילו ד אפולו.
+**אפי'** | א ג אפילו ד אפולו.
 
 
 ###### Variants on Ketubot 12:3:32
@@ -16356,7 +16356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:32](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:32)
 
 
-**נזקין**| ג הנזקין א הניזקין.
+**נזקין** | ג הנזקין א הניזקין.
 
 
 ###### Variants on Ketubot 12:3:33
@@ -16364,7 +16364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:33](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:33)
 
 
-**מזיבורית**| ד מזבורי' א מן הזיבורית ג בזיבורית.
+**מזיבורית** | ד מזבורי' א מן הזיבורית ג בזיבורית.
 
 
 ###### Variants on Ketubot 12:3:34
@@ -16372,7 +16372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:34](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:34)
 
 
-**אשה**| ד אשה [ובעל חוב] ב צויין להגהה וההגהה חסרה.
+**אשה** | ד אשה [ובעל חוב] ב צויין להגהה וההגהה חסרה.
 
 
 ###### Variants on Ketubot 12:3:35
@@ -16380,7 +16380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:35](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:35)
 
 
-**האחרון**| ד האחרון [שבהן].
+**האחרון** | ד האחרון [שבהן].
 
 
 ###### Variants on Ketubot 12:3:36
@@ -16388,7 +16388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:36](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:36)
 
 
-**להן**| א ד בהן.
+**להן** | א ד בהן.
 
 
 ###### Variants on Ketubot 12:3:37
@@ -16396,7 +16396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:37](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:37)
 
 
-**להן2**| א ג ד בהן.
+**להן2** | א ג ד בהן.
 
 
 ###### Variants on Ketubot 12:3:38
@@ -16404,7 +16404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:38](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:38)
 
 
-**גובין2**| ג ח'.
+**גובין2** | ג ח'.
 
 
 ###### Variants on Ketubot 12:3:39
@@ -16412,7 +16412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:39](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:39)
 
 
-**רבן - גמליאל**| ד רשב"ג.
+**רבן - גמליאל** | ד רשב"ג.
 
 
 ###### Variants on Ketubot 12:3:40
@@ -16420,7 +16420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:40](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:40)
 
 
-**או'**| א אומ' ד אומר.
+**או'** | א אומ' ד אומר.
 
 
 ###### Variants on Ketubot 12:3:41
@@ -16428,7 +16428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:41](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:41)
 
 
-**שדהו**| א שדה.
+**שדהו** | א שדה.
 
 
 ###### Variants on Ketubot 12:3:42
@@ -16436,7 +16436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:42](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:42)
 
 
-**הפותיקי**| א ד אפותיקי.
+**הפותיקי** | א ד אפותיקי.
 
 
 ###### Variants on Ketubot 12:3:43
@@ -16444,7 +16444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:43](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:43)
 
 
-**כלתו**| א ג אשה (ג אשתו) [מכרה לאחר].
+**כלתו** | א ג אשה (ג אשתו) [מכרה לאחר].
 
 
 ###### Variants on Ketubot 12:3:44
@@ -16452,7 +16452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:44](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:44)
 
 
-**רוצה1**| א רצה.
+**רוצה1** | א רצה.
 
 
 ###### Variants on Ketubot 12:3:45
@@ -16460,7 +16460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:45](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:45)
 
 
-**רוצה2**| א רצה ג רצתה.
+**רוצה2** | א רצה ג רצתה.
 
 
 ###### Variants on Ketubot 12:3:46
@@ -16468,7 +16468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:46](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:46)
 
 
-**איפשי**| ד אפשי.
+**איפשי** | ד אפשי.
 
 
 ###### Variants on Ketubot 12:3:47
@@ -16476,7 +16476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:47](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:47)
 
 
-**שכך - ידה**| ג ח'.
+**שכך - ידה** | ג ח'.
 
 
 ###### Variants on Ketubot 12:3:48
@@ -16484,7 +16484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:48](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:48)
 
 
-**הוא**| א ח'.
+**הוא** | א ח'.
 
 
 ###### Variants on Ketubot 12:3:49
@@ -16492,7 +16492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:49](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:49)
 
 
-**איפשי**| ד אפשי.
+**איפשי** | ד אפשי.
 
 
 ###### Variants on Ketubot 12:3:50
@@ -16500,7 +16500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:50](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:50)
 
 
-**אבה**| ד אבא א אביה.
+**אבה** | ד אבא א אביה.
 
 
 ###### Variants on Ketubot 12:3:51
@@ -16508,7 +16508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:51](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:51)
 
 
-**היורשין**| ג ח'.
+**היורשין** | ג ח'.
 
 
 ###### Variants on Ketubot 12:3:52
@@ -16516,7 +16516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:52](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:52)
 
 
-**לעכב**| ד לעכ'.
+**לעכב** | ד לעכ'.
 
 
 ###### Variants on Ketubot 12:3:53
@@ -16524,7 +16524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:53](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:53)
 
 
-**היא**| א ג ח'.
+**היא** | א ג ח'.
 
 
 ###### Variants on Ketubot 12:3:54
@@ -16532,7 +16532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:54](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:54)
 
 
-**לעולם - כתובתה**| ג ח'.
+**לעולם - כתובתה** | ג ח'.
 
 
 ###### Variants on Ketubot 12:3:55
@@ -16540,7 +16540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:55](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:55)
 
 
-**וכל**| א כל ד וכל [וכל].
+**וכל** | א כל ד וכל [וכל].
 
 
 ###### Variants on Ketubot 12:3:56
@@ -16548,7 +16548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:56](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:56)
 
 
-**עשרים וחמש**| כ"ה א. ד כ"ה ב עשרים ושתים.
+**עשרים וחמש** | כ"ה א. ד כ"ה ב עשרים ושתים.
 
 
 ###### Variants on Ketubot 12:3:57
@@ -16556,7 +16556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:57](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:57)
 
 
-**שנה**| א שנים.
+**שנה** | א שנים.
 
 
 ###### Variants on Ketubot 12:3:58
@@ -16564,7 +16564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:58](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:58)
 
 
-**שנים שתעשה**| ד שנה שתעש'.
+**שנים שתעשה** | ד שנה שתעש'.
 
 
 ###### Variants on Ketubot 12:3:59
@@ -16572,7 +16572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:59](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:59)
 
 
-**טובה**| ג וגובה.
+**טובה** | ג וגובה.
 
 
 ###### Variants on Ketubot 12:3:60
@@ -16580,7 +16580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:60](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:60)
 
 
-**ר' מאיר שאמ'**| ד ר"מ שאמר.
+**ר' מאיר שאמ'** | ד ר"מ שאמר.
 
 
 ###### Variants on Ketubot 12:3:61
@@ -16588,7 +16588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:61](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:61)
 
 
-**משם**| א ג משום.
+**משם** | א ג משום.
 
 
 ###### Variants on Ketubot 12:3:62
@@ -16596,7 +16596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:62](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:62)
 
 
-**רבן-גמליאל**| א רבן שמע' בן גמל' ד רשב"ג. ג ח'.
+**רבן-גמליאל** | א רבן שמע' בן גמל' ד רשב"ג. ג ח'.
 
 
 ###### Variants on Ketubot 12:3:63
@@ -16604,7 +16604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:63](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:63)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Ketubot 12:3:64
@@ -16612,7 +16612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:64](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:64)
 
 
-**ישמעאל**| א ישמע' ג מאיר.
+**ישמעאל** | א ישמע' ג מאיר.
 
 
 ###### Variants on Ketubot 12:3:65
@@ -16620,7 +16620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:65](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:65)
 
 
-**אומ'**| ד אומר. ג ח'.
+**אומ'** | ד אומר. ג ח'.
 
 
 ###### Variants on Ketubot 12:3:66
@@ -16628,7 +16628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:66](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:66)
 
 
-**שלשים**| ד ל' א ג שלש.
+**שלשים** | ד ל' א ג שלש.
 
 
 ###### Variants on Ketubot 12:3:67
@@ -16636,7 +16636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:67](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:67)
 
 
-**שנה**| א שנים ג נשים שאמ'.
+**שנה** | א שנים ג נשים שאמ'.
 
 
 ###### Variants on Ketubot 12:3:68
@@ -16644,7 +16644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:68](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:68)
 
 
-**וחכמים**| א ג וחכמ'.
+**וחכמים** | א ג וחכמ'.
 
 
 ###### Variants on Ketubot 12:3:69
@@ -16652,7 +16652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:69](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:69)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Ketubot 12:3:70
@@ -16660,7 +16660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:70](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:70)
 
 
-**בבית**| ד בבי'.
+**בבית** | ד בבי'.
 
 
 ###### Variants on Ketubot 12:3:71
@@ -16668,7 +16668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:71](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:71)
 
 
-**כתובתה**| ד כתובת'.
+**כתובתה** | ד כתובת'.
 
 
 ###### Variants on Ketubot 12:3:72
@@ -16676,7 +16676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:72](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:72)
 
 
-**וכל**| א ג כל.
+**וכל** | א ג כל.
 
 
 ###### Variants on Ketubot 12:3:73
@@ -16684,7 +16684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:73](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:73)
 
 
-**משכרת**| א ג ד גובה.
+**משכרת** | א ג ד גובה.
 
 
 ###### Variants on Ketubot 12:3:74
@@ -16692,7 +16692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:74](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:74)
 
 
-**עשרים וחמש**| ד כ"ה.
+**עשרים וחמש** | ד כ"ה.
 
 
 ###### Variants on Ketubot 12:3:75
@@ -16700,7 +16700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:75](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:75)
 
 
-**משכרת**| א מזכרת.
+**משכרת** | א מזכרת.
 
 
 ###### Variants on Ketubot 12:3:76
@@ -16708,7 +16708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:76](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:76)
 
 
-**עשרים וחמש**| ד כ' וחמשה.
+**עשרים וחמש** | ד כ' וחמשה.
 
 
 ###### Variants on Ketubot 12:3:77
@@ -16716,7 +16716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:77](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:77)
 
 
-**יורשיה**| ד יורשים א יורשין.
+**יורשיה** | ד יורשים א יורשין.
 
 
 ###### Variants on Ketubot 12:3:78
@@ -16724,7 +16724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:78](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:78)
 
 
-**הבאין**| ד הבאים.
+**הבאין** | ד הבאים.
 
 
 ###### Variants on Ketubot 12:3:79
@@ -16732,7 +16732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:79](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:79)
 
 
-**משכירין**| א מזכירין ד מוכרים.
+**משכירין** | א מזכירין ד מוכרים.
 
 
 ###### Variants on Ketubot 12:3:80
@@ -16740,7 +16740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:80](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:80)
 
 
-**עד**| ד ח'.
+**עד** | ד ח'.
 
 
 ###### Variants on Ketubot 12:3:81
@@ -16748,7 +16748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:81](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:81)
 
 
-**וחמש**| ד וחמשה.
+**וחמש** | ד וחמשה.
 
 
 ###### Variants on Ketubot 12:3:82
@@ -16756,7 +16756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:82](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:82)
 
 
-**ובעלי**| א בעל.
+**ובעלי** | א בעל.
 
 
 ###### Variants on Ketubot 12:3:83
@@ -16764,7 +16764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:83](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:83)
 
 
-**גובין**| א גובה.
+**גובין** | א גובה.
 
 
 ###### Variants on Ketubot 12:3:84
@@ -16772,7 +16772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:84](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:84)
 
 
-**אע"פ**| א ד אף על פי ג מפני.
+**אע"פ** | א ד אף על פי ג מפני.
 
 
 ###### Variants on Ketubot 12:3:85
@@ -16780,7 +16780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:85](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:3:85)
 
 
-**משכירין**| א ג מזכירין. ג [סליק פירקא].
+**משכירין** | א ג מזכירין. ג [סליק פירקא].
 
 
 
@@ -16791,7 +16791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:1)
 
 
-**למדינת הים**| ד למ"ה.
+**למדינת הים** | ד למ"ה.
 
 
 ###### Variants on Ketubot 12:4:2
@@ -16799,7 +16799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:2)
 
 
-**ובא ואשתו תובעת**| א ובאה אשתו ותובעת.
+**ובא ואשתו תובעת** | א ובאה אשתו ותובעת.
 
 
 ###### Variants on Ketubot 12:4:3
@@ -16807,7 +16807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:3)
 
 
-**מזונות**| ד מזונו'.
+**מזונות** | ד מזונו'.
 
 
 ###### Variants on Ketubot 12:4:4
@@ -16815,7 +16815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:4)
 
 
-**אם אמ'**| א אמ' [להם].
+**אם אמ'** | א אמ' [להם].
 
 
 ###### Variants on Ketubot 12:4:5
@@ -16823,7 +16823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:5)
 
 
-**הוציאו**| כ"ה ד. ב הוציאי א צאו.
+**הוציאו** | כ"ה ד. ב הוציאי א צאו.
 
 
 ###### Variants on Ketubot 12:4:6
@@ -16831,7 +16831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:6)
 
 
-**מעשה**| ד מעש'.
+**מעשה** | ד מעש'.
 
 
 ###### Variants on Ketubot 12:4:7
@@ -16839,7 +16839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:7)
 
 
-**במזונותיה**| ד למזונותיה.
+**במזונותיה** | ד למזונותיה.
 
 
 ###### Variants on Ketubot 12:4:8
@@ -16847,7 +16847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:8)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Ketubot 12:4:9
@@ -16855,7 +16855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:9)
 
 
-**מזונות**| א ד ח'.
+**מזונות** | א ד ח'.
 
 
 ###### Variants on Ketubot 12:4:10
@@ -16863,7 +16863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:10)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Ketubot 12:4:11
@@ -16871,7 +16871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:11)
 
 
-**יוסה**| א ד יוסי.
+**יוסה** | א ד יוסי.
 
 
 ###### Variants on Ketubot 12:4:12
@@ -16879,7 +16879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:12)
 
 
-**בי ר'**| א ד בר'.
+**בי ר'** | א ד בר'.
 
 
 ###### Variants on Ketubot 12:4:13
@@ -16887,7 +16887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:13)
 
 
-**נחלק**| א נחלקו.
+**נחלק** | א נחלקו.
 
 
 ###### Variants on Ketubot 12:4:14
@@ -16895,7 +16895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:14)
 
 
-**וחכמי'**| א וחכמ' ד וחכמים.
+**וחכמי'** | א וחכמ' ד וחכמים.
 
 
 ###### Variants on Ketubot 12:4:15
@@ -16903,7 +16903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:15)
 
 
-**לה**| א עליה.
+**לה** | א עליה.
 
 
 ###### Variants on Ketubot 12:4:16
@@ -16911,7 +16911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:16)
 
 
-**שהיא יכולה לומ' אבא**| א שיכולה לומר אבה.
+**שהיא יכולה לומ' אבא** | א שיכולה לומר אבה.
 
 
 ###### Variants on Ketubot 12:4:17
@@ -16919,7 +16919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:17)
 
 
-**בעצמה**| א על עצמה ד לעצמה.
+**בעצמה** | א על עצמה ד לעצמה.
 
 
 ###### Variants on Ketubot 12:4:18
@@ -16927,7 +16927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:18)
 
 
-**אדמון**| א ד שאדמון.
+**אדמון** | א ד שאדמון.
 
 
 ###### Variants on Ketubot 12:4:19
@@ -16935,7 +16935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:19)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 12:4:20
@@ -16943,7 +16943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:20)
 
 
-**שאבא**| א שאבה.
+**שאבא** | א שאבה.
 
 
 ###### Variants on Ketubot 12:4:21
@@ -16951,7 +16951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:21)
 
 
-**אמ' רבן גמליאל**| ד אמר ר"ג.
+**אמ' רבן גמליאל** | ד אמר ר"ג.
 
 
 ###### Variants on Ketubot 12:4:22
@@ -16959,7 +16959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:22)
 
 
-**מעות**| ד מעו'.
+**מעות** | ד מעו'.
 
 
 ###### Variants on Ketubot 12:4:23
@@ -16967,7 +16967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:23)
 
 
-**קטנה**| ג הקטנה.
+**קטנה** | ג הקטנה.
 
 
 ###### Variants on Ketubot 12:4:24
@@ -16975,7 +16975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:24)
 
 
-**ופשט**| א ופשט [לו].
+**ופשט** | א ופשט [לו].
 
 
 ###### Variants on Ketubot 12:4:25
@@ -16983,7 +16983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:4:25)
 
 
-**שזכין**| א שזכין [לאדם] ד שזכי' [לקטן].
+**שזכין** | א שזכין [לאדם] ד שזכי' [לקטן].
 
 
 
@@ -16994,7 +16994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:1)
 
 
-**שלש**| ד ג'.
+**שלש** | ד ג'.
 
 
 ###### Variants on Ketubot 12:5:2
@@ -17002,7 +17002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:2)
 
 
-**לנשואין**| א ג ד לנישואין.
+**לנשואין** | א ג ד לנישואין.
 
 
 ###### Variants on Ketubot 12:5:3
@@ -17010,7 +17010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:3)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 ###### Variants on Ketubot 12:5:4
@@ -17018,7 +17018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:4)
 
 
-**במי דברים אמורים**| א במה... ד בד"א.
+**במי דברים אמורים** | א במה... ד בד"א.
 
 
 ###### Variants on Ketubot 12:5:5
@@ -17026,7 +17026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:5)
 
 
-**מיהודה - מיהודה**| ב ח' (והושלם עפ"י א ד).
+**מיהודה - מיהודה** | ב ח' (והושלם עפ"י א ד).
 
 
 ###### Variants on Ketubot 12:5:6
@@ -17034,7 +17034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:6)
 
 
-**וארס**| א ואירס (ב"פ).
+**וארס** | א ואירס (ב"פ).
 
 
 ###### Variants on Ketubot 12:5:7
@@ -17042,7 +17042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:7)
 
 
-**מגליל2**| א מגליל [ואירס אשה מגליל].
+**מגליל2** | א מגליל [ואירס אשה מגליל].
 
 
 ###### Variants on Ketubot 12:5:8
@@ -17050,7 +17050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:8)
 
 
-**וארס**| א ואירס.
+**וארס** | א ואירס.
 
 
 ###### Variants on Ketubot 12:5:9
@@ -17058,7 +17058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:9)
 
 
-**מגליל - מיהודה**| ב ד ח' (והושלם עפ"י א).
+**מגליל - מיהודה** | ב ד ח' (והושלם עפ"י א).
 
 
 ###### Variants on Ketubot 12:5:10
@@ -17066,7 +17066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:10)
 
 
-**אם**| א ח'.
+**אם** | א ח'.
 
 
 ###### Variants on Ketubot 12:5:11
@@ -17074,7 +17074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:11)
 
 
-**אני**| ד ח'.
+**אני** | ד ח'.
 
 
 ###### Variants on Ketubot 12:5:12
@@ -17082,7 +17082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:12)
 
 
-**פלני**| א פלוני ד פלו'.
+**פלני** | א פלוני ד פלו'.
 
 
 ###### Variants on Ketubot 12:5:13
@@ -17090,7 +17090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:13)
 
 
-**מיהודה**| כ"ה א ד. ב ח'.
+**מיהודה** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Ketubot 12:5:14
@@ -17098,7 +17098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:14)
 
 
-**נשאתי**| א ונשא.
+**נשאתי** | א ונשא.
 
 
 ###### Variants on Ketubot 12:5:15
@@ -17106,7 +17106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:15)
 
 
-**אין**| א ח'.
+**אין** | א ח'.
 
 
 ###### Variants on Ketubot 12:5:16
@@ -17114,7 +17114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:16)
 
 
-**אותה**| א אותו.
+**אותה** | א אותו.
 
 
 ###### Variants on Ketubot 12:5:17
@@ -17122,7 +17122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:17)
 
 
-**כופין**| ד כופי' א [אין] כופין.
+**כופין** | ד כופי' א [אין] כופין.
 
 
 ###### Variants on Ketubot 12:5:18
@@ -17130,7 +17130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:18)
 
 
-**אותה**| א אותו.
+**אותה** | א אותו.
 
 
 ###### Variants on Ketubot 12:5:19
@@ -17138,7 +17138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:19)
 
 
-**שרובה1,3**| א שכולה.
+**שרובה1,3** | א שכולה.
 
 
 ###### Variants on Ketubot 12:5:20
@@ -17146,7 +17146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:20)
 
 
-**לבא1**| א לבוא.
+**לבא1** | א לבוא.
 
 
 ###### Variants on Ketubot 12:5:21
@@ -17154,7 +17154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:21)
 
 
-**לבא2**| א ח'.
+**לבא2** | א ח'.
 
 
 ###### Variants on Ketubot 12:5:22
@@ -17162,7 +17162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:22)
 
 
-**לבא3**| א לבוא.
+**לבא3** | א לבוא.
 
 
 ###### Variants on Ketubot 12:5:23
@@ -17170,7 +17170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:23)
 
 
-**רוצה**| א רוצה [לבוא].
+**רוצה** | א רוצה [לבוא].
 
 
 ###### Variants on Ketubot 12:5:24
@@ -17178,7 +17178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:24)
 
 
-**כופין**| א [אין] כופין.
+**כופין** | א [אין] כופין.
 
 
 ###### Variants on Ketubot 12:5:25
@@ -17186,7 +17186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:25)
 
 
-**אותו**| כ"ה א ד. ב אותה.
+**אותו** | כ"ה א ד. ב אותה.
 
 
 ###### Variants on Ketubot 12:5:26
@@ -17194,7 +17194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:26)
 
 
-**לבא**| א ח'.
+**לבא** | א ח'.
 
 
 ###### Variants on Ketubot 12:5:27
@@ -17202,7 +17202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:27)
 
 
-**ישר'**| כ"ה א ד. ב ח'.
+**ישר'** | כ"ה א ד. ב ח'.
 
 
 ###### Variants on Ketubot 12:5:28
@@ -17210,7 +17210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:5:28)
 
 
-**אותה**| א אותו.
+**אותה** | א אותו.
 
 
 
@@ -17221,7 +17221,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:1](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:1)
 
 
-**שטר**| א שטר [חוב כתוב].
+**שטר** | א שטר [חוב כתוב].
 
 
 ###### Variants on Ketubot 12:6:2
@@ -17229,7 +17229,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:2](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:2)
 
 
-**בבל**| א בבבל.
+**בבל** | א בבבל.
 
 
 ###### Variants on Ketubot 12:6:3
@@ -17237,7 +17237,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:3](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:3)
 
 
-**גובה**| ד גוב'.
+**גובה** | ד גוב'.
 
 
 ###### Variants on Ketubot 12:6:4
@@ -17245,7 +17245,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:4](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:4)
 
 
-**ארץ ישראל**| ד א"י א בארץ ישראל.
+**ארץ ישראל** | ד א"י א בארץ ישראל.
 
 
 ###### Variants on Ketubot 12:6:5
@@ -17253,7 +17253,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:5](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:5)
 
 
-**ארץ ישראל**| א ארץ ישר' ד א"י.
+**ארץ ישראל** | א ארץ ישר' ד א"י.
 
 
 ###### Variants on Ketubot 12:6:6
@@ -17261,7 +17261,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:6](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:6)
 
 
-**כתוב**| א כותב.
+**כתוב** | א כותב.
 
 
 ###### Variants on Ketubot 12:6:7
@@ -17269,7 +17269,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:7](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:7)
 
 
-**מוציאו**| א והוציאו.
+**מוציאו** | א והוציאו.
 
 
 ###### Variants on Ketubot 12:6:8
@@ -17277,7 +17277,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:8](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:8)
 
 
-**בארץ ישראל**| א בארץ ישר' ד בא"י.
+**בארץ ישראל** | א בארץ ישר' ד בא"י.
 
 
 ###### Variants on Ketubot 12:6:9
@@ -17285,7 +17285,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:9](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:9)
 
 
-**ארץ ישראל**| א ארץ ישר' ד א"י.
+**ארץ ישראל** | א ארץ ישר' ד א"י.
 
 
 ###### Variants on Ketubot 12:6:10
@@ -17293,7 +17293,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:10](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:10)
 
 
-**זמן**| א מקום.
+**זמן** | א מקום.
 
 
 ###### Variants on Ketubot 12:6:11
@@ -17301,7 +17301,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:11](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:11)
 
 
-**בארץ ישראל (ב"פ)**| א בארץ ישראל ד בא"י.
+**בארץ ישראל (ב"פ)** | א בארץ ישראל ד בא"י.
 
 
 ###### Variants on Ketubot 12:6:12
@@ -17309,7 +17309,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:12](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:12)
 
 
-**וגירשה**| ד וגרשה.
+**וגירשה** | ד וגרשה.
 
 
 ###### Variants on Ketubot 12:6:13
@@ -17317,7 +17317,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:13](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:13)
 
 
-**נותן**| א נותנין.
+**נותן** | א נותנין.
 
 
 ###### Variants on Ketubot 12:6:14
@@ -17325,7 +17325,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:14](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:14)
 
 
-**בא"י - א"י**| כ"ה ד. א ב ג ח'.
+**בא"י - א"י** | כ"ה ד. א ב ג ח'.
 
 
 ###### Variants on Ketubot 12:6:15
@@ -17333,7 +17333,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:15](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:15)
 
 
-**רבן-גמליאל**| ד רשב"ג.
+**רבן-גמליאל** | ד רשב"ג.
 
 
 ###### Variants on Ketubot 12:6:16
@@ -17341,7 +17341,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:16](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:16)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Ketubot 12:6:17
@@ -17349,7 +17349,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:17](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:17)
 
 
-**(במקום הנשואין)**| א ד ח'.
+**(במקום הנשואין)** | א ד ח'.
 
 
 ###### Variants on Ketubot 12:6:18
@@ -17357,7 +17357,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:18](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:18)
 
 
-**במקום הנשואין**| ג ד במקום הנישואין א ממקום הנישואין.
+**במקום הנשואין** | ג ד במקום הנישואין א ממקום הנישואין.
 
 
 ###### Variants on Ketubot 12:6:19
@@ -17365,7 +17365,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:19](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:19)
 
 
-**סלעים**| ד סלעי'.
+**סלעים** | ד סלעי'.
 
 
 ###### Variants on Ketubot 12:6:20
@@ -17373,7 +17373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:20](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:20)
 
 
-**שלשים**| א ושלשים.
+**שלשים** | א ושלשים.
 
 
 ###### Variants on Ketubot 12:6:21
@@ -17381,7 +17381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:21](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:21)
 
 
-**חמשים**| א וחמשים.
+**חמשים** | א וחמשים.
 
 
 ###### Variants on Ketubot 12:6:22
@@ -17389,7 +17389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:22](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:22)
 
 
-**ושל מפתה**| ד ומפתה.
+**ושל מפתה** | ד ומפתה.
 
 
 ###### Variants on Ketubot 12:6:23
@@ -17397,7 +17397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:23](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:23)
 
 
-**כולם**| ד כלם.
+**כולם** | ד כלם.
 
 
 ###### Variants on Ketubot 12:6:24
@@ -17405,7 +17405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:24](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:24)
 
 
-**אע"פ**| ד אף ע"פ א אף על פי.
+**אע"פ** | ד אף ע"פ א אף על פי.
 
 
 ###### Variants on Ketubot 12:6:25
@@ -17413,7 +17413,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:25](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:25)
 
 
-**שהן**| א ח'.
+**שהן** | א ח'.
 
 
 ###### Variants on Ketubot 12:6:26
@@ -17421,7 +17421,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:26](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:26)
 
 
-**עליהן**| א ח'.
+**עליהן** | א ח'.
 
 
 ###### Variants on Ketubot 12:6:27
@@ -17429,7 +17429,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:27](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:27)
 
 
-**ישראל**| א ישר'.
+**ישראל** | א ישר'.
 
 
 ###### Variants on Ketubot 12:6:28
@@ -17437,7 +17437,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:28](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:28)
 
 
-**שדברה**| א שדיברה.
+**שדברה** | א שדיברה.
 
 
 ###### Variants on Ketubot 12:6:29
@@ -17445,7 +17445,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:29](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:29)
 
 
-**זה**| א זו [היא].
+**זה** | א זו [היא].
 
 
 ###### Variants on Ketubot 12:6:30
@@ -17453,7 +17453,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:30](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:30)
 
 
-**כסף2**| ד [איזה] כסף א [איזהו] כסף.
+**כסף2** | ד [איזה] כסף א [איזהו] כסף.
 
 
 ###### Variants on Ketubot 12:6:31
@@ -17461,5 +17461,5 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:31](https://torahapp.org/share/book/Variants%20on%20Ketubot/r/12:6:31)
 
 
-**זה2**| ד זה [כסף].
+**זה2** | ד זה [כסף].
 

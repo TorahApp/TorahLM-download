@@ -19239,7 +19239,7 @@ Version (En): Sefaria Community Translation (Segments: 2)
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Ohr%20Chadash/r/9:11:90](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Ohr%20Chadash/r/9:11:90)
 
 
-(180) בא לענות על שאלה מתבקשת; אם עשרת בני המן כבר נהרגו לפני שנתלו, מדוע אסתר ראתה צורך לבקש מאחשורוש רשות מיוחדת לתלותם, וכי מאי אכפת לו לתלותם, הרי הם כבר היו מומתים, ומדוע שיסרב.
+(180) <>בא לענות על שאלה מתבקשת; אם עשרת בני המן כבר נהרגו לפני שנתלו, מדוע אסתר ראתה צורך לבקש מאחשורוש רשות מיוחדת לתלותם, וכי מאי אכפת לו לתלותם, הרי הם כבר היו מומתים, ומדוע שיסרב.
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Ohr Chadash 9:11:91

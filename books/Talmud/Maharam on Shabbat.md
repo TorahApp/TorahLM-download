@@ -139,7 +139,7 @@ Version (He): Vilna Edition (Segments: 1147, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Shabbat/r/2b:4](https://torahapp.org/share/book/Maharam%20on%20Shabbat/r/2b:4)
 
 
-**** ד"ה והא דומיא דמראות נגעים קתני וכו' משום דאינהו גופייהו לא ידעינן וכו' ד"ל דהתם כי משני לעולם מתני' אתיא או כר"ע או כר"י וקתני שתים שהן ארבע לר' ישמעאל גבי שבועות ולר"ע גבי ידיעות הטומאה מהן לחיוב ומהן לפטור פריך והא דומיא דמראות נגעים קתני מה התם כולהו לחיובא וכו' ומחמת קושיא זו הדר משינויא זה ע"ש:
+ד"ה והא דומיא דמראות נגעים קתני וכו' משום דאינהו גופייהו לא ידעינן וכו' ד"ל דהתם כי משני לעולם מתני' אתיא או כר"ע או כר"י וקתני שתים שהן ארבע לר' ישמעאל גבי שבועות ולר"ע גבי ידיעות הטומאה מהן לחיוב ומהן לפטור פריך והא דומיא דמראות נגעים קתני מה התם כולהו לחיובא וכו' ומחמת קושיא זו הדר משינויא זה ע"ש:
 
 
 ###### Maharam on Shabbat 2b:5
@@ -627,7 +627,7 @@ Version (He): Vilna Edition (Segments: 1147, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Shabbat/r/7a:5](https://torahapp.org/share/book/Maharam%20on%20Shabbat/r/7a:5)
 
 
-**** ד"ה וקירויו משלימו וכו' ער ואי בדקאי בכרמלית וכיון דלית ביה וכו' כצ"ל:
+ד"ה וקירויו משלימו וכו' ער ואי בדקאי בכרמלית וכיון דלית ביה וכו' כצ"ל:
 
 
 ###### Maharam on Shabbat 7a:6
@@ -7946,7 +7946,7 @@ Version (He): Vilna Edition (Segments: 1147, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20on%20Shabbat/r/103a:4](https://torahapp.org/share/book/Maharam%20on%20Shabbat/r/103a:4)
 
 
-**** ד"ה כל השם התיבה וכו' כצ"ל:
+ד"ה כל השם התיבה וכו' כצ"ל:
 
 
 

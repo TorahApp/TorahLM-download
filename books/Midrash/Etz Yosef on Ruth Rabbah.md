@@ -858,7 +858,7 @@ Version (He): Midrash Rabbah, with Etz Yosef, Warsaw, 1867 (Segments: 601, Licen
 [https://torahapp.org/share/book/Etz%20Yosef%20on%20Ruth%20Rabbah/r/1:4:3](https://torahapp.org/share/book/Etz%20Yosef%20on%20Ruth%20Rabbah/r/1:4:3)
 
 
-**ואחד בימי אלישע. שנאמר (מ"ב ו') ויהי רעב גדול בשמרון.**כך צריך לומר וכן הוא במדרש בראשית רבה (פרשה כה ב):
+**ואחד בימי אלישע. שנאמר (מ"ב ו') ויהי רעב גדול בשמרון.** כך צריך לומר וכן הוא במדרש בראשית רבה (פרשה כה ב):
 
 
 ###### Etz Yosef on Ruth Rabbah 1:4:4

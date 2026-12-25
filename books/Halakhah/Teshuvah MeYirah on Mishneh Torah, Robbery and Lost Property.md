@@ -27,6 +27,6 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Robbery%20and%20Lost%20Property/r/16:11:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Robbery%20and%20Lost%20Property/r/16:11:1)
 
 
-**יראה**
-**לי שאין הדברים אמורים אלא כשטען בעה"ב וכו'.** עיי"ש בהשגות ונו"כ.
+**יראה** 
+ **לי שאין הדברים אמורים אלא כשטען בעה"ב וכו'.** עיי"ש בהשגות ונו"כ.
 

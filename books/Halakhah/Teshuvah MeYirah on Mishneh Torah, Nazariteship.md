@@ -27,6 +27,6 @@ Version (He): Friedberg Edition (Segments: 1, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Nazariteship/r/7:8:1](https://torahapp.org/share/book/Teshuvah%20MeYirah%20on%20Mishneh%20Torah%2C%20Nazariteship/r/7:8:1)
 
 
-**נגע**
-**באהל המת וכו' ויראה לי שדין זה מיוחד בנזיר וכו', וכן יראה לי שזה אינו מזה בשלישי ובשביעי וכו'.** עי' בהראב"ד ז"ל, ובנזיר נ"ד, א', ובמרכבת המשנה.
+**נגע** 
+ **באהל המת וכו' ויראה לי שדין זה מיוחד בנזיר וכו', וכן יראה לי שזה אינו מזה בשלישי ובשביעי וכו'.** עי' בהראב"ד ז"ל, ובנזיר נ"ד, א', ובמרכבת המשנה.
 

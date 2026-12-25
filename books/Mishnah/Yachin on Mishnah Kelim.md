@@ -185,8 +185,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:14:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:14:1)
 
 
-****
- ר"ל דנבילה ומי חטאת חמורים מהנך דלעיל בב' דברים. א) דמטמאין לאדם שנשא אותן אפי' לא נגע בהן [וכמש"ל]. ב) דבגדים או כלים שנגע בשעה שנשא הטומאה נטמאו גם הן. חוץ מאדם וכ"ח שנגע בהן אז שנשארו בטהרתן. משא"כ אחרי שפירש האדם מהטומאה. אינו רק ראשון לטומאה. ולפיכך אינו מטמא בגדים וכלים עוד [כב"ק דף ב' א']:
+ר"ל דנבילה ומי חטאת חמורים מהנך דלעיל בב' דברים. א) דמטמאין לאדם שנשא אותן אפי' לא נגע בהן [וכמש"ל]. ב) דבגדים או כלים שנגע בשעה שנשא הטומאה נטמאו גם הן. חוץ מאדם וכ"ח שנגע בהן אז שנשארו בטהרתן. משא"כ אחרי שפירש האדם מהטומאה. אינו רק ראשון לטומאה. ולפיכך אינו מטמא בגדים וכלים עוד [כב"ק דף ב' א']:
 
 
 
@@ -637,8 +636,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:51:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/1:51:1)
 
 
-****
- ר"ל מותר לסבב המת בהעיר שמת בה. ממקום למקום כדי להרבות הספד לכבודו קודם שיוציאוהו להקברות שרחוק מהעיר [כב"ב פ"ב מ"ט]:
+ר"ל מותר לסבב המת בהעיר שמת בה. ממקום למקום כדי להרבות הספד לכבודו קודם שיוציאוהו להקברות שרחוק מהעיר [כב"ב פ"ב מ"ט]:
 
 
 
@@ -3469,8 +3467,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/5:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/5:21:1)
 
 
-****
- ואבן ארוך כמה טפחים מחברן:
+ואבן ארוך כמה טפחים מחברן:
 
 
 
@@ -14854,8 +14851,7 @@ The Arabs, who are desert dwellers, dig a pit in the ground, plaster its walls w
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/16:82:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/16:82:1)
 
 
-****
- או של וכו':
+או של וכו':
 
 
 
@@ -23349,8 +23345,7 @@ The Arabs, who are desert dwellers, dig a pit in the ground, plaster its walls w
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/25:36:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Kelim/r/25:36:1)
 
 
-****
- ל"ג לכל המוקף. וסירכא דלישנא מפרק י"ז מ"ד נשלל להכא. אבל לא שייכי הכא כלל:
+ל"ג לכל המוקף. וסירכא דלישנא מפרק י"ז מ"ד נשלל להכא. אבל לא שייכי הכא כלל:
 
 
 

@@ -64,7 +64,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2a:6)
 
 
-**תד"ה סברוה. מחמת פירכי דלקמן.**כצ"ל וע' לקמן בתד"ה ואימא:
+**תד"ה סברוה. מחמת פירכי דלקמן.** כצ"ל וע' לקמן בתד"ה ואימא:
 
 
 ###### Rashash on Bava Batra 2a:7
@@ -72,7 +72,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2a:7)
 
 
-**תד"ה אומר. ונפרצה פעם ג' מספקא לר"י כו'.**והוא משום דמצינו בכ"מ דנקיט תרי זימני והכוונה טובא כאשר הבאתי בחי' לס' נת"ע אות י"ג ע"ש:
+**תד"ה אומר. ונפרצה פעם ג' מספקא לר"י כו'.** והוא משום דמצינו בכ"מ דנקיט תרי זימני והכוונה טובא כאשר הבאתי בחי' לס' נת"ע אות י"ג ע"ש:
 
 
 ###### Rashash on Bava Batra 2a:8
@@ -80,7 +80,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2a:8)
 
 
-**בסה"ד דראשונה ראשונה בטלי.**כצ"ל:
+**בסה"ד דראשונה ראשונה בטלי.** כצ"ל:
 
 
 
@@ -107,7 +107,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:3)
 
 
-**רש"י ד"ה קידש. לישנא דקרא נקיט פן תוקדש.**לכאורה ה"נ להגיה תקדש כדכתיב. ואולי נקיט לישנא דדרשא בקדושין (נ"ו ב) תוקד אש דילפינן מזה דאסור בהנאה:
+**רש"י ד"ה קידש. לישנא דקרא נקיט פן תוקדש.** לכאורה ה"נ להגיה תקדש כדכתיב. ואולי נקיט לישנא דדרשא בקדושין (נ"ו ב) תוקד אש דילפינן מזה דאסור בהנאה:
 
 
 ###### Rashash on Bava Batra 2b:4
@@ -115,7 +115,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:4)
 
 
-**רש"י ד"ה וטעמא דרצו. ולקמן פריך כשרצו מאי הוה כו'.**לפנינו שם לא פריך אלא ללישנא דפלוגתא ע"ש בתוס'. אבל באמת קושיא ראשונה דשם יפול גם ללישנא דגודא:
+**רש"י ד"ה וטעמא דרצו. ולקמן פריך כשרצו מאי הוה כו'.** לפנינו שם לא פריך אלא ללישנא דפלוגתא ע"ש בתוס'. אבל באמת קושיא ראשונה דשם יפול גם ללישנא דגודא:
 
 
 ###### Rashash on Bava Batra 2b:5
@@ -123,7 +123,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:5)
 
 
-**תד"ה וחייב**(בסופו). ועוד כו' במזיד דוקא ה"ל להתחייב. עמש"כ בכלאים פ"ז מ"ה:
+**תד"ה וחייב** (בסופו). ועוד כו' במזיד דוקא ה"ל להתחייב. עמש"כ בכלאים פ"ז מ"ה:
 
 
 ###### Rashash on Bava Batra 2b:6
@@ -131,7 +131,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:6)
 
 
-**תד"ה גנה. וא"ת ולמ"ד כו' דאפי' בחצר כו' כ"ש בגנה.**אבל הרא"ש ונ"י כתבו דלמ"ד הז"ר שמיה היזק חצר עדיף מגנה דאפי' במקום שנהגו שלא לגדור מחייבין אותו:
+**תד"ה גנה. וא"ת ולמ"ד כו' דאפי' בחצר כו' כ"ש בגנה.** אבל הרא"ש ונ"י כתבו דלמ"ד הז"ר שמיה היזק חצר עדיף מגנה דאפי' במקום שנהגו שלא לגדור מחייבין אותו:
 
 
 ###### Rashash on Bava Batra 2b:7
@@ -139,7 +139,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:7)
 
 
-**תד"ה הזיקא. ורשב"ג אע"ג כו' מ"מ כו'.**לכאורה ה"נ דדלת אינה משום הז"ר אלא משום שמירה דומיא דדלתים לעיר. וי"ל דדעתם ז"ל דא"כ הל"ל גם בריח כמו בעיר. אבל בתוס' הביאוה הרי"ף והרא"ש איתא גם בחצר נגר ומנעול ועי' סמ"ע ר"ס קס"א:
+**תד"ה הזיקא. ורשב"ג אע"ג כו' מ"מ כו'.** לכאורה ה"נ דדלת אינה משום הז"ר אלא משום שמירה דומיא דדלתים לעיר. וי"ל דדעתם ז"ל דא"כ הל"ל גם בריח כמו בעיר. אבל בתוס' הביאוה הרי"ף והרא"ש איתא גם בחצר נגר ומנעול ועי' סמ"ע ר"ס קס"א:
 
 
 ###### Rashash on Bava Batra 2b:8
@@ -147,7 +147,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/2b:8)
 
 
-**תד"ה שאני. תימה כו'.**לכאורה איכא למימר דשם מיירי ברצו:
+**תד"ה שאני. תימה כו'.** לכאורה איכא למימר דשם מיירי ברצו:
 
 
 
@@ -166,7 +166,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/3a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/3a:2)
 
 
-**תד"ה ארבע. טפי**(ר"ל יותר מגובה ד"א) אפורתא (ר"ל אפחות טובא מרוחב ה"ט):
+**תד"ה ארבע. טפי** (ר"ל יותר מגובה ד"א) אפורתא (ר"ל אפחות טובא מרוחב ה"ט):
 
 
 
@@ -193,7 +193,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/3b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/3b:3)
 
 
-**רש"י ד"ה משום פשיעותא. דילמא מתרמי אונס.**עמש"כ בשבת (כ"א):
+**רש"י ד"ה משום פשיעותא. דילמא מתרמי אונס.** עמש"כ בשבת (כ"א):
 
 
 ###### Rashash on Bava Batra 3b:4
@@ -209,7 +209,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/3b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/3b:5)
 
 
-**תד"ה מכלל. וא"ת כו'.**לע"ד י"ל דהדיקא נמי אינו רק לאכוחי דיש תרי מיני ליבני וא"כ ליכא למיפשט דא"ל דאיכא זוטרתי:
+**תד"ה מכלל. וא"ת כו'.** לע"ד י"ל דהדיקא נמי אינו רק לאכוחי דיש תרי מיני ליבני וא"כ ליכא למיפשט דא"ל דאיכא זוטרתי:
 
 
 
@@ -252,7 +252,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4a:5)
 
 
-**רש"י ד"ה ודפנא. ערמונים שקורין לו"ר כו'.**סותר א"ע למה שפי' בר"ה (כ"ג) ד"ה ערי וד"ה דולבי וע' סוכה (ל"ב ב) בפירושו ד"ה דולבא:
+**רש"י ד"ה ודפנא. ערמונים שקורין לו"ר כו'.** סותר א"ע למה שפי' בר"ה (כ"ג) ד"ה ערי וד"ה דולבי וע' סוכה (ל"ב ב) בפירושו ד"ה דולבא:
 
 
 ###### Rashash on Bava Batra 4a:6
@@ -260,7 +260,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4a:6)
 
 
-**רש"י ד"ה מכפייה. וכן מחזה אל מחזה כו'.**כצ"ל:
+**רש"י ד"ה מכפייה. וכן מחזה אל מחזה כו'.** כצ"ל:
 
 
 
@@ -271,7 +271,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:1)
 
 
-**גמרא א"ל לא צריכא דקדים כו'.**הנ"י העתיק דילמא קדים כו' והוא יותר נכון:
+**גמרא א"ל לא צריכא דקדים כו'.** הנ"י העתיק דילמא קדים כו' והוא יותר נכון:
 
 
 ###### Rashash on Bava Batra 4b:2
@@ -279,7 +279,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:2)
 
 
-**רש"י ד"ה סינופי ירכי. ור"ח פי' כו' וזהו לשון סניפין.**נראה דיכוון להא דאיתא במנחות (צ"ו) במשנה סניפין של זהב כו' וכן שם בגמרא (צ"ד ב) ע"ש:
+**רש"י ד"ה סינופי ירכי. ור"ח פי' כו' וזהו לשון סניפין.** נראה דיכוון להא דאיתא במנחות (צ"ו) במשנה סניפין של זהב כו' וכן שם בגמרא (צ"ד ב) ע"ש:
 
 
 ###### Rashash on Bava Batra 4b:3
@@ -287,7 +287,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:3)
 
 
-**רש"י ד"ה אלא בשטרא. ואם עשוהו שנים יעידו עדים כו'.**תימה דלמה נצרך שטר כלל וכקושיית רבא מפרזיקא ותירוצא דר"א שם לא יעלה הכא:
+**רש"י ד"ה אלא בשטרא. ואם עשוהו שנים יעידו עדים כו'.** תימה דלמה נצרך שטר כלל וכקושיית רבא מפרזיקא ותירוצא דר"א שם לא יעלה הכא:
 
 
 ###### Rashash on Bava Batra 4b:4
@@ -303,7 +303,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/4b:5)
 
 
-**רש"י ד"ה דת"ק סבר. שכבר יצא מהם זכאי בב"ד כו'.**ביבמות (ל"ז ב) יש פלוגתא דאמוראי בכה"ג. ודוקא בב"ד קאמר ר"ל שכבר היה דין ביניהם וב"ד פטרוהו כדהתם ע"ש. ולכן מה שהקשה הגה"ה שבתוס' לק"מ:
+**רש"י ד"ה דת"ק סבר. שכבר יצא מהם זכאי בב"ד כו'.** ביבמות (ל"ז ב) יש פלוגתא דאמוראי בכה"ג. ודוקא בב"ד קאמר ר"ל שכבר היה דין ביניהם וב"ד פטרוהו כדהתם ע"ש. ולכן מה שהקשה הגה"ה שבתוס' לק"מ:
 
 
 
@@ -314,7 +314,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5a:1)
 
 
-**תד"ה הגהה. וקשה דמנלן כו'.**דהא דדייק בתחילת הסוגיא הא רביעית מחייבין אותו. השתא דקאמר דבעמד ניקף מודה ת"ק דמגלגלין עליו את הכל. י"ל דמש"ה לא קאמר נמי דגדר את הרביעית:
+**תד"ה הגהה. וקשה דמנלן כו'.** דהא דדייק בתחילת הסוגיא הא רביעית מחייבין אותו. השתא דקאמר דבעמד ניקף מודה ת"ק דמגלגלין עליו את הכל. י"ל דמש"ה לא קאמר נמי דגדר את הרביעית:
 
 
 ###### Rashash on Bava Batra 5a:2
@@ -322,7 +322,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5a:2)
 
 
-**תד"ה ואי. מדל"ק ואי לא מגבינא לאפדנא ממך.**(ר"ל כמו שאמר בב"ק י"ב) ובכתובות (נ' ב) או מחינא לך כו' כמו שאמר (שם צ"א):
+**תד"ה ואי. מדל"ק ואי לא מגבינא לאפדנא ממך.** (ר"ל כמו שאמר בב"ק י"ב) ובכתובות (נ' ב) או מחינא לך כו' כמו שאמר (שם צ"א):
 
 
 
@@ -333,7 +333,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5b:1)
 
 
-**גמרא כי היכי דלא ליטרדן.**כה"ג בב"מ (ס"ו ב):
+**גמרא כי היכי דלא ליטרדן.** כה"ג בב"מ (ס"ו ב):
 
 
 ###### Rashash on Bava Batra 5b:2
@@ -357,7 +357,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/5b:4)
 
 
-**תד"ה ואפילו**(בסופו). מ"מ גם לדידן מוכח דלא קיימא לן כר"ל אלא בתלת. כעת ל"מ מקור לזה:
+**תד"ה ואפילו** (בסופו). מ"מ גם לדידן מוכח דלא קיימא לן כר"ל אלא בתלת. כעת ל"מ מקור לזה:
 
 
 
@@ -376,7 +376,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/6a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/6a:2)
 
 
-**רש"י ד"ה אפריזא. ובלשון משנה קרוי מלטיסין.**נראה דכוון להא דב"ק (ר"ד ס"ז) צלעות הבית אלו המלטותין כ"ה גי' הערוך בערך מלטס. ופרש"י דהתם סותר קצת לדהכא:
+**רש"י ד"ה אפריזא. ובלשון משנה קרוי מלטיסין.** נראה דכוון להא דב"ק (ר"ד ס"ז) צלעות הבית אלו המלטותין כ"ה גי' הערוך בערך מלטס. ופרש"י דהתם סותר קצת לדהכא:
 
 
 ###### Rashash on Bava Batra 6a:3
@@ -384,7 +384,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/6a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/6a:3)
 
 
-**רש"י ד"ה תוס' אחזיק להורדי. ובשעה א' שמשתמש בפניו כו'.**כצ"ל:
+**רש"י ד"ה תוס' אחזיק להורדי. ובשעה א' שמשתמש בפניו כו'.** כצ"ל:
 
 
 
@@ -411,7 +411,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/6b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/6b:3)
 
 
-**רש"י ד"ה תוס'. ומדלא מיחה**(בסופו) לצורך כל ימות החג שבכל השנים. כצ"ל:
+**רש"י ד"ה תוס'. ומדלא מיחה** (בסופו) לצורך כל ימות החג שבכל השנים. כצ"ל:
 
 
 
@@ -422,7 +422,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/7a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/7a:1)
 
 
-**גמרא נהי דעלו להדדי דמי כו' והורדי.**כ"נ דצ"ל וכמש"כ לעיל (ג' ב') וכ"ה בהרי"ף ורא"ש:
+**גמרא נהי דעלו להדדי דמי כו' והורדי.** כ"נ דצ"ל וכמש"כ לעיל (ג' ב') וכ"ה בהרי"ף ורא"ש:
 
 
 ###### Rashash on Bava Batra 7a:2
@@ -430,7 +430,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/7a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/7a:2)
 
 
-**תד"ה איספלידא. מדקאמר נהי דעלו כו'.**כצ"ל:
+**תד"ה איספלידא. מדקאמר נהי דעלו כו'.** כצ"ל:
 
 
 
@@ -449,7 +449,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/7b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/7b:2)
 
 
-**רש"י ד"ה האחין. והי' אביו רגיל ליכנס כו'.**כצ"ל ומה שבינתיים למחוק וכן ליתא ברש"י שברי"ף:
+**רש"י ד"ה האחין. והי' אביו רגיל ליכנס כו'.** כצ"ל ומה שבינתיים למחוק וכן ליתא ברש"י שברי"ף:
 
 
 ###### Rashash on Bava Batra 7b:3
@@ -484,7 +484,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/8a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/8a:2)
 
 
-**רש"י ד"ה מנדה. על אנשי כנה"ג.**עי' במקרא דלא עליהם נאמר. ובע"י הגי' כשעלו אכנה"ג:
+**רש"י ד"ה מנדה. על אנשי כנה"ג.** עי' במקרא דלא עליהם נאמר. ובע"י הגי' כשעלו אכנה"ג:
 
 
 ###### Rashash on Bava Batra 8a:3
@@ -508,7 +508,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/8a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/8a:5)
 
 
-**תד"ה לא שליט. למירמא עליהם.**כצ"ל:
+**תד"ה לא שליט. למירמא עליהם.** כצ"ל:
 
 
 
@@ -527,7 +527,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/8b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/8b:2)
 
 
-**תד"ה אכפיה. וגבי צדקה כתיב כו' כי בגלל הדבר הזה וגו'.**לעד"נ דבגלל וגו' לא קאי רק על ולא ירע לבבך וגו' דסמיך ליה והזה למעוטי אתי דלא קאי על נתן תתן לו [אח"ז מצאתי כן להמל"מ בפ"ג מה' עבדים הי"ד] :
+**תד"ה אכפיה. וגבי צדקה כתיב כו' כי בגלל הדבר הזה וגו'.** לעד"נ דבגלל וגו' לא קאי רק על ולא ירע לבבך וגו' דסמיך ליה והזה למעוטי אתי דלא קאי על נתן תתן לו [אח"ז מצאתי כן להמל"מ בפ"ג מה' עבדים הי"ד] :
 
 
 
@@ -557,7 +557,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/9b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/9b:1)
 
 
-**גמרא ואילו בעושי צדקה כתיב מתן וגו' ושוחד בחיק חמה עזה.**כ"ה גי' מהרש"ל. ונראה דכוון בזה ליישב מה שנדחק המהרש"א בח"א איך מוכח דפליג אדרי"צ. ובהגהתו מוכח שפיר דר"א ס"ל דחימה נמי כופה מדמסיים עלה ג"כ הא דושוחד כו':
+**גמרא ואילו בעושי צדקה כתיב מתן וגו' ושוחד בחיק חמה עזה.** כ"ה גי' מהרש"ל. ונראה דכוון בזה ליישב מה שנדחק המהרש"א בח"א איך מוכח דפליג אדרי"צ. ובהגהתו מוכח שפיר דר"א ס"ל דחימה נמי כופה מדמסיים עלה ג"כ הא דושוחד כו':
 
 
 ###### Rashash on Bava Batra 9b:2
@@ -565,7 +565,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/9b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/9b:2)
 
 
-רש"י ד"ה בימי (כצ"ל) **ספורו. איתקש למת לטמא אף באהל.**לשון הספרי פרשה בהעלותך מה המת מטמא באהל אף מצורע מטמא בביאה וע' בפ"א דכלים מ"ד ובר"ש. ולשון רש"י אינו מדויק:
+רש"י ד"ה בימי (כצ"ל) **ספורו. איתקש למת לטמא אף באהל.** לשון הספרי פרשה בהעלותך מה המת מטמא באהל אף מצורע מטמא בביאה וע' בפ"א דכלים מ"ד ובר"ש. ולשון רש"י אינו מדויק:
 
 
 ###### Rashash on Bava Batra 9b:3
@@ -573,7 +573,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/9b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/9b:3)
 
 
-**תד"ה מה. ולא גמרה מהיקשא.**לישנא דהיקשא ל"ד אלא ר"ל בגז"ש או במה מצינו:
+**תד"ה מה. ולא גמרה מהיקשא.** לישנא דהיקשא ל"ד אלא ר"ל בגז"ש או במה מצינו:
 
 
 
@@ -592,7 +592,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10a:2)
 
 
-**שם ארחב"א אמר ריו"ח כתיב לא יועיל וגו'.**כצ"ל:
+**שם ארחב"א אמר ריו"ח כתיב לא יועיל וגו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 10a:3
@@ -600,7 +600,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10a:3)
 
 
-**רש"י ד"ה בעלי אגדה. שהן דרשנין ומושכין אה"ל כו'.**כצ"ל:
+**רש"י ד"ה בעלי אגדה. שהן דרשנין ומושכין אה"ל כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 10a:4
@@ -608,7 +608,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10a:4)
 
 
-**רש"י ד"ה פש גבייהו. ער"ה.**הרש"א בח"א הגיה עי"כ:
+**רש"י ד"ה פש גבייהו. ער"ה.** הרש"א בח"א הגיה עי"כ:
 
 
 
@@ -619,7 +619,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10b:1)
 
 
-**גמרא אר"ג עדיין אנו צריכין למודעי.**שבת (נ"ה ב) מגילה (ט"ו ב):
+**גמרא אר"ג עדיין אנו צריכין למודעי.** שבת (נ"ה ב) מגילה (ט"ו ב):
 
 
 ###### Rashash on Bava Batra 10b:2
@@ -627,7 +627,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/10b:2)
 
 
-**רש"י ד"ה יום עברה. ביום הדין משתעי כו'.**עמש"כ בשבת (קי"ח):
+**רש"י ד"ה יום עברה. ביום הדין משתעי כו'.** עמש"כ בשבת (קי"ח):
 
 
 
@@ -665,7 +665,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:2)
 
 
-**רש"י ד"ה אכסדרה. שיש לו מה"פ לחצר.**ר"ל דהאכסדרה היא לפני פתח הבית והיא פתוחה לחצר. ועי' ברש"י שברי"ף ג"א:
+**רש"י ד"ה אכסדרה. שיש לו מה"פ לחצר.** ר"ל דהאכסדרה היא לפני פתח הבית והיא פתוחה לחצר. ועי' ברש"י שברי"ף ג"א:
 
 
 ###### Rashash on Bava Batra 11b:3
@@ -673,7 +673,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:3)
 
 
-[שם רש"י ד"ה אכסדרא דבי רב. שמוקפת חלונות. **ובד"ה אכסדרא רומייתא ודפנות נמוכות כו'.**ובמנחות (ל"ג ב') פי' להיפך ע"ש] :
+[שם רש"י ד"ה אכסדרא דבי רב. שמוקפת חלונות. **ובד"ה אכסדרא רומייתא ודפנות נמוכות כו'.** ובמנחות (ל"ג ב') פי' להיפך ע"ש] :
 
 
 ###### Rashash on Bava Batra 11b:4
@@ -681,7 +681,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:4)
 
 
-**רש"י ד"ה ל"מ קרויו. שא"ד לתת כלים בחצי שאינו מקורה.**כצ"ל:
+**רש"י ד"ה ל"מ קרויו. שא"ד לתת כלים בחצי שאינו מקורה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 11b:5
@@ -689,7 +689,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:5)
 
 
-**רש"י ד"ה של"פ פצימיו. כשנסתם פתחו לא סלק כו'.**כצ"ל:
+**רש"י ד"ה של"פ פצימיו. כשנסתם פתחו לא סלק כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 11b:6
@@ -697,7 +697,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/11b:6)
 
 
-**תד"ה הכא. ולכך קאמר שמואל באכסדרה בבקעה כו'.**כצ"ל:
+**תד"ה הכא. ולכך קאמר שמואל באכסדרה בבקעה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 11b:7
@@ -743,7 +743,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:2)
 
 
-**שם ואמר ר' אבדימי דמ"ח כו'.**כצ"ל בו':
+**שם ואמר ר' אבדימי דמ"ח כו'.** כצ"ל בו':
 
 
 ###### Rashash on Bava Batra 12b:3
@@ -759,7 +759,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:4)
 
 
-**תד"ה כגון**(בסופו). דהוה זה לא נהנה כו'. כצ"ל:
+**תד"ה כגון** (בסופו). דהוה זה לא נהנה כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 12b:5
@@ -767,7 +767,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:5)
 
 
-**תד"ה מעלינן. ויטול כל אחד שדה שלם.**כצ"ל:
+**תד"ה מעלינן. ויטול כל אחד שדה שלם.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 12b:6
@@ -775,7 +775,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/12b:6)
 
 
-**בא"ד וכן יל"פ תרתי ארעתא אחד נגרא.**כצ"ל:
+**בא"ד וכן יל"פ תרתי ארעתא אחד נגרא.** כצ"ל:
 
 
 
@@ -818,7 +818,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13a:5)
 
 
-**תד"ה שנאמר. וחציה שפחה כו' דלא כפו את רבה כו' הא דלא כפו אותו כו'.**כצ"ל:
+**תד"ה שנאמר. וחציה שפחה כו' דלא כפו את רבה כו' הא דלא כפו אותו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 13a:6
@@ -826,7 +826,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13a:6)
 
 
-**תד"ה כופין. וא"ת כו' ליתי עשה דפו"ר וידחה ל"ת דל"י קדש.**ע"כ כוונתם שישא ב"ח. דבשפחה אינו מקיים המ"ע כמ"ש לעיל. וא"כ הל"ל ל"ת דלא תהיה קדשה. ונ"ל דבל"י קדש נכלל ג"כ איסור עבד בב"ח דכל שאין קדושין תופסין מיקרי קדשות ובל"ת קדשה נכלל איסור ב"ח בשפחה אלא דהראשון הוא אזהרה עליו והשני עליה:
+**תד"ה כופין. וא"ת כו' ליתי עשה דפו"ר וידחה ל"ת דל"י קדש.** ע"כ כוונתם שישא ב"ח. דבשפחה אינו מקיים המ"ע כמ"ש לעיל. וא"כ הל"ל ל"ת דלא תהיה קדשה. ונ"ל דבל"י קדש נכלל ג"כ איסור עבד בב"ח דכל שאין קדושין תופסין מיקרי קדשות ובל"ת קדשה נכלל איסור ב"ח בשפחה אלא דהראשון הוא אזהרה עליו והשני עליה:
 
 
 
@@ -869,7 +869,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13b:5)
 
 
-**שם וי"א לא ה"ל אלא אחד כו'.**הב"ח הגיה וחכ"א ול"נ יותר להגיה אמרו לו עי' ב"מ (ס"ג):
+**שם וי"א לא ה"ל אלא אחד כו'.** הב"ח הגיה וחכ"א ול"נ יותר להגיה אמרו לו עי' ב"מ (ס"ג):
 
 
 ###### Rashash on Bava Batra 13b:6
@@ -885,7 +885,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13b:7)
 
 
-**תד"ה מדביק. אע"פ כו' כשהן מדובקין יחד אינו גנאי.**לכאורה לפ"ז יקשה הא דאמרי' במגילה (כ"ז) אהא דמניחין תורה ע"ג תורה ש"ה דל"א דאלת"ה מיכרך היכי כרכינן והא קיתיב דפא אחבריה. ומאי ראיה היא זו דהתם שאני שהן מדובקין יחד. ונ"ל דכוונת התוס' דכיון דמדובקין יחד ה"ל כקדושה אחת (ע"ד דאמרי' בשבת (מ"ח ב) כל המחובר לו ה"ה כמוהו ועי' בפכ"ח דכלים מ"ז) וכן לשון הרמב"ם בספ"ז מה' ס"ת כרך זה שיש בו תנ"כ אין קדושתו כקדושת ס"ת אלא כחומש כו' ולשון הטוש"ע בסי' רפ"ג ואין קדושתם כו' משמע דכולו קדושה אחת היא אבל אי אמרינן דאפי' בקדושה אחת ממש אסור לא מהני מידי מה שמדובקין יחד:
+**תד"ה מדביק. אע"פ כו' כשהן מדובקין יחד אינו גנאי.** לכאורה לפ"ז יקשה הא דאמרי' במגילה (כ"ז) אהא דמניחין תורה ע"ג תורה ש"ה דל"א דאלת"ה מיכרך היכי כרכינן והא קיתיב דפא אחבריה. ומאי ראיה היא זו דהתם שאני שהן מדובקין יחד. ונ"ל דכוונת התוס' דכיון דמדובקין יחד ה"ל כקדושה אחת (ע"ד דאמרי' בשבת (מ"ח ב) כל המחובר לו ה"ה כמוהו ועי' בפכ"ח דכלים מ"ז) וכן לשון הרמב"ם בספ"ז מה' ס"ת כרך זה שיש בו תנ"כ אין קדושתו כקדושת ס"ת אלא כחומש כו' ולשון הטוש"ע בסי' רפ"ג ואין קדושתם כו' משמע דכולו קדושה אחת היא אבל אי אמרינן דאפי' בקדושה אחת ממש אסור לא מהני מידי מה שמדובקין יחד:
 
 
 ###### Rashash on Bava Batra 13b:8
@@ -893,7 +893,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/13b:8)
 
 
-**תד"ה ומסיים. וריצב"א כו' אבל בין חומש לחומש לא יסיים מלמטה כו' אפי' כו'.**ק"ל מהא דא"ר במנחות (רד"ל) הכותב ס"ת כו' גומר אפי' באמצע הדף ומסיק דהיינו בחומשין של ס"ת. ומדקאמר אפי' משמע דבסוף הדף כש"כ דעדיף טפי. וע' בפ"ת ר"ס רע"ג מש"כ בשם תשובה מאהבה:
+**תד"ה ומסיים. וריצב"א כו' אבל בין חומש לחומש לא יסיים מלמטה כו' אפי' כו'.** ק"ל מהא דא"ר במנחות (רד"ל) הכותב ס"ת כו' גומר אפי' באמצע הדף ומסיק דהיינו בחומשין של ס"ת. ומדקאמר אפי' משמע דבסוף הדף כש"כ דעדיף טפי. וע' בפ"ת ר"ס רע"ג מש"כ בשם תשובה מאהבה:
 
 
 ###### Rashash on Bava Batra 13b:9
@@ -952,7 +952,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/14a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/14a:3)
 
 
-**תד"ה בגויל. וכותבין בו במקום שער.**כ"ה בירוש' פ"ק דמגילה ה"ט:
+**תד"ה בגויל. וכותבין בו במקום שער.** כ"ה בירוש' פ"ק דמגילה ה"ט:
 
 
 ###### Rashash on Bava Batra 14a:4
@@ -1011,7 +1011,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/14b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/14b:5)
 
 
-**רש"י ד"ה שיר השירים. נראה בעיני שאמרו לעת זקנתו.**במדרש ש"ה בפסוק א' בסופו איתא דהכל מודים שקהלת בסוף אמרה. ואולי כוונתו רק לאפוקי מדריו"נ שם דשה"ש כתב תחלה (דא"כ ה"ל לאקדומי כאן) אבל לעולם קהלת בסוף אמרה ומאי דאקדמה כאן לשה"ש כבר תירץ זאת בדבור הקודם משום דשניהם ספרי חכמה:
+**רש"י ד"ה שיר השירים. נראה בעיני שאמרו לעת זקנתו.** במדרש ש"ה בפסוק א' בסופו איתא דהכל מודים שקהלת בסוף אמרה. ואולי כוונתו רק לאפוקי מדריו"נ שם דשה"ש כתב תחלה (דא"כ ה"ל לאקדומי כאן) אבל לעולם קהלת בסוף אמרה ומאי דאקדמה כאן לשה"ש כבר תירץ זאת בדבור הקודם משום דשניהם ספרי חכמה:
 
 
 ###### Rashash on Bava Batra 14b:6
@@ -1019,7 +1019,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/14b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/14b:6)
 
 
-**תד"ה תרי. משמע שעם עמודין כו'.**עי' ברא"ש:
+**תד"ה תרי. משמע שעם עמודין כו'.** עי' ברא"ש:
 
 
 
@@ -1046,7 +1046,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:3)
 
 
-**שם מי יתן אפו ויכתבון מלי.**כצ"ל:
+**שם מי יתן אפו ויכתבון מלי.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 15a:4
@@ -1054,7 +1054,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:4)
 
 
-**שם איפה הם רועים.**כצ"ל:
+**שם איפה הם רועים.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 15a:5
@@ -1062,7 +1062,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:5)
 
 
-**רש"י ד"ה כתבו יחזקאל. של"נ נבואה ליכתב בח"ל כו' וכן ס' דניאל כו' וכן מג"א.**מוכח דגם כתובים ל"נ ליכתב בח"ל. וקשה מהא דעזרא כ' ד"ה עד יחוס עצמו ועלה:
+**רש"י ד"ה כתבו יחזקאל. של"נ נבואה ליכתב בח"ל כו' וכן ס' דניאל כו' וכן מג"א.** מוכח דגם כתובים ל"נ ליכתב בח"ל. וקשה מהא דעזרא כ' ד"ה עד יחוס עצמו ועלה:
 
 
 ###### Rashash on Bava Batra 15a:6
@@ -1070,7 +1070,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15a:6)
 
 
-**רש"י ד"ה תניא כמ"ד. כלומר הך כו'.**כצ"ל:
+**רש"י ד"ה תניא כמ"ד. כלומר הך כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 15a:7
@@ -1097,7 +1097,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15b:1)
 
 
-**רש"י ד"ה אימא כמשעה. וכתיב ויחי כו'.**כצ"ל:
+**רש"י ד"ה אימא כמשעה. וכתיב ויחי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 15b:2
@@ -1105,7 +1105,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/15b:2)
 
 
-**תד"ה דור. תימה כו' כל האשכולות.**דהאשכולות היינו אותן שנמסרו להם קבלה מתורה שבע"פ דור אחר דור ובין השופטים היו גם אנשים אשר לא היו ראוים לה עי' בהקדמת הי"ד להרמב"ם:
+**תד"ה דור. תימה כו' כל האשכולות.** דהאשכולות היינו אותן שנמסרו להם קבלה מתורה שבע"פ דור אחר דור ובין השופטים היו גם אנשים אשר לא היו ראוים לה עי' בהקדמת הי"ד להרמב"ם:
 
 
 
@@ -1116,7 +1116,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16a:1)
 
 
-**גמרא ויקחום וגו'. עד זה מדבר כו'.**כצ"ל:
+**גמרא ויקחום וגו'. עד זה מדבר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 16a:2
@@ -1140,7 +1140,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16a:4)
 
 
-**רש"י ד"ה ברא לו תורה.**כצ"ל:
+**רש"י ד"ה ברא לו תורה.** כצ"ל:
 
 
 
@@ -1151,7 +1151,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:1)
 
 
-**גמרא שמכישה בבה"ר ומתרפה ויולדת.**כ"ה בע"י:
+**גמרא שמכישה בבה"ר ומתרפה ויולדת.** כ"ה בע"י:
 
 
 ###### Rashash on Bava Batra 16b:2
@@ -1159,7 +1159,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:2)
 
 
-**שם שנכנסו כולם בשער כאחד.**כ"נ דצ"ל:
+**שם שנכנסו כולם בשער כאחד.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 16b:3
@@ -1167,7 +1167,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:3)
 
 
-**שם ויהי לו שבענה בנים כו'.**כצ"ל:
+**שם ויהי לו שבענה בנים כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 16b:4
@@ -1183,7 +1183,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:5)
 
 
-**רש"י ד"ה שאין אדם נתפס. לא אמר לו ברשע ידבר.**כצ"ל. ובע"י ליתא כלל לא השני:
+**רש"י ד"ה שאין אדם נתפס. לא אמר לו ברשע ידבר.** כצ"ל. ובע"י ליתא כלל לא השני:
 
 
 ###### Rashash on Bava Batra 16b:6
@@ -1191,7 +1191,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:6)
 
 
-**רש"י ד"ה רבייה. שממהרת להיות לה זרע.**כצ"ל. וע' סנהדרין (ס"ט ב):
+**רש"י ד"ה רבייה. שממהרת להיות לה זרע.** כצ"ל. וע' סנהדרין (ס"ט ב):
 
 
 ###### Rashash on Bava Batra 16b:7
@@ -1207,7 +1207,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/16b:8)
 
 
-**תד"ה ככוחלא. הא דמייתי תקרעי בפוך כו'.**כצ"ל בל"ו וכן לקמן:
+**תד"ה ככוחלא. הא דמייתי תקרעי בפוך כו'.** כצ"ל בל"ו וכן לקמן:
 
 
 
@@ -1218,7 +1218,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/17a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/17a:1)
 
 
-**רש"י ד"ה מערה. מקורה בקירוי.**והיא מרובעת כדאיתא בב"ק (נ' ב'):
+**רש"י ד"ה מערה. מקורה בקירוי.** והיא מרובעת כדאיתא בב"ק (נ' ב'):
 
 
 ###### Rashash on Bava Batra 17a:2
@@ -1253,7 +1253,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/17b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/17b:3)
 
 
-**רש"י ד"ה ה"ג בא בידים. והאי דנקיט בא בידים כו'.**כצ"ל:
+**רש"י ד"ה ה"ג בא בידים. והאי דנקיט בא בידים כו'.** כצ"ל:
 
 
 
@@ -1307,7 +1307,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/18b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/18b:1)
 
 
-**רש"י ד"ה ואי לא. ואית ליה לר"י כו'.**כצ"ל בו':
+**רש"י ד"ה ואי לא. ואית ליה לר"י כו'.** כצ"ל בו':
 
 
 ###### Rashash on Bava Batra 18b:2
@@ -1315,7 +1315,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/18b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/18b:2)
 
 
-**תד"ה לגלוגי. פי' הקונט' כו'.**הוא לקמן (כ"ה ב):
+**תד"ה לגלוגי. פי' הקונט' כו'.** הוא לקמן (כ"ה ב):
 
 
 ###### Rashash on Bava Batra 18b:3
@@ -1323,7 +1323,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/18b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/18b:3)
 
 
-**תד"ה ואי לא. מ"מ קצת שלא כהוגן עושה גם כו'.**כצ"ל בלא ו':
+**תד"ה ואי לא. מ"מ קצת שלא כהוגן עושה גם כו'.** כצ"ל בלא ו':
 
 
 
@@ -1350,7 +1350,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19a:3)
 
 
-**שם ותיפוק ליה משום מיא.**עפרש"י. ולעד"נ דהקושיא קאי אשינויא בחורש לאילנות והמה דרך להשקותם אפי' בשדה הבעל עי' ריש מו"ק ברש"י ותוס' בד"ה מושכין:
+**שם ותיפוק ליה משום מיא.** עפרש"י. ולעד"נ דהקושיא קאי אשינויא בחורש לאילנות והמה דרך להשקותם אפי' בשדה הבעל עי' ריש מו"ק ברש"י ותוס' בד"ה מושכין:
 
 
 ###### Rashash on Bava Batra 19a:4
@@ -1358,7 +1358,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19a:4)
 
 
-**רש"י ד"ה משום דמשתכי**(כצ"ל ומלת הנך למחוק). ובכ"מ שמעתיו שמעלה חלודה. ר"ל אבל כאן א"א לפרש כן דמאי חלודה שייכא בקדירת חרס. וכ"מ בתוס' שכן כוונתו ודלא כתוי"ט שהבינו דרוצה לפרש הכא כן:
+**רש"י ד"ה משום דמשתכי** (כצ"ל ומלת הנך למחוק). ובכ"מ שמעתיו שמעלה חלודה. ר"ל אבל כאן א"א לפרש כן דמאי חלודה שייכא בקדירת חרס. וכ"מ בתוס' שכן כוונתו ודלא כתוי"ט שהבינו דרוצה לפרש הכא כן:
 
 
 ###### Rashash on Bava Batra 19a:5
@@ -1385,7 +1385,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19b:2)
 
 
-**תד"ה ותיפוק. דאפילו בידות האוכלין מוכח בפ"ק דסוכה כו'.**כצ"ל:
+**תד"ה ותיפוק. דאפילו בידות האוכלין מוכח בפ"ק דסוכה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 19b:3
@@ -1393,7 +1393,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/19b:3)
 
 
-**תד"ה רואין. ומיהו בפי"מ מצא ר"י כו' ומטעמא דל"ח אהל כו'.**כצ"ל:
+**תד"ה רואין. ומיהו בפי"מ מצא ר"י כו' ומטעמא דל"ח אהל כו'.** כצ"ל:
 
 
 
@@ -1420,7 +1420,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20a:3)
 
 
-**רש"י ד"ה באפרזתא. והוא סם המות לבהמה.**ב"ק (מ"ז ב):
+**רש"י ד"ה באפרזתא. והוא סם המות לבהמה.** ב"ק (מ"ז ב):
 
 
 ###### Rashash on Bava Batra 20a:4
@@ -1428,7 +1428,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20a:4)
 
 
-**תד"ה בחבית. ונראה לר"ת כו' ועוד אור"י כו'.**ע' מה שתמהתי ע"ד בפ"ג דאהלות מ"ז:
+**תד"ה בחבית. ונראה לר"ת כו' ועוד אור"י כו'.** ע' מה שתמהתי ע"ד בפ"ג דאהלות מ"ז:
 
 
 ###### Rashash on Bava Batra 20a:5
@@ -1444,7 +1444,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20a:6)
 
 
-**תד"ה כולן. ונימסין כמים.**כצ"ל בכ':
+**תד"ה כולן. ונימסין כמים.** כצ"ל בכ':
 
 
 ###### Rashash on Bava Batra 20a:7
@@ -1487,7 +1487,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:2)
 
 
-**רש"י ד"ה מלח סדומית.**עגה"ש. וכבר קדמו בזה בנו"ב מ"ת חאו"ח סי' נ"ז. והבה"ז במנחות (כ"א) עמד ג"כ בזה ובביאור מלת איסתרוקנית עמ"ש שם בביצה בס"ד:
+**רש"י ד"ה מלח סדומית.** עגה"ש. וכבר קדמו בזה בנו"ב מ"ת חאו"ח סי' נ"ז. והבה"ז במנחות (כ"א) עמד ג"כ בזה ובביאור מלת איסתרוקנית עמ"ש שם בביצה בס"ד:
 
 
 ###### Rashash on Bava Batra 20b:3
@@ -1495,7 +1495,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:3)
 
 
-**רש"י ד"ה שני צבורי. ומניח שני ראשי קורת המבוי.**כצ"ל בלא ו' הריבוי:
+**רש"י ד"ה שני צבורי. ומניח שני ראשי קורת המבוי.** כצ"ל בלא ו' הריבוי:
 
 
 ###### Rashash on Bava Batra 20b:4
@@ -1511,7 +1511,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:5)
 
 
-**בא"ד וכן עץ אשר מפוח של נפחים סומך כו'.**כצ"ל וכ"ה בערוך שם:
+**בא"ד וכן עץ אשר מפוח של נפחים סומך כו'.** כצ"ל וכ"ה בערוך שם:
 
 
 ###### Rashash on Bava Batra 20b:6
@@ -1519,7 +1519,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/20b:6)
 
 
-**בא"ד כדתנן במס' זבים כו' של ריחיים של יד.**כצ"ל בלא ו':
+**בא"ד כדתנן במס' זבים כו' של ריחיים של יד.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 20b:7
@@ -1578,7 +1578,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/21a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/21a:3)
 
 
-**בא"ד כמו שפר"ח ס"מ כותב שטרות.**כצ"ל:
+**בא"ד כמו שפר"ח ס"מ כותב שטרות.** כצ"ל:
 
 
 
@@ -1589,7 +1589,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/21b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/21b:1)
 
 
-**רש"י ד"ה שתלא. נוטע כרמים למחצה.**כצ"ל:
+**רש"י ד"ה שתלא. נוטע כרמים למחצה.** כצ"ל:
 
 
 
@@ -1627,7 +1627,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/22b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/22b:3)
 
 
-**רש"י ד"ה מן הצד. דהכא ליכא למיחש לדוושא דההוא פורתא.**וק"ל דכיון דהכותל יהיה מפסיק הלוכם ויצטרכו להקיפו בהגיעם שמה ודאי לא ילכו כלל סמוך לכותל הישן אלא להלאה כנגד כלות הכותל החדש וכש"כ למאי דמוקי למתניתין בשתי רוחות מי פתי יסור הנה ללכת שוב ביניהם ויצטרך להקיף גם הכותל הב'. ולעד"נ לפרש כיון דאין הדרך צר אלא כדי עובי הכותל (ובמתניתין ב' עובי הכותלים) דחקי דרך שם ולא ממנעי ומצינו בעירובין (ה') דאפי' בפרצת ג"ט עיילי היכא דממעטי בהילוכא ע"ש:
+**רש"י ד"ה מן הצד. דהכא ליכא למיחש לדוושא דההוא פורתא.** וק"ל דכיון דהכותל יהיה מפסיק הלוכם ויצטרכו להקיפו בהגיעם שמה ודאי לא ילכו כלל סמוך לכותל הישן אלא להלאה כנגד כלות הכותל החדש וכש"כ למאי דמוקי למתניתין בשתי רוחות מי פתי יסור הנה ללכת שוב ביניהם ויצטרך להקיף גם הכותל הב'. ולעד"נ לפרש כיון דאין הדרך צר אלא כדי עובי הכותל (ובמתניתין ב' עובי הכותלים) דחקי דרך שם ולא ממנעי ומצינו בעירובין (ה') דאפי' בפרצת ג"ט עיילי היכא דממעטי בהילוכא ע"ש:
 
 
 ###### Rashash on Bava Batra 22b:4
@@ -1659,7 +1659,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/22b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/22b:7)
 
 
-**תד"ה ז"א. ועוד חילק כו' היינו שבא ההיזק משעת מעשה.**כצ"ל:
+**תד"ה ז"א. ועוד חילק כו' היינו שבא ההיזק משעת מעשה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 22b:8
@@ -1694,7 +1694,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23a:2)
 
 
-**תד"ה בית. דמודו רבנן דבית ד' כורין הוי שגר היונה.**והא דאמרינן לקמן דמישט שייט' עד שלשים ריס עתוי"ט ונ"ל לפרש ע"פ מש"כ התוס' בשבת (מ"ט) בשם המדרש דיונה בשעה שהיא יגיעה פורחת באחת ונוחת באחת. ומלא שגר נקרא כ"ז שהיא פורחת בשתים והוא בבית כור. ואח"כ נעשית יגיעה ופורחת באחת ושייטא עד שלשים ריס ואח"כ חוזרת לשובכה:
+**תד"ה בית. דמודו רבנן דבית ד' כורין הוי שגר היונה.** והא דאמרינן לקמן דמישט שייט' עד שלשים ריס עתוי"ט ונ"ל לפרש ע"פ מש"כ התוס' בשבת (מ"ט) בשם המדרש דיונה בשעה שהיא יגיעה פורחת באחת ונוחת באחת. ומלא שגר נקרא כ"ז שהיא פורחת בשתים והוא בבית כור. ואח"כ נעשית יגיעה ופורחת באחת ושייטא עד שלשים ריס ואח"כ חוזרת לשובכה:
 
 
 
@@ -1705,7 +1705,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23b:1)
 
 
-**רש"י במשנה ד"ה נמצא. בתוך חמשים לשניהן.**בגמרא מסיק דמיירי בחוץ לנ' אמה ובשביל של כרמים (ויותר תמוה לכאורה פי' הרע"ב שפירש ג"כ כפרש"י) וכן מש"כ לקמן בגמרא בד"ה וליזיל דקס"ד כו' אחוץ לנ' אמה כו' לכאורה אינו מדוייק דהא למסקנא נמי הכי קאי. אולם התוס' כ' שם דהמ"ל דמיירי תוך נ"א:
+**רש"י במשנה ד"ה נמצא. בתוך חמשים לשניהן.** בגמרא מסיק דמיירי בחוץ לנ' אמה ובשביל של כרמים (ויותר תמוה לכאורה פי' הרע"ב שפירש ג"כ כפרש"י) וכן מש"כ לקמן בגמרא בד"ה וליזיל דקס"ד כו' אחוץ לנ' אמה כו' לכאורה אינו מדוייק דהא למסקנא נמי הכי קאי. אולם התוס' כ' שם דהמ"ל דמיירי תוך נ"א:
 
 
 ###### Rashash on Bava Batra 23b:2
@@ -1729,7 +1729,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23b:4)
 
 
-**תד"ה רוב. ורב אזיל בתר רובא היכא דהקורבא לא מוכחא אבל כו'.**ותיבות ודלא כר"ח מיותרים כאן וצריך להציגם בסוף השורה:
+**תד"ה רוב. ורב אזיל בתר רובא היכא דהקורבא לא מוכחא אבל כו'.** ותיבות ודלא כר"ח מיותרים כאן וצריך להציגם בסוף השורה:
 
 
 ###### Rashash on Bava Batra 23b:5
@@ -1737,7 +1737,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/23b:5)
 
 
-**תד"ה ביושבת. שקרויה רוכלת העמים.**עמש"כ ע"ד בב"ק שם:
+**תד"ה ביושבת. שקרויה רוכלת העמים.** עמש"כ ע"ד בב"ק שם:
 
 
 
@@ -1783,7 +1783,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/24b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/24b:1)
 
 
-**רש"י ד"ה דשפוכאי. כדמסיים ואזיל ברברבי כו'.**כצ"ל בד"א:
+**רש"י ד"ה דשפוכאי. כדמסיים ואזיל ברברבי כו'.** כצ"ל בד"א:
 
 
 ###### Rashash on Bava Batra 24b:2
@@ -1799,7 +1799,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/24b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/24b:3)
 
 
-**שם כך מרחיקין ממדלועיו כו'.**כצ"ל וכדבסמוך בשלמא ממקשואיו וע' נ"י. ובזה יובן פרש"י ד"ה מקשואיו וע' פסחים (ו' ב) ובפרש"י ד"ה קישואין:
+**שם כך מרחיקין ממדלועיו כו'.** כצ"ל וכדבסמוך בשלמא ממקשואיו וע' נ"י. ובזה יובן פרש"י ד"ה מקשואיו וע' פסחים (ו' ב) ובפרש"י ד"ה קישואין:
 
 
 ###### Rashash on Bava Batra 24b:4
@@ -1850,7 +1850,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/25a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/25a:5)
 
 
-**רש"י במשנה ד"ה אלא למזרח. לפיכך אינה מביאה הריח לעיר.**כצ"ל:
+**רש"י במשנה ד"ה אלא למזרח. לפיכך אינה מביאה הריח לעיר.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 25a:6
@@ -1858,7 +1858,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/25a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/25a:6)
 
 
-**רש"י ד"ה אתה הוא ה'. בתריה וצבא כו'.**כצ"ל:
+**רש"י ד"ה אתה הוא ה'. בתריה וצבא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 25a:7
@@ -1888,7 +1888,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26a:1)
 
 
-**תד"ה זיקא. ואור"י דלא דמי לאש כו'.**כצ"ל:
+**תד"ה זיקא. ואור"י דלא דמי לאש כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 26a:2
@@ -1904,7 +1904,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26a:3)
 
 
-**רש"י במשנה ד"ה מעמיק וד"ה קוצץ.**צ"ל בד"א וע' לעיל (י"ח) בפי' ד"ה מעמיק:
+**רש"י במשנה ד"ה מעמיק וד"ה קוצץ.** צ"ל בד"א וע' לעיל (י"ח) בפי' ד"ה מעמיק:
 
 
 ###### Rashash on Bava Batra 26a:4
@@ -1920,7 +1920,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26a:5)
 
 
-**רש"י ד"ה שכחת ברי. כך שמו.**ע' סה"ד אות שי"ן בשם שכחת כוונת דבריו:
+**רש"י ד"ה שכחת ברי. כך שמו.** ע' סה"ד אות שי"ן בשם שכחת כוונת דבריו:
 
 
 ###### Rashash on Bava Batra 26a:6
@@ -1955,7 +1955,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:3)
 
 
-**רש"י ד"ה עשר נטיעות וד"ה יונקות.**הד"א וצ"ל וכולו צריך להם:
+**רש"י ד"ה עשר נטיעות וד"ה יונקות.** הד"א וצ"ל וכולו צריך להם:
 
 
 ###### Rashash on Bava Batra 26b:4
@@ -1971,7 +1971,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:5)
 
 
-**תד"ה עד. דאל"ה אין חזקתן מועלת.**כצ"ל:
+**תד"ה עד. דאל"ה אין חזקתן מועלת.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 26b:6
@@ -1987,7 +1987,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:7)
 
 
-**בא"ד היינו מכל הני וההיא דתנן אם האילן קדם ל"י.**כצ"ל וכדלקמן בפירוש ר"ת. אבל עדיין אינו מיושב מה הם כל הני. וכן בפי' ר"ת מה המה הנהו דמייתי הכא:
+**בא"ד היינו מכל הני וההיא דתנן אם האילן קדם ל"י.** כצ"ל וכדלקמן בפירוש ר"ת. אבל עדיין אינו מיושב מה הם כל הני. וכן בפי' ר"ת מה המה הנהו דמייתי הכא:
 
 
 ###### Rashash on Bava Batra 26b:8
@@ -2003,7 +2003,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/26b:9)
 
 
-**תד"ה עשר. וכן נמי אם היו בב"ס יותר מע"נ אין חורשין כו'.**עמש"כ בשביעית על פי' הרא"ש דשם בס"ד:
+**תד"ה עשר. וכן נמי אם היו בב"ס יותר מע"נ אין חורשין כו'.** עמש"כ בשביעית על פי' הרא"ש דשם בס"ד:
 
 
 
@@ -2014,7 +2014,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:1)
 
 
-**רש"י ד"ה וכמה מרובע יתר. ובידך נשארו ס"ו ברוחב ח"א.**מה שנדפס בגליון צ"ל ס"ה הוא טעות נגלה:
+**רש"י ד"ה וכמה מרובע יתר. ובידך נשארו ס"ו ברוחב ח"א.** מה שנדפס בגליון צ"ל ס"ה הוא טעות נגלה:
 
 
 ###### Rashash on Bava Batra 27a:2
@@ -2022,7 +2022,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:2)
 
 
-**תד"ה ה"ג. שהיא יותר ס"ה אמות ושליש כו'.**כצ"ל:
+**תד"ה ה"ג. שהיא יותר ס"ה אמות ושליש כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 27a:3
@@ -2030,7 +2030,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:3)
 
 
-**בא"ד ותמלא צד אחר האורך כו'.**כצ"ל ברי"ש:
+**בא"ד ותמלא צד אחר האורך כו'.** כצ"ל ברי"ש:
 
 
 ###### Rashash on Bava Batra 27a:4
@@ -2038,7 +2038,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:4)
 
 
-**בא"ד שיחסר הרביע שהוספת כו'.**כצ"ל:
+**בא"ד שיחסר הרביע שהוספת כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 27a:5
@@ -2062,7 +2062,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:7)
 
 
-**תד"ה ובוידוי. דלא כתיב במע"ש שיש שם וידוי כו'.**כצ"ל:
+**תד"ה ובוידוי. דלא כתיב במע"ש שיש שם וידוי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 27a:8
@@ -2070,7 +2070,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27a:8)
 
 
-**תד"ה ולכתוב. פי' רשב"ם כו' דאין אונאה לקרקעות כו' וא"נ דנהי כו' ביתר מפלגא יש להן.**באמת דעת הרשב"ם מפורש לקמן (ק"ו) בסוף המשנה דאין להם ביטול מקח אפי' שוה פרוטה במנה וכדעת הרי"ף בפ' הזהב:
+**תד"ה ולכתוב. פי' רשב"ם כו' דאין אונאה לקרקעות כו' וא"נ דנהי כו' ביתר מפלגא יש להן.** באמת דעת הרשב"ם מפורש לקמן (ק"ו) בסוף המשנה דאין להם ביטול מקח אפי' שוה פרוטה במנה וכדעת הרי"ף בפ' הזהב:
 
 
 
@@ -2097,7 +2097,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/27b:3)
 
 
-**תד"ה בדחלולי. שעושים צורות כו'**(כצ"ל). ונ"ל דלפי' ר"ח גרסי' בגמ' ושרי התם ברי"ש פי' וינוח שם:
+**תד"ה בדחלולי. שעושים צורות כו'** (כצ"ל). ונ"ל דלפי' ר"ח גרסי' בגמ' ושרי התם ברי"ש פי' וינוח שם:
 
 
 
@@ -2124,7 +2124,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28a:3)
 
 
-**תד"ה שלשה. דאמרי' בר"ה כל תבואה כו'.**הוא שם (י"ג):
+**תד"ה שלשה. דאמרי' בר"ה כל תבואה כו'.** הוא שם (י"ג):
 
 
 ###### Rashash on Bava Batra 28a:4
@@ -2132,7 +2132,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28a:4)
 
 
-**תד"ה כנס. א"נ לוקטין אותו חצי סיון כו' ומניחין כו'.**כנ"ל דצ"ל. להוסיף תיבת כו' אחר חצי סיון ולמחוק מלת קודם:
+**תד"ה כנס. א"נ לוקטין אותו חצי סיון כו' ומניחין כו'.** כנ"ל דצ"ל. להוסיף תיבת כו' אחר חצי סיון ולמחוק מלת קודם:
 
 
 
@@ -2151,7 +2151,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28b:2)
 
 
-**שם בתלתין יומי כגון אספסתא.**כצ"ל:
+**שם בתלתין יומי כגון אספסתא.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 28b:3
@@ -2167,7 +2167,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/28b:4)
 
 
-**רש"י ד"ה צלף. ונגמר לסוף ג"י.**לפי פרכת הגמ' ה"ל לפרש דנגמר ליום מחר. ואולי היה גירסתו בגמרא בתלתא תלתא יומי:
+**רש"י ד"ה צלף. ונגמר לסוף ג"י.** לפי פרכת הגמ' ה"ל לפרש דנגמר ליום מחר. ואולי היה גירסתו בגמרא בתלתא תלתא יומי:
 
 
 ###### Rashash on Bava Batra 28b:5
@@ -2218,7 +2218,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/29a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/29a:4)
 
 
-**תד"ה אמר מ"ז.**(בע"ב) ור"ת כו' ולא לפלוגי אאביי אתא. ע' ברא"ש שהסבירו יפה:
+**תד"ה אמר מ"ז.** (בע"ב) ור"ת כו' ולא לפלוגי אאביי אתא. ע' ברא"ש שהסבירו יפה:
 
 
 ###### Rashash on Bava Batra 29a:5
@@ -2226,7 +2226,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/29a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/29a:5)
 
 
-**תד"ה אבל. גבי אין מורידין קרוב לנכסי קטן.**כצ"ל:
+**תד"ה אבל. גבי אין מורידין קרוב לנכסי קטן.** כצ"ל:
 
 
 
@@ -2237,7 +2237,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/30a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/30a:1)
 
 
-**ר"ש ד"ה מי לא א"ל קיים שטרך**(בסופו). וכ"פ פי' ר' חנינא כו'. אולי צ"ל חננאל:
+**ר"ש ד"ה מי לא א"ל קיים שטרך** (בסופו). וכ"פ פי' ר' חנינא כו'. אולי צ"ל חננאל:
 
 
 ###### Rashash on Bava Batra 30a:2
@@ -2245,7 +2245,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/30a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/30a:2)
 
 
-**תד"ה לאו. וכן ההיא עובדא דמייתי שם איירי כו'.**כצ"ל:
+**תד"ה לאו. וכן ההיא עובדא דמייתי שם איירי כו'.** כצ"ל:
 
 
 
@@ -2264,7 +2264,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/30b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/30b:2)
 
 
-**ר"ש ד"ה וה"מ**(בסופו). אפי' כי מייתי סהדי בהני אחרונים. ר"ל בדבריו האחרונים וא"צ להג"ה שבגליון:
+**ר"ש ד"ה וה"מ** (בסופו). אפי' כי מייתי סהדי בהני אחרונים. ר"ל בדבריו האחרונים וא"צ להג"ה שבגליון:
 
 
 
@@ -2283,7 +2283,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31a:2)
 
 
-**ר"ש ד"ה עולא. אע"פ שמכחישם קצת כזה כו'.**כצ"ל בכ"ף:
+**ר"ש ד"ה עולא. אע"פ שמכחישם קצת כזה כו'.** כצ"ל בכ"ף:
 
 
 ###### Rashash on Bava Batra 31a:3
@@ -2291,7 +2291,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31a:3)
 
 
-**תד"ה מה. ונאמר שלקחוה**(ר"ל אבותיו) מאבותיו. כצ"ל:
+**תד"ה מה. ונאמר שלקחוה** (ר"ל אבותיו) מאבותיו. כצ"ל:
 
 
 
@@ -2310,7 +2310,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31b:2)
 
 
-**ר"ש ד"ה זו באה. בשאר עדיות כו'.**כצ"ל בבי"ת:
+**ר"ש ד"ה זו באה. בשאר עדיות כו'.** כצ"ל בבי"ת:
 
 
 ###### Rashash on Bava Batra 31b:3
@@ -2318,7 +2318,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31b:3)
 
 
-**ר"ש ד"ה בזמן. שאמרו לא מת כו'.**כצ"ל:
+**ר"ש ד"ה בזמן. שאמרו לא מת כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 31b:4
@@ -2326,7 +2326,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/31b:4)
 
 
-**תד"ה ור"נ**(בסופו). שאומרים קרובים היו ועכשיו נתרחקו. ק"ל דמ"מ נוקי להו אחזקה דהשתא כדאשכחן בכ"מ ועיין בקדושין (ע"ט):
+**תד"ה ור"נ** (בסופו). שאומרים קרובים היו ועכשיו נתרחקו. ק"ל דמ"מ נוקי להו אחזקה דהשתא כדאשכחן בכ"מ ועיין בקדושין (ע"ט):
 
 
 ###### Rashash on Bava Batra 31b:5
@@ -2372,7 +2372,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/33a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/33a:2)
 
 
-**תד"ה אמור**(בסופו). כיון דלאו בני כו'. כצ"ל:
+**תד"ה אמור** (בסופו). כיון דלאו בני כו'. כצ"ל:
 
 
 
@@ -2451,7 +2451,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/36a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/36a:3)
 
 
-**ר"ש ד"ה האי מאן. ועכשיו אם בא אדם כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה האי מאן. ועכשיו אם בא אדם כו'.** כ"נ דצ"ל:
 
 
 
@@ -2470,7 +2470,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/36b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/36b:2)
 
 
-**ר"ש ד"ה פירא רבה. א"נ כגון ירק דגדלין הירקות בחדש א'.**לעיל (כ"ח ב) איתא דאספסתא נגמר בחדש א' אלא דשם מבואר דגם לרי"ש הוה חזקה על ידה וע' תוס' בר"פ ד"ה שלשה חדשים בראשונה:
+**ר"ש ד"ה פירא רבה. א"נ כגון ירק דגדלין הירקות בחדש א'.** לעיל (כ"ח ב) איתא דאספסתא נגמר בחדש א' אלא דשם מבואר דגם לרי"ש הוה חזקה על ידה וע' תוס' בר"פ ד"ה שלשה חדשים בראשונה:
 
 
 ###### Rashash on Bava Batra 36b:3
@@ -2508,7 +2508,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/38b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/38b:1)
 
 
-בסה"ע **ר"ש ד"ה ולמחר וד"ה ואי לא**(דבר"ד הסמוך) צ"ל הד"א:
+בסה"ע **ר"ש ד"ה ולמחר וד"ה ואי לא** (דבר"ד הסמוך) צ"ל הד"א:
 
 
 ###### Rashash on Bava Batra 38b:2
@@ -2516,7 +2516,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/38b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/38b:2)
 
 
-**בסה"ד ופי' הוא כו' לארעאי בגזלנותא.**כצ"ל:
+**בסה"ד ופי' הוא כו' לארעאי בגזלנותא.** כצ"ל:
 
 
 
@@ -2527,7 +2527,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/39a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/39a:1)
 
 
-**ר"ש ד"ה דמתאמרא באפי ג'. ואמר אביי התם דכל מילתא דעבידא לגלויי כו'.**ע"ש דל"א זה הלשון רק מאי קעביד גלויי מילתא בעלמא הוא והוא לכוונה אחרת כדפרש"י שם. גם מה שתמה בהג"ה לקמן דאמאי ל"א דקמיפליגי באביי כו' אינו מובן ואף לפי הבנת הרשב"ם בדבריו:
+**ר"ש ד"ה דמתאמרא באפי ג'. ואמר אביי התם דכל מילתא דעבידא לגלויי כו'.** ע"ש דל"א זה הלשון רק מאי קעביד גלויי מילתא בעלמא הוא והוא לכוונה אחרת כדפרש"י שם. גם מה שתמה בהג"ה לקמן דאמאי ל"א דקמיפליגי באביי כו' אינו מובן ואף לפי הבנת הרשב"ם בדבריו:
 
 
 
@@ -2565,7 +2565,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40a:1)
 
 
-**ר"ש ד"ה הודאה בפני ב'**(בסופו). אפילו הוציא כו' כת"י כו' וא"נ לומר פרעתי. הרי"ף והרא"ש בסוף מכלתין חולקין בזה וס"ל דנאמן לומר פרעתי ועיין בנ"י לקמן בפ' המוכר אה"ב (דף קצ"ב) על הא דשטר כיס היוצא על היתומים:
+**ר"ש ד"ה הודאה בפני ב'** (בסופו). אפילו הוציא כו' כת"י כו' וא"נ לומר פרעתי. הרי"ף והרא"ש בסוף מכלתין חולקין בזה וס"ל דנאמן לומר פרעתי ועיין בנ"י לקמן בפ' המוכר אה"ב (דף קצ"ב) על הא דשטר כיס היוצא על היתומים:
 
 
 ###### Rashash on Bava Batra 40a:2
@@ -2573,7 +2573,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40a:2)
 
 
-**תד"ה קנין**(בסופו). ועוד כו' פשרה ביחיד אע"ג כו'. ראיה זאת תמוה וכבר דחוה בעצמם בסנהדרין שם:
+**תד"ה קנין** (בסופו). ועוד כו' פשרה ביחיד אע"ג כו'. ראיה זאת תמוה וכבר דחוה בעצמם בסנהדרין שם:
 
 
 
@@ -2584,7 +2584,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40b:1)
 
 
-**גמרא אמרה ליה אי כתבת לי כו'.**כצ"ל:
+**גמרא אמרה ליה אי כתבת לי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 40b:2
@@ -2592,7 +2592,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/40b:2)
 
 
-**ר"ש ד"ה האי עובדא דפרדסא. וא"ל כתוב לי שטר מכירה שלא בפני כו'.**דאם יבואו שניהם חושש המחזיק דילמא יחזור בו המערער מהמכירה ושוב לא יוכל לטעון לקוחה היא בידי מקודם ואכלתיה שני חזקה דא"כ למה רצה לשוב לקחתה עוד הפעם. ואף דעביד אינש דזבין דיניה (לעיל ל' ב) מ"מ הוא אינו רוצה להכנס בזה. ועתה לא יוכל לטעון דזבני לדיני ולעולם לקחתיה מקודם דמסתמא יחזיר לו השטר משכנתא והיא כתובה בעדים ויראוה המערער דבמשכנתא אכל לה. אך הרשב"ם כ' בסה"ד והוא לא יתן לבו כו' משמע דאם היה טוען כן היה מועיל וע"כ בלא החזיר לו השטר משכנתא. ואולי כותבין גם שטר משכנתא אפי' אין מלוה עמו. או היה בלא עדים אלא בכ"י לבד. רק די"ל דהוי כחוזר וטוען דמכחיש לגמרי טענתו הראשונה דעכשיו קנאו כפי שטר המכירה ויש לדון בזה:
+**ר"ש ד"ה האי עובדא דפרדסא. וא"ל כתוב לי שטר מכירה שלא בפני כו'.** דאם יבואו שניהם חושש המחזיק דילמא יחזור בו המערער מהמכירה ושוב לא יוכל לטעון לקוחה היא בידי מקודם ואכלתיה שני חזקה דא"כ למה רצה לשוב לקחתה עוד הפעם. ואף דעביד אינש דזבין דיניה (לעיל ל' ב) מ"מ הוא אינו רוצה להכנס בזה. ועתה לא יוכל לטעון דזבני לדיני ולעולם לקחתיה מקודם דמסתמא יחזיר לו השטר משכנתא והיא כתובה בעדים ויראוה המערער דבמשכנתא אכל לה. אך הרשב"ם כ' בסה"ד והוא לא יתן לבו כו' משמע דאם היה טוען כן היה מועיל וע"כ בלא החזיר לו השטר משכנתא. ואולי כותבין גם שטר משכנתא אפי' אין מלוה עמו. או היה בלא עדים אלא בכ"י לבד. רק די"ל דהוי כחוזר וטוען דמכחיש לגמרי טענתו הראשונה דעכשיו קנאו כפי שטר המכירה ויש לדון בזה:
 
 
 
@@ -2603,7 +2603,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/41a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/41a:1)
 
 
-**ר"ש ד"ה והא אחזקי. אלא שתק הרי חזקתי חזקה כו'.**כצ"ל:
+**ר"ש ד"ה והא אחזקי. אלא שתק הרי חזקתי חזקה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 41a:2
@@ -2611,7 +2611,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/41a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/41a:2)
 
 
-**תד"ה שלא כו' פשיטא. ופי' שם בתוס' פי' אחד כו'.**כצ"ל בדלי"ת:
+**תד"ה שלא כו' פשיטא. ופי' שם בתוס' פי' אחד כו'.** כצ"ל בדלי"ת:
 
 
 
@@ -2622,7 +2622,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/41b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/41b:1)
 
 
-**תד"ה אתא. ומסיק דאינהו דאמור כרשב"א משמע דר"י כו'.**כצ"ל ומלת והכא למחוק או דצ"ל דהכא:
+**תד"ה אתא. ומסיק דאינהו דאמור כרשב"א משמע דר"י כו'.** כצ"ל ומלת והכא למחוק או דצ"ל דהכא:
 
 
 
@@ -2649,7 +2649,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/42a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/42a:3)
 
 
-**ר"ש ד"ה והאריסין. אם טוען כו' ואכלתי כל הפירות כו'.**כצ"ל:
+**ר"ש ד"ה והאריסין. אם טוען כו' ואכלתי כל הפירות כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 42a:4
@@ -2657,7 +2657,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/42a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/42a:4)
 
 
-**ר"ש ד"ה אבל בנותן. בפנינו ואומר לו כו'.**כצ"ל. וכ"ה ברש"י שברי"ף:
+**ר"ש ד"ה אבל בנותן. בפנינו ואומר לו כו'.** כצ"ל. וכ"ה ברש"י שברי"ף:
 
 
 
@@ -2676,7 +2676,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/42b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/42b:2)
 
 
-**תד"ה שבח. זיל הב לה מתמרי כו'.**כצ"ל:
+**תד"ה שבח. זיל הב לה מתמרי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 42b:3
@@ -2703,7 +2703,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/43a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/43a:2)
 
 
-**תד"ה אין. לכשתברח ממנו כו'.**כצ"ל:
+**תד"ה אין. לכשתברח ממנו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 43a:3
@@ -2711,7 +2711,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/43a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/43a:3)
 
 
-**תד"ה מפני**(בסופו). א"נ כו' במכיר כו'. לפ"ז לכאורה לא א"ש מאי דמקשה לקמן (מ"ד ב) והאר"פ כו' חוזר עליו כו' דהא ע"כ אף לרב זביד צריך לאוקמי במכיר. אח"ז מצאתי בש"כ סי' ל"ז סקכ"א שהרגיש בזה וע"ש. ולי י"ל דשם קאי לל"ק דאביי בב"ק שם דתרעומות לאו מילתא היא:
+**תד"ה מפני** (בסופו). א"נ כו' במכיר כו'. לפ"ז לכאורה לא א"ש מאי דמקשה לקמן (מ"ד ב) והאר"פ כו' חוזר עליו כו' דהא ע"כ אף לרב זביד צריך לאוקמי במכיר. אח"ז מצאתי בש"כ סי' ל"ז סקכ"א שהרגיש בזה וע"ש. ולי י"ל דשם קאי לל"ק דאביי בב"ק שם דתרעומות לאו מילתא היא:
 
 
 
@@ -2733,7 +2733,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/44a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/44a:1)
 
 
-**ר"ש ד"ה הניחא למ"ד. וכל היכא דאיתא בעין הדרא לנגזל.**כ"נ דצ"ל:
+**ר"ש ד"ה הניחא למ"ד. וכל היכא דאיתא בעין הדרא לנגזל.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 44a:2
@@ -2784,7 +2784,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/44b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/44b:2)
 
 
-**ר"ש ד"ה ומקשינן**(בסופו). אבל אקני ליה מטלטלי גרידא כו' דכל דאי ל"ק דאסמכתא כו'. תמוה דגם אגב מקרקעי הוה אסמכתא ולכן אר"ח והוא דכ"ל דלא כאסמכתא וא"כ אפי' אקני ליה מטלטלי גרידי וכתב דלא כאסמכתא נמי. אלא הטעם דמטלטלי גרידא ל"ל קלא וכמש"כ בסמוך:
+**ר"ש ד"ה ומקשינן** (בסופו). אבל אקני ליה מטלטלי גרידא כו' דכל דאי ל"ק דאסמכתא כו'. תמוה דגם אגב מקרקעי הוה אסמכתא ולכן אר"ח והוא דכ"ל דלא כאסמכתא וא"כ אפי' אקני ליה מטלטלי גרידי וכתב דלא כאסמכתא נמי. אלא הטעם דמטלטלי גרידא ל"ל קלא וכמש"כ בסמוך:
 
 
 ###### Rashash on Bava Batra 44b:3
@@ -2811,7 +2811,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:2)
 
 
-**ר"ש ד"ה אלא שמסר לו**(בסופו). דמילתא דעבידא לאיגלויי לא משקר אינש כו'. והא דל"א מיגו דפרעתיך בפני פלוני ופלוני שמתו ע' ברא"ש. אבל ברשב"ם נראה דס"ל כמ"ש הר"ן שם בשם הרשב"א דאפי' טעין הכי אינו נאמן דדוקא במייחד עדיו והם עתידים לחזור הוא דמהימן משום דמירתת ולא משקר ע"ש:
+**ר"ש ד"ה אלא שמסר לו** (בסופו). דמילתא דעבידא לאיגלויי לא משקר אינש כו'. והא דל"א מיגו דפרעתיך בפני פלוני ופלוני שמתו ע' ברא"ש. אבל ברשב"ם נראה דס"ל כמ"ש הר"ן שם בשם הרשב"א דאפי' טעין הכי אינו נאמן דדוקא במייחד עדיו והם עתידים לחזור הוא דמהימן משום דמירתת ולא משקר ע"ש:
 
 
 ###### Rashash on Bava Batra 45a:3
@@ -2819,7 +2819,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:3)
 
 
-**ר"ש ד"ה אבל מסר. מתוך שיכול לומר להד"מ שלא מסרתו כו'**(כצ"ל) כי א"ל נמי אתה כו'. משמע דאי ליכא מיגו דלהד"מ אינו נאמן לומר מכרת לי וא"כ בדאיכא עדים שמסרו לו אפי' דלא ידעי שנתן לו לתקנו לא יהא נאמן ולעיל פי' בפני עדים לתקנו וע' בתוס':
+**ר"ש ד"ה אבל מסר. מתוך שיכול לומר להד"מ שלא מסרתו כו'** (כצ"ל) כי א"ל נמי אתה כו'. משמע דאי ליכא מיגו דלהד"מ אינו נאמן לומר מכרת לי וא"כ בדאיכא עדים שמסרו לו אפי' דלא ידעי שנתן לו לתקנו לא יהא נאמן ולעיל פי' בפני עדים לתקנו וע' בתוס':
 
 
 ###### Rashash on Bava Batra 45a:4
@@ -2827,7 +2827,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:4)
 
 
-**תד"ה מאי נ"מ. תימה דנ"מ שיפטר כו'.**כצ"ל:
+**תד"ה מאי נ"מ. תימה דנ"מ שיפטר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 45a:5
@@ -2835,7 +2835,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45a:5)
 
 
-**תד"ה אבל. ור"י אומר דאפי' כו' דאין יכול כל שעה כו'.**כצ"ל:
+**תד"ה אבל. ור"י אומר דאפי' כו' דאין יכול כל שעה כו'.** כצ"ל:
 
 
 
@@ -2854,7 +2854,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/45b:2)
 
 
-**תד"ה אי דאיכא. והכי הל"ל כו' דמהימן לרבה במיגו.**כצ"ל:
+**תד"ה אי דאיכא. והכי הל"ל כו' דמהימן לרבה במיגו.** כצ"ל:
 
 
 
@@ -2865,7 +2865,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46a:1)
 
 
-**ר"ש ד"ה אי דאיכא עדים. והא ל"ל דבדאיכא עדים ולא ראה מיירי כו' דהא אוקמינן לעיל כו'.**מיניה ובי' גופיה ה"ל להוכיח דאל"כ אפי' אחר לא יהא נאמן:
+**ר"ש ד"ה אי דאיכא עדים. והא ל"ל דבדאיכא עדים ולא ראה מיירי כו' דהא אוקמינן לעיל כו'.** מיניה ובי' גופיה ה"ל להוכיח דאל"כ אפי' אחר לא יהא נאמן:
 
 
 ###### Rashash on Bava Batra 46a:2
@@ -2873,7 +2873,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46a:2)
 
 
-**ר"ש ד"ה ה"ז ישתמש בהן. אותו שנטל טליתו ש"ז מהאומן.**כצ"ל:
+**ר"ש ד"ה ה"ז ישתמש בהן. אותו שנטל טליתו ש"ז מהאומן.** כצ"ל:
 
 
 
@@ -2884,7 +2884,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46b:1)
 
 
-**תד"ה שלח. ובפ' מי שהוציאוהו אמר יתיב כו'.**כזה איתא גם לקמן (קנ"ב):
+**תד"ה שלח. ובפ' מי שהוציאוהו אמר יתיב כו'.** כזה איתא גם לקמן (קנ"ב):
 
 
 ###### Rashash on Bava Batra 46b:2
@@ -2892,7 +2892,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/46b:2)
 
 
-**תד"ה לוקח**(הא'). פ"ה כו' שמא כו' ויטרוף ממנו דלא יהא כו'. כצ"ל:
+**תד"ה לוקח** (הא'). פ"ה כו' שמא כו' ויטרוף ממנו דלא יהא כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 46b:3
@@ -2911,7 +2911,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47a:1)
 
 
-**ר"ש ד"ה קבלן. שקבל המעות מידו כו' וזהו דינו דממי שירצה כו'.**תמוה דבכזה אין למלוה על הלוה כלום כדלקמן (קע"ד) וכבר עמד בו הש"ך בסי' ל"ז סקט"ז:
+**ר"ש ד"ה קבלן. שקבל המעות מידו כו' וזהו דינו דממי שירצה כו'.** תמוה דבכזה אין למלוה על הלוה כלום כדלקמן (קע"ד) וכבר עמד בו הש"ך בסי' ל"ז סקט"ז:
 
 
 ###### Rashash on Bava Batra 47a:2
@@ -2919,7 +2919,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47a:2)
 
 
-**ר"ש ד"ה אי דאתו. שהרי אין לאביו חזקה.**כצ"ל:
+**ר"ש ד"ה אי דאתו. שהרי אין לאביו חזקה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 47a:3
@@ -2927,7 +2927,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47a:3)
 
 
-**תד"ה ה"ג כגון דקאמרי בפנינו כו'.**כצ"ל וכ"ה ברא"ש:
+**תד"ה ה"ג כגון דקאמרי בפנינו כו'.** כצ"ל וכ"ה ברא"ש:
 
 
 
@@ -2938,7 +2938,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47b:1)
 
 
-**תד"ה מגורשת. דאל"ה אין לה חזקה.**כצ"ל:
+**תד"ה מגורשת. דאל"ה אין לה חזקה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 47b:2
@@ -2946,7 +2946,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/47b:2)
 
 
-**תד"ה אבל. כדמוכח בהניזקין.**כצ"ל:
+**תד"ה אבל. כדמוכח בהניזקין.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 47b:3
@@ -2965,7 +2965,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/48a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/48a:1)
 
 
-**תד"ה אילימא. ומגיטי נשים כו' שנפטר כו' אבל א"א לומר כן דא"כ כו'.**ול"י מדוע לא נאמר הטעם בגט משום דמצוה קעביד דכיון דהדין הוא דהיו כופין ע"כ מצוה היא להוציאה ומצוה היא שוה ממון (חולין פ"ז. ב"ק צ"א ב) וטעם זה היה עולה גם לקרבן. ואולי לזה כוון הר"י בתירוצו. אך לקמן בד"ה דבר תורה לא משמע הכי:
+**תד"ה אילימא. ומגיטי נשים כו' שנפטר כו' אבל א"א לומר כן דא"כ כו'.** ול"י מדוע לא נאמר הטעם בגט משום דמצוה קעביד דכיון דהדין הוא דהיו כופין ע"כ מצוה היא להוציאה ומצוה היא שוה ממון (חולין פ"ז. ב"ק צ"א ב) וטעם זה היה עולה גם לקרבן. ואולי לזה כוון הר"י בתירוצו. אך לקמן בד"ה דבר תורה לא משמע הכי:
 
 
 
@@ -2976,7 +2976,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/48b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/48b:1)
 
 
-**גמרא ואמר אמימר תלוה וקדיש ק"ק.**עפרשב"ם. ולישנא דקדיש משמע דקאי אאיש וכ"פ הסמ"ג ע' בב"י אה"ע סי' מ"ב. וכ"נ דפי' הרמב"ם שכ' רפ"ד מה"א האיש שאנסוהו עד שקידש בע"כ הז"מ. ומר בר"א לא פליג בזה אלא שחדש דבאשה ר"ל שנאנסה לקבל קדושין ודאי קדושין לא הוו ומטעם שחילק הה"מ שם. ופי' זה כעין הכרע בין פי' הסמ"ג לפי' הרשב"ם וש"פ:
+**גמרא ואמר אמימר תלוה וקדיש ק"ק.** עפרשב"ם. ולישנא דקדיש משמע דקאי אאיש וכ"פ הסמ"ג ע' בב"י אה"ע סי' מ"ב. וכ"נ דפי' הרמב"ם שכ' רפ"ד מה"א האיש שאנסוהו עד שקידש בע"כ הז"מ. ומר בר"א לא פליג בזה אלא שחדש דבאשה ר"ל שנאנסה לקבל קדושין ודאי קדושין לא הוו ומטעם שחילק הה"מ שם. ופי' זה כעין הכרע בין פי' הסמ"ג לפי' הרשב"ם וש"פ:
 
 
 ###### Rashash on Bava Batra 48b:2
@@ -2984,7 +2984,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/48b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/48b:2)
 
 
-**ר"ש ד"ה ר"ה לטעמיה. מהכא כו' ודלא כרבא כו' שאחר פסק שלו כו'.**לכאורה י"ל דר"ה לא פליג עליה דרבא בשדה סתם דלא מהני מודעה. ועובדא דהכא הוה בשדה זו:
+**ר"ש ד"ה ר"ה לטעמיה. מהכא כו' ודלא כרבא כו' שאחר פסק שלו כו'.** לכאורה י"ל דר"ה לא פליג עליה דרבא בשדה סתם דלא מהני מודעה. ועובדא דהכא הוה בשדה זו:
 
 
 
@@ -2995,7 +2995,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:1)
 
 
-**ר"ש ד"ה אין נאמנים. כדאמרי' בכתובות כו' א"ל רבא כיון שהגיד שוב אחו"מ כו'.**אינו מביא משם אלא לראיה דשטר חשיב כהגדה אבל מ"מ הא כדאיתא והא כדאיתא שם הוא דוקא בשכ"י יוצא ממק"א והכא אפי' אין יוצא ומטעם שחלקו התוס':
+**ר"ש ד"ה אין נאמנים. כדאמרי' בכתובות כו' א"ל רבא כיון שהגיד שוב אחו"מ כו'.** אינו מביא משם אלא לראיה דשטר חשיב כהגדה אבל מ"מ הא כדאיתא והא כדאיתא שם הוא דוקא בשכ"י יוצא ממק"א והכא אפי' אין יוצא ומטעם שחלקו התוס':
 
 
 ###### Rashash on Bava Batra 49a:2
@@ -3003,7 +3003,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:2)
 
 
-**ר"ש ד"ה מודעא**(הא'). והראנו אונסו והכרנו בו. כצ"ל:
+**ר"ש ד"ה מודעא** (הא'). והראנו אונסו והכרנו בו. כצ"ל:
 
 
 ###### Rashash on Bava Batra 49a:3
@@ -3011,7 +3011,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:3)
 
 
-**ר"ש ד"ה מודעא**(הב'). כדי להציל הנאנס מאונסו. כצ"ל:
+**ר"ש ד"ה מודעא** (הב'). כדי להציל הנאנס מאונסו. כצ"ל:
 
 
 ###### Rashash on Bava Batra 49a:4
@@ -3019,7 +3019,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:4)
 
 
-**תד"ה וכדר"כ. וי"מ מדקאמרי' נחלה הבאה כו' ולא הבאה לו כבר.**הן מצינו לשון זה גם על העבר כמו הכצעקתה הבאה אלי (בראשית י"ח י"ט) וכן השבה עם נעמי (רות ב' ו') אלא דר"ל דכאן ע"כ פירושו דעדיין לא באה כמו הבאה אל ביתך (שם ד' י"א) דהוא מלרע עי' פרש"י ויגש (מ"ו כ"ו) דאל"כ אלא שכבר באה הרי היא שלו ממש ומה לי מאין באה:
+**תד"ה וכדר"כ. וי"מ מדקאמרי' נחלה הבאה כו' ולא הבאה לו כבר.** הן מצינו לשון זה גם על העבר כמו הכצעקתה הבאה אלי (בראשית י"ח י"ט) וכן השבה עם נעמי (רות ב' ו') אלא דר"ל דכאן ע"כ פירושו דעדיין לא באה כמו הבאה אל ביתך (שם ד' י"א) דהוא מלרע עי' פרש"י ויגש (מ"ו כ"ו) דאל"כ אלא שכבר באה הרי היא שלו ממש ומה לי מאין באה:
 
 
 ###### Rashash on Bava Batra 49a:5
@@ -3035,7 +3035,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49a:6)
 
 
-**בא"ד**(ע"ב) דאפי' במשיאים יתומות. כצ"ל:
+**בא"ד** (ע"ב) דאפי' במשיאים יתומות. כצ"ל:
 
 
 
@@ -3046,7 +3046,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49b:1)
 
 
-**ר"ש ד"ה תימא נ"ר עשיתי. אבל הכא דליכא אונס כ"כ ל"ג ואקני'.**לכאורה הסברא הוא להפך. וע' לשונו לעיל (מ"ח) ד"ה אלא ר"ה מסברא דידיה ובסמ"ע ר"ס ר"ה:
+**ר"ש ד"ה תימא נ"ר עשיתי. אבל הכא דליכא אונס כ"כ ל"ג ואקני'.** לכאורה הסברא הוא להפך. וע' לשונו לעיל (מ"ח) ד"ה אלא ר"ה מסברא דידיה ובסמ"ע ר"ס ר"ה:
 
 
 ###### Rashash on Bava Batra 49b:2
@@ -3054,7 +3054,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/49b:2)
 
 
-**תד"ה יכולה. מהו דתימא מיכל לא נכלינהו כו'.**כצ"ל:
+**תד"ה יכולה. מהו דתימא מיכל לא נכלינהו כו'.** כצ"ל:
 
 
 
@@ -3073,7 +3073,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:2)
 
 
-**תד"ה המוכר. הא דלא נקט המוכר עבדו לפירות כו'.**לפי הא"נ דל"ד קנין פירות דבעל שלא היה לו בגוף כלום מעולם כו' שבדבריהם לקמן ד"ה קסבר. בדווקא נקט בכה"ג. ומש"כ דאין דרך כו' אלא משכיר כו'. ע' בר"ן ספ"ק דע"ז על הא דקאמר שם אריס אריסותיה קעביד דשדה אין דרך לתתה בשכירות כו':
+**תד"ה המוכר. הא דלא נקט המוכר עבדו לפירות כו'.** לפי הא"נ דל"ד קנין פירות דבעל שלא היה לו בגוף כלום מעולם כו' שבדבריהם לקמן ד"ה קסבר. בדווקא נקט בכה"ג. ומש"כ דאין דרך כו' אלא משכיר כו'. ע' בר"ן ספ"ק דע"ז על הא דקאמר שם אריס אריסותיה קעביד דשדה אין דרך לתתה בשכירות כו':
 
 
 ###### Rashash on Bava Batra 50a:3
@@ -3081,7 +3081,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:3)
 
 
-**תד"ה קסבר. וא"ת א"כ כו' כדאשכחן בהחובל כו'.**לכאורה י"ל דהכא שאני משום דכתיב תחתיו (דהיינו תחת ידו לפי הבנתם כמש"כ לעיל) וכזה כתבו בב"מ (צ"ו) בד"ה בעל:
+**תד"ה קסבר. וא"ת א"כ כו' כדאשכחן בהחובל כו'.** לכאורה י"ל דהכא שאני משום דכתיב תחתיו (דהיינו תחת ידו לפי הבנתם כמש"כ לעיל) וכזה כתבו בב"מ (צ"ו) בד"ה בעל:
 
 
 ###### Rashash on Bava Batra 50a:4
@@ -3089,7 +3089,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:4)
 
 
-**בא"ד דלר"א אין מכירתה כלום.**כצ"ל:
+**בא"ד דלר"א אין מכירתה כלום.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 50a:5
@@ -3105,7 +3105,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:6)
 
 
-**בא"ד**בע"ב וכעין זה כו' בפ"ק דפסחים ממה שהיה קשה כו' ושם מפורש. כצ"ל:
+**בא"ד** בע"ב וכעין זה כו' בפ"ק דפסחים ממה שהיה קשה כו' ושם מפורש. כצ"ל:
 
 
 ###### Rashash on Bava Batra 50a:7
@@ -3113,7 +3113,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50a:7)
 
 
-**בא"ד דא"ל כלל דלר"מ כו' יסבור שם לאיש כו'.**כצ"ל:
+**בא"ד דא"ל כלל דלר"מ כו' יסבור שם לאיש כו'.** כצ"ל:
 
 
 
@@ -3124,7 +3124,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/50b:1)
 
 
-**ר"ש ד"ה אין מחזיקין בנכסי א"א. ובשאר בנ"א דלא בעל כו' שכן משמע כו' ועוד כו'.**ועוד נראה דאי בבעל הל"ל בנכסי אשתו כבמתניתין:
+**ר"ש ד"ה אין מחזיקין בנכסי א"א. ובשאר בנ"א דלא בעל כו' שכן משמע כו' ועוד כו'.** ועוד נראה דאי בבעל הל"ל בנכסי אשתו כבמתניתין:
 
 
 ###### Rashash on Bava Batra 50b:2
@@ -3159,7 +3159,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51a:3)
 
 
-ר"ש ברה"ע **ד"ה ודייני גולה. שמואל וקרנא כו'.**לפנינו שם איתא קרנא לחוד:
+ר"ש ברה"ע **ד"ה ודייני גולה. שמואל וקרנא כו'.** לפנינו שם איתא קרנא לחוד:
 
 
 ###### Rashash on Bava Batra 51a:4
@@ -3167,7 +3167,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51a:4)
 
 
-**ר"ש ד"ה מחזיקין. דהיה לה למחות.**כ"ה ברש"י שברי"ף:
+**ר"ש ד"ה מחזיקין. דהיה לה למחות.** כ"ה ברש"י שברי"ף:
 
 
 ###### Rashash on Bava Batra 51a:5
@@ -3175,7 +3175,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51a:5)
 
 
-**תד"ה למה**(בסופו). באי קנה סגי. כ"נ דצ"ל. וכוונתם למש"כ הר"ן בקדושין שם בשם הרב אלברגלוני דבקנין סודר קני אע"ג דלא יהיב זוזי. ולמהרש"א בתוס' שם בשם מהריב"ל נראה דאישתמיט דברי תוס' הללו:
+**תד"ה למה** (בסופו). באי קנה סגי. כ"נ דצ"ל. וכוונתם למש"כ הר"ן בקדושין שם בשם הרב אלברגלוני דבקנין סודר קני אע"ג דלא יהיב זוזי. ולמהרש"א בתוס' שם בשם מהריב"ל נראה דאישתמיט דברי תוס' הללו:
 
 
 
@@ -3202,7 +3202,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51b:3)
 
 
-**תד"ה ברם**(בסופו). והא דכתב לה לשון מכר כדי כו' שיאכל הפירות כי המכר מבטל הקנין. לרבא לקמן אפי' היכא דהמכר קיים כגון במעות שאינם טמונים ג"כ אוכל פירות. ולא הוצרכו לטעמא דהמכר בטל אלא אליבא דר' אלעזר:
+**תד"ה ברם** (בסופו). והא דכתב לה לשון מכר כדי כו' שיאכל הפירות כי המכר מבטל הקנין. לרבא לקמן אפי' היכא דהמכר קיים כגון במעות שאינם טמונים ג"כ אוכל פירות. ולא הוצרכו לטעמא דהמכר בטל אלא אליבא דר' אלעזר:
 
 
 ###### Rashash on Bava Batra 51b:4
@@ -3210,7 +3210,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/51b:4)
 
 
-**תד"ה קבל. ואם תקף הבעל מידה שוב אינה יכולה כו'.**כצ"ל:
+**תד"ה קבל. ואם תקף הבעל מידה שוב אינה יכולה כו'.** כצ"ל:
 
 
 
@@ -3221,7 +3221,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52a:1)
 
 
-**ר"ש ד"ה ה"ג ואם לאו. דא"כ היינו רישא ואם מתה יחזיר לבעלה כו'.**כצ"ל:
+**ר"ש ד"ה ה"ג ואם לאו. דא"כ היינו רישא ואם מתה יחזיר לבעלה כו'.** כצ"ל:
 
 
 
@@ -3256,7 +3256,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52b:4)
 
 
-**ר"ש ד"ה בקיום השטר. וכיון דקיימוהו ב"ד כו' שכל הכתוב בשטר אמת כו'.**עי' כתובות (ק"ט) ובתוס' שם ד"ה ל"ש ובר"ן שם בשם הרא"ה:
+**ר"ש ד"ה בקיום השטר. וכיון דקיימוהו ב"ד כו' שכל הכתוב בשטר אמת כו'.** עי' כתובות (ק"ט) ובתוס' שם ד"ה ל"ש ובר"ן שם בשם הרא"ה:
 
 
 ###### Rashash on Bava Batra 52b:5
@@ -3272,7 +3272,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52b:6)
 
 
-**ר"ש ד"ה אבל בחזקה שאין עמה טענה. כיון דנעל כו' בפני עדים כו'.**ל"י עדים מאי עבידתייהו כיון דמודה ע' קדושין (ס"ה ב) ולעיל (מ') בתד"ה קנין:
+**ר"ש ד"ה אבל בחזקה שאין עמה טענה. כיון דנעל כו' בפני עדים כו'.** ל"י עדים מאי עבידתייהו כיון דמודה ע' קדושין (ס"ה ב) ולעיל (מ') בתד"ה קנין:
 
 
 ###### Rashash on Bava Batra 52b:7
@@ -3280,7 +3280,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/52b:7)
 
 
-**תד"ה נעל. שלא תטרף דעתו עליו כדאמר לקמן.**הוא בדף (קנ"ו ב):
+**תד"ה נעל. שלא תטרף דעתו עליו כדאמר לקמן.** הוא בדף (קנ"ו ב):
 
 
 
@@ -3291,7 +3291,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53a:1)
 
 
-**תד"ה אטו. והאחין שחלקו לאו בני חזקת ג"ש נינהו.**לעיל (מ"ב ב) איכא לישנא בדנחית לפלגא לא הוי חזקה וכן דעת הרי"ף בדרבינא שם כמש"כ שם הנ"י (ולפלא בעיני שהנ"י כ' שם שכן גם דעת ר"ח ובטור ר"ס קמ"ט כתב בשמו דאף בנחית לפלגא יש לו חזקה ואולי צ"ל בא' מהם ר"ת) וצ"ל דדעת התוס' כבעה"ע שהביא הטור שם אות ב' דאחין אינן כשותפין ומחזיקין זע"ז ומשמע אפילו בדבר של שותפות או דס"ל כדעת הר"ח שהביא הטור וע' לקמן (נ"ז ב) בתד"ה בשותפין עוד י"ל דמשמע להו דאחין שחלקו ר"ל שחלקו בודאי ואח"כ החזיק אחד בחלק חבירו דומיא דלעיל (מ"ז) בן שחלק ואשה שנתגרשה:
+**תד"ה אטו. והאחין שחלקו לאו בני חזקת ג"ש נינהו.** לעיל (מ"ב ב) איכא לישנא בדנחית לפלגא לא הוי חזקה וכן דעת הרי"ף בדרבינא שם כמש"כ שם הנ"י (ולפלא בעיני שהנ"י כ' שם שכן גם דעת ר"ח ובטור ר"ס קמ"ט כתב בשמו דאף בנחית לפלגא יש לו חזקה ואולי צ"ל בא' מהם ר"ת) וצ"ל דדעת התוס' כבעה"ע שהביא הטור שם אות ב' דאחין אינן כשותפין ומחזיקין זע"ז ומשמע אפילו בדבר של שותפות או דס"ל כדעת הר"ח שהביא הטור וע' לקמן (נ"ז ב) בתד"ה בשותפין עוד י"ל דמשמע להו דאחין שחלקו ר"ל שחלקו בודאי ואח"כ החזיק אחד בחלק חבירו דומיא דלעיל (מ"ז) בן שחלק ואשה שנתגרשה:
 
 
 ###### Rashash on Bava Batra 53a:2
@@ -3299,7 +3299,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53a:2)
 
 
-**תד"ה אמר שמואל. אע"ג דשמואל א"ל כו'.**תימה דאדרבה גם שם אמר וכי יפה כח מתנה ממכר. רק דשם מטעמא אחרינא קאתי עלה וכמש"כ שם רש"י בד"ה יפה ויפה:
+**תד"ה אמר שמואל. אע"ג דשמואל א"ל כו'.** תימה דאדרבה גם שם אמר וכי יפה כח מתנה ממכר. רק דשם מטעמא אחרינא קאתי עלה וכמש"כ שם רש"י בד"ה יפה ויפה:
 
 
 
@@ -3310,7 +3310,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53b:1)
 
 
-**גמרא וכמה אר"י אמה.**נראה דצ"ל (או דר"ל) על אמה וכדלקמן בס"פ וכ"נ מלשון הסמ"ע סק"כ וכ"א:
+**גמרא וכמה אר"י אמה.** נראה דצ"ל (או דר"ל) על אמה וכדלקמן בס"פ וכ"נ מלשון הסמ"ע סק"כ וכ"א:
 
 
 ###### Rashash on Bava Batra 53b:2
@@ -3326,7 +3326,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53b:3)
 
 
-**ר"ש ד"ה אותה קנה. כדאמר ריב"ח לקמן בשמעתין המצר כו'.**לפנינו שם איתא רב אסי אריו"ח. (וכ"ה בדבריו לקמן נ"ו בד"ה וקבעי) ושם משמע מדבריו דגם הכא גריס ריב"ח:
+**ר"ש ד"ה אותה קנה. כדאמר ריב"ח לקמן בשמעתין המצר כו'.** לפנינו שם איתא רב אסי אריו"ח. (וכ"ה בדבריו לקמן נ"ו בד"ה וקבעי) ושם משמע מדבריו דגם הכא גריס ריב"ח:
 
 
 ###### Rashash on Bava Batra 53b:4
@@ -3334,7 +3334,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/53b:4)
 
 
-**ר"ש ד"ה מהו. ואמרי' בקדושין תדע דאילו מסר לו עשר בהמות כו'.**כ"ה שם. וע"כ שם במתנה נמי דאילו במכר דוקא ובנתן דמי כולן א"כ מאי ראיה משם לנכסי הגר דקיימינן בהו הכא לפי מה שחלק לעיל. אבל אי מיירי במתנה ניחא דמשמע מלשונו לעיל דמתנה שוה לנכסי גר וכמש"כ התוס' הכא ודלא כמ"ש בקדושין שם בשם הר"ח ובב"ק י"ב ד"ה ל"ל. אך לפ"ז ק"ק שם אמילתא דשמואל תדע כו' דע"כ התם עדיף טפי דאפי' במתנה מהני:
+**ר"ש ד"ה מהו. ואמרי' בקדושין תדע דאילו מסר לו עשר בהמות כו'.** כ"ה שם. וע"כ שם במתנה נמי דאילו במכר דוקא ובנתן דמי כולן א"כ מאי ראיה משם לנכסי הגר דקיימינן בהו הכא לפי מה שחלק לעיל. אבל אי מיירי במתנה ניחא דמשמע מלשונו לעיל דמתנה שוה לנכסי גר וכמש"כ התוס' הכא ודלא כמ"ש בקדושין שם בשם הר"ח ובב"ק י"ב ד"ה ל"ל. אך לפ"ז ק"ק שם אמילתא דשמואל תדע כו' דע"כ התם עדיף טפי דאפי' במתנה מהני:
 
 
 ###### Rashash on Bava Batra 53b:5
@@ -3361,7 +3361,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:1)
 
 
-**ר"ש ד"ה דשדא ליפתא. וכן צמד לה מיא כו' משקה אה"ש ומנגב אה"ק כו'.**מלת ומנגב אינה מובנת והגהת הב"ח בזה ללא הועיל. ואולי צ"ל ומנגר והוא מלשון נגרא לעיל (ס"ד י"ב) וגם זה רחוק קצת:
+**ר"ש ד"ה דשדא ליפתא. וכן צמד לה מיא כו' משקה אה"ש ומנגב אה"ק כו'.** מלת ומנגב אינה מובנת והגהת הב"ח בזה ללא הועיל. ואולי צ"ל ומנגר והוא מלשון נגרא לעיל (ס"ד י"ב) וגם זה רחוק קצת:
 
 
 ###### Rashash on Bava Batra 54a:2
@@ -3369,7 +3369,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:2)
 
 
-**ר"ש ד"ה פילי. כמו פילאי.**כוונתו לברכות כ"ה ע"ש:
+**ר"ש ד"ה פילי. כמו פילאי.** כוונתו לברכות כ"ה ע"ש:
 
 
 ###### Rashash on Bava Batra 54a:3
@@ -3377,7 +3377,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:3)
 
 
-**ר"ש ד"ה כיון שהכיש**(בסופו). צ"ל קנה כולה או דצ"ל לא קנה כלום:
+**ר"ש ד"ה כיון שהכיש** (בסופו). צ"ל קנה כולה או דצ"ל לא קנה כלום:
 
 
 ###### Rashash on Bava Batra 54a:4
@@ -3385,7 +3385,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54a:4)
 
 
-**תד"ה אדעתא. אבל אם יודע ואין מתכוון לקנות לא קני.**לפ"ז נ"ל דהא דתנן בב"מ (י"א) ראה אותן רצין אחר מציאה כו' ואמר זכתה לי שדי כו'. דדוקא נקט ואמר דכיון דרואה אותן רצין אחריהם והוא ישתוק נראה דלא איכפת ליה במה שיקחום ואינו רוצה לקנותם והתוס' נדחקו שם:
+**תד"ה אדעתא. אבל אם יודע ואין מתכוון לקנות לא קני.** לפ"ז נ"ל דהא דתנן בב"מ (י"א) ראה אותן רצין אחר מציאה כו' ואמר זכתה לי שדי כו'. דדוקא נקט ואמר דכיון דרואה אותן רצין אחריהם והוא ישתוק נראה דלא איכפת ליה במה שיקחום ואינו רוצה לקנותם והתוס' נדחקו שם:
 
 
 
@@ -3396,7 +3396,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54b:1)
 
 
-**תד"ה ושאינה. והן היו יודעים מדת התלם כו'.**וברא"ש איתא כגון אם המענה מאה אמה. ואנכי גמרא ידענא וכמה מלא מענה מאה אמה תמורה ר"ד י"ג וע"ש. והנה מלת והדר לא ביארו לנו לפירושם. ולכאורה אתא לשיעור הרוחב ור"ל דקני באורך תלם וברוחב תלם כפול. ולפי' הרא"ש שכ' דקני לכל צד כשיעור אורך מלא המענה נראה דזהו המכוון במלת והדר דר"ל דזה השיעור הדר לכל צד ואולי דלזה כוונו גם התוס'. ובנ"י משמע דמפרש והדר שחוזר לאחוריו ואינו חורש הלאה כמש"כ התוס' דלא היו חורשים במענה א' כל אורך השדה:
+**תד"ה ושאינה. והן היו יודעים מדת התלם כו'.** וברא"ש איתא כגון אם המענה מאה אמה. ואנכי גמרא ידענא וכמה מלא מענה מאה אמה תמורה ר"ד י"ג וע"ש. והנה מלת והדר לא ביארו לנו לפירושם. ולכאורה אתא לשיעור הרוחב ור"ל דקני באורך תלם וברוחב תלם כפול. ולפי' הרא"ש שכ' דקני לכל צד כשיעור אורך מלא המענה נראה דזהו המכוון במלת והדר דר"ל דזה השיעור הדר לכל צד ואולי דלזה כוונו גם התוס'. ובנ"י משמע דמפרש והדר שחוזר לאחוריו ואינו חורש הלאה כמש"כ התוס' דלא היו חורשים במענה א' כל אורך השדה:
 
 
 ###### Rashash on Bava Batra 54b:2
@@ -3404,7 +3404,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/54b:2)
 
 
-**ר"ש ד"ה באגי מטמרי. שדות טמונים.**כ"נ דצ"ל. ור"ל דבעליהם היו מטמינים א"ע:
+**ר"ש ד"ה באגי מטמרי. שדות טמונים.** כ"נ דצ"ל. ור"ל דבעליהם היו מטמינים א"ע:
 
 
 
@@ -3415,7 +3415,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/55a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/55a:1)
 
 
-**גמרא ולא היא התם לאוקמי מילתייהו הוא דאמרי.**כ"נ שהיה גיר' הרשב"ם. ולהגי' שלפנינו יל"פ דהאי א"ל (והוא ר"ת אמרתי לו וכן צ"ל גם לפי' הרשב"ם) א"ה אפי' טסקא נמי כו' הכל מדברי הונא ב"נ ובא בזה ליישב דברי ר"ה בריה דרב יהושע ומשמע דישרו דבריו בעיניו ולכן אמר ר"א (או הגמרא) ולא היא כו' וקאי על הונא ב"נ לא על הספרי:
+**גמרא ולא היא התם לאוקמי מילתייהו הוא דאמרי.** כ"נ שהיה גיר' הרשב"ם. ולהגי' שלפנינו יל"פ דהאי א"ל (והוא ר"ת אמרתי לו וכן צ"ל גם לפי' הרשב"ם) א"ה אפי' טסקא נמי כו' הכל מדברי הונא ב"נ ובא בזה ליישב דברי ר"ה בריה דרב יהושע ומשמע דישרו דבריו בעיניו ולכן אמר ר"א (או הגמרא) ולא היא כו' וקאי על הונא ב"נ לא על הספרי:
 
 
 ###### Rashash on Bava Batra 55a:2
@@ -3423,7 +3423,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/55a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/55a:2)
 
 
-**ר"ש ד"ה זבינייהו או יתעשרו כו'.**כצ"ל:
+**ר"ש ד"ה זבינייהו או יתעשרו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 55a:3
@@ -3431,7 +3431,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/55a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/55a:3)
 
 
-**ר"ש ד"ה חצב. הוא אילן.**תמוה דהא בפ"א דכלאים מ"ח תנן אין נוטעין יחור של תאנה לתוך החצוב כו' מפני שהוא אילן בירק וע"ש בפי' הרמב"ם והר"ש וכן רש"י בביצה שם ובע"ז (י"ד ב) והתו' שם והערוך כולם פי' שהוא מין עשב. ואין לחלק בין חצב לחצוב דהא לקמן (נ"ו) וכן בביצה שהביא קרי ליה הש"ס חצובה. ואולי ה"ק חצב מין אילן וא"כ איננו חצוב וחצובה הנזכרים או עשב כו' והכל אחד:
+**ר"ש ד"ה חצב. הוא אילן.** תמוה דהא בפ"א דכלאים מ"ח תנן אין נוטעין יחור של תאנה לתוך החצוב כו' מפני שהוא אילן בירק וע"ש בפי' הרמב"ם והר"ש וכן רש"י בביצה שם ובע"ז (י"ד ב) והתו' שם והערוך כולם פי' שהוא מין עשב. ואין לחלק בין חצב לחצוב דהא לקמן (נ"ו) וכן בביצה שהביא קרי ליה הש"ס חצובה. ואולי ה"ק חצב מין אילן וא"כ איננו חצוב וחצובה הנזכרים או עשב כו' והכל אחד:
 
 
 
@@ -3442,7 +3442,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:1)
 
 
-**ר"ש ד"ה אבל פיסלא לא. או עמוד שאין גבוה י' אמות.**מלת אמות מחק הב"ח וכן המהרש"א בגיטין (ע"ז ב) בתד"ה פליג לא גריס לה:
+**ר"ש ד"ה אבל פיסלא לא. או עמוד שאין גבוה י' אמות.** מלת אמות מחק הב"ח וכן המהרש"א בגיטין (ע"ז ב) בתד"ה פליג לא גריס לה:
 
 
 ###### Rashash on Bava Batra 56a:2
@@ -3450,7 +3450,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:2)
 
 
-**ר"ש ד"ה כל שהראהו. את הגלעד עד דן.**כצ"ל:
+**ר"ש ד"ה כל שהראהו. את הגלעד עד דן.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 56a:3
@@ -3458,7 +3458,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:3)
 
 
-**ר"ש ד"ה חייב במעשר. א"נ אם כבשו ישראל כו' פטורין מן המעשר.**ע' גיטין (ח') תד"ה כיבוש מה שהביאו בשם הספרי ולקמן (צ' ב) בד"ה כך. ואולי הני גריעי טפי דבפירוש הוזהרו עליהם (בדברים ב') ואפי' לר"מ ור"ש כיון דבכ"מ לא כתיבי אלא שבעה מהם מוכח דהשלשה הנשארים לא רצה לתת להם עתה ואינם בכלל כ"מ אשר תדרוך וגו' ויתורץ בזה גם הוא"ת כו' שבתד"ה לאפוקי:
+**ר"ש ד"ה חייב במעשר. א"נ אם כבשו ישראל כו' פטורין מן המעשר.** ע' גיטין (ח') תד"ה כיבוש מה שהביאו בשם הספרי ולקמן (צ' ב) בד"ה כך. ואולי הני גריעי טפי דבפירוש הוזהרו עליהם (בדברים ב') ואפי' לר"מ ור"ש כיון דבכ"מ לא כתיבי אלא שבעה מהם מוכח דהשלשה הנשארים לא רצה לתת להם עתה ואינם בכלל כ"מ אשר תדרוך וגו' ויתורץ בזה גם הוא"ת כו' שבתד"ה לאפוקי:
 
 
 ###### Rashash on Bava Batra 56a:4
@@ -3474,7 +3474,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:5)
 
 
-**בסה"ד**צ"ל ככרמלית בכ"ף:
+**בסה"ד** צ"ל ככרמלית בכ"ף:
 
 
 ###### Rashash on Bava Batra 56a:6
@@ -3482,7 +3482,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:6)
 
 
-**תד"ה אין. אמרו לפני ר"א ה"ה של יחיד.**כצ"ל. ור"ל אם כל הבקעה של אדם אחד:
+**תד"ה אין. אמרו לפני ר"א ה"ה של יחיד.** כצ"ל. ור"ל אם כל הבקעה של אדם אחד:
 
 
 ###### Rashash on Bava Batra 56a:7
@@ -3490,7 +3490,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56a:7)
 
 
-**תד"ה כל. טפי ה"ל למינקט כו'.**לכאורה שם לא נכתב רק מצרי עבר הירדן מערבה אבל במה שהראהו נכלל גם עה"י מזרחה דהרי כתיב שם גלעד:
+**תד"ה כל. טפי ה"ל למינקט כו'.** לכאורה שם לא נכתב רק מצרי עבר הירדן מערבה אבל במה שהראהו נכלל גם עה"י מזרחה דהרי כתיב שם גלעד:
 
 
 
@@ -3501,7 +3501,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:1)
 
 
-**ר"ש ד"ה מתניתין. דחשיב כו' עדות לג' שני חזקה.**כ"נ דצ"ל ולמחוק מלת אחת וע' לשון רש"י שברי"ף:
+**ר"ש ד"ה מתניתין. דחשיב כו' עדות לג' שני חזקה.** כ"נ דצ"ל ולמחוק מלת אחת וע' לשון רש"י שברי"ף:
 
 
 ###### Rashash on Bava Batra 56b:2
@@ -3509,7 +3509,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:2)
 
 
-**ר"ש ד"ה אלא. וכל כת וכת יכול לראות ב' השערות כו'.**משמע דאם צמח בה שער א' היום ולמחר צמח הב' אף דהראשון עדיין קיים אינו כלום דהואיל דשער א' אינו סימן ה"ל כשומא ולא מהני תו. דאלת"ה הרי לא היה יכולה הכת הראשונה לראות את שער הב' דעדיין לא צמח. ולעיל בסמוך כ' כבר נשר הראשון משמע דאם לא נשר מהני אף שצמח אתמול יחידי. וע"כ צ"ל דעתו ז"ל דלעולם מהני אף שלא צמחו בב"א רק דבכה"ג (ר"ל דבשעה דראו הכת הא' לא צמח עדיין הב') לא מקרי חצי דבר ולא ממעטינן אלא אם בשעה שראו הכת הא' כבר צמח גם הב' וכמש"כ לעיל ובשעה אחת ראו כו' וצ"ע לענין דינא:
+**ר"ש ד"ה אלא. וכל כת וכת יכול לראות ב' השערות כו'.** משמע דאם צמח בה שער א' היום ולמחר צמח הב' אף דהראשון עדיין קיים אינו כלום דהואיל דשער א' אינו סימן ה"ל כשומא ולא מהני תו. דאלת"ה הרי לא היה יכולה הכת הראשונה לראות את שער הב' דעדיין לא צמח. ולעיל בסמוך כ' כבר נשר הראשון משמע דאם לא נשר מהני אף שצמח אתמול יחידי. וע"כ צ"ל דעתו ז"ל דלעולם מהני אף שלא צמחו בב"א רק דבכה"ג (ר"ל דבשעה דראו הכת הא' לא צמח עדיין הב') לא מקרי חצי דבר ולא ממעטינן אלא אם בשעה שראו הכת הא' כבר צמח גם הב' וכמש"כ לעיל ובשעה אחת ראו כו' וצ"ע לענין דינא:
 
 
 ###### Rashash on Bava Batra 56b:3
@@ -3517,7 +3517,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:3)
 
 
-**ר"ש ד"ה מתקיף. ושאלתי לעובדי אדמה כו'.**ע' ב"מ (ר"ד ק"ז) בתד"ה האי ולפרש"י שם הוא בהפך:
+**ר"ש ד"ה מתקיף. ושאלתי לעובדי אדמה כו'.** ע' ב"מ (ר"ד ק"ז) בתד"ה האי ולפרש"י שם הוא בהפך:
 
 
 ###### Rashash on Bava Batra 56b:4
@@ -3525,7 +3525,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:4)
 
 
-**ר"ש ד"ה בין חיטי. בין קמח חטים כו'.**הש"ך בר"ס קמ"ה גורס קמת בתי"ו בתרווייהו:
+**ר"ש ד"ה בין חיטי. בין קמח חטים כו'.** הש"ך בר"ס קמ"ה גורס קמת בתי"ו בתרווייהו:
 
 
 ###### Rashash on Bava Batra 56b:5
@@ -3533,7 +3533,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/56b:5)
 
 
-**תד"ה אלא מעתה. כיון דתרווייהו מיהא אחזקה קא מסהדי.**כדאיתא לעיל (כ"ט) ומודה ר"י באתרא דמוברי באגי:
+**תד"ה אלא מעתה. כיון דתרווייהו מיהא אחזקה קא מסהדי.** כדאיתא לעיל (כ"ט) ומודה ר"י באתרא דמוברי באגי:
 
 
 
@@ -3544,7 +3544,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/57a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/57a:1)
 
 
-**במשנה היה מעמיד כו' תנור וכירים.**כצ"ל וכ"ה ברי"ף ורא"ש ובמשניות ובפי' הרשב"ם וכדתני בסיפא:
+**במשנה היה מעמיד כו' תנור וכירים.** כצ"ל וכ"ה ברי"ף ורא"ש ובמשניות ובפי' הרשב"ם וכדתני בסיפא:
 
 
 ###### Rashash on Bava Batra 57a:2
@@ -3552,7 +3552,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/57a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/57a:2)
 
 
-**ר"ש ד"ה אלו דברים**(בסופו). כדמוכח בברייתא כו' יגעת בני יגעת. הוא לקמן (ס"ד נ"ט) וע"ש:
+**ר"ש ד"ה אלו דברים** (בסופו). כדמוכח בברייתא כו' יגעת בני יגעת. הוא לקמן (ס"ד נ"ט) וע"ש:
 
 
 
@@ -3571,7 +3571,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/57b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/57b:2)
 
 
-**ר"ש ד"ה אסורין ליכנס לחצר. הרי הפקיר את החצר לכל בני החצר כו'.**לשונו אינו מדויק לפי המבואר בב"מ (ל' ב') דאינו הפקר עד שיופקר לכל:
+**ר"ש ד"ה אסורין ליכנס לחצר. הרי הפקיר את החצר לכל בני החצר כו'.** לשונו אינו מדויק לפי המבואר בב"מ (ל' ב') דאינו הפקר עד שיופקר לכל:
 
 
 
@@ -3590,7 +3590,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58a:2)
 
 
-**ר"ש ד"ה א"ל כולהו נכסי דהאי. ומסתברא דלזה אהב יותר כו'.**בפשוט יל"פ דמסתברא דזהו הבן ומסתמא לבנו נתן וכדמשמע דיען דשמע לדביתהו כו' הוא דצוה כן. ואולי דבא ליישב בזה קושיית הא"ר בסי' תקס"ח אות ט"ו דלפי מש"כ בס"ח דטבע דם הבן להתבלע בעצם האב המת ה"ל יותר לבדוק בזה. ולפרושו א"ש דאכתי לא יוודע בזה צניעותו אשר כוון האב גם לזאת. או משום דע"י נסיון דס"ח יתגלה שהן ממזרים ור"ב לא רצה שיוודע פסולם ע"י (וכמש"כ הרע"ב בשלהי עדיות והוא לקוח מפי' הרמב"ם ע"ש) אבל נסיון שלו אינו רק הודעת צניעותו יותר משאר אחיו וזה יותר נכון בעיני:
+**ר"ש ד"ה א"ל כולהו נכסי דהאי. ומסתברא דלזה אהב יותר כו'.** בפשוט יל"פ דמסתברא דזהו הבן ומסתמא לבנו נתן וכדמשמע דיען דשמע לדביתהו כו' הוא דצוה כן. ואולי דבא ליישב בזה קושיית הא"ר בסי' תקס"ח אות ט"ו דלפי מש"כ בס"ח דטבע דם הבן להתבלע בעצם האב המת ה"ל יותר לבדוק בזה. ולפרושו א"ש דאכתי לא יוודע בזה צניעותו אשר כוון האב גם לזאת. או משום דע"י נסיון דס"ח יתגלה שהן ממזרים ור"ב לא רצה שיוודע פסולם ע"י (וכמש"כ הרע"ב בשלהי עדיות והוא לקוח מפי' הרמב"ם ע"ש) אבל נסיון שלו אינו רק הודעת צניעותו יותר משאר אחיו וזה יותר נכון בעיני:
 
 
 ###### Rashash on Bava Batra 58a:3
@@ -3598,7 +3598,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58a:3)
 
 
-**תד"ה מציין. וא"ת כו'.**עי' פרש"י בפסחים (ט') ד"ה מי לא תנן ובמש"כ שם בס"ד:
+**תד"ה מציין. וא"ת כו'.** עי' פרש"י בפסחים (ט') ד"ה מי לא תנן ובמש"כ שם בס"ד:
 
 
 ###### Rashash on Bava Batra 58a:4
@@ -3617,7 +3617,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58b:1)
 
 
-**ר"ש ד"ה רביעיות. ומד' לשוני גאולה כו'.**כצ"ל בו':
+**ר"ש ד"ה רביעיות. ומד' לשוני גאולה כו'.** כצ"ל בו':
 
 
 ###### Rashash on Bava Batra 58b:2
@@ -3625,7 +3625,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58b:2)
 
 
-**תד"ה מרזב. והר"י פי' כו' ויש לו חזקה משתי רוחות כו'.**כצ"ל בו':
+**תד"ה מרזב. והר"י פי' כו' ויש לו חזקה משתי רוחות כו'.** כצ"ל בו':
 
 
 ###### Rashash on Bava Batra 58b:3
@@ -3633,7 +3633,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/58b:3)
 
 
-**בא"ד להסיר לראש צד אחר כו'.**כצ"ל:
+**בא"ד להסיר לראש צד אחר כו'.** כצ"ל:
 
 
 
@@ -3652,7 +3652,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59a:2)
 
 
-**ר"ש ד"ה לא במהרה. כדדרשי' נמי מפי זרעך כו'.**הוא בב"מ (פ"ה) ומה שמצויין ליומא הוא שבוש:
+**ר"ש ד"ה לא במהרה. כדדרשי' נמי מפי זרעך כו'.** הוא בב"מ (פ"ה) ומה שמצויין ליומא הוא שבוש:
 
 
 ###### Rashash on Bava Batra 59a:3
@@ -3660,7 +3660,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59a:3)
 
 
-**ר"ש ד"ה זה ר' אושעיא. שאמר כזקינו.**משולל ההבנה וע' כתובות (ס"ב ב') ובמסה"ש ט"ס:
+**ר"ש ד"ה זה ר' אושעיא. שאמר כזקינו.** משולל ההבנה וע' כתובות (ס"ב ב') ובמסה"ש ט"ס:
 
 
 
@@ -3671,7 +3671,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59b:1)
 
 
-**במשנה ר"ש ד"ה ויכול למחות. דודאי איכא חסרון כדאמרי' כו'.**והתוס' נדחקו לרב יהודה למאי דס"ד דל"ל היזק ראיה. ולכאורה הטעם פשוט דכיון דיש לו חזקה לכן יכול למחות כדי שלא יטעון אחר ג' שנים דשלו הוא. ואולי דמשמע להו דאפילו אם רוצה בעל הגג לתת לו שטר דאין לו זכות בזה ושיוכל בעל החצר לקצצו כשירצה לבנות אצל מ"מ יכול למחות אבל מכל מקום קשה דיכול לומר בשטר אינני מובטח מן העכברים:
+**במשנה ר"ש ד"ה ויכול למחות. דודאי איכא חסרון כדאמרי' כו'.** והתוס' נדחקו לרב יהודה למאי דס"ד דל"ל היזק ראיה. ולכאורה הטעם פשוט דכיון דיש לו חזקה לכן יכול למחות כדי שלא יטעון אחר ג' שנים דשלו הוא. ואולי דמשמע להו דאפילו אם רוצה בעל הגג לתת לו שטר דאין לו זכות בזה ושיוכל בעל החצר לקצצו כשירצה לבנות אצל מ"מ יכול למחות אבל מכל מקום קשה דיכול לומר בשטר אינני מובטח מן העכברים:
 
 
 ###### Rashash on Bava Batra 59b:2
@@ -3679,7 +3679,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/59b:2)
 
 
-**ר"ש ד"ה החזקת**בסה"ע. דכיון דבפניו החזיק כו'. כצ"ל:
+**ר"ש ד"ה החזקת** בסה"ע. דכיון דבפניו החזיק כו'. כצ"ל:
 
 
 
@@ -3706,7 +3706,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60a:3)
 
 
-**ר"ש ד"ה ר"א מתיר. והכי אמרי' לעיל ספ"ב.**כצ"ל:
+**ר"ש ד"ה ר"א מתיר. והכי אמרי' לעיל ספ"ב.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 60a:4
@@ -3757,7 +3757,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60b:5)
 
 
-**ר"ש ד"ה שכבר נגזרה גזירה. חורבן.**לשון גזירה משמעה בכ"מ על דבר העתיד. ויותר הנל"פ שכבר גזרו שחייבין להתאבל. וי"ל גם פי' הרשב"ם דר"ל שתהיה בחורבנה עד עת קץ:
+**ר"ש ד"ה שכבר נגזרה גזירה. חורבן.** לשון גזירה משמעה בכ"מ על דבר העתיד. ויותר הנל"פ שכבר גזרו שחייבין להתאבל. וי"ל גם פי' הרשב"ם דר"ל שתהיה בחורבנה עד עת קץ:
 
 
 ###### Rashash on Bava Batra 60b:6
@@ -3765,7 +3765,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60b:6)
 
 
-**ר"ש ד"ה אפר מקלה. ומשום דאיכא אפר פרה כו'.**נ"ל ראיה מהא דתנן הנוטל שכרו כו' להזות כו' ואפרו אפר מקלה (בכורות פ"ד) אלמא שהוא הפך אפר פרה. אבל רש"י ברפ"ב דתענית פי' דבא לאפוקי עפר:
+**ר"ש ד"ה אפר מקלה. ומשום דאיכא אפר פרה כו'.** נ"ל ראיה מהא דתנן הנוטל שכרו כו' להזות כו' ואפרו אפר מקלה (בכורות פ"ד) אלמא שהוא הפך אפר פרה. אבל רש"י ברפ"ב דתענית פי' דבא לאפוקי עפר:
 
 
 ###### Rashash on Bava Batra 60b:7
@@ -3773,7 +3773,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/60b:7)
 
 
-**תד"ה מים. דפסולין לניסוך.**עמש"כ בסוכה (מ"ח ב'):
+**תד"ה מים. דפסולין לניסוך.** עמש"כ בסוכה (מ"ח ב'):
 
 
 
@@ -3800,7 +3800,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61a:3)
 
 
-**ר"ש ד"ה הכי נמי. והלא סתם בור לא הוי ד"א רוחב כו'.**נ"ל ראיה דאינו רחב יותר מעשרה טפחים. דבב"ק (נ' ב') במשנה איתא מה בור כו' עשרה טפחים ושם בגמרא (נ"א ב') מבואר דברחבה יתר על עמקה לכ"ע אין בו הבל וכן קרי לה שם קטין וכריכא:
+**ר"ש ד"ה הכי נמי. והלא סתם בור לא הוי ד"א רוחב כו'.** נ"ל ראיה דאינו רחב יותר מעשרה טפחים. דבב"ק (נ' ב') במשנה איתא מה בור כו' עשרה טפחים ושם בגמרא (נ"א ב') מבואר דברחבה יתר על עמקה לכ"ע אין בו הבל וכן קרי לה שם קטין וכריכא:
 
 
 ###### Rashash on Bava Batra 61a:4
@@ -3808,7 +3808,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61a:4)
 
 
-**תד"ה והצלעות. וכתיב בהאי קרא ולא יהיו אחוזים בקיר הבית.**כצ"ל:
+**תד"ה והצלעות. וכתיב בהאי קרא ולא יהיו אחוזים בקיר הבית.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 61a:5
@@ -3816,7 +3816,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61a:5)
 
 
-**תד"ה והתא. והא דתנן במסכת מדות כו' ורובד שש כו' דרובד היינו שורה כו'.**ר"ל דלפי' הראשון ע"כ רובד שש פי' כל משך התקרה דתחתונה שהיא רצפת התיכונה (עיין יומא נ"ב בדבריהם) ובאמת אין רובד אלא שורה כדהביאו מתמיד. וכן ביומא (מ"ג ב') במשנה על הרובד הרביעי דר"ל שורה כדפרש"י שם. והמהרש"א שגה בזה במחכ"ת. גם מש"כ ובקרא כו' משמע דלמטה היה חמש תמוה דגם המשנה עצמה אומרת רחבה חמש:
+**תד"ה והתא. והא דתנן במסכת מדות כו' ורובד שש כו' דרובד היינו שורה כו'.** ר"ל דלפי' הראשון ע"כ רובד שש פי' כל משך התקרה דתחתונה שהיא רצפת התיכונה (עיין יומא נ"ב בדבריהם) ובאמת אין רובד אלא שורה כדהביאו מתמיד. וכן ביומא (מ"ג ב') במשנה על הרובד הרביעי דר"ל שורה כדפרש"י שם. והמהרש"א שגה בזה במחכ"ת. גם מש"כ ובקרא כו' משמע דלמטה היה חמש תמוה דגם המשנה עצמה אומרת רחבה חמש:
 
 
 
@@ -3827,7 +3827,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:1)
 
 
-**גמרא האי מאן דמזבין ליה מידי לחבריה.**כ"ה בהרא"ש וכצ"ל:
+**גמרא האי מאן דמזבין ליה מידי לחבריה.** כ"ה בהרא"ש וכצ"ל:
 
 
 ###### Rashash on Bava Batra 61b:2
@@ -3835,7 +3835,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:2)
 
 
-**ר"ש ד"ה דלא ה"ל למימצר. היאך ימצר שדה אחת כו'.**כצ"ל:
+**ר"ש ד"ה דלא ה"ל למימצר. היאך ימצר שדה אחת כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 61b:3
@@ -3843,7 +3843,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:3)
 
 
-**ר"ש ד"ה בוסתני. גנות.**בכ"מ משמעו אילנות ולשון הערוך בערכו גינה של אילנות ועי' לקמן (ס"ח) מאי שלחין גינונייתא שנאמר שלחיך פרדס רמונים וברשב"ם ותוס' שם. ומה שפי' פרדסי כרמים. ובערוך שם פירש גינה של ירק צ"ע דלעיל (ז') מוכח דהוא של רמונים:
+**ר"ש ד"ה בוסתני. גנות.** בכ"מ משמעו אילנות ולשון הערוך בערכו גינה של אילנות ועי' לקמן (ס"ח) מאי שלחין גינונייתא שנאמר שלחיך פרדס רמונים וברשב"ם ותוס' שם. ומה שפי' פרדסי כרמים. ובערוך שם פירש גינה של ירק צ"ע דלעיל (ז') מוכח דהוא של רמונים:
 
 
 ###### Rashash on Bava Batra 61b:4
@@ -3851,7 +3851,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/61b:4)
 
 
-**תד"ה ש"מ שיורי. דפעמים קונה כו' הרבה יותר ממה שהיא שוה כדאמר בפ' מי שהיה כו'.**לכאורה אינה מובנת הראיה משם דהתם הוא משום דרצה הלוקח שישארו בידו בדמי שויין ואדרבה רמב"ח שם היה סבור דאינו יכול להעלות על דמיו וכמתניתין דאין שומעין להן. ונ"ל דראייתם היא מהא דסיים שם וטירפא בכמה כתבינן והיינו היכא דקבלה הבע"ח באלף זוז אלמא דיוכל להיות שיקבלנה בכפל שווייה. ואולי תיבת וכו' שבדבריהם שאין לה מקום באשר היא שם צריך להציגה בסוף אחר תיבת ואיסתליק ויכוונו למש"כ:
+**תד"ה ש"מ שיורי. דפעמים קונה כו' הרבה יותר ממה שהיא שוה כדאמר בפ' מי שהיה כו'.** לכאורה אינה מובנת הראיה משם דהתם הוא משום דרצה הלוקח שישארו בידו בדמי שויין ואדרבה רמב"ח שם היה סבור דאינו יכול להעלות על דמיו וכמתניתין דאין שומעין להן. ונ"ל דראייתם היא מהא דסיים שם וטירפא בכמה כתבינן והיינו היכא דקבלה הבע"ח באלף זוז אלמא דיוכל להיות שיקבלנה בכפל שווייה. ואולי תיבת וכו' שבדבריהם שאין לה מקום באשר היא שם צריך להציגה בסוף אחר תיבת ואיסתליק ויכוונו למש"כ:
 
 
 
@@ -3870,7 +3870,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62a:2)
 
 
-**ר"ש ד"ה היכא דאיכא. הכי ה"ל למכתב שמעון כנגד יהודה כלומר כו'.**כצ"ל:
+**ר"ש ד"ה היכא דאיכא. הכי ה"ל למכתב שמעון כנגד יהודה כלומר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 62a:3
@@ -3894,7 +3894,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62a:5)
 
 
-**תד"ה ואי. לשון נכסיי שאני כו'.**כצ"ל בשני יודי"ן עי' ברא"ש:
+**תד"ה ואי. לשון נכסיי שאני כו'.** כצ"ל בשני יודי"ן עי' ברא"ש:
 
 
 ###### Rashash on Bava Batra 62a:6
@@ -3902,7 +3902,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62a:6)
 
 
-**תד"ה מדהוה. ה"נ אם מצר מצר ראובן ושמעון כו' דקנה כנגד הארוך כו'.**מש"כ המהרש"א דאם מצד מזרח מצר ראובן לחוד כו' ג"כ מודה רב דקנה כנגד הארוך. לדעתי אינו מוכרח דמאי חזית למיזל בתר הארוך והקצר תלינן במאי דאין כותבין מצר עולם. ניזל בתר הקצר והארוך נתלה במה שאין כותבין חצי מצר:
+**תד"ה מדהוה. ה"נ אם מצר מצר ראובן ושמעון כו' דקנה כנגד הארוך כו'.** מש"כ המהרש"א דאם מצד מזרח מצר ראובן לחוד כו' ג"כ מודה רב דקנה כנגד הארוך. לדעתי אינו מוכרח דמאי חזית למיזל בתר הארוך והקצר תלינן במאי דאין כותבין מצר עולם. ניזל בתר הקצר והארוך נתלה במה שאין כותבין חצי מצר:
 
 
 
@@ -3913,7 +3913,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62b:1)
 
 
-**תד"ה איתמר. כגון לעיל דאמר דאיכא סהדי למר כו'.**וכן איתא בהרא"ש ומצויין (ל"ב) והוא שבוש וצ"ל (מ"ג ב'):
+**תד"ה איתמר. כגון לעיל דאמר דאיכא סהדי למר כו'.** וכן איתא בהרא"ש ומצויין (ל"ב) והוא שבוש וצ"ל (מ"ג ב'):
 
 
 ###### Rashash on Bava Batra 62b:2
@@ -3921,7 +3921,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62b:2)
 
 
-**בא"ד דמספקא ליה לר' יוסי.**כצ"ל:
+**בא"ד דמספקא ליה לר' יוסי.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 62b:3
@@ -3929,7 +3929,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/62b:3)
 
 
-**תד"ה חזינא. פלגא דאית לי כו'.**כצ"ל:
+**תד"ה חזינא. פלגא דאית לי כו'.** כצ"ל:
 
 
 
@@ -3940,7 +3940,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:1)
 
 
-**גמרא לטפיח אין פחות מי"ו.**כצ"ל:
+**גמרא לטפיח אין פחות מי"ו.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 63a:2
@@ -3948,7 +3948,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:2)
 
 
-**ר"ש ד"ה פשיטא. או כל המחלק נכסיו על פיו שאמר כו'.**כצ"ל:
+**ר"ש ד"ה פשיטא. או כל המחלק נכסיו על פיו שאמר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 63a:3
@@ -3956,7 +3956,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:3)
 
 
-**ר"ש ד"ה תנו חלק. בתוספתא דהך בבא**(ר"ל דב"ב) כו' הכא מיירי כו' א"נ כו' תנו חלק לפלוני בני כו'. בד"י ליתא מלת בני וכן בהג"א ובהעתקת ב"י ומשמע לכאורה דבהאי גוונא דתוספתא אפי' אמר יחלוק פלוני ג"כ הדין דיורש עם הבנים וכ"מ בנ"י לחילוקו בין התוספתא להגמרא אך מלשון הטור סי' רנ"ג אות מ' ל"מ כן וכן מלשון הרמ"א שם סכ"ד:
+**ר"ש ד"ה תנו חלק. בתוספתא דהך בבא** (ר"ל דב"ב) כו' הכא מיירי כו' א"נ כו' תנו חלק לפלוני בני כו'. בד"י ליתא מלת בני וכן בהג"א ובהעתקת ב"י ומשמע לכאורה דבהאי גוונא דתוספתא אפי' אמר יחלוק פלוני ג"כ הדין דיורש עם הבנים וכ"מ בנ"י לחילוקו בין התוספתא להגמרא אך מלשון הטור סי' רנ"ג אות מ' ל"מ כן וכן מלשון הרמ"א שם סכ"ד:
 
 
 ###### Rashash on Bava Batra 63a:4
@@ -3980,7 +3980,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63a:6)
 
 
-**ר"ש ד"ה סומכוס. ור"ח פי' דאזדא סומכוס לטעמיה.**נראה דצ"ל וגם ר"ח כו':
+**ר"ש ד"ה סומכוס. ור"ח פי' דאזדא סומכוס לטעמיה.** נראה דצ"ל וגם ר"ח כו':
 
 
 ###### Rashash on Bava Batra 63a:7
@@ -4007,7 +4007,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63b:2)
 
 
-**ר"ש ד"ה האי מאן. ומכר לו כו' ואת הדות צריך לו כו'.**כצ"ל:
+**ר"ש ד"ה האי מאן. ומכר לו כו' ואת הדות צריך לו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 63b:3
@@ -4015,7 +4015,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63b:3)
 
 
-**בא"ד אבל למיקני בו"ד לא שאין כו'.**כצ"ל:
+**בא"ד אבל למיקני בו"ד לא שאין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 63b:4
@@ -4023,7 +4023,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/63b:4)
 
 
-**תד"ה שאם. ואמר בעל העליה לבעה"ב לבנות כו' אומר ר"י דוקא כו'.**כצ"ל:
+**תד"ה שאם. ואמר בעל העליה לבעה"ב לבנות כו' אומר ר"י דוקא כו'.** כצ"ל:
 
 
 
@@ -4034,7 +4034,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/64a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/64a:1)
 
 
-**תד"ה ואס"ד. פי' בקונטרס כו' וגם הבנין שלמטה ממנה קנה כו'.**כצ"ל:
+**תד"ה ואס"ד. פי' בקונטרס כו' וגם הבנין שלמטה ממנה קנה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 64a:2
@@ -4058,7 +4058,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/64a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/64a:4)
 
 
-**ר"ש ד"ה בזמן שא"ל. ולרבנן כו' ולרווחא כו' ולא עיכבת דרך כו'.**כיון דע"כ צ"ל דלרווחא כו' יותר נראה לומר דגם על הבור והדות גופייהו נתכוון לרווחא כמו שאמר בפירוש:
+**ר"ש ד"ה בזמן שא"ל. ולרבנן כו' ולרווחא כו' ולא עיכבת דרך כו'.** כיון דע"כ צ"ל דלרווחא כו' יותר נראה לומר דגם על הבור והדות גופייהו נתכוון לרווחא כמו שאמר בפירוש:
 
 
 
@@ -4069,7 +4069,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/64b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/64b:1)
 
 
-**ר"ש ד"ה בין ישובין. ואית דגרסי יושבים.**נראה דר"ל ובנקוד שורוק קמ"ץ שהוא בינוני מבנין פעל:
+**ר"ש ד"ה בין ישובין. ואית דגרסי יושבים.** נראה דר"ל ובנקוד שורוק קמ"ץ שהוא בינוני מבנין פעל:
 
 
 
@@ -4088,7 +4088,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65a:2)
 
 
-**שם ואי איתמר בהא כו' אבל בההיא אימא מודי ליה לרב כו'.**כצ"ל:
+**שם ואי איתמר בהא כו' אבל בההיא אימא מודי ליה לרב כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 65a:3
@@ -4096,7 +4096,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65a:3)
 
 
-**ר"ש ד"ה שניהם במכר. ולא מקרי ע"ר אפי' לרבנן כו'.**נראה דצ"ל אפי' לר"ע:
+**ר"ש ד"ה שניהם במכר. ולא מקרי ע"ר אפי' לרבנן כו'.** נראה דצ"ל אפי' לר"ע:
 
 
 ###### Rashash on Bava Batra 65a:4
@@ -4115,7 +4115,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65b:1)
 
 
-**ר"ש ד"ה לימא. דאי כר"מ כו' כגון קנים שבכרם כו'.**עי' לקמן (ס"ט) דזה הוא לכ"ע רק דנ"מ ביניהם במשפיין ולא מוקמן:
+**ר"ש ד"ה לימא. דאי כר"מ כו' כגון קנים שבכרם כו'.** עי' לקמן (ס"ט) דזה הוא לכ"ע רק דנ"מ ביניהם במשפיין ולא מוקמן:
 
 
 ###### Rashash on Bava Batra 65b:2
@@ -4131,7 +4131,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/65b:3)
 
 
-**תד"ה צינור. ודוקא כו' אבל כו' המשכה היא.**עי' ש"ך סי' ר"א ס"ק ע"ז. ואין תירוצו עולה על דברי התוס' כמבואר. ולעד"נ דכיון דלשון הטוש"ע שם דכל הצינור נעשה כלי ע"י הגומא לכן לא מהני ההמשכה דרך עליו כדאיתא שם סעיף מ"ו וע"ש בב"י לשון המרדכי בשם השאלתות וכש"כ דא"ש טפי לדעה שהביא הרמ"א שם דאין המשכה מועלת אלא ע"ג קרקע הראוי להתבלע בה:
+**תד"ה צינור. ודוקא כו' אבל כו' המשכה היא.** עי' ש"ך סי' ר"א ס"ק ע"ז. ואין תירוצו עולה על דברי התוס' כמבואר. ולעד"נ דכיון דלשון הטוש"ע שם דכל הצינור נעשה כלי ע"י הגומא לכן לא מהני ההמשכה דרך עליו כדאיתא שם סעיף מ"ו וע"ש בב"י לשון המרדכי בשם השאלתות וכש"כ דא"ש טפי לדעה שהביא הרמ"א שם דאין המשכה מועלת אלא ע"ג קרקע הראוי להתבלע בה:
 
 
 
@@ -4142,7 +4142,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66a:1)
 
 
-**ר"ש**(ברה"ע) והלכך משמסר שטרותיו לב"ד כו'. עי' מכות (ג' ב') תד"ה המוסר שהשיגו ע"ז:
+**ר"ש** (ברה"ע) והלכך משמסר שטרותיו לב"ד כו'. עי' מכות (ג' ב') תד"ה המוסר שהשיגו ע"ז:
 
 
 ###### Rashash on Bava Batra 66a:2
@@ -4150,7 +4150,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66a:2)
 
 
-**ר"ש ד"ה ומתמה גמרא. וה"ט דמדאורייתא כו' ואפי' נפלו בתר הכי שאובין בטלו בתוכה א"נ כו'.**כ"נ דצ"ל והוא כדעת ר"ת שבתד"ה מכלל בסופו. אלא דס"ל דמדרבנן מיהא מיפסל ברובא ול"א קמא קמא בטיל וכההיא דיבמות ובהכי מיירי הא דצינור דשמעתין:
+**ר"ש ד"ה ומתמה גמרא. וה"ט דמדאורייתא כו' ואפי' נפלו בתר הכי שאובין בטלו בתוכה א"נ כו'.** כ"נ דצ"ל והוא כדעת ר"ת שבתד"ה מכלל בסופו. אלא דס"ל דמדרבנן מיהא מיפסל ברובא ול"א קמא קמא בטיל וכההיא דיבמות ובהכי מיירי הא דצינור דשמעתין:
 
 
 ###### Rashash on Bava Batra 66a:3
@@ -4158,7 +4158,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66a:3)
 
 
-**ר"ש ד"ה ועוד. דר"א לא קמפליג מידי בין קבעו מעיקרא כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה ועוד. דר"א לא קמפליג מידי בין קבעו מעיקרא כו'.** כ"נ דצ"ל:
 
 
 
@@ -4169,7 +4169,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/66b:1)
 
 
-**תד"ה מכלל. דריקן משמע לגמרי ריקן כו'.**ק"ל דגבי עבד עברי כתיב לא תשלחנו ריקם ופליגי תנאי בקדושין (י"ז) בשיעור הענקתו. וכן ריקם דגבי בכור (שם) שיעורו ה' סלעים וכן לגבי ראיה (שם) ובלשון חכמים (סוכה מ"ו) כלי ריקן מחזיק מלא אינו מחזיק:
+**תד"ה מכלל. דריקן משמע לגמרי ריקן כו'.** ק"ל דגבי עבד עברי כתיב לא תשלחנו ריקם ופליגי תנאי בקדושין (י"ז) בשיעור הענקתו. וכן ריקם דגבי בכור (שם) שיעורו ה' סלעים וכן לגבי ראיה (שם) ובלשון חכמים (סוכה מ"ו) כלי ריקן מחזיק מלא אינו מחזיק:
 
 
 
@@ -4180,7 +4180,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:1)
 
 
-**ר"ש ד"ה אפי' מאיצטרובלא. ואע"ג דרבותינו הגאונים שתקנו כו'.**כצ"ל:
+**ר"ש ד"ה אפי' מאיצטרובלא. ואע"ג דרבותינו הגאונים שתקנו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 67a:2
@@ -4188,7 +4188,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:2)
 
 
-**ר"ש במשנה ד"ה המוכר. מכר בתים הפתוחים לחצר.**ר"ל לאפוקי הפתוחים לר"ה ואין להם מבוא כלל בחצר אבל הפתוחים לבית הפתוח לחצר זהו בתים הפנימים שבברייתא דמכורים ועי' בנ"י:
+**ר"ש במשנה ד"ה המוכר. מכר בתים הפתוחים לחצר.** ר"ל לאפוקי הפתוחים לר"ה ואין להם מבוא כלל בחצר אבל הפתוחים לבית הפתוח לחצר זהו בתים הפנימים שבברייתא דמכורים ועי' בנ"י:
 
 
 ###### Rashash on Bava Batra 67a:3
@@ -4196,7 +4196,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:3)
 
 
-**ר"ש ד"ה הרי כולן מכורין. תשמישי הבית כולן כו' ולא חיטי ושערי.**וכ"כ במתניתין דלעיל וכ"ה בטוש"ע (והנ"י לא כתב כן). ונראה דחילייהו מדתנן אבל לא את המטלטלין ולא פריט להו כמו לעיל גבי בית ע"כ משום סיפא דכולן מכורין קאמר מטלטלין בכדי לכלול כל מאני תשמישא אבל חיטי ושערי דאינן בכלל מטלטלין כדלקמן (ק"נ) אין לנו (והנ"י יאמר דלהכי נקיט מטלטלין כדי לקצר והכוונה להני דפריט לעיל גבי בית) וממש"כ הרשב"ם במתניתין דלקמן דחיטי ושערי מכ"ש דמכורין מק"ו דעבדים ובהמה מוכח דס"ל דעבדים ובהמה ג"כ אינם בכלל מאני תשמישא. א"כ היכא דחו"ש אינם בכלל ה"ה עבדים ובהמה (או כש"כ) והא דלקמן (ק"נ) דאיבעי' הני עבדי אי כמטלטלי ור"ל וישנה בכלל מתנת מטלטלי. ע"כ היינו דוקא היכא דחו"ש בכללה כגון דאמר כל מטלטלי וכ"כ הה"מ בפי"א מהל' זכייה הי"ג וכ"מ ברשב"ם שם ד"ה לבר מחיטי ושערי. ולכן תמוהים לי דברי התוס' לקמן (ס"ח) ד"ה אלא מש"כ וה"ה כו' אפי' גבי חצר יהו מכורים. כיון דגם חו"ש אינם מכורים א"כ ה"ה עבדים ובהמה (וק"ו ליכא שהרי אכתי לא אסיק הסברא דניידי) וצ"ל דהתוס' פליגי על הרשב"ם והה"מ וס"ל דעבדי ובהמה נכללים טפי במאני תשמישא (וכן במטלטלי) מן חו"ש. ונ"ל שהוא ע"פ שפרש"י ותוס' בקדושין (כ"ח ב) דשור דמי לכלי מפני שמשתמשין בו. והאחרונים לא דברו מאומה בזה וצ"ע:
+**ר"ש ד"ה הרי כולן מכורין. תשמישי הבית כולן כו' ולא חיטי ושערי.** וכ"כ במתניתין דלעיל וכ"ה בטוש"ע (והנ"י לא כתב כן). ונראה דחילייהו מדתנן אבל לא את המטלטלין ולא פריט להו כמו לעיל גבי בית ע"כ משום סיפא דכולן מכורין קאמר מטלטלין בכדי לכלול כל מאני תשמישא אבל חיטי ושערי דאינן בכלל מטלטלין כדלקמן (ק"נ) אין לנו (והנ"י יאמר דלהכי נקיט מטלטלין כדי לקצר והכוונה להני דפריט לעיל גבי בית) וממש"כ הרשב"ם במתניתין דלקמן דחיטי ושערי מכ"ש דמכורין מק"ו דעבדים ובהמה מוכח דס"ל דעבדים ובהמה ג"כ אינם בכלל מאני תשמישא. א"כ היכא דחו"ש אינם בכלל ה"ה עבדים ובהמה (או כש"כ) והא דלקמן (ק"נ) דאיבעי' הני עבדי אי כמטלטלי ור"ל וישנה בכלל מתנת מטלטלי. ע"כ היינו דוקא היכא דחו"ש בכללה כגון דאמר כל מטלטלי וכ"כ הה"מ בפי"א מהל' זכייה הי"ג וכ"מ ברשב"ם שם ד"ה לבר מחיטי ושערי. ולכן תמוהים לי דברי התוס' לקמן (ס"ח) ד"ה אלא מש"כ וה"ה כו' אפי' גבי חצר יהו מכורים. כיון דגם חו"ש אינם מכורים א"כ ה"ה עבדים ובהמה (וק"ו ליכא שהרי אכתי לא אסיק הסברא דניידי) וצ"ל דהתוס' פליגי על הרשב"ם והה"מ וס"ל דעבדי ובהמה נכללים טפי במאני תשמישא (וכן במטלטלי) מן חו"ש. ונ"ל שהוא ע"פ שפרש"י ותוס' בקדושין (כ"ח ב) דשור דמי לכלי מפני שמשתמשין בו. והאחרונים לא דברו מאומה בזה וצ"ע:
 
 
 ###### Rashash on Bava Batra 67a:4
@@ -4204,7 +4204,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:4)
 
 
-**ר"ש ד"ה אלא אוירא. ודמים כו' דאין אונאה לקרקעות.**וכ"ע התוי"ט אבל לדעת הסוברין דבפלגא איכא כו' כשהדמים יותר מפלג הוה ביטול מקח. דבריו סותרין זא"ז וע' בדבריו בכתובות שם שהאריך בזה:
+**ר"ש ד"ה אלא אוירא. ודמים כו' דאין אונאה לקרקעות.** וכ"ע התוי"ט אבל לדעת הסוברין דבפלגא איכא כו' כשהדמים יותר מפלג הוה ביטול מקח. דבריו סותרין זא"ז וע' בדבריו בכתובות שם שהאריך בזה:
 
 
 ###### Rashash on Bava Batra 67a:5
@@ -4212,7 +4212,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:5)
 
 
-**ר"ש ד"ה ורבנן סברי. דדרתא ודירתא כו' ולהך לישנא כו' חצר כו' הכל מודין כו'.**אינו מוכרח. וגם לבד דלישנא דמתניתין דחיקא טובא לפ"ז וכדמסיק קשה ג"כ מדוע ל"א ג"כ ואי דא"ל חצר כ"ע ל"פ דאוירא משמע לאפוקי מפשטא דמתניתין:
+**ר"ש ד"ה ורבנן סברי. דדרתא ודירתא כו' ולהך לישנא כו' חצר כו' הכל מודין כו'.** אינו מוכרח. וגם לבד דלישנא דמתניתין דחיקא טובא לפ"ז וכדמסיק קשה ג"כ מדוע ל"א ג"כ ואי דא"ל חצר כ"ע ל"פ דאוירא משמע לאפוקי מפשטא דמתניתין:
 
 
 ###### Rashash on Bava Batra 67a:6
@@ -4228,7 +4228,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67a:7)
 
 
-**ר"ש ד"ה כיון שהחזיק. והא דאמרי' בח"ה כו' לא תיקשי לשמואל כו'.**התם מימרא היא ומימרא א"ל דלא ס"ל. יותר ה"ל להביא משמואל גופיה דאמר שם (נ"ד) דל"ק אלא מקום מכושו בלבד וע"ש בדבריו:
+**ר"ש ד"ה כיון שהחזיק. והא דאמרי' בח"ה כו' לא תיקשי לשמואל כו'.** התם מימרא היא ומימרא א"ל דלא ס"ל. יותר ה"ל להביא משמואל גופיה דאמר שם (נ"ד) דל"ק אלא מקום מכושו בלבד וע"ש בדבריו:
 
 
 
@@ -4239,7 +4239,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67b:1)
 
 
-**ר"ש ד"ה מכר את הנסרים. אינם כיבשי דא"כ תקשי אמתניתין כו'.**ברייתא זו ע"כ פליגא אמתניתין דבמשנה איתא דאם אמר וכל מה שבתוכו גם העכירין מכורין ובברייתא תני בין כך כו' ע' ברא"ש. יותר ה"ל לומר מסיפא גופא דתני בין כך כו' לא את העכירין. ואולי גירסא אחרת היה לפניו בברייתא עי' רש"ל והגה' הב"ח:
+**ר"ש ד"ה מכר את הנסרים. אינם כיבשי דא"כ תקשי אמתניתין כו'.** ברייתא זו ע"כ פליגא אמתניתין דבמשנה איתא דאם אמר וכל מה שבתוכו גם העכירין מכורין ובברייתא תני בין כך כו' ע' ברא"ש. יותר ה"ל לומר מסיפא גופא דתני בין כך כו' לא את העכירין. ואולי גירסא אחרת היה לפניו בברייתא עי' רש"ל והגה' הב"ח:
 
 
 ###### Rashash on Bava Batra 67b:2
@@ -4255,7 +4255,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67b:3)
 
 
-**תד"ה ים. ור"ש מגיה כו'.**כן הוגה בגליון וישר שכן איתא בהר"ש בשלהי טהרות:
+**תד"ה ים. ור"ש מגיה כו'.** כן הוגה בגליון וישר שכן איתא בהר"ש בשלהי טהרות:
 
 
 ###### Rashash on Bava Batra 67b:4
@@ -4271,7 +4271,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/67b:5)
 
 
-**ר"ש במשנה ד"ה הנסרים. שנותנין ע"ג כו' ועומדין עליהם כו'.**וכ"מ בס"פ כ"ב דכלים וכ"כ הרמב"ם בחבורו ודלא כבפירושו ונמשך אחריו הרע"ב:
+**ר"ש במשנה ד"ה הנסרים. שנותנין ע"ג כו' ועומדין עליהם כו'.** וכ"מ בס"פ כ"ב דכלים וכ"כ הרמב"ם בחבורו ודלא כבפירושו ונמשך אחריו הרע"ב:
 
 
 
@@ -4282,7 +4282,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68a:1)
 
 
-**ר"ש ד"ה בין בימות החמה. שהן מועטין כו'.**מדוע לא נפרש כההיא דלעיל (נ"ה ב') ושביל כו' הקבוע בין ביה"ח כו'. ור"ל שאין פוסקין אף ביה"ח אז חשיבי ולא בטלי ועמש"כ באהלות פ"י מ"ד:
+**ר"ש ד"ה בין בימות החמה. שהן מועטין כו'.** מדוע לא נפרש כההיא דלעיל (נ"ה ב') ושביל כו' הקבוע בין ביה"ח כו'. ור"ל שאין פוסקין אף ביה"ח אז חשיבי ולא בטלי ועמש"כ באהלות פ"י מ"ד:
 
 
 ###### Rashash on Bava Batra 68a:2
@@ -4290,7 +4290,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68a:2)
 
 
-**ר"ש ד"ה וכל תשמישיו. וכדמפרש לקמן שכתב לו מצרים החיצונים.**וכ"מ מדבריו לקמן דלא בעינן רק שימצר לו מצרים החיצונים ואע"פ שלא כתב ואלין מצרנוהי. ולעיל (ר"ד ס"ג) פי' על כי האי לישנא דדוקא בשכתב לו כן ומשום יתור לישנא. ואולי דאי משום יתור לשון לא ה"ל לחלק בין וכל מה שבתוכה לוכל תשמישיו כדהתם:
+**ר"ש ד"ה וכל תשמישיו. וכדמפרש לקמן שכתב לו מצרים החיצונים.** וכ"מ מדבריו לקמן דלא בעינן רק שימצר לו מצרים החיצונים ואע"פ שלא כתב ואלין מצרנוהי. ולעיל (ר"ד ס"ג) פי' על כי האי לישנא דדוקא בשכתב לו כן ומשום יתור לישנא. ואולי דאי משום יתור לשון לא ה"ל לחלק בין וכל מה שבתוכה לוכל תשמישיו כדהתם:
 
 
 ###### Rashash on Bava Batra 68a:3
@@ -4298,7 +4298,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68a:3)
 
 
-**ר"ש ד"ה הכי כתוב. אבל אם א"ל מרחץ כו' הואיל כו' לתשמיש בית הבד כו'.**פתח במרחץ וסיים בבית הבד:
+**ר"ש ד"ה הכי כתוב. אבל אם א"ל מרחץ כו' הואיל כו' לתשמיש בית הבד כו'.** פתח במרחץ וסיים בבית הבד:
 
 
 ###### Rashash on Bava Batra 68a:4
@@ -4317,7 +4317,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68b:1)
 
 
-**ר"ש ד"ה המוקצים. מזומנים.**בכ"מ מוקצה הוא הפך מזומן. אלא פירושו הוא הפרשה. או מדעתו או מדבר אחר או לד"א ולכן נופל עליה שפיר לשון ממנה או לה דבכאן:
+**ר"ש ד"ה המוקצים. מזומנים.** בכ"מ מוקצה הוא הפך מזומן. אלא פירושו הוא הפרשה. או מדעתו או מדבר אחר או לד"א ולכן נופל עליה שפיר לשון ממנה או לה דבכאן:
 
 
 ###### Rashash on Bava Batra 68b:2
@@ -4325,7 +4325,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68b:2)
 
 
-**ר"ש ד"ה ה"ג איפוך. הא קתני בסיפא כו' ואם א"ל כל מה שבתוכה כו' בין כך כו' לא את שיריה כו'.**אמת שכ"ה בתוספתא דאחר מאמר ר"י בסנטר וכו' איתא ואם א"ל היא וכל מה שבתוכה הרי כולן מכורין ואע"פ כו' לא מכר את שיריה כו' ע"ש. אבל לפ"ז מאי מקשה לעיל פיסקי בגי הוא דל"מ הא בגי עצמן מזדבני. ש"ה משום דא"ל וכל מה שבתוכה וכדאמר בהדיא ואם א"ל וכל מה שבתוכה הרי כולן מכורין וקאי גם אסנטר ואי משום דלא משמע ליה דוכ"מ שבתוכה ליהני לבגי שהרי הם חוצה לה א"כ יקשה לי מגופיה מהא דאמר דובכ"מ שבתוכה נכלל גם סנטר וצ"ע:
+**ר"ש ד"ה ה"ג איפוך. הא קתני בסיפא כו' ואם א"ל כל מה שבתוכה כו' בין כך כו' לא את שיריה כו'.** אמת שכ"ה בתוספתא דאחר מאמר ר"י בסנטר וכו' איתא ואם א"ל היא וכל מה שבתוכה הרי כולן מכורין ואע"פ כו' לא מכר את שיריה כו' ע"ש. אבל לפ"ז מאי מקשה לעיל פיסקי בגי הוא דל"מ הא בגי עצמן מזדבני. ש"ה משום דא"ל וכל מה שבתוכה וכדאמר בהדיא ואם א"ל וכל מה שבתוכה הרי כולן מכורין וקאי גם אסנטר ואי משום דלא משמע ליה דוכ"מ שבתוכה ליהני לבגי שהרי הם חוצה לה א"כ יקשה לי מגופיה מהא דאמר דובכ"מ שבתוכה נכלל גם סנטר וצ"ע:
 
 
 ###### Rashash on Bava Batra 68b:3
@@ -4333,7 +4333,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/68b:3)
 
 
-**ר"ש במשנה ד"ה את הקנים שבכרם. ובגמרא כו' מכלל דאילו שתק היו מכורין כו'.**מזה אין ראיה לכרם דהיינו ב' כנגד ב' וא' יוצא זנב דיש לו שם בפ"ע והוה כמו ערוגה קטנה של בשמים דלקמן. והתם מיירי בפחות מה' גפנים או דאינן נטועין כהלכתן. ומתני' נמי א"ל דמיירי בכה"ג ודקאמר שבכרם ל"ד אלא אשיגרת לישן הוא:
+**ר"ש במשנה ד"ה את הקנים שבכרם. ובגמרא כו' מכלל דאילו שתק היו מכורין כו'.** מזה אין ראיה לכרם דהיינו ב' כנגד ב' וא' יוצא זנב דיש לו שם בפ"ע והוה כמו ערוגה קטנה של בשמים דלקמן. והתם מיירי בפחות מה' גפנים או דאינן נטועין כהלכתן. ומתני' נמי א"ל דמיירי בכה"ג ודקאמר שבכרם ל"ד אלא אשיגרת לישן הוא:
 
 
 
@@ -4352,7 +4352,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69a:2)
 
 
-**ר"ש ד"ה ואע"ג דלא מחתן. והא דאמרן לעיל כו'.**הוא בדף ס"ה ב':
+**ר"ש ד"ה ואע"ג דלא מחתן. והא דאמרן לעיל כו'.** הוא בדף ס"ה ב':
 
 
 ###### Rashash on Bava Batra 69a:3
@@ -4360,7 +4360,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69a:3)
 
 
-**ר"ש ד"ה ואע"ג דמטאי למיחצד. ובדלא מטאי לא איצטריך כו' וזה הלוקח לא יניח כו'.**אלמה לא. כמו שייר שני אילנות לר"ע דבע"י מוכר ולכי יבשי אין לו קרקע מ"מ כ"ז שלא יבשו לא מ"ל ליה עקור אילנך וזיל:
+**ר"ש ד"ה ואע"ג דמטאי למיחצד. ובדלא מטאי לא איצטריך כו' וזה הלוקח לא יניח כו'.** אלמה לא. כמו שייר שני אילנות לר"ע דבע"י מוכר ולכי יבשי אין לו קרקע מ"מ כ"ז שלא יבשו לא מ"ל ליה עקור אילנך וזיל:
 
 
 ###### Rashash on Bava Batra 69a:4
@@ -4368,7 +4368,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69a:4)
 
 
-**ר"ש ד"ה אע"ג דקביע. השומירה בקרקע ואינה מיטלטלת עוד כיון דטוחה בטיט חשיבא ויש כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה אע"ג דקביע. השומירה בקרקע ואינה מיטלטלת עוד כיון דטוחה בטיט חשיבא ויש כו'.** כ"נ דצ"ל:
 
 
 
@@ -4379,7 +4379,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69b:1)
 
 
-**ר"ש ד"ה ארעא ביה דיקלי. ל"ל ללוקח דיקלי כו'.**לכאורה ה"נ למחוק תיבת ללוקח דיותר נל"פ דמלות ל"ל דיקלי דבגמרא הוא מנושא הענין ור"ל דאי לית בה דיקלי אמרי' דהכי קא"ל דחזיא לדיקלי וממלת ליה (דלכאורה לפ"ז הל"ל בה או ביה) אין ראיה דה"נ קאמר בסמוך ליה על כוונה זו. אבל נראה דהיה לפניו הגי' מ"ט דחזיא כו' וכ"ה הגי' ברי"ף ולכן הוכרח לפרש כן:
+**ר"ש ד"ה ארעא ביה דיקלי. ל"ל ללוקח דיקלי כו'.** לכאורה ה"נ למחוק תיבת ללוקח דיותר נל"פ דמלות ל"ל דיקלי דבגמרא הוא מנושא הענין ור"ל דאי לית בה דיקלי אמרי' דהכי קא"ל דחזיא לדיקלי וממלת ליה (דלכאורה לפ"ז הל"ל בה או ביה) אין ראיה דה"נ קאמר בסמוך ליה על כוונה זו. אבל נראה דהיה לפניו הגי' מ"ט דחזיא כו' וכ"ה הגי' ברי"ף ולכן הוכרח לפרש כן:
 
 
 ###### Rashash on Bava Batra 69b:2
@@ -4387,7 +4387,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69b:2)
 
 
-**ר"ש ד"ה גופני ודיקלי. וי"מ כו' והלכך המוטב דהיינו גפנים כו'.**עי' לקמן (פ"ב) תד"ה מתקיף בסופו:
+**ר"ש ד"ה גופני ודיקלי. וי"מ כו' והלכך המוטב דהיינו גפנים כו'.** עי' לקמן (פ"ב) תד"ה מתקיף בסופו:
 
 
 ###### Rashash on Bava Batra 69b:3
@@ -4395,7 +4395,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/69b:3)
 
 
-**ר"ש ד"ה כל שעולין. ובדקל מיירי כדמפרש כו' שגבוה הרבה כו'.**כצ"ל:
+**ר"ש ד"ה כל שעולין. ובדקל מיירי כדמפרש כו' שגבוה הרבה כו'.** כצ"ל:
 
 
 
@@ -4433,7 +4433,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/70b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/70b:3)
 
 
-**שם וצריך לפרש צריך כו'.**כצ"ל:
+**שם וצריך לפרש צריך כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 70b:4
@@ -4449,7 +4449,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/70b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/70b:5)
 
 
-**תד"ה מאן. ואין להקשות לר"א דא"ל מתוך שאינו יכול לישבע משלם כו'.**בב"מ (ג' ב') בד"ה בכוליה פשיטא להו דבשבועה דרבנן לא אמרי' מתוך שאינו יכול לישבע משלם ולמאי דמסקי לעיל בשם ר"ת דהכא א"ח אלא שבועה דרבנן ליכא לאקשויי מידי וכ"כ בעל המאור ע"ש. וע"כ צ"ל דלא כתבו הכא אלא לשיטת הריב"א (בב"ק ק"ז) דמחייב שבועה דאורייתא בנאנסו אפי' בלא הודאה ולדידיה גם בטוען החזרתי צריך שבועה דאורייתא כיון דאינו נאמן אלא ע"י מיגו דנאנסו לא עדיף מיניה. וא"כ מוכח כדעת הסמ"ע והב"ח שהביא הש"ך בסי' רצ"ה סק"ג ודלא כהש"ך שם. ומש"כ שם דכ"מ להדיא בדבריהם לעיל (ל"ד) בד"ה הוי מחויב (וט"ס שם ל"ג ב') נראה דכוונתו למש"כ שם וכ"ת דהא ל"ח מיגו דהא אם אמר לא חטפי הוי חייב שבועה דאורייתא משמע דאבל עתה כשטוען דידי חטפי לא מחייבינן ליה אלא שבועה דרבנן. אבל זה דוחק דמאין פסיקא להו כ"כ. אלא פשוט דר"ל דזה יודע דעד אחד קם לשבועה לכן טוען דידי חטפי דסובר שבזה יאמן בלא שבועה דאורייתא:
+**תד"ה מאן. ואין להקשות לר"א דא"ל מתוך שאינו יכול לישבע משלם כו'.** בב"מ (ג' ב') בד"ה בכוליה פשיטא להו דבשבועה דרבנן לא אמרי' מתוך שאינו יכול לישבע משלם ולמאי דמסקי לעיל בשם ר"ת דהכא א"ח אלא שבועה דרבנן ליכא לאקשויי מידי וכ"כ בעל המאור ע"ש. וע"כ צ"ל דלא כתבו הכא אלא לשיטת הריב"א (בב"ק ק"ז) דמחייב שבועה דאורייתא בנאנסו אפי' בלא הודאה ולדידיה גם בטוען החזרתי צריך שבועה דאורייתא כיון דאינו נאמן אלא ע"י מיגו דנאנסו לא עדיף מיניה. וא"כ מוכח כדעת הסמ"ע והב"ח שהביא הש"ך בסי' רצ"ה סק"ג ודלא כהש"ך שם. ומש"כ שם דכ"מ להדיא בדבריהם לעיל (ל"ד) בד"ה הוי מחויב (וט"ס שם ל"ג ב') נראה דכוונתו למש"כ שם וכ"ת דהא ל"ח מיגו דהא אם אמר לא חטפי הוי חייב שבועה דאורייתא משמע דאבל עתה כשטוען דידי חטפי לא מחייבינן ליה אלא שבועה דרבנן. אבל זה דוחק דמאין פסיקא להו כ"כ. אלא פשוט דר"ל דזה יודע דעד אחד קם לשבועה לכן טוען דידי חטפי דסובר שבזה יאמן בלא שבועה דאורייתא:
 
 
 
@@ -4468,7 +4468,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71a:2)
 
 
-**ר"ש ד"ה אבל בנותן. ומיהו כו' או תבואה תלושה שא"צ לקרקע כו' ודאי לא קנה לה כו'.**ומשמע מהתוי"ט בר"פ דלקמן ד"ה אבל לא מכר דאם אמר וכ"מ שבתוכה אפי' במכר קנה להו. אך מש"כ שם וראיתי לנ"י שכ' להדיא דאף המטלטלין בכלל וראייתו מדתנן כו' מכר בור כו' ועל הרשב"ם זו אינה תשובה כו' ע"ש. ונראה מזה שהבין דעת הנ"י דאף שא"צ לקרקע כלל בכלל המתנה ופליג על הרשב"ם. וז"א שהרי הנ"י מסיים שם בדברי הרשב"ם בלי מחלוקת ע"ד הראשונים ע"ש ודע דק"ל על הנ"י שקורא למים דבור מטלטלי:
+**ר"ש ד"ה אבל בנותן. ומיהו כו' או תבואה תלושה שא"צ לקרקע כו' ודאי לא קנה לה כו'.** ומשמע מהתוי"ט בר"פ דלקמן ד"ה אבל לא מכר דאם אמר וכ"מ שבתוכה אפי' במכר קנה להו. אך מש"כ שם וראיתי לנ"י שכ' להדיא דאף המטלטלין בכלל וראייתו מדתנן כו' מכר בור כו' ועל הרשב"ם זו אינה תשובה כו' ע"ש. ונראה מזה שהבין דעת הנ"י דאף שא"צ לקרקע כלל בכלל המתנה ופליג על הרשב"ם. וז"א שהרי הנ"י מסיים שם בדברי הרשב"ם בלי מחלוקת ע"ד הראשונים ע"ש ודע דק"ל על הנ"י שקורא למים דבור מטלטלי:
 
 
 ###### Rashash on Bava Batra 71a:3
@@ -4476,7 +4476,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71a:3)
 
 
-**ר"ש ד"ה זכו בכולה. שכיון כו' להסתלק זה מש"ז נתכוונו ומיהו כו'.**ועי' ג"כ בתוס'. ולעד"נ דמתניתין לא אריא לאשמעינן אלא דל"ת דב' תשמישין נינהו ולא תהני להו חזקת השדה כמו חולסית ומצולה לל"ק דרבא. לעיל (ס"ז) (ועי' ב"מ מ"ז דא"ל חמור בפרה וטלית ומשך אה"פ כו') קמ"ל דמהני וכמו דאשמעינן בנכסי הגר ועי' לעיל (מ"ב) במשנה כה"ג. ולעולם מיירי שפירשו להדיא עם הבור כו'. והא דאמר כאן זכה ובנכסי הגר החזיק. נ"ל משום דחלוקת האחין א"צ חזקה גמורה דסגי בהילוך כמש"כ הרב"י בר"ס קנ"ז בשם הגמיי' והביאו הש"ך שם סק"ד בקוצר:
+**ר"ש ד"ה זכו בכולה. שכיון כו' להסתלק זה מש"ז נתכוונו ומיהו כו'.** ועי' ג"כ בתוס'. ולעד"נ דמתניתין לא אריא לאשמעינן אלא דל"ת דב' תשמישין נינהו ולא תהני להו חזקת השדה כמו חולסית ומצולה לל"ק דרבא. לעיל (ס"ז) (ועי' ב"מ מ"ז דא"ל חמור בפרה וטלית ומשך אה"פ כו') קמ"ל דמהני וכמו דאשמעינן בנכסי הגר ועי' לעיל (מ"ב) במשנה כה"ג. ולעולם מיירי שפירשו להדיא עם הבור כו'. והא דאמר כאן זכה ובנכסי הגר החזיק. נ"ל משום דחלוקת האחין א"צ חזקה גמורה דסגי בהילוך כמש"כ הרב"י בר"ס קנ"ז בשם הגמיי' והביאו הש"ך שם סק"ד בקוצר:
 
 
 ###### Rashash on Bava Batra 71a:4
@@ -4484,7 +4484,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71a:4)
 
 
-**ר"ש ד"ה החזיק בכולה. ואע"ג כו' מיהו ליכא מיצר כו'.**לכאורה עדיין יקשה לשמואל דאמר לעיל (נ"ד) דלא קנה אלא מקום מכושו. ולפמש"כ המהרש"א בכוונת הרשב"ם שם (נ"ו) בד"ה וקבעי א"ש. וכן למש"כ הה"מ וכ"מ בפ"א מהל' זכיה הי"ג בדעת הרמב"ם ע"ש א"ש ג"כ. והנה לכאורה ל"ד מחזיק בנכסי הגר לאינך בקניית מטלטלין המונחין בתוכה כמו תבואה תלושה הצריכה לקרקע ודומיה. דקניית אגב לא שייך בהפקר כיון דבעינן שיאמר קני אגב כדמסקינן בקדושין (כ"ז) ומטעם חצר לא קני אם לא במשתמרת לדעתו ואז יקנה אפילו מעות ותבואה תלושה שא"צ לקרקע ולכאורה לדעת הש"ך סי' ר"ב סק"ג אף בחצר המשתמרת לא יקנה ע"ש ויש לחלק. וע"ד הש"ך ק"ל ממעשה דר"ג וזקנים לפ"ד ר' אבא ור"פ בב"מ (י"א) דמטעם חצר הקנה להם ואכמ"ל:
+**ר"ש ד"ה החזיק בכולה. ואע"ג כו' מיהו ליכא מיצר כו'.** לכאורה עדיין יקשה לשמואל דאמר לעיל (נ"ד) דלא קנה אלא מקום מכושו. ולפמש"כ המהרש"א בכוונת הרשב"ם שם (נ"ו) בד"ה וקבעי א"ש. וכן למש"כ הה"מ וכ"מ בפ"א מהל' זכיה הי"ג בדעת הרמב"ם ע"ש א"ש ג"כ. והנה לכאורה ל"ד מחזיק בנכסי הגר לאינך בקניית מטלטלין המונחין בתוכה כמו תבואה תלושה הצריכה לקרקע ודומיה. דקניית אגב לא שייך בהפקר כיון דבעינן שיאמר קני אגב כדמסקינן בקדושין (כ"ז) ומטעם חצר לא קני אם לא במשתמרת לדעתו ואז יקנה אפילו מעות ותבואה תלושה שא"צ לקרקע ולכאורה לדעת הש"ך סי' ר"ב סק"ג אף בחצר המשתמרת לא יקנה ע"ש ויש לחלק. וע"ד הש"ך ק"ל ממעשה דר"ג וזקנים לפ"ד ר' אבא ור"פ בב"מ (י"א) דמטעם חצר הקנה להם ואכמ"ל:
 
 
 
@@ -4495,7 +4495,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71b:1)
 
 
-**תד"ה לימא. ותימה דמה כח כו'.**אולי צ"ל דמה הוכחה:
+**תד"ה לימא. ותימה דמה כח כו'.** אולי צ"ל דמה הוכחה:
 
 
 ###### Rashash on Bava Batra 71b:2
@@ -4503,7 +4503,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71b:2)
 
 
-**תד"ה מדנפשייהו. דכה"ג פריך לקמן לר"ש אליבא דמ"ד מקדיש כו'.**ר"ל אליבא מאן הוא דאמר מקדיש אילן אחד כו':
+**תד"ה מדנפשייהו. דכה"ג פריך לקמן לר"ש אליבא דמ"ד מקדיש כו'.** ר"ל אליבא מאן הוא דאמר מקדיש אילן אחד כו':
 
 
 ###### Rashash on Bava Batra 71b:3
@@ -4511,7 +4511,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/71b:3)
 
 
-**בא"ד והשתא לפי' זה כו' שיהא הקרקע הצריך לאילן המשייר כו'.**כצ"ל:
+**בא"ד והשתא לפי' זה כו' שיהא הקרקע הצריך לאילן המשייר כו'.** כצ"ל:
 
 
 
@@ -4530,7 +4530,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72a:2)
 
 
-**ר"ש**(ברה"ע) לא הוה מסיק אדעתיה שיש שום חידוש כו' אלא האי ואפי' כו'. עי' מנחות (מ' ב') תד"ה תכלת שהוכיח ר"ת מגמרא דיומא דהיכא דאמר ואפילו בו' יש חידוש בדבריו אפי' בלא ואפי':
+**ר"ש** (ברה"ע) לא הוה מסיק אדעתיה שיש שום חידוש כו' אלא האי ואפי' כו'. עי' מנחות (מ' ב') תד"ה תכלת שהוכיח ר"ת מגמרא דיומא דהיכא דאמר ואפילו בו' יש חידוש בדבריו אפי' בלא ואפי':
 
 
 ###### Rashash on Bava Batra 72a:3
@@ -4538,7 +4538,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72a:3)
 
 
-**ר"ש ד"ה אלא פשיטא ר"ש היא. דמשוה דין מקדיש כמוכר.**כ"נ דצ"ל:
+**ר"ש ד"ה אלא פשיטא ר"ש היא. דמשוה דין מקדיש כמוכר.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 72a:4
@@ -4546,7 +4546,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72a:4)
 
 
-**ר"ש ד"ה אף מקדיש. שתירץ ר"ה ר"ש כר"ע ואנן כו'.**כצ"ל:
+**ר"ש ד"ה אף מקדיש. שתירץ ר"ה ר"ש כר"ע ואנן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 72a:5
@@ -4573,7 +4573,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72b:2)
 
 
-**ר"ש ד"ה אלא לדידכו. די היה כו' כמוכר לר"ע כו' כגון המקדיש את השדה כו' ולא שייר מן הקרקע כלום כו'.**הן לר"ע גופיה ג"כ שייר קרקע כדפי' לעיל ולקמן. אלא דר"ל כר"ע ועדיפא מיניה אבל מ"מ הכל רק למאי דהקדיש בהדיא כו':
+**ר"ש ד"ה אלא לדידכו. די היה כו' כמוכר לר"ע כו' כגון המקדיש את השדה כו' ולא שייר מן הקרקע כלום כו'.** הן לר"ע גופיה ג"כ שייר קרקע כדפי' לעיל ולקמן. אלא דר"ל כר"ע ועדיפא מיניה אבל מ"מ הכל רק למאי דהקדיש בהדיא כו':
 
 
 ###### Rashash on Bava Batra 72b:3
@@ -4581,7 +4581,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/72b:3)
 
 
-**ר"ש ד"ה דלא מיזדבן אגב ארעא. ואם היו שני אילנות והאי חרוב כו'.**לרבותא נקט דאפי' יש ג' בהדי חרוב דתורת אילן עליו להצטרף למנין שאר אילנות ומנין ג' חשוב אפ"ה מכורין האילנות דאף אם היו ג' לבד החרוב או אפי' יותר ג"כ מכורין:
+**ר"ש ד"ה דלא מיזדבן אגב ארעא. ואם היו שני אילנות והאי חרוב כו'.** לרבותא נקט דאפי' יש ג' בהדי חרוב דתורת אילן עליו להצטרף למנין שאר אילנות ומנין ג' חשוב אפ"ה מכורין האילנות דאף אם היו ג' לבד החרוב או אפי' יותר ג"כ מכורין:
 
 
 
@@ -4592,7 +4592,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73a:1)
 
 
-**ר"ש ד"ה הא קמ"ל. דההיא דר"ש ממילא כו' כדדייקינן מברייתא לעיל.**לכאורה השתא אינו מוכרח לומר דברייתא ר"ש היא דאיכא לאוקמה כר' מנחם בר"י ור"ש טעמא דנפשיה קאמר:
+**ר"ש ד"ה הא קמ"ל. דההיא דר"ש ממילא כו' כדדייקינן מברייתא לעיל.** לכאורה השתא אינו מוכרח לומר דברייתא ר"ש היא דאיכא לאוקמה כר' מנחם בר"י ור"ש טעמא דנפשיה קאמר:
 
 
 ###### Rashash on Bava Batra 73a:2
@@ -4608,7 +4608,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73a:3)
 
 
-**ר"ש ד"ה וכה"א אלונים מבשן. ומדקחשיב המשוטות ש"מ כו' ונמכרין כו'.**הן שם (בפסוק ח') חשיב ג"כ האנשים התופשים המשוט ואפ"ה אינם מכורים כדתנן לא את העבדים. וצ"ל דהם אינם מכורין מסברא משום דניידי:
+**ר"ש ד"ה וכה"א אלונים מבשן. ומדקחשיב המשוטות ש"מ כו' ונמכרין כו'.** הן שם (בפסוק ח') חשיב ג"כ האנשים התופשים המשוט ואפ"ה אינם מכורים כדתנן לא את העבדים. וצ"ל דהם אינם מכורין מסברא משום דניידי:
 
 
 
@@ -4619,7 +4619,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:1)
 
 
-**ר"ש ד"ה תרתי כסא. שניהם מלאים כו' תרוייהו ביחד כו'.**זה דבר שא"א ומנין לו:
+**ר"ש ד"ה תרתי כסא. שניהם מלאים כו' תרוייהו ביחד כו'.** זה דבר שא"א ומנין לו:
 
 
 ###### Rashash on Bava Batra 73b:2
@@ -4627,7 +4627,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:2)
 
 
-**גמרא והר תבור כמה הוי ארבעין פרסי.**כ"ה בזבחים וכן הגיה הח"א:
+**גמרא והר תבור כמה הוי ארבעין פרסי.** כ"ה בזבחים וכן הגיה הח"א:
 
 
 ###### Rashash on Bava Batra 73b:3
@@ -4635,7 +4635,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:3)
 
 
-**שם דנפלת ליה חצינא לבר נגרא כו'.**כצ"ל וכ"ה בע"י:
+**שם דנפלת ליה חצינא לבר נגרא כו'.** כצ"ל וכ"ה בע"י:
 
 
 ###### Rashash on Bava Batra 73b:4
@@ -4643,7 +4643,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:4)
 
 
-**ר"ש ד"ה באוסייה. חמשה אימות הן כו'.**כצ"ל:
+**ר"ש ד"ה באוסייה. חמשה אימות הן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 73b:5
@@ -4651,7 +4651,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/73b:5)
 
 
-**תד"ה ה"ג. האמרי' בפ"ק דקדושין כו'.**גם בזבחים שם איתא לזה:
+**תד"ה ה"ג. האמרי' בפ"ק דקדושין כו'.** גם בזבחים שם איתא לזה:
 
 
 
@@ -4662,7 +4662,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:1)
 
 
-**גמרא חזאי דהדרן ליה עקרבי וקיימין כו'.**כ"ה בע"י:
+**גמרא חזאי דהדרן ליה עקרבי וקיימין כו'.** כ"ה בע"י:
 
 
 ###### Rashash on Bava Batra 74a:2
@@ -4670,7 +4670,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:2)
 
 
-**שם והוה ליה קרני וחקיק עלייהו כו'.**כ"ה שם:
+**שם והוה ליה קרני וחקיק עלייהו כו'.** כ"ה שם:
 
 
 ###### Rashash on Bava Batra 74a:3
@@ -4686,7 +4686,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:4)
 
 
-**ר"ש ד"ה שמעית דקאמרי. שהרי ירדו חיים שאולה.**כוונת הקרא הוא דנבלעו בעודם חיים אבל אח"כ ודאי דמתו כי איך יחיו בלא אויר ובלא מזונות ואיך אפשר שיחיו עד הנה. וכן מדכתיב ובני קרח לא מתו משמע דזולתם כולם מתו:
+**ר"ש ד"ה שמעית דקאמרי. שהרי ירדו חיים שאולה.** כוונת הקרא הוא דנבלעו בעודם חיים אבל אח"כ ודאי דמתו כי איך יחיו בלא אויר ובלא מזונות ואיך אפשר שיחיו עד הנה. וכן מדכתיב ובני קרח לא מתו משמע דזולתם כולם מתו:
 
 
 ###### Rashash on Bava Batra 74a:5
@@ -4694,7 +4694,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74a:5)
 
 
-**תד"ה פסקי. וההיא דלקמן יצתה ב"ק כו' אתיא נמי כשמואל.**ור"ל ודלא כריו"ח. וקשה דהרי הוא גופיה ספר ההיא עובדא. וראיתי בע"י הגי' שם ר' יונתן:
+**תד"ה פסקי. וההיא דלקמן יצתה ב"ק כו' אתיא נמי כשמואל.** ור"ל ודלא כריו"ח. וקשה דהרי הוא גופיה ספר ההיא עובדא. וראיתי בע"י הגי' שם ר' יונתן:
 
 
 
@@ -4705,7 +4705,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:1)
 
 
-**גמרא ואלמלי נזקקין זל"ז כו'.**כצ"ל ביו"ד עי' מגילה ר"פ הקורא עומד בתוס' וכצ"ל בסמוך:
+**גמרא ואלמלי נזקקין זל"ז כו'.** כצ"ל ביו"ד עי' מגילה ר"פ הקורא עומד בתוס' וכצ"ל בסמוך:
 
 
 ###### Rashash on Bava Batra 74b:2
@@ -4713,7 +4713,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:2)
 
 
-**שם וצינן הנקבה ושמרם כו'.**כצ"ל:
+**שם וצינן הנקבה ושמרם כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 74b:3
@@ -4721,7 +4721,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:3)
 
 
-**ר"ש ד"ה שנאמר והרג. ומדלא כתיב ויהרוג**(פי' לשון עתיד מבורר) וכתיב יפקוד (דהוא עתיד מבואר). ור"ל דלכן יש לדרוש ו' דוהרג לו' העיטוף לא למהפך לעתיד ועמש"כ בזבחים (צ' ב'):
+**ר"ש ד"ה שנאמר והרג. ומדלא כתיב ויהרוג** (פי' לשון עתיד מבורר) וכתיב יפקוד (דהוא עתיד מבואר). ור"ל דלכן יש לדרוש ו' דוהרג לו' העיטוף לא למהפך לעתיד ועמש"כ בזבחים (צ' ב'):
 
 
 ###### Rashash on Bava Batra 74b:4
@@ -4729,7 +4729,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/74b:4)
 
 
-**ר"ש ד"ה די שאבלע. דלהכי כו' שבולע אותם.**בקרא גופיה כתוב הטעם אל מקום כו' הם שבים ללכת:
+**ר"ש ד"ה די שאבלע. דלהכי כו' שבולע אותם.** בקרא גופיה כתוב הטעם אל מקום כו' הם שבים ללכת:
 
 
 
@@ -4748,7 +4748,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75a:2)
 
 
-**ר"ש ד"ה קוממיות. שני ממי"ן דריש.**יותר הנל"פ דדריש ו' ת' שהם סימן רבוי לנקבות. ונראה דר"י דריש ג"כ ב' קומות כי מאה אמה דגובה ההיכל הוא מב' קומות קומת הבית והעליה כמבואר במדות פ"ד מ"ו:
+**ר"ש ד"ה קוממיות. שני ממי"ן דריש.** יותר הנל"פ דדריש ו' ת' שהם סימן רבוי לנקבות. ונראה דר"י דריש ג"כ ב' קומות כי מאה אמה דגובה ההיכל הוא מב' קומות קומת הבית והעליה כמבואר במדות פ"ד מ"ו:
 
 
 ###### Rashash on Bava Batra 75a:3
@@ -4756,7 +4756,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75a:3)
 
 
-**ר"ש ד"ה ענן יומם. ועשן ב'.**ותימה דהלא איננו רק למלאות עיניהם עשן ולעונש. ולכן נ"ל דהוא אינו מן החשבון. וגם להבה איננה רק סומך להאש להורות דאינו של גחלים אלא של להבה. ואכניס תחתיהם ולמחסה ולמסתור דמלת וסוכה דברישא דקרא שבה גם עלייהו ועי' סוכה (ו' ב') תד"ה וסוכה:
+**ר"ש ד"ה ענן יומם. ועשן ב'.** ותימה דהלא איננו רק למלאות עיניהם עשן ולעונש. ולכן נ"ל דהוא אינו מן החשבון. וגם להבה איננה רק סומך להאש להורות דאינו של גחלים אלא של להבה. ואכניס תחתיהם ולמחסה ולמסתור דמלת וסוכה דברישא דקרא שבה גם עלייהו ועי' סוכה (ו' ב') תד"ה וסוכה:
 
 
 ###### Rashash on Bava Batra 75a:4
@@ -4764,7 +4764,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75a:4)
 
 
-**ר"ש ד"ה בך נסתכלתי. ביום הבראך כוננו ביום שנתתי כו'.**כצ"ל:
+**ר"ש ד"ה בך נסתכלתי. ביום הבראך כוננו ביום שנתתי כו'.** כצ"ל:
 
 
 
@@ -4775,7 +4775,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75b:1)
 
 
-**תד"ה קפל. באגדת ויקרא קפלאות של ברזל.**הוא שם בפכ"א:
+**תד"ה קפל. באגדת ויקרא קפלאות של ברזל.** הוא שם בפכ"א:
 
 
 ###### Rashash on Bava Batra 75b:2
@@ -4807,7 +4807,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/75b:5)
 
 
-**ר"ש ד"ה ואותיות. שימסור לו המוכר.**הרש"א מגיה שימכור כו' ונראה דצריך להגיה ג"כ לידי ביו"ד בסוף. אבל גם לקמן בדבור הסמוך קורא למשיכה מסירה:
+**ר"ש ד"ה ואותיות. שימסור לו המוכר.** הרש"א מגיה שימכור כו' ונראה דצריך להגיה ג"כ לידי ביו"ד בסוף. אבל גם לקמן בדבור הסמוך קורא למשיכה מסירה:
 
 
 
@@ -4818,7 +4818,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76a:1)
 
 
-**ר"ש ד"ה ואותיות במסירה. צריך שימסרנו מלוה ליד הלוקח.**אולי יכוון למ"ש התד"ה אי דבאותיות בעינן דוקא מסירה מיד ליד:
+**ר"ש ד"ה ואותיות במסירה. צריך שימסרנו מלוה ליד הלוקח.** אולי יכוון למ"ש התד"ה אי דבאותיות בעינן דוקא מסירה מיד ליד:
 
 
 ###### Rashash on Bava Batra 76a:2
@@ -4826,7 +4826,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76a:2)
 
 
-**ר"ש ד"ה ספינה במשיכה. ואתא ר"נ דהוא תנא בתרא לטפויי כו'.**וע' בתוס'. ודעת הרשב"ם נראה דכלל זה (והוא לקמן צ"ג ב) ל"נ אלא היכא דלא פירשו דבריהם אמרינן דסמכו על הכלל. אבל בפירושו איכא טובא דתנא בתרא לגרועי קאתי. אולם בעיקר פירוש דלטפויי ה"נ דהכוונה לחזק הענין ביותר וא"כ ה"נ יל"פ שבא לחזק המשיכה שתהא משיכה יפה וכפי' התוס':
+**ר"ש ד"ה ספינה במשיכה. ואתא ר"נ דהוא תנא בתרא לטפויי כו'.** וע' בתוס'. ודעת הרשב"ם נראה דכלל זה (והוא לקמן צ"ג ב) ל"נ אלא היכא דלא פירשו דבריהם אמרינן דסמכו על הכלל. אבל בפירושו איכא טובא דתנא בתרא לגרועי קאתי. אולם בעיקר פירוש דלטפויי ה"נ דהכוונה לחזק הענין ביותר וא"כ ה"נ יל"פ שבא לחזק המשיכה שתהא משיכה יפה וכפי' התוס':
 
 
 ###### Rashash on Bava Batra 76a:3
@@ -4858,7 +4858,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76a:6)
 
 
-**בא"ד לאפוקי מפקיר שטרותיו.**כצ"ל ברי"ש:
+**בא"ד לאפוקי מפקיר שטרותיו.** כצ"ל ברי"ש:
 
 
 
@@ -4877,7 +4877,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76b:2)
 
 
-**ר"ש ד"ה עד שימשכנה. לרשות המיוחד לו.**ל"ד דא"כ תקנה לו מטעם חצירו:
+**ר"ש ד"ה עד שימשכנה. לרשות המיוחד לו.** ל"ד דא"כ תקנה לו מטעם חצירו:
 
 
 ###### Rashash on Bava Batra 76b:3
@@ -4893,7 +4893,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/76b:4)
 
 
-**תד"ה קני. והאי דאצטריך כו' היינו שמצא שטר לאחר יאוש ומוכרו כו'.**ק"ל דבכ"ד אמרינן דדעת אחרת מקנה עדיף טפי. ואם מכר דאיכא דעת אחרת לא מהני כש"כ מציאה:
+**תד"ה קני. והאי דאצטריך כו' היינו שמצא שטר לאחר יאוש ומוכרו כו'.** ק"ל דבכ"ד אמרינן דדעת אחרת מקנה עדיף טפי. ואם מכר דאיכא דעת אחרת לא מהני כש"כ מציאה:
 
 
 
@@ -4904,7 +4904,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/77a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/77a:1)
 
 
-**תד"ה אמר. הנ"מ מתנת שכ"מ שאינו צריך לכתוב כו'.**כצ"ל:
+**תד"ה אמר. הנ"מ מתנת שכ"מ שאינו צריך לכתוב כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 77a:2
@@ -4912,7 +4912,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/77a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/77a:2)
 
 
-**בא"ד ואביי קאמר התם למאי ניחוש לה.**כצ"ל:
+**בא"ד ואביי קאמר התם למאי ניחוש לה.** כצ"ל:
 
 
 
@@ -4934,7 +4934,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/78a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/78a:1)
 
 
-**תד"ה אבל בכדי**(בסופו). ועוד כו' כיון דלא הודיעו כו'. תירוץ זה יוכל לעלות גם אדהכא:
+**תד"ה אבל בכדי** (בסופו). ועוד כו' כיון דלא הודיעו כו'. תירוץ זה יוכל לעלות גם אדהכא:
 
 
 ###### Rashash on Bava Batra 78a:2
@@ -4950,7 +4950,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/78a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/78a:3)
 
 
-**ר"ש ד"ה וכומני. שהאשה יושבת כמשאוי.**וכן אמרינן בב"מ (ע"ט ב') השוכר את החמור לרכוב עליה איש לא תרכב עליה אשה. ומה שסיים הרשב"ם דסתם חמור לרכיבת אנשים קאי (ומוכרח הוא) נראה דאפי' שכרו לרכוב סתם לא תרכב עליה אשה. וכן אפי' שכרו סתם. וכש"כ שלא ישתמש בו למשוי. והנ"י נראה דסותר ד"ע דכאן כ' דלא לרכיבת נשים קאי ושם בב"מ כ' שעשוי לרכוב עליה בין איש בין אשה וי"ל:
+**ר"ש ד"ה וכומני. שהאשה יושבת כמשאוי.** וכן אמרינן בב"מ (ע"ט ב') השוכר את החמור לרכוב עליה איש לא תרכב עליה אשה. ומה שסיים הרשב"ם דסתם חמור לרכיבת אנשים קאי (ומוכרח הוא) נראה דאפי' שכרו לרכוב סתם לא תרכב עליה אשה. וכן אפי' שכרו סתם. וכש"כ שלא ישתמש בו למשוי. והנ"י נראה דסותר ד"ע דכאן כ' דלא לרכיבת נשים קאי ושם בב"מ כ' שעשוי לרכוב עליה בין איש בין אשה וי"ל:
 
 
 
@@ -4961,7 +4961,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/78b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/78b:1)
 
 
-**ר"ש ד"ה ואר"פ עיסקא דאית בה. מיהו מתני' לא איצטריך כו'.**יותר הנל"פ דמסיפא דאם אמר וכל מה שבתוכה הרי כולן מכורין מוכח דלא איירי אלא בדמחתן בגוה וכדדייקינן לעיל מהברייתא דמיירי בעודן עליו:
+**ר"ש ד"ה ואר"פ עיסקא דאית בה. מיהו מתני' לא איצטריך כו'.** יותר הנל"פ דמסיפא דאם אמר וכל מה שבתוכה הרי כולן מכורין מוכח דלא איירי אלא בדמחתן בגוה וכדדייקינן לעיל מהברייתא דמיירי בעודן עליו:
 
 
 ###### Rashash on Bava Batra 78b:2
@@ -5004,7 +5004,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79a:4)
 
 
-**ר"ש ד"ה כל הראוי. דהמתפיס תמימים לבה"ב כו'.**משמע דבע"מ מיהא ראוי לבה"ב והיינו להוליך בהם עצים ואבנים וכיוצא לצורך בה"ב וסייעתא למש"כ בב"מ (נ"ה):
+**ר"ש ד"ה כל הראוי. דהמתפיס תמימים לבה"ב כו'.** משמע דבע"מ מיהא ראוי לבה"ב והיינו להוליך בהם עצים ואבנים וכיוצא לצורך בה"ב וסייעתא למש"כ בב"מ (נ"ה):
 
 
 ###### Rashash on Bava Batra 79a:5
@@ -5020,7 +5020,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79a:6)
 
 
-**ר"ש ד"ה אילן. ובכורים לכהן הן כתרומה.**עי' תוי"ט במעילה שם:
+**ר"ש ד"ה אילן. ובכורים לכהן הן כתרומה.** עי' תוי"ט במעילה שם:
 
 
 ###### Rashash on Bava Batra 79a:7
@@ -5044,7 +5044,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79a:9)
 
 
-**תד"ה בשלמא. דמצי לפרש שאף ר' יוסי כו'.**כצ"ל:
+**תד"ה בשלמא. דמצי לפרש שאף ר' יוסי כו'.** כצ"ל:
 
 
 
@@ -5071,7 +5071,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/79b:3)
 
 
-**תד"ה אימור. אע"ג דל"ע דאתו שתמות היא קודם הבעל.**וכ"כ לקמן קנ"ח בד"ה ובה"א הא' ק"ל מהא דכ' בכתובות (נ"ב) ד"ה רצה דנשים ממהרות למות מן האנשים וכ"כ שם (פ"ג ב') בד"ה מיתה שכיחא וכ"כ הרמב"ם בפיה"מ לנדה פ"ה מ"ו:
+**תד"ה אימור. אע"ג דל"ע דאתו שתמות היא קודם הבעל.** וכ"כ לקמן קנ"ח בד"ה ובה"א הא' ק"ל מהא דכ' בכתובות (נ"ב) ד"ה רצה דנשים ממהרות למות מן האנשים וכ"כ שם (פ"ג ב') בד"ה מיתה שכיחא וכ"כ הרמב"ם בפיה"מ לנדה פ"ה מ"ו:
 
 
 ###### Rashash on Bava Batra 79b:4
@@ -5098,7 +5098,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80a:2)
 
 
-**ר"ש ד"ה גרופיות. ענפים.**ויל"פ ג"כ או באגרוף (דפ' משפטים) דר"ל בענף עץ וכמש"כ בפ' מסעי או בכלי עץ יד. והנ"י הביא בשם הריטב"א דפי' ב' אגרופין והוא פרש"י בב"ק (פ"א) ד"ה חוץ מגרופיות:
+**ר"ש ד"ה גרופיות. ענפים.** ויל"פ ג"כ או באגרוף (דפ' משפטים) דר"ל בענף עץ וכמש"כ בפ' מסעי או בכלי עץ יד. והנ"י הביא בשם הריטב"א דפי' ב' אגרופין והוא פרש"י בב"ק (פ"א) ד"ה חוץ מגרופיות:
 
 
 ###### Rashash on Bava Batra 80a:3
@@ -5106,7 +5106,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80a:3)
 
 
-**בא"ד הכניס עמו זמורות לנטיעות.**כצ"ל:
+**בא"ד הכניס עמו זמורות לנטיעות.** כצ"ל:
 
 
 
@@ -5117,7 +5117,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80b:1)
 
 
-**גמרא וחכ"א אינה כקרקע ואין כותבין כו' ומקבלת טומאה כו'.**כצ"ל:
+**גמרא וחכ"א אינה כקרקע ואין כותבין כו' ומקבלת טומאה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 80b:2
@@ -5125,7 +5125,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80b:2)
 
 
-**ר"ש ד"ה אלונים. בוטמי**(משמע דכן היה הגי' לפניו בגמרא בוטמי כמו דאיתא בר"ה) כדמתרגם תחת האלה בוטמא. תימה דאלה ואלון המה ב' מינים כדכתיב כאלה וכאלון. תחת אלון ולבנה ואלה ות"י אלה בוטמא ואלון בלוטא. והכא מפרש הגמרא על אלמונים בלוטי:
+**ר"ש ד"ה אלונים. בוטמי** (משמע דכן היה הגי' לפניו בגמרא בוטמי כמו דאיתא בר"ה) כדמתרגם תחת האלה בוטמא. תימה דאלה ואלון המה ב' מינים כדכתיב כאלה וכאלון. תחת אלון ולבנה ואלה ות"י אלה בוטמא ואלון בלוטא. והכא מפרש הגמרא על אלמונים בלוטי:
 
 
 ###### Rashash on Bava Batra 80b:3
@@ -5133,7 +5133,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/80b:3)
 
 
-**תד"ה בקנים. וי"ל כו' וממקום שאין עושה פירות.**אולי מפרשי כן להא דאיתא התם מן אובו כו':
+**תד"ה בקנים. וי"ל כו' וממקום שאין עושה פירות.** אולי מפרשי כן להא דאיתא התם מן אובו כו':
 
 
 
@@ -5144,7 +5144,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81a:1)
 
 
-**ר"ש במשנה ד"ה לא ישפה. אע"פ שהצל רע לביה"ש כו'.**נראה דאף מלא המרדע שמעכבו מלחרוש ג"כ לא ישפה. ועי' לקמן (פ"ב ב'):
+**ר"ש במשנה ד"ה לא ישפה. אע"פ שהצל רע לביה"ש כו'.** נראה דאף מלא המרדע שמעכבו מלחרוש ג"כ לא ישפה. ועי' לקמן (פ"ב ב'):
 
 
 ###### Rashash on Bava Batra 81a:2
@@ -5160,7 +5160,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81a:3)
 
 
-**תד"ה ההוא**(הא'). דאין נאסרין באכילה אע"פ שלא הפריש מהן בכורים. כדאיתא בפ"ב דבכורים מ"ג:
+**תד"ה ההוא** (הא'). דאין נאסרין באכילה אע"פ שלא הפריש מהן בכורים. כדאיתא בפ"ב דבכורים מ"ג:
 
 
 
@@ -5195,7 +5195,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:4)
 
 
-**ר"ש ד"ה ולקחת והבאת**(בסופו). וה"נ בוצרן ושולחן כו'. כצ"ל:
+**ר"ש ד"ה ולקחת והבאת** (בסופו). וה"נ בוצרן ושולחן כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 81b:5
@@ -5211,7 +5211,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:6)
 
 
-**בא"ד יאכלו. שיאכלו עמה חולין כו'.**כצ"ל:
+**בא"ד יאכלו. שיאכלו עמה חולין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 81b:7
@@ -5235,7 +5235,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:9)
 
 
-**תד"ה דמקדיש. שאין עושה בבכורים אלא הגשה כו'.**כצ"ל. ועמש"כ לעיל בד"ה דילמא:
+**תד"ה דמקדיש. שאין עושה בבכורים אלא הגשה כו'.** כצ"ל. ועמש"כ לעיל בד"ה דילמא:
 
 
 ###### Rashash on Bava Batra 81b:10
@@ -5243,7 +5243,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/81b:10)
 
 
-**תד"ה דעביד. וי"ל דה"ק ר"מ מביא וא"ק כו'.**ל"י מדוע דקדקו למינקט ר"מ הלא גם לשון רבנן בשנים כן:
+**תד"ה דעביד. וי"ל דה"ק ר"מ מביא וא"ק כו'.** ל"י מדוע דקדקו למינקט ר"מ הלא גם לשון רבנן בשנים כן:
 
 
 ###### Rashash on Bava Batra 81b:11
@@ -5286,7 +5286,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/82a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/82a:4)
 
 
-**תד"ה מתקיף**(בע"ב). ארעא ובתי ארעא. כצ"ל:
+**תד"ה מתקיף** (בע"ב). ארעא ובתי ארעא. כצ"ל:
 
 
 ###### Rashash on Bava Batra 82a:5
@@ -5305,7 +5305,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/82b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/82b:1)
 
 
-**ר"ש ד"ה אותן אורה וסלו מי זורען. אבל כו' פשיטא לן כו'.**כצ"ל:
+**ר"ש ד"ה אותן אורה וסלו מי זורען. אבל כו' פשיטא לן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 82b:2
@@ -5321,7 +5321,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/82b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/82b:3)
 
 
-**תד"ה וזורע. והוי גפן יחידי דא"צ להרחיק אלא ג"ט.**סתמו דבריהם כר"ע ברפ"ו דכלאים נגד הת"ק. וכן לעיל (י"ט ול"ז ב'). והוא משום דבירוש' שם פסק ר"י בשם רב כר"ע ועי' בר"ש שם פ"א סוף מ"א וברפ"ז:
+**תד"ה וזורע. והוי גפן יחידי דא"צ להרחיק אלא ג"ט.** סתמו דבריהם כר"ע ברפ"ו דכלאים נגד הת"ק. וכן לעיל (י"ט ול"ז ב'). והוא משום דבירוש' שם פסק ר"י בשם רב כר"ע ועי' בר"ש שם פ"א סוף מ"א וברפ"ז:
 
 
 
@@ -5356,7 +5356,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:4)
 
 
-ר"ש ד"ה מפוזרין. לכל היותר. **וד"ה רצופין. לכה"פ.**ר"ל גבול היותר הוא ט"ז וגבול הפחות הוא ד' ולחנם גמגם עליו המהרש"א:
+ר"ש ד"ה מפוזרין. לכל היותר. **וד"ה רצופין. לכה"פ.** ר"ל גבול היותר הוא ט"ז וגבול הפחות הוא ד' ולחנם גמגם עליו המהרש"א:
 
 
 ###### Rashash on Bava Batra 83a:5
@@ -5364,7 +5364,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:5)
 
 
-**ר"ש ד"ה רואין. וחומרא היא גבי כלאים.**לכאורה תמוה דהא לעיל (ל"ז ב') אר"ז כתנאי ע"ש. אבל עי' ברא"ש שם ויתיישב לך:
+**ר"ש ד"ה רואין. וחומרא היא גבי כלאים.** לכאורה תמוה דהא לעיל (ל"ז ב') אר"ז כתנאי ע"ש. אבל עי' ברא"ש שם ויתיישב לך:
 
 
 ###### Rashash on Bava Batra 83a:6
@@ -5372,7 +5372,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:6)
 
 
-**תד"ה זיל**(בסופו). תדע כו'. לכאורה אין ראיה כלל די"ל דהכא משום דבעינן לכל שורה כדי בקר וכליו בכדי שיוכל לחרוש בשני צמדים כאחת צמד לזו ולזו אבל התם א"צ להרחיק רק כדי צמדו לאילנו:
+**תד"ה זיל** (בסופו). תדע כו'. לכאורה אין ראיה כלל די"ל דהכא משום דבעינן לכל שורה כדי בקר וכליו בכדי שיוכל לחרוש בשני צמדים כאחת צמד לזו ולזו אבל התם א"צ להרחיק רק כדי צמדו לאילנו:
 
 
 ###### Rashash on Bava Batra 83a:7
@@ -5388,7 +5388,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:8)
 
 
-**בא"ד דעפ"י חכמים עשה.**כצ"ל:
+**בא"ד דעפ"י חכמים עשה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 83a:9
@@ -5396,7 +5396,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/83a:9)
 
 
-**תד"ה כמה. וי"ל דגבי מכר כו' מצומצמות אבל כו' שוחקות כו'.**תימה דהרי אמה שוחקת יתירה חצי אצבע על עוצבת כמ"ש בריש עירובין וא"כ לט"ז אמות ח' אצבעות שהם ב"ט והל"ל לענין מכר ט"ז אמה ושליש. ואולי מצומצמות דקאמרי לא עוצבות אלא פחות כ"ש משוחקות. ולפמש"כ הרשב"ם דלענין כלאים החמירו. בלא"ה ל"ק. ואין להקשות לדבריהם דלגבי מכר למה סגי בד"א הלא הן פחותין מד"א שוחקות דכלאים. משום דגם ד"א דכלאים אינן שוחקות כדמוכח בעירובין (ג' ב'):
+**תד"ה כמה. וי"ל דגבי מכר כו' מצומצמות אבל כו' שוחקות כו'.** תימה דהרי אמה שוחקת יתירה חצי אצבע על עוצבת כמ"ש בריש עירובין וא"כ לט"ז אמות ח' אצבעות שהם ב"ט והל"ל לענין מכר ט"ז אמה ושליש. ואולי מצומצמות דקאמרי לא עוצבות אלא פחות כ"ש משוחקות. ולפמש"כ הרשב"ם דלענין כלאים החמירו. בלא"ה ל"ק. ואין להקשות לדבריהם דלגבי מכר למה סגי בד"א הלא הן פחותין מד"א שוחקות דכלאים. משום דגם ד"א דכלאים אינן שוחקות כדמוכח בעירובין (ג' ב'):
 
 
 
@@ -5407,7 +5407,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84a:1)
 
 
-**ר"ש ד"ה מדקתני לבנה. שני מראות יש בחטין ולא יותר.**ואף שעינינו רואות שיש ג"כ שחורות. השחרות איננה שינוי בגופן (שהרי עוברת ע"י רחיצה) אלא שבאה להם מבחוץ ע"י שנמצאו ביניהם קצת גרעיני שרופי חמה (קאנקא"ל בל"פ) אשר נשחקים לאבק שחור דק כפיח הכבשן ומשחירין חבריהם. משא"כ אדמימות היא שינוי בעצם החטים עי' נ"י. ול"נ לפי שבחמה אין להסתפק אלא בשני המראות הללו כדמסיק. ומדקתני לבנה ש"מ דשחמתית שהוא ע"ש החמה הוא אדום:
+**ר"ש ד"ה מדקתני לבנה. שני מראות יש בחטין ולא יותר.** ואף שעינינו רואות שיש ג"כ שחורות. השחרות איננה שינוי בגופן (שהרי עוברת ע"י רחיצה) אלא שבאה להם מבחוץ ע"י שנמצאו ביניהם קצת גרעיני שרופי חמה (קאנקא"ל בל"פ) אשר נשחקים לאבק שחור דק כפיח הכבשן ומשחירין חבריהם. משא"כ אדמימות היא שינוי בעצם החטים עי' נ"י. ול"נ לפי שבחמה אין להסתפק אלא בשני המראות הללו כדמסיק. ומדקתני לבנה ש"מ דשחמתית שהוא ע"ש החמה הוא אדום:
 
 
 ###### Rashash on Bava Batra 84a:2
@@ -5415,7 +5415,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84a:2)
 
 
-**תד"ה בצפרא. וכ"מ במדרש דארץ כוש במזרחו של עולם וכתיב כו'.**כ"נ דצ"ל. אך מש"כ בשם המדרש ל"י מקומו כעת:
+**תד"ה בצפרא. וכ"מ במדרש דארץ כוש במזרחו של עולם וכתיב כו'.** כ"נ דצ"ל. אך מש"כ בשם המדרש ל"י מקומו כעת:
 
 
 ###### Rashash on Bava Batra 84a:3
@@ -5423,7 +5423,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84a:3)
 
 
-**בא"ד משמע דאה"ר וקין במזרחו של גן עדן היו.**כ"נ דצ"ל ועיין בדבריהם בבכורות:
+**בא"ד משמע דאה"ר וקין במזרחו של גן עדן היו.** כ"נ דצ"ל ועיין בדבריהם בבכורות:
 
 
 
@@ -5434,7 +5434,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/84b:1)
 
 
-**ר"ש ד"ה מין אחד. דאם טענו יין וחומץ כו'.**יותר הל"ל באם טענו יין או חומץ לבד והודה לו בחבירו. ועמש"כ בב"מ (ק' ב') ברש"י:
+**ר"ש ד"ה מין אחד. דאם טענו יין וחומץ כו'.** יותר הל"ל באם טענו יין או חומץ לבד והודה לו בחבירו. ועמש"כ בב"מ (ק' ב') ברש"י:
 
 
 ###### Rashash on Bava Batra 84b:2
@@ -5461,7 +5461,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85a:2)
 
 
-**ר"ש ד"ה ה"ג בתוספתא. דהא תנן במתניתין גבי רשות מוכר כו'.**כצ"ל:
+**ר"ש ד"ה ה"ג בתוספתא. דהא תנן במתניתין גבי רשות מוכר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 85a:3
@@ -5469,7 +5469,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85a:3)
 
 
-**ר"ש ד"ה משנתמלאת. ה"ה ברשות לוקח לקנותה וליטול כו'.**כצ"ל. ועי' לשונו לקמן (פ"ו ב') בד"ה מצאתי גירסא זו:
+**ר"ש ד"ה משנתמלאת. ה"ה ברשות לוקח לקנותה וליטול כו'.** כצ"ל. ועי' לשונו לקמן (פ"ו ב') בד"ה מצאתי גירסא זו:
 
 
 
@@ -5488,7 +5488,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85b:2)
 
 
-**ר"ש ד"ה דמחו לה. במשקל ששמו עוכלא.**לקמן (פ"ט ב' ור"ד צ') מוכח דהוא שם מדה ומצאתי להמוסף שהעיר בזה:
+**ר"ש ד"ה דמחו לה. במשקל ששמו עוכלא.** לקמן (פ"ט ב' ור"ד צ') מוכח דהוא שם מדה ומצאתי להמוסף שהעיר בזה:
 
 
 ###### Rashash on Bava Batra 85b:3
@@ -5496,7 +5496,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/85b:3)
 
 
-**תד"ה כליו של לוקח. דמאן פייס ומאן שביק.**הוא לשון הגמרא לעיל (כ"ג):
+**תד"ה כליו של לוקח. דמאן פייס ומאן שביק.** הוא לשון הגמרא לעיל (כ"ג):
 
 
 ###### Rashash on Bava Batra 85b:4
@@ -5531,7 +5531,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86a:1)
 
 
-**ר"ש ד"ה במשיכה. שמושכן לרשותו.**עמש"כ לעיל (ע"ו ב') בדבריו וכאן י"ל דר"ל בכליו דמוכר:
+**ר"ש ד"ה במשיכה. שמושכן לרשותו.** עמש"כ לעיל (ע"ו ב') בדבריו וכאן י"ל דר"ל בכליו דמוכר:
 
 
 ###### Rashash on Bava Batra 86a:2
@@ -5539,7 +5539,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86a:2)
 
 
-**ר"ש ד"ה והא כיס. אי לאו משום איסור שבת כו'.**בפשוט הל"ל מדקאמר שהרי כו' וגניבה באין כאחד:
+**ר"ש ד"ה והא כיס. אי לאו משום איסור שבת כו'.** בפשוט הל"ל מדקאמר שהרי כו' וגניבה באין כאחד:
 
 
 ###### Rashash on Bava Batra 86a:3
@@ -5547,7 +5547,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86a:3)
 
 
-**תד"ה ומדכליו. וא"ת כו' דילמא מתורת משיכה קנה כו'.**מרשב"ם נראה דמפרש פסק עד שלא מדד אין שניהם כו' היינו בפסק אחר שפירקן והכניסן א"כ המשיכה אינה כלום כיון דעדיין לא פסק. אבל התוס' מפרשי פסק כו' היינו קודם וכדמוכח ג"כ בדבור הקודם:
+**תד"ה ומדכליו. וא"ת כו' דילמא מתורת משיכה קנה כו'.** מרשב"ם נראה דמפרש פסק עד שלא מדד אין שניהם כו' היינו בפסק אחר שפירקן והכניסן א"כ המשיכה אינה כלום כיון דעדיין לא פסק. אבל התוס' מפרשי פסק כו' היינו קודם וכדמוכח ג"כ בדבור הקודם:
 
 
 ###### Rashash on Bava Batra 86a:4
@@ -5574,7 +5574,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86b:2)
 
 
-**ר"ש ד"ה דסרכא. מלשון שרוך נעל.**נראה דזה צ"ל אחר פי' הראשון:
+**ר"ש ד"ה דסרכא. מלשון שרוך נעל.** נראה דזה צ"ל אחר פי' הראשון:
 
 
 ###### Rashash on Bava Batra 86b:3
@@ -5582,7 +5582,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/86b:3)
 
 
-**ר"ש ד"ה מצאתי**(בסופו). אפי' אם מדד לו הין בי"ב לוגין כו'. אולי צ"ל בי"א לוגין:
+**ר"ש ד"ה מצאתי** (בסופו). אפי' אם מדד לו הין בי"ב לוגין כו'. אולי צ"ל בי"א לוגין:
 
 
 ###### Rashash on Bava Batra 86b:4
@@ -5601,7 +5601,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87a:1)
 
 
-**גמרא ה"נ קמא קמא מיפסק פסק מהיום בדינר ליום ולגורן כו'.**כצ"ל:
+**גמרא ה"נ קמא קמא מיפסק פסק מהיום בדינר ליום ולגורן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 87a:2
@@ -5617,7 +5617,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87a:3)
 
 
-**ר"ש ד"ה מדה דמוכר הוא. דהא אפי' את"ל דברשות לוקח מיירי כו'.**לכאורה מ"מ יקשה א"ה עד שלא נתמלאת נמי וכה"ג יקשה בדברי המהרש"א. ואולי י"ל דסתם עד שלא נתמלאת היא עדיין ברשות מוכר ומשנתמלאת נושאין אותה מיד לרשות לוקח וע"ד שתירץ הש"ס לעיל (סוף דפ"ה) סתמא דמילתא כו':
+**ר"ש ד"ה מדה דמוכר הוא. דהא אפי' את"ל דברשות לוקח מיירי כו'.** לכאורה מ"מ יקשה א"ה עד שלא נתמלאת נמי וכה"ג יקשה בדברי המהרש"א. ואולי י"ל דסתם עד שלא נתמלאת היא עדיין ברשות מוכר ומשנתמלאת נושאין אותה מיד לרשות לוקח וע"ד שתירץ הש"ס לעיל (סוף דפ"ה) סתמא דמילתא כו':
 
 
 ###### Rashash on Bava Batra 87a:4
@@ -5625,7 +5625,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87a:4)
 
 
-**תד"ה מי כו'. לרב מדות.**כצ"ל:
+**תד"ה מי כו'. לרב מדות.** כצ"ל:
 
 
 
@@ -5652,7 +5652,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87b:3)
 
 
-**תד"ה משום יאוש. הוי מצי לשנויי כו'.**לא הבנתי ד"ק דהא כתבו בדבור הקודם שהמיצוי הוא תרומה ודאי ואפ"ה הוי קשה לר"א מהכא. וע"כ כוונת הקושיא הוא כמש"כ שם דקס"ד דהכא הטעם משום דלא חשיב ליה ללוקח וא"כ ליהוי כמו גרעינים דשם מ"ה ואינך דמותרות מטעם שכתבתי שם בס"ד והמתרץ השיב דלעולם חשיב הוא רק דהכא משום יאוש בעלים ואילו הפקיר כהן תרומה חשובה אטו תיפקע שם תרומה מינה. ולפ"ז יוכל הישראל למכרו לכהן ודלא כהרשב"ם שכ' לעיל ונותן לכהן. ועמש"כ לעיל (פ"א ב') בתד"ה אלא:
+**תד"ה משום יאוש. הוי מצי לשנויי כו'.** לא הבנתי ד"ק דהא כתבו בדבור הקודם שהמיצוי הוא תרומה ודאי ואפ"ה הוי קשה לר"א מהכא. וע"כ כוונת הקושיא הוא כמש"כ שם דקס"ד דהכא הטעם משום דלא חשיב ליה ללוקח וא"כ ליהוי כמו גרעינים דשם מ"ה ואינך דמותרות מטעם שכתבתי שם בס"ד והמתרץ השיב דלעולם חשיב הוא רק דהכא משום יאוש בעלים ואילו הפקיר כהן תרומה חשובה אטו תיפקע שם תרומה מינה. ולפ"ז יוכל הישראל למכרו לכהן ודלא כהרשב"ם שכ' לעיל ונותן לכהן. ועמש"כ לעיל (פ"א ב') בתד"ה אלא:
 
 
 ###### Rashash on Bava Batra 87b:4
@@ -5660,7 +5660,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87b:4)
 
 
-**ר"ש ד"ה אבדה מדעת. ואינו חושש אם יחזירנה לבנו כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה אבדה מדעת. ואינו חושש אם יחזירנה לבנו כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 87b:5
@@ -5668,7 +5668,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/87b:5)
 
 
-**תד"ה הלוקח**(בסופו). דהתם ודאי דהוי כו'. כצ"ל:
+**תד"ה הלוקח** (בסופו). דהתם ודאי דהוי כו'. כצ"ל:
 
 
 
@@ -5738,7 +5738,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:4)
 
 
-**ר"ש ד"ה וצדק. אע"פ שבאבן שלמה שקלת כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה וצדק. אע"פ שבאבן שלמה שקלת כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 88b:5
@@ -5746,7 +5746,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:5)
 
 
-**ר"ש ד"ה אחד מי'. ס"א דשיעור א' ממאה במשקל מכריע טפח.**וקשה ממשקל יבש דהכרעתו ג"כ טפח וגירומיו הוא א' מר' או מת'. וכמו כן קשה מדוע בהכרעה שניהם שוים ובגרומים מחולקים:
+**ר"ש ד"ה אחד מי'. ס"א דשיעור א' ממאה במשקל מכריע טפח.** וקשה ממשקל יבש דהכרעתו ג"כ טפח וגירומיו הוא א' מר' או מת'. וכמו כן קשה מדוע בהכרעה שניהם שוים ובגרומים מחולקים:
 
 
 ###### Rashash on Bava Batra 88b:6
@@ -5754,7 +5754,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:6)
 
 
-**ר"ש ד"ה למעוטי מדות מכרת. ולא משום גז"ש כו' דאין אדם דן גז"ש מעצמו כו'.**הן תועבה תועבה כבר נתקבלה לגז"ש לרי"ש בסנהדרין (נ"ד ב') ע"ש ברש"י ד"ה וגם קדש ברה"ע:
+**ר"ש ד"ה למעוטי מדות מכרת. ולא משום גז"ש כו' דאין אדם דן גז"ש מעצמו כו'.** הן תועבה תועבה כבר נתקבלה לגז"ש לרי"ש בסנהדרין (נ"ד ב') ע"ש ברש"י ד"ה וגם קדש ברה"ע:
 
 
 ###### Rashash on Bava Batra 88b:7
@@ -5762,7 +5762,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:7)
 
 
-**תד"ה התם. כדאמר ביבמות**(כ"ב ב'). כצ"ל ולהמגיה בגליון אישתמיט זה:
+**תד"ה התם. כדאמר ביבמות** (כ"ב ב'). כצ"ל ולהמגיה בגליון אישתמיט זה:
 
 
 ###### Rashash on Bava Batra 88b:8
@@ -5778,7 +5778,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/88b:9)
 
 
-**תד"ה וקללם. מוהיה אם לא תשמע.**כצ"ל וכן לקמן צ"ל דקאמר מוהיה אם לא תשמע:
+**תד"ה וקללם. מוהיה אם לא תשמע.** כצ"ל וכן לקמן צ"ל דקאמר מוהיה אם לא תשמע:
 
 
 
@@ -5789,7 +5789,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:1)
 
 
-**גמרא מוהיה אם לא תשמע.**בו' כצ"ל:
+**גמרא מוהיה אם לא תשמע.** בו' כצ"ל:
 
 
 ###### Rashash on Bava Batra 89a:2
@@ -5821,7 +5821,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:5)
 
 
-**ר"ש ד"ה ת"ל איפה שלמה. משמע דל"ג הכא וצדק.**כצ"ל:
+**ר"ש ד"ה ת"ל איפה שלמה. משמע דל"ג הכא וצדק.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 89a:6
@@ -5829,7 +5829,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:6)
 
 
-**ר"ש ד"ה ת"ר ל"י לך בכיסך. דמצי למיכתב ל"י לך אבן ואבן איפה ואיפה כי אם אבן ואיפה שלמה וצדק כו'.**כ"נ דצ"ל ודריש יהיה לך דכתיב בכל חד דהוה מצי למיכללינהו בחדא ועי' מהרש"ל:
+**ר"ש ד"ה ת"ר ל"י לך בכיסך. דמצי למיכתב ל"י לך אבן ואבן איפה ואיפה כי אם אבן ואיפה שלמה וצדק כו'.** כ"נ דצ"ל ודריש יהיה לך דכתיב בכל חד דהוה מצי למיכללינהו בחדא ועי' מהרש"ל:
 
 
 ###### Rashash on Bava Batra 89a:7
@@ -5837,7 +5837,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:7)
 
 
-**ר"ש ד"ה ה"ג דמתקני. ב"ד קדמונים התקינו המשקלות כו'.**כצ"ל:
+**ר"ש ד"ה ה"ג דמתקני. ב"ד קדמונים התקינו המשקלות כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 89a:8
@@ -5845,7 +5845,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89a:8)
 
 
-**ר"ש ד"ה ל"י שקול לי א' א'. ולא היא כו' שהרי ההכרעות הוא טפח ומכריע רבע הכרע ליטרא.**כצ"ל. והמכוון הוא שכמות הכרע טפח לעולם לפי ערך כובד דבר הנשקל דכמו שאם הנשקל ליטרא הכרעת טפחו הוא א' ממאה לליטרא כן לעשרה ליטרות הוא א' ממאה לעשרה ליטרות וכן ברבע ליטרא הכרעת טפחו א' ממאה לרבע ליטרא ועי' בסמ"ע סי' רל"א ס"ק כ"ה. ולא תקשה מהא דלקמן דשל גרומי ושל צמרים דבעי הכרעתם ב' וג' טפחים לפי' הרשב"ם שם. דש"ה שהקנה שלהם יותר גדול וזה ידוע דלפי ערך ריחוקו מהלשון שהוא באמצעו כן הוא ערך הכרעתו. אך לכאורה קשה למש"כ הרשב"ם במשנה דנפיש יותר מדאי הכרע טפח בדבר קל. וי"ל דהתם משום הכרעת כובד הכף שהוא שוה בכל הנשקלים:
+**ר"ש ד"ה ל"י שקול לי א' א'. ולא היא כו' שהרי ההכרעות הוא טפח ומכריע רבע הכרע ליטרא.** כצ"ל. והמכוון הוא שכמות הכרע טפח לעולם לפי ערך כובד דבר הנשקל דכמו שאם הנשקל ליטרא הכרעת טפחו הוא א' ממאה לליטרא כן לעשרה ליטרות הוא א' ממאה לעשרה ליטרות וכן ברבע ליטרא הכרעת טפחו א' ממאה לרבע ליטרא ועי' בסמ"ע סי' רל"א ס"ק כ"ה. ולא תקשה מהא דלקמן דשל גרומי ושל צמרים דבעי הכרעתם ב' וג' טפחים לפי' הרשב"ם שם. דש"ה שהקנה שלהם יותר גדול וזה ידוע דלפי ערך ריחוקו מהלשון שהוא באמצעו כן הוא ערך הכרעתו. אך לכאורה קשה למש"כ הרשב"ם במשנה דנפיש יותר מדאי הכרע טפח בדבר קל. וי"ל דהתם משום הכרעת כובד הכף שהוא שוה בכל הנשקלים:
 
 
 
@@ -5880,7 +5880,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89b:4)
 
 
-**ר"ש ד"ה תומן. איכא כו' ואם שמינית הלוג הוא היינו עוכלא.**לפי הגי' בדבריו לעיל דעוכלא הוא אחד מחמשה ברובע ודאי צריך למחוק זה וכ"נ מהמרש"א. וגם לפי גי' א' משמונה ברובע נראה מהמרש"א דל"ג לה. ומה שנראה מדבריו דלגי' זו כוונת הרשב"ם במש"כ מאי האי דקפריך כו' דר"ל הלא הן שוין תמוה דיותר ה"ל להקשות דאיך חשיב להו בברייתא לתרתי. ואולי דמותן אינן שוות דזה מרובע וזה עגול או דזה גבוה וקצר וזה נמוך ורחב:
+**ר"ש ד"ה תומן. איכא כו' ואם שמינית הלוג הוא היינו עוכלא.** לפי הגי' בדבריו לעיל דעוכלא הוא אחד מחמשה ברובע ודאי צריך למחוק זה וכ"נ מהמרש"א. וגם לפי גי' א' משמונה ברובע נראה מהמרש"א דל"ג לה. ומה שנראה מדבריו דלגי' זו כוונת הרשב"ם במש"כ מאי האי דקפריך כו' דר"ל הלא הן שוין תמוה דיותר ה"ל להקשות דאיך חשיב להו בברייתא לתרתי. ואולי דמותן אינן שוות דזה מרובע וזה עגול או דזה גבוה וקצר וזה נמוך ורחב:
 
 
 ###### Rashash on Bava Batra 89b:5
@@ -5888,7 +5888,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89b:5)
 
 
-**תד"ה כדרך. וקנה שיש להן בית קבול.**כדאיתא שם בפי"ז מי"ו ע"ש:
+**תד"ה כדרך. וקנה שיש להן בית קבול.** כדאיתא שם בפי"ז מי"ו ע"ש:
 
 
 ###### Rashash on Bava Batra 89b:6
@@ -5896,7 +5896,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/89b:6)
 
 
-**תד"ה שלא יטמין. ומפרש ר"ת לפי שהמלח מיקל המשקל כו'.**וכן איתא בתוספתא מפני שהן חסרין:
+**תד"ה שלא יטמין. ומפרש ר"ת לפי שהמלח מיקל המשקל כו'.** וכן איתא בתוספתא מפני שהן חסרין:
 
 
 
@@ -5907,7 +5907,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:1)
 
 
-**ר"ש ד"ה וחצי שמינית גרסי' בתוספתא**הס"ד ומה"ד
+**ר"ש ד"ה וחצי שמינית גרסי' בתוספתא** הס"ד ומה"ד
 
 
 ###### Rashash on Bava Batra 90a:2
@@ -5915,7 +5915,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:2)
 
 
-**ר"ש ד"ה אלא. משום דאותו מכר כו' ואין שניהם חוזרין כו'.**כצ"ל:
+**ר"ש ד"ה אלא. משום דאותו מכר כו' ואין שניהם חוזרין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 90a:3
@@ -5931,7 +5931,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:4)
 
 
-**תד"ה והשקל. כמו שת"י וסלעא עשרין מעין.**כצ"ל:
+**תד"ה והשקל. כמו שת"י וסלעא עשרין מעין.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 90a:5
@@ -5939,7 +5939,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:5)
 
 
-**בא"ד כולהו שיתין**(פי' סלעים) כו'. ובת"י שלפנינו וכן בהעתק רש"י ורד"ק ט"ס ע"ש:
+**בא"ד כולהו שיתין** (פי' סלעים) כו'. ובת"י שלפנינו וכן בהעתק רש"י ורד"ק ט"ס ע"ש:
 
 
 ###### Rashash on Bava Batra 90a:6
@@ -5947,7 +5947,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90a:6)
 
 
-**בא"ד דאם לא היו אותן שלשה כו'.**כצ"ל:
+**בא"ד דאם לא היו אותן שלשה כו'.** כצ"ל:
 
 
 
@@ -5958,7 +5958,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90b:1)
 
 
-**ר"ש ד"ה מנה ר"מ הוי. והא קי"ל מנה כ"ה סלעים כו' ולאלמנה מנה.**משם אין ראיה אלא דלא הוי ר"מ דא"כ נפיש כתובתה מדבתולה אבל דלא הוי אלא מאה זוז דהם כ"ה סלעים לא מוכח. אולם מדלקמן (קס"ה ב') במשנה זוזין מאה כו' אין לו אלא מנה ומשם (קמ"ה) קדשה בעשרים כו' ע"ש מוכח יפה דמנה אינו רק כ"ה סלעים דאינון מאה זוז:
+**ר"ש ד"ה מנה ר"מ הוי. והא קי"ל מנה כ"ה סלעים כו' ולאלמנה מנה.** משם אין ראיה אלא דלא הוי ר"מ דא"כ נפיש כתובתה מדבתולה אבל דלא הוי אלא מאה זוז דהם כ"ה סלעים לא מוכח. אולם מדלקמן (קס"ה ב') במשנה זוזין מאה כו' אין לו אלא מנה ומשם (קמ"ה) קדשה בעשרים כו' ע"ש מוכח יפה דמנה אינו רק כ"ה סלעים דאינון מאה זוז:
 
 
 ###### Rashash on Bava Batra 90b:2
@@ -5966,7 +5966,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/90b:2)
 
 
-ר"ש ד"ה וש"מ מוסיפין. על ה' שקלים הוסיפו ששית מעלמא. כצ"ל: בסה"ע **ר"ש ד"ה מפני שממעט. דנכנס יין יצא סוד**(עירובין ס"ה ושם). אולם זהו דבר קטן. אבל הרבה דבר עליו שלמה במשלי (כ"ג) ובגמ' סנהדרין (ע') ובמ"ר נשא פ"י ובש"מ:
+ר"ש ד"ה וש"מ מוסיפין. על ה' שקלים הוסיפו ששית מעלמא. כצ"ל: בסה"ע **ר"ש ד"ה מפני שממעט. דנכנס יין יצא סוד** (עירובין ס"ה ושם). אולם זהו דבר קטן. אבל הרבה דבר עליו שלמה במשלי (כ"ג) ובגמ' סנהדרין (ע') ובמ"ר נשא פ"י ובש"מ:
 
 
 
@@ -5993,7 +5993,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/91a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/91a:3)
 
 
-**שם אימיה דשמשון צללפונית.**עי' מ"ר נשא פ"י בדרשת פרשת ויהי איש אחד מצרעה:
+**שם אימיה דשמשון צללפונית.** עי' מ"ר נשא פ"י בדרשת פרשת ויהי איש אחד מצרעה:
 
 
 ###### Rashash on Bava Batra 91a:4
@@ -6001,7 +6001,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/91a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/91a:4)
 
 
-**ר"ש ד"ה אין יוצאין. שמפקיע כו'.**כצ"ל:
+**ר"ש ד"ה אין יוצאין. שמפקיע כו'.** כצ"ל:
 
 
 
@@ -6020,7 +6020,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/91b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/91b:2)
 
 
-**שם ששבה ונדבקה בבית לחם יהודה.**ר"ל אחר שכבר היתה למחלון שהיה מבית לחם שבה עוד הפעם להדבק בבועז:
+**שם ששבה ונדבקה בבית לחם יהודה.** ר"ל אחר שכבר היתה למחלון שהיה מבית לחם שבה עוד הפעם להדבק בבועז:
 
 
 ###### Rashash on Bava Batra 91b:3
@@ -6039,7 +6039,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/92a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/92a:1)
 
 
-**ר"ש ד"ה ולא צמחו. דרוב זרע פשתן**(כצ"ל) הנקח בעולם לזריעה כו'. וכן איתא בגמרא לקמן. ותמוה דאיך יתכן זה הלא איתא בב"מ (ק"ה ב') דבימי ר' אמי דכחישא ארעא היתה מוציאה קרוב לד' פעמים בזרעה. ואם בכל שנה יוכפל הזריעה מהקודמת ילך הדבר עד אפס מקום לזרוע. וצ"ל דודאי רובה לתשמיש כגון לשמן וכיוצא אולם אותם הקונין לזה קונים בשופי הרבה ביחד. ואותן הקונים לזריעה ולמאכל קונים מעט הכמות ומהן הוא רובה לזריעה ובהו איירי מתניתין:
+**ר"ש ד"ה ולא צמחו. דרוב זרע פשתן** (כצ"ל) הנקח בעולם לזריעה כו'. וכן איתא בגמרא לקמן. ותמוה דאיך יתכן זה הלא איתא בב"מ (ק"ה ב') דבימי ר' אמי דכחישא ארעא היתה מוציאה קרוב לד' פעמים בזרעה. ואם בכל שנה יוכפל הזריעה מהקודמת ילך הדבר עד אפס מקום לזרוע. וצ"ל דודאי רובה לתשמיש כגון לשמן וכיוצא אולם אותם הקונין לזה קונים בשופי הרבה ביחד. ואותן הקונים לזריעה ולמאכל קונים מעט הכמות ומהן הוא רובה לזריעה ובהו איירי מתניתין:
 
 
 ###### Rashash on Bava Batra 92a:2
@@ -6047,7 +6047,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/92a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/92a:2)
 
 
-**תד"ה זרעוני. אם מכת מדינה היא מנכה לו מן חיכורו.**כצ"ל:
+**תד"ה זרעוני. אם מכת מדינה היא מנכה לו מן חיכורו.** כצ"ל:
 
 
 
@@ -6082,7 +6082,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/92b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/92b:4)
 
 
-**בא"ד נוכל לחלק בין לוקח כו'.**כצ"ל בלא ו':
+**בא"ד נוכל לחלק בין לוקח כו'.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 92b:5
@@ -6101,7 +6101,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/93a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/93a:1)
 
 
-**ר"ש ד"ה בתר רובא אזלינן. דרוב שורים שבעולם נגחוהו כו'.**לעיל פי' דלהכי נקט רועה דדרך שוורים הרבה להיות לשם ואיכא לספוקי בשוורים טובא. משמע דדוקא בדאיכא שם באותו מקום. ועוד ה"נ דאפי' ליתא שם אלא שור אחד זולתו תולה בו לת"ק וכ"מ בתד"ה ר"א בסופו. והאי בתר רובא אזלינן דקאמר לא קאי אדהכא אלא דר"ל בעלמא. ונראה דלרב אם היה שם עוד ב' שוורים לאחד אמרינן כל דפריש מרובא פריש וחייב ועי' ברמ"א סי' רצ"ב ס"י:
+**ר"ש ד"ה בתר רובא אזלינן. דרוב שורים שבעולם נגחוהו כו'.** לעיל פי' דלהכי נקט רועה דדרך שוורים הרבה להיות לשם ואיכא לספוקי בשוורים טובא. משמע דדוקא בדאיכא שם באותו מקום. ועוד ה"נ דאפי' ליתא שם אלא שור אחד זולתו תולה בו לת"ק וכ"מ בתד"ה ר"א בסופו. והאי בתר רובא אזלינן דקאמר לא קאי אדהכא אלא דר"ל בעלמא. ונראה דלרב אם היה שם עוד ב' שוורים לאחד אמרינן כל דפריש מרובא פריש וחייב ועי' ברמ"א סי' רצ"ב ס"י:
 
 
 
@@ -6112,7 +6112,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/93b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/93b:1)
 
 
-**גמרא מאן תנאי כו'.**כצ"ל:
+**גמרא מאן תנאי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 93b:2
@@ -6128,7 +6128,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/93b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/93b:3)
 
 
-**תד"ה חייב. כעין אבדה דחשיב ליה בהשואל קרוב לפשיעה אדם המזיק חייב.**כ"נ דצ"ל:
+**תד"ה חייב. כעין אבדה דחשיב ליה בהשואל קרוב לפשיעה אדם המזיק חייב.** כ"נ דצ"ל:
 
 
 
@@ -6147,7 +6147,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/94a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/94a:2)
 
 
-**ר"ש ד"ה נותן לו דמי חטין. והזורע כלאים כו' דבההוא שעתא קגזיל ליה מיד כו'.**ואף דאינו נאסר עד שתשרש. עי' ברא"ש בפ' לא יחפור סי' י"ז:
+**ר"ש ד"ה נותן לו דמי חטין. והזורע כלאים כו' דבההוא שעתא קגזיל ליה מיד כו'.** ואף דאינו נאסר עד שתשרש. עי' ברא"ש בפ' לא יחפור סי' י"ז:
 
 
 ###### Rashash on Bava Batra 94a:3
@@ -6163,7 +6163,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/94a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/94a:4)
 
 
-**תד"ה סאה. דלשון ימעט משמע שכבר נשרשו.**אינו מובן. ואולי דט"ס הוא וצ"ל שכבר נזרעו ורצונם דאילו קודם שנזרעו יש תקנה ג"כ להוסיף על הסאה כדאיתא בירוש' הביאו המפרשים שם. אך בלשון ימעט נכלל ג"כ תקנת ההוספה ע"ש בפי' הרמב"ם וכ"מ לישנא דהירושלמי:
+**תד"ה סאה. דלשון ימעט משמע שכבר נשרשו.** אינו מובן. ואולי דט"ס הוא וצ"ל שכבר נזרעו ורצונם דאילו קודם שנזרעו יש תקנה ג"כ להוסיף על הסאה כדאיתא בירוש' הביאו המפרשים שם. אך בלשון ימעט נכלל ג"כ תקנת ההוספה ע"ש בפי' הרמב"ם וכ"מ לישנא דהירושלמי:
 
 
 
@@ -6174,7 +6174,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/94b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/94b:1)
 
 
-**תד"ה וחכ"א**(בסופו). א"נ י"ל דהתם כגון שאומרים טעינו בשנות המלך. וצ"ל דדוקא העדים נאמנים אבל המלוה א"נ לומר שטעה עי' לקמן (קנ"ד ב') אי עדים אלימו כו'. דאל"כ מדוע יוקנס למאי דמוקי לה רשב"ל כר"מ:
+**תד"ה וחכ"א** (בסופו). א"נ י"ל דהתם כגון שאומרים טעינו בשנות המלך. וצ"ל דדוקא העדים נאמנים אבל המלוה א"נ לומר שטעה עי' לקמן (קנ"ד ב') אי עדים אלימו כו'. דאל"כ מדוע יוקנס למאי דמוקי לה רשב"ל כר"מ:
 
 
 
@@ -6185,7 +6185,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:1)
 
 
-**גמרא דכיון דחזי ליה לאיצטרופי כו'**עד באפי נפשה. כ"ז נראה למחוק עי' (לקמן ק"ד) פלוגתת ר"ה ור"נ ופירשב"ם שם:
+**גמרא דכיון דחזי ליה לאיצטרופי כו'** עד באפי נפשה. כ"ז נראה למחוק עי' (לקמן ק"ד) פלוגתת ר"ה ור"נ ופירשב"ם שם:
 
 
 ###### Rashash on Bava Batra 95a:2
@@ -6193,7 +6193,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:2)
 
 
-**שם מיהו פחות משתות לא ידיעה ומחיל כו'.**כצ"ל ומלת במנה נראה למחוק:
+**שם מיהו פחות משתות לא ידיעה ומחיל כו'.** כצ"ל ומלת במנה נראה למחוק:
 
 
 ###### Rashash on Bava Batra 95a:3
@@ -6209,7 +6209,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:4)
 
 
-**ר"ש ד"ה וזהו אוצר. לקבל קוססות**הס"ד ואח"כ מה"ד
+**ר"ש ד"ה וזהו אוצר. לקבל קוססות** הס"ד ואח"כ מה"ד
 
 
 ###### Rashash on Bava Batra 95a:5
@@ -6217,7 +6217,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95a:5)
 
 
-**דא"ל**ושייך לע"ב
+**דא"ל** ושייך לע"ב
 
 
 ###### Rashash on Bava Batra 95a:6
@@ -6236,7 +6236,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95b:1)
 
 
-**ר"ש ד"ה מרתף זה של יין ולא א"ל כו'. דאילו אמר מרתף זה למקפה צריך כו' ומקבל כו'.**וכ"כ הנ"י בשם הריטב"א והטור בר"ס ר"ל והה"מ בפי"ז מהל' מכירה ה"ח בשם הרמב"ן (ומש"כ שם בתחילה וכ' רבינו שמשון כו' נ"ל דט"ס הוא וצ"ל רבי' שמואל והוא הרשב"ם. וכצ"ל שם וה"ה דינו כאילו א"ל מרתף זה של יין למקפה) ולכן לשון הכ"מ שם בס"ד ומצד שאמר של יין למקפה יפה כחו (והעתיקו התוי"ט) לא דייק דבלמקפה לחוד סגי:
+**ר"ש ד"ה מרתף זה של יין ולא א"ל כו'. דאילו אמר מרתף זה למקפה צריך כו' ומקבל כו'.** וכ"כ הנ"י בשם הריטב"א והטור בר"ס ר"ל והה"מ בפי"ז מהל' מכירה ה"ח בשם הרמב"ן (ומש"כ שם בתחילה וכ' רבינו שמשון כו' נ"ל דט"ס הוא וצ"ל רבי' שמואל והוא הרשב"ם. וכצ"ל שם וה"ה דינו כאילו א"ל מרתף זה של יין למקפה) ולכן לשון הכ"מ שם בס"ד ומצד שאמר של יין למקפה יפה כחו (והעתיקו התוי"ט) לא דייק דבלמקפה לחוד סגי:
 
 
 ###### Rashash on Bava Batra 95b:2
@@ -6244,7 +6244,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95b:2)
 
 
-**תד"ה חד. תימה כו' אמאי מוקי ר"ז כו'.**המהרש"א הבין דוזהו אוצר כו' הוא מהברייתא. ונראה משום דהיה ק"ל מה תמהו התוס' מר"ז שהוא אמורא על ר"א או רבינא. ואישתמיטתיה מש"כ התוס' בב"מ (פ"א) ד"ה הניחא דמקשה שם הש"ס על ר"א ורבינא מדר"פ לפי שהיו אחריו. ור"ז ור"פ היו בדור אחד שם (ל"ד) וכן לעיל (ס"ג ב') איפליגו בהדדי:
+**תד"ה חד. תימה כו' אמאי מוקי ר"ז כו'.** המהרש"א הבין דוזהו אוצר כו' הוא מהברייתא. ונראה משום דהיה ק"ל מה תמהו התוס' מר"ז שהוא אמורא על ר"א או רבינא. ואישתמיטתיה מש"כ התוס' בב"מ (פ"א) ד"ה הניחא דמקשה שם הש"ס על ר"א ורבינא מדר"פ לפי שהיו אחריו. ור"ז ור"פ היו בדור אחד שם (ל"ד) וכן לעיל (ס"ג ב') איפליגו בהדדי:
 
 
 ###### Rashash on Bava Batra 95b:3
@@ -6252,7 +6252,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/95b:3)
 
 
-**תד"ה וחד. קשה לרשב"א א"כ כו'.**לע"ד י"ל דמיירי בא"ל חבית זו של יין למקפה וכמש"כ הטור שם בשם הרמ"ה. או אפי' בלא הזכיר יין וכמש"כ לעיל:
+**תד"ה וחד. קשה לרשב"א א"כ כו'.** לע"ד י"ל דמיירי בא"ל חבית זו של יין למקפה וכמש"כ הטור שם בשם הרמ"ה. או אפי' בלא הזכיר יין וכמש"כ לעיל:
 
 
 
@@ -6263,7 +6263,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96a:1)
 
 
-**ר"ש ד"ה הבודק**(בסופו). אבל לרבנן לכתחילה א"מ ואם עשה עשוי. עי' לעיל (פ"ד רע"ב) בתוס':
+**ר"ש ד"ה הבודק** (בסופו). אבל לרבנן לכתחילה א"מ ואם עשה עשוי. עי' לעיל (פ"ד רע"ב) בתוס':
 
 
 ###### Rashash on Bava Batra 96a:2
@@ -6271,7 +6271,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96a:2)
 
 
-**ר"ש ד"ה חמרא מעילאי עקר. והלכך דין הוא כו'.**נראה דצ"ל ודין הוא דבתר טעמא כו':
+**ר"ש ד"ה חמרא מעילאי עקר. והלכך דין הוא כו'.** נראה דצ"ל ודין הוא דבתר טעמא כו':
 
 
 
@@ -6290,7 +6290,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96b:2)
 
 
-**תד"ה אחד. ועוד דמייתי עלה ברייתא דתרומה כו' דתניא כו'.**משנה היא בפי"א דתרומות מ"ב:
+**תד"ה אחד. ועוד דמייתי עלה ברייתא דתרומה כו' דתניא כו'.** משנה היא בפי"א דתרומות מ"ב:
 
 
 ###### Rashash on Bava Batra 96b:3
@@ -6298,7 +6298,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96b:3)
 
 
-**תד"ה אין. ומצא כדי מדתו כו'.**כצ"ל:
+**תד"ה אין. ומצא כדי מדתו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 96b:4
@@ -6306,7 +6306,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/96b:4)
 
 
-**תד"ה כל. דרביע דסנהדרין לא חזו כו'.**כצ"ל:
+**תד"ה כל. דרביע דסנהדרין לא חזו כו'.** כצ"ל:
 
 
 
@@ -6325,7 +6325,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/97a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/97a:2)
 
 
-**ר"ש ד"ה לא צריכא. אבל כו' יין מכשיר בלא מחשבה כו'.**ועי' בתוס'. ולי קשה ע"ד משבת (י"ז) גבי הבוצר לגת. וכן מחלב בהמה בסוף מכשירין. ואנכי ל"י מה נלחצו בזה דלעד"נ פשוט דהיין כבר חשבו בעת דריכת הענבים להוציאו:
+**ר"ש ד"ה לא צריכא. אבל כו' יין מכשיר בלא מחשבה כו'.** ועי' בתוס'. ולי קשה ע"ד משבת (י"ז) גבי הבוצר לגת. וכן מחלב בהמה בסוף מכשירין. ואנכי ל"י מה נלחצו בזה דלעד"נ פשוט דהיין כבר חשבו בעת דריכת הענבים להוציאו:
 
 
 ###### Rashash on Bava Batra 97a:3
@@ -6333,7 +6333,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/97a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/97a:3)
 
 
-**תד"ה שמרים. וי"ל דמיירי כו' ומ"מ בהקדש החמירו.**וע' מהרש"א דהוסיף וכן בתרומה. ומש"כ דבמעשר ל"ל דהחמירו דהא רבנן דר"י במעשר קמשתעי ולא מחמרי. לכאורה תמוה דהא מיירי בטבל. ואם ר"ל דטבול למעשר כמעשר א"כ יהא מוכח דאף בתרומה לא מחמרי דהא טבול ג"כ לתרומה. וי"ל משום דאיתא בפ"ה דמעשרות מ"ד דאם הוציאו משקין מן הזגים חייב במעשרות ופטור מן התרומה כו' ע"ש ולכן י"ל דה"ה מן השמרים:
+**תד"ה שמרים. וי"ל דמיירי כו' ומ"מ בהקדש החמירו.** וע' מהרש"א דהוסיף וכן בתרומה. ומש"כ דבמעשר ל"ל דהחמירו דהא רבנן דר"י במעשר קמשתעי ולא מחמרי. לכאורה תמוה דהא מיירי בטבל. ואם ר"ל דטבול למעשר כמעשר א"כ יהא מוכח דאף בתרומה לא מחמרי דהא טבול ג"כ לתרומה. וי"ל משום דאיתא בפ"ה דמעשרות מ"ד דאם הוציאו משקין מן הזגים חייב במעשרות ופטור מן התרומה כו' ע"ש ולכן י"ל דה"ה מן השמרים:
 
 
 
@@ -6352,7 +6352,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/97b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/97b:2)
 
 
-**ר"ש ד"ה מודים. דפליגי בניסוך ומכשיר במזוג.**כ"נ דצ"ל ור"ל דר"א מכשיר:
+**ר"ש ד"ה מודים. דפליגי בניסוך ומכשיר במזוג.** כ"נ דצ"ל ור"ל דר"א מכשיר:
 
 
 
@@ -6379,7 +6379,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98a:3)
 
 
-**ר"ש ד"ה עד העצרת. שחום תקופת תמוז כו'.**תמוה דברוב השנים אין התקופה נופלת במועד הזה ועוד דה"ל להש"ס לפרושי כאן של תקופה כמו בספ"ג דגטין על בקידום של מוצאי החג ועמש"כ שם. ולשון רש"י שבאלפסי חום הקיץ:
+**ר"ש ד"ה עד העצרת. שחום תקופת תמוז כו'.** תמוה דברוב השנים אין התקופה נופלת במועד הזה ועוד דה"ל להש"ס לפרושי כאן של תקופה כמו בספ"ג דגטין על בקידום של מוצאי החג ועמש"כ שם. ולשון רש"י שבאלפסי חום הקיץ:
 
 
 ###### Rashash on Bava Batra 98a:4
@@ -6387,7 +6387,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98a:4)
 
 
-**ר"ש ד"ה אבל בקנקנים דמוכר. ההוא שעתא הוא דמבחרי אנפשייהו חמרא.**ב"ת האחרונות ליתנייהו שם וע"ש גי' הרי"ף והרא"ש:
+**ר"ש ד"ה אבל בקנקנים דמוכר. ההוא שעתא הוא דמבחרי אנפשייהו חמרא.** ב"ת האחרונות ליתנייהו שם וע"ש גי' הרי"ף והרא"ש:
 
 
 ###### Rashash on Bava Batra 98a:5
@@ -6422,7 +6422,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98b:2)
 
 
-**גמרא ולא מצאתי קל מסובין.**עפירשב"ם. ונ"ל מזה ראיה לפירש"י בשבת ספ"ז דסובין גרוע ממורסן. וכן מהא דאמרי' שוה כסף ואפי' סובין ודלא כפי' הרשב"ם לעיל (צ"ג ב') והרמב"ם בשבת שם:
+**גמרא ולא מצאתי קל מסובין.** עפירשב"ם. ונ"ל מזה ראיה לפירש"י בשבת ספ"ז דסובין גרוע ממורסן. וכן מהא דאמרי' שוה כסף ואפי' סובין ודלא כפי' הרשב"ם לעיל (צ"ג ב') והרמב"ם בשבת שם:
 
 
 ###### Rashash on Bava Batra 98b:3
@@ -6430,7 +6430,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/98b:3)
 
 
-**ר"ש ד"ה קובתא. שעשוי חלונות כעין קובה.**כ"ה בד"י:
+**ר"ש ד"ה קובתא. שעשוי חלונות כעין קובה.** כ"ה בד"י:
 
 
 ###### Rashash on Bava Batra 98b:4
@@ -6457,7 +6457,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:1)
 
 
-**ר"ש ד"ה כנף הכרוב האחת.**כצ"ל:
+**ר"ש ד"ה כנף הכרוב האחת.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 99a:2
@@ -6465,7 +6465,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:2)
 
 
-**ר"ש ד"ה מתקיף לה אביי. ידייהו בהדיא בר"פ כו'.**כצ"ל בבי"ת:
+**ר"ש ד"ה מתקיף לה אביי. ידייהו בהדיא בר"פ כו'.** כצ"ל בבי"ת:
 
 
 ###### Rashash on Bava Batra 99a:3
@@ -6473,7 +6473,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:3)
 
 
-**ר"ש ד"ה ודילמא שלחופי. כדכתיב שכל את ידיו כו'.**ול"נ לפרשו מלשון אלכסון דנמצא ג"כ בלא אל"ף לוכסן והנו"ן שבו נוסף כמו נ' דגזלן. אלמן. ושרשו הוא לכס. ושכל הוא משרשו בהיפוך אותיותיו כמו כבש כשב ודומיהם והסי"ן הוא במקום ש'. וכן סכל נקרא ע"ש עוות שכלו. ונ"ל דכן אלפס שהוא כעין מחבת בלשון משנה ומצינו ג"כ בלא א' בפאה (פ"ח מ"ד) וש"מ הוא משרש ספל במקרא בהפוך אותיות:
+**ר"ש ד"ה ודילמא שלחופי. כדכתיב שכל את ידיו כו'.** ול"נ לפרשו מלשון אלכסון דנמצא ג"כ בלא אל"ף לוכסן והנו"ן שבו נוסף כמו נ' דגזלן. אלמן. ושרשו הוא לכס. ושכל הוא משרשו בהיפוך אותיותיו כמו כבש כשב ודומיהם והסי"ן הוא במקום ש'. וכן סכל נקרא ע"ש עוות שכלו. ונ"ל דכן אלפס שהוא כעין מחבת בלשון משנה ומצינו ג"כ בלא א' בפאה (פ"ח מ"ד) וש"מ הוא משרש ספל במקרא בהפוך אותיות:
 
 
 ###### Rashash on Bava Batra 99a:4
@@ -6481,7 +6481,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/99a:4)
 
 
-**ר"ש ד"ה מעשה צעצועים. והוא לשון צאצאים.**כצ"ל ור"ל הצאצאים דכתיב בישעיה (כ"ב) וע"ש בד"ה בהמפרש:
+**ר"ש ד"ה מעשה צעצועים. והוא לשון צאצאים.** כצ"ל ור"ל הצאצאים דכתיב בישעיה (כ"ב) וע"ש בד"ה בהמפרש:
 
 
 
@@ -6519,7 +6519,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100a:1)
 
 
-**ר"ש ד"ה במאי קנו לה. וכי בדבורא כו'.**כצ"ל או דצ"ל בבירורא:
+**ר"ש ד"ה במאי קנו לה. וכי בדבורא כו'.** כצ"ל או דצ"ל בבירורא:
 
 
 ###### Rashash on Bava Batra 100a:2
@@ -6527,7 +6527,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100a:2)
 
 
-**ר"ש ד"ה נקנה בהילוך. דרך הנאת כו' כדאמרינן בח"ה הציע מצעות כו'.**לכאורה הוא ראיה לסתור דשדה אין דרך הנאתה לשכב עליה וביותר למש"כ התוס' דדוקא בשאינו עשוי אלא להילוך:
+**ר"ש ד"ה נקנה בהילוך. דרך הנאת כו' כדאמרינן בח"ה הציע מצעות כו'.** לכאורה הוא ראיה לסתור דשדה אין דרך הנאתה לשכב עליה וביותר למש"כ התוס' דדוקא בשאינו עשוי אלא להילוך:
 
 
 ###### Rashash on Bava Batra 100a:3
@@ -6535,7 +6535,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100a:3)
 
 
-**ר"ש ד"ה גמדין. מפרקו עד אצבעותיו.**נ"ל דצ"ל ממרפיקו עי' תוס' מנחות (ל"ז) ד"ה קיבורת:
+**ר"ש ד"ה גמדין. מפרקו עד אצבעותיו.** נ"ל דצ"ל ממרפיקו עי' תוס' מנחות (ל"ז) ד"ה קיבורת:
 
 
 ###### Rashash on Bava Batra 100a:4
@@ -6562,7 +6562,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:2)
 
 
-**ר"ש ד"ה משום פגם. שאין לקרובם מקום כו'.**כצ"ל:
+**ר"ש ד"ה משום פגם. שאין לקרובם מקום כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 100b:3
@@ -6570,7 +6570,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:3)
 
 
-**ר"ש ד"ה משבעה מעמדות. והיינו דמפרש לקמיה כנגד שבעה הבלים כו'.**כצ"ל:
+**ר"ש ד"ה משבעה מעמדות. והיינו דמפרש לקמיה כנגד שבעה הבלים כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 100b:4
@@ -6578,7 +6578,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:4)
 
 
-**תד"ה והכוכין. ובתרגום אחשורוש אספתא כו'.**בהמצניע שם ובעירובין (מ"ח) הביאו פרשנדתא ונכון דהוא הראשון ועי' לשונם ביומא (ל"א):
+**תד"ה והכוכין. ובתרגום אחשורוש אספתא כו'.** בהמצניע שם ובעירובין (מ"ח) הביאו פרשנדתא ונכון דהוא הראשון ועי' לשונם ביומא (ל"א):
 
 
 ###### Rashash on Bava Batra 100b:5
@@ -6594,7 +6594,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:6)
 
 
-**תד"ה ורומן. וא"ת כיון שגזרו כו' א"כ כו' יטמא סביביו כו'.**תימה דזה נ"פ דל"ג ביש בו פ"ט אלא כנגד הטומאה אבל לא סביביו כיון דל"ג אלא אטו אין בו פ"ט ושם אינו בוקע אלא כנגדו. ונ"ל דט"ס הוא וצ"ל יטמא כנגדו ור"ל ומבואר בכ"מ דמת בבית עליה טהורה וכיון דיבקע לעליה ה"ל לטמאות את כולה דשם מתפשטת על כולה הואיל דאיכא אהל ואכמ"ל. מש"כ מהר"ם כשפרץ פצימיו גזרו עליו טומאה כמו בקבר. ל"ד דמה"ת טמא כמש"כ התוס' לעיל בסמוך:
+**תד"ה ורומן. וא"ת כיון שגזרו כו' א"כ כו' יטמא סביביו כו'.** תימה דזה נ"פ דל"ג ביש בו פ"ט אלא כנגד הטומאה אבל לא סביביו כיון דל"ג אלא אטו אין בו פ"ט ושם אינו בוקע אלא כנגדו. ונ"ל דט"ס הוא וצ"ל יטמא כנגדו ור"ל ומבואר בכ"מ דמת בבית עליה טהורה וכיון דיבקע לעליה ה"ל לטמאות את כולה דשם מתפשטת על כולה הואיל דאיכא אהל ואכמ"ל. מש"כ מהר"ם כשפרץ פצימיו גזרו עליו טומאה כמו בקבר. ל"ד דמה"ת טמא כמש"כ התוס' לעיל בסמוך:
 
 
 ###### Rashash on Bava Batra 100b:7
@@ -6602,7 +6602,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:7)
 
 
-**בא"ד ומדקאמר סתום כו' א"כ הוי בפותח טפח.**כצ"ל בבי"ת:
+**בא"ד ומדקאמר סתום כו' א"כ הוי בפותח טפח.** כצ"ל בבי"ת:
 
 
 ###### Rashash on Bava Batra 100b:8
@@ -6610,7 +6610,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:8)
 
 
-**בא"ד ומיהו מה שפי' כו' לא ידע ר"י מנ"ל כו'.**עי' ברכות (י"ט ב') בתד"ה רוב ובנזיר שם דהביאו לו ראיה ממשנה דאהלות:
+**בא"ד ומיהו מה שפי' כו' לא ידע ר"י מנ"ל כו'.** עי' ברכות (י"ט ב') בתד"ה רוב ובנזיר שם דהביאו לו ראיה ממשנה דאהלות:
 
 
 ###### Rashash on Bava Batra 100b:9
@@ -6618,7 +6618,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:9)
 
 
-**בא"ד תיבת המגדל כו' ואין ביציאתו פ"ט טומאה בתוכה כו'.**כצ"ל ותיבות ויש בה כוך למחוק:
+**בא"ד תיבת המגדל כו' ואין ביציאתו פ"ט טומאה בתוכה כו'.** כצ"ל ותיבות ויש בה כוך למחוק:
 
 
 ###### Rashash on Bava Batra 100b:10
@@ -6626,7 +6626,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/100b:10)
 
 
-**בא"ד פי' שדרך להוציאו מן התיבה והמגדל.**כ"נ להגיה כמו שהגיה המהר"ם לעיל:
+**בא"ד פי' שדרך להוציאו מן התיבה והמגדל.** כ"נ להגיה כמו שהגיה המהר"ם לעיל:
 
 
 ###### Rashash on Bava Batra 100b:11
@@ -6653,7 +6653,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:2)
 
 
-**ר"ש ד"ה הכל לפי הסלע. ולא יעשה יותר מה' כוכין במערה.**כ"נ להגיה לכאורה. אבל י"ל דכוונתו לר"ש (כדכ' בסמוך יותר מי"ג דזהו לר"ש) ור"ל דאם באורך מערה מזרחית בכותל דרומי יעשה ב' כוכין אז לא יעשה באורך מערה דרומית בכותל מזרחי רק כוך אחד וכן בכל הסמוכות:
+**ר"ש ד"ה הכל לפי הסלע. ולא יעשה יותר מה' כוכין במערה.** כ"נ להגיה לכאורה. אבל י"ל דכוונתו לר"ש (כדכ' בסמוך יותר מי"ג דזהו לר"ש) ור"ל דאם באורך מערה מזרחית בכותל דרומי יעשה ב' כוכין אז לא יעשה באורך מערה דרומית בכותל מזרחי רק כוך אחד וכן בכל הסמוכות:
 
 
 ###### Rashash on Bava Batra 101a:3
@@ -6661,7 +6661,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:3)
 
 
-**תד"ה דעביד. ואומר רשב"א כו' ושבשמאל יעשה בקרן זוית.**ולפ"ז יהיה הב' כוכין שבב' מערות הסמוכות נוגעין אהדדי בכל שיעור משכן וזה דלא כמש"כ בשו"ע יו"ד סי' שס"ב ס"ג מאבל רבתי. וכן לפי' הרשב"ם לקמן בר"ד הסמוך אין בין כוך לכוך רק ב"ט והאחרונים כ' שם דבעינן ו' טפחים וצ"ע: ודע דהציור הוא משובש כי האמה חלק שאצל הפתח בכל רוח הוא שייך להפתח:
+**תד"ה דעביד. ואומר רשב"א כו' ושבשמאל יעשה בקרן זוית.** ולפ"ז יהיה הב' כוכין שבב' מערות הסמוכות נוגעין אהדדי בכל שיעור משכן וזה דלא כמש"כ בשו"ע יו"ד סי' שס"ב ס"ג מאבל רבתי. וכן לפי' הרשב"ם לקמן בר"ד הסמוך אין בין כוך לכוך רק ב"ט והאחרונים כ' שם דבעינן ו' טפחים וצ"ע: ודע דהציור הוא משובש כי האמה חלק שאצל הפתח בכל רוח הוא שייך להפתח:
 
 
 ###### Rashash on Bava Batra 101a:4
@@ -6669,7 +6669,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:4)
 
 
-**בא"ד ואע"פ שאנו מקפידין כו' להרחיקו כו'.**כצ"ל:
+**בא"ד ואע"פ שאנו מקפידין כו' להרחיקו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 101a:5
@@ -6677,7 +6677,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101a:5)
 
 
-**בא"ד**(ע"ב) ואפי' השתא שהמערה היא (כצ"ל) רחבה ד' קשה אמתא באמתא היכי יתיב כו'. לפמש"כ בעצמם בשבת (צ"ב) דמשקעין הארון בתוך הכוך טפח או טפחיים ע"ש לק"מ. ודע דבהציור החצי אמה חלק שאצל הפתח בכל רוח הוא מיותר:
+**בא"ד** (ע"ב) ואפי' השתא שהמערה היא (כצ"ל) רחבה ד' קשה אמתא באמתא היכי יתיב כו'. לפמש"כ בעצמם בשבת (צ"ב) דמשקעין הארון בתוך הכוך טפח או טפחיים ע"ש לק"מ. ודע דבהציור החצי אמה חלק שאצל הפתח בכל רוח הוא מיותר:
 
 
 
@@ -6688,7 +6688,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:1)
 
 
-**ר"ש ד"ה ומקשינן והא קא נגעי כוכין. של זוית ושני הכתלים כו'.**כצ"ל:
+**ר"ש ד"ה ומקשינן והא קא נגעי כוכין. של זוית ושני הכתלים כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 101b:2
@@ -6696,7 +6696,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:2)
 
 
-**ר"ש ד"ה כמה הויא להו. וז' אוירים בינתיים של ז' אמות.**נ"פ דאע"ג דפי' לעיל דכוכין שבזויות אינו מרחיק רק חצי אמה מהכותל וא"כ אין ביניהם רק כדי אלכסון של חצי אמה על ח"א. מ"מ השתא דמשני דעבידי כחרתא א"כ הולכין גם המה זה אצל זה כהשאר לכן צריכין ג"כ ריוח אמה ביניהם:
+**ר"ש ד"ה כמה הויא להו. וז' אוירים בינתיים של ז' אמות.** נ"פ דאע"ג דפי' לעיל דכוכין שבזויות אינו מרחיק רק חצי אמה מהכותל וא"כ אין ביניהם רק כדי אלכסון של חצי אמה על ח"א. מ"מ השתא דמשני דעבידי כחרתא א"כ הולכין גם המה זה אצל זה כהשאר לכן צריכין ג"כ ריוח אמה ביניהם:
 
 
 ###### Rashash on Bava Batra 101b:3
@@ -6712,7 +6712,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:4)
 
 
-**ר"ש ד"ה מת מושכב. שלא היה להם פנאי כו' ומיהו כו' נוטל גם את תפוסתו כו'.**ובסה"ע כ' א"נ אם ישראל כו' עד שיהיה להם פנאי כו' הלכך אין להם לא תפוסה. נראה דהחילוק הוא דהכא היה דעתם שישאר שם לעולם לכן יש לו תפוסה. ושם נקבר אדעתא לפנותו לכן אין לו תפוסה. אבל קשה לקמן בסד"ה מצא שלשה שכ' אבל מצאן רצופין כו' ע"מ לפנותן כו' ואיתא בברייתא דיש להן תפוסה. ולקמן בסה"פ בד"ה אדעתא לטלו כ' דלגמרי נקברו לשם ור"ל שלא לפנותם והוה א"ש הא דיש להם תפוסה וצ"ע:
+**ר"ש ד"ה מת מושכב. שלא היה להם פנאי כו' ומיהו כו' נוטל גם את תפוסתו כו'.** ובסה"ע כ' א"נ אם ישראל כו' עד שיהיה להם פנאי כו' הלכך אין להם לא תפוסה. נראה דהחילוק הוא דהכא היה דעתם שישאר שם לעולם לכן יש לו תפוסה. ושם נקבר אדעתא לפנותו לכן אין לו תפוסה. אבל קשה לקמן בסד"ה מצא שלשה שכ' אבל מצאן רצופין כו' ע"מ לפנותן כו' ואיתא בברייתא דיש להן תפוסה. ולקמן בסה"פ בד"ה אדעתא לטלו כ' דלגמרי נקברו לשם ור"ל שלא לפנותם והוה א"ש הא דיש להם תפוסה וצ"ע:
 
 
 ###### Rashash on Bava Batra 101b:5
@@ -6720,7 +6720,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/101b:5)
 
 
-**תד"ה המוצא**(בדף הסמוך). ונראה לפרש כו' ולא כידוע כו'. כצ"ל בכ"ף:
+**תד"ה המוצא** (בדף הסמוך). ונראה לפרש כו' ולא כידוע כו'. כצ"ל בכ"ף:
 
 
 
@@ -6731,7 +6731,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102a:1)
 
 
-**ר"ש ד"ה מצא שלשה. וס"ל נמי כו' כיצד כו' וב"ט בין כוך לכוך וטפח לזוית כו'.**ולפ"ז מד' ועד ח' ל"ד אלא פחות ב"ט וכ"כ למעלה קרוב לד"א כו'. והא דלא פי' דבין כוך לכוך הוא ג"ט ובזוית אינו מניח כלום. דא"כ יהיה אורך המערה ח' וחצי. ועוד דלתירוצא דואב"א דלעיל לר"ש ע"כ צריך שיהיה ריוח קצת בזויות:
+**ר"ש ד"ה מצא שלשה. וס"ל נמי כו' כיצד כו' וב"ט בין כוך לכוך וטפח לזוית כו'.** ולפ"ז מד' ועד ח' ל"ד אלא פחות ב"ט וכ"כ למעלה קרוב לד"א כו'. והא דלא פי' דבין כוך לכוך הוא ג"ט ובזוית אינו מניח כלום. דא"כ יהיה אורך המערה ח' וחצי. ועוד דלתירוצא דואב"א דלעיל לר"ש ע"כ צריך שיהיה ריוח קצת בזויות:
 
 
 ###### Rashash on Bava Batra 102a:2
@@ -6739,7 +6739,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102a:2)
 
 
-**ר"ש ד"ה לעולם ר"ש. תרי תנאי אליבא דר"ש**הס"ד ואח"כ מ"ד והאי תנא:
+**ר"ש ד"ה לעולם ר"ש. תרי תנאי אליבא דר"ש** הס"ד ואח"כ מ"ד והאי תנא:
 
 
 ###### Rashash on Bava Batra 102a:3
@@ -6763,7 +6763,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102a:5)
 
 
-**תד"ה מארבע. וקשה לר"י כו' ה"ל למידק נמי כו'.**לכאורה י"ל דזה נכלל במאי דאמר בסמוך אי רבנן כו' אי ר"ש כו':
+**תד"ה מארבע. וקשה לר"י כו' ה"ל למידק נמי כו'.** לכאורה י"ל דזה נכלל במאי דאמר בסמוך אי רבנן כו' אי ר"ש כו':
 
 
 
@@ -6782,7 +6782,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102b:2)
 
 
-**תד"ה הב"ע. משמע דאותו שמצא מוקמי בניפלי.**כצ"ל:
+**תד"ה הב"ע. משמע דאותו שמצא מוקמי בניפלי.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 102b:3
@@ -6790,7 +6790,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102b:3)
 
 
-**ר"ש ד"ה אין נמדדין עמה. וכגון שרחבין ארבעה על ארבעה.**כצ"ל דהכוונה על טפחים:
+**ר"ש ד"ה אין נמדדין עמה. וכגון שרחבין ארבעה על ארבעה.** כצ"ל דהכוונה על טפחים:
 
 
 ###### Rashash on Bava Batra 102b:4
@@ -6798,7 +6798,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/102b:4)
 
 
-**תד"ה המקדיש**(בסופו). מי כתיב בשנת היובל. כצ"ל:
+**תד"ה המקדיש** (בסופו). מי כתיב בשנת היובל. כצ"ל:
 
 
 
@@ -6817,7 +6817,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:2)
 
 
-**ר"ש ד"ה פחות מיכן. ונפקא לן בת"כ כו' ת"ל שדהו.**פי' הק"א דמשמע כל הנקרא ע"ש שדהו. ואולי יל"פ משום דהוה מיעוט אחר מיעוט ואינו אלא לרבות:
+**ר"ש ד"ה פחות מיכן. ונפקא לן בת"כ כו' ת"ל שדהו.** פי' הק"א דמשמע כל הנקרא ע"ש שדהו. ואולי יל"פ משום דהוה מיעוט אחר מיעוט ואינו אלא לרבות:
 
 
 ###### Rashash on Bava Batra 103a:3
@@ -6825,7 +6825,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:3)
 
 
-**ר"ש ד"ה כשני מקומות. כשתי שדות.**כצ"ל:
+**ר"ש ד"ה כשני מקומות. כשתי שדות.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 103a:4
@@ -6833,7 +6833,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:4)
 
 
-**ר"ש ד"ה טרשין שאמרו. וה"ה לנקעים מלאים מים דל"ח לזריעה כו'.**משמע דבראויין לזריעה אפילו ביותר מד' קבין נמדדין ולא כן כ' הטור בסי' רי"ח ובשו"ע שם מיסתם לה סתומי וגם האחרונים שתקו בזה. גם מש"כ בהגהת רמ"א והם גבוהים ג' ומשמע דקאי על שא"ר לזריעה תמוה דז"א כמבואר להדיא בטור:
+**ר"ש ד"ה טרשין שאמרו. וה"ה לנקעים מלאים מים דל"ח לזריעה כו'.** משמע דבראויין לזריעה אפילו ביותר מד' קבין נמדדין ולא כן כ' הטור בסי' רי"ח ובשו"ע שם מיסתם לה סתומי וגם האחרונים שתקו בזה. גם מש"כ בהגהת רמ"א והם גבוהים ג' ומשמע דקאי על שא"ר לזריעה תמוה דז"א כמבואר להדיא בטור:
 
 
 ###### Rashash on Bava Batra 103a:5
@@ -6841,7 +6841,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:5)
 
 
-**ר"ש ד"ה בעי רחב"א. אם רובן של ד' קבין דהיינו ט' כו'.**כאן שייכא ההגה' שבגליון בשם רש"ל:
+**ר"ש ד"ה בעי רחב"א. אם רובן של ד' קבין דהיינו ט' כו'.** כאן שייכא ההגה' שבגליון בשם רש"ל:
 
 
 ###### Rashash on Bava Batra 103a:6
@@ -6849,7 +6849,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:6)
 
 
-**בא"ד ולפ"ח של ריו"ח רובע לכ"ס בעינן כמו שכל כו'.**כצ"ל:
+**בא"ד ולפ"ח של ריו"ח רובע לכ"ס בעינן כמו שכל כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 103a:7
@@ -6857,7 +6857,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103a:7)
 
 
-**תד"ה ואמאי. דלכ"ע לווה ופודה וגואל לחצאין.**כצ"ל:
+**תד"ה ואמאי. דלכ"ע לווה ופודה וגואל לחצאין.** כצ"ל:
 
 
 
@@ -6868,7 +6868,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103b:1)
 
 
-**ר"ש ד"ה כשיר. ולא ברבוע או כעין חצובה.**כ"נ דצ"ל. דחצובה היא כמו (דרייא פוס בל"א) עפירש"י בב"מ (כ"ה). ומש"כ וכשיגיע אצל הסלע יגביה מחרישתו מעט כו'. אינו מובן דבפחות קצת מי"ט אינו מעט. ואולי ר"ל מעט במשך ודוחק. גם איך יתכן שהשורים ידלגוהו. ואפשר דכוונתו דיגביה מחרישתו ויטנה מכנגד הסלע לצדו מימין או משמאל. אבל קשה דסמוך לסלע בכדי אורך השורים איך יחרוש:
+**ר"ש ד"ה כשיר. ולא ברבוע או כעין חצובה.** כ"נ דצ"ל. דחצובה היא כמו (דרייא פוס בל"א) עפירש"י בב"מ (כ"ה). ומש"כ וכשיגיע אצל הסלע יגביה מחרישתו מעט כו'. אינו מובן דבפחות קצת מי"ט אינו מעט. ואולי ר"ל מעט במשך ודוחק. גם איך יתכן שהשורים ידלגוהו. ואפשר דכוונתו דיגביה מחרישתו ויטנה מכנגד הסלע לצדו מימין או משמאל. אבל קשה דסמוך לסלע בכדי אורך השורים איך יחרוש:
 
 
 ###### Rashash on Bava Batra 103b:2
@@ -6876,7 +6876,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103b:2)
 
 
-**ר"ש ד"ה תנא. ורבותינו מפרשים כו' וקס"ד ה"מ כו' וגבוהין יותר מג' כו'.**לכאורה ממש"כ לקמן בסמוך ול"נ לי כו' דמ"ש סלע יחידי כו' משמע דכ"ה האמת לפירושם דבסמוכים דוקא גבוהין ג'. ואולי לישנא דוקס"ד קאי על רבותינו שאינו לפי האמת לדעתו ז"ל:
+**ר"ש ד"ה תנא. ורבותינו מפרשים כו' וקס"ד ה"מ כו' וגבוהין יותר מג' כו'.** לכאורה ממש"כ לקמן בסמוך ול"נ לי כו' דמ"ש סלע יחידי כו' משמע דכ"ה האמת לפירושם דבסמוכים דוקא גבוהין ג'. ואולי לישנא דוקס"ד קאי על רבותינו שאינו לפי האמת לדעתו ז"ל:
 
 
 ###### Rashash on Bava Batra 103b:3
@@ -6884,7 +6884,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/103b:3)
 
 
-**ר"ש ד"ה יעשה חשבון**(בסופו). אהותיר יתר מיכן קאי אבל פיחת כו' לא שייך כו'. ל"י מדוע לא יפול לשון עשיית חשבון על פיחת כמו אהותיר דמובנו לחשוב לפי ערך מחיר הב"כ הנקצב ביניהם שיווי יתרון על הב"כ או פחיתותו. ואדרבה דנראה דלהכי נקיט התנא לשון זה שיכלול ב' הצדדים ועי' בנ"י. ומה הוא מחזיר כו' דלקמיה שב על הרישא דתני הותיר כ"ש יחזיר:
+**ר"ש ד"ה יעשה חשבון** (בסופו). אהותיר יתר מיכן קאי אבל פיחת כו' לא שייך כו'. ל"י מדוע לא יפול לשון עשיית חשבון על פיחת כמו אהותיר דמובנו לחשוב לפי ערך מחיר הב"כ הנקצב ביניהם שיווי יתרון על הב"כ או פחיתותו. ואדרבה דנראה דלהכי נקיט התנא לשון זה שיכלול ב' הצדדים ועי' בנ"י. ומה הוא מחזיר כו' דלקמיה שב על הרישא דתני הותיר כ"ש יחזיר:
 
 
 
@@ -6895,7 +6895,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104a:1)
 
 
-**גמרא דא"ל אי ארעא יהבת ליה הב ליה כו'.**כצ"ל:
+**גמרא דא"ל אי ארעא יהבת ליה הב ליה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 104a:2
@@ -6903,7 +6903,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104a:2)
 
 
-**תד"ה פיחת. אגב חורפי' לא עיין כו'.**עמש"כ בישוב דבריו בב"מ (נ"ו ב'):
+**תד"ה פיחת. אגב חורפי' לא עיין כו'.** עמש"כ בישוב דבריו בב"מ (נ"ו ב'):
 
 
 ###### Rashash on Bava Batra 104a:3
@@ -6919,7 +6919,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104a:4)
 
 
-**תד"ה אלא לאו. ולרשב"א נראה כו' דאם התנה ב"כ עפר למכור כו' אפי' ע"י ניכוי לא היה מקבל כו'.**לכאורה ראיה לזה מהא דרב ושמואל לקמן (ק"ה) כור בשלשים כו' יכול לחזור כו'. אבל התם בדאית ליה. או דיש לחלק בין קרקעי למטלטלי כמש"כ הרשב"ם:
+**תד"ה אלא לאו. ולרשב"א נראה כו' דאם התנה ב"כ עפר למכור כו' אפי' ע"י ניכוי לא היה מקבל כו'.** לכאורה ראיה לזה מהא דרב ושמואל לקמן (ק"ה) כור בשלשים כו' יכול לחזור כו'. אבל התם בדאית ליה. או דיש לחלק בין קרקעי למטלטלי כמש"כ הרשב"ם:
 
 
 
@@ -6930,7 +6930,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:1)
 
 
-**ר"ש בד"ה ואי איכא מילתא יתירה. וק"ל מאי חזית כו' אדרבה שדיי' אכולהו כו' דלא מטי לכל ב"ס אלא טפי מרובע פורתא.**הלשון אינו מדויק דהכי הל"ל דלא מטי לכל ב"כ אלא טפי מז' קבין ומחצה פורתא. ונ"ל דנסתרסו השורות ומן דלא מטי עד פורתא שייך לקמי' אחר א"נ מנלן כו' על רבעי כור "דלא מטי כו' פורתא" שדיי' להאי תוספת כו':
+**ר"ש בד"ה ואי איכא מילתא יתירה. וק"ל מאי חזית כו' אדרבה שדיי' אכולהו כו' דלא מטי לכל ב"ס אלא טפי מרובע פורתא.** הלשון אינו מדויק דהכי הל"ל דלא מטי לכל ב"כ אלא טפי מז' קבין ומחצה פורתא. ונ"ל דנסתרסו השורות ומן דלא מטי עד פורתא שייך לקמי' אחר א"נ מנלן כו' על רבעי כור "דלא מטי כו' פורתא" שדיי' להאי תוספת כו':
 
 
 ###### Rashash on Bava Batra 104b:2
@@ -6938,7 +6938,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:2)
 
 
-**שם ועד שיהיה ט' קבין לכל כור וכור לא ה"ל כו'.**כצ"ל בלא ו':
+**שם ועד שיהיה ט' קבין לכל כור וכור לא ה"ל כו'.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 104b:3
@@ -6946,7 +6946,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:3)
 
 
-**ר"ש ד"ה ונעשית גנה. או נבע מעיין כו'.**כצ"ל:
+**ר"ש ד"ה ונעשית גנה. או נבע מעיין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 104b:4
@@ -6954,7 +6954,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/104b:4)
 
 
-ר"ש ד"ה אמת המים.**. אבל ר"ה ממש ליכא למימר כו'.**כ"נ דצ"ל:
+ר"ש ד"ה אמת המים.**. אבל ר"ה ממש ליכא למימר כו'.** כ"נ דצ"ל:
 
 
 
@@ -6965,7 +6965,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105a:1)
 
 
-**תד"ה אבל. ומאי פריך בח"ה מהמחליף כו' על ז"א של אבותי כו'.**כצ"ל:
+**תד"ה אבל. ומאי פריך בח"ה מהמחליף כו' על ז"א של אבותי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 105a:2
@@ -6973,7 +6973,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105a:2)
 
 
-**בא"ד וי"ל דמסתברא ליה כו' דאיכא חזקת מרא קמא לא אמרי כו'.**כצ"ל בלא ו':
+**בא"ד וי"ל דמסתברא ליה כו' דאיכא חזקת מרא קמא לא אמרי כו'.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 105a:3
@@ -6981,7 +6981,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105a:3)
 
 
-**בא"ד וי"ל דבשמעתין ה"ט דכי כו' אמרינן דאודויי כו'.**כצ"ל:
+**בא"ד וי"ל דבשמעתין ה"ט דכי כו' אמרינן דאודויי כו'.** כצ"ל:
 
 
 
@@ -7000,7 +7000,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:2)
 
 
-**ר"ש ד"ה דהתם. דאמרי' בפ' המקבל והא קיי"ל כר"נ כו'.**הוא בדף ק"י:
+**ר"ש ד"ה דהתם. דאמרי' בפ' המקבל והא קיי"ל כר"נ כו'.** הוא בדף ק"י:
 
 
 ###### Rashash on Bava Batra 105b:3
@@ -7008,7 +7008,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:3)
 
 
-**בא"ד אלא ספיקא היא כשמואל וכר"נ כו'.**כצ"ל:
+**בא"ד אלא ספיקא היא כשמואל וכר"נ כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 105b:4
@@ -7016,7 +7016,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:4)
 
 
-**תד"ה פירושי. ובשם רש"י פי' כו' אההיא דאיסתרא כו'.**כצ"ל:
+**תד"ה פירושי. ובשם רש"י פי' כו' אההיא דאיסתרא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 105b:5
@@ -7024,7 +7024,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/105b:5)
 
 
-**בא"ד כתב זוזי מאה דאינון סלעין עשרין.**כצ"ל וכן באידך:
+**בא"ד כתב זוזי מאה דאינון סלעין עשרין.** כצ"ל וכן באידך:
 
 
 
@@ -7043,7 +7043,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:2)
 
 
-**ר"ש במשנה ד"ה פחות משתות. וה"נ טעמא כו' דהא כו' ב"כ עפר כו' כהן חסר כו' דמי כו'.**אבל מדלא פשיט לעיל מהכא ע"כ גם טעם אחר יש כאן:
+**ר"ש במשנה ד"ה פחות משתות. וה"נ טעמא כו' דהא כו' ב"כ עפר כו' כהן חסר כו' דמי כו'.** אבל מדלא פשיט לעיל מהכא ע"כ גם טעם אחר יש כאן:
 
 
 ###### Rashash on Bava Batra 106a:3
@@ -7051,7 +7051,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:3)
 
 
-**ר"ש ד"ה אמר לך ר"ה. ואדמקשית לי כו' אלא ודאי ה"ק פיחת שתות או הותיר כו'.**כצ"ל:
+**ר"ש ד"ה אמר לך ר"ה. ואדמקשית לי כו' אלא ודאי ה"ק פיחת שתות או הותיר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 106a:4
@@ -7059,7 +7059,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:4)
 
 
-**בא"ד ואמר לך ר"י כו' ולעולם שתות כיתר משתות ויחזיר והיינו דקא מדמי ליה לשום הדיינין בשתות כו'.**כ"נ דצ"ל:
+**בא"ד ואמר לך ר"י כו' ולעולם שתות כיתר משתות ויחזיר והיינו דקא מדמי ליה לשום הדיינין בשתות כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 106a:5
@@ -7075,7 +7075,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106a:6)
 
 
-**בא"ד ולא לגמרי כשום הדיינין דאילו בשום כו'.**כצ"ל:
+**בא"ד ולא לגמרי כשום הדיינין דאילו בשום כו'.** כצ"ל:
 
 
 
@@ -7086,7 +7086,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106b:1)
 
 
-**ר"ש ד"ה קנו כולן. ומיהו היכא דנפל הגורל לכולן כו' דכיון דמוחזקין כו'.**עי' בריש מכילתין ברא"ש סי' ג' כה"ג:
+**ר"ש ד"ה קנו כולן. ומיהו היכא דנפל הגורל לכולן כו' דכיון דמוחזקין כו'.** עי' בריש מכילתין ברא"ש סי' ג' כה"ג:
 
 
 ###### Rashash on Bava Batra 106b:2
@@ -7094,7 +7094,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/106b:2)
 
 
-**תד"ה ושמואל. פ"ה שיתן לו כ"א שליש מחלקו.**כצ"ל:
+**תד"ה ושמואל. פ"ה שיתן לו כ"א שליש מחלקו.** כצ"ל:
 
 
 
@@ -7105,7 +7105,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107a:1)
 
 
-**תד"ה רב. משום דא"ל אנא לבע"ח נמי מסליקנא בזוזי ורב א"ח לאותה סברא.**לע"ד י"ל דרב ל"ל לגמרי דמצי הלוקח או היורש לסלוקי לבע"ח בזוזי ועליו יכוון הש"ס (בב"מ ט"ו ב' ושם) באמרו הניחא למ"ד אי אית ליה זוזי ללוקח ל"מ מסלק ליה לבע"ח ועמש"כ שם:
+**תד"ה רב. משום דא"ל אנא לבע"ח נמי מסליקנא בזוזי ורב א"ח לאותה סברא.** לע"ד י"ל דרב ל"ל לגמרי דמצי הלוקח או היורש לסלוקי לבע"ח בזוזי ועליו יכוון הש"ס (בב"מ ט"ו ב' ושם) באמרו הניחא למ"ד אי אית ליה זוזי ללוקח ל"מ מסלק ליה לבע"ח ועמש"כ שם:
 
 
 
@@ -7124,7 +7124,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107b:2)
 
 
-**במשנה חציה בדרום כו'.**כצ"ל ועמש"כ בב"ק (נ"ח ב'):
+**במשנה חציה בדרום כו'.** כצ"ל ועמש"כ בב"ק (נ"ח ב'):
 
 
 ###### Rashash on Bava Batra 107b:3
@@ -7140,7 +7140,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107b:4)
 
 
-**גמרא דקתני סיפא כו' ונוטל חציה בדרום.**כצ"ל:
+**גמרא דקתני סיפא כו' ונוטל חציה בדרום.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 107b:5
@@ -7156,7 +7156,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/107b:6)
 
 
-**ר"ש ד"ה והאנן משמנין. דמשמע כו' ליטול זה כשומא כו'.**נראה דצ"ל כשומן:
+**ר"ש ד"ה והאנן משמנין. דמשמע כו' ליטול זה כשומא כו'.** נראה דצ"ל כשומן:
 
 
 
@@ -7167,7 +7167,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:1)
 
 
-**ר"ש ד"ה והאחין**(בסופו) כדילפינן בגמרא. כצ"ל:
+**ר"ש ד"ה והאחין** (בסופו) כדילפינן בגמרא. כצ"ל:
 
 
 ###### Rashash on Bava Batra 108a:2
@@ -7175,7 +7175,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:2)
 
 
-**ר"ש ד"ה ולא מנחילין. אין נכדה בן אחותה.**וכן לקמן בפי' הגמ' קורא לבן אחיו נכדו. ול"י אנה מצא שם זה עליהם כי לא מצאתיו רק על בן הבן או הבת:
+**ר"ש ד"ה ולא מנחילין. אין נכדה בן אחותה.** וכן לקמן בפי' הגמ' קורא לבן אחיו נכדו. ול"י אנה מצא שם זה עליהם כי לא מצאתיו רק על בן הבן או הבת:
 
 
 ###### Rashash on Bava Batra 108a:3
@@ -7191,7 +7191,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:4)
 
 
-**בסה"ד כלומר בני אחיות כו'.**כצ"ל:
+**בסה"ד כלומר בני אחיות כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 108a:5
@@ -7199,7 +7199,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:5)
 
 
-**ר"ש ד"ה לא נוחלין. גם הנהו קרובין דקתני בהן**(כצ"ל) כו' ה"מ שיש כו' אבל אם אמו קרובה לו מצד משפחת אביו כו'. לכאורה פשוט הוא אף לדרדקי דכי בשביל שהיא אמו תגרע. ואולי דהוה ס"ד לדמויי להא דאיתא ביבמות (צ"ז ב') מן האם ולא מן האב כ"ע ל"פ דאסור כי פליגי מן האב ומן האם מאן דשרי כו' ע"ש והכא נימא איפכא ומדרבנן לא תירות דהפקר ב"ד כו':
+**ר"ש ד"ה לא נוחלין. גם הנהו קרובין דקתני בהן** (כצ"ל) כו' ה"מ שיש כו' אבל אם אמו קרובה לו מצד משפחת אביו כו'. לכאורה פשוט הוא אף לדרדקי דכי בשביל שהיא אמו תגרע. ואולי דהוה ס"ד לדמויי להא דאיתא ביבמות (צ"ז ב') מן האם ולא מן האב כ"ע ל"פ דאסור כי פליגי מן האב ומן האם מאן דשרי כו' ע"ש והכא נימא איפכא ומדרבנן לא תירות דהפקר ב"ד כו':
 
 
 ###### Rashash on Bava Batra 108a:6
@@ -7207,7 +7207,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108a:6)
 
 
-**תד"ה האב. תימה האב את הבנים כו'.**כצ"ל:
+**תד"ה האב. תימה האב את הבנים כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 108a:7
@@ -7226,7 +7226,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:1)
 
 
-**ר"ש ד"ה דתניא. וכתיב נמי כי אם לשארו כו' ולאביו.**משמע דמפרשו בכלל ופרט כפשטי' ועמש"כ בנת"ע (דף ק"ב ב') בס"ד:
+**ר"ש ד"ה דתניא. וכתיב נמי כי אם לשארו כו' ולאביו.** משמע דמפרשו בכלל ופרט כפשטי' ועמש"כ בנת"ע (דף ק"ב ב') בס"ד:
 
 
 ###### Rashash on Bava Batra 108b:2
@@ -7234,7 +7234,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:2)
 
 
-**ר"ש ד"ה מלמד. אתא לגלויי על סדר כו'.**כצ"ל ומלת פי מיותרת:
+**ר"ש ד"ה מלמד. אתא לגלויי על סדר כו'.** כצ"ל ומלת פי מיותרת:
 
 
 ###### Rashash on Bava Batra 108b:3
@@ -7250,7 +7250,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:4)
 
 
-**ר"ש ד"ה אדרבה ומהפכינן כו'. ונתתם א"נ לאחיו.**כצ"ל:
+**ר"ש ד"ה אדרבה ומהפכינן כו'. ונתתם א"נ לאחיו.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 108b:5
@@ -7258,7 +7258,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:5)
 
 
-**תד"ה יכול**(הא'). ולא פריך השתא שיקדום אף לבן כו'. כצ"ל:
+**תד"ה יכול** (הא'). ולא פריך השתא שיקדום אף לבן כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 108b:6
@@ -7266,7 +7266,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/108b:6)
 
 
-**תד"ה יכול**(הב'). וי"ל כו' בבן דגר כו'. ע"כ ר"ל דמת בן הגר דא"ת דהגר מת א"א לקיים שירשנו אחיו. וכן מש"כ וב"ב של גר ג"כ כוונתם דמת בן הבן דאל"כ אכתי ל"מ לה שירשנו אחי אביו. וק"ל דבמת בן הגר אביו הגר ירשנו בקבר והוא יוריש לבניו אחי המת בשוה לבן המת ואיך אתה קורא ואם אין לו בת ונתתם א"נ לאחיו וכן יקשה במת בן בן הגר ירשו אחי אביו מאביהם הגר בשוה עם אבי המת וחלקו ירשו אחי המת עם בנו בשוה. וי"ל דיתפרש הקרא ע"ד שהקשה ר"פ לאביי לקמן (ק"י) ע"ש ודו"ק:
+**תד"ה יכול** (הב'). וי"ל כו' בבן דגר כו'. ע"כ ר"ל דמת בן הגר דא"ת דהגר מת א"א לקיים שירשנו אחיו. וכן מש"כ וב"ב של גר ג"כ כוונתם דמת בן הבן דאל"כ אכתי ל"מ לה שירשנו אחי אביו. וק"ל דבמת בן הגר אביו הגר ירשנו בקבר והוא יוריש לבניו אחי המת בשוה לבן המת ואיך אתה קורא ואם אין לו בת ונתתם א"נ לאחיו וכן יקשה במת בן בן הגר ירשו אחי אביו מאביהם הגר בשוה עם אבי המת וחלקו ירשו אחי המת עם בנו בשוה. וי"ל דיתפרש הקרא ע"ד שהקשה ר"פ לאביי לקמן (ק"י) ע"ש ודו"ק:
 
 
 
@@ -7277,7 +7277,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109a:1)
 
 
-**ר"ש ד"ה קראי שלא כסדרן. וא"ת כו' לשתוק כו' ולכתוב ונתתם א"נ לקרוב כו'.**תימה דא"כ לא הוה ידעינן דאב קודם לאחים דהרי הם קרובים יותר מן האב כדלעיל. ונ"ל דכצ"ל ולכתוב ונתתם א"נ לשארו הקרוב ומלשארו דהוא האב דמיותר הוה דרשינן להקדימו לאחין כדלעיל:
+**ר"ש ד"ה קראי שלא כסדרן. וא"ת כו' לשתוק כו' ולכתוב ונתתם א"נ לקרוב כו'.** תימה דא"כ לא הוה ידעינן דאב קודם לאחים דהרי הם קרובים יותר מן האב כדלעיל. ונ"ל דכצ"ל ולכתוב ונתתם א"נ לשארו הקרוב ומלשארו דהוא האב דמיותר הוה דרשינן להקדימו לאחין כדלעיל:
 
 
 ###### Rashash on Bava Batra 109a:2
@@ -7285,7 +7285,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109a:2)
 
 
-**תד"ה במקום. לפי שהמת יוצא יריכו.**כצ"ל:
+**תד"ה במקום. לפי שהמת יוצא יריכו.** כצ"ל:
 
 
 
@@ -7304,7 +7304,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:2)
 
 
-**ר"ש ד"ה שארו זו אשתו. וכתיב נמי שארה כו'.**עתוי"ט שם. או י"ל דמפרש שארה ר"ל בעלה. כסותה ועונתה ל"י:
+**ר"ש ד"ה שארו זו אשתו. וכתיב נמי שארה כו'.** עתוי"ט שם. או י"ל דמפרש שארה ר"ל בעלה. כסותה ועונתה ל"י:
 
 
 ###### Rashash on Bava Batra 109b:3
@@ -7312,7 +7312,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:3)
 
 
-**ר"ש ד"ה הואיל ובנה**(בסופו). ורבי דריש לה מהכא. לכאורה קשה היאך מוכח דילמא משום ירושת הבעל לחודא כתיב והעברתם. ונראה דרבי ס"ל ירושת הבעל דרבנן (ומאי דקאמר ובעלה אשיגרת לישן הוא הואיל דיורש מתקנתא דרבנן) ומסתבר ליה יותר לאוקמי אבן עי' לקמן (קי"א ב') בסוגיא דריש"א א"צ כו' עד סופה. והתוס' לקמן (ק"י) בד"ה טעמא כתבו דוהעברתם לרבי אין בו שום חידוש דין:
+**ר"ש ד"ה הואיל ובנה** (בסופו). ורבי דריש לה מהכא. לכאורה קשה היאך מוכח דילמא משום ירושת הבעל לחודא כתיב והעברתם. ונראה דרבי ס"ל ירושת הבעל דרבנן (ומאי דקאמר ובעלה אשיגרת לישן הוא הואיל דיורש מתקנתא דרבנן) ומסתבר ליה יותר לאוקמי אבן עי' לקמן (קי"א ב') בסוגיא דריש"א א"צ כו' עד סופה. והתוס' לקמן (ק"י) בד"ה טעמא כתבו דוהעברתם לרבי אין בו שום חידוש דין:
 
 
 ###### Rashash on Bava Batra 109b:4
@@ -7320,7 +7320,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:4)
 
 
-**תד"ה א"כ. שהבת קרובה למת יותר כו' ולענין יבום ולא ה"ל כו'.**כצ"ל:
+**תד"ה א"כ. שהבת קרובה למת יותר כו' ולענין יבום ולא ה"ל כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 109b:5
@@ -7328,7 +7328,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/109b:5)
 
 
-**בא"ד אבל מן האב לבת ניחא כו'.**כצ"ל:
+**בא"ד אבל מן האב לבת ניחא כו'.** כצ"ל:
 
 
 
@@ -7339,7 +7339,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:1)
 
 
-**ר"ש ד"ה אלא אי אבוה. דמה ענין בת יתרו אצל שבט יוסף.**אלמה לא כגון שנשא יתרו בת יוסף:
+**ר"ש ד"ה אלא אי אבוה. דמה ענין בת יתרו אצל שבט יוסף.** אלמה לא כגון שנשא יתרו בת יוסף:
 
 
 ###### Rashash on Bava Batra 110a:2
@@ -7355,7 +7355,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:3)
 
 
-**ר"ש ד"ה פוטיאל תרתי. א"נ מדכתיב מבנות כו'.**כפי' זה מבואר להדיא בש"ר ספ"ז:
+**ר"ש ד"ה פוטיאל תרתי. א"נ מדכתיב מבנות כו'.** כפי' זה מבואר להדיא בש"ר ספ"ז:
 
 
 ###### Rashash on Bava Batra 110a:4
@@ -7363,7 +7363,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:4)
 
 
-**תד"ה אלא. וי"ל משום שיהונתן מצד האב כו'.**ק"ל דמ"מ אביו לא היה מיתרו אלא מצד אמו וללישנא דאבוה דאימיה מיתרו מא"ל דהרי לענין ירושה בת הבן קודמת לבן הבת וי"ל:
+**תד"ה אלא. וי"ל משום שיהונתן מצד האב כו'.** ק"ל דמ"מ אביו לא היה מיתרו אלא מצד אמו וללישנא דאבוה דאימיה מיתרו מא"ל דהרי לענין ירושה בת הבן קודמת לבן הבת וי"ל:
 
 
 ###### Rashash on Bava Batra 110a:5
@@ -7371,7 +7371,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110a:5)
 
 
-**ר"ש ד"ה והבנים את האב מנלן. מדלא קתני כו'.**התוי"ט תמה דא"כ רישא נמי כו'. ור"ל דה"ל להש"ס לשאול ארישא. וי"ל דאנוחלין דתני ברישא פריך ודו"ק. ועי' לקמן (ר"ד קט"ו) ובפי' הרשב"ם:
+**ר"ש ד"ה והבנים את האב מנלן. מדלא קתני כו'.** התוי"ט תמה דא"כ רישא נמי כו'. ור"ל דה"ל להש"ס לשאול ארישא. וי"ל דאנוחלין דתני ברישא פריך ודו"ק. ועי' לקמן (ר"ד קט"ו) ובפי' הרשב"ם:
 
 
 
@@ -7382,7 +7382,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:1)
 
 
-**ר"ש ד"ה וא"ל אביי. אלא ודאי לאשמועינן כו' ואיצטריך לאשמועינן כו'.**אינו מדויק והכי הל"ל ואיצטריך ג"כ לאשמועינן כו' ועי' מהרש"א. ומש"כ דלר"פ אי הוה כתיב וזרע אין לו לא הוה מוקמינן ליה אלא בבן. אע"ג דבכ"מ בזרע נכלל גם בת כמו בבת כהן וזרע אין לה. הכא שאני משום דמשפחת נשים אינה קרויה משפחה כדכ' לעיל או משום דכתיב לאחי אביו כמש"כ לקמן:
+**ר"ש ד"ה וא"ל אביי. אלא ודאי לאשמועינן כו' ואיצטריך לאשמועינן כו'.** אינו מדויק והכי הל"ל ואיצטריך ג"כ לאשמועינן כו' ועי' מהרש"א. ומש"כ דלר"פ אי הוה כתיב וזרע אין לו לא הוה מוקמינן ליה אלא בבן. אע"ג דבכ"מ בזרע נכלל גם בת כמו בבת כהן וזרע אין לה. הכא שאני משום דמשפחת נשים אינה קרויה משפחה כדכ' לעיל או משום דכתיב לאחי אביו כמש"כ לקמן:
 
 
 ###### Rashash on Bava Batra 110b:2
@@ -7390,7 +7390,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:2)
 
 
-**ר"ש ד"ה א"ל ר"פ. כדכתיב ונתתם א"נ לאחי אביו.**ל"י מדוע לא הביא מאחיו המוקדם:
+**ר"ש ד"ה א"ל ר"פ. כדכתיב ונתתם א"נ לאחי אביו.** ל"י מדוע לא הביא מאחיו המוקדם:
 
 
 ###### Rashash on Bava Batra 110b:3
@@ -7398,7 +7398,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:3)
 
 
-**ר"ש ד"ה אחוה אחוה. בני איש מיותר כו'.**ע"ש בסוגיא דיבמות דל"מ הכי וצ"ע:
+**ר"ש ד"ה אחוה אחוה. בני איש מיותר כו'.** ע"ש בסוגיא דיבמות דל"מ הכי וצ"ע:
 
 
 ###### Rashash on Bava Batra 110b:4
@@ -7406,7 +7406,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/110b:4)
 
 
-**ר"ש ד"ה לענין יבום. ולא אחיו מאמו.**שם משמע דלא איצטריך אלא דל"ת עד דמייחדי באבא ובאימא ע"ש:
+**ר"ש ד"ה לענין יבום. ולא אחיו מאמו.** שם משמע דלא איצטריך אלא דל"ת עד דמייחדי באבא ובאימא ע"ש:
 
 
 
@@ -7433,7 +7433,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/111a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/111a:3)
 
 
-**ר"ש ד"ה מקיש מטה האם. והוקשו המטות**(כצ"ל) בתיבה אחת דלא כתיב שני מטות. בר"פ שני שעירי אמרינן איפכא מדכתיב שני השעירים דשני מיותר למידרש שיהיו שניהם שוין:
+**ר"ש ד"ה מקיש מטה האם. והוקשו המטות** (כצ"ל) בתיבה אחת דלא כתיב שני מטות. בר"פ שני שעירי אמרינן איפכא מדכתיב שני השעירים דשני מיותר למידרש שיהיו שניהם שוין:
 
 
 ###### Rashash on Bava Batra 111a:4
@@ -7484,7 +7484,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/111b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/111b:1)
 
 
-**גמרא תריץ הכי ונתתם א"נ להקרוב אליו.**כצ"ל:
+**גמרא תריץ הכי ונתתם א"נ להקרוב אליו.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 111b:2
@@ -7519,7 +7519,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112a:1)
 
 
-**גמרא אבל בעל לא ירית ת"ש ולא תסוב נחלה לבנ"י ממטה אל מטה כו' ת"ש ולא תסוב כו'.**כצ"ל:
+**גמרא אבל בעל לא ירית ת"ש ולא תסוב נחלה לבנ"י ממטה אל מטה כו' ת"ש ולא תסוב כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 112a:2
@@ -7527,7 +7527,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112a:2)
 
 
-**ר"ש ד"ה וכ"ת אלעזר. מק"ו פריכא דאיכא למיפרך דיו.**קשה דעל ירושת בן כמו בת הק"ו טוב ואין בו פרכת דיו. ועוד קשה מ"ק א"כ תרי קראי ל"ל נימא דאידך אתא להקדים בן לבת:
+**ר"ש ד"ה וכ"ת אלעזר. מק"ו פריכא דאיכא למיפרך דיו.** קשה דעל ירושת בן כמו בת הק"ו טוב ואין בו פרכת דיו. ועוד קשה מ"ק א"כ תרי קראי ל"ל נימא דאידך אתא להקדים בן לבת:
 
 
 ###### Rashash on Bava Batra 112a:3
@@ -7535,7 +7535,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112a:3)
 
 
-**ר"ש ד"ה יש שגורסין. מקראי טובא דלקמן בשמעתין ובפרקין לעיל.**כצ"ל:
+**ר"ש ד"ה יש שגורסין. מקראי טובא דלקמן בשמעתין ובפרקין לעיל.** כצ"ל:
 
 
 
@@ -7546,7 +7546,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:1)
 
 
-**ר"ש ד"ה דמנסבין**(בסופו). דאי ירית לה בעל שהוא משמעון כו'. כצ"ל:
+**ר"ש ד"ה דמנסבין** (בסופו). דאי ירית לה בעל שהוא משמעון כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 112b:2
@@ -7554,7 +7554,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:2)
 
 
-**ר"ש ד"ה ומשני. אם לא תרצה כו' גברא דאימיה משבטא דאמה.**כצ"ל:
+**ר"ש ד"ה ומשני. אם לא תרצה כו' גברא דאימיה משבטא דאמה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 112b:3
@@ -7562,7 +7562,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:3)
 
 
-**בסה"ד ולעולם מנסבינן כו' משבטא דאמה.**כצ"ל:
+**בסה"ד ולעולם מנסבינן כו' משבטא דאמה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 112b:4
@@ -7570,7 +7570,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/112b:4)
 
 
-**תד"ה ה"ג. לא תסוב נחלה לבנ"י ממטה אל מטה הרי בסבת הבעל כו'.**כצ"ל:
+**תד"ה ה"ג. לא תסוב נחלה לבנ"י ממטה אל מטה הרי בסבת הבעל כו'.** כצ"ל:
 
 
 
@@ -7589,7 +7589,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/113a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/113a:2)
 
 
-**תד"ה ומטו. כדתניא מ' שנה עסק בפרקמטיא.**ק"ק דהא קודם שלמד היה רעיא דכלבא שבוע. ובמ"ר ס"פ ויחי איתא דעשה בור מ' שנה. גם בספרי שלפנינו חסר לגמרי מ' שנה הראשונים וגי' הילקוט שהביא הז"א שם ג"כ אינה מחוורת. ומש"כ ומ' שנה לימד. קשה ג"כ דהלא כבר אחר י"ב שנים הראשונים ממ' האמצעים בא עם תרי סרי אלפי תלמידי ובעוד י"ב שנה עם כ"ד אלף. ובספרי שם איתא דפרנס את ישראל במ' האחרונים. ובמ"ר שם שמש את ישראל:
+**תד"ה ומטו. כדתניא מ' שנה עסק בפרקמטיא.** ק"ק דהא קודם שלמד היה רעיא דכלבא שבוע. ובמ"ר ס"פ ויחי איתא דעשה בור מ' שנה. גם בספרי שלפנינו חסר לגמרי מ' שנה הראשונים וגי' הילקוט שהביא הז"א שם ג"כ אינה מחוורת. ומש"כ ומ' שנה לימד. קשה ג"כ דהלא כבר אחר י"ב שנים הראשונים ממ' האמצעים בא עם תרי סרי אלפי תלמידי ובעוד י"ב שנה עם כ"ד אלף. ובספרי שם איתא דפרנס את ישראל במ' האחרונים. ובמ"ר שם שמש את ישראל:
 
 
 
@@ -7600,7 +7600,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/113b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/113b:1)
 
 
-**ר"ש בד"ה ג' שנכנסו. דאמר רבא הכי אמרינן להו כו'.**כצ"ל:
+**ר"ש בד"ה ג' שנכנסו. דאמר רבא הכי אמרינן להו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 113b:2
@@ -7608,7 +7608,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/113b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/113b:2)
 
 
-**בא"ד מתשובת ר"ש זקני מ"כ.**כצ"ל והוא ר"ת מנוחתו כבוד:
+**בא"ד מתשובת ר"ש זקני מ"כ.** כצ"ל והוא ר"ת מנוחתו כבוד:
 
 
 
@@ -7619,7 +7619,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114a:1)
 
 
-**תד"ה אבל**(בסופו). הורג ורובע יציל. כצ"ל:
+**תד"ה אבל** (בסופו). הורג ורובע יציל. כצ"ל:
 
 
 ###### Rashash on Bava Batra 114a:2
@@ -7627,7 +7627,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114a:2)
 
 
-**שם דבעינן למימר כדמסיק רבא כו'.**כצ"ל:
+**שם דבעינן למימר כדמסיק רבא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 114a:3
@@ -7635,7 +7635,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114a:3)
 
 
-**תד"ה ניחוש. ואי ליכא בתרא קני קמא.**כצ"ל:
+**תד"ה ניחוש. ואי ליכא בתרא קני קמא.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 114a:4
@@ -7662,7 +7662,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:2)
 
 
-**ר"ש ד"ה האשה את בנה ל"ל**(בסופו). דכי היכי דהאיש נוחל את דודתו וא"מ ה"נ נוחל את דודו וא"מ. כ"נ דצ"ל:
+**ר"ש ד"ה האשה את בנה ל"ל** (בסופו). דכי היכי דהאיש נוחל את דודתו וא"מ ה"נ נוחל את דודו וא"מ. כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 114b:3
@@ -7670,7 +7670,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:3)
 
 
-**ר"ש ד"ה אף האשה. חד להיכא דמתה אמו מקמיה דירית לה.**כצ"ל:
+**ר"ש ד"ה אף האשה. חד להיכא דמתה אמו מקמיה דירית לה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 114b:4
@@ -7678,7 +7678,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:4)
 
 
-**ר"ש ד"ה יורשת את בנה.**כצ"ל:
+**ר"ש ד"ה יורשת את בנה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 114b:5
@@ -7686,7 +7686,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:5)
 
 
-**תד"ה מה. דמה שפי' ריב"ם כו' דשאירות פקע ליה ע"י מיתה כמו ע"י גירושין א"נ דאמר כו'.**לעד"נ דברי הריב"ם נכונים דכיון דילפינן בקדושין (י"ג ב') דמיתת הבעל מתירה לינשא מדאיתקש לגירושין וכן ביבמות (נ"ז ושם) איתא התם (ר"ל היכא דמית) פקע קנינו. א"כ תו לאו שארו היא. ועוד הרי איתקש לגירושין דנקרא כריתות שהוא כורת בינו לבינה. ועוד הגע עצמך היכא דנשאת לאחר מיתתו הכי בעלה הראשון שכבר מת יירשנה. וכל ה"ט לא שייכי במתה היא דמיירי ביבמות ועי' מהרש"א. (וק"ק הא דאמרי' בגיטין (פ"ג ב') כל ימי חייכי אין זה כריתות וכ"י חיי ה"ז כריתות ע"ש. ולפמש"כ היה ראוי להיות להיפך וי"ל). ועמש"כ ביבמות נ"ה בתד"ה דיש לה וד"ה לאחר:
+**תד"ה מה. דמה שפי' ריב"ם כו' דשאירות פקע ליה ע"י מיתה כמו ע"י גירושין א"נ דאמר כו'.** לעד"נ דברי הריב"ם נכונים דכיון דילפינן בקדושין (י"ג ב') דמיתת הבעל מתירה לינשא מדאיתקש לגירושין וכן ביבמות (נ"ז ושם) איתא התם (ר"ל היכא דמית) פקע קנינו. א"כ תו לאו שארו היא. ועוד הרי איתקש לגירושין דנקרא כריתות שהוא כורת בינו לבינה. ועוד הגע עצמך היכא דנשאת לאחר מיתתו הכי בעלה הראשון שכבר מת יירשנה. וכל ה"ט לא שייכי במתה היא דמיירי ביבמות ועי' מהרש"א. (וק"ק הא דאמרי' בגיטין (פ"ג ב') כל ימי חייכי אין זה כריתות וכ"י חיי ה"ז כריתות ע"ש. ולפמש"כ היה ראוי להיות להיפך וי"ל). ועמש"כ ביבמות נ"ה בתד"ה דיש לה וד"ה לאחר:
 
 
 ###### Rashash on Bava Batra 114b:6
@@ -7702,7 +7702,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/114b:7)
 
 
-**בא"ד ובס"פ מ"ש יליף לה מקראי נאמר כו'.**כצ"ל ומלת אחרינא למחוק:
+**בא"ד ובס"פ מ"ש יליף לה מקראי נאמר כו'.** כצ"ל ומלת אחרינא למחוק:
 
 
 ###### Rashash on Bava Batra 114b:8
@@ -7729,7 +7729,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115a:2)
 
 
-**שם בת אין לי אלא בת בן הבת ובת הבת ובת בן הבת מנין כו'.**כ"ה גי' הרי"ף והרא"ש וישר:
+**שם בת אין לי אלא בת בן הבת ובת הבת ובת בן הבת מנין כו'.** כ"ה גי' הרי"ף והרא"ש וישר:
 
 
 ###### Rashash on Bava Batra 115a:3
@@ -7737,7 +7737,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115a:3)
 
 
-**תד"ה בן. ולא מהנך טעמא דפרי' לעיל.**ר"ל בדבור זה והמציין טעה:
+**תד"ה בן. ולא מהנך טעמא דפרי' לעיל.** ר"ל בדבור זה והמציין טעה:
 
 
 
@@ -7780,7 +7780,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115b:5)
 
 
-**תד"ה אפי'. שלא תירש בת הבן כו'.**כצ"ל:
+**תד"ה אפי'. שלא תירש בת הבן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 115b:6
@@ -7788,7 +7788,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115b:6)
 
 
-**תד"ה מלמד. ול"ל דענה אחר היה דהא אמר הכא דצבעון הוליד ענה.**דבריהם סתומין. ואולי יכוונו דכמו שכתוב כאן בבני שעיר ואחות לוטן תמנע להיותה פילגש אליפז כן ה"ל להזכיר כאן אותה ענה שלקח עשו בתה אלא ע"כ שבאמת הוזכרה כאן בבני צבעון:
+**תד"ה מלמד. ול"ל דענה אחר היה דהא אמר הכא דצבעון הוליד ענה.** דבריהם סתומין. ואולי יכוונו דכמו שכתוב כאן בבני שעיר ואחות לוטן תמנע להיותה פילגש אליפז כן ה"ל להזכיר כאן אותה ענה שלקח עשו בתה אלא ע"כ שבאמת הוזכרה כאן בבני צבעון:
 
 
 ###### Rashash on Bava Batra 115b:7
@@ -7796,7 +7796,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/115b:7)
 
 
-**בא"ד שירשה עם אחי צבעון.**כצ"ל:
+**בא"ד שירשה עם אחי צבעון.** כצ"ל:
 
 
 
@@ -7807,7 +7807,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116a:1)
 
 
-**גמרא ויאמרו ירושת פליטה**(פי' ירושה שתפול מהפליטה) לבנימין (תשאר לבנימין) דהיינו שלא תירש כו'. ולפי' הרשב"ם קשה לשון הסמיכות. ומש"כ דאם לא הניח אלא בנות כו' דלא ניחא כו'. לע"ד ה"נ הטעם עפ"י דקיי"ל כריב"ב לקמן (ק"ל) דאם אמר על מי שראוי ליורשו דבריו קיימין וע"ש בפירושו ונכון בעז"ה:
+**גמרא ויאמרו ירושת פליטה** (פי' ירושה שתפול מהפליטה) לבנימין (תשאר לבנימין) דהיינו שלא תירש כו'. ולפי' הרשב"ם קשה לשון הסמיכות. ומש"כ דאם לא הניח אלא בנות כו' דלא ניחא כו'. לע"ד ה"נ הטעם עפ"י דקיי"ל כריב"ב לקמן (ק"ל) דאם אמר על מי שראוי ליורשו דבריו קיימין וע"ש בפירושו ונכון בעז"ה:
 
 
 ###### Rashash on Bava Batra 116a:2
@@ -7831,7 +7831,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116a:4)
 
 
-**ר"ש ד"ה תאמר בבתו. ולא לקחו בני חפר כל נכסי חפר ובנות חפר לא לקחו כלום נמצאת כו'.**כ"נ דצ"ל. אבל ק"ק מנ"ל דה"ל לחפר בנות:
+**ר"ש ד"ה תאמר בבתו. ולא לקחו בני חפר כל נכסי חפר ובנות חפר לא לקחו כלום נמצאת כו'.** כ"נ דצ"ל. אבל ק"ק מנ"ל דה"ל לחפר בנות:
 
 
 ###### Rashash on Bava Batra 116a:5
@@ -7855,7 +7855,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116a:7)
 
 
-**תד"ה אבי. א"ר ת"ש האב קודם לכל יוצאי יריכו כו'.**כצ"ל:
+**תד"ה אבי. א"ר ת"ש האב קודם לכל יוצאי יריכו כו'.** כצ"ל:
 
 
 
@@ -7874,7 +7874,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:2)
 
 
-**ר"ש ד"ה הכי נמי. לבני שמעון ולוי ואם אין כו' ולא בני בנים ולא בנות בנים תתנו לבנותיהן.**כצ"ל:
+**ר"ש ד"ה הכי נמי. לבני שמעון ולוי ואם אין כו' ולא בני בנים ולא בנות בנים תתנו לבנותיהן.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 116b:3
@@ -7882,7 +7882,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:3)
 
 
-**בסה"ד האב קודם לעולם לאחי ואחי קודמין לאחות ואחות קודמין לאבי האב ואבי האב קודם לאחי האב ולאחותו ואחי האב ואף אחותו כו'.**כ"נ להגיה ועי' רש"ל וב"ח. והגהה שבגליון משובשת:
+**בסה"ד האב קודם לעולם לאחי ואחי קודמין לאחות ואחות קודמין לאבי האב ואבי האב קודם לאחי האב ולאחותו ואחי האב ואף אחותו כו'.** כ"נ להגיה ועי' רש"ל וב"ח. והגהה שבגליון משובשת:
 
 
 ###### Rashash on Bava Batra 116b:4
@@ -7898,7 +7898,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:5)
 
 
-**ר"ש ד"ה ושהיה צלפחד בכור. ואם היה אביו בכור אף הוא נוטל פי שנים כו' שאם היה יעקב בכור כו' הרי בא ראובן כו'.**לשונו אינו מדוייק דמשמעו דיש עדיפותא לראובן הבכור מיתר אחיו בחלק בכורתו דיעקב בנכסי יצחק וז"א דכיון שמת יעקב בחיי יצחק הוי ירושתו בנכסי יצחק בין חלק פשיטותו ובין חלק בכורתו ראוי ואין לראובן בהם יתרון מאומה על שאר אחיו. אולם לשונו זה נמשך אחר ראשית דבריו אשר כבר תפשוהו התוספות:
+**ר"ש ד"ה ושהיה צלפחד בכור. ואם היה אביו בכור אף הוא נוטל פי שנים כו' שאם היה יעקב בכור כו' הרי בא ראובן כו'.** לשונו אינו מדוייק דמשמעו דיש עדיפותא לראובן הבכור מיתר אחיו בחלק בכורתו דיעקב בנכסי יצחק וז"א דכיון שמת יעקב בחיי יצחק הוי ירושתו בנכסי יצחק בין חלק פשיטותו ובין חלק בכורתו ראוי ואין לראובן בהם יתרון מאומה על שאר אחיו. אולם לשונו זה נמשך אחר ראשית דבריו אשר כבר תפשוהו התוספות:
 
 
 ###### Rashash on Bava Batra 116b:6
@@ -7906,7 +7906,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/116b:6)
 
 
-**בא"ד**(בדף הסמוך) ואי לאשמעינן דלי"מ נתחלקה הארץ. תמוה דבשלמא אי הוה ידעינן דההוא אחא מית קודם חפר אביהן שפיר הוה מישתמע דאי לבאי הארץ הרי אין לו בשביל עצמו כלום רק מה שהיה יורש מחפר ע"י חזרת אחיו וכיון דמת קודם אין יורשים מכחו אלא מאבוהון קא ירתי כדמוכח לקמן (קנ"ט ב') ע"ש בפי' ד"ה ומשני. אבל שמא מת אחר מיתת אביו וירש חלקו ואח"כ המה יורשים אותו עי' לקמן (קי"ח ב') ובפירושו שם ד"ה ה"נ תרי אחי כו'. ואולי יכוין לסברת ר"פ דמקשה שם מזה למ"ד לבאי הארץ עמש"כ שם:
+**בא"ד** (בדף הסמוך) ואי לאשמעינן דלי"מ נתחלקה הארץ. תמוה דבשלמא אי הוה ידעינן דההוא אחא מית קודם חפר אביהן שפיר הוה מישתמע דאי לבאי הארץ הרי אין לו בשביל עצמו כלום רק מה שהיה יורש מחפר ע"י חזרת אחיו וכיון דמת קודם אין יורשים מכחו אלא מאבוהון קא ירתי כדמוכח לקמן (קנ"ט ב') ע"ש בפי' ד"ה ומשני. אבל שמא מת אחר מיתת אביו וירש חלקו ואח"כ המה יורשים אותו עי' לקמן (קי"ח ב') ובפירושו שם ד"ה ה"נ תרי אחי כו'. ואולי יכוין לסברת ר"פ דמקשה שם מזה למ"ד לבאי הארץ עמש"כ שם:
 
 
 
@@ -7917,7 +7917,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117a:1)
 
 
-**ר"ש ד"ה ליוצאי מצרים. דלפ"ח הראשון שנמנו בשנה שניה כו'.**לכאורה ה"נ דר"ל לי"מ ממש דלא היו רק כשש מאות אלף (ובמספר השנה השניה ניתוסף עליהם ג' אלפים תק"נ עי' במ"ר במדבר א׳:מ״ה בפסוק ויהיו כל הפקודים) דכ"מ מקרא דונתתי אותה לכם מורשה דמייתי הגמרא לקמן ע"ש. ואולי ס"ל דיו"מ ממש נמנו אף שבט לוי וגם הפחותים מכ' (עי' רמב"ן ר"פ תשא) אשר להם לא ניתן חלק בנחלה:
+**ר"ש ד"ה ליוצאי מצרים. דלפ"ח הראשון שנמנו בשנה שניה כו'.** לכאורה ה"נ דר"ל לי"מ ממש דלא היו רק כשש מאות אלף (ובמספר השנה השניה ניתוסף עליהם ג' אלפים תק"נ עי' במ"ר במדבר א׳:מ״ה בפסוק ויהיו כל הפקודים) דכ"מ מקרא דונתתי אותה לכם מורשה דמייתי הגמרא לקמן ע"ש. ואולי ס"ל דיו"מ ממש נמנו אף שבט לוי וגם הפחותים מכ' (עי' רמב"ן ר"פ תשא) אשר להם לא ניתן חלק בנחלה:
 
 
 ###### Rashash on Bava Batra 117a:2
@@ -7933,7 +7933,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117a:3)
 
 
-**ר"ש ד"ה שני אחין. והתנו כו' הנתונות לשניהן.**נראה דצ"ל לבניהן:
+**ר"ש ד"ה שני אחין. והתנו כו' הנתונות לשניהן.** נראה דצ"ל לבניהן:
 
 
 ###### Rashash on Bava Batra 117a:4
@@ -7952,7 +7952,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117b:1)
 
 
-**ר"ש ד"ה היה מיו"מ**(בסופו). נוטלין ביניהן חלק א' כו'. כצ"ל:
+**ר"ש ד"ה היה מיו"מ** (בסופו). נוטלין ביניהן חלק א' כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 117b:2
@@ -7960,7 +7960,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117b:2)
 
 
-**ר"ש ד"ה ובזכות אבי אמותיהן ובני אחי אבי אמותיהן.**כ"נ דצ"ל עי' לקמן (קי"ט) תד"ה ובזכות:
+**ר"ש ד"ה ובזכות אבי אמותיהן ובני אחי אבי אמותיהן.** כ"נ דצ"ל עי' לקמן (קי"ט) תד"ה ובזכות:
 
 
 ###### Rashash on Bava Batra 117b:3
@@ -7968,7 +7968,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/117b:3)
 
 
-**תד"ה מכאן. כיצד היה מיו"מ ולא מע"מ מבאי הארץ ולא מיו"מ נוטל חלק אחד מכאן ומכאן נוטל חלק מכאן ומכאן וכו'.**כצ"ל:
+**תד"ה מכאן. כיצד היה מיו"מ ולא מע"מ מבאי הארץ ולא מיו"מ נוטל חלק אחד מכאן ומכאן נוטל חלק מכאן ומכאן וכו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 117b:4
@@ -7995,7 +7995,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118a:2)
 
 
-**תד"ה בשלמא. ונראה לרשב"א כו' כגון שמתו כו' בלא זרע ולא נכנסו לארץ כו'.**כצ"ל:
+**תד"ה בשלמא. ונראה לרשב"א כו' כגון שמתו כו' בלא זרע ולא נכנסו לארץ כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 118a:3
@@ -8003,7 +8003,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118a:3)
 
 
-**בא"ד ולריב"ם קשה כו' ונראה לו דגרס כו'.**כ"ה בד"י:
+**בא"ד ולריב"ם קשה כו' ונראה לו דגרס כו'.** כ"ה בד"י:
 
 
 
@@ -8022,7 +8022,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:2)
 
 
-**ר"ש ד"ה לכולה ארעא. כדכתיב וילונו כו'.**עי' רש"ל. ולי ה"נ יותר לפרש דהכוונה היא על וילונו דבתר מעשה דקרח דכתיב שם בהקהל אשר הוא מורדף ללשון נועדים ומסתמא הם המה אשר כתוב במעשה דקרח ויקהל עליהם קרח את כל העדה ולכן הקדימם לעדת השרופים:
+**ר"ש ד"ה לכולה ארעא. כדכתיב וילונו כו'.** עי' רש"ל. ולי ה"נ יותר לפרש דהכוונה היא על וילונו דבתר מעשה דקרח דכתיב שם בהקהל אשר הוא מורדף ללשון נועדים ומסתמא הם המה אשר כתוב במעשה דקרח ויקהל עליהם קרח את כל העדה ולכן הקדימם לעדת השרופים:
 
 
 ###### Rashash on Bava Batra 118b:3
@@ -8030,7 +8030,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:3)
 
 
-**ר"ש ד"ה היינו דכתיב. הנותרים למשפחותם.**כצ"ל:
+**ר"ש ד"ה היינו דכתיב. הנותרים למשפחותם.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 118b:4
@@ -8038,7 +8038,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:4)
 
 
-**בא"ד וחד אחא דאבא שהיה מיו"מ.**והא דלא פי' מה שירש בנכסי חפר אביו כדלקמן למ"ד לבאי הארץ. משום דע"כ ר"פ לא נחית לזה דא"כ לא הוי פריך מידי וכדמשני ליה אביי:
+**בא"ד וחד אחא דאבא שהיה מיו"מ.** והא דלא פי' מה שירש בנכסי חפר אביו כדלקמן למ"ד לבאי הארץ. משום דע"כ ר"פ לא נחית לזה דא"כ לא הוי פריך מידי וכדמשני ליה אביי:
 
 
 ###### Rashash on Bava Batra 118b:5
@@ -8046,7 +8046,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:5)
 
 
-**ר"ש ד"ה ותרי דידהו. הרי לבנות צלפחד שני חלקים של אביהן כו'.**כצ"ל:
+**ר"ש ד"ה ותרי דידהו. הרי לבנות צלפחד שני חלקים של אביהן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 118b:6
@@ -8054,7 +8054,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:6)
 
 
-**תד"ה ולמ"ד לבאי הארץ. ותימה כו' דהא כו' בני מרגלים כו' נטלו בזכות אבי אביהן.**לכאורה י"ל דע"כ ל"א בזכות אבי אביהן אלא בבני בנים דאמרי מכח אבוה דאבא קאתינא כדלקמן בס"פ מ"ש אבל בבנות בנים היכא דאיכא אחי לאבוהון ל"מ אמרי הכי דהלא אין לבנות במקום בן כלום (ועי' לעיל קי"א בתד"ה מקיש כה"ג בבן הבת). ואולי סמכו על הא דאמרי' שם האי סברא גם לענין חלק בכורה דבמקום אב קאי וכמו דפסיקא להו בסמוך דהא כי היכי כו' ה"נ יטלו חלק בכורה. אבל יש לחלק. ולא עוד אלא שהרי"ף והרא"ש לא העתיקו שם ענין חלק בכורה וכן הרמב"ם וש"פ משמע דס"ל דלא חדשו הש"ס שם אלא לתרוצי קושיית ומאי קושיא דשם וכיון דמסקינן שם אלא לעולם כדאמרינן מעיקרא ממילא נדחה זה החידוש. והתוס' לשיטתם שם בד"ה אלא וצ"ע לדינא:
+**תד"ה ולמ"ד לבאי הארץ. ותימה כו' דהא כו' בני מרגלים כו' נטלו בזכות אבי אביהן.** לכאורה י"ל דע"כ ל"א בזכות אבי אביהן אלא בבני בנים דאמרי מכח אבוה דאבא קאתינא כדלקמן בס"פ מ"ש אבל בבנות בנים היכא דאיכא אחי לאבוהון ל"מ אמרי הכי דהלא אין לבנות במקום בן כלום (ועי' לעיל קי"א בתד"ה מקיש כה"ג בבן הבת). ואולי סמכו על הא דאמרי' שם האי סברא גם לענין חלק בכורה דבמקום אב קאי וכמו דפסיקא להו בסמוך דהא כי היכי כו' ה"נ יטלו חלק בכורה. אבל יש לחלק. ולא עוד אלא שהרי"ף והרא"ש לא העתיקו שם ענין חלק בכורה וכן הרמב"ם וש"פ משמע דס"ל דלא חדשו הש"ס שם אלא לתרוצי קושיית ומאי קושיא דשם וכיון דמסקינן שם אלא לעולם כדאמרינן מעיקרא ממילא נדחה זה החידוש. והתוס' לשיטתם שם בד"ה אלא וצ"ע לדינא:
 
 
 ###### Rashash on Bava Batra 118b:7
@@ -8062,7 +8062,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/118b:7)
 
 
-**תד"ה ולמ"ד תרי. קשיא כו' נמי מאחוזת נחלה נפקא לרבנן דלא כו'**(כצ"ל). ול"נ ליישב משום דלרבנן דדרשי נחלת אביהן מן נתון תתן ר"ל בצירוף תיבת נחלה (כדמשמע מפי' רשב"ם ד"ה מאחוזת) ואחוזת דרשי לאחי אבא הרי דמב"ת אחוזת נחלה (דהם נשוא הענין עיקר המטרה) דרשי ב' נחלות א' של אביהן ב' של אחי אביהן. ולכן קאמר דמ"ד זה דריש הב' נחלות דאחוזת נחלה לתרי אחי דאבא:
+**תד"ה ולמ"ד תרי. קשיא כו' נמי מאחוזת נחלה נפקא לרבנן דלא כו'** (כצ"ל). ול"נ ליישב משום דלרבנן דדרשי נחלת אביהן מן נתון תתן ר"ל בצירוף תיבת נחלה (כדמשמע מפי' רשב"ם ד"ה מאחוזת) ואחוזת דרשי לאחי אבא הרי דמב"ת אחוזת נחלה (דהם נשוא הענין עיקר המטרה) דרשי ב' נחלות א' של אביהן ב' של אחי אביהן. ולכן קאמר דמ"ד זה דריש הב' נחלות דאחוזת נחלה לתרי אחי דאבא:
 
 
 
@@ -8073,7 +8073,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:1)
 
 
-**ר"ש ד"ה דלא הוו בני עשרים. דהיינו אבות המתאוננים שיצאו כו'.**כצ"ל:
+**ר"ש ד"ה דלא הוו בני עשרים. דהיינו אבות המתאוננים שיצאו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 119a:2
@@ -8081,7 +8081,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:2)
 
 
-**בא"ד נמצאו אלו בני בניהן**(ר"ל של המתאוננים) יורשין אותן (פי' את אבות המתאוננים). והמגיה בני בני בניהן לא הפסיד:
+**בא"ד נמצאו אלו בני בניהן** (ר"ל של המתאוננים) יורשין אותן (פי' את אבות המתאוננים). והמגיה בני בני בניהן לא הפסיד:
 
 
 ###### Rashash on Bava Batra 119a:3
@@ -8089,7 +8089,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:3)
 
 
-**תד"ה ובזכות. וי"ל כגון כו' והחזירום בנים לאבותיהם וחלקו בשוה.**לפמש"כ לעיל (קי"ז) בשם ר"ת דבכה"ג דלא היה להם בנים בבאי הארץ הראוים ליטול לא היו נוטלים ע"י חזרה (אפי' מבני אחיהם) צ"ל שהיה לאבי אמותיהם אב מיו"מ ולו הוחזר ע"י בני בנים וזה דלא כהמהרש"א לעיל (קי"ח) במה שהשיג על הג"א:
+**תד"ה ובזכות. וי"ל כגון כו' והחזירום בנים לאבותיהם וחלקו בשוה.** לפמש"כ לעיל (קי"ז) בשם ר"ת דבכה"ג דלא היה להם בנים בבאי הארץ הראוים ליטול לא היו נוטלים ע"י חזרה (אפי' מבני אחיהם) צ"ל שהיה לאבי אמותיהם אב מיו"מ ולו הוחזר ע"י בני בנים וזה דלא כהמהרש"א לעיל (קי"ח) במה שהשיג על הג"א:
 
 
 ###### Rashash on Bava Batra 119a:4
@@ -8097,7 +8097,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119a:4)
 
 
-**גמרא ביתדות אוהלים.**ועי' פי' הרשב"ם. ותימה מדוע ל"א באוהלים גופייהו. ומהתוס' משמע דגרסי יתידות ואוהלים:
+**גמרא ביתדות אוהלים.** ועי' פי' הרשב"ם. ותימה מדוע ל"א באוהלים גופייהו. ומהתוס' משמע דגרסי יתידות ואוהלים:
 
 
 ###### Rashash on Bava Batra 119a:5
@@ -8116,7 +8116,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119b:1)
 
 
-**ר"ש ד"ה ופשטו ליה. משמיא.**כצ"ל:
+**ר"ש ד"ה ופשטו ליה. משמיא.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 119b:2
@@ -8124,7 +8124,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119b:2)
 
 
-**ר"ש ד"ה בבה"מ היו יושבין. ונשיאים והעדה.**כצ"ל. והעדה שנאמרה כאן נראה דהיינו סנהדרין כמו ושפטו העדה וכיוצא:
+**ר"ש ד"ה בבה"מ היו יושבין. ונשיאים והעדה.** כצ"ל. והעדה שנאמרה כאן נראה דהיינו סנהדרין כמו ושפטו העדה וכיוצא:
 
 
 ###### Rashash on Bava Batra 119b:3
@@ -8148,7 +8148,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/119b:5)
 
 
-**ר"ש ד"ה ומשני. כיוכבד שילדה אחר ס'.**כ"נ דצ"ל. ור"ל וכפי הטבע אפי' נשאת קודם כ' אינה יולדת אחר ס':
+**ר"ש ד"ה ומשני. כיוכבד שילדה אחר ס'.** כ"נ דצ"ל. ור"ל וכפי הטבע אפי' נשאת קודם כ' אינה יולדת אחר ס':
 
 
 
@@ -8175,7 +8175,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120a:3)
 
 
-**ר"ש ד"ה ויחזור מב"ל. ועכשיו החזירה כו' שנתנבאת לו כו'.**בסוטה שם (י"ב) מבואר מפני שא"ל קשה גזירתך כו' וע"ש בח"א:
+**ר"ש ד"ה ויחזור מב"ל. ועכשיו החזירה כו' שנתנבאת לו כו'.** בסוטה שם (י"ב) מבואר מפני שא"ל קשה גזירתך כו' וע"ש בח"א:
 
 
 ###### Rashash on Bava Batra 120a:4
@@ -8199,7 +8199,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120a:6)
 
 
-**ר"ש ד"ה מאי משמע. דהני קראי כו'.**כצ"ל:
+**ר"ש ד"ה מאי משמע. דהני קראי כו'.** כצ"ל:
 
 
 
@@ -8226,7 +8226,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120b:3)
 
 
-**ר"ש ד"ה מה להלן. אף בנדרים כאלו כתיב בהם אהרן ובניו וכל ישראל.**כצ"ל:
+**ר"ש ד"ה מה להלן. אף בנדרים כאלו כתיב בהם אהרן ובניו וכל ישראל.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 120b:4
@@ -8234,7 +8234,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120b:4)
 
 
-**ר"ש ד"ה לומר שהפרת נדרים בג' הדיוטות. כגון שלשה דהוו ב"ד כו' ואפי' לשמואל כו'.**אולי יכוון למאי דמשמע מדברי התוס' כתובות (ח') ד"ה שהכל דכל אינו נופל על פחות מג' והכא כתיב כל בנ"י ודלא כהתוס' כאן:
+**ר"ש ד"ה לומר שהפרת נדרים בג' הדיוטות. כגון שלשה דהוו ב"ד כו' ואפי' לשמואל כו'.** אולי יכוון למאי דמשמע מדברי התוס' כתובות (ח') ד"ה שהכל דכל אינו נופל על פחות מג' והכא כתיב כל בנ"י ודלא כהתוס' כאן:
 
 
 ###### Rashash on Bava Batra 120b:5
@@ -8242,7 +8242,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/120b:5)
 
 
-**תד"ה דתנן. כ"ש שתבטל אמירתו את מחשבתו.**כצ"ל:
+**תד"ה דתנן. כ"ש שתבטל אמירתו את מחשבתו.** כצ"ל:
 
 
 
@@ -8253,7 +8253,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121a:1)
 
 
-**ר"ש ד"ה יום שנתנו. וירד בכ"ח באב.**א"כ לא הוה אלא ל"ט יום שלמים דתמוז הוא חסר. ומדוע לא פירש דירד בכ"ט ובו ביום עלה ועי' ב"ק (פ"ב) תד"ה כדי ובמש"כ שם:
+**ר"ש ד"ה יום שנתנו. וירד בכ"ח באב.** א"כ לא הוה אלא ל"ט יום שלמים דתמוז הוא חסר. ומדוע לא פירש דירד בכ"ט ובו ביום עלה ועי' ב"ק (פ"ב) תד"ה כדי ובמש"כ שם:
 
 
 ###### Rashash on Bava Batra 121a:2
@@ -8269,7 +8269,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121a:3)
 
 
-**תד"ה יום שכלו. א"נ כו' ולא מתו אלא כו' בני כ' וחדש.**קשה דא"כ מתו בני נ"ט שהרי אפי' האחרונים מתו בשנת הל"ט:
+**תד"ה יום שכלו. א"נ כו' ולא מתו אלא כו' בני כ' וחדש.** קשה דא"כ מתו בני נ"ט שהרי אפי' האחרונים מתו בשנת הל"ט:
 
 
 
@@ -8280,7 +8280,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121b:1)
 
 
-**ר"ש ד"ה ת"ר. א"נ משום דאיירי לעיל דמוסיף יוסיף כו'.**כצ"ל:
+**ר"ש ד"ה ת"ר. א"נ משום דאיירי לעיל דמוסיף יוסיף כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 121b:2
@@ -8288,7 +8288,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/121b:2)
 
 
-**ר"ש ד"ה קיפלו. שימש יעקב את שם נ' שנה.**כצ"ל כי כ"ה לפ"ח שנות הדורות וכ"ה בס"ע:
+**ר"ש ד"ה קיפלו. שימש יעקב את שם נ' שנה.** כצ"ל כי כ"ה לפ"ח שנות הדורות וכ"ה בס"ע:
 
 
 
@@ -8331,7 +8331,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:5)
 
 
-**ר"ש ד"ה ועוד תניא כו'. דאי משום לוי כו' כדכתיב התם שער לוי אחד הא מנשה ואפרים כו' שער יוסף אחד.**וכ"כ התוס'. ואנכי תמה דהא בהדיא חשיב שם (מ"ח ד' ה') למנשה אחד ולאפרים אחד (ולכהנים ולוים ניתן בתוך חלק הנשיא (שם מפסוק י' עד י"ד) ושם (מ"ה) מתחילתו עד פסוק ח'). וכתיב נמי שם (מ"ז י"ג) יוסף חבלים ופרש"י והרד"ק ות"י דיוסף יטול שני חלקים ומזה העיר גם המהרש"א. ומה שהביאו מהשערים ג"כ תימה דהמה יהיו לעיר ושמם יקראו ע"ש השבטים. ומאי ענינם לנחלה. והגמרא שהביאה לקמן ראיה מהם לנחלה אינה אלא דרשה בעלמא מתיבת אחד. ולולי דמסתפינא הייתי אומר דשער שער שבגמרא ט"ס וצ"ל ראובן אחד יהודה אחד ויכוונו לפסוקי ו' ז' דשם ותפסו ראובן הבכור ויהודה החשוב שבשבטים ושער לוי אחד הוא ג"כ ט"ס ומיותר והכל הוא מטעות אחד:
+**ר"ש ד"ה ועוד תניא כו'. דאי משום לוי כו' כדכתיב התם שער לוי אחד הא מנשה ואפרים כו' שער יוסף אחד.** וכ"כ התוס'. ואנכי תמה דהא בהדיא חשיב שם (מ"ח ד' ה') למנשה אחד ולאפרים אחד (ולכהנים ולוים ניתן בתוך חלק הנשיא (שם מפסוק י' עד י"ד) ושם (מ"ה) מתחילתו עד פסוק ח'). וכתיב נמי שם (מ"ז י"ג) יוסף חבלים ופרש"י והרד"ק ות"י דיוסף יטול שני חלקים ומזה העיר גם המהרש"א. ומה שהביאו מהשערים ג"כ תימה דהמה יהיו לעיר ושמם יקראו ע"ש השבטים. ומאי ענינם לנחלה. והגמרא שהביאה לקמן ראיה מהם לנחלה אינה אלא דרשה בעלמא מתיבת אחד. ולולי דמסתפינא הייתי אומר דשער שער שבגמרא ט"ס וצ"ל ראובן אחד יהודה אחד ויכוונו לפסוקי ו' ז' דשם ותפסו ראובן הבכור ויהודה החשוב שבשבטים ושער לוי אחד הוא ג"כ ט"ס ומיותר והכל הוא מטעות אחד:
 
 
 ###### Rashash on Bava Batra 122a:6
@@ -8339,7 +8339,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:6)
 
 
-**ואגב**עמדתי על פרש"י שם (מ"ח ח') שראה ליישב אשר ירושלים תהיה במקומה הראשון. ולא העיר דלפי המבואר שם יהיה המקדש רחוק מהעיר מ"ה מיל לצד צפון דו"ק שם. ואולי לזה כוונו ישעיה ומיכה באמרם באחרית הימים נכון יהיה הר בית ה' בראש ההרים וגו' דר"ל שיהיה אז על הר אחר אשר הוא ראש ההרים בגובה דלא כפי' המפרשים והאלשיך הקשה שם האם משתנה כו':
+**ואגב** עמדתי על פרש"י שם (מ"ח ח') שראה ליישב אשר ירושלים תהיה במקומה הראשון. ולא העיר דלפי המבואר שם יהיה המקדש רחוק מהעיר מ"ה מיל לצד צפון דו"ק שם. ואולי לזה כוונו ישעיה ומיכה באמרם באחרית הימים נכון יהיה הר בית ה' בראש ההרים וגו' דר"ל שיהיה אז על הר אחר אשר הוא ראש ההרים בגובה דלא כפי' המפרשים והאלשיך הקשה שם האם משתנה כו':
 
 
 ###### Rashash on Bava Batra 122a:7
@@ -8363,7 +8363,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:9)
 
 
-**ר"ש ד"ה רונגר. ור"ח פי' כו' וגר שכיר.**ואפשר לפרש עפ"ז ובין גרו (דברים א' ט"ז) דר"ל שכירו:
+**ר"ש ד"ה רונגר. ור"ח פי' כו' וגר שכיר.** ואפשר לפרש עפ"ז ובין גרו (דברים א' ט"ז) דר"ל שכירו:
 
 
 ###### Rashash on Bava Batra 122a:10
@@ -8371,7 +8371,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:10)
 
 
-**ר"ש ד"ה ולאחוזת העיר. וכתיב בסיפיה דקרא לעמת חלקים.**כצ"ל כי כן הוא שם מ"ח כ"א. ושם מ"ה ז' לעמות אחד החלקים:
+**ר"ש ד"ה ולאחוזת העיר. וכתיב בסיפיה דקרא לעמת חלקים.** כצ"ל כי כן הוא שם מ"ח כ"א. ושם מ"ה ז' לעמות אחד החלקים:
 
 
 ###### Rashash on Bava Batra 122a:11
@@ -8395,7 +8395,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:13](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:13)
 
 
-**תד"ה לא. ובב"ר בפ"כ.**כצ"ל:
+**תד"ה לא. ובב"ר בפ"כ.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 122a:14
@@ -8403,7 +8403,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:14](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122a:14)
 
 
-**בא"ד מדכתיב והעובד העיר.**כצ"ל:
+**בא"ד מדכתיב והעובד העיר.** כצ"ל:
 
 
 
@@ -8438,7 +8438,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122b:4)
 
 
-**ר"ש ד"ה ודין הוא. ופשוט**הס"ד ואח"כ מתחיל דבור
+**ר"ש ד"ה ודין הוא. ופשוט** הס"ד ואח"כ מתחיל דבור
 
 
 ###### Rashash on Bava Batra 122b:5
@@ -8446,7 +8446,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/122b:5)
 
 
-**נוטל פי שנים.**ושייך לר"ד הסמוך:
+**נוטל פי שנים.** ושייך לר"ד הסמוך:
 
 
 ###### Rashash on Bava Batra 122b:6
@@ -8473,7 +8473,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123a:2)
 
 
-**ר"ש ד"ה זו תפלה. ושזכה לקנות הבכורה מעשו בתפלתו.**תימה דמאי שייכא בכורת עשו לכאן. ול"נ לפרש עפ"י פרש"י בפ' וישלח (ל"ו ז') מהמדרש שאמר עשו אין לי חלק לא במתנה כו' וקאי אשר לקחתי על הארץ בכללה אשר נתן בה ליוסף חלק בכורה:
+**ר"ש ד"ה זו תפלה. ושזכה לקנות הבכורה מעשו בתפלתו.** תימה דמאי שייכא בכורת עשו לכאן. ול"נ לפרש עפ"י פרש"י בפ' וישלח (ל"ו ז') מהמדרש שאמר עשו אין לי חלק לא במתנה כו' וקאי אשר לקחתי על הארץ בכללה אשר נתן בה ליוסף חלק בכורה:
 
 
 ###### Rashash on Bava Batra 123a:3
@@ -8481,7 +8481,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123a:3)
 
 
-**ר"ש ד"ה כראובן ושמעון. וכדאמרן לשבטים איתפלג.**לכאורה לפ"ז ה"ל לפשוט לעיל מכאן דלשבטים איתפלג ועי' ברמב"ן ומזרחי פ' ויחי:
+**ר"ש ד"ה כראובן ושמעון. וכדאמרן לשבטים איתפלג.** לכאורה לפ"ז ה"ל לפשוט לעיל מכאן דלשבטים איתפלג ועי' ברמב"ן ומזרחי פ' ויחי:
 
 
 
@@ -8500,7 +8500,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:2)
 
 
-**שם ובני מנשה עפר וישעי.**כצ"ל (רש"א בח"א) וע"ש:
+**שם ובני מנשה עפר וישעי.** כצ"ל (רש"א בח"א) וע"ש:
 
 
 ###### Rashash on Bava Batra 123b:3
@@ -8548,7 +8548,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:8)
 
 
-**ר"ש ד"ה מוקדשין לאו דידיה. כגון חטאות ואשמות.**הן חטאת שמתו בעליה תמות. ובאשם רועה ויפלו דמיו לנדבת צבור ואיזו ירושה שייכא בהו. אלא יל"פ עולות ואביהן היה כהן ונ"מ לעורותיהן ועבודתן דכהן מקריב קרבנותיו אף במשמר שאינו שלו:
+**ר"ש ד"ה מוקדשין לאו דידיה. כגון חטאות ואשמות.** הן חטאת שמתו בעליה תמות. ובאשם רועה ויפלו דמיו לנדבת צבור ואיזו ירושה שייכא בהו. אלא יל"פ עולות ואביהן היה כהן ונ"מ לעורותיהן ועבודתן דכהן מקריב קרבנותיו אף במשמר שאינו שלו:
 
 
 ###### Rashash on Bava Batra 123b:9
@@ -8564,7 +8564,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:10)
 
 
-**תד"ה היתה. והא דלא נקט חכרוה ושכרוה היתומים.**נראה דצ"ל החכירוה והשכירוה עמש"כ בב"מ (ק"ד):
+**תד"ה היתה. והא דלא נקט חכרוה ושכרוה היתומים.** נראה דצ"ל החכירוה והשכירוה עמש"כ בב"מ (ק"ד):
 
 
 ###### Rashash on Bava Batra 123b:11
@@ -8580,7 +8580,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:12](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/123b:12)
 
 
-**תד"ה וקסבר. א"נ דוקא במתנות דתרומות ומעשרות אית ליה כו'.**כצ"ל:
+**תד"ה וקסבר. א"נ דוקא במתנות דתרומות ומעשרות אית ליה כו'.** כצ"ל:
 
 
 
@@ -8591,7 +8591,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/124a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/124a:1)
 
 
-**גמרא ואם אמר איני נוטל ואיני נותן רשאי.**כצ"ל כדלקמן וכ"ה ברשב"ם ותוס' והרא"ש. כי בכ"מ כה"ג מזכיר הסבה קודם למסובב כמו איני ניזונת ואיני עושה לעיל (מ"ט ב'):
+**גמרא ואם אמר איני נוטל ואיני נותן רשאי.** כצ"ל כדלקמן וכ"ה ברשב"ם ותוס' והרא"ש. כי בכ"מ כה"ג מזכיר הסבה קודם למסובב כמו איני ניזונת ואיני עושה לעיל (מ"ט ב'):
 
 
 ###### Rashash on Bava Batra 124a:2
@@ -8615,7 +8615,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/124a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/124a:4)
 
 
-**ר"ש ד"ה עד דמטיא לידיה. דנותן אינו**(כצ"ל) כו' דאין אדם מקנה דבר שלב"ע. תימה כיון דהקרקע ישנה בעולם וחיילא עליה המתנה א"כ מה שהשביחה אח"כ ברשות הבכור השביחה עי' לקמן (קכ"ו) בפי' ד"ה אר"ה. ול"נ לפרש עד דמטיא לידי' ר"ל למקבל בא' מדרכי הקניה (דומיא דאמרי' בנדרים מ"ג) והכא בעינן שיגלה דעתו שחפץ בה וכ"מ מדבריו בעצמו שם בד"ה קסבר אין לו ועי' לקמן (קכ"ו ב') בתד"ה והלכתא:
+**ר"ש ד"ה עד דמטיא לידיה. דנותן אינו** (כצ"ל) כו' דאין אדם מקנה דבר שלב"ע. תימה כיון דהקרקע ישנה בעולם וחיילא עליה המתנה א"כ מה שהשביחה אח"כ ברשות הבכור השביחה עי' לקמן (קכ"ו) בפי' ד"ה אר"ה. ול"נ לפרש עד דמטיא לידי' ר"ל למקבל בא' מדרכי הקניה (דומיא דאמרי' בנדרים מ"ג) והכא בעינן שיגלה דעתו שחפץ בה וכ"מ מדבריו בעצמו שם בד"ה קסבר אין לו ועי' לקמן (קכ"ו ב') בתד"ה והלכתא:
 
 
 
@@ -8650,7 +8650,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/124b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/124b:4)
 
 
-**ר"ש ד"ה הא דשלחו מתם. וי"מ כו' דהא דר"י א"ש במלוה של ישראל כו'.**קשה א"כ מאי פריך לעיל עלי' מהא דירשו שט"ח כו' דהא הברייתא ע"כ בעכומ"ז מיירי מדתני בין ברבית וי"ל. ומש"כ והבל הוא כו'. לכאורה בב"ק (קי"ד) איתא להדיא כדבריהם מטעם דדייני בגייתי ע"ש:
+**ר"ש ד"ה הא דשלחו מתם. וי"מ כו' דהא דר"י א"ש במלוה של ישראל כו'.** קשה א"כ מאי פריך לעיל עלי' מהא דירשו שט"ח כו' דהא הברייתא ע"כ בעכומ"ז מיירי מדתני בין ברבית וי"ל. ומש"כ והבל הוא כו'. לכאורה בב"ק (קי"ד) איתא להדיא כדבריהם מטעם דדייני בגייתי ע"ש:
 
 
 ###### Rashash on Bava Batra 124b:5
@@ -8669,7 +8669,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:1)
 
 
-**ר"ש ד"ה ועוד קשיא. חוזר וגובה אותה מהן.**כצ"ל:
+**ר"ש ד"ה ועוד קשיא. חוזר וגובה אותה מהן.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 125a:2
@@ -8693,7 +8693,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:4)
 
 
-**בא"ד אבל בני מערבא ל"ל כדאמר מעכשיו דמי דמטעם דזבינה כו'.**כצ"ל:
+**בא"ד אבל בני מערבא ל"ל כדאמר מעכשיו דמי דמטעם דזבינה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 125a:5
@@ -8701,7 +8701,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:5)
 
 
-**בא"ד מדלא קאמרי**(כצ"ל) הבכור כו' בין גבו קרקע כו'. עי' מהרש"א. ול"נ משום דשלחו דהלכה כרב ענן ויש לטעות דהוא מטעמא דרבה וא"כ גבי בכור נמי. ולכן ה"ל לפרושי בהדיא בין גבו קרקע:
+**בא"ד מדלא קאמרי** (כצ"ל) הבכור כו' בין גבו קרקע כו'. עי' מהרש"א. ול"נ משום דשלחו דהלכה כרב ענן ויש לטעות דהוא מטעמא דרבה וא"כ גבי בכור נמי. ולכן ה"ל לפרושי בהדיא בין גבו קרקע:
 
 
 ###### Rashash on Bava Batra 125a:6
@@ -8709,7 +8709,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:6)
 
 
-**בא"ד וי"ל כו' משום רבה דלדידיה כו'.**כצ"ל:
+**בא"ד וי"ל כו' משום רבה דלדידיה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 125a:7
@@ -8717,7 +8717,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125a:7)
 
 
-**בא"ד האי דקתני הכה אשה כו'.**כצ"ל:
+**בא"ד האי דקתני הכה אשה כו'.** כצ"ל:
 
 
 
@@ -8728,7 +8728,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:1)
 
 
-**גמרא הויא ליה ברתא.**כצ"ל לפי' הרשב"ם ועי' נ"י:
+**גמרא הויא ליה ברתא.** כצ"ל לפי' הרשב"ם ועי' נ"י:
 
 
 ###### Rashash on Bava Batra 125b:2
@@ -8736,7 +8736,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:2)
 
 
-**ר"ש ד"ה אר"ה. כיון שנתנה**(כ"ה כוונתו לנקוד והה' במפיק וכינויה הוא על הבת כמו ולא נתנו בראשית ל"א ז') ליורשה הרי כו'. כצ"ל בלא ו':
+**ר"ש ד"ה אר"ה. כיון שנתנה** (כ"ה כוונתו לנקוד והה' במפיק וכינויה הוא על הבת כמו ולא נתנו בראשית ל"א ז') ליורשה הרי כו'. כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 125b:3
@@ -8744,7 +8744,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:3)
 
 
-**ר"ש ד"ה ולא היא. דליורשיו הראוין לירש מן התורה כו' דאילו היה ראוי לירש כו' מן התורה כו'.**מן התורה שהזכיר ל"ד דעיקר החילוק הוא משום שאין הבעל יורש בראוי:
+**ר"ש ד"ה ולא היא. דליורשיו הראוין לירש מן התורה כו' דאילו היה ראוי לירש כו' מן התורה כו'.** מן התורה שהזכיר ל"ד דעיקר החילוק הוא משום שאין הבעל יורש בראוי:
 
 
 ###### Rashash on Bava Batra 125b:4
@@ -8752,7 +8752,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:4)
 
 
-**ר"ש ד"ה מסתברא. כדאמרי' בכתובות**(צ"ה ב') ולקמן כו'. כצ"ל:
+**ר"ש ד"ה מסתברא. כדאמרי' בכתובות** (צ"ה ב') ולקמן כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 125b:5
@@ -8760,7 +8760,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:5)
 
 
-**תד"ה לירתי. וא"ת כו' ולרב ענן כו' אמאי נקיט התם כו'.**ועי' לקמן (קל"ו ב') בדבריהם ד"ה לא. והרשב"ם בד"ה ורב ענן בסופו אדרבה הביא משם ראיה דאפי' בשנים הוה הדין כן. ועוד משמע מדבריו דדוקא בלירתי פליג ר"ה אבל בלפלוני מודה דאין כוונתו ליורשיו (ודלא כדמשמע מדברי התוס') וכ"ה דעת הרמב"ם בפי"ב מהל' זכייה ה"ז וע"ש בהה"מ וכ"ה דעת המאור ע"ש:
+**תד"ה לירתי. וא"ת כו' ולרב ענן כו' אמאי נקיט התם כו'.** ועי' לקמן (קל"ו ב') בדבריהם ד"ה לא. והרשב"ם בד"ה ורב ענן בסופו אדרבה הביא משם ראיה דאפי' בשנים הוה הדין כן. ועוד משמע מדבריו דדוקא בלירתי פליג ר"ה אבל בלפלוני מודה דאין כוונתו ליורשיו (ודלא כדמשמע מדברי התוס') וכ"ה דעת הרמב"ם בפי"ב מהל' זכייה ה"ז וע"ש בהה"מ וכ"ה דעת המאור ע"ש:
 
 
 ###### Rashash on Bava Batra 125b:6
@@ -8768,7 +8768,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/125b:6)
 
 
-**תד"ה אר"פ. אפי' במה שהלותה אשתו כו'.**כצ"ל:
+**תד"ה אר"פ. אפי' במה שהלותה אשתו כו'.** כצ"ל:
 
 
 
@@ -8795,7 +8795,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126a:3)
 
 
-**ר"ש ד"ה אבל דרכום. ור"ח פי' כו' ולא נהירא כו' עד שיטול חלק כו'.**ל"י מה זו השגה דהרי הר"ח כ' אבל אם דרכום וחלקו ור"ל שוה בשוה וכה"ג מיירי בענבים ובצרום וכן מבואר להדיא בהרמב"ם פ"ג מהל' נחלות ה"ו:
+**ר"ש ד"ה אבל דרכום. ור"ח פי' כו' ולא נהירא כו' עד שיטול חלק כו'.** ל"י מה זו השגה דהרי הר"ח כ' אבל אם דרכום וחלקו ור"ל שוה בשוה וכה"ג מיירי בענבים ובצרום וכן מבואר להדיא בהרמב"ם פ"ג מהל' נחלות ה"ו:
 
 
 
@@ -8806,7 +8806,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:1)
 
 
-**גמרא א"ל הואיל וויתרתה במקצת כו'.**כצ"ל בב' ווי"ן וכ"ה ברי"ף ורא"ש:
+**גמרא א"ל הואיל וויתרתה במקצת כו'.** כצ"ל בב' ווי"ן וכ"ה ברי"ף ורא"ש:
 
 
 ###### Rashash on Bava Batra 126b:2
@@ -8846,7 +8846,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:6)
 
 
-**שם ההוא דאתא לקמיה דרבב"ח כו' א"ל מנא ידעת דהוה ק"ל כו' דלמא כו'.**נ"ל דכ"ז עד גמר המאמר הוא דברי רבב"ח. מדל"ק א"ל דהוה ק"ל כו' וכן ודלמא בו' כבעובדא דבסמוך:
+**שם ההוא דאתא לקמיה דרבב"ח כו' א"ל מנא ידעת דהוה ק"ל כו' דלמא כו'.** נ"ל דכ"ז עד גמר המאמר הוא דברי רבב"ח. מדל"ק א"ל דהוה ק"ל כו' וכן ודלמא בו' כבעובדא דבסמוך:
 
 
 ###### Rashash on Bava Batra 126b:7
@@ -8878,7 +8878,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:10)
 
 
-**ר"ש ד"ה אבל אמר פלוני בני הנה הוא בכור.**כצ"ל ותיבת יירש מיותרת:
+**ר"ש ד"ה אבל אמר פלוני בני הנה הוא בכור.** כצ"ל ותיבת יירש מיותרת:
 
 
 ###### Rashash on Bava Batra 126b:11
@@ -8886,7 +8886,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:11](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/126b:11)
 
 
-**ר"ש ד"ה מוחזק אני בו כו'. ועוד אחר עמו.**והס"ד כצ"ל:
+**ר"ש ד"ה מוחזק אני בו כו'. ועוד אחר עמו.** והס"ד כצ"ל:
 
 
 ###### Rashash on Bava Batra 126b:12
@@ -8913,7 +8913,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:2)
 
 
-**ר"ש ד"ה תשב לזכר. אם תראה דם עד ארבעים ללידתה כו'.**כצ"ל:
+**ר"ש ד"ה תשב לזכר. אם תראה דם עד ארבעים ללידתה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 127a:3
@@ -8921,7 +8921,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:3)
 
 
-**ר"ש ד"ה תנא. דשמא לא דרשינן כו' אלא כו' אשה מזרעת תחלה כו'.**זו היא דרשה דאגדה. ויותר ה"ל להביא דרשה דדינא בר"פ יוצא דופן לרבנן כדא"ל ולר"ש כדא"ל וכן דרשינן שם תלד דנקבה לכל חד כדא"ל ע"ש:
+**ר"ש ד"ה תנא. דשמא לא דרשינן כו' אלא כו' אשה מזרעת תחלה כו'.** זו היא דרשה דאגדה. ויותר ה"ל להביא דרשה דדינא בר"פ יוצא דופן לרבנן כדא"ל ולר"ש כדא"ל וכן דרשינן שם תלד דנקבה לכל חד כדא"ל ע"ש:
 
 
 ###### Rashash on Bava Batra 127a:4
@@ -8929,7 +8929,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:4)
 
 
-**ר"ש ד"ה הגהה. אי ראתה ביום ע"ד וביום פ"א.**כצ"ל:
+**ר"ש ד"ה הגהה. אי ראתה ביום ע"ד וביום פ"א.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 127a:5
@@ -8937,7 +8937,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:5)
 
 
-**ר"ש ד"ה שתי נשים. של אדם אחד.**יל"פ ג"כ של שני ב"א והמה ראשית אונם ודרש רבא דאפי' על חלק בכורה יוכלו להרשות זה את זה וכן פרש"י בבכורות אלא דמשמע דמפרש אף בפשוטים וזה תמוה מאד כדמשמע לעיל גבי טומטום ועמש"כ שם:
+**ר"ש ד"ה שתי נשים. של אדם אחד.** יל"פ ג"כ של שני ב"א והמה ראשית אונם ודרש רבא דאפי' על חלק בכורה יוכלו להרשות זה את זה וכן פרש"י בבכורות אלא דמשמע דמפרש אף בפשוטים וזה תמוה מאד כדמשמע לעיל גבי טומטום ועמש"כ שם:
 
 
 ###### Rashash on Bava Batra 127a:6
@@ -8945,7 +8945,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127a:6)
 
 
-**ר"ש ד"ה היו מוחזקים. לאו בעדים כו' דא"כ אין האב נאמן.**משמע אפי' לר"י וכ"כ לקמן בד"ה למאי הלכתא. דבשלמא לר"י טובא אשמעינן כו' אפי' במקום חזקה. ולא אמר רבותא טפי דאפי' במקום עדים. אך מסיים שם דל"ל גבי אב מיגו כו' דמ"ל לשקר במקום עדים לא אמרי'. משמע דאפ"ה אשמעינן דמהימן. ויש לדחוק דה"ק אפ"ה אשמעינן קרא דבמקום חזקה מהימן. אבל הנ"י וכן הה"מ בשם הרמב"ן והרשב"א כתבו דאפי' במקום עדים נאמן וכ"מ בתד"ה כך שכתבו ואפי' על א' מבניו הקטנים כו' א"כ אנן סהדי שאינו בכור וכן לישנא דשלח ר"א לקמן האומר על תינוק בין הבנים. וכ"מ מהא דקדושין שם דנאמן לומר על בנו שהוא ממזר וע"ש:
+**ר"ש ד"ה היו מוחזקים. לאו בעדים כו' דא"כ אין האב נאמן.** משמע אפי' לר"י וכ"כ לקמן בד"ה למאי הלכתא. דבשלמא לר"י טובא אשמעינן כו' אפי' במקום חזקה. ולא אמר רבותא טפי דאפי' במקום עדים. אך מסיים שם דל"ל גבי אב מיגו כו' דמ"ל לשקר במקום עדים לא אמרי'. משמע דאפ"ה אשמעינן דמהימן. ויש לדחוק דה"ק אפ"ה אשמעינן קרא דבמקום חזקה מהימן. אבל הנ"י וכן הה"מ בשם הרמב"ן והרשב"א כתבו דאפי' במקום עדים נאמן וכ"מ בתד"ה כך שכתבו ואפי' על א' מבניו הקטנים כו' א"כ אנן סהדי שאינו בכור וכן לישנא דשלח ר"א לקמן האומר על תינוק בין הבנים. וכ"מ מהא דקדושין שם דנאמן לומר על בנו שהוא ממזר וע"ש:
 
 
 
@@ -8964,7 +8964,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:2)
 
 
-**שם ת"ר היו מוחזקין בו שהוא בכור כו' היו מוחזקין בו שאינו בכור כו' רישא ר"י וסיפא רבנן.**(הגה' שבגליון בשם רש"ל הוא שבוש לפי הגי' שלפנינו ואיננה אלא לגי' רשב"ם) נראה דרישא רבותא קמ"ל אף דקיים לפנינו בכור מוחזק שאינו יכול להעביר ממנו חלק בכורתו אפי' לריב"ב מ"מ ע"י אמירתו על אחר שהוא בכור מעביר בכורתו ממנו. וסיפא קמ"ל אף שאין בכור מוחזק לפנינו רק שמוחזקין בזה שאינו בכור כגון שמוחזקין בבתו שהיא בכורה או בבנו שמת בלא זרע שהיה בכור (ולדעת הרמב"ן בפיה"ת אפי' הניח הבכור בנים יכול להעביר מהם חלק בכורת אביהם ע"ש) דיכול להוריש לא' מבניו פי שנים לריב"ב אפ"ה ע"י אמירתו שהוא בכור אינו נאמן. אבל באמת דרך התנאים בכזה להחליף הלשונות כמו בפסחים (ל"ז ב') המעיסה כו' החליטה כו' ועי' שבת (צ"ב ב') ובתוס' שם ד"ה תברא ובגה"ש שם. ועי' ב"מ (מ"א):
+**שם ת"ר היו מוחזקין בו שהוא בכור כו' היו מוחזקין בו שאינו בכור כו' רישא ר"י וסיפא רבנן.** (הגה' שבגליון בשם רש"ל הוא שבוש לפי הגי' שלפנינו ואיננה אלא לגי' רשב"ם) נראה דרישא רבותא קמ"ל אף דקיים לפנינו בכור מוחזק שאינו יכול להעביר ממנו חלק בכורתו אפי' לריב"ב מ"מ ע"י אמירתו על אחר שהוא בכור מעביר בכורתו ממנו. וסיפא קמ"ל אף שאין בכור מוחזק לפנינו רק שמוחזקין בזה שאינו בכור כגון שמוחזקין בבתו שהיא בכורה או בבנו שמת בלא זרע שהיה בכור (ולדעת הרמב"ן בפיה"ת אפי' הניח הבכור בנים יכול להעביר מהם חלק בכורת אביהם ע"ש) דיכול להוריש לא' מבניו פי שנים לריב"ב אפ"ה ע"י אמירתו שהוא בכור אינו נאמן. אבל באמת דרך התנאים בכזה להחליף הלשונות כמו בפסחים (ל"ז ב') המעיסה כו' החליטה כו' ועי' שבת (צ"ב ב') ובתוס' שם ד"ה תברא ובגה"ש שם. ועי' ב"מ (מ"א):
 
 
 ###### Rashash on Bava Batra 127b:3
@@ -8972,7 +8972,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:3)
 
 
-**ר"ש ד"ה כך נאמן. לאחר שגרשתיה החזרתיה כו'.**ופי' הנ"י כגון שאומר שוגג הייתי כו' דבמזיד א"נ דאין אדם משים עצמו רשע. וגם י"ל דזה ידוע שנשא גרושה והוא אומר דזה נולד ממנה. אבל אין לומר דהא דאין אדם משים עצמו רשע הוא מטעם דאדם קרוב אצל עצמו והכא חזינן דהתורה האמינתו על בנו אף שהוא קרוב אליו. דהא ביבמות אמרי' דאם יש לבן בנים שוב א"נ אפי' על בנו ע"ש בתוס'. ועוד דלדבריו רשע הוא ופסול לעדות וע"ד שאמר ר' יהודה ביבמות שם לדעת רנב"י שם:
+**ר"ש ד"ה כך נאמן. לאחר שגרשתיה החזרתיה כו'.** ופי' הנ"י כגון שאומר שוגג הייתי כו' דבמזיד א"נ דאין אדם משים עצמו רשע. וגם י"ל דזה ידוע שנשא גרושה והוא אומר דזה נולד ממנה. אבל אין לומר דהא דאין אדם משים עצמו רשע הוא מטעם דאדם קרוב אצל עצמו והכא חזינן דהתורה האמינתו על בנו אף שהוא קרוב אליו. דהא ביבמות אמרי' דאם יש לבן בנים שוב א"נ אפי' על בנו ע"ש בתוס'. ועוד דלדבריו רשע הוא ופסול לעדות וע"ד שאמר ר' יהודה ביבמות שם לדעת רנב"י שם:
 
 
 ###### Rashash on Bava Batra 127b:4
@@ -8980,7 +8980,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:4)
 
 
-**ר"ש ד"ה לר"מ דאמר. על מנת שאתגייר כו'.**ט"ס הוא וצ"ל לאחר שאתגייר ועמש"כ ברפ"ג דב"מ בפרש"י:
+**ר"ש ד"ה לר"מ דאמר. על מנת שאתגייר כו'.** ט"ס הוא וצ"ל לאחר שאתגייר ועמש"כ ברפ"ג דב"מ בפרש"י:
 
 
 ###### Rashash on Bava Batra 127b:5
@@ -8988,7 +8988,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/127b:5)
 
 
-**תד"ה כך. ההוא דאתא לקמיה דרבי יהודה.**כצ"ל:
+**תד"ה כך. ההוא דאתא לקמיה דרבי יהודה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 127b:6
@@ -9007,7 +9007,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:1)
 
 
-**ר"ש ד"ה אתה נתתו לי. או בעבד שלא ראה כו'.**עי' בנ"י ובפרש"י שם:
+**ר"ש ד"ה אתה נתתו לי. או בעבד שלא ראה כו'.** עי' בנ"י ובפרש"י שם:
 
 
 ###### Rashash on Bava Batra 128a:2
@@ -9015,7 +9015,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:2)
 
 
-**ר"ש ד"ה רצונך. דקי"ל אין נשבעין על העבדים כו'.**משמע אפי' שבועת היסת וכ"מ לקמי' בד"ה אינו יכול. אבל התוס' לעיל (ל"ג) ד"ה מיגו הוכיחו שאינו כן:
+**ר"ש ד"ה רצונך. דקי"ל אין נשבעין על העבדים כו'.** משמע אפי' שבועת היסת וכ"מ לקמי' בד"ה אינו יכול. אבל התוס' לעיל (ל"ג) ד"ה מיגו הוכיחו שאינו כן:
 
 
 ###### Rashash on Bava Batra 128a:3
@@ -9023,7 +9023,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:3)
 
 
-**ר"ש ד"ה נאמן עלי אבא. אבא פסול מה"ת לדוניני כו'.**כצ"ל:
+**ר"ש ד"ה נאמן עלי אבא. אבא פסול מה"ת לדוניני כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 128a:4
@@ -9031,7 +9031,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:4)
 
 
-**ר"ש ד"ה שלשה רועי בקר. ורועי צאן לא נקט משום כו'.**וק"ק לפ"ז איך הס"ד בסנהדרין (כ"ה ב') לאתויי ראיה מכאן דרועה בהמה גסה ג"כ פסול. ואפי' למאי דדחי שם לא קאמר דיקא נמי מהא דלא תני רועי צאן:
+**ר"ש ד"ה שלשה רועי בקר. ורועי צאן לא נקט משום כו'.** וק"ק לפ"ז איך הס"ד בסנהדרין (כ"ה ב') לאתויי ראיה מכאן דרועה בהמה גסה ג"כ פסול. ואפי' למאי דדחי שם לא קאמר דיקא נמי מהא דלא תני רועי צאן:
 
 
 ###### Rashash on Bava Batra 128a:5
@@ -9039,7 +9039,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:5)
 
 
-**ר"ש ד"ה גובין מן העבדים. בע"ח שמת כו'.**קרי בע"ח להלוה ובסמוך כ' דאין בע"ח סומך כו' ור"ל המלוה ועמש"כ בב"ק (ל"ג):
+**ר"ש ד"ה גובין מן העבדים. בע"ח שמת כו'.** קרי בע"ח להלוה ובסמוך כ' דאין בע"ח סומך כו' ור"ל המלוה ועמש"כ בב"ק (ל"ג):
 
 
 ###### Rashash on Bava Batra 128a:6
@@ -9047,7 +9047,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:6)
 
 
-ר"ש ד"ה **ונתחרש. א"נ נשתתק כו'.**וכמו ביבמות (ק"ד ב') במשנה החרש כו' ואמרי' שם בגמרא לפי שאינן בואמר ואמרה:
+ר"ש ד"ה **ונתחרש. א"נ נשתתק כו'.** וכמו ביבמות (ק"ד ב') במשנה החרש כו' ואמרי' שם בגמרא לפי שאינן בואמר ואמרה:
 
 
 ###### Rashash on Bava Batra 128a:7
@@ -9055,7 +9055,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128a:7)
 
 
-**ר"ש ד"ה ומתה בתו. וכגון שאין לו בנים כו'.**לכאורה שנה משנתו כר"י שם דל"ה כוותיה. אח"ז מצאתי לגה"ש שהרגיש עליו בזה. אולם עי' בערכין שם ובתד"ה עד שלא נעשה ותראה שהדין עמו:
+**ר"ש ד"ה ומתה בתו. וכגון שאין לו בנים כו'.** לכאורה שנה משנתו כר"י שם דל"ה כוותיה. אח"ז מצאתי לגה"ש שהרגיש עליו בזה. אולם עי' בערכין שם ובתד"ה עד שלא נעשה ותראה שהדין עמו:
 
 
 
@@ -9066,7 +9066,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:1)
 
 
-**ר"ש ד"ה תיובתא דכולהו. והכא קא פסיל כולהו עדיות מדהדר כו'.**לכאורה יל"פ דדייק מדכייל ליה בהדי הנך וקרי להו פסולין משמע דאפי' יוכל לכוון עדותו יש בו פיסול וכמו שדחה לעיל ד"ה ונתחרש פי' הא"נ מטעם זה. אבל ק"ל מאי פריך דילמא הא מני ר' יהודה דפוטר סומא מכל המצות והדינין בב"ק (פ"ז). דלכאורה נראה דמפני זה פריך בערכין שם לר' יהודה מהך ברייתא משום דלא אתיא אלא כוותיה:
+**ר"ש ד"ה תיובתא דכולהו. והכא קא פסיל כולהו עדיות מדהדר כו'.** לכאורה יל"פ דדייק מדכייל ליה בהדי הנך וקרי להו פסולין משמע דאפי' יוכל לכוון עדותו יש בו פיסול וכמו שדחה לעיל ד"ה ונתחרש פי' הא"נ מטעם זה. אבל ק"ל מאי פריך דילמא הא מני ר' יהודה דפוטר סומא מכל המצות והדינין בב"ק (פ"ז). דלכאורה נראה דמפני זה פריך בערכין שם לר' יהודה מהך ברייתא משום דלא אתיא אלא כוותיה:
 
 
 ###### Rashash on Bava Batra 128b:2
@@ -9074,7 +9074,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:2)
 
 
-**ר"ש ד"ה נאמן. דאלת"ה ה"ל לר"י למימר הכי כל בכור כו'.**כצ"ל:
+**ר"ש ד"ה נאמן. דאלת"ה ה"ל לר"י למימר הכי כל בכור כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 128b:3
@@ -9082,7 +9082,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:3)
 
 
-**ר"ש ד"ה האומר תטול אשתי. א"נ לבר מכתובתה כו'.**וקמ"ל דתיטול הוא לשון מתנה ולא לשון ירושה עי' נ"י:
+**ר"ש ד"ה האומר תטול אשתי. א"נ לבר מכתובתה כו'.** וקמ"ל דתיטול הוא לשון מתנה ולא לשון ירושה עי' נ"י:
 
 
 ###### Rashash on Bava Batra 128b:4
@@ -9090,7 +9090,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:4)
 
 
-**תד"ה אבל. אירתותי מירתת כו' טעמא משום דמירתת כו'.**כצ"ל:
+**תד"ה אבל. אירתותי מירתת כו' טעמא משום דמירתת כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 128b:5
@@ -9098,7 +9098,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/128b:5)
 
 
-**בא"ד והגידו לו דעתן תו ליכא כו'.**כצ"ל בלא ו':
+**בא"ד והגידו לו דעתן תו ליכא כו'.** כצ"ל בלא ו':
 
 
 
@@ -9117,7 +9117,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129a:2)
 
 
-**תד"ה אי. כדפי' בקונטרס דשלישי בראשון כשר ולא ממעט כו'.**כצ"ל:
+**תד"ה אי. כדפי' בקונטרס דשלישי בראשון כשר ולא ממעט כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 129a:3
@@ -9141,7 +9141,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129a:5)
 
 
-**ר"ש ד"ה וריש לקיש. אבל אם אמר כו' ותנתן להם שדה פלוני ופלוני ויירשום כו'.**כצ"ל:
+**ר"ש ד"ה וריש לקיש. אבל אם אמר כו' ותנתן להם שדה פלוני ופלוני ויירשום כו'.** כצ"ל:
 
 
 
@@ -9160,7 +9160,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:2)
 
 
-**ר"ש ד"ה הוא מותיב כו'. ואם מתו יירש א' כו'.**כצ"ל:
+**ר"ש ד"ה הוא מותיב כו'. ואם מתו יירש א' כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 129b:3
@@ -9168,7 +9168,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:3)
 
 
-**ר"ש ד"ה לא קשיא. והאי דקאמר ר"ל לא קנה כו' האי דלשון ירושה כו'.**כצ"ל:
+**ר"ש ד"ה לא קשיא. והאי דקאמר ר"ל לא קנה כו' האי דלשון ירושה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 129b:4
@@ -9176,7 +9176,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:4)
 
 
-**ר"ש ד"ה והלכתא כו'. ויש שמספקא ליה כו'.**כצ"ל:
+**ר"ש ד"ה והלכתא כו'. ויש שמספקא ליה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 129b:5
@@ -9184,7 +9184,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:5)
 
 
-**ר"ש ד"ה לבר מעובד כוכבים. כדאמרינן נמי במס' ע"ז שקץ כו'.**הוא שם (מ"ו):
+**ר"ש ד"ה לבר מעובד כוכבים. כדאמרינן נמי במס' ע"ז שקץ כו'.** הוא שם (מ"ו):
 
 
 ###### Rashash on Bava Batra 129b:6
@@ -9192,7 +9192,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/129b:6)
 
 
-**תד"ה חוץ. ויש לדחות דאם ימסרנו כו'.**כצ"ל:
+**תד"ה חוץ. ויש לדחות דאם ימסרנו כו'.** כצ"ל:
 
 
 
@@ -9211,7 +9211,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:2)
 
 
-**גמרא וכן א"ר הל' כריב"ב וא"ר מ"ט כו'.**כצ"ל בו' כמו בסוכה (מ"ו) ובש"מ:
+**גמרא וכן א"ר הל' כריב"ב וא"ר מ"ט כו'.** כצ"ל בו' כמו בסוכה (מ"ו) ובש"מ:
 
 
 ###### Rashash on Bava Batra 130a:3
@@ -9219,7 +9219,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:3)
 
 
-**ר"ש ד"ה טעמא. דהוה מתנה כו' דקמוריש לאחר כו'.**כצ"ל:
+**ר"ש ד"ה טעמא. דהוה מתנה כו' דקמוריש לאחר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 130a:4
@@ -9227,7 +9227,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:4)
 
 
-**ר"ש ד"ה וכי תימא**(בסופו). הואיל ואין ראוי ליורשו עד שתמות בתו ואחיו. לפ"ז נ"ל דאף אם אמר אחיו יירשנו במקום שתי בנות ל"א כלום דהא א"ר ליורשו עד שימותו שתיהן. וכן לבת במקום שני בנים. ובזה א"ש דבבן אמר בין הבנים וכן בבת בין הבנות דמשמע אפי' טובא ובאחר אומר במקום בת וכן בבת במקום בן דמשמע במקום בת יחידה ובן יחיד. אבל עיקר פירושו דחוק דאין במשמע ראוי ליורשו אחר מיתת אחד דוקא. ולע"ד נל"פ דכינוי דליורשו אינו מוסב על המצוה אלא על היורש דקאי קמן שמעביר ממנו הנחלה:
+**ר"ש ד"ה וכי תימא** (בסופו). הואיל ואין ראוי ליורשו עד שתמות בתו ואחיו. לפ"ז נ"ל דאף אם אמר אחיו יירשנו במקום שתי בנות ל"א כלום דהא א"ר ליורשו עד שימותו שתיהן. וכן לבת במקום שני בנים. ובזה א"ש דבבן אמר בין הבנים וכן בבת בין הבנות דמשמע אפי' טובא ובאחר אומר במקום בת וכן בבת במקום בן דמשמע במקום בת יחידה ובן יחיד. אבל עיקר פירושו דחוק דאין במשמע ראוי ליורשו אחר מיתת אחד דוקא. ולע"ד נל"פ דכינוי דליורשו אינו מוסב על המצוה אלא על היורש דקאי קמן שמעביר ממנו הנחלה:
 
 
 ###### Rashash on Bava Batra 130a:5
@@ -9235,7 +9235,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:5)
 
 
-**ר"ש ד"ה ומשנינן וד"ה ומתניתין רבנן**צ"ל ד"א:
+**ר"ש ד"ה ומשנינן וד"ה ומתניתין רבנן** צ"ל ד"א:
 
 
 ###### Rashash on Bava Batra 130a:6
@@ -9243,7 +9243,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:6)
 
 
-**ר"ש ד"ה ואב"א. והכי קתני האומר כו' לא"כ שריבב"א כו' אבל אמר על מי שא"ר ליורשו כו'.**מפרש דמביא מאמר ריב"ב לראיה על אחר במקום בת דלא"כ. והגמרא אומרת דהוא לראיה על הדיוק דבת במקום בנות כו' דבריו קיימין:
+**ר"ש ד"ה ואב"א. והכי קתני האומר כו' לא"כ שריבב"א כו' אבל אמר על מי שא"ר ליורשו כו'.** מפרש דמביא מאמר ריב"ב לראיה על אחר במקום בת דלא"כ. והגמרא אומרת דהוא לראיה על הדיוק דבת במקום בנות כו' דבריו קיימין:
 
 
 ###### Rashash on Bava Batra 130a:7
@@ -9251,7 +9251,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130a:7)
 
 
-**ר"ש ד"ה הלכה כריב"ב. ולעיל נמי הכי אמרינן כו'.**הוא בדף (קכ"ח ב'):
+**ר"ש ד"ה הלכה כריב"ב. ולעיל נמי הכי אמרינן כו'.** הוא בדף (קכ"ח ב'):
 
 
 
@@ -9270,7 +9270,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:2)
 
 
-**שם אר"ז אר"א אר"ח א"ר ינאי אמר רבי הלכה כריב"ב.**כן הגיה הב"ח וכ"ה ברשב"ם לקמן בדף הסמוך בד"ה ושמע מינה ושם ע"ב בד"ה לעולם. וצע"ק דבב"מ (פ"ה ב') משמע דר"ח גדול מר' ינאי דקאמר שם ור' ינאי אצל ר' חנינא:
+**שם אר"ז אר"א אר"ח א"ר ינאי אמר רבי הלכה כריב"ב.** כן הגיה הב"ח וכ"ה ברשב"ם לקמן בדף הסמוך בד"ה ושמע מינה ושם ע"ב בד"ה לעולם. וצע"ק דבב"מ (פ"ה ב') משמע דר"ח גדול מר' ינאי דקאמר שם ור' ינאי אצל ר' חנינא:
 
 
 ###### Rashash on Bava Batra 130b:3
@@ -9278,7 +9278,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:3)
 
 
-**ר"ש ד"ה עד שיאמרו לו כו'. דכיון ששאל ע"י מעשה ואינן יודעין כו'.**כצ"ל:
+**ר"ש ד"ה עד שיאמרו לו כו'. דכיון ששאל ע"י מעשה ואינן יודעין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 130b:4
@@ -9286,7 +9286,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:4)
 
 
-**בא"ד ר' אליעזר אומר ד' נשים כו'.**כצ"ל ביו"ד:
+**בא"ד ר' אליעזר אומר ד' נשים כו'.** כצ"ל ביו"ד:
 
 
 ###### Rashash on Bava Batra 130b:5
@@ -9302,7 +9302,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:6)
 
 
-**בא"ד כמו שסדרן ר"א עד שיאמר לו הל"מ.**כצ"ל:
+**בא"ד כמו שסדרן ר"א עד שיאמר לו הל"מ.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 130b:7
@@ -9310,7 +9310,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/130b:7)
 
 
-**ר"ש ד"ה בטרפות. שחתך הבשר עד העצם כשרה כו'.**ע"ש דמוכח להדיא דאף אם נחתך גם העצם כשרה. ונ"ל להגיה עם העצם:
+**ר"ש ד"ה בטרפות. שחתך הבשר עד העצם כשרה כו'.** ע"ש דמוכח להדיא דאף אם נחתך גם העצם כשרה. ונ"ל להגיה עם העצם:
 
 
 
@@ -9329,7 +9329,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131a:2)
 
 
-**ר"ש ד"ה שהוא תנאי ב"ד**(בסופו). והיה לכם לשנות משנתכם כד"ה ולא אליבא דיחידאה. ואע"ג דרבי פסק להדיא כוותיה מ"מ טוב יותר לאוקמי מתני' כד"ה כ"כ לקמן בסוף הסוגיא. וכה"ג כתבו התוס' בגיטין (י"ג) ד"ה והא ולקמן (קמ"ט ב) ד"ה דקא. אך ק"ק הא דק"ל יחידאה דהרי גם ראב"ע לקמן כוותיה אזלא כדפי' הרשב"ם שם וכן פרש"י בכתובות. וחכמים דיבנה משמע ג"כ דהסכימו עמו בזה. ובאמת אין הכרח לפרש כן בדראב"ע דאפי' אם תנן יסבון אין להם בחייו:
+**ר"ש ד"ה שהוא תנאי ב"ד** (בסופו). והיה לכם לשנות משנתכם כד"ה ולא אליבא דיחידאה. ואע"ג דרבי פסק להדיא כוותיה מ"מ טוב יותר לאוקמי מתני' כד"ה כ"כ לקמן בסוף הסוגיא. וכה"ג כתבו התוס' בגיטין (י"ג) ד"ה והא ולקמן (קמ"ט ב) ד"ה דקא. אך ק"ק הא דק"ל יחידאה דהרי גם ראב"ע לקמן כוותיה אזלא כדפי' הרשב"ם שם וכן פרש"י בכתובות. וחכמים דיבנה משמע ג"כ דהסכימו עמו בזה. ובאמת אין הכרח לפרש כן בדראב"ע דאפי' אם תנן יסבון אין להם בחייו:
 
 
 ###### Rashash on Bava Batra 131a:3
@@ -9337,7 +9337,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131a:3)
 
 
-**ר"ש ד"ה וא"ל רבי יסבון תנן. ואם מכר לאחר מכן הוי טרפא כו'.**כצ"ל:
+**ר"ש ד"ה וא"ל רבי יסבון תנן. ואם מכר לאחר מכן הוי טרפא כו'.** כצ"ל:
 
 
 
@@ -9348,7 +9348,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:1)
 
 
-**ר"ש ד"ה לעולם. דקכתיב בה ירתין כו' ומיהו בעיא דרבא כו'.**כצ"ל:
+**ר"ש ד"ה לעולם. דקכתיב בה ירתין כו' ומיהו בעיא דרבא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 131b:2
@@ -9356,7 +9356,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:2)
 
 
-**ר"ש ד"ה הכותב כל נכסיו לאשתו. לא עשאה אלא אפטרופא.**כצ"ל:
+**ר"ש ד"ה הכותב כל נכסיו לאשתו. לא עשאה אלא אפטרופא.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 131b:3
@@ -9364,7 +9364,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:3)
 
 
-**בא"ד וכן הא דתנן התם כו' דרבא בעי עלה נמי כו'.**כצ"ל:
+**בא"ד וכן הא דתנן התם כו' דרבא בעי עלה נמי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 131b:4
@@ -9380,7 +9380,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:5)
 
 
-**ר"ש ד"ה ה"ג. כדאמרינן בכתובות**(ק"ג) ואת לרבות כו'. כצ"ל:
+**ר"ש ד"ה ה"ג. כדאמרינן בכתובות** (ק"ג) ואת לרבות כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 131b:6
@@ -9388,7 +9388,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/131b:6)
 
 
-**ר"ש ד"ה פשיטא בנו ואחר**(בסופו). ואם אין לו אחין כו' דל"ל משום אפטרופסות כו'. תימה דכיון שאין לו אחין א"כ ממ"נ הנכסים שלו. ואין לומר דנ"מ לענין מזונות האשה דאם כוון לשם מתנה אבדה מזונותיה דאין מוציאין למזון האשה מנכסים משועבדים. דהא מסקינן לקמן דממתנת שכיב מרע מפקינן. וצ"ל דמיירי בקנין ומהיום (ועי' שו"ע חו"מ סי' רמ"ו ס"ז ובסמ"ע) וכה"ג ע"כ איירי האי עובדא דתלתא לברת כו' דלקמן (קל"ב ב') ע"ש בפי' הרשב"ם:
+**ר"ש ד"ה פשיטא בנו ואחר** (בסופו). ואם אין לו אחין כו' דל"ל משום אפטרופסות כו'. תימה דכיון שאין לו אחין א"כ ממ"נ הנכסים שלו. ואין לומר דנ"מ לענין מזונות האשה דאם כוון לשם מתנה אבדה מזונותיה דאין מוציאין למזון האשה מנכסים משועבדים. דהא מסקינן לקמן דממתנת שכיב מרע מפקינן. וצ"ל דמיירי בקנין ומהיום (ועי' שו"ע חו"מ סי' רמ"ו ס"ז ובסמ"ע) וכה"ג ע"כ איירי האי עובדא דתלתא לברת כו' דלקמן (קל"ב ב') ע"ש בפי' הרשב"ם:
 
 
 ###### Rashash on Bava Batra 131b:7
@@ -9423,7 +9423,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132a:3)
 
 
-**ר"ש ד"ה בעי רבא בבריא. א"נ מהיום ולאחר מיתה כו' דאי משום כבודה הא קאי הוא כו'.**ואי משום כבודה לאחר מיתתו למה מיהר לתתה מהיום:
+**ר"ש ד"ה בעי רבא בבריא. א"נ מהיום ולאחר מיתה כו' דאי משום כבודה הא קאי הוא כו'.** ואי משום כבודה לאחר מיתתו למה מיהר לתתה מהיום:
 
 
 ###### Rashash on Bava Batra 132a:4
@@ -9431,7 +9431,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132a:4)
 
 
-**ר"ש ד"ה גובה. ומיהו האי דקתני למחצה כו' בזו ואצ"ל זו מיפרשה.**לכאורה יל"פ כאן דר"ל מחצה או שליש או רביע ישאר לו כמו בר"פ המקבל דכ"ע יהבי בתילתא ואזיל איהו ויהביה בריבעא ועי' תוס' שם:
+**ר"ש ד"ה גובה. ומיהו האי דקתני למחצה כו' בזו ואצ"ל זו מיפרשה.** לכאורה יל"פ כאן דר"ל מחצה או שליש או רביע ישאר לו כמו בר"פ המקבל דכ"ע יהבי בתילתא ואזיל איהו ויהביה בריבעא ועי' תוס' שם:
 
 
 ###### Rashash on Bava Batra 132a:5
@@ -9439,7 +9439,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132a:5)
 
 
-**ר"ש ד"ה אמר רב. והפסידה כתובתה אם לא כו'.**כצ"ל:
+**ר"ש ד"ה אמר רב. והפסידה כתובתה אם לא כו'.** כצ"ל:
 
 
 
@@ -9450,7 +9450,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132b:1)
 
 
-**גמרא תנן רי"א אם קבלה כו' מכלל דת"ק כו'.**עד סופה ובפי' רשב"ם ותוס'. ועי' בסוגיא דביצה (ל"א):
+**גמרא תנן רי"א אם קבלה כו' מכלל דת"ק כו'.** עד סופה ובפי' רשב"ם ותוס'. ועי' בסוגיא דביצה (ל"א):
 
 
 ###### Rashash on Bava Batra 132b:2
@@ -9458,7 +9458,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/132b:2)
 
 
-**ר"ש ד"ה מכלל. דהכי הוה להו לתרוצי כו'.**כצ"ל:
+**ר"ש ד"ה מכלל. דהכי הוה להו לתרוצי כו'.** כצ"ל:
 
 
 
@@ -9480,7 +9480,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:1)
 
 
-**ר"ש ד"ה לגזבר. ויקחנה לאבני אפוד.**בערוך ערך מרגל מביא דעל וישפה תרגם ירושלמי מרגליתא. והוא באבני חושן:
+**ר"ש ד"ה לגזבר. ויקחנה לאבני אפוד.** בערוך ערך מרגל מביא דעל וישפה תרגם ירושלמי מרגליתא. והוא באבני חושן:
 
 
 ###### Rashash on Bava Batra 133b:2
@@ -9488,7 +9488,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:2)
 
 
-**ר"ש ד"ה בי עבורי אחסנתא. ואפי' להרבות כו'.**לכאורה תימה מנליה זה דלישנא דמתני' והניח את בניו משמע שהניחם בלא ירושה כלל. אך י"ל דלרבותא דמה שעשה עשוי נקיט כן. תדע דבהא דנקיט לאחרים ע"כ צ"ל כן. אמנם בי עבורי משמע שמעביר הכל כמו בלישנא דקרא והעברתם את נחלתו לבתו. וכתובת בנין דכרין ועישור נכסי דבנות דתקינו רבנן יוכיחו. אולם בכתובות (ר"ד נ"ג) מוכח כדבריו:
+**ר"ש ד"ה בי עבורי אחסנתא. ואפי' להרבות כו'.** לכאורה תימה מנליה זה דלישנא דמתני' והניח את בניו משמע שהניחם בלא ירושה כלל. אך י"ל דלרבותא דמה שעשה עשוי נקיט כן. תדע דבהא דנקיט לאחרים ע"כ צ"ל כן. אמנם בי עבורי משמע שמעביר הכל כמו בלישנא דקרא והעברתם את נחלתו לבתו. וכתובת בנין דכרין ועישור נכסי דבנות דתקינו רבנן יוכיחו. אולם בכתובות (ר"ד נ"ג) מוכח כדבריו:
 
 
 ###### Rashash on Bava Batra 133b:3
@@ -9496,7 +9496,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:3)
 
 
-**תד"ה עיליתא. עלת נקפת בכד.**כצ"ל:
+**תד"ה עיליתא. עלת נקפת בכד.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 133b:4
@@ -9504,7 +9504,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/133b:4)
 
 
-**ר"ש ד"ה במקלו. והוי כמו שהפקיד לך כו'.**ר"ל כיון דהמתנה בטלה א"כ המה ישארו אצלך בתורת פקדון ע"מ כו':
+**ר"ש ד"ה במקלו. והוי כמו שהפקיד לך כו'.** ר"ל כיון דהמתנה בטלה א"כ המה ישארו אצלך בתורת פקדון ע"מ כו':
 
 
 
@@ -9515,7 +9515,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134a:1)
 
 
-**ר"ש ד"ה תקופות. מולד הלבנה.**ורש"י בסוכה פי' חשבון הילוך חמה ולבנה. ועי' רש"א בח"א:
+**ר"ש ד"ה תקופות. מולד הלבנה.** ורש"י בסוכה פי' חשבון הילוך חמה ולבנה. ועי' רש"א בח"א:
 
 
 ###### Rashash on Bava Batra 134a:2
@@ -9550,7 +9550,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134b:3)
 
 
-**ר"ש ד"ה מנפח. כאדם שמנפח קש כו' ומשליכו לאבוד כלומר כזה הרוח כו'.**פתח בקש וסיים ברוח:
+**ר"ש ד"ה מנפח. כאדם שמנפח קש כו' ומשליכו לאבוד כלומר כזה הרוח כו'.** פתח בקש וסיים ברוח:
 
 
 ###### Rashash on Bava Batra 134b:4
@@ -9558,7 +9558,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134b:4)
 
 
-**ר"ש ד"ה איבעיא להו. כלומר הא פשיטא לן.**כצ"ל:
+**ר"ש ד"ה איבעיא להו. כלומר הא פשיטא לן.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 134b:5
@@ -9566,7 +9566,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/134b:5)
 
 
-**תד"ה אזל**(בסופו). דיכול להיות שיש לו בן. הלשון אינו מדויק דהל"ל דזהו בנו:
+**תד"ה אזל** (בסופו). דיכול להיות שיש לו בן. הלשון אינו מדויק דהל"ל דזהו בנו:
 
 
 
@@ -9585,7 +9585,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135a:2)
 
 
-**ר"ש ד"ה ההוא דהוה כו'. והיו לו אחין כו'.**לפמש"כ לעיל ד"ה הכא "חזקה בעלמא בלא עדים" משמע דבאיכא עדים דאית ליה אחי אינו נאמן לומר זה בני במיגו דאי בעי פטר לה בגיטא. א"כ גם באומר גרשתיה אף למאי דס"ד דרבא דבזה נמי אמרינן האי מיגו לא ליהני אלא במוחזק לן לבד והכי הל"ל ואיתחזיק באחין:
+**ר"ש ד"ה ההוא דהוה כו'. והיו לו אחין כו'.** לפמש"כ לעיל ד"ה הכא "חזקה בעלמא בלא עדים" משמע דבאיכא עדים דאית ליה אחי אינו נאמן לומר זה בני במיגו דאי בעי פטר לה בגיטא. א"כ גם באומר גרשתיה אף למאי דס"ד דרבא דבזה נמי אמרינן האי מיגו לא ליהני אלא במוחזק לן לבד והכי הל"ל ואיתחזיק באחין:
 
 
 ###### Rashash on Bava Batra 135a:3
@@ -9593,7 +9593,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135a:3)
 
 
-**ר"ש ד"ה ואנן אשינויי כו'. דאם גירשה קלא ה"ל למילתא כדאמרינן כו'.**הוא שם בדף (כ"ג) אבל מסיק שם דעבידי אינשי דמגרשי בצינעא:
+**ר"ש ד"ה ואנן אשינויי כו'. דאם גירשה קלא ה"ל למילתא כדאמרינן כו'.** הוא שם בדף (כ"ג) אבל מסיק שם דעבידי אינשי דמגרשי בצינעא:
 
 
 ###### Rashash on Bava Batra 135a:4
@@ -9601,7 +9601,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135a:4)
 
 
-**ר"ש ד"ה ועוד האמר כו'. ואע"ג דמוחזק לן באחי נאמן כו' ומ"ל לשקר כדאמרי' כו'.**משם אין ראיה דהכא הוה החזקה היפך אמירתו. ואולי ס"ל דגם שם על ההוא דאמר זה בני היינו מוחזקין בו שאינו בנו. אולם יש ראיה ברורה מאוקימתא דאביי בקדושין (ס"ד) לברייתא דר"נ ע"ש. וע"ש ברא"ש. ודברי הנ"י בריש הסוגיא כאן צ"ע ועי' לח"מ ברפ"ג מהל' יבום:
+**ר"ש ד"ה ועוד האמר כו'. ואע"ג דמוחזק לן באחי נאמן כו' ומ"ל לשקר כדאמרי' כו'.** משם אין ראיה דהכא הוה החזקה היפך אמירתו. ואולי ס"ל דגם שם על ההוא דאמר זה בני היינו מוחזקין בו שאינו בנו. אולם יש ראיה ברורה מאוקימתא דאביי בקדושין (ס"ד) לברייתא דר"נ ע"ש. וע"ש ברא"ש. ודברי הנ"י בריש הסוגיא כאן צ"ע ועי' לח"מ ברפ"ג מהל' יבום:
 
 
 ###### Rashash on Bava Batra 135a:5
@@ -9628,7 +9628,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135b:2)
 
 
-**שם ש"מ שאמר כתבו כו' אין כותבין ונותנין כו'.**ועי' בפי' הרשב"ם. וה"ה אפי' כתבו מחייו אין נותנין לאחר מיתה עי' שו"ע סי' ר"נ סי"ח:
+**שם ש"מ שאמר כתבו כו' אין כותבין ונותנין כו'.** ועי' בפי' הרשב"ם. וה"ה אפי' כתבו מחייו אין נותנין לאחר מיתה עי' שו"ע סי' ר"נ סי"ח:
 
 
 ###### Rashash on Bava Batra 135b:3
@@ -9636,7 +9636,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135b:3)
 
 
-**ר"ש ד"ה ואיזו היא מתנת בריא כו'**(בסופו). ואחר מיתה היאך אדם יכול ליתן אחרי שמת ונקבר. מה שהוסיף ונקבר ל"י כוונתו. אולם לשון חכמים הוא כן אין הבעל יורש את אשתו בקבר כו' לעיל (קי"ד ב') הרי מת והרי קברו כו' לקמן (קנ"ג ב') ועי' לקמן (קל"ז) מתנת שכ"מ מאימתי קנה כו'. ועמש"כ לקמן (קמ"ב ב'):
+**ר"ש ד"ה ואיזו היא מתנת בריא כו'** (בסופו). ואחר מיתה היאך אדם יכול ליתן אחרי שמת ונקבר. מה שהוסיף ונקבר ל"י כוונתו. אולם לשון חכמים הוא כן אין הבעל יורש את אשתו בקבר כו' לעיל (קי"ד ב') הרי מת והרי קברו כו' לקמן (קנ"ג ב') ועי' לקמן (קל"ז) מתנת שכ"מ מאימתי קנה כו'. ועמש"כ לקמן (קמ"ב ב'):
 
 
 ###### Rashash on Bava Batra 135b:4
@@ -9644,7 +9644,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/135b:4)
 
 
-**תד"ה כל. והשתא הא דקתני מתנה היינו מהיום כו'.**כצ"ל:
+**תד"ה כל. והשתא הא דקתני מתנה היינו מהיום כו'.** כצ"ל:
 
 
 
@@ -9655,7 +9655,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136a:1)
 
 
-**ר"ש ד"ה גט ואינו גט. ואם פשטה ידה כו' צריכה גט משניהם.**משמע דבעודו חי קאמר. ותימה דאפי' אי ודאי תנאה הוה מ"מ דילמא לא מיית ולא הוה גט:
+**ר"ש ד"ה גט ואינו גט. ואם פשטה ידה כו' צריכה גט משניהם.** משמע דבעודו חי קאמר. ותימה דאפי' אי ודאי תנאה הוה מ"מ דילמא לא מיית ולא הוה גט:
 
 
 ###### Rashash on Bava Batra 136a:2
@@ -9663,7 +9663,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136a:2)
 
 
-**ר"ש ד"ה מוכיח עליו. לגבי גט אשה הואיל ואין בו דבר קנין כו' משום חומרא דעריות.**ארכביה אתרי ריכשי. ולשון הרא"ש משמע דהם תרי טעמי:
+**ר"ש ד"ה מוכיח עליו. לגבי גט אשה הואיל ואין בו דבר קנין כו' משום חומרא דעריות.** ארכביה אתרי ריכשי. ולשון הרא"ש משמע דהם תרי טעמי:
 
 
 
@@ -9674,7 +9674,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136b:1)
 
 
-**תד"ה ריו"ח. א"נ התם כו' לא הוי אלא מדרבנן ולא הוי כקנין הגוף כו'.**כצ"ל. ומה שבינתיים נראה למחוק:
+**תד"ה ריו"ח. א"נ התם כו' לא הוי אלא מדרבנן ולא הוי כקנין הגוף כו'.** כצ"ל. ומה שבינתיים נראה למחוק:
 
 
 ###### Rashash on Bava Batra 136b:2
@@ -9682,7 +9682,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136b:2)
 
 
-**תד"ה לא קנה. משום דבמיתת הבן נפלו נכסים לפני בנו ממילא.**כצ"ל ור"ל אע"פ דא"י למכור משום קנין פירות דאביו מ"מ ירושה דממילא היא חלה עלייהו. ומלקמן נראה למחוק מלת ממילא:
+**תד"ה לא קנה. משום דבמיתת הבן נפלו נכסים לפני בנו ממילא.** כצ"ל ור"ל אע"פ דא"י למכור משום קנין פירות דאביו מ"מ ירושה דממילא היא חלה עלייהו. ומלקמן נראה למחוק מלת ממילא:
 
 
 ###### Rashash on Bava Batra 136b:3
@@ -9690,7 +9690,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/136b:3)
 
 
-**תד"ה מביא. ונראה שתקנו מדרבנן להביא משום קנין פירות.**לכאורה קשה א"כ מאי פריך לעיל (פ"א ב') מ"ט דר"מ באילן אחד כו' ואיצטריך לשנויי דספוקי מספקא להו נימא דרבנן הוא שתקנו משום קנין פירות לחוד וביותר קשה דלרבנן באילן אחד אינו מביא כל עיקר כמש"כ בריש בכורים מהתוספתא ואמאי דהא מ"מ יש לו קנין פירות ובמש"כ התוס' לעיל (כ"ז) ד"ה לא יתיישבו כ"ז ע"ש:
+**תד"ה מביא. ונראה שתקנו מדרבנן להביא משום קנין פירות.** לכאורה קשה א"כ מאי פריך לעיל (פ"א ב') מ"ט דר"מ באילן אחד כו' ואיצטריך לשנויי דספוקי מספקא להו נימא דרבנן הוא שתקנו משום קנין פירות לחוד וביותר קשה דלרבנן באילן אחד אינו מביא כל עיקר כמש"כ בריש בכורים מהתוספתא ואמאי דהא מ"מ יש לו קנין פירות ובמש"כ התוס' לעיל (כ"ז) ד"ה לא יתיישבו כ"ז ע"ש:
 
 
 
@@ -9701,7 +9701,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137a:1)
 
 
-**ר"ש ד"ה דתניא כו'. ור"ש ס"ל כקנין הגוף דמי כו' ואנא ס"ל כר"ש והיינו דפסיק ריו"ח כר"ש.**לכאורה יקשה א"כ למאי איצטריך למיפסק כוותיה הא כבר אשמע לן בב' מקומות דק"פ כקנין הגוף. אבל באמת הא דר"ש עדיפא דהא במתניתין מכר האב אינו מכור וכמש"כ בגליון התוס'. ואם נאמר דאחריך אינו מועיל כלום צ"ל דהחילוק הוא דבדינא דמשנה הוא משום דאבא לגבי בריה אחולי אחיל:
+**ר"ש ד"ה דתניא כו'. ור"ש ס"ל כקנין הגוף דמי כו' ואנא ס"ל כר"ש והיינו דפסיק ריו"ח כר"ש.** לכאורה יקשה א"כ למאי איצטריך למיפסק כוותיה הא כבר אשמע לן בב' מקומות דק"פ כקנין הגוף. אבל באמת הא דר"ש עדיפא דהא במתניתין מכר האב אינו מכור וכמש"כ בגליון התוס'. ואם נאמר דאחריך אינו מועיל כלום צ"ל דהחילוק הוא דבדינא דמשנה הוא משום דאבא לגבי בריה אחולי אחיל:
 
 
 ###### Rashash on Bava Batra 137a:2
@@ -9725,7 +9725,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137a:4)
 
 
-**ר"ש ד"ה ה"ג בה"ג. דסתם אדם כו' אינו רוצה להוציא כו' עד שתגמר מיתתו.**לכאורה כאן גם בלא נתינתו יזכה השני עם גמר מיתתו. ואולי מיירי שנתנן עם שאר נכסיו שלו וכיון דבשלו נתכוון לאחר גמר מיתתו אמרי' דהני נכסי ג"כ נתן על כוונה זו:
+**ר"ש ד"ה ה"ג בה"ג. דסתם אדם כו' אינו רוצה להוציא כו' עד שתגמר מיתתו.** לכאורה כאן גם בלא נתינתו יזכה השני עם גמר מיתתו. ואולי מיירי שנתנן עם שאר נכסיו שלו וכיון דבשלו נתכוון לאחר גמר מיתתו אמרי' דהני נכסי ג"כ נתן על כוונה זו:
 
 
 
@@ -9736,7 +9736,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:1)
 
 
-**ר"ש ד"ה שקנו אתרוג**(בסופו). או שכבר יצאו כו'. לכאורה הא מיירי הכא ביו"ט ראשון כדכ' לקמן וא"כ צריכין לו עוד לשאר הימים. ואפשר דר"ל דימצאו להשיג בשאלה:
+**ר"ש ד"ה שקנו אתרוג** (בסופו). או שכבר יצאו כו'. לכאורה הא מיירי הכא ביו"ט ראשון כדכ' לקמן וא"כ צריכין לו עוד לשאר הימים. ואפשר דר"ל דימצאו להשיג בשאלה:
 
 
 ###### Rashash on Bava Batra 137b:2
@@ -9744,7 +9744,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:2)
 
 
-**ר"ש ד"ה ואם לאו ל"י. דאע"ג דדרשינן כו' בגדיהם כו'.**כצ"ל:
+**ר"ש ד"ה ואם לאו ל"י. דאע"ג דדרשינן כו' בגדיהם כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 137b:3
@@ -9760,7 +9760,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:4)
 
 
-**ר"ש ד"ה ואם לאו**(בסופו). וגבי מי ששמע שמת בנו כו' בפ' מי שמת. ואיתא ג"כ לעיל (קל"ב):
+**ר"ש ד"ה ואם לאו** (בסופו). וגבי מי ששמע שמת בנו כו' בפ' מי שמת. ואיתא ג"כ לעיל (קל"ב):
 
 
 ###### Rashash on Bava Batra 137b:5
@@ -9768,7 +9768,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:5)
 
 
-**ר"ש ד"ה אקנייה לבנו. דבעי שישתייר כו'.**כצ"ל. ומש"כ קצת וכ"כ לעיל אינו מובן דהרי הוא רוצה דאחריו יהיו כולן לשני ולכן לכתחלה אינו רשאי הראשון למכור אפי' מקצתן:
+**ר"ש ד"ה אקנייה לבנו. דבעי שישתייר כו'.** כצ"ל. ומש"כ קצת וכ"כ לעיל אינו מובן דהרי הוא רוצה דאחריו יהיו כולן לשני ולכן לכתחלה אינו רשאי הראשון למכור אפי' מקצתן:
 
 
 ###### Rashash on Bava Batra 137b:6
@@ -9776,7 +9776,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:6)
 
 
-**ר"ש ד"ה ה"ז מוקדש ומוחזר. ואף לא שומר.**ר"ל שומר שכר אבל שומר חנם מיהא הוי מדחייב בפשיעה ועמל"מ פ"ג מהל' זכייה ה"י:
+**ר"ש ד"ה ה"ז מוקדש ומוחזר. ואף לא שומר.** ר"ל שומר שכר אבל שומר חנם מיהא הוי מדחייב בפשיעה ועמל"מ פ"ג מהל' זכייה ה"י:
 
 
 ###### Rashash on Bava Batra 137b:7
@@ -9792,7 +9792,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/137b:8)
 
 
-**תד"ה לא. ע"מ שתחזירי לי את הנייר מגורשת.**כצ"ל:
+**תד"ה לא. ע"מ שתחזירי לי את הנייר מגורשת.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 137b:9
@@ -9843,7 +9843,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/138a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/138a:5)
 
 
-**ר"ש ד"ה אם יצא עליו שט"ח. א"נ כו' הלכך כו' גובה בע"ח מהן כו'.**ר"ל אפי' בע"ח בלא שטר דאמרי' לקמן (קל"ט) וכן מסקינן בשלהי מכלתין דמלוה ע"פ גובה מהיורשין ואין גובה מהלקוחות וה"ה ממקבלי מתנה כדאיתא בשו"ע ר"ס קי"א:
+**ר"ש ד"ה אם יצא עליו שט"ח. א"נ כו' הלכך כו' גובה בע"ח מהן כו'.** ר"ל אפי' בע"ח בלא שטר דאמרי' לקמן (קל"ט) וכן מסקינן בשלהי מכלתין דמלוה ע"פ גובה מהיורשין ואין גובה מהלקוחות וה"ה ממקבלי מתנה כדאיתא בשו"ע ר"ס קי"א:
 
 
 
@@ -9854,7 +9854,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/138b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/138b:1)
 
 
-**ר"ש ד"ה שאין צריך. והא דאמרן הא מני ר"ע כו' אלא משום כו'.**כה"ג כ' התוס' בסנהדרין (נ' ב') ד"ה כשהוא ועמש"כ שם:
+**ר"ש ד"ה שאין צריך. והא דאמרן הא מני ר"ע כו' אלא משום כו'.** כה"ג כ' התוס' בסנהדרין (נ' ב') ד"ה כשהוא ועמש"כ שם:
 
 
 ###### Rashash on Bava Batra 138b:2
@@ -9862,7 +9862,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/138b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/138b:2)
 
 
-**ר"ש ד"ה ומשני בי דינא. כיון דחליצה ומיאונין בג' כו'.**הן במיאונין פסקינן ביבמות (ק"ז ב') דכשרה בשנים. אולם למש"כ התוס' שם בד"ה הלכה א"ש:
+**ר"ש ד"ה ומשני בי דינא. כיון דחליצה ומיאונין בג' כו'.** הן במיאונין פסקינן ביבמות (ק"ז ב') דכשרה בשנים. אולם למש"כ התוס' שם בד"ה הלכה א"ש:
 
 
 
@@ -9892,7 +9892,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/139b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/139b:1)
 
 
-**תד"ה גבי. כיון דאית ליה אינה חוזרת כו'.**כצ"ל:
+**תד"ה גבי. כיון דאית ליה אינה חוזרת כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 139b:2
@@ -9924,7 +9924,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/139b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/139b:5)
 
 
-**תד"ה והבנות יזונו. מה שהזכיר רשב"ם כו' פרנסה (אי נמי) [אין נראה] לריב"ן כו'.**נראה דמ"מ כסות ולבוש שנצרכות עד שתבגרן ודאי דהוו בכלל מזונות וכמש"כ הר"ן בכתובות פרק נערה על הא דתנן התם נישאת כו' וחייב במזונותיה ע"ש וכמו אלמנה דלא תנן בה אלא ומיתזנא ואפ"ה גם כסות בכלל כדאיתא בשו"ע אה"ע ר"ס צ"ד. ואע"ג דבכ"מ אינן בכלל מזונות כמו במתניתין דס"פ דלעיל וכן בכתובות (מ"ח) וזנין ומפרנסין את אשתו:
+**תד"ה והבנות יזונו. מה שהזכיר רשב"ם כו' פרנסה (אי נמי) [אין נראה] לריב"ן כו'.** נראה דמ"מ כסות ולבוש שנצרכות עד שתבגרן ודאי דהוו בכלל מזונות וכמש"כ הר"ן בכתובות פרק נערה על הא דתנן התם נישאת כו' וחייב במזונותיה ע"ש וכמו אלמנה דלא תנן בה אלא ומיתזנא ואפ"ה גם כסות בכלל כדאיתא בשו"ע אה"ע ר"ס צ"ד. ואע"ג דבכ"מ אינן בכלל מזונות כמו במתניתין דס"פ דלעיל וכן בכתובות (מ"ח) וזנין ומפרנסין את אשתו:
 
 
 ###### Rashash on Bava Batra 139b:6
@@ -9932,7 +9932,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/139b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/139b:6)
 
 
-**תד"ה אר"ג**(בסופו). אלא שמתמיה על התקנה שתקנו בנכסים מועטין. כצ"ל:
+**תד"ה אר"ג** (בסופו). אלא שמתמיה על התקנה שתקנו בנכסים מועטין. כצ"ל:
 
 
 
@@ -9959,7 +9959,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:3)
 
 
-**ר"ש ד"ה אלמנתו מהו. או דלמא כו' לא ממעטא כו' ומוציאין מה"נ לבנות כו'.**נ"ל משום דזה דומה לדינים המבוארים בשו"ע חו"מ סי' ע"ג סעיף י' ע"ש. וה"נ כיון שהאלמנה קיימת ואולי לא תינסב לאלתר וא"כ לא יספיקו למזונותיהן עד שיבגרו לכן יכולות לתבוע בב"ד שישלשו הנכסים בעדן מעכשיו ועי' ברא"ש מש"כ במתניתין. ודלא כמהרש"ל שהביא הש"ך שם ס"ק ל"ד שמחלק בכגון זה. והא"נ שכ' הרשב"ם בסוף דבריו שיזונו שלשתן יחד הוא כדעת החולקין שהביא הש"ך שם או כחילוק מהרש"ל:
+**ר"ש ד"ה אלמנתו מהו. או דלמא כו' לא ממעטא כו' ומוציאין מה"נ לבנות כו'.** נ"ל משום דזה דומה לדינים המבוארים בשו"ע חו"מ סי' ע"ג סעיף י' ע"ש. וה"נ כיון שהאלמנה קיימת ואולי לא תינסב לאלתר וא"כ לא יספיקו למזונותיהן עד שיבגרו לכן יכולות לתבוע בב"ד שישלשו הנכסים בעדן מעכשיו ועי' ברא"ש מש"כ במתניתין. ודלא כמהרש"ל שהביא הש"ך שם ס"ק ל"ד שמחלק בכגון זה. והא"נ שכ' הרשב"ם בסוף דבריו שיזונו שלשתן יחד הוא כדעת החולקין שהביא הש"ך שם או כחילוק מהרש"ל:
 
 
 ###### Rashash on Bava Batra 140a:4
@@ -9967,7 +9967,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:4)
 
 
-**ר"ש ד"ה לא ממעטא**(בסופו). ואותה הבת תיזון עמהם. כצ"ל דר"ל עם הבנים:
+**ר"ש ד"ה לא ממעטא** (בסופו). ואותה הבת תיזון עמהם. כצ"ל דר"ל עם הבנים:
 
 
 ###### Rashash on Bava Batra 140a:5
@@ -9975,7 +9975,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:5)
 
 
-**תד"ה יתומים. והשתא א"ש דבכל ענין משמע דפשיט דמועטין כו'.**כצ"ל:
+**תד"ה יתומים. והשתא א"ש דבכל ענין משמע דפשיט דמועטין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 140a:6
@@ -9991,7 +9991,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:7)
 
 
-**תד"ה מה. וקשיא דא"כ כו' והכא אזלינן בתר מיעקרא.**כצ"ל כדלקמן והוא לשון עקירה. אבל ק"ל על קושייתם דהכא לא מיעקרא עיקר תקנתא דהא הבנות יזונו עכ"פ. והא לא ק"ל דהא הכא והתם אזלינן בתר הרבייה. דהא הכא לא קאמר אלא מטעם שקדמו ומכרו כו':
+**תד"ה מה. וקשיא דא"כ כו' והכא אזלינן בתר מיעקרא.** כצ"ל כדלקמן והוא לשון עקירה. אבל ק"ל על קושייתם דהכא לא מיעקרא עיקר תקנתא דהא הבנות יזונו עכ"פ. והא לא ק"ל דהא הכא והתם אזלינן בתר הרבייה. דהא הכא לא קאמר אלא מטעם שקדמו ומכרו כו':
 
 
 ###### Rashash on Bava Batra 140a:8
@@ -9999,7 +9999,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:8)
 
 
-**תד"ה מי. ומאי קאמר נמי ב"ח כו' בת נמי כו' ואי מתה נמי ל"ל כו'.**נ"ל דואי מתה כו' צ"ל קודם לומאי קאמר נמי ב"ח כו' כסדר האיבעיות:
+**תד"ה מי. ומאי קאמר נמי ב"ח כו' בת נמי כו' ואי מתה נמי ל"ל כו'.** נ"ל דואי מתה כו' צ"ל קודם לומאי קאמר נמי ב"ח כו' כסדר האיבעיות:
 
 
 ###### Rashash on Bava Batra 140a:9
@@ -10007,7 +10007,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140a:9)
 
 
-**בסה"ד**(בע"ב) ופעמים שהאלמנה דוחה את הבנות ע"י הבנים כו'. צ"ע מהא דכתובות ספ"י דבכה"ג איתא שם דחוזרין חלילה וע"ש בגמרא במימרא דאביי:
+**בסה"ד** (בע"ב) ופעמים שהאלמנה דוחה את הבנות ע"י הבנים כו'. צ"ע מהא דכתובות ספ"י דבכה"ג איתא שם דחוזרין חלילה וע"ש בגמרא במימרא דאביי:
 
 
 
@@ -10018,7 +10018,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:1)
 
 
-**גמרא אלמנתו ובת איזו**(כ"נ דצ"ל) מהן קודמת. ופי' התוס' דהיינו דוקא בשיש בנים. ונ"ל דהך בעי' היא ג"כ באת"ל דאלמנה ממעטת כאינך בעיות להך לישנא. ולהכי לל"ק דהוויין באת"ל דלא ממעטא לא נקט להך בעיא:
+**גמרא אלמנתו ובת איזו** (כ"נ דצ"ל) מהן קודמת. ופי' התוס' דהיינו דוקא בשיש בנים. ונ"ל דהך בעי' היא ג"כ באת"ל דאלמנה ממעטת כאינך בעיות להך לישנא. ולהכי לל"ק דהוויין באת"ל דלא ממעטא לא נקט להך בעיא:
 
 
 ###### Rashash on Bava Batra 140b:2
@@ -10034,7 +10034,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:3)
 
 
-**ר"ש במשנה ד"ה הזכרים**(בסופו). אע"פ שגם הנה ידחוהו. ובפי' לגמרא מסיים אצל הזכרים. ור"ל דהנה יאמרו לו לנו לא ניתן מזונות רק בעדינו לך אצל הזכרים שיתנו לך. וכשישוב אליהם לתבוע רק מזונות ג"כ ידחוהו לאמר בריה אתה:
+**ר"ש במשנה ד"ה הזכרים** (בסופו). אע"פ שגם הנה ידחוהו. ובפי' לגמרא מסיים אצל הזכרים. ור"ל דהנה יאמרו לו לנו לא ניתן מזונות רק בעדינו לך אצל הזכרים שיתנו לך. וכשישוב אליהם לתבוע רק מזונות ג"כ ידחוהו לאמר בריה אתה:
 
 
 ###### Rashash on Bava Batra 140b:4
@@ -10042,7 +10042,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:4)
 
 
-**ר"ש ד"ה האומר. ומצוה לקיים דברי המת.**לכאורה לפ"ז מאי פריך לקמן לר"ה דאמר המזכה לעובר לא קנה ממתניתין. ועי' לקמן (קמ"ט) תד"ה דקא:
+**ר"ש ד"ה האומר. ומצוה לקיים דברי המת.** לכאורה לפ"ז מאי פריך לקמן לר"ה דאמר המזכה לעובר לא קנה ממתניתין. ועי' לקמן (קמ"ט) תד"ה דקא:
 
 
 ###### Rashash on Bava Batra 140b:5
@@ -10058,7 +10058,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:6)
 
 
-**ר"ש ד"ה ואם אין שם יורש. לא נפיק מכלל בן אין לו עיין עליו כו'.**ק"ק דהא לעיל (קט"ו) דדרשינן ליה על בן הבן ובת הבן כו' הוא אפי' במקום שיש בן או בת וכאן הוא דוקא אם אינם וי"ל:
+**ר"ש ד"ה ואם אין שם יורש. לא נפיק מכלל בן אין לו עיין עליו כו'.** ק"ק דהא לעיל (קט"ו) דדרשינן ליה על בן הבן ובת הבן כו' הוא אפי' במקום שיש בן או בת וכאן הוא דוקא אם אינם וי"ל:
 
 
 ###### Rashash on Bava Batra 140b:7
@@ -10066,7 +10066,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:7)
 
 
-**ר"ש ד"ה והא קתני סיפא. וה"ה לענין ירושה.**לישנא קטיעא היא דה"ל למינקט גם מזונות:
+**ר"ש ד"ה והא קתני סיפא. וה"ה לענין ירושה.** לישנא קטיעא היא דה"ל למינקט גם מזונות:
 
 
 ###### Rashash on Bava Batra 140b:8
@@ -10074,7 +10074,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/140b:8)
 
 
-**ר"ש ד"ה רבא אמר. וסיפא כו' ע"כ דוחין אותו ואין לו קאמר.**וכ"כ לקמן בד"ה בשלמא. עליו תשאר תמיהת התוס' לקמן בד"ה ולטעמיך שהרי כאן מפורש בהדיא מועטין:
+**ר"ש ד"ה רבא אמר. וסיפא כו' ע"כ דוחין אותו ואין לו קאמר.** וכ"כ לקמן בד"ה בשלמא. עליו תשאר תמיהת התוס' לקמן בד"ה ולטעמיך שהרי כאן מפורש בהדיא מועטין:
 
 
 
@@ -10133,7 +10133,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141a:7)
 
 
-**תד"ה אלא. והא דקאמר התם עלה בגמרא אפי' בקדושת אימא כו'.**כצ"ל והוא בתמורה (כ"ה):
+**תד"ה אלא. והא דקאמר התם עלה בגמרא אפי' בקדושת אימא כו'.** כצ"ל והוא בתמורה (כ"ה):
 
 
 ###### Rashash on Bava Batra 141a:8
@@ -10141,7 +10141,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141a:8)
 
 
-**בא"ד בהוייתן הם קדושים.**כצ"ל בבי"ת וכן לקמן:
+**בא"ד בהוייתן הם קדושים.** כצ"ל בבי"ת וכן לקמן:
 
 
 ###### Rashash on Bava Batra 141a:9
@@ -10157,7 +10157,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141a:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141a:10)
 
 
-**בא"ד ואפשר דאביי סבר הכי ועוד דאם איתא כו'.**כ"נ דצ"ל:
+**בא"ד ואפשר דאביי סבר הכי ועוד דאם איתא כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 141a:11
@@ -10184,7 +10184,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:1)
 
 
-**גמרא דאמר נמי אם זכר ונקבה נמי יטול**(פי' ולא אמר כמה) ופריך מנה (פי' איך מצית למימר דכוונתו היתה רק למנה) אלא למעוטי מאי (פי' וע"כ היתה כוונתו דיטול בעד כ"א מנה) ומשני למעוטי נפל:
+**גמרא דאמר נמי אם זכר ונקבה נמי יטול** (פי' ולא אמר כמה) ופריך מנה (פי' איך מצית למימר דכוונתו היתה רק למנה) אלא למעוטי מאי (פי' וע"כ היתה כוונתו דיטול בעד כ"א מנה) ומשני למעוטי נפל:
 
 
 ###### Rashash on Bava Batra 141b:2
@@ -10192,7 +10192,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:2)
 
 
-**ר"ש ד"ה אימור דשמעת ליה. האשה הנקנית לו ה"ה בעולם כו'.**משמע דמחלק בדבר הנקנה אם הוא בעולם אם לאו וכמו שהעתיק בדבר כו' בבי"ת. ובאמת הדבר הנקנה אמרינן בעלמא דאפי' אינו בעולם כלל קני לר"מ עי' תוס' יבמות (צ"ג ב') ד"ה לאחר ובגיטין (י"ג ב') ד"ה לדבר וצ"ע:
+**ר"ש ד"ה אימור דשמעת ליה. האשה הנקנית לו ה"ה בעולם כו'.** משמע דמחלק בדבר הנקנה אם הוא בעולם אם לאו וכמו שהעתיק בדבר כו' בבי"ת. ובאמת הדבר הנקנה אמרינן בעלמא דאפי' אינו בעולם כלל קני לר"מ עי' תוס' יבמות (צ"ג ב') ד"ה לאחר ובגיטין (י"ג ב') ד"ה לדבר וצ"ע:
 
 
 ###### Rashash on Bava Batra 141b:3
@@ -10208,7 +10208,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:4)
 
 
-**תד"ה נכסי. אע"ג דאמר לקמן ש"מ שאמר הלואתי כו'.**ר"ל ואמר שם ר"פ הואיל ויורש יורשה. וא"כ מאי קאמר הכא שאני ירושה הבאה מאליה. ומש"כ דאם איתא בבריא בקנין ש"מ ובריא שוין ר"ל דתרוייהו קנו רק זה בקנין וזה אף שלא בקנין וא"כ מאי פריך שם מזה להא דאר"נ ש"מ שאמר ידור כו' לא"כ הלא התם ליתא בבריא אפי' בקנין:
+**תד"ה נכסי. אע"ג דאמר לקמן ש"מ שאמר הלואתי כו'.** ר"ל ואמר שם ר"פ הואיל ויורש יורשה. וא"כ מאי קאמר הכא שאני ירושה הבאה מאליה. ומש"כ דאם איתא בבריא בקנין ש"מ ובריא שוין ר"ל דתרוייהו קנו רק זה בקנין וזה אף שלא בקנין וא"כ מאי פריך שם מזה להא דאר"נ ש"מ שאמר ידור כו' לא"כ הלא התם ליתא בבריא אפי' בקנין:
 
 
 ###### Rashash on Bava Batra 141b:5
@@ -10216,7 +10216,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/141b:5)
 
 
-**תד"ה ולימא. תימה כו' דבלשון מתנה מועיל.**לכאורה ה"נ דדוקא לריב"ב דקאמר על מי שראוי ליורשו דבריו קיימין וקס"ד דעובר נקרא ראוי ליורשו כשיוולד כפי' רשב"ם אבל לרבנן הוה כשאר מזכה לעובר דלא קנה:
+**תד"ה ולימא. תימה כו' דבלשון מתנה מועיל.** לכאורה ה"נ דדוקא לריב"ב דקאמר על מי שראוי ליורשו דבריו קיימין וקס"ד דעובר נקרא ראוי ליורשו כשיוולד כפי' רשב"ם אבל לרבנן הוה כשאר מזכה לעובר דלא קנה:
 
 
 
@@ -10243,7 +10243,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/142b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/142b:3)
 
 
-**ר"ש**ברה"ע להנחיל ממונו לאחיו מן האב. הוא דבור חדש ציון על הא דאיתא בגמרא ואין הבן כו' להנחיל לאחין מן האב:
+**ר"ש** ברה"ע להנחיל ממונו לאחיו מן האב. הוא דבור חדש ציון על הא דאיתא בגמרא ואין הבן כו' להנחיל לאחין מן האב:
 
 
 ###### Rashash on Bava Batra 142b:4
@@ -10251,7 +10251,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/142b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/142b:4)
 
 
-**תד"ה דהוא. היינו דוקא כששחטה כו' שאז כו' כדאמרי' בפ"ק דערכין.**זה מפורש שם בגמרא להדיא. והגהת הגרי"פ שייכא לקמן על כדמשמע כו':
+**תד"ה דהוא. היינו דוקא כששחטה כו' שאז כו' כדאמרי' בפ"ק דערכין.** זה מפורש שם בגמרא להדיא. והגהת הגרי"פ שייכא לקמן על כדמשמע כו':
 
 
 
@@ -10262,7 +10262,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143a:1)
 
 
-**גמרא וליקט אחד כלכלה של תאנים.**כצ"ל:
+**גמרא וליקט אחד כלכלה של תאנים.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 143a:2
@@ -10313,7 +10313,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143b:3)
 
 
-**תד"ה ואם. משמע שר"ל שאינו משביח אלא מחלקו כו'.**ולעד"נ מלשון הרשב"ם שכ' מחלקינו משמע דר"ל שנקח על שכירות פועלים מתפוסת הבית ע"ח חלק שלנו ולכן הוה כמו שבחו מחמת עצמן ולעולם ששבח כל הנכסים וכל השבח שלהן:
+**תד"ה ואם. משמע שר"ל שאינו משביח אלא מחלקו כו'.** ולעד"נ מלשון הרשב"ם שכ' מחלקינו משמע דר"ל שנקח על שכירות פועלים מתפוסת הבית ע"ח חלק שלנו ולכן הוה כמו שבחו מחמת עצמן ולעולם ששבח כל הנכסים וכל השבח שלהן:
 
 
 ###### Rashash on Bava Batra 143b:4
@@ -10321,7 +10321,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143b:4)
 
 
-**בא"ד ועוד אם כו' מה היו יכולים לתבוע.**כצ"ל:
+**בא"ד ועוד אם כו' מה היו יכולים לתבוע.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 143b:5
@@ -10329,7 +10329,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/143b:5)
 
 
-**בא"ד אם מגיע חלק האחר לחלקו כו'.**כצ"ל ברי"ש:
+**בא"ד אם מגיע חלק האחר לחלקו כו'.** כצ"ל ברי"ש:
 
 
 
@@ -10356,7 +10356,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/144a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/144a:3)
 
 
-**ר"ש ד"ה באשה יורשת. פירשה לעצמה לא פירשה השבח לאמצע ואלמנה כו'.**לפמש"כ המהרש"א בתד"ה באשה בא"ד שהוא מפרש הסיפא לענין אלמנה כו' ע"ש. נ"ל שאינו גורס ברישא השביחה לאמצע ומפרש וכן האשה כו' דינה כדין בנים בין בסתם בין במפרשת ואם אמרה כו' דסיפא הוא דין בפ"ע וקאי על סתם אלמנה שאינה יורשת וזה שכ' ואלמנה שאמרה בב"ד כו' הוא פי' על הסיפא וכוונת אמירתה ראו מה שהניח לי בעלי היינו לכתובתה וא"כ תובעת כתובתה ולזה א"ש גי' התוס' בדבריו דשוב אין לה מזונות והתוס' שלא הבינו כן דבריו לכן כתבו וא"נ לרשב"א:
+**ר"ש ד"ה באשה יורשת. פירשה לעצמה לא פירשה השבח לאמצע ואלמנה כו'.** לפמש"כ המהרש"א בתד"ה באשה בא"ד שהוא מפרש הסיפא לענין אלמנה כו' ע"ש. נ"ל שאינו גורס ברישא השביחה לאמצע ומפרש וכן האשה כו' דינה כדין בנים בין בסתם בין במפרשת ואם אמרה כו' דסיפא הוא דין בפ"ע וקאי על סתם אלמנה שאינה יורשת וזה שכ' ואלמנה שאמרה בב"ד כו' הוא פי' על הסיפא וכוונת אמירתה ראו מה שהניח לי בעלי היינו לכתובתה וא"כ תובעת כתובתה ולזה א"ש גי' התוס' בדבריו דשוב אין לה מזונות והתוס' שלא הבינו כן דבריו לכן כתבו וא"נ לרשב"א:
 
 
 ###### Rashash on Bava Batra 144a:4
@@ -10364,7 +10364,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/144a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/144a:4)
 
 
-**תד"ה באשה. שאז יורשין בני ראובן ובת שמעון מאביהן.**ר"ל של ראובן ושמעון דהיינו יעקב:
+**תד"ה באשה. שאז יורשין בני ראובן ובת שמעון מאביהן.** ר"ל של ראובן ושמעון דהיינו יעקב:
 
 
 
@@ -10418,7 +10418,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145a:1)
 
 
-**ר"ש ד"ה בככר. היינו כ"ה מנה.**וכ"כ לקמן. ותימה דבבכורות (ה') מבואר דהוא ס' מנה וע"כ ט"ס נפל בו:
+**ר"ש ד"ה בככר. היינו כ"ה מנה.** וכ"כ לקמן. ותימה דבבכורות (ה') מבואר דהוא ס' מנה וע"כ ט"ס נפל בו:
 
 
 ###### Rashash on Bava Batra 145a:2
@@ -10426,7 +10426,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145a:2)
 
 
-**תד"ה ור"י סבר. דבמת הוא יכולה כו'.**כצ"ל או דר"ל דבמת (פי' הוא) היא יכולה כו':
+**תד"ה ור"י סבר. דבמת הוא יכולה כו'.** כצ"ל או דר"ל דבמת (פי' הוא) היא יכולה כו':
 
 
 ###### Rashash on Bava Batra 145a:3
@@ -10442,7 +10442,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145a:4)
 
 
-**תד"ה ור' יוסי. בהמוכר את הבית**(ס"ב ב'). כצ"ל:
+**תד"ה ור' יוסי. בהמוכר את הבית** (ס"ב ב'). כצ"ל:
 
 
 
@@ -10461,7 +10461,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145b:2)
 
 
-**שם עשה עמו בפומבי כו' עשה עמו בבתולה כו'.**נראה דה"ה איפכא כדמוכח מבבא דעשה עמו בשניה וכ"ה ברמב"ם וטור. אלא דאגב אורחא קמ"ל נמי דיש חילוק בין ראשונה לשניה:
+**שם עשה עמו בפומבי כו' עשה עמו בבתולה כו'.** נראה דה"ה איפכא כדמוכח מבבא דעשה עמו בשניה וכ"ה ברמב"ם וטור. אלא דאגב אורחא קמ"ל נמי דיש חילוק בין ראשונה לשניה:
 
 
 ###### Rashash on Bava Batra 145b:3
@@ -10485,7 +10485,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/145b:5)
 
 
-**ר"ש ד"ה דלאו אדעתא. שאם רצה פוחת לו.**נראה דר"ל מן הרבוי אבל מכדי שנתן לו משמע ודאי דאינו פוחת וכדמוכח לקמן:
+**ר"ש ד"ה דלאו אדעתא. שאם רצה פוחת לו.** נראה דר"ל מן הרבוי אבל מכדי שנתן לו משמע ודאי דאינו פוחת וכדמוכח לקמן:
 
 
 
@@ -10504,7 +10504,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:2)
 
 
-**גמרא ואר"י א"ר מעשה כו' שא"ל אשתו כו'.**כצ"ל בו':
+**גמרא ואר"י א"ר מעשה כו' שא"ל אשתו כו'.** כצ"ל בו':
 
 
 ###### Rashash on Bava Batra 146a:3
@@ -10512,7 +10512,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:3)
 
 
-**ר"ש ד"ה ורכב. חמיו**הס"ד ואח"כ מתחיל ד"ח ושתה:
+**ר"ש ד"ה ורכב. חמיו** הס"ד ואח"כ מתחיל ד"ח ושתה:
 
 
 ###### Rashash on Bava Batra 146a:4
@@ -10520,7 +10520,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:4)
 
 
-**ר"ש ד"ה בעי רבא. אם לא בלו בשעת חזרת אותן כו'.**כצ"ל:
+**ר"ש ד"ה בעי רבא. אם לא בלו בשעת חזרת אותן כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 146a:5
@@ -10528,7 +10528,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:5)
 
 
-**ר"ש ד"ה ת"ש סבלונות. אלא רבותא אשמועי' אפי' כשעשויין לבלות כו'.**לגי' המהרש"א נראה דצ"ל אפי' כשאין עשויין להבלות:
+**ר"ש ד"ה ת"ש סבלונות. אלא רבותא אשמועי' אפי' כשעשויין לבלות כו'.** לגי' המהרש"א נראה דצ"ל אפי' כשאין עשויין להבלות:
 
 
 ###### Rashash on Bava Batra 146a:6
@@ -10536,7 +10536,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:6)
 
 
-**ר"ש ד"ה דאי טעין. וטעין יין ושמן חדש שלחתי.**כצ"ל. ומש"כ והדר ליה. אם אינם מודים ליה אין עליהם אלא שבועה. ולא מ"ל אלא במודו במקצת ועל אלו אמרו אין אנו יודעים דמתוך שאיל"מ:
+**ר"ש ד"ה דאי טעין. וטעין יין ושמן חדש שלחתי.** כצ"ל. ומש"כ והדר ליה. אם אינם מודים ליה אין עליהם אלא שבועה. ולא מ"ל אלא במודו במקצת ועל אלו אמרו אין אנו יודעים דמתוך שאיל"מ:
 
 
 ###### Rashash on Bava Batra 146a:7
@@ -10544,7 +10544,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146a:7)
 
 
-**תד"ה סבלונות. היינו עשוין לבלות א"נ**(הוא ר"ת אין נגבין) ובמועטות בעינן (הוא לשון בעיא) דוקא שהן עשוין לבלות. כצ"ל לפי' המהרש"א ע"ש:
+**תד"ה סבלונות. היינו עשוין לבלות א"נ** (הוא ר"ת אין נגבין) ובמועטות בעינן (הוא לשון בעיא) דוקא שהן עשוין לבלות. כצ"ל לפי' המהרש"א ע"ש:
 
 
 ###### Rashash on Bava Batra 146a:8
@@ -10563,7 +10563,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:1)
 
 
-**גמרא אר"ה ברי' דרב יהושע ושמין כו'.**כצ"ל:
+**גמרא אר"ה ברי' דרב יהושע ושמין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 146b:2
@@ -10571,7 +10571,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:2)
 
 
-**ר"ש ד"ה נפלה. ומהכא שמעינן שמי שמתה אשתו מתוך קטטה כו' שוב אינו יורשה.**נ"ל דה"ה שאינו מתאבל עליה דבתרוייהו כתיב לשארו הקרוב אליו. ואף שהפוסקים דחו לפירושו מ"מ לענין אבילות יש לסמוך עליו דהלכה כדברי המיקל באבל [אמנם הק"נ במו"ק אות קס"א מביא בשם רשד"ם ורא"ש דבפוסקים ל"א כלל זה] :
+**ר"ש ד"ה נפלה. ומהכא שמעינן שמי שמתה אשתו מתוך קטטה כו' שוב אינו יורשה.** נ"ל דה"ה שאינו מתאבל עליה דבתרוייהו כתיב לשארו הקרוב אליו. ואף שהפוסקים דחו לפירושו מ"מ לענין אבילות יש לסמוך עליו דהלכה כדברי המיקל באבל [אמנם הק"נ במו"ק אות קס"א מביא בשם רשד"ם ורא"ש דבפוסקים ל"א כלל זה] :
 
 
 ###### Rashash on Bava Batra 146b:3
@@ -10579,7 +10579,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:3)
 
 
-**ר"ש ד"ה סבלונות הדרי. אבל אם פירש כו' ול"ש סבלונות מועטים כדפי' במתניתין.**כצ"ל:
+**ר"ש ד"ה סבלונות הדרי. אבל אם פירש כו' ול"ש סבלונות מועטים כדפי' במתניתין.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 146b:4
@@ -10587,7 +10587,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:4)
 
 
-**ר"ש ד"ה ושמין. וה"נ אמרו כו' דמי עמיר בזול.**לפנינו שם ליתא תיבת בזול. אולם ברי"ף שם איתא. ותימה על הכ"מ רפ"ג מהל' נזקי ממון שלא העיר מגי' הרי"ף והרשב"ם ע"ש:
+**ר"ש ד"ה ושמין. וה"נ אמרו כו' דמי עמיר בזול.** לפנינו שם ליתא תיבת בזול. אולם ברי"ף שם איתא. ותימה על הכ"מ רפ"ג מהל' נזקי ממון שלא העיר מגי' הרי"ף והרשב"ם ע"ש:
 
 
 ###### Rashash on Bava Batra 146b:5
@@ -10595,7 +10595,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/146b:5)
 
 
-**ר"ש ד"ה ש"מ. וה"ה אם חלק על פיו כו'**עד סופו. לכאורה תמוה דהא כאן מיירי בקנין דוקא וכמש"כ לקמן. ומאי שייך אמן של בני רוכל לזה. ונראה דהכא פי' אליבא דאמרוה רבנן דלקמן (קנ"א ב') דמתנת שכ"מ אף במקצת לא בעי קנין ואם עמד אינו חוזר. ולקמן שכ' דמיירי בקנין הוא אליבא דהלכתא כמש"כ כדפסקינן כו'. ונ"ל דגם סוגיית הגמרא דכאן אזלא אליבא דאמרוה רבנן מדקקבעה לקמן עלה דמתניתין מנין למתנת שכ"מ כו' ולהמסקנא דמיירי מתניתין בקנין מאי שייטא מתנת שכ"מ לזה. ומיהו לפי מאי דמשמע לקמן (קמ"ז ב') ברשב"ם ד"ה מודה שמואל דאפי' בקנין מיקרי מתנת שכ"מ. אין ראיה מזה. אולם ק"ל דלמסקנא ליכא דין מתנת שכ"מ בכולה דלא בעי קנין בכולה משניות דמעשה דאמן של בני רוכל מוקי לה לקמן במצוה מחמת מיתה וע"ש במשנה בפי' רשב"ם:
+**ר"ש ד"ה ש"מ. וה"ה אם חלק על פיו כו'** עד סופו. לכאורה תמוה דהא כאן מיירי בקנין דוקא וכמש"כ לקמן. ומאי שייך אמן של בני רוכל לזה. ונראה דהכא פי' אליבא דאמרוה רבנן דלקמן (קנ"א ב') דמתנת שכ"מ אף במקצת לא בעי קנין ואם עמד אינו חוזר. ולקמן שכ' דמיירי בקנין הוא אליבא דהלכתא כמש"כ כדפסקינן כו'. ונ"ל דגם סוגיית הגמרא דכאן אזלא אליבא דאמרוה רבנן מדקקבעה לקמן עלה דמתניתין מנין למתנת שכ"מ כו' ולהמסקנא דמיירי מתניתין בקנין מאי שייטא מתנת שכ"מ לזה. ומיהו לפי מאי דמשמע לקמן (קמ"ז ב') ברשב"ם ד"ה מודה שמואל דאפי' בקנין מיקרי מתנת שכ"מ. אין ראיה מזה. אולם ק"ל דלמסקנא ליכא דין מתנת שכ"מ בכולה דלא בעי קנין בכולה משניות דמעשה דאמן של בני רוכל מוקי לה לקמן במצוה מחמת מיתה וע"ש במשנה בפי' רשב"ם:
 
 
 
@@ -10606,7 +10606,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147a:1)
 
 
-**ר"ש ד"ה שהיא כזו. כרשות הבת.**כצ"ל בכ':
+**ר"ש ד"ה שהיא כזו. כרשות הבת.** כצ"ל בכ':
 
 
 ###### Rashash on Bava Batra 147a:2
@@ -10614,7 +10614,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147a:2)
 
 
-**ר"ש ד"ה ורוח צפונית. מאיר את היום כזהב.**ולעיל (כ"ה ב') פי' בגמרא שמזלת את הזהב:
+**ר"ש ד"ה ורוח צפונית. מאיר את היום כזהב.** ולעיל (כ"ה ב') פי' בגמרא שמזלת את הזהב:
 
 
 ###### Rashash on Bava Batra 147a:3
@@ -10649,7 +10649,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147b:3)
 
 
-**תד"ה המוכר. וא"כ צריכה להחזיר להם כל הדמים.**כצ"ל:
+**תד"ה המוכר. וא"כ צריכה להחזיר להם כל הדמים.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 147b:4
@@ -10657,7 +10657,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147b:4)
 
 
-**בא"ד איך השיאה עצה למחול כתובת אמה.**כצ"ל:
+**בא"ד איך השיאה עצה למחול כתובת אמה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 147b:5
@@ -10673,7 +10673,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/147b:6)
 
 
-**בא"ד ועוד הוה ק"ל כו' למיפרך מגרושה שכתבה ליתן בניסן כו' וזבנה לכתובה מניסן**(כצ"ל) כו' שהרי לא תוכל למחול מה שהפסידתם. תמוה דגם עתה שיוציא את השובר שנכתב מניסן תצטרך לשלם כל מה שנתנו לה הלקוחות. והוא כעין תמיהת מהר"ם על ומיהו ק"ל דלעיל וע"ש במהרש"א שדבריו אינן מוחוורין. ונלפע"ד דהם במחכ"ת לא עמדו על עומק דבריהם כי כוונתם הוא עפ"י מש"כ בב"ק (י"ד ב') בד"ה ש"מ דלמ"ד שעבודא דאורייתא ניזק גובה מלקוחות ועי' בש"ך רסי' תי"ט. ולכן אם תמחול כתובתה לבעל למאן דדאין דינא דגרמי. הלוקח שהוא כמו ניזק גובה מנכסי הבעל שהיה שעבודה עליהם ומחלתו עתה דהוה כמו שמכרה או נתנה לו וזה מכוון מאד בלישנייהו. שהרי לא תוכל למחול ועי' בש"ך סי' ס"ו ס"ק קי"ד. ואף למאי שכ' שם מיהו כו' במחול אפשר כו' מודה כאן כו' דאין קול למאי דעביד היזק בדיבורא. הרי הכא הבעל יודע בשעה שמוחלת לו דמזקת להלוקח ונכון בס"ד:
+**בא"ד ועוד הוה ק"ל כו' למיפרך מגרושה שכתבה ליתן בניסן כו' וזבנה לכתובה מניסן** (כצ"ל) כו' שהרי לא תוכל למחול מה שהפסידתם. תמוה דגם עתה שיוציא את השובר שנכתב מניסן תצטרך לשלם כל מה שנתנו לה הלקוחות. והוא כעין תמיהת מהר"ם על ומיהו ק"ל דלעיל וע"ש במהרש"א שדבריו אינן מוחוורין. ונלפע"ד דהם במחכ"ת לא עמדו על עומק דבריהם כי כוונתם הוא עפ"י מש"כ בב"ק (י"ד ב') בד"ה ש"מ דלמ"ד שעבודא דאורייתא ניזק גובה מלקוחות ועי' בש"ך רסי' תי"ט. ולכן אם תמחול כתובתה לבעל למאן דדאין דינא דגרמי. הלוקח שהוא כמו ניזק גובה מנכסי הבעל שהיה שעבודה עליהם ומחלתו עתה דהוה כמו שמכרה או נתנה לו וזה מכוון מאד בלישנייהו. שהרי לא תוכל למחול ועי' בש"ך סי' ס"ו ס"ק קי"ד. ואף למאי שכ' שם מיהו כו' במחול אפשר כו' מודה כאן כו' דאין קול למאי דעביד היזק בדיבורא. הרי הכא הבעל יודע בשעה שמוחלת לו דמזקת להלוקח ונכון בס"ד:
 
 
 
@@ -10684,7 +10684,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:1)
 
 
-**ר"ש ד"ה במעמד שלשתן. אפ"ה מטבע כו' מהאי טעמא דהלואתי לפלוני.**לכאורה ל"צ לזה דהא נקנית במשיכה:
+**ר"ש ד"ה במעמד שלשתן. אפ"ה מטבע כו' מהאי טעמא דהלואתי לפלוני.** לכאורה ל"צ לזה דהא נקנית במשיכה:
 
 
 ###### Rashash on Bava Batra 148a:2
@@ -10700,7 +10700,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:3)
 
 
-**תד"ה ש"מ**(הא'). דש"מ שהודה קנה כו' מדקני בגר. כצ"ל:
+**תד"ה ש"מ** (הא'). דש"מ שהודה קנה כו' מדקני בגר. כצ"ל:
 
 
 ###### Rashash on Bava Batra 148a:4
@@ -10708,7 +10708,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:4)
 
 
-**תד"ה ש"מ**(הב'). דליתא בבריא שיכול למחול כו' משא"כ בש"מ כדאמר לעיל. ר"ל בדף הסמוך שאמר ר"נ מודה שמואל שאם נתנו במתנת ש"מ דא"י למחלו והמציין טעה:
+**תד"ה ש"מ** (הב'). דליתא בבריא שיכול למחול כו' משא"כ בש"מ כדאמר לעיל. ר"ל בדף הסמוך שאמר ר"נ מודה שמואל שאם נתנו במתנת ש"מ דא"י למחלו והמציין טעה:
 
 
 ###### Rashash on Bava Batra 148a:5
@@ -10716,7 +10716,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:5)
 
 
-**תד"ה איבעיא. ועוד דשיעורא דשיור הוה כדי פרנסתו.**כצ"ל:
+**תד"ה איבעיא. ועוד דשיעורא דשיור הוה כדי פרנסתו.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 148a:6
@@ -10724,7 +10724,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148a:6)
 
 
-**בא"ד ע"כ נראה לר"י דאדלעיל קאי ידור פלוני בבית זה וכו' לא"כ.**כצ"ל:
+**בא"ד ע"כ נראה לר"י דאדלעיל קאי ידור פלוני בבית זה וכו' לא"כ.** כצ"ל:
 
 
 
@@ -10735,7 +10735,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/148b:1)
 
 
-**גמרא ל"א הקדיש כו'**עד תיקו. בגליון נמחק כ"ז בשם רש"ל. וע"ש ותראה שלא כתב אלא דלשון הראשון דהאי בעי' אינו לפי' הרשב"ם ושצריך למחוק גם תיבות ל"א. וכ"ה גי' הרי"ף והרא"ש:
+**גמרא ל"א הקדיש כו'** עד תיקו. בגליון נמחק כ"ז בשם רש"ל. וע"ש ותראה שלא כתב אלא דלשון הראשון דהאי בעי' אינו לפי' הרשב"ם ושצריך למחוק גם תיבות ל"א. וכ"ה גי' הרי"ף והרא"ש:
 
 
 
@@ -10762,7 +10762,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:3)
 
 
-**ר"ש ד"ה אדהכי. ולמדוהו לטעון כן.**ברש"י שברי"ף הגי' לעשות כן:
+**ר"ש ד"ה אדהכי. ולמדוהו לטעון כן.** ברש"י שברי"ף הגי' לעשות כן:
 
 
 ###### Rashash on Bava Batra 149a:4
@@ -10770,7 +10770,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:4)
 
 
-**תד"ה שכ"מ. ונראה לר"י כו' אע"פ שאנו מוחזקים בו שאין לו.**ר"ל וא"כ ע"כ לשם מתנה איכוון ומיירי בגוונא דלא נוכל לומר דשלא להשביע את בניו אמר כגון דאמר תנו עי' לקמן (ס"ד קע"ד) וכ"כ הרמב"ם בפ"ט מהל' זכיה ה"ט ולחנם גמגם המהרש"א בדבריהם:
+**תד"ה שכ"מ. ונראה לר"י כו' אע"פ שאנו מוחזקים בו שאין לו.** ר"ל וא"כ ע"כ לשם מתנה איכוון ומיירי בגוונא דלא נוכל לומר דשלא להשביע את בניו אמר כגון דאמר תנו עי' לקמן (ס"ד קע"ד) וכ"כ הרמב"ם בפ"ט מהל' זכיה ה"ט ולחנם גמגם המהרש"א בדבריהם:
 
 
 ###### Rashash on Bava Batra 149a:5
@@ -10778,7 +10778,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:5)
 
 
-**תד"ה רב מרי. מיהו מה שפי' ר"ש דר"מ בר איסור גיורא כו'.**כצ"ל:
+**תד"ה רב מרי. מיהו מה שפי' ר"ש דר"מ בר איסור גיורא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:6
@@ -10786,7 +10786,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:6)
 
 
-**בא"ד דהא דאמרי' בעלמא ר"מ ברה כו'.**כצ"ל:
+**בא"ד דהא דאמרי' בעלמא ר"מ ברה כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:7
@@ -10802,7 +10802,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:8)
 
 
-**תד"ה מגמר. הלוה מעות מן הגר שנתגיירו בניו כו'.**כצ"ל:
+**תד"ה מגמר. הלוה מעות מן הגר שנתגיירו בניו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:9
@@ -10818,7 +10818,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:10)
 
 
-**בא"ד לכולהו בבי במ' שביעית כו' והלוה מעות מן הגר כו'.**כצ"ל:
+**בא"ד לכולהו בבי במ' שביעית כו' והלוה מעות מן הגר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:11
@@ -10834,7 +10834,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:12](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:12)
 
 
-**בא"ד כי הא דתנו שקל לבני כו'.**כצ"ל:
+**בא"ד כי הא דתנו שקל לבני כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:13
@@ -10842,7 +10842,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:13](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:13)
 
 
-**בא"ד**(ע"ב) וא"ת על הך משנה דגיטין כו' אמר רב עלה בגמרא כו'. כצ"ל ותיבות בספ"ק עם הציון צריך למחוק כי הוא שם בסמוך להמשנה:
+**בא"ד** (ע"ב) וא"ת על הך משנה דגיטין כו' אמר רב עלה בגמרא כו'. כצ"ל ותיבות בספ"ק עם הציון צריך למחוק כי הוא שם בסמוך להמשנה:
 
 
 ###### Rashash on Bava Batra 149a:14
@@ -10850,7 +10850,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:14](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:14)
 
 
-**בא"ד ואע"ג דקיי"ל הכי כדאמר בספ"ק דגיטין.**כצ"ל:
+**בא"ד ואע"ג דקיי"ל הכי כדאמר בספ"ק דגיטין.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:15
@@ -10866,7 +10866,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:16](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:16)
 
 
-**בא"ד ואע"ג דפריך התם עלה דרב והא קיי"ל דברי שכ"מ כו'.**(כ"נ דצ"ל ומלת התם הב' למחוק). וק"ל דנימא משום דאיכא לשנויי עלה וכדמשני התם:
+**בא"ד ואע"ג דפריך התם עלה דרב והא קיי"ל דברי שכ"מ כו'.** (כ"נ דצ"ל ומלת התם הב' למחוק). וק"ל דנימא משום דאיכא לשנויי עלה וכדמשני התם:
 
 
 ###### Rashash on Bava Batra 149a:17
@@ -10874,7 +10874,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:17](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149a:17)
 
 
-**בא"ד ואע"ג שבגמרא כו' גבי הולך מנה לפלוני מצוה לקיים דה"מ קתני סתם ולא קתני זה כו'.**כ"נ דצ"ל:
+**בא"ד ואע"ג שבגמרא כו' גבי הולך מנה לפלוני מצוה לקיים דה"מ קתני סתם ולא קתני זה כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 149a:18
@@ -10909,7 +10909,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:3)
 
 
-**תד"ה שייר**(הא'). ולא פי' איזו כו' כ"ש י"ל גופו כו'. כצ"ל בלא ו':
+**תד"ה שייר** (הא'). ולא פי' איזו כו' כ"ש י"ל גופו כו'. כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 149b:4
@@ -10917,7 +10917,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:4)
 
 
-**בא"ד ובגמרת א"י בפ"ג דפאה ר' יוסי כו' לא עשה כלום.**כצ"ל בלא ווי"ן:
+**בא"ד ובגמרת א"י בפ"ג דפאה ר' יוסי כו' לא עשה כלום.** כצ"ל בלא ווי"ן:
 
 
 ###### Rashash on Bava Batra 149b:5
@@ -10933,7 +10933,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:6)
 
 
-**בא"ד זכות בשטר שכתב בו שיור כו'.**כצ"ל:
+**בא"ד זכות בשטר שכתב בו שיור כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 149b:7
@@ -10941,7 +10941,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:7)
 
 
-**בא"ד וכי בשביל שהזכיר מה שמוציא יש לו להיות פחות דכש"כ שהוא בן חורין משאומר סתם כו'.**כ"נ דצ"ל:
+**בא"ד וכי בשביל שהזכיר מה שמוציא יש לו להיות פחות דכש"כ שהוא בן חורין משאומר סתם כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 149b:8
@@ -10949,7 +10949,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/149b:8)
 
 
-**תד"ה שייר**(הב') מכלל דרבנן כו' דלא פלגינן דיבורא ומדהדר בנכסים הדר נמי בעבד א"נ מדשייר בנכסים כו'. לפ"ז לכאורה לא א"ש מה דרצה רבינא לפשוט מזה לקמן דעבדא כמטלטלי דמי. וצריך לדחוק ולומר דאי כמקרקעי דמי אפי' אי לא פלגינן דיבורא מ"מ שאר לשון כל נכסי בשלימות על הקרקעי והעבד:
+**תד"ה שייר** (הב') מכלל דרבנן כו' דלא פלגינן דיבורא ומדהדר בנכסים הדר נמי בעבד א"נ מדשייר בנכסים כו'. לפ"ז לכאורה לא א"ש מה דרצה רבינא לפשוט מזה לקמן דעבדא כמטלטלי דמי. וצריך לדחוק ולומר דאי כמקרקעי דמי אפי' אי לא פלגינן דיבורא מ"מ שאר לשון כל נכסי בשלימות על הקרקעי והעבד:
 
 
 
@@ -10984,7 +10984,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150a:4)
 
 
-**ר"ש ד"ה ולא עשו מטלטלי שיור אצל כתובה. אבל שייר לה וכתב לה מטלטלין כו'.**הדין אמת כדאיתא לעיל (ס"ד קל"ב) אבל הכא ל"י מדוע לא פי' כפשטא כדלקמן (ע"ב) בד"ה בניו. ודע דהרע"ב ל"ד במחכ"ת בפ"ג דפאה מ"ז שכ' דכל הני שייר קרקע כ"ש עד סוף פרקין ה"ה מטלטלין ע"ש. דה"ל להוציא הא דכתב לאשתו קרקע כ"ש דדוקא קרקע קאמר:
+**ר"ש ד"ה ולא עשו מטלטלי שיור אצל כתובה. אבל שייר לה וכתב לה מטלטלין כו'.** הדין אמת כדאיתא לעיל (ס"ד קל"ב) אבל הכא ל"י מדוע לא פי' כפשטא כדלקמן (ע"ב) בד"ה בניו. ודע דהרע"ב ל"ד במחכ"ת בפ"ג דפאה מ"ז שכ' דכל הני שייר קרקע כ"ש עד סוף פרקין ה"ה מטלטלין ע"ש. דה"ל להוציא הא דכתב לאשתו קרקע כ"ש דדוקא קרקע קאמר:
 
 
 ###### Rashash on Bava Batra 150a:5
@@ -10992,7 +10992,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150a:5)
 
 
-**ר"ש ד"ה ואיידי. דבשלמא גבי פאה פאת שדך כתיב קרקע כ"ש.**עמש"כ בפאה שם בס"ד:
+**ר"ש ד"ה ואיידי. דבשלמא גבי פאה פאת שדך כתיב קרקע כ"ש.** עמש"כ בפאה שם בס"ד:
 
 
 ###### Rashash on Bava Batra 150a:6
@@ -11000,7 +11000,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150a:6)
 
 
-**תד"ה וכמה. וי"ל כו' על רב בכל הני.**לישנא דבכל אינו מדויק דליכא אלא הך דהכא וההוא דראשית הגז עי' כתובות (ח') תד"ה שהכל בסופו:
+**תד"ה וכמה. וי"ל כו' על רב בכל הני.** לישנא דבכל אינו מדויק דליכא אלא הך דהכא וההוא דראשית הגז עי' כתובות (ח') תד"ה שהכל בסופו:
 
 
 
@@ -11035,7 +11035,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150b:4)
 
 
-**ר"ש ד"ה מברחת**(בסופו). כדמשני התם עשאום כו' אליבא דר"ש. התוס' שם גרסי ואליבא דר"ש בו' וע"ש הנ"מ בין הגרסאות:
+**ר"ש ד"ה מברחת** (בסופו). כדמשני התם עשאום כו' אליבא דר"ש. התוס' שם גרסי ואליבא דר"ש בו' וע"ש הנ"מ בין הגרסאות:
 
 
 ###### Rashash on Bava Batra 150b:5
@@ -11043,7 +11043,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150b:5)
 
 
-**ר"ש ד"ה ואיתנהו. כדאמר אמימר בפ' אע"פ.**וכ"כ התוס'. ולפנינו שם לא נזכר שמו:
+**ר"ש ד"ה ואיתנהו. כדאמר אמימר בפ' אע"פ.** וכ"כ התוס'. ולפנינו שם לא נזכר שמו:
 
 
 ###### Rashash on Bava Batra 150b:6
@@ -11051,7 +11051,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/150b:6)
 
 
-ר"ש ד"ה **אמר נכסי לפלניא. איזו דבר קרוי ממון וה"ה כו'.**משמע דלשון נכסי עיקרו הונח על ממון וא"כ לא א"ש מאי דקאמר זוזי איקרי נכסי פשיטא הרי הם עיקרן של ממון:
+ר"ש ד"ה **אמר נכסי לפלניא. איזו דבר קרוי ממון וה"ה כו'.** משמע דלשון נכסי עיקרו הונח על ממון וא"כ לא א"ש מאי דקאמר זוזי איקרי נכסי פשיטא הרי הם עיקרן של ממון:
 
 
 ###### Rashash on Bava Batra 150b:7
@@ -11078,7 +11078,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:1)
 
 
-**גמרא כיון דלא מיזדבן כו'**עד תיקו. מהרש"ל מוחק כ"ז וכ"נ מהרשב"ם ותוס':
+**גמרא כיון דלא מיזדבן כו'** עד תיקו. מהרש"ל מוחק כ"ז וכ"נ מהרשב"ם ותוס':
 
 
 ###### Rashash on Bava Batra 151a:2
@@ -11086,7 +11086,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:2)
 
 
-**ר"ש ד"ה כיון שהחזיק זה בקרקע. דלדעת כן מכר כו' שיזכה הלוקח בשטר כו'.**ורש"י בקדושין פי' כגון שא"ל זה קני קרקע בחזקה והשטר עמה וכ"ד הראב"ד פ"ו מהל' מכירה הי"ד:
+**ר"ש ד"ה כיון שהחזיק זה בקרקע. דלדעת כן מכר כו' שיזכה הלוקח בשטר כו'.** ורש"י בקדושין פי' כגון שא"ל זה קני קרקע בחזקה והשטר עמה וכ"ד הראב"ד פ"ו מהל' מכירה הי"ד:
 
 
 ###### Rashash on Bava Batra 151a:3
@@ -11094,7 +11094,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:3)
 
 
-**ר"ש ד"ה אפי' למ"ד. דר"ש בר אבא מהגרוניא.**כצ"ל:
+**ר"ש ד"ה אפי' למ"ד. דר"ש בר אבא מהגרוניא.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 151a:4
@@ -11102,7 +11102,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:4)
 
 
-**בא"ד לזכות בהן אחר מיתתה.**כצ"ל:
+**בא"ד לזכות בהן אחר מיתתה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 151a:5
@@ -11110,7 +11110,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151a:5)
 
 
-**ר"ש ד"ה הני לעמרם בני. כגון שקנו מידה.**עי' מהרש"א. והנה התוס' לעיל (ע"ז) ד"ה אמר כתבו בשם ר"י גאון דאין אותיות נקנין בחליפין. ומוכח מפי' רשב"ם לעיל (קמ"ז ב') ד"ה מודה שמואל דמתנה במקצת בקנין מיקרי נמי מתנת שכ"מ דליהוי ככתובין וכמסורין ומעתה א"ש דברי רשב"ם כאן כפשטא:
+**ר"ש ד"ה הני לעמרם בני. כגון שקנו מידה.** עי' מהרש"א. והנה התוס' לעיל (ע"ז) ד"ה אמר כתבו בשם ר"י גאון דאין אותיות נקנין בחליפין. ומוכח מפי' רשב"ם לעיל (קמ"ז ב') ד"ה מודה שמואל דמתנה במקצת בקנין מיקרי נמי מתנת שכ"מ דליהוי ככתובין וכמסורין ומעתה א"ש דברי רשב"ם כאן כפשטא:
 
 
 ###### Rashash on Bava Batra 151a:6
@@ -11129,7 +11129,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:1)
 
 
-**תד"ה מתה. כי א"נ לומר שיחלוק על רבא כו'.**כ"נ שהי' גי' מהרש"ל. ופי' שלא נחלק רב משרשיא על רבא רק במה שאמר ה"ה כמתנת בריא ובעי קנין אפי' מת אבל בזה לא יסבור שאם עמד אינו חוזר (כמו שאמרוה רבנן כו') אלא דוקא אם הי' בקנין. ופי' מהרש"א בזה דחוק:
+**תד"ה מתה. כי א"נ לומר שיחלוק על רבא כו'.** כ"נ שהי' גי' מהרש"ל. ופי' שלא נחלק רב משרשיא על רבא רק במה שאמר ה"ה כמתנת בריא ובעי קנין אפי' מת אבל בזה לא יסבור שאם עמד אינו חוזר (כמו שאמרוה רבנן כו') אלא דוקא אם הי' בקנין. ופי' מהרש"א בזה דחוק:
 
 
 ###### Rashash on Bava Batra 151b:2
@@ -11137,7 +11137,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:2)
 
 
-**ודע**דהא דהקשו מתנו מנה לפלוני ומת. לכאורה י"ל דנקיט ומת לרבותא דחלוק בזה מתנו גט וכו':
+**ודע** דהא דהקשו מתנו מנה לפלוני ומת. לכאורה י"ל דנקיט ומת לרבותא דחלוק בזה מתנו גט וכו':
 
 
 ###### Rashash on Bava Batra 151b:3
@@ -11145,7 +11145,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:3)
 
 
-**תד"ה תנו גט. דהא כו' תנו כזכי היינו כשנתנו מיד ליד.**לכאורה אם לא נתנו מיד ליד ודאי דל"ל דליהוי כזכי דהא הוה כמו שאומר טלי גיטך מע"ג קרקע דלא"כ (גיטין ע"ח) וזכיה דהיא מטעם שליחות לא עדיפא מהיא גופא ושחרור ילפינן לה לה מאשה עי' בסוגיא שם (ט' ב'):
+**תד"ה תנו גט. דהא כו' תנו כזכי היינו כשנתנו מיד ליד.** לכאורה אם לא נתנו מיד ליד ודאי דל"ל דליהוי כזכי דהא הוה כמו שאומר טלי גיטך מע"ג קרקע דלא"כ (גיטין ע"ח) וזכיה דהיא מטעם שליחות לא עדיפא מהיא גופא ושחרור ילפינן לה לה מאשה עי' בסוגיא שם (ט' ב'):
 
 
 ###### Rashash on Bava Batra 151b:4
@@ -11153,7 +11153,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:4)
 
 
-**תד"ה תנו מנה. לפי שהשטר כו' אין בעולם כו'.**כצ"ל:
+**תד"ה תנו מנה. לפי שהשטר כו' אין בעולם כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 151b:5
@@ -11161,7 +11161,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/151b:5)
 
 
-**גמרא**בסה"ע. והלכתא מתנת שכ"מ במקצת בעיא קנין ואע"ג דמית ואם עמד אינו חוזר מצוה כו'. כ"ה ברי"ף ורא"ש וכ"נ שהי' גיר' התוס' לקמן בדף הסמוך בד"ה מתנת ש"מ:
+**גמרא** בסה"ע. והלכתא מתנת שכ"מ במקצת בעיא קנין ואע"ג דמית ואם עמד אינו חוזר מצוה כו'. כ"ה ברי"ף ורא"ש וכ"נ שהי' גיר' התוס' לקמן בדף הסמוך בד"ה מתנת ש"מ:
 
 
 
@@ -11204,7 +11204,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:5)
 
 
-**ר"ש ד"ה לא ידענא**(בסופו). א"נ כו' אלא שצוה כו' ומקנה בסודר כו' ומיד (כצ"ל) כשמת נפלו נכסים קמי יורשין כו'. ועי' לעיל (קל"ז) דהדר בי' אביי לגבי רבא דס"ל דמתנת שכ"מ לא קנה אלא לאחר גמר מיתה ועי' בתמורה (כ"ה) בבעיא דאילפא. אבל לכאורה בלא זה הרי אז הדר סודרא למרי' כדאר"א בנדרים (מ"ח ב'):
+**ר"ש ד"ה לא ידענא** (בסופו). א"נ כו' אלא שצוה כו' ומקנה בסודר כו' ומיד (כצ"ל) כשמת נפלו נכסים קמי יורשין כו'. ועי' לעיל (קל"ז) דהדר בי' אביי לגבי רבא דס"ל דמתנת שכ"מ לא קנה אלא לאחר גמר מיתה ועי' בתמורה (כ"ה) בבעיא דאילפא. אבל לכאורה בלא זה הרי אז הדר סודרא למרי' כדאר"א בנדרים (מ"ח ב'):
 
 
 ###### Rashash on Bava Batra 152a:6
@@ -11212,7 +11212,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:6)
 
 
-**ר"ש ד"ה קשיא דרב כו'. והכא קאמרי איפכא.**כצ"ל:
+**ר"ש ד"ה קשיא דרב כו'. והכא קאמרי איפכא.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 152a:7
@@ -11220,7 +11220,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:7)
 
 
-**ר"ש ד"ה במייפה. וה"נ בצוואתו כו' ייפוי כח דקנין כו'.**לשון קנין אינו מדוייק דהא מוקי לה דלא קנו מיני':
+**ר"ש ד"ה במייפה. וה"נ בצוואתו כו' ייפוי כח דקנין כו'.** לשון קנין אינו מדוייק דהא מוקי לה דלא קנו מיני':
 
 
 ###### Rashash on Bava Batra 152a:8
@@ -11228,7 +11228,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:8)
 
 
-**תד"ה מתנת. ועוד דלשמואל כו' א"כ מתניתין כו' דהיינו בקנין איך כו'.**כצ"ל:
+**תד"ה מתנת. ועוד דלשמואל כו' א"כ מתניתין כו' דהיינו בקנין איך כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 152a:9
@@ -11244,7 +11244,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:10)
 
 
-**בא"ד**(ע"ב) ק"ו לשמואל דלא גרע. ר"ל מקנין בשטר דס"ל דלא קנה אף אם מת:
+**בא"ד** (ע"ב) ק"ו לשמואל דלא גרע. ר"ל מקנין בשטר דס"ל דלא קנה אף אם מת:
 
 
 ###### Rashash on Bava Batra 152a:11
@@ -11252,7 +11252,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:11](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152a:11)
 
 
-**בסה"ד ומש"כ הגאון כו' קנו ממני כו' או אף קנו ממני כו'.**כצ"ל וכ"ה בדבריהם בכתובות שם:
+**בסה"ד ומש"כ הגאון כו' קנו ממני כו' או אף קנו ממני כו'.** כצ"ל וכ"ה בדבריהם בכתובות שם:
 
 
 
@@ -11263,7 +11263,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:1)
 
 
-**ר"ש ד"ה אחוי לי'. שיודע תירוץ בדבר.**לפי' זה לא א"ש כ"כ שאלת רנב"י מאי אחוי לך:
+**ר"ש ד"ה אחוי לי'. שיודע תירוץ בדבר.** לפי' זה לא א"ש כ"כ שאלת רנב"י מאי אחוי לך:
 
 
 ###### Rashash on Bava Batra 152b:2
@@ -11279,7 +11279,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:3)
 
 
-**תד"ה כתב. על יריכו אינו כלום.**כצ"ל:
+**תד"ה כתב. על יריכו אינו כלום.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 152b:4
@@ -11287,7 +11287,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:4)
 
 
-**בא"ד ומוקי לה כו' דבשכ"מ יהבינן ניהלי' דלית לי' פסידא כו'.**כצ"ל והגהת רש"ל אינה ברורה:
+**בא"ד ומוקי לה כו' דבשכ"מ יהבינן ניהלי' דלית לי' פסידא כו'.** כצ"ל והגהת רש"ל אינה ברורה:
 
 
 ###### Rashash on Bava Batra 152b:5
@@ -11295,7 +11295,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:5)
 
 
-**בא"ד ולמה כו' דלמא. הבא לזה מתחלה ומסרה כו'.**ר"ל לבתרא מסר תחלה. או דר"ל דאח"כ יאמרו דלקמא מסר תחלה:
+**בא"ד ולמה כו' דלמא. הבא לזה מתחלה ומסרה כו'.** ר"ל לבתרא מסר תחלה. או דר"ל דאח"כ יאמרו דלקמא מסר תחלה:
 
 
 ###### Rashash on Bava Batra 152b:6
@@ -11303,7 +11303,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/152b:6)
 
 
-**בא"ד אלא זיכה היינו שזיכה לו את הנכסים כו'.**כצ"ל:
+**בא"ד אלא זיכה היינו שזיכה לו את הנכסים כו'.** כצ"ל:
 
 
 
@@ -11314,7 +11314,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153a:1)
 
 
-**ר"ש ד"ה א"ל ר"ח. אבל הכא כתב וזיכה וקנו כו'.**כצ"ל:
+**ר"ש ד"ה א"ל ר"ח. אבל הכא כתב וזיכה וקנו כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 153a:2
@@ -11322,7 +11322,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153a:2)
 
 
-**ר"ש ד"ה כדמקנו. שכיבי מרע כו'.**כצ"ל:
+**ר"ש ד"ה כדמקנו. שכיבי מרע כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 153a:3
@@ -11330,7 +11330,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153a:3)
 
 
-**תד"ה לא. אלא כו' ראי' שהיה שכ"מ כו'.**כצ"ל:
+**תד"ה לא. אלא כו' ראי' שהיה שכ"מ כו'.** כצ"ל:
 
 
 
@@ -11341,7 +11341,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:1)
 
 
-**ר"ש ד"ה הוא מוציא. ואיכא**(כן הגיה הב"ח) למימר דהדר בי'. כאן ודאי הדר בי'. וצ"ל דקאי על עובדא דרבה. אולם לקמן (קנ"ד ב') ד"ה בשלמא לדידי. משמע דמפרש למתניתין דמיירי ג"כ דעתה הוא מת והיורשים טוענין דהבריא בינתיים ומסתמא הדר בי':
+**ר"ש ד"ה הוא מוציא. ואיכא** (כן הגיה הב"ח) למימר דהדר בי'. כאן ודאי הדר בי'. וצ"ל דקאי על עובדא דרבה. אולם לקמן (קנ"ד ב') ד"ה בשלמא לדידי. משמע דמפרש למתניתין דמיירי ג"כ דעתה הוא מת והיורשים טוענין דהבריא בינתיים ומסתמא הדר בי':
 
 
 ###### Rashash on Bava Batra 153b:2
@@ -11349,7 +11349,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:2)
 
 
-**תד"ה כמאן. לא מוכחא בהדיא שהוא בריא עתה.**כצ"ל ומלת בחזקת נראה למחוק:
+**תד"ה כמאן. לא מוכחא בהדיא שהוא בריא עתה.** כצ"ל ומלת בחזקת נראה למחוק:
 
 
 ###### Rashash on Bava Batra 153b:3
@@ -11357,7 +11357,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:3)
 
 
-**תד"ה בימה"ג. מהלכים בשבילי הרשות עד שתרד רביעה שניה.**כצ"ל:
+**תד"ה בימה"ג. מהלכים בשבילי הרשות עד שתרד רביעה שניה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 153b:4
@@ -11405,7 +11405,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/153b:9)
 
 
-**בא"ד**(בד' קנ"ד) פי' על טומאתו שנודע כו'. כצ"ל וכ"ה ברש"א:
+**בא"ד** (בד' קנ"ד) פי' על טומאתו שנודע כו'. כצ"ל וכ"ה ברש"א:
 
 
 
@@ -11440,7 +11440,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154a:4)
 
 
-**ר"ש ד"ה אין נאמנין. וכיון שאמר לוה כו' תו לא מהימני עדים כו'.**מפרש דפלוגתייהו מיירי בשהלוה מודה שכתבו וכדמוכח ג"כ מדבריו בסמוך והוא כפרש"י בכתובות שם והתוס' שם חלקו עליו ע"ש:
+**ר"ש ד"ה אין נאמנין. וכיון שאמר לוה כו' תו לא מהימני עדים כו'.** מפרש דפלוגתייהו מיירי בשהלוה מודה שכתבו וכדמוכח ג"כ מדבריו בסמוך והוא כפרש"י בכתובות שם והתוס' שם חלקו עליו ע"ש:
 
 
 ###### Rashash on Bava Batra 154a:5
@@ -11448,7 +11448,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154a:5)
 
 
-**ר"ש ד"ה ועמדו עליו כו'. וקיי"ל כו' עד שיהא בן כ'.**לכאורה כאן לא הי' צריך לזה דהא טענתייהו הוא דלא הביא ב' שערות. ואולי לא בא אלא לאפוקי מהא דקיי"ל הפעוטות כו' וממכרן ממכר במטלטלין:
+**ר"ש ד"ה ועמדו עליו כו'. וקיי"ל כו' עד שיהא בן כ'.** לכאורה כאן לא הי' צריך לזה דהא טענתייהו הוא דלא הביא ב' שערות. ואולי לא בא אלא לאפוקי מהא דקיי"ל הפעוטות כו' וממכרן ממכר במטלטלין:
 
 
 ###### Rashash on Bava Batra 154a:6
@@ -11456,7 +11456,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154a:6)
 
 
-**תד"ה ועוד. וא"נ דלא אשכחן בשום מקום כו' חילוק בין לבנות לשחורות.**ועי' מל"מ בפ"ב מהל' אישות ה"ב:
+**תד"ה ועוד. וא"נ דלא אשכחן בשום מקום כו' חילוק בין לבנות לשחורות.** ועי' מל"מ בפ"ב מהל' אישות ה"ב:
 
 
 
@@ -11467,7 +11467,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154b:1)
 
 
-**ר"ש ד"ה בשלמא לדידי. ויגבה מתנתו מיד היורשין.**עמש"כ לעיל (קנ"ג ב') בדבריו:
+**ר"ש ד"ה בשלמא לדידי. ויגבה מתנתו מיד היורשין.** עמש"כ לעיל (קנ"ג ב') בדבריו:
 
 
 ###### Rashash on Bava Batra 154b:2
@@ -11475,7 +11475,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/154b:2)
 
 
-**ר"ש ד"ה והלא אמרו משמך. אע"ג דמודו כו' נותן מתנה.**וכ"כ לקמן (בר"ד הסמוך). ותימה דלקמן (ס"ד קנ"ה) אמר אמימר דמתנתו מתנה ופסקינן כוותי'. ואף שפי' רשב"ם שם של בן י"ג. מ"מ בהאי עובדא פשיטא לי' לר"ז לקמן ולסתמא דגמרא דמתרצא לאו איתמר עלה כו' דהוה בן י"ח או כ' וע"כ משום דמיירי במכר וכדאיתא מעשה כו' שמכר. ולהו קרינן לקוחות בכל הסוגיא:
+**ר"ש ד"ה והלא אמרו משמך. אע"ג דמודו כו' נותן מתנה.** וכ"כ לקמן (בר"ד הסמוך). ותימה דלקמן (ס"ד קנ"ה) אמר אמימר דמתנתו מתנה ופסקינן כוותי'. ואף שפי' רשב"ם שם של בן י"ג. מ"מ בהאי עובדא פשיטא לי' לר"ז לקמן ולסתמא דגמרא דמתרצא לאו איתמר עלה כו' דהוה בן י"ח או כ' וע"כ משום דמיירי במכר וכדאיתא מעשה כו' שמכר. ולהו קרינן לקוחות בכל הסוגיא:
 
 
 ###### Rashash on Bava Batra 154b:3
@@ -11494,7 +11494,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:1)
 
 
-**תד"ה איתמר. מדא"ל לרב אסי שמא לא שמעת.**כ"נ דצ"ל כדאיתא שם. ואולי הי' לפניהם הגי' רבי אתה אומר כן שמא לא שמעת כו'. (ומצינו לשון זה בגיטין נ"ד ב'):
+**תד"ה איתמר. מדא"ל לרב אסי שמא לא שמעת.** כ"נ דצ"ל כדאיתא שם. ואולי הי' לפניהם הגי' רבי אתה אומר כן שמא לא שמעת כו'. (ומצינו לשון זה בגיטין נ"ד ב'):
 
 
 ###### Rashash on Bava Batra 155a:2
@@ -11518,7 +11518,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:4)
 
 
-**בא"ד ולספרים דגרסי כאן בדרבא כו' פ' התקבל.**כצ"ל עי' מהרש"א:
+**בא"ד ולספרים דגרסי כאן בדרבא כו' פ' התקבל.** כצ"ל עי' מהרש"א:
 
 
 ###### Rashash on Bava Batra 155a:5
@@ -11526,7 +11526,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:5)
 
 
-**בא"ד משום דשייך לעובדא דגידל כו'.**כצ"ל וכן הגיה הב"ח:
+**בא"ד משום דשייך לעובדא דגידל כו'.** כצ"ל וכן הגיה הב"ח:
 
 
 ###### Rashash on Bava Batra 155a:6
@@ -11534,7 +11534,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:6)
 
 
-**תד"ה מוכר. ומה שהקשה ר"י נימא כו'.**כ"נ דצ"ל. ור"ל כדאמרי' בכתובות (כ'):
+**תד"ה מוכר. ומה שהקשה ר"י נימא כו'.** כ"נ דצ"ל. ור"ל כדאמרי' בכתובות (כ'):
 
 
 ###### Rashash on Bava Batra 155a:7
@@ -11542,7 +11542,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155a:7)
 
 
-**תד"ה מתיב. דל"ל דלא הי' מחזיקים לי' בן כ' לפי שהי' סריס.**ר"ל דסריס לא שכיח או משום דהי' לו קול:
+**תד"ה מתיב. דל"ל דלא הי' מחזיקים לי' בן כ' לפי שהי' סריס.** ר"ל דסריס לא שכיח או משום דהי' לו קול:
 
 
 
@@ -11553,7 +11553,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/155b:1)
 
 
-**גמרא ההוא פחות מבן כ' דאזיל זבין נכסי אבוה כו'.**כצ"ל:
+**גמרא ההוא פחות מבן כ' דאזיל זבין נכסי אבוה כו'.** כצ"ל:
 
 
 
@@ -11564,7 +11564,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:1)
 
 
-**ר"ש ד"ה לאפוקי מדר"י. דמשום חליצת איש כו'.**כצ"ל:
+**ר"ש ד"ה לאפוקי מדר"י. דמשום חליצת איש כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 156a:2
@@ -11572,7 +11572,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:2)
 
 
-**ר"ש ד"ה והלכתא כר"נ. אבל בנכסים כו' או שקנה שאינם כו'.**כצ"ל ותיבת מטלטלין נראה למחוק או דצ"ל ממטלטלין:
+**ר"ש ד"ה והלכתא כר"נ. אבל בנכסים כו' או שקנה שאינם כו'.** כצ"ל ותיבת מטלטלין נראה למחוק או דצ"ל ממטלטלין:
 
 
 ###### Rashash on Bava Batra 156a:3
@@ -11588,7 +11588,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:4)
 
 
-**תד"ה לחליצה. דמשמע כו' בין באשה דומיא דלגיטין.**תימה דהא קטנה מתגרשת משתגיע לעונת הפעוטות כדאיתא בגיטין (ס"ה) ולא אשכחנא פתרי אלא לשטת רש"י שהביאו התוס' שם (ס"ד ב') ד"ה נערה אך רש"י בעצמו הדר בי' וכן הסכימו שם התוס' וצ"ע:
+**תד"ה לחליצה. דמשמע כו' בין באשה דומיא דלגיטין.** תימה דהא קטנה מתגרשת משתגיע לעונת הפעוטות כדאיתא בגיטין (ס"ה) ולא אשכחנא פתרי אלא לשטת רש"י שהביאו התוס' שם (ס"ד ב') ד"ה נערה אך רש"י בעצמו הדר בי' וכן הסכימו שם התוס' וצ"ע:
 
 
 ###### Rashash on Bava Batra 156a:5
@@ -11596,7 +11596,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156a:5)
 
 
-**תד"ה לאפוקי. מיהו צ"ע אי כו' גבי מיאון דוקא או לא.**עי' מל"מ פ"ב מהל' אישות ה"ב אריכות דברים בזה:
+**תד"ה לאפוקי. מיהו צ"ע אי כו' גבי מיאון דוקא או לא.** עי' מל"מ פ"ב מהל' אישות ה"ב אריכות דברים בזה:
 
 
 
@@ -11631,7 +11631,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156b:4)
 
 
-**ר"ש ד"ה קונין מש"מ אפי' בשבת. שהרי קונין בכליו של קונה כו'.**תמוה דהלא לוי ס"ל בב"מ (מ"ז) בכליו של מקנה. ואולי ס"ל דלוי לחוד ורבי לוי לחוד:
+**ר"ש ד"ה קונין מש"מ אפי' בשבת. שהרי קונין בכליו של קונה כו'.** תמוה דהלא לוי ס"ל בב"מ (מ"ז) בכליו של מקנה. ואולי ס"ל דלוי לחוד ורבי לוי לחוד:
 
 
 ###### Rashash on Bava Batra 156b:5
@@ -11639,7 +11639,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156b:5)
 
 
-**תד"ה ר"א.**(בסופו). וה"ק ל"י בלא קנין. וכ' מהרש"ל דזה הפי' לר"י דוקא. נראה כוונתו דלר"מ דאיירי בשבת. יל"פ דבקנין לא יעשה משום דדמי למקח וממכר ופליגא אגמרא דילן עי' לקמן בתד"ה קונין. והמהרש"א לא הבינו כן וכתב עליו דל"י דרכו:
+**תד"ה ר"א.** (בסופו). וה"ק ל"י בלא קנין. וכ' מהרש"ל דזה הפי' לר"י דוקא. נראה כוונתו דלר"מ דאיירי בשבת. יל"פ דבקנין לא יעשה משום דדמי למקח וממכר ופליגא אגמרא דילן עי' לקמן בתד"ה קונין. והמהרש"א לא הבינו כן וכתב עליו דל"י דרכו:
 
 
 ###### Rashash on Bava Batra 156b:6
@@ -11647,7 +11647,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/156b:6)
 
 
-**תד"ה קונין. ואפי' בשבת מותר להקנות כדאמר כו'.**גם מכאן גופא מוכח דמותר להקנות אפי' היכא דהקנין הוא לצורך דהא קאמר ולא לחוש לדברי ר"א ולדידיה הקנין מוכרח ועי' ברא"ש:
+**תד"ה קונין. ואפי' בשבת מותר להקנות כדאמר כו'.** גם מכאן גופא מוכח דמותר להקנות אפי' היכא דהקנין הוא לצורך דהא קאמר ולא לחוש לדברי ר"א ולדידיה הקנין מוכרח ועי' ברא"ש:
 
 
 
@@ -11658,7 +11658,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:1)
 
 
-**ר"ש**(בסוף המשנה) שהרי יעקב כו' עד מכחו. כ"ז שפת יתר וכן ליתנייהו ברש"י שברי"ף:
+**ר"ש** (בסוף המשנה) שהרי יעקב כו' עד מכחו. כ"ז שפת יתר וכן ליתנייהו ברש"י שברי"ף:
 
 
 ###### Rashash on Bava Batra 157a:2
@@ -11666,7 +11666,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:2)
 
 
-**ר"ש ד"ה אלא כי תיבעי. וטעמא כדפרישית ור"ל כיון דקרקעות איתנייהו בעולם אלא שעדיין לא קנאן כו'.**וקשה דהא לאחר שתתגיירי ג"כ האשה הנקנית היא בעולם אלא שעדיין לא נתגיירה כמש"כ לעיל (קמ"א ב') בד"ה אימור דשמעת ויש לחלק. אבל קשה דבב"מ (ט"ז ב') אר"ה א"ר האומר לחבירו שדה שאני לוקח כו' קנה ומוקי לה שם רבא כר"מ דוקא וכן רנב"י ביבמות (צ"ג):
+**ר"ש ד"ה אלא כי תיבעי. וטעמא כדפרישית ור"ל כיון דקרקעות איתנייהו בעולם אלא שעדיין לא קנאן כו'.** וקשה דהא לאחר שתתגיירי ג"כ האשה הנקנית היא בעולם אלא שעדיין לא נתגיירה כמש"כ לעיל (קמ"א ב') בד"ה אימור דשמעת ויש לחלק. אבל קשה דבב"מ (ט"ז ב') אר"ה א"ר האומר לחבירו שדה שאני לוקח כו' קנה ומוקי לה שם רבא כר"מ דוקא וכן רנב"י ביבמות (צ"ג):
 
 
 ###### Rashash on Bava Batra 157a:3
@@ -11674,7 +11674,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:3)
 
 
-**תד"ה דאיקני. וי"ל דמודי ר"מ בהא שהשעבוד כו' אע"פ שלגבי קנין לא ה"ל להועיל כו'.**תימה דהא גם לגבי קנין אר"ה א"ר דקנה כדהבאתי לעיל מגמרא דב"מ. ואין לומר דשאני הכא דאיכא נמי מי יימר דימכור (עי' לעיל ע"ט ב' בדבריהם) דהא השעבוד והקנין הוא מיד כשיקנה:
+**תד"ה דאיקני. וי"ל דמודי ר"מ בהא שהשעבוד כו' אע"פ שלגבי קנין לא ה"ל להועיל כו'.** תימה דהא גם לגבי קנין אר"ה א"ר דקנה כדהבאתי לעיל מגמרא דב"מ. ואין לומר דשאני הכא דאיכא נמי מי יימר דימכור (עי' לעיל ע"ט ב' בדבריהם) דהא השעבוד והקנין הוא מיד כשיקנה:
 
 
 ###### Rashash on Bava Batra 157a:4
@@ -11682,7 +11682,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:4)
 
 
-**מה**שהגיהו בתוס' דבור חדש המתחיל דאיקני בשם רש"ל. ברש"ל שלפנינו ליתא לזה רק על דבור הקודם. וכאן יכול להיות דבור אחד:
+**מה** שהגיהו בתוס' דבור חדש המתחיל דאיקני בשם רש"ל. ברש"ל שלפנינו ליתא לזה רק על דבור הקודם. וכאן יכול להיות דבור אחד:
 
 
 ###### Rashash on Bava Batra 157a:5
@@ -11690,7 +11690,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:5)
 
 
-**תד"ה מצוה. דהא נזקקין ליתומים במלוה בשטר.**כצ"ל בלא ו':
+**תד"ה מצוה. דהא נזקקין ליתומים במלוה בשטר.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 157a:6
@@ -11698,7 +11698,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157a:6)
 
 
-**בא"ד**(ע"ב) אע"ג דמצוה לפרוע מדידהו. עי' בהג"א בהכותב סי' י"ד וכ"פ בשו"ע סי' ק"ז ס"א דאם לא ירשו כלום אפי' מצוה ליכא:
+**בא"ד** (ע"ב) אע"ג דמצוה לפרוע מדידהו. עי' בהג"א בהכותב סי' י"ד וכ"פ בשו"ע סי' ק"ז ס"א דאם לא ירשו כלום אפי' מצוה ליכא:
 
 
 ###### Rashash on Bava Batra 157a:7
@@ -11717,7 +11717,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:1)
 
 
-**ר"ש ד"ה והמאוחרים. ולא נכתב עד תשרי כו'.**ל"י מדוע הרחיב כאן הזמן מניסן ועד תשרי ולעיל גבי מוקדמין קרבו מאחד בניסן עד ט"ו בו. ואולי בכל חד לרבותא נקט:
+**ר"ש ד"ה והמאוחרים. ולא נכתב עד תשרי כו'.** ל"י מדוע הרחיב כאן הזמן מניסן ועד תשרי ולעיל גבי מוקדמין קרבו מאחד בניסן עד ט"ו בו. ואולי בכל חד לרבותא נקט:
 
 
 ###### Rashash on Bava Batra 157b:2
@@ -11725,7 +11725,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:2)
 
 
-**ר"ש ד"ה הא מני. וגם אם לא נכתב בו אחריות כו'.**לכאורה ע"כ אי כר"מ אתיא מיירי ביש בו אחריות דאל"כ מוקדמין אמאי פסולין כיון דלא טריף ביה ממשעבדי:
+**ר"ש ד"ה הא מני. וגם אם לא נכתב בו אחריות כו'.** לכאורה ע"כ אי כר"מ אתיא מיירי ביש בו אחריות דאל"כ מוקדמין אמאי פסולין כיון דלא טריף ביה ממשעבדי:
 
 
 ###### Rashash on Bava Batra 157b:3
@@ -11733,7 +11733,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:3)
 
 
-**ר"ש ד"ה מהדורא. ר"א חיי' ס' שנה כו'.**בנ"י הגי' היה ס' שנה ראש גולה ונכון וכאן ט"ס וכ"כ הסה"ד:
+**ר"ש ד"ה מהדורא. ר"א חיי' ס' שנה כו'.** בנ"י הגי' היה ס' שנה ראש גולה ונכון וכאן ט"ס וכ"כ הסה"ד:
 
 
 ###### Rashash on Bava Batra 157b:4
@@ -11741,7 +11741,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:4)
 
 
-**בסה"ע שם. א"נ מיבעיא ליה לרבנן.**כצ"ל:
+**בסה"ע שם. א"נ מיבעיא ליה לרבנן.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 157b:5
@@ -11749,7 +11749,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:5)
 
 
-**תד"ה המוקדמין. דהא תניא בתוספתא המוצא שט"ח כו'.**כצ"ל והוא לשון מציאה:
+**תד"ה המוקדמין. דהא תניא בתוספתא המוצא שט"ח כו'.** כצ"ל והוא לשון מציאה:
 
 
 ###### Rashash on Bava Batra 157b:6
@@ -11757,7 +11757,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:6)
 
 
-**בא"ד יקרעוהו לבתר דתני הך משנה**(ר"ל פלוגתת ר"מ וחכמים) דהתם משמע דהכא נמי פסולים לגמרי. כצ"ל ועי' הגהת הב"ח:
+**בא"ד יקרעוהו לבתר דתני הך משנה** (ר"ל פלוגתת ר"מ וחכמים) דהתם משמע דהכא נמי פסולים לגמרי. כצ"ל ועי' הגהת הב"ח:
 
 
 ###### Rashash on Bava Batra 157b:7
@@ -11765,7 +11765,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:7)
 
 
-**תד"ה גובה. ולכשיחזור ויקנה נכסים יחזור זה הלוקח ויטרוף ואפי' כו'.**כצ"ל ותיבות ב"ח. מב"ח למחוק ועי' בב"מ בדבריהם:
+**תד"ה גובה. ולכשיחזור ויקנה נכסים יחזור זה הלוקח ויטרוף ואפי' כו'.** כצ"ל ותיבות ב"ח. מב"ח למחוק ועי' בב"מ בדבריהם:
 
 
 ###### Rashash on Bava Batra 157b:8
@@ -11773,7 +11773,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:8)
 
 
-**תד"ה את"ל. וה"נ כו' ואפי' כו' לא משתעבד.**לע"ד ה"נ כיון דלא מישתעבד רק משום דמיני' אפי' מגלימא דעל כתפי' א"כ אין זה אלא כשבאו לידו ולכן פשיטא דיחלוקו [ועמש"כ בכתובות (פ"ו א') בתד"ה לאשה] :
+**תד"ה את"ל. וה"נ כו' ואפי' כו' לא משתעבד.** לע"ד ה"נ כיון דלא מישתעבד רק משום דמיני' אפי' מגלימא דעל כתפי' א"כ אין זה אלא כשבאו לידו ולכן פשיטא דיחלוקו [ועמש"כ בכתובות (פ"ו א') בתד"ה לאשה] :
 
 
 ###### Rashash on Bava Batra 157b:9
@@ -11781,7 +11781,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/157b:9)
 
 
-**תד"ה מאי. עד סוף הסוגיא לא יורשי האב כו'.**כצ"ל:
+**תד"ה מאי. עד סוף הסוגיא לא יורשי האב כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 157b:10
@@ -11800,7 +11800,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:1)
 
 
-**ר"ש ד"ה יורשי האשה. קרוביה ממשפחת אביה**הס"ד ואח"כ מתחיל דבור ואחרי כן ועי' ברש"י שברי"ף והגה' שבגליון בשם רש"ל למחוק לא נהירא וליתא ברש"ל שלפנינו. ונראה דל"ד ממשפחת אביה אלא ה"ה בניה מאיש אחר שהם יותר קרובים לה. ובסיפא דמתניתין דקתני יורשי האב עתוי"ט ותימה שלא הביא גיר' הרי"ף והרא"ש דגרסי גם בסיפא יורשי האשה:
+**ר"ש ד"ה יורשי האשה. קרוביה ממשפחת אביה** הס"ד ואח"כ מתחיל דבור ואחרי כן ועי' ברש"י שברי"ף והגה' שבגליון בשם רש"ל למחוק לא נהירא וליתא ברש"ל שלפנינו. ונראה דל"ד ממשפחת אביה אלא ה"ה בניה מאיש אחר שהם יותר קרובים לה. ובסיפא דמתניתין דקתני יורשי האב עתוי"ט ותימה שלא הביא גיר' הרי"ף והרא"ש דגרסי גם בסיפא יורשי האשה:
 
 
 ###### Rashash on Bava Batra 158a:2
@@ -11816,7 +11816,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:3)
 
 
-**ר"ש ד"ה נכסי צ"ב.**ט"ס וצ"ל בדבור אחד:
+**ר"ש ד"ה נכסי צ"ב.** ט"ס וצ"ל בדבור אחד:
 
 
 ###### Rashash on Bava Batra 158a:4
@@ -11832,7 +11832,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:5)
 
 
-**תד"ה ובה"א**(הא'). לפי שכמו שדרך האשה כו' כך דרך הבעל כו'. עמש"כ לעיל (ע"ט ב') בדבריהם:
+**תד"ה ובה"א** (הא'). לפי שכמו שדרך האשה כו' כך דרך הבעל כו'. עמש"כ לעיל (ע"ט ב') בדבריהם:
 
 
 ###### Rashash on Bava Batra 158a:6
@@ -11840,7 +11840,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:6)
 
 
-**בא"ד ולכך לא סמכא דעתי' כו'.**כצ"ל:
+**בא"ד ולכך לא סמכא דעתי' כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 158a:7
@@ -11848,7 +11848,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:7)
 
 
-**תד"ה ובה"א**(הב' בסופו). ואמרינן כו' רב לא מגבי כו'. ל"י מאי עדיפותא ממתניתין דשם דתני אין אלמנה נפרעת מנכסי יתומים אלא בשבועה. וע"כ יאמר הרר"ש דהתם בחלה קודם שמת ומה דנקיט כגון שהלך למ"ה לאו דוקא אלא משום דכן אשכחן בכתובות (ק"ז). ולא אתא אלא לאפוקי מיתה פתאומית כדמסיק וכ"כ הרא"ש לעיל בפ"ק סי' ט' בשם הריצב"א ע"ש:
+**תד"ה ובה"א** (הב' בסופו). ואמרינן כו' רב לא מגבי כו'. ל"י מאי עדיפותא ממתניתין דשם דתני אין אלמנה נפרעת מנכסי יתומים אלא בשבועה. וע"כ יאמר הרר"ש דהתם בחלה קודם שמת ומה דנקיט כגון שהלך למ"ה לאו דוקא אלא משום דכן אשכחן בכתובות (ק"ז). ולא אתא אלא לאפוקי מיתה פתאומית כדמסיק וכ"כ הרא"ש לעיל בפ"ק סי' ט' בשם הריצב"א ע"ש:
 
 
 ###### Rashash on Bava Batra 158a:8
@@ -11856,7 +11856,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:8)
 
 
-**תד"ה נפל. מאי לאו יורשי האב בני מורישיו אחי כו' ופי' ר"ש יורשי האב כו'.**כצ"ל. ובס' שלפנינו נסתרסו התיבות:
+**תד"ה נפל. מאי לאו יורשי האב בני מורישיו אחי כו' ופי' ר"ש יורשי האב כו'.** כצ"ל. ובס' שלפנינו נסתרסו התיבות:
 
 
 ###### Rashash on Bava Batra 158a:9
@@ -11864,7 +11864,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158a:9)
 
 
-**בא"ד**(ע"ב) ע"כ נראה לר"י כו' שיש לה בנים אחרים כו'. התוי"ט הוסיף בדבריהם מאיש אחר אלא שאין לה בן מאבי הבן הזה. משמע דאם היה לה בן מאיש הזה אף דהיה לו עוד בן מאשה אחרת דהשתא הוא אינו טוען רק חלק רביעי גם הר"י מודה דאין לו כלום משום דהבן שלה יש לו חלק ודאי גם בחצי השני אפי' אם הבן מת אחרון ובן שלו שמא אין לו כלום. ולעד"נ דגם בכה"ג היה נוטל בן שלו חלק שמינית לסברת הר"י כיון דשניהם יורשין ודאין להבן המת. ולא דמי להא דהחולץ דהתם הספק אינו יורש ודאי להסבא. ונראה דסוף דבריהם שכתבו אבל הכא הוי אלו ספק כמו אלו בחלק המגיע לבן. אטעי' להרב במחכ"ת. אבל הישר הולך יוכל לכוון דבריהם למש"כ ואכמ"ל:
+**בא"ד** (ע"ב) ע"כ נראה לר"י כו' שיש לה בנים אחרים כו'. התוי"ט הוסיף בדבריהם מאיש אחר אלא שאין לה בן מאבי הבן הזה. משמע דאם היה לה בן מאיש הזה אף דהיה לו עוד בן מאשה אחרת דהשתא הוא אינו טוען רק חלק רביעי גם הר"י מודה דאין לו כלום משום דהבן שלה יש לו חלק ודאי גם בחצי השני אפי' אם הבן מת אחרון ובן שלו שמא אין לו כלום. ולעד"נ דגם בכה"ג היה נוטל בן שלו חלק שמינית לסברת הר"י כיון דשניהם יורשין ודאין להבן המת. ולא דמי להא דהחולץ דהתם הספק אינו יורש ודאי להסבא. ונראה דסוף דבריהם שכתבו אבל הכא הוי אלו ספק כמו אלו בחלק המגיע לבן. אטעי' להרב במחכ"ת. אבל הישר הולך יוכל לכוון דבריהם למש"כ ואכמ"ל:
 
 
 
@@ -11875,7 +11875,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:1)
 
 
-**ר"ש בד"ה נפל הבית.**(בסופו). וירשתי כל הנכסים. כצ"ל:
+**ר"ש בד"ה נפל הבית.** (בסופו). וירשתי כל הנכסים. כצ"ל:
 
 
 ###### Rashash on Bava Batra 158b:2
@@ -11883,7 +11883,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:2)
 
 
-**ר"ש ד"ה אלו ואלו. ותנן ספק בן תשעה לראשון כו' וחייבין א"ת.**כצ"ל ומלת עליו מיותרת:
+**ר"ש ד"ה אלו ואלו. ותנן ספק בן תשעה לראשון כו' וחייבין א"ת.** כצ"ל ומלת עליו מיותרת:
 
 
 ###### Rashash on Bava Batra 158b:3
@@ -11891,7 +11891,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:3)
 
 
-**ר"ש ד"ה אלא אי איתמר. בא חנוך בן ראובן ומוציא כו'.**כצ"ל:
+**ר"ש ד"ה אלא אי איתמר. בא חנוך בן ראובן ומוציא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 158b:4
@@ -11907,7 +11907,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/158b:5)
 
 
-**תד"ה הואיל. כיון דתטלם כשתצא.**הוא כדפסקינן ביבמות (ס"ו ב') כר"י דהדין עמה:
+**תד"ה הואיל. כיון דתטלם כשתצא.** הוא כדפסקינן ביבמות (ס"ו ב') כר"י דהדין עמה:
 
 
 
@@ -11934,7 +11934,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:3)
 
 
-**תד"ה ולימרו. לענין ראוי דאינה בכתובה כו'.**כצ"ל בבי"ת:
+**תד"ה ולימרו. לענין ראוי דאינה בכתובה כו'.** כצ"ל בבי"ת:
 
 
 ###### Rashash on Bava Batra 159a:4
@@ -11950,7 +11950,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:5)
 
 
-**תד"ה אלא כו'. בן בכור שמכר כו'.**כצ"ל וכ"מ מסדר דבורי התוס'. והגרי"פ במחכ"ת שגה בזה שכ' דשייך לעיל וכן שם הראה לעיין בתוס' דכאן. כי לשון הראשון ודאי אין לו קיום כדפריך הש"ס עליו. וכן לקמן דקאמר הש"ס אלא לעולם כדאמרינן מעיקרא פי' הרשב"ם בן שמכר כו':
+**תד"ה אלא כו'. בן בכור שמכר כו'.** כצ"ל וכ"מ מסדר דבורי התוס'. והגרי"פ במחכ"ת שגה בזה שכ' דשייך לעיל וכן שם הראה לעיין בתוס' דכאן. כי לשון הראשון ודאי אין לו קיום כדפריך הש"ס עליו. וכן לקמן דקאמר הש"ס אלא לעולם כדאמרינן מעיקרא פי' הרשב"ם בן שמכר כו':
 
 
 ###### Rashash on Bava Batra 159a:6
@@ -11958,7 +11958,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:6)
 
 
-**בא"ד ומה ששלחו כו' לא ידעו כו'.**כצ"ל בלא ו':
+**בא"ד ומה ששלחו כו' לא ידעו כו'.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 159a:7
@@ -11974,7 +11974,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:8)
 
 
-**בא"ד וכגון הואיל דאיתחזיק בב"ד אי בעי קלתי' ל"א.**כצ"ל:
+**בא"ד וכגון הואיל דאיתחזיק בב"ד אי בעי קלתי' ל"א.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 159a:9
@@ -11982,7 +11982,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159a:9)
 
 
-**תד"ה ואע"פ. שאחרים מעידים על כת"י כו' היום חתמו.**כצ"ל:
+**תד"ה ואע"פ. שאחרים מעידים על כת"י כו' היום חתמו.** כצ"ל:
 
 
 
@@ -12001,7 +12001,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/159b:2)
 
 
-**שם לירתה לאמיה בקבריה ולירתינהו לאחי מאבוה.**כצ"ל:
+**שם לירתה לאמיה בקבריה ולירתינהו לאחי מאבוה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 159b:3
@@ -12020,7 +12020,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:1)
 
 
-**תד"ה גט. כל שטרות קרוין גט.**כצ"ל וכדאיתא ברשב"ם ועי' דבריהם ריש גיטין:
+**תד"ה גט. כל שטרות קרוין גט.** כצ"ל וכדאיתא ברשב"ם ועי' דבריהם ריש גיטין:
 
 
 ###### Rashash on Bava Batra 160a:2
@@ -12036,7 +12036,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:3)
 
 
-**תד"ה מקושר עדיו. תימה לרב ירמיה כו' דסתם שטר יש בו גליון מן הצד כו'.**קושייתם הוא אפי' א"ת שחותמין מאחוריו כנגד סופי השיטות שבפנים דאלו אם היו חותמין כנגד ראשי השיטות יותר קשה דהא יש לו ריוח לכתוב מאי דבעי למעלה מהעדים כנגד כל השטר. וגם תירוצא דגייז ליה לא שייך התם:
+**תד"ה מקושר עדיו. תימה לרב ירמיה כו' דסתם שטר יש בו גליון מן הצד כו'.** קושייתם הוא אפי' א"ת שחותמין מאחוריו כנגד סופי השיטות שבפנים דאלו אם היו חותמין כנגד ראשי השיטות יותר קשה דהא יש לו ריוח לכתוב מאי דבעי למעלה מהעדים כנגד כל השטר. וגם תירוצא דגייז ליה לא שייך התם:
 
 
 ###### Rashash on Bava Batra 160a:4
@@ -12044,7 +12044,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:4)
 
 
-**תד"ה פשוט. א"נ טעמא דפסול כו' של"נ כתיקון חכמים כו'.**והתוי"ט ל"ד בהעתיקו דבריהם דלעיל על פי' הרע"ב שכ' טעמא דפסולין של"נ כתיקון חכמים:
+**תד"ה פשוט. א"נ טעמא דפסול כו' של"נ כתיקון חכמים כו'.** והתוי"ט ל"ד בהעתיקו דבריהם דלעיל על פי' הרע"ב שכ' טעמא דפסולין של"נ כתיקון חכמים:
 
 
 ###### Rashash on Bava Batra 160a:5
@@ -12052,7 +12052,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:5)
 
 
-**תד"ה מקושר. ואח"כ יעשנו אידך ש"פ כו'.**כצ"ל:
+**תד"ה מקושר. ואח"כ יעשנו אידך ש"פ כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 160a:6
@@ -12060,7 +12060,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:6)
 
 
-**בא"ד ומ"מ ק"ק כו' בלא"ה נידון כפשוט כדפרישית בשטר מקושר כו'.**כצ"ל:
+**בא"ד ומ"מ ק"ק כו' בלא"ה נידון כפשוט כדפרישית בשטר מקושר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 160a:7
@@ -12068,7 +12068,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:7)
 
 
-**בא"ד וא"ת אמאי לא הוה קשה לרבי כו'.**כצ"ל:
+**בא"ד וא"ת אמאי לא הוה קשה לרבי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 160a:8
@@ -12076,7 +12076,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:8)
 
 
-**בא"ד או זמן שכתב בשטר שהיה מקושר דלא מסיק כו'.**כצ"ל ועי' בהגהת הב"ח ותיבת שכיון שהוסיפו בד"ח ונראה שהוא מהרש"א הוא לל"צ:
+**בא"ד או זמן שכתב בשטר שהיה מקושר דלא מסיק כו'.** כצ"ל ועי' בהגהת הב"ח ותיבת שכיון שהוסיפו בד"ח ונראה שהוא מהרש"א הוא לל"צ:
 
 
 ###### Rashash on Bava Batra 160a:9
@@ -12084,7 +12084,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:9)
 
 
-**בא"ד אבל מאוחרין כו' מסיק אדעתיה כו'.**כצ"ל בלא ו':
+**בא"ד אבל מאוחרין כו' מסיק אדעתיה כו'.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 160a:10
@@ -12092,7 +12092,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:10)
 
 
-**בסה"ד ונ"ל שאם יעשה שובר מקושר**(ר"ל שיכתוב בו שנפרע השטר מקושר כמו שתירץ ר"י לעיל) תו לא אתי כו' (ר"ל אף כשיעשנו פשוט). ובא בזה לדחות תירוץ ר"י. ופי' הב"ח בדבריהם לא מחוור כלל:
+**בסה"ד ונ"ל שאם יעשה שובר מקושר** (ר"ל שיכתוב בו שנפרע השטר מקושר כמו שתירץ ר"י לעיל) תו לא אתי כו' (ר"ל אף כשיעשנו פשוט). ובא בזה לדחות תירוץ ר"י. ופי' הב"ח בדבריהם לא מחוור כלל:
 
 
 ###### Rashash on Bava Batra 160a:11
@@ -12100,7 +12100,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:11](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160a:11)
 
 
-**תד"ה שדות**(שייך לע"ב) זהו העדים שהוא גילויו של שטר. כ"נ דצ"ל ור"ל דהעדים מפקי ליה לקלא כדפי' רשב"ם לקמן (קס"ה) ונמצא דהם מגלו ליה לשטרא:
+**תד"ה שדות** (שייך לע"ב) זהו העדים שהוא גילויו של שטר. כ"נ דצ"ל ור"ל דהעדים מפקי ליה לקלא כדפי' רשב"ם לקמן (קס"ה) ונמצא דהם מגלו ליה לשטרא:
 
 
 
@@ -12111,7 +12111,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160b:1)
 
 
-**גמרא ע"פ שני עדים כו'.**כצ"ל וכן לקמן:
+**גמרא ע"פ שני עדים כו'.** כצ"ל וכן לקמן:
 
 
 ###### Rashash on Bava Batra 160b:2
@@ -12119,7 +12119,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/160b:2)
 
 
-**תד"ה שלא**(בסופו). אבל עדי שטר כו'. כצ"ל:
+**תד"ה שלא** (בסופו). אבל עדי שטר כו'. כצ"ל:
 
 
 
@@ -12130,7 +12130,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:1)
 
 
-**ר"ש ד"ה מחק פסול. אף מה שהגיהו עליו.**ברש"י שברי"ף ליתא למלת אף ונ"ל שהוא הנכון ואתי לאפוקי דמה שכתוב קודם המחק כשר דהתם ליכא למיחש למידי:
+**ר"ש ד"ה מחק פסול. אף מה שהגיהו עליו.** ברש"י שברי"ף ליתא למלת אף ונ"ל שהוא הנכון ואתי לאפוקי דמה שכתוב קודם המחק כשר דהתם ליכא למיחש למידי:
 
 
 ###### Rashash on Bava Batra 161a:2
@@ -12138,7 +12138,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:2)
 
 
-**ר"ש ד"ה אלא מלמטה כו'. זה תחת זה.**אבל קס"ד שהראשון לחוד מתחיל מכנגד שיטה אחרונה והשאר מתחילין למעלה קצת מכנגד שיטה הב' או עוד למעלה. ומר זוטרא חידש לקמן דכולן מתחילין מכנגד שיטה התחתונה. וגי' הב"ח ופירושו ל"נ לי ועי' בתד"ה וניחוש ולקמן בד"ה כל:
+**ר"ש ד"ה אלא מלמטה כו'. זה תחת זה.** אבל קס"ד שהראשון לחוד מתחיל מכנגד שיטה אחרונה והשאר מתחילין למעלה קצת מכנגד שיטה הב' או עוד למעלה. ומר זוטרא חידש לקמן דכולן מתחילין מכנגד שיטה התחתונה. וגי' הב"ח ופירושו ל"נ לי ועי' בתד"ה וניחוש ולקמן בד"ה כל:
 
 
 ###### Rashash on Bava Batra 161a:3
@@ -12146,7 +12146,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:3)
 
 
-**תד"ה וכשיעור. שימחוק כו' כדי להערים.**ל"י מדוע לא נאמר שהיה כתוב שם ריעותא ויהיה כל השטר פסול:
+**תד"ה וכשיעור. שימחוק כו' כדי להערים.** ל"י מדוע לא נאמר שהיה כתוב שם ריעותא ויהיה כל השטר פסול:
 
 
 ###### Rashash on Bava Batra 161a:4
@@ -12154,7 +12154,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/161a:4)
 
 
-**תד"ה ומתכשר**(בע"ב). ואי לא טענינן ליתמי ולקוחות מלוה טענות זיוף כו'. כצ"ל ועי' ב"מ (י"ג ב') תד"ה הא קאמר:
+**תד"ה ומתכשר** (בע"ב). ואי לא טענינן ליתמי ולקוחות מלוה טענות זיוף כו'. כצ"ל ועי' ב"מ (י"ג ב') תד"ה הא קאמר:
 
 
 
@@ -12165,7 +12165,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:1)
 
 
-**תד"ה וצריך. ופריך עלה והא בעינן כתב שא"י לזייף כו'.**כצ"ל:
+**תד"ה וצריך. ופריך עלה והא בעינן כתב שא"י לזייף כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 162a:2
@@ -12173,7 +12173,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:2)
 
 
-**בא"ד והשתא מאי פריך כו' אי משום דלמא כתב מאי דבעי כו' מדכר דכירי אי זייפו ואפי' לאחר כמה ימים כו'.**כ"נ דצ"ל ועי' ברא"ש:
+**בא"ד והשתא מאי פריך כו' אי משום דלמא כתב מאי דבעי כו' מדכר דכירי אי זייפו ואפי' לאחר כמה ימים כו'.** כ"נ דצ"ל ועי' ברא"ש:
 
 
 ###### Rashash on Bava Batra 162a:3
@@ -12181,7 +12181,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:3)
 
 
-**בא"ד כדאריו"ח פ"ב**(דף כ"ב ב'). כצ"ל:
+**בא"ד כדאריו"ח פ"ב** (דף כ"ב ב'). כצ"ל:
 
 
 ###### Rashash on Bava Batra 162a:4
@@ -12189,7 +12189,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:4)
 
 
-**בא"ד מכשיר ר' אלעזר.**כצ"ל בל"י וכן לקמן:
+**בא"ד מכשיר ר' אלעזר.** כצ"ל בל"י וכן לקמן:
 
 
 ###### Rashash on Bava Batra 162a:5
@@ -12197,7 +12197,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162a:5)
 
 
-**בא"ד וה"נ פריך שפיר כו' וליכא דיוכל לזייף כו' אבל ריו"ח כו' שא"י לזייף דמדכר דכירי.**כצ"ל:
+**בא"ד וה"נ פריך שפיר כו' וליכא דיוכל לזייף כו' אבל ריו"ח כו' שא"י לזייף דמדכר דכירי.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 162a:6
@@ -12216,7 +12216,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162b:1)
 
 
-**תד"ה פחות. ונראה כו' דמן הצד מיירי.**עי' רש"א ונראה כוונתו דסיום השטר היה באמצע שיטה והעדים חתומים בסופה והרחיקו חתימתם מסיום השטר לאורך השיטה:
+**תד"ה פחות. ונראה כו' דמן הצד מיירי.** עי' רש"א ונראה כוונתו דסיום השטר היה באמצע שיטה והעדים חתומים בסופה והרחיקו חתימתם מסיום השטר לאורך השיטה:
 
 
 ###### Rashash on Bava Batra 162b:2
@@ -12224,7 +12224,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/162b:2)
 
 
-**תד"ה ואל. ולכן לא גזרי קרובים אטו אויר דאפי' כו'.**כצ"ל. ותיבות שני שיטין מיותרים:
+**תד"ה ואל. ולכן לא גזרי קרובים אטו אויר דאפי' כו'.** כצ"ל. ותיבות שני שיטין מיותרים:
 
 
 
@@ -12235,7 +12235,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/163a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/163a:1)
 
 
-**תד"ה נמצא. וי"ל התם כו' דעדי הגט א"ח אלא זה בפ"ז כו' יאמרו קרובים לשם עדות חתמו כו'.**כצ"ל. ומה שבינתיים נראה למחוק:
+**תד"ה נמצא. וי"ל התם כו' דעדי הגט א"ח אלא זה בפ"ז כו' יאמרו קרובים לשם עדות חתמו כו'.** כצ"ל. ומה שבינתיים נראה למחוק:
 
 
 ###### Rashash on Bava Batra 163a:2
@@ -12251,7 +12251,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/163a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/163a:3)
 
 
-**גמרא בין עדים לאשרתא נמי כו' מאי דבעי ומחתים סהדי.**כ"נ דצ"ל. דכאן הכוונה דיזייף ג"כ חתימת העדים ויקיימו מהאשרתא:
+**גמרא בין עדים לאשרתא נמי כו' מאי דבעי ומחתים סהדי.** כ"נ דצ"ל. דכאן הכוונה דיזייף ג"כ חתימת העדים ויקיימו מהאשרתא:
 
 
 ###### Rashash on Bava Batra 163a:4
@@ -12259,7 +12259,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/163a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/163a:4)
 
 
-**ר"ש ד"ה ומשני דמטייט. אבל אם בא הנפק לפנינו ויש בו ב' שיטין כו' פסול הוא של"נ כת"ח.**ור"ל אע"פ שאין כאן חשש זיוף וכמש"כ הרש"א בתד"ה ריו"ח. מ"מ פסול הוא של"נ כת"ח. אבל א"כ אולי אפי' שיטה א' חלק פסול מטעם זה וכריו"ח ועוד ק' היכן מצינו תק"ח בזה:
+**ר"ש ד"ה ומשני דמטייט. אבל אם בא הנפק לפנינו ויש בו ב' שיטין כו' פסול הוא של"נ כת"ח.** ור"ל אע"פ שאין כאן חשש זיוף וכמש"כ הרש"א בתד"ה ריו"ח. מ"מ פסול הוא של"נ כת"ח. אבל א"כ אולי אפי' שיטה א' חלק פסול מטעם זה וכריו"ח ועוד ק' היכן מצינו תק"ח בזה:
 
 
 ###### Rashash on Bava Batra 163a:5
@@ -12329,7 +12329,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/164a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/164a:5)
 
 
-**תד"ה גופא. וריב"ם פי' כו' כיון וכו' ואם ימחקנו כו' ב' פעמים והעדים שחתומים על הנייר כו'.**כ"נ להגיה ותסור הצ"ע דהמהרש"א:
+**תד"ה גופא. וריב"ם פי' כו' כיון וכו' ואם ימחקנו כו' ב' פעמים והעדים שחתומים על הנייר כו'.** כ"נ להגיה ותסור הצ"ע דהמהרש"א:
 
 
 ###### Rashash on Bava Batra 164a:6
@@ -12356,7 +12356,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/164b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/164b:1)
 
 
-**ר"ש ד"ה למעלה. וכתב קירות**הס"ד:
+**ר"ש ד"ה למעלה. וכתב קירות** הס"ד:
 
 
 ###### Rashash on Bava Batra 164b:2
@@ -12364,7 +12364,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/164b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/164b:2)
 
 
-**ר"ש ד"ה הרי. ומראיהן שפל כו'.**כצ"ל:
+**ר"ש ד"ה הרי. ומראיהן שפל כו'.** כצ"ל:
 
 
 
@@ -12375,7 +12375,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165a:1)
 
 
-**ר"ש ד"ה ור"א מכשיר. דסבר מראה מקום כו' לטרוח וללכת בשבילה עד אותו מקום כו'.**ורש"י פי' שם ובגיטין מראה מקום שם תמצאנו:
+**ר"ש ד"ה ור"א מכשיר. דסבר מראה מקום כו' לטרוח וללכת בשבילה עד אותו מקום כו'.** ורש"י פי' שם ובגיטין מראה מקום שם תמצאנו:
 
 
 ###### Rashash on Bava Batra 165a:2
@@ -12391,7 +12391,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165a:3)
 
 
-**בא"ד מנה דאודאי לך בהאי שטרא כו'.**כצ"ל:
+**בא"ד מנה דאודאי לך בהאי שטרא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 165a:4
@@ -12399,7 +12399,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165a:4)
 
 
-**בא"ד והכי משמע נמי כו' ואי הוה כששניהם מעידין כו'.**כצ"ל:
+**בא"ד והכי משמע נמי כו' ואי הוה כששניהם מעידין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 165a:5
@@ -12418,7 +12418,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:1)
 
 
-**גמרא תדע דשלחו חברייא לר' ירמיה כו'.**כצ"ל ומלת מתם נראה למחוק וכן ליתא לקמן וברי"ף ורא"ש:
+**גמרא תדע דשלחו חברייא לר' ירמיה כו'.** כצ"ל ומלת מתם נראה למחוק וכן ליתא לקמן וברי"ף ורא"ש:
 
 
 ###### Rashash on Bava Batra 165b:2
@@ -12426,7 +12426,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:2)
 
 
-**ר"ש ד"ה על דא עיילוה. רגלו אחת חוץ לחמשים ורגלו א' בתוך חמשים**כצ"ל. והסופר נשתבש מהא דעירובין (נ"ב ב'):
+**ר"ש ד"ה על דא עיילוה. רגלו אחת חוץ לחמשים ורגלו א' בתוך חמשים** כצ"ל. והסופר נשתבש מהא דעירובין (נ"ב ב'):
 
 
 ###### Rashash on Bava Batra 165b:3
@@ -12434,7 +12434,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:3)
 
 
-**תד"ה ה"נ. ורשב"ם פי' כו' דלא גבי מב"ח.**לפנינו איתא אינו טורף ממשעבדי:
+**תד"ה ה"נ. ורשב"ם פי' כו' דלא גבי מב"ח.** לפנינו איתא אינו טורף ממשעבדי:
 
 
 ###### Rashash on Bava Batra 165b:4
@@ -12466,7 +12466,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:7)
 
 
-**ר"ש ד"ה למה. אחריות ממון זה כך וכך קבלתי כו'.**כצ"ל וכ"ה ברש"י שברי"ף וברע"ב
+**ר"ש ד"ה למה. אחריות ממון זה כך וכך קבלתי כו'.** כצ"ל וכ"ה ברש"י שברי"ף וברע"ב
 
 
 ###### Rashash on Bava Batra 165b:8
@@ -12474,7 +12474,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:8)
 
 
-**תד"ה אימא. ותימה דאי**(כ"ה הב"ח) נסכא כו' מאי שנא נסכא ממיני פרוטות כו'. ר"ל מ"ש דבהא דקתני כל מה שירצה לוה מגביהו נכללו ביה כל מיני פרוטות דהיינו מעות ופונדיונין ואיסרין (לבד פריטי דנחשא) ונסכא לא ליהוי בכללי' דליפרוך ואימא נסכא:
+**תד"ה אימא. ותימה דאי** (כ"ה הב"ח) נסכא כו' מאי שנא נסכא ממיני פרוטות כו'. ר"ל מ"ש דבהא דקתני כל מה שירצה לוה מגביהו נכללו ביה כל מיני פרוטות דהיינו מעות ופונדיונין ואיסרין (לבד פריטי דנחשא) ונסכא לא ליהוי בכללי' דליפרוך ואימא נסכא:
 
 
 ###### Rashash on Bava Batra 165b:9
@@ -12482,7 +12482,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/165b:9)
 
 
-**בא"ד**(בדף הב') ושיעור היה (כצ"ל) לנסכא פחותה שהיו יודעים כו'. ר"ל דודאי הא דפריך ואימא נסכא היינו הפחותה שבנסכות (ומ"מ היא גדולה מדינר) ולהם היה ידוע שיעורה:
+**בא"ד** (בדף הב') ושיעור היה (כצ"ל) לנסכא פחותה שהיו יודעים כו'. ר"ל דודאי הא דפריך ואימא נסכא היינו הפחותה שבנסכות (ומ"מ היא גדולה מדינר) ולהם היה ידוע שיעורה:
 
 
 
@@ -12493,7 +12493,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:1)
 
 
-**ר"ש ד"ה ספק ה' זיבות. וראתה ה' חדשים ג"י רצופים כו'.**אינו ר"ל דבינתיים ודאי לא ראתה דא"כ מפעם ראשון ואילך הי' ודאי תחלת נדה כמו שנתבאר בערכין (ח') בסוגיא דטועה. אלא שבאותן הימים ספק לה:
+**ר"ש ד"ה ספק ה' זיבות. וראתה ה' חדשים ג"י רצופים כו'.** אינו ר"ל דבינתיים ודאי לא ראתה דא"כ מפעם ראשון ואילך הי' ודאי תחלת נדה כמו שנתבאר בערכין (ח') בסוגיא דטועה. אלא שבאותן הימים ספק לה:
 
 
 ###### Rashash on Bava Batra 166a:2
@@ -12501,7 +12501,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:2)
 
 
-**ר"ש ד"ה ואין השאר**שבסה"ע. ור"ע דאמר התם כו'. כצ"ל וע"ש:
+**ר"ש ד"ה ואין השאר** שבסה"ע. ור"ע דאמר התם כו'. כצ"ל וע"ש:
 
 
 ###### Rashash on Bava Batra 166a:3
@@ -12517,7 +12517,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:4)
 
 
-**תד"ה אר"א. דלא קאתי לדחויי דאביי.**כצ"ל:
+**תד"ה אר"א. דלא קאתי לדחויי דאביי.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 166a:5
@@ -12525,7 +12525,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:5)
 
 
-**בסה"ד כי ההוא דרב אסי כו'.**כצ"ל:
+**בסה"ד כי ההוא דרב אסי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 166a:6
@@ -12533,7 +12533,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:6)
 
 
-**תד"ה לפי. ול"ג בדינרין של כסף לא ידענא כו'.**כצ"ל:
+**תד"ה לפי. ול"ג בדינרין של כסף לא ידענא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 166a:7
@@ -12541,7 +12541,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:7)
 
 
-**בא"ד אם נפשך לומר כיון שיאמר זוזי כו'.**כצ"ל:
+**בא"ד אם נפשך לומר כיון שיאמר זוזי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 166a:8
@@ -12549,7 +12549,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166a:8)
 
 
-**תד"ה נכנס**(בע"ב) כי מוקי טעמא דר"ע דלא חייש לפשיעה. כצ"ל:
+**תד"ה נכנס** (בע"ב) כי מוקי טעמא דר"ע דלא חייש לפשיעה. כצ"ל:
 
 
 
@@ -12560,7 +12560,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:1)
 
 
-**ר"ש בד"ה בריבעתים. במס' מע"ש בש"א כו' וברביעית כסף בריבעא מעות.**כצ"ל:
+**ר"ש בד"ה בריבעתים. במס' מע"ש בש"א כו' וברביעית כסף בריבעא מעות.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 166b:2
@@ -12568,7 +12568,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:2)
 
 
-**תד"ה א"כ**(הא'). מה שכותבין פעמיים בענין הראשון כו'. כצ"ל:
+**תד"ה א"כ** (הא'). מה שכותבין פעמיים בענין הראשון כו'. כצ"ל:
 
 
 ###### Rashash on Bava Batra 166b:3
@@ -12584,7 +12584,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:4)
 
 
-**ר"ש ד"ה קפל. וי"פ גימטריא כו' והבל הוא.**עי' לעיל (ע"ה ב') בפי' ד"ה אר"ל וצע"ק:
+**ר"ש ד"ה קפל. וי"פ גימטריא כו' והבל הוא.** עי' לעיל (ע"ה ב') בפי' ד"ה אר"ל וצע"ק:
 
 
 ###### Rashash on Bava Batra 166b:5
@@ -12592,7 +12592,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:5)
 
 
-**בא"ד אלא הני נקט.**כ"נ דצ"ל:
+**בא"ד אלא הני נקט.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 166b:6
@@ -12608,7 +12608,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/166b:7)
 
 
-**תד"ה ספל. כמו שלשים חצאין דלעיל במ"ש**(קמ"ה). עמש"כ שם בס"ד:
+**תד"ה ספל. כמו שלשים חצאין דלעיל במ"ש** (קמ"ה). עמש"כ שם בס"ד:
 
 
 
@@ -12627,7 +12627,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167a:2)
 
 
-**ר"ש ד"ה ושובר. דלדידה חוב כו'.**כצ"ל:
+**ר"ש ד"ה ושובר. דלדידה חוב כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 167a:3
@@ -12635,7 +12635,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167a:3)
 
 
-**תד"ה אע"פ. וא"ת וליחוש כו' וטרפה כו'.**בגיטין (י"ז ב') בסד"ה עד ובב"מ שם הקשו ג"כ דליחוש שמא תזנה ויחפה עליה ותירצו כדהכא. והנ"י כאן התחיל בתרוייהו וסיים משום דצריכה להביא ראיה אימת מטא גיטא לידה ע"ש. וזה לא יספיק לחשש דחיפוי דמספיקא לא קטלינן לה:
+**תד"ה אע"פ. וא"ת וליחוש כו' וטרפה כו'.** בגיטין (י"ז ב') בסד"ה עד ובב"מ שם הקשו ג"כ דליחוש שמא תזנה ויחפה עליה ותירצו כדהכא. והנ"י כאן התחיל בתרוייהו וסיים משום דצריכה להביא ראיה אימת מטא גיטא לידה ע"ש. וזה לא יספיק לחשש דחיפוי דמספיקא לא קטלינן לה:
 
 
 ###### Rashash on Bava Batra 167a:4
@@ -12643,7 +12643,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167a:4)
 
 
-**תד"ה ושובר. אע"ג דמצי לפרש דאומרת מזוייף כו'.**כצ"ל:
+**תד"ה ושובר. אע"ג דמצי לפרש דאומרת מזוייף כו'.** כצ"ל:
 
 
 
@@ -12662,7 +12662,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167b:2)
 
 
-**שם אמר אנא נמי א"ל לאו איהי היא**(פי' בשעה שבאה לפני לחתום על השובר) וא"ל מיקש כו' (פי' ואפת לדבריהם וחתמתי דהרי הכירה על פיה ועי' ברא"ש ועתה כשאמרה לאו אנא הואי הודה לדבריה ושהם הטעוהו אז) ואמר אביי אע"ג כו' כיון שהגיד (ר"ל ובמאי דחתים ה"ל כהגדה כדאיתא בכתובות י"ח ב') שוב אחו"מ (ר"ל וא"כ לא נאמינוהו שוב במה שאומר עכשיו שאיננה היא) צורבא כו' (ר"ל ולכן נאמן במה שאומר דמעיקרא לא דק) ועי' בנ"י. ויתורץ בזה גם קושיית התוס' לקמן בד"ה כיון ופי' הרשב"ם בזה דחוק:
+**שם אמר אנא נמי א"ל לאו איהי היא** (פי' בשעה שבאה לפני לחתום על השובר) וא"ל מיקש כו' (פי' ואפת לדבריהם וחתמתי דהרי הכירה על פיה ועי' ברא"ש ועתה כשאמרה לאו אנא הואי הודה לדבריה ושהם הטעוהו אז) ואמר אביי אע"ג כו' כיון שהגיד (ר"ל ובמאי דחתים ה"ל כהגדה כדאיתא בכתובות י"ח ב') שוב אחו"מ (ר"ל וא"כ לא נאמינוהו שוב במה שאומר עכשיו שאיננה היא) צורבא כו' (ר"ל ולכן נאמן במה שאומר דמעיקרא לא דק) ועי' בנ"י. ויתורץ בזה גם קושיית התוס' לקמן בד"ה כיון ופי' הרשב"ם בזה דחוק:
 
 
 ###### Rashash on Bava Batra 167b:3
@@ -12670,7 +12670,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167b:3)
 
 
-**תד"ה שם. ומתניתין גופה לכך דברה באלו לפי שכבר הוצרכה להזכירם.**כצ"ל ועי' רש"א:
+**תד"ה שם. ומתניתין גופה לכך דברה באלו לפי שכבר הוצרכה להזכירם.** כצ"ל ועי' רש"א:
 
 
 ###### Rashash on Bava Batra 167b:4
@@ -12678,7 +12678,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/167b:4)
 
 
-**תד"ה וליחוש. ואי אליבא דר' אלעזר פריך.**כצ"ל בל"י:
+**תד"ה וליחוש. ואי אליבא דר' אלעזר פריך.** כצ"ל בל"י:
 
 
 
@@ -12697,7 +12697,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168a:2)
 
 
-**שם דניחא ליה לחמוה לקרובי'.**כצ"ל:
+**שם דניחא ליה לחמוה לקרובי'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 168a:3
@@ -12721,7 +12721,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168a:5)
 
 
-**ר"ש ד"ה והשליש את שטרו. שהרי טורח היה להם לכתוב שובר.**ר"ל ולהשלישו על תנאי הזה:
+**ר"ש ד"ה והשליש את שטרו. שהרי טורח היה להם לכתוב שובר.** ר"ל ולהשלישו על תנאי הזה:
 
 
 ###### Rashash on Bava Batra 168a:6
@@ -12737,7 +12737,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168a:7)
 
 
-**תד"ה מעמיד. דבשביל העדים כו'.**פי' דאף אם יבואו העדים שהיו חתומים על השטר שנמחק ויעידו שחתמו לו שטר כזה לא תיהוי אלא מלוה ע"פ ועי' תומים סי' מ"א אות ד':
+**תד"ה מעמיד. דבשביל העדים כו'.** פי' דאף אם יבואו העדים שהיו חתומים על השטר שנמחק ויעידו שחתמו לו שטר כזה לא תיהוי אלא מלוה ע"פ ועי' תומים סי' מ"א אות ד':
 
 
 
@@ -12756,7 +12756,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/168b:2)
 
 
-**תד"ה אבל. שאז אין כותבין זמן ויאמר שאח"כ כו'.**כ"ה גי' הישנה ונכונה היא. והגי' שבגליון מהרש"א לל"צ וגם היא משובשת:
+**תד"ה אבל. שאז אין כותבין זמן ויאמר שאח"כ כו'.** כ"ה גי' הישנה ונכונה היא. והגי' שבגליון מהרש"א לל"צ וגם היא משובשת:
 
 
 
@@ -12767,7 +12767,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169a:1)
 
 
-**גמרא ואמר ליה לבע"ח שוף לי כו'.**כצ"ל:
+**גמרא ואמר ליה לבע"ח שוף לי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 169a:2
@@ -12775,7 +12775,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169a:2)
 
 
-**ר"ש ד"ה והאמר ר"נ. ומזמנינן ליה ללוה בדינא ואי לא אתי כו'.**כצ"ל ומלת כדאמרי' מיותרת:
+**ר"ש ד"ה והאמר ר"נ. ומזמנינן ליה ללוה בדינא ואי לא אתי כו'.** כצ"ל ומלת כדאמרי' מיותרת:
 
 
 ###### Rashash on Bava Batra 169a:3
@@ -12794,7 +12794,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:1)
 
 
-**ר"ש ד"ה א"ל ר"א. גבי מלוה שאבד שטרו דכותבין שובר ללוה ויפרע חובו למלוה או פרע מקצת חובו שנכתוב לו שובר והכא גבי מו"מ כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה א"ל ר"א. גבי מלוה שאבד שטרו דכותבין שובר ללוה ויפרע חובו למלוה או פרע מקצת חובו שנכתוב לו שובר והכא גבי מו"מ כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 169b:2
@@ -12810,7 +12810,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:3)
 
 
-**ר"ש ד"ה אחריות. בין בשטרי הלואה**הס"ד ומה"ד דלא כתב והוא ציון בדברי ר"א וא"ש מלת לא וכ"נ כוונת הרש"ל:
+**ר"ש ד"ה אחריות. בין בשטרי הלואה** הס"ד ומה"ד דלא כתב והוא ציון בדברי ר"א וא"ש מלת לא וכ"נ כוונת הרש"ל:
 
 
 ###### Rashash on Bava Batra 169b:4
@@ -12818,7 +12818,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:4)
 
 
-**ר"ש ד"ה רבי סבר. שהרי שמעון כו' מסר לי כו'.**כצ"ל:
+**ר"ש ד"ה רבי סבר. שהרי שמעון כו' מסר לי כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 169b:5
@@ -12834,7 +12834,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:6)
 
 
-**תד"ה בעלמא. אבל בשטרי מו"מ אם יפסיד כו'.**נראה דר"ל אם יחזור וימכרנה למוכר ושוב יחזור ויקנה ממנו. והשובר פוסל כל השטרות שיצאו על שדה זו ע"ש הלוקח הזה. ולכן גי' רש"ל שמא יפסיד פעם אחרת נכונה:
+**תד"ה בעלמא. אבל בשטרי מו"מ אם יפסיד כו'.** נראה דר"ל אם יחזור וימכרנה למוכר ושוב יחזור ויקנה ממנו. והשובר פוסל כל השטרות שיצאו על שדה זו ע"ש הלוקח הזה. ולכן גי' רש"ל שמא יפסיד פעם אחרת נכונה:
 
 
 ###### Rashash on Bava Batra 169b:7
@@ -12842,7 +12842,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/169b:7)
 
 
-**תד"ה בחזקה. וקיי"ל דבצריך לברר קא מיפלגי.**כ"ה הלשון בסנהדרין שם ולכן הגהת הב"ח לל"צ:
+**תד"ה בחזקה. וקיי"ל דבצריך לברר קא מיפלגי.** כ"ה הלשון בסנהדרין שם ולכן הגהת הב"ח לל"צ:
 
 
 ###### Rashash on Bava Batra 169b:8
@@ -12869,7 +12869,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170a:2)
 
 
-**ר"ש ד"ה אלא אמר אביי. הכתוב בשם אחר ומסרו לזה פליגי.**כ"ה הגי' הישנה וכ"ה ברש"ל. ומה שנמחק בגליון בשם הרש"א הוא שבוש עי' ברש"א שכתב כו':
+**ר"ש ד"ה אלא אמר אביי. הכתוב בשם אחר ומסרו לזה פליגי.** כ"ה הגי' הישנה וכ"ה ברש"ל. ומה שנמחק בגליון בשם הרש"א הוא שבוש עי' ברש"א שכתב כו':
 
 
 
@@ -12880,7 +12880,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170b:1)
 
 
-**ר"ש ד"ה א"ל ר"י. שיהא הלוה בדאגת כו' ולא המלוה.**נראה דר"ל דהמלוה לא יצטרך כ"כ לדאוג על שמירת שטר חובו דאף אם יאבד יכתוב לו שובר:
+**ר"ש ד"ה א"ל ר"י. שיהא הלוה בדאגת כו' ולא המלוה.** נראה דר"ל דהמלוה לא יצטרך כ"כ לדאוג על שמירת שטר חובו דאף אם יאבד יכתוב לו שובר:
 
 
 ###### Rashash on Bava Batra 170b:2
@@ -12888,7 +12888,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170b:2)
 
 
-**תד"ה אין. מ"מ אע"פ שאין דומה לגמרי כו'.**כצ"ל בלא ו':
+**תד"ה אין. מ"מ אע"פ שאין דומה לגמרי כו'.** כצ"ל בלא ו':
 
 
 ###### Rashash on Bava Batra 170b:3
@@ -12896,7 +12896,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/170b:3)
 
 
-**בא"ד אע"ג דמצי לאטעויינהו כו'**עד מ"מ מזיק כו'. הלשון מגומגם ועמש"כ שם (מ"ב) בד"ה ר"ש:
+**בא"ד אע"ג דמצי לאטעויינהו כו'** עד מ"מ מזיק כו'. הלשון מגומגם ועמש"כ שם (מ"ב) בד"ה ר"ש:
 
 
 
@@ -12907,7 +12907,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/171a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/171a:1)
 
 
-**תד"ה אלא. והכא אע"פ שלוה מצוה כו' לעשות שטר מזמן ראשון כו'.**כצ"ל:
+**תד"ה אלא. והכא אע"פ שלוה מצוה כו' לעשות שטר מזמן ראשון כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 171a:2
@@ -12915,7 +12915,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/171a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/171a:2)
 
 
-**תד"ה כותבין. וי"ל כו' דהוא אמר אבד שטרי וחיישינן כו'.**כצ"ל:
+**תד"ה כותבין. וי"ל כו' דהוא אמר אבד שטרי וחיישינן כו'.** כצ"ל:
 
 
 
@@ -12926,7 +12926,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/171b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/171b:1)
 
 
-**ר"ש ד"ה המוקדמין. רב אסי מוקי לה בשטרי הקנאה.**כצ"ל:
+**ר"ש ד"ה המוקדמין. רב אסי מוקי לה בשטרי הקנאה.** כצ"ל:
 
 
 
@@ -12937,7 +12937,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172a:1)
 
 
-**ר"ש ד"ה א"ר אשי. שהרי פרע לי המותר וקרעו שטר זה.**כצ"ל:
+**ר"ש ד"ה א"ר אשי. שהרי פרע לי המותר וקרעו שטר זה.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 172a:2
@@ -12945,7 +12945,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172a:2)
 
 
-**תד"ה עבידו. ואור"י כו' אפי' ידעינן שאינו פרוע.**תימה דאכתי איכא למיחש שמא יפרענו אח"כ ע"י שובר. ולע"ד י"ל דהכא מיירי שהלוה לפנינו ומודה שלא פרעו וידע להזהר בכתיבת השובר אם יפרענו אח"כ:
+**תד"ה עבידו. ואור"י כו' אפי' ידעינן שאינו פרוע.** תימה דאכתי איכא למיחש שמא יפרענו אח"כ ע"י שובר. ולע"ד י"ל דהכא מיירי שהלוה לפנינו ומודה שלא פרעו וידע להזהר בכתיבת השובר אם יפרענו אח"כ:
 
 
 
@@ -12956,7 +12956,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172b:1)
 
 
-**ר"ש ד"ה דלמא א"ש. וכי היכי דר' אלעזר כו'.**כצ"ל בל"י וכן כולן וכן בתוס':
+**ר"ש ד"ה דלמא א"ש. וכי היכי דר' אלעזר כו'.** כצ"ל בל"י וכן כולן וכן בתוס':
 
 
 ###### Rashash on Bava Batra 172b:2
@@ -12964,7 +12964,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/172b:2)
 
 
-**תד"ה מינך. וכן ההיא כו' ובשנים אוחזין**(י"ח). עמש"כ שם ונשמט שם ציון להתוס' שלפנינו:
+**תד"ה מינך. וכן ההיא כו' ובשנים אוחזין** (י"ח). עמש"כ שם ונשמט שם ציון להתוס' שלפנינו:
 
 
 
@@ -12986,7 +12986,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/173b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/173b:1)
 
 
-**גמרא ורהב רעיך.**כצ"ל מלא יו"ד עפרש"י ביומא שם:
+**גמרא ורהב רעיך.** כצ"ל מלא יו"ד עפרש"י ביומא שם:
 
 
 
@@ -12997,7 +12997,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174a:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174a:1)
 
 
-**א"ר בר בר חנה אריו"ח כ"מ ששנה כו'.**כצ"ל וכ"ה בכה"מ המצויינים:
+**א"ר בר בר חנה אריו"ח כ"מ ששנה כו'.** כצ"ל וכ"ה בכה"מ המצויינים:
 
 
 ###### Rashash on Bava Batra 174a:2
@@ -13005,7 +13005,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174a:2)
 
 
-**ר"ש ד"ה תן לו. מסור כו' אלא שליחותיה דהאי כו'.**וקבלן דכתובה דלקמן ע"כ אינו מפרש כמ"ש הרמב"ם בפי"ז מהל' אישות ה"ט שא"ל הנשאי לזה ואני נותן כו' דשם לא שייך דשליחותיה קעבדא אלא יפרש כמש"כ זקינו רש"י בגיטין (מ"ט ב') ובערכין (כ"ג ב') וכפי ביאור הנ"י כאן כוונתו בשם הרשב"א ע"ש. והתוי"ט ל"ד בהעתיקו דברי הרשב"ם והרמב"ם יחד ואין זיווגם עולה יפה:
+**ר"ש ד"ה תן לו. מסור כו' אלא שליחותיה דהאי כו'.** וקבלן דכתובה דלקמן ע"כ אינו מפרש כמ"ש הרמב"ם בפי"ז מהל' אישות ה"ט שא"ל הנשאי לזה ואני נותן כו' דשם לא שייך דשליחותיה קעבדא אלא יפרש כמש"כ זקינו רש"י בגיטין (מ"ט ב') ובערכין (כ"ג ב') וכפי ביאור הנ"י כאן כוונתו בשם הרשב"א ע"ש. והתוי"ט ל"ד בהעתיקו דברי הרשב"ם והרמב"ם יחד ואין זיווגם עולה יפה:
 
 
 ###### Rashash on Bava Batra 174a:3
@@ -13021,7 +13021,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174a:4)
 
 
-**תד"ה ואם**(בע"ב) ובמקום כו' כי אם מטלטלין לא כייפינן כו'. כצ"ל בלא ו' וכ"ה במרדכי שהביא המהרש"א:
+**תד"ה ואם** (בע"ב) ובמקום כו' כי אם מטלטלין לא כייפינן כו'. כצ"ל בלא ו' וכ"ה במרדכי שהביא המהרש"א:
 
 
 
@@ -13032,7 +13032,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/174b:1)
 
 
-**גמרא זה המשיא עצה למכור בנכסין כו'.**כצ"ל וכ"ה בכה"מ שהובא זה המאמר:
+**גמרא זה המשיא עצה למכור בנכסין כו'.** כצ"ל וכ"ה בכה"מ שהובא זה המאמר:
 
 
 ###### Rashash on Bava Batra 174b:2
@@ -13067,7 +13067,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:2)
 
 
-**ר"ש ד"ה ופרכינן מכלל. ואי משום כו' לא ה"ל ליתן כו' עד לאחר מותו.**משמע דנותנים דקאמרי רו"ש היינו מיד א"כ מאי פריך מהא דאמרי דמלוה ע"פ אינו גובה מן היורשין וצ"ע:
+**ר"ש ד"ה ופרכינן מכלל. ואי משום כו' לא ה"ל ליתן כו' עד לאחר מותו.** משמע דנותנים דקאמרי רו"ש היינו מיד א"כ מאי פריך מהא דאמרי דמלוה ע"פ אינו גובה מן היורשין וצ"ע:
 
 
 ###### Rashash on Bava Batra 175a:3
@@ -13083,7 +13083,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:4)
 
 
-**תד"ה חזר. והא דאמר א"נ כו' היינו דטפי מסתבר כו'.**כה"ג כתבתי במגילה (ג' ב') בד"ה ולאחותו והבאתי עוד דוגמא לזה מסנהדרין (ר"ד נ"ה) ע"ש:
+**תד"ה חזר. והא דאמר א"נ כו' היינו דטפי מסתבר כו'.** כה"ג כתבתי במגילה (ג' ב') בד"ה ולאחותו והבאתי עוד דוגמא לזה מסנהדרין (ר"ד נ"ה) ע"ש:
 
 
 ###### Rashash on Bava Batra 175a:5
@@ -13091,7 +13091,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:5)
 
 
-**בא"ד ומ"מ יכול כו' שיהו מודים אחרי כן שטעה משום דקנין כו'.**כצ"ל:
+**בא"ד ומ"מ יכול כו' שיהו מודים אחרי כן שטעה משום דקנין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175a:6
@@ -13099,7 +13099,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:6)
 
 
-**תד"ה המלוה. אע"פ שאין כתובים דהוה כמלוה ע"פ.**כצ"ל ומלת משום למחוק:
+**תד"ה המלוה. אע"פ שאין כתובים דהוה כמלוה ע"פ.** כצ"ל ומלת משום למחוק:
 
 
 ###### Rashash on Bava Batra 175a:7
@@ -13107,7 +13107,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175a:7)
 
 
-**בא"ד אלא טעמא כו' ומזון האשה כו'.**כצ"ל:
+**בא"ד אלא טעמא כו' ומזון האשה כו'.** כצ"ל:
 
 
 
@@ -13126,7 +13126,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:2)
 
 
-**ר"ש ד"ה ומי אמר רבה. דכמאן דמשעבד בחיי אבוהון דמי.**ע"ש בפי"נ דלשונו שם מדויק יותר:
+**ר"ש ד"ה ומי אמר רבה. דכמאן דמשעבד בחיי אבוהון דמי.** ע"ש בפי"נ דלשונו שם מדויק יותר:
 
 
 ###### Rashash on Bava Batra 175b:3
@@ -13134,7 +13134,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:3)
 
 
-**ר"ש ד"ה ומשני לטעמייהו. דאמרי התם כו'.**כצ"ל:
+**ר"ש ד"ה ומשני לטעמייהו. דאמרי התם כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175b:4
@@ -13142,7 +13142,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:4](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:4)
 
 
-**תד"ה ד"ת. ואפי' אמר בהדיא הכי לא הוה דיוקא דשפיר כו'.**כצ"ל:
+**תד"ה ד"ת. ואפי' אמר בהדיא הכי לא הוה דיוקא דשפיר כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175b:5
@@ -13150,7 +13150,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:5](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:5)
 
 
-תד"ה **אינו. וי"ל כו' ואינו חושש לקלא לגבייה דלקוחות כו'.**כצ"ל ועי' לעיל (ר"ד מ"ב) ובב"ק (ר"ד י"ב) בדבריהם:
+תד"ה **אינו. וי"ל כו' ואינו חושש לקלא לגבייה דלקוחות כו'.** כצ"ל ועי' לעיל (ר"ד מ"ב) ובב"ק (ר"ד י"ב) בדבריהם:
 
 
 ###### Rashash on Bava Batra 175b:6
@@ -13158,7 +13158,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:6](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:6)
 
 
-**תד"ה לא. ומשום קלא גובה מן היורשים ומן הלקוחות שלא תנעל דלת הלווים.**כצ"ל:
+**תד"ה לא. ומשום קלא גובה מן היורשים ומן הלקוחות שלא תנעל דלת הלווים.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175b:7
@@ -13166,7 +13166,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:7](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:7)
 
 
-**בא"ד מספקא לרבי אי משום תפיס דמיחשב למוחזק.**כצ"ל:
+**בא"ד מספקא לרבי אי משום תפיס דמיחשב למוחזק.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175b:8
@@ -13174,7 +13174,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:8](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:8)
 
 
-**בא"ד ואי לא מיירי אלא ככתוב הוי טעמא כו'.**כצ"ל:
+**בא"ד ואי לא מיירי אלא ככתוב הוי טעמא כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175b:9
@@ -13182,7 +13182,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:9](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:9)
 
 
-**בא"ד משום נעילת דלת בפני הגזלנין.**כצ"ל:
+**בא"ד משום נעילת דלת בפני הגזלנין.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 175b:10
@@ -13190,7 +13190,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:10](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/175b:10)
 
 
-**תד"ה דיתבי. שהשור היה ממיתו וקברו מועיל כו'.**כצ"ל. ועמש"כ לעיל (קל"ה ב'):
+**תד"ה דיתבי. שהשור היה ממיתו וקברו מועיל כו'.** כצ"ל. ועמש"כ לעיל (קל"ה ב'):
 
 
 
@@ -13209,7 +13209,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/176a:2](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/176a:2)
 
 
-**תד"ה משעת. כדאמר ר' יוחנן דאמר ר"א בין בגיטין כו'.**כצ"ל:
+**תד"ה משעת. כדאמר ר' יוחנן דאמר ר"א בין בגיטין כו'.** כצ"ל:
 
 
 ###### Rashash on Bava Batra 176a:3
@@ -13217,7 +13217,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/176a:3](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/176a:3)
 
 
-**תד"ה והלכה. ונראה לר' דחנוק נמי דהכא בשטר ומטעמא דאלימא כו'.**כצ"ל:
+**תד"ה והלכה. ונראה לר' דחנוק נמי דהכא בשטר ומטעמא דאלימא כו'.** כצ"ל:
 
 
 
@@ -13228,7 +13228,7 @@ Version (He): Vilna Edition (Segments: 1525, License: Public Domain)
 [https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/176b:1](https://torahapp.org/share/book/Rashash%20on%20Bava%20Batra/r/176b:1)
 
 
-**ר"ש ד"ה ה"ג. ואם כתב בתוך השטר קודם חיתום כו'.**כ"נ דצ"ל:
+**ר"ש ד"ה ה"ג. ואם כתב בתוך השטר קודם חיתום כו'.** כ"נ דצ"ל:
 
 
 ###### Rashash on Bava Batra 176b:2

@@ -37,7 +37,7 @@ In the second year of Daryavesh the king, in the sixth month, on the first day o
 [https://torahapp.org/share/book/Haggai/r/1:2](https://torahapp.org/share/book/Haggai/r/1:2)
 
 
-כֹּ֥ה אָמַ֛ר יְהֹוָ֥ה צְבָא֖וֹת לֵאמֹ֑ר הָעָ֤ם הַזֶּה֙ אָֽמְר֔וּ לֹ֥א עֶת־בֹּ֛א עֶת־בֵּ֥ית יְהֹוָ֖ה לְהִבָּנֽוֹת׃{פ}
+כֹּ֥ה אָמַ֛ר יְהֹוָ֥ה צְבָא֖וֹת לֵאמֹ֑ר הָעָ֤ם הַזֶּה֙ אָֽמְר֔וּ לֹ֥א עֶת־בֹּ֛א עֶת־בֵּ֥ית יְהֹוָ֖ה לְהִבָּנֽוֹת׃ {פ}
 
 
 Thus speaks the Lord of hosts, saying, This people say, The time is not come, the time that the Lord’s house should be built.
@@ -81,7 +81,7 @@ Now therefore thus says the Lord of hosts; Consider your ways.
 [https://torahapp.org/share/book/Haggai/r/1:6](https://torahapp.org/share/book/Haggai/r/1:6)
 
 
-זְרַעְתֶּ֨ם הַרְבֵּ֜ה וְהָבֵ֣א מְעָ֗ט אָכ֤וֹל וְאֵין־לְשׇׂבְעָה֙ שָׁת֣וֹ וְאֵין־לְשׇׁכְרָ֔ה לָב֖וֹשׁ וְאֵין־לְחֹ֣ם ל֑וֹ וְהַ֨מִּשְׂתַּכֵּ֔ר מִשְׂתַּכֵּ֖ר אֶל־צְר֥וֹר נָקֽוּב׃{פ}
+זְרַעְתֶּ֨ם הַרְבֵּ֜ה וְהָבֵ֣א מְעָ֗ט אָכ֤וֹל וְאֵין־לְשׇׂבְעָה֙ שָׁת֣וֹ וְאֵין־לְשׇׁכְרָ֔ה לָב֖וֹשׁ וְאֵין־לְחֹ֣ם ל֑וֹ וְהַ֨מִּשְׂתַּכֵּ֔ר מִשְׂתַּכֵּ֖ר אֶל־צְר֥וֹר נָקֽוּב׃ {פ}
 
 
 You have sown much, and bring in little; you eat, but you have not enough; you drink, but you are not filled with drink; you clothe yourselves, but no one is warm; and he that earns wages earns wages to put them into a bag with holes.
@@ -136,7 +136,7 @@ Therefore the heaven over you is restrained from giving dew, and the earth is re
 [https://torahapp.org/share/book/Haggai/r/1:11](https://torahapp.org/share/book/Haggai/r/1:11)
 
 
-וָאֶקְרָ֨א חֹ֜רֶב עַל־הָאָ֣רֶץ וְעַל־הֶהָרִ֗ים וְעַל־הַדָּגָן֙ וְעַל־הַתִּיר֣וֹשׁ וְעַל־הַיִּצְהָ֔ר וְעַ֛ל אֲשֶׁ֥ר תּוֹצִ֖יא הָאֲדָמָ֑ה וְעַל־הָֽאָדָם֙ וְעַל־הַבְּהֵמָ֔ה וְעַ֖ל כׇּל־יְגִ֥יעַ כַּפָּֽיִם׃{פ}
+וָאֶקְרָ֨א חֹ֜רֶב עַל־הָאָ֣רֶץ וְעַל־הֶהָרִ֗ים וְעַל־הַדָּגָן֙ וְעַל־הַתִּיר֣וֹשׁ וְעַל־הַיִּצְהָ֔ר וְעַ֛ל אֲשֶׁ֥ר תּוֹצִ֖יא הָאֲדָמָ֑ה וְעַל־הָֽאָדָם֙ וְעַל־הַבְּהֵמָ֔ה וְעַ֖ל כׇּל־יְגִ֥יעַ כַּפָּֽיִם׃ {פ}
 
 
 And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the new wine, and upon the oil, and upon that which the ground brings forth, and upon men, and upon cattle, and upon all the labour of the hands.
@@ -147,7 +147,7 @@ And I called for a drought upon the land, and upon the mountains, and upon the c
 [https://torahapp.org/share/book/Haggai/r/1:12](https://torahapp.org/share/book/Haggai/r/1:12)
 
 
-וַיִּשְׁמַ֣ע זְרֻבָּבֶ֣ל׀בֶּֽן־שַׁלְתִּיאֵ֡ל וִיהוֹשֻׁ֣עַ בֶּן־יְהוֹצָדָק֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְכֹ֣ל**׀** שְׁאֵרִ֣ית הָעָ֗ם בְּקוֹל֙ יְהֹוָ֣ה אֱלֹֽהֵיהֶ֔ם וְעַל־דִּבְרֵי֙ חַגַּ֣י הַנָּבִ֔יא כַּאֲשֶׁ֥ר שְׁלָח֖וֹ יְהֹוָ֣ה אֱלֹהֵיהֶ֑ם וַיִּֽירְא֥וּ הָעָ֖ם מִפְּנֵ֥י יְהֹוָֽה׃
+וַיִּשְׁמַ֣ע זְרֻבָּבֶ֣ל ׀ בֶּֽן־שַׁלְתִּיאֵ֡ל וִיהוֹשֻׁ֣עַ בֶּן־יְהוֹצָדָק֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְכֹ֣ל **׀** שְׁאֵרִ֣ית הָעָ֗ם בְּקוֹל֙ יְהֹוָ֣ה אֱלֹֽהֵיהֶ֔ם וְעַל־דִּבְרֵי֙ חַגַּ֣י הַנָּבִ֔יא כַּאֲשֶׁ֥ר שְׁלָח֖וֹ יְהֹוָ֣ה אֱלֹהֵיהֶ֑ם וַיִּֽירְא֥וּ הָעָ֖ם מִפְּנֵ֥י יְהֹוָֽה׃
 
 
 Then Zerubbavel the son of Shalti᾽el, and Yehoshua the son of Yehożadaq, the high priest, with all the remnant of the people, obeyed the voice of the 					Lord their God, and the words of Ḥaggay the prophet, as the Lord their God had sent him, and the people feared before the Lord.
@@ -169,7 +169,7 @@ Then Ḥaggay the Lord’s messenger spoke the Lord’s message to the people, s
 [https://torahapp.org/share/book/Haggai/r/1:14](https://torahapp.org/share/book/Haggai/r/1:14)
 
 
-וַיָּ֣עַר יְהֹוָ֡ה אֶת־ר֩וּחַ֩ זְרֻבָּבֶ֨ל בֶּן־שַׁלְתִּיאֵ֜ל פַּחַ֣ת יְהוּדָ֗ה וְאֶת־ר֙וּחַ֙ יְהוֹשֻׁ֤עַ בֶּן־יְהוֹצָדָק֙ הַכֹּהֵ֣ן הַגָּד֔וֹל וְֽאֶת־ר֔וּחַ כֹּ֖ל שְׁאֵרִ֣ית הָעָ֑ם וַיָּבֹ֙אוּ֙ וַיַּעֲשׂ֣וּ מְלָאכָ֔ה בְּבֵית־יְהֹוָ֥ה צְבָא֖וֹת אֱלֹהֵיהֶֽם׃{פ}
+וַיָּ֣עַר יְהֹוָ֡ה אֶת־ר֩וּחַ֩ זְרֻבָּבֶ֨ל בֶּן־שַׁלְתִּיאֵ֜ל פַּחַ֣ת יְהוּדָ֗ה וְאֶת־ר֙וּחַ֙ יְהוֹשֻׁ֤עַ בֶּן־יְהוֹצָדָק֙ הַכֹּהֵ֣ן הַגָּד֔וֹל וְֽאֶת־ר֔וּחַ כֹּ֖ל שְׁאֵרִ֣ית הָעָ֑ם וַיָּבֹ֙אוּ֙ וַיַּעֲשׂ֣וּ מְלָאכָ֔ה בְּבֵית־יְהֹוָ֥ה צְבָא֖וֹת אֱלֹהֵיהֶֽם׃ {פ}
 
 
 And the Lord stirred up the spirit of Zerubbavel the son of Shalti᾽el, governor of Yehuda, and the spirit of Yehoshua the son of Yehożadaq, the high priest, and the spirit of all the remnant of the people; and they came and worked in the house of the Lord of hosts, their God,
@@ -227,7 +227,7 @@ Who is left among you that saw this house in its first glory? and how do you see
 [https://torahapp.org/share/book/Haggai/r/2:4](https://torahapp.org/share/book/Haggai/r/2:4)
 
 
-וְעַתָּ֣ה חֲזַ֣ק זְרֻבָּבֶ֣ל׀נְאֻם־יְהֹוָ֡ה וַחֲזַ֣ק יְהוֹשֻׁ֣עַ בֶּן־יְהוֹצָדָק֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וַחֲזַ֨ק כׇּל־עַ֥ם הָאָ֛רֶץ נְאֻם־יְהֹוָ֖ה וַֽעֲשׂ֑וּ כִּֽי־אֲנִ֣י אִתְּכֶ֔ם נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃
+וְעַתָּ֣ה חֲזַ֣ק זְרֻבָּבֶ֣ל ׀ נְאֻם־יְהֹוָ֡ה וַחֲזַ֣ק יְהוֹשֻׁ֣עַ בֶּן־יְהוֹצָדָק֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וַחֲזַ֨ק כׇּל־עַ֥ם הָאָ֛רֶץ נְאֻם־יְהֹוָ֖ה וַֽעֲשׂ֑וּ כִּֽי־אֲנִ֣י אִתְּכֶ֔ם נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃
 
 
 Yet now be strong, O Zerubbavel, says the Lord; and be strong, O Yehoshua, son of Yehożadaq, the high priest; and be strong, all you people of the land, says the Lord, and work: for I am with you, says the Lord of hosts,
@@ -238,7 +238,7 @@ Yet now be strong, O Zerubbavel, says the Lord; and be strong, O Yehoshua, son o
 [https://torahapp.org/share/book/Haggai/r/2:5](https://torahapp.org/share/book/Haggai/r/2:5)
 
 
-אֶֽת־הַדָּבָ֞ר אֲשֶׁר־כָּרַ֤תִּי אִתְּכֶם֙ בְּצֵאתְכֶ֣ם מִמִּצְרַ֔יִם וְרוּחִ֖י עֹמֶ֣דֶת בְּתוֹכְכֶ֑ם אַל־תִּירָֽאוּ׃{פ}
+אֶֽת־הַדָּבָ֞ר אֲשֶׁר־כָּרַ֤תִּי אִתְּכֶם֙ בְּצֵאתְכֶ֣ם מִמִּצְרַ֔יִם וְרוּחִ֖י עֹמֶ֣דֶת בְּתוֹכְכֶ֑ם אַל־תִּירָֽאוּ׃ {פ}
 
 
 according to the word that I covenanted with you when you came out of Miżrayim, so my spirit remains among you: fear not.
@@ -282,7 +282,7 @@ The silver is mine, and the gold is mine, says the Lord of hosts.
 [https://torahapp.org/share/book/Haggai/r/2:9](https://torahapp.org/share/book/Haggai/r/2:9)
 
 
-גָּד֣וֹל יִֽהְיֶ֡ה כְּבוֹד֩ הַבַּ֨יִת הַזֶּ֤ה הָאַֽחֲרוֹן֙ מִן־הָ֣רִאשׁ֔וֹן אָמַ֖ר יְהֹוָ֣ה צְבָא֑וֹת וּבַמָּק֤וֹם הַזֶּה֙ אֶתֵּ֣ן שָׁל֔וֹם נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃{פ}
+גָּד֣וֹל יִֽהְיֶ֡ה כְּבוֹד֩ הַבַּ֨יִת הַזֶּ֤ה הָאַֽחֲרוֹן֙ מִן־הָ֣רִאשׁ֔וֹן אָמַ֖ר יְהֹוָ֣ה צְבָא֑וֹת וּבַמָּק֤וֹם הַזֶּה֙ אֶתֵּ֣ן שָׁל֔וֹם נְאֻ֖ם יְהֹוָ֥ה צְבָאֽוֹת׃ {פ}
 
 
 The glory of this latter house shall be greater than that of the former, says the Lord of hosts: and in this place I will give peace, says the Lord of hosts.
@@ -315,7 +315,7 @@ Thus says the Lord of hosts; Ask now a Tora of the priests, saying,
 [https://torahapp.org/share/book/Haggai/r/2:12](https://torahapp.org/share/book/Haggai/r/2:12)
 
 
-הֵ֣ן**׀** יִשָּׂא־אִ֨ישׁ בְּשַׂר־קֹ֜דֶשׁ בִּכְנַ֣ף בִּגְד֗וֹ וְנָגַ֣ע בִּ֠כְנָפ֠וֹ אֶל־הַלֶּ֨חֶם וְאֶל־הַנָּזִ֜יד וְאֶל־הַיַּ֧יִן וְאֶל־שֶׁ֛מֶן וְאֶל־כׇּל־מַאֲכָ֖ל הֲיִקְדָּ֑שׁ וַיַּעֲנ֧וּ הַכֹּהֲנִ֛ים וַיֹּאמְר֖וּ לֹֽא׃
+הֵ֣ן **׀** יִשָּׂא־אִ֨ישׁ בְּשַׂר־קֹ֜דֶשׁ בִּכְנַ֣ף בִּגְד֗וֹ וְנָגַ֣ע בִּ֠כְנָפ֠וֹ אֶל־הַלֶּ֨חֶם וְאֶל־הַנָּזִ֜יד וְאֶל־הַיַּ֧יִן וְאֶל־שֶׁ֛מֶן וְאֶל־כׇּל־מַאֲכָ֖ל הֲיִקְדָּ֑שׁ וַיַּעֲנ֧וּ הַכֹּהֲנִ֛ים וַיֹּאמְר֖וּ לֹֽא׃
 
 
 If one carries consecrated meat in the skirt of his garment, and with his skirt he touches bread, or pottage, or wine, or oil, or any food, does it become holy? And the priests answered and said, No.
@@ -392,7 +392,7 @@ But now consider from this day onwards, from the twenty fourth day of the ninth 
 [https://torahapp.org/share/book/Haggai/r/2:19](https://torahapp.org/share/book/Haggai/r/2:19)
 
 
-הַע֤וֹד הַזֶּ֙רַע֙ בַּמְּגוּרָ֔ה וְעַד־הַגֶּ֨פֶן וְהַתְּאֵנָ֧ה וְהָרִמּ֛וֹן וְעֵ֥ץ הַזַּ֖יִת לֹ֣א נָשָׂ֑א מִן־הַיּ֥וֹם הַזֶּ֖ה אֲבָרֵֽךְ׃{פ}
+הַע֤וֹד הַזֶּ֙רַע֙ בַּמְּגוּרָ֔ה וְעַד־הַגֶּ֨פֶן וְהַתְּאֵנָ֧ה וְהָרִמּ֛וֹן וְעֵ֥ץ הַזַּ֖יִת לֹ֣א נָשָׂ֑א מִן־הַיּ֥וֹם הַזֶּ֖ה אֲבָרֵֽךְ׃ {פ}
 
 
 Is the seed yet in the barn? and do the vine, and the fig tree, and the pomegranate, and the olive tree, still not bring forth? from this day I will bless you.
@@ -403,7 +403,7 @@ Is the seed yet in the barn? and do the vine, and the fig tree, and the pomegran
 [https://torahapp.org/share/book/Haggai/r/2:20](https://torahapp.org/share/book/Haggai/r/2:20)
 
 
-וַיְהִ֨י דְבַר־יְהֹוָ֤ה׀שֵׁנִית֙ אֶל־חַגַּ֔י בְּעֶשְׂרִ֧ים וְאַרְבָּעָ֛ה לַחֹ֖דֶשׁ לֵאמֹֽר׃
+וַיְהִ֨י דְבַר־יְהֹוָ֤ה ׀ שֵׁנִית֙ אֶל־חַגַּ֔י בְּעֶשְׂרִ֧ים וְאַרְבָּעָ֛ה לַחֹ֖דֶשׁ לֵאמֹֽר׃
 
 
 And again the word of the Lord came to Ḥaggay on the twenty fourth day of the month, saying,

@@ -26,7 +26,7 @@ Version (En): The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncin
 [https://torahapp.org/share/book/Tractate%20Derekh%20Eretz%20Rabbah/r/1:1](https://torahapp.org/share/book/Tractate%20Derekh%20Eretz%20Rabbah/r/1:1)
 
 
-** פרק ראשון** המקדש את האשה ה״ז אוסר עליו שבע עריות אלו הן אמה ואם אמה ואם אביה בתה בת בנה ובת בתה ואחותה בזמן שהיא קיימת וכולן שנאסרו עליו אין להן היתר לאיסורן חוץ מאחות אשתו שאינה אסורה אלא בחייה ולעולם אינו פוסל את אשתו על אמה ועל בתה ועל אחותה.
+**פרק ראשון** המקדש את האשה ה״ז אוסר עליו שבע עריות אלו הן אמה ואם אמה ואם אביה בתה בת בנה ובת בתה ואחותה בזמן שהיא קיימת וכולן שנאסרו עליו אין להן היתר לאיסורן חוץ מאחות אשתו שאינה אסורה אלא בחייה ולעולם אינו פוסל את אשתו על אמה ועל בתה ועל אחותה.
 
 
 When a man betroths¹ a woman, he debars himself from [marrying] seven blood relations, viz.: her mother, her mother’s mother, her father’s mother, her daughter, her son’s daughter, her daughter’s daughter and her sister while she herself is alive.² In all these who are prohibited to him, the interdict is never lifted except in the case of his wife’s sister who is forbidden to him only during her lifetime;³ and never does he disqualify his wife [from cohabitation with him] through [his intercourse] with her mother, her daughter or her sister.⁴

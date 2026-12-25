@@ -1665,8 +1665,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 561, License: Public Doma
 [https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Mikvaot/r/3:21:1](https://torahapp.org/share/book/Yachin%20on%20Mishnah%20Mikvaot/r/3:21:1)
 
 
-****
- וכולהו או או קתני:
+וכולהו או או קתני:
 
 
 

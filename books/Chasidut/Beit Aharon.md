@@ -101,7 +101,7 @@ Version (En): Sefaria Community Translation; Ami Silver, 2020 (Segments: 10)
 [https://torahapp.org/share/book/Beit%20Aharon/s/Introduction/r/5](https://torahapp.org/share/book/Beit%20Aharon/s/Introduction/r/5)
 
 
-בראדי יום חמשי לסדר כמעשה **ל**בנ**ת** **ה**ספי**ר** לפ"ק
+בראדי יום חמשי לסדר כמעשה **ל**בנ**ת ה**ספי**ר** לפ"ק
 
 
 ###### Beit Aharon, Introduction 6

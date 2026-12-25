@@ -20,6 +20,14 @@ Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segm
 
 # Bach — part 3 of 5
 
+###### Bach, Yoreh De'ah 137:4:1
+
+[https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1)
+
+
+וכתב הרשב"א שאם נתן בו קיתון של מים וכו' פי' אם נתן דיעבד שרי אבל לכתחלה אסור ליתן דאין מבטלין איסור לכתחלה ועיין במ"ש בסימן קל"ד ס"ג בדין זה:
+
+
 ###### Bach, Yoreh De'ah 137:5:1
 
 [https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:5:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:5:1)
@@ -3679,7 +3687,7 @@ One should take note of the Purim practice‏ ‏of men and women wearing clothi
 [https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/183:1:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/183:1:1)
 
 
-**הלכות נדה**
+**הלכות נדה** 
 ואשה כי תהיה זבה וגו' ולמדו חכמים ממדרש הפסוקים וכו'. ברייתא בת"כ הביאוה הפוסקים ופירוש מדכתיב והיא גלתה את מקור דמיה לימד על הדמים שאינם אלא מן המקור בפרק כל היד (נדה דף י"ט) נפקא לן מדכתיב ויראו מואב את המים אדומים כדם למימרא דדם אדום הוא ומדכתיב מקור דמיה הרי כאן שנים וכתיב וטהרה ממקור דמיה הרי כאן שנים הרי ארבע והאנן תנן חמשה דמים טמאים באשה האדום והשחור וכקרן כרכום וכמימי אדמה וכמזוג א"ר חנינא שחור אדום הוא אלא שלקה אבל שאר אדמומית שלמטה מה' דמים לאו דם טמא הוא ואצ"ל ירוק דטהור כאשר יתבאר בעז"ה בסימן קפ"ח:
 
 

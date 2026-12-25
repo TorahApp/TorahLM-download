@@ -27,7 +27,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:1)
 
 
-**ר' יוסה**| א ר' יוסי ד רבי יוסי.
+**ר' יוסה** | א ר' יוסי ד רבי יוסי.
 
 
 ###### Variants on Sotah 1:1:2
@@ -35,7 +35,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:2)
 
 
-**בי ר'**| א בר ד בר'.
+**בי ר'** | א בר ד בר'.
 
 
 ###### Variants on Sotah 1:1:3
@@ -43,7 +43,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:3)
 
 
-**אומ'**| ד אמ'.
+**אומ'** | ד אמ'.
 
 
 ###### Variants on Sotah 1:1:4
@@ -51,7 +51,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:4)
 
 
-**משם**| א משום.
+**משם** | א משום.
 
 
 ###### Variants on Sotah 1:1:5
@@ -59,7 +59,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:5)
 
 
-**ליעזר**| א ד אליעזר.
+**ליעזר** | א ד אליעזר.
 
 
 ###### Variants on Sotah 1:1:6
@@ -67,7 +67,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:6)
 
 
-**מקנה**| א המקנא [לאשתו] ד מקנא.
+**מקנה** | א המקנא [לאשתו] ד מקנא.
 
 
 ###### Variants on Sotah 1:1:7
@@ -75,7 +75,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:7)
 
 
-**על פי**| ד ע"פ.
+**על פי** | ד ע"פ.
 
 
 ###### Variants on Sotah 1:1:8
@@ -83,7 +83,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:8)
 
 
-**על פי1**| ד ע"פ.
+**על פי1** | ד ע"פ.
 
 
 ###### Variants on Sotah 1:1:9
@@ -91,7 +91,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:9)
 
 
-**שנים**| ד שני'.
+**שנים** | ד שני'.
 
 
 ###### Variants on Sotah 1:1:10
@@ -99,7 +99,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:10)
 
 
-**השיבו**| א הושיבו.
+**השיבו** | א הושיבו.
 
 
 ###### Variants on Sotah 1:1:11
@@ -107,7 +107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:11)
 
 
-**יוסה בי ר'**| א ד יוסי בר'.
+**יוסה בי ר'** | א ד יוסי בר'.
 
 
 ###### Variants on Sotah 1:1:12
@@ -115,7 +115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:1:12)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 
@@ -126,7 +126,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:1)
 
 
-**אי זו**| א ד איזו.
+**אי זו** | א ד איזו.
 
 
 ###### Variants on Sotah 1:2:2
@@ -134,7 +134,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:2)
 
 
-**הראשונה**| א ראשונה.
+**הראשונה** | א ראשונה.
 
 
 ###### Variants on Sotah 1:2:3
@@ -142,7 +142,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:3)
 
 
-**עדות**| ד עדו'.
+**עדות** | ד עדו'.
 
 
 ###### Variants on Sotah 1:2:4
@@ -150,7 +150,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:4)
 
 
-**סתירה**| א סתירה [איזו היא עדות].
+**סתירה** | א סתירה [איזו היא עדות].
 
 
 ###### Variants on Sotah 1:2:5
@@ -158,7 +158,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:5)
 
 
-**שניה**| א ד שנייה.
+**שניה** | א ד שנייה.
 
 
 ###### Variants on Sotah 1:2:6
@@ -166,7 +166,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:6)
 
 
-**היא1**| א עדות.
+**היא1** | א עדות.
 
 
 ###### Variants on Sotah 1:2:7
@@ -174,7 +174,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:7)
 
 
-**כדי2**| א ח'.
+**כדי2** | א ח'.
 
 
 ###### Variants on Sotah 1:2:8
@@ -182,7 +182,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:8)
 
 
-**היא**| ג ח'.
+**היא** | ג ח'.
 
 
 ###### Variants on Sotah 1:2:9
@@ -190,7 +190,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:9)
 
 
-**כדי**| א ד ג ח'.
+**כדי** | א ד ג ח'.
 
 
 ###### Variants on Sotah 1:2:10
@@ -198,7 +198,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:10)
 
 
-**ר'**| ד ח'.
+**ר'** | ד ח'.
 
 
 ###### Variants on Sotah 1:2:11
@@ -206,7 +206,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:11)
 
 
-**ליעזר**| א ד אליעזר.
+**ליעזר** | א ד אליעזר.
 
 
 ###### Variants on Sotah 1:2:12
@@ -214,7 +214,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:12)
 
 
-**הכוס**| ג כוס.
+**הכוס** | ג כוס.
 
 
 ###### Variants on Sotah 1:2:13
@@ -222,7 +222,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:13)
 
 
-**עזיי**| א ד ג עזאי.
+**עזיי** | א ד ג עזאי.
 
 
 ###### Variants on Sotah 1:2:14
@@ -230,7 +230,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:14)
 
 
-**אומ'**| ג אמר'.
+**אומ'** | ג אמר'.
 
 
 ###### Variants on Sotah 1:2:15
@@ -238,7 +238,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:15)
 
 
-**מזיגת הכוס**| א ד ח'.
+**מזיגת הכוס** | א ד ח'.
 
 
 ###### Variants on Sotah 1:2:16
@@ -246,7 +246,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:16)
 
 
-**עקיבא אומ'**| ד עקיב' או'.
+**עקיבא אומ'** | ד עקיב' או'.
 
 
 ###### Variants on Sotah 1:2:17
@@ -254,7 +254,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:17)
 
 
-**לצלות.... כדי**| ד ח'.
+**לצלות.... כדי** | ד ח'.
 
 
 ###### Variants on Sotah 1:2:18
@@ -262,7 +262,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:18)
 
 
-**ביצה**| א [את] הביצה.
+**ביצה** | א [את] הביצה.
 
 
 ###### Variants on Sotah 1:2:19
@@ -270,7 +270,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:19)
 
 
-**פתירה**| א בתירה.
+**פתירה** | א בתירה.
 
 
 ###### Variants on Sotah 1:2:20
@@ -278,7 +278,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:20)
 
 
-**זו**| א זו [וזו אחר זו].
+**זו** | א זו [וזו אחר זו].
 
 
 ###### Variants on Sotah 1:2:21
@@ -286,7 +286,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:21)
 
 
-**ר' לעזר**| א אלעזר.
+**ר' לעזר** | א אלעזר.
 
 
 ###### Variants on Sotah 1:2:22
@@ -294,7 +294,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:22)
 
 
-**ירמיה**| א עזריה.
+**ירמיה** | א עזריה.
 
 
 ###### Variants on Sotah 1:2:23
@@ -302,7 +302,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:23)
 
 
-**גרדי**| א ג הגרדי.
+**גרדי** | א ג הגרדי.
 
 
 ###### Variants on Sotah 1:2:24
@@ -310,7 +310,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:24)
 
 
-**פנחס**| א מנחם ג פינחס.
+**פנחס** | א מנחם ג פינחס.
 
 
 ###### Variants on Sotah 1:2:25
@@ -318,7 +318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:25)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 1:2:26
@@ -326,7 +326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:26)
 
 
-**שתשוט**| א שתושיט ג שתו'.
+**שתשוט** | א שתושיט ג שתו'.
 
 
 ###### Variants on Sotah 1:2:27
@@ -334,7 +334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:27)
 
 
-**אצבעה**| א אצבע ד אצבע'.
+**אצבעה** | א אצבע ד אצבע'.
 
 
 ###### Variants on Sotah 1:2:28
@@ -342,7 +342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:28)
 
 
-**לתוך פיה**| ד לתו' פה.
+**לתוך פיה** | ד לתו' פה.
 
 
 ###### Variants on Sotah 1:2:29
@@ -350,7 +350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:29)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 1:2:30
@@ -358,7 +358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:30)
 
 
-**שתפשוט**| א ג שתושיט.
+**שתפשוט** | א ג שתושיט.
 
 
 ###### Variants on Sotah 1:2:31
@@ -366,7 +366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:31)
 
 
-**ותטול**| א ליטול.
+**ותטול** | א ליטול.
 
 
 ###### Variants on Sotah 1:2:32
@@ -374,7 +374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:32)
 
 
-**מתוך הסל**| ג ח'.
+**מתוך הסל** | ג ח'.
 
 
 ###### Variants on Sotah 1:2:33
@@ -382,7 +382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:33)
 
 
-**אע"פ**| א ואף על פי ג ואע"פ.
+**אע"פ** | א ואף על פי ג ואע"פ.
 
 
 ###### Variants on Sotah 1:2:34
@@ -390,7 +390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:34)
 
 
-**ראיה**| ד ראייה.
+**ראיה** | ד ראייה.
 
 
 ###### Variants on Sotah 1:2:35
@@ -398,7 +398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:35](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:35)
 
 
-**שנ'**| ג ח'.
+**שנ'** | ג ח'.
 
 
 ###### Variants on Sotah 1:2:36
@@ -406,7 +406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:36](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:36)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 1:2:37
@@ -414,7 +414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:37](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:37)
 
 
-**עליה**| א עליה [מכל אדם].
+**עליה** | א עליה [מכל אדם].
 
 
 ###### Variants on Sotah 1:2:38
@@ -422,7 +422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:38](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:38)
 
 
-**נדה**| א ג נידה.
+**נדה** | א ג נידה.
 
 
 ###### Variants on Sotah 1:2:39
@@ -430,7 +430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:39](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:39)
 
 
-**שחייבין**| ג [שאין] חייבין.
+**שחייבין** | ג [שאין] חייבין.
 
 
 ###### Variants on Sotah 1:2:40
@@ -438,7 +438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:40](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:40)
 
 
-**על ביאתה**| א עליה ד על ביאת'.
+**על ביאתה** | א עליה ד על ביאת'.
 
 
 ###### Variants on Sotah 1:2:41
@@ -446,7 +446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:41](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:41)
 
 
-**שאין חייבין**| ג שחייבין.
+**שאין חייבין** | ג שחייבין.
 
 
 ###### Variants on Sotah 1:2:42
@@ -454,7 +454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:42](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:42)
 
 
-**על ביאתה**| ג עליה.
+**על ביאתה** | ג עליה.
 
 
 ###### Variants on Sotah 1:2:43
@@ -462,7 +462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:43](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:43)
 
 
-**שיהא**| ד שהיא.
+**שיהא** | ד שהיא.
 
 
 ###### Variants on Sotah 1:2:44
@@ -470,7 +470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:44](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:44)
 
 
-**אמרו**| ג אמ'.
+**אמרו** | ג אמ'.
 
 
 ###### Variants on Sotah 1:2:45
@@ -478,7 +478,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:45](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:45)
 
 
-**וכל**| א ג כל.
+**וכל** | א ג כל.
 
 
 ###### Variants on Sotah 1:2:46
@@ -486,7 +486,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:46](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:46)
 
 
-**חייבין**| ד חייבי'.
+**חייבין** | ד חייבי'.
 
 
 ###### Variants on Sotah 1:2:47
@@ -494,7 +494,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:47](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:47)
 
 
-**דבר אחר**| א אמרו לו. ג ח'.
+**דבר אחר** | א אמרו לו. ג ח'.
 
 
 ###### Variants on Sotah 1:2:48
@@ -502,7 +502,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:48](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:48)
 
 
-**אם**| ג ח'.
+**אם** | ג ח'.
 
 
 ###### Variants on Sotah 1:2:49
@@ -510,7 +510,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:49](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:49)
 
 
-**בנדה**| א ג בנידה.
+**בנדה** | א ג בנידה.
 
 
 ###### Variants on Sotah 1:2:50
@@ -518,7 +518,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:50](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:50)
 
 
-**לזה התר**| א ד ג לה היתר.
+**לזה התר** | א ד ג לה היתר.
 
 
 ###### Variants on Sotah 1:2:51
@@ -526,7 +526,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:51](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:51)
 
 
-**איסורה**| ד אסורה.
+**איסורה** | ד אסורה.
 
 
 ###### Variants on Sotah 1:2:52
@@ -534,7 +534,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:52](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:52)
 
 
-**תאמר**| ד תאמ'.
+**תאמר** | ד תאמ'.
 
 
 ###### Variants on Sotah 1:2:53
@@ -542,7 +542,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:53](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:53)
 
 
-**היתר**| ד התיר ג התר.
+**היתר** | ד התיר ג התר.
 
 
 ###### Variants on Sotah 1:2:54
@@ -550,7 +550,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:54](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:54)
 
 
-**לאחר**| א ד ג אחר.
+**לאחר** | א ד ג אחר.
 
 
 ###### Variants on Sotah 1:2:55
@@ -558,7 +558,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:55](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:55)
 
 
-**וכן הוא אומ'**| א ג ואומ' ד וכן הו' או'.
+**וכן הוא אומ'** | א ג ואומ' ד וכן הו' או'.
 
 
 ###### Variants on Sotah 1:2:56
@@ -566,7 +566,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:56](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:56)
 
 
-**גנובים**| ד גנובי'.
+**גנובים** | ד גנובי'.
 
 
 ###### Variants on Sotah 1:2:57
@@ -574,7 +574,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:57](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:2:57)
 
 
-**וגו'**| ג ח'.
+**וגו'** | ג ח'.
 
 
 
@@ -585,7 +585,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:1)
 
 
-**יוסה**| א ד ג יוסי.
+**יוסה** | א ד ג יוסי.
 
 
 ###### Variants on Sotah 1:3:2
@@ -593,7 +593,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:2)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 1:3:3
@@ -601,7 +601,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:3)
 
 
-**הכת'**| א ד הכתוב ג כת'.
+**הכת'** | א ד הכתוב ג כת'.
 
 
 ###### Variants on Sotah 1:3:4
@@ -609,7 +609,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:3:4)
 
 
-**דכתי'**| א ד שנ' ג שנא'.
+**דכתי'** | א ד שנ' ג שנא'.
 
 
 
@@ -620,7 +620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:1)
 
 
-**מעלין אותה**| ד מעלי' אות'.
+**מעלין אותה** | ד מעלי' אות'.
 
 
 ###### Variants on Sotah 1:4:2
@@ -628,7 +628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:2)
 
 
-**לשער'**| א ד לשערי. ג ח'.
+**לשער'** | א ד לשערי. ג ח'.
 
 
 ###### Variants on Sotah 1:4:3
@@ -636,7 +636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:3)
 
 
-**מזרח**| ג ח'.
+**מזרח** | ג ח'.
 
 
 ###### Variants on Sotah 1:4:4
@@ -644,7 +644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:4)
 
 
-**לשער**| א ולשערי.
+**לשער** | א ולשערי.
 
 
 ###### Variants on Sotah 1:4:5
@@ -652,7 +652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:5)
 
 
-**[ניקנור]**| הושלם ע"פ א ד ג.
+**[ניקנור]** | הושלם ע"פ א ד ג.
 
 
 ###### Variants on Sotah 1:4:6
@@ -660,7 +660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:6)
 
 
-**[ומטהרין את היולדות]**| הושלם ע"פ א ד ג (ד היולדת).
+**[ומטהרין את היולדות]** | הושלם ע"פ א ד ג (ד היולדת).
 
 
 ###### Variants on Sotah 1:4:7
@@ -668,7 +668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:7)
 
 
-**ומטהרין**| ג ח'.
+**ומטהרין** | ג ח'.
 
 
 ###### Variants on Sotah 1:4:8
@@ -676,7 +676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:8)
 
 
-**את**| ג ואת. ד ח'.
+**את** | ג ואת. ד ח'.
 
 
 ###### Variants on Sotah 1:4:9
@@ -684,7 +684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:9)
 
 
-**המצורעין**| ד המצורעי'.
+**המצורעין** | ד המצורעי'.
 
 
 ###### Variants on Sotah 1:4:10
@@ -692,7 +692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:10)
 
 
-**את אשר**| ג אם.
+**את אשר** | ג אם.
 
 
 ###### Variants on Sotah 1:4:11
@@ -700,7 +700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:11)
 
 
-**ונשא**| ג ונש'.
+**ונשא** | ג ונש'.
 
 
 ###### Variants on Sotah 1:4:12
@@ -708,7 +708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:12)
 
 
-**ונשא... להאלותו**| ד ח'.
+**ונשא... להאלותו** | ד ח'.
 
 
 ###### Variants on Sotah 1:4:13
@@ -716,7 +716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:13)
 
 
-**להאלותו**| א ח'.
+**להאלותו** | א ח'.
 
 
 ###### Variants on Sotah 1:4:14
@@ -724,7 +724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:14)
 
 
-**ואתה**| א [ואומ'] ואתה ד ואת'.
+**ואתה** | א [ואומ'] ואתה ד ואת'.
 
 
 ###### Variants on Sotah 1:4:15
@@ -732,7 +732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:15)
 
 
-**מן**| א ד ג פ ח'.
+**מן** | א ד ג פ ח'.
 
 
 ###### Variants on Sotah 1:4:16
@@ -740,7 +740,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:16)
 
 
-**השמים**| ד השמי'.
+**השמים** | ד השמי'.
 
 
 ###### Variants on Sotah 1:4:17
@@ -748,7 +748,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:17)
 
 
-**את... וצדקתו**| א ח'.
+**את... וצדקתו** | א ח'.
 
 
 ###### Variants on Sotah 1:4:18
@@ -756,7 +756,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:18)
 
 
-**וצבתה בטנה**| ד וצבת' בטנ'.
+**וצבתה בטנה** | ד וצבת' בטנ'.
 
 
 ###### Variants on Sotah 1:4:19
@@ -764,7 +764,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:19)
 
 
-**ירכה ולהצדיק**| ד ירכ' ולהצדי'.
+**ירכה ולהצדיק** | ד ירכ' ולהצדי'.
 
 
 ###### Variants on Sotah 1:4:20
@@ -772,7 +772,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:20)
 
 
-**צדיק**| כ"ה ד פ וגליון ב. ב ח'.
+**צדיק** | כ"ה ד פ וגליון ב. ב ח'.
 
 
 ###### Variants on Sotah 1:4:21
@@ -780,7 +780,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:21)
 
 
-**ואם**| א [ואומ'] אם.
+**ואם** | א [ואומ'] אם.
 
 
 ###### Variants on Sotah 1:4:22
@@ -788,7 +788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:22)
 
 
-**נטמאה... היא**| ד נטמא' האש' וטהור' הי'.
+**נטמאה... היא** | ד נטמא' האש' וטהור' הי'.
 
 
 ###### Variants on Sotah 1:4:23
@@ -796,7 +796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:4:23)
 
 
-**ונקתה... זרע**| א ח'. ד ונקת' ונזרע' זרע.
+**ונקתה... זרע** | א ח'. ד ונקת' ונזרע' זרע.
 
 
 
@@ -807,7 +807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:1)
 
 
-**מבפנים**| א בפנים ד מבפני'.
+**מבפנים** | א בפנים ד מבפני'.
 
 
 ###### Variants on Sotah 1:5:2
@@ -815,7 +815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:2)
 
 
-**והכהן**| א וכהן.
+**והכהן** | א וכהן.
 
 
 ###### Variants on Sotah 1:5:3
@@ -823,7 +823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:3)
 
 
-**בחוץ**| א ד מבחוץ.
+**בחוץ** | א ד מבחוץ.
 
 
 ###### Variants on Sotah 1:5:4
@@ -831,7 +831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:4)
 
 
-**האשה**| ד האש'.
+**האשה** | ד האש'.
 
 
 ###### Variants on Sotah 1:5:5
@@ -839,7 +839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:5)
 
 
-**אשה לפני ה'**| ד ח'.
+**אשה לפני ה'** | ד ח'.
 
 
 ###### Variants on Sotah 1:5:6
@@ -847,7 +847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:6)
 
 
-**ואין**| ד ואי'.
+**ואין** | ד ואי'.
 
 
 ###### Variants on Sotah 1:5:7
@@ -855,7 +855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:5:7)
 
 
-**כהן**| א הכהן.
+**כהן** | א הכהן.
 
 
 
@@ -866,7 +866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:1)
 
 
-**וכדרך**| א כדרך.
+**וכדרך** | א כדרך.
 
 
 ###### Variants on Sotah 1:6:2
@@ -874,7 +874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:2)
 
 
-**שמאיימין**| ד שמאימין.
+**שמאיימין** | ד שמאימין.
 
 
 ###### Variants on Sotah 1:6:3
@@ -882,7 +882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:3)
 
 
-**בית דין**| א ד ח'.
+**בית דין** | א ד ח'.
 
 
 ###### Variants on Sotah 1:6:4
@@ -890,7 +890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:4)
 
 
-**כך**| ד ח'.
+**כך** | ד ח'.
 
 
 ###### Variants on Sotah 1:6:5
@@ -898,7 +898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:5)
 
 
-**עליה**| ד עלי'.
+**עליה** | ד עלי'.
 
 
 ###### Variants on Sotah 1:6:6
@@ -906,7 +906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:6)
 
 
-**שלא תחזור**| כ"ה א ד. ב שתחזור.
+**שלא תחזור** | כ"ה א ד. ב שתחזור.
 
 
 ###### Variants on Sotah 1:6:7
@@ -914,7 +914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:7)
 
 
-**אומ'**| א אומרין ד אומרי'.
+**אומ'** | א אומרין ד אומרי'.
 
 
 ###### Variants on Sotah 1:6:8
@@ -922,7 +922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:8)
 
 
-**ברור... את**| א טהורה את וברי לך שטהורה את ד ברור לך שאת טהורה.
+**ברור... את** | א טהורה את וברי לך שטהורה את ד ברור לך שאת טהורה.
 
 
 ###### Variants on Sotah 1:6:9
@@ -930,7 +930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:9)
 
 
-**שאין המים**| ד שאי' המי'.
+**שאין המים** | ד שאי' המי'.
 
 
 ###### Variants on Sotah 1:6:10
@@ -938,7 +938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:10)
 
 
-**דומין**| ד דומי'.
+**דומין** | ד דומי'.
 
 
 ###### Variants on Sotah 1:6:11
@@ -946,7 +946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:11)
 
 
-**שנתון**| א שנותן.
+**שנתון** | א שנותן.
 
 
 ###### Variants on Sotah 1:6:12
@@ -954,7 +954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:12)
 
 
-**על גבי**| ד ע"ג.
+**על גבי** | ד ע"ג.
 
 
 ###### Variants on Sotah 1:6:13
@@ -962,7 +962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:13)
 
 
-**ואין**| א אין.
+**ואין** | א אין.
 
 
 ###### Variants on Sotah 1:6:14
@@ -970,7 +970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:14)
 
 
-**ולכשמוצא**| א אם יש ד ולכשמוצאין.
+**ולכשמוצא** | א אם יש ד ולכשמוצאין.
 
 
 ###### Variants on Sotah 1:6:15
@@ -978,7 +978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:15)
 
 
-**שם**| א ח'.
+**שם** | א ח'.
 
 
 ###### Variants on Sotah 1:6:16
@@ -986,7 +986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:16)
 
 
-**מחלחל**| א מחולל.
+**מחלחל** | א מחולל.
 
 
 ###### Variants on Sotah 1:6:17
@@ -994,7 +994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:17)
 
 
-**(בית דין)**| א ד ג ח'.
+**(בית דין)** | א ד ג ח'.
 
 
 ###### Variants on Sotah 1:6:18
@@ -1002,7 +1002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:18)
 
 
-**כאחת**| ד כאחד.
+**כאחת** | ד כאחד.
 
 
 ###### Variants on Sotah 1:6:19
@@ -1010,7 +1010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:19)
 
 
-**לבה**| א ליבה.
+**לבה** | א ליבה.
 
 
 ###### Variants on Sotah 1:6:20
@@ -1018,7 +1018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:20)
 
 
-**בחברתה**| א ג על חברתה.
+**בחברתה** | א ג על חברתה.
 
 
 ###### Variants on Sotah 1:6:21
@@ -1026,7 +1026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:21)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 1:6:22
@@ -1034,7 +1034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:22)
 
 
-**הוא**| ד הו'.
+**הוא** | ד הו'.
 
 
 ###### Variants on Sotah 1:6:23
@@ -1042,7 +1042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:23)
 
 
-**משם**| א משום ד משו'.
+**משם** | א משום ד משו'.
 
 
 ###### Variants on Sotah 1:6:24
@@ -1050,7 +1050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:24)
 
 
-**הכהן**| א הכהן [אחת מקריב] ד הכהן [אותה מקריב].
+**הכהן** | א הכהן [אחת מקריב] ד הכהן [אותה מקריב].
 
 
 ###### Variants on Sotah 1:6:25
@@ -1058,7 +1058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:6:25)
 
 
-**שתים**| ד שתי'.
+**שתים** | ד שתי'.
 
 
 
@@ -1069,7 +1069,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:1)
 
 
-**כהנים**| ד כהני'.
+**כהנים** | ד כהני'.
 
 
 ###### Variants on Sotah 1:7:2
@@ -1077,7 +1077,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:2)
 
 
-**ביניהן גורלות**| א גורלות ביניהן ד ביניהן גורלו'.
+**ביניהן גורלות** | א גורלות ביניהן ד ביניהן גורלו'.
 
 
 ###### Variants on Sotah 1:7:3
@@ -1085,7 +1085,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:3)
 
 
-**כל**| א וכל.
+**כל** | א וכל.
 
 
 ###### Variants on Sotah 1:7:4
@@ -1093,7 +1093,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:4)
 
 
-**שעלה**| א שחלה.
+**שעלה** | א שחלה.
 
 
 ###### Variants on Sotah 1:7:5
@@ -1101,7 +1101,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:5)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Sotah 1:7:6
@@ -1109,7 +1109,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:6)
 
 
-**סוטה**| ד סוט'.
+**סוטה** | ד סוט'.
 
 
 ###### Variants on Sotah 1:7:7
@@ -1117,7 +1117,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:7)
 
 
-**בבגדיה**| ד בבגדי'.
+**בבגדיה** | ד בבגדי'.
 
 
 ###### Variants on Sotah 1:7:8
@@ -1125,7 +1125,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:8)
 
 
-**אם**| א ואם.
+**אם** | א ואם.
 
 
 ###### Variants on Sotah 1:7:9
@@ -1133,7 +1133,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:9)
 
 
-**לבה**| א [את] לבה.
+**לבה** | א [את] לבה.
 
 
 ###### Variants on Sotah 1:7:10
@@ -1141,7 +1141,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:10)
 
 
-**יהודה אומ'**| ד יהוד' או'.
+**יהודה אומ'** | ד יהוד' או'.
 
 
 ###### Variants on Sotah 1:7:11
@@ -1149,7 +1149,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:11)
 
 
-**לבה**| א ליבה.
+**לבה** | א ליבה.
 
 
 ###### Variants on Sotah 1:7:12
@@ -1157,7 +1157,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:12)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 ###### Variants on Sotah 1:7:13
@@ -1165,7 +1165,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:13)
 
 
-**שערה**| ד שער'.
+**שערה** | ד שער'.
 
 
 ###### Variants on Sotah 1:7:14
@@ -1173,7 +1173,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:7:14)
 
 
-**פרחי**| ד פירחי.
+**פרחי** | ד פירחי.
 
 
 
@@ -1184,7 +1184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:1)
 
 
-**שלשה... צפור**| א ח'.
+**שלשה... צפור** | א ח'.
 
 
 ###### Variants on Sotah 1:8:2
@@ -1192,7 +1192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:2)
 
 
-**המים**| ד המי'.
+**המים** | ד המי'.
 
 
 ###### Variants on Sotah 1:8:3
@@ -1200,7 +1200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:3)
 
 
-**שיראה**| ד שייראו.
+**שיראה** | ד שייראו.
 
 
 ###### Variants on Sotah 1:8:4
@@ -1208,7 +1208,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:4)
 
 
-**פני**| א ח'.
+**פני** | א ח'.
 
 
 ###### Variants on Sotah 1:8:5
@@ -1216,7 +1216,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:5)
 
 
-**המים**| ד המי'.
+**המים** | ד המי'.
 
 
 ###### Variants on Sotah 1:8:6
@@ -1224,7 +1224,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:6)
 
 
-**עפר... המים**| הושלם ע"פ ד. ב ח'.
+**עפר... המים** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 1:8:7
@@ -1232,7 +1232,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:7)
 
 
-**עפר**| א אפר.
+**עפר** | א אפר.
 
 
 ###### Variants on Sotah 1:8:8
@@ -1240,7 +1240,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:8)
 
 
-**שייראה**| א שיראה.
+**שייראה** | א שיראה.
 
 
 ###### Variants on Sotah 1:8:9
@@ -1248,7 +1248,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:9)
 
 
-**פני המי'**| א המים.
+**פני המי'** | א המים.
 
 
 ###### Variants on Sotah 1:8:10
@@ -1256,7 +1256,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:10)
 
 
-**צפור של**| א ציפרי.
+**צפור של** | א ציפרי.
 
 
 ###### Variants on Sotah 1:8:11
@@ -1264,7 +1264,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:11)
 
 
-**שייראה על פני**| א שיראה על.
+**שייראה על פני** | א שיראה על.
 
 
 ###### Variants on Sotah 1:8:12
@@ -1272,7 +1272,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:8:12)
 
 
-**שיראה**| ד שייראה.
+**שיראה** | ד שייראה.
 
 
 
@@ -1283,7 +1283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:1)
 
 
-**הכהנים**| ד הכהני'.
+**הכהנים** | ד הכהני'.
 
 
 ###### Variants on Sotah 1:9:2
@@ -1291,7 +1291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:2)
 
 
-**יין**| א היין.
+**יין** | א היין.
 
 
 ###### Variants on Sotah 1:9:3
@@ -1299,7 +1299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:3)
 
 
-**ושמן**| א והשמן ד שמן.
+**ושמן** | א והשמן ד שמן.
 
 
 ###### Variants on Sotah 1:9:4
@@ -1307,7 +1307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:9:4)
 
 
-**ודבש**| א והדבש.
+**ודבש** | א והדבש.
 
 
 
@@ -1318,7 +1318,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:1)
 
 
-**טעונות**| ד טעונה.
+**טעונות** | ד טעונה.
 
 
 ###### Variants on Sotah 1:10:2
@@ -1326,7 +1326,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:2)
 
 
-**ממנחת חוטא**| א מנחת חטאו.
+**ממנחת חוטא** | א מנחת חטאו.
 
 
 ###### Variants on Sotah 1:10:3
@@ -1334,7 +1334,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:3)
 
 
-**קנאות**| א קנאות [שאינן טעונות שמן ולבונה].
+**קנאות** | א קנאות [שאינן טעונות שמן ולבונה].
 
 
 ###### Variants on Sotah 1:10:4
@@ -1342,7 +1342,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:4)
 
 
-**יצק**| א ישים ד יצוק.
+**יצק** | א ישים ד יצוק.
 
 
 ###### Variants on Sotah 1:10:5
@@ -1350,7 +1350,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:5)
 
 
-**עליה (ב"פ)**| פ עליו.
+**עליה (ב"פ)** | פ עליו.
 
 
 ###### Variants on Sotah 1:10:6
@@ -1358,7 +1358,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:6)
 
 
-**לבונה**| ד לבונה [וגו'].
+**לבונה** | ד לבונה [וגו'].
 
 
 ###### Variants on Sotah 1:10:7
@@ -1366,7 +1366,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:7)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 1:10:8
@@ -1374,7 +1374,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:8)
 
 
-**חטאות**| א המנחות.
+**חטאות** | א המנחות.
 
 
 ###### Variants on Sotah 1:10:9
@@ -1382,7 +1382,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:9)
 
 
-**נסכים**| ד נסכין.
+**נסכים** | ד נסכין.
 
 
 ###### Variants on Sotah 1:10:10
@@ -1390,7 +1390,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:10)
 
 
-**ואשמו**| א ח'.
+**ואשמו** | א ח'.
 
 
 ###### Variants on Sotah 1:10:11
@@ -1398,7 +1398,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:11)
 
 
-**מצורע**| א מצורע [ואשמו].
+**מצורע** | א מצורע [ואשמו].
 
 
 ###### Variants on Sotah 1:10:12
@@ -1406,7 +1406,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:12)
 
 
-**יהא**| א יהיה.
+**יהא** | א יהיה.
 
 
 ###### Variants on Sotah 1:10:13
@@ -1414,7 +1414,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:13)
 
 
-**חוטא**| א החוטא.
+**חוטא** | א החוטא.
 
 
 ###### Variants on Sotah 1:10:14
@@ -1422,7 +1422,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:14)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 1:10:15
@@ -1430,7 +1430,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:15)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 1:10:16
@@ -1438,7 +1438,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:16)
 
 
-**זכרון שבתור'**| א ד זכרונות שבתורה.
+**זכרון שבתור'** | א ד זכרונות שבתורה.
 
 
 ###### Variants on Sotah 1:10:17
@@ -1446,7 +1446,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:17)
 
 
-**לטובה**| ד לטוב'.
+**לטובה** | ד לטוב'.
 
 
 ###### Variants on Sotah 1:10:18
@@ -1454,7 +1454,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:18)
 
 
-**שנ'**| ג שנא'.
+**שנ'** | ג שנא'.
 
 
 ###### Variants on Sotah 1:10:19
@@ -1462,7 +1462,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:19)
 
 
-**שנ'**| ג שנא'.
+**שנ'** | ג שנא'.
 
 
 ###### Variants on Sotah 1:10:20
@@ -1470,7 +1470,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/1:10:20)
 
 
-**ואם**| א אם.
+**ואם** | א אם.
 
 
 
@@ -1484,7 +1484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:1)
 
 
-**מגלתה**| א מנחתה ג מגילתה.
+**מגלתה** | א מנחתה ג מגילתה.
 
 
 ###### Variants on Sotah 2:1:2
@@ -1492,7 +1492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:2)
 
 
-**לו**| ג ח'.
+**לו** | ג ח'.
 
 
 ###### Variants on Sotah 2:1:3
@@ -1500,7 +1500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:3)
 
 
-**טבלה**| א ג וטבלה.
+**טבלה** | א ג וטבלה.
 
 
 ###### Variants on Sotah 2:1:4
@@ -1508,7 +1508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:4)
 
 
-**היתה**| א היה.
+**היתה** | א היה.
 
 
 ###### Variants on Sotah 2:1:5
@@ -1516,7 +1516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:5)
 
 
-**היכל**| ג זהב.
+**היכל** | ג זהב.
 
 
 ###### Variants on Sotah 2:1:6
@@ -1524,7 +1524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:6)
 
 
-**והיא**| א היא ג היתה.
+**והיא** | א היא ג היתה.
 
 
 ###### Variants on Sotah 2:1:7
@@ -1532,7 +1532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:7)
 
 
-**נראית**| ג נראה.
+**נראית** | ג נראה.
 
 
 ###### Variants on Sotah 2:1:8
@@ -1540,7 +1540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:8)
 
 
-**ממנה**| א הימנו ג ממנו.
+**ממנה** | א הימנו ג ממנו.
 
 
 ###### Variants on Sotah 2:1:9
@@ -1548,7 +1548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:9)
 
 
-**וכותב**| ד ובת'.
+**וכותב** | ד ובת'.
 
 
 ###### Variants on Sotah 2:1:10
@@ -1556,7 +1556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:10)
 
 
-**חסר**| ד חסיר.
+**חסר** | ד חסיר.
 
 
 ###### Variants on Sotah 2:1:11
@@ -1564,7 +1564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:11)
 
 
-**יתר**| ד יתיר.
+**יתר** | ד יתיר.
 
 
 ###### Variants on Sotah 2:1:12
@@ -1572,7 +1572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:12)
 
 
-**קורא**| א ג וקורא.
+**קורא** | א ג וקורא.
 
 
 ###### Variants on Sotah 2:1:13
@@ -1580,7 +1580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:13)
 
 
-**כל דקדוקי**| א ד בכל דיקדוקי.
+**כל דקדוקי** | א ד בכל דיקדוקי.
 
 
 ###### Variants on Sotah 2:1:14
@@ -1588,7 +1588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:14)
 
 
-**ומשמיעה**| א ומשמיע ג והשמיעה.
+**ומשמיעה** | א ומשמיע ג והשמיעה.
 
 
 ###### Variants on Sotah 2:1:15
@@ -1596,7 +1596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:15)
 
 
-**כדי**| א ג ח'.
+**כדי** | א ג ח'.
 
 
 ###### Variants on Sotah 2:1:16
@@ -1604,7 +1604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:16)
 
 
-**על מה... שותה**| א במה היתה שותה ועל מה היתה שותה ג במה היא שות... היא שותה.
+**על מה... שותה** | א במה היתה שותה ועל מה היתה שותה ג במה היא שות... היא שותה.
 
 
 ###### Variants on Sotah 2:1:17
@@ -1612,7 +1612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:17)
 
 
-**ובמה היתה**| ד ובמה הית'.
+**ובמה היתה** | ד ובמה הית'.
 
 
 ###### Variants on Sotah 2:1:18
@@ -1620,7 +1620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:18)
 
 
-**על... טמאה2**| א ג במה היתה (ג היא) טומאתה ועל מה היתה (ג היא) טומאתה.
+**על... טמאה2** | א ג במה היתה (ג היא) טומאתה ועל מה היתה (ג היא) טומאתה.
 
 
 ###### Variants on Sotah 2:1:19
@@ -1628,7 +1628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:19)
 
 
-**ואומ'**| א ויאמר.
+**ואומ'** | א ויאמר.
 
 
 ###### Variants on Sotah 2:1:20
@@ -1636,7 +1636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:20)
 
 
-**ויבא עליך**| כ"ה ד. א ויבוא עליך. ב ג ח'.
+**ויבא עליך** | כ"ה ד. א ויבוא עליך. ב ג ח'.
 
 
 ###### Variants on Sotah 2:1:21
@@ -1644,7 +1644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:21)
 
 
-**שיבואו... שבועה**| א משביע אני עליך זו שבועה ויבוא עליך זו אלה ג זו שבועה ויבא עליך זו אלה.
+**שיבואו... שבועה** | א משביע אני עליך זו שבועה ויבוא עליך זו אלה ג זו שבועה ויבא עליך זו אלה.
 
 
 ###### Variants on Sotah 2:1:22
@@ -1652,7 +1652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:22)
 
 
-**שיבואו עליך זו**| ד ויבא עליך זה.
+**שיבואו עליך זו** | ד ויבא עליך זה.
 
 
 ###### Variants on Sotah 2:1:23
@@ -1660,7 +1660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:1:23)
 
 
-**משביע עליך**| כ"ה ד. ב ח'.
+**משביע עליך** | כ"ה ד. ב ח'.
 
 
 
@@ -1671,7 +1671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:1)
 
 
-**ר' מאיר אומ'**| ד ר"מ אומר.
+**ר' מאיר אומ'** | ד ר"מ אומר.
 
 
 ###### Variants on Sotah 2:2:2
@@ -1679,7 +1679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:2)
 
 
-**שאיני**| א שאין.
+**שאיני** | א שאין.
 
 
 ###### Variants on Sotah 2:2:3
@@ -1687,7 +1687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:3)
 
 
-**ליטמא**| א לטמא.
+**ליטמא** | א לטמא.
 
 
 ###### Variants on Sotah 2:2:4
@@ -1695,7 +1695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:4)
 
 
-**לא**| א אף על פי ג אע"פ.
+**לא** | א אף על פי ג אע"פ.
 
 
 ###### Variants on Sotah 2:2:5
@@ -1703,7 +1703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:5)
 
 
-**אפי'**| א ד אפילו.
+**אפי'** | א ד אפילו.
 
 
 ###### Variants on Sotah 2:2:6
@@ -1711,7 +1711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:6)
 
 
-**תקלקל**| ג מקלקלת.
+**תקלקל** | ג מקלקלת.
 
 
 ###### Variants on Sotah 2:2:7
@@ -1719,7 +1719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:7)
 
 
-**לאחר**| ד לאח'.
+**לאחר** | ד לאח'.
 
 
 ###### Variants on Sotah 2:2:8
@@ -1727,7 +1727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:8)
 
 
-**המים**| ג מים.
+**המים** | ג מים.
 
 
 ###### Variants on Sotah 2:2:9
@@ -1735,7 +1735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:9)
 
 
-**מתעררין**| א ג מתרערעין.
+**מתעררין** | א ג מתרערעין.
 
 
 ###### Variants on Sotah 2:2:10
@@ -1743,7 +1743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:10)
 
 
-**עון**| ג ח'.
+**עון** | ג ח'.
 
 
 ###### Variants on Sotah 2:2:11
@@ -1751,7 +1751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:11)
 
 
-**עד**| א [אם] עד.
+**עד** | א [אם] עד.
 
 
 ###### Variants on Sotah 2:2:12
@@ -1759,7 +1759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:12)
 
 
-**מגלה**| א מגילה ג מגלתה.
+**מגלה** | א מגילה ג מגלתה.
 
 
 ###### Variants on Sotah 2:2:13
@@ -1767,7 +1767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:13)
 
 
-**עדים**| א [לה] עדים ד עדי'.
+**עדים** | א [לה] עדים ד עדי'.
 
 
 ###### Variants on Sotah 2:2:14
@@ -1775,7 +1775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:14)
 
 
-**המים**| א מים ד המי'.
+**המים** | א מים ד המי'.
 
 
 ###### Variants on Sotah 2:2:15
@@ -1783,7 +1783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:15)
 
 
-**ואין**| א אין ד ואי'.
+**ואין** | א אין ד ואי'.
 
 
 ###### Variants on Sotah 2:2:16
@@ -1791,7 +1791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:16)
 
 
-**משום קדושה**| ד משם קדוש'.
+**משום קדושה** | ד משם קדוש'.
 
 
 ###### Variants on Sotah 2:2:17
@@ -1799,7 +1799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:17)
 
 
-**ומגלתה**| א מגילתה ד ומגלת'.
+**ומגלתה** | א מגילתה ד ומגלת'.
 
 
 ###### Variants on Sotah 2:2:18
@@ -1807,7 +1807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:18)
 
 
-**טירו**| א צירי ד צירו.
+**טירו** | א צירי ד צירו.
 
 
 ###### Variants on Sotah 2:2:19
@@ -1815,7 +1815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:2:19)
 
 
-**ומנחתה מתפזרת**| א ח'.
+**ומנחתה מתפזרת** | א ח'.
 
 
 
@@ -1826,7 +1826,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:1)
 
 
-**נמחקה**| ד נמחק'.
+**נמחקה** | ד נמחק'.
 
 
 ###### Variants on Sotah 2:3:2
@@ -1834,7 +1834,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:2)
 
 
-**המגילה**| א מגילה ד המגלה.
+**המגילה** | א מגילה ד המגלה.
 
 
 ###### Variants on Sotah 2:3:3
@@ -1842,7 +1842,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:3)
 
 
-**ואמרה טמאה אני**| ד ואמר' אני טמאה.
+**ואמרה טמאה אני** | ד ואמר' אני טמאה.
 
 
 ###### Variants on Sotah 2:3:4
@@ -1850,7 +1850,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:4)
 
 
-**המים**| א מים ד המי'.
+**המים** | א מים ד המי'.
 
 
 ###### Variants on Sotah 2:3:5
@@ -1858,7 +1858,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:5)
 
 
-**נשפכין**| ד נשפכין [ואין בהם משם קדושה ומגלתה נגנזת תחת צדו של היכל].
+**נשפכין** | ד נשפכין [ואין בהם משם קדושה ומגלתה נגנזת תחת צדו של היכל].
 
 
 ###### Variants on Sotah 2:3:6
@@ -1866,7 +1866,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:6)
 
 
-**ומנחתה מתפזרת**| א מנחתה נפזרת.
+**ומנחתה מתפזרת** | א מנחתה נפזרת.
 
 
 ###### Variants on Sotah 2:3:7
@@ -1874,7 +1874,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:7)
 
 
-**אבית**| ד בבית.
+**אבית** | ד בבית.
 
 
 ###### Variants on Sotah 2:3:8
@@ -1882,7 +1882,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:8)
 
 
-**ואין... אחרת**| א ח'.
+**ואין... אחרת** | א ח'.
 
 
 ###### Variants on Sotah 2:3:9
@@ -1890,7 +1890,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:9)
 
 
-**מגילתה כשירה**| ד מגלתה כשרה.
+**מגילתה כשירה** | ד מגלתה כשרה.
 
 
 ###### Variants on Sotah 2:3:10
@@ -1898,7 +1898,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:10)
 
 
-**המגלה**| א מגילה.
+**המגלה** | א מגילה.
 
 
 ###### Variants on Sotah 2:3:11
@@ -1906,7 +1906,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:11)
 
 
-**מרערעין**| ד מערעין.
+**מרערעין** | ד מערעין.
 
 
 ###### Variants on Sotah 2:3:12
@@ -1914,7 +1914,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:12)
 
 
-**בעל**| ד על.
+**בעל** | ד על.
 
 
 ###### Variants on Sotah 2:3:13
@@ -1922,7 +1922,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:13)
 
 
-**כרחה**| א כורחה.
+**כרחה** | א כורחה.
 
 
 ###### Variants on Sotah 2:3:14
@@ -1930,7 +1930,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:14)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 2:3:15
@@ -1938,7 +1938,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:15)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 2:3:16
@@ -1946,7 +1946,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:16)
 
 
-**פותחין**| א [היו] פותחין.
+**פותחין** | א [היו] פותחין.
 
 
 ###### Variants on Sotah 2:3:17
@@ -1954,7 +1954,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:17)
 
 
-**את**| ד ח'.
+**את** | ד ח'.
 
 
 ###### Variants on Sotah 2:3:18
@@ -1962,7 +1962,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:18)
 
 
-**פיה**| ד פיה [של זו].
+**פיה** | ד פיה [של זו].
 
 
 ###### Variants on Sotah 2:3:19
@@ -1970,7 +1970,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:19)
 
 
-**ומרערעין**| א מדדין ד ומערערין.
+**ומרערעין** | א מדדין ד ומערערין.
 
 
 ###### Variants on Sotah 2:3:20
@@ -1978,7 +1978,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:20)
 
 
-**על כרחה**| א בעל כורחה.
+**על כרחה** | א בעל כורחה.
 
 
 ###### Variants on Sotah 2:3:21
@@ -1986,7 +1986,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:21)
 
 
-**אמ'**| א א' [לו] ד אמר [לו].
+**אמ'** | א א' [לו] ד אמר [לו].
 
 
 ###### Variants on Sotah 2:3:22
@@ -1994,7 +1994,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:22)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 2:3:23
@@ -2002,7 +2002,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:23)
 
 
-**למה**| א על מה.
+**למה** | א על מה.
 
 
 ###### Variants on Sotah 2:3:24
@@ -2010,7 +2010,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:24)
 
 
-**בודקין**| א משקין ד משקי'.
+**בודקין** | א משקין ד משקי'.
 
 
 ###### Variants on Sotah 2:3:25
@@ -2018,7 +2018,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:25)
 
 
-**לא**| א ח'.
+**לא** | א ח'.
 
 
 ###### Variants on Sotah 2:3:26
@@ -2026,7 +2026,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:26)
 
 
-**לבודקה**| ד לבדקה.
+**לבודקה** | ד לבדקה.
 
 
 ###### Variants on Sotah 2:3:27
@@ -2034,7 +2034,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:27)
 
 
-**ומנוולת**| ד ומנולת.
+**ומנוולת** | ד ומנולת.
 
 
 ###### Variants on Sotah 2:3:28
@@ -2042,7 +2042,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:28)
 
 
-**בה**| ד ח'.
+**בה** | ד ח'.
 
 
 ###### Variants on Sotah 2:3:29
@@ -2050,7 +2050,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:29)
 
 
-**שתקרב**| א שתיקרב.
+**שתקרב** | א שתיקרב.
 
 
 ###### Variants on Sotah 2:3:30
@@ -2058,7 +2058,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:30)
 
 
-**מנחתה**| ד מנחת'.
+**מנחתה** | ד מנחת'.
 
 
 ###### Variants on Sotah 2:3:31
@@ -2066,7 +2066,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:31)
 
 
-**קרבה מנחתה**| א ח'.
+**קרבה מנחתה** | א ח'.
 
 
 ###### Variants on Sotah 2:3:32
@@ -2074,7 +2074,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:32)
 
 
-**ואמרה**| ד ואמר'.
+**ואמרה** | ד ואמר'.
 
 
 ###### Variants on Sotah 2:3:33
@@ -2082,7 +2082,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:33)
 
 
-**מרערעין**| א מדדין ד מערערין.
+**מרערעין** | א מדדין ד מערערין.
 
 
 ###### Variants on Sotah 2:3:34
@@ -2090,7 +2090,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:34)
 
 
-**על כרחה**| א בעל כורחה.
+**על כרחה** | א בעל כורחה.
 
 
 ###### Variants on Sotah 2:3:35
@@ -2098,7 +2098,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:35](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:35)
 
 
-**לעזר**| א ד אלעזר.
+**לעזר** | א ד אלעזר.
 
 
 ###### Variants on Sotah 2:3:36
@@ -2106,7 +2106,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:36](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:36)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 2:3:37
@@ -2114,7 +2114,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:37](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:37)
 
 
-**האמורות**| א אמורות ד האמורו'. **בפרשה כ"ה**| א ד. ב בפרשת.
+**האמורות** | א אמורות ד האמורו'. **בפרשה כ"ה** | א ד. ב בפרשת.
 
 
 ###### Variants on Sotah 2:3:38
@@ -2122,7 +2122,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:38](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:38)
 
 
-**קנאה קנאה**| א קינאה.
+**קנאה קנאה** | א קינאה.
 
 
 ###### Variants on Sotah 2:3:39
@@ -2130,7 +2130,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:39](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:39)
 
 
-**אחת**| ד [קנאה] אחת.
+**אחת** | ד [קנאה] אחת.
 
 
 ###### Variants on Sotah 2:3:40
@@ -2138,7 +2138,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:40](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:40)
 
 
-**היא**| א ד ח'.
+**היא** | א ד ח'.
 
 
 ###### Variants on Sotah 2:3:41
@@ -2146,7 +2146,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:41](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:41)
 
 
-**שמקנא (ב"פ)**| א שתקנא.
+**שמקנא (ב"פ)** | א שתקנא.
 
 
 ###### Variants on Sotah 2:3:42
@@ -2154,7 +2154,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:42](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:42)
 
 
-**למקום**| א [לפני] המקום ד למקו'.
+**למקום** | א [לפני] המקום ד למקו'.
 
 
 ###### Variants on Sotah 2:3:43
@@ -2162,7 +2162,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:43](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:43)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 2:3:44
@@ -2170,7 +2170,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:44](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:44)
 
 
-**לעזר אמ'**| א אלעזר אומ' ד אלעזר או'.
+**לעזר אמ'** | א אלעזר אומ' ד אלעזר או'.
 
 
 ###### Variants on Sotah 2:3:45
@@ -2178,7 +2178,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:45](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:45)
 
 
-**משם ר' מאיר**| א ח'.
+**משם ר' מאיר** | א ח'.
 
 
 ###### Variants on Sotah 2:3:46
@@ -2186,7 +2186,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:46](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:46)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 2:3:47
@@ -2194,7 +2194,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:47](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:47)
 
 
-**ת"ל**| א תלמוד לומר ד תלמוד לומ'.
+**ת"ל** | א תלמוד לומר ד תלמוד לומ'.
 
 
 ###### Variants on Sotah 2:3:48
@@ -2202,7 +2202,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:48](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:48)
 
 
-**[אמן]**| הושלם ע"פ א ד.
+**[אמן]** | הושלם ע"פ א ד.
 
 
 ###### Variants on Sotah 2:3:49
@@ -2210,7 +2210,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:49](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:49)
 
 
-**ראויה**| ד ראוייה.
+**ראויה** | ד ראוייה.
 
 
 ###### Variants on Sotah 2:3:50
@@ -2218,7 +2218,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:50](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:50)
 
 
-**זו לבוא**| א שיבואו.
+**זו לבוא** | א שיבואו.
 
 
 ###### Variants on Sotah 2:3:51
@@ -2226,7 +2226,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:51](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:51)
 
 
-**פורעניות**| ד פורענות.
+**פורעניות** | ד פורענות.
 
 
 ###### Variants on Sotah 2:3:52
@@ -2234,7 +2234,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:52](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:52)
 
 
-**עצמה**| א [את] עצמה.
+**עצמה** | א [את] עצמה.
 
 
 ###### Variants on Sotah 2:3:53
@@ -2242,7 +2242,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:53](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:53)
 
 
-**ספק**| א ספק [הזה] ד ספק [זה].
+**ספק** | א ספק [הזה] ד ספק [זה].
 
 
 ###### Variants on Sotah 2:3:54
@@ -2250,7 +2250,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:54](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:54)
 
 
-**שניקל**| א שניקללה.
+**שניקל** | א שניקללה.
 
 
 ###### Variants on Sotah 2:3:55
@@ -2258,7 +2258,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:55](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:55)
 
 
-**נקתה מכל**| א ח'.
+**נקתה מכל** | א ח'.
 
 
 ###### Variants on Sotah 2:3:56
@@ -2266,7 +2266,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:56](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:56)
 
 
-**פרעניות**| א מפרעניות ד פרענויות.
+**פרעניות** | א מפרעניות ד פרענויות.
 
 
 ###### Variants on Sotah 2:3:57
@@ -2274,7 +2274,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:57](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:57)
 
 
-**בן פתירא**| ד בן בתירה, א ח'.
+**בן פתירא** | ד בן בתירה, א ח'.
 
 
 ###### Variants on Sotah 2:3:58
@@ -2282,7 +2282,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:58](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:58)
 
 
-**אמ'**| א אומ' ד אמר.
+**אמ'** | א אומ' ד אמר.
 
 
 ###### Variants on Sotah 2:3:59
@@ -2290,7 +2290,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:59](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:59)
 
 
-**משם**| א משום.
+**משם** | א משום.
 
 
 ###### Variants on Sotah 2:3:60
@@ -2298,7 +2298,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:60](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:60)
 
 
-**לעזר**| א [ר'] אלעזר ד אליעזר.
+**לעזר** | א [ר'] אלעזר ד אליעזר.
 
 
 ###### Variants on Sotah 2:3:61
@@ -2306,7 +2306,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:61](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:61)
 
 
-**ת"ל**| א תל' לומ' ד תלמוד לומ'.
+**ת"ל** | א תל' לומ' ד תלמוד לומ'.
 
 
 ###### Variants on Sotah 2:3:62
@@ -2314,7 +2314,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:62](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:62)
 
 
-**ואם... האשה**| א ונקתה ונזרעה זרע.
+**ואם... האשה** | א ונקתה ונזרעה זרע.
 
 
 ###### Variants on Sotah 2:3:63
@@ -2322,7 +2322,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:63](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:63)
 
 
-**נטמא'**| ד נטמאה.
+**נטמא'** | ד נטמאה.
 
 
 ###### Variants on Sotah 2:3:64
@@ -2330,7 +2330,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:64](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:64)
 
 
-**היתה**| ד הית'.
+**היתה** | ד הית'.
 
 
 ###### Variants on Sotah 2:3:65
@@ -2338,7 +2338,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:65](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:65)
 
 
-**כעורין**| א כעורים ד מעוברין.
+**כעורין** | א כעורים ד מעוברין.
 
 
 ###### Variants on Sotah 2:3:66
@@ -2346,7 +2346,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:66](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:66)
 
 
-**נאין... ארוכין**| א ד נאים שחורים... קצרים... ארוכים.
+**נאין... ארוכין** | א ד נאים שחורים... קצרים... ארוכים.
 
 
 ###### Variants on Sotah 2:3:67
@@ -2354,7 +2354,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:67](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:67)
 
 
-**תינוק העולה**| ג תנוק שלא... (קטוע).
+**תינוק העולה** | ג תנוק שלא... (קטוע).
 
 
 ###### Variants on Sotah 2:3:68
@@ -2362,7 +2362,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:68](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:3:68)
 
 
-**מבלה**| א ד מכלה.
+**מבלה** | א ד מכלה.
 
 
 
@@ -2373,7 +2373,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:1)
 
 
-**שבעלה בא עליה**| א שבא עליה בעלה.
+**שבעלה בא עליה** | א שבא עליה בעלה.
 
 
 ###### Variants on Sotah 2:4:2
@@ -2381,7 +2381,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:2)
 
 
-**נטמאת**| א ניטמאת.
+**נטמאת** | א ניטמאת.
 
 
 ###### Variants on Sotah 2:4:3
@@ -2389,7 +2389,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:3)
 
 
-**קידשה**| ד קדשה.
+**קידשה** | ד קדשה.
 
 
 ###### Variants on Sotah 2:4:4
@@ -2397,7 +2397,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:4)
 
 
-**תעבר**| א תעובר.
+**תעבר** | א תעובר.
 
 
 ###### Variants on Sotah 2:4:5
@@ -2405,7 +2405,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:4:5)
 
 
-**השריפה**| ד השרפה.
+**השריפה** | ד השרפה.
 
 
 
@@ -2416,7 +2416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:1)
 
 
-**קרבה**| א קמץ.
+**קרבה** | א קמץ.
 
 
 ###### Variants on Sotah 2:5:2
@@ -2424,7 +2424,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:2)
 
 
-**הספיק**| ד הספי'.
+**הספיק** | ד הספי'.
 
 
 ###### Variants on Sotah 2:5:3
@@ -2432,7 +2432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:3)
 
 
-**שמת... היא**| א שמתה היא או עד שמת הבעל.
+**שמת... היא** | א שמתה היא או עד שמת הבעל.
 
 
 ###### Variants on Sotah 2:5:4
@@ -2440,7 +2440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:4)
 
 
-**שירים**| א שירוים ד שרים.
+**שירים** | א שירוים ד שרים.
 
 
 ###### Variants on Sotah 2:5:5
@@ -2448,7 +2448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:5)
 
 
-**אסורין**| ד אסורים.
+**אסורין** | ד אסורים.
 
 
 ###### Variants on Sotah 2:5:6
@@ -2456,7 +2456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:6)
 
 
-**(שעל... לה)**| א ג ח'.
+**(שעל... לה)** | א ג ח'.
 
 
 ###### Variants on Sotah 2:5:7
@@ -2464,7 +2464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:7)
 
 
-**מתחילתה**| ד מתחלה.
+**מתחילתה** | ד מתחלה.
 
 
 ###### Variants on Sotah 2:5:8
@@ -2472,7 +2472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:8)
 
 
-**ספקה**| ד ספיקה.
+**ספקה** | ד ספיקה.
 
 
 ###### Variants on Sotah 2:5:9
@@ -2480,7 +2480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:9)
 
 
-**שירים**| א שיריים ד שירי'.
+**שירים** | א שיריים ד שירי'.
 
 
 ###### Variants on Sotah 2:5:10
@@ -2488,7 +2488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:10)
 
 
-**הספק**| ג ספק.
+**הספק** | ג ספק.
 
 
 ###### Variants on Sotah 2:5:11
@@ -2496,7 +2496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:11)
 
 
-**מתחילתה**| ד מתחלתה ג מתחלה.
+**מתחילתה** | ד מתחלתה ג מתחלה.
 
 
 ###### Variants on Sotah 2:5:12
@@ -2504,7 +2504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:5:12)
 
 
-**ספיקה**| ד ספקה.
+**ספיקה** | ד ספקה.
 
 
 
@@ -2515,7 +2515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:1)
 
 
-**עדי'**| א ד עדים.
+**עדי'** | א ד עדים.
 
 
 ###### Variants on Sotah 2:6:2
@@ -2523,7 +2523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:2)
 
 
-**טמיאה**| א ד טמאה.
+**טמיאה** | א ד טמאה.
 
 
 ###### Variants on Sotah 2:6:3
@@ -2531,7 +2531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:3)
 
 
-**מנחה**| א ג מנחתה.
+**מנחה** | א ג מנחתה.
 
 
 ###### Variants on Sotah 2:6:4
@@ -2539,7 +2539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:4)
 
 
-**אסורה**| ג ח'.
+**אסורה** | ג ח'.
 
 
 ###### Variants on Sotah 2:6:5
@@ -2547,7 +2547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:5)
 
 
-**עדיה**| א עֵידֵיה.
+**עדיה** | א עֵידֵיה.
 
 
 ###### Variants on Sotah 2:6:6
@@ -2555,7 +2555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:6)
 
 
-**הנשואות**| א ג הנשואה.
+**הנשואות** | א ג הנשואה.
 
 
 ###### Variants on Sotah 2:6:7
@@ -2563,7 +2563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:7)
 
 
-**כהנת**| א כוהנת.
+**כהנת** | א כוהנת.
 
 
 ###### Variants on Sotah 2:6:8
@@ -2571,7 +2571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:8)
 
 
-**ישראלית**| א ישראלה ד ישראלים.
+**ישראלית** | א ישראלה ד ישראלים.
 
 
 ###### Variants on Sotah 2:6:9
@@ -2579,7 +2579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:9)
 
 
-**אין מנחתה**| א ג מנחתה אינה ד אין מנחת'.
+**אין מנחתה** | א ג מנחתה אינה ד אין מנחת'.
 
 
 ###### Variants on Sotah 2:6:10
@@ -2587,7 +2587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:10)
 
 
-**שותפות**| ד שותפו'.
+**שותפות** | ד שותפו'.
 
 
 ###### Variants on Sotah 2:6:11
@@ -2595,7 +2595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:11)
 
 
-**ואין עולה כולה כליל**| א ואינו אלא כולה עולה ג וכולה עולה....
+**ואין עולה כולה כליל** | א ואינו אלא כולה עולה ג וכולה עולה....
 
 
 ###### Variants on Sotah 2:6:12
@@ -2603,7 +2603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:12)
 
 
-**לאשים**| א ד לאישים.
+**לאשים** | א ד לאישים.
 
 
 ###### Variants on Sotah 2:6:13
@@ -2611,7 +2611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:13)
 
 
-**שותפות**| ד שותפי'.
+**שותפות** | ד שותפי'.
 
 
 ###### Variants on Sotah 2:6:14
@@ -2619,7 +2619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:14)
 
 
-**כיצד**| ג כאי זה צד.
+**כיצד** | ג כאי זה צד.
 
 
 ###### Variants on Sotah 2:6:15
@@ -2627,7 +2627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:15)
 
 
-**בעצמו**| א בעצמו'. (צוקרמ': בזימנו) ג לעצמו.
+**בעצמו** | א בעצמו'. (צוקרמ': בזימנו) ג לעצמו.
 
 
 ###### Variants on Sotah 2:6:16
@@ -2635,7 +2635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:16)
 
 
-**ושיריין**| א ושיריים.
+**ושיריין** | א ושיריים.
 
 
 ###### Variants on Sotah 2:6:17
@@ -2643,7 +2643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:17)
 
 
-**קרבין**| א ד קריבין.
+**קרבין** | א ד קריבין.
 
 
 ###### Variants on Sotah 2:6:18
@@ -2651,7 +2651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:18)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 2:6:19
@@ -2659,7 +2659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:19)
 
 
-**לעזר**| א אלע' ד אלעזר.
+**לעזר** | א אלע' ד אלעזר.
 
 
 ###### Variants on Sotah 2:6:20
@@ -2667,7 +2667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:20)
 
 
-**בי ר'**| א ד בר'.
+**בי ר'** | א ד בר'.
 
 
 ###### Variants on Sotah 2:6:21
@@ -2675,7 +2675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:21)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 2:6:22
@@ -2683,7 +2683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:22)
 
 
-**קומץ**| א הקומץ.
+**קומץ** | א הקומץ.
 
 
 ###### Variants on Sotah 2:6:23
@@ -2691,7 +2691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:23)
 
 
-**בעצמו**| ג... מן.
+**בעצמו** | ג... מן.
 
 
 ###### Variants on Sotah 2:6:24
@@ -2699,7 +2699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:24)
 
 
-**ושירים**| א ד ושירים. ג ח'.
+**ושירים** | א ד ושירים. ג ח'.
 
 
 ###### Variants on Sotah 2:6:25
@@ -2707,7 +2707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:25)
 
 
-**מתפזרין**| א מתפזרין [על גבי הדשן]. ג ח'.
+**מתפזרין** | א מתפזרין [על גבי הדשן]. ג ח'.
 
 
 ###### Variants on Sotah 2:6:26
@@ -2715,7 +2715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:26)
 
 
-**ומקרב**| א ד ג ומקריב.
+**ומקרב** | א ד ג ומקריב.
 
 
 ###### Variants on Sotah 2:6:27
@@ -2723,7 +2723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:27)
 
 
-**על גבי**| א חסר.
+**על גבי** | א חסר.
 
 
 ###### Variants on Sotah 2:6:28
@@ -2731,7 +2731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:28)
 
 
-**מזבח**| ג המזבח. א ח'.
+**מזבח** | ג המזבח. א ח'.
 
 
 ###### Variants on Sotah 2:6:29
@@ -2739,7 +2739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:6:29)
 
 
-**בכהנת**| ג בכוהנת.
+**בכהנת** | ג בכוהנת.
 
 
 
@@ -2750,7 +2750,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:1)
 
 
-**זכיי**| א זכאי.
+**זכיי** | א זכאי.
 
 
 ###### Variants on Sotah 2:7:2
@@ -2758,7 +2758,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:2)
 
 
-**ובקדושיה**| א ג בקידושיה ד ובקידושיה.
+**ובקדושיה** | א ג בקידושיה ד ובקידושיה.
 
 
 ###### Variants on Sotah 2:7:3
@@ -2766,7 +2766,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:3)
 
 
-**ובשטר**| ד בשטר.
+**ובשטר** | ד בשטר.
 
 
 ###### Variants on Sotah 2:7:4
@@ -2774,7 +2774,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:4)
 
 
-**וזכאי**| א זכאי.
+**וזכאי** | א זכאי.
 
 
 ###### Variants on Sotah 2:7:5
@@ -2782,7 +2782,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:7:5)
 
 
-**וזכאי... נדריה**| ג ח'.
+**וזכאי... נדריה** | ג ח'.
 
 
 
@@ -2793,7 +2793,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:1)
 
 
-**גרמא**| ד ג גרמה.
+**גרמא** | ד ג גרמה.
 
 
 ###### Variants on Sotah 2:8:2
@@ -2801,7 +2801,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:2)
 
 
-**האיש**| א והאיש.
+**האיש** | א והאיש.
 
 
 ###### Variants on Sotah 2:8:3
@@ -2809,7 +2809,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:3)
 
 
-**על... תשחית**| א על בל תשחית ועל בל תקיף.
+**על... תשחית** | א על בל תשחית ועל בל תקיף.
 
 
 ###### Variants on Sotah 2:8:4
@@ -2817,7 +2817,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:4)
 
 
-**תשחית**| ד תשחת.
+**תשחית** | ד תשחת.
 
 
 ###### Variants on Sotah 2:8:5
@@ -2825,7 +2825,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:5)
 
 
-**תטמא**| ג תיטמא.
+**תטמא** | ג תיטמא.
 
 
 ###### Variants on Sotah 2:8:6
@@ -2833,7 +2833,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:6)
 
 
-**האיש**| א והאיש.
+**האיש** | א והאיש.
 
 
 ###### Variants on Sotah 2:8:7
@@ -2841,7 +2841,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:7)
 
 
-**נדון**| א ג נידון [משום].
+**נדון** | א ג נידון [משום].
 
 
 ###### Variants on Sotah 2:8:8
@@ -2849,7 +2849,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:8)
 
 
-**ואין... האיש**| ג ח'.
+**ואין... האיש** | ג ח'.
 
 
 ###### Variants on Sotah 2:8:9
@@ -2857,7 +2857,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:8:9)
 
 
-**נידונת**| א נידונת [משום] ד נדונת.
+**נידונת** | א נידונת [משום] ד נדונת.
 
 
 
@@ -2868,7 +2868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:1](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:1)
 
 
-**מעטף ומספר**| א נעטף ומספרת ג ונעטף ונספר.
+**מעטף ומספר** | א נעטף ומספרת ג ונעטף ונספר.
 
 
 ###### Variants on Sotah 2:9:2
@@ -2876,7 +2876,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:2)
 
 
-**ואין האשה**| ד והאשה.
+**ואין האשה** | ד והאשה.
 
 
 ###### Variants on Sotah 2:9:3
@@ -2884,7 +2884,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:3)
 
 
-**מעטפת**| א נעטפת ג מתעטפת ד מעטפת [ואין].
+**מעטפת** | א נעטפת ג מתעטפת ד מעטפת [ואין].
 
 
 ###### Variants on Sotah 2:9:4
@@ -2892,7 +2892,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:4)
 
 
-**ומספרת**| ד מספרת.
+**ומספרת** | ד מספרת.
 
 
 ###### Variants on Sotah 2:9:5
@@ -2900,7 +2900,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:5)
 
 
-**ומספרת... ואין**| ג ח'.
+**ומספרת... ואין** | ג ח'.
 
 
 ###### Variants on Sotah 2:9:6
@@ -2908,7 +2908,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:6)
 
 
-**ונשנית**| ג ונשנת.
+**ונשנית** | ג ונשנת.
 
 
 ###### Variants on Sotah 2:9:7
@@ -2916,7 +2916,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:7)
 
 
-**האיש נמכר... נרצעת]**| א האיש נרצע ואין האשה נרצעת האיש נמכר לעבד עברי ואין האשה נמכרת לעבד עברי ג האיש נרצע ונמכר... (קטוע) עברי.
+**האיש נמכר... נרצעת]** | א האיש נרצע ואין האשה נרצעת האיש נמכר לעבד עברי ואין האשה נמכרת לעבד עברי ג האיש נרצע ונמכר... (קטוע) עברי.
 
 
 ###### Variants on Sotah 2:9:8
@@ -2924,7 +2924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:8)
 
 
-**ואין**| ד ואי'.
+**ואין** | ד ואי'.
 
 
 ###### Variants on Sotah 2:9:9
@@ -2932,7 +2932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:9)
 
 
-**[האיש... נרצעת]**| הושלם ע"פ ד א. ב ח'.
+**[האיש... נרצעת]** | הושלם ע"פ ד א. ב ח'.
 
 
 ###### Variants on Sotah 2:9:10
@@ -2940,7 +2940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/2:9:10)
 
 
-**קונה עבד עברי**| ג מוכרת ונרצעת וקונה.
+**קונה עבד עברי** | ג מוכרת ונרצעת וקונה.
 
 
 
@@ -2963,7 +2963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 3:1:3
@@ -2971,7 +2971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 3:1:4
@@ -2979,7 +2979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 3:1:5
@@ -2987,7 +2987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:5)
 
 
-**בה**| ד ח'.
+**בה** | ד ח'.
 
 
 ###### Variants on Sotah 3:1:6
@@ -2995,7 +2995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:6)
 
 
-**בססאה**| פ ד בסאסאה.
+**בססאה** | פ ד בסאסאה.
 
 
 ###### Variants on Sotah 3:1:7
@@ -3003,7 +3003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:7)
 
 
-**בסאה מנין**| ד בסא' מניין.
+**בסאה מנין** | ד בסא' מניין.
 
 
 ###### Variants on Sotah 3:1:8
@@ -3011,7 +3011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:8)
 
 
-**בקב וחצי**| ד חצי.
+**בקב וחצי** | ד חצי.
 
 
 ###### Variants on Sotah 3:1:9
@@ -3019,7 +3019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:9)
 
 
-**וחצי תרקב**| ד ח'.
+**וחצי תרקב** | ד ח'.
 
 
 ###### Variants on Sotah 3:1:10
@@ -3027,7 +3027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:10)
 
 
-**תומן**| כ"ה ד. ב תימן.
+**תומן** | כ"ה ד. ב תימן.
 
 
 ###### Variants on Sotah 3:1:11
@@ -3035,7 +3035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:11)
 
 
-**ועוכלה**| ד ועיכלא.
+**ועוכלה** | ד ועיכלא.
 
 
 ###### Variants on Sotah 3:1:12
@@ -3043,7 +3043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:12)
 
 
-**ת"ל**| ד תלמו' לומר.
+**ת"ל** | ד תלמו' לומר.
 
 
 ###### Variants on Sotah 3:1:13
@@ -3051,7 +3051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:13)
 
 
-**סואן**| פ סאן.
+**סואן** | פ סאן.
 
 
 ###### Variants on Sotah 3:1:14
@@ -3059,7 +3059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:14)
 
 
-**כאן חשבונות**| ד כאן [מדות הרבה] חשבונו'.
+**כאן חשבונות** | ד כאן [מדות הרבה] חשבונו'.
 
 
 ###### Variants on Sotah 3:1:15
@@ -3067,7 +3067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:15)
 
 
-**במדה**| ב במדה [קט] (ונמחק ע"י נקודות מלמעלה).
+**במדה** | ב במדה [קט] (ונמחק ע"י נקודות מלמעלה).
 
 
 ###### Variants on Sotah 3:1:16
@@ -3075,7 +3075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:16)
 
 
-**שאפי' פרוטות**| ד שאפילו פרוטות [קטנות].
+**שאפי' פרוטות** | ד שאפילו פרוטות [קטנות].
 
 
 ###### Variants on Sotah 3:1:17
@@ -3083,7 +3083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:17)
 
 
-**מצטרפות**| ד מצטרפת.
+**מצטרפות** | ד מצטרפת.
 
 
 ###### Variants on Sotah 3:1:18
@@ -3091,7 +3091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:18)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 3:1:19
@@ -3099,7 +3099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:1:19)
 
 
-**לאחת**| ד לאח'.
+**לאחת** | ד לאח'.
 
 
 
@@ -3119,7 +3119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:2)
 
 
-**בסוטה שבמדה**| ד בסוט' שבמד'.
+**בסוטה שבמדה** | ד בסוט' שבמד'.
 
 
 ###### Variants on Sotah 3:2:3
@@ -3127,7 +3127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:3)
 
 
-**כהן**| ד ח'.
+**כהן** | ד ח'.
 
 
 ###### Variants on Sotah 3:2:4
@@ -3135,7 +3135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:4)
 
 
-**להראות**| ד להתראות.
+**להראות** | ד להתראות.
 
 
 ###### Variants on Sotah 3:2:5
@@ -3143,7 +3143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:5)
 
 
-**האשה**| ד האש'.
+**האשה** | ד האש'.
 
 
 ###### Variants on Sotah 3:2:6
@@ -3151,7 +3151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:2:6)
 
 
-**ה'**| ד ה' [וגו'].
+**ה'** | ד ה' [וגו'].
 
 
 
@@ -3171,7 +3171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:2)
 
 
-**פירסה**| ד פורסה.
+**פירסה** | ד פורסה.
 
 
 ###### Variants on Sotah 3:3:3
@@ -3179,7 +3179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:3)
 
 
-**כהן**| ב ח' (והושלם בגליון).
+**כהן** | ב ח' (והושלם בגליון).
 
 
 ###### Variants on Sotah 3:3:4
@@ -3187,7 +3187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:4)
 
 
-**כהן נוטל כפה**| ד נוטל כהן צפה.
+**כהן נוטל כפה** | ד נוטל כהן צפה.
 
 
 ###### Variants on Sotah 3:3:5
@@ -3195,7 +3195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:5)
 
 
-**ומניחה**| ב ומניח.
+**ומניחה** | ב ומניח.
 
 
 ###### Variants on Sotah 3:3:6
@@ -3203,7 +3203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:6)
 
 
-**קולעה**| ד קלעה.
+**קולעה** | ד קלעה.
 
 
 ###### Variants on Sotah 3:3:7
@@ -3211,7 +3211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:7)
 
 
-**שערה**| ד שער.
+**שערה** | ד שער.
 
 
 ###### Variants on Sotah 3:3:8
@@ -3219,7 +3219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:8)
 
 
-**סותרו**| ד סותרה.
+**סותרו** | ד סותרה.
 
 
 ###### Variants on Sotah 3:3:9
@@ -3227,7 +3227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:9)
 
 
-**לפיכך**| ד ח'.
+**לפיכך** | ד ח'.
 
 
 ###### Variants on Sotah 3:3:10
@@ -3235,7 +3235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:3:10)
 
 
-**בולטות**| ד בולטת.
+**בולטות** | ד בולטת.
 
 
 
@@ -3255,7 +3255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:2)
 
 
-**באצבעה לפיכך**| ד באצבע' לפי'.
+**באצבעה לפיכך** | ד באצבע' לפי'.
 
 
 ###### Variants on Sotah 3:4:3
@@ -3263,7 +3263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:3)
 
 
-**נושרות**| ד נושרו'.
+**נושרות** | ד נושרו'.
 
 
 ###### Variants on Sotah 3:4:4
@@ -3271,7 +3271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:4)
 
 
-**בציצים לפיכך**| ד בפינים לפיכ'.
+**בציצים לפיכך** | ד בפינים לפיכ'.
 
 
 ###### Variants on Sotah 3:4:5
@@ -3279,7 +3279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:5)
 
 
-**וקושר**| ד וקוש'.
+**וקושר** | ד וקוש'.
 
 
 ###### Variants on Sotah 3:4:6
@@ -3287,7 +3287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:6)
 
 
-**הרוצה**| ד הרוצה [להראו'].
+**הרוצה** | ד הרוצה [להראו'].
 
 
 ###### Variants on Sotah 3:4:7
@@ -3295,7 +3295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:7)
 
 
-**פשטה**| ד פתחה.
+**פשטה** | ד פתחה.
 
 
 ###### Variants on Sotah 3:4:8
@@ -3303,7 +3303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:8)
 
 
-**יריכה (ב"פ)**| ד ירכה.
+**יריכה (ב"פ)** | ד ירכה.
 
 
 ###### Variants on Sotah 3:4:9
@@ -3311,7 +3311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:9)
 
 
-**לפיכך בטנה צבה**| ד לפיכ' כריסה נופחת.
+**לפיכך בטנה צבה** | ד לפיכ' כריסה נופחת.
 
 
 ###### Variants on Sotah 3:4:10
@@ -3319,7 +3319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:10)
 
 
-**יינות**| ד יינו'.
+**יינות** | ד יינו'.
 
 
 ###### Variants on Sotah 3:4:11
@@ -3327,7 +3327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:11)
 
 
-**משובחין**| ד ח'.
+**משובחין** | ד ח'.
 
 
 ###### Variants on Sotah 3:4:12
@@ -3335,7 +3335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:12)
 
 
-**בכוסות**| ד בכוסו'.
+**בכוסות** | ד בכוסו'.
 
 
 ###### Variants on Sotah 3:4:13
@@ -3343,7 +3343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:13)
 
 
-**לפיכך**| ד לפי'.
+**לפיכך** | ד לפי'.
 
 
 ###### Variants on Sotah 3:4:14
@@ -3351,7 +3351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:14)
 
 
-**משקה אותה**| ד משק' אות'.
+**משקה אותה** | ד משק' אות'.
 
 
 ###### Variants on Sotah 3:4:15
@@ -3359,7 +3359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:15)
 
 
-**מרים**| ד מרי'.
+**מרים** | ד מרי'.
 
 
 ###### Variants on Sotah 3:4:16
@@ -3367,7 +3367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:16)
 
 
-**במקידה**| ד במקיד'.
+**במקידה** | ד במקיד'.
 
 
 ###### Variants on Sotah 3:4:17
@@ -3375,7 +3375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:4:17)
 
 
-**חרס**| ד חרש.
+**חרס** | ד חרש.
 
 
 
@@ -3395,7 +3395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:2)
 
 
-**היא עשתה בסתר**| ד הי' עשת' בסת'.
+**היא עשתה בסתר** | ד הי' עשת' בסת'.
 
 
 ###### Variants on Sotah 3:5:3
@@ -3403,7 +3403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:3)
 
 
-**נואף**| פ נאף.
+**נואף** | פ נאף.
 
 
 ###### Variants on Sotah 3:5:4
@@ -3411,7 +3411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:4)
 
 
-**לאמר**| ד לאמ'.
+**לאמר** | ד לאמ'.
 
 
 ###### Variants on Sotah 3:5:5
@@ -3419,7 +3419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:5)
 
 
-**ואינה**| ד ואינ'. [יודעת] הושלם ע"פ ד.
+**ואינה** | ד ואינ'. [יודעת] הושלם ע"פ ד.
 
 
 ###### Variants on Sotah 3:5:6
@@ -3427,7 +3427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:6)
 
 
-**שהיושב**| ד שיושב.
+**שהיושב** | ד שיושב.
 
 
 ###### Variants on Sotah 3:5:7
@@ -3435,7 +3435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:7)
 
 
-**פנים**| ד פני'.
+**פנים** | ד פני'.
 
 
 ###### Variants on Sotah 3:5:8
@@ -3443,7 +3443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:8)
 
 
-**פנים ישים**| ד פני' ישי'.
+**פנים ישים** | ד פני' ישי'.
 
 
 ###### Variants on Sotah 3:5:9
@@ -3451,7 +3451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:9)
 
 
-**מלמד**| ד [ד"א] מלמד.
+**מלמד** | ד [ד"א] מלמד.
 
 
 ###### Variants on Sotah 3:5:10
@@ -3459,7 +3459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:10)
 
 
-**שהמקום... בגלוי**| ד שהמקו' מוצי' סתר' לגלוי.
+**שהמקום... בגלוי** | ד שהמקו' מוצי' סתר' לגלוי.
 
 
 ###### Variants on Sotah 3:5:11
@@ -3467,7 +3467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:5:11)
 
 
-**תכסה שנאה**| ד תכס' שנאה [וגו'].
+**תכסה שנאה** | ד תכס' שנאה [וגו'].
 
 
 
@@ -3487,7 +3487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:2)
 
 
-**לפני המקום**| ד לפני המקו'. ג ח'.
+**לפני המקום** | ד לפני המקו'. ג ח'.
 
 
 ###### Variants on Sotah 3:6:3
@@ -3495,7 +3495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:3)
 
 
-**הטובה**| ג טובה.
+**הטובה** | ג טובה.
 
 
 ###### Variants on Sotah 3:6:4
@@ -3503,7 +3503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:4)
 
 
-**יגע'**| ד יגעיל ג... [תפלט פרת' ולא תשכל].
+**יגע'** | ד יגעיל ג... [תפלט פרת' ולא תשכל].
 
 
 ###### Variants on Sotah 3:6:5
@@ -3511,7 +3511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:5)
 
 
-**כצאן**| ד כצאן [עויליהם].
+**כצאן** | ד כצאן [עויליהם].
 
 
 ###### Variants on Sotah 3:6:6
@@ -3519,7 +3519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:6:6)
 
 
-**כתף**| פ בתף ג... [וישמחו לקול עוגב].
+**כתף** | פ בתף ג... [וישמחו לקול עוגב].
 
 
 
@@ -3539,7 +3539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:2)
 
 
-**ויאמרו**| ד ויאמר.
+**ויאמרו** | ד ויאמר.
 
 
 ###### Variants on Sotah 3:7:3
@@ -3547,7 +3547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:3)
 
 
-**ממנו**| ג ממנו [ודעת דרכך]...
+**ממנו** | ג ממנו [ודעת דרכך]...
 
 
 ###### Variants on Sotah 3:7:4
@@ -3555,7 +3555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:4)
 
 
-**אין**| ד אי' ג יש.
+**אין** | ד אי' ג יש.
 
 
 ###### Variants on Sotah 3:7:5
@@ -3563,7 +3563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:5)
 
 
-**לו**| ד ח'.
+**לו** | ד ח'.
 
 
 ###### Variants on Sotah 3:7:6
@@ -3571,7 +3571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:6)
 
 
-**טריחות**| ד טריחו'. ג ח'.
+**טריחות** | ד טריחו'. ג ח'.
 
 
 ###### Variants on Sotah 3:7:7
@@ -3579,7 +3579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:7)
 
 
-**שתי טיפות של**| ג ח'.
+**שתי טיפות של** | ג ח'.
 
 
 ###### Variants on Sotah 3:7:8
@@ -3587,7 +3587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:8)
 
 
-**טיפות**| ד טיפו'.
+**טיפות** | ד טיפו'.
 
 
 ###### Variants on Sotah 3:7:9
@@ -3595,7 +3595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:9)
 
 
-**גשמים**| ד גשמי'.
+**גשמים** | ד גשמי'.
 
 
 ###### Variants on Sotah 3:7:10
@@ -3603,7 +3603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:10)
 
 
-**יש לנו**| ד שלנו ג [נחלים] יש לנו...
+**יש לנו** | ד שלנו ג [נחלים] יש לנו...
 
 
 ###### Variants on Sotah 3:7:11
@@ -3611,7 +3611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:11)
 
 
-**נהרות ומעיינות**| ד נהרו' ומעיינו'.
+**נהרות ומעיינות** | ד נהרו' ומעיינו'.
 
 
 ###### Variants on Sotah 3:7:12
@@ -3619,7 +3619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:12)
 
 
-**מהן**| ד בהן.
+**מהן** | ד בהן.
 
 
 ###### Variants on Sotah 3:7:13
@@ -3627,7 +3627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:13)
 
 
-**הגשמים**| ד הגשמי'.
+**הגשמים** | ד הגשמי'.
 
 
 ###### Variants on Sotah 3:7:14
@@ -3635,7 +3635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:7:14)
 
 
-**שנ'**| ג [... אנו צריכין לו] שנא'.
+**שנ'** | ג [... אנו צריכין לו] שנא'.
 
 
 
@@ -3655,7 +3655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 3:8:3
@@ -3663,7 +3663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:3)
 
 
-**להם**| ג להן.
+**להם** | ג להן.
 
 
 ###### Variants on Sotah 3:8:4
@@ -3671,7 +3671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:4)
 
 
-**המקום**| ג הקבה.
+**המקום** | ג הקבה.
 
 
 ###### Variants on Sotah 3:8:5
@@ -3679,7 +3679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:5)
 
 
-**מתגאין**| ד מתגאי' ג מתגאים.
+**מתגאין** | ד מתגאי' ג מתגאים.
 
 
 ###### Variants on Sotah 3:8:6
@@ -3687,7 +3687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:8:6)
 
 
-**מכם... הארץ**| ג מכם כי לימים עוד שב...
+**מכם... הארץ** | ג מכם כי לימים עוד שב...
 
 
 
@@ -3707,7 +3707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:2)
 
 
-**יוסה**| ד יוסי.
+**יוסה** | ד יוסי.
 
 
 ###### Variants on Sotah 3:9:3
@@ -3715,7 +3715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:3)
 
 
-**דורמסקית**| ד דורמסקי' ג דורייסקית.
+**דורמסקית** | ד דורמסקי' ג דורייסקית.
 
 
 ###### Variants on Sotah 3:9:4
@@ -3723,7 +3723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 3:9:5
@@ -3731,7 +3731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:5)
 
 
-**אנשי.... המקום**| ג הן לא נתגאו.
+**אנשי.... המקום** | ג הן לא נתגאו.
 
 
 ###### Variants on Sotah 3:9:6
@@ -3739,7 +3739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:6)
 
 
-**המקום**| ד המקו'.
+**המקום** | ד המקו'.
 
 
 ###### Variants on Sotah 3:9:7
@@ -3747,7 +3747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:7)
 
 
-**בגלגלי עין**| ג בגלגל העין.
+**בגלגלי עין** | ג בגלגל העין.
 
 
 ###### Variants on Sotah 3:9:8
@@ -3755,7 +3755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:8)
 
 
-**שדומין**| ד שדומי' ג שדומה.
+**שדומין** | ד שדומי' ג שדומה.
 
 
 ###### Variants on Sotah 3:9:9
@@ -3763,7 +3763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:9)
 
 
-**ויראו**| ד וייראו.
+**ויראו** | ד וייראו.
 
 
 ###### Variants on Sotah 3:9:10
@@ -3771,7 +3771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:10)
 
 
-**האלים**| ד האלהי' ג האלהים.
+**האלים** | ד האלהי' ג האלהים.
 
 
 ###### Variants on Sotah 3:9:11
@@ -3779,7 +3779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:11)
 
 
-**האדם**| ג הארץ.
+**האדם** | ג הארץ.
 
 
 ###### Variants on Sotah 3:9:12
@@ -3787,7 +3787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:12)
 
 
-**וגו'**| ג כי טובות. ד ח'.
+**וגו'** | ג כי טובות. ד ח'.
 
 
 ###### Variants on Sotah 3:9:13
@@ -3795,7 +3795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:13)
 
 
-**המקום**| ד המקו' [ברוך הו'] ג הקבה.
+**המקום** | ד המקו' [ברוך הו'] ג הקבה.
 
 
 ###### Variants on Sotah 3:9:14
@@ -3803,7 +3803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:14)
 
 
-**מהן**| ג בהן.
+**מהן** | ג בהן.
 
 
 ###### Variants on Sotah 3:9:15
@@ -3811,7 +3811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:15)
 
 
-**בגלגלי מים**| ד בגלגל מי' ג במים.
+**בגלגלי מים** | ד בגלגל מי' ג במים.
 
 
 ###### Variants on Sotah 3:9:16
@@ -3819,7 +3819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:16)
 
 
-**שדומה לעין**| ג ח'.
+**שדומה לעין** | ג ח'.
 
 
 ###### Variants on Sotah 3:9:17
@@ -3827,7 +3827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:17)
 
 
-**לעין**| ד לעיין.
+**לעין** | ד לעיין.
 
 
 ###### Variants on Sotah 3:9:18
@@ -3835,7 +3835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:18)
 
 
-**שנ'**| ג שנא'.
+**שנ'** | ג שנא'.
 
 
 ###### Variants on Sotah 3:9:19
@@ -3843,7 +3843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:19)
 
 
-**מעינות**| ד ג מעיינות.
+**מעינות** | ד ג מעיינות.
 
 
 ###### Variants on Sotah 3:9:20
@@ -3851,7 +3851,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:9:20)
 
 
-**תהום רבה וגו'**| ג ח'.
+**תהום רבה וגו'** | ג ח'.
 
 
 
@@ -3871,7 +3871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:2)
 
 
-**נתגאו**| ג ניתגאו.
+**נתגאו** | ג ניתגאו.
 
 
 ###### Variants on Sotah 3:10:3
@@ -3879,7 +3879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:3)
 
 
-**לפני**| ג ח'.
+**לפני** | ג ח'.
 
 
 ###### Variants on Sotah 3:10:4
@@ -3887,7 +3887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:4)
 
 
-**המקום**| ד המקו'. ג ח'.
+**המקום** | ד המקו'. ג ח'.
 
 
 ###### Variants on Sotah 3:10:5
@@ -3895,7 +3895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:5)
 
 
-**הטובה**| ג טובה.
+**הטובה** | ג טובה.
 
 
 ###### Variants on Sotah 3:10:6
@@ -3903,7 +3903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:6)
 
 
-**להם**| ג להן.
+**להם** | ג להן.
 
 
 ###### Variants on Sotah 3:10:7
@@ -3911,7 +3911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:7)
 
 
-**שנ'**| ג שנא'.
+**שנ'** | ג שנא'.
 
 
 ###### Variants on Sotah 3:10:8
@@ -3919,7 +3919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:8)
 
 
-**ויהי... אחדים**| ג ח'.
+**ויהי... אחדים** | ג ח'.
 
 
 ###### Variants on Sotah 3:10:9
@@ -3927,7 +3927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:9)
 
 
-**אחדים**| ד אחדי'.
+**אחדים** | ד אחדי'.
 
 
 ###### Variants on Sotah 3:10:10
@@ -3935,7 +3935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:10)
 
 
-**וימצאו... שם**| ד וגו'.
+**וימצאו... שם** | ד וגו'.
 
 
 ###### Variants on Sotah 3:10:11
@@ -3943,7 +3943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:11)
 
 
-**וישבו**| ג ויש'.
+**וישבו** | ג ויש'.
 
 
 ###### Variants on Sotah 3:10:12
@@ -3951,7 +3951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:12)
 
 
-**ואין**| ד ואי' ג אין.
+**ואין** | ד ואי' ג אין.
 
 
 ###### Variants on Sotah 3:10:13
@@ -3959,7 +3959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:13)
 
 
-**שנ'... ושתה**| ג ח'.
+**שנ'... ושתה** | ג ח'.
 
 
 ###### Variants on Sotah 3:10:14
@@ -3967,7 +3967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:14)
 
 
-**לאכל**| ד לאכול.
+**לאכל** | ד לאכול.
 
 
 ###### Variants on Sotah 3:10:15
@@ -3975,7 +3975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:15)
 
 
-**ושתה**| פ ושתו ד ושתו [וגו'].
+**ושתה** | פ ושתו ד ושתו [וגו'].
 
 
 ###### Variants on Sotah 3:10:16
@@ -3983,7 +3983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:16)
 
 
-**להם**| ג להן.
+**להם** | ג להן.
 
 
 ###### Variants on Sotah 3:10:17
@@ -3991,7 +3991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:17)
 
 
-**ויאמרו**| ג ח'.
+**ויאמרו** | ג ח'.
 
 
 ###### Variants on Sotah 3:10:18
@@ -3999,7 +3999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:18)
 
 
-**וגו'**| ד [ומגדל] וגו' ג ומגדל.
+**וגו'** | ד [ומגדל] וגו' ג ומגדל.
 
 
 ###### Variants on Sotah 3:10:19
@@ -4007,7 +4007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:19)
 
 
-**מהו אומ'**| ג ח'.
+**מהו אומ'** | ג ח'.
 
 
 ###### Variants on Sotah 3:10:20
@@ -4015,7 +4015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:20)
 
 
-**אותם**| פ ג אתם.
+**אותם** | פ ג אתם.
 
 
 ###### Variants on Sotah 3:10:21
@@ -4023,7 +4023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:10:21)
 
 
-**וגו'**| ג משם.
+**וגו'** | ג משם.
 
 
 
@@ -4043,7 +4043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:2)
 
 
-**נתגאו**| ג ניתגאו.
+**נתגאו** | ג ניתגאו.
 
 
 ###### Variants on Sotah 3:11:3
@@ -4051,7 +4051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 3:11:4
@@ -4059,7 +4059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:4)
 
 
-**וגו' (ב"פ)**| ד וגומר.
+**וגו' (ב"פ)** | ד וגומר.
 
 
 ###### Variants on Sotah 3:11:5
@@ -4067,7 +4067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:5)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:11:6
@@ -4075,7 +4075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:11:6)
 
 
-**לא... וגו'**| ד ח'.
+**לא... וגו'** | ד ח'.
 
 
 
@@ -4095,7 +4095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:2)
 
 
-**אדם**| ד אד'.
+**אדם** | ד אד'.
 
 
 ###### Variants on Sotah 3:12:3
@@ -4103,7 +4103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:3)
 
 
-**אין... עלינו**| ד ח'.
+**אין... עלינו** | ד ח'.
 
 
 ###### Variants on Sotah 3:12:4
@@ -4111,7 +4111,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:4)
 
 
-**לחסרנו**| ד לחסירנו.
+**לחסרנו** | ד לחסירנו.
 
 
 ###### Variants on Sotah 3:12:5
@@ -4119,7 +4119,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:5)
 
 
-**ונשכח**| ד ונשבית.
+**ונשכח** | ד ונשבית.
 
 
 ###### Variants on Sotah 3:12:6
@@ -4127,7 +4127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:6)
 
 
-**אמר... העולם**| השלמתי ע"פ א. ב ח'.
+**אמר... העולם** | השלמתי ע"פ א. ב ח'.
 
 
 ###### Variants on Sotah 3:12:7
@@ -4135,7 +4135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:7)
 
 
-**להם**| ד להו.
+**להם** | ד להו.
 
 
 ###### Variants on Sotah 3:12:8
@@ -4143,7 +4143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:8)
 
 
-**המקום**| ד הקב"ה.
+**המקום** | ד הקב"ה.
 
 
 ###### Variants on Sotah 3:12:9
@@ -4151,7 +4151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:9)
 
 
-**בטובה שהשפעתי**| ד כהטיבותי.
+**בטובה שהשפעתי** | ד כהטיבותי.
 
 
 ###### Variants on Sotah 3:12:10
@@ -4159,7 +4159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:10)
 
 
-**משכחין**| ד מבקשים לשכח.
+**משכחין** | ד מבקשים לשכח.
 
 
 ###### Variants on Sotah 3:12:11
@@ -4167,7 +4167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:11)
 
 
-**מביניכם**| ד מבינותיכם.
+**מביניכם** | ד מבינותיכם.
 
 
 ###### Variants on Sotah 3:12:12
@@ -4175,7 +4175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:12)
 
 
-**אשכח**| ד אשכח [את הרגל מביניכם ואשכח].
+**אשכח** | ד אשכח [את הרגל מביניכם ואשכח].
 
 
 ###### Variants on Sotah 3:12:13
@@ -4183,7 +4183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:13)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 3:12:14
@@ -4191,7 +4191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:14)
 
 
-**לפיד... וגו'**| ד ח'.
+**לפיד... וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 3:12:15
@@ -4199,7 +4199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:15)
 
 
-**אוהלים**| פ ד אהלים.
+**אוהלים** | פ ד אהלים.
 
 
 ###### Variants on Sotah 3:12:16
@@ -4207,7 +4207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:16)
 
 
-**וגו'**| ד [לשודדים] וגו'.
+**וגו'** | ד [לשודדים] וגו'.
 
 
 ###### Variants on Sotah 3:12:17
@@ -4215,7 +4215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:17)
 
 
-**הוא אומ'**| ד הו' אומר.
+**הוא אומ'** | ד הו' אומר.
 
 
 ###### Variants on Sotah 3:12:18
@@ -4223,7 +4223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:18)
 
 
-**אלים**| ד אלהים.
+**אלים** | ד אלהים.
 
 
 ###### Variants on Sotah 3:12:19
@@ -4231,7 +4231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:19)
 
 
-**הנה**| ב הנה [עון] (ונמחק "עון" ע"י נקודות).
+**הנה** | ב הנה [עון] (ונמחק "עון" ע"י נקודות).
 
 
 ###### Variants on Sotah 3:12:20
@@ -4239,7 +4239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:20)
 
 
-**זה**| פ ד זה [היה].
+**זה** | פ ד זה [היה].
 
 
 ###### Variants on Sotah 3:12:21
@@ -4247,7 +4247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:12:21)
 
 
-**וכל.... ראיתי**| ד ח'.
+**וכל.... ראיתי** | ד ח'.
 
 
 
@@ -4267,7 +4267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:2)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 3:13:3
@@ -4275,7 +4275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:3)
 
 
-**לאמר**| ד לאמר [כל הבן הילוד וגומר].
+**לאמר** | ד לאמר [כל הבן הילוד וגומר].
 
 
 ###### Variants on Sotah 3:13:4
@@ -4283,7 +4283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:4)
 
 
-**שנ'**| ד שנאמ'.
+**שנ'** | ד שנאמ'.
 
 
 ###### Variants on Sotah 3:13:5
@@ -4291,7 +4291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:13:5)
 
 
-**מרכבות**| פ מרכבת.
+**מרכבות** | פ מרכבת.
 
 
 
@@ -4311,7 +4311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:2)
 
 
-**סיסרא**| ד ססרא.
+**סיסרא** | ד ססרא.
 
 
 ###### Variants on Sotah 3:14:3
@@ -4319,7 +4319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:3)
 
 
-**ברוך הוא**| ד ח'.
+**ברוך הוא** | ד ח'.
 
 
 ###### Variants on Sotah 3:14:4
@@ -4327,7 +4327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:4)
 
 
-**שנ'**| ד ח'.
+**שנ'** | ד ח'.
 
 
 ###### Variants on Sotah 3:14:5
@@ -4335,7 +4335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:5)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:14:6
@@ -4343,7 +4343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:6)
 
 
-**אף... וגו'**| ד ח'.
+**אף... וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 3:14:7
@@ -4351,7 +4351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:14:7)
 
 
-**סנפוהו**| ד ספנוהו.
+**סנפוהו** | ד ספנוהו.
 
 
 
@@ -4371,7 +4371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:2)
 
 
-**שמשון**| ד שמעון.
+**שמשון** | ד שמעון.
 
 
 ###### Variants on Sotah 3:15:3
@@ -4379,7 +4379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 3:15:4
@@ -4387,7 +4387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:4)
 
 
-**קח לי**| ד ח'.
+**קח לי** | ד ח'.
 
 
 ###### Variants on Sotah 3:15:5
@@ -4395,7 +4395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:5)
 
 
-**וגו'**| ד כי היא ישר' בעיני.
+**וגו'** | ד כי היא ישר' בעיני.
 
 
 ###### Variants on Sotah 3:15:6
@@ -4403,7 +4403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:6)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:15:7
@@ -4411,7 +4411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:7)
 
 
-**ר' או'**| ד רבי אומר.
+**ר' או'** | ד רבי אומר.
 
 
 ###### Variants on Sotah 3:15:8
@@ -4419,7 +4419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:15:8)
 
 
-**היתה**| ד ח'.
+**היתה** | ד ח'.
 
 
 
@@ -4439,7 +4439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:2)
 
 
-**שנ' וכאבשלום**| ד שנאמר ובאבשלום.
+**שנ' וכאבשלום** | ד שנאמר ובאבשלום.
 
 
 ###### Variants on Sotah 3:16:3
@@ -4447,7 +4447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:3)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:16:4
@@ -4455,7 +4455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:4)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 3:16:5
@@ -4463,7 +4463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:5)
 
 
-**עשר**| ד ח'.
+**עשר** | ד ח'.
 
 
 ###### Variants on Sotah 3:16:6
@@ -4471,7 +4471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:6)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 3:16:7
@@ -4479,7 +4479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:7)
 
 
-**נא**| ד ח'.
+**נא** | ד ח'.
 
 
 ###### Variants on Sotah 3:16:8
@@ -4487,7 +4487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:8)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:16:9
@@ -4495,7 +4495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:9)
 
 
-**עבדך**| ג... ברו. כי נדר..... ועבדתי.
+**עבדך** | ג... ברו. כי נדר..... ועבדתי.
 
 
 ###### Variants on Sotah 3:16:10
@@ -4503,7 +4503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:10)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:16:11
@@ -4511,7 +4511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:11)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 3:16:12
@@ -4519,7 +4519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:12)
 
 
-**אומ'**| ד אמר.
+**אומ'** | ד אמר.
 
 
 ###### Variants on Sotah 3:16:13
@@ -4527,7 +4527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:13)
 
 
-**יום**| ד ח'.
+**יום** | ד ח'.
 
 
 ###### Variants on Sotah 3:16:14
@@ -4535,7 +4535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:14)
 
 
-**היה מגלח**| ג ח'.
+**היה מגלח** | ג ח'.
 
 
 ###### Variants on Sotah 3:16:15
@@ -4543,7 +4543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:15)
 
 
-**שנ'**| ד שנאמר ג שנא'.
+**שנ'** | ד שנאמר ג שנא'.
 
 
 ###### Variants on Sotah 3:16:16
@@ -4551,7 +4551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:16)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:16:17
@@ -4559,7 +4559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:17)
 
 
-**ר' יוסה אומ'**| ד רבי יוסי אומר.
+**ר' יוסה אומ'** | ד רבי יוסי אומר.
 
 
 ###### Variants on Sotah 3:16:18
@@ -4567,7 +4567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:18)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 3:16:19
@@ -4575,7 +4575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:19)
 
 
-**וגו'**| ד וגומר. ג ח'.
+**וגו'** | ד וגומר. ג ח'.
 
 
 ###### Variants on Sotah 3:16:20
@@ -4583,7 +4583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:20)
 
 
-**טבריה**| ג טביריא.
+**טבריה** | ג טביריא.
 
 
 ###### Variants on Sotah 3:16:21
@@ -4591,7 +4591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:21)
 
 
-**צפורי**| ד צפורין ג ציפורי.
+**צפורי** | ד צפורין ג ציפורי.
 
 
 ###### Variants on Sotah 3:16:22
@@ -4599,7 +4599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:22)
 
 
-**מגלחין**| ד מגלחי'.
+**מגלחין** | ד מגלחי'.
 
 
 ###### Variants on Sotah 3:16:23
@@ -4607,7 +4607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:23)
 
 
-**ולפי**| ד לפי.
+**ולפי** | ד לפי.
 
 
 ###### Variants on Sotah 3:16:24
@@ -4615,7 +4615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:24)
 
 
-**פלגשי**| ד פילגשי.
+**פלגשי** | ד פילגשי.
 
 
 ###### Variants on Sotah 3:16:25
@@ -4623,7 +4623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:25)
 
 
-**לפיכך**| ד לפיכ'.
+**לפיכך** | ד לפיכ'.
 
 
 ###### Variants on Sotah 3:16:26
@@ -4631,7 +4631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:26)
 
 
-**נתלו**| ג ניתלו.
+**נתלו** | ג ניתלו.
 
 
 ###### Variants on Sotah 3:16:27
@@ -4639,7 +4639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:27)
 
 
-**לונכיות**| ד לונכיו' ג לילכיות.
+**לונכיות** | ד לונכיו' ג לילכיות.
 
 
 ###### Variants on Sotah 3:16:28
@@ -4647,7 +4647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:28)
 
 
-**שנ'**| ד שנאמר ג שנא'.
+**שנ'** | ד שנאמר ג שנא'.
 
 
 ###### Variants on Sotah 3:16:29
@@ -4655,7 +4655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:16:29)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 
@@ -4675,7 +4675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:2)
 
 
-**שלש גנבות**| ג שלשה לבבות.
+**שלש גנבות** | ג שלשה לבבות.
 
 
 ###### Variants on Sotah 3:17:3
@@ -4683,7 +4683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:3)
 
 
-**כל**| ג ח'.
+**כל** | ג ח'.
 
 
 ###### Variants on Sotah 3:17:4
@@ -4691,7 +4691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:4)
 
 
-**לפיכך**| ג לכך.
+**לפיכך** | ג לכך.
 
 
 ###### Variants on Sotah 3:17:5
@@ -4699,7 +4699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:5)
 
 
-**שנ'**| ד שנאמר ג נאמר.
+**שנ'** | ד שנאמר ג נאמר.
 
 
 ###### Variants on Sotah 3:17:6
@@ -4707,7 +4707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:17:6)
 
 
-**וגו'**| ד וגומר ג ויתקעם בלב אבשלום.
+**וגו'** | ד וגומר ג ויתקעם בלב אבשלום.
 
 
 
@@ -4727,7 +4727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:2)
 
 
-**לא... אלא**| ג חירף וגידף.
+**לא... אלא** | ג חירף וגידף.
 
 
 ###### Variants on Sotah 3:18:3
@@ -4735,7 +4735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:3)
 
 
-**שנ'**| ד שנאמר ג שנא'.
+**שנ'** | ד שנאמר ג שנא'.
 
 
 ###### Variants on Sotah 3:18:4
@@ -4743,7 +4743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:4)
 
 
-**חירפת**| פ ד ג חרפת.
+**חירפת** | פ ד ג חרפת.
 
 
 ###### Variants on Sotah 3:18:5
@@ -4751,7 +4751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:5)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:18:6
@@ -4759,7 +4759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:6)
 
 
-**אני... זרים**| ג ח'.
+**אני... זרים** | ג ח'.
 
 
 ###### Variants on Sotah 3:18:7
@@ -4767,7 +4767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:7)
 
 
-**ברוך הוא**| ג ח'.
+**ברוך הוא** | ג ח'.
 
 
 ###### Variants on Sotah 3:18:8
@@ -4775,7 +4775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:8)
 
 
-**מהן**| ג ממנו.
+**מהן** | ג ממנו.
 
 
 ###### Variants on Sotah 3:18:9
@@ -4783,7 +4783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:9)
 
 
-**שנ'**| ד שנאמר ג שנא'.
+**שנ'** | ד שנאמר ג שנא'.
 
 
 ###### Variants on Sotah 3:18:10
@@ -4791,7 +4791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:10)
 
 
-**ויהי... ההוא**| ג ח'.
+**ויהי... ההוא** | ג ח'.
 
 
 ###### Variants on Sotah 3:18:11
@@ -4799,7 +4799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:11)
 
 
-**ה'**| ד ג ה' [ויכה במחנה אשור].
+**ה'** | ד ג ה' [ויכה במחנה אשור].
 
 
 ###### Variants on Sotah 3:18:12
@@ -4807,7 +4807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:12)
 
 
-**וגו'**| ד וגומר. ג ח'.
+**וגו'** | ד וגומר. ג ח'.
 
 
 ###### Variants on Sotah 3:18:13
@@ -4815,7 +4815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:18:13)
 
 
-**וכולם... בראשיהם**| ג כולם קשורים כתרי מלכות.
+**וכולם... בראשיהם** | ג כולם קשורים כתרי מלכות.
 
 
 
@@ -4836,7 +4836,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:2)
 
 
-**נבוכדנצר אמ'**| ד נבוכד נאצר אמר.
+**נבוכדנצר אמ'** | ד נבוכד נאצר אמר.
 
 
 ###### Variants on Sotah 3:19:3
@@ -4844,7 +4844,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:3)
 
 
-**לדור ביניהם**| ג... לשרות ביניהן.
+**לדור ביניהם** | ג... לשרות ביניהן.
 
 
 ###### Variants on Sotah 3:19:4
@@ -4852,7 +4852,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:4)
 
 
-**אלא**| ג ח'.
+**אלא** | ג ח'.
 
 
 ###### Variants on Sotah 3:19:5
@@ -4860,7 +4860,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:5)
 
 
-**לי**| ג ח'.
+**לי** | ג ח'.
 
 
 ###### Variants on Sotah 3:19:6
@@ -4868,7 +4868,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:6)
 
 
-**בתוכה**| ד בתוכ' ג בה.
+**בתוכה** | ד בתוכ' ג בה.
 
 
 ###### Variants on Sotah 3:19:7
@@ -4876,7 +4876,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:7)
 
 
-**שנ'**| ד שנאמר ג שנא'.
+**שנ'** | ד שנאמר ג שנא'.
 
 
 ###### Variants on Sotah 3:19:8
@@ -4884,7 +4884,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 3:19:9
@@ -4892,7 +4892,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:9)
 
 
-**וגו'**| ד [השמים אעלה ממעל לכוכבי אל ארים כסאי] וגומר.
+**וגו'** | ד [השמים אעלה ממעל לכוכבי אל ארים כסאי] וגומר.
 
 
 ###### Variants on Sotah 3:19:10
@@ -4900,7 +4900,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:10)
 
 
-**מורידך**| ד מורידיך.
+**מורידך** | ד מורידיך.
 
 
 ###### Variants on Sotah 3:19:11
@@ -4908,7 +4908,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:11)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 3:19:12
@@ -4916,7 +4916,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:12)
 
 
-**ואל ירכתי בור**| ד וגומר.
+**ואל ירכתי בור** | ד וגומר.
 
 
 ###### Variants on Sotah 3:19:13
@@ -4924,7 +4924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:13)
 
 
-**ואל**| פ אל.
+**ואל** | פ אל.
 
 
 ###### Variants on Sotah 3:19:14
@@ -4932,7 +4932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:14)
 
 
-**עולם כדי**| ד העולם כדאי.
+**עולם כדי** | ד העולם כדאי.
 
 
 ###### Variants on Sotah 3:19:15
@@ -4940,7 +4940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:15)
 
 
-**ביניהם**| ד ח'.
+**ביניהם** | ד ח'.
 
 
 ###### Variants on Sotah 3:19:16
@@ -4948,7 +4948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:16)
 
 
-**ומן... טרדין**| פ ולך טרדין מן אנשא.
+**ומן... טרדין** | פ ולך טרדין מן אנשא.
 
 
 ###### Variants on Sotah 3:19:17
@@ -4956,7 +4956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:17)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 3:19:18
@@ -4964,7 +4964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:18)
 
 
-**בה**| ד בה'.
+**בה** | ד בה'.
 
 
 ###### Variants on Sotah 3:19:19
@@ -4972,7 +4972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:19)
 
 
-**מילתא**| פ ד מלתא.
+**מילתא** | פ ד מלתא.
 
 
 ###### Variants on Sotah 3:19:20
@@ -4980,7 +4980,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:20)
 
 
-**נבוכדנצר**| ד נבוכד נצר.
+**נבוכדנצר** | ד נבוכד נצר.
 
 
 ###### Variants on Sotah 3:19:21
@@ -4988,7 +4988,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:21)
 
 
-**אינשא**| פ אנשא ד [בני] אינשא.
+**אינשא** | פ אנשא ד [בני] אינשא.
 
 
 ###### Variants on Sotah 3:19:22
@@ -4996,7 +4996,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:22)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 3:19:23
@@ -5004,7 +5004,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:23)
 
 
-**כלא**| ד כולא.
+**כלא** | ד כולא.
 
 
 ###### Variants on Sotah 3:19:24
@@ -5012,7 +5012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/3:19:24)
 
 
-**נבוכדנצר**| ד נבוכד נצר פ נבוכדנצר [מלכא].
+**נבוכדנצר** | ד נבוכד נצר פ נבוכדנצר [מלכא].
 
 
 
@@ -5035,7 +5035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:2)
 
 
-**שאדם**| ד שאד'.
+**שאדם** | ד שאד'.
 
 
 ###### Variants on Sotah 4:1:3
@@ -5043,7 +5043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:3)
 
 
-**הטוב מנין אמרת**| ד הטו' מניין אמרתה.
+**הטוב מנין אמרת** | ד הטו' מניין אמרתה.
 
 
 ###### Variants on Sotah 4:1:4
@@ -5051,7 +5051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:4)
 
 
-**פורענות כת'**| ד הפורענות כותב.
+**פורענות כת'** | ד הפורענות כותב.
 
 
 ###### Variants on Sotah 4:1:5
@@ -5059,7 +5059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:5)
 
 
-**פוקד**| פ פקד. ד ח'.
+**פוקד** | פ פקד. ד ח'.
 
 
 ###### Variants on Sotah 4:1:6
@@ -5067,7 +5067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:6)
 
 
-**כת'**| ד כותב.
+**כת'** | ד כותב.
 
 
 ###### Variants on Sotah 4:1:7
@@ -5075,7 +5075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:7)
 
 
-**ועושה**| פ ועשה ד ועוש'.
+**ועושה** | פ ועשה ד ועוש'.
 
 
 ###### Variants on Sotah 4:1:8
@@ -5083,7 +5083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:1:9
@@ -5091,7 +5091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:9)
 
 
-**פורענות**| ד הפורענות.
+**פורענות** | ד הפורענות.
 
 
 ###### Variants on Sotah 4:1:10
@@ -5099,7 +5099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:10)
 
 
-**מאות**| ד מאו'.
+**מאות** | ד מאו'.
 
 
 ###### Variants on Sotah 4:1:11
@@ -5107,7 +5107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:11)
 
 
-**אברהם**| ד אברה'.
+**אברהם** | ד אברה'.
 
 
 ###### Variants on Sotah 4:1:12
@@ -5115,7 +5115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:12)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 4:1:13
@@ -5123,7 +5123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:13)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 4:1:14
@@ -5131,7 +5131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:14)
 
 
-**וגו'**| ד [אל שרה] וגומר.
+**וגו'** | ד [אל שרה] וגומר.
 
 
 ###### Variants on Sotah 4:1:15
@@ -5139,7 +5139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:15)
 
 
-**המקום**| ד המקו'.
+**המקום** | ד המקו'.
 
 
 ###### Variants on Sotah 4:1:16
@@ -5147,7 +5147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:16)
 
 
-**שנ' ויאמר**| ד שנאמר.
+**שנ' ויאמר** | ד שנאמר.
 
 
 ###### Variants on Sotah 4:1:17
@@ -5155,7 +5155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:1:17)
 
 
-**וגו'**| ד [ה' מסיני בא וזרח משעיר למו הופיע מהר פארן] וגומר.
+**וגו'** | ד [ה' מסיני בא וזרח משעיר למו הופיע מהר פארן] וגומר.
 
 
 
@@ -5175,7 +5175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:2:3
@@ -5183,7 +5183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:3)
 
 
-**ארצה**| ד ח'.
+**ארצה** | ד ח'.
 
 
 ###### Variants on Sotah 4:2:4
@@ -5191,7 +5191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:4)
 
 
-**ברוך**| ד ברוך [הוא.
+**ברוך** | ד ברוך [הוא.
 
 
 ###### Variants on Sotah 4:2:5
@@ -5199,7 +5199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:5)
 
 
-**] בישר את**| ד בישראל.
+**] בישר את** | ד בישראל.
 
 
 ###### Variants on Sotah 4:2:6
@@ -5207,7 +5207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:6)
 
 
-**והיו**| ד [שנ'] והיו.
+**והיו** | ד [שנ'] והיו.
 
 
 ###### Variants on Sotah 4:2:7
@@ -5215,7 +5215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:7)
 
 
-**ושרותיהם**| ד ושרותיהן.
+**ושרותיהם** | ד ושרותיהן.
 
 
 ###### Variants on Sotah 4:2:8
@@ -5223,7 +5223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:8)
 
 
-**אפים... ילחכו**| ד וגומר.
+**אפים... ילחכו** | ד וגומר.
 
 
 ###### Variants on Sotah 4:2:9
@@ -5231,7 +5231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:9)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:2:10
@@ -5239,7 +5239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:10)
 
 
-**יקח**| ד יוקח.
+**יקח** | ד יוקח.
 
 
 ###### Variants on Sotah 4:2:11
@@ -5247,7 +5247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:11)
 
 
-**בישר**| ד בישר'.
+**בישר** | ד בישר'.
 
 
 ###### Variants on Sotah 4:2:12
@@ -5255,7 +5255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:12)
 
 
-**במדבר**| ד במדב'.
+**במדבר** | ד במדב'.
 
 
 ###### Variants on Sotah 4:2:13
@@ -5263,7 +5263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:13)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 4:2:14
@@ -5271,7 +5271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:14)
 
 
-**שרים**| ד שרי'.
+**שרים** | ד שרי'.
 
 
 ###### Variants on Sotah 4:2:15
@@ -5279,7 +5279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:15)
 
 
-**שהיתה הולכת**| ד שהולכת.
+**שהיתה הולכת** | ד שהולכת.
 
 
 ###### Variants on Sotah 4:2:16
@@ -5287,7 +5287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:16)
 
 
-**ונשקפה**| ד [שנאמר] ונשקפה.
+**ונשקפה** | ד [שנאמר] ונשקפה.
 
 
 ###### Variants on Sotah 4:2:17
@@ -5295,7 +5295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:17)
 
 
-**הישימון**| פ הישמן.
+**הישימון** | פ הישמן.
 
 
 ###### Variants on Sotah 4:2:18
@@ -5303,7 +5303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:18)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:2:19
@@ -5311,7 +5311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:19)
 
 
-**אחד**| ד ואחד.
+**אחד** | ד ואחד.
 
 
 ###### Variants on Sotah 4:2:20
@@ -5319,7 +5319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:20)
 
 
-**למעלה**| ד למעל.
+**למעלה** | ד למעל.
 
 
 ###### Variants on Sotah 4:2:21
@@ -5327,7 +5327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:21)
 
 
-**את... מיושר**| ד ח'.
+**את... מיושר** | ד ח'.
 
 
 ###### Variants on Sotah 4:2:22
@@ -5335,7 +5335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:22)
 
 
-**סרט**| ב סרט [והולך] (ונמחק ע"י נקודות).
+**סרט** | ב סרט [והולך] (ונמחק ע"י נקודות).
 
 
 ###### Variants on Sotah 4:2:23
@@ -5343,7 +5343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:23)
 
 
-**שנא'**| ד שנ'.
+**שנא'** | ד שנ'.
 
 
 ###### Variants on Sotah 4:2:24
@@ -5351,7 +5351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:24)
 
 
-**נוסע**| פ נסע.
+**נוסע** | פ נסע.
 
 
 ###### Variants on Sotah 4:2:25
@@ -5359,7 +5359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:25)
 
 
-**יומם**| ד יומם [וגו'].
+**יומם** | ד יומם [וגו'].
 
 
 ###### Variants on Sotah 4:2:26
@@ -5367,7 +5367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:26)
 
 
-**מלמד**| ד ח'.
+**מלמד** | ד ח'.
 
 
 ###### Variants on Sotah 4:2:27
@@ -5375,7 +5375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:2:27)
 
 
-**משלים**| ג [היה] משלים.
+**משלים** | ג [היה] משלים.
 
 
 
@@ -5395,7 +5395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:2)
 
 
-**באברהם**| ג... ורחצו נתן להם ק...
+**באברהם** | ג... ורחצו נתן להם ק...
 
 
 ###### Variants on Sotah 4:3:3
@@ -5403,7 +5403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:3)
 
 
-**וסעדו... הוא**| ג ח'.
+**וסעדו... הוא** | ג ח'.
 
 
 ###### Variants on Sotah 4:3:4
@@ -5411,7 +5411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:4)
 
 
-**לבכם**| ד לבכם [וגומר].
+**לבכם** | ד לבכם [וגומר].
 
 
 ###### Variants on Sotah 4:3:5
@@ -5419,7 +5419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:5)
 
 
-**במדבר**| ד במדב'. ג ח'.
+**במדבר** | ד במדב'. ג ח'.
 
 
 ###### Variants on Sotah 4:3:6
@@ -5427,7 +5427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:6)
 
 
-**שנ'**| ג שנא'.
+**שנ'** | ג שנא'.
 
 
 ###### Variants on Sotah 4:3:7
@@ -5435,7 +5435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:7)
 
 
-**עיקר**| ד עקר.
+**עיקר** | ד עקר.
 
 
 ###### Variants on Sotah 4:3:8
@@ -5443,7 +5443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:8)
 
 
-**טפל**| ג נופל.
+**טפל** | ג נופל.
 
 
 ###### Variants on Sotah 4:3:9
@@ -5451,7 +5451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:9)
 
 
-**לו**| ד ח'.
+**לו** | ד ח'.
 
 
 ###### Variants on Sotah 4:3:10
@@ -5459,7 +5459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:10)
 
 
-**המן עיקר לישראל**| ג מן להן עיקר.
+**המן עיקר לישראל** | ג מן להן עיקר.
 
 
 ###### Variants on Sotah 4:3:11
@@ -5467,7 +5467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:11)
 
 
-**עיקר**| ד עקר.
+**עיקר** | ד עקר.
 
 
 ###### Variants on Sotah 4:3:12
@@ -5475,7 +5475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:12)
 
 
-**טפל**| ב טפל [לו כך היה המן עיקר לישראל והכל טפל].
+**טפל** | ב טפל [לו כך היה המן עיקר לישראל והכל טפל].
 
 
 ###### Variants on Sotah 4:3:13
@@ -5483,7 +5483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:13)
 
 
-**הזה**| ד זה.
+**הזה** | ד זה.
 
 
 ###### Variants on Sotah 4:3:14
@@ -5491,7 +5491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:14)
 
 
-**הימנו... להם**| ג ממנו ניזוק אף המן.
+**הימנו... להם** | ג ממנו ניזוק אף המן.
 
 
 ###### Variants on Sotah 4:3:15
@@ -5499,7 +5499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:15)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 ###### Variants on Sotah 4:3:16
@@ -5507,7 +5507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:16)
 
 
-**שאפי'**| ד שאפילו.
+**שאפי'** | ד שאפילו.
 
 
 ###### Variants on Sotah 4:3:17
@@ -5515,7 +5515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:17)
 
 
-**אוכלין אותו**| ד אוכלו.
+**אוכלין אותו** | ד אוכלו.
 
 
 ###### Variants on Sotah 4:3:18
@@ -5523,7 +5523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:18)
 
 
-**מזיקין**| ד מזיקו.
+**מזיקין** | ד מזיקו.
 
 
 ###### Variants on Sotah 4:3:19
@@ -5531,7 +5531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:19)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 4:3:20
@@ -5539,7 +5539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:20)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 4:3:21
@@ -5547,7 +5547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:21)
 
 
-**ותאותם**| ד ותאות'.
+**ותאותם** | ד ותאות'.
 
 
 ###### Variants on Sotah 4:3:22
@@ -5555,7 +5555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:3:22)
 
 
-**שנה ביום אחד**| ג בכל יום.
+**שנה ביום אחד** | ג בכל יום.
 
 
 
@@ -5575,7 +5575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:4:3
@@ -5583,7 +5583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:3)
 
 
-**לבניו... הים**| ג שלוים.
+**לבניו... הים** | ג שלוים.
 
 
 ###### Variants on Sotah 4:4:4
@@ -5591,7 +5591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:4)
 
 
-**שנ'**| ג שנא'.
+**שנ'** | ג שנא'.
 
 
 ###### Variants on Sotah 4:4:5
@@ -5599,7 +5599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:5)
 
 
-**ויגז... וגו'**| ג ח'.
+**ויגז... וגו'** | ג ח'.
 
 
 ###### Variants on Sotah 4:4:6
@@ -5607,7 +5607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:6)
 
 
-**וגו'**| ד וגומ'.
+**וגו'** | ד וגומ'.
 
 
 ###### Variants on Sotah 4:4:7
@@ -5615,7 +5615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:7)
 
 
-**אמות**| ג [וכמה הוא גבוה מן.....] אמות.
+**אמות** | ג [וכמה הוא גבוה מן.....] אמות.
 
 
 ###### Variants on Sotah 4:4:8
@@ -5623,7 +5623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:8)
 
 
-**היתה גבוהה**| ד הית' גבוה.
+**היתה גבוהה** | ד הית' גבוה.
 
 
 ###### Variants on Sotah 4:4:9
@@ -5631,7 +5631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:9)
 
 
-**עקיבא**| ג עקיבה.
+**עקיבא** | ג עקיבה.
 
 
 ###### Variants on Sotah 4:4:10
@@ -5639,7 +5639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:10)
 
 
-**לעזר**| ד ג אלעזר.
+**לעזר** | ד ג אלעזר.
 
 
 ###### Variants on Sotah 4:4:11
@@ -5647,7 +5647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:11)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:4:12
@@ -5655,7 +5655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:12)
 
 
-**ויטש**| ד ויטוש.
+**ויטש** | ד ויטוש.
 
 
 ###### Variants on Sotah 4:4:13
@@ -5663,7 +5663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:13)
 
 
-**אל**| פ ד ג על.
+**אל** | פ ד ג על.
 
 
 ###### Variants on Sotah 4:4:14
@@ -5671,7 +5671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:14)
 
 
-**כה**| ד כל ג כה [וכדרך יום כה].
+**כה** | ד כל ג כה [וכדרך יום כה].
 
 
 ###### Variants on Sotah 4:4:15
@@ -5679,7 +5679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:15)
 
 
-**ודיי**| ד ג ח'.
+**ודיי** | ד ג ח'.
 
 
 ###### Variants on Sotah 4:4:16
@@ -5687,7 +5687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:16)
 
 
-**מה**| ג ומה.
+**מה** | ג ומה.
 
 
 ###### Variants on Sotah 4:4:17
@@ -5695,7 +5695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:17)
 
 
-**ת"ל**| ד ג תלמוד לומר.
+**ת"ל** | ד ג תלמוד לומר.
 
 
 ###### Variants on Sotah 4:4:18
@@ -5703,7 +5703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:18)
 
 
-**שוב**| ג ח'.
+**שוב** | ג ח'.
 
 
 ###### Variants on Sotah 4:4:19
@@ -5711,7 +5711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:19)
 
 
-**כה מלמד**| ג ח'.
+**כה מלמד** | ג ח'.
 
 
 ###### Variants on Sotah 4:4:20
@@ -5719,7 +5719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:20)
 
 
-**הרקיע ועד הארץ**| ד הארץ ועד הרקיע ג הארץ.
+**הרקיע ועד הארץ** | ד הארץ ועד הרקיע ג הארץ.
 
 
 ###### Variants on Sotah 4:4:21
@@ -5727,7 +5727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:21)
 
 
-**את**| ג ח'.
+**את** | ג ח'.
 
 
 ###### Variants on Sotah 4:4:22
@@ -5735,7 +5735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:22)
 
 
-**ואחר... לארץ**| ד ג ח'.
+**ואחר... לארץ** | ד ג ח'.
 
 
 ###### Variants on Sotah 4:4:23
@@ -5743,7 +5743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:23)
 
 
-**וכאמתים**| ד ג [ומה תלמוד לומ'] וכאמתים (ד וכאמתי').
+**וכאמתים** | ד ג [ומה תלמוד לומ'] וכאמתים (ד וכאמתי').
 
 
 ###### Variants on Sotah 4:4:24
@@ -5751,7 +5751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:24)
 
 
-**על... הארץ**| ג ח'.
+**על... הארץ** | ג ח'.
 
 
 ###### Variants on Sotah 4:4:25
@@ -5759,7 +5759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:25)
 
 
-**הארץ**| ד [כל] הארץ.
+**הארץ** | ד [כל] הארץ.
 
 
 ###### Variants on Sotah 4:4:26
@@ -5767,7 +5767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:4:26)
 
 
-**שתי... ונוטל**| ג שלא יהא שוחה ומוטה ומצטער.
+**שתי... ונוטל** | ג שלא יהא שוחה ומוטה ומצטער.
 
 
 
@@ -5787,7 +5787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:2)
 
 
-**מהו**| ג הוא.
+**מהו** | ג הוא.
 
 
 ###### Variants on Sotah 4:5:3
@@ -5795,7 +5795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 4:5:4
@@ -5803,7 +5803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:4)
 
 
-**עומד**| פ עמד.
+**עומד** | פ עמד.
 
 
 ###### Variants on Sotah 4:5:5
@@ -5811,7 +5811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:5)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 4:5:6
@@ -5819,7 +5819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:6)
 
 
-**המקום... הוא**| ג הקבה(?).
+**המקום... הוא** | ג הקבה(?).
 
 
 ###### Variants on Sotah 4:5:7
@@ -5827,7 +5827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:5:7)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 
@@ -5847,7 +5847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:2)
 
 
-**מהו אומ'**| ד הוא אומר.
+**מהו אומ'** | ד הוא אומר.
 
 
 ###### Variants on Sotah 4:6:3
@@ -5855,7 +5855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:3)
 
 
-**הולך**| פ הלך.
+**הולך** | פ הלך.
 
 
 ###### Variants on Sotah 4:6:4
@@ -5863,7 +5863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:4)
 
 
-**הוא**| ד אומר.
+**הוא** | ד אומר.
 
 
 ###### Variants on Sotah 4:6:5
@@ -5871,7 +5871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:5)
 
 
-**שנא'**| ד שנאמר.
+**שנא'** | ד שנאמר.
 
 
 ###### Variants on Sotah 4:6:6
@@ -5879,7 +5879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:6)
 
 
-**אליך**| ד אלהיך.
+**אליך** | ד אלהיך.
 
 
 ###### Variants on Sotah 4:6:7
@@ -5887,7 +5887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:6:7)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -5907,7 +5907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:2)
 
 
-**וגו'**| ד עמו.
+**וגו'** | ד עמו.
 
 
 ###### Variants on Sotah 4:7:3
@@ -5915,7 +5915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:3)
 
 
-**לבב**| פ ד לב ב [יקב] לבב (ונמחק "יקב").
+**לבב** | פ ד לב ב [יקב] לבב (ונמחק "יקב").
 
 
 ###### Variants on Sotah 4:7:4
@@ -5923,7 +5923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:4)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 4:7:5
@@ -5931,7 +5931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:5)
 
 
-**מתעסק בו משה**| ד משה מתעסק בו.
+**מתעסק בו משה** | ד משה מתעסק בו.
 
 
 ###### Variants on Sotah 4:7:6
@@ -5939,7 +5939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:6)
 
 
-**ישראל**| ד ישר'.
+**ישראל** | ד ישר'.
 
 
 ###### Variants on Sotah 4:7:7
@@ -5947,7 +5947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:7)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 4:7:8
@@ -5955,7 +5955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:8)
 
 
-**ממצרים**| ד ממצרי'.
+**ממצרים** | ד ממצרי'.
 
 
 ###### Variants on Sotah 4:7:9
@@ -5963,7 +5963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:9)
 
 
-**בגדולים יותר**| ד בגדולין יתר.
+**בגדולים יותר** | ד בגדולין יתר.
 
 
 ###### Variants on Sotah 4:7:10
@@ -5971,7 +5971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:10)
 
 
-**ואילו**| ד ואלו.
+**ואילו** | ד ואלו.
 
 
 ###### Variants on Sotah 4:7:11
@@ -5979,7 +5979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:11)
 
 
-**היו**| ד היה ב [היה] היו (ונמחק "היה").
+**היו** | ד היה ב [היה] היו (ונמחק "היה").
 
 
 ###### Variants on Sotah 4:7:12
@@ -5987,7 +5987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:12)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 4:7:13
@@ -5995,7 +5995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:13)
 
 
-**יותר**| ד יתר.
+**יותר** | ד יתר.
 
 
 ###### Variants on Sotah 4:7:14
@@ -6003,7 +6003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:14)
 
 
-**מנין**| ד מניין.
+**מנין** | ד מניין.
 
 
 ###### Variants on Sotah 4:7:15
@@ -6011,7 +6011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:15)
 
 
-**מצרים**| ד מצריים.
+**מצרים** | ד מצריים.
 
 
 ###### Variants on Sotah 4:7:16
@@ -6019,7 +6019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:16)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Sotah 4:7:17
@@ -6027,7 +6027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:17)
 
 
-**יוסף**| ד יוסף [יוסף].
+**יוסף** | ד יוסף [יוסף].
 
 
 ###### Variants on Sotah 4:7:18
@@ -6035,7 +6035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:18)
 
 
-**שהק'ב'ה'**| ד שהקדוש ברוך הוא.
+**שהק'ב'ה'** | ד שהקדוש ברוך הוא.
 
 
 ###### Variants on Sotah 4:7:19
@@ -6043,7 +6043,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:19)
 
 
-**וישראל**| ד וישר'.
+**וישראל** | ד וישר'.
 
 
 ###### Variants on Sotah 4:7:20
@@ -6051,7 +6051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:20)
 
 
-**משבועה**| ד משבוע'.
+**משבועה** | ד משבוע'.
 
 
 ###### Variants on Sotah 4:7:21
@@ -6059,7 +6059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:21)
 
 
-**שהשבעת**| ב שנשבעת ד שהשבע'.
+**שהשבעת** | ב שנשבעת ד שהשבע'.
 
 
 ###### Variants on Sotah 4:7:22
@@ -6067,7 +6067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:22)
 
 
-**צף**| ד [מיד] צף.
+**צף** | ד [מיד] צף.
 
 
 ###### Variants on Sotah 4:7:23
@@ -6075,7 +6075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:23)
 
 
-**של יוסף**| כ"ה ד א. ב ליספר.
+**של יוסף** | כ"ה ד א. ב ליספר.
 
 
 ###### Variants on Sotah 4:7:24
@@ -6083,7 +6083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:24)
 
 
-**הוא**| ד הו'.
+**הוא** | ד הו'.
 
 
 ###### Variants on Sotah 4:7:25
@@ -6091,7 +6091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:25)
 
 
-**ויהי האחד**| ד ויהיה אחד.
+**ויהי האחד** | ד ויהיה אחד.
 
 
 ###### Variants on Sotah 4:7:26
@@ -6099,7 +6099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:26)
 
 
-**את**| פ ד ח'.
+**את** | פ ד ח'.
 
 
 ###### Variants on Sotah 4:7:27
@@ -6107,7 +6107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:27)
 
 
-**האלים**| ד האלהים.
+**האלים** | ד האלהים.
 
 
 ###### Variants on Sotah 4:7:28
@@ -6115,7 +6115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:28)
 
 
-**אליהו**| ד אליהו [ואליהו].
+**אליהו** | ד אליהו [ואליהו].
 
 
 ###### Variants on Sotah 4:7:29
@@ -6123,7 +6123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:29)
 
 
-**כך**| ד כך [הציף הברזל].
+**כך** | ד כך [הציף הברזל].
 
 
 ###### Variants on Sotah 4:7:30
@@ -6131,7 +6131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:30)
 
 
-**או'**| ד אומרים.
+**או'** | ד אומרים.
 
 
 ###### Variants on Sotah 4:7:31
@@ -6139,7 +6139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:31)
 
 
-**מלכים**| ד מלכי'.
+**מלכים** | ד מלכי'.
 
 
 ###### Variants on Sotah 4:7:32
@@ -6147,7 +6147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:32)
 
 
-**המלכים**| ד המלכי'.
+**המלכים** | ד המלכי'.
 
 
 ###### Variants on Sotah 4:7:33
@@ -6155,7 +6155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:33)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Sotah 4:7:34
@@ -6163,7 +6163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:34)
 
 
-**הגיע**| ד מגיעה.
+**הגיע** | ד מגיעה.
 
 
 ###### Variants on Sotah 4:7:35
@@ -6171,7 +6171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:35](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:35)
 
 
-**שהק'ב'ה'**| ד שהקדוש ברוך הוא.
+**שהק'ב'ה'** | ד שהקדוש ברוך הוא.
 
 
 ###### Variants on Sotah 4:7:36
@@ -6179,7 +6179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:36](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:36)
 
 
-**מעוכבת**| ד מעכבת.
+**מעוכבת** | ד מעכבת.
 
 
 ###### Variants on Sotah 4:7:37
@@ -6187,7 +6187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:37](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:37)
 
 
-**מעוכבין**| ד מעוכבי'.
+**מעוכבין** | ד מעוכבי'.
 
 
 ###### Variants on Sotah 4:7:38
@@ -6195,7 +6195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:38](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:38)
 
 
-**מעכבין**| ד מעכבי'.
+**מעכבין** | ד מעכבי'.
 
 
 ###### Variants on Sotah 4:7:39
@@ -6203,7 +6203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:39](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:39)
 
 
-**אתה**| ד את'.
+**אתה** | ד את'.
 
 
 ###### Variants on Sotah 4:7:40
@@ -6211,7 +6211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:40](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:40)
 
 
-**נקיים**| ד נקיי'.
+**נקיים** | ד נקיי'.
 
 
 ###### Variants on Sotah 4:7:41
@@ -6219,7 +6219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:41](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:41)
 
 
-**משבועה שהשבעת**| ד משבוע' אשר השבעת.
+**משבועה שהשבעת** | ד משבוע' אשר השבעת.
 
 
 ###### Variants on Sotah 4:7:42
@@ -6227,7 +6227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:42](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:42)
 
 
-**ארונו**| ב [את] ארונו (ונמחק "את").
+**ארונו** | ב [את] ארונו (ונמחק "את").
 
 
 ###### Variants on Sotah 4:7:43
@@ -6235,7 +6235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:43](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:43)
 
 
-**ובא משה ונטלו**| ד ונטלו משה ובא לו.
+**ובא משה ונטלו** | ד ונטלו משה ובא לו.
 
 
 ###### Variants on Sotah 4:7:44
@@ -6243,7 +6243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:44](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:44)
 
 
-**קדש**| ד קוד'.
+**קדש** | ד קוד'.
 
 
 ###### Variants on Sotah 4:7:45
@@ -6251,7 +6251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:45](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:45)
 
 
-**ואחד ארון**| ד וארו'.
+**ואחד ארון** | ד וארו'.
 
 
 ###### Variants on Sotah 4:7:46
@@ -6259,7 +6259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:46](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:46)
 
 
-**ושבין אומ'**| ד ושבי' אומרין.
+**ושבין אומ'** | ד ושבי' אומרין.
 
 
 ###### Variants on Sotah 4:7:47
@@ -6267,7 +6267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:47](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:47)
 
 
-**ארון2**| ד ח'.
+**ארון2** | ד ח'.
 
 
 ###### Variants on Sotah 4:7:48
@@ -6275,7 +6275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:48](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:48)
 
 
-**איפשר לארון**| ד אפש' לארו'.
+**איפשר לארון** | ד אפש' לארו'.
 
 
 ###### Variants on Sotah 4:7:49
@@ -6283,7 +6283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:49](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:49)
 
 
-**מוטל בארון**| ד שבארון קדש.
+**מוטל בארון** | ד שבארון קדש.
 
 
 ###### Variants on Sotah 4:7:50
@@ -6291,7 +6291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:50](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:50)
 
 
-**שכת'**| ד שכתוב.
+**שכת'** | ד שכתוב.
 
 
 ###### Variants on Sotah 4:7:51
@@ -6299,7 +6299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:51](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:7:51)
 
 
-**בארון**| ד בארו'.
+**בארון** | ד בארו'.
 
 
 
@@ -6319,7 +6319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:2)
 
 
-**בעצמות**| ד בעצמו'.
+**בעצמות** | ד בעצמו'.
 
 
 ###### Variants on Sotah 4:8:3
@@ -6327,7 +6327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:3)
 
 
-**יוסף**| ד ח'.
+**יוסף** | ד ח'.
 
 
 ###### Variants on Sotah 4:8:4
@@ -6335,7 +6335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:4)
 
 
-**הוא**| ד הו'.
+**הוא** | ד הו'.
 
 
 ###### Variants on Sotah 4:8:5
@@ -6343,7 +6343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:5)
 
 
-**ויקבור אותו בגיא**| פ ויקבר אתו בני.
+**ויקבור אותו בגיא** | פ ויקבר אתו בני.
 
 
 ###### Variants on Sotah 4:8:6
@@ -6351,7 +6351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:6)
 
 
-**כארבעת מילין**| ד כארבע' מילי'.
+**כארבעת מילין** | ד כארבע' מילי'.
 
 
 ###### Variants on Sotah 4:8:7
@@ -6359,7 +6359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:7)
 
 
-**נחלתו.... של**| ד ח'.
+**נחלתו.... של** | ד ח'.
 
 
 ###### Variants on Sotah 4:8:8
@@ -6367,7 +6367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:8)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 4:8:9
@@ -6375,7 +6375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:9)
 
 
-**ואת נבו וגו'**| ד ח'.
+**ואת נבו וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 4:8:10
@@ -6383,7 +6383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:10)
 
 
-**ומנין**| ד ומניין.
+**ומנין** | ד ומניין.
 
 
 ###### Variants on Sotah 4:8:11
@@ -6391,7 +6391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:11)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 4:8:12
@@ -6399,7 +6399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:8:12)
 
 
-**מחוקק**| פ מחקק.
+**מחוקק** | פ מחקק.
 
 
 
@@ -6419,7 +6419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:9:2)
 
 
-**ואומ'**| ד ואומרין.
+**ואומ'** | ד ואומרין.
 
 
 
@@ -6439,7 +6439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:2)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 4:10:3
@@ -6447,7 +6447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:3)
 
 
-**וגו'**| ד [האלה] וגו'.
+**וגו'** | ד [האלה] וגו'.
 
 
 ###### Variants on Sotah 4:10:4
@@ -6455,7 +6455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:4)
 
 
-**שהתחיל בעבירה תחילה**| ד שהתחילה בעברה תחלה.
+**שהתחיל בעבירה תחילה** | ד שהתחילה בעברה תחלה.
 
 
 ###### Variants on Sotah 4:10:5
@@ -6463,7 +6463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:10:5)
 
 
-**בעבירה**| ד בעברה.
+**בעבירה** | ד בעברה.
 
 
 
@@ -6483,7 +6483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:11:2)
 
 
-**בעבירה**| ד בעברה.
+**בעבירה** | ד בעברה.
 
 
 ###### Variants on Sotah 4:11:3
@@ -6491,7 +6491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:11:3)
 
 
-**תחילה**| ד ח'.
+**תחילה** | ד ח'.
 
 
 ###### Variants on Sotah 4:11:4
@@ -6499,7 +6499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:11:4)
 
 
-**רבה**| ד רבת.
+**רבה** | ד רבת.
 
 
 
@@ -6519,7 +6519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:2)
 
 
-**בעבירה**| ד בעברה.
+**בעבירה** | ד בעברה.
 
 
 ###### Variants on Sotah 4:12:3
@@ -6527,7 +6527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:3)
 
 
-**סדום**| פ ד העיר.
+**סדום** | פ ד העיר.
 
 
 ###### Variants on Sotah 4:12:4
@@ -6535,7 +6535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:4)
 
 
-**שנ'**| ד שנאמ'.
+**שנ'** | ד שנאמ'.
 
 
 ###### Variants on Sotah 4:12:5
@@ -6543,7 +6543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:5)
 
 
-**ואת**| ד את.
+**ואת** | ד את.
 
 
 ###### Variants on Sotah 4:12:6
@@ -6551,7 +6551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:6)
 
 
-**הכו**| ד ח'.
+**הכו** | ד ח'.
 
 
 ###### Variants on Sotah 4:12:7
@@ -6559,7 +6559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:7)
 
 
-**פרעה התחיל**| ד גדולי מצרים הן התחילו.
+**פרעה התחיל** | ד גדולי מצרים הן התחילו.
 
 
 ###### Variants on Sotah 4:12:8
@@ -6567,7 +6567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:8)
 
 
-**בעביר'**| ד בעברה.
+**בעביר'** | ד בעברה.
 
 
 ###### Variants on Sotah 4:12:9
@@ -6575,7 +6575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:9)
 
 
-**ויקם מלך חדש על מצרים**| ד ויצו פרעה לכל עמו לאמר כל הבן וגו'.
+**ויקם מלך חדש על מצרים** | ד ויצו פרעה לכל עמו לאמר כל הבן וגו'.
 
 
 ###### Variants on Sotah 4:12:10
@@ -6583,7 +6583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:10)
 
 
-**הוא לקה**| ד הן לקו.
+**הוא לקה** | ד הן לקו.
 
 
 ###### Variants on Sotah 4:12:11
@@ -6591,7 +6591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:11)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Sotah 4:12:12
@@ -6599,7 +6599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:12)
 
 
-**ובעמך**| ד ובעמיך.
+**ובעמך** | ד ובעמיך.
 
 
 ###### Variants on Sotah 4:12:13
@@ -6607,7 +6607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:12:13)
 
 
-**וגו'**| בגליון ד בספר אחר פרעה התחיל בעברה תחלה שנ' ויקם מלך חדש על מצרים הו' לקה תחלה והשאר לא פלטו שנ' ובכה ובעמך ובכל עבדיך וגו'.
+**וגו'** | בגליון ד בספר אחר פרעה התחיל בעברה תחלה שנ' ויקם מלך חדש על מצרים הו' לקה תחלה והשאר לא פלטו שנ' ובכה ובעמך ובכל עבדיך וגו'.
 
 
 
@@ -6627,7 +6627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:2)
 
 
-**בעבירה**| ד בעבר'.
+**בעבירה** | ד בעבר'.
 
 
 ###### Variants on Sotah 4:13:3
@@ -6635,7 +6635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:3)
 
 
-**ויוציאו**| פ ויציאו.
+**ויוציאו** | פ ויציאו.
 
 
 ###### Variants on Sotah 4:13:4
@@ -6643,7 +6643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:4)
 
 
-**הארץ**| ד האר' [אשר תרו אותה וגו'].
+**הארץ** | ד האר' [אשר תרו אותה וגו'].
 
 
 ###### Variants on Sotah 4:13:5
@@ -6651,7 +6651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:5)
 
 
-**לפיכך**| ד ח'.
+**לפיכך** | ד ח'.
 
 
 ###### Variants on Sotah 4:13:6
@@ -6659,7 +6659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:6)
 
 
-**דכת'**| ד [הן לקו תחלה] דכתי'.
+**דכת'** | ד [הן לקו תחלה] דכתי'.
 
 
 ###### Variants on Sotah 4:13:7
@@ -6667,7 +6667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:7)
 
 
-**וימותו**| פ וימתו.
+**וימותו** | פ וימתו.
 
 
 ###### Variants on Sotah 4:13:8
@@ -6675,7 +6675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:8)
 
 
-**מוציאי**| פ מוצאי.
+**מוציאי** | פ מוצאי.
 
 
 ###### Variants on Sotah 4:13:9
@@ -6683,7 +6683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:13:9)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 
@@ -6703,7 +6703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:2)
 
 
-**בעבירה**| ד בעברה.
+**בעבירה** | ד בעברה.
 
 
 ###### Variants on Sotah 4:14:3
@@ -6711,7 +6711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 4:14:4
@@ -6719,7 +6719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:4)
 
 
-**הנגעים**| ד הנוגעים.
+**הנגעים** | ד הנוגעים.
 
 
 ###### Variants on Sotah 4:14:5
@@ -6727,7 +6727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:14:5)
 
 
-**נתשם**| ד נותשם.
+**נתשם** | ד נותשם.
 
 
 
@@ -6747,7 +6747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:2)
 
 
-**בעבירה תחילה**| ד בעברה תחלה.
+**בעבירה תחילה** | ד בעברה תחלה.
 
 
 ###### Variants on Sotah 4:15:3
@@ -6755,7 +6755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:3)
 
 
-**שנ'**| ד שנא'. מאת ד ח'.
+**שנ'** | ד שנא'. מאת ד ח'.
 
 
 ###### Variants on Sotah 4:15:4
@@ -6763,7 +6763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:4)
 
 
-**ירושלם**| ד ירושלים.
+**ירושלם** | ד ירושלים.
 
 
 ###### Variants on Sotah 4:15:5
@@ -6771,7 +6771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:5)
 
 
-**חנפה**| ד חנופה.
+**חנפה** | ד חנופה.
 
 
 ###### Variants on Sotah 4:15:6
@@ -6779,7 +6779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:6)
 
 
-**תחילה**| ד תחלה.
+**תחילה** | ד תחלה.
 
 
 ###### Variants on Sotah 4:15:7
@@ -6787,7 +6787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:7)
 
 
-**מהם**| ד מהן.
+**מהם** | ד מהן.
 
 
 ###### Variants on Sotah 4:15:8
@@ -6795,7 +6795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:8)
 
 
-**לאמר... כצדקיהו**| ד ח'.
+**לאמר... כצדקיהו** | ד ח'.
 
 
 ###### Variants on Sotah 4:15:9
@@ -6803,7 +6803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:15:9)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -6823,7 +6823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:16:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:16:2)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 4:16:3
@@ -6831,7 +6831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:16:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:16:3)
 
 
-**נתן**| ד ניתן.
+**נתן** | ד ניתן.
 
 
 ###### Variants on Sotah 4:16:4
@@ -6839,7 +6839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:16:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:16:4)
 
 
-**נוטל**| ד ניטל.
+**נוטל** | ד ניטל.
 
 
 
@@ -6859,7 +6859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:2)
 
 
-**חית**| ד חיית.
+**חית** | ד חיית.
 
 
 ###### Variants on Sotah 4:17:3
@@ -6867,7 +6867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:3)
 
 
-**וגו'**| ד [מכל] וגו'.
+**וגו'** | ד [מכל] וגו'.
 
 
 ###### Variants on Sotah 4:17:4
@@ -6875,7 +6875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:4)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 4:17:5
@@ -6883,7 +6883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:5)
 
 
-**וחיה**| ד וחייה.
+**וחיה** | ד וחייה.
 
 
 ###### Variants on Sotah 4:17:6
@@ -6891,7 +6891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:6)
 
 
-**רצה**| ד רצית.
+**רצה** | ד רצית.
 
 
 ###### Variants on Sotah 4:17:7
@@ -6899,7 +6899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:7)
 
 
-**הוא**| פ אתה ד הו'.
+**הוא** | פ אתה ד הו'.
 
 
 ###### Variants on Sotah 4:17:8
@@ -6907,7 +6907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:8)
 
 
-**הבהמה**| ד הבהמ'.
+**הבהמה** | ד הבהמ'.
 
 
 ###### Variants on Sotah 4:17:9
@@ -6915,7 +6915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:9)
 
 
-**חית**| ד חיית.
+**חית** | ד חיית.
 
 
 ###### Variants on Sotah 4:17:10
@@ -6923,7 +6923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:10)
 
 
-**השדה**| ד השדה [וגו'].
+**השדה** | ד השדה [וגו'].
 
 
 ###### Variants on Sotah 4:17:11
@@ -6931,7 +6931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:11)
 
 
-**תלך**| ד ח'.
+**תלך** | ד ח'.
 
 
 ###### Variants on Sotah 4:17:12
@@ -6939,7 +6939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:12)
 
 
-**זקופה**| ד זקופה [תלך].
+**זקופה** | ד זקופה [תלך].
 
 
 ###### Variants on Sotah 4:17:13
@@ -6947,7 +6947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:13)
 
 
-**גחונך**| פ גחנך.
+**גחונך** | פ גחנך.
 
 
 ###### Variants on Sotah 4:17:14
@@ -6955,7 +6955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:14)
 
 
-**משתה**| ד משתאו [של].
+**משתה** | ד משתאו [של].
 
 
 ###### Variants on Sotah 4:17:15
@@ -6963,7 +6963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:17:15)
 
 
-**עכשיו**| ד עכשיו [שלא רצית].
+**עכשיו** | ד עכשיו [שלא רצית].
 
 
 
@@ -6983,7 +6983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:2)
 
 
-**בקשתה**| ד בקשת.
+**בקשתה** | ד בקשת.
 
 
 ###### Variants on Sotah 4:18:3
@@ -6991,7 +6991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:3)
 
 
-**ואיבה**| ד ואבה.
+**ואיבה** | ד ואבה.
 
 
 ###### Variants on Sotah 4:18:4
@@ -6999,7 +6999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:4)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 4:18:5
@@ -7007,7 +7007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:5)
 
 
-**שביקש**| ד שבקש.
+**שביקש** | ד שבקש.
 
 
 ###### Variants on Sotah 4:18:6
@@ -7015,7 +7015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:18:6)
 
 
-**נוטל**| ד ניטל.
+**נוטל** | ד ניטל.
 
 
 
@@ -7036,7 +7036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:2)
 
 
-**את**| ד אתה.
+**את** | ד אתה.
 
 
 ###### Variants on Sotah 4:19:3
@@ -7044,7 +7044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:3)
 
 
-**וקרח בלעם**| ד קרח ובלעם.
+**וקרח בלעם** | ד קרח ובלעם.
 
 
 ###### Variants on Sotah 4:19:4
@@ -7052,7 +7052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:4)
 
 
-**וגחזי**| ד וגיחזי.
+**וגחזי** | ד וגיחזי.
 
 
 ###### Variants on Sotah 4:19:5
@@ -7060,7 +7060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:5)
 
 
-**אדניה**| ד ואדניה.
+**אדניה** | ד ואדניה.
 
 
 ###### Variants on Sotah 4:19:6
@@ -7068,7 +7068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:6)
 
 
-**עוזיהו**| ד ח'.
+**עוזיהו** | ד ח'.
 
 
 ###### Variants on Sotah 4:19:7
@@ -7076,7 +7076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:7)
 
 
-**ניתן**| ד נתן.
+**ניתן** | ד נתן.
 
 
 ###### Variants on Sotah 4:19:8
@@ -7084,7 +7084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/4:19:8)
 
 
-**שבידן נטלו**| ד שבידם נטל.
+**שבידן נטלו** | ד שבידם נטל.
 
 
 
@@ -7107,7 +7107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:1:2)
 
 
-**כתובה**| ד כתוב'.
+**כתובה** | ד כתוב'.
 
 
 
@@ -7127,7 +7127,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:2:2)
 
 
-**הרובה**| ד הרוב'.
+**הרובה** | ד הרוב'.
 
 
 ###### Variants on Sotah 5:2:3
@@ -7135,7 +7135,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:2:3)
 
 
-**כתובה**| ד כתוב'.
+**כתובה** | ד כתוב'.
 
 
 
@@ -7155,7 +7155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:3:2)
 
 
-**ומיניקת**| ד ומינקת.
+**ומיניקת** | ד ומינקת.
 
 
 
@@ -7175,7 +7175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:2)
 
 
-**וישראלה**| ד וישראלית.
+**וישראלה** | ד וישראלית.
 
 
 ###### Variants on Sotah 5:4:3
@@ -7183,7 +7183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:3)
 
 
-**שניסו**| ד שנישאו.
+**שניסו** | ד שנישאו.
 
 
 ###### Variants on Sotah 5:4:4
@@ -7191,7 +7191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:4)
 
 
-**וישראל**| ד ח'.
+**וישראל** | ד ח'.
 
 
 ###### Variants on Sotah 5:4:5
@@ -7199,7 +7199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:5)
 
 
-**ואיילונית**| ד ואילונית.
+**ואיילונית** | ד ואילונית.
 
 
 ###### Variants on Sotah 5:4:6
@@ -7207,7 +7207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:6)
 
 
-**כתובה... נוטלת**| ב ח' (והושלם ע"פ ד א).
+**כתובה... נוטלת** | ב ח' (והושלם ע"פ ד א).
 
 
 ###### Variants on Sotah 5:4:7
@@ -7215,7 +7215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:7)
 
 
-**כתובה**| ד כתובתה.
+**כתובה** | ד כתובתה.
 
 
 ###### Variants on Sotah 5:4:8
@@ -7223,7 +7223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:8)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 5:4:9
@@ -7231,7 +7231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:9)
 
 
-**עד**| ד ועד.
+**עד** | ד ועד.
 
 
 ###### Variants on Sotah 5:4:10
@@ -7239,7 +7239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:4:10)
 
 
-**כתובה**| ד כתוב'.
+**כתובה** | ד כתוב'.
 
 
 
@@ -7259,7 +7259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:2)
 
 
-**וזקינה**| ד וזקנה.
+**וזקינה** | ד וזקנה.
 
 
 ###### Variants on Sotah 5:5:3
@@ -7267,7 +7267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:3)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Sotah 5:5:4
@@ -7275,7 +7275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:4)
 
 
-**חבירו**| ד חברו.
+**חבירו** | ד חברו.
 
 
 ###### Variants on Sotah 5:5:5
@@ -7283,7 +7283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:5:5)
 
 
-**ר' לעזר אומ'**| ד רבי אלעזר אומר.
+**ר' לעזר אומ'** | ד רבי אלעזר אומר.
 
 
 
@@ -7303,7 +7303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:2)
 
 
-**ר' יוסה אומ'**| ד רבי יוסי אומר.
+**ר' יוסה אומ'** | ד רבי יוסי אומר.
 
 
 ###### Variants on Sotah 5:6:3
@@ -7311,7 +7311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:3)
 
 
-**שמא**| ד שמ'.
+**שמא** | ד שמ'.
 
 
 ###### Variants on Sotah 5:6:4
@@ -7319,7 +7319,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:4)
 
 
-**ונשתפה**| ד ונשתפ'.
+**ונשתפה** | ד ונשתפ'.
 
 
 ###### Variants on Sotah 5:6:5
@@ -7327,7 +7327,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:5)
 
 
-**למדינת**| ד למדינ'.
+**למדינת** | ד למדינ'.
 
 
 ###### Variants on Sotah 5:6:6
@@ -7335,7 +7335,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:6)
 
 
-**שהיה**| ד שהי'.
+**שהיה** | ד שהי'.
 
 
 ###### Variants on Sotah 5:6:7
@@ -7343,7 +7343,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:6:7)
 
 
-**הייסורין**| ד האסורי' [ישקנ'].
+**הייסורין** | ד האסורי' [ישקנ'].
 
 
 
@@ -7363,7 +7363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:7:2)
 
 
-**המסללת**| ד המסולסלת.
+**המסללת** | ד המסולסלת.
 
 
 ###### Variants on Sotah 5:7:3
@@ -7371,7 +7371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:7:3)
 
 
-**והערה**| ד והער'.
+**והערה** | ד והער'.
 
 
 ###### Variants on Sotah 5:7:4
@@ -7379,7 +7379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:7:4)
 
 
-**פוסלין**| כ"ה ד א. ב ח'.
+**פוסלין** | כ"ה ד א. ב ח'.
 
 
 
@@ -7399,7 +7399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:2)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 5:8:3
@@ -7407,7 +7407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:3)
 
 
-**ניטמית**| ד ניטמאת.
+**ניטמית** | ד ניטמאת.
 
 
 ###### Variants on Sotah 5:8:4
@@ -7415,7 +7415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:4)
 
 
-**ניטמית**| ד נטמאת.
+**ניטמית** | ד נטמאת.
 
 
 ###### Variants on Sotah 5:8:5
@@ -7423,7 +7423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:5)
 
 
-**נטמאת**| ד ניטמאת.
+**נטמאת** | ד ניטמאת.
 
 
 ###### Variants on Sotah 5:8:6
@@ -7431,7 +7431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:6)
 
 
-**נטמאת**| ד ניטמא'.
+**נטמאת** | ד ניטמא'.
 
 
 ###### Variants on Sotah 5:8:7
@@ -7439,7 +7439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:7)
 
 
-**או1**| ד לא.
+**או1** | ד לא.
 
 
 ###### Variants on Sotah 5:8:8
@@ -7447,7 +7447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 5:8:9
@@ -7455,7 +7455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:9)
 
 
-**הימנו להפסידה מכתובתה**| ד המנו [מעד אח'] להפסיד' מכתובת'.
+**הימנו להפסידה מכתובתה** | ד המנו [מעד אח'] להפסיד' מכתובת'.
 
 
 ###### Variants on Sotah 5:8:10
@@ -7463,7 +7463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:10)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 5:8:11
@@ -7471,7 +7471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:11)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Sotah 5:8:12
@@ -7479,7 +7479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:12)
 
 
-**נטמאת**| ד ניטמאת.
+**נטמאת** | ד ניטמאת.
 
 
 ###### Variants on Sotah 5:8:13
@@ -7487,7 +7487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:13)
 
 
-**אומ'**| ד אומרין.
+**אומ'** | ד אומרין.
 
 
 ###### Variants on Sotah 5:8:14
@@ -7495,7 +7495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:14)
 
 
-**נטמאת**| ד נטמא'.
+**נטמאת** | ד נטמא'.
 
 
 ###### Variants on Sotah 5:8:15
@@ -7503,7 +7503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:8:15)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 
@@ -7523,7 +7523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 5:9:3
@@ -7531,7 +7531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:3)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 5:9:4
@@ -7539,7 +7539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:4)
 
 
-**כשם**| כ"ה ד א. ב כך.
+**כשם** | כ"ה ד א. ב כך.
 
 
 ###### Variants on Sotah 5:9:5
@@ -7547,7 +7547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:5)
 
 
-**ואין**| ד ואי'.
+**ואין** | ד ואי'.
 
 
 ###### Variants on Sotah 5:9:6
@@ -7555,7 +7555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:6)
 
 
-**שותהו**| ד שותיהו.
+**שותהו** | ד שותיהו.
 
 
 ###### Variants on Sotah 5:9:7
@@ -7563,7 +7563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:7)
 
 
-**ושותהו**| ד ושותיהו.
+**ושותהו** | ד ושותיהו.
 
 
 ###### Variants on Sotah 5:9:8
@@ -7571,7 +7571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:8)
 
 
-**בתוך**| ד לתוך.
+**בתוך** | ד לתוך.
 
 
 ###### Variants on Sotah 5:9:9
@@ -7579,7 +7579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:9)
 
 
-**מוצצו וזורקו**| ד ומצצו וזרקו.
+**מוצצו וזורקו** | ד ומצצו וזרקו.
 
 
 ###### Variants on Sotah 5:9:10
@@ -7587,7 +7587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:10)
 
 
-**שבתוכה**| ד שבתוכ'.
+**שבתוכה** | ד שבתוכ'.
 
 
 ###### Variants on Sotah 5:9:11
@@ -7595,7 +7595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:11)
 
 
-**יוצאת**| ד יוצא'.
+**יוצאת** | ד יוצא'.
 
 
 ###### Variants on Sotah 5:9:12
@@ -7603,7 +7603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:12)
 
 
-**פרומים**| ד פרומה.
+**פרומים** | ד פרומה.
 
 
 ###### Variants on Sotah 5:9:13
@@ -7611,7 +7611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:13)
 
 
-**לבה**| ד ח'.
+**לבה** | ד ח'.
 
 
 ###### Variants on Sotah 5:9:14
@@ -7619,7 +7619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:14)
 
 
-**בשפחותיה**| ד בשפחותי'.
+**בשפחותיה** | ד בשפחותי'.
 
 
 ###### Variants on Sotah 5:9:15
@@ -7627,7 +7627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:15)
 
 
-**יוצא**| ד יוצאה.
+**יוצא** | ד יוצאה.
 
 
 ###### Variants on Sotah 5:9:16
@@ -7635,7 +7635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:16)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 5:9:17
@@ -7643,7 +7643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:17)
 
 
-**מעמו**| פ מביתו ד מבית.
+**מעמו** | פ מביתו ד מבית.
 
 
 ###### Variants on Sotah 5:9:18
@@ -7651,7 +7651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:18)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 5:9:19
@@ -7659,7 +7659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:19)
 
 
-**זוגו**| ד זוגו [של ראשון].
+**זוגו** | ד זוגו [של ראשון].
 
 
 ###### Variants on Sotah 5:9:20
@@ -7667,7 +7667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:20)
 
 
-**השיני**| ד השני.
+**השיני** | ד השני.
 
 
 ###### Variants on Sotah 5:9:21
@@ -7675,7 +7675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:21)
 
 
-**לשמים מוציאה**| ד לשמי' מוציא'.
+**לשמים מוציאה** | ד לשמי' מוציא'.
 
 
 ###### Variants on Sotah 5:9:22
@@ -7683,7 +7683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:22)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Sotah 5:9:23
@@ -7691,7 +7691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:23)
 
 
-**האחרון**| ד האחרון [וגו'].
+**האחרון** | ד האחרון [וגו'].
 
 
 ###### Variants on Sotah 5:9:24
@@ -7699,7 +7699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:24)
 
 
-**כדי**| ד כדיי.
+**כדי** | ד כדיי.
 
 
 ###### Variants on Sotah 5:9:25
@@ -7707,7 +7707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:9:25)
 
 
-**שאשה**| ד שאש'.
+**שאשה** | ד שאש'.
 
 
 
@@ -7727,7 +7727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:10:2)
 
 
-**ותינשא**| ד ותנשא.
+**ותינשא** | ד ותנשא.
 
 
 
@@ -7747,7 +7747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:2)
 
 
-**מאביה**| ד ח'.
+**מאביה** | ד ח'.
 
 
 ###### Variants on Sotah 5:11:3
@@ -7755,7 +7755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:3)
 
 
-**היא שנתקדשה**| ד האש' שנתקדש'.
+**היא שנתקדשה** | ד האש' שנתקדש'.
 
 
 ###### Variants on Sotah 5:11:4
@@ -7763,7 +7763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:4)
 
 
-**שהיא בושה**| ד שהי' בוש'.
+**שהיא בושה** | ד שהי' בוש'.
 
 
 ###### Variants on Sotah 5:11:5
@@ -7771,7 +7771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:5)
 
 
-**שקוברה**| ד שקברה.
+**שקוברה** | ד שקברה.
 
 
 ###### Variants on Sotah 5:11:6
@@ -7779,7 +7779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:6)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 5:11:7
@@ -7787,7 +7787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:7)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 5:11:8
@@ -7795,7 +7795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:8)
 
 
-**לאוין**| ד לאוי'.
+**לאוין** | ד לאוי'.
 
 
 ###### Variants on Sotah 5:11:9
@@ -7803,7 +7803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:9)
 
 
-**משם**| ד משום.
+**משם** | ד משום.
 
 
 ###### Variants on Sotah 5:11:10
@@ -7811,7 +7811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:10)
 
 
-**בל**| פ אל.
+**בל** | פ אל.
 
 
 ###### Variants on Sotah 5:11:11
@@ -7819,7 +7819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:11)
 
 
-**ומשם**| ד ומשום.
+**ומשם** | ד ומשום.
 
 
 ###### Variants on Sotah 5:11:12
@@ -7827,7 +7827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:12)
 
 
-**בל**| פ אל.
+**בל** | פ אל.
 
 
 ###### Variants on Sotah 5:11:13
@@ -7835,7 +7835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:13)
 
 
-**בל**| פ ד אל.
+**בל** | פ ד אל.
 
 
 ###### Variants on Sotah 5:11:14
@@ -7843,7 +7843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:14)
 
 
-**בלבביך**| פ בלבבך.
+**בלבביך** | פ בלבבך.
 
 
 ###### Variants on Sotah 5:11:15
@@ -7851,7 +7851,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:15)
 
 
-**אחיך**| ד אחי'.
+**אחיך** | ד אחי'.
 
 
 ###### Variants on Sotah 5:11:16
@@ -7859,7 +7859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:11:16)
 
 
-**פריה ורביה**| ד פרייה ורבייה.
+**פריה ורביה** | ד פרייה ורבייה.
 
 
 
@@ -7879,7 +7879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:2)
 
 
-**וביניך**| ד לבינך.
+**וביניך** | ד לבינך.
 
 
 ###### Variants on Sotah 5:12:3
@@ -7887,7 +7887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:3)
 
 
-**באמינו**| ד באמנו.
+**באמינו** | ד באמנו.
 
 
 ###### Variants on Sotah 5:12:4
@@ -7895,7 +7895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:4)
 
 
-**לו**| כ"ה ד וגליון ב. ב ח'.
+**לו** | כ"ה ד וגליון ב. ב ח'.
 
 
 ###### Variants on Sotah 5:12:5
@@ -7903,7 +7903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:5)
 
 
-**אברהם**| ד לאברהם.
+**אברהם** | ד לאברהם.
 
 
 ###### Variants on Sotah 5:12:6
@@ -7911,7 +7911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:6)
 
 
-**ישפט**| ד ישפוט.
+**ישפט** | ד ישפוט.
 
 
 ###### Variants on Sotah 5:12:7
@@ -7919,7 +7919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:7)
 
 
-**אמינו**| ד אמנו.
+**אמינו** | ד אמנו.
 
 
 ###### Variants on Sotah 5:12:8
@@ -7927,7 +7927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:8)
 
 
-**בנה**| ד בונה.
+**בנה** | ד בונה.
 
 
 ###### Variants on Sotah 5:12:9
@@ -7935,7 +7935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:9)
 
 
-**לע"ז**| ד לעבודה זרה.
+**לע"ז** | ד לעבודה זרה.
 
 
 ###### Variants on Sotah 5:12:10
@@ -7943,7 +7943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:10)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 5:12:11
@@ -7951,7 +7951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:11)
 
 
-**ועשינוה גברה**| ד [אחר] שעשינוה גבירה.
+**ועשינוה גברה** | ד [אחר] שעשינוה גבירה.
 
 
 ###### Variants on Sotah 5:12:12
@@ -7959,7 +7959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:12)
 
 
-**נטרדינה**| ד נטרדינוה.
+**נטרדינה** | ד נטרדינוה.
 
 
 ###### Variants on Sotah 5:12:13
@@ -7967,7 +7967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:13)
 
 
-**אומרות**| ד אומרו'.
+**אומרות** | ד אומרו'.
 
 
 ###### Variants on Sotah 5:12:14
@@ -7975,7 +7975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:14)
 
 
-**נמצא**| ד נמצא'.
+**נמצא** | ד נמצא'.
 
 
 ###### Variants on Sotah 5:12:15
@@ -7983,7 +7983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:15)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 5:12:16
@@ -7991,7 +7991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:16)
 
 
-**שמים**| ד השם.
+**שמים** | ד השם.
 
 
 ###### Variants on Sotah 5:12:17
@@ -7999,7 +7999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:17)
 
 
-**ואני... זה**| ד ח'.
+**ואני... זה** | ד ח'.
 
 
 ###### Variants on Sotah 5:12:18
@@ -8007,7 +8007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:18)
 
 
-**בקולה**| פ בקלה.
+**בקולה** | פ בקלה.
 
 
 ###### Variants on Sotah 5:12:19
@@ -8015,7 +8015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:19)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 5:12:20
@@ -8023,7 +8023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:20)
 
 
-**מה ת"ל**| ד ומה תלמוד לומ'.
+**מה ת"ל** | ד ומה תלמוד לומ'.
 
 
 ###### Variants on Sotah 5:12:21
@@ -8031,7 +8031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:21)
 
 
-**שהכריע לראשונה**| ד והכריע לראשונ'.
+**שהכריע לראשונה** | ד והכריע לראשונ'.
 
 
 ###### Variants on Sotah 5:12:22
@@ -8039,7 +8039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:22)
 
 
-**שניה**| ד שנייה.
+**שניה** | ד שנייה.
 
 
 ###### Variants on Sotah 5:12:23
@@ -8047,7 +8047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:23)
 
 
-**לעדות**| ד על אורו'.
+**לעדות** | ד על אורו'.
 
 
 ###### Variants on Sotah 5:12:24
@@ -8055,7 +8055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:24)
 
 
-**הראשונה**| ד הראשונ'.
+**הראשונה** | ד הראשונ'.
 
 
 ###### Variants on Sotah 5:12:25
@@ -8063,7 +8063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:12:25)
 
 
-**לעדות**| ד על אודות.
+**לעדות** | ד על אודות.
 
 
 
@@ -8084,7 +8084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:2)
 
 
-**ח'**| ד חרש.
+**ח'** | ד חרש.
 
 
 ###### Variants on Sotah 5:13:3
@@ -8092,7 +8092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:3)
 
 
-**אומ'**| ד אמר.
+**אומ'** | ד אמר.
 
 
 ###### Variants on Sotah 5:13:4
@@ -8100,7 +8100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:4)
 
 
-**השיני**| ד השני.
+**השיני** | ד השני.
 
 
 ###### Variants on Sotah 5:13:5
@@ -8108,7 +8108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:5)
 
 
-**תחילה**| ד תחלה.
+**תחילה** | ד תחלה.
 
 
 ###### Variants on Sotah 5:13:6
@@ -8116,7 +8116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:6)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Sotah 5:13:7
@@ -8124,7 +8124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:7)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 5:13:8
@@ -8132,7 +8132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:8)
 
 
-**ומדותם**| פ ומדתם ד ומדות'.
+**ומדותם** | פ ומדתם ד ומדות'.
 
 
 ###### Variants on Sotah 5:13:9
@@ -8140,7 +8140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:9)
 
 
-**איפשר לומ'**| ד איפש' לומר.
+**איפשר לומ'** | ד איפש' לומר.
 
 
 ###### Variants on Sotah 5:13:10
@@ -8148,7 +8148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:10)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 5:13:11
@@ -8156,7 +8156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:11)
 
 
-**איפשר לומ'**| ד אפשר לומר.
+**איפשר לומ'** | ד אפשר לומר.
 
 
 ###### Variants on Sotah 5:13:12
@@ -8164,7 +8164,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:12)
 
 
-**אלפים**| ד אלפי'.
+**אלפים** | ד אלפי'.
 
 
 ###### Variants on Sotah 5:13:13
@@ -8172,7 +8172,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:13)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 5:13:14
@@ -8180,7 +8180,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:14)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 5:13:15
@@ -8188,7 +8188,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:15)
 
 
-**אמה**| פ ד באמה.
+**אמה** | פ ד באמה.
 
 
 ###### Variants on Sotah 5:13:16
@@ -8196,7 +8196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:16)
 
 
-**אמה2**| ד ח'.
+**אמה2** | ד ח'.
 
 
 ###### Variants on Sotah 5:13:17
@@ -8204,7 +8204,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:17)
 
 
-**ר' לעזר**| ד רבי אלעזר.
+**ר' לעזר** | ד רבי אלעזר.
 
 
 ###### Variants on Sotah 5:13:18
@@ -8212,7 +8212,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:18)
 
 
-**יוסה**| ד יוסי.
+**יוסה** | ד יוסי.
 
 
 ###### Variants on Sotah 5:13:19
@@ -8220,7 +8220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:19)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 5:13:20
@@ -8228,7 +8228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/5:13:20)
 
 
-**לוים**| ד לויים.
+**לוים** | ד לויים.
 
 
 
@@ -8251,7 +8251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 6:1:3
@@ -8259,7 +8259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:3)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 6:1:4
@@ -8267,7 +8267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:4)
 
 
-**הוא אומ'**| ד הו' אומר.
+**הוא אומ'** | ד הו' אומר.
 
 
 ###### Variants on Sotah 6:1:5
@@ -8275,7 +8275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:5)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 6:1:6
@@ -8283,7 +8283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:6)
 
 
-**בחיי**| ד בחי.
+**בחיי** | ד בחי.
 
 
 ###### Variants on Sotah 6:1:7
@@ -8291,7 +8291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:7)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 6:1:8
@@ -8299,7 +8299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:8)
 
 
-**אומ'**| ד אמר.
+**אומ'** | ד אמר.
 
 
 ###### Variants on Sotah 6:1:9
@@ -8307,7 +8307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:9)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 6:1:10
@@ -8315,7 +8315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:10)
 
 
-**אלים**| ד אלהי'.
+**אלים** | ד אלהי'.
 
 
 ###### Variants on Sotah 6:1:11
@@ -8323,7 +8323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:11)
 
 
-**אלים**| ד אלהי'.
+**אלים** | ד אלהי'.
 
 
 ###### Variants on Sotah 6:1:12
@@ -8331,7 +8331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:12)
 
 
-**אלים אשר**| ד אלהי' האמור.
+**אלים אשר** | ד אלהי' האמור.
 
 
 ###### Variants on Sotah 6:1:13
@@ -8339,7 +8339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:13)
 
 
-**אלים**| ד אלהי'.
+**אלים** | ד אלהי'.
 
 
 ###### Variants on Sotah 6:1:14
@@ -8347,7 +8347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:14)
 
 
-**התרעומת**| ד התרעומו'.
+**התרעומת** | ד התרעומו'.
 
 
 ###### Variants on Sotah 6:1:15
@@ -8355,7 +8355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:1:15)
 
 
-**המורע**| ד המורא.
+**המורע** | ד המורא.
 
 
 
@@ -8375,7 +8375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 6:2:3
@@ -8383,7 +8383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:3)
 
 
-**בשעה**| ד בשעת.
+**בשעה** | ד בשעת.
 
 
 ###### Variants on Sotah 6:2:4
@@ -8391,7 +8391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:4)
 
 
-**לומ'**| ד לומר.
+**לומ'** | ד לומר.
 
 
 ###### Variants on Sotah 6:2:5
@@ -8399,7 +8399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:5)
 
 
-**כיצד**| ד כיוצא.
+**כיצד** | ד כיוצא.
 
 
 ###### Variants on Sotah 6:2:6
@@ -8407,7 +8407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:6)
 
 
-**שירה**| ד שיר'.
+**שירה** | ד שיר'.
 
 
 ###### Variants on Sotah 6:2:7
@@ -8415,7 +8415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:7)
 
 
-**כקטן... הסופר**| ד כגדול שמקרא את ההלל בבית הכנס'.
+**כקטן... הסופר** | ד כגדול שמקרא את ההלל בבית הכנס'.
 
 
 ###### Variants on Sotah 6:2:8
@@ -8423,7 +8423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:2:8)
 
 
-**עניין ועניין**| ד עיניין.
+**עניין ועניין** | ד עיניין.
 
 
 
@@ -8443,7 +8443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:2)
 
 
-**עזי וזמרת יה**| ד אשירה לה' [משה אמר ה' איש מלחמה וישראל אשירה לה']. ובגליון ד לישנ' אחר כקטון שקורא את ההליל בבית הסופר ועונין אחריו על כל עניין ועניי'. משה אמר עזי וזמרת יה וישראל אמרו עזי וזמרת יה. משה אמ' אשירה לה' כי גאה גאה וישראל אמרו אשירה לה' כי גאה גאה.
+**עזי וזמרת יה** | ד אשירה לה' [משה אמר ה' איש מלחמה וישראל אשירה לה']. ובגליון ד לישנ' אחר כקטון שקורא את ההליל בבית הסופר ועונין אחריו על כל עניין ועניי'. משה אמר עזי וזמרת יה וישראל אמרו עזי וזמרת יה. משה אמ' אשירה לה' כי גאה גאה וישראל אמרו אשירה לה' כי גאה גאה.
 
 
 ###### Variants on Sotah 6:3:3
@@ -8451,7 +8451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:3)
 
 
-**ר' לעזר**| ד רבי אליעזר.
+**ר' לעזר** | ד רבי אליעזר.
 
 
 ###### Variants on Sotah 6:3:4
@@ -8459,7 +8459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 6:3:5
@@ -8467,7 +8467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:5)
 
 
-**כגדול... הכנסת**| ד כקטון שקורא את הלל בבית הסופר.
+**כגדול... הכנסת** | ד כקטון שקורא את הלל בבית הסופר.
 
 
 ###### Variants on Sotah 6:3:6
@@ -8475,7 +8475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:6)
 
 
-**עניין ראשון**| ד על כל דבר ודבר.
+**עניין ראשון** | ד על כל דבר ודבר.
 
 
 ###### Variants on Sotah 6:3:7
@@ -8483,7 +8483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:7)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 6:3:8
@@ -8491,7 +8491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 6:3:9
@@ -8499,7 +8499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:9)
 
 
-**אשירה לה'**| ד עזי וזמרת יה.
+**אשירה לה'** | ד עזי וזמרת יה.
 
 
 ###### Variants on Sotah 6:3:10
@@ -8507,7 +8507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:10)
 
 
-**וישראל אמרו אשירה**| ד ח'.
+**וישראל אמרו אשירה** | ד ח'.
 
 
 ###### Variants on Sotah 6:3:11
@@ -8515,7 +8515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:11)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 6:3:12
@@ -8523,7 +8523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:12)
 
 
-**או'**| ד אומר ב או' [ש].
+**או'** | ד אומר ב או' [ש].
 
 
 ###### Variants on Sotah 6:3:13
@@ -8531,7 +8531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:13)
 
 
-**בבית**| ד בית.
+**בבית** | ד בית.
 
 
 ###### Variants on Sotah 6:3:14
@@ -8539,7 +8539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:14)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 6:3:15
@@ -8547,7 +8547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:15)
 
 
-**ויאמרו לאמר**| ד אז ישיר משה וגומר [שאין ת"ל לאמור ולמה נאמר].
+**ויאמרו לאמר** | ד אז ישיר משה וגומר [שאין ת"ל לאמור ולמה נאמר].
 
 
 ###### Variants on Sotah 6:3:16
@@ -8555,7 +8555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:16)
 
 
-**תחילה**| ד תחלה.
+**תחילה** | ד תחלה.
 
 
 ###### Variants on Sotah 6:3:17
@@ -8563,7 +8563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:17)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 6:3:18
@@ -8571,7 +8571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:18)
 
 
-**אז ישיר משה**| כ"ה א. ד אז ישיר ישראל ב אשירה לה'.
+**אז ישיר משה** | כ"ה א. ד אז ישיר ישראל ב אשירה לה'.
 
 
 ###### Variants on Sotah 6:3:19
@@ -8579,7 +8579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:19)
 
 
-**וגו'**| ד [כי גאה גאה] וגומר.
+**וגו'** | ד [כי גאה גאה] וגומר.
 
 
 ###### Variants on Sotah 6:3:20
@@ -8587,7 +8587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:20)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 6:3:21
@@ -8595,7 +8595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:3:21)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 
@@ -8615,7 +8615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:2)
 
 
-**ר' יוסי**| ד רבי יוסה.
+**ר' יוסי** | ד רבי יוסה.
 
 
 ###### Variants on Sotah 6:4:3
@@ -8623,7 +8623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:3)
 
 
-**פגרים**| ד פגרי'.
+**פגרים** | ד פגרי'.
 
 
 ###### Variants on Sotah 6:4:4
@@ -8631,7 +8631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:4)
 
 
-**ותינוק... אמו**| ד ח'.
+**ותינוק... אמו** | ד ח'.
 
 
 ###### Variants on Sotah 6:4:5
@@ -8639,7 +8639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:5)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 6:4:6
@@ -8647,7 +8647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:6)
 
 
-**אפי'**| ד [מנין] שאפי'.
+**אפי'** | ד [מנין] שאפי'.
 
 
 ###### Variants on Sotah 6:4:7
@@ -8655,7 +8655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:7)
 
 
-**שבמעי**| ד במעי.
+**שבמעי** | ד במעי.
 
 
 ###### Variants on Sotah 6:4:8
@@ -8663,7 +8663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:8)
 
 
-**שנאמ'**| ד שנאמר.
+**שנאמ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 6:4:9
@@ -8671,7 +8671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:9)
 
 
-**אלים**| ד אלהים.
+**אלים** | ד אלהים.
 
 
 ###### Variants on Sotah 6:4:10
@@ -8679,7 +8679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:10)
 
 
-**ממקור ישראל**| ד ח'.
+**ממקור ישראל** | ד ח'.
 
 
 ###### Variants on Sotah 6:4:11
@@ -8687,7 +8687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:11)
 
 
-**ואמ'**| ד ואמר.
+**ואמ'** | ד ואמר.
 
 
 ###### Variants on Sotah 6:4:12
@@ -8695,7 +8695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:4:12)
 
 
-**ויונקים**| ד ויונקים [וגומר].
+**ויונקים** | ד ויונקים [וגומר].
 
 
 
@@ -8715,7 +8715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:2)
 
 
-**השעה**| ד שעה.
+**השעה** | ד שעה.
 
 
 ###### Variants on Sotah 6:5:3
@@ -8723,7 +8723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:3)
 
 
-**שקשרו קטיגור**| ד קשרו קטיגו'.
+**שקשרו קטיגור** | ד קשרו קטיגו'.
 
 
 ###### Variants on Sotah 6:5:4
@@ -8731,7 +8731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:4)
 
 
-**הק'ב'ה'2**| ד ח'.
+**הק'ב'ה'2** | ד ח'.
 
 
 ###### Variants on Sotah 6:5:5
@@ -8739,7 +8739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:5)
 
 
-**לפניו רבונו**| ד לפני רבינו.
+**לפניו רבונו** | ד לפני רבינו.
 
 
 ###### Variants on Sotah 6:5:6
@@ -8747,7 +8747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:6)
 
 
-**מאלהים**| ד מאלהי'.
+**מאלהים** | ד מאלהי'.
 
 
 ###### Variants on Sotah 6:5:7
@@ -8755,7 +8755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:7)
 
 
-**תמשליהו**| פ תמשילהו. בבי"ו חסר דף, ואני משלים ע"פ ד עד להלן, עמ' 191, שו' 23.
+**תמשליהו** | פ תמשילהו. בבי"ו חסר דף, ואני משלים ע"פ ד עד להלן, עמ' 191, שו' 23.
 
 
 ###### Variants on Sotah 6:5:8
@@ -8763,7 +8763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:5:8)
 
 
-**צפור**| פ צפר.
+**צפור** | פ צפר.
 
 
 
@@ -8783,7 +8783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:2)
 
 
-**לאכול... ויקומו**| פ לאכל... ויקמו.
+**לאכול... ויקומו** | פ לאכל... ויקמו.
 
 
 ###### Variants on Sotah 6:6:3
@@ -8791,7 +8791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:3)
 
 
-**ויצחקו**| פ וישחקו.
+**ויצחקו** | פ וישחקו.
 
 
 ###### Variants on Sotah 6:6:4
@@ -8799,7 +8799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:4)
 
 
-**ויקומו**| פ ויקמו.
+**ויקומו** | פ ויקמו.
 
 
 ###### Variants on Sotah 6:6:5
@@ -8807,7 +8807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:5)
 
 
-**ויחזיקו**| פ ויחזקו.
+**ויחזיקו** | פ ויחזקו.
 
 
 ###### Variants on Sotah 6:6:6
@@ -8815,7 +8815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:6)
 
 
-**יחדיו**| פ יחדו.
+**יחדיו** | פ יחדו.
 
 
 ###### Variants on Sotah 6:6:7
@@ -8823,7 +8823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:6:7)
 
 
-**היורה זיקים**| פ הירה זקים.
+**היורה זיקים** | פ הירה זקים.
 
 
 
@@ -8843,7 +8843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:7:2)
 
 
-**המורים**| ד המרים.
+**המורים** | ד המרים.
 
 
 
@@ -8875,7 +8875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:2)
 
 
-**יושבי**| פ ישבי.
+**יושבי** | פ ישבי.
 
 
 ###### Variants on Sotah 6:9:3
@@ -8883,7 +8883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:3)
 
 
-**כה**| כ"ה פ א. ד בה.
+**כה** | כ"ה פ א. ד בה.
 
 
 ###### Variants on Sotah 6:9:4
@@ -8891,7 +8891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:4)
 
 
-**ועיניכם**| פ ועינכם.
+**ועיניכם** | פ ועינכם.
 
 
 ###### Variants on Sotah 6:9:5
@@ -8899,7 +8899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:9:5)
 
 
-**תשפוכו**| פ תשפכו.
+**תשפוכו** | פ תשפכו.
 
 
 
@@ -8932,7 +8932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:11:2)
 
 
-**בעשירי**| פ בעשרי.
+**בעשירי** | פ בעשרי.
 
 
 ###### Variants on Sotah 6:11:3
@@ -8940,7 +8940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/6:11:3)
 
 
-**לגלותינו**| פ לגלותנו.
+**לגלותינו** | פ לגלותנו.
 
 
 
@@ -8963,7 +8963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:1:2)
 
 
-**[השביע... לשון]**| הושלם ע"פ א. ד ח'.
+**[השביע... לשון]** | הושלם ע"פ א. ד ח'.
 
 
 
@@ -8983,7 +8983,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:2)
 
 
-**שם**| ד שם [שם].
+**שם** | ד שם [שם].
 
 
 ###### Variants on Sotah 7:2:3
@@ -8991,7 +8991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:3)
 
 
-**אל**| פ לא.
+**אל** | פ לא.
 
 
 ###### Variants on Sotah 7:2:4
@@ -8999,7 +8999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:4)
 
 
-**ואל**| ד ועל.
+**ואל** | ד ועל.
 
 
 ###### Variants on Sotah 7:2:5
@@ -9007,7 +9007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:5)
 
 
-**כשמועו**| ד כמשמעו.
+**כשמועו** | ד כמשמעו.
 
 
 ###### Variants on Sotah 7:2:6
@@ -9015,7 +9015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:6)
 
 
-**עבירות**| ד עברות.
+**עבירות** | ד עברות.
 
 
 ###### Variants on Sotah 7:2:7
@@ -9023,7 +9023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:7)
 
 
-**וזה**| ד זה.
+**וזה** | ד זה.
 
 
 ###### Variants on Sotah 7:2:8
@@ -9031,7 +9031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:2:8)
 
 
-**ולנה**| ד ולנה [בתוך ביתו].
+**ולנה** | ד ולנה [בתוך ביתו].
 
 
 
@@ -9051,7 +9051,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 7:3:3
@@ -9059,7 +9059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:3)
 
 
-**פוטרין**| ד פטרין.
+**פוטרין** | ד פטרין.
 
 
 ###### Variants on Sotah 7:3:4
@@ -9067,7 +9067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:4)
 
 
-**מיד אם אמ'**| ד ואם אמר.
+**מיד אם אמ'** | ד ואם אמר.
 
 
 ###### Variants on Sotah 7:3:5
@@ -9075,7 +9075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:5)
 
 
-**אומ'**| ד אומרין.
+**אומ'** | ד אומרין.
 
 
 ###### Variants on Sotah 7:3:6
@@ -9083,7 +9083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:6)
 
 
-**הרשעים**| ד הרשעי'.
+**הרשעים** | ד הרשעי'.
 
 
 ###### Variants on Sotah 7:3:7
@@ -9091,7 +9091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:7)
 
 
-**משביעי'**| כ"ה ד. ב משביעו.
+**משביעי'** | כ"ה ד. ב משביעו.
 
 
 ###### Variants on Sotah 7:3:8
@@ -9099,7 +9099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:8)
 
 
-**ואלי**| ד ואלהי.
+**ואלי** | ד ואלהי.
 
 
 ###### Variants on Sotah 7:3:9
@@ -9107,7 +9107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:9)
 
 
-**אומ'**| ד אומרין.
+**אומ'** | ד אומרין.
 
 
 ###### Variants on Sotah 7:3:10
@@ -9115,7 +9115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:10)
 
 
-**משביעים**| ד משביעין.
+**משביעים** | ד משביעין.
 
 
 ###### Variants on Sotah 7:3:11
@@ -9123,7 +9123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:11)
 
 
-**שבלבבנו**| ד שבלבנו.
+**שבלבבנו** | ד שבלבנו.
 
 
 ###### Variants on Sotah 7:3:12
@@ -9131,7 +9131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:12)
 
 
-**ישראל**| ד [בני] ישראל.
+**ישראל** | ד [בני] ישראל.
 
 
 ###### Variants on Sotah 7:3:13
@@ -9139,7 +9139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:13)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 7:3:14
@@ -9147,7 +9147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:14)
 
 
-**משביע**| ד משביע'.
+**משביע** | ד משביע'.
 
 
 ###### Variants on Sotah 7:3:15
@@ -9155,7 +9155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:15)
 
 
-**שבלבי שנ'**| ד שבלבנו שנאמר.
+**שבלבי שנ'** | ד שבלבנו שנאמר.
 
 
 ###### Variants on Sotah 7:3:16
@@ -9163,7 +9163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:16)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 7:3:17
@@ -9171,7 +9171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:3:17)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -9191,7 +9191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:4:2)
 
 
-**אתם**| ד אתכם.
+**אתם** | ד אתכם.
 
 
 ###### Variants on Sotah 7:4:3
@@ -9199,7 +9199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:4:3)
 
 
-**שנ'**| ד תלמוד לומר.
+**שנ'** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 7:4:4
@@ -9207,7 +9207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:4:4)
 
 
-**איננו**| כ"ה פ ד. ב אינני.
+**איננו** | כ"ה פ ד. ב אינני.
 
 
 
@@ -9227,7 +9227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:2)
 
 
-**מצות**| ד מצוו'.
+**מצות** | ד מצוו'.
 
 
 ###### Variants on Sotah 7:5:3
@@ -9235,7 +9235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:3)
 
 
-**ת"ל**| ד תלמוד לומ'.
+**ת"ל** | ד תלמוד לומ'.
 
 
 ###### Variants on Sotah 7:5:4
@@ -9243,7 +9243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:4)
 
 
-**קיימו**| פ קימו.
+**קיימו** | פ קימו.
 
 
 ###### Variants on Sotah 7:5:5
@@ -9251,7 +9251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:5)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 7:5:6
@@ -9259,7 +9259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:5:6)
 
 
-**יעבר**| פ ד יעבור.
+**יעבר** | פ ד יעבור.
 
 
 
@@ -9279,7 +9279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:2)
 
 
-**ברכות**| ד ברכת.
+**ברכות** | ד ברכת.
 
 
 ###### Variants on Sotah 7:6:3
@@ -9287,7 +9287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:3)
 
 
-**ר' אומ'**| ד רבי אומר.
+**ר' אומ'** | ד רבי אומר.
 
 
 ###### Variants on Sotah 7:6:4
@@ -9295,7 +9295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:4)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 7:6:5
@@ -9303,7 +9303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:5)
 
 
-**האלה**| ד האלה [וגו'].
+**האלה** | ד האלה [וגו'].
 
 
 ###### Variants on Sotah 7:6:6
@@ -9311,7 +9311,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:6:6)
 
 
-**עומדין**| ד אומרין.
+**עומדין** | ד אומרין.
 
 
 
@@ -9331,7 +9331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:2)
 
 
-**האולם**| כ"ה ד א. ב האומ'.
+**האולם** | כ"ה ד א. ב האומ'.
 
 
 ###### Variants on Sotah 7:7:3
@@ -9339,7 +9339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:3)
 
 
-**תמימין בין**| ד תמימי' בי'.
+**תמימין בין** | ד תמימי' בי'.
 
 
 ###### Variants on Sotah 7:7:4
@@ -9347,7 +9347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:4)
 
 
-**שאין המשמר שלו**| ד במשמ' שאינו שלו.
+**שאין המשמר שלו** | ד במשמ' שאינו שלו.
 
 
 ###### Variants on Sotah 7:7:5
@@ -9355,7 +9355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:5)
 
 
-**ב"מק"דש**| ד ח'.
+**ב"מק"דש** | ד ח'.
 
 
 ###### Variants on Sotah 7:7:6
@@ -9363,7 +9363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:7:6)
 
 
-**שהעם**| ד שהע'.
+**שהעם** | ד שהע'.
 
 
 
@@ -9383,7 +9383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:2)
 
 
-**ור' לעזר**| ד ורבי אלעזר.
+**ור' לעזר** | ד ורבי אלעזר.
 
 
 ###### Variants on Sotah 7:8:3
@@ -9391,7 +9391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:3)
 
 
-**והקפילו**| ד והקבילו.
+**והקפילו** | ד והקבילו.
 
 
 ###### Variants on Sotah 7:8:4
@@ -9399,7 +9399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:4)
 
 
-**ר' יהוש' בפקיעין**| ד רבי יהושע מפקיעין.
+**ר' יהוש' בפקיעין** | ד רבי יהושע מפקיעין.
 
 
 ###### Variants on Sotah 7:8:5
@@ -9407,7 +9407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:5)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 7:8:6
@@ -9415,7 +9415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:6)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 7:8:7
@@ -9423,7 +9423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:7)
 
 
-**לו**| ד לו [רבי].
+**לו** | ד לו [רבי].
 
 
 ###### Variants on Sotah 7:8:8
@@ -9431,7 +9431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:8)
 
 
-**אנו**| ד או.
+**אנו** | ד או.
 
 
 ###### Variants on Sotah 7:8:9
@@ -9439,7 +9439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:9)
 
 
-**אפשר**| ד אפש'.
+**אפשר** | ד אפש'.
 
 
 ###### Variants on Sotah 7:8:10
@@ -9447,7 +9447,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:10)
 
 
-**חידוש**| ד חדוש.
+**חידוש** | ד חדוש.
 
 
 ###### Variants on Sotah 7:8:11
@@ -9455,7 +9455,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:11)
 
 
-**ר' לעזר**| ד רבי אלעזר.
+**ר' לעזר** | ד רבי אלעזר.
 
 
 ###### Variants on Sotah 7:8:12
@@ -9463,7 +9463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:12)
 
 
-**עזריה היתה אמ'**| ד עזרי' אמר.
+**עזריה היתה אמ'** | ד עזרי' אמר.
 
 
 ###### Variants on Sotah 7:8:13
@@ -9471,7 +9471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:13)
 
 
-**היתה**| ד הייתה.
+**היתה** | ד הייתה.
 
 
 ###### Variants on Sotah 7:8:14
@@ -9479,7 +9479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:14)
 
 
-**הקהל**| ד [אמר לו] הקהל.
+**הקהל** | ד [אמר לו] הקהל.
 
 
 ###### Variants on Sotah 7:8:15
@@ -9487,7 +9487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:15)
 
 
-**את**| ד את [העם].
+**את** | ד את [העם].
 
 
 ###### Variants on Sotah 7:8:16
@@ -9495,7 +9495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:16)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 7:8:17
@@ -9503,7 +9503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:17)
 
 
-**אמ'**| ד אמרו.
+**אמ'** | ד אמרו.
 
 
 ###### Variants on Sotah 7:8:18
@@ -9511,7 +9511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:18)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 7:8:19
@@ -9519,7 +9519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:19)
 
 
-**נשים**| ד נשי'.
+**נשים** | ד נשי'.
 
 
 ###### Variants on Sotah 7:8:20
@@ -9527,7 +9527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:8:20)
 
 
-**טפילין**| ד טפולין.
+**טפילין** | ד טפולין.
 
 
 
@@ -9547,7 +9547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:2)
 
 
-**אחרת**| ד אחר'.
+**אחרת** | ד אחר'.
 
 
 ###### Variants on Sotah 7:9:3
@@ -9555,7 +9555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:3)
 
 
-**להם**| ד להן.
+**להם** | ד להן.
 
 
 ###### Variants on Sotah 7:9:4
@@ -9563,7 +9563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:4)
 
 
-**הק'ב'ה'**| ד הקב"ה [לישראל].
+**הק'ב'ה'** | ד הקב"ה [לישראל].
 
 
 ###### Variants on Sotah 7:9:5
@@ -9571,7 +9571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:9:5)
 
 
-**בעולם**| ד בעולם [הזה].
+**בעולם** | ד בעולם [הזה].
 
 
 
@@ -9591,7 +9591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:2)
 
 
-**אחרת**| ד ח'.
+**אחרת** | ד ח'.
 
 
 ###### Variants on Sotah 7:10:3
@@ -9599,7 +9599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:3)
 
 
-**כדרבונות**| פ כדרבנות.
+**כדרבונות** | פ כדרבנות.
 
 
 ###### Variants on Sotah 7:10:4
@@ -9607,7 +9607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:4)
 
 
-**וכמסמרות**| פ וכמשמרות ד וכמסמורות.
+**וכמסמרות** | פ וכמשמרות ד וכמסמורות.
 
 
 ###### Variants on Sotah 7:10:5
@@ -9615,7 +9615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:5)
 
 
-**נטועים**| ד נטועין.
+**נטועים** | ד נטועין.
 
 
 ###### Variants on Sotah 7:10:6
@@ -9623,7 +9623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:6)
 
 
-**דורבן**| ד דרבן.
+**דורבן** | ד דרבן.
 
 
 ###### Variants on Sotah 7:10:7
@@ -9631,7 +9631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:7)
 
 
-**בעולם**| ד לעולם.
+**בעולם** | ד לעולם.
 
 
 ###### Variants on Sotah 7:10:8
@@ -9639,7 +9639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:8)
 
 
-**אלא**| כ"ה ד. ב ח'.
+**אלא** | כ"ה ד. ב ח'.
 
 
 ###### Variants on Sotah 7:10:9
@@ -9647,7 +9647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:9)
 
 
-**חיין**| ד חיים.
+**חיין** | ד חיים.
 
 
 ###### Variants on Sotah 7:10:10
@@ -9655,7 +9655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:10)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 7:10:11
@@ -9663,7 +9663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:11)
 
 
-**או**| ד אי.
+**או** | ד אי.
 
 
 ###### Variants on Sotah 7:10:12
@@ -9671,7 +9671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:12)
 
 
-**דורבן**| ד דרבן.
+**דורבן** | ד דרבן.
 
 
 ###### Variants on Sotah 7:10:13
@@ -9679,7 +9679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:13)
 
 
-**כך דברי תורה**| ד דברי תורה כן.
+**כך דברי תורה** | ד דברי תורה כן.
 
 
 ###### Variants on Sotah 7:10:14
@@ -9687,7 +9687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:14)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 7:10:15
@@ -9695,7 +9695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:15)
 
 
-**וכמסמרות**| פ וכמשמרות.
+**וכמסמרות** | פ וכמשמרות.
 
 
 ###### Variants on Sotah 7:10:16
@@ -9703,7 +9703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:16)
 
 
-**[או.... נטועים]**| הושלם ע"פ ד. ב ח'.
+**[או.... נטועים]** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 7:10:17
@@ -9711,7 +9711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:17)
 
 
-**אסופות**| פ אספות.
+**אסופות** | פ אספות.
 
 
 ###### Variants on Sotah 7:10:18
@@ -9719,7 +9719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:18)
 
 
-**אילו**| ד אלו [תלמידי חכמים].
+**אילו** | ד אלו [תלמידי חכמים].
 
 
 ###### Variants on Sotah 7:10:19
@@ -9727,7 +9727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:19)
 
 
-**אסופות2**| ד ח'.
+**אסופות2** | ד ח'.
 
 
 ###### Variants on Sotah 7:10:20
@@ -9735,7 +9735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:20)
 
 
-**ואומ'**| ד ואומר.
+**ואומ'** | ד ואומר.
 
 
 ###### Variants on Sotah 7:10:21
@@ -9743,7 +9743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:10:21)
 
 
-**במקומו1**| ד במקמו.
+**במקומו1** | ד במקמו.
 
 
 
@@ -9763,7 +9763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:2)
 
 
-**שמיי מטמין**| ד שמאי מטמאין.
+**שמיי מטמין** | ד שמאי מטמאין.
 
 
 ###### Variants on Sotah 7:11:3
@@ -9771,7 +9771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:3)
 
 
-**פל' (ב"פ)**| ד פלני.
+**פל' (ב"פ)** | ד פלני.
 
 
 ###### Variants on Sotah 7:11:4
@@ -9779,7 +9779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:4)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 7:11:5
@@ -9787,7 +9787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:5)
 
 
-**הדברים (ב"פ)**| ד הדברי'.
+**הדברים (ב"פ)** | ד הדברי'.
 
 
 ###### Variants on Sotah 7:11:6
@@ -9795,7 +9795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:6)
 
 
-**הדברים**| ד הדברי'.
+**הדברים** | ד הדברי'.
 
 
 ###### Variants on Sotah 7:11:7
@@ -9803,7 +9803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:7)
 
 
-**מרועה**| ד מרוע'.
+**מרועה** | ד מרוע'.
 
 
 ###### Variants on Sotah 7:11:8
@@ -9811,7 +9811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:8)
 
 
-**אל**| ד [כלום] אל.
+**אל** | ד [כלום] אל.
 
 
 ###### Variants on Sotah 7:11:9
@@ -9819,7 +9819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:9)
 
 
-**בראן**| ד בראו.
+**בראן** | ד בראו.
 
 
 ###### Variants on Sotah 7:11:10
@@ -9827,7 +9827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:10)
 
 
-**אחד**| ב אחד [בראו] (ונמחק ע"י נקודות מלמעלה).
+**אחד** | ב אחד [בראו] (ונמחק ע"י נקודות מלמעלה).
 
 
 ###### Variants on Sotah 7:11:11
@@ -9835,7 +9835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:11)
 
 
-**המעשים**| ד המעשי'.
+**המעשים** | ד המעשי'.
 
 
 ###### Variants on Sotah 7:11:12
@@ -9843,7 +9843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:12)
 
 
-**אמרו**| ד אמרן.
+**אמרו** | ד אמרן.
 
 
 ###### Variants on Sotah 7:11:13
@@ -9851,7 +9851,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:13)
 
 
-**בה**| ד בו.
+**בה** | ד בו.
 
 
 ###### Variants on Sotah 7:11:14
@@ -9859,7 +9859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:14)
 
 
-**שמיי**| ד שמאי.
+**שמיי** | ד שמאי.
 
 
 ###### Variants on Sotah 7:11:15
@@ -9867,7 +9867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:15)
 
 
-**בית**| ד בי'.
+**בית** | ד בי'.
 
 
 ###### Variants on Sotah 7:11:16
@@ -9875,7 +9875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:16)
 
 
-**אמ' להם**| ד אמר להן.
+**אמ' להם** | ד אמר להן.
 
 
 ###### Variants on Sotah 7:11:17
@@ -9883,7 +9883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:11:17)
 
 
-**ליעזר**| ד אלעז' [בן עזריה].
+**ליעזר** | ד אלעז' [בן עזריה].
 
 
 
@@ -9903,7 +9903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:2)
 
 
-**במה**| ד בימה.
+**במה** | ד בימה.
 
 
 ###### Variants on Sotah 7:12:3
@@ -9911,7 +9911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:3)
 
 
-**עליה ר' ליעזר**| ד עלי' רבי אליעזר.
+**עליה ר' ליעזר** | ד עלי' רבי אליעזר.
 
 
 ###### Variants on Sotah 7:12:4
@@ -9919,7 +9919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 7:12:5
@@ -9927,7 +9927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:5)
 
 
-**ועד**| פ עד.
+**ועד** | פ עד.
 
 
 ###### Variants on Sotah 7:12:6
@@ -9935,7 +9935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:6)
 
 
-**ויעמד**| ד ויעמוד.
+**ויעמד** | ד ויעמוד.
 
 
 ###### Variants on Sotah 7:12:7
@@ -9943,7 +9943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:7)
 
 
-**הסופר**| פ הספר.
+**הסופר** | פ הספר.
 
 
 ###### Variants on Sotah 7:12:8
@@ -9951,7 +9951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:8)
 
 
-**לו**| פ ח'.
+**לו** | פ ח'.
 
 
 ###### Variants on Sotah 7:12:9
@@ -9959,7 +9959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:9)
 
 
-**הסופר**| פ הספר.
+**הסופר** | פ הספר.
 
 
 ###### Variants on Sotah 7:12:10
@@ -9967,7 +9967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:12:10)
 
 
-**העם**| פ ד [כל] העם.
+**העם** | פ ד [כל] העם.
 
 
 
@@ -9987,7 +9987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:2)
 
 
-**האלים**| ד האלהים.
+**האלים** | ד האלהים.
 
 
 ###### Variants on Sotah 7:13:3
@@ -9995,7 +9995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:3)
 
 
-**אמן וגו' ואומ'**| ד אמן [אמן] וגומ' ואומר.
+**אמן וגו' ואומ'** | ד אמן [אמן] וגומ' ואומר.
 
 
 ###### Variants on Sotah 7:13:4
@@ -10003,7 +10003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:4)
 
 
-**את... והחצוצרות**| פ והנה המלך עומד על עמודו במבוא והשרים והחצצרות.
+**את... והחצוצרות** | פ והנה המלך עומד על עמודו במבוא והשרים והחצצרות.
 
 
 ###### Variants on Sotah 7:13:5
@@ -10011,7 +10011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:5)
 
 
-**עומדו**| ד עמדו.
+**עומדו** | ד עמדו.
 
 
 ###### Variants on Sotah 7:13:6
@@ -10019,7 +10019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:13:6)
 
 
-**במבוא השער והחצוצרות**| ד במביא והש' והחיצות.
+**במבוא השער והחצוצרות** | ד במביא והש' והחיצות.
 
 
 
@@ -10039,7 +10039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:2)
 
 
-**עומדין בגדרים ובפרצות וחצוצרות**| ד עומדים בגדרי' ובפרצו' וחצוצרו'.
+**עומדין בגדרים ובפרצות וחצוצרות** | ד עומדים בגדרי' ובפרצו' וחצוצרו'.
 
 
 ###### Variants on Sotah 7:14:3
@@ -10047,7 +10047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:3)
 
 
-**חצוצרות**| ד חצוצר'.
+**חצוצרות** | ד חצוצר'.
 
 
 ###### Variants on Sotah 7:14:4
@@ -10055,7 +10055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:4)
 
 
-**אומ'**| ד אומרין.
+**אומ'** | ד אומרין.
 
 
 ###### Variants on Sotah 7:14:5
@@ -10063,7 +10063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:5)
 
 
-**היה ליושבי ירושלם**| ד הוה לאנשי ירושלים.
+**היה ליושבי ירושלם** | ד הוה לאנשי ירושלים.
 
 
 ###### Variants on Sotah 7:14:6
@@ -10071,7 +10071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:14:6)
 
 
-**חצוצרות**| ד חצוצרו'.
+**חצוצרות** | ד חצוצרו'.
 
 
 
@@ -10091,7 +10091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:2)
 
 
-**טרפון**| ד טרפו'.
+**טרפון** | ד טרפו'.
 
 
 ###### Variants on Sotah 7:15:3
@@ -10099,7 +10099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:3)
 
 
-**בחצוצרות**| ד בחצוצרת.
+**בחצוצרות** | ד בחצוצרת.
 
 
 ###### Variants on Sotah 7:15:4
@@ -10107,7 +10107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:4)
 
 
-**ראה חגר**| ד אמרו חיגר.
+**ראה חגר** | ד אמרו חיגר.
 
 
 ###### Variants on Sotah 7:15:5
@@ -10115,7 +10115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:5)
 
 
-**משם ר'**| ד משום רבי.
+**משם ר'** | ד משום רבי.
 
 
 ###### Variants on Sotah 7:15:6
@@ -10123,7 +10123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:15:6)
 
 
-**כלייה**| ד כליה.
+**כלייה** | ד כליה.
 
 
 
@@ -10143,7 +10143,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:2)
 
 
-**קורא**| ד קידא.
+**קורא** | ד קידא.
 
 
 ###### Variants on Sotah 7:16:3
@@ -10151,7 +10151,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:3)
 
 
-**הדברים**| ד הדברי'.
+**הדברים** | ד הדברי'.
 
 
 ###### Variants on Sotah 7:16:4
@@ -10159,7 +10159,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:4)
 
 
-**שמוע**| פ שמע ד שמע [תשמעו].
+**שמוע** | פ שמע ד שמע [תשמעו].
 
 
 ###### Variants on Sotah 7:16:5
@@ -10167,7 +10167,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:5)
 
 
-**ר' יהודה אומ'**| ד רבי אומר.
+**ר' יהודה אומ'** | ד רבי אומר.
 
 
 ###### Variants on Sotah 7:16:6
@@ -10175,7 +10175,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:6)
 
 
-**תשמע**| פ תשמעו.
+**תשמע** | פ תשמעו.
 
 
 ###### Variants on Sotah 7:16:7
@@ -10183,7 +10183,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:7)
 
 
-**ופרשות הנדרשות**| ד ודרשיות נדרשות.
+**ופרשות הנדרשות** | ד ודרשיות נדרשות.
 
 
 ###### Variants on Sotah 7:16:8
@@ -10191,7 +10191,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:8)
 
 
-**וגומר**| ד וגומ'.
+**וגומר** | ד וגומ'.
 
 
 ###### Variants on Sotah 7:16:9
@@ -10199,7 +10199,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:9)
 
 
-**אליהכם**| פ ד אלהיכם.
+**אליהכם** | פ ד אלהיכם.
 
 
 ###### Variants on Sotah 7:16:10
@@ -10207,7 +10207,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:10)
 
 
-**הניתן**| ד שנתן.
+**הניתן** | ד שנתן.
 
 
 ###### Variants on Sotah 7:16:11
@@ -10215,7 +10215,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:11)
 
 
-**אתם**| ד אותם.
+**אתם** | ד אותם.
 
 
 ###### Variants on Sotah 7:16:12
@@ -10223,7 +10223,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:12)
 
 
-**אתם**| ד אותם.
+**אתם** | ד אותם.
 
 
 ###### Variants on Sotah 7:16:13
@@ -10231,7 +10231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:13)
 
 
-**פינחס**| ד פינח'.
+**פינחס** | ד פינח'.
 
 
 ###### Variants on Sotah 7:16:14
@@ -10239,7 +10239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:14)
 
 
-**מלחמה**| ד מלחמ'.
+**מלחמה** | ד מלחמ'.
 
 
 ###### Variants on Sotah 7:16:15
@@ -10247,7 +10247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:15)
 
 
-**הקדש**| ד הקד'.
+**הקדש** | ד הקד'.
 
 
 ###### Variants on Sotah 7:16:16
@@ -10255,7 +10255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:16)
 
 
-**ארון**| ד הארון.
+**ארון** | ד הארון.
 
 
 ###### Variants on Sotah 7:16:17
@@ -10263,7 +10263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:17)
 
 
-**לראות**| ד לראו'.
+**לראות** | ד לראו'.
 
 
 ###### Variants on Sotah 7:16:18
@@ -10271,7 +10271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:18)
 
 
-**אומ' אילו**| ד אומרין אלו.
+**אומ' אילו** | ד אומרין אלו.
 
 
 ###### Variants on Sotah 7:16:19
@@ -10279,7 +10279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:16:19)
 
 
-**הקדש**| ד הקד' [וגו'].
+**הקדש** | ד הקד' [וגו'].
 
 
 
@@ -10299,7 +10299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:2)
 
 
-**לקיש**| ד לקי'.
+**לקיש** | ד לקי'.
 
 
 ###### Variants on Sotah 7:17:3
@@ -10307,7 +10307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:3)
 
 
-**ארונות**| ד ארונו'.
+**ארונות** | ד ארונו'.
 
 
 ###### Variants on Sotah 7:17:4
@@ -10315,7 +10315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:4)
 
 
-**שיצא**| ד שיוצא.
+**שיצא** | ד שיוצא.
 
 
 ###### Variants on Sotah 7:17:5
@@ -10323,7 +10323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:5)
 
 
-**ואחד**| ד ואח'.
+**ואחד** | ד ואח'.
 
 
 ###### Variants on Sotah 7:17:6
@@ -10331,7 +10331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:6)
 
 
-**ששרוי**| ד ששרו.
+**ששרוי** | ד ששרו.
 
 
 ###### Variants on Sotah 7:17:7
@@ -10339,7 +10339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:7)
 
 
-**במחנה שיצא**| ד במחנ' [זה] שיוצא.
+**במחנה שיצא** | ד במחנ' [זה] שיוצא.
 
 
 ###### Variants on Sotah 7:17:8
@@ -10347,7 +10347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:8)
 
 
-**למלחמה**| ד למלחמ' ב למלחמה [ואחד ששרוי] (ונמחק המוסגר בנקודות).
+**למלחמה** | ד למלחמ' ב למלחמה [ואחד ששרוי] (ונמחק המוסגר בנקודות).
 
 
 ###### Variants on Sotah 7:17:9
@@ -10355,7 +10355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:9)
 
 
-**תורה שנאמ'**| ד תור' שנ'.
+**תורה שנאמ'** | ד תור' שנ'.
 
 
 ###### Variants on Sotah 7:17:10
@@ -10363,7 +10363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:10)
 
 
-**נסע לפניהם**| ד נוסע לפניה'.
+**נסע לפניהם** | ד נוסע לפניה'.
 
 
 ###### Variants on Sotah 7:17:11
@@ -10371,7 +10371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:11)
 
 
-**ששרוי**| ד שישרו.
+**ששרוי** | ד שישרו.
 
 
 ###### Variants on Sotah 7:17:12
@@ -10379,7 +10379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:12)
 
 
-**לוחות ושברי לוחות**| ד שברי לוחו' ולוחו'.
+**לוחות ושברי לוחות** | ד שברי לוחו' ולוחו'.
 
 
 ###### Variants on Sotah 7:17:13
@@ -10387,7 +10387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:13)
 
 
-**ה'**| ד ח'.
+**ה'** | ד ח'.
 
 
 ###### Variants on Sotah 7:17:14
@@ -10395,7 +10395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:14)
 
 
-**ומשה**| ד ומש'.
+**ומשה** | ד ומש'.
 
 
 ###### Variants on Sotah 7:17:15
@@ -10403,7 +10403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:15)
 
 
-**מקרב המחנה**| ד מן המחנ'.
+**מקרב המחנה** | ד מן המחנ'.
 
 
 ###### Variants on Sotah 7:17:16
@@ -10411,7 +10411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:16)
 
 
-**פעמים יוצא**| ד פעמי' יוצ'.
+**פעמים יוצא** | ד פעמי' יוצ'.
 
 
 ###### Variants on Sotah 7:17:17
@@ -10419,7 +10419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:17)
 
 
-**המלחמה**| ד המלחמ'.
+**המלחמה** | ד המלחמ'.
 
 
 ###### Variants on Sotah 7:17:18
@@ -10427,7 +10427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:18)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 7:17:19
@@ -10435,7 +10435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:19)
 
 
-**מהו אומ'**| ד מה הוא אומר.
+**מהו אומ'** | ד מה הוא אומר.
 
 
 ###### Variants on Sotah 7:17:20
@@ -10443,7 +10443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:20)
 
 
-**וגו'**| ד ולא חנכו ילך וישוב לביתו.
+**וגו'** | ד ולא חנכו ילך וישוב לביתו.
 
 
 ###### Variants on Sotah 7:17:21
@@ -10451,7 +10451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:21)
 
 
-**חוזר**| ד חוז'.
+**חוזר** | ד חוז'.
 
 
 ###### Variants on Sotah 7:17:22
@@ -10459,7 +10459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:22)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 7:17:23
@@ -10467,7 +10467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:23)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 7:17:24
@@ -10475,7 +10475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:24)
 
 
-**חידש**| ד חדש.
+**חידש** | ד חדש.
 
 
 ###### Variants on Sotah 7:17:25
@@ -10483,7 +10483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:25)
 
 
-**ר' ליעזר אומ'**| ד רבי אליעזר אומר.
+**ר' ליעזר אומ'** | ד רבי אליעזר אומר.
 
 
 ###### Variants on Sotah 7:17:26
@@ -10491,7 +10491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:26)
 
 
-**לא היו**| ד לאחיו.
+**לא היו** | ד לאחיו.
 
 
 ###### Variants on Sotah 7:17:27
@@ -10499,7 +10499,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:27)
 
 
-**לבתיהם**| ד לבתיהן.
+**לבתיהם** | ד לבתיהן.
 
 
 ###### Variants on Sotah 7:17:28
@@ -10507,7 +10507,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:28)
 
 
-**וישוב**| פ וישב.
+**וישוב** | פ וישב.
 
 
 ###### Variants on Sotah 7:17:29
@@ -10515,7 +10515,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:29)
 
 
-**הנוטע**| ד ח'.
+**הנוטע** | ד ח'.
 
 
 ###### Variants on Sotah 7:17:30
@@ -10523,7 +10523,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:30)
 
 
-**אפי'**| ד אפילו.
+**אפי'** | ד אפילו.
 
 
 ###### Variants on Sotah 7:17:31
@@ -10531,7 +10531,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:31)
 
 
-**עיירות**| ד עירות.
+**עיירות** | ד עירות.
 
 
 ###### Variants on Sotah 7:17:32
@@ -10539,7 +10539,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:32)
 
 
-**ר' ליעזר**| ד רבי אליעזר.
+**ר' ליעזר** | ד רבי אליעזר.
 
 
 ###### Variants on Sotah 7:17:33
@@ -10547,7 +10547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:17:33)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 
@@ -10567,7 +10567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:2)
 
 
-**מי**| פ ומי.
+**מי** | פ ומי.
 
 
 ###### Variants on Sotah 7:18:3
@@ -10575,7 +10575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:3)
 
 
-**ארש**| ד ארס.
+**ארש** | ד ארס.
 
 
 ###### Variants on Sotah 7:18:4
@@ -10583,7 +10583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:4)
 
 
-**אפי'**| ד אפילו.
+**אפי'** | ד אפילו.
 
 
 ###### Variants on Sotah 7:18:5
@@ -10591,7 +10591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:18:5)
 
 
-**כולן**| ד כולו.
+**כולן** | ד כולו.
 
 
 
@@ -10611,7 +10611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:2)
 
 
-**מניין**| ד ח'.
+**מניין** | ד ח'.
 
 
 ###### Variants on Sotah 7:19:3
@@ -10619,7 +10619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:3)
 
 
-**ת"ל**| ד תלמוד לומ'.
+**ת"ל** | ד תלמוד לומ'.
 
 
 ###### Variants on Sotah 7:19:4
@@ -10627,7 +10627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:4)
 
 
-**חדשה**| ד חדש'.
+**חדשה** | ד חדש'.
 
 
 ###### Variants on Sotah 7:19:5
@@ -10635,7 +10635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:5)
 
 
-**ולמה**| ד ולמ'.
+**ולמה** | ד ולמ'.
 
 
 ###### Variants on Sotah 7:19:6
@@ -10643,7 +10643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:6)
 
 
-**לומר לך**| ד ח'.
+**לומר לך** | ד ח'.
 
 
 ###### Variants on Sotah 7:19:7
@@ -10651,7 +10651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:7)
 
 
-**שאירש**| ד שארש.
+**שאירש** | ד שארש.
 
 
 ###### Variants on Sotah 7:19:8
@@ -10659,7 +10659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:8)
 
 
-**[אף כולן כן]**| הושלם ע"פ ד. ב ח'.
+**[אף כולן כן]** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 7:19:9
@@ -10667,7 +10667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:9)
 
 
-**פרנסה**| ד פרנס.
+**פרנסה** | ד פרנס.
 
 
 ###### Variants on Sotah 7:19:10
@@ -10675,7 +10675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:10)
 
 
-**חזרה**| ד חזר.
+**חזרה** | ד חזר.
 
 
 ###### Variants on Sotah 7:19:11
@@ -10683,7 +10683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:11)
 
 
-**ונתמנתה לו**| ד נתמנתה.
+**ונתמנתה לו** | ד נתמנתה.
 
 
 ###### Variants on Sotah 7:19:12
@@ -10691,7 +10691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:12)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 7:19:13
@@ -10699,7 +10699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:13)
 
 
-**ארש**| ד ארש [אשה].
+**ארש** | ד ארש [אשה].
 
 
 ###### Variants on Sotah 7:19:14
@@ -10707,7 +10707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:14)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 7:19:15
@@ -10715,7 +10715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:15)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 7:19:16
@@ -10723,7 +10723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:19:16)
 
 
-**ביתך**| ד ביתיך.
+**ביתך** | ד ביתיך.
 
 
 
@@ -10743,7 +10743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:2)
 
 
-**זו**| ד אלו.
+**זו** | ד אלו.
 
 
 ###### Variants on Sotah 7:20:3
@@ -10751,7 +10751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:3)
 
 
-**ביתך**| ד ביתיך.
+**ביתך** | ד ביתיך.
 
 
 ###### Variants on Sotah 7:20:4
@@ -10759,7 +10759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:4)
 
 
-**זו**| ד זה.
+**זו** | ד זה.
 
 
 ###### Variants on Sotah 7:20:5
@@ -10767,7 +10767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:5)
 
 
-**ביתיך**| פ ביתך.
+**ביתיך** | פ ביתך.
 
 
 ###### Variants on Sotah 7:20:6
@@ -10775,7 +10775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:6)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 7:20:7
@@ -10783,7 +10783,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:7)
 
 
-**ביתך**| ד ביתיך.
+**ביתך** | ד ביתיך.
 
 
 ###### Variants on Sotah 7:20:8
@@ -10791,7 +10791,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:8)
 
 
-**אילו הגדות**| ד אלו אגדות.
+**אילו הגדות** | ד אלו אגדות.
 
 
 ###### Variants on Sotah 7:20:9
@@ -10799,7 +10799,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:9)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 7:20:10
@@ -10807,7 +10807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:10)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 7:20:11
@@ -10815,7 +10815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:11)
 
 
-**ר' ליעזר**| ד רבי אליעזר.
+**ר' ליעזר** | ד רבי אליעזר.
 
 
 ###### Variants on Sotah 7:20:12
@@ -10823,7 +10823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:12)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 7:20:13
@@ -10831,7 +10831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:13)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 7:20:14
@@ -10839,7 +10839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:20:14)
 
 
-**ביתך**| ד ביתיך.
+**ביתך** | ד ביתיך.
 
 
 
@@ -10859,7 +10859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:2)
 
 
-**השוטרים**| פ השטרים.
+**השוטרים** | פ השטרים.
 
 
 ###### Variants on Sotah 7:21:3
@@ -10867,7 +10867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:3)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 7:21:4
@@ -10875,7 +10875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:4)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 7:21:5
@@ -10883,7 +10883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:5)
 
 
-**ר' יוסה**| ד רבי יוסי.
+**ר' יוסה** | ד רבי יוסי.
 
 
 ###### Variants on Sotah 7:21:6
@@ -10891,7 +10891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:6)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 7:21:7
@@ -10899,7 +10899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:7)
 
 
-**אומ'**| ד ח'.
+**אומ'** | ד ח'.
 
 
 ###### Variants on Sotah 7:21:8
@@ -10907,7 +10907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:8)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 7:21:9
@@ -10915,7 +10915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:9)
 
 
-**שאפלו**| ד שאפילו.
+**שאפלו** | ד שאפילו.
 
 
 ###### Variants on Sotah 7:21:10
@@ -10923,7 +10923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:10)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 7:21:11
@@ -10931,7 +10931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:11)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 7:21:12
@@ -10939,7 +10939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:12)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 7:21:13
@@ -10947,7 +10947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:13)
 
 
-**חוזר**| ד חוז'.
+**חוזר** | ד חוז'.
 
 
 ###### Variants on Sotah 7:21:14
@@ -10955,7 +10955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:14)
 
 
-**אתם**| ד אותם.
+**אתם** | ד אותם.
 
 
 ###### Variants on Sotah 7:21:15
@@ -10963,7 +10963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:15)
 
 
-**אחרים**| ד אחרי'.
+**אחרים** | ד אחרי'.
 
 
 ###### Variants on Sotah 7:21:16
@@ -10971,7 +10971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:16)
 
 
-**יקחנה**| ד יקחנ'.
+**יקחנה** | ד יקחנ'.
 
 
 ###### Variants on Sotah 7:21:17
@@ -10979,7 +10979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:17)
 
 
-**אחר**| ד ח'.
+**אחר** | ד ח'.
 
 
 ###### Variants on Sotah 7:21:18
@@ -10987,7 +10987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:18)
 
 
-**אחר שנאמ'**| ד האמו'.
+**אחר שנאמ'** | ד האמו'.
 
 
 ###### Variants on Sotah 7:21:19
@@ -10995,7 +10995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:19)
 
 
-**שנאמ'**| ד האמור.
+**שנאמ'** | ד האמור.
 
 
 ###### Variants on Sotah 7:21:20
@@ -11003,7 +11003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:20)
 
 
-**במלחמה**| ד במלחמ'.
+**במלחמה** | ד במלחמ'.
 
 
 ###### Variants on Sotah 7:21:21
@@ -11011,7 +11011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:21)
 
 
-**ניתן**| ד נתן.
+**ניתן** | ד נתן.
 
 
 ###### Variants on Sotah 7:21:22
@@ -11019,7 +11019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:22)
 
 
-**משניתן**| ד משנתן.
+**משניתן** | ד משנתן.
 
 
 ###### Variants on Sotah 7:21:23
@@ -11027,7 +11027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:21:23)
 
 
-**אינו**| ד אין.
+**אינו** | ד אין.
 
 
 
@@ -11047,7 +11047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:2)
 
 
-**עקר**| ד עיק'.
+**עקר** | ד עיק'.
 
 
 ###### Variants on Sotah 7:22:3
@@ -11055,7 +11055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:3)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 7:22:4
@@ -11063,7 +11063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:4)
 
 
-**העיר**| ד העי'.
+**העיר** | ד העי'.
 
 
 ###### Variants on Sotah 7:22:5
@@ -11071,7 +11071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:5)
 
 
-**למלחמה**| ד למלחמ'.
+**למלחמה** | ד למלחמ'.
 
 
 ###### Variants on Sotah 7:22:6
@@ -11079,7 +11079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:22:6)
 
 
-**ומתקנין**| ד ומתקני'.
+**ומתקנין** | ד ומתקני'.
 
 
 
@@ -11100,7 +11100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:2)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 7:23:3
@@ -11108,7 +11108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:3)
 
 
-**כגון**| ד ח'.
+**כגון** | ד ח'.
 
 
 ###### Variants on Sotah 7:23:4
@@ -11116,7 +11116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:4)
 
 
-**חודש (ב"פ)**| ד חדש.
+**חודש (ב"פ)** | ד חדש.
 
 
 ###### Variants on Sotah 7:23:5
@@ -11124,7 +11124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:5)
 
 
-**חודש**| ד חדש.
+**חודש** | ד חדש.
 
 
 ###### Variants on Sotah 7:23:6
@@ -11132,7 +11132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/7:23:6)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 
@@ -11155,7 +11155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:2)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 8:1:3
@@ -11163,7 +11163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:3)
 
 
-**שנא'**| ד שנאמר.
+**שנא'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:1:4
@@ -11171,7 +11171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:4)
 
 
-**והיום נסע**| ד והיה נוסע.
+**והיום נסע** | ד והיה נוסע.
 
 
 ###### Variants on Sotah 8:1:5
@@ -11179,7 +11179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:5)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:1:6
@@ -11187,7 +11187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:6)
 
 
-**הברית (הברית)**| ד ה'.
+**הברית (הברית)** | ד ה'.
 
 
 ###### Variants on Sotah 8:1:7
@@ -11195,7 +11195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:7)
 
 
-**אדון**| ד ארון.
+**אדון** | ד ארון.
 
 
 ###### Variants on Sotah 8:1:8
@@ -11203,7 +11203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:8)
 
 
-**כל הארץ**| ד ח'.
+**כל הארץ** | ד ח'.
 
 
 ###### Variants on Sotah 8:1:9
@@ -11211,7 +11211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:1:9)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -11231,7 +11231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:2:2)
 
 
-**שנ'**| ד שנאמ'.
+**שנ'** | ד שנאמ'.
 
 
 ###### Variants on Sotah 8:2:3
@@ -11239,7 +11239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:2:3)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 8:2:4
@@ -11247,7 +11247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:2:4)
 
 
-**ר' יוסה או' בשלשה**| ד רבי יוסי אומר בשלש'.
+**ר' יוסה או' בשלשה** | ד רבי יוסי אומר בשלש'.
 
 
 
@@ -11267,7 +11267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:2)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:3:3
@@ -11275,7 +11275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:3)
 
 
-**היורדים**| פ הירדים. ד ח'.
+**היורדים** | פ הירדים. ד ח'.
 
 
 ###### Variants on Sotah 8:3:4
@@ -11283,7 +11283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:4)
 
 
-**מלמעלה וגו'**| ד וגומר.
+**מלמעלה וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 8:3:5
@@ -11291,7 +11291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:5)
 
 
-**שנים**| ד [צררן] שנים.
+**שנים** | ד [צררן] שנים.
 
 
 ###### Variants on Sotah 8:3:6
@@ -11299,7 +11299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:6)
 
 
-**מים**| ד מי'.
+**מים** | ד מי'.
 
 
 ###### Variants on Sotah 8:3:7
@@ -11307,7 +11307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:7)
 
 
-**ר' יהוד' אמ' ר' לעזר בי ר'**| ד רבי יהודה אמר רבי אלעזר ברבי.
+**ר' יהוד' אמ' ר' לעזר בי ר'** | ד רבי יהודה אמר רבי אלעזר ברבי.
 
 
 ###### Variants on Sotah 8:3:8
@@ -11315,7 +11315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:8)
 
 
-**אדם... קלים**| ד איזה קל אדם או מים.
+**אדם... קלים** | ד איזה קל אדם או מים.
 
 
 ###### Variants on Sotah 8:3:9
@@ -11323,7 +11323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:9)
 
 
-**יותר מאדם**| ד מבני האדם.
+**יותר מאדם** | ד מבני האדם.
 
 
 ###### Variants on Sotah 8:3:10
@@ -11331,7 +11331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:10)
 
 
-**למעלה**| ד ח'.
+**למעלה** | ד ח'.
 
 
 ###### Variants on Sotah 8:3:11
@@ -11339,7 +11339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:11)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:3:12
@@ -11347,7 +11347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:12)
 
 
-**כשמוע**| פ ד כשמע.
+**כשמוע** | פ ד כשמע.
 
 
 ###### Variants on Sotah 8:3:13
@@ -11355,7 +11355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:13)
 
 
-**האמורי**| פ ד האמרי.
+**האמורי** | פ ד האמרי.
 
 
 ###### Variants on Sotah 8:3:14
@@ -11363,7 +11363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:3:14)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -11383,7 +11383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:4:2)
 
 
-**אומר'**| ד אומרת.
+**אומר'** | ד אומרת.
 
 
 ###### Variants on Sotah 8:4:3
@@ -11391,7 +11391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:4:3)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 8:4:4
@@ -11399,7 +11399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:4:4)
 
 
-**לבבנו וגו'**| ד לבבינו וגומר.
+**לבבנו וגו'** | ד לבבינו וגומר.
 
 
 
@@ -11419,7 +11419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:2)
 
 
-**בעבר**| ד בעברם.
+**בעבר** | ד בעברם.
 
 
 ###### Variants on Sotah 8:5:3
@@ -11427,7 +11427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:3)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 8:5:4
@@ -11435,7 +11435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:4)
 
 
-**דעו**| ד ח'.
+**דעו** | ד ח'.
 
 
 ###### Variants on Sotah 8:5:5
@@ -11443,7 +11443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:5)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:5:6
@@ -11451,7 +11451,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:6)
 
 
-**את**| פ ב את [כל].
+**את** | פ ב את [כל].
 
 
 ###### Variants on Sotah 8:5:7
@@ -11459,7 +11459,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:7)
 
 
-**ישבי**| ד יושבי.
+**ישבי** | ד יושבי.
 
 
 ###### Variants on Sotah 8:5:8
@@ -11467,7 +11467,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:8)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 8:5:9
@@ -11475,7 +11475,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:9)
 
 
-**ואם**| ד אם.
+**ואם** | ד אם.
 
 
 ###### Variants on Sotah 8:5:10
@@ -11483,7 +11483,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:10)
 
 
-**לעשות**| ד לעשו'.
+**לעשות** | ד לעשו'.
 
 
 ###### Variants on Sotah 8:5:11
@@ -11491,7 +11491,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:5:11)
 
 
-**מים ושוטפין**| ד מי' ושוטפי'.
+**מים ושוטפין** | ד מי' ושוטפי'.
 
 
 
@@ -11511,7 +11511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 8:6:3
@@ -11519,7 +11519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:3)
 
 
-**הרימו**| פ והרימו.
+**הרימו** | פ והרימו.
 
 
 ###### Variants on Sotah 8:6:4
@@ -11527,7 +11527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:4)
 
 
-**שבטי**| ד בני.
+**שבטי** | ד בני.
 
 
 ###### Variants on Sotah 8:6:5
@@ -11535,7 +11535,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:5)
 
 
-**אתם**| ג פ ד אותם.
+**אתם** | ג פ ד אותם.
 
 
 ###### Variants on Sotah 8:6:6
@@ -11543,7 +11543,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:6)
 
 
-**הכהנים**| ד הכהני'.
+**הכהנים** | ד הכהני'.
 
 
 ###### Variants on Sotah 8:6:7
@@ -11551,7 +11551,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:7)
 
 
-**בירדן**| פ ד ח'.
+**בירדן** | פ ד ח'.
 
 
 ###### Variants on Sotah 8:6:8
@@ -11559,7 +11559,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:8)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 8:6:9
@@ -11567,7 +11567,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:9)
 
 
-**ממצב וגו'**| ד מצב רגלי הכהגים וגומר.
+**ממצב וגו'** | ד מצב רגלי הכהגים וגומר.
 
 
 ###### Variants on Sotah 8:6:10
@@ -11575,7 +11575,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:10)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 8:6:11
@@ -11583,7 +11583,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:11)
 
 
-**אומ' ר'**| אומר רבי.
+**אומ' ר'** | אומר רבי.
 
 
 ###### Variants on Sotah 8:6:12
@@ -11591,7 +11591,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:12)
 
 
-**וחנניה**| ד וחנניא.
+**וחנניה** | ד וחנניא.
 
 
 ###### Variants on Sotah 8:6:13
@@ -11599,7 +11599,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:13)
 
 
-**כינאי**| ד חכינאי.
+**כינאי** | ד חכינאי.
 
 
 ###### Variants on Sotah 8:6:14
@@ -11607,7 +11607,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:14)
 
 
-**משוי ארבעי'**| ד משאו ארבעים.
+**משוי ארבעי'** | ד משאו ארבעים.
 
 
 ###### Variants on Sotah 8:6:15
@@ -11615,7 +11615,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:15)
 
 
-**מיכן**| ד מכן.
+**מיכן** | ד מכן.
 
 
 ###### Variants on Sotah 8:6:16
@@ -11623,7 +11623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:16)
 
 
-**היה**| ד היא.
+**היה** | ד היא.
 
 
 ###### Variants on Sotah 8:6:17
@@ -11631,7 +11631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:17)
 
 
-**אחרון**| ד האחרון.
+**אחרון** | ד האחרון.
 
 
 ###### Variants on Sotah 8:6:18
@@ -11639,7 +11639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:18)
 
 
-**לירדן**| ד מן הירדן.
+**לירדן** | ד מן הירדן.
 
 
 ###### Variants on Sotah 8:6:19
@@ -11647,7 +11647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:19)
 
 
-**למקומם שנ'**| ד למקומן שנאמר.
+**למקומם שנ'** | ד למקומן שנאמר.
 
 
 ###### Variants on Sotah 8:6:20
@@ -11655,7 +11655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:20)
 
 
-**וישובו**| פ וישבו.
+**וישובו** | פ וישבו.
 
 
 ###### Variants on Sotah 8:6:21
@@ -11663,7 +11663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:21)
 
 
-**למקומם**| ד למקומ'.
+**למקומם** | ד למקומ'.
 
 
 ###### Variants on Sotah 8:6:22
@@ -11671,7 +11671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:22)
 
 
-**כתמול**| פ כתמל.
+**כתמול** | פ כתמל.
 
 
 ###### Variants on Sotah 8:6:23
@@ -11679,7 +11679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:23)
 
 
-**ונושאיו**| ד ונושאו.
+**ונושאיו** | ד ונושאו.
 
 
 ###### Variants on Sotah 8:6:24
@@ -11687,7 +11687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:24)
 
 
-**אחד**| ד אחר.
+**אחד** | ד אחר.
 
 
 ###### Variants on Sotah 8:6:25
@@ -11695,7 +11695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:25)
 
 
-**בערבות**| ד בערבו'.
+**בערבות** | ד בערבו'.
 
 
 ###### Variants on Sotah 8:6:26
@@ -11703,7 +11703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:26)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 8:6:27
@@ -11711,7 +11711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:27)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 8:6:28
@@ -11719,7 +11719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:28)
 
 
-**כתבוה**| ד כתבו'.
+**כתבוה** | ד כתבו'.
 
 
 ###### Variants on Sotah 8:6:29
@@ -11727,7 +11727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:29)
 
 
-**אותן**| ד אותם.
+**אותן** | ד אותם.
 
 
 ###### Variants on Sotah 8:6:30
@@ -11735,7 +11735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:30)
 
 
-**אמ' להן**| ד אמר להם.
+**אמ' להן** | ד אמר להם.
 
 
 ###### Variants on Sotah 8:6:31
@@ -11743,7 +11743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:31)
 
 
-**ושלחו... שלהם**| ד ח'.
+**ושלחו... שלהם** | ד ח'.
 
 
 ###### Variants on Sotah 8:6:32
@@ -11751,7 +11751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:32)
 
 
-**הכתב**| ד הכת'.
+**הכתב** | ד הכת'.
 
 
 ###### Variants on Sotah 8:6:33
@@ -11759,7 +11759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:33)
 
 
-**אבנים בשבעים**| ד האבנים בשבעי'.
+**אבנים בשבעים** | ד האבנים בשבעי'.
 
 
 ###### Variants on Sotah 8:6:34
@@ -11767,7 +11767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:6:34)
 
 
-**דינם**| ד דינן.
+**דינם** | ד דינן.
 
 
 
@@ -11787,7 +11787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:2)
 
 
-**ר' שמעון**| ד רבי שמעו'.
+**ר' שמעון** | ד רבי שמעו'.
 
 
 ###### Variants on Sotah 8:7:3
@@ -11795,7 +11795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:3)
 
 
-**כירוהו וסדוהו**| ד כידוה וסדוה.
+**כירוהו וסדוהו** | ד כידוה וסדוה.
 
 
 ###### Variants on Sotah 8:7:4
@@ -11803,7 +11803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:4)
 
 
-**בשבעים**| ד בשבעי'.
+**בשבעים** | ד בשבעי'.
 
 
 ###### Variants on Sotah 8:7:5
@@ -11811,7 +11811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:5)
 
 
-**אתם**| פ ד אתכם.
+**אתם** | פ ד אתכם.
 
 
 ###### Variants on Sotah 8:7:6
@@ -11819,7 +11819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:6)
 
 
-**ניסין**| ד ניסים.
+**ניסין** | ד ניסים.
 
 
 ###### Variants on Sotah 8:7:7
@@ -11827,7 +11827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:7)
 
 
-**גרזים**| ד גריזי'.
+**גרזים** | ד גריזי'.
 
 
 ###### Variants on Sotah 8:7:8
@@ -11835,7 +11835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:8)
 
 
-**שבשומרון**| ד שבשומרו'.
+**שבשומרון** | ד שבשומרו'.
 
 
 ###### Variants on Sotah 8:7:9
@@ -11843,7 +11843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:9)
 
 
-**אילוני**| ד אלוני.
+**אילוני** | ד אלוני.
 
 
 ###### Variants on Sotah 8:7:10
@@ -11851,7 +11851,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:10)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:7:11
@@ -11859,7 +11859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:11)
 
 
-**וגו'**| ד דרך מבוא השמש.
+**וגו'** | ד דרך מבוא השמש.
 
 
 ###### Variants on Sotah 8:7:12
@@ -11867,7 +11867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:12)
 
 
-**יותר**| ד יתר.
+**יותר** | ד יתר.
 
 
 ###### Variants on Sotah 8:7:13
@@ -11875,7 +11875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:13)
 
 
-**לא**| ד ולא.
+**לא** | ד ולא.
 
 
 ###### Variants on Sotah 8:7:14
@@ -11883,7 +11883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:14)
 
 
-**את**| ד ח'.
+**את** | ד ח'.
 
 
 ###### Variants on Sotah 8:7:15
@@ -11891,7 +11891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:15)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 8:7:16
@@ -11899,7 +11899,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:16)
 
 
-**ואו' תפל עליהם**| ד ואומר תפול עליהן.
+**ואו' תפל עליהם** | ד ואומר תפול עליהן.
 
 
 ###### Variants on Sotah 8:7:17
@@ -11907,7 +11907,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:17)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 8:7:18
@@ -11915,7 +11915,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:18)
 
 
-**יעבר**| ד יעבור.
+**יעבר** | ד יעבור.
 
 
 ###### Variants on Sotah 8:7:19
@@ -11923,7 +11923,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:19)
 
 
-**עמך**| ד עמך [ה'].
+**עמך** | ד עמך [ה'].
 
 
 ###### Variants on Sotah 8:7:20
@@ -11931,7 +11931,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:20)
 
 
-**יעבר**| ד יעבור.
+**יעבר** | ד יעבור.
 
 
 ###### Variants on Sotah 8:7:21
@@ -11939,7 +11939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:21)
 
 
-**קנית**| ד קניתה.
+**קנית** | ד קניתה.
 
 
 ###### Variants on Sotah 8:7:22
@@ -11947,7 +11947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:22)
 
 
-**זו**| ד ח'.
+**זו** | ד ח'.
 
 
 ###### Variants on Sotah 8:7:23
@@ -11955,7 +11955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:23)
 
 
-**שניה**| ד שנייה.
+**שניה** | ד שנייה.
 
 
 ###### Variants on Sotah 8:7:24
@@ -11963,7 +11963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:24)
 
 
-**להם**| ד להם [נסים].
+**להם** | ד להם [נסים].
 
 
 ###### Variants on Sotah 8:7:25
@@ -11971,7 +11971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:7:25)
 
 
-**להם**| ד ח'.
+**להם** | ד ח'.
 
 
 
@@ -11991,7 +11991,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:2)
 
 
-**את האבנים**| ד אבנים.
+**את האבנים** | ד אבנים.
 
 
 ###### Variants on Sotah 8:8:3
@@ -11999,7 +11999,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 8:8:4
@@ -12007,7 +12007,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:4)
 
 
-**עמכם**| ד עמכ'.
+**עמכם** | ד עמכ'.
 
 
 ###### Variants on Sotah 8:8:5
@@ -12015,7 +12015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:5)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 8:8:6
@@ -12023,7 +12023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:6)
 
 
-**והיכן לנו בגלגל**| ד ח'.
+**והיכן לנו בגלגל** | ד ח'.
 
 
 ###### Variants on Sotah 8:8:7
@@ -12031,7 +12031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:7)
 
 
-**ואומ'**| ד ונאמר.
+**ואומ'** | ד ונאמר.
 
 
 ###### Variants on Sotah 8:8:8
@@ -12039,7 +12039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:8:8)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -12059,7 +12059,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:2)
 
 
-**ברכות**| ד ברכו'.
+**ברכות** | ד ברכו'.
 
 
 ###### Variants on Sotah 8:9:3
@@ -12067,7 +12067,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:3)
 
 
-**גרזים**| ד גריזים.
+**גרזים** | ד גריזים.
 
 
 ###### Variants on Sotah 8:9:4
@@ -12075,7 +12075,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:4)
 
 
-**ולוים**| ד ולויים.
+**ולוים** | ד ולויים.
 
 
 ###### Variants on Sotah 8:9:5
@@ -12083,7 +12083,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:5)
 
 
-**עומדים**| ד עומדין.
+**עומדים** | ד עומדין.
 
 
 ###### Variants on Sotah 8:9:6
@@ -12091,7 +12091,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:6)
 
 
-**מיכן ומיכן שנאמ'**| ד מכן ומכן שנאמר.
+**מיכן ומיכן שנאמ'** | ד מכן ומכן שנאמר.
 
 
 ###### Variants on Sotah 8:9:7
@@ -12099,7 +12099,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:7)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 8:9:8
@@ -12107,7 +12107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:8)
 
 
-**גרזים**| ד גריזי'.
+**גרזים** | ד גריזי'.
 
 
 ###### Variants on Sotah 8:9:9
@@ -12115,7 +12115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:9)
 
 
-**וחציו**| ד והחציו.
+**וחציו** | ד והחציו.
 
 
 ###### Variants on Sotah 8:9:10
@@ -12123,7 +12123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:10)
 
 
-**שמחצה אל הר גרזים מרובה יותר משל**| ד ששלוחי הר גריזים מרובים משלוחי.
+**שמחצה אל הר גרזים מרובה יותר משל** | ד ששלוחי הר גריזים מרובים משלוחי.
 
 
 ###### Variants on Sotah 8:9:11
@@ -12131,7 +12131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:11)
 
 
-**שמקצת**| ד המקצת.
+**שמקצת** | ד המקצת.
 
 
 ###### Variants on Sotah 8:9:12
@@ -12139,7 +12139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:12)
 
 
-**ליעזר**| ד אליעזר.
+**ליעזר** | ד אליעזר.
 
 
 ###### Variants on Sotah 8:9:13
@@ -12147,7 +12147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:13)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 8:9:14
@@ -12155,7 +12155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:14)
 
 
-**לומר**| כ"ה ד א. ב ח'.
+**לומר** | כ"ה ד א. ב ח'.
 
 
 ###### Variants on Sotah 8:9:15
@@ -12163,7 +12163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:15)
 
 
-**למטה**| ד למט'.
+**למטה** | ד למט'.
 
 
 ###### Variants on Sotah 8:9:16
@@ -12171,7 +12171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:16)
 
 
-**ואין**| ד ואי'.
+**ואין** | ד ואי'.
 
 
 ###### Variants on Sotah 8:9:17
@@ -12179,7 +12179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:17)
 
 
-**לומר לוי**| ד לומ'.
+**לומר לוי** | ד לומ'.
 
 
 ###### Variants on Sotah 8:9:18
@@ -12187,7 +12187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:18)
 
 
-**למטה**| ד למט'.
+**למטה** | ד למט'.
 
 
 ###### Variants on Sotah 8:9:19
@@ -12195,7 +12195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:19)
 
 
-**מעתה**| ד מעת'.
+**מעתה** | ד מעת'.
 
 
 ###### Variants on Sotah 8:9:20
@@ -12203,7 +12203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:20)
 
 
-**כהונה**| ד כהונ'.
+**כהונה** | ד כהונ'.
 
 
 ###### Variants on Sotah 8:9:21
@@ -12211,7 +12211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:21)
 
 
-**שבט**| ד ח'.
+**שבט** | ד ח'.
 
 
 ###### Variants on Sotah 8:9:22
@@ -12219,7 +12219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:22)
 
 
-**למטה**| ד למט'.
+**למטה** | ד למט'.
 
 
 ###### Variants on Sotah 8:9:23
@@ -12227,7 +12227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:23)
 
 
-**פניהם**| ד פניה'.
+**פניהם** | ד פניה'.
 
 
 ###### Variants on Sotah 8:9:24
@@ -12235,7 +12235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:24)
 
 
-**גרזים**| ד גריז'.
+**גרזים** | ד גריז'.
 
 
 ###### Variants on Sotah 8:9:25
@@ -12243,7 +12243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:25)
 
 
-**בברכה**| ד בברכ'.
+**בברכה** | ד בברכ'.
 
 
 ###### Variants on Sotah 8:9:26
@@ -12251,7 +12251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:26)
 
 
-**ומסכה**| ד ומסכ'.
+**ומסכה** | ד ומסכ'.
 
 
 ###### Variants on Sotah 8:9:27
@@ -12259,7 +12259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:27)
 
 
-**ולא שם בסתר**| ד ששם בשר.
+**ולא שם בסתר** | ד ששם בשר.
 
 
 ###### Variants on Sotah 8:9:28
@@ -12267,7 +12267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:28)
 
 
-**והיו אילו ואילו עונין ואומ'**| ד יהיו אלו ואלו ועונין ואומרין.
+**והיו אילו ואילו עונין ואומ'** | ד יהיו אלו ואלו ועונין ואומרין.
 
 
 ###### Variants on Sotah 8:9:29
@@ -12275,7 +12275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:29)
 
 
-**פסל וגו'**| ד וכו'.
+**פסל וגו'** | ד וכו'.
 
 
 ###### Variants on Sotah 8:9:30
@@ -12283,7 +12283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:30)
 
 
-**אילו ואילו**| ד אלו ואלו.
+**אילו ואילו** | ד אלו ואלו.
 
 
 ###### Variants on Sotah 8:9:31
@@ -12291,7 +12291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:31)
 
 
-**הפכו**| ד ח'.
+**הפכו** | ד ח'.
 
 
 ###### Variants on Sotah 8:9:32
@@ -12299,7 +12299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:32)
 
 
-**גרזים**| ד גריזים.
+**גרזים** | ד גריזים.
 
 
 ###### Variants on Sotah 8:9:33
@@ -12307,7 +12307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:33)
 
 
-**התורה**| ד תורה.
+**התורה** | ד תורה.
 
 
 ###### Variants on Sotah 8:9:34
@@ -12315,7 +12315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:34)
 
 
-**בקללו'**| ד בקללות.
+**בקללו'** | ד בקללות.
 
 
 ###### Variants on Sotah 8:9:35
@@ -12323,7 +12323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:35](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:35)
 
 
-**ארור**| ד ארור [האיש].
+**ארור** | ד ארור [האיש].
 
 
 ###### Variants on Sotah 8:9:36
@@ -12331,7 +12331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:36](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:9:36)
 
 
-**יקים**| ד יקי'.
+**יקים** | ד יקי'.
 
 
 
@@ -12351,7 +12351,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:2)
 
 
-**ברוך... בפרט**| ד ח'.
+**ברוך... בפרט** | ד ח'.
 
 
 ###### Variants on Sotah 8:10:3
@@ -12359,7 +12359,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:3)
 
 
-**ולעשות**| ד ולעשו'.
+**ולעשות** | ד ולעשו'.
 
 
 ###### Variants on Sotah 8:10:4
@@ -12367,7 +12367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:4)
 
 
-**שמונה**| ד ח'.
+**שמונה** | ד ח'.
 
 
 ###### Variants on Sotah 8:10:5
@@ -12375,7 +12375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:5)
 
 
-**שמנה**| ד שמונה.
+**שמנה** | ד שמונה.
 
 
 ###### Variants on Sotah 8:10:6
@@ -12383,7 +12383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:6)
 
 
-**עשרה**| ד עשרה [על שש עשרה].
+**עשרה** | ד עשרה [על שש עשרה].
 
 
 ###### Variants on Sotah 8:10:7
@@ -12391,7 +12391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:7)
 
 
-**בריתות**| ד כריתות.
+**בריתות** | ד כריתות.
 
 
 ###### Variants on Sotah 8:10:8
@@ -12399,7 +12399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:8)
 
 
-**בריתות**| ד כריתות.
+**בריתות** | ד כריתות.
 
 
 ###### Variants on Sotah 8:10:9
@@ -12407,7 +12407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:10:9)
 
 
-**וכן בהר סיני**| ד ח'.
+**וכן בהר סיני** | ד ח'.
 
 
 
@@ -12428,7 +12428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 8:11:3
@@ -12436,7 +12436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:3)
 
 
-**גרזים**| ד גריזי'.
+**גרזים** | ד גריזי'.
 
 
 ###### Variants on Sotah 8:11:4
@@ -12444,7 +12444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:4)
 
 
-**ומביא**| ד ומבי'.
+**ומביא** | ד ומבי'.
 
 
 ###### Variants on Sotah 8:11:5
@@ -12452,7 +12452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:5)
 
 
-**ארבעים**| ד בארבעי'.
+**ארבעים** | ד בארבעי'.
 
 
 ###### Variants on Sotah 8:11:6
@@ -12460,7 +12460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:6)
 
 
-**בריתות**| ד כריתות.
+**בריתות** | ד כריתות.
 
 
 ###### Variants on Sotah 8:11:7
@@ -12468,7 +12468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:7)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 8:11:8
@@ -12476,7 +12476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:8)
 
 
-**עכו**| ד עכום.
+**עכו** | ד עכום.
 
 
 ###### Variants on Sotah 8:11:9
@@ -12484,7 +12484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:9)
 
 
-**אומ' משום ר'**| ד אמר משם רבי.
+**אומ' משום ר'** | ד אמר משם רבי.
 
 
 ###### Variants on Sotah 8:11:10
@@ -12492,7 +12492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:10)
 
 
-**בריתות**| ד כריתות.
+**בריתות** | ד כריתות.
 
 
 ###### Variants on Sotah 8:11:11
@@ -12500,7 +12500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:11)
 
 
-**ר'1**| ד רבי.
+**ר'1** | ד רבי.
 
 
 ###### Variants on Sotah 8:11:12
@@ -12508,7 +12508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:12)
 
 
-**עמוס**| ד עכוס.
+**עמוס** | ד עכוס.
 
 
 ###### Variants on Sotah 8:11:13
@@ -12516,7 +12516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:13)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Sotah 8:11:14
@@ -12524,7 +12524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:14)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 8:11:15
@@ -12532,7 +12532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:15)
 
 
-**לך**| ד ח'.
+**לך** | ד ח'.
 
 
 ###### Variants on Sotah 8:11:16
@@ -12540,7 +12540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:16)
 
 
-**בתורה**| ד בתור'.
+**בתורה** | ד בתור'.
 
 
 ###### Variants on Sotah 8:11:17
@@ -12548,7 +12548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:17)
 
 
-**בריתות**| ד כריתות.
+**בריתות** | ד כריתות.
 
 
 ###### Variants on Sotah 8:11:18
@@ -12556,7 +12556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:18)
 
 
-**ואחת**| ד ואחת [מהן].
+**ואחת** | ד ואחת [מהן].
 
 
 ###### Variants on Sotah 8:11:19
@@ -12564,7 +12564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/8:11:19)
 
 
-**ושלשת אלפים**| ד ושלשה אלפי'.
+**ושלשת אלפים** | ד ושלשה אלפי'.
 
 
 
@@ -12587,7 +12587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:2)
 
 
-**לרבות**| ד לרבו'.
+**לרבות** | ד לרבו'.
 
 
 ###### Variants on Sotah 9:1:3
@@ -12595,7 +12595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:3)
 
 
-**ר' לעזר**| ד רבי אלעזר.
+**ר' לעזר** | ד רבי אלעזר.
 
 
 ###### Variants on Sotah 9:1:4
@@ -12603,7 +12603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:4)
 
 
-**היה**| ד הוא.
+**היה** | ד הוא.
 
 
 ###### Variants on Sotah 9:1:5
@@ -12611,7 +12611,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:5)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 9:1:6
@@ -12619,7 +12619,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:6)
 
 
-**ר' יוסה בי רבי**| ד רבי יוסי ברבי.
+**ר' יוסה בי רבי** | ד רבי יוסי ברבי.
 
 
 ###### Variants on Sotah 9:1:7
@@ -12627,7 +12627,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:7)
 
 
-**חנוק**| ד חינוק.
+**חנוק** | ד חינוק.
 
 
 ###### Variants on Sotah 9:1:8
@@ -12635,7 +12635,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:8)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 9:1:9
@@ -12643,7 +12643,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:9)
 
 
-**כן**| ד כאן.
+**כן** | ד כאן.
 
 
 ###### Variants on Sotah 9:1:10
@@ -12651,7 +12651,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:10)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 9:1:11
@@ -12659,7 +12659,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:11)
 
 
-**שאפלו**| ד שאפילו.
+**שאפלו** | ד שאפילו.
 
 
 ###### Variants on Sotah 9:1:12
@@ -12667,7 +12667,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:12)
 
 
-**בעליל של עיר**| ד בעלול העיר.
+**בעליל של עיר** | ד בעלול העיר.
 
 
 ###### Variants on Sotah 9:1:13
@@ -12675,7 +12675,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:13)
 
 
-**(לא היו עורפין)**| א ח'.
+**(לא היו עורפין)** | א ח'.
 
 
 ###### Variants on Sotah 9:1:14
@@ -12683,7 +12683,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:14)
 
 
-**היו מודדין**| ד ח'.
+**היו מודדין** | ד ח'.
 
 
 ###### Variants on Sotah 9:1:15
@@ -12691,7 +12691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:15)
 
 
-**מצות**| ד שמצו'.
+**מצות** | ד שמצו'.
 
 
 ###### Variants on Sotah 9:1:16
@@ -12699,7 +12699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:16)
 
 
-**במדידה**| ד במדיד'.
+**במדידה** | ד במדיד'.
 
 
 ###### Variants on Sotah 9:1:17
@@ -12707,7 +12707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:17)
 
 
-**בית דין**| ד ב"ד.
+**בית דין** | ד ב"ד.
 
 
 ###### Variants on Sotah 9:1:18
@@ -12715,7 +12715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:18)
 
 
-**סימניו**| ד סימנין.
+**סימניו** | ד סימנין.
 
 
 ###### Variants on Sotah 9:1:19
@@ -12723,7 +12723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:19)
 
 
-**וקוברין**| ד וקוברי'.
+**וקוברין** | ד וקוברי'.
 
 
 ###### Variants on Sotah 9:1:20
@@ -12731,7 +12731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:20)
 
 
-**שיבאו לבית דין הגדול**| ד שיבואו לב"ד.
+**שיבאו לבית דין הגדול** | ד שיבואו לב"ד.
 
 
 ###### Variants on Sotah 9:1:21
@@ -12739,7 +12739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:21)
 
 
-**בית דין**| ד ב"ד.
+**בית דין** | ד ב"ד.
 
 
 ###### Variants on Sotah 9:1:22
@@ -12747,7 +12747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:22)
 
 
-**לא..... דין**| ד ח'.
+**לא..... דין** | ד ח'.
 
 
 ###### Variants on Sotah 9:1:23
@@ -12755,7 +12755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:23)
 
 
-**בינתים**| ד בנתיים.
+**בינתים** | ד בנתיים.
 
 
 ###### Variants on Sotah 9:1:24
@@ -12763,7 +12763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:24)
 
 
-**לירושלים**| ד לירושלם.
+**לירושלים** | ד לירושלם.
 
 
 ###### Variants on Sotah 9:1:25
@@ -12771,7 +12771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:25)
 
 
-**ארבעים**| ד ארבעי'.
+**ארבעים** | ד ארבעי'.
 
 
 ###### Variants on Sotah 9:1:26
@@ -12779,7 +12779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:26)
 
 
-**אמה**| ד ח'.
+**אמה** | ד ח'.
 
 
 ###### Variants on Sotah 9:1:27
@@ -12787,7 +12787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:1:27)
 
 
-**אומ' חמשים**| ד או' חמשי'.
+**אומ' חמשים** | ד או' חמשי'.
 
 
 
@@ -12807,7 +12807,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:2)
 
 
-**אומ'**| ד אומרים.
+**אומ'** | ד אומרים.
 
 
 ###### Variants on Sotah 9:2:3
@@ -12815,7 +12815,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:3)
 
 
-**שפכה**| ד שפכו.
+**שפכה** | ד שפכו.
 
 
 ###### Variants on Sotah 9:2:4
@@ -12823,7 +12823,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:4)
 
 
-**כהנים אומ'**| ד כהני' אומרי'.
+**כהנים אומ'** | ד כהני' אומרי'.
 
 
 ###### Variants on Sotah 9:2:5
@@ -12831,7 +12831,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:5)
 
 
-**ישראל**| ד ישר'.
+**ישראל** | ד ישר'.
 
 
 ###### Variants on Sotah 9:2:6
@@ -12839,7 +12839,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:6)
 
 
-**פדית**| ד פדית [ה'].
+**פדית** | ד פדית [ה'].
 
 
 ###### Variants on Sotah 9:2:7
@@ -12847,7 +12847,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:7)
 
 
-**אומ'**| ד אומרת.
+**אומ'** | ד אומרת.
 
 
 ###### Variants on Sotah 9:2:8
@@ -12855,7 +12855,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:8)
 
 
-**שלשה דברים**| ד ג' דברי'.
+**שלשה דברים** | ד ג' דברי'.
 
 
 ###### Variants on Sotah 9:2:9
@@ -12863,7 +12863,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:9)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 9:2:10
@@ -12871,7 +12871,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:10)
 
 
-**אמר**| ד אמ'.
+**אמר** | ד אמ'.
 
 
 ###### Variants on Sotah 9:2:11
@@ -12879,7 +12879,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:11)
 
 
-**אתה**| כ"ה פ. ד אותה ב אתנו.
+**אתה** | כ"ה פ. ד אותה ב אתנו.
 
 
 ###### Variants on Sotah 9:2:12
@@ -12887,7 +12887,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:12)
 
 
-**היושב**| פ הישב.
+**היושב** | פ הישב.
 
 
 ###### Variants on Sotah 9:2:13
@@ -12895,7 +12895,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:13)
 
 
-**שלשה דברים**| ד ג' דברי'.
+**שלשה דברים** | ד ג' דברי'.
 
 
 ###### Variants on Sotah 9:2:14
@@ -12903,7 +12903,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:14)
 
 
-**שאמר**| ד שאמ'.
+**שאמר** | ד שאמ'.
 
 
 ###### Variants on Sotah 9:2:15
@@ -12911,7 +12911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:15)
 
 
-**אמר**| ד אמ'.
+**אמר** | ד אמ'.
 
 
 ###### Variants on Sotah 9:2:16
@@ -12919,7 +12919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:2:16)
 
 
-**ומי... זה**| ד ח'.
+**ומי... זה** | ד ח'.
 
 
 
@@ -12939,7 +12939,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:2)
 
 
-**אומ' ותאמר**| ד או' ותאמ'.
+**אומ' ותאמר** | ד או' ותאמ'.
 
 
 ###### Variants on Sotah 9:3:3
@@ -12947,7 +12947,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:3)
 
 
-**החותמת**| פ החתמת ד החותמת [וגו'].
+**החותמת** | פ החתמת ד החותמת [וגו'].
 
 
 ###### Variants on Sotah 9:3:4
@@ -12955,7 +12955,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:4)
 
 
-**אמרה**| כ"ה ד א. ב אמר.
+**אמרה** | כ"ה ד א. ב אמר.
 
 
 ###### Variants on Sotah 9:3:5
@@ -12963,7 +12963,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:5)
 
 
-**צדקה**| ד צדק'.
+**צדקה** | ד צדק'.
 
 
 ###### Variants on Sotah 9:3:6
@@ -12971,7 +12971,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:6)
 
 
-**אמר יהודה**| ד אמ' יהו'.
+**אמר יהודה** | ד אמ' יהו'.
 
 
 ###### Variants on Sotah 9:3:7
@@ -12979,7 +12979,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:7)
 
 
-**שלשה דברים**| ד ג'.
+**שלשה דברים** | ד ג'.
 
 
 ###### Variants on Sotah 9:3:8
@@ -12987,7 +12987,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:8)
 
 
-**זה**| ד זה [מי שאמר זה לא אמ' זה].
+**זה** | ד זה [מי שאמר זה לא אמ' זה].
 
 
 ###### Variants on Sotah 9:3:9
@@ -12995,7 +12995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:3:9)
 
 
-**שאמר**| ד שאמ'.
+**שאמר** | ד שאמ'.
 
 
 
@@ -13015,7 +13015,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 9:4:3
@@ -13023,7 +13023,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:3)
 
 
-**האלים**| ד האלהי'.
+**האלים** | ד האלהי'.
 
 
 ###### Variants on Sotah 9:4:4
@@ -13031,7 +13031,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:4)
 
 
-**שבהם**| ד שבהן.
+**שבהם** | ד שבהן.
 
 
 ###### Variants on Sotah 9:4:5
@@ -13039,7 +13039,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:5)
 
 
-**הם האלים**| ד ה' באלהים.
+**הם האלים** | ד ה' באלהים.
 
 
 ###### Variants on Sotah 9:4:6
@@ -13047,7 +13047,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:6)
 
 
-**המכים**| ד המכים [לישנ' אחרת].
+**המכים** | ד המכים [לישנ' אחרת].
 
 
 ###### Variants on Sotah 9:4:7
@@ -13055,7 +13055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:7)
 
 
-**מכות**| ד מכות [היו לו].
+**מכות** | ד מכות [היו לו].
 
 
 ###### Variants on Sotah 9:4:8
@@ -13063,7 +13063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:8)
 
 
-**מכותיו**| ד [שלמו עשר] מכותיו.
+**מכותיו** | ד [שלמו עשר] מכותיו.
 
 
 ###### Variants on Sotah 9:4:9
@@ -13071,7 +13071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:9)
 
 
-**וכו'**| ד ח'.
+**וכו'** | ד ח'.
 
 
 ###### Variants on Sotah 9:4:10
@@ -13079,7 +13079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:10)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 9:4:11
@@ -13087,7 +13087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:11)
 
 
-**ותיבב**| ד וגו'.
+**ותיבב** | ד וגו'.
 
 
 ###### Variants on Sotah 9:4:12
@@ -13095,7 +13095,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:12)
 
 
-**חכמות שרותיה**| ד חכמים שרותי'.
+**חכמות שרותיה** | ד חכמים שרותי'.
 
 
 ###### Variants on Sotah 9:4:13
@@ -13103,7 +13103,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:4:13)
 
 
-**שלל.... וכלותיו**| ד וגומר.
+**שלל.... וכלותיו** | ד וגומר.
 
 
 
@@ -13123,7 +13123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:2)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 9:5:3
@@ -13131,7 +13131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:3)
 
 
-**מיכה**| פ מיכיה.
+**מיכה** | פ מיכיה.
 
 
 ###### Variants on Sotah 9:5:4
@@ -13139,7 +13139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:4)
 
 
-**המורשתי**| ד המורשתו.
+**המורשתי** | ד המורשתו.
 
 
 ###### Variants on Sotah 9:5:5
@@ -13147,7 +13147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:5)
 
 
-**היה**| ד הי'.
+**היה** | ד הי'.
 
 
 ###### Variants on Sotah 9:5:6
@@ -13155,7 +13155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:6)
 
 
-**נביא**| פ ד נבא.
+**נביא** | פ ד נבא.
 
 
 ###### Variants on Sotah 9:5:7
@@ -13163,7 +13163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:7)
 
 
-**חזקיה**| פ חזקיהו.
+**חזקיה** | פ חזקיהו.
 
 
 ###### Variants on Sotah 9:5:8
@@ -13171,7 +13171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:8)
 
 
-**יהודה לאמר**| ד יהו' לאמ'.
+**יהודה לאמר** | ד יהו' לאמ'.
 
 
 ###### Variants on Sotah 9:5:9
@@ -13179,7 +13179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:9)
 
 
-**וירושלם**| פ וירושלים.
+**וירושלם** | פ וירושלים.
 
 
 ###### Variants on Sotah 9:5:10
@@ -13187,7 +13187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:10)
 
 
-**עיים**| ד עים.
+**עיים** | ד עים.
 
 
 ###### Variants on Sotah 9:5:11
@@ -13195,7 +13195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:11)
 
 
-**לבהמות**| פ ד לבמות.
+**לבהמות** | פ ד לבמות.
 
 
 ###### Variants on Sotah 9:5:12
@@ -13203,7 +13203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:12)
 
 
-**המיתהו**| פ המתהו ד המיתוהו.
+**המיתהו** | פ המתהו ד המיתוהו.
 
 
 ###### Variants on Sotah 9:5:13
@@ -13211,7 +13211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:13)
 
 
-**חזקיהו**| ד חזקי'.
+**חזקיהו** | ד חזקי'.
 
 
 ###### Variants on Sotah 9:5:14
@@ -13219,7 +13219,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:14)
 
 
-**יהודה (ב"פ)**| ד יהוד'.
+**יהודה (ב"פ)** | ד יהוד'.
 
 
 ###### Variants on Sotah 9:5:15
@@ -13227,7 +13227,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:15)
 
 
-**הלא**| ד אלא.
+**הלא** | ד אלא.
 
 
 ###### Variants on Sotah 9:5:16
@@ -13235,7 +13235,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:16)
 
 
-**ה'**| ד מ'.
+**ה'** | ד מ'.
 
 
 ###### Variants on Sotah 9:5:17
@@ -13243,7 +13243,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:17)
 
 
-**על**| פ אל.
+**על** | פ אל.
 
 
 ###### Variants on Sotah 9:5:18
@@ -13251,7 +13251,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:18)
 
 
-**עליהם**| ד עליהן.
+**עליהם** | ד עליהן.
 
 
 ###### Variants on Sotah 9:5:19
@@ -13259,7 +13259,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:19)
 
 
-**עש'**| ד עושים.
+**עש'** | ד עושים.
 
 
 ###### Variants on Sotah 9:5:20
@@ -13267,7 +13267,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:20)
 
 
-**רעה**| ד ח'.
+**רעה** | ד ח'.
 
 
 ###### Variants on Sotah 9:5:21
@@ -13275,7 +13275,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:21)
 
 
-**גדו'**| ד גדולה.
+**גדו'** | ד גדולה.
 
 
 ###### Variants on Sotah 9:5:22
@@ -13283,7 +13283,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:22)
 
 
-**נפ'**| ד נפשותינו.
+**נפ'** | ד נפשותינו.
 
 
 ###### Variants on Sotah 9:5:23
@@ -13291,7 +13291,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:23)
 
 
-**אמרו כשרים**| ד אומ' כשרי' ב אמרו [רשעים] כשרים (ונמחק המוסגר ע"י נקודות).
+**אמרו כשרים** | ד אומ' כשרי' ב אמרו [רשעים] כשרים (ונמחק המוסגר ע"י נקודות).
 
 
 ###### Variants on Sotah 9:5:24
@@ -13299,7 +13299,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:24)
 
 
-**ויתנבא**| פ וינבא.
+**ויתנבא** | פ וינבא.
 
 
 ###### Variants on Sotah 9:5:25
@@ -13307,7 +13307,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:25)
 
 
-**העולם הזה**| פ העיר הזאת. ד ח'.
+**העולם הזה** | פ העיר הזאת. ד ח'.
 
 
 ###### Variants on Sotah 9:5:26
@@ -13315,7 +13315,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:26)
 
 
-**ועל הא' הז'**| ד על הארץ הזאת [ועל העיר הזאת] פ על העיר הזאת ועל הארץ הזאת.
+**ועל הא' הז'** | ד על הארץ הזאת [ועל העיר הזאת] פ על העיר הזאת ועל הארץ הזאת.
 
 
 ###### Variants on Sotah 9:5:27
@@ -13323,7 +13323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:27)
 
 
-**המלך**| פ ד המלך [יהויקם] (ד יהויקים).
+**המלך** | פ ד המלך [יהויקם] (ד יהויקים).
 
 
 ###### Variants on Sotah 9:5:28
@@ -13331,7 +13331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:28)
 
 
-**גבו'**| ד גבוריו.
+**גבו'** | ד גבוריו.
 
 
 ###### Variants on Sotah 9:5:29
@@ -13339,7 +13339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:29)
 
 
-**השרים**| ד השער.
+**השרים** | ד השער.
 
 
 ###### Variants on Sotah 9:5:30
@@ -13347,7 +13347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:30)
 
 
-**דבר'**| ד דבריו.
+**דבר'** | ד דבריו.
 
 
 ###### Variants on Sotah 9:5:31
@@ -13355,7 +13355,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:31)
 
 
-**המ'**| פ ד המלך [המיתו].
+**המ'** | פ ד המלך [המיתו].
 
 
 ###### Variants on Sotah 9:5:32
@@ -13363,7 +13363,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:32)
 
 
-**ויירא**| פ וירא.
+**ויירא** | פ וירא.
 
 
 ###### Variants on Sotah 9:5:33
@@ -13371,7 +13371,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:33)
 
 
-**המלך**| פ ד המלך [יהויקים].
+**המלך** | פ ד המלך [יהויקים].
 
 
 ###### Variants on Sotah 9:5:34
@@ -13379,7 +13379,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:34)
 
 
-**את אלנתן**| ד אל נתן.
+**את אלנתן** | ד אל נתן.
 
 
 ###### Variants on Sotah 9:5:35
@@ -13387,7 +13387,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:35](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:35)
 
 
-**ויביאוהו**| פ ויבאהו.
+**ויביאוהו** | פ ויבאהו.
 
 
 ###### Variants on Sotah 9:5:36
@@ -13395,7 +13395,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:36](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:36)
 
 
-**המלך**| פ ד המלך [יהויקים].
+**המלך** | פ ד המלך [יהויקים].
 
 
 ###### Variants on Sotah 9:5:37
@@ -13403,7 +13403,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:37](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:37)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 9:5:38
@@ -13411,7 +13411,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:38](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:38)
 
 
-**אחיקם**| ד אחיק'.
+**אחיקם** | ד אחיק'.
 
 
 ###### Variants on Sotah 9:5:39
@@ -13419,7 +13419,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:39](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:39)
 
 
-**היתה**| ד הית'.
+**היתה** | ד הית'.
 
 
 ###### Variants on Sotah 9:5:40
@@ -13427,7 +13427,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:40](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:40)
 
 
-**אותו**| פ אתו.
+**אותו** | פ אתו.
 
 
 ###### Variants on Sotah 9:5:41
@@ -13435,7 +13435,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:41](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:41)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Sotah 9:5:42
@@ -13443,7 +13443,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:42](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:5:42)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 
@@ -13463,7 +13463,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:2)
 
 
-**נינוה**| ד ננוה.
+**נינוה** | ד ננוה.
 
 
 ###### Variants on Sotah 9:6:3
@@ -13471,7 +13471,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:3)
 
 
-**האלקושי**| פ האלקשי.
+**האלקושי** | פ האלקשי.
 
 
 ###### Variants on Sotah 9:6:4
@@ -13479,7 +13479,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:4)
 
 
-**ונוקם**| פ. ונקם.
+**ונוקם** | פ. ונקם.
 
 
 ###### Variants on Sotah 9:6:5
@@ -13487,7 +13487,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:5)
 
 
-**נוקם**| פ נקם.
+**נוקם** | פ נקם.
 
 
 ###### Variants on Sotah 9:6:6
@@ -13495,7 +13495,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:6)
 
 
-**ה' וגו'**| ד וגומר.
+**ה' וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 9:6:7
@@ -13503,7 +13503,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:7)
 
 
-**וגדל**| פ וגדול.
+**וגדל** | פ וגדול.
 
 
 ###### Variants on Sotah 9:6:8
@@ -13511,7 +13511,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:8)
 
 
-**וגו' (ב"פ)**| ד וגומר.
+**וגו' (ב"פ)** | ד וגומר.
 
 
 ###### Variants on Sotah 9:6:9
@@ -13519,7 +13519,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:9)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Sotah 9:6:10
@@ -13527,7 +13527,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:6:10)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 
@@ -13547,7 +13547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 9:7:3
@@ -13555,7 +13555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:3)
 
 
-**לדוד**| ד לדויד.
+**לדוד** | ד לדויד.
 
 
 ###### Variants on Sotah 9:7:4
@@ -13563,7 +13563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:4)
 
 
-**עליות**| פ עולת ד עולו'.
+**עליות** | פ עולת ד עולו'.
 
 
 ###### Variants on Sotah 9:7:5
@@ -13571,7 +13571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:5)
 
 
-**זורו**| פ זרו.
+**זורו** | פ זרו.
 
 
 ###### Variants on Sotah 9:7:6
@@ -13579,7 +13579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:6)
 
 
-**עירובי**| ד ערובי.
+**עירובי** | ד ערובי.
 
 
 ###### Variants on Sotah 9:7:7
@@ -13587,7 +13587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:7)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Sotah 9:7:8
@@ -13595,7 +13595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:7:8)
 
 
-**אמ'**| ד הוא אמ'.
+**אמ'** | ד הוא אמ'.
 
 
 
@@ -13616,7 +13616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:8:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 9:8:3
@@ -13624,7 +13624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/9:8:3)
 
 
-**לבך**| ד לבך [וגומ'].
+**לבך** | ד לבך [וגומ'].
 
 
 
@@ -13647,7 +13647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:2)
 
 
-**ופורענות**| ד ופורענו'.
+**ופורענות** | ד ופורענו'.
 
 
 ###### Variants on Sotah 10:1:3
@@ -13655,7 +13655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:3)
 
 
-**וכשנפטרין**| ד וכשנפטרי'.
+**וכשנפטרין** | ד וכשנפטרי'.
 
 
 ###### Variants on Sotah 10:1:4
@@ -13663,7 +13663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:4)
 
 
-**העולם פורענות**| ד העול' פורענו'.
+**העולם פורענות** | ד העול' פורענו'.
 
 
 ###### Variants on Sotah 10:1:5
@@ -13671,7 +13671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:1:5)
 
 
-**מסתלקת**| ד מסתלק'.
+**מסתלקת** | ד מסתלק'.
 
 
 
@@ -13691,7 +13691,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:2)
 
 
-**שהרשעים**| ד שהרשעי'.
+**שהרשעים** | ד שהרשעי'.
 
 
 ###### Variants on Sotah 10:2:3
@@ -13699,7 +13699,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:3)
 
 
-**וכשמסתלקין**| ד כשמסתלקין.
+**וכשמסתלקין** | ד כשמסתלקין.
 
 
 ###### Variants on Sotah 10:2:4
@@ -13707,7 +13707,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:4)
 
 
-**טובה**| ד טוב'.
+**טובה** | ד טוב'.
 
 
 ###### Variants on Sotah 10:2:5
@@ -13715,7 +13715,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:5)
 
 
-**ופורענות**| ד ופורענו'.
+**ופורענות** | ד ופורענו'.
 
 
 ###### Variants on Sotah 10:2:6
@@ -13723,7 +13723,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:6)
 
 
-**שכשהצדיקים**| ד שכשהצדיקין.
+**שכשהצדיקים** | ד שכשהצדיקין.
 
 
 ###### Variants on Sotah 10:2:7
@@ -13731,7 +13731,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:7)
 
 
-**טובה**| ד טוב'.
+**טובה** | ד טוב'.
 
 
 ###### Variants on Sotah 10:2:8
@@ -13739,7 +13739,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:8)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 10:2:9
@@ -13747,7 +13747,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:9)
 
 
-**וגו'**| ד ממעשנו [וגומר].
+**וגו'** | ד ממעשנו [וגומר].
 
 
 ###### Variants on Sotah 10:2:10
@@ -13755,7 +13755,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:10)
 
 
-**כשנפטרין**| ד שכשנפטרין.
+**כשנפטרין** | ד שכשנפטרין.
 
 
 ###### Variants on Sotah 10:2:11
@@ -13763,7 +13763,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:11)
 
 
-**פורענות**| ד פורענו'.
+**פורענות** | ד פורענו'.
 
 
 ###### Variants on Sotah 10:2:12
@@ -13771,7 +13771,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:12)
 
 
-**שנ'**| ד שנ' [הצדיק אבד].
+**שנ'** | ד שנ' [הצדיק אבד].
 
 
 ###### Variants on Sotah 10:2:13
@@ -13779,7 +13779,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:13)
 
 
-**ואומ'**| ד ואומר.
+**ואומ'** | ד ואומר.
 
 
 ###### Variants on Sotah 10:2:14
@@ -13787,7 +13787,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:14)
 
 
-**יבא**| פ ד יבוא.
+**יבא** | פ ד יבוא.
 
 
 ###### Variants on Sotah 10:2:15
@@ -13795,7 +13795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:15)
 
 
-**משכבותם**| כ"ה פ. ב משכתם. ד ח'.
+**משכבותם** | כ"ה פ. ב משכתם. ד ח'.
 
 
 ###### Variants on Sotah 10:2:16
@@ -13803,7 +13803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:16)
 
 
-**ואתם**| ד ואת'.
+**ואתם** | ד ואת'.
 
 
 ###### Variants on Sotah 10:2:17
@@ -13811,7 +13811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:17)
 
 
-**וגו'**| ד [זרע מנאף] וגו'.
+**וגו'** | ד [זרע מנאף] וגו'.
 
 
 ###### Variants on Sotah 10:2:18
@@ -13819,7 +13819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:18)
 
 
-**שכהרשעים באין לעולם פורענות**| ד שכשהרשעים באי' לעול' פורענו'.
+**שכהרשעים באין לעולם פורענות** | ד שכשהרשעים באי' לעול' פורענו'.
 
 
 ###### Variants on Sotah 10:2:19
@@ -13827,7 +13827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:19)
 
 
-**מסתלקת מן העולם**| ד מסתלק' מהעול'.
+**מסתלקת מן העולם** | ד מסתלק' מהעול'.
 
 
 ###### Variants on Sotah 10:2:20
@@ -13835,7 +13835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:20)
 
 
-**וגו' ומניין**| ד ומני'.
+**וגו' ומניין** | ד ומני'.
 
 
 ###### Variants on Sotah 10:2:21
@@ -13843,7 +13843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:21)
 
 
-**שכשמסתלק**| ד שכשמסתלקי'.
+**שכשמסתלק** | ד שכשמסתלקי'.
 
 
 ###### Variants on Sotah 10:2:22
@@ -13851,7 +13851,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:22)
 
 
-**העולם טובה**| ד העול' טוב.
+**העולם טובה** | ד העול' טוב.
 
 
 ###### Variants on Sotah 10:2:23
@@ -13859,7 +13859,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:23)
 
 
-**לעולם ופורענות**| ד לעול' ופורענו'.
+**לעולם ופורענות** | ד לעול' ופורענו'.
 
 
 ###### Variants on Sotah 10:2:24
@@ -13867,7 +13867,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:24)
 
 
-**ובאבד**| ד ובאבוד.
+**ובאבד** | ד ובאבוד.
 
 
 ###### Variants on Sotah 10:2:25
@@ -13875,7 +13875,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:25)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 ###### Variants on Sotah 10:2:26
@@ -13883,7 +13883,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:26)
 
 
-**מחרון**| ד מחרו'.
+**מחרון** | ד מחרו'.
 
 
 ###### Variants on Sotah 10:2:27
@@ -13891,7 +13891,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:2:27)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -13911,7 +13911,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:2)
 
 
-**שהרשעים**| ד שהרשעי'.
+**שהרשעים** | ד שהרשעי'.
 
 
 ###### Variants on Sotah 10:3:3
@@ -13919,7 +13919,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:3)
 
 
-**פורענות**| ד ח'.
+**פורענות** | ד ח'.
 
 
 ###### Variants on Sotah 10:3:4
@@ -13927,7 +13927,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:4)
 
 
-**וחרון**| ד חרון.
+**וחרון** | ד חרון.
 
 
 ###### Variants on Sotah 10:3:5
@@ -13935,7 +13935,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:5)
 
 
-**בחייהם**| ד בחייהן.
+**בחייהם** | ד בחייהן.
 
 
 ###### Variants on Sotah 10:3:6
@@ -13943,7 +13943,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:6)
 
 
-**במיתה שנ'**| ד במית' שנאמר.
+**במיתה שנ'** | ד במית' שנאמר.
 
 
 ###### Variants on Sotah 10:3:7
@@ -13951,7 +13951,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:7)
 
 
-**וגו' מה**| ד וגומר ומה.
+**וגו' מה** | ד וגומר ומה.
 
 
 ###### Variants on Sotah 10:3:8
@@ -13959,7 +13959,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:8)
 
 
-**אילו שבעת הימים אילו**| ד שבעת ימי' הללו אלו.
+**אילו שבעת הימים אילו** | ד שבעת ימי' הללו אלו.
 
 
 ###### Variants on Sotah 10:3:9
@@ -13967,7 +13967,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:9)
 
 
-**מלבוא**| ד מלבו'.
+**מלבוא** | ד מלבו'.
 
 
 ###### Variants on Sotah 10:3:10
@@ -13975,7 +13975,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:3:10)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 
@@ -13995,7 +13995,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:2)
 
 
-**הימים**| ד ימים.
+**הימים** | ד ימים.
 
 
 ###### Variants on Sotah 10:4:3
@@ -14003,7 +14003,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:3)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 10:4:4
@@ -14011,7 +14011,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:4)
 
 
-**מלמד**| ד [מה טיבן של שבעת ימים הללו] מלמד.
+**מלמד** | ד [מה טיבן של שבעת ימים הללו] מלמד.
 
 
 ###### Variants on Sotah 10:4:5
@@ -14019,7 +14019,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:5)
 
 
-**המקום**| ד המקו'.
+**המקום** | ד המקו'.
 
 
 ###### Variants on Sotah 10:4:6
@@ -14027,7 +14027,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:6)
 
 
-**במזרח**| ד במערב.
+**במזרח** | ד במערב.
 
 
 ###### Variants on Sotah 10:4:7
@@ -14035,7 +14035,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:4:7)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 
@@ -14055,7 +14055,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:2)
 
 
-**דבר אחר**| ד ד"א [מה טיבן של שבעת הימים הללו].
+**דבר אחר** | ד ד"א [מה טיבן של שבעת הימים הללו].
 
 
 ###### Variants on Sotah 10:5:3
@@ -14063,7 +14063,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:3)
 
 
-**המקום**| ד המקום [שבעת ימי'].
+**המקום** | ד המקום [שבעת ימי'].
 
 
 ###### Variants on Sotah 10:5:4
@@ -14071,7 +14071,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:4)
 
 
-**הבא**| ד ח'.
+**הבא** | ד ח'.
 
 
 ###### Variants on Sotah 10:5:5
@@ -14079,7 +14079,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:5)
 
 
-**דברו**| ד ויכירו.
+**דברו** | ד ויכירו.
 
 
 ###### Variants on Sotah 10:5:6
@@ -14087,7 +14087,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:5:6)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 
@@ -14107,7 +14107,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:2)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 10:6:3
@@ -14115,7 +14115,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:3)
 
 
-**בארץ**| ד ח'.
+**בארץ** | ד ח'.
 
 
 ###### Variants on Sotah 10:6:4
@@ -14123,7 +14123,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:4)
 
 
-**מהו**| ד מה הוא.
+**מהו** | ד מה הוא.
 
 
 ###### Variants on Sotah 10:6:5
@@ -14131,7 +14131,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:5)
 
 
-**הבארות**| פ הבארת ד הבארות [אשר חפרו].
+**הבארות** | פ הבארת ד הבארות [אשר חפרו].
 
 
 ###### Variants on Sotah 10:6:6
@@ -14139,7 +14139,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:6)
 
 
-**אמרו**| ד ואמרו.
+**אמרו** | ד ואמרו.
 
 
 ###### Variants on Sotah 10:6:7
@@ -14147,7 +14147,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:7)
 
 
-**נובעות**| ד נובעו'.
+**נובעות** | ד נובעו'.
 
 
 ###### Variants on Sotah 10:6:8
@@ -14155,7 +14155,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:8)
 
 
-**אינן**| ד אינה.
+**אינן** | ד אינה.
 
 
 ###### Variants on Sotah 10:6:9
@@ -14163,7 +14163,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:9)
 
 
-**תקלה**| ד תקלה [לנו].
+**תקלה** | ד תקלה [לנו].
 
 
 ###### Variants on Sotah 10:6:10
@@ -14171,7 +14171,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:10)
 
 
-**וסתמום**| ד וסתמו'.
+**וסתמום** | ד וסתמו'.
 
 
 ###### Variants on Sotah 10:6:11
@@ -14179,7 +14179,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:11)
 
 
-**בארות נובעות**| ד בארו' נובעו'.
+**בארות נובעות** | ד בארו' נובעו'.
 
 
 ###### Variants on Sotah 10:6:12
@@ -14187,7 +14187,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:12)
 
 
-**ויחפר**| ד ויחפור.
+**ויחפר** | ד ויחפור.
 
 
 ###### Variants on Sotah 10:6:13
@@ -14195,7 +14195,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:13)
 
 
-**בארות**| פ בארת.
+**בארות** | פ בארת.
 
 
 ###### Variants on Sotah 10:6:14
@@ -14203,7 +14203,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:14)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 10:6:15
@@ -14211,7 +14211,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:6:15)
 
 
-**יצחק בנחל**| ד וגומר [כל זמן שהיה יצחק קיים היתה ברכה לזרע שנאמר ויזרע יצחק בארץ ההיא וגומ'].
+**יצחק בנחל** | ד וגומר [כל זמן שהיה יצחק קיים היתה ברכה לזרע שנאמר ויזרע יצחק בארץ ההיא וגומ'].
 
 
 
@@ -14231,7 +14231,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:2)
 
 
-**כי מעט**| ד כמעט.
+**כי מעט** | ד כמעט.
 
 
 ###### Variants on Sotah 10:7:3
@@ -14239,7 +14239,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:3)
 
 
-**ויפרץ**| ד ויפרוץ.
+**ויפרץ** | ד ויפרוץ.
 
 
 ###### Variants on Sotah 10:7:4
@@ -14247,7 +14247,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:4)
 
 
-**לרוב**| פ לרב.
+**לרוב** | פ לרב.
 
 
 ###### Variants on Sotah 10:7:5
@@ -14255,7 +14255,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:5)
 
 
-**אותך**| פ אתך.
+**אותך** | פ אתך.
 
 
 ###### Variants on Sotah 10:7:6
@@ -14263,7 +14263,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:6)
 
 
-**משירד**| ד מי שירד.
+**משירד** | ד מי שירד.
 
 
 ###### Variants on Sotah 10:7:7
@@ -14271,7 +14271,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:7)
 
 
-**או'**| ד אומ'.
+**או'** | ד אומ'.
 
 
 ###### Variants on Sotah 10:7:8
@@ -14279,7 +14279,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:8)
 
 
-**ויפרוץ לרוב**| פ ויפרץ לרב.
+**ויפרוץ לרוב** | פ ויפרץ לרב.
 
 
 ###### Variants on Sotah 10:7:9
@@ -14287,7 +14287,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:9)
 
 
-**אותך**| פ אתך.
+**אותך** | פ אתך.
 
 
 ###### Variants on Sotah 10:7:10
@@ -14295,7 +14295,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:10)
 
 
-**ואומ'**| ד ואומר.
+**ואומ'** | ד ואומר.
 
 
 ###### Variants on Sotah 10:7:11
@@ -14303,7 +14303,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:7:11)
 
 
-**בגללך**| ד וגומר.
+**בגללך** | ד וגומר.
 
 
 
@@ -14323,7 +14323,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:2)
 
 
-**למצרים**| ד למצרי'.
+**למצרים** | ד למצרי'.
 
 
 ###### Variants on Sotah 10:8:3
@@ -14331,7 +14331,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:3)
 
 
-**פוטיפר**| ד פוטיפ'.
+**פוטיפר** | ד פוטיפ'.
 
 
 ###### Variants on Sotah 10:8:4
@@ -14339,7 +14339,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 10:8:5
@@ -14347,7 +14347,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:8:5)
 
 
-**בית**| ד בי'.
+**בית** | ד בי'.
 
 
 
@@ -14367,7 +14367,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:2)
 
 
-**שנ'**| ד שנאמ'.
+**שנ'** | ד שנאמ'.
 
 
 ###### Variants on Sotah 10:9:3
@@ -14375,7 +14375,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:3)
 
 
-**וגו'**| ד [בקרב הארץ] וגומר.
+**וגו'** | ד [בקרב הארץ] וגומר.
 
 
 ###### Variants on Sotah 10:9:4
@@ -14383,7 +14383,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 10:9:5
@@ -14391,7 +14391,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:5)
 
 
-**אמ' ר' יוסה**| ד אמר רבי יוסי.
+**אמ' ר' יוסה** | ד אמר רבי יוסי.
 
 
 ###### Variants on Sotah 10:9:6
@@ -14399,7 +14399,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:6)
 
 
-**היה רעב**| ד חזר הרעב.
+**היה רעב** | ד חזר הרעב.
 
 
 ###### Variants on Sotah 10:9:7
@@ -14407,7 +14407,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:7)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 10:9:8
@@ -14415,7 +14415,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:8)
 
 
-**טפכם נאמ'**| ד טפכם [וגומר] נאמר.
+**טפכם נאמ'** | ד טפכם [וגומר] נאמר.
 
 
 ###### Variants on Sotah 10:9:9
@@ -14423,7 +14423,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:9)
 
 
-**כלכול (ב"פ)**| ד כילכול.
+**כלכול (ב"פ)** | ד כילכול.
 
 
 ###### Variants on Sotah 10:9:10
@@ -14431,7 +14431,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:10)
 
 
-**כלכול1**| ד כילכול.
+**כלכול1** | ד כילכול.
 
 
 ###### Variants on Sotah 10:9:11
@@ -14439,7 +14439,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:9:11)
 
 
-**האמור כאן... האמור להלן**| ד האמור להלן.... האמו' כאן.
+**האמור כאן... האמור להלן** | ד האמור להלן.... האמו' כאן.
 
 
 
@@ -14460,7 +14460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:2)
 
 
-**שהיה**| ד שהי'.
+**שהיה** | ד שהי'.
 
 
 ###### Variants on Sotah 10:10:3
@@ -14468,7 +14468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:3)
 
 
-**[שבטים]**| הושלם ע"פ ד. ב ח'.
+**[שבטים]** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 10:10:4
@@ -14476,7 +14476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:4)
 
 
-**קיימין**| ד ח'.
+**קיימין** | ד ח'.
 
 
 ###### Variants on Sotah 10:10:5
@@ -14484,7 +14484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:5)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 10:10:6
@@ -14492,7 +14492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:6)
 
 
-**וישרצו**| ד וישרצו [וגומר].
+**וישרצו** | ד וישרצו [וגומר].
 
 
 ###### Variants on Sotah 10:10:7
@@ -14500,7 +14500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:7)
 
 
-**יוסף**| ד ח'.
+**יוסף** | ד ח'.
 
 
 ###### Variants on Sotah 10:10:8
@@ -14508,7 +14508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 10:10:9
@@ -14516,7 +14516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:9)
 
 
-**וגו' (ג"פ)**| ד וגומר... וגומ'... וגומר.
+**וגו' (ג"פ)** | ד וגומר... וגומ'... וגומר.
 
 
 ###### Variants on Sotah 10:10:10
@@ -14524,7 +14524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/10:10:10)
 
 
-**וגו']**| ד וגומר.
+**וגו']** | ד וגומר.
 
 
 
@@ -14547,7 +14547,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:2)
 
 
-**קיימת**| ד קיימ'.
+**קיימת** | ד קיימ'.
 
 
 ###### Variants on Sotah 11:1:3
@@ -14555,7 +14555,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:3)
 
 
-**מספקת**| ד מספק.
+**מספקת** | ד מספק.
 
 
 ###### Variants on Sotah 11:1:4
@@ -14563,7 +14563,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:4)
 
 
-**ישראל**| ד ישר'.
+**ישראל** | ד ישר'.
 
 
 ###### Variants on Sotah 11:1:5
@@ -14571,7 +14571,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:5)
 
 
-**מרים**| ד מרים [וגומר].
+**מרים** | ד מרים [וגומר].
 
 
 ###### Variants on Sotah 11:1:6
@@ -14579,7 +14579,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:6)
 
 
-**יושב**| פ ישב.
+**יושב** | פ ישב.
 
 
 ###### Variants on Sotah 11:1:7
@@ -14587,7 +14587,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:7)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 11:1:8
@@ -14595,7 +14595,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:8)
 
 
-**ונלחם**| ד ונלח'.
+**ונלחם** | ד ונלח'.
 
 
 ###### Variants on Sotah 11:1:9
@@ -14603,7 +14603,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:1:9)
 
 
-**שלהן**| ד שלהם.
+**שלהן** | ד שלהם.
 
 
 
@@ -14623,7 +14623,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:2)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Sotah 11:2:3
@@ -14631,7 +14631,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:2:4
@@ -14639,7 +14639,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:4)
 
 
-**וישבות**| פ וישבת.
+**וישבות** | פ וישבת.
 
 
 ###### Variants on Sotah 11:2:5
@@ -14647,7 +14647,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:5)
 
 
-**ממחרת**| ד ממחר'.
+**ממחרת** | ד ממחר'.
 
 
 ###### Variants on Sotah 11:2:6
@@ -14655,7 +14655,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:6)
 
 
-**שהיה המן**| ד שהמן הי'.
+**שהיה המן** | ד שהמן הי'.
 
 
 ###### Variants on Sotah 11:2:7
@@ -14663,7 +14663,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:7)
 
 
-**שמהמן**| ד שמן המן.
+**שמהמן** | ד שמן המן.
 
 
 ###### Variants on Sotah 11:2:8
@@ -14671,7 +14671,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:8)
 
 
-**בו**| ד ח'.
+**בו** | ד ח'.
 
 
 ###### Variants on Sotah 11:2:9
@@ -14679,7 +14679,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:9)
 
 
-**ממנו**| ד הימנו.
+**ממנו** | ד הימנו.
 
 
 ###### Variants on Sotah 11:2:10
@@ -14687,7 +14687,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:10)
 
 
-**עד**| ד ועד.
+**עד** | ד ועד.
 
 
 ###### Variants on Sotah 11:2:11
@@ -14695,7 +14695,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:11)
 
 
-**ותשעה**| ד וט'.
+**ותשעה** | ד וט'.
 
 
 ###### Variants on Sotah 11:2:12
@@ -14703,7 +14703,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:12)
 
 
-**והקריבו**| ד עד שהקריבו.
+**והקריבו** | ד עד שהקריבו.
 
 
 ###### Variants on Sotah 11:2:13
@@ -14711,7 +14711,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:13)
 
 
-**אכלו**| ד אכול.
+**אכלו** | ד אכול.
 
 
 ###### Variants on Sotah 11:2:14
@@ -14719,7 +14719,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:14)
 
 
-**באם**| ד בואם.
+**באם** | ד בואם.
 
 
 ###### Variants on Sotah 11:2:15
@@ -14727,7 +14727,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:15)
 
 
-**ת"ל (ב"פ)**| ד תלמוד לומר.
+**ת"ל (ב"פ)** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 11:2:16
@@ -14735,7 +14735,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:16)
 
 
-**באם (ב"פ)**| ד בואם.
+**באם (ב"פ)** | ד בואם.
 
 
 ###### Variants on Sotah 11:2:17
@@ -14743,7 +14743,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:17)
 
 
-**משבעה**| ד משבע'.
+**משבעה** | ד משבע'.
 
 
 ###### Variants on Sotah 11:2:18
@@ -14751,7 +14751,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:18)
 
 
-**עד**| ד ועד.
+**עד** | ד ועד.
 
 
 ###### Variants on Sotah 11:2:19
@@ -14759,7 +14759,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:19)
 
 
-**בניסן שלשים ותשעה**| ד בניס' שלשי' ותשע'.
+**בניסן שלשים ותשעה** | ד בניס' שלשי' ותשע'.
 
 
 ###### Variants on Sotah 11:2:20
@@ -14767,7 +14767,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:20)
 
 
-**שאילו**| ד ח'.
+**שאילו** | ד ח'.
 
 
 ###### Variants on Sotah 11:2:21
@@ -14775,7 +14775,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:2:21)
 
 
-**לא2**| ד ולא.
+**לא2** | ד ולא.
 
 
 
@@ -14795,7 +14795,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:2)
 
 
-**ר' לעזר**| ד רבי אלעזר.
+**ר' לעזר** | ד רבי אלעזר.
 
 
 ###### Variants on Sotah 11:3:3
@@ -14803,7 +14803,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:3:4
@@ -14811,7 +14811,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:4)
 
 
-**שאמ'**| ד שאמר.
+**שאמ'** | ד שאמר.
 
 
 ###### Variants on Sotah 11:3:5
@@ -14819,7 +14819,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:5)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 11:3:6
@@ -14827,7 +14827,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:6)
 
 
-**אם**| ד [אמר לו] אם.
+**אם** | ד [אמר לו] אם.
 
 
 ###### Variants on Sotah 11:3:7
@@ -14835,7 +14835,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:7)
 
 
-**להן**| ד להם.
+**להן** | ד להם.
 
 
 ###### Variants on Sotah 11:3:8
@@ -14843,7 +14843,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:3:8)
 
 
-**לישראל באדר**| ד לישר'.
+**לישראל באדר** | ד לישר'.
 
 
 
@@ -14864,7 +14864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:2)
 
 
-**בשבעה**| ד ובשבעה.
+**בשבעה** | ד ובשבעה.
 
 
 ###### Variants on Sotah 11:4:3
@@ -14872,7 +14872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 11:4:4
@@ -14880,7 +14880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:4)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 11:4:5
@@ -14888,7 +14888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:5)
 
 
-**ארבעי'**| ד ארבעים.
+**ארבעי'** | ד ארבעים.
 
 
 ###### Variants on Sotah 11:4:6
@@ -14896,7 +14896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:4:6)
 
 
-**חסירין**| ד חסרין.
+**חסירין** | ד חסרין.
 
 
 
@@ -14916,7 +14916,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:2)
 
 
-**ומניין**| ד ומנין.
+**ומניין** | ד ומנין.
 
 
 ###### Variants on Sotah 11:5:3
@@ -14924,7 +14924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 11:5:4
@@ -14932,7 +14932,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:4)
 
 
-**ועשרים**| ד ועשרי'.
+**ועשרים** | ד ועשרי'.
 
 
 ###### Variants on Sotah 11:5:5
@@ -14940,7 +14940,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:5)
 
 
-**ת"ל (ב"פ)**| ד תלמוד לומר.
+**ת"ל (ב"פ)** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 11:5:6
@@ -14948,7 +14948,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:6)
 
 
-**מה**| ד ומה.
+**מה** | ד ומה.
 
 
 ###### Variants on Sotah 11:5:7
@@ -14956,7 +14956,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:7)
 
 
-**שהיום**| ד [מלמד] שהיו'.
+**שהיום** | ד [מלמד] שהיו'.
 
 
 ###### Variants on Sotah 11:5:8
@@ -14964,7 +14964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:8)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 11:5:9
@@ -14972,7 +14972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:9)
 
 
-**מיום ליום מכונות**| ד מכוונות מיום ליום.
+**מיום ליום מכונות** | ד מכוונות מיום ליום.
 
 
 ###### Variants on Sotah 11:5:10
@@ -14980,7 +14980,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:10)
 
 
-**תלמו' לומ'**| ד תלמוד לומר.
+**תלמו' לומ'** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 11:5:11
@@ -14988,7 +14988,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:5:11)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 
@@ -15008,7 +15008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:2)
 
 
-**שבשבעה באדר**| ד שבשבע' באד'.
+**שבשבעה באדר** | ד שבשבע' באד'.
 
 
 ###### Variants on Sotah 11:6:3
@@ -15016,7 +15016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 11:6:4
@@ -15024,7 +15024,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:4)
 
 
-**בערבות**| ד מערבות.
+**בערבות** | ד מערבות.
 
 
 ###### Variants on Sotah 11:6:5
@@ -15032,7 +15032,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:5)
 
 
-**ואומ'**| ד וגומ'.
+**ואומ'** | ד וגומ'.
 
 
 ###### Variants on Sotah 11:6:6
@@ -15040,7 +15040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:6)
 
 
-**משה עבדי מת**| ד ח'.
+**משה עבדי מת** | ד ח'.
 
 
 ###### Variants on Sotah 11:6:7
@@ -15048,7 +15048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:7)
 
 
-**עבור**| פ עבר.
+**עבור** | פ עבר.
 
 
 ###### Variants on Sotah 11:6:8
@@ -15056,7 +15056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:8)
 
 
-**וגו'**| ד ונומר.
+**וגו'** | ד ונומר.
 
 
 ###### Variants on Sotah 11:6:9
@@ -15064,7 +15064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:9)
 
 
-**שוטרי**| פ שטרי.
+**שוטרי** | פ שטרי.
 
 
 ###### Variants on Sotah 11:6:10
@@ -15072,7 +15072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:10)
 
 
-**וצוו.... וגו'**| ד וגומר.
+**וצוו.... וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 11:6:11
@@ -15080,7 +15080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:11)
 
 
-**ואומ'**| ד ואומר.
+**ואומ'** | ד ואומר.
 
 
 ###### Variants on Sotah 11:6:12
@@ -15088,7 +15088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:12)
 
 
-**הראשון**| ד הראשון [וגומר].
+**הראשון** | ד הראשון [וגומר].
 
 
 ###### Variants on Sotah 11:6:13
@@ -15096,7 +15096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:6:13)
 
 
-**ואת**| ד ואתה.
+**ואת** | ד ואתה.
 
 
 
@@ -15116,7 +15116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:2)
 
 
-**ר' יוסה בר'**| ד רבי יוסי בר רבי.
+**ר' יוסה בר'** | ד רבי יוסי בר רבי.
 
 
 ###### Variants on Sotah 11:7:3
@@ -15124,7 +15124,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:7:4
@@ -15132,7 +15132,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:4)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 11:7:5
@@ -15140,7 +15140,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:5)
 
 
-**אהרן**| ד ואהרן.
+**אהרן** | ד ואהרן.
 
 
 ###### Variants on Sotah 11:7:6
@@ -15148,7 +15148,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:6)
 
 
-**עמוד הענן ומן ובאר**| ד באר ועמוד ענן ומן.
+**עמוד הענן ומן ובאר** | ד באר ועמוד ענן ומן.
 
 
 ###### Variants on Sotah 11:7:7
@@ -15156,7 +15156,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:7)
 
 
-**מרים**| ד מרי'.
+**מרים** | ד מרי'.
 
 
 ###### Variants on Sotah 11:7:8
@@ -15164,7 +15164,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:8)
 
 
-**בזכות**| ד בזכו'.
+**בזכות** | ד בזכו'.
 
 
 ###### Variants on Sotah 11:7:9
@@ -15172,7 +15172,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:9)
 
 
-**מרים**| ד מרי'.
+**מרים** | ד מרי'.
 
 
 ###### Variants on Sotah 11:7:10
@@ -15180,7 +15180,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:10)
 
 
-**בזכות**| ד בזכו'.
+**בזכות** | ד בזכו'.
 
 
 ###### Variants on Sotah 11:7:11
@@ -15188,7 +15188,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:11)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 11:7:12
@@ -15196,7 +15196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:12)
 
 
-**ואכחיד**| פ ואכחד.
+**ואכחיד** | פ ואכחד.
 
 
 ###### Variants on Sotah 11:7:13
@@ -15204,7 +15204,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:13)
 
 
-**שלשת**| פ ד שלשת [הרעים] (ד הרועים).
+**שלשת** | פ ד שלשת [הרעים] (ד הרועים).
 
 
 ###### Variants on Sotah 11:7:14
@@ -15212,7 +15212,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:7:14)
 
 
-**אחד**| ד אחד [וגומר].
+**אחד** | ד אחד [וגומר].
 
 
 
@@ -15244,7 +15244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:2)
 
 
-**קיימין**| ד קיימי'.
+**קיימין** | ד קיימי'.
 
 
 ###### Variants on Sotah 11:9:3
@@ -15252,7 +15252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:3)
 
 
-**הזיקו אומות**| ד הזיקן אומות [העולם].
+**הזיקו אומות** | ד הזיקן אומות [העולם].
 
 
 ###### Variants on Sotah 11:9:4
@@ -15260,7 +15260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:4)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 11:9:5
@@ -15268,7 +15268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:5)
 
 
-**הזקנים וגו'**| ד הזקני' אשר האריכו ימים אחרי יהושע.
+**הזקנים וגו'** | ד הזקני' אשר האריכו ימים אחרי יהושע.
 
 
 ###### Variants on Sotah 11:9:6
@@ -15276,7 +15276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:6)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:9:7
@@ -15284,7 +15284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:7)
 
 
-**שמונה**| פ שמנה.
+**שמונה** | פ שמנה.
 
 
 ###### Variants on Sotah 11:9:8
@@ -15292,7 +15292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:8)
 
 
-**כושן רשעתים**| ד רשעתי'.
+**כושן רשעתים** | ד רשעתי'.
 
 
 ###### Variants on Sotah 11:9:9
@@ -15300,7 +15300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:9)
 
 
-**רשעיות**| ד רשעות.
+**רשעיות** | ד רשעות.
 
 
 ###### Variants on Sotah 11:9:10
@@ -15308,7 +15308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:9:10)
 
 
-**אחת שנתעבד בהן**| ד אחד שנשתעבד בה'.
+**אחת שנתעבד בהן** | ד אחד שנשתעבד בה'.
 
 
 
@@ -15328,7 +15328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:2)
 
 
-**פלשתים**| ד [היו] פלשתים ב פלשתים [פלשתים].
+**פלשתים** | ד [היו] פלשתים ב פלשתים [פלשתים].
 
 
 ###### Variants on Sotah 11:10:3
@@ -15336,7 +15336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:3)
 
 
-**שנא'**| ד שנ'.
+**שנא'** | ד שנ'.
 
 
 ###### Variants on Sotah 11:10:4
@@ -15344,7 +15344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:4)
 
 
-**בפלשתים**| ד בפלישתי'.
+**בפלשתים** | ד בפלישתי'.
 
 
 ###### Variants on Sotah 11:10:5
@@ -15352,7 +15352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:5)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:10:6
@@ -15360,7 +15360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:6)
 
 
-**ויאספו**| פ ויקבצו.
+**ויאספו** | פ ויקבצו.
 
 
 ###### Variants on Sotah 11:10:7
@@ -15368,7 +15368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:10:7)
 
 
-**עם ישראל**| פ בישראל.
+**עם ישראל** | פ בישראל.
 
 
 
@@ -15388,7 +15388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:2)
 
 
-**כת'**| ד כתוב.
+**כת'** | ד כתוב.
 
 
 ###### Variants on Sotah 11:11:3
@@ -15396,7 +15396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:11:4
@@ -15404,7 +15404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:4)
 
 
-**וכת' אחד או'**| ד [וגו'] וכתיב.
+**וכת' אחד או'** | ד [וגו'] וכתיב.
 
 
 ###### Variants on Sotah 11:11:5
@@ -15412,7 +15412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:5)
 
 
-**שמואל**| ד שמואל [וגו'].
+**שמואל** | ד שמואל [וגו'].
 
 
 ###### Variants on Sotah 11:11:6
@@ -15420,7 +15420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:6)
 
 
-**לעניינו**| ד לענינו.
+**לעניינו** | ד לענינו.
 
 
 ###### Variants on Sotah 11:11:7
@@ -15428,7 +15428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:7)
 
 
-**ר' לעזר או'**| ד רבי אלעזר אומר.
+**ר' לעזר או'** | ד רבי אלעזר אומר.
 
 
 ###### Variants on Sotah 11:11:8
@@ -15436,7 +15436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:8)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:11:9
@@ -15444,7 +15444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:9)
 
 
-**ותאמר**| ד ותאמ'.
+**ותאמר** | ד ותאמ'.
 
 
 ###### Variants on Sotah 11:11:10
@@ -15452,7 +15452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:10)
 
 
-**איש עולה**| פ איש [זקן] עלה.
+**איש עולה** | פ איש [זקן] עלה.
 
 
 ###### Variants on Sotah 11:11:11
@@ -15460,7 +15460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:11)
 
 
-**היא**| ד ח'.
+**היא** | ד ח'.
 
 
 ###### Variants on Sotah 11:11:12
@@ -15468,7 +15468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:12)
 
 
-**ואומ'**| ד ואומר.
+**ואומ'** | ד ואומר.
 
 
 ###### Variants on Sotah 11:11:13
@@ -15476,7 +15476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:13)
 
 
-**ויספדו**| פ ד ויספרו [לו].
+**ויספדו** | פ ד ויספרו [לו].
 
 
 ###### Variants on Sotah 11:11:14
@@ -15484,7 +15484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:14)
 
 
-**ויקברוהו**| פ ויקברהו.
+**ויקברוהו** | פ ויקברהו.
 
 
 ###### Variants on Sotah 11:11:15
@@ -15492,7 +15492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:11:15)
 
 
-**לא היינו**| ד אין אנו.
+**לא היינו** | ד אין אנו.
 
 
 
@@ -15512,7 +15512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:12:3
@@ -15520,7 +15520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:3)
 
 
-**בצלצח היכן**| ד בצילצח היכא.
+**בצלצח היכן** | ד בצילצח היכא.
 
 
 ###### Variants on Sotah 11:12:4
@@ -15528,7 +15528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:4)
 
 
-**שנ'**| ד שנא'.
+**שנ'** | ד שנא'.
 
 
 ###### Variants on Sotah 11:12:5
@@ -15536,7 +15536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:12:5)
 
 
-**אלו**| ד אלא.
+**אלו** | ד אלא.
 
 
 
@@ -15556,7 +15556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:13:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:13:2)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:13:3
@@ -15564,7 +15564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:13:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:13:3)
 
 
-**יושב**| פ ישב.
+**יושב** | פ ישב.
 
 
 ###### Variants on Sotah 11:13:4
@@ -15572,7 +15572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:13:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:13:4)
 
 
-**אם2**| ד ואם.
+**אם2** | ד ואם.
 
 
 
@@ -15592,7 +15592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:2)
 
 
-**כיוצא**| ד כיוצ'.
+**כיוצא** | ד כיוצ'.
 
 
 ###### Variants on Sotah 11:14:3
@@ -15600,7 +15600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:3)
 
 
-**אומ'**| ד אומ [יסוב כל] (ונמחק המוסגר ע"י נקודות).
+**אומ'** | ד אומ [יסוב כל] (ונמחק המוסגר ע"י נקודות).
 
 
 ###### Variants on Sotah 11:14:4
@@ -15608,7 +15608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:4)
 
 
-**עומדות**| פ עמדות.
+**עומדות** | פ עמדות.
 
 
 ###### Variants on Sotah 11:14:5
@@ -15616,7 +15616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:5)
 
 
-**רגלינו**| ד רגלנו.
+**רגלינו** | ד רגלנו.
 
 
 ###### Variants on Sotah 11:14:6
@@ -15624,7 +15624,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:6)
 
 
-**רגלינו במלחמה**| ד רגלנו במלחמ'.
+**רגלינו במלחמה** | ד רגלנו במלחמ'.
 
 
 ###### Variants on Sotah 11:14:7
@@ -15632,7 +15632,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:14:7)
 
 
-**שיושבין**| ד שיושבי'.
+**שיושבין** | ד שיושבי'.
 
 
 
@@ -15652,7 +15652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:2)
 
 
-**כיוצא בדבר**| ד כיוצ' בדב'.
+**כיוצא בדבר** | ד כיוצ' בדב'.
 
 
 ###### Variants on Sotah 11:15:3
@@ -15660,7 +15660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:3)
 
 
-**בערבה**| פ כערבה ד כערב'.
+**בערבה** | פ כערבה ד כערב'.
 
 
 ###### Variants on Sotah 11:15:4
@@ -15668,7 +15668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:4)
 
 
-**רמון מקום**| ד ורמון מקו'.
+**רמון מקום** | ד ורמון מקו'.
 
 
 ###### Variants on Sotah 11:15:5
@@ -15676,7 +15676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:5)
 
 
-**וקסקסין**| ד וקפקסי'.
+**וקסקסין** | ד וקפקסי'.
 
 
 ###### Variants on Sotah 11:15:6
@@ -15684,7 +15684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:6)
 
 
-**ורמון עתידין להיות**| ד ורימון עתידו' להיו'.
+**ורמון עתידין להיות** | ד ורימון עתידו' להיו'.
 
 
 ###### Variants on Sotah 11:15:7
@@ -15692,7 +15692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:7)
 
 
-**ירושלם**| ד ירושלי'.
+**ירושלם** | ד ירושלי'.
 
 
 ###### Variants on Sotah 11:15:8
@@ -15700,7 +15700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:15:8)
 
 
-**להיות**| ד ליעשו'.
+**להיות** | ד ליעשו'.
 
 
 
@@ -15720,7 +15720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:2)
 
 
-**בדבר**| ד בדב'.
+**בדבר** | ד בדב'.
 
 
 ###### Variants on Sotah 11:16:3
@@ -15728,7 +15728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:3)
 
 
-**אומ'**| ד או'.
+**אומ'** | ד או'.
 
 
 ###### Variants on Sotah 11:16:4
@@ -15736,7 +15736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:4)
 
 
-**לעדריאל**| ד לעדריאל [המחולתי].
+**לעדריאל** | ד לעדריאל [המחולתי].
 
 
 ###### Variants on Sotah 11:16:5
@@ -15744,7 +15744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:5)
 
 
-**שניתנה**| ד שנותנה.
+**שניתנה** | ד שנותנה.
 
 
 ###### Variants on Sotah 11:16:6
@@ -15752,7 +15752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:6)
 
 
-**אשר מגלים**| ד ח'.
+**אשר מגלים** | ד ח'.
 
 
 ###### Variants on Sotah 11:16:7
@@ -15760,7 +15760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:7)
 
 
-**מרב לנשואי מיכל**| ד מיכל לנשואי מרב.
+**מרב לנשואי מיכל** | ד מיכל לנשואי מרב.
 
 
 ###### Variants on Sotah 11:16:8
@@ -15768,7 +15768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:16:8)
 
 
-**מיכל2... בעבירה**| ד מרב בעברה אף נשואי מיכל לפלטי בן ליש בעברה.
+**מיכל2... בעבירה** | ד מרב בעברה אף נשואי מיכל לפלטי בן ליש בעברה.
 
 
 
@@ -15788,7 +15788,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:2)
 
 
-**ר' יוסה**| ד רבי יוסי.
+**ר' יוסה** | ד רבי יוסי.
 
 
 ###### Variants on Sotah 11:17:3
@@ -15796,7 +15796,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:3)
 
 
-**אחות**| ד אחת.
+**אחות** | ד אחת.
 
 
 ###### Variants on Sotah 11:17:4
@@ -15804,7 +15804,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:4)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 11:17:5
@@ -15812,7 +15812,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:17:5)
 
 
-**מרב**| ד מירב.
+**מרב** | ד מירב.
 
 
 
@@ -15832,7 +15832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 11:18:3
@@ -15840,7 +15840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:18:4
@@ -15848,7 +15848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:4)
 
 
-**קדושין**| ד קידושין.
+**קדושין** | ד קידושין.
 
 
 ###### Variants on Sotah 11:18:5
@@ -15856,7 +15856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:5)
 
 
-**[שנ'.... גמורין]**| הושלם ע"פ ד ו פ.
+**[שנ'.... גמורין]** | הושלם ע"פ ד ו פ.
 
 
 ###### Variants on Sotah 11:18:6
@@ -15864,7 +15864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:6)
 
 
-**אשתי את**| ד אשת ואת.
+**אשתי את** | ד אשת ואת.
 
 
 ###### Variants on Sotah 11:18:7
@@ -15872,7 +15872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:18:7)
 
 
-**נשואיו**| ד נישואיו.
+**נשואיו** | ד נישואיו.
 
 
 
@@ -15893,7 +15893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:2)
 
 
-**כת'**| ד כתוב.
+**כת'** | ד כתוב.
 
 
 ###### Variants on Sotah 11:19:3
@@ -15901,7 +15901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 11:19:4
@@ -15909,7 +15909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:4)
 
 
-**מיכל**| ד מיכל [בת שאול אשר ילדה לעדראל המחולתי].
+**מיכל** | ד מיכל [בת שאול אשר ילדה לעדראל המחולתי].
 
 
 ###### Variants on Sotah 11:19:5
@@ -15917,7 +15917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:5)
 
 
-**וכת'**| ד וכתוב.
+**וכת'** | ד וכתוב.
 
 
 ###### Variants on Sotah 11:19:6
@@ -15925,7 +15925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:6)
 
 
-**ולד**| פ ילד.
+**ולד** | פ ילד.
 
 
 ###### Variants on Sotah 11:19:7
@@ -15933,7 +15933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:7)
 
 
-**יתקיימו**| ד תקיימו.
+**יתקיימו** | ד תקיימו.
 
 
 ###### Variants on Sotah 11:19:8
@@ -15941,7 +15941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:8)
 
 
-**פסוקין**| ד כתובין.
+**פסוקין** | ד כתובין.
 
 
 ###### Variants on Sotah 11:19:9
@@ -15949,7 +15949,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:9)
 
 
-**מירב**| ד מרב.
+**מירב** | ד מרב.
 
 
 ###### Variants on Sotah 11:19:10
@@ -15957,7 +15957,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:10)
 
 
-**מירב**| כ"ה ד. ב ח'.
+**מירב** | כ"ה ד. ב ח'.
 
 
 ###### Variants on Sotah 11:19:11
@@ -15965,7 +15965,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:11)
 
 
-**וגידלה אותן מיכל**| ד וגדלה מיכל אותן.
+**וגידלה אותן מיכל** | ד וגדלה מיכל אותן.
 
 
 ###### Variants on Sotah 11:19:12
@@ -15973,7 +15973,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:12)
 
 
-**ונקראו**| ד ונקרא.
+**ונקראו** | ד ונקרא.
 
 
 ###### Variants on Sotah 11:19:13
@@ -15981,7 +15981,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:13)
 
 
-**שנ'**| ד שנאמ'.
+**שנ'** | ד שנאמ'.
 
 
 ###### Variants on Sotah 11:19:14
@@ -15989,7 +15989,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:14)
 
 
-**יולד**| פ ילד ד יולדן.
+**יולד** | פ ילד ד יולדן.
 
 
 ###### Variants on Sotah 11:19:15
@@ -15997,7 +15997,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:15)
 
 
-**בן**| ד ח'.
+**בן** | ד ח'.
 
 
 ###### Variants on Sotah 11:19:16
@@ -16005,7 +16005,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:16)
 
 
-**ואומ'**| ד ואומר.
+**ואומ'** | ד ואומר.
 
 
 ###### Variants on Sotah 11:19:17
@@ -16013,7 +16013,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:17)
 
 
-**אלה תולדות**| פ ואלה תולדת.
+**אלה תולדות** | פ ואלה תולדת.
 
 
 ###### Variants on Sotah 11:19:18
@@ -16021,7 +16021,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/11:19:18)
 
 
-**ומשה**| ד ומשה [וגומר].
+**ומשה** | ד ומשה [וגומר].
 
 
 
@@ -16044,7 +16044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:2)
 
 
-**איפשר**| ד אי אפשר.
+**איפשר** | ד אי אפשר.
 
 
 ###### Variants on Sotah 12:1:3
@@ -16052,7 +16052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:3)
 
 
-**שנה**| ד [נגד ל"ו] שנה.
+**שנה** | ד [נגד ל"ו] שנה.
 
 
 ###### Variants on Sotah 12:1:4
@@ -16060,7 +16060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:4)
 
 
-**נגד שלשים**| ד ונגד שלש'.
+**נגד שלשים** | ד ונגד שלש'.
 
 
 ###### Variants on Sotah 12:1:5
@@ -16068,7 +16068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:5)
 
 
-**שנגזרה גזירה**| ד שנגזר' גזרה.
+**שנגזרה גזירה** | ד שנגזר' גזרה.
 
 
 ###### Variants on Sotah 12:1:6
@@ -16076,7 +16076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:6)
 
 
-**מלכות**| ד מלכו'.
+**מלכות** | ד מלכו'.
 
 
 ###### Variants on Sotah 12:1:7
@@ -16084,7 +16084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:1:7)
 
 
-**שתחלק**| ד שנתחלק.
+**שתחלק** | ד שנתחלק.
 
 
 
@@ -16104,7 +16104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:2)
 
 
-**נגד**| ד וכנגד.
+**נגד** | ד וכנגד.
 
 
 ###### Variants on Sotah 12:2:3
@@ -16112,7 +16112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:3)
 
 
-**שיהו**| ד שיהיו.
+**שיהו** | ד שיהיו.
 
 
 ###### Variants on Sotah 12:2:4
@@ -16120,7 +16120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:4)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 12:2:5
@@ -16128,7 +16128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:5)
 
 
-**אשר**| ב אשר [עשה] (ונמחק המוסגר ע"י נקודות).
+**אשר** | ב אשר [עשה] (ונמחק המוסגר ע"י נקודות).
 
 
 ###### Variants on Sotah 12:2:6
@@ -16136,7 +16136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:6)
 
 
-**וימלך**| ד וימלוך.
+**וימלך** | ד וימלוך.
 
 
 ###### Variants on Sotah 12:2:7
@@ -16144,7 +16144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:7)
 
 
-**שתים**| ד שתי'.
+**שתים** | ד שתי'.
 
 
 ###### Variants on Sotah 12:2:8
@@ -16152,7 +16152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:8)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 ###### Variants on Sotah 12:2:9
@@ -16160,7 +16160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:9)
 
 
-**אפשר**| ד איפשר.
+**אפשר** | ד איפשר.
 
 
 ###### Variants on Sotah 12:2:10
@@ -16168,7 +16168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:10)
 
 
-**גזירה**| ד גזרה.
+**גזירה** | ד גזרה.
 
 
 ###### Variants on Sotah 12:2:11
@@ -16176,7 +16176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:11)
 
 
-**הרכב**| ד הגב.
+**הרכב** | ד הגב.
 
 
 ###### Variants on Sotah 12:2:12
@@ -16184,7 +16184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:12)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 12:2:13
@@ -16192,7 +16192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:13)
 
 
-**זעקה**| ד זעקה [שזעק].
+**זעקה** | ד זעקה [שזעק].
 
 
 ###### Variants on Sotah 12:2:14
@@ -16200,7 +16200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:2:14)
 
 
-**הכתו'**| ד הכתוב.
+**הכתו'** | ד הכתוב.
 
 
 
@@ -16220,7 +16220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:2)
 
 
-**יורם**| פ היה.
+**יורם** | פ היה.
 
 
 ###### Variants on Sotah 12:3:3
@@ -16228,7 +16228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:3)
 
 
-**ושמונה**| פ ושמנה.
+**ושמונה** | פ ושמנה.
 
 
 ###### Variants on Sotah 12:3:4
@@ -16236,7 +16236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 12:3:5
@@ -16244,7 +16244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:5)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 12:3:6
@@ -16252,7 +16252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:6)
 
 
-**אמ' ר' יוסה**| ד א"ר יוסי.
+**אמ' ר' יוסה** | ד א"ר יוסי.
 
 
 ###### Variants on Sotah 12:3:7
@@ -16260,7 +16260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:7)
 
 
-**שתי**| ד כ'.
+**שתי** | ד כ'.
 
 
 ###### Variants on Sotah 12:3:8
@@ -16268,7 +16268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:8)
 
 
-**בית**| ד ח'.
+**בית** | ד ח'.
 
 
 ###### Variants on Sotah 12:3:9
@@ -16276,7 +16276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:9)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 12:3:10
@@ -16284,7 +16284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:10)
 
 
-**ומאלים**| ד ומאלהים.
+**ומאלים** | ד ומאלהים.
 
 
 ###### Variants on Sotah 12:3:11
@@ -16292,7 +16292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:3:11)
 
 
-**וגו'**| ד וגומ'.
+**וגו'** | ד וגומ'.
 
 
 
@@ -16312,7 +16312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:2)
 
 
-**כולם**| פ כלם.
+**כולם** | פ כלם.
 
 
 ###### Variants on Sotah 12:4:3
@@ -16320,7 +16320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:3)
 
 
-**נתיחסו**| פ התיחשו ד נתיחשו.
+**נתיחסו** | פ התיחשו ד נתיחשו.
 
 
 ###### Variants on Sotah 12:4:4
@@ -16328,7 +16328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:4)
 
 
-**בן יואש**| פ ח'. ד בן יאוש.
+**בן יואש** | פ ח'. ד בן יאוש.
 
 
 ###### Variants on Sotah 12:4:5
@@ -16336,7 +16336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:5)
 
 
-**איפשר**| ד אפשר.
+**איפשר** | ד אפשר.
 
 
 ###### Variants on Sotah 12:4:6
@@ -16344,7 +16344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:4:6)
 
 
-**עוזיהו**| ד עזיה.
+**עוזיהו** | ד עזיה.
 
 
 
@@ -16364,7 +16364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:2)
 
 
-**הנביאים אשר**| ד הנביאי' אש'.
+**הנביאים אשר** | ד הנביאי' אש'.
 
 
 ###### Variants on Sotah 12:5:3
@@ -16372,7 +16372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:3)
 
 
-**בבית**| פ בית.
+**בבית** | פ בית.
 
 
 ###### Variants on Sotah 12:5:4
@@ -16380,7 +16380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:4)
 
 
-**וגומ'**| ד [אל אלישע] וגו'.
+**וגומ'** | ד [אל אלישע] וגו'.
 
 
 ###### Variants on Sotah 12:5:5
@@ -16388,7 +16388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:5)
 
 
-**כי... יריחו**| ד ח'.
+**כי... יריחו** | ד ח'.
 
 
 ###### Variants on Sotah 12:5:6
@@ -16396,7 +16396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:6)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 12:5:7
@@ -16404,7 +16404,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:7)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 12:5:8
@@ -16412,7 +16412,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:8)
 
 
-**ושני' עמ'**| ד וחנו עמו.
+**ושני' עמ'** | ד וחנו עמו.
 
 
 ###### Variants on Sotah 12:5:9
@@ -16420,7 +16420,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:9)
 
 
-**מועטין**| ד מועטי'.
+**מועטין** | ד מועטי'.
 
 
 ###### Variants on Sotah 12:5:10
@@ -16428,7 +16428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:10)
 
 
-**ת"ל וחמשים**| ד תלמוד לומ' וחמשי'.
+**ת"ל וחמשים** | ד תלמוד לומ' וחמשי'.
 
 
 ###### Variants on Sotah 12:5:11
@@ -16436,7 +16436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:11)
 
 
-**קטני'**| כ"ה ד. ב קטנה.
+**קטני'** | כ"ה ד. ב קטנה.
 
 
 ###### Variants on Sotah 12:5:12
@@ -16444,7 +16444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:12)
 
 
-**ת"ל**| ד תלמוד לומ'.
+**ת"ל** | ד תלמוד לומ'.
 
 
 ###### Variants on Sotah 12:5:13
@@ -16452,7 +16452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:13)
 
 
-**לקח**| ד לוקח.
+**לקח** | ד לוקח.
 
 
 ###### Variants on Sotah 12:5:14
@@ -16460,7 +16460,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:14)
 
 
-**אדוניך**| פ אדניך.
+**אדוניך** | פ אדניך.
 
 
 ###### Variants on Sotah 12:5:15
@@ -16468,7 +16468,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:15)
 
 
-**חביריו**| ד חבריו.
+**חביריו** | ד חבריו.
 
 
 ###### Variants on Sotah 12:5:16
@@ -16476,7 +16476,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:16)
 
 
-**שקולין כנגד**| ד שקולי' כנג'.
+**שקולין כנגד** | ד שקולי' כנג'.
 
 
 ###### Variants on Sotah 12:5:17
@@ -16484,7 +16484,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:17)
 
 
-**עבדך**| פ ד עבדיך.
+**עבדך** | פ ד עבדיך.
 
 
 ###### Variants on Sotah 12:5:18
@@ -16492,7 +16492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:18)
 
 
-**חמשה**| פ חמשים.
+**חמשה** | פ חמשים.
 
 
 ###### Variants on Sotah 12:5:19
@@ -16500,7 +16500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:19)
 
 
-**איפשר**| ד איפש'.
+**איפשר** | ד איפש'.
 
 
 ###### Variants on Sotah 12:5:20
@@ -16508,7 +16508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:20)
 
 
-**הוא אומ'**| ד אומרים.
+**הוא אומ'** | ד אומרים.
 
 
 ###### Variants on Sotah 12:5:21
@@ -16516,7 +16516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:21)
 
 
-**לקח**| ד לוקח.
+**לקח** | ד לוקח.
 
 
 ###### Variants on Sotah 12:5:22
@@ -16524,7 +16524,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:22)
 
 
-**אדוניך**| ד אדניך.
+**אדוניך** | ד אדניך.
 
 
 ###### Variants on Sotah 12:5:23
@@ -16532,7 +16532,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:23)
 
 
-**אומר**| ד אומרים.
+**אומר** | ד אומרים.
 
 
 ###### Variants on Sotah 12:5:24
@@ -16540,7 +16540,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:24)
 
 
-**אדוניך**| פ ד אדניך.
+**אדוניך** | פ ד אדניך.
 
 
 ###### Variants on Sotah 12:5:25
@@ -16548,7 +16548,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:25)
 
 
-**מגיד**| ד מלמד.
+**מגיד** | ד מלמד.
 
 
 ###### Variants on Sotah 12:5:26
@@ -16556,7 +16556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:26)
 
 
-**הקודש**| ד הקדש.
+**הקודש** | ד הקדש.
 
 
 ###### Variants on Sotah 12:5:27
@@ -16564,7 +16564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:27)
 
 
-**בוש**| פ בש.
+**בוש** | פ בש.
 
 
 ###### Variants on Sotah 12:5:28
@@ -16572,7 +16572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:28)
 
 
-**ת"ל**| ד תלמוד לומד.
+**ת"ל** | ד תלמוד לומד.
 
 
 ###### Variants on Sotah 12:5:29
@@ -16580,7 +16580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:29)
 
 
-**כדי**| ד ח'.
+**כדי** | ד ח'.
 
 
 ###### Variants on Sotah 12:5:30
@@ -16588,7 +16588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:30)
 
 
-**בין שניהם**| ד בוש מהם.
+**בין שניהם** | ד בוש מהם.
 
 
 ###### Variants on Sotah 12:5:31
@@ -16596,7 +16596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:31)
 
 
-**אחר**| ד אחר [עד בוש].
+**אחר** | ד אחר [עד בוש].
 
 
 ###### Variants on Sotah 12:5:32
@@ -16604,7 +16604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:32)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 12:5:33
@@ -16612,7 +16612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:33)
 
 
-**מלמד**| ד כל מה.
+**מלמד** | ד כל מה.
 
 
 ###### Variants on Sotah 12:5:34
@@ -16620,7 +16620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:5:34)
 
 
-**מהן**| ד מהם.
+**מהן** | ד מהם.
 
 
 
@@ -16641,7 +16641,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:2)
 
 
-**לבוא**| פ [עוד] לבוא ד לבא.
+**לבוא** | פ [עוד] לבוא ד לבא.
 
 
 ###### Variants on Sotah 12:6:3
@@ -16649,7 +16649,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:3)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 12:6:4
@@ -16657,7 +16657,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:4)
 
 
-**ויקברוהו**| פ ויקברהו.
+**ויקברוהו** | פ ויקברהו.
 
 
 ###### Variants on Sotah 12:6:5
@@ -16665,7 +16665,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/12:6:5)
 
 
-**בא שנה**| ד ישראל.
+**בא שנה** | ד ישראל.
 
 
 
@@ -16688,7 +16688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:2)
 
 
-**ואע"פ**| ד ואף על פי.
+**ואע"פ** | ד ואף על פי.
 
 
 ###### Variants on Sotah 13:1:3
@@ -16696,7 +16696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:3)
 
 
-**ומנורה**| ד ומנרה.
+**ומנורה** | ד ומנרה.
 
 
 ###### Variants on Sotah 13:1:4
@@ -16704,7 +16704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:4)
 
 
-**מנורה שעשה משה**| ד ח'.
+**מנורה שעשה משה** | ד ח'.
 
 
 ###### Variants on Sotah 13:1:5
@@ -16712,7 +16712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:5)
 
 
-**שקדושה**| ד שקדושת.
+**שקדושה** | ד שקדושת.
 
 
 ###### Variants on Sotah 13:1:6
@@ -16720,7 +16720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:6)
 
 
-**וצלוחית**| ד וצלוחי'.
+**וצלוחית** | ד וצלוחי'.
 
 
 ###### Variants on Sotah 13:1:7
@@ -16728,7 +16728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:7)
 
 
-**שקדיה ופרחיה**| ד שקדי' פרחיה.
+**שקדיה ופרחיה** | ד שקדי' פרחיה.
 
 
 ###### Variants on Sotah 13:1:8
@@ -16736,7 +16736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:8)
 
 
-**דרין**| ד דרון.
+**דרין** | ד דרון.
 
 
 ###### Variants on Sotah 13:1:9
@@ -16744,7 +16744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:9)
 
 
-**לאלי**| ד לאלהי.
+**לאלי** | ד לאלהי.
 
 
 ###### Variants on Sotah 13:1:10
@@ -16752,7 +16752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:10)
 
 
-**קדש**| ד קודש.
+**קדש** | ד קודש.
 
 
 ###### Variants on Sotah 13:1:11
@@ -16760,7 +16760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:11)
 
 
-**נגנזו**| ד נגנז.
+**נגנזו** | ד נגנז.
 
 
 ###### Variants on Sotah 13:1:12
@@ -16768,7 +16768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:12)
 
 
-**דברים**| ד דבריה.
+**דברים** | ד דבריה.
 
 
 ###### Variants on Sotah 13:1:13
@@ -16776,7 +16776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:13)
 
 
-**כתו'**| ד שכתוב.
+**כתו'** | ד שכתוב.
 
 
 ###### Variants on Sotah 13:1:14
@@ -16784,7 +16784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:14)
 
 
-**אותך**| פ אתך.
+**אותך** | פ אתך.
 
 
 ###### Variants on Sotah 13:1:15
@@ -16792,7 +16792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:15)
 
 
-**וגו' פיקד ללוים**| ד וגומר פקד ללויים.
+**וגו' פיקד ללוים** | ד וגומר פקד ללויים.
 
 
 ###### Variants on Sotah 13:1:16
@@ -16800,7 +16800,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:16)
 
 
-**שנ' ויאמר**| ד שנאמר ויא'.
+**שנ' ויאמר** | ד שנאמר ויא'.
 
 
 ###### Variants on Sotah 13:1:17
@@ -16808,7 +16808,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:17)
 
 
-**המבינים**| פ המבונים.
+**המבינים** | פ המבונים.
 
 
 ###### Variants on Sotah 13:1:18
@@ -16816,7 +16816,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:18)
 
 
-**הקדשים**| פ הקדושים.
+**הקדשים** | פ הקדושים.
 
 
 ###### Variants on Sotah 13:1:19
@@ -16824,7 +16824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:19)
 
 
-**שלמה**| פ שלמה [בן דויד] ד שלמ'.
+**שלמה** | פ שלמה [בן דויד] ד שלמ'.
 
 
 ###### Variants on Sotah 13:1:20
@@ -16832,7 +16832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:20)
 
 
-**להם**| פ ד לכם.
+**להם** | פ ד לכם.
 
 
 ###### Variants on Sotah 13:1:21
@@ -16840,7 +16840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:21)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 13:1:22
@@ -16848,7 +16848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:22)
 
 
-**יגלה**| ד עלה.
+**יגלה** | ד עלה.
 
 
 ###### Variants on Sotah 13:1:23
@@ -16856,7 +16856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:23)
 
 
-**שתחזירוהו למקומו שנ'**| ד שתחזירהו למקומן שנאמר.
+**שתחזירוהו למקומו שנ'** | ד שתחזירהו למקומן שנאמר.
 
 
 ###### Variants on Sotah 13:1:24
@@ -16864,7 +16864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:24)
 
 
-**אלהיכם**| ד אלהיכ'.
+**אלהיכם** | ד אלהיכ'.
 
 
 ###### Variants on Sotah 13:1:25
@@ -16872,7 +16872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:25)
 
 
-**אותו הלוים**| ד ח'.
+**אותו הלוים** | ד ח'.
 
 
 ###### Variants on Sotah 13:1:26
@@ -16880,7 +16880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:26](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:26)
 
 
-**ר' ליעזר אומ'**| ד רבי אליעזר אומר.
+**ר' ליעזר אומ'** | ד רבי אליעזר אומר.
 
 
 ###### Variants on Sotah 13:1:27
@@ -16888,7 +16888,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:27](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:27)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 13:1:28
@@ -16896,7 +16896,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:28](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:28)
 
 
-**אמר**| ד אמ'.
+**אמר** | ד אמ'.
 
 
 ###### Variants on Sotah 13:1:29
@@ -16904,7 +16904,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:29](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:29)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 13:1:30
@@ -16912,7 +16912,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:30](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:30)
 
 
-**אומ' (ב"פ)**| ד אומר.
+**אומ' (ב"פ)** | ד אומר.
 
 
 ###### Variants on Sotah 13:1:31
@@ -16920,7 +16920,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:31](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:31)
 
 
-**ולתשובות**| פ ולתשובת ד לתשובת.
+**ולתשובות** | פ ולתשובת ד לתשובת.
 
 
 ###### Variants on Sotah 13:1:32
@@ -16928,7 +16928,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:32](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:32)
 
 
-**השנה**| ד השנ'.
+**השנה** | ד השנ'.
 
 
 ###### Variants on Sotah 13:1:33
@@ -16936,7 +16936,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:33](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:33)
 
 
-**המלך**| ד ח'.
+**המלך** | ד ח'.
 
 
 ###### Variants on Sotah 13:1:34
@@ -16944,7 +16944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:34](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:34)
 
 
-**נבוכדנצר**| ד נבוכד נצר.
+**נבוכדנצר** | ד נבוכד נצר.
 
 
 ###### Variants on Sotah 13:1:35
@@ -16952,7 +16952,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:35](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:35)
 
 
-**ויביאהו**| פ ויבאהו ד ויביאוהו.
+**ויביאהו** | פ ויבאהו ד ויביאוהו.
 
 
 ###### Variants on Sotah 13:1:36
@@ -16960,7 +16960,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:36](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:36)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 ###### Variants on Sotah 13:1:37
@@ -16968,7 +16968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:37](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:37)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 13:1:38
@@ -16976,7 +16976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:38](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:38)
 
 
-**נגנז במקומו שנ'**| ד במקומו נגנז שנאמר.
+**נגנז במקומו שנ'** | ד במקומו נגנז שנאמר.
 
 
 ###### Variants on Sotah 13:1:39
@@ -16984,7 +16984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:39](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:39)
 
 
-**ויאריכו**| פ ויארכו.
+**ויאריכו** | פ ויארכו.
 
 
 ###### Variants on Sotah 13:1:40
@@ -16992,7 +16992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:40](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:1:40)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 
@@ -17012,7 +17012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:2)
 
 
-**הראשון**| ד ח'.
+**הראשון** | ד ח'.
 
 
 ###### Variants on Sotah 13:2:3
@@ -17020,7 +17020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:3)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 13:2:4
@@ -17028,7 +17028,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:4)
 
 
-**התרשתה**| פ ד התרשתא.
+**התרשתה** | פ ד התרשתא.
 
 
 ###### Variants on Sotah 13:2:5
@@ -17036,7 +17036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:5)
 
 
-**הקדשים**| ד הקדשים [עד עמוד הכהן לאורים ותומים].
+**הקדשים** | ד הקדשים [עד עמוד הכהן לאורים ותומים].
 
 
 ###### Variants on Sotah 13:2:6
@@ -17044,7 +17044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:6)
 
 
-**שאומ' לחבירו**| ד שאומר לחברו.
+**שאומ' לחבירו** | ד שאומר לחברו.
 
 
 ###### Variants on Sotah 13:2:7
@@ -17052,7 +17052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:2:7)
 
 
-**או**| ד ח'.
+**או** | ד ח'.
 
 
 
@@ -17072,7 +17072,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:2)
 
 
-**האחרונים**| כ"ה ד א. ב הראשונים.
+**האחרונים** | כ"ה ד א. ב הראשונים.
 
 
 ###### Variants on Sotah 13:3:3
@@ -17080,7 +17080,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:3)
 
 
-**הקודש**| ד הקדש.
+**הקודש** | ד הקדש.
 
 
 ###### Variants on Sotah 13:3:4
@@ -17088,7 +17088,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:4)
 
 
-**ואע"פ**| ד ואף על פי.
+**ואע"פ** | ד ואף על פי.
 
 
 ###### Variants on Sotah 13:3:5
@@ -17096,7 +17096,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:5)
 
 
-**שנתכנסו**| ד שנכנסו.
+**שנתכנסו** | ד שנכנסו.
 
 
 ###### Variants on Sotah 13:3:6
@@ -17104,7 +17104,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:6)
 
 
-**לעליית**| כ"ה ד. ב לעלות.
+**לעליית** | כ"ה ד. ב לעלות.
 
 
 ###### Variants on Sotah 13:3:7
@@ -17112,7 +17112,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:7)
 
 
-**בית גוריה**| ד בן גוריא.
+**בית גוריה** | ד בן גוריא.
 
 
 ###### Variants on Sotah 13:3:8
@@ -17120,7 +17120,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:8)
 
 
-**ויצתה**| ד יצתה.
+**ויצתה** | ד יצתה.
 
 
 ###### Variants on Sotah 13:3:9
@@ -17128,7 +17128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:9)
 
 
-**כן**| ד כאן.
+**כן** | ד כאן.
 
 
 ###### Variants on Sotah 13:3:10
@@ -17136,7 +17136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:10)
 
 
-**ביניכם**| ד ביניכן.
+**ביניכם** | ד ביניכן.
 
 
 ###### Variants on Sotah 13:3:11
@@ -17144,7 +17144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:11)
 
 
-**שאין**| ד שאי'.
+**שאין** | ד שאי'.
 
 
 ###### Variants on Sotah 13:3:12
@@ -17152,7 +17152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:12)
 
 
-**זכיי**| ד זכאי.
+**זכיי** | ד זכאי.
 
 
 ###### Variants on Sotah 13:3:13
@@ -17160,7 +17160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:13)
 
 
-**וכשמת אמרו עליו**| ד בשעת מתתו היו אומרי'.
+**וכשמת אמרו עליו** | ד בשעת מתתו היו אומרי'.
 
 
 ###### Variants on Sotah 13:3:14
@@ -17168,7 +17168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:14)
 
 
-**הא (ב"פ)**| ד אי.
+**הא (ב"פ)** | ד אי.
 
 
 ###### Variants on Sotah 13:3:15
@@ -17176,7 +17176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:3:15)
 
 
-**עזרא**| ב ד עזרא [שוב מעשה שנתכנסו חכמי' ביבנה ויצאת בת קול ואמר' להן יש כאן אדם (ב מוסיף: ביניכם) שראוי לרוח הקדש אלא שאין דורו זכאי (ב זכיי לכך) ונתנו עיניהן בהלל הזקן וכשמת אמרו הא ענו הא חסיד (ב הי חסיד הי עניו) תלמידו של עזרא].
+**עזרא** | ב ד עזרא [שוב מעשה שנתכנסו חכמי' ביבנה ויצאת בת קול ואמר' להן יש כאן אדם (ב מוסיף: ביניכם) שראוי לרוח הקדש אלא שאין דורו זכאי (ב זכיי לכך) ונתנו עיניהן בהלל הזקן וכשמת אמרו הא ענו הא חסיד (ב הי חסיד הי עניו) תלמידו של עזרא].
 
 
 
@@ -17196,7 +17196,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:2)
 
 
-**אומרת**| ד אומרו'.
+**אומרת** | ד אומרו'.
 
 
 ###### Variants on Sotah 13:4:3
@@ -17204,7 +17204,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:3)
 
 
-**כאן**| ד כן.
+**כאן** | ד כן.
 
 
 ###### Variants on Sotah 13:4:4
@@ -17212,7 +17212,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:4)
 
 
-**הקודש**| ד הקדש.
+**הקודש** | ד הקדש.
 
 
 ###### Variants on Sotah 13:4:5
@@ -17220,7 +17220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:5)
 
 
-**הדור זכיי**| ד הדו' ראוי [לכך].
+**הדור זכיי** | ד הדו' ראוי [לכך].
 
 
 ###### Variants on Sotah 13:4:6
@@ -17228,7 +17228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:6)
 
 
-**עיניהם**| ד עניהם.
+**עיניהם** | ד עניהם.
 
 
 ###### Variants on Sotah 13:4:7
@@ -17236,7 +17236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:7)
 
 
-**או'**| ד אומרי'.
+**או'** | ד אומרי'.
 
 
 ###### Variants on Sotah 13:4:8
@@ -17244,7 +17244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:8)
 
 
-**הא (ב"פ)**| ד אי.
+**הא (ב"פ)** | ד אי.
 
 
 ###### Variants on Sotah 13:4:9
@@ -17252,7 +17252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:9)
 
 
-**אומ' בשעת**| ד אמר בשע'.
+**אומ' בשעת** | ד אמר בשע'.
 
 
 ###### Variants on Sotah 13:4:10
@@ -17260,7 +17260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:10)
 
 
-**וישמעאל**| ד וישמע'.
+**וישמעאל** | ד וישמע'.
 
 
 ###### Variants on Sotah 13:4:11
@@ -17268,7 +17268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:11)
 
 
-**לחרבא**| ד לחרבה.
+**לחרבא** | ד לחרבה.
 
 
 ###### Variants on Sotah 13:4:12
@@ -17276,7 +17276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:12)
 
 
-**עמא לביזה**| ד עמה לביזא.
+**עמא לביזה** | ד עמה לביזא.
 
 
 ###### Variants on Sotah 13:4:13
@@ -17284,7 +17284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:13)
 
 
-**דנא**| ד דינא.
+**דנא** | ד דינא.
 
 
 ###### Variants on Sotah 13:4:14
@@ -17292,7 +17292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:14)
 
 
-**ר'**| ד ח'.
+**ר'** | ד ח'.
 
 
 ###### Variants on Sotah 13:4:15
@@ -17300,7 +17300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:4:15)
 
 
-**שיהו אומ'**| ד שיהוא אומרין.
+**שיהו אומ'** | ד שיהוא אומרין.
 
 
 
@@ -17320,7 +17320,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:2)
 
 
-**מרא**| ד א ח'.
+**מרא** | ד א ח'.
 
 
 ###### Variants on Sotah 13:5:3
@@ -17328,7 +17328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:3)
 
 
-**טליא דאזלון לאגחא קרבא באנטכיא**| ד טלייא דאזלו לאגחה קרבה באנטוכי'.
+**טליא דאזלון לאגחא קרבא באנטכיא** | ד טלייא דאזלו לאגחה קרבה באנטוכי'.
 
 
 ###### Variants on Sotah 13:5:4
@@ -17336,7 +17336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:4)
 
 
-**אותה**| ד אות'.
+**אותה** | ד אות'.
 
 
 ###### Variants on Sotah 13:5:5
@@ -17344,7 +17344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:5:5)
 
 
-**היתה**| ד הייתה.
+**היתה** | ד הייתה.
 
 
 
@@ -17364,7 +17364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:2)
 
 
-**שמעון**| ד שמעו.
+**שמעון** | ד שמעו.
 
 
 ###### Variants on Sotah 13:6:3
@@ -17372,7 +17372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:3)
 
 
-**שמע**| ד שמעון.
+**שמע** | ד שמעון.
 
 
 ###### Variants on Sotah 13:6:4
@@ -17380,7 +17380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:4)
 
 
-**בטילת**| ד בטלית.
+**בטילת** | ד בטלית.
 
 
 ###### Variants on Sotah 13:6:5
@@ -17388,7 +17388,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:5)
 
 
-**די אמר**| ד דיאמר.
+**די אמר** | ד דיאמר.
 
 
 ###### Variants on Sotah 13:6:6
@@ -17396,7 +17396,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:6:6)
 
 
-**לאיתאה להיכלא**| ד לתתאה להיכלה.
+**לאיתאה להיכלא** | ד לתתאה להיכלה.
 
 
 
@@ -17416,7 +17416,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:2)
 
 
-**היה**| ד היתה.
+**היה** | ד היתה.
 
 
 ###### Variants on Sotah 13:7:3
@@ -17424,7 +17424,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:3)
 
 
-**שכבה מיכן**| ד שכב' מכאן.
+**שכבה מיכן** | ד שכב' מכאן.
 
 
 ###### Variants on Sotah 13:7:4
@@ -17432,7 +17432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:4)
 
 
-**פעמים1**| ד פעמי'.
+**פעמים1** | ד פעמי'.
 
 
 ###### Variants on Sotah 13:7:5
@@ -17440,7 +17440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:5)
 
 
-**שמעון**| ד שמעון [הצדיק].
+**שמעון** | ד שמעון [הצדיק].
 
 
 ###### Variants on Sotah 13:7:6
@@ -17448,7 +17448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:6)
 
 
-**כשמסדרין**| ד כשמסדירין.
+**כשמסדרין** | ד כשמסדירין.
 
 
 ###### Variants on Sotah 13:7:7
@@ -17456,7 +17456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:7)
 
 
-**גיזרי**| ד גזירי.
+**גיזרי** | ד גזירי.
 
 
 ###### Variants on Sotah 13:7:8
@@ -17464,7 +17464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:8)
 
 
-**הערביים**| ד הערבים.
+**הערביים** | ד הערבים.
 
 
 ###### Variants on Sotah 13:7:9
@@ -17472,7 +17472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:9)
 
 
-**בלבד שנא'**| ד שנאמר.
+**בלבד שנא'** | ד שנאמר.
 
 
 ###### Variants on Sotah 13:7:10
@@ -17480,7 +17480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:10)
 
 
-**מערכה**| ד מערבה.
+**מערכה** | ד מערבה.
 
 
 ###### Variants on Sotah 13:7:11
@@ -17488,7 +17488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:11)
 
 
-**אותה בשחרית**| ד אות' משחרי'.
+**אותה בשחרית** | ד אות' משחרי'.
 
 
 ###### Variants on Sotah 13:7:12
@@ -17496,7 +17496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:12)
 
 
-**כולו**| ד כלו.
+**כולו** | ד כלו.
 
 
 ###### Variants on Sotah 13:7:13
@@ -17504,7 +17504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:13)
 
 
-**ובלחם**| ד ללחם.
+**ובלחם** | ד ללחם.
 
 
 ###### Variants on Sotah 13:7:14
@@ -17512,7 +17512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:14)
 
 
-**מתחלקות בעצרת לכהנים**| ד מתחלק' בעצר' לכהני'.
+**מתחלקות בעצרת לכהנים** | ד מתחלק' בעצר' לכהני'.
 
 
 ###### Variants on Sotah 13:7:15
@@ -17520,7 +17520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:15)
 
 
-**מהן**| ד ח'.
+**מהן** | ד ח'.
 
 
 ###### Variants on Sotah 13:7:16
@@ -17528,7 +17528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:16)
 
 
-**ומותירין**| ד ומותרין.
+**ומותירין** | ד ומותרין.
 
 
 ###### Variants on Sotah 13:7:17
@@ -17536,7 +17536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:7:17)
 
 
-**ידיהם**| ד ידיהן.
+**ידיהם** | ד ידיהן.
 
 
 
@@ -17556,7 +17556,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:2)
 
 
-**חבירו ואע"פ**| ד חברו ואף על פי.
+**חבירו ואע"פ** | ד חברו ואף על פי.
 
 
 ###### Variants on Sotah 13:8:3
@@ -17564,7 +17564,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:3)
 
 
-**[אלא כפול]**| הושלם ע"פ א ד. ב ח'.
+**[אלא כפול]** | הושלם ע"פ א ד. ב ח'.
 
 
 ###### Variants on Sotah 13:8:4
@@ -17572,7 +17572,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:4)
 
 
-**החמסן**| ד חמסן.
+**החמסן** | ד חמסן.
 
 
 ###### Variants on Sotah 13:8:5
@@ -17580,7 +17580,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:5)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 13:8:6
@@ -17588,7 +17588,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:6)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 13:8:7
@@ -17596,7 +17596,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:7)
 
 
-**אחד**| ד אח'.
+**אחד** | ד אח'.
 
 
 ###### Variants on Sotah 13:8:8
@@ -17604,7 +17604,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:8)
 
 
-**לבנים**| ד [בגדים] לבנים.
+**לבנים** | ד [בגדים] לבנים.
 
 
 ###### Variants on Sotah 13:8:9
@@ -17612,7 +17612,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:9)
 
 
-**לבנים**| ד לבני'.
+**לבנים** | ד לבני'.
 
 
 ###### Variants on Sotah 13:8:10
@@ -17620,7 +17620,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:10)
 
 
-**ויוצא**| ד ויוצ'.
+**ויוצא** | ד ויוצ'.
 
 
 ###### Variants on Sotah 13:8:11
@@ -17628,7 +17628,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:11)
 
 
-**לאחר**| ד לאח'.
+**לאחר** | ד לאח'.
 
 
 ###### Variants on Sotah 13:8:12
@@ -17636,7 +17636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:12)
 
 
-**[חלה]**| הושלם ע"פ א ד. ב ח'.
+**[חלה]** | הושלם ע"פ א ד. ב ח'.
 
 
 ###### Variants on Sotah 13:8:13
@@ -17644,7 +17644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:13)
 
 
-**שבעת ימים**| ד שבע' ימי'.
+**שבעת ימים** | ד שבע' ימי'.
 
 
 ###### Variants on Sotah 13:8:14
@@ -17652,7 +17652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:14)
 
 
-**[משמת']**| הושלם ע"פ ד. ב ח'.
+**[משמת']** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 13:8:15
@@ -17660,7 +17660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:15)
 
 
-**שמעון**| ד שמעו'.
+**שמעון** | ד שמעו'.
 
 
 ###### Variants on Sotah 13:8:16
@@ -17668,7 +17668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:8:16)
 
 
-**נמנעו**| ד [פסקו מלברך בשם: בספרי' א'] נמנעו.
+**נמנעו** | ד [פסקו מלברך בשם: בספרי' א'] נמנעו.
 
 
 
@@ -17688,7 +17688,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:2)
 
 
-**הלוים**| כ"ה א ד. ב שהלוים.
+**הלוים** | כ"ה א ד. ב שהלוים.
 
 
 ###### Variants on Sotah 13:9:3
@@ -17696,7 +17696,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:3)
 
 
-**שאומ'**| ד שאו'.
+**שאומ'** | ד שאו'.
 
 
 ###### Variants on Sotah 13:9:4
@@ -17704,7 +17704,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:4)
 
 
-**ה'**| ד ה' [וגו'].
+**ה'** | ד ה' [וגו'].
 
 
 ###### Variants on Sotah 13:9:5
@@ -17712,7 +17712,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:5)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 13:9:6
@@ -17720,7 +17720,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:6)
 
 
-**יוחנן**| ד יוח'.
+**יוחנן** | ד יוח'.
 
 
 ###### Variants on Sotah 13:9:7
@@ -17728,7 +17728,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:7)
 
 
-**זכיי**| ד זכאי.
+**זכיי** | ד זכאי.
 
 
 ###### Variants on Sotah 13:9:8
@@ -17736,7 +17736,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:8)
 
 
-**נאמר**| ד נא'.
+**נאמר** | ד נא'.
 
 
 ###### Variants on Sotah 13:9:9
@@ -17744,7 +17744,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:9)
 
 
-**ישן**| פ ד יישן.
+**ישן** | פ ד יישן.
 
 
 ###### Variants on Sotah 13:9:10
@@ -17752,7 +17752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:10)
 
 
-**שישראל**| ד שישר'.
+**שישראל** | ד שישר'.
 
 
 ###### Variants on Sotah 13:9:11
@@ -17760,7 +17760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:11)
 
 
-**שרוין (ב"פ)**| ד שרויין.
+**שרוין (ב"פ)** | ד שרויין.
 
 
 ###### Variants on Sotah 13:9:12
@@ -17768,7 +17768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:9:12)
 
 
-**עורה**| ד עור'.
+**עורה** | ד עור'.
 
 
 
@@ -17789,7 +17789,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:2)
 
 
-**קרניו**| ד קרנו.
+**קרניו** | ד קרנו.
 
 
 ###### Variants on Sotah 13:10:3
@@ -17797,7 +17797,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:3)
 
 
-**שמכין לע"ז**| ד שעושין לעברה זרה.
+**שמכין לע"ז** | ד שעושין לעברה זרה.
 
 
 ###### Variants on Sotah 13:10:4
@@ -17805,7 +17805,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:4)
 
 
-**אמ' להן**| ד אמר להם.
+**אמ' להן** | ד אמר להם.
 
 
 ###### Variants on Sotah 13:10:5
@@ -17813,7 +17813,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:5)
 
 
-**טריפות**| ד טרפו'.
+**טריפות** | ד טרפו'.
 
 
 ###### Variants on Sotah 13:10:6
@@ -17821,7 +17821,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:6)
 
 
-**בירושלם**| ד בירו'.
+**בירושלם** | ד בירו'.
 
 
 ###### Variants on Sotah 13:10:7
@@ -17829,7 +17829,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:7)
 
 
-**מועד**| ד מוע'.
+**מועד** | ד מוע'.
 
 
 ###### Variants on Sotah 13:10:8
@@ -17837,7 +17837,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:8)
 
 
-**הוודיי**| ד הודאי.
+**הוודיי** | ד הודאי.
 
 
 ###### Variants on Sotah 13:10:9
@@ -17845,7 +17845,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:9)
 
 
-**הדמיי**| ד הדמאי.
+**הדמיי** | ד הדמאי.
 
 
 ###### Variants on Sotah 13:10:10
@@ -17853,7 +17853,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:10)
 
 
-**ישראל**| ד ישר'.
+**ישראל** | ד ישר'.
 
 
 ###### Variants on Sotah 13:10:11
@@ -17861,7 +17861,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:11)
 
 
-**מעשר**| ד מעש'.
+**מעשר** | ד מעש'.
 
 
 ###### Variants on Sotah 13:10:12
@@ -17869,7 +17869,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:12)
 
 
-**שיני**| ד שני.
+**שיני** | ד שני.
 
 
 ###### Variants on Sotah 13:10:13
@@ -17877,7 +17877,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:13)
 
 
-**מפרישין**| ד מפרשין.
+**מפרישין** | ד מפרשין.
 
 
 ###### Variants on Sotah 13:10:14
@@ -17885,7 +17885,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:14)
 
 
-**[אמר]**| הושלם ע"פ א ד. ב ח'.
+**[אמר]** | הושלם ע"פ א ד. ב ח'.
 
 
 ###### Variants on Sotah 13:10:15
@@ -17893,7 +17893,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:15)
 
 
-**הואיל**| ד [להן יוחנן כ"ג] הואיל.
+**הואיל** | ד [להן יוחנן כ"ג] הואיל.
 
 
 ###### Variants on Sotah 13:10:16
@@ -17901,7 +17901,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:16)
 
 
-**מיתה**| כ"ה ד א. ב ח'.
+**מיתה** | כ"ה ד א. ב ח'.
 
 
 ###### Variants on Sotah 13:10:17
@@ -17909,7 +17909,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:17)
 
 
-**עון טבל**| ד טבל עון [מיתה].
+**עון טבל** | ד טבל עון [מיתה].
 
 
 ###### Variants on Sotah 13:10:18
@@ -17917,7 +17917,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:18)
 
 
-**ותרומת**| ד תרומ'.
+**ותרומת** | ד תרומ'.
 
 
 ###### Variants on Sotah 13:10:19
@@ -17925,7 +17925,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:19)
 
 
-**ונותנן**| ד ונותנין.
+**ונותנן** | ד ונותנין.
 
 
 ###### Variants on Sotah 13:10:20
@@ -17933,7 +17933,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:20)
 
 
-**מעשר2**| ד מעש'.
+**מעשר2** | ד מעש'.
 
 
 ###### Variants on Sotah 13:10:21
@@ -17941,7 +17941,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/13:10:21)
 
 
-**מחבירו**| ד מחברו.
+**מחבירו** | ד מחברו.
 
 
 
@@ -17964,7 +17964,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:1:2)
 
 
-**זכיי אומ'**| ד זכאי או'.
+**זכיי אומ'** | ד זכאי או'.
 
 
 ###### Variants on Sotah 14:1:3
@@ -17972,7 +17972,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:1:3)
 
 
-**ערופה**| ד [עגלה] ערופ'.
+**ערופה** | ד [עגלה] ערופ'.
 
 
 
@@ -18004,7 +18004,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:3:2)
 
 
-**הנאה**| ד הנאות.
+**הנאה** | ד הנאות.
 
 
 ###### Variants on Sotah 14:3:3
@@ -18012,7 +18012,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:3:3)
 
 
-**נתעוותו**| ד נתעותו.
+**נתעוותו** | ד נתעותו.
 
 
 ###### Variants on Sotah 14:3:4
@@ -18020,7 +18020,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:3:4)
 
 
-**ופסקה**| ד ופסקו.
+**ופסקה** | ד ופסקו.
 
 
 
@@ -18040,7 +18040,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:2)
 
 
-**פנים**| ד פני'.
+**פנים** | ד פני'.
 
 
 ###### Variants on Sotah 14:4:3
@@ -18048,7 +18048,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:3)
 
 
-**ופסק לא**| ד ולא.
+**ופסק לא** | ד ולא.
 
 
 ###### Variants on Sotah 14:4:4
@@ -18056,7 +18056,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:4)
 
 
-**שמים**| ד שמי'.
+**שמים** | ד שמי'.
 
 
 ###### Variants on Sotah 14:4:5
@@ -18064,7 +18064,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:4:5)
 
 
-**עליהם**| ד עליה'.
+**עליהם** | ד עליה'.
 
 
 
@@ -18084,7 +18084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:2)
 
 
-**שוחד**| כ"ה א. ד השוחד ב טוחד.
+**שוחד** | כ"ה א. ד השוחד ב טוחד.
 
 
 ###### Variants on Sotah 14:5:3
@@ -18092,7 +18092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:3)
 
 
-**והיו**| פ ויהיו.
+**והיו** | פ ויהיו.
 
 
 ###### Variants on Sotah 14:5:4
@@ -18100,7 +18100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:4)
 
 
-**לפנים**| ד לפני'.
+**לפנים** | ד לפני'.
 
 
 ###### Variants on Sotah 14:5:5
@@ -18108,7 +18108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:5)
 
 
-**נאמ'**| ד נאמר.
+**נאמ'** | ד נאמר.
 
 
 ###### Variants on Sotah 14:5:6
@@ -18116,7 +18116,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:5:6)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 
@@ -18136,7 +18136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:2)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 14:6:3
@@ -18144,7 +18144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:3)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 14:6:4
@@ -18152,7 +18152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:4)
 
 
-**ר' יהוד' אומ'**| ד רבי יהודה אומר.
+**ר' יהוד' אומ'** | ד רבי יהודה אומר.
 
 
 ###### Variants on Sotah 14:6:5
@@ -18160,7 +18160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:5)
 
 
-**הטילו**| ד היטילו.
+**הטילו** | ד היטילו.
 
 
 ###### Variants on Sotah 14:6:6
@@ -18168,7 +18168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:6)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 14:6:7
@@ -18176,7 +18176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:7)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 14:6:8
@@ -18184,7 +18184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:8)
 
 
-**ר' יוסה או'**| ד רבי יוסי אומר.
+**ר' יוסה או'** | ד רבי יוסי אומר.
 
 
 ###### Variants on Sotah 14:6:9
@@ -18192,7 +18192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:9)
 
 
-**אע"פ**| ד אף על פי.
+**אע"פ** | ד אף על פי.
 
 
 ###### Variants on Sotah 14:6:10
@@ -18200,7 +18200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:6:10)
 
 
-**תניי**| ד תנאי.
+**תניי** | ד תנאי.
 
 
 
@@ -18220,7 +18220,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:2)
 
 
-**המלכות**| ד מלכות.
+**המלכות** | ד מלכות.
 
 
 ###### Variants on Sotah 14:7:3
@@ -18228,7 +18228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:3)
 
 
-**ונזלא**| ד ונזלה.
+**ונזלא** | ד ונזלה.
 
 
 ###### Variants on Sotah 14:7:4
@@ -18236,7 +18236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:4)
 
 
-**הגבהו**| ד הוגבהו.
+**הגבהו** | ד הוגבהו.
 
 
 ###### Variants on Sotah 14:7:5
@@ -18244,7 +18244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:5)
 
 
-**השפלו סרחה**| ד הושפלו וסרחה.
+**השפלו סרחה** | ד הושפלו וסרחה.
 
 
 ###### Variants on Sotah 14:7:6
@@ -18252,7 +18252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:6)
 
 
-**כולה**| ד ח'.
+**כולה** | ד ח'.
 
 
 ###### Variants on Sotah 14:7:7
@@ -18260,7 +18260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:7)
 
 
-**ידו**| ד ידו [מחברו].
+**ידו** | ד ידו [מחברו].
 
 
 ###### Variants on Sotah 14:7:8
@@ -18268,7 +18268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:8)
 
 
-**שכתו'**| ד שכתוב.
+**שכתו'** | ד שכתוב.
 
 
 ###### Variants on Sotah 14:7:9
@@ -18276,7 +18276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:7:9)
 
 
-**וגו'**| ד [עם לבבך] וגומר.
+**וגו'** | ד [עם לבבך] וגומר.
 
 
 
@@ -18296,7 +18296,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:8:2)
 
 
-**אחרי**| ד [הולכי] אחרי.
+**אחרי** | ד [הולכי] אחרי.
 
 
 ###### Variants on Sotah 14:8:3
@@ -18304,7 +18304,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:8:3)
 
 
-**לבם הולך**| פ לבם הלך. ד ח'.
+**לבם הולך** | פ לבם הלך. ד ח'.
 
 
 ###### Variants on Sotah 14:8:4
@@ -18312,7 +18312,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:8:4)
 
 
-**אין**| ד אינן.
+**אין** | ד אינן.
 
 
 
@@ -18332,7 +18332,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:2)
 
 
-**עינים**| ד עניים.
+**עינים** | ד עניים.
 
 
 ###### Variants on Sotah 14:9:3
@@ -18340,7 +18340,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:3)
 
 
-**מים**| ד מי.
+**מים** | ד מי.
 
 
 ###### Variants on Sotah 14:9:4
@@ -18348,7 +18348,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:4)
 
 
-**זחוחי**| ד זהיהי.
+**זחוחי** | ד זהיהי.
 
 
 ###### Variants on Sotah 14:9:5
@@ -18356,7 +18356,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:5)
 
 
-**הן**| ד ח'.
+**הן** | ד ח'.
 
 
 ###### Variants on Sotah 14:9:6
@@ -18364,7 +18364,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:6)
 
 
-**משרבו... שנים**| ד ח'.
+**משרבו... שנים** | ד ח'.
 
 
 ###### Variants on Sotah 14:9:7
@@ -18372,7 +18372,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:7)
 
 
-**שמיי**| ד שמאי.
+**שמיי** | ד שמאי.
 
 
 ###### Variants on Sotah 14:9:8
@@ -18380,7 +18380,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:9:8)
 
 
-**שתי**| ד [התורה] כשתי.
+**שתי** | ד [התורה] כשתי.
 
 
 
@@ -18401,7 +18401,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:10:2)
 
 
-**הגוים**| ד הגוי'.
+**הגוים** | ד הגוי'.
 
 
 ###### Variants on Sotah 14:10:3
@@ -18409,7 +18409,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/14:10:3)
 
 
-**אין**| ד ואין.
+**אין** | ד ואין.
 
 
 
@@ -18432,7 +18432,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:2)
 
 
-**צופים**| ד צופי'.
+**צופים** | ד צופי'.
 
 
 ###### Variants on Sotah 15:1:3
@@ -18440,7 +18440,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:3)
 
 
-**אמ' ר' יודה**| ד א"ר יהודה.
+**אמ' ר' יודה** | ד א"ר יהודה.
 
 
 ###### Variants on Sotah 15:1:4
@@ -18448,7 +18448,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:4)
 
 
-**בראשית**| ד בראשי'.
+**בראשית** | ד בראשי'.
 
 
 ###### Variants on Sotah 15:1:5
@@ -18456,7 +18456,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:5)
 
 
-**כשנותנין**| ד משנותנין.
+**כשנותנין** | ד משנותנין.
 
 
 ###### Variants on Sotah 15:1:6
@@ -18464,7 +18464,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:6)
 
 
-**[אותו]**| הושלם ע"פ ד. ב ח'.
+**[אותו]** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 15:1:7
@@ -18472,7 +18472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:7)
 
 
-**על גבי אבנים ועל גבי קורות**| ד ע"ג אבני' ע"ג קורו'.
+**על גבי אבנים ועל גבי קורות** | ד ע"ג אבני' ע"ג קורו'.
 
 
 ###### Variants on Sotah 15:1:8
@@ -18480,7 +18480,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:8)
 
 
-**(אמ')**| ד א ח'.
+**(אמ')** | ד א ח'.
 
 
 ###### Variants on Sotah 15:1:9
@@ -18488,7 +18488,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:9)
 
 
-**במוכין**| ד במוכי'.
+**במוכין** | ד במוכי'.
 
 
 ###### Variants on Sotah 15:1:10
@@ -18496,7 +18496,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:10)
 
 
-**טנא**| ד מני.
+**טנא** | ד מני.
 
 
 ###### Variants on Sotah 15:1:11
@@ -18504,7 +18504,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:11)
 
 
-**סובין**| ד סובי'.
+**סובין** | ד סובי'.
 
 
 ###### Variants on Sotah 15:1:12
@@ -18512,7 +18512,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:12)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 15:1:13
@@ -18520,7 +18520,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:13)
 
 
-**וכל**| פ כל.
+**וכל** | פ כל.
 
 
 ###### Variants on Sotah 15:1:14
@@ -18528,7 +18528,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:14)
 
 
-**ר' (ב"פ)**| ד רבי.
+**ר' (ב"פ)** | ד רבי.
 
 
 ###### Variants on Sotah 15:1:15
@@ -18536,7 +18536,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:15](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:15)
 
 
-**או'**| ד אומר.
+**או'** | ד אומר.
 
 
 ###### Variants on Sotah 15:1:16
@@ -18544,7 +18544,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:16](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:16)
 
 
-**מגוררות**| ד מגוררת.
+**מגוררות** | ד מגוררת.
 
 
 ###### Variants on Sotah 15:1:17
@@ -18552,7 +18552,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:17](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:17)
 
 
-**יקרות**| פ יקרת.
+**יקרות** | פ יקרת.
 
 
 ###### Variants on Sotah 15:1:18
@@ -18560,7 +18560,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:18](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:18)
 
 
-**במדת**| פ כמדות ד כמהות.
+**במדת** | פ כמדות ד כמהות.
 
 
 ###### Variants on Sotah 15:1:19
@@ -18568,7 +18568,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:19](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:19)
 
 
-**מגוררות**| פ מגררות.
+**מגוררות** | פ מגררות.
 
 
 ###### Variants on Sotah 15:1:20
@@ -18576,7 +18576,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:20](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:20)
 
 
-**במגירה**| פ ד במגרה.
+**במגירה** | פ ד במגרה.
 
 
 ###### Variants on Sotah 15:1:21
@@ -18584,7 +18584,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:21](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:21)
 
 
-**ת"ל**| ד תלמוד לומר.
+**ת"ל** | ד תלמוד לומר.
 
 
 ###### Variants on Sotah 15:1:22
@@ -18592,7 +18592,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:22](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:22)
 
 
-**אותן**| ד אות'.
+**אותן** | ד אות'.
 
 
 ###### Variants on Sotah 15:1:23
@@ -18600,7 +18600,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:23](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:23)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 15:1:24
@@ -18608,7 +18608,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:24](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:24)
 
 
-**ר' (ב"פ)**| ד רבי.
+**ר' (ב"פ)** | ד רבי.
 
 
 ###### Variants on Sotah 15:1:25
@@ -18616,7 +18616,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:25](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:1:25)
 
 
-**נחמיה**| ד נחמי'.
+**נחמיה** | ד נחמי'.
 
 
 
@@ -18636,7 +18636,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 15:2:3
@@ -18644,7 +18644,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:3)
 
 
-**שמעו'**| ד שמעון.
+**שמעו'** | ד שמעון.
 
 
 ###### Variants on Sotah 15:2:4
@@ -18652,7 +18652,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:4)
 
 
-**היה**| ד ח'.
+**היה** | ד ח'.
 
 
 ###### Variants on Sotah 15:2:5
@@ -18660,7 +18660,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:5)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 15:2:6
@@ -18668,7 +18668,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:6)
 
 
-**המדבר**| ד המדב'.
+**המדבר** | ד המדב'.
 
 
 ###### Variants on Sotah 15:2:7
@@ -18676,7 +18676,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:7)
 
 
-**מחספס**| ד מחוספס.
+**מחספס** | ד מחוספס.
 
 
 ###### Variants on Sotah 15:2:8
@@ -18684,7 +18684,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:8)
 
 
-**טלליה רבים מחברותיה**| ד טללי' מרובין מחברותי'.
+**טלליה רבים מחברותיה** | ד טללי' מרובין מחברותי'.
 
 
 ###### Variants on Sotah 15:2:9
@@ -18692,7 +18692,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:9)
 
 
-**אומ'**| ד ח'.
+**אומ'** | ד ח'.
 
 
 ###### Variants on Sotah 15:2:10
@@ -18700,7 +18700,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:10)
 
 
-**מיום**| ד מיו'.
+**מיום** | ד מיו'.
 
 
 ###### Variants on Sotah 15:2:11
@@ -18708,7 +18708,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:11)
 
 
-**פירות**| ד פי'.
+**פירות** | ד פי'.
 
 
 ###### Variants on Sotah 15:2:12
@@ -18716,7 +18716,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:12)
 
 
-**יוסה או'**| ד יוסי אומר.
+**יוסה או'** | ד יוסי אומר.
 
 
 ###### Variants on Sotah 15:2:13
@@ -18724,7 +18724,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:13](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:13)
 
 
-**לעזר**| ד אלעזר.
+**לעזר** | ד אלעזר.
 
 
 ###### Variants on Sotah 15:2:14
@@ -18732,7 +18732,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:14](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:2:14)
 
 
-**הריח**| ד הרוח.
+**הריח** | ד הרוח.
 
 
 
@@ -18752,7 +18752,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:2)
 
 
-**ר' ליעזר**| ד רבי אליעזר.
+**ר' ליעזר** | ד רבי אליעזר.
 
 
 ###### Variants on Sotah 15:3:3
@@ -18760,7 +18760,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:3)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 15:3:4
@@ -18768,7 +18768,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:4)
 
 
-**ר' עקיבה**| ד רבי עקיבא.
+**ר' עקיבה** | ד רבי עקיבא.
 
 
 ###### Variants on Sotah 15:3:5
@@ -18776,7 +18776,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:5)
 
 
-**מעינות**| ד מעיינות.
+**מעינות** | ד מעיינות.
 
 
 ###### Variants on Sotah 15:3:6
@@ -18784,7 +18784,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:6)
 
 
-**ר' לעזר**| ד רבי אלעזר.
+**ר' לעזר** | ד רבי אלעזר.
 
 
 ###### Variants on Sotah 15:3:7
@@ -18792,7 +18792,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:3:7)
 
 
-**בן... עזאי**| הושלם ע"פ ד א. ב ח'.
+**בן... עזאי** | הושלם ע"פ ד א. ב ח'.
 
 
 
@@ -18824,7 +18824,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:2)
 
 
-**זומא**| ד זומ'.
+**זומא** | ד זומ'.
 
 
 ###### Variants on Sotah 15:5:3
@@ -18832,7 +18832,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:3)
 
 
-**ר' חנינא**| ד רבי חנניא.
+**ר' חנינא** | ד רבי חנניא.
 
 
 ###### Variants on Sotah 15:5:4
@@ -18840,7 +18840,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:4)
 
 
-**קטנית**| ד קטנות.
+**קטנית** | ד קטנות.
 
 
 ###### Variants on Sotah 15:5:5
@@ -18848,7 +18848,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:5)
 
 
-**קטנתה**| ד קטנתא.
+**קטנתה** | ד קטנתא.
 
 
 ###### Variants on Sotah 15:5:6
@@ -18856,7 +18856,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:6)
 
 
-**[קטנתא שהוא]**| הושלם ע"פ ד. ב ח'.
+**[קטנתא שהוא]** | הושלם ע"פ ד. ב ח'.
 
 
 ###### Variants on Sotah 15:5:7
@@ -18864,7 +18864,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:7)
 
 
-**חסידות משמת**| ד חסידו' משמ'.
+**חסידות משמת** | ד חסידו' משמ'.
 
 
 ###### Variants on Sotah 15:5:8
@@ -18872,7 +18872,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:8)
 
 
-**גוביי**| ד גובאי.
+**גוביי** | ד גובאי.
 
 
 ###### Variants on Sotah 15:5:9
@@ -18880,7 +18880,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:5:9)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 
@@ -18900,7 +18900,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:2)
 
 
-**גמלי' או'**| ד גמליאל אומר.
+**גמלי' או'** | ד גמליאל אומר.
 
 
 ###### Variants on Sotah 15:6:3
@@ -18908,7 +18908,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:3)
 
 
-**וצרה**| ד ח'.
+**וצרה** | ד ח'.
 
 
 ###### Variants on Sotah 15:6:4
@@ -18916,7 +18916,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:4)
 
 
-**הציבור**| ד הצבור.
+**הציבור** | ד הצבור.
 
 
 ###### Variants on Sotah 15:6:5
@@ -18924,7 +18924,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:6:5)
 
 
-**שמחה כנגדה**| ד שמח' כנגד'.
+**שמחה כנגדה** | ד שמח' כנגד'.
 
 
 
@@ -18944,7 +18944,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:2)
 
 
-**סנדרי**| ד סנהדרי.
+**סנדרי** | ד סנהדרי.
 
 
 ###### Variants on Sotah 15:7:3
@@ -18952,7 +18952,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:3)
 
 
-**לענין שנא'**| ד לעניין שנאמר.
+**לענין שנא'** | ד לעניין שנאמר.
 
 
 ###### Variants on Sotah 15:7:4
@@ -18960,7 +18960,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:4)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 15:7:5
@@ -18968,7 +18968,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:5)
 
 
-**כשהיה**| ד כשהיתה.
+**כשהיה** | ד כשהיתה.
 
 
 ###### Variants on Sotah 15:7:6
@@ -18976,7 +18976,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:6)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 
 
 ###### Variants on Sotah 15:7:7
@@ -18984,7 +18984,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:7)
 
 
-**דומה**| ד דומ'.
+**דומה** | ד דומ'.
 
 
 ###### Variants on Sotah 15:7:8
@@ -18992,7 +18992,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:8)
 
 
-**לרצען**| ד לרוצען.
+**לרצען** | ד לרוצען.
 
 
 ###### Variants on Sotah 15:7:9
@@ -19000,7 +19000,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:9)
 
 
-**כך**| ד כן.
+**כך** | ד כן.
 
 
 ###### Variants on Sotah 15:7:10
@@ -19008,7 +19008,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:10)
 
 
-**האחרונות**| ד האחרונו'.
+**האחרונות** | ד האחרונו'.
 
 
 ###### Variants on Sotah 15:7:11
@@ -19016,7 +19016,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:7:11)
 
 
-**הראשונות**| ד הראשונים.
+**הראשונות** | ד הראשונים.
 
 
 
@@ -19036,7 +19036,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:2)
 
 
-**אספסינוס**| ד אספסיינוס.
+**אספסינוס** | ד אספסיינוס.
 
 
 ###### Variants on Sotah 15:8:3
@@ -19044,7 +19044,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:3)
 
 
-**ואילו**| ד ואלו.
+**ואילו** | ד ואלו.
 
 
 ###### Variants on Sotah 15:8:4
@@ -19052,7 +19052,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:4)
 
 
-**אילו... כלות**| ד ח'.
+**אילו... כלות** | ד ח'.
 
 
 ###### Variants on Sotah 15:8:5
@@ -19060,7 +19060,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:5)
 
 
-**אילו זהוריות**| ד אלו זהורית.
+**אילו זהוריות** | ד אלו זהורית.
 
 
 ###### Variants on Sotah 15:8:6
@@ -19068,7 +19068,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:6)
 
 
-**יוצאה היא בכיפה**| ד יוצא הוא בכפה.
+**יוצאה היא בכיפה** | ד יוצא הוא בכפה.
 
 
 ###### Variants on Sotah 15:8:7
@@ -19076,7 +19076,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:7)
 
 
-**בבית**| ד ח'.
+**בבית** | ד ח'.
 
 
 ###### Variants on Sotah 15:8:8
@@ -19084,7 +19084,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:8)
 
 
-**אדם**| ד ח'.
+**אדם** | ד ח'.
 
 
 ###### Variants on Sotah 15:8:9
@@ -19092,7 +19092,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:9)
 
 
-**בנו**| ד בניו.
+**בנו** | ד בניו.
 
 
 ###### Variants on Sotah 15:8:10
@@ -19100,7 +19100,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:10)
 
 
-**את בניהם**| ד בניהן.
+**את בניהם** | ד בניהן.
 
 
 ###### Variants on Sotah 15:8:11
@@ -19108,7 +19108,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:8:11)
 
 
-**יונית**| ד יוונית.
+**יונית** | ד יוונית.
 
 
 
@@ -19128,7 +19128,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:2)
 
 
-**עירב**| ד ערב.
+**עירב** | ד ערב.
 
 
 ###### Variants on Sotah 15:9:3
@@ -19136,7 +19136,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:3)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 15:9:4
@@ -19144,7 +19144,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:4)
 
 
-**או' עירב**| ד אומר ערב.
+**או' עירב** | ד אומר ערב.
 
 
 ###### Variants on Sotah 15:9:5
@@ -19152,7 +19152,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:5)
 
 
-**טרכי סיד**| ד טרכיסיד.
+**טרכי סיד** | ד טרכיסיד.
 
 
 ###### Variants on Sotah 15:9:6
@@ -19160,7 +19160,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:6)
 
 
-**עירב**| ד ערב.
+**עירב** | ד ערב.
 
 
 ###### Variants on Sotah 15:9:7
@@ -19168,7 +19168,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:7)
 
 
-**אילו**| ד אלו.
+**אילו** | ד אלו.
 
 
 ###### Variants on Sotah 15:9:8
@@ -19176,7 +19176,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:8)
 
 
-**אפיפירות**| ד אפיפירו'.
+**אפיפירות** | ד אפיפירו'.
 
 
 ###### Variants on Sotah 15:9:9
@@ -19184,7 +19184,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:9)
 
 
-**כלה באפריון**| ד באפיריון.
+**כלה באפריון** | ד באפיריון.
 
 
 ###### Variants on Sotah 15:9:10
@@ -19192,7 +19192,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:10)
 
 
-**העיר**| ב העיר [ורבותינו התירו שתצא כלה באפיריון בתוך העיר].
+**העיר** | ב העיר [ורבותינו התירו שתצא כלה באפיריון בתוך העיר].
 
 
 ###### Variants on Sotah 15:9:11
@@ -19200,7 +19200,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:11)
 
 
-**פלטון**| ד פליטון.
+**פלטון** | ד פליטון.
 
 
 ###### Variants on Sotah 15:9:12
@@ -19208,7 +19208,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:9:12)
 
 
-**יהודה**| ד יהוד'.
+**יהודה** | ד יהוד'.
 
 
 
@@ -19228,7 +19228,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:2)
 
 
-**אמ' ר'**| ד אמר רבי.
+**אמ' ר'** | ד אמר רבי.
 
 
 ###### Variants on Sotah 15:10:3
@@ -19236,7 +19236,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:3)
 
 
-**לאכל**| ד לאכול.
+**לאכל** | ד לאכול.
 
 
 ###### Variants on Sotah 15:10:4
@@ -19244,7 +19244,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:4)
 
 
-**אומ'**| ד אומר.
+**אומ'** | ד אומר.
 
 
 ###### Variants on Sotah 15:10:5
@@ -19252,7 +19252,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:5)
 
 
-**נגזר**| ד נגז'.
+**נגזר** | ד נגז'.
 
 
 ###### Variants on Sotah 15:10:6
@@ -19260,7 +19260,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:6)
 
 
-**שהוא**| ד שיה'.
+**שהוא** | ד שיה'.
 
 
 ###### Variants on Sotah 15:10:7
@@ -19268,7 +19268,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:7)
 
 
-**בן**| ד הבן.
+**בן** | ד הבן.
 
 
 ###### Variants on Sotah 15:10:8
@@ -19276,7 +19276,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:8)
 
 
-**שלא**| ד ח' (ואף ב ב נמחק ע"י נקודות).
+**שלא** | ד ח' (ואף ב ב נמחק ע"י נקודות).
 
 
 ###### Variants on Sotah 15:10:9
@@ -19284,7 +19284,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:9)
 
 
-**של**| כ"ה ד. ב שלא.
+**של** | כ"ה ד. ב שלא.
 
 
 ###### Variants on Sotah 15:10:10
@@ -19292,7 +19292,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:10)
 
 
-**לצבור**| ד לצבו'.
+**לצבור** | ד לצבו'.
 
 
 ###### Variants on Sotah 15:10:11
@@ -19300,7 +19300,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:11)
 
 
-**שוגגין**| ד שוגגי'.
+**שוגגין** | ד שוגגי'.
 
 
 ###### Variants on Sotah 15:10:12
@@ -19308,7 +19308,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:10:12)
 
 
-**יהו מזידין**| ד יהיו מזידי'.
+**יהו מזידין** | ד יהיו מזידי'.
 
 
 
@@ -19328,7 +19328,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:2)
 
 
-**הבית**| ד בית.
+**הבית** | ד בית.
 
 
 ###### Variants on Sotah 15:11:3
@@ -19336,7 +19336,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:3)
 
 
-**ר'**| ד רבי.
+**ר'** | ד רבי.
 
 
 ###### Variants on Sotah 15:11:4
@@ -19344,7 +19344,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:4)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 15:11:5
@@ -19352,7 +19352,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:5)
 
 
-**בניי**| ד ח'.
+**בניי** | ד ח'.
 
 
 ###### Variants on Sotah 15:11:6
@@ -19360,7 +19360,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:6](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:6)
 
 
-**אין**| כ"ה ד א. ב ח'.
+**אין** | כ"ה ד א. ב ח'.
 
 
 ###### Variants on Sotah 15:11:7
@@ -19368,7 +19368,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:7](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:7)
 
 
-**אוכלין**| ד אוכלים.
+**אוכלין** | ד אוכלים.
 
 
 ###### Variants on Sotah 15:11:8
@@ -19376,7 +19376,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:8](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:8)
 
 
-**אמ' להן**| ד אמר להם.
+**אמ' להן** | ד אמר להם.
 
 
 ###### Variants on Sotah 15:11:9
@@ -19384,7 +19384,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:9](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:9)
 
 
-**על**| ד ח'.
+**על** | ד ח'.
 
 
 ###### Variants on Sotah 15:11:10
@@ -19392,7 +19392,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:10](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:10)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 15:11:11
@@ -19400,7 +19400,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:11](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:11)
 
 
-**וענבים**| ד וענבי'.
+**וענבים** | ד וענבי'.
 
 
 ###### Variants on Sotah 15:11:12
@@ -19408,7 +19408,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:12](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:11:12)
 
 
-**שמהם היו**| ד שמהן.
+**שמהם היו** | ד שמהן.
 
 
 
@@ -19428,7 +19428,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:2)
 
 
-**אמ'**| ד אמר.
+**אמ'** | ד אמר.
 
 
 ###### Variants on Sotah 15:12:3
@@ -19436,7 +19436,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:3)
 
 
-**בניי**| ד בני.
+**בניי** | ד בני.
 
 
 ###### Variants on Sotah 15:12:4
@@ -19444,7 +19444,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:4)
 
 
-**מדיי**| ד מדאי.
+**מדיי** | ד מדאי.
 
 
 ###### Variants on Sotah 15:12:5
@@ -19452,7 +19452,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:12:5)
 
 
-**איפשר (ב"פ)**| ד אפש'... אפשר.
+**איפשר (ב"פ)** | ד אפש'... אפשר.
 
 
 
@@ -19472,7 +19472,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:13:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:13:2)
 
 
-**צרכי**| ד עסקי.
+**צרכי** | ד עסקי.
 
 
 
@@ -19492,7 +19492,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:2)
 
 
-**תכשיטין**| ד [כל] תכשיטיה.
+**תכשיטין** | ד [כל] תכשיטיה.
 
 
 ###### Variants on Sotah 15:14:3
@@ -19500,7 +19500,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:3)
 
 
-**ומשיירת**| ד ומשייר.
+**ומשיירת** | ד ומשייר.
 
 
 ###### Variants on Sotah 15:14:4
@@ -19508,7 +19508,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:4)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 15:14:5
@@ -19516,7 +19516,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:5](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:14:5)
 
 
-**וגו'**| ד ח'.
+**וגו'** | ד ח'.
 
 
 
@@ -19538,7 +19538,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:15:2](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:15:2)
 
 
-**שנ'**| ד שנאמר.
+**שנ'** | ד שנאמר.
 
 
 ###### Variants on Sotah 15:15:3
@@ -19546,7 +19546,7 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:15:3](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:15:3)
 
 
-**אוהביה**| פ אהביה.
+**אוהביה** | פ אהביה.
 
 
 ###### Variants on Sotah 15:15:4
@@ -19554,5 +19554,5 @@ Version (He): The Tosefta according to to codex Vienna. Third Augmented Edition,
 [https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:15:4](https://torahapp.org/share/book/Variants%20on%20Sotah/r/15:15:4)
 
 
-**וגו'**| ד וגומר.
+**וגו'** | ד וגומר.
 

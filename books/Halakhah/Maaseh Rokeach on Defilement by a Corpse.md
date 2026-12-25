@@ -456,7 +456,7 @@ Version (He): Friedberg Edition (Segments: 211, License: Public Domain)
 [https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20by%20a%20Corpse/r/4:13:7](https://torahapp.org/share/book/Maaseh%20Rokeach%20on%20Defilement%20by%20a%20Corpse/r/4:13:7)
 
 
-**ועל**מ"ש רבינו
+**ועל** מ"ש רבינו
 
 
 ###### Maaseh Rokeach on Defilement by a Corpse 4:13:8

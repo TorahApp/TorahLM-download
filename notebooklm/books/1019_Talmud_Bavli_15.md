@@ -712,7 +712,7 @@ The Gemara explains: **And Rabbi Shimon** does not interpret the verse in this m
 **מַתְנִי׳** מָה בֵּין נְזִיר עוֹלָם לְנָזִיר שִׁמְשׁוֹן? נְזִיר עוֹלָם, הִכְבִּיד שְׂעָרוֹ — מֵיקֵל בְּתַעַר, וּמֵבִיא שָׁלֹשׁ בְּהֵמוֹת. וְאִם נִטְמָא — מֵבִיא קׇרְבַּן טוּמְאָה.
 
 
-**MISHNA:** **What is** the difference **between a permanent nazirite and a nazirite** like **Samson,** both of whom remain nazirites forever? In the case of **a permanent nazirite,** if **his hair grows** too **heavy** for him, **he lightens** it by cutting some hair **with a razor, and he** then **brings three animals** as a sin-offering, a burnt-offering, and a peace-offering, like one who completes his term of naziriteship. **And if he becomes ritually impure, he brings** the **offering** for **impurity** brought by a regular nazirite who became impure.
+**MISHNA: What is** the difference **between a permanent nazirite and a nazirite** like **Samson,** both of whom remain nazirites forever? In the case of **a permanent nazirite,** if **his hair grows** too **heavy** for him, **he lightens** it by cutting some hair **with a razor, and he** then **brings three animals** as a sin-offering, a burnt-offering, and a peace-offering, like one who completes his term of naziriteship. **And if he becomes ritually impure, he brings** the **offering** for **impurity** brought by a regular nazirite who became impure.
 
 
 ###### Nazir 4a:14
@@ -1657,7 +1657,7 @@ The discussion above stemmed from the difficulty with the mishna’s case where 
 **גְּמָ׳** אָמַר רַב: לֹא שָׁנוּ אֶלָּא דְּאָמַר ״שְׁלֹשִׁים וְאֶחָד יוֹם״, אֲבָל אָמַר ״שְׁלֹשִׁים [יוֹם] וְיוֹם אֶחָד״ — נָזִיר שְׁתַּיִם.
 
 
-**GEMARA:** **Rav said: They taught** that he is a nazirite for thirty-one days **only when he said: Thirty-one days. But** if **he said: Thirty days and one day,** he is **a nazirite** for **two** terms of naziriteship, since the thirty days are considered one term of naziriteship, and the additional day is the start of an additional term.
+**GEMARA: Rav said: They taught** that he is a nazirite for thirty-one days **only when he said: Thirty-one days. But** if **he said: Thirty days and one day,** he is **a nazirite** for **two** terms of naziriteship, since the thirty days are considered one term of naziriteship, and the additional day is the start of an additional term.
 
 
 ###### Nazir 7b:4
@@ -2470,7 +2470,7 @@ The Gemara continues its explanation: The dispute between the Rabbis and Rabbi S
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: שָׁמַע חֲבֵירוֹ וְאָמַר ״וַאֲנִי״, מַהוּ? ״וַאֲנִי״ — אַכּוּלֵּיהּ דִּיבּוּרָא מַשְׁמַע, אוֹ דִלְמָא אַפַּלְגֵיהּ דְּדִיבּוּרָא מַשְׁמַע. אִם תִּמְצֵי לוֹמַר אַפַּלְגֵיהּ דְּדִיבּוּרָא מַשְׁמַע: אַרֵישָׁא, אוֹ אַסֵּיפָא?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages. If one said: I am hereby a nazirite and it is incumbent upon me to shave a nazirite as well, and **another heard and said** only: **And I, what is** the *halakha*? Do we say that: **And I, indicates** acceptance **of the entire statement** of the first one, which would mean he is both a nazirite and must shave a nazirite, **or perhaps it indicates** acceptance **of** only **half the statement** of the first speaker? **If you say it indicates** acceptance **of** only **half the statement,** does it indicate acceptance **of the first clause,** i.e., I am hereby a nazirite, **or the last clause,** i.e., it is incumbent upon me to shave a nazirite?
+**GEMARA: A dilemma was raised before** the Sages. If one said: I am hereby a nazirite and it is incumbent upon me to shave a nazirite as well, and **another heard and said** only: **And I, what is** the *halakha*? Do we say that: **And I, indicates** acceptance **of the entire statement** of the first one, which would mean he is both a nazirite and must shave a nazirite, **or perhaps it indicates** acceptance **of** only **half the statement** of the first speaker? **If you say it indicates** acceptance **of** only **half the statement,** does it indicate acceptance **of the first clause,** i.e., I am hereby a nazirite, **or the last clause,** i.e., it is incumbent upon me to shave a nazirite?
 
 
 ###### Nazir 11b:9
@@ -3107,7 +3107,7 @@ The Gemara answers: **Here,** with regard to impurity, **it is different, as the
 **גְּמָ׳** אָמַר רַב: יוֹם שִׁבְעִים עוֹלֶה לְכָאן וּלְכָאן. תְּנַן: נוֹלַד לוֹ עַד שִׁבְעִים — לֹא הִפְסִיד כְּלוּם. וְאִי סָלְקָא דַּעְתָּךְ עוֹלָה לְכָאן וּלְכָאן, אִיתְּגוֹרֵי מִיתְּגַר! אֶלָּא בְּדִין הוּא דְּלָא לִיתְנֵי ״עַד שִׁבְעִים״, וּמִשּׁוּם דְּקָתָנֵי סֵיפָא ״אַחַר שִׁבְעִים סוֹתֵר שִׁבְעִים״, קָתָנֵי רֵישָׁא ״שִׁבְעִים״.
 
 
-**GEMARA:** **Rav said: The seventieth day** itself **counts for here and for there,** as the last of the seventy days of his term of naziriteship as well as the first day of the naziriteship for his son. The Gemara questions Rav’s statement. **We learned** in the mishna: If a son is **born to him up to seventy, he has not lost anything.** This seems to include the seventieth day as well. **And if it enters your mind** that it **counts for here and for there,** not only has he not lost anything, but he even **gains** a day, so why would the mishna state: He has not lost anything? The Gemara answers: **Rather, by right** the mishna should **not** have **taught: Up to seventy** he has not lost anything, since if the son is born on the seventieth day he actually gains, as stated above, **but due to** the fact **that it is taught** in **the last clause** of the mishna: **After seventy it negates seventy,** in which case he does lose, the *tanna* therefore **teaches the first clause** with the contrasting expression: Up to **seventy** he has not lost anything.
+**GEMARA: Rav said: The seventieth day** itself **counts for here and for there,** as the last of the seventy days of his term of naziriteship as well as the first day of the naziriteship for his son. The Gemara questions Rav’s statement. **We learned** in the mishna: If a son is **born to him up to seventy, he has not lost anything.** This seems to include the seventieth day as well. **And if it enters your mind** that it **counts for here and for there,** not only has he not lost anything, but he even **gains** a day, so why would the mishna state: He has not lost anything? The Gemara answers: **Rather, by right** the mishna should **not** have **taught: Up to seventy** he has not lost anything, since if the son is born on the seventieth day he actually gains, as stated above, **but due to** the fact **that it is taught** in **the last clause** of the mishna: **After seventy it negates seventy,** in which case he does lose, the *tanna* therefore **teaches the first clause** with the contrasting expression: Up to **seventy** he has not lost anything.
 
 
 ###### Nazir 15a:4
@@ -3319,7 +3319,7 @@ The Gemara poses a question with regard to Rabbi Yosei’s statement: **And** as
 **מִי שֶׁאָמַר** ״הֲרֵינִי נָזִיר״ — מְגַלֵּחַ יוֹם שְׁלֹשִׁים וְאֶחָד, וְאִם גִּילַּח לְיוֹם שְׁלֹשִׁים — יָצָא. ״הֲרֵינִי נָזִיר שְׁלֹשִׁים יוֹם״ — אִם גִּילַּח לְיוֹם שְׁלֹשִׁים לֹא יָצָא.
 
 
-**MISHNA:** **One who said: I am hereby a nazirite,** without specifying how long his term of naziriteship would last, **shaves** his hair on the **thirty-first day** after the start of his naziriteship, as an unspecified term of naziriteship lasts thirty days. **And if he shaved on the thirtieth day, he has fulfilled** his obligation. If he explicitly said: **I am hereby a nazirite** for **thirty days,** then, **if he shaved on the thirtieth day, he has not fulfilled** his obligation. Since the naziriteship would have been for thirty days even without him stating: For thirty days, this addition is understood to indicate that he will observe naziriteship for a full thirty days.
+**MISHNA: One who said: I am hereby a nazirite,** without specifying how long his term of naziriteship would last, **shaves** his hair on the **thirty-first day** after the start of his naziriteship, as an unspecified term of naziriteship lasts thirty days. **And if he shaved on the thirtieth day, he has fulfilled** his obligation. If he explicitly said: **I am hereby a nazirite** for **thirty days,** then, **if he shaved on the thirtieth day, he has not fulfilled** his obligation. Since the naziriteship would have been for thirty days even without him stating: For thirty days, this addition is understood to indicate that he will observe naziriteship for a full thirty days.
 
 
 ###### Nazir 16a:5
@@ -3399,7 +3399,7 @@ The mishna also taught that if one said: **I am hereby a nazirite** for **one hu
 **מַתְנִי׳** מִי שֶׁנָּזַר וְהוּא בְּבֵית הַקְּבָרוֹת, אֲפִילּוּ הָיָה שָׁם שְׁלֹשִׁים יוֹם — אֵין עוֹלִין לוֹ מִן הַמִּנְיָן, וְאֵינוֹ מֵבִיא קׇרְבַּן טוּמְאָה. יָצָא וְנִכְנַס — עוֹלִין לוֹ מִן הַמִּנְיָן, וּמֵבִיא קׇרְבַּן טוּמְאָה.
 
 
-**MISHNA:** **One who took a vow of naziriteship while in a cemetery, even if he was there** for a full **thirty days** without leaving, those days he spent in the cemetery **do not count** as part **of his tally,** since his naziriteship has not yet gone into effect. **And he** therefore **does not bring** the three **offerings of impurity,** brought by a nazirite when rendered ritually impure by contact with a corpse, despite having been in a cemetery. If **he left** the cemetery **and entered** it again, those days **do count** as part **of his tally,** meaning the naziriteship takes effect, **and he does bring the offerings of impurity** for reentering the cemetery.
+**MISHNA: One who took a vow of naziriteship while in a cemetery, even if he was there** for a full **thirty days** without leaving, those days he spent in the cemetery **do not count** as part **of his tally,** since his naziriteship has not yet gone into effect. **And he** therefore **does not bring** the three **offerings of impurity,** brought by a nazirite when rendered ritually impure by contact with a corpse, despite having been in a cemetery. If **he left** the cemetery **and entered** it again, those days **do count** as part **of his tally,** meaning the naziriteship takes effect, **and he does bring the offerings of impurity** for reentering the cemetery.
 
 
 ###### Nazir 16b:4
@@ -3421,7 +3421,7 @@ The mishna also taught that if one said: **I am hereby a nazirite** for **one hu
 **גְּמָ׳** אִיתְּמַר, מִי שֶׁנָּזַר וְהוּא בְּבֵית הַקְּבָרוֹת, רַבִּי יוֹחָנָן אָמַר: נְזִירוּת חָלָה עָלָיו, וְרֵישׁ לָקִישׁ אָמַר: אֵין נְזִירוּת חָלָה עָלָיו. רַבִּי יוֹחָנָן אָמַר נְזִירוּת חָלָה עָלָיו, סָבַר: מִיתְּלָא תַּלְיָא וְקָיְימָא, כֵּיוָן דְּמַשְׁכְּחָא טׇהֳרָה, חָיְילָא. וְרֵישׁ לָקִישׁ אָמַר: אֵין נְזִירוּת חָלָה עָלָיו. אִי הָדַר וְאָמַר — חָיְילָא עֲלֵיהּ, וְאִי לָא — לָא.
 
 
-**GEMARA:** **It was stated** that the *amora’im* disagree with regard to **one who vowed to be a nazirite** while **in a cemetery. Rabbi Yoḥanan said: Naziriteship takes effect for him, and Reish Lakish said: Naziriteship does not take effect for him.** The Gemara clarifies their respective opinions: **Rabbi Yoḥanan,** who **said naziriteship takes effect for him, holds** that from the moment he accepts naziriteship upon himself it is **pending,** so that **when** it **is found** that he is in a state of **ritual purity** it **takes** immediate **effect.** The vow registers from when he states it, but it cannot take effect in practice as long as he stands in a ritually impure location. **And Reish Lakish said** that **naziriteship does not take effect for him** at all. Consequently, **if** he **again said** after leaving the cemetery that he accepts a vow of naziriteship, **it takes effect for him; but if** he does **not** repeat his vow, he is **not** a nazirite.
+**GEMARA: It was stated** that the *amora’im* disagree with regard to **one who vowed to be a nazirite** while **in a cemetery. Rabbi Yoḥanan said: Naziriteship takes effect for him, and Reish Lakish said: Naziriteship does not take effect for him.** The Gemara clarifies their respective opinions: **Rabbi Yoḥanan,** who **said naziriteship takes effect for him, holds** that from the moment he accepts naziriteship upon himself it is **pending,** so that **when** it **is found** that he is in a state of **ritual purity** it **takes** immediate **effect.** The vow registers from when he states it, but it cannot take effect in practice as long as he stands in a ritually impure location. **And Reish Lakish said** that **naziriteship does not take effect for him** at all. Consequently, **if** he **again said** after leaving the cemetery that he accepts a vow of naziriteship, **it takes effect for him; but if** he does **not** repeat his vow, he is **not** a nazirite.
 
 
 ###### Nazir 16b:6
@@ -4088,7 +4088,7 @@ The Gemara comments: **And it was necessary** for the verse **to write “days�
 **מַתְנִי׳** מִי שֶׁנָּזַר נְזִירוּת הַרְבֵּה, וְהִשְׁלִים אֶת נְזִירוּתוֹ, וְאַחַר כָּךְ בָּא לָאָרֶץ, בֵּית שַׁמַּאי אוֹמְרִים: נָזִיר שְׁלֹשִׁים יוֹם, וּבֵית הִילֵּל אוֹמְרִים: נָזִיר בַּתְּחִלָּה.
 
 
-**MISHNA:** **One who vowed many** days of **naziriteship** while outside Eretz Yisrael, **and completed his naziriteship, and afterward came to Eretz** Yisrael, in order to bring the offerings at the end of his naziriteship, **Beit Shammai say:** He must be **a nazirite** for **thirty days,** so that he has observed a term of naziriteship in ritual purity in Eretz Yisrael, **and Beit Hillel say:** He is **a nazirite from the beginning,** that is, he must observe his entire naziriteship again.
+**MISHNA: One who vowed many** days of **naziriteship** while outside Eretz Yisrael, **and completed his naziriteship, and afterward came to Eretz** Yisrael, in order to bring the offerings at the end of his naziriteship, **Beit Shammai say:** He must be **a nazirite** for **thirty days,** so that he has observed a term of naziriteship in ritual purity in Eretz Yisrael, **and Beit Hillel say:** He is **a nazirite from the beginning,** that is, he must observe his entire naziriteship again.
 
 
 ###### Nazir 19b:8
@@ -4110,7 +4110,7 @@ The mishna cites a related story: **An incident** occurred **with regard to Quee
 **גְּמָ׳** קָתָנֵי רֵישָׁא: בֵּית שַׁמַּאי אוֹמְרִים: נָזִיר שְׁלֹשִׁים יוֹם, וּבֵית הִלֵּל אוֹמְרִים: נָזִיר בַּתְּחִלָּה. לֵימָא בְּהָא קָמִיפַּלְגִי, דְּבֵית שַׁמַּאי סָבְרִי: אֶרֶץ הָעַמִּים מִשּׁוּם גּוּשָׁהּ גָּזְרוּ עָלֶיהָ,
 
 
-**GEMARA:** **The first clause** of the mishna **teaches** that **Beit Shammai say:** He must be **a nazirite** for **thirty days, and Beit Hillel say:** He is **a nazirite from the beginning.** The Gemara suggests a possible explanation of their dispute: **Let us say that they disagree about this,** that **Beit Shammai hold** that when the Sages declared that the **land of the nations** outside of Eretz Yisrael is impure, **they decreed** so **with regard to its earth.** In other words, they decreed that only the earth of the land of the nations is impure, but its airspace remains pure. If so, it is not a severe level of ritual impurity, and one who observed a vow of naziriteship outside of Eretz Yisrael is not considered to be impure to the extent that he would be required to start his naziriteship afresh once entering Eretz Yisrael,
+**GEMARA: The first clause** of the mishna **teaches** that **Beit Shammai say:** He must be **a nazirite** for **thirty days, and Beit Hillel say:** He is **a nazirite from the beginning.** The Gemara suggests a possible explanation of their dispute: **Let us say that they disagree about this,** that **Beit Shammai hold** that when the Sages declared that the **land of the nations** outside of Eretz Yisrael is impure, **they decreed** so **with regard to its earth.** In other words, they decreed that only the earth of the land of the nations is impure, but its airspace remains pure. If so, it is not a severe level of ritual impurity, and one who observed a vow of naziriteship outside of Eretz Yisrael is not considered to be impure to the extent that he would be required to start his naziriteship afresh once entering Eretz Yisrael,
 
 
 
@@ -4245,7 +4245,7 @@ If one said: **I am hereby a nazirite, and his wife heard** him **and said: And 
 **גְּמָ׳** יָתֵיב רֵישׁ לָקִישׁ קַמֵּיהּ דְּרַבִּי יְהוּדָה נְשִׂיאָה וְיָתֵיב וְקָאָמַר: וְהוּא שֶׁהִתְפִּיסוּ כּוּלָּן בְּתוֹךְ כְּדֵי דִיבּוּר. וְכַמָּה תּוֹךְ כְּדֵי דִיבּוּר — כְּדֵי שְׁאֵלַת שָׁלוֹם, וְכַמָּה כְּדֵי שְׁאֵלַת שָׁלוֹם — כְּדֵי שֶׁאוֹמֵר שָׁלוֹם תַּלְמִיד לָרַב.
 
 
-**GEMARA:** **Reish Lakish sat before Rabbi Yehuda Nesia, and he sat and said** in explanation of the mishna: **And this** *halakha*, that they are all nazirites, applies only **when they all** took a vow by **associating** themselves with the previous vow **within the time required for speaking** a short phrase. The Gemara asks: **And how much** time is included in the measure of: **Within the time required for speaking** a short phrase? The Gemara answers: It is the time necessary **for greeting** someone. The Gemara asks: **And how much is** the time necessary **for greeting** someone? The Gemara answers that it is the time necessary **for a student to say: Peace** upon you, my teacher, **to** his **rabbi.**
+**GEMARA: Reish Lakish sat before Rabbi Yehuda Nesia, and he sat and said** in explanation of the mishna: **And this** *halakha*, that they are all nazirites, applies only **when they all** took a vow by **associating** themselves with the previous vow **within the time required for speaking** a short phrase. The Gemara asks: **And how much** time is included in the measure of: **Within the time required for speaking** a short phrase? The Gemara answers: It is the time necessary **for greeting** someone. The Gemara asks: **And how much is** the time necessary **for greeting** someone? The Gemara answers that it is the time necessary **for a student to say: Peace** upon you, my teacher, **to** his **rabbi.**
 
 
 ###### Nazir 20b:6
@@ -4733,7 +4733,7 @@ The Gemara rejects this argument: **No; actually,** it is possible that one **as
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״אִישָׁהּ הֲפֵרָם וַה׳ יִסְלַח לָהּ״ — בְּאִשָּׁה שֶׁהֵפֵר לָהּ בַּעְלָהּ וְהִיא לֹא יָדְעָה הַכָּתוּב מְדַבֵּר, שֶׁהִיא צְרִיכָה כַּפָּרָה וּסְלִיחָה.
 
 
-**GEMARA:** **The Sages taught** with regard to a verse in the section discussing vows: **“Her husband has nullified them, and the Lord will forgive her”** (Numbers 30:13), that **the verse is speaking of a woman whose husband nullified her** vow **and she did not know** that he had done so. It teaches **that** if she performs the actions prohibited by the vow **she requires atonement and forgiveness.**
+**GEMARA: The Sages taught** with regard to a verse in the section discussing vows: **“Her husband has nullified them, and the Lord will forgive her”** (Numbers 30:13), that **the verse is speaking of a woman whose husband nullified her** vow **and she did not know** that he had done so. It teaches **that** if she performs the actions prohibited by the vow **she requires atonement and forgiveness.**
 
 
 ###### Nazir 23a:4
@@ -5987,7 +5987,7 @@ The Gemara analyzes these opinions: **And the first *tanna*** could have **said 
 **מַתְנִי׳** הָאִישׁ מַדִּיר אֶת בְּנוֹ בְּנָזִיר, וְאֵין הָאִשָּׁה מַדֶּרֶת אֶת בְּנָהּ בְּנָזִיר. כֵּיצַד? גִּילַּח, אוֹ שֶׁגִּילְּחוּהוּ קְרוֹבָיו. מִיחָה, אוֹ שֶׁמִּיחוּ קְרוֹבָיו.
 
 
-**MISHNA:** **A man can vow** that **his** minor **son should be a nazirite,** i.e., a father can declare his son a nazirite, **but a woman cannot vow** that **her son should be a nazirite. How so;** what are the details of this naziriteship? If the son **shaved** his hair, thereby demonstrating his rejection of the vow imposed by his father; **or** if **his relatives shaved him;** or if the son **objected** by saying that he has no desire for this naziriteship; **or if his relatives objected** on his behalf, the naziriteship is canceled.
+**MISHNA: A man can vow** that **his** minor **son should be a nazirite,** i.e., a father can declare his son a nazirite, **but a woman cannot vow** that **her son should be a nazirite. How so;** what are the details of this naziriteship? If the son **shaved** his hair, thereby demonstrating his rejection of the vow imposed by his father; **or** if **his relatives shaved him;** or if the son **objected** by saying that he has no desire for this naziriteship; **or if his relatives objected** on his behalf, the naziriteship is canceled.
 
 
 ###### Nazir 28b:9
@@ -6381,7 +6381,7 @@ The Gemara clarifies: **This works out well according to** the opinion of **Rabb
 **מַתְנִי׳** הָאִישׁ מְגַלֵּחַ עַל נְזִירוּת אָבִיו, וְאֵין הָאִשָּׁה מְגַלַּחַת עַל נְזִירוּת אָבִיהָ. כֵּיצַד? מִי שֶׁהָיָה אָבִיו נָזִיר, וְהִפְרִישׁ מָעוֹת סְתוּמִים עַל נְזִירוּתוֹ וָמֵת, וְאָמַר: ״הֲרֵינִי נָזִיר עַל מְנָת שֶׁאֲגַלֵּחַ עַל מְעוֹת אַבָּא״.
 
 
-**MISHNA:** **A man can shave,** i.e., bring the offerings at the close of his term of naziriteship, **by** using offerings originally designated for **his father’s naziriteship, but a woman cannot shave by** means of the offerings for **her father’s naziriteship. How so;** how is this *halakha* applied? It applies to **one whose father was a nazirite and separated unallocated money for his naziriteship,** i.e., he did not state which coins were for which of his offerings, **and he died** before buying the animals, **and** the son **said** after his father’s death: **I am hereby a nazirite on the condition that I will shave by** means of **the money** that my **father** set aside.
+**MISHNA: A man can shave,** i.e., bring the offerings at the close of his term of naziriteship, **by** using offerings originally designated for **his father’s naziriteship, but a woman cannot shave by** means of the offerings for **her father’s naziriteship. How so;** how is this *halakha* applied? It applies to **one whose father was a nazirite and separated unallocated money for his naziriteship,** i.e., he did not state which coins were for which of his offerings, **and he died** before buying the animals, **and** the son **said** after his father’s death: **I am hereby a nazirite on the condition that I will shave by** means of **the money** that my **father** set aside.
 
 
 ###### Nazir 30a:6
@@ -6535,7 +6535,7 @@ The Gemara raises another dilemma: If **his father** was **a permanent nazirite 
 **בֵּית שַׁמַּאי** אוֹמְרִים: הֶקְדֵּשׁ טָעוּת — הֶקְדֵּשׁ,
 
 
-**MISHNA:** **Beit Shammai say: Consecration** that one performs in **error** nevertheless renders property **consecrated,**
+**MISHNA: Beit Shammai say: Consecration** that one performs in **error** nevertheless renders property **consecrated,**
 
 
 
@@ -7200,7 +7200,7 @@ The mishna continues: A fifth person added: **I am hereby a nazirite if this is 
 **שְׁלֹשָׁה מִינִין** אֲסוּרִין בַּנָּזִיר: הַטּוּמְאָה, וְהַתִּגְלַחַת, וְהַיּוֹצֵא מִן הַגֶּפֶן. וְכׇל הַיּוֹצֵא מִן הַגֶּפֶן מִצְטָרְפִין זֶה עִם זֶה. וְאֵין חַיָּיב עַד שֶׁיֹּאכַל מִן הָעֲנָבִים כַּזַּיִת.
 
 
-**MISHNA:** **Three types** of actions **are prohibited for a nazirite: The** contraction of **ritual impurity** from a corpse, **and the shaving** of one’s hair, **and** eating or drinking any substances **that emerge from the vine.** The mishna adds: **And all** products **that emerge from the vine combine with one another** to the amount that renders a nazirite liable to receive lashes. **And he is liable only if he eats an olive-bulk of the grapes.**
+**MISHNA: Three types** of actions **are prohibited for a nazirite: The** contraction of **ritual impurity** from a corpse, **and the shaving** of one’s hair, **and** eating or drinking any substances **that emerge from the vine.** The mishna adds: **And all** products **that emerge from the vine combine with one another** to the amount that renders a nazirite liable to receive lashes. **And he is liable only if he eats an olive-bulk of the grapes.**
 
 
 
@@ -8363,7 +8363,7 @@ Rav Pappa himself **raised** his **objection to** Abaye’s opinion based on the
 **מַתְנִי׳** סְתַם נְזִירוּת — שְׁלֹשִׁים יוֹם. גִּילַּח אוֹ שֶׁגִּילְּחוּהוּ לִסְטִים — סוֹתֵר שְׁלֹשִׁים יוֹם. נָזִיר שֶׁגִּילַּח בֵּין בְּזוּג בֵּין בְּתַעַר, אוֹ שֶׁסִּיפְסֵף כׇּל שֶׁהוּא — חַיָּיב.
 
 
-**MISHNA:** **A naziriteship** of **unspecified** length lasts for **thirty days.** If a nazirite **shaved** his hair during that period, **or if he was shaved by bandits [*listim*]** against his will, this **negates thirty days** of his naziriteship, which he must count afresh. With regard to **a nazirite who shaved** his hair, **whether** he did so **with scissors or with a razor, or** if he **pulled out [*sifsef* ] any amount,** he **is liable.**
+**MISHNA: A naziriteship** of **unspecified** length lasts for **thirty days.** If a nazirite **shaved** his hair during that period, **or if he was shaved by bandits [*listim*]** against his will, this **negates thirty days** of his naziriteship, which he must count afresh. With regard to **a nazirite who shaved** his hair, **whether** he did so **with scissors or with a razor, or** if he **pulled out [*sifsef* ] any amount,** he **is liable.**
 
 
 ###### Nazir 39a:4
@@ -8374,7 +8374,7 @@ Rav Pappa himself **raised** his **objection to** Abaye’s opinion based on the
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: הַאי מַזְיָא מִלְּתַחַת רָבֵי אוֹ מִלְּעֵיל? לְמַאי נָפְקָא מִינַּהּ? לְנָזִיר שֶׁגִּילְּחוּהוּ לִיסְטִים וְשִׁיְּירוּ בּוֹ כְּדֵי לָכוֹף רֹאשׁוֹ לְעִיקָּרוֹ.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: Does **this hair** that grows on the body **grow from the bottom or from the top?** Which part of the hair is new? The Gemara explains: **What** is the **difference** between these possibilities? The Gemara answers: It is relevant for the case **of a nazirite who was shaved by bandits** or shaved himself, **but** his head was not entirely shaved. Rather, **they left** part **of it,** so that the hair is long **enough to bend its end to its root.**
+**GEMARA: A dilemma was raised before** the Sages: Does **this hair** that grows on the body **grow from the bottom or from the top?** Which part of the hair is new? The Gemara explains: **What** is the **difference** between these possibilities? The Gemara answers: It is relevant for the case **of a nazirite who was shaved by bandits** or shaved himself, **but** his head was not entirely shaved. Rather, **they left** part **of it,** so that the hair is long **enough to bend its end to its root.**
 
 
 ###### Nazir 39a:5
@@ -8986,7 +8986,7 @@ Similarly, **Rava raised a dilemma:** With regard to **a nazirite who shaved and
 **מַתְנִי׳** נָזִיר חוֹפֵף וּמְפַסְפֵּס, אֲבָל לֹא סוֹרֵק.
 
 
-**MISHNA:** **A nazirite may shampoo [*ḥofef* ]** his head **and separate [*mefaspes*]** his hairs manually, without concern that hairs might fall out. **However, he may not comb** his hair.
+**MISHNA: A nazirite may shampoo [*ḥofef* ]** his head **and separate [*mefaspes*]** his hairs manually, without concern that hairs might fall out. **However, he may not comb** his hair.
 
 
 ###### Nazir 42a:9
@@ -9019,7 +9019,7 @@ This leads to a surprising conclusion, that **the first clause** represents the 
 **מַתְנִי׳** רַבִּי יִשְׁמָעֵאל אוֹמֵר: לֹא יָחוֹף בַּאֲדָמָה, מִפְּנֵי שֶׁמַּשֶּׁרֶת אֶת הַשֵּׂעָר.
 
 
-**MISHNA:** **Rabbi Yishmael says:** A nazirite **may not shampoo** his hair **with earth because** this **causes the hair to fall out.**
+**MISHNA: Rabbi Yishmael says:** A nazirite **may not shampoo** his hair **with earth because** this **causes the hair to fall out.**
 
 
 ###### Nazir 42a:12
@@ -9030,7 +9030,7 @@ This leads to a surprising conclusion, that **the first clause** represents the 
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: ״מִפְּנֵי שֶׁהִיא מַשֶּׁרֶת אֶת הַשֵּׂעָר״ תְּנַן, אוֹ דִּלְמָא: ״מִפְּנֵי הַמַּשֶּׁרֶת״ תְּנַן? לְמַאי נָפְקָא מִינַּהּ?
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: What is the precise wording of the mishna? Do **we learn: Because it removes hair,** i.e., earth in general removes hair, **or do we perhaps learn: Because of that which removes** hair. In other words, although some types of earth do not remove hair, it is prohibited to use these as well, due to those types that do remove hair. The Gemara inquires: **What** is the **difference** of this textual question?
+**GEMARA: A dilemma was raised before** the Sages: What is the precise wording of the mishna? Do **we learn: Because it removes hair,** i.e., earth in general removes hair, **or do we perhaps learn: Because of that which removes** hair. In other words, although some types of earth do not remove hair, it is prohibited to use these as well, due to those types that do remove hair. The Gemara inquires: **What** is the **difference** of this textual question?
 
 
 ###### Nazir 42a:13
@@ -9052,7 +9052,7 @@ The Gemara explains: There is a difference in a case **where there is** a type o
 **מַתְנִי׳** נָזִיר שֶׁהָיָה שׁוֹתֶה יַיִן כׇּל הַיּוֹם — אֵינוֹ חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ: ״אַל תִּשְׁתֶּה״ ״אַל תִּשְׁתֶּה״, וְהוּא שׁוֹתֶה — חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מְגַלֵּחַ כׇּל הַיּוֹם — אֵינוֹ חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ: ״אַל תְּגַלֵּחַ״ ״אַל תְּגַלֵּחַ״, וְהוּא מְגַלֵּחַ — חַיָּיב עַל כׇּל אַחַת וְאַחַת. הָיָה מִטַּמֵּא לְמֵתִים כׇּל הַיּוֹם — אֵינוֹ חַיָּיב אֶלָּא אַחַת. אָמְרוּ לוֹ: ״אַל תִּטַּמֵּא״ ״אַל תִּטַּמֵּא״, וְהוּא מִטַּמֵּא — חַיָּיב עַל כׇּל אַחַת וְאַחַת.
 
 
-**MISHNA:** **A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If people **said to him** during the course of the day: **Do not drink, do not drink, and** nevertheless **he** continues to **drink, he is liable for each and every** time he was warned. If a nazirite **kept shaving all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and he shaves, he is liable for each and every** time he was warned. If he **became ritually impure from a corpse** many times **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not become impure, do not become impure, and he** continues to **become impure, he is liable for each and every** time he was warned.
+**MISHNA: A nazirite who was drinking wine all day is liable** to receive **only one** set of lashes. If people **said to him** during the course of the day: **Do not drink, do not drink, and** nevertheless **he** continues to **drink, he is liable for each and every** time he was warned. If a nazirite **kept shaving all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not shave, do not shave, and he shaves, he is liable for each and every** time he was warned. If he **became ritually impure from a corpse** many times **all day, he is liable** to receive **only one** set of lashes. If **they said to him: Do not become impure, do not become impure, and he** continues to **become impure, he is liable for each and every** time he was warned.
 
 
 
@@ -9427,7 +9427,7 @@ The Gemara answers: **That** *baraita* **also** represents the opinion of **Rabb
 **מַתְנִי׳** שְׁלֹשָׁה מִינִין אֲסוּרִין בַּנָּזִיר: הַטּוּמְאָה, וְהַתִּגְלַחַת, וְהַיּוֹצֵא מִן הַגֶּפֶן. חוֹמֶר בַּטּוּמְאָה וּבַתִּגְלַחַת מִבַּיּוֹצֵא מִן הַגֶּפֶן, שֶׁהַטּוּמְאָה וְהַתִּגְלַחַת — סוֹתְרִין, וְהַיּוֹצֵא מִן הַגֶּפֶן — אֵינוֹ סוֹתֵר.
 
 
-**MISHNA:** **Three types** of actions **are prohibited for a nazirite:** Contracting **ritual impurity** imparted by a corpse, **and shaving** his hair, **and** eating or drinking any substances **that emerge from the vine.** There is a greater **stricture with regard to** the prohibitions of **impurity and shaving than** that of substances **that emerge from the vine, as impurity and shaving negate** his naziriteship, i.e., he must add thirty days to his term of naziriteship or start it afresh. **But** if he eats or drinks **that** which **emerges from the vine,** this **does not negate** his naziriteship.
+**MISHNA: Three types** of actions **are prohibited for a nazirite:** Contracting **ritual impurity** imparted by a corpse, **and shaving** his hair, **and** eating or drinking any substances **that emerge from the vine.** There is a greater **stricture with regard to** the prohibitions of **impurity and shaving than** that of substances **that emerge from the vine, as impurity and shaving negate** his naziriteship, i.e., he must add thirty days to his term of naziriteship or start it afresh. **But** if he eats or drinks **that** which **emerges from the vine,** this **does not negate** his naziriteship.
 
 
 ###### Nazir 44a:5
@@ -9989,7 +9989,7 @@ The Gemara questions this statement from a different perspective: **And** one ca
 **גְּמָ׳** תָּנוּ רַבָּנַן: ״וְאַחַר יִשְׁתֶּה הַנָּזִיר יַיִן״ — אַחַר הַמַּעֲשִׂים כּוּלָּן, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. וַחֲכָמִים אוֹמְרִים: אַחַר מַעֲשֶׂה יְחִידִי.
 
 
-**GEMARA:** **The Sages taught:** It states at the end of the passage dealing with naziriteship: **“And after that the nazirite may drink wine”** (Numbers 6:20), which means **after all the actions,** i.e., after he has sacrificed all the offerings and shaved, thereby completing the entire ritual of a nazirite. This is **the statement of Rabbi Eliezer. And the Rabbis say: After a single action.** He may drink wine after sacrificing one offering, even if he has yet to shave, as shaving is not indispensable for being permitted to drink wine.
+**GEMARA: The Sages taught:** It states at the end of the passage dealing with naziriteship: **“And after that the nazirite may drink wine”** (Numbers 6:20), which means **after all the actions,** i.e., after he has sacrificed all the offerings and shaved, thereby completing the entire ritual of a nazirite. This is **the statement of Rabbi Eliezer. And the Rabbis say: After a single action.** He may drink wine after sacrificing one offering, even if he has yet to shave, as shaving is not indispensable for being permitted to drink wine.
 
 
 ###### Nazir 46a:3
@@ -10168,7 +10168,7 @@ Conversely, **according to** the opinion of **Beit Shammai he has a remedy,** as
 **גְּמָ׳** אָמַר רַב אַדָּא בַּר אַהֲבָה: זֹאת אוֹמֶרֶת, קָסָבַר רַבִּי שִׁמְעוֹן: נָזִיר שֶׁגִּילַּח עַל שַׁלְמֵי נְדָבָה יָצָא. מַאי טַעְמָא? דְּאָמַר קְרָא: ״וְנָתַן עַל הָאֵשׁ אֲשֶׁר תַּחַת זֶבַח הַשְּׁלָמִים״, וְלֹא כָּתַב ״עַל שְׁלָמָיו״.
 
 
-**GEMARA:** **Rav Adda bar Ahava said: That is to say** that **Rabbi Shimon maintains** that **a nazirite who shaved** based **upon voluntary peace-offerings has fulfilled** his obligation. A peace-offering that was sacrificed not for its own sake does not count toward the fulfillment of one’s obligation but is considered a voluntary gift-offering. It is clear from the mishna that Rabbi Shimon maintains that shaving based upon any valid offering, even a peace-offering of this type, is effective. **What is the reason** for this? It is **as the verse states: “And put it on the fire which is under the sacrifice of the peace-offering”** (Numbers 6:18), **and it is not written: On his peace-offering.** This indicates that he fulfills his obligation with any type of peace-offering.
+**GEMARA: Rav Adda bar Ahava said: That is to say** that **Rabbi Shimon maintains** that **a nazirite who shaved** based **upon voluntary peace-offerings has fulfilled** his obligation. A peace-offering that was sacrificed not for its own sake does not count toward the fulfillment of one’s obligation but is considered a voluntary gift-offering. It is clear from the mishna that Rabbi Shimon maintains that shaving based upon any valid offering, even a peace-offering of this type, is effective. **What is the reason** for this? It is **as the verse states: “And put it on the fire which is under the sacrifice of the peace-offering”** (Numbers 6:18), **and it is not written: On his peace-offering.** This indicates that he fulfills his obligation with any type of peace-offering.
 
 
 
@@ -10234,7 +10234,7 @@ The Gemara cites the rest of the mishna, which also indicates that the *tanna’
 **כֹּהֵן גָּדוֹל** וְנָזִיר אֵין מִיטַּמְּאִין לִקְרוֹבֵיהֶן, אֲבָל מִיטַּמְּאִין לְמֵת מִצְוָה. הָיוּ מְהַלְּכִין בַּדֶּרֶךְ וּמָצְאוּ מֵת מִצְוָה — רַבִּי אֱלִיעֶזֶר אוֹמֵר: יִטַּמֵּא כֹּהֵן גָּדוֹל, וְאַל יִטַּמֵּא נָזִיר. וַחֲכָמִים אוֹמְרִים: יִטַּמֵּא נָזִיר, וְאַל יִטַּמֵּא כֹּהֵן הֶדְיוֹט.
 
 
-**MISHNA:** **A High Priest and a nazirite may not become ritually impure** even **to** bury **their** deceased **relatives. However, they become impure to** bury **a corpse with no one to bury it [*met mitzva*].** If one of them comes across the corpse of a Jew, and there is nobody else available to bury it, he must bury the body. If a High Priest and a nazirite **were walking along the way and they found a *met mitzva*,** and one of them can tend to the burial by himself, **Rabbi Eliezer says: Let** the **High Priest become impure, and** do **not let** the **nazirite become impure. And the Rabbis say: Let** the **nazirite become impure, and** do **not let** even **a common priest become impure.**
+**MISHNA: A High Priest and a nazirite may not become ritually impure** even **to** bury **their** deceased **relatives. However, they become impure to** bury **a corpse with no one to bury it [*met mitzva*].** If one of them comes across the corpse of a Jew, and there is nobody else available to bury it, he must bury the body. If a High Priest and a nazirite **were walking along the way and they found a *met mitzva*,** and one of them can tend to the burial by himself, **Rabbi Eliezer says: Let** the **High Priest become impure, and** do **not let** the **nazirite become impure. And the Rabbis say: Let** the **nazirite become impure, and** do **not let** even **a common priest become impure.**
 
 
 ###### Nazir 47a:7
@@ -10722,7 +10722,7 @@ The Gemara asks: According to the derivation of Rabbi Akiva, **why do I** need t
 **מַתְנִי׳** עַל אֵלּוּ טוּמְאוֹת הַנָּזִיר מְגַלֵּחַ: עַל הַמֵּת, וְעַל כְּזַיִת מִן הַמֵּת, וְעַל כְּזַיִת נֶצֶל, וְעַל מְלֹא תַּרְווֹד רָקָב. עַל הַשִּׁדְרָה, וְעַל הַגּוּלְגּוֹלֶת, וְעַל אֵבֶר מִן הַמֵּת, וְעַל אֵבֶר מִן הַחַי שֶׁיֵּשׁ עָלָיו בָּשָׂר כָּרָאוּי, וְעַל חֲצִי קַב עֲצָמוֹת, וְעַל חֲצִי לוֹג דָּם.
 
 
-**MISHNA:** **A nazirite shaves for** having become impure from **these** following sources of **ritual impurity: For** having become impure with impurity imparted by **a corpse; and for** impurity imparted by **an olive-bulk of a corpse; and for** impurity imparted by **an olive-bulk of fluid [*netzel*]** from a corpse; **and for** impurity imparted by **a full ladle [*tarvad*] of dust** from a corpse; and **for** impurity imparted by **the spine; and for** impurity imparted by **the skull; and for** impurity imparted by **a limb from a corpse or for** impurity imparted by **a limb** severed **from a living** person, **upon** either of **which there is a fitting** quantity of **flesh; and for** impurity imparted by **a half-*kav* of bones** from a corpse; **and for** impurity imparted by **a half-*log*** of **blood.**
+**MISHNA: A nazirite shaves for** having become impure from **these** following sources of **ritual impurity: For** having become impure with impurity imparted by **a corpse; and for** impurity imparted by **an olive-bulk of a corpse; and for** impurity imparted by **an olive-bulk of fluid [*netzel*]** from a corpse; **and for** impurity imparted by **a full ladle [*tarvad*] of dust** from a corpse; and **for** impurity imparted by **the spine; and for** impurity imparted by **the skull; and for** impurity imparted by **a limb from a corpse or for** impurity imparted by **a limb** severed **from a living** person, **upon** either of **which there is a fitting** quantity of **flesh; and for** impurity imparted by **a half-*kav* of bones** from a corpse; **and for** impurity imparted by **a half-*log*** of **blood.**
 
 
 ###### Nazir 49b:3
@@ -10755,7 +10755,7 @@ The Gemara asks: According to the derivation of Rabbi Akiva, **why do I** need t
 **גְּמָ׳** תָּנוּ רַבָּנַן: אַחַר פְּטִירָתוֹ שֶׁל רַבִּי מֵאִיר אָמַר לָהֶן רַבִּי יְהוּדָה לְתַלְמִידָיו: אַל יִכָּנְסוּ תַּלְמִידֵי רַבִּי מֵאִיר לְכָאן, מִפְּנֵי שֶׁקַּנְתְּרָנִין הֵן, וְלֹא לִלְמוֹד תּוֹרָה הֵן בָּאִין, אֶלָּא לְקַפְּחֵנִי בַּהֲלָכוֹת הֵן בָּאִין. דָּחַק סוֹמְכוֹס וְנִכְנַס.
 
 
-**GEMARA:** **The Sages taught: After Rabbi Meir’s death, Rabbi Yehuda said to his students: Do not let the students of Rabbi Meir enter here,** into the house of study, **because they are vexatious and they do not come to study Torah, but they come to overwhelm me with** their ***halakhot*.** Nevertheless, **Sumakhos,** a student of Rabbi Meir, **forced his way and entered** the house of study.
+**GEMARA: The Sages taught: After Rabbi Meir’s death, Rabbi Yehuda said to his students: Do not let the students of Rabbi Meir enter here,** into the house of study, **because they are vexatious and they do not come to study Torah, but they come to overwhelm me with** their ***halakhot*.** Nevertheless, **Sumakhos,** a student of Rabbi Meir, **forced his way and entered** the house of study.
 
 
 ###### Nazir 49b:6
@@ -12194,7 +12194,7 @@ With regard to the issue at hand, **in any event** the *baraita* **teaches: No, 
 **מַתְנִי׳** אָמַר רַבִּי אֱלִיעֶזֶר מִשּׁוּם רַבִּי יְהוֹשֻׁעַ: כׇּל טוּמְאָה מִן הַמֵּת שֶׁנָּזִיר מְגַלֵּחַ עָלֶיהָ — חַיָּיבִין עָלֶיהָ עַל בִּיאַת מִקְדָּשׁ. וְכׇל טוּמְאָה מִן הַמֵּת שֶׁאֵין הַנָּזִיר מְגַלֵּחַ עָלֶיהָ — אֵין חַיָּיבִין עָלֶיהָ עַל בִּיאַת מִקְדָּשׁ.
 
 
-**MISHNA:** **Rabbi Eliezer said in the name of Rabbi Yehoshua:** With regard to **any ritual impurity from a corpse for which a nazirite must shave, one is liable due to** the prohibition of **entering the Temple** after contracting that impurity. If someone who became impure from one of those sources of impurity enters the Temple, he violates the prohibition against an impure individual entering the sacred space. **And** with regard to **any impurity from a corpse for which a nazirite does not shave, one is** likewise **not liable due to** the prohibition of **entering the Temple** after contracting it.
+**MISHNA: Rabbi Eliezer said in the name of Rabbi Yehoshua:** With regard to **any ritual impurity from a corpse for which a nazirite must shave, one is liable due to** the prohibition of **entering the Temple** after contracting that impurity. If someone who became impure from one of those sources of impurity enters the Temple, he violates the prohibition against an impure individual entering the sacred space. **And** with regard to **any impurity from a corpse for which a nazirite does not shave, one is** likewise **not liable due to** the prohibition of **entering the Temple** after contracting it.
 
 
 ###### Nazir 56b:8
@@ -12296,7 +12296,7 @@ Rabbi Eliezer **said to me: What is this, Akiva? One cannot argue by means of an
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: עֶצֶם כִּשְׂעוֹרָה — הֲלָכָה, וּרְבִיעִית דָּם — קַל וָחוֹמֶר, וְאֵין דָּנִין קַל וָחוֹמֶר מֵהֲלָכָה.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages with regard to the *halakha* transmitted to Moses from Sinai mentioned in the mishna: Is the *halakha* that a nazirite must shave for **a bone that is a barley-grain**-**bulk a *halakha*** transmitted to Moses from Sinai, **and** it was the status of **a quarter-***log* **of blood** that Rabbi Akiva sought to derive as **an *a fortiori*** inference, **and** with regard to this claim they said: **One does not derive an *a fortiori*** inference **from a *halakha*** transmitted to Moses from Sinai?
+**GEMARA: A dilemma was raised before** the Sages with regard to the *halakha* transmitted to Moses from Sinai mentioned in the mishna: Is the *halakha* that a nazirite must shave for **a bone that is a barley-grain**-**bulk a *halakha*** transmitted to Moses from Sinai, **and** it was the status of **a quarter-***log* **of blood** that Rabbi Akiva sought to derive as **an *a fortiori*** inference, **and** with regard to this claim they said: **One does not derive an *a fortiori*** inference **from a *halakha*** transmitted to Moses from Sinai?
 
 
 ###### Nazir 57a:2
@@ -13227,7 +13227,7 @@ The Gemara asks: **What** is the **difference** whether he shaves for one reason
 **הַגּוֹיִם אֵין לָהֶם** נְזִירוּת. נָשִׁים וַעֲבָדִים יֵשׁ לָהֶן נְזִירוּת. חוֹמֶר בַּנָּשִׁים מִבָּעֲבָדִים, שֶׁהוּא כּוֹפֶה אֶת עַבְדּוֹ, וְאֵינוֹ כּוֹפֶה אֶת אִשְׁתּוֹ.
 
 
-**MISHNA:** **Gentiles do not have naziriteship,** i.e., the *halakhot* of naziriteship do not apply to gentiles. They are not subject to the prohibitions of a nazirite, nor does one accept their offerings at the end of naziriteship. However, **women and** Canaanite **slaves do have naziriteship.** The mishna adds: There is a greater **stringency in** the case of **women than in** the case of **slaves, as** a master **may force his slave** to drink wine, shave his hair, or become ritually impure from a corpse, despite the slave’s vow of naziriteship, **but** a husband **cannot force his wife** to transgress her naziriteship.
+**MISHNA: Gentiles do not have naziriteship,** i.e., the *halakhot* of naziriteship do not apply to gentiles. They are not subject to the prohibitions of a nazirite, nor does one accept their offerings at the end of naziriteship. However, **women and** Canaanite **slaves do have naziriteship.** The mishna adds: There is a greater **stringency in** the case of **women than in** the case of **slaves, as** a master **may force his slave** to drink wine, shave his hair, or become ritually impure from a corpse, despite the slave’s vow of naziriteship, **but** a husband **cannot force his wife** to transgress her naziriteship.
 
 
 ###### Nazir 61a:7
@@ -13577,7 +13577,7 @@ The Gemara answers: This verse serves **to include** the case of one who vowed b
 **גְּמָ׳** תָּנוּ רַבָּנַן: לְמָה רַבּוֹ כּוֹפוֹ? לִנְזִירוּת, אֲבָל לֹא לִנְדָרִים וְלַעֲרָכִין.
 
 
-**GEMARA:** **The Sages taught** (*Tosefta* 6:4): With regard **to what** matter can **his master force** a slave? **With regard to naziriteship. However,** he **cannot** force his slave in the case **of** other **vows and valuations.** This *baraita* is apparently saying that a master cannot prevent his slave from fulfilling the terms of a vow.
+**GEMARA: The Sages taught** (*Tosefta* 6:4): With regard **to what** matter can **his master force** a slave? **With regard to naziriteship. However,** he **cannot** force his slave in the case **of** other **vows and valuations.** This *baraita* is apparently saying that a master cannot prevent his slave from fulfilling the terms of a vow.
 
 
 ###### Nazir 62b:3
@@ -14194,7 +14194,7 @@ Therefore, to counteract this possibility, **the verse states: “And when the d
 **מַתְנִי׳** הַמּוֹצֵא מֵת בַּתְּחִילָּה, מוּשְׁכָּב כְּדַרְכּוֹ — נוֹטְלוֹ וְאֶת תְּפוּסָתוֹ.
 
 
-**MISHNA:** **One who finds a corpse for the first** time, i.e., he discovers a single corpse in a place that was not previously established as a cemetery, if the corpse is **lying in** the **usual manner** of Jewish burial, **he removes it** from there **and** also **its surrounding** earth. It is assumed that this corpse was buried there alone. There is no concern that this area is a cemetery and therefore the corpse may not be moved, nor does one take into account the possibility that another corpse may be buried in the vicinity.
+**MISHNA: One who finds a corpse for the first** time, i.e., he discovers a single corpse in a place that was not previously established as a cemetery, if the corpse is **lying in** the **usual manner** of Jewish burial, **he removes it** from there **and** also **its surrounding** earth. It is assumed that this corpse was buried there alone. There is no concern that this area is a cemetery and therefore the corpse may not be moved, nor does one take into account the possibility that another corpse may be buried in the vicinity.
 
 
 ###### Nazir 64b:12
@@ -14230,7 +14230,7 @@ One must therefore **examine from that** spot **outward** for **twenty cubits.**
 **גְּמָ׳** אָמַר רַב יְהוּדָה: מָצָא — פְּרָט לְמָצוּי. מֵת — פְּרָט לְהָרוּג. מוּשְׁכָּב — פְּרָט לְיוֹשֵׁב. כְּדַרְכּוֹ — פְּרָט לְשֶׁרֹאשׁוֹ מוּנָּח בֵּין יַרְכוֹתָיו.
 
 
-**GEMARA:** **Rav Yehuda said** the following inferences from the mishna: The phrase: He **found, excludes** a corpse **that** already had **been found.** If it was known that there was one corpse buried in a certain place, the discovery of two previously unknown corpses does not raise the concern that perhaps it is a forgotten graveyard. Similarly, the term **corpse [*met*] excludes a killed [*harug*]** person. Even if there were three corpses found, if there are signs that these people were killed, the area is not assumed to be a graveyard, as they may have been buried where they were found killed. Likewise, the term **lying excludes a sitting** person, as Jews were not generally buried in a seated position. The phrase: **In** the usual **manner, excludes** one **whose head was placed between his thighs,** as that is not the way Jews are buried.
+**GEMARA: Rav Yehuda said** the following inferences from the mishna: The phrase: He **found, excludes** a corpse **that** already had **been found.** If it was known that there was one corpse buried in a certain place, the discovery of two previously unknown corpses does not raise the concern that perhaps it is a forgotten graveyard. Similarly, the term **corpse [*met*] excludes a killed [*harug*]** person. Even if there were three corpses found, if there are signs that these people were killed, the area is not assumed to be a graveyard, as they may have been buried where they were found killed. Likewise, the term **lying excludes a sitting** person, as Jews were not generally buried in a seated position. The phrase: **In** the usual **manner, excludes** one **whose head was placed between his thighs,** as that is not the way Jews are buried.
 
 
 ###### Nazir 65a:3
@@ -14376,7 +14376,7 @@ The Gemara asks another question: If one **examined twenty cubits** from the loc
 **מַתְנִי׳** כׇּל סְפֵק נְגָעִים בַּתְּחִילָּה, טָהוֹר — עַד שֶׁלֹּא נִזְקַק לְטוּמְאָה. מִשֶּׁנִּזְקַק לְטוּמְאָה — סְפֵקוֹ טָמֵא.
 
 
-**MISHNA:** **Any** case of **uncertainty** with regard to **leprous sores** is **initially** deemed **pure until it is established that** it is a case **of ritual impurity. Once** it **has been determined** to be a case **of impurity, uncertainty** concerning **it is** deemed **impure.**
+**MISHNA: Any** case of **uncertainty** with regard to **leprous sores** is **initially** deemed **pure until it is established that** it is a case **of ritual impurity. Once** it **has been determined** to be a case **of impurity, uncertainty** concerning **it is** deemed **impure.**
 
 
 ###### Nazir 65b:5
@@ -14610,7 +14610,7 @@ The Gemara asks: **But** according to **the one who says** that this *halakha* i
 **גְּמָ׳** אֲמַר לֵיהּ רַב לְחִיָּיא בְּרֵיהּ:
 
 
-**GEMARA:** **Rav said to his son Ḥiyya:**
+**GEMARA: Rav said to his son Ḥiyya:**
 
 
 
@@ -16591,7 +16591,7 @@ The Gemara answers: The level of purity required for non-sacred food items that 
 **מַתְנִי'** רַבִּי אֱלִיעֶזֶר אוֹמֵר: אַרְבַּע נָשִׁים דַּיָּין שְׁעָתָן — בְּתוּלָה, מְעוּבֶּרֶת, מְנִיקָה, וּזְקֵינָה. אָמַר רַבִּי יְהוֹשֻׁעַ: אֲנִי לֹא שָׁמַעְתִּי אֶלָּא בְּתוּלָה.
 
 
-**MISHNA:** **Rabbi Eliezer says:** Unlike the women with regard to whom it was taught that they transmit impurity retroactively, there are **four women** who discern menstrual blood and **their time is sufficient,** i.e., they transmit impurity only from the moment that they saw the blood: **A virgin, a pregnant woman, a nursing woman, and an elderly woman. Rabbi Yehoshua says: I heard** this *halakha* from my teachers **only** with regard to **a virgin,**
+**MISHNA: Rabbi Eliezer says:** Unlike the women with regard to whom it was taught that they transmit impurity retroactively, there are **four women** who discern menstrual blood and **their time is sufficient,** i.e., they transmit impurity only from the moment that they saw the blood: **A virgin, a pregnant woman, a nursing woman, and an elderly woman. Rabbi Yehoshua says: I heard** this *halakha* from my teachers **only** with regard to **a virgin,**
 
 
 
@@ -17990,7 +17990,7 @@ The Gemara presents **another version** of Rav Huna’s statement. **Rav Huna sa
 **מַתְנִי'** אַף עַל פִּי שֶׁאָמְרוּ דַּיָּהּ שְׁעָתָהּ, צְרִיכָה לִהְיוֹת בּוֹדֶקֶת, חוּץ מִן הַנִּדָּה וְהַיּוֹשֶׁבֶת עַל דַּם טוֹהַר.
 
 
-**MISHNA:** **Although** the Rabbis **said** that for a woman with a fixed menstrual cycle **her time is sufficient** and she does not transmit impurity retroactively, **she is required to examine herself** each day to ensure that she is ritually pure and will not impurify pure items that she is handling. All women must examine themselves each day **except for a menstruating woman,** whose impure status is known, **and** a woman after childbirth **who is observing** the period of the **blood of purity,** whose ritually pure status is known even if she experiences bleeding.
+**MISHNA: Although** the Rabbis **said** that for a woman with a fixed menstrual cycle **her time is sufficient** and she does not transmit impurity retroactively, **she is required to examine herself** each day to ensure that she is ritually pure and will not impurify pure items that she is handling. All women must examine themselves each day **except for a menstruating woman,** whose impure status is known, **and** a woman after childbirth **who is observing** the period of the **blood of purity,** whose ritually pure status is known even if she experiences bleeding.
 
 
 ###### Niddah 11a:8
@@ -19694,7 +19694,7 @@ The Gemara notes: **And Reish Lakish similarly says,** like Rav, that the woman 
 **מַתְנִי'** כׇּל הַנָּשִׁים בְּחֶזְקַת טׇהֳרָה לְבַעְלֵיהֶן, הַבָּאִין מִן הַדֶּרֶךְ — נְשֵׁיהֶן לָהֶן בְּחֶזְקַת טׇהֳרָה.
 
 
-**MISHNA:** **All women have the presumptive status of purity for their husbands,** and therefore one is not required to ascertain whether his wife is ritually pure before engaging in intercourse with her. Even with regard to husbands **returning from a journey,** if their wives were ritually pure when they left, **their wives have the presumptive status of purity for them.**
+**MISHNA: All women have the presumptive status of purity for their husbands,** and therefore one is not required to ascertain whether his wife is ritually pure before engaging in intercourse with her. Even with regard to husbands **returning from a journey,** if their wives were ritually pure when they left, **their wives have the presumptive status of purity for them.**
 
 
 ###### Niddah 15a:17
@@ -19705,7 +19705,7 @@ The Gemara notes: **And Reish Lakish similarly says,** like Rav, that the woman 
 **גְּמָ'** לְמָה לֵיהּ לְמִתְנֵי ״הַבָּאִין מִן הַדֶּרֶךְ״? סָלְקָא דַעְתָּךְ אָמֵינָא: הָנֵי מִילֵּי הֵיכָא דְּאִיתֵיהּ בְּמָתָא, דְּרָמְיָא אַנַּפְשַׁהּ וּבָדְקָה, אֲבָל הֵיכָא דְּלֵיתֵיהּ בְּמָתָא, דְּלָא רָמְיָא אַנַּפְשַׁהּ — לָא. קָא מַשְׁמַע לַן.
 
 
-**GEMARA:** **Why** does the *tanna* of the mishna need **to teach** the *halakha* of husbands **returning from a journey?** In what manner are they different from other husbands? The Gemara explains that it might **enter your mind to say: This statement,** that women have the presumptive status of purity, applies only in a case **where** the husband **is in the city** of his residence, **as** the woman **takes upon herself** the responsibility of being ready for her husband at all times, **and** therefore **she examines** herself. **But** in a case **where** the husband **is not in the city, since she does not take upon herself** the responsibility of being constantly ready for him, perhaps she should **not** have the presumptive status of purity. Therefore, the *tanna* of the mishna **teaches us** that even in this case she has a presumptive status of purity.
+**GEMARA: Why** does the *tanna* of the mishna need **to teach** the *halakha* of husbands **returning from a journey?** In what manner are they different from other husbands? The Gemara explains that it might **enter your mind to say: This statement,** that women have the presumptive status of purity, applies only in a case **where** the husband **is in the city** of his residence, **as** the woman **takes upon herself** the responsibility of being ready for her husband at all times, **and** therefore **she examines** herself. **But** in a case **where** the husband **is not in the city, since she does not take upon herself** the responsibility of being constantly ready for him, perhaps she should **not** have the presumptive status of purity. Therefore, the *tanna* of the mishna **teaches us** that even in this case she has a presumptive status of purity.
 
 
 ###### Niddah 15a:18
@@ -20162,7 +20162,7 @@ The Gemara clarifies its suggestion: **What, is it not** the case that these Sag
 **מַתְנִי'** בֵּית שַׁמַּאי אוֹמְרִים: צְרִיכָה שְׁנֵי עֵדִים עַל כׇּל תַּשְׁמִישׁ וְתַשְׁמִישׁ, אוֹ תְּשַׁמֵּשׁ לְאוֹר הַנֵּר. בֵּית הִלֵּל אוֹמְרִים: דַּיָּהּ בִּשְׁנֵי עֵדִים כׇּל הַלַּיְלָה.
 
 
-**MISHNA:** **Beit Shammai say:** A woman is **required** to examine herself with **two cloths,** once before and once after **each and every** act of **intercourse** in which she engages throughout the night, and she must inspect them for blood the following morning, **or** she must **engage in intercourse by the light of a lamp** and inspect the cloths before and after each act of intercourse. **Beit Hillel say:** She is not required to examine herself between each act of intercourse. Rather, it is **sufficient** for her to examine herself **with two cloths throughout the night,** once before the first act of intercourse and once after the final act of intercourse.
+**MISHNA: Beit Shammai say:** A woman is **required** to examine herself with **two cloths,** once before and once after **each and every** act of **intercourse** in which she engages throughout the night, and she must inspect them for blood the following morning, **or** she must **engage in intercourse by the light of a lamp** and inspect the cloths before and after each act of intercourse. **Beit Hillel say:** She is not required to examine herself between each act of intercourse. Rather, it is **sufficient** for her to examine herself **with two cloths throughout the night,** once before the first act of intercourse and once after the final act of intercourse.
 
 
 
@@ -20655,7 +20655,7 @@ Therefore, **even** if the earthenware vessel was **full** of items as small as 
 **גְּמָ'** רָמֵי בַּר שְׁמוּאֵל וְרַב יִצְחָק בְּרֵיהּ דְּרַב יְהוּדָה תְּנוֹ נִדָּה בֵּי רַב הוּנָא. אַשְׁכְּחִינְהוּ רַבָּה בַּר רַב הוּנָא דְּיָתְבִי וְקָאָמְרִי: הַחֶדֶר מִבִּפְנִים, וְהַפְּרוֹזְדוֹר מִבַּחוּץ, וַעֲלִיָּיה בְּנוּיָה עַל שְׁתֵּיהֶן, וְלוּל פָּתוּחַ בֵּין עֲלִיָּיה לַפְּרוֹזְדוֹר.
 
 
-**GEMARA:** **Rami bar Shmuel and Rav Yitzḥak, son of Rav Yehuda, were learning** tractate ***Nidda*** in **the study hall of Rav Huna. Rabba bar Rav Huna found them sitting and saying** an interpretation of this mishna: **The room,** i.e., the uterus, is the **inner** part of the reproductive organs, **and the corridor** is the **outer** part. **And the upper story,** the bladder, **is built,** i.e., found, **above them both. And** there is **an open vestibule between** the **upper story and the corridor.**
+**GEMARA: Rami bar Shmuel and Rav Yitzḥak, son of Rav Yehuda, were learning** tractate ***Nidda*** in **the study hall of Rav Huna. Rabba bar Rav Huna found them sitting and saying** an interpretation of this mishna: **The room,** i.e., the uterus, is the **inner** part of the reproductive organs, **and the corridor** is the **outer** part. **And the upper story,** the bladder, **is built,** i.e., found, **above them both. And** there is **an open vestibule between** the **upper story and the corridor.**
 
 
 ###### Niddah 17b:5
@@ -24641,7 +24641,7 @@ The Gemara asks: **But according to Rabbi Shimon, who said** that an offspring w
 **גְּמָ'** תָּנוּ רַבָּנַן: שִׁלְיָא — תְּחִלָּתָהּ דּוֹמָה לְחוּט שֶׁל עֵרֶב, וְסוֹפָהּ דּוֹמָה כְּתוֹרְמוֹס, וַחֲלוּלָה כַּחֲצוֹצֶרֶת, וְאֵין שִׁלְיָא פְּחוּתָה מִטֶּפַח. רַבִּי שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: שִׁלְיָא דּוֹמֶה לְקוּרְקְבָן שֶׁל תַּרְנְגוֹלִין, שֶׁהַדַּקִּין יוֹצְאִין מִמֶּנָּה.
 
 
-**GEMARA:** **The Sages taught** in a *baraita* with regard to the appearance of the afterbirth: At **the outset of** the pregnancy, the **afterbirth** is so thin that it is **similar to a string of the woof, and** at the **end of** the pregnancy it is much wider, **similar** in width **to a lupine. And** the afterbirth is **hollow like a trumpet, and there is no afterbirth** whose length is **less than a handbreadth. Rabbi Shimon ben Gamliel says: An afterbirth is similar to the craw of roosters, from which the small** intestine **emerges.**
+**GEMARA: The Sages taught** in a *baraita* with regard to the appearance of the afterbirth: At **the outset of** the pregnancy, the **afterbirth** is so thin that it is **similar to a string of the woof, and** at the **end of** the pregnancy it is much wider, **similar** in width **to a lupine. And** the afterbirth is **hollow like a trumpet, and there is no afterbirth** whose length is **less than a handbreadth. Rabbi Shimon ben Gamliel says: An afterbirth is similar to the craw of roosters, from which the small** intestine **emerges.**
 
 
 ###### Niddah 26a:13
@@ -25869,7 +25869,7 @@ The Gemara asks: **But doesn’t** the mishna **teach** that the fetus emerged i
 **גְּמָ'** אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: עָבְרָה נָהָר וְהִפִּילָה — מְבִיאָה קׇרְבָּן וְנֶאֱכָל, הַלֵּךְ אַחַר רוֹב נָשִׁים, וְרוֹב נָשִׁים וָלָד מְעַלְּיָא יָלְדָן.
 
 
-**GEMARA:** **Rabbi Yehoshua ben Levi says:** With regard to a pregnant woman who **passed across a river and she discharged** her fetus into the river, and she does not know whether the fetus was fully formed, **she brings** the **offering** of a woman after childbirth, which is a burnt offering and a sin offering. **And** the sin offering, which is a bird, **is eaten** after the nape of its neck has been pinched, in the manner of a regular bird sin offering. This is the *halakha* despite the uncertainty that this fetus might not have been fully formed, in which case the woman would not be obligated to bring this offering, and a bird that is not an offering may not be eaten if its nape was pinched. Rabbi Yehoshua ben Levi explains the reasoning behind this ruling: One must **follow the majority of** pregnant **women, and most** pregnant **women give birth to full-fledged offspring.**
+**GEMARA: Rabbi Yehoshua ben Levi says:** With regard to a pregnant woman who **passed across a river and she discharged** her fetus into the river, and she does not know whether the fetus was fully formed, **she brings** the **offering** of a woman after childbirth, which is a burnt offering and a sin offering. **And** the sin offering, which is a bird, **is eaten** after the nape of its neck has been pinched, in the manner of a regular bird sin offering. This is the *halakha* despite the uncertainty that this fetus might not have been fully formed, in which case the woman would not be obligated to bring this offering, and a bird that is not an offering may not be eaten if its nape was pinched. Rabbi Yehoshua ben Levi explains the reasoning behind this ruling: One must **follow the majority of** pregnant **women, and most** pregnant **women give birth to full-fledged offspring.**
 
 
 ###### Niddah 29a:19
@@ -27950,7 +27950,7 @@ Rav Pappa raised an objection to Rav Shimi bar Ashi: **And let** one **derive** 
 **גְּמָ'** אִיבַּעְיָא לְהוּ: סְתָמָא מַאי? תָּא שְׁמַע: בְּנוֹת צַדּוּקִין, בִּזְמַן שֶׁנּוֹהֲגוֹת לָלֶכֶת בְּדַרְכֵי אֲבוֹתֵיהֶן — הֲרֵי הֵן כְּכוּתִיּוֹת. הָא סְתָמָא — כְּיִשְׂרְאֵלִיּוֹת! אֵימָא סֵיפָא: פֵּרְשׁוּ לָלֶכֶת בְּדַרְכֵי יִשְׂרָאֵל — הֲרֵי הֵן כְּיִשְׂרְאֵלִיּוֹת. הָא סְתָמָא — כְּכוּתִיּוֹת! אֶלָּא מֵהָא לֵיכָּא לְמִשְׁמַע מִינַּהּ.
 
 
-**GEMARA:** **A dilemma was raised before** the Sages: **What** is the *halakha* in **an unspecified** case, i.e., when the custom of a Sadducee woman is unknown? The Gemara suggests: **Come** and **hear** evidence from the mishna: With regard to **Sadducee girls, when they are accustomed to follow in the ways of their** Sadducee **ancestors their** status **is like** that of **Samaritan women.** It can be inferred from the mishna **that** in **an unspecified** case their status **is like** that of **a Jewish woman.** The Gemara rejects this suggestion: **Say the latter clause:** If the Sadducee women **abandoned** the customs of their ancestors in order **to follow in the ways of the Jewish people their** status **is like** that of **a Jewish woman.** One may infer from this **that** in **an unspecified** case their status **is like** that of **Samaritan women. Rather, no** inference is **to be learned from this** mishna.
+**GEMARA: A dilemma was raised before** the Sages: **What** is the *halakha* in **an unspecified** case, i.e., when the custom of a Sadducee woman is unknown? The Gemara suggests: **Come** and **hear** evidence from the mishna: With regard to **Sadducee girls, when they are accustomed to follow in the ways of their** Sadducee **ancestors their** status **is like** that of **Samaritan women.** It can be inferred from the mishna **that** in **an unspecified** case their status **is like** that of **a Jewish woman.** The Gemara rejects this suggestion: **Say the latter clause:** If the Sadducee women **abandoned** the customs of their ancestors in order **to follow in the ways of the Jewish people their** status **is like** that of **a Jewish woman.** One may infer from this **that** in **an unspecified** case their status **is like** that of **Samaritan women. Rather, no** inference is **to be learned from this** mishna.
 
 
 ###### Niddah 33b:17
@@ -32144,7 +32144,7 @@ The Gemara relates that the Sages **asked the *tanna’im*,** i.e., those who re
 **מַתְנִי'** תִּנוֹקֶת בַּת יוֹם אֶחָד — מִטַּמְּאָה בְּנִדָּה. בַּת עֲשָׂרָה יָמִים — מִטַּמְּאָה בְּזִיבָה.
 
 
-**MISHNA:** **A baby girl,** even one who is **one day old,** who experiences an emission of blood, **becomes impure with** the impurity of **a menstruating woman.** A baby girl who is **ten days old** who experiences an emission of blood for three consecutive days after the conclusion of the seven days fit for menstruation **becomes impure with** the impurity of ***ziva*,** and is therefore obligated to observe seven clean days before immersion.
+**MISHNA: A baby girl,** even one who is **one day old,** who experiences an emission of blood, **becomes impure with** the impurity of **a menstruating woman.** A baby girl who is **ten days old** who experiences an emission of blood for three consecutive days after the conclusion of the seven days fit for menstruation **becomes impure with** the impurity of ***ziva*,** and is therefore obligated to observe seven clean days before immersion.
 
 
 ###### Niddah 43b:28
@@ -32458,7 +32458,7 @@ The Gemara comments: **In accordance with whose** opinion is this stated? It is 
 **מַתְנִי'** בַּת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד — מִתְקַדֶּשֶׁת בְּבִיאָה, וְאִם בָּא עָלֶיהָ יָבָם — קְנָאָהּ, וְחַיָּיבִין עָלֶיהָ מִשּׁוּם אֵשֶׁת אִישׁ,
 
 
-**MISHNA:** **A girl** who is **three years and one day old,** whose father arranged her betrothal, **is betrothed through intercourse,** as the halakhic status of intercourse with her is that of intercourse in all halakhic senses. **And** in a case where the childless husband of a girl three years and one day old dies, **if** his brother the ***yavam* engages in intercourse with her, he acquires her** as his wife; **and** if she is married, a man other than her husband **is liable for** engaging in intercourse with **her due to** violation of the prohibition against intercourse with **a married woman.**
+**MISHNA: A girl** who is **three years and one day old,** whose father arranged her betrothal, **is betrothed through intercourse,** as the halakhic status of intercourse with her is that of intercourse in all halakhic senses. **And** in a case where the childless husband of a girl three years and one day old dies, **if** his brother the ***yavam* engages in intercourse with her, he acquires her** as his wife; **and** if she is married, a man other than her husband **is liable for** engaging in intercourse with **her due to** violation of the prohibition against intercourse with **a married woman.**
 
 
 ###### Niddah 44b:10
@@ -32502,7 +32502,7 @@ If the girl is **less than that** age, younger than three years and one day, the
 **גְּמָ'** תָּנוּ רַבָּנַן: בַּת שָׁלֹשׁ שָׁנִים מִתְקַדֶּשֶׁת בְּבִיאָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בַּת שָׁלֹשׁ שָׁנִים וְיוֹם אֶחָד. מַאי בֵּינַיְיהוּ? אָמְרִי דְּבֵי רַבִּי יַנַּאי: עֶרֶב רֹאשׁ הַשָּׁנָה אִיכָּא בֵּינַיְיהוּ.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **A girl** who is **three years** old **is betrothed through intercourse;** this is **the statement of Rabbi Meir. And the Rabbis say:** She must be **three years and one day old.** The Gemara asks: **What** is the difference **between** their opinions, as both agree that she cannot be betrothed before the age of three? The Sages **of the school of Rabbi Yannai said:** There is a difference **between** their opinions in the case of a girl on **the eve of the first day of** the fourth **year** of her life. According to Rabbi Meir, she can be betrothed through intercourse, as on this day three years are complete, whereas the Rabbis maintain that she cannot be betrothed in this manner, as she has not yet entered the first day of her fourth year.
+**GEMARA: The Sages taught** in a *baraita*: **A girl** who is **three years** old **is betrothed through intercourse;** this is **the statement of Rabbi Meir. And the Rabbis say:** She must be **three years and one day old.** The Gemara asks: **What** is the difference **between** their opinions, as both agree that she cannot be betrothed before the age of three? The Sages **of the school of Rabbi Yannai said:** There is a difference **between** their opinions in the case of a girl on **the eve of the first day of** the fourth **year** of her life. According to Rabbi Meir, she can be betrothed through intercourse, as on this day three years are complete, whereas the Rabbis maintain that she cannot be betrothed in this manner, as she has not yet entered the first day of her fourth year.
 
 
 ###### Niddah 44b:14
@@ -33606,7 +33606,7 @@ According to this *baraita*, the separation of *ḥalla* is an obligation by Tor
 **מַתְנִי'** מָשָׁל מָשְׁלוּ חֲכָמִים בָּאִשָּׁה — ״פַּגָּה״, ״בּוֹחַל״, וָ״צֶמֶל״. ״פַּגָּה״ — עוֹדָהּ תִּינוֹקֶת, ״בּוֹחַל״ — אֵלּוּ יְמֵי נְעוּרֶיהָ.
 
 
-**MISHNA:** **The Sages stated a parable** based on the development of the fruit of a fig tree with regard to the three stages of development **in a woman:** Minority, young womanhood, and grown womanhood. **An unripe fig, a ripening fig, and a ripe fig. An unripe fig** represents the stage when **she is still a child** and has not yet developed the signs of puberty; **a ripening fig** represents **the days of her young womanhood,** when she reaches twelve years and one day and has developed two pubic hairs.
+**MISHNA: The Sages stated a parable** based on the development of the fruit of a fig tree with regard to the three stages of development **in a woman:** Minority, young womanhood, and grown womanhood. **An unripe fig, a ripening fig, and a ripe fig. An unripe fig** represents the stage when **she is still a child** and has not yet developed the signs of puberty; **a ripening fig** represents **the days of her young womanhood,** when she reaches twelve years and one day and has developed two pubic hairs.
 
 
 ###### Niddah 47a:10
@@ -34440,7 +34440,7 @@ The Gemara answers: It is necessary for the *tanna* to state that the *halakha* 
 **מַתְנִי'** כַּיּוֹצֵא בוֹ, כׇּל כְּלִי חֶרֶס שֶׁהוּא מַכְנִיס — מוֹצִיא, וְיֵשׁ שֶׁמּוֹצִיא וְאֵינוֹ מַכְנִיס.
 
 
-**MISHNA:** **Similar to** the order of the appearance of the signs of puberty in a girl, where it is impossible for the upper sign to appear before the lower sign, there is an analogous principle with regard to the mutual dependency of two items: **Any earthenware vessel** with a hole **that enables entry** of liquid into the vessel certainly **enables exit** of liquid through that hole, and it thereby ceases to be a vessel fit for sanctification of the waters mixed with the ashes of the red heifer. **And there are** holes **that enable exit** of liquids from the earthenware vessels **but do not enable entry** of liquids from outside the vessel, and therefore it remains a vessel.
+**MISHNA: Similar to** the order of the appearance of the signs of puberty in a girl, where it is impossible for the upper sign to appear before the lower sign, there is an analogous principle with regard to the mutual dependency of two items: **Any earthenware vessel** with a hole **that enables entry** of liquid into the vessel certainly **enables exit** of liquid through that hole, and it thereby ceases to be a vessel fit for sanctification of the waters mixed with the ashes of the red heifer. **And there are** holes **that enable exit** of liquids from the earthenware vessels **but do not enable entry** of liquids from outside the vessel, and therefore it remains a vessel.
 
 
 ###### Niddah 49a:6
@@ -34630,7 +34630,7 @@ Therefore, **the verse states:** “And he who sits on any object **whereon the 
 **מַתְנִי'** כׇּל הָרָאוּי לָדוּן דִּינֵי נְפָשׁוֹת — רָאוּי לָדוּן דִּינֵי מָמוֹנוֹת, וְיֵשׁ שֶׁרָאוּי לָדוּן דִּינֵי מָמוֹנוֹת וְאֵינוֹ רָאוּי לָדוּן דִּינֵי נְפָשׁוֹת.
 
 
-**MISHNA:** **Any** person **who is fit to adjudicate** cases of **capital law is fit to adjudicate** cases of **monetary law, and there are** those **who are fit to adjudicate** cases of **monetary law but are unfit to adjudicate** cases of **capital law.**
+**MISHNA: Any** person **who is fit to adjudicate** cases of **capital law is fit to adjudicate** cases of **monetary law, and there are** those **who are fit to adjudicate** cases of **monetary law but are unfit to adjudicate** cases of **capital law.**
 
 
 ###### Niddah 49b:13
@@ -34641,7 +34641,7 @@ Therefore, **the verse states:** “And he who sits on any object **whereon the 
 **גְּמָ'** אָמַר רַב יְהוּדָה: לְאֵתוֹיֵי מַמְזֵר.
 
 
-**GEMARA:** **Rav Yehuda said:** The statement of the mishna that some are fit to adjudicate cases of monetary law but are unfit to adjudicate cases of capital law serves **to add** the case of **a *mamzer*.** Although he may not adjudicate cases of capital law, nevertheless he may adjudicate cases of monetary law.
+**GEMARA: Rav Yehuda said:** The statement of the mishna that some are fit to adjudicate cases of monetary law but are unfit to adjudicate cases of capital law serves **to add** the case of **a *mamzer*.** Although he may not adjudicate cases of capital law, nevertheless he may adjudicate cases of monetary law.
 
 
 ###### Niddah 49b:14
@@ -34685,7 +34685,7 @@ The Gemara explains: **And** both additions **are necessary. As, if** the *mishn
 **מַתְנִי'** כׇּל הַכָּשֵׁר לָדוּן — כָּשֵׁר לְהָעִיד, וְיֵשׁ שֶׁכָּשֵׁר לְהָעִיד וְאֵינוֹ כָּשֵׁר לָדוּן.
 
 
-**MISHNA:** **Any** person **who is fit to adjudicate** a case and serve as a judge **is fit to testify** as a witness, **and there are** those **who are fit to testify but are not fit to adjudicate.**
+**MISHNA: Any** person **who is fit to adjudicate** a case and serve as a judge **is fit to testify** as a witness, **and there are** those **who are fit to testify but are not fit to adjudicate.**
 
 
 ###### Niddah 49b:18
@@ -34787,7 +34787,7 @@ The Gemara asks: **And** in **what** manner is **the strength of that unattribut
 **מַתְנִי'** כֹּל שֶׁחַיָּיב בַּמַּעַשְׂרוֹת — מִטַּמֵּא טוּמְאַת אֳוכָלִין, וְיֵשׁ שֶׁמִּטַּמֵּא טוּמְאַת אֳוכָלִין וְאֵינוֹ חַיָּיב בַּמַּעַשְׂרוֹת.
 
 
-**MISHNA:** **Any** food from **which** one is **obligated to** separate **tithes becomes impure with the ritual impurity of food; and there is** food **that becomes impure with the ritual impurity of food but** from **which one is not obligated to** separate **tithes.**
+**MISHNA: Any** food from **which** one is **obligated to** separate **tithes becomes impure with the ritual impurity of food; and there is** food **that becomes impure with the ritual impurity of food but** from **which one is not obligated to** separate **tithes.**
 
 
 ###### Niddah 50a:9
@@ -35525,7 +35525,7 @@ fragrant **spices.**
 **מַתְנִי'** תִּינוֹקֶת שֶׁהֵבִיאָה שְׁתֵּי שְׂעָרוֹת — אוֹ חוֹלֶצֶת אוֹ מִתְיַבֶּמֶת, וְחַיֶּיבֶת בְּכׇל מִצְוֹת הָאֲמוּרוֹת בַּתּוֹרָה.
 
 
-**MISHNA:** **A young girl who** reached the age of puberty and **grew two** pubic **hairs** is an adult. If her childless husband dies, **she either performs *ḥalitza*** and is thereby permitted to marry anyone, **or enters into levirate marriage** with her husband’s brother. **And** furthermore, such a girl is **obligated to** fulfill **all the mitzvot stated in the Torah** in which women are obligated.
+**MISHNA: A young girl who** reached the age of puberty and **grew two** pubic **hairs** is an adult. If her childless husband dies, **she either performs *ḥalitza*** and is thereby permitted to marry anyone, **or enters into levirate marriage** with her husband’s brother. **And** furthermore, such a girl is **obligated to** fulfill **all the mitzvot stated in the Torah** in which women are obligated.
 
 
 ###### Niddah 52a:3
@@ -35880,7 +35880,7 @@ Rabbi Shimon continued: **When I reached Rabbi Akiva,** and I said what I had be
 **גְּמָ'** אָמַר רַב חִסְדָּא, אָמַר מָר עוּקְבָא: הֲלָכָה כְּדִבְרֵי כּוּלָּן לְהַחֲמִיר.
 
 
-**GEMARA:** **Rav Ḥisda says** that **Mar Ukva says** with regard to the various opinions in the mishna on the measure of hairs: The ***halakha*** is **in accordance with the statements of all of them to be stringent.** One should consider it hair only if all of the criteria are met, or consider it to be hair if any one condition is met, depending on which standard yields the more stringent result.
+**GEMARA: Rav Ḥisda says** that **Mar Ukva says** with regard to the various opinions in the mishna on the measure of hairs: The ***halakha*** is **in accordance with the statements of all of them to be stringent.** One should consider it hair only if all of the criteria are met, or consider it to be hair if any one condition is met, depending on which standard yields the more stringent result.
 
 
 ###### Niddah 52b:10
@@ -36725,7 +36725,7 @@ In the case of a woman whose set pattern is that **ten days** she is **impure an
 מַתְנִי' **דַּם** הַנִּדָּה, וּבְשַׂר הַמֵּת — מְטַמְּאִין לַחִין, וּמְטַמְּאִין יְבֵשִׁין. אֲבָל הַזּוֹב, וְהַנִּיעַ, וְהָרוֹק, וְהַשֶּׁרֶץ, וְהַנְּבֵלָה, (והשכבת) [וְשִׁכְבַת] זֶרַע — מְטַמְּאִין לַחִין, וְאֵין מְטַמְּאִין יְבֵשִׁין. וְאִם יְכוֹלִין לְהִשָּׁרוֹת וְלַחְזוֹר לִכְמוֹת שֶׁהֵן — מְטַמְּאִין לַחִין וּמְטַמְּאִין יְבֵשִׁין.
 
 
-**MISHNA:** **The blood of a menstruating woman and the flesh of a corpse transmit impurity** by contact and by carrying when they are **moist, and** likewise **transmit impurity** when they are **dry. But** with regard to **the** gonorrhea-like **discharge of a *zav* [*ziva*], and the mucus and the saliva** of a *zav*, **and** the carcass of **a creeping animal, and an animal carcass, and semen,** all **transmit impurity** when they are **moist but do not transmit impurity** when they are **dry. And if one could soak** those dry substances in water **and** thereby **restore** them **to their** previous **state, they transmit impurity** when **moist and transmit impurity** when **dry.**
+**MISHNA: The blood of a menstruating woman and the flesh of a corpse transmit impurity** by contact and by carrying when they are **moist, and** likewise **transmit impurity** when they are **dry. But** with regard to **the** gonorrhea-like **discharge of a *zav* [*ziva*], and the mucus and the saliva** of a *zav*, **and** the carcass of **a creeping animal, and an animal carcass, and semen,** all **transmit impurity** when they are **moist but do not transmit impurity** when they are **dry. And if one could soak** those dry substances in water **and** thereby **restore** them **to their** previous **state, they transmit impurity** when **moist and transmit impurity** when **dry.**
 
 
 ###### Niddah 54b:11
@@ -37639,7 +37639,7 @@ The Gemara asks: With regard to the moist carcass of **a creeping animal as well
 **מַתְנִי'** כׇּל הַכְּתָמִין הַבָּאִין מֵרְקָם — טְהוֹרִין, רַבִּי יְהוּדָה מְטַמֵּא מִפְּנֵי שֶׁהֵם גֵּרִים וְטוֹעִין. הַבָּאִין מִבֵּין הַגּוֹיִם — טְהוֹרִין, מִבֵּין יִשְׂרָאֵל וּמִבֵּין הַכּוּתִים — רַבִּי מֵאִיר מְטַמֵּא, וַחֲכָמִים מְטַהֲרִים מִפְּנֵי שֶׁלֹּא נֶחְשְׁדוּ עַל כִּתְמֵיהֶן.
 
 
-**MISHNA:** **Any** blood **stains** on garments **that come from** the town of **Rekem are ritually pure,** as most of the residents there are gentiles, and the blood stains of gentile women are not ritually impure. **Rabbi Yehuda deems** those stains **impure because** in his opinion the residents of Rekem are not gentiles; rather, **they are converts** whose halakhic status is that of Jews, **but they are misguided** and do not put away their bloodstained garments. The blood stains on garments **that come from among the gentiles are ritually pure.** With regard to blood stains on garments that come **from among the Jews and from among the Samaritans, Rabbi Meir deems** them **impure,** as they may have come from the Jews. **And the Rabbis deem** them **ritually pure due to** the fact **that** Jews **are not suspected of** failing to put away **their** garments on which there are blood **stains.**
+**MISHNA: Any** blood **stains** on garments **that come from** the town of **Rekem are ritually pure,** as most of the residents there are gentiles, and the blood stains of gentile women are not ritually impure. **Rabbi Yehuda deems** those stains **impure because** in his opinion the residents of Rekem are not gentiles; rather, **they are converts** whose halakhic status is that of Jews, **but they are misguided** and do not put away their bloodstained garments. The blood stains on garments **that come from among the gentiles are ritually pure.** With regard to blood stains on garments that come **from among the Jews and from among the Samaritans, Rabbi Meir deems** them **impure,** as they may have come from the Jews. **And the Rabbis deem** them **ritually pure due to** the fact **that** Jews **are not suspected of** failing to put away **their** garments on which there are blood **stains.**
 
 
 ###### Niddah 56b:12
@@ -37749,7 +37749,7 @@ The Gemara continues paraphrasing the mishna: With regard to blood stains **that
 **מַתְנִי'** כׇּל הַכְּתָמִים הַנִּמְצָאִים בְּכׇל מָקוֹם — טְהוֹרִין, חוּץ מִן הַנִּמְצָאִים בַּחֲדָרִים, וּבִסְבִיבוֹת בֵּית הַטְּמָאוֹת.
 
 
-**MISHNA:** **All** blood **stains** on garments **that are found anywhere** where Jews and gentiles reside **are ritually pure,** since they must not belong to Jews, who put away their stained garments. This is the *halakha* **except for** the stained garments **that are found in the** inner **rooms** of the house, as these might be garments that the Jews put away there; **and** except for the stained garments found **in proximity to the house of impurity,** i.e., the room that women used when they were impure due to menstruation.
+**MISHNA: All** blood **stains** on garments **that are found anywhere** where Jews and gentiles reside **are ritually pure,** since they must not belong to Jews, who put away their stained garments. This is the *halakha* **except for** the stained garments **that are found in the** inner **rooms** of the house, as these might be garments that the Jews put away there; **and** except for the stained garments found **in proximity to the house of impurity,** i.e., the room that women used when they were impure due to menstruation.
 
 
 ###### Niddah 56b:22
@@ -38484,7 +38484,7 @@ The *baraita* elaborates: **How so?** If **she passed through a marketplace of b
 **מַתְנִי'** וְתוֹלָה בְּכׇל דָּבָר שֶׁהִיא יְכוֹלָה לִתְלוֹת. שָׁחֲטָה בְּהֵמָה, חַיָּה וָעוֹף, נִתְעַסְּקָה בִּכְתָמִים, אוֹ שֶׁיָּשְׁבָה בְּצַד הָעֲסוּקִין בָּהֶן, הָרְגָה מַאֲכוֹלֶת — הֲרֵי זוֹ תּוֹלָה בָּהּ.
 
 
-**MISHNA:** **And** a woman who discovers a blood stain on her body or her garment **may attribute** its existence **to any matter to which she can attribute** it: If she **slaughtered a domesticated animal, an undomesticated animal, or a bird;** or if she **was occupied with** the removal of blood **stains** from the garments of other women or from her own garment, from any source, such as blood that originated from a wound elsewhere on her body or even her own menstrual blood from a prior menstrual cycle; **or if she sat alongside** others **who were occupied with** removing blood stains; or if **she killed a louse;** in all of these cases, **that** woman **may attribute** the blood stain **to it.**
+**MISHNA: And** a woman who discovers a blood stain on her body or her garment **may attribute** its existence **to any matter to which she can attribute** it: If she **slaughtered a domesticated animal, an undomesticated animal, or a bird;** or if she **was occupied with** the removal of blood **stains** from the garments of other women or from her own garment, from any source, such as blood that originated from a wound elsewhere on her body or even her own menstrual blood from a prior menstrual cycle; **or if she sat alongside** others **who were occupied with** removing blood stains; or if **she killed a louse;** in all of these cases, **that** woman **may attribute** the blood stain **to it.**
 
 
 ###### Niddah 58b:5
@@ -39136,7 +39136,7 @@ If **they sat on a stone bench or on the bench [*ha’itzteva*] of a bathhouse,*
 **גְּמָ'** אָמַר רַב: בְּנׇכְרִית
 
 
-**GEMARA:** **Rav says:** The ruling of the mishna is stated **with regard to a gentile woman**
+**GEMARA: Rav says:** The ruling of the mishna is stated **with regard to a gentile woman**
 
 
 
@@ -40780,7 +40780,7 @@ If **she deviated** from the norm **to see** the flow of blood **on** the **twen
 **גְּמָ'** אִיתְּמַר, רָאֲתָה יוֹם חֲמִשָּׁה עָשָׂר לְחֹדֶשׁ זֶה, וְיוֹם שִׁשָּׁה עָשָׂר לְחֹדֶשׁ זֶה, וְיוֹם שִׁבְעָה עָשָׂר לְחֹדֶשׁ זֶה — רַב אָמַר: קָבְעָה לָהּ וֶסֶת לְדִילּוּג, וּשְׁמוּאֵל אָמַר: עַד שֶׁתְּשַׁלֵּשׁ בְּדִילּוּג.
 
 
-**GEMARA:** **It was stated:** If a woman **saw** menstrual blood on the **fifteenth of this month, and** on the **sixteenth of** the **month** after **that, and** on the **seventeenth of** the **month** after **that, Rav says: She has** thereby **determined her** menstrual **cycle by skipping,** i.e., as a month and a day. **And Shmuel says:** Her menstrual cycle is not determined **until she skips** a day **three times.** According to Shmuel, as the cycle is established in this case not by the date itself but by the pattern of one additional day every month, the pattern is established only when this occurs three consecutive times, i.e., when she menstruates on the fourth occasion.
+**GEMARA: It was stated:** If a woman **saw** menstrual blood on the **fifteenth of this month, and** on the **sixteenth of** the **month** after **that, and** on the **seventeenth of** the **month** after **that, Rav says: She has** thereby **determined her** menstrual **cycle by skipping,** i.e., as a month and a day. **And Shmuel says:** Her menstrual cycle is not determined **until she skips** a day **three times.** According to Shmuel, as the cycle is established in this case not by the date itself but by the pattern of one additional day every month, the pattern is established only when this occurs three consecutive times, i.e., when she menstruates on the fourth occasion.
 
 
 ###### Niddah 64a:2
@@ -40959,7 +40959,7 @@ If the **thirtieth day arrived and she saw** a flow of blood, and then the **twe
 **מַתְנִי'** נָשִׁים בִּבְתוּלֵיהֶם כִּגְפָנִים, יֵשׁ גֶּפֶן שֶׁיֵּינָהּ אָדוֹם, וְיֵשׁ גֶּפֶן שֶׁיֵּינָהּ שָׁחוֹר, וְיֵשׁ גֶּפֶן שֶׁיֵּינָהּ מְרוּבֶּה, וְיֵשׁ גֶּפֶן שֶׁיֵּינָהּ מוּעָט. רַבִּי יְהוּדָה אוֹמֵר: כׇּל גֶּפֶן יֵשׁ בָּהּ יַיִן, וְשֶׁאֵין בָּהּ יַיִן — הֲרֵי זֶה דּוֹרְקְטִי.
 
 
-**MISHNA:** **Women, with regard to** the blood that flows when **their hymens** are ruptured, **are like grapevines: There is a vine that** produces **wine** that **is red, and there is a vine that** produces **wine** that **is black; and there is a vine that** produces **wine in abundance, and there is a vine that** produces only **a meager** amount of **wine. Rabbi Yehuda says: In every vine, there are** grapes fit to produce **wine, but** any vine in **which there are no** grapes fit to produce **wine, this is a dry vine [*durkati*].** Likewise, any woman who experiences bleeding is capable of giving birth, whereas one who does not experience bleeding is like a dry vine, unable to give birth.
+**MISHNA: Women, with regard to** the blood that flows when **their hymens** are ruptured, **are like grapevines: There is a vine that** produces **wine** that **is red, and there is a vine that** produces **wine** that **is black; and there is a vine that** produces **wine in abundance, and there is a vine that** produces only **a meager** amount of **wine. Rabbi Yehuda says: In every vine, there are** grapes fit to produce **wine, but** any vine in **which there are no** grapes fit to produce **wine, this is a dry vine [*durkati*].** Likewise, any woman who experiences bleeding is capable of giving birth, whereas one who does not experience bleeding is like a dry vine, unable to give birth.
 
 
 ###### Niddah 64b:3
@@ -43649,7 +43649,7 @@ The Gemara raises a difficulty with regard to the opinion of Rabbi Yehuda. **And
 **מַתְנִי'** בָּרִאשׁוֹנָה הָיוּ אוֹמְרִים: הַיּוֹשֶׁבֶת עַל דַּם טוֹהַר הָיְתָה מְעָרָה מַיִם לְפֶסַח.
 
 
-**MISHNA:** **Initially** the Sages **would say,** with regard to a woman who gave birth and observed the seven or fourteen days of impurity for a male or female child, respectively, and then immersed in a ritual bath and **who is observing** the period **of the blood of purity,** that **she would pour water** from a vessel in her hands **to** rinse **the Paschal offering.** Although it is permitted for such a woman to engage in intercourse with her husband, her halakhic status is like that of one who immersed that day and the sun has not yet set. She therefore assumes second-degree ritual impurity and confers third-degree ritual impurity upon *teruma* with which she comes into contact. Consequently, she may touch the vessel, as second-degree ritual impurity does not render a vessel impure. She may not touch the water, as it is designated for rinsing the Paschal offering and therefore it is treated with the sanctity of sacrificial food, which is rendered impure by second-degree ritual impurity.
+**MISHNA: Initially** the Sages **would say,** with regard to a woman who gave birth and observed the seven or fourteen days of impurity for a male or female child, respectively, and then immersed in a ritual bath and **who is observing** the period **of the blood of purity,** that **she would pour water** from a vessel in her hands **to** rinse **the Paschal offering.** Although it is permitted for such a woman to engage in intercourse with her husband, her halakhic status is like that of one who immersed that day and the sun has not yet set. She therefore assumes second-degree ritual impurity and confers third-degree ritual impurity upon *teruma* with which she comes into contact. Consequently, she may touch the vessel, as second-degree ritual impurity does not render a vessel impure. She may not touch the water, as it is designated for rinsing the Paschal offering and therefore it is treated with the sanctity of sacrificial food, which is rendered impure by second-degree ritual impurity.
 
 
 ###### Niddah 71b:5
@@ -43704,7 +43704,7 @@ The Gemara explains: **Whose** opinion is expressed in the latter clause of **th
 **מַתְנִי'** וּמוֹדִים שֶׁהִיא אוֹכֶלֶת בְּמַעֲשֵׂר, וְקוֹצָה לָהּ חַלָּה, וּמַקֶּפֶת וְקוֹרָא לָהּ שֵׁם,
 
 
-**MISHNA:** **And** Beit Shammai **concede** to Beit Hillel that a woman observing the days of purity **partakes of** second-**tithe** produce, as it is permitted for one who immersed that day to eat second-tithe produce. **And she separates** part of **her** dough as ***ḥalla*, and she draws** the vessel with the part of the dough that she separated **near** the rest of the dough, **and she designates it** with the **name** of *ḥalla*.
+**MISHNA: And** Beit Shammai **concede** to Beit Hillel that a woman observing the days of purity **partakes of** second-**tithe** produce, as it is permitted for one who immersed that day to eat second-tithe produce. **And she separates** part of **her** dough as ***ḥalla*, and she draws** the vessel with the part of the dough that she separated **near** the rest of the dough, **and she designates it** with the **name** of *ḥalla*.
 
 
 ###### Niddah 71b:10
@@ -43872,7 +43872,7 @@ If she saw blood in the midst of the eleven days and observed part of a correspo
 **גְּמָ'** תָּנוּ רַבָּנַן: וְשָׁוִין בִּטְבִילַת לַיְלָה לְזָבָה — שֶׁאֵינָהּ טְבִילָה, וְשָׁוִין בְּרוֹאָה בְּתוֹךְ אַחַד עָשָׂר יוֹם וְטָבְלָה לָעֶרֶב וְשִׁמְּשָׁה — שֶׁמְּטַמְּאָה מִשְׁכָּב וּמוֹשָׁב, וְחַיָּיבִין בְּקׇרְבָּן.
 
 
-**GEMARA:** **The Sages taught** in a *baraita*: **And** Beit Shammai and Beit Hillel **agree with regard to** a woman who **immersed** at **night to** purify herself after having been a lesser ***zava*, that it is not** a valid **immersion. And** Beit Shammai and Beit Hillel also **agree with regard to** a woman **who sees** blood **in the midst of** her **eleven days** of *ziva*, rendering her a lesser *zava* who must wait one clean day and immerse the day after, **but** she **immersed in the** first **evening** without waiting one clean day **and engaged in intercourse** with her husband, **that she transmits impurity** to items designated for **lying or sitting** that came in contact with the couple, **and** she and her husband **are liable to** bring a sin **offering.**
+**GEMARA: The Sages taught** in a *baraita*: **And** Beit Shammai and Beit Hillel **agree with regard to** a woman who **immersed** at **night to** purify herself after having been a lesser ***zava*, that it is not** a valid **immersion. And** Beit Shammai and Beit Hillel also **agree with regard to** a woman **who sees** blood **in the midst of** her **eleven days** of *ziva*, rendering her a lesser *zava* who must wait one clean day and immerse the day after, **but** she **immersed in the** first **evening** without waiting one clean day **and engaged in intercourse** with her husband, **that she transmits impurity** to items designated for **lying or sitting** that came in contact with the couple, **and** she and her husband **are liable to** bring a sin **offering.**
 
 
 ###### Niddah 72a:6

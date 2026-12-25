@@ -1139,7 +1139,7 @@ Amon his son, Yoshiahu his son.
 וּבְנֵי יאשִׁיָהוּ בּוּכְרָא יוֹחָנָן תִנְיָנָא יְהוֹיָקִים תְּלִיתָאָה צִדְקִיָהוּ רְבִיעָאָה שַׁלוּם דִשְׁלֵימַת מַלְכוּתָא דְבֵית דָוִד בְּיוֹמוֹי:
 
 
-And the sons of Yoshiahu: firstborn Yoḥanan, secondborn Y'hoyaqim, thirdborn Ṣidqiyahu, fourthborn Shalum in whose day the kingship of the house of David ended [*shlemat*].
+And the sons of Yoshiahu: firstborn Yoḥanan, secondborn Y'hoyaqim, thirdborn Ṣidqiyahu, fourthborn Shalum in whose day the kingship of the house of David ended [ *shlemat* ].
 
 
 ###### Targum of I Chronicles 3:16

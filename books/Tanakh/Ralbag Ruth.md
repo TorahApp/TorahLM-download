@@ -29,7 +29,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Ralbag%20Ruth/r/1:1:1](https://torahapp.org/share/book/Ralbag%20Ruth/r/1:1:1)
 
 
-**ויהי בימי שפוט השופטים ויהי רעב בארץ וילך איש מבית לחם יהודה**וגו'. עד סוף המגילה. אמר שזה הספור היה בימים שהיו השופטים שופטים בישראל והנה מפני הרעב שהיה בא״י הלך מבית לחם יהודה לגור בשדי מואב:
+**ויהי בימי שפוט השופטים ויהי רעב בארץ וילך איש מבית לחם יהודה** וגו'. עד סוף המגילה. אמר שזה הספור היה בימים שהיו השופטים שופטים בישראל והנה מפני הרעב שהיה בא״י הלך מבית לחם יהודה לגור בשדי מואב:
 
 
 
@@ -40,7 +40,7 @@ Version (En): Sefaria Community Translation (Segments: 26)
 [https://torahapp.org/share/book/Ralbag%20Ruth/r/1:2:1](https://torahapp.org/share/book/Ralbag%20Ruth/r/1:2:1)
 
 
-**אפרתים מבית לחם יהודה.**הנה אפרת הוא בית לחם כאמרו (בראשית לה, יט) בדרך אפרתה היא בית לחם:
+**אפרתים מבית לחם יהודה.** הנה אפרת הוא בית לחם כאמרו (בראשית לה, יט) בדרך אפרתה היא בית לחם:
 
 
 
@@ -603,7 +603,7 @@ Here is what we sought to explain in this scroll. However, the benefit derived f
 [https://torahapp.org/share/book/Ralbag%20Ruth/s/Benefits/r/2](https://torahapp.org/share/book/Ralbag%20Ruth/s/Benefits/r/2)
 
 
-הנה **התועלת הראשון.**הוא להודיע שאין ראוי לאדם שיתבולל בעמים אבל יתרחק מזה לפי מה שאפשר. הלא תראה מה שקרה לאלימלך בהטמעו בין הגוים כי זה היה סבה אל שנתחתנו בניו עם בנותיהם ומתו הוא והם בזמן קצר ולא נשאר מהם דבר ואע״פ שנתגיירו בנותיהם לא הספיק זה כי כבר גדלו בדיעות ההם ובמנהגים הפחותים והיו ג״כ שוקדות שם אצל בני עמם ולא היו שולטות לעזוב כל דעותיהם וכבר הורה שלא עזבו כל דעותיהן כי אמרה להן נעמי שתשובנה אשה לבית אמה ולו היתה יודעת שהם כישראליות לא היתה מחטיאה אותן והנה יורה שכבר נתגיירו מה שאמר נעמי לרות הנה שבה יבמתך אל עמה ואל אלהיה:
+הנה **התועלת הראשון.** הוא להודיע שאין ראוי לאדם שיתבולל בעמים אבל יתרחק מזה לפי מה שאפשר. הלא תראה מה שקרה לאלימלך בהטמעו בין הגוים כי זה היה סבה אל שנתחתנו בניו עם בנותיהם ומתו הוא והם בזמן קצר ולא נשאר מהם דבר ואע״פ שנתגיירו בנותיהם לא הספיק זה כי כבר גדלו בדיעות ההם ובמנהגים הפחותים והיו ג״כ שוקדות שם אצל בני עמם ולא היו שולטות לעזוב כל דעותיהם וכבר הורה שלא עזבו כל דעותיהן כי אמרה להן נעמי שתשובנה אשה לבית אמה ולו היתה יודעת שהם כישראליות לא היתה מחטיאה אותן והנה יורה שכבר נתגיירו מה שאמר נעמי לרות הנה שבה יבמתך אל עמה ואל אלהיה:
 
 
 The first benefit is to inform that a person should not assimilate among the nations but should distance themselves from it as much as possible. Do you not see what happened to Elimelech when he assimilated among the nations? This led to his sons marrying their daughters, and he and they died within a short time, leaving nothing behind. Even though their daughters converted, it was not enough because they had already been raised with those beliefs and inferior customs. They also continued to stay among their people and were not able to completely abandon all their beliefs. It has been shown that they did not abandon all their beliefs because Naomi told them to return, each to her mother's house. If she had known they were like Israelites, she would not have advised them to go astray. It is indicated that they had converted by what Naomi said to Ruth: "Behold, your sister-in-law has gone back to her people and to her gods."

@@ -15973,7 +15973,7 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 [https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/r/156](https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/r/156)
 
 
-**** ובכתמים
+ובכתמים
 
 
 
@@ -17178,7 +17178,7 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 [https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/1](https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/1)
 
 
-**** מה
+מה
 
 
 ###### Divrey Chamudot on Niddah, Hilchot Mikvaot 2
@@ -18082,7 +18082,7 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 [https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/114](https://torahapp.org/share/book/Divrey%20Chamudot%20on%20Niddah/s/Hilchot%20Mikvaot/r/114)
 
 
-**** האבר והבשר המדולדלים באדם. וכתב סמ"ג בסי' רמ"ה וז"ל השיב ר"י כי יבלת בכל מקום שתהיה בגוף ותבלול בעין אינם חוצצין שהם בטלי בגוף וכן תלתלים של בשר וכיוצא בהם ויתרת אפילו עומדת ליחתך ואבר ובשר המדולדלין באדם שנינו שאינן חוצצין ואפי' עומדין ליחתך עכ"ל כתב הב"י דנראה שהיה גורס בתוספתא אבר ובשר המדולדלין באדם אינם חוצצין ע"כ ורמ"א כתב בהגהותיו יבלת או יתרת ואינן מדולדלים אינם חוצצין נראה שהוא גורס כן בסמ"ג ליישבו עם גירסתינו שבתוספתא:
+האבר והבשר המדולדלים באדם. וכתב סמ"ג בסי' רמ"ה וז"ל השיב ר"י כי יבלת בכל מקום שתהיה בגוף ותבלול בעין אינם חוצצין שהם בטלי בגוף וכן תלתלים של בשר וכיוצא בהם ויתרת אפילו עומדת ליחתך ואבר ובשר המדולדלין באדם שנינו שאינן חוצצין ואפי' עומדין ליחתך עכ"ל כתב הב"י דנראה שהיה גורס בתוספתא אבר ובשר המדולדלין באדם אינם חוצצין ע"כ ורמ"א כתב בהגהותיו יבלת או יתרת ואינן מדולדלים אינם חוצצין נראה שהוא גורס כן בסמ"ג ליישבו עם גירסתינו שבתוספתא:
 
 
 ###### Divrey Chamudot on Niddah, Hilchot Mikvaot 115
@@ -18400,166 +18400,165 @@ Version (He): Vilna Edition (Segments: 429, License: Public Domain)
 
 ---
 
-# Sha'arei Torat Bavel on Avot DeRabbi Natan
+# Chidushei Agadot on Meilah
 
-שערי תורת בבל על אבות דרבי נתן
+חידושי אגדות על מעילה
 
-Link: [https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan](https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan)
+Link: [https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah)
 
-פירוש מהמאה ה-20 לתלמוד הבבלי, כולל הערות על חכמי התלמוד, מאת הרב זאב וולף רבינוביץ
+דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
 
-20th-century commentary on the Babylonian Talmud by Lithuanian Rabbi Zev Wolf Rabinowitz.
+17th-century commentary by the Maharsha analyzing aggadic talmudic passages, printed together with his Chidushei Halakhot in the back of the Vilna Talmud.
 
-Sections: Chapter-Mishnah-Comment
+Sections: Daf-Comment
 
-Location: Talmud/Bavli/Acharonim on Talmud/Sha'arei Torat Bavel/Minor Tractates
+Location: Talmud/Bavli/Acharonim on Talmud/Chidushei Agadot/Seder Kodashim
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Jerusalem, 1961 (Segments: 3, License: unknown)
+Version (He): Vilna Edition (Segments: 5, License: Public Domain)
 
 
-## Chapter 9
+## Daf 17a
+
+###### Chidushei Agadot on Meilah 17a:1
+
+[https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17a:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17a:1)
 
 
-### Mishnah 4
-
-###### Sha'arei Torat Bavel on Avot DeRabbi Natan 9:4:1
-
-[https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan/r/9:4:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan/r/9:4:1)
-
-
-(סוף פ"ט) **אל תתחבר לרשע ואפי' לתורה.**—עי' מדר"י ריש פר' יתרו: אל יתחבר אדם לרשע אפי' לקרבו לתורה.
+**שלא ישמרו את השבת** כו׳. באו לבטל ג׳ מצות אלו אשר נתנו לישראל להיותם מוגדלים הבדל גדול מן האומות בשבת ובמילה כתיב אות היא ביני וביניכם ולפי שהאשה אינה במילה בא לה הבדל מבין האומות במצות הטבילה וכמ״ש בכריתות שלא נכנסו ישראל בברית כשקבלו התורה אלא במילה ובטבילה שהכנסה לברית באשה לא היה רק בטבילה ורבי ראובן הטעה אותם לומר דלא נתנו להם אלא משנאה אותם דמי שיש לו אויב כו׳:
 
 
 
-## Chapter 25
+## Daf 17b
+
+###### Chidushei Agadot on Meilah 17b:1
+
+[https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:1](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:1)
 
 
-### Mishnah 1
-
-###### Sha'arei Torat Bavel on Avot DeRabbi Natan 25:1:1
-
-[https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan/r/25:1:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan/r/25:1:1)
+**דלמא עניש ליה ר״ש** כו׳. גם בזה קאמר שהיה מלומד בכך כדאמרינן בפרק במה מדליקין נמי בעובדא דמערה והיה מפחד על בנו ר״א שלא הגיע עדיין להוראה כל כך אבל ר״י בעצמו לא היה מפחד אמר אנא אזילנא כו׳ שהוא כבר הגיע להוראה והיה חבירו של ר״ש וז״ש לו מעקימת פיך ניכר שת״ח כו׳ ר״ל שאתה מחזיק עצמך כת״ח לפני להורות וענשיה ופרש״י שמפורש באגדה שנטה למות כו׳ ובקש עליו רחמים כו׳ וכן מוכח שחזר דמשמע כשחזר למקומו אמר אני ראיתיה ברומי כו׳ וק״ל:
 
 
-(רפכ"ה) **כל שדעתו נוחה מפני חכמתו וכו'.**—בתוספתא ברכות פ"ג ה"ג הנוסח: כל שנטרפה דעתו מפני חכמתו סימן יפה לו וכל שנטרפה חכמתו מפני דעתו סימן רע לו. ונראה שט"ס הוא¹.
+###### Chidushei Agadot on Meilah 17b:2
 
-footnotes:
-¹ [אבל כך הנוסח גם בכתבי־יד, ועי' מ"ש על תוספתא זו הר"ש ליברמן יצ"ו.]
-
+[https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:2](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:2)
 
 
-## Chapter 40
+**נזדמן לה מלאך ג׳ פעמים** כו'. פירש״י ג׳ מלאכים דג״פ כתיב בפסוקים זה אחר זה ויאמר לה מלאך גו׳ לומר לך שעל כל אמירה שלח לה מלאך אחר ועי׳ פי׳ רש״י בחומש וק״ל:
 
 
-### Mishnah 10
+###### Chidushei Agadot on Meilah 17b:3
 
-###### Sha'arei Torat Bavel on Avot DeRabbi Natan 40:10:1
-
-[https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan/r/40:10:1](https://torahapp.org/share/book/Sha%27arei%20Torat%20Bavel%20on%20Avot%20DeRabbi%20Natan/r/40:10:1)
+[https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:3](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:3)
 
 
-(פ"מ) **ארבע מדות הם יש רואה ונראה וכו'.**—נראה להגיה: "ד' מכות הם".
+**יבא בעל הנס מ״מ** כו׳. שאל מין אחד לחכם אחד שנתחזקה העיקר ע״י השד ולולי זה נתבטלה והשיב לו לפי שודאי ביטול מצות כאילו לא ניתן בלב הקיסר אלא ע״י השד לכך נגזר עליו מן השמים שהוא בעצמו יבטל הגזירה וק״ל:
+
+
+###### Chidushei Agadot on Meilah 17b:4
+
+[https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:4](https://torahapp.org/share/book/Chidushei%20Agadot%20on%20Meilah/r/17b:4)
+
+
+סליק מסכת מעילה
 
 
 
 ---
 
-# Tiferet Shmuel on Shevuot
+# Tiferet Shmuel on Yoma
 
-תפארת שמואל על שבועות
+תפארת שמואל על יומא
 
-Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot)
+Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma)
 
 דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
 
 Influential 14th-century code presenting practical legal conclusions of talmudic passages, based on the work of the Rif.
 
-Sections: Siman
+Sections: Comment
 
-Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Nezikin
+Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Moed
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
 Version (He): Vilna Edition (Segments: 6, License: Public Domain)
 
 
-## Siman 1
+## Comment 1
 
-###### Tiferet Shmuel on Shevuot 1
+###### Tiferet Shmuel on Yoma 1
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/1)
-
-
-**כיון** שלא הוציא בשפתיו כו'. פי' וא"כ לפי המסקנא זו אפי' הוי טעות בפיו שלא גמר להוציא בפיו מה שהיה בלבו אפ"ה לא מהני היכא שפיו מכחיש את המחשבה. אבל אם אינו מכחיש להדיא מהני שפיר מחשבתו. ולפ"ז אפי' גמר בלבו להוציא פת שעורין והוציא פת סתם דמהני מחשבתו דפת שעורים נמי פת סתם. ולא כתירוץ התוס' דמשני הכא משום דסתם פת הוא פת חטין ודו"ק. עוד שמעינן שאפילו אינו מכחיש פיו את המחשבה. מ"מ היכא דלא הוי טעות בפיו אלא שגמר בלבו להוציא כך בשפתיו אלא שחשב בלבו בע"א לא מהני כלל מחשבתו אלא גבי אונס ודו"ק:
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/1)
 
 
-
-## Siman 2
-
-###### Tiferet Shmuel on Shevuot 2
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/2)
-
-
-**כיון** דבשעה שהשביעתו כו'. נ"ב מדבריו יראה שאם היה חוזר אח"כ העד מדבריו והשביעוהו שחייב שהרי צריכים לעדותו בשעה שהשביעוהו וק"ל:
+(א) ועוד דר״ח ס״ל כר״י לקמן דאמר בצד צפון היה עומד [ומחטא] כו׳. ר״ל כשהתחיל להזות היה מתחיל בצד קרן מזרחית דרומית ומסיים במזרחית צפונית [ואח״ז] היה מזה על טהרו של מזבח ז׳ הזאות כדלקמן. ואם כן מוכח דס״ל דשתי פרוכת היו במקדש וחיצונית פרוסה מן הדרום ושם הזה ז׳ הזאות כשיצא מבית ק״ק והיה הולך כל צד דרום עד שבא בצד דרום מזבח ויצא כל אורך המזבח עד קרן מזרחית דרומית והתחיל ליתן מתנות הקרנות וסיים בקרן מזרחית צפונית ושם הזה ז׳ הזאות וק״ל ועיין הסוגיא דף נ״ח ונ״ט:
 
 
 
-## Siman 3
+## Comment 2
 
-###### Tiferet Shmuel on Shevuot 3
+###### Tiferet Shmuel on Yoma 2
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/3)
-
-
-**והרמב"ן** ז"ל וכו' וא"א. לשון רש"ל נראה בעיני דלא פליגי על הרמב"ן. וה"ק מה שאמר הרמב"ן שא"צ שם וכנוי לאו לענין חיוב מלקות וקרבן אלא לענין איסור קאמר. והטעם משום דחשבינן כידות אבל לענין שבועה ממש בעינן שם וכנוי. אבל מ"מ היכא שמזכיר שם או כנוי א"צ לשון שבועה כמו אלהי ישראל לא מגלינא לאפוקי דעת הרמב"ם וסמ"ג דס"ל דבעי שם או כנוי וג"כ לשון שבועה ואלה. ומה שפירש דדעת הרמב"ן דמודה לענין קרבן שבועה ואינו מביא ראייה אלא לענין איסור כ"ה להדיא בדבריו ומה שפירשתי שידות לשבועה אינם לקרבן ומלקות אלא לאיסור פירשתי בבאורי הסמ"ג ומה שפירשתי דהרא"ש אינו חולק על הרמב"ן. היה בידי לפרש שחולק וה"ק לעולם בלא שם וכנוי לא הוי שבועה כלל אפילו לאסורא והכי איירי שמזכיר השם ואומר לא אוכל תרי זמני וכמו שפירש הרמב"ם והסמ"ג. ומה שקשה א"כ למה לי לאו וכו' ע"ז קאמר לעולם בלא שבועה אפילו מזכיר השם אינו אלא ידות כההיא דפ"ק דנדרים דאיירי אפשר נמי שהדיר בשם אלא שהזכיר לשון שבועה וכ"מ קצת לשם שעיקר החדוש שלא הזכיר לשון שבועה אבל בלא הזכרת השם או כנוי ליכא שבועה כלל. אבל מה אעשה שבטור י"ד לא משמע כן אלא קאי אהיכא שלא הזכיר שם וכנוי דהוי ידות ע"ש ע"כ לשון רש"ל ז"ל: 
-0הדרן עלך שבועות העדות
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/2)
 
 
-
-## Siman 4
-
-###### Tiferet Shmuel on Shevuot 4
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/4)
-
-
-**ואם** היה הלוקח מודה וכו'. פי' מן התורה אבל מדרבנן אפילו מודה אינו גובה מהלקוחות משום דלית ליה קלא משום תקנת הלקוחות א"נ ה"ק שהודה הלוקח שידע מזו ההלואה א"כ לא עבדינן ליה התקנה וק"ל. ולפי דברי התוספות והרא"ש כ"ש שאין נשבעין על שטר שהוא כתיבת ידו אע"פ דלא גביא ממשעבדי מ"מ לא גרע ממלוה על פה. והטור שכתב בסי' פ"ח שאין נשבעין על שטר ממש אבל שטר בכ"י במודה במקצת נשבעין עליהן שבועת התורה. בע"כ צ"ל שכתב לאותן דלא ס"ל כהתוס' והרא"ש. אלא כל היכא שאינו טורף ממשועבדים אין קרוי שעבוד קרקעות אליבייהו. כן נ"ל ודו"ק: 
-0הדרן עלך שבועת הפקדון
+(ב) ופרש״י דסבר דפתחה בצפון כו׳ ר״ל לאפוקי מהרמב״ם פ״ד מהל׳ עבודת יוה״כ ורשב״א בתשובה סימן שפ״ח שלא כתבו כן:
 
 
 
-## Siman 5
+## Comment 3
 
-###### Tiferet Shmuel on Shevuot 5
+###### Tiferet Shmuel on Yoma 3
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/5)
-
-
-**ול"ש** הלוהו פירות ש"ש הוי נ"ב ואף שקצת הלשון דחוק לפי' ר"י הוא ש"ח וכ"ז פסקי ר"ת ור"י הוא וכן בטור סימן ע"ב לא כתב רק ש"ח לפי' ר"י וכתב ולזה הסכים א"א הרא"ש ז"ל וממש כהאי פיסקא וכולם אמת כי מה שלא כנגד מעותיו הוא ש"ח ופטור מגנבה וכו' וכנגד מעותיו חייב לאו משום ש"ש אלא שהוא כפירש שמקבל נגד דמיו. וכ"כ לעיל בס"פ האומנין כהאי לישנא וכ"כ מהר"מ פרק שבועות הדיינין ובס"פ האומנים והוא עיקר. ולא הכל ש"ש פסק הרי"ף והרמב"ם ורוב הגאונים זולת ר"ת ור"י ומהר"מ:
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/3)
 
 
-
-## Siman 6
-
-###### Tiferet Shmuel on Shevuot 6
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Shevuot/r/6)
+(ג) ופרש״י כסדרן אתת למעלה ושבע למטה זו תחת זו והתוס׳ כו׳ כצ״ל. אלא באחת של מעלה היה זה תחת זה כמנגדנא וזה פי׳ כמצליף כמנגדנא. ולדברי התוס׳ קשה לפרש לשון כמצליף כמנגדנא כיון שלא היה צריך לכוין כו׳ בזה תחת זה. ובאמת לא מצאתי כן בתוס׳ שלנו. שוב מצאתי [בפירוש] הפייט שלנו שכ״כ [בשם] התום׳ ופי׳ כמנגדנא כמו שמכה בשוט מלקה שלא כסדר ושלא בכיון ע״ש. ואין להקשות לפי׳ התוס׳ הא אמרינן בגמרא דף נ״ז דביה״כ היו מזין על הפרוכת כסדרן ע״ש. צ״ל דודאי לר״א בר״י שהיו מזין על הפרוכת היו טפין זו תחת זו כסדרן אבל הזיה עצמה לא היתה כסדרן אלא הזיה אחת היתה למטה והשניה למעלה רחוק ממנה והשלישית באמצע וכיוצא בזה ואעפ״כ צ״ע:
 
 
-**אין** המלוה נותן ללוה היתרון. לכאורה נראה לפרש דוקא בשעת הלואתו הוי ש"ש ממש לכ"ע על כל המשכון מדר' יצחק ומשום שיש בו צד קנין כדמוכח להדיא בסוגיא ע"ש. ומ"מ נראה שלא לחלק דלעולם כל מה שיתר על החוב הוי ש"ח כמו בשעת הלואה גם לא הוי אפי' כנגד מעותיו אלא ש"ש ולא שיתחייב באונסין כדעת רש"י עמ"ש הרא"ש פ"ק דקדושין:
+
+## Comment 4
+
+###### Tiferet Shmuel on Yoma 4
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/4)
+
+
+(ד) ומיהו זה לדעת ר״ש אבל ר״י וכו׳. נ״ל להגיה ומיהו זה לדעת רבי יהודה אבל ר״ש ס״ל וידוי מעכב והלכתא כוותיה דר״י לגבי ר״ש וכו׳ וה״פ הא דאמר מה אחר שהגריל כו׳ ויגריל אתיא כר״י דס״ל דיעמד חי לכפר האי אמתן דמים של שעיר הפנימי וא״צ וידוי ואינו מעכב כלל. וא״כ כשמת המשתלח קודם מתן דמי הפנימי ה״ז ישפך הדם כשנשחט או לאבד [השני] כשהוא חי וצריך להביא שנים אחרים ולהגריל אבל ר״ש ס״ל דשעיר המשתלח אינו תלוי חיותו בפנימי אלא יעמד חי כדי לכפר עליו בוידוי דברים וא״כ אם מת קודם שנשחט או נזרק השני אזי יקח אחד בלא הגרלה ושוחט השני וזורק ואחר כך מתוודה עליו והוא הדין אם מת אחר וידוי אין צריך אחר כלל. וכל זה מבואר היטב בדף מ׳ בתוס׳ ד״ה ואזדו לטעמייהו כו׳ ודו״ק:
+
+
+
+## Comment 5
+
+###### Tiferet Shmuel on Yoma 5
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/5)
+
+
+פרק שמיני (א) **שעושה** עבירה ואתי לידי סכנה כו'. ופי׳ הרב ב״י וז"ל כלומר שהנשים או הנכרים יעלו בדעתן שלא ניתן שבת לדחות אפילו מפני פקוח נפש ומפני כך נמנעים מלעשות מלאכה זו [ומסרוה] אותה לנכרי או לאשה לעשותה ומפני כך יבואו להתעצל במלאכה ואתי לידי סכנה עכ״ל. ותימה לי על הרא״ש מפני מה תלה הדבר דאתי לידי סכנה תיפוק ליה שיבואו לידי חילול שבת פעם אחרת כמ״ש הרמב״ם ומסתמא כך הבין מדברי הרי״ף כי ברוב המקומות תופס את דבריו. ע״כ נראה בדעתי שלא יעלה על דעתן שהותר השבת לנשים או לנכרים אלא שלא איכפת לנו כ״כ בהכשלן ובקל נדחין לעשות מלאכה בדבר הצורך כי לא איכפת לן בהכשלן כו׳ וזהו פי׳ הר״ן וז״ל אין אנו מייחדין להם מלאכה כו׳ [אם אינם] רוצים לחלל את השבת [ומכשילין אותנו] עכ״ל פי׳ שיאמרו [הם] דלא איכפת להו כ״כ בהכשלם של נשים ונכרים ואם כן ימנעו מלעשות ויבא לידי סכנה:
+
+
+
+## Comment 6
+
+###### Tiferet Shmuel on Yoma 6
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Yoma/r/6)
+
+
+סליק פרק יום הכפורים וסליקא לה מסכת יומא
 
 
 
 ---
 
-# Tiferet Shmuel on Nedarim
+# Tiferet Shmuel on Sukkah
 
-תפארת שמואל על נדרים
+תפארת שמואל על סוכה
 
-Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim)
+Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah)
 
 דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
 
@@ -18567,281 +18566,7 @@ Influential 14th-century code presenting practical legal conclusions of talmudic
 
 Sections: Siman
 
-Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Nashim
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Vilna Edition (Segments: 23, License: Public Domain)
-
-
-## Siman 1
-
-###### Tiferet Shmuel on Nedarim 1
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/1)
-
-
-**טועם** לך מותר לגמרי כו'. ולא כדברי רמב"ן שאמר מודרני ממך לבד משמע שלא ידבר עמו מופרשני ממך משמע שלא ישא ויתן עמו ומרוחקני ממך משמע שלא יעמוד בד' אמות ואמת שג"כ בגמרא מפרש כך לשונו בלא שאני אוכל לך מ"מ נ"ל כדברי הרא"ש כי בגמרא כך אומרים בלא שאני אוכל לך הוו ידים שאינן מוכיחות שיוכל לפרש כנ"ל ומאחר שאין מוכיחות הכל מותר:
-
-
-
-## Siman 2
-
-###### Tiferet Shmuel on Nedarim 2
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/2)
-
-
-**אבל** אם אמר אני נודר זה הלשון לשון שבועה כו'. פי' ושבועה לא הוי שאמרה בלשון נדר ושבועה דאמר בלשון נדר משמע דלא הוי שבועה כמו שכתב הר"ן בריש נדרים וכן דעת ר"ת ור"י מגש והרשב"א אבל אין לפרש דמש"ה לא הוי שבועה מאחר שלא הזכיר שם וכינוי דזה אינו דהא ס"ל להמחבר דאפילו לא הזכיר שם וכינוי מ"מ הוי ידות שבועה ואסור בסוף פ' שבועות העדות ע"ש:
-
-
-
-## Siman 3
-
-###### Tiferet Shmuel on Nedarim 3
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/3)
-
-
-**אע"ג** דלא אמר אלא בה כמ"ד במה שכתב בה דמי והא דקתני בה ובמה כו' פי' או במה כו':
-
-
-
-## Siman 4
-
-###### Tiferet Shmuel on Nedarim 4
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/4)
-
-
-**ומסתבר** דהלכה כרב יהודה שהיה מופלג כו'. וצ"ל דבנדרים דקילי לא מיזהר אינש בתנאי אבל לענין גיטין פסק הרא"ש דכל מידי שתלוי בידו של אדם לא חיישינן שמא תעביר על תנאו עיין בריש המגרש:
-
-
-
-## Siman 5
-
-###### Tiferet Shmuel on Nedarim 5
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/5)
-
-
-**וגם** רב נחמן שני אליביה דרב יהודה. בספרים דידן לא נמצא כן ובפי' רבינו מצאתי שגרס ר"נ אמר לך ר"י הוא הדין דליתני מהלך וכו'. ולזה כיון הרב ז"ל:
-
-
-
-## Siman 6
-
-###### Tiferet Shmuel on Nedarim 6
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/6)
-
-
-**ושלא** אוכל דלא אכילנא משמע. ואביי תי' כאן במסרבין בו וכו' (כצ"ל) עיין בפ"ג דשבועות שם והיינו טעמא דנדרים דאיסור חפצא הוא שאוכל הוא שלא אוכל וכו' ר"ל דהרא"ש מיישב מ"ש דבנדרים אמרינן דקרבן לא אוכל לך מותר ובשבועה לא אוכל לך אסור דעלה קתני להס"ד דמקשן דבזה חומר שבועה מבנדרים ובא לתרץ טעמיה בשלמא בנדרים דקאי אחפץ א"כ מה שאמר קרבן לא אוכל לך החפץ (שלא אוכל) הוא כקרבן (אבל מה שאמר שאינו קרבן) אבל בשבועות דאסור נפשיה שלא אוכל משמע דלא עבידנא ולא אוכל וק"ל:
-
-
-
-## Siman 7
-
-###### Tiferet Shmuel on Nedarim 7
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/7](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/7)
-
-
-**ואפי'** אם אמר ישיבת סוכה עלי כו'. דהוי בלשון נדר אפ"ה לא מהני וכן הוא להדיא בטור יורה דעה ומכאן משמע דמהני לשון שבועה כשאומרו בלשון נדר והוי מהני אם לא שנשבע לבטל המצוה ולעיל ריש פ"ק (ע"א כתבתי ריש מסכתא זו) כתב דלא מהני בלשון נדר אם אמרו בלשון שבועה שהרי כשאומר נודר אני שלא אוכל כו' כמו שפירשתי לעיל. שאני התם שמזכיר ענין שבועה בלשון נדר מגרע הלשון משא"כ כשמהפך הענין ומעלה הלשון כשמזכיר לשון שבועה ודו"ק ומ"מ אין ראיה ברורה דמהני לשון שבועה בלשון נדר דשמא הכא בלשון את"ל קאמר את"ל דמהני בשאר דוכתי הכא לא מהני דלעולם נשבע על גופו לבטל המצוה וכ"פ הר"י קארו ז"ל:
-
-
-
-## Siman 8
-
-###### Tiferet Shmuel on Nedarim 8
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/8](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/8)
-
-
-**ירושלמי** תנינא וכו' דלא יפול ויגלגל וכו' ר"ל שלא יפול הבעל ויגלגל עליו המוכסין אח"כ כל מה שתלה בשם בעל זרוע וק"ל:
-
-
-
-## Siman 9
-
-###### Tiferet Shmuel on Nedarim 9
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/9](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/9)
-
-
-**ופורע** לו את חובו מוקי ליה רבא וכו'. מכאן משמע דפסק דלא כחנן מדהביא תי' אליביה דרבנן גם משמע דלחנן א"צ לפרוע אף בשאר חובות ועי' בזה בטור וב"י בסי' קכ"ח:
-
-
-
-## Siman 10
-
-###### Tiferet Shmuel on Nedarim 10
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/10](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/10)
-
-
-**והך** דבפרק אע"פ מיירי בב"ח וקדושת דמים וכו'. עיין בתוס' דר"ל דאיירי וכו' והוי כקדושת דמים והר"ן דחה דברים אלו ע"ש ותמצא נחת:
-
-
-
-## Siman 11
-
-###### Tiferet Shmuel on Nedarim 11
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/11](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/11)
-
-
-**דשכירות** קרקע נקנית בכסף ובשטר ובחזקה וכו'. ור"ל מיד כשהחזיק קנה כל משך זמן שכירות אפילו בלא מעות וק"ל:
-
-
-
-## Siman 12
-
-###### Tiferet Shmuel on Nedarim 12
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/12](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/12)
-
-
-**ירושלמי** ביתך זה משום מה אתה תופסו וכו'. נראה דרבינו מפרש דתרתי מבעיא ליה חדא דאם אמר זה אי שרי במכרו ונתנו והדר בעי אי אמר קונם ביתך או בית זה אי נפל ובני אי שרי ליכנס או לאו ופשיט בעיא שניה דיש חילוק בין בית סתם לזה ובעיא ראשונה לא אפשיטא ולחומרא דמספקא לן אי תפיס לשון ראשון וכו' וכמ"ש פ' השואל וכ"פ הטי"ד סי' רט"ז שוב מצאתי להב"י שם שכתב ג"כ כמ"ש ושמחתי והר"ן לא כ"ב וע"ש ודבריו צ"ע ליישב:
-
-
-
-## Siman 13
-
-###### Tiferet Shmuel on Nedarim 13
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/13](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/13)
-
-
-**תניא** רשב"א אומר דג כו'. בגמ' גרס דג שאני טועם אסור בגדולה ומותר בקטנה דגה שאני טועם אסור בקטנה ומותר בגדולה דג דגה וכו' וע' בדברי רבינו בפי' הגמ' שם:
-
-
-
-## Siman 14
-
-###### Tiferet Shmuel on Nedarim 14
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/14](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/14)
-
-
-**דאנא** אכיל ליה פחות מלטרא גבי דדנא וכו'. בירושלמי שלנו גרס פחות מליטרא כילכית מטעים ליה ור"ל כשהיה שואל דגים קטנים פחות מליטרא אזי הוא נותן לו כילכית משמע שכילכת נקרא דג קטן והוא טהור ומכאן קשה על אותן המפרשים דס"ל דכילכת הוא דג טמא והוא טהור עיין י"ד וצ"ע:
-
-
-
-## Siman 15
-
-###### Tiferet Shmuel on Nedarim 15
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/15](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/15)
-
-
-**ומסתבר** ליה טעמיה דרב יוסף. ומדברי ר"ן נ"ל דקי"ל בהא כרבא מדכתב דבעיין דרבא לא איפשיטא וכו' וטעמו נראה דגם ר"י לא מצינו שחלק עליו לאחר ששמע שרבא ס"ל דכל מילי משמע וק"ל:
-
-
-
-## Siman 16
-
-###### Tiferet Shmuel on Nedarim 16
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/16](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/16)
-
-
-**אית** תנויי תני אפילו על קדמיתא נשאל וכו'. כצ"ל ר"ל אפי' הנייתי על בני עיר ולא הוי הזקן כמיפר נדרי עצמו וק"ל:
-
-
-
-## Siman 17
-
-###### Tiferet Shmuel on Nedarim 17
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/17](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/17)
-
-
-**מ"ט** ברישא א"ל לא כלבא וכו'. משמע דס"ל דאף למסקנא דקי"ל כראב"י קאי אלו התירוצים וכך הכריע הר"ן בשם הרמב"ן:
-
-
-
-## Siman 18
-
-###### Tiferet Shmuel on Nedarim 18
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/18](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/18)
-
-
-**ובירושלמי** נמי איכא וכו'. אינו כך בירושלמי אלא דפליגי ביה ר"י ור"ל חד אמר מפני החשד וח"א מפני הבושה והכא בכדי כתב הרא"ש הני טעמי שהרי לא דייק מינייהו מידי וכדומה שטעות הוא ובפרק השולח (גיטין ל"ה ע"ב) כתב הרא"ש ועי' מה שהגהתי:
-
-
-
-## Siman 19
-
-###### Tiferet Shmuel on Nedarim 19
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/19](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/19)
-
-
-**וגרשה** ולא אפשיטא ואזלינן לחומרא. והר"ן בשם הרשב"א כתב דמהא דשמואל דלעיל אפשיטא דגרושין כשתיקה דמי ע"ש:
-
-
-
-## Siman 20
-
-###### Tiferet Shmuel on Nedarim 20
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/20](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/20)
-
-
-**בעי** רמי בר חמא בעל וכו' ולא אפשיטא וכו'. וצ"ע קצת כיון דדרך רבינו לפסוק כאת"ל ובבעיא שניה אמרינן את"ל בעל מיפר בלא שמיעה וכו' וכ"כ להדיא הר"ן בשם הרמב"ן:
-
-
-
-## Siman 21
-
-###### Tiferet Shmuel on Nedarim 21
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/21](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/21)
-
-
-**אינה** סופגת את הארבעים אלא תספוג מכת מרדות. אע"פ שהוא דעת ר"י שם סבירא ליה לסברתו דאף ת"ק ס"ל כן ור"י לפרושי ת"ק אתי ועי' כ"מ פי"ז מהלכות נדרים:
-
-
-
-## Siman 22
-
-###### Tiferet Shmuel on Nedarim 22
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/22](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/22)
-
-
-**שלא** אכחול כו' ושלא ארחץ וכו' א"צ להפר. דלא חל נדרה עתה אבל מ"מ יפר ועצה טובה הוא לו שמא יגרשנה ותהא אסורה לחזור לו כמו בקונם שאני עושה לפיך קי"ל כר"י בן נורי וקי"ל כנ"ל ובט"ז כתב ע"ז דברים שלא נ"ל ודו"ק:
-
-
-
-## Siman 23
-
-###### Tiferet Shmuel on Nedarim 23
-
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/23](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Nedarim/r/23)
-
-
-**והלכה** כעולא וכר"נ וכו'. וכ"כ הרמב"ם ז"ל משום עינוי נפש וכו'. נראה דהיינו דוקא לר"י דמתניתין דכוליה פרקין ר"י הוא אבל לרבנן דקי"ל כוותייהו מפר אף משום עינוי נפש וכמ"ש הר"ן גם הרא"ש כ"כ בפי' בגמרא דף פ"ג ע"ב וכמ"ש לעיל דקי"ל כשמואל וכ"כ הטור וב"י בסי' רל"ז ודלא כהבנת הטור בהרא"ש ודו"ק: סליק תפארת שמואל
-
-
-
----
-
-# Tiferet Shmuel on Kiddushin
-
-תפארת שמואל על קידושין
-
-Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin)
-
-דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
-
-Influential 14th-century code presenting practical legal conclusions of talmudic passages, based on the work of the Rif.
-
-Sections: Siman
-
-Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Nashim
+Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Moed
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
@@ -18850,124 +18575,367 @@ Version (He): Vilna Edition (Segments: 11, License: Public Domain)
 
 ## Siman 1
 
-###### Tiferet Shmuel on Kiddushin 1
+###### Tiferet Shmuel on Sukkah 1
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/1)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/1)
 
 
-**ירושלמי** הדא דתימא כו'. וכן באלפס הביא הירושלמי ולפי הנראה לית ביה צורך דאי ללמדנו אפילו פחות משוה פרוטה הלא בהדיא בברייתא נאמר אפילו פחות משו"פ וכן אמר ר"נ כתב לה על הנייר וכו' אפילו פחות משו"פ והביאו הרי"ף בהלכותיו וכן הרא"ש לקמן ונ"ל דצריך להשמיענו אפילו שטר פסול דאינה מקודשת מכח השטר כגון שלא לשמה או שאר עניינים כה"ג מכל מקום אי אית ביה שו"פ מקודשת דבקידושי שטר דעתם נמי אנייר וכן איתא להדיא בטור סימן ל"ב וכן מוכח מסוגיא דפ' האיש מקדש מדברי חכמים דשמין את הנייר וכו' כאשר הוכיח ודו"ק ועיין לקמן בהגהת הרא"ש וק"ל:
+**דאחר** שעשה מחיצה הג' ארוכה כו'. הלשון מגומגם ובודאי יש בו טעות וחסרון וכאשר הוא בסוף הפרק כן הוא העיקר בביאור וכן אי' בטור סי' [תרלא] כמ"ש הרא"שבסוף הפרק ע"ש:
 
 
 
 ## Siman 2
 
-###### Tiferet Shmuel on Kiddushin 2
+###### Tiferet Shmuel on Sukkah 2
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/2)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/2)
 
 
-**וקשה** דבריש נזיר מסיק וכו' כך לשון המשנה האומר אהא הרי זה נזיר ומפרש והוא שנזיר עובר לפניו ודייקא כן דוקא כשנזיר עובר לפניו הא אינו עובר לפניו אינו נזיר. נימא דידים שאינם מוכיחות לא הויין ידים ומשני לעולם הויין וידים כו' כך הוא לשם בנזיר וכאן להיפך וז"ל אר"פ לאביי למימרא דסבר שמואל ידים שאינן מוכיחות הויין ידים והתנן האומר אהא ה"ז נזיר ואמר שמואל והוא כשנזיר עובר לפניו טעמא דעובר לפניו הא אינו עובר לא הב"ע דאמר לי פי' הרי את מקודשת לי:
+**ולפי** מ"ש מיירי הכא שמופלג כו'. אבל אם אינו מופלג אפי' אי לא אמרי' גוד אסיק מ"מ הוא כדופן עקומה ודו"ק:
 
 
 
 ## Siman 3
 
-###### Tiferet Shmuel on Kiddushin 3
+###### Tiferet Shmuel on Sukkah 3
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/3)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/3)
 
 
-**דאיירי** בהון לעיל מודרני ממך וכו'. פי' ואמר ג"כ שאיני אוכל לך אבל אם אמר מודרני ממך לבד אין שום דבר כאן עי' אשר"י פ"ק דנדרים ואע"ג שמסקינן ריש נדרים אהא דאמר מודרני ממך מופרשני ממך הוויין ידים של נדרים ואמר שמואל עד דאמר שאיני אוכל לך שאיני שותה לך או שאיני טועם ופריך לימא דסבר שמואל ידים שאינן מוכיחות לא הויין ידים ומתרץ אין ה"נ שמואל מוקי מתניתין כר' יהודה דאמר ידים שאינן מוכיחות לא הויין ידים ומסיק אמאי דחיק שמואל לאוקמי מתניתין כר"י וכו' עכ"ל הגמ' וא"כ משמע שמודרני ממך לבד ולא אמר שאיני אוכל לך זה קרוי ידים שאינן מוכיחות אבל כשאומר איני אוכל לך עם מודרני הויין ידים מוכיחות מ"מ לא קי"ל הכי כדאיתא בגמ' שמודרני ממך לבד הוא ידים שאינן מוכיחות פירוש אינן מוכיחים כלל ואם אמר אף מה שאני אוכל לך זהו קרי ידים מוכיחות קצת וא"כ נוציא קצת לאור דברינו מה שמתמיה בנדרים לימא קסבר שמואל ידים שאינן מוכיחות לא הויין ידים כלומר אפילו מודרני ממך שאיני אוכל לך אינן מוכיחות לגמרי. וממש כדברי תמצא בטור יו"ד סימן ר"ו ומה שאמר לשם ששמואל מוקי מתניתין כר"י אין הפשט שהוא אינו סובר כך אלא הוא גם כן סובר כך. כך פירש הרא"ש בהדיא בנדרים וכן הר"ן והנה תמי' לי במאי חולק אביי בידים שאינן מוכיחות דהויין ידים באינן מוכיחים כלל הלא אף אביי מודה כמ"ש הרא"ש כאן ואם במוכיחות קצת הלא ג"כ כמ"ש לעיל ולפ"ד הרא"ש מוכרחים אנו לחלק בדרך אמצעי (חסר כאן איזו שורה וחבל על דאבדין):
+**מן** המחיצות ד' אמות. ואומר אני מדאמר התלמוד סתמא ובנה בה עמוד כו'. משמע דאיירי אפילו באינו מופלג מן הכותל מ"מ פסולה. והדין עמו שהרי אין להעמיד מחיצה כלל שהרי הוא רחוק מן הכותל יותר מג"ט מכל צד וא"כ אין כאן לבוד ואין לו שום מחיצה ול"ד לאיצטבא דלעיל שיש לו ב' מחיצות כהוגן ושאר מחיצות מחוברים לאלו המחיצות בסיבוב א"כ הל"מ דאף שאר המחיצות הגבוהים יותר מעשרה מתכשרין על ידי דופן עקומה אבל באין דופן כלל אין להכשיר לא עמוד ולא איצטבא שהיא באמצע [הסוכה] ודברי הרי"ץ גיאות נכונים בעיני. ולקמן נמי מצינו חילוק היכא דשתי דפנות כהלכתן מקילין גבייהו וכ"ש שיש לחלק גבי אצטבא בכה"ג ובפרט דאיכא מחיצות מחוברים להני מחיצות כדפרישית ודו"ק:
 
 
 
 ## Siman 4
 
-###### Tiferet Shmuel on Kiddushin 4
+###### Tiferet Shmuel on Sukkah 4
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/4)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/4)
 
 
-**ומתוך** דבריו משמע שאם היינו יודעים וכו'. דבריו תמוהים כי בעל מגיד משנה כתב וז"ל כתב הרשב"א שאפילו ידוע ששוה פרוטה בודאי במדי אינו אלא קידושי ספק דאין לקדושין אלא מקומו ושעתו וכן נראה מדעת רבינו וכן מדעת בעלי תוספות ורמב"ן עכ"ל א"כ הוא להיפך מדברי הרא"ש ובאמת שכן משמע בדבריו ממש"כ דאם היה שוה פרוטה באותה מדינה הרי זו מקודשת ודאי משמע במדינה אבל כי מעיינת ביה משמע להיפך שכתב אם היה שוה פרוטה באותה מדינה משמע שא"צ מקומו ושעתו דאם צריך מקומו ושעתו אפילו באותה מדינה לא יהא קידושין ודאי. ונראה שמדינה היינו מקום כי אחריו כתב גבי תבשיל או ירק אם אינו שוה פרוטה באותו מקום וכו' א"כ מדינה זו דכתב לאו מדינה ממש וק"ל. אבל קשה על הרמב"ן שהצריך דוקא מקומו ושעתו ועל הדין של תבשיל וירק שכתב הרמב"ם כתב בעל מ"מ כתב עליו הרמב"ן דבריו נראים ומקובלים ויש חולקים עכ"ל וא"כ לפי דברי הרא"ש מי שסובר שצריך מקומו ושעתו א"כ הטעם משום גזירה הוא אין חילוק בין ירק וכו' א"כ יהיה הרמב"ן סותר דבריו ולפי דברי בעל מגיד משנה שאפילו הרמב"ן סובר כמותו וצריך מקומו ושעתו אם כן יהיה ג"כ הוא סובר כפירוש הרא"ש ונראה ליישב כי הרמב"ן סובר בודאי הטעם משום גזירה פירוש שהרואה שהוא שוה פרוטה במקום אחר וראוי להוליך לשם ויראה שאינם קידושין יסבור שאין קידושין בפרוטה והרא"ש שמדקדק מר"י לפי דסבירא ליה טעם גזירה משום לפי שיראה שאם כאן לא יחוש גם כן במקומו לא יחוש אם יקדשו באותו ענין וכו' (חסר כאן וחבל על דאבדין):
+**וכן** פסקו רבינו ישעיה וראבי"ה ז"ל. ולענין הכרע נ"ל כדברי הרי"ץ גיאות וכגי' רב שרירא דגירסא שלנו אינו נראה בעיני נכונה דאיך קבעי סתמא דתלמודא הכי דהא אח"כ מסיק סתמא דתלמודא מיתיבי נעץ ד' קונדסין בארץ וסיכך ע"ג ר"י מכשיר וחכמים פוסלין והא ארץ דכאמצע גג דמי תיובתא ועוד באמצע הגג הוא דפליגי אבל על שפת הגג ד"ה כשרה לימא תהוי תיובתא דר"ה בתרתי כו' עד להודיעך כחו דרבי יהודה כו' ע"ש אלמא דס"ל סתמא דתלמודא דדוקא באמצע גג פליגי כדקתני להדיא בברייתא. ועוד אין זו מן הסברא לומר דבתרוייהו פליגי היכא דאין הפלוגתא שייך זו לזו דבאמצע הגג פליגי ברואין ובשפת הגג פליגי בגוד אסיק ומנ"ל לומר הכי ובפרט מאחר דלא קתני התנא פלוגתייהו אלא באמצע הגג נ"ל:
 
 
 
 ## Siman 5
 
-###### Tiferet Shmuel on Kiddushin 5
+###### Tiferet Shmuel on Sukkah 5
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/5)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/5)
 
 
-**והלכתא** כר"ע דר"ט וכו'. וז"ל הר"ן בפרק השולח על האי מילתא ופסק הרי"ף כר"ע דאמר צריך גט שיחרור וכו' עד לכתוב לה גיטא דחירותא ע"כ ע"ש וא"כ לפי דעת הרא"ש שכתב דתפיסה לא מהני בספיקא דדינא כאשר כתב בפ"ב דב"ק אין נפקותא היכא דאיכא ספק בדבר:
+**מ"ש** הרב אלפסי להך לישנא דאמרת כו'. לשון רש"ל והנה מ"ש הרא"ש לפרש דברי הרי"ף מ"ש לא [איכפת] לן אי בעי טפח כו' קשה בעיני פירושו דא"כ הול"ל בין ישנו במקום א' כו' גם על פרש"י שפי' חצי טפח מכאן וחצי טפח מכאן כו' האי שיעורא דחצי טפח לאצטרופי עם חצי טפח העומד כנגדו מרחוק לא מצינו בשום ענין שיועיל להיות חיבור גם לישנא דברייתא שתים כהלכתן ושלישית אפילו טפח מסתמא במקום א' משמע להיות הטפח במקום מחיצה דהכי הלכתא גמירי לה דבעי מחיצה טפח ע"כ נראה בעיני [דלהאי] לישנא דקאמר אינה ניתרת אלא בצורת הפתח לעולם ס"ל דבעי טפח במקום א' והשאר בצורת הפתח אבל לא בעי טפח שוחק כדי להעמידו בפחות מג' לכותל אלא מעמיד הטפח באיזה מקום שירצה ויעשה צורת הפתח במקום הנשאר פתוח. וכ"נ מלשון הרי"ף שכתב בהאי לישנא לא איכפת לן בטפח שוחק ר"ל מאחר דלא בעינן שיעמידנו בפחות מג' לכותל א"כ לא איכפת לן אם הוא שוחק או לאו. ומ"ד דצריכא נמי צ"ה קאמר ס"ל דבעי טפח שוחק ומעמידו בפחות מג' לכותל והנשאר עושה צ"ה והכי קי"ל דבעי תרוייהו גם זה שכתב איך שנוטין דברי הרי"ף לסברא זו דאין לחלק בין תיקון מחיצות מבוי המפולש לתיקון מחיצות כהלכתן בענין צורת הפתח אין ספק לי כלל בדבר כי נראה בעיני פשוט דרבא אסוכה שהיא כמבוי נמי קאי מדאוקי תלמודא דברי רבא בתר מימרא דרב יהודה דאמר סוכה העשויה כמבוי כו' ואכולה מילתא קאמר כל היכא שבא לתקן מחיצה השלישית דאינה נתרת אלא בצ"ה אבל לעולם פס ד' בעי שיהא שיעור למבוי המפולש דרוב שיעור כותל בעינן ואין חילוק באיזה מקום מעמידו וממילא ג"כ לא בעינן שוחק כדפי' אלא פס ד' בעי ושאר מקום הפתוח עושה צורת הפתח ולמ"ד דבעי תרוייהו בעי פס ד' [וטפח] שוחק ומעמידו בפחות מג' לכותל ואח"כ עושה צ"ה והכי נמי י"ל דבעי תרוייהו במחיצה השלישית בסוכה העשויה כמבוי המפולש נ"ל:
 
 
 
 ## Siman 6
 
-###### Tiferet Shmuel on Kiddushin 6
+###### Tiferet Shmuel on Sukkah 6
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/6)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/6)
 
 
-**ולהך** אוקימתא הלכה כר"מ וכו'. אבל מהקנת הרא"ש בפרק המקבל דאין אומן קונה בשבח כלי אכן כתב הטור א"ע בסימן כ"ח וז"ל וכתב הרמ"ה ולא שנא אם הוא שכיר יום וכו' אבל ר"י כתב וכו' וכן הוא מסקנת א"א הרא"ש ז"ל עכ"ל ע"ש נ"ל שטעם הטור בזה שהוא סבר שדעת אביו כר"י ור"ת מדהביא תחילת דבריו ודעת הרי"ף דאין אומן קונה בשבח כלי ואח"כ כתב דעת ר"י ור"ת דאומן קונה דמשמע דס"ל הכי וליתא דבפרק הגוזל הביא נמי דעת הרי"ף וכתב נמי שם דאין ראיה מדבריו אבל לא שחולק על דבריו ובפרק המקבל פסק להדיא הרא"ש דאין אומן קונה בשבח כלי וכ"כ הטור נמי בסימן של"ט דקבלן עובר בבל תלין אלמא דס"ל אין אומן קונה וכו' ואין לדחוק וליישב דהטור ס"ל דדעת אביו לפסוק לחומרא גבי קבלנות דעובר עליו משום דאין אומן קונה וכו' והכא גבי קידושין לחומרא דמקודשת דאומן קונה בשבח כלי גם זה ליתא שהרי בחו"מ סימן ש"ד כתב דקי"ל אין אומן קונה בשבח כלי וכו' ומחויב לשלם אלמא דקים ליה הכי שהרי מוציא על ידי זה ולאו ספיקא הוא ע"כ נראה דאגב ריהטא לא דק:
+**ואין** חילוק בצ"ה בין עשר ליותר מעשר. ואין זו סתירה דשמא בפרוץ מרובה על העומד לא מכשרינן ביותר מעשר אפילו בצ"ה. אבל מ"מ הדין אמת שהרי חילוק זה אמר רב יוסף בפ"ק דעירובין ודוקא אליבא דרב דאמר אתניי' צריך למעט אבל לדידן אין חילוק ע"ש עיין ברש"ל בפ"ק דעירובין סימן ב':
 
 
 
 ## Siman 7
 
-###### Tiferet Shmuel on Kiddushin 7
+###### Tiferet Shmuel on Sukkah 7
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/7](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/7)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/7](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/7)
 
 
-**ויש** מחלקין דהתם דמפיק להו בתרי ואמר את וחמור. לשון הר"ן אבל בעל הלכות ורמב"ם ז"ל בהלכות אישות העמידו משנתינו דוקא וכו' עד דלאו אליבא דהילכתא עכ"ל ע"ש נראה מדמסיק בסוגיא דרב מספקא ליה אי נוקי מתניתין כרבא או כאביי ומאי ספיקא מאחר דקי"ל קני את וחמור קנה א"כ לאביי מוקמינן מתניתין כפשטא פשיטא לי דלא שבקינן לאוקמי מתניתין כפשטא ולתקוני מתני' ולהגיה אותה אלא ש"מ דאף לאביי צריך אתה לפרש המשנה ולהוציאה מפשטא ודו"ק:
+**ת"ל** חג הסוכות שבעת ימים כו'. ודוקא סוכה דמצוה אבל סוכה העשויה לצל או שלא ישב בה אז אם נפלה מותר אפילו ביו"ט [אי] הוה רעוע כדאיתא בפרק המביא ועיין בהגהת א"ז:
 
 
 
 ## Siman 8
 
-###### Tiferet Shmuel on Kiddushin 8
+###### Tiferet Shmuel on Sukkah 8
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/8](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/8)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/8](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/8)
 
 
-**וכן** הלכה. אבל הרמב"ם פסק בפ"ה דאישות שאינו ממון והטור כתב בהלכות תרומות סימן של"א שאינו ממון ובודאי שכח מה שכתב הרא"ש בכאן ולא ראה ולענין פסק הלכה נראה כדברי הרמב"ם דסוגיא מוכחת הכי ומה שמשמע מדברי רבא דמשני מתני' דנדרים בענין שטובת הנאה ממון היינו לענין זה שלא יטלנו בע"כ דנהי דאינו ממון גמור לקדש בו את האשה לא גרע מפחות מש"פ שלא יטלנו בע"כ ומתחילה סוגיא דהתם הוי בעי למימר מתניתין דהתם תלוי בפלוגתא אי הוי טובת הנאה ממון אבל שינויא דרבא לא צריכה לכך אלא כדפירש שאלו לא יטלו שהרי טובת הנאה שלו לכ"ע א"כ כבר אסרה הנאתו עליה והוי כלא נדר דאמרי' דאחרים לא יטלו בע"כ אלא שאם כבר תפסה אין מוציאין מידה שאינה דמים שיפול עליו שם גזילה והשבה כך נ"ל וק"ל: 
-@00פרק ג
+**ורבינו** תם תירץ כו'. דלתירוץ ראשון לא מהני להתנות ולומר איני בודל מהן כל בה"ש אפילו בנויי סוכה כדלקמן אלא בנפלו אבל בלא נפלו הוי בקדושתיה מדאורייתא. ולפי תירוץ האחרון אפילו בעומדת מהני תנאי כגון בנויי סוכה או אפילו בעצי סוכה בסמוך לה דלא הוי סתירת [אהל] כדאיתא בריש המביא. ודברי ר"י נראה עיקר וכ"כ הטור וא"א הרא"ש ז"ל כתב בתשובה דמהני בהו תנאי אפילו בעודן קיימות אבל בלא תנאי אסורים אפילו לאחר שנפלו:
 
 
 
 ## Siman 9
 
-###### Tiferet Shmuel on Kiddushin 9
+###### Tiferet Shmuel on Sukkah 9
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/9](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/9)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/9](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/9)
 
 
-**דסד"א** דלי דקאמר וכו'. ותימה בעיני דהא הלך קתני במתניתין דהיינו ברמאות דמשמע תחלת הליכתו היה לכך כדי לקדשה לעצמו ע"כ נראה יותר דברי הר"ן ע"ש:
+**סיככה** כהלכתה כו'. לשון ה"ג עיטורי סוכה שנפלו בשבת אסורים באכילה ואסורין לטלטל ממקומן נפלו בי"ט אסורים באכילה ומותרין לטלטל במקומן. נפלו בחול המועד אסורים באכילה ומותרין להחזיר למקומן. אבל אם התנה עליהם בשעה שתלה אותן ואמר כ"ז שארצה אטול מהם מותר עכ"ל ומ"ש ואם התנה כו' לאו למידק דדוקא בנפלו הא בעודה קיימא לא מהני תנאי כמ"ש הטור דשמא בא להשמיענו דאפילו בנפלו [אסירי] היכא שלא התנה. ומה שתמה הטור על זה שחילק בין שבת לי"ט לענין טלטול. אני אומר שאין לתמוה דאיירי שנפלו על השולחן וא"א לאכול עליו כל זמן שלא הסירן ומשום שמחת י"ט ושייך בהו אוכל נפש אפשר שמותר לטלטל במוקצה וכ"פ התוס' בפרק המביא ובפ"ק דביצה שהתירו טלטול מוקצה משום אוכל נפש בי"ט ולא בשבת:
 
 
 
 ## Siman 10
 
-###### Tiferet Shmuel on Kiddushin 10
+###### Tiferet Shmuel on Sukkah 10
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/10](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/10)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/10](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/10)
 
 
-**הלכך** צריך לפרש אם נתקיים התנאי וכו'. ונראה דיש לחלק דבשלמא גבי מאתים זוז דתלוי במה שהיה בידו א"כ חיישינן שמא יש בידו אבל הכא גבי ע"מ שידבר עבורי לשלטון ויגיע הנאה עלי' כדי הוא שנאמין לו אם הוא אומר שקיים התנאי מאחר שאינה מכחישתו אבל היכא שהוא מודה בעצמו שלא קיים התנאי פשוט דלא חיישינן והוי כאילו אמרה להדיא ע"מ שתדבר בעבורי לשלטון יודע לי בעדות או שתאמר לפני שקיימת התנאי בענין שלא אוכל להכחישך ודו"ק מ"מ לא מלאני לבי לחלוק על הרא"ש:
+**ומיירי** בשעשה שתי מחיצות כו'. פי' תלמודא בהכי מיירי דאל"כ פשיטא דכשר שהרי גילה דעתו בזה שעשאה ארוכה להיות בה ג"כ הכשר סוכה וכן מוכח בהדיא לשון הטור וז"ל קנים היוצאים לאחורי הסוכה כו' עד שהוא הדופן הנמשך אפ"ה כשרה וק"ל:
 
 
 
 ## Siman 11
 
-###### Tiferet Shmuel on Kiddushin 11
+###### Tiferet Shmuel on Sukkah 11
 
-[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/11](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Kiddushin/r/11)
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/11](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Sukkah/r/11)
 
 
-**אלא** אפילו נתנו יתומים נמי לא גבו וכו'. וא"כ ומכ"ש אם מכרו היורשים דאינו גובה מהם ותמה אני על הטור אה"ע סימן צ"ג כתב אם מכרו היתומים מטלטלים שגובה מהם ומ"מ נראה נהי דלא גבה מלוקח וממקבל מתנה מ"מ היורשים מחוייבים לשלם לה כתובתה היכא שמכרו מטלטלים או נתנו משום דיני דגרמי דמזיק שיעבודו של חבירו חייב ודו"ק: 
-0סליקא לה מסכת קידושין
+**עשה** אותה בת ששה צא מהן שלשה טפחים כו'. פי' אמה שהיא חמשה טפחים בינונים עשה בת ששה טפחים קטנים [וג"ט] דבעינן להדס היינו ב' טפחים ומחצה בינונים שהן עשר אצבעות בגודל. דטפח הוא ד' בגודל וה' באצבע בינוני וששה בקטנה ומ"ש טפח ללולב ר"ל כמו טפח קטן דששה מהם באמה נמצא שהוא פחות משתות טפח בינוני שמהם חמשה באמה. וכ"כ בטור ודו"ק:
+
+
+
+---
+
+# Tiferet Shmuel on Pesachim
+
+תפארת שמואל על פסחים
+
+Link: [https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim)
+
+דיוני חז״ל בנושאי הלכה, מוסר ותנ"ך שהתקיימו במשך דורות. בנויים כהרחבות על המשנה ושזורים בהם סיפורי אגדה.
+
+Influential 14th-century code presenting practical legal conclusions of talmudic passages, based on the work of the Rif.
+
+Sections: Siman
+
+Location: Talmud/Bavli/Rishonim on Talmud/Rosh/Commentary/Tiferet Shmuel/Seder Moed
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Vilna Edition (Segments: 20, License: Public Domain)
+
+
+## Siman 1
+
+###### Tiferet Shmuel on Pesachim 1
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/1](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/1)
+
+
+**אם** עד שלא מסר לו המפתח חל וכו'. נ"ב עי' בב"ק פ' הפרה כתבו התוס' דאיירי שלא החזיק בו. ולא קנאו בשום קנין להיות מוחזק בו בשכירות אלא שדעתו להחזיק בו ולקנותו ומש"ה תלוי במסירת המפתח אבל אם היה כבר זוכה כדינו אפי' אם לא היה המפתח בידו עליו מוטל הבדיקה ע"ש ודו"ק (עי' בב"י סי' תל"ז בא"ח נ"ל):
+
+
+
+## Siman 2
+
+###### Tiferet Shmuel on Pesachim 2
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/2](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/2)
+
+
+**ובירושלמי** פליגי איכא מ"ד כו'. נ"ב ותימה לפי זה יהיו קטנים יותר מהימני מנשים דהא בברייתא תני נשים ועבדים וקטנים ועלה קאי לא תיתני נשים משמע כל אינך תיתני ומהימן והוא נגד הסברא ועוד התוס' מוכיחין גבי תחומין נשים ועבדים מהימני ולא קטנים אלמא דעדיפא מקטנים וראיתי בירושלמי דה"ג הכל נאמנים כו' ר' ירמיה בשם ר' זעירא לית כאן אפי' נשים נשים עצמן אינם נאמנים מפני שהן עצלניות והן בודקין כל שהוא ע"כ ולפי דברי המחבר אינה מיושבת גירסא זו אם לא שתגיה נשים עצמן אינן נאמנות וכו' אבל נראה כגי' הר"ן דפליגי ביה אמוראי וה"ג ר' ירמיה בשם ר' זעירא לית כאן אפי' נשים. נשים עצמן נאמנות פי' ולא תיתני שהן נאמנות להעיד על ביעור חמץ שהוא בדוק דומיא דקטנים אלא יכולין לבדוק בעצמן ואיכא מאן דס"ל מפני שהן עצלניות ואינן נאמנות על הבדיקה כ"א לומר שהוא בדוק דומיא דקטנים וכן נראה בעיני אפי' לדעת המחבר דס"ל כהאי פיסקא דהנשים אינן נאמנות לבדוק בעצמן אלא לומר שהוא בדוק ומש"ה כתב ובירושלמי פליגי וכו' כלומר שצריכין להחמיר כדברי הירושלמי שלא להניח לנשים לבדוק וס"ל דקטן עדיף טפי ואיירי בקטן שיש בו דעת לבדוק כמו שכתב הרמב"ם ואינו עצל וכו' ומדברי הגמ' שלנו דפסיק אפי' מוחזק לן דלא בדוק והא אמרו בדקנו בו דמהימני אין להביא ראיה דדלמא גרסי' והם אמרו בדקוהו ולא שבדקו בעצמן וכן משמע בשו"ת מהרי"ל לחלק כמו שחלקתי ולענין פסק הלכה נראה דבין נשים ובין קטנים לאו בדקי אלא שיכולין להעיד:
+
+
+
+## Siman 3
+
+###### Tiferet Shmuel on Pesachim 3
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/3](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/3)
+
+
+**וכל** זה אינו נראה לי וכו'. נ"ב ויש להקשות ולמה אינו שוה לו דברי ראשונים שכתבו שאין לבודק לדבר וכו' ולא חילקו דשמא נמי לכתחלה קא מזהיר כמ"ש הוא גופא שטוב להזהר לכתחלה ונ"ל דבודאי מה שכותב שאין לבודק לדבר וכו' ולא חילק בין תחלת הבדיקה לאחר שמתחיל לבדוק אלמא דבחדא מחתא מחתינהו וזהו ליתא ודו"ק:
+
+
+
+## Siman 4
+
+###### Tiferet Shmuel on Pesachim 4
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/4](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/4)
+
+
+**דרב** ושמואל הלכה כרב באיסורי וכו'. נ"ב ובעיני נראה כדברי הגאונים ולא משום הנך תנאי אלא משום דסתמא דגמ' אמרה וכולהו תנאי כוותיה דשמואל משמע דהוי כמו הלכתא: 
+@00פרק ב
+
+
+
+## Siman 5
+
+###### Tiferet Shmuel on Pesachim 5
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/5](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/5)
+
+
+**שמא** אצטרך ואקח ממך אחר הפסח. כך פירושו תקח הרבה ממני שמא אצטרך לחזור ולקנות ממך ואתן לך ריוח ולכן קנה הרבה:
+
+
+
+## Siman 6
+
+###### Tiferet Shmuel on Pesachim 6
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/6](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/6)
+
+
+**וכן** מוכח בפרק דם חטאת. ותימה איך מביא ראיה דשרי אפי' מדרבנן ולא גזרינן דלמא חייש דלמא הא דשרו גבי חטאת אם היו כבשונות מפני שאין שבות במקדש וצ"ע:
+
+
+
+## Siman 7
+
+###### Tiferet Shmuel on Pesachim 7
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/7](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/7)
+
+
+**וסובב** שפתה בטיט וכו'. נ"ב לאו דוקא שבתחנה אינו צריך אלא רבותא קאמר שאף בהגעלה שניה צריך ואף שלא היה ממלא היורה שהרי הרתיח בה מים להגעילה בלי שיעור אפ"ה מחמירין ועושין שפה כי הניצוצות ניתזין על השפה וק"ל אבל בהגעלה שניה לא אוכל לישב ולהשיג טעם על מה היא באה מאחר שהגעילו אותה תחלה וצ"ע:
+
+
+
+## Siman 8
+
+###### Tiferet Shmuel on Pesachim 8
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/8](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/8)
+
+
+**שחרוסת** מחמיץ את הקמח. נ"ב וקשה דאמרי' בהקומץ ומתובלת בכל מיני תבלין מצה היא אלא שנקראת מצה מתובלת וצ"ע:
+
+
+
+## Siman 9
+
+###### Tiferet Shmuel on Pesachim 9
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/9](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/9)
+
+
+**והאחריות** על ישראל וכן כתב וכו'. נ"ב ומש"ה אם הקדיש או אבד קודם שהגיע הזמן לא עשה ולא כלום אע"ג דאח"כ הוחלט מכאן ואילך הוא גובה. מ"כ בשם הגה"ה מהרי"ח:
+
+
+
+## Siman 10
+
+###### Tiferet Shmuel on Pesachim 10
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/10](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/10)
+
+
+**וכן** י"ל דעת רב אלפס שכתב פת סובין וכו'. נ"ב אבל הר"ן כתב דעת הרי"ף כמו פירש"י והדין עמו דאל"כ למה נקראת הדראה ומ"מ לענין פסק הלכה כתב כדעת הרא"ש אלא שפי' פת הדראה כלומר תבואה פחותה הנשארת מאכילת תולעים הנקרא הדראה וכן פי' הרמב"ם ז"ל ע"ש:
+
+
+
+## Siman 11
+
+###### Tiferet Shmuel on Pesachim 11
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/11](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/11)
+
+
+**אסור** למילש ולמיפא וכו'. נ"ב ותימה גדולה היא בעיני דאוסר להדיא למילש יותר משיעור ובברייתא תני להדיא אין אופין פת עבה ביו"ט בפסח וב"ה מתירין ומפרש בגמ' מאי עבה פת מרובה ואמאי קרו ליה פת עבה משום דנפישא בלישה ופרשינן כשעושין אותה עבה היה העיסה כשהיא כולה ביחד וא"ל דהרי"ף לא גורס בפסח הלא הקשה התלמודא בהדיא מאי אריא בפסח אפי' ביו"ט נמי ומשני אין ה"נ ותנא בפסח קאי וא"ל דהרי"ף ס"ל כשינוי בתראה ואיבע"א האי תנא לפת מרובה פת עבה קריא ליה הלא בביצה פרק יו"ט כתב הרי"ף להדיא כלישנא קמא וצ"ע:
+
+
+
+## Siman 12
+
+###### Tiferet Shmuel on Pesachim 12
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/12](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/12)
+
+
+**וע"י** כך נתחייבה העיסה כולה וכו'. נ"ב צ"ל להפריש חלה בלא ברכה דמדין אינה חייבת בחלה אלא דגזרינן שמא תימלך ועיין בהלכות חלה:
+@00פרק ג
+
+
+
+## Siman 13
+
+###### Tiferet Shmuel on Pesachim 13
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/13](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/13)
+
+
+**אלו** עוברין בפסח האוכלין. פי' עוברין מעל השולחן או ט"ס וגרסינן באוכלין ודו"ק:
+
+
+
+## Siman 14
+
+###### Tiferet Shmuel on Pesachim 14
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/14](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/14)
+
+
+**אין** טוב להתלוות עמו בדרך וכו'. נ"ב אבל בע"ה דלעיל שהוא חבירו מכיר כו' כמו שאמר על חייו לא חס על חבירו לכ"ש וחשוד על שפיכות דמים אסור להתלוות עמו והוא מסכן בנפשו ודו"ק:
+@00פרק ד
+
+
+
+## Siman 15
+
+###### Tiferet Shmuel on Pesachim 15
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/15](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/15)
+
+
+**אמר** רב פפא ודוקא בשר וכו'. ולפי' התוס' קשה למה לא חילק מיניה אפי' בבשר בהמה כשאינו גדי או טלה דשרי ועוד אמאי צריך טעמא להיתר גבי חיטי ושערי משום דאיצטריך וכו' תיפוק ליה דלא שייך להקדישן לפסח כ"א לדמים ונ"ל דלאו דוקא חיטי קאמר וטעם דמינטרי שייך אכל דבר ודו"ק:
+
+
+
+## Siman 16
+
+###### Tiferet Shmuel on Pesachim 16
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/16](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/16)
+
+
+**דסתם** משנה דריש פירקין וכו'. ותימה אי חשבינן כסתם ואח"כ מחלוקת ואי חשבינן כולהו כחדא ענינא אלא שכייל כל הני מקומות שנהגו א"כ הוי חדא משנה וכי לא עדיף חכמים מת"ק ואעפ"כ נראה שהדין עם המחבר שהרי כל הני מקום שנהגו הלכות פסוקות הן וכיילינהו רבי בהך פירקא דמקום שנהגו בע"פ בודאי ג"כ הלכה פסוקה היא:
+
+
+
+## Siman 17
+
+###### Tiferet Shmuel on Pesachim 17
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/17](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/17)
+
+
+**נהגו** אין לא נהגו לא ויראה. ובגמ' שלנו מסיק אחר וש"מ לצורך המועד אין שלא לצורך המועד לא ש"מ לכאורה נראה דה"פ במקום שנהגו הוא דיש להתיר במלאכה אבל במקום שלא נהגו לא תמצא שום היתר ואף במקום שנהגו אינו מותר אלא לצורך המועד וכו' אבל מדברי הרא"ש יראה שנפרש הסיפא ועושין מלאכה בערב פסח עד חצות במקום שנהגו בכל מלאכות מותרים אפי' שלא לצורך המועד ואף להתחיל ודוקא במקום שנהגו אבל במקום שלא נהגו אסורים כל המלאכות וכמו שמסיק לצורך המועד אין וכו' ולפ"ז אף במקום שלא נהגו שרי לצורך המועד לגמור המלאכה אבל לא לכתחלה והלשון מגומגם ואולי לא גריס לצורך המועד אלא נהגו אין וכו' וכדפירש"י וכן הוא דעת הר"ן אלא שהוא מפרש הלשון יותר מגומגם נהגו אין כלומר במקום שנהגו איסור הוא דבעינן לצורך המועד וכו' וצ"ע:
+@00פרק י
+
+
+
+## Siman 18
+
+###### Tiferet Shmuel on Pesachim 18
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/18](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/18)
+
+
+**וגם** א"צ לברך ברכה אחרונה וכו'. משמע קצת דאם הסיח דעתו צריך לברך ברכה אחרונה על מה ששתה וכן איתא בתוספתא להדיא אבל לקמן משמע להדיא דאינו צריך לברך על היין ששתה לפני המזון אפי' אם נמלך לשתות עוד וכל שכן כוס של קידוש ע"ש וק"ל:
+
+
+
+## Siman 19
+
+###### Tiferet Shmuel on Pesachim 19
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/19](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/19)
+
+
+**דאין** ראיה מהכא דאיכא למימר דגחין כו'. אבל מסקנת הרא"ש בפרק שלשה שאכלו דאין צריך לשפוך מכוסו אלא ביינות פגומים ואז ישפוך המברך מכוסו קודם שישתה ואפילו הכי אין יכולין לשתות עד שישתה המברך וכן מסקנת התוספות:
+
+
+
+## Siman 20
+
+###### Tiferet Shmuel on Pesachim 20
+
+[https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/20](https://torahapp.org/share/book/Tiferet%20Shmuel%20on%20Pesachim/r/20)
+
+
+**ומברכי** אינהו בהמ"ז והדר לביתא אחרינא. עי' בטור א"ח סי' תכ"ד בענין מ"ש הרי"ף ומברכי אינהו בהמ"ז הרי תקנה ליודעים בהמ"ז עד מ"ש בשם א"א הרא"ש ז"ל על טיבול של ירקות עכ"ל. ותימה לי דאמאי צריך הרא"ש לדחוקי בה"ג מאחר שפסק הרא"ש להדיא שיכול שיברך בהמ"ז ולהוציא את האחר אף שלא אכל כלל לפי שכל ישראל ערבים זה בזה ונ"מ שיכול להוציא (מי שאכל) כזית דגן אפי' מי שאכל כדי שביעה כדאיתא שם אבל מ"מ סבר דלעולם בעינן כזית דגן אפי' בלא זימון כמ"ש הירושלמי ומסמיך אקראי והרא"ש הביאו לעיל וכתב שהוא מדרבנן דלא אשכחן להדיא דתלמודא דידן פליג עליי והארכתי לעיל ע"ש. 0הדרן עלך ערבי פסחים וסליקא לה מסכת פסחים
 
 
 
@@ -26515,7 +26483,7 @@ Version (He): Vilna Edition (Segments: 330, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Nedarim/r/10:4](https://torahapp.org/share/book/Korban%20Netanel%20on%20Nedarim/r/10:4)
 
 
-**והוא** הדין נמי אם אמר עלי יום זה כיום שמת. דהא לפי מה דתירץ לרבא בשבועות דף כ' איזהו איסר נדר האמור בתורה אם נדר בפי' שלא אוכל בשר ולא אשתה יין כיום שמת בו אביו. אבל מתפיס בנדר הוי יום זה כיום שמת בו אביו וכן כתב רש"י שם. ועוד דהא דקתני הריני שלא אוכל בשר הוא לשון שבועה ובפ"ק ס"ס ב' נדר בלשון שבועה אפילו יד לא הוי אלא ודאי שלא פי' כלל אכילת בשר אלא שאומר סתם הרי עלי יום זה כיום שמת בו אביו והוא כבר נדור מאכילת בשר ושתיית יין באותו יום אלא דברייתא מפרש ממאי קא נדר ופרושי בעלמא קאמר וכן בירושלמי להדיא איזהו איסר האמור בתורה האומר הרי עלי יום זה כיום שמת בו אביו. בררתי מדברי חידושי רשב"א: **ותנן** נמי הריני. משנה א' דנזיר ותנן נמי לעיל (נדרים דף ט') כנדרי רשעים הריני הרי זה נזיר ואמר שמואל כשנזיר עובר לפניו:**ה"ג** הריני כזה הרי זה נזיר:
+**והוא** הדין נמי אם אמר עלי יום זה כיום שמת. דהא לפי מה דתירץ לרבא בשבועות דף כ' איזהו איסר נדר האמור בתורה אם נדר בפי' שלא אוכל בשר ולא אשתה יין כיום שמת בו אביו. אבל מתפיס בנדר הוי יום זה כיום שמת בו אביו וכן כתב רש"י שם. ועוד דהא דקתני הריני שלא אוכל בשר הוא לשון שבועה ובפ"ק ס"ס ב' נדר בלשון שבועה אפילו יד לא הוי אלא ודאי שלא פי' כלל אכילת בשר אלא שאומר סתם הרי עלי יום זה כיום שמת בו אביו והוא כבר נדור מאכילת בשר ושתיית יין באותו יום אלא דברייתא מפרש ממאי קא נדר ופרושי בעלמא קאמר וכן בירושלמי להדיא איזהו איסר האמור בתורה האומר הרי עלי יום זה כיום שמת בו אביו. בררתי מדברי חידושי רשב"א: **ותנן** נמי הריני. משנה א' דנזיר ותנן נמי לעיל (נדרים דף ט') כנדרי רשעים הריני הרי זה נזיר ואמר שמואל כשנזיר עובר לפניו: **ה"ג** הריני כזה הרי זה נזיר:
 
 
 ###### Korban Netanel on Nedarim 10:5
@@ -27804,7 +27772,7 @@ Version (He): Vilna Edition (Segments: 330, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Nedarim/r/48:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Nedarim/r/48:1)
 
 
-**הנודר** מן התבשיל כו' ואסור בצלי בשלוק ומבושל. דיש חילוק בין מבושל ובין תבשיל דאפילו באותו מקום שלישנא בני אדם דצלי ושלוק לא קרי מבושל. מ"מ בלשון תבשיל כולל צלי ושלוק דמסתמא הך ברייתא אתיא כתנא דמתני' ולא כר' יאשיה. וכ"ה בירושלמי להדיא הלכה א' דמבושל מותר בצלי ושלוק ותבשיל אסור בצלי ושלוק. וא"כ תמוה מאוד על הטור סי' רט"ז שמשוה דין הנודר מן המבושל לנודר מן התבשיל. וליכא למימר דס"ל דלדידן אין חילוק והולכין אחר לשון בני אדם. חדא דה"ל לחלק בתחלה ולכתוב דינא לפי הש"ס. ועוד שהטור מסיים אח"כ והרמב"ם סובר שהולכין אחר לשון בני אדם לפי המקום והזמן משמע מ"ש בתחלה הוא מדינא דהתלמודא והב"ח שם ירד לתרץ דברי הטור ולא הועיל ע"ש. ולפ"ד יש חסרון בטור:**ה"ג** הוון בעי מימר מלוח לעולם:
+**הנודר** מן התבשיל כו' ואסור בצלי בשלוק ומבושל. דיש חילוק בין מבושל ובין תבשיל דאפילו באותו מקום שלישנא בני אדם דצלי ושלוק לא קרי מבושל. מ"מ בלשון תבשיל כולל צלי ושלוק דמסתמא הך ברייתא אתיא כתנא דמתני' ולא כר' יאשיה. וכ"ה בירושלמי להדיא הלכה א' דמבושל מותר בצלי ושלוק ותבשיל אסור בצלי ושלוק. וא"כ תמוה מאוד על הטור סי' רט"ז שמשוה דין הנודר מן המבושל לנודר מן התבשיל. וליכא למימר דס"ל דלדידן אין חילוק והולכין אחר לשון בני אדם. חדא דה"ל לחלק בתחלה ולכתוב דינא לפי הש"ס. ועוד שהטור מסיים אח"כ והרמב"ם סובר שהולכין אחר לשון בני אדם לפי המקום והזמן משמע מ"ש בתחלה הוא מדינא דהתלמודא והב"ח שם ירד לתרץ דברי הטור ולא הועיל ע"ש. ולפ"ד יש חסרון בטור: **ה"ג** הוון בעי מימר מלוח לעולם:
 
 
 ###### Korban Netanel on Nedarim 48:2
@@ -28168,7 +28136,7 @@ Version (He): Vilna Edition (Segments: 330, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Nedarim/r/52:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Nedarim/r/52:2)
 
 
-**והלכה** כר"י וכדתנן במתני'. והברייתא מהפכינן לה מקמי מתני':**ה"ג** עד שיגיע אמר עד שיהא: **ה"ג** תניא עד שיקפלו רוב.
+**והלכה** כר"י וכדתנן במתני'. והברייתא מהפכינן לה מקמי מתני': **ה"ג** עד שיגיע אמר עד שיהא: **ה"ג** תניא עד שיקפלו רוב.
 
 
 
@@ -39957,7 +39925,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/1:4](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/1:4)
 
 
-**ה"ג**ביום הכפורים מחצות ׃
+**ה"ג** ביום הכפורים מחצות ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 1:5
@@ -39981,7 +39949,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:2)
 
 
-**ה"ג**ואח"כ שחט את התמיד ומירק אחר שחיטה על ידו וקבל:
+**ה"ג** ואח"כ שחט את התמיד ומירק אחר שחיטה על ידו וקבל:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:3
@@ -39989,7 +39957,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:3)
 
 
-**ה"ג**כפר נא לחטאים ולעונות:
+**ה"ג** כפר נא לחטאים ולעונות:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:4
@@ -39997,7 +39965,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:4](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:4)
 
 
-**ה"ג**למי שהוא ממרס בו ׃
+**ה"ג** למי שהוא ממרס בו ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:5
@@ -40021,7 +39989,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:7](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:7)
 
 
-**ה"ג**ועוד דחנניא סבר כר"י ׃
+**ה"ג** ועוד דחנניא סבר כר"י ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:8
@@ -40069,7 +40037,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:13](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/2:13)
 
 
-**ה"ג**עמד בין הבדים ובבית שני כבין שני בדין:
+**ה"ג** עמד בין הבדים ובבית שני כבין שני בדין:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 2:14
@@ -40117,7 +40085,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/3:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/3:1)
 
 
-**ה"ג**אם מצאו חי סומך שתי ידיו עליו ומתודה:
+**ה"ג** אם מצאו חי סומך שתי ידיו עליו ומתודה:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 3:2
@@ -40141,7 +40109,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:2)
 
 
-**ה"ג**מחיה חיים עשינו שליחותך:
+**ה"ג** מחיה חיים עשינו שליחותך:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:3
@@ -40165,7 +40133,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:5)
 
 
-**ה"ג**מודים אנחנו לך וחותם הטוב שמך ולך נאה להודות:
+**ה"ג** מודים אנחנו לך וחותם הטוב שמך ולך נאה להודות:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:6
@@ -40173,7 +40141,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:6](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:6)
 
 
-**ה"ג**מוחל עונות עמו ישראל ברחמים ועל המקדש ׃
+**ה"ג** מוחל עונות עמו ישראל ברחמים ועל המקדש ׃
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:7
@@ -40181,7 +40149,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:7](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:7)
 
 
-**ה"ג**ועל שאר התפלה רנה ובקשה:
+**ה"ג** ועל שאר התפלה רנה ובקשה:
 
 
 ###### Korban Netanel on Yoma, Avodat Yom HaKippurim 4:8
@@ -40189,7 +40157,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:8](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/s/Avodat%20Yom%20HaKippurim/r/4:8)
 
 
-**ה"ג**ופושט וטובל ולובש בגדי זהב ומקדש ידיו ורגליו לאילו:
+**ה"ג** ופושט וטובל ולובש בגדי זהב ומקדש ידיו ורגליו לאילו:
 
 
 
@@ -40203,7 +40171,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:1)
 
 
-**ה"ג**תלמוד לומר וכל מלאכה לא תעשו [וכ"ה בפסקי הרא"ש]:
+**ה"ג** תלמוד לומר וכל מלאכה לא תעשו [וכ"ה בפסקי הרא"ש]:
 
 
 ###### Korban Netanel on Yoma 8:1:2
@@ -40211,7 +40179,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:1:2)
 
 
-**ה"ג**אף עינוי נפש:
+**ה"ג** אף עינוי נפש:
 
 
 ###### Korban Netanel on Yoma 8:1:3
@@ -40286,7 +40254,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:3:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:3:1)
 
 
-**ה"ג**משום שיבתא פירש רש"י רוח רעה ששורה ׃
+**ה"ג** משום שיבתא פירש רש"י רוח רעה ששורה ׃
 
 
 ###### Korban Netanel on Yoma 8:3:2
@@ -40321,7 +40289,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:4:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:4:1)
 
 
-**ה"ג**גדול ממנו בחכמה:
+**ה"ג** גדול ממנו בחכמה:
 
 
 ###### Korban Netanel on Yoma 8:4:2
@@ -40372,7 +40340,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:5:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:5:2)
 
 
-**ה"ג**או פני תלמיד חכם שגדול ממנו קאמר:
+**ה"ג** או פני תלמיד חכם שגדול ממנו קאמר:
 
 
 ###### Korban Netanel on Yoma 8:5:3
@@ -40434,7 +40402,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:7:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:7:5)
 
 
-**ה"ג**רבה בר רב הונא הוה כרך:
+**ה"ג** רבה בר רב הונא הוה כרך:
 
 
 ###### Korban Netanel on Yoma 8:7:6
@@ -40488,7 +40456,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:9:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:9:1)
 
 
-**ה"ג**אמר רב כדי שלא:
+**ה"ג** אמר רב כדי שלא:
 
 
 ###### Korban Netanel on Yoma 8:9:2
@@ -40641,7 +40609,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:13:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:13:5)
 
 
-**ה"ג**מאכילין אותו בתחילתו דבר הצריך לו וכדי הצריך לו:
+**ה"ג** מאכילין אותו בתחילתו דבר הצריך לו וכדי הצריך לו:
 
 
 ###### Korban Netanel on Yoma 8:13:6
@@ -40788,7 +40756,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:7](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:7)
 
 
-**ה"ג**אתי דמא מבי דרי:
+**ה"ג** אתי דמא מבי דרי:
 
 
 ###### Korban Netanel on Yoma 8:14:8
@@ -40796,7 +40764,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:8](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:8)
 
 
-**ה"ג**אפילו ספק שבת אחרת:
+**ה"ג** אפילו ספק שבת אחרת:
 
 
 ###### Korban Netanel on Yoma 8:14:9
@@ -40804,7 +40772,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:9](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:14:9)
 
 
-**ה"ג**כך כתבו בספרי הלכות גדולות ובתוספתא ׃
+**ה"ג** כך כתבו בספרי הלכות גדולות ובתוספתא ׃
 
 
 ###### Korban Netanel on Yoma 8:14:10
@@ -40823,7 +40791,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:1)
 
 
-**ה"ג**כיצד ראה תינוק נפל לים פורש מצודה ומעלהו והזריז הרי זה משובח וא"צ ליטול רשות מב"ד ואע"ג ׃
+**ה"ג** כיצד ראה תינוק נפל לים פורש מצודה ומעלהו והזריז הרי זה משובח וא"צ ליטול רשות מב"ד ואע"ג ׃
 
 
 ###### Korban Netanel on Yoma 8:15:2
@@ -40831,7 +40799,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:2)
 
 
-**ה"ג**ראה שננעלה דלת בפני תינוק שוברה ומוציאו:
+**ה"ג** ראה שננעלה דלת בפני תינוק שוברה ומוציאו:
 
 
 ###### Korban Netanel on Yoma 8:15:3
@@ -40839,7 +40807,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:15:3)
 
 
-**ה"ג**ואף על גב דקא מתבר לה שיפי:
+**ה"ג** ואף על גב דקא מתבר לה שיפי:
 
 
 ###### Korban Netanel on Yoma 8:15:4
@@ -40893,7 +40861,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:2)
 
 
-**ה"ג**אשרי פלוני שלומד תורה אשרי אביו ואשרי רבו שלמדוהו ׃
+**ה"ג** אשרי פלוני שלומד תורה אשרי אביו ואשרי רבו שלמדוהו ׃
 
 
 ###### Korban Netanel on Yoma 8:17:3
@@ -40917,7 +40885,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:17:5)
 
 
-**ה"ג**עבירות שבין אדם למקום יו"כ מכפר עבירות שבין אדם לחבירו אין יום הכפורים מכפר עד ׃
+**ה"ג** עבירות שבין אדם למקום יו"כ מכפר עבירות שבין אדם לחבירו אין יום הכפורים מכפר עד ׃
 
 
 
@@ -40944,7 +40912,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:18:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:18:3)
 
 
-**ה"ג**ואינה מחזירה לבעלים:
+**ה"ג** ואינה מחזירה לבעלים:
 
 
 
@@ -40963,7 +40931,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:19:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:19:2)
 
 
-**ה"ג**בספר אורייתא דמשה:
+**ה"ג** בספר אורייתא דמשה:
 
 
 ###### Korban Netanel on Yoma 8:19:3
@@ -41022,7 +40990,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:2)
 
 
-**ה"ג**לא קשיא יאות:
+**ה"ג** לא קשיא יאות:
 
 
 ###### Korban Netanel on Yoma 8:20:3
@@ -41030,7 +40998,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:3](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:3)
 
 
-**ה"ג**אמר לחברייא מריי מן כולהון שמעית:
+**ה"ג** אמר לחברייא מריי מן כולהון שמעית:
 
 
 ###### Korban Netanel on Yoma 8:20:4
@@ -41046,7 +41014,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:5](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:20:5)
 
 
-**ה"ג**הוה צייר גולתי' דרב:
+**ה"ג** הוה צייר גולתי' דרב:
 
 
 
@@ -41095,7 +41063,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:23:2](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:23:2)
 
 
-**ה"ג**מאי מלאכי השרת מתווך שלום:
+**ה"ג** מאי מלאכי השרת מתווך שלום:
 
 
 
@@ -41166,7 +41134,7 @@ Version (He): Vilna Edition (Segments: 157, License: Public Domain)
 [https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:28:1](https://torahapp.org/share/book/Korban%20Netanel%20on%20Yoma/r/8:28:1)
 
 
-**ה"ג**די נדרנא ודי אשתבענא:
+**ה"ג** די נדרנא ודי אשתבענא:
 
 
 ###### Korban Netanel on Yoma 8:28:2
